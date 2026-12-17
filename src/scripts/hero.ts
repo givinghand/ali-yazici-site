@@ -5,7 +5,7 @@ export function hero(cv: HTMLCanvasElement) {
   const ctx = cv.getContext('2d')!;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const NX = 4, NY = 3, FL = 9, BAY = 1, H = 0.72;
-  const W = '#eaf2fb', RED = '#e8401c', DIM = '#7f9bb8';
+  const W = '#eaf2fb', RED = '#5fe0d3', NUM = '#ffa877', DIM = '#7f9bb8';
   let w = 0, h = 0, dpr = 1, s = 40, cx = 0, cy = 0;
   let yaw = -0.62, tYaw = -0.62, mY = 0, t0 = performance.now(), raf = 0, visible = true, scrollY = 0;
   const per = 0.95; // saniye / kat
@@ -88,7 +88,7 @@ export function hero(cv: HTMLCanvasElement) {
       if (!active && f < FL - 1) {
         for (let i = 0; i < NX; i++) {
           const lit = ((i * 7 + f * 3) % 5 === 0) && built > FL + 1;
-          quad([[i + 0.12, 0, z0 + 0.12], [i + 0.88, 0, z0 + 0.12], [i + 0.88, 0, z1 - 0.1], [i + 0.12, 0, z1 - 0.1]], lit ? '#ffb59f' : W, lit ? 0.28 : 0.05);
+          quad([[i + 0.12, 0, z0 + 0.12], [i + 0.88, 0, z0 + 0.12], [i + 0.88, 0, z1 - 0.1], [i + 0.12, 0, z1 - 0.1]], lit ? '#9ff0e6' : W, lit ? 0.28 : 0.05);
         }
       }
     }
@@ -103,7 +103,7 @@ export function hero(cv: HTMLCanvasElement) {
     const v1 = P([-0.7, 0, 0]), v2 = P([-0.7, 0, hz]);
     ctx.beginPath(); ctx.moveTo(v1[0], v1[1]); ctx.lineTo(v2[0], v2[1]); ctx.stroke();
     ctx.beginPath(); ctx.moveTo(v2[0] - 5, v2[1]); ctx.lineTo(v2[0] + 5, v2[1]); ctx.stroke();
-    text(`+${(hz / H * 3.2).toFixed(2)}`, v2[0] - 10, v2[1] - 12, done >= FL ? W : RED, 'right');
+    text(`+${(hz / H * 3.2).toFixed(2)}`, v2[0] - 10, v2[1] - 12, done >= FL ? W : NUM, 'right');
 
     // kule vinç
     const mx = NX + 1.4, my = NY + 0.6, top = FL * H + 1.2;

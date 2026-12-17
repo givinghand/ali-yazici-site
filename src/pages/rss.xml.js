@@ -4,7 +4,7 @@ export async function GET(context) {
   const posts = (await getCollection('yazilar', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
   const site = new URL(import.meta.env.BASE_URL.replace(/\/?$/, '/'), context.site).href;
   return rss({
-    title: 'Ali Yazıcı — Yazılar',
+    title: 'Ali K. Yazıcı — Yazılar',
     description: 'İnşaat yönetimi, maliyet, planlama ve saha notları.',
     site,
     items: posts.map((p) => ({ title: p.data.title, description: p.data.description, pubDate: p.data.date, link: new URL(`yazilar/${p.id}/`, site).href })),

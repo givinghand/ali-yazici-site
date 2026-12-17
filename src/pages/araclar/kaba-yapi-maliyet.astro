@@ -87,9 +87,9 @@ const pct = [
   legend { font: 800 18px/1 var(--display); padding: 0 12px 0 0 }
   label { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 15px }
   .in { display: flex; align-items: center; border: 1px solid var(--rule); background: var(--paper-2); border-radius: 4px; transition: border-color .2s }
-  .in:focus-within { border-color: var(--red) }
-  .in input { width: 100%; min-height: 44px; border: 0; background: none; color: inherit; font: 500 16px var(--mono); padding: 0 10px; text-align: right; outline: none }
-  .in em { font: 500 12.5px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px; white-space: nowrap }
+  .in:focus-within { border-color: var(--acc) }
+  .in input { flex: 1 1 auto; width: 0; min-height: 44px; border: 0; background: none; color: inherit; font: 500 16px var(--mono); padding: 0 10px; text-align: right; outline: none }
+  .in em { flex: none; font: 500 12.5px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px; white-space: nowrap }
   @media (max-width: 420px) { label { grid-template-columns: 1fr } }
   .seg { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 6px }
   .seg button { min-height: 44px; padding: 0 14px; border: 1px solid var(--rule); background: none; color: inherit; border-radius: 999px; font: 500 14.5px var(--body); cursor: pointer }
@@ -105,18 +105,20 @@ const pct = [
   .out h3 { font-size: 20px; margin: 32px 0 12px }
   .out h3 small { font: 400 14px var(--body); margin-left: 6px }
   .qty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--rule) }
-  .qty div { padding: 16px; border-right: 1px solid var(--rule) }
+  .qty div { container-type: inline-size; padding: 16px; border-right: 1px solid var(--rule) }
   .qty div:last-child { border-right: 0 }
-  .qty b { display: block; font: 800 clamp(22px, 2.6vw, 30px)/1.1 var(--display); font-stretch: 112% }
+  .qty b { display: block; font: 800 clamp(16px, 17cqi, 30px)/1.1 var(--display); font-stretch: 112% }
   .qty span { color: var(--ink-2); font-size: 14px }
   :global(.bars) { display: grid; gap: 10px }
   :global(.bars .r) { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr) 190px; gap: 14px; align-items: center; font-size: 15px }
   :global(.bars .t) { height: 14px; background: var(--paper-2); position: relative; overflow: hidden }
   :global(.bars .t i) { position: absolute; inset: 0 auto 0 0; background: var(--ink); transition: width .6s var(--ease) }
-  :global(.bars .r:first-child .t i) { background: var(--red) }
+  :global(.bars .r:first-child .t i) { background: var(--acc) }
   :global(.bars .v) { font: 500 14px var(--mono); text-align: right; white-space: nowrap }
-  :global(.sens .t i) { background: var(--red) !important; opacity: .75 }
+  :global(.sens .t i) { background: var(--acc) !important; opacity: .75 }
   @media (max-width: 560px) { :global(.bars .r) { grid-template-columns: 1fr auto } :global(.bars .t) { grid-column: 1 / -1; grid-row: 2 } }
+  .total strong, .qty b { color: var(--num) }
+  .total strong { color: var(--num-bp) }
 </style>
 
 <script>

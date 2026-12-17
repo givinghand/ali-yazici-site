@@ -28,7 +28,7 @@ for (const [lang, file] of [['tr', 'Ali_Yazici_CV_TR.pdf'], ['en', 'Ali_Yazici_C
   await page.pdf({
     path: `public/cv/${file}`, format: 'A4', printBackground: true, preferCSSPageSize: true,
     displayHeaderFooter: true, headerTemplate: '<span></span>',
-    footerTemplate: `<div style="width:100%;font:7px Helvetica,Arial;color:#8a9199;padding:0 14mm;display:flex;justify-content:space-between"><span>Ali Yazıcı · ${lang === 'tr' ? 'Özgeçmiş' : 'Résumé'} · 2026</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
+    footerTemplate: `<div style="width:100%;font:7px Helvetica,Arial;color:#8a9199;padding:0 14mm;display:flex;justify-content:space-between"><span>Ali K. Yazıcı · ${lang === 'tr' ? 'Özgeçmiş' : 'Résumé'} · 2026</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
   });
   console.log('PDF:', file);
 }

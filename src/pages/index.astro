@@ -2,6 +2,8 @@
 import Base from '../layouts/Base.astro';
 import Gantt from '../components/Gantt.astro';
 import Contact from '../components/Contact.astro';
+import Logos from '../components/Logos.astro';
+import Certs from '../components/Certs.astro';
 import Icon from '../components/Icon.astro';
 import { getCollection } from 'astro:content';
 import { cv, fmtMonth, fmtDate } from '../data/site';
@@ -22,7 +24,7 @@ const fnName: Record<string, string> = t.fns;
     <canvas id="hero-cv" aria-label="Kat kat yükselen betonarme karkas ve kule vinç çizimi" role="img"></canvas>
     <div class="wrap">
       <div>
-        <h1><span><i>Ali</i></span><span><i>Yazıcı</i></span></h1>
+        <h1><span><i>Ali K.</i></span><span><i>Yazıcı</i></span></h1>
         <p class="role"><b></b><span id="role" data-roles={JSON.stringify(t.roles)}>{t.roles[0]}</span><span class="caret"></span></p>
         <p class="lede fade-in">{t.tagline}</p>
         <div class="cta fade-in">
@@ -33,7 +35,7 @@ const fnName: Record<string, string> = t.fns;
     </div>
     <div class="tblock" aria-label="Pafta antedi">
       <div><small>Proje</small>Kariyer portföyü</div>
-      <div><small>Çizen</small>A. Yazıcı, İnş. Müh.</div>
+      <div><small>Çizen</small>A. K. Yazıcı, İnş. Müh.</div>
       <div><small>Pafta</small>A-001</div>
       <div><small>Konum</small>38.42°K 27.14°D</div>
       <div><small>Ölçek</small>1 : 1</div>
@@ -98,12 +100,24 @@ const fnName: Record<string, string> = t.fns;
     </ul>
   </section>
 
+  <!-- Firmalar -->
+  <section class="band" style="padding-top:0">
+    <div class="wrap"><div class="head rv"><div><p class="kicker">Birlikte çalıştığım firmalar</p><h2>Yedi firma, tek disiplin.</h2></div><p>Konut, endüstriyel depo, altyapı ve ihale tarafında; sahadan teknik ofise.</p></div></div>
+    <Logos experience={t.experience} />
+  </section>
+
+  <!-- Sertifikalar -->
+  <section class="band wrap" style="padding-top:0">
+    <div class="head rv"><div><p class="kicker">Sertifikalar ve sınavlar</p><h2>Belgelenmiş yetkinlik.</h2></div><a class="more" href="/hakkimda#sertifikalar">Eğitim ve yetkinlikler</a></div>
+    <Certs items={t.certifications} />
+  </section>
+
   <!-- Zaman çizelgesi -->
   <section class="band bp bp-grid" data-nav-dark>
     <div class="wrap">
       <div class="head rv">
         <div><p class="kicker">İş programı</p><h2>Kariyer, Primavera gözüyle.</h2></div>
-        <p>Her çubuk bir rol. Eşzamanlı yürüyen işler üst üste biner; kırmızı noktalar halen devam edenler.</p>
+        <p>Her çubuk bir rol. Eşzamanlı yürüyen işler üst üste biner; yanıp sönen noktalar halen devam edenler.</p>
       </div>
       <Gantt />
     </div>

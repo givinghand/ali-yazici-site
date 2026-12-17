@@ -1,4 +1,5 @@
 ---
+import Certs from './Certs.astro';
 // Eğitim, sertifika, yetkinlik, dil ve diğer bölümler (TR/EN ortak)
 import { cv, fmtMonth, NOW } from '../data/site';
 const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
@@ -32,17 +33,7 @@ const prog = (a: string, b: string) => {
 
 <section class="cv-sec" id={tr ? 'sertifikalar' : 'certifications'}>
   <h2>{L.cert}</h2>
-  <div class="certs rv" style="margin-top:24px">
-    {t.certifications.map((c: any) => {
-      return (
-        <div>
-          <b>{c.name}</b>
-          {c.issuer && <span>{c.issuer}</span>}
-          {c.score && <em>{c.score}<small>/{c.max}</small></em>}
-        </div>
-      );
-    })}
-  </div>
+  <div style="margin-top:24px"><Certs items={t.certifications} lang={tr ? "tr" : "en"} /></div>
 </section>
 
 <section class="cv-sec" id={tr ? 'yetkinlikler' : 'skills'}>

@@ -54,9 +54,9 @@ export function split(): Clean {
     walk(h);
     h.classList.add('sx');
   });
-  if (reduce()) { hs.forEach((h) => h.classList.add('in')); return () => {}; }
+  if (reduce()) { hs.forEach((h) => h.classList.add('sx-on')); return () => {}; }
   const io = new IntersectionObserver((es) => es.forEach((e) => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    if (e.isIntersecting) { e.target.classList.add('sx-on'); io.unobserve(e.target); }
   }), { rootMargin: '0px 0px -6% 0px' });
   hs.forEach((h) => io.observe(h));
   return () => io.disconnect();
@@ -134,7 +134,7 @@ export function cursor() {
 // ------------------------------------------------------------------ 3B kart eğimi + parlama
 export function tilt(): Clean {
   if (!fine() || reduce()) return () => {};
-  const cards = [...document.querySelectorAll<HTMLElement>('.tool:not(.planned), .post, .disc article, .metric')];
+  const cards = [...document.querySelectorAll<HTMLElement>('.tool:not(.planned), .post, .disc article, .metric, .cc')];
   const offs: Clean[] = [];
   cards.forEach((c) => {
     c.classList.add('tilt');

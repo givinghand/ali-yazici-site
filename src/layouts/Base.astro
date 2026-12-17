@@ -6,7 +6,7 @@ import { cv, EMAIL, LINKEDIN } from '../data/site';
 interface Props { title?: string; description?: string; lang?: 'tr' | 'en'; image?: string; type?: string; darkTop?: boolean }
 const { title, description, lang = 'tr', image = '/og.png', type = 'website', darkTop = false } = Astro.props;
 const t = cv[lang];
-const fullTitle = title ? `${title} — Ali Yazıcı` : `Ali Yazıcı — ${t.title}`;
+const fullTitle = title ? `${title} — Ali K. Yazıcı` : `Ali K. Yazıcı — ${t.title}`;
 const desc = description || t.tagline;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -26,12 +26,12 @@ const year = new Date().getFullYear();
   <title>{fullTitle}</title>
   <meta name="claude:search" content="Bir inşaat mühendisinin kişisel kurumsal sitesi: animasyonlu pafta çizimiyle yükselen bina, kariyer zaman çizelgesi, projeler, maliyet hesaplama araçları, blog yazıları ve yayın arşivi. Mavi pafta bantları, kâğıt beyazı zemin ve kırmızı vurgu." />
   <meta name="description" content={desc} />
-  <meta name="author" content="Ali Yazıcı" />
+  <meta name="author" content="Ali K. Yazıcı" />
   <meta name="theme-color" content="#0e2c4a" />
   <link rel="canonical" href={canonical} />
   <link rel="alternate" hreflang="tr" href={abs('/')} />
   <link rel="alternate" hreflang="en" href={abs('/en')} />
-  <link rel="alternate" type="application/rss+xml" title="Ali Yazıcı — Yazılar" href="/rss.xml" />
+  <link rel="alternate" type="application/rss+xml" title="Ali K. Yazıcı — Yazılar" href="/rss.xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />
   <meta property="og:type" content={type} />
   <meta property="og:title" content={fullTitle} />
@@ -45,7 +45,7 @@ const year = new Date().getFullYear();
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" />
   <script type="application/ld+json" set:html={JSON.stringify({
-    '@context': 'https://schema.org', '@type': 'Person', name: 'Ali Yazıcı', jobTitle: t.title, url: abs('/'),
+    '@context': 'https://schema.org', '@type': 'Person', name: 'Ali K. Yazıcı', jobTitle: t.title, url: abs('/'),
     email: `mailto:${EMAIL}`, address: { '@type': 'PostalAddress', addressLocality: 'İzmir', addressCountry: 'TR' },
     alumniOf: cv.tr.education.map((e: any) => ({ '@type': 'CollegeOrUniversity', name: e.school })),
     sameAs: [LINKEDIN].filter(Boolean),
@@ -58,8 +58,8 @@ const year = new Date().getFullYear();
   <div class="intro" aria-hidden="true">
     <div class="intro-grid"></div>
     <div class="intro-c">
-      <svg viewBox="0 0 120 120" class="intro-m"><rect x="4" y="4" width="112" height="112" /><path d="M24 92 L46 28 L68 92 M32 70 H60 M74 28 L86 60 L98 28 M86 60 V92" /></svg>
-      <p class="intro-t"><span>Ali Yazıcı</span><span>İnşaat Mühendisi · Proje Kontrol</span></p>
+      <svg viewBox="0 0 120 120" class="intro-m"><rect x="4" y="4" width="112" height="112" /><path d="M14 92 L30 28 L46 92 M20 70 H40 M56 28 V92 M82 28 L57 62 L84 92 M88 28 L97 58 L106 28 M97 58 V92" /></svg>
+      <p class="intro-t"><span>Ali K. Yazıcı</span><span>İnşaat Mühendisi · Proje Kontrol</span></p>
     </div>
     <span class="intro-n">000</span>
     <span class="intro-k">PAFTA A-001 · YÜKLENİYOR</span>
@@ -68,7 +68,7 @@ const year = new Date().getFullYear();
   <a class="sr" href="#main">{lang === 'tr' ? 'İçeriğe geç' : 'Skip to content'}</a>
   <header class="nav" class:list={{ 'on-bp': darkTop }}>
     <div class="wrap">
-      <a class="brand" href={lang === 'tr' ? '/' : '/en'} aria-label="Ali Yazıcı — ana sayfa"><b>AY</b>Ali Yazıcı</a>
+      <a class="brand" href={lang === 'tr' ? '/' : '/en'} aria-label="Ali K. Yazıcı — ana sayfa"><b>AKY</b>Ali K. Yazıcı</a>
       <button class="menu-btn" aria-label="Menü" aria-expanded="false"><i></i></button>
       <ul>
         {links.map(([h, l], i) => <li style={`--i:${i}`}><a href={h} aria-current={cur(h) ? 'page' : undefined}><small>{String(i + 1).padStart(2, '0')}</small>{l}</a></li>)}
@@ -80,7 +80,7 @@ const year = new Date().getFullYear();
   <main id="main"><slot /></main>
   <footer class="foot">
     <div class="wrap">
-      <span>© {year} Ali Yazıcı · İzmir</span>
+      <span>© {year} Ali K. Yazıcı · İzmir</span>
       <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
       {LINKEDIN && <a href={LINKEDIN} rel="me noopener">LinkedIn</a>}
       <span class="sp"></span>

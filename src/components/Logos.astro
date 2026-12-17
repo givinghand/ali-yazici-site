@@ -1,0 +1,40 @@
+---
+// Çalışılan firmalar: iki ters yönlü kayan şerit.
+// Gerçek logo eklemek için public/logos/<kısa-ad>.svg (veya .png) koyun; dosya varsa otomatik kullanılır.
+import fs from 'node:fs';
+import { fmtMonth } from '../data/site';
+interface Props { experience: any[]; lang?: 'tr' | 'en' }
+const { experience, lang = 'tr' } = Astro.props;
+const B = import.meta.env.BASE_URL.replace(/\/$/, '');
+const tr: Record<string, string> = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', Ç: 'c', Ğ: 'g', İ: 'i', Ö: 'o', Ş: 's', Ü: 'u' };
+const slug = (s: string) => s.replace(/[çğıöşüÇĞİÖŞÜ]/g, (c) => tr[c]).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const mark = (s: string) => {
+  const w = s.split(/\s+/);
+  if (/^[A-ZÇĞİÖŞÜ]{2,4}$/.test(w[0])) return w[0].slice(0, 4);
+  return (w[0][0] + (w[1]?.[0] || '')).toLocaleUpperCase('tr');
+};
+const logo = (s: string) => {
+  for (const ext of ['svg', 'png', 'webp']) if (fs.existsSync(`public/logos/${s}.${ext}`)) return `${B}/logos/${s}.${ext}`;
+  return null;
+};
+const seen = new Set<string>();
+const firms = experience.filter((e) => !seen.has(e.org) && seen.add(e.org)).map((e, i) => ({
+  name: e.org, mark: mark(e.org), logo: logo(slug(e.org)), place: e.place, role: e.role,
+  years: `${fmtMonth(e.start).slice(-4)}–${e.end ? fmtMonth(e.end).slice(-4) : (lang === 'tr' ? 'bugün' : 'now')}`, hue: i,
+}));
+const rows = [firms, [...firms].reverse()];
+---
+<div class="logos" aria-label={lang === 'tr' ? 'Çalıştığım firmalar' : 'Companies I have worked with'}>
+  {rows.map((row, r) => (
+    <div class="marquee lg" data-dir={r ? 'r' : undefined} aria-hidden={r ? 'true' : undefined}>
+      <div>
+        {[0, 1].map((k) => row.map((f) => (
+          <span class:list={['lt', { alt: r }]} aria-hidden={k ? 'true' : undefined} style={`--h:${f.hue}`}>
+            {f.logo ? <img src={f.logo} alt={f.name} loading="lazy" /> : <i>{f.mark}</i>}
+            <span class="ln"><b>{f.name}</b><small>{r ? f.role : f.place} · {f.years}</small></span>
+          </span>
+        )))}
+      </div>
+    </div>
+  ))}
+</div>

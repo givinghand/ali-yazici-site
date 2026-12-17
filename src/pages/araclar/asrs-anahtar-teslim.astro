@@ -150,7 +150,7 @@ const pctUnit = (u: string) => u === '%';
 
       <details id="s-katsayi" class="sec params">
         <summary><b>09</b>Katsayılar ve tarifeler <small>Arka hesap kitabı · {PARAMS.length} parametre</small></summary>
-        <p class="hint">Fiziksel verimlilikler ve birim tarifeler. Değiştirilen satırlar kırmızı ile işaretlenir; “sıfırla” ile model değerine dönülür. Tüm değerler modelin orijinal değerleridir ve proje bazında doğrulanmalıdır.</p>
+        <p class="hint">Fiziksel verimlilikler ve birim tarifeler. Değiştirilen satırlar renkli işaretlenir; “sıfırla” ile model değerine dönülür. Tüm değerler modelin orijinal değerleridir ve proje bazında doğrulanmalıdır.</p>
         <div class="ptab">
           {PARAMS.map(([k, ad, v, birim, aciklama]) => (
             <label class="prow" data-k={k}>
@@ -242,21 +242,21 @@ const pctUnit = (u: string) => u === '%';
 
   /* --- canlı şerit --- */
   .ticker { display: grid; grid-template-columns: minmax(0, 2.1fr) repeat(3, minmax(0, 1fr)) minmax(0, 1.25fr); border: 1px solid var(--rule); background: var(--paper-2); position: relative; overflow: hidden }
-  .ticker::before { content: ''; position: absolute; inset: 0 auto auto 0; height: 2px; width: 100%; background: linear-gradient(90deg, transparent, var(--red), transparent); transform: translateX(-100%); animation: scan 3.2s var(--ease) infinite }
+  .ticker::before { content: ''; position: absolute; inset: 0 auto auto 0; height: 2px; width: 100%; background: linear-gradient(90deg, transparent, var(--acc), transparent); transform: translateX(-100%); animation: scan 3.2s var(--ease) infinite }
   .ticker[data-state=ok]::before { animation-iteration-count: 1 }
   @keyframes scan { to { transform: translateX(100%) } }
-  .tk { padding: 16px 18px; border-right: 1px solid var(--rule); display: flex; flex-direction: column; gap: 2px; position: relative }
+  .tk { container-type: inline-size; padding: 16px 18px; border-right: 1px solid var(--rule); display: flex; flex-direction: column; gap: 2px; position: relative }
   .tk:last-child { border-right: 0 }
   .tk .lbl { font: 600 12px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); display: flex; align-items: center; gap: 8px; flex-wrap: wrap }
   .tk .lbl small { text-transform: none; letter-spacing: 0; font-weight: 400 }
-  .tk b { white-space: nowrap; font: 800 clamp(22px, 2.1vw, 30px)/1.15 var(--display); font-stretch: 112%; font-variant-numeric: tabular-nums }
+  .tk b { white-space: nowrap; font: 800 clamp(17px, 13cqi, 30px)/1.15 var(--display); font-stretch: 112%; font-variant-numeric: tabular-nums }
   .tk small { font-size: 13px; color: var(--ink-2) }
   .tk-main { padding-right: 190px }
   .tk-main svg { position: absolute; right: 18px; top: 50%; width: 160px; height: 44px; transform: translateY(-50%) }
-  .tk-main .line { fill: none; stroke: var(--red); stroke-width: 1.8; vector-effect: non-scaling-stroke; stroke-dasharray: 600; stroke-dashoffset: 600; transition: stroke-dashoffset 1.6s var(--ease) }
-  .tk-main .area { fill: var(--red); opacity: .1 }
+  .tk-main .line { fill: none; stroke: var(--num); stroke-width: 1.8; vector-effect: non-scaling-stroke; stroke-dasharray: 600; stroke-dashoffset: 600; transition: stroke-dashoffset 1.6s var(--ease) }
+  .tk-main .area { fill: var(--num); opacity: .1 }
   .ticker[data-state=ok] .line { stroke-dashoffset: 0 }
-  .delta.up { color: var(--red-ink) } .delta.dn { color: #2c9b62 }
+  .delta.up { color: var(--bad) } .delta.dn { color: #2c9b62 }
   .tk-src small { font-size: 12.5px; line-height: 1.45 }
   .live { width: 8px; height: 8px; border-radius: 50%; background: #2c9b62; display: inline-block; box-shadow: 0 0 0 0 rgba(44, 155, 98, .6); animation: pulse 1.8s infinite }
   .ticker[data-state=loading] .live { background: var(--ink-2) }
@@ -278,7 +278,7 @@ const pctUnit = (u: string) => u === '%';
   .snav a b { font: 600 11px var(--mono); color: var(--ink-2) }
   .snav a:hover { color: var(--ink); border-color: var(--ink) }
   .snav a.on { background: var(--ink); color: var(--paper); border-color: var(--ink) }
-  .snav a.on b { color: var(--red) }
+  .snav a.on b { color: var(--acc) }
   .out { position: sticky; top: 140px }
   @media (max-width: 1100px) { .engine { grid-template-columns: minmax(0, 1fr) minmax(0, 380px) } }
   @media (max-width: 900px) {
@@ -291,21 +291,21 @@ const pctUnit = (u: string) => u === '%';
   .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 28px }
   .sec { border: 0; margin: 0 0 34px; padding: 0; scroll-margin-top: 130px }
   .sec legend, .params summary { display: flex; align-items: baseline; gap: 12px; width: 100%; font: 800 22px/1.1 var(--display); font-stretch: 112%; padding: 0 0 12px; border-bottom: 1.5px solid var(--ink); margin-bottom: 4px }
-  .sec legend b, .params summary b { font: 600 12px var(--mono); color: var(--red-ink) }
+  .sec legend b, .params summary b { font: 600 12px var(--mono); color: var(--acc-ink) }
   .params summary { cursor: pointer; list-style: none; flex-wrap: wrap }
   .params summary::-webkit-details-marker { display: none }
   .params summary small { font: 400 13.5px var(--body); color: var(--ink-2); margin-left: auto }
   .params summary::after { content: '+'; font: 400 26px/1 var(--mono); transition: transform .3s var(--ease) }
   .params[open] summary::after { transform: rotate(45deg) }
   .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 260px); gap: 12px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--rule); font-size: 15px; position: relative }
-  .row::after { content: ''; position: absolute; left: 0; bottom: -1px; height: 1px; width: 0; background: var(--red); transition: width .5s var(--ease) }
+  .row::after { content: ''; position: absolute; left: 0; bottom: -1px; height: 1px; width: 0; background: var(--acc); transition: width .5s var(--ease) }
   .row:focus-within::after { width: 100% }
   .in, .selw { display: flex; align-items: center; border: 1px solid var(--rule); background: var(--paper-2); border-radius: 4px; transition: border-color .2s, box-shadow .2s; position: relative }
-  .in:focus-within, .selw:focus-within { border-color: var(--red); box-shadow: 0 0 0 3px color-mix(in srgb, var(--red) 18%, transparent) }
-  .in input { width: 100%; min-height: 42px; border: 0; background: none; color: inherit; font: 500 15.5px var(--mono); padding: 0 10px; text-align: right; outline: none }
-  .in input::placeholder { color: var(--red-ink); opacity: .7; font-family: var(--body); font-size: 13.5px }
-  .in em { font: 500 12px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px; white-space: nowrap }
-  .in.is-empty { border-style: dashed; border-color: color-mix(in srgb, var(--red) 55%, var(--rule)) }
+  .in:focus-within, .selw:focus-within { border-color: var(--acc); box-shadow: 0 0 0 3px color-mix(in srgb, var(--acc) 18%, transparent) }
+  .in input { flex: 1 1 auto; width: 0; min-height: 42px; border: 0; background: none; color: inherit; font: 500 15.5px var(--mono); padding: 0 10px; text-align: right; outline: none }
+  .in input::placeholder { color: var(--bad); opacity: .7; font-family: var(--body); font-size: 13.5px }
+  .in em { flex: none; font: 500 12px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px; white-space: nowrap }
+  .in.is-empty { border-style: dashed; border-color: color-mix(in srgb, var(--bad) 55%, var(--rule)) }
   .selw::after { content: ''; position: absolute; right: 12px; top: 50%; width: 7px; height: 7px; border: solid var(--ink-2); border-width: 0 1.5px 1.5px 0; transform: translateY(-70%) rotate(45deg); pointer-events: none }
   .selw select { appearance: none; width: 100%; min-height: 42px; border: 0; background: none; color: inherit; font: 500 14.5px var(--body); padding: 0 32px 0 10px; outline: none; cursor: pointer; text-overflow: ellipsis }
   .selw select option { background: var(--paper); color: var(--ink) }
@@ -317,9 +317,9 @@ const pctUnit = (u: string) => u === '%';
   .sw input { position: absolute; opacity: 0; width: 1px; height: 1px }
   .switch { display: block; flex: none; justify-self: end; width: 50px; height: 28px; border-radius: 999px; background: var(--rule); position: relative; transition: background .25s }
   .switch::after { content: ''; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--paper); box-shadow: 0 1px 3px rgba(0, 0, 0, .3); transition: transform .35s cubic-bezier(.5, 1.6, .4, 1) }
-  .sw input:checked + .switch { background: var(--red) }
+  .sw input:checked + .switch { background: var(--acc) }
   .sw input:checked + .switch::after { transform: translateX(22px) }
-  .sw input:focus-visible + .switch { outline: 2px solid var(--red); outline-offset: 3px }
+  .sw input:focus-visible + .switch { outline: 2px solid var(--acc); outline-offset: 3px }
   .sw.mini .switch { width: 40px; height: 24px } .sw.mini .switch::after { width: 18px; height: 18px } .sw.mini input:checked + .switch::after { transform: translateX(16px) }
   @media (max-width: 560px) { .row { grid-template-columns: 1fr; gap: 6px } .row.sw { grid-template-columns: 1fr auto } }
   .hint { font-size: 14px; color: var(--ink-2); margin: 12px 0 }
@@ -331,7 +331,7 @@ const pctUnit = (u: string) => u === '%';
   .sc.off { opacity: .5 }
   .sc .sw { order: 2; align-self: start }
   .sc-n { order: 1; font-weight: 600; line-height: 1.35 }
-  .sc-n code { display: block; font: 600 11.5px var(--mono); color: var(--red-ink); margin-bottom: 2px }
+  .sc-n code { display: block; font: 600 11.5px var(--mono); color: var(--acc-ink); margin-bottom: 2px }
   .sc .selw { order: 3; grid-column: 1 / -1 }
   .sc .selw + .selw { order: 4 }
   @media (min-width: 1101px) { .sc { grid-template-columns: 1fr 1fr auto } .sc-n { grid-column: 1 / 3 } .sc .selw { grid-column: auto } }
@@ -341,13 +341,13 @@ const pctUnit = (u: string) => u === '%';
   .ix h4 { font-size: 18px; margin-bottom: 6px } .ix h4 small { font: 400 13px var(--body); color: var(--ink-2) }
   .ix .row { grid-template-columns: 1fr; gap: 4px; border: 0 }
   .ix .in, .ix .selw { background: var(--paper) }
-  .ixr { display: flex; justify-content: space-between; font-size: 14px; padding: 6px 0; border-top: 1px solid var(--rule) }
+  .ixr { display: flex; flex-wrap: wrap; gap: 2px 10px; justify-content: space-between; font-size: 14px; padding: 6px 0; border-top: 1px solid var(--rule) }
   .ixr b { font: 600 14px var(--mono) }
   .ptab { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px }
   @media (max-width: 1180px) { .ptab { grid-template-columns: 1fr } }
   .prow { display: grid; grid-template-columns: minmax(0, 1fr) 150px; gap: 10px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--rule) }
   .prow .pn b { display: block; font-size: 14px; font-weight: 600 } .prow .pn small { color: var(--ink-2); font-size: 12.5px }
-  .prow.mod .pn b { color: var(--red-ink) } .prow.mod .in { border-color: var(--red) }
+  .prow.mod .pn b { color: var(--acc-ink) } .prow.mod .in { border-color: var(--acc) }
 
   /* --- özet --- */
   .total { padding: 24px; position: relative; overflow: hidden }
@@ -363,7 +363,7 @@ const pctUnit = (u: string) => u === '%';
   .tsum { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; margin: 0; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 14px }
   .tsum dt { font-size: 12.5px; color: #a9bed3 } .tsum dd { margin: 0; font: 600 15px var(--mono); font-variant-numeric: tabular-nums }
   .pill { font: 600 11.5px var(--mono); padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, .1); white-space: nowrap; letter-spacing: .02em }
-  .pill.ok { background: #2c9b62; color: #fff } .pill.bad { background: var(--red); color: #fff; animation: blink 2s infinite }
+  .pill.ok { background: #2c9b62; color: #fff } .pill.bad { background: var(--bad); color: #fff; animation: blink 2s infinite }
   @keyframes blink { 50% { opacity: .7 } }
   .kpi { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--rule); border-top: 0 }
   .kpi > div { padding: 14px 16px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); display: flex; flex-direction: column; gap: 2px; position: relative }
@@ -374,17 +374,18 @@ const pctUnit = (u: string) => u === '%';
   .ring-c { padding-right: 64px !important }
   .ring { position: absolute; right: 14px; top: 50%; width: 44px; height: 44px; transform: translateY(-50%) rotate(-90deg) }
   .ring circle { fill: none; stroke: var(--rule); stroke-width: 5 }
-  .ring .arc { stroke: var(--red); stroke-dasharray: 0 100; stroke-linecap: round; transition: stroke-dasharray .8s var(--ease) }
+  .ring .arc { stroke: var(--num); stroke-dasharray: 0 100; stroke-linecap: round; transition: stroke-dasharray .8s var(--ease) }
   .out h3 { font-size: 19px; margin: 26px 0 12px } .out h3 small { font: 400 13px var(--body); margin-left: 6px }
   .cats { display: grid; gap: 12px }
   .cat { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; font-size: 14px }
   .cat .t { grid-column: 1 / -1; grid-row: 2; height: 10px; background: var(--paper-2); position: relative; overflow: hidden }
   .cat .t i { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--ink); transition: width .8s var(--ease) }
-  .cat:first-child .t i { background: var(--red) }
+  .cat:first-child .t i { background: var(--acc) }
   .cat .cv { text-align: right; font: 500 13.5px var(--mono); white-space: nowrap }
+  @media (max-width: 420px) { .cat { grid-template-columns: 1fr } .cat .cv { text-align: left } }
   .cat .cv small { color: var(--ink-2); margin-left: 8px }
   .msg { margin: 20px 0; padding: 12px 14px; border-left: 3px solid var(--rule); background: var(--paper-2); font-size: 14px }
-  .msg.bad { border-color: var(--red) } .msg.ok { border-color: #2c9b62 }
+  .msg.bad { border-color: var(--bad) } .msg.ok { border-color: #2c9b62 }
 
   /* --- BOQ --- */
   .boqwrap { padding-top: clamp(40px, 6vw, 80px) }
@@ -392,24 +393,24 @@ const pctUnit = (u: string) => u === '%';
   .bhead h2 { font-size: clamp(32px, 4.5vw, 60px) }
   @media (max-width: 760px) { .bhead { grid-template-columns: 1fr } }
   .boq { border-top: 1.5px solid var(--ink); font-size: 14px }
-  :global(.boq .br) { display: grid; grid-template-columns: 52px minmax(0, 2.4fr) 110px 76px 130px 140px 150px 150px; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--rule); transition: background .4s }
+  :global(.boq .br) { display: grid; grid-template-columns: 48px minmax(180px, 2.4fr) 100px 70px 120px 120px 130px 150px; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--rule); transition: background .4s }
   :global(.boq .bh) { font: 600 11.5px var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--ink-2) }
   :global(.boq .n) { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap }
   :global(.boq .n small) { display: none }
-  :global(.boq .poz) { font: 600 12.5px var(--mono); color: var(--red-ink) }
+  :global(.boq .poz) { font: 600 12.5px var(--mono); color: var(--acc-ink) }
   :global(.boq .cat-h) { display: flex; justify-content: space-between; gap: 12px; padding: 18px 0 8px; font: 800 17px var(--display); font-stretch: 110%; border-bottom: 1px solid var(--ink) }
-  :global(.boq .cat-h span) { font: 600 14px var(--mono) }
+  :global(.boq .cat-h span) { font: 600 14px var(--mono); flex: none; color: var(--num) }
   :global(.boq .br.off) { opacity: .45 }
-  :global(.boq .br.chg) { background: color-mix(in srgb, var(--red) 10%, transparent) }
+  :global(.boq .br.chg) { background: color-mix(in srgb, var(--acc) 10%, transparent) }
   :global(.boq .grand) { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 20px; padding: 18px 0; border-top: 1.5px solid var(--ink); font-family: var(--mono) }
   :global(.boq .grand b) { text-align: right }
   :global(.boq .grand .big) { font: 800 22px var(--display); font-stretch: 110% }
   :global(.chip) { display: inline-block; font: 600 11px/1.3 var(--mono); padding: 3px 8px; border-radius: 999px; border: 1px solid var(--rule); white-space: nowrap; letter-spacing: .02em }
-  :global(.chip.bad) { background: var(--red); border-color: var(--red); color: #fff }
+  :global(.chip.bad) { background: var(--bad); border-color: var(--bad); color: #fff }
   :global(.chip.ok) { border-color: #2c9b62; color: #2c9b62 }
   :global(.chip.off) { opacity: .6 }
-  :global(.val-bad) { color: var(--red-ink); font-weight: 600 }
-  @media (max-width: 1000px) {
+  :global(.val-bad) { color: var(--bad); font-weight: 600 }
+  @media (max-width: 1180px) {
     :global(.boq .bh) { display: none }
     :global(.boq .br) { grid-template-columns: auto 1fr auto; gap: 4px 10px; padding: 14px 0 }
     :global(.boq .br > :nth-child(2)) { grid-column: 2 / -1; font-weight: 600 }
@@ -424,7 +425,7 @@ const pctUnit = (u: string) => u === '%';
   /* --- ekip --- */
   :global(.crew) { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px }
   :global(.crew .cw) { border: 1px solid var(--rule); padding: 16px; position: relative; overflow: hidden; background: var(--paper) }
-  :global(.crew .cw::before) { content: ''; position: absolute; left: 0; bottom: 0; height: 3px; width: var(--w, 0%); background: var(--red); transition: width 1s var(--ease) }
+  :global(.crew .cw::before) { content: ''; position: absolute; left: 0; bottom: 0; height: 3px; width: var(--w, 0%); background: var(--acc); transition: width 1s var(--ease) }
   :global(.crew .cw h4) { font-size: 15.5px; margin-bottom: 12px; min-height: 2.2em }
   :global(.crew .cw dl) { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; margin: 0; font-size: 13.5px }
   :global(.crew .cw dt) { color: var(--ink-2) } :global(.crew .cw dd) { margin: 0; font-family: var(--mono); text-align: right }
@@ -442,11 +443,18 @@ const pctUnit = (u: string) => u === '%';
   .dock small { display: block; font-size: 11.5px; color: #a9bed3 }
   .dock b { font: 800 20px/1.1 var(--display); font-stretch: 110%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; font-variant-numeric: tabular-nums }
   .dock .btn.sm { min-height: 40px; padding: 0 16px }
-  @media (max-width: 900px) { .dock { display: flex } }
+  @media (max-width: 900px) { .dock { display: flex } .disclaimer { padding-bottom: 120px } }
   @media print {
     .inputs, .snav, .ticker, .dock, .toolbar, :global(.nav), :global(footer) { display: none !important }
     .engine { grid-template-columns: 1fr }
   }
+
+  /* rakamlar tek renkte: okunurluk için */
+  .tk b, .kpi b, .cat .cv b, .ixr b { color: var(--num) }
+  .total strong { color: var(--num-bp) }
+  :global(.boq .n b), :global(.boq .grand .big), :global(.crew .cw .tot) { color: var(--num) }
+  :global(.crew .cw.sum .tot) { color: var(--num-bp) }
+  .kpi b.val-bad { color: var(--bad) }
 </style>
 
 <script>

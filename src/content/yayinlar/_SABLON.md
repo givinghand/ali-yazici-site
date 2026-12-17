@@ -4,7 +4,7 @@ title: "Makalenin tam başlığı"
 type: Makale            # Makale | Dergi yazısı | Bildiri | Tez | Teknik rapor
 venue: "Dergi veya konferans adı, cilt(sayı), sayfa"
 date: 2027-03-01
-authors: ["Ali Yazıcı", "Ortak Yazar"]
+authors: ["Ali K. Yazıcı", "Ortak Yazar"]
 abstract: "Özet metni (yayın sayfasında ve listede kullanılır)."
 doi: "10.xxxx/xxxxx"    # yoksa satırı silin
 url: "https://yayinci.com/makale"   # yoksa silin

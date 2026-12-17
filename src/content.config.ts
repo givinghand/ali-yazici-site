@@ -24,7 +24,7 @@ const yayinlar = defineCollection({
     type: z.enum(['Makale', 'Dergi yazısı', 'Bildiri', 'Tez', 'Teknik rapor']),
     venue: z.string(),            // dergi / konferans / kurum
     date: z.coerce.date(),
-    authors: z.array(z.string()).default(['Ali Yazıcı']),
+    authors: z.array(z.string()).default(['Ali K. Yazıcı']),
     abstract: z.string(),
     doi: z.string().optional(),
     url: z.string().url().optional(),

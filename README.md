@@ -10,6 +10,7 @@ Astro ile üretilen statik site: ana sayfa, hakkımda, projeler, araçlar (hesap
 | Makale / dergi yayını eklemek | `src/content/yayinlar/_SABLON.md` ile aynı şekilde; PDF'i `public/yayinlar/` içine koyun |
 | CV bilgisini güncellemek | `src/data/cv.json` (TR ve EN). Ardından `npm run cv` ile PDF'leri yeniden üretin |
 | Yeni hesap motoru eklemek | `src/pages/araclar/<ad>.astro` oluşturun, `src/data/tools.ts` içine kaydını ekleyin |
+| Firma logosu eklemek | `public/logos/<kisa-ad>.svg` (ör. `tekfen-construction.svg`, `kalyon-insaat.png`); dosya varsa şeritte baş harfler yerine logo görünür |
 | ASRS motorunun katsayıları / listeleri | `src/lib/asrs.js` (Excel'deki "Arka Hesap Kitap" sayfasının karşılığı) |
 
 GitHub web arayüzünde bir dosyayı düzenleyip kaydettiğinizde site 1–2 dakikada otomatik yeniden yayınlanır (Actions → **Yayınla**).

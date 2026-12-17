@@ -1,6 +1,6 @@
 ---
 // Çalışılan firmalar: iki ters yönlü kayan şerit.
-// Gerçek logo eklemek için public/logos/<kısa-ad>.svg (veya .png) koyun; dosya varsa otomatik kullanılır.
+// Logolar public/logos/<kısa-ad>.png (şeffaf zemin, firmaların resmi sitelerinden). Dosya yoksa monogram çizilir.
 import fs from 'node:fs';
 import { fmtMonth } from '../data/site';
 interface Props { experience: any[]; lang?: 'tr' | 'en' }
@@ -30,7 +30,7 @@ const rows = [firms, [...firms].reverse()];
       <div>
         {[0, 1].map((k) => row.map((f) => (
           <span class:list={['lt', { alt: r }]} aria-hidden={k ? 'true' : undefined} style={`--h:${f.hue}`}>
-            {f.logo ? <img src={f.logo} alt={f.name} loading="lazy" /> : <i>{f.mark}</i>}
+            {f.logo ? <span class="lp"><img src={f.logo} alt={k || r ? '' : `${f.name} logosu`} decoding="async" /></span> : <i>{f.mark}</i>}
             <span class="ln"><b>{f.name}</b><small>{r ? f.role : f.place} · {f.years}</small></span>
           </span>
         )))}

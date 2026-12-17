@@ -1,0 +1,20 @@
+---
+// Referanslar: isim, unvan, kurum. İletişim bilgileri sitede yayınlanmaz.
+import { cv } from '../data/site';
+const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
+const t = cv[lang];
+const ini = (n: string) => n.replace(/^Prof\. Dr\. /, '').split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join('');
+---
+<div class="refs">
+  {t.references.map((r: any, i: number) => (
+    <article class="ref-c rv" style={`--rd:${i * 0.08}s`}>
+      <span class="ref-av" aria-hidden="true">{ini(r.name)}</span>
+      <div>
+        <h3>{r.name}</h3>
+        <p>{r.title}</p>
+        <p class="ref-o">{r.org}</p>
+      </div>
+    </article>
+  ))}
+</div>
+<p class="muted ref-note">{t.references_note}</p>

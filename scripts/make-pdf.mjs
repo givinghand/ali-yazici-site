@@ -3,6 +3,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import { spawnSync } from 'node:child_process';
 import { chromium } from 'playwright';
 
 const root = path.resolve('dist');
@@ -26,10 +27,11 @@ for (const [lang, file] of [['tr', 'Ali_Yazici_CV_TR.pdf'], ['en', 'Ali_Yazici_C
   await page.goto(`${base}/cv/${lang}/`, { waitUntil: 'networkidle' });
   await page.evaluate(() => document.fonts.ready);
   await page.pdf({
-    path: `public/cv/${file}`, format: 'A4', printBackground: true, preferCSSPageSize: true,
-    displayHeaderFooter: true, headerTemplate: '<span></span>',
-    footerTemplate: `<div style="width:100%;font:7px Helvetica,Arial;color:#8a9199;padding:0 14mm;display:flex;justify-content:space-between"><span>Ali K. Yazıcı · ${lang === 'tr' ? 'Özgeçmiş' : 'Résumé'} · 2026</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
+    path: `public/cv/${file}`, format: 'A4', printBackground: true, preferCSSPageSize: true, tagged: true, outline: true,
   });
+  // ATS ve arama için PDF bilgileri (başlık, yazar, konu, anahtar kelimeler)
+  const r = spawnSync('python3', ['-I', 'scripts/pdf-meta.py', `public/cv/${file}`, lang], { stdio: 'inherit' });
+  if (r.status) console.warn('PDF bilgileri yazılamadı (pypdf kurulu mu?)');
   console.log('PDF:', file);
 }
 // Paylaşım görseli: animasyon tamamlandıktan sonra kahraman alanı
@@ -38,5 +40,14 @@ await og.goto(`${base}/`, { waitUntil: 'networkidle' });
 await og.waitForTimeout(11000);
 await og.screenshot({ path: 'public/og.png', clip: { x: 0, y: 0, width: 1200, height: 630 } });
 console.log('og.png');
+// Sayfa bazlı görseller: dist/og/<ad>/ -> public/og/<ad>.png
+fs.mkdirSync('public/og', { recursive: true });
+const keys = fs.existsSync('dist/og') ? fs.readdirSync('dist/og').filter((k) => fs.existsSync(`dist/og/${k}/index.html`)) : [];
+for (const k of keys) {
+  await og.goto(`${base}/og/${k}/`, { waitUntil: 'networkidle' });
+  await og.evaluate(() => document.fonts.ready);
+  await og.screenshot({ path: `public/og/${k}.png`, clip: { x: 0, y: 0, width: 1200, height: 630 } });
+}
+console.log('og/', keys.length, 'görsel');
 await browser.close();
 server.close();

@@ -6,7 +6,7 @@ import Logos from '../components/Logos.astro';
 import Certs from '../components/Certs.astro';
 import Icon from '../components/Icon.astro';
 import { getCollection } from 'astro:content';
-import { cv, fmtMonth, fmtDate } from '../data/site';
+import { cv, fmtMonth, fmtDate, slugify } from '../data/site';
 import { tools } from '../data/tools';
 
 const t = cv.tr;
@@ -88,7 +88,7 @@ const fnName: Record<string, string> = t.fns;
     <ul class="works">
       {t.experience.map((e: any, i: number) => (
         <li class="rv" style={`--rd:${i * 0.05}s`}>
-          <a href={`/projeler#p-${i}`}>
+          <a href={`/projeler/${slugify(e.org)}`}>
             <h3>{e.org}{!e.end && <span class="live" title="Halen"></span>}</h3>
             <span class="r">{e.role}</span>
             <span class="p">{e.place}</span>

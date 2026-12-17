@@ -1,0 +1,279 @@
+---
+import Base from '../../layouts/Base.astro';
+// Kamu yapım işleri fiyat farkı: F = An × B × (Pn − 1)
+// Ağırlıklı formül: Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(Yn/Yo) + b4(Kn/Ko) + b5(Gn/Go) + c(Mn/Mo)
+// İşçilik (a) için TÜFE genel, genel endeks yönteminde Yİ-ÜFE genel otomatik doldurulur; alt kalem endeksleri elle girilir.
+const rows = [
+  { id: 'a', sym: 'İ', label: 'İşçilik', src: 'TÜFE genel — otomatik', w: 0.3, auto: 'tufe' },
+  { id: 'b1', sym: 'Ç', label: 'Çimento, beton, tuğla vb. (metalik olmayan mineral)', src: 'Yİ-ÜFE alt sektör — elle', w: 0.2 },
+  { id: 'b2', sym: 'D', label: 'Demir-çelik', src: 'Yİ-ÜFE alt sektör — elle', w: 0.2 },
+  { id: 'b3', sym: 'Y', label: 'Akaryakıt / yakıt', src: 'İhale dokümanındaki endeks — elle', w: 0.1 },
+  { id: 'b4', sym: 'K', label: 'Ağaç ve mantar ürünleri', src: 'Yİ-ÜFE alt sektör — elle', w: 0.05 },
+  { id: 'b5', sym: 'G', label: 'Diğer malzemeler', src: 'Yİ-ÜFE genel — otomatik (değiştirilebilir)', w: 0.05, auto: 'yiufe' },
+  { id: 'c', sym: 'M', label: 'Makine ve ekipman', src: 'Yİ-ÜFE alt sektör — elle', w: 0.1 },
+];
+---
+<Base title="Yİ-ÜFE fiyat farkı hesaplayıcı" description="Kamu yapım işlerinde F = An × B × (Pn − 1) formülüyle fiyat farkı: TÜFE ve Yİ-ÜFE canlı olarak doldurulur, ağırlıklı ve genel endeks yöntemleri.">
+  <header class="phead wrap" style="padding-bottom:28px">
+    <p class="kicker"><a class="link" href="/araclar">Araçlar</a> · Canlı veri</p>
+    <h1 style="font-size:clamp(40px,6.5vw,88px)">Fiyat farkı hesaplayıcı.</h1>
+    <p class="lede">Kamu yapım işlerinde hakediş fiyat farkını <b>F = An × B × (Pn − 1)</b> ile hesaplar. TÜFE ve Yİ-ÜFE, TCMB verisinden otomatik gelir; ihale ve uygulama ayını seçmeniz yeterli. Sonuç ön kontrol içindir; resmî hakedişte TÜİK tabloları ve sözleşmedeki katsayılar esastır.</p>
+  </header>
+
+  <section class="wrap calc" style="padding-bottom:clamp(64px,8vw,120px)">
+    <form id="ff" class="inputs" autocomplete="off">
+      <fieldset>
+        <legend>Yöntem</legend>
+        <div class="seg" role="group" aria-label="Hesap yöntemi">
+          <button type="button" data-m="w" aria-pressed="true">Ağırlıklı formül</button>
+          <button type="button" data-m="g" aria-pressed="false">Genel endeks (Yİ-ÜFE)</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Hakediş</legend>
+        <label for="an"><span>An — fiyat farkına esas hakediş tutarı</span><span class="in"><input id="an" type="text" inputmode="decimal" value="10.000.000" /><em>TL</em></span></label>
+        <label for="b"><span>B — sabit katsayı</span><span class="in"><input id="b" type="text" inputmode="decimal" value="0,90" /><em>×</em></span></label>
+        <label for="mo"><span>Temel ay (o) — ihale tarihinin bulunduğu ay</span><span class="in sel"><select id="mo"></select></span></label>
+        <label for="mn"><span>Uygulama ayı (n) — iş programına göre işin yapıldığı ay</span><span class="in sel"><select id="mn"></select></span></label>
+      </fieldset>
+      <fieldset id="wset">
+        <legend>Ağırlıklar ve endeksler</legend>
+        <p class="note">Katsayılar ihale dokümanından girilir ve toplamı 1,00 olmalıdır. Otomatik dolan endeksleri değiştirebilirsiniz.</p>
+        <div class="wt" role="table" aria-label="Katsayı ve endeks tablosu">
+          <div class="wh" role="row"><span role="columnheader">Kalem</span><span role="columnheader">Katsayı</span><span role="columnheader">Temel (o)</span><span role="columnheader">Güncel (n)</span></div>
+          {rows.map((r) => (
+            <div class="wr" role="row" data-id={r.id} data-auto={r.auto}>
+              <span role="cell" class="wl"><b>{r.id}</b> {r.label}<small>{r.sym}o / {r.sym}n · {r.src}</small></span>
+              <span role="cell" class="in"><input aria-label={`${r.id} katsayısı`} class="w" type="text" inputmode="decimal" value={String(r.w).replace('.', ',')} /></span>
+              <span role="cell" class="in"><input aria-label={`${r.sym}o`} class="io" type="text" inputmode="decimal" value="100" /></span>
+              <span role="cell" class="in"><input aria-label={`${r.sym}n`} class="inn" type="text" inputmode="decimal" value="100" /></span>
+            </div>
+          ))}
+          <div class="wsum"><span>Katsayı toplamı</span><b id="wsum">—</b></div>
+        </div>
+      </fieldset>
+      <p class="note">Endeks serileri TCMB'nin yayımladığı aylık % değişimlerden zincirlenir; oranlar resmî TÜİK tablosuyla son basamaklarda küçük fark gösterebilir. Girdileriniz bu tarayıcıda saklanır.</p>
+      <button class="btn" type="button" id="reset">Varsayılanlara dön</button>
+    </form>
+
+    <div class="out" aria-live="polite">
+      <div class="total bp">
+        <span id="o-lbl">Fiyat farkı (F)</span>
+        <strong id="o-f">—</strong>
+        <div class="sub2"><div><small>Pn</small><b id="o-pn">—</b></div><div><small>Değişim</small><b id="o-pct">—</b></div><div><small>An × B</small><b id="o-ab">—</b></div></div>
+      </div>
+      <p id="o-msg" class="msg"></p>
+      <h3>Pn bileşenleri <small class="muted">katsayı × endeks oranı</small></h3>
+      <div id="bars" class="bars"></div>
+      <h3>Endeks değişimi <small class="muted">temel aydan uygulama ayına</small></h3>
+      <div class="qty">
+        <div><b id="q-t">—</b><span>TÜFE</span></div>
+        <div><b id="q-y">—</b><span>Yİ-ÜFE</span></div>
+        <div><b id="q-m">—</b><span>ay arası</span></div>
+      </div>
+      <p class="src dim" id="src"></p>
+      <button class="btn red" type="button" id="copy" style="margin-top:24px">Özeti kopyala</button>
+      <span id="copied" class="dim" style="margin-left:12px"></span>
+      <details class="how">
+        <summary>Formül ve kurallar</summary>
+        <ul>
+          <li><b>F = An × B × (Pn − 1)</b>. B = 0,90: hakedişin %90'ı için fiyat farkı hesaplanır, %10'luk yüklenici kârına fiyat farkı verilmez.</li>
+          <li><b>Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(Yn/Yo) + b4(Kn/Ko) + b5(Gn/Go) + c(Mn/Mo)</b>. Katsayıları idare ihale dokümanında belirler; toplamı 1'dir ve uygulamada değiştirilemez.</li>
+          <li>İşçilik için TÜİK TÜFE (2003=100) genel endeksi; malzeme ve makine için Yİ-ÜFE endeksleri kullanılır. Genel endeks yönteminde Pn = Yİ-ÜFEn / Yİ-ÜFEo.</li>
+          <li>Temel endeks ihale tarihinin bulunduğu ayın, güncel endeks iş programına göre işin yapılması gereken ayın endeksidir.</li>
+          <li>Pn < 1 ise fiyat farkı negatiftir ve hakedişten kesilir; bu durumda An'dan avans düşülmez.</li>
+          <li>Yüklenici kusuruyla gecikmede, programdaki ay ile fiilen yapılan ayın endekslerinden düşük olanı esas alınır.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .calc { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: start }
+  @media (max-width: 1000px) { .calc { grid-template-columns: 1fr } }
+  .out { position: sticky; top: 92px }
+  @media (max-width: 1000px) { .out { position: static } }
+  fieldset { border: 0; border-top: 1.5px solid var(--ink); margin: 0 0 24px; padding: 14px 0 0; min-width: 0 }
+  legend { font: 800 18px/1 var(--display); padding: 0 12px 0 0 }
+  label { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 15px }
+  @media (max-width: 460px) { label { grid-template-columns: 1fr } }
+  .in { display: flex; align-items: center; min-width: 0; border: 1px solid var(--rule); background: var(--paper-2); border-radius: 4px; transition: border-color .2s }
+  .in:focus-within { border-color: var(--acc) }
+  .in input, .in select { flex: 1 1 auto; width: 0; min-height: 44px; border: 0; background: none; color: var(--num); font: 500 15.5px var(--mono); padding: 0 10px; text-align: right; outline: none }
+  .in select { text-align: left; color: inherit; cursor: pointer }
+  .in select option { background: var(--paper); color: var(--ink) }
+  .in em { flex: none; font: 500 12.5px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px }
+  .in.bad { border-color: var(--bad) }
+  .seg { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 6px }
+  .seg button { min-height: 44px; padding: 0 14px; border: 1px solid var(--rule); background: none; color: inherit; border-radius: 999px; font: 500 14.5px var(--body); cursor: pointer }
+  .seg button[aria-pressed=true] { background: var(--ink); color: var(--paper); border-color: var(--ink) }
+  .note { font-size: 14px; color: var(--ink-2); margin: 8px 0 14px }
+  .wt { display: grid; gap: 0 }
+  .wh, .wr { display: grid; grid-template-columns: minmax(0, 1fr) 82px 96px 96px; gap: 8px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--rule) }
+  .wh span { font: 500 12px var(--mono); color: var(--ink-2); text-transform: uppercase; letter-spacing: .04em }
+  .wh span:not(:first-child) { text-align: right }
+  .wl { font-size: 14.5px; line-height: 1.3 }
+  .wl b { font-family: var(--mono); color: var(--acc-ink); margin-right: 4px }
+  .wl small { display: block; font: 500 11.5px var(--mono); color: var(--ink-2); margin-top: 3px }
+  .wr .in input { font-size: 14.5px; padding: 0 8px }
+  .wr[data-auto] .io, .wr[data-auto] .inn { color: var(--acc-ink) }
+  .wsum { display: flex; justify-content: space-between; padding: 12px 0; font-weight: 600 }
+  .wsum b { font: 600 16px var(--mono); color: var(--num) }
+  .wsum b.bad { color: var(--bad) }
+  @media (max-width: 560px) {
+    .wh { display: none }
+    .wr { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 8px }
+    .wl { grid-column: 1 / -1 }
+    .wr .in { position: relative; padding-top: 14px }
+    .wr .in::before { position: absolute; left: 8px; top: 3px; font: 500 10.5px var(--mono); color: var(--ink-2) }
+    .wr .in:nth-child(2)::before { content: 'katsayı' } .wr .in:nth-child(3)::before { content: 'temel (o)' } .wr .in:nth-child(4)::before { content: 'güncel (n)' }
+  }
+  #wset[hidden] { display: none }
+  .total { padding: 28px; border-radius: 2px }
+  .total > span { color: #a9bed3; font-size: 15px }
+  .total strong { display: block; font: 800 clamp(36px, 5vw, 64px)/1.05 var(--display); font-stretch: 115%; margin: 8px 0 22px; letter-spacing: -.02em; word-break: break-word; color: var(--num-bp) }
+  .total strong.neg { color: #ff8a8a }
+  .sub2 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 16px }
+  .sub2 small { display: block; color: #a9bed3; font-size: 13px }
+  .sub2 b { font: 600 16px var(--mono); word-break: break-word }
+  @media (max-width: 520px) { .sub2 { grid-template-columns: 1fr } }
+  .msg { margin: 14px 0 0; font-size: 15px }
+  .msg.bad { color: var(--bad) }
+  .msg.warn { color: var(--num); font-size: 14px }
+  .out h3 { font-size: 20px; margin: 30px 0 12px }
+  .out h3 small { font: 400 14px var(--body); margin-left: 6px }
+  .qty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--rule) }
+  .qty div { container-type: inline-size; padding: 16px; border-right: 1px solid var(--rule) }
+  .qty div:last-child { border-right: 0 }
+  .qty b { display: block; font: 800 clamp(16px, 17cqi, 30px)/1.1 var(--display); font-stretch: 112%; color: var(--num) }
+  .qty span { color: var(--ink-2); font-size: 14px }
+  .src { font-size: 13px; margin-top: 12px }
+  :global(.bars) { display: grid; gap: 10px }
+  :global(.bars .r) { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 2fr) 120px; gap: 14px; align-items: center; font-size: 15px }
+  :global(.bars .t) { height: 14px; background: var(--paper-2); position: relative; overflow: hidden }
+  :global(.bars .t i) { position: absolute; inset: 0 auto 0 0; background: var(--acc); transition: width .6s var(--ease) }
+  :global(.bars .r > span:first-child) { min-width: 0; overflow-wrap: anywhere }
+  :global(.bars .v) { font: 500 14px var(--mono); text-align: right; white-space: nowrap; color: var(--num) }
+  @media (max-width: 560px) { :global(.bars .r) { grid-template-columns: 1fr auto } :global(.bars .t) { grid-column: 1 / -1; grid-row: 2 } }
+  .how { margin-top: 28px; border-top: 1px solid var(--rule); padding-top: 14px }
+  .how summary { cursor: pointer; font-weight: 600 }
+  .how ul { margin: 12px 0 0; padding-left: 18px; display: grid; gap: 8px; font-size: 14.5px; color: var(--ink-2) }
+</style>
+
+<script>
+  const KEY = 'fiyat-farki:v1';
+  const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+  type Serie = [string, number, number, number][];
+  let tufe = new Map<string, number>(), yiufe = new Map<string, number>(), meta = '';
+  let mode: 'w' | 'g' = 'w';
+
+  const num = (s: string) => { const t = String(s).trim().replace(/\s/g, ''); if (!t) return NaN; return Number(t.includes(',') ? t.replace(/\./g, '').replace(',', '.') : /^\d{1,3}(\.\d{3})+$/.test(t) ? t.replace(/\./g, '') : t); };
+  const tl = (v: number) => v.toLocaleString('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 2 });
+  const fx = (v: number, d = 6) => v.toLocaleString('tr-TR', { minimumFractionDigits: d, maximumFractionDigits: d });
+  const ayAd = (k: string) => { const [y, m] = k.split('-').map(Number); return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString('tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' }); };
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+
+  function save() {
+    const s: any = { mode, an: $<HTMLInputElement>('an').value, b: $<HTMLInputElement>('b').value, mo: $<HTMLSelectElement>('mo').value, mn: $<HTMLSelectElement>('mn').value, rows: {} };
+    document.querySelectorAll<HTMLElement>('.wr').forEach((r) => { s.rows[r.dataset.id!] = [...r.querySelectorAll('input')].map((i) => i.value); });
+    try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {}
+  }
+  function autofill() {
+    const mo = $<HTMLSelectElement>('mo').value, mn = $<HTMLSelectElement>('mn').value;
+    document.querySelectorAll<HTMLElement>('.wr[data-auto]').forEach((r) => {
+      const m = r.dataset.auto === 'tufe' ? tufe : yiufe;
+      const [io, inn] = [r.querySelector<HTMLInputElement>('.io')!, r.querySelector<HTMLInputElement>('.inn')!];
+      if (m.has(mo)) io.value = fx(m.get(mo)!, 4);
+      if (m.has(mn)) inn.value = fx(m.get(mn)!, 4);
+    });
+  }
+  function calc() {
+    const an = num($<HTMLInputElement>('an').value), B = num($<HTMLInputElement>('b').value);
+    const mo = $<HTMLSelectElement>('mo').value, mn = $<HTMLSelectElement>('mn').value;
+    $('an').parentElement!.classList.toggle('bad', !(an >= 0));
+    $('b').parentElement!.classList.toggle('bad', !(B > 0 && B <= 1));
+    let pn = NaN, parts: [string, number][] = [], msg = '', bad = false;
+    if (mode === 'g') {
+      const o = yiufe.get(mo), n = yiufe.get(mn);
+      if (o && n) { pn = n / o; parts = [['Yİ-ÜFE genel', pn]]; }
+      else { msg = 'Seçilen ay için Yİ-ÜFE verisi yok.'; bad = true; }
+    } else {
+      let sum = 0; pn = 0; let empty = 0;
+      document.querySelectorAll<HTMLElement>('.wr').forEach((r) => {
+        const [w, io, inn] = [...r.querySelectorAll('input')].map((i) => num(i.value));
+        sum += w || 0;
+        const ok = w >= 0 && io > 0 && inn > 0;
+        r.querySelectorAll('.in').forEach((c, i) => c.classList.toggle('bad', i === 0 ? !(w >= 0) : !(i === 1 ? io > 0 : inn > 0)));
+        if (!ok) { pn = NaN; return; }
+        if (!r.dataset.auto && w > 0 && io === 100 && inn === 100) empty++;
+        const v = w * (inn / io); pn += v;
+        if (w > 0) parts.push([`${r.dataset.id} · ${r.querySelector('.wl')!.childNodes[1]?.textContent?.trim() || ''}`, v]);
+      });
+      const sEl = $('wsum'); sEl.textContent = fx(sum, 2); sEl.classList.toggle('bad', Math.abs(sum - 1) > 1e-9);
+      if (empty) msg = `${empty} kalemin endeksi henüz girilmedi (100 / 100); bu kalemlerde oran 1 kabul edildi. TÜİK Yİ-ÜFE alt sektör tablosundan girin.`;
+      if (Math.abs(sum - 1) > 1e-9) { msg = `Katsayı toplamı ${fx(sum, 2)}; 1,00 olmalı.`; bad = true; }
+    }
+    if (mo > mn) { msg = 'Uygulama ayı temel aydan önce olamaz.'; bad = true; }
+    const f = an * B * (pn - 1);
+    const okAll = isFinite(f) && !bad;
+    const fEl = $('o-f');
+    fEl.textContent = okAll ? tl(f) : '—';
+    fEl.classList.toggle('neg', okAll && f < 0);
+    $('o-lbl').textContent = okAll && f < 0 ? 'Negatif fiyat farkı (hakedişten kesilir)' : 'Fiyat farkı (F)';
+    $('o-pn').textContent = isFinite(pn) ? fx(pn) : '—';
+    $('o-pct').textContent = isFinite(pn) ? `%${fx((pn - 1) * 100, 2)}` : '—';
+    $('o-ab').textContent = isFinite(an * B) ? tl(an * B) : '—';
+    const m = $('o-msg'); m.textContent = (okAll && msg ? `${f >= 0 ? 'Ödenecek' : 'Kesilecek'} tutar hesaplandı. ` : '') + (msg || (okAll ? `${ayAd(mo)} → ${ayAd(mn)} arasında ${f >= 0 ? 'yükleniciye ödenecek' : 'hakedişten kesilecek'} tutar.` : '')); m.classList.toggle('bad', bad); m.classList.toggle('warn', !bad && !!msg);
+    const max = Math.max(...parts.map((p) => p[1]), 0.0001);
+    $('bars').innerHTML = parts.map(([l, v]) => `<div class="r"><span>${l}</span><span class="t"><i style="width:${(v / max) * 100}%"></i></span><span class="v">${fx(v, 6)}</span></div>`).join('');
+    const ch = (mp: Map<string, number>) => (mp.get(mo) && mp.get(mn) ? `%${fx((mp.get(mn)! / mp.get(mo)! - 1) * 100, 1)}` : '—');
+    $('q-t').textContent = ch(tufe); $('q-y').textContent = ch(yiufe);
+    const [y1, m1] = mo.split('-').map(Number), [y2, m2] = mn.split('-').map(Number);
+    $('q-m').textContent = String((y2 - y1) * 12 + m2 - m1);
+    save();
+    return { an, B, pn, f, mo, mn, okAll };
+  }
+  function setMode(m: 'w' | 'g') {
+    mode = m;
+    document.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.m === m)));
+    $('wset').hidden = m === 'g';
+  }
+
+  async function init() {
+    const form = document.getElementById('ff'); if (!form || form.dataset.on) return; form.dataset.on = '1';
+    form.addEventListener('submit', (e) => e.preventDefault());
+    try {
+      const d = await (await fetch(`${BASE}data/piyasa.json`, { cache: 'no-cache' })).json();
+      tufe = new Map((d.tufe?.seri as Serie || []).map((r) => [r[0], r[1]]));
+      yiufe = new Map((d.yiufe?.seri as Serie || []).map((r) => [r[0], r[1]]));
+      meta = `Kaynak: ${d.yiufe?.kaynak || 'TCMB / TÜİK'} · son veri ${ayAd([...yiufe.keys()].at(-1) || '')}`;
+    } catch { meta = 'Endeks verisi yüklenemedi; değerleri elle girin.'; }
+    $('src').textContent = meta;
+    const months = [...yiufe.keys()].filter((k) => tufe.has(k));
+    const opts = months.slice().reverse().map((k) => `<option value="${k}">${ayAd(k)}</option>`).join('');
+    const mo = $<HTMLSelectElement>('mo'), mn = $<HTMLSelectElement>('mn');
+    mo.innerHTML = opts; mn.innerHTML = opts;
+    const last = months.at(-1) || '';
+    mn.value = last; mo.value = months[Math.max(0, months.length - 13)] || last;
+    let saved: any = null; try { saved = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch {}
+    if (saved) {
+      setMode(saved.mode || 'w');
+      $<HTMLInputElement>('an').value = saved.an ?? ''; $<HTMLInputElement>('b').value = saved.b ?? '0,90';
+      if (months.includes(saved.mo)) mo.value = saved.mo; if (months.includes(saved.mn)) mn.value = saved.mn;
+      document.querySelectorAll<HTMLElement>('.wr').forEach((r) => { const v = saved.rows?.[r.dataset.id!]; if (v) r.querySelectorAll('input').forEach((i, k) => { if (v[k] != null) i.value = v[k]; }); });
+    }
+    autofill(); calc();
+    form.addEventListener('input', (e) => { if ((e.target as HTMLElement).tagName === 'SELECT') autofill(); calc(); });
+    form.addEventListener('change', (e) => { if ((e.target as HTMLElement).tagName === 'SELECT') { autofill(); calc(); } });
+    document.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.addEventListener('click', () => { setMode(b.dataset.m as any); calc(); }));
+    $('reset').addEventListener('click', () => { try { localStorage.removeItem(KEY); } catch {} location.reload(); });
+    $('copy').addEventListener('click', async () => {
+      const r = calc();
+      const txt = [`Fiyat farkı (${mode === 'g' ? 'genel endeks' : 'ağırlıklı formül'})`, `Temel ay: ${ayAd(r.mo)} · Uygulama ayı: ${ayAd(r.mn)}`, `An: ${tl(r.an)} · B: ${fx(r.B, 2)}`, `Pn: ${fx(r.pn)}`, `F = An × B × (Pn − 1) = ${r.okAll ? tl(r.f) : '—'}`].join('\n');
+      try { await navigator.clipboard.writeText(txt); $('copied').textContent = 'Kopyalandı'; } catch { $('copied').textContent = 'Kopyalanamadı'; }
+      setTimeout(() => ($('copied').textContent = ''), 2000);
+    });
+  }
+  document.addEventListener('astro:page-load', init);
+</script>

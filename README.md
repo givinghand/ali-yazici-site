@@ -1,4 +1,4 @@
-# Ali Yazıcı — kişisel site
+# Ali K. Yazıcı — kişisel site
 
 Astro ile üretilen statik site: ana sayfa, hakkımda, projeler, araçlar (hesap motorları), yazılar (blog), yayınlar ve İngilizce profil. Sunucu, veritabanı ya da yönetim paneli yoktur; site yalnızca HTML/CSS/JS dosyalarından oluşur ve **GitHub Pages** üzerinde yayınlanır.
 
@@ -37,10 +37,15 @@ npm install          # ilk kurulum
 npm run dev          # http://localhost:4321 adresinde canlı önizleme
 npm run build        # dist/ klasörüne üretim çıktısı
 npm run market       # piyasa verisini (kur, TÜFE, Yİ-ÜFE) yeniden çek
-npm run cv           # CV PDF'leri (public/cv/) ve paylaşım görselini (public/og.png) yeniden üretir
+npm run cv           # ATS uyumlu CV PDF'leri (public/cv/), og.png ve sayfa bazlı paylaşım görsellerini (public/og/) üretir
 ```
 
-`npm run cv` için Playwright gerekir: `npm i -D playwright && npx playwright install chromium`.
+`npm run cv` için Playwright ve PDF bilgileri için Python `pypdf` gerekir: `npm i -D playwright && npx playwright install chromium`, `pip install pypdf`.
+
+- **CV:** Tek tip, tek sütunlu, ATS / yapay zekâ uyumlu. Kaynak: `src/pages/cv/[lang].astro`; veriler `cv.json`'dan. PDF'e başlık, yazar ve anahtar kelime bilgisi `scripts/pdf-meta.py` ile yazılır. CV'deki site adresi `src/data/site.ts` → `PUBLIC_SITE`.
+- **Proje dosyaları:** `/projeler/<firma>` ve `/en/projects/<firma>` her deneyimden otomatik üretilir. Bir deneyime `"case": { "challenge": "…", "approach": "…", "result": "…", "lesson": "…" }` eklenirse ayrı bölümler olarak görünür.
+- **Paylaşım görselleri:** Liste `src/data/og.ts`. Yeni yazı ya da sayfa ekledikten sonra `npm run cv` çalıştırıp `public/og/` klasörünü commit edin.
+- **Fontlar:** `src/assets/fonts/` altında yerel kopya; Google'a istek gitmez.
 
 ## Yayın: GitHub Pages
 
@@ -48,6 +53,8 @@ npm run cv           # CV PDF'leri (public/cv/) ve paylaşım görselini (public
 - Site şimdilik `https://<kullanıcı>.github.io/<depo>/` adresindedir. Alt dizin (taban yolu) iş akışında otomatik ayarlanır (`BASE_PATH`) ve `scripts/base-path.mjs` bağlantıları buna göre düzeltir.
 
 ### Kendi alan adını bağlamak (kalan tek adım)
+
+Alan adı alınınca ayrıca `src/data/site.ts` içindeki `PUBLIC_SITE` değerini güncelleyip `npm run cv` çalıştırın.
 
 1. Settings → Pages → **Custom domain**: `aliyazici.com` (veya aldığınız alan adı) → Save.
 2. Alan adı sağlayıcınızın DNS paneline:

@@ -2,12 +2,10 @@
 // Çalışılan firmalar: iki ters yönlü kayan şerit.
 // Logolar public/logos/<kısa-ad>.png (şeffaf zemin, firmaların resmi sitelerinden). Dosya yoksa monogram çizilir.
 import fs from 'node:fs';
-import { fmtMonth } from '../data/site';
+import { fmtMonth, slugify as slug } from '../data/site';
 interface Props { experience: any[]; lang?: 'tr' | 'en' }
 const { experience, lang = 'tr' } = Astro.props;
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
-const tr: Record<string, string> = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', Ç: 'c', Ğ: 'g', İ: 'i', Ö: 'o', Ş: 's', Ü: 'u' };
-const slug = (s: string) => s.replace(/[çğıöşüÇĞİÖŞÜ]/g, (c) => tr[c]).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const mark = (s: string) => {
   const w = s.split(/\s+/);
   if (/^[A-ZÇĞİÖŞÜ]{2,4}$/.test(w[0])) return w[0].slice(0, 4);

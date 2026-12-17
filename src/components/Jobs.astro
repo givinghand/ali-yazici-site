@@ -1,5 +1,5 @@
 ---
-import { cv, fmtMonth, months } from '../data/site';
+import { cv, fmtMonth, months, slugify } from '../data/site';
 const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
 const t = cv[lang];
 const country = (c: string) => (cv.countries as any)[c][lang];
@@ -20,6 +20,7 @@ const mo = lang === 'tr' ? 'ay' : 'mo';
       <p class="txt">{e.text}</p>
       <ul class="det">{e.details.map((d: string) => <li>{d}</li>)}</ul>
       <ul class="chips">{e.tags.map((g: string) => <li>{g}</li>)}</ul>
+      <a class="case-link" href={`${lang === 'tr' ? '/projeler' : '/en/projects'}/${slugify(e.org)}`}>{lang === 'tr' ? 'Proje dosyasını aç' : 'Open case file'} <span class="ar">→</span></a>
     </div>
   </article>
 ))}

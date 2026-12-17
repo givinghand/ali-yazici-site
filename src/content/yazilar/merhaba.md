@@ -18,4 +18,4 @@ Bu site, o sorunun etrafında biriken çalışmaların adresi olacak.
 
 ## Sıradaki adımlar
 
-Hakediş ve fiyat farkı hesaplayıcısı ile iş programından nakit akışı ve S-eğrisi üreten araç geliştirme aşamasında. Yeni yazılardan haberdar olmak için [RSS akışını](/rss.xml) takip edebilir ya da doğrudan [e-posta](mailto:akyaz0261@gmail.com) ile ulaşabilirsiniz.
+[Fiyat farkı hesaplayıcısı](/araclar/fiyat-farki) ve [ASRS hesap motoru](/araclar/asrs-anahtar-teslim) yayında; iş programından nakit akışı ve S-eğrisi üreten araç geliştirme aşamasında. Yeni yazılardan haberdar olmak için [RSS akışını](/rss.xml) takip edebilir ya da doğrudan [e-posta](mailto:akyaz0261@gmail.com) ile ulaşabilirsiniz.

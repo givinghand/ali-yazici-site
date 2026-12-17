@@ -131,6 +131,26 @@ function filters() {
   });
 }
 
+// Tema: sistem → elle seçim (localStorage). Sayfa geçişlerinde korunur.
+const themeKey = 'ay-theme';
+const curTheme = () => document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+function applyTheme(doc: Document = document) {
+  try { const v = localStorage.getItem(themeKey); if (v) doc.documentElement.dataset.theme = v; } catch {}
+}
+document.addEventListener('astro:after-swap', () => applyTheme());
+function themeBtn() {
+  document.querySelectorAll<HTMLButtonElement>('.nav .theme').forEach((b) => {
+    const sync = () => b.setAttribute('aria-pressed', String(curTheme() === 'dark'));
+    sync();
+    b.onclick = () => {
+      const next = curTheme() === 'dark' ? 'light' : 'dark';
+      const go = () => { document.documentElement.dataset.theme = next; try { localStorage.setItem(themeKey, next); } catch {} sync(); };
+      const d = document as any;
+      if (d.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.startViewTransition(go); else go();
+    };
+  });
+}
+
 function init() {
   cleanups.forEach((c) => c()); cleanups = [];
   document.documentElement.classList.add('js');
@@ -138,7 +158,7 @@ function init() {
   if (cv) cleanups.push(hero(cv));
   intro(); cursor();
   cleanups.push(split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
-  nav(); reveal(); typer(); progress(); magnetic(); spy(); filters();
+  themeBtn(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters();
 }
 
 document.addEventListener('astro:page-load', init);

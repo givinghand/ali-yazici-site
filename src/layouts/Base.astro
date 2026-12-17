@@ -1,10 +1,15 @@
 ---
+import fs from 'node:fs';
 import { ClientRouter } from 'astro:transitions';
+import { ogKey } from '../data/og';
+import '../styles/fonts.css';
 import '../styles/global.css';
+import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
+import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
 import { cv, EMAIL, LINKEDIN } from '../data/site';
 
 interface Props { title?: string; description?: string; lang?: 'tr' | 'en'; image?: string; type?: string; darkTop?: boolean }
-const { title, description, lang = 'tr', image = '/og.png', type = 'website', darkTop = false } = Astro.props;
+const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false } = Astro.props;
 const t = cv[lang];
 const fullTitle = title ? `${title} — Ali K. Yazıcı` : `Ali K. Yazıcı — ${t.title}`;
 const desc = description || t.tagline;
@@ -17,6 +22,9 @@ const links = lang === 'tr'
   : [['/en', 'Profile'], ['/en#experience', 'Experience'], ['/en#education', 'Education'], ['/en#contact', 'Contact']];
 const cur = (h: string) => (h === '/' ? path === '/' : path === h || path.startsWith(h + '/'));
 const year = new Date().getFullYear();
+// Sayfaya özel paylaşım görseli varsa onu, yoksa genel görseli kullan
+const ogAuto = `/og/${ogKey(path)}.png`;
+const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
 ---
 <!DOCTYPE html>
 <html lang={lang}>
@@ -24,7 +32,7 @@ const year = new Date().getFullYear();
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
-  <meta name="claude:search" content="Bir inşaat mühendisinin kişisel kurumsal sitesi: animasyonlu pafta çizimiyle yükselen bina, kariyer zaman çizelgesi, projeler, maliyet hesaplama araçları, blog yazıları ve yayın arşivi. Mavi pafta bantları, kâğıt beyazı zemin ve kırmızı vurgu." />
+  <meta name="claude:search" content="Bir inşaat mühendisinin kişisel kurumsal sitesi: animasyonlu pafta çizimiyle yükselen bina, kariyer zaman çizelgesi, projeler, maliyet hesaplama araçları, blog yazıları ve yayın arşivi. Mavi pafta bantları, kâğıt beyazı zemin, teal vurgu ve turuncu rakamlar." />
   <meta name="description" content={desc} />
   <meta name="author" content="Ali K. Yazıcı" />
   <meta name="theme-color" content="#0e2c4a" />
@@ -41,15 +49,20 @@ const year = new Date().getFullYear();
   <meta property="og:locale" content={lang === 'tr' ? 'tr_TR' : 'en_US'} />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" />
+  <link rel="preload" href={archivoUrl} as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context': 'https://schema.org', '@type': 'Person', name: 'Ali K. Yazıcı', jobTitle: t.title, url: abs('/'),
     email: `mailto:${EMAIL}`, address: { '@type': 'PostalAddress', addressLocality: 'İzmir', addressCountry: 'TR' },
     alumniOf: cv.tr.education.map((e: any) => ({ '@type': 'CollegeOrUniversity', name: e.school })),
     sameAs: [LINKEDIN].filter(Boolean),
+    worksFor: t.experience.filter((e: any) => !e.end).map((e: any) => ({ '@type': 'Organization', name: e.org })),
+    hasOccupation: { '@type': 'Occupation', name: t.title, occupationLocation: { '@type': 'Country', name: 'Türkiye' } },
+    knowsAbout: t.skills.flatMap((g: any) => g.items).slice(0, 30),
+    knowsLanguage: t.languages.map((l: any) => l.name),
+    hasCredential: t.certifications.filter((c: any) => !/aday|candidate/i.test(c.name)).map((c: any) => ({ '@type': 'EducationalOccupationalCredential', name: c.name, recognizedBy: c.issuer ? { '@type': 'Organization', name: c.issuer } : undefined })),
   })} />
+  <script is:inline>try{var th=localStorage.getItem('ay-theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
   <script is:inline>try{if(!sessionStorage.getItem('ay-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-go')}catch(e){}</script>
   <ClientRouter />
   <slot name="head" />
@@ -74,6 +87,9 @@ const year = new Date().getFullYear();
         {links.map(([h, l], i) => <li style={`--i:${i}`}><a href={h} aria-current={cur(h) ? 'page' : undefined}><small>{String(i + 1).padStart(2, '0')}</small>{l}</a></li>)}
         <li class="m-foot" style={`--i:${links.length}`}><a href={`mailto:${EMAIL}`}>{EMAIL}</a><a href={lang === 'tr' ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf'}>{lang === 'tr' ? 'CV (PDF) ↓' : 'Résumé (PDF) ↓'}</a></li>
       </ul>
+      <button class="theme" type="button" aria-label={lang === 'tr' ? 'Açık/koyu tema' : 'Light/dark theme'} title={lang === 'tr' ? 'Tema' : 'Theme'}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path class="ray" d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></svg>
+      </button>
       <a class="lang" href={lang === 'tr' ? '/en' : '/'} hreflang={lang === 'tr' ? 'en' : 'tr'}>{lang === 'tr' ? 'EN' : 'TR'}</a>
     </div>
   </header>

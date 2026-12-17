@@ -1,0 +1,38 @@
+---
+// Paylaşım görseli şablonu (yalnızca üretim aracı içindir; site haritasında yok, indekslenmez).
+import '../../styles/fonts.css';
+import { ogCards } from '../../data/og';
+export async function getStaticPaths() { return (await ogCards()).map((c) => ({ params: { key: c.key }, props: { c } })); }
+const { c } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang={c.lang}>
+<head><meta charset="utf-8" /><meta name="robots" content="noindex" /><title>{c.title}</title>
+<style>
+  * { margin: 0; box-sizing: border-box }
+  body { width: 1200px; height: 630px; overflow: hidden; background: #0e2c4a }
+  .card { position: relative; width: 1200px; height: 630px; padding: 64px 72px; color: #eaf2fb; font-family: Inter, sans-serif;
+    background-color: #0e2c4a; background-image: linear-gradient(rgba(180,210,240,.09) 1px, transparent 1px), linear-gradient(90deg, rgba(180,210,240,.09) 1px, transparent 1px); background-size: 30px 30px }
+  .top { display: flex; align-items: center; gap: 16px; font-size: 22px }
+  .mk { background: #0b7d76; color: #fff; font: 900 22px/1 Archivo, sans-serif; padding: 12px 12px; letter-spacing: -.02em }
+  .nm { font: 800 26px Archivo, sans-serif; font-variation-settings: 'wdth' 112 }
+  .ro { color: #9fb6cc }
+  .k { margin-top: 64px; font: 500 22px 'JetBrains Mono', monospace; color: #5fe0d3 }
+  h1 { margin-top: 18px; font: 800 66px/1.03 Archivo, sans-serif; font-variation-settings: 'wdth' 118; letter-spacing: -.015em; max-width: 880px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden }
+  .s { margin-top: 22px; font-size: 25px; line-height: 1.35; color: #c9d8e8; max-width: 800px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
+  .u { position: absolute; left: 72px; bottom: 48px; font: 500 20px 'JetBrains Mono', monospace; color: #ffa877 }
+  .b { position: absolute; right: 64px; bottom: 40px; width: 200px; height: 260px; fill: none; stroke: #5fe0d3; stroke-width: 2.5; opacity: .55 }
+  .b .d { stroke: #ffa877; stroke-width: 3; opacity: .7 }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="top"><span class="mk">AKY</span><span class="nm">Ali K. Yazıcı</span><span class="ro">{c.lang === 'tr' ? 'İnşaat Mühendisi' : 'Civil Engineer'}</span></div>
+    <p class="k">{c.kicker}</p>
+    <h1>{c.title}</h1>
+    <p class="s">{c.sub}</p>
+    <p class="u">{c.lang === 'tr' ? 'İzmir · Türkiye' : 'İzmir · Türkiye'}</p>
+    <svg class="b" viewBox="0 0 200 260" aria-hidden="true"><path d="M20 250V90h60v160M80 250V40h60v210M140 250V120h40v130M10 250h180" /><path class="d" d="M30 110h40M30 140h40M30 170h40M30 200h40M90 60h40M90 90h40M90 120h40M90 150h40M90 180h40M90 210h40M150 140h20M150 170h20M150 200h20" /></svg>
+  </div>
+</body>
+</html>

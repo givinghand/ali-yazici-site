@@ -109,7 +109,7 @@
         "role": "Teklif ve İhale Mühendisi",
         "start": "2024-05",
         "end": null,
-        "text": "Kamu ve özel sektörün yüksek bütçeli altyapı ve üstyapı ihaleleri için maliyet analizi, birim fiyat araştırması ve metraj. Taşeron ve tedarikçi tekliflerini teknik şartnamelere göre derleyerek ihale dosyaları hazırladı; risk analizi, nakit akışı ve kâr-zarar raporlarıyla üst yönetimin kararlarına veri sağladı.",
+        "text": "Avrupa ve Afrika'da kamu ve özel sektörün yüksek bütçeli altyapı ve üstyapı ihaleleri için maliyet analizi, birim fiyat araştırması ve metraj. Taşeron ve tedarikçi tekliflerini teknik şartnamelere göre derleyerek ihale dosyaları hazırladı; risk analizi, nakit akışı ve kâr-zarar raporlarıyla üst yönetimin kararlarına veri sağladı.",
         "tags": [
           "İhale",
           "Maliyet analizi",
@@ -142,7 +142,9 @@
         ],
         "image": "",
         "details": [
+          "Teklif öncesi fizibilite ve risk değerlendirmeleri; şartnamelerin ayrıntılı analizi.",
           "İhale şartnamesi, sözleşme taslağı ve teknik şartnamelerin incelenerek kapsam ve risk listelerinin çıkarılması.",
+          "Birim fiyat analizi (UPA), BoQ ve piyasa araştırmasıyla rekabetçi teklif stratejileri.",
           "Proje çizimlerinden metraj; poz bazlı birim fiyat analizleri ve piyasa fiyat araştırması.",
           "Taşeron ve tedarikçilerden teklif toplanması, teknik/ticari karşılaştırma tabloları ve pazarlık desteği.",
           "Yaklaşık maliyet, nakit akışı ve kâr-zarar senaryolarıyla teklif fiyatının belirlenmesine veri sağlanması.",
@@ -437,6 +439,18 @@
         "issuer": "Proje yönetimi — tamamlama ödülü"
       },
       {
+        "name": "Microsoft Office Expert",
+        "issuer": "LinkedIn Learning"
+      },
+      {
+        "name": "MS Project Expert",
+        "issuer": "Vivek PMP"
+      },
+      {
+        "name": "Project Management",
+        "issuer": "Google"
+      },
+      {
         "name": "PMP adayı",
         "issuer": "Project Management Institute"
       },
@@ -488,7 +502,12 @@
           "SAP2000",
           "SAP ERP",
           "Procore",
-          "PlanGrid"
+          "PlanGrid",
+          "Python",
+          "Power BI",
+          "MS Excel",
+          "MS Word",
+          "MS Outlook"
         ]
       }
     ],
@@ -532,7 +551,23 @@
       "AFAD & TMMOB İMO — deprem sonrası gönüllü mühendis olarak yapısal hasar tespiti",
       "Kızılay & Toplum Gönüllüleri Vakfı — 7+ yıl afet lojistiği ve sosyal sorumluluk"
     ],
-    "references": "Referanslar talep üzerine paylaşılır.",
+    "references": [
+      {
+        "name": "Mehmet Dağ",
+        "title": "CEO",
+        "org": "Dağ Holding"
+      },
+      {
+        "name": "Prof. Dr. Kemal Selçuk Öğüt",
+        "title": "Öğretim Üyesi, Ulaştırma Anabilim Dalı",
+        "org": "İstanbul Teknik Üniversitesi"
+      },
+      {
+        "name": "Emrah Albayrak",
+        "title": "Proje Müdürü",
+        "org": "Kalyon İnşaat"
+      }
+    ],
     "ui": {
       "nav": [
         "Profil",
@@ -619,7 +654,8 @@
     },
     "honors": [
       "Koç Üniversitesi SPIE Güneş Enerjili Model Tekne Yarışması"
-    ]
+    ],
+    "references_note": "İletişim bilgileri talep üzerine paylaşılır."
   },
   "en": {
     "lang": "en",
@@ -717,7 +753,7 @@
         "role": "Bid & Tender Engineer",
         "start": "2024-05",
         "end": null,
-        "text": "Cost analysis, unit-price research and quantity take-off for high-budget public and private infrastructure and building tenders. Compiled subcontractor and supplier bids against technical specifications; produced risk analyses, cash-flow and P&L reports feeding senior management decisions.",
+        "text": "Cost analysis, unit-price research and quantity take-off for high-budget public and private infrastructure and building tenders in Europe and Africa. Compiled subcontractor and supplier bids against technical specifications; produced risk analyses, cash-flow and P&L reports feeding senior management decisions.",
         "tags": [
           "Tendering",
           "Cost analysis",
@@ -750,7 +786,9 @@
         ],
         "image": "",
         "details": [
+          "Pre-bid feasibility and risk assessments; detailed specification analysis.",
           "Reviewing tender documents, draft contracts and specifications to build scope and risk registers.",
+          "Competitive bidding strategies built on unit-price analysis (UPA), BoQ and market research.",
           "Quantity take-off from drawings; itemised unit-rate analyses and market price research.",
           "Collecting subcontractor and supplier quotes; technical/commercial comparison sheets and negotiation support.",
           "Providing cost estimates, cash-flow and P&L scenarios to set the bid price.",
@@ -1045,6 +1083,18 @@
         "issuer": "Project management — completion award"
       },
       {
+        "name": "Microsoft Office Expert",
+        "issuer": "LinkedIn Learning"
+      },
+      {
+        "name": "MS Project Expert",
+        "issuer": "Vivek PMP"
+      },
+      {
+        "name": "Project Management",
+        "issuer": "Google"
+      },
+      {
         "name": "PMP candidate",
         "issuer": "Project Management Institute"
       },
@@ -1096,7 +1146,12 @@
           "SAP2000",
           "SAP ERP",
           "Procore",
-          "PlanGrid"
+          "PlanGrid",
+          "Python",
+          "Power BI",
+          "MS Excel",
+          "MS Word",
+          "MS Outlook"
         ]
       }
     ],
@@ -1140,7 +1195,23 @@
       "AFAD & TMMOB İMO — volunteer structural damage assessment after earthquakes",
       "Turkish Red Crescent & TOG — 7+ years of disaster logistics and community projects"
     ],
-    "references": "References available on request.",
+    "references": [
+      {
+        "name": "Mehmet Dağ",
+        "title": "CEO",
+        "org": "Dağ Holding"
+      },
+      {
+        "name": "Prof. Dr. Kemal Selçuk Öğüt",
+        "title": "Faculty Member, Transportation Division",
+        "org": "Istanbul Technical University"
+      },
+      {
+        "name": "Emrah Albayrak",
+        "title": "Project Manager",
+        "org": "Kalyon Construction"
+      }
+    ],
     "ui": {
       "nav": [
         "Profile",
@@ -1227,7 +1298,8 @@
     },
     "honors": [
       "Koç University SPIE Solar-Powered Model Boat Competition"
-    ]
+    ],
+    "references_note": "Contact details available on request."
   },
   "countries": {
     "TR": {

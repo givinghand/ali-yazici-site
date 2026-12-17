@@ -3,7 +3,7 @@ import sitemap from '@astrojs/sitemap';
 
 // Yayın adresi. GitHub Actions bunu GitHub Pages ayarlarından otomatik verir (SITE_URL, BASE_PATH).
 // Kendi alan adınızı bağladığınızda Pages ayarında "Custom domain" girmeniz yeterli; burada değişiklik gerekmez.
-export const SITE = process.env.SITE_URL || 'https://aliyazici.com';
+export const SITE = process.env.SITE_URL || 'https://givinghand.github.io';
 const BASE = process.env.BASE_PATH || '/';
 
 export default defineConfig({
@@ -19,13 +19,13 @@ export default defineConfig({
       directives: [
         "default-src 'self'",
         "img-src 'self' data:",
-        "font-src 'self' https://fonts.gstatic.com",
+        "font-src 'self'",
         "connect-src 'self' https://open.er-api.com",
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self' mailto:",
       ],
-      styleDirective: { resources: ["'self'", 'https://fonts.googleapis.com', { resource: "'unsafe-inline'", kind: 'attribute' }] },
+      styleDirective: { resources: ["'self'", { resource: "'unsafe-inline'", kind: 'attribute' }] },
     },
   },
 });

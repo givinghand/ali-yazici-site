@@ -1,33 +1,9 @@
 ---
-import Base from '../../layouts/Base.astro';
-import { getCollection, render } from 'astro:content';
-import { fmtDate } from '../../data/site';
+import PubPage from '../../components/PubPage.astro';
+import { getCollection } from 'astro:content';
 export async function getStaticPaths() {
   return (await getCollection('yayinlar', (p) => !p.data.draft)).map((pub) => ({ params: { slug: pub.id }, props: { pub } }));
 }
 const { pub } = Astro.props;
-const { Content } = await render(pub);
-const d = pub.data;
-const cite = `${d.authors.join(', ')} (${d.date.getUTCFullYear()}). ${d.title}. ${d.venue}.${d.doi ? ` https://doi.org/${d.doi}` : ''}`;
 ---
-<Base title={d.title} description={d.abstract.slice(0, 155)} type="article">
-  <article class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
-    <header class="phead article" style="padding-bottom:32px">
-      <p class="kicker"><a class="link" href="/yayinlar">Yayınlar</a> · {d.type}</p>
-      <h1 style="font-size:clamp(34px,5vw,60px)">{d.title}</h1>
-      <div class="meta"><span>{d.authors.join(', ')}</span><span>{d.venue}</span><span>{fmtDate(d.date)}</span></div>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
-        {d.pdf && <a class="btn red" href={d.pdf}>PDF <span class="ar">↓</span></a>}
-        {d.doi && <a class="btn" href={`https://doi.org/${d.doi}`}>DOI: {d.doi}</a>}
-        {d.url && <a class="btn" href={d.url}>Yayıncı sayfası</a>}
-      </div>
-    </header>
-    <div class="article prose">
-      <h2 style="margin-top:0">Özet</h2>
-      <p>{d.abstract}</p>
-      <Content />
-      <h3>Atıf</h3>
-      <pre><code>{cite}</code></pre>
-    </div>
-  </article>
-</Base>
+<PubPage lang="tr" pub={pub} />

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-import { LISTS, PARAMS, KALEMLER, KATEGORILER, defaultInputs } from '../lib/asrs.js';
+import { LISTS, PARAMS, KALEMLER, KATEGORILER, defaultInputs, MODEL_BAZ_AY } from '../lib/asrs.js';
+import { href } from '../i18n';
 import { tx } from '../lib/asrs-en.js';
 interface Props { lang?: 'tr' | 'en' }
 const { lang = 'tr' } = Astro.props;
@@ -16,9 +17,6 @@ const sections: { id: string; no: string; t: string; f: F[] }[] = [
     ['depoTipi', T('Depo tipi', 'Warehouse type'), 'sel', opt(LISTS.depoTipi)],
     ['koridor', T('Koridor / crane adedi', 'Aisles / cranes'), 'sel', opt(LISTS.koridor)],
     ['form', T('Depo formu & minha', 'Building shape & cut-outs'), 'sel', opt(LISTS.form)],
-    ['tufe', T('İşçilik / TÜFE endeksi', 'Labour / CPI index'), 'sel', opt(LISTS.tufe)],
-    ['yiufe', T('Yİ-ÜFE / lojistik endeksi', 'PPI / logistics index'), 'sel', opt(LISTS.yiufe)],
-    ['kur', T('EUR / TL kur bazı', 'EUR / TRY rate basis'), 'sel', opt(LISTS.kur)],
     ['vardiya', T('Vardiya & mesai profili', 'Shift & overtime profile'), 'sel', opt(LISTS.vardiya)],
   ] },
   { id: 'celik', no: '02', t: T('Çelik malzeme & montaj', 'Steel material & erection'), f: [
@@ -56,17 +54,21 @@ const sections: { id: string; no: string; t: string; f: F[] }[] = [
     ['ankraj', T('Ayak başına ankraj', 'Anchors per upright'), 'num', 'adet'],
     ['zarf', T('Zarf birim fiyatı', 'Envelope unit price'), 'num', '€/m²'],
     ['muh', T('Mühendislik & statik proje', 'Engineering & structural design'), 'num', '€'],
-    ['manuelKur', T('EUR/TL manuel kur', 'Manual EUR/TRY rate'), 'num', '₺/€'],
   ] },
 ];
 const nav = [...sections.map((s) => [s.id, s.t]), ['kapsam', T('Kalem kapsamı', 'Item scope')], ['endeks', T('Endeks & kur', 'Indices & FX')], ['katsayi', T('Katsayılar', 'Coefficients')]];
 const pctUnit = (u: string) => u === '%';
+const [by, bm] = MODEL_BAZ_AY.split('-').map(Number);
+const bazAd = new Date(Date.UTC(by, bm - 1, 1)).toLocaleDateString('tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const bazAdEn = new Date(Date.UTC(by, bm - 1, 1)).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+// Girdi → ilgili BOQ kalemleri: kalemlerin hepsi kapsam dışıysa girdi gizlenir
+const DEP: Record<string, string> = {"tonaj": "0", "celikSinif": "0", "kaplama": "0", "civata": "0", "deprem": "1", "kuleVinc": "1", "mobilVinc": "1", "vardiya": "1", "konaklama": "1", "konvMt": "3", "konvTip": "3", "transfer": "3", "crane": "2", "yazilim": "12", "zemin": "6,7", "grout": "8,9", "yangin": "10", "iskra": "14", "ray": "4", "ankraj": "6,7", "zarf": "11", "muh": "13"};
 ---
-<Base lang={lang} alt={en ? "/araclar/asrs-anahtar-teslim" : "/en/tools/asrs-turnkey"} title={T("ASRS anahtar teslim hesap motoru", "ASRS turnkey cost engine")} description={T("Otomatik depo (ASRS) projeleri için çelik, otomasyon, inşaat ve yazılım kalemlerini canlı TCMB kuru ve TÜFE / Yİ-ÜFE endeksleriyle hesaplayan anahtar teslim maliyet ve teklif motoru.", "Turnkey cost and bid engine for automated storage (ASRS) projects: steel, automation, civil works and software, priced with the live CBRT EUR rate and Turkish CPI / PPI indices.")}>
+<Base lang={lang} title={T("ASRS anahtar teslim hesap motoru", "ASRS turnkey cost engine")} description={T("Otomatik depo (ASRS) projeleri için çelik, otomasyon, inşaat ve yazılım kalemlerini canlı TCMB kuru ve TÜFE / Yİ-ÜFE endeksleriyle hesaplayan anahtar teslim maliyet ve teklif motoru.", "Turnkey cost and bid engine for automated storage (ASRS) projects: steel, automation, civil works and software, priced with the live CBRT EUR rate and Turkish CPI / PPI indices.")}>
   <header class="phead wrap ahead">
-    <p class="kicker"><a class="link" href={en ? "/en" : "/araclar"}>{T("Araçlar", "Tools")}</a> · {T("Hesap motoru", "Cost engine")} · v9{en ? <> · <a class="link" href="/araclar/asrs-anahtar-teslim" hreflang="tr">Türkçe</a></> : <> · <a class="link" href="/en/tools/asrs-turnkey" hreflang="en">English</a></>}</p>
+    <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T("Araçlar", "Tools")}</a> · {T("Hesap motoru", "Cost engine")} · v9</p>
     <h1 class="split">{T("ASRS anahtar teslim hesap motoru.", "ASRS turnkey cost engine.")}</h1>
-    {en ? <p class="lede">Brings steel structure, stacker cranes, conveyors, site works and software for automated storage (ASRS) projects into one model and carries the cost, item by item, to a bid price with margin and VAT. FX and indices come from live sources. <b>No quantity is assumed:</b> any item whose input is left blank is flagged as <span class="chip bad">MISSING DATA</span>. Numbers use Turkish format (1.500,25).</p> : <p class="lede">Otomatik depolama (ASRS) projelerinde çelik yapı, stacker crane, konveyör, saha işleri ve yazılımı tek modelde toplar; maliyeti kalem kalem, kâr ve KDV ile teklif bedeline taşır. Kur ve endeksler canlı kaynaklardan gelir. <b>Hiçbir metraj varsayılmaz:</b> boş bırakılan alanın kalemi <span class="chip bad">EKSİK VERİ</span> olarak işaretlenir.</p>}
+    {en ? <p class="lede">Brings steel structure, stacker cranes, conveyors, site works and software for automated storage (ASRS) projects into one model and carries the cost, item by item, to a bid price with margin and VAT. FX and indices come from live sources. <b>No quantity is assumed:</b> any item whose input is left blank is flagged as <span class="chip bad">MISSING DATA</span>.</p> : <p class="lede">Otomatik depolama (ASRS) projelerinde çelik yapı, stacker crane, konveyör, saha işleri ve yazılımı tek modelde toplar; maliyeti kalem kalem, kâr ve KDV ile teklif bedeline taşır. Kur ve endeksler canlı kaynaklardan gelir. <b>Hiçbir metraj varsayılmaz:</b> boş bırakılan alanın kalemi <span class="chip bad">EKSİK VERİ</span> olarak işaretlenir.</p>}
   </header>
 
   <section class="wrap" aria-label={T("Canlı piyasa verisi", "Live market data")}>
@@ -100,16 +102,16 @@ const pctUnit = (u: string) => u === '%';
           <legend><b>{s.no}</b>{s.t}</legend>
           {s.f.map(([k, label, kind, extra]) => (
             kind === 'tik' ? (
-              <label class="row sw"><span>{label}</span>
+              <label class="row sw" data-k={DEP[k]}><span>{label}</span>
                 <input type="checkbox" name={k} checked={(D as any)[k] === '✓'} /><i class="switch" aria-hidden="true"></i>
               </label>
             ) : kind === 'sel' ? (
-              <label class="row"><span>{label}</span>
+              <label class="row" data-k={DEP[k]}><span>{label}</span>
                 <span class="selw"><select name={k}>{extra.map((o: string) => <option value={o} selected={String((D as any)[k]) === o}>{L(o)}</option>)}</select></span>
               </label>
             ) : (
-              <label class="row"><span>{label}</span>
-                <span class="in"><input name={k} type="text" inputmode="decimal" value={(D as any)[k] == null ? '' : String((D as any)[k]).replace('.', ',')} placeholder={T("girilmedi", "not entered")} /><em>{L(extra)}</em></span>
+              <label class="row" data-k={DEP[k]}><span>{label}</span>
+                <span class="in"><input name={k} type="text" inputmode="decimal" value={(D as any)[k] == null ? '' : String((D as any)[k]).replace('.', en ? '.' : ',')} placeholder={T("girilmedi", "not entered")} /><em>{L(extra)}</em></span>
               </label>
             )
           ))}
@@ -133,25 +135,25 @@ const pctUnit = (u: string) => u === '%';
 
       <fieldset id="s-endeks" class="sec">
         <legend><b>08</b>{T("Endeks & kur", "Indices & FX")}</legend>
-        {en ? <p class="hint">Select as <b>base month</b> the month whose prices the TRY rates in the coefficient table (day rates, accommodation, PPE…) reflect. The model applies the CPI and PPI change from the base month to the latest published month. These ratios are used only with the “Live (auto)” options.</p> : <p class="hint">Katsayı tablosundaki TL tarifeler (yevmiye, konaklama, KKD…) hangi ayın fiyatıysa <b>baz ay</b> olarak onu seçin. Model, baz aydan son yayımlanan aya kadar olan TÜFE ve Yİ-ÜFE değişimini otomatik uygular. Bu oranlar yalnızca “Canlı (Oto)” seçeneklerinde kullanılır.</p>}
+        <p class="hint">{T(`Katsayı tablosundaki TL tarifeler (yevmiye, konaklama, KKD…) ${bazAd} fiyatlarıdır. Model; TÜFE, Yİ-ÜFE ve brüt asgari ücretin bu aydan son yayımlanan aya kadarki değişimini ve günlük TCMB kurunu otomatik uygular. Elle veri girişi gerekmez.`, `The TRY rates in the coefficient table (day rates, accommodation, PPE…) are ${bazAdEn} prices. The model automatically applies the change in CPI, PPI and the gross minimum wage from that month to the latest published month, and the daily CBRT rate. No manual data entry is needed.`)}</p>
         <div class="idx">
           <div class="ix"><h4>{T("TÜFE", "CPI")} <small>{T("işçilik", "labour")}</small></h4>
-            <label class="row"><span>{T("Baz ay", "Base month")}</span><span class="selw"><select name="tufeBazAy" data-months="tufe"></select></span></label>
+            <p class="ixr"><span>{T("Baz ay", "Base month")}</span><b>{T(bazAd, bazAdEn)}</b></p>
             <p class="ixr"><span>{T("Güncel ay", "Latest month")}</span><b data-o="tufeAy">—</b></p>
             <p class="ixr"><span>{T("Oran", "Ratio")}</span><b data-o="tufeOran">—</b></p>
           </div>
           <div class="ix"><h4>{T("Yİ-ÜFE", "PPI")} <small>{T("lojistik / sarf", "logistics / consumables")}</small></h4>
-            <label class="row"><span>{T("Baz ay", "Base month")}</span><span class="selw"><select name="yiufeBazAy" data-months="yiufe"></select></span></label>
+            <p class="ixr"><span>{T("Baz ay", "Base month")}</span><b>{T(bazAd, bazAdEn)}</b></p>
             <p class="ixr"><span>{T("Güncel ay", "Latest month")}</span><b data-o="yiufeAy">—</b></p>
             <p class="ixr"><span>{T("Oran", "Ratio")}</span><b data-o="yiufeOran">—</b></p>
           </div>
-          <div class="ix"><h4>{T("Asgari ücret", "Minimum wage")} <small>{T("resmî gazete", "official gazette")}</small></h4>
-            <label class="row"><span>{T("Baz değer", "Base value")}</span><span class="in"><input name="asgariBaz" type="text" inputmode="decimal" value="100" /><em>{T("end.", "idx")}</em></span></label>
-            <label class="row"><span>{T("Güncel değer", "Current value")}</span><span class="in"><input name="asgariGuncel" type="text" inputmode="decimal" value="100" /><em>{T("end.", "idx")}</em></span></label>
+          <div class="ix"><h4>{T("Asgari ücret", "Minimum wage")} <small>{T("brüt, aylık", "gross, monthly")}</small></h4>
+            <p class="ixr"><span>{T("Baz", "Base")}</span><b data-o="asgariBaz">—</b></p>
+            <p class="ixr"><span>{T("Güncel", "Current")}</span><b data-o="asgariGuncel">—</b></p>
             <p class="ixr"><span>{T("Karma işçilik endeksi", "Blended labour index")}</span><b data-o="karma">—</b></p>
           </div>
         </div>
-        {en ? <p class="hint">Blended labour index = 50% CPI + 50% minimum wage (the model's formula). There is no automatic source for the minimum wage; enter the gross amounts (e.g. base year and current year) and the ratio is calculated directly.</p> : <p class="hint">Karma işçilik endeksi = %50 TÜFE + %50 asgari ücret (modeldeki formül). Asgari ücretin otomatik bir veri kaynağı yok; brüt tutarları (ör. baz yıl ve güncel yıl) girerseniz oran doğrudan hesaplanır.</p>}
+        <p class="hint">{T("Karma işçilik endeksi = %50 TÜFE + %50 asgari ücret (modeldeki formül). Kaynaklar: TCMB kur bülteni ve enflasyon tabloları, TÜİK Yİ-ÜFE ve asgari ücret serisi; her iş günü otomatik güncellenir.", "Blended labour index = 50% CPI + 50% minimum wage (the model’s formula). Sources: CBRT rate bulletin and inflation tables, TurkStat PPI and the minimum wage series; updated automatically every business day.")}</p>
       </fieldset>
 
       <details id="s-katsayi" class="sec params">
@@ -161,7 +163,7 @@ const pctUnit = (u: string) => u === '%';
           {PARAMS.map(([k, ad, v, birim, aciklama]) => (
             <label class="prow" data-k={k}>
               <span class="pn"><b>{L(ad)}</b><small>{L(aciklama)}</small></span>
-              <span class="in"><input name={`P-${k}`} type="text" inputmode="decimal" data-pct={pctUnit(birim as string) ? '1' : undefined} value={String(pctUnit(birim as string) ? +((v as number) * 100).toFixed(4) : +(v as number).toFixed(4)).replace('.', ',')} /><em>{L(birim)}</em></span>
+              <span class="in"><input name={`P-${k}`} type="text" inputmode="decimal" data-pct={pctUnit(birim as string) ? '1' : undefined} value={String(pctUnit(birim as string) ? +((v as number) * 100).toFixed(4) : +(v as number).toFixed(4)).replace('.', en ? '.' : ',')} /><em>{L(birim)}</em></span>
             </label>
           ))}
         </div>
@@ -206,6 +208,7 @@ const pctUnit = (u: string) => u === '%';
       <div class="toolbar">
         <button class="btn red" type="button" data-act="csv">{T("BOQ'yu CSV indir", "Download BOQ as CSV")}</button>
         <button class="btn ghost" type="button" data-act="kopya">{T("Özeti kopyala", "Copy summary")}</button>
+        <button class="btn ghost" type="button" data-print>{T("Yazdır / PDF", "Print / PDF")}</button>
         <span id="o-copied" class="dim"></span>
       </div>
     </aside>
@@ -297,7 +300,7 @@ const pctUnit = (u: string) => u === '%';
   .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 28px }
   .sec { border: 0; margin: 0 0 34px; padding: 0; scroll-margin-top: 130px }
   .sec legend, .params summary { display: flex; align-items: baseline; gap: 12px; width: 100%; font: 800 22px/1.1 var(--display); font-stretch: 112%; padding: 0 0 12px; border-bottom: 1.5px solid var(--ink); margin-bottom: 4px }
-  .sec legend b, .params summary b { font: 600 12px var(--mono); color: var(--acc-ink) }
+  .sec legend b, .params summary b { font: 600 12px var(--mono); color: var(--acc-ink); flex: none }
   .params summary { cursor: pointer; list-style: none; flex-wrap: wrap }
   .params summary::-webkit-details-marker { display: none }
   .params summary small { font: 400 13.5px var(--body); color: var(--ink-2); margin-left: auto }
@@ -328,6 +331,7 @@ const pctUnit = (u: string) => u === '%';
   .sw input:focus-visible + .switch { outline: 2px solid var(--acc); outline-offset: 3px }
   .sw.mini .switch { width: 40px; height: 24px } .sw.mini .switch::after { width: 18px; height: 18px } .sw.mini input:checked + .switch::after { transform: translateX(16px) }
   @media (max-width: 560px) { .row { grid-template-columns: 1fr; gap: 6px } .row.sw { grid-template-columns: 1fr auto } }
+  .row.dep-off { display: none }
   .hint { font-size: 14px; color: var(--ink-2); margin: 12px 0 }
   .scope { display: grid; gap: 0 }
   .scope { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px }
@@ -360,7 +364,7 @@ const pctUnit = (u: string) => u === '%';
   .total::after { content: ''; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, .08) 50%, transparent 60%); transform: translateX(-100%); pointer-events: none }
   .total.flash::after { animation: shine 1s var(--ease) }
   @keyframes shine { to { transform: translateX(100%) } }
-  .total-top { display: flex; justify-content: space-between; gap: 10px; align-items: center; color: #a9bed3; font-size: 14px }
+  .total-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 10px; align-items: center; color: #a9bed3; font-size: 14px }
   .total strong { display: block; font: 800 clamp(34px, 4vw, 54px)/1.05 var(--display); font-stretch: 112%; margin: 10px 0 2px; letter-spacing: -.02em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere }
   .total .tl { font: 500 15px var(--mono); color: #cfe0f1 }
   .kk { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0 }
@@ -464,7 +468,7 @@ const pctUnit = (u: string) => u === '%';
 </style>
 
 <script>
-  import { compute, defaultInputs, defaultParams, defaultIndex, PARAMS, KALEMLER, KATEGORILER, EKSIK, LISTS } from '../lib/asrs.js';
+  import { compute, defaultInputs, defaultParams, defaultIndex, PARAMS, KALEMLER, KATEGORILER, EKSIK, LISTS, MODEL_BAZ_AY } from '../lib/asrs.js';
   import { tx } from '../lib/asrs-en.js';
 
   const EN = document.documentElement.lang === 'en';
@@ -473,7 +477,7 @@ const pctUnit = (u: string) => u === '%';
 
   const KEY = 'asrs-motor:v9';
   const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-  const nf = (d: number) => new Intl.NumberFormat('tr-TR', { minimumFractionDigits: d, maximumFractionDigits: d });
+  const nf = (d: number) => new Intl.NumberFormat(EN ? 'en-GB' : 'tr-TR', { minimumFractionDigits: d, maximumFractionDigits: d });
   const F = [0, 1, 2, 3, 4].map(nf);
   const isN = (v: any): v is number => typeof v === 'number' && Number.isFinite(v);
   const fmt = (v: any, d = 0) => (isN(v) ? F[d].format(v) : v === undefined || v === null ? '—' : Number.isNaN(v) ? Tr('#DEĞER!', '#VALUE!') : String(v));
@@ -484,7 +488,8 @@ const pctUnit = (u: string) => u === '%';
   const parse = (s: string) => {
     let t = s.trim().replace(/\s/g, '');
     if (!t) return null;
-    if (t.includes(',')) t = t.replace(/\./g, '').replace(',', '.');
+    if (EN) t = t.replace(/,/g, ''); // İngilizce: "1,500.5"
+    else if (t.includes(',')) t = t.replace(/\./g, '').replace(',', '.');
     else if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');
     const n = Number(t);
     return Number.isFinite(n) ? n : null;
@@ -512,9 +517,11 @@ const pctUnit = (u: string) => u === '%';
   type Market = any;
   async function loadMarket(): Promise<Market | null> {
     try {
-      const r = await fetch(`${BASE}data/piyasa.json`, { cache: 'no-cache' });
+      const [r, e] = await Promise.all([fetch(`${BASE}data/piyasa.json`, { cache: 'no-cache' }), fetch(`${BASE}data/endeks.json`, { cache: 'no-cache' }).catch(() => null)]);
       if (!r.ok) throw 0;
-      return await r.json();
+      const m = await r.json();
+      try { if (e?.ok) m.asgari = (await e.json()).kodlar?.ASGARI?.seri; } catch {}
+      return m;
     } catch { /* yedek kaynak */ }
     try {
       const r = await fetch('https://open.er-api.com/v6/latest/EUR');
@@ -552,46 +559,34 @@ const pctUnit = (u: string) => u === '%';
       I.kalem = KALEMLER.map((_: any, i: number) => ({ aktif: el(`aktif-${i}`).checked ? '✓' : '—', yog: el(`yog-${i}`).value, kaynak: el(`kaynak-${i}`).value }));
       const P: any = defaultParams();
       for (const [k] of PARAMS) { const e = el(`P-${k}`); const v = parse(e.value); if (isN(v)) P[k] = e.dataset.pct ? v / 100 : v; }
-      const S = { tufeBazAy: el('tufeBazAy').value, yiufeBazAy: el('yiufeBazAy').value, asgariBaz: parse(el('asgariBaz').value) ?? 100, asgariGuncel: parse(el('asgariGuncel').value) ?? 100 };
-      return { I, P, S };
+      return { I, P, S: null };
     }
     function write(st: any) {
-      const { I, P, S } = st;
+      const { I, P } = st;
       for (const k of FIELDS) {
         const e = el(k); if (!e || I[k] === undefined) continue;
         if (e.type === 'checkbox') e.checked = I[k] === '✓';
         else if (e.tagName === 'SELECT') { const v = String(I[k]); if ([...e.options].some((o) => o.value === v)) e.value = v; }
-        else e.value = I[k] == null ? '' : String(I[k]).replace('.', ',');
+        else e.value = I[k] == null ? '' : EN ? String(I[k]) : String(I[k]).replace('.', ',');
       }
       I.kalem?.forEach((k: any, i: number) => { el(`aktif-${i}`).checked = k.aktif === '✓'; el(`yog-${i}`).value = k.yog; el(`kaynak-${i}`).value = k.kaynak; });
       const DP: any = defaultParams();
-      for (const [k] of PARAMS) { const e = el(`P-${k}`); const v = P?.[k] ?? DP[k]; e.value = String(+(e.dataset.pct ? v * 100 : v).toFixed(4)).replace('.', ','); }
-      if (S) { if (S.tufeBazAy) el('tufeBazAy').value = S.tufeBazAy; if (S.yiufeBazAy) el('yiufeBazAy').value = S.yiufeBazAy; el('asgariBaz').value = String(S.asgariBaz ?? 100); el('asgariGuncel').value = String(S.asgariGuncel ?? 100); }
+      for (const [k] of PARAMS) { const e = el(`P-${k}`); const v = P?.[k] ?? DP[k]; e.value = ((x) => (EN ? x : x.replace('.', ',')))(String(+(e.dataset.pct ? v * 100 : v).toFixed(4))); }
     }
 
     // ------------------------------------------------ endeks serileri
     const seriIdx = (s: any, ay: string) => s?.seri?.find((r: any) => r[0] === ay)?.[1];
-    function fillMonths() {
-      for (const key of ['tufe', 'yiufe']) {
-        const sel = el(`${key}BazAy`);
-        const seri = market?.[key]?.seri;
-        if (!seri) { sel.innerHTML = `<option value="">${Tr('Seri yüklenemedi — oran 1,00', 'Series unavailable — ratio 1.00')}</option>`; sel.disabled = true; continue; }
-        const keep = sel.value;
-        sel.disabled = false;
-        sel.innerHTML = [...seri].reverse().map((r: any) => `<option value="${r[0]}">${ayAd(r[0])}</option>`).join('');
-        sel.value = keep && seri.some((r: any) => r[0] === keep) ? keep : seri.at(-1)[0];
-      }
-    }
-    function index(S: any) {
+    function index(_S?: any) {
       const X: any = defaultIndex();
       for (const key of ['tufe', 'yiufe'] as const) {
         const s = market?.[key];
-        const b = seriIdx(s, S[`${key}BazAy`]), g = s?.seri?.at(-1)?.[1];
+        const b = seriIdx(s, MODEL_BAZ_AY), g = s?.seri?.at(-1)?.[1];
         if (isN(b) && isN(g)) { X[`${key}Baz`] = b; X[`${key}Guncel`] = g; }
       }
-      X.asgariBaz = S.asgariBaz > 0 ? S.asgariBaz : 100;
-      X.asgariGuncel = S.asgariGuncel > 0 ? S.asgariGuncel : 100;
+      const as = market?.asgari as Record<string, number> | undefined;
+      if (as) { const ks = Object.keys(as).sort(); const b = as[MODEL_BAZ_AY] ?? as[ks.filter((k) => k <= MODEL_BAZ_AY).at(-1)!]; const g = as[ks.at(-1)!]; if (isN(b) && isN(g)) { X.asgariBaz = b; X.asgariGuncel = g; } }
       X.eurCanli = isN(market?.kur?.EUR?.satis) ? market.kur.EUR.satis : null;
+      const h = market?.kurGecmis; X.eurSon = h?.length ? h.at(-1)[1] : null;
       return X;
     }
 
@@ -606,7 +601,7 @@ const pctUnit = (u: string) => u === '%';
       const T = R.toplam, G = R.gosterge;
 
       outs('teklifKdv').forEach((o) => tween(o, T.teklifKdv, (v) => eur(v)));
-      outs('teklifKdvTL').forEach((o) => tween(o, T.teklifKdvTL, (v) => `≈ ${tl(v)} · ${Tr('kur', 'FX')} ${fmt(G.kur, 4)} ₺/€ (${L(G.kurKaynak)})`));
+      outs('teklifKdvTL').forEach((o) => tween(o, T.teklifKdvTL, (v) => `≈ ${tl(v)}`));
       tween(outs('maliyet')[0], T.maliyet, (v) => eur(v));
       tween(outs('kar')[0], T.kar, (v) => eur(v));
       tween(outs('teklif')[0], T.teklif, (v) => eur(v));
@@ -692,6 +687,10 @@ const pctUnit = (u: string) => u === '%';
         outs(`${key}Oran`)[0].textContent = ratio(X[`${key}Baz`], X[`${key}Guncel`]);
       }
       outs('karma')[0].textContent = `×${fmt(A.D8, 4)}`;
+      outs('asgariBaz')[0].textContent = X.asgariBaz !== 100 ? tl(X.asgariBaz) : '—';
+      outs('asgariGuncel')[0].textContent = X.asgariGuncel !== 100 ? tl(X.asgariGuncel) : '—';
+      // Kapsam dışı kalemlere ait girdileri gizle
+      $$('.row[data-k]', form).forEach((r) => { const ks = r.dataset.k!.split(',').map(Number); r.classList.toggle('dep-off', ks.every((i) => !el(`aktif-${i}`).checked)); });
 
       // Boş metraj alanlarını işaretle
       $$('.in input', form).forEach((i) => (i.parentElement as HTMLElement).classList.toggle('is-empty', (i as HTMLInputElement).value.trim() === '' && !(i as HTMLInputElement).name.startsWith('P-')));
@@ -739,15 +738,17 @@ const pctUnit = (u: string) => u === '%';
     render(false);
     loadMarket().then((m) => {
       market = m;
-      fillMonths();
-      if (saved?.S) write({ I: read().I, P: read().P, S: saved.S });
       ticker();
       render();
     });
 
     let raf = 0;
     const schedule = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => render()); };
-    form.addEventListener('input', schedule);
+    form.addEventListener('input', (e) => {
+      const n = (e.target as HTMLInputElement).name, map: Record<string, number> = { zarf: 11, muh: 13 };
+      if (n in map) { const k = el(`kaynak-${map[n]}`); const v = (e.target as HTMLInputElement).value.trim(); if (v && k.value === 'Girilmedi') k.value = 'Doğrulanmamış Tahmin'; if (!v && k.value === 'Doğrulanmamış Tahmin') k.value = 'Girilmedi'; }
+      schedule();
+    });
     form.addEventListener('change', schedule);
     $$('select[form="asrs"]').forEach((s) => s.addEventListener('change', schedule));
 
@@ -756,12 +757,17 @@ const pctUnit = (u: string) => u === '%';
       const b = (ev.target as HTMLElement).closest<HTMLElement>('[data-act]');
       if (!b || !document.body.contains(form)) return;
       const act = b.dataset.act;
-      if (act === 'ornek') { const { P, S } = read(); write({ I: { ...defaultInputs(), ...ORNEK, kar: 0.1 }, P, S }); render(); }
+      if (act === 'ornek') {
+        const { P, S } = read(); const I: any = { ...defaultInputs(), ...ORNEK, kar: 0.1 };
+        // Örnekte fiyatı verilen kalemler artık "Girilmedi" değil
+        I.kalem = I.kalem.map((k: any) => ({ ...k, kaynak: k.kaynak === 'Girilmedi' ? 'Doğrulanmamış Tahmin' : k.kaynak }));
+        write({ I, P, S }); render();
+      }
       if (act === 'sifirla') { const { P, S } = read(); write({ I: defaultInputs(), P, S }); render(); }
       if (act === 'psifirla') { const { I, S } = read(); write({ I, P: defaultParams(), S }); render(); }
       if (act === 'csv' && last) {
         const q = (s: any) => `"${String(s).replace(/"/g, '""')}"`;
-        const n = (v: any) => (isN(v) ? String(Math.round(v * 100) / 100).replace('.', ',') : q(v));
+        const n = (v: any) => (isN(v) ? String(Math.round(v * 100) / 100).replace('.', EN ? '.' : ',') : q(v));
         const lines = [(EN ? ['Item', 'Description', 'Qty', 'Unit', 'Unit cost (EUR)', 'Amount (EUR)', 'Bid unit price (EUR)', 'Bid (EUR)', 'Bid (TRY)', 'Status'] : ['Poz', 'Kalem', 'Miktar', 'Birim', 'Maliyet B.F. (EUR)', 'Tutar (EUR)', 'Teklif B.F. (EUR)', 'Teklif (EUR)', 'Teklif (TL)', 'Durum']).map(q).join(';')];
         last.R.boq.forEach((b: any) => lines.push([q(b.poz), q(L(b.ad)), n(b.miktar), q(L(b.birim)), n(b.bf), n(b.tutar), n(b.teklifBf), n(b.teklif), n(b.teklifTL), q(L(b.durum))].join(';')));
         const T = last.R.toplam;
@@ -783,7 +789,12 @@ const pctUnit = (u: string) => u === '%';
     const io = new IntersectionObserver((es) => es.forEach((e) => {
       if (!e.isIntersecting) return;
       const id = e.target.id.replace('s-', '');
-      links.forEach((a) => { const on = a.dataset.spy === id; a.classList.toggle('on', on); if (on && matchMedia('(max-width: 900px)').matches) a.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' }); });
+      links.forEach((a) => {
+        const on = a.dataset.spy === id; a.classList.toggle('on', on);
+        // Yalnızca bandı yatayda kaydır; scrollIntoView sayfayı da dikeyde oynattığı için kullanılmaz
+        const nav = a.parentElement!;
+        if (on && nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
+      });
     }), { rootMargin: '-35% 0px -60% 0px' });
     $$('.sec').forEach((s) => io.observe(s));
     const dock = $('#dock'), total = $('.total');

@@ -1,0 +1,10 @@
+---
+import PostPage from '../../../components/PostPage.astro';
+import { getCollection } from 'astro:content';
+export async function getStaticPaths() {
+  const posts = (await getCollection('yazilar', (p) => !p.data.draft && p.id.startsWith('en/'))).sort((a, b) => +b.data.date - +a.data.date);
+  return posts.map((post, i) => ({ params: { slug: post.id.slice(3) }, props: { post, next: posts[i + 1] || null, prev: posts[i - 1] || null } }));
+}
+const { post, next, prev } = Astro.props;
+---
+<PostPage lang="en" post={post} next={next} prev={prev} />

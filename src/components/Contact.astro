@@ -14,9 +14,9 @@ const tr = lang === 'tr';
       <div class="rv">
         <a class="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
         <ul>
-          <li><span>{tr ? 'Konum' : 'Based in'}</span><span>İzmir, Türkiye</span></li>
+          <li><span>{tr ? 'Konum' : 'Location'}</span><span>{tr ? 'Şu an İstanbul, Türkiye · yer değişikliğine açık' : 'Currently İstanbul, Türkiye · open to relocation'}</span></li>
           {LINKEDIN && <li><span>LinkedIn</span><a class="link" href={LINKEDIN} rel="me noopener">{LINKEDIN.replace('https://www.', '')}</a></li>}
-          <li><span>CV</span><span><a class="link" href="/cv/Ali_Yazici_CV_TR.pdf">TR (PDF)</a> · <a class="link" href="/cv/Ali_Yazici_CV_EN.pdf">EN (PDF)</a></span></li>
+          <li><span>CV</span><span>{(['TR', 'EN'] as const).map((l, i) => <>{i > 0 && ' · '}{l}: <a class="link" href={`/cv/Ali_Yazici_CV_${l}.pdf`}>PDF</a> / <a class="link" href={`/cv/Ali_Yazici_CV_${l}.docx`}>DOCX</a></>)}</span></li>
           <li><span>{tr ? 'Referanslar' : 'References'}</span><span>{tr ? 'Talep üzerine' : 'On request'}</span></li>
         </ul>
       </div>

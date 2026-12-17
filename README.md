@@ -1,14 +1,15 @@
 # Ali K. Yazıcı — kişisel site
 
-Astro ile üretilen statik site: ana sayfa, hakkımda, projeler, araçlar (hesap motorları), yazılar (blog), yayınlar ve İngilizce profil. Sunucu, veritabanı ya da yönetim paneli yoktur; site yalnızca HTML/CSS/JS dosyalarından oluşur ve **GitHub Pages** üzerinde yayınlanır.
+Astro ile üretilen, Türkçe ve İngilizce birebir eş içerikli statik site: tek ana sayfa (özet, yaklaşım, projeler, firmalar, profil, araçlar, yazılar, iletişim; başta içindekiler), proje dosyaları, araçlar (hesap motorları), yazılar (blog) ve yayınlar. Sunucu, veritabanı ya da yönetim paneli yoktur; site yalnızca HTML/CSS/JS dosyalarından oluşur ve **GitHub Pages** üzerinde yayınlanır.
 
 ## Günlük kullanım
 
 | Ne yapmak istiyorsunuz | Nereye dokunursunuz |
 |---|---|
-| Blog yazısı eklemek | `src/content/yazilar/_SABLON.md` dosyasını kopyalayın, adını değiştirin, `draft: false` yapın |
+| Blog yazısı eklemek | `src/content/yazilar/_SABLON.md` dosyasını kopyalayın, adını değiştirin, `draft: false` yapın. İngilizcesi aynı dosya adıyla `src/content/yazilar/en/` içine |
+| Sayfa çevirisi / dil eşleşmesi | `src/i18n.ts` (TR ↔ EN adres eşlemesi); bileşenlerde metinler `T('Türkçe', 'English')` biçiminde yan yanadır |
 | Makale / dergi yayını eklemek | `src/content/yayinlar/_SABLON.md` ile aynı şekilde; PDF'i `public/yayinlar/` içine koyun |
-| CV bilgisini güncellemek | `src/data/cv.json` (TR ve EN). Ardından `npm run cv` ile PDF'leri yeniden üretin |
+| CV bilgisini güncellemek | `src/data/cv.json` (TR ve EN). Ardından `npm run cv`: PDF (2 sayfa sınırı denetlenir), DOCX ve TXT sürümleri ile paylaşım görselleri yeniden üretilir |
 | Yeni hesap motoru eklemek | `src/pages/araclar/<ad>.astro` oluşturun, `src/data/tools.ts` içine kaydını ekleyin |
 | Firma logosu eklemek | `public/logos/<kisa-ad>.svg` (ör. `tekfen-construction.svg`, `kalyon-insaat.png`); dosya varsa şeritte baş harfler yerine logo görünür |
 | ASRS motorunun katsayıları / listeleri | `src/lib/asrs.js` (Excel'deki "Arka Hesap Kitap" sayfasının karşılığı) |
@@ -22,7 +23,9 @@ GitHub web arayüzünde bir dosyayı düzenleyip kaydettiğinizde site 1–2 dak
 - **Döviz:** TCMB günlük bülteni (`tcmb.gov.tr/kurlar/today.xml`), EUR / USD / GBP / CHF döviz satış; son ~30 iş gününün EUR geçmişi.
 - **TÜFE ve Yİ-ÜFE:** TCMB'nin yayımladığı TÜİK aylık değişim tabloları; aylık oranlardan zincirleme endeks üretilir (baz ay seçimi sitede yapılır).
 
-Anahtar gerektirmez. Bir kaynak yanıt vermezse önceki değer korunur, uydurma veri yazılmaz. Sayfa bu dosyayı okuyamazsa yedek olarak `open.er-api.com` kurunu, o da yoksa motora girilen manuel kuru kullanır (Excel'deki `IFERROR(WEBSERVICE…, manuel kur)` davranışı).
+Aynı iş akışı `scripts/fetch-endeks.mjs` ile `public/data/endeks.json` dosyasını da günceller: Yapım İşleri Fiyat Farkı Esasları'nda kullanılan Yİ-ÜFE alt sektör endeksleri (16, 19, 23, 24, 28 ve alt kırılımları, genel), TÜFE ve brüt asgari ücret serisi (TÜİK verisinin hakedis.org derlemesi).
+
+**Sitede hiçbir yerde elle kur, endeks ya da asgari ücret girilmez:** ASRS motoru, fiyat farkı hesaplayıcısı ve kaba yapı motoru bu iki dosyadan otomatik beslenir. Anahtar gerektirmez. Bir kaynak yanıt vermezse önceki değer korunur, uydurma veri yazılmaz; sayfa piyasa dosyasını okuyamazsa yedek olarak `open.er-api.com` kuru otomatik kullanılır.
 
 Elle güncellemek için: Actions → Piyasa verisi → Run workflow, ya da yerelde `npm run market`.
 

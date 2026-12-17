@@ -1,10 +1,11 @@
 ---
-// Disiplin ikonları: ince çizgili teknik çizim
+// Disiplin ikonları: ince çizgili teknik çizim, her biri kendi döngüsünde hareketli (bkz. global.css .ic-*)
 const { name } = Astro.props as { name: string };
 ---
-{name === 'cost' && <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="8" y="6" width="40" height="44" rx="2"/><path d="M14 14h28M14 22h8M26 22h8M38 22h4M14 30h8M26 30h8M14 38h8M26 38h8"/><path class="r" d="M38 30v12"/></svg>}
-{name === 'time' && <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 12h44M6 22h44M6 32h44M6 42h44"/><path class="r" d="M10 12h16M20 22h18M30 32h12M36 42h10" stroke-width="4"/></svg>}
-{name === 'hse' && <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M10 34a18 18 0 0 1 36 0"/><path d="M6 34h44v6H6zM28 16v-4M22 18l4 12M34 18l-4 12"/><path class="r" d="M18 46h20"/></svg>}
-{name === 'portfolio' && <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 48h44M10 48V20h12v28M26 48V10h12v38M42 48V28h6v20"/><path class="r" d="M14 26h4M14 32h4M30 16h4M30 22h4M30 28h4"/></svg>}
-{name === 'tool' && <svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="28"/><path d="M50 2v96M2 50h96M16 16l68 68M84 16 16 84"/></svg>}
-{name === 'paper' && <svg viewBox="0 0 84 84" aria-hidden="true"><path d="M18 8h34l14 14v54H18z"/><path d="M52 8v14h14M28 36h28M28 46h28M28 56h18"/></svg>}
+{name === 'cost' && <svg class="ic ic-cost" viewBox="0 0 56 56" aria-hidden="true"><rect x="8" y="6" width="40" height="44" rx="2"/><path d="M14 14h28"/><path class="row k1" d="M14 22h8M26 22h8M38 22h4"/><path class="row k2" d="M14 30h8M26 30h8"/><path class="row k3" d="M14 38h8M26 38h8"/><path class="r bar" d="M40 42V30"/></svg>}
+{name === 'time' && <svg class="ic ic-time" viewBox="0 0 56 56" aria-hidden="true"><path d="M6 12h44M6 22h44M6 32h44M6 42h44"/><path class="r g g1" d="M10 12h16" stroke-width="4"/><path class="r g g2" d="M20 22h18" stroke-width="4"/><path class="r g g3" d="M30 32h12" stroke-width="4"/><path class="r g g4" d="M36 42h10" stroke-width="4"/><path class="now" d="M8 6v42"/></svg>}
+{name === 'hse' && <svg class="ic ic-hse" viewBox="0 0 56 56" aria-hidden="true"><g class="hat"><path d="M10 34a18 18 0 0 1 36 0"/><path d="M6 34h44v6H6zM28 16v-4M22 18l4 12M34 18l-4 12"/></g><path class="r base" d="M18 46h20"/><path class="r spark" d="M44 10l2-4M48 14l4-2M42 6l0-4"/></svg>}
+{name === 'portfolio' && <svg class="ic ic-port" viewBox="0 0 56 56" aria-hidden="true"><path d="M6 48h44M10 48V20h12v28M26 48V10h12v38M42 48V28h6v20"/><path class="r w w1" d="M14 26h4"/><path class="r w w2" d="M14 32h4"/><path class="r w w3" d="M30 16h4"/><path class="r w w4" d="M30 22h4"/><path class="r w w5" d="M30 28h4"/><path class="r crane" d="M32 10V2h16M44 2v5"/></svg>}
+{name === 'calc' && <svg class="ico ic ic-calc" viewBox="0 0 100 100" aria-hidden="true"><rect x="20" y="8" width="60" height="84" rx="6"/><rect class="scr" x="28" y="16" width="44" height="16" rx="2"/><path class="dig" d="M60 20v8M66 20v8M54 20v8"/>{[0,1,2,3].map((r) => [0,1,2].map((c) => <rect class={`key k${r * 3 + c}`} x={28 + c * 16} y={40 + r * 12} width="12" height="8" rx="1.5"/>))}</svg>}
+{name === 'tool' && <svg class="ico ic ic-tool" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="28"/><path d="M50 2v96M2 50h96M16 16l68 68M84 16 16 84"/></svg>}
+{name === 'paper' && <svg class="ic ic-paper" viewBox="0 0 84 84" aria-hidden="true"><path d="M18 8h34l14 14v54H18z"/><path d="M52 8v14h14"/><path class="ln l1" d="M28 36h28" pathLength="1"/><path class="ln l2" d="M28 46h28" pathLength="1"/><path class="ln l3" d="M28 56h18" pathLength="1"/></svg>}

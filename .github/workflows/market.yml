@@ -1,5 +1,6 @@
 # TCMB döviz kurları (günlük bülten) ve TÜFE / Yİ-ÜFE serilerini çeker,
 # public/data/piyasa.json dosyasını günceller. Değişiklik varsa commit atar; ardından "Yayınla" çalışır.
+# Ayrıca fiyat farkı endekslerini (Yİ-ÜFE alt sektörleri, asgari ücret) public/data/endeks.json dosyasına yazar.
 # Anahtar veya gizli bilgi gerektirmez.
 name: Piyasa verisi
 
@@ -31,20 +32,27 @@ jobs:
           node-version: 22
       - name: Veriyi çek
         run: node scripts/fetch-market.mjs
+      - name: Fiyat farkı endekslerini çek
+        # Kaynak geçici olarak erişilemezse önceki dosya korunur; iş durmaz
+        run: node scripts/fetch-endeks.mjs || echo "::warning::endeks kaynağı okunamadı, önceki veri korundu"
       - name: Değiştiyse kaydet
         run: |
-          # Yalnızca zaman damgası değiştiyse commit atma
-          if git diff --quiet -- public/data/piyasa.json; then echo "Değişiklik yok"; exit 0; fi
+          # Yalnızca zaman damgası değişen dosyaları geri al
           python3 - <<'PY'
           import json, subprocess
-          new = json.load(open('public/data/piyasa.json'))
-          old = json.loads(subprocess.run(['git', 'show', 'HEAD:public/data/piyasa.json'], capture_output=True, text=True).stdout or '{}')
-          for d in (new, old): d.pop('guncelleme', None); d.pop('hatalar', None)
-          open('/tmp/same', 'w').write('1' if new == old else '0')
+          changed = []
+          for f in ('public/data/piyasa.json', 'public/data/endeks.json'):
+              try: new = json.load(open(f))
+              except Exception: continue
+              old = json.loads(subprocess.run(['git', 'show', f'HEAD:{f}'], capture_output=True, text=True).stdout or '{}')
+              for d in (new, old): d.pop('guncelleme', None); d.pop('hatalar', None)
+              if new == old: subprocess.run(['git', 'checkout', '--', f])
+              else: changed.append(f)
+          open('/tmp/changed', 'w').write(' '.join(changed))
           PY
-          if [ "$(cat /tmp/same)" = "1" ]; then git checkout -- public/data/piyasa.json; echo "Yalnızca zaman damgası değişti"; exit 0; fi
+          if [ -z "$(cat /tmp/changed)" ]; then echo "Değişiklik yok"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/piyasa.json
+          git add $(cat /tmp/changed)
           git commit -m "Piyasa verisi: $(date -u +%Y-%m-%d)"
           git push

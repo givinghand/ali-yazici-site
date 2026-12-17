@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from './Icon.astro';
+import { getCollection } from 'astro:content';
+import { tt, type Lang } from '../i18n';
+interface Props { lang?: Lang }
+const { lang = 'tr' } = Astro.props;
+const T = tt(lang), tr = lang === 'tr';
+const TYPE_EN: Record<string, string> = { Makale: 'Article', 'Dergi yazısı': 'Magazine article', Bildiri: 'Conference paper', Tez: 'Thesis', 'Teknik rapor': 'Technical report' };
+const typ = (s: string) => (tr ? s : TYPE_EN[s] || s);
+const pubs = (await getCollection('yayinlar', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const types = [...new Set(pubs.map((p) => p.data.type))];
+---
+<Base lang={lang} title={T('Yayınlar', 'Publications')} description={T('Teknik makaleler, dergi yazıları, bildiriler ve akademik çalışmalar.', 'Technical articles, magazine pieces, conference papers and academic work.')}>
+  <header class="phead wrap">
+    <p class="kicker">{T('Yayın arşivi', 'Publication archive')}</p>
+    <h1>{T('Makaleler ve yayınlar.', 'Articles and publications.')}</h1>
+    <p class="lede">{T('Hakemli makaleler, sektörel dergi yazıları, konferans bildirileri ve teknik raporlar; her biri özet, DOI ve PDF bağlantısıyla.', 'Peer-reviewed articles, trade magazine pieces, conference papers and technical reports, each with an abstract, DOI and PDF link.')}</p>
+  </header>
+  <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
+    {pubs.length === 0 ? (
+      <div class="empty">
+        <Icon name="paper" />
+        <div>
+          <h3>{T('Arşiv hazırlanıyor', 'Archive in preparation')}</h3>
+          <p>{T('İlk teknik makaleler ve University of Maryland yüksek lisans çalışmaları yayımlandıkça burada listelenecek.', 'The first technical articles and University of Maryland master’s work will be listed here as they are published.')}</p>
+        </div>
+      </div>
+    ) : (
+      <>
+        {types.length > 1 && (
+          <div class="filters" data-for="#pubs" role="group" aria-label={T('Tür', 'Type')}>
+            <button aria-pressed="true" data-f="">{T('Tümü', 'All')}</button>
+            {types.map((c) => <button aria-pressed="false" data-f={c}>{typ(c)}</button>)}
+          </div>
+        )}
+        <div id="pubs" style="border-top:1.5px solid var(--ink)">
+          {pubs.map((p) => (
+            <a class="pub rv" data-cat={p.data.type} href={tr ? `/yayinlar/${p.id}` : `/en/publications/${p.id}`}>
+              <span class="y">{p.data.date.getUTCFullYear()}</span>
+              <div><span class="t">{typ(p.data.type)} · {p.data.venue}</span><h3>{p.data.title}</h3><p>{p.data.authors.join(', ')}</p></div>
+              <span class="more"></span>
+            </a>
+          ))}
+        </div>
+      </>
+    )}
+  </section>
+</Base>

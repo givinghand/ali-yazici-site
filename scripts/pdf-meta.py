@@ -18,5 +18,7 @@ w.add_metadata({
     '/Keywords': ', '.join(kw),
     '/Creator': cv['name'],
 })
+from pypdf.generic import NameObject, TextStringObject
+w._root_object[NameObject('/Lang')] = TextStringObject('tr-TR' if lang == 'tr' else 'en-GB')
 w.write(path)
 print('meta:', path, len(kw), 'anahtar kelime')

@@ -3,21 +3,28 @@
 import { getCollection } from 'astro:content';
 import { cv, slugify } from './site';
 import { tools } from './tools';
+import { catName } from '../i18n';
 
 export type OgCard = { key: string; kicker: string; title: string; sub: string; lang: 'tr' | 'en' };
 export const ogKey = (path: string) => path.replace(/^\/+|\/+$/g, '').replace(/\//g, '-') || 'home';
 
 export async function ogCards(): Promise<OgCard[]> {
   const c: OgCard[] = [
-    { key: 'hakkimda', kicker: 'Hakkımda', title: 'İnşaat mühendisi. Sahadan masaya.', sub: 'Türkiye · Katar · Yeni Zelanda — 6+ yıl, 1B+ USD portföy', lang: 'tr' },
-    { key: 'projeler', kicker: 'Proje dosyaları', title: '1 milyar doları aşan portföy.', sub: 'Yüksek yapı, otoyol, karma kullanım, depo raf sistemleri', lang: 'tr' },
-    { key: 'araclar', kicker: 'Araçlar', title: 'Tarayıcıda çalışan mühendislik hesapları.', sub: 'Maliyet, hakediş, fiyat farkı — canlı TCMB verisiyle', lang: 'tr' },
+    { key: 'araclar', kicker: 'Araçlar', title: 'Tarayıcıda çalışan mühendislik hesapları.', sub: 'Maliyet, hakediş, fiyat farkı — canlı TCMB ve TÜİK verisiyle', lang: 'tr' },
+    { key: 'en-tools', kicker: 'Tools', title: 'Engineering calculations in your browser.', sub: 'Cost, progress payments, price escalation — live CBRT and TurkStat data', lang: 'en' },
     { key: 'yazilar', kicker: 'Yazılar', title: 'Saha notları ve maliyet analizleri.', sub: 'Planlama, hakediş, ihale ve kalite üzerine', lang: 'tr' },
-    { key: 'en', kicker: 'Profile', title: 'Civil engineer. From site to desk.', sub: 'Türkiye · Qatar · New Zealand — 6+ years, USD 1B+ portfolio', lang: 'en' },
-    { key: 'en-tools-asrs-turnkey', kicker: 'Tool · Cost · ASRS · Live data', title: 'ASRS turnkey cost engine', sub: 'Steel, automation, civil and software in one BOQ — live CBRT FX and CPI / PPI', lang: 'en' },
+    { key: 'en-posts', kicker: 'Posts', title: 'Site notes and cost analysis.', sub: 'On planning, progress payments, tendering and quality', lang: 'en' },
+    { key: 'en', kicker: 'Profile', title: 'A civil engineer from site to office.', sub: 'Türkiye · Qatar · New Zealand — 6+ years, USD 1B+ portfolio', lang: 'en' },
   ];
-  for (const t of tools.filter((x) => x.status !== 'planned')) c.push({ key: `araclar-${t.slug}`, kicker: `Araç · ${t.tags.join(' · ')}`, title: t.name, sub: t.text.split(/[.:;]/)[0], lang: 'tr' });
-  for (const p of await getCollection('yazilar', (p) => !p.data.draft)) c.push({ key: `yazilar-${p.id}`, kicker: `Yazı · ${p.data.category}`, title: p.data.title, sub: p.data.description, lang: 'tr' });
+  const toolPath: Record<string, string> = { 'asrs-anahtar-teslim': 'asrs-turnkey', 'fiyat-farki': 'price-escalation', 'kaba-yapi-maliyet': 'structural-frame-cost' };
+  for (const t of tools.filter((x) => x.status !== 'planned')) {
+    c.push({ key: `araclar-${t.slug}`, kicker: `Araç · ${t.tr.tags.join(' · ')}`, title: t.tr.name, sub: t.tr.text.split(/[.:;]/)[0], lang: 'tr' });
+    c.push({ key: `en-tools-${toolPath[t.slug]}`, kicker: `Tool · ${t.en.tags.join(' · ')}`, title: t.en.name, sub: t.en.text.split(/[.:;]/)[0], lang: 'en' });
+  }
+  for (const p of await getCollection('yazilar', (p) => !p.data.draft)) {
+    const en = p.id.startsWith('en/');
+    c.push({ key: en ? `en-posts-${p.id.slice(3)}` : `yazilar-${p.id}`, kicker: `${en ? 'Post' : 'Yazı'} · ${catName(p.data.category, en ? 'en' : 'tr')}`, title: p.data.title, sub: p.data.description, lang: en ? 'en' : 'tr' });
+  }
   for (const lang of ['tr', 'en'] as const) for (const e of cv[lang].experience as any[]) {
     c.push({ key: `${lang === 'tr' ? 'projeler' : 'en-projects'}-${slugify(e.org)}`, kicker: `${lang === 'tr' ? 'Proje dosyası' : 'Case file'} · ${e.org}`, title: e.project || e.org, sub: `${e.role} · ${e.place}`, lang });
   }

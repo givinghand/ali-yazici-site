@@ -1,0 +1,18 @@
+---
+// Eski adresler: içerik ana sayfaya taşındı; ilgili bölüme yönlendirir.
+interface Props { to: string }
+const { to } = Astro.props;
+const B = import.meta.env.BASE_URL.replace(/\/$/, '');
+const url = B + to;
+---
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex" />
+  <meta http-equiv="refresh" content={`0;url=${url}`} />
+  <link rel="canonical" href={new URL(url, Astro.site).href} />
+  <title>Ali K. Yazıcı</title>
+</head>
+<body><p><a href={url}>Ali K. Yazıcı</a></p></body>
+</html>

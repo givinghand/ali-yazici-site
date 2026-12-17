@@ -1,25 +1,4 @@
 ---
-import Base from '../../layouts/Base.astro';
-import Icon from '../../components/Icon.astro';
-import { tools } from '../../data/tools';
+import ToolsIndex from '../../components/ToolsIndex.astro';
 ---
-<Base title="Araçlar" description="İnşaat maliyet, hakediş ve planlama hesapları için tarayıcıda çalışan mühendislik araçları.">
-  <header class="phead wrap">
-    <p class="kicker">Mühendislik araçları</p>
-    <h1>Hesap motorları.</h1>
-    <p class="lede">Teknik ofiste her gün yapılan hesapları şeffaf, kalem kalem izlenebilen araçlara dönüştürüyorum. Hesaplar tamamen tarayıcınızda çalışır; girdiğiniz veriler hiçbir yere gönderilmez.</p>
-  </header>
-  <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
-    <div class="grid3">
-      {tools.map((x, i) => (
-        <a class:list={['tool rv', x.status]} style={`--rd:${(i % 3) * 0.08}s`} href={x.status === 'planned' ? undefined : `/araclar/${x.slug}`} aria-disabled={x.status === 'planned' ? 'true' : undefined}>
-          <Icon name="tool" />
-          <span class:list={['st', x.status]}>{x.status === 'beta' ? 'Beta · kullanılabilir' : x.status === 'live' ? 'Yayında' : 'Geliştiriliyor'}</span>
-          <h3>{x.name}</h3>
-          <p>{x.text}</p>
-          <div class="tags">{x.tags.map((g) => <span>#{g}</span>)}</div>
-        </a>
-      ))}
-    </div>
-  </section>
-</Base>
+<ToolsIndex lang="tr" />

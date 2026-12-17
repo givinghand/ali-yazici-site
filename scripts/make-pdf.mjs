@@ -26,18 +26,28 @@ const page = await browser.newPage();
 for (const [lang, file] of [['tr', 'Ali_Yazici_CV_TR.pdf'], ['en', 'Ali_Yazici_CV_EN.pdf']]) {
   await page.goto(`${base}/cv/${lang}/`, { waitUntil: 'networkidle' });
   await page.evaluate(() => document.fonts.ready);
+  const ay = new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', { month: 'long', year: 'numeric' }).format(new Date());
+  const foot = lang === 'tr' ? `Ali K. Yazıcı · Özgeçmiş · Güncelleme: ${ay}` : `Ali K. Yazıcı · Resume · Updated: ${ay}`;
   await page.pdf({
     path: `public/cv/${file}`, format: 'A4', printBackground: true, preferCSSPageSize: true, tagged: true, outline: true,
+    displayHeaderFooter: true, headerTemplate: '<span></span>',
+    footerTemplate: `<div style="width:100%;font:7pt Arial,sans-serif;color:#666;padding:0 15mm;display:flex;justify-content:space-between"><span>${foot}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
   });
+  // Sayfa sayısı koruması: CV iki sayfayı aşmamalı
+  const pages = (fs.readFileSync(`public/cv/${file}`, 'latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+  if (pages !== 2) { console.error(`HATA: ${file} ${pages} sayfa (2 olmalı)`); process.exitCode = 1; }
   // ATS ve arama için PDF bilgileri (başlık, yazar, konu, anahtar kelimeler)
   const r = spawnSync('python3', ['-I', 'scripts/pdf-meta.py', `public/cv/${file}`, lang], { stdio: 'inherit' });
   if (r.status) console.warn('PDF bilgileri yazılamadı (pypdf kurulu mu?)');
   console.log('PDF:', file);
 }
+// ATS portalları için DOCX ve düz metin sürümleri (aynı veriden)
+const d = spawnSync('python3', ['-I', 'scripts/cv-docx.py'], { stdio: 'inherit' });
+if (d.status) console.warn('DOCX/TXT üretilemedi (python-docx kurulu mu?)');
 // Paylaşım görseli: animasyon tamamlandıktan sonra kahraman alanı
 const og = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
 await og.goto(`${base}/`, { waitUntil: 'networkidle' });
-await og.waitForTimeout(11000);
+await og.waitForTimeout(24000); // ASRS döngüsü: konveyör ve crane çalışırken
 await og.screenshot({ path: 'public/og.png', clip: { x: 0, y: 0, width: 1200, height: 630 } });
 console.log('og.png');
 // Sayfa bazlı görseller: dist/og/<ad>/ -> public/og/<ad>.png

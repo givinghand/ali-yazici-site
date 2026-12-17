@@ -53,5 +53,7 @@ export const EN = {
   'Mühendislik & Statik Proje': 'Engineering & structural design', 'İskra Danışmanlık (PY & Süpervizörlük)': 'Consultancy (PM & supervision)', 'Lojistik, Nakliye, FAT/SAT & Devreye Alma': 'Logistics, freight, FAT/SAT & commissioning',
   'ton': 't', 'adam-gün': 'man-days', 'adet': 'pcs', 'koridor': 'aisle', 'ayak': 'upright', 'paket': 'lot', 'ay': 'month', 'mt': 'm',
   '1. Çelik yapı': '1. Steel structure', '2. Otomasyon & konveyör': '2. Automation & conveyors', '3. İnşaat, zarf & yangın': '3. Civil, envelope & fire', '4. Yazılım, mühendislik, yönetim & risk': '4. Software, engineering, management & risk',
+  '%30 Kâr': '30% margin', '%35 Kâr': '35% margin', 'TCMB son bülten': 'CBRT latest bulletin',
+  '%20 · 2/10 tevkifat (tahsil %16)': '20% · 2/10 withholding (16% collected)', '%20 · 3/10 tevkifat (tahsil %14)': '20% · 3/10 withholding (14% collected)', '%20 · 4/10 tevkifat, yapım işleri (tahsil %12)': '20% · 4/10 withholding, construction (12% collected)', '%20 · 5/10 tevkifat (tahsil %10)': '20% · 5/10 withholding (10% collected)', '%20 · 7/10 tevkifat (tahsil %6)': '20% · 7/10 withholding (6% collected)', '%20 · 9/10 tevkifat (tahsil %2)': '20% · 9/10 withholding (2% collected)', '%10 · 4/10 tevkifat (tahsil %6)': '10% · 4/10 withholding (6% collected)',
 };
 export const tx = (lang) => (s) => (lang === 'en' && s != null && Object.prototype.hasOwnProperty.call(EN, String(s)) ? EN[String(s)] : s);

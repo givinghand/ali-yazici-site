@@ -1,0 +1,39 @@
+---
+title: "How to build a unit rate analysis"
+description: "From material, labour and plant inputs to a unit rate: analysis structure, productivity and waste assumptions, overheads and profit, and keeping analyses up to date."
+date: 2026-12-12
+category: Maliyet
+tags: [unit-rate, analysis, tender, cost, technical-office]
+---
+
+The price of a work item is a single line as a figure; but behind it there is an **analysis**. The analysis shows why the figure is what it is and explains what changed when the price changes. In tenders, in additional work and in subcontractor negotiations it answers the same question: *what is this price based on?*
+
+## The structure of the analysis
+
+A unit rate analysis consists of three input groups:
+
+- **Material:** Quantity required for one unit of work × unit price. Waste and losses should be written here explicitly.
+- **Labour:** Crew make-up (foreman, tradesman, labourer) and the crew's daily output. Unit labour = crew daily cost ÷ daily output.
+- **Plant and equipment:** Hourly plant cost ÷ hourly output; whether fuel and operator are included should be stated separately.
+
+**Overheads and profit** are added to the sum of these three. In public works, the logic of the official unit price books guides the structure of rates and analyses; in the private sector, the company's own actual data should be the basis.
+
+## Productivity is the heart of the analysis
+
+Material quantities come from the drawings; disputes mostly arise over **productivity**. How many square metres of formwork a crew erects per day changes with storey height, number of repetitions, weather and equipment. Updating the productivity assumption with actual data from site turns the analysis from a guess into a measurement.
+
+## Waste and losses
+
+It is easy to pass over waste with "let's put 5%", but the difference by item is large: pump and formwork losses in ready-mix concrete, cutting offcuts and laps in reinforcement, cutting and breakage in tiles. A justified waste rate for each item improves the accuracy of both the tender and purchasing.
+
+## Overheads and profit
+
+Site overheads (staff, site office, energy, insurance, bond costs) and head office costs are distributed over the unit rates. The profit rate is set by the market and the level of risk. In the cost engines on this site I left profit selectable from 0% to 35%, because it comes not from the analysis but from **a commercial decision**.
+
+## Keeping the analysis alive
+
+If an analysis is done once and left, it loses its validity within a few months. It needs updating as material prices and labour costs change. A practical way: link the inputs to index groups (cement and concrete, iron and steel, labour and so on) and update the analysis automatically as the index changes. The [structural frame cost engine](/en/tools/structural-frame-cost) updates its unit rates this way, using Yİ-ÜFE and TÜFE.
+
+## In short
+
+A good analysis consists of a measurable quantity, realistic productivity, justified waste and a clear overhead–profit structure. Such an analysis is also the strongest basis in a price negotiation.

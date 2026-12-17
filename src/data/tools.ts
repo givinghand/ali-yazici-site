@@ -1,12 +1,24 @@
-// Araçlar kataloğu. Yeni bir motor eklemek için:
-// 1) src/pages/araclar/<slug>.astro sayfasını oluşturun
+// Araçlar kataloğu (TR/EN aynı içerik). Yeni bir motor eklemek için:
+// 1) src/components/<Ad>.astro bileşenini ve TR/EN sayfalarını oluşturun (bkz. src/i18n.ts sayfa eşleri)
 // 2) Buraya bir kayıt ekleyin, status: 'live' yapın.
-export type Tool = { slug: string; name: string; text: string; status: 'live' | 'beta' | 'planned'; tags: string[] };
+export type Tool = { slug: string; status: 'live' | 'beta' | 'planned'; tr: { name: string; text: string; tags: string[] }; en: { name: string; text: string; tags: string[] } };
 
 export const tools: Tool[] = [
-  { slug: 'asrs-anahtar-teslim', name: 'ASRS anahtar teslim hesap motoru', text: 'Otomatik depo projelerinde çelik yapı, stacker crane, konveyör, saha işleri ve yazılımı tek BOQ’da toplar; canlı TCMB kuru ve TÜFE / Yİ-ÜFE ile teklif bedelini hesaplar.', status: 'live', tags: ['Maliyet', 'ASRS', 'Canlı veri'] },
-  { slug: 'kaba-yapi-maliyet', name: 'Kaba yapı maliyet motoru', text: 'Alan, kat ve yapı tipinden beton, donatı ve kalıp metrajını türetir; birim fiyatlarla kaba yapı maliyetini kalem kalem hesaplar.', status: 'beta', tags: ['Maliyet', 'Metraj'] },
-  { slug: 'fiyat-farki', name: 'Yİ-ÜFE fiyat farkı hesaplayıcı', text: 'Kamu yapım işlerinde F = An × B × (Pn − 1): TÜFE ve Yİ-ÜFE canlı dolar, ağırlıklı formül veya genel endeks yöntemiyle hakediş fiyat farkını hesaplar.', status: 'live', tags: ['Hakediş', 'Fiyat farkı', 'Canlı veri'] },
-  { slug: 'nakit-akisi', name: 'Nakit akışı ve S-eğrisi', text: 'İş programından aylık harcama dağılımı, kümülatif S-eğrisi ve finansman ihtiyacı.', status: 'planned', tags: ['Planlama', 'Finans'] },
-  { slug: 'ihale-teklif', name: 'İhale teklif analizi', text: 'Taşeron tekliflerini kalem bazında karşılaştırma, risk payı ve kâr senaryoları.', status: 'planned', tags: ['İhale'] },
+  { slug: 'asrs-anahtar-teslim', status: 'live',
+    tr: { name: 'ASRS anahtar teslim hesap motoru', text: 'Otomatik depo projelerinde çelik yapı, stacker crane, konveyör, saha işleri ve yazılımı tek BOQ’da toplar; canlı TCMB kuru ve TÜFE / Yİ-ÜFE ile teklif bedelini hesaplar.', tags: ['Maliyet', 'ASRS', 'Canlı veri'] },
+    en: { name: 'ASRS turnkey cost engine', text: 'Brings steel structure, stacker cranes, conveyors, site works and software for automated warehouses into one BOQ; prices the bid with the live CBRT rate and CPI / PPI.', tags: ['Cost', 'ASRS', 'Live data'] } },
+  { slug: 'kaba-yapi-maliyet', status: 'beta',
+    tr: { name: 'Kaba yapı maliyet motoru', text: 'Alan, kat ve yapı tipinden beton, donatı ve kalıp metrajını türetir; endekslerle güncellenen birim fiyatlarla kaba yapı maliyetini kalem kalem hesaplar.', tags: ['Maliyet', 'Metraj'] },
+    en: { name: 'Structural frame cost engine', text: 'Derives concrete, rebar and formwork quantities from area, storeys and building type; prices the frame item by item with index-updated unit prices.', tags: ['Cost', 'Quantities'] } },
+  { slug: 'fiyat-farki', status: 'live',
+    tr: { name: 'Yİ-ÜFE fiyat farkı hesaplayıcı', text: 'Kamu yapım işlerinde F = An × B × (Pn − 1): TÜFE ve Yİ-ÜFE alt sektör endeksleri otomatik gelir; ağırlıklı formül veya genel endeks yöntemiyle hakediş fiyat farkını hesaplar.', tags: ['Hakediş', 'Fiyat farkı', 'Canlı veri'] },
+    en: { name: 'Price escalation calculator', text: 'Turkish public works, F = An × B × (Pn − 1): CPI and PPI sub-sector indices load automatically; calculates payment escalation with the weighted formula or the general index.', tags: ['Payments', 'Escalation', 'Live data'] } },
+  { slug: 'nakit-akisi', status: 'planned',
+    tr: { name: 'Nakit akışı ve S-eğrisi', text: 'İş programından aylık harcama dağılımı, kümülatif S-eğrisi ve finansman ihtiyacı.', tags: ['Planlama', 'Finans'] },
+    en: { name: 'Cash flow and S-curve', text: 'Monthly spend distribution, cumulative S-curve and financing need from the work programme.', tags: ['Planning', 'Finance'] } },
+  { slug: 'ihale-teklif', status: 'planned',
+    tr: { name: 'İhale teklif analizi', text: 'Taşeron tekliflerini kalem bazında karşılaştırma, risk payı ve kâr senaryoları.', tags: ['İhale'] },
+    en: { name: 'Tender bid analysis', text: 'Item-by-item comparison of subcontractor bids, risk allowance and margin scenarios.', tags: ['Tender'] } },
 ];
+export const toolStatus = (s: Tool['status'], lang: 'tr' | 'en') =>
+  s === 'beta' ? (lang === 'tr' ? 'Beta · kullanılabilir' : 'Beta · available') : s === 'live' ? (lang === 'tr' ? 'Yayında' : 'Live') : (lang === 'tr' ? 'Geliştiriliyor' : 'In development');

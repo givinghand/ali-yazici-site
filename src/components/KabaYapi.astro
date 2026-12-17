@@ -1,0 +1,281 @@
+---
+// Kaba yapı maliyet motoru (TR/EN). Birim fiyatlar elle girilmez: baz ay fiyatları TÜİK Yİ-ÜFE alt endeksleri ve TÜFE ile otomatik güncellenir.
+import Base from '../layouts/Base.astro';
+import { LISTS } from '../lib/asrs.js';
+import { tx } from '../lib/asrs-en.js';
+import { tt, href, type Lang } from '../i18n';
+interface Props { lang?: Lang }
+const { lang = 'tr' } = Astro.props;
+const T = tt(lang), L = tx(lang);
+const geo = [
+  { id: 'alan', label: T('Toplam inşaat alanı', 'Total construction area'), unit: 'm²', v: 4200, step: 50 },
+  { id: 'kat', label: T('Kat adedi', 'Number of storeys'), unit: T('kat', 'no.'), v: 9, step: 1 },
+];
+const ratio = [
+  { id: 'rb', label: T('Beton oranı', 'Concrete ratio'), unit: 'm³/m²', v: 0.42, step: 0.01 },
+  { id: 'rd', label: T('Donatı oranı', 'Reinforcement ratio'), unit: 'kg/m³', v: 105, step: 1 },
+  { id: 'rk', label: T('Kalıp oranı', 'Formwork ratio'), unit: 'm²/m²', v: 2.6, step: 0.05 },
+];
+// Baz ay (BAZ) birim fiyatları ve güncelleme endeksi. Endeks kodları TÜİK Yİ-ÜFE (2003=100); TUFE = işçilik.
+const prices = [
+  { id: 'pb', label: T('Hazır beton (C30/37)', 'Ready-mix concrete (C30/37)'), unit: 'TL/m³', base: 4250, idx: [['23.63', 1]], src: T('Yİ-ÜFE 23.63 hazır beton', 'PPI 23.63 ready-mix concrete') },
+  { id: 'pp', label: T('Pompa ve döküm işçiliği', 'Pumping and placing labour'), unit: 'TL/m³', base: 450, idx: [['TUFE', 1]], src: T('TÜFE (işçilik)', 'CPI (labour)') },
+  { id: 'pd', label: T('Donatı çeliği (B500C)', 'Reinforcing steel (B500C)'), unit: 'TL/ton', base: 27500, idx: [['24.1', 1]], src: T('Yİ-ÜFE 24.1 demir-çelik', 'PPI 24.1 iron and steel') },
+  { id: 'pi', label: T('Donatı işçiliği', 'Rebar fixing labour'), unit: 'TL/ton', base: 6500, idx: [['TUFE', 1]], src: T('TÜFE (işçilik)', 'CPI (labour)') },
+  { id: 'pk', label: T('Kalıp (malzeme + işçilik)', 'Formwork (material + labour)'), unit: 'TL/m²', base: 780, idx: [['16', 0.5], ['TUFE', 0.5]], src: T('%50 Yİ-ÜFE 16 ağaç ürünleri + %50 TÜFE', '50% PPI 16 wood products + 50% CPI') },
+];
+const BAZ = '2026-11';
+const [by, bm] = BAZ.split('-').map(Number);
+const bazAd = new Date(Date.UTC(by, bm - 1, 1)).toLocaleDateString(lang === 'en' ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const kdvOpts = LISTS.kdv as [string, number][];
+---
+<Base lang={lang} title={T('Kaba yapı maliyet motoru', 'Structural frame cost engine')} description={T('Alan, kat ve yapı tipinden beton, donatı ve kalıp metrajı ile kaba yapı maliyetini kalem kalem hesaplayan araç; birim fiyatlar endekslerle otomatik güncellenir.', 'Derives concrete, rebar and formwork quantities from area, storeys and building type and prices the structural frame item by item; unit prices update automatically with indices.')}>
+  <header class="phead wrap" style="padding-bottom:28px">
+    <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a> · Beta</p>
+    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Kaba yapı maliyet motoru.', 'Structural frame cost engine.')}</h1>
+    <p class="lede">{T('Betonarme karkasın beton, donatı ve kalıp metrajını oranlardan türetir; birim fiyatlarla maliyeti ve fiyat duyarlılığını hesaplar. Birim fiyatlar TÜİK endeksleriyle her ay otomatik güncellenir. Ön fizibilite ve teklif kontrolü içindir; kesin metrajın yerini tutmaz.', 'Derives the concrete, rebar and formwork quantities of a reinforced-concrete frame from ratios and prices the cost and its sensitivity. Unit prices update automatically every month with TurkStat indices. For pre-feasibility and bid checks; it does not replace a detailed take-off.')}</p>
+  </header>
+
+  <section class="wrap calc" style="padding-bottom:clamp(64px,8vw,120px)">
+    <form id="calc" class="inputs" autocomplete="off">
+      <fieldset>
+        <legend>{T('Yapı tipi', 'Building type')}</legend>
+        <div class="seg" role="group" aria-label={T('Yapı tipi hazır ayarı', 'Building type preset')}>
+          <button type="button" data-p="konut" aria-pressed="true">{T('Konut', 'Residential')}</button>
+          <button type="button" data-p="ofis" aria-pressed="false">{T('Ticari / ofis', 'Commercial / office')}</button>
+          <button type="button" data-p="depo" aria-pressed="false">{T('Depo / endüstriyel', 'Warehouse / industrial')}</button>
+        </div>
+      </fieldset>
+      {[[T('Proje', 'Project'), geo], [T('Metraj oranları', 'Quantity ratios'), ratio]].map(([title, list]: any) => (
+        <fieldset>
+          <legend>{title}</legend>
+          {list.map((f: any) => (
+            <label for={f.id}><span>{f.label}</span>
+              <span class="in"><input id={f.id} name={f.id} type="number" inputmode="decimal" min="0" step={f.step} value={f.v} data-def={f.v} /><em>{f.unit}</em></span>
+            </label>
+          ))}
+        </fieldset>
+      ))}
+      <fieldset>
+        <legend>{T('Birim fiyatlar', 'Unit prices')}</legend>
+        <p class="note">{T(`Baz fiyatlar ${bazAd} piyasa fiyatlarıdır; endekslerle otomatik güncellenir.`, `Base prices are ${bazAd} market prices and update automatically with the indices.`)}</p>
+        {prices.map((p) => (
+          <div class="pr" data-id={p.id} data-base={p.base} data-idx={JSON.stringify(p.idx)}><span>{p.label}</span><b><span class="pv">—</span> {p.unit}</b><small>{p.src} · ×<span class="pk">—</span></small></div>
+        ))}
+      </fieldset>
+      <fieldset>
+        <legend>{T('Ek oranlar', 'Add-ons')}</legend>
+        <label for="gg"><span>{T('Genel gider ve kâr', 'Overhead and profit')}</span><span class="in"><select id="gg" name="gg" data-def="15">{[0, 5, 10, 15, 20, 25, 30, 35].map((v) => <option value={v} selected={v === 15}>%{v}</option>)}</select></span></label>
+        <label for="bk"><span>{T('Beklenmeyen giderler', 'Contingency')}</span><span class="in"><input id="bk" name="bk" type="number" inputmode="decimal" min="0" step="1" value="5" data-def="5" /><em>%</em></span></label>
+        <label for="kdv"><span>{T('KDV', 'VAT')}</span><span class="in"><select id="kdv" name="kdv" data-def="0">{kdvOpts.map(([n, v], i) => <option value={i} data-r={v} selected={i === 0}>{L(n)}</option>)}</select></span></label>
+      </fieldset>
+      <p class="note">{T('Girdileriniz bu tarayıcıda saklanır.', 'Your inputs are stored in this browser.')}</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn" type="button" id="reset">{T('Varsayılanlara dön', 'Reset to defaults')}</button>
+      </div>
+    </form>
+
+    <div class="out" aria-live="polite">
+      <div class="total bp">
+        <span>{T('Toplam kaba yapı maliyeti (KDV dahil)', 'Total structural frame cost (incl. VAT)')}</span>
+        <strong id="o-total">—</strong>
+        <div class="sub2"><div><small>{T('m² başına', 'Per m²')}</small><b id="o-m2">—</b></div><div><small>{T('Kat başına', 'Per storey')}</small><b id="o-kat">—</b></div><div><small>{T('KDV hariç', 'Excl. VAT')}</small><b id="o-net">—</b></div></div>
+      </div>
+      <h3>{T('Metraj', 'Quantities')}</h3>
+      <div class="qty">
+        <div><b id="q-b">—</b><span>{T('m³ beton', 'm³ concrete')}</span></div>
+        <div><b id="q-d">—</b><span>{T('ton donatı', 't rebar')}</span></div>
+        <div><b id="q-k">—</b><span>{T('m² kalıp', 'm² formwork')}</span></div>
+      </div>
+      <h3>{T('Maliyet dağılımı', 'Cost breakdown')}</h3>
+      <div id="bars" class="bars"></div>
+      <h3>{T('Fiyat duyarlılığı', 'Price sensitivity')} <small class="muted">{T('birim fiyat %10 artarsa toplam ne kadar değişir', 'change in total if a unit price rises 10%')}</small></h3>
+      <div id="sens" class="bars sens"></div>
+      <p class="note" id="src" style="margin-top:16px"></p>
+      <button class="btn ghost" type="button" data-print style="margin-top:12px;margin-right:8px">{T('Yazdır / PDF', 'Print / PDF')}</button><button class="btn red" type="button" id="copy" style="margin-top:12px">{T('Özeti kopyala', 'Copy summary')}</button>
+      <span id="copied" class="dim" style="margin-left:12px"></span>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .calc { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: start }
+  @media (max-width: 900px) { .calc { grid-template-columns: 1fr } }
+  .out { position: sticky; top: 92px }
+  @media (max-width: 900px) { .out { position: static } }
+  fieldset { border: 0; border-top: 1.5px solid var(--ink); margin: 0 0 24px; padding: 14px 0 0 }
+  legend { font: 800 18px/1 var(--display); padding: 0 12px 0 0 }
+  label { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 15px }
+  .in { display: flex; align-items: center; border: 1px solid var(--rule); background: var(--paper-2); border-radius: 4px; transition: border-color .2s }
+  .in:focus-within { border-color: var(--acc) }
+  .in select { flex: 1 1 auto; width: 0; min-height: 44px; border: 0; background: none; color: inherit; font: 500 14px var(--mono); padding: 0 8px; outline: none; cursor: pointer }
+  .in select option { background: var(--paper); color: var(--ink) }
+  .pr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--rule); font-size: 15px }
+  .pr b { font: 500 15.5px var(--mono); color: var(--num); text-align: right; white-space: nowrap }
+  .pr small { grid-column: 1 / -1; font: 500 11.5px var(--mono); color: var(--ink-2) }
+  .in input { flex: 1 1 auto; width: 0; min-height: 44px; border: 0; background: none; color: inherit; font: 500 16px var(--mono); padding: 0 10px; text-align: right; outline: none }
+  .in em { flex: none; font: 500 12.5px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px; white-space: nowrap }
+  @media (max-width: 420px) { label { grid-template-columns: 1fr } }
+  .seg { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 6px }
+  .seg button { min-height: 44px; padding: 0 14px; border: 1px solid var(--rule); background: none; color: inherit; border-radius: 999px; font: 500 14.5px var(--body); cursor: pointer }
+  .seg button[aria-pressed=true] { background: var(--ink); color: var(--paper); border-color: var(--ink) }
+  .note { font-size: 14px; color: var(--ink-2); margin: 8px 0 20px }
+  .total { padding: 28px; border-radius: 2px }
+  .total > span { color: #a9bed3; font-size: 15px }
+  .total strong { display: block; font: 800 clamp(40px, 5.5vw, 68px)/1.05 var(--display); font-stretch: 115%; margin: 8px 0 22px; letter-spacing: -.02em; word-break: break-word }
+  .sub2 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 16px }
+  .sub2 small { display: block; color: #a9bed3; font-size: 13px }
+  .sub2 b { font: 600 17px var(--mono) }
+  @media (max-width: 520px) { .sub2 { grid-template-columns: 1fr } }
+  .out h3 { font-size: 20px; margin: 32px 0 12px }
+  .out h3 small { font: 400 14px var(--body); margin-left: 6px }
+  .qty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--rule) }
+  .qty div { container-type: inline-size; padding: 16px; border-right: 1px solid var(--rule) }
+  .qty div:last-child { border-right: 0 }
+  .qty b { display: block; font: 800 clamp(16px, 17cqi, 30px)/1.1 var(--display); font-stretch: 112% }
+  .qty span { color: var(--ink-2); font-size: 14px }
+  :global(.bars) { display: grid; gap: 10px }
+  :global(.bars .r) { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr) minmax(max-content, auto); gap: 14px; align-items: center; font-size: 15px }
+  :global(.bars .t) { height: 14px; background: var(--paper-2); position: relative; overflow: hidden }
+  :global(.bars .t i) { position: absolute; inset: 0 auto 0 0; background: var(--ink); transition: width .6s var(--ease) }
+  :global(.bars .r:first-child .t i) { background: var(--acc) }
+  :global(.bars .v) { font: 500 14px var(--mono); text-align: right; white-space: nowrap }
+  :global(.sens .t i) { background: var(--acc) !important; opacity: .75 }
+  @media (max-width: 560px) { :global(.bars .r) { grid-template-columns: 1fr auto } :global(.bars .t) { grid-column: 1 / -1; grid-row: 2 } }
+  .total strong, .qty b { color: var(--num) }
+  .total strong { color: var(--num-bp) }
+</style>
+
+<script>
+  const EN = document.documentElement.lang === 'en';
+  const Tr = (tr: string, en: string) => (EN ? en : tr);
+  const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+  const BAZ = '2026-11';
+  const PRESETS: Record<string, Record<string, number>> = {
+    konut: { rb: 0.42, rd: 105, rk: 2.6 },
+    ofis: { rb: 0.48, rd: 115, rk: 2.4 },
+    depo: { rb: 0.30, rd: 95, rk: 1.6 },
+  };
+  const KEY = 'kaba-yapi-maliyet:v2';
+  const tl = (n: number, d = 0) => n.toLocaleString(EN ? 'en-GB' : 'tr-TR', { maximumFractionDigits: d, minimumFractionDigits: d });
+  const money = (n: number) => (EN ? `TRY ${tl(n)}` : `${tl(n)} TL`);
+  const pct = (n: number) => (EN ? `${tl(n, 1)}%` : `%${tl(n, 1)}`);
+  const short = (n: number) => (n >= 1e6 ? (EN ? `TRY ${tl(n / 1e6, 2)}m` : `${tl(n / 1e6, 2)} milyon TL`) : money(n));
+  const S = new Map<string, Record<string, number>>();
+  let son = '';
+
+  async function boot() {
+    const form = document.getElementById('calc') as HTMLFormElement | null;
+    if (!form || form.dataset.ready) return;
+    form.dataset.ready = '1';
+    const inputs = [...form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input[type=number], select')];
+    const $ = (id: string) => document.getElementById(id)!;
+    const val = (id: string) => Math.max(0, parseFloat(($(id) as HTMLInputElement).value.replace(',', '.')) || 0);
+    let summary = '';
+    const price: Record<string, number> = {};
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (saved) {
+        inputs.forEach((i) => { if (saved[i.id] != null) i.value = saved[i.id]; });
+        if (saved._p) form.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.p === saved._p)));
+      }
+    } catch {}
+
+    const prices = () => {
+      form.querySelectorAll<HTMLElement>('.pr').forEach((r) => {
+        const idx = JSON.parse(r.dataset.idx!) as [string, number][];
+        let k = 0, ok = true;
+        for (const [code, w] of idx) {
+          const s = S.get(code); if (!s) { ok = false; break; }
+          const ks = Object.keys(s).sort(); const b = s[BAZ] ?? s[ks.filter((x) => x <= BAZ).at(-1)!], g = s[ks.at(-1)!];
+          if (!(b > 0 && g > 0)) { ok = false; break; }
+          k += w * (g / b);
+        }
+        if (!ok) k = 1;
+        price[r.dataset.id!] = +r.dataset.base! * k;
+        r.querySelector('.pv')!.textContent = tl(price[r.dataset.id!]);
+        r.querySelector('.pk')!.textContent = tl(k, 4);
+      });
+    };
+
+    const calc = () => {
+      const A = val('alan'), K = Math.max(1, val('kat'));
+      const vb = A * val('rb');
+      const td = vb * val('rd') / 1000;
+      const ak = A * val('rk');
+      const lines = [
+        [Tr('Hazır beton', 'Ready-mix concrete'), vb * price.pb],
+        [Tr('Donatı çeliği', 'Reinforcing steel'), td * price.pd],
+        [Tr('Kalıp', 'Formwork'), ak * price.pk],
+        [Tr('Donatı işçiliği', 'Rebar fixing labour'), td * price.pi],
+        [Tr('Pompa ve döküm', 'Pumping and placing'), vb * price.pp],
+      ] as [string, number][];
+      lines.sort((a, b) => b[1] - a[1]);
+      const direct = lines.reduce((s, l) => s + l[1], 0);
+      const kdv = +(($('kdv') as HTMLSelectElement).selectedOptions[0]?.dataset.r || 0);
+      const mult = (1 + val('gg') / 100) * (1 + val('bk') / 100);
+      const net = direct * mult;
+      const total = net * (1 + kdv);
+      $('o-total').textContent = money(total);
+      $('o-m2').textContent = A ? `${tl(total / A)} TL` : '—';
+      $('o-kat').textContent = short(total / K);
+      $('o-net').textContent = short(net);
+      $('q-b').textContent = tl(vb);
+      $('q-d').textContent = tl(td, 1);
+      $('q-k').textContent = tl(ak);
+      const max = lines[0][1] || 1;
+      $('bars').innerHTML = lines.map(([n, v]) => `<div class="r"><span>${n}</span><span class="t"><i style="width:${(v / max) * 100}%"></i></span><span class="v">${pct(direct ? v / direct * 100 : 0)} · ${short(v)}</span></div>`).join('');
+      const sens = lines.map(([n, v]) => [n, v * 0.1 * mult * (1 + kdv)] as [string, number]);
+      const sm = sens[0][1] || 1;
+      $('sens').innerHTML = sens.map(([n, v]) => `<div class="r"><span>${n} ${EN ? "+10%" : "+%10"}</span><span class="t"><i style="width:${(v / sm) * 100}%"></i></span><span class="v">+${short(v)}</span></div>`).join('');
+      const kdvAd = ($('kdv') as HTMLSelectElement).selectedOptions[0]?.textContent || '';
+      summary = [
+        Tr(`Kaba yapı maliyet özeti — ${tl(A)} m², ${K} kat`, `Structural frame cost summary — ${tl(A)} m², ${K} storeys`),
+        Tr(`Beton: ${tl(vb)} m³ · Donatı: ${tl(td, 1)} ton · Kalıp: ${tl(ak)} m²`, `Concrete: ${tl(vb)} m³ · Rebar: ${tl(td, 1)} t · Formwork: ${tl(ak)} m²`),
+        ...lines.map(([n, v]) => `${n}: ${money(v)}`),
+        `${Tr('Doğrudan maliyet', 'Direct cost')}: ${money(direct)}`,
+        Tr(`Genel gider ve kâr %${val('gg')}, beklenmeyen %${val('bk')} → KDV hariç: ${money(net)}`, `Overhead and profit ${val('gg')}%, contingency ${val('bk')}% → excl. VAT: ${money(net)}`),
+        Tr(`Toplam (KDV ${kdvAd}): ${money(total)} · m² başına ${tl(A ? total / A : 0)} TL`, `Total (VAT ${kdvAd}): ${money(total)} · per m² ${tl(A ? total / A : 0)} TL`),
+      ].join('\n');
+      try {
+        const s: Record<string, string> = {};
+        inputs.forEach((i) => (s[i.id] = i.value));
+        s._p = form.querySelector<HTMLButtonElement>('.seg [aria-pressed=true]')?.dataset.p || '';
+        localStorage.setItem(KEY, JSON.stringify(s));
+      } catch {}
+    };
+
+    try {
+      const [p, e] = await Promise.all([fetch(`${BASE}data/piyasa.json`, { cache: 'no-cache' }).then((r) => r.json()), fetch(`${BASE}data/endeks.json`, { cache: 'no-cache' }).then((r) => r.json())]);
+      for (const [k, v] of Object.entries<any>(e.kodlar || {})) S.set(k, v.seri);
+      S.set('TUFE', Object.fromEntries((p.tufe?.seri || []).map((r: any) => [r[0], r[1]])));
+      son = Object.keys(S.get('GENEL') || {}).sort().at(-1) || '';
+    } catch {}
+    const ay = (k: string) => { if (!k) return ''; const [y, m] = k.split('-').map(Number); return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString(EN ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' }); };
+    $('src').textContent = son ? Tr(`Birim fiyat endeksleri: TÜİK Yİ-ÜFE ve TÜFE · son veri ${ay(son)} · her ay otomatik güncellenir.`, `Unit price indices: TurkStat PPI and CPI · latest ${ay(son)} · updated automatically every month.`) : Tr('Endeks verisi yüklenemedi; baz fiyatlar kullanılıyor.', 'Index data could not be loaded; base prices are used.');
+    prices();
+
+    form.addEventListener('input', calc);
+    form.addEventListener('change', calc);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    form.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.addEventListener('click', () => {
+      form.querySelectorAll('.seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      const p = PRESETS[b.dataset.p!];
+      Object.entries(p).forEach(([k, v]) => (($(k) as HTMLInputElement).value = String(v)));
+      calc();
+    }));
+    $('reset').addEventListener('click', () => {
+      inputs.forEach((i) => (i.value = i.dataset.def!));
+      form.querySelectorAll('.seg button').forEach((x, i) => x.setAttribute('aria-pressed', String(i === 0)));
+      calc();
+    });
+    $('copy').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(summary); $('copied').textContent = Tr('Kopyalandı', 'Copied'); }
+      catch { $('copied').textContent = Tr('Kopyalanamadı', 'Copy failed'); }
+      setTimeout(() => ($('copied').textContent = ''), 2500);
+    });
+    calc();
+  }
+  document.addEventListener('astro:page-load', boot);
+</script>

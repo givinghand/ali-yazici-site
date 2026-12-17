@@ -37,8 +37,9 @@ export const LISTS = {
   iskra: [['Uzaktan / Kısmi Destek', 0.6], ['Standart Proje Yönetimi', 1], ['Tam Zamanlı Süpervizör', 1.4]],
   yogunluk: [['Düşük (×0,80)', 0.8], ['Standart (×1,00)', 1], ['Yoğun (×1,25)', 1.25]],
   kaynak: ['Tedarikçi Teklifi', 'Gerçekleşen (Önceki Proje)', 'Doğrulanmamış Tahmin', 'Girilmedi'],
-  kar: [['%0 Kâr', 0], ['%5 Kâr', 0.05], ['%8 Kâr', 0.08], ['%10 Kâr', 0.1], ['%12 Kâr', 0.12], ['%15 Kâr', 0.15], ['%20 Kâr', 0.2], ['%25 Kâr', 0.25]],
-  kdv: [['%20 (Standart)', 0.2], ['%10', 0.1], ['%1', 0.01], ['%0 (İstisna/İhracat)', 0]],
+  kar: [0, 5, 10, 15, 20, 25, 30, 35].map((k) => [`%${k} Kâr`, k / 100]),
+  // Tevkifatlı seçeneklerde değer, yüklenicinin tahsil ettiği KDV oranıdır: %20 × (1 − tevkifat payı)
+  kdv: [['%20 (Standart)', 0.2], ['%20 · 2/10 tevkifat (tahsil %16)', 0.16], ['%20 · 3/10 tevkifat (tahsil %14)', 0.14], ['%20 · 4/10 tevkifat, yapım işleri (tahsil %12)', 0.12], ['%20 · 5/10 tevkifat (tahsil %10)', 0.1], ['%20 · 7/10 tevkifat (tahsil %6)', 0.06], ['%20 · 9/10 tevkifat (tahsil %2)', 0.02], ['%10', 0.1], ['%10 · 4/10 tevkifat (tahsil %6)', 0.06], ['%1', 0.01], ['%0 (İstisna/İhracat)', 0]],
 };
 
 // ---------------------------------------------------------------- Arka Hesap Kitap G–K: fiziksel katsayılar ve tarifeler
@@ -127,13 +128,15 @@ export const defaultInputs = () => ({
   deprem: '3 Aksta Bir (Standart)', kuleVinc: '✓', mobilVinc: '—',
   konvMt: 350, konvTip: 'Palet Konveyörü (Ağır)', transfer: 'Standart Transfer', crane: 'Tek Derinlik (Single)', yazilim: 'Standart WCS + ERP',
   zemin: 'Standart Beton', grout: 'Standart Ayak Groutu', yangin: 'Tavan + Raf İçi (In-Rack)', iskra: 'Standart Proje Yönetimi', konaklama: '—',
-  L: null, W: null, H: null, ray: null, palet: null, ayak: null, ankraj: null, zarf: null, muh: null, manuelKur: 55.24,
+  L: null, W: null, H: null, ray: null, palet: null, ayak: null, ankraj: null, zarf: null, muh: null,
   kalem: KALEMLER.map((k) => ({ aktif: '✓', yog: 'Standart (×1,00)', kaynak: k[0] === '3.06' || k[0] === '4.02' ? 'Girilmedi' : 'Doğrulanmamış Tahmin' })),
   kar: 0, kdv: '%20 (Standart)',
 });
 
 // Endeksler (Arka Hesap Kitap A5:D10). Canlı veriler market nesnesinden gelir.
-export const defaultIndex = () => ({ tufeBaz: 100, tufeGuncel: 100, yiufeBaz: 100, yiufeGuncel: 100, asgariBaz: 100, asgariGuncel: 100, eurCanli: null });
+export const defaultIndex = () => ({ tufeBaz: 100, tufeGuncel: 100, yiufeBaz: 100, yiufeGuncel: 100, asgariBaz: 100, asgariGuncel: 100, eurCanli: null, eurSon: null });
+// Katsayı tablosundaki TL tarifelerin fiyat ayı. Endeks oranları bu aydan son yayımlanan aya kadar otomatik uygulanır.
+export const MODEL_BAZ_AY = '2026-11';
 
 const look = (list, key, col = 1) => { const r = list.find((x) => x[0] === key); if (!r) throw new Error(`Listede yok: ${key}`); return r[col]; };
 
@@ -144,8 +147,8 @@ export function compute(I, P = defaultParams(), X = defaultIndex()) {
   A.D6 = X.yiufeGuncel / X.yiufeBaz;
   A.D7 = X.asgariGuncel / X.asgariBaz;
   A.D8 = 0.5 * A.D5 + 0.5 * A.D7;
-  A.C9 = N(I.manuelKur) > 0 ? I.manuelKur : EKSIK;
-  A.C10 = num(X.eurCanli) ? X.eurCanli : A.C9; // WEBSERVICE başarısızsa manuel kur
+  A.C9 = num(X.eurSon) ? X.eurSon : EKSIK; // canlı kur alınamazsa son yayımlanan TCMB bülteni
+  A.C10 = num(X.eurCanli) ? X.eurCanli : A.C9;
   A.D9 = A.C10;
   A.kurCanli = num(X.eurCanli);
 
@@ -281,7 +284,7 @@ export function compute(I, P = defaultParams(), X = defaultIndex()) {
       tonaj: I.tonaj, adamGun: A.C40, sureAy: A.W18, koridor: I.koridor,
       birimM2: num(A.V7) ? G31 / A.V7 : EKSIK, tabanM2: A.V7,
       paletBasi: N(I.palet) > 0 ? G31 / I.palet : EKSIK, palet: I.palet,
-      dogrulanmis, eksik, kontrol, kur: A.V10, kurKaynak: A.kurCanli && I.kur === 'Canlı TCMB (Oto)' ? 'TCMB canlı' : 'manuel',
+      dogrulanmis, eksik, kontrol, kur: A.V10, kurKaynak: A.kurCanli ? 'TCMB canlı' : 'TCMB son bülten',
     },
   };
 }

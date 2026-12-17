@@ -1,0 +1,183 @@
+---
+// Ana sayfa (TR/EN aynı içerik): tanıtım, içindekiler, özet, yaklaşım, projeler, firmalar, eğitim, sertifikalar,
+// yetkinlikler, diller, üyelikler, referanslar, araçlar, yazılar ve iletişim tek sayfada.
+import Base from '../layouts/Base.astro';
+import Gantt from './Gantt.astro';
+import Jobs from './Jobs.astro';
+import Contact from './Contact.astro';
+import Logos from './Logos.astro';
+import Profile from './Profile.astro';
+import Icon from './Icon.astro';
+import { getCollection } from 'astro:content';
+import { cv, fmtDate } from '../data/site';
+import { tools, toolStatus } from '../data/tools';
+import { tt, href, catName, type Lang } from '../i18n';
+interface Props { lang?: Lang }
+const { lang = 'tr' } = Astro.props;
+const T = tt(lang);
+const t = cv[lang];
+const tr = lang === 'tr';
+const posts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/'))))
+  .sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+const pubs = (await getCollection('yayinlar', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+const icons = ['cost', 'time', 'hse', 'portfolio'];
+const big = tr ? ['750K $', '−2 hafta', '500K+', '84'] : ['$750K', '−2 weeks', '500K+', '84'];
+const skills = t.skills.flatMap((g: any) => g.items);
+const sectors = tr
+  ? ['Yüksek katlı konut', 'Otomatik depo (ASRS)', 'Altyapı', 'Endüstriyel tesis', 'Hakediş', 'Fiyat farkı', 'Nakit akışı', 'Primavera P6', 'Keşif ve metraj', 'İSG', 'Kalite kontrol']
+  : ['High-rise housing', 'Automated warehouse (ASRS)', 'Infrastructure', 'Industrial facility', 'Progress payments', 'Price escalation', 'Cash flow', 'Primavera P6', 'Estimating and take-off', 'HSE', 'Quality control'];
+const id = tr
+  ? { ozet: 'ozet', yak: 'yaklasim', pro: 'projeler', fir: 'firmalar', edu: 'egitim', cert: 'sertifikalar', sk: 'yetkinlikler', more: 'diger', ref: 'referanslar', tools: 'araclar', posts: 'yazilar', contact: 'contact' }
+  : { ozet: 'summary', yak: 'approach', pro: 'projects', fir: 'companies', edu: 'education', cert: 'certifications', sk: 'skills', more: 'more', ref: 'references', tools: 'tools', posts: 'posts', contact: 'contact' };
+const toc: [string, string][] = [
+  [id.ozet, T('Özet', 'Summary')], [id.yak, T('Yaklaşım', 'Approach')], [id.pro, T('Projeler', 'Projects')], [id.fir, T('Firmalar', 'Companies')],
+  [id.edu, T('Eğitim', 'Education')], [id.cert, T('Sertifikalar', 'Certifications')], [id.sk, T('Yetkinlikler ve diller', 'Skills and languages')],
+  [id.more, T('Üyelik ve gönüllülük', 'Memberships and volunteering')], [id.ref, T('Referanslar', 'References')], [id.tools, T('Araçlar', 'Tools')], [id.posts, T('Yazılar', 'Posts')], [id.contact, T('İletişim', 'Contact')],
+];
+const cvPdf = tr ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf';
+---
+<Base lang={lang} darkTop title={tr ? undefined : undefined}>
+  <!-- Kahraman: pafta üzerinde kurulan otomatik depo -->
+  <section class="hero bp bp-grid" data-nav-dark>
+    <canvas id="hero-cv" aria-label={T('Raflar, stacker crane ve konveyörlerle sıfırdan kurulup çalışan otomatik depo çizimi', 'Drawing of an automated warehouse assembled from scratch with racks, a stacker crane and conveyors, then running')} role="img"></canvas>
+    <div class="wrap">
+      <div>
+        <h1><span><i>Ali K.</i></span><span><i>Yazıcı</i></span></h1>
+        <p class="role"><b></b><span id="role" data-roles={JSON.stringify(t.roles)}>{t.roles[0]}</span><span class="caret"></span></p>
+        <p class="lede fade-in">{t.tagline}</p>
+        <div class="cta fade-in">
+          <a class="btn red mag" href={`#${id.pro}`}>{T('Projeleri incele', 'View projects')} <span class="ar">→</span></a>
+          <a class="btn mag" href={cvPdf}>{T('CV indir (PDF)', 'Download CV (PDF)')} <span class="ar">↓</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="tblock" aria-label={T('Pafta antedi', 'Drawing title block')}>
+      <div><small>{T('Proje', 'Project')}</small>{T('Kariyer portföyü', 'Career portfolio')}</div>
+      <div><small>{T('Çizen', 'Drawn by')}</small>{T('A. K. Yazıcı, İnş. Müh.', 'A. K. Yazıcı, Civil Eng.')}</div>
+      <div><small>{T('Pafta', 'Sheet')}</small>A-001</div>
+      <div><small>{T('Sahalar', 'Sites')}</small>TR · QA · NZ</div>
+      <div><small>{T('Ölçek', 'Scale')}</small>1 : 1</div>
+      <div><small>Rev.</small>2026.12</div>
+    </div>
+    <a class="scroll-cue" href={`#${id.ozet}`}><i></i>{T('Aşağı kaydırın', 'Scroll down')}</a>
+  </section>
+
+  <!-- İçindekiler -->
+  <nav class="toc wrap" aria-label={T('Sayfa içeriği', 'On this page')}>
+    <p class="kicker">{T('Bu sayfada', 'On this page')}</p>
+    <ol>{toc.map(([h, l], i) => <li><a href={`#${h}`}><b>{String(i + 1).padStart(2, '0')}</b>{l}</a></li>)}</ol>
+  </nav>
+
+  <!-- Özet ve göstergeler -->
+  <section id={id.ozet} class="wrap anchor">
+    <div class="head rv"><div><p class="kicker">{T('Özet', 'Summary')}</p><h2>{T('Sahadan masaya inşaat mühendisi.', 'A civil engineer from site to office.')}</h2></div></div>
+    <p class="summary rv">{t.summary}</p>
+    <div class="metrics">
+      {t.metrics.map((m: any, i: number) => (
+        <div class="metric rv" style={`--rd:${i * 0.08}s`}>
+          <strong><span class="count" data-to={m.value}>{m.value}</span><em>{m.suffix}</em></strong>
+          <span>{m.label}</span><small>{m.note}</small>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Yaklaşım -->
+  <section id={id.yak} class="band wrap anchor">
+    <div class="head rv">
+      <div><p class="kicker">{T('Ne yapıyorum', 'What I do')}</p><h2>{T('Kalite, maliyet ve zaman', 'Quality, cost and time')} <br />{T('aynı tabloda.', 'on one sheet.')}</h2></div>
+      <p>{T('Sahada imalatı yürütürken masada bütçeyi ve programı kontrol eden bir mühendislik yaklaşımı.', 'An engineering approach that runs production on site while controlling the budget and programme at the desk.')}</p>
+    </div>
+    <div class="disc">
+      {t.highlights.map((h: any, i: number) => (
+        <article class="rv" style={`--rd:${i * 0.1}s`}>
+          <Icon name={icons[i]} />
+          <h3>{h.title}</h3>
+          <p>{h.text}</p>
+          <b>{big[i]}</b>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <div class="marquees" aria-hidden="true">
+    <div class="marquee"><div>{[0, 1].map(() => skills.map((s: string) => <span>{s}</span>))}</div></div>
+    <div class="marquee alt" data-dir="r"><div>{[0, 1].map(() => sectors.map((s: string) => <span>{s}</span>))}</div></div>
+  </div>
+
+  <!-- Projeler: iş programı ve görev dosyaları -->
+  <section id={id.pro} class="band bp bp-grid anchor" data-nav-dark>
+    <div class="wrap">
+      <div class="head rv">
+        <div><p class="kicker">{T('Projeler', 'Projects')}</p><h2>{T('Üç ülke, yedi rol.', 'Three countries, seven roles.')}</h2></div>
+        <p>{T('Her çubuk bir rol. Eşzamanlı yürüyen işler üst üste biner; yanıp sönen noktalar halen devam edenler.', 'Each bar is a role. Concurrent roles overlap; blinking dots mark those still ongoing.')}</p>
+      </div>
+      <Gantt lang={lang} />
+    </div>
+  </section>
+  <section class="band wrap" style="padding-top:clamp(40px,5vw,72px)">
+    <Jobs lang={lang} />
+  </section>
+
+  <!-- Firmalar -->
+  <section id={id.fir} class="band anchor" style="padding-top:0">
+    <div class="wrap"><div class="head rv"><div><p class="kicker">{T('Birlikte çalıştığım firmalar', 'Companies I have worked with')}</p><h2>{T('Yedi firma, tek disiplin.', 'Seven companies, one discipline.')}</h2></div><p>{T('Konut, endüstriyel depo, altyapı ve ihale tarafında; sahadan teknik ofise.', 'Housing, industrial warehousing, infrastructure and tendering; from site to technical office.')}</p></div></div>
+    <Logos experience={t.experience} lang={lang} />
+  </section>
+
+  <!-- Eğitim, sertifikalar, yetkinlikler, diller, üyelikler, referanslar -->
+  <div class="wrap profile-one">
+    <Profile lang={lang} />
+  </div>
+
+  <!-- Araçlar -->
+  <section id={id.tools} class="band wrap anchor">
+    <div class="head rv">
+      <div><p class="kicker">{T('Mühendislik araçları', 'Engineering tools')}</p><h2>{T('Hesap motorları.', 'Cost engines.')}</h2></div>
+      <a class="more" href={href('/araclar', lang)}>{T('Tüm araçlar', 'All tools')}</a>
+    </div>
+    <div class="grid3 rail">
+      {tools.slice(0, 3).map((x, i) => (
+        <a class:list={['tool rv', x.status]} style={`--rd:${i * 0.08}s`} href={href(`/araclar/${x.slug}`, lang)}>
+          <Icon name="calc" />
+          <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
+          <h3>{x[lang].name}</h3>
+          <p>{x[lang].text}</p>
+          <div class="tags">{x[lang].tags.map((g) => <span>#{g}</span>)}</div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- Yazılar ve yayınlar -->
+  <section id={id.posts} class="band wrap anchor" style="padding-top:0">
+    <div class="head rv">
+      <div><p class="kicker">{T('Yazılar ve yayınlar', 'Posts and publications')}</p><h2>{T('Sahadan notlar,', 'Notes from the site,')} <br />{T('masadan analizler.', 'analysis from the desk.')}</h2></div>
+      <a class="more" href={href('/yazilar', lang)}>{T('Tüm yazılar', 'All posts')}</a>
+    </div>
+    {posts.length > 0 && (
+      <div class="grid3 rail">
+        {posts.map((p, i) => (
+          <a class="post rv" style={`--rd:${i * 0.08}s`} href={tr ? `/yazilar/${p.id}` : `/en/posts/${p.id.slice(3)}`}>
+            <span class="meta"><b>{catName(p.data.category, lang)}</b><span>{fmtDate(p.data.date, lang)}</span></span>
+            <h3>{p.data.title}</h3>
+            <p>{p.data.description}</p>
+            <span class="more">{T('Oku', 'Read')}</span>
+          </a>
+        ))}
+      </div>
+    )}
+    {pubs.length === 0 && (
+      <div class="empty rv" style="margin-top:40px">
+        <Icon name="paper" />
+        <div>
+          <h3>{T('Makale ve dergi çalışmaları', 'Articles and journal work')}</h3>
+          <p>{T('Teknik makaleler, dergi yazıları ve University of Maryland’deki yüksek lisans çalışmaları yayımlandıkça bu arşivde DOI ve PDF bağlantılarıyla yer alacak.', 'Technical articles, journal pieces and master’s work at the University of Maryland will appear in this archive with DOI and PDF links as they are published.')}</p>
+          <p style="margin-top:14px"><a class="more" href={href('/yayinlar', lang)}>{T('Yayın arşivi', 'Publication archive')}</a></p>
+        </div>
+      </div>
+    )}
+  </section>
+
+  <Contact lang={lang} />
+</Base>

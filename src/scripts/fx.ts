@@ -47,7 +47,10 @@ export function split(): Clean {
             w.append(s); frag.append(w);
           });
           c.replaceWith(frag);
-        } else if (c.nodeType === 1 && !['BR', 'SVG'].includes((c as Element).tagName)) walk(c);
+        } else if ((c as Element).tagName === 'BR') {
+          // Satır sonu mobilde gizlendiğinde kelimeler bitişmesin
+          if (!/\s$/.test(c.previousSibling?.textContent || '')) c.before(' ');
+        } else if (c.nodeType === 1 && (c as Element).tagName !== 'SVG') walk(c);
       });
     };
     i = 0;

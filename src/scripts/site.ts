@@ -119,16 +119,59 @@ function spy() {
 }
 
 function filters() {
+  // kategori düğmeleri + arama kutusu birlikte süzer
+  const apply = (target: Element) => {
+    const bar = document.querySelector<HTMLElement>(`.filters[data-for="#${target.id}"]`);
+    const cat = bar?.querySelector<HTMLElement>('[aria-pressed="true"]')?.dataset.f || '';
+    const inp = document.querySelector<HTMLInputElement>(`[data-search="#${target.id}"]`);
+    const q = (inp?.value || '').trim().toLocaleLowerCase(document.documentElement.lang === 'en' ? 'en' : 'tr');
+    let n = 0;
+    target.querySelectorAll<HTMLElement>('[data-cat]').forEach((it) => {
+      const ok = (!cat || it.dataset.cat === cat) && (!q || q.split(/\s+/).every((w) => (it.dataset.q || it.textContent || '').includes(w)));
+      it.hidden = !ok; if (ok) { n++; it.classList.add('in'); }
+    });
+    const none = document.querySelector<HTMLElement>('.psearch-none');
+    if (none) none.hidden = n > 0;
+  };
   document.querySelectorAll<HTMLElement>('.filters').forEach((bar) => {
     const target = document.querySelector(bar.dataset.for!)!;
     bar.addEventListener('click', (e) => {
       const b = (e.target as HTMLElement).closest('button');
       if (!b) return;
       bar.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-      const v = b.dataset.f;
-      target.querySelectorAll<HTMLElement>('[data-cat]').forEach((it) => { it.hidden = !!v && it.dataset.cat !== v; });
+      apply(target);
     });
   });
+  document.querySelectorAll<HTMLInputElement>('[data-search]').forEach((inp) => {
+    const target = document.querySelector(inp.dataset.search!)!;
+    inp.addEventListener('input', () => apply(target));
+  });
+}
+
+// Yazdır düğmeleri, sayfa başına dön, araçlar sayfasında veri tazeliği
+function extras() {
+  const onClick = (e: Event) => { if ((e.target as HTMLElement).closest('[data-print]')) window.print(); };
+  document.addEventListener('click', onClick);
+  const top = document.querySelector<HTMLElement>('.totop');
+  const onScroll = () => top?.classList.toggle('show', scrollY > innerHeight * 1.2);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  top?.addEventListener('click', (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+  const fr = document.querySelector<HTMLElement>('[data-fresh]');
+  if (fr) {
+    const en = fr.dataset.lang === 'en', B = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+    const ay = (ym: string) => new Intl.DateTimeFormat(en ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric' }).format(new Date(ym + '-15'));
+    const gun = (d: string) => new Intl.DateTimeFormat(en ? 'en-GB' : 'tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(d));
+    Promise.all([fetch(`${B}data/piyasa.json`, { cache: 'no-cache' }).then((r) => r.json()), fetch(`${B}data/endeks.json`, { cache: 'no-cache' }).then((r) => r.json())]).then(([p, e]) => {
+      const last = (o: any) => Object.keys(o || {}).sort().pop() || '';
+      const tufe = Array.isArray(p.tufe?.seri) ? p.tufe.seri[p.tufe.seri.length - 1]?.[0] : last(p.tufe?.seri);
+      const yi = last(e.kodlar?.GENEL?.seri);
+      fr.querySelector('[data-f-txt]')!.textContent = en
+        ? `Data updated automatically · CBRT FX: ${gun(p.kur.tarih)} · CPI: ${ay(tufe)} · PPI sub-indices: ${ay(yi)}`
+        : `Veriler otomatik güncellenir · TCMB kuru: ${gun(p.kur.tarih)} · TÜFE: ${ay(tufe)} · Yİ-ÜFE alt endeksleri: ${ay(yi)}`;
+      fr.classList.add('ok');
+    }).catch(() => { fr.querySelector('[data-f-txt]')!.textContent = en ? 'Data status unavailable' : 'Veri durumu alınamadı'; });
+  }
+  return () => { document.removeEventListener('click', onClick); removeEventListener('scroll', onScroll); };
 }
 
 // Tema: sistem → elle seçim (localStorage). Sayfa geçişlerinde korunur.
@@ -140,7 +183,8 @@ function applyTheme(doc: Document = document) {
 document.addEventListener('astro:after-swap', () => applyTheme());
 function themeBtn() {
   document.querySelectorAll<HTMLButtonElement>('.nav .theme').forEach((b) => {
-    const sync = () => b.setAttribute('aria-pressed', String(curTheme() === 'dark'));
+    const tr = document.documentElement.lang !== 'en';
+    const sync = () => { const d = curTheme() === 'dark'; b.setAttribute('aria-checked', String(d)); b.setAttribute('aria-label', d ? (tr ? 'Açık temaya geç' : 'Switch to light theme') : (tr ? 'Koyu temaya geç' : 'Switch to dark theme')); };
     sync();
     b.onclick = () => {
       const next = curTheme() === 'dark' ? 'light' : 'dark';
@@ -151,6 +195,19 @@ function themeBtn() {
   });
 }
 
+// Dil seçici: mevcut dil görünür, tıklayınca diğer dil seçenekleri açılır
+function langMenu() {
+  document.querySelectorAll<HTMLElement>('.langsw').forEach((w) => {
+    const b = w.querySelector('button')!;
+    const set = (o: boolean) => { w.classList.toggle('open', o); b.setAttribute('aria-expanded', String(o)); };
+    b.onclick = (e) => { e.stopPropagation(); set(!w.classList.contains('open')); };
+    const out = (e: Event) => { if (!w.contains(e.target as Node)) set(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') set(false); };
+    document.addEventListener('click', out); document.addEventListener('keydown', esc);
+    cleanups.push(() => { document.removeEventListener('click', out); document.removeEventListener('keydown', esc); });
+  });
+}
+
 function init() {
   cleanups.forEach((c) => c()); cleanups = [];
   document.documentElement.classList.add('js');
@@ -158,7 +215,7 @@ function init() {
   if (cv) cleanups.push(hero(cv));
   intro(); cursor();
   cleanups.push(split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
-  themeBtn(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters();
+  themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras());
 }
 
 document.addEventListener('astro:page-load', init);

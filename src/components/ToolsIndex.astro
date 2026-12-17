@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from './Icon.astro';
+import { tools, toolStatus } from '../data/tools';
+import { tt, href, type Lang } from '../i18n';
+interface Props { lang?: Lang }
+const { lang = 'tr' } = Astro.props;
+const T = tt(lang);
+---
+<Base lang={lang} title={T('Araçlar', 'Tools')} description={T('İnşaat maliyet, hakediş ve planlama hesapları için tarayıcıda çalışan mühendislik araçları.', 'Browser-based engineering tools for construction cost, progress payment and planning calculations.')}>
+  <header class="phead wrap">
+    <p class="kicker">{T('Mühendislik araçları', 'Engineering tools')}</p>
+    <h1>{T('Hesap motorları.', 'Cost engines.')}</h1>
+    <p class="lede">{T('Teknik ofiste her gün yapılan hesapları şeffaf, kalem kalem izlenebilen araçlara dönüştürüyorum. Kur ve endeksler otomatik gelir; hesaplar tamamen tarayıcınızda çalışır, girdiğiniz veriler hiçbir yere gönderilmez.', 'I turn the calculations done every day in the technical office into transparent tools you can follow item by item. FX and indices load automatically; calculations run entirely in your browser and your inputs are not sent anywhere.')}</p>
+    <p class="fresh" data-fresh data-lang={lang}><span class="dot"></span><span data-f-txt>{T('Veri durumu yükleniyor…', 'Loading data status…')}</span></p>
+  </header>
+  <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
+    <div class="grid3">
+      {tools.map((x, i) => (
+        <a class:list={['tool rv', x.status]} style={`--rd:${(i % 3) * 0.08}s`} href={x.status === 'planned' ? undefined : href(`/araclar/${x.slug}`, lang)} aria-disabled={x.status === 'planned' ? 'true' : undefined}>
+          <Icon name="calc" />
+          <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
+          <h3>{x[lang].name}</h3>
+          <p>{x[lang].text}</p>
+          <div class="tags">{x[lang].tags.map((g) => <span>#{g}</span>)}</div>
+        </a>
+      ))}
+    </div>
+  </section>
+</Base>

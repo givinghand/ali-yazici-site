@@ -1,0 +1,313 @@
+---
+// Kamu yapım işleri fiyat farkı: F = An × B × (Pn − 1), B = 0,90 (Esaslar md. 5)
+// Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(Yn/Yo) + b4(Kn/Ko) + b5(Gn/Go) + c(Mn/Mo)
+// Bütün endeksler otomatik gelir: İşçilik → TÜFE genel; Ç → Yİ-ÜFE 23.x; D → 24.x; Y → 19.x; K → 16.x; G → sözleşmedeki sayı (varsayılan Yİ-ÜFE genel); M → 28.x
+import Base from '../layouts/Base.astro';
+import { tt, href, type Lang } from '../i18n';
+interface Props { lang?: Lang }
+const { lang = 'tr' } = Astro.props;
+const T = tt(lang);
+const rows = [
+  { id: 'a', sym: 'İ', label: T('İşçilik', 'Labour'), w: 0.3, codes: 'TUFE' },
+  { id: 'b1', sym: 'Ç', label: T('Metalik olmayan mineral ürünler (çimento, beton, tuğla…)', 'Non-metallic mineral products (cement, concrete, brick…)'), w: 0.2, codes: '23' },
+  { id: 'b2', sym: 'D', label: T('Demir ve çelik ürünleri', 'Iron and steel products'), w: 0.2, codes: '24' },
+  { id: 'b3', sym: 'Y', label: T('Katı ve sıvı yakıtlar', 'Solid and liquid fuels'), w: 0.1, codes: '19' },
+  { id: 'b4', sym: 'K', label: T('Ağaç ve mantar ürünleri', 'Wood and cork products'), w: 0.05, codes: '16' },
+  { id: 'b5', sym: 'G', label: T('Diğer malzemeler', 'Other materials'), w: 0.05, codes: 'GENEL' },
+  { id: 'c', sym: 'M', label: T('Makine ve ekipman amortismanı', 'Machinery and equipment depreciation'), w: 0.1, codes: '28' },
+];
+---
+<Base lang={lang} title={T('Yİ-ÜFE fiyat farkı hesaplayıcı', 'Price escalation calculator (Turkish public works)')} description={T('Kamu yapım işlerinde F = An × B × (Pn − 1) formülüyle fiyat farkı: TÜFE ve Yİ-ÜFE alt sektör endeksleri otomatik gelir.', 'Price escalation for Turkish public works with F = An × B × (Pn − 1): CPI and PPI sub-sector indices load automatically.')}>
+  <header class="phead wrap" style="padding-bottom:28px">
+    <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a> · {T('Canlı veri', 'Live data')}</p>
+    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Fiyat farkı hesaplayıcı.', 'Price escalation calculator.')}</h1>
+    <p class="lede">{T('Kamu yapım işlerinde hakediş fiyat farkını F = An × B × (Pn − 1) ile hesaplar. TÜFE ve Yİ-ÜFE alt sektör endeksleri otomatik gelir; yalnızca hakediş tutarını, ayları ve sözleşmedeki katsayıları seçersiniz. Sonuç ön kontrol içindir; resmî hakedişte TÜİK tabloları ve sözleşme esastır.', 'Calculates the price escalation on progress payments in Turkish public works with F = An × B × (Pn − 1). CPI and PPI sub-sector indices load automatically; you only choose the payment amount, the months and the contract coefficients. The result is a preliminary check; official payments follow the TurkStat tables and the contract.')}</p>
+  </header>
+
+  <section class="wrap calc" style="padding-bottom:clamp(64px,8vw,120px)">
+    <form id="ff" class="inputs" autocomplete="off">
+      <fieldset>
+        <legend>{T('Yöntem', 'Method')}</legend>
+        <div class="seg" role="group" aria-label={T('Hesap yöntemi', 'Calculation method')}>
+          <button type="button" data-m="w" aria-pressed="true">{T('Ağırlıklı formül', 'Weighted formula')}</button>
+          <button type="button" data-m="g" aria-pressed="false">{T('Genel endeks (Yİ-ÜFE)', 'General index (PPI)')}</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>{T('Hakediş', 'Progress payment')}</legend>
+        <label for="an"><span>{T('An — fiyat farkına esas hakediş tutarı', 'An — payment amount subject to escalation')}</span><span class="in"><input id="an" type="text" inputmode="decimal" value="10.000.000" /><em>TL</em></span></label>
+        <div class="lbl"><span>{T('B — sabit katsayı (Esaslar gereği)', 'B — fixed coefficient (by regulation)')}</span><span class="fixed">{T('0,90', '0.90')}</span></div>
+        <label for="mo"><span>{T('Temel ay (o) — ihale tarihinin bulunduğu ay', 'Base month (o) — month of the tender date')}</span><span class="in sel"><select id="mo"></select></span></label>
+        <label for="mn"><span>{T('Uygulama ayı (n) — iş programına göre işin yapıldığı ay', 'Application month (n) — month the work is scheduled')}</span><span class="in sel"><select id="mn"></select></span></label>
+      </fieldset>
+      <fieldset id="wset">
+        <legend>{T('Katsayılar ve endeksler', 'Coefficients and indices')}</legend>
+        <p class="note">{T('Katsayılar ve her kalemin endeks kodu ihale dokümanında yazar; toplam 1,00 olmalıdır. Endeks değerleri seçilen aylara göre otomatik gelir.', 'The coefficients and each item’s index code are given in the tender documents; they must total 1.00. Index values load automatically for the selected months.')}</p>
+        <div class="wt" role="table" aria-label={T('Katsayı ve endeks tablosu', 'Coefficient and index table')}>
+          <div class="wh" role="row"><span role="columnheader">{T('Kalem', 'Item')}</span><span role="columnheader">{T('Katsayı', 'Coef.')}</span><span role="columnheader">{T('Temel (o)', 'Base (o)')}</span><span role="columnheader">{T('Güncel (n)', 'Current (n)')}</span></div>
+          {rows.map((r) => (
+            <div class="wr" role="row" data-id={r.id} data-codes={r.codes}>
+              <span role="cell" class="wl"><b>{r.id}</b> <span class="nm">{r.label}</span><select class="code" aria-label={`${r.id} ${T('endeks kodu', 'index code')}`}></select></span>
+              <span role="cell" class="in" data-l={T('katsayı', 'coef.')}><input aria-label={`${r.id} ${T('katsayısı', 'coefficient')}`} class="w" type="text" inputmode="decimal" value={String(r.w).replace('.', ',')} /></span>
+              <span role="cell" class="ix io" data-l={T('temel (o)', 'base (o)')}>—</span>
+              <span role="cell" class="ix inn" data-l={T('güncel (n)', 'current (n)')}>—</span>
+            </div>
+          ))}
+          <div class="wsum"><span>{T('Katsayı toplamı', 'Sum of coefficients')}</span><b id="wsum">—</b></div>
+        </div>
+      </fieldset>
+      <p class="note">{T('Girdileriniz bu tarayıcıda saklanır.', 'Your inputs are stored in this browser.')}</p>
+      <button class="btn" type="button" id="reset">{T('Varsayılanlara dön', 'Reset to defaults')}</button>
+    </form>
+
+    <div class="out" aria-live="polite">
+      <div class="total bp">
+        <span id="o-lbl">{T('Fiyat farkı (F)', 'Price escalation (F)')}</span>
+        <strong id="o-f">—</strong>
+        <div class="sub2"><div><small>Pn</small><b id="o-pn">—</b></div><div><small>{T('Değişim', 'Change')}</small><b id="o-pct">—</b></div><div><small>An × B</small><b id="o-ab">—</b></div></div>
+      </div>
+      <p id="o-msg" class="msg"></p>
+      <h3>{T('Pn bileşenleri', 'Pn components')} <small class="muted">{T('katsayı × endeks oranı', 'coefficient × index ratio')}</small></h3>
+      <div id="bars" class="bars"></div>
+      <h3>{T('Endeks değişimi', 'Index change')} <small class="muted">{T('temel aydan uygulama ayına', 'from base to application month')}</small></h3>
+      <div class="qty">
+        <div><b id="q-t">—</b><span>{T('TÜFE', 'CPI')}</span></div>
+        <div><b id="q-y">—</b><span>{T('Yİ-ÜFE', 'PPI')}</span></div>
+        <div><b id="q-m">—</b><span>{T('ay arası', 'months')}</span></div>
+      </div>
+      <p class="src dim" id="src"></p>
+      <button class="btn ghost" type="button" data-print style="margin-top:12px;margin-right:8px">{T('Yazdır / PDF', 'Print / PDF')}</button><button class="btn red" type="button" id="copy" style="margin-top:24px">{T('Özeti kopyala', 'Copy summary')}</button>
+      <span id="copied" class="dim" style="margin-left:12px"></span>
+      <details class="how">
+        <summary>{T('Formül ve kurallar', 'Formula and rules')}</summary>
+        {lang === 'tr' ? (
+          <ul>
+            <li><b>F = An × B × (Pn − 1)</b>. B = 0,90: hakedişin %90'ı için fiyat farkı hesaplanır, %10'luk yüklenici kârına fiyat farkı verilmez.</li>
+            <li><b>Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(Yn/Yo) + b4(Kn/Ko) + b5(Gn/Go) + c(Mn/Mo)</b>. Katsayıları idare ihale dokümanında belirler; toplamı 1'dir.</li>
+            <li>İşçilik için TÜİK TÜFE genel endeksi; Ç için Yİ-ÜFE 23, D için 24, Y için 19, K için 16, M için 28 numaralı sütunlar veya bunların alt endeksleri kullanılır. G, sözleşmedeki sayıdır (çoğunlukla Yİ-ÜFE genel).</li>
+            <li>Temel endeks ihale tarihinin bulunduğu ayın, güncel endeks iş programına göre işin yapılması gereken ayın endeksidir.</li>
+            <li>Pn &lt; 1 ise fiyat farkı negatiftir ve hakedişten kesilir; bu durumda An'dan avans düşülmez.</li>
+            <li>Yüklenici kusuruyla gecikmede, programdaki ay ile fiilen yapılan ayın endekslerinden düşük olanı esas alınır.</li>
+          </ul>
+        ) : (
+          <ul>
+            <li><b>F = An × B × (Pn − 1)</b>. B = 0.90: escalation is paid on 90% of the payment; the contractor’s 10% margin is excluded.</li>
+            <li><b>Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(Yn/Yo) + b4(Kn/Ko) + b5(Gn/Go) + c(Mn/Mo)</b>. The employer sets the coefficients in the tender documents; they total 1.</li>
+            <li>Labour uses the TurkStat CPI general index; Ç uses PPI column 23, D 24, Y 19, K 16 and M 28, or their sub-indices. G is the index named in the contract (usually the general PPI).</li>
+            <li>The base index is that of the tender month; the current index is that of the month in which the work is scheduled.</li>
+            <li>If Pn &lt; 1 the escalation is negative and is deducted from the payment; no advance is deducted from An in that case.</li>
+            <li>For delays caused by the contractor, the lower of the scheduled-month and actual-month indices applies.</li>
+          </ul>
+        )}
+      </details>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .calc { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: start }
+  @media (max-width: 1000px) { .calc { grid-template-columns: 1fr } }
+  .out { position: sticky; top: 92px }
+  @media (max-width: 1000px) { .out { position: static } }
+  fieldset { border: 0; border-top: 1.5px solid var(--ink); margin: 0 0 24px; padding: 14px 0 0; min-width: 0 }
+  legend { font: 800 18px/1 var(--display); padding: 0 12px 0 0 }
+  label, .lbl { display: grid; grid-template-columns: minmax(0, 1fr) min(210px, 48%); gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 15px }
+  @media (max-width: 460px) { label { grid-template-columns: 1fr } }
+  .in { display: flex; align-items: center; min-width: 0; border: 1px solid var(--rule); background: var(--paper-2); border-radius: 4px; transition: border-color .2s }
+  .in:focus-within { border-color: var(--acc) }
+  .in input, .in select { flex: 1 1 auto; width: 0; min-height: 44px; border: 0; background: none; color: var(--num); font: 500 15.5px var(--mono); padding: 0 10px; text-align: right; outline: none }
+  .in select { text-align: left; color: inherit; cursor: pointer }
+  .in select option { background: var(--paper); color: var(--ink) }
+  .in em { flex: none; font: 500 12.5px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px }
+  .in.bad { border-color: var(--bad) }
+  .seg { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 6px }
+  .seg button { min-height: 44px; padding: 0 14px; border: 1px solid var(--rule); background: none; color: inherit; border-radius: 999px; font: 500 14.5px var(--body); cursor: pointer }
+  .seg button[aria-pressed=true] { background: var(--ink); color: var(--paper); border-color: var(--ink) }
+  .note { font-size: 14px; color: var(--ink-2); margin: 8px 0 14px }
+  .wt { display: grid; gap: 0 }
+  .wh, .wr { display: grid; grid-template-columns: minmax(0, 1fr) 82px 96px 96px; gap: 8px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--rule) }
+  .wh span { font: 500 12px var(--mono); color: var(--ink-2); text-transform: uppercase; letter-spacing: .04em }
+  .wh span:not(:first-child) { text-align: right }
+  .wl { font-size: 14.5px; line-height: 1.3 }
+  .wl b { font-family: var(--mono); color: var(--acc-ink); margin-right: 4px }
+  .wl small { display: block; font: 500 11.5px var(--mono); color: var(--ink-2); margin-top: 3px }
+  .wr .in input { font-size: 14.5px; padding: 0 8px }
+  .wr[data-auto] .io, .wr[data-auto] .inn { color: var(--acc-ink) }
+  .wh, .wr { grid-template-columns: minmax(0, 1fr) 76px 96px 96px }
+  .wl select { display: block; width: 100%; margin-top: 6px; min-height: 36px; border: 1px solid var(--rule); background: var(--paper-2); color: inherit; border-radius: 4px; font: 500 12.5px var(--mono); padding: 0 6px; cursor: pointer }
+  .ix { display: block; text-align: right; font: 500 14px var(--mono); color: var(--acc-ink); padding: 0 4px; overflow-wrap: anywhere }
+  .ix.bad { color: var(--bad) }
+  .fixed { font: 500 15.5px var(--mono); color: var(--num); text-align: right; padding: 0 10px }
+  .wsum { display: flex; justify-content: space-between; padding: 12px 0; font-weight: 600 }
+  .wsum b { font: 600 16px var(--mono); color: var(--num) }
+  .wsum b.bad { color: var(--bad) }
+  @media (max-width: 560px) {
+    .wh { display: none }
+    .wr { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 8px }
+    .wl { grid-column: 1 / -1 }
+    .wr .in, .wr .ix { position: relative; padding-top: 16px }
+    .wr .in::before, .wr .ix::before { position: absolute; left: 8px; top: 2px; font: 500 10.5px var(--mono); color: var(--ink-2) }
+    .wr .in:nth-child(2)::before { content: attr(data-l) } .wr .ix::before { content: attr(data-l) }
+  }
+  #wset[hidden] { display: none }
+  .total { padding: 28px; border-radius: 2px }
+  .total > span { color: #a9bed3; font-size: 15px }
+  .total strong { display: block; font: 800 clamp(36px, 5vw, 64px)/1.05 var(--display); font-stretch: 115%; margin: 8px 0 22px; letter-spacing: -.02em; word-break: break-word; color: var(--num-bp) }
+  .total strong.neg { color: #ff8a8a }
+  .sub2 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 16px }
+  .sub2 small { display: block; color: #a9bed3; font-size: 13px }
+  .sub2 b { font: 600 16px var(--mono); word-break: break-word }
+  @media (max-width: 520px) { .sub2 { grid-template-columns: 1fr } }
+  .msg { margin: 14px 0 0; font-size: 15px }
+  .msg.bad { color: var(--bad) }
+  .msg.warn { color: var(--num); font-size: 14px }
+  .out h3 { font-size: 20px; margin: 30px 0 12px }
+  .out h3 small { font: 400 14px var(--body); margin-left: 6px }
+  .qty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--rule) }
+  .qty div { container-type: inline-size; padding: 16px; border-right: 1px solid var(--rule) }
+  .qty div:last-child { border-right: 0 }
+  .qty b { display: block; font: 800 clamp(16px, 17cqi, 30px)/1.1 var(--display); font-stretch: 112%; color: var(--num) }
+  .qty span { color: var(--ink-2); font-size: 14px }
+  .src { font-size: 13px; margin-top: 12px }
+  :global(.bars) { display: grid; gap: 10px }
+  :global(.bars .r) { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 2fr) 120px; gap: 14px; align-items: center; font-size: 15px }
+  :global(.bars .t) { height: 14px; background: var(--paper-2); position: relative; overflow: hidden }
+  :global(.bars .t i) { position: absolute; inset: 0 auto 0 0; background: var(--acc); transition: width .6s var(--ease) }
+  :global(.bars .r > span:first-child) { min-width: 0; overflow-wrap: anywhere }
+  :global(.bars .v) { font: 500 14px var(--mono); text-align: right; white-space: nowrap; color: var(--num) }
+  @media (max-width: 560px) { :global(.bars .r) { grid-template-columns: 1fr auto } :global(.bars .t) { grid-column: 1 / -1; grid-row: 2 } }
+  .how { margin-top: 28px; border-top: 1px solid var(--rule); padding-top: 14px }
+  .how summary { cursor: pointer; font-weight: 600 }
+  .how ul { margin: 12px 0 0; padding-left: 18px; display: grid; gap: 8px; font-size: 14.5px; color: var(--ink-2) }
+</style>
+
+<script>
+  const KEY = 'fiyat-farki:v2';
+  const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+  const EN = document.documentElement.lang === 'en';
+  const Tr = (tr: string, en: string) => (EN ? en : tr);
+  const LOC = 'tr-TR';
+  type Series = Map<string, number>;
+  const S = new Map<string, { ad: string; s: Series }>();
+  let mode: 'w' | 'g' = 'w';
+
+  const num = (s: string) => { const t = String(s).trim().replace(/\s/g, ''); if (!t) return NaN; return Number(t.includes(',') ? t.replace(/\./g, '').replace(',', '.') : /^\d{1,3}(\.\d{3})+$/.test(t) ? t.replace(/\./g, '') : t); };
+  const tl = (v: number) => v.toLocaleString(LOC, { style: 'currency', currency: 'TRY', maximumFractionDigits: 2 });
+  const fx = (v: number, d = 6) => v.toLocaleString(LOC, { minimumFractionDigits: d, maximumFractionDigits: d });
+  const ayAd = (k: string) => { if (!k) return ''; const [y, m] = k.split('-').map(Number); return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString(EN ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' }); };
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const NAME_EN: Record<string, string> = { TUFE: 'CPI general', GENEL: 'PPI general', '16': 'Wood and cork products', '19': 'Coke and refined petroleum products', '23': 'Other non-metallic mineral products', '24': 'Basic metals', '28': 'Machinery and equipment n.e.c.' };
+  const label = (k: string) => { const ad = S.get(k)?.ad || k; const nm = k === 'TUFE' ? Tr('TÜFE genel', 'CPI general') : k === 'GENEL' ? Tr('Yİ-ÜFE genel', 'PPI general') : EN && NAME_EN[k] ? NAME_EN[k] : ad; return /^\d/.test(k) ? `${k} · ${nm}` : nm; };
+
+  function fillCodes() {
+    document.querySelectorAll<HTMLElement>('.wr').forEach((r) => {
+      const base = r.dataset.codes!, sel = r.querySelector<HTMLSelectElement>('.code')!;
+      const keys = base === 'TUFE' ? ['TUFE'] : base === 'GENEL' ? ['GENEL', ...[...S.keys()].filter((k) => /^\d/.test(k))] : [...S.keys()].filter((k) => k === base || k.startsWith(base + '.'));
+      sel.innerHTML = keys.map((k) => `<option value="${k}">${label(k)}</option>`).join('');
+      sel.disabled = keys.length < 2;
+    });
+  }
+  function save() {
+    const s: any = { mode, an: $<HTMLInputElement>('an').value, mo: $<HTMLSelectElement>('mo').value, mn: $<HTMLSelectElement>('mn').value, rows: {} };
+    document.querySelectorAll<HTMLElement>('.wr').forEach((r) => { s.rows[r.dataset.id!] = [r.querySelector<HTMLInputElement>('.w')!.value, r.querySelector<HTMLSelectElement>('.code')!.value]; });
+    try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {}
+  }
+  function calc() {
+    const an = num($<HTMLInputElement>('an').value), B = 0.9;
+    const mo = $<HTMLSelectElement>('mo').value, mn = $<HTMLSelectElement>('mn').value;
+    $('an').parentElement!.classList.toggle('bad', !(an >= 0));
+    let pn = NaN, parts: [string, number][] = [], msg = '', bad = false;
+    if (mode === 'g') {
+      const g = S.get('GENEL')?.s, o = g?.get(mo), n = g?.get(mn);
+      if (o && n) { pn = n / o; parts = [[Tr('Yİ-ÜFE genel', 'PPI general'), pn]]; }
+      else { msg = Tr('Seçilen ay için Yİ-ÜFE henüz yayımlanmadı.', 'PPI has not been published for the selected month yet.'); bad = true; }
+    } else {
+      let sum = 0; pn = 0; const eksik: string[] = [];
+      document.querySelectorAll<HTMLElement>('.wr').forEach((r) => {
+        const w = num(r.querySelector<HTMLInputElement>('.w')!.value), k = r.querySelector<HTMLSelectElement>('.code')!.value;
+        const s = S.get(k)?.s, io = s?.get(mo), inn = s?.get(mn);
+        const [eo, en] = [r.querySelector<HTMLElement>('.io')!, r.querySelector<HTMLElement>('.inn')!];
+        eo.textContent = io ? fx(io, 2) : '—'; en.textContent = inn ? fx(inn, 2) : '—';
+        eo.classList.toggle('bad', w > 0 && !io); en.classList.toggle('bad', w > 0 && !inn);
+        r.querySelector('.in')!.classList.toggle('bad', !(w >= 0));
+        sum += w || 0;
+        if (!(w >= 0)) { pn = NaN; return; }
+        if (w === 0) return;
+        if (!io || !inn) { eksik.push(`${r.dataset.id} (${k === 'TUFE' ? Tr('TÜFE', 'CPI') : k === 'GENEL' ? Tr('Yİ-ÜFE', 'PPI') : k})`); pn = NaN; return; }
+        const v = w * (inn / io); pn += v;
+        parts.push([`${r.dataset.id} · ${r.querySelector('.nm')!.textContent}`, v]);
+      });
+      const sEl = $('wsum'); sEl.textContent = fx(sum, 2); sEl.classList.toggle('bad', Math.abs(sum - 1) > 1e-9);
+      if (eksik.length) { msg = Tr(`Seçilen aylar için yayımlanmış endeks yok: ${eksik.join(', ')}. Daha yeni bir ay ya da üst endeks kodunu seçin.`, `No published index for the selected months: ${eksik.join(', ')}. Choose a later month or the parent index code.`); bad = true; }
+      if (Math.abs(sum - 1) > 1e-9) { msg = Tr(`Katsayı toplamı ${fx(sum, 2)}; 1,00 olmalı.`, `Coefficients total ${fx(sum, 2)}; they must total 1.00.`); bad = true; }
+    }
+    if (mo > mn) { msg = Tr('Uygulama ayı temel aydan önce olamaz.', 'The application month cannot precede the base month.'); bad = true; }
+    const f = an * B * (pn - 1);
+    const okAll = isFinite(f) && !bad;
+    const fEl = $('o-f');
+    fEl.textContent = okAll ? tl(f) : '—';
+    fEl.classList.toggle('neg', okAll && f < 0);
+    $('o-lbl').textContent = okAll && f < 0 ? Tr('Negatif fiyat farkı (hakedişten kesilir)', 'Negative escalation (deducted from the payment)') : Tr('Fiyat farkı (F)', 'Price escalation (F)');
+    $('o-pn').textContent = isFinite(pn) ? fx(pn) : '—';
+    $('o-pct').textContent = isFinite(pn) ? `%${fx((pn - 1) * 100, 2)}` : '—';
+    $('o-ab').textContent = isFinite(an * B) ? tl(an * B) : '—';
+    const m = $('o-msg');
+    m.textContent = msg || (okAll ? (f >= 0 ? Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında yükleniciye ödenecek tutar.`, `Amount payable to the contractor for ${ayAd(mo)} → ${ayAd(mn)}.`) : Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında hakedişten kesilecek tutar.`, `Amount deducted from the payment for ${ayAd(mo)} → ${ayAd(mn)}.`)) : '');
+    m.classList.toggle('bad', bad);
+    const max = Math.max(...parts.map((p) => p[1]), 0.0001);
+    $('bars').innerHTML = parts.map(([l, v]) => `<div class="r"><span>${l}</span><span class="t"><i style="width:${(v / max) * 100}%"></i></span><span class="v">${fx(v, 6)}</span></div>`).join('');
+    const ch = (k: string) => { const s = S.get(k)?.s; return s?.get(mo) && s?.get(mn) ? `%${fx((s.get(mn)! / s.get(mo)! - 1) * 100, 1)}` : '—'; };
+    $('q-t').textContent = ch('TUFE'); $('q-y').textContent = ch('GENEL');
+    const [y1, m1] = mo.split('-').map(Number), [y2, m2] = mn.split('-').map(Number);
+    $('q-m').textContent = String((y2 - y1) * 12 + m2 - m1);
+    save();
+    return { an, B, pn, f, mo, mn, okAll };
+  }
+  function setMode(m: 'w' | 'g') {
+    mode = m;
+    document.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.m === m)));
+    $('wset').hidden = m === 'g';
+  }
+
+  async function init() {
+    const form = document.getElementById('ff'); if (!form || form.dataset.on) return; form.dataset.on = '1';
+    form.addEventListener('submit', (e) => e.preventDefault());
+    let son = '', kaynak = '';
+    try {
+      const [p, e] = await Promise.all([fetch(`${BASE}data/piyasa.json`, { cache: 'no-cache' }).then((r) => r.json()), fetch(`${BASE}data/endeks.json`, { cache: 'no-cache' }).then((r) => r.json())]);
+      for (const [k, v] of Object.entries<any>(e.kodlar || {})) if (k !== 'TUFE' && k !== 'ASGARI') S.set(k, { ad: v.ad, s: new Map(Object.entries<number>(v.seri)) });
+      // TÜFE: TCMB'nin aylık değişimlerinden zincirlenmiş seri (TÜİK tablosuyla aynı oranları verir, en güncel aya kadar uzanır)
+      S.set('TUFE', { ad: 'TÜFE', s: new Map((p.tufe?.seri || []).map((r: any) => [r[0], r[1]])) });
+      son = [...(S.get('GENEL')?.s.keys() || [])].at(-1) || '';
+      kaynak = e.kaynak;
+    } catch {}
+    if (!S.size) { $('src').textContent = Tr('Endeks verisi şu an yüklenemedi; sayfayı yenileyin.', 'Index data could not be loaded; please refresh.'); return; }
+    $('src').textContent = Tr(`Kaynak: ${kaynak} · TÜFE: TCMB · son veri ${ayAd(son)}. Veriler her ay otomatik güncellenir.`, `Source: TurkStat PPI sub-sector indices (2003=100), compiled by hakedis.org · CPI: CBRT · latest ${ayAd(son)}. Updated automatically every month.`);
+    fillCodes();
+    const months = [...S.get('GENEL')!.s.keys()].filter((k) => S.get('TUFE')!.s.has(k));
+    const opts = months.slice().reverse().map((k) => `<option value="${k}">${ayAd(k)}</option>`).join('');
+    const mo = $<HTMLSelectElement>('mo'), mn = $<HTMLSelectElement>('mn');
+    mo.innerHTML = opts; mn.innerHTML = opts;
+    const last = months.at(-1) || '';
+    mn.value = last; mo.value = months[Math.max(0, months.length - 13)] || last;
+    let saved: any = null; try { saved = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch {}
+    if (saved) {
+      setMode(saved.mode || 'w');
+      $<HTMLInputElement>('an').value = saved.an ?? '';
+      if (months.includes(saved.mo)) mo.value = saved.mo; if (months.includes(saved.mn)) mn.value = saved.mn;
+      document.querySelectorAll<HTMLElement>('.wr').forEach((r) => { const v = saved.rows?.[r.dataset.id!]; if (!v) return; r.querySelector<HTMLInputElement>('.w')!.value = v[0]; const c = r.querySelector<HTMLSelectElement>('.code')!; if ([...c.options].some((o) => o.value === v[1])) c.value = v[1]; });
+    }
+    calc();
+    form.addEventListener('input', calc);
+    form.addEventListener('change', calc);
+    document.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.addEventListener('click', () => { setMode(b.dataset.m as any); calc(); }));
+    $('reset').addEventListener('click', () => { try { localStorage.removeItem(KEY); } catch {} location.reload(); });
+    $('copy').addEventListener('click', async () => {
+      const r = calc();
+      const txt = [Tr(`Fiyat farkı (${mode === 'g' ? 'genel endeks' : 'ağırlıklı formül'})`, `Price escalation (${mode === 'g' ? 'general index' : 'weighted formula'})`), `${Tr('Temel ay', 'Base month')}: ${ayAd(r.mo)} · ${Tr('Uygulama ayı', 'Application month')}: ${ayAd(r.mn)}`, `An: ${tl(r.an)} · B: ${Tr('0,90', '0.90')}`, `Pn: ${fx(r.pn)}`, `F = An × B × (Pn − 1) = ${r.okAll ? tl(r.f) : '—'}`].join('\n');
+      try { await navigator.clipboard.writeText(txt); $('copied').textContent = Tr('Kopyalandı', 'Copied'); } catch { $('copied').textContent = Tr('Kopyalanamadı', 'Copy failed'); }
+      setTimeout(() => ($('copied').textContent = ''), 2000);
+    });
+  }
+  document.addEventListener('astro:page-load', init);
+</script>

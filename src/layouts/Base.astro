@@ -7,6 +7,7 @@ import '../styles/global.css';
 import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
 import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
 import { cv, EMAIL, LINKEDIN } from '../data/site';
+import { altOf } from '../i18n';
 
 interface Props { title?: string; description?: string; lang?: 'tr' | 'en'; image?: string; type?: string; darkTop?: boolean; alt?: string }
 const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false, alt } = Astro.props;
@@ -18,10 +19,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
 const abs = (p: string) => new URL(B + p, Astro.site).href;
 const path = Astro.url.pathname.slice(import.meta.env.BASE_URL.replace(/\/$/, '').length).replace(/\/$/, '') || '/';
+// Menü: iki dilde aynı yapı
 const links = lang === 'tr'
-  ? [['/hakkimda', 'Hakkımda'], ['/projeler', 'Projeler'], ['/araclar', 'Araçlar'], ['/yazilar', 'Yazılar'], ['/yayinlar', 'Yayınlar']]
-  : [['/en', 'Profile'], ['/en#experience', 'Experience'], ['/en#education', 'Education'], ['/en#contact', 'Contact']];
-const cur = (h: string) => (h === '/' ? path === '/' : path === h || path.startsWith(h + '/'));
+  ? [['/#ozet', 'Profil', '/'], ['/#projeler', 'Projeler', '/projeler'], ['/araclar', 'Araçlar', '/araclar'], ['/yazilar', 'Yazılar', '/yazilar'], ['/yayinlar', 'Yayınlar', '/yayinlar']]
+  : [['/en#summary', 'Profile', '/en'], ['/en#projects', 'Projects', '/en/projects'], ['/en/tools', 'Tools', '/en/tools'], ['/en/posts', 'Posts', '/en/posts'], ['/en/publications', 'Publications', '/en/publications']];
+const cur = (k: string) => (k === '/' || k === '/en' ? path === k : path === k || path.startsWith(k + '/'));
+const altHref = alt || altOf(path, lang);
 const year = new Date().getFullYear();
 // Sayfaya özel paylaşım görseli varsa onu, yoksa genel görseli kullan
 const ogAuto = `/og/${ogKey(path)}.png`;
@@ -38,9 +41,9 @@ const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
   <meta name="author" content="Ali K. Yazıcı" />
   <meta name="theme-color" content="#0e2c4a" />
   <link rel="canonical" href={canonical} />
-  <link rel="alternate" hreflang="tr" href={abs('/')} />
-  <link rel="alternate" hreflang="en" href={abs('/en')} />
-  <link rel="alternate" type="application/rss+xml" title="Ali K. Yazıcı — Yazılar" href="/rss.xml" />
+  <link rel="alternate" hreflang="tr" href={abs(lang === 'tr' ? path : altHref)} />
+  <link rel="alternate" hreflang="en" href={abs(lang === 'en' ? path : altHref)} />
+  <link rel="alternate" type="application/rss+xml" title={lang === 'tr' ? 'Ali K. Yazıcı — Yazılar' : 'Ali K. Yazıcı — Posts'} href={lang === 'tr' ? '/rss.xml' : '/en/rss.xml'} />
   <link rel="sitemap" href="/sitemap-index.xml" />
   <meta property="og:type" content={type} />
   <meta property="og:title" content={fullTitle} />
@@ -54,7 +57,7 @@ const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
   <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context': 'https://schema.org', '@type': 'Person', name: 'Ali K. Yazıcı', jobTitle: t.title, url: abs('/'),
-    email: `mailto:${EMAIL}`, address: { '@type': 'PostalAddress', addressLocality: 'İzmir', addressCountry: 'TR' },
+    email: `mailto:${EMAIL}`, address: { '@type': 'PostalAddress', addressLocality: 'İstanbul', addressCountry: 'TR' },
     alumniOf: cv.tr.education.map((e: any) => ({ '@type': 'CollegeOrUniversity', name: e.school })),
     sameAs: [LINKEDIN].filter(Boolean),
     worksFor: t.experience.filter((e: any) => !e.end).map((e: any) => ({ '@type': 'Organization', name: e.org })),
@@ -71,6 +74,7 @@ const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
   {GC && <script is:inline>document.addEventListener('astro:page-load',function(){var n=0;(function c(){var g=window.goatcounter;if(g&&g.count)g.count({path:location.pathname});else if(n++<15)setTimeout(c,400)})()})</script>}
 </head>
 <body>
+  <a class="skip" href="#main">{lang === 'tr' ? 'İçeriğe geç' : 'Skip to content'}</a>
   <div class="intro" aria-hidden="true">
     <div class="intro-grid"></div>
     <div class="intro-c">
@@ -84,27 +88,40 @@ const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
   <a class="sr" href="#main">{lang === 'tr' ? 'İçeriğe geç' : 'Skip to content'}</a>
   <header class="nav" class:list={{ 'on-bp': darkTop }}>
     <div class="wrap">
-      <a class="brand" href={lang === 'tr' ? '/' : '/en'} aria-label="Ali K. Yazıcı — ana sayfa"><b>AKY</b>Ali K. Yazıcı</a>
-      <button class="menu-btn" aria-label="Menü" aria-expanded="false"><i></i></button>
+      <a class="brand" href={lang === 'tr' ? '/' : '/en'} aria-label="Ali K. Yazıcı — ana sayfa"><b>AKY</b><span class="bt">Ali K. Yazıcı</span></a>
+      <button class="menu-btn" aria-label={lang === 'tr' ? 'Menü' : 'Menu'} aria-expanded="false"><i></i></button>
       <ul>
-        {links.map(([h, l], i) => <li style={`--i:${i}`}><a href={h} aria-current={cur(h) ? 'page' : undefined}><small>{String(i + 1).padStart(2, '0')}</small>{l}</a></li>)}
+        {links.map(([h, l, k], i) => <li style={`--i:${i}`}><a href={h} aria-current={cur(k) ? 'page' : undefined}><small>{String(i + 1).padStart(2, '0')}</small>{l}</a></li>)}
         <li class="m-foot" style={`--i:${links.length}`}><a href={`mailto:${EMAIL}`}>{EMAIL}</a><a href={lang === 'tr' ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf'}>{lang === 'tr' ? 'CV (PDF) ↓' : 'Résumé (PDF) ↓'}</a></li>
       </ul>
-      <button class="theme" type="button" aria-label={lang === 'tr' ? 'Açık/koyu tema' : 'Light/dark theme'} title={lang === 'tr' ? 'Tema' : 'Theme'}>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path class="ray" d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></svg>
+      <button class="theme" type="button" role="switch" aria-checked="false" aria-label={lang === 'tr' ? 'Koyu tema' : 'Dark theme'} title={lang === 'tr' ? 'Açık / koyu tema' : 'Light / dark theme'}>
+        <span class="knob" aria-hidden="true"></span>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" /></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" /></svg>
       </button>
-      <a class="lang" href={alt || (lang === 'tr' ? '/en' : '/')} hreflang={lang === 'tr' ? 'en' : 'tr'}>{lang === 'tr' ? 'EN' : 'TR'}</a>
+      <div class="langsw">
+        <button type="button" aria-haspopup="true" aria-expanded="false" aria-label={lang === 'tr' ? 'Dil: Türkçe' : 'Language: English'}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" /></svg>
+          <span>{lang === 'tr' ? 'TR' : 'EN'}</span>
+          <svg class="car" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
+        </button>
+        <ul class="lsm" role="menu">
+          <li role="none"><a role="menuitem" href={lang === 'tr' ? path : altHref} hreflang="tr" lang="tr" aria-current={lang === 'tr' ? 'true' : undefined}><b>TR</b>Türkçe</a></li>
+          <li role="none"><a role="menuitem" href={lang === 'en' ? path : altHref} hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : undefined}><b>EN</b>English</a></li>
+        </ul>
+      </div>
     </div>
   </header>
-  <main id="main"><slot /></main>
+  <main id="main" tabindex="-1"><slot /></main>
+  <a class="totop" href="#main" aria-label={lang === 'tr' ? 'Sayfa başına dön' : 'Back to top'}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg></a>
   <footer class="foot">
     <div class="wrap">
-      <span>© {year} Ali K. Yazıcı · İzmir</span>
+      <span>© {year} Ali K. Yazıcı</span>
       <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
       {LINKEDIN && <a href={LINKEDIN} rel="me noopener">LinkedIn</a>}
       <span class="sp"></span>
-      <a href="/rss.xml">RSS</a>
-      <a href={lang === 'tr' ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf'}>{lang === 'tr' ? 'CV (PDF)' : 'Résumé (PDF)'}</a>
+      <a href={lang === 'tr' ? '/rss.xml' : '/en/rss.xml'}>RSS</a>
+      <span class="cvdl">{lang === 'tr' ? 'CV' : 'Résumé'}: <a href={`/cv/Ali_Yazici_CV_${lang.toUpperCase()}.pdf`}>PDF</a> · <a href={`/cv/Ali_Yazici_CV_${lang.toUpperCase()}.docx`}>DOCX</a> · <a href={`/cv/Ali_Yazici_CV_${lang.toUpperCase()}.txt`}>TXT</a></span>
     </div>
   </footer>
   <script>import '../scripts/site.ts';</script>

@@ -1,14 +1,23 @@
-// Ana sayfa kahraman alanı: kat kat yükselen betonarme karkas + kule vinç (canvas, pafta çizimi)
+// Ana sayfa kahraman alanı: sıfırdan kurulan ve devreye giren otomatik depo (ASRS), pafta çizimi.
+// Döngü: zemin + ray → dikmeler → kirişler → stacker crane → konveyörler → çalışma → sönüp baştan.
 type V3 = [number, number, number];
 
 export function hero(cv: HTMLCanvasElement) {
   const ctx = cv.getContext('2d')!;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const NX = 4, NY = 3, FL = 9, BAY = 1, H = 0.72;
-  const W = '#eaf2fb', RED = '#5fe0d3', NUM = '#ffa877', DIM = '#7f9bb8';
+  const en = document.documentElement.lang === 'en';
+  const W = '#eaf2fb', ACC = '#5fe0d3', NUM = '#ffa877', DIM = '#7f9bb8';
+
+  // geometri (birim: ~1,35 m göz aralığı)
+  const BAYS = 8, LV = 6, LH = 0.55, RD = 0.55, AW = 0.62;
+  const rows: [number, number][] = [[0, RD], [RD + AW, RD * 3 + AW], [RD * 3 + AW * 2, RD * 4 + AW * 2]]; // raf blokları (y0, y1)
+  const aisles = [RD + AW / 2, RD * 3 + AW * 1.5]; // koridor ekseni
+  const DEPTH = RD * 4 + AW * 2, CX = (BAYS - 3) / 2, CY = DEPTH / 2, CONV = -3;
+  const TOP = LV * LH + 0.15;
+  const CYCLE = 30; // sn
+
   let w = 0, h = 0, dpr = 1, s = 40, cx = 0, cy = 0;
-  let yaw = -0.62, tYaw = -0.62, mY = 0, t0 = performance.now(), raf = 0, visible = true, scrollY = 0;
-  const per = 0.95; // saniye / kat
+  let yaw = -0.92, tYaw = -0.92, mY = 0, t0 = performance.now(), raf = 0, visible = true;
 
   const size = () => {
     const r = cv.getBoundingClientRect();
@@ -16,138 +25,186 @@ export function hero(cv: HTMLCanvasElement) {
     w = r.width; h = r.height;
     cv.width = w * dpr; cv.height = h * dpr;
     const wide = w > 900;
-    s = Math.min(wide ? w * 0.058 : w * 0.085, (h - 170) / 10.5, 76);
-    cx = wide ? w * 0.68 : w * 0.42;
-    cy = wide ? h - Math.max(190, h * 0.25) : h - 150;
+    s = Math.min(wide ? w * 0.043 : w * 0.074, (h - 190) / 8.6, 62);
+    cx = wide ? w * 0.68 : w * 0.5;
+    cy = wide ? h - Math.max(210, h * 0.28) : h - 215;
   };
 
   const P = ([x, y, z]: V3): [number, number] => {
-    const X = x - NX / 2, Y = y - NY / 2;
-    const c = Math.cos(yaw), sn = Math.sin(yaw);
-    const rx = X * c - Y * sn, d = X * sn + Y * c;
-    return [cx + rx * s, cy + (d * 0.52 - z) * s + scrollY * 0.12];
+    const X = x - CX, Y = y - CY, c = Math.cos(yaw), sn = Math.sin(yaw);
+    return [cx + (X * c - Y * sn) * s, cy + ((X * sn + Y * c) * 0.52 - z) * s];
   };
-  const line = (a: V3, b: V3, col: string, lw = 1, alpha = 1) => {
+  const line = (a: V3, b: V3, col: string, lw = 1, al = 1) => {
+    if (al <= 0) return;
     const [x1, y1] = P(a), [x2, y2] = P(b);
-    ctx.globalAlpha = alpha; ctx.strokeStyle = col; ctx.lineWidth = lw;
-    ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.globalAlpha = 1;
+    ctx.globalAlpha = al * G; ctx.strokeStyle = col; ctx.lineWidth = lw;
+    ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
   };
-  const lerp3 = (a: V3, b: V3, k: number): V3 => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
-  const quad = (pts: V3[], fill: string, alpha: number) => {
-    ctx.globalAlpha = alpha; ctx.fillStyle = fill; ctx.beginPath();
+  const poly = (pts: V3[], fill: string, al: number) => {
+    ctx.globalAlpha = al * G; ctx.fillStyle = fill; ctx.beginPath();
     pts.forEach((p, i) => { const [x, y] = P(p); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); });
-    ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+    ctx.closePath(); ctx.fill();
   };
-  const text = (str: string, x: number, y: number, col = DIM, align: CanvasTextAlign = 'center') => {
-    ctx.fillStyle = col; ctx.font = `500 ${Math.max(11, s * 0.2)}px "JetBrains Mono", monospace`;
+  // palet + yük: dolgu yüzleri ve kenar çizgileri
+  const box = (x: number, y: number, z: number, dx: number, dy: number, dz: number, col: string, al = 1) => {
+    const a: V3 = [x, y, z], b: V3 = [x + dx, y, z], c: V3 = [x + dx, y + dy, z], d: V3 = [x, y + dy, z];
+    const up = (p: V3): V3 => [p[0], p[1], p[2] + dz];
+    poly([up(a), up(b), up(c), up(d)], col, 0.32 * al);
+    poly([a, b, up(b), up(a)], col, 0.18 * al);
+    poly([b, c, up(c), up(b)], col, 0.12 * al);
+    for (const [p, q] of [[a, b], [b, c], [up(a), up(b)], [up(b), up(c)], [up(c), up(d)], [up(d), up(a)], [a, up(a)], [b, up(b)], [c, up(c)]] as [V3, V3][]) line(p, q, col, 1, 0.85 * al);
+  };
+  const text = (str: string, x: number, y: number, col = DIM, align: CanvasTextAlign = 'left', al = 1) => {
+    ctx.globalAlpha = al * G; ctx.fillStyle = col; ctx.font = `500 ${Math.max(11, Math.min(13, s * 0.24))}px "JetBrains Mono", monospace`;
     ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.fillText(str, x, y);
   };
-  const ease = (k: number) => 1 - Math.pow(1 - Math.min(1, Math.max(0, k)), 3);
+  const cl = (k: number) => Math.min(1, Math.max(0, k));
+  const ease = (k: number) => 1 - Math.pow(1 - cl(k), 3);
+  const io3 = (k: number) => { k = cl(k); return k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; };
+  let G = 1;
+
+  // görev listesi: her koridor için deterministik (göz, seviye, taraf) sırası
+  const jobs = aisles.map((_, ai) => Array.from({ length: 40 }, (_, i) => {
+    const r = Math.sin((i + 1) * 12.9898 + ai * 78.233) * 43758.5453;
+    const f = r - Math.floor(r);
+    return { bay: Math.floor(f * BAYS), lv: Math.floor((f * 97) % 1 * LV), side: (Math.floor(f * 1000) % 2) ? 1 : -1 };
+  }));
+  const RUN0 = 16, JOB = 3.2; // çalışma başlangıcı (sn) ve bir çevrim süresi
+
+  const phases = en
+    ? ['01 · floor slab & rails', '02 · rack uprights', '03 · beams & levels', '04 · stacker cranes', '05 · conveyors', '06 · commissioning · live']
+    : ['01 · zemin ve raylar', '02 · raf dikmeleri', '03 · kirişler ve seviyeler', '04 · stacker crane', '05 · konveyörler', '06 · devreye alma · çalışıyor'];
 
   function frame(now: number) {
-    const t = reduce ? 999 : (now - t0) / 1000;
+    const T = reduce ? 26 : ((now - t0) / 1000) % CYCLE;
     yaw += (tYaw + mY - yaw) * 0.04;
-    scrollY += (window.scrollY - scrollY) * 0.15;
-    if (!reduce) tYaw = -0.62 + Math.sin(t * 0.12) * 0.08;
+    if (!reduce) tYaw = -0.92 + Math.sin((now - t0) / 1000 * 0.1) * 0.07;
+    G = T < 0.6 ? T / 0.6 : T > CYCLE - 1.6 ? cl((CYCLE - T) / 1.6) : 1;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
     ctx.lineCap = 'round';
 
-    // zemin: aks ızgarası ve kesik çizgili oturum alanı
-    for (let i = -1; i <= NX + 1; i++) line([i, -1, 0], [i, NY + 1, 0], W, 1, i < 0 || i > NX ? 0.06 : 0.16);
-    for (let j = -1; j <= NY + 1; j++) line([-1, j, 0], [NX + 1, j, 0], W, 1, j < 0 || j > NY ? 0.06 : 0.16);
-    // aks balonları
-    for (let i = 0; i <= NX; i++) { const [x, y] = P([i, NY + 1.35, 0]); ctx.strokeStyle = DIM; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(x, y, s * 0.2, 0, 7); ctx.stroke(); text(String.fromCharCode(65 + i), x, y + 0.5, DIM); }
-    for (let j = 0; j <= NY; j++) { const [x, y] = P([NX + 1.35, j, 0]); ctx.strokeStyle = DIM; ctx.beginPath(); ctx.arc(x, y, s * 0.2, 0, 7); ctx.stroke(); text(String(j + 1), x, y + 0.5, DIM); }
+    // 01 zemin ızgarası + koridor rayları
+    const gK = ease(T / 1.6);
+    for (let i = -4; i <= BAYS + 1; i++) line([i, -0.6, 0], [i, -0.6 + (DEPTH + 1.2) * gK, 0], W, 1, 0.09);
+    for (let j = 0; j <= 4; j++) { const y = -0.6 + j * (DEPTH + 1.2) / 4; line([-4, y, 0], [-4 + (BAYS + 5) * gK, y, 0], W, 1, 0.09); }
+    const rK = ease((T - 1) / 2);
+    for (const ay of aisles) {
+      line([-0.6, ay, 0], [-0.6 + (BAYS + 1) * rK, ay, 0], ACC, 2, 0.8);
+      if (T > 8) line([-0.6, ay, TOP + 0.08], [-0.6 + (BAYS + 1) * ease((T - 8) / 1.5), ay, TOP + 0.08], W, 1, 0.5);
+    }
 
-    const built = t / per;
-    for (let f = 0; f < FL; f++) {
-      const k = built - f;
-      if (k <= 0) break;
-      const z0 = f * H, z1 = (f + 1) * H;
-      const active = k < 1;
-      const col = active ? RED : W;
-      const cK = ease(k / 0.45), bK = ease((k - 0.45) / 0.3), sK = ease((k - 0.75) / 0.25);
-      // döşeme (alt)
-      // kolonlar
-      for (let i = 0; i <= NX; i++) for (let j = 0; j <= NY; j++) {
-        const edge = i === 0 || j === 0 || i === NX || j === NY;
-        line([i, j, z0], [i, j, z0 + (z1 - z0) * cK], col, edge ? 1.6 : 1, edge ? 0.95 : 0.45);
+    // 02 dikmeler: göz göz yükselir
+    for (let b = 0; b <= BAYS; b++) for (const [y0, y1] of rows) {
+      const k = ease((T - 2.2 - b * 0.28) / 0.8);
+      if (k <= 0) continue;
+      for (const y of [y0, y1]) line([b, y, 0], [b, y, TOP * k], W, b === 0 || b === BAYS ? 1.5 : 1.1, 0.85);
+      // çapraz bağ (yan çerçeve)
+      if (k >= 1) for (let l = 0; l < LV; l += 2) line([b, y0, l * LH], [b, y1, (l + 1) * LH], W, 0.7, 0.3);
+    }
+    // 03 kirişler: seviye seviye
+    for (let l = 1; l <= LV; l++) {
+      const k = ease((T - 5.2 - l * 0.4) / 0.9);
+      if (k <= 0) continue;
+      for (const [y0, y1] of rows) for (const y of [y0, y1]) line([0, y, l * LH], [BAYS * k, y, l * LH], k < 1 ? NUM : ACC, 1.2, k < 1 ? 1 : 0.55);
+    }
+
+    // 05 konveyörler: koridor başına besleme + toplayıcı hat
+    const cK = ease((T - 11.5) / 1.6);
+    if (cK > 0) {
+      for (const ay of aisles) {
+        const x1 = CONV + (-0.7 - CONV) * cK;
+        for (const dy of [-0.22, 0.22]) line([CONV, ay + dy, 0.28], [x1, ay + dy, 0.28], W, 1.2, 0.8);
+        for (let x = CONV; x < x1; x += 0.25) line([x, ay - 0.22, 0], [x, ay - 0.22, 0.28], W, 0.6, 0.25);
       }
-      // kirişler
-      if (bK > 0) {
-        for (let j = 0; j <= NY; j++) for (let i = 0; i < NX; i++) line([i, j, z1], lerp3([i, j, z1], [i + 1, j, z1], bK), col, 1.2, 0.8);
-        for (let i = 0; i <= NX; i++) for (let j = 0; j < NY; j++) line([i, j, z1], lerp3([i, j, z1], [i, j + 1, z1], bK), col, 1.2, 0.8);
+      const ys = aisles[0] - 0.5, ye = aisles[1] + 0.5;
+      for (const dx of [-0.22, 0.22]) line([CONV + dx, ys, 0.28], [CONV + dx, ys + (ye - ys) * cK, 0.28], W, 1.2, 0.8);
+      // makaralar: akış yönünde kayan çizgiler
+      if (T > RUN0 - 1) {
+        const off = ((now - t0) / 1000 * 1.2) % 0.2;
+        for (const ay of aisles) for (let x = CONV + off; x < -0.7; x += 0.2) line([x, ay - 0.22, 0.28], [x, ay + 0.22, 0.28], ACC, 0.8, 0.35);
       }
-      // döşeme dolgusu
-      if (sK > 0) {
-        const ex = NX * sK;
-        quad([[0, 0, z1], [ex, 0, z1], [ex, NY, z1], [0, NY, z1]], active ? RED : W, active ? 0.22 : 0.07);
+    }
+
+    // 06 çalışma: dolu hücreler, konveyörde paletler, crane çevrimleri
+    const run = T - RUN0;
+    aisles.forEach((ay, ai) => {
+      const done = run > 0 ? Math.floor(run / JOB) : 0;
+      for (let i = 0; i < done; i++) {
+        const j = jobs[ai][i];
+        const y = j.side < 0 ? ay - AW / 2 - RD + 0.05 : ay + AW / 2 + 0.05;
+        box(j.bay + 0.15, y, j.lv * LH + 0.02, 0.7, RD - 0.1, LH * 0.62, W, 0.55);
       }
-      // camlar: tamamlanan katlarda cephe bölümleri
-      if (!active && f < FL - 1) {
-        for (let i = 0; i < NX; i++) {
-          const lit = ((i * 7 + f * 3) % 5 === 0) && built > FL + 1;
-          quad([[i + 0.12, 0, z0 + 0.12], [i + 0.88, 0, z0 + 0.12], [i + 0.88, 0, z1 - 0.1], [i + 0.12, 0, z1 - 0.1]], lit ? '#9ff0e6' : W, lit ? 0.28 : 0.05);
+      // konveyörde bekleyen paletler
+      if (run > -1) {
+        const flow = ((run > 0 ? run : 0) % JOB) / JOB;
+        for (let k = 0; k < 3; k++) {
+          const x = -1.15 - k * 0.75 - (1 - io3(flow * 2)) * 0.75 * (run > 0 ? 1 : 0);
+          if (x > CONV - 0.1) box(x - 0.3, ay - 0.2, 0.28, 0.6, 0.4, 0.34, NUM, k === 0 ? 1 : 0.7);
         }
       }
+
+      // stacker crane: 04'te yukarıdan iner, 06'da çevrim yapar
+      const dropK = ease((T - 9.6 - ai * 0.5) / 1.4);
+      if (dropK <= 0) return;
+      let x = -0.55, z = 0.3, fork = 0, carry = false, side = 1, lvlZ = 0.3;
+      if (run > 0) {
+        const j = jobs[ai][Math.floor(run / JOB) % jobs[ai].length];
+        const p = (run % JOB) / JOB, tx = j.bay + 0.5, tz = j.lv * LH + 0.05;
+        side = j.side; lvlZ = tz;
+        if (p < 0.12) { carry = p > 0.06; }
+        else if (p < 0.45) { const k = io3((p - 0.12) / 0.33); x = -0.55 + (tx + 0.55) * k; z = 0.3 + (tz - 0.3) * k; carry = true; }
+        else if (p < 0.6) { x = tx; z = tz; fork = Math.sin(((p - 0.45) / 0.15) * Math.PI); carry = p < 0.52; }
+        else if (p < 0.93) { const k = io3((p - 0.6) / 0.33); x = tx + (-0.55 - tx) * k; z = tz + (0.3 - tz) * k; }
+      }
+      const zOff = (1 - dropK) * 3;
+      const m0: V3 = [x - 0.18, ay, zOff], m1: V3 = [x + 0.18, ay, zOff];
+      const col = run > 0 ? ACC : NUM;
+      // direk, üst kılavuz, alt şasi
+      line(m0, [m0[0], ay, TOP + zOff], col, 2, 0.95); line(m1, [m1[0], ay, TOP + zOff], col, 2, 0.95);
+      line([x - 0.3, ay, zOff + 0.05], [x + 0.3, ay, zOff + 0.05], col, 3, 0.9);
+      line([x - 0.25, ay, TOP + zOff], [x + 0.25, ay, TOP + zOff], col, 2, 0.9);
+      for (let zz = 0.4; zz < TOP - 0.2; zz += 0.5) line([x - 0.18, ay, zz + zOff], [x + 0.18, ay, zz + 0.5 + zOff], col, 0.7, 0.35);
+      // kaldırma arabası + çatal
+      const cz = z + zOff;
+      line([x - 0.3, ay, cz], [x + 0.3, ay, cz], NUM, 2.4, 1);
+      const fy = ay + side * fork * (AW / 2 + RD * 0.6);
+      line([x - 0.2, ay, cz], [x - 0.2, fy, cz], NUM, 1.4, 1); line([x + 0.2, ay, cz], [x + 0.2, fy, cz], NUM, 1.4, 1);
+      if (carry) box(x - 0.3, fy - 0.2, cz + 0.02, 0.6, 0.4, 0.34, NUM, 1);
+      // seviye göstergesi
+      if (run > 0 && fork > 0.2) { const [px, py] = P([x, ay, lvlZ + LH * 0.8]); ctx.globalAlpha = G * fork; ctx.fillStyle = NUM; ctx.beginPath(); ctx.arc(px, py, 3, 0, 7); ctx.fill(); }
+    });
+
+    // durum etiketi ve sayaç
+    const ph = T < 2.2 ? 0 : T < 5.4 ? 1 : T < 9.6 ? 2 : T < 11.5 ? 3 : T < RUN0 ? 4 : 5;
+    const [lx, ly0] = P([BAYS, 0, TOP]);
+    const wide = w > 900, tx = wide ? Math.min(lx + 20, w - 16) : w - 20, ly = wide ? Math.max(90, ly0 - 64) : h - 132;
+    text(phases[ph], tx, ly, ph === 5 ? ACC : NUM, 'right');
+    if (run > 0 && wide) {
+      const n = aisles.length * Math.floor(run / JOB);
+      text(en ? `${n} pallets stored · ${LV * BAYS * 6} slots` : `${n} palet stoklandı · ${LV * BAYS * 6} göz`, tx, ly + 20, DIM, 'right');
     }
-
-    // ölçü çizgileri
-    const done = Math.min(FL, Math.floor(built));
-    const hz = Math.min(built, FL) * H;
-    const a = P([0, -0.7, 0]), b = P([NX, -0.7, 0]);
-    ctx.strokeStyle = DIM; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
-    for (let i = 0; i <= NX; i++) { const p = P([i, -0.7, 0]); ctx.beginPath(); ctx.moveTo(p[0] - 4, p[1] + 4); ctx.lineTo(p[0] + 4, p[1] - 4); ctx.stroke(); }
-    const m = P([NX / 2, -1.15, 0]); text(`${NX} × 7.50 m`, m[0], m[1]);
-    const v1 = P([-0.7, 0, 0]), v2 = P([-0.7, 0, hz]);
-    ctx.beginPath(); ctx.moveTo(v1[0], v1[1]); ctx.lineTo(v2[0], v2[1]); ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(v2[0] - 5, v2[1]); ctx.lineTo(v2[0] + 5, v2[1]); ctx.stroke();
-    text(`+${(hz / H * 3.2).toFixed(2)}`, v2[0] - 10, v2[1] - 12, done >= FL ? W : NUM, 'right');
-
-    // kule vinç
-    const mx = NX + 1.4, my = NY + 0.6, top = FL * H + 1.2;
-    for (let z = 0; z < top; z += 0.4) {
-      line([mx - .15, my, z], [mx - .15, my, z + .4], W, 1, .7); line([mx + .15, my, z], [mx + .15, my, z + .4], W, 1, .7);
-      line([mx - .15, my, z], [mx + .15, my, z + .4], W, .8, .35);
+    // ölçü: raf yüksekliği
+    const v1 = P([-0.4, -0.35, 0]), v2 = P([-0.4, -0.35, TOP]);
+    if (T > 3) {
+      ctx.globalAlpha = G * 0.8; ctx.strokeStyle = DIM; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(v1[0], v1[1]); ctx.lineTo(v2[0], v2[1]); ctx.moveTo(v2[0] - 5, v2[1]); ctx.lineTo(v2[0] + 5, v2[1]); ctx.stroke();
+      text(`+${(Math.min(1, (T - 3) / 3) * 24).toFixed(1)} m`, v2[0] - 8, v2[1] - 12, DIM, 'right');
     }
-    const ang = reduce ? 2.6 : 2.6 + Math.sin(t * 0.22) * 0.55;
-    const jl = 4.6, cl = 1.4;
-    const tip: V3 = [mx + Math.cos(ang) * jl, my + Math.sin(ang) * jl, top];
-    const back: V3 = [mx - Math.cos(ang) * cl, my - Math.sin(ang) * cl, top];
-    const peak: V3 = [mx, my, top + 0.9];
-    line(back, tip, W, 2, .95); line(peak, tip, W, 1, .6); line(peak, back, W, 1, .6);
-    line([back[0], back[1], top], [back[0], back[1], top - 0.35], W, 4, .8);
-    const tr = 0.45 + (Math.sin(t * 0.5) * 0.5 + 0.5) * 0.45;
-    const trolley: V3 = [mx + Math.cos(ang) * jl * tr, my + Math.sin(ang) * jl * tr, top];
-    const hookZ = Math.max(hz + 0.6, top - 1.2 - (Math.sin(t * 0.7) * 0.5 + 0.5) * (top - hz - 1.4));
-    line(trolley, [trolley[0], trolley[1], hookZ], RED, 1, .9);
-    const hk = P([trolley[0], trolley[1], hookZ]);
-    ctx.fillStyle = RED; ctx.fillRect(hk[0] - 4, hk[1], 8, 7);
-    // yük: palet
-    ctx.strokeStyle = RED; ctx.strokeRect(hk[0] - s * 0.22, hk[1] + 9, s * 0.44, s * 0.16);
-
-    // etiket: aktif kat
-    if (built < FL) {
-      const lab = P([NX + 0.15, 0, (done + 0.5) * H]);
-      text(`${done + 1}. kat · ${['kolon', 'kiriş', 'döşeme'][Math.min(2, Math.floor((built - done) / 0.4))]}`, lab[0] + 8, lab[1], RED, 'left');
-    }
-
+    ctx.globalAlpha = 1;
     if (visible && !reduce) raf = requestAnimationFrame(frame);
   }
 
-  const onMove = (e: PointerEvent) => { mY = (e.clientX / innerWidth - 0.5) * 0.35; };
-  const onScroll = () => { if (reduce) return; };
+  const onMove = (e: PointerEvent) => { mY = (e.clientX / innerWidth - 0.5) * 0.3; };
   const ro = new ResizeObserver(() => { size(); if (reduce) frame(performance.now()); });
   ro.observe(cv);
-  const io = new IntersectionObserver(([e]) => {
+  const ob = new IntersectionObserver(([e]) => {
     visible = e.isIntersecting;
     cancelAnimationFrame(raf);
     if (visible) raf = requestAnimationFrame(frame);
   });
-  io.observe(cv);
+  ob.observe(cv);
   addEventListener('pointermove', onMove, { passive: true });
-  addEventListener('scroll', onScroll, { passive: true });
   size(); frame(performance.now());
-  return () => { cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); removeEventListener('pointermove', onMove); removeEventListener('scroll', onScroll); };
+  return () => { cancelAnimationFrame(raf); ro.disconnect(); ob.disconnect(); removeEventListener('pointermove', onMove); };
 }

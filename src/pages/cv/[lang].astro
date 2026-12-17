@@ -8,7 +8,7 @@ const tr = lang === 'tr';
 const L = tr
   ? { sum: 'Profil', exp: 'Deneyim', edu: 'Eğitim', cert: 'Sertifikalar', skills: 'Yetkinlikler', langs: 'Diller', mem: 'Üyelikler', vol: 'Gönüllülük', hon: 'Ödüller', mo: 'ay', web: 'Web', loc: 'İzmir, Türkiye' }
   : { sum: 'Profile', exp: 'Experience', edu: 'Education', cert: 'Certifications', skills: 'Skills', langs: 'Languages', mem: 'Memberships', vol: 'Volunteering', hon: 'Honors', mo: 'mo', web: 'Web', loc: 'İzmir, Türkiye' };
-const site = (Astro.site?.host || '').replace(/^www\./, '');
+const site = ((Astro.site?.host || '') + import.meta.env.BASE_URL).replace(/^www\./, '').replace(/\/$/, '');
 const country = (c: string) => (cv.countries as any)[c][lang];
 ---
 <!DOCTYPE html>

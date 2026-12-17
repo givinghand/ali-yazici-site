@@ -1,0 +1,50 @@
+# TCMB döviz kurları (günlük bülten) ve TÜFE / Yİ-ÜFE serilerini çeker,
+# public/data/piyasa.json dosyasını günceller. Değişiklik varsa commit atar; ardından "Yayınla" çalışır.
+# Anahtar veya gizli bilgi gerektirmez.
+name: Piyasa verisi
+
+on:
+  schedule:
+    # TCMB gösterge kurları iş günleri 15:30 (TSİ) civarı yayımlanır → 13:05 UTC
+    - cron: '5 13 * * 1-5'
+    # Sabah kontrolü (önceki günün bülteni / ay başı enflasyon verisi) → 07:20 UTC
+    - cron: '20 7 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Veriyi çek
+        run: node scripts/fetch-market.mjs
+      - name: Değiştiyse kaydet
+        run: |
+          # Yalnızca zaman damgası değiştiyse commit atma
+          if git diff --quiet -- public/data/piyasa.json; then echo "Değişiklik yok"; exit 0; fi
+          python3 - <<'PY'
+          import json, subprocess
+          new = json.load(open('public/data/piyasa.json'))
+          old = json.loads(subprocess.run(['git', 'show', 'HEAD:public/data/piyasa.json'], capture_output=True, text=True).stdout or '{}')
+          for d in (new, old): d.pop('guncelleme', None); d.pop('hatalar', None)
+          open('/tmp/same', 'w').write('1' if new == old else '0')
+          PY
+          if [ "$(cat /tmp/same)" = "1" ]; then git checkout -- public/data/piyasa.json; echo "Yalnızca zaman damgası değişti"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/piyasa.json
+          git commit -m "Piyasa verisi: $(date -u +%Y-%m-%d)"
+          git push

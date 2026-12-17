@@ -1,5 +1,6 @@
 // Tüm sayfalarda çalışan etkileşimler. View Transitions ile her sayfa geçişinde yeniden kurulur.
 import { hero } from './hero';
+import { intro, split, marquee, cursor, tilt, spotlight, rails, scrollFx, ripple } from './fx';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -66,9 +67,11 @@ function nav() {
   const btn = n.querySelector('.menu-btn');
   btn?.addEventListener('click', () => {
     const o = n.classList.toggle('open');
+    document.documentElement.classList.toggle('open-menu', o);
     btn.setAttribute('aria-expanded', String(o));
   });
-  n.querySelectorAll('ul a').forEach((a) => a.addEventListener('click', () => n.classList.remove('open')));
+  n.querySelectorAll('ul a').forEach((a) => a.addEventListener('click', () => { n.classList.remove('open'); document.documentElement.classList.remove('open-menu'); }));
+  document.documentElement.classList.remove('open-menu');
   const dark = [...document.querySelectorAll<HTMLElement>('[data-nav-dark]')];
   const check = () => {
     const y = 34;
@@ -133,6 +136,8 @@ function init() {
   document.documentElement.classList.add('js');
   const cv = document.getElementById('hero-cv') as HTMLCanvasElement | null;
   if (cv) cleanups.push(hero(cv));
+  intro(); cursor();
+  cleanups.push(split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
   nav(); reveal(); typer(); progress(); magnetic(); spy(); filters();
 }
 

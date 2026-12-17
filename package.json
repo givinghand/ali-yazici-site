@@ -5,9 +5,10 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/base-path.mjs",
     "preview": "astro preview",
-    "cv": "astro build && node scripts/make-pdf.mjs"
+    "cv": "astro build && node scripts/make-pdf.mjs",
+    "market": "node scripts/fetch-market.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",

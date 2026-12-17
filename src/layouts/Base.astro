@@ -9,7 +9,9 @@ const t = cv[lang];
 const fullTitle = title ? `${title} — Ali Yazıcı` : `Ali Yazıcı — ${t.title}`;
 const desc = description || t.tagline;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const B = import.meta.env.BASE_URL.replace(/\/$/, '');
+const abs = (p: string) => new URL(B + p, Astro.site).href;
+const path = Astro.url.pathname.slice(import.meta.env.BASE_URL.replace(/\/$/, '').length).replace(/\/$/, '') || '/';
 const links = lang === 'tr'
   ? [['/hakkimda', 'Hakkımda'], ['/projeler', 'Projeler'], ['/araclar', 'Araçlar'], ['/yazilar', 'Yazılar'], ['/yayinlar', 'Yayınlar']]
   : [['/en', 'Profile'], ['/en#experience', 'Experience'], ['/en#education', 'Education'], ['/en#contact', 'Contact']];
@@ -27,15 +29,15 @@ const year = new Date().getFullYear();
   <meta name="author" content="Ali Yazıcı" />
   <meta name="theme-color" content="#0e2c4a" />
   <link rel="canonical" href={canonical} />
-  <link rel="alternate" hreflang="tr" href={new URL('/', Astro.site)} />
-  <link rel="alternate" hreflang="en" href={new URL('/en', Astro.site)} />
+  <link rel="alternate" hreflang="tr" href={abs('/')} />
+  <link rel="alternate" hreflang="en" href={abs('/en')} />
   <link rel="alternate" type="application/rss+xml" title="Ali Yazıcı — Yazılar" href="/rss.xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />
   <meta property="og:type" content={type} />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={desc} />
   <meta property="og:url" content={canonical} />
-  <meta property="og:image" content={new URL(image, Astro.site)} />
+  <meta property="og:image" content={abs(image)} />
   <meta property="og:locale" content={lang === 'tr' ? 'tr_TR' : 'en_US'} />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -43,22 +45,34 @@ const year = new Date().getFullYear();
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" />
   <script type="application/ld+json" set:html={JSON.stringify({
-    '@context': 'https://schema.org', '@type': 'Person', name: 'Ali Yazıcı', jobTitle: t.title, url: Astro.site,
+    '@context': 'https://schema.org', '@type': 'Person', name: 'Ali Yazıcı', jobTitle: t.title, url: abs('/'),
     email: `mailto:${EMAIL}`, address: { '@type': 'PostalAddress', addressLocality: 'İzmir', addressCountry: 'TR' },
     alumniOf: cv.tr.education.map((e: any) => ({ '@type': 'CollegeOrUniversity', name: e.school })),
     sameAs: [LINKEDIN].filter(Boolean),
   })} />
+  <script is:inline>try{if(!sessionStorage.getItem('ay-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-go')}catch(e){}</script>
   <ClientRouter />
   <slot name="head" />
 </head>
 <body>
+  <div class="intro" aria-hidden="true">
+    <div class="intro-grid"></div>
+    <div class="intro-c">
+      <svg viewBox="0 0 120 120" class="intro-m"><rect x="4" y="4" width="112" height="112" /><path d="M24 92 L46 28 L68 92 M32 70 H60 M74 28 L86 60 L98 28 M86 60 V92" /></svg>
+      <p class="intro-t"><span>Ali Yazıcı</span><span>İnşaat Mühendisi · Proje Kontrol</span></p>
+    </div>
+    <span class="intro-n">000</span>
+    <span class="intro-k">PAFTA A-001 · YÜKLENİYOR</span>
+  </div>
+  <div class="sbar" aria-hidden="true"></div>
   <a class="sr" href="#main">{lang === 'tr' ? 'İçeriğe geç' : 'Skip to content'}</a>
   <header class="nav" class:list={{ 'on-bp': darkTop }}>
     <div class="wrap">
       <a class="brand" href={lang === 'tr' ? '/' : '/en'} aria-label="Ali Yazıcı — ana sayfa"><b>AY</b>Ali Yazıcı</a>
       <button class="menu-btn" aria-label="Menü" aria-expanded="false"><i></i></button>
       <ul>
-        {links.map(([h, l]) => <li><a href={h} aria-current={cur(h) ? 'page' : undefined}>{l}</a></li>)}
+        {links.map(([h, l], i) => <li style={`--i:${i}`}><a href={h} aria-current={cur(h) ? 'page' : undefined}><small>{String(i + 1).padStart(2, '0')}</small>{l}</a></li>)}
+        <li class="m-foot" style={`--i:${links.length}`}><a href={`mailto:${EMAIL}`}>{EMAIL}</a><a href={lang === 'tr' ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf'}>{lang === 'tr' ? 'CV (PDF) ↓' : 'Résumé (PDF) ↓'}</a></li>
       </ul>
       <a class="lang" href={lang === 'tr' ? '/en' : '/'} hreflang={lang === 'tr' ? 'en' : 'tr'}>{lang === 'tr' ? 'EN' : 'TR'}</a>
     </div>

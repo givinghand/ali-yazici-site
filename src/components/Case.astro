@@ -24,7 +24,7 @@ const L = tr
   : { kicker: 'Case file', ctx: 'Context', role: 'Role & scope', resp: 'Responsibilities & method', kpi: 'Key figures', areas: 'Areas of expertise', ch: 'Challenge', ap: 'Approach', rs: 'Result', ls: 'Lesson', rel: 'Related tools & articles', refT: 'Reference', back: 'All projects', prev: 'Previous', next: 'Next', mo: 'mo', now: 'Ongoing' };
 // İlgili araç ve yazılar: görev alanına göre
 const R: Record<string, [string, string, string][]> = {
-  tool_asrs: [['/araclar/asrs-anahtar-teslim', tr ? 'ASRS anahtar teslim hesap motoru' : 'ASRS turnkey cost engine (TR)', tr ? 'Araç' : 'Tool']],
+  tool_asrs: [[tr ? '/araclar/asrs-anahtar-teslim' : '/en/tools/asrs-turnkey', tr ? 'ASRS anahtar teslim hesap motoru' : 'ASRS turnkey cost engine', tr ? 'Araç' : 'Tool']],
   tool_kaba: [['/araclar/kaba-yapi-maliyet', tr ? 'Kaba yapı maliyet motoru' : 'Structural frame cost engine (TR)', tr ? 'Araç' : 'Tool']],
   tool_ff: [['/araclar/fiyat-farki', tr ? 'Yİ-ÜFE fiyat farkı hesaplayıcı' : 'Price escalation calculator (TR)', tr ? 'Araç' : 'Tool']],
   post_asrs: [['/yazilar/asrs-depo-maliyetini-ne-belirler', tr ? 'ASRS depo maliyetini ne belirler?' : 'What drives ASRS warehouse cost? (TR)', tr ? 'Yazı' : 'Article']],

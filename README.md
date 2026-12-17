@@ -74,3 +74,9 @@ Taban yolu kendi alan adında `/` olur; kodda değişiklik gerekmez.
 - **İçerik Güvenlik Politikası (CSP):** Her sayfada Astro'nun ürettiği, betik özetlerine (hash) dayalı CSP vardır; sayfaya sonradan dışarıdan betik enjekte edilemez, veri yalnızca kendi alan adına ve kur yedeği `open.er-api.com`'a gönderilebilir.
 - **Gizli bilgi yok:** Sitenin hiçbir anahtar veya şifreye ihtiyacı yoktur. `public/` ve depodaki her şey herkese açıktır; kişisel belge veya gizli dosya koymayın.
 - **Gizlilik:** Hesap motorları tamamen tarayıcıda çalışır; girilen veriler yalnızca ziyaretçinin cihazında (`localStorage`) tutulur, hiçbir sunucuya gönderilmez.
+
+## ASRS aracı — İngilizce sürüm
+`src/components/AsrsTool.astro` iki dilli ortak bileşendir: `/araclar/asrs-anahtar-teslim` (TR) ve `/en/tools/asrs-turnkey` (EN). Hesap motoru aynıdır; görünen metinler `src/lib/asrs-en.js` sözlüğünden çevrilir, kayıtlı girdiler her iki dilde ortaktır.
+
+## Ziyaret istatistiği (isteğe bağlı)
+Kapalı gelir. GoatCounter (çerezsiz, ücretsiz) hesabı açıp GitHub → Settings → Secrets and variables → Actions → **Variables** altına `GOATCOUNTER` = hesap kodu girerseniz bir sonraki yayında sayaç ve gerekli CSP izinleri otomatik eklenir.

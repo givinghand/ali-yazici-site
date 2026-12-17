@@ -8,8 +8,9 @@ import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
 import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
 import { cv, EMAIL, LINKEDIN } from '../data/site';
 
-interface Props { title?: string; description?: string; lang?: 'tr' | 'en'; image?: string; type?: string; darkTop?: boolean }
-const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false } = Astro.props;
+interface Props { title?: string; description?: string; lang?: 'tr' | 'en'; image?: string; type?: string; darkTop?: boolean; alt?: string }
+const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false, alt } = Astro.props;
+const GC = import.meta.env.PUBLIC_GOATCOUNTER as string;
 const t = cv[lang];
 const fullTitle = title ? `${title} — Ali K. Yazıcı` : `Ali K. Yazıcı — ${t.title}`;
 const desc = description || t.tagline;
@@ -66,6 +67,8 @@ const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
   <script is:inline>try{if(!sessionStorage.getItem('ay-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-go')}catch(e){}</script>
   <ClientRouter />
   <slot name="head" />
+  {GC && <script is:inline async src="https://gc.zgo.at/count.js" data-goatcounter={`https://${GC}.goatcounter.com/count`} data-goatcounter-settings='{"no_onload":true}'></script>}
+  {GC && <script is:inline>document.addEventListener('astro:page-load',function(){var n=0;(function c(){var g=window.goatcounter;if(g&&g.count)g.count({path:location.pathname});else if(n++<15)setTimeout(c,400)})()})</script>}
 </head>
 <body>
   <div class="intro" aria-hidden="true">
@@ -90,7 +93,7 @@ const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
       <button class="theme" type="button" aria-label={lang === 'tr' ? 'Açık/koyu tema' : 'Light/dark theme'} title={lang === 'tr' ? 'Tema' : 'Theme'}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path class="ray" d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></svg>
       </button>
-      <a class="lang" href={lang === 'tr' ? '/en' : '/'} hreflang={lang === 'tr' ? 'en' : 'tr'}>{lang === 'tr' ? 'EN' : 'TR'}</a>
+      <a class="lang" href={alt || (lang === 'tr' ? '/en' : '/')} hreflang={lang === 'tr' ? 'en' : 'tr'}>{lang === 'tr' ? 'EN' : 'TR'}</a>
     </div>
   </header>
   <main id="main"><slot /></main>

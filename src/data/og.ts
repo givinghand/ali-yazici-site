@@ -14,6 +14,7 @@ export async function ogCards(): Promise<OgCard[]> {
     { key: 'araclar', kicker: 'Araçlar', title: 'Tarayıcıda çalışan mühendislik hesapları.', sub: 'Maliyet, hakediş, fiyat farkı — canlı TCMB verisiyle', lang: 'tr' },
     { key: 'yazilar', kicker: 'Yazılar', title: 'Saha notları ve maliyet analizleri.', sub: 'Planlama, hakediş, ihale ve kalite üzerine', lang: 'tr' },
     { key: 'en', kicker: 'Profile', title: 'Civil engineer. From site to desk.', sub: 'Türkiye · Qatar · New Zealand — 6+ years, USD 1B+ portfolio', lang: 'en' },
+    { key: 'en-tools-asrs-turnkey', kicker: 'Tool · Cost · ASRS · Live data', title: 'ASRS turnkey cost engine', sub: 'Steel, automation, civil and software in one BOQ — live CBRT FX and CPI / PPI', lang: 'en' },
   ];
   for (const t of tools.filter((x) => x.status !== 'planned')) c.push({ key: `araclar-${t.slug}`, kicker: `Araç · ${t.tags.join(' · ')}`, title: t.name, sub: t.text.split(/[.:;]/)[0], lang: 'tr' });
   for (const p of await getCollection('yazilar', (p) => !p.data.draft)) c.push({ key: `yazilar-${p.id}`, kicker: `Yazı · ${p.data.category}`, title: p.data.title, sub: p.data.description, lang: 'tr' });

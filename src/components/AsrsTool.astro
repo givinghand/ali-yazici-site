@@ -1,0 +1,800 @@
+---
+import Base from '../layouts/Base.astro';
+import { LISTS, PARAMS, KALEMLER, KATEGORILER, defaultInputs } from '../lib/asrs.js';
+import { tx } from '../lib/asrs-en.js';
+interface Props { lang?: 'tr' | 'en' }
+const { lang = 'tr' } = Astro.props;
+const en = lang === 'en';
+const L = tx(lang);
+const T = (tr: string, e: string) => (en ? e : tr);
+
+const D = defaultInputs();
+const opt = (l: any[]) => l.map((x) => (Array.isArray(x) ? String(x[0]) : String(x)));
+type F = [key: string, label: string, kind: 'sel' | 'num' | 'tik', extra?: any];
+const sections: { id: string; no: string; t: string; f: F[] }[] = [
+  { id: 'genel', no: '01', t: T('Genel proje & endeksler', 'General project & indices'), f: [
+    ['depoTipi', T('Depo tipi', 'Warehouse type'), 'sel', opt(LISTS.depoTipi)],
+    ['koridor', T('Koridor / crane adedi', 'Aisles / cranes'), 'sel', opt(LISTS.koridor)],
+    ['form', T('Depo formu & minha', 'Building shape & cut-outs'), 'sel', opt(LISTS.form)],
+    ['tufe', T('İşçilik / TÜFE endeksi', 'Labour / CPI index'), 'sel', opt(LISTS.tufe)],
+    ['yiufe', T('Yİ-ÜFE / lojistik endeksi', 'PPI / logistics index'), 'sel', opt(LISTS.yiufe)],
+    ['kur', T('EUR / TL kur bazı', 'EUR / TRY rate basis'), 'sel', opt(LISTS.kur)],
+    ['vardiya', T('Vardiya & mesai profili', 'Shift & overtime profile'), 'sel', opt(LISTS.vardiya)],
+  ] },
+  { id: 'celik', no: '02', t: T('Çelik malzeme & montaj', 'Steel material & erection'), f: [
+    ['tonaj', T('Toplam çelik tonajı', 'Total steel tonnage'), 'num', 'ton'],
+    ['celikSinif', T('Çelik sınıfı', 'Steel grade'), 'sel', opt(LISTS.celikSinif)],
+    ['kaplama', T('Yüzey kaplama / galvaniz', 'Surface coating / galvanising'), 'sel', opt(LISTS.kaplama)],
+    ['civata', T('Cıvata sınıfı & kaplama', 'Bolt grade & coating'), 'sel', opt(LISTS.civata)],
+    ['deprem', T('Deprem modül aralığı', 'Seismic module spacing'), 'sel', opt(LISTS.deprem)],
+    ['kuleVinc', T('Kule vinç (EUR/ay)', 'Tower crane (EUR/month)'), 'tik'],
+    ['mobilVinc', T('Mobil vinç (operatör dahil)', 'Mobile crane (incl. operator)'), 'tik'],
+  ] },
+  { id: 'konv', no: '03', t: T('Konveyör & otomasyon', 'Conveyors & automation'), f: [
+    ['konvMt', T('Konveyör hat uzunluğu', 'Conveyor line length'), 'num', 'mt'],
+    ['konvTip', T('Konveyör yük tipi', 'Conveyor load type'), 'sel', opt(LISTS.konvTip)],
+    ['transfer', T('Transfer / asansör yoğunluğu', 'Transfer / lift density'), 'sel', opt(LISTS.transfer)],
+    ['crane', T('Stacker crane kapasite sınıfı', 'Stacker crane class'), 'sel', opt(LISTS.crane)],
+    ['yazilim', T('Yazılım kapsamı (WMS/WCS)', 'Software scope (WMS/WCS)'), 'sel', opt(LISTS.yazilim)],
+  ] },
+  { id: 'saha', no: '04', t: T('İnşaat, saha & danışmanlık', 'Civil, site & consultancy'), f: [
+    ['zemin', T('Zemin & karot zorluğu', 'Slab & drilling difficulty'), 'sel', opt(LISTS.zemin)],
+    ['grout', T('Grout kapsamı', 'Grout scope'), 'sel', opt(LISTS.grout)],
+    ['yangin', T('Yangın / sprinkler sistemi', 'Fire / sprinkler system'), 'sel', opt(LISTS.yangin)],
+    ['iskra', T('İskra danışmanlık kapsamı', 'Consultancy scope'), 'sel', opt(LISTS.iskra)],
+    ['konaklama', T('Şantiye konaklama (çelik)', 'Site accommodation (steel crew)'), 'tik'],
+  ] },
+  { id: 'metraj', no: '05', t: T('Proje metrajları', 'Project quantities'), f: [
+    ['L', T('Bina dış boyu L', 'Building length L'), 'num', 'm'],
+    ['W', T('Bina dış eni W', 'Building width W'), 'num', 'm'],
+    ['H', T('Bina yüksekliği (saçak)', 'Building height (eaves)'), 'num', 'm'],
+    ['ray', T('Zemin rayı toplam metrajı', 'Total floor rail length'), 'num', 'mt'],
+    ['palet', T('Palet pozisyonu', 'Pallet positions'), 'num', 'adet'],
+  ] },
+  { id: 'fiyat', no: '06', t: T('Ayak, ankraj & fiyat girişleri', 'Uprights, anchors & prices'), f: [
+    ['ayak', T('Raf ayağı toplam adedi', 'Total rack uprights'), 'num', 'adet'],
+    ['ankraj', T('Ayak başına ankraj', 'Anchors per upright'), 'num', 'adet'],
+    ['zarf', T('Zarf birim fiyatı', 'Envelope unit price'), 'num', '€/m²'],
+    ['muh', T('Mühendislik & statik proje', 'Engineering & structural design'), 'num', '€'],
+    ['manuelKur', T('EUR/TL manuel kur', 'Manual EUR/TRY rate'), 'num', '₺/€'],
+  ] },
+];
+const nav = [...sections.map((s) => [s.id, s.t]), ['kapsam', T('Kalem kapsamı', 'Item scope')], ['endeks', T('Endeks & kur', 'Indices & FX')], ['katsayi', T('Katsayılar', 'Coefficients')]];
+const pctUnit = (u: string) => u === '%';
+---
+<Base lang={lang} alt={en ? "/araclar/asrs-anahtar-teslim" : "/en/tools/asrs-turnkey"} title={T("ASRS anahtar teslim hesap motoru", "ASRS turnkey cost engine")} description={T("Otomatik depo (ASRS) projeleri için çelik, otomasyon, inşaat ve yazılım kalemlerini canlı TCMB kuru ve TÜFE / Yİ-ÜFE endeksleriyle hesaplayan anahtar teslim maliyet ve teklif motoru.", "Turnkey cost and bid engine for automated storage (ASRS) projects: steel, automation, civil works and software, priced with the live CBRT EUR rate and Turkish CPI / PPI indices.")}>
+  <header class="phead wrap ahead">
+    <p class="kicker"><a class="link" href={en ? "/en" : "/araclar"}>{T("Araçlar", "Tools")}</a> · {T("Hesap motoru", "Cost engine")} · v9{en ? <> · <a class="link" href="/araclar/asrs-anahtar-teslim" hreflang="tr">Türkçe</a></> : <> · <a class="link" href="/en/tools/asrs-turnkey" hreflang="en">English</a></>}</p>
+    <h1 class="split">{T("ASRS anahtar teslim hesap motoru.", "ASRS turnkey cost engine.")}</h1>
+    {en ? <p class="lede">Brings steel structure, stacker cranes, conveyors, site works and software for automated storage (ASRS) projects into one model and carries the cost, item by item, to a bid price with margin and VAT. FX and indices come from live sources. <b>No quantity is assumed:</b> any item whose input is left blank is flagged as <span class="chip bad">MISSING DATA</span>. Numbers use Turkish format (1.500,25).</p> : <p class="lede">Otomatik depolama (ASRS) projelerinde çelik yapı, stacker crane, konveyör, saha işleri ve yazılımı tek modelde toplar; maliyeti kalem kalem, kâr ve KDV ile teklif bedeline taşır. Kur ve endeksler canlı kaynaklardan gelir. <b>Hiçbir metraj varsayılmaz:</b> boş bırakılan alanın kalemi <span class="chip bad">EKSİK VERİ</span> olarak işaretlenir.</p>}
+  </header>
+
+  <section class="wrap" aria-label={T("Canlı piyasa verisi", "Live market data")}>
+    <div class="ticker" id="ticker" data-state="loading">
+      <div class="tk tk-main">
+        <span class="lbl"><i class="live"></i>EUR / TL <small>{T("TCMB döviz satış", "CBRT selling rate")}</small></span>
+        <b id="tk-eur">—</b>
+        <svg id="tk-spark" viewBox="0 0 160 40" preserveAspectRatio="none" aria-hidden="true"><path class="area" /><path class="line" /></svg>
+        <small id="tk-eur-d" class="delta"></small>
+      </div>
+      <div class="tk"><span class="lbl">USD / TL</span><b id="tk-usd">—</b><small id="tk-usd-d" class="delta"></small></div>
+      <div class="tk"><span class="lbl">{T("TÜFE yıllık", "CPI y/y")}</span><b id="tk-tufe">—</b><small id="tk-tufe-m"></small></div>
+      <div class="tk"><span class="lbl">{T("Yİ-ÜFE yıllık", "PPI y/y")}</span><b id="tk-ufe">—</b><small id="tk-ufe-m"></small></div>
+      <div class="tk tk-src"><span class="lbl">{T("Kaynak", "Source")}</span><small id="tk-src">{T("Veriler yükleniyor…", "Loading data…")}</small></div>
+    </div>
+  </section>
+
+  <div class="wrap engine">
+    <nav class="snav" aria-label={T("Bölümler", "Sections")}>
+      {nav.map(([id, t], i) => <a href={`#s-${id}`} data-spy={id}><b>{String(i + 1).padStart(2, '0')}</b>{t}</a>)}
+    </nav>
+
+    <form id="asrs" class="inputs" autocomplete="off">
+      <div class="toolbar">
+        <button class="btn" type="button" data-act="ornek">{T("Örnek projeyi yükle", "Load sample project")}</button>
+        <button class="btn ghost" type="button" data-act="sifirla">{T("Excel varsayılanına dön", "Reset to Excel defaults")}</button>
+      </div>
+
+      {sections.map((s) => (
+        <fieldset id={`s-${s.id}`} class="sec">
+          <legend><b>{s.no}</b>{s.t}</legend>
+          {s.f.map(([k, label, kind, extra]) => (
+            kind === 'tik' ? (
+              <label class="row sw"><span>{label}</span>
+                <input type="checkbox" name={k} checked={(D as any)[k] === '✓'} /><i class="switch" aria-hidden="true"></i>
+              </label>
+            ) : kind === 'sel' ? (
+              <label class="row"><span>{label}</span>
+                <span class="selw"><select name={k}>{extra.map((o: string) => <option value={o} selected={String((D as any)[k]) === o}>{L(o)}</option>)}</select></span>
+              </label>
+            ) : (
+              <label class="row"><span>{label}</span>
+                <span class="in"><input name={k} type="text" inputmode="decimal" value={(D as any)[k] == null ? '' : String((D as any)[k]).replace('.', ',')} placeholder={T("girilmedi", "not entered")} /><em>{L(extra)}</em></span>
+              </label>
+            )
+          ))}
+        </fieldset>
+      ))}
+
+      <fieldset id="s-kapsam" class="sec">
+        <legend><b>07</b>{T("Kalem kapsamı", "Item scope")}</legend>
+        {en ? <p class="hint">For each BOQ item: scope (✓ / —), density factor and price source. The verified price share is calculated only from <i>supplier quote</i> and <i>actual</i> items.</p> : <p class="hint">Her BOQ kalemi için kapsam (✓ / —), yoğunluk çarpanı ve fiyatın kaynağı. Doğrulanmış fiyat payı yalnızca <i>tedarikçi teklifi</i> ve <i>gerçekleşen</i> kalemlerden hesaplanır.</p>}
+        <div class="scope">
+          {KALEMLER.map(([poz, ad], i) => (
+            <div class="sc" data-i={i}>
+              <label class="sw mini" title={T("Kapsamda", "In scope")}><input type="checkbox" name={`aktif-${i}`} checked /><i class="switch" aria-hidden="true"></i></label>
+              <span class="sc-n"><code>{poz}</code>{L(ad)}</span>
+              <span class="selw sm"><select name={`yog-${i}`} aria-label={`${poz} ${T('yoğunluk', 'density')}`}>{opt(LISTS.yogunluk).map((o) => <option value={o} selected={o === D.kalem[i].yog}>{L(o)}</option>)}</select></span>
+              <span class="selw sm"><select name={`kaynak-${i}`} aria-label={`${poz} ${T('fiyat kaynağı', 'price source')}`}>{LISTS.kaynak.map((o) => <option value={o} selected={o === D.kalem[i].kaynak}>{L(o)}</option>)}</select></span>
+            </div>
+          ))}
+        </div>
+      </fieldset>
+
+      <fieldset id="s-endeks" class="sec">
+        <legend><b>08</b>{T("Endeks & kur", "Indices & FX")}</legend>
+        {en ? <p class="hint">Select as <b>base month</b> the month whose prices the TRY rates in the coefficient table (day rates, accommodation, PPE…) reflect. The model applies the CPI and PPI change from the base month to the latest published month. These ratios are used only with the “Live (auto)” options.</p> : <p class="hint">Katsayı tablosundaki TL tarifeler (yevmiye, konaklama, KKD…) hangi ayın fiyatıysa <b>baz ay</b> olarak onu seçin. Model, baz aydan son yayımlanan aya kadar olan TÜFE ve Yİ-ÜFE değişimini otomatik uygular. Bu oranlar yalnızca “Canlı (Oto)” seçeneklerinde kullanılır.</p>}
+        <div class="idx">
+          <div class="ix"><h4>{T("TÜFE", "CPI")} <small>{T("işçilik", "labour")}</small></h4>
+            <label class="row"><span>{T("Baz ay", "Base month")}</span><span class="selw"><select name="tufeBazAy" data-months="tufe"></select></span></label>
+            <p class="ixr"><span>{T("Güncel ay", "Latest month")}</span><b data-o="tufeAy">—</b></p>
+            <p class="ixr"><span>{T("Oran", "Ratio")}</span><b data-o="tufeOran">—</b></p>
+          </div>
+          <div class="ix"><h4>{T("Yİ-ÜFE", "PPI")} <small>{T("lojistik / sarf", "logistics / consumables")}</small></h4>
+            <label class="row"><span>{T("Baz ay", "Base month")}</span><span class="selw"><select name="yiufeBazAy" data-months="yiufe"></select></span></label>
+            <p class="ixr"><span>{T("Güncel ay", "Latest month")}</span><b data-o="yiufeAy">—</b></p>
+            <p class="ixr"><span>{T("Oran", "Ratio")}</span><b data-o="yiufeOran">—</b></p>
+          </div>
+          <div class="ix"><h4>{T("Asgari ücret", "Minimum wage")} <small>{T("resmî gazete", "official gazette")}</small></h4>
+            <label class="row"><span>{T("Baz değer", "Base value")}</span><span class="in"><input name="asgariBaz" type="text" inputmode="decimal" value="100" /><em>{T("end.", "idx")}</em></span></label>
+            <label class="row"><span>{T("Güncel değer", "Current value")}</span><span class="in"><input name="asgariGuncel" type="text" inputmode="decimal" value="100" /><em>{T("end.", "idx")}</em></span></label>
+            <p class="ixr"><span>{T("Karma işçilik endeksi", "Blended labour index")}</span><b data-o="karma">—</b></p>
+          </div>
+        </div>
+        {en ? <p class="hint">Blended labour index = 50% CPI + 50% minimum wage (the model's formula). There is no automatic source for the minimum wage; enter the gross amounts (e.g. base year and current year) and the ratio is calculated directly.</p> : <p class="hint">Karma işçilik endeksi = %50 TÜFE + %50 asgari ücret (modeldeki formül). Asgari ücretin otomatik bir veri kaynağı yok; brüt tutarları (ör. baz yıl ve güncel yıl) girerseniz oran doğrudan hesaplanır.</p>}
+      </fieldset>
+
+      <details id="s-katsayi" class="sec params">
+        <summary><b>09</b>{T("Katsayılar ve tarifeler", "Coefficients and rates")} <small>{T("Arka hesap kitabı", "Back calculation book")} · {PARAMS.length} {T("parametre", "parameters")}</small></summary>
+        {en ? <p class="hint">Physical productivities and unit rates. Changed rows are highlighted; “reset” restores the model value. All values are the model's original values and must be verified per project.</p> : <p class="hint">Fiziksel verimlilikler ve birim tarifeler. Değiştirilen satırlar renkli işaretlenir; “sıfırla” ile model değerine dönülür. Tüm değerler modelin orijinal değerleridir ve proje bazında doğrulanmalıdır.</p>}
+        <div class="ptab">
+          {PARAMS.map(([k, ad, v, birim, aciklama]) => (
+            <label class="prow" data-k={k}>
+              <span class="pn"><b>{L(ad)}</b><small>{L(aciklama)}</small></span>
+              <span class="in"><input name={`P-${k}`} type="text" inputmode="decimal" data-pct={pctUnit(birim as string) ? '1' : undefined} value={String(pctUnit(birim as string) ? +((v as number) * 100).toFixed(4) : +(v as number).toFixed(4)).replace('.', ',')} /><em>{L(birim)}</em></span>
+            </label>
+          ))}
+        </div>
+        <button class="btn ghost" type="button" data-act="psifirla" style="margin-top:16px">{T("Katsayıları sıfırla", "Reset coefficients")}</button>
+      </details>
+    </form>
+
+    <aside class="out" id="ozet" aria-live="polite">
+      <div class="total bp">
+        <div class="total-top"><span>{T("Teklif bedeli · KDV dahil", "Bid price · incl. VAT")}</span><span class="pill" id="o-kontrol">—</span></div>
+        <strong data-o="teklifKdv">—</strong>
+        <p class="tl" data-o="teklifKdvTL">—</p>
+        <div class="kk">
+          <label><span>{T("Kâr", "Margin")}</span><span class="selw dark"><select name="kar" form="asrs">{LISTS.kar.map(([n, v]) => <option value={v} selected={v === D.kar}>{L(n)}</option>)}</select></span></label>
+          <label><span>{T("KDV", "VAT")}</span><span class="selw dark"><select name="kdv" form="asrs">{opt(LISTS.kdv).map((o) => <option value={o} selected={o === D.kdv}>{L(o)}</option>)}</select></span></label>
+        </div>
+        <dl class="tsum">
+          <div><dt>{T("Maliyet (KDV hariç)", "Cost (excl. VAT)")}</dt><dd data-o="maliyet">—</dd></div>
+          <div><dt>{T("Kâr", "Margin")}</dt><dd data-o="kar">—</dd></div>
+          <div><dt>{T("Teklif (KDV hariç)", "Bid (excl. VAT)")}</dt><dd data-o="teklif">—</dd></div>
+          <div><dt>{T("KDV", "VAT")}</dt><dd data-o="kdvT">—</dd></div>
+        </dl>
+      </div>
+
+      <div class="kpi">
+        <div><small>{T("Maliyet / m² taban", "Cost / m² footprint")}</small><b data-o="birimM2">—</b><span data-o="tabanM2">—</span></div>
+        <div><small>{T("Maliyet / palet poz.", "Cost / pallet position")}</small><b data-o="paletBasi">—</b><span data-o="paletN">—</span></div>
+        <div><small>{T("Montaj süresi", "Erection time")}</small><b data-o="sureAy">—</b><span data-o="adamGun">—</span></div>
+        <div class="ring-c"><small>{T("Doğrulanmış fiyat payı", "Verified price share")}</small>
+          <svg class="ring" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" /><circle class="arc" cx="22" cy="22" r="18" pathLength="100" /></svg>
+          <b data-o="dogrulanmis">—</b>
+        </div>
+      </div>
+
+      <h3>{T("Kategori dağılımı", "Cost by category")} <small class="muted">{T("KDV hariç maliyet", "cost excl. VAT")}</small></h3>
+      <div class="cats" id="cats">
+        {KATEGORILER.map((k, i) => (
+          <div class="cat" data-c={i}><span class="cn">{L(k)}</span><span class="t"><i></i></span><span class="cv"><b>—</b><small>—</small></span></div>
+        ))}
+      </div>
+      <p class="msg" id="o-msg">—</p>
+      <div class="toolbar">
+        <button class="btn red" type="button" data-act="csv">{T("BOQ'yu CSV indir", "Download BOQ as CSV")}</button>
+        <button class="btn ghost" type="button" data-act="kopya">{T("Özeti kopyala", "Copy summary")}</button>
+        <span id="o-copied" class="dim"></span>
+      </div>
+    </aside>
+  </div>
+
+  <section class="wrap boqwrap" id="boq">
+    <div class="bhead">
+      <h2 class="split">{T("Keşif cetveli (BOQ).", "Bill of quantities (BOQ).")}</h2>
+      <p class="muted" id="boq-sub">—</p>
+    </div>
+    <div class="boq" role="table" aria-label="BOQ">
+      <div class="br bh" role="row"><span>{T("Poz", "Item")}</span><span>{T("Kalem", "Description")}</span><span class="n">{T("Miktar", "Qty")}</span><span>{T("Birim", "Unit")}</span><span class="n">{T("Maliyet B.F. (€)", "Unit cost (€)")}</span><span class="n">{T("Tutar (€)", "Amount (€)")}</span><span class="n">{T("Teklif (₺)", "Bid (₺)")}</span><span>{T("Durum", "Status")}</span></div>
+      <div id="boq-body"></div>
+    </div>
+  </section>
+
+  <section class="wrap boqwrap" id="ekip">
+    <div class="bhead">
+      <h2 class="split">{T("Çelik montaj ekip analizi.", "Steel erection crew analysis.")}</h2>
+      <p class="muted">{T("Montaj adam-günü beş alt ekibe paylaştırılır; deprem modülü yalnızca ikinci ekibe uygulanır. Destek kadroları, vinç ve el aletleri ayrı satırlarda.", "Erection man-days are split across five sub-crews; the seismic module applies only to the second crew. Support staff, cranes and hand tools are shown separately.")}</p>
+    </div>
+    <div class="crew" id="crew"></div>
+  </section>
+
+  <section class="wrap disclaimer">
+    {en ? <p><b>Note.</b> The model is for pre-feasibility and bid checking; it must not be used as a binding bid without verification against supplier quotes and project quantities. All calculations run in your browser and inputs are stored only on this device. FX: CBRT indicative selling rate. Indices: series chained from TurkStat monthly changes published by the CBRT.</p> : <p><b>Kullanım notu.</b> Model ön fizibilite ve teklif kontrolü içindir; tedarikçi teklifleri ve proje metrajlarıyla doğrulanmadan bağlayıcı teklif olarak kullanılmamalıdır. Hesaplar tamamen tarayıcınızda çalışır, girdiler yalnızca bu cihazda saklanır. Kur: TCMB gösterge niteliğindeki döviz satış kuru. Endeksler: TCMB'nin yayımladığı TÜİK aylık değişim oranlarından zincirlenmiş seriler.</p>}
+  </section>
+
+  <div class="dock" id="dock">
+    <div><small>{T("Teklif · KDV dahil", "Bid · incl. VAT")}</small><b data-o="teklifKdv">—</b></div>
+    <span class="pill" data-o="dockPill">—</span>
+    <a class="btn red sm" href="#ozet">{T("Özet", "Summary")}</a>
+  </div>
+</Base>
+
+<style>
+  .ahead { padding-bottom: 24px }
+  .ahead h1 { font-size: clamp(40px, 6.6vw, 96px); max-width: 14ch }
+  .ahead .lede b { font-weight: 700 }
+
+  /* --- canlı şerit --- */
+  .ticker { display: grid; grid-template-columns: minmax(0, 2.1fr) repeat(3, minmax(0, 1fr)) minmax(0, 1.25fr); border: 1px solid var(--rule); background: var(--paper-2); position: relative; overflow: hidden }
+  .ticker::before { content: ''; position: absolute; inset: 0 auto auto 0; height: 2px; width: 100%; background: linear-gradient(90deg, transparent, var(--acc), transparent); transform: translateX(-100%); animation: scan 3.2s var(--ease) infinite }
+  .ticker[data-state=ok]::before { animation-iteration-count: 1 }
+  @keyframes scan { to { transform: translateX(100%) } }
+  .tk { container-type: inline-size; padding: 16px 18px; border-right: 1px solid var(--rule); display: flex; flex-direction: column; gap: 2px; position: relative }
+  .tk:last-child { border-right: 0 }
+  .tk .lbl { font: 600 12px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); display: flex; align-items: center; gap: 8px; flex-wrap: wrap }
+  .tk .lbl small { text-transform: none; letter-spacing: 0; font-weight: 400 }
+  .tk b { white-space: nowrap; font: 800 clamp(17px, 13cqi, 30px)/1.15 var(--display); font-stretch: 112%; font-variant-numeric: tabular-nums }
+  .tk small { font-size: 13px; color: var(--ink-2) }
+  .tk-main { padding-right: 190px }
+  .tk-main svg { position: absolute; right: 18px; top: 50%; width: 160px; height: 44px; transform: translateY(-50%) }
+  .tk-main .line { fill: none; stroke: var(--num); stroke-width: 1.8; vector-effect: non-scaling-stroke; stroke-dasharray: 600; stroke-dashoffset: 600; transition: stroke-dashoffset 1.6s var(--ease) }
+  .tk-main .area { fill: var(--num); opacity: .1 }
+  .ticker[data-state=ok] .line { stroke-dashoffset: 0 }
+  .delta.up { color: var(--bad) } .delta.dn { color: #2c9b62 }
+  .tk-src small { font-size: 12.5px; line-height: 1.45 }
+  .live { width: 8px; height: 8px; border-radius: 50%; background: #2c9b62; display: inline-block; box-shadow: 0 0 0 0 rgba(44, 155, 98, .6); animation: pulse 1.8s infinite }
+  .ticker[data-state=loading] .live { background: var(--ink-2) }
+  .ticker[data-state=stale] .live { background: #d9a400 }
+  @keyframes pulse { 70% { box-shadow: 0 0 0 9px rgba(44, 155, 98, 0) } 100% { box-shadow: 0 0 0 0 rgba(44, 155, 98, 0) } }
+  @media (max-width: 1000px) {
+    .ticker { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+    .tk { border-bottom: 1px solid var(--rule) }
+    .tk-main { grid-column: 1 / -1 }
+    .tk:nth-child(3), .tk:nth-child(5) { border-right: 0 }
+  }
+  @media (max-width: 560px) { .tk-main { padding-right: 18px; padding-bottom: 60px } .tk-main svg { top: auto; bottom: 10px; transform: none; left: 18px; width: calc(100% - 36px) } }
+
+  /* --- düzen --- */
+  .engine { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: clamp(20px, 3vw, 48px); align-items: start; padding-top: 40px; padding-bottom: 40px }
+  .snav { grid-column: 1 / -1; display: flex; position: sticky; top: 68px; z-index: 6; overflow-x: auto; gap: 6px; margin: 0 calc(-1 * var(--gut)); padding: 10px var(--gut); background: color-mix(in srgb, var(--paper) 86%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--rule); scrollbar-width: none; scroll-snap-type: x proximity }
+  .snav::-webkit-scrollbar { display: none }
+  .snav a { flex: none; text-decoration: none; color: var(--ink-2); display: flex; align-items: center; gap: 8px; border: 1px solid var(--rule); border-radius: 999px; white-space: nowrap; scroll-snap-align: start; padding: 0 14px; min-height: 38px; font-size: 14px; transition: color .25s, background .25s, border-color .25s }
+  .snav a b { font: 600 11px var(--mono); color: var(--ink-2) }
+  .snav a:hover { color: var(--ink); border-color: var(--ink) }
+  .snav a.on { background: var(--ink); color: var(--paper); border-color: var(--ink) }
+  .snav a.on b { color: var(--acc) }
+  .out { position: sticky; top: 140px }
+  @media (max-width: 1100px) { .engine { grid-template-columns: minmax(0, 1fr) minmax(0, 380px) } }
+  @media (max-width: 900px) {
+    .engine { grid-template-columns: 1fr }
+    .out { position: static; order: -1 }
+    .snav { top: 60px }
+  }
+
+  /* --- form --- */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 28px }
+  .sec { border: 0; margin: 0 0 34px; padding: 0; scroll-margin-top: 130px }
+  .sec legend, .params summary { display: flex; align-items: baseline; gap: 12px; width: 100%; font: 800 22px/1.1 var(--display); font-stretch: 112%; padding: 0 0 12px; border-bottom: 1.5px solid var(--ink); margin-bottom: 4px }
+  .sec legend b, .params summary b { font: 600 12px var(--mono); color: var(--acc-ink) }
+  .params summary { cursor: pointer; list-style: none; flex-wrap: wrap }
+  .params summary::-webkit-details-marker { display: none }
+  .params summary small { font: 400 13.5px var(--body); color: var(--ink-2); margin-left: auto }
+  .params summary::after { content: '+'; font: 400 26px/1 var(--mono); transition: transform .3s var(--ease) }
+  .params[open] summary::after { transform: rotate(45deg) }
+  .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 260px); gap: 12px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--rule); font-size: 15px; position: relative }
+  .row::after { content: ''; position: absolute; left: 0; bottom: -1px; height: 1px; width: 0; background: var(--acc); transition: width .5s var(--ease) }
+  .row:focus-within::after { width: 100% }
+  .in, .selw { display: flex; align-items: center; border: 1px solid var(--rule); background: var(--paper-2); border-radius: 4px; transition: border-color .2s, box-shadow .2s; position: relative }
+  .in:focus-within, .selw:focus-within { border-color: var(--acc); box-shadow: 0 0 0 3px color-mix(in srgb, var(--acc) 18%, transparent) }
+  .in input { flex: 1 1 auto; width: 0; min-height: 42px; border: 0; background: none; color: inherit; font: 500 15.5px var(--mono); padding: 0 10px; text-align: right; outline: none }
+  .in input::placeholder { color: var(--bad); opacity: .7; font-family: var(--body); font-size: 13.5px }
+  .in em { flex: none; font: 500 12px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px; white-space: nowrap }
+  .in.is-empty { border-style: dashed; border-color: color-mix(in srgb, var(--bad) 55%, var(--rule)) }
+  .selw::after { content: ''; position: absolute; right: 12px; top: 50%; width: 7px; height: 7px; border: solid var(--ink-2); border-width: 0 1.5px 1.5px 0; transform: translateY(-70%) rotate(45deg); pointer-events: none }
+  .selw select { appearance: none; width: 100%; min-height: 42px; border: 0; background: none; color: inherit; font: 500 14.5px var(--body); padding: 0 32px 0 10px; outline: none; cursor: pointer; text-overflow: ellipsis }
+  .selw select option { background: var(--paper); color: var(--ink) }
+  .selw.sm select { min-height: 36px; font-size: 13px }
+  .selw.dark { background: rgba(255, 255, 255, .06); border-color: rgba(180, 210, 240, .3) }
+  .selw.dark::after { border-color: #a9bed3 }
+  .selw.dark select option { background: var(--bp); color: #fff }
+  .sw { cursor: pointer }
+  .sw input { position: absolute; opacity: 0; width: 1px; height: 1px }
+  .switch { display: block; flex: none; justify-self: end; width: 50px; height: 28px; border-radius: 999px; background: var(--rule); position: relative; transition: background .25s }
+  .switch::after { content: ''; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--paper); box-shadow: 0 1px 3px rgba(0, 0, 0, .3); transition: transform .35s cubic-bezier(.5, 1.6, .4, 1) }
+  .sw input:checked + .switch { background: var(--acc) }
+  .sw input:checked + .switch::after { transform: translateX(22px) }
+  .sw input:focus-visible + .switch { outline: 2px solid var(--acc); outline-offset: 3px }
+  .sw.mini .switch { width: 40px; height: 24px } .sw.mini .switch::after { width: 18px; height: 18px } .sw.mini input:checked + .switch::after { transform: translateX(16px) }
+  @media (max-width: 560px) { .row { grid-template-columns: 1fr; gap: 6px } .row.sw { grid-template-columns: 1fr auto } }
+  .hint { font-size: 14px; color: var(--ink-2); margin: 12px 0 }
+  .scope { display: grid; gap: 0 }
+  .scope { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px }
+  @media (max-width: 1100px) { .scope { grid-template-columns: 1fr } }
+  .sc { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; padding: 12px; border: 1px solid var(--rule); border-radius: 6px; font-size: 14px; background: var(--paper); transition: opacity .3s, border-color .3s, transform .3s var(--ease) }
+  .sc:hover { border-color: var(--ink-2) }
+  .sc.off { opacity: .5 }
+  .sc .sw { order: 2; align-self: start }
+  .sc-n { order: 1; font-weight: 600; line-height: 1.35 }
+  .sc-n code { display: block; font: 600 11.5px var(--mono); color: var(--acc-ink); margin-bottom: 2px }
+  .sc .selw { order: 3; grid-column: 1 / -1 }
+  .sc .selw + .selw { order: 4 }
+  @media (min-width: 1101px) { .sc { grid-template-columns: 1fr 1fr auto } .sc-n { grid-column: 1 / 3 } .sc .selw { grid-column: auto } }
+  .idx { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px }
+  @media (max-width: 1180px) { .idx { grid-template-columns: 1fr } }
+  .ix { border: 1px solid var(--rule); padding: 14px; background: var(--paper-2); border-radius: 4px }
+  .ix h4 { font-size: 18px; margin-bottom: 6px } .ix h4 small { font: 400 13px var(--body); color: var(--ink-2) }
+  .ix .row { grid-template-columns: 1fr; gap: 4px; border: 0 }
+  .ix .in, .ix .selw { background: var(--paper) }
+  .ixr { display: flex; flex-wrap: wrap; gap: 2px 10px; justify-content: space-between; font-size: 14px; padding: 6px 0; border-top: 1px solid var(--rule) }
+  .ixr b { font: 600 14px var(--mono) }
+  .ptab { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px }
+  @media (max-width: 1180px) { .ptab { grid-template-columns: 1fr } }
+  .prow { display: grid; grid-template-columns: minmax(0, 1fr) 150px; gap: 10px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--rule) }
+  .prow .pn b { display: block; font-size: 14px; font-weight: 600 } .prow .pn small { color: var(--ink-2); font-size: 12.5px }
+  .prow.mod .pn b { color: var(--acc-ink) } .prow.mod .in { border-color: var(--acc) }
+
+  /* --- özet --- */
+  .total { padding: 24px; position: relative; overflow: hidden }
+  .total::after { content: ''; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, .08) 50%, transparent 60%); transform: translateX(-100%); pointer-events: none }
+  .total.flash::after { animation: shine 1s var(--ease) }
+  @keyframes shine { to { transform: translateX(100%) } }
+  .total-top { display: flex; justify-content: space-between; gap: 10px; align-items: center; color: #a9bed3; font-size: 14px }
+  .total strong { display: block; font: 800 clamp(34px, 4vw, 54px)/1.05 var(--display); font-stretch: 112%; margin: 10px 0 2px; letter-spacing: -.02em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere }
+  .total .tl { font: 500 15px var(--mono); color: #cfe0f1 }
+  .kk { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0 }
+  .kk label { display: grid; gap: 4px; font-size: 12.5px; color: #a9bed3 }
+  .kk select { color: #fff; min-height: 38px }
+  .tsum { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; margin: 0; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 14px }
+  .tsum dt { font-size: 12.5px; color: #a9bed3 } .tsum dd { margin: 0; font: 600 15px var(--mono); font-variant-numeric: tabular-nums }
+  .pill { font: 600 11.5px var(--mono); padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, .1); white-space: nowrap; letter-spacing: .02em }
+  .pill.ok { background: #2c9b62; color: #fff } .pill.bad { background: var(--bad); color: #fff; animation: blink 2s infinite }
+  @keyframes blink { 50% { opacity: .7 } }
+  .kpi { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--rule); border-top: 0 }
+  .kpi > div { padding: 14px 16px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); display: flex; flex-direction: column; gap: 2px; position: relative }
+  .kpi > div:nth-child(2n) { border-right: 0 } .kpi > div:nth-last-child(-n+2) { border-bottom: 0 }
+  .kpi small { font-size: 12.5px; color: var(--ink-2) }
+  .kpi b { font: 800 22px/1.15 var(--display); font-stretch: 110%; font-variant-numeric: tabular-nums }
+  .kpi span { font-size: 12.5px; color: var(--ink-2) }
+  .ring-c { padding-right: 64px !important }
+  .ring { position: absolute; right: 14px; top: 50%; width: 44px; height: 44px; transform: translateY(-50%) rotate(-90deg) }
+  .ring circle { fill: none; stroke: var(--rule); stroke-width: 5 }
+  .ring .arc { stroke: var(--num); stroke-dasharray: 0 100; stroke-linecap: round; transition: stroke-dasharray .8s var(--ease) }
+  .out h3 { font-size: 19px; margin: 26px 0 12px } .out h3 small { font: 400 13px var(--body); margin-left: 6px }
+  .cats { display: grid; gap: 12px }
+  .cat { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; font-size: 14px }
+  .cat .t { grid-column: 1 / -1; grid-row: 2; height: 10px; background: var(--paper-2); position: relative; overflow: hidden }
+  .cat .t i { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--ink); transition: width .8s var(--ease) }
+  .cat:first-child .t i { background: var(--acc) }
+  .cat .cv { text-align: right; font: 500 13.5px var(--mono); white-space: nowrap }
+  @media (max-width: 420px) { .cat { grid-template-columns: 1fr } .cat .cv { text-align: left } }
+  .cat .cv small { color: var(--ink-2); margin-left: 8px }
+  .msg { margin: 20px 0; padding: 12px 14px; border-left: 3px solid var(--rule); background: var(--paper-2); font-size: 14px }
+  .msg.bad { border-color: var(--bad) } .msg.ok { border-color: #2c9b62 }
+
+  /* --- BOQ --- */
+  .boqwrap { padding-top: clamp(40px, 6vw, 80px) }
+  .bhead { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: end; margin-bottom: 24px }
+  .bhead h2 { font-size: clamp(32px, 4.5vw, 60px) }
+  @media (max-width: 760px) { .bhead { grid-template-columns: 1fr } }
+  .boq { border-top: 1.5px solid var(--ink); font-size: 14px }
+  :global(.boq .br) { display: grid; grid-template-columns: 48px minmax(180px, 2.4fr) 100px 70px 120px 120px 130px 150px; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--rule); transition: background .4s }
+  :global(.boq .bh) { font: 600 11.5px var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--ink-2) }
+  :global(.boq .n) { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap }
+  :global(.boq .n small) { display: none }
+  :global(.boq .poz) { font: 600 12.5px var(--mono); color: var(--acc-ink) }
+  :global(.boq .cat-h) { display: flex; justify-content: space-between; gap: 12px; padding: 18px 0 8px; font: 800 17px var(--display); font-stretch: 110%; border-bottom: 1px solid var(--ink) }
+  :global(.boq .cat-h span) { font: 600 14px var(--mono); flex: none; color: var(--num) }
+  :global(.boq .br.off) { opacity: .45 }
+  :global(.boq .br.chg) { background: color-mix(in srgb, var(--acc) 10%, transparent) }
+  :global(.boq .grand) { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 20px; padding: 18px 0; border-top: 1.5px solid var(--ink); font-family: var(--mono) }
+  :global(.boq .grand b) { text-align: right }
+  :global(.boq .grand .big) { font: 800 22px var(--display); font-stretch: 110% }
+  :global(.chip) { display: inline-block; font: 600 11px/1.3 var(--mono); padding: 3px 8px; border-radius: 999px; border: 1px solid var(--rule); white-space: nowrap; letter-spacing: .02em }
+  :global(.chip.bad) { background: var(--bad); border-color: var(--bad); color: #fff }
+  :global(.chip.ok) { border-color: #2c9b62; color: #2c9b62 }
+  :global(.chip.off) { opacity: .6 }
+  :global(.val-bad) { color: var(--bad); font-weight: 600 }
+  @media (max-width: 1180px) {
+    :global(.boq .bh) { display: none }
+    :global(.boq .br) { grid-template-columns: auto 1fr auto; gap: 4px 10px; padding: 14px 0 }
+    :global(.boq .br > :nth-child(2)) { grid-column: 2 / -1; font-weight: 600 }
+    :global(.boq .br > [data-l]) { grid-column: 1 / -1; display: flex; justify-content: space-between; text-align: left; font-size: 13.5px }
+    :global(.boq .br > [data-l]::before) { content: attr(data-l); color: var(--ink-2); font-family: var(--body) }
+    :global(.boq .br > .unit) { display: none }
+    :global(.boq .n small) { display: inline; margin-left: 4px }
+    :global(.boq .grand) { font-size: 13.5px }
+    :global(.boq .br > .st) { grid-column: 1 / -1 }
+  }
+
+  /* --- ekip --- */
+  :global(.crew) { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px }
+  :global(.crew .cw) { border: 1px solid var(--rule); padding: 16px; position: relative; overflow: hidden; background: var(--paper) }
+  :global(.crew .cw::before) { content: ''; position: absolute; left: 0; bottom: 0; height: 3px; width: var(--w, 0%); background: var(--acc); transition: width 1s var(--ease) }
+  :global(.crew .cw h4) { font-size: 15.5px; margin-bottom: 12px; min-height: 2.2em }
+  :global(.crew .cw dl) { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; margin: 0; font-size: 13.5px }
+  :global(.crew .cw dt) { color: var(--ink-2) } :global(.crew .cw dd) { margin: 0; font-family: var(--mono); text-align: right }
+  :global(.crew .cw .tot) { font: 800 20px var(--display); font-stretch: 110%; margin-top: 10px }
+  :global(.crew .cw.sum) { background: var(--bp); color: var(--bp-ink); border-color: var(--bp) }
+  :global(.crew .cw.sum dt) { color: #a9bed3 }
+
+  .disclaimer { padding-top: 40px; padding-bottom: clamp(80px, 10vw, 140px) }
+  .disclaimer p { font-size: 14px; color: var(--ink-2); max-width: 80ch; border-top: 1px solid var(--rule); padding-top: 18px }
+
+  /* --- mobil alt bar --- */
+  .dock { position: fixed; left: 10px; right: 10px; bottom: max(10px, env(safe-area-inset-bottom)); z-index: 40; display: none; align-items: center; gap: 10px; padding: 10px 10px 10px 16px; background: var(--bp); color: var(--bp-ink); border-radius: 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, .35); transform: translateY(140%); transition: transform .5s var(--ease) }
+  .dock.show { transform: none }
+  .dock > div { flex: 1; min-width: 0 }
+  .dock small { display: block; font-size: 11.5px; color: #a9bed3 }
+  .dock b { font: 800 20px/1.1 var(--display); font-stretch: 110%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; font-variant-numeric: tabular-nums }
+  .dock .btn.sm { min-height: 40px; padding: 0 16px }
+  @media (max-width: 900px) { .dock { display: flex } .disclaimer { padding-bottom: 120px } }
+  @media print {
+    .inputs, .snav, .ticker, .dock, .toolbar, :global(.nav), :global(footer) { display: none !important }
+    .engine { grid-template-columns: 1fr }
+  }
+
+  /* rakamlar tek renkte: okunurluk için */
+  .tk b, .kpi b, .cat .cv b, .ixr b { color: var(--num) }
+  .total strong { color: var(--num-bp) }
+  :global(.boq .n b), :global(.boq .grand .big), :global(.crew .cw .tot) { color: var(--num) }
+  :global(.crew .cw.sum .tot) { color: var(--num-bp) }
+  .kpi b.val-bad { color: var(--bad) }
+</style>
+
+<script>
+  import { compute, defaultInputs, defaultParams, defaultIndex, PARAMS, KALEMLER, KATEGORILER, EKSIK, LISTS } from '../lib/asrs.js';
+  import { tx } from '../lib/asrs-en.js';
+
+  const EN = document.documentElement.lang === 'en';
+  const L = tx(EN ? 'en' : 'tr');
+  const Tr = (tr: string, en: string) => (EN ? en : tr);
+
+  const KEY = 'asrs-motor:v9';
+  const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+  const nf = (d: number) => new Intl.NumberFormat('tr-TR', { minimumFractionDigits: d, maximumFractionDigits: d });
+  const F = [0, 1, 2, 3, 4].map(nf);
+  const isN = (v: any): v is number => typeof v === 'number' && Number.isFinite(v);
+  const fmt = (v: any, d = 0) => (isN(v) ? F[d].format(v) : v === undefined || v === null ? '—' : Number.isNaN(v) ? Tr('#DEĞER!', '#VALUE!') : String(v));
+  const eur = (v: any, d = 0) => (isN(v) ? `${F[d].format(v)} €` : fmt(v));
+  const tl = (v: any, d = 0) => (isN(v) ? `${F[d].format(v)} ₺` : fmt(v));
+  const shortE = (v: number) => (Math.abs(v) >= 1e6 ? `${F[2].format(v / 1e6)} M€` : eur(v));
+  // Türkçe sayı girişi: "1.500" = bin beş yüz, "55,24" = ondalık; "55.24" de ondalık kabul edilir
+  const parse = (s: string) => {
+    let t = s.trim().replace(/\s/g, '');
+    if (!t) return null;
+    if (t.includes(',')) t = t.replace(/\./g, '').replace(',', '.');
+    else if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');
+    const n = Number(t);
+    return Number.isFinite(n) ? n : null;
+  };
+  const ayAd = (a: string) => { const [y, m] = a.split('-'); return `${(EN ? ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] : ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'])[+m - 1]} ${y}`; };
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Sayıyı yumuşak geçişle güncelle
+  const tweens = new WeakMap<Element, number>();
+  function tween(el: Element, to: any, f: (v: any) => string) {
+    if (!isN(to) || reduce) { el.textContent = f(to); tweens.set(el, isN(to) ? to : NaN); return; }
+    const from = tweens.get(el);
+    tweens.set(el, to);
+    if (!isN(from) || from === to) { el.textContent = f(to); return; }
+    const t0 = performance.now();
+    const step = (t: number) => {
+      if (tweens.get(el) !== to) return;
+      const k = Math.min(1, (t - t0) / 650), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = f(from + (to - from) * e);
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  type Market = any;
+  async function loadMarket(): Promise<Market | null> {
+    try {
+      const r = await fetch(`${BASE}data/piyasa.json`, { cache: 'no-cache' });
+      if (!r.ok) throw 0;
+      return await r.json();
+    } catch { /* yedek kaynak */ }
+    try {
+      const r = await fetch('https://open.er-api.com/v6/latest/EUR');
+      const j = await r.json();
+      if (j?.rates?.TRY) return { yedek: true, kur: { tarih: (j.time_last_update_utc || '').slice(5, 16), EUR: { satis: j.rates.TRY }, USD: { satis: j.rates.TRY / j.rates.USD }, kaynak: Tr('open.er-api.com (yedek, piyasa ortası)', 'open.er-api.com (fallback, mid-market)') } };
+    } catch {}
+    return null;
+  }
+
+  function boot() {
+    const form = document.getElementById('asrs') as HTMLFormElement | null;
+    if (!form || form.dataset.ready) return;
+    form.dataset.ready = '1';
+    form.addEventListener('submit', (e) => e.preventDefault());
+    const $ = (s: string, r: ParentNode = document) => r.querySelector(s) as HTMLElement;
+    const $$ = (s: string, r: ParentNode = document) => [...r.querySelectorAll(s)] as HTMLElement[];
+    const el = (n: string) => form.elements.namedItem(n) as HTMLInputElement & HTMLSelectElement;
+    const outs = (k: string) => $$(`[data-o="${k}"]`);
+    let market: Market | null = null;
+    let last: any = null;
+    let prevH: number[] = [];
+
+    // ------------------------------------------------ durum <-> form
+    const FIELDS = Object.keys(defaultInputs()).filter((k) => k !== 'kalem');
+    function read() {
+      const I: any = defaultInputs();
+      for (const k of FIELDS) {
+        const e = el(k); if (!e) continue;
+        if (e.type === 'checkbox') I[k] = e.checked ? '✓' : '—';
+        else if (e.tagName === 'SELECT') I[k] = k === 'koridor' || k === 'kar' ? +e.value : e.value;
+        else I[k] = parse(e.value);
+      }
+      if (!isN(I.tonaj)) I.tonaj = 0;
+      if (!isN(I.konvMt)) I.konvMt = 0;
+      I.kalem = KALEMLER.map((_: any, i: number) => ({ aktif: el(`aktif-${i}`).checked ? '✓' : '—', yog: el(`yog-${i}`).value, kaynak: el(`kaynak-${i}`).value }));
+      const P: any = defaultParams();
+      for (const [k] of PARAMS) { const e = el(`P-${k}`); const v = parse(e.value); if (isN(v)) P[k] = e.dataset.pct ? v / 100 : v; }
+      const S = { tufeBazAy: el('tufeBazAy').value, yiufeBazAy: el('yiufeBazAy').value, asgariBaz: parse(el('asgariBaz').value) ?? 100, asgariGuncel: parse(el('asgariGuncel').value) ?? 100 };
+      return { I, P, S };
+    }
+    function write(st: any) {
+      const { I, P, S } = st;
+      for (const k of FIELDS) {
+        const e = el(k); if (!e || I[k] === undefined) continue;
+        if (e.type === 'checkbox') e.checked = I[k] === '✓';
+        else if (e.tagName === 'SELECT') { const v = String(I[k]); if ([...e.options].some((o) => o.value === v)) e.value = v; }
+        else e.value = I[k] == null ? '' : String(I[k]).replace('.', ',');
+      }
+      I.kalem?.forEach((k: any, i: number) => { el(`aktif-${i}`).checked = k.aktif === '✓'; el(`yog-${i}`).value = k.yog; el(`kaynak-${i}`).value = k.kaynak; });
+      const DP: any = defaultParams();
+      for (const [k] of PARAMS) { const e = el(`P-${k}`); const v = P?.[k] ?? DP[k]; e.value = String(+(e.dataset.pct ? v * 100 : v).toFixed(4)).replace('.', ','); }
+      if (S) { if (S.tufeBazAy) el('tufeBazAy').value = S.tufeBazAy; if (S.yiufeBazAy) el('yiufeBazAy').value = S.yiufeBazAy; el('asgariBaz').value = String(S.asgariBaz ?? 100); el('asgariGuncel').value = String(S.asgariGuncel ?? 100); }
+    }
+
+    // ------------------------------------------------ endeks serileri
+    const seriIdx = (s: any, ay: string) => s?.seri?.find((r: any) => r[0] === ay)?.[1];
+    function fillMonths() {
+      for (const key of ['tufe', 'yiufe']) {
+        const sel = el(`${key}BazAy`);
+        const seri = market?.[key]?.seri;
+        if (!seri) { sel.innerHTML = `<option value="">${Tr('Seri yüklenemedi — oran 1,00', 'Series unavailable — ratio 1.00')}</option>`; sel.disabled = true; continue; }
+        const keep = sel.value;
+        sel.disabled = false;
+        sel.innerHTML = [...seri].reverse().map((r: any) => `<option value="${r[0]}">${ayAd(r[0])}</option>`).join('');
+        sel.value = keep && seri.some((r: any) => r[0] === keep) ? keep : seri.at(-1)[0];
+      }
+    }
+    function index(S: any) {
+      const X: any = defaultIndex();
+      for (const key of ['tufe', 'yiufe'] as const) {
+        const s = market?.[key];
+        const b = seriIdx(s, S[`${key}BazAy`]), g = s?.seri?.at(-1)?.[1];
+        if (isN(b) && isN(g)) { X[`${key}Baz`] = b; X[`${key}Guncel`] = g; }
+      }
+      X.asgariBaz = S.asgariBaz > 0 ? S.asgariBaz : 100;
+      X.asgariGuncel = S.asgariGuncel > 0 ? S.asgariGuncel : 100;
+      X.eurCanli = isN(market?.kur?.EUR?.satis) ? market.kur.EUR.satis : null;
+      return X;
+    }
+
+    // ------------------------------------------------ hesap ve çıktı
+    function render(flash = true) {
+      const st = read();
+      const X = index(st.S);
+      let R: any;
+      try { R = compute(st.I, st.P, X); } catch (e) { console.error(e); return; }
+      last = { ...st, X, R };
+      try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {}
+      const T = R.toplam, G = R.gosterge;
+
+      outs('teklifKdv').forEach((o) => tween(o, T.teklifKdv, (v) => eur(v)));
+      outs('teklifKdvTL').forEach((o) => tween(o, T.teklifKdvTL, (v) => `≈ ${tl(v)} · ${Tr('kur', 'FX')} ${fmt(G.kur, 4)} ₺/€ (${L(G.kurKaynak)})`));
+      tween(outs('maliyet')[0], T.maliyet, (v) => eur(v));
+      tween(outs('kar')[0], T.kar, (v) => eur(v));
+      tween(outs('teklif')[0], T.teklif, (v) => eur(v));
+      tween(outs('kdvT')[0], T.kdv, (v) => eur(v));
+      tween(outs('birimM2')[0], G.birimM2, (v) => (isN(v) ? eur(v, 2) : String(v)));
+      outs('birimM2')[0].classList.toggle('val-bad', !isN(G.birimM2));
+      outs('tabanM2')[0].textContent = isN(G.tabanM2) ? `${fmt(G.tabanM2)} ${Tr('m² taban alanı', 'm² footprint')}` : Tr('L ve W girilmeli', 'enter L and W');
+      tween(outs('paletBasi')[0], G.paletBasi, (v) => (isN(v) ? eur(v, 2) : String(v)));
+      outs('paletBasi')[0].classList.toggle('val-bad', !isN(G.paletBasi));
+      outs('paletN')[0].textContent = isN(G.palet) && G.palet > 0 ? `${fmt(G.palet)} ${Tr('palet pozisyonu', 'pallet positions')}` : Tr('palet pozisyonu girilmeli', 'enter pallet positions');
+      outs('sureAy')[0].textContent = `${fmt(G.sureAy)} ${Tr('ay', 'months')}`;
+      outs('adamGun')[0].textContent = `${fmt(G.adamGun)} ${Tr('adam-gün', 'man-days')} · ${fmt(G.tonaj)} ${Tr('ton', 't')}`;
+      tween(outs('dogrulanmis')[0], G.dogrulanmis * 100, (v) => `%${fmt(v, 1)}`);
+      ($('.ring .arc') as any).style.strokeDasharray = `${Math.max(0, Math.min(100, G.dogrulanmis * 100))} 100`;
+
+      const pill = $('#o-kontrol');
+      const txt = G.kontrol === 'tam' ? Tr('✓ TAM', '✓ COMPLETE') : G.kontrol === 'eksik' ? `${G.eksik} ${Tr('KALEM EKSİK', 'ITEMS MISSING')}` : Tr('UYUMSUZ', 'MISMATCH');
+      [pill, ...outs('dockPill')].forEach((p) => { p.textContent = txt; p.className = `pill ${G.kontrol === 'tam' ? 'ok' : 'bad'}`; });
+      const msg = $('#o-msg');
+      msg.className = `msg ${G.kontrol === 'tam' ? 'ok' : 'bad'}`;
+      msg.textContent = G.kontrol === 'eksik'
+        ? (EN ? `⚠ MISSING DATA: ${G.eksik} BOQ items were not calculated. Totals are incomplete. Complete the project quantities (05) and price inputs (06).` : `⚠ EKSİK VERİ: ${G.eksik} BOQ kalemi hesaplanmadı. Toplamlar eksik. Proje metrajları (05) ve fiyat girişlerini (06) tamamlayın.`)
+        : G.kontrol === 'uyumsuz' ? Tr('⚠ BOQ teklif satırları ile teklif bedeli uyuşmuyor.', '⚠ BOQ bid lines do not match the bid price.')
+        : (EN ? `✓ Model check: all items calculated · BOQ ↔ summary consistent · FX: ${L(G.kurKaynak)}` : `✓ Model kontrol: tüm kalemler hesaplandı · BOQ ↔ özet tutarlı · kur: ${G.kurKaynak}`);
+
+      const maxK = Math.max(...R.kat.map((k: any) => k.tutar), 1);
+      $$('.cat').forEach((c, i) => {
+        const k = R.kat[i];
+        ($('i', c) as HTMLElement).style.width = `${(k.tutar / maxK) * 100}%`;
+        tween($('.cv b', c), k.tutar, (v) => shortE(v));
+        $('.cv small', c).textContent = `%${fmt(k.pay * 100, 1)}`;
+      });
+
+      // BOQ
+      const kar = st.I.kar;
+      const rows: string[] = [];
+      KATEGORILER.forEach((kn: string, ci: number) => {
+        rows.push(`<div class="cat-h">${L(kn)}<span>${eur(R.kat[ci].tutar)}</span></div>`);
+        R.boq.forEach((b: any, i: number) => {
+          if (b.kat !== ci + 1) return;
+          const chg = flash && prevH.length && Math.abs((prevH[i] ?? 0) - b.tutar) > 0.5;
+          const st2 = b.durum === 'Kapsam Dışı' ? 'off' : b.durum === EKSIK ? 'bad' : (b.durum === 'Tedarikçi Teklifi' || b.durum === 'Gerçekleşen (Önceki Proje)') ? 'ok' : '';
+          const bad = (v: any) => (isN(v) ? '' : ' val-bad');
+          rows.push(`<div class="br${b.durum === 'Kapsam Dışı' ? ' off' : ''}${chg ? ' chg' : ''}" role="row">
+            <span class="poz">${b.poz}</span><span>${L(b.ad)}</span>
+            <span class="n${bad(b.miktar)}" data-l="${Tr('Miktar', 'Qty')}">${fmt(b.miktar, isN(b.miktar) && b.miktar % 1 ? 2 : 0)} <small class="muted">${L(b.birim)}</small></span>
+            <span class="unit">${L(b.birim)}</span>
+            <span class="n${bad(b.bf)}" data-l="${Tr('Maliyet B.F.', 'Unit cost')}">${fmt(b.bf, 2)}</span>
+            <span class="n" data-l="${Tr('Tutar (€)', 'Amount (€)')}"><b>${fmt(b.tutar)}</b></span>
+            <span class="n" data-l="${Tr('Teklif (₺)', 'Bid (₺)')}">${fmt(b.teklifTL)}</span>
+            <span class="st"><span class="chip ${st2}">${L(b.durum)}</span></span></div>`);
+        });
+      });
+      rows.push(`<div class="grand">
+        <span>${Tr('Toplam maliyet (KDV hariç)', 'Total cost (excl. VAT)')}</span><b>${eur(T.maliyet)}</b>
+        <span>${Tr('Kâr', 'Margin')} (%${fmt(kar * 100)})</span><b>${eur(T.kar)}</b>
+        <span>${Tr('Teklif bedeli (KDV hariç)', 'Bid price (excl. VAT)')}</span><b>${eur(T.teklif)}</b>
+        <span>${Tr('KDV', 'VAT')} (%${fmt(T.kdvOran * 100)})</span><b>${eur(T.kdv)}</b>
+        <span class="big">${Tr('Teklif bedeli (KDV dahil)', 'Bid price (incl. VAT)')}</span><b class="big">${eur(T.teklifKdv)}</b>
+        <span>${Tr('TL karşılığı', 'TRY equivalent')}</span><b>${tl(T.teklifKdvTL)}</b></div>`);
+      $('#boq-body').innerHTML = rows.join('');
+      $('#boq-sub').textContent = (EN ? `Margin %${fmt(kar * 100)} · FX ${isN(G.kur) ? fmt(G.kur, 4) + ' ₺/€' : 'MISSING'} · amounts excl. VAT · bid unit price = unit cost × (1 + margin)` : `Kâr oranı %${fmt(kar * 100)} · kur ${isN(G.kur) ? fmt(G.kur, 4) + ' ₺/€' : 'EKSİK'} · tutarlar KDV hariç · teklif B.F. = maliyet B.F. × (1 + kâr)`);
+      prevH = R.boq.map((b: any) => b.tutar);
+      if (flash) setTimeout(() => $$('.br.chg').forEach((r) => r.classList.remove('chg')), 900);
+
+      // Ekip
+      const A = R.A;
+      const maxE = Math.max(...A.ekip.map((e: any) => e.E));
+      $('#crew').innerHTML = A.ekip.map((e: any, i: number) => {
+        const dl = i < 5
+          ? `<dt>${Tr('Pay', 'Share')}</dt><dd>%${fmt(e.pay * 100)}</dd><dt>${Tr('Adam-gün', 'Man-days')}</dt><dd>${fmt(e.C)}</dd><dt>${Tr('Pik kişi', 'Peak crew')}</dt><dd>${fmt(e.D)}</dd>`
+          : i === 5 ? `<dt>${Tr('Adam-gün', 'Man-days')}</dt><dd>${fmt(e.C)}</dd><dt>${Tr('Süre', 'Duration')}</dt><dd>${fmt(e.D)} ${Tr('ay', 'mo')}</dd>`
+          : i === 6 ? `<dt>${Tr('Vinç adedi', 'Cranes')}</dt><dd>${fmt(e.pay)}</dd><dt>${Tr('Vinç-ay', 'Crane-months')}</dt><dd>${fmt(e.C)}</dd>`
+          : `<dt>${Tr('Tonaj', 'Tonnage')}</dt><dd>${fmt(e.C)} t</dd><dt>${Tr('Birim', 'Rate')}</dt><dd>${fmt(e.pay, 2)} €/t</dd>`;
+        return `<div class="cw" style="--w:${isN(e.E) ? (e.E / maxE) * 100 : 0}%"><h4>${L(e.ad)}</h4><dl>${dl}</dl><p class="tot">${tl(e.E)}</p></div>`;
+      }).join('') + `<div class="cw sum"><h4>${Tr('Toplam montaj maliyeti', 'Total erection cost')}</h4><dl><dt>${Tr('Adam-gün', 'Man-days')}</dt><dd>${fmt(A.C40)}</dd><dt>${Tr('Montaj süresi', 'Erection time')}</dt><dd>${fmt(A.W18)} ${Tr('ay', 'mo')}</dd><dt>${Tr('Vinç adedi', 'Cranes')}</dt><dd>${fmt(A.W10)}</dd></dl><p class="tot">${tl(A.E40)}</p></div>`;
+
+      // Endeks çıktıları
+      const ratio = (b: number, g: number) => `×${fmt(g / b, 4)}`;
+      for (const key of ['tufe', 'yiufe']) {
+        const s = market?.[key];
+        outs(`${key}Ay`)[0].textContent = s?.seri ? ayAd(s.seri.at(-1)[0]) : '—';
+        outs(`${key}Oran`)[0].textContent = ratio(X[`${key}Baz`], X[`${key}Guncel`]);
+      }
+      outs('karma')[0].textContent = `×${fmt(A.D8, 4)}`;
+
+      // Boş metraj alanlarını işaretle
+      $$('.in input', form).forEach((i) => (i.parentElement as HTMLElement).classList.toggle('is-empty', (i as HTMLInputElement).value.trim() === '' && !(i as HTMLInputElement).name.startsWith('P-')));
+      KALEMLER.forEach((_: any, i: number) => $(`.sc[data-i="${i}"]`).classList.toggle('off', !el(`aktif-${i}`).checked));
+      const DP: any = defaultParams();
+      $$('.prow').forEach((r) => { const k = r.dataset.k!; r.classList.toggle('mod', Math.abs(st.P[k] - DP[k]) > 1e-9); });
+      if (flash) { const t = $('.total'); t.classList.remove('flash'); void t.offsetWidth; t.classList.add('flash'); }
+    }
+
+    // ------------------------------------------------ canlı şerit
+    function ticker() {
+      const tk = $('#ticker');
+      if (!market) { tk.dataset.state = 'stale'; $('#tk-src').textContent = Tr('Canlı veri alınamadı — manuel kur kullanılıyor.', 'Live data unavailable — using the manual rate.'); return; }
+      const k = market.kur;
+      $('#tk-eur').textContent = k?.EUR ? `${fmt(k.EUR.satis, 4)} ₺` : '—';
+      $('#tk-usd').textContent = k?.USD ? `${fmt(k.USD.satis, 4)} ₺` : '—';
+      const h = market.kurGecmis as [string, number, number | null][] | undefined;
+      if (h && h.length > 2) {
+        const d = (i: 1 | 2, id: string) => {
+          const a = h.at(-2)![i], b = h.at(-1)![i];
+          if (!isN(a) || !isN(b)) return;
+          const p = ((b - a) / a) * 100;
+          const x = $(id); x.textContent = `${p >= 0 ? '▲' : '▼'} %${fmt(Math.abs(p), 2)} ${Tr('günlük', 'daily')}`; x.className = `delta ${p >= 0 ? 'up' : 'dn'}`;
+        };
+        d(1, '#tk-eur-d'); d(2, '#tk-usd-d');
+        const v = h.map((r) => r[1]), mn = Math.min(...v), mx = Math.max(...v), W = 160, H = 40;
+        const pts = v.map((y, i) => [(i / (v.length - 1)) * W, H - 4 - ((y - mn) / (mx - mn || 1)) * (H - 8)]);
+        const dline = pts.map((p, i) => `${i ? 'L' : 'M'}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join('');
+        $('#tk-spark .line').setAttribute('d', dline);
+        $('#tk-spark .area').setAttribute('d', `${dline}L${W},${H}L0,${H}Z`);
+      }
+      const yz = (s: any, id: string, mid: string) => { const r = s?.seri?.at(-1); if (!r) return; $(id).textContent = `%${fmt(r[3], 2)}`; $(mid).textContent = `${ayAd(r[0])} · ${Tr('aylık', 'm/m')} %${fmt(r[2], 2)}`; };
+      yz(market.tufe, '#tk-tufe', '#tk-tufe-m');
+      yz(market.yiufe, '#tk-ufe', '#tk-ufe-m');
+      const yas = k?.tarih ? (Date.now() - Date.parse(k.tarih)) / 864e5 : 99;
+      tk.dataset.state = market.yedek || yas > 5 ? 'stale' : 'ok';
+      const tarih = k?.tarih ? new Date(k.tarih).toLocaleDateString(EN ? 'en-GB' : 'tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+      $('#tk-src').textContent = market.yedek ? `${Tr('Yedek kaynak', 'Fallback source')}: ${L(k.kaynak)}` : (EN ? `CBRT · rate bulletin ${tarih}. Data updates automatically every business day.` : `TCMB · kur bülteni ${tarih}. Veriler her iş günü otomatik güncellenir.`);
+    }
+
+    // ------------------------------------------------ başlat
+    let saved: any = null;
+    try { saved = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch {}
+    if (saved?.I) { try { write(saved); compute(read().I); } catch { write({ I: defaultInputs(), P: defaultParams(), S: null }); } }
+    render(false);
+    loadMarket().then((m) => {
+      market = m;
+      fillMonths();
+      if (saved?.S) write({ I: read().I, P: read().P, S: saved.S });
+      ticker();
+      render();
+    });
+
+    let raf = 0;
+    const schedule = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => render()); };
+    form.addEventListener('input', schedule);
+    form.addEventListener('change', schedule);
+    $$('select[form="asrs"]').forEach((s) => s.addEventListener('change', schedule));
+
+    const ORNEK = { L: 120, W: 60, H: 30, ray: 960, palet: 12000, ayak: 2400, ankraj: 4, zarf: 85, muh: 150000 };
+    document.addEventListener('click', (ev) => {
+      const b = (ev.target as HTMLElement).closest<HTMLElement>('[data-act]');
+      if (!b || !document.body.contains(form)) return;
+      const act = b.dataset.act;
+      if (act === 'ornek') { const { P, S } = read(); write({ I: { ...defaultInputs(), ...ORNEK, kar: 0.1 }, P, S }); render(); }
+      if (act === 'sifirla') { const { P, S } = read(); write({ I: defaultInputs(), P, S }); render(); }
+      if (act === 'psifirla') { const { I, S } = read(); write({ I, P: defaultParams(), S }); render(); }
+      if (act === 'csv' && last) {
+        const q = (s: any) => `"${String(s).replace(/"/g, '""')}"`;
+        const n = (v: any) => (isN(v) ? String(Math.round(v * 100) / 100).replace('.', ',') : q(v));
+        const lines = [(EN ? ['Item', 'Description', 'Qty', 'Unit', 'Unit cost (EUR)', 'Amount (EUR)', 'Bid unit price (EUR)', 'Bid (EUR)', 'Bid (TRY)', 'Status'] : ['Poz', 'Kalem', 'Miktar', 'Birim', 'Maliyet B.F. (EUR)', 'Tutar (EUR)', 'Teklif B.F. (EUR)', 'Teklif (EUR)', 'Teklif (TL)', 'Durum']).map(q).join(';')];
+        last.R.boq.forEach((b: any) => lines.push([q(b.poz), q(L(b.ad)), n(b.miktar), q(L(b.birim)), n(b.bf), n(b.tutar), n(b.teklifBf), n(b.teklif), n(b.teklifTL), q(L(b.durum))].join(';')));
+        const T = last.R.toplam;
+        lines.push('', ...[[Tr('Toplam maliyet (KDV hariç)', 'Total cost (excl. VAT)'), T.maliyet], [Tr('Kâr', 'Margin'), T.kar], [Tr('Teklif (KDV hariç)', 'Bid (excl. VAT)'), T.teklif], [Tr('KDV', 'VAT'), T.kdv], [Tr('Teklif (KDV dahil)', 'Bid (incl. VAT)'), T.teklifKdv], [Tr('Teklif (KDV dahil, TL)', 'Bid (incl. VAT, TRY)'), T.teklifKdvTL]].map(([a, v]) => `${q(a)};;;;;${n(v)}`));
+        const blob = new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `ASRS_BOQ_${new Date().toISOString().slice(0, 10)}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      }
+      if (act === 'kopya' && last) {
+        const T = last.R.toplam, G = last.R.gosterge;
+        const txt = (EN
+          ? [`ASRS turnkey — summary`, `Bid (incl. VAT): ${eur(T.teklifKdv)} (${tl(T.teklifKdvTL)})`, `Cost (excl. VAT): ${eur(T.maliyet)}`, ...KATEGORILER.map((k: string, i: number) => `  ${L(k)}: ${eur(last.R.kat[i].tutar)}`), `Tonnage: ${fmt(G.tonaj)} t · erection ${fmt(G.adamGun)} man-days · ${fmt(G.sureAy)} months`, `FX: ${fmt(G.kur, 4)} ₺/€ (${L(G.kurKaynak)}) · status: ${G.kontrol === 'tam' ? 'complete' : G.eksik + ' items missing'}`]
+          : [`ASRS anahtar teslim — özet`, `Teklif (KDV dahil): ${eur(T.teklifKdv)} (${tl(T.teklifKdvTL)})`, `Maliyet (KDV hariç): ${eur(T.maliyet)}`, ...KATEGORILER.map((k: string, i: number) => `  ${k}: ${eur(last.R.kat[i].tutar)}`), `Tonaj: ${fmt(G.tonaj)} t · montaj ${fmt(G.adamGun)} adam-gün · ${fmt(G.sureAy)} ay`, `Kur: ${fmt(G.kur, 4)} ₺/€ (${G.kurKaynak}) · durum: ${G.kontrol === 'tam' ? 'tam' : G.eksik + ' kalem eksik'}`]).join('\n');
+        navigator.clipboard?.writeText(txt).then(() => { $('#o-copied').textContent = Tr('Kopyalandı', 'Copied'); setTimeout(() => ($('#o-copied').textContent = ''), 2000); });
+      }
+    });
+
+    // Bölüm takibi ve mobil alt bar
+    const links = $$('.snav a');
+    const io = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      const id = e.target.id.replace('s-', '');
+      links.forEach((a) => { const on = a.dataset.spy === id; a.classList.toggle('on', on); if (on && matchMedia('(max-width: 900px)').matches) a.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' }); });
+    }), { rootMargin: '-35% 0px -60% 0px' });
+    $$('.sec').forEach((s) => io.observe(s));
+    const dock = $('#dock'), total = $('.total');
+    const onScroll = () => {
+      if (!document.body.contains(dock)) return removeEventListener('scroll', onScroll);
+      const past = total.getBoundingClientRect().bottom < 0;
+      dock.classList.toggle('show', past);
+    };
+    addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  document.addEventListener('astro:page-load', boot);
+</script>

@@ -5,12 +5,18 @@ import sitemap from '@astrojs/sitemap';
 // Kendi alan adınızı bağladığınızda Pages ayarında "Custom domain" girmeniz yeterli; burada değişiklik gerekmez.
 export const SITE = process.env.SITE_URL || 'https://givinghand.github.io';
 const BASE = process.env.BASE_PATH || '/';
+// Ziyaret istatistiği (GoatCounter, çerezsiz). Boşsa hiçbir sayaç betiği eklenmez.
+// Açmak için: GitHub → Settings → Secrets and variables → Actions → Variables → GOATCOUNTER = hesap kodu (ör. alikyazici).
+const GC = (process.env.GOATCOUNTER || '').trim().toLowerCase();
+if (GC && !/^[a-z0-9-]{2,40}$/.test(GC)) throw new Error('GOATCOUNTER geçersiz: yalnızca hesap kodu girin');
+const GC_HOST = GC ? `https://${GC}.goatcounter.com` : '';
 
 export default defineConfig({
   site: SITE,
   base: BASE,
   trailingSlash: 'ignore',
   integrations: [sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') })],
+  vite: { define: { 'import.meta.env.PUBLIC_GOATCOUNTER': JSON.stringify(GC) } },
   markdown: { shikiConfig: { theme: 'github-dark-dimmed' } },
   security: {
     // İçerik Güvenlik Politikası: Astro, sayfadaki betik ve stillerin özetlerini (hash) hesaplayıp
@@ -18,13 +24,14 @@ export default defineConfig({
     csp: {
       directives: [
         "default-src 'self'",
-        "img-src 'self' data:",
+        `img-src 'self' data:${GC ? ' ' + GC_HOST : ''}`,
         "font-src 'self'",
-        "connect-src 'self' https://open.er-api.com",
+        `connect-src 'self' https://open.er-api.com${GC ? ' ' + GC_HOST : ''}`,
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self' mailto:",
       ],
+      ...(GC ? { scriptDirective: { resources: ["'self'", 'https://gc.zgo.at'] } } : {}),
       styleDirective: { resources: ["'self'", { resource: "'unsafe-inline'", kind: 'attribute' }] },
     },
   },

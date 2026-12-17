@@ -1,0 +1,1246 @@
+{
+  "site_url": "https://example.github.io/ali-yazici",
+  "name": "Ali Yazıcı",
+  "name_ascii": "Ali Yazici",
+  "location": {
+    "city": "İzmir",
+    "country": "Türkiye",
+    "lat": 38.42,
+    "lon": 27.14
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/ayazici",
+    "orcid": "",
+    "scholar": ""
+  },
+  "tr": {
+    "lang": "tr",
+    "title": "İnşaat Mühendisi",
+    "roles": [
+      "Saha Operasyonları Süpervizörü",
+      "Şantiye Şefi",
+      "İhale ve Teklif",
+      "Planlama ve Hakediş",
+      "Kalite Kontrol"
+    ],
+    "tagline": "Türkiye, Katar ve Yeni Zelanda'da sahadan masaya, kalite–maliyet–zaman üçgenini sıfır hata vizyonuyla yöneten inşaat mühendisi.",
+    "summary": "İzmir merkezli, İTÜ mezunu inşaat mühendisi. Türkiye'nin dev projelerinden Katar'ın dinamik sahalarına ve Yeni Zelanda'nın yüksek teknik standartlarına uzanan 6 yılı aşkın deneyimle, 1 milyar doları aşan proje portföyünde saha yönetimi, kalite kontrol, planlama-hakediş ve ihale süreçlerinde görev aldı. Kalite–maliyet–zaman üçgenini 'sıfır hata' vizyonuyla yönetiyor. Şu anda ÜÇGE DRS'de saha operasyonları süpervizörü; University of Maryland'de inşaat yönetimi yüksek lisansına devam ediyor. LEED Green Associate.",
+    "metrics": [
+      {
+        "value": 6,
+        "suffix": "+",
+        "label": "Yıl deneyim",
+        "note": "Türkiye · Katar · Yeni Zelanda"
+      },
+      {
+        "value": 1,
+        "suffix": "B+ USD",
+        "label": "Proje portföyü",
+        "note": "Karma kullanım, otoyol, yüksek yapı"
+      },
+      {
+        "value": 750,
+        "suffix": "K USD",
+        "label": "Net tasarruf",
+        "note": "Değer mühendisliği ve çakışma analizi"
+      },
+      {
+        "value": 500,
+        "suffix": "K+",
+        "label": "Adam-saat",
+        "note": "Sıfır kayıplı iş kazası"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Bütçe ve maliyet optimizasyonu",
+        "text": "Değer mühendisliği ve disiplinler arası çakışma testleriyle proje bütçelerinde 750.000 USD net tasarruf."
+      },
+      {
+        "title": "Zaman yönetimi",
+        "text": "Primavera P6 ile kritik hat optimizasyonu; kaba ve ince imalatlar plandan 2 hafta erken teslim."
+      },
+      {
+        "title": "İSG liderliği",
+        "text": "Uluslararası otoyol ve konut projelerinde 500.000+ adam-saat, sıfır kayıplı iş kazası."
+      },
+      {
+        "title": "Portföy yönetimi",
+        "text": "84 taşeronun hakediş, sözleşme ve ilerleme süreçleri ERP üzerinden sıfır hatayla yürütüldü."
+      }
+    ],
+    "experience": [
+      {
+        "org": "ÜÇGE DRS Depo Raf Sistemleri",
+        "place": "Türkiye",
+        "role": "Saha Operasyonları Süpervizörü",
+        "start": "2026-05",
+        "end": null,
+        "text": "Depo raf sistemleri projelerinde saha operasyonlarının yönetimi: montaj ekiplerinin planlanması ve koordinasyonu, iş güvenliği ve kalite takibi, proje ve müşteri ekipleriyle saha koordinasyonu.",
+        "tags": [
+          "Depo raf sistemleri",
+          "Saha operasyonları",
+          "Ekip koordinasyonu",
+          "İSG"
+        ],
+        "country": "TR",
+        "fn": "site",
+        "domains": [
+          "site",
+          "hse",
+          "planning"
+        ],
+        "scene": "racks",
+        "coord": "TR",
+        "project": "Depo raf sistemleri sahaları",
+        "kpis": [],
+        "image": "",
+        "details": [
+          "Raf sistemi montaj programının hazırlanması; ekiplerin günlük iş emirleri ve saha önceliklerinin belirlenmesi.",
+          "Statik proje ve yerleşim planlarına göre aks, kot ve ankraj kontrolleri; dikme, kiriş ve bağlantı elemanlarının montaj toleranslarının denetimi.",
+          "Malzeme sevkiyatlarının sahada karşılanması, eksik/hasarlı parça takibi ve stok mutabakatı.",
+          "Yükseklikte çalışma, forklift ve platform operasyonlarında İSG kurallarının uygulanması; günlük toolbox toplantıları.",
+          "Müşteri ve proje yönetimiyle ilerleme raporlaması, teslim öncesi kontrol listeleri ve kabul süreçlerinin yürütülmesi."
+        ]
+      },
+      {
+        "org": "Metag Holding",
+        "place": "Ankara, Türkiye",
+        "role": "Teklif ve İhale Mühendisi",
+        "start": "2024-05",
+        "end": null,
+        "text": "Kamu ve özel sektörün yüksek bütçeli altyapı ve üstyapı ihaleleri için maliyet analizi, birim fiyat araştırması ve metraj. Taşeron ve tedarikçi tekliflerini teknik şartnamelere göre derleyerek ihale dosyaları hazırladı; risk analizi, nakit akışı ve kâr-zarar raporlarıyla üst yönetimin kararlarına veri sağladı.",
+        "tags": [
+          "İhale",
+          "Maliyet analizi",
+          "Metraj (BOQ)",
+          "Nakit akışı"
+        ],
+        "country": "TR",
+        "fn": "tender",
+        "domains": [
+          "tender",
+          "cost",
+          "planning"
+        ],
+        "scene": "tender",
+        "coord": "39.93°N 32.86°E",
+        "project": "Altyapı ve üstyapı ihaleleri",
+        "kpis": [
+          [
+            "Kamu + özel",
+            "yüksek bütçeli ihaleler"
+          ],
+          [
+            "BOQ",
+            "metraj ve birim fiyat"
+          ],
+          [
+            "P&L",
+            "nakit akışı ve risk raporları"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "İhale şartnamesi, sözleşme taslağı ve teknik şartnamelerin incelenerek kapsam ve risk listelerinin çıkarılması.",
+          "Proje çizimlerinden metraj; poz bazlı birim fiyat analizleri ve piyasa fiyat araştırması.",
+          "Taşeron ve tedarikçilerden teklif toplanması, teknik/ticari karşılaştırma tabloları ve pazarlık desteği.",
+          "Yaklaşık maliyet, nakit akışı ve kâr-zarar senaryolarıyla teklif fiyatının belirlenmesine veri sağlanması.",
+          "İhale dosyası, yeterlilik ve teminat evraklarının eksiksiz ve zamanında hazırlanması."
+        ]
+      },
+      {
+        "org": "Halk Konut 20",
+        "place": "İzmir, Türkiye",
+        "role": "Şantiye Şefi",
+        "start": "2025-04",
+        "end": "2026-05",
+        "text": "Dünya Bankası kriterlerinde yürütülen 28 konut ve 7 ticari birimden oluşan karma kullanım projesinin kaba ve ince imalatlarını yönetti. 5 mühendis ve 60+ saha personelinden oluşan ekibe liderlik; Primavera P6 ile kritik hat işleri plandan 2 hafta önce tamamlandı. Yapı denetim ve yerel otoritelerle koordinasyon, proaktif İSG önlemleriyle sıfır iş kazası.",
+        "tags": [
+          "Dünya Bankası",
+          "Primavera P6",
+          "İSG",
+          "Ekip liderliği"
+        ],
+        "country": "TR",
+        "fn": "site",
+        "domains": [
+          "site",
+          "hse",
+          "planning",
+          "quality"
+        ],
+        "scene": "mixed",
+        "coord": "38.42°N 27.14°E",
+        "project": "Halk Konut 20 — karma kullanım projesi",
+        "kpis": [
+          [
+            "28",
+            "konut birimi"
+          ],
+          [
+            "7",
+            "ticari birim"
+          ],
+          [
+            "60+",
+            "saha personeli"
+          ],
+          [
+            "−2 hf",
+            "kritik hat, plana göre önde"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "Kaba yapı (kalıp, donatı, beton) ve ince işlerin (duvar, sıva, cephe, tesisat koordinasyonu) günlük ve haftalık planlaması.",
+          "Primavera P6 ile iş programının güncellenmesi, kritik hat takibi ve gecikme risklerine karşı kaynak yeniden dağılımı.",
+          "Taşeron ekiplerin koordinasyonu, imalat kabul ve kalite kontrolleri; uygunsuzlukların kapatılması.",
+          "Dünya Bankası raporlama formatlarında ilerleme, İSG ve çevre raporları.",
+          "Yapı denetim, belediye ve altyapı kurumlarıyla resmi süreçler ve saha denetimleri."
+        ]
+      },
+      {
+        "org": "HFC Group",
+        "place": "Auckland, Yeni Zelanda",
+        "role": "Şantiye Şefi",
+        "start": "2024-05",
+        "end": "2025-04",
+        "text": "Yeni Zelanda yapı yönetmeliklerine ve uluslararası İSG standartlarına uygun lüks konut projesinin saha operasyonları. Yerel ve yabancı ekipler arasında BIM ve Procore üzerinden teknik koordinasyon; metraj, bütçe ve tedarik süreçlerini ERP ile kontrol ederek malzeme israfını en aza indirdi.",
+        "tags": [
+          "NZ Building Code",
+          "BIM",
+          "Procore",
+          "ERP"
+        ],
+        "country": "NZ",
+        "fn": "site",
+        "domains": [
+          "site",
+          "hse",
+          "digital",
+          "cost"
+        ],
+        "scene": "house",
+        "coord": "36.85°S 174.76°E",
+        "project": "Lüks konut projesi — Auckland",
+        "kpis": [
+          [
+            "NZBC",
+            "Yeni Zelanda yapı yönetmeliği"
+          ],
+          [
+            "BIM",
+            "+ Procore koordinasyonu"
+          ],
+          [
+            "ERP",
+            "metraj, bütçe, tedarik"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "Konut imalatlarının NZBC ve onaylı projelere göre yürütülmesi; inspection ve consent süreçlerinin takibi.",
+          "BIM modeli üzerinden disiplinler arası çakışma kontrolü; Procore ile RFI, doküman ve saha kayıtlarının yönetimi.",
+          "Çok uluslu ekiplerin günlük iş planlaması ve alt yüklenici koordinasyonu.",
+          "ERP üzerinden metraj, bütçe ve satın alma takibi; malzeme fire oranlarının düşürülmesi.",
+          "Site-specific safety plan uygulaması, risk değerlendirmeleri ve toolbox toplantıları."
+        ]
+      },
+      {
+        "org": "Dağ Holding",
+        "place": "İstanbul, Türkiye",
+        "role": "Planlama ve Hakediş Mühendisi",
+        "start": "2023-04",
+        "end": "2024-05",
+        "text": "148 daire ve 12 ticari birimli Emlak Konut projesi başta olmak üzere 15+ projenin bütçe, planlama ve tedarik süreçleri. ERP entegrasyonuyla 84 taşeronun sözleşme, ilerleme ve hakediş dosyaları sıfır hata ile onaylandı. Mimari–statik çakışmaların erken tespiti ve değer mühendisliğiyle 750.000 USD net tasarruf.",
+        "tags": [
+          "Teknik ofis",
+          "Hakediş",
+          "Değer mühendisliği",
+          "SAP ERP"
+        ],
+        "country": "TR",
+        "fn": "office",
+        "domains": [
+          "planning",
+          "cost",
+          "digital",
+          "tender"
+        ],
+        "scene": "plan",
+        "coord": "41.01°N 28.98°E",
+        "project": "Emlak Konut konut projesi ve 15+ proje",
+        "kpis": [
+          [
+            "15+",
+            "proje portföyü"
+          ],
+          [
+            "84",
+            "taşeron, sıfır hatalı hakediş"
+          ],
+          [
+            "750K USD",
+            "değer mühendisliği tasarrufu"
+          ],
+          [
+            "148 + 12",
+            "daire + ticari birim"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "Proje bütçelerinin hazırlanması ve aylık bütçe–gerçekleşen karşılaştırmaları.",
+          "İş programlarının hazırlanması ve güncellenmesi; ilerleme ölçümü ve yönetim raporları.",
+          "Taşeron sözleşmeleri, ataşmanlar ve aylık hakedişlerin hazırlanması, kontrolü ve onay süreçleri.",
+          "Mimari ve statik projelerin karşılaştırılarak çakışmaların erken tespiti; değer mühendisliği önerileri.",
+          "SAP ERP üzerinden satın alma talepleri, tedarik takibi ve maliyet kodlaması."
+        ]
+      },
+      {
+        "org": "Tekfen Construction",
+        "place": "Doha, Katar",
+        "role": "Saha Mühendisi",
+        "start": "2022-05",
+        "end": "2023-04",
+        "text": "250 milyon USD bütçeli uluslararası otoyol projesinde saha imalatlarının yürütülmesi ve kalite denetimleri. Ağır iş makineleri, asfalt ve toprak işleri ekiplerinin koordinasyonu; imalatların FIDIC şartnamelerine tam uyumu. Denetimindeki sahalarda 500.000+ adam-saat kayıplı iş kazası olmadan; kök neden analizi ve DÖF süreçlerinin kalite sistemine entegrasyonu.",
+        "tags": [
+          "Otoyol",
+          "FIDIC",
+          "Ağır iş makineleri",
+          "Kök neden analizi"
+        ],
+        "country": "QA",
+        "fn": "site",
+        "domains": [
+          "site",
+          "quality",
+          "hse"
+        ],
+        "scene": "highway",
+        "coord": "25.29°N 51.53°E",
+        "project": "Uluslararası otoyol projesi — Doha",
+        "kpis": [
+          [
+            "250M USD",
+            "proje bütçesi"
+          ],
+          [
+            "500K+",
+            "adam-saat, kayıplı kaza yok"
+          ],
+          [
+            "%100",
+            "FIDIC şartname uyumu"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "Toprak işleri, alt temel, asfalt kaplama ve sanat yapısı imalatlarının sahada yürütülmesi.",
+          "Ağır iş makinesi ve ekip planlaması; günlük imalat miktarlarının ve verimliliğin takibi.",
+          "FIDIC ve proje şartnamelerine göre test, numune ve muayene süreçleri; danışman ile imalat kabulleri.",
+          "Uygunsuzlukların kök neden analizi ve düzeltici-önleyici faaliyetlerin (DÖF) takibi.",
+          "Çok uluslu ekiplerle İngilizce saha iletişimi, günlük raporlar ve İSG denetimleri."
+        ]
+      },
+      {
+        "org": "Kalyon İnşaat",
+        "place": "İstanbul, Türkiye",
+        "role": "Kalite Kontrol Mühendisi",
+        "start": "2021-07",
+        "end": "2022-05",
+        "text": "İstanbul Finans Merkezi – Ziraat Kuleleri şantiyesinde yüksek katlı yapı kaba ve ince imalatlarının kalite kontrolü. İmalatların onaylı uygulama projelerine uygunluk denetimi, malzeme onay ve test süreçleri; 100+ saha çalışanının günlük iş planlamasına destek, metraj, puantaj ve irsaliye kayıtlarının sistematik arşivlenmesi.",
+        "tags": [
+          "QA/QC",
+          "Yüksek yapı",
+          "Malzeme onayı",
+          "Metraj"
+        ],
+        "country": "TR",
+        "fn": "quality",
+        "domains": [
+          "quality",
+          "site",
+          "cost"
+        ],
+        "scene": "towers",
+        "coord": "41.01°N 29.13°E",
+        "project": "İstanbul Finans Merkezi — Ziraat Kuleleri",
+        "kpis": [
+          [
+            "100+",
+            "saha çalışanı"
+          ],
+          [
+            "IFC",
+            "mega proje"
+          ],
+          [
+            "QA/QC",
+            "yüksek yapı imalatları"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "Kalıp, donatı ve beton imalatlarının döküm öncesi kontrolleri ve kontrol formlarının düzenlenmesi.",
+          "İnce işlerde (duvar, sıva, kaplama, cephe) uygulama projesine uygunluk denetimi.",
+          "Malzeme onay talepleri, laboratuvar test sonuçlarının takibi ve uygunsuzluk raporları.",
+          "Metraj, puantaj ve irsaliye kayıtlarının tutulması ve arşivlenmesi.",
+          "Saha ekipleriyle günlük koordinasyon ve kalite planının uygulanması."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "school": "University of Maryland",
+        "degree": "M.S. İnşaat Yönetimi (Construction Management)",
+        "start": "2025-09",
+        "end": "2027-09"
+      },
+      {
+        "school": "Anadolu Üniversitesi",
+        "degree": "İşletme (Lisans)",
+        "start": "2021-09",
+        "end": "2024-07"
+      },
+      {
+        "school": "İstanbul Teknik Üniversitesi",
+        "degree": "İnşaat Mühendisliği (İngilizce, Lisans)",
+        "start": "2016-09",
+        "end": "2021-07"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "LEED Green Associate",
+        "issuer": "U.S. Green Building Council"
+      },
+      {
+        "name": "TOEFL iBT",
+        "issuer": "ETS",
+        "score": 105,
+        "max": 120
+      },
+      {
+        "name": "YDS İngilizce",
+        "issuer": "ÖSYM",
+        "score": 92,
+        "max": 100
+      },
+      {
+        "name": "ProCE'20",
+        "issuer": ""
+      },
+      {
+        "name": "Oracle Primavera P6",
+        "issuer": "Proje yönetimi — tamamlama ödülü"
+      },
+      {
+        "name": "PMP adayı",
+        "issuer": "Project Management Institute"
+      },
+      {
+        "name": "Fundamentals of Digital Marketing",
+        "issuer": ""
+      }
+    ],
+    "skills": [
+      {
+        "group": "Proje ve saha yönetimi",
+        "items": [
+          "Şantiye şefliği",
+          "Depo raf sistemleri",
+          "Taşeron yönetimi",
+          "İSG",
+          "Risk analizi",
+          "Lojistik ve saha koordinasyonu"
+        ]
+      },
+      {
+        "group": "Teknik ofis ve planlama",
+        "items": [
+          "İhale ve teklif",
+          "Metraj ve keşif (BOQ)",
+          "Hakediş",
+          "Sözleşme yönetimi (FIDIC)",
+          "Bütçe ve maliyet kontrolü"
+        ]
+      },
+      {
+        "group": "Kalite ve standartlar",
+        "items": [
+          "QA/QC",
+          "LEED / sürdürülebilir yapı",
+          "Dünya Bankası kriterleri",
+          "ISO 9001",
+          "Test ve devreye alma"
+        ]
+      },
+      {
+        "group": "Yazılım",
+        "items": [
+          "Primavera P6",
+          "MS Project",
+          "AutoCAD",
+          "Revit",
+          "Navisworks",
+          "SAP2000",
+          "SAP ERP",
+          "Procore",
+          "PlanGrid"
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "name": "Türkçe",
+        "level": "Ana dil",
+        "pct": 100
+      },
+      {
+        "name": "İngilizce",
+        "level": "Tam profesyonel",
+        "pct": 90
+      },
+      {
+        "name": "Osmanlıca (1500–1928)",
+        "level": "Profesyonel çalışma",
+        "pct": 70
+      },
+      {
+        "name": "İspanyolca",
+        "level": "Başlangıç",
+        "pct": 25
+      },
+      {
+        "name": "Arapça",
+        "level": "Başlangıç",
+        "pct": 25
+      },
+      {
+        "name": "Almanca",
+        "level": "Başlangıç",
+        "pct": 25
+      }
+    ],
+    "memberships": [
+      "TMMOB İnşaat Mühendisleri Odası — aktif üye",
+      "Project Management Institute (PMI) — üye"
+    ],
+    "volunteering": [
+      "AFAD & TMMOB İMO — deprem sonrası gönüllü mühendis olarak yapısal hasar tespiti",
+      "Kızılay & Toplum Gönüllüleri Vakfı — 7+ yıl afet lojistiği ve sosyal sorumluluk"
+    ],
+    "references": "Referanslar talep üzerine paylaşılır.",
+    "ui": {
+      "nav": [
+        "Profil",
+        "Deneyim",
+        "Yetkinlik",
+        "Eğitim",
+        "Çalışmalar",
+        "İletişim"
+      ],
+      "present": "Halen",
+      "open_cv": "Mührü kır",
+      "skip": "Geç",
+      "envelope_hint": "Etkileşimli CV'yi açmak için mühre dokunun",
+      "welcome": "Hoş geldiniz",
+      "schedule": "Proje takvimi",
+      "schedule_note": "Primavera tarzı kariyer zaman çizelgesi — bir çubuğa dokunun",
+      "highlights": "Öne çıkanlar",
+      "skills": "Yetkinlikler",
+      "education": "Eğitim ve sertifikalar",
+      "work": "Çalışmalar ve araştırma",
+      "work_note": "Akademik çalışmalar, teknik yazılar ve proje vaka analizleri burada yayınlanacak.",
+      "soon": "Yakında",
+      "contact": "İletişim",
+      "contact_text": "Yeni bir proje, pozisyon veya akademik iş birliği için yazın.",
+      "download": "PDF CV'yi indir",
+      "email_me": "E-posta gönder",
+      "sites": "Saha haritası",
+      "volunteering": "Gönüllülük",
+      "memberships": "Üyelikler",
+      "languages": "Diller",
+      "analytics": "Kariyer analitiği",
+      "analytics_note": "Grafikler CV'deki tarih ve rollerden otomatik hesaplanır. Eşzamanlı roller ayrı sayılır (rol-ay).",
+      "growth": "Kümülatif deneyim (rol-ay)",
+      "by_country": "Ülkelere göre",
+      "by_domain": "Yetkinlik haritası",
+      "live": "Şu an sahada",
+      "live_note": "Güncel rol ve en son teslim edilen proje",
+      "live_stats": [
+        [
+          "28",
+          "konut birimi"
+        ],
+        [
+          "7",
+          "ticari birim"
+        ],
+        [
+          "60+",
+          "saha personeli"
+        ],
+        [
+          "−2 hf",
+          "kritik hat, plana göre önde"
+        ]
+      ],
+      "enter": "Giriş",
+      "scroll": "Kaydır",
+      "now_role": "ÜÇGE DRS · Saha Operasyonları Süpervizörü",
+      "now_sub": "Depo raf sistemleri · Mayıs 2026'dan beri",
+      "last_proj": "Son teslim: Halk Konut 20",
+      "last_sub": "İzmir · Dünya Bankası standartlarında karma kullanım projesi",
+      "honors": "Ödüller",
+      "in_progress": "devam ediyor",
+      "certs": "Sertifikalar ve sınavlar",
+      "dossier": "Proje dosyaları",
+      "dossier_note": "Her rol, sahasının canlı bir çizimiyle. Kaydırdıkça sahne değişir.",
+      "months": "ay",
+      "illus": "temsili çizim"
+    },
+    "domains": {
+      "site": "Saha yönetimi",
+      "quality": "Kalite (QA/QC)",
+      "planning": "Planlama",
+      "cost": "Maliyet & hakediş",
+      "tender": "İhale",
+      "hse": "İSG",
+      "digital": "BIM & dijital"
+    },
+    "fns": {
+      "site": "Saha",
+      "quality": "Kalite",
+      "office": "Teknik ofis",
+      "tender": "İhale"
+    },
+    "honors": [
+      "Koç Üniversitesi SPIE Güneş Enerjili Model Tekne Yarışması"
+    ]
+  },
+  "en": {
+    "lang": "en",
+    "title": "Civil Engineer",
+    "roles": [
+      "Site Operations Supervisor",
+      "Site Manager",
+      "Tendering & Estimating",
+      "Planning & Progress Payments",
+      "Quality Control"
+    ],
+    "tagline": "Civil engineer running the quality–cost–time triangle with a zero-defect mindset — from site to boardroom, across Türkiye, Qatar and New Zealand.",
+    "summary": "İzmir-based civil engineer and Istanbul Technical University graduate. 6+ years across Türkiye's mega projects, Qatar's fast-paced sites and New Zealand's demanding technical standards, working in site management, quality control, planning & progress payments and tendering on a project portfolio exceeding USD 1 billion. Manages the quality–cost–time triangle with a zero-defect mindset. Currently Site Operations Supervisor at ÜÇGE DRS and pursuing an M.S. in Construction Management at the University of Maryland. LEED Green Associate.",
+    "metrics": [
+      {
+        "value": 6,
+        "suffix": "+",
+        "label": "Years of experience",
+        "note": "Türkiye · Qatar · New Zealand"
+      },
+      {
+        "value": 1,
+        "suffix": "B+ USD",
+        "label": "Project portfolio",
+        "note": "Mixed-use, highway, high-rise"
+      },
+      {
+        "value": 750,
+        "suffix": "K USD",
+        "label": "Net savings",
+        "note": "Value engineering & clash detection"
+      },
+      {
+        "value": 500,
+        "suffix": "K+",
+        "label": "Man-hours",
+        "note": "Zero lost-time incidents"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Cost optimisation",
+        "text": "USD 750,000 net savings through value engineering and cross-discipline clash detection."
+      },
+      {
+        "title": "Schedule control",
+        "text": "Critical-path optimisation in Primavera P6; structural and finishing works delivered 2 weeks early."
+      },
+      {
+        "title": "HSE leadership",
+        "text": "500,000+ man-hours with zero lost-time incidents on international highway and housing projects."
+      },
+      {
+        "title": "Portfolio management",
+        "text": "Progress payments, contracts and progress of 84 subcontractors run through ERP with zero errors."
+      }
+    ],
+    "experience": [
+      {
+        "org": "ÜÇGE DRS Depo Raf Sistemleri",
+        "place": "Türkiye",
+        "role": "Site Operations Supervisor",
+        "start": "2026-05",
+        "end": null,
+        "text": "Running site operations for warehouse racking-system projects: planning and coordinating installation crews, HSE and quality follow-up, and on-site coordination with project and client teams.",
+        "tags": [
+          "Warehouse racking",
+          "Site operations",
+          "Crew coordination",
+          "HSE"
+        ],
+        "country": "TR",
+        "fn": "site",
+        "domains": [
+          "site",
+          "hse",
+          "planning"
+        ],
+        "scene": "racks",
+        "coord": "TR",
+        "project": "Warehouse racking-system sites",
+        "kpis": [],
+        "image": "",
+        "details": [
+          "Preparing the racking installation schedule; issuing daily work orders and setting site priorities for installation crews.",
+          "Checking grid lines, levels and anchors against structural and layout drawings; inspecting upright, beam and connector tolerances.",
+          "Receiving deliveries on site, tracking missing or damaged parts and reconciling stock.",
+          "Enforcing HSE rules for work at height, forklift and MEWP operations; running daily toolbox talks.",
+          "Progress reporting to client and project management; running pre-handover checklists and acceptance."
+        ]
+      },
+      {
+        "org": "Metag Holding",
+        "place": "Ankara, Türkiye",
+        "role": "Bid & Tender Engineer",
+        "start": "2024-05",
+        "end": null,
+        "text": "Cost analysis, unit-price research and quantity take-off for high-budget public and private infrastructure and building tenders. Compiled subcontractor and supplier bids against technical specifications; produced risk analyses, cash-flow and P&L reports feeding senior management decisions.",
+        "tags": [
+          "Tendering",
+          "Cost analysis",
+          "BOQ",
+          "Cash flow"
+        ],
+        "country": "TR",
+        "fn": "tender",
+        "domains": [
+          "tender",
+          "cost",
+          "planning"
+        ],
+        "scene": "tender",
+        "coord": "39.93°N 32.86°E",
+        "project": "Infrastructure & building tenders",
+        "kpis": [
+          [
+            "Public + private",
+            "high-budget tenders"
+          ],
+          [
+            "BOQ",
+            "take-off & unit prices"
+          ],
+          [
+            "P&L",
+            "cash-flow & risk reports"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "Reviewing tender documents, draft contracts and specifications to build scope and risk registers.",
+          "Quantity take-off from drawings; itemised unit-rate analyses and market price research.",
+          "Collecting subcontractor and supplier quotes; technical/commercial comparison sheets and negotiation support.",
+          "Providing cost estimates, cash-flow and P&L scenarios to set the bid price.",
+          "Preparing complete, on-time tender, qualification and bond documents."
+        ]
+      },
+      {
+        "org": "Halk Konut 20",
+        "place": "İzmir, Türkiye",
+        "role": "Site Manager",
+        "start": "2025-04",
+        "end": "2026-05",
+        "text": "Managed structural and finishing works of a World Bank–standard mixed-use project (28 residential, 7 commercial units). Led 5 engineers and 60+ site staff; critical-path works finished 2 weeks ahead of plan with Primavera P6. Coordinated with building inspection and local authorities; zero accidents through proactive HSE measures.",
+        "tags": [
+          "World Bank",
+          "Primavera P6",
+          "HSE",
+          "Team leadership"
+        ],
+        "country": "TR",
+        "fn": "site",
+        "domains": [
+          "site",
+          "hse",
+          "planning",
+          "quality"
+        ],
+        "scene": "mixed",
+        "coord": "38.42°N 27.14°E",
+        "project": "Halk Konut 20 — mixed-use project",
+        "kpis": [
+          [
+            "28",
+            "residential units"
+          ],
+          [
+            "7",
+            "commercial units"
+          ],
+          [
+            "60+",
+            "site staff"
+          ],
+          [
+            "−2 wk",
+            "critical path ahead"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "Daily and weekly planning of structural works (formwork, rebar, concrete) and finishes (masonry, plaster, façade, MEP coordination).",
+          "Updating the Primavera P6 programme, tracking the critical path and reallocating resources against delay risks.",
+          "Coordinating subcontractor crews, inspecting and accepting works, closing out non-conformities.",
+          "Progress, HSE and environmental reporting in World Bank formats.",
+          "Handling building-inspection, municipality and utility procedures and site audits."
+        ]
+      },
+      {
+        "org": "HFC Group",
+        "place": "Auckland, New Zealand",
+        "role": "Site Manager",
+        "start": "2024-05",
+        "end": "2025-04",
+        "text": "Site operations for a luxury residential project built to New Zealand Building Code and international HSE standards. Technical coordination between local and international crews via BIM and Procore; quantities, budget and procurement controlled through ERP to minimise material waste.",
+        "tags": [
+          "NZ Building Code",
+          "BIM",
+          "Procore",
+          "ERP"
+        ],
+        "country": "NZ",
+        "fn": "site",
+        "domains": [
+          "site",
+          "hse",
+          "digital",
+          "cost"
+        ],
+        "scene": "house",
+        "coord": "36.85°S 174.76°E",
+        "project": "Luxury residential project — Auckland",
+        "kpis": [
+          [
+            "NZBC",
+            "NZ Building Code"
+          ],
+          [
+            "BIM",
+            "+ Procore coordination"
+          ],
+          [
+            "ERP",
+            "quantities, budget, procurement"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "Delivering residential works to NZBC and consented drawings; managing inspections and consent milestones.",
+          "Clash checks across disciplines on the BIM model; managing RFIs, documents and site records in Procore.",
+          "Daily planning for multinational crews and subcontractor coordination.",
+          "Tracking quantities, budget and procurement in ERP; reducing material waste.",
+          "Implementing the site-specific safety plan, risk assessments and toolbox talks."
+        ]
+      },
+      {
+        "org": "Dağ Holding",
+        "place": "Istanbul, Türkiye",
+        "role": "Planning & Progress Payment Engineer",
+        "start": "2023-04",
+        "end": "2024-05",
+        "text": "Budget, planning and procurement for 15+ projects including a 148-apartment, 12-commercial-unit Emlak Konut development. Approved contracts, progress and payment files of 84 subcontractors via ERP with zero errors. Early detection of architectural–structural clashes and value engineering delivered USD 750,000 net savings.",
+        "tags": [
+          "Technical office",
+          "Progress payments",
+          "Value engineering",
+          "SAP ERP"
+        ],
+        "country": "TR",
+        "fn": "office",
+        "domains": [
+          "planning",
+          "cost",
+          "digital",
+          "tender"
+        ],
+        "scene": "plan",
+        "coord": "41.01°N 28.98°E",
+        "project": "Emlak Konut housing project + 15 more",
+        "kpis": [
+          [
+            "15+",
+            "projects"
+          ],
+          [
+            "84",
+            "subcontractors, zero-error payments"
+          ],
+          [
+            "USD 750K",
+            "value-engineering savings"
+          ],
+          [
+            "148 + 12",
+            "apartments + commercial"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "Preparing project budgets and monthly budget-vs-actual comparisons.",
+          "Building and updating programmes; progress measurement and management reports.",
+          "Preparing, checking and approving subcontracts, annexes and monthly progress payments.",
+          "Cross-checking architectural and structural drawings to catch clashes early; value-engineering proposals.",
+          "Purchase requests, procurement tracking and cost coding in SAP ERP."
+        ]
+      },
+      {
+        "org": "Tekfen Construction",
+        "place": "Doha, Qatar",
+        "role": "Site Engineer",
+        "start": "2022-05",
+        "end": "2023-04",
+        "text": "Ran site production and quality inspections on a USD 250 million international highway project. Coordinated heavy equipment, asphalt and earthworks crews; ensured full compliance with FIDIC specifications. 500,000+ man-hours without lost-time incidents on supervised fronts; integrated root-cause analysis and CAPA into the quality system.",
+        "tags": [
+          "Highway",
+          "FIDIC",
+          "Heavy equipment",
+          "Root-cause analysis"
+        ],
+        "country": "QA",
+        "fn": "site",
+        "domains": [
+          "site",
+          "quality",
+          "hse"
+        ],
+        "scene": "highway",
+        "coord": "25.29°N 51.53°E",
+        "project": "International highway project — Doha",
+        "kpis": [
+          [
+            "USD 250M",
+            "project budget"
+          ],
+          [
+            "500K+",
+            "man-hours, zero LTI"
+          ],
+          [
+            "100%",
+            "FIDIC compliance"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "Executing earthworks, sub-base, asphalt paving and structures on site.",
+          "Planning heavy equipment and crews; tracking daily quantities and productivity.",
+          "Running tests, sampling and inspections to FIDIC and project specifications; joint acceptance with the consultant.",
+          "Root-cause analysis of non-conformities and follow-up of corrective/preventive actions.",
+          "English-language coordination with multinational crews, daily reports and HSE inspections."
+        ]
+      },
+      {
+        "org": "Kalyon İnşaat",
+        "place": "Istanbul, Türkiye",
+        "role": "Quality Control Engineer",
+        "start": "2021-07",
+        "end": "2022-05",
+        "text": "Quality control of high-rise structural and finishing works at Istanbul Finance Center – Ziraat Towers. Conformity checks against approved drawings, material approvals and testing; supported daily planning for 100+ workers, quantity take-off, timekeeping and delivery records.",
+        "tags": [
+          "QA/QC",
+          "High-rise",
+          "Material approvals",
+          "Quantity take-off"
+        ],
+        "country": "TR",
+        "fn": "quality",
+        "domains": [
+          "quality",
+          "site",
+          "cost"
+        ],
+        "scene": "towers",
+        "coord": "41.01°N 29.13°E",
+        "project": "Istanbul Finance Center — Ziraat Towers",
+        "kpis": [
+          [
+            "100+",
+            "site workers"
+          ],
+          [
+            "IFC",
+            "mega project"
+          ],
+          [
+            "QA/QC",
+            "high-rise works"
+          ]
+        ],
+        "image": "",
+        "details": [
+          "Pre-pour inspections of formwork, rebar and concrete with inspection checklists.",
+          "Checking finishing works (masonry, plaster, cladding, façade) against shop drawings.",
+          "Material approval requests, tracking lab test results and issuing non-conformity reports.",
+          "Recording and archiving quantities, timesheets and delivery notes.",
+          "Daily coordination with site crews and implementation of the quality plan."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "school": "University of Maryland",
+        "degree": "M.S. Construction Management",
+        "start": "2025-09",
+        "end": "2027-09"
+      },
+      {
+        "school": "Anadolu University",
+        "degree": "B.A. Business Administration",
+        "start": "2021-09",
+        "end": "2024-07"
+      },
+      {
+        "school": "Istanbul Technical University",
+        "degree": "B.Sc. Civil Engineering (English)",
+        "start": "2016-09",
+        "end": "2021-07"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "LEED Green Associate",
+        "issuer": "U.S. Green Building Council"
+      },
+      {
+        "name": "TOEFL iBT",
+        "issuer": "ETS",
+        "score": 105,
+        "max": 120
+      },
+      {
+        "name": "YDS English",
+        "issuer": "ÖSYM",
+        "score": 92,
+        "max": 100
+      },
+      {
+        "name": "ProCE'20",
+        "issuer": ""
+      },
+      {
+        "name": "Oracle Primavera P6",
+        "issuer": "Project management — completion award"
+      },
+      {
+        "name": "PMP candidate",
+        "issuer": "Project Management Institute"
+      },
+      {
+        "name": "Fundamentals of Digital Marketing",
+        "issuer": ""
+      }
+    ],
+    "skills": [
+      {
+        "group": "Project & site management",
+        "items": [
+          "Site management",
+          "Warehouse racking systems",
+          "Subcontractor management",
+          "HSE",
+          "Risk analysis",
+          "Logistics & site coordination"
+        ]
+      },
+      {
+        "group": "Technical office & planning",
+        "items": [
+          "Tendering & estimating",
+          "Quantity take-off (BOQ)",
+          "Progress payments",
+          "Contract management (FIDIC)",
+          "Budget & cost control"
+        ]
+      },
+      {
+        "group": "Quality & standards",
+        "items": [
+          "QA/QC",
+          "LEED / sustainable building",
+          "World Bank criteria",
+          "ISO 9001",
+          "Testing & commissioning"
+        ]
+      },
+      {
+        "group": "Software",
+        "items": [
+          "Primavera P6",
+          "MS Project",
+          "AutoCAD",
+          "Revit",
+          "Navisworks",
+          "SAP2000",
+          "SAP ERP",
+          "Procore",
+          "PlanGrid"
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "name": "Turkish",
+        "level": "Native",
+        "pct": 100
+      },
+      {
+        "name": "English",
+        "level": "Full professional",
+        "pct": 90
+      },
+      {
+        "name": "Ottoman Turkish (1500–1928)",
+        "level": "Professional working",
+        "pct": 70
+      },
+      {
+        "name": "Spanish",
+        "level": "Elementary",
+        "pct": 25
+      },
+      {
+        "name": "Arabic",
+        "level": "Elementary",
+        "pct": 25
+      },
+      {
+        "name": "German",
+        "level": "Elementary",
+        "pct": 25
+      }
+    ],
+    "memberships": [
+      "Chamber of Civil Engineers of Türkiye (TMMOB İMO) — active member",
+      "Project Management Institute (PMI) — member"
+    ],
+    "volunteering": [
+      "AFAD & TMMOB İMO — volunteer structural damage assessment after earthquakes",
+      "Turkish Red Crescent & TOG — 7+ years of disaster logistics and community projects"
+    ],
+    "references": "References available on request.",
+    "ui": {
+      "nav": [
+        "Profile",
+        "Experience",
+        "Skills",
+        "Education",
+        "Work",
+        "Contact"
+      ],
+      "present": "Present",
+      "open_cv": "Break the seal",
+      "skip": "Skip",
+      "envelope_hint": "Tap the seal to open the interactive CV",
+      "welcome": "Welcome",
+      "schedule": "Project schedule",
+      "schedule_note": "A Primavera-style career timeline — tap a bar",
+      "highlights": "Highlights",
+      "skills": "Skills",
+      "education": "Education & certifications",
+      "work": "Work & research",
+      "work_note": "Academic work, technical writing and project case studies will be published here.",
+      "soon": "Coming soon",
+      "contact": "Contact",
+      "contact_text": "Get in touch about a project, a role or an academic collaboration.",
+      "download": "Download PDF CV",
+      "email_me": "Send an email",
+      "sites": "Site map",
+      "volunteering": "Volunteering",
+      "memberships": "Memberships",
+      "languages": "Languages",
+      "analytics": "Career analytics",
+      "analytics_note": "Charts are computed from the dates and roles in the CV. Concurrent roles count separately (role-months).",
+      "growth": "Cumulative experience (role-months)",
+      "by_country": "By country",
+      "by_domain": "Competency map",
+      "live": "On site now",
+      "live_note": "Current role and most recently delivered project",
+      "live_stats": [
+        [
+          "28",
+          "residential units"
+        ],
+        [
+          "7",
+          "commercial units"
+        ],
+        [
+          "60+",
+          "site staff"
+        ],
+        [
+          "−2 wk",
+          "critical path ahead of plan"
+        ]
+      ],
+      "enter": "Enter",
+      "scroll": "Scroll",
+      "now_role": "ÜÇGE DRS · Site Operations Supervisor",
+      "now_sub": "Warehouse racking systems · since May 2026",
+      "last_proj": "Last delivered: Halk Konut 20",
+      "last_sub": "İzmir · World Bank–standard mixed-use project",
+      "honors": "Honors",
+      "in_progress": "in progress",
+      "certs": "Certifications & exams",
+      "dossier": "Project dossiers",
+      "dossier_note": "Each role with a live illustration of its site. Scroll to change the scene.",
+      "months": "months",
+      "illus": "illustration"
+    },
+    "domains": {
+      "site": "Site management",
+      "quality": "Quality (QA/QC)",
+      "planning": "Planning",
+      "cost": "Cost & payments",
+      "tender": "Tendering",
+      "hse": "HSE",
+      "digital": "BIM & digital"
+    },
+    "fns": {
+      "site": "Site",
+      "quality": "Quality",
+      "office": "Tech. office",
+      "tender": "Tendering"
+    },
+    "honors": [
+      "Koç University SPIE Solar-Powered Model Boat Competition"
+    ]
+  },
+  "countries": {
+    "TR": {
+      "tr": "Türkiye",
+      "en": "Türkiye"
+    },
+    "QA": {
+      "tr": "Katar",
+      "en": "Qatar"
+    },
+    "NZ": {
+      "tr": "Yeni Zelanda",
+      "en": "New Zealand"
+    }
+  }
+}

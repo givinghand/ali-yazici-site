@@ -1,0 +1,10 @@
+---
+// Disiplin ikonları: ince çizgili teknik çizim
+const { name } = Astro.props as { name: string };
+---
+{name === 'cost' && <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="8" y="6" width="40" height="44" rx="2"/><path d="M14 14h28M14 22h8M26 22h8M38 22h4M14 30h8M26 30h8M14 38h8M26 38h8"/><path class="r" d="M38 30v12"/></svg>}
+{name === 'time' && <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 12h44M6 22h44M6 32h44M6 42h44"/><path class="r" d="M10 12h16M20 22h18M30 32h12M36 42h10" stroke-width="4"/></svg>}
+{name === 'hse' && <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M10 34a18 18 0 0 1 36 0"/><path d="M6 34h44v6H6zM28 16v-4M22 18l4 12M34 18l-4 12"/><path class="r" d="M18 46h20"/></svg>}
+{name === 'portfolio' && <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 48h44M10 48V20h12v28M26 48V10h12v38M42 48V28h6v20"/><path class="r" d="M14 26h4M14 32h4M30 16h4M30 22h4M30 28h4"/></svg>}
+{name === 'tool' && <svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="28"/><path d="M50 2v96M2 50h96M16 16l68 68M84 16 16 84"/></svg>}
+{name === 'paper' && <svg viewBox="0 0 84 84" aria-hidden="true"><path d="M18 8h34l14 14v54H18z"/><path d="M52 8v14h14M28 36h28M28 46h28M28 56h18"/></svg>}

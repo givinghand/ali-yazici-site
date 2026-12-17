@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Profile from '../components/Profile.astro';
+import Contact from '../components/Contact.astro';
+import { cv } from '../data/site';
+const t = cv.tr;
+const nav = [['profil', 'Profil'], ['egitim', 'Eğitim'], ['sertifikalar', 'Sertifikalar'], ['yetkinlikler', 'Yetkinlikler'], ['diger', 'Üyelik ve gönüllülük']];
+---
+<Base title="Hakkımda" description={t.summary.slice(0, 155)}>
+  <header class="phead wrap">
+    <p class="kicker">Hakkımda</p>
+    <h1>Sahadan masaya inşaat mühendisi.</h1>
+    <p class="lede">{t.tagline}</p>
+    <div class="dimline"><span>İTÜ 2021 → UMD 2027 · TR · QA · NZ</span></div>
+  </header>
+  <div class="wrap cv-grid">
+    <aside class="cv-side">
+      <nav aria-label="Bölümler">{nav.map(([id, l]) => <a href={`#${id}`}>{l}</a>)}</nav>
+      <div class="dl">
+        <a class="btn red" href="/cv/Ali_Yazici_CV_TR.pdf">CV · Türkçe PDF <span class="ar">↓</span></a>
+        <a class="btn" href="/cv/Ali_Yazici_CV_EN.pdf">Résumé · English PDF <span class="ar">↓</span></a>
+      </div>
+    </aside>
+    <div>
+      <section class="cv-sec" id="profil">
+        <h2>Profil</h2>
+        <p class="summary rv" style="margin-top:24px">{t.summary}</p>
+        <div class="hl">{t.highlights.map((h: any) => <div class="rv"><h3>{h.title}</h3><p>{h.text}</p></div>)}</div>
+        <p style="margin-top:28px"><a class="more" href="/projeler">Görev ve proje detayları</a></p>
+      </section>
+      <Profile lang="tr" />
+    </div>
+  </div>
+  <Contact />
+</Base>

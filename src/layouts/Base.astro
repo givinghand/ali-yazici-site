@@ -1,0 +1,79 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import '../styles/global.css';
+import { cv, EMAIL, LINKEDIN } from '../data/site';
+
+interface Props { title?: string; description?: string; lang?: 'tr' | 'en'; image?: string; type?: string; darkTop?: boolean }
+const { title, description, lang = 'tr', image = '/og.png', type = 'website', darkTop = false } = Astro.props;
+const t = cv[lang];
+const fullTitle = title ? `${title} — Ali Yazıcı` : `Ali Yazıcı — ${t.title}`;
+const desc = description || t.tagline;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const links = lang === 'tr'
+  ? [['/hakkimda', 'Hakkımda'], ['/projeler', 'Projeler'], ['/araclar', 'Araçlar'], ['/yazilar', 'Yazılar'], ['/yayinlar', 'Yayınlar']]
+  : [['/en', 'Profile'], ['/en#experience', 'Experience'], ['/en#education', 'Education'], ['/en#contact', 'Contact']];
+const cur = (h: string) => (h === '/' ? path === '/' : path === h || path.startsWith(h + '/'));
+const year = new Date().getFullYear();
+---
+<!DOCTYPE html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="claude:search" content="Bir inşaat mühendisinin kişisel kurumsal sitesi: animasyonlu pafta çizimiyle yükselen bina, kariyer zaman çizelgesi, projeler, maliyet hesaplama araçları, blog yazıları ve yayın arşivi. Mavi pafta bantları, kâğıt beyazı zemin ve kırmızı vurgu." />
+  <meta name="description" content={desc} />
+  <meta name="author" content="Ali Yazıcı" />
+  <meta name="theme-color" content="#0e2c4a" />
+  <link rel="canonical" href={canonical} />
+  <link rel="alternate" hreflang="tr" href={new URL('/', Astro.site)} />
+  <link rel="alternate" hreflang="en" href={new URL('/en', Astro.site)} />
+  <link rel="alternate" type="application/rss+xml" title="Ali Yazıcı — Yazılar" href="/rss.xml" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+  <meta property="og:type" content={type} />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={desc} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={new URL(image, Astro.site)} />
+  <meta property="og:locale" content={lang === 'tr' ? 'tr_TR' : 'en_US'} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" />
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'Person', name: 'Ali Yazıcı', jobTitle: t.title, url: Astro.site,
+    email: `mailto:${EMAIL}`, address: { '@type': 'PostalAddress', addressLocality: 'İzmir', addressCountry: 'TR' },
+    alumniOf: cv.tr.education.map((e: any) => ({ '@type': 'CollegeOrUniversity', name: e.school })),
+    sameAs: [LINKEDIN].filter(Boolean),
+  })} />
+  <ClientRouter />
+  <slot name="head" />
+</head>
+<body>
+  <a class="sr" href="#main">{lang === 'tr' ? 'İçeriğe geç' : 'Skip to content'}</a>
+  <header class="nav" class:list={{ 'on-bp': darkTop }}>
+    <div class="wrap">
+      <a class="brand" href={lang === 'tr' ? '/' : '/en'} aria-label="Ali Yazıcı — ana sayfa"><b>AY</b>Ali Yazıcı</a>
+      <button class="menu-btn" aria-label="Menü" aria-expanded="false"><i></i></button>
+      <ul>
+        {links.map(([h, l]) => <li><a href={h} aria-current={cur(h) ? 'page' : undefined}>{l}</a></li>)}
+      </ul>
+      <a class="lang" href={lang === 'tr' ? '/en' : '/'} hreflang={lang === 'tr' ? 'en' : 'tr'}>{lang === 'tr' ? 'EN' : 'TR'}</a>
+    </div>
+  </header>
+  <main id="main"><slot /></main>
+  <footer class="foot">
+    <div class="wrap">
+      <span>© {year} Ali Yazıcı · İzmir</span>
+      <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+      {LINKEDIN && <a href={LINKEDIN} rel="me noopener">LinkedIn</a>}
+      <span class="sp"></span>
+      <a href="/rss.xml">RSS</a>
+      <a href={lang === 'tr' ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf'}>{lang === 'tr' ? 'CV (PDF)' : 'Résumé (PDF)'}</a>
+    </div>
+  </footer>
+  <script>import '../scripts/site.ts';</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+---
+import { EMAIL, LINKEDIN, cv } from '../data/site';
+const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
+const tr = lang === 'tr';
+---
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <p class="kicker">{tr ? 'İletişim' : 'Contact'}</p>
+    <div class="row">
+      <div>
+        <h2 class="rv">{tr ? 'Bir sonraki projeyi konuşalım.' : 'Let’s talk about the next project.'}</h2>
+        <p class="muted rv" style="margin-top:24px;max-width:46ch">{cv[lang].ui.contact_text}</p>
+      </div>
+      <div class="rv">
+        <a class="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
+        <ul>
+          <li><span>{tr ? 'Konum' : 'Based in'}</span><span>İzmir, Türkiye</span></li>
+          {LINKEDIN && <li><span>LinkedIn</span><a class="link" href={LINKEDIN} rel="me noopener">{LINKEDIN.replace('https://www.', '')}</a></li>}
+          <li><span>CV</span><span><a class="link" href="/cv/Ali_Yazici_CV_TR.pdf">TR (PDF)</a> · <a class="link" href="/cv/Ali_Yazici_CV_EN.pdf">EN (PDF)</a></span></li>
+          <li><span>{tr ? 'Referanslar' : 'References'}</span><span>{tr ? 'Talep üzerine' : 'On request'}</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

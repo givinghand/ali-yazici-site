@@ -1,0 +1,72 @@
+---
+// Eğitim, sertifika, yetkinlik, dil ve diğer bölümler (TR/EN ortak)
+import { cv, fmtMonth, NOW } from '../data/site';
+const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
+const t = cv[lang];
+const tr = lang === 'tr';
+const L = tr
+  ? { edu: 'Eğitim', cert: 'Sertifikalar ve sınavlar', skills: 'Yetkinlikler', langs: 'Diller', more: 'Üyelik, gönüllülük ve ödüller', mem: 'Üyelikler', vol: 'Gönüllülük', hon: 'Ödüller', ongoing: 'devam ediyor' }
+  : { edu: 'Education', cert: 'Certifications & exams', skills: 'Skills', langs: 'Languages', more: 'Memberships, volunteering & honors', mem: 'Memberships', vol: 'Volunteering', hon: 'Honors', ongoing: 'in progress' };
+const prog = (a: string, b: string) => {
+  const m = (s: string) => { const [y, mm] = s.split('-').map(Number); return y * 12 + mm; };
+  return Math.round(Math.min(1, Math.max(0, (m(NOW) - m(a)) / (m(b) - m(a)))) * 100);
+};
+---
+<section class="cv-sec" id={tr ? 'egitim' : 'education'}>
+  <h2>{L.edu}</h2>
+  <ul class="rows">
+    {t.education.map((e: any) => {
+      const on = e.end > NOW;
+      return (
+        <li class="rv">
+          <span class="when">{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}{on && <><br />{L.ongoing}</>}</span>
+          <div>
+            <h3>{e.degree}</h3><p>{e.school}</p>
+            {on && <div class="bar" title={`%${prog(e.start, e.end)}`}><i data-s style={`--p:${prog(e.start, e.end)}%;--s:0`}></i></div>}
+          </div>
+        </li>
+      );
+    })}
+  </ul>
+</section>
+
+<section class="cv-sec" id={tr ? 'sertifikalar' : 'certifications'}>
+  <h2>{L.cert}</h2>
+  <div class="certs rv" style="margin-top:24px">
+    {t.certifications.map((c: any) => {
+      return (
+        <div>
+          <b>{c.name}</b>
+          {c.issuer && <span>{c.issuer}</span>}
+          {c.score && <em>{c.score}<small>/{c.max}</small></em>}
+        </div>
+      );
+    })}
+  </div>
+</section>
+
+<section class="cv-sec" id={tr ? 'yetkinlikler' : 'skills'}>
+  <h2>{L.skills}</h2>
+  <div class="skills">
+    {t.skills.map((g: any) => (
+      <div class="rv"><h3>{g.group}</h3><ul class="chips">{g.items.map((s: string) => <li>{s}</li>)}</ul></div>
+    ))}
+  </div>
+  <h3 class="sub">{L.langs}</h3>
+  <ul class="langs">
+    {t.languages.map((l: any) => (
+      <li class="rv"><div><b>{l.name}</b><span>{l.level}</span></div><div class="bar"><i data-s style={`--p:${l.pct}%;--s:0`}></i></div></li>
+    ))}
+  </ul>
+</section>
+
+<section class="cv-sec" id={tr ? 'diger' : 'more'}>
+  <h2>{L.more}</h2>
+  <div class="two">
+    <div><h3 class="sub">{L.mem}</h3><ul class="plain">{t.memberships.map((m: string) => <li>{m}</li>)}</ul></div>
+    <div><h3 class="sub">{L.vol}</h3><ul class="plain">{t.volunteering.map((m: string) => <li>{m}</li>)}</ul></div>
+  </div>
+  <h3 class="sub">{L.hon}</h3>
+  <ul class="plain">{t.honors.map((m: string) => <li>{m}</li>)}</ul>
+  <p class="muted" style="margin-top:28px">{t.references}</p>
+</section>

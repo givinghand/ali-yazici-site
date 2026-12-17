@@ -1,0 +1,25 @@
+---
+import { cv, fmtMonth, months } from '../data/site';
+const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
+const t = cv[lang];
+const country = (c: string) => (cv.countries as any)[c][lang];
+const mo = lang === 'tr' ? 'ay' : 'mo';
+---
+{t.experience.map((e: any, i: number) => (
+  <article class="job rv" id={`p-${i}`}>
+    <div class="when">
+      <b>{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</b>
+      {months(e.start, e.end)} {mo} · {country(e.country)}
+      {!e.end && <><br /><span class="now">{lang === 'tr' ? 'Devam ediyor' : 'Ongoing'}</span></>}
+    </div>
+    <div>
+      <h3>{e.role}</h3>
+      <p class="org">{e.org} <span>· {e.place}</span></p>
+      {e.project && <p class="proj">{e.project}</p>}
+      {e.kpis?.length > 0 && <div class="kpis">{e.kpis.map(([v, l]: [string, string]) => <div><b>{v}</b><span>{l}</span></div>)}</div>}
+      <p class="txt">{e.text}</p>
+      <ul class="det">{e.details.map((d: string) => <li>{d}</li>)}</ul>
+      <ul class="chips">{e.tags.map((g: string) => <li>{g}</li>)}</ul>
+    </div>
+  </article>
+))}

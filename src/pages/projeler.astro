@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import Gantt from '../components/Gantt.astro';
+import Jobs from '../components/Jobs.astro';
+import Contact from '../components/Contact.astro';
+import { cv } from '../data/site';
+const t = cv.tr;
+---
+<Base title="Projeler" description="Türkiye, Katar ve Yeni Zelanda'daki saha, kalite, teknik ofis ve ihale görevleri: proje dosyaları ve göstergeler." darkTop>
+  <section class="bp bp-grid" data-nav-dark style="margin-top:-69px;padding-top:69px">
+    <header class="phead wrap" style="padding-bottom:24px">
+      <p class="kicker">Proje dosyaları</p>
+      <h1>1 milyar doları aşan portföy.</h1>
+      <p class="lede">Yüksek yapıdan otoyola, karma kullanımdan depo raf sistemlerine: her görevin kapsamı, sorumlulukları ve sayısal sonuçları.</p>
+    </header>
+    <div class="wrap" style="padding-bottom:clamp(48px,6vw,88px)"><Gantt /></div>
+  </section>
+  <section class="band wrap">
+    <Jobs lang="tr" />
+  </section>
+  <Contact />
+</Base>

@@ -21,36 +21,122 @@ export function autoReveal() {
   document.querySelectorAll('main .btn, main .nf-links a, main .cs-nav a').forEach((b) => b.classList.add('mag'));
 }
 
-// ------------------------------------------------------------------ yazılarda yan içindekiler rayı
-export function tocDock(): Clean {
-  const hs = [...document.querySelectorAll<HTMLElement>('.prose h2[id]')];
-  if (hs.length < 3) return () => {};
-  const tr = document.documentElement.lang !== 'en';
-  const dock = document.createElement('nav');
-  dock.className = 'tocdock';
-  dock.setAttribute('aria-label', tr ? 'Bölümler' : 'Sections');
-  dock.innerHTML = `<b class="td-n">01</b><ol>${hs.map((h, i) => `<li><a href="#${h.id}" style="--i:${i}"><i></i><span>${(h.textContent || '').trim().replace(/</g, '&lt;')}</span></a></li>`).join('')}</ol>`;
-  document.body.append(dock);
-  const links = [...dock.querySelectorAll('a')], inline = [...document.querySelectorAll<HTMLAnchorElement>('.ptoc a')];
-  const n = dock.querySelector<HTMLElement>('.td-n')!;
-  const art = document.querySelector<HTMLElement>('.prose')!;
-  let raf = 0;
+// ------------------------------------------------------------------ üst menü altında takip eden içindekiler
+// Her sayfada, sayfanın bölümlerinden (ana sayfa içindekiler listesi, yazı başlıkları, araç
+// bölümleri, kartlar…) bir çubuk kurulur. Sahne/kahraman geçilince menünün altına kayarak
+// iner; ekrandaki bölüm kayan bir hapla işaretlenir, tıklanınca o bölüme kaydırır.
+type Item = { el: HTMLElement; label: string; id: string };
+const slug = (s: string) => s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48) || 'bolum';
+function sections(): Item[] {
+  const txt = (el: Element | null) => (el?.textContent || '').replace(/\s+/g, ' ').trim();
+  const ensure = (el: HTMLElement, label: string, i: number) => { if (!el.id) el.id = `b-${i + 1}-${slug(label)}`; return el.id; };
+  const fromLinks = (links: HTMLAnchorElement[]) => links.map((a) => {
+    const el = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+    const label = txt(a).replace(/^\d{2}\s*/, '');
+    return el ? { el, label, id: el.id } : null;
+  }).filter(Boolean) as Item[];
+  const fromEls = (els: HTMLElement[], lab: (el: HTMLElement) => string) => els.map((el, i) => { const label = lab(el); return { el, label, id: ensure(el, label, i) }; }).filter((x) => x.label);
+  // Ana sayfa: içindekiler listesi
+  let links = [...document.querySelectorAll<HTMLAnchorElement>('main nav.toc a[href^="#"]')];
+  if (links.length) return fromLinks(links);
+  // ASRS motoru: kendi bölüm çubuğu
+  links = [...document.querySelectorAll<HTMLAnchorElement>('main .snav a[href^="#"]')];
+  if (links.length) return fromLinks(links);
+  const prose = [...document.querySelectorAll<HTMLElement>('.prose h2')];
+  if (prose.length) return fromEls(prose, (h) => txt(h));
+  const cs = [...document.querySelectorAll<HTMLElement>('.cs-kpi, .cs-main h2')];
+  if (cs.length > 1) return fromEls(cs, (h) => (h.classList.contains('cs-kpi') ? txt(h.querySelector('.kicker')) : txt(h)));
+  const fs = [...document.querySelectorAll<HTMLElement>('main .inputs > fieldset, main .inputs > .sec')];
+  if (fs.length) {
+    const tr = document.documentElement.lang !== 'en';
+    const items = fromEls(fs, (f) => txt(f.querySelector('legend')).replace(/^\d{2}\s*/, ''));
+    const out = document.querySelector<HTMLElement>('main .out');
+    if (out) items.splice(1, 0, { el: out, label: tr ? 'Sonuç' : 'Result', id: ensure(out, 'sonuc', 99) });
+    return items;
+  }
+  const cards = [...document.querySelectorAll<HTMLElement>('main #posts > .post, main .grid3 > .tool, main #pubs > .pub')];
+  if (cards.length) return fromEls(cards, (c) => txt(c.querySelector('h3')));
+  return [];
+}
+
+export function subnav(): Clean {
+  const items = sections();
+  if (items.length < 2) return () => {};
+  const root = document.documentElement;
+  const tr = root.lang !== 'en';
+  const nav = document.querySelector<HTMLElement>('.nav');
+  const bar = document.createElement('nav');
+  bar.className = 'subnav';
+  bar.setAttribute('aria-label', tr ? 'Bu sayfada' : 'On this page');
+  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${tr ? 'İçindekiler' : 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small>${esc(it.label)}</a></li>`).join('')}</ol></div></div><span class="sn-prog" aria-hidden="true"></span>`;
+  document.body.append(bar);
+  root.classList.add('has-sub');
+  const rail = bar.querySelector<HTMLElement>('.sn-rail')!;
+  const ink = bar.querySelector<HTMLElement>('.sn-ink')!;
+  const num = bar.querySelector<HTMLElement>('.sn-n')!;
+  const links = [...bar.querySelectorAll<HTMLAnchorElement>('ol a')];
+  const ptoc = [...document.querySelectorAll<HTMLAnchorElement>('.ptoc a, main .snav a')];
+  const stage = document.querySelector<HTMLElement>('.ph, .hero, .cs-stage');
+  let cur = -1, raf = 0, shown = false, lock = 0;
+  const top = () => (nav?.getBoundingClientRect().bottom || 68);
+  const place = () => {
+    const a = links[cur]; if (!a) return;
+    // Konum ol'a göre ölçülür (li'lerin giriş dönüşümü offsetLeft'i bozabilir)
+    const ol = a.closest('ol')!, x = a.getBoundingClientRect().left - ol.getBoundingClientRect().left, w = a.getBoundingClientRect().width;
+    ink.style.cssText = `width:${w}px;transform:translateX(${x}px)`;
+    // Etkin bağlantıyı çubukta ortala
+    const target = x - rail.clientWidth / 2 + w / 2;
+    rail.scrollTo({ left: target, behavior: reduce() ? 'auto' : 'smooth' });
+  };
   const f = () => {
     raf = 0;
-    const r = art.getBoundingClientRect();
-    dock.classList.toggle('show', r.top < innerHeight * 0.4 && r.bottom > innerHeight * 0.5);
-    let cur = 0;
-    hs.forEach((h, i) => { if (h.getBoundingClientRect().top < innerHeight * 0.35) cur = i; });
-    links.forEach((a, i) => a.classList.toggle('on', i === cur));
-    inline.forEach((a) => a.classList.toggle('on', a.hash === `#${hs[cur].id}`));
-    n.textContent = String(cur + 1).padStart(2, '0');
-    const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight * 0.6)));
-    dock.style.setProperty('--p', p.toFixed(3));
+    const t = top();
+    bar.style.top = `${t - 1}px`;
+    const first = items[0].el.getBoundingClientRect().top;
+    const past = stage ? stage.getBoundingClientRect().bottom < t + 10 : first < innerHeight * 0.6;
+    const show = past && !root.classList.contains('open-menu');
+    if (show !== shown) { shown = show; bar.classList.toggle('show', show); root.classList.toggle('sub-on', show); if (show) { requestAnimationFrame(place); setTimeout(place, 700); } }
+    const line = t + bar.offsetHeight + 24;
+    // Çizgiyi geçen en alttaki satır; aynı satırdaki kartlardan ilki
+    let c = 0, best = -Infinity;
+    items.forEach((it, i) => { const y = Math.round(it.el.getBoundingClientRect().top); if (y <= line + 40 && y > best + 2) { best = y; c = i; } });
+    // Sayfa sonundaysa son bölüm
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) c = items.length - 1;
+    if (Date.now() < lock) c = cur;
+    if (c !== cur) {
+      cur = c;
+      links.forEach((a, i) => { a.classList.toggle('on', i === c); if (i === c) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      ptoc.forEach((a) => a.classList.toggle('on', a.hash === `#${items[c].id}`));
+      num.textContent = `${String(c + 1).padStart(2, '0')}/${String(items.length).padStart(2, '0')}`;
+      num.classList.remove('flip'); void num.offsetWidth; num.classList.add('flip');
+      place();
+    }
+    const h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.setProperty('--p', (h > 0 ? scrollY / h : 0).toFixed(4));
   };
   const on = () => { if (!raf) raf = requestAnimationFrame(f); };
+  const click = (e: Event) => {
+    const a = (e.target as Element).closest<HTMLAnchorElement>('ol a');
+    if (!a) return;
+    e.preventDefault();
+    const i = links.indexOf(a), el = items[i].el;
+    // Giriş animasyonunun kaydırmasını (transform) hesaba katmadan gerçek konum
+    let y = -top() - bar.offsetHeight - 18;
+    for (let n: HTMLElement | null = el; n; n = n.offsetParent as HTMLElement | null) y += n.offsetTop;
+    cur = i; lock = Date.now() + 900;
+    links.forEach((l, j) => l.classList.toggle('on', j === i));
+    num.textContent = `${String(i + 1).padStart(2, '0')}/${String(items.length).padStart(2, '0')}`;
+    place();
+    scrollTo({ top: y, behavior: reduce() ? 'auto' : 'smooth' });
+    history.replaceState(history.state, '', `#${items[i].id}`);
+  };
+  bar.addEventListener('click', click);
   f();
   addEventListener('scroll', on, { passive: true });
-  return () => { removeEventListener('scroll', on); dock.remove(); };
+  const rs = () => { on(); place(); };
+  addEventListener('resize', rs);
+  return () => { removeEventListener('scroll', on); removeEventListener('resize', rs); bar.remove(); root.classList.remove('has-sub', 'sub-on'); };
 }
 
 // ------------------------------------------------------------------ filtrelerde kayan seçim hapı
@@ -65,8 +151,24 @@ export function filterInk(): Clean {
       if (!b) return;
       ink!.style.cssText = `width:${b.offsetWidth}px;height:${b.offsetHeight}px;transform:translate(${b.offsetLeft}px,${b.offsetTop}px)`;
     };
+    // Kaç kartın göründüğünü yaz: süzmenin çalıştığı her an belli olsun
+    const target0 = document.querySelector(bar.dataset.for || '');
+    let cnt = bar.querySelector<HTMLElement>('.f-count');
+    if (!cnt) { cnt = document.createElement('span'); cnt.className = 'f-count'; cnt.setAttribute('aria-live', 'polite'); bar.append(cnt); }
+    const count = () => {
+      const all = target0?.querySelectorAll('[data-cat]').length || 0;
+      const n = target0?.querySelectorAll('[data-cat]:not([hidden])').length || 0;
+      const en = document.documentElement.lang === 'en';
+      cnt!.textContent = n === all ? (en ? `${all} items` : `${all} kayıt`) : (en ? `${n} / ${all} shown` : `${n} / ${all} gösteriliyor`);
+      cnt!.classList.remove('flip'); void cnt!.offsetWidth; cnt!.classList.add('flip');
+    };
+    count();
+    const inp = document.querySelector<HTMLInputElement>(`[data-search="${bar.dataset.for}"]`);
+    inp?.addEventListener('input', count);
+    offs.push(() => inp?.removeEventListener('input', count));
     const click = (e: Event) => {
       if (!(e.target as Element).closest('button')) return;
+      count();
       requestAnimationFrame(place);
       // Görünen kartlar sırayla yeniden gelsin
       if (reduce()) return;

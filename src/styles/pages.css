@@ -100,21 +100,44 @@ main .ptoc a { background: none; }
 .ptoc a:hover, .ptoc a.on { background: color-mix(in srgb, var(--acc) 10%, transparent); color: var(--acc-ink); padding-left: 16px }
 .ptoc a:hover::after, .ptoc a.on::after { opacity: 1; transform: none }
 
-/* Yan bölüm rayı (pagefx.ts → tocDock) */
-.tocdock { position: fixed; right: 22px; top: 50%; z-index: 50; translate: 0 -50%; display: grid; justify-items: end; gap: 10px; opacity: 0; transform: translateX(20px); pointer-events: none; transition: opacity .5s, transform .6s var(--ease) }
-.tocdock.show { opacity: 1; transform: none; pointer-events: auto }
-.tocdock .td-n { font: 800 26px/1 var(--display); color: var(--acc-ink); font-stretch: 115% }
-.tocdock ol { list-style: none; margin: 0; padding: 0 0 0 0; display: grid; gap: 4px; position: relative }
-.tocdock ol::before { content: ''; position: absolute; right: -10px; top: 0; bottom: 0; width: 2px; background: var(--rule); border-radius: 2px }
-.tocdock ol::after { content: ''; position: absolute; right: -10px; top: 0; bottom: 0; width: 2px; background: linear-gradient(var(--acc), var(--num)); transform-origin: top; transform: scaleY(var(--p, 0)); border-radius: 2px }
-.tocdock a { display: flex; align-items: center; justify-content: flex-end; gap: 10px; height: 22px; text-decoration: none; color: var(--ink-2) }
-.tocdock a i { display: block; width: 14px; height: 2px; background: currentColor; border-radius: 2px; transition: width .45s var(--ease), background .3s }
-.tocdock a span { order: -1; max-width: 240px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 13.5px; font-weight: 600; padding: 4px 10px; border-radius: 8px; background: var(--paper); border: 1px solid var(--rule); box-shadow: 0 10px 24px -16px rgba(0, 0, 0, .45); opacity: 0; transform: translateX(10px); transition: opacity .3s, transform .4s var(--ease) }
-.tocdock a:hover span, .tocdock:hover a.on span { opacity: 1; transform: none }
-.tocdock a:hover i { width: 28px; background: var(--ink) }
-.tocdock a.on { color: var(--acc-ink) }
-.tocdock a.on i { width: 34px; background: var(--acc) }
-@media (max-width: 1260px) { .tocdock { display: none } }
+/* Üst menü altında takip eden içindekiler (pagefx.ts → subnav) */
+.subnav { position: fixed; left: 0; right: 0; top: 68px; z-index: 49; background: color-mix(in srgb, var(--nav-bg) 88%, transparent); backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3); border-bottom: 1px solid var(--rule); box-shadow: 0 14px 30px -26px rgba(0, 0, 0, .55);
+  transform: translateY(-110%); opacity: 0; visibility: hidden; transition: transform .55s var(--ease), opacity .35s, visibility 0s .55s }
+.subnav.show { transform: none; opacity: 1; visibility: visible; transition: transform .55s var(--ease), opacity .35s, visibility 0s }
+.sn-in { max-width: var(--max); margin-inline: auto; padding-inline: var(--gut); display: flex; align-items: center; gap: 18px; min-height: 52px }
+.sn-k { flex: none; display: inline-flex; align-items: center; gap: 10px; font: 500 12.5px/1 var(--mono); color: var(--acc-ink); text-transform: uppercase; letter-spacing: .06em }
+.sn-k i { width: 8px; height: 8px; border-radius: 50%; background: var(--acc); animation: ping 2s infinite }
+.sn-n { display: inline-block; font-weight: 600; color: var(--num); padding-left: 10px; border-left: 1px solid var(--rule); min-width: 4.6em }
+.sn-n.flip { animation: sn-flip .45s var(--ease) }
+.sn-rail { position: relative; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; -webkit-mask: linear-gradient(90deg, transparent, #000 18px, #000 calc(100% - 28px), transparent); mask: linear-gradient(90deg, transparent, #000 18px, #000 calc(100% - 28px), transparent) }
+.sn-rail::-webkit-scrollbar { display: none }
+.sn-rail ol { position: relative; z-index: 1; display: flex; gap: 4px; list-style: none; margin: 0; padding: 8px 18px 8px 8px; width: max-content }
+.sn-rail li { opacity: 0; transform: translateY(-8px) }
+.subnav.show .sn-rail li { opacity: 1; transform: none; transition: opacity .45s, transform .55s var(--ease); transition-delay: calc(.12s + var(--i) * 35ms) }
+.sn-rail a { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 999px; text-decoration: none; white-space: nowrap; font-size: 14px; font-weight: 500; color: var(--ink-2); transition: color .35s, transform .35s var(--ease) }
+.sn-rail a small { font: 500 11px var(--mono); color: var(--acc-ink); transition: color .35s }
+.sn-rail a:hover { color: var(--ink); transform: translateY(-1px) }
+.sn-rail a.on { color: var(--paper) }
+.sn-rail a.on small { color: var(--acc-bp) }
+.sn-ink { position: absolute; z-index: 0; left: 0; top: 8px; height: 36px; border-radius: 999px; background: var(--ink); box-shadow: 0 8px 20px -10px rgba(0, 0, 0, .5); transition: transform .55s var(--ease), width .55s var(--ease) }
+.sn-prog { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: linear-gradient(90deg, var(--acc), var(--num)); transform-origin: left; transform: scaleX(var(--p, 0)) }
+@keyframes sn-flip { from { opacity: 0; transform: translateY(-60%) } }
+html.has-sub { scroll-padding-top: 140px }
+html.open-menu .subnav { transform: translateY(-110%); opacity: 0 }
+/* Başlık şeridi gelince yapışkan öğeler aşağı kayar */
+html.sub-on main .out { top: 146px !important }
+html.sub-on .cs-side, html.sub-on .cv-side { top: 148px }
+html.sub-on .tl-years { top: 156px }
+html.has-sub main .engine .snav { display: none }
+@media (max-width: 700px) {
+  .sn-k { font-size: 0; gap: 0 } .sn-k i { display: none }
+  .sn-n { font-size: 12px; border-left: 0; padding-left: 0; min-width: 0 }
+  .sn-in { gap: 10px; min-height: 48px }
+  .sn-rail a { min-height: 32px; font-size: 13.5px; padding: 0 12px }
+  .sn-ink { top: 8px; height: 32px }
+}
+@media (max-width: 1000px) { html.sub-on main .out { top: auto !important } }
+@media print { .subnav { display: none !important } }
 
 /* Okuma ilerlemesi */
 .prog { height: 3px; background: linear-gradient(90deg, var(--acc), var(--acc-bp) 60%, var(--num)); box-shadow: 0 0 14px color-mix(in srgb, var(--acc) 70%, transparent) }
@@ -137,6 +160,8 @@ footer.article .more:hover { color: var(--acc-ink) }
 
 /* Filtreler: kayan seçim hapı (pagefx.ts → filterInk) */
 [data-cat][hidden] { display: none !important }
+.f-count { align-self: center; margin-left: auto; font: 500 12.5px var(--mono); color: var(--ink-2); padding-left: 8px }
+.f-count.flip { animation: sn-flip .45s var(--ease) }
 .filters { position: relative; isolation: isolate }
 .filters .f-ink { position: absolute; left: 0; top: 0; z-index: -1; border-radius: 999px; background: var(--ink); transition: transform .55s var(--ease), width .55s var(--ease), height .3s; pointer-events: none }
 .filters.has-ink button[aria-pressed=true] { background: transparent; color: var(--paper) }
@@ -229,6 +254,6 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 .ptoc.glow, .cs-ref.glow, .empty.glow { position: relative }
 
 @media (prefers-reduced-motion: reduce) {
-  .ph::after, .empty::after, main .out .total::after, .tool .st::after { animation: none !important }
+  .sn-k i, .ph::after, .empty::after, main .out .total::after, .tool .st::after { animation: none !important }
 }
 @media print { .ph { background: none !important; color: #000; margin: 0; min-height: 0 } .ph-cv, .ph-foot, .tocdock { display: none !important } .ph .phead h1, .ph .phead p.lede { color: #000; text-shadow: none } }

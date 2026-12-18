@@ -228,3 +228,30 @@ export function liveOut(): Clean {
   });
   return () => offs.forEach((o) => o());
 }
+
+// ------------------------------------------------------------------ geniş tablolar
+// Ekrana sığmayan yazı tablolarına kaydırma ipucu eklenir; kenara gelince ipucu söner.
+export function wideTables(): Clean {
+  const offs: Clean[] = [];
+  const en = document.documentElement.lang === 'en';
+  document.querySelectorAll<HTMLElement>('.prose table').forEach((tb) => {
+    const check = () => {
+      const wide = tb.scrollWidth > tb.clientWidth + 2;
+      tb.classList.toggle('wide', wide);
+      tb.classList.toggle('at-end', tb.scrollLeft + tb.clientWidth >= tb.scrollWidth - 2);
+      let hint = tb.previousElementSibling as HTMLElement | null;
+      if (wide && !hint?.classList.contains('tb-hint')) {
+        hint = document.createElement('p');
+        hint.className = 'tb-hint';
+        hint.setAttribute('aria-hidden', 'true');
+        hint.textContent = en ? 'Swipe the table sideways →' : 'Tabloyu yana kaydırın →';
+        tb.before(hint);
+      } else if (!wide && hint?.classList.contains('tb-hint')) hint.remove();
+    };
+    check();
+    tb.addEventListener('scroll', check, { passive: true });
+    addEventListener('resize', check);
+    offs.push(() => { tb.removeEventListener('scroll', check); removeEventListener('resize', check); });
+  });
+  return () => offs.forEach((f) => f());
+}

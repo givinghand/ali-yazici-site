@@ -27,8 +27,8 @@ const scaleTxt = tr ? String(scale.value).replace('.', ',') : String(scale.value
 const big = tr ? ['700K €', `${scaleTxt} mlr €`, 'AB + Afrika', '84'] : ['€700K', `€${scaleTxt}B`, 'EU + Africa', '84'];
 const skills = t.skills.flatMap((g: any) => g.items);
 const sectors = tr
-  ? ['Yüksek katlı konut', 'Otomatik depo (ASRS)', 'Altyapı', 'Endüstriyel tesis', 'Hakediş', 'Fiyat farkı', 'Nakit akışı', 'Primavera P6', 'Keşif ve metraj', 'İSG', 'Kalite kontrol']
-  : ['High-rise housing', 'Automated warehouse (ASRS)', 'Infrastructure', 'Industrial facility', 'Progress payments', 'Price escalation', 'Cash flow', 'Primavera P6', 'Estimating and take-off', 'HSE', 'Quality control'];
+  ? ['Yüksek katlı konut', 'Otomatik depo (ASRS)', 'Altyapı', 'Endüstriyel tesis', 'Hakediş', 'Fiyat farkı', 'Nakit akışı', 'Primavera P6', 'Keşif ve metraj', 'Değer mühendisliği', 'Kalite kontrol']
+  : ['High-rise housing', 'Automated warehouse (ASRS)', 'Infrastructure', 'Industrial facility', 'Progress payments', 'Price escalation', 'Cash flow', 'Primavera P6', 'Estimating and take-off', 'Value engineering', 'Quality control'];
 const id = tr
   ? { ozet: 'ozet', yak: 'yaklasim', pro: 'projeler', fir: 'firmalar', edu: 'egitim', cert: 'sertifikalar', sk: 'yetkinlikler', more: 'diger', ref: 'referanslar', tools: 'araclar', posts: 'yazilar', contact: 'contact' }
   : { ozet: 'summary', yak: 'approach', pro: 'projects', fir: 'companies', edu: 'education', cert: 'certifications', sk: 'skills', more: 'more', ref: 'references', tools: 'tools', posts: 'posts', contact: 'contact' };

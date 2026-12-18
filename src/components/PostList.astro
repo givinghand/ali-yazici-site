@@ -17,7 +17,7 @@ const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${id.slice(3)}`)
   <header class="phead wrap">
     <p class="kicker">Blog</p>
     <h1>{T('Yazılar.', 'Posts.')}</h1>
-    <p class="lede">{T('Saha notları, maliyet ve planlama analizleri, kalite ve İSG üzerine deneyimler. Yeni yazılar ', 'Site notes, cost and planning analysis, and experience on quality and HSE. New posts can be followed via ')}<a class="link" href={tr ? '/rss.xml' : '/en/rss.xml'}>RSS</a>{T(' ile takip edilebilir.', '.')}</p>
+    <p class="lede">{T('Saha notları; maliyet, hakediş ve planlama analizleri; teknik ofis ve kalite üzerine deneyimler. Yeni yazılar ', 'Site notes; cost, progress payment and planning analysis; experience from the technical office and quality control. New posts can be followed via ')}<a class="link" href={tr ? '/rss.xml' : '/en/rss.xml'}>RSS</a>{T(' ile takip edilebilir.', '.')}</p>
   </header>
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">

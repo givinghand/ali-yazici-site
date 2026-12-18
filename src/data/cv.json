@@ -83,13 +83,13 @@
           "Depo raf sistemleri",
           "Saha operasyonları",
           "Ekip koordinasyonu",
-          "İSG"
+          "Maliyet kontrolü"
         ],
         "country": "TR",
         "fn": "site",
         "domains": [
           "site",
-          "hse",
+          "cost",
           "planning"
         ],
         "scene": "racks",
@@ -193,7 +193,7 @@
         "fn": "site",
         "domains": [
           "site",
-          "hse",
+          "cost",
           "planning",
           "quality"
         ],
@@ -228,10 +228,10 @@
           "Mimari ve iç mimari tasarım ekipleriyle detay ve malzeme onaylarının koordinasyonu; yapı denetim, belediye ve altyapı kurumlarıyla resmî süreçler."
         ],
         "case": {
-          "challenge": "Dünya Bankası kriterlerinde yürütülen, 28 konut ve 7 ticari birimli karma kullanım projesinde kaba ve ince imalatlar aynı anda ilerliyordu. 5 mühendis ve 60+ saha personeliyle hem programı tutturmak hem de Dünya Bankası raporlama ve İSG beklentilerini karşılamak gerekiyordu.",
-          "approach": "İş programını Primavera P6'da güncel tuttum ve kritik hattı haftalık izledim; gecikme riski görülen kalemlere ekip ve ekipmanı önceden kaydırdım. Taşeron imalatlarını kabul ve kalite kontrolleriyle kapattım, yapı denetim ve yerel kurumlarla resmî süreçleri programın önünde yürüttüm. İSG'yi raporlama formatının değil günlük planın parçası yaptım.",
-          "result": "Kritik hat işleri plandan 2 hafta önce tamamlandı ve proje sıfır iş kazasıyla yürüdü. İlerleme, İSG ve çevre raporları Dünya Bankası formatlarında düzenli teslim edildi.",
-          "lesson": "Kritik hattı korumanın yolu, kaynağı gecikme ortaya çıktıktan sonra değil, risk görüldüğü hafta kaydırmak. Güvenlik de aynı mantıkla planın başında konuşulunca kendiliğinden işliyor."
+          "challenge": "7 bloklu, 400 milyon USD yatırım bedelli Folkart Mona Mavişehir'de kaba ve ince imalatlar aynı anda ilerliyordu. 5 mühendis ve 60+ saha personeliyle programı tutturmak, taşeron metraj ve hakedişlerini kontrol altında tutmak ve Dünya Bankası raporlama beklentilerini karşılamak gerekiyordu.",
+          "approach": "İş programını Primavera P6'da güncel tuttum ve kritik hattı haftalık izledim; gecikme riski görülen kalemlere ekip ve ekipmanı önceden kaydırdım. Taşeron imalatlarını kabul ve kalite kontrolleriyle kapattım, yapı denetim ve yerel kurumlarla resmî süreçleri programın önünde yürüttüm. Taşeron metraj ve hakediş uyuşmazlıklarını hakediş masasına gelmeden sahada çözdüm.",
+          "result": "Blok bazlı iş programı malzeme tedariki ve taşeron mobilizasyonuna bağlandı; bloklar birbirini beklemeden ilerledi. İlerleme, kalite ve çevre raporları Dünya Bankası formatlarında düzenli teslim edildi.",
+          "lesson": "Kritik hattı korumanın yolu, kaynağı gecikme ortaya çıktıktan sonra değil, risk görüldüğü hafta kaydırmak. Metraj uyuşmazlığı da aynı mantıkla sahada, hakediş masasına gelmeden çözülünce maliyet kontrolde kalıyor."
         },
         "team": 65,
         "sources": [
@@ -253,7 +253,7 @@
         "role": "Şantiye Şefi",
         "start": "2024-05",
         "end": "2025-04",
-        "text": "Yeni Zelanda yapı yönetmeliklerine ve uluslararası İSG standartlarına uygun lüks konut projesinin saha operasyonları. Yerel ve yabancı ekipler arasında BIM ve Procore üzerinden teknik koordinasyon; metraj, bütçe ve tedarik süreçlerini ERP ile kontrol ederek malzeme israfını en aza indirdi.",
+        "text": "Yeni Zelanda yapı yönetmeliklerine ve uluslararası standartlara uygun lüks konut projesinin saha operasyonları. Yerel ve yabancı ekipler arasında BIM ve Procore üzerinden teknik koordinasyon; metraj, bütçe ve tedarik süreçlerini ERP ile kontrol ederek malzeme israfını en aza indirdi.",
         "tags": [
           "NZ Building Code",
           "BIM",
@@ -264,7 +264,6 @@
         "fn": "site",
         "domains": [
           "site",
-          "hse",
           "digital",
           "cost"
         ],
@@ -378,7 +377,7 @@
         "role": "Saha Mühendisi",
         "start": "2022-05",
         "end": "2023-04",
-        "text": "7,6 milyar QAR (≈1,95 milyar EUR) bedelli, 34 km'lik Al Khor Otoyolu projesinde saha imalatlarını ve kalite denetimlerini yürüttü. Ağır iş makinesi, asfalt ve toprak işleri ekiplerini koordine etti; imalatların FIDIC şartnamelerine tam uyumunu sağladı, kök neden analizi ve DÖF süreçlerini kalite sistemine entegre etti. Denetimindeki sahalarda 500.000+ adam-saat kayıp günlü kaza olmadan tamamlandı.",
+        "text": "7,6 milyar QAR (≈1,95 milyar EUR) bedelli, 34 km'lik Al Khor Otoyolu projesinde saha imalatlarını ve kalite denetimlerini yürüttü. Ağır iş makinesi, asfalt ve toprak işleri ekiplerini koordine etti; imalatların FIDIC şartnamelerine tam uyumunu sağladı, kök neden analizi ve DÖF süreçlerini kalite sistemine entegre etti.",
         "tags": [
           "Otoyol",
           "FIDIC",
@@ -389,8 +388,7 @@
         "fn": "site",
         "domains": [
           "site",
-          "quality",
-          "hse"
+          "quality"
         ],
         "scene": "highway",
         "coord": "25.29°N 51.53°E",
@@ -424,8 +422,8 @@
         "case": {
           "challenge": "7,6 milyar QAR (≈1,95 milyar EUR) bedelli, 34 km'lik Al Khor Otoyolu projesinde toprak işleri, alt temel, asfalt ve sanat yapıları; ağır iş makineleri ve çok uluslu ekiplerle, Körfez iklim koşullarında yürüyordu. Danışman, imalatların FIDIC ve proje şartnamelerine tam uyumunu bekliyordu.",
           "approach": "Ağır iş makinesi ve ekip planını günlük imalat miktarlarına göre kurdum; test, numune ve muayeneleri imalat sırasına bağlayarak kabulleri bekletmeden aldım. Her uygunsuzluk için kök neden analizi yaptım ve düzeltici-önleyici faaliyetleri (DÖF) kalite sistemine işleyerek kapanana kadar takip ettim.",
-          "result": "Denetimimdeki sahalarda 500.000+ adam-saat kayıp günlü iş kazası olmadan tamamlandı; imalatlar FIDIC şartnamelerine %100 uyumla kabul edildi. Kök neden analizi ve DÖF süreçleri kalite sisteminin kalıcı parçası oldu.",
-          "lesson": "Ağır işlerde kalite ve güvenlik aynı disiplinden besleniyor: tekrar eden bir hatayı kök nedenine kadar izlemek, hem yeniden işi hem de riski azaltıyor."
+          "result": "İmalatlar FIDIC şartnamelerine %100 uyumla kabul edildi; testlerin imalat sırasına bağlanmasıyla kabuller üretimi bekletmedi. Kök neden analizi ve DÖF süreçleri kalite sisteminin kalıcı parçası oldu.",
+          "lesson": "Ağır işlerde tekrar eden bir hatayı kök nedenine kadar izlemek, yeniden işi ve onun maliyetini birlikte azaltıyor."
         },
         "team": null,
         "sources": [
@@ -574,7 +572,7 @@
           "Şantiye şefliği",
           "Depo raf sistemleri",
           "Taşeron yönetimi",
-          "İSG",
+          "Değer mühendisliği",
           "Risk analizi",
           "Lojistik ve saha koordinasyonu"
         ]
@@ -830,13 +828,13 @@
           "Warehouse racking",
           "Site operations",
           "Crew coordination",
-          "HSE"
+          "Cost control"
         ],
         "country": "TR",
         "fn": "site",
         "domains": [
           "site",
-          "hse",
+          "cost",
           "planning"
         ],
         "scene": "racks",
@@ -940,7 +938,7 @@
         "fn": "site",
         "domains": [
           "site",
-          "hse",
+          "cost",
           "planning",
           "quality"
         ],
@@ -975,10 +973,10 @@
           "Coordinated detail and material approvals with the architecture and interior design teams; statutory processes with building inspection, the municipality and utilities."
         ],
         "case": {
-          "challenge": "On a mixed-use scheme of 28 homes and 7 commercial units delivered to World Bank criteria, structural and finishing works ran at the same time. With 5 engineers and 60+ site staff, the programme had to hold while meeting World Bank reporting and HSE expectations.",
-          "approach": "I kept the programme current in Primavera P6 and tracked the critical path weekly, moving crews and equipment to at-risk activities before delays showed. Subcontractor works were closed out through inspection and quality checks, and permits with the building inspector and local authorities were run ahead of the programme. HSE was built into the daily plan, not just the report format.",
-          "result": "Critical-path works finished 2 weeks ahead of plan with zero accidents. Progress, HSE and environmental reports were delivered on schedule in World Bank formats.",
-          "lesson": "You protect the critical path by moving resources in the week a risk appears, not after the delay is visible. Safety works the same way when it is discussed at the start of the plan."
+          "challenge": "On Folkart Mona Mavişehir, a 7-block development with a USD 400 million investment value, structural and finishing works ran at the same time. With 5 engineers and 60+ site staff, the programme had to hold, subcontractor quantities and payments had to stay under control, and World Bank reporting expectations had to be met.",
+          "approach": "I kept the programme current in Primavera P6 and tracked the critical path weekly, moving crews and equipment to at-risk activities before delays showed. Subcontractor works were closed out through inspection and quality checks, and permits with the building inspector and local authorities were run ahead of the programme. Subcontractor quantity and payment disputes were settled on site before they reached the payment desk.",
+          "result": "The block-by-block programme was tied to material procurement and subcontractor mobilisation, so blocks progressed without waiting on each other. Progress, quality and environmental reports were delivered on schedule in World Bank formats.",
+          "lesson": "You protect the critical path by moving resources in the week a risk appears, not after the delay is visible. Quantity disputes work the same way: settled on site before the payment desk, they keep cost under control."
         },
         "team": 65,
         "sources": [
@@ -1000,7 +998,7 @@
         "role": "Site Manager",
         "start": "2024-05",
         "end": "2025-04",
-        "text": "Site operations for a luxury residential project built to New Zealand Building Code and international HSE standards. Technical coordination between local and international crews via BIM and Procore; quantities, budget and procurement controlled through ERP to minimise material waste.",
+        "text": "Site operations for a luxury residential project built to New Zealand Building Code and international standards. Technical coordination between local and international crews via BIM and Procore; quantities, budget and procurement controlled through ERP to minimise material waste.",
         "tags": [
           "NZ Building Code",
           "BIM",
@@ -1011,7 +1009,6 @@
         "fn": "site",
         "domains": [
           "site",
-          "hse",
           "digital",
           "cost"
         ],
@@ -1125,7 +1122,7 @@
         "role": "Site Engineer",
         "start": "2022-05",
         "end": "2023-04",
-        "text": "Ran site works and quality inspections on the 34 km Al Khor Expressway, a QAR 7.6 billion (≈EUR 1.95 billion) contract. Coordinated heavy plant, asphalt and earthworks crews; ensured full compliance with FIDIC specifications and built root-cause analysis and CAPA into the quality system. Sites under supervision logged 500,000+ man-hours without a lost-time incident.",
+        "text": "Ran site works and quality inspections on the 34 km Al Khor Expressway, a QAR 7.6 billion (≈EUR 1.95 billion) contract. Coordinated heavy plant, asphalt and earthworks crews; ensured full compliance with FIDIC specifications and built root-cause analysis and CAPA into the quality system.",
         "tags": [
           "Highway",
           "FIDIC",
@@ -1136,8 +1133,7 @@
         "fn": "site",
         "domains": [
           "site",
-          "quality",
-          "hse"
+          "quality"
         ],
         "scene": "highway",
         "coord": "25.29°N 51.53°E",
@@ -1171,8 +1167,8 @@
         "case": {
           "challenge": "On the 34 km Al Khor Expressway, a QAR 7.6B (≈EUR 1.95B) contract, earthworks, sub-base, asphalt and structures ran with heavy plant and multinational crews in Gulf conditions. The consultant expected full compliance with FIDIC and project specifications.",
           "approach": "I built the plant and crew plan around daily production quantities and linked testing, sampling and inspections to the work sequence so approvals never held up production. Every non-conformance got a root-cause analysis, and corrective and preventive actions were logged in the quality system and tracked to closure.",
-          "result": "Sites under my supervision completed 500,000+ man-hours with zero lost-time incidents, and works were accepted with 100% FIDIC compliance. Root-cause analysis and CAPA became a permanent part of the quality system.",
-          "lesson": "On heavy civil works, quality and safety feed on the same discipline: tracing a repeated defect back to its root cause cuts both rework and risk."
+          "result": "Works were accepted with 100% FIDIC compliance, and linking tests to the work sequence meant approvals never held up production. Root-cause analysis and CAPA became a permanent part of the quality system.",
+          "lesson": "On heavy civil works, tracing a repeated defect back to its root cause cuts rework and the cost that comes with it."
         },
         "team": null,
         "sources": [
@@ -1321,7 +1317,7 @@
           "Site management",
           "Warehouse racking systems",
           "Subcontractor management",
-          "HSE",
+          "Value engineering",
           "Risk analysis",
           "Logistics & site coordination"
         ]

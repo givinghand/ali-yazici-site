@@ -10,12 +10,14 @@ const BASE = process.env.BASE_PATH || '/';
 const GC = (process.env.GOATCOUNTER || '').trim().toLowerCase();
 if (GC && !/^[a-z0-9-]{2,40}$/.test(GC)) throw new Error('GOATCOUNTER geçersiz: yalnızca hesap kodu girin');
 const GC_HOST = GC ? `https://${GC}.goatcounter.com` : '';
+// Yalnızca yönlendirme yapan (noindex) sayfalar site haritasına girmez
+const REDIRECTS = ['/hakkimda/', '/projeler/'];
 
 export default defineConfig({
   site: SITE,
   base: BASE,
   trailingSlash: 'ignore',
-  integrations: [sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') })],
+  integrations: [sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)) })],
   vite: { define: { 'import.meta.env.PUBLIC_GOATCOUNTER': JSON.stringify(GC) } },
   markdown: { shikiConfig: { theme: 'github-dark-dimmed' } },
   security: {

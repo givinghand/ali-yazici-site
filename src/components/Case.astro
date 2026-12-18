@@ -20,6 +20,8 @@ const B = import.meta.env.BASE_URL.replace(/\/$/, '');
 const logo = ['svg', 'png', 'webp'].map((x) => `public/logos/${s}.${x}`).find((f) => fs.existsSync(f))?.replace('public', B);
 const ref = (t.references as any[]).find((r) => r.org.split(' ')[0] === e.org.split(' ')[0]);
 const dom = (t.domains as any);
+// Alan ve etiketler tek listede, tekrarsız (ör. "İhale" iki kez görünmesin)
+const chips = [...e.domains.map((d: string) => dom[d]), ...e.tags].filter((g: string, i: number, a: string[]) => g && a.findIndex((x) => x.toLocaleLowerCase(lang) === g.toLocaleLowerCase(lang)) === i);
 const L = tr
   ? { kicker: 'Proje dosyası', ctx: 'Bağlam', role: 'Rol ve kapsam', resp: 'Sorumluluklar ve yöntem', kpi: 'Göstergeler', areas: 'Uzmanlık alanları', ch: 'Zorluk', ap: 'Yaklaşım', rs: 'Sonuç', ls: 'Öğrenilen', rel: 'İlgili araçlar ve yazılar', refT: 'Referans', back: 'Tüm projeler', prev: 'Önceki', next: 'Sonraki', mo: 'ay', now: 'Devam ediyor' }
   : { kicker: 'Case file', ctx: 'Context', role: 'Role & scope', resp: 'Responsibilities & method', kpi: 'Key figures', areas: 'Areas of expertise', ch: 'Challenge', ap: 'Approach', rs: 'Result', ls: 'Lesson', rel: 'Related tools & articles', refT: 'Reference', back: 'All projects', prev: 'Previous', next: 'Next', mo: 'mo', now: 'Ongoing' };
@@ -75,8 +77,7 @@ const title = `${e.project || e.org}`;
     <div class="cs-grid">
       <aside class="cs-side">
         <h2 class="sub">{L.areas}</h2>
-        <ul class="chips">{e.domains.map((d: string) => <li>{dom[d]}</li>)}</ul>
-        <ul class="chips">{e.tags.map((g: string) => <li>{g}</li>)}</ul>
+        <ul class="chips">{chips.map((g: string) => <li>{g}</li>)}</ul>
         <p class="cs-coord num">{e.coord === 'TR' ? country('TR') : e.coord} · {country(e.country)}</p>
       </aside>
       <div class="cs-main">

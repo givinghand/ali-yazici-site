@@ -30,7 +30,7 @@ const [by, bm] = BAZ.split('-').map(Number);
 const bazAd = new Date(Date.UTC(by, bm - 1, 1)).toLocaleDateString(lang === 'en' ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 const kdvOpts = LISTS.kdv as [string, number][];
 ---
-<Base lang={lang} title={T('Kaba yapı maliyet motoru', 'Structural frame cost engine')} description={T('Alan, kat ve yapı tipinden beton, donatı ve kalıp metrajı ile kaba yapı maliyetini kalem kalem hesaplayan araç; birim fiyatlar endekslerle otomatik güncellenir.', 'Derives concrete, rebar and formwork quantities from area, storeys and building type and prices the structural frame item by item; unit prices update automatically with indices.')} darkTop>
+<Base lang={lang} title={T('Kaba inşaat maliyeti hesaplama (beton, demir, kalıp)', 'Structural frame cost calculator')} description={T('Alan, kat ve yapı tipinden beton, demir ve kalıp metrajını çıkarır; kaba inşaat maliyetini endekslerle güncel birim fiyatlarla kalem kalem hesaplar.', 'Derives concrete, rebar and formwork quantities from area, storeys and building type and prices the structural frame item by item with index-updated unit prices.')} darkTop>
   <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-203'], [T('Tür', 'Type'), 'Beta'], [T('Veri', 'Data'), 'TCMB · TÜİK'], [T('Çalışır', 'Runs'), T('Tarayıcıda', 'In browser')], [T('Gönderim', 'Uploads'), T('Yok', 'None')], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a> · Beta</p>

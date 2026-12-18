@@ -183,7 +183,7 @@
 .stage h2 span { --k: clamp(0, calc(var(--p) * 4 - var(--i) - .3), 1); display: block; padding-bottom: .06em; opacity: calc(.1 + var(--k) * .9); transform: translateY(calc((1 - var(--k)) * 30px)) scale(calc(.94 + var(--k) * .06)); filter: blur(calc((1 - var(--k)) * 6px)); color: var(--ink) }
 .stage h2 span:last-child { background: linear-gradient(90deg, var(--acc-ink), var(--num)); -webkit-background-clip: text; background-clip: text; color: transparent }
 .stage-orb { position: absolute; left: 50%; top: 50%; width: min(92vw, 920px); aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 26%, transparent), color-mix(in srgb, var(--num) 8%, transparent) 45%, transparent 66%); transform: scale(calc(.35 + var(--p) * .85)); opacity: calc(.15 + var(--p) * .85); pointer-events: none; z-index: -1 }
-@media (max-width: 700px) { .stage { height: 200vh } }
+@media (max-width: 700px) { .stage { height: 160vh } }
 
 /* ── Yaklaşım: düz sütunlar yerine cam kartlar ─────────── */
 .disc { gap: 16px; border-top: 0 }
@@ -217,10 +217,13 @@
 .contact li:hover { padding-left: 8px }
 
 @media (prefers-reduced-motion: reduce) {
-  .stage { height: auto } .stage-in { position: static; height: auto; padding: clamp(80px, 12vw, 160px) 20px }
+  .stage { height: auto } .stage-in { position: relative; height: auto; padding: clamp(80px, 12vw, 160px) 20px }
   .stage h2 span { filter: none; transform: none; opacity: 1 }
   .contact::before, .contact::after, .contact h2 { animation: none }
 }
 @media print { .stage { display: none } .contact::before, .contact::after { display: none } }
 @media (min-width: 561px) and (max-width: 1180px) { .disc { grid-template-columns: 1fr 1fr } }
 .disc h3 { overflow-wrap: break-word; hyphens: auto }
+
+/* Mobilde deneyim göstergeleri 2×2 dizilir; kart boyu kısalır */
+@media (max-width: 560px) { .tl-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px } .tl-kpis div { padding: 12px 12px 10px } .tl-kpis b { font-size: 18px } .tl-kpis span { font-size: 12px } }

@@ -1,24 +1,18 @@
-# PDF'e başlık, yazar, konu ve anahtar kelime bilgisi yazar. Kullanım: python3 -I scripts/pdf-meta.py dosya.pdf tr|en
+# PDF'e başlık, yazar, konu, anahtar kelime ve dil bilgisi yazar.
+# Kullanım: make-pdf.mjs içinden; bilgiler CV sayfasındaki <meta name="x-pdf"> alanından JSON olarak stdin'e gelir.
 import json, sys
 from pypdf import PdfReader, PdfWriter
-path, lang = sys.argv[1], sys.argv[2]
-cv = json.load(open('src/data/cv.json', encoding='utf-8'))
-t = cv[lang]
-kw = []
-for g in t['skills']:
-    kw += g['items']
-for e in t['experience']:
-    kw += e['tags']
-kw = list(dict.fromkeys(kw))
+from pypdf.generic import NameObject, TextStringObject
+path = sys.argv[1]
+m = json.load(sys.stdin)
 w = PdfWriter(clone_from=PdfReader(path))
 w.add_metadata({
-    '/Title': f"{cv['name']} — {t['title']} — {'Özgeçmiş' if lang == 'tr' else 'Resume'}",
-    '/Author': cv['name'],
-    '/Subject': t['tagline'],
-    '/Keywords': ', '.join(kw),
-    '/Creator': cv['name'],
+    '/Title': m['title'],
+    '/Author': 'Ali K. Yazıcı',
+    '/Subject': m['subject'],
+    '/Keywords': m['keywords'],
+    '/Creator': 'Ali K. Yazıcı',
 })
-from pypdf.generic import NameObject, TextStringObject
-w._root_object[NameObject('/Lang')] = TextStringObject('tr-TR' if lang == 'tr' else 'en-GB')
+w._root_object[NameObject('/Lang')] = TextStringObject(m['lang'])
 w.write(path)
-print('meta:', path, len(kw), 'anahtar kelime')
+print('meta:', path, len(m['keywords'].split(', ')), 'anahtar kelime')

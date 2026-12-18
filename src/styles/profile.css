@@ -180,3 +180,7 @@
   .rfx-c { scroll-snap-align: start; min-height: 520px }
 }
 @media (prefers-reduced-motion: reduce) { .rfx-c::before, .rfx-av i { animation: none } }
+
+/* Sağdan sola dillerde yatay sahne yönü korunur, panel içi metin sağdan sola akar */
+[dir=rtl] .edx { direction: ltr }
+[dir=rtl] .edx-in, [dir=rtl] .edx-cr { direction: rtl }

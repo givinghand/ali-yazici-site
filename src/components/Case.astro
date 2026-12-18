@@ -6,14 +6,16 @@ import Base from '../layouts/Base.astro';
 import Contact from './Contact.astro';
 import ProjMedia from './ProjMedia.astro';
 import { cv, fmtMonth, months, slugify } from '../data/site';
-interface Props { lang: 'tr' | 'en'; index: number }
+import { tt, loc, href, home, projRoot, type Lang } from '../i18n';
+interface Props { lang: Lang; index: number }
 const { lang, index } = Astro.props;
 const tr = lang === 'tr';
+const T = tt(lang);
 const t = cv[lang];
 const list = t.experience as any[];
 const e = list[index];
 const s = slugify(e.org);
-const root = tr ? '/projeler' : '/en/projects';
+const root = projRoot(lang);
 const prev = list[index - 1], next = list[index + 1];
 const country = (c: string) => (cv.countries as any)[c][lang];
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -22,18 +24,18 @@ const ref = (t.references as any[]).find((r) => r.org.split(' ')[0] === e.org.sp
 const dom = (t.domains as any);
 // Alan ve etiketler tek listede, tekrarsız (ör. "İhale" iki kez görünmesin)
 const chips = [...e.domains.map((d: string) => dom[d]), ...e.tags].filter((g: string, i: number, a: string[]) => g && a.findIndex((x) => x.toLocaleLowerCase(lang) === g.toLocaleLowerCase(lang)) === i);
-const L = tr
-  ? { kicker: 'Proje dosyası', ctx: 'Bağlam', role: 'Rol ve kapsam', resp: 'Sorumluluklar ve yöntem', kpi: 'Göstergeler', areas: 'Uzmanlık alanları', ch: 'Zorluk', ap: 'Yaklaşım', rs: 'Sonuç', ls: 'Öğrenilen', rel: 'İlgili araçlar ve yazılar', refT: 'Referans', back: 'Tüm projeler', prev: 'Önceki', next: 'Sonraki', mo: 'ay', now: 'Devam ediyor' }
-  : { kicker: 'Case file', ctx: 'Context', role: 'Role & scope', resp: 'Responsibilities & method', kpi: 'Key figures', areas: 'Areas of expertise', ch: 'Challenge', ap: 'Approach', rs: 'Result', ls: 'Lesson', rel: 'Related tools & articles', refT: 'Reference', back: 'All projects', prev: 'Previous', next: 'Next', mo: 'mo', now: 'Ongoing' };
+const L = loc(lang,
+  { kicker: 'Proje dosyası', ctx: 'Bağlam', role: 'Rol ve kapsam', resp: 'Sorumluluklar ve yöntem', kpi: 'Göstergeler', areas: 'Uzmanlık alanları', ch: 'Zorluk', ap: 'Yaklaşım', rs: 'Sonuç', ls: 'Öğrenilen', rel: 'İlgili araçlar ve yazılar', refT: 'Referans', back: 'Tüm projeler', prev: 'Önceki', next: 'Sonraki', mo: 'ay', now: 'Devam ediyor' },
+  { kicker: 'Case file', ctx: 'Context', role: 'Role & scope', resp: 'Responsibilities & method', kpi: 'Key figures', areas: 'Areas of expertise', ch: 'Challenge', ap: 'Approach', rs: 'Result', ls: 'Lesson', rel: 'Related tools & articles', refT: 'Reference', back: 'All projects', prev: 'Previous', next: 'Next', mo: 'mo', now: 'Ongoing' });
 // İlgili araç ve yazılar: görev alanına göre
 const R: Record<string, [string, string, string][]> = {
-  tool_asrs: [[tr ? '/araclar/asrs-anahtar-teslim' : '/en/tools/asrs-turnkey', tr ? 'ASRS anahtar teslim hesap motoru' : 'ASRS turnkey cost engine', tr ? 'Araç' : 'Tool']],
-  tool_kaba: [['/araclar/kaba-yapi-maliyet', tr ? 'Kaba yapı maliyet motoru' : 'Structural frame cost engine (TR)', tr ? 'Araç' : 'Tool']],
-  tool_ff: [['/araclar/fiyat-farki', tr ? 'Yİ-ÜFE fiyat farkı hesaplayıcı' : 'Price escalation calculator (TR)', tr ? 'Araç' : 'Tool']],
-  post_asrs: [['/yazilar/asrs-depo-maliyetini-ne-belirler', tr ? 'ASRS depo maliyetini ne belirler?' : 'What drives ASRS warehouse cost? (TR)', tr ? 'Yazı' : 'Article']],
-  post_ff: [['/yazilar/fiyat-farki-nasil-hesaplanir', tr ? 'Fiyat farkı nasıl hesaplanır?' : 'How price escalation is calculated (TR)', tr ? 'Yazı' : 'Article']],
-  post_hk: [['/yazilar/hakedis-hazirlarken-yapilan-7-hata', tr ? 'Hakediş hazırlarken yapılan 7 hata' : '7 mistakes in progress payments (TR)', tr ? 'Yazı' : 'Article']],
-  post_nz: [['/yazilar/yeni-zelanda-ve-turkiye-santiye-kulturu', tr ? 'Yeni Zelanda ve Türkiye şantiye kültürü' : 'NZ vs Türkiye site culture (TR)', tr ? 'Yazı' : 'Article']],
+  tool_asrs: [[href('/araclar/asrs-anahtar-teslim', lang), T('ASRS anahtar teslim hesap motoru', 'ASRS turnkey cost engine'), T('Araç', 'Tool')]],
+  tool_kaba: [[href('/araclar/kaba-yapi-maliyet', lang), T('Kaba yapı maliyet motoru', 'Structural frame cost engine'), T('Araç', 'Tool')]],
+  tool_ff: [[href('/araclar/fiyat-farki', lang), T('Yİ-ÜFE fiyat farkı hesaplayıcı', 'Price escalation calculator'), T('Araç', 'Tool')]],
+  post_asrs: [[href('/yazilar/asrs-depo-maliyetini-ne-belirler', lang), T('ASRS depo maliyetini ne belirler?', 'What drives ASRS warehouse cost?'), T('Yazı', 'Article')]],
+  post_ff: [[href('/yazilar/fiyat-farki-nasil-hesaplanir', lang), T('Fiyat farkı nasıl hesaplanır?', 'How price escalation is calculated'), T('Yazı', 'Article')]],
+  post_hk: [[href('/yazilar/hakedis-hazirlarken-yapilan-7-hata', lang), T('Hakediş hazırlarken yapılan 7 hata', '7 mistakes in progress payments'), T('Yazı', 'Article')]],
+  post_nz: [[href('/yazilar/yeni-zelanda-ve-turkiye-santiye-kulturu', lang), T('Yeni Zelanda ve Türkiye şantiye kültürü', 'NZ vs Türkiye site culture'), T('Yazı', 'Article')]],
 };
 const keys: string[] = [];
 if (e.scene === 'racks') keys.push('tool_asrs', 'post_asrs');
@@ -56,10 +58,10 @@ const title = `${e.project || e.org}`;
       <div class="cs-meta">
         {logo && <span class="cs-logo"><img src={logo} alt={`${e.org}`} /></span>}
         <dl>
-          <div><dt>{tr ? 'Firma' : 'Company'}</dt><dd>{e.org}</dd></div>
-          <div><dt>{tr ? 'Rol' : 'Role'}</dt><dd>{e.role}</dd></div>
-          <div><dt>{tr ? 'Konum' : 'Location'}</dt><dd>{e.place}</dd></div>
-          <div><dt>{tr ? 'Süre' : 'Period'}</dt><dd><span class="num">{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</span> · {months(e.start, e.end)} {L.mo}{!e.end && <em class="cs-now">{L.now}</em>}</dd></div>
+          <div><dt>{T('Firma', 'Company')}</dt><dd>{e.org}</dd></div>
+          <div><dt>{T('Rol', 'Role')}</dt><dd>{e.role}</dd></div>
+          <div><dt>{T('Konum', 'Location')}</dt><dd>{e.place}</dd></div>
+          <div><dt>{T('Süre', 'Period')}</dt><dd><span class="num">{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</span> · {months(e.start, e.end)} {L.mo}{!e.end && <em class="cs-now">{L.now}</em>}</dd></div>
         </dl>
       </div>
     </header>
@@ -69,7 +71,7 @@ const title = `${e.project || e.org}`;
     <section class="wrap cs-kpi">
       <p class="kicker">{L.kpi}</p>
       <div class="kpis big">{e.kpis.map(([v, l]: [string, string]) => <div class="rv"><b>{v}</b><span>{l}</span></div>)}</div>
-      {(e.sources?.length > 0 || e.budget_note) && <p class="tl-src">{e.sources?.length > 0 && <>{tr ? 'Proje verisi kaynağı: ' : 'Project data source: '}{e.sources.map(([l, u]: [string, string], k: number) => <>{k > 0 && ' · '}<a href={u} target="_blank" rel="noopener">{l}</a></>)}</>}{e.budget_note && <span class="tl-fx">{tr ? 'EUR çevrimi: ' : 'EUR conversion: '}{e.budget_note}</span>}</p>}
+      {(e.sources?.length > 0 || e.budget_note) && <p class="tl-src">{e.sources?.length > 0 && <>{T('Proje verisi kaynağı: ', 'Project data source: ')}{e.sources.map(([l, u]: [string, string], k: number) => <>{k > 0 && ' · '}<a href={u} target="_blank" rel="noopener">{l}</a></>)}</>}{e.budget_note && <span class="tl-fx">{T('EUR çevrimi: ', 'EUR conversion: ')}{e.budget_note}</span>}</p>}
     </section>
   )}
 
@@ -104,11 +106,11 @@ const title = `${e.project || e.org}`;
         )}
       </div>
     </div>
-    <nav class="cs-nav" aria-label={tr ? 'Proje gezinme' : 'Project navigation'}>
+    <nav class="cs-nav" aria-label={T('Proje gezinme', 'Project navigation')}>
       {prev ? <a href={`${root}/${slugify(prev.org)}`}><small>← {L.prev}</small>{prev.project || prev.org}</a> : <span></span>}
-      <a class="cs-all" href={tr ? '/projeler' : '/en#experience'}>{L.back}</a>
+      <a class="cs-all" href={tr ? '/projeler' : `${home(lang)}#projects`}>{L.back}</a>
       {next ? <a class="nx" href={`${root}/${slugify(next.org)}`}><small>{L.next} →</small>{next.project || next.org}</a> : <span></span>}
     </nav>
   </section>
-  {tr && <Contact />}
+  <Contact lang={lang} />
 </Base>

@@ -35,7 +35,7 @@ function count(el: HTMLElement) {
   if (el.dataset.done) return;
   el.dataset.done = '1';
   const to = +(el.dataset.to || 0), dec = +(el.dataset.dec || 0);
-  const fmt = (v: number) => (dec ? v.toFixed(dec).replace('.', document.documentElement.lang === 'tr' ? ',' : '.') : String(Math.round(v)));
+  const fmt = (v: number) => (dec ? v.toFixed(dec).replace('.', /^(tr|de|fr|es|ru)$/.test(document.documentElement.lang) ? ',' : '.') : String(Math.round(v)));
   if (reduce()) { el.textContent = fmt(to); return; }
   const t0 = performance.now(), d = 1600;
   const step = (now: number) => {
@@ -233,8 +233,7 @@ function applyTheme(doc: Document = document) {
 document.addEventListener('astro:after-swap', () => applyTheme());
 function themeBtn() {
   document.querySelectorAll<HTMLButtonElement>('.nav .theme').forEach((b) => {
-    const tr = document.documentElement.lang !== 'en';
-    const sync = () => { const d = curTheme() === 'dark'; b.setAttribute('aria-checked', String(d)); b.setAttribute('aria-label', d ? (tr ? 'Açık temaya geç' : 'Switch to light theme') : (tr ? 'Koyu temaya geç' : 'Switch to dark theme')); };
+    const sync = () => { const d = curTheme() === 'dark'; b.setAttribute('aria-checked', String(d)); b.setAttribute('aria-label', (d ? b.dataset.lLight : b.dataset.lDark) || ''); };
     sync();
     b.onclick = () => {
       const next = curTheme() === 'dark' ? 'light' : 'dark';

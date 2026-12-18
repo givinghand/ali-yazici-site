@@ -6,12 +6,13 @@ import Edu from './Edu.astro';
 import Skills from './Skills.astro';
 // Eğitim, sertifika, yetkinlik, dil ve diğer bölümler (TR/EN ortak): kart, halka ve bento düzeni
 import { cv } from '../data/site';
-const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
+import { loc, type Lang } from '../i18n';
+const { lang = 'tr' } = Astro.props as { lang?: Lang };
 const t = cv[lang];
 const tr = lang === 'tr';
-const L = tr
-  ? { edu: 'Eğitim', eduK: 'Akademik temel', cert: 'Sertifikalar ve sınavlar', certK: 'Belgelenmiş yetkinlik', skills: 'Yetkinlikler', skK: 'Ne biliyorum', langs: 'Diller', langK: 'Konuştuğum diller', more: 'Üyelik, gönüllülük ve ödüller', moreK: 'Sahanın dışında', mem: 'Üyelikler', vol: 'Gönüllülük', hon: 'Ödüller', refs: 'Referanslar', refK: 'Birlikte çalıştıklarım', ongoing: 'devam ediyor', done: 'tamamlandı', items: 'başlık' }
-  : { edu: 'Education', eduK: 'Academic foundation', cert: 'Certifications & exams', certK: 'Proven skills', skills: 'Skills', skK: 'What I know', langs: 'Languages', langK: 'What I speak', more: 'Memberships, volunteering & honors', moreK: 'Beyond the site', mem: 'Memberships', vol: 'Volunteering', hon: 'Honors', refs: 'References', refK: 'People I worked with', ongoing: 'in progress', done: 'completed', items: 'items' };
+const L = loc(lang,
+  { edu: 'Eğitim', eduK: 'Akademik temel', cert: 'Sertifikalar ve sınavlar', certK: 'Belgelenmiş yetkinlik', skills: 'Yetkinlikler', skK: 'Ne biliyorum', langs: 'Diller', langK: 'Konuştuğum diller', more: 'Üyelik, gönüllülük ve ödüller', moreK: 'Sahanın dışında', mem: 'Üyelikler', vol: 'Gönüllülük', hon: 'Ödüller', refs: 'Referanslar', refK: 'Birlikte çalıştıklarım', ongoing: 'devam ediyor', done: 'tamamlandı', items: 'başlık' },
+  { edu: 'Education', eduK: 'Academic foundation', cert: 'Certifications & exams', certK: 'Proven skills', skills: 'Skills', skK: 'What I know', langs: 'Languages', langK: 'What I speak', more: 'Memberships, volunteering & honors', moreK: 'Beyond the site', mem: 'Memberships', vol: 'Volunteering', hon: 'Honors', refs: 'References', refK: 'People I worked with', ongoing: 'in progress', done: 'completed', items: 'items' });
 const codes: Record<string, string> = { Türkçe: 'TR', Turkish: 'TR', İngilizce: 'EN', English: 'EN', İspanyolca: 'ES', Spanish: 'ES', Arapça: 'AR', Arabic: 'AR', Almanca: 'DE', German: 'DE' };
 const C = 2 * Math.PI * 44;
 ---
@@ -19,7 +20,7 @@ const C = 2 * Math.PI * 44;
 
 <section class="cv-sec" id={tr ? 'sertifikalar' : 'certifications'}>
   <header class="sx-head rv"><p class="kicker">{L.certK}</p><h2>{L.cert}</h2></header>
-  <div style="margin-top:24px"><Certs items={t.certifications} lang={tr ? 'tr' : 'en'} /></div>
+  <div style="margin-top:24px"><Certs items={t.certifications} lang={lang} en={cv.en.certifications} /></div>
 </section>
 
 <Skills lang={lang} />
@@ -31,7 +32,7 @@ const C = 2 * Math.PI * 44;
       <li class="rv" style={`--rd:${i * 0.08}s`}>
         <div class="lr">
           <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" /><circle class="fg" cx="50" cy="50" r="44" style={`--c:${C};--o:${C * (1 - l.pct / 100)}`} /></svg>
-          <span class="lr-code">{codes[l.name] || l.name.slice(0, 2).toUpperCase()}</span>
+          <span class="lr-code">{codes[(cv.en.languages as any)[i]?.name] || codes[l.name] || l.name.slice(0, 2).toUpperCase()}</span>
         </div>
         <b>{l.name}</b><span>{l.level}</span>
       </li>

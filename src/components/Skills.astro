@@ -3,7 +3,9 @@
 // Rozet listesi yalnızca sitede kullanılır; PDF CV kısa "skills" listesini kullanmaya devam eder.
 import Icon from './Icon.astro';
 import { cv } from '../data/site';
-const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
+import { tt, type Lang } from '../i18n';
+const { lang = 'tr' } = Astro.props as { lang?: Lang };
+const T = tt(lang);
 const t = cv[lang];
 const tr = lang === 'tr';
 const soft: string[] = t.skills[t.skills.length - 1].items;
@@ -20,7 +22,7 @@ const groups = order.map((i) => t.badges[i]).filter(Boolean);
 const tone = ['num', 'acc', 'acc', 'num', 'acc'];
 ---
 <section class="cv-sec skx-sec" id={tr ? 'yetkinlikler' : 'skills'}>
-  <header class="sx-head rv"><p class="kicker">{tr ? 'Ne biliyorum' : 'What I know'}</p><h2>{tr ? 'Yetkinlikler' : 'Skills'}</h2></header>
+  <header class="sx-head rv"><p class="kicker">{T('Ne biliyorum', 'What I know')}</p><h2>{T('Yetkinlikler', 'Skills')}</h2></header>
   <div class="skx">
     {groups.map((g: any, i: number) => (
       <article class:list={['skx-c rv', `t-${tone[i]}`, i === groups.length - 1 && 'wide']} style={`--rd:${i * 0.07}s`}>

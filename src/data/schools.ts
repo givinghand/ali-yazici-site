@@ -72,4 +72,7 @@ export const SCHOOLS: School[] = [
   },
 ];
 
+import { ui, type Lang } from '../i18n';
+// Çift dilli alanın seçili dildeki karşılığı (yeni diller İngilizceden çevrilir)
+export const sx = (o: { tr: string; en: string }, l: Lang) => (l === 'tr' ? o.tr : ui(l, o.en));
 export const school = (name: string) => SCHOOLS.find((s) => s.names.includes(name));

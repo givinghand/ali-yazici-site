@@ -60,7 +60,7 @@ export function split(): Clean {
   if (reduce()) { hs.forEach((h) => h.classList.add('sx-on')); return () => {}; }
   const io = new IntersectionObserver((es) => es.forEach((e) => {
     if (e.isIntersecting) { e.target.classList.add('sx-on'); io.unobserve(e.target); }
-  }), { rootMargin: '0px 0px -6% 0px' });
+  }), { rootMargin: matchMedia('(max-width: 700px)').matches ? '0px 0px 12% 0px' : '0px 0px -6% 0px' });
   hs.forEach((h) => io.observe(h));
   return () => io.disconnect();
 }

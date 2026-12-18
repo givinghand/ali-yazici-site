@@ -38,7 +38,6 @@
   "Cost": "التكلفة",
   "Cost engines": "محركات الحساب",
   "Cost engines.": "محركات الحساب.",
-  "Currently İstanbul, Türkiye · open to relocation": "مقيم حالياً في إسطنبول، تركيا · مستعد للانتقال",
   "Dark theme": "المظهر الداكن",
   "Derives concrete, rebar and formwork quantities from area, storeys and building type; prices the frame item by item with index-updated unit prices.": "يستخرج كميات الخرسانة وحديد التسليح والقوالب من المساحة وعدد الطوابق ونوع المبنى؛ ويسعّر الهيكل بنداً بنداً بأسعار وحدات محدّثة بالمؤشرات.",
   "Digital Tools and Writing": "الأدوات الرقمية والمقالات",
@@ -48,7 +47,6 @@
   "Drawn by": "رسم",
   "EU + Africa": "أوروبا + أفريقيا",
   "EUR conversion: ": "التحويل إلى اليورو: ",
-  "Each bar is a role. Concurrent roles overlap; blinking dots mark those still ongoing.": "كل شريط يمثل دوراً وظيفياً. الأدوار المتزامنة تتداخل، والنقاط الوامضة تشير إلى ما زال مستمراً.",
   "Education": "التعليم",
   "Engineering tools": "أدوات هندسية",
   "Escalation": "فروقات الأسعار",
@@ -95,7 +93,6 @@
   "Now": "الآن",
   "Official TÜİK indices.": "مؤشرات TÜİK الرسمية.",
   "Official data": "بيانات رسمية",
-  "On request": "عند الطلب",
   "On this page": "في هذه الصفحة",
   "Ongoing": "جارٍ",
   "Payments": "المستخلصات",
@@ -214,7 +211,9 @@
   "Washington, D.C. area": "منطقة واشنطن العاصمة",
   "Wikimedia Commons (public domain)": "ويكيميديا كومنز (ملكية عامة)",
   "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
-  "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)"
+  "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)",
+  "İstanbul, Türkiye": "إسطنبول، تركيا",
+  "Each bar is a role; blinking ones are ongoing.": "كل شريط دور؛ الوامضة ما زالت جارية."
  },
  "cv": {
   "title": [
@@ -1098,8 +1097,8 @@
    "بيانات التواصل متاحة عند الطلب."
   ],
   "ui.contact_text": [
-   "562641cb",
-   "تواصل معي بشأن مشروع أو وظيفة أو تعاون أكاديمي."
+   "d33c67d0",
+   "للمشاريع والتعاون والاستفسارات الفنية."
   ],
   "experience.1.kpis.3.0": [
    "0d400aaa",

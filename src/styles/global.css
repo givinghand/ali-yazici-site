@@ -44,6 +44,7 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 
 .wrap { max-width: var(--max); margin-inline: auto; padding-inline: var(--gut) }
 .band { padding-block: clamp(56px, 8vw, 120px) }
+@media (max-width: 700px) { .band { padding-block: 44px } }
 .bp { background: var(--bp); color: var(--bp-ink); --rule: rgba(180, 210, 240, .2); --ink-2: #a9bed3 }
 .bp-grid { background-image: linear-gradient(var(--bp-line) 1px, transparent 1px), linear-gradient(90deg, var(--bp-line) 1px, transparent 1px); background-size: 32px 32px; background-position: -1px -1px }
 .dim { font: 500 13px/1.4 var(--mono); color: var(--ink-2) }

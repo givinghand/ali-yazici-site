@@ -10,11 +10,11 @@ const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
 ---
 <Base lang={lang} title={T('Araçlar', 'Tools')} description={T('İnşaat maliyet, hakediş ve planlama hesapları için tarayıcıda çalışan mühendislik araçları.', 'Browser-based engineering tools for construction cost, progress payment and planning calculations.')} darkTop>
-  <PageStage lang={lang} variant="tools" meta={[[T('Pafta', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), String(tools.length)], [T('Veri', 'Data'), 'TCMB · TÜİK'], [T('Çalışır', 'Runs'), T('Tarayıcıda', 'In browser')], [T('Gönderim', 'Uploads'), T('Yok', 'None')], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
+  <PageStage lang={lang} variant="tools" meta={[[T('Pafta', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), String(tools.length)], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap">
     <p class="kicker">{T('Mühendislik araçları', 'Engineering tools')}</p>
     <h1>{T('Hesap motorları.', 'Cost engines.')}</h1>
-    <p class="lede">{T('Teknik ofiste her gün yapılan hesapları şeffaf, kalem kalem izlenebilen araçlara dönüştürüyorum. Kur ve endeksler otomatik gelir; hesaplar tamamen tarayıcınızda çalışır, girdiğiniz veriler hiçbir yere gönderilmez.', 'I turn the calculations done every day in the technical office into transparent tools you can follow item by item. FX and indices load automatically; calculations run entirely in your browser and your inputs are not sent anywhere.')}</p>
+    <p class="lede">{T('Teknik ofisin günlük hesapları, kalem kalem izlenebilir araçlar olarak.', 'Everyday technical-office calculations as tools you can trace item by item.')}</p>
     <p class="fresh" data-fresh data-lang={lang}><span class="dot"></span><span data-f-txt>{T('Veri durumu yükleniyor…', 'Loading data status…')}</span></p>
   </header>
   </PageStage>
@@ -31,4 +31,5 @@ const T = tt(lang);
       ))}
     </div>
   </section>
+  <p class="fine wrap">{T('Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
 </Base>

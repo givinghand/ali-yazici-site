@@ -155,7 +155,7 @@
 .scrub .w.lit.hot { color: var(--acc-ink) }
 
 /* ── Araç kartı: ikon başlığın üstüne binmez ───────────── */
-.tool h3 { margin-top: 44px }
+.tool h3 { margin-top: 4px }
 .tool svg.ico { right: 22px; top: 22px; width: 68px; height: 68px; stroke: var(--ink-2); stroke-width: 2.4 }
 .tool:hover svg.ico { transform: rotate(-6deg) scale(1.06); stroke: var(--acc) }
 
@@ -175,7 +175,8 @@
 .stage h2 span { --k: clamp(0, calc(var(--p) * 4 - var(--i) - .3), 1); display: block; padding-bottom: .06em; opacity: calc(.1 + var(--k) * .9); transform: translateY(calc((1 - var(--k)) * 30px)) scale(calc(.94 + var(--k) * .06)); filter: blur(calc((1 - var(--k)) * 6px)); color: var(--ink) }
 .stage h2 span:last-child { background: linear-gradient(90deg, var(--acc-ink), var(--num)); -webkit-background-clip: text; background-clip: text; color: transparent }
 .stage-orb { position: absolute; left: 50%; top: 50%; width: min(92vw, 920px); aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 26%, transparent), color-mix(in srgb, var(--num) 8%, transparent) 45%, transparent 66%); transform: scale(calc(.35 + var(--p) * .85)); opacity: calc(.15 + var(--p) * .85); pointer-events: none; z-index: -1 }
-@media (max-width: 700px) { .stage { height: 160vh } }
+/* Mobilde ekran boyu sabit sahne yerine kısa blok: boş ekran kalmasın */
+@media (max-width: 700px) { .stage { height: auto } .stage-in { position: relative; height: auto; padding: 56px 20px } .stage-orb { width: 120vw } .stage .kicker { margin-bottom: 16px } }
 
 /* ── Yaklaşım: düz sütunlar yerine cam kartlar ─────────── */
 .disc { gap: 16px; border-top: 0 }

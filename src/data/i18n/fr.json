@@ -38,7 +38,6 @@
   "Cost": "Coûts",
   "Cost engines": "Moteurs de calcul",
   "Cost engines.": "Moteurs de calcul.",
-  "Currently İstanbul, Türkiye · open to relocation": "Actuellement à Istanbul, Turquie · mobilité géographique",
   "Dark theme": "Thème sombre",
   "Derives concrete, rebar and formwork quantities from area, storeys and building type; prices the frame item by item with index-updated unit prices.": "Déduit les quantités de béton, d’armatures et de coffrage à partir de la surface, du nombre d’étages et du type de bâtiment ; chiffre le gros œuvre poste par poste avec des prix unitaires indexés.",
   "Digital Tools and Writing": "Outils numériques et publications",
@@ -48,7 +47,6 @@
   "Drawn by": "Dessiné par",
   "EU + Africa": "UE + Afrique",
   "EUR conversion: ": "Conversion en EUR : ",
-  "Each bar is a role. Concurrent roles overlap; blinking dots mark those still ongoing.": "Chaque barre est un poste. Les postes simultanés se chevauchent ; les points clignotants signalent ceux en cours.",
   "Education": "Formation",
   "Engineering tools": "Outils d’ingénierie",
   "Escalation": "Révision de prix",
@@ -95,7 +93,6 @@
   "Now": "aujourd’hui",
   "Official TÜİK indices.": "Indices officiels TÜİK.",
   "Official data": "Données officielles",
-  "On request": "Sur demande",
   "On this page": "Sur cette page",
   "Ongoing": "En cours",
   "Payments": "Situations",
@@ -214,7 +211,9 @@
   "Washington, D.C. area": "Région de Washington, D.C.",
   "Wikimedia Commons (public domain)": "Wikimedia Commons (domaine public)",
   "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
-  "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)"
+  "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)",
+  "İstanbul, Türkiye": "İstanbul, Turquie",
+  "Each bar is a role; blinking ones are ongoing.": "Chaque barre est un poste ; celles qui clignotent sont en cours."
  },
  "cv": {
   "title": [
@@ -1098,8 +1097,8 @@
    "Coordonnées communiquées sur demande."
   ],
   "ui.contact_text": [
-   "562641cb",
-   "Contactez-moi pour un projet, un poste ou une collaboration académique."
+   "d33c67d0",
+   "Projets, collaborations et questions techniques."
   ],
   "experience.1.kpis.3.0": [
    "0d400aaa",

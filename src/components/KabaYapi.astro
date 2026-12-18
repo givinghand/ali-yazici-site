@@ -31,11 +31,11 @@ const bazAd = new Date(Date.UTC(by, bm - 1, 1)).toLocaleDateString(lang === 'en'
 const kdvOpts = LISTS.kdv as [string, number][];
 ---
 <Base lang={lang} title={T('Kaba inşaat maliyeti hesaplama (beton, demir, kalıp)', 'Structural frame cost calculator')} description={T('Alan, kat ve yapı tipinden beton, demir ve kalıp metrajını çıkarır; kaba inşaat maliyetini endekslerle güncel birim fiyatlarla kalem kalem hesaplar.', 'Derives concrete, rebar and formwork quantities from area, storeys and building type and prices the structural frame item by item with index-updated unit prices.')} darkTop>
-  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-203'], [T('Tür', 'Type'), 'Beta'], [T('Veri', 'Data'), 'TCMB · TÜİK'], [T('Çalışır', 'Runs'), T('Tarayıcıda', 'In browser')], [T('Gönderim', 'Uploads'), T('Yok', 'None')], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
+  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-203'], [T('Tür', 'Type'), 'Beta'], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a> · Beta</p>
     <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Kaba yapı maliyet motoru.', 'Structural frame cost engine.')}</h1>
-    <p class="lede">{T('Betonarme karkasın beton, donatı ve kalıp metrajını oranlardan türetir; birim fiyatlarla maliyeti ve fiyat duyarlılığını hesaplar. Birim fiyatlar TÜİK endeksleriyle her ay otomatik güncellenir. Ön fizibilite ve teklif kontrolü içindir; kesin metrajın yerini tutmaz.', 'Derives the concrete, rebar and formwork quantities of a reinforced-concrete frame from ratios and prices the cost and its sensitivity. Unit prices update automatically every month with TurkStat indices. For pre-feasibility and bid checks; it does not replace a detailed take-off.')}</p>
+    <p class="lede">{T('Betonarme karkasın beton, donatı ve kalıp metrajı, maliyeti ve fiyat duyarlılığı. Birim fiyatlar her ay endekslerle güncellenir.', 'Concrete, rebar and formwork quantities, cost and price sensitivity of a reinforced-concrete frame. Unit prices update monthly with the indices.')}</p>
   </header>
   </PageStage>
 
@@ -72,7 +72,6 @@ const kdvOpts = LISTS.kdv as [string, number][];
         <label for="bk"><span>{T('Beklenmeyen giderler', 'Contingency')}</span><span class="in"><input id="bk" name="bk" type="number" inputmode="decimal" min="0" step="1" value="5" data-def="5" /><em>%</em></span></label>
         <label for="kdv"><span>{T('KDV', 'VAT')}</span><span class="in"><select id="kdv" name="kdv" data-def="0">{kdvOpts.map(([n, v], i) => <option value={i} data-r={v} selected={i === 0}>{L(n)}</option>)}</select></span></label>
       </fieldset>
-      <p class="note">{T('Girdileriniz bu tarayıcıda saklanır.', 'Your inputs are stored in this browser.')}</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
         <button class="btn" type="button" id="reset">{T('Varsayılanlara dön', 'Reset to defaults')}</button>
       </div>
@@ -99,6 +98,7 @@ const kdvOpts = LISTS.kdv as [string, number][];
       <span id="copied" class="dim" style="margin-left:12px"></span>
     </div>
   </section>
+  <p class="fine wrap">{T('Ön fizibilite ve teklif kontrolü içindir; kesin metrajın yerini tutmaz. Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'For pre-feasibility and bid checks; it does not replace a detailed take-off. Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
 </Base>
 
 <style>

@@ -28,7 +28,7 @@ const rev = new Date().toISOString().slice(0, 7).replace('-', '.');
       <header class="pp-head pp-ix">
         <p class="pp-type">{T('Makaleler ve yayınlar', 'Articles and publications')}</p>
         <h1>{T('Yayınlar', 'Publications')}</h1>
-        <p class="pp-lede">{T('Hakemli makaleler, sektörel dergi yazıları, bildiriler ve çalışma metinleri. Her kayıt özet, atıf bilgisi ve varsa DOI ile PDF bağlantısı içerir.', 'Peer-reviewed articles, trade magazine pieces, conference papers and working papers. Each entry carries an abstract, citation details and, where available, DOI and PDF links.')}</p>
+        <p class="pp-lede">{T('Hakemli makaleler, sektörel dergi yazıları, bildiriler ve çalışma metinleri.', 'Peer-reviewed articles, trade magazine pieces, conference papers and working papers.')}</p>
       </header>
       {pubs.length === 0 ? (
         <p class="pp-empty">{T('Arşiv hazırlanıyor. İlk teknik makaleler yayımlandıkça burada listelenecek.', 'The archive is in preparation. The first technical articles will be listed here as they are published.')}</p>
@@ -61,7 +61,7 @@ const rev = new Date().toISOString().slice(0, 7).replace('-', '.');
       {drafts.length > 0 && (
         <section class="pp-prep">
           <h2>{T('Hazırlanan çalışmalar', 'Work in preparation')}</h2>
-          <p class="pp-lede">{T('Saha ve teknik ofis verisinden üretilen, yayın sürecindeki metinler. Tamamlandıkça yukarıdaki arşive eklenir.', 'Texts drawn from site and technical-office data, currently being prepared for publication. They join the archive above once complete.')}</p>
+          <p class="pp-lede">{T('Saha ve teknik ofis verisinden, yayın sürecindeki metinler.', 'Texts from site and technical-office data, in preparation.')}</p>
           <ul class="pp-list pp-plan">
             {drafts.map((p) => (
               <li>

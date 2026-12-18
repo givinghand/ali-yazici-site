@@ -1,5 +1,5 @@
 ---
-title: "What is an ASRS? Automated warehouses explained from scratch"
+title: "What is an ASRS? Automated storage, simply"
 description: "What an ASRS (automated storage and retrieval system) is, how it works, and what stacker crane, shuttle and miniload mean. A plain-language explanation for complete beginners."
 date: 2026-11-13
 category: Maliyet
@@ -10,7 +10,7 @@ tags: [ASRS, automated-warehouse, stacker-crane, warehouse, basics]
 
 I wrote this post as if explaining it to someone who has never heard of it. By the end you should be able to answer "what is an ASRS, why is it expensive, and who needs one?" with confidence.
 
-## First, picture an ordinary warehouse
+## An ordinary warehouse first
 
 A classic warehouse has racks with aisles between them. A forklift driver picks up a pallet, drives into the aisle, raises the forks and puts the pallet on the rack. When a product is needed, the forklift goes and fetches it.
 
@@ -20,13 +20,13 @@ This setup has three limits:
 2. **Aisle width:** aisles must be wide enough for the forklift to turn, which means wasted floor space.
 3. **People:** night shifts, weekends, mistakes, fatigue.
 
-## How an ASRS removes those limits
+## What an ASRS solves
 
 In an ASRS the racking can rise to **30–40 metres**. Instead of forklifts, a long rail-guided machine runs in each aisle. It only travels back and forth and lifts up and down; since it never needs to turn, the aisle can be very narrow. The computer knows where every pallet is and tells the machine "aisle 3, column 47, level 18". The machine goes, picks, and brings it back.
 
 Result: **many times more pallets fit on the same plot**, the warehouse runs 24/7, and nobody searches for stock.
 
-## The parts of an ASRS
+## Parts of an ASRS
 
 Think of an ASRS as an apartment block:
 
@@ -60,7 +60,7 @@ For a warehouse that moves few pallets occasionally, an ASRS is usually an unnec
 
 Because an ASRS is really **three jobs combined**: steel structure (racking and often the building), machinery (stacker cranes, conveyors) and software. On top come the floor, foundation, fire and seismic demands of a tall building. I broke these items down in [What drives the cost of an ASRS warehouse?](/en/posts/what-drives-asrs-warehouse-cost). For a rough budget of your own project, use the [ASRS turnkey cost engine](/en/tools/asrs-turnkey).
 
-## Six terms you will hear often
+## Six key terms
 
 - **Cycle:** the machine picking a pallet, storing it and returning. "40 cycles per hour" describes capacity.
 - **Single-deep / double-deep:** whether one or two pallets are stored one behind the other.

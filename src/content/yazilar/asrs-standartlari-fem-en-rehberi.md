@@ -1,5 +1,5 @@
 ---
-title: "ASRS standartları rehberi: FEM, EN ve VDI hangi işe yarar? (resmi linklerle)"
+title: "ASRS standartları: FEM, EN ve VDI rehberi"
 description: "Otomatik depo (ASRS) projelerinde kullanılan FEM 9.xxx ve 10.2.xx, EN 15512, EN 15620, EN 16681, EN 528, VDI 4486 gibi standartların her birinin hangi işe denk geldiği ve resmi kaynak linkleri."
 date: 2026-12-11
 category: Kalite
@@ -12,14 +12,14 @@ Kısa cevap: raf yapısının hesabı **EN 15512**, toleranslar **EN 15620**, de
 
 > Not: Liste Aralık 2026 itibarıyla resmi yayıncı sayfalarından kontrol edilmiştir. Standartlar revize edilir; sözleşmeye yazmadan önce güncel sürümü yayıncıdan doğrulayın.
 
-## Önce temel: FEM, EN, VDI ve TS EN farkı
+## FEM, EN ve VDI farkı
 
 - **EN (Avrupa Normu):** CEN'in yayımladığı resmi standarttır. Türkiye'de TSE tarafından aynen kabul edilir ve **TS EN** numarasıyla satılır (örneğin TS EN 15512). Sözleşmelerde bağlayıcı referans genellikle budur.
 - **FEM:** Avrupa Malzeme Taşıma Federasyonu'nun (Fédération Européenne de la Manutention) teknik kurallarıdır. Resmi standart değil, **sektör kuralıdır**; ama ASRS dünyasında fiilen standart gibi kullanılır. Bazı EN standartları da zaten FEM belgelerinden doğmuştur.
 - **VDI:** Alman Mühendisler Birliği'nin yönergeleridir. Özellikle performans ve güvenilirlik ölçümünde sık atıf alır.
 - **Eurocode'lar (EN 1990–1999):** Genel yapı tasarım standartlarıdır. Raf standartları kendi başına yetmediği yerde bunlara gönderme yapar.
 
-## Tek tabloda: hangi iş, hangi standart?
+## Tek tabloda standartlar
 
 | İş / soru | Ana standart | Destekleyen belge |
 |---|---|---|
@@ -39,7 +39,7 @@ Kısa cevap: raf yapısının hesabı **EN 15512**, toleranslar **EN 15620**, de
 | Makine mevzuatı (CE) | 2006/42/AT → (AB) 2023/1230 | Makine Emniyeti Yönetmeliği |
 | Yangın ve sprinkler | EN 12845, FM DS 8-9, NFPA 13 | Binaların Yangından Korunması Hakkında Yönetmelik |
 
-## 1. Raf yapısı: EN 15512 ve yanındakiler
+## 1. Raf yapısı
 
 ### EN 15512 — Ayarlanabilir palet raflarının yapısal tasarımı
 
@@ -87,7 +87,7 @@ FEM'in raf grubu (FEM R&S), EN standartlarının arasını dolduran kodlar yayı
 
 **Resmi kaynak:** [FEM Racking & Storage yayın listesi](https://www.fem-rands.org/publications)
 
-## 2. Makine tarafı: stacker crane ve konveyör
+## 2. Crane ve konveyör
 
 ### EN 528 — Raya bağlı S/R makinelerinin güvenliği
 
@@ -124,11 +124,11 @@ FEM'in İntralojistik Sistemler grubunun belgeleri, ASRS şartnamelerinin omurga
 
 Ön bölgedeki palet konveyörleri, asansörler ve transfer arabaları için güvenlik standardıdır. Stacker crane'den ayrı bir makine olarak değerlendirilir. Türkçe sürümüne [TSE](https://www.tse.org.tr) üzerinden ulaşılabilir.
 
-## 3. Mevzuat: CE işareti ve makine yönetmeliği
+## 3. CE ve mevzuat
 
 ASRS bir **makine** olarak kabul edilir ve CE işareti taşımak zorundadır. Avrupa'da bugün geçerli olan [2006/42/AT Makine Direktifi](https://eur-lex.europa.eu/eli/dir/2006/42/oj), **20 Ocak 2027**'den itibaren yerini [(AB) 2023/1230 Makine Tüzüğü](https://eur-lex.europa.eu/eli/reg/2023/1230/oj)'ne bırakıyor. Türkiye'de direktifin karşılığı **Makine Emniyeti Yönetmeliği**'dir. 2027 ve sonrasında devreye alınacak projelerde hangi mevzuata göre CE beyanı verileceği sözleşmede yazılı olmalıdır.
 
-## 4. Yangın: sprinkler standartları
+## 4. Yangın ve sprinkler
 
 Yüksek raflı depo, yangın açısından en zor yapı tiplerindendir. Sprinkler tasarımında üç kaynak sık kullanılır:
 
@@ -138,7 +138,7 @@ Yüksek raflı depo, yangın açısından en zor yapı tiplerindendir. Sprinkler
 
 Türkiye'de ayrıca **Binaların Yangından Korunması Hakkında Yönetmelik** uygulanır. Hangi kuralın esas alınacağını çoğu zaman **sigorta şirketi** belirler; bu karar raf yerleşimini ve raf içi sprinkler maliyetini doğrudan değiştirdiği için teklif aşamasında netleşmelidir. Maliyete etkisini [ASRS maliyet yazısında](/yazilar/asrs-depo-maliyetini-ne-belirler) anlattım.
 
-## Şartname yazarken 5 pratik öneri
+## Şartname için 5 öneri
 
 1. **Sürüm yazın:** "EN 15620'ye uygun" yerine "EN 15620:2021'e uygun" yazın. Sürüm yazılmazsa tartışma çıkar.
 2. **Kapasite için yöntem belirtin:** Saatlik kapasiteyi "FEM 9.851'e göre çift çevrim" gibi tanımlayın.

@@ -1,5 +1,5 @@
 ---
-title: "Project control with earned value analysis (EVM)"
+title: "Earned value analysis (EVM)"
 description: "Reading cost and schedule performance on one sheet with PV, EV and AC: CPI, SPI, estimate at completion and practical use in the technical office."
 date: 2026-06-19
 category: Planlama
@@ -31,7 +31,7 @@ On a job with a budget of TRY 100 million, at month end:
 
 SPI = 36 ÷ 40 = **0.90**: the programme is 10% behind. CPI = 36 ÷ 40 = **0.90**: every TRY 1 spent produces TRY 0.90 of work. If this efficiency continues, the estimate at completion (EAC) = budget ÷ CPI ≈ **TRY 111 million**.
 
-## Practical use in the technical office
+## Practical use
 
 1. **The same breakdown:** For EVM to work, the work programme, budget and cost records must share the same breakdown. I explained why matching the programme to cost codes matters in the [work programme post](/en/posts/construction-schedule-and-critical-path).
 2. **Measuring progress:** The reliability of EV depends on progress measurement. Where possible, quantities measured from the take-off should be used instead of percentage estimates.

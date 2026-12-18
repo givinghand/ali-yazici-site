@@ -1,5 +1,5 @@
 ---
-title: "8 items the technical office should check in a subcontract"
+title: "8 checks in a subcontract"
 description: "Scope, unit rate schedule, measurement rule, deductions, payment terms, price escalation, work programme and HSE: what the technical office should look at before a subcontract is signed."
 date: 2026-07-31
 category: Planlama
@@ -28,7 +28,7 @@ The retention rate, its release conditions, the advance and recovery method, sha
 
 The subcontractor's payment term should be considered together with the collection term of payments under the main contract. Paying the subcontractor before the employer pays creates a gap in the [cash flow](/en/posts/cash-flow-and-s-curve).
 
-## 6. Price escalation and price adjustment
+## 6. Price escalation
 
 On long-running work, the subcontractor will also ask for escalation. If it is not written which index, which base month and which formula will be used, a dispute is inevitable. Using the same logic as the main contract balances the risk.
 
@@ -36,7 +36,7 @@ On long-running work, the subcontractor will also ask for escalation. If it is n
 
 The subcontractor's programme should be consistent with the main programme; interim delivery dates and delay penalties should be stated clearly. Recording obligations (daily report, timesheets) should be defined to separate whether a delay comes from the subcontractor or the main contractor.
 
-## 8. HSE and quality obligations
+## 8. HSE and quality
 
 Personal protective equipment, training, permit-to-work processes and quality control points should be part of the contract. Who bears the cost of removing and redoing defective work should be written down.
 

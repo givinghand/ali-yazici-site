@@ -1,5 +1,5 @@
 ---
-title: "Cash flow and the S-curve: from work programme to financing plan"
+title: "Cash flow and the S-curve"
 description: "From a cost-loaded work programme to monthly spend and payment forecasts, the cumulative S-curve and the financing need: how the technical office builds a cash flow table."
 date: 2026-06-05
 category: Planlama

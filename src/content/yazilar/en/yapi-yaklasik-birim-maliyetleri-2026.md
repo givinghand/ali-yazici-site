@@ -1,5 +1,5 @@
 ---
-title: "Türkiye's 2026 approximate building unit costs: class table and worked example"
+title: "Türkiye's 2026 building unit costs"
 description: "Türkiye's 2026 approximate building unit costs (Official Gazette 33157): how to pick the building class and group, how to calculate the cost per m², VAT and common mistakes, with a worked example."
 date: 2026-02-27
 category: Maliyet
@@ -10,7 +10,7 @@ Every year the Turkish construction sector waits for one table: the **approximat
 
 If you would rather not calculate by hand, the [building unit cost calculator](/en/tools/building-unit-cost) gives the total, VAT and EUR equivalent as soon as you pick the class and group and enter the area.
 
-## What is the approximate building unit cost?
+## What is the unit cost?
 
 It is the approximate **cost per square metre** the Ministry sets for each group after dividing buildings into five classes by complexity and use. The figures:
 
@@ -54,7 +54,7 @@ The fourth is the one I use most: if a bid or feasibility figure is well below t
 
 Example buildings are shortened from the long list in the communiqué; check the communiqué itself for a definitive classification.
 
-## Which group is your building in?
+## Which group applies?
 
 Choosing the group is the most critical step, because neighbouring groups differ by thousands of lira per square metre. Three rules help:
 
@@ -80,7 +80,7 @@ This figure is the base for, for example, the building inspection fee and design
 - **Using last year's table:** Until the new communiqué is published, which table applies depends on the type of work. Watch the dates.
 - **Treating the official figure as the real cost:** This table is a reference. For an item-by-item frame cost, use the [structural frame cost engine](/en/tools/structural-frame-cost).
 
-## A note for the technical office
+## Technical office note
 
 At feasibility stage it is a good habit to compare your own estimate with this table. If your figure is clearly below the unit cost for the same group, check scope first: what is missing is usually building services, external works or overheads. Then see the posts on [unit rate analysis](/en/posts/how-to-do-unit-rate-analysis) and, for inflation during the contract, [price escalation](/en/posts/price-escalation-calculation-turkish-public-works).
 

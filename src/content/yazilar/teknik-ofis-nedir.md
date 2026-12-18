@@ -1,5 +1,5 @@
 ---
-title: "Teknik ofis nedir, ne iş yapar? İnşaatta teknik ofis mühendisliği rehberi"
+title: "Teknik ofis nedir, ne iş yapar?"
 description: "İnşaatta teknik ofis nedir, teknik ofis mühendisi ne iş yapar? Metraj, hakediş, keşif, birim fiyat, iş programı, sözleşme ve raporlama görevleri; gereken beceriler, programlar ve kariyer yolu."
 date: 2026-02-13
 category: Kariyer
@@ -14,7 +14,7 @@ Teknik ofis, bir inşaat projesinin **sayılarını yöneten** birimdir. Projede
 
 Bir benzetmeyle: saha ekibi orkestra ise teknik ofis notaları ve bütçeyi tutan kişidir. Herkes çalar, ama kimin ne zaman gireceği ve konserin kaça mal olacağı orada bilinir.
 
-## Teknik ofisin 8 temel görevi
+## 8 temel görev
 
 ### 1. Metraj
 
@@ -48,11 +48,11 @@ Projelerin, revizyonların, yazışmaların ve tutanakların düzenli tutulması
 
 Sözleşmede olmayan işler için [yeni birim fiyat](/yazilar/ek-is-ve-yeni-birim-fiyat) yapmak, enflasyon farkını ([fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir)) hesaplamak ve iş bitince [kesin hesabı](/yazilar/kesin-hesap-ve-kabul-sureci) kapatmak.
 
-## Teknik ofiste kimler çalışır?
+## Kimler çalışır?
 
 Genellikle **inşaat mühendisleri**, **mimarlar** ve **inşaat teknikerleri**. Büyük projelerde elektrik ve makine mühendisleri de kendi disiplinlerinin metraj ve hakedişini yapar. Ekibin başında genellikle bir **teknik ofis şefi** ya da **teknik ofis müdürü** bulunur.
 
-## Hangi beceriler ve programlar gerekir?
+## Beceri ve programlar
 
 | Beceri / program | Ne için kullanılır? |
 |---|---|

@@ -1,5 +1,5 @@
 ---
-title: "What is a progress payment (hakediş)? Explained from scratch with an example"
+title: "What is a progress payment (hakediş)?"
 description: "What a construction progress payment (hakediş in Turkish) is, who prepares it and how it is calculated: the cumulative logic, measurement records, deductions and price escalation, with a numerical example for complete beginners."
 date: 2026-01-23
 category: Planlama
@@ -12,7 +12,7 @@ On Turkish construction sites one word comes up constantly: **hakediş**. It mea
 
 A building takes months, sometimes years. If the contractor were paid only at the very end, they would have to fund labour, materials and plant out of pocket for the whole period. So the work is **measured in parts and paid in parts**, usually monthly: the work done to date is measured and paid for. That payment document is the hakediş.
 
-## Who prepares it, who approves it?
+## Who prepares and approves?
 
 1. The **contractor** (or subcontractor) measures the work and prepares the payment, usually in the site's **technical office**.
 2. The **supervising engineer** (working for the client) checks the measurements on site.
@@ -20,7 +20,7 @@ A building takes months, sometimes years. If the contractor were paid only at th
 
 The same logic applies between a main contractor and its subcontractors. On a large site, the technical office both submits payments to the client and checks those of dozens of subcontractors.
 
-## The golden rule: think cumulatively
+## Golden rule: cumulative
 
 Payments are based on **totals**. Each month you do not ask "what did we do this month?" but "**what have we done in total since the start?**". Then previous payments are deducted, and the remainder is this month's payment.
 
@@ -40,7 +40,7 @@ If a 50 m² error from February is found in March, the cumulative quantity is co
 
 This is the **gross** amount. Deductions are made to reach the **net** amount paid.
 
-## Deductions: from gross to net
+## Deductions: gross to net
 
 They vary by contract and type of work, but common ones are:
 

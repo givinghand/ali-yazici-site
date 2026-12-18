@@ -1,5 +1,5 @@
 ---
-title: "Kesin hesap ve kabul süreci: proje sonunda teknik ofisin işi"
+title: "Kesin hesap ve kabul süreci"
 description: "Geçici kabul, eksik–kusur listesi, kesin metraj, kesin hesap dosyası ve kesin kabul: işin bitişinde paranın ve teminatın serbest kalması için hazırlanması gerekenler."
 date: 2026-10-09
 category: Kalite

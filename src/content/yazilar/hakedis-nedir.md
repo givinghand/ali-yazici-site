@@ -1,5 +1,5 @@
 ---
-title: "Hakediş nedir, nasıl hesaplanır? Sıfırdan, örnekle anlatım"
+title: "Hakediş nedir, nasıl hesaplanır?"
 description: "Hakediş nedir, kim hazırlar, nasıl hesaplanır? Kümülatif mantık, ataşman, yeşil defter, kesintiler ve fiyat farkı: inşaatta hakedişi hiç bilmeyenler için en temelden, sayısal örnekle anlatım."
 date: 2026-01-23
 category: Planlama
@@ -20,7 +20,7 @@ Bir bina yapmak aylar, bazen yıllar sürer. Yüklenici (müteahhit) bütün iş
 
 Aynı mantık ana yüklenici ile taşeron arasında da işler. Büyük bir şantiyede teknik ofis hem işverene hakediş verir hem de onlarca taşeronun hakedişini kontrol eder.
 
-## Hakedişin altın kuralı: kümülatif düşünmek
+## Altın kural: kümülatif
 
 Hakediş **toplam** üzerinden ilerler. Her ay, "bu ay ne yaptık?" diye değil, "**başlangıçtan bugüne toplam ne yaptık?**" diye ölçülür. Sonra önceki ödemeler düşülür, kalan bu ayın hakedişidir.
 
@@ -58,7 +58,7 @@ Kümülatif mantığı, önceki hakedişi, kesintileri ve KDV'yi tek sayfada gö
 
 **[Hakediş icmal şablonunu indir (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
 
-## Bir hakediş dosyasında neler olur?
+## Hakediş dosyası
 
 - **Hakediş kapağı ve özeti (icmal):** Toplam tutar, önceki hakedişler, kesintiler, net ödeme.
 - **Metraj cetvelleri:** Her kalemden ne kadar yapıldığı. Metrajın nasıl doğru çıkarılacağını [ayrı bir yazıda](/yazilar/metraj-cikarirken-dogruluk) anlattım.
@@ -66,7 +66,7 @@ Kümülatif mantığı, önceki hakedişi, kesintileri ve KDV'yi tek sayfada gö
 - **Yeşil defter:** Kamu işlerinde, imalatların ölçülerinin ve hesaplarının işlendiği resmi defter. Ataşmanlardan gelen ölçüler buraya aktarılır.
 - **Fiyat farkı hesabı:** Sözleşmede varsa, enflasyon nedeniyle oluşan farkın hesabı. Nasıl yapıldığını [fiyat farkı yazısında](/yazilar/fiyat-farki-nasil-hesaplanir) anlattım; kontrol için [fiyat farkı hesaplayıcısını](/araclar/fiyat-farki) kullanabilirsiniz.
 
-## Birim fiyat mı, götürü bedel mi?
+## Birim fiyat mı, götürü mü?
 
 Hakedişin nasıl ölçüleceğini sözleşme türü belirler:
 

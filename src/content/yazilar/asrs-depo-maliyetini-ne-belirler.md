@@ -8,7 +8,7 @@ tags: [ASRS, depo, maliyet, raf-sistemleri, teklif]
 
 Otomatik depolama ve geri alma sistemleri (**ASRS**), depoyu yüksekliğe taşıyarak aynı arsada çok daha fazla palet saklamayı sağlar. Ama teklif aşamasında en çok sorulan soru hep aynıdır: **Bu iş kaça çıkar?** Cevap, birkaç ana kalemin birbirine nasıl bağlandığında saklı. Bu yazıdaki kalem yapısı, sitedeki [ASRS anahtar teslim hesap motoruyla](/araclar/asrs-anahtar-teslim) aynıdır.
 
-## 1. Kapasite ve geometri her şeyi başlatır
+## 1. Kapasite ve geometri
 
 Palet sayısı, palet ölçüsü ve ağırlığı, bina yüksekliği ve koridor sayısı, sistemin geri kalanını belirler. Yükseklik arttıkça metrekare başına kapasite artar, ama çelik yapı ağırlaşır ve stacker crane daha pahalı hale gelir. Doğru nokta, arsa maliyeti ile ekipman maliyetinin dengesidir.
 
@@ -16,7 +16,7 @@ Palet sayısı, palet ölçüsü ve ağırlığı, bina yüksekliği ve koridor 
 
 Raf sistemi, toplam bedelin en büyük kalemlerinden biridir ve büyük ölçüde **çelik tonajına** bağlıdır. Rafın binayı da taşıdığı **rack-supported** (raf taşıyıcılı) çözümlerde, raf ve bina tek yapı olarak tasarlanır; bu, ayrı bina + raf çözümüne göre toplam maliyeti ve süreyi değiştirir. Deprem bölgesi, kar ve rüzgâr yükü tonajı doğrudan artırır.
 
-## 3. Stacker crane ve konveyörler
+## 3. Crane ve konveyörler
 
 Her koridorda çalışan stacker crane'ler, sistemin "makine" tarafıdır. Adet; koridor sayısı ve istenen saatlik giriş-çıkış kapasitesiyle belirlenir. Ön bölgedeki konveyörler, asansörler ve transfer arabaları da bu grupta yer alır. Bu kalemler çoğunlukla **avro bazlı** fiyatlandığı için kur riski taşır.
 

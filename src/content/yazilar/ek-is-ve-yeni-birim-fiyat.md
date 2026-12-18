@@ -1,5 +1,5 @@
 ---
-title: "Ek iş ve yeni birim fiyat: talepten onaya süreç"
+title: "Ek iş ve yeni birim fiyat süreci"
 description: "Sözleşmede bulunmayan bir iş ortaya çıktığında teknik ofisin izlemesi gereken sıra: tespit, kayıt, fiyat analizi, onay ve hakedişe yansıtma."
 date: 2026-07-10
 category: Maliyet
@@ -8,15 +8,15 @@ tags: [ek-iş, yeni-birim-fiyat, sözleşme, hakediş, teknik-ofis]
 
 Hiçbir proje, sözleşme imzalandığı gün tarif edildiği gibi bitmez. Proje revizyonları, zemin sürprizleri ve işverenin yeni talepleri, sözleşmede **bulunmayan işleri** ortaya çıkarır. Bu işlerin parasını alabilmek, yapıldıkları kadar **kayıt altına alınma** biçimlerine bağlıdır.
 
-## 1. Tespit: bu iş gerçekten sözleşme dışı mı?
+## 1. Tespit
 
 İlk adım, işin mevcut pozlardan biriyle karşılanıp karşılanmadığını kontrol etmektir. Poz tanımı işi kapsıyorsa, yalnızca miktar artışı söz konusudur. Kapsamıyorsa, ya da iş farklı bir yöntem, malzeme veya koşul gerektiriyorsa, yeni birim fiyat gerekir.
 
-## 2. Kayıt: işe başlamadan önce
+## 2. Kayıt
 
 Sözleşme dışı iş, idare veya işveren talimatıyla ve **yazılı olarak** başlamalıdır. Talimatın tarihi, kapsamı, etkilenen paftalar ve fotoğraflar kayda geçmelidir. "Önce yapalım, sonra konuşuruz" yaklaşımı, işin yapılıp ödenmemesiyle sonuçlanan en yaygın hatadır.
 
-## 3. Fiyatın belirlenmesi
+## 3. Fiyat belirleme
 
 Kamu işlerinde yeni birim fiyatlar, ilgili mevzuattaki sıraya göre belirlenir: önce sözleşmedeki benzer birim fiyatlardan yararlanma, sonra resmi birim fiyatlar ve analizler, sonra piyasa rayiçleriyle analiz. Özel sektörde sözleşmedeki mekanizma esas alınır. Her iki durumda da güçlü bir dosyanın içeriği aynıdır:
 

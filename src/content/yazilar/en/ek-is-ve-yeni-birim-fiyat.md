@@ -1,7 +1,7 @@
 ---
 title: "Additional work and new unit rates: the process from request to approval"
 description: "The order the technical office should follow when work not in the contract arises: identification, recording, rate analysis, approval and inclusion in the progress payment."
-date: 2026-12-08
+date: 2026-07-10
 category: Maliyet
 tags: [additional-work, new-unit-rate, contract, progress-payment, technical-office]
 ---

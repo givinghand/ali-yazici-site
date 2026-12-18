@@ -1,7 +1,7 @@
 ---
 title: "Hakediş nedir, nasıl hesaplanır? Sıfırdan, örnekle anlatım"
 description: "Hakediş nedir, kim hazırlar, nasıl hesaplanır? Kümülatif mantık, ataşman, yeşil defter, kesintiler ve fiyat farkı: inşaatta hakedişi hiç bilmeyenler için en temelden, sayısal örnekle anlatım."
-date: 2026-12-18
+date: 2026-01-23
 category: Planlama
 tags: [hakediş, teknik-ofis, metraj, temel-bilgi, taşeron]
 ---

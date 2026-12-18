@@ -1,7 +1,7 @@
 ---
 title: "7 mistakes in preparing progress payments"
 description: "From quantities to measurement sheets, from deductions to price escalation: seven common mistakes that slow down the progress payment process in the technical office and lose money, and how to prevent them."
-date: 2026-12-16
+date: 2026-04-10
 category: Planlama
 tags: [progress-payment, technical-office, subcontractor, quantity-takeoff]
 ---

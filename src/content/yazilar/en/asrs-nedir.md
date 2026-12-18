@@ -1,7 +1,7 @@
 ---
 title: "What is an ASRS? Automated warehouses explained from scratch"
 description: "What an ASRS (automated storage and retrieval system) is, how it works, and what stacker crane, shuttle and miniload mean. A plain-language explanation for complete beginners."
-date: 2026-12-18
+date: 2026-11-13
 category: Maliyet
 tags: [ASRS, automated-warehouse, stacker-crane, warehouse, basics]
 ---

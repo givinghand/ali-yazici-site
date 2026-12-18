@@ -1,7 +1,7 @@
 ---
 title: "Doküman kontrolü ve revizyon yönetimi: sahada yanlış pafta kalmasın"
 description: "Numaralandırma, revizyon kodları, dağıtım listesi, eski paftaların geri çekilmesi ve RFI kaydı: teknik ofiste doküman kontrolünün temel kuralları."
-date: 2026-12-06
+date: 2026-09-04
 category: Dijital inşaat
 tags: [doküman-kontrol, revizyon, RFI, teknik-ofis, kalite]
 ---

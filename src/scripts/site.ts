@@ -33,12 +33,13 @@ function reveal() {
 function count(el: HTMLElement) {
   if (el.dataset.done) return;
   el.dataset.done = '1';
-  const to = +(el.dataset.to || 0);
-  if (reduce()) { el.textContent = String(to); return; }
+  const to = +(el.dataset.to || 0), dec = +(el.dataset.dec || 0);
+  const fmt = (v: number) => (dec ? v.toFixed(dec).replace('.', document.documentElement.lang === 'tr' ? ',' : '.') : String(Math.round(v)));
+  if (reduce()) { el.textContent = fmt(to); return; }
   const t0 = performance.now(), d = 1600;
   const step = (now: number) => {
     const k = Math.min(1, (now - t0) / d), e = 1 - Math.pow(1 - k, 4);
-    el.textContent = String(Math.round(to * e));
+    el.textContent = fmt(to * e);
     if (k < 1) requestAnimationFrame(step);
   };
   el.textContent = '0';

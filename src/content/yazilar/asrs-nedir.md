@@ -1,7 +1,7 @@
 ---
 title: "ASRS nedir? Otomatik depoyu sıfırdan, en basit haliyle anlatıyorum"
 description: "ASRS (otomatik depolama ve geri alma sistemi) nedir, nasıl çalışır, stacker crane, mekik ve miniload ne demek? Hiç bilmeyenler için en temelden, örneklerle anlatım."
-date: 2026-12-18
+date: 2026-11-13
 category: Maliyet
 tags: [ASRS, otomatik-depo, stacker-crane, depo, temel-bilgi]
 ---

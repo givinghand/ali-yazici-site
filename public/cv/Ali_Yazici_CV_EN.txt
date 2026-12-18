@@ -4,13 +4,13 @@ Civil Engineer | Site Operations Supervisor | Site Manager | Tendering & Estimat
 
 PROFESSIONAL SUMMARY
 --------------------
-İTÜ-educated civil engineer. 6+ years from Türkiye's mega projects to Qatar's fast-paced sites and New Zealand's high technical standards, working in site management, quality control, planning and progress payments, and tendering on a USD 1B+ project portfolio. Manages the quality–cost–time triangle with a zero-defect vision. Currently Site Operations Supervisor at ÜÇGE DRS; pursuing an M.S. in Construction Management at the University of Maryland. LEED Green Associate.
+İTÜ-educated civil engineer. 6+ years from Türkiye's mega projects to Qatar's fast-paced sites and New Zealand's high technical standards, working in site management, quality control, planning and progress payments, and tendering on a EUR 2B+ project portfolio. Manages the quality–cost–time triangle with a zero-defect vision. Currently Site Operations Supervisor at ÜÇGE DRS; pursuing an M.S. in Construction Management at the University of Maryland. LEED Green Associate.
 
 KEY ACHIEVEMENTS
 ----------------
-- Budget and cost optimisation: USD 750,000 net savings through value engineering and cross-discipline clash detection.
-- Time management: Critical-path optimisation in Primavera P6; structural and finishing works delivered 2 weeks early.
-- HSE leadership: 500,000+ man-hours without lost-time incidents on international highway and housing projects.
+- Budget and cost optimisation: EUR 700,000 net savings through value engineering and cross-discipline clash detection.
+- Project scale: Roles across more tha EUR 2 billion in project value: the Al Khor Expressway (EUR 1.95B), Folkart Mona Mavişehir (EUR 374M), Tual Adalar and the Abdi İbrahim ULMP ASRS.
+- Bids and tenders: Bid strategy for public and private tenders in Europe and Africa through take-off, unit-rate analysis, cash-flow and P&L scenarios.
 - Portfolio management: Progress payments, contracts and progress tracking of 84 subcontractors run through ERP with zero errors.
 
 WORK EXPERIENCE
@@ -18,21 +18,20 @@ WORK EXPERIENCE
 
 Site Operations Supervisor — 05/2026 – Present
 ÜÇGE DRS Depo Raf Sistemleri | İstanbul, Türkiye
-- Running site operations for warehouse racking-system projects: planning and coordinating installation crews, HSE and quality follow-up, and on-site coordination with project and client teams
+- Runs site operations on warehouse racking projects, led by the Abdi İbrahim ULMP automated warehouse (ASRS): planning and coordinating installation crews on the TRY 850 million ASRS build, tracking tolerances and quality, and coordinating on site with project and client teams
 Keywords: Warehouse racking, Site operations, Crew coordination, HSE
 
-Bid & Tender Engineer — 05/2024 – Present
+Bid & Tender Consultant (external) — 05/2024 – Present
 Metag Holding | Ankara, Türkiye
-- Cost analysis, unit-price research and quantity take-off for high-budget public and private infrastructure and building tenders in Europe and Africa
-- Compiled subcontractor and supplier bids against technical specifications; supported senior management decisions with risk analyses, cash-flow and P&L reports
+- External consultancy alongside my other roles: cost analysis, unit-rate research and take-off for high-value public and private infrastructure and building tenders in Europe and Africa
+- Levels subcontractor and supplier quotes into bid packages and supports bid decisions with risk, cash-flow and P&L scenarios
 Keywords: Tendering, Cost analysis, BOQ, Cash flow
 
 Site Manager — 04/2025 – 05/2026
 Folkart | İzmir, Türkiye
-- Managed structural and finishing works of a World Bank–standard mixed-use project of 28 residential and 7 commercial units
-- Led a team of 5 engineers and 60+ site staff; completed critical-path works 2 weeks ahead of plan with Primavera P6
-- Coordinated with the building inspection firm and local authorities; achieved zero accidents through proactive HSE measures
-Keywords: World Bank, Primavera P6, HSE, Team leadership
+- Site manager on Folkart Mona Mavişehir, a EUR 374 million (USD 400 million), 7-block premium residential development
+- Led 5 engineers and 60+ site staff through structural and finishing works; ran subcontractor take-off and payment checks and World Bank–standard progress, quality and environmental reporting
+Keywords: Premium residential, Structure and finishes, World Bank, Primavera P6
 
 Site Manager — 05/2024 – 04/2025
 HFC Group | Auckland, New Zealand
@@ -42,22 +41,22 @@ Keywords: NZ Building Code, BIM, Procore, ERP
 
 Planning & Progress Payment Engineer — 04/2023 – 05/2024
 Dağ Holding | Istanbul, Türkiye
-- Budget, planning and procurement for 15+ projects including a 148-apartment, 12-commercial-unit Emlak Konut development
-- Approved contracts, progress and payment files of 84 subcontractors via ERP with zero errors
-- Early detection of architectural–structural clashes and value engineering delivered USD 750,000 net savings
+- Budget, planning and procurement for 15+ projects in Dağ Holding's TRY 15 billion+ investment portfolio (2022), led by Tual Adalar, a 555-home, 6-block Emlak Konut development
+- Took contracts, progress and payment files of 84 subcontractors to approval in SAP ERP with zero errors
+- Delivered EUR 700,000 net savings through early detection of architectural–structural clashes and value engineering
 Keywords: Technical office, Progress payments, Value engineering, SAP ERP
 
 Site Engineer — 05/2022 – 04/2023
 Tekfen Construction | Doha, Qatar
-- Ran site production and quality inspections on a USD 250 million international highway project
-- Coordinated heavy equipment, asphalt and earthworks crews; ensured full compliance with FIDIC specifications
-- 500,000+ man-hours without lost-time incidents on supervised fronts; integrated root-cause analysis and CAPA into the quality system
+- Ran site works and quality inspections on the 34 km Al Khor Expressway, a QAR 7.6 billion (≈EUR 1.95 billion) contract
+- Coordinated heavy plant, asphalt and earthworks crews; ensured full compliance with FIDIC specifications and built root-cause analysis and CAPA into the quality system
+- Sites under supervision logged 500,000+ man-hours without a lost-time incident
 Keywords: Highway, FIDIC, Heavy equipment, Root-cause analysis
 
 Quality Control Engineer — 07/2021 – 05/2022
 Kalyon İnşaat | Istanbul, Türkiye
-- Quality control of high-rise structural and finishing works at Istanbul Finance Center – Ziraat Towers
-- Conformity checks against approved drawings, material approvals and testing; supported daily planning for 100+ workers, quantity take-off, timekeeping and delivery records
+- Quality control of high-rise structural and finishing works on the Ziraat Bank HQ Towers, Istanbul Finance Center (430,986 m², 46- and 40-floor towers, LEED Platinum)
+- Checked works against shop drawings, ran material approvals and tests; supported daily planning for 100+ site workers and archived take-off, timesheet and delivery records
 Keywords: QA/QC, High-rise, Material approvals, Quantity take-off
 
 EDUCATION

@@ -33,6 +33,7 @@ const yr = (s: string | null) => (s ? s.slice(0, 4) : tr ? 'Bugün' : 'Now');
           <p class="tl-org">{e.org} <span>· {e.place}</span></p>
           {e.project && <p class="tl-proj">{e.project}</p>}
           {e.kpis?.length > 0 && <div class="tl-kpis">{e.kpis.map(([v, l]: [string, string], k: number) => <div style={`--k:${k}`}><b>{v}</b><span>{l}</span></div>)}</div>}
+          {(e.sources?.length > 0 || e.budget_note) && <p class="tl-src">{e.sources?.length > 0 && <>{tr ? 'Proje verisi kaynağı: ' : 'Project data source: '}{e.sources.map(([l, u]: [string, string], k: number) => <>{k > 0 && ' · '}<a href={u} target="_blank" rel="noopener">{l}</a></>)}</>}{e.budget_note && <span class="tl-fx">{tr ? 'EUR çevrimi: ' : 'EUR conversion: '}{e.budget_note}</span>}</p>}
           <p class="tl-txt">{e.text}</p>
           <details class="tl-more">
             <summary><span>{tr ? `Görev ayrıntıları (${e.details.length})` : `Responsibilities (${e.details.length})`}</span><i aria-hidden="true"></i></summary>

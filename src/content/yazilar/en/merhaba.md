@@ -1,7 +1,7 @@
 ---
 title: "What will this site be about?"
 description: "One address for site notes, cost engines and academic work: the purpose of the site and what is coming next."
-date: 2026-12-17
+date: 2026-01-09
 category: Duyuru
 tags: [announcement, roadmap]
 ---

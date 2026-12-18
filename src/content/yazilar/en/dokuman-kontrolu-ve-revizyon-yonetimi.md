@@ -1,7 +1,7 @@
 ---
 title: "Document control and revision management: no wrong drawing left on site"
 description: "Numbering, revision codes, distribution lists, withdrawal of old drawings and RFI logs: the basic rules of document control in the technical office."
-date: 2026-12-06
+date: 2026-09-04
 category: Dijital inşaat
 tags: [document-control, revision, RFI, technical-office, quality]
 ---

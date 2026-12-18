@@ -1,7 +1,7 @@
 ---
 title: "How to build a unit rate analysis"
 description: "From material, labour and plant inputs to a unit rate: analysis structure, productivity and waste assumptions, overheads and profit, and keeping analyses up to date."
-date: 2026-12-12
+date: 2026-03-20
 category: Maliyet
 tags: [unit-rate, analysis, tender, cost, technical-office]
 ---

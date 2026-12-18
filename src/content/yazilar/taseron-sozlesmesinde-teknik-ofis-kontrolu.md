@@ -1,7 +1,7 @@
 ---
 title: "Taşeron sözleşmesinde teknik ofisin kontrol etmesi gereken 8 madde"
 description: "Kapsam, birim fiyat listesi, ölçüm kuralı, kesintiler, ödeme vadesi, fiyat farkı, iş programı ve İSG: taşeron sözleşmesi imzalanmadan önce teknik ofisin bakması gerekenler."
-date: 2026-12-09
+date: 2026-07-31
 category: Planlama
 tags: [taşeron, sözleşme, teknik-ofis, hakediş, satın-alma]
 ---

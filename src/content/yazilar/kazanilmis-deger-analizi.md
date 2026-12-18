@@ -1,7 +1,7 @@
 ---
 title: "Kazanılmış değer analizi (EVM) ile proje kontrolü"
 description: "PV, EV ve AC ile maliyet ve süre performansını tek tabloda okumak: CPI, SPI, tamamlanma tahmini ve teknik ofiste pratik kullanımı."
-date: 2026-12-07
+date: 2026-06-19
 category: Planlama
 tags: [kazanılmış-değer, EVM, maliyet-kontrol, planlama, raporlama]
 ---

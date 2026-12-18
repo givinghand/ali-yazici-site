@@ -10,7 +10,7 @@ The sentence "we have spent 60% of the budget" says nothing on its own. Is 60% o
 
 ## Three basic quantities
 
-- **PV (Planned Value):** The budget value of the work that should have been done to date according to the work programme. It is the planned line on the [S-curve](/en/posts/nakit-akisi-ve-s-egrisi).
+- **PV (Planned Value):** The budget value of the work that should have been done to date according to the work programme. It is the planned line on the [S-curve](/en/posts/cash-flow-and-s-curve).
 - **EV (Earned Value):** The budget value of the work **actually done** to date. Quantity done × budget unit rate.
 - **AC (Actual Cost):** The amount actually spent on the work done.
 
@@ -33,7 +33,7 @@ SPI = 36 ÷ 40 = **0.90**: the programme is 10% behind. CPI = 36 ÷ 40 = **0.90*
 
 ## Practical use in the technical office
 
-1. **The same breakdown:** For EVM to work, the work programme, budget and cost records must share the same breakdown. I explained why matching the programme to cost codes matters in the [work programme post](/en/posts/is-programi-ve-kritik-yol).
+1. **The same breakdown:** For EVM to work, the work programme, budget and cost records must share the same breakdown. I explained why matching the programme to cost codes matters in the [work programme post](/en/posts/construction-schedule-and-critical-path).
 2. **Measuring progress:** The reliability of EV depends on progress measurement. Where possible, quantities measured from the take-off should be used instead of percentage estimates.
 3. **Entering costs on time:** If AC comes in a month late, CPI looks misleadingly good. Work done but not yet invoiced should be entered as accruals.
 4. **Effect of inflation:** Under high inflation, AC inflates when compared with budget prices. When interpreting CPI, price increases and escalation income should be shown separately.

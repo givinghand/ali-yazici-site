@@ -19,7 +19,7 @@ WORK EXPERIENCE
 Site Operations Supervisor — 05/2026 – Present
 ÜÇGE DRS Depo Raf Sistemleri | İstanbul, Türkiye
 - Runs site operations on warehouse racking projects, led by the Abdi İbrahim ULMP automated warehouse (ASRS): planning and coordinating installation crews on the TRY 850 million ASRS build, tracking tolerances and quality, and coordinating on site with project and client teams
-Keywords: Warehouse racking, Site operations, Crew coordination, HSE
+Keywords: Warehouse racking, Site operations, Crew coordination, Cost control
 
 Bid & Tender Consultant (external) — 05/2024 – Present
 Metag Holding | Ankara, Türkiye
@@ -35,7 +35,7 @@ Keywords: Premium residential, Structure and finishes, World Bank, Primavera P6
 
 Site Manager — 05/2024 – 04/2025
 HFC Group | Auckland, New Zealand
-- Site operations for a luxury residential project built to New Zealand Building Code and international HSE standards
+- Site operations for a luxury residential project built to New Zealand Building Code and international standards
 - Technical coordination between local and international crews via BIM and Procore; quantities, budget and procurement controlled through ERP to minimise material waste
 Keywords: NZ Building Code, BIM, Procore, ERP
 
@@ -50,7 +50,6 @@ Site Engineer — 05/2022 – 04/2023
 Tekfen Construction | Doha, Qatar
 - Ran site works and quality inspections on the 34 km Al Khor Expressway, a QAR 7.6 billion (≈EUR 1.95 billion) contract
 - Coordinated heavy plant, asphalt and earthworks crews; ensured full compliance with FIDIC specifications and built root-cause analysis and CAPA into the quality system
-- Sites under supervision logged 500,000+ man-hours without a lost-time incident
 Keywords: Highway, FIDIC, Heavy equipment, Root-cause analysis
 
 Quality Control Engineer — 07/2021 – 05/2022
@@ -71,7 +70,7 @@ LEED Green Associate – U.S. Green Building Council; TOEFL iBT (105/120) – ET
 
 SKILLS
 ------
-Project & site management: Site management, Warehouse racking systems, Subcontractor management, HSE, Risk analysis, Logistics & site coordination
+Project & site management: Site management, Warehouse racking systems, Subcontractor management, Value engineering, Risk analysis, Logistics & site coordination
 Technical office & planning: Tendering & estimating, Quantity take-off (BOQ), Progress payments, Contract management (FIDIC), Budget & cost control
 Quality & standards: QA/QC, LEED / sustainable building, World Bank criteria, ISO 9001, Testing & commissioning
 Software: Primavera P6, MS Project, AutoCAD, Revit, Navisworks, SAP2000, SAP ERP, Procore, PlanGrid, Python, Power BI, MS Excel, MS Word, MS Outlook

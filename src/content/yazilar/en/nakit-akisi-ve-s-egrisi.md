@@ -22,7 +22,7 @@ Spending goes out in the month it is incurred; a progress payment, however, is u
 
 - **Retention and deductions** reduce the payment amount.
 - **The advance** provides cash at the start and is then recovered from payments.
-- **Price escalation** (in public works) is added on the income side; the index assumption matters here. Details are in the [price escalation post](/en/posts/fiyat-farki-nasil-hesaplanir).
+- **Price escalation** (in public works) is added on the income side; the index assumption matters here. Details are in the [price escalation post](/en/posts/price-escalation-calculation-turkish-public-works).
 
 ## 4. Financing need
 
@@ -30,7 +30,7 @@ The gap between the cumulative income curve and the cumulative cost curve shows 
 
 ## 5. Planned versus actual
 
-As the project progresses, actual spend and payments are plotted on the same chart. Actual progress falling below the planned curve is the monetary value of the delay. The method that takes this comparison a step further is [earned value analysis](/en/posts/kazanilmis-deger-analizi).
+As the project progresses, actual spend and payments are plotted on the same chart. Actual progress falling below the planned curve is the monetary value of the delay. The method that takes this comparison a step further is [earned value analysis](/en/posts/earned-value-analysis-evm).
 
 ## Practical tips
 

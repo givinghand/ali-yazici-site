@@ -19,7 +19,7 @@ PROFESYONEL ÖZET
 Saha Operasyonları Süpervizörü — 05/2026 – Halen
 ÜÇGE DRS Depo Raf Sistemleri | İstanbul, Türkiye
 - Abdi İbrahim ULMP otomatik depo (ASRS) projesi başta olmak üzere depo raf sistemleri projelerinde saha operasyonlarının yönetimi: 850 milyon TL bütçeli ASRS kurulumunda montaj ekiplerinin planlanması ve koordinasyonu, tolerans ve kalite takibi, proje ve müşteri ekipleriyle saha koordinasyonu
-Anahtar kelimeler: Depo raf sistemleri, Saha operasyonları, Ekip koordinasyonu, İSG
+Anahtar kelimeler: Depo raf sistemleri, Saha operasyonları, Ekip koordinasyonu, Maliyet kontrolü
 
 Teklif ve İhale Danışmanı (harici) — 05/2024 – Halen
 Metag Holding | Ankara, Türkiye
@@ -36,7 +36,7 @@ Anahtar kelimeler: Premium konut, Kaba ve ince imalat, Dünya Bankası, Primaver
 
 Şantiye Şefi — 05/2024 – 04/2025
 HFC Group | Auckland, Yeni Zelanda
-- Yeni Zelanda yapı yönetmeliklerine ve uluslararası İSG standartlarına uygun lüks konut projesinin saha operasyonları
+- Yeni Zelanda yapı yönetmeliklerine ve uluslararası standartlara uygun lüks konut projesinin saha operasyonları
 - Yerel ve yabancı ekipler arasında BIM ve Procore üzerinden teknik koordinasyon; metraj, bütçe ve tedarik süreçlerini ERP ile kontrol ederek malzeme israfını en aza indirdi
 Anahtar kelimeler: NZ Building Code, BIM, Procore, ERP
 
@@ -51,7 +51,6 @@ Saha Mühendisi — 05/2022 – 04/2023
 Tekfen Construction | Doha, Katar
 - 7,6 milyar QAR (≈1,95 milyar EUR) bedelli, 34 km'lik Al Khor Otoyolu projesinde saha imalatlarını ve kalite denetimlerini yürüttü
 - Ağır iş makinesi, asfalt ve toprak işleri ekiplerini koordine etti; imalatların FIDIC şartnamelerine tam uyumunu sağladı, kök neden analizi ve DÖF süreçlerini kalite sistemine entegre etti
-- Denetimindeki sahalarda 500.000+ adam-saat kayıp günlü kaza olmadan tamamlandı
 Anahtar kelimeler: Otoyol, FIDIC, Ağır iş makineleri, Kök neden analizi
 
 Kalite Kontrol Mühendisi — 07/2021 – 05/2022
@@ -73,7 +72,7 @@ LEED Green Associate – U.S. Green Building Council; TOEFL iBT (105/120) – ET
 
 YETKİNLİKLER
 ------------
-Proje ve saha yönetimi: Şantiye şefliği, Depo raf sistemleri, Taşeron yönetimi, İSG, Risk analizi, Lojistik ve saha koordinasyonu
+Proje ve saha yönetimi: Şantiye şefliği, Depo raf sistemleri, Taşeron yönetimi, Değer mühendisliği, Risk analizi, Lojistik ve saha koordinasyonu
 Teknik ofis ve planlama: İhale ve teklif, Metraj ve keşif (BOQ), Hakediş, Sözleşme yönetimi (FIDIC), Bütçe ve maliyet kontrolü
 Kalite ve standartlar: QA/QC, LEED / sürdürülebilir yapı, Dünya Bankası kriterleri, ISO 9001, Test ve devreye alma
 Yazılım: Primavera P6, MS Project, AutoCAD, Revit, Navisworks, SAP2000, SAP ERP, Procore, PlanGrid, Python, Power BI, MS Excel, MS Word, MS Outlook

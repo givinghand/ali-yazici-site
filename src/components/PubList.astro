@@ -17,6 +17,8 @@ const pubs = all
   .sort((a, b) => +b.data.date - +a.data.date);
 const link = (p: any) => (p.data.lang === 'en' ? `/en/publications/${slug(p)}` : `/yayinlar/${slug(p)}`);
 const types = [...new Set(pubs.map((p) => p.data.type))];
+// Taslaklar (draft: true) sayfası olmadan "hazırlanıyor" olarak listelenir; özet ve hedef yayın gösterilmez
+const drafts = (await getCollection('yayinlar', (p) => p.data.draft && !p.id.includes('_SABLON'))).sort((a, b) => +a.data.date - +b.data.date);
 const rev = new Date().toISOString().slice(0, 7).replace('-', '.');
 ---
 <Base lang={lang} title={T('Yayınlar', 'Publications')} description={T('Teknik makaleler, dergi yazıları, bildiriler ve çalışma metinleri: inşaat maliyeti, ASRS depo yatırımları ve proje kontrolü.', 'Technical articles, magazine pieces, conference papers and working papers on construction cost, ASRS warehouse investment and project controls.')} bodyClass="paper">
@@ -55,6 +57,25 @@ const rev = new Date().toISOString().slice(0, 7).replace('-', '.');
             ))}
           </ol>
         </>
+      )}
+      {drafts.length > 0 && (
+        <section class="pp-prep">
+          <h2>{T('Hazırlanan çalışmalar', 'Work in preparation')}</h2>
+          <p class="pp-lede">{T('Saha ve teknik ofis verisinden üretilen, yayın sürecindeki metinler. Tamamlandıkça yukarıdaki arşive eklenir.', 'Texts drawn from site and technical-office data, currently being prepared for publication. They join the archive above once complete.')}</p>
+          <ul class="pp-list pp-plan">
+            {drafts.map((p) => (
+              <li>
+                <span class="pp-row">
+                  <span class="pp-n">—</span>
+                  <span class="pp-e">
+                    <cite>{p.data.title}</cite>
+                    <span class="pp-tags"><span>{typ(p.data.type)}</span><span class="pp-wipt">{T('Hazırlanıyor', 'In preparation')} · {p.data.date.getUTCFullYear()}</span>{p.data.lang !== lang && <span>{T('İngilizce', 'In Turkish')}</span>}</span>
+                  </span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
     </div>
   </section>

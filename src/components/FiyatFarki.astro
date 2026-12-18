@@ -18,7 +18,7 @@ const rows = [
   { id: 'c', sym: 'M', label: T('Makine ve ekipman amortismanı', 'Machinery and equipment depreciation'), w: 0.1, codes: '28' },
 ];
 ---
-<Base lang={lang} title={T('Yİ-ÜFE fiyat farkı hesaplayıcı', 'Price escalation calculator (Turkish public works)')} description={T('Kamu yapım işlerinde F = An × B × (Pn − 1) formülüyle fiyat farkı: TÜFE ve Yİ-ÜFE alt sektör endeksleri otomatik gelir.', 'Price escalation for Turkish public works with F = An × B × (Pn − 1): CPI and PPI sub-sector indices load automatically.')} darkTop>
+<Base lang={lang} title={T('Fiyat farkı hesaplama (Yİ-ÜFE, TÜFE) — online', 'Price escalation calculator (Turkish public works)')} description={T('Ücretsiz online fiyat farkı hesaplama: kamu yapım işlerinde F = An × B × (Pn − 1). TÜFE ve Yİ-ÜFE alt sektör endeksleri otomatik gelir, hakediş fiyat farkı anında çıkar.', 'Price escalation for Turkish public works with F = An × B × (Pn − 1): CPI and PPI sub-sector indices load automatically.')} darkTop>
   <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-202'], [T('Tür', 'Type'), T('Canlı veri', 'Live data')], [T('Veri', 'Data'), 'TCMB · TÜİK'], [T('Çalışır', 'Runs'), T('Tarayıcıda', 'In browser')], [T('Gönderim', 'Uploads'), T('Yok', 'None')], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a> · {T('Canlı veri', 'Live data')}</p>

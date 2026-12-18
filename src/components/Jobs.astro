@@ -19,7 +19,7 @@ const yr = (s: string | null) => (s ? s.slice(0, 4) : tr ? 'Bugün' : 'Now');
     return (
       <article class:list={['tl-item', !e.end && 'on']} id={`p-${i}`} style={`--i:${i}`}>
         <span class="tl-dot" aria-hidden="true"></span>
-        <div class="tl-years" aria-hidden="true"><b>{yr(e.start)}</b><span>{yr(e.end)}</span></div>
+        <div class="tl-years" aria-hidden="true"><b>{yr(e.start)}</b><span>→ {yr(e.end)}</span></div>
         <div class="tl-card rv">
           <ProjMedia slug={slugify(e.org)} lang={lang} />
           <header class="tl-head">

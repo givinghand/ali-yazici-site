@@ -34,6 +34,30 @@ Site overheads (staff, site office, energy, insurance, bond costs) and head offi
 
 If an analysis is done once and left, it loses its validity within a few months. It needs updating as material prices and labour costs change. A practical way: link the inputs to index groups (cement and concrete, iron and steel, labour and so on) and update the analysis automatically as the index changes. The [structural frame cost engine](/en/tools/structural-frame-cost) updates its unit rates this way, using Yİ-ÜFE and TÜFE.
 
+## Worked example: 1 m² of ceramic wall tiling
+
+The figures are example values chosen to show the method; replace them with your own rates.
+
+| Input | Calculation | Amount (TRY/m²) |
+| --- | --- | --- |
+| Ceramic tiles | 1.08 m² (incl. waste) × TRY 450 | 486.00 |
+| Adhesive | 5 kg × TRY 12 | 60.00 |
+| Grout | 0.5 kg × TRY 30 | 15.00 |
+| **Material total** | | **561.00** |
+| Labour | (tradesman 3,500 + helper 2,200 TRY/day) ÷ 16 m²/day | 356.25 |
+| Equipment allowance | 3% of labour | 10.69 |
+| **Direct cost** | | **927.94** |
+| Overheads and profit | 25% | 231.98 |
+| **Unit rate (excl. VAT)** | | **1,159.92** |
+
+Now change one assumption: if the crew lays **12 m²** a day instead of 16, unit labour rises to TRY 475 and the unit rate becomes **TRY 1,312.81**. A 25% error in productivity moves the price by about **13%**, no less than the same error in material prices. That is why the first question in a negotiation should be "what productivity did you assume?"
+
+### Ready-made template
+
+I built this analysis in Excel with its formulas. Orange cells are inputs; change productivity, rates or the overhead percentage and the unit rate and sensitivity line update by themselves:
+
+**[Download the unit rate analysis template (.xlsx)](/sablonlar/birim-fiyat-analizi-sablonu.xlsx)**
+
 ## In short
 
 A good analysis consists of a measurable quantity, realistic productivity, justified waste and a clear overhead–profit structure. Such an analysis is also the strongest basis in a price negotiation.

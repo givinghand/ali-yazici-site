@@ -136,7 +136,15 @@
 .lang-rings .lr-code { color: var(--ink); line-height: 1; position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 26px; letter-spacing: .02em }
 .lang-rings b { font-size: 18px }
 .lang-rings span { color: var(--ink-2); font-size: 14px; line-height: 1.35 }
-@media (max-width: 480px) { .lang-rings { grid-template-columns: repeat(2, minmax(0, 1fr)) } .lang-rings li:first-child { grid-column: 1 / -1 } }
+/* Mobilde diller kompakt satırlar: halka solda, ad ve seviye sağda */
+@media (max-width: 560px) {
+  .lang-rings { grid-template-columns: 1fr; gap: 8px }
+  .lang-rings li { grid-template-columns: 52px minmax(0, 1fr); grid-template-rows: auto auto; justify-items: start; align-items: center; column-gap: 14px; row-gap: 0; text-align: left; padding: 10px 16px; border-radius: 16px }
+  .lang-rings .lr { grid-row: 1 / 3; width: 52px; height: 52px; margin: 0 }
+  .lang-rings .lr-code { font-size: 15px }
+  .lang-rings b { font-size: 16px; align-self: end }
+  .lang-rings li > span { font-size: 13px; align-self: start }
+}
 
 /* ── Referanslar: dönen ışıklı kenarlık ────────────────── */
 .refs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px }
@@ -144,13 +152,25 @@
 .ref-c:nth-child(2) { animation-delay: -2.3s } .ref-c:nth-child(3) { animation-delay: -4.6s }
 .ref-c:hover { transform: translateY(-4px) }
 @keyframes ref-spin { to { --ang: 360deg } }
-.ref-in { position: relative; overflow: hidden; height: 100%; border-radius: 24.4px; background: var(--paper-2); padding: 30px 26px 28px; display: grid; justify-items: start; align-content: start; gap: 6px }
-.ref-in .ic-quote { position: absolute; right: 20px; top: 20px; width: 46px; height: 46px; fill: color-mix(in srgb, var(--acc) 28%, transparent); stroke: none }
-.ref-av { position: relative; width: 66px; height: 66px; margin-bottom: 14px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 20px; color: #fff; background: linear-gradient(135deg, var(--acc), #0e2c4a) }
+.ref-in { position: relative; overflow: hidden; height: 100%; border-radius: 24.4px; background: var(--paper-2); padding: 0 26px 26px; display: grid; justify-items: start; align-content: start; gap: 6px }
+.ref-ban { position: relative; width: calc(100% + 52px); margin: 0 -26px; height: 118px; overflow: hidden; background-color: #0e2c4a }
+.ref-ban > img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(.85) contrast(1.05); opacity: .55; transition: filter .6s var(--ease), opacity .6s, transform 1.2s var(--ease) }
+.ref-ban::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14, 44, 74, .15), rgba(14, 44, 74, .65)) }
+.ref-c:hover .ref-ban > img { filter: none; opacity: .9; transform: scale(1.05) }
+.ref-lg { position: absolute; right: 16px; top: 16px; z-index: 1; display: grid; place-items: center; height: 40px; min-width: 40px; padding: 5px 10px; border-radius: 10px; background: #fff; box-shadow: 0 6px 16px -10px rgba(0, 0, 0, .5) }
+.ref-lg img { height: 28px; width: auto; max-width: 110px; object-fit: contain }
+.ref-lg b { font: 800 15px/1 var(--display); letter-spacing: .02em; color: #0e2c4a }
+.ref-av { position: relative; z-index: 1; width: 66px; height: 66px; margin: -33px 0 10px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 20px; color: #fff; background: linear-gradient(135deg, var(--acc), #0e2c4a); box-shadow: 0 0 0 4px var(--paper-2) }
 .ref-av i { position: absolute; inset: -7px; border-radius: 50%; border: 1.5px dashed var(--acc); animation: ic-rot 14s linear infinite }
-.ref-in h3 { font-size: 20px; line-height: 1.2; padding-right: 40px }
+.ref-in h3 { font-size: 20px; line-height: 1.2 }
 .ref-t { color: var(--ink-2); font-size: 14.5px; line-height: 1.45 }
 .ref-o { margin-top: 6px; font: 600 12.5px var(--mono); color: var(--acc-ink); text-transform: uppercase; letter-spacing: .04em }
+.ref-ctx { width: 100%; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--rule); display: grid; gap: 3px }
+.ref-ctx small { font: 500 11.5px var(--mono); color: var(--ink-2); text-transform: uppercase; letter-spacing: .05em }
+.ref-ctx span { font-size: 14px; font-weight: 600; line-height: 1.4 }
+.ref-ctx .ref-p { font-weight: 400; color: var(--ink-2) }
+.ref-a { margin-top: 10px; font-size: 14px; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px }
+.ref-a:hover { color: var(--acc-ink) }
 @media (max-width: 860px) {
   .refs { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(84%, 340px); overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 14px; margin: 0 calc(var(--gut) * -1); padding-inline: var(--gut); scroll-padding-inline: var(--gut); scrollbar-width: none }
   .refs::-webkit-scrollbar { display: none }
@@ -183,7 +203,7 @@
 .stage h2 span { --k: clamp(0, calc(var(--p) * 4 - var(--i) - .3), 1); display: block; padding-bottom: .06em; opacity: calc(.1 + var(--k) * .9); transform: translateY(calc((1 - var(--k)) * 30px)) scale(calc(.94 + var(--k) * .06)); filter: blur(calc((1 - var(--k)) * 6px)); color: var(--ink) }
 .stage h2 span:last-child { background: linear-gradient(90deg, var(--acc-ink), var(--num)); -webkit-background-clip: text; background-clip: text; color: transparent }
 .stage-orb { position: absolute; left: 50%; top: 50%; width: min(92vw, 920px); aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 26%, transparent), color-mix(in srgb, var(--num) 8%, transparent) 45%, transparent 66%); transform: scale(calc(.35 + var(--p) * .85)); opacity: calc(.15 + var(--p) * .85); pointer-events: none; z-index: -1 }
-@media (max-width: 700px) { .stage { height: 200vh } }
+@media (max-width: 700px) { .stage { height: 160vh } }
 
 /* ── Yaklaşım: düz sütunlar yerine cam kartlar ─────────── */
 .disc { gap: 16px; border-top: 0 }
@@ -217,10 +237,22 @@
 .contact li:hover { padding-left: 8px }
 
 @media (prefers-reduced-motion: reduce) {
-  .stage { height: auto } .stage-in { position: static; height: auto; padding: clamp(80px, 12vw, 160px) 20px }
+  .stage { height: auto } .stage-in { position: relative; height: auto; padding: clamp(80px, 12vw, 160px) 20px }
   .stage h2 span { filter: none; transform: none; opacity: 1 }
   .contact::before, .contact::after, .contact h2 { animation: none }
 }
 @media print { .stage { display: none } .contact::before, .contact::after { display: none } }
 @media (min-width: 561px) and (max-width: 1180px) { .disc { grid-template-columns: 1fr 1fr } }
 .disc h3 { overflow-wrap: break-word; hyphens: auto }
+
+/* Mobilde deneyim göstergeleri 2×2 dizilir; kart boyu kısalır */
+@media (max-width: 560px) { .tl-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px } .tl-kpis div { padding: 12px 12px 10px } .tl-kpis b { font-size: 18px } .tl-kpis span { font-size: 12px } }
+
+/* Yazı kapakları (PostCover.astro) */
+.post .pcv { display: block; width: calc(100% + 56px); max-width: none; height: auto; aspect-ratio: 40 / 17; margin: -28px -28px 4px; border-bottom: 1px solid var(--rule) }
+.post .pcv g:first-of-type { transition: transform .8s var(--ease); transform-origin: center }
+.post:hover .pcv g:first-of-type { transform: scale(1.04) }
+.tool .pcv { display: block; width: calc(100% + 56px); max-width: none; height: auto; aspect-ratio: 40 / 17; margin: -28px -28px 0; border-bottom: 1px solid var(--rule) }
+.tool.planned .pcv { opacity: .55; filter: grayscale(.6) }
+.tool:hover .pcv g:first-of-type { transform: scale(1.04) }
+.tool .pcv g:first-of-type { transition: transform .8s var(--ease); transform-origin: center }

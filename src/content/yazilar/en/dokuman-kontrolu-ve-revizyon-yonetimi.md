@@ -18,7 +18,7 @@ The revision number (A, B, C or 00, 01, 02) and the document's **status** are di
 
 ## 3. Document register
 
-The technical office keeps a **register** showing the current revision, status and date of every document. This list is the only correct answer to the question "which is the latest revision?". Quantities, payments and purchasing should be done with reference to this register; I covered the quantity side in the [quantity take-off post](/en/posts/metraj-cikarirken-dogruluk).
+The technical office keeps a **register** showing the current revision, status and date of every document. This list is the only correct answer to the question "which is the latest revision?". Quantities, payments and purchasing should be done with reference to this register; I covered the quantity side in the [quantity take-off post](/en/posts/quantity-takeoff-accuracy).
 
 ## 4. Distribution and withdrawal
 
@@ -34,7 +34,7 @@ Questions from site (RFIs) should be logged with a number, a date and a set resp
 
 ## 7. A digital common data environment
 
-A cloud-based common data environment (CDE) automates version control and distribution; the tablet on site always shows the current drawing. But the tool does not replace the procedure: without numbering and status rules, the digital environment becomes messy too. I covered its relationship with BIM in the [5D post](/en/posts/bim-ile-metraj-ve-5d-maliyet).
+A cloud-based common data environment (CDE) automates version control and distribution; the tablet on site always shows the current drawing. But the tool does not replace the procedure: without numbering and status rules, the digital environment becomes messy too. I covered its relationship with BIM in the [5D post](/en/posts/bim-quantity-takeoff-and-5d-cost).
 
 ## In short
 

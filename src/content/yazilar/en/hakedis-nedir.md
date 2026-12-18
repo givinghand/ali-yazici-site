@@ -50,15 +50,21 @@ They vary by contract and type of work, but common ones are:
 - **Materials and services:** materials, water, power or meals supplied by the client.
 - **Penalties:** delay or safety penalties defined in the contract.
 
-Rates differ per contract; copying one subcontractor's template to another is the most common mistake. I covered this and others in [7 mistakes when preparing progress payments](/en/posts/hakedis-hazirlarken-yapilan-7-hata).
+Rates differ per contract; copying one subcontractor's template to another is the most common mistake. I covered this and others in [7 mistakes when preparing progress payments](/en/posts/progress-payment-7-common-mistakes).
+
+### Ready-made template
+
+I prepared a payment summary template that shows the cumulative logic, the previous payment, deductions and VAT on one sheet. Enter your own items, rates and percentages in the orange cells; this month's gross and net amounts calculate by themselves:
+
+**[Download the progress payment summary template (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
 
 ## What is in a payment file?
 
 - **Cover and summary:** total value, previous payments, deductions, net payment.
-- **Quantity sheets:** how much of each item was done. I explained accurate take-off in [a separate post](/en/posts/metraj-cikarirken-dogruluk).
+- **Quantity sheets:** how much of each item was done. I explained accurate take-off in [a separate post](/en/posts/quantity-takeoff-accuracy).
 - **Measurement records (ataşman):** signed site measurements and sketches; the evidence behind the quantities.
 - **Green book (yeşil defter):** in Turkish public works, the official book where measurements and calculations are entered.
-- **Price escalation:** where the contract allows, the calculation of the inflation difference. See [the escalation post](/en/posts/fiyat-farki-nasil-hesaplanir) and check figures with the [price escalation calculator](/en/tools/price-escalation).
+- **Price escalation:** where the contract allows, the calculation of the inflation difference. See [the escalation post](/en/posts/price-escalation-calculation-turkish-public-works) and check figures with the [price escalation calculator](/en/tools/price-escalation).
 
 ## Unit rate or lump sum?
 
@@ -67,11 +73,11 @@ The contract type decides how payments are measured:
 - **Unit rate contract:** each item has a rate (m² of wall, m³ of concrete); you are paid for what you build. The example above is this type.
 - **Lump sum (turnkey) contract:** the total price is fixed; payments follow **percentages** in the programme, such as "frame 40% complete".
 
-What if work outside the contract comes up? Then a new rate is needed; see [variations and new unit rates](/en/posts/ek-is-ve-yeni-birim-fiyat).
+What if work outside the contract comes up? Then a new rate is needed; see [variations and new unit rates](/en/posts/variations-and-new-unit-rates).
 
 ## The end: final account
 
-When the last work is done, one final big payment is prepared: the **final account**. All quantities are checked one last time and retentions are released. Details in [final account and acceptance](/en/posts/kesin-hesap-ve-kabul-sureci).
+When the last work is done, one final big payment is prepared: the **final account**. All quantities are checked one last time and retentions are released. Details in [final account and acceptance](/en/posts/final-account-and-acceptance).
 
 ## Frequently asked questions
 
@@ -84,4 +90,4 @@ No. The payment certificate fixes the amount; the invoice is issued for that amo
 **What happens if too much was paid?**
 The cumulative system corrects the total in the next payment and deducts the difference automatically. The final correction happens in the final account.
 
-For the other jobs of the technical office, see [What does a technical office do?](/en/posts/teknik-ofis-nedir).
+For the other jobs of the technical office, see [What does a technical office do?](/en/posts/what-is-a-construction-technical-office).

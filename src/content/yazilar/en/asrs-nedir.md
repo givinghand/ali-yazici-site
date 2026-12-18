@@ -58,7 +58,7 @@ For a warehouse that moves few pallets occasionally, an ASRS is usually an unnec
 
 ## Why is it expensive?
 
-Because an ASRS is really **three jobs combined**: steel structure (racking and often the building), machinery (stacker cranes, conveyors) and software. On top come the floor, foundation, fire and seismic demands of a tall building. I broke these items down in [What drives the cost of an ASRS warehouse?](/en/posts/asrs-depo-maliyetini-ne-belirler). For a rough budget of your own project, use the [ASRS turnkey cost engine](/en/tools/asrs-turnkey).
+Because an ASRS is really **three jobs combined**: steel structure (racking and often the building), machinery (stacker cranes, conveyors) and software. On top come the floor, foundation, fire and seismic demands of a tall building. I broke these items down in [What drives the cost of an ASRS warehouse?](/en/posts/what-drives-asrs-warehouse-cost). For a rough budget of your own project, use the [ASRS turnkey cost engine](/en/tools/asrs-turnkey).
 
 ## Six terms you will hear often
 
@@ -78,6 +78,6 @@ In everyday use, yes. "High-bay warehouse" and "automated racking system" are al
 A forklift is a free-moving vehicle driven by a person. A stacker crane is fixed to its aisle, rail-guided and computer-controlled; it works much higher and more precisely.
 
 **Which standards apply?**
-EN 15512 and EN 15620 for racking, EN 528 for the machine, FEM 9.851 for performance, among others. I collected them all with official links in the [ASRS standards guide](/en/posts/asrs-standartlari-fem-en-rehberi).
+EN 15512 and EN 15620 for racking, EN 528 for the machine, FEM 9.851 for performance, among others. I collected them all with official links in the [ASRS standards guide](/en/posts/asrs-standards-guide-fem-en-vdi).
 
-As a next step, [types of warehouse racking](/en/posts/depo-raf-sistemleri-cesitleri) shows where ASRS sits in the racking world. For my site experience, see the [ÜÇGE DRS case file](/en/projects/ucge-drs-depo-raf-sistemleri).
+As a next step, [types of warehouse racking](/en/posts/warehouse-racking-system-types) shows where ASRS sits in the racking world. For my site experience, see the [ÜÇGE DRS case file](/en/projects/ucge-drs-depo-raf-sistemleri).

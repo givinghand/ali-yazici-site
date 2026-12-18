@@ -14,18 +14,18 @@ Weeks before the work is complete, a **pre-inspection** should be made: work tha
 
 ## 2. The snag list
 
-Defects found during acceptance are entered in a list with the person responsible and a closing date. The list should include photographs and locations; each closed item should be documented the same way. This routine is the end-of-project version of the [stage approval](/en/posts/yeni-zelanda-ve-turkiye-santiye-kulturu) logic in the quality process.
+Defects found during acceptance are entered in a list with the person responsible and a closing date. The list should include photographs and locations; each closed item should be documented the same way. This routine is the end-of-project version of the [stage approval](/en/posts/new-zealand-vs-turkey-construction-site-culture) logic in the quality process.
 
 ## 3. Final quantities
 
-The final account rests on the **final quantities** of all work done. If measurement sheets were prepared regularly during the job, the final quantities are largely their sum. If not, measuring work that has been closed in becomes impossible. So the quality of the final account is actually decided at the first progress payment; that is also why the [progress payment mistakes post](/en/posts/hakedis-hazirlarken-yapilan-7-hata) matters.
+The final account rests on the **final quantities** of all work done. If measurement sheets were prepared regularly during the job, the final quantities are largely their sum. If not, measuring work that has been closed in becomes impossible. So the quality of the final account is actually decided at the first progress payment; that is also why the [progress payment mistakes post](/en/posts/progress-payment-7-common-mistakes) matters.
 
 ## 4. The final account file
 
 A typical final account file contains:
 
 - Final quantities and measurement sheets,
-- Approved new unit rates and [additional work](/en/posts/ek-is-ve-yeni-birim-fiyat) approvals,
+- Approved new unit rates and [additional work](/en/posts/variations-and-new-unit-rates) approvals,
 - The final state of price escalation calculations,
 - Extension of time decisions,
 - As-built drawings,

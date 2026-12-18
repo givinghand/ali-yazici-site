@@ -18,7 +18,7 @@ Each activity's predecessor and successor are defined. Most relationships are "f
 
 ## 3. Duration estimate
 
-Duration = quantity ÷ (number of crews × crew productivity). The productivities from the quantities and the [unit rate analysis](/en/posts/birim-fiyat-analizi-nasil-yapilir) are reused here. Items where "no work is done but time passes", such as weather, curing times, approval and inspection appointments, should also be entered in the programme as separate activities.
+Duration = quantity ÷ (number of crews × crew productivity). The productivities from the quantities and the [unit rate analysis](/en/posts/how-to-do-unit-rate-analysis) are reused here. Items where "no work is done but time passes", such as weather, curing times, approval and inspection appointments, should also be entered in the programme as separate activities.
 
 ## 4. The critical path
 
@@ -40,4 +40,4 @@ The approved programme is frozen as the **baseline**. Then each week or month, a
 
 ## In short
 
-A good work programme is built with a breakdown consistent with cost, correct dependencies, productivity-based durations and regular updates. I explain the step from programme to cash flow in the [cash flow and S-curve post](/en/posts/nakit-akisi-ve-s-egrisi).
+A good work programme is built with a breakdown consistent with cost, correct dependencies, productivity-based durations and regular updates. I explain the step from programme to cash flow in the [cash flow and S-curve post](/en/posts/cash-flow-and-s-curve).

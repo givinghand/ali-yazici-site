@@ -257,3 +257,8 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
   .sn-k i, .ph::after, .empty::after, main .out .total::after, .tool .st::after { animation: none !important }
 }
 @media print { .ph { background: none !important; color: #000; margin: 0; min-height: 0 } .ph-cv, .ph-foot, .tocdock { display: none !important } .ph .phead h1, .ph .phead p.lede { color: #000; text-shadow: none } }
+
+/* Geniş tablolar: sağ kenarda gölge ve kaydırma ipucu (pagefx.ts → wideTables) */
+.prose table.wide { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent) }
+.prose table.wide.at-end { -webkit-mask-image: none; mask-image: none }
+.prose .tb-hint { margin: 0 0 6px; font: 500 12px var(--mono); color: var(--acc-ink); text-align: right }

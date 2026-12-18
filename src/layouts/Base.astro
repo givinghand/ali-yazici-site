@@ -17,11 +17,15 @@ interface Props { title?: string; description?: string; lang?: 'tr' | 'en'; imag
 const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false, alt, bodyClass } = Astro.props;
 const GC = import.meta.env.PUBLIC_GOATCOUNTER as string;
 const t = cv[lang];
-const fullTitle = title ? `${title} — Ali K. Yazıcı` : `Ali K. Yazıcı — ${t.title}`;
-const desc = description || t.tagline;
+// Uzun başlıklarda isim eki arama sonucunda kesildiği için eklenmez; açıklama ~155 karaktere sözcük sınırında kısaltılır
+const fullTitle = title ? (title.length > 44 ? title : `${title} — Ali K. Yazıcı`) : `Ali K. Yazıcı — ${t.title}`;
+const clip = (s: string, n = 155) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[\s,;:–—-]+$/, '') + '…');
+const desc = clip(description || t.tagline);
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
 const abs = (p: string) => new URL(B + p, Astro.site).href;
+// hreflang adresleri canonical ile aynı biçimde (sonda "/") verilmeli; dosya uzantılı yollar hariç
+const absPage = (p: string) => abs(p === '/' || /\.[a-z0-9]+$/i.test(p) || p.endsWith('/') ? p : p + '/');
 const path = Astro.url.pathname.slice(import.meta.env.BASE_URL.replace(/\/$/, '').length).replace(/\/$/, '') || '/';
 // Menü: iki dilde aynı yapı
 const links = lang === 'tr'
@@ -45,8 +49,9 @@ const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
   <meta name="author" content="Ali K. Yazıcı" />
   <meta name="theme-color" content="#0e2c4a" />
   <link rel="canonical" href={canonical} />
-  <link rel="alternate" hreflang="tr" href={abs(lang === 'tr' ? path : altHref)} />
-  <link rel="alternate" hreflang="en" href={abs(lang === 'en' ? path : altHref)} />
+  <link rel="alternate" hreflang="tr" href={absPage(lang === 'tr' ? path : altHref)} />
+  <link rel="alternate" hreflang="en" href={absPage(lang === 'en' ? path : altHref)} />
+  <link rel="alternate" hreflang="x-default" href={absPage(lang === 'tr' ? path : altHref)} />
   <link rel="alternate" type="application/rss+xml" title={lang === 'tr' ? 'Ali K. Yazıcı — Yazılar' : 'Ali K. Yazıcı — Posts'} href={lang === 'tr' ? '/rss.xml' : '/en/rss.xml'} />
   <link rel="sitemap" href="/sitemap-index.xml" />
   <meta property="og:type" content={type} />
@@ -83,10 +88,10 @@ const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
     <div class="intro-grid"></div>
     <div class="intro-c">
       <svg viewBox="0 0 120 120" class="intro-m"><rect x="4" y="4" width="112" height="112" /><path d="M14 92 L30 28 L46 92 M20 70 H40 M56 28 V92 M82 28 L57 62 L84 92 M88 28 L97 58 L106 28 M97 58 V92" /></svg>
-      <p class="intro-t"><span>Ali K. Yazıcı</span><span>İnşaat Mühendisi · Proje Kontrol</span></p>
+      <p class="intro-t"><span>Ali K. Yazıcı</span><span>{t.title} · {t.roles[0]}</span></p>
     </div>
     <span class="intro-n">000</span>
-    <span class="intro-k">PAFTA A-001 · YÜKLENİYOR</span>
+    <span class="intro-k">{lang === 'tr' ? 'PAFTA A-001 · YÜKLENİYOR' : 'SHEET A-001 · LOADING'}</span>
   </div>
   <div class="sbar" aria-hidden="true"></div>
   <a class="sr" href="#main">{lang === 'tr' ? 'İçeriğe geç' : 'Skip to content'}</a>

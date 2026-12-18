@@ -32,7 +32,7 @@ Ratios do not give a definite answer, but they catch large errors quickly. I use
 
 ## 5. Carry revisions into the quantities
 
-When the design is revised, which part of the take-off is affected should be recorded. If the revision number does not appear on the take-off sheet, which drawing was used for the payment becomes a matter of dispute. I describe the document side in the [revision management post](/en/posts/dokuman-kontrolu-ve-revizyon-yonetimi).
+When the design is revised, which part of the take-off is affected should be recorded. If the revision number does not appear on the take-off sheet, which drawing was used for the payment becomes a matter of dispute. I describe the document side in the [revision management post](/en/posts/construction-document-control-and-revisions).
 
 ## 6. A second pair of eyes
 

@@ -22,7 +22,7 @@ In Turkish public works, new unit rates are set in the order given in the releva
 
 - A description of the work and why it is outside the contract,
 - Quantity and take-off,
-- A [unit rate analysis](/en/posts/birim-fiyat-analizi-nasil-yapilir) with material, labour and plant inputs,
+- A [unit rate analysis](/en/posts/how-to-do-unit-rate-analysis) with material, labour and plant inputs,
 - The source of prices (quotations, invoices, official prices).
 
 ## 4. Approval
@@ -31,11 +31,11 @@ The rate does not enter the payment until the employer or authority approves it.
 
 ## 5. Effect on time
 
-Additional work means not only money but also **time**. The effect of the work on the critical path should be shown on the [work programme](/en/posts/is-programi-ve-kritik-yol) and, if needed, an extension of time should be requested at the same time. A time claim made afterwards is the hardest claim to prove.
+Additional work means not only money but also **time**. The effect of the work on the critical path should be shown on the [work programme](/en/posts/construction-schedule-and-critical-path) and, if needed, an extension of time should be requested at the same time. A time claim made afterwards is the hardest claim to prove.
 
 ## 6. Tracking table
 
-The technical office should keep a one-line tracking table for each additional work item: instruction date, status (in preparation, submitted, approved, rejected), amount, effect on time and the month it entered the payment. This table is also the backbone of the [final account](/en/posts/kesin-hesap-ve-kabul-sureci) at the end of the project.
+The technical office should keep a one-line tracking table for each additional work item: instruction date, status (in preparation, submitted, approved, rejected), amount, effect on time and the month it entered the payment. This table is also the backbone of the [final account](/en/posts/final-account-and-acceptance) at the end of the project.
 
 ## In short
 

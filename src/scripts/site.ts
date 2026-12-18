@@ -1,6 +1,6 @@
 // Tüm sayfalarda çalışan etkileşimler. View Transitions ile her sayfa geçişinde yeniden kurulur.
 import { hero } from './hero';
-import { intro, split, marquee, cursor, tilt, spotlight, rails, scrollFx, ripple } from './fx';
+import { intro, split, marquee, cursor, tilt, spotlight, rails, scrollFx, ripple, interact } from './fx';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -261,7 +261,7 @@ function init() {
   if (cv) cleanups.push(hero(cv));
   intro(); cursor();
   cleanups.push(split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
-  themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras()); scrollStory();
+  themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras()); scrollStory(); cleanups.push(interact());
 }
 
 document.addEventListener('astro:page-load', init);

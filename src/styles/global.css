@@ -459,6 +459,59 @@ h3.sub { font-size: 20px; margin: 36px 0 8px }
 .cur-ring.hov::before { transform: scale(1.7); background: color-mix(in srgb, var(--acc) 14%, transparent); border-color: var(--acc); opacity: 1 }
 .cur-ring.txt::before { transform: scale(.4); opacity: 0 }
 .cur-ring.down::before { transform: scale(.8) }
+/* başlık üzerinde: içi dolu, renkleri ters çeviren büyük daire */
+.cur-ring.ttl { mix-blend-mode: difference }
+.cur-ring.ttl::before { transform: scale(2.3); background: #fff; border-color: #fff; opacity: 1 }
+/* metin/görsel üzerinde: küçülen vurgu halkası */
+.cur-ring.read::before { transform: scale(.62); border-color: var(--acc); background: color-mix(in srgb, var(--acc) 20%, transparent); opacity: 1 }
+.cur-ring.dark.read::before { border-color: var(--acc-bp) }
+.cur-ring.dark.hov::before { border-color: var(--acc-bp); background: color-mix(in srgb, var(--acc-bp) 16%, transparent) }
+/* sistem imleci tamamen gizli: kendi imlecimiz var */
+html.cur-on, html.cur-on * { cursor: none !important }
+
+/* ==========================================================================
+   Her öğe etkileşimli: başlık, metin, görsel, bağlantı, buton
+   Masaüstünde :hover, dokunmatikte JS'in eklediği kısa süreli .tap
+   ========================================================================== */
+:root { --hov: var(--acc-ink); --mark: color-mix(in srgb, var(--acc) 22%, transparent); -webkit-tap-highlight-color: transparent }
+.bp, .foot, .nav.open { --hov: var(--acc-bp); --mark: color-mix(in srgb, var(--acc-bp) 26%, transparent) }
+
+/* başlıklar: renk akar, bölünmüş başlıklarda kelimeler dalga gibi kalkar */
+.ix-h { transition: color .45s var(--ease) }
+.ix-h.tap, .ix-h.tap * { color: var(--hov) }
+.ix-h.sx.sx-on.tap .w > span { transform: skewX(-9deg); transition: transform .5s var(--ease) calc(var(--i, 0) * 22ms) }
+
+/* metin blokları: fosforlu kalem satır satır soldan sağa çizilir */
+.ix-t { transition: color .35s }
+ay-hl { display: inline; background: linear-gradient(var(--mark), var(--mark)) no-repeat 0 88% / 0% .42em; -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: background-size .7s var(--ease) }
+.ix-t.tap ay-hl { background-size: 100% .42em }
+.ix-t.tap { color: var(--ink) }
+
+/* görseller */
+.ix-i { transition: transform .6s var(--ease), filter .4s }
+.ix-i.tap { transform: scale(1.025); filter: saturate(1.15) contrast(1.04) }
+
+/* bağlantı ve butonlar: dokunuşta kısa basılma hissi + renk */
+:where(a, button, summary, [role=button]) { transition: color .3s, background .3s, border-color .3s, transform .3s var(--ease), padding .3s var(--ease) }
+:where(a, button, summary, [role=button]).tap { color: var(--hov) }
+:is(.btn, button, .tool, .lt, .post, .cc, .metric, .tl-card, .bento-c, .edu-c, .snav a, .filters button).tap { transform: scale(.97) }
+.btn.tap { color: var(--paper) } .btn.tap::before { transform: none }
+.tl-card.tap, .bento-c.tap, .edu-c.tap, .post.tap, .tool.tap, .cc.tap, .metric.tap, .lt.tap { border-color: var(--acc) }
+.glow.tap::before { opacity: 1 }
+
+/* gövde içindeki sade bağlantılar: alttan çizgi büyür */
+main :is(p, li, dd, td, blockquote) a:not([class]), .foot a { text-decoration: none; background: linear-gradient(currentColor, currentColor) no-repeat 0 100% / 100% 1px; transition: background-size .4s var(--ease), color .3s }
+main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background-size: 0% 1px }
+
+@media (hover: hover) {
+  .ix-h:hover, .ix-h:hover * { color: var(--hov) }
+  .ix-h.sx.sx-on:hover .w > span { transform: skewX(-9deg); transition: transform .5s var(--ease) calc(var(--i, 0) * 22ms) }
+  .ix-t:hover ay-hl { background-size: 100% .42em }
+  .ix-t:hover { color: var(--ink) }
+  .ix-i:hover { transform: scale(1.025); filter: saturate(1.15) contrast(1.04) }
+  :where(a, button, summary, [role=button]):hover { color: var(--hov) }
+  main :is(p, li, dd, td, blockquote) a:not([class]):hover, .foot a:hover { background-size: 0% 1px; color: var(--hov) }
+}
 
 /* --- 3B kart eğimi --- */
 .tilt { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .6s var(--ease), border-color .3s; will-change: transform }

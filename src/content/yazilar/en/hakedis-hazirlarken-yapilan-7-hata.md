@@ -30,7 +30,7 @@ If additional work and new unit rates are carried out without written approval, 
 
 ## 6. Forgetting price escalation in a separate file
 
-In public works, price escalation is a natural part of the payment, and the index month is tied to **the work programme**. If payment and escalation are run by different people on different calendars, month and index mismatches appear. A check calculation by payment month can be made with the [price escalation calculator](/en/tools/price-escalation); I explained the subject in detail in [this post](/en/posts/fiyat-farki-nasil-hesaplanir).
+In public works, price escalation is a natural part of the payment, and the index month is tied to **the work programme**. If payment and escalation are run by different people on different calendars, month and index mismatches appear. A check calculation by payment month can be made with the [price escalation calculator](/en/tools/price-escalation); I explained the subject in detail in [this post](/en/posts/price-escalation-calculation-turkish-public-works).
 
 ## 7. Leaving ERP entry until after the payment
 

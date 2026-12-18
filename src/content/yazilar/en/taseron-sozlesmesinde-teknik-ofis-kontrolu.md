@@ -14,7 +14,7 @@ What the subcontractor will **not** do should be written as clearly as what it w
 
 ## 2. Unit rate schedule
 
-The description of each item should match the item in the main contract. If what is included in the description is not clear, the "this was not in the price" argument starts at payment time. How a new rate will be set for work not in the schedule should also be written; I describe the process in the [additional work post](/en/posts/ek-is-ve-yeni-birim-fiyat).
+The description of each item should match the item in the main contract. If what is included in the description is not clear, the "this was not in the price" argument starts at payment time. How a new rate will be set for work not in the schedule should also be written; I describe the process in the [additional work post](/en/posts/variations-and-new-unit-rates).
 
 ## 3. Measurement rule
 
@@ -26,7 +26,7 @@ The retention rate, its release conditions, the advance and recovery method, sha
 
 ## 5. Payment terms
 
-The subcontractor's payment term should be considered together with the collection term of payments under the main contract. Paying the subcontractor before the employer pays creates a gap in the [cash flow](/en/posts/nakit-akisi-ve-s-egrisi).
+The subcontractor's payment term should be considered together with the collection term of payments under the main contract. Paying the subcontractor before the employer pays creates a gap in the [cash flow](/en/posts/cash-flow-and-s-curve).
 
 ## 6. Price escalation and price adjustment
 

@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
 import { render, getCollection } from 'astro:content';
 import { PUBLIC_SITE } from '../data/site';
+import { enSlug } from '../data/enslugs';
 import { fmtDate, readMins } from '../data/site';
 import { tt, catName, href, type Lang } from '../i18n';
 interface Props { lang?: Lang; post: any; next: any; prev: any }
@@ -16,7 +17,7 @@ const related = pool.map((p) => [score(p), p] as const).filter(([s]) => s > 0).s
 const d = post.data;
 const all = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/')))).sort((a, b) => +a.data.date - +b.data.date);
 const sheetNo = all.findIndex((p) => p.id === post.id);
-const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${id.slice(3)}`);
+const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${enSlug(id)}`);
 const ld = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'BlogPosting', headline: d.title, description: d.description, datePublished: d.date.toISOString().slice(0, 10), dateModified: (d.updated || d.date).toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.tags.join(', '), author: { '@type': 'Person', name: 'Ali K. Yazıcı', url: PUBLIC_SITE }, mainEntityOfPage: PUBLIC_SITE + url(post.id) + '/' },
   { '@type': 'BreadcrumbList', itemListElement: [

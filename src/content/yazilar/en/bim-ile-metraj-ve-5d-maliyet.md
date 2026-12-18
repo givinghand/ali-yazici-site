@@ -16,24 +16,24 @@ BIM (Building Information Modelling) is often presented as a beautiful three-dim
 
 ## Pitfalls
 
-1. **The model does not know the measurement rule.** The net volume taken from the model may not match the contract's measurement rule. Beam–slab intersections, opening deductions and waste rules must be applied separately. I explained these rules in the [quantity take-off post](/en/posts/metraj-cikarirken-dogruluk).
+1. **The model does not know the measurement rule.** The net volume taken from the model may not match the contract's measurement rule. Beam–slab intersections, opening deductions and waste rules must be applied separately. I explained these rules in the [quantity take-off post](/en/posts/quantity-takeoff-accuracy).
 2. **The level of development may be insufficient.** The design model may not contain reinforcement, anchors or small details. Which item will be measured from the model and which by the traditional method should be decided at the start.
 3. **Modelling errors pass into the quantities.** Overlapping elements, wrong material assignments or walls modelled twice quietly distort the quantity. Clash detection is also part of the quantity check.
 
 ## Classification: linking the model to cost
 
-To link model elements to the item list, a common **classification** is needed. If each element is assigned an item code or cost code, the quantity from the model can be multiplied directly by the [unit rate analyses](/en/posts/birim-fiyat-analizi-nasil-yapilir). An unclassified model is beautiful but silent in terms of cost.
+To link model elements to the item list, a common **classification** is needed. If each element is assigned an item code or cost code, the quantity from the model can be multiplied directly by the [unit rate analyses](/en/posts/how-to-do-unit-rate-analysis). An unclassified model is beautiful but silent in terms of cost.
 
 ## 4D and 5D: time and money
 
-When model elements are linked to activities in the [work programme](/en/posts/is-programi-ve-kritik-yol), the construction sequence can be simulated. When cost is added to the same link, the planned spend for each month comes directly from the model, and the [S-curve](/en/posts/nakit-akisi-ve-s-egrisi) is updated together with the model.
+When model elements are linked to activities in the [work programme](/en/posts/construction-schedule-and-critical-path), the construction sequence can be simulated. When cost is added to the same link, the planned spend for each month comes directly from the model, and the [S-curve](/en/posts/cash-flow-and-s-curve) is updated together with the model.
 
 ## Where to start?
 
 - First run a pilot with a single item (for example, frame concrete and formwork).
 - Put the modelling and classification rules in writing.
 - Compare the model quantities with traditional quantities a few times; record the reasons for differences.
-- Set up a common data environment on the document side; I described the routine in the [document control post](/en/posts/dokuman-kontrolu-ve-revizyon-yonetimi).
+- Set up a common data environment on the document side; I described the routine in the [document control post](/en/posts/construction-document-control-and-revisions).
 
 ## In short
 

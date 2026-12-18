@@ -430,7 +430,7 @@ h3.sub { font-size: 20px; margin: 36px 0 8px }
 .intro-t { display: grid; justify-items: center; gap: 6px; overflow: hidden }
 .intro-t span { animation: rise .9s .35s var(--ease) both }
 .intro-t span:first-child { font: 800 clamp(28px, 5vw, 44px)/1 var(--display); font-stretch: 120% }
-.intro-t span:last-child { font: 500 12.5px var(--mono); color: #a9bed3; letter-spacing: .08em; text-transform: uppercase; animation-delay: .45s }
+.intro-t span:last-child { font: 500 12.5px var(--mono); color: #a9bed3; letter-spacing: .08em; text-transform: uppercase; animation-delay: .45s; text-align: center; max-width: min(86vw, 520px); line-height: 1.6 }
 .intro-n { position: absolute; right: var(--gut); bottom: 28px; font: 800 clamp(56px, 12vw, 150px)/.8 var(--display); font-stretch: 125%; color: var(--acc); font-variant-numeric: tabular-nums }
 .intro-k { position: absolute; left: var(--gut); bottom: 32px; font: 500 12px var(--mono); letter-spacing: .1em; color: #a9bed3 }
 

@@ -34,6 +34,30 @@ Fireyi "%5 koyalım" diye geçmek kolaydır, ama kalem bazında fark büyüktür
 
 Analiz bir kez yapılıp bırakılırsa, birkaç ay içinde geçerliliğini yitirir. Malzeme rayiçleri ve işçilik maliyeti değiştikçe güncellemek gerekir. Pratik bir yol: girdileri endeks gruplarına bağlamak (çimento ve beton, demir-çelik, işçilik gibi) ve endeks değiştikçe analizi otomatik güncellemek. [Kaba yapı maliyet motoru](/araclar/kaba-yapi-maliyet) birim fiyatları bu şekilde, Yİ-ÜFE ve TÜFE ile güncelliyor.
 
+## Örnek analiz: 1 m² seramik duvar kaplaması
+
+Rakamlar yöntemi göstermek için seçilmiş örnek değerlerdir; kendi rayiçlerinizle değiştirin.
+
+| Girdi | Hesap | Tutar (TL/m²) |
+| --- | --- | --- |
+| Seramik karo | 1,08 m² (fire dahil) × 450 TL | 486,00 |
+| Yapıştırıcı | 5 kg × 12 TL | 60,00 |
+| Derz dolgu | 0,5 kg × 30 TL | 15,00 |
+| **Malzeme toplamı** | | **561,00** |
+| İşçilik | (usta 3.500 + yardımcı 2.200 TL/gün) ÷ 16 m²/gün | 356,25 |
+| Ekipman payı | işçiliğin %3'ü | 10,69 |
+| **Doğrudan maliyet** | | **927,94** |
+| Genel gider ve kâr | %25 | 231,98 |
+| **Birim fiyat (KDV hariç)** | | **1.159,92** |
+
+Şimdi tek bir varsayımı değiştirelim: ekip günde 16 değil **12 m²** yapıyorsa birim işçilik 475 TL'ye çıkar ve birim fiyat **1.312,81 TL** olur. Yani verimdeki %25'lik bir hata fiyatı yaklaşık **%13** değiştiriyor; malzeme fiyatındaki aynı oranda bir hatadan daha az değil. Bu yüzden pazarlıkta ilk sorulması gereken soru "verimi neye göre aldınız?" sorusudur.
+
+### Hazır şablon
+
+Bu analizi formülleriyle birlikte Excel'de hazırladım. Turuncu hücreler girdi; verimi, rayiçleri ve genel gider oranını değiştirdiğinizde birim fiyat ve duyarlılık satırı kendiliğinden güncellenir:
+
+**[Birim fiyat analizi şablonunu indir (.xlsx)](/sablonlar/birim-fiyat-analizi-sablonu.xlsx)**
+
 ## Kısaca
 
 İyi bir analiz; ölçülebilir miktar, gerçekçi verim, gerekçeli fire ve açık bir genel gider–kâr yapısından oluşur. Böyle bir analiz, fiyat pazarlığında da en güçlü dayanaktır.

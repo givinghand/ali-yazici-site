@@ -20,35 +20,35 @@ An analogy: if the site team is the orchestra, the technical office holds the sc
 
 ### 1. Quantity take-off
 
-Measuring quantities from the drawings: cubic metres of concrete, tonnes of rebar, square metres of plaster. The alphabet of the technical office. See [accuracy in quantity take-off](/en/posts/metraj-cikarirken-dogruluk).
+Measuring quantities from the drawings: cubic metres of concrete, tonnes of rebar, square metres of plaster. The alphabet of the technical office. See [accuracy in quantity take-off](/en/posts/quantity-takeoff-accuracy).
 
 ### 2. Estimating
 
-Multiplying quantities by unit rates to estimate total cost. At tender stage this decides whether the company wins and makes money. How rates are built is in [unit rate analysis](/en/posts/birim-fiyat-analizi-nasil-yapilir).
+Multiplying quantities by unit rates to estimate total cost. At tender stage this decides whether the company wins and makes money. How rates are built is in [unit rate analysis](/en/posts/how-to-do-unit-rate-analysis).
 
 ### 3. Progress payments
 
-Claiming payment from the client and checking subcontractor payments; the most time-consuming job. For a from-scratch explanation, see [What is a progress payment?](/en/posts/hakedis-nedir).
+Claiming payment from the client and checking subcontractor payments; the most time-consuming job. For a from-scratch explanation, see [What is a progress payment?](/en/posts/what-is-a-progress-payment-hakedis).
 
 ### 4. Contracts and subcontractors
 
-Drafting and checking the technical clauses of subcontracts: scope, rate schedule, measurement rules, deductions. [Eight clauses to check in a subcontract](/en/posts/taseron-sozlesmesinde-teknik-ofis-kontrolu) is the checklist.
+Drafting and checking the technical clauses of subcontracts: scope, rate schedule, measurement rules, deductions. [Eight clauses to check in a subcontract](/en/posts/subcontract-review-technical-office-checklist) is the checklist.
 
 ### 5. Programme
 
-Planning the sequence and timing of the work and tracking delays. Basics in [work programme and critical path](/en/posts/is-programi-ve-kritik-yol).
+Planning the sequence and timing of the work and tracking delays. Basics in [work programme and critical path](/en/posts/construction-schedule-and-critical-path).
 
 ### 6. Cost control and reporting
 
-Comparing money spent with work done, forecasting cash flow and reporting monthly. [Cash flow and the S-curve](/en/posts/nakit-akisi-ve-s-egrisi) and [earned value analysis](/en/posts/kazanilmis-deger-analizi) are the tools.
+Comparing money spent with work done, forecasting cash flow and reporting monthly. [Cash flow and the S-curve](/en/posts/cash-flow-and-s-curve) and [earned value analysis](/en/posts/earned-value-analysis-evm) are the tools.
 
 ### 7. Document control
 
-Keeping drawings, revisions, correspondence and minutes in order, so nobody builds from an old revision. See [document control and revision management](/en/posts/dokuman-kontrolu-ve-revizyon-yonetimi).
+Keeping drawings, revisions, correspondence and minutes in order, so nobody builds from an old revision. See [document control and revision management](/en/posts/construction-document-control-and-revisions).
 
 ### 8. Variations, escalation and final account
 
-Building [new unit rates](/en/posts/ek-is-ve-yeni-birim-fiyat) for work outside the contract, calculating [price escalation](/en/posts/fiyat-farki-nasil-hesaplanir) and closing the [final account](/en/posts/kesin-hesap-ve-kabul-sureci).
+Building [new unit rates](/en/posts/variations-and-new-unit-rates) for work outside the contract, calculating [price escalation](/en/posts/price-escalation-calculation-turkish-public-works) and closing the [final account](/en/posts/final-account-and-acceptance).
 
 ## Who works there?
 
@@ -62,14 +62,14 @@ Usually **civil engineers**, **architects** and **construction technicians**. On
 | **Excel** | Quantities, payments, estimates, reports. The main tool. |
 | **AutoCAD** | Measuring from drawings, sketching measurement records. |
 | **MS Project or Primavera P6** | Programme and delay tracking. |
-| **BIM (Revit, Navisworks, etc.)** | Model-based quantities and 5D cost; see [BIM for quantities](/en/posts/bim-ile-metraj-ve-5d-maliyet). |
+| **BIM (Revit, Navisworks, etc.)** | Model-based quantities and 5D cost; see [BIM for quantities](/en/posts/bim-quantity-takeoff-and-5d-cost). |
 | **ERP (SAP and similar)** | Purchasing, subcontract and cost records. |
 
 Software can be learned; what really makes the difference is **order** and **attention to detail**. In the technical office a misplaced decimal can change a subcontractor's payment or the company's profit.
 
 ## Site or office?
 
-They complement each other. A technical office engineer with site experience knows what a quantity looks like on site and spots errors faster; a site engineer with office experience thinks better about cost and time. Seeing both early in a career is a big advantage. I compare roles across countries in [New Zealand and Türkiye site culture](/en/posts/yeni-zelanda-ve-turkiye-santiye-kulturu).
+They complement each other. A technical office engineer with site experience knows what a quantity looks like on site and spots errors faster; a site engineer with office experience thinks better about cost and time. Seeing both early in a career is a big advantage. I compare roles across countries in [New Zealand and Türkiye site culture](/en/posts/new-zealand-vs-turkey-construction-site-culture).
 
 ## Frequently asked questions
 

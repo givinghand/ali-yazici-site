@@ -52,6 +52,12 @@ Sözleşmeye ve işin türüne göre değişmekle birlikte sık görülen kesint
 
 Kesinti oranları her sözleşmede farklıdır; bir taşeronun şablonunu diğerine kopyalamak en sık yapılan hatadır. Bu ve benzeri hataları [hakediş hazırlarken yapılan 7 hata](/yazilar/hakedis-hazirlarken-yapilan-7-hata) yazısında anlattım.
 
+### Hazır şablon
+
+Kümülatif mantığı, önceki hakedişi, kesintileri ve KDV'yi tek sayfada gösteren bir hakediş icmali şablonu hazırladım. Turuncu hücrelere kendi pozlarınızı, birim fiyatlarınızı ve oranlarınızı girin; bu ayın brüt ve net tutarı kendiliğinden hesaplanır:
+
+**[Hakediş icmal şablonunu indir (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
+
 ## Bir hakediş dosyasında neler olur?
 
 - **Hakediş kapağı ve özeti (icmal):** Toplam tutar, önceki hakedişler, kesintiler, net ödeme.

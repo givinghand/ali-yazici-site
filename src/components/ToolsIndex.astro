@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from './Icon.astro';
+import PostCover from './PostCover.astro';
 import PageStage from './PageStage.astro';
 import { tools, toolStatus } from '../data/tools';
 import { tt, href, type Lang } from '../i18n';
@@ -21,7 +22,7 @@ const T = tt(lang);
     <div class="grid3">
       {tools.map((x, i) => (
         <a class:list={['tool rv', x.status]} style={`--rd:${(i % 3) * 0.08}s`} href={x.status === 'planned' ? undefined : href(`/araclar/${x.slug}`, lang)} aria-disabled={x.status === 'planned' ? 'true' : undefined}>
-          <Icon name="calc" />
+          <PostCover slug={`arac-${x.slug}`} cat={x.tr.tags[0]} />
           <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
           <h3>{x[lang].name}</h3>
           <p>{x[lang].text}</p>

@@ -141,3 +141,10 @@ body.paper .tocdock { font-family: var(--serif) }
   .pp-list a:hover { background: none; padding-inline: 0 }
 }
 .pp-body tbody tr:hover td:first-child { box-shadow: none }
+
+/* Hazırlanan çalışmalar */
+.pp-prep { margin-top: 56px }
+.pp-prep h2 { font-size: 24px; margin: 0 0 6px; text-align: center }
+.pp-prep .pp-lede { text-align: center; margin-bottom: 20px }
+.pp-plan .pp-row { display: grid; grid-template-columns: 3em 1fr; gap: 8px; padding: 18px 0; color: var(--ink-2) }
+.pp-plan cite { font-size: 18px; font-weight: 400 }

@@ -1,0 +1,86 @@
+---
+// Yazı kapağı: sitenin pafta diliyle, yazının konusuna göre çizilen küçük SVG levha.
+// Görsel dosyası gerekmez; konu yazı kısa adından (slug) ve kategoriden seçilir, ölçüler
+// kısa addan türetilen tohumla her yazıda biraz farklı çıkar.
+interface Props { slug: string; cat: string; no?: string }
+const { slug, cat, no = '' } = Astro.props;
+const s = slug.replace(/^en\//, '');
+let seed = [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+const rnd = () => ((seed = (seed * 1103515245 + 12345) >>> 0) % 1000) / 1000;
+const kind =
+  /asrs|raf/.test(s) ? 'rack' :
+  /fiyat-farki/.test(s) ? 'index' :
+  /nakit|kazanilmis/.test(s) ? 'scurve' :
+  /kritik|is-programi/.test(s) ? 'gantt' :
+  /bim|metraj|kaba/.test(s) ? 'iso' :
+  /hakedis|kesin-hesap|dokuman|taseron|teknik-ofis/.test(s) ? 'docs' :
+  /birim-fiyat|ek-is|ihale|yaklasik/.test(s) ? 'bars' :
+  /zelanda|kariyer/.test(s) || cat === 'Kariyer' ? 'route' :
+  cat === 'Maliyet' ? 'bars' : cat === 'Planlama' ? 'gantt' : cat === 'Kalite' ? 'docs' : 'note';
+const W = 400, H = 170;
+const bars = Array.from({ length: 7 }, (_, i) => 30 + i * 10 + rnd() * 40);
+const gantt = Array.from({ length: 5 }, (_, i) => { const x = 40 + i * 38 + rnd() * 20; return [x, 50 + rnd() * 70]; });
+const sc = Array.from({ length: 21 }, (_, i) => { const t = i / 20; const y = 1 / (1 + Math.exp(-10 * (t - .5 + (rnd() - .5) * .04))); return [40 + t * 300, 140 - y * 100]; });
+const idx = Array.from({ length: 13 }, (_, i) => [40 + i * 25, 130 - i * 6 - rnd() * 14]);
+---
+<svg class="pcv" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <pattern id={`g-${s}`} width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(180,210,240,.12)" /></pattern>
+  </defs>
+  <rect width={W} height={H} fill="#0e2c4a" />
+  <rect width={W} height={H} fill={`url(#g-${s})`} />
+  <g fill="none" stroke="#5fd0bf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    {kind === 'bars' && <>
+      <path d="M30 145H370" stroke="rgba(180,210,240,.5)" />
+      {bars.map((h, i) => <rect x={60 + i * 42} y={145 - h} width="22" height={h} fill="rgba(95,208,191,.14)" />)}
+      <path d={'M' + bars.map((h, i) => `${71 + i * 42} ${145 - h - 10}`).join(' L')} stroke="#f0915e" />
+    </>}
+    {kind === 'gantt' && <>
+      {gantt.map(([x, w], i) => <rect x={x} y={34 + i * 22} width={w} height="10" rx="2" fill="rgba(95,208,191,.18)" />)}
+      <path d={'M' + gantt.map(([x, w], i) => `${x + w} ${39 + i * 22}`).join(' L')} stroke="#f0915e" stroke-dasharray="4 4" />
+      <path d="M340 20V150" stroke="rgba(240,145,94,.7)" />
+    </>}
+    {kind === 'scurve' && <>
+      <path d="M40 140H350M40 140V30" stroke="rgba(180,210,240,.5)" />
+      <path d={'M' + sc.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join(' L')} />
+      <path d={'M' + sc.map(([x, y], i) => `${x.toFixed(1)} ${(y + 6 + i * .6).toFixed(1)}`).join(' L')} stroke="#f0915e" stroke-dasharray="5 4" />
+      {sc.filter((_, i) => i % 4 === 0).map(([x]) => <path d={`M${x} 140v4`} stroke="rgba(180,210,240,.5)" />)}
+    </>}
+    {kind === 'index' && <>
+      <path d="M30 140H370" stroke="rgba(180,210,240,.5)" />
+      <path d={'M' + idx.map(([x, y]) => `${x} ${y.toFixed(1)}`).join(' L')} />
+      {idx.map(([x, y]) => <circle cx={x} cy={y} r="2.4" fill="#0e2c4a" />)}
+      <text x="300" y="44" fill="#f0915e" stroke="none" font-family="monospace" font-size="15">Pn − 1</text>
+    </>}
+    {kind === 'rack' && <>
+      {Array.from({ length: 6 }, (_, i) => <path d={`M${70 + i * 46} 150V${26 + (i % 2) * 6}`} />)}
+      {Array.from({ length: 5 }, (_, j) => <path d={`M70 ${140 - j * 24}H300`} stroke="rgba(95,208,191,.55)" />)}
+      {Array.from({ length: 9 }, () => { const c = Math.floor(rnd() * 5), r = Math.floor(rnd() * 5); return <rect x={76 + c * 46} y={122 - r * 24} width="34" height="14" fill="rgba(240,145,94,.35)" stroke="#f0915e" />; })}
+      <path d="M330 150V20M322 20H338" stroke="#f0915e" />
+      <rect x="324" y={40 + rnd() * 80} width="12" height="16" stroke="#f0915e" />
+    </>}
+    {kind === 'iso' && <>
+      <path d="M200 30L290 78L200 126L110 78Z" />
+      <path d="M110 78V118L200 166V126M290 78V118L200 166" stroke="rgba(95,208,191,.6)" />
+      {Array.from({ length: 4 }, (_, i) => <path d={`M${132 + i * 22} ${90 + i * 12}L${222 + i * 22} ${42 + i * 12}`} stroke="rgba(95,208,191,.35)" />)}
+      <path d="M300 40H360M300 56H346M300 72H352" stroke="#f0915e" />
+    </>}
+    {kind === 'docs' && <>
+      {[0, 1, 2].map((k) => <path d={`M${120 + k * 14} ${32 - k * 8}H${250 + k * 14}V${152 - k * 8}H${120 + k * 14}Z`} fill="#0e2c4a" />)}
+      {Array.from({ length: 6 }, (_, i) => <path d={`M164 ${42 + i * 16}H${200 + rnd() * 60}`} stroke="rgba(95,208,191,.7)" />)}
+      <path d="M290 100l14 14 28-32" stroke="#f0915e" stroke-width="2.4" />
+    </>}
+    {kind === 'route' && <>
+      <path d={`M60 120C${120 + rnd() * 40} ${30 + rnd() * 40} ${230 + rnd() * 40} ${150 - rnd() * 30} 340 50`} stroke-dasharray="6 5" />
+      <circle cx="60" cy="120" r="7" fill="rgba(240,145,94,.4)" stroke="#f0915e" />
+      <circle cx="340" cy="50" r="7" fill="rgba(240,145,94,.4)" stroke="#f0915e" />
+    </>}
+    {kind === 'note' && <>
+      {Array.from({ length: 6 }, (_, i) => <path d={`M60 ${40 + i * 18}H${180 + rnd() * 160}`} stroke="rgba(95,208,191,.7)" />)}
+    </>}
+  </g>
+  <g font-family="monospace" font-size="10" fill="rgba(180,210,240,.75)">
+    <rect x={W - 92} y={H - 30} width="80" height="20" fill="none" stroke="rgba(180,210,240,.4)" />
+    <text x={W - 86} y={H - 16}>{s.startsWith('arac-') ? 'C-200' : no ? `B-1${no}` : 'B-100'}</text>
+  </g>
+</svg>

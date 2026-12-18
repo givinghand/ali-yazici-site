@@ -134,7 +134,7 @@ High-bay warehouses are among the hardest building types for fire protection. Th
 - **FM data sheets (especially DS 8-9):** insurer FM's in-rack sprinkler rules; [free access](https://www.fm.com/resources/fm-data-sheets)
 - **NFPA 13:** the US sprinkler standard; [NFPA 13 page](https://www.nfpa.org/codes-and-standards/nfpa-13-standard-development/13)
 
-Which rule applies is often decided by the **insurer**; that choice changes rack layout and in-rack sprinkler cost directly, so settle it at tender stage. I covered the cost effect in the [ASRS cost post](/en/posts/asrs-depo-maliyetini-ne-belirler).
+Which rule applies is often decided by the **insurer**; that choice changes rack layout and in-rack sprinkler cost directly, so settle it at tender stage. I covered the cost effect in the [ASRS cost post](/en/posts/what-drives-asrs-warehouse-cost).
 
 ## 5 practical tips when writing the specification
 
@@ -160,4 +160,4 @@ EN 528 for safety, FEM 9.311 for the steel structure, FEM 9.512 for mechanisms, 
 **Where can I download the standards for free?**
 EN standards are paid (bought from national bodies such as BSI, DIN or TSE). Some older FEM documents are free on the [FEM website](https://fem-eur.com/technical-guidance/), and FM data sheets are free.
 
-New to ASRS? Start with [What is an ASRS?](/en/posts/asrs-nedir) and [types of warehouse racking](/en/posts/depo-raf-sistemleri-cesitleri).
+New to ASRS? Start with [What is an ASRS?](/en/posts/what-is-asrs-automated-warehouse) and [types of warehouse racking](/en/posts/warehouse-racking-system-types).

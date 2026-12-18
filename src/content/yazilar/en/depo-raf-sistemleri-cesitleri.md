@@ -78,7 +78,7 @@ Arms without front uprights, for long goods: pipes, profiles, timber, sheets.
 
 ## 9. Automated racking (ASRS)
 
-Systems up to 30–40 metres high where stacker cranes or shuttles replace forklifts. Highest density and speed, but the most expensive option. I explain it in [What is an ASRS?](/en/posts/asrs-nedir).
+Systems up to 30–40 metres high where stacker cranes or shuttles replace forklifts. Highest density and speed, but the most expensive option. I explain it in [What is an ASRS?](/en/posts/what-is-asrs-automated-warehouse).
 
 ## Quick comparison
 
@@ -106,7 +106,7 @@ The relative cost column is only indicative; actual prices depend on load, heigh
 
 ## Safety and standards
 
-Whatever the type, racking is a steel structure and must be designed to a standard: EN 15512 for pallet racking, EN 15620 for tolerances, EN 16681 for seismic design and EN 15635 for use and periodic inspection. I collected them all with official links in the [ASRS standards guide](/en/posts/asrs-standartlari-fem-en-rehberi).
+Whatever the type, racking is a steel structure and must be designed to a standard: EN 15512 for pallet racking, EN 15620 for tolerances, EN 16681 for seismic design and EN 15635 for use and periodic inspection. I collected them all with official links in the [ASRS standards guide](/en/posts/asrs-standards-guide-fem-en-vdi).
 
 ## Frequently asked questions
 

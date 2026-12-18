@@ -124,7 +124,13 @@
         "team": null,
         "sources": [],
         "budget_eur": 15500000,
-        "budget_note": "850 milyon TL ÷ 54,86 (TCMB, 17.12.2026)"
+        "budget_note": "850 milyon TL ÷ 54,86 (TCMB, 17.12.2026)",
+        "case": {
+          "challenge": "Abdi İbrahim ULMP otomatik deposunda raf sistemi, binanın kendisini taşıyan yüksek bir çelik yapı. 850 milyon TL bütçeli kurulumda montaj, sevkiyat sırasına bağlı ilerliyor; aks, kot ve ankraj toleranslarındaki küçük bir sapma bile stacker crane devreye almasını ve kabulü geciktirebiliyor.",
+          "approach": "Montaj programını sevkiyat sırasına göre kurdum ve ekiplerin günlük iş emirlerini buna bağladım. Malzemeyi sahada karşılayıp eksik ve hasarlı parçayı montajdan önce ayırdım, iade ve tamamlamayı tedarikçiyle o gün başlattım. Toleransları her bölümde montaj ilerlerken ölçtüm; teslim öncesi kontrol listelerini müşteri ekibiyle önceden paylaştım.",
+          "result": "Eksik ve hasarlı parça montaj başlamadan yakalandığı için ekipler malzeme beklemeden çalıştı ve sökme–yeniden montaj yapılmadı. Stok mutabakatı sahada güncel tutuldu; kabul, teslim öncesi kontrol listeleriyle tek turda kapatılacak şekilde yürüyor.",
+          "lesson": "Raf montajında maliyetin büyük kısmı malzemede değil beklemede ve yeniden işte kaybediliyor. Parçayı montajdan önce, toleransı montaj sırasında kontrol etmek ikisini birden önlüyor."
+        }
       },
       {
         "org": "Metag Holding",
@@ -174,7 +180,13 @@
         "team": null,
         "sources": [],
         "budget_eur": null,
-        "budget_note": null
+        "budget_note": null,
+        "case": {
+          "challenge": "Avrupa ve Afrika'da kamu ve özel sektörün yüksek bütçeli altyapı ve üstyapı ihalelerinde teklif süresi kısa, kapsam geniş. Taşeron ve tedarikçi teklifleri farklı kapsamlarla geliyor; kapsam dışı bırakılan bir kalem, kazanılan ihaleyi zarara çevirebiliyor.",
+          "approach": "Her ihalede önce şartname ve sözleşme taslağından kapsam ve risk listesi çıkarıyorum. Paftalardan metrajı alıp poz bazlı birim fiyat analizini güncel rayiçlerle doğruluyorum. Taşeron ve tedarikçi tekliflerini aynı kapsam tablosuna oturtuyor, eksik kalemleri pazarlıktan önce işaretliyorum. Sonucu yaklaşık maliyet, nakit akışı ve kâr-zarar senaryolarıyla tek bir karar tablosunda topluyorum.",
+          "result": "Üst yönetim teklif fiyatına ve risk payına, kapsamı aynı tabloya oturtulmuş ve senaryolarla sınanmış verilerle karar veriyor. İhale dosyaları, yeterlilik ve teminat evraklarıyla birlikte eksiksiz ve süresinde teslim ediliyor.",
+          "lesson": "İhalede en pahalı hata yanlış birim fiyat değil, görülmeyen kapsam. Teklifleri aynı tabloya oturtmak pazarlıktan önce paranın nerede kaçtığını gösteriyor."
+        }
       },
       {
         "org": "Folkart",
@@ -295,7 +307,13 @@
         "team": null,
         "sources": [],
         "budget_eur": null,
-        "budget_note": null
+        "budget_note": null,
+        "case": {
+          "challenge": "Auckland'daki lüks konut projesinde imalatlar Yeni Zelanda yapı yönetmeliğine (NZBC) ve belediye denetimlerine bağlı ilerliyordu. Yerel ve yabancı ekipler, alt yükleniciler ve tasarım disiplinleri arasındaki ara yüz işleri, bekleme ve malzeme fazlası riskini artırıyordu.",
+          "approach": "Building consent ve belediye inspection randevularını iş programına sabit kilometre taşı olarak işledim. Disiplinler arası çakışmaları BIM modelinde imalattan önce bulup RFI ile kapattım; RFI, doküman ve saha kayıtlarını Procore'da tek yerde tuttum. ERP'deki sipariş miktarlarını model metrajıyla eşleştirdim ve ara yüz işlerini sıralayarak ekiplerin birbirini beklemesini azalttım.",
+          "result": "Çakışmalar sahaya inmeden çözüldüğü için yeniden iş azaldı. Sipariş miktarları model metrajına bağlandığı için malzeme firesi ve fazla sipariş düştü; bütçe ve satın alma ERP üzerinden izlenebilir kaldı.",
+          "lesson": "Model metrajı ile sipariş miktarını eşlemek, sahada israfı önlemenin en ucuz yolu. Denetim randevularını programın parçası yapmak da beklemeyi plana çeviriyor."
+        }
       },
       {
         "org": "Dağ Holding",
@@ -496,7 +514,13 @@
           ]
         ],
         "budget_eur": null,
-        "budget_note": null
+        "budget_note": null,
+        "case": {
+          "challenge": "İstanbul Finans Merkezi'ndeki Ziraat Bankası Genel Müdürlük Kuleleri, 430.986 m² inşaat alanı ve 46 ile 40 katlı iki kulesiyle LEED Platinum hedefli bir yüksek yapı. Kaba ve ince imalatlar 100+ saha çalışanıyla aynı anda yürüyor; onaysız bir döküm ya da cephe ara yüzündeki bir hata pahalı yeniden işe dönüşebiliyordu.",
+          "approach": "Kalıp, donatı ve beton imalatlarında döküm öncesi kontrol formlarıyla aşama onayı düzeni kurdum; onay olmadan döküm yapılmadı. İnce işlerde ve 27 cephe sistemli kulelerde ara yüz detaylarını uygulama projesine göre denetledim. Malzeme onaylarını ve laboratuvar testlerini takip ettim; metraj, puantaj ve irsaliyeyi hakedişe doğrudan aktarılabilir düzende tuttum.",
+          "result": "Aşama onayı sayesinde dökümler kontrol formu tamamlanmadan yapılmadı ve uygunsuzluklar raporlanarak kapatıldı. Metraj, puantaj ve irsaliye kayıtları hakediş hazırlığında yeniden derlemeye gerek kalmadan kullanıldı.",
+          "lesson": "Kalite kontrolün maliyete en büyük katkısı, hatayı betondan önce yakalamak. Kayıtları ilk günden hakediş düzeninde tutmak da teknik ofisin işini yarıya indiriyor."
+        }
       }
     ],
     "education": [
@@ -869,7 +893,13 @@
         "team": null,
         "sources": [],
         "budget_eur": 15500000,
-        "budget_note": "TRY 850 million ÷ 54.86 (CBRT, 17 Dec 2026)"
+        "budget_note": "TRY 850 million ÷ 54.86 (CBRT, 17 Dec 2026)",
+        "case": {
+          "challenge": "In the Abdi İbrahim ULMP automated warehouse, the racking is a tall steel structure that carries the building itself. On a TRY 850 million installation, erection follows the delivery sequence, and a small deviation in grid, level or anchor tolerances can delay stacker crane commissioning and handover.",
+          "approach": "I built the erection programme around the delivery sequence and tied crews' daily work orders to it. Materials were received on site and missing or damaged parts were set aside before erection, with returns and replacements started with the supplier the same day. Tolerances were measured section by section as erection progressed, and pre-handover checklists were shared with the client team in advance.",
+          "result": "Because missing and damaged parts were caught before erection, crews never waited for material and nothing had to be dismantled and re-erected. Stock reconciliation stayed current on site, and handover is being run to close in a single round with the pre-handover checklists.",
+          "lesson": "In racking erection most cost is lost not in material but in waiting and rework. Checking parts before erection and tolerances during it prevents both."
+        }
       },
       {
         "org": "Metag Holding",
@@ -919,7 +949,13 @@
         "team": null,
         "sources": [],
         "budget_eur": null,
-        "budget_note": null
+        "budget_note": null,
+        "case": {
+          "challenge": "High-value public and private infrastructure and building tenders in Europe and Africa come with short bid periods and wide scope. Subcontractor and supplier quotes arrive with different scopes, and one excluded item can turn a won tender into a loss.",
+          "approach": "For each tender I first extract a scope and risk list from the specification and draft contract. I take quantities from the drawings and check item-based unit rate analyses against current market rates. Subcontractor and supplier quotes are levelled into one scope table, and missing items are flagged before negotiation. The result goes into a single decision table with the estimate, cash flow and profit-and-loss scenarios.",
+          "result": "Senior management sets the bid price and risk allowance on data that is levelled to one scope and tested with scenarios. Tender packages, qualification and bond documents are submitted complete and on time.",
+          "lesson": "The most expensive tender mistake is not a wrong unit rate but unseen scope. Levelling quotes into one table shows where money leaks before negotiation starts."
+        }
       },
       {
         "org": "Folkart",
@@ -1040,7 +1076,13 @@
         "team": null,
         "sources": [],
         "budget_eur": null,
-        "budget_note": null
+        "budget_note": null,
+        "case": {
+          "challenge": "On the Auckland luxury residential project, works progressed subject to the New Zealand Building Code (NZBC) and council inspections. Interfaces between local and international crews, subcontractors and design disciplines raised the risk of waiting time and surplus material.",
+          "approach": "I fixed building consent and council inspection bookings into the programme as milestones. Clashes between disciplines were found in the BIM model before construction and closed through RFIs, with RFIs, documents and site records kept in one place in Procore. Order quantities in the ERP were matched to model quantities, and interface works were sequenced so crews waited less on each other.",
+          "result": "Clashes were resolved before reaching site, which cut rework. With orders tied to model quantities, material waste and over-ordering fell, and budget and procurement stayed traceable in the ERP.",
+          "lesson": "Matching model quantities to order quantities is the cheapest way to prevent waste on site. Treating inspection bookings as part of the programme turns waiting into planning."
+        }
       },
       {
         "org": "Dağ Holding",
@@ -1241,7 +1283,13 @@
           ]
         ],
         "budget_eur": null,
-        "budget_note": null
+        "budget_note": null,
+        "case": {
+          "challenge": "The Ziraat Bank Headquarters Towers at Istanbul Finance Center, with 430,986 m² of floor area and two towers of 46 and 40 storeys, targeted LEED Platinum. Structural and finishing works ran in parallel with 100+ site workers, and an unapproved pour or a façade interface error could turn into costly rework.",
+          "approach": "I set up a stage-approval routine with pre-pour checklists for formwork, rebar and concrete, and no pour went ahead without approval. In finishing works and on the towers' 27 façade systems I inspected interface details against the construction drawings. I tracked material approvals and laboratory tests, and kept quantities, timesheets and delivery notes in a format that fed straight into progress payments.",
+          "result": "With stage approval, no pour went ahead before its checklist was complete, and non-conformances were reported and closed. Quantity, timesheet and delivery records were used in payment preparation without being compiled again.",
+          "lesson": "Quality control saves the most money by catching errors before the concrete. Keeping records in payment-ready form from day one halves the technical office's work."
+        }
       }
     ],
     "education": [

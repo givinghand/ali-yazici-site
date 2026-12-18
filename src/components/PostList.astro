@@ -4,13 +4,15 @@ import PageStage from './PageStage.astro';
 import { getCollection } from 'astro:content';
 import { fmtDate, readMins } from '../data/site';
 import { tt, catName, type Lang } from '../i18n';
+import PostCover from './PostCover.astro';
+import { enSlug } from '../data/enslugs';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang), tr = lang === 'tr';
 const posts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/')))).sort((a, b) => +b.data.date - +a.data.date);
 const cats = [...new Set(posts.map((p) => p.data.category))];
 const REV = new Date().toISOString().slice(0, 7).replace('-', '.');
-const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${id.slice(3)}`);
+const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${enSlug(id)}`);
 ---
 <Base lang={lang} title={T('Yazılar', 'Posts')} description={T('Saha notları, maliyet ve planlama analizleri, inşaat yönetimi üzerine yazılar.', 'Site notes, cost and planning analysis, and writing on construction management.')} darkTop>
   <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'B-100'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Kategori', 'Categories'), String(cats.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`], ['Rev.', REV]]}>
@@ -32,6 +34,7 @@ const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${id.slice(3)}`)
     <div class="grid3" id="posts">
       {posts.map((p, i) => (
         <a class="post rv" data-cat={p.data.category} data-q={[p.data.title, p.data.description, ...p.data.tags, catName(p.data.category, lang)].join(' ').toLocaleLowerCase(tr ? 'tr' : 'en')} style={`--rd:${(i % 3) * 0.08}s`} href={url(p.id)}>
+          <PostCover slug={p.id} cat={p.data.category} no={String(i + 1).padStart(2, '0')} />
           <span class="meta"><b>{catName(p.data.category, lang)}</b><span>{fmtDate(p.data.date, lang)}</span><span>{readMins(p.body)} {T('dk', 'min')}</span></span>
           <h3>{p.data.title}</h3>
           <p>{p.data.description}</p>

@@ -1,4 +1,5 @@
 import { defineConfig } from 'astro/config';
+import fs from 'node:fs';
 import sitemap from '@astrojs/sitemap';
 
 // Yayın adresi. GitHub Actions bunu GitHub Pages ayarlarından otomatik verir (SITE_URL, BASE_PATH).
@@ -11,7 +12,8 @@ const GC = (process.env.GOATCOUNTER || '').trim().toLowerCase();
 if (GC && !/^[a-z0-9-]{2,40}$/.test(GC)) throw new Error('GOATCOUNTER geçersiz: yalnızca hesap kodu girin');
 const GC_HOST = GC ? `https://${GC}.goatcounter.com` : '';
 // Yalnızca yönlendirme yapan (noindex) sayfalar site haritasına girmez
-const REDIRECTS = ['/hakkimda/', '/projeler/'];
+const OLD_EN = [...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'([a-z0-9-]+)': '([a-z0-9-]+)'/g)].filter((m) => m[1] !== m[2]).map((m) => `/en/posts/${m[1]}/`);
+const REDIRECTS = ['/hakkimda/', '/projeler/', ...OLD_EN];
 
 export default defineConfig({
   site: SITE,

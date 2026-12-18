@@ -93,7 +93,20 @@
         "scene": "racks",
         "coord": "TR",
         "project": "Depo raf sistemleri sahaları",
-        "kpis": [],
+        "kpis": [
+          [
+            "İSG",
+            "yükseklik, forklift, platform"
+          ],
+          [
+            "Tolerans",
+            "aks, kot, ankraj kontrolü"
+          ],
+          [
+            "Kabul",
+            "teslim öncesi kontrol listeleri"
+          ]
+        ],
         "image": "",
         "details": [
           "Raf sistemi montaj programının hazırlanması; ekiplerin günlük iş emirleri ve saha önceliklerinin belirlenmesi.",
@@ -200,7 +213,13 @@
           "Taşeron ekiplerin koordinasyonu, imalat kabul ve kalite kontrolleri; uygunsuzlukların kapatılması.",
           "Dünya Bankası raporlama formatlarında ilerleme, İSG ve çevre raporları.",
           "Yapı denetim firması, belediye ve altyapı kurumlarıyla resmî süreçler ve saha denetimleri."
-        ]
+        ],
+        "case": {
+          "challenge": "Dünya Bankası kriterlerinde yürütülen, 28 konut ve 7 ticari birimli karma kullanım projesinde kaba ve ince imalatlar aynı anda ilerliyordu. 5 mühendis ve 60+ saha personeliyle hem programı tutturmak hem de Dünya Bankası raporlama ve İSG beklentilerini karşılamak gerekiyordu.",
+          "approach": "İş programını Primavera P6'da güncel tuttum ve kritik hattı haftalık izledim; gecikme riski görülen kalemlere ekip ve ekipmanı önceden kaydırdım. Taşeron imalatlarını kabul ve kalite kontrolleriyle kapattım, yapı denetim ve yerel kurumlarla resmî süreçleri programın önünde yürüttüm. İSG'yi raporlama formatının değil günlük planın parçası yaptım.",
+          "result": "Kritik hat işleri plandan 2 hafta önce tamamlandı ve proje sıfır iş kazasıyla yürüdü. İlerleme, İSG ve çevre raporları Dünya Bankası formatlarında düzenli teslim edildi.",
+          "lesson": "Kritik hattı korumanın yolu, kaynağı gecikme ortaya çıktıktan sonra değil, risk görüldüğü hafta kaydırmak. Güvenlik de aynı mantıkla planın başında konuşulunca kendiliğinden işliyor."
+        }
       },
       {
         "org": "HFC Group",
@@ -298,7 +317,13 @@
           "Taşeron sözleşmeleri, ataşmanlar ve aylık hakedişlerin hazırlanması, kontrolü ve onay süreçleri.",
           "Mimari ve statik projelerin karşılaştırılarak çakışmaların erken tespiti; değer mühendisliği önerileri.",
           "SAP ERP üzerinden satın alma talepleri, tedarik takibi ve maliyet kodlaması."
-        ]
+        ],
+        "case": {
+          "challenge": "15'ten fazla projenin bütçe, program ve tedarik süreçleri aynı teknik ofisten yürüyordu. En büyüğü 148 daire ve 12 ticari birimli Emlak Konut projesiydi; 84 taşeronun sözleşme, ilerleme ve hakediş dosyası her ay aynı takvime sıkışıyordu. Tek bir hatalı hakediş hem nakit akışını hem de taşeron ilişkisini bozabiliyordu.",
+          "approach": "Hakediş, sözleşme ve satın alma kayıtlarını SAP ERP üzerinde aynı maliyet kodlarına bağladım; her taşeron için ilerleme ölçümü, ataşman ve kesinti kontrolü tek bir akışta yapıldı. Paralel olarak mimari ve statik projeleri karşılaştırıp çakışmaları imalattan önce işaretledim ve her biri için değer mühendisliği alternatifi hazırladım.",
+          "result": "84 taşeronun hakedişleri sıfır hatayla onaylandı. Erken tespit edilen çakışmalar ve değer mühendisliği önerileriyle 750.000 USD net tasarruf sağlandı; aylık bütçe–gerçekleşen raporları yönetime düzenli veri sağladı.",
+          "lesson": "Hakediş hatası çoğu zaman hesapta değil, kayıtlar arasındaki kopuklukta doğuyor. Sözleşme, ölçüm ve maliyet kodu aynı yerde buluştuğunda kontrol bir alışkanlığa dönüşüyor."
+        }
       },
       {
         "org": "Tekfen Construction",
@@ -344,7 +369,13 @@
           "FIDIC ve proje şartnamelerine göre test, numune ve muayene süreçleri; danışman ile imalat kabulleri.",
           "Uygunsuzlukların kök neden analizi ve düzeltici-önleyici faaliyetlerin (DÖF) takibi.",
           "Çok uluslu ekiplerle İngilizce saha iletişimi, günlük raporlar ve İSG denetimleri."
-        ]
+        ],
+        "case": {
+          "challenge": "250 milyon USD bütçeli uluslararası otoyol projesinde toprak işleri, alt temel, asfalt ve sanat yapıları; ağır iş makineleri ve çok uluslu ekiplerle, Körfez iklim koşullarında yürüyordu. Danışman, imalatların FIDIC ve proje şartnamelerine tam uyumunu bekliyordu.",
+          "approach": "Ağır iş makinesi ve ekip planını günlük imalat miktarlarına göre kurdum; test, numune ve muayeneleri imalat sırasına bağlayarak kabulleri bekletmeden aldım. Her uygunsuzluk için kök neden analizi yaptım ve düzeltici-önleyici faaliyetleri (DÖF) kalite sistemine işleyerek kapanana kadar takip ettim.",
+          "result": "Denetimimdeki sahalarda 500.000+ adam-saat kayıp günlü iş kazası olmadan tamamlandı; imalatlar FIDIC şartnamelerine %100 uyumla kabul edildi. Kök neden analizi ve DÖF süreçleri kalite sisteminin kalıcı parçası oldu.",
+          "lesson": "Ağır işlerde kalite ve güvenlik aynı disiplinden besleniyor: tekrar eden bir hatayı kök nedenine kadar izlemek, hem yeniden işi hem de riski azaltıyor."
+        }
       },
       {
         "org": "Kalyon İnşaat",
@@ -732,7 +763,20 @@
         "scene": "racks",
         "coord": "TR",
         "project": "Warehouse racking-system sites",
-        "kpis": [],
+        "kpis": [
+          [
+            "HSE",
+            "work at height, forklift, MEWP"
+          ],
+          [
+            "Tolerance",
+            "grid, level, anchor checks"
+          ],
+          [
+            "Handover",
+            "pre-handover checklists"
+          ]
+        ],
         "image": "",
         "details": [
           "Preparing the racking installation schedule; issuing daily work orders and setting site priorities for installation crews.",
@@ -839,7 +883,13 @@
           "Coordinating subcontractor crews, inspecting and accepting works, closing out non-conformities.",
           "Progress, HSE and environmental reporting in World Bank formats.",
           "Handling building-inspection, municipality and utility procedures and site audits."
-        ]
+        ],
+        "case": {
+          "challenge": "On a mixed-use scheme of 28 homes and 7 commercial units delivered to World Bank criteria, structural and finishing works ran at the same time. With 5 engineers and 60+ site staff, the programme had to hold while meeting World Bank reporting and HSE expectations.",
+          "approach": "I kept the programme current in Primavera P6 and tracked the critical path weekly, moving crews and equipment to at-risk activities before delays showed. Subcontractor works were closed out through inspection and quality checks, and permits with the building inspector and local authorities were run ahead of the programme. HSE was built into the daily plan, not just the report format.",
+          "result": "Critical-path works finished 2 weeks ahead of plan with zero accidents. Progress, HSE and environmental reports were delivered on schedule in World Bank formats.",
+          "lesson": "You protect the critical path by moving resources in the week a risk appears, not after the delay is visible. Safety works the same way when it is discussed at the start of the plan."
+        }
       },
       {
         "org": "HFC Group",
@@ -937,7 +987,13 @@
           "Preparing, checking and approving subcontracts, annexes and monthly progress payments.",
           "Cross-checking architectural and structural drawings to catch clashes early; value-engineering proposals.",
           "Purchase requests, procurement tracking and cost coding in SAP ERP."
-        ]
+        ],
+        "case": {
+          "challenge": "Budget, programme and procurement for 15+ projects ran through one technical office. The largest was the Emlak Konut scheme with 148 apartments and 12 commercial units; contract, progress and payment files for 84 subcontractors fell due on the same monthly calendar. A single wrong progress payment could hurt both cash flow and the subcontractor relationship.",
+          "approach": "I tied progress payments, contracts and purchasing to the same cost codes in SAP ERP, so measurement, attachments and deductions for every subcontractor were checked in one flow. In parallel I compared the architectural and structural drawings, flagged clashes before construction and prepared a value-engineering alternative for each.",
+          "result": "Progress payments for all 84 subcontractors were approved with zero errors. Early clash detection and value-engineering proposals delivered USD 750,000 in net savings, and monthly budget-versus-actual reports gave management steady data.",
+          "lesson": "Payment errors rarely come from the arithmetic; they come from gaps between records. Once contract, measurement and cost code meet in one place, control becomes a habit."
+        }
       },
       {
         "org": "Tekfen Construction",
@@ -983,7 +1039,13 @@
           "Running tests, sampling and inspections to FIDIC and project specifications; joint acceptance with the consultant.",
           "Root-cause analysis of non-conformities and follow-up of corrective/preventive actions.",
           "English-language coordination with multinational crews, daily reports and HSE inspections."
-        ]
+        ],
+        "case": {
+          "challenge": "On a USD 250M international highway project, earthworks, sub-base, asphalt and structures ran with heavy plant and multinational crews in Gulf conditions. The consultant expected full compliance with FIDIC and project specifications.",
+          "approach": "I built the plant and crew plan around daily production quantities and linked testing, sampling and inspections to the work sequence so approvals never held up production. Every non-conformance got a root-cause analysis, and corrective and preventive actions were logged in the quality system and tracked to closure.",
+          "result": "Sites under my supervision completed 500,000+ man-hours with zero lost-time incidents, and works were accepted with 100% FIDIC compliance. Root-cause analysis and CAPA became a permanent part of the quality system.",
+          "lesson": "On heavy civil works, quality and safety feed on the same discipline: tracing a repeated defect back to its root cause cuts both rework and risk."
+        }
       },
       {
         "org": "Kalyon İnşaat",

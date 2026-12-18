@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import Base from '../layouts/Base.astro';
 import Contact from './Contact.astro';
+import ProjMedia from './ProjMedia.astro';
 import { cv, fmtMonth, months, slugify } from '../data/site';
 interface Props { lang: 'tr' | 'en'; index: number }
 const { lang, index } = Astro.props;
@@ -45,7 +46,8 @@ const c = e.case || {};
 const title = `${e.project || e.org}`;
 ---
 <Base title={`${title} · ${e.org}`} description={e.text.slice(0, 155)} lang={lang} darkTop>
-  <section class="bp bp-grid" data-nav-dark style="margin-top:-69px;padding-top:69px">
+  <section class="bp bp-grid cs-stage" data-nav-dark style="margin-top:-69px;padding-top:69px">
+    <ProjMedia slug={s} lang={lang} hero eager />
     <header class="phead wrap cs-head">
       <p class="kicker">{L.kicker} · {String(index + 1).padStart(2, '0')}/{String(list.length).padStart(2, '0')}</p>
       <h1 class="cs-h1">{title}</h1>

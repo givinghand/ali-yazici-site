@@ -1,0 +1,16 @@
+{
+  "kalyon-insaat": {
+    "w": 1600, "h": 1198, "pos": "62% 40%", "rep": false,
+    "author": "Acode37", "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:IFM_G%C3%B6rsel.jpg",
+    "alt": { "tr": "Alacakaranlıkta İstanbul Finans Merkezi; ortada cam cepheli Ziraat Kuleleri", "en": "Istanbul Finance Center at dusk, with the glass Ziraat Towers in the centre" },
+    "caption": { "tr": "İstanbul Finans Merkezi, Ataşehir — Ziraat Kuleleri", "en": "Istanbul Finance Center, Ataşehir — Ziraat Towers" }
+  },
+  "tekfen-construction": {
+    "w": 1600, "h": 900, "pos": "50% 60%", "rep": true,
+    "author": "Ministry of Transport Qatar", "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lusail_Expressway.png",
+    "alt": { "tr": "Doha'da denizin kıyısından geçen çok şeritli otoyolun havadan görünümü", "en": "Aerial view of a multi-lane expressway running along the water in Doha" },
+    "caption": { "tr": "Doha otoyol ağı, havadan (Lusail Expressway)", "en": "Doha's expressway network from the air (Lusail Expressway)" }
+  }
+}

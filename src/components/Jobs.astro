@@ -2,6 +2,7 @@
 // Deneyim: kaydırdıkça dolan zaman çizgisi; her rol cam kart, ayrıntılar açılır panelde.
 import fs from 'node:fs';
 import { cv, fmtMonth, months, slugify } from '../data/site';
+import ProjMedia from './ProjMedia.astro';
 const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
 const t = cv[lang];
 const tr = lang === 'tr';
@@ -20,6 +21,7 @@ const yr = (s: string | null) => (s ? s.slice(0, 4) : tr ? 'Bugün' : 'Now');
         <span class="tl-dot" aria-hidden="true"></span>
         <div class="tl-years" aria-hidden="true"><b>{yr(e.start)}</b><span>{yr(e.end)}</span></div>
         <div class="tl-card rv">
+          <ProjMedia slug={slugify(e.org)} lang={lang} />
           <header class="tl-head">
             <div class="tl-logo">{lg ? <img src={lg} alt="" loading="lazy" decoding="async" /> : <span>{e.org.slice(0, 2)}</span>}</div>
             <div class="tl-meta">

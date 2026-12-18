@@ -111,7 +111,7 @@ const cvPdf = pdfOf(lang);
           <Icon name={icons[i]} />
           <h3>{h.title}</h3>
           <p>{h.text}</p>
-          <b>{big[i]}</b>
+          <b style={`--len:${big[i].length}`}>{big[i]}</b>
         </article>
       ))}
     </div>

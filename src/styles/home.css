@@ -138,5 +138,5 @@ main .tool .st { margin-top: 2px }
   .g-bar em { transition: none }
 }
 main .disc > article { container-type: inline-size }
-main .disc > article > b { font-size: min(34px, 12cqi); white-space: nowrap }
+main .disc > article > b { font-size: min(34px, 100cqi / var(--len, 6) * 1.45); white-space: nowrap }
 @media (max-width: 760px) { .pubx-ab { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; overflow: hidden } }

@@ -1,5 +1,5 @@
 ---
-title: "2026 yapı yaklaşık birim maliyetleri: sınıf tablosu ve örnek hesap"
+title: "2026 yapı yaklaşık birim maliyetleri"
 description: "2026 yapı yaklaşık birim maliyetleri tablosu (Resmî Gazete 33157): yapı sınıfı ve grubu nasıl seçilir, m² maliyeti nasıl hesaplanır, KDV ve sık yapılan hatalar, örnek hesapla."
 date: 2026-02-27
 category: Maliyet
@@ -10,7 +10,7 @@ Her yıl başında inşaat sektörünün beklediği bir tablo yayımlanır: **ya
 
 Hesabı elle yapmak istemezseniz [yapı yaklaşık maliyet hesaplayıcısı](/araclar/yapi-yaklasik-maliyet) sınıf ve grubu seçip alanı girdiğinizde toplamı, KDV'yi ve EUR karşılığını anında verir.
 
-## Yapı yaklaşık birim maliyeti nedir?
+## Birim maliyet nedir?
 
 Bakanlığın, yapıları karmaşıklığına ve kullanımına göre beş sınıfa ve gruplara ayırıp her grup için **metrekare başına** belirlediği yaklaşık maliyettir. Rakamlar:
 
@@ -54,7 +54,7 @@ Dördüncü madde benim en çok kullandığım: Bir teklif ya da fizibilite raka
 
 Örnek yapılar tebliğdeki uzun listeden kısaltılmıştır; kesin sınıflandırma için tebliğin kendisine bakın.
 
-## Yapım hangi gruba giriyor?
+## Yapınız hangi grupta?
 
 Grup seçimi hesabın en kritik adımıdır, çünkü iki komşu grup arasında metrekare başına binlerce lira fark vardır. Üç kural işinizi kolaylaştırır:
 

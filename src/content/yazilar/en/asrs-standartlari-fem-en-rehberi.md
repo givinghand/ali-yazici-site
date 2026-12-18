@@ -1,5 +1,5 @@
 ---
-title: "ASRS standards guide: what FEM, EN and VDI each cover (with official links)"
+title: "ASRS standards guide: FEM, EN and VDI"
 description: "Which job each standard covers in automated warehouse (ASRS) projects: FEM 9.xxx and 10.2.xx, EN 15512, EN 15620, EN 16681, EN 528, VDI 4486 and more, with links to the official sources."
 date: 2026-12-11
 category: Kalite
@@ -12,14 +12,14 @@ Short answer: the racking structure is designed to **EN 15512**, tolerances to *
 
 > Note: the list was checked against the official publishers' pages in December 2026. Standards get revised; confirm the current edition with the publisher before you write it into a contract.
 
-## First, the basics: FEM, EN, VDI and national adoptions
+## FEM, EN and VDI basics
 
 - **EN (European Norm):** the official standard published by CEN. National bodies adopt it unchanged and sell it under their own prefix (BS EN in the UK, DIN EN in Germany, TS EN in Türkiye). This is usually the binding reference in contracts.
 - **FEM:** technical rules of the European Materials Handling Federation (Fédération Européenne de la Manutention). Not an official standard but an **industry code**; in the ASRS world it is used as if it were one. Several EN standards actually grew out of FEM documents.
 - **VDI:** guidelines of the Association of German Engineers, often cited for performance and reliability measurement.
 - **Eurocodes (EN 1990–1999):** general structural design standards that racking standards refer to where they do not cover something themselves.
 
-## One table: which job, which standard?
+## Standards at a glance
 
 | Job / question | Main standard | Supporting document |
 |---|---|---|
@@ -39,7 +39,7 @@ Short answer: the racking structure is designed to **EN 15512**, tolerances to *
 | Machinery legislation (CE) | 2006/42/EC → (EU) 2023/1230 | National implementation |
 | Fire and sprinklers | EN 12845, FM DS 8-9, NFPA 13 | Local fire regulations |
 
-## 1. Racking: EN 15512 and its neighbours
+## 1. Racking
 
 ### EN 15512 — Structural design of adjustable pallet racking
 
@@ -85,7 +85,7 @@ The FEM racking group publishes codes that fill the gaps between EN standards. T
 
 **Official source:** [FEM Racking & Storage publications](https://www.fem-rands.org/publications)
 
-## 2. The machine side: stacker cranes and conveyors
+## 2. Cranes and conveyors
 
 ### EN 528 — Safety of rail-dependent S/R machines
 
@@ -122,11 +122,11 @@ Documents from the FEM Intralogistic Systems group form the backbone of ASRS spe
 
 The safety standard for pallet conveyors, lifts and transfer cars in the front zone, treated as machinery separate from the stacker crane.
 
-## 3. Legislation: CE marking
+## 3. CE marking
 
 An ASRS is **machinery** and must carry a CE mark. The [Machinery Directive 2006/42/EC](https://eur-lex.europa.eu/eli/dir/2006/42/oj) is replaced from **20 January 2027** by the [Machinery Regulation (EU) 2023/1230](https://eur-lex.europa.eu/eli/reg/2023/1230/oj). For projects commissioned in 2027 and later, the contract should state which legislation the declaration of conformity follows.
 
-## 4. Fire: sprinkler standards
+## 4. Fire and sprinklers
 
 High-bay warehouses are among the hardest building types for fire protection. Three sources are common in sprinkler design:
 
@@ -136,7 +136,7 @@ High-bay warehouses are among the hardest building types for fire protection. Th
 
 Which rule applies is often decided by the **insurer**; that choice changes rack layout and in-rack sprinkler cost directly, so settle it at tender stage. I covered the cost effect in the [ASRS cost post](/en/posts/what-drives-asrs-warehouse-cost).
 
-## 5 practical tips when writing the specification
+## 5 specification tips
 
 1. **State the edition:** write "to EN 15620:2021", not "to EN 15620".
 2. **Define the throughput method:** e.g. "double cycles per FEM 9.851".

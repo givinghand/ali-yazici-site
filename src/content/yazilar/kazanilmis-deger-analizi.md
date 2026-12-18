@@ -1,5 +1,5 @@
 ---
-title: "Kazanılmış değer analizi (EVM) ile proje kontrolü"
+title: "Kazanılmış değer analizi (EVM)"
 description: "PV, EV ve AC ile maliyet ve süre performansını tek tabloda okumak: CPI, SPI, tamamlanma tahmini ve teknik ofiste pratik kullanımı."
 date: 2026-06-19
 category: Planlama
@@ -31,7 +31,7 @@ Bütçesi 100 milyon TL olan bir işte, ay sonunda:
 
 SPI = 36 ÷ 40 = **0,90**: program %10 geride. CPI = 36 ÷ 40 = **0,90**: her 1 TL harcamayla 0,90 TL'lik iş yapılıyor. Bu verimlilik sürerse tamamlanma maliyeti tahmini (EAC) = bütçe ÷ CPI ≈ **111 milyon TL** olur.
 
-## Teknik ofiste pratik kullanım
+## Pratik kullanım
 
 1. **Aynı kırılım:** EVM'nin çalışması için iş programı, bütçe ve maliyet kayıtları aynı kırılımda olmalı. Programı maliyet kodlarıyla eşlemenin önemini [iş programı yazısında](/yazilar/is-programi-ve-kritik-yol) anlattım.
 2. **İlerlemenin ölçülmesi:** EV'nin güvenilirliği, ilerleme ölçümüne bağlıdır. Mümkün olduğunda yüzde tahmini yerine metrajla ölçülen miktar kullanılmalı.

@@ -30,7 +30,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
   <PageStage lang={lang} variant="post" meta={[[T('Pafta', 'Sheet'), `B-${String(101 + (sheetNo < 0 ? 0 : sheetNo)).padStart(3, '0')}`], [T('Kategori', 'Category'), catName(d.category, lang)], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Çizen', 'Drawn by'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
   <header class="phead wrap ph-art"><div class="article">
       <p class="kicker"><a class="link" href={href('/yazilar', lang)}>{T('Yazılar', 'Posts')}</a> · {catName(d.category, lang)}</p>
-      <h1 style="font-size:clamp(38px,6vw,72px)">{d.title}</h1>
+      <h1 style="font-size:clamp(34px,6vw,72px);text-wrap:balance">{d.title}</h1>
       <p class="lede">{d.description}</p>
       <div class="meta"><span>{fmtDate(d.date, lang)}</span><span>{readMins(post.body)} {T('dk okuma', 'min read')}</span>{d.updated && <span>{T('Güncelleme', 'Updated')}: {fmtDate(d.updated, lang)}</span>}</div>
       <div class="dimline" style="margin-top:32px"><span>Ali K. Yazıcı · {T('İnşaat Mühendisi', 'Civil Engineer')}</span></div>
@@ -40,7 +40,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
     {toc.length > 2 && (
       <nav class="article ptoc" aria-label={T('İçindekiler', 'Contents')}>
         <p class="kicker">{T('İçindekiler', 'Contents')}</p>
-        <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}><span>{h.text.replace(/^\d+\.\s+/, '')}</span></a></li>)}</ol>
       </nav>
     )}
     <div class="article prose"><Content /></div>

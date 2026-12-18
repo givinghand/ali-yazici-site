@@ -18,7 +18,7 @@ Bir birim fiyat analizi üç girdi grubundan oluşur:
 
 Bu üçünün toplamına **genel gider ve kâr** eklenir. Kamu işlerinde rayiç ve analiz yapısı için resmi birim fiyat kitaplarının mantığı yol göstericidir; özel sektörde ise firmanın kendi gerçekleşen verileri esas alınmalıdır.
 
-## Verim, analizin kalbidir
+## Verim: analizin kalbi
 
 Malzeme miktarları paftadan gelir; tartışma çoğunlukla **verimde** çıkar. Bir ekibin günde kaç metrekare kalıp kurduğu; kat yüksekliği, tekrar sayısı, hava koşulları ve ekipmana göre değişir. Verim varsayımını sahadan gelen gerçekleşen verilerle güncellemek, analizi tahmin olmaktan çıkarır.
 
@@ -34,7 +34,7 @@ Fireyi "%5 koyalım" diye geçmek kolaydır, ama kalem bazında fark büyüktür
 
 Analiz bir kez yapılıp bırakılırsa, birkaç ay içinde geçerliliğini yitirir. Malzeme rayiçleri ve işçilik maliyeti değiştikçe güncellemek gerekir. Pratik bir yol: girdileri endeks gruplarına bağlamak (çimento ve beton, demir-çelik, işçilik gibi) ve endeks değiştikçe analizi otomatik güncellemek. [Kaba yapı maliyet motoru](/araclar/kaba-yapi-maliyet) birim fiyatları bu şekilde, Yİ-ÜFE ve TÜFE ile güncelliyor.
 
-## Örnek analiz: 1 m² seramik duvar kaplaması
+## Örnek: seramik kaplama
 
 Rakamlar yöntemi göstermek için seçilmiş örnek değerlerdir; kendi rayiçlerinizle değiştirin.
 

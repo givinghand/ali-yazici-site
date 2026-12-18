@@ -1,5 +1,5 @@
 ---
-title: "Types of warehouse racking: selective, drive-in, mobile, shuttle and more"
+title: "Types of warehouse racking"
 description: "What pallet racking systems are there? The differences, pros and best uses of selective, double-deep, drive-in, push-back, pallet flow, mobile, shuttle, cantilever and automated racking."
 date: 2026-10-30
 category: Maliyet
@@ -20,7 +20,7 @@ The second idea is stock rotation:
 - **FIFO (first in, first out):** products with expiry dates, such as milk or medicine.
 - **LIFO (last in, first out):** non-perishable, uniform products, such as building materials.
 
-## 1. Selective (conventional) pallet racking
+## 1. Selective racking
 
 The orange-beam, blue-upright racking you see in most warehouses. Every pallet faces an aisle, so the forklift reaches any pallet directly.
 
@@ -36,7 +36,7 @@ Selective racking two pallets deep. To reach the back pallet you must remove the
 - **Cons:** access drops to 50%.
 - **Best for:** warehouses with at least two pallets of each product.
 
-## 3. Drive-in and drive-through racking
+## 3. Drive-in racking
 
 The forklift **drives into** the racking. Pallets sit one behind another on rails. Drive-in has one entry side (LIFO); drive-through can be entered from both sides (FIFO).
 
@@ -50,7 +50,7 @@ Pallets sit on slightly inclined rails or carts. A new pallet pushes the front o
 
 - **Best for:** medium-density stores wanting faster access than drive-in.
 
-## 5. Pallet flow (dynamic) racking
+## 5. Pallet flow racking
 
 Pallets flow by gravity on inclined rollers from one end to the other. Loaded on one side, picked on the other. Pure FIFO.
 
@@ -96,7 +96,7 @@ Systems up to 30–40 metres high where stacker cranes or shuttles replace forkl
 
 The relative cost column is only indicative; actual prices depend on load, height, seismic zone and scope.
 
-## Five questions to ask when choosing
+## Five questions to ask
 
 1. How many different products (SKUs), and how many pallets of each?
 2. How many pallets come in and go out per day?

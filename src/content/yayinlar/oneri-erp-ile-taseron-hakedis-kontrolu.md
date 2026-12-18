@@ -1,6 +1,6 @@
 ---
 # ÖNERİ TASLAĞI (draft: true, yayınlanmaz). Hedef: Türkiye İnşaat Yönetimi Kongresi ya da PMI Türkiye etkinliği.
-title: "Çok projeli teknik ofiste ERP tabanlı taşeron hakediş kontrolü: 84 taşeronlu bir vaka"
+title: "ERP ile taşeron hakediş kontrolü: 84 taşeronlu vaka"
 type: Bildiri
 venue: "Hedef: Türkiye İnşaat Yönetimi Kongresi (önerilir)"
 date: 2027-05-01

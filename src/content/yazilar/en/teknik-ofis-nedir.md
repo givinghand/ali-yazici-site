@@ -1,5 +1,5 @@
 ---
-title: "What does a construction technical office do? A beginner's guide"
+title: "What does a technical office do?"
 description: "What the technical office on a construction project does: quantities, progress payments, estimating, unit rates, programme, contracts and reporting, plus the skills, software and career path, explained for beginners."
 date: 2026-02-13
 category: Kariyer
@@ -10,13 +10,13 @@ A construction site has two worlds: the **site**, where the work is built, and t
 
 The Turkish *teknik ofis* combines roles that in English-speaking markets are often split between the quantity surveyor, cost engineer, planner and document controller.
 
-## The technical office in short
+## The short version
 
 The technical office is the unit that **manages a project's numbers**. It calculates how much material the design needs, claims payment for work done, checks subcontractors' payments, keeps the programme and tells management where the project stands.
 
 An analogy: if the site team is the orchestra, the technical office holds the score and the budget. Everyone plays, but who comes in when, and what the concert costs, is known there.
 
-## Eight core jobs of the technical office
+## Eight core jobs
 
 ### 1. Quantity take-off
 

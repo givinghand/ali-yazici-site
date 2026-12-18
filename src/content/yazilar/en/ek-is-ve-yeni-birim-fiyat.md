@@ -1,5 +1,5 @@
 ---
-title: "Additional work and new unit rates: the process from request to approval"
+title: "Variations and new unit rates"
 description: "The order the technical office should follow when work not in the contract arises: identification, recording, rate analysis, approval and inclusion in the progress payment."
 date: 2026-07-10
 category: Maliyet
@@ -8,11 +8,11 @@ tags: [additional-work, new-unit-rate, contract, progress-payment, technical-off
 
 No project finishes exactly as it was described on the day the contract was signed. Design revisions, ground surprises and new requests from the employer bring up **work not in the contract**. Getting paid for this work depends as much on how it is **recorded** as on doing it.
 
-## 1. Identification: is this work really outside the contract?
+## 1. Identification
 
 The first step is to check whether the work is covered by one of the existing items. If the item description covers the work, it is only a quantity increase. If it does not, or the work requires a different method, material or condition, a new unit rate is needed.
 
-## 2. Recording: before the work starts
+## 2. Recording
 
 Work outside the contract should start on the instruction of the authority or employer and **in writing**. The date of the instruction, its scope, the affected drawings and photographs should be recorded. The "let's do it first and talk later" approach is the most common mistake, ending with work done but not paid.
 

@@ -101,37 +101,90 @@ export function marquee(): Clean {
 }
 
 // ------------------------------------------------------------------ imleç halkası (yalnızca fare)
+// Sistem imleci gizlenir (html.cur-on); yerine nokta + halka çizilir. Halka, altındaki
+// öğeye göre biçim değiştirir: bağlantı/buton (hov), başlık (ttl), metin/görsel (read), giriş (txt).
 let cursorBuilt = false;
 export function cursor() {
-  if (cursorBuilt || !fine() || reduce()) return;
+  if (cursorBuilt || !fine()) return;
   cursorBuilt = true;
+  const root = document.documentElement;
+  root.classList.add('cur-on');
   const dot = document.createElement('div'); dot.className = 'cur-dot';
   const ring = document.createElement('div'); ring.className = 'cur-ring';
   document.body.append(ring, dot);
   // Sayfa geçişlerinde body değişir; imleci yeniden ekle
-  document.addEventListener('astro:after-swap', () => document.body.append(ring, dot));
+  document.addEventListener('astro:after-swap', () => { document.body.append(ring, dot); root.classList.add('cur-on'); });
   let x = innerWidth / 2, y = innerHeight / 2, rx = x, ry = y, shown = false;
   addEventListener('pointermove', (e) => {
     if (e.pointerType !== 'mouse') return;
     x = e.clientX; y = e.clientY;
-    if (!shown) { shown = true; rx = x; ry = y; document.documentElement.classList.add('has-cur'); }
+    if (!shown) { shown = true; rx = x; ry = y; root.classList.add('has-cur'); }
     const t = e.target as Element;
-    const hov = t.closest('a, button, select, summary, label.sw, [data-cur]');
-    const txt = t.closest('input[type=text], input[type=number], textarea');
-    ring.classList.toggle('hov', !!hov && !txt);
+    const txt = t.closest('input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]), textarea');
+    const hov = !txt && t.closest('a, button, select, summary, label, [role=button], [data-cur], .tilt, .glow, .lt, .ix-c');
+    const ttl = !txt && !hov && t.closest('.ix-h');
+    const read = !txt && !hov && !ttl && t.closest('.ix-t, .ix-i');
+    ring.classList.toggle('hov', !!hov);
+    ring.classList.toggle('ttl', !!ttl);
+    ring.classList.toggle('read', !!read);
     ring.classList.toggle('txt', !!txt);
-    ring.classList.toggle('dark', !!t.closest('.bp'));
+    ring.classList.toggle('dark', !!t.closest('.bp, .foot, .nav.open, .nav.on-bp'));
   }, { passive: true });
   addEventListener('pointerdown', () => ring.classList.add('down'));
   addEventListener('pointerup', () => ring.classList.remove('down'));
-  document.addEventListener('pointerleave', () => { shown = false; document.documentElement.classList.remove('has-cur'); });
+  document.addEventListener('pointerleave', () => { shown = false; root.classList.remove('has-cur'); });
   const loop = () => {
-    rx += (x - rx) * 0.18; ry += (y - ry) * 0.18;
+    const k = reduce() ? 1 : 0.18;
+    rx += (x - rx) * k; ry += (y - ry) * k;
     dot.style.transform = `translate3d(${x}px,${y}px,0)`;
     ring.style.transform = `translate3d(${rx}px,${ry}px,0)`;
     requestAnimationFrame(loop);
   };
   requestAnimationFrame(loop);
+}
+
+// ------------------------------------------------------------------ her öğeye üzerine gelme / dokunma etkisi
+// Başlıklar (.ix-h), metin blokları (.ix-t, içleri fosforlu kalem çizgisi için .hl ile sarılır),
+// görseller (.ix-i). Masaüstünde :hover, dokunmatikte dokunulan öğeye kısa süreli .tap sınıfı.
+const INLINE = /^(A|B|STRONG|EM|I|U|CODE|SMALL|ABBR|BR|SUP|SUB|MARK|TIME|KBD|S|DEL|INS|Q|CITE|DFN|SPAN|WBR)$/;
+export function interact(): Clean {
+  const scope = [...document.querySelectorAll<HTMLElement>('main, .foot')];
+  const skip = 'a, button, label, summary, select, .nav, .intro, .hero-cv, [data-scrub], [data-noix], svg, .cur-ring';
+  scope.forEach((root) => {
+    root.querySelectorAll<HTMLElement>('h1, h2, h3, h4, h5, h6').forEach((h) => { if (!h.closest(skip)) h.classList.add('ix-h'); });
+    root.querySelectorAll<HTMLElement>('p, li, dd, dt, blockquote, figcaption, td, th, .dim').forEach((el) => {
+      if (el.closest(skip) || el.classList.contains('ix-t') || el.querySelector('.ix-t, p, ul, ol, div, h1, h2, h3, h4, table, img, svg, canvas, input, select, textarea, button')) return;
+      if (!(el.textContent || '').trim()) return;
+      el.classList.add('ix-t');
+      // Yalnızca satır içi içerik varsa ve betiklerin güncellediği bir öğe değilse sar
+      const plain = [...el.childNodes].every((n) => n.nodeType === 3 || (n.nodeType === 1 && INLINE.test((n as Element).tagName) && !(n as HTMLElement).id && !Object.keys((n as HTMLElement).dataset).length && !(n as Element).classList.contains('count')));
+      // Sarmak düzeni bozmasın: kap düz blok olmalı, çocuklar satır içi kalmalı
+      const flow = () => /^(block|list-item|table-cell|inline-block)$/.test(getComputedStyle(el).display)
+        && [...el.children].every((c) => getComputedStyle(c).display === 'inline');
+      if (plain && !el.id && !Object.keys(el.dataset).length && !el.querySelector('.count, .w, ay-hl') && flow()) {
+        const s = document.createElement('ay-hl');
+        s.append(...el.childNodes); el.append(s);
+      }
+    });
+    root.querySelectorAll<HTMLElement>('img, figure, picture').forEach((el) => { if (!el.closest('a, button, .lt, .hero')) el.classList.add('ix-i'); });
+  });
+  // Dokunmatik: dokunulan en yakın öğe kısa bir süre "hover" görünümü alır
+  const tapSel = 'a, button, summary, label, select, [role=button], .ix-h, .ix-t, .ix-i, .tilt, .glow, .tl-card, .bento-c, .edu-c, .lt, .cc, .metric, .post, .tool';
+  const timers = new Map<Element, number>();
+  const h = (e: PointerEvent) => {
+    if (e.pointerType === 'mouse') return;
+    const t = (e.target as Element).closest(tapSel);
+    if (!t) return;
+    // Hem içteki öğe hem dıştaki kart tepki versin
+    const list = [t, t.parentElement?.closest('.tilt, .glow, .tl-card, .bento-c, .edu-c, .cc, .metric, .post, .tool')].filter(Boolean) as Element[];
+    list.forEach((el) => {
+      clearTimeout(timers.get(el));
+      el.classList.add('tap');
+      timers.set(el, window.setTimeout(() => { el.classList.remove('tap'); timers.delete(el); }, 900));
+    });
+  };
+  document.addEventListener('pointerdown', h, { passive: true });
+  return () => { document.removeEventListener('pointerdown', h); timers.forEach((id) => clearTimeout(id)); };
 }
 
 // ------------------------------------------------------------------ 3B kart eğimi + parlama

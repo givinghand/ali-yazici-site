@@ -148,6 +148,52 @@ function filters() {
   });
 }
 
+// Özet metni kaydırdıkça kelime kelime aydınlanır; zaman çizgisi kaydırdıkça dolar
+function scrollStory() {
+  const scrubs = [...document.querySelectorAll<HTMLElement>('[data-scrub]')];
+  scrubs.forEach((el) => {
+    if (el.dataset.split) return;
+    el.dataset.split = '1';
+    const words = (el.textContent || '').trim().split(/\s+/);
+    el.textContent = '';
+    words.forEach((w, i) => {
+      const s = document.createElement('span');
+      s.className = 'w' + (/\d|USD|LEED|İTÜ|ITU|ÜÇGE/.test(w) ? ' hot' : '');
+      s.textContent = w;
+      el.append(s, i < words.length - 1 ? ' ' : '');
+    });
+  });
+  const tls = [...document.querySelectorAll<HTMLElement>('[data-tl]')];
+  const stages = [...document.querySelectorAll<HTMLElement>('[data-stage]')];
+  if (!scrubs.length && !tls.length && !stages.length) return;
+  const still = reduce();
+  let raf = 0;
+  const f = () => {
+    raf = 0;
+    const vh = innerHeight;
+    if (!still) scrubs.forEach((el) => {
+      const r = el.getBoundingClientRect();
+      const p = Math.min(1, Math.max(0, (vh * 0.88 - r.top) / (r.height + vh * 0.3)));
+      const ws = el.querySelectorAll('.w'), n = Math.round(p * ws.length);
+      ws.forEach((w, i) => w.classList.toggle('lit', i < n));
+    });
+    tls.forEach((tl) => {
+      const r = tl.getBoundingClientRect();
+      tl.style.setProperty('--tlp', String(Math.min(1, Math.max(0, (vh * 0.55 - r.top) / r.height))));
+      tl.querySelectorAll<HTMLElement>('.tl-item').forEach((it) => it.classList.toggle('seen', it.getBoundingClientRect().top < vh * 0.6));
+    });
+    // Sahne: bölüm sabitken 0→1 ilerleme; satırlar sırayla belirir
+    if (!still) stages.forEach((st) => {
+      const r = st.getBoundingClientRect();
+      st.style.setProperty('--p', (Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - vh)))).toFixed(3));
+    });
+  };
+  const on = () => { if (!raf) raf = requestAnimationFrame(f); };
+  if (still) { stages.forEach((st) => st.style.setProperty('--p', '1')); scrubs.forEach((el) => el.querySelectorAll('.w').forEach((w) => w.classList.add('lit'))); }
+  f(); addEventListener('scroll', on, { passive: true }); addEventListener('resize', on);
+  cleanups.push(() => { removeEventListener('scroll', on); removeEventListener('resize', on); cancelAnimationFrame(raf); });
+}
+
 // Yazdır düğmeleri, sayfa başına dön, araçlar sayfasında veri tazeliği
 function extras() {
   const onClick = (e: Event) => { if ((e.target as HTMLElement).closest('[data-print]')) window.print(); };
@@ -215,7 +261,7 @@ function init() {
   if (cv) cleanups.push(hero(cv));
   intro(); cursor();
   cleanups.push(split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
-  themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras());
+  themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras()); scrollStory();
 }
 
 document.addEventListener('astro:page-load', init);

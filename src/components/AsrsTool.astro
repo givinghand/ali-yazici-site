@@ -382,6 +382,7 @@ const DEP: Record<string, string> = {"tonaj": "0", "celikSinif": "0", "kaplama":
   .kpi b { font: 800 22px/1.15 var(--display); font-stretch: 110%; font-variant-numeric: tabular-nums }
   .kpi span { font-size: 12.5px; color: var(--ink-2) }
   .ring-c { padding-right: 64px !important }
+  @media (max-width: 360px) { .ring-c { padding-right: 50px !important } .ring { width: 34px; height: 34px; right: 10px } .kpi small { font-size: 11.5px } }
   .ring { position: absolute; right: 14px; top: 50%; width: 44px; height: 44px; transform: translateY(-50%) rotate(-90deg) }
   .ring circle { fill: none; stroke: var(--rule); stroke-width: 5 }
   .ring .arc { stroke: var(--num); stroke-dasharray: 0 100; stroke-linecap: round; transition: stroke-dasharray .8s var(--ease) }

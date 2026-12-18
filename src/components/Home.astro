@@ -4,6 +4,7 @@
 import Base from '../layouts/Base.astro';
 import Gantt from './Gantt.astro';
 import Jobs from './Jobs.astro';
+import Stage from './Stage.astro';
 import Contact from './Contact.astro';
 import Logos from './Logos.astro';
 import Profile from './Profile.astro';
@@ -31,7 +32,7 @@ const id = tr
   : { ozet: 'summary', yak: 'approach', pro: 'projects', fir: 'companies', edu: 'education', cert: 'certifications', sk: 'skills', more: 'more', ref: 'references', tools: 'tools', posts: 'posts', contact: 'contact' };
 const toc: [string, string][] = [
   [id.ozet, T('Özet', 'Summary')], [id.yak, T('Yaklaşım', 'Approach')], [id.pro, T('Projeler', 'Projects')], [id.fir, T('Firmalar', 'Companies')],
-  [id.edu, T('Eğitim', 'Education')], [id.cert, T('Sertifikalar', 'Certifications')], [id.sk, T('Yetkinlikler ve diller', 'Skills and languages')],
+  [id.edu, T('Eğitim', 'Education')], [id.cert, T('Sertifikalar', 'Certifications')], [id.sk, T('Yetkinlikler', 'Skills')], [T('diller', 'languages'), T('Diller', 'Languages')],
   [id.more, T('Üyelik ve gönüllülük', 'Memberships and volunteering')], [id.ref, T('Referanslar', 'References')], [id.tools, T('Araçlar', 'Tools')], [id.posts, T('Yazılar', 'Posts')], [id.contact, T('İletişim', 'Contact')],
 ];
 const cvPdf = tr ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf';
@@ -71,7 +72,7 @@ const cvPdf = tr ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf';
   <!-- Özet ve göstergeler -->
   <section id={id.ozet} class="wrap anchor">
     <div class="head rv"><div><p class="kicker">{T('Özet', 'Summary')}</p><h2>{T('Sahadan masaya inşaat mühendisi.', 'A civil engineer from site to office.')}</h2></div></div>
-    <p class="summary rv">{t.summary}</p>
+    <p class="summary scrub" data-scrub>{t.summary}</p>
     <div class="metrics">
       {t.metrics.map((m: any, i: number) => (
         <div class="metric rv" style={`--rd:${i * 0.08}s`}>
@@ -81,6 +82,8 @@ const cvPdf = tr ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf';
       ))}
     </div>
   </section>
+
+  <Stage label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T('1 milyar dolar+ portföy.', 'A billion-dollar+ portfolio.'), T('Üç ülke, yedi rol.', 'Three countries, seven roles.'), T('Sıfır kayıp günlü kaza.', 'Zero lost-time incidents.')]} />
 
   <!-- Yaklaşım -->
   <section id={id.yak} class="band wrap anchor">
@@ -131,6 +134,8 @@ const cvPdf = tr ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf';
   </div>
 
   <!-- Araçlar -->
+  <Stage label={T('Hesap motorları', 'Cost engines')} kicker={T('Hesap motorları', 'Cost engines')} lines={[T('Excel’den tarayıcıya.', 'From Excel to the browser.'), T('Canlı TCMB kurları.', 'Live central-bank rates.'), T('Resmî TÜİK endeksleri.', 'Official TÜİK indices.')]} />
+
   <section id={id.tools} class="band wrap anchor">
     <div class="head rv">
       <div><p class="kicker">{T('Mühendislik araçları', 'Engineering tools')}</p><h2>{T('Hesap motorları.', 'Cost engines.')}</h2></div>
@@ -163,6 +168,7 @@ const cvPdf = tr ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf';
             <h3>{p.data.title}</h3>
             <p>{p.data.description}</p>
             <span class="more">{T('Oku', 'Read')}</span>
+            <span class="pn" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
           </a>
         ))}
       </div>

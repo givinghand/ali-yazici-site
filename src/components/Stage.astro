@@ -1,0 +1,11 @@
+---
+// Apple tarzı sahne: bölüm sabitlenir, kaydırdıkça satırlar sırayla belirir.
+const { kicker, lines, label } = Astro.props as { kicker: string; lines: string[]; label: string };
+---
+<section class="stage" data-stage aria-label={label}>
+  <div class="stage-in">
+    <span class="stage-orb" aria-hidden="true"></span>
+    <p class="kicker">{kicker}</p>
+    <h2>{lines.map((l, i) => <span style={`--i:${i}`}>{l}</span>)}</h2>
+  </div>
+</section>

@@ -589,14 +589,6 @@ h3.sub { font-size: 20px; margin: 36px 0 8px }
 .metric strong { font-size: clamp(30px, 23cqi, 76px) }
 
 /* Referanslar */
-.refs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; margin-top: 24px }
-.ref-c { position: relative; display: flex; gap: 16px; align-items: flex-start; padding: 22px 22px 22px 20px; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2); overflow: hidden; transition: border-color .3s, transform .4s var(--ease) }
-.ref-c::before { content: "\201C"; position: absolute; right: 14px; top: -14px; font: 800 96px/1 var(--display); color: var(--acc); opacity: .12; pointer-events: none }
-.ref-c:hover { border-color: var(--acc); transform: translateY(-3px) }
-.ref-av { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; font: 800 16px/1 var(--display); color: #fff; background: linear-gradient(135deg, var(--acc), #0e2c4a) }
-.ref-c h3 { font: 800 18px/1.2 var(--display); margin: 2px 0 6px }
-.ref-c p { margin: 0; color: var(--ink-2); font-size: 14.5px; line-height: 1.45 }
-.ref-c .ref-o { margin-top: 4px; font: 600 12.5px var(--mono); color: var(--acc-ink); text-transform: uppercase; letter-spacing: .04em }
 .ref-note { margin-top: 14px; font-size: 14px }
 
 /* Proje vaka sayfaları */
@@ -712,8 +704,8 @@ footer.article .more::after { display: inline-block; margin-left: 8px }
 @media (prefers-reduced-motion: reduce) { .ic, .ic * { animation: none !important } }
 
 /* ── Erişilebilirlik, arama, içindekiler, ilgili yazılar, yukarı dön ── */
-.skip { position: fixed; left: 12px; top: -60px; z-index: 200; background: var(--acc); color: #fff; padding: 10px 16px; border-radius: 6px; font-weight: 600; transition: top .2s }
-.skip:focus { top: 12px }
+.skip { position: fixed; left: 12px; top: 12px; z-index: 200; background: var(--acc); color: #fff; padding: 10px 16px; border-radius: 6px; font-weight: 600; transform: translateY(-250%); transition: transform .2s }
+.skip:focus { transform: none }
 main:focus { outline: none }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
 .psearch { display: flex; align-items: center; gap: 10px; max-width: 520px; border: 1.5px solid var(--ink); border-radius: 999px; padding: 0 16px; margin-bottom: 20px; background: var(--paper) }
@@ -745,3 +737,22 @@ main:focus { outline: none }
   body { background: #fff; color: #000 }
 }
 @media (prefers-reduced-motion: reduce) { .psearch svg, .totop svg { animation: none } }
+.ic-cap .hat { animation: ic-nod 3.4s ease-in-out infinite }
+.ic-cap .tassel, .ic-cap .tip { transform-origin: 50% 0%; animation: ic-swing 2.2s ease-in-out infinite }
+.ic-globe .mer { animation: ic-meridian 3s ease-in-out infinite }
+.ic-users .u2 { animation: ic-bob 2.6s ease-in-out infinite }
+.ic-users .u1 { animation: ic-bob 2.6s ease-in-out .5s infinite }
+.ic-heart .beat { animation: ic-beat 1.6s ease-in-out infinite }
+.ic-heart .pulse { stroke: var(--num); stroke-dasharray: 1; animation: ic-write 2.4s linear infinite }
+.ic-trophy .cup { animation: ic-nod 3s ease-in-out infinite }
+.ic-trophy .star { stroke: var(--num); animation: ic-twinkle 2s ease-in-out infinite }
+.ic-trophy .shine { animation: ic-blink 2.4s steps(1) infinite }
+.ic-check .tick { stroke-dasharray: 1; animation: ic-write 3s var(--ease) infinite }
+.ic-code .cur { stroke: var(--num); animation: ic-blink 1s steps(1) infinite }
+.ic-code .br { animation: ic-grow-x 2.8s ease-in-out infinite }
+.ic-quote { animation: ic-bob 3.2s ease-in-out infinite }
+@keyframes ic-swing { 0%, 100% { transform: rotate(-10deg) } 50% { transform: rotate(10deg) } }
+@keyframes ic-meridian { 0%, 100% { transform: scaleX(1) } 50% { transform: scaleX(.25) } }
+@keyframes ic-bob { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-2px) } }
+@keyframes ic-beat { 0%, 60%, 100% { transform: scale(1) } 20% { transform: scale(1.12) } 40% { transform: scale(.97) } }
+@keyframes ic-twinkle { 0%, 100% { opacity: .2; transform: scale(.6) rotate(0) } 50% { opacity: 1; transform: scale(1.1) rotate(45deg) } }

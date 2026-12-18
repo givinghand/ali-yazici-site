@@ -1,26 +1,47 @@
 ---
+// Deneyim: kaydırdıkça dolan zaman çizgisi; her rol cam kart, ayrıntılar açılır panelde.
+import fs from 'node:fs';
 import { cv, fmtMonth, months, slugify } from '../data/site';
 const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
 const t = cv[lang];
+const tr = lang === 'tr';
 const country = (c: string) => (cv.countries as any)[c][lang];
-const mo = lang === 'tr' ? 'ay' : 'mo';
+const mo = tr ? 'ay' : 'mo';
+const B = import.meta.env.BASE_URL.replace(/\/$/, '');
+const logo = (s: string) => { for (const ext of ['svg', 'png', 'webp']) if (fs.existsSync(`public/logos/${s}.${ext}`)) return `${B}/logos/${s}.${ext}`; return null; };
+const yr = (s: string | null) => (s ? s.slice(0, 4) : tr ? 'Bugün' : 'Now');
 ---
-{t.experience.map((e: any, i: number) => (
-  <article class="job rv" id={`p-${i}`}>
-    <div class="when">
-      <b>{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</b>
-      {months(e.start, e.end)} {mo} · {country(e.country)}
-      {!e.end && <><br /><span class="now">{lang === 'tr' ? 'Devam ediyor' : 'Ongoing'}</span></>}
-    </div>
-    <div>
-      <h3>{e.role}</h3>
-      <p class="org">{e.org} <span>· {e.place}</span></p>
-      {e.project && <p class="proj">{e.project}</p>}
-      {e.kpis?.length > 0 && <div class="kpis">{e.kpis.map(([v, l]: [string, string]) => <div><b>{v}</b><span>{l}</span></div>)}</div>}
-      <p class="txt">{e.text}</p>
-      <ul class="det">{e.details.map((d: string) => <li>{d}</li>)}</ul>
-      <ul class="chips">{e.tags.map((g: string) => <li>{g}</li>)}</ul>
-      <a class="case-link" href={`${lang === 'tr' ? '/projeler' : '/en/projects'}/${slugify(e.org)}`}>{lang === 'tr' ? 'Proje dosyasını aç' : 'Open case file'} <span class="ar">→</span></a>
-    </div>
-  </article>
-))}
+<div class="tl" data-tl>
+  <div class="tl-rail" aria-hidden="true"><i></i></div>
+  {t.experience.map((e: any, i: number) => {
+    const lg = logo(slugify(e.org));
+    return (
+      <article class:list={['tl-item', !e.end && 'on']} id={`p-${i}`} style={`--i:${i}`}>
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-years" aria-hidden="true"><b>{yr(e.start)}</b><span>{yr(e.end)}</span></div>
+        <div class="tl-card rv">
+          <header class="tl-head">
+            <div class="tl-logo">{lg ? <img src={lg} alt="" loading="lazy" decoding="async" /> : <span>{e.org.slice(0, 2)}</span>}</div>
+            <div class="tl-meta">
+              <span class="tl-when">{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</span>
+              <span class="tl-pills"><i>{months(e.start, e.end)} {mo}</i><i>{country(e.country)}</i>{!e.end && <i class="now">{tr ? 'Devam ediyor' : 'Ongoing'}</i>}</span>
+            </div>
+          </header>
+          <h3>{e.role}</h3>
+          <p class="tl-org">{e.org} <span>· {e.place}</span></p>
+          {e.project && <p class="tl-proj">{e.project}</p>}
+          {e.kpis?.length > 0 && <div class="tl-kpis">{e.kpis.map(([v, l]: [string, string], k: number) => <div style={`--k:${k}`}><b>{v}</b><span>{l}</span></div>)}</div>}
+          <p class="tl-txt">{e.text}</p>
+          <details class="tl-more">
+            <summary><span>{tr ? `Görev ayrıntıları (${e.details.length})` : `Responsibilities (${e.details.length})`}</span><i aria-hidden="true"></i></summary>
+            <ul>{e.details.map((d: string, k: number) => <li style={`--k:${k}`}>{d}</li>)}</ul>
+          </details>
+          <footer class="tl-foot">
+            <ul class="chips">{e.tags.map((g: string) => <li>{g}</li>)}</ul>
+            <a class="case-link" href={`${tr ? '/projeler' : '/en/projects'}/${slugify(e.org)}`}>{tr ? 'Proje dosyası' : 'Case file'} <span class="ar">→</span></a>
+          </footer>
+        </div>
+      </article>
+    );
+  })}
+</div>

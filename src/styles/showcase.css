@@ -1,0 +1,223 @@
+/* ==========================================================================
+   Vitrin bölümleri: deneyim zaman çizgisi, eğitim, bento yetkinlikler,
+   dil halkaları, referans kartları, kelime kelime aydınlanan özet.
+   Not: font-stretch ile font kısaltması aynı kuralda kullanılmaz (lightningcss).
+   ========================================================================== */
+@property --ang { syntax: '<angle>'; initial-value: 0deg; inherits: false }
+
+/* Bölüm başlıkları: büyük, ışıltılı, altında çizilen çizgi */
+.sx-head { margin-bottom: clamp(24px, 3vw, 40px) }
+.sx-head h2 { font-family: var(--display); font-weight: 800; font-size: clamp(30px, 6vw, 72px); line-height: 1.02; letter-spacing: -.02em; font-stretch: 120%; overflow-wrap: break-word; text-wrap: balance;
+  background: linear-gradient(100deg, var(--ink) 0%, var(--ink) 40%, var(--acc-ink) 50%, var(--ink) 60%, var(--ink) 100%); background-size: 250% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent; animation: sx-sheen 7s ease-in-out infinite }
+.sx-head::after { content: ''; display: block; height: 2px; margin-top: 18px; background: linear-gradient(90deg, var(--acc), var(--num) 40%, transparent); transform-origin: left; transition: transform 1.4s var(--ease) .25s }
+.js .sx-head.pre::after { transform: scaleX(0) }
+@keyframes sx-sheen { 0%, 100% { background-position: 100% 0 } 50% { background-position: 0 0 } }
+
+/* İmleci izleyen ışık (fx.ts → .glow) */
+.glow { isolation: isolate }
+.glow::before { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 0; opacity: 0; transition: opacity .4s;
+  background: radial-gradient(420px circle at var(--gx, 50%) var(--gy, 0%), color-mix(in srgb, var(--acc) 16%, transparent), transparent 60%) }
+.glow:hover::before { opacity: 1 }
+.glow > :not(.ico, .ic-quote) { position: relative; z-index: 1 }
+
+/* ── Deneyim: zaman çizgisi ─────────────────────────────── */
+.tl { --tlx: 150px; position: relative; display: grid; gap: clamp(28px, 4vw, 56px) }
+.tl-rail { position: absolute; left: calc(var(--tlx) - 1px); top: 10px; bottom: 10px; width: 2px; background: var(--rule); border-radius: 2px }
+.tl-rail i { position: absolute; left: 0; right: 0; top: 0; height: 100%; transform-origin: top; transform: scaleY(var(--tlp, 0)); background: linear-gradient(var(--acc), var(--num)); box-shadow: 0 0 14px color-mix(in srgb, var(--acc) 70%, transparent) }
+.tl-item { position: relative; display: grid; grid-template-columns: var(--tlx) minmax(0, 1fr) }
+.tl-years { position: sticky; top: 104px; align-self: start; padding-right: 30px; text-align: right }
+.tl-years b { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(36px, 4vw, 54px); line-height: 1; color: var(--ink); opacity: .18; transition: opacity .7s, color .7s }
+.tl-years span { display: block; margin-top: 6px; font: 500 13px var(--mono); color: var(--ink-2) }
+.tl-item.seen .tl-years b { opacity: 1; color: var(--acc-ink) }
+.tl-dot { position: absolute; left: calc(var(--tlx) - 9px); top: 16px; width: 18px; height: 18px; border-radius: 50%; background: var(--paper); border: 2px solid var(--rule); z-index: 2; transition: background .5s, border-color .5s, box-shadow .5s }
+.tl-item.seen .tl-dot { background: var(--acc); border-color: var(--acc); box-shadow: 0 0 0 6px color-mix(in srgb, var(--acc) 18%, transparent) }
+.tl-item.on.seen .tl-dot { animation: ping 2s infinite }
+.tl-card { grid-column: 2; margin-left: 38px; padding: clamp(22px, 3vw, 38px); border-radius: 24px; border: 1px solid var(--rule); position: relative; overflow: hidden;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--acc) 7%, var(--paper-2)), var(--paper-2) 55%);
+  transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .4s, box-shadow .6s; transition-delay: var(--rd, 0s) }
+.tl-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)); box-shadow: 0 34px 70px -40px rgba(0, 0, 0, .55) }
+.js .tl-card.pre { opacity: 0; transform: translateY(40px) scale(.97) }
+.tl-head { display: flex; gap: 16px; align-items: center; margin-bottom: 20px }
+.tl-logo { flex: none; width: 60px; height: 60px; border-radius: 16px; background: #fff; display: grid; place-items: center; padding: 9px; box-shadow: 0 10px 24px -12px rgba(0, 0, 0, .45) }
+.tl-logo img { max-width: 100%; max-height: 100%; object-fit: contain }
+.tl-logo span { font-family: var(--display); font-weight: 800; color: #0e2c4a; font-size: 18px }
+.tl-meta { display: grid; gap: 8px; min-width: 0 }
+.tl-when { font: 500 13.5px var(--mono); color: var(--ink-2) }
+.tl-pills { display: flex; flex-wrap: wrap; gap: 6px }
+.tl-pills i { font-style: normal; font: 500 12px/1.2 var(--mono); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-2) }
+.tl-pills i.now { background: var(--acc); border-color: var(--acc); color: #fff }
+.tl-card h3 { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 2.8vw, 36px); line-height: 1.08; letter-spacing: -.01em }
+.tl-org { margin-top: 10px; font-weight: 600 }
+.tl-org span { color: var(--ink-2); font-weight: 400 }
+.tl-proj { margin-top: 12px; font: 500 13.5px var(--mono); color: var(--acc-ink) }
+.tl-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 10px; margin-top: 22px }
+.tl-kpis div { padding: 16px 16px 14px; border-radius: 16px; background: color-mix(in srgb, var(--acc) 8%, transparent); border: 1px solid color-mix(in srgb, var(--acc) 24%, transparent);
+  transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: calc(var(--k) * .1s + .35s) }
+.js .tl-card.pre .tl-kpis div { opacity: 0; transform: translateY(16px) scale(.95) }
+.tl-kpis b { display: block; font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1.15; color: var(--num) }
+.tl-kpis span { display: block; margin-top: 4px; font-size: 13px; line-height: 1.35; color: var(--ink-2) }
+.tl-txt { margin-top: 20px; max-width: 68ch; font-size: 16.5px; line-height: 1.6 }
+.tl-more { margin-top: 18px; border-top: 1px solid var(--rule) }
+.tl-more summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; font-weight: 600 }
+.tl-more summary::-webkit-details-marker { display: none }
+.tl-more summary:hover span { color: var(--acc-ink) }
+.tl-more summary i { flex: none; position: relative; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--rule); transition: background .3s, border-color .3s, color .3s }
+.tl-more summary i::before, .tl-more summary i::after { content: ''; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.6px; background: currentColor; translate: -50% -50%; transition: rotate .4s var(--ease) }
+.tl-more summary i::after { rotate: 90deg }
+.tl-more[open] summary i { background: var(--acc); border-color: var(--acc); color: #fff }
+.tl-more[open] summary i::after { rotate: 0deg }
+.tl-more ul { list-style: none; padding: 0; margin: 0 0 10px; display: grid; gap: 12px }
+.tl-more li { position: relative; padding-left: 28px; color: var(--ink-2); line-height: 1.55; animation: tl-in .55s var(--ease) both; animation-delay: calc(var(--k) * .06s) }
+.tl-more li::before { content: ''; position: absolute; left: 0; top: .42em; width: 12px; height: 12px; border-radius: 4px; border: 1.6px solid var(--acc); background: color-mix(in srgb, var(--acc) 15%, transparent) }
+@keyframes tl-in { from { opacity: 0; transform: translateX(-12px) } }
+.tl-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-top: 18px }
+.tl-foot .chips { margin: 0 }
+@media (max-width: 760px) {
+  .tl { --tlx: 10px }
+  .tl-years { display: none }
+  .tl-card { margin-left: 26px }
+  .tl-dot { width: 16px; height: 16px; left: 2px; top: 22px }
+}
+
+/* ── Eğitim kartları ───────────────────────────────────── */
+.edu { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px }
+.edu-c { position: relative; overflow: hidden; padding: 28px; border-radius: 24px; border: 1px solid var(--rule); background: var(--paper-2); transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s; transition-delay: var(--rd, 0s) }
+.edu-c:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)) }
+.edu-c.on { border-color: color-mix(in srgb, var(--acc) 40%, var(--rule)); background: radial-gradient(120% 80% at 100% 0%, color-mix(in srgb, var(--acc) 20%, transparent), transparent 60%), var(--paper-2) }
+.edu-top { position: relative; display: flex; align-items: center; justify-content: space-between; height: 84px; margin-bottom: 22px }
+.edu-top .ic, .bento-h .ic { width: 52px; height: 52px; stroke: var(--ink); fill: none; stroke-width: 1.5 }
+.edu-top .ic .r, .bento-h .ic .r { stroke: var(--acc) }
+.ring, .lr svg { transform: rotate(-90deg) }
+.edu .ring { width: 84px; height: 84px }
+.ring circle, .lr circle { fill: none; stroke: var(--rule); stroke-width: 6 }
+.ring .fg, .lr .fg { stroke: var(--acc); stroke-linecap: round; stroke-dasharray: var(--c); stroke-dashoffset: var(--o); transition: stroke-dashoffset 2s var(--ease) .3s }
+.js .pre .ring .fg, .js .pre .lr .fg { stroke-dashoffset: var(--c) }
+.edu-p { position: absolute; right: 0; top: 0; width: 84px; height: 84px; display: flex; align-items: center; justify-content: center; white-space: nowrap; font-family: var(--display); font-weight: 800; font-size: 17px }
+.edu-p b { font-weight: 800 }
+.edu-when { font: 500 13px var(--mono); color: var(--ink-2) }
+.edu-c h3 { margin-top: 10px; font-size: 21px; line-height: 1.2 }
+.edu-s { margin-top: 6px; color: var(--ink-2) }
+
+/* ── Bento kartlar ─────────────────────────────────────── */
+.bento { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px }
+.bento.three, .bento.sk { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+.bento-c { position: relative; overflow: hidden; padding: clamp(22px, 2.6vw, 32px); border-radius: 24px; border: 1px solid var(--rule); background: var(--paper-2); transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s; transition-delay: var(--rd, 0s) }
+.bento-c::after { content: ''; position: absolute; right: -25%; bottom: -55%; width: 70%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 22%, transparent), transparent 70%); transition: transform 1s var(--ease); pointer-events: none; z-index: 0 }
+.bento-c > * { position: relative; z-index: 1 }
+.bento-c:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)) }
+.bento-c:hover::after { transform: scale(1.35) }
+.bento-c.wide { grid-column: 1 / -1 }
+.bento-h { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 18px }
+.bento-n { font: 500 13px var(--mono); color: var(--ink-2); white-space: nowrap }
+.bento-n b { font-family: var(--display); font-weight: 800; font-size: 30px; color: var(--num); margin-right: 4px }
+.bento-c h3 { font-size: 22px; margin-bottom: 14px }
+.chips.pop li { transition: opacity .5s var(--ease), transform .5s var(--ease), border-color .3s, color .3s; transition-delay: calc(var(--k) * .035s + .2s) }
+.js .pre .chips.pop li { opacity: 0; transform: translateY(10px) scale(.9) }
+.chips.pop li:hover { border-color: var(--acc); color: var(--acc-ink); transition-delay: 0s }
+.bento-l { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px }
+.bento-l li { display: grid; gap: 3px; padding-left: 14px; border-left: 2px solid var(--acc); transition: opacity .6s var(--ease), transform .6s var(--ease); transition-delay: calc(var(--k) * .08s + .25s) }
+.js .pre .bento-l li { opacity: 0; transform: translateX(-10px) }
+.bento-l b { font-weight: 600; line-height: 1.35 }
+.bento-l span { color: var(--ink-2); font-size: 14.5px; line-height: 1.45 }
+@media (max-width: 960px) { .bento.three { grid-template-columns: 1fr } .bento.sk { grid-template-columns: repeat(2, minmax(0, 1fr)) } .bento.sk .bento-c:nth-child(3) { grid-column: 1 / -1 } }
+@media (max-width: 700px) { .bento.sk { grid-template-columns: 1fr } }
+@media (max-width: 700px) { .bento { grid-template-columns: 1fr } }
+
+/* ── Dil halkaları ─────────────────────────────────────── */
+.lang-rings { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 16px }
+.lang-rings li { position: relative; overflow: hidden; display: grid; justify-items: center; align-content: start; gap: 4px; text-align: center; padding: 26px 16px 24px; border-radius: 24px; border: 1px solid var(--rule); background: var(--paper-2); transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s; transition-delay: var(--rd, 0s) }
+.lang-rings li:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)) }
+.lr { position: relative; width: 112px; height: 112px; margin-bottom: 12px }
+.lr svg { width: 100%; height: 100%; display: block }
+.lang-rings .lr-code { color: var(--ink); line-height: 1; position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 26px; letter-spacing: .02em }
+.lang-rings b { font-size: 18px }
+.lang-rings span { color: var(--ink-2); font-size: 14px; line-height: 1.35 }
+@media (max-width: 480px) { .lang-rings { grid-template-columns: repeat(2, minmax(0, 1fr)) } .lang-rings li:first-child { grid-column: 1 / -1 } }
+
+/* ── Referanslar: dönen ışıklı kenarlık ────────────────── */
+.refs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px }
+.ref-c { position: relative; border-radius: 26px; padding: 1.6px; background: conic-gradient(from var(--ang), var(--acc), transparent 25%, transparent 45%, var(--num) 55%, transparent 70%, var(--acc)); animation: ref-spin 7s linear infinite; transition: opacity 1s var(--ease), transform .6s var(--ease); transition-delay: var(--rd, 0s) }
+.ref-c:nth-child(2) { animation-delay: -2.3s } .ref-c:nth-child(3) { animation-delay: -4.6s }
+.ref-c:hover { transform: translateY(-4px) }
+@keyframes ref-spin { to { --ang: 360deg } }
+.ref-in { position: relative; overflow: hidden; height: 100%; border-radius: 24.4px; background: var(--paper-2); padding: 30px 26px 28px; display: grid; justify-items: start; align-content: start; gap: 6px }
+.ref-in .ic-quote { position: absolute; right: 20px; top: 20px; width: 46px; height: 46px; fill: color-mix(in srgb, var(--acc) 28%, transparent); stroke: none }
+.ref-av { position: relative; width: 66px; height: 66px; margin-bottom: 14px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 20px; color: #fff; background: linear-gradient(135deg, var(--acc), #0e2c4a) }
+.ref-av i { position: absolute; inset: -7px; border-radius: 50%; border: 1.5px dashed var(--acc); animation: ic-rot 14s linear infinite }
+.ref-in h3 { font-size: 20px; line-height: 1.2; padding-right: 40px }
+.ref-t { color: var(--ink-2); font-size: 14.5px; line-height: 1.45 }
+.ref-o { margin-top: 6px; font: 600 12.5px var(--mono); color: var(--acc-ink); text-transform: uppercase; letter-spacing: .04em }
+@media (max-width: 860px) {
+  .refs { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(84%, 340px); overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 14px; margin: 0 calc(var(--gut) * -1); padding-inline: var(--gut); scroll-padding-inline: var(--gut); scrollbar-width: none }
+  .refs::-webkit-scrollbar { display: none }
+  .ref-c { scroll-snap-align: start }
+}
+
+/* ── Özet: kaydırdıkça kelime kelime aydınlanır ────────── */
+.scrub .w { opacity: .2; transition: opacity .35s ease, color .35s }
+.scrub .w.lit { opacity: 1 }
+.scrub .w.lit.hot { color: var(--acc-ink) }
+
+/* ── Araç kartı: ikon başlığın üstüne binmez ───────────── */
+.tool h3 { margin-top: 44px }
+.tool svg.ico { right: 22px; top: 22px; width: 68px; height: 68px; stroke: var(--ink-2); stroke-width: 2.4 }
+.tool:hover svg.ico { transform: rotate(-6deg) scale(1.06); stroke: var(--acc) }
+
+@media (prefers-reduced-motion: reduce) {
+  .sx-head h2, .ref-c, .ref-av i { animation: none }
+  .scrub .w { opacity: 1 }
+  .tl-more li { animation: none }
+}
+@media print { .tl-rail, .tl-dot, .tl-years { display: none } .tl-card { margin: 0 } .tl-more ul { display: grid } }
+
+/* ── Sahne: sabitlenen bölümde satırlar sırayla belirir ─── */
+.stage { position: relative; height: 240vh; --p: 1 }
+.js .stage { --p: 0 }
+.stage-in { position: sticky; top: 0; height: 100vh; height: 100svh; display: grid; place-content: center; justify-items: center; text-align: center; padding: 0 20px; overflow: hidden; isolation: isolate }
+.stage .kicker { margin-bottom: 26px; opacity: calc(.35 + var(--p)) }
+.stage h2 { display: grid; gap: .1em; font-family: var(--display); font-weight: 800; font-size: clamp(38px, 8vw, 124px); line-height: 1; letter-spacing: -.03em; font-stretch: 118%; text-wrap: balance; max-width: 15ch }
+.stage h2 span { --k: clamp(0, calc(var(--p) * 4 - var(--i) - .3), 1); display: block; padding-bottom: .06em; opacity: calc(.1 + var(--k) * .9); transform: translateY(calc((1 - var(--k)) * 30px)) scale(calc(.94 + var(--k) * .06)); filter: blur(calc((1 - var(--k)) * 6px)); color: var(--ink) }
+.stage h2 span:last-child { background: linear-gradient(90deg, var(--acc-ink), var(--num)); -webkit-background-clip: text; background-clip: text; color: transparent }
+.stage-orb { position: absolute; left: 50%; top: 50%; width: min(92vw, 920px); aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 26%, transparent), color-mix(in srgb, var(--num) 8%, transparent) 45%, transparent 66%); transform: scale(calc(.35 + var(--p) * .85)); opacity: calc(.15 + var(--p) * .85); pointer-events: none; z-index: -1 }
+@media (max-width: 700px) { .stage { height: 200vh } }
+
+/* ── Yaklaşım: düz sütunlar yerine cam kartlar ─────────── */
+.disc { gap: 16px; border-top: 0 }
+.disc > article.rv { padding: clamp(24px, 2.4vw, 32px) !important; border: 1px solid var(--rule) !important; border-radius: 24px; background: linear-gradient(160deg, color-mix(in srgb, var(--acc) 7%, var(--paper-2)), var(--paper-2) 55%); overflow: hidden; transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s; transition-delay: var(--rd, 0s) }
+.disc > article.rv:hover { border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)) !important }
+.disc b { background: linear-gradient(90deg, var(--acc-ink), var(--num)); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .05em }
+.disc svg { margin-bottom: 22px }
+
+/* ── Göstergeler: üst çizgi çizilerek gelir ────────────── */
+.metric::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg, var(--acc), var(--num)); transform-origin: left; transition: transform 1.4s var(--ease); transition-delay: calc(var(--rd, 0s) + .2s) }
+.js .metric.pre::before { transform: scaleX(0) }
+
+/* ── Ana sayfa yazı kartları ───────────────────────────── */
+#yazilar .grid3, #posts .grid3 { gap: 16px }
+#yazilar .post, #posts .post { padding: 28px 28px 30px; border: 1px solid var(--rule); border-radius: 24px; background: var(--paper-2); overflow: hidden; transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s, box-shadow .4s; transition-delay: var(--rd, 0s) }
+.post .pn { position: absolute; right: 22px; bottom: 12px; font: 800 56px/1 var(--display); letter-spacing: -.03em; color: var(--ink); opacity: .07; transition: opacity .4s, color .4s; pointer-events: none }
+#yazilar .post:hover, #posts .post:hover { border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)); box-shadow: 0 30px 60px -40px rgba(0, 0, 0, .5) }
+.post:hover .pn { opacity: .9; color: var(--acc-ink) }
+#yazilar .post .more, #posts .post .more { padding-right: 70px }
+
+/* ── İletişim: aurora ve parıldayan başlık ─────────────── */
+.contact { isolation: isolate }
+.contact::before, .contact::after { content: ''; position: absolute; z-index: -1; border-radius: 50%; filter: blur(60px); pointer-events: none; animation: aurora 16s ease-in-out infinite alternate }
+.contact::before { width: 520px; height: 520px; left: -120px; top: -160px; background: light-dark(color-mix(in srgb, var(--acc) 16%, transparent), color-mix(in srgb, var(--acc) 30%, transparent)) }
+.contact::after { width: 440px; height: 440px; right: -100px; bottom: -180px; background: light-dark(color-mix(in srgb, var(--num) 10%, transparent), color-mix(in srgb, var(--num) 20%, transparent)); animation-delay: -8s }
+@keyframes aurora { 0% { transform: translate(0, 0) scale(1) } 50% { transform: translate(80px, 40px) scale(1.15) } 100% { transform: translate(-40px, 70px) scale(.95) } }
+.contact h2 { background: linear-gradient(100deg, var(--ink) 35%, var(--acc-ink) 55%, var(--ink) 75%) 0 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sx-sheen 9s ease-in-out infinite }
+.contact .mail { border-bottom: 0; background: linear-gradient(90deg, var(--acc), var(--num)) 0 100% / 100% 2px no-repeat; transition: background-size .5s var(--ease), color .3s }
+.contact .mail:hover { color: var(--acc-ink); background-size: 0 2px; background-position: 100% 100% }
+.contact li { transition: padding-left .35s var(--ease) }
+.contact li:hover { padding-left: 8px }
+
+@media (prefers-reduced-motion: reduce) {
+  .stage { height: auto } .stage-in { position: static; height: auto; padding: clamp(80px, 12vw, 160px) 20px }
+  .stage h2 span { filter: none; transform: none; opacity: 1 }
+  .contact::before, .contact::after, .contact h2 { animation: none }
+}
+@media print { .stage { display: none } .contact::before, .contact::after { display: none } }
+@media (min-width: 561px) and (max-width: 1180px) { .disc { grid-template-columns: 1fr 1fr } }
+.disc h3 { overflow-wrap: break-word; hyphens: auto }

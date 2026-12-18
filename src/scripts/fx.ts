@@ -168,6 +168,13 @@ export function spotlight(): Clean {
     b.addEventListener('pointermove', mv);
     offs.push(() => b.removeEventListener('pointermove', mv));
   });
+  // Kartlarda imleci izleyen ışık
+  document.querySelectorAll<HTMLElement>('.tl-card, .bento-c, .edu-c, .lang-rings li, .ref-in, .tool, .disc article, #yazilar .post, #posts .post').forEach((c) => {
+    c.classList.add('glow');
+    const mv = (e: PointerEvent) => { const r = c.getBoundingClientRect(); c.style.setProperty('--gx', `${e.clientX - r.left}px`); c.style.setProperty('--gy', `${e.clientY - r.top}px`); };
+    c.addEventListener('pointermove', mv);
+    offs.push(() => c.removeEventListener('pointermove', mv));
+  });
   return () => offs.forEach((o) => o());
 }
 

@@ -1,0 +1,142 @@
+/* Ana sayfa: içindekiler, özet göstergeleri, yaklaşım kartları, iş programı, araçlar, yazılar ve yayın kartı.
+   (Deneyim, firmalar, profil ve iletişim kendi dosyalarında.) */
+
+/* ---------- İçindekiler: pafta listesi gibi numaralı ızgara ---------- */
+main .toc ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 212px), 1fr)); gap: 0; margin-top: 18px; border-top: 1.5px solid var(--ink); counter-reset: none }
+main .toc li { border-bottom: 1px solid var(--rule); border-right: 1px solid var(--rule) }
+main .toc a { position: relative; display: flex; align-items: center; gap: 14px; min-height: 58px; padding: 0 18px; border: 0; border-radius: 0; font-size: 15px; font-weight: 500; overflow: hidden; isolation: isolate; transition: color .35s var(--ease) }
+main .toc a::before { content: ''; position: absolute; inset: 0; background: var(--ink); transform: scaleY(0); transform-origin: bottom; transition: transform .45s var(--ease); z-index: -1 }
+main .toc a b { font: 500 12px var(--mono); color: var(--num); min-width: 20px; transition: color .35s }
+main .toc a span { flex: 1; min-width: 0 }
+main .toc a i { font-style: normal; color: var(--acc-ink); opacity: 0; transform: translateX(-10px); transition: opacity .3s, transform .45s var(--ease), color .3s }
+@media (hover: hover) {
+  main .toc a:hover { color: var(--paper); background: none; transform: none }
+  main .toc a:hover::before { transform: none }
+  main .toc a:hover b { color: var(--num-bp) }
+  main .toc a:hover i { opacity: 1; transform: none; color: var(--paper) }
+}
+.js main .toc li { transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: calc(var(--i) * 40ms) }
+.js main .toc.pre li { opacity: 0; transform: translateY(14px) }
+.js main .toc.rv.pre { opacity: 1; transform: none }
+@media (max-width: 620px) {
+  main .toc ol { grid-template-columns: 1fr 1fr }
+  main .toc a { min-height: 48px; padding: 0 12px; gap: 10px; font-size: 14px }
+  main .toc a i { display: none }
+  main .toc a span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+}
+
+/* ---------- Özet göstergeleri ---------- */
+main .metric strong { gap: 0 }
+main .metric strong em { padding-left: .18em; font-size: .32em; letter-spacing: .02em }
+.metric { transition: background .4s }
+@media (hover: hover) {
+  .metric:hover { background: linear-gradient(180deg, color-mix(in srgb, var(--acc) 7%, transparent), transparent 70%) }
+  .metric:hover strong .count { display: inline-block; transform: translateY(-3px); transition: transform .4s var(--ease) }
+}
+
+/* ---------- Yaklaşım kartları ---------- */
+#yaklasim .head h2, #approach .head h2 { text-wrap: balance }
+#yaklasim .head h2 br, #approach .head h2 br { display: none }
+.disc > article { display: flex; flex-direction: column; position: relative }
+main .disc > article > b { margin-top: auto; padding-top: 22px }
+main .disc .dn { position: absolute; top: clamp(22px, 2.4vw, 30px); inset-inline-end: clamp(22px, 2.4vw, 30px); font: 500 12px var(--mono); color: var(--ink-2); letter-spacing: .08em; transition: color .3s }
+.disc > article::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: linear-gradient(90deg, var(--acc), var(--num)); transform: scaleX(0); transform-origin: left; transition: transform .8s var(--ease) }
+.disc > article::before { content: ''; position: absolute; width: 220px; height: 220px; right: -90px; top: -90px; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 16%, transparent), transparent 70%); opacity: 0; transition: opacity .6s, transform .9s var(--ease); pointer-events: none }
+@media (hover: hover) {
+  .disc > article.rv:hover { transform: translateY(-6px) }
+  .disc > article:hover::after { transform: none }
+  .disc > article:hover::before { opacity: 1; transform: translate(-30px, 30px) }
+  .disc > article:hover .dn { color: var(--num) }
+}
+.disc > article.tap::after { transform: none }
+@media (max-width: 760px) {
+  .disc.rail > article { flex-basis: 82% }
+  .disc.rail > article.rv { padding: 24px !important }
+  .disc svg { width: 46px; height: 46px; margin-bottom: 16px }
+}
+
+/* ---------- İş programı ---------- */
+a.g-row { color: inherit; text-decoration: none; transition: background .3s }
+.g-lab { min-width: 0; padding-right: 16px }
+.g-lab b { transition: color .3s }
+.g-lab small { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.g-row { min-height: 60px }
+.g-track { height: 22px }
+.g-bar { border-radius: 4px; box-shadow: 0 0 0 0 transparent; transition: transform 1.2s var(--ease) var(--d, 0s), box-shadow .35s, filter .35s }
+.g-bar.site { background: linear-gradient(90deg, #0b7d76, #17a597) }
+.g-bar.tender { background: linear-gradient(90deg, #e79a86, #f6c3b4) }
+.g-bar.office { background: linear-gradient(90deg, #6f9cd0, #a3c3e6) }
+.g-bar.quality { background: linear-gradient(90deg, #cfdff0, #f2f7fc) }
+.g-bar em { position: absolute; inset: 0; display: flex; align-items: center; padding: 0 10px; font: 600 11.5px var(--mono); font-style: normal; white-space: nowrap; color: #0e2c4a; opacity: var(--s, 1); transition: opacity .6s calc(var(--d, 0s) + 1s) }
+.g-bar.site em { color: #eafffb }
+.g-key i.site { background: #17a597 } .g-key i.tender { background: #f0b4a4 } .g-key i.office { background: #8fb3d9 } .g-key i.quality { background: #eaf2fb }
+.g-key i { border-radius: 2px }
+@media (hover: hover) {
+  a.g-row:hover { background: linear-gradient(90deg, rgba(95, 224, 211, .1), transparent) }
+  a.g-row:hover .g-lab b { color: #5fe0d3 }
+  a.g-row:hover .g-bar { box-shadow: 0 0 0 2px rgba(255, 255, 255, .85), 0 10px 24px -8px rgba(0, 0, 0, .6); filter: brightness(1.08) }
+  .gantt:has(a.g-row:hover) .g-bar:not(:hover) { filter: saturate(.6) brightness(.85) }
+  .gantt:has(a.g-row:hover) a.g-row:hover .g-bar { filter: brightness(1.1) }
+}
+@media (max-width: 900px) { .g-bar em { font-size: 10.5px; padding: 0 6px } }
+@media (max-width: 700px) { .g-bar em { display: none } .g-row { min-height: 50px } .g-track { height: 16px } }
+
+/* ---------- Araçlar ---------- */
+main .tool h3 { margin-top: 2px }
+main .tool .st { margin-top: 2px }
+.tool .pcv path, .tool .pcv rect { transition: stroke .4s }
+@media (hover: hover) {
+  .tool:not(.planned):hover .pcv g:nth-of-type(1) path { stroke-dasharray: 400; animation: hm-draw 1.4s var(--ease) both }
+}
+@keyframes hm-draw { from { stroke-dashoffset: 400 } to { stroke-dashoffset: 0 } }
+
+/* ---------- Yazılar: kapakta hafif yakınlaşma ---------- */
+#yazilar .post .pcv, #posts .post .pcv { transition: transform .9s var(--ease) }
+@media (hover: hover) { #yazilar .post:hover .pcv, #posts .post:hover .pcv { transform: scale(1.04) } }
+
+/* ---------- Yayın kartı: makale sayfalarıyla aynı siyah-beyaz akademik dil ---------- */
+.pubx { --pi: light-dark(#000, #f2f2f2); --pp: light-dark(#fff, #0d0d0d); display: grid; grid-template-columns: minmax(200px, 300px) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; margin-top: clamp(28px, 4vw, 48px); padding: clamp(22px, 3vw, 40px); background: var(--pp); color: var(--pi); border: 1px solid var(--pi); text-decoration: none; position: relative; overflow: hidden; font-family: 'Times New Roman', Times, 'Liberation Serif', serif; transition: transform .6s var(--ease), box-shadow .6s }
+.pubx::before { content: ''; position: absolute; inset: 6px; border: 1px solid color-mix(in srgb, var(--pi) 25%, transparent); pointer-events: none }
+.pubx-sheet { position: relative; aspect-ratio: 1 / 1.18; background: var(--pp); border: 1px solid var(--pi); padding: 18px 16px; display: grid; align-content: start; gap: 7px; box-shadow: 8px 8px 0 -1px var(--pp), 8px 8px 0 0 var(--pi), 16px 16px 0 -1px var(--pp), 16px 16px 0 0 color-mix(in srgb, var(--pi) 45%, transparent); transform: rotate(-2deg); transition: transform .8s var(--ease) }
+.pubx-m { font: 11px/1 var(--mono); letter-spacing: .06em; opacity: .7; padding-bottom: 8px; border-bottom: 1px solid var(--pi) }
+.pubx-sheet b { font: 700 15px/1.2 'Times New Roman', Times, serif; text-align: center; margin: 6px 0 8px }
+.pubx-sheet i { display: block; height: 3px; width: var(--w); background: color-mix(in srgb, var(--pi) 22%, transparent); transform-origin: left; transition: transform .9s var(--ease); transition-delay: calc(.3s + var(--k) * 70ms) }
+.js .pubx.pre .pubx-sheet i { transform: scaleX(0) }
+.pubx-sheet em { position: absolute; right: -6px; bottom: 26px; font: 700 10.5px/1 var(--mono); font-style: normal; letter-spacing: .08em; text-transform: uppercase; padding: 7px 10px; border: 2px solid var(--pi); transform: rotate(-12deg); background: var(--pp) }
+.pubx-k { display: flex; flex-wrap: wrap; gap: 6px 14px; font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .08em; opacity: .75 }
+.pubx-k span + span::before { content: '·'; margin-right: 14px }
+.pubx h3 { font: 700 clamp(24px, 2.6vw, 34px)/1.15 'Times New Roman', Times, serif; margin: 12px 0 8px; letter-spacing: 0 }
+.pubx-a { font-style: italic; font-size: 17px }
+.pubx-ab { margin-top: 14px; font-size: 17.5px; line-height: 1.5; text-align: justify; hyphens: auto; max-width: 70ch }
+.pubx-kw { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px }
+.pubx-kw span { font: 500 12px var(--mono); padding: 4px 9px; border: 1px solid color-mix(in srgb, var(--pi) 35%, transparent) }
+.pubx-go { display: inline-flex; gap: 10px; margin-top: 20px; font: 700 17px 'Times New Roman', Times, serif; border-bottom: 1.5px solid var(--pi); padding-bottom: 2px }
+.pubx-go .ar { transition: transform .4s var(--ease) }
+@media (hover: hover) {
+  .pubx:hover { transform: translateY(-4px); box-shadow: 0 30px 60px -40px rgba(0, 0, 0, .55) }
+  .pubx:hover .pubx-sheet { transform: rotate(0) translateY(-4px) }
+  .pubx:hover .pubx-go .ar { transform: translateX(6px) }
+}
+@media (max-width: 760px) {
+  .pubx { grid-template-columns: 1fr; gap: 26px; padding: 22px }
+  .pubx-sheet { width: min(62%, 220px); margin: 4px auto 10px }
+  .pubx-ab { font-size: 16.5px; text-align: left }
+}
+
+/* ---------- Kahraman antedi: dar ekranda tek satırlık künye ---------- */
+@media (max-width: 520px) {
+  .hero .tblock { grid-template-columns: auto auto auto }
+  .hero .tblock div { padding: 6px 9px; font-size: 11.5px; white-space: nowrap }
+  .hero .tblock div:nth-child(2) { display: none }
+  .hero .tblock div:nth-child(4) { display: block; border-bottom: 0 }
+  .hero .tblock div:nth-child(3) { border-right: 1px solid rgba(234, 242, 251, .3) }
+  .hero .tblock div:nth-child(4) { border-right: 0 }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js main .toc li, .pubx-sheet i { transition: none !important; opacity: 1 !important; transform: none !important }
+  .g-bar em { transition: none }
+}
+main .disc > article { container-type: inline-size }
+main .disc > article > b { font-size: min(34px, 12cqi); white-space: nowrap }
+@media (max-width: 760px) { .pubx-ab { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; overflow: hidden } }

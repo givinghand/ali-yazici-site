@@ -2,6 +2,7 @@
 // Ana sayfa (TR/EN aynı içerik): tanıtım, içindekiler, özet, yaklaşım, projeler, firmalar, eğitim, sertifikalar,
 // yetkinlikler, diller, üyelikler, referanslar, araçlar, yazılar ve iletişim tek sayfada.
 import Base from '../layouts/Base.astro';
+import '../styles/home.css';
 import Gantt from './Gantt.astro';
 import Jobs from './Jobs.astro';
 import Stage from './Stage.astro';
@@ -20,9 +21,15 @@ const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
 const t = cv[lang];
 const tr = lang === 'tr';
-const posts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/'))))
-  .sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
-const pubs = (await getCollection('yayinlar', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+// En yeni üç yazı, her biri farklı kategoriden (aynı konuda üç kart üst üste gelmesin)
+const allPosts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/'))))
+  .sort((a, b) => +b.data.date - +a.data.date);
+const cats = new Set<string>();
+const posts = allPosts.filter((p) => !cats.has(p.data.category) && cats.add(p.data.category)).slice(0, 3);
+// Yayınlar: bu dildeki en yeni çalışma (yoksa Türkçesi)
+const pubAll = (await getCollection('yayinlar', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const pub = pubAll.find((p) => p.data.lang === (tr ? 'tr' : 'en')) || pubAll[0];
+const pubHref = pub ? (pub.data.lang === 'en' ? `/en/publications/${pub.id.replace(/^en\//, '')}` : `/yayinlar/${pub.id}`) : '';
 const icons = ['cost', 'portfolio', 'doc', 'users'];
 const scale = t.metrics.find((m: any) => m.auto === 'budget');
 const scaleTxt = /^(tr|de|fr|es|ru)$/.test(lang) ? String(scale.value).replace('.', ',') : String(scale.value);
@@ -70,9 +77,9 @@ const cvPdf = pdfOf(lang);
   </section>
 
   <!-- İçindekiler -->
-  <nav class="toc wrap" aria-label={T('Sayfa içeriği', 'On this page')}>
+  <nav class="toc wrap rv" aria-label={T('Sayfa içeriği', 'On this page')}>
     <p class="kicker">{T('Bu sayfada', 'On this page')}</p>
-    <ol>{toc.map(([h, l], i) => <li><a href={`#${h}`}><b>{String(i + 1).padStart(2, '0')}</b>{l}</a></li>)}</ol>
+    <ol>{toc.map(([h, l], i) => <li style={`--i:${i}`}><a href={`#${h}`}><b>{String(i + 1).padStart(2, '0')}</b><span>{l}</span><i aria-hidden="true">→</i></a></li>)}</ol>
   </nav>
 
   <!-- Özet ve göstergeler -->
@@ -97,9 +104,10 @@ const cvPdf = pdfOf(lang);
       <div><p class="kicker">{T('Ne yapıyorum', 'What I do')}</p><h2>{T('Kalite, maliyet ve zaman', 'Quality, cost and time')} <br />{T('aynı tabloda.', 'on one sheet.')}</h2></div>
       <p>{T('Sahada imalatı yürütürken masada bütçeyi ve programı kontrol eden bir mühendislik yaklaşımı.', 'An engineering approach that runs production on site while controlling the budget and programme at the desk.')}</p>
     </div>
-    <div class="disc">
+    <div class="disc rail">
       {t.highlights.map((h: any, i: number) => (
         <article class="rv" style={`--rd:${i * 0.1}s`}>
+          <span class="dn" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
           <Icon name={icons[i]} />
           <h3>{h.title}</h3>
           <p>{h.text}</p>
@@ -172,23 +180,31 @@ const cvPdf = pdfOf(lang);
           <a class="post rv" style={`--rd:${i * 0.08}s`} href={tr ? `/yazilar/${p.id}` : `/en/posts/${enSlug(p.id)}`}>
             <PostCover slug={p.id} cat={p.data.category} no={String(i + 1).padStart(2, '0')} />
             <span class="meta"><b>{catName(p.data.category, lang)}</b><span>{fmtDate(p.data.date, lang)}</span></span>
-            <h3>{p.data.title}</h3>
-            <p>{p.data.description}</p>
+            <h3 dir="auto">{p.data.title}</h3>
+            <p dir="auto">{p.data.description}</p>
             <span class="more">{T('Oku', 'Read')}</span>
             <span class="pn" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
           </a>
         ))}
       </div>
     )}
-    {pubs.length === 0 && (
-      <div class="empty rv" style="margin-top:40px">
-        <Icon name="paper" />
-        <div>
-          <h3>{T('Makale ve dergi çalışmaları', 'Articles and journal work')}</h3>
-          <p>{T('Teknik makaleler, dergi yazıları ve University of Maryland’deki yüksek lisans çalışmaları yayımlandıkça bu arşivde DOI ve PDF bağlantılarıyla yer alacak.', 'Technical articles, journal pieces and master’s work at the University of Maryland will appear in this archive with DOI and PDF links as they are published.')}</p>
-          <p style="margin-top:14px"><a class="more" href={href('/yayinlar', lang)}>{T('Yayın arşivi', 'Publication archive')}</a></p>
+    {pub && (
+      <a class="pubx rv" href={pubHref}>
+        <div class="pubx-sheet" aria-hidden="true">
+          <span class="pubx-m">{pub.data.series || 'AKY'}</span>
+          <b>{pub.data.title.split(':')[0]}</b>
+          {Array.from({ length: 12 }, (_, k) => <i style={`--k:${k};--w:${[92, 86, 95, 70, 90, 84, 93, 60, 88, 94, 81, 56][k]}%`}></i>)}
+          {pub.data.wip && <em>{T('Çalışma aşamasında', 'Work in progress')}</em>}
         </div>
-      </div>
+        <div class="pubx-t" dir={lang === 'ar' ? 'ltr' : undefined}>
+          <p class="pubx-k"><span>{T('Yayın', 'Publication')}</span>{pub.data.series && <span>{pub.data.series}</span>}{pub.data.version && <span>v{pub.data.version}</span>}</p>
+          <h3>{pub.data.title}</h3>
+          <p class="pubx-a">{pub.data.authors.join(', ')} · {fmtDate(pub.data.date, lang)}</p>
+          <p class="pubx-ab">{pub.data.abstract.split(/(?<=\.)\s/).slice(0, 2).join(' ')}</p>
+          {pub.data.keywords.length > 0 && <p class="pubx-kw">{pub.data.keywords.slice(0, 5).map((k: string) => <span>{k}</span>)}</p>}
+          <span class="pubx-go">{T('Makaleyi oku', 'Read the paper')} <span class="ar">→</span></span>
+        </div>
+      </a>
     )}
   </section>
 

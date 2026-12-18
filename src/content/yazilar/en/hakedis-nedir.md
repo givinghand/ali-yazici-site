@@ -1,7 +1,7 @@
 ---
 title: "What is a progress payment (hakediş)? Explained from scratch with an example"
 description: "What a construction progress payment (hakediş in Turkish) is, who prepares it and how it is calculated: the cumulative logic, measurement records, deductions and price escalation, with a numerical example for complete beginners."
-date: 2026-12-18
+date: 2026-01-23
 category: Planlama
 tags: [progress-payment, technical-office, quantities, basics, subcontractor]
 ---

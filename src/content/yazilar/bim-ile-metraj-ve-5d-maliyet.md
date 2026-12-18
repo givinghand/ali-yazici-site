@@ -1,7 +1,7 @@
 ---
 title: "BIM ile metraj ve 5D maliyet: teknik ofis için neler değişiyor?"
 description: "Modelden metraj almanın avantajları ve tuzakları, modelleme seviyesi, sınıflandırma, maliyet ve programla bağlantı: BIM'i teknik ofiste gerçekten işe yarar hale getirmek."
-date: 2026-12-04
+date: 2026-09-25
 category: Dijital inşaat
 tags: [BIM, 5D, metraj, maliyet, dijital-inşaat]
 ---

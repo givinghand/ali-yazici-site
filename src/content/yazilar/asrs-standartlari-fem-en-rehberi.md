@@ -1,7 +1,7 @@
 ---
 title: "ASRS standartları rehberi: FEM, EN ve VDI hangi işe yarar? (resmi linklerle)"
 description: "Otomatik depo (ASRS) projelerinde kullanılan FEM 9.xxx ve 10.2.xx, EN 15512, EN 15620, EN 16681, EN 528, VDI 4486 gibi standartların her birinin hangi işe denk geldiği ve resmi kaynak linkleri."
-date: 2026-12-18
+date: 2026-12-11
 category: Kalite
 tags: [ASRS, FEM, EN 15512, EN 528, standartlar, raf-sistemleri, stacker-crane, otomatik-depo]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Yeni Zelanda ve Türkiye şantiye kültürü: dikkatimi çeken farklar"
 description: "Auckland'da konut şantiyesinde çalışırken gördüğüm farklar: izin ve denetim süreci, İSG anlayışı, dokümantasyon, ekip yapısı ve bunlardan Türkiye'ye taşınabilecekler."
-date: 2026-12-14
+date: 2026-08-21
 category: Kariyer
 tags: [yeni-zelanda, şantiye, İSG, kariyer, yurtdışı]
 ---

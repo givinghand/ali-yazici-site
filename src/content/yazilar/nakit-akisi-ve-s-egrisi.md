@@ -1,7 +1,7 @@
 ---
 title: "Nakit akışı ve S-eğrisi: iş programından finansman planına"
 description: "Maliyet yüklü iş programından aylık harcama ve hakediş tahminine, kümülatif S-eğrisine ve finansman ihtiyacına: teknik ofisin nakit akışı tablosu nasıl kurulur?"
-date: 2026-12-10
+date: 2026-06-05
 category: Planlama
 tags: [nakit-akışı, S-eğrisi, finansman, iş-programı, hakediş]
 ---

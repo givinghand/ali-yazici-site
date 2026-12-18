@@ -1,7 +1,7 @@
 ---
 title: "What drives the cost of an ASRS warehouse?"
 description: "The main items behind the investment cost of automated storage and retrieval systems (ASRS): racking and steel structure, stacker cranes, conveyors, site works, software and currency risk."
-date: 2026-12-15
+date: 2026-11-27
 category: Maliyet
 tags: [ASRS, warehouse, cost, racking, tender]
 ---

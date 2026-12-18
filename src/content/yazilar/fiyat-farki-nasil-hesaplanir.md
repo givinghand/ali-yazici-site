@@ -1,7 +1,7 @@
 ---
 title: "Fiyat farkı nasıl hesaplanır? Pn, B ve An'ı sade bir dille"
 description: "Kamu yapım işlerinde F = An × B × (Pn − 1) formülü: katsayılar, temel ve güncel endeks, negatif fiyat farkı ve en sık yapılan hatalar."
-date: 2026-12-17
+date: 2026-04-24
 category: Maliyet
 tags: [fiyat-farkı, hakediş, Yİ-ÜFE, TÜFE, kamu-ihale]
 ---

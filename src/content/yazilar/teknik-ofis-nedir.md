@@ -1,7 +1,7 @@
 ---
 title: "Teknik ofis nedir, ne iş yapar? İnşaatta teknik ofis mühendisliği rehberi"
 description: "İnşaatta teknik ofis nedir, teknik ofis mühendisi ne iş yapar? Metraj, hakediş, keşif, birim fiyat, iş programı, sözleşme ve raporlama görevleri; gereken beceriler, programlar ve kariyer yolu."
-date: 2026-12-18
+date: 2026-02-13
 category: Kariyer
 tags: [teknik-ofis, kariyer, hakediş, metraj, temel-bilgi]
 ---

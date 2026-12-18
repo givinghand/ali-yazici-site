@@ -1,7 +1,7 @@
 ---
 title: "ASRS standards guide: what FEM, EN and VDI each cover (with official links)"
 description: "Which job each standard covers in automated warehouse (ASRS) projects: FEM 9.xxx and 10.2.xx, EN 15512, EN 15620, EN 16681, EN 528, VDI 4486 and more, with links to the official sources."
-date: 2026-12-18
+date: 2026-12-11
 category: Kalite
 tags: [ASRS, FEM, EN 15512, EN 528, standards, racking, stacker-crane, automated-warehouse]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "İş programı hazırlarken kritik yol: pratik bir rehber"
 description: "İş kırılım yapısından bağımlılıklara, süre tahmininden kritik yola: sahada gerçekten kullanılan bir iş programı nasıl kurulur ve nasıl güncel tutulur?"
-date: 2026-12-11
+date: 2026-05-15
 category: Planlama
 tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 ---

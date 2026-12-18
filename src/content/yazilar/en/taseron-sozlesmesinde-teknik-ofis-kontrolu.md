@@ -1,7 +1,7 @@
 ---
 title: "8 items the technical office should check in a subcontract"
 description: "Scope, unit rate schedule, measurement rule, deductions, payment terms, price escalation, work programme and HSE: what the technical office should look at before a subcontract is signed."
-date: 2026-12-09
+date: 2026-07-31
 category: Planlama
 tags: [subcontractor, contract, technical-office, progress-payment, procurement]
 ---

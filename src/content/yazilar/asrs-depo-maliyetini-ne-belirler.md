@@ -1,7 +1,7 @@
 ---
 title: "ASRS depo maliyetini ne belirler?"
 description: "Otomatik depolama ve geri alma sistemlerinde (ASRS) yatırım bedelini belirleyen ana kalemler: raf ve çelik yapı, stacker crane, konveyör, saha işleri, yazılım ve kur riski."
-date: 2026-12-15
+date: 2026-11-27
 category: Maliyet
 tags: [ASRS, depo, maliyet, raf-sistemleri, teklif]
 ---

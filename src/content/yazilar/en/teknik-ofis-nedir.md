@@ -1,7 +1,7 @@
 ---
 title: "What does a construction technical office do? A beginner's guide"
 description: "What the technical office on a construction project does: quantities, progress payments, estimating, unit rates, programme, contracts and reporting, plus the skills, software and career path, explained for beginners."
-date: 2026-12-18
+date: 2026-02-13
 category: Kariyer
 tags: [technical-office, career, progress-payment, quantities, basics]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ek iş ve yeni birim fiyat: talepten onaya süreç"
 description: "Sözleşmede bulunmayan bir iş ortaya çıktığında teknik ofisin izlemesi gereken sıra: tespit, kayıt, fiyat analizi, onay ve hakedişe yansıtma."
-date: 2026-12-08
+date: 2026-07-10
 category: Maliyet
 tags: [ek-iş, yeni-birim-fiyat, sözleşme, hakediş, teknik-ofis]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Project control with earned value analysis (EVM)"
 description: "Reading cost and schedule performance on one sheet with PV, EV and AC: CPI, SPI, estimate at completion and practical use in the technical office."
-date: 2026-12-07
+date: 2026-06-19
 category: Planlama
 tags: [earned-value, EVM, cost-control, planning, reporting]
 ---

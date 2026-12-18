@@ -1,7 +1,7 @@
 ---
 title: "Depo raf sistemleri çeşitleri: selektif, drive-in, mobil, shuttle ve diğerleri"
 description: "Palet raf sistemleri nelerdir? Selektif, çift derin, drive-in, push-back, dinamik, mobil, shuttle, cantilever ve otomatik raf sistemlerinin farkları, avantajları ve hangi depoya uygun oldukları."
-date: 2026-12-18
+date: 2026-10-30
 category: Maliyet
 tags: [raf-sistemleri, depo, palet-rafı, ASRS, temel-bilgi]
 ---

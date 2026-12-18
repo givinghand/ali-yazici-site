@@ -1,7 +1,7 @@
 ---
 title: "Metraj çıkarırken doğruluk: yöntem, sıra ve kontrol"
 description: "Teknik ofiste metrajın güvenilir olması için izlenecek sıra: poz listesi, ölçü kuralları, metraj cetveli düzeni, çapraz kontrol ve revizyon takibi."
-date: 2026-12-13
+date: 2026-03-06
 category: Maliyet
 tags: [metraj, teknik-ofis, keşif, hakediş]
 ---

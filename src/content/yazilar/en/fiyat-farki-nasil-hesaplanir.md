@@ -1,7 +1,7 @@
 ---
 title: "How is price escalation calculated? Pn, B and An in plain words"
 description: "The F = An × B × (Pn − 1) formula in Turkish public works: coefficients, base and current indices, negative escalation and the most common mistakes."
-date: 2026-12-17
+date: 2026-04-24
 category: Maliyet
 tags: [price-escalation, progress-payment, Yİ-ÜFE, TÜFE, public-tender]
 ---

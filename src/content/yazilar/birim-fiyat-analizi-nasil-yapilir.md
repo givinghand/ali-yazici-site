@@ -1,7 +1,7 @@
 ---
 title: "Birim fiyat analizi nasıl yapılır?"
 description: "Malzeme, işçilik ve makine girdilerinden birim fiyata: analiz yapısı, verim ve fire varsayımları, genel gider ve kâr, analizlerin güncel tutulması."
-date: 2026-12-12
+date: 2026-03-20
 category: Maliyet
 tags: [birim-fiyat, analiz, teklif, maliyet, teknik-ofis]
 ---

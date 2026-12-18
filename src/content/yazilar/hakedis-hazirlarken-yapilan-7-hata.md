@@ -1,7 +1,7 @@
 ---
 title: "Hakediş hazırlarken yapılan 7 hata"
 description: "Metrajdan ataşmana, kesintilerden fiyat farkına: teknik ofiste hakediş sürecini yavaşlatan ve para kaybettiren yedi yaygın hata ve önlemleri."
-date: 2026-12-16
+date: 2026-04-10
 category: Planlama
 tags: [hakediş, teknik-ofis, taşeron, metraj]
 ---

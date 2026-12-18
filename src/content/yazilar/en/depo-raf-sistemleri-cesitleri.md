@@ -1,7 +1,7 @@
 ---
 title: "Types of warehouse racking: selective, drive-in, mobile, shuttle and more"
 description: "What pallet racking systems are there? The differences, pros and best uses of selective, double-deep, drive-in, push-back, pallet flow, mobile, shuttle, cantilever and automated racking."
-date: 2026-12-18
+date: 2026-10-30
 category: Maliyet
 tags: [racking, warehouse, pallet-racking, ASRS, basics]
 ---

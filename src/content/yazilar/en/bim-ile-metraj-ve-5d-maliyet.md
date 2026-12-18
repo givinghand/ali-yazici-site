@@ -1,7 +1,7 @@
 ---
 title: "Quantities and 5D cost with BIM: what changes for the technical office?"
 description: "The advantages and pitfalls of model-based take-off, level of development, classification, links to cost and programme: making BIM genuinely useful in the technical office."
-date: 2026-12-04
+date: 2026-09-25
 category: Dijital inşaat
 tags: [BIM, 5D, quantity-takeoff, cost, digital-construction]
 ---

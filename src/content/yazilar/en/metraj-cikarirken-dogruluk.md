@@ -1,7 +1,7 @@
 ---
 title: "Accuracy in quantity take-off: method, order and checks"
 description: "The order to follow for reliable quantities in the technical office: item list, measurement rules, take-off sheet layout, cross-checks and revision tracking."
-date: 2026-12-13
+date: 2026-03-06
 category: Maliyet
 tags: [quantity-takeoff, technical-office, estimate, progress-payment]
 ---

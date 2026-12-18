@@ -1,7 +1,7 @@
 ---
 title: "Final account and acceptance: the technical office's job at project end"
 description: "Provisional acceptance, the snag list, final quantities, the final account file and final acceptance: what needs to be prepared so that money and bonds are released when the job ends."
-date: 2026-12-05
+date: 2026-10-09
 category: Kalite
 tags: [final-account, provisional-acceptance, final-acceptance, bond, technical-office]
 ---

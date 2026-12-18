@@ -1,7 +1,7 @@
 ---
 title: "Site culture in New Zealand and Türkiye: the differences I noticed"
 description: "Differences I saw while working on a housing site in Auckland: the consent and inspection process, the approach to HSE, documentation, team structure, and what could be carried over to Türkiye."
-date: 2026-12-14
+date: 2026-08-21
 category: Kariyer
 tags: [new-zealand, construction-site, HSE, career, abroad]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Bu sitede neler olacak?"
 description: "Saha notları, maliyet motorları ve akademik çalışmalar için tek bir adres: sitenin amacı ve yakında gelecekler."
-date: 2026-12-17
+date: 2026-01-09
 category: Duyuru
 tags: [duyuru, yol-haritası]
 ---

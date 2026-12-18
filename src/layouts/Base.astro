@@ -7,13 +7,14 @@ import '../styles/global.css';
 import '../styles/showcase.css';
 import '../styles/media.css';
 import '../styles/pages.css';
+import '../styles/paper.css';
 import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
 import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
 import { cv, EMAIL, LINKEDIN } from '../data/site';
 import { altOf } from '../i18n';
 
-interface Props { title?: string; description?: string; lang?: 'tr' | 'en'; image?: string; type?: string; darkTop?: boolean; alt?: string }
-const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false, alt } = Astro.props;
+interface Props { title?: string; description?: string; lang?: 'tr' | 'en'; image?: string; type?: string; darkTop?: boolean; alt?: string; bodyClass?: string }
+const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false, alt, bodyClass } = Astro.props;
 const GC = import.meta.env.PUBLIC_GOATCOUNTER as string;
 const t = cv[lang];
 const fullTitle = title ? `${title} — Ali K. Yazıcı` : `Ali K. Yazıcı — ${t.title}`;
@@ -76,7 +77,7 @@ const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
   {GC && <script is:inline async src="https://gc.zgo.at/count.js" data-goatcounter={`https://${GC}.goatcounter.com/count`} data-goatcounter-settings='{"no_onload":true}'></script>}
   {GC && <script is:inline>document.addEventListener('astro:page-load',function(){var n=0;(function c(){var g=window.goatcounter;if(g&&g.count)g.count({path:location.pathname});else if(n++<15)setTimeout(c,400)})()})</script>}
 </head>
-<body>
+<body class={bodyClass}>
   <a class="skip" href="#main">{lang === 'tr' ? 'İçeriğe geç' : 'Skip to content'}</a>
   <div class="intro" aria-hidden="true">
     <div class="intro-grid"></div>

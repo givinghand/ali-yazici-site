@@ -31,6 +31,10 @@ const yayinlar = defineCollection({
     pdf: z.string().optional(),   // public/yayinlar/dosya.pdf -> "/yayinlar/dosya.pdf"
     tags: z.array(z.string()).default([]),
     lang: z.enum(['tr', 'en']).default('tr'),
+    keywords: z.array(z.string()).default([]),   // makale başındaki "Anahtar kelimeler"
+    wip: z.boolean().default(false),              // true: "Çalışma aşamasında" damgası ve uyarı kutusu
+    version: z.string().optional(),               // çalışma metni sürümü, ör. "0.3"
+    series: z.string().optional(),                // rapor numarası, ör. "AKY-TR-2026-01"
     draft: z.boolean().default(false),
   }),
 });

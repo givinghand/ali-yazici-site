@@ -63,7 +63,7 @@
 .edx-hud { display: none }
 
 /* Sabitlenen yatay sahne (geniş ekran) */
-.edx.pin { height: calc(var(--n) * 85vh + 30vh); width: 100vw; margin-left: calc(50% - 50vw) }
+.edx.pin { height: calc(var(--n) * 85vh + 30vh); width: 100vw; margin-inline: calc(50% - 50vw) }
 .edx.pin .edx-stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-rows: minmax(0, 1fr) auto; grid-template-columns: minmax(0, 1fr); padding: 140px 0 22px }
 .edx.pin .edx-track { display: flex; gap: 28px; padding-inline: var(--gut); height: 100%; will-change: transform; width: max-content }
 .edx.pin .edx-p { flex: 0 0 min(82vw, 1240px); min-height: 0; height: 100%; transform: scale(calc(1 - min(1, max(var(--d), calc(var(--d) * -1))) * .07)); transform-origin: center; transition: transform .25s linear, filter .4s }

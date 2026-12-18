@@ -25,7 +25,7 @@ const yr = (s: string | null) => (s ? s.slice(0, 4) : T('Bugün', 'Now'));
         <div class="tl-card rv">
           <ProjMedia slug={slugify(e.org)} lang={lang} />
           <header class="tl-head">
-            <div class="tl-logo">{lg ? <img src={lg} alt="" loading="lazy" decoding="async" /> : <span>{e.org.slice(0, 2)}</span>}</div>
+            <div class="tl-logo"><i class="tl-shine" aria-hidden="true"></i>{lg ? <img src={lg} alt="" loading="lazy" decoding="async" /> : <span>{e.org.slice(0, 2)}</span>}</div>
             <div class="tl-meta">
               <span class="tl-when">{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</span>
               <span class="tl-pills"><i>{months(e.start, e.end)} {mo}</i><i>{country(e.country)}</i>{!e.end && <i class="now">{T('Devam ediyor', 'Ongoing')}</i>}</span>
@@ -35,7 +35,6 @@ const yr = (s: string | null) => (s ? s.slice(0, 4) : T('Bugün', 'Now'));
           <p class="tl-org">{e.org} <span>· {e.place}</span></p>
           {e.project && <p class="tl-proj">{e.project}</p>}
           {e.kpis?.length > 0 && <div class="tl-kpis">{e.kpis.map(([v, l]: [string, string], k: number) => <div style={`--k:${k}`}><b>{v}</b><span>{l}</span></div>)}</div>}
-          {(e.sources?.length > 0 || e.budget_note) && <p class="tl-src">{e.sources?.length > 0 && <>{T('Proje verisi kaynağı: ', 'Project data source: ')}{e.sources.map(([l, u]: [string, string], k: number) => <>{k > 0 && ' · '}<a href={u} target="_blank" rel="noopener">{l}</a></>)}</>}{e.budget_note && <span class="tl-fx">{T('EUR çevrimi: ', 'EUR conversion: ')}{e.budget_note}</span>}</p>}
           <p class="tl-txt">{e.text}</p>
           <details class="tl-more">
             <summary><span>{T('Görev ayrıntıları', 'Responsibilities')} ({e.details.length})</span><i aria-hidden="true"></i></summary>

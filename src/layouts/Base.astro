@@ -137,7 +137,7 @@ var to=A[p]||(p!=='tr'&&A.en)||null;if(to&&to!==A[d.lang])location.replace(to)}c
           <svg class="car" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
         </button>
         <ul class="lsm" role="menu">
-          {LANGS.map((x) => <li role="none"><a role="menuitem" href={alts[x.code] || home(x.code)} hreflang={x.code} lang={x.code} dir={x.dir} aria-current={lang === x.code ? 'true' : undefined}><b>{x.code.toUpperCase()}</b>{x.name}</a></li>)}
+          {LANGS.map((x) => <li role="none"><a role="menuitem" href={alts[x.code] || home(x.code)} hreflang={x.code} aria-current={lang === x.code ? 'true' : undefined}><b>{x.code.toUpperCase()}</b><span lang={x.code} dir={x.dir}>{x.name}</span></a></li>)}
         </ul>
       </div>
     </div>

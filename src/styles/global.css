@@ -20,9 +20,9 @@
   --num: light-dark(#c8460e, #ff8a5c);   /* rakamlar: sıcak turuncu */
   --num-bp: #ffa877;       /* pafta mavisi üzerinde rakamlar */
   --bad: light-dark(#c62828, #ff6b6b);   /* hata / eksik veri */
-  --display: 'Archivo', 'Arial Narrow', system-ui, sans-serif;
-  --body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  --display: 'Archivo', 'Inter', 'Plex Arabic', 'Arial Narrow', system-ui, sans-serif;
+  --body: 'Inter', 'Plex Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', 'Plex Arabic', ui-monospace, Menlo, monospace;
   --max: 1240px;
   --gut: max(5vw, 16px);
   --ease: cubic-bezier(.2, .7, .1, 1);
@@ -809,3 +809,9 @@ main:focus { outline: none }
 @keyframes ic-bob { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-2px) } }
 @keyframes ic-beat { 0%, 60%, 100% { transform: scale(1) } 20% { transform: scale(1.12) } 40% { transform: scale(.97) } }
 @keyframes ic-twinkle { 0%, 100% { opacity: .2; transform: scale(.6) rotate(0) } 50% { opacity: 1; transform: scale(1.1) rotate(45deg) } }
+
+/* Arapça (sağdan sola): harf aralığı Arap harflerinin bitişmesini bozar; isim ve rakam blokları soldan sağa kalır */
+html[dir=rtl] body * { letter-spacing: 0 !important }
+html[dir=rtl] .hero h1 { direction: ltr; text-align: right }
+html[dir=rtl] .hero .role .caret { margin-left: 0; margin-right: 2px }
+html[dir=rtl] .sn-rail { direction: ltr }

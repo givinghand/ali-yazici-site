@@ -48,10 +48,10 @@ function sections(): Item[] {
   if (cs.length > 1) return fromEls(cs, (h) => (h.classList.contains('cs-kpi') ? txt(h.querySelector('.kicker')) : txt(h)));
   const fs = [...document.querySelectorAll<HTMLElement>('main .inputs > fieldset, main .inputs > .sec')];
   if (fs.length) {
-    const tr = document.documentElement.lang !== 'en';
+    const U = JSON.parse(document.documentElement.dataset.ui || '{}');
     const items = fromEls(fs, (f) => txt(f.querySelector('legend')).replace(/^\d{2}\s*/, ''));
     const out = document.querySelector<HTMLElement>('main .out');
-    if (out) items.splice(1, 0, { el: out, label: tr ? 'Sonuç' : 'Result', id: ensure(out, 'sonuc', 99) });
+    if (out) items.splice(1, 0, { el: out, label: U.res || 'Result', id: ensure(out, 'sonuc', 99) });
     return items;
   }
   const cards = [...document.querySelectorAll<HTMLElement>('main #posts > .post, main .grid3 > .tool, main #pubs > .pub')];
@@ -63,13 +63,13 @@ export function subnav(): Clean {
   const items = sections();
   if (items.length < 2) return () => {};
   const root = document.documentElement;
-  const tr = root.lang !== 'en';
+  const U = JSON.parse(root.dataset.ui || '{}');
   const nav = document.querySelector<HTMLElement>('.nav');
   const bar = document.createElement('nav');
   bar.className = 'subnav';
-  bar.setAttribute('aria-label', tr ? 'Bu sayfada' : 'On this page');
+  bar.setAttribute('aria-label', U.on || 'On this page');
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${tr ? 'İçindekiler' : 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small>${esc(it.label)}</a></li>`).join('')}</ol></div></div><span class="sn-prog" aria-hidden="true"></span>`;
+  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${U.toc || 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small>${esc(it.label)}</a></li>`).join('')}</ol></div></div><span class="sn-prog" aria-hidden="true"></span>`;
   document.body.append(bar);
   root.classList.add('has-sub');
   const rail = bar.querySelector<HTMLElement>('.sn-rail')!;

@@ -1,16 +1,104 @@
 {
   "kalyon-insaat": {
-    "w": 1600, "h": 1198, "pos": "62% 40%", "rep": false,
-    "author": "Acode37", "license": "CC0",
+    "w": 1600,
+    "h": 1198,
+    "pos": "62% 40%",
+    "rep": false,
+    "author": "Acode37",
+    "license": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:IFM_G%C3%B6rsel.jpg",
-    "alt": { "tr": "Alacakaranlıkta İstanbul Finans Merkezi; ortada cam cepheli Ziraat Kuleleri", "en": "Istanbul Finance Center at dusk, with the glass Ziraat Towers in the centre" },
-    "caption": { "tr": "İstanbul Finans Merkezi, Ataşehir — Ziraat Kuleleri", "en": "Istanbul Finance Center, Ataşehir — Ziraat Towers" }
+    "alt": {
+      "tr": "Alacakaranlıkta İstanbul Finans Merkezi; ortada cam cepheli Ziraat Kuleleri",
+      "en": "Istanbul Finance Center at dusk, with the glass Ziraat Towers in the centre"
+    },
+    "caption": {
+      "tr": "İstanbul Finans Merkezi, Ataşehir — Ziraat Kuleleri",
+      "en": "Istanbul Finance Center, Ataşehir — Ziraat Towers"
+    }
   },
   "tekfen-construction": {
-    "w": 1600, "h": 900, "pos": "50% 60%", "rep": true,
-    "author": "Ministry of Transport Qatar", "license": "CC BY 3.0",
+    "w": 1600,
+    "h": 900,
+    "pos": "50% 60%",
+    "rep": true,
+    "author": "Ministry of Transport Qatar",
+    "license": "CC BY 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lusail_Expressway.png",
-    "alt": { "tr": "Doha'da denizin kıyısından geçen çok şeritli otoyolun havadan görünümü", "en": "Aerial view of a multi-lane expressway running along the water in Doha" },
-    "caption": { "tr": "Doha otoyol ağı, havadan (Lusail Expressway)", "en": "Doha's expressway network from the air (Lusail Expressway)" }
+    "alt": {
+      "tr": "Doha'da denizin kıyısından geçen çok şeritli otoyolun havadan görünümü",
+      "en": "Aerial view of a multi-lane expressway running along the water in Doha"
+    },
+    "caption": {
+      "tr": "Doha otoyol ağı, havadan (Lusail Expressway)",
+      "en": "Doha's expressway network from the air (Lusail Expressway)"
+    }
+  },
+  "folkart": {
+    "w": 1600,
+    "h": 900,
+    "pos": "60% 45%",
+    "rep": true,
+    "author": "Denham35",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mavi%C5%9Fehir_izmir.jpg",
+    "alt": {
+      "tr": "Mavişehir, Karşıyaka sahilinden yüksek konut blokları ve teknelere bakış",
+      "en": "Mavişehir waterfront in Karşıyaka with residential towers and boats"
+    },
+    "caption": {
+      "tr": "Mavişehir, Karşıyaka — Folkart Mona'nın yükseldiği bölge",
+      "en": "Mavişehir, Karşıyaka — the district of Folkart Mona"
+    }
+  },
+  "ucge-drs-depo-raf-sistemleri": {
+    "w": 1600,
+    "h": 900,
+    "pos": "50% 50%",
+    "rep": true,
+    "author": "QmcBeQ3G7DZCmY84uPgT",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Automated_Storage_and_Retrieval_System.jpg",
+    "alt": {
+      "tr": "Yüksek raf koridorları arasında palet taşıyan otomatik depo konveyörü",
+      "en": "Automated warehouse conveyor carrying a pallet between high-bay rack aisles"
+    },
+    "caption": {
+      "tr": "Otomatik depo (ASRS) raf koridoru",
+      "en": "Automated storage (ASRS) rack aisle"
+    }
+  },
+  "metag-holding": {
+    "w": 1600,
+    "h": 1131,
+    "pos": "50% 45%",
+    "rep": true,
+    "author": "Steffen Schmitz",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Duisburg,_Rheinbr%C3%BCcke_Neuenkamp,_2024-03_CN-04.jpg",
+    "alt": {
+      "tr": "Avrupa'da yeni yapılmış eğik askılı otoyol köprüsü",
+      "en": "Newly built cable-stayed motorway bridge in Europe"
+    },
+    "caption": {
+      "tr": "Avrupa altyapı ölçeği: Rheinbrücke Neuenkamp, Duisburg",
+      "en": "European infrastructure scale: Rheinbrücke Neuenkamp, Duisburg"
+    }
+  },
+  "dag-holding": {
+    "w": 1600,
+    "h": 1067,
+    "pos": "50% 60%",
+    "rep": true,
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Baustelle_IGZ_--_2018_--_1441.jpg",
+    "alt": {
+      "tr": "Kule vinçli betonarme kaba yapı şantiyesi, filizler ve kalıplar",
+      "en": "Reinforced-concrete frame site with a tower crane, rebar starters and formwork"
+    },
+    "caption": {
+      "tr": "Kaba yapı aşaması: kule vinç, kalıp ve donatı",
+      "en": "Structural frame stage: tower crane, formwork and rebar"
+    }
   }
 }

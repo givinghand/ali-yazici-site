@@ -1,7 +1,7 @@
 ---
+// Yayın arşivi: makale sayfalarıyla aynı akademik tema (Times New Roman, siyah-beyaz).
+// Liste, bir derginin içindekiler sayfası gibi kaynakça biçiminde dizilir.
 import Base from '../layouts/Base.astro';
-import Icon from './Icon.astro';
-import PageStage from './PageStage.astro';
 import { getCollection } from 'astro:content';
 import { tt, type Lang } from '../i18n';
 interface Props { lang?: Lang }
@@ -9,44 +9,53 @@ const { lang = 'tr' } = Astro.props;
 const T = tt(lang), tr = lang === 'tr';
 const TYPE_EN: Record<string, string> = { Makale: 'Article', 'Dergi yazısı': 'Magazine article', Bildiri: 'Conference paper', Tez: 'Thesis', 'Teknik rapor': 'Technical report' };
 const typ = (s: string) => (tr ? s : TYPE_EN[s] || s);
-const pubs = (await getCollection('yayinlar', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const all = await getCollection('yayinlar', (p) => !p.data.draft);
+const slug = (p: any) => p.id.replace(/^en\//, '');
+// Her dil kendi metnini gösterir; İngilizcesi olmayan Türkçe yayınlar İngilizce listede Türkçe sayfasıyla yer alır.
+const pubs = all
+  .filter((p) => p.data.lang === lang || (!tr && p.data.lang === 'tr' && !all.some((q) => q.data.lang === 'en' && slug(q) === slug(p))))
+  .sort((a, b) => +b.data.date - +a.data.date);
+const link = (p: any) => (p.data.lang === 'en' ? `/en/publications/${slug(p)}` : `/yayinlar/${slug(p)}`);
 const types = [...new Set(pubs.map((p) => p.data.type))];
+const rev = new Date().toISOString().slice(0, 7).replace('-', '.');
 ---
-<Base lang={lang} title={T('Yayınlar', 'Publications')} description={T('Teknik makaleler, dergi yazıları, bildiriler ve akademik çalışmalar.', 'Technical articles, magazine pieces, conference papers and academic work.')} darkTop>
-  <PageStage lang={lang} variant="pubs" meta={[[T('Pafta', 'Sheet'), 'D-300'], [T('Yayın', 'Items'), String(pubs.length)], [T('Tür', 'Types'), String(types.length || '—')], [T('Bağlantı', 'Links'), 'DOI · PDF'], [T('Durum', 'Status'), pubs.length ? T('Güncel', 'Current') : T('Hazırlanıyor', 'In preparation')], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
-  <header class="phead wrap">
-    <p class="kicker">{T('Yayın arşivi', 'Publication archive')}</p>
-    <h1>{T('Makaleler ve yayınlar.', 'Articles and publications.')}</h1>
-    <p class="lede">{T('Hakemli makaleler, sektörel dergi yazıları, konferans bildirileri ve teknik raporlar; her biri özet, DOI ve PDF bağlantısıyla.', 'Peer-reviewed articles, trade magazine pieces, conference papers and technical reports, each with an abstract, DOI and PDF link.')}</p>
-  </header>
-  </PageStage>
-  <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
-    {pubs.length === 0 ? (
-      <div class="empty">
-        <Icon name="paper" />
-        <div>
-          <h3>{T('Arşiv hazırlanıyor', 'Archive in preparation')}</h3>
-          <p>{T('İlk teknik makaleler ve University of Maryland yüksek lisans çalışmaları yayımlandıkça burada listelenecek.', 'The first technical articles and University of Maryland master’s work will be listed here as they are published.')}</p>
-        </div>
-      </div>
-    ) : (
-      <>
-        {types.length > 1 && (
-          <div class="filters" data-for="#pubs" role="group" aria-label={T('Tür', 'Type')}>
-            <button aria-pressed="true" data-f="">{T('Tümü', 'All')}</button>
-            {types.map((c) => <button aria-pressed="false" data-f={c}>{typ(c)}</button>)}
-          </div>
-        )}
-        <div id="pubs" style="border-top:1.5px solid var(--ink)">
-          {pubs.map((p) => (
-            <a class="pub rv" data-cat={p.data.type} href={tr ? `/yayinlar/${p.id}` : `/en/publications/${p.id}`}>
-              <span class="y">{p.data.date.getUTCFullYear()}</span>
-              <div><span class="t">{typ(p.data.type)} · {p.data.venue}</span><h3>{p.data.title}</h3><p>{p.data.authors.join(', ')}</p></div>
-              <span class="more"></span>
-            </a>
-          ))}
-        </div>
-      </>
-    )}
+<Base lang={lang} title={T('Yayınlar', 'Publications')} description={T('Teknik makaleler, dergi yazıları, bildiriler ve çalışma metinleri: inşaat maliyeti, ASRS depo yatırımları ve proje kontrolü.', 'Technical articles, magazine pieces, conference papers and working papers on construction cost, ASRS warehouse investment and project controls.')} bodyClass="paper">
+  <section class="pp wrap">
+    <div class="pp-sheet">
+      <div class="pp-mast"><span>Ali K. Yazıcı</span><span>{T('Yayın arşivi', 'Publication archive')} · Rev. {rev}</span></div>
+      <header class="pp-head pp-ix">
+        <p class="pp-type">{T('Makaleler ve yayınlar', 'Articles and publications')}</p>
+        <h1>{T('Yayınlar', 'Publications')}</h1>
+        <p class="pp-lede">{T('Hakemli makaleler, sektörel dergi yazıları, bildiriler ve çalışma metinleri. Her kayıt özet, atıf bilgisi ve varsa DOI ile PDF bağlantısı içerir.', 'Peer-reviewed articles, trade magazine pieces, conference papers and working papers. Each entry carries an abstract, citation details and, where available, DOI and PDF links.')}</p>
+      </header>
+      {pubs.length === 0 ? (
+        <p class="pp-empty">{T('Arşiv hazırlanıyor. İlk teknik makaleler yayımlandıkça burada listelenecek.', 'The archive is in preparation. The first technical articles will be listed here as they are published.')}</p>
+      ) : (
+        <>
+          {types.length > 1 && (
+            <div class="filters" data-for="#pubs" role="group" aria-label={T('Tür', 'Type')}>
+              <button aria-pressed="true" data-f="">{T('Tümü', 'All')}</button>
+              {types.map((c) => <button aria-pressed="false" data-f={c}>{typ(c)}</button>)}
+            </div>
+          )}
+          <ol id="pubs" class="pp-list">
+            {pubs.map((p, i) => (
+              <li data-cat={p.data.type}>
+                <a href={link(p)}>
+                  <span class="pp-n">[{pubs.length - i}]</span>
+                  <span class="pp-e">
+                    <span class="pp-a">{p.data.authors.join(', ')} ({p.data.date.getUTCFullYear()}).</span>{' '}
+                    <cite>{p.data.title}.</cite>{' '}
+                    <span class="pp-v">{p.data.venue}{p.data.series && `, ${p.data.series}`}.</span>
+                    <span class="pp-tags"><span>{typ(p.data.type)}</span>{p.data.wip && <span class="pp-wipt">{T('Çalışma aşamasında', 'Work in progress')}</span>}{p.data.lang !== lang && <span>{T('İngilizce', 'In Turkish')}</span>}</span>
+                    <span class="pp-x">{p.data.abstract.length > 260 ? p.data.abstract.slice(0, p.data.abstract.lastIndexOf(' ', 260)) + ' …' : p.data.abstract}</span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+    </div>
   </section>
 </Base>

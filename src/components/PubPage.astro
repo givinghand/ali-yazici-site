@@ -1,38 +1,58 @@
 ---
+// Makale / yayın sayfası: sitenin pafta temasından bilinçli olarak ayrılan akademik tema.
+// Times New Roman, yalnızca siyah ve beyaz; dergi künyesi, numaralı bölümler, denklem ve
+// tablo başlıkları, kaynakça. wip: true olan metinlerde "Çalışma aşamasında" damgası çıkar.
 import Base from '../layouts/Base.astro';
-import PageStage from './PageStage.astro';
 import { render } from 'astro:content';
-import { fmtDate } from '../data/site';
+import { fmtDate, EMAIL, PUBLIC_SITE } from '../data/site';
 import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang; pub: any }
 const { lang = 'tr', pub } = Astro.props;
-const T = tt(lang);
+const T = tt(lang), tr = lang === 'tr';
 const { Content } = await render(pub);
 const d = pub.data;
 const TYPE_EN: Record<string, string> = { Makale: 'Article', 'Dergi yazısı': 'Magazine article', Bildiri: 'Conference paper', Tez: 'Thesis', 'Teknik rapor': 'Technical report' };
-const typ = lang === 'en' ? TYPE_EN[d.type] || d.type : d.type;
-const cite = `${d.authors.join(', ')} (${d.date.getUTCFullYear()}). ${d.title}. ${d.venue}.${d.doi ? ` https://doi.org/${d.doi}` : ''}`;
+const typ = tr ? d.type : TYPE_EN[d.type] || d.type;
+const year = d.date.getUTCFullYear();
+const slug = pub.id.replace(/^en\//, '');
+const url = PUBLIC_SITE + (tr ? `/yayinlar/${slug}/` : `/en/publications/${slug}/`);
+const status = d.wip ? T('Çalışma aşamasında', 'Work in progress') : '';
+const cite = `${d.authors.join(', ')} (${year}). ${d.title}. ${d.venue}${d.series ? `, ${d.series}` : ''}${d.version ? `, ${T('sürüm', 'version')} ${d.version}` : ''}.${d.wip ? ` [${status}]` : ''} ${d.doi ? `https://doi.org/${d.doi}` : url}`;
+const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: d.date.toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.keywords.join(', '), author: d.authors.map((name: string) => ({ '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url };
 ---
-<Base lang={lang} title={d.title} description={d.abstract.slice(0, 155)} type="article" darkTop>
-  <PageStage lang={lang} variant="pub" meta={[[T('Pafta', 'Sheet'), 'D-301'], [T('Tür', 'Type'), typ], [T('Yıl', 'Year'), String(d.date.getUTCFullYear())]]}>
-  <header class="phead wrap ph-art"><div class="article">
-      <p class="kicker"><a class="link" href={href('/yayinlar', lang)}>{T('Yayınlar', 'Publications')}</a> · {typ}</p>
-      <h1 style="font-size:clamp(34px,5vw,60px)">{d.title}</h1>
-      <div class="meta"><span>{d.authors.join(', ')}</span><span>{d.venue}</span><span>{fmtDate(d.date, lang)}</span></div>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
-        {d.pdf && <a class="btn red" href={d.pdf}>PDF <span class="ar">↓</span></a>}
-        {d.doi && <a class="btn" href={`https://doi.org/${d.doi}`}>DOI: {d.doi}</a>}
-        {d.url && <a class="btn" href={d.url}>{T('Yayıncı sayfası', 'Publisher page')}</a>}
+<Base lang={lang} title={d.title} description={d.abstract.slice(0, 155)} type="article" bodyClass="paper">
+  <div class="prog" aria-hidden="true"></div>
+  <article class="pp wrap">
+    <div class="pp-sheet">
+      <div class="pp-mast">
+        <a href={href('/yayinlar', lang)}>{T('Ali K. Yazıcı · Yayınlar', 'Ali K. Yazıcı · Publications')}</a>
+        <span>{d.series || typ}{d.version && ` · ${T('Sürüm', 'Version')} ${d.version}`}</span>
       </div>
-  </div></header>
-  </PageStage>
-  <article class="wrap" style="padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(64px,8vw,120px)">
-    <div class="article prose">
-      <h2 style="margin-top:0">{T('Özet', 'Abstract')}</h2>
-      <p>{d.abstract}</p>
-      <Content />
-      <h3>{T('Atıf', 'Citation')}</h3>
-      <pre><code>{cite}</code></pre>
+      {d.wip && (
+        <aside class="pp-wip" role="note">
+          <span class="pp-stamp" aria-hidden="true">{T('Taslak', 'Draft')}</span>
+          <p><b>{status}.</b> {T('Bu metin bir çalışma taslağıdır; yöntem, katsayılar ve sonuçlar değişebilir. Bulgular henüz saha verisiyle doğrulanmamıştır. Atıf yapmadan önce lütfen yazarla iletişime geçin.', 'This text is a working draft; the method, coefficients and results may change. Findings have not yet been validated against site data. Please contact the author before citing.')}</p>
+        </aside>
+      )}
+      <header class="pp-head">
+        <p class="pp-type">{typ}</p>
+        <h1>{d.title}</h1>
+        <p class="pp-auth">{d.authors.map((a: string, i: number) => <span>{a}<sup>{i === 0 ? '1' : ''}</sup></span>)}</p>
+        <p class="pp-aff"><sup>1</sup> {T('İnşaat Mühendisi, İstanbul, Türkiye', 'Civil Engineer, Istanbul, Türkiye')} · <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+        <p class="pp-dates">{d.venue} · {fmtDate(d.date, lang)}{d.doi && <> · DOI: <a href={`https://doi.org/${d.doi}`}>{d.doi}</a></>}{d.pdf && <> · <a href={d.pdf}>PDF</a></>}{d.url && <> · <a href={d.url}>{T('Yayıncı sayfası', 'Publisher page')}</a></>}</p>
+      </header>
+      <section class="pp-abs" aria-labelledby="ozet">
+        <h2 id="ozet">{T('Özet', 'Abstract')}</h2>
+        <p>{d.abstract}</p>
+        {d.keywords.length > 0 && <p class="pp-kw"><b>{T('Anahtar kelimeler', 'Keywords')}:</b> {d.keywords.join(' · ')}</p>}
+      </section>
+      <div class="prose pp-body"><Content /></div>
+      <footer class="pp-foot">
+        <h2>{T('Atıf için', 'How to cite')}</h2>
+        <p class="pp-cite">{cite}</p>
+        <p class="pp-back"><a href={href('/yayinlar', lang)}>← {T('Tüm yayınlar', 'All publications')}</a></p>
+      </footer>
     </div>
   </article>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 </Base>

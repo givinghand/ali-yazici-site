@@ -1,6 +1,8 @@
 // Tüm sayfalarda çalışan etkileşimler. View Transitions ile her sayfa geçişinde yeniden kurulur.
 import { hero } from './hero';
 import { intro, split, marquee, cursor, tilt, spotlight, rails, scrollFx, ripple, interact } from './fx';
+import { stage } from './stage';
+import { autoReveal, tocDock, filterInk, liveOut } from './pagefx';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -259,9 +261,9 @@ function init() {
   document.documentElement.classList.add('js');
   const cv = document.getElementById('hero-cv') as HTMLCanvasElement | null;
   if (cv) cleanups.push(hero(cv));
-  intro(); cursor();
-  cleanups.push(split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
-  themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras()); scrollStory(); cleanups.push(interact());
+  intro(); cursor(); autoReveal();
+  cleanups.push(stage(), split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
+  themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras()); scrollStory(); cleanups.push(interact(), tocDock(), filterInk(), liveOut());
 }
 
 document.addEventListener('astro:page-load', init);

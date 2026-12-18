@@ -3,6 +3,7 @@
 // Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(Yn/Yo) + b4(Kn/Ko) + b5(Gn/Go) + c(Mn/Mo)
 // Bütün endeksler otomatik gelir: İşçilik → TÜFE genel; Ç → Yİ-ÜFE 23.x; D → 24.x; Y → 19.x; K → 16.x; G → sözleşmedeki sayı (varsayılan Yİ-ÜFE genel); M → 28.x
 import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
 import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
@@ -17,12 +18,14 @@ const rows = [
   { id: 'c', sym: 'M', label: T('Makine ve ekipman amortismanı', 'Machinery and equipment depreciation'), w: 0.1, codes: '28' },
 ];
 ---
-<Base lang={lang} title={T('Yİ-ÜFE fiyat farkı hesaplayıcı', 'Price escalation calculator (Turkish public works)')} description={T('Kamu yapım işlerinde F = An × B × (Pn − 1) formülüyle fiyat farkı: TÜFE ve Yİ-ÜFE alt sektör endeksleri otomatik gelir.', 'Price escalation for Turkish public works with F = An × B × (Pn − 1): CPI and PPI sub-sector indices load automatically.')}>
+<Base lang={lang} title={T('Yİ-ÜFE fiyat farkı hesaplayıcı', 'Price escalation calculator (Turkish public works)')} description={T('Kamu yapım işlerinde F = An × B × (Pn − 1) formülüyle fiyat farkı: TÜFE ve Yİ-ÜFE alt sektör endeksleri otomatik gelir.', 'Price escalation for Turkish public works with F = An × B × (Pn − 1): CPI and PPI sub-sector indices load automatically.')} darkTop>
+  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-202'], [T('Tür', 'Type'), T('Canlı veri', 'Live data')], [T('Veri', 'Data'), 'TCMB · TÜİK'], [T('Çalışır', 'Runs'), T('Tarayıcıda', 'In browser')], [T('Gönderim', 'Uploads'), T('Yok', 'None')], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a> · {T('Canlı veri', 'Live data')}</p>
     <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Fiyat farkı hesaplayıcı.', 'Price escalation calculator.')}</h1>
     <p class="lede">{T('Kamu yapım işlerinde hakediş fiyat farkını F = An × B × (Pn − 1) ile hesaplar. TÜFE ve Yİ-ÜFE alt sektör endeksleri otomatik gelir; yalnızca hakediş tutarını, ayları ve sözleşmedeki katsayıları seçersiniz. Sonuç ön kontrol içindir; resmî hakedişte TÜİK tabloları ve sözleşme esastır.', 'Calculates the price escalation on progress payments in Turkish public works with F = An × B × (Pn − 1). CPI and PPI sub-sector indices load automatically; you only choose the payment amount, the months and the contract coefficients. The result is a preliminary check; official payments follow the TurkStat tables and the contract.')}</p>
   </header>
+  </PageStage>
 
   <section class="wrap calc" style="padding-bottom:clamp(64px,8vw,120px)">
     <form id="ff" class="inputs" autocomplete="off">

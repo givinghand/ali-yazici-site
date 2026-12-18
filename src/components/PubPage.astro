@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
 import { render } from 'astro:content';
 import { fmtDate } from '../data/site';
 import { tt, href, type Lang } from '../i18n';
@@ -12,9 +13,9 @@ const TYPE_EN: Record<string, string> = { Makale: 'Article', 'Dergi yazısı': '
 const typ = lang === 'en' ? TYPE_EN[d.type] || d.type : d.type;
 const cite = `${d.authors.join(', ')} (${d.date.getUTCFullYear()}). ${d.title}. ${d.venue}.${d.doi ? ` https://doi.org/${d.doi}` : ''}`;
 ---
-<Base lang={lang} title={d.title} description={d.abstract.slice(0, 155)} type="article">
-  <article class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
-    <header class="phead article" style="padding-bottom:32px">
+<Base lang={lang} title={d.title} description={d.abstract.slice(0, 155)} type="article" darkTop>
+  <PageStage lang={lang} variant="pub" meta={[[T('Pafta', 'Sheet'), 'D-301'], [T('Tür', 'Type'), typ], [T('Yıl', 'Year'), String(d.date.getUTCFullYear())]]}>
+  <header class="phead wrap ph-art"><div class="article">
       <p class="kicker"><a class="link" href={href('/yayinlar', lang)}>{T('Yayınlar', 'Publications')}</a> · {typ}</p>
       <h1 style="font-size:clamp(34px,5vw,60px)">{d.title}</h1>
       <div class="meta"><span>{d.authors.join(', ')}</span><span>{d.venue}</span><span>{fmtDate(d.date, lang)}</span></div>
@@ -23,7 +24,9 @@ const cite = `${d.authors.join(', ')} (${d.date.getUTCFullYear()}). ${d.title}. 
         {d.doi && <a class="btn" href={`https://doi.org/${d.doi}`}>DOI: {d.doi}</a>}
         {d.url && <a class="btn" href={d.url}>{T('Yayıncı sayfası', 'Publisher page')}</a>}
       </div>
-    </header>
+  </div></header>
+  </PageStage>
+  <article class="wrap" style="padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(64px,8vw,120px)">
     <div class="article prose">
       <h2 style="margin-top:0">{T('Özet', 'Abstract')}</h2>
       <p>{d.abstract}</p>

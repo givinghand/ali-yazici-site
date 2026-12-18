@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from './Icon.astro';
+import PageStage from './PageStage.astro';
 import { getCollection } from 'astro:content';
 import { tt, type Lang } from '../i18n';
 interface Props { lang?: Lang }
@@ -11,12 +12,14 @@ const typ = (s: string) => (tr ? s : TYPE_EN[s] || s);
 const pubs = (await getCollection('yayinlar', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
 const types = [...new Set(pubs.map((p) => p.data.type))];
 ---
-<Base lang={lang} title={T('Yayınlar', 'Publications')} description={T('Teknik makaleler, dergi yazıları, bildiriler ve akademik çalışmalar.', 'Technical articles, magazine pieces, conference papers and academic work.')}>
+<Base lang={lang} title={T('Yayınlar', 'Publications')} description={T('Teknik makaleler, dergi yazıları, bildiriler ve akademik çalışmalar.', 'Technical articles, magazine pieces, conference papers and academic work.')} darkTop>
+  <PageStage lang={lang} variant="pubs" meta={[[T('Pafta', 'Sheet'), 'D-300'], [T('Yayın', 'Items'), String(pubs.length)], [T('Tür', 'Types'), String(types.length || '—')], [T('Bağlantı', 'Links'), 'DOI · PDF'], [T('Durum', 'Status'), pubs.length ? T('Güncel', 'Current') : T('Hazırlanıyor', 'In preparation')], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap">
     <p class="kicker">{T('Yayın arşivi', 'Publication archive')}</p>
     <h1>{T('Makaleler ve yayınlar.', 'Articles and publications.')}</h1>
     <p class="lede">{T('Hakemli makaleler, sektörel dergi yazıları, konferans bildirileri ve teknik raporlar; her biri özet, DOI ve PDF bağlantısıyla.', 'Peer-reviewed articles, trade magazine pieces, conference papers and technical reports, each with an abstract, DOI and PDF link.')}</p>
   </header>
+  </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
     {pubs.length === 0 ? (
       <div class="empty">

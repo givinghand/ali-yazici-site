@@ -1,0 +1,30 @@
+---
+// İç sayfaların üst sahnesi: ana sayfadaki pafta kahramanının devamı.
+// Mavi pafta zemini, imleçle canlanan ölçüm noktası ağı, sayfa türüne göre çizilen
+// ana figür (stage.ts), tarama çizgisi, pafta antedi ve aşağı kaydırma işareti.
+interface Props {
+  lang?: 'tr' | 'en';
+  /** Sahnede çizilecek figür */
+  variant: 'posts' | 'post' | 'tools' | 'tool' | 'pubs' | 'pub' | '404';
+  /** Pafta antedindeki hücreler: [etiket, değer] — en fazla 6 */
+  meta?: [string, string][];
+  cue?: boolean;
+}
+const { lang = 'tr', variant, meta = [], cue = true } = Astro.props;
+const tr = lang === 'tr';
+const cells = meta.slice(0, 6);
+const cols = cells.length % 3 === 0 ? 3 : cells.length % 2 === 0 ? 2 : 3;
+---
+<section class="ph bp bp-grid" data-nav-dark data-ph={variant}>
+  <canvas class="ph-cv" data-v={variant} aria-hidden="true"></canvas>
+  <div class="ph-in"><slot /></div>
+  <div class="ph-foot wrap">
+    {cue ? <a class="scroll-cue ph-cue" href="#ph-end"><i></i>{tr ? 'Aşağı kaydırın' : 'Scroll down'}</a> : <span></span>}
+    {cells.length > 0 && (
+      <div class="tblock ph-tb" style={`--cols:${cols}`} aria-label={tr ? 'Pafta antedi' : 'Drawing title block'}>
+        {cells.map(([k, v], i) => <div style={`--i:${i}`}><small>{k}</small>{v}</div>)}
+      </div>
+    )}
+  </div>
+</section>
+<span id="ph-end" class="ph-end" aria-hidden="true"></span>

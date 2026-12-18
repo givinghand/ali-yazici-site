@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
 import { getCollection } from 'astro:content';
 import { fmtDate, readMins } from '../data/site';
 import { tt, catName, type Lang } from '../i18n';
@@ -8,14 +9,17 @@ const { lang = 'tr' } = Astro.props;
 const T = tt(lang), tr = lang === 'tr';
 const posts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/')))).sort((a, b) => +b.data.date - +a.data.date);
 const cats = [...new Set(posts.map((p) => p.data.category))];
+const REV = new Date().toISOString().slice(0, 7).replace('-', '.');
 const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${id.slice(3)}`);
 ---
-<Base lang={lang} title={T('Yazılar', 'Posts')} description={T('Saha notları, maliyet ve planlama analizleri, inşaat yönetimi üzerine yazılar.', 'Site notes, cost and planning analysis, and writing on construction management.')}>
+<Base lang={lang} title={T('Yazılar', 'Posts')} description={T('Saha notları, maliyet ve planlama analizleri, inşaat yönetimi üzerine yazılar.', 'Site notes, cost and planning analysis, and writing on construction management.')} darkTop>
+  <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'B-100'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Kategori', 'Categories'), String(cats.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`], ['Rev.', REV]]}>
   <header class="phead wrap">
     <p class="kicker">Blog</p>
     <h1>{T('Yazılar.', 'Posts.')}</h1>
     <p class="lede">{T('Saha notları, maliyet ve planlama analizleri, kalite ve İSG üzerine deneyimler. Yeni yazılar ', 'Site notes, cost and planning analysis, and experience on quality and HSE. New posts can be followed via ')}<a class="link" href={tr ? '/rss.xml' : '/en/rss.xml'}>RSS</a>{T(' ile takip edilebilir.', '.')}</p>
   </header>
+  </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
     <label class="psearch"><span class="sr">{T('Yazılarda ara', 'Search posts')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#posts" placeholder={T('Yazılarda ara: hakediş, metraj, BIM…', 'Search posts: payment, take-off, BIM…')} autocomplete="off" /></label>
     <p class="psearch-none" hidden>{T('Aramaya uygun yazı bulunamadı.', 'No posts match your search.')}</p>
@@ -32,6 +36,7 @@ const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${id.slice(3)}`)
           <h3>{p.data.title}</h3>
           <p>{p.data.description}</p>
           <span class="more">{T('Oku', 'Read')}</span>
+          <span class="pn" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
         </a>
       ))}
     </div>

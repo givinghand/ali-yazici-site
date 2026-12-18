@@ -1,6 +1,7 @@
 ---
 // Kaba yapı maliyet motoru (TR/EN). Birim fiyatlar elle girilmez: baz ay fiyatları TÜİK Yİ-ÜFE alt endeksleri ve TÜFE ile otomatik güncellenir.
 import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
 import { LISTS } from '../lib/asrs.js';
 import { tx } from '../lib/asrs-en.js';
 import { tt, href, type Lang } from '../i18n';
@@ -29,12 +30,14 @@ const [by, bm] = BAZ.split('-').map(Number);
 const bazAd = new Date(Date.UTC(by, bm - 1, 1)).toLocaleDateString(lang === 'en' ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 const kdvOpts = LISTS.kdv as [string, number][];
 ---
-<Base lang={lang} title={T('Kaba yapı maliyet motoru', 'Structural frame cost engine')} description={T('Alan, kat ve yapı tipinden beton, donatı ve kalıp metrajı ile kaba yapı maliyetini kalem kalem hesaplayan araç; birim fiyatlar endekslerle otomatik güncellenir.', 'Derives concrete, rebar and formwork quantities from area, storeys and building type and prices the structural frame item by item; unit prices update automatically with indices.')}>
+<Base lang={lang} title={T('Kaba yapı maliyet motoru', 'Structural frame cost engine')} description={T('Alan, kat ve yapı tipinden beton, donatı ve kalıp metrajı ile kaba yapı maliyetini kalem kalem hesaplayan araç; birim fiyatlar endekslerle otomatik güncellenir.', 'Derives concrete, rebar and formwork quantities from area, storeys and building type and prices the structural frame item by item; unit prices update automatically with indices.')} darkTop>
+  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-203'], [T('Tür', 'Type'), 'Beta'], [T('Veri', 'Data'), 'TCMB · TÜİK'], [T('Çalışır', 'Runs'), T('Tarayıcıda', 'In browser')], [T('Gönderim', 'Uploads'), T('Yok', 'None')], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a> · Beta</p>
     <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Kaba yapı maliyet motoru.', 'Structural frame cost engine.')}</h1>
     <p class="lede">{T('Betonarme karkasın beton, donatı ve kalıp metrajını oranlardan türetir; birim fiyatlarla maliyeti ve fiyat duyarlılığını hesaplar. Birim fiyatlar TÜİK endeksleriyle her ay otomatik güncellenir. Ön fizibilite ve teklif kontrolü içindir; kesin metrajın yerini tutmaz.', 'Derives the concrete, rebar and formwork quantities of a reinforced-concrete frame from ratios and prices the cost and its sensitivity. Unit prices update automatically every month with TurkStat indices. For pre-feasibility and bid checks; it does not replace a detailed take-off.')}</p>
   </header>
+  </PageStage>
 
   <section class="wrap calc" style="padding-bottom:clamp(64px,8vw,120px)">
     <form id="calc" class="inputs" autocomplete="off">

@@ -112,13 +112,22 @@ export function cursor() {
   const dot = document.createElement('div'); dot.className = 'cur-dot';
   const ring = document.createElement('div'); ring.className = 'cur-ring';
   document.body.append(ring, dot);
-  // Sayfa geçişlerinde body değişir; imleci yeniden ekle
-  document.addEventListener('astro:after-swap', () => { document.body.append(ring, dot); root.classList.add('cur-on'); });
   let x = innerWidth / 2, y = innerHeight / 2, rx = x, ry = y, shown = false;
+  // Sayfa geçişinde (ClientRouter) hem body hem <html> sınıfları yenisiyle değişir:
+  // halka/nokta body'den düşer, cur-on/has-cur silinir ve imleç görünmez olurdu.
+  // Durumu her geçişte ve her harekette yeniden kur.
+  const sync = () => {
+    if (!ring.isConnected || !dot.isConnected) document.body.append(ring, dot);
+    root.classList.add('cur-on');
+    root.classList.toggle('has-cur', shown);
+  };
+  document.addEventListener('astro:after-swap', sync);
+  document.addEventListener('astro:page-load', sync);
   addEventListener('pointermove', (e) => {
     if (e.pointerType !== 'mouse') return;
     x = e.clientX; y = e.clientY;
-    if (!shown) { shown = true; rx = x; ry = y; root.classList.add('has-cur'); }
+    if (!shown) { shown = true; rx = x; ry = y; }
+    if (!root.classList.contains('has-cur') || !ring.isConnected) sync();
     const t = e.target as Element;
     const txt = t.closest('input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]), textarea');
     const hov = !txt && t.closest('a, button, select, summary, label, [role=button], [data-cur], .tilt, .glow, .lt, .ix-c');

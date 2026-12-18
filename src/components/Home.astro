@@ -24,7 +24,7 @@ const pubs = (await getCollection('yayinlar', (p) => !p.data.draft)).sort((a, b)
 const icons = ['cost', 'portfolio', 'doc', 'users'];
 const scale = t.metrics.find((m: any) => m.auto === 'budget');
 const scaleTxt = tr ? String(scale.value).replace('.', ',') : String(scale.value);
-const big = tr ? ['750K $', `${scaleTxt} mlr $`, 'AB + Afrika', '84'] : ['$750K', `$${scaleTxt}B`, 'EU + Africa', '84'];
+const big = tr ? ['700K €', `${scaleTxt} mlr €`, 'AB + Afrika', '84'] : ['€700K', `€${scaleTxt}B`, 'EU + Africa', '84'];
 const skills = t.skills.flatMap((g: any) => g.items);
 const sectors = tr
   ? ['Yüksek katlı konut', 'Otomatik depo (ASRS)', 'Altyapı', 'Endüstriyel tesis', 'Hakediş', 'Fiyat farkı', 'Nakit akışı', 'Primavera P6', 'Keşif ve metraj', 'İSG', 'Kalite kontrol']
@@ -85,7 +85,7 @@ const cvPdf = tr ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf';
     </div>
   </section>
 
-  <Stage label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T(`${scaleTxt} milyar dolar+ proje.`, `$${scaleTxt}B+ in projects.`), T('Üç ülke, yedi rol.', 'Three countries, seven roles.'), T('750.000 dolar net tasarruf.', '$750,000 in net savings.')]} />
+  <Stage label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T(`${scaleTxt} milyar euro+ proje.`, `€${scaleTxt}B+ in projects.`), T('Üç ülke, yedi rol.', 'Three countries, seven roles.'), T('700.000 euro net tasarruf.', '€700,000 in net savings.')]} />
 
   <!-- Yaklaşım -->
   <section id={id.yak} class="band wrap anchor">

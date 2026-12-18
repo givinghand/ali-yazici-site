@@ -1,11 +1,11 @@
 import cv from './cv.json';
-// Göstergelerdeki "auto" alanları deneyimlerden hesaplanır: bütçe = budget_usd toplamı, ekip = team toplamı.
+// Göstergelerdeki "auto" alanları deneyimlerden hesaplanır: bütçe = budget_eur toplamı, ekip = team toplamı.
 for (const L of ['tr', 'en'] as const) {
   const ex = (cv as any)[L].experience as any[];
-  const budget = ex.reduce((s, e) => s + (e.budget_usd || 0), 0);
+  const budget = ex.reduce((s, e) => s + (e.budget_eur || 0), 0);
   const team = ex.reduce((s, e) => s + (e.team || 0), 0);
   for (const m of (cv as any)[L].metrics) {
-    if (m.auto === 'budget') { m.value = Math.floor(budget / 1e8) / 10; m.dec = 1; m.suffix = L === 'tr' ? ' mlr USD+' : 'B+ USD'; }
+    if (m.auto === 'budget') { m.value = Math.floor(budget / 1e8) / 10; m.dec = 1; m.suffix = L === 'tr' ? ' mlr EUR+' : 'B+ EUR'; }
     if (m.auto === 'team') { m.value = team; m.suffix = '+'; }
   }
 }

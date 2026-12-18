@@ -4,12 +4,12 @@ Civil Engineer | Site Operations Supervisor | Site Manager | Tendering & Estimat
 
 PROFESSIONAL SUMMARY
 --------------------
-İTÜ-educated civil engineer. 6+ years from Türkiye's mega projects to Qatar's fast-paced sites and New Zealand's high technical standards, working in site management, quality control, planning and progress payments, and tendering on a USD 1B+ project portfolio. Manages the quality–cost–time triangle with a zero-defect vision. Currently Site Operations Supervisor at ÜÇGE DRS; pursuing an M.S. in Construction Management at the University of Maryland. LEED Green Associate.
+İTÜ-educated civil engineer. 6+ years from Türkiye's mega projects to Qatar's fast-paced sites and New Zealand's high technical standards, working in site management, quality control, planning and progress payments, and tendering on a EUR 2B+ project portfolio. Manages the quality–cost–time triangle with a zero-defect vision. Currently Site Operations Supervisor at ÜÇGE DRS; pursuing an M.S. in Construction Management at the University of Maryland. LEED Green Associate.
 
 KEY ACHIEVEMENTS
 ----------------
-- Budget and cost optimisation: USD 750,000 net savings through value engineering and cross-discipline clash detection.
-- Project scale: Roles across more than USD 1 billion in project value: Folkart Mona Mavişehir (USD 400M), a Doha highway (USD 250M) and Dağ Holding's portfolio.
+- Budget and cost optimisation: EUR 700,000 net savings through value engineering and cross-discipline clash detection.
+- Project scale: Roles across more tha EUR 2 billion in project value: the Al Khor Expressway (EUR 1.95B), Folkart Mona Mavişehir (EUR 374M), Tual Adalar and the Abdi İbrahim ULMP ASRS.
 - Bids and tenders: Bid strategy for public and private tenders in Europe and Africa through take-off, unit-rate analysis, cash-flow and P&L scenarios.
 - Portfolio management: Progress payments, contracts and progress tracking of 84 subcontractors run through ERP with zero errors.
 
@@ -18,7 +18,7 @@ WORK EXPERIENCE
 
 Site Operations Supervisor — 05/2026 – Present
 ÜÇGE DRS Depo Raf Sistemleri | İstanbul, Türkiye
-- Running site operations for warehouse racking-system projects: planning and coordinating installation crews, HSE and quality follow-up, and on-site coordination with project and client teams
+- Runs site operations on warehouse racking projects, led by the Abdi İbrahim ULMP automated warehouse (ASRS): planning and coordinating installation crews on the TRY 850 million ASRS build, tracking tolerances and quality, and coordinating on site with project and client teams
 Keywords: Warehouse racking, Site operations, Crew coordination, HSE
 
 Bid & Tender Consultant (external) — 05/2024 – Present
@@ -29,7 +29,7 @@ Keywords: Tendering, Cost analysis, BOQ, Cash flow
 
 Site Manager — 04/2025 – 05/2026
 Folkart | İzmir, Türkiye
-- Site manager on Folkart Mona Mavişehir, a USD 400 million, 7-block premium residential development
+- Site manager on Folkart Mona Mavişehir, a EUR 374 million (USD 400 million), 7-block premium residential development
 - Ran structural and finishing works with a team of 5 engineers and 60+ site staff; handled subcontractor take-off and progress-payment checks and progress, quality and environmental reporting to World Bank criteria
 - Coordinated statutory processes with the building inspection firm and local authorities
 Keywords: Premium residential, Structure and finishes, World Bank, Primavera P6
@@ -42,14 +42,14 @@ Keywords: NZ Building Code, BIM, Procore, ERP
 
 Planning & Progress Payment Engineer — 04/2023 – 05/2024
 Dağ Holding | Istanbul, Türkiye
-- Budget, planning and procurement for 15+ projects in Dağ Holding's TRY 15 billion+ investment portfolio (2022), led by an Emlak Konut project of 148 flats and 12 commercial units
+- Budget, planning and procurement for 15+ projects in Dağ Holding's TRY 15 billion+ investment portfolio (2022), led by Tual Adalar, a 555-home, 6-block Emlak Konut development
 - Took contracts, progress and payment files of 84 subcontractors to approval in SAP ERP with zero errors
-- Delivered USD 750,000 net savings through early detection of architectural–structural clashes and value engineering
+- Delivered EUR 700,000 net savings through early detection of architectural–structural clashes and value engineering
 Keywords: Technical office, Progress payments, Value engineering, SAP ERP
 
 Site Engineer — 05/2022 – 04/2023
 Tekfen Construction | Doha, Qatar
-- Ran site works and quality inspections on a USD 250 million international highway project
+- Ran site works and quality inspections on the 34 km Al Khor Expressway, a QAR 7.6 billion (≈EUR 1.95 billion) contract
 - Coordinated heavy plant, asphalt and earthworks crews; ensured full compliance with FIDIC specifications and built root-cause analysis and CAPA into the quality system
 - Sites under supervision logged 500,000+ man-hours without a lost-time incident
 Keywords: Highway, FIDIC, Heavy equipment, Root-cause analysis

@@ -51,6 +51,7 @@
 .tl-org { margin-top: 10px; font-weight: 600 }
 .tl-org span { color: var(--ink-2); font-weight: 400 }
 .tl-src { margin-top: 10px; font: 400 12px var(--mono); color: var(--ink-2) }
+.tl-src .tl-fx { display: block; margin-top: 2px }
 .tl-src a { color: inherit; text-decoration: underline; text-underline-offset: 2px }
 .tl-proj { margin-top: 12px; font: 500 13.5px var(--mono); color: var(--acc-ink) }
 .tl-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 10px; margin-top: 22px }

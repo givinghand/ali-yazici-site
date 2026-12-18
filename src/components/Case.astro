@@ -67,7 +67,7 @@ const title = `${e.project || e.org}`;
     <section class="wrap cs-kpi">
       <p class="kicker">{L.kpi}</p>
       <div class="kpis big">{e.kpis.map(([v, l]: [string, string]) => <div class="rv"><b>{v}</b><span>{l}</span></div>)}</div>
-      {e.sources?.length > 0 && <p class="tl-src">{tr ? 'Proje verisi kaynağı: ' : 'Project data source: '}{e.sources.map(([l, u]: [string, string], k: number) => <>{k > 0 && ' · '}<a href={u} target="_blank" rel="noopener">{l}</a></>)}</p>}
+      {(e.sources?.length > 0 || e.budget_note) && <p class="tl-src">{e.sources?.length > 0 && <>{tr ? 'Proje verisi kaynağı: ' : 'Project data source: '}{e.sources.map(([l, u]: [string, string], k: number) => <>{k > 0 && ' · '}<a href={u} target="_blank" rel="noopener">{l}</a></>)}</>}{e.budget_note && <span class="tl-fx">{tr ? 'EUR çevrimi: ' : 'EUR conversion: '}{e.budget_note}</span>}</p>}
     </section>
   )}
 

@@ -1,5 +1,5 @@
 ---
-title: "Turnkey Cost Analysis of Rack-Supported Automated Warehouses (ASRS): A Parametric Estimating Model"
+title: "Turnkey Cost of ASRS Warehouses: A Parametric Model"
 type: Makale
 venue: "Working paper, AKY Technical Report Series"
 series: "AKY-TR-2026-01"

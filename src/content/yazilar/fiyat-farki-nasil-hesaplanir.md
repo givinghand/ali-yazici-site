@@ -1,5 +1,5 @@
 ---
-title: "Fiyat farkı nasıl hesaplanır? Pn, B ve An'ı sade bir dille"
+title: "Fiyat farkı nasıl hesaplanır?"
 description: "Kamu yapım işlerinde F = An × B × (Pn − 1) formülü: katsayılar, temel ve güncel endeks, negatif fiyat farkı ve en sık yapılan hatalar."
 date: 2026-04-24
 category: Maliyet

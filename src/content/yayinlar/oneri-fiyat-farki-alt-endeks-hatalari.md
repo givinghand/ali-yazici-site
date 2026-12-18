@@ -1,6 +1,6 @@
 ---
 # ÖNERİ TASLAĞI (draft: true, yayınlanmaz). Hedef: İMO Türkiye Mühendislik Haberleri ya da benzeri sektör dergisi.
-title: "Yİ-ÜFE alt endeksleriyle fiyat farkı hesabında sık yapılan hatalar ve kontrol listesi"
+title: "Fiyat farkında alt endeks hataları"
 type: Dergi yazısı
 venue: "Hedef: TMMOB İMO Türkiye Mühendislik Haberleri (önerilir)"
 date: 2027-02-01

@@ -1,5 +1,5 @@
 ---
-title: "ASRS nedir? Otomatik depoyu sıfırdan, en basit haliyle anlatıyorum"
+title: "ASRS nedir? Otomatik depo, en basit haliyle"
 description: "ASRS (otomatik depolama ve geri alma sistemi) nedir, nasıl çalışır, stacker crane, mekik ve miniload ne demek? Hiç bilmeyenler için en temelden, örneklerle anlatım."
 date: 2026-11-13
 category: Maliyet
@@ -10,7 +10,7 @@ tags: [ASRS, otomatik-depo, stacker-crane, depo, temel-bilgi]
 
 Bu yazıyı, konuyu hiç bilmeyen birine anlatır gibi yazdım. Sonunda "ASRS nedir, neden pahalıdır, kime lazımdır?" sorularına rahatça cevap verebileceksiniz.
 
-## Önce normal bir depoyu düşünün
+## Önce normal bir depo
 
 Klasik bir depoda raflar vardır, aralarında koridorlar vardır. Forklift operatörü paleti alır, koridora girer, çatalı kaldırır ve paleti rafa koyar. Bir ürün lazım olduğunda yine forklift gidip getirir.
 
@@ -20,13 +20,13 @@ Bu düzende üç sınır vardır:
 2. **Koridor genişliği:** Forkliftin dönebilmesi için koridorlar geniş olmalıdır; bu da boşa giden alan demektir.
 3. **İnsan:** Gece, hafta sonu, hata, yorgunluk.
 
-## ASRS bu üç sınırı nasıl kaldırır?
+## ASRS neyi çözer?
 
 ASRS'de raflar **30–40 metreye** kadar yükselebilir. Koridorlarda forklift yerine raya bağlı, uzun bir makine çalışır. Bu makine yalnızca ileri-geri gider ve yukarı-aşağı kalkar; dönmesi gerekmediği için koridor çok dardır. Bilgisayar hangi paletin nerede olduğunu bilir ve makineye "3. koridor, 47. sütun, 18. kat" der. Makine gider, alır, getirir.
 
 Sonuç: **Aynı arsaya kat kat fazla palet sığar**, depo 7/24 çalışır ve "ürün nerede?" diye aranmaz.
 
-## Bir ASRS'nin parçaları
+## ASRS'nin parçaları
 
 Bir ASRS'yi bir apartmana benzetebilirsiniz:
 
@@ -35,7 +35,7 @@ Bir ASRS'yi bir apartmana benzetebilirsiniz:
 - **Konveyörler:** Depo ile dış dünya arasındaki koridorlar. Kamyondan gelen palet konveyörle stacker crane'e kadar taşınır.
 - **Yazılım (WMS ve WCS):** Apartmanın yöneticisi. Hangi palet hangi dairede, hangisi önce çıkacak, hepsini o bilir.
 
-## ASRS türleri: hangisi ne işe yarar?
+## ASRS türleri
 
 | Tür | Ne taşır? | Kısaca |
 |---|---|---|
@@ -60,7 +60,7 @@ Az sayıda paleti ara sıra hareket ettiren bir depo için ASRS genellikle gerek
 
 Çünkü bir ASRS aslında **üç işin birleşimidir**: çelik yapı (raf ve çoğu zaman bina), makine (stacker crane, konveyör) ve yazılım. Üstüne yüksek binanın zemin, temel, yangın ve deprem gereksinimleri gelir. Bu kalemleri tek tek [ASRS depo maliyetini ne belirler?](/yazilar/asrs-depo-maliyetini-ne-belirler) yazısında anlattım. Kendi projenizin kaba bütçesini görmek için [ASRS anahtar teslim hesap motorunu](/araclar/asrs-anahtar-teslim) kullanabilirsiniz.
 
-## Sık duyacağınız 6 terim
+## 6 temel terim
 
 - **Çevrim (cycle):** Makinenin bir paleti alıp yerine koyup geri dönmesi. "Saatte 40 çevrim" kapasiteyi anlatır.
 - **Tek derin / çift derin:** Rafta arka arkaya bir palet mi yoksa iki palet mi saklandığı.

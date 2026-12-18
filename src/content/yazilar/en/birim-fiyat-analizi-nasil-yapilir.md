@@ -8,7 +8,7 @@ tags: [unit-rate, analysis, tender, cost, technical-office]
 
 The price of a work item is a single line as a figure; but behind it there is an **analysis**. The analysis shows why the figure is what it is and explains what changed when the price changes. In tenders, in additional work and in subcontractor negotiations it answers the same question: *what is this price based on?*
 
-## The structure of the analysis
+## Structure of the analysis
 
 A unit rate analysis consists of three input groups:
 
@@ -18,7 +18,7 @@ A unit rate analysis consists of three input groups:
 
 **Overheads and profit** are added to the sum of these three. In public works, the logic of the official unit price books guides the structure of rates and analyses; in the private sector, the company's own actual data should be the basis.
 
-## Productivity is the heart of the analysis
+## Productivity
 
 Material quantities come from the drawings; disputes mostly arise over **productivity**. How many square metres of formwork a crew erects per day changes with storey height, number of repetitions, weather and equipment. Updating the productivity assumption with actual data from site turns the analysis from a guess into a measurement.
 
@@ -34,7 +34,7 @@ Site overheads (staff, site office, energy, insurance, bond costs) and head offi
 
 If an analysis is done once and left, it loses its validity within a few months. It needs updating as material prices and labour costs change. A practical way: link the inputs to index groups (cement and concrete, iron and steel, labour and so on) and update the analysis automatically as the index changes. The [structural frame cost engine](/en/tools/structural-frame-cost) updates its unit rates this way, using Yİ-ÜFE and TÜFE.
 
-## Worked example: 1 m² of ceramic wall tiling
+## Example: wall tiling
 
 The figures are example values chosen to show the method; replace them with your own rates.
 

@@ -8,7 +8,7 @@ tags: [ASRS, warehouse, cost, racking, tender]
 
 Automated storage and retrieval systems (**ASRS**) take the warehouse upwards and store far more pallets on the same plot. At tender stage, however, the most common question is always the same: **what will this cost?** The answer lies in how a few main items connect to each other. The item structure in this post is the same as the [ASRS turnkey cost engine](/en/tools/asrs-turnkey) on this site.
 
-## 1. Capacity and geometry start everything
+## 1. Capacity and geometry
 
 The number of pallets, pallet size and weight, building height and number of aisles determine the rest of the system. As height increases, capacity per square metre rises, but the steel structure gets heavier and the stacker crane becomes more expensive. The right point is the balance between land cost and equipment cost.
 
@@ -16,7 +16,7 @@ The number of pallets, pallet size and weight, building height and number of ais
 
 The racking system is one of the largest items in the total price and depends largely on **steel tonnage**. In **rack-supported** solutions, where the racking also carries the building, rack and building are designed as one structure; compared with a separate building plus racking, this changes both total cost and duration. Seismic zone, snow and wind loads increase the tonnage directly.
 
-## 3. Stacker cranes and conveyors
+## 3. Cranes and conveyors
 
 The stacker cranes running in each aisle are the "machine" side of the system. Their number is set by the number of aisles and the required hourly in/out capacity. Conveyors, lifts and transfer cars in the front zone also belong to this group. These items are mostly **priced in euros**, so they carry currency risk.
 

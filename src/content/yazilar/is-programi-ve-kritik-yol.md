@@ -1,5 +1,5 @@
 ---
-title: "İş programı hazırlarken kritik yol: pratik bir rehber"
+title: "İş programında kritik yol"
 description: "İş kırılım yapısından bağımlılıklara, süre tahmininden kritik yola: sahada gerçekten kullanılan bir iş programı nasıl kurulur ve nasıl güncel tutulur?"
 date: 2026-05-15
 category: Planlama

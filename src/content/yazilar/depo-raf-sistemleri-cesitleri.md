@@ -1,5 +1,5 @@
 ---
-title: "Depo raf sistemleri çeşitleri: selektif, drive-in, mobil, shuttle ve diğerleri"
+title: "Depo raf sistemleri çeşitleri"
 description: "Palet raf sistemleri nelerdir? Selektif, çift derin, drive-in, push-back, dinamik, mobil, shuttle, cantilever ve otomatik raf sistemlerinin farkları, avantajları ve hangi depoya uygun oldukları."
 date: 2026-10-30
 category: Maliyet
@@ -20,7 +20,7 @@ Bu ikisi neredeyse her zaman birbirine terstir. Erişim arttıkça yoğunluk dü
 - **FIFO (ilk giren ilk çıkar):** Süt, ilaç gibi son kullanma tarihi olan ürünler.
 - **LIFO (son giren ilk çıkar):** Bozulmayan, tek tip ürünler; inşaat malzemesi gibi.
 
-## 1. Selektif (klasik) palet rafı
+## 1. Selektif palet rafı
 
 Depolarda en sık gördüğünüz turuncu kirişli, mavi dikmeli raflardır. Her palet koridora bakar; forklift istediği palete doğrudan ulaşır.
 
@@ -36,7 +36,7 @@ Selektif rafın iki palet derinliğinde olanıdır. Arkadaki palete ulaşmak iç
 - **Eksisi:** Erişim %50'ye düşer.
 - **Kime uygun:** Her üründen en az iki palet olan depolar.
 
-## 3. Drive-in ve drive-through raf
+## 3. Drive-in raf
 
 Forkliftin rafın **içine girdiği** sistemdir. Paletler raylar üzerinde arka arkaya dizilir. Drive-in'de tek taraftan girilir (LIFO), drive-through'da iki taraftan da girilebilir (FIFO).
 
@@ -44,13 +44,13 @@ Forkliftin rafın **içine girdiği** sistemdir. Paletler raylar üzerinde arka 
 - **Eksisi:** Forklift rafın içinde çalıştığı için hasar riski yüksektir; erişim sınırlıdır.
 - **Kime uygun:** Az çeşit, çok miktar ürün; dondurulmuş gıda gibi.
 
-## 4. Push-back (geri itmeli) raf
+## 4. Push-back raf
 
 Paletler hafif eğimli raylar veya arabalar üzerinde durur. Yeni palet koyulduğunda öndeki paleti geriye iter; öndeki alındığında arkadaki kendiliğinden öne kayar. LIFO çalışır.
 
 - **Kime uygun:** Drive-in'e göre daha hızlı erişim isteyen, orta yoğunluklu depolar.
 
-## 5. Dinamik (akışlı) raf
+## 5. Dinamik raf
 
 Paletler eğimli makaralar üzerinde, yer çekimiyle bir uçtan diğer uca akar. Bir taraftan yüklenir, diğer taraftan alınır. Tam FIFO'dur.
 
@@ -70,13 +70,13 @@ Rafın içindeki raylarda pille çalışan bir mekik paletleri derinliğe taşı
 
 - **Kime uygun:** Drive-in yoğunluğu isteyip forklifti rafa sokmak istemeyenler.
 
-## 8. Cantilever (konsol) raf
+## 8. Konsol raf
 
 Önünde dikme olmayan, kollu raflardır. Boru, profil, kereste, levha gibi uzun malzemeler için.
 
 - **Kime uygun:** Yapı marketleri, çelik ve inşaat malzemesi depoları.
 
-## 9. Otomatik raf sistemleri (ASRS)
+## 9. Otomatik raf (ASRS)
 
 Forklift yerine stacker crane veya mekik gibi makinelerin çalıştığı, 30–40 metreye çıkabilen sistemlerdir. En yüksek yoğunluk ve hızı verir, ama en pahalı seçenektir. Ayrıntısını [ASRS nedir?](/yazilar/asrs-nedir) yazısında anlattım.
 

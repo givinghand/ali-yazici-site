@@ -1,5 +1,5 @@
 ---
-title: "Metraj çıkarırken doğruluk: yöntem, sıra ve kontrol"
+title: "Metrajda doğruluk: yöntem ve kontrol"
 description: "Teknik ofiste metrajın güvenilir olması için izlenecek sıra: poz listesi, ölçü kuralları, metraj cetveli düzeni, çapraz kontrol ve revizyon takibi."
 date: 2026-03-06
 category: Maliyet
@@ -8,11 +8,11 @@ tags: [metraj, teknik-ofis, keşif, hakediş]
 
 Teklif, bütçe, satın alma ve hakediş; hepsi aynı yerden beslenir: **metraj**. Metrajdaki bir hata, zincirin her halkasında tekrar eder. Bu yüzden teknik ofiste metraj bir "hesap" değil, **kontrollü bir süreç** olarak ele alınmalı.
 
-## 1. Önce poz listesi, sonra ölçü
+## 1. Önce poz listesi
 
 Metraja başlamadan iş kalemleri (pozlar) ve tanımları netleşmeli. Aynı imalat iki farklı pozda ölçülürse çift sayılır; tanımı belirsiz bir kalem ise ya eksik ya fazla ölçülür. Poz tanımı, neyin dahil neyin hariç olduğunu (örneğin kalıbın betona dahil olup olmadığını) açıkça söylemeli.
 
-## 2. Ölçü kuralını yazılı hale getirin
+## 2. Ölçü kuralını yazın
 
 Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi kurallar her projede aynı uygulanmalı. Kural yazılı değilse iki mühendis aynı paftadan farklı sonuç çıkarır. Kısa bir "ölçü kuralları" sayfası, tartışmaların çoğunu baştan bitirir.
 
@@ -30,7 +30,7 @@ Her ana kalem için bağımsız bir sağlama yapılmalı:
 
 Oranlar kesin sonuç vermez ama büyük hataları hızla yakalar. Kaba yapı için bu oranları [kaba yapı maliyet motorunda](/araclar/kaba-yapi-maliyet) kullandım.
 
-## 5. Revizyonları metraja işleyin
+## 5. Revizyonları işleyin
 
 Proje revize olduğunda metrajın hangi kısmının etkilendiği kayda geçmeli. Revizyon numarası metraj cetvelinde görünmüyorsa, hakedişte hangi paftanın esas alındığı tartışma konusu olur. Doküman tarafındaki düzeni [revizyon yönetimi yazısında](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) anlattım.
 

@@ -1,5 +1,5 @@
 ---
-title: "Taşeron sözleşmesinde teknik ofisin kontrol etmesi gereken 8 madde"
+title: "Taşeron sözleşmesinde 8 kontrol"
 description: "Kapsam, birim fiyat listesi, ölçüm kuralı, kesintiler, ödeme vadesi, fiyat farkı, iş programı ve İSG: taşeron sözleşmesi imzalanmadan önce teknik ofisin bakması gerekenler."
 date: 2026-07-31
 category: Planlama
@@ -28,7 +28,7 @@ Teminat oranı, iade koşulu, avans ve mahsup yöntemi, ortak gider kesintileri 
 
 Taşeron ödeme vadesi, ana sözleşmedeki hakediş tahsilat vadesiyle birlikte düşünülmeli. Taşerona ana işverenden önce ödeme yapılması, [nakit akışında](/yazilar/nakit-akisi-ve-s-egrisi) açık yaratır.
 
-## 6. Fiyat farkı ve fiyat güncelleme
+## 6. Fiyat farkı
 
 Uzun süreli işlerde taşeron da fiyat farkı talep eder. Hangi endeksle, hangi temel ayla ve hangi formülle hesaplanacağı yazılı değilse tartışma kaçınılmazdır. Ana sözleşmeyle aynı mantığı kullanmak, riski dengeler.
 
@@ -36,7 +36,7 @@ Uzun süreli işlerde taşeron da fiyat farkı talep eder. Hangi endeksle, hangi
 
 Taşeronun iş programı ana programla uyumlu olmalı; ara teslim tarihleri ve gecikme cezaları açıkça belirtilmeli. Gecikmenin taşerondan mı, ana yükleniciden mi kaynaklandığını ayırmak için kayıt yükümlülükleri (günlük rapor, puantaj) tanımlanmalı.
 
-## 8. İSG ve kalite yükümlülükleri
+## 8. İSG ve kalite
 
 Kişisel koruyucu donanım, eğitim, iş izni süreçleri ve kalite kontrol noktaları sözleşmenin parçası olmalı. Kalitesiz imalatın sökülüp yeniden yapılması maliyetinin kime ait olduğu yazılmalı.
 

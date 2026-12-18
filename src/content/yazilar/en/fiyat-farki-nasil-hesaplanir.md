@@ -1,5 +1,5 @@
 ---
-title: "How is price escalation calculated? Pn, B and An in plain words"
+title: "How is price escalation calculated?"
 description: "The F = An × B × (Pn − 1) formula in Turkish public works: coefficients, base and current indices, negative escalation and the most common mistakes."
 date: 2026-04-24
 category: Maliyet

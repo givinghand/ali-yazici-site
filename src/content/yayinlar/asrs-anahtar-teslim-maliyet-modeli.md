@@ -1,5 +1,5 @@
 ---
-title: "Raf Taşıyıcılı Otomatik Depo (ASRS) Yatırımlarında Anahtar Teslim Maliyet Analizi: Parametrik Bir Tahmin Modeli"
+title: "ASRS Depolarda Anahtar Teslim Maliyet: Parametrik Bir Model"
 type: Makale
 venue: "Çalışma metni, AKY Teknik Rapor Serisi"
 series: "AKY-TR-2026-01"

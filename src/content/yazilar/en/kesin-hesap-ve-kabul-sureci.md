@@ -1,5 +1,5 @@
 ---
-title: "Final account and acceptance: the technical office's job at project end"
+title: "Final account and acceptance"
 description: "Provisional acceptance, the snag list, final quantities, the final account file and final acceptance: what needs to be prepared so that money and bonds are released when the job ends."
 date: 2026-10-09
 category: Kalite
@@ -8,7 +8,7 @@ tags: [final-account, provisional-acceptance, final-acceptance, bond, technical-
 
 For the site team, the job ends when the last piece of work is finished. For the technical office, the busiest period starts then: **final account and acceptance**. If this stage is rushed, the final payment is delayed for months and bonds are not released.
 
-## 1. Preparing for provisional acceptance
+## 1. Provisional acceptance
 
 Weeks before the work is complete, a **pre-inspection** should be made: work that is missing, defective or lacking documents according to the design and specification is listed. Every defect the acceptance committee finds delays acceptance; that is why the contractor should produce the list itself before the committee does.
 

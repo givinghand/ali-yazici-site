@@ -1,5 +1,5 @@
 ---
-title: "Doküman kontrolü ve revizyon yönetimi: sahada yanlış pafta kalmasın"
+title: "Doküman kontrolü ve revizyon yönetimi"
 description: "Numaralandırma, revizyon kodları, dağıtım listesi, eski paftaların geri çekilmesi ve RFI kaydı: teknik ofiste doküman kontrolünün temel kuralları."
 date: 2026-09-04
 category: Dijital inşaat
@@ -8,7 +8,7 @@ tags: [doküman-kontrol, revizyon, RFI, teknik-ofis, kalite]
 
 Sahada yapılan en pahalı hatalardan biri, **eski revizyon** bir paftayla imalat yapmaktır. Sökme, yeniden yapma, gecikme ve tartışma; hepsi tek bir yanlış kâğıttan çıkar. Doküman kontrolü, bu riski sistemli şekilde sıfıra yaklaştırmanın yoludur.
 
-## 1. Tek bir numaralandırma düzeni
+## 1. Numaralandırma düzeni
 
 Her dokümanın numarası; proje, disiplin, doküman tipi, bölge ve sıra numarasını içermeli. Örneğin *PRJ-STR-DWG-B1-0102*. Numaralandırma, proje başında yazılı bir prosedürle belirlenmeli ve tüm tasarımcılar ile taşeronlar aynı düzeni kullanmalı.
 

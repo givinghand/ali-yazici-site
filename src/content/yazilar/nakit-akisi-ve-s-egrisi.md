@@ -1,5 +1,5 @@
 ---
-title: "Nakit akışı ve S-eğrisi: iş programından finansman planına"
+title: "Nakit akışı ve S-eğrisi"
 description: "Maliyet yüklü iş programından aylık harcama ve hakediş tahminine, kümülatif S-eğrisine ve finansman ihtiyacına: teknik ofisin nakit akışı tablosu nasıl kurulur?"
 date: 2026-06-05
 category: Planlama
@@ -8,7 +8,7 @@ tags: [nakit-akışı, S-eğrisi, finansman, iş-programı, hakediş]
 
 Bir proje kâğıt üzerinde kârlı olup nakit sıkışıklığı yüzünden zor duruma düşebilir. Bunu önlemenin yolu, iş programını parayla konuşturmaktır: **nakit akışı tablosu** ve onun grafiği olan **S-eğrisi**.
 
-## 1. Programı maliyetle yükleyin
+## 1. Programa maliyet yükle
 
 Her aktiviteye bütçedeki tutarı atanır. Aktivite süresince harcamanın nasıl dağıldığı (eşit, başta yoğun, sonda yoğun) belirlenir. Böylece her ay için planlanan **harcama** ortaya çıkar. Aynı işlem sözleşme fiyatlarıyla yapılınca, planlanan **hakediş geliri** de bulunur.
 

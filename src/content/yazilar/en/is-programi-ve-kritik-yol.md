@@ -1,5 +1,5 @@
 ---
-title: "The critical path in a work programme: a practical guide"
+title: "The critical path in a programme"
 description: "From the work breakdown structure to dependencies, from duration estimates to the critical path: how to build a work programme that is actually used on site, and how to keep it up to date."
 date: 2026-05-15
 category: Planlama

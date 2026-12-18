@@ -69,7 +69,7 @@ export function subnav(): Clean {
   bar.className = 'subnav';
   bar.setAttribute('aria-label', tr ? 'Bu sayfada' : 'On this page');
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${tr ? 'İçindekiler' : 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small>${esc(it.label)}</a></li>`).join('')}</ol></div></div><span class="sn-prog" aria-hidden="true"></span>`;
+  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${tr ? 'İçindekiler' : 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small><span class="sn-t">${esc(it.label.replace(/^\d+\.\s+/, ''))}</span></a></li>`).join('')}</ol></div></div><span class="sn-prog" aria-hidden="true"></span>`;
   document.body.append(bar);
   root.classList.add('has-sub');
   const rail = bar.querySelector<HTMLElement>('.sn-rail')!;
@@ -100,7 +100,7 @@ export function subnav(): Clean {
     const line = t + bar.offsetHeight + 24;
     // Çizgiyi geçen en alttaki satır; aynı satırdaki kartlardan ilki
     let c = 0, best = -Infinity;
-    items.forEach((it, i) => { const y = Math.round(it.el.getBoundingClientRect().top); if (y <= line + 40 && y > best + 2) { best = y; c = i; } });
+    items.forEach((it, i) => { const y = Math.round(it.el.getBoundingClientRect().top); if (y <= Math.max(line + 40, innerHeight * 0.35) && y > best + 2) { best = y; c = i; } });
     // Sayfa sonundaysa son bölüm
     if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) c = items.length - 1;
     if (Date.now() < lock) c = cur;

@@ -1,0 +1,48 @@
+---
+// Yetkinlikler: konu başlıklarına göre kısa rozetler (cv.json → badges) ve yazılımlar için uygulama döşemeleri.
+// Rozet listesi yalnızca sitede kullanılır; PDF CV kısa "skills" listesini kullanmaya devam eder.
+import Icon from './Icon.astro';
+import { cv } from '../data/site';
+import { tt, type Lang } from '../i18n';
+const { lang = 'tr' } = Astro.props as { lang?: Lang };
+const T = tt(lang);
+const t = cv[lang];
+const tr = lang === 'tr';
+const soft: string[] = t.skills[t.skills.length - 1].items;
+// Yazılım döşemeleri: kısaltma ve ürünün bilinen rengi
+const APP: Record<string, [string, string, string?]> = {
+  'Primavera P6': ['P6', '#c74634'], 'MS Project': ['Pj', '#31752f'], AutoCAD: ['A', '#e51050'], Revit: ['R', '#186bff'],
+  Navisworks: ['N', '#00a35c'], SAP2000: ['S2K', '#1c4e80'], 'SAP ERP': ['SAP', '#0070f2'], Procore: ['Pc', '#ff5200'],
+  PlanGrid: ['PG', '#1d8cf8'], Python: ['Py', '#3776ab', '#ffd43b'], 'Power BI': ['BI', '#f2c811', '#111'], 'MS Excel': ['X', '#107c41'],
+  'MS Word': ['W', '#185abd'], 'MS Outlook': ['O', '#0f6cbd'],
+};
+// Maliyet ve teknik ofis en güçlü alan: önce gelir
+const order = [1, 0, 2, 3, 4];
+const groups = order.map((i) => t.badges[i]).filter(Boolean);
+const tone = ['num', 'acc', 'acc', 'num', 'acc'];
+---
+<section class="cv-sec skx-sec" id={tr ? 'yetkinlikler' : 'skills'}>
+  <header class="sx-head rv"><p class="kicker">{T('Ne biliyorum', 'What I know')}</p><h2>{T('Yetkinlikler', 'Skills')}</h2></header>
+  <div class="skx">
+    {groups.map((g: any, i: number) => (
+      <article class:list={['skx-c rv', `t-${tone[i]}`, i === groups.length - 1 && 'wide']} style={`--rd:${i * 0.07}s`}>
+        <div class="skx-h">
+          <span class="skx-ic"><Icon name={g.icon} /></span>
+          <div><h3>{g.group}</h3><p>{g.lead}</p></div>
+        </div>
+        <ul class="skx-b">{g.items.map((s: string, k: number) => <li style={`--k:${k}`}><i aria-hidden="true"></i>{s}</li>)}</ul>
+      </article>
+    ))}
+    <article class="skx-c skx-soft rv" style="--rd:.35s">
+      <div class="skx-h">
+        <span class="skx-ic"><Icon name="code" /></span>
+        <div><h3>{t.skills[t.skills.length - 1].group}</h3><p>{t.software_lead}</p></div>
+      </div>
+      <ul class="skx-apps">
+        {soft.map((s, k) => { const [ab, bg, fg] = APP[s] || [s.slice(0, 2), '#334']; return (
+          <li style={`--k:${k};--bg:${bg};--fg:${fg || '#fff'}`}><span class="skx-tile" aria-hidden="true">{ab}</span><b>{s}</b></li>
+        ); })}
+      </ul>
+    </article>
+  </div>
+</section>

@@ -97,7 +97,7 @@
   "Official data": "Официальные данные",
   "On request": "По запросу",
   "On this page": "На этой странице",
-  "Ongoing": "Продолжается",
+  "Ongoing": "В процессе",
   "Payments": "Расчёты",
   "People I worked with": "С кем я работал",
   "Period": "Период",
@@ -191,7 +191,30 @@
   "04 · stacker cranes": "04 · штабелёры",
   "05 · conveyors": "05 · конвейеры",
   "06 · commissioning · live": "06 · пусконаладка · в работе",
-  "{n} pallets stored · {m} slots": "{n} паллет на хранении · {m} ячеек"
+  "{n} pallets stored · {m} slots": "{n} паллет на хранении · {m} ячеек",
+  "Business and finance lens on engineering": "Взгляд бизнеса и финансов на инженерию",
+  "Central library": "Центральная библиотека",
+  "College Park, Maryland, USA": "Колледж-Парк, Мэриленд, США",
+  "Completed while working full time": "Окончено без отрыва от работы",
+  "English-taught program": "Программа на английском языке",
+  "Eskişehir, Türkiye": "Эскишехир, Турция",
+  "Founded": "Основан",
+  "Graduate · construction management": "Магистратура · управление строительством",
+  "Graduated": "Окончил",
+  "Istanbul, Türkiye": "Стамбул, Турция",
+  "McKeldin Mall": "McKeldin Mall",
+  "One of the world’s oldest technical universities": "Один из старейших технических университетов мира",
+  "Photo": "Фото",
+  "Scroll": "Прокрутите",
+  "Since 1773": "С 1773 года",
+  "Since 1856": "С 1856 года",
+  "Since 1958": "С 1958 года",
+  "Taşkışla building": "Здание Ташкышла",
+  "Three campuses, one goal: an engineer who runs the site and the cost sheet at the same table.": "Три кампуса, одна цель: инженер, который ведёт и стройку, и смету за одним столом.",
+  "Washington, D.C. area": "Район Вашингтона",
+  "Wikimedia Commons (public domain)": "Wikimedia Commons (общественное достояние)",
+  "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
+  "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)"
  },
  "cv": {
   "title": [
@@ -1089,6 +1112,230 @@
   "experience.3.kpis.3.1": [
    "f932ebb8",
    "с BIM + Procore + ERP"
+  ],
+  "software_lead": [
+   "55aa5f58",
+   "Инструменты, открытые каждый день"
+  ],
+  "badges.0.group": [
+   "530d2996",
+   "Управление проектом и площадкой"
+  ],
+  "badges.0.lead": [
+   "4dfd14de",
+   "Работы, график и бригады на площадке"
+  ],
+  "badges.0.items.0": [
+   "3b289541",
+   "Руководство площадкой"
+  ],
+  "badges.0.items.1": [
+   "8a9511ed",
+   "Управление субподрядчиками"
+  ],
+  "badges.0.items.2": [
+   "d53eb5df",
+   "Календарное планирование"
+  ],
+  "badges.0.items.3": [
+   "c58c5c9e",
+   "Критический путь (CPM)"
+  ],
+  "badges.0.items.4": [
+   "9a71ce6d",
+   "Логистика площадки"
+  ],
+  "badges.0.items.5": [
+   "b8d66158",
+   "Еженедельная отчётность"
+  ],
+  "badges.0.items.6": [
+   "aa457dfc",
+   "Анализ рисков"
+  ],
+  "badges.0.items.7": [
+   "d479d70d",
+   "Оптимизация стоимости (VE)"
+  ],
+  "badges.0.items.8": [
+   "88a159e1",
+   "Стеллажные системы склада"
+  ],
+  "badges.0.items.9": [
+   "85558e3e",
+   "Монтаж ASRS"
+  ],
+  "badges.0.items.10": [
+   "d23c12e6",
+   "Координация участников"
+  ],
+  "badges.1.group": [
+   "0c9420ff",
+   "Стоимость и техотдел"
+  ],
+  "badges.1.lead": [
+   "f417c6ea",
+   "Держу цифры, нахожу экономию"
+  ],
+  "badges.1.items.0": [
+   "04e64977",
+   "Экономия затрат"
+  ],
+  "badges.1.items.1": [
+   "e3fe8f0d",
+   "Контроль бюджета"
+  ],
+  "badges.1.items.2": [
+   "82264648",
+   "Тендеры и сметы"
+  ],
+  "badges.1.items.3": [
+   "af10ebf6",
+   "Ведомость объёмов (BOQ)"
+  ],
+  "badges.1.items.4": [
+   "228e56e3",
+   "Анализ единичных расценок"
+  ],
+  "badges.1.items.5": [
+   "ae67e7d1",
+   "Промежуточные акты (КС)"
+  ],
+  "badges.1.items.6": [
+   "c8ec8923",
+   "Индексация цен"
+  ],
+  "badges.1.items.7": [
+   "df90da00",
+   "Допработы и новые расценки"
+  ],
+  "badges.1.items.8": [
+   "e2f2360c",
+   "Окончательный расчёт"
+  ],
+  "badges.1.items.9": [
+   "f65aa5c2",
+   "Денежный поток"
+  ],
+  "badges.1.items.10": [
+   "6eb04afc",
+   "S-кривая"
+  ],
+  "badges.1.items.11": [
+   "5d23a4b6",
+   "Освоенный объём (EVM)"
+  ],
+  "badges.1.items.12": [
+   "3e850865",
+   "Закупки"
+  ],
+  "badges.2.group": [
+   "47091bf0",
+   "Договоры"
+  ],
+  "badges.2.lead": [
+   "beb79f02",
+   "Выявляю риски на бумаге"
+  ],
+  "badges.2.items.0": [
+   "88af7a44",
+   "FIDIC"
+  ],
+  "badges.2.items.1": [
+   "112178a0",
+   "Субподрядные договоры"
+  ],
+  "badges.2.items.2": [
+   "22a3e934",
+   "Претензии (claims)"
+  ],
+  "badges.2.items.3": [
+   "3ff6411c",
+   "Управление изменениями"
+  ],
+  "badges.2.items.4": [
+   "07e8c3da",
+   "Госзакупки"
+  ],
+  "badges.2.items.5": [
+   "812a4cd0",
+   "Требования Всемирного банка"
+  ],
+  "badges.3.group": [
+   "5b7f6e1e",
+   "Качество и стандарты"
+  ],
+  "badges.3.lead": [
+   "ba868e82",
+   "Без сюрпризов при сдаче"
+  ],
+  "badges.3.items.0": [
+   "6f2244d8",
+   "QA/QC"
+  ],
+  "badges.3.items.1": [
+   "4947a9c1",
+   "Планы контроля (ITP)"
+  ],
+  "badges.3.items.2": [
+   "5d55a460",
+   "ISO 9001"
+  ],
+  "badges.3.items.3": [
+   "7243767b",
+   "LEED"
+  ],
+  "badges.3.items.4": [
+   "de539fb3",
+   "FEM / EN 15620"
+  ],
+  "badges.3.items.5": [
+   "f77f426e",
+   "Согласование материалов"
+  ],
+  "badges.3.items.6": [
+   "7b3e30c1",
+   "Документооборот"
+  ],
+  "badges.3.items.7": [
+   "3e1ddc32",
+   "Исполнительная документация"
+  ],
+  "badges.3.items.8": [
+   "8421f83e",
+   "Испытания и пусконаладка"
+  ],
+  "badges.4.group": [
+   "9abdb36e",
+   "Лидерство и бизнес"
+  ],
+  "badges.4.lead": [
+   "8d96aec9",
+   "Команда, заказчик и переговоры"
+  ],
+  "badges.4.items.0": [
+   "7e911e2f",
+   "Руководство командой"
+  ],
+  "badges.4.items.1": [
+   "81b1b8d2",
+   "Переговоры"
+  ],
+  "badges.4.items.2": [
+   "e376132b",
+   "Работа с заказчиком"
+  ],
+  "badges.4.items.3": [
+   "9775cc96",
+   "Финансовый анализ"
+  ],
+  "badges.4.items.4": [
+   "0179aae0",
+   "Презентации и отчётность"
+  ],
+  "badges.4.items.5": [
+   "cce87141",
+   "Международные команды"
   ]
  },
  "countries": {

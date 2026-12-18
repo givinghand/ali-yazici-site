@@ -97,7 +97,7 @@
   "Official data": "بيانات رسمية",
   "On request": "عند الطلب",
   "On this page": "في هذه الصفحة",
-  "Ongoing": "مستمر",
+  "Ongoing": "جارٍ",
   "Payments": "المستخلصات",
   "People I worked with": "أشخاص عملت معهم",
   "Period": "المدة",
@@ -191,7 +191,30 @@
   "04 · stacker cranes": "04 · الرافعات المكدِّسة",
   "05 · conveyors": "05 · السيور الناقلة",
   "06 · commissioning · live": "06 · التشغيل · يعمل",
-  "{n} pallets stored · {m} slots": "{n} منصة مخزّنة · {m} موقع تخزين"
+  "{n} pallets stored · {m} slots": "{n} منصة مخزّنة · {m} موقع تخزين",
+  "Business and finance lens on engineering": "منظور إداري ومالي للهندسة",
+  "Central library": "المكتبة المركزية",
+  "College Park, Maryland, USA": "كوليدج بارك، ماريلاند، الولايات المتحدة",
+  "Completed while working full time": "أُنجز أثناء العمل بدوام كامل",
+  "English-taught program": "برنامج باللغة الإنجليزية",
+  "Eskişehir, Türkiye": "إسكي شهير، تركيا",
+  "Founded": "تأسست",
+  "Graduate · construction management": "دراسات عليا · إدارة التشييد",
+  "Graduated": "تخرّج",
+  "Istanbul, Türkiye": "إسطنبول، تركيا",
+  "McKeldin Mall": "ماكيلدن مول",
+  "One of the world’s oldest technical universities": "من أعرق الجامعات التقنية في العالم",
+  "Photo": "صورة",
+  "Scroll": "مرّر",
+  "Since 1773": "منذ 1773",
+  "Since 1856": "منذ 1856",
+  "Since 1958": "منذ 1958",
+  "Taşkışla building": "مبنى طاشكشلا",
+  "Three campuses, one goal: an engineer who runs the site and the cost sheet at the same table.": "ثلاثة أحرم جامعية وهدف واحد: مهندس يدير الموقع والتكاليف على الطاولة نفسها.",
+  "Washington, D.C. area": "منطقة واشنطن العاصمة",
+  "Wikimedia Commons (public domain)": "ويكيميديا كومنز (ملكية عامة)",
+  "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
+  "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)"
  },
  "cv": {
   "title": [
@@ -1089,6 +1112,230 @@
   "experience.3.kpis.3.1": [
    "f932ebb8",
    "مع BIM وProcore وERP"
+  ],
+  "software_lead": [
+   "55aa5f58",
+   "الأدوات المفتوحة كل يوم"
+  ],
+  "badges.0.group": [
+   "530d2996",
+   "إدارة المشاريع والمواقع"
+  ],
+  "badges.0.lead": [
+   "4dfd14de",
+   "العمل والجدول والفرق في الموقع"
+  ],
+  "badges.0.items.0": [
+   "3b289541",
+   "إدارة الموقع"
+  ],
+  "badges.0.items.1": [
+   "8a9511ed",
+   "إدارة مقاولي الباطن"
+  ],
+  "badges.0.items.2": [
+   "d53eb5df",
+   "الجدولة الزمنية"
+  ],
+  "badges.0.items.3": [
+   "c58c5c9e",
+   "المسار الحرج (CPM)"
+  ],
+  "badges.0.items.4": [
+   "9a71ce6d",
+   "لوجستيات الموقع"
+  ],
+  "badges.0.items.5": [
+   "b8d66158",
+   "التقارير الأسبوعية"
+  ],
+  "badges.0.items.6": [
+   "aa457dfc",
+   "تحليل المخاطر"
+  ],
+  "badges.0.items.7": [
+   "d479d70d",
+   "هندسة القيمة"
+  ],
+  "badges.0.items.8": [
+   "88a159e1",
+   "أنظمة أرفف المستودعات"
+  ],
+  "badges.0.items.9": [
+   "85558e3e",
+   "تركيب أنظمة ASRS"
+  ],
+  "badges.0.items.10": [
+   "d23c12e6",
+   "التنسيق مع أصحاب المصلحة"
+  ],
+  "badges.1.group": [
+   "0c9420ff",
+   "التكاليف والمكتب الفني"
+  ],
+  "badges.1.lead": [
+   "f417c6ea",
+   "ضبط الأرقام واكتشاف الوفورات"
+  ],
+  "badges.1.items.0": [
+   "04e64977",
+   "خفض التكاليف"
+  ],
+  "badges.1.items.1": [
+   "e3fe8f0d",
+   "ضبط الميزانية"
+  ],
+  "badges.1.items.2": [
+   "82264648",
+   "العطاءات والتسعير"
+  ],
+  "badges.1.items.3": [
+   "af10ebf6",
+   "حصر الكميات (BOQ)"
+  ],
+  "badges.1.items.4": [
+   "228e56e3",
+   "تحليل أسعار الوحدات"
+  ],
+  "badges.1.items.5": [
+   "ae67e7d1",
+   "المستخلصات"
+  ],
+  "badges.1.items.6": [
+   "c8ec8923",
+   "فروقات الأسعار"
+  ],
+  "badges.1.items.7": [
+   "df90da00",
+   "الأعمال الإضافية والأسعار الجديدة"
+  ],
+  "badges.1.items.8": [
+   "e2f2360c",
+   "الحساب الختامي"
+  ],
+  "badges.1.items.9": [
+   "f65aa5c2",
+   "التدفق النقدي"
+  ],
+  "badges.1.items.10": [
+   "6eb04afc",
+   "منحنى S"
+  ],
+  "badges.1.items.11": [
+   "5d23a4b6",
+   "القيمة المكتسبة (EVM)"
+  ],
+  "badges.1.items.12": [
+   "3e850865",
+   "المشتريات"
+  ],
+  "badges.2.group": [
+   "47091bf0",
+   "العقود"
+  ],
+  "badges.2.lead": [
+   "beb79f02",
+   "رصد المخاطر على الورق"
+  ],
+  "badges.2.items.0": [
+   "88af7a44",
+   "FIDIC"
+  ],
+  "badges.2.items.1": [
+   "112178a0",
+   "عقود الباطن"
+  ],
+  "badges.2.items.2": [
+   "22a3e934",
+   "المطالبات"
+  ],
+  "badges.2.items.3": [
+   "3ff6411c",
+   "إدارة التغييرات"
+  ],
+  "badges.2.items.4": [
+   "07e8c3da",
+   "قانون المشتريات العامة"
+  ],
+  "badges.2.items.5": [
+   "812a4cd0",
+   "معايير البنك الدولي"
+  ],
+  "badges.3.group": [
+   "5b7f6e1e",
+   "الجودة والمعايير"
+  ],
+  "badges.3.lead": [
+   "ba868e82",
+   "لا مفاجآت عند التسليم"
+  ],
+  "badges.3.items.0": [
+   "6f2244d8",
+   "QA/QC"
+  ],
+  "badges.3.items.1": [
+   "4947a9c1",
+   "خطط الفحص والاختبار (ITP)"
+  ],
+  "badges.3.items.2": [
+   "5d55a460",
+   "ISO 9001"
+  ],
+  "badges.3.items.3": [
+   "7243767b",
+   "LEED"
+  ],
+  "badges.3.items.4": [
+   "de539fb3",
+   "FEM / EN 15620"
+  ],
+  "badges.3.items.5": [
+   "f77f426e",
+   "اعتماد المواد"
+  ],
+  "badges.3.items.6": [
+   "7b3e30c1",
+   "ضبط الوثائق"
+  ],
+  "badges.3.items.7": [
+   "3e1ddc32",
+   "مخططات التنفيذ الفعلي"
+  ],
+  "badges.3.items.8": [
+   "8421f83e",
+   "الاختبار والتشغيل"
+  ],
+  "badges.4.group": [
+   "9abdb36e",
+   "القيادة والأعمال"
+  ],
+  "badges.4.lead": [
+   "8d96aec9",
+   "الفريق والعميل وطاولة التفاوض"
+  ],
+  "badges.4.items.0": [
+   "7e911e2f",
+   "قيادة الفرق"
+  ],
+  "badges.4.items.1": [
+   "81b1b8d2",
+   "التفاوض"
+  ],
+  "badges.4.items.2": [
+   "e376132b",
+   "العلاقة مع العملاء"
+  ],
+  "badges.4.items.3": [
+   "9775cc96",
+   "التحليل المالي"
+  ],
+  "badges.4.items.4": [
+   "0179aae0",
+   "العرض وإعداد التقارير"
+  ],
+  "badges.4.items.5": [
+   "cce87141",
+   "فرق دولية"
   ]
  },
  "countries": {

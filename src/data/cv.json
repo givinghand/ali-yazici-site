@@ -789,7 +789,90 @@
     "honors": [
       "Koç Üniversitesi SPIE Güneş Enerjili Model Tekne Yarışması"
     ],
-    "references_note": "İletişim bilgileri talep üzerine paylaşılır."
+    "references_note": "İletişim bilgileri talep üzerine paylaşılır.",
+    "badges": [
+      {
+        "icon": "hardhat",
+        "group": "Proje ve saha yönetimi",
+        "lead": "Sahada iş, takvim ve ekip",
+        "items": [
+          "Şantiye şefliği",
+          "Taşeron yönetimi",
+          "İş programı",
+          "Kritik yol (CPM)",
+          "Saha lojistiği",
+          "Haftalık raporlama",
+          "Risk analizi",
+          "Değer mühendisliği",
+          "Depo raf sistemleri",
+          "ASRS kurulumu",
+          "Paydaş koordinasyonu"
+        ]
+      },
+      {
+        "icon": "cost",
+        "group": "Maliyet ve teknik ofis",
+        "lead": "Rakamı tutan, tasarrufu çıkaran",
+        "items": [
+          "Maliyet tasarrufu",
+          "Bütçe kontrolü",
+          "İhale ve teklif",
+          "Metraj (BOQ)",
+          "Birim fiyat analizi",
+          "Hakediş",
+          "Fiyat farkı",
+          "Ek iş ve yeni fiyat",
+          "Kesin hesap",
+          "Nakit akışı",
+          "S-eğrisi",
+          "Kazanılmış değer (EVM)",
+          "Satınalma"
+        ]
+      },
+      {
+        "icon": "doc",
+        "group": "Sözleşme ve hukuk",
+        "lead": "Riski kâğıt üzerinde yakalamak",
+        "items": [
+          "FIDIC",
+          "Taşeron sözleşmeleri",
+          "Hak talepleri (claim)",
+          "Değişiklik yönetimi",
+          "Kamu ihale mevzuatı",
+          "Dünya Bankası kriterleri"
+        ]
+      },
+      {
+        "icon": "check",
+        "group": "Kalite ve standartlar",
+        "lead": "Teslimde sürprize yer yok",
+        "items": [
+          "QA/QC",
+          "ITP ve test planı",
+          "ISO 9001",
+          "LEED",
+          "FEM / EN 15620",
+          "Malzeme onayı",
+          "Doküman kontrolü",
+          "As-built",
+          "Test ve devreye alma"
+        ]
+      },
+      {
+        "icon": "users",
+        "group": "Liderlik ve iş",
+        "lead": "Ekip, müşteri ve masa",
+        "items": [
+          "Ekip liderliği",
+          "Müzakere",
+          "Müşteri ilişkisi",
+          "Finansal analiz",
+          "Sunum ve raporlama",
+          "Uluslararası ekipler"
+        ]
+      }
+    ],
+    "software_lead": "Her gün açık olan araçlar"
   },
   "en": {
     "lang": "en",
@@ -1567,7 +1650,90 @@
     "honors": [
       "Koç University SPIE Solar-Powered Model Boat Competition"
     ],
-    "references_note": "Contact details available on request."
+    "references_note": "Contact details available on request.",
+    "badges": [
+      {
+        "icon": "hardhat",
+        "group": "Project & site management",
+        "lead": "Work, schedule and crews on site",
+        "items": [
+          "Site management",
+          "Subcontractor management",
+          "Scheduling",
+          "Critical path (CPM)",
+          "Site logistics",
+          "Weekly reporting",
+          "Risk analysis",
+          "Value engineering",
+          "Warehouse racking",
+          "ASRS installation",
+          "Stakeholder coordination"
+        ]
+      },
+      {
+        "icon": "cost",
+        "group": "Cost & technical office",
+        "lead": "Keeping the numbers, finding the savings",
+        "items": [
+          "Cost savings",
+          "Budget control",
+          "Tendering & estimating",
+          "Quantity take-off (BOQ)",
+          "Unit rate analysis",
+          "Progress payments",
+          "Price escalation",
+          "Variations & new rates",
+          "Final account",
+          "Cash flow",
+          "S-curve",
+          "Earned value (EVM)",
+          "Procurement"
+        ]
+      },
+      {
+        "icon": "doc",
+        "group": "Contracts",
+        "lead": "Catching risk on paper",
+        "items": [
+          "FIDIC",
+          "Subcontracts",
+          "Claims",
+          "Change management",
+          "Public procurement law",
+          "World Bank criteria"
+        ]
+      },
+      {
+        "icon": "check",
+        "group": "Quality & standards",
+        "lead": "No surprises at handover",
+        "items": [
+          "QA/QC",
+          "ITPs & test plans",
+          "ISO 9001",
+          "LEED",
+          "FEM / EN 15620",
+          "Material submittals",
+          "Document control",
+          "As-built records",
+          "Testing & commissioning"
+        ]
+      },
+      {
+        "icon": "users",
+        "group": "Leadership & business",
+        "lead": "Crew, client and the table",
+        "items": [
+          "Team leadership",
+          "Negotiation",
+          "Client relations",
+          "Financial analysis",
+          "Presenting & reporting",
+          "International teams"
+        ]
+      }
+    ],
+    "software_lead": "The tools open every day"
   },
   "countries": {
     "TR": {

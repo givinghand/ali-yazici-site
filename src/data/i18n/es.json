@@ -191,7 +191,30 @@
   "04 · stacker cranes": "04 · transelevadores",
   "05 · conveyors": "05 · transportadores",
   "06 · commissioning · live": "06 · puesta en marcha · en funcionamiento",
-  "{n} pallets stored · {m} slots": "{n} palés almacenados · {m} huecos"
+  "{n} pallets stored · {m} slots": "{n} palés almacenados · {m} huecos",
+  "Business and finance lens on engineering": "Visión empresarial y financiera de la ingeniería",
+  "Central library": "Biblioteca central",
+  "College Park, Maryland, USA": "College Park, Maryland, EE. UU.",
+  "Completed while working full time": "Completado trabajando a tiempo completo",
+  "English-taught program": "Programa impartido en inglés",
+  "Eskişehir, Türkiye": "Eskişehir, Turquía",
+  "Founded": "Fundada",
+  "Graduate · construction management": "Máster · gestión de la construcción",
+  "Graduated": "Graduado",
+  "Istanbul, Türkiye": "Estambul, Turquía",
+  "McKeldin Mall": "McKeldin Mall",
+  "One of the world’s oldest technical universities": "Una de las universidades técnicas más antiguas del mundo",
+  "Photo": "Foto",
+  "Scroll": "Desplázate",
+  "Since 1773": "Desde 1773",
+  "Since 1856": "Desde 1856",
+  "Since 1958": "Desde 1958",
+  "Taşkışla building": "Edificio Taşkışla",
+  "Three campuses, one goal: an engineer who runs the site and the cost sheet at the same table.": "Tres campus, un objetivo: un ingeniero que dirige la obra y los costes en la misma mesa.",
+  "Washington, D.C. area": "Área de Washington, D.C.",
+  "Wikimedia Commons (public domain)": "Wikimedia Commons (dominio público)",
+  "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
+  "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)"
  },
  "cv": {
   "title": [
@@ -1089,6 +1112,230 @@
   "experience.3.kpis.3.1": [
    "f932ebb8",
    "con BIM + Procore + ERP"
+  ],
+  "software_lead": [
+   "55aa5f58",
+   "Las herramientas abiertas cada día"
+  ],
+  "badges.0.group": [
+   "530d2996",
+   "Gestión de proyecto y obra"
+  ],
+  "badges.0.lead": [
+   "4dfd14de",
+   "Obra, plazos y equipos en sitio"
+  ],
+  "badges.0.items.0": [
+   "3b289541",
+   "Jefatura de obra"
+  ],
+  "badges.0.items.1": [
+   "8a9511ed",
+   "Gestión de subcontratistas"
+  ],
+  "badges.0.items.2": [
+   "d53eb5df",
+   "Planificación"
+  ],
+  "badges.0.items.3": [
+   "c58c5c9e",
+   "Ruta crítica (CPM)"
+  ],
+  "badges.0.items.4": [
+   "9a71ce6d",
+   "Logística de obra"
+  ],
+  "badges.0.items.5": [
+   "b8d66158",
+   "Informes semanales"
+  ],
+  "badges.0.items.6": [
+   "aa457dfc",
+   "Análisis de riesgos"
+  ],
+  "badges.0.items.7": [
+   "d479d70d",
+   "Ingeniería de valor"
+  ],
+  "badges.0.items.8": [
+   "88a159e1",
+   "Estanterías de almacén"
+  ],
+  "badges.0.items.9": [
+   "85558e3e",
+   "Instalación ASRS"
+  ],
+  "badges.0.items.10": [
+   "d23c12e6",
+   "Coordinación de partes interesadas"
+  ],
+  "badges.1.group": [
+   "0c9420ff",
+   "Costes y oficina técnica"
+  ],
+  "badges.1.lead": [
+   "f417c6ea",
+   "Controlar las cifras, encontrar ahorros"
+  ],
+  "badges.1.items.0": [
+   "04e64977",
+   "Ahorro de costes"
+  ],
+  "badges.1.items.1": [
+   "e3fe8f0d",
+   "Control presupuestario"
+  ],
+  "badges.1.items.2": [
+   "82264648",
+   "Licitación y presupuestos"
+  ],
+  "badges.1.items.3": [
+   "af10ebf6",
+   "Mediciones (BOQ)"
+  ],
+  "badges.1.items.4": [
+   "228e56e3",
+   "Análisis de precios unitarios"
+  ],
+  "badges.1.items.5": [
+   "ae67e7d1",
+   "Certificaciones de obra"
+  ],
+  "badges.1.items.6": [
+   "c8ec8923",
+   "Revisión de precios"
+  ],
+  "badges.1.items.7": [
+   "df90da00",
+   "Modificados y precios nuevos"
+  ],
+  "badges.1.items.8": [
+   "e2f2360c",
+   "Liquidación final"
+  ],
+  "badges.1.items.9": [
+   "f65aa5c2",
+   "Flujo de caja"
+  ],
+  "badges.1.items.10": [
+   "6eb04afc",
+   "Curva S"
+  ],
+  "badges.1.items.11": [
+   "5d23a4b6",
+   "Valor ganado (EVM)"
+  ],
+  "badges.1.items.12": [
+   "3e850865",
+   "Compras"
+  ],
+  "badges.2.group": [
+   "47091bf0",
+   "Contratos"
+  ],
+  "badges.2.lead": [
+   "beb79f02",
+   "Detectar el riesgo sobre el papel"
+  ],
+  "badges.2.items.0": [
+   "88af7a44",
+   "FIDIC"
+  ],
+  "badges.2.items.1": [
+   "112178a0",
+   "Subcontratos"
+  ],
+  "badges.2.items.2": [
+   "22a3e934",
+   "Reclamaciones (claims)"
+  ],
+  "badges.2.items.3": [
+   "3ff6411c",
+   "Gestión de cambios"
+  ],
+  "badges.2.items.4": [
+   "07e8c3da",
+   "Contratación pública"
+  ],
+  "badges.2.items.5": [
+   "812a4cd0",
+   "Criterios del Banco Mundial"
+  ],
+  "badges.3.group": [
+   "5b7f6e1e",
+   "Calidad y normas"
+  ],
+  "badges.3.lead": [
+   "ba868e82",
+   "Sin sorpresas en la entrega"
+  ],
+  "badges.3.items.0": [
+   "6f2244d8",
+   "QA/QC"
+  ],
+  "badges.3.items.1": [
+   "4947a9c1",
+   "PPI y planes de ensayo"
+  ],
+  "badges.3.items.2": [
+   "5d55a460",
+   "ISO 9001"
+  ],
+  "badges.3.items.3": [
+   "7243767b",
+   "LEED"
+  ],
+  "badges.3.items.4": [
+   "de539fb3",
+   "FEM / EN 15620"
+  ],
+  "badges.3.items.5": [
+   "f77f426e",
+   "Aprobación de materiales"
+  ],
+  "badges.3.items.6": [
+   "7b3e30c1",
+   "Control documental"
+  ],
+  "badges.3.items.7": [
+   "3e1ddc32",
+   "Documentación as-built"
+  ],
+  "badges.3.items.8": [
+   "8421f83e",
+   "Pruebas y puesta en marcha"
+  ],
+  "badges.4.group": [
+   "9abdb36e",
+   "Liderazgo y negocio"
+  ],
+  "badges.4.lead": [
+   "8d96aec9",
+   "Equipo, cliente y negociación"
+  ],
+  "badges.4.items.0": [
+   "7e911e2f",
+   "Liderazgo de equipos"
+  ],
+  "badges.4.items.1": [
+   "81b1b8d2",
+   "Negociación"
+  ],
+  "badges.4.items.2": [
+   "e376132b",
+   "Relación con el cliente"
+  ],
+  "badges.4.items.3": [
+   "9775cc96",
+   "Análisis financiero"
+  ],
+  "badges.4.items.4": [
+   "0179aae0",
+   "Presentación e informes"
+  ],
+  "badges.4.items.5": [
+   "cce87141",
+   "Equipos internacionales"
   ]
  },
  "countries": {

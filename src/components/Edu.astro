@@ -1,0 +1,72 @@
+---
+// Eğitim vitrini: geniş ekranda bölüm sabitlenir, kaydırdıkça okullar yatay olarak kayar (scripts/edu.ts).
+// Her okul: kampüs fotoğrafı, kurumsal renk, dönen madalyon içinde resmî amblem, derece ve durum halkası.
+// Dar ekranda ve hareket azaltma tercihinde paneller alt alta dizilir.
+import { cv, fmtMonth, NOW } from '../data/site';
+import { school, sx } from '../data/schools';
+import { loc, ui, type Lang } from '../i18n';
+const { lang = 'tr' } = Astro.props as { lang?: Lang };
+const tr = lang === 'tr';
+const B = import.meta.env.BASE_URL.replace(/\/$/, '');
+const m = (s: string) => { const [y, mm] = s.split('-').map(Number); return y * 12 + mm; };
+const prog = (a: string, b: string) => Math.round(Math.min(1, Math.max(0, (m(NOW) - m(a)) / (m(b) - m(a)))) * 100);
+// Kronolojik yolculuk: en eski okul önce
+const list = cv[lang].education.map((e: any, k: number) => ({ e, k })).sort((a: any, b: any) => a.e.start.localeCompare(b.e.start)).map(({ e, k }: any) => {
+  const s = (school(e.school) || school(cv.en.education[k].school))!;
+  const on = e.end > NOW;
+  return { e, s, on, p: on ? prog(e.start, e.end) : 100 };
+});
+const y0 = +list[0].e.start.slice(0, 4), y1 = +list[list.length - 1].e.end.slice(0, 4);
+const pos = (d: string) => ((m(d) - y0 * 12) / ((y1 - y0) * 12 + 12)) * 100;
+const nowPos = pos(NOW);
+const C = 2 * Math.PI * 46;
+const L = loc(lang,
+  { k: 'Akademik temel', h: 'Eğitim', sub: 'İki ülke, üç kampüs, tek hedef: sahayı ve maliyeti aynı masada yöneten mühendis.', done: 'Mezun', on: 'Devam ediyor', founded: 'Kuruluş', hint: 'Kaydırın', photo: 'Fotoğraf', today: 'Bugün' },
+  { k: 'Academic foundation', h: 'Education', sub: 'Three campuses, one goal: an engineer who runs the site and the cost sheet at the same table.', done: 'Graduated', on: 'Ongoing', founded: 'Founded', hint: 'Scroll', photo: 'Photo', today: 'Today' });
+---
+<section class="cv-sec edx-sec" id={tr ? 'egitim' : 'education'}>
+  <header class="sx-head rv"><p class="kicker">{L.k}</p><h2>{L.h}</h2></header>
+  <p class="edx-sub rv">{L.sub}</p>
+
+  <div class="edx" data-edx style={`--n:${list.length}`}>
+    <div class="edx-stick">
+      <div class="edx-track">
+        {list.map(({ e, s, on, p }, i) => (
+          <article class:list={['edx-p', on && 'on']} style={`--c1:${s.color};--c2:${s.color2};--i:${i}`} data-i={i}>
+            <div class="edx-bg" aria-hidden="true">
+              <img src={`${B}/gorseller/okullar/${s.photo}-1280.webp`} srcset={`${B}/gorseller/okullar/${s.photo}-800.webp 800w, ${B}/gorseller/okullar/${s.photo}-1280.webp 1280w`} sizes="(max-width: 900px) 100vw, 80vw" alt="" loading="lazy" decoding="async" style={`object-position:${s.pos || '50% 50%'}`} />
+            </div>
+            <span class="edx-no" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+            <div class="edx-in">
+              <div class="edx-med" aria-hidden="true">
+                <svg class="edx-orbit" viewBox="0 0 200 200"><defs><path id={`edx-c${i}`} d="M100 100m-86 0a86 86 0 1 1 172 0a86 86 0 1 1 -172 0" /></defs><text><textPath href={`#edx-c${i}`} textLength="536" lengthAdjust="spacing">{`${e.school.toLocaleUpperCase(lang === 'tr' ? 'tr' : 'en')} ✦ ${s.founded} ✦ `.repeat(2)}</textPath></text></svg>
+                <span class="edx-disc"><img src={`${B}/logos/okul/${s.logo}`} alt="" loading="lazy" decoding="async" /></span>
+                <i class="edx-dot"></i>
+              </div>
+              <div class="edx-txt">
+                <p class="edx-when"><span>{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</span><b class:list={['edx-st', on && 'live']}>{on ? L.on : L.done}</b></p>
+                <h3>{e.degree}</h3>
+                <p class="edx-school">{e.school}</p>
+                <p class="edx-city">{sx(s.city, lang)}</p>
+                <ul class="edx-facts">{(lang === 'tr' ? s.facts.tr : s.facts.en.map((f) => ui(lang, f))).map((f, k) => <li style={`--k:${k}`}>{f}</li>)}</ul>
+              </div>
+              <div class="edx-ring" aria-label={`${p}%`}>
+                <svg viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="46" /><circle class="fg" cx="55" cy="55" r="46" style={`--c:${C};--o:${C * (1 - p / 100)}`} /></svg>
+                <span>{on ? <><b>{p}</b><small>%</small></> : <svg class="edx-tick" viewBox="0 0 40 40"><path d="M10 21l7 7 14-15" /></svg>}</span>
+              </div>
+            </div>
+            <small class="edx-cr">{L.photo}: {sx(s.place, lang)} · {sx(s.credit, lang)}</small>
+          </article>
+        ))}
+      </div>
+      <div class="edx-hud" aria-hidden="true">
+        <div class="edx-line">
+          <i class="edx-fill"></i>
+          {list.map(({ e, s }, i) => <span class="edx-mk" style={`left:${pos(e.start)}%;--c1:${s.color2}`} data-i={i}><em>{e.start.slice(0, 4)}</em></span>)}
+          <span class="edx-now" style={`left:${nowPos}%`}><em>{L.today}</em></span>
+        </div>
+        <span class="edx-hint">{L.hint} <span class="ar">→</span></span>
+      </div>
+    </div>
+  </div>
+</section>

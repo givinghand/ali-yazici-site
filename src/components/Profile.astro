@@ -2,8 +2,10 @@
 import Certs from './Certs.astro';
 import Refs from './Refs.astro';
 import Icon from './Icon.astro';
+import Edu from './Edu.astro';
+import Skills from './Skills.astro';
 // Eğitim, sertifika, yetkinlik, dil ve diğer bölümler (TR/EN ortak): kart, halka ve bento düzeni
-import { cv, fmtMonth, NOW } from '../data/site';
+import { cv } from '../data/site';
 import { loc, type Lang } from '../i18n';
 const { lang = 'tr' } = Astro.props as { lang?: Lang };
 const t = cv[lang];
@@ -11,52 +13,17 @@ const tr = lang === 'tr';
 const L = loc(lang,
   { edu: 'Eğitim', eduK: 'Akademik temel', cert: 'Sertifikalar ve sınavlar', certK: 'Belgelenmiş yetkinlik', skills: 'Yetkinlikler', skK: 'Ne biliyorum', langs: 'Diller', langK: 'Konuştuğum diller', more: 'Üyelik, gönüllülük ve ödüller', moreK: 'Sahanın dışında', mem: 'Üyelikler', vol: 'Gönüllülük', hon: 'Ödüller', refs: 'Referanslar', refK: 'Birlikte çalıştıklarım', ongoing: 'devam ediyor', done: 'tamamlandı', items: 'başlık' },
   { edu: 'Education', eduK: 'Academic foundation', cert: 'Certifications & exams', certK: 'Proven skills', skills: 'Skills', skK: 'What I know', langs: 'Languages', langK: 'What I speak', more: 'Memberships, volunteering & honors', moreK: 'Beyond the site', mem: 'Memberships', vol: 'Volunteering', hon: 'Honors', refs: 'References', refK: 'People I worked with', ongoing: 'in progress', done: 'completed', items: 'items' });
-const prog = (a: string, b: string) => {
-  const m = (s: string) => { const [y, mm] = s.split('-').map(Number); return y * 12 + mm; };
-  return Math.round(Math.min(1, Math.max(0, (m(NOW) - m(a)) / (m(b) - m(a)))) * 100);
-};
-const skIco = ['hardhat', 'doc', 'check', 'code'];
 const codes: Record<string, string> = { Türkçe: 'TR', Turkish: 'TR', İngilizce: 'EN', English: 'EN', İspanyolca: 'ES', Spanish: 'ES', Arapça: 'AR', Arabic: 'AR', Almanca: 'DE', German: 'DE' };
 const C = 2 * Math.PI * 44;
 ---
-<section class="cv-sec" id={tr ? 'egitim' : 'education'}>
-  <header class="sx-head rv"><p class="kicker">{L.eduK}</p><h2>{L.edu}</h2></header>
-  <div class="edu">
-    {t.education.map((e: any, i: number) => {
-      const on = e.end > NOW, p = on ? prog(e.start, e.end) : 100;
-      return (
-        <article class:list={['edu-c rv', on && 'on']} style={`--rd:${i * 0.1}s`}>
-          <div class="edu-top">
-            <Icon name="cap" />
-            <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" /><circle class="fg" cx="50" cy="50" r="44" style={`--c:${C};--o:${C * (1 - p / 100)}`} /></svg>
-            <span class="edu-p"><b class="count" data-to={p}>{p}</b>%</span>
-          </div>
-          <p class="edu-when">{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)} · {on ? L.ongoing : L.done}</p>
-          <h3>{e.degree}</h3>
-          <p class="edu-s">{e.school}</p>
-        </article>
-      );
-    })}
-  </div>
-</section>
+<Edu lang={lang} />
 
 <section class="cv-sec" id={tr ? 'sertifikalar' : 'certifications'}>
   <header class="sx-head rv"><p class="kicker">{L.certK}</p><h2>{L.cert}</h2></header>
   <div style="margin-top:24px"><Certs items={t.certifications} lang={lang} en={cv.en.certifications} /></div>
 </section>
 
-<section class="cv-sec" id={tr ? 'yetkinlikler' : 'skills'}>
-  <header class="sx-head rv"><p class="kicker">{L.skK}</p><h2>{L.skills}</h2></header>
-  <div class="bento sk">
-    {t.skills.map((g: any, i: number) => (
-      <article class:list={['bento-c rv', i === 3 && 'wide']} style={`--rd:${i * 0.08}s`}>
-        <div class="bento-h"><Icon name={skIco[i] || 'doc'} /><span class="bento-n"><b class="count" data-to={g.items.length}>{g.items.length}</b> {L.items}</span></div>
-        <h3>{g.group}</h3>
-        <ul class="chips pop">{g.items.map((s: string, k: number) => <li style={`--k:${k}`}>{s}</li>)}</ul>
-      </article>
-    ))}
-  </div>
-</section>
+<Skills lang={lang} />
 
 <section class="cv-sec" id={tr ? 'diller' : 'languages'}>
   <header class="sx-head rv"><p class="kicker">{L.langK}</p><h2>{L.langs}</h2></header>
@@ -78,7 +45,7 @@ const C = 2 * Math.PI * 44;
   <div class="bento three">
     {([[L.mem, 'users', t.memberships], [L.vol, 'heart', t.volunteering], [L.hon, 'trophy', t.honors]] as [string, string, string[]][]).map(([h, ic, list], i) => (
       <article class="bento-c rv" style={`--rd:${i * 0.08}s`}>
-        <div class="bento-h"><Icon name={ic} /><span class="bento-n"><b class="count" data-to={list.length}>{list.length}</b></span></div>
+        <div class="bento-h"><Icon name={ic} /></div>
         <h3>{h}</h3>
         <ul class="bento-l">{list.map((m: string, k: number) => { const [a, ...b] = m.split(' — '); return <li style={`--k:${k}`}><b>{a}</b>{b.length > 0 && <span>{b.join(' — ')}</span>}</li>; })}</ul>
       </article>

@@ -191,7 +191,30 @@
   "04 · stacker cranes": "04 · transtockeurs",
   "05 · conveyors": "05 · convoyeurs",
   "06 · commissioning · live": "06 · mise en service · en marche",
-  "{n} pallets stored · {m} slots": "{n} palettes stockées · {m} emplacements"
+  "{n} pallets stored · {m} slots": "{n} palettes stockées · {m} emplacements",
+  "Business and finance lens on engineering": "Regard gestion et finance sur l’ingénierie",
+  "Central library": "Bibliothèque centrale",
+  "College Park, Maryland, USA": "College Park, Maryland, États-Unis",
+  "Completed while working full time": "Obtenu en travaillant à temps plein",
+  "English-taught program": "Programme enseigné en anglais",
+  "Eskişehir, Türkiye": "Eskişehir, Turquie",
+  "Founded": "Fondée",
+  "Graduate · construction management": "Master · management de la construction",
+  "Graduated": "Diplômé",
+  "Istanbul, Türkiye": "Istanbul, Turquie",
+  "McKeldin Mall": "McKeldin Mall",
+  "One of the world’s oldest technical universities": "L’une des plus anciennes universités techniques du monde",
+  "Photo": "Photo",
+  "Scroll": "Faites défiler",
+  "Since 1773": "Depuis 1773",
+  "Since 1856": "Depuis 1856",
+  "Since 1958": "Depuis 1958",
+  "Taşkışla building": "Bâtiment Taşkışla",
+  "Three campuses, one goal: an engineer who runs the site and the cost sheet at the same table.": "Trois campus, un objectif : un ingénieur qui pilote le chantier et les coûts à la même table.",
+  "Washington, D.C. area": "Région de Washington, D.C.",
+  "Wikimedia Commons (public domain)": "Wikimedia Commons (domaine public)",
+  "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
+  "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)"
  },
  "cv": {
   "title": [
@@ -1089,6 +1112,230 @@
   "experience.3.kpis.3.1": [
    "f932ebb8",
    "avec BIM + Procore + ERP"
+  ],
+  "software_lead": [
+   "55aa5f58",
+   "Les outils ouverts chaque jour"
+  ],
+  "badges.0.group": [
+   "530d2996",
+   "Gestion de projet et de chantier"
+  ],
+  "badges.0.lead": [
+   "4dfd14de",
+   "Travaux, planning et équipes sur site"
+  ],
+  "badges.0.items.0": [
+   "3b289541",
+   "Conduite de chantier"
+  ],
+  "badges.0.items.1": [
+   "8a9511ed",
+   "Gestion des sous-traitants"
+  ],
+  "badges.0.items.2": [
+   "d53eb5df",
+   "Planification"
+  ],
+  "badges.0.items.3": [
+   "c58c5c9e",
+   "Chemin critique (CPM)"
+  ],
+  "badges.0.items.4": [
+   "9a71ce6d",
+   "Logistique de chantier"
+  ],
+  "badges.0.items.5": [
+   "b8d66158",
+   "Reporting hebdomadaire"
+  ],
+  "badges.0.items.6": [
+   "aa457dfc",
+   "Analyse des risques"
+  ],
+  "badges.0.items.7": [
+   "d479d70d",
+   "Analyse de la valeur"
+  ],
+  "badges.0.items.8": [
+   "88a159e1",
+   "Rayonnage d’entrepôt"
+  ],
+  "badges.0.items.9": [
+   "85558e3e",
+   "Installation ASRS"
+  ],
+  "badges.0.items.10": [
+   "d23c12e6",
+   "Coordination des parties prenantes"
+  ],
+  "badges.1.group": [
+   "0c9420ff",
+   "Coûts et bureau technique"
+  ],
+  "badges.1.lead": [
+   "f417c6ea",
+   "Tenir les chiffres, trouver les économies"
+  ],
+  "badges.1.items.0": [
+   "04e64977",
+   "Économies de coûts"
+  ],
+  "badges.1.items.1": [
+   "e3fe8f0d",
+   "Maîtrise budgétaire"
+  ],
+  "badges.1.items.2": [
+   "82264648",
+   "Appels d’offres et chiffrage"
+  ],
+  "badges.1.items.3": [
+   "af10ebf6",
+   "Métré (DQE)"
+  ],
+  "badges.1.items.4": [
+   "228e56e3",
+   "Analyse des prix unitaires"
+  ],
+  "badges.1.items.5": [
+   "ae67e7d1",
+   "Situations de travaux"
+  ],
+  "badges.1.items.6": [
+   "c8ec8923",
+   "Révision des prix"
+  ],
+  "badges.1.items.7": [
+   "df90da00",
+   "Avenants et prix nouveaux"
+  ],
+  "badges.1.items.8": [
+   "e2f2360c",
+   "Décompte général"
+  ],
+  "badges.1.items.9": [
+   "f65aa5c2",
+   "Trésorerie"
+  ],
+  "badges.1.items.10": [
+   "6eb04afc",
+   "Courbe en S"
+  ],
+  "badges.1.items.11": [
+   "5d23a4b6",
+   "Valeur acquise (EVM)"
+  ],
+  "badges.1.items.12": [
+   "3e850865",
+   "Achats"
+  ],
+  "badges.2.group": [
+   "47091bf0",
+   "Contrats"
+  ],
+  "badges.2.lead": [
+   "beb79f02",
+   "Repérer le risque sur le papier"
+  ],
+  "badges.2.items.0": [
+   "88af7a44",
+   "FIDIC"
+  ],
+  "badges.2.items.1": [
+   "112178a0",
+   "Contrats de sous-traitance"
+  ],
+  "badges.2.items.2": [
+   "22a3e934",
+   "Réclamations (claims)"
+  ],
+  "badges.2.items.3": [
+   "3ff6411c",
+   "Gestion des modifications"
+  ],
+  "badges.2.items.4": [
+   "07e8c3da",
+   "Droit des marchés publics"
+  ],
+  "badges.2.items.5": [
+   "812a4cd0",
+   "Critères de la Banque mondiale"
+  ],
+  "badges.3.group": [
+   "5b7f6e1e",
+   "Qualité et normes"
+  ],
+  "badges.3.lead": [
+   "ba868e82",
+   "Aucune surprise à la réception"
+  ],
+  "badges.3.items.0": [
+   "6f2244d8",
+   "QA/QC"
+  ],
+  "badges.3.items.1": [
+   "4947a9c1",
+   "PPI et plans d’essais"
+  ],
+  "badges.3.items.2": [
+   "5d55a460",
+   "ISO 9001"
+  ],
+  "badges.3.items.3": [
+   "7243767b",
+   "LEED"
+  ],
+  "badges.3.items.4": [
+   "de539fb3",
+   "FEM / EN 15620"
+  ],
+  "badges.3.items.5": [
+   "f77f426e",
+   "Validation des matériaux"
+  ],
+  "badges.3.items.6": [
+   "7b3e30c1",
+   "Gestion documentaire"
+  ],
+  "badges.3.items.7": [
+   "3e1ddc32",
+   "Dossiers de récolement"
+  ],
+  "badges.3.items.8": [
+   "8421f83e",
+   "Essais et mise en service"
+  ],
+  "badges.4.group": [
+   "9abdb36e",
+   "Leadership et business"
+  ],
+  "badges.4.lead": [
+   "8d96aec9",
+   "Équipe, client et négociation"
+  ],
+  "badges.4.items.0": [
+   "7e911e2f",
+   "Management d’équipe"
+  ],
+  "badges.4.items.1": [
+   "81b1b8d2",
+   "Négociation"
+  ],
+  "badges.4.items.2": [
+   "e376132b",
+   "Relation client"
+  ],
+  "badges.4.items.3": [
+   "9775cc96",
+   "Analyse financière"
+  ],
+  "badges.4.items.4": [
+   "0179aae0",
+   "Présentation et reporting"
+  ],
+  "badges.4.items.5": [
+   "cce87141",
+   "Équipes internationales"
   ]
  },
  "countries": {

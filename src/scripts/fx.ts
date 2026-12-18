@@ -231,7 +231,7 @@ export function spotlight(): Clean {
     offs.push(() => b.removeEventListener('pointermove', mv));
   });
   // Kartlarda imleci izleyen ışık
-  document.querySelectorAll<HTMLElement>('.tl-card, .bento-c, .edu-c, .lang-rings li, .ref-in, .tool, .disc article, #yazilar .post, #posts .post, .rel-grid .post, .ptoc, .cs-ref, .empty').forEach((c) => {
+  document.querySelectorAll<HTMLElement>('.tl-card, .bento-c, .edu-c, .lang-rings li, .tool, .disc article, #yazilar .post, #posts .post, .rel-grid .post, .ptoc, .cs-ref, .empty').forEach((c) => {
     c.classList.add('glow');
     const mv = (e: PointerEvent) => { const r = c.getBoundingClientRect(); c.style.setProperty('--gx', `${e.clientX - r.left}px`); c.style.setProperty('--gy', `${e.clientY - r.top}px`); };
     c.addEventListener('pointermove', mv);

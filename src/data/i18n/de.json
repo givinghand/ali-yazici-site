@@ -191,7 +191,30 @@
   "04 · stacker cranes": "04 · Regalbediengeräte",
   "05 · conveyors": "05 · Fördertechnik",
   "06 · commissioning · live": "06 · Inbetriebnahme · läuft",
-  "{n} pallets stored · {m} slots": "{n} Paletten eingelagert · {m} Fächer"
+  "{n} pallets stored · {m} slots": "{n} Paletten eingelagert · {m} Fächer",
+  "Business and finance lens on engineering": "Betriebswirtschaftlicher Blick auf das Bauwesen",
+  "Central library": "Zentralbibliothek",
+  "College Park, Maryland, USA": "College Park, Maryland, USA",
+  "Completed while working full time": "Berufsbegleitend abgeschlossen",
+  "English-taught program": "Englischsprachiger Studiengang",
+  "Eskişehir, Türkiye": "Eskişehir, Türkei",
+  "Founded": "Gegründet",
+  "Graduate · construction management": "Master · Baumanagement",
+  "Graduated": "Abgeschlossen",
+  "Istanbul, Türkiye": "Istanbul, Türkei",
+  "McKeldin Mall": "McKeldin Mall",
+  "One of the world’s oldest technical universities": "Eine der ältesten technischen Universitäten der Welt",
+  "Photo": "Foto",
+  "Scroll": "Scrollen",
+  "Since 1773": "Seit 1773",
+  "Since 1856": "Seit 1856",
+  "Since 1958": "Seit 1958",
+  "Taşkışla building": "Taşkışla-Gebäude",
+  "Three campuses, one goal: an engineer who runs the site and the cost sheet at the same table.": "Drei Campus, ein Ziel: ein Ingenieur, der Baustelle und Kosten am selben Tisch führt.",
+  "Washington, D.C. area": "Großraum Washington, D.C.",
+  "Wikimedia Commons (public domain)": "Wikimedia Commons (gemeinfrei)",
+  "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
+  "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)"
  },
  "cv": {
   "title": [
@@ -1089,6 +1112,230 @@
   "experience.3.kpis.3.1": [
    "f932ebb8",
    "mit BIM + Procore + ERP"
+  ],
+  "software_lead": [
+   "55aa5f58",
+   "Werkzeuge, die täglich offen sind"
+  ],
+  "badges.0.group": [
+   "530d2996",
+   "Projekt- und Baustellenmanagement"
+  ],
+  "badges.0.lead": [
+   "4dfd14de",
+   "Arbeit, Termine und Teams vor Ort"
+  ],
+  "badges.0.items.0": [
+   "3b289541",
+   "Bauleitung"
+  ],
+  "badges.0.items.1": [
+   "8a9511ed",
+   "Nachunternehmersteuerung"
+  ],
+  "badges.0.items.2": [
+   "d53eb5df",
+   "Terminplanung"
+  ],
+  "badges.0.items.3": [
+   "c58c5c9e",
+   "Kritischer Pfad (CPM)"
+  ],
+  "badges.0.items.4": [
+   "9a71ce6d",
+   "Baustellenlogistik"
+  ],
+  "badges.0.items.5": [
+   "b8d66158",
+   "Wochenberichte"
+  ],
+  "badges.0.items.6": [
+   "aa457dfc",
+   "Risikoanalyse"
+  ],
+  "badges.0.items.7": [
+   "d479d70d",
+   "Value Engineering"
+  ],
+  "badges.0.items.8": [
+   "88a159e1",
+   "Lagerregalsysteme"
+  ],
+  "badges.0.items.9": [
+   "85558e3e",
+   "AKL-Montage (ASRS)"
+  ],
+  "badges.0.items.10": [
+   "d23c12e6",
+   "Stakeholder-Koordination"
+  ],
+  "badges.1.group": [
+   "0c9420ff",
+   "Kosten und technisches Büro"
+  ],
+  "badges.1.lead": [
+   "f417c6ea",
+   "Zahlen im Griff, Einsparungen im Blick"
+  ],
+  "badges.1.items.0": [
+   "04e64977",
+   "Kosteneinsparung"
+  ],
+  "badges.1.items.1": [
+   "e3fe8f0d",
+   "Budgetkontrolle"
+  ],
+  "badges.1.items.2": [
+   "82264648",
+   "Ausschreibung & Kalkulation"
+  ],
+  "badges.1.items.3": [
+   "af10ebf6",
+   "Mengenermittlung (LV)"
+  ],
+  "badges.1.items.4": [
+   "228e56e3",
+   "Einheitspreisanalyse"
+  ],
+  "badges.1.items.5": [
+   "ae67e7d1",
+   "Abschlagsrechnungen"
+  ],
+  "badges.1.items.6": [
+   "c8ec8923",
+   "Preisgleitung"
+  ],
+  "badges.1.items.7": [
+   "df90da00",
+   "Nachträge & neue Preise"
+  ],
+  "badges.1.items.8": [
+   "e2f2360c",
+   "Schlussrechnung"
+  ],
+  "badges.1.items.9": [
+   "f65aa5c2",
+   "Cashflow"
+  ],
+  "badges.1.items.10": [
+   "6eb04afc",
+   "S-Kurve"
+  ],
+  "badges.1.items.11": [
+   "5d23a4b6",
+   "Earned Value (EVM)"
+  ],
+  "badges.1.items.12": [
+   "3e850865",
+   "Einkauf"
+  ],
+  "badges.2.group": [
+   "47091bf0",
+   "Verträge"
+  ],
+  "badges.2.lead": [
+   "beb79f02",
+   "Risiken auf dem Papier erkennen"
+  ],
+  "badges.2.items.0": [
+   "88af7a44",
+   "FIDIC"
+  ],
+  "badges.2.items.1": [
+   "112178a0",
+   "Nachunternehmerverträge"
+  ],
+  "badges.2.items.2": [
+   "22a3e934",
+   "Claims (Nachforderungen)"
+  ],
+  "badges.2.items.3": [
+   "3ff6411c",
+   "Änderungsmanagement"
+  ],
+  "badges.2.items.4": [
+   "07e8c3da",
+   "Vergaberecht"
+  ],
+  "badges.2.items.5": [
+   "812a4cd0",
+   "Weltbank-Kriterien"
+  ],
+  "badges.3.group": [
+   "5b7f6e1e",
+   "Qualität und Normen"
+  ],
+  "badges.3.lead": [
+   "ba868e82",
+   "Keine Überraschungen bei der Übergabe"
+  ],
+  "badges.3.items.0": [
+   "6f2244d8",
+   "QA/QC"
+  ],
+  "badges.3.items.1": [
+   "4947a9c1",
+   "Prüfpläne (ITP)"
+  ],
+  "badges.3.items.2": [
+   "5d55a460",
+   "ISO 9001"
+  ],
+  "badges.3.items.3": [
+   "7243767b",
+   "LEED"
+  ],
+  "badges.3.items.4": [
+   "de539fb3",
+   "FEM / EN 15620"
+  ],
+  "badges.3.items.5": [
+   "f77f426e",
+   "Materialfreigaben"
+  ],
+  "badges.3.items.6": [
+   "7b3e30c1",
+   "Dokumentenlenkung"
+  ],
+  "badges.3.items.7": [
+   "3e1ddc32",
+   "Bestandsunterlagen"
+  ],
+  "badges.3.items.8": [
+   "8421f83e",
+   "Prüfung & Inbetriebnahme"
+  ],
+  "badges.4.group": [
+   "9abdb36e",
+   "Führung und Business"
+  ],
+  "badges.4.lead": [
+   "8d96aec9",
+   "Team, Kunde und Verhandlungstisch"
+  ],
+  "badges.4.items.0": [
+   "7e911e2f",
+   "Teamführung"
+  ],
+  "badges.4.items.1": [
+   "81b1b8d2",
+   "Verhandlung"
+  ],
+  "badges.4.items.2": [
+   "e376132b",
+   "Kundenbeziehungen"
+  ],
+  "badges.4.items.3": [
+   "9775cc96",
+   "Finanzanalyse"
+  ],
+  "badges.4.items.4": [
+   "0179aae0",
+   "Präsentation & Reporting"
+  ],
+  "badges.4.items.5": [
+   "cce87141",
+   "Internationale Teams"
   ]
  },
  "countries": {

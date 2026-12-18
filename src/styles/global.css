@@ -616,7 +616,7 @@ main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background
 .seal { width: 44px; height: 44px; fill: color-mix(in srgb, var(--acc) 14%, transparent); stroke: var(--acc-ink); stroke-width: 1.6; stroke-linejoin: round; transition: transform 1s var(--ease) }
 .seal .tick { fill: none; stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: 30; stroke-dashoffset: 30; transition: stroke-dashoffset .8s .3s var(--ease) }
 .cc:not(.pre) .seal .tick { stroke-dashoffset: 0 }
-.cc:hover .seal { transform: rotate(72deg) scale(1.06) }
+@media (hover: hover) { .cc:hover .seal { transform: rotate(360deg) scale(1.08) } }
 .ct { font: 600 11.5px var(--mono); letter-spacing: .04em; text-transform: uppercase; padding: 4px 9px; border-radius: 999px; background: var(--paper-2); color: var(--ink-2); border: 1px solid var(--rule) }
 .cc h3 { font-size: 20px; line-height: 1.15; font-stretch: 105% }
 .cc p { color: var(--ink-2); font-size: 14px; line-height: 1.45 }

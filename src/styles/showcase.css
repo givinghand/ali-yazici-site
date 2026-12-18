@@ -146,36 +146,8 @@
   .lang-rings li > span { font-size: 13px; align-self: start }
 }
 
-/* ── Referanslar: dönen ışıklı kenarlık ────────────────── */
-.refs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px }
-.ref-c { position: relative; border-radius: 26px; padding: 1.6px; background: conic-gradient(from var(--ang), var(--acc), transparent 25%, transparent 45%, var(--num) 55%, transparent 70%, var(--acc)); animation: ref-spin 7s linear infinite; transition: opacity 1s var(--ease), transform .6s var(--ease); transition-delay: var(--rd, 0s) }
-.ref-c:nth-child(2) { animation-delay: -2.3s } .ref-c:nth-child(3) { animation-delay: -4.6s }
-.ref-c:hover { transform: translateY(-4px) }
+/* ── Referanslar: profile.css ─────────────────────────── */
 @keyframes ref-spin { to { --ang: 360deg } }
-.ref-in { position: relative; overflow: hidden; height: 100%; border-radius: 24.4px; background: var(--paper-2); padding: 0 26px 26px; display: grid; justify-items: start; align-content: start; gap: 6px }
-.ref-ban { position: relative; width: calc(100% + 52px); margin: 0 -26px; height: 118px; overflow: hidden; background-color: #0e2c4a }
-.ref-ban > img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(.85) contrast(1.05); opacity: .55; transition: filter .6s var(--ease), opacity .6s, transform 1.2s var(--ease) }
-.ref-ban::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14, 44, 74, .15), rgba(14, 44, 74, .65)) }
-.ref-c:hover .ref-ban > img { filter: none; opacity: .9; transform: scale(1.05) }
-.ref-lg { position: absolute; right: 16px; top: 16px; z-index: 1; display: grid; place-items: center; height: 40px; min-width: 40px; padding: 5px 10px; border-radius: 10px; background: #fff; box-shadow: 0 6px 16px -10px rgba(0, 0, 0, .5) }
-.ref-lg img { height: 28px; width: auto; max-width: 110px; object-fit: contain }
-.ref-lg b { font: 800 15px/1 var(--display); letter-spacing: .02em; color: #0e2c4a }
-.ref-av { position: relative; z-index: 1; width: 66px; height: 66px; margin: -33px 0 10px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 20px; color: #fff; background: linear-gradient(135deg, var(--acc), #0e2c4a); box-shadow: 0 0 0 4px var(--paper-2) }
-.ref-av i { position: absolute; inset: -7px; border-radius: 50%; border: 1.5px dashed var(--acc); animation: ic-rot 14s linear infinite }
-.ref-in h3 { font-size: 20px; line-height: 1.2 }
-.ref-t { color: var(--ink-2); font-size: 14.5px; line-height: 1.45 }
-.ref-o { margin-top: 6px; font: 600 12.5px var(--mono); color: var(--acc-ink); text-transform: uppercase; letter-spacing: .04em }
-.ref-ctx { width: 100%; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--rule); display: grid; gap: 3px }
-.ref-ctx small { font: 500 11.5px var(--mono); color: var(--ink-2); text-transform: uppercase; letter-spacing: .05em }
-.ref-ctx span { font-size: 14px; font-weight: 600; line-height: 1.4 }
-.ref-ctx .ref-p { font-weight: 400; color: var(--ink-2) }
-.ref-a { margin-top: 10px; font-size: 14px; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px }
-.ref-a:hover { color: var(--acc-ink) }
-@media (max-width: 860px) {
-  .refs { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(84%, 340px); overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 14px; margin: 0 calc(var(--gut) * -1); padding-inline: var(--gut); scroll-padding-inline: var(--gut); scrollbar-width: none }
-  .refs::-webkit-scrollbar { display: none }
-  .ref-c { scroll-snap-align: start }
-}
 
 /* ── Özet: kaydırdıkça kelime kelime aydınlanır ────────── */
 .scrub .w { opacity: .2; transition: opacity .35s ease, color .35s }
@@ -188,7 +160,7 @@
 .tool:hover svg.ico { transform: rotate(-6deg) scale(1.06); stroke: var(--acc) }
 
 @media (prefers-reduced-motion: reduce) {
-  .sx-head h2, .ref-c, .ref-av i { animation: none }
+  .sx-head h2 { animation: none }
   .scrub .w { opacity: 1 }
   .tl-more li { animation: none }
 }

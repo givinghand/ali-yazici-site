@@ -22,8 +22,8 @@ const abs = (p: string) => new URL(B + p, Astro.site).href;
 const path = Astro.url.pathname.slice(import.meta.env.BASE_URL.replace(/\/$/, '').length).replace(/\/$/, '') || '/';
 // Menü: iki dilde aynı yapı
 const links = lang === 'tr'
-  ? [['/#ozet', 'Profil', '/'], ['/#projeler', 'Projeler', '/projeler'], ['/araclar', 'Araçlar', '/araclar'], ['/yazilar', 'Yazılar', '/yazilar'], ['/yayinlar', 'Yayınlar', '/yayinlar']]
-  : [['/en#summary', 'Profile', '/en'], ['/en#projects', 'Projects', '/en/projects'], ['/en/tools', 'Tools', '/en/tools'], ['/en/posts', 'Posts', '/en/posts'], ['/en/publications', 'Publications', '/en/publications']];
+  ? [['/#ozet', 'Profil', '/'], ['/araclar', 'Araçlar', '/araclar'], ['/yazilar', 'Yazılar', '/yazilar'], ['/yayinlar', 'Yayınlar', '/yayinlar']]
+  : [['/en#summary', 'Profile', '/en'], ['/en/tools', 'Tools', '/en/tools'], ['/en/posts', 'Posts', '/en/posts'], ['/en/publications', 'Publications', '/en/publications']];
 const cur = (k: string) => (k === '/' || k === '/en' ? path === k : path === k || path.startsWith(k + '/'));
 const altHref = alt || altOf(path, lang);
 const year = new Date().getFullYear();

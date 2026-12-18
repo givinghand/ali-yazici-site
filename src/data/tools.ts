@@ -1,3 +1,4 @@
+import { tt, ui, type Lang } from '../i18n';
 // Araçlar kataloğu (TR/EN aynı içerik). Yeni bir motor eklemek için:
 // 1) src/components/<Ad>.astro bileşenini ve TR/EN sayfalarını oluşturun (bkz. src/i18n.ts sayfa eşleri)
 // 2) Buraya bir kayıt ekleyin, status: 'live' yapın.
@@ -23,5 +24,10 @@ export const tools: Tool[] = [
     tr: { name: 'İhale teklif analizi', text: 'Taşeron tekliflerini kalem bazında karşılaştırma, risk payı ve kâr senaryoları.', tags: ['İhale'] },
     en: { name: 'Tender bid analysis', text: 'Item-by-item comparison of subcontractor bids, risk allowance and margin scenarios.', tags: ['Tender'] } },
 ];
-export const toolStatus = (s: Tool['status'], lang: 'tr' | 'en') =>
-  s === 'beta' ? (lang === 'tr' ? 'Beta · kullanılabilir' : 'Beta · available') : s === 'live' ? (lang === 'tr' ? 'Yayında' : 'Live') : (lang === 'tr' ? 'Geliştiriliyor' : 'In development');
+export const toolStatus = (s: Tool['status'], lang: Lang) => {
+  const T = tt(lang);
+  return s === 'beta' ? T('Beta · kullanılabilir', 'Beta · available') : s === 'live' ? T('Yayında', 'Live') : T('Geliştiriliyor', 'In development');
+};
+// Aracın seçili dildeki adı ve açıklaması (ek dillerde İngilizce kayıt çevrilir)
+export const toolText = (x: Tool, lang: Lang) =>
+  lang === 'tr' ? x.tr : { name: ui(lang, x.en.name), text: ui(lang, x.en.text), tags: x.en.tags.map((g) => ui(lang, g)) };

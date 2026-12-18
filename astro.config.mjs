@@ -19,7 +19,16 @@ export default defineConfig({
   site: SITE,
   base: BASE,
   trailingSlash: 'ignore',
-  integrations: [sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)) })],
+  integrations: [{
+    // Ek dillerde (DE/FR/ES/AR/RU) eksik ya da eskimiş çevirileri derleme sonunda listeler (I18N_REPORT=1 ile tamamı)
+    name: 'i18n-report',
+    hooks: { 'astro:build:done': () => {
+      const m = [...(globalThis.__i18nMiss || [])];
+      if (!m.length) return console.log('i18n: tüm çeviriler tam');
+      console.warn(`i18n: ${m.length} eksik/eskimiş çeviri (İngilizce gösteriliyor)`);
+      if (process.env.I18N_REPORT) fs.writeFileSync('i18n-eksik.txt', m.sort().join('\n') + '\n');
+    } },
+  }, sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)) })],
   vite: { define: { 'import.meta.env.PUBLIC_GOATCOUNTER': JSON.stringify(GC) } },
   markdown: { shikiConfig: { theme: 'github-dark-dimmed' } },
   security: {

@@ -11,8 +11,8 @@ import Profile from './Profile.astro';
 import Icon from './Icon.astro';
 import { getCollection } from 'astro:content';
 import { cv, fmtDate } from '../data/site';
-import { tools, toolStatus } from '../data/tools';
-import { tt, href, catName, type Lang } from '../i18n';
+import { tools, toolStatus, toolText } from '../data/tools';
+import { tt, ui, href, catName, cvPdf as pdfOf, type Lang } from '../i18n';
 import PostCover from './PostCover.astro';
 import { enSlug } from '../data/enslugs';
 interface Props { lang?: Lang }
@@ -25,26 +25,26 @@ const posts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.i
 const pubs = (await getCollection('yayinlar', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
 const icons = ['cost', 'portfolio', 'doc', 'users'];
 const scale = t.metrics.find((m: any) => m.auto === 'budget');
-const scaleTxt = tr ? String(scale.value).replace('.', ',') : String(scale.value);
-const big = tr ? ['700K €', `${scaleTxt} mlr €`, 'AB + Afrika', '84'] : ['€700K', `€${scaleTxt}B`, 'EU + Africa', '84'];
+const scaleTxt = /^(tr|de|fr|es|ru)$/.test(lang) ? String(scale.value).replace('.', ',') : String(scale.value);
+const big = [T('700K €', '€700K'), T('{n} mlr €', '€{n}B').replace('{n}', scaleTxt), T('AB + Afrika', 'EU + Africa'), '84'];
 const skills = t.skills.flatMap((g: any) => g.items);
 const sectors = tr
   ? ['Yüksek katlı konut', 'Otomatik depo (ASRS)', 'Altyapı', 'Endüstriyel tesis', 'Hakediş', 'Fiyat farkı', 'Nakit akışı', 'Primavera P6', 'Keşif ve metraj', 'Değer mühendisliği', 'Kalite kontrol']
-  : ['High-rise housing', 'Automated warehouse (ASRS)', 'Infrastructure', 'Industrial facility', 'Progress payments', 'Price escalation', 'Cash flow', 'Primavera P6', 'Estimating and take-off', 'Value engineering', 'Quality control'];
+  : ['High-rise housing', 'Automated warehouse (ASRS)', 'Infrastructure', 'Industrial facility', 'Progress payments', 'Price escalation', 'Cash flow', 'Primavera P6', 'Estimating and take-off', 'Value engineering', 'Quality control'].map((x) => ui(lang, x));
 const id = tr
   ? { ozet: 'ozet', yak: 'yaklasim', pro: 'projeler', fir: 'firmalar', edu: 'egitim', cert: 'sertifikalar', sk: 'yetkinlikler', more: 'diger', ref: 'referanslar', tools: 'araclar', posts: 'yazilar', contact: 'contact' }
   : { ozet: 'summary', yak: 'approach', pro: 'projects', fir: 'companies', edu: 'education', cert: 'certifications', sk: 'skills', more: 'more', ref: 'references', tools: 'tools', posts: 'posts', contact: 'contact' };
 const toc: [string, string][] = [
   [id.ozet, T('Özet', 'Summary')], [id.yak, T('Yaklaşım', 'Approach')], [id.pro, T('Projeler', 'Projects')], [id.fir, T('Firmalar', 'Companies')],
-  [id.edu, T('Eğitim', 'Education')], [id.cert, T('Sertifikalar', 'Certifications')], [id.sk, T('Yetkinlikler', 'Skills')], [T('diller', 'languages'), T('Diller', 'Languages')],
+  [id.edu, T('Eğitim', 'Education')], [id.cert, T('Sertifikalar', 'Certifications')], [id.sk, T('Yetkinlikler', 'Skills')], [tr ? 'diller' : 'languages', T('Diller', 'Languages')],
   [id.more, T('Üyelik ve gönüllülük', 'Memberships and volunteering')], [id.ref, T('Referanslar', 'References')], [id.tools, T('Araçlar', 'Tools')], [id.posts, T('Yazılar', 'Posts')], [id.contact, T('İletişim', 'Contact')],
 ];
-const cvPdf = tr ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf';
+const cvPdf = pdfOf(lang);
 ---
-<Base lang={lang} darkTop title={tr ? undefined : undefined}>
+<Base lang={lang} darkTop>
   <!-- Kahraman: pafta üzerinde kurulan otomatik depo -->
   <section class="hero bp bp-grid" data-nav-dark>
-    <canvas id="hero-cv" aria-label={T('Raflar, stacker crane ve konveyörlerle sıfırdan kurulup çalışan otomatik depo çizimi', 'Drawing of an automated warehouse assembled from scratch with racks, a stacker crane and conveyors, then running')} role="img"></canvas>
+    <canvas id="hero-cv" data-phases={JSON.stringify([T('01 · zemin ve raylar', '01 · floor slab & rails'), T('02 · raf dikmeleri', '02 · rack uprights'), T('03 · kirişler ve seviyeler', '03 · beams & levels'), T('04 · stacker crane', '04 · stacker cranes'), T('05 · konveyörler', '05 · conveyors'), T('06 · devreye alma · çalışıyor', '06 · commissioning · live')])} data-stock={T('{n} palet stoklandı · {m} göz', '{n} pallets stored · {m} slots')} aria-label={T('Raflar, stacker crane ve konveyörlerle sıfırdan kurulup çalışan otomatik depo çizimi', 'Drawing of an automated warehouse assembled from scratch with racks, a stacker crane and conveyors, then running')} role="img"></canvas>
     <div class="wrap">
       <div>
         <h1><span><i>Ali K.</i></span><span><i>Yazıcı</i></span></h1>
@@ -52,7 +52,7 @@ const cvPdf = tr ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf';
         <p class="lede fade-in">{t.tagline}</p>
         <div class="cta fade-in">
           <a class="btn red mag" href={`#${id.pro}`}>{T('Projeleri incele', 'View projects')} <span class="ar">→</span></a>
-          <a class="btn mag" href={cvPdf}>{T('CV indir (PDF)', 'Download CV (PDF)')} <span class="ar">↓</span></a>
+          <a class="btn mag" href={cvPdf} download>{T('CV indir (PDF)', 'Download CV (PDF)')} <span class="ar">↓</span></a>
         </div>
       </div>
     </div>
@@ -80,14 +80,14 @@ const cvPdf = tr ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf';
     <div class="metrics">
       {t.metrics.map((m: any, i: number) => (
         <div class="metric rv" style={`--rd:${i * 0.08}s`}>
-          <strong><span class="count" data-to={m.value} data-dec={m.dec || undefined}>{m.dec ? String(m.value).replace(".", tr ? "," : ".") : m.value}</span><em>{m.suffix}</em></strong>
+          <strong><span class="count" data-to={m.value} data-dec={m.dec || undefined}>{m.dec ? String(m.value).replace(".", scaleTxt.includes(',') || /^(tr|de|fr|es|ru)$/.test(lang) ? "," : ".") : m.value}</span><em>{m.suffix}</em></strong>
           <span>{m.label}</span><small>{m.note}</small>
         </div>
       ))}
     </div>
   </section>
 
-  <Stage label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T(`${scaleTxt} milyar euro+ proje.`, `€${scaleTxt}B+ in projects.`), T('Üç ülke, yedi rol.', 'Three countries, seven roles.'), T('700.000 euro net tasarruf.', '€700,000 in net savings.')]} />
+  <Stage label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T('{n} milyar euro+ proje.', '€{n}B+ in projects.').replace('{n}', scaleTxt), T('Üç ülke, yedi rol.', 'Three countries, seven roles.'), T('700.000 euro net tasarruf.', '€700,000 in net savings.')]} />
 
   <!-- Yaklaşım -->
   <section id={id.yak} class="band wrap anchor">
@@ -150,9 +150,9 @@ const cvPdf = tr ? '/cv/Ali_Yazici_CV_TR.pdf' : '/cv/Ali_Yazici_CV_EN.pdf';
         <a class:list={['tool rv', x.status]} style={`--rd:${i * 0.08}s`} href={href(`/araclar/${x.slug}`, lang)}>
           <PostCover slug={`arac-${x.slug}`} cat={x.tr.tags[0]} />
           <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
-          <h3>{x[lang].name}</h3>
-          <p>{x[lang].text}</p>
-          <div class="tags">{x[lang].tags.map((g) => <span>#{g}</span>)}</div>
+          <h3>{toolText(x, lang).name}</h3>
+          <p>{toolText(x, lang).text}</p>
+          <div class="tags">{toolText(x, lang).tags.map((g) => <span>#{g}</span>)}</div>
         </a>
       ))}
     </div>

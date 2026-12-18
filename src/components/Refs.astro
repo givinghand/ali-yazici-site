@@ -4,20 +4,22 @@
 import fs from 'node:fs';
 import media from '../data/media.json';
 import { cv, slugify } from '../data/site';
-const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
+import { tt, projRoot, type Lang } from '../i18n';
+const { lang = 'tr' } = Astro.props as { lang?: Lang };
+const T = tt(lang);
 const t = cv[lang];
 const tr = lang === 'tr';
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
 const ini = (n: string) => n.replace(/^Prof\. Dr\. /, '').split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join('');
 const logo = (s: string) => { for (const ext of ['svg', 'png', 'webp']) if (fs.existsSync(`public/logos/${s}.${ext}`)) return `${B}/logos/${s}.${ext}`; return null; };
-const yrs = (a: string, b: string | null) => `${a.slice(0, 4)}–${b ? b.slice(0, 4) : (tr ? 'bugün' : 'now')}`;
+const yrs = (a: string, b: string | null) => `${a.slice(0, 4)}–${b ? b.slice(0, 4) : T('bugün', 'now')}`;
 // Referansın kurumu deneyimlerde ya da eğitimde geçiyorsa birlikte geçen dönem bulunur
 const ctx = (r: any) => {
   const e = t.experience.find((x: any) => x.org === r.org);
   if (e) {
     const slug = slugify(e.org);
     return { slug, img: (media as any)[slug] ? `${B}/gorseller/projeler/${slug}-800.webp` : null, pos: (media as any)[slug]?.pos, logo: logo(slug),
-      line: `${e.role} · ${yrs(e.start, e.end)}`, proj: (e.project || '').split(' — ')[0], href: `${tr ? '/projeler' : '/en/projects'}/${slug}` };
+      line: `${e.role} · ${yrs(e.start, e.end)}`, proj: (e.project || '').split(' — ')[0], href: `${projRoot(lang)}/${slug}` };
   }
   const s = t.education.find((x: any) => x.school === r.org);
   if (s) return { slug: '', img: null, logo: null, line: `${s.degree} · ${yrs(s.start, s.end)}`, proj: '', href: '' };
@@ -41,12 +43,12 @@ const mono = (o: string) => o.split(/\s+/).filter((w) => /^[A-ZÇĞİÖŞÜ]/.te
           <p class="ref-o">{r.org}</p>
           {c.line && (
             <div class="ref-ctx">
-              <small>{tr ? 'Birlikte çalıştığımız dönem' : 'When we worked together'}</small>
+              <small>{T('Birlikte çalıştığımız dönem', 'When we worked together')}</small>
               <span>{c.line}</span>
               {c.proj && <span class="ref-p">{c.proj}</span>}
             </div>
           )}
-          {c.href && <a class="ref-a" href={c.href}>{tr ? 'Proje dosyası' : 'Case file'} <span class="ar">→</span></a>}
+          {c.href && <a class="ref-a" href={c.href}>{T('Proje dosyası', 'Case file')} <span class="ar">→</span></a>}
         </div>
       </article>
     );

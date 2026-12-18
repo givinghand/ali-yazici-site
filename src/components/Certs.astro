@@ -1,13 +1,15 @@
 ---
 // Sertifika vitrini: dönen ışık çerçeveli kartlar, puanlı olanlarda dolan halka.
-interface Props { items: any[]; lang?: 'tr' | 'en' }
-const { items, lang = 'tr' } = Astro.props;
-const tag = (c: any) => {
-  const s = `${c.name} ${c.issuer}`.toLocaleLowerCase('tr');
-  if (/aday|candidate/.test(s)) return lang === 'tr' ? 'Hazırlanıyor' : 'In progress';
-  if (/ödül|award/.test(s)) return lang === 'tr' ? 'Ödül' : 'Award';
-  if (c.score) return lang === 'tr' ? 'Sınav' : 'Exam';
-  return lang === 'tr' ? 'Sertifika' : 'Certificate';
+import { tt, type Lang } from '../i18n';
+interface Props { items: any[]; lang?: Lang; en?: any[] }
+const { items, lang = 'tr', en = [] } = Astro.props;
+const T = tt(lang);
+const tag = (c: any, i: number) => {
+  const s = `${c.name} ${c.issuer} ${en[i]?.name || ''} ${en[i]?.issuer || ''}`.toLocaleLowerCase('tr');
+  if (/aday|candidate/.test(s)) return T('Hazırlanıyor', 'In progress');
+  if (/ödül|award/.test(s)) return T('Ödül', 'Award');
+  if (c.score) return T('Sınav', 'Exam');
+  return T('Sertifika', 'Certificate');
 };
 ---
 <div class="cgrid rail">
@@ -16,7 +18,7 @@ const tag = (c: any) => {
       <div class="cc-in">
         <div class="cc-top">
           <svg class="seal" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3l5 4 6-1 2 6 6 3-1 6 4 5-4 5 1 6-6 3-2 6-6-1-5 4-5-4-6 1-2-6-6-3 1-6-4-5 4-5-1-6 6-3 2-6 6 1z" /><path class="tick" d="M16 24.5l5.5 5.5L33 18.5" /></svg>
-          <span class="ct">{tag(c)}</span>
+          <span class="ct">{tag(c, i)}</span>
         </div>
         <h3>{c.name}</h3>
         {c.issuer && <p>{c.issuer}</p>}

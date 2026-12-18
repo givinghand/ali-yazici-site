@@ -1,23 +1,24 @@
 ---
 import { EMAIL, LINKEDIN, cv } from '../data/site';
-const { lang = 'tr' } = Astro.props as { lang?: 'tr' | 'en' };
-const tr = lang === 'tr';
+import { tt, cvPdf, type Lang } from '../i18n';
+const { lang = 'tr' } = Astro.props as { lang?: Lang };
+const T = tt(lang);
 ---
 <section class="band contact" id="contact">
   <div class="wrap">
-    <p class="kicker">{tr ? 'İletişim' : 'Contact'}</p>
+    <p class="kicker">{T('İletişim', 'Contact')}</p>
     <div class="row">
       <div>
-        <h2 class="rv">{tr ? 'Bir sonraki projeyi konuşalım.' : 'Let’s talk about the next project.'}</h2>
+        <h2 class="rv">{T('Bir sonraki projeyi konuşalım.', 'Let’s talk about the next project.')}</h2>
         <p class="muted rv" style="margin-top:24px;max-width:46ch">{cv[lang].ui.contact_text}</p>
       </div>
       <div class="rv">
         <a class="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
         <ul>
-          <li><span>{tr ? 'Konum' : 'Location'}</span><span>{tr ? 'Şu an İstanbul, Türkiye · yer değişikliğine açık' : 'Currently İstanbul, Türkiye · open to relocation'}</span></li>
+          <li><span>{T('Konum', 'Location')}</span><span>{T('Şu an İstanbul, Türkiye · yer değişikliğine açık', 'Currently İstanbul, Türkiye · open to relocation')}</span></li>
           {LINKEDIN && <li><span>LinkedIn</span><a class="link" href={LINKEDIN} rel="me noopener">{LINKEDIN.replace('https://www.', '')}</a></li>}
-          <li><span>CV</span><span>{(['TR', 'EN'] as const).map((l, i) => <>{i > 0 && ' · '}{l}: <a class="link" href={`/cv/Ali_Yazici_CV_${l}.pdf`}>PDF</a> / <a class="link" href={`/cv/Ali_Yazici_CV_${l}.docx`}>DOCX</a></>)}</span></li>
-          <li><span>{tr ? 'Referanslar' : 'References'}</span><span>{tr ? 'Talep üzerine' : 'On request'}</span></li>
+          <li><span>CV</span><span><a class="link" href={cvPdf(lang)} download>{T('CV indir (PDF)', 'Download CV (PDF)')}</a></span></li>
+          <li><span>{T('Referanslar', 'References')}</span><span>{T('Talep üzerine', 'On request')}</span></li>
         </ul>
       </div>
     </div>

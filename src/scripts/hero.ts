@@ -5,7 +5,7 @@ type V3 = [number, number, number];
 export function hero(cv: HTMLCanvasElement) {
   const ctx = cv.getContext('2d')!;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const en = document.documentElement.lang === 'en';
+  const en = document.documentElement.lang !== 'tr';
   const W = '#eaf2fb', ACC = '#5fe0d3', NUM = '#ffa877', DIM = '#7f9bb8';
 
   // geometri (birim: ~1,35 m göz aralığı)
@@ -71,7 +71,8 @@ export function hero(cv: HTMLCanvasElement) {
   }));
   const RUN0 = 16, JOB = 3.2; // çalışma başlangıcı (sn) ve bir çevrim süresi
 
-  const phases = en
+  const ds = cv.dataset;
+  const phases: string[] = ds.phases ? JSON.parse(ds.phases) : en
     ? ['01 · floor slab & rails', '02 · rack uprights', '03 · beams & levels', '04 · stacker cranes', '05 · conveyors', '06 · commissioning · live']
     : ['01 · zemin ve raylar', '02 · raf dikmeleri', '03 · kirişler ve seviyeler', '04 · stacker crane', '05 · konveyörler', '06 · devreye alma · çalışıyor'];
 
@@ -182,7 +183,7 @@ export function hero(cv: HTMLCanvasElement) {
     text(phases[ph], tx, ly, ph === 5 ? ACC : NUM, 'right');
     if (run > 0 && wide) {
       const n = aisles.length * Math.floor(run / JOB);
-      text(en ? `${n} pallets stored · ${LV * BAYS * 6} slots` : `${n} palet stoklandı · ${LV * BAYS * 6} göz`, tx, ly + 20, DIM, 'right');
+      text(ds.stock ? ds.stock.replace('{n}', String(n)).replace('{m}', String(LV * BAYS * 6)) : en ? `${n} pallets stored · ${LV * BAYS * 6} slots` : `${n} palet stoklandı · ${LV * BAYS * 6} göz`, tx, ly + 20, DIM, 'right');
     }
     // ölçü: raf yüksekliği
     const v1 = P([-0.4, -0.35, 0]), v2 = P([-0.4, -0.35, TOP]);

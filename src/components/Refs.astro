@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import media from '../data/media.json';
 import { cv, slugify } from '../data/site';
-import { school, sx } from '../data/schools';
+import { school } from '../data/schools';
 import { tt, projRoot, type Lang } from '../i18n';
 const { lang = 'tr' } = Astro.props as { lang?: Lang };
 const T = tt(lang);
@@ -24,7 +24,7 @@ const ctx = (r: any) => {
   }
   const k = t.education.findIndex((x: any) => x.school === r.org), s = t.education[k], sc = s && (school(s.school) || school(cv.en.education[k]?.school));
   if (s && sc) return { img: `${B}/gorseller/okullar/${sc.photo}-800.webp`, pos: sc.pos, logo: `${B}/logos/okul/${sc.wide || sc.logo}`, tone: sc.color,
-    line: `${s.degree} · ${yrs(s.start, s.end)}`, proj: sx(sc.place, lang), href: '', cr: '' };
+    line: `${s.degree} · ${yrs(s.start, s.end)}`, proj: '', href: '', cr: sc.credit.en };
   return { img: null, pos: '', logo: null, tone: '#0e2c4a', line: '', proj: '', href: '', cr: '' };
 };
 const mono = (o: string) => o.split(/\s+/).filter((w) => /^[A-ZÇĞİÖŞÜ]/.test(w)).map((w) => w[0]).slice(0, 3).join('');
@@ -35,7 +35,7 @@ const mono = (o: string) => o.split(/\s+/).filter((w) => /^[A-ZÇĞİÖŞÜ]/.te
     return (
       <article class="rfx-c rv" style={`--rd:${i * 0.12}s;--tone:${c.tone}`}>
         <div class="rfx-ph" aria-hidden="true">
-          {c.img && <img src={c.img} alt="" loading="lazy" decoding="async" style={`object-position:${c.pos || '50% 50%'}`} />}
+          {c.img && <img src={c.img} alt="" title={c.cr || undefined} loading="lazy" decoding="async" style={`object-position:${c.pos || '50% 50%'}`} />}
         </div>
         <div class="rfx-top">
           <span class="rfx-lg">{c.logo ? <img src={c.logo} alt={r.org} loading="lazy" decoding="async" /> : <b>{mono(r.org)}</b>}</span>

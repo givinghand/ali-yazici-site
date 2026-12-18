@@ -10,6 +10,7 @@ const tr = lang === 'tr';
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
 const src = (w: number) => `${B}/gorseller/projeler/${slug}-${w}.webp`;
 const badge = m?.rep ? (tr ? 'Temsilî görsel' : 'Representative image') : (tr ? 'Proje görseli' : 'Project image');
+const credit = m ? `© ${m.author}${m.license ? ` · ${m.license}` : ''}` : '';
 ---
 {m && (
   <figure class:list={['pm', hero && 'pm-hero']} data-pm style={`--pos:${m.pos || '50% 50%'}`}>
@@ -24,7 +25,7 @@ const badge = m?.rep ? (tr ? 'Temsilî görsel' : 'Representative image') : (tr 
     <figcaption>
       <span class="pm-badge">{badge}</span>
       <span class="pm-cap">{m.caption[lang]}</span>
-      <a class="pm-credit" href={m.source} target="_blank" rel="noopener">© {m.author} · {m.license}</a>
+      <a class="pm-credit" href={m.source} target="_blank" rel="noopener">{credit}</a>
     </figcaption>
   </figure>
 )}

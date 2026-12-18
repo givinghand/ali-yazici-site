@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
 import { LISTS, PARAMS, KALEMLER, KATEGORILER, defaultInputs, MODEL_BAZ_AY } from '../lib/asrs.js';
 import { href } from '../i18n';
 import { tx } from '../lib/asrs-en.js';
@@ -64,12 +65,14 @@ const bazAdEn = new Date(Date.UTC(by, bm - 1, 1)).toLocaleDateString('en-GB', { 
 // Girdi → ilgili BOQ kalemleri: kalemlerin hepsi kapsam dışıysa girdi gizlenir
 const DEP: Record<string, string> = {"tonaj": "0", "celikSinif": "0", "kaplama": "0", "civata": "0", "deprem": "1", "kuleVinc": "1", "mobilVinc": "1", "vardiya": "1", "konaklama": "1", "konvMt": "3", "konvTip": "3", "transfer": "3", "crane": "2", "yazilim": "12", "zemin": "6,7", "grout": "8,9", "yangin": "10", "iskra": "14", "ray": "4", "ankraj": "6,7", "zarf": "11", "muh": "13"};
 ---
-<Base lang={lang} title={T("ASRS anahtar teslim hesap motoru", "ASRS turnkey cost engine")} description={T("Otomatik depo (ASRS) projeleri için çelik, otomasyon, inşaat ve yazılım kalemlerini canlı TCMB kuru ve TÜFE / Yİ-ÜFE endeksleriyle hesaplayan anahtar teslim maliyet ve teklif motoru.", "Turnkey cost and bid engine for automated storage (ASRS) projects: steel, automation, civil works and software, priced with the live CBRT EUR rate and Turkish CPI / PPI indices.")}>
+<Base lang={lang} title={T("ASRS anahtar teslim hesap motoru", "ASRS turnkey cost engine")} description={T("Otomatik depo (ASRS) projeleri için çelik, otomasyon, inşaat ve yazılım kalemlerini canlı TCMB kuru ve TÜFE / Yİ-ÜFE endeksleriyle hesaplayan anahtar teslim maliyet ve teklif motoru.", "Turnkey cost and bid engine for automated storage (ASRS) projects: steel, automation, civil works and software, priced with the live CBRT EUR rate and Turkish CPI / PPI indices.")} darkTop>
+  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-201'], [T('Tür', 'Type'), T('Hesap motoru', 'Cost engine')], [T('Veri', 'Data'), 'TCMB · TÜİK'], [T('Çalışır', 'Runs'), T('Tarayıcıda', 'In browser')], [T('Gönderim', 'Uploads'), T('Yok', 'None')], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap ahead">
     <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T("Araçlar", "Tools")}</a> · {T("Hesap motoru", "Cost engine")} · v9</p>
     <h1 class="split">{T("ASRS anahtar teslim hesap motoru.", "ASRS turnkey cost engine.")}</h1>
     {en ? <p class="lede">Brings steel structure, stacker cranes, conveyors, site works and software for automated storage (ASRS) projects into one model and carries the cost, item by item, to a bid price with margin and VAT. FX and indices come from live sources. <b>No quantity is assumed:</b> any item whose input is left blank is flagged as <span class="chip bad">MISSING DATA</span>.</p> : <p class="lede">Otomatik depolama (ASRS) projelerinde çelik yapı, stacker crane, konveyör, saha işleri ve yazılımı tek modelde toplar; maliyeti kalem kalem, kâr ve KDV ile teklif bedeline taşır. Kur ve endeksler canlı kaynaklardan gelir. <b>Hiçbir metraj varsayılmaz:</b> boş bırakılan alanın kalemi <span class="chip bad">EKSİK VERİ</span> olarak işaretlenir.</p>}
   </header>
+  </PageStage>
 
   <section class="wrap" aria-label={T("Canlı piyasa verisi", "Live market data")}>
     <div class="ticker" id="ticker" data-state="loading">

@@ -1,0 +1,234 @@
+/* ==========================================================================
+   İç sayfalar: ana sayfa seviyesinde sahne ve etkileşim katmanı.
+   Sahne (PageStage.astro + stage.ts), yazı gövdesi, kart listeleri, filtreler,
+   hesap araçları, yayınlar, proje sayfaları ve 404.
+   ========================================================================== */
+
+/* ── Sahne ─────────────────────────────────────────────── */
+.ph { position: relative; overflow: hidden; margin-top: -69px; padding-top: 69px; isolation: isolate; min-height: min(78svh, 760px); display: flex; flex-direction: column }
+.ph-cv { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; animation: fade 1.4s .1s var(--ease) both }
+.ph::after { content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+  background: linear-gradient(180deg, transparent 0 46%, rgba(95, 224, 211, .05) 49.4%, rgba(95, 224, 211, .5) 50%, transparent 50.15%) 0 100% / 100% 200% no-repeat;
+  animation: ph-scan 9s cubic-bezier(.5, 0, .5, 1) 1.2s infinite }
+.ph-in { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; justify-content: center; pointer-events: none }
+.ph-in > * { pointer-events: auto }
+.ph .phead { padding-block: clamp(48px, 8vw, 120px) clamp(28px, 4vw, 44px); width: 100% }
+.ph .phead h1 { color: #fff; text-shadow: 0 2px 40px rgba(14, 44, 74, .6) }
+.ph .phead h1::after { content: ''; display: block; width: min(100%, 420px); height: 2px; margin-top: clamp(18px, 2.4vw, 28px); background: linear-gradient(90deg, var(--acc-bp), var(--num-bp) 45%, transparent); transform-origin: left; animation: ph-line 1.4s .7s var(--ease) both }
+.ph .phead p.lede { color: #c9d8e8; animation: fade 1s .55s var(--ease) both }
+.ph .phead .kicker { animation: ph-kick .9s .15s var(--ease) both }
+.ph .phead .kicker::before { animation: ph-line .9s .35s var(--ease) both; transform-origin: left }
+.ph .phead .meta, .ph .phead .dimline, .ph .phead .fresh, .ph .phead .nf-links, .ph .phead > div:last-child:not(.article) { animation: fade 1s .75s var(--ease) both }
+.ph .phead .meta, .ph .dimline, .ph .fresh { color: #a9bed3 }
+.ph .phead .meta span { display: inline-flex; align-items: center; gap: 8px }
+.ph .phead .meta span + span::before { content: ''; width: 4px; height: 4px; border-radius: 50%; background: var(--acc-bp) }
+.ph .phead .chip { color: var(--bp) }
+.ph .phead .link { background-size: 100% 1.5px }
+.ph .phead .link:hover { color: #fff }
+.ph-art .article { max-width: 900px; margin-inline: 0 }
+.ph-art h1 { max-width: 20ch !important }
+.ph-foot { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; width: 100%; padding-bottom: 28px }
+.ph-foot .tblock { position: static; margin: 0; grid-template-columns: repeat(var(--cols, 3), auto); animation: none }
+.ph-foot .tblock div { animation: ph-cell .7s var(--ease) both; animation-delay: calc(1s + var(--i) * 70ms); transition: background .3s, color .3s }
+.ph-foot .tblock div:hover { background: rgba(95, 224, 211, .12); color: #fff }
+.ph-cue { position: static; animation: fade 1s 1.2s var(--ease) both }
+.ph-cue:hover { color: #fff }
+.ph-end { display: block; height: 0; scroll-margin-top: 70px }
+.ph-end + :not(article) { margin-top: clamp(36px, 5vw, 64px) }
+@media (min-width: 961px) {
+  .ph { --phw: calc(58vw - max(0px, (100vw - var(--max)) / 2) - var(--gut)) }
+  .ph .phead > *, .ph-art .article > * { max-width: min(var(--phw), 900px) }
+  .ph .phead p.lede { max-width: min(var(--phw), 56ch) }
+}
+.ph .scroll-cue i::after { background: var(--acc-bp) }
+[data-ph='404'] .nf { padding-block: clamp(56px, 8vw, 110px) clamp(28px, 4vw, 44px) }
+[data-ph='404'] .btn.ghost { --b: var(--bp-ink) }
+@media (max-width: 900px) {
+  .ph { min-height: auto }
+  .ph-foot { flex-direction: column; align-items: stretch }
+  .ph-foot .tblock { grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)) }
+  .ph-cue { display: none }
+}
+@keyframes ph-scan { 0% { background-position: 0 100% } 55%, 100% { background-position: 0 0 } }
+@keyframes ph-line { from { transform: scaleX(0) } }
+@keyframes ph-kick { from { opacity: 0; transform: translateX(-18px) } }
+@keyframes ph-cell { from { opacity: 0; transform: translateY(8px) } }
+
+/* ── Yazı gövdesi ──────────────────────────────────────── */
+.prose { counter-reset: h2 }
+.prose h2 { counter-increment: h2; position: relative; padding-top: 22px }
+.prose h2::before { content: counter(h2, decimal-leading-zero) ' /'; display: block; font: 500 13px/1 var(--mono); letter-spacing: .08em; color: var(--num); margin-bottom: 12px }
+.prose h2::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 1.5px; background: linear-gradient(90deg, var(--acc), var(--num) 35%, var(--rule) 70%); transform-origin: left; transition: transform 1.3s var(--ease) .15s }
+.js .prose h2.sx:not(.sx-on)::after { transform: scaleX(0) }
+.prose h3 { position: relative }
+.prose h3::before { content: ''; position: absolute; left: -22px; top: .42em; width: 10px; height: 10px; border: 2px solid var(--acc); transform: rotate(45deg) scale(0); transition: transform .5s var(--ease) }
+.prose h3:hover::before { transform: rotate(45deg) scale(1) }
+.prose ul { list-style: none; padding-left: 1.5em }
+.prose ul > li { position: relative; transition: transform .4s var(--ease) }
+.prose ul > li::before { content: ''; position: absolute; left: -1.2em; top: .68em; width: 7px; height: 7px; border: 1.5px solid var(--acc-ink); transform: rotate(45deg); transition: transform .5s var(--ease), background .3s }
+.prose ol > li::marker { color: var(--num); font: 600 .92em var(--mono) }
+.prose li:hover { transform: translateX(4px) }
+.prose ul > li:hover::before { transform: rotate(225deg) scale(1.25); background: var(--acc) }
+.prose blockquote { position: relative; border-left: 0; padding: 22px 28px 22px 32px; border-radius: 0 18px 18px 0; background: linear-gradient(100deg, color-mix(in srgb, var(--acc) 10%, transparent), transparent 75%); transition: transform .5s var(--ease), background .5s }
+.prose blockquote::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(var(--acc), var(--num)); transform-origin: top; transition: transform 1s var(--ease) .35s; border-radius: 3px }
+.prose blockquote::after { content: '”'; position: absolute; right: 18px; top: -18px; font: 800 110px/1 var(--display); color: var(--acc-ink); opacity: .14; transition: transform .6s var(--ease), opacity .4s; pointer-events: none }
+.prose blockquote.pre::before { transform: scaleY(0) }
+.prose blockquote:hover { transform: translateX(6px) }
+.prose blockquote:hover::after { transform: translateY(6px) rotate(-8deg); opacity: .32 }
+.prose :not(pre) > code { padding: .12em .42em; border-radius: 6px; background: color-mix(in srgb, var(--acc) 11%, transparent); color: var(--acc-ink); transition: background .3s }
+.prose :not(pre) > code:hover { background: color-mix(in srgb, var(--acc) 22%, transparent) }
+.prose pre { border-radius: 14px; border: 1px solid var(--rule); transition: transform .5s var(--ease), box-shadow .5s, border-color .4s }
+.prose pre:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--acc) 55%, var(--rule)); box-shadow: 0 30px 60px -40px rgba(0, 0, 0, .55) }
+.prose table { border-radius: 14px; border: 1px solid var(--rule); background: var(--paper-2) }
+.prose th { background: color-mix(in srgb, var(--ink) 6%, var(--paper-2)); font-size: 14.5px }
+.prose tbody tr { transition: background .3s }
+.prose tbody tr:hover { background: color-mix(in srgb, var(--acc) 10%, transparent) }
+.prose tbody tr td:first-child { transition: box-shadow .3s }
+.prose tbody tr:hover td:first-child { box-shadow: inset 3px 0 var(--acc) }
+.prose strong { color: var(--ink); background: linear-gradient(transparent 62%, color-mix(in srgb, var(--num) 22%, transparent) 62%) no-repeat 0 0 / 0% 100%; transition: background-size .8s var(--ease) }
+.prose p:hover strong, .prose li:hover strong { background-size: 100% 100% }
+.prose hr { height: 2px; background: linear-gradient(90deg, transparent, var(--acc), var(--num), transparent); border-radius: 2px }
+
+/* İçindekiler kutusu */
+.ptoc { position: relative; border: 1px solid var(--rule); border-left: 3px solid var(--acc); border-radius: 0 18px 18px 0; padding: 22px 26px 22px 24px; background: var(--paper-2); overflow: hidden }
+.ptoc ol { list-style: none; padding: 0; counter-reset: t; gap: 2px }
+.ptoc li { counter-increment: t }
+main .ptoc a { background: none; }
+.ptoc a { display: flex; align-items: baseline; gap: 14px; padding: 8px 10px; margin-inline: -10px; border-radius: 10px; border: 0; transition: background .3s, color .3s, padding .4s var(--ease) }
+.ptoc a::before { content: counter(t, decimal-leading-zero); font: 500 12px var(--mono); color: var(--num) }
+.ptoc a::after { content: '→'; margin-left: auto; color: var(--acc-ink); opacity: 0; transform: translateX(-8px); transition: opacity .3s, transform .4s var(--ease) }
+.ptoc a:hover, .ptoc a.on { background: color-mix(in srgb, var(--acc) 10%, transparent); color: var(--acc-ink); padding-left: 16px }
+.ptoc a:hover::after, .ptoc a.on::after { opacity: 1; transform: none }
+
+/* Yan bölüm rayı (pagefx.ts → tocDock) */
+.tocdock { position: fixed; right: 22px; top: 50%; z-index: 50; translate: 0 -50%; display: grid; justify-items: end; gap: 10px; opacity: 0; transform: translateX(20px); pointer-events: none; transition: opacity .5s, transform .6s var(--ease) }
+.tocdock.show { opacity: 1; transform: none; pointer-events: auto }
+.tocdock .td-n { font: 800 26px/1 var(--display); color: var(--acc-ink); font-stretch: 115% }
+.tocdock ol { list-style: none; margin: 0; padding: 0 0 0 0; display: grid; gap: 4px; position: relative }
+.tocdock ol::before { content: ''; position: absolute; right: -10px; top: 0; bottom: 0; width: 2px; background: var(--rule); border-radius: 2px }
+.tocdock ol::after { content: ''; position: absolute; right: -10px; top: 0; bottom: 0; width: 2px; background: linear-gradient(var(--acc), var(--num)); transform-origin: top; transform: scaleY(var(--p, 0)); border-radius: 2px }
+.tocdock a { display: flex; align-items: center; justify-content: flex-end; gap: 10px; height: 22px; text-decoration: none; color: var(--ink-2) }
+.tocdock a i { display: block; width: 14px; height: 2px; background: currentColor; border-radius: 2px; transition: width .45s var(--ease), background .3s }
+.tocdock a span { order: -1; max-width: 240px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 13.5px; font-weight: 600; padding: 4px 10px; border-radius: 8px; background: var(--paper); border: 1px solid var(--rule); box-shadow: 0 10px 24px -16px rgba(0, 0, 0, .45); opacity: 0; transform: translateX(10px); transition: opacity .3s, transform .4s var(--ease) }
+.tocdock a:hover span, .tocdock:hover a.on span { opacity: 1; transform: none }
+.tocdock a:hover i { width: 28px; background: var(--ink) }
+.tocdock a.on { color: var(--acc-ink) }
+.tocdock a.on i { width: 34px; background: var(--acc) }
+@media (max-width: 1260px) { .tocdock { display: none } }
+
+/* Okuma ilerlemesi */
+.prog { height: 3px; background: linear-gradient(90deg, var(--acc), var(--acc-bp) 60%, var(--num)); box-shadow: 0 0 14px color-mix(in srgb, var(--acc) 70%, transparent) }
+
+/* Etiketler */
+.chips li { transition: transform .35s var(--ease), border-color .3s, color .3s, background .3s }
+.chips li:hover { transform: translateY(-3px); border-color: var(--acc); color: var(--acc-ink); background: color-mix(in srgb, var(--acc) 8%, transparent) }
+
+/* ── Kart listeleri ────────────────────────────────────── */
+.post::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(90deg, var(--acc), var(--num)); transform: scaleX(0); transform-origin: left; transition: transform .7s var(--ease); z-index: 2 }
+.post:hover::after, .post.tap::after { transform: none }
+#posts .post .meta b, .rel-grid .post .meta b { padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--acc) 12%, transparent); transition: background .3s, color .3s }
+#posts .post:hover .meta b, .rel-grid .post:hover .meta b { background: var(--acc); color: #fff }
+#posts .post h3 { transition: color .3s, transform .5s var(--ease) }
+#posts .post:hover h3 { transform: translateX(4px) }
+.rel-grid .post { padding: 22px; border: 1px solid var(--rule); border-radius: 18px; background: var(--paper-2); overflow: hidden; transition: transform .5s var(--ease), border-color .3s, box-shadow .4s }
+.rel-grid .post:hover { border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)); box-shadow: 0 26px 50px -36px rgba(0, 0, 0, .5) }
+footer.article .more { transition: color .3s }
+footer.article .more:hover { color: var(--acc-ink) }
+
+/* Filtreler: kayan seçim hapı (pagefx.ts → filterInk) */
+[data-cat][hidden] { display: none !important }
+.filters { position: relative; isolation: isolate }
+.filters .f-ink { position: absolute; left: 0; top: 0; z-index: -1; border-radius: 999px; background: var(--ink); transition: transform .55s var(--ease), width .55s var(--ease), height .3s; pointer-events: none }
+.filters.has-ink button[aria-pressed=true] { background: transparent; color: var(--paper) }
+.filters button { transition: color .35s, border-color .3s, transform .3s var(--ease) }
+.filters button:hover { transform: translateY(-2px) }
+.psearch { transition: border-color .3s, box-shadow .4s, transform .4s var(--ease) }
+.psearch:focus-within { transform: translateY(-2px); box-shadow: 0 0 0 4px color-mix(in srgb, var(--acc) 22%, transparent), 0 18px 40px -24px color-mix(in srgb, var(--acc) 80%, transparent) }
+
+/* Araç kartları */
+.tool { border-radius: 20px }
+.tool::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: linear-gradient(90deg, var(--acc), var(--num)); transform: scaleX(0); transform-origin: left; transition: transform .7s var(--ease) }
+.tool:not(.planned):hover::after, .tool.tap::after { transform: none }
+.tool h3 { transition: color .3s }
+.tool:not(.planned):hover h3 { color: var(--acc-ink) }
+.tool .tags span { transition: color .3s, transform .3s var(--ease); display: inline-block }
+.tool:hover .tags span { color: var(--acc-ink) }
+.tool:hover .tags span:nth-child(2) { transform: translateY(-2px) }
+.tool .st.live, .tool .st.beta { position: relative }
+.tool .st.live::after, .tool .st.beta::after { content: ''; position: absolute; inset: -1px; border-radius: inherit; animation: ping 2.2s infinite }
+
+/* Yayın satırları ve boş durum */
+.pub { position: relative; isolation: isolate; transition: padding .5s var(--ease), color .3s }
+.pub::before { content: ''; position: absolute; inset: 0 calc(-1 * var(--gut)); background: var(--paper-2); transform: scaleY(0); transform-origin: bottom; transition: transform .5s var(--ease); z-index: -1 }
+.pub:hover::before { transform: none }
+.pub:hover { padding-left: 16px }
+.pub:hover .y { color: var(--num) }
+.empty { position: relative; border-radius: 22px; overflow: hidden; transition: border-color .4s, transform .5s var(--ease) }
+.empty:hover { border-color: var(--acc); transform: translateY(-3px) }
+.empty svg { transition: transform 1s var(--ease), stroke .3s }
+.empty:hover svg { transform: rotate(-8deg) scale(1.08); stroke: var(--acc-ink) }
+.empty::after { content: ''; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, color-mix(in srgb, var(--acc) 10%, transparent) 50%, transparent 70%) -100% 0 / 200% 100% no-repeat; animation: ph-shine 4.5s ease-in-out infinite; pointer-events: none }
+@keyframes ph-shine { 0%, 30% { background-position: 200% 0 } 80%, 100% { background-position: -100% 0 } }
+
+/* ── Hesap araçları ────────────────────────────────────── */
+main .calc .in, main .inputs .in, main .selw { transition: border-color .3s, box-shadow .4s, transform .35s var(--ease) }
+main .inputs .in:hover, main .selw:hover { border-color: color-mix(in srgb, var(--acc) 55%, var(--rule)) }
+main .inputs .in:focus-within, main .selw:focus-within { border-color: var(--acc); transform: translateY(-1px); box-shadow: 0 0 0 4px color-mix(in srgb, var(--acc) 16%, transparent), 0 14px 30px -20px color-mix(in srgb, var(--acc) 90%, transparent) }
+main .inputs label { position: relative; transition: background .4s, padding .4s var(--ease) }
+main .inputs label:not(.sw):hover { background: linear-gradient(90deg, color-mix(in srgb, var(--acc) 8%, transparent), transparent 75%) }
+main .inputs label:not(.sw):focus-within > span:first-child { color: var(--acc-ink) }
+main .inputs label:not(.sw) > span:first-child { transition: color .3s, transform .4s var(--ease) }
+main .inputs label:not(.sw):hover > span:first-child { transform: translateX(6px) }
+main .inputs fieldset > legend, main .inputs .sec > legend { transition: color .3s, letter-spacing .4s var(--ease) }
+main .inputs fieldset:focus-within > legend { color: var(--acc-ink) }
+main .inputs fieldset { position: relative }
+main .inputs fieldset::before { content: ''; position: absolute; left: 0; right: 0; top: -1.5px; height: 1.5px; background: linear-gradient(90deg, var(--acc), var(--num)); transform: scaleX(0); transform-origin: left; transition: transform .8s var(--ease) }
+main .inputs fieldset:focus-within::before, main .inputs fieldset:hover::before { transform: none }
+main .seg button { transition: background .35s, color .35s, border-color .3s, transform .35s var(--ease) }
+main .seg button:hover { transform: translateY(-2px); border-color: var(--ink) }
+main .out .total { position: relative; overflow: hidden; isolation: isolate; border-radius: 18px !important; box-shadow: 0 40px 80px -50px rgba(14, 44, 74, .9) }
+main .out .total::before { content: ''; position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(var(--bp-line) 1px, transparent 1px), linear-gradient(90deg, var(--bp-line) 1px, transparent 1px); background-size: 24px 24px; mask: radial-gradient(260px circle at var(--gx, 80%) var(--gy, 20%), #000, transparent 75%); -webkit-mask: radial-gradient(260px circle at var(--gx, 80%) var(--gy, 20%), #000, transparent 75%) }
+main .out .total::after { content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; z-index: 1; pointer-events: none; background: conic-gradient(from var(--ang), transparent 0 70%, var(--acc-bp) 85%, var(--num-bp) 92%, transparent 100%); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); animation: ph-spin 6s linear infinite }
+main .out .total strong, main .out .total [data-o] { transition: color .4s }
+@keyframes ph-spin { to { --ang: 360deg } }
+.bump { animation: ph-bump .7s var(--ease) }
+@keyframes ph-bump { 0% { text-shadow: 0 0 0 transparent } 25% { text-shadow: 0 0 22px currentColor; transform: translateY(-2px) } 100% { text-shadow: 0 0 0 transparent } }
+strong.bump, b.bump, dd.bump { display: inline-block }
+main .out .total strong.bump { display: block }
+main .bars .r { transition: transform .35s var(--ease) }
+main .bars .r:hover { transform: translateX(4px) }
+main .bars .t i { transform-origin: left; background: linear-gradient(90deg, var(--acc), color-mix(in srgb, var(--acc) 60%, var(--num))) }
+main .bars .r:hover .t i { filter: brightness(1.15) }
+main .qty > div { transition: transform .4s var(--ease), border-color .3s }
+main .qty > div:hover { transform: translateY(-3px) }
+main .snav a { transition: background .3s, color .3s, transform .35s var(--ease), border-color .3s }
+main .snav a:hover { transform: translateY(-2px) }
+main .ticker .tk { transition: background .4s, transform .4s var(--ease) }
+main .ticker .tk:hover { background: color-mix(in srgb, var(--acc) 7%, transparent) }
+main details.how > summary { transition: color .3s, padding .4s var(--ease) }
+main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
+
+/* ── Proje sayfaları ───────────────────────────────────── */
+.cs-steps li { transition: background .4s, padding .45s var(--ease) }
+.cs-steps li:hover { background: linear-gradient(90deg, color-mix(in srgb, var(--acc) 8%, transparent), transparent 80%); padding-left: 10px }
+.cs-steps li .num { transition: transform .45s var(--ease), color .3s }
+.cs-steps li:hover .num { transform: scale(1.18); color: var(--acc-ink) }
+.cs-ref { position: relative }
+.cs-nav a { transition: color .3s, transform .4s var(--ease) }
+.cs-nav a:hover { color: var(--acc-ink) }
+.cs-meta dd, .cs-meta dt { transition: color .3s }
+.cs-meta dl > div:hover dd { color: #fff }
+.cs-meta dl > div { animation: ph-cell .7s var(--ease) both; animation-delay: calc(.6s + var(--i, 0) * 80ms) }
+.cs-meta dl > div:nth-child(2) { --i: 1 } .cs-meta dl > div:nth-child(3) { --i: 2 } .cs-meta dl > div:nth-child(4) { --i: 3 }
+.cs-logo { transition: transform .5s var(--ease), box-shadow .4s }
+.cs-logo:hover { transform: rotate(-2deg) scale(1.04); box-shadow: 0 20px 40px -20px rgba(0, 0, 0, .6) }
+.kpis.big > div { transition: transform .5s var(--ease) }
+.kpis.big > div:hover { transform: translateY(-4px) }
+
+/* Glow kartları için konum */
+.ptoc.glow, .cs-ref.glow, .empty.glow { position: relative }
+
+@media (prefers-reduced-motion: reduce) {
+  .ph::after, .empty::after, main .out .total::after, .tool .st::after { animation: none !important }
+}
+@media print { .ph { background: none !important; color: #000; margin: 0; min-height: 0 } .ph-cv, .ph-foot, .tocdock { display: none !important } .ph .phead h1, .ph .phead p.lede { color: #000; text-shadow: none } }

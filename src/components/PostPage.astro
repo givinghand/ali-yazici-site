@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
 import { render, getCollection } from 'astro:content';
 import { PUBLIC_SITE } from '../data/site';
 import { fmtDate, readMins } from '../data/site';
@@ -13,6 +14,8 @@ const pool = await getCollection('yazilar', (p) => !p.data.draft && p.id !== pos
 const score = (p: any) => p.data.tags.filter((g: string) => post.data.tags.includes(g)).length * 2 + (p.data.category === post.data.category ? 1 : 0);
 const related = pool.map((p) => [score(p), p] as const).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0] || +b[1].data.date - +a[1].data.date).slice(0, 3).map(([, p]) => p);
 const d = post.data;
+const all = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/')))).sort((a, b) => +a.data.date - +b.data.date);
+const sheetNo = all.findIndex((p) => p.id === post.id);
 const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${id.slice(3)}`);
 const ld = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'BlogPosting', headline: d.title, description: d.description, datePublished: d.date.toISOString().slice(0, 10), dateModified: (d.updated || d.date).toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.tags.join(', '), author: { '@type': 'Person', name: 'Ali K. Yazıcı', url: PUBLIC_SITE }, mainEntityOfPage: PUBLIC_SITE + url(post.id) + '/' },
@@ -21,16 +24,18 @@ const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'ListItem', position: 2, name: tr ? 'Yazılar' : 'Posts', item: PUBLIC_SITE + (tr ? '/yazilar/' : '/en/posts/') },
     { '@type': 'ListItem', position: 3, name: d.title } ] } ] };
 ---
-<Base lang={lang} title={d.title} description={d.description} type="article">
+<Base lang={lang} title={d.title} description={d.description} type="article" darkTop>
   <div class="prog" aria-hidden="true"></div>
-  <article class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
-    <header class="phead article" style="padding-bottom:32px">
+  <PageStage lang={lang} variant="post" meta={[[T('Pafta', 'Sheet'), `B-${String(101 + (sheetNo < 0 ? 0 : sheetNo)).padStart(3, '0')}`], [T('Kategori', 'Category'), catName(d.category, lang)], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Çizen', 'Drawn by'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
+  <header class="phead wrap ph-art"><div class="article">
       <p class="kicker"><a class="link" href={href('/yazilar', lang)}>{T('Yazılar', 'Posts')}</a> · {catName(d.category, lang)}</p>
       <h1 style="font-size:clamp(38px,6vw,72px)">{d.title}</h1>
       <p class="lede">{d.description}</p>
       <div class="meta"><span>{fmtDate(d.date, lang)}</span><span>{readMins(post.body)} {T('dk okuma', 'min read')}</span>{d.updated && <span>{T('Güncelleme', 'Updated')}: {fmtDate(d.updated, lang)}</span>}</div>
       <div class="dimline" style="margin-top:32px"><span>Ali K. Yazıcı · {T('İnşaat Mühendisi', 'Civil Engineer')}</span></div>
-    </header>
+  </div></header>
+  </PageStage>
+  <article class="wrap" style="padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(64px,8vw,120px)">
     {toc.length > 2 && (
       <nav class="article ptoc" aria-label={T('İçindekiler', 'Contents')}>
         <p class="kicker">{T('İçindekiler', 'Contents')}</p>

@@ -29,7 +29,7 @@ export function intro() {
 
 // ------------------------------------------------------------------ kelime kelime başlıklar
 export function split(): Clean {
-  const hs = [...document.querySelectorAll<HTMLElement>('main h1:not([data-nosplit]), main .head h2, main .split, main .phead h1')]
+  const hs = [...document.querySelectorAll<HTMLElement>('main h1:not([data-nosplit]), main .head h2, main .split, main .phead h1, main .prose h2, main .cs-main h2')]
     .filter((h) => !h.closest('.hero') && !h.dataset.sx);
   let i = 0;
   hs.forEach((h) => {
@@ -199,7 +199,7 @@ export function interact(): Clean {
 // ------------------------------------------------------------------ 3B kart eğimi + parlama
 export function tilt(): Clean {
   if (!fine() || reduce()) return () => {};
-  const cards = [...document.querySelectorAll<HTMLElement>('.tool:not(.planned), .post, .disc article, .metric, .cc')];
+  const cards = [...document.querySelectorAll<HTMLElement>('.tool:not(.planned), .post, .disc article, .metric, .cc, .cs-rel a')];
   const offs: Clean[] = [];
   cards.forEach((c) => {
     c.classList.add('tilt');
@@ -231,7 +231,7 @@ export function spotlight(): Clean {
     offs.push(() => b.removeEventListener('pointermove', mv));
   });
   // Kartlarda imleci izleyen ışık
-  document.querySelectorAll<HTMLElement>('.tl-card, .bento-c, .edu-c, .lang-rings li, .ref-in, .tool, .disc article, #yazilar .post, #posts .post').forEach((c) => {
+  document.querySelectorAll<HTMLElement>('.tl-card, .bento-c, .edu-c, .lang-rings li, .ref-in, .tool, .disc article, #yazilar .post, #posts .post, .rel-grid .post, .ptoc, .cs-ref, .empty').forEach((c) => {
     c.classList.add('glow');
     const mv = (e: PointerEvent) => { const r = c.getBoundingClientRect(); c.style.setProperty('--gx', `${e.clientX - r.left}px`); c.style.setProperty('--gy', `${e.clientY - r.top}px`); };
     c.addEventListener('pointermove', mv);

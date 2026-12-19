@@ -4,6 +4,7 @@ import { intro, split, marquee, cursor, tilt, spotlight, rails, scrollFx, ripple
 import { stage } from './stage';
 import { edu } from './edu';
 import { autoReveal, subnav, filterInk, liveOut, wideTables, postImages } from './pagefx';
+import { prose, readMeter, calcFx } from './readfx';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -309,7 +310,7 @@ function init() {
   if (cv) cleanups.push(hero(cv));
   intro(); cursor(); autoReveal();
   cleanups.push(stage(), edu(), split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
-  themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras()); scrollStory(); heroScroll(); cleanups.push(interact(), subnav(), filterInk(), liveOut(), wideTables(), postImages());
+  themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras()); scrollStory(); heroScroll(); cleanups.push(interact(), subnav(), filterInk(), liveOut(), wideTables(), postImages(), prose(), readMeter(), calcFx());
 }
 
 document.addEventListener('astro:page-load', init);

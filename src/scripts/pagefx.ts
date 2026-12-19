@@ -2,6 +2,8 @@
 // rayı, filtrelerde kayan seçim hapı, hesap araçlarında değişen sonuçların parlaması ve
 // çubukların büyüyerek gelmesi. Hepsi "prefers-reduced-motion" tercihine uyar.
 
+import { tween, written, values, deltaChip } from './readfx';
+
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -191,23 +193,48 @@ export function liveOut(): Clean {
   if (!outs.length) return () => {};
   const offs: Clean[] = [];
   const still = reduce();
-  // Değeri değişen sayı kısa bir parlama ile vurgulanır
+  // Değeri değişen sayı eski değerden yenisine akarak sayar (readfx.ts → tween), oturunca
+  // kısa bir parlama alır; sonuç kutusundaki ana değerin yanında değişim rozeti çıkar.
   const last = new WeakMap<Element, string>();
+  const SEL = 'strong, b, dd, [data-o], .v, .pv';
+  const bump = (el: HTMLElement) => { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); };
+  const lead = (el: HTMLElement) => { const t = el.closest('.total'); return !!t && t.querySelector(SEL) === el; };
+  const flow = (el: HTMLElement, txt: string, from: string | null) => {
+    if (el.children.length) { bump(el); return; }
+    if (lead(el) && from) { const a = values(from), b = values(txt); if (a?.length && b?.length) deltaChip(el, a[0], b[0]); }
+    if (!tween(el, txt, from, 850, () => bump(el))) bump(el);
+  };
   const mo = new MutationObserver((ms) => {
     if (still) return;
     const seen = new Set<HTMLElement>();
     ms.forEach((m) => {
       const el = (m.type === 'characterData' ? m.target.parentElement : m.target) as HTMLElement | null;
-      if (!el || !el.matches?.('strong, b, dd, [data-o], .v, .pv')) return;
+      if (!el || !el.matches?.(SEL) || el.closest('.bars')) return;
       if (seen.has(el)) return;
       const txt = el.textContent || '';
-      if (last.get(el) === txt) return;
-      const first = !last.has(el); last.set(el, txt);
-      if (first && txt === '—') return;
+      if (written.get(el) === txt) return; // kendi ara yazımımız
+      const prev = written.get(el) ?? last.get(el);
+      if (prev === txt) return;
+      last.set(el, txt);
+      if (txt === '—') return;
       seen.add(el);
-      el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
+      flow(el, txt, prev && prev !== '—' ? prev : null);
     });
   });
+  // İlk görünüşte sonuç kutusundaki değerler sıfırdan sayar
+  const first = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting || still) return;
+    first.unobserve(e.target);
+    e.target.querySelectorAll<HTMLElement>(SEL).forEach((el, i) => {
+      if (last.has(el) || el.children.length || el.closest('.bars')) return;
+      const txt = el.textContent || '';
+      if (!txt || txt === '—') return;
+      last.set(el, txt);
+      setTimeout(() => tween(el, txt, null, 1200, () => bump(el)), i * 60);
+    });
+  }), { threshold: 0.25 });
+  outs.forEach((o) => first.observe(o));
+  offs.push(() => first.disconnect());
   outs.forEach((o) => mo.observe(o, { subtree: true, childList: true, characterData: true }));
   offs.push(() => mo.disconnect());
   // Çubuk grafikler ekrana ilk girişte sıfırdan büyür

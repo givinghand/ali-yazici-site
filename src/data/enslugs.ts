@@ -20,6 +20,7 @@ export const EN_SLUG: Record<string, string> = {
   'metraj-cikarirken-dogruluk': 'quantity-takeoff-accuracy',
   'nakit-akisi-ve-s-egrisi': 'cash-flow-and-s-curve',
   'taseron-sozlesmesinde-teknik-ofis-kontrolu': 'subcontract-review-technical-office-checklist',
+  'santiye-taseron-yonetim-proseduru': 'construction-subcontractor-management-procedure',
   'teknik-ofis-nedir': 'what-is-a-construction-technical-office',
   'yeni-zelanda-ve-turkiye-santiye-kulturu': 'new-zealand-vs-turkey-construction-site-culture',
   'yapi-yaklasik-birim-maliyetleri-2026': 'turkey-building-unit-costs-2026',

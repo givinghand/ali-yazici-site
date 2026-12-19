@@ -113,3 +113,43 @@ html[dir=rtl] .hx-chip .caret { margin-left: 0; margin-right: -6px }
 .stage-dark .stage-orb { background: radial-gradient(circle, rgba(95, 224, 211, .30), rgba(76, 132, 255, .16) 38%, rgba(255, 150, 100, .06) 55%, transparent 68%); mix-blend-mode: screen }
 .stage-rays { position: absolute; left: 50%; top: 50%; width: 170vmax; aspect-ratio: 1; translate: -50% -50%; z-index: -1; pointer-events: none; background: repeating-conic-gradient(from 0deg, rgba(160, 220, 255, .07) 0deg 2deg, transparent 2deg 12deg); mask: radial-gradient(circle, #000 0%, transparent 42%); -webkit-mask: radial-gradient(circle, #000 0%, transparent 42%); opacity: calc(var(--p) * 1.2); transform: rotate(calc(var(--p) * 40deg)) scale(calc(.7 + var(--p) * .5)) }
 @media (max-width: 700px) { .stage-dark .stage-in { padding-block: 72px } }
+
+/* ── Kısaca sahnesi (Stage fly + flystage.ts): harfler dağınıktan toplanır, büyür, kameraya uçar ── */
+.stage-fly .fly-cv { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none }
+.stage-fly .fly-h { max-width: 14ch; font-size: clamp(40px, 7.6vw, 128px) }
+.stage-fly .fl { display: block; font-weight: inherit; padding-bottom: .06em; color: #f2f7fc }
+.stage-fly .fl:last-child { color: var(--num-bp); text-shadow: 0 0 60px rgba(255, 168, 119, .35) }
+.stage-fly .fl .fn { color: var(--acc-bp); text-shadow: 0 0 50px rgba(95, 224, 211, .45) }
+.stage-fly .fl:last-child .fn { color: #ffd3b8 }
+.stage-fly .fw { display: inline-block; white-space: nowrap; font-style: normal }
+.stage-fly .fc { display: inline-block; font-style: normal; will-change: transform, opacity }
+.stage-fly .fly-hud { display: none }
+
+/* JS açıkken: masaüstünde üç perde aynı yerde, sahne uzun */
+.js .stage-fly.fly-on { height: 460vh }
+.js .stage-fly.fly-on .fly-h { display: grid; place-items: center; max-width: none; width: min(92vw, 1200px) }
+.js .stage-fly.fly-on .fl { grid-area: 1 / 1; max-width: 13ch; text-wrap: balance; opacity: var(--v, 0); visibility: hidden; transform: translateY(var(--y, 0)) scale(var(--sc, .5)); filter: blur(var(--bl, 0)); transform-origin: 50% 55% }
+.js .stage-fly.fly-on .fl.live { visibility: visible }
+.js .stage-fly.fly-on .fc {
+  --e: clamp(0, calc((var(--a, 0) - var(--d)) / .57), 1);
+  --q: calc(1 - var(--e));
+  opacity: calc(.12 + var(--e) * .88);
+  transform: translate(calc(var(--dx) * 1vw * var(--q)), calc(var(--dy) * 1vh * var(--q))) rotate(calc(var(--r) * 1deg * var(--q))) scale(calc(var(--s) + (1 - var(--s)) * var(--e)));
+}
+.js .stage-fly.fly-on .fly-hud { position: absolute; left: 50%; bottom: clamp(24px, 5vh, 48px); translate: -50% 0; display: flex; align-items: center; gap: 10px; font: 500 12px/1 var(--mono); letter-spacing: .12em; color: rgba(234, 242, 251, .6) }
+.fly-hud { direction: ltr } .fly-hud .fly-n { margin-right: 6px } .fly-hud .fly-n b { color: var(--acc-bp); font-weight: 600 }
+.fly-hud i { width: 48px; height: 2px; background: rgba(180, 210, 240, .18); overflow: hidden }
+.fly-hud u { display: block; height: 100%; background: linear-gradient(90deg, var(--acc-bp), var(--num-bp)); transform-origin: 0 50%; transform: scaleX(var(--f, 0)) }
+.js .stage-fly.fly-on .kicker { position: relative; z-index: 1 }
+
+@media (max-width: 700px) {
+  .js .stage-fly.fly-on { height: auto }
+  .js .stage-fly.fly-on .stage-in { padding-block: 88px }
+  .js .stage-fly.fly-on .fly-h { display: grid; gap: .25em; width: 100% }
+  .js .stage-fly.fly-on .fl { grid-area: auto; visibility: visible; opacity: 1; filter: none }
+  .js .stage-fly.fly-on .fc { --dx-m: calc(var(--dx) * .6); transform: translate(calc(var(--dx-m) * 1vw * var(--q)), calc(var(--dy) * .5vh * var(--q))) rotate(calc(var(--r) * 1deg * var(--q))) scale(calc(var(--s) + (1 - var(--s)) * var(--e))) }
+  .js .stage-fly.fly-on .fly-hud { display: none }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stage-fly .fly-cv { display: none }
+}

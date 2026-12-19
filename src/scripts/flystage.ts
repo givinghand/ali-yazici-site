@@ -1,6 +1,6 @@
 // "Kısaca" sahnesi (Stage.astro fly): bölüm sabitken her satır ekrana dağılmış harflerden toplanır,
 // büyür, rakamlar sayar; sonraki satıra geçerken kameraya doğru uçup geçer. Arkada kaydırma hızına bağlı
-// uçan cisimler (I-kiriş, cıvata, €, ülke kodları) ve satır tamamlanınca patlama halkası.
+// süzülen cisimler (I-kiriş, cıvata, €, ülke kodları); patlama yok, geçişler yumuşak.
 // Mobilde sahne sabitlenmez: satırlar alt alta, her biri ekrana girerken toplanır.
 // "prefers-reduced-motion" açıkken düz metin kalır.
 
@@ -34,8 +34,9 @@ function split(line: HTMLElement, seed: number): Line {
       c.className = 'fc';
       const isNum = /\d/.test(ch);
       // Harfler ekranın dört bir yanına dağılmış başlar; bazıları kameranın arkasından gelir (büyük)
-      const ang = r() * Math.PI * 2, rad = 35 + r() * 55;
-      c.style.cssText = `--dx:${(Math.cos(ang) * rad).toFixed(1)};--dy:${(Math.sin(ang) * rad * 0.8).toFixed(1)};--r:${((r() - 0.5) * 540).toFixed(0)};--s:${(r() < 0.3 ? 2.6 + r() * 2 : 0.2 + r() * 0.5).toFixed(2)};--d:${((ci / Math.max(1, total)) * 0.36 + r() * 0.06).toFixed(3)}`;
+      // Sakin toplanma: harfler hafifçe aşağıdan ve yakından, küçük açıyla süzülerek yerine oturur
+      const ang = Math.PI * (0.15 + r() * 0.7), rad = 3 + r() * 6;
+      c.style.cssText = `--dx:${(Math.cos(ang) * rad * 0.6).toFixed(1)};--dy:${(Math.sin(ang) * rad).toFixed(1)};--r:${((r() - 0.5) * 16).toFixed(0)};--s:${(0.82 + r() * 0.12).toFixed(2)};--d:${((ci / Math.max(1, total)) * 0.4 + r() * 0.03).toFixed(3)}`;
       if (isNum) {
         c.classList.add('fn');
         const m = ch.match(/(\d+)(?:([.,])(\d+))?/)!;
@@ -72,7 +73,7 @@ function field(cv: HTMLCanvasElement, tags: string[], small: boolean) {
   const objs: Obj[] = [];
   const sparks: Spark[] = [];
   const rings: Ring[] = [];
-  const N = small ? 70 : 150;
+  const N = small ? 40 : 90;
   const pick = (): Kind => {
     const q = r();
     if (q < 0.55) return 'dot';
@@ -82,7 +83,7 @@ function field(cv: HTMLCanvasElement, tags: string[], small: boolean) {
   };
   const spawn = (o: Partial<Obj> = {}, far = true): Obj => {
     const k = pick();
-    return { x: (r() - 0.5) * 3.2, y: (r() - 0.5) * 2.2, z: far ? 0.7 + r() * 0.3 : 0.08 + r() * 0.92, k, rot: r() * 6.28, vr: (r() - 0.5) * 1.6, t: tags.length ? tags[Math.floor(r() * tags.length)] : '', hue: k === 'dot' ? 1 : act, ...o };
+    return { x: (r() - 0.5) * 3.2, y: (r() - 0.5) * 2.2, z: far ? 0.7 + r() * 0.3 : 0.08 + r() * 0.92, k, rot: r() * 6.28, vr: (r() - 0.5) * 0.5, t: tags.length ? tags[Math.floor(r() * tags.length)] : '', hue: k === 'dot' ? 1 : act, ...o };
   };
   for (let i = 0; i < N; i++) objs.push(spawn({}, false));
   const size = () => {
@@ -206,34 +207,36 @@ function run(sec: HTMLElement): Clean {
   sec.classList.add('fly-on');
   const fx = field(cv, (cv.dataset.tags || '').split(/\s+/).filter(Boolean), mobile());
 
-  let visible = false, raf = 0, lastY = scrollY, curAct = -1;
+  let visible = false, raf = 0, lastY = scrollY, curAct = -1, smP = -1;
+  const smA: number[] = lines.map(() => -1);
+  // Kaydırma hedefe doğrudan atlamaz: her karede yumuşakça yaklaşır (pürüzsüz, sarsıntısız)
+  const glide = (cur: number, tgt: number) => (cur < 0 || Math.abs(tgt - cur) < 0.0005 ? tgt : cur + (tgt - cur) * 0.12);
   const setNums = (L: Line, k: number) => L.nums.forEach((m) => { const s = fmtNum(m, ease(k)); if (s !== m.last) { m.el.textContent = s; m.last = s; } });
 
   const layout = () => {
     const vh = innerHeight, R = sec.getBoundingClientRect();
     if (!mobile()) {
       // Sahneye girerken ilk satır toplanmaya başlar; sabit kaldığı sürede üç perde
-      const lead = vh * 0.7;
-      const P = clamp((lead - R.top) / (R.height - vh + lead));
+      const lead = vh * 0.15;
+      smP = glide(smP, clamp((lead - R.top) / (R.height - vh + lead)));
+      const P = smP;
       const seg = P * n;
       let act = 0;
       lines.forEach((L, i) => {
         const u = seg - i;
         const a = ease(u / 0.42);
-        const x = i < n - 1 ? easeIn((u - 0.78) / 0.22) : 0;
+        const x = i < n - 1 ? easeIn((u - 0.74) / 0.26) : 0;
         const v = clamp((u + 0.3) / 0.3) * (1 - x);
         const grow = 0.5 + 0.5 * a + clamp((u - 0.42) / 0.36) * 0.07;
-        const sc = grow * (1 + x * 3.2);
+        const sc = grow * (1 + x * 0.28);
         const s = L.el.style;
         s.setProperty('--a', a.toFixed(3));
         s.setProperty('--v', v.toFixed(3));
         s.setProperty('--sc', sc.toFixed(3));
-        s.setProperty('--bl', (x * 14).toFixed(1) + 'px');
-        s.setProperty('--y', ((1 - a) * 6 - x * 4).toFixed(2) + 'vh');
+        s.setProperty('--bl', (x * 10).toFixed(1) + 'px');
+        s.setProperty('--y', ((1 - a) * 4 - x * 7).toFixed(2) + 'vh');
         L.el.classList.toggle('live', v > 0.02);
         setNums(L, clamp(u / 0.5));
-        if (a > 0.995 && !L.done) { L.done = true; if (visible) fx.burst(i === 1 ? 1 : i === 0 ? 0 : 2); }
-        else if (a < 0.6) L.done = false;
         if (u >= -0.05) act = i;
         ticks[i]?.style.setProperty('--f', clamp(u).toFixed(3));
       });
@@ -241,23 +244,23 @@ function run(sec: HTMLElement): Clean {
     } else {
       lines.forEach((L, i) => {
         const r = L.el.getBoundingClientRect();
-        const a = ease((vh * 0.98 - r.top) / (vh * 0.5));
+        // Satır ekranın ortasına yaklaşınca toplanmaya başlar, üst-orta bölgede tamamlanır
+        smA[i] = glide(smA[i], clamp((vh * 0.62 - r.top) / (vh * 0.32)));
+        const a = ease(smA[i]);
         const s = L.el.style;
-        s.setProperty('--a', a.toFixed(3)); s.setProperty('--v', '1'); s.setProperty('--sc', (0.7 + 0.3 * a).toFixed(3));
+        s.setProperty('--a', a.toFixed(3)); s.setProperty('--v', '1'); s.setProperty('--sc', (0.94 + 0.06 * a).toFixed(3));
         s.setProperty('--bl', '0px'); s.setProperty('--y', '0px');
         L.el.classList.add('live');
         setNums(L, a);
-        if (a > 0.995 && !L.done) { L.done = true; if (visible) fx.burst(i === 1 ? 1 : i === 0 ? 0 : 2, innerWidth / 2, r.top - R.top + r.height / 2); }
-        else if (a < 0.5) L.done = false;
         if (a > 0.3) fx.setAct(i);
       });
     }
   };
 
-  const loop = (t: number) => { raf = 0; if (!visible) return; fx.frame(t); raf = requestAnimationFrame(loop); };
+  const loop = (t: number) => { raf = 0; if (!visible) return; layout(); fx.frame(t); raf = requestAnimationFrame(loop); };
   const onScroll = () => {
     const dy = scrollY - lastY; lastY = scrollY;
-    if (visible) fx.kick(clamp(dy / 60, -1.2, 1.2));
+    if (visible) fx.kick(clamp(dy / 160, -0.5, 0.5));
     layout();
   };
   const onMove = (e: PointerEvent) => fx.mouse(e.clientX / innerWidth - 0.5, e.clientY / innerHeight - 0.5);

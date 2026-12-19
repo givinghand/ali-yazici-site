@@ -24,7 +24,8 @@
 
 /* --- metin katmanı --- */
 .hx-copy { position: absolute; left: 0; right: 0; top: calc(69px + clamp(24px, 6.5vh, 80px)); display: grid; justify-items: center; text-align: center; padding: 0 var(--gut); opacity: clamp(0, calc(1 - var(--hp) * 2.8), 1); transform: translateY(calc(var(--hp) * -160px)) scale(calc(1 - var(--hp) * .14)); filter: blur(calc(var(--hp) * 16px)); will-change: transform, opacity }
-.hx-chip { display: inline-flex; align-items: center; gap: 10px; margin: 0; padding: 8px 16px 8px 12px; border-radius: 999px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font: 500 clamp(13px, 1.1vw, 15px)/1.3 var(--mono); color: #d3e2f1; min-height: 1.3em; animation: hxin 1s .1s var(--ease) both; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08) }
+.hx-chip { display: inline-flex; align-items: center; gap: 10px; margin: 0; padding: 8px 16px 8px 12px; border-radius: 999px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font: 500 clamp(13px, 1.1vw, 15px)/1.3 var(--mono); color: #d3e2f1; height: calc(1.3em + 18px); white-space: nowrap; max-width: 100%; animation: hxin 1s .1s var(--ease) both; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08) }
+.hx-chip #role { display: inline-block; height: 1.3em; line-height: 1.3em; overflow: hidden }
 .hx-chip b { width: 8px; height: 8px; border-radius: 50%; background: var(--acc-bp); animation: ping 2s infinite; flex: none }
 .hx-chip .caret { display: inline-block; width: .5em; height: 1.05em; background: currentColor; margin-left: -6px; animation: blink 1s steps(1) infinite }
 
@@ -133,7 +134,8 @@ html[dir=rtl] .hx-chip .caret { margin-left: 0; margin-right: -6px }
 .js .stage-fly.fly-on .fc {
   --e: clamp(0, calc((var(--a, 0) - var(--d)) / .57), 1);
   --q: calc(1 - var(--e));
-  opacity: calc(.12 + var(--e) * .88);
+  opacity: var(--e);
+  transition: opacity .25s linear;
   transform: translate(calc(var(--dx) * 1vw * var(--q)), calc(var(--dy) * 1vh * var(--q))) rotate(calc(var(--r) * 1deg * var(--q))) scale(calc(var(--s) + (1 - var(--s)) * var(--e)));
 }
 .js .stage-fly.fly-on .fly-hud { position: absolute; left: 50%; bottom: clamp(24px, 5vh, 48px); translate: -50% 0; display: flex; align-items: center; gap: 10px; font: 500 12px/1 var(--mono); letter-spacing: .12em; color: rgba(234, 242, 251, .6) }

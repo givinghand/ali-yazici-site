@@ -50,9 +50,12 @@ export const SCHOOLS: School[] = [
     founded: 1958,
     city: { tr: 'Eskişehir, Türkiye', en: 'Eskişehir, Türkiye' },
     place: { tr: 'Merkez kütüphane', en: 'Central library' },
-    // anadolu.edu.tr "Anadolu at a glance": açıköğretimde 1 milyonu aşkın aktif öğrenci, "mega üniversite"
+    // THE World University Rankings by Subject 2026, Business & Economics: 601–800 (timeshighereducation.com)
+    // anadolu.edu.tr "Sayılarla üniversitemiz": açıköğretimde 1 milyonu aşkın aktif öğrenci, 4 milyonu aşkın mezun
     stats: [
+      { v: { tr: 'İlk 800', en: 'Top 800' }, l: { tr: 'Dünya · İşletme ve Ekonomi (THE 2026)', en: 'World · Business & Economics (THE 2026)' } },
       { v: { tr: '1M+', en: '1M+' }, l: { tr: 'Öğrenci · dünyanın mega üniversitelerinden', en: 'Students · one of the world’s mega universities' } },
+      { v: { tr: '4M+', en: '4M+' }, l: { tr: 'Mezun ağı', en: 'Alumni network' } },
     ],
     credit: { tr: 'Wikimedia Commons (kamu malı)', en: 'Wikimedia Commons (public domain)' },
   },

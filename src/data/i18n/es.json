@@ -42,7 +42,7 @@
   "Derives concrete, rebar and formwork quantities from area, storeys and building type; prices the frame item by item with index-updated unit prices.": "Obtiene las cantidades de hormigón, armadura y encofrado a partir de la superficie, las plantas y el tipo de edificio; valora la estructura partida por partida con precios unitarios actualizados por índices.",
   "Digital Tools and Writing": "Herramientas digitales y artículos",
   "Download CV (PDF)": "Descargar CV (PDF)",
-  "Drawing of an automated warehouse assembled from scratch with racks, a stacker crane and conveyors, then running": "Dibujo de un almacén automático que se monta desde cero con estanterías, transelevador y transportadores y después se pone en marcha",
+  "Drawing of an automated warehouse built from scratch, steel racks, rails, stacker cranes, roof, electrics and conveyors, then running": "Dibujo de un almacén automático construido desde cero, estanterías de acero, raíles, transelevadores, cubierta, electricidad y transportadores, y luego en marcha",
   "Drawing title block": "Cajetín del plano",
   "Drawn by": "Dibujado por",
   "EU + Africa": "UE + África",
@@ -212,11 +212,17 @@
   "Read the paper": "Leer el artículo",
   "Work in progress": "En elaboración",
   "Site notes": "Notas de obra",
-  "3G DRS — Korteks automated warehouse (ASRS)": "3G DRS — almacén automático de Korteks (ASRS)",
+  "4M+": "4 M+",
+  "Alumni network": "Red de egresados",
+  "Completed": "Completado",
+  "Top 800": "Top 800",
+  "Worked together": "Periodo en común",
+  "World · Business & Economics (THE 2026)": "Mundo · Empresa y Economía (THE 2026)",
   "Aerial view of the white-and-black façades of the two Beach and Cavalli Apartments buildings": "Vista aérea de las fachadas blancas y negras de los dos edificios de Beach and Cavalli Apartments",
-  "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal": "Vista aérea de las torres residenciales y los bloques bajos de Tual Adalar en Kartal",
   "Beach and Cavalli Apartments — East Coast Bays, Auckland": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
-  "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Estambul"
+  "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal": "Vista aérea de las torres residenciales y los bloques bajos de Tual Adalar en Kartal",
+  "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Estambul",
+  "3G DRS — Korteks automated warehouse (ASRS)": "3G DRS — almacén automático de Korteks (ASRS)"
  },
  "cv": {
   "title": [
@@ -284,8 +290,8 @@
    "Equipo dirigido"
   ],
   "metrics.3.note": [
-   "a70e8475",
-   "Personal de obra que planifiqué y dirigí"
+   "a9ac813a",
+   "Personal de obra planificado y dirigido"
   ],
   "highlights.0.title": [
    "1ab0090e",
@@ -884,8 +890,8 @@
    "M.S. en Gestión de la Construcción"
   ],
   "education.1.degree": [
-   "f2bc8b62",
-   "Grado en Administración de Empresas"
+   "1fa4e529",
+   "B.A. Administración de Empresas (en inglés)"
   ],
   "education.2.degree": [
    "fc70f0d4",
@@ -1168,8 +1174,8 @@
    "Costes y oficina técnica"
   ],
   "badges.1.lead": [
-   "f417c6ea",
-   "Controlar las cifras, encontrar ahorros"
+   "e92c04dd",
+   "De la oferta a la liquidación final"
   ],
   "badges.1.items.0": [
    "04e64977",
@@ -1228,8 +1234,8 @@
    "Contratos"
   ],
   "badges.2.lead": [
-   "beb79f02",
-   "Detectar el riesgo sobre el papel"
+   "4f8bbf61",
+   "El riesgo gestionado en el contrato"
   ],
   "badges.2.items.0": [
    "88af7a44",
@@ -1304,7 +1310,7 @@
    "Liderazgo y negocio"
   ],
   "badges.4.lead": [
-   "8d96aec9",
+   "684d71e3",
    "Equipo, cliente y negociación"
   ],
   "badges.4.items.0": [
@@ -1331,13 +1337,37 @@
    "cce87141",
    "Equipos internacionales"
   ],
-  "experience.1.details.5": [
-   "c243c11c",
-   "Preparación y entrega en plazo de ofertas completas, con propuesta técnica y económica, documentación de calificación y garantías."
+  "education.0.title": [
+   "8970638f",
+   "Gestión de la Construcción"
   ],
-  "experience.3.kpis.3.1": [
-   "54a760b5",
-   "plantas, dos edificios, sótano común"
+  "education.1.title": [
+   "94559f53",
+   "Administración de Empresas"
+  ],
+  "education.2.title": [
+   "53c9aab3",
+   "Ingeniería Civil"
+  ],
+  "education.0.level": [
+   "b120410e",
+   "Máster (M.S.)"
+  ],
+  "education.1.level": [
+   "ae4091df",
+   "Grado"
+  ],
+  "education.2.level": [
+   "4595dfa6",
+   "Grado (B.Sc.)"
+  ],
+  "education.1.medium": [
+   "1b9ae0bb",
+   "Inglés"
+  ],
+  "education.2.medium": [
+   "1b9ae0bb",
+   "Inglés"
   ],
   "experience.4.details.5": [
    "6da79c25",
@@ -1346,6 +1376,14 @@
   "experience.5.details.5": [
    "b350def5",
    "Dirección de obra en inglés con cuadrillas multinacionales, partes diarios y hojas de horas."
+  ],
+  "experience.3.kpis.3.1": [
+   "54a760b5",
+   "plantas, dos edificios, sótano común"
+  ],
+  "experience.1.details.5": [
+   "c243c11c",
+   "Preparación y entrega en plazo de ofertas completas, con propuesta técnica y económica, documentación de calificación y garantías."
   ]
  },
  "countries": {

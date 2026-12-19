@@ -51,7 +51,7 @@
         "value": 0,
         "suffix": "+",
         "label": "Yönetilen ekip",
-        "note": "Sahada planladığım ve yönettiğim personel"
+        "note": "Sahada planlanan ve yönetilen personel"
       }
     ],
     "highlights": [
@@ -544,19 +544,27 @@
         "school": "University of Maryland",
         "degree": "M.S. İnşaat Yönetimi (Construction Management)",
         "start": "2025-09",
-        "end": "2027-09"
+        "end": "2027-09",
+        "title": "İnşaat Yönetimi",
+        "level": "Yüksek lisans"
       },
       {
         "school": "Anadolu Üniversitesi",
-        "degree": "İşletme (Lisans)",
+        "degree": "İşletme (İngilizce, Lisans)",
         "start": "2021-09",
-        "end": "2024-07"
+        "end": "2024-07",
+        "title": "İşletme",
+        "level": "Lisans",
+        "medium": "İngilizce"
       },
       {
         "school": "İstanbul Teknik Üniversitesi",
         "degree": "İnşaat Mühendisliği (İngilizce, Lisans)",
         "start": "2016-09",
-        "end": "2021-07"
+        "end": "2021-07",
+        "title": "İnşaat Mühendisliği",
+        "level": "Lisans",
+        "medium": "İngilizce"
       }
     ],
     "certifications": [
@@ -766,7 +774,7 @@
       ],
       "enter": "Giriş",
       "scroll": "Kaydır",
-      "now_role": "ÜÇGE DRS · Saha Operasyonları Süpervizörü",
+      "now_role": "3G DRS · Saha Operasyonları Süpervizörü",
       "now_sub": "Depo raf sistemleri · Mayıs 2026'dan beri",
       "last_proj": "Son teslim: Folkart",
       "last_sub": "İzmir · Dünya Bankası standartlarında karma kullanım projesi",
@@ -819,7 +827,7 @@
       {
         "icon": "cost",
         "group": "Maliyet ve teknik ofis",
-        "lead": "Rakamı tutan, tasarrufu çıkaran",
+        "lead": "Tekliften kesin hesaba",
         "items": [
           "Maliyet tasarrufu",
           "Bütçe kontrolü",
@@ -839,7 +847,7 @@
       {
         "icon": "doc",
         "group": "Sözleşme ve hukuk",
-        "lead": "Riski kâğıt üzerinde yakalamak",
+        "lead": "Riskin sözleşmede yönetimi",
         "items": [
           "FIDIC",
           "Taşeron sözleşmeleri",
@@ -868,7 +876,7 @@
       {
         "icon": "users",
         "group": "Liderlik ve iş",
-        "lead": "Ekip, müşteri ve masa",
+        "lead": "Ekip, müşteri ve müzakere",
         "items": [
           "Ekip liderliği",
           "Müzakere",
@@ -919,7 +927,7 @@
         "value": 0,
         "suffix": "+",
         "label": "Team managed",
-        "note": "Site staff I planned and managed"
+        "note": "Site staff planned and managed"
       }
     ],
     "highlights": [
@@ -1412,19 +1420,27 @@
         "school": "University of Maryland",
         "degree": "M.S. Construction Management",
         "start": "2025-09",
-        "end": "2027-09"
+        "end": "2027-09",
+        "title": "Construction Management",
+        "level": "Master of Science"
       },
       {
         "school": "Anadolu University",
-        "degree": "B.A. Business Administration",
+        "degree": "B.A. Business Administration (English)",
         "start": "2021-09",
-        "end": "2024-07"
+        "end": "2024-07",
+        "title": "Business Administration",
+        "level": "Bachelor’s",
+        "medium": "English"
       },
       {
         "school": "Istanbul Technical University",
         "degree": "B.Sc. Civil Engineering (English)",
         "start": "2016-09",
-        "end": "2021-07"
+        "end": "2021-07",
+        "title": "Civil Engineering",
+        "level": "Bachelor of Science",
+        "medium": "English"
       }
     ],
     "certifications": [
@@ -1634,7 +1650,7 @@
       ],
       "enter": "Enter",
       "scroll": "Scroll",
-      "now_role": "ÜÇGE DRS · Site Operations Supervisor",
+      "now_role": "3G DRS · Site Operations Supervisor",
       "now_sub": "Warehouse racking systems · since May 2026",
       "last_proj": "Last delivered: Folkart",
       "last_sub": "İzmir · World Bank–standard mixed-use project",
@@ -1687,7 +1703,7 @@
       {
         "icon": "cost",
         "group": "Cost & technical office",
-        "lead": "Keeping the numbers, finding the savings",
+        "lead": "From tender to final account",
         "items": [
           "Cost savings",
           "Budget control",
@@ -1707,7 +1723,7 @@
       {
         "icon": "doc",
         "group": "Contracts",
-        "lead": "Catching risk on paper",
+        "lead": "Risk managed in the contract",
         "items": [
           "FIDIC",
           "Subcontracts",
@@ -1736,7 +1752,7 @@
       {
         "icon": "users",
         "group": "Leadership & business",
-        "lead": "Crew, client and the table",
+        "lead": "Team, client and negotiation",
         "items": [
           "Team leadership",
           "Negotiation",

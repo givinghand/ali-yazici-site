@@ -15,7 +15,7 @@ const logo = (s: string) => { for (const ext of ['svg', 'png', 'webp']) if (fs.e
 const yr = (s: string | null) => (s ? s.slice(0, 4) : T('Bugün', 'Now'));
 ---
 <div class="tl" data-tl>
-  <div class="tl-rail" aria-hidden="true"><i></i></div>
+  <div class="tl-rail" aria-hidden="true"><i></i><b class="tl-puck"></b></div>
   {t.experience.map((e: any, i: number) => {
     const lg = logo(slugify(e.org));
     return (

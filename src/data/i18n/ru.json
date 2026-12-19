@@ -42,7 +42,7 @@
   "Derives concrete, rebar and formwork quantities from area, storeys and building type; prices the frame item by item with index-updated unit prices.": "Определяет объёмы бетона, арматуры и опалубки по площади, этажности и типу здания; рассчитывает стоимость каркаса по позициям с индексированными расценками.",
   "Digital Tools and Writing": "Цифровые инструменты и публикации",
   "Download CV (PDF)": "Скачать резюме (PDF)",
-  "Drawing of an automated warehouse assembled from scratch with racks, a stacker crane and conveyors, then running": "Чертёж автоматизированного склада, который собирается с нуля из стеллажей, штабелёра и конвейеров, а затем начинает работать",
+  "Drawing of an automated warehouse built from scratch, steel racks, rails, stacker cranes, roof, electrics and conveyors, then running": "Чертёж автоматизированного склада, построенного с нуля: стальные стеллажи, рельсы, штабелёры, кровля, электрика и конвейеры, затем запуск",
   "Drawing title block": "Штамп чертежа",
   "Drawn by": "Разработал",
   "EU + Africa": "ЕС + Африка",
@@ -212,11 +212,17 @@
   "Read the paper": "Читать статью",
   "Work in progress": "В работе",
   "Site notes": "Заметки с площадки",
-  "3G DRS — Korteks automated warehouse (ASRS)": "3G DRS — автоматизированный склад Korteks (ASRS)",
+  "4M+": "4 млн+",
+  "Alumni network": "Сеть выпускников",
+  "Completed": "Завершено",
+  "Top 800": "Топ-800",
+  "Worked together": "Совместная работа",
+  "World · Business & Economics (THE 2026)": "Мир · Бизнес и экономика (THE 2026)",
   "Aerial view of the white-and-black façades of the two Beach and Cavalli Apartments buildings": "Вид с воздуха на бело-чёрные фасады двух корпусов Beach and Cavalli Apartments",
-  "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal": "Вид с воздуха на жилые башни и малоэтажные корпуса Tual Adalar в Картале",
   "Beach and Cavalli Apartments — East Coast Bays, Auckland": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
-  "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul": "Tual Adalar (Emlak Konut — Dağ Holding), Картал, Стамбул"
+  "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal": "Вид с воздуха на жилые башни и малоэтажные корпуса Tual Adalar в Картале",
+  "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul": "Tual Adalar (Emlak Konut — Dağ Holding), Картал, Стамбул",
+  "3G DRS — Korteks automated warehouse (ASRS)": "3G DRS — автоматизированный склад Korteks (ASRS)"
  },
  "cv": {
   "title": [
@@ -284,8 +290,8 @@
    "Команда в подчинении"
   ],
   "metrics.3.note": [
-   "a70e8475",
-   "Персонал площадки, работу которого я планировал и которым руководил"
+   "a9ac813a",
+   "Персонал площадки: планирование и управление"
   ],
   "highlights.0.title": [
    "1ab0090e",
@@ -884,8 +890,8 @@
    "Магистр (M.S.) по управлению строительством"
   ],
   "education.1.degree": [
-   "f2bc8b62",
-   "Бакалавр делового администрирования"
+   "1fa4e529",
+   "Бакалавр, бизнес-администрирование (на английском)"
   ],
   "education.2.degree": [
    "fc70f0d4",
@@ -1168,8 +1174,8 @@
    "Стоимость и техотдел"
   ],
   "badges.1.lead": [
-   "f417c6ea",
-   "Держу цифры, нахожу экономию"
+   "e92c04dd",
+   "От тендера до окончательного расчёта"
   ],
   "badges.1.items.0": [
    "04e64977",
@@ -1228,8 +1234,8 @@
    "Договоры"
   ],
   "badges.2.lead": [
-   "beb79f02",
-   "Выявляю риски на бумаге"
+   "4f8bbf61",
+   "Управление рисками в договоре"
   ],
   "badges.2.items.0": [
    "88af7a44",
@@ -1304,7 +1310,7 @@
    "Лидерство и бизнес"
   ],
   "badges.4.lead": [
-   "8d96aec9",
+   "684d71e3",
    "Команда, заказчик и переговоры"
   ],
   "badges.4.items.0": [
@@ -1331,13 +1337,37 @@
    "cce87141",
    "Международные команды"
   ],
-  "experience.1.details.5": [
-   "c243c11c",
-   "Подготовка и своевременная подача полных тендерных пакетов: техническое и коммерческое предложения, квалификационные документы и гарантии."
+  "education.0.title": [
+   "8970638f",
+   "Управление строительством"
   ],
-  "experience.3.kpis.3.1": [
-   "54a760b5",
-   "этажей, два корпуса, общий подвал"
+  "education.1.title": [
+   "94559f53",
+   "Бизнес-администрирование"
+  ],
+  "education.2.title": [
+   "53c9aab3",
+   "Гражданское строительство"
+  ],
+  "education.0.level": [
+   "b120410e",
+   "Магистр (M.S.)"
+  ],
+  "education.1.level": [
+   "ae4091df",
+   "Бакалавриат"
+  ],
+  "education.2.level": [
+   "4595dfa6",
+   "Бакалавриат (B.Sc.)"
+  ],
+  "education.1.medium": [
+   "1b9ae0bb",
+   "Английский"
+  ],
+  "education.2.medium": [
+   "1b9ae0bb",
+   "Английский"
   ],
   "experience.4.details.5": [
    "6da79c25",
@@ -1346,6 +1376,14 @@
   "experience.5.details.5": [
    "b350def5",
    "Руководство площадкой на английском языке с многонациональными бригадами, ежедневные отчёты и табели."
+  ],
+  "experience.3.kpis.3.1": [
+   "54a760b5",
+   "этажей, два корпуса, общий подвал"
+  ],
+  "experience.1.details.5": [
+   "c243c11c",
+   "Подготовка и своевременная подача полных тендерных пакетов: техническое и коммерческое предложения, квалификационные документы и гарантии."
   ]
  },
  "countries": {

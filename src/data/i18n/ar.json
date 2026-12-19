@@ -42,7 +42,7 @@
   "Derives concrete, rebar and formwork quantities from area, storeys and building type; prices the frame item by item with index-updated unit prices.": "يستخرج كميات الخرسانة وحديد التسليح والقوالب من المساحة وعدد الطوابق ونوع المبنى؛ ويسعّر الهيكل بنداً بنداً بأسعار وحدات محدّثة بالمؤشرات.",
   "Digital Tools and Writing": "الأدوات الرقمية والمقالات",
   "Download CV (PDF)": "تنزيل السيرة الذاتية (PDF)",
-  "Drawing of an automated warehouse assembled from scratch with racks, a stacker crane and conveyors, then running": "رسم لمستودع آلي يُبنى من الصفر بالرفوف والرافعة المكدِّسة والسيور الناقلة ثم يبدأ العمل",
+  "Drawing of an automated warehouse built from scratch, steel racks, rails, stacker cranes, roof, electrics and conveyors, then running": "رسم لمستودع آلي يُبنى من الصفر: رفوف فولاذية وسكك ورافعات تكديس وسقف وأعمال كهربائية وسيور ناقلة، ثم يبدأ التشغيل",
   "Drawing title block": "إطار بيانات اللوحة",
   "Drawn by": "رسم",
   "EU + Africa": "أوروبا + أفريقيا",
@@ -212,11 +212,17 @@
   "Read the paper": "اقرأ الورقة",
   "Work in progress": "قيد الإعداد",
   "Site notes": "ملاحظات من الموقع",
-  "3G DRS — Korteks automated warehouse (ASRS)": "3G DRS — مستودع Korteks الآلي (ASRS)",
+  "4M+": "+4 ملايين",
+  "Alumni network": "شبكة الخريجين",
+  "Completed": "مكتمل",
+  "Top 800": "أفضل 800",
+  "Worked together": "فترة العمل المشترك",
+  "World · Business & Economics (THE 2026)": "العالم · الأعمال والاقتصاد (THE 2026)",
   "Aerial view of the white-and-black façades of the two Beach and Cavalli Apartments buildings": "منظر جوي للواجهات البيضاء والسوداء لمبنيي Beach and Cavalli Apartments",
-  "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal": "منظر جوي لأبراج Tual Adalar السكنية ومبانيها المنخفضة في Kartal",
   "Beach and Cavalli Apartments — East Coast Bays, Auckland": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
-  "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul": "Tual Adalar (Emlak Konut — Dağ Holding)، Kartal، إسطنبول"
+  "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal": "منظر جوي لأبراج Tual Adalar السكنية ومبانيها المنخفضة في Kartal",
+  "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul": "Tual Adalar (Emlak Konut — Dağ Holding)، Kartal، إسطنبول",
+  "3G DRS — Korteks automated warehouse (ASRS)": "3G DRS — مستودع Korteks الآلي (ASRS)"
  },
  "cv": {
   "title": [
@@ -284,8 +290,8 @@
    "الفريق المُدار"
   ],
   "metrics.3.note": [
-   "a70e8475",
-   "كوادر الموقع التي خططت لعملها وأدرتها"
+   "a9ac813a",
+   "طاقم موقع تم تخطيطه وإدارته"
   ],
   "highlights.0.title": [
    "1ab0090e",
@@ -884,8 +890,8 @@
    "ماجستير العلوم في إدارة التشييد"
   ],
   "education.1.degree": [
-   "f2bc8b62",
-   "بكالوريوس إدارة الأعمال"
+   "1fa4e529",
+   "بكالوريوس إدارة الأعمال (باللغة الإنجليزية)"
   ],
   "education.2.degree": [
    "fc70f0d4",
@@ -1168,8 +1174,8 @@
    "التكاليف والمكتب الفني"
   ],
   "badges.1.lead": [
-   "f417c6ea",
-   "ضبط الأرقام واكتشاف الوفورات"
+   "e92c04dd",
+   "من العطاء إلى الحساب الختامي"
   ],
   "badges.1.items.0": [
    "04e64977",
@@ -1228,8 +1234,8 @@
    "العقود"
   ],
   "badges.2.lead": [
-   "beb79f02",
-   "رصد المخاطر على الورق"
+   "4f8bbf61",
+   "إدارة المخاطر في العقد"
   ],
   "badges.2.items.0": [
    "88af7a44",
@@ -1304,8 +1310,8 @@
    "القيادة والأعمال"
   ],
   "badges.4.lead": [
-   "8d96aec9",
-   "الفريق والعميل وطاولة التفاوض"
+   "684d71e3",
+   "الفريق والعميل والتفاوض"
   ],
   "badges.4.items.0": [
    "7e911e2f",
@@ -1331,13 +1337,37 @@
    "cce87141",
    "فرق دولية"
   ],
-  "experience.1.details.5": [
-   "c243c11c",
-   "إعداد حزم العروض كاملة وتقديمها في موعدها، مع العرضين الفني والمالي ووثائق التأهيل والضمانات."
+  "education.0.title": [
+   "8970638f",
+   "إدارة التشييد"
   ],
-  "experience.3.kpis.3.1": [
-   "54a760b5",
-   "طوابق، مبنيان، قبو مشترك"
+  "education.1.title": [
+   "94559f53",
+   "إدارة الأعمال"
+  ],
+  "education.2.title": [
+   "53c9aab3",
+   "الهندسة المدنية"
+  ],
+  "education.0.level": [
+   "b120410e",
+   "ماجستير العلوم"
+  ],
+  "education.1.level": [
+   "ae4091df",
+   "بكالوريوس"
+  ],
+  "education.2.level": [
+   "4595dfa6",
+   "بكالوريوس العلوم"
+  ],
+  "education.1.medium": [
+   "1b9ae0bb",
+   "بالإنجليزية"
+  ],
+  "education.2.medium": [
+   "1b9ae0bb",
+   "بالإنجليزية"
   ],
   "experience.4.details.5": [
    "6da79c25",
@@ -1346,6 +1376,14 @@
   "experience.5.details.5": [
    "b350def5",
    "إدارة الموقع باللغة الإنجليزية مع فرق متعددة الجنسيات، وتقارير يومية وكشوف حضور."
+  ],
+  "experience.3.kpis.3.1": [
+   "54a760b5",
+   "طوابق، مبنيان، قبو مشترك"
+  ],
+  "experience.1.details.5": [
+   "c243c11c",
+   "إعداد حزم العروض كاملة وتقديمها في موعدها، مع العرضين الفني والمالي ووثائق التأهيل والضمانات."
   ]
  },
  "countries": {

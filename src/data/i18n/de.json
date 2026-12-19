@@ -42,7 +42,7 @@
   "Derives concrete, rebar and formwork quantities from area, storeys and building type; prices the frame item by item with index-updated unit prices.": "Leitet Beton-, Bewehrungs- und Schalungsmengen aus Fläche, Geschossen und Gebäudetyp ab; kalkuliert den Rohbau Position für Position mit indexierten Einheitspreisen.",
   "Digital Tools and Writing": "Digitale Tools und Fachbeiträge",
   "Download CV (PDF)": "Lebenslauf herunterladen (PDF)",
-  "Drawing of an automated warehouse assembled from scratch with racks, a stacker crane and conveyors, then running": "Zeichnung eines automatischen Lagers, das aus Regalen, Regalbediengerät und Förderern entsteht und dann in Betrieb geht",
+  "Drawing of an automated warehouse built from scratch, steel racks, rails, stacker cranes, roof, electrics and conveyors, then running": "Zeichnung eines automatischen Lagers, das von Grund auf mit Stahlregalen, Schienen, Regalbediengeräten, Dach, Elektrik und Fördertechnik entsteht und dann in Betrieb geht",
   "Drawing title block": "Plankopf",
   "Drawn by": "Gezeichnet",
   "EU + Africa": "EU + Afrika",
@@ -212,11 +212,17 @@
   "Read the paper": "Artikel lesen",
   "Work in progress": "In Bearbeitung",
   "Site notes": "Baustellennotizen",
-  "3G DRS — Korteks automated warehouse (ASRS)": "3G DRS — automatisches Lager von Korteks (ASRS)",
+  "4M+": "4 Mio.+",
+  "Alumni network": "Absolventennetzwerk",
+  "Completed": "Abgeschlossen",
+  "Top 800": "Top 800",
+  "Worked together": "Gemeinsame Zeit",
+  "World · Business & Economics (THE 2026)": "Welt · Wirtschaft (THE 2026)",
   "Aerial view of the white-and-black façades of the two Beach and Cavalli Apartments buildings": "Luftaufnahme der weiß-schwarzen Fassaden der beiden Gebäude von Beach and Cavalli Apartments",
-  "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal": "Luftaufnahme der Wohntürme und niedrigen Blöcke von Tual Adalar in Kartal",
   "Beach and Cavalli Apartments — East Coast Bays, Auckland": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
-  "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul"
+  "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal": "Luftaufnahme der Wohntürme und niedrigen Blöcke von Tual Adalar in Kartal",
+  "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul",
+  "3G DRS — Korteks automated warehouse (ASRS)": "3G DRS — automatisches Lager von Korteks (ASRS)"
  },
  "cv": {
   "title": [
@@ -284,8 +290,8 @@
    "Geführtes Team"
   ],
   "metrics.3.note": [
-   "a70e8475",
-   "Baustellenpersonal, das ich geplant und geführt habe"
+   "a9ac813a",
+   "Geplantes und geführtes Baustellenpersonal"
   ],
   "highlights.0.title": [
    "1ab0090e",
@@ -884,8 +890,8 @@
    "M.S. Construction Management (Baumanagement)"
   ],
   "education.1.degree": [
-   "f2bc8b62",
-   "B.A. Betriebswirtschaftslehre"
+   "1fa4e529",
+   "B.A. Betriebswirtschaftslehre (englischsprachig)"
   ],
   "education.2.degree": [
    "fc70f0d4",
@@ -1168,8 +1174,8 @@
    "Kosten und technisches Büro"
   ],
   "badges.1.lead": [
-   "f417c6ea",
-   "Zahlen im Griff, Einsparungen im Blick"
+   "e92c04dd",
+   "Vom Angebot bis zur Schlussabrechnung"
   ],
   "badges.1.items.0": [
    "04e64977",
@@ -1228,8 +1234,8 @@
    "Verträge"
   ],
   "badges.2.lead": [
-   "beb79f02",
-   "Risiken auf dem Papier erkennen"
+   "4f8bbf61",
+   "Risikosteuerung im Vertrag"
   ],
   "badges.2.items.0": [
    "88af7a44",
@@ -1304,8 +1310,8 @@
    "Führung und Business"
   ],
   "badges.4.lead": [
-   "8d96aec9",
-   "Team, Kunde und Verhandlungstisch"
+   "684d71e3",
+   "Team, Kunde und Verhandlung"
   ],
   "badges.4.items.0": [
    "7e911e2f",
@@ -1331,13 +1337,37 @@
    "cce87141",
    "Internationale Teams"
   ],
-  "experience.1.details.5": [
-   "c243c11c",
-   "Erstellung und fristgerechte Abgabe vollständiger Angebotspakete mit technischem und finanziellem Angebot, Qualifikations- und Bürgschaftsunterlagen."
+  "education.0.title": [
+   "8970638f",
+   "Baumanagement"
   ],
-  "experience.3.kpis.3.1": [
-   "54a760b5",
-   "Geschosse, zwei Gebäude, gemeinsames UG"
+  "education.1.title": [
+   "94559f53",
+   "Betriebswirtschaftslehre"
+  ],
+  "education.2.title": [
+   "53c9aab3",
+   "Bauingenieurwesen"
+  ],
+  "education.0.level": [
+   "b120410e",
+   "Master of Science"
+  ],
+  "education.1.level": [
+   "ae4091df",
+   "Bachelor"
+  ],
+  "education.2.level": [
+   "4595dfa6",
+   "Bachelor of Science"
+  ],
+  "education.1.medium": [
+   "1b9ae0bb",
+   "Englisch"
+  ],
+  "education.2.medium": [
+   "1b9ae0bb",
+   "Englisch"
   ],
   "experience.4.details.5": [
    "6da79c25",
@@ -1346,6 +1376,14 @@
   "experience.5.details.5": [
    "b350def5",
    "Baustellenführung auf Englisch mit multinationalen Kolonnen, Tagesberichte und Stundenzettel."
+  ],
+  "experience.3.kpis.3.1": [
+   "54a760b5",
+   "Geschosse, zwei Gebäude, gemeinsames UG"
+  ],
+  "experience.1.details.5": [
+   "c243c11c",
+   "Erstellung und fristgerechte Abgabe vollständiger Angebotspakete mit technischem und finanziellem Angebot, Qualifikations- und Bürgschaftsunterlagen."
   ]
  },
  "countries": {

@@ -1,30 +1,41 @@
 ---
+// İş programı: her rol bir çubuk. Satır, aşağıdaki deneyim kartına bağlanır (#p-i);
+// çubuk içinde yıl aralığı ve süre yazar, üzerine gelince satır ve çubuk vurgulanır.
 import { cv, NOW } from '../data/site';
-import { loc, type Lang } from '../i18n';
+import { loc, tt, type Lang } from '../i18n';
 const { lang = 'tr' } = Astro.props as { lang?: Lang };
+const T = tt(lang);
 const ex = cv[lang].experience;
 const Y0 = 2021, Y1 = 2027;
 const pos = (ym: string) => { const [y, m] = ym.split('-').map(Number); return ((y - Y0) * 12 + m - 1) / ((Y1 - Y0) * 12) * 100; };
+const mon = (ym: string) => { const [y, m] = ym.split('-').map(Number); return y * 12 + m - 1; };
 const years = Array.from({ length: Y1 - Y0 }, (_, i) => Y0 + i);
 const keys = loc(lang, { site: 'Saha', tender: 'İhale', office: 'Teknik ofis', quality: 'Kalite', today: 'Bugün' }, { site: 'Site', tender: 'Tender', office: 'Technical office', quality: 'Quality', today: 'Today' });
-const rows = [...ex].reverse();
+const mo = T('ay', 'mo');
+const rows = ex.map((e: any, k: number) => ({ e, k })).reverse();
+const yy = (s: string | null) => (s ? `’${s.slice(2, 4)}` : T('bugün', 'now'));
 ---
 <div class="gantt rv" dir="ltr">
   <div class="g-axis">{years.map((y) => <span style={`left:${pos(`${y}-01`)}%`}>{y}</span>)}</div>
-  {rows.map((e: any, i: number) => {
+  {rows.map(({ e, k }: any, i: number) => {
     const l = pos(e.start), r = pos(e.end || NOW) + 100 / 72;
+    const n = mon(e.end || NOW) - mon(e.start) + 1;
     return (
-      <div class="g-row">
-        <div><b>{e.org}</b><small>{e.role}</small></div>
-        <div class="g-track"><span class:list={['g-bar', e.fn, { now: !e.end }]} data-s style={`--l:${l}%;--w:${r - l}%;--s:0;--d:${i * 0.12}s`}></span></div>
-      </div>
+      <a class:list={['g-row', e.fn]} href={`#p-${k}`} style={`--i:${i}`}>
+        <div class="g-lab"><b>{e.org}</b><small>{e.role}</small></div>
+        <div class="g-track">
+          <span class:list={['g-bar', e.fn, { now: !e.end }]} data-s style={`--l:${l}%;--w:${r - l}%;--s:0;--d:${i * 0.12}s`}>
+            <em>{r - l > 14 && `${yy(e.start)}–${yy(e.end)} · `}{n} {mo}</em>
+          </span>
+        </div>
+      </a>
     );
   })}
   <div class="g-today" style={`--t:${pos(NOW) / 100 + 1 / 72}`}><span>{keys.today} · {NOW.replace('-', '.')}</span></div>
 </div>
 <div class="g-key" dir="ltr">
-  <span><i style="background:var(--acc)"></i>{keys.site}</span>
-  <span><i style="background:#f0b4a4"></i>{keys.tender}</span>
-  <span><i style="background:#8fb3d9"></i>{keys.office}</span>
-  <span><i style="background:#eaf2fb"></i>{keys.quality}</span>
+  <span><i class="site"></i>{keys.site}</span>
+  <span><i class="tender"></i>{keys.tender}</span>
+  <span><i class="office"></i>{keys.office}</span>
+  <span><i class="quality"></i>{keys.quality}</span>
 </div>

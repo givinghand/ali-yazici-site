@@ -6,6 +6,7 @@ import { PUBLIC_SITE } from '../data/site';
 import { enSlug } from '../data/enslugs';
 import { fmtDate, readMins } from '../data/site';
 import { tt, catName, href, type Lang } from '../i18n';
+import { withPostImages } from '../data/post-images';
 interface Props { lang?: Lang; post: any; next: any; prev: any }
 const { lang = 'tr', post, next, prev } = Astro.props;
 const T = tt(lang), tr = lang === 'tr';
@@ -43,7 +44,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
         <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}><span>{h.text.replace(/^\d+\.\s+/, '')}</span></a></li>)}</ol>
       </nav>
     )}
-    <div class="article prose"><Content /></div>
+    {post.rendered?.html ? <div class="article prose" set:html={withPostImages(post.rendered.html, post.id, tr ? 'tr' : 'en')} /> : <div class="article prose"><Content /></div>}
     <footer class="article" style="margin-top:56px">
       {d.tags.length > 0 && <ul class="chips">{d.tags.map((g: string) => <li>#{g}</li>)}</ul>}
       {related.length > 0 && (

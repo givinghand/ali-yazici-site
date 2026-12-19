@@ -10,7 +10,9 @@ This procedure is a management model that gets the subcontractor to do what it m
 
 The legal references are Turkish (Labour Code, Code of Obligations, Commercial Code), but the logic applies to most jurisdictions.
 
-## 1. Core principle: leverage is built before work starts
+## 1. Core principle
+
+**Leverage is built before work starts.**
 
 The aim is to prevent subcontractor-driven delays, scope disputes, walk-offs, demands for more money and wage crises before they happen, and when they do happen, to respond through a system announced in advance and written into the contract, not through personal initiative.
 
@@ -45,7 +47,7 @@ The three cases below are where this procedure comes from. The common root cause
 | Ten days before completion the subcontractor said "this price doesn't work for me" and pulled its workers, demanding more money. | Bond and accumulated retention should have been held, a "price disputes do not stop work" clause should have existed, the price complaint should have shown up weeks earlier in early warning, and a back-up crew should have been ready (Sections 8 and 10-B). |
 | The core driller did not clean up the water from its own work and used the water as an excuse to slow down. | The scope matrix should have assigned "collection of water, slurry and waste from own activity" clearly to the subcontractor; after notice and a deadline the work should have been given to a third party and the cost deducted (Sections 6 and 10-A). |
 
-## 4. Selection and prequalification
+## 4. Selection
 
 Pick the bid that can **finish** the job, not the cheapest one. A subcontractor's financial strength is its capacity to pay its workers, and that capacity is measured at selection.
 
@@ -63,7 +65,7 @@ Pick the bid that can **finish** the job, not the cheapest one. A subcontractor'
 
 I explain how to check the price in the post on [unit rate analysis](/en/posts/how-to-do-unit-rate-analysis).
 
-## 5. Clauses the contract must contain
+## 5. Contract clauses
 
 The only way to remove the "it's not in the contract" answer on site is to write the scope **inclusively, not exclusively**: everything needed to complete the work is in the subcontractor's scope, not just what is listed, and exceptions are named one by one.
 
@@ -144,7 +146,7 @@ In Turkey, mediation is a precondition for commercial money claims and damages s
 
 Grounds for termination are listed one by one: stopping work despite notice, staying persistently below the histogram, unapproved sub-subcontractors, unpaid wages, serious HSE breaches, forged gate documents. On termination the bond is called, the extra cost of completing the work with another contractor and the delay damages are recovered from the subcontractor, and the state of the work is recorded. General provisions on default (Code of Obligations arts. 123–125) also apply.
 
-## 6. Mobilisation and scope handover
+## 6. Mobilisation
 
 Before the subcontractor enters site, a kick-off meeting is held; its minutes form part of the contract.
 
@@ -171,7 +173,7 @@ C = Company, S = the subcontractor concerned. A separate matrix is prepared for 
 
 > **Gaps on the Company's side:** if something such as permanent drainage is the Company's responsibility, write it honestly against the Company in the matrix and fix it. Otherwise the subcontractor uses that gap as a fair excuse for not doing its own work, and your leverage weakens.
 
-## 7. Progress payments, wage security and the document gate
+## 7. Payments and the gate
 
 Wage security is not a separate audit; it is **a mandatory step in the payment flow.** A payment that has not passed the document gate does not go to approval. That way a wage problem is caught in the first month, not after four months of arrears. I explain the overall payment flow in [what is a progress payment](/en/posts/what-is-a-progress-payment-hakedis).
 
@@ -197,7 +199,7 @@ Wage security is not a separate audit; it is **a mandatory step in the payment f
 
 > **Make it visible on site:** put this notice on the site board and in the changing area: "If you are not paid on time, tell the site manager's office. Reports are kept confidential." This one step gives months of warning before a wage crisis.
 
-## 8. Site monitoring and early warning
+## 8. Early warning
 
 A walk-off or a demand for more money never comes out of nowhere; it signals weeks ahead. The indicators below are scored in the weekly review; a subcontractor with two or more red indicators gets a meeting at project manager level.
 
@@ -275,7 +277,7 @@ An unpaid worker staging a protest at height or in a dangerous spot is first a *
 5. Management, HSE and legal are informed; an incident record is drawn up. Psychosocial support (occupational health service, workplace doctor) is offered to the worker and witnesses.
 6. A root cause review asks: why did the document gate fail, was there an unapproved sub-subcontractor, why was the early warning missed?
 
-## 11. Close-out and release of the bond
+## 11. Close-out and bond
 
 The bond and retention are not released until, beyond the quality of the work, **it is documented that labour obligations are settled.** Close-out checklist:
 
@@ -288,7 +290,7 @@ The bond and retention are not released until, beyond the quality of the work, *
 
 Releases signed by workers are not enough on their own; payment must be proven by bank slip.
 
-## 12. Roles and responsibilities
+## 12. Roles
 
 | Activity | Site eng. | Site manager | Project mgr | Procurement | Accounts | Legal / HSE |
 |---|---|---|---|---|---|---|
@@ -331,4 +333,4 @@ Releases signed by workers are not enough on their own; payment must be proven b
 
 In subcontractor management, leverage is built before work starts and held to the end: an inclusive contract, a scope matrix, a document gate, bond and retention, early warning and an enforcement ladder announced in advance. The system is as fair as it is firm: a subcontractor with a fair claim is paid on time, and blackmail is not rewarded.
 
-<small>The sample clauses are a guide and should be reviewed by legal counsel before use in a contract. Legal references are for general information.</small>
+<p class="fine">The sample clauses are a guide and should be reviewed by legal counsel before use in a contract. Legal references are for general information.</p>

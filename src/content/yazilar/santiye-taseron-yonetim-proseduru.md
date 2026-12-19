@@ -8,7 +8,9 @@ tags: [taşeron, sözleşme, hakediş, teminat, saha-yönetimi]
 
 Bu prosedür, taşeronun yapması gerekeni zamanında, eksiksiz ve ek pazarlığa açmadan yapmasını sağlayan, işçi ücretlerini güvenceye alan ve ana yüklenicinin kozunu iş sonuna kadar elde tutan bir yönetim modelidir. Kapsamı sözleşme hazırlığından kesin hesap ve teminat iadesine kadar taşeronun tüm süreci; taşeronun kullandığı alt taşeronlar da dahil.
 
-## 1. Temel ilke: koz iş başlamadan kurulur
+## 1. Temel ilke
+
+**Koz iş başlamadan kurulur.**
 
 Amaç; taşeron kaynaklı gecikme, kapsam tartışması, iş bırakma, ek para baskısı ve ücret krizlerini oluşmadan önlemek, oluştuğunda da kişisel inisiyatife değil, önceden ilan edilmiş ve sözleşmeye bağlanmış bir sisteme göre müdahale etmektir.
 
@@ -43,7 +45,7 @@ Aşağıdaki üç vaka bu prosedürün çıkış noktasıdır. Ortak kök neden 
 | Bitime 10 gün kala taşeron "bu maliyet beni kurtarmıyor" diyerek işçisini çekti; ek para baskısı oluştu. | Teminat ve birikmiş kesinti elde olmalı, "fiyat uyuşmazlığı işi durdurmaz" maddesi bulunmalı, fiyat şikâyeti erken uyarıda haftalar önce görülmeli ve yedek ekip hazır tutulmalıydı (Bölüm 8 ve 10-B). |
 | Karotçu kendi imalatından çıkan suyu temizlemedi, suyu bahane ederek işi yavaşlattı. | Kapsam matrisinde "kendi faaliyetinden doğan su, çamur ve atığın toplanması" açıkça taşerona yazılmalı; ihtar ve süre sonunda iş üçüncü kişiye yaptırılıp masraf kesilmeliydi (Bölüm 6 ve 10-A). |
 
-## 4. Taşeron seçimi ve ön yeterlilik
+## 4. Taşeron seçimi
 
 En ucuz teklif değil, işi **bitirebilecek** teklif seçilir. Taşeronun finansal gücü, işçisine maaş ödeyebilme kapasitesidir; bu kapasite seçim aşamasında ölçülür.
 
@@ -61,7 +63,7 @@ En ucuz teklif değil, işi **bitirebilecek** teklif seçilir. Taşeronun finans
 
 Fiyatın nasıl analiz edileceğini [birim fiyat analizi yazısında](/yazilar/birim-fiyat-analizi-nasil-yapilir) anlattım.
 
-## 5. Sözleşmede olması gereken maddeler
+## 5. Sözleşme maddeleri
 
 Sahada "sözleşmede yazmıyor" cevabını ortadan kaldırmanın tek yolu, kapsamı **dışlayarak değil kapsayarak** yazmaktır: listede yazanlar değil, işin tamamlanması için gereken her şey taşeronun kapsamındadır; istisnalar tek tek sayılır.
 
@@ -142,7 +144,7 @@ Ticari uyuşmazlıklarda para alacağı ve tazminat davalarından önce arabuluc
 
 Haklı fesih halleri tek tek sayılır: işin ihtara rağmen durdurulması, histogramın sürekli altında kalınması, onaysız alt taşeron, işçi ücretlerinin ödenmemesi, ağır İSG ihlali, belge kapısı belgelerinde sahtecilik. Fesih halinde teminat irat kaydedilir, kalan işin başka yükleniciye yaptırılmasından doğan fark maliyet ve gecikme zararı taşerona rücu edilir, sahadaki işin seviyesi tutanakla tespit edilir. Gecikme ve temerrütte genel hükümler (TBK m.123–125) de saklıdır.
 
-## 6. Mobilizasyon ve kapsam teslimi
+## 6. Mobilizasyon
 
 Taşeron sahaya girmeden önce bir başlangıç toplantısı yapılır; tutanağı sözleşmenin eki sayılır.
 
@@ -169,7 +171,7 @@ F = Firma, T = ilgili taşeron. Matris her iş paketi için ayrı hazırlanır.
 
 > **Firmanın sorumluluğundaki eksikler:** Kalıcı drenaj gibi Firmaya ait bir eksik varsa matriste dürüstçe Firmaya yazılmalı ve giderilmelidir. Aksi halde taşeron, kendi işini yapmamak için bu eksiği haklı bir bahane olarak kullanır ve elinizdeki koz zayıflar.
 
-## 7. Hakediş, ücret güvencesi ve belge kapısı
+## 7. Hakediş ve belge kapısı
 
 Ücret güvencesi ayrı bir denetim değil, **hakediş akışının zorunlu bir adımıdır.** Belge kapısından geçmeyen hakediş onaya gitmez. Böylece işçi ücreti sorunu dört ay biriktikten sonra değil, ilk ay tespit edilir. Hakedişin genel akışını [hakediş nedir yazısında](/yazilar/hakedis-nedir) anlattım.
 
@@ -195,7 +197,7 @@ F = Firma, T = ilgili taşeron. Matris her iş paketi için ayrı hazırlanır.
 
 > **Sahada görünür kılın:** Şantiye panosuna ve soyunma alanına şu duyuru asılır: "Ücretinizi zamanında alamıyorsanız şantiye şefliğine bildirin. Bildirimleriniz gizli tutulur." Bu tek uygulama, ücret krizini aylar öncesinden haber verir.
 
-## 8. Saha izleme ve erken uyarı
+## 8. Erken uyarı
 
 Taşeronun iş bırakması veya ek para baskısı aniden olmaz; haftalar önceden sinyal verir. Haftalık değerlendirmede aşağıdaki göstergeler puanlanır; iki veya daha fazla kırmızı gösterge çıkan taşeron için proje müdürü düzeyinde toplantı yapılır.
 
@@ -273,7 +275,7 @@ Genel saha drenajı gibi Firma sorumluluğundaki bir eksik varsa önce o gideril
 5. Yönetim, İSG ve hukuk birimi bilgilendirilir; olay tutanağı tutulur. İşçiye ve tanık olan çalışanlara psikososyal destek imkânı (OSGB, işyeri hekimi) sağlanır.
 6. Kök neden incelemesi yapılır: belge kapısı neden çalışmadı, onaysız alt taşeron var mıydı, erken uyarı neden görülmedi.
 
-## 11. İş kapanışı ve teminat iadesi
+## 11. Kapanış ve teminat
 
 Teminat ve kesintiler, işin kalitesinin yanı sıra **işçilik yükümlülüklerinin bittiği belgelenmeden** iade edilmez. Kapanış kontrol listesi:
 
@@ -286,7 +288,7 @@ Teminat ve kesintiler, işin kalitesinin yanı sıra **işçilik yükümlülükl
 
 İşçiden alınan ibranameler tek başına yeterli güvence sayılmaz; ödemenin banka dekontuyla belgelenmesi esastır.
 
-## 12. Roller ve sorumluluklar
+## 12. Roller
 
 | Faaliyet | Saha müh. | Şantiye şefi | Proje müd. | Satın alma | Muhasebe | Hukuk / İSG |
 |---|---|---|---|---|---|---|
@@ -329,4 +331,4 @@ Teminat ve kesintiler, işin kalitesinin yanı sıra **işçilik yükümlülükl
 
 Taşeron yönetiminde koz iş başlamadan kurulur ve iş sonuna kadar elde tutulur: kapsayıcı sözleşme, kapsam matrisi, belge kapısı, teminat ve kesinti, erken uyarı ve önceden ilan edilmiş bir yaptırım merdiveni. Sistem sert olduğu kadar adildir; hakkı olan taşeron zamanında ödemesini alır, şantaj ödüllendirilmez.
 
-<small>Sözleşme maddesi örnekleri yol göstericidir; sözleşmeye aktarılmadan önce hukuk birimi tarafından gözden geçirilmelidir. Mevzuat atıfları genel bilgilendirme amaçlıdır.</small>
+<p class="fine">Sözleşme maddesi örnekleri yol göstericidir; sözleşmeye aktarılmadan önce hukuk birimi tarafından gözden geçirilmelidir. Mevzuat atıfları genel bilgilendirme amaçlıdır.</p>

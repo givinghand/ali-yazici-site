@@ -80,4 +80,4 @@ Forklift serbestçe dolaşan, insanın kullandığı bir araçtır. Stacker cran
 **Hangi standartlara göre yapılır?**
 Raf için EN 15512 ve EN 15620, makine için EN 528, performans için FEM 9.851 gibi standartlar kullanılır. Hepsini resmi linkleriyle [ASRS standartları rehberinde](/yazilar/asrs-standartlari-fem-en-rehberi) topladım.
 
-Sıradaki adım olarak [depo raf sistemleri çeşitleri](/yazilar/depo-raf-sistemleri-cesitleri) yazısı, ASRS'nin raf dünyasındaki yerini gösteriyor. Sahadaki deneyimim için [ÜÇGE DRS proje dosyasına](/projeler/ucge-drs-depo-raf-sistemleri) bakabilirsiniz.
+Sıradaki adım olarak [depo raf sistemleri çeşitleri](/yazilar/depo-raf-sistemleri-cesitleri) yazısı, ASRS'nin raf dünyasındaki yerini gösteriyor. Sahadaki deneyimim için [3G DRS proje dosyasına](/projeler/3g-drs) bakabilirsiniz.

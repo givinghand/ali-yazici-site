@@ -57,7 +57,7 @@ En ucuz teklif değil, işi **bitirebilecek** teklif seçilir. Taşeronun finans
 | Referans | Son işlerinde çalıştığı ana yüklenicilerle telefon görüşmesi | İşi yarıda bırakma, işçi eylemi, ek para baskısı geçmişi |
 | Fiyat gerçekçiliği | Birim fiyat analizi (işçilik saat/miktar, ekip verimi) | Firma maliyet analizinin belirgin altında fiyat: iş ortasında ek para talebinin habercisi |
 | Alt taşeron niyeti | Alt taşeron kullanılacak kalemlerin yazılı beyanı | Beyan edilmeyen ya da "gerekirse veririz" denilen kalemler |
-| İSG yeterliliği | İSG hizmet sözleşmesi, eğitim ve sağlık raporları, yüksekte çalışma belgeleri | Belgesiz veya eksik eğitimli personel |
+| İSG yeterliliği | İSG hizmet sözleşmesi, eğitim ve sağlık raporları | Belgesiz veya eksik eğitimli personel |
 
 > **Aşırı düşük teklif kuralı:** Firmanın kendi maliyet analizinin belirgin altında kalan tekliflerde taşerondan yazılı fiyat açıklaması istenir. Açıklama yeterli değilse teklif reddedilir ya da teminat oranı artırılır. İş ortasında gelen "bu fiyat beni kurtarmıyor" talebinin büyük kısmı bu aşamada önlenir.
 
@@ -121,7 +121,7 @@ Gecikme için günlük cezai şart ile kapsam ihlali (temizlik yapmama, alan tes
 | Ara/son teslim tarihinin aşılması | Günlük sabit tutar veya sözleşme bedelinin binde …'i | İş programı, şantiye günlüğü |
 | Vardiya sonu alan temizliğinin yapılmaması | Olay başı tutar + temizlik ikame masrafı | Fotoğraflı NCR |
 | Histogram altı kaynak | Eksik kişi/gün başı tutar | Günlük puantaj |
-| İSG ihlali (KKD, yüksekte çalışma) | Olay başı tutar | İSG tutanağı |
+| İSG ihlali | Olay başı tutar | İSG tutanağı |
 | Belge kapısı belgelerinin geç teslimi | Hakediş blokajı (ceza yerine ödeme ertelemesi) | Hakediş kontrol listesi |
 
 ### 5.7 İkame ifa: işi masrafı taşerona ait olarak başkasına yaptırma
@@ -268,7 +268,7 @@ Genel saha drenajı gibi Firma sorumluluğundaki bir eksik varsa önce o gideril
 
 Ücretini alamayan bir işçinin yüksekte veya tehlikeli bir eyleme girişmesi önce bir **can güvenliği** olayıdır; ticari ve sözleşmesel konular ancak kişi güvendeyken ele alınır.
 
-1. Derhal 112 aranır; çevre güvenliğe alınır, alttaki alan boşaltılır, vinç ve yüksekte çalışma durdurulur.
+1. Derhal 112 aranır; çevre güvenliğe alınır, alttaki alan boşaltılır, vinç ve riskli işler durdurulur.
 2. Kişiyle konuşmak için sakin ve tek bir yetkili belirlenir; kalabalık, bağırma, fiziksel müdahale girişimi olmaz. Profesyonel ekipler yönlendirir.
 3. Yetkili, kişinin talebini dinler ve gerçekçi, yerine getirilebilecek bir güvence verir (örneğin ödenmeyen ücretin Firma tarafından doğrudan ödenmesi için sürecin aynı gün başlatılacağı). Yerine getirilemeyecek söz verilmez.
 4. Olay sonrası, ilgili işçi ve çalışma arkadaşlarının ücret durumu aynı gün belge bazında tespit edilir; Bölüm 7'deki doğrudan ödeme işletilir.
@@ -317,7 +317,7 @@ Teminat ve kesintiler, işin kalitesinin yanı sıra **işçilik yükümlülükl
 
 ## 14. Formlar
 
-**Ön yeterlilik kontrol listesi:** SGK ve vergi borcu yoktur yazıları (tarihli), son aylara ait MUHSGK tahakkuk ve ödeme dekontları, kadrolu usta/ustabaşı listesi, referans görüşmeleri, birim fiyat analizi, alt taşeron kullanım beyanı, İSG belgeleri (eğitim, sağlık, yüksekte çalışma), teminat mektubu verebilirlik teyidi.
+**Ön yeterlilik kontrol listesi:** SGK ve vergi borcu yoktur yazıları (tarihli), son aylara ait MUHSGK tahakkuk ve ödeme dekontları, kadrolu usta/ustabaşı listesi, referans görüşmeleri, birim fiyat analizi, alt taşeron kullanım beyanı, İSG belgeleri (eğitim, sağlık), teminat mektubu verebilirlik teyidi.
 
 **Aylık ücret ve SGK uygunluk kontrolü:** Her taşeron ve alt taşeron için dönem; sahadaki, bordrodaki, dekontu olan ve SGK'ya bildirilen kişi sayısı; ödenmeyen net tutar ve karar (uygun / bekletme / doğrudan ödeme).
 

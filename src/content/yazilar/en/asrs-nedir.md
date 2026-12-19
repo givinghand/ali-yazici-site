@@ -80,4 +80,4 @@ A forklift is a free-moving vehicle driven by a person. A stacker crane is fixed
 **Which standards apply?**
 EN 15512 and EN 15620 for racking, EN 528 for the machine, FEM 9.851 for performance, among others. I collected them all with official links in the [ASRS standards guide](/en/posts/asrs-standards-guide-fem-en-vdi).
 
-As a next step, [types of warehouse racking](/en/posts/warehouse-racking-system-types) shows where ASRS sits in the racking world. For my site experience, see the [ÜÇGE DRS case file](/en/projects/ucge-drs-depo-raf-sistemleri).
+As a next step, [types of warehouse racking](/en/posts/warehouse-racking-system-types) shows where ASRS sits in the racking world. For my site experience, see the [3G DRS case file](/en/projects/3g-drs).

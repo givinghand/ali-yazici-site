@@ -50,12 +50,12 @@
       "en": "Folkart Mona, Mavişehir — Karşıyaka, İzmir"
     }
   },
-  "ucge-drs-depo-raf-sistemleri": {
+  "3g-drs": {
     "w": 1600,
     "h": 900,
     "pos": "50% 45%",
     "rep": false,
-    "author": "ÜÇGE DRS",
+    "author": "3G DRS",
     "license": "",
     "source": "https://ucgedrs.com/",
     "alt": {
@@ -63,8 +63,8 @@
       "en": "High-bay racks and stacker cranes in the Korteks automated warehouse"
     },
     "caption": {
-      "tr": "ÜÇGE DRS — Korteks otomatik depo (ASRS)",
-      "en": "ÜÇGE DRS — Korteks automated warehouse (ASRS)"
+      "tr": "3G DRS — Korteks otomatik depo (ASRS)",
+      "en": "3G DRS — Korteks automated warehouse (ASRS)"
     }
   },
   "metag-holding": {
@@ -87,35 +87,35 @@
   "dag-holding": {
     "w": 1600,
     "h": 900,
-    "pos": "50% 40%",
+    "pos": "50% 45%",
     "rep": false,
     "author": "Emlak Konut",
     "license": "",
-    "source": "https://www.emlakkonut.com.tr/en-US/tual-bahcekent-en",
+    "source": "https://www.emlakkonut.com.tr/tr-TR/tual-adalar",
     "alt": {
-      "tr": "Tual Bahçekent konut kuleleri ve peyzajlı site alanı",
-      "en": "Tual Bahçekent residential towers and landscaped grounds"
+      "tr": "Kartal'da Tual Adalar'ın konut kuleleri ve alçak blokları, havadan",
+      "en": "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal"
     },
     "caption": {
-      "tr": "Tual Bahçekent (Emlak Konut — Dağ Holding), İstanbul",
-      "en": "Tual Bahçekent (Emlak Konut — Dağ Holding), Istanbul"
+      "tr": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, İstanbul",
+      "en": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul"
     }
   },
   "hfc-group": {
-    "w": 1200,
-    "h": 600,
-    "pos": "50% 55%",
+    "w": 1600,
+    "h": 1066,
+    "pos": "50% 45%",
     "rep": false,
     "author": "HFC Group",
     "license": "",
-    "source": "https://hfc.co.nz/residential/apartments/the-isaac/",
+    "source": "https://hfc.co.nz/residential/apartments/beach-and-cavalli-apartments/",
     "alt": {
-      "tr": "Auckland'da alacakaranlıkta yeni konut binası ve ışık izli cadde",
-      "en": "New residential building in Auckland at dusk with light trails"
+      "tr": "Beach and Cavalli Apartments'ın beyaz ve siyah cepheli iki binası, havadan",
+      "en": "Aerial view of the white-and-black façades of the two Beach and Cavalli Apartments buildings"
     },
     "caption": {
-      "tr": "HFC Group konut portföyü — The Isaac, Grey Lynn, Auckland",
-      "en": "HFC Group residential portfolio — The Isaac, Grey Lynn, Auckland"
+      "tr": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
+      "en": "Beach and Cavalli Apartments — East Coast Bays, Auckland"
     }
   }
 }

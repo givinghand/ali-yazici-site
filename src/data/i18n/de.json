@@ -55,7 +55,6 @@
   "Folkart Mona Mavişehir's curved-balcony façade and entrance at dusk": "Fassade mit geschwungenen Balkonen und Eingang von Folkart Mona Mavişehir in der Dämmerung",
   "Folkart Mona, Mavişehir — Karşıyaka, İzmir": "Folkart Mona, Mavişehir — Karşıyaka, İzmir",
   "From Excel to the browser.": "Von Excel in den Browser.",
-  "HFC Group residential portfolio — The Isaac, Grey Lynn, Auckland": "Wohnportfolio der HFC Group — The Isaac, Grey Lynn, Auckland",
   "High-bay racks and stacker cranes in the Korteks automated warehouse": "Hochregale und Regalbediengeräte im automatischen Lager von Korteks",
   "High-rise housing": "Wohnhochhäuser",
   "Honor": "Auszeichnung",
@@ -87,7 +86,6 @@
   "Menu": "Menü",
   "Metag European road works — M3 Slobozia Mare bypass, Romania": "Metag-Straßenbau in Europa — Umgehungsstraße M3 Slobozia Mare, Rumänien",
   "NZ vs Türkiye site culture": "Baustellenkultur: Neuseeland und Türkei",
-  "New residential building in Auckland at dusk with light trails": "Neues Wohngebäude in Auckland in der Dämmerung mit Lichtspuren",
   "Next": "Weiter",
   "Notes from the site,": "Notizen von der Baustelle,",
   "Now": "heute",
@@ -150,8 +148,6 @@
   "Today": "Heute",
   "Tool": "Tool",
   "Tools": "Tools",
-  "Tual Bahçekent (Emlak Konut — Dağ Holding), Istanbul": "Tual Bahçekent (Emlak Konut — Dağ Holding), Istanbul",
-  "Tual Bahçekent residential towers and landscaped grounds": "Wohntürme und Grünanlagen von Tual Bahçekent",
   "Turkish public works, F = An × B × (Pn − 1): CPI and PPI sub-sector indices load automatically; calculates payment escalation with the weighted formula or the general index.": "Öffentliche Bauaufträge in der Türkei, F = An × B × (Pn − 1): VPI- und EPI-Teilindizes werden automatisch geladen; berechnet die Preisgleitung mit gewichteter Formel oder Gesamtindex.",
   "Updated": "Stand",
   "Value engineering": "Value Engineering",
@@ -174,7 +170,6 @@
   "on one sheet.": "auf einem Blatt.",
   "open to relocation": "umzugsbereit",
   "{n} posts on technical office, cost and planning": "{n} Beiträge zu technischem Büro, Kosten und Planung",
-  "ÜÇGE DRS — Korteks automated warehouse (ASRS)": "ÜÇGE DRS — automatisches Lager von Korteks (ASRS)",
   "€{n}B": "{n} Mrd. €",
   "€{n}B+ in projects.": "Projekte über {n} Mrd. €.",
   "ASRS": "ASRS",
@@ -222,7 +217,12 @@
   "Completed": "Abgeschlossen",
   "Top 800": "Top 800",
   "Worked together": "Gemeinsame Zeit",
-  "World · Business & Economics (THE 2026)": "Welt · Wirtschaft (THE 2026)"
+  "World · Business & Economics (THE 2026)": "Welt · Wirtschaft (THE 2026)",
+  "Aerial view of the white-and-black façades of the two Beach and Cavalli Apartments buildings": "Luftaufnahme der weiß-schwarzen Fassaden der beiden Gebäude von Beach and Cavalli Apartments",
+  "Beach and Cavalli Apartments — East Coast Bays, Auckland": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
+  "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal": "Luftaufnahme der Wohntürme und niedrigen Blöcke von Tual Adalar in Kartal",
+  "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul",
+  "3G DRS — Korteks automated warehouse (ASRS)": "3G DRS — automatisches Lager von Korteks (ASRS)"
  },
  "cv": {
   "title": [
@@ -254,8 +254,8 @@
    "Bauingenieur, der das Dreieck aus Qualität, Kosten und Zeit mit Null-Fehler-Anspruch steuert – von der Baustelle bis ins Büro, in der Türkei, in Katar und in Neuseeland."
   ],
   "summary": [
-   "15025711",
-   "Bauingenieur mit Abschluss der Technischen Universität Istanbul (İTÜ). Über 6 Jahre Erfahrung – von türkischen Großprojekten über die schnellen Baustellen Katars bis zu den hohen technischen Standards Neuseelands – in Bauleitung, Qualitätskontrolle, Planung und Abrechnung sowie Ausschreibung, bei einem Projektportfolio von über 2 Mrd. EUR. Steuert das Dreieck aus Qualität, Kosten und Zeit mit Null-Fehler-Anspruch. Derzeit Bauleiter Betrieb bei ÜÇGE DRS; Masterstudium (M.S.) Construction Management an der University of Maryland. LEED Green Associate."
+   "450aefd6",
+   "Bauingenieur mit Abschluss der Technischen Universität Istanbul (İTÜ). Über 6 Jahre Erfahrung – von türkischen Großprojekten über die schnellen Baustellen Katars bis zu den hohen technischen Standards Neuseelands – in Bauleitung, Qualitätskontrolle, Planung und Abrechnung sowie Ausschreibung, bei einem Projektportfolio von über 2 Mrd. EUR. Steuert das Dreieck aus Qualität, Kosten und Zeit mit Null-Fehler-Anspruch. Derzeit Bauleiter Betrieb bei 3G DRS; Masterstudium (M.S.) Construction Management an der University of Maryland. LEED Green Associate."
   ],
   "metrics.0.label": [
    "baba4286",
@@ -298,8 +298,8 @@
    "Budget- und Kostenoptimierung"
   ],
   "highlights.0.text": [
-   "bef861f0",
-   "≈6,1 Mio. EUR Gesamteinsparung in sieben Projekten durch Value Engineering, Mengen- und Abrechnungskontrolle sowie Kollisionsprüfung."
+   "372d99e5",
+   "Über 9,8 Mio. EUR Gesamteinsparung in sieben Projekten durch Value Engineering, Mengen- und Abrechnungskontrolle sowie Kollisionsprüfung."
   ],
   "highlights.1.title": [
    "a90fb390",
@@ -314,8 +314,8 @@
    "Angebote und Ausschreibungen"
   ],
   "highlights.2.text": [
-   "f4264b19",
-   "Angebotsstrategie für öffentliche und private Ausschreibungen in Europa und Afrika mit Mengenermittlung, Einheitspreisanalyse sowie Cashflow- und GuV-Szenarien."
+   "ac98c8ec",
+   "Identifizierung von Ausschreibungen, BOQ-Kalkulation, lokale Nachunternehmer- und JV-Vereinbarungen sowie Erstellung von Angebotspaketen für internationale Ausschreibungen, vor allem in Afrika sowie in Europa, Asien und Russland."
   ],
   "highlights.3.title": [
    "8a9511ed",
@@ -334,8 +334,8 @@
    "Bauleiter Betrieb"
   ],
   "experience.0.text": [
-   "abae7060",
-   "Leitet den Baustellenbetrieb bei Lagerregalprojekten, allen voran das automatische Lager (ASRS) Abdi İbrahim ULMP: Planung und Koordination von 107 Monteuren beim ASRS-Bau über 850 Mio. TRY, Überwachung von Toleranzen und Qualität sowie Abstimmung vor Ort mit Projekt- und Bauherrenteams."
+   "9925a9ae",
+   "Leitet den Baustellenbetrieb in Hochregalprojekten, allen voran das automatische Lager Abdi İbrahim ULMP (ASRS): Planung und Koordination von 107 Montagekräften beim ASRS-Bau mit 15,5 Mio. EUR Budget und 55.000 Palettenplätzen, Überwachung von Toleranzen und Qualität sowie Abstimmung mit Projekt- und Kundenteams vor Ort."
   ],
   "experience.0.tags.0": [
    "88a159e1",
@@ -370,12 +370,12 @@
    "Einsparung"
   ],
   "experience.0.kpis.3.0": [
-   "33b62fe4",
-   "1 Durchgang"
+   "27c260d3",
+   "55.000"
   ],
   "experience.0.kpis.3.1": [
-   "5e6fa0e8",
-   "angestrebte Abnahmerunde"
+   "8ad69c1d",
+   "Palettenplätze"
   ],
   "experience.0.details.0": [
    "81835199",
@@ -390,20 +390,20 @@
    "Material auf der Baustelle angenommen, fehlende und beschädigte Teile vor der Montage erkannt, Rücksendungen und Ersatz beim Lieferanten gesteuert; Bestandsabgleich."
   ],
   "experience.0.details.3": [
-   "af4dbf0d",
-   "Stapler-, Hubarbeitsbühnen- und Höhenarbeiten mit Arbeitserlaubnis geplant; tägliche Sicherheitsunterweisungen."
+   "61b95e33",
+   "Planung von Staplern, Arbeitsbühnen und weiterem Baustellengerät entlang der Montagesequenz; Schnittstellenkoordination mit Mechanik- und Automatisierungsteams."
   ],
   "experience.0.details.4": [
    "6f22a2cd",
    "Fortschritt an Bauherrn und Projektleitung berichtet; Übergabe mit Vorab-Checklisten in einem Durchgang abgeschlossen."
   ],
   "experience.0.case.challenge": [
-   "b373e7b7",
-   "Im automatischen Lager Abdi İbrahim ULMP ist die Regalanlage ein hoher Stahlbau, der das Gebäude selbst trägt. Bei einer Montage über 850 Mio. TRY folgt der Aufbau der Liefersequenz, und schon kleine Abweichungen bei Achs-, Höhen- oder Ankertoleranzen können Inbetriebnahme der Regalbediengeräte und Übergabe verzögern."
+   "3429c419",
+   "Im automatischen Lager Abdi İbrahim ULMP ist das Regal eine hohe Stahlkonstruktion, die das Gebäude selbst trägt. Bei einer Installation mit 15,5 Mio. EUR Budget und 55.000 Palettenplätzen folgt die Montage der Liefersequenz, und schon eine kleine Abweichung bei Achs-, Höhen- oder Ankertoleranzen kann die Inbetriebnahme der Regalbediengeräte und die Abnahme verzögern."
   ],
   "experience.0.case.approach": [
-   "7787f8fa",
-   "Ich habe den Montageplan um die Liefersequenz herum aufgebaut und die täglichen Arbeitsaufträge der Kolonnen daran gekoppelt. Material wurde auf der Baustelle angenommen, fehlende oder beschädigte Teile wurden vor der Montage aussortiert und Rücksendung und Ersatz noch am selben Tag beim Lieferanten angestoßen. Toleranzen wurden abschnittsweise mit dem Baufortschritt gemessen, und die Übergabe-Checklisten wurden vorab mit dem Bauherrenteam geteilt."
+   "197e47d6",
+   "Baute den Montageplan um die Liefersequenz herum auf und koppelte die täglichen Arbeitsaufträge der Kolonnen daran. Nahm Material auf der Baustelle an, sortierte fehlende oder beschädigte Teile vor der Montage aus und stieß Rücksendung und Ersatz noch am selben Tag beim Lieferanten an. Maß Toleranzen abschnittsweise mit dem Baufortschritt und teilte die Übergabe-Checklisten vorab mit dem Bauherrenteam."
   ],
   "experience.0.case.result": [
    "693c7e93",
@@ -418,32 +418,32 @@
    "Ankara, Türkei"
   ],
   "experience.1.role": [
-   "d667329d",
-   "Externer Berater für Angebote & Ausschreibungen"
+   "978d83de",
+   "Externer Berater für Angebote, Ausschreibungen & Geschäftsentwicklung"
   ],
   "experience.1.text": [
-   "d12a6b46",
-   "Externe Beratung parallel zu meinen übrigen Aufgaben: Kostenanalysen, Einheitspreisrecherche und Mengenermittlung für große öffentliche und private Infrastruktur- und Hochbauausschreibungen in Europa und Afrika. Gleicht Angebote von Nachunternehmern und Lieferanten zu Angebotspaketen ab und stützt Angebotsentscheidungen mit Risiko-, Cashflow- und GuV-Szenarien."
+   "27f64a3d",
+   "Externe Beratung, parallel zu den übrigen Aufgaben, für Metag Holding: gegründet 1967, mehr als 300 abgeschlossene Projekte in über 20 Ländern, seit 2010 in der ENR-Liste der weltweit größten internationalen Bauunternehmen und eines der führenden Bauunternehmen der Türkei. Verantwortet alle Phasen des Angebots- und Ausschreibungsprozesses: Identifizierung geeigneter Ausschreibungen und Analyse der Vergabeunterlagen, Geschäftsentwicklung über lokale Nachunternehmer- und Joint-Venture-Vereinbarungen (JV), BOQ-Kalkulation und Erstellung des Angebotspakets. Die Ausschreibungen liegen vor allem in Afrika sowie in Europa, Asien und Russland."
   ],
   "experience.1.tags.0": [
-   "7e4fc671",
-   "Ausschreibung"
+   "d51b182c",
+   "Angebote & Ausschreibungen"
   ],
   "experience.1.tags.1": [
-   "7feaea3a",
-   "Kostenanalyse"
+   "55329f3e",
+   "Geschäftsentwicklung"
   ],
   "experience.1.tags.2": [
-   "fe7c0d7d",
-   "LV"
+   "f822429b",
+   "BOQ-Kalkulation"
   ],
   "experience.1.tags.3": [
-   "f65aa5c2",
-   "Cashflow"
+   "8e75b2da",
+   "JV-Vereinbarungen"
   ],
   "experience.1.project": [
-   "c0bf2a51",
-   "Infrastruktur- und Hochbauausschreibungen in Europa und Afrika — Beratung"
+   "f8b5484f",
+   "Ausschreibungen in Afrika, Europa, Asien und Russland — Angebote und Geschäftsentwicklung"
   ],
   "experience.1.kpis.0.1": [
    "244097d8",
@@ -458,36 +458,36 @@
    "Einsparung"
   ],
   "experience.1.details.0": [
-   "16fe517a",
-   "Leistungs- und Risikoverzeichnisse aus Ausschreibungsunterlagen, Vertragsentwürfen und Spezifikationen für Machbarkeit und Go/No-Go-Entscheidungen erstellt."
+   "f916ec74",
+   "Identifizierung von Ausschreibungen, die zu Referenzen und Qualifikationen von Metag passen; Sichtung nationaler und internationaler Bekanntmachungen und Erstbewertung für Go/No-Go-Entscheidungen."
   ],
   "experience.1.details.1": [
-   "ed683adc",
-   "Mengenermittlung (LV) aus Plänen und Einheitspreisanalysen je Position; Material-, Lohn- und Geräteansätze mit aktuellen Marktpreisen abgeglichen."
+   "63305825",
+   "Analyse der Vergabeunterlagen (Bieterbedingungen, technische Spezifikationen, Vertragsentwurf, Finanzierungsbedingungen); Erstellung von Leistungsumfangs-, Risiko- und Qualifikationslisten."
   ],
   "experience.1.details.2": [
-   "6f261ff3",
-   "Angebote von Nachunternehmern und Lieferanten auf einem einheitlichen Leistungsblatt technisch und kaufmännisch vergleichbar gemacht; ausgeschlossene Positionen vor den Verhandlungen erkannt."
+   "8fb33d79",
+   "Geschäftsentwicklung: Identifizierung lokaler Nachunternehmer, Lieferanten und Joint-Venture-Partner (JV) in den Zielländern; Gespräche über Arbeitsteilung und Vorvereinbarungen."
   ],
   "experience.1.details.3": [
-   "038bcbe8",
-   "Entscheidungsvorlagen für Angebotspreis und Risikozuschlag auf Basis von Kalkulation, Cashflow- und GuV-Szenarien erstellt."
+   "e241147e",
+   "BOQ-Kalkulation: Mengenermittlung aus Plänen und Einheitspreisanalyse je Position; Abgleich von Material-, Lohn- und Geräteansätzen mit lokalen Marktpreisen."
   ],
   "experience.1.details.4": [
-   "ab65abaa",
-   "Angebots-, Eignungs- und Bürgschaftsunterlagen vollständig und fristgerecht eingereicht."
+   "10a63ed9",
+   "Nivellierung von Nachunternehmer- und Lieferantenangeboten auf einem Leistungsblatt zum technischen und kaufmännischen Vergleich; Entscheidungsvorlagen für Angebotspreis und Risikozuschlag mit Cashflow- und GuV-Szenarien."
   ],
   "experience.1.case.challenge": [
-   "c0c9ef72",
-   "Große öffentliche und private Infrastruktur- und Hochbauausschreibungen in Europa und Afrika haben kurze Angebotsfristen und einen breiten Leistungsumfang. Angebote von Nachunternehmern und Lieferanten kommen mit unterschiedlichem Umfang, und eine einzige ausgeschlossene Position kann einen gewonnenen Auftrag zum Verlust machen."
+   "fe6258d3",
+   "Metag bietet bei Infrastruktur- und Hochbauausschreibungen öffentlicher Auftraggeber und internationaler Finanzinstitutionen, vor allem in Afrika sowie in Europa, Asien und Russland. Die Angebotsfristen sind kurz und die Leistungsumfänge breit; in jedem Land braucht es die richtigen lokalen Nachunternehmer und Partner, und eine einzige ausgeschlossene Position kann eine gewonnene Ausschreibung zum Verlustgeschäft machen."
   ],
   "experience.1.case.approach": [
-   "cbfd9086",
-   "Für jede Ausschreibung erstelle ich zuerst aus Leistungsbeschreibung und Vertragsentwurf eine Liste von Umfang und Risiken. Mengen ermittle ich aus den Plänen und prüfe die Einheitspreisanalysen je Position gegen aktuelle Marktpreise. Angebote von Nachunternehmern und Lieferanten werden in einer Leistungstabelle abgeglichen, fehlende Positionen vor den Verhandlungen markiert. Das Ergebnis fließt mit Kalkulation, Cashflow und GuV-Szenarien in eine einzige Entscheidungstabelle."
+   "4fdf2065",
+   "Identifizierte geeignete Ausschreibungen frühzeitig und erstellte aus der Analyse der Vergabeunterlagen eine Leistungs- und Risikoliste. Führte erste Gespräche mit lokalen Nachunternehmern und JV-Kandidaten im Zielland und klärte die Arbeitsteilung vor der Angebotsabgabe. Ermittelte Mengen aus den Plänen, kalkulierte das BOQ zu lokalen Preisen und nivellierte Nachunternehmer- und Lieferantenangebote in einer Leistungstabelle. Führte Kostenschätzung, Cashflow und GuV-Szenarien in einer Entscheidungstabelle zusammen und bereitete das Angebotspaket zur Abgabe vor."
   ],
   "experience.1.case.result": [
-   "125f16e2",
-   "Die Geschäftsleitung legt Angebotspreis und Risikozuschlag auf Basis von Daten fest, die auf einen Leistungsumfang abgeglichen und mit Szenarien getestet sind. Angebotspakete, Eignungs- und Bürgschaftsunterlagen werden vollständig und fristgerecht eingereicht."
+   "71ee2a3c",
+   "Die Geschäftsleitung entscheidet über Angebotspreis, Risikozuschlag und Partnerschaftsstruktur auf Basis von Daten, die auf einen Leistungsumfang nivelliert und mit Szenarien geprüft sind. Angebotspakete, Qualifikations- und Bürgschaftsunterlagen werden vollständig und fristgerecht eingereicht."
   ],
   "experience.1.case.lesson": [
    "b5f833f7",
@@ -498,24 +498,24 @@
    "İzmir, Türkei"
   ],
   "experience.2.role": [
-   "49d0c5b1",
-   "Bauleiter"
+   "0c7c4c7f",
+   "Rohbauleiter"
   ],
   "experience.2.text": [
-   "031b9a60",
-   "Bauleiter bei Folkart Mona Mavişehir, einem Premium-Wohnprojekt mit 7 Blöcken und 374 Mio. EUR (400 Mio. USD) Investitionsvolumen. Führte ein 93-köpfiges Team, darunter 5 Ingenieure, durch Rohbau und Ausbau; verantwortete Mengen- und Abrechnungsprüfung der Nachunternehmer sowie Fortschritts-, Qualitäts- und Umweltberichte nach Weltbank-Standard."
+   "fa3f851a",
+   "Rohbauleiter bei Folkart Mona Mavişehir, einem Premium-Wohnprojekt mit 7 Blöcken und 374 Mio. EUR Investitionsvolumen, verantwortlich für die Tragstruktur der Gebäude. Führte ein 93-köpfiges Team mit 5 Ingenieuren durch Gründungs-, Schalungs-, Bewehrungs- und Betonarbeiten; verantwortete Aufmaß- und Abrechnungsprüfung der Nachunternehmer sowie Fortschritts-, Qualitäts- und Umweltberichte nach Weltbank-Standard."
   ],
   "experience.2.tags.0": [
    "82e48ee8",
    "Premium-Wohnbau"
   ],
   "experience.2.tags.1": [
-   "0c53582e",
-   "Rohbau und Ausbau"
+   "a4c16660",
+   "Rohbau"
   ],
   "experience.2.tags.2": [
-   "79673903",
-   "Weltbank"
+   "2cf3ac55",
+   "Stahlbeton"
   ],
   "experience.2.project": [
    "ddd5048f",
@@ -534,8 +534,8 @@
    "Einsparung"
   ],
   "experience.2.kpis.3.1": [
-   "704f8a7d",
-   "Blöcke, ~2.000 Arbeitsplätze"
+   "12825a4e",
+   "Premium-Wohnblöcke"
   ],
   "experience.2.details.0": [
    "20b4c677",
@@ -558,16 +558,16 @@
    "Fortschritts-, Qualitäts- und Umweltberichte nach Weltbank-Kriterien; ein Dokumentensystem ohne Lücken bei Audits."
   ],
   "experience.2.details.5": [
-   "5250dd68",
-   "Detail- und Materialfreigaben mit Architektur- und Innenarchitekturteams abgestimmt; behördliche Verfahren mit Bauaufsicht, Gemeinde und Versorgern geführt."
+   "e399d574",
+   "Abstimmung von Rohbaudetails (Deckenaussparungen, Anker, Leitungsdurchführungen) mit Tragwerks- und Architekturplanung; Genehmigungsverfahren mit Bauaufsicht, Gemeinde und Versorgern."
   ],
   "experience.2.case.challenge": [
-   "de9571fe",
-   "Bei Folkart Mona Mavişehir, einem Projekt mit 7 Blöcken und 400 Mio. USD Investitionsvolumen, liefen Rohbau und Ausbau gleichzeitig. Mit einem 93-köpfigen Team einschließlich 5 Ingenieuren musste der Terminplan halten, Mengen und Abrechnungen der Nachunternehmer unter Kontrolle bleiben und die Berichtspflichten der Weltbank erfüllt werden."
+   "84b81c5d",
+   "Bei Folkart Mona Mavişehir, einem Projekt mit 7 Blöcken und 374 Mio. EUR Investitionsvolumen, wuchsen die Rohbauten aller Blöcke gleichzeitig. Mit einem 93-köpfigen Team einschließlich 5 Ingenieuren musste der Terminplan halten, Nachunternehmermengen und -abrechnungen mussten unter Kontrolle bleiben und die Berichtsanforderungen der Weltbank erfüllt werden."
   ],
   "experience.2.case.approach": [
-   "b5fcb97e",
-   "Ich hielt den Terminplan in Primavera P6 aktuell, verfolgte den kritischen Pfad wöchentlich und verlagerte Kolonnen und Geräte auf gefährdete Vorgänge, bevor Verzug sichtbar wurde. Nachunternehmerleistungen wurden über Prüfungen und Qualitätskontrollen abgeschlossen, Genehmigungen mit Bauaufsicht und Behörden dem Terminplan vorausgeführt. Mengen- und Abrechnungsstreitigkeiten mit Nachunternehmern wurden vor Ort geklärt, bevor sie die Abrechnung erreichten."
+   "c90cfbca",
+   "Hielt den Terminplan in Primavera P6 aktuell, verfolgte den kritischen Pfad wöchentlich und verlagerte Kolonnen und Geräte auf gefährdete Vorgänge, bevor Verzüge sichtbar wurden. Schloss Nachunternehmerleistungen über Abnahme- und Qualitätskontrollen ab und trieb Genehmigungen mit Bauaufsicht und Behörden dem Terminplan voraus. Klärte Mengen- und Abrechnungsstreitigkeiten mit Nachunternehmern auf der Baustelle, bevor sie den Abrechnungstisch erreichten."
   ],
   "experience.2.case.result": [
    "c07429b1",
@@ -586,16 +586,16 @@
    "Bauleiter"
   ],
   "experience.3.text": [
-   "0de6165c",
-   "Baustellenbetrieb für ein Luxus-Wohnprojekt nach dem New Zealand Building Code und internationalen Standards. Technische Koordination von 157 lokalen und internationalen Kolonnenmitgliedern über BIM und Procore; Mengen, Budget und Beschaffung über ERP gesteuert, um Materialverschwendung zu minimieren."
+   "c9941b37",
+   "Baustellenbetrieb für Beach and Cavalli Apartments, einen Ultra-Premium-Wohnkomplex aus dem 5-geschossigen Beach- und dem 4-geschossigen Cavalli-Gebäude an Aucklands North Shore. Technische Koordination von 157 lokalen und internationalen Fachkräften über BIM und Procore bei NZBC-konformen Arbeiten; Mengen, Budget und Beschaffung über ERP gesteuert, um Materialverschwendung zu minimieren."
   ],
   "experience.3.tags.0": [
    "1309a824",
    "NZ Building Code"
   ],
   "experience.3.project": [
-   "1d2c8eff",
-   "Luxus-Wohnprojekt — Auckland, Neuseeland"
+   "8928e679",
+   "Beach and Cavalli Apartments — East Coast Bays, Auckland"
   ],
   "experience.3.kpis.0.1": [
    "57040b6b",
@@ -626,16 +626,16 @@
    "Mengenermittlung, Budget- und Beschaffungsverfolgung im ERP; Bestellmengen mit den Modellmengen abgeglichen, um Materialverschwendung und Überbestellungen zu senken."
   ],
   "experience.3.details.4": [
-   "b7cc0c0d",
-   "Baustellenspezifischer Sicherheitsplan, Gefährdungsbeurteilungen und Sicherheitsunterweisungen."
+   "611d1ff1",
+   "Gemeinsame Planung von Bauablauf und Baustellenlogistik zweier Gebäude über einem teilweise gemeinsamen Untergeschoss; Vorabnahme der Premium-Details in den Penthouse-Geschossen."
   ],
   "experience.3.case.challenge": [
-   "543dee86",
-   "Beim Luxus-Wohnprojekt in Auckland unterlagen die Arbeiten dem New Zealand Building Code (NZBC) und behördlichen Abnahmen. Schnittstellen zwischen lokalen und internationalen Kolonnen, Nachunternehmern und Planungsdisziplinen erhöhten das Risiko von Wartezeiten und Materialüberschuss."
+   "5adcd1ef",
+   "Bei Beach and Cavalli Apartments richteten sich die Arbeiten nach dem New Zealand Building Code (NZBC) und den Abnahmen der Gemeinde. Zwei Gebäude über einem teilweise gemeinsamen Untergeschoss und die Schnittstellen zwischen lokalen und internationalen Kolonnen, Nachunternehmern und Planungsdisziplinen erhöhten das Risiko von Wartezeiten und Materialüberschuss."
   ],
   "experience.3.case.approach": [
-   "7f2fee08",
-   "Ich setzte Baugenehmigung und behördliche Abnahmetermine als Meilensteine im Terminplan fest. Kollisionen zwischen den Gewerken wurden vor Baubeginn im BIM-Modell gefunden und über RFIs geschlossen; RFIs, Dokumente und Baustellenprotokolle lagen zentral in Procore. Bestellmengen im ERP wurden mit den Modellmengen abgeglichen und Schnittstellenarbeiten so getaktet, dass die Kolonnen weniger aufeinander warteten."
+   "eac9cbb9",
+   "Legte Baugenehmigungs- und Abnahmetermine der Gemeinde als feste Meilensteine im Terminplan fest. Fand Kollisionen zwischen den Disziplinen vor der Ausführung im BIM-Modell und schloss sie über RFIs, wobei RFIs, Dokumente und Baustellenaufzeichnungen zentral in Procore lagen. Glich die Bestellmengen im ERP mit den Modellmengen ab und taktete Schnittstellenarbeiten so, dass die Kolonnen weniger aufeinander warteten."
   ],
   "experience.3.case.result": [
    "bb44a1c6",
@@ -654,8 +654,8 @@
    "Ingenieur für Planung & Abrechnung"
   ],
   "experience.4.text": [
-   "eea88c37",
-   "Budget, Planung und Beschaffung für über 15 Projekte im Investitionsportfolio der Dağ Holding von über 15 Mrd. TRY (2022), allen voran Tual Adalar, ein Emlak-Konut-Projekt mit 555 Wohnungen in 6 Blöcken. Verträge, Aufmaße und Abrechnungen von 84 Nachunternehmern fehlerfrei in SAP ERP zur Freigabe gebracht. 700.000 EUR Nettoeinsparung durch frühe Erkennung von Kollisionen zwischen Architektur und Tragwerk sowie Value Engineering."
+   "83e8c3ee",
+   "Planung und Abrechnung bei Tual Adalar (Kartal), einem Emlak-Konut-Projekt mit 555 Wohnungen in 6 Blöcken. Verantwortete die offizielle Korrespondenz und Dokumentation mit Emlak Konut, vergleichende Kostenermittlungen sowie Erstellung und Fortschreibung des Terminplans; brachte Verträge, Fortschritts- und Abrechnungsunterlagen von 84 Nachunternehmern fehlerfrei in SAP ERP zur Freigabe. Erzielte 700.000 EUR Nettoeinsparung durch frühe Erkennung von Architektur-Tragwerks-Kollisionen und Value Engineering."
   ],
   "experience.4.tags.0": [
    "4e9a2138",
@@ -670,12 +670,12 @@
    "Value Engineering"
   ],
   "experience.4.project": [
-   "6935efcb",
-   "Tual Adalar (Emlak Konut, Kartal) und über 15 Projekte — Istanbul"
+   "996743e1",
+   "Tual Adalar (Emlak Konut) — Kartal, Istanbul"
   ],
   "experience.4.kpis.0.1": [
-   "7dc4906a",
-   "Projektwert Tual Adalar"
+   "ed17aa03",
+   "Projektwert"
   ],
   "experience.4.kpis.1.1": [
    "b2e1242a",
@@ -690,32 +690,32 @@
    "Wohnungen, 6 Blöcke"
   ],
   "experience.4.details.0": [
-   "6785bd36",
-   "Architektur- und Tragwerkspläne gegengeprüft, um Kollisionen vor Baubeginn zu erkennen; Value-Engineering-Vorschläge brachten 700.000 EUR Nettoeinsparung."
+   "299428f7",
+   "Offizielle Korrespondenz, Freigaben und Dokumentation mit Emlak Konut; nachverfolgbare Ablage von Bauherrenanweisungen und Genehmigungen."
   ],
   "experience.4.details.1": [
-   "fad117d9",
-   "Verträge, Aufmaßblätter und monatliche Abrechnungen von 84 Nachunternehmern in einen einheitlichen Kontrollablauf in SAP ERP überführt; Doppelzahlungen und Mengenüberschreitungen vor der Freigabe erkannt, fehlerfreie Freigaben."
+   "4a59fac6",
+   "Vergleichende Kostenermittlung: positionsweiser Abgleich der Vertragskalkulation mit geänderten Kalkulationen bei Planungsänderungen; Mehr- und Mindermengen und neue Einheitspreise."
   ],
   "experience.4.details.2": [
-   "e9575880",
-   "Monatlicher Soll-Ist-Vergleich für über 15 Projekte; Managementberichte mit positionsgenauer Erklärung der Abweichungen (Menge, Preis, Leistung)."
+   "9f00478e",
+   "Erstellung und monatliche Fortschreibung des Terminplans; Leistungsstandmessung und Cashflow-Prognose."
   ],
   "experience.4.details.3": [
-   "e5c1adb9",
-   "Terminplan, Leistungsmessung und Cashflow-Prognose für das Projekt Tual Adalar mit 555 Wohnungen in 6 Blöcken."
+   "d1ae0af2",
+   "Abrechnungsmanagement der Nachunternehmer: Verträge, Aufmaße und Monatsabrechnungen von 84 Nachunternehmern in einem Kontrollfluss in SAP ERP; Doppelzahlungen und Mengenüberschreitungen vor der Freigabe abgefangen, fehlerfreie Freigaben."
   ],
   "experience.4.details.4": [
-   "d7e3057f",
-   "Bestellanforderungen und Kostenkontierung in SAP ERP; Beschaffungsverfolgung mit Budgetpositionen abgeglichen, sodass Überschreitungen schon bei der Bestellung sichtbar wurden."
+   "6785bd36",
+   "Abgleich von Architektur- und Tragwerksplänen, um Kollisionen vor der Ausführung zu erkennen; Value-Engineering-Vorschläge mit 700.000 EUR Nettoeinsparung."
   ],
   "experience.4.case.challenge": [
-   "12301dd2",
-   "Budget, Terminplan und Beschaffung von über 15 Projekten liefen über ein technisches Büro. Das größte war Tual Adalar, ein Emlak-Konut-Projekt mit 555 Wohnungen; Vertrags-, Aufmaß- und Abrechnungsunterlagen von 84 Nachunternehmern wurden im selben Monatsrhythmus fällig. Eine einzige falsche Abschlagsrechnung konnte Cashflow und Nachunternehmerbeziehung schädigen."
+   "f1a4820d",
+   "Bei Tual Adalar, einem Emlak-Konut-Projekt mit 555 Wohnungen in 6 Blöcken, fielen Bauherrenkorrespondenz, vergleichende Kostenermittlungen für Planungsänderungen, der Terminplan sowie Vertrags-, Fortschritts- und Abrechnungsunterlagen von 84 Nachunternehmern in denselben Monatskalender. Eine einzige fehlerhafte Abschlagsrechnung konnte Cashflow und Nachunternehmerbeziehung zugleich belasten."
   ],
   "experience.4.case.approach": [
-   "2a3998cf",
-   "Ich verknüpfte Abschlagsrechnungen, Verträge und Einkauf in SAP ERP mit denselben Kostenstellen, sodass Aufmaß, Anlagen und Abzüge jedes Nachunternehmers in einem Ablauf geprüft wurden. Parallel verglich ich Architektur- und Tragwerkspläne, markierte Kollisionen vor Baubeginn und erarbeitete für jede eine Value-Engineering-Alternative."
+   "f80cf059",
+   "Verknüpfte Abschlagsrechnungen, Verträge und Einkauf in SAP ERP mit denselben Kostencodes, sodass Aufmaß, Anlagen und Abzüge jedes Nachunternehmers in einem Ablauf geprüft wurden. Legte Planungsänderungen dem Bauherrn mit vergleichenden Kostenermittlungen vor und schrieb den Terminplan monatlich fort. Verglich parallel Architektur- und Tragwerkspläne, markierte Kollisionen vor der Ausführung und erarbeitete für jede eine Value-Engineering-Alternative."
   ],
   "experience.4.case.result": [
    "4fb558ae",
@@ -734,8 +734,8 @@
    "Bauingenieur Baustelle"
   ],
   "experience.5.text": [
-   "15cdc0c1",
-   "Leitete Bauarbeiten und Qualitätsprüfungen auf dem 34 km langen Al Khor Expressway, einem Auftrag über 7,6 Mrd. QAR (≈ 1,95 Mrd. EUR). Führte 218 Mitarbeiter in Großgeräte-, Asphalt- und Erdbaukolonnen; stellte die volle Einhaltung der FIDIC-Spezifikationen sicher und verankerte Ursachenanalyse und CAPA im Qualitätssystem."
+   "5ff5a026",
+   "Leitete Bauausführung und Qualitätsprüfungen am 34 km langen Al Khor Expressway mit einem Vertragswert von 1,95 Mrd. EUR. Führte 218 Kräfte aus Großgeräte-, Asphalt- und Erdbaukolonnen; stellte die vollständige Einhaltung der FIDIC-Spezifikationen sicher und verankerte Ursachenanalyse und Korrektur-/Vorbeugemaßnahmen (CAPA) im Qualitätssystem."
   ],
   "experience.5.tags.0": [
    "ab5b69bc",
@@ -778,28 +778,28 @@
    "Schichtplanung für Großgeräteflotte und Kolonnen; Arbeiten umgetaktet, um Stillstandszeiten der Geräte zu senken."
   ],
   "experience.5.details.2": [
+   "06249ff8",
+   "Über 5 Mio. EUR Gesamteinsparung durch Bauablaufplanung, Geräteproduktivität und weniger Nacharbeit."
+  ],
+  "experience.5.details.3": [
    "70a0bb99",
    "Prüf- und Testpläne (ITP) nach FIDIC und Projektspezifikation; Proben, Laborprüfungen und Abnahmen mit dem Bauüberwacher."
   ],
-  "experience.5.details.3": [
+  "experience.5.details.4": [
    "c58c1fe4",
    "Ursachenanalyse und CAPA bei Abweichungen; wiederkehrende Mängel in Qualitätssystem und Kolonnenanweisungen zurückgeführt."
   ],
-  "experience.5.details.4": [
-   "b350def5",
-   "Baustellenführung auf Englisch mit multinationalen Kolonnen, Tagesberichte und Stundenzettel."
-  ],
   "experience.5.case.challenge": [
-   "4c242aef",
-   "Auf dem 34 km langen Al Khor Expressway, einem Auftrag über 7,6 Mrd. QAR (≈ 1,95 Mrd. EUR), liefen Erdbau, Tragschicht, Asphalt und Bauwerke mit Großgeräten und multinationalen Kolonnen unter Golfbedingungen. Der Bauüberwacher erwartete volle Einhaltung der FIDIC- und Projektspezifikationen."
+   "0797d395",
+   "Am 34 km langen Al Khor Expressway mit 1,95 Mrd. EUR Vertragswert liefen Erdbau, Tragschicht, Asphalt und Ingenieurbauwerke mit Großgeräten und multinationalen Kolonnen unter Golfbedingungen. Die Bauüberwachung erwartete die vollständige Einhaltung von FIDIC- und Projektspezifikationen."
   ],
   "experience.5.case.approach": [
-   "e6d879f7",
-   "Ich baute den Geräte- und Kolonnenplan um die täglichen Produktionsmengen auf und verknüpfte Prüfungen, Probenahmen und Abnahmen mit der Arbeitsfolge, damit Freigaben die Produktion nie aufhielten. Jede Abweichung erhielt eine Ursachenanalyse; Korrektur- und Vorbeugemaßnahmen wurden im Qualitätssystem erfasst und bis zum Abschluss verfolgt."
+   "c8b7af74",
+   "Baute den Geräte- und Kolonnenplan um die täglichen Produktionsmengen auf und koppelte Prüfungen, Probenahmen und Abnahmen an den Bauablauf, sodass Freigaben die Produktion nie aufhielten. Führte für jede Abweichung eine Ursachenanalyse durch, erfasste Korrektur- und Vorbeugemaßnahmen im Qualitätssystem und verfolgte sie bis zum Abschluss."
   ],
   "experience.5.case.result": [
-   "49519158",
-   "Die Leistungen wurden mit 100 % FIDIC-Konformität abgenommen, und durch die Kopplung der Prüfungen an die Arbeitsfolge hielten Freigaben die Produktion nie auf. Ursachenanalyse und CAPA wurden fester Bestandteil des Qualitätssystems."
+   "62e3a1f0",
+   "Die Arbeiten wurden mit 100 % FIDIC-Konformität abgenommen; die Kopplung der Prüfungen an den Bauablauf und ein straffer Geräteplan brachten über 5 Mio. EUR Einsparung. Ursachenanalyse und CAPA wurden fester Bestandteil des Qualitätssystems."
   ],
   "experience.5.case.lesson": [
    "fe69e594",
@@ -874,8 +874,8 @@
    "Die Zentrale der Ziraat Bank im Istanbul Finance Center mit 430.986 m² Geschossfläche und zwei Türmen mit 46 und 40 Geschossen strebte LEED Platinum an. Rohbau und Ausbau liefen parallel mit über 100 Arbeitern, und eine nicht freigegebene Betonage oder ein Fehler an einer Fassadenschnittstelle konnte teure Nacharbeit verursachen."
   ],
   "experience.6.case.approach": [
-   "74cfadbe",
-   "Ich führte eine Freigaberoutine mit Checklisten für Schalung, Bewehrung und Beton vor dem Betonieren ein; ohne Freigabe wurde nicht betoniert. Im Ausbau und an den 27 Fassadensystemen der Türme prüfte ich Schnittstellendetails gegen die Ausführungspläne. Ich verfolgte Materialfreigaben und Laborprüfungen und führte Mengen, Stundenzettel und Lieferscheine in einem Format, das direkt in die Abrechnung einfloss."
+   "c778cac1",
+   "Richtete ein Stufenfreigabe-Verfahren mit Checklisten vor dem Betonieren für Schalung, Bewehrung und Beton ein; ohne Freigabe wurde nicht betoniert. Prüfte Schnittstellendetails im Ausbau und an den 27 Fassadensystemen der Türme gegen die Ausführungspläne. Verfolgte Materialfreigaben und Laborprüfungen und führte Mengen, Stundenzettel und Lieferscheine in einem Format, das direkt in die Abschlagsrechnungen einfloss."
   ],
   "experience.6.case.result": [
    "a2546b0d",
@@ -1106,12 +1106,12 @@
    "Für Projekte, Kooperationen und technische Fragen."
   ],
   "experience.1.kpis.3.0": [
-   "0d400aaa",
-   "2 Kontinente"
+   "f4392d56",
+   "4 Regionen"
   ],
   "experience.1.kpis.3.1": [
-   "d6c647e4",
-   "Europa und Afrika"
+   "db90d6f2",
+   "Afrika, Europa, Asien, Russland"
   ],
   "software_lead": [
    "55aa5f58",
@@ -1368,6 +1368,22 @@
   "education.2.medium": [
    "1b9ae0bb",
    "Englisch"
+  ],
+  "experience.4.details.5": [
+   "6da79c25",
+   "Bestellanforderungen und Kostenkodierung in SAP ERP; monatliche Soll-Ist-Berichte, die Überschreitungen bereits in der Bestellphase sichtbar machten."
+  ],
+  "experience.5.details.5": [
+   "b350def5",
+   "Baustellenführung auf Englisch mit multinationalen Kolonnen, Tagesberichte und Stundenzettel."
+  ],
+  "experience.3.kpis.3.1": [
+   "54a760b5",
+   "Geschosse, zwei Gebäude, gemeinsames UG"
+  ],
+  "experience.1.details.5": [
+   "c243c11c",
+   "Erstellung und fristgerechte Abgabe vollständiger Angebotspakete mit technischem und finanziellem Angebot, Qualifikations- und Bürgschaftsunterlagen."
   ]
  },
  "countries": {

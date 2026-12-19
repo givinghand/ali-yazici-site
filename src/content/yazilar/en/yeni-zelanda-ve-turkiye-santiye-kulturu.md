@@ -1,9 +1,9 @@
 ---
 title: "Site culture: New Zealand vs Türkiye"
-description: "Differences I saw while working on a housing site in Auckland: the consent and inspection process, the approach to HSE, documentation, team structure, and what could be carried over to Türkiye."
+description: "Differences I saw while working on a housing site in Auckland: the consent and inspection process, quantity and ordering discipline, documentation, team structure, and what could be carried over to Türkiye."
 date: 2026-08-21
 category: Kariyer
-tags: [new-zealand, construction-site, HSE, career, abroad]
+tags: [new-zealand, construction-site, cost, career, abroad]
 ---
 
 After high-rise and housing sites in Türkiye, working on a housing project in Auckland showed me a different side of the same profession. Rather than asking "which is better", understanding **why a particular habit works** was more instructive. This post is my personal observation; as it comes from a single site, it is not a generalisation.
@@ -12,9 +12,9 @@ After high-rise and housing sites in Türkiye, working on a housing project in A
 
 In New Zealand, once the **building consent** is granted, the work progresses through **inspections** carried out by council inspectors who visit the site at set stages. At stages such as foundations, reinforcement, framing and services before they are closed in, you do not move to the next stage without approval. The result: the work programme is planned around inspection bookings, and "we'll fix it later" is not an option.
 
-## HSE: everyone's responsibility
+## Quantity and ordering discipline
 
-The legal framework places a share of safety responsibility on every business on site (PCBU). In practice this meant a **site-specific safety plan**, daily toolbox talks, risk assessment before work starts and a hazard register that everyone actually used. Large projects in Türkiye have similar procedures; the difference was that the same discipline applied even to small-scale work.
+Order quantities were matched to take-off from the BIM model, and over-ordering and waste were tracked as a separate line in the budget. Material arrived on site in line with the work sequence, not "just in case". Large projects in Türkiye have similar controls; the difference was that the same discipline applied even to small-scale work.
 
 ## Documentation
 
@@ -27,7 +27,7 @@ Teams were small and roles were clear; most tradespeople were certified in their
 ## Lessons for Türkiye
 
 1. **Stage approval logic:** Defining "move to the next stage" hold points in internal quality control too prevents faults from being covered up before they are closed.
-2. **Toolbox discipline:** A daily 10-minute talk is the cheapest HSE investment.
+2. **Ordering from model quantities:** Tying order quantities to model take-off is the cheapest way to cut waste and over-ordering.
 3. **Recording habit:** Putting verbal decisions in writing on the same day reduces payment and contract disputes.
 4. **Role clarity:** When it is clear who approves what, quality responsibility does not get diluted.
 

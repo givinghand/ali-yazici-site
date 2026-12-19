@@ -82,14 +82,14 @@ Erection labour is calculated in man-days (MD) as steel tonnage times physical e
 
 <div class="eq"><span><i>MD</i> = <i>T</i> · <i>e</i> · <i>β</i></span><span class="eqn">(3)</span></div>
 
-where *e* = 3.15 MD/t and *t*<sub>0</sub> = 900 t per aisle. As tonnage per aisle grows (large projects), *β* falls, so labour per tonne decreases. Total MD are allocated to five sub-crews (Table 2). For each crew the model also computes peak headcount, a turnover multiplier, torque tools and work-at-height equipment; seismic bracing frequency multiplies only crew 2, which installs the bracing between modules.
+where *e* = 3.15 MD/t and *t*<sub>0</sub> = 900 t per aisle. As tonnage per aisle grows (large projects), *β* falls, so labour per tonne decreases. Total MD are allocated to five sub-crews (Table 2). For each crew the model also computes peak headcount, a turnover multiplier, torque tools and access equipment; seismic bracing frequency multiplies only crew 2, which installs the bracing between modules.
 
 <div class="tbl-cap">Table 2. Erection sub-crews and MD shares</div>
 
 | No. | Crew | Share |
 |---|---|---|
 | 1 | Bench assembly and tightening of modules | 0.28 |
-| 2 | Bracing between modules (seismic, at height) | 0.30 |
+| 2 | Bracing between modules (seismic, access) | 0.30 |
 | 3 | Bolt completion and torque tightening | 0.20 |
 | 4 | Leg survey and preparation | 0.10 |
 | 5 | Leg assembly bench | 0.12 |

@@ -59,7 +59,7 @@ Pick the bid that can **finish** the job, not the cheapest one. A subcontractor'
 | References | Phone calls with main contractors on recent jobs | History of walking off, worker protests, demands for more money |
 | Price realism | Unit rate analysis (labour hours per unit, crew output) | Price well below the Company's own estimate: a sign of a mid-job demand for more money |
 | Subcontracting intent | Written statement of items to be sublet | Undeclared items, or "we'll sublet if needed" |
-| HSE competence | HSE service contract, training and health records, work-at-height certificates | Undocumented or under-trained staff |
+| HSE competence | HSE service contract, training and health records | Undocumented or under-trained staff |
 
 > **Abnormally low bid rule:** where a bid falls well below the Company's own cost estimate, ask for a written price explanation. If it is not convincing, reject the bid or raise the bond rate. Most mid-job "this price doesn't work for me" demands can be stopped here.
 
@@ -123,7 +123,7 @@ A daily penalty for delay and a per-event penalty for scope breaches (no cleanin
 | Missing an interim or final date | Fixed daily amount or … per mille of the contract price | Programme, site diary |
 | No area cleaning at end of shift | Per event + cleaning step-in cost | NCR with photos |
 | Resources below histogram | Per missing person-day | Daily timesheet |
-| HSE breach (PPE, work at height) | Per event | HSE report |
+| HSE breach | Per event | HSE report |
 | Late document gate submission | Payment hold (deferral instead of penalty) | Payment checklist |
 
 ### 5.7 Step-in: having the work done by others at the subcontractor's cost
@@ -270,7 +270,7 @@ If there is a gap on the Company's side, such as general site drainage, fix it f
 
 An unpaid worker staging a protest at height or in a dangerous spot is first a **life safety** event; commercial and contractual matters come only once the person is safe.
 
-1. Call emergency services immediately; secure the area, clear the zone below, stop crane and work-at-height activity.
+1. Call emergency services immediately; secure the area, clear the zone below, stop crane and other high-risk activity.
 2. Appoint one calm person to talk to the worker; no crowd, no shouting, no attempt at physical intervention. Professional teams take the lead.
 3. That person listens to the demand and gives a realistic assurance that can be kept (for example, that the process for the Company to pay the unpaid wages directly will start the same day). No promise that cannot be kept.
 4. Afterwards, the wage status of the worker and colleagues is established from documents the same day, and the direct payment in Section 7 is applied.
@@ -319,7 +319,7 @@ Releases signed by workers are not enough on their own; payment must be proven b
 
 ## 14. Forms
 
-**Prequalification checklist:** dated "no debt" letters from social security and tax office, recent monthly returns and payment slips, permanent foremen list, reference calls, unit rate analysis, statement on subcontracting, HSE documents (training, health, work at height), confirmation that a bank guarantee can be provided.
+**Prequalification checklist:** dated "no debt" letters from social security and tax office, recent monthly returns and payment slips, permanent foremen list, reference calls, unit rate analysis, statement on subcontracting, HSE documents (training, health), confirmation that a bank guarantee can be provided.
 
 **Monthly wage and social security compliance check:** for each subcontractor and sub-subcontractor, the period; headcount on site, on payroll, with bank slips and registered with social security; unpaid net amount and decision (compliant / hold / direct payment).
 

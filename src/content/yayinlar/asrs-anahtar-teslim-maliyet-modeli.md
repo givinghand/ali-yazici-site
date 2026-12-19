@@ -82,14 +82,14 @@ Montaj işçiliği, çelik tonajı ile fiziksel montaj verimliliğinin çarpım�
 
 <div class="eq"><span><i>AG</i> = <i>T</i> · <i>e</i> · <i>β</i></span><span class="eqn">(3)</span></div>
 
-Burada *e* = 3,15 AG/t montaj verimliliği, *t*<sub>0</sub> = 900 t/koridor ölçek bazıdır. Koridor başına tonaj arttıkça (büyük ölçekli projeler) *β* küçülür, yani ton başına işçilik azalır. Toplam AG beş alt ekibe paylaştırılır (Tablo 2). Her ekip için pik kişi sayısı, işçi devir çarpanı, tork cihazı ve yüksekte çalışma ekipmanı ihtiyacı ayrıca hesaplanır; deprem bağlantı sıklığı yalnızca bağlantı elemanlarını ören 2 numaralı ekibin AG değerini çarpar.
+Burada *e* = 3,15 AG/t montaj verimliliği, *t*<sub>0</sub> = 900 t/koridor ölçek bazıdır. Koridor başına tonaj arttıkça (büyük ölçekli projeler) *β* küçülür, yani ton başına işçilik azalır. Toplam AG beş alt ekibe paylaştırılır (Tablo 2). Her ekip için pik kişi sayısı, işçi devir çarpanı, tork cihazı ve erişim ekipmanı ihtiyacı ayrıca hesaplanır; deprem bağlantı sıklığı yalnızca bağlantı elemanlarını ören 2 numaralı ekibin AG değerini çarpar.
 
 <div class="tbl-cap">Tablo 2. Montaj alt ekipleri ve AG payları</div>
 
 | No | Ekip | Pay |
 |---|---|---|
 | 1 | Tezgâhta modül montajı ve sıkım | 0,28 |
-| 2 | Modüller arası bağlantı (deprem, yüksekte çalışma) | 0,30 |
+| 2 | Modüller arası bağlantı (deprem, erişim) | 0,30 |
 | 3 | Cıvata tamamlama ve tork sıkımı | 0,20 |
 | 4 | Ayak harita kontrolü ve ön hazırlık | 0,10 |
 | 5 | Ayak toplama tezgâhı | 0,12 |

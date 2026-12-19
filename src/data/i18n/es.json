@@ -55,7 +55,6 @@
   "Folkart Mona Mavişehir's curved-balcony façade and entrance at dusk": "Fachada de balcones curvos y entrada de Folkart Mona Mavişehir al atardecer",
   "Folkart Mona, Mavişehir — Karşıyaka, İzmir": "Folkart Mona, Mavişehir — Karşıyaka, İzmir",
   "From Excel to the browser.": "De Excel al navegador.",
-  "HFC Group residential portfolio — The Isaac, Grey Lynn, Auckland": "Cartera residencial de HFC Group — The Isaac, Grey Lynn, Auckland",
   "High-bay racks and stacker cranes in the Korteks automated warehouse": "Estanterías de gran altura y transelevadores en el almacén automático de Korteks",
   "High-rise housing": "Vivienda en altura",
   "Honor": "Premio",
@@ -87,7 +86,6 @@
   "Menu": "Menú",
   "Metag European road works — M3 Slobozia Mare bypass, Romania": "Obras viales de Metag en Europa — variante M3 de Slobozia Mare, Rumanía",
   "NZ vs Türkiye site culture": "Cultura de obra: Nueva Zelanda y Turquía",
-  "New residential building in Auckland at dusk with light trails": "Nuevo edificio residencial en Auckland al atardecer con estelas de luz",
   "Next": "Siguiente",
   "Notes from the site,": "Notas desde la obra,",
   "Now": "hoy",
@@ -150,8 +148,6 @@
   "Today": "Hoy",
   "Tool": "Herramienta",
   "Tools": "Herramientas",
-  "Tual Bahçekent (Emlak Konut — Dağ Holding), Istanbul": "Tual Bahçekent (Emlak Konut — Dağ Holding), Estambul",
-  "Tual Bahçekent residential towers and landscaped grounds": "Torres residenciales y zonas ajardinadas de Tual Bahçekent",
   "Turkish public works, F = An × B × (Pn − 1): CPI and PPI sub-sector indices load automatically; calculates payment escalation with the weighted formula or the general index.": "Obra pública turca, F = An × B × (Pn − 1): los subíndices de IPC e IPP se cargan automáticamente; calcula la revisión de precios con fórmula ponderada o índice general.",
   "Updated": "Actualizado",
   "Value engineering": "Ingeniería de valor",
@@ -174,7 +170,6 @@
   "on one sheet.": "en un mismo plano.",
   "open to relocation": "disponible para traslado",
   "{n} posts on technical office, cost and planning": "{n} artículos sobre oficina técnica, costes y planificación",
-  "ÜÇGE DRS — Korteks automated warehouse (ASRS)": "ÜÇGE DRS — almacén automático de Korteks (ASRS)",
   "€{n}B": "{n} mil M€",
   "€{n}B+ in projects.": "Más de {n} mil millones de € en proyectos.",
   "ASRS": "ASRS",
@@ -222,7 +217,12 @@
   "Completed": "Completado",
   "Top 800": "Top 800",
   "Worked together": "Periodo en común",
-  "World · Business & Economics (THE 2026)": "Mundo · Empresa y Economía (THE 2026)"
+  "World · Business & Economics (THE 2026)": "Mundo · Empresa y Economía (THE 2026)",
+  "Aerial view of the white-and-black façades of the two Beach and Cavalli Apartments buildings": "Vista aérea de las fachadas blancas y negras de los dos edificios de Beach and Cavalli Apartments",
+  "Beach and Cavalli Apartments — East Coast Bays, Auckland": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
+  "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal": "Vista aérea de las torres residenciales y los bloques bajos de Tual Adalar en Kartal",
+  "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Estambul",
+  "3G DRS — Korteks automated warehouse (ASRS)": "3G DRS — almacén automático de Korteks (ASRS)"
  },
  "cv": {
   "title": [
@@ -254,8 +254,8 @@
    "Ingeniero civil que gestiona el triángulo calidad–coste–plazo con mentalidad de cero defectos, de la obra a la oficina, en Turquía, Catar y Nueva Zelanda."
   ],
   "summary": [
-   "15025711",
-   "Ingeniero civil formado en la Universidad Técnica de Estambul (İTÜ). Más de 6 años de experiencia, desde los megaproyectos de Turquía hasta las obras de ritmo rápido de Catar y los altos estándares técnicos de Nueva Zelanda, en dirección de obra, control de calidad, planificación y certificaciones, y licitaciones, con una cartera de proyectos de más de 2.000 M EUR. Gestiona el triángulo calidad–coste–plazo con una visión de cero defectos. Actualmente supervisor de operaciones de obra en ÜÇGE DRS; cursa un M.S. en Construction Management en la University of Maryland. LEED Green Associate."
+   "450aefd6",
+   "Ingeniero civil formado en la Universidad Técnica de Estambul (İTÜ). Más de 6 años de experiencia, desde los megaproyectos de Turquía hasta las obras de ritmo rápido de Catar y los altos estándares técnicos de Nueva Zelanda, en dirección de obra, control de calidad, planificación y certificaciones, y licitaciones, con una cartera de proyectos de más de 2.000 M EUR. Gestiona el triángulo calidad–coste–plazo con una visión de cero defectos. Actualmente supervisor de operaciones de obra en 3G DRS; cursa un M.S. en Construction Management en la University of Maryland. LEED Green Associate."
   ],
   "metrics.0.label": [
    "baba4286",
@@ -298,8 +298,8 @@
    "Optimización del presupuesto y los costes"
   ],
   "highlights.0.text": [
-   "bef861f0",
-   "≈6,1 M EUR de ahorro total en siete proyectos mediante ingeniería de valor, control de mediciones y certificaciones y detección de interferencias."
+   "372d99e5",
+   "Más de 9,8 M EUR de ahorro total en siete proyectos mediante ingeniería de valor, control de mediciones y certificaciones y detección de interferencias."
   ],
   "highlights.1.title": [
    "a90fb390",
@@ -314,8 +314,8 @@
    "Ofertas y licitaciones"
   ],
   "highlights.2.text": [
-   "f4264b19",
-   "Estrategia de oferta para licitaciones públicas y privadas en Europa y África mediante mediciones, análisis de precios unitarios y escenarios de flujo de caja y resultados."
+   "ac98c8ec",
+   "Identificación de licitaciones, valoración del BOQ, acuerdos con subcontratistas locales y JV y preparación de ofertas para licitaciones internacionales, principalmente en África y también en Europa, Asia y Rusia."
   ],
   "highlights.3.title": [
    "8a9511ed",
@@ -334,8 +334,8 @@
    "Supervisor de operaciones de obra"
   ],
   "experience.0.text": [
-   "abae7060",
-   "Dirige las operaciones de obra en proyectos de estanterías de almacén, encabezados por el almacén automático (ASRS) Abdi İbrahim ULMP: planificación y coordinación de 107 montadores en una obra ASRS de 850 millones de TRY, control de tolerancias y calidad, y coordinación en obra con los equipos del proyecto y del cliente."
+   "9925a9ae",
+   "Dirige las operaciones de obra en proyectos de estanterías, encabezados por el almacén automático Abdi İbrahim ULMP (ASRS): planificación y coordinación de 107 montadores en una instalación ASRS de 15,5 M EUR y 55.000 palés, control de tolerancias y calidad y coordinación en obra con los equipos de proyecto y cliente."
   ],
   "experience.0.tags.0": [
    "88a159e1",
@@ -370,12 +370,12 @@
    "ahorro"
   ],
   "experience.0.kpis.3.0": [
-   "33b62fe4",
-   "1 ronda"
+   "27c260d3",
+   "55.000"
   ],
   "experience.0.kpis.3.1": [
-   "5e6fa0e8",
-   "ronda de entrega prevista"
+   "8ad69c1d",
+   "palés de capacidad"
   ],
   "experience.0.details.0": [
    "81835199",
@@ -390,20 +390,20 @@
    "Recepción de materiales en obra, detección de piezas faltantes o dañadas antes del montaje y gestión de devoluciones y reposiciones con el proveedor; conciliación de existencias."
   ],
   "experience.0.details.3": [
-   "af4dbf0d",
-   "Planificación de carretillas, plataformas y trabajos en altura con permisos de trabajo; charlas de seguridad diarias."
+   "61b95e33",
+   "Planificación de carretillas, plataformas y otros equipos de obra según la secuencia de montaje; coordinación de interfaces con los equipos mecánicos y de automatización."
   ],
   "experience.0.details.4": [
    "6f22a2cd",
    "Informes de avance al cliente y a la dirección del proyecto; entrega cerrada en una sola ronda con listas de comprobación previas."
   ],
   "experience.0.case.challenge": [
-   "b373e7b7",
-   "En el almacén automático Abdi İbrahim ULMP, las estanterías son una estructura de acero de gran altura que sostiene el propio edificio. En un montaje de 850 millones de TRY, la erección sigue la secuencia de suministro, y una pequeña desviación en las tolerancias de ejes, niveles o anclajes puede retrasar la puesta en marcha de los transelevadores y la entrega."
+   "3429c419",
+   "En el almacén automático Abdi İbrahim ULMP, la estantería es una estructura de acero alta que sostiene el propio edificio. En una instalación de 15,5 M EUR y 55.000 palés, el montaje sigue la secuencia de suministro, y una pequeña desviación en tolerancias de ejes, cotas o anclajes puede retrasar la puesta en marcha de los transelevadores y la recepción."
   ],
   "experience.0.case.approach": [
-   "7787f8fa",
-   "Construí el programa de montaje en torno a la secuencia de suministro y vinculé a él las órdenes de trabajo diarias de las cuadrillas. Los materiales se recibían en obra y las piezas faltantes o dañadas se apartaban antes del montaje, iniciando ese mismo día las devoluciones y reposiciones con el proveedor. Las tolerancias se medían tramo a tramo a medida que avanzaba el montaje, y las listas de comprobación previas a la entrega se compartían de antemano con el equipo del cliente."
+   "197e47d6",
+   "Construyó el programa de montaje en torno a la secuencia de suministro y vinculó a él las órdenes de trabajo diarias de las cuadrillas. Recibió el material en obra, apartó las piezas faltantes o dañadas antes del montaje e inició devoluciones y reposiciones con el proveedor el mismo día. Midió las tolerancias tramo a tramo según avanzaba el montaje y compartió de antemano las listas de comprobación previas a la entrega con el equipo del cliente."
   ],
   "experience.0.case.result": [
    "693c7e93",
@@ -418,32 +418,32 @@
    "Ankara, Turquía"
   ],
   "experience.1.role": [
-   "d667329d",
-   "Consultor de ofertas y licitaciones (externo)"
+   "978d83de",
+   "Consultor externo de ofertas, licitaciones y desarrollo de negocio"
   ],
   "experience.1.text": [
-   "d12a6b46",
-   "Consultoría externa en paralelo a mis otros puestos: análisis de costes, estudio de precios unitarios y mediciones para licitaciones públicas y privadas de alto valor de infraestructura y edificación en Europa y África. Homogeneiza las ofertas de subcontratistas y proveedores en los paquetes de oferta y apoya la decisión con escenarios de riesgo, flujo de caja y resultados."
+   "27f64a3d",
+   "Consultoría externa, en paralelo a otras funciones, para Metag Holding: fundada en 1967, más de 300 proyectos completados en más de 20 países, presente desde 2010 en la lista ENR de los mayores contratistas internacionales del mundo y una de las constructoras líderes de Türkiye. Dirige todas las fases del proceso de ofertas y licitaciones: identificación de licitaciones adecuadas y análisis de los pliegos, desarrollo de negocio mediante acuerdos con subcontratistas locales y empresas conjuntas (JV), valoración del BOQ y preparación del paquete de oferta. Las licitaciones se concentran en África y también en Europa, Asia y Rusia."
   ],
   "experience.1.tags.0": [
-   "7e4fc671",
-   "Licitaciones"
+   "d51b182c",
+   "Ofertas y licitaciones"
   ],
   "experience.1.tags.1": [
-   "7feaea3a",
-   "Análisis de costes"
+   "55329f3e",
+   "Desarrollo de negocio"
   ],
   "experience.1.tags.2": [
-   "fe7c0d7d",
-   "Mediciones"
+   "f822429b",
+   "Valoración del BOQ"
   ],
   "experience.1.tags.3": [
-   "f65aa5c2",
-   "Flujo de caja"
+   "8e75b2da",
+   "Acuerdos de JV"
   ],
   "experience.1.project": [
-   "c0bf2a51",
-   "Licitaciones de infraestructura y edificación en Europa y África — consultoría"
+   "f8b5484f",
+   "Licitaciones en África, Europa, Asia y Rusia — ofertas y desarrollo de negocio"
   ],
   "experience.1.kpis.0.1": [
    "244097d8",
@@ -458,36 +458,36 @@
    "ahorro"
   ],
   "experience.1.details.0": [
-   "16fe517a",
-   "Elaboré registros de alcance y riesgos a partir de pliegos, borradores de contrato y especificaciones para la viabilidad previa y la decisión de presentarse o no."
+   "f916ec74",
+   "Identificación de licitaciones acordes con las referencias y la calificación de Metag; revisión de anuncios nacionales e internacionales y evaluación inicial para decisiones de ir o no ir."
   ],
   "experience.1.details.1": [
-   "ed683adc",
-   "Mediciones a partir de planos y análisis de precios unitarios por partida; validación de materiales, mano de obra y maquinaria frente a precios de mercado actuales."
+   "63305825",
+   "Análisis de los pliegos (instrucciones, especificaciones técnicas, borrador de contrato, condiciones de financiación); listas de alcance, riesgos y requisitos de calificación."
   ],
   "experience.1.details.2": [
-   "6f261ff3",
-   "Homogeneicé las ofertas de subcontratistas y proveedores en una única hoja de alcance para la comparación técnica y económica; detecté partidas excluidas antes de negociar."
+   "8fb33d79",
+   "Desarrollo de negocio: identificación de subcontratistas, proveedores y socios de empresa conjunta (JV) locales en los países objetivo; negociación del reparto de trabajos y preacuerdos."
   ],
   "experience.1.details.3": [
-   "038bcbe8",
-   "Preparé fichas de decisión sobre el precio de oferta y la provisión de riesgo con estimaciones y escenarios de flujo de caja y resultados."
+   "e241147e",
+   "Valoración del BOQ: mediciones a partir de planos y análisis de precios unitarios por partida; contraste de materiales, mano de obra y maquinaria con precios del mercado local."
   ],
   "experience.1.details.4": [
-   "ab65abaa",
-   "Entregué completos y a tiempo los documentos de oferta, solvencia y garantías."
+   "10a63ed9",
+   "Homogeneización de ofertas de subcontratistas y proveedores en una misma hoja de alcance para su comparación técnica y comercial; tablas de decisión para precio de oferta y margen de riesgo con escenarios de flujo de caja y resultados."
   ],
   "experience.1.case.challenge": [
-   "c0c9ef72",
-   "Las licitaciones públicas y privadas de alto valor de infraestructura y edificación en Europa y África tienen plazos cortos y un alcance amplio. Las ofertas de subcontratistas y proveedores llegan con alcances distintos, y una sola partida excluida puede convertir un contrato ganado en una pérdida."
+   "fe6258d3",
+   "Metag se presenta a licitaciones de infraestructura y edificación de organismos públicos e instituciones financieras internacionales, principalmente en África y también en Europa, Asia y Rusia. Los plazos de oferta son cortos y los alcances amplios; cada país exige los subcontratistas y socios locales adecuados, y una sola partida excluida puede convertir una licitación ganada en pérdidas."
   ],
   "experience.1.case.approach": [
-   "cbfd9086",
-   "En cada licitación extraigo primero una lista de alcance y riesgos del pliego y del borrador de contrato. Tomo las mediciones de los planos y contrasto los análisis de precios unitarios por partida con los precios de mercado. Las ofertas de subcontratistas y proveedores se homogeneizan en una tabla de alcance única y las partidas que faltan se señalan antes de negociar. El resultado pasa a una única tabla de decisión con la estimación, el flujo de caja y los escenarios de resultados."
+   "4fdf2065",
+   "Identificó pronto las licitaciones adecuadas y analizó los pliegos para elaborar una lista de alcance y riesgos. Dirigió las primeras conversaciones con subcontratistas locales y candidatos a JV en el país objetivo y cerró el reparto de trabajos antes de ofertar. Obtuvo las mediciones de los planos, valoró el BOQ a precios locales y homogeneizó las ofertas de subcontratistas y proveedores en una sola tabla de alcance. Reunió estimación, flujo de caja y escenarios de resultados en una única tabla de decisión y preparó el paquete de oferta para su entrega."
   ],
   "experience.1.case.result": [
-   "125f16e2",
-   "La dirección fija el precio de oferta y la provisión de riesgo con datos homogeneizados a un mismo alcance y probados con escenarios. Los paquetes de oferta y los documentos de solvencia y garantías se presentan completos y a tiempo."
+   "71ee2a3c",
+   "La dirección fija el precio de oferta, el margen de riesgo y la estructura de asociación con datos homogeneizados a un mismo alcance y contrastados con escenarios. Las ofertas, la documentación de calificación y las garantías se entregan completas y en plazo."
   ],
   "experience.1.case.lesson": [
    "b5f833f7",
@@ -498,24 +498,24 @@
    "İzmir, Turquía"
   ],
   "experience.2.role": [
-   "49d0c5b1",
-   "Jefe de obra"
+   "0c7c4c7f",
+   "Jefe de obra de estructura"
   ],
   "experience.2.text": [
-   "031b9a60",
-   "Jefe de obra en Folkart Mona Mavişehir, un desarrollo residencial premium de 7 bloques y 374 M EUR (400 M USD). Dirigí un equipo de 93 personas, incluidos 5 ingenieros, en estructura y acabados; control de mediciones y certificaciones de subcontratistas e informes de avance, calidad y medio ambiente según el estándar del Banco Mundial."
+   "fa3f851a",
+   "Jefe de obra de estructura en Folkart Mona Mavişehir, un desarrollo residencial premium de 7 bloques y 374 M EUR de inversión, responsable de la estructura de los edificios. Dirigió un equipo de 93 personas, 5 ingenieros incluidos, en cimentación, encofrado, armado y hormigón; control de mediciones y certificaciones de subcontratistas e informes de avance, calidad y medio ambiente según criterios del Banco Mundial."
   ],
   "experience.2.tags.0": [
    "82e48ee8",
    "Residencial premium"
   ],
   "experience.2.tags.1": [
-   "0c53582e",
-   "Estructura y acabados"
+   "a4c16660",
+   "Estructura"
   ],
   "experience.2.tags.2": [
-   "79673903",
-   "Banco Mundial"
+   "2cf3ac55",
+   "Hormigón armado"
   ],
   "experience.2.project": [
    "ddd5048f",
@@ -534,8 +534,8 @@
    "ahorro"
   ],
   "experience.2.kpis.3.1": [
-   "704f8a7d",
-   "bloques, ~2.000 empleos"
+   "12825a4e",
+   "bloques residenciales premium"
   ],
   "experience.2.details.0": [
    "20b4c677",
@@ -558,16 +558,16 @@
    "Informes de avance, calidad y medio ambiente según los criterios del Banco Mundial; un sistema documental sin lagunas en las auditorías."
   ],
   "experience.2.details.5": [
-   "5250dd68",
-   "Coordinación de aprobaciones de detalles y materiales con los equipos de arquitectura e interiorismo; trámites con la inspección técnica, el ayuntamiento y las compañías de servicios."
+   "e399d574",
+   "Coordinación de detalles estructurales (huecos de forjado, anclajes, pasos de instalaciones) con los equipos de estructura y arquitectura; trámites oficiales con la inspección de obra, el ayuntamiento y las compañías de servicios."
   ],
   "experience.2.case.challenge": [
-   "de9571fe",
-   "En Folkart Mona Mavişehir, un desarrollo de 7 bloques con una inversión de 400 M USD, la estructura y los acabados avanzaban a la vez. Con un equipo de 93 personas, incluidos 5 ingenieros, había que cumplir el programa, mantener bajo control las mediciones y certificaciones de subcontratistas y atender las exigencias de información del Banco Mundial."
+   "84b81c5d",
+   "En Folkart Mona Mavişehir, un desarrollo de 7 bloques y 374 M EUR de inversión, las estructuras de todos los bloques avanzaban a la vez. Con un equipo de 93 personas, 5 ingenieros incluidos, había que cumplir el programa, mantener bajo control mediciones y certificaciones de subcontratistas y responder a las exigencias de informes del Banco Mundial."
   ],
   "experience.2.case.approach": [
-   "b5fcb97e",
-   "Mantuve actualizado el programa en Primavera P6 y seguí semanalmente el camino crítico, desplazando cuadrillas y equipos a las actividades en riesgo antes de que apareciera el retraso. Los trabajos de subcontratistas se cerraban con inspecciones y controles de calidad, y los permisos con la inspección técnica y las autoridades locales se tramitaban por delante del programa. Las discrepancias de mediciones y certificaciones se resolvían en obra antes de llegar a la mesa de certificación."
+   "c90cfbca",
+   "Mantuvo el programa al día en Primavera P6 y siguió el camino crítico cada semana, trasladando cuadrillas y equipos a las actividades en riesgo antes de que asomaran retrasos. Cerró los trabajos de subcontratistas mediante controles de recepción y calidad y adelantó al programa los trámites con la inspección y las autoridades. Resolvió en obra las discrepancias de mediciones y certificaciones antes de que llegaran a la mesa de pagos."
   ],
   "experience.2.case.result": [
    "c07429b1",
@@ -586,16 +586,16 @@
    "Jefe de obra"
   ],
   "experience.3.text": [
-   "0de6165c",
-   "Operaciones de obra de un proyecto residencial de lujo construido según el New Zealand Building Code y estándares internacionales. Coordinación técnica de 157 operarios locales e internacionales mediante BIM y Procore; mediciones, presupuesto y compras controlados en el ERP para minimizar el desperdicio de material."
+   "c9941b37",
+   "Operaciones de obra en Beach and Cavalli Apartments, un complejo residencial ultra premium formado por el edificio Beach de 5 plantas y el Cavalli de 4 en la North Shore de Auckland. Coordinación técnica de 157 trabajadores locales e internacionales mediante BIM y Procore en obras conformes al NZBC; mediciones, presupuesto y compras controlados por ERP para minimizar el desperdicio de material."
   ],
   "experience.3.tags.0": [
    "1309a824",
    "NZ Building Code"
   ],
   "experience.3.project": [
-   "1d2c8eff",
-   "Proyecto residencial de lujo — Auckland, Nueva Zelanda"
+   "8928e679",
+   "Beach and Cavalli Apartments — East Coast Bays, Auckland"
   ],
   "experience.3.kpis.0.1": [
    "57040b6b",
@@ -626,16 +626,16 @@
    "Seguimiento de mediciones, presupuesto y compras en el ERP; cantidades pedidas ajustadas a las mediciones del modelo para reducir desperdicio y pedidos excesivos."
   ],
   "experience.3.details.4": [
-   "b7cc0c0d",
-   "Plan de seguridad específico de la obra, evaluaciones de riesgos y charlas de seguridad."
+   "611d1ff1",
+   "Planificación conjunta de la secuencia de trabajos y la logística de obra de dos edificios sobre un sótano parcialmente compartido; revisión previa a la entrega de los acabados premium en las plantas de áticos."
   ],
   "experience.3.case.challenge": [
-   "543dee86",
-   "En el proyecto residencial de lujo de Auckland, las obras estaban sujetas al New Zealand Building Code (NZBC) y a las inspecciones municipales. Las interfaces entre cuadrillas locales e internacionales, subcontratistas y disciplinas de diseño aumentaban el riesgo de esperas y excedentes de material."
+   "5adcd1ef",
+   "En Beach and Cavalli Apartments, los trabajos avanzaban sujetos al New Zealand Building Code (NZBC) y a las inspecciones municipales. Dos edificios sobre un sótano parcialmente compartido y las interfaces entre cuadrillas locales e internacionales, subcontratistas y disciplinas de diseño elevaban el riesgo de esperas y excedentes de material."
   ],
   "experience.3.case.approach": [
-   "7f2fee08",
-   "Fijé la licencia de obra y las inspecciones municipales en el programa como hitos. Las interferencias entre disciplinas se detectaban en el modelo BIM antes de construir y se cerraban mediante RFI, con RFI, documentos y registros de obra centralizados en Procore. Las cantidades pedidas en el ERP se ajustaban a las del modelo y los trabajos de interfaz se secuenciaban para que las cuadrillas se esperaran menos."
+   "eac9cbb9",
+   "Fijó las fechas de licencia e inspecciones municipales como hitos fijos del programa. Detectó las interferencias entre disciplinas en el modelo BIM antes de ejecutar y las cerró mediante RFI, con RFI, documentos y registros de obra centralizados en Procore. Ajustó las cantidades pedidas en el ERP a las mediciones del modelo y secuenció los trabajos de interfaz para que las cuadrillas se esperaran menos."
   ],
   "experience.3.case.result": [
    "bb44a1c6",
@@ -654,8 +654,8 @@
    "Ingeniero de planificación y certificaciones"
   ],
   "experience.4.text": [
-   "eea88c37",
-   "Presupuesto, planificación y compras de más de 15 proyectos de la cartera de inversión de Dağ Holding, de más de 15.000 millones de TRY (2022), encabezados por Tual Adalar, un desarrollo de Emlak Konut de 555 viviendas en 6 bloques. Llevé a aprobación en SAP ERP, sin errores, los contratos, avances y certificaciones de 84 subcontratistas. 700.000 EUR de ahorro neto gracias a la detección temprana de interferencias entre arquitectura y estructura y a la ingeniería de valor."
+   "83e8c3ee",
+   "Planificación y certificaciones en Tual Adalar (Kartal), una promoción de Emlak Konut de 555 viviendas en 6 bloques. Llevó la correspondencia oficial y la documentación con Emlak Konut, los presupuestos comparativos y la elaboración y actualización del programa de obra; llevó a aprobación sin errores en SAP ERP los contratos, avances y certificaciones de 84 subcontratistas. Ahorro neto de 700.000 EUR gracias a la detección temprana de interferencias arquitectura–estructura y a la ingeniería de valor."
   ],
   "experience.4.tags.0": [
    "4e9a2138",
@@ -670,12 +670,12 @@
    "Ingeniería de valor"
   ],
   "experience.4.project": [
-   "6935efcb",
-   "Tual Adalar (Emlak Konut, Kartal) y más de 15 proyectos — Estambul"
+   "996743e1",
+   "Tual Adalar (Emlak Konut) — Kartal, Estambul"
   ],
   "experience.4.kpis.0.1": [
-   "7dc4906a",
-   "valor del proyecto Tual Adalar"
+   "ed17aa03",
+   "valor del proyecto"
   ],
   "experience.4.kpis.1.1": [
    "b2e1242a",
@@ -690,32 +690,32 @@
    "viviendas, 6 bloques"
   ],
   "experience.4.details.0": [
-   "6785bd36",
-   "Contrasté planos de arquitectura y estructura para detectar interferencias antes de construir; las propuestas de ingeniería de valor generaron 700.000 EUR de ahorro neto."
+   "299428f7",
+   "Correspondencia oficial, aprobaciones y documentación con Emlak Konut; registro trazable de instrucciones y aprobaciones de la propiedad."
   ],
   "experience.4.details.1": [
-   "fad117d9",
-   "Reuní contratos, hojas de medición y certificaciones mensuales de 84 subcontratistas en un único flujo de control en SAP ERP; pagos duplicados y excesos de medición detectados antes de aprobar, con aprobaciones sin errores."
+   "4a59fac6",
+   "Presupuestos comparativos: comparación partida a partida del presupuesto de contrato con los revisados ante cambios de proyecto; aumentos y disminuciones de medición y nuevos precios unitarios."
   ],
   "experience.4.details.2": [
-   "e9575880",
-   "Comparativa mensual de presupuesto frente a real de más de 15 proyectos; informes de dirección que explican las desviaciones partida por partida (cantidad, precio, rendimiento)."
+   "9f00478e",
+   "Elaboración del programa de obra y actualización mensual; medición del avance y previsión de flujo de caja."
   ],
   "experience.4.details.3": [
-   "e5c1adb9",
-   "Programa, medición del avance y previsión de flujo de caja del proyecto Tual Adalar, de 555 viviendas en 6 bloques."
+   "d1ae0af2",
+   "Gestión de certificaciones de subcontratistas: contratos, mediciones y certificaciones mensuales de 84 subcontratistas en un único flujo de control en SAP ERP; pagos duplicados y excesos de medición detectados antes de aprobar, aprobaciones sin errores."
   ],
   "experience.4.details.4": [
-   "d7e3057f",
-   "Solicitudes de compra y codificación de costes en SAP ERP; seguimiento de compras ligado a las partidas presupuestarias para que los desvíos aparecieran en la fase de pedido."
+   "6785bd36",
+   "Cruce de planos de arquitectura y estructura para detectar interferencias antes de ejecutar; propuestas de ingeniería de valor con 700.000 EUR de ahorro neto."
   ],
   "experience.4.case.challenge": [
-   "12301dd2",
-   "El presupuesto, el programa y las compras de más de 15 proyectos pasaban por una sola oficina técnica. El mayor era Tual Adalar, un desarrollo de Emlak Konut de 555 viviendas; los expedientes de contrato, avance y certificación de 84 subcontratistas vencían en el mismo calendario mensual. Una sola certificación errónea podía dañar tanto el flujo de caja como la relación con el subcontratista."
+   "f1a4820d",
+   "En Tual Adalar, una promoción de Emlak Konut de 555 viviendas en 6 bloques, la correspondencia con la propiedad, los presupuestos comparativos de los cambios, el programa y los expedientes de contratos, avance y certificaciones de 84 subcontratistas coincidían en el mismo calendario mensual. Una sola certificación errónea podía dañar a la vez el flujo de caja y la relación con el subcontratista."
   ],
   "experience.4.case.approach": [
-   "2a3998cf",
-   "Vinculé certificaciones, contratos y compras a los mismos códigos de coste en SAP ERP, de modo que mediciones, anexos y deducciones de cada subcontratista se revisaban en un único flujo. En paralelo comparé los planos de arquitectura y estructura, señalé las interferencias antes de construir y preparé una alternativa de ingeniería de valor para cada una."
+   "f80cf059",
+   "Vinculó certificaciones, contratos y compras a los mismos códigos de coste en SAP ERP, de modo que la medición, los anexos y las deducciones de cada subcontratista se revisaran en un solo flujo. Presentó los cambios de proyecto a la propiedad con presupuestos comparativos y actualizó el programa cada mes. En paralelo, comparó los planos de arquitectura y estructura, señaló las interferencias antes de ejecutar y preparó para cada una una alternativa de ingeniería de valor."
   ],
   "experience.4.case.result": [
    "4fb558ae",
@@ -734,8 +734,8 @@
    "Ingeniero de obra"
   ],
   "experience.5.text": [
-   "15cdc0c1",
-   "Dirigí trabajos de obra e inspecciones de calidad en los 34 km de la Al Khor Expressway, un contrato de 7.600 millones de QAR (≈ 1.950 millones de EUR). Dirigí a 218 operarios de maquinaria pesada, asfalto y movimiento de tierras; garanticé el pleno cumplimiento de las especificaciones FIDIC e integré el análisis de causa raíz y las CAPA en el sistema de calidad."
+   "5ff5a026",
+   "Dirigió la ejecución y las inspecciones de calidad en la Al Khor Expressway de 34 km, un contrato de 1.950 M EUR. Gestionó a 218 trabajadores de maquinaria pesada, asfalto y movimiento de tierras; aseguró el pleno cumplimiento de las especificaciones FIDIC e integró el análisis de causa raíz y las acciones correctivas y preventivas (CAPA) en el sistema de calidad."
   ],
   "experience.5.tags.0": [
    "ab5b69bc",
@@ -778,28 +778,28 @@
    "Planificación por turnos de la flota de maquinaria pesada y las cuadrillas; resecuenciación de trabajos para reducir tiempos muertos de maquinaria."
   ],
   "experience.5.details.2": [
+   "06249ff8",
+   "Más de 5 M EUR de ahorro total gracias a la secuenciación de trabajos, la productividad de la maquinaria y la reducción de retrabajos."
+  ],
+  "experience.5.details.3": [
    "70a0bb99",
    "Planes de inspección y ensayos (PPI) según FIDIC y las especificaciones del proyecto; muestras, ensayos de laboratorio y recepción de trabajos con la dirección facultativa."
   ],
-  "experience.5.details.3": [
+  "experience.5.details.4": [
    "c58c1fe4",
    "Análisis de causa raíz y CAPA para no conformidades; defectos recurrentes trasladados al sistema de calidad y a las instrucciones de las cuadrillas."
   ],
-  "experience.5.details.4": [
-   "b350def5",
-   "Dirección de obra en inglés con cuadrillas multinacionales, partes diarios y hojas de horas."
-  ],
   "experience.5.case.challenge": [
-   "4c242aef",
-   "En los 34 km de la Al Khor Expressway, un contrato de 7.600 M QAR (≈ 1.950 M EUR), el movimiento de tierras, la sub-base, el asfalto y las estructuras avanzaban con maquinaria pesada y cuadrillas multinacionales en las condiciones del Golfo. La dirección facultativa exigía pleno cumplimiento de las especificaciones FIDIC y del proyecto."
+   "0797d395",
+   "En la Al Khor Expressway de 34 km, un contrato de 1.950 M EUR, movimiento de tierras, subbase, asfalto y estructuras avanzaban con maquinaria pesada y cuadrillas multinacionales en condiciones del Golfo. La consultora exigía el pleno cumplimiento de las especificaciones FIDIC y del proyecto."
   ],
   "experience.5.case.approach": [
-   "e6d879f7",
-   "Construí el plan de maquinaria y cuadrillas en torno a las cantidades de producción diarias y vinculé ensayos, muestreos e inspecciones a la secuencia de trabajo para que las aprobaciones nunca frenaran la producción. Cada no conformidad tenía su análisis de causa raíz, y las acciones correctivas y preventivas se registraban en el sistema de calidad y se seguían hasta su cierre."
+   "c8b7af74",
+   "Construyó el plan de maquinaria y cuadrillas en torno a las producciones diarias y vinculó ensayos, muestreos e inspecciones a la secuencia de obra para que las aprobaciones nunca frenaran la producción. Realizó un análisis de causa raíz para cada no conformidad, registró las acciones correctivas y preventivas en el sistema de calidad y las siguió hasta su cierre."
   ],
   "experience.5.case.result": [
-   "49519158",
-   "Los trabajos se recibieron con un 100 % de cumplimiento FIDIC, y vincular los ensayos a la secuencia de trabajo evitó que las aprobaciones frenaran la producción. El análisis de causa raíz y las CAPA pasaron a formar parte permanente del sistema de calidad."
+   "62e3a1f0",
+   "Las obras se recibieron con un 100 % de cumplimiento FIDIC; vincular los ensayos a la secuencia de obra y ajustar el plan de maquinaria aportó más de 5 M EUR de ahorro. El análisis de causa raíz y las CAPA pasaron a formar parte permanente del sistema de calidad."
   ],
   "experience.5.case.lesson": [
    "fe69e594",
@@ -874,8 +874,8 @@
    "Las torres de la sede de Ziraat Bank en el Istanbul Finance Center, con 430.986 m² de superficie y dos torres de 46 y 40 plantas, aspiraban a LEED Platinum. Estructura y acabados avanzaban en paralelo con más de 100 operarios, y un hormigonado no aprobado o un error de interfaz en fachada podía convertirse en un retrabajo costoso."
   ],
   "experience.6.case.approach": [
-   "74cfadbe",
-   "Implanté una rutina de aprobación por fases con listas de comprobación previas al hormigonado para encofrado, armadura y hormigón; no se hormigonaba sin aprobación. En acabados y en los 27 sistemas de fachada de las torres inspeccioné los detalles de interfaz frente a los planos de ejecución. Seguí las aprobaciones de materiales y los ensayos de laboratorio, y llevé mediciones, partes de horas y albaranes en un formato que pasaba directamente a las certificaciones."
+   "c778cac1",
+   "Implantó un sistema de aprobación por fases con listas de comprobación previas al hormigonado para encofrado, armado y hormigón; no se hormigonó nada sin aprobación. Inspeccionó los detalles de interfaz en acabados y en los 27 sistemas de fachada de las torres frente a los planos de ejecución. Siguió las aprobaciones de materiales y los ensayos de laboratorio y llevó mediciones, partes de horas y albaranes en un formato que pasaba directamente a las certificaciones."
   ],
   "experience.6.case.result": [
    "a2546b0d",
@@ -1106,12 +1106,12 @@
    "Proyectos, colaboraciones y consultas técnicas."
   ],
   "experience.1.kpis.3.0": [
-   "0d400aaa",
-   "2 continentes"
+   "f4392d56",
+   "4 regiones"
   ],
   "experience.1.kpis.3.1": [
-   "d6c647e4",
-   "Europa y África"
+   "db90d6f2",
+   "África, Europa, Asia, Rusia"
   ],
   "software_lead": [
    "55aa5f58",
@@ -1368,6 +1368,22 @@
   "education.2.medium": [
    "1b9ae0bb",
    "Inglés"
+  ],
+  "experience.4.details.5": [
+   "6da79c25",
+   "Solicitudes de compra y codificación de costes en SAP ERP; informes mensuales de presupuesto frente a real que mostraban los sobrecostes en la fase de pedido."
+  ],
+  "experience.5.details.5": [
+   "b350def5",
+   "Dirección de obra en inglés con cuadrillas multinacionales, partes diarios y hojas de horas."
+  ],
+  "experience.3.kpis.3.1": [
+   "54a760b5",
+   "plantas, dos edificios, sótano común"
+  ],
+  "experience.1.details.5": [
+   "c243c11c",
+   "Preparación y entrega en plazo de ofertas completas, con propuesta técnica y económica, documentación de calificación y garantías."
   ]
  },
  "countries": {

@@ -26,7 +26,7 @@ Warehouse management software (WMS), material flow control (WCS/MFC), PLCs and c
 
 ## 5. Site works
 
-Soil investigation, foundations and raft, floor flatness tolerances, fire systems (especially sprinklers), façade and roof, electrical infrastructure. In an ASRS the floor flatness tolerance is much tighter than in an ordinary warehouse and affects concrete cost. During installation, working at height and the use of platforms are at the centre of the HSE plan.
+Soil investigation, foundations and raft, floor flatness tolerances, fire systems (especially sprinklers), façade and roof, electrical infrastructure. In an ASRS the floor flatness tolerance is much tighter than in an ordinary warehouse and affects concrete cost. Platforms and access equipment needed during installation also go into the budget as a separate line.
 
 ## 6. Indices and currency
 
@@ -38,4 +38,4 @@ Overheads, profit, contingencies and VAT are added last. If the scope is unclear
 
 ## Conclusion
 
-ASRS cost cannot be estimated with a single unit rate; capacity, height, scope and currency must be read together. To test the items with your own project, use the [cost engine](/en/tools/asrs-turnkey); for my experience on the site side, see the [ÜÇGE DRS case file](/en/projects/ucge-drs-depo-raf-sistemleri).
+ASRS cost cannot be estimated with a single unit rate; capacity, height, scope and currency must be read together. To test the items with your own project, use the [cost engine](/en/tools/asrs-turnkey); for my experience on the site side, see the [3G DRS case file](/en/projects/3g-drs).

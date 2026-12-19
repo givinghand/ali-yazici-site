@@ -1,9 +1,9 @@
 ---
 title: "Yeni Zelanda ve Türkiye şantiyeleri"
-description: "Auckland'da konut şantiyesinde çalışırken gördüğüm farklar: izin ve denetim süreci, İSG anlayışı, dokümantasyon, ekip yapısı ve bunlardan Türkiye'ye taşınabilecekler."
+description: "Auckland'da konut şantiyesinde çalışırken gördüğüm farklar: izin ve denetim süreci, metraj ve sipariş disiplini, dokümantasyon, ekip yapısı ve bunlardan Türkiye'ye taşınabilecekler."
 date: 2026-08-21
 category: Kariyer
-tags: [yeni-zelanda, şantiye, İSG, kariyer, yurtdışı]
+tags: [yeni-zelanda, şantiye, maliyet, kariyer, yurtdışı]
 ---
 
 Türkiye'de yüksek yapı ve konut sahalarından sonra Auckland'da bir konut projesinde çalışmak, aynı mesleğin farklı bir yüzünü gösterdi. "Hangisi daha iyi" sorusundan çok, **hangi alışkanlığın neden işe yaradığını** anlamak daha öğretici oldu. Bu yazı, kişisel gözlemlerim; tek bir şantiyeden yola çıktığı için genelleme değil.
@@ -12,9 +12,9 @@ Türkiye'de yüksek yapı ve konut sahalarından sonra Auckland'da bir konut pro
 
 Yeni Zelanda'da yapı ruhsatı (**building consent**) alındıktan sonra iş, belediyenin denetçilerinin belirli aşamalarda sahaya gelip yaptığı **inspection**'larla ilerler. Temel, donatı, yapı iskeleti ve kapatılmadan önceki tesisat gibi aşamalarda onay alınmadan sonraki aşamaya geçilmez. Sonuç: iş programı, denetim randevularına göre planlanır ve "sonra düzeltiriz" diye bir seçenek yoktur.
 
-## İSG: herkesin sorumluluğu
+## Metraj ve sipariş disiplini
 
-Yasal çerçeve, sahadaki her işletmeye (PCBU) kendi payına düşen güvenlik sorumluluğunu yükler. Pratikte bu, **sahaya özel güvenlik planı**, günlük toolbox konuşmaları, iş başlamadan risk değerlendirmesi ve tehlike kaydının herkes tarafından gerçekten kullanılması anlamına geliyordu. Türkiye'deki büyük projelerde de benzer prosedürler var; fark, küçük ölçekli işlerde bile aynı disiplinin uygulanmasıydı.
+Sipariş miktarları BIM modelinden alınan metrajla eşleştiriliyor, fazla sipariş ve fire bütçede ayrı bir kalem olarak izleniyordu. Malzeme sahaya "ne olur ne olmaz" diye değil, imalat sırasına göre geliyordu. Türkiye'deki büyük projelerde de benzer kontroller var; fark, küçük ölçekli işlerde bile aynı disiplinin uygulanmasıydı.
 
 ## Dokümantasyon
 
@@ -27,7 +27,7 @@ Ekipler küçük, roller netti; ustaların büyük kısmı kendi alanında serti
 ## Türkiye'ye taşınabilecekler
 
 1. **Aşama onayı mantığı:** İç kalite kontrolünde de "bir sonraki aşamaya geçiş" onay noktaları tanımlamak, hataların kapanmadan üstünün örtülmesini engeller.
-2. **Toolbox disiplini:** Günlük 10 dakikalık konuşma, en ucuz İSG yatırımıdır.
+2. **Model metrajıyla sipariş:** Sipariş miktarını model metrajına bağlamak, fire ve fazla siparişi en ucuz yoldan azaltır.
 3. **Kayıt alışkanlığı:** Sözlü kararları aynı gün yazıya dökmek, hakediş ve sözleşme tartışmalarını azaltır.
 4. **Rol netliği:** Kimin neyi onayladığı açık olduğunda, kalite sorumluluğu dağılmaz.
 

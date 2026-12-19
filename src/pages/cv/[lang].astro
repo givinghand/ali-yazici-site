@@ -45,18 +45,18 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` 
 <style>
   @page { size: A4; margin: 12mm 15mm 12mm }
   * { box-sizing: border-box; margin: 0; padding: 0 }
-  body { font: 9.6pt/1.3 Arial, 'Liberation Sans', Helvetica, 'Plex Arabic', sans-serif; color: #111; background: #fff; font-variant-ligatures: none; font-kerning: normal }
+  body { font: 9.6pt/1.24 Arial, 'Liberation Sans', Helvetica, 'Plex Arabic', sans-serif; color: #111; background: #fff; font-variant-ligatures: none; font-kerning: normal }
   h1 { font-size: 21pt; line-height: 1.1; letter-spacing: .2pt }
   .title { font-size: 10.5pt; font-weight: bold; color: #0b5f5a; margin-top: 1.2mm }
   .contact { margin-top: 1.6mm; font-size: 9.3pt; color: #222 }
   .contact a, .sub a, p a { color: inherit; text-decoration: none }
   .contact { font-size: 9pt } .contact a { white-space: nowrap }
-  h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: .6pt; color: #0b5f5a; border-bottom: .3mm solid #0b5f5a; padding-bottom: .7mm; margin: 3.6mm 0 1.6mm }
+  h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: .6pt; color: #0b5f5a; border-bottom: .3mm solid #0b5f5a; padding-bottom: .7mm; margin: 3.2mm 0 1.4mm }
   h2 small { text-transform: none; letter-spacing: 0; font-weight: 400; font-size: 8.5pt; color: #555 }
   p, li { font-size: 9.5pt }
   ul { padding-inline-start: 4.6mm }
-  li { margin: .35mm 0 }
-  .job { margin-top: 2.2mm; break-inside: avoid-page }
+  li { margin: .25mm 0 }
+  .job { margin-top: 1.9mm; break-inside: avoid-page }
   .job:first-of-type { margin-top: 0 }
   .jh { display: flex; justify-content: space-between; gap: 4mm; align-items: baseline }
   .jh h3 { font-size: 10.4pt }
@@ -73,6 +73,11 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` 
   html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) h2 { margin: 3mm 0 1.3mm }
   html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) li { margin: .2mm 0 }
   html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) .job { margin-top: 1.8mm }
+  /* Almanca, Fransızca, İspanyolca ve Rusça en uzunları: bir kademe daha sıkı */
+  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) body { line-height: 1.21 }
+  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) :is(p, li) { font-size: 8.95pt }
+  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) .job { margin-top: 1.5mm }
+  html[lang=tr] :is(p, li) { font-size: 9.35pt }
 </style>
 </head>
 <body>

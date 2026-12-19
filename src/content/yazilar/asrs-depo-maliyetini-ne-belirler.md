@@ -26,7 +26,7 @@ Depo yönetim yazılımı (WMS), malzeme akış kontrolü (WCS/MFC), PLC ve devr
 
 ## 5. Saha işleri
 
-Zemin etüdü, temel ve radye, zemin düzlemsellik toleransları, yangın sistemleri (özellikle sprinkler), cephe ve çatı, elektrik altyapısı. ASRS'de zemin düzlemsellik toleransı sıradan depolara göre çok daha sıkıdır ve beton maliyetini etkiler. Montaj sırasında yükseklikte çalışma ve platform kullanımı, İSG planının merkezindedir.
+Zemin etüdü, temel ve radye, zemin düzlemsellik toleransları, yangın sistemleri (özellikle sprinkler), cephe ve çatı, elektrik altyapısı. ASRS'de zemin düzlemsellik toleransı sıradan depolara göre çok daha sıkıdır ve beton maliyetini etkiler. Montaj sırasında platform ve erişim ekipmanı ihtiyacı da bütçeye ayrı kalem olarak girer.
 
 ## 6. Endeks ve kur
 
@@ -38,4 +38,4 @@ Genel gider, kâr, beklenmeyen giderler ve KDV en sona eklenir. Kapsam belirsizs
 
 ## Sonuç
 
-ASRS maliyeti tek bir birim fiyatla tahmin edilemez; kapasite, yükseklik, kapsam ve kur birlikte okunmalı. Kalemleri kendi projenizle denemek için [hesap motorunu](/araclar/asrs-anahtar-teslim) kullanabilir, saha tarafındaki deneyimim için [ÜÇGE DRS proje dosyasına](/projeler/ucge-drs-depo-raf-sistemleri) bakabilirsiniz.
+ASRS maliyeti tek bir birim fiyatla tahmin edilemez; kapasite, yükseklik, kapsam ve kur birlikte okunmalı. Kalemleri kendi projenizle denemek için [hesap motorunu](/araclar/asrs-anahtar-teslim) kullanabilir, saha tarafındaki deneyimim için [3G DRS proje dosyasına](/projeler/3g-drs) bakabilirsiniz.

@@ -251,7 +251,7 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 .cs-meta dl > div { animation: ph-cell .7s var(--ease) both; animation-delay: calc(.6s + var(--i, 0) * 80ms) }
 .cs-meta dl > div:nth-child(2) { --i: 1 } .cs-meta dl > div:nth-child(3) { --i: 2 } .cs-meta dl > div:nth-child(4) { --i: 3 }
 .cs-logo { transition: transform .5s var(--ease), box-shadow .4s }
-.cs-logo:hover { transform: rotate(-2deg) scale(1.04); box-shadow: 0 20px 40px -20px rgba(0, 0, 0, .6) }
+@media (hover: hover) and (pointer: fine) { .cs-logo:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 20px 40px -20px rgba(0, 0, 0, .6) } }
 .kpis.big > div { transition: transform .5s var(--ease) }
 .kpis.big > div:hover { transform: translateY(-4px) }
 

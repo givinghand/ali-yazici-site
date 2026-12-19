@@ -19,15 +19,44 @@ export function hero(cv: HTMLCanvasElement) {
   let w = 0, h = 0, dpr = 1, s = 40, cx = 0, cy = 0;
   let yaw = -0.92, tYaw = -0.92, mY = 0, t0 = performance.now(), raf = 0, visible = true;
 
+  // Yerleşim: "center" (ana sayfa lansman sahnesi) ya da eski sağa yaslı pafta. Merkez modda sabitli
+  // sahnede kaydırma ilerlemesi (cv.hz, site.ts) depoyu metnin altından ekran ortasına büyüterek taşır.
+  const center = cv.dataset.mode === 'center';
+  let s0 = 40, s1 = 60, cy0 = 0, cy1 = 0, pin = false;
   const size = () => {
     const r = cv.getBoundingClientRect();
     dpr = Math.min(devicePixelRatio || 1, 2);
     w = r.width; h = r.height;
     cv.width = w * dpr; cv.height = h * dpr;
+    bl.forEach((b, i) => { b.width = Math.max(1, Math.round(cv.width / (2 << i))); b.height = Math.max(1, Math.round(cv.height / (2 << i))); });
     const wide = w > 900;
+    if (center) {
+      pin = h > innerHeight * 0.9 && w > 760;
+      if (pin) {
+        const copy = cv.parentElement?.querySelector('.hx-copy');
+        const top0 = copy ? copy.getBoundingClientRect().bottom - r.top + 28 : h * 0.55;
+        s0 = Math.max(28, Math.min((h - 28 - top0) / 9.1, w * 0.04));
+        cy0 = h - 28 - 2.8 * s0;
+        s1 = Math.min(h * 0.072, w * 0.046);
+        cy1 = h * 0.53 + 1.72 * s1;
+      } else { s0 = s1 = Math.min(w * 0.085, h / 10, 56); cy0 = cy1 = h - 2.8 * s0 - 34; }
+      cx = w * 0.5; s = s0; cy = cy0;
+      return;
+    }
     s = Math.min(wide ? w * 0.043 : w * 0.074, (h - 190) / 8.6, 62);
     cx = wide ? w * 0.68 : w * 0.5;
     cy = wide ? h - Math.max(210, h * 0.28) : h - 215;
+  };
+  // ışıma: sahne yarım, çeyrek, sekizde bir boyuta küçültülüp üstüne "lighter" ile geri çizilir
+  const bl = [0, 1, 2].map(() => document.createElement('canvas'));
+  const bx = bl.map((b) => b.getContext('2d')!);
+  const bloom = () => {
+    bx[0].clearRect(0, 0, bl[0].width, bl[0].height); bx[0].drawImage(cv, 0, 0, bl[0].width, bl[0].height);
+    for (let i = 1; i < bl.length; i++) { bx[i].clearRect(0, 0, bl[i].width, bl[i].height); bx[i].drawImage(bl[i - 1], 0, 0, bl[i].width, bl[i].height); }
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalCompositeOperation = 'lighter'; ctx.imageSmoothingEnabled = true;
+    ctx.globalAlpha = 0.5; ctx.drawImage(bl[1], 0, 0, cv.width, cv.height);
+    ctx.globalAlpha = 0.65; ctx.drawImage(bl[2], 0, 0, cv.width, cv.height);
+    ctx.restore();
   };
 
   const P = ([x, y, z]: V3): [number, number] => {
@@ -77,6 +106,16 @@ export function hero(cv: HTMLCanvasElement) {
     : ['01 · zemin ve raylar', '02 · raf dikmeleri', '03 · kirişler ve seviyeler', '04 · stacker crane', '05 · konveyörler', '06 · devreye alma · çalışıyor'];
 
   function frame(now: number) {
+    if (document.documentElement.classList.contains('intro-go')) t0 = now; // perde kalkınca baştan başlar
+    if (center) {
+      const k = io3(((cv as any).hz || 0) / 0.6);
+      s = s0 + (s1 - s0) * k; cy = cy0 + (cy1 - cy0) * k;
+      // kaydırma kurulumu ileri sarar: depo, rakamlar gelirken tamamlanıp çalışmaya başlar (geri sarmaz)
+      if (pin && !reduce && (cv as any).hz > 0.01) {
+        const need = (RUN0 + 1) * io3((cv as any).hz / 0.75), cur = ((now - t0) / 1000) % CYCLE;
+        if (need > cur && cur < RUN0 + 1) t0 = now - need * 1000;
+      }
+    }
     const T = reduce ? 26 : ((now - t0) / 1000) % CYCLE;
     yaw += (tYaw + mY - yaw) * 0.04;
     if (!reduce) tYaw = -0.92 + Math.sin((now - t0) / 1000 * 0.1) * 0.07;
@@ -179,11 +218,13 @@ export function hero(cv: HTMLCanvasElement) {
     // durum etiketi ve sayaç
     const ph = T < 2.2 ? 0 : T < 5.4 ? 1 : T < 9.6 ? 2 : T < 11.5 ? 3 : T < RUN0 ? 4 : 5;
     const [lx, ly0] = P([BAYS, 0, TOP]);
-    const wide = w > 900, tx = wide ? Math.min(lx + 20, w - 16) : w - 20, ly = wide ? Math.max(90, ly0 - 64) : h - 132;
-    text(phases[ph], tx, ly, ph === 5 ? ACC : NUM, 'right');
-    if (run > 0 && wide) {
+    const wide = w > 900;
+    let tx = wide ? Math.min(lx + 20, w - 16) : w - 20, ly = wide ? Math.max(90, ly0 - 64) : h - 132, la = 1;
+    if (center) { tx = w - Math.max(20, w * 0.05); ly = pin ? h - 62 : h - 26; la = pin ? cl(1 - ((cv as any).hz || 0) * 5) : 1; }
+    text(phases[ph], tx, ly, ph === 5 ? ACC : NUM, 'right', la);
+    if (run > 0 && wide && la > 0 && (!center || pin)) {
       const n = aisles.length * Math.floor(run / JOB);
-      text(ds.stock ? ds.stock.replace('{n}', String(n)).replace('{m}', String(LV * BAYS * 6)) : en ? `${n} pallets stored · ${LV * BAYS * 6} slots` : `${n} palet stoklandı · ${LV * BAYS * 6} göz`, tx, ly + 20, DIM, 'right');
+      text(ds.stock ? ds.stock.replace('{n}', String(n)).replace('{m}', String(LV * BAYS * 6)) : en ? `${n} pallets stored · ${LV * BAYS * 6} slots` : `${n} palet stoklandı · ${LV * BAYS * 6} göz`, tx, ly + 20, DIM, 'right', la);
     }
     // ölçü: raf yüksekliği
     const v1 = P([-0.4, -0.35, 0]), v2 = P([-0.4, -0.35, TOP]);
@@ -193,6 +234,7 @@ export function hero(cv: HTMLCanvasElement) {
       text(`+${(Math.min(1, (T - 3) / 3) * 24).toFixed(1)} m`, v2[0] - 8, v2[1] - 12, DIM, 'right');
     }
     ctx.globalAlpha = 1;
+    if (center) bloom();
     if (visible && !reduce) raf = requestAnimationFrame(frame);
   }
 

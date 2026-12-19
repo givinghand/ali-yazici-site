@@ -1,19 +1,16 @@
 ---
 // Proje görseli: pafta mavisi tonlu, kaydırdıkça perdeyle açılan, paralaks ve yavaş yakınlaşmalı fotoğraf.
-// Görseller public/gorseller/projeler/<kisa-ad>-{800,1600}.webp; künye ve lisans src/data/media.json içinde.
+// Görseller public/gorseller/projeler/<kisa-ad>-{800,1600}.webp; künye ve lisans src/data/media.json içinde (sitede gösterilmez).
 // Üzerine gelince (masaüstü) ya da ekranın ortasına gelince (dokunmatik) renkler açılır.
 import media from '../data/media.json';
-import { tt, ui, type Lang } from '../i18n';
+import { ui, type Lang } from '../i18n';
 interface Props { slug: string; lang: Lang; hero?: boolean; eager?: boolean }
 const { slug, lang, hero = false, eager = false } = Astro.props;
 const m = (media as Record<string, any>)[slug];
 const tr = lang === 'tr';
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
 const src = (w: number) => `${B}/gorseller/projeler/${slug}-${w}.webp`;
-const T = tt(lang);
-const badge = m?.rep ? T('Temsilî görsel', 'Representative image') : T('Proje görseli', 'Project image');
 const ml = (o: any) => (tr ? o.tr : lang === 'en' ? o.en : ui(lang, o.en));
-const credit = m ? `© ${m.author}${m.license ? ` · ${m.license}` : ''}` : '';
 ---
 {m && (
   <figure class:list={['pm', hero && 'pm-hero']} data-pm style={`--pos:${m.pos || '50% 50%'}`}>
@@ -25,11 +22,6 @@ const credit = m ? `© ${m.author}${m.license ? ` · ${m.license}` : ''}` : '';
       <span class="pm-scan" aria-hidden="true"></span>
       <span class="pm-ticks" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
     </div>
-    <figcaption>
-      <span class="pm-badge">{badge}</span>
-      <span class="pm-cap">{ml(m.caption)}</span>
-      <a class="pm-credit" href={m.source} target="_blank" rel="noopener">{credit}</a>
-    </figcaption>
   </figure>
 )}
 <script>import '../scripts/media.ts';</script>

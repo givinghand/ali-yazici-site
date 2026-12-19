@@ -175,8 +175,6 @@
   "open to relocation": "mobilité géographique",
   "{n} posts on technical office, cost and planning": "{n} articles sur le bureau d’études, les coûts et la planification",
   "ÜÇGE DRS — Korteks automated warehouse (ASRS)": "ÜÇGE DRS — entrepôt automatisé Korteks (ASRS)",
-  "€700,000 in net savings.": "700 000 euros d’économies nettes.",
-  "€700K": "700 k€",
   "€{n}B": "{n} Md€",
   "€{n}B+ in projects.": "Plus de {n} Md€ de projets.",
   "ASRS": "ASRS",
@@ -213,7 +211,10 @@
   "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
   "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)",
   "İstanbul, Türkiye": "İstanbul, Turquie",
-  "Each bar is a role; blinking ones are ongoing.": "Chaque barre est un poste ; celles qui clignotent sont en cours."
+  "Each bar is a role; blinking ones are ongoing.": "Chaque barre est un poste ; celles qui clignotent sont en cours.",
+  "M EUR": " M EUR",
+  "€{n}M": "{n} M€",
+  "€{n}M in savings.": "{n} M€ d’économies."
  },
  "cv": {
   "title": [
@@ -268,17 +269,13 @@
    "0e684f85",
    "Somme des budgets publics des projets"
   ],
-  "metrics.2.suffix": [
-   "ea3100ea",
-   " k EUR"
-  ],
   "metrics.2.label": [
-   "10cc9a17",
-   "Économies nettes"
+   "4bb23272",
+   "Économies totales"
   ],
   "metrics.2.note": [
-   "00eb8325",
-   "Analyse de la valeur et détection des conflits"
+   "f9ced9b8",
+   "Somme des économies par projet"
   ],
   "metrics.3.label": [
    "c7e3755d",
@@ -293,8 +290,8 @@
    "Optimisation du budget et des coûts"
   ],
   "highlights.0.text": [
-   "c530b9f3",
-   "700 000 EUR d’économies nettes grâce à l’analyse de la valeur et à la détection des conflits entre lots."
+   "bef861f0",
+   "≈6,1 M EUR d’économies au total sur sept projets grâce à l’analyse de la valeur, au contrôle des métrés et des situations et à la détection des conflits."
   ],
   "highlights.1.title": [
    "a90fb390",
@@ -313,8 +310,8 @@
    "Stratégie de réponse aux appels d’offres publics et privés en Europe et en Afrique : métrés, analyse des prix unitaires, scénarios de trésorerie et de résultat."
   ],
   "highlights.3.title": [
-   "933678ca",
-   "Gestion de portefeuille"
+   "8a9511ed",
+   "Gestion des sous-traitants"
   ],
   "highlights.3.text": [
    "e1f0d980",
@@ -353,16 +350,16 @@
    "Entrepôt automatisé (ASRS) Abdi İbrahim ULMP — Istanbul"
   ],
   "experience.0.kpis.0.1": [
-   "9ee2217f",
-   "budget du projet (850 M TRY)"
+   "1845ee9b",
+   "budget du projet"
   ],
   "experience.0.kpis.1.1": [
-   "08227c20",
-   "personnes encadrées (équipes de montage)"
+   "2ce006e7",
+   "personnes encadrées"
   ],
   "experience.0.kpis.2.1": [
-   "dda6ea31",
-   "économies : attentes et remontages évités"
+   "fb43b370",
+   "économies"
   ],
   "experience.0.kpis.3.0": [
    "33b62fe4",
@@ -370,7 +367,7 @@
   ],
   "experience.0.kpis.3.1": [
    "5e6fa0e8",
-   "réception visée en un seul passage"
+   "tour de réception visé"
   ],
   "experience.0.details.0": [
    "81835199",
@@ -445,12 +442,12 @@
    "volume d’appels d’offres chiffré"
   ],
   "experience.1.kpis.1.1": [
-   "91242a63",
-   "offres de sous-traitants et fournisseurs gérées"
+   "3ed179c2",
+   "offres de sous-traitants gérées"
   ],
   "experience.1.kpis.2.1": [
-   "ff01de81",
-   "économies : lacunes de périmètre comblées avant négociation"
+   "fb43b370",
+   "économies"
   ],
   "experience.1.details.0": [
    "16fe517a",
@@ -517,20 +514,20 @@
    "Folkart Mona Mavişehir — Karşıyaka, İzmir"
   ],
   "experience.2.kpis.0.1": [
-   "3ae4e4d9",
-   "valeur d’investissement (400 M USD)"
+   "d04a8c1d",
+   "montant de l’investissement"
   ],
   "experience.2.kpis.1.1": [
-   "91ff6121",
-   "personnes encadrées (dont 5 ingénieurs)"
+   "2ce006e7",
+   "personnes encadrées"
   ],
   "experience.2.kpis.2.1": [
-   "6adc86d1",
-   "économies : contrôle des quantités et des situations"
+   "fb43b370",
+   "économies"
   ],
   "experience.2.kpis.3.1": [
-   "b6dc641d",
-   "bâtiments (A–G), ~2 000 emplois"
+   "704f8a7d",
+   "bâtiments, ~2 000 emplois"
   ],
   "experience.2.details.0": [
    "20b4c677",
@@ -593,16 +590,16 @@
    "Programme résidentiel de luxe — Auckland, Nouvelle-Zélande"
   ],
   "experience.3.kpis.0.1": [
-   "7ddf3ff0",
-   "coût du projet (estimation)"
+   "57040b6b",
+   "coût du projet"
   ],
   "experience.3.kpis.1.1": [
-   "2ac60f07",
-   "personnes encadrées (équipes multinationales)"
+   "2ce006e7",
+   "personnes encadrées"
   ],
   "experience.3.kpis.2.1": [
-   "8fd34375",
-   "économies : moins de gaspillage et de surcommandes"
+   "fb43b370",
+   "économies"
   ],
   "experience.3.details.0": [
    "6fdec073",
@@ -669,20 +666,20 @@
    "Tual Adalar (Emlak Konut, Kartal) et plus de 15 projets — Istanbul"
   ],
   "experience.4.kpis.0.1": [
-   "a0873783",
-   "valeur du projet Tual Adalar (420 M TRY)"
+   "7dc4906a",
+   "valeur du projet Tual Adalar"
   ],
   "experience.4.kpis.1.1": [
-   "0cec88da",
-   "sous-traitants pilotés, situations sans erreur"
+   "b2e1242a",
+   "sous-traitants gérés"
   ],
   "experience.4.kpis.2.1": [
-   "95164e5c",
-   "économies : analyse de la valeur"
+   "fb43b370",
+   "économies"
   ],
   "experience.4.kpis.3.1": [
-   "ab304d1b",
-   "logements, 6 bâtiments ; plus de 15 projets"
+   "ae8cb62b",
+   "logements, 6 bâtiments"
   ],
   "experience.4.details.0": [
    "6785bd36",
@@ -749,20 +746,20 @@
    "Al Khor Expressway — Doha, Qatar"
   ],
   "experience.5.kpis.0.1": [
-   "cda1eabe",
-   "montant du marché (7,6 Md QAR)"
+   "fa718426",
+   "montant du contrat"
   ],
   "experience.5.kpis.1.1": [
-   "0b7d89fc",
-   "personnes encadrées (engins, enrobés, terrassements)"
+   "2ce006e7",
+   "personnes encadrées"
   ],
   "experience.5.kpis.2.1": [
-   "daddfded",
-   "économies : moins d’immobilisation et de reprises"
+   "fb43b370",
+   "économies"
   ],
   "experience.5.kpis.3.1": [
    "8cce1992",
-   "voie express, 8 échangeurs, 12 ponts"
+   "autoroute, 8 échangeurs, 12 ponts"
   ],
   "experience.5.details.0": [
    "4d79fde7",
@@ -829,16 +826,16 @@
    "Istanbul Finance Center — tours du siège de Ziraat Bank"
   ],
   "experience.6.kpis.0.1": [
-   "06b4015e",
-   "coût de construction (estimation)"
+   "2c03d679",
+   "coût de construction"
   ],
   "experience.6.kpis.1.1": [
-   "705c0d53",
-   "personnes encadrées (équipe qualité)"
+   "2ce006e7",
+   "personnes encadrées"
   ],
   "experience.6.kpis.2.1": [
-   "ccf27355",
-   "économies : erreurs détectées avant coulage"
+   "fb43b370",
+   "économies"
   ],
   "experience.6.kpis.3.1": [
    "50a3181e",
@@ -1105,12 +1102,8 @@
    "2 continents"
   ],
   "experience.1.kpis.3.1": [
-   "a3b2ea5f",
-   "Europe et Afrique, public et privé"
-  ],
-  "experience.3.kpis.3.1": [
-   "f932ebb8",
-   "avec BIM + Procore + ERP"
+   "d6c647e4",
+   "Europe et Afrique"
   ],
   "software_lead": [
    "55aa5f58",

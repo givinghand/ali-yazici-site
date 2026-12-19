@@ -175,8 +175,6 @@
   "open to relocation": "umzugsbereit",
   "{n} posts on technical office, cost and planning": "{n} Beiträge zu technischem Büro, Kosten und Planung",
   "ÜÇGE DRS — Korteks automated warehouse (ASRS)": "ÜÇGE DRS — automatisches Lager von Korteks (ASRS)",
-  "€700,000 in net savings.": "700.000 Euro Nettoeinsparung.",
-  "€700K": "700 Tsd. €",
   "€{n}B": "{n} Mrd. €",
   "€{n}B+ in projects.": "Projekte über {n} Mrd. €.",
   "ASRS": "ASRS",
@@ -213,7 +211,10 @@
   "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
   "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)",
   "İstanbul, Türkiye": "İstanbul, Türkei",
-  "Each bar is a role; blinking ones are ongoing.": "Jeder Balken ist eine Rolle; blinkende laufen noch."
+  "Each bar is a role; blinking ones are ongoing.": "Jeder Balken ist eine Rolle; blinkende laufen noch.",
+  "M EUR": " Mio. EUR",
+  "€{n}M": "{n} Mio. €",
+  "€{n}M in savings.": "{n} Mio. Euro Einsparungen."
  },
  "cv": {
   "title": [
@@ -268,17 +269,13 @@
    "0e684f85",
    "Summe öffentlicher Projektbudgets"
   ],
-  "metrics.2.suffix": [
-   "ea3100ea",
-   " Tsd. EUR"
-  ],
   "metrics.2.label": [
-   "10cc9a17",
-   "Nettoeinsparung"
+   "4bb23272",
+   "Gesamteinsparung"
   ],
   "metrics.2.note": [
-   "00eb8325",
-   "Value Engineering & Kollisionsprüfung"
+   "f9ced9b8",
+   "Summe der Einsparungen je Projekt"
   ],
   "metrics.3.label": [
    "c7e3755d",
@@ -293,8 +290,8 @@
    "Budget- und Kostenoptimierung"
   ],
   "highlights.0.text": [
-   "c530b9f3",
-   "700.000 EUR Nettoeinsparung durch Value Engineering und gewerkeübergreifende Kollisionsprüfung."
+   "bef861f0",
+   "≈6,1 Mio. EUR Gesamteinsparung in sieben Projekten durch Value Engineering, Mengen- und Abrechnungskontrolle sowie Kollisionsprüfung."
   ],
   "highlights.1.title": [
    "a90fb390",
@@ -313,8 +310,8 @@
    "Angebotsstrategie für öffentliche und private Ausschreibungen in Europa und Afrika mit Mengenermittlung, Einheitspreisanalyse sowie Cashflow- und GuV-Szenarien."
   ],
   "highlights.3.title": [
-   "933678ca",
-   "Portfoliomanagement"
+   "8a9511ed",
+   "Nachunternehmersteuerung"
   ],
   "highlights.3.text": [
    "e1f0d980",
@@ -353,16 +350,16 @@
    "Automatisches Lager (ASRS) Abdi İbrahim ULMP — Istanbul"
   ],
   "experience.0.kpis.0.1": [
-   "9ee2217f",
-   "Projektbudget (850 Mio. TRY)"
+   "1845ee9b",
+   "Projektbudget"
   ],
   "experience.0.kpis.1.1": [
-   "08227c20",
-   "geführte Personen (Montagekolonnen)"
+   "2ce006e7",
+   "geführte Personen"
   ],
   "experience.0.kpis.2.1": [
-   "dda6ea31",
-   "Einsparung: Warten und Neumontage vermieden"
+   "fb43b370",
+   "Einsparung"
   ],
   "experience.0.kpis.3.0": [
    "33b62fe4",
@@ -370,7 +367,7 @@
   ],
   "experience.0.kpis.3.1": [
    "5e6fa0e8",
-   "angestrebte Übergabe in einem Durchgang"
+   "angestrebte Abnahmerunde"
   ],
   "experience.0.details.0": [
    "81835199",
@@ -445,12 +442,12 @@
    "angebotenes Ausschreibungsvolumen"
   ],
   "experience.1.kpis.1.1": [
-   "91242a63",
-   "verwaltete Nachunternehmer- und Lieferantenangebote"
+   "3ed179c2",
+   "verwaltete Angebote"
   ],
   "experience.1.kpis.2.1": [
-   "ff01de81",
-   "Einsparung: Lücken im Leistungsumfang vor Verhandlung geschlossen"
+   "fb43b370",
+   "Einsparung"
   ],
   "experience.1.details.0": [
    "16fe517a",
@@ -517,20 +514,20 @@
    "Folkart Mona Mavişehir — Karşıyaka, İzmir"
   ],
   "experience.2.kpis.0.1": [
-   "3ae4e4d9",
-   "Investitionsvolumen (400 Mio. USD)"
+   "d04a8c1d",
+   "Investitionsvolumen"
   ],
   "experience.2.kpis.1.1": [
-   "91ff6121",
-   "geführte Personen (inkl. 5 Ingenieure)"
+   "2ce006e7",
+   "geführte Personen"
   ],
   "experience.2.kpis.2.1": [
-   "6adc86d1",
-   "Einsparung: Mengen- und Abrechnungskontrolle"
+   "fb43b370",
+   "Einsparung"
   ],
   "experience.2.kpis.3.1": [
-   "b6dc641d",
-   "Blöcke (A–G), ~2.000 Arbeitsplätze"
+   "704f8a7d",
+   "Blöcke, ~2.000 Arbeitsplätze"
   ],
   "experience.2.details.0": [
    "20b4c677",
@@ -593,16 +590,16 @@
    "Luxus-Wohnprojekt — Auckland, Neuseeland"
   ],
   "experience.3.kpis.0.1": [
-   "7ddf3ff0",
-   "Projektkosten (Schätzung)"
+   "57040b6b",
+   "Projektkosten"
   ],
   "experience.3.kpis.1.1": [
-   "2ac60f07",
-   "geführte Personen (multinationale Kolonnen)"
+   "2ce006e7",
+   "geführte Personen"
   ],
   "experience.3.kpis.2.1": [
-   "8fd34375",
-   "Einsparung: weniger Verschnitt und Überbestellung"
+   "fb43b370",
+   "Einsparung"
   ],
   "experience.3.details.0": [
    "6fdec073",
@@ -669,20 +666,20 @@
    "Tual Adalar (Emlak Konut, Kartal) und über 15 Projekte — Istanbul"
   ],
   "experience.4.kpis.0.1": [
-   "a0873783",
-   "Projektwert Tual Adalar (420 Mio. TRY)"
+   "7dc4906a",
+   "Projektwert Tual Adalar"
   ],
   "experience.4.kpis.1.1": [
-   "0cec88da",
-   "geführte Nachunternehmer, fehlerfreie Abrechnungen"
+   "b2e1242a",
+   "geführte Nachunternehmer"
   ],
   "experience.4.kpis.2.1": [
-   "95164e5c",
-   "Einsparung: Value Engineering"
+   "fb43b370",
+   "Einsparung"
   ],
   "experience.4.kpis.3.1": [
-   "ab304d1b",
-   "Wohnungen, 6 Blöcke; über 15 Projekte"
+   "ae8cb62b",
+   "Wohnungen, 6 Blöcke"
   ],
   "experience.4.details.0": [
    "6785bd36",
@@ -749,16 +746,16 @@
    "Al Khor Expressway — Doha, Katar"
   ],
   "experience.5.kpis.0.1": [
-   "cda1eabe",
-   "Auftragswert (7,6 Mrd. QAR)"
+   "fa718426",
+   "Auftragswert"
   ],
   "experience.5.kpis.1.1": [
-   "0b7d89fc",
-   "geführte Personen (Großgeräte, Asphalt, Erdbau)"
+   "2ce006e7",
+   "geführte Personen"
   ],
   "experience.5.kpis.2.1": [
-   "daddfded",
-   "Einsparung: weniger Gerätestillstand und Nacharbeit"
+   "fb43b370",
+   "Einsparung"
   ],
   "experience.5.kpis.3.1": [
    "8cce1992",
@@ -829,16 +826,16 @@
    "Istanbul Finance Center — Zentrale der Ziraat Bank"
   ],
   "experience.6.kpis.0.1": [
-   "06b4015e",
-   "Baukosten (Schätzung)"
+   "2c03d679",
+   "Baukosten"
   ],
   "experience.6.kpis.1.1": [
-   "705c0d53",
-   "geführte Personen (QK-Team)"
+   "2ce006e7",
+   "geführte Personen"
   ],
   "experience.6.kpis.2.1": [
-   "ccf27355",
-   "Einsparung: Fehler vor dem Betonieren erkannt"
+   "fb43b370",
+   "Einsparung"
   ],
   "experience.6.kpis.3.1": [
    "50a3181e",
@@ -1105,12 +1102,8 @@
    "2 Kontinente"
   ],
   "experience.1.kpis.3.1": [
-   "a3b2ea5f",
-   "Europa und Afrika, öffentlich und privat"
-  ],
-  "experience.3.kpis.3.1": [
-   "f932ebb8",
-   "mit BIM + Procore + ERP"
+   "d6c647e4",
+   "Europa und Afrika"
   ],
   "software_lead": [
    "55aa5f58",

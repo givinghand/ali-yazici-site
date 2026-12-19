@@ -39,9 +39,30 @@
 .tl-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)); box-shadow: 0 34px 70px -40px rgba(0, 0, 0, .55) }
 .js .tl-card.pre { opacity: 0; transform: translateY(40px) scale(.97) }
 .tl-head { display: flex; gap: 16px; align-items: center; margin-bottom: 20px }
-.tl-logo { flex: none; width: 60px; height: 60px; border-radius: 16px; background: #fff; display: grid; place-items: center; padding: 9px; box-shadow: 0 10px 24px -12px rgba(0, 0, 0, .45) }
-.tl-logo img { max-width: 100%; max-height: 100%; object-fit: contain }
-.tl-logo span { font-family: var(--display); font-weight: 800; color: #0e2c4a; font-size: 18px }
+/* Firma logosu: görselin alt kenarına oturan, dönen renkli halkalı ve parıltılı rozet */
+.tl-logo { position: relative; flex: none; width: 76px; height: 76px; border-radius: 22px; display: grid; place-items: center; padding: 13px; isolation: isolate;
+  box-shadow: 0 22px 40px -20px rgba(0, 0, 0, .6), 0 0 0 6px var(--paper-2); transition: transform .6s var(--ease), box-shadow .6s var(--ease); animation: lg-float 6s ease-in-out infinite }
+.tl-card > .pm + .tl-head { align-items: flex-end }
+.tl-card > .pm + .tl-head .tl-logo { margin-top: -62px }
+.tl-logo::before { content: ''; position: absolute; inset: -3px; border-radius: 25px; z-index: -1;
+  background: conic-gradient(from var(--ang), var(--acc), color-mix(in srgb, var(--acc) 10%, transparent) 25%, #f28c5a 50%, color-mix(in srgb, var(--acc) 10%, transparent) 75%, var(--acc));
+  animation: lg-spin 7s linear infinite }
+.tl-logo::after { content: ''; position: absolute; inset: 0; border-radius: 22px; z-index: -1;
+  background: radial-gradient(120% 90% at 30% 15%, #fff 0%, #f4f7f9 55%, #dfe7ec 100%) }
+.tl-logo img { position: relative; max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 2px 3px rgba(14, 44, 74, .18)); transition: transform .6s var(--ease) }
+.tl-logo span { position: relative; font-family: var(--display); font-weight: 800; color: #0e2c4a; font-size: 20px }
+.tl-shine { position: absolute; inset: 0; border-radius: 22px; overflow: hidden; pointer-events: none; z-index: 1 }
+.tl-shine::before { content: ''; position: absolute; top: -20%; bottom: -20%; width: 45%; left: -60%; transform: skewX(-20deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .85), transparent); animation: lg-shine 5.5s var(--ease) infinite; animation-delay: calc(var(--i, 0) * .7s) }
+.tl-card:hover .tl-logo { transform: translateY(-4px) rotate(-3deg) scale(1.06); box-shadow: 0 28px 50px -22px color-mix(in srgb, var(--acc) 70%, #000), 0 0 0 6px var(--paper-2) }
+.tl-card:hover .tl-logo img { transform: scale(1.05) }
+.tl-card:hover .tl-logo::before { animation-duration: 2.4s }
+.js .tl-card.pre .tl-logo { opacity: 0; transform: scale(.6) rotate(-12deg) }
+.tl-card .tl-logo { transition: opacity .8s var(--ease) .3s, transform .8s cubic-bezier(.2, 1.4, .4, 1) .3s, box-shadow .6s var(--ease) }
+@keyframes lg-spin { to { --ang: 360deg } }
+@keyframes lg-float { 50% { translate: 0 -3px } }
+@keyframes lg-shine { 0%, 62% { left: -60% } 85%, 100% { left: 130% } }
+@media (prefers-reduced-motion: reduce) { .tl-logo, .tl-logo::before, .tl-shine::before { animation: none } }
 .tl-meta { display: grid; gap: 8px; min-width: 0 }
 .tl-when { font: 500 13.5px var(--mono); color: var(--ink-2) }
 .tl-pills { display: flex; flex-wrap: wrap; gap: 6px }
@@ -59,7 +80,7 @@
   transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: calc(var(--k) * .1s + .35s) }
 .js .tl-card.pre .tl-kpis div { opacity: 0; transform: translateY(16px) scale(.95) }
 .tl-kpis b { display: block; font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1.15; color: var(--num) }
-.tl-kpis span { display: block; margin-top: 4px; font-size: 13px; line-height: 1.35; color: var(--ink-2) }
+.tl-kpis span { display: block; margin-top: 4px; overflow-wrap: anywhere; hyphens: auto; font-size: 13px; line-height: 1.35; color: var(--ink-2) }
 .tl-txt { margin-top: 20px; max-width: 68ch; font-size: 16.5px; line-height: 1.6 }
 .tl-more { margin-top: 18px; border-top: 1px solid var(--rule) }
 .tl-more summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0; font-weight: 600 }

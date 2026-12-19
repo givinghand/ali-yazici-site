@@ -175,8 +175,6 @@
   "open to relocation": "disponible para traslado",
   "{n} posts on technical office, cost and planning": "{n} artículos sobre oficina técnica, costes y planificación",
   "ÜÇGE DRS — Korteks automated warehouse (ASRS)": "ÜÇGE DRS — almacén automático de Korteks (ASRS)",
-  "€700,000 in net savings.": "700.000 euros de ahorro neto.",
-  "€700K": "700 mil €",
   "€{n}B": "{n} mil M€",
   "€{n}B+ in projects.": "Más de {n} mil millones de € en proyectos.",
   "ASRS": "ASRS",
@@ -213,7 +211,10 @@
   "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
   "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)",
   "İstanbul, Türkiye": "İstanbul, Turquía",
-  "Each bar is a role; blinking ones are ongoing.": "Cada barra es un cargo; las que parpadean siguen en curso."
+  "Each bar is a role; blinking ones are ongoing.": "Cada barra es un cargo; las que parpadean siguen en curso.",
+  "M EUR": " M EUR",
+  "€{n}M": "{n} M€",
+  "€{n}M in savings.": "{n} M€ de ahorro."
  },
  "cv": {
   "title": [
@@ -268,17 +269,13 @@
    "0e684f85",
    "Suma de presupuestos públicos de los proyectos"
   ],
-  "metrics.2.suffix": [
-   "ea3100ea",
-   " mil EUR"
-  ],
   "metrics.2.label": [
-   "10cc9a17",
-   "Ahorro neto"
+   "4bb23272",
+   "Ahorro total"
   ],
   "metrics.2.note": [
-   "00eb8325",
-   "Ingeniería de valor y detección de interferencias"
+   "f9ced9b8",
+   "Suma del ahorro por proyecto"
   ],
   "metrics.3.label": [
    "c7e3755d",
@@ -293,8 +290,8 @@
    "Optimización del presupuesto y los costes"
   ],
   "highlights.0.text": [
-   "c530b9f3",
-   "700.000 EUR de ahorro neto mediante ingeniería de valor y detección de interferencias entre disciplinas."
+   "bef861f0",
+   "≈6,1 M EUR de ahorro total en siete proyectos mediante ingeniería de valor, control de mediciones y certificaciones y detección de interferencias."
   ],
   "highlights.1.title": [
    "a90fb390",
@@ -313,8 +310,8 @@
    "Estrategia de oferta para licitaciones públicas y privadas en Europa y África mediante mediciones, análisis de precios unitarios y escenarios de flujo de caja y resultados."
   ],
   "highlights.3.title": [
-   "933678ca",
-   "Gestión de cartera"
+   "8a9511ed",
+   "Gestión de subcontratistas"
   ],
   "highlights.3.text": [
    "e1f0d980",
@@ -353,16 +350,16 @@
    "Almacén automático (ASRS) Abdi İbrahim ULMP — Estambul"
   ],
   "experience.0.kpis.0.1": [
-   "9ee2217f",
-   "presupuesto del proyecto (850 M TRY)"
+   "1845ee9b",
+   "presupuesto del proyecto"
   ],
   "experience.0.kpis.1.1": [
-   "08227c20",
-   "personas dirigidas (cuadrillas de montaje)"
+   "2ce006e7",
+   "personas dirigidas"
   ],
   "experience.0.kpis.2.1": [
-   "dda6ea31",
-   "ahorro: esperas y remontajes evitados"
+   "fb43b370",
+   "ahorro"
   ],
   "experience.0.kpis.3.0": [
    "33b62fe4",
@@ -370,7 +367,7 @@
   ],
   "experience.0.kpis.3.1": [
    "5e6fa0e8",
-   "entrega prevista en una sola ronda"
+   "ronda de entrega prevista"
   ],
   "experience.0.details.0": [
    "81835199",
@@ -445,12 +442,12 @@
    "volumen de licitaciones ofertado"
   ],
   "experience.1.kpis.1.1": [
-   "91242a63",
-   "ofertas de subcontratistas y proveedores gestionadas"
+   "3ed179c2",
+   "ofertas de subcontratistas gestionadas"
   ],
   "experience.1.kpis.2.1": [
-   "ff01de81",
-   "ahorro: huecos de alcance cerrados antes de negociar"
+   "fb43b370",
+   "ahorro"
   ],
   "experience.1.details.0": [
    "16fe517a",
@@ -517,20 +514,20 @@
    "Folkart Mona Mavişehir — Karşıyaka, İzmir"
   ],
   "experience.2.kpis.0.1": [
-   "3ae4e4d9",
-   "valor de la inversión (400 M USD)"
+   "d04a8c1d",
+   "valor de la inversión"
   ],
   "experience.2.kpis.1.1": [
-   "91ff6121",
-   "personas dirigidas (incl. 5 ingenieros)"
+   "2ce006e7",
+   "personas dirigidas"
   ],
   "experience.2.kpis.2.1": [
-   "6adc86d1",
-   "ahorro: control de mediciones y certificaciones"
+   "fb43b370",
+   "ahorro"
   ],
   "experience.2.kpis.3.1": [
-   "b6dc641d",
-   "bloques (A–G), ~2.000 empleos"
+   "704f8a7d",
+   "bloques, ~2.000 empleos"
   ],
   "experience.2.details.0": [
    "20b4c677",
@@ -593,16 +590,16 @@
    "Proyecto residencial de lujo — Auckland, Nueva Zelanda"
   ],
   "experience.3.kpis.0.1": [
-   "7ddf3ff0",
-   "coste del proyecto (estimación)"
+   "57040b6b",
+   "coste del proyecto"
   ],
   "experience.3.kpis.1.1": [
-   "2ac60f07",
-   "personas dirigidas (cuadrillas multinacionales)"
+   "2ce006e7",
+   "personas dirigidas"
   ],
   "experience.3.kpis.2.1": [
-   "8fd34375",
-   "ahorro: menos desperdicio y pedidos excesivos"
+   "fb43b370",
+   "ahorro"
   ],
   "experience.3.details.0": [
    "6fdec073",
@@ -669,20 +666,20 @@
    "Tual Adalar (Emlak Konut, Kartal) y más de 15 proyectos — Estambul"
   ],
   "experience.4.kpis.0.1": [
-   "a0873783",
-   "valor del proyecto Tual Adalar (420 M TRY)"
+   "7dc4906a",
+   "valor del proyecto Tual Adalar"
   ],
   "experience.4.kpis.1.1": [
-   "0cec88da",
-   "subcontratistas gestionados, certificaciones sin errores"
+   "b2e1242a",
+   "subcontratistas gestionados"
   ],
   "experience.4.kpis.2.1": [
-   "95164e5c",
-   "ahorro: ingeniería de valor"
+   "fb43b370",
+   "ahorro"
   ],
   "experience.4.kpis.3.1": [
-   "ab304d1b",
-   "viviendas, 6 bloques; más de 15 proyectos"
+   "ae8cb62b",
+   "viviendas, 6 bloques"
   ],
   "experience.4.details.0": [
    "6785bd36",
@@ -749,16 +746,16 @@
    "Al Khor Expressway — Doha, Catar"
   ],
   "experience.5.kpis.0.1": [
-   "cda1eabe",
-   "valor del contrato (7.600 M QAR)"
+   "fa718426",
+   "valor del contrato"
   ],
   "experience.5.kpis.1.1": [
-   "0b7d89fc",
-   "personas dirigidas (maquinaria, asfalto, movimiento de tierras)"
+   "2ce006e7",
+   "personas dirigidas"
   ],
   "experience.5.kpis.2.1": [
-   "daddfded",
-   "ahorro: menos maquinaria parada y retrabajos"
+   "fb43b370",
+   "ahorro"
   ],
   "experience.5.kpis.3.1": [
    "8cce1992",
@@ -829,16 +826,16 @@
    "Istanbul Finance Center — torres de la sede de Ziraat Bank"
   ],
   "experience.6.kpis.0.1": [
-   "06b4015e",
-   "coste de construcción (estimación)"
+   "2c03d679",
+   "coste de construcción"
   ],
   "experience.6.kpis.1.1": [
-   "705c0d53",
-   "personas dirigidas (equipo de calidad)"
+   "2ce006e7",
+   "personas dirigidas"
   ],
   "experience.6.kpis.2.1": [
-   "ccf27355",
-   "ahorro: errores detectados antes del hormigonado"
+   "fb43b370",
+   "ahorro"
   ],
   "experience.6.kpis.3.1": [
    "50a3181e",
@@ -1105,12 +1102,8 @@
    "2 continentes"
   ],
   "experience.1.kpis.3.1": [
-   "a3b2ea5f",
-   "Europa y África, pública y privada"
-  ],
-  "experience.3.kpis.3.1": [
-   "f932ebb8",
-   "con BIM + Procore + ERP"
+   "d6c647e4",
+   "Europa y África"
   ],
   "software_lead": [
    "55aa5f58",

@@ -22,13 +22,15 @@ for (const L of XLANGS) {
   cv[L].lang = L;
   for (const c of Object.keys(cv.countries)) cv.countries[c][L] = pack.countries?.[c] || cv.countries[c].en;
 }
-// Göstergelerdeki "auto" alanları deneyimlerden hesaplanır: bütçe = budget_eur toplamı, ekip = team toplamı.
+// Göstergelerdeki "auto" alanları deneyimlerden hesaplanır: bütçe = budget_eur, tasarruf = saving_eur, ekip = team toplamı.
 for (const L of ['tr', 'en', ...XLANGS] as Lang[]) {
   const ex = cv[L].experience as any[];
   const budget = ex.reduce((s, e) => s + (e.budget_eur || 0), 0);
   const team = ex.reduce((s, e) => s + (e.team || 0), 0);
+  const saving = ex.reduce((s, e) => s + (e.saving_eur || 0), 0);
   for (const m of cv[L].metrics) {
     if (m.auto === 'budget') { m.value = Math.floor(budget / 1e8) / 10; m.dec = 1; m.suffix = L === 'tr' ? ' mlr EUR+' : ui(L, 'B+ EUR'); }
+    if (m.auto === 'saving') { m.value = Math.round(saving / 1e5) / 10; m.dec = 1; m.suffix = L === 'tr' ? 'M EUR' : ui(L, 'M EUR'); }
     if (m.auto === 'team') { m.value = team; m.suffix = '+'; }
   }
 }

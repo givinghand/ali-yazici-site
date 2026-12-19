@@ -71,3 +71,89 @@ export function edu(): Clean {
     cancelAnimationFrame(raf);
   };
 }
+
+// Sertifika şeridi: ilerleme çubuğu, sayaç, oklar, fareyle sürükleme; dar ekranda ortadaki kart öne çıkar.
+export function certs(): Clean {
+  const offs: Clean[] = [];
+  document.querySelectorAll<HTMLElement>('[data-csx]').forEach((box) => {
+    const tr = box.querySelector<HTMLElement>('.csx-track')!;
+    const cards = [...tr.children] as HTMLElement[];
+    const bar = box.querySelector<HTMLElement>('.csx-bar i')!;
+    const num = box.querySelector<HTMLElement>('[data-csx-i]')!;
+    const prev = box.querySelector<HTMLButtonElement>('[data-csx-prev]')!;
+    const next = box.querySelector<HTMLButtonElement>('[data-csx-next]')!;
+    const rtl = getComputedStyle(tr).direction === 'rtl';
+    let raf = 0;
+    const pos = () => Math.abs(tr.scrollLeft);
+    const f = () => {
+      raf = 0;
+      const max = tr.scrollWidth - tr.clientWidth;
+      const vis = Math.min(1, tr.clientWidth / tr.scrollWidth), p = max > 0 ? pos() / max : 0;
+      bar.style.setProperty('--w', `${vis * 100}%`);
+      bar.style.setProperty('--x', `${p * ((1 - vis) / vis) * 100}%`);
+      const r = tr.getBoundingClientRect(), mid = r.left + r.width / 2;
+      const cs = getComputedStyle(tr), start = rtl ? r.right - parseFloat(cs.paddingRight) : r.left + parseFloat(cs.paddingLeft);
+      let first = 0, best = Infinity;
+      cards.forEach((c, i) => {
+        const b = c.getBoundingClientRect();
+        c.classList.toggle('on', b.left < mid && b.right > mid);
+        const d = Math.abs((rtl ? b.right : b.left) - start);
+        if (d < best) { best = d; first = i; }
+      });
+      if (max - pos() < 4) first = cards.length - 1;
+      num.textContent = String(Math.max(1, first + 1)).padStart(2, '0');
+      prev.disabled = pos() < 4;
+      next.disabled = max - pos() < 4;
+      box.classList.toggle('end', max - pos() < 4);
+    };
+    const on = () => { if (!raf) raf = requestAnimationFrame(f); };
+    const step = (dir: number) => tr.scrollBy({ left: dir * (rtl ? -1 : 1) * (cards[0].offsetWidth + 16), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    const goPrev = () => step(-1), goNext = () => step(1);
+    // Fareyle sürükleme (dokunmatik zaten yerel kaydırır)
+    let x0 = 0, s0 = 0, moved = false, id = -1;
+    const down = (e: PointerEvent) => { if (e.pointerType !== 'mouse' || e.button) return; id = e.pointerId; x0 = e.clientX; s0 = tr.scrollLeft; moved = false; };
+    const move = (e: PointerEvent) => {
+      if (e.pointerId !== id) return;
+      const dx = e.clientX - x0;
+      if (!moved && Math.abs(dx) > 5) { moved = true; tr.classList.add('drag'); tr.setPointerCapture(id); }
+      if (moved) tr.scrollLeft = s0 - dx;
+    };
+    const up = (e: PointerEvent) => {
+      if (e.pointerId !== id) return;
+      id = -1;
+      if (!moved) return;
+      const left = tr.scrollLeft, dx = e.clientX - x0;
+      tr.classList.remove('drag');
+      // Bırakınca en yakın karta yumuşakça otur
+      tr.scrollLeft = left;
+      const w = cards[0].offsetWidth + 16;
+      // Kısa bir çekiş bile sürüklenen yöndeki karta geçirir
+      const k = Math.abs(dx) > 40 ? (left / w) + (dx < 0 ? 0.5 : -0.5) : left / w;
+      tr.scrollTo({ left: Math.round(k) * w, behavior: 'smooth' });
+    };
+    const click = (e: MouseEvent) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } };
+    f();
+    tr.addEventListener('scroll', on, { passive: true });
+    addEventListener('resize', on);
+    prev.addEventListener('click', goPrev);
+    next.addEventListener('click', goNext);
+    tr.addEventListener('pointerdown', down);
+    tr.addEventListener('pointermove', move);
+    tr.addEventListener('pointerup', up);
+    tr.addEventListener('pointercancel', up);
+    tr.addEventListener('click', click, true);
+    offs.push(() => {
+      cancelAnimationFrame(raf);
+      tr.removeEventListener('scroll', on);
+      removeEventListener('resize', on);
+      prev.removeEventListener('click', goPrev);
+      next.removeEventListener('click', goNext);
+      tr.removeEventListener('pointerdown', down);
+      tr.removeEventListener('pointermove', move);
+      tr.removeEventListener('pointerup', up);
+      tr.removeEventListener('pointercancel', up);
+      tr.removeEventListener('click', click, true);
+    });
+  });
+  return () => offs.forEach((o) => o());
+}

@@ -40,9 +40,12 @@ const L = loc(lang,
               </div>
               <div class="edx-txt">
                 <p class="edx-when"><span>{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</span><b class:list={['edx-st', on && 'live']}>{on ? L.on : L.done}</b></p>
-                <h3>{e.degree}</h3>
+                <h3>{e.title || e.degree}</h3>
                 <p class="edx-school">{e.school}<span class="edx-est">{L.est} {s.founded} · {sx(s.city, lang)}</span></p>
-                <ul class="edx-stats">{s.stats.map((x, k) => <li style={`--k:${k}`}><b>{sx(x.v, lang)}</b><span>{sx(x.l, lang)}</span></li>)}</ul>
+                <ul class="edx-stats">
+                  {e.level && <li class="edx-lv"><span>{e.level}</span>{e.medium && <span>{e.medium}</span>}</li>}
+                  {s.stats.map((x, k) => <li style={`--k:${k}`}><b>{sx(x.v, lang)}</b><span>{sx(x.l, lang)}</span></li>)}
+                </ul>
               </div>
               <div class="edx-ring" aria-label={`${p}%`}>
                 <svg viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="46" /><circle class="fg" cx="55" cy="55" r="46" style={`--c:${C};--o:${C * (1 - p / 100)}`} /></svg>

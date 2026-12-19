@@ -216,7 +216,13 @@
   "Publication": "Veröffentlichung",
   "Read the paper": "Artikel lesen",
   "Work in progress": "In Bearbeitung",
-  "Site notes": "Baustellennotizen"
+  "Site notes": "Baustellennotizen",
+  "4M+": "4 Mio.+",
+  "Alumni network": "Absolventennetzwerk",
+  "Completed": "Abgeschlossen",
+  "Top 800": "Top 800",
+  "Worked together": "Gemeinsame Zeit",
+  "World · Business & Economics (THE 2026)": "Welt · Wirtschaft (THE 2026)"
  },
  "cv": {
   "title": [
@@ -284,8 +290,8 @@
    "Geführtes Team"
   ],
   "metrics.3.note": [
-   "a70e8475",
-   "Baustellenpersonal, das ich geplant und geführt habe"
+   "a9ac813a",
+   "Geplantes und geführtes Baustellenpersonal"
   ],
   "highlights.0.title": [
    "1ab0090e",
@@ -884,8 +890,8 @@
    "M.S. Construction Management (Baumanagement)"
   ],
   "education.1.degree": [
-   "f2bc8b62",
-   "B.A. Betriebswirtschaftslehre"
+   "1fa4e529",
+   "B.A. Betriebswirtschaftslehre (englischsprachig)"
   ],
   "education.2.degree": [
    "fc70f0d4",
@@ -1168,8 +1174,8 @@
    "Kosten und technisches Büro"
   ],
   "badges.1.lead": [
-   "f417c6ea",
-   "Zahlen im Griff, Einsparungen im Blick"
+   "e92c04dd",
+   "Vom Angebot bis zur Schlussabrechnung"
   ],
   "badges.1.items.0": [
    "04e64977",
@@ -1228,8 +1234,8 @@
    "Verträge"
   ],
   "badges.2.lead": [
-   "beb79f02",
-   "Risiken auf dem Papier erkennen"
+   "4f8bbf61",
+   "Risikosteuerung im Vertrag"
   ],
   "badges.2.items.0": [
    "88af7a44",
@@ -1304,8 +1310,8 @@
    "Führung und Business"
   ],
   "badges.4.lead": [
-   "8d96aec9",
-   "Team, Kunde und Verhandlungstisch"
+   "684d71e3",
+   "Team, Kunde und Verhandlung"
   ],
   "badges.4.items.0": [
    "7e911e2f",
@@ -1330,6 +1336,38 @@
   "badges.4.items.5": [
    "cce87141",
    "Internationale Teams"
+  ],
+  "education.0.title": [
+   "8970638f",
+   "Baumanagement"
+  ],
+  "education.1.title": [
+   "94559f53",
+   "Betriebswirtschaftslehre"
+  ],
+  "education.2.title": [
+   "53c9aab3",
+   "Bauingenieurwesen"
+  ],
+  "education.0.level": [
+   "b120410e",
+   "Master of Science"
+  ],
+  "education.1.level": [
+   "ae4091df",
+   "Bachelor"
+  ],
+  "education.2.level": [
+   "4595dfa6",
+   "Bachelor of Science"
+  ],
+  "education.1.medium": [
+   "1b9ae0bb",
+   "Englisch"
+  ],
+  "education.2.medium": [
+   "1b9ae0bb",
+   "Englisch"
   ]
  },
  "countries": {

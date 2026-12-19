@@ -14,7 +14,7 @@ const L = loc(lang,
   { edu: 'Eğitim', eduK: 'Akademik temel', cert: 'Sertifikalar ve sınavlar', certK: 'Belgelenmiş yetkinlik', skills: 'Yetkinlikler', skK: 'Ne biliyorum', langs: 'Diller', langK: 'Konuştuğum diller', more: 'Üyelik, gönüllülük ve ödüller', moreK: 'Sahanın dışında', mem: 'Üyelikler', vol: 'Gönüllülük', hon: 'Ödüller', refs: 'Referanslar', refK: 'Birlikte çalıştıklarım', ongoing: 'devam ediyor', done: 'tamamlandı', items: 'başlık' },
   { edu: 'Education', eduK: 'Academic foundation', cert: 'Certifications & exams', certK: 'Proven skills', skills: 'Skills', skK: 'What I know', langs: 'Languages', langK: 'What I speak', more: 'Memberships, volunteering & honors', moreK: 'Beyond the site', mem: 'Memberships', vol: 'Volunteering', hon: 'Honors', refs: 'References', refK: 'People I worked with', ongoing: 'in progress', done: 'completed', items: 'items' });
 const codes: Record<string, string> = { Türkçe: 'TR', Turkish: 'TR', İngilizce: 'EN', English: 'EN', İspanyolca: 'ES', Spanish: 'ES', Arapça: 'AR', Arabic: 'AR', Almanca: 'DE', German: 'DE' };
-const C = 2 * Math.PI * 44;
+const native: Record<string, string> = { TR: 'Türkçe', EN: 'English', ES: 'Español', AR: 'العربية', DE: 'Deutsch' };
 ---
 <Edu lang={lang} />
 
@@ -27,16 +27,26 @@ const C = 2 * Math.PI * 44;
 
 <section class="cv-sec" id={tr ? 'diller' : 'languages'}>
   <header class="sx-head rv"><p class="kicker">{L.langK}</p><h2>{L.langs}</h2></header>
-  <ul class="lang-rings">
-    {t.languages.map((l: any, i: number) => (
-      <li class="rv" style={`--rd:${i * 0.08}s`}>
-        <div class="lr">
-          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" /><circle class="fg" cx="50" cy="50" r="44" style={`--c:${C};--o:${C * (1 - l.pct / 100)}`} /></svg>
-          <span class="lr-code">{codes[(cv.en.languages as any)[i]?.name] || codes[l.name] || l.name.slice(0, 2).toUpperCase()}</span>
-        </div>
-        <b>{l.name}</b><span>{l.level}</span>
-      </li>
-    ))}
+  <ul class="lgx">
+    {t.languages.map((l: any, i: number) => {
+      const enName = (cv.en.languages as any)[i]?.name || l.name;
+      const code = codes[enName] || codes[l.name] || l.name.slice(0, 2).toUpperCase();
+      const nat = native[code] || l.name;
+      const proof = code === 'EN' ? cv.en.certifications.map((c: any, k: number) => ({ c, k })).filter(({ c }: any) => c.score && /toefl|yds/i.test(c.name)) : [];
+      const on = Math.round(l.pct / 10);
+      return (
+        <li class:list={['lgx-c rv', i < 2 && 'big']} style={`--rd:${i * 0.08}s`}>
+          <span class="lgx-wm" aria-hidden="true" lang={code.toLowerCase()} dir={code === 'AR' ? 'rtl' : undefined}>{nat}</span>
+          <div class="lgx-top"><span class="lgx-code">{code}</span><span class="lgx-lv">{l.level}</span></div>
+          <h3>{l.name}</h3>
+          {nat !== l.name && <p class="lgx-nat" lang={code.toLowerCase()} dir={code === 'AR' ? 'rtl' : undefined}>{nat}</p>}
+          <div class="lgx-m" role="img" aria-label={`${l.pct}%`}>{Array.from({ length: 10 }, (_, k) => <i class:list={[k < on && 'f']} style={`--k:${k}`}></i>)}</div>
+          {proof.length > 0 && (
+            <ul class="lgx-proof">{proof.map(({ c, k }: any) => <li><b>{c.score}</b><small>/{c.max}</small><span>{t.certifications[k].name}</span></li>)}</ul>
+          )}
+        </li>
+      );
+    })}
   </ul>
 </section>
 

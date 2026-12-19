@@ -216,7 +216,13 @@
   "Publication": "Publicación",
   "Read the paper": "Leer el artículo",
   "Work in progress": "En elaboración",
-  "Site notes": "Notas de obra"
+  "Site notes": "Notas de obra",
+  "4M+": "4 M+",
+  "Alumni network": "Red de egresados",
+  "Completed": "Completado",
+  "Top 800": "Top 800",
+  "Worked together": "Periodo en común",
+  "World · Business & Economics (THE 2026)": "Mundo · Empresa y Economía (THE 2026)"
  },
  "cv": {
   "title": [
@@ -284,8 +290,8 @@
    "Equipo dirigido"
   ],
   "metrics.3.note": [
-   "a70e8475",
-   "Personal de obra que planifiqué y dirigí"
+   "a9ac813a",
+   "Personal de obra planificado y dirigido"
   ],
   "highlights.0.title": [
    "1ab0090e",
@@ -884,8 +890,8 @@
    "M.S. en Gestión de la Construcción"
   ],
   "education.1.degree": [
-   "f2bc8b62",
-   "Grado en Administración de Empresas"
+   "1fa4e529",
+   "B.A. Administración de Empresas (en inglés)"
   ],
   "education.2.degree": [
    "fc70f0d4",
@@ -1168,8 +1174,8 @@
    "Costes y oficina técnica"
   ],
   "badges.1.lead": [
-   "f417c6ea",
-   "Controlar las cifras, encontrar ahorros"
+   "e92c04dd",
+   "De la oferta a la liquidación final"
   ],
   "badges.1.items.0": [
    "04e64977",
@@ -1228,8 +1234,8 @@
    "Contratos"
   ],
   "badges.2.lead": [
-   "beb79f02",
-   "Detectar el riesgo sobre el papel"
+   "4f8bbf61",
+   "El riesgo gestionado en el contrato"
   ],
   "badges.2.items.0": [
    "88af7a44",
@@ -1304,7 +1310,7 @@
    "Liderazgo y negocio"
   ],
   "badges.4.lead": [
-   "8d96aec9",
+   "684d71e3",
    "Equipo, cliente y negociación"
   ],
   "badges.4.items.0": [
@@ -1330,6 +1336,38 @@
   "badges.4.items.5": [
    "cce87141",
    "Equipos internacionales"
+  ],
+  "education.0.title": [
+   "8970638f",
+   "Gestión de la Construcción"
+  ],
+  "education.1.title": [
+   "94559f53",
+   "Administración de Empresas"
+  ],
+  "education.2.title": [
+   "53c9aab3",
+   "Ingeniería Civil"
+  ],
+  "education.0.level": [
+   "b120410e",
+   "Máster (M.S.)"
+  ],
+  "education.1.level": [
+   "ae4091df",
+   "Grado"
+  ],
+  "education.2.level": [
+   "4595dfa6",
+   "Grado (B.Sc.)"
+  ],
+  "education.1.medium": [
+   "1b9ae0bb",
+   "Inglés"
+  ],
+  "education.2.medium": [
+   "1b9ae0bb",
+   "Inglés"
   ]
  },
  "countries": {

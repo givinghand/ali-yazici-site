@@ -1,9 +1,25 @@
 ---
-// Sertifika vitrini: dönen ışık çerçeveli kartlar, puanlı olanlarda dolan halka.
+// Sertifika vitrini: yana kaydırılan kart şeridi (scripts/edu.ts → certs).
+// Her kart kurum rengini ve kısa kurum işaretini taşır; puanlı sınavlarda halka dolar.
+// Dokunmatikte parmakla, masaüstünde okla, sürükleyerek ya da klavyeyle kaydırılır.
 import { tt, type Lang } from '../i18n';
 interface Props { items: any[]; lang?: Lang; en?: any[] }
 const { items, lang = 'tr', en = [] } = Astro.props;
 const T = tt(lang);
+// Kurum işareti ve rengi İngilizce ada göre seçilir
+const MARKS: [RegExp, string, string][] = [
+  [/leed/i, 'LEED', '#2e7d32'],
+  [/toefl/i, 'ETS', '#1f4e8c'],
+  [/yds/i, 'ÖSYM', '#b3122a'],
+  [/proce/i, 'ProCE', '#6a4c93'],
+  [/primavera/i, 'P6', '#c74634'],
+  [/office/i, 'MS', '#0a66c2'],
+  [/ms project/i, 'MSP', '#31752f'],
+  [/pmp/i, 'PMP', '#e0601f'],
+  [/^project management/i, 'G', '#4285f4'],
+  [/marketing/i, 'G', '#34a853'],
+];
+const mark = (n: string) => MARKS.find(([r]) => r.test(n)) || [null, n.slice(0, 3).toUpperCase(), '#4a535c'];
 const tag = (c: any, i: number) => {
   const s = `${c.name} ${c.issuer} ${en[i]?.name || ''} ${en[i]?.issuer || ''}`.toLocaleLowerCase('tr');
   if (/aday|candidate/.test(s)) return T('Hazırlanıyor', 'In progress');
@@ -11,24 +27,40 @@ const tag = (c: any, i: number) => {
   if (c.score) return T('Sınav', 'Exam');
   return T('Sertifika', 'Certificate');
 };
+const pad = (n: number) => String(n).padStart(2, '0');
 ---
-<div class="cgrid rail">
-  {items.map((c, i) => (
-    <article class="cc rv" style={`--rd:${(i % 4) * 0.07}s;--d:${i * 0.9}s`}>
-      <div class="cc-in">
-        <div class="cc-top">
-          <svg class="seal" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3l5 4 6-1 2 6 6 3-1 6 4 5-4 5 1 6-6 3-2 6-6-1-5 4-5-4-6 1-2-6-6-3 1-6-4-5 4-5-1-6 6-3 2-6 6 1z" /><path class="tick" d="M16 24.5l5.5 5.5L33 18.5" /></svg>
-          <span class="ct">{tag(c, i)}</span>
-        </div>
-        <h3>{c.name}</h3>
-        {c.issuer && <p>{c.issuer}</p>}
-        {c.score ? (
-          <div class="score" data-s style={`--p:${c.score / c.max}`}>
-            <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" /><circle class="arc" cx="32" cy="32" r="27" pathLength="100" /></svg>
-            <span><b>{c.score}</b><small>/{c.max}</small></span>
+<div class="csx rv" data-csx>
+  <ul class="csx-track" tabindex="0" aria-label={T('Sertifikalar ve sınavlar', 'Certifications & exams')}>
+    {items.map((c, i) => {
+      const [, mk, col] = mark(en[i]?.name || c.name);
+      const wip = /aday|candidate/i.test(`${c.name} ${en[i]?.name || ''}`);
+      return (
+        <li class:list={['csx-c', wip && 'wip']} style={`--cc:${col};--k:${i}`}>
+          <div class="csx-top">
+            <span class="csx-mk" aria-hidden="true"><b>{mk}</b></span>
+            <span class="csx-no" aria-hidden="true">{pad(i + 1)}</span>
           </div>
-        ) : <div class="score none"><span class="bar" data-s></span></div>}
-      </div>
-    </article>
-  ))}
+          <span class="csx-tag">{tag(c, i)}</span>
+          <h3>{c.name}</h3>
+          {c.issuer ? <p>{c.issuer}</p> : <p class="none" aria-hidden="true">&nbsp;</p>}
+          <div class="csx-foot">
+            {c.score ? (
+              <div class="csx-sc" data-s style={`--p:${c.score / c.max}`}>
+                <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" /><circle class="arc" cx="32" cy="32" r="27" pathLength="100" /></svg>
+                <span><b>{c.score}</b><small>/{c.max}</small></span>
+              </div>
+            ) : (
+              <span class="csx-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d={wip ? 'M12 7v5l3 2' : 'M7 12.5l3.2 3.2L17 9'} /><circle cx="12" cy="12" r="9.5" /></svg>{wip ? T('Süreç devam ediyor', 'In progress') : T('Tamamlandı', 'Completed')}</span>
+            )}
+          </div>
+        </li>
+      );
+    })}
+  </ul>
+  <div class="csx-ui">
+    <span class="csx-n" aria-hidden="true"><b data-csx-i>01</b> / {pad(items.length)}</span>
+    <span class="csx-bar" aria-hidden="true"><i></i></span>
+    <button type="button" class="csx-btn" data-csx-prev aria-label={T('Önceki', 'Previous')} disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+    <button type="button" class="csx-btn" data-csx-next aria-label={T('Sonraki', 'Next')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
+  </div>
 </div>

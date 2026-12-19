@@ -2,6 +2,7 @@
 import { hero } from './hero';
 import { intro, split, marquee, cursor, tilt, spotlight, rails, scrollFx, ripple, interact } from './fx';
 import { stage } from './stage';
+import { flyStage } from './flystage';
 import { edu } from './edu';
 import { autoReveal, subnav, filterInk, liveOut, wideTables, postImages } from './pagefx';
 import { prose, readMeter, calcFx } from './readfx';
@@ -309,7 +310,7 @@ function init() {
   const cv = document.getElementById('hero-cv') as HTMLCanvasElement | null;
   if (cv) cleanups.push(hero(cv));
   intro(); cursor(); autoReveal();
-  cleanups.push(stage(), edu(), split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
+  cleanups.push(stage(), flyStage(), edu(), split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
   themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras()); scrollStory(); heroScroll(); cleanups.push(interact(), subnav(), filterInk(), liveOut(), wideTables(), postImages(), prose(), readMeter(), calcFx());
 }
 

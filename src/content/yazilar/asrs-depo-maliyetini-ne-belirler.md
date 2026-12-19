@@ -38,4 +38,4 @@ Genel gider, kâr, beklenmeyen giderler ve KDV en sona eklenir. Kapsam belirsizs
 
 ## Sonuç
 
-ASRS maliyeti tek bir birim fiyatla tahmin edilemez; kapasite, yükseklik, kapsam ve kur birlikte okunmalı. Kalemleri kendi projenizle denemek için [hesap motorunu](/araclar/asrs-anahtar-teslim) kullanabilir, saha tarafındaki deneyimim için [3G DRS proje dosyasına](/projeler/3g-drs) bakabilirsiniz.
+ASRS maliyeti tek bir birim fiyatla tahmin edilemez; kapasite, yükseklik, kapsam ve kur birlikte okunmalı. Kalemleri kendi projenizle denemek için [hesap motorunu](/araclar/asrs-anahtar-teslim) kullanabilir, saha tarafındaki deneyimim için [ÜÇGE DRS proje dosyasına](/projeler/ucge-drs) bakabilirsiniz.

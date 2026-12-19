@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import { cv, fmtMonth, months, slugify } from '../data/site';
 import ProjMedia from './ProjMedia.astro';
+import { firmLogo, logoWidth } from '../data/logos';
 import { tt, projRoot, type Lang } from '../i18n';
 const { lang = 'tr' } = Astro.props as { lang?: Lang };
 const T = tt(lang);
@@ -11,13 +12,14 @@ const tr = lang === 'tr';
 const country = (c: string) => (cv.countries as any)[c][lang];
 const mo = T('ay', 'mo');
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
-const logo = (s: string) => { for (const ext of ['svg', 'png', 'webp']) if (fs.existsSync(`public/logos/${s}.${ext}`)) return `${B}/logos/${s}.${ext}`; return null; };
 const yr = (s: string | null) => (s ? s.slice(0, 4) : T('Bugün', 'Now'));
 ---
 <div class="tl" data-tl>
   <div class="tl-rail" aria-hidden="true"><i></i><b class="tl-puck"></b></div>
   {t.experience.map((e: any, i: number) => {
-    const lg = logo(slugify(e.org));
+    const lg = firmLogo(slugify(e.org));
+    // Rozetin iç alanı 200×60 px; yüzde olarak verilir ki mobilde dar rozette de oran korunsun
+    const lw = lg ? (logoWidth(lg.r, 200 * 35, 200, 58) / 200) * 100 : 0;
     return (
       <article class:list={['tl-item', !e.end && 'on']} id={`p-${i}`} style={`--i:${i}`}>
         <span class="tl-dot" aria-hidden="true"></span>
@@ -25,7 +27,7 @@ const yr = (s: string | null) => (s ? s.slice(0, 4) : T('Bugün', 'Now'));
         <div class="tl-card rv">
           <ProjMedia slug={slugify(e.org)} lang={lang} />
           <header class="tl-head">
-            <div class="tl-logo"><i class="tl-shine" aria-hidden="true"></i>{lg ? <img src={lg} alt="" loading="lazy" decoding="async" /> : <span>{e.org.slice(0, 2)}</span>}</div>
+            <div class="tl-logo"><i class="tl-shine" aria-hidden="true"></i>{lg ? <img src={lg.src} alt="" loading="lazy" decoding="async" style={`width:${lw.toFixed(1)}%;aspect-ratio:${lg.r.toFixed(3)}`} /> : <span>{e.org.slice(0, 2)}</span>}</div>
             <div class="tl-meta">
               <span class="tl-when">{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</span>
               <span class="tl-pills"><i>{months(e.start, e.end)} {mo}</i><i>{country(e.country)}</i>{!e.end && <i class="now">{T('Devam ediyor', 'Ongoing')}</i>}</span>

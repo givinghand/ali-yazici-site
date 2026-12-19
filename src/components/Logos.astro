@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import { fmtMonth, slugify as slug } from '../data/site';
 import { tt, type Lang } from '../i18n';
+import { firmLogo, logoWidth } from '../data/logos';
 interface Props { experience: any[]; lang?: Lang }
 const { experience, lang = 'tr' } = Astro.props;
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -12,13 +13,9 @@ const mark = (s: string) => {
   if (/^[A-ZÇĞİÖŞÜ]{2,4}$/.test(w[0])) return w[0].slice(0, 4);
   return (w[0][0] + (w[1]?.[0] || '')).toLocaleUpperCase('tr');
 };
-const logo = (s: string) => {
-  for (const ext of ['svg', 'png', 'webp']) if (fs.existsSync(`public/logos/${s}.${ext}`)) return `${B}/logos/${s}.${ext}`;
-  return null;
-};
 const seen = new Set<string>();
 const firms = experience.filter((e) => !seen.has(e.org) && seen.add(e.org)).map((e, i) => ({
-  name: e.org, mark: mark(e.org), logo: logo(slug(e.org)), place: e.place, role: e.role,
+  name: e.org, mark: mark(e.org), logo: firmLogo(slug(e.org)), place: e.place, role: e.role,
   years: `${fmtMonth(e.start).slice(-4)}–${e.end ? fmtMonth(e.end).slice(-4) : tt(lang)('bugün', 'now')}`, hue: i,
 }));
 const rows = [firms, [...firms].reverse()];
@@ -29,7 +26,7 @@ const rows = [firms, [...firms].reverse()];
       <div>
         {[0, 1].map((k) => row.map((f) => (
           <span class:list={['lt', { alt: r }]} aria-hidden={k ? 'true' : undefined} style={`--h:${f.hue}`}>
-            {f.logo ? <span class="lp"><img src={f.logo} alt={k || r ? '' : `${f.name} ${tt(lang)('logosu', 'logo')}`} decoding="async" /></span> : <i>{f.mark}</i>}
+            {f.logo ? <span class="lp"><img src={f.logo.src} style={`width:${logoWidth(f.logo.r, 150 * 26, 190, 38)}px;aspect-ratio:${f.logo.r.toFixed(3)}`} alt={k || r ? '' : `${f.name} ${tt(lang)('logosu', 'logo')}`} decoding="async" /></span> : <i>{f.mark}</i>}
             <span class="ln"><b>{f.name}</b><small>{r ? f.role : f.place} · {f.years}</small></span>
           </span>
         )))}

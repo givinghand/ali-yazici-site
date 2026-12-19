@@ -20,7 +20,7 @@ function reveal() {
     el.querySelectorAll<HTMLElement>('[data-s]').forEach((b) => b.style.setProperty('--s', '1'));
     el.querySelectorAll<HTMLElement>('.count').forEach(count);
     io.unobserve(el);
-  }), { rootMargin: '0px 0px -8% 0px' });
+  }), { rootMargin: matchMedia('(max-width: 700px)').matches ? '0px 0px 12% 0px' : '0px 0px -8% 0px' });
   els.forEach((el) => io.observe(el));
   // Ekrandakiler için de sayaçları başlat
   els.filter((el) => !el.classList.contains('pre')).forEach((el) => {
@@ -189,7 +189,9 @@ function scrollStory() {
     // Sahne: bölüm sabitken 0→1 ilerleme; satırlar sırayla belirir
     if (!still) stages.forEach((st) => {
       const r = st.getBoundingClientRect();
-      st.style.setProperty('--p', (Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - vh)))).toFixed(3));
+      // Mobilde sahne sabitlenmez (kısa blok): satırlar ekrana girerken açılır
+      const p = r.height > vh ? -r.top / (r.height - vh) : (vh * 0.95 - r.top) / (r.height * 0.8);
+      st.style.setProperty('--p', Math.min(1, Math.max(0, p)).toFixed(3));
     });
   };
   const on = () => { if (!raf) raf = requestAnimationFrame(f); };

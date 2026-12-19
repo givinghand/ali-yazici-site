@@ -66,11 +66,11 @@ const bazAdEn = new Date(Date.UTC(by, bm - 1, 1)).toLocaleDateString('en-GB', { 
 const DEP: Record<string, string> = {"tonaj": "0", "celikSinif": "0", "kaplama": "0", "civata": "0", "deprem": "1", "kuleVinc": "1", "mobilVinc": "1", "vardiya": "1", "konaklama": "1", "konvMt": "3", "konvTip": "3", "transfer": "3", "crane": "2", "yazilim": "12", "zemin": "6,7", "grout": "8,9", "yangin": "10", "iskra": "14", "ray": "4", "ankraj": "6,7", "zarf": "11", "muh": "13"};
 ---
 <Base lang={lang} title={T("ASRS maliyet hesaplama: anahtar teslim depo", "ASRS cost calculator: turnkey automated warehouse")} description={T("Otomatik depo (ASRS) anahtar teslim maliyet hesaplama: çelik, otomasyon, inşaat ve yazılım kalemleri canlı TCMB kuru ve TÜFE / Yİ-ÜFE ile fiyatlanır.", "Turnkey ASRS cost calculator: steel, automation, civil works and software, priced with the live CBRT EUR rate and Turkish CPI / PPI indices.")} darkTop>
-  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-201'], [T('Tür', 'Type'), T('Hesap motoru', 'Cost engine')], [T('Veri', 'Data'), 'TCMB · TÜİK'], [T('Çalışır', 'Runs'), T('Tarayıcıda', 'In browser')], [T('Gönderim', 'Uploads'), T('Yok', 'None')], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
+  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-201'], [T('Tür', 'Type'), T('Hesap motoru', 'Cost engine')], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap ahead">
     <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T("Araçlar", "Tools")}</a> · {T("Hesap motoru", "Cost engine")} · v9</p>
     <h1 class="split">{T("ASRS anahtar teslim hesap motoru.", "ASRS turnkey cost engine.")}</h1>
-    {en ? <p class="lede">Brings steel structure, stacker cranes, conveyors, site works and software for automated storage (ASRS) projects into one model and carries the cost, item by item, to a bid price with margin and VAT. FX and indices come from live sources. <b>No quantity is assumed:</b> any item whose input is left blank is flagged as <span class="chip bad">MISSING DATA</span>.</p> : <p class="lede">Otomatik depolama (ASRS) projelerinde çelik yapı, stacker crane, konveyör, saha işleri ve yazılımı tek modelde toplar; maliyeti kalem kalem, kâr ve KDV ile teklif bedeline taşır. Kur ve endeksler canlı kaynaklardan gelir. <b>Hiçbir metraj varsayılmaz:</b> boş bırakılan alanın kalemi <span class="chip bad">EKSİK VERİ</span> olarak işaretlenir.</p>}
+    {en ? <p class="lede">Steel structure, stacker cranes, conveyors, site works and software of an ASRS project in one model, item by item to a bid price. <b>No quantity is assumed:</b> any item whose input is left blank is flagged as <span class="chip bad">MISSING DATA</span>.</p> : <p class="lede">ASRS projesinin çelik yapı, stacker crane, konveyör, saha işleri ve yazılımı tek modelde; kalem kalem teklif bedeline. <b>Hiçbir metraj varsayılmaz:</b> boş bırakılan alanın kalemi <span class="chip bad">EKSİK VERİ</span> olarak işaretlenir.</p>}
   </header>
   </PageStage>
 
@@ -237,7 +237,7 @@ const DEP: Record<string, string> = {"tonaj": "0", "celikSinif": "0", "kaplama":
   </section>
 
   <section class="wrap disclaimer">
-    {en ? <p><b>Note.</b> The model is for pre-feasibility and bid checking; it must not be used as a binding bid without verification against supplier quotes and project quantities. All calculations run in your browser and inputs are stored only on this device. FX: CBRT indicative selling rate. Indices: series chained from TurkStat monthly changes published by the CBRT.</p> : <p><b>Kullanım notu.</b> Model ön fizibilite ve teklif kontrolü içindir; tedarikçi teklifleri ve proje metrajlarıyla doğrulanmadan bağlayıcı teklif olarak kullanılmamalıdır. Hesaplar tamamen tarayıcınızda çalışır, girdiler yalnızca bu cihazda saklanır. Kur: TCMB gösterge niteliğindeki döviz satış kuru. Endeksler: TCMB'nin yayımladığı TÜİK aylık değişim oranlarından zincirlenmiş seriler.</p>}
+    {en ? <p>The model is for pre-feasibility and bid checking; it must not be used as a binding bid without verification against supplier quotes and project quantities. All calculations run in your browser and inputs are stored only on this device. FX: CBRT indicative selling rate. Indices: series chained from TurkStat monthly changes published by the CBRT.</p> : <p>Model ön fizibilite ve teklif kontrolü içindir; tedarikçi teklifleri ve proje metrajlarıyla doğrulanmadan bağlayıcı teklif olarak kullanılmamalıdır. Hesaplar tamamen tarayıcınızda çalışır, girdiler yalnızca bu cihazda saklanır. Kur: TCMB gösterge niteliğindeki döviz satış kuru. Endeksler: TCMB'nin yayımladığı TÜİK aylık değişim oranlarından zincirlenmiş seriler.</p>}
   </section>
 
   <div class="dock" id="dock">
@@ -448,7 +448,7 @@ const DEP: Record<string, string> = {"tonaj": "0", "celikSinif": "0", "kaplama":
   :global(.crew .cw.sum dt) { color: #a9bed3 }
 
   .disclaimer { padding-top: 40px; padding-bottom: clamp(80px, 10vw, 140px) }
-  .disclaimer p { font-size: 14px; color: var(--ink-2); max-width: 80ch; border-top: 1px solid var(--rule); padding-top: 18px }
+  .disclaimer p { font-size: 12px; line-height: 1.55; color: var(--ink-2); max-width: 80ch; border-top: 1px solid var(--rule); padding-top: 18px }
 
   /* --- mobil alt bar --- */
   .dock { position: fixed; left: 10px; right: 10px; bottom: max(10px, env(safe-area-inset-bottom)); z-index: 40; display: none; align-items: center; gap: 10px; padding: 10px 10px 10px 16px; background: var(--bp); color: var(--bp-ink); border-radius: 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, .35); transform: translateY(140%); transition: transform .5s var(--ease) }

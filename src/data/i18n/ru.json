@@ -38,7 +38,6 @@
   "Cost": "Стоимость",
   "Cost engines": "Расчётные инструменты",
   "Cost engines.": "Расчётные инструменты.",
-  "Currently İstanbul, Türkiye · open to relocation": "Сейчас в Стамбуле, Турция · готов к переезду",
   "Dark theme": "Тёмная тема",
   "Derives concrete, rebar and formwork quantities from area, storeys and building type; prices the frame item by item with index-updated unit prices.": "Определяет объёмы бетона, арматуры и опалубки по площади, этажности и типу здания; рассчитывает стоимость каркаса по позициям с индексированными расценками.",
   "Digital Tools and Writing": "Цифровые инструменты и публикации",
@@ -48,7 +47,6 @@
   "Drawn by": "Разработал",
   "EU + Africa": "ЕС + Африка",
   "EUR conversion: ": "Пересчёт в EUR: ",
-  "Each bar is a role. Concurrent roles overlap; blinking dots mark those still ongoing.": "Каждая полоса — одна должность. Параллельные должности накладываются; мигающие точки отмечают текущие.",
   "Education": "Образование",
   "Engineering tools": "Инженерные инструменты",
   "Escalation": "Индексация",
@@ -95,7 +93,6 @@
   "Now": "сейчас",
   "Official TÜİK indices.": "Официальные индексы TÜİK.",
   "Official data": "Официальные данные",
-  "On request": "По запросу",
   "On this page": "На этой странице",
   "Ongoing": "В процессе",
   "Payments": "Расчёты",
@@ -213,6 +210,8 @@
   "Wikimedia Commons (public domain)": "Wikimedia Commons (общественное достояние)",
   "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
   "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)",
+  "İstanbul, Türkiye": "Стамбул, Турция",
+  "Each bar is a role; blinking ones are ongoing.": "Каждая полоса — роль; мигающие продолжаются.",
   "M EUR": " млн EUR",
   "€{n}M": "{n} млн €",
   "€{n}M in savings.": "{n} млн евро экономии."
@@ -1095,8 +1094,8 @@
    "Контактные данные — по запросу."
   ],
   "ui.contact_text": [
-   "562641cb",
-   "Напишите мне о проекте, вакансии или академическом сотрудничестве."
+   "d33c67d0",
+   "Проекты, сотрудничество и технические вопросы."
   ],
   "experience.1.kpis.3.0": [
    "0d400aaa",

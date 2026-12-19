@@ -38,7 +38,6 @@
   "Cost": "Costes",
   "Cost engines": "Motores de cálculo",
   "Cost engines.": "Motores de cálculo.",
-  "Currently İstanbul, Türkiye · open to relocation": "Actualmente en Estambul, Turquía · disponible para traslado",
   "Dark theme": "Tema oscuro",
   "Derives concrete, rebar and formwork quantities from area, storeys and building type; prices the frame item by item with index-updated unit prices.": "Obtiene las cantidades de hormigón, armadura y encofrado a partir de la superficie, las plantas y el tipo de edificio; valora la estructura partida por partida con precios unitarios actualizados por índices.",
   "Digital Tools and Writing": "Herramientas digitales y artículos",
@@ -48,7 +47,6 @@
   "Drawn by": "Dibujado por",
   "EU + Africa": "UE + África",
   "EUR conversion: ": "Conversión a EUR: ",
-  "Each bar is a role. Concurrent roles overlap; blinking dots mark those still ongoing.": "Cada barra es un puesto. Los puestos simultáneos se solapan; los puntos parpadeantes indican los que siguen en curso.",
   "Education": "Formación",
   "Engineering tools": "Herramientas de ingeniería",
   "Escalation": "Revisión de precios",
@@ -95,7 +93,6 @@
   "Now": "hoy",
   "Official TÜİK indices.": "Índices oficiales de TÜİK.",
   "Official data": "Datos oficiales",
-  "On request": "A petición",
   "On this page": "En esta página",
   "Ongoing": "En curso",
   "Payments": "Certificaciones",
@@ -213,6 +210,8 @@
   "Wikimedia Commons (public domain)": "Wikimedia Commons (dominio público)",
   "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
   "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)",
+  "İstanbul, Türkiye": "İstanbul, Turquía",
+  "Each bar is a role; blinking ones are ongoing.": "Cada barra es un cargo; las que parpadean siguen en curso.",
   "M EUR": " M EUR",
   "€{n}M": "{n} M€",
   "€{n}M in savings.": "{n} M€ de ahorro."
@@ -1095,8 +1094,8 @@
    "Datos de contacto disponibles a petición."
   ],
   "ui.contact_text": [
-   "562641cb",
-   "Escríbeme sobre un proyecto, un puesto o una colaboración académica."
+   "d33c67d0",
+   "Proyectos, colaboraciones y consultas técnicas."
   ],
   "experience.1.kpis.3.0": [
    "0d400aaa",

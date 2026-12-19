@@ -38,7 +38,6 @@
   "Cost": "Kosten",
   "Cost engines": "Kostenrechner",
   "Cost engines.": "Kostenrechner.",
-  "Currently İstanbul, Türkiye · open to relocation": "Derzeit Istanbul, Türkei · umzugsbereit",
   "Dark theme": "Dunkles Design",
   "Derives concrete, rebar and formwork quantities from area, storeys and building type; prices the frame item by item with index-updated unit prices.": "Leitet Beton-, Bewehrungs- und Schalungsmengen aus Fläche, Geschossen und Gebäudetyp ab; kalkuliert den Rohbau Position für Position mit indexierten Einheitspreisen.",
   "Digital Tools and Writing": "Digitale Tools und Fachbeiträge",
@@ -48,7 +47,6 @@
   "Drawn by": "Gezeichnet",
   "EU + Africa": "EU + Afrika",
   "EUR conversion: ": "EUR-Umrechnung: ",
-  "Each bar is a role. Concurrent roles overlap; blinking dots mark those still ongoing.": "Jeder Balken ist eine Rolle. Parallele Rollen überlappen sich; blinkende Punkte markieren laufende.",
   "Education": "Ausbildung",
   "Engineering tools": "Ingenieur-Tools",
   "Escalation": "Preisgleitung",
@@ -95,7 +93,6 @@
   "Now": "heute",
   "Official TÜİK indices.": "Amtliche TÜİK-Indizes.",
   "Official data": "Amtliche Daten",
-  "On request": "Auf Anfrage",
   "On this page": "Auf dieser Seite",
   "Ongoing": "Laufend",
   "Payments": "Abrechnung",
@@ -213,6 +210,8 @@
   "Wikimedia Commons (public domain)": "Wikimedia Commons (gemeinfrei)",
   "A.Savin, Wikimedia Commons (FAL)": "A.Savin, Wikimedia Commons (FAL)",
   "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)": "Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)",
+  "İstanbul, Türkiye": "İstanbul, Türkei",
+  "Each bar is a role; blinking ones are ongoing.": "Jeder Balken ist eine Rolle; blinkende laufen noch.",
   "M EUR": " Mio. EUR",
   "€{n}M": "{n} Mio. €",
   "€{n}M in savings.": "{n} Mio. Euro Einsparungen."
@@ -1095,8 +1094,8 @@
    "Kontaktdaten auf Anfrage."
   ],
   "ui.contact_text": [
-   "562641cb",
-   "Melden Sie sich zu einem Projekt, einer Position oder einer akademischen Zusammenarbeit."
+   "d33c67d0",
+   "Für Projekte, Kooperationen und technische Fragen."
   ],
   "experience.1.kpis.3.0": [
    "0d400aaa",

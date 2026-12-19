@@ -1,0 +1,466 @@
+{
+ "merhaba": [
+  {
+   "f": "merhaba-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Gün batımında kule vinçleriyle şantiye",
+   "en": "Construction site with tower cranes at dusk"
+  },
+  {
+   "f": "merhaba-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Teknik çizim üzerinde çalışan mühendis",
+   "en": "Engineer working on a technical drawing"
+  }
+ ],
+ "asrs-depo-maliyetini-ne-belirler": [
+  {
+   "f": "asrs-depo-maliyetini-ne-belirler-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Yüksek raflı depo koridoru",
+   "en": "High-bay warehouse aisle"
+  },
+  {
+   "f": "asrs-depo-maliyetini-ne-belirler-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Otomatik konveyör hattını inceleyen ekip",
+   "en": "Team reviewing an automated conveyor line"
+  }
+ ],
+ "asrs-nedir": [
+  {
+   "f": "asrs-nedir-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Dar koridorlu yüksek raf sistemi",
+   "en": "Narrow-aisle high-bay racking"
+  },
+  {
+   "f": "asrs-nedir-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Depoda robot kol ve otomasyon",
+   "en": "Robot arm and automation in a warehouse"
+  },
+  {
+   "f": "asrs-nedir-3",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Klasik forkliftli depo koridoru",
+   "en": "Conventional forklift warehouse aisle"
+  }
+ ],
+ "asrs-standartlari-fem-en-rehberi": [
+  {
+   "f": "asrs-standartlari-fem-en-rehberi-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Yüksek raflı depo ve koridor",
+   "en": "High-bay racking and aisle"
+  },
+  {
+   "f": "asrs-standartlari-fem-en-rehberi-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Boş depo zemininde ölçüm yapan ekip",
+   "en": "Team inspecting an empty warehouse floor"
+  },
+  {
+   "f": "asrs-standartlari-fem-en-rehberi-3",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Raflarla dolu büyük depo",
+   "en": "Large warehouse filled with racking"
+  },
+  {
+   "f": "asrs-standartlari-fem-en-rehberi-4",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Çelik depo binası iskeleti",
+   "en": "Steel frame of a warehouse building"
+  },
+  {
+   "f": "asrs-standartlari-fem-en-rehberi-5",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Sıralı baretler",
+   "en": "Hard hats lined up"
+  }
+ ],
+ "bim-ile-metraj-ve-5d-maliyet": [
+  {
+   "f": "bim-ile-metraj-ve-5d-maliyet-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Çok katlı binanın kesit paftası",
+   "en": "Section drawing of a multi-storey building"
+  },
+  {
+   "f": "bim-ile-metraj-ve-5d-maliyet-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Dizüstü bilgisayar, paftalar ve ölçü aletleri",
+   "en": "Laptop, drawings and measuring tools"
+  }
+ ],
+ "birim-fiyat-analizi-nasil-yapilir": [
+  {
+   "f": "birim-fiyat-analizi-nasil-yapilir-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Beton döküm ekibi",
+   "en": "Concrete pouring crew"
+  },
+  {
+   "f": "birim-fiyat-analizi-nasil-yapilir-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Mala ile tuğla duvar örülmesi",
+   "en": "Bricklaying with a trowel"
+  },
+  {
+   "f": "birim-fiyat-analizi-nasil-yapilir-3",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Hesap makinesi ve analiz kâğıtları",
+   "en": "Calculator and analysis sheets"
+  }
+ ],
+ "depo-raf-sistemleri-cesitleri": [
+  {
+   "f": "depo-raf-sistemleri-cesitleri-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Yüksek raflı dar koridor",
+   "en": "High-bay narrow aisle"
+  },
+  {
+   "f": "depo-raf-sistemleri-cesitleri-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Paletli raflar ve forklift",
+   "en": "Pallet racking and forklift"
+  },
+  {
+   "f": "depo-raf-sistemleri-cesitleri-3",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Raf koridorunda forklift",
+   "en": "Forklift in a racking aisle"
+  }
+ ],
+ "dokuman-kontrolu-ve-revizyon-yonetimi": [
+  {
+   "f": "dokuman-kontrolu-ve-revizyon-yonetimi-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Klasörlerle dolu arşiv rafı",
+   "en": "Archive shelf full of binders"
+  },
+  {
+   "f": "dokuman-kontrolu-ve-revizyon-yonetimi-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kat planı paftası",
+   "en": "Floor plan drawing"
+  }
+ ],
+ "ek-is-ve-yeni-birim-fiyat": [
+  {
+   "f": "ek-is-ve-yeni-birim-fiyat-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kazı yapan iki ekskavatör",
+   "en": "Two excavators digging"
+  },
+  {
+   "f": "ek-is-ve-yeni-birim-fiyat-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Radye donatısını kontrol eden mühendis",
+   "en": "Engineer checking raft reinforcement"
+  }
+ ],
+ "fiyat-farki-nasil-hesaplanir": [
+  {
+   "f": "fiyat-farki-nasil-hesaplanir-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kangal inşaat demiri",
+   "en": "Coiled reinforcing steel"
+  },
+  {
+   "f": "fiyat-farki-nasil-hesaplanir-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Dalgalanan fiyat grafiği",
+   "en": "Fluctuating price chart"
+  },
+  {
+   "f": "fiyat-farki-nasil-hesaplanir-3",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Şantiyede transmikser ve ekskavatör",
+   "en": "Concrete mixer truck and excavator on site"
+  }
+ ],
+ "hakedis-hazirlarken-yapilan-7-hata": [
+  {
+   "f": "hakedis-hazirlarken-yapilan-7-hata-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Hesap makinesi ve kalem",
+   "en": "Calculator and pen"
+  },
+  {
+   "f": "hakedis-hazirlarken-yapilan-7-hata-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Şerit metre",
+   "en": "Measuring tape"
+  }
+ ],
+ "hakedis-nedir": [
+  {
+   "f": "hakedis-nedir-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kaba inşaatı süren bina",
+   "en": "Building in the structural phase"
+  },
+  {
+   "f": "hakedis-nedir-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Hesap makinesi ve defter",
+   "en": "Calculator and notebook"
+  },
+  {
+   "f": "hakedis-nedir-3",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Euro banknotlar",
+   "en": "Euro banknotes"
+  }
+ ],
+ "is-programi-ve-kritik-yol": [
+  {
+   "f": "is-programi-ve-kritik-yol-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Panoda iş akışı planı",
+   "en": "Work-flow plan on a board"
+  },
+  {
+   "f": "is-programi-ve-kritik-yol-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kule vinç",
+   "en": "Tower crane"
+  }
+ ],
+ "kazanilmis-deger-analizi": [
+  {
+   "f": "kazanilmis-deger-analizi-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Grafikler, hesap makinesi ve kalem",
+   "en": "Charts, calculator and pencil"
+  },
+  {
+   "f": "kazanilmis-deger-analizi-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Büyük şantiyenin havadan görünüşü",
+   "en": "Aerial view of a large construction site"
+  }
+ ],
+ "kesin-hesap-ve-kabul-sureci": [
+  {
+   "f": "kesin-hesap-ve-kabul-sureci-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Tamamlanmış modern bina",
+   "en": "Completed modern building"
+  },
+  {
+   "f": "kesin-hesap-ve-kabul-sureci-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Belge imzalayan el",
+   "en": "Hand signing a document"
+  }
+ ],
+ "metraj-cikarirken-dogruluk": [
+  {
+   "f": "metraj-cikarirken-dogruluk-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Renkli şerit metreler",
+   "en": "Measuring tapes"
+  },
+  {
+   "f": "metraj-cikarirken-dogruluk-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Cephe ve kesit paftası",
+   "en": "Elevation and section drawing"
+  }
+ ],
+ "nakit-akisi-ve-s-egrisi": [
+  {
+   "f": "nakit-akisi-ve-s-egrisi-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Euro banknotlar",
+   "en": "Euro banknotes"
+  },
+  {
+   "f": "nakit-akisi-ve-s-egrisi-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Yükselen çizgi grafik",
+   "en": "Rising line chart"
+  }
+ ],
+ "taseron-sozlesmesinde-teknik-ofis-kontrolu": [
+  {
+   "f": "taseron-sozlesmesinde-teknik-ofis-kontrolu-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Sözleşme belgesini inceleyen iki kişi",
+   "en": "Two people reviewing a contract"
+  },
+  {
+   "f": "taseron-sozlesmesinde-teknik-ofis-kontrolu-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Sahada evrak kontrol eden iki mühendis",
+   "en": "Two engineers checking paperwork on site"
+  }
+ ],
+ "teknik-ofis-nedir": [
+  {
+   "f": "teknik-ofis-nedir-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Şantiyede pafta inceleyen mühendis",
+   "en": "Engineer reviewing drawings on site"
+  },
+  {
+   "f": "teknik-ofis-nedir-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Masada paftalar üzerinde çalışma",
+   "en": "Working over drawings at a desk"
+  },
+  {
+   "f": "teknik-ofis-nedir-3",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Dizüstü bilgisayarda metraj tablosu",
+   "en": "Quantity spreadsheet on a laptop"
+  }
+ ],
+ "yapi-yaklasik-birim-maliyetleri-2026": [
+  {
+   "f": "yapi-yaklasik-birim-maliyetleri-2026-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Çok katlı konut binası",
+   "en": "Multi-storey residential building"
+  },
+  {
+   "f": "yapi-yaklasik-birim-maliyetleri-2026-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kule vinç ve yükselen bina iskeleti",
+   "en": "Tower crane and rising building frame"
+  },
+  {
+   "f": "yapi-yaklasik-birim-maliyetleri-2026-3",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Bina iskeleti ve gökyüzü",
+   "en": "Building frame against the sky"
+  },
+  {
+   "f": "yapi-yaklasik-birim-maliyetleri-2026-4",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Hesap makinesi ve euro banknotlar",
+   "en": "Calculator and euro banknotes"
+  }
+ ],
+ "yeni-zelanda-ve-turkiye-santiye-kulturu": [
+  {
+   "f": "yeni-zelanda-ve-turkiye-santiye-kulturu-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Auckland silueti ve liman",
+   "en": "Auckland skyline and harbour"
+  },
+  {
+   "f": "yeni-zelanda-ve-turkiye-santiye-kulturu-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "İstanbul'da kule vinç",
+   "en": "Tower crane in Istanbul"
+  }
+ ],
+ "santiye-taseron-yonetim-proseduru": [
+  {
+   "f": "santiye-taseron-yonetim-proseduru-1",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Şantiyede taşeron ekipleri",
+   "en": "Subcontractor crews on site"
+  },
+  {
+   "f": "santiye-taseron-yonetim-proseduru-2",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Baretli iki saha çalışanı",
+   "en": "Two site workers in hard hats"
+  },
+  {
+   "f": "santiye-taseron-yonetim-proseduru-3",
+   "w": 1600,
+   "h": 1040,
+   "tr": "İş makinesi önünde saha ekibi",
+   "en": "Site team in front of a machine"
+  },
+  {
+   "f": "santiye-taseron-yonetim-proseduru-4",
+   "w": 1600,
+   "h": 1040,
+   "tr": "İskele üzerinde çalışan ekip",
+   "en": "Crew working on scaffolding"
+  },
+  {
+   "f": "santiye-taseron-yonetim-proseduru-5",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Şantiye giriş yasak levhası",
+   "en": "Construction site keep-out sign"
+  },
+  {
+   "f": "santiye-taseron-yonetim-proseduru-6",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Taşıyıcı karkas üzerinde usta",
+   "en": "Worker on a structural frame"
+  },
+  {
+   "f": "santiye-taseron-yonetim-proseduru-7",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Dosya ve form yığınları",
+   "en": "Stacks of files and forms"
+  }
+ ]
+}

@@ -255,3 +255,37 @@ export function wideTables(): Clean {
   });
   return () => offs.forEach((f) => f());
 }
+
+// ------------------------------------------------------------------ yazı görselleri
+// .pimg ekrana girince .in alır (açılış efekti CSS'te); ekrandayken kaydırmayla hafif paralaks.
+export function postImages() {
+  const figs = [...document.querySelectorAll<HTMLElement>('.prose figure.pimg')];
+  if (!figs.length) return () => {};
+  figs.forEach((f) => {
+    if (f.dataset.fx === 'blinds' && !f.querySelector('.pimg-b')) {
+      const b = document.createElement('div'); b.className = 'pimg-b'; b.setAttribute('aria-hidden', 'true');
+      b.innerHTML = Array.from({ length: 6 }, (_, i) => `<i style="--i:${i}"></i>`).join('');
+      f.querySelector('.pimg-f')?.append(b);
+    }
+  });
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const vis = new Set<HTMLElement>();
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    const f = e.target as HTMLElement;
+    if (e.isIntersecting) { vis.add(f); if (e.intersectionRatio > 0.18) f.classList.add('in'); } else vis.delete(f);
+  }), { threshold: [0, 0.18, 0.4], rootMargin: '0px 0px -6% 0px' });
+  figs.forEach((f) => io.observe(f));
+  let raf = 0;
+  const tick = () => {
+    raf = 0;
+    const vh = innerHeight;
+    vis.forEach((f) => {
+      const r = f.getBoundingClientRect();
+      const k = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2); // -1 … 1
+      f.querySelector('img')?.style.setProperty('--py', `${(-k * 6).toFixed(2)}%`);
+    });
+  };
+  const onScroll = () => { if (!raf) raf = requestAnimationFrame(tick); };
+  if (!reduce) { addEventListener('scroll', onScroll, { passive: true }); tick(); }
+  return () => { io.disconnect(); removeEventListener('scroll', onScroll); if (raf) cancelAnimationFrame(raf); };
+}

@@ -271,3 +271,41 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 /* Sayfa altı küçük notlar (gizlilik, kullanım uyarısı) */
 .fine { font-size: 12px; line-height: 1.55; color: var(--ink-2); padding-bottom: clamp(40px, 5vw, 72px) }
 .fine::before { content: ''; display: block; max-width: 80ch; border-top: 1px solid var(--rule); margin-bottom: 14px }
+
+/* ------------------------------------------------------------------ yazı görselleri (rehype-post-images)
+   Görsel ekrana girince dört efektten biriyle açılır (data-fx), açılırken yavaşça yerine oturur,
+   sonra kaydırmayla hafif paralaks yapar; üzerinden bir kez pafta tarama çizgisi geçer. */
+.prose > figure.pimg { margin: 2.4em 0; position: relative }
+.pimg-f { position: relative; overflow: hidden; border-radius: 3px; aspect-ratio: 16 / 9; background: var(--paper-2); isolation: isolate }
+.pimg-f img { position: absolute; inset: -8% 0; width: 100%; height: 116%; object-fit: cover; border-radius: 0; transform: translate3d(0, var(--py, 0px), 0) scale(var(--ps, 1)); transition: transform 1.6s var(--ease), filter 1.2s var(--ease); will-change: transform }
+/* köşe işaretleri: pafta kenar çizgileri */
+.pimg::before, .pimg::after { content: ''; position: absolute; width: 22px; height: 22px; border: 1.5px solid var(--acc); z-index: 2; pointer-events: none; opacity: 0; transition: opacity .6s .9s, transform .8s .9s var(--ease) }
+.pimg::before { top: -8px; left: -8px; border-right: 0; border-bottom: 0; transform: translate(8px, 8px) }
+.pimg::after { bottom: -8px; right: -8px; border-left: 0; border-top: 0; transform: translate(-8px, -8px) }
+.pimg.in::before, .pimg.in::after { opacity: 1; transform: none }
+/* tarama çizgisi */
+.pimg-f::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(100deg, transparent 40%, rgba(95, 224, 211, .28) 49%, rgba(255, 255, 255, .5) 50%, rgba(95, 224, 211, .28) 51%, transparent 60%); transform: translateX(-110%) }
+.pimg.in .pimg-f::after { animation: pimg-scan 1.5s .75s var(--ease) both }
+@keyframes pimg-scan { to { transform: translateX(110%) } }
+.pimg:hover img { --ps: 1.06; filter: saturate(1.12) contrast(1.04) }
+
+/* başlangıç durumları (yalnız JS varken) */
+.js .pimg:not(.in) img { --ps: 1.22; filter: grayscale(1) blur(2px) }
+.js .pimg[data-fx] .pimg-f { transition: clip-path 1.25s var(--ease), opacity .6s }
+.js .pimg[data-fx='wipe']:not(.in) .pimg-f { clip-path: inset(0 100% 0 0) }
+.js .pimg[data-fx='rise']:not(.in) .pimg-f { clip-path: inset(100% 0 0 0) }
+.js .pimg[data-fx='iris']:not(.in) .pimg-f { clip-path: circle(0% at 50% 50%) }
+.js .pimg[data-fx='wipe'].in .pimg-f { clip-path: inset(0 0 0 0) }
+.js .pimg[data-fx='rise'].in .pimg-f { clip-path: inset(0 0 0 0) }
+.js .pimg[data-fx='iris'].in .pimg-f { clip-path: circle(75% at 50% 50%) }
+/* panjur: altı şerit sırayla kalkar */
+.pimg-b { position: absolute; inset: 0; z-index: 1; display: grid; grid-template-columns: repeat(6, 1fr); pointer-events: none }
+.pimg-b i { background: var(--paper); transform-origin: right; transition: transform .9s var(--ease); transition-delay: calc(var(--i) * .09s) }
+.pimg.in .pimg-b i { transform: scaleX(0) }
+
+@media (max-width: 700px) { .prose > figure.pimg { margin: 1.8em calc(var(--gut) * -1) } .pimg-f { border-radius: 0 } .pimg::before, .pimg::after { display: none } }
+@media (prefers-reduced-motion: reduce) {
+  .js .pimg .pimg-f, .js .pimg:not(.in) .pimg-f { clip-path: none !important }
+  .js .pimg img, .pimg-f img { --ps: 1 !important; filter: none !important; transform: none !important; transition: none }
+  .pimg-b { display: none } .pimg-f::after { display: none }
+}

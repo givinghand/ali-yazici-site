@@ -53,7 +53,7 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 
 /* ---------- Navigation ---------- */
 .nav { position: sticky; top: 0; z-index: 50; background: var(--nav-bg); backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3); border-bottom: 1px solid var(--rule); transition: background .3s }
-.nav.on-bp { background: #0e2c4a; color: var(--bp-ink); border-color: rgba(180, 210, 240, .18) }
+.nav.on-bp { background: rgba(6, 18, 34, .62); color: var(--bp-ink); border-color: rgba(180, 210, 240, .18) }
 .nav .wrap { display: flex; align-items: center; gap: 24px; height: 68px }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 800 17px/1 var(--display); font-stretch: 115%; letter-spacing: .01em }
 .brand b { display: grid; place-items: center; min-width: 34px; height: 34px; padding: 0 7px; letter-spacing: -.02em; background: var(--acc); color: #fff; font-size: 14px; border-radius: 2px }
@@ -131,20 +131,6 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 .kicker::before { content: ''; width: 22px; height: 1.5px; background: currentColor }
 
 /* ---------- Hero ---------- */
-.hero { position: relative; min-height: min(92svh, 900px); display: grid; overflow: hidden; margin-top: -69px; padding-top: 69px }
-.hero canvas { position: absolute; inset: 0; width: 100%; height: 100% }
-.hero .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; width: 100%; padding-block: 56px 120px; pointer-events: none }
-.hero .wrap > * { pointer-events: auto }
-.hero h1 { font-size: clamp(54px, 10vw, 148px); font-stretch: 125%; line-height: .9; letter-spacing: -.02em }
-.hero h1 span { display: block; overflow: hidden }
-.hero h1 span i { display: block; font-style: normal; animation: rise 1.1s var(--ease) both }
-.hero h1 span:nth-child(2) i { animation-delay: .12s }
-.hero .role { font: 500 clamp(16px, 1.6vw, 19px)/1.4 var(--mono); margin: 28px 0 20px; display: flex; gap: 10px; align-items: center; min-height: 1.4em }
-.hero .role b { width: 10px; height: 10px; border-radius: 50%; background: var(--acc); box-shadow: 0 0 0 0 rgba(95, 224, 211, .6); animation: ping 2s infinite }
-.hero .role .caret { display: inline-block; width: .55em; height: 1.1em; background: currentColor; vertical-align: -3px; margin-left: 2px; animation: blink 1s steps(1) infinite }
-.hero .lede { font-size: clamp(17px, 1.6vw, 20px); max-width: 34ch; color: #c9d8e8; line-height: 1.5 }
-.hero .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px }
-.hero .fade-in { animation: fade 1s .5s var(--ease) both }
 .tblock { position: absolute; right: var(--gut); bottom: 28px; display: grid; grid-template-columns: auto auto auto; border: 1px solid rgba(234, 242, 251, .45); font: 500 12.5px/1.25 var(--mono); color: #cfe0f1; background: rgba(14, 44, 74, .72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: fade 1s .9s both }
 .tblock div { padding: 7px 12px; border-right: 1px solid rgba(234, 242, 251, .3); border-bottom: 1px solid rgba(234, 242, 251, .3) }
 .tblock div:nth-child(3n) { border-right: 0 }
@@ -154,9 +140,6 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 .scroll-cue i { width: 1.5px; height: 44px; background: rgba(234, 242, 251, .25); position: relative; overflow: hidden }
 .scroll-cue i::after { content: ''; position: absolute; inset: 0; background: var(--acc); animation: drop 2s var(--ease) infinite }
 @media (max-width: 900px) {
-  .hero { min-height: auto }
-  .hero .wrap { grid-template-columns: 1fr; padding-block: 40px 0 }
-  .hero .wrap::after { content: ''; height: min(92vw, 400px) }
   .tblock { position: relative; right: auto; bottom: auto; margin: 0 var(--gut) 24px; grid-template-columns: 1fr 1fr 1fr }
   .scroll-cue { display: none }
 }
@@ -813,6 +796,4 @@ main:focus { outline: none }
 
 /* Arapça (sağdan sola): harf aralığı Arap harflerinin bitişmesini bozar; isim ve rakam blokları soldan sağa kalır */
 html[dir=rtl] body * { letter-spacing: 0 !important }
-html[dir=rtl] .hero h1 { direction: ltr; text-align: right }
-html[dir=rtl] .hero .role .caret { margin-left: 0; margin-right: 2px }
 html[dir=rtl] .sn-rail { direction: ltr }

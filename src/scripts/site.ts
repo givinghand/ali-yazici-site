@@ -200,6 +200,49 @@ function scrollStory() {
   cleanups.push(() => { removeEventListener('scroll', on); removeEventListener('resize', on); cancelAnimationFrame(raf); });
 }
 
+// Kahraman sahnesi: masaüstünde sabitlenmiş bölümde kaydırma ilerlemesi (--hp), dört rakamın sırayla gelişi,
+// imleç ışığı. Mobilde/hareket azaltıldığında rakamlar ekrana girince açılır.
+function heroScroll() {
+  const hx = document.querySelector<HTMLElement>('[data-hx]');
+  if (!hx) return;
+  const specs = [...hx.querySelectorAll<HTMLElement>('.hx-s')];
+  const cv = hx.querySelector<HTMLCanvasElement>('canvas');
+  const show = (el: HTMLElement, on: boolean) => {
+    el.classList.toggle('on', on);
+    if (on) el.querySelectorAll<HTMLElement>('.count').forEach(count);
+  };
+  const pinned = () => hx.getBoundingClientRect().height > innerHeight * 1.2;
+  let io: IntersectionObserver | null = null, raf = 0;
+  const f = () => {
+    raf = 0;
+    if (!pinned()) { hx.style.setProperty('--hp', '0'); if (cv) (cv as any).hz = 0; return; }
+    const r = hx.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
+    hx.style.setProperty('--hp', p.toFixed(4));
+    if (cv) (cv as any).hz = p;
+    specs.forEach((el, i) => show(el, p > 0.3 + i * 0.09));
+  };
+  const on = () => { if (!raf) raf = requestAnimationFrame(f); };
+  const setup = () => {
+    io?.disconnect(); io = null;
+    if (pinned()) { f(); return; }
+    specs.forEach((el) => el.classList.remove('on'));
+    io = new IntersectionObserver((ents) => ents.forEach((e) => { if (e.isIntersecting) { show(e.target as HTMLElement, true); io?.unobserve(e.target); } }), { rootMargin: '0px 0px -6% 0px' });
+    specs.forEach((el) => io!.observe(el));
+    f();
+  };
+  const mv = (e: PointerEvent) => {
+    const r = hx.getBoundingClientRect();
+    hx.style.setProperty('--mx', `${e.clientX - r.left}px`);
+    hx.style.setProperty('--my', `${e.clientY - r.top}px`);
+  };
+  setup();
+  addEventListener('scroll', on, { passive: true });
+  addEventListener('resize', setup);
+  hx.addEventListener('pointermove', mv, { passive: true });
+  cleanups.push(() => { removeEventListener('scroll', on); removeEventListener('resize', setup); hx.removeEventListener('pointermove', mv); io?.disconnect(); cancelAnimationFrame(raf); });
+}
+
 // Yazdır düğmeleri, sayfa başına dön, araçlar sayfasında veri tazeliği
 function extras() {
   const onClick = (e: Event) => { if ((e.target as HTMLElement).closest('[data-print]')) window.print(); };
@@ -266,7 +309,7 @@ function init() {
   if (cv) cleanups.push(hero(cv));
   intro(); cursor(); autoReveal();
   cleanups.push(stage(), edu(), split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
-  themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras()); scrollStory(); cleanups.push(interact(), subnav(), filterInk(), liveOut(), wideTables(), postImages());
+  themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras()); scrollStory(); heroScroll(); cleanups.push(interact(), subnav(), filterInk(), liveOut(), wideTables(), postImages());
 }
 
 document.addEventListener('astro:page-load', init);

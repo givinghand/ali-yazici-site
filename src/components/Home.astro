@@ -3,6 +3,7 @@
 // yetkinlikler, diller, üyelikler, referanslar, araçlar, yazılar ve iletişim tek sayfada.
 import Base from '../layouts/Base.astro';
 import '../styles/home.css';
+import '../styles/hero.css';
 import Gantt from './Gantt.astro';
 import Jobs from './Jobs.astro';
 import Stage from './Stage.astro';
@@ -49,31 +50,43 @@ const toc: [string, string][] = [
   [id.more, T('Üyelik ve gönüllülük', 'Memberships and volunteering')], [id.ref, T('Referanslar', 'References')], [id.tools, T('Araçlar', 'Tools')], [id.posts, T('Yazılar', 'Posts')], [id.contact, T('İletişim', 'Contact')],
 ];
 const cvPdf = pdfOf(lang);
+// Kahraman: ad harf harf; rakamlar en güçlüden başlayarak (tasarruf, portföy, ekip, deneyim)
+const nameWords = ['Ali', 'K.', 'Yazıcı'];
+const nameIdx = (wi: number, ci: number) => nameWords.slice(0, wi).join('').length + ci;
+const decSep = /^(tr|de|fr|es|ru)$/.test(lang) ? ',' : '.';
+const metricTxt = (m: any) => (m.dec ? String(m.value).replace('.', decSep) : String(m.value));
+const byAuto = (a: string) => t.metrics.find((m: any) => m.auto === a);
+const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.find((m: any) => !m.auto)].filter(Boolean);
 ---
 <Base lang={lang} darkTop>
-  <!-- Kahraman: pafta üzerinde kurulan otomatik depo -->
-  <section class="hero bp bp-grid" data-nav-dark>
-    <canvas id="hero-cv" data-phases={JSON.stringify([T('01 · zemin ve raylar', '01 · floor slab & rails'), T('02 · raf dikmeleri', '02 · rack uprights'), T('03 · kirişler ve seviyeler', '03 · beams & levels'), T('04 · stacker crane', '04 · stacker cranes'), T('05 · konveyörler', '05 · conveyors'), T('06 · devreye alma · çalışıyor', '06 · commissioning · live')])} data-stock={T('{n} palet stoklandı · {m} göz', '{n} pallets stored · {m} slots')} aria-label={T('Raflar, stacker crane ve konveyörlerle sıfırdan kurulup çalışan otomatik depo çizimi', 'Drawing of an automated warehouse assembled from scratch with racks, a stacker crane and conveyors, then running')} role="img"></canvas>
-    <div class="wrap">
-      <div>
-        <h1><span><i>Ali K.</i></span><span><i>Yazıcı</i></span></h1>
-        <p class="role"><b></b><span id="role" data-roles={JSON.stringify(t.roles)}>{t.roles[0]}</span><span class="caret"></span></p>
-        <p class="lede fade-in">{t.tagline}</p>
-        <div class="cta fade-in">
-          <a class="btn red mag" href={`#${id.pro}`}>{T('Projeleri incele', 'View projects')} <span class="ar">→</span></a>
-          <a class="btn mag" href={cvPdf} download>{T('CV indir (PDF)', 'Download CV (PDF)')} <span class="ar">↓</span></a>
+  <!-- Kahraman: ürün lansmanı gibi açılan sahne. Ad harf harf gelir; kaydırınca otomatik depo büyür, rakamlar çevresinde belirir. -->
+  <section class="hero hx" data-nav-dark data-hx>
+    <div class="hx-stick">
+      <div class="hx-bg" aria-hidden="true"><i class="hx-a1"></i><i class="hx-a2"></i><i class="hx-a3"></i><span class="hx-grid"></span><span class="hx-spot"></span></div>
+      <canvas id="hero-cv" data-mode="center" data-phases={JSON.stringify([T('01 · zemin ve raylar', '01 · floor slab & rails'), T('02 · raf dikmeleri', '02 · rack uprights'), T('03 · kirişler ve seviyeler', '03 · beams & levels'), T('04 · stacker crane', '04 · stacker cranes'), T('05 · konveyörler', '05 · conveyors'), T('06 · devreye alma · çalışıyor', '06 · commissioning · live')])} data-stock={T('{n} palet stoklandı · {m} göz', '{n} pallets stored · {m} slots')} aria-label={T('Raflar, stacker crane ve konveyörlerle sıfırdan kurulup çalışan otomatik depo çizimi', 'Drawing of an automated warehouse assembled from scratch with racks, a stacker crane and conveyors, then running')} role="img"></canvas>
+      <div class="hx-copy">
+        <p class="hx-chip"><b></b><span id="role" data-roles={JSON.stringify(t.roles)}>{t.roles[0]}</span><span class="caret"></span></p>
+        <h1 class="hx-name" aria-label="Ali K. Yazıcı">
+          {nameWords.map((w, wi) => <span class="hx-w" aria-hidden="true">{[...w].map((c, ci) => <span class="ch" style={`--c:${nameIdx(wi, ci)}`}>{c}</span>)}</span>)}
+          <span class="hx-shine" aria-hidden="true">{nameWords.map((w) => <span>{[...w].map((c) => <span>{c}</span>)}</span>)}</span>
+        </h1>
+        <p class="hx-lede">{t.tagline}</p>
+        <div class="hx-cta">
+          <a class="btn red mag hx-go" href={`#${id.pro}`}>{T('Projeleri incele', 'View projects')} <span class="ar">→</span></a>
+          <a class="hx-link" href={cvPdf} download>{T('CV indir (PDF)', 'Download CV (PDF)')} <span class="ar">↓</span></a>
         </div>
       </div>
+      <ul class="hx-specs">
+        {specs.map((m: any, i: number) => (
+          <li class={`hx-s s${i}`} style={`--i:${i}`}>
+            <small>{m.label}</small>
+            <strong><span class="count" data-to={m.value} data-dec={m.dec || undefined}>{metricTxt(m)}</span><em>{m.suffix}</em></strong>
+            <span>{m.note}</span>
+          </li>
+        ))}
+      </ul>
+      <a class="hx-cue" href={`#${id.ozet}`}><i></i><span>{T('Aşağı kaydırın', 'Scroll down')}</span></a>
     </div>
-    <div class="tblock" aria-label={T('Pafta antedi', 'Drawing title block')}>
-      <div><small>{T('Proje', 'Project')}</small>{T('Kariyer portföyü', 'Career portfolio')}</div>
-      <div><small>{T('Çizen', 'Drawn by')}</small>{T('A. K. Yazıcı, İnş. Müh.', 'A. K. Yazıcı, Civil Eng.')}</div>
-      <div><small>{T('Pafta', 'Sheet')}</small>A-001</div>
-      <div><small>{T('Sahalar', 'Sites')}</small>TR · QA · NZ</div>
-      <div><small>{T('Ölçek', 'Scale')}</small>1 : 1</div>
-      <div><small>Rev.</small>2026.12</div>
-    </div>
-    <a class="scroll-cue" href={`#${id.ozet}`}><i></i>{T('Aşağı kaydırın', 'Scroll down')}</a>
   </section>
 
   <!-- İçindekiler -->
@@ -86,17 +99,9 @@ const cvPdf = pdfOf(lang);
   <section id={id.ozet} class="wrap anchor">
     <div class="head rv"><div><p class="kicker">{T('Özet', 'Summary')}</p><h2>{T('Sahadan masaya inşaat mühendisi.', 'A civil engineer from site to office.')}</h2></div></div>
     <p class="summary scrub" data-scrub>{t.summary}</p>
-    <div class="metrics">
-      {t.metrics.map((m: any, i: number) => (
-        <div class="metric rv" style={`--rd:${i * 0.08}s`}>
-          <strong><span class="count" data-to={m.value} data-dec={m.dec || undefined}>{m.dec ? String(m.value).replace(".", scaleTxt.includes(',') || /^(tr|de|fr|es|ru)$/.test(lang) ? "," : ".") : m.value}</span><em>{m.suffix}</em></strong>
-          <span>{m.label}</span><small>{m.note}</small>
-        </div>
-      ))}
-    </div>
   </section>
 
-  <Stage label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T('{n} milyar euro+ proje.', '€{n}B+ in projects.').replace('{n}', scaleTxt), T('Üç ülke, yedi rol.', 'Three countries, seven roles.'), T('{n} milyon euro tasarruf.', '€{n}M in savings.').replace('{n}', savTxt)]} />
+  <Stage dark label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T('{n} milyar euro+ proje.', '€{n}B+ in projects.').replace('{n}', scaleTxt), T('Üç ülke, yedi rol.', 'Three countries, seven roles.'), T('{n} milyon euro tasarruf.', '€{n}M in savings.').replace('{n}', savTxt)]} />
 
   <!-- Yaklaşım -->
   <section id={id.yak} class="band wrap anchor">

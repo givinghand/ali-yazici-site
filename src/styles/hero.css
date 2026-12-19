@@ -132,25 +132,24 @@ html[dir=rtl] .hx-chip .caret { margin-left: 0; margin-right: -6px }
 .js .stage-fly.fly-on .fl { grid-area: 1 / 1; max-width: 13ch; text-wrap: balance; opacity: var(--v, 0); visibility: hidden; transform: translateY(var(--y, 0)) scale(var(--sc, .5)); filter: blur(var(--bl, 0)); transform-origin: 50% 55% }
 .js .stage-fly.fly-on .fl.live { visibility: visible }
 .js .stage-fly.fly-on .fc {
-  --e: clamp(0, calc((var(--a, 0) - var(--d)) / .57), 1);
-  --q: calc(1 - var(--e));
+  --e: clamp(0, calc((var(--a, 0) - var(--d)) / .25), 1);
+  --q: calc((1 - var(--e)) * (1 - var(--e)));
   opacity: var(--e);
-  transition: opacity .25s linear;
-  transform: translate(calc(var(--dx) * 1vw * var(--q)), calc(var(--dy) * 1vh * var(--q))) rotate(calc(var(--r) * 1deg * var(--q))) scale(calc(var(--s) + (1 - var(--s)) * var(--e)));
+  filter: blur(calc(var(--q) * 8px));
+  transform: translate(calc(var(--dx) * 1vw * var(--q)), calc(var(--dy) * 1vh * var(--q))) rotate(calc(var(--r) * 1deg * var(--q))) scale(calc(1 - (1 - var(--s)) * var(--q)));
 }
 .js .stage-fly.fly-on .fly-hud { position: absolute; left: 50%; bottom: clamp(24px, 5vh, 48px); translate: -50% 0; display: flex; align-items: center; gap: 10px; font: 500 12px/1 var(--mono); letter-spacing: .12em; color: rgba(234, 242, 251, .6) }
-.fly-hud { direction: ltr } .fly-hud .fly-n { margin-right: 6px } .fly-hud .fly-n b { color: var(--acc-bp); font-weight: 600 }
+.fly-hud { direction: ltr } .fly-hud .fly-n { margin-right: 6px; white-space: nowrap } .fly-hud .fly-n b { color: var(--acc-bp); font-weight: 600 }
 .fly-hud i { width: 48px; height: 2px; background: rgba(180, 210, 240, .18); overflow: hidden }
 .fly-hud u { display: block; height: 100%; background: linear-gradient(90deg, var(--acc-bp), var(--num-bp)); transform-origin: 0 50%; transform: scaleX(var(--f, 0)) }
 .js .stage-fly.fly-on .kicker { position: relative; z-index: 1 }
 
+/* Mobil: masaüstüyle aynı, ekranı kaplayan sabit sahne; kelimeler kaydırdıkça sırayla akar */
 @media (max-width: 700px) {
-  .js .stage-fly.fly-on { height: auto }
-  .js .stage-fly.fly-on .stage-in { padding-block: 88px }
-  .js .stage-fly.fly-on .fly-h { display: grid; gap: .25em; width: 100% }
-  .js .stage-fly.fly-on .fl { grid-area: auto; visibility: visible; opacity: 1; filter: none }
-  .js .stage-fly.fly-on .fc { --dx-m: calc(var(--dx) * .6); transform: translate(calc(var(--dx-m) * 1vw * var(--q)), calc(var(--dy) * .5vh * var(--q))) rotate(calc(var(--r) * 1deg * var(--q))) scale(calc(var(--s) + (1 - var(--s)) * var(--e))) }
-  .js .stage-fly.fly-on .fly-hud { display: none }
+  .js .stage-fly.fly-on { height: 400vh }
+  .js .stage-fly.fly-on .stage-in { position: sticky; top: 0; height: 100vh; height: 100svh; padding: 0 20px }
+  .js .stage-fly.fly-on .fly-h { width: 100%; font-size: clamp(40px, 12.5vw, 64px) }
+  .js .stage-fly.fly-on .fl { max-width: 11ch }
 }
 @media (prefers-reduced-motion: reduce) {
   .stage-fly .fly-cv { display: none }

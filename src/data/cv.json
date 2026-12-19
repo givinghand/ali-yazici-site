@@ -40,10 +40,11 @@
         "auto": "budget"
       },
       {
-        "value": 700,
+        "value": 0,
         "suffix": "K EUR",
-        "label": "Net tasarruf",
-        "note": "Değer mühendisliği ve çakışma analizi"
+        "label": "Toplam tasarruf",
+        "note": "Proje bazlı tasarrufların toplamı",
+        "auto": "saving"
       },
       {
         "auto": "team",
@@ -56,7 +57,7 @@
     "highlights": [
       {
         "title": "Bütçe ve maliyet optimizasyonu",
-        "text": "Değer mühendisliği ve disiplinler arası çakışma testleriyle proje bütçelerinde 700.000 EUR net tasarruf."
+        "text": "Yedi projede değer mühendisliği, metraj–hakediş kontrolü ve çakışma analiziyle toplam ≈6,1 milyon EUR tasarruf."
       },
       {
         "title": "Proje ölçeği",
@@ -67,7 +68,7 @@
         "text": "Avrupa ve Afrika'daki kamu ve özel ihalelerde metraj, birim fiyat analizi, nakit akışı ve kâr-zarar senaryolarıyla teklif stratejisi."
       },
       {
-        "title": "Portföy yönetimi",
+        "title": "Taşeron yönetimi",
         "text": "84 taşeronun hakediş, sözleşme ve ilerleme süreçleri ERP üzerinden sıfır hatayla yürütüldü."
       }
     ],
@@ -98,15 +99,15 @@
         "kpis": [
           [
             "15,5M EUR",
-            "proje bütçesi (850M TL)"
+            "proje bütçesi"
           ],
           [
             "107",
-            "yönetilen kişi (montaj ekipleri)"
+            "yönetilen kişi"
           ],
           [
             "≈230K EUR",
-            "tasarruf: bekleme ve sökme–yeniden montaj önlendi"
+            "tasarruf"
           ],
           [
             "1 tur",
@@ -130,7 +131,8 @@
           "approach": "Montaj programını sevkiyat sırasına göre kurdum ve ekiplerin günlük iş emirlerini buna bağladım. Malzemeyi sahada karşılayıp eksik ve hasarlı parçayı montajdan önce ayırdım, iade ve tamamlamayı tedarikçiyle o gün başlattım. Toleransları her bölümde montaj ilerlerken ölçtüm; teslim öncesi kontrol listelerini müşteri ekibiyle önceden paylaştım.",
           "result": "Eksik ve hasarlı parça montaj başlamadan yakalandığı için ekipler malzeme beklemeden çalıştı ve sökme–yeniden montaj yapılmadı. Stok mutabakatı sahada güncel tutuldu; kabul, teslim öncesi kontrol listeleriyle tek turda kapatılacak şekilde yürüyor.",
           "lesson": "Raf montajında maliyetin büyük kısmı malzemede değil beklemede ve yeniden işte kaybediliyor. Parçayı montajdan önce, toleransı montaj sırasında kontrol etmek ikisini birden önlüyor."
-        }
+        },
+        "saving_eur": 230000
       },
       {
         "org": "Metag Holding",
@@ -158,19 +160,19 @@
         "kpis": [
           [
             "≈600M EUR",
-            "teklif hazırlanan ihale hacmi"
+            "teklif verilen ihale hacmi"
           ],
           [
             "40+",
-            "yönetilen taşeron ve tedarikçi teklifi"
+            "yönetilen taşeron teklifi"
           ],
           [
             "≈1,2M EUR",
-            "tasarruf: kapsam açıkları pazarlıktan önce kapandı"
+            "tasarruf"
           ],
           [
             "2 kıta",
-            "Avrupa ve Afrika, kamu ve özel"
+            "Avrupa ve Afrika"
           ]
         ],
         "image": "",
@@ -190,7 +192,8 @@
           "approach": "Her ihalede önce şartname ve sözleşme taslağından kapsam ve risk listesi çıkarıyorum. Paftalardan metrajı alıp poz bazlı birim fiyat analizini güncel rayiçlerle doğruluyorum. Taşeron ve tedarikçi tekliflerini aynı kapsam tablosuna oturtuyor, eksik kalemleri pazarlıktan önce işaretliyorum. Sonucu yaklaşık maliyet, nakit akışı ve kâr-zarar senaryolarıyla tek bir karar tablosunda topluyorum.",
           "result": "Üst yönetim teklif fiyatına ve risk payına, kapsamı aynı tabloya oturtulmuş ve senaryolarla sınanmış verilerle karar veriyor. İhale dosyaları, yeterlilik ve teminat evraklarıyla birlikte eksiksiz ve süresinde teslim ediliyor.",
           "lesson": "İhalede en pahalı hata yanlış birim fiyat değil, görülmeyen kapsam. Teklifleri aynı tabloya oturtmak pazarlıktan önce paranın nerede kaçtığını gösteriyor."
-        }
+        },
+        "saving_eur": 1200000
       },
       {
         "org": "Folkart",
@@ -219,19 +222,19 @@
         "kpis": [
           [
             "374M EUR",
-            "yatırım bedeli (400M USD)"
+            "yatırım bedeli"
           ],
           [
             "93",
-            "yönetilen kişi (5 mühendis dahil)"
+            "yönetilen kişi"
           ],
           [
             "≈1,9M EUR",
-            "tasarruf: metraj ve hakediş kontrolü"
+            "tasarruf"
           ],
           [
             "7",
-            "blok (A–G), ~2.000 yapım istihdamı"
+            "blok, ~2.000 kişilik istihdam"
           ]
         ],
         "image": "",
@@ -261,7 +264,8 @@
           ]
         ],
         "budget_eur": 374000000,
-        "budget_note": "400 milyon USD × 0,935 (TCMB çapraz kur, 17.12.2026)"
+        "budget_note": "400 milyon USD × 0,935 (TCMB çapraz kur, 17.12.2026)",
+        "saving_eur": 1900000
       },
       {
         "org": "HFC Group",
@@ -289,19 +293,19 @@
         "kpis": [
           [
             "≈40M EUR",
-            "proje maliyeti (tahmini)"
+            "proje maliyeti"
           ],
           [
             "157",
-            "yönetilen kişi (çok uluslu ekip)"
+            "yönetilen kişi"
           ],
           [
             "≈420K EUR",
-            "tasarruf: fire ve fazla sipariş düştü"
+            "tasarruf"
           ],
           [
             "NZBC",
-            "BIM + Procore + ERP ile"
+            "BIM + Procore + ERP"
           ]
         ],
         "image": "",
@@ -321,7 +325,8 @@
           "approach": "Building consent ve belediye inspection randevularını iş programına sabit kilometre taşı olarak işledim. Disiplinler arası çakışmaları BIM modelinde imalattan önce bulup RFI ile kapattım; RFI, doküman ve saha kayıtlarını Procore'da tek yerde tuttum. ERP'deki sipariş miktarlarını model metrajıyla eşleştirdim ve ara yüz işlerini sıralayarak ekiplerin birbirini beklemesini azalttım.",
           "result": "Çakışmalar sahaya inmeden çözüldüğü için yeniden iş azaldı. Sipariş miktarları model metrajına bağlandığı için malzeme firesi ve fazla sipariş düştü; bütçe ve satın alma ERP üzerinden izlenebilir kaldı.",
           "lesson": "Model metrajı ile sipariş miktarını eşlemek, sahada israfı önlemenin en ucuz yolu. Denetim randevularını programın parçası yapmak da beklemeyi plana çeviriyor."
-        }
+        },
+        "saving_eur": 420000
       },
       {
         "org": "Dağ Holding",
@@ -350,19 +355,19 @@
         "kpis": [
           [
             "126M EUR",
-            "Tual Adalar proje değeri (420M TL)"
+            "Tual Adalar proje değeri"
           ],
           [
             "84",
-            "yönetilen taşeron, sıfır hatalı hakediş"
+            "yönetilen taşeron"
           ],
           [
             "700K EUR",
-            "tasarruf: değer mühendisliği"
+            "tasarruf"
           ],
           [
             "555",
-            "konut, 6 blok; 15+ proje"
+            "konut, 6 blok"
           ]
         ],
         "image": "",
@@ -396,7 +401,8 @@
         ],
         "budget_eur": 125700000,
         "budget_note": "420 milyon TL satış hedefi ÷ 3,34 (2016 ortalama EUR/TL)",
-        "subcontractors": 84
+        "subcontractors": 84,
+        "saving_eur": 700000
       },
       {
         "org": "Tekfen Construction",
@@ -423,15 +429,15 @@
         "kpis": [
           [
             "1,95 mlr EUR",
-            "sözleşme bedeli (7,6 mlr QAR)"
+            "sözleşme bedeli"
           ],
           [
             "218",
-            "yönetilen kişi (makine, asfalt, toprak)"
+            "yönetilen kişi"
           ],
           [
             "≈1,3M EUR",
-            "tasarruf: makine boşta bekleme ve yeniden iş azaldı"
+            "tasarruf"
           ],
           [
             "34 km",
@@ -460,7 +466,8 @@
           ]
         ],
         "budget_eur": 1952000000,
-        "budget_note": "7,6 milyar QAR ÷ 3,64 × 0,935 (TCMB çapraz kur, 17.12.2026)"
+        "budget_note": "7,6 milyar QAR ÷ 3,64 × 0,935 (TCMB çapraz kur, 17.12.2026)",
+        "saving_eur": 1300000
       },
       {
         "org": "Kalyon İnşaat",
@@ -488,15 +495,15 @@
         "kpis": [
           [
             "≈650M EUR",
-            "yapım maliyeti (tahmini)"
+            "yapım maliyeti"
           ],
           [
             "18",
-            "yönetilen kişi (kalite ekibi)"
+            "yönetilen kişi"
           ],
           [
             "≈350K EUR",
-            "tasarruf: hata betondan önce yakalandı"
+            "tasarruf"
           ],
           [
             "430.986 m²",
@@ -529,7 +536,8 @@
           "approach": "Kalıp, donatı ve beton imalatlarında döküm öncesi kontrol formlarıyla aşama onayı düzeni kurdum; onay olmadan döküm yapılmadı. İnce işlerde ve 27 cephe sistemli kulelerde ara yüz detaylarını uygulama projesine göre denetledim. Malzeme onaylarını ve laboratuvar testlerini takip ettim; metraj, puantaj ve irsaliyeyi hakedişe doğrudan aktarılabilir düzende tuttum.",
           "result": "Aşama onayı sayesinde dökümler kontrol formu tamamlanmadan yapılmadı ve uygunsuzluklar raporlanarak kapatıldı. Metraj, puantaj ve irsaliye kayıtları hakediş hazırlığında yeniden derlemeye gerek kalmadan kullanıldı.",
           "lesson": "Kalite kontrolün maliyete en büyük katkısı, hatayı betondan önce yakalamak. Kayıtları ilk günden hakediş düzeninde tutmak da teknik ofisin işini yarıya indiriyor."
-        }
+        },
+        "saving_eur": 350000
       }
     ],
     "education": [
@@ -725,7 +733,7 @@
       "work_note": "Akademik çalışmalar, teknik yazılar ve proje vaka analizleri burada yayınlanacak.",
       "soon": "Yakında",
       "contact": "İletişim",
-      "contact_text": "Yeni bir proje, pozisyon veya akademik iş birliği için yazın.",
+      "contact_text": "Projeler, iş birlikleri ve teknik sorular için.",
       "download": "PDF CV'yi indir",
       "email_me": "E-posta gönder",
       "sites": "Saha haritası",
@@ -901,10 +909,11 @@
         "auto": "budget"
       },
       {
-        "value": 700,
+        "value": 0,
         "suffix": "K EUR",
-        "label": "Net savings",
-        "note": "Value engineering & clash detection"
+        "label": "Total savings",
+        "note": "Sum of project-level savings",
+        "auto": "saving"
       },
       {
         "auto": "team",
@@ -917,7 +926,7 @@
     "highlights": [
       {
         "title": "Budget and cost optimisation",
-        "text": "EUR 700,000 net savings through value engineering and cross-discipline clash detection."
+        "text": "≈EUR 6.1M in total savings across seven projects through value engineering, quantity and payment control, and clash detection."
       },
       {
         "title": "Project scale",
@@ -928,7 +937,7 @@
         "text": "Bid strategy for public and private tenders in Europe and Africa through take-off, unit-rate analysis, cash-flow and P&L scenarios."
       },
       {
-        "title": "Portfolio management",
+        "title": "Subcontractor management",
         "text": "Progress payments, contracts and progress tracking of 84 subcontractors run through ERP with zero errors."
       }
     ],
@@ -959,15 +968,15 @@
         "kpis": [
           [
             "EUR 15.5M",
-            "project budget (TRY 850M)"
+            "project budget"
           ],
           [
             "107",
-            "people managed (installation crews)"
+            "people managed"
           ],
           [
             "≈EUR 230K",
-            "savings: waiting and re-erection avoided"
+            "savings"
           ],
           [
             "1 round",
@@ -991,7 +1000,8 @@
           "approach": "I built the erection programme around the delivery sequence and tied crews' daily work orders to it. Materials were received on site and missing or damaged parts were set aside before erection, with returns and replacements started with the supplier the same day. Tolerances were measured section by section as erection progressed, and pre-handover checklists were shared with the client team in advance.",
           "result": "Because missing and damaged parts were caught before erection, crews never waited for material and nothing had to be dismantled and re-erected. Stock reconciliation stayed current on site, and handover is being run to close in a single round with the pre-handover checklists.",
           "lesson": "In racking erection most cost is lost not in material but in waiting and rework. Checking parts before erection and tolerances during it prevents both."
-        }
+        },
+        "saving_eur": 230000
       },
       {
         "org": "Metag Holding",
@@ -1023,15 +1033,15 @@
           ],
           [
             "40+",
-            "subcontractor and supplier quotes managed"
+            "subcontractor quotes managed"
           ],
           [
             "≈EUR 1.2M",
-            "savings: scope gaps closed before negotiation"
+            "savings"
           ],
           [
             "2 continents",
-            "Europe and Africa, public and private"
+            "Europe and Africa"
           ]
         ],
         "image": "",
@@ -1051,7 +1061,8 @@
           "approach": "For each tender I first extract a scope and risk list from the specification and draft contract. I take quantities from the drawings and check item-based unit rate analyses against current market rates. Subcontractor and supplier quotes are levelled into one scope table, and missing items are flagged before negotiation. The result goes into a single decision table with the estimate, cash flow and profit-and-loss scenarios.",
           "result": "Senior management sets the bid price and risk allowance on data that is levelled to one scope and tested with scenarios. Tender packages, qualification and bond documents are submitted complete and on time.",
           "lesson": "The most expensive tender mistake is not a wrong unit rate but unseen scope. Levelling quotes into one table shows where money leaks before negotiation starts."
-        }
+        },
+        "saving_eur": 1200000
       },
       {
         "org": "Folkart",
@@ -1080,19 +1091,19 @@
         "kpis": [
           [
             "EUR 374M",
-            "investment value (USD 400M)"
+            "investment value"
           ],
           [
             "93",
-            "people managed (incl. 5 engineers)"
+            "people managed"
           ],
           [
             "≈EUR 1.9M",
-            "savings: quantity and payment control"
+            "savings"
           ],
           [
             "7",
-            "blocks (A–G), ~2,000 jobs"
+            "blocks, ~2,000 jobs"
           ]
         ],
         "image": "",
@@ -1122,7 +1133,8 @@
           ]
         ],
         "budget_eur": 374000000,
-        "budget_note": "USD 400 million × 0.935 (CBRT cross rate, 17 Dec 2026)"
+        "budget_note": "USD 400 million × 0.935 (CBRT cross rate, 17 Dec 2026)",
+        "saving_eur": 1900000
       },
       {
         "org": "HFC Group",
@@ -1150,19 +1162,19 @@
         "kpis": [
           [
             "≈EUR 40M",
-            "project cost (estimate)"
+            "project cost"
           ],
           [
             "157",
-            "people managed (multinational crews)"
+            "people managed"
           ],
           [
             "≈EUR 420K",
-            "savings: less waste and over-ordering"
+            "savings"
           ],
           [
             "NZBC",
-            "with BIM + Procore + ERP"
+            "BIM + Procore + ERP"
           ]
         ],
         "image": "",
@@ -1182,7 +1194,8 @@
           "approach": "I fixed building consent and council inspection bookings into the programme as milestones. Clashes between disciplines were found in the BIM model before construction and closed through RFIs, with RFIs, documents and site records kept in one place in Procore. Order quantities in the ERP were matched to model quantities, and interface works were sequenced so crews waited less on each other.",
           "result": "Clashes were resolved before reaching site, which cut rework. With orders tied to model quantities, material waste and over-ordering fell, and budget and procurement stayed traceable in the ERP.",
           "lesson": "Matching model quantities to order quantities is the cheapest way to prevent waste on site. Treating inspection bookings as part of the programme turns waiting into planning."
-        }
+        },
+        "saving_eur": 420000
       },
       {
         "org": "Dağ Holding",
@@ -1211,19 +1224,19 @@
         "kpis": [
           [
             "EUR 126M",
-            "Tual Adalar project value (TRY 420M)"
+            "Tual Adalar project value"
           ],
           [
             "84",
-            "subcontractors managed, zero-error payments"
+            "subcontractors managed"
           ],
           [
             "EUR 700K",
-            "savings: value engineering"
+            "savings"
           ],
           [
             "555",
-            "homes, 6 blocks; 15+ projects"
+            "homes, 6 blocks"
           ]
         ],
         "image": "",
@@ -1257,7 +1270,8 @@
         ],
         "budget_eur": 125700000,
         "budget_note": "TRY 420 million sales target ÷ 3.34 (2016 average EUR/TRY)",
-        "subcontractors": 84
+        "subcontractors": 84,
+        "saving_eur": 700000
       },
       {
         "org": "Tekfen Construction",
@@ -1284,15 +1298,15 @@
         "kpis": [
           [
             "EUR 1.95B",
-            "contract value (QAR 7.6B)"
+            "contract value"
           ],
           [
             "218",
-            "people managed (plant, asphalt, earthworks)"
+            "people managed"
           ],
           [
             "≈EUR 1.3M",
-            "savings: less idle plant and rework"
+            "savings"
           ],
           [
             "34 km",
@@ -1321,7 +1335,8 @@
           ]
         ],
         "budget_eur": 1952000000,
-        "budget_note": "QAR 7.6 billion ÷ 3.64 × 0.935 (CBRT cross rate, 17 Dec 2026)"
+        "budget_note": "QAR 7.6 billion ÷ 3.64 × 0.935 (CBRT cross rate, 17 Dec 2026)",
+        "saving_eur": 1300000
       },
       {
         "org": "Kalyon İnşaat",
@@ -1349,15 +1364,15 @@
         "kpis": [
           [
             "≈EUR 650M",
-            "construction cost (estimate)"
+            "construction cost"
           ],
           [
             "18",
-            "people managed (QC team)"
+            "people managed"
           ],
           [
             "≈EUR 350K",
-            "savings: errors caught before the pour"
+            "savings"
           ],
           [
             "430,986 m²",
@@ -1390,7 +1405,8 @@
           "approach": "I set up a stage-approval routine with pre-pour checklists for formwork, rebar and concrete, and no pour went ahead without approval. In finishing works and on the towers' 27 façade systems I inspected interface details against the construction drawings. I tracked material approvals and laboratory tests, and kept quantities, timesheets and delivery notes in a format that fed straight into progress payments.",
           "result": "With stage approval, no pour went ahead before its checklist was complete, and non-conformances were reported and closed. Quantity, timesheet and delivery records were used in payment preparation without being compiled again.",
           "lesson": "Quality control saves the most money by catching errors before the concrete. Keeping records in payment-ready form from day one halves the technical office's work."
-        }
+        },
+        "saving_eur": 350000
       }
     ],
     "education": [
@@ -1586,7 +1602,7 @@
       "work_note": "Academic work, technical writing and project case studies will be published here.",
       "soon": "Coming soon",
       "contact": "Contact",
-      "contact_text": "Get in touch about a project, a role or an academic collaboration.",
+      "contact_text": "Projects, collaborations and technical questions.",
       "download": "Download PDF CV",
       "email_me": "Send an email",
       "sites": "Site map",

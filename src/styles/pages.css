@@ -267,3 +267,7 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 .prose table.wide { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent) }
 .prose table.wide.at-end { -webkit-mask-image: none; mask-image: none }
 .prose .tb-hint { margin: 0 0 6px; font: 500 12px var(--mono); color: var(--acc-ink); text-align: right }
+
+/* Sayfa altı küçük notlar (gizlilik, kullanım uyarısı) */
+.fine { font-size: 12px; line-height: 1.55; color: var(--ink-2); padding-bottom: clamp(40px, 5vw, 72px) }
+.fine::before { content: ''; display: block; max-width: 80ch; border-top: 1px solid var(--rule); margin-bottom: 14px }

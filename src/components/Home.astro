@@ -26,7 +26,9 @@ const pubs = (await getCollection('yayinlar', (p) => !p.data.draft)).sort((a, b)
 const icons = ['cost', 'portfolio', 'doc', 'users'];
 const scale = t.metrics.find((m: any) => m.auto === 'budget');
 const scaleTxt = /^(tr|de|fr|es|ru)$/.test(lang) ? String(scale.value).replace('.', ',') : String(scale.value);
-const big = [T('700K €', '€700K'), T('{n} mlr €', '€{n}B').replace('{n}', scaleTxt), T('AB + Afrika', 'EU + Africa'), '84'];
+const sav = t.metrics.find((m: any) => m.auto === 'saving');
+const savTxt = lang === 'en' || lang === 'ar' ? String(sav.value) : String(sav.value).replace('.', ',');
+const big = [T('{n}M €', '€{n}M').replace('{n}', savTxt), T('{n} mlr €', '€{n}B').replace('{n}', scaleTxt), T('AB + Afrika', 'EU + Africa'), '84'];
 const skills = t.skills.flatMap((g: any) => g.items);
 const sectors = tr
   ? ['Yüksek katlı konut', 'Otomatik depo (ASRS)', 'Altyapı', 'Endüstriyel tesis', 'Hakediş', 'Fiyat farkı', 'Nakit akışı', 'Primavera P6', 'Keşif ve metraj', 'Değer mühendisliği', 'Kalite kontrol']
@@ -87,7 +89,7 @@ const cvPdf = pdfOf(lang);
     </div>
   </section>
 
-  <Stage label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T('{n} milyar euro+ proje.', '€{n}B+ in projects.').replace('{n}', scaleTxt), T('Üç ülke, yedi rol.', 'Three countries, seven roles.'), T('700.000 euro net tasarruf.', '€700,000 in net savings.')]} />
+  <Stage label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T('{n} milyar euro+ proje.', '€{n}B+ in projects.').replace('{n}', scaleTxt), T('Üç ülke, yedi rol.', 'Three countries, seven roles.'), T('{n} milyon euro tasarruf.', '€{n}M in savings.').replace('{n}', savTxt)]} />
 
   <!-- Yaklaşım -->
   <section id={id.yak} class="band wrap anchor">
@@ -117,7 +119,7 @@ const cvPdf = pdfOf(lang);
     <div class="wrap">
       <div class="head rv">
         <div><p class="kicker">{T('Projeler', 'Projects')}</p><h2>{T('Üç ülke, yedi rol.', 'Three countries, seven roles.')}</h2></div>
-        <p>{T('Her çubuk bir rol. Eşzamanlı yürüyen işler üst üste biner; yanıp sönen noktalar halen devam edenler.', 'Each bar is a role. Concurrent roles overlap; blinking dots mark those still ongoing.')}</p>
+        <p>{T('Her çubuk bir rol; yanıp sönenler devam ediyor.', 'Each bar is a role; blinking ones are ongoing.')}</p>
       </div>
       <Gantt lang={lang} />
     </div>

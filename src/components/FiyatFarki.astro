@@ -19,11 +19,11 @@ const rows = [
 ];
 ---
 <Base lang={lang} title={T('Fiyat farkı hesaplama (Yİ-ÜFE, TÜFE) — online', 'Price escalation calculator (Turkish public works)')} description={T('Ücretsiz online fiyat farkı hesaplama: kamu yapım işlerinde F = An × B × (Pn − 1). TÜFE ve Yİ-ÜFE alt sektör endeksleri otomatik gelir, hakediş fiyat farkı anında çıkar.', 'Price escalation for Turkish public works with F = An × B × (Pn − 1): CPI and PPI sub-sector indices load automatically.')} darkTop>
-  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-202'], [T('Tür', 'Type'), T('Canlı veri', 'Live data')], [T('Veri', 'Data'), 'TCMB · TÜİK'], [T('Çalışır', 'Runs'), T('Tarayıcıda', 'In browser')], [T('Gönderim', 'Uploads'), T('Yok', 'None')], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
+  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-202'], [T('Tür', 'Type'), T('Canlı veri', 'Live data')], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a> · {T('Canlı veri', 'Live data')}</p>
     <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Fiyat farkı hesaplayıcı.', 'Price escalation calculator.')}</h1>
-    <p class="lede">{T('Kamu yapım işlerinde hakediş fiyat farkını F = An × B × (Pn − 1) ile hesaplar. TÜFE ve Yİ-ÜFE alt sektör endeksleri otomatik gelir; yalnızca hakediş tutarını, ayları ve sözleşmedeki katsayıları seçersiniz. Sonuç ön kontrol içindir; resmî hakedişte TÜİK tabloları ve sözleşme esastır.', 'Calculates the price escalation on progress payments in Turkish public works with F = An × B × (Pn − 1). CPI and PPI sub-sector indices load automatically; you only choose the payment amount, the months and the contract coefficients. The result is a preliminary check; official payments follow the TurkStat tables and the contract.')}</p>
+    <p class="lede">{T('Kamu yapım işlerinde hakediş fiyat farkı: F = An × B × (Pn − 1). Endeksler otomatik gelir.', 'Price escalation on Turkish public-works progress payments: F = An × B × (Pn − 1). Indices load automatically.')}</p>
   </header>
   </PageStage>
 
@@ -59,7 +59,6 @@ const rows = [
           <div class="wsum"><span>{T('Katsayı toplamı', 'Sum of coefficients')}</span><b id="wsum">—</b></div>
         </div>
       </fieldset>
-      <p class="note">{T('Girdileriniz bu tarayıcıda saklanır.', 'Your inputs are stored in this browser.')}</p>
       <button class="btn" type="button" id="reset">{T('Varsayılanlara dön', 'Reset to defaults')}</button>
     </form>
 
@@ -105,6 +104,7 @@ const rows = [
       </details>
     </div>
   </section>
+  <p class="fine wrap">{T('Sonuç ön kontrol içindir; resmî hakedişte TÜİK tabloları ve sözleşme esastır. Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'The result is a preliminary check; official payments follow the TurkStat tables and the contract. Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
 </Base>
 
 <style>

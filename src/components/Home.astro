@@ -46,10 +46,14 @@ const id = tr
   : { ozet: 'summary', yak: 'approach', pro: 'projects', fir: 'companies', edu: 'education', cert: 'certifications', sk: 'skills', more: 'more', ref: 'references', tools: 'tools', posts: 'posts', contact: 'contact' };
 const toc: [string, string][] = [
   [id.ozet, T('Özet', 'Summary')], [id.yak, T('Yaklaşım', 'Approach')], [id.pro, T('Projeler', 'Projects')], [id.fir, T('Firmalar', 'Companies')],
-  [id.edu, T('Eğitim', 'Education')], [id.cert, T('Sertifikalar', 'Certifications')], [id.sk, T('Yetkinlikler', 'Skills')], [tr ? 'diller' : 'languages', T('Diller', 'Languages')],
-  [id.more, T('Üyelik ve gönüllülük', 'Memberships and volunteering')], [id.ref, T('Referanslar', 'References')], [id.tools, T('Araçlar', 'Tools')], [id.posts, T('Yazılar', 'Posts')], [id.contact, T('İletişim', 'Contact')],
+  [id.edu, T('Eğitim', 'Education')], [id.cert, T('Sertifikalar ve sınavlar', 'Certifications & exams')], [id.sk, T('Yetkinlikler', 'Skills')], [tr ? 'diller' : 'languages', T('Diller', 'Languages')],
+  [id.more, T('Üyelik, gönüllülük ve ödüller', 'Memberships, volunteering & honors')], [id.ref, T('Referanslar', 'References')], [id.tools, T('Araçlar', 'Tools')], [id.posts, T('Yazılar ve yayınlar', 'Posts and publications')], [id.contact, T('İletişim', 'Contact')],
 ];
 const cvPdf = pdfOf(lang);
+// Özet başlığı: ikinci yarısı renk geçişli; kelime sınırında, karakter sayısına göre ortadan bölünür (her dilde)
+const ozW = T('Sahadan masaya inşaat mühendisi.', 'A civil engineer from site to office.').split(' ');
+const ozCut = ozW.reduce((b, _, i) => (Math.abs(ozW.slice(0, i).join(' ').length * 2 - ozW.join(' ').length) < Math.abs(ozW.slice(0, b).join(' ').length * 2 - ozW.join(' ').length) ? i : b), 1);
+const ozH = [ozW.slice(0, ozCut).join(' '), ozW.slice(ozCut).join(' ')];
 // Kahraman: ad harf harf; rakamlar en güçlüden başlayarak (tasarruf, portföy, ekip, deneyim)
 const nameWords = ['Ali', 'K.', 'Yazıcı'];
 const nameIdx = (wi: number, ci: number) => nameWords.slice(0, wi).join('').length + ci;
@@ -63,7 +67,7 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
   <section class="hero hx" data-nav-dark data-hx>
     <div class="hx-stick">
       <div class="hx-bg" aria-hidden="true"><i class="hx-a1"></i><i class="hx-a2"></i><i class="hx-a3"></i><span class="hx-grid"></span><span class="hx-spot"></span></div>
-      <canvas id="hero-cv" data-mode="center" data-phases={JSON.stringify([T('01 · zemin ve raylar', '01 · floor slab & rails'), T('02 · raf dikmeleri', '02 · rack uprights'), T('03 · kirişler ve seviyeler', '03 · beams & levels'), T('04 · stacker crane', '04 · stacker cranes'), T('05 · konveyörler', '05 · conveyors'), T('06 · devreye alma · çalışıyor', '06 · commissioning · live')])} data-stock={T('{n} palet stoklandı · {m} göz', '{n} pallets stored · {m} slots')} aria-label={T('Raflar, stacker crane ve konveyörlerle sıfırdan kurulup çalışan otomatik depo çizimi', 'Drawing of an automated warehouse assembled from scratch with racks, a stacker crane and conveyors, then running')} role="img"></canvas>
+      <canvas id="hero-cv" data-mode="center" aria-label={T('Çelik raflar, raylar, stacker crane, çatı, elektrik ve konveyörlerle sıfırdan kurulup çalışan otomatik depo çizimi', 'Drawing of an automated warehouse built from scratch, steel racks, rails, stacker cranes, roof, electrics and conveyors, then running')} role="img"></canvas>
       <div class="hx-copy">
         <p class="hx-chip"><b></b><span id="role" data-roles={JSON.stringify(t.roles)}>{t.roles[0]}</span><span class="caret"></span></p>
         <h1 class="hx-name" aria-label="Ali K. Yazıcı">
@@ -96,9 +100,23 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
   </nav>
 
   <!-- Özet ve göstergeler -->
-  <section id={id.ozet} class="wrap anchor">
-    <div class="head rv"><div><p class="kicker">{T('Özet', 'Summary')}</p><h2>{T('Sahadan masaya inşaat mühendisi.', 'A civil engineer from site to office.')}</h2></div></div>
-    <p class="summary scrub" data-scrub>{t.summary}</p>
+  <section id={id.ozet} class="ozx anchor">
+    <div class="ozx-bg" aria-hidden="true"><i></i><i></i></div>
+    <div class="wrap ozx-in">
+      <div class="ozx-side rv">
+        <p class="kicker">{T('Özet', 'Summary')}</p>
+        <h2 class="ozx-h">{ozH[0]} <em>{ozH[1]}</em></h2>
+        <div class="ozx-seal" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><defs><path id="ozx-c" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0" /></defs><circle cx="100" cy="100" r="94" /><circle cx="100" cy="100" r="58" /><text direction="ltr"><textPath href="#ozx-c" textLength="470" lengthAdjust="spacing">{[T('Saha', 'Site'), T('Teknik ofis', 'Technical office'), T('İhale', 'Tender'), T('Kalite', 'Quality')].join(' · ')} ·</textPath></text></svg>
+          <b>AKY</b>
+        </div>
+      </div>
+      <div class="ozx-body">
+        <span class="ozx-rule" aria-hidden="true"><i></i></span>
+        <p class="summary scrub ozx-p" data-scrub>{t.summary}</p>
+        <ol class="ozx-roles rv">{t.roles.map((r: string, i: number) => <li style={`--i:${i}`}><b>{String(i + 1).padStart(2, '0')}</b>{r}</li>)}</ol>
+      </div>
+    </div>
   </section>
 
   <Stage dark fly tags="TR QA NZ" label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T('{n} milyar euro+ proje.', '€{n}B+ in projects.').replace('{n}', scaleTxt), T('Üç ülke, yedi rol.', 'Three countries, seven roles.'), T('{n} milyon euro tasarruf.', '€{n}M in savings.').replace('{n}', savTxt)]} />
@@ -106,12 +124,13 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
   <!-- Yaklaşım -->
   <section id={id.yak} class="band wrap anchor">
     <div class="head rv">
-      <div><p class="kicker">{T('Ne yapıyorum', 'What I do')}</p><h2>{T('Kalite, maliyet ve zaman', 'Quality, cost and time')} <br />{T('aynı tabloda.', 'on one sheet.')}</h2></div>
+      <div><p class="kicker">{T('Yaklaşım', 'Approach')}</p><h2>{T('Kalite, maliyet ve zaman', 'Quality, cost and time')} <br />{T('aynı tabloda.', 'on one sheet.')}</h2></div>
       <p>{T('Sahada imalatı yürütürken masada bütçeyi ve programı kontrol eden bir mühendislik yaklaşımı.', 'An engineering approach that runs production on site while controlling the budget and programme at the desk.')}</p>
     </div>
-    <div class="disc rail">
+    <div class="disc apx rail" data-apx>
       {t.highlights.map((h: any, i: number) => (
-        <article class="rv" style={`--rd:${i * 0.1}s`}>
+        <article class="rv" style={`--rd:${i * 0.1}s;--k:${i}`}>
+          <span class="apx-edge" aria-hidden="true"></span>
           <span class="dn" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
           <Icon name={icons[i]} />
           <h3>{h.title}</h3>
@@ -143,7 +162,7 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
 
   <!-- Firmalar -->
   <section id={id.fir} class="band anchor" style="padding-top:0">
-    <div class="wrap"><div class="head rv"><div><p class="kicker">{T('Birlikte çalıştığım firmalar', 'Companies I have worked with')}</p><h2>{T('Yedi firma, tek disiplin.', 'Seven companies, one discipline.')}</h2></div><p>{T('Konut, endüstriyel depo, altyapı ve ihale tarafında; sahadan teknik ofise.', 'Housing, industrial warehousing, infrastructure and tendering; from site to technical office.')}</p></div></div>
+    <div class="wrap"><div class="head rv"><div><p class="kicker">{T('Firmalar', 'Companies')}</p><h2>{T('Yedi firma, tek disiplin.', 'Seven companies, one discipline.')}</h2></div><p>{T('Konut, endüstriyel depo, altyapı ve ihale tarafında; sahadan teknik ofise.', 'Housing, industrial warehousing, infrastructure and tendering; from site to technical office.')}</p></div></div>
     <Logos experience={t.experience} lang={lang} />
   </section>
 
@@ -157,7 +176,7 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
 
   <section id={id.tools} class="band wrap anchor">
     <div class="head rv">
-      <div><p class="kicker">{T('Mühendislik araçları', 'Engineering tools')}</p><h2>{T('Hesap motorları.', 'Cost engines.')}</h2></div>
+      <div><p class="kicker">{T('Araçlar', 'Tools')}</p><h2>{T('Hesap motorları.', 'Cost engines.')}</h2></div>
       <a class="more" href={href('/araclar', lang)}>{T('Tüm araçlar', 'All tools')}</a>
     </div>
     <div class="grid3 rail">

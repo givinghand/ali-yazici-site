@@ -19,14 +19,14 @@ const native: Record<string, string> = { TR: 'Türkçe', EN: 'English', ES: 'Esp
 <Edu lang={lang} />
 
 <section class="cv-sec" id={tr ? 'sertifikalar' : 'certifications'}>
-  <header class="sx-head rv"><p class="kicker">{L.certK}</p><h2>{L.cert}</h2></header>
+  <header class="sx-head rv"><h2>{L.cert}</h2></header>
   <div style="margin-top:24px"><Certs items={t.certifications} lang={lang} en={cv.en.certifications} /></div>
 </section>
 
 <Skills lang={lang} />
 
 <section class="cv-sec" id={tr ? 'diller' : 'languages'}>
-  <header class="sx-head rv"><p class="kicker">{L.langK}</p><h2>{L.langs}</h2></header>
+  <header class="sx-head rv"><h2>{L.langs}</h2></header>
   <ul class="lgx">
     {t.languages.map((l: any, i: number) => {
       const enName = (cv.en.languages as any)[i]?.name || l.name;
@@ -51,7 +51,7 @@ const native: Record<string, string> = { TR: 'Türkçe', EN: 'English', ES: 'Esp
 </section>
 
 <section class="cv-sec" id={tr ? 'diger' : 'more'}>
-  <header class="sx-head rv"><p class="kicker">{L.moreK}</p><h2>{L.more}</h2></header>
+  <header class="sx-head rv"><h2>{L.more}</h2></header>
   <div class="bento three">
     {([[L.mem, 'users', t.memberships], [L.vol, 'heart', t.volunteering], [L.hon, 'trophy', t.honors]] as [string, string, string[]][]).map(([h, ic, list], i) => (
       <article class="bento-c rv" style={`--rd:${i * 0.08}s`}>
@@ -64,6 +64,6 @@ const native: Record<string, string> = { TR: 'Türkçe', EN: 'English', ES: 'Esp
 </section>
 
 <section class="cv-sec" id={tr ? 'referanslar' : 'references'}>
-  <header class="sx-head rv"><p class="kicker">{L.refK}</p><h2>{L.refs}</h2></header>
+  <header class="sx-head rv"><h2>{L.refs}</h2></header>
   <Refs lang={lang} />
 </section>

@@ -6,6 +6,7 @@ import { flyStage } from './flystage';
 import { edu, certs } from './edu';
 import { autoReveal, subnav, filterInk, liveOut, wideTables, postImages } from './pagefx';
 import { prose, readMeter, calcFx } from './readfx';
+import { approach, tlFollow } from './homefx';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -19,6 +20,7 @@ function reveal() {
     if (!e.isIntersecting) return;
     const el = e.target as HTMLElement;
     el.classList.remove('pre');
+    if (el.classList.contains('gantt')) el.classList.add('on');
     el.querySelectorAll<HTMLElement>('[data-s]').forEach((b) => b.style.setProperty('--s', '1'));
     el.querySelectorAll<HTMLElement>('.count').forEach(count);
     io.unobserve(el);
@@ -26,6 +28,7 @@ function reveal() {
   els.forEach((el) => io.observe(el));
   // Ekrandakiler için de sayaçları başlat
   els.filter((el) => !el.classList.contains('pre')).forEach((el) => {
+    if (el.classList.contains('gantt')) el.classList.add('on');
     el.querySelectorAll<HTMLElement>('[data-s]').forEach((b) => requestAnimationFrame(() => b.style.setProperty('--s', '1')));
     el.querySelectorAll<HTMLElement>('.count').forEach(count);
     io.unobserve(el);
@@ -57,7 +60,7 @@ function typer() {
   const tick = () => {
     const r = roles[i];
     n += del ? -1 : 1;
-    el.textContent = r.slice(0, n);
+    el.textContent = r.slice(0, n) || '\u200b'; // boşken de satır yüksekliği korunur
     let wait = del ? 28 : 55;
     if (!del && n >= r.length) { del = true; wait = 2200; }
     else if (del && n <= 0) { del = false; i = (i + 1) % roles.length; wait = 300; }
@@ -182,11 +185,12 @@ function scrollStory() {
       const p = Math.min(1, Math.max(0, (vh * 0.88 - r.top) / (r.height + vh * 0.3)));
       const ws = el.querySelectorAll('.w'), n = Math.round(p * ws.length);
       ws.forEach((w, i) => w.classList.toggle('lit', i < n));
+      el.parentElement?.style.setProperty('--sp', p.toFixed(3));
     });
     tls.forEach((tl) => {
       const r = tl.getBoundingClientRect();
       tl.style.setProperty('--tlp', String(Math.min(1, Math.max(0, (vh * 0.55 - r.top) / r.height))));
-      tl.querySelectorAll<HTMLElement>('.tl-item').forEach((it) => it.classList.toggle('seen', it.getBoundingClientRect().top < vh * 0.6));
+      if (still) tl.querySelectorAll<HTMLElement>('.tl-item').forEach((it) => it.classList.toggle('seen', it.getBoundingClientRect().top < vh * 0.6)); // hareketli modda homefx.ts tlFollow yönetir
     });
     // Sahne: bölüm sabitken 0→1 ilerleme; satırlar sırayla belirir
     if (!still) stages.forEach((st) => {
@@ -310,7 +314,7 @@ function init() {
   const cv = document.getElementById('hero-cv') as HTMLCanvasElement | null;
   if (cv) cleanups.push(hero(cv));
   intro(); cursor(); autoReveal();
-  cleanups.push(stage(), flyStage(), edu(), certs(), split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple());
+  cleanups.push(stage(), flyStage(), edu(), certs(), split(), marquee(), tilt(), spotlight(), rails(), scrollFx(), ripple(), approach(), tlFollow());
   themeBtn(); langMenu(); nav(); reveal(); typer(); progress(); magnetic(); spy(); filters(); cleanups.push(extras()); scrollStory(); heroScroll(); cleanups.push(interact(), subnav(), filterInk(), liveOut(), wideTables(), postImages(), prose(), readMeter(), calcFx());
 }
 

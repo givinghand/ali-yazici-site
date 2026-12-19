@@ -24,7 +24,7 @@
       "Kalite Kontrol"
     ],
     "tagline": "Türkiye, Katar ve Yeni Zelanda'da sahadan masaya, kalite–maliyet–zaman üçgenini sıfır hata vizyonuyla yöneten inşaat mühendisi.",
-    "summary": "İTÜ mezunu inşaat mühendisi. Türkiye'nin dev projelerinden Katar'ın dinamik sahalarına ve Yeni Zelanda'nın yüksek teknik standartlarına uzanan 6 yılı aşkın deneyimle, 2 milyar euroyu aşan proje portföyünde saha yönetimi, kalite kontrol, planlama-hakediş ve ihale süreçlerinde görev aldı. Kalite–maliyet–zaman üçgenini 'sıfır hata' vizyonuyla yönetiyor. Şu anda 3G DRS'te saha operasyonları süpervizörü; University of Maryland'de inşaat yönetimi yüksek lisansına devam ediyor. LEED Green Associate.",
+    "summary": "İTÜ mezunu inşaat mühendisi. Türkiye'nin dev projelerinden Katar'ın dinamik sahalarına ve Yeni Zelanda'nın yüksek teknik standartlarına uzanan 6 yılı aşkın deneyimle, 2 milyar euroyu aşan proje portföyünde saha yönetimi, kalite kontrol, planlama-hakediş ve ihale süreçlerinde görev aldı. Kalite–maliyet–zaman üçgenini 'sıfır hata' vizyonuyla yönetiyor. Şu anda ÜÇGE DRS'te saha operasyonları süpervizörü; University of Maryland'de inşaat yönetimi yüksek lisansına devam ediyor. LEED Green Associate.",
     "metrics": [
       {
         "value": 6,
@@ -74,7 +74,7 @@
     ],
     "experience": [
       {
-        "org": "3G DRS",
+        "org": "ÜÇGE DRS",
         "place": "İstanbul, Türkiye",
         "role": "Saha Operasyonları Süpervizörü",
         "start": "2026-05",
@@ -774,7 +774,7 @@
       ],
       "enter": "Giriş",
       "scroll": "Kaydır",
-      "now_role": "3G DRS · Saha Operasyonları Süpervizörü",
+      "now_role": "ÜÇGE DRS · Saha Operasyonları Süpervizörü",
       "now_sub": "Depo raf sistemleri · Mayıs 2026'dan beri",
       "last_proj": "Son teslim: Folkart",
       "last_sub": "İzmir · Dünya Bankası standartlarında karma kullanım projesi",
@@ -900,7 +900,7 @@
       "Quality Control"
     ],
     "tagline": "Civil engineer managing the quality–cost–time triangle with a zero-defect mindset, from site to office, across Türkiye, Qatar and New Zealand.",
-    "summary": "İTÜ-educated civil engineer. 6+ years from Türkiye's mega projects to Qatar's fast-paced sites and New Zealand's high technical standards, working in site management, quality control, planning and progress payments, and tendering on a EUR 2B+ project portfolio. Manages the quality–cost–time triangle with a zero-defect vision. Currently Site Operations Supervisor at 3G DRS; pursuing an M.S. in Construction Management at the University of Maryland. LEED Green Associate.",
+    "summary": "İTÜ-educated civil engineer. 6+ years from Türkiye's mega projects to Qatar's fast-paced sites and New Zealand's high technical standards, working in site management, quality control, planning and progress payments, and tendering on a EUR 2B+ project portfolio. Manages the quality–cost–time triangle with a zero-defect vision. Currently Site Operations Supervisor at ÜÇGE DRS; pursuing an M.S. in Construction Management at the University of Maryland. LEED Green Associate.",
     "metrics": [
       {
         "value": 6,
@@ -950,7 +950,7 @@
     ],
     "experience": [
       {
-        "org": "3G DRS",
+        "org": "ÜÇGE DRS",
         "place": "İstanbul, Türkiye",
         "role": "Site Operations Supervisor",
         "start": "2026-05",
@@ -1650,7 +1650,7 @@
       ],
       "enter": "Enter",
       "scroll": "Scroll",
-      "now_role": "3G DRS · Site Operations Supervisor",
+      "now_role": "ÜÇGE DRS · Site Operations Supervisor",
       "now_sub": "Warehouse racking systems · since May 2026",
       "last_proj": "Last delivered: Folkart",
       "last_sub": "İzmir · World Bank–standard mixed-use project",

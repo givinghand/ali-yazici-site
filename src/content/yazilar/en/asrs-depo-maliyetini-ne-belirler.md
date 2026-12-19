@@ -38,4 +38,4 @@ Overheads, profit, contingencies and VAT are added last. If the scope is unclear
 
 ## Conclusion
 
-ASRS cost cannot be estimated with a single unit rate; capacity, height, scope and currency must be read together. To test the items with your own project, use the [cost engine](/en/tools/asrs-turnkey); for my experience on the site side, see the [3G DRS case file](/en/projects/3g-drs).
+ASRS cost cannot be estimated with a single unit rate; capacity, height, scope and currency must be read together. To test the items with your own project, use the [cost engine](/en/tools/asrs-turnkey); for my experience on the site side, see the [ÜÇGE DRS case file](/en/projects/ucge-drs).

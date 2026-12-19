@@ -6,6 +6,7 @@ import Base from '../layouts/Base.astro';
 import Contact from './Contact.astro';
 import ProjMedia from './ProjMedia.astro';
 import { cv, fmtMonth, months, slugify } from '../data/site';
+import { firmLogo, logoWidth } from '../data/logos';
 import { tt, loc, href, home, projRoot, type Lang } from '../i18n';
 interface Props { lang: Lang; index: number }
 const { lang, index } = Astro.props;
@@ -19,7 +20,7 @@ const root = projRoot(lang);
 const prev = list[index - 1], next = list[index + 1];
 const country = (c: string) => (cv.countries as any)[c][lang];
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
-const logo = ['svg', 'png', 'webp'].map((x) => `public/logos/${s}.${x}`).find((f) => fs.existsSync(f))?.replace('public', B);
+const lg = firmLogo(s);
 const ref = (t.references as any[]).find((r) => r.org.split(' ')[0] === e.org.split(' ')[0]);
 const dom = (t.domains as any);
 // Alan ve etiketler tek listede, tekrarsız (ör. "İhale" iki kez görünmesin)
@@ -56,7 +57,7 @@ const title = `${e.project || e.org}`;
       <p class="kicker">{L.kicker} · {String(index + 1).padStart(2, '0')}/{String(list.length).padStart(2, '0')}</p>
       <h1 class="cs-h1">{title}</h1>
       <div class="cs-meta">
-        {logo && <span class="cs-logo"><img src={logo} alt={`${e.org}`} /></span>}
+        {lg && <span class="cs-logo"><img src={lg.src} alt={`${e.org}`} style={`width:${logoWidth(lg.r, 190 * 34, 230, 52)}px;aspect-ratio:${lg.r.toFixed(3)}`} /></span>}
         <dl>
           <div><dt>{T('Firma', 'Company')}</dt><dd>{e.org}</dd></div>
           <div><dt>{T('Rol', 'Role')}</dt><dd>{e.role}</dd></div>

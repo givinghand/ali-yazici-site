@@ -167,7 +167,7 @@ function scrollStory() {
     el.textContent = '';
     words.forEach((w, i) => {
       const s = document.createElement('span');
-      s.className = 'w' + (/\d|USD|LEED|İTÜ|ITU|ÜÇGE|3G/.test(w) ? ' hot' : '');
+      s.className = 'w' + (/\d|USD|LEED|İTÜ|ITU|ÜÇGE/.test(w) ? ' hot' : '');
       s.textContent = w;
       el.append(s, i < words.length - 1 ? ' ' : '');
     });

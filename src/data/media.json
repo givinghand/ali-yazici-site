@@ -50,12 +50,12 @@
       "en": "Folkart Mona, Mavişehir — Karşıyaka, İzmir"
     }
   },
-  "3g-drs": {
+  "ucge-drs": {
     "w": 1600,
     "h": 900,
     "pos": "50% 45%",
     "rep": false,
-    "author": "3G DRS",
+    "author": "ÜÇGE DRS",
     "license": "",
     "source": "https://ucgedrs.com/",
     "alt": {
@@ -63,8 +63,8 @@
       "en": "High-bay racks and stacker cranes in the Korteks automated warehouse"
     },
     "caption": {
-      "tr": "3G DRS — Korteks otomatik depo (ASRS)",
-      "en": "3G DRS — Korteks automated warehouse (ASRS)"
+      "tr": "ÜÇGE DRS — Korteks otomatik depo (ASRS)",
+      "en": "ÜÇGE DRS — Korteks automated warehouse (ASRS)"
     }
   },
   "metag-holding": {

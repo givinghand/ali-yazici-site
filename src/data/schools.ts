@@ -12,7 +12,8 @@ export interface School {
   founded: number;
   city: { tr: string; en: string };
   place: { tr: string; en: string };   // fotoğraftaki yer
-  facts: { tr: string[]; en: string[] };
+  // Prestij göstergeleri: doğrulanmış sıralamalar (kaynak yorumda)
+  stats: { v: { tr: string; en: string }; l: { tr: string; en: string } }[];
   credit: { tr: string; en: string };
 }
 
@@ -29,10 +30,12 @@ export const SCHOOLS: School[] = [
     founded: 1773,
     city: { tr: 'İstanbul, Türkiye', en: 'Istanbul, Türkiye' },
     place: { tr: 'Taşkışla binası', en: 'Taşkışla building' },
-    facts: {
-      tr: ['1773’ten beri', 'Dünyanın en köklü teknik üniversitelerinden', 'İngilizce eğitim'],
-      en: ['Since 1773', 'One of the world’s oldest technical universities', 'English-taught program'],
-    },
+    // QS World University Rankings by Subject 2026 (itu.edu.tr haber, 26.03.2026)
+    stats: [
+      { v: { tr: '#91', en: '#91' }, l: { tr: 'Dünya · Mühendislik ve Teknoloji (QS 2026)', en: 'World · Engineering & Technology (QS 2026)' } },
+      { v: { tr: 'İlk 100', en: 'Top 100' }, l: { tr: 'Dünya · İnşaat ve Yapı Mühendisliği (QS 2026)', en: 'World · Civil & Structural Eng. (QS 2026)' } },
+      { v: { tr: '#1', en: '#1' }, l: { tr: 'Türkiye · Mühendislik (QS 2026)', en: 'Türkiye · Engineering (QS 2026)' } },
+    ],
     credit: { tr: 'A.Savin, Wikimedia Commons (FAL)', en: 'A.Savin, Wikimedia Commons (FAL)' },
   },
   {
@@ -47,10 +50,10 @@ export const SCHOOLS: School[] = [
     founded: 1958,
     city: { tr: 'Eskişehir, Türkiye', en: 'Eskişehir, Türkiye' },
     place: { tr: 'Merkez kütüphane', en: 'Central library' },
-    facts: {
-      tr: ['1958’den beri', 'Mühendisliğe işletme ve finans bakışı', 'Çalışırken tamamlandı'],
-      en: ['Since 1958', 'Business and finance lens on engineering', 'Completed while working full time'],
-    },
+    // anadolu.edu.tr "Anadolu at a glance": açıköğretimde 1 milyonu aşkın aktif öğrenci, "mega üniversite"
+    stats: [
+      { v: { tr: '1M+', en: '1M+' }, l: { tr: 'Öğrenci · dünyanın mega üniversitelerinden', en: 'Students · one of the world’s mega universities' } },
+    ],
     credit: { tr: 'Wikimedia Commons (kamu malı)', en: 'Wikimedia Commons (public domain)' },
   },
   {
@@ -64,10 +67,11 @@ export const SCHOOLS: School[] = [
     founded: 1856,
     city: { tr: 'College Park, Maryland, ABD', en: 'College Park, Maryland, USA' },
     place: { tr: 'McKeldin Mall', en: 'McKeldin Mall' },
-    facts: {
-      tr: ['1856’dan beri', 'Washington, D.C. bölgesi', 'Yüksek lisans · inşaat yönetimi'],
-      en: ['Since 1856', 'Washington, D.C. area', 'Graduate · construction management'],
-    },
+    // U.S. News & World Report 2026–27 lisansüstü mühendislik sıralaması (cee.umd.edu haber)
+    stats: [
+      { v: { tr: '#18', en: '#18' }, l: { tr: 'ABD · Mühendislik okulları (U.S. News)', en: 'USA · Engineering schools (U.S. News)' } },
+      { v: { tr: 'İlk 10', en: 'Top 10' }, l: { tr: 'ABD devlet üniversiteleri · 8 yıldır', en: 'US public universities · 8 years running' } },
+    ],
     credit: { tr: 'Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)', en: 'Radhika Kshirsagar, Wikimedia Commons (CC BY-SA 4.0)' },
   },
 ];

@@ -2,72 +2,64 @@
    Bileşenler: Edu.astro, Skills.astro, Refs.astro · betik: scripts/edu.ts */
 
 /* ── Eğitim ─────────────────────────────────────────────── */
-.edx-sub { max-width: 60ch; margin: -8px 0 clamp(24px, 3vw, 40px); color: var(--ink-2); font-size: clamp(16px, 1.4vw, 19px); line-height: 1.55 }
 .edx { position: relative; --p: 0 }
-.edx-track { display: grid; gap: 22px }
-.edx-p { position: relative; isolation: isolate; overflow: hidden; border-radius: 30px; min-height: 560px; color: #fff; background: var(--c1); box-shadow: 0 40px 80px -50px color-mix(in srgb, var(--c1) 80%, #000); --d: 0; --mx: 0; --my: 0 }
-.edx-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden }
-.edx-bg img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.18) translate3d(calc(var(--d) * -7% + var(--mx) * -2%), calc(var(--my) * -2%), 0); transition: transform 1.6s var(--ease); filter: saturate(1.05) contrast(1.04) }
-.edx-p.in .edx-bg img { transform: scale(1.06) translate3d(calc(var(--d) * -7% + var(--mx) * -2%), calc(var(--my) * -2%), 0) }
-.edx.pin .edx-bg img { transition: transform .25s linear }
-.edx-p::before { content: ''; position: absolute; inset: 0; z-index: -1; background:
-  linear-gradient(100deg, color-mix(in srgb, var(--c1) 96%, #000) 0%, color-mix(in srgb, var(--c1) 82%, transparent) 42%, color-mix(in srgb, var(--c1) 18%, transparent) 75%, transparent),
-  linear-gradient(0deg, rgba(0, 0, 0, .55), transparent 45%) }
-.edx-p::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(60% 70% at calc(30% + var(--mx) * 30%) calc(40% + var(--my) * 30%), color-mix(in srgb, var(--c2) 26%, transparent), transparent 70%); mix-blend-mode: screen; opacity: .7 }
-.edx-no { position: absolute; right: clamp(18px, 3vw, 44px); top: -0.12em; font: 800 clamp(120px, 20vw, 300px)/1 var(--display); font-stretch: 125%; color: transparent; -webkit-text-stroke: 1.2px rgba(255, 255, 255, .28); letter-spacing: -.04em; pointer-events: none; transform: translateX(calc(var(--d) * 30%)); transition: transform .25s linear }
-.edx-in { position: relative; height: 100%; min-height: inherit; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(24px, 4vw, 64px); padding: clamp(28px, 5vw, 72px) }
+.edx-track { display: grid; gap: 18px }
+.edx-p { position: relative; isolation: isolate; overflow: hidden; border-radius: 28px; color: var(--ink); background:
+  radial-gradient(90% 120% at 0% 0%, color-mix(in srgb, var(--c1) 10%, transparent), transparent 60%),
+  var(--paper-2); border: 1px solid var(--rule); --d: 0; --mx: 0; --my: 0; --cx: light-dark(var(--c1), var(--c2)) }
+.edx-p::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 5px; background: linear-gradient(180deg, var(--c1), color-mix(in srgb, var(--c2) 80%, var(--c1))) }
+.edx-p::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(40% 60% at calc(25% + var(--mx) * 30%) calc(45% + var(--my) * 30%), color-mix(in srgb, var(--c1) 9%, transparent), transparent 70%) }
+.edx-wm { position: absolute; z-index: -1; right: -6%; top: 50%; width: min(52%, 520px); aspect-ratio: 1; object-fit: contain; opacity: .07; transform: translateY(-50%) rotate(calc(var(--d) * 25deg - 8deg)); filter: grayscale(1); pointer-events: none; transition: transform .25s linear }
+:root[data-theme=dark] .edx-wm { filter: grayscale(1) invert(1); opacity: .1 }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .edx-wm { filter: grayscale(1) invert(1); opacity: .1 } }
+.edx-in { position: relative; height: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(24px, 4vw, 60px); padding: clamp(28px, 4.5vw, 64px) clamp(28px, 4.5vw, 64px) clamp(28px, 4.5vw, 64px) calc(clamp(28px, 4.5vw, 64px) + 5px) }
 
-/* Madalyon: beyaz disk, resmî amblem, çevresinde dönen yazı ve yörüngedeki nokta */
-.edx-med { position: relative; width: clamp(180px, 19vw, 260px); aspect-ratio: 1; display: grid; place-items: center; transform: perspective(800px) rotateY(calc(var(--d) * -50deg + var(--mx) * 16deg)) rotateX(calc(var(--my) * -16deg)); transition: transform .5s var(--ease) }
-.edx-orbit { position: absolute; inset: 0; width: 100%; height: 100%; animation: edx-rot 28s linear infinite; overflow: visible }
-.edx-orbit text { font: 600 9.5px var(--mono); letter-spacing: .08em; fill: rgba(255, 255, 255, .85) }
-.edx-disc { position: relative; width: 70%; aspect-ratio: 1; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 0 0 6px rgba(255, 255, 255, .14), 0 0 0 14px rgba(255, 255, 255, .06), 0 30px 60px -20px rgba(0, 0, 0, .6); transition: transform 1.3s cubic-bezier(.2, 1.4, .3, 1), opacity .6s }
+/* Madalyon: resmî amblem, çevresinde yavaş dönen künye */
+.edx-med { position: relative; width: clamp(168px, 16vw, 220px); aspect-ratio: 1; display: grid; place-items: center; transform: perspective(800px) rotateY(calc(var(--d) * -40deg + var(--mx) * 14deg)) rotateX(calc(var(--my) * -14deg)); transition: transform .5s var(--ease) }
+.edx-orbit { position: absolute; inset: 0; width: 100%; height: 100%; animation: edx-rot 40s linear infinite; overflow: visible }
+.edx-orbit text { font: 600 9.5px var(--mono); letter-spacing: .08em; fill: color-mix(in srgb, var(--c1) 55%, var(--ink-2)) }
+.edx-disc { position: relative; width: 72%; aspect-ratio: 1; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 0 0 1px var(--rule), 0 0 0 8px color-mix(in srgb, var(--c1) 7%, transparent), 0 24px 44px -24px color-mix(in srgb, var(--c1) 70%, #000); transition: transform 1.3s cubic-bezier(.2, 1.4, .3, 1), opacity .6s }
 .js .edx-p:not(.in) .edx-disc { transform: scale(.6) rotate(-120deg); opacity: 0 }
-.edx-disc::after { content: ''; position: absolute; inset: 0; border-radius: 50%; background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, .9) 48%, transparent 60%); background-size: 260% 100%; background-position: 120% 0; mix-blend-mode: soft-light; animation: edx-shine 5s ease-in-out 1.4s infinite }
 .edx-disc img { width: 72%; height: 72%; object-fit: contain }
-.edx-p.in .edx-disc { transform: none; opacity: 1 }
-.edx-dot { position: absolute; inset: 0; animation: edx-rot 7s linear infinite reverse }
-.edx-dot::before { content: ''; position: absolute; left: 50%; top: 2%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--c2); box-shadow: 0 0 0 4px color-mix(in srgb, var(--c2) 30%, transparent), 0 0 24px var(--c2) }
 @keyframes edx-rot { to { transform: rotate(360deg) } }
-@keyframes edx-shine { 0%, 60% { background-position: 120% 0 } 100% { background-position: -40% 0 } }
 
-.edx-txt { max-width: 640px; transform: translateX(calc(var(--d) * 5%)); transition: transform .25s linear }
-.js .edx-p:not(.in) .edx-txt > * { opacity: 0; transform: translateY(18px); transition: opacity .8s var(--ease), transform .8s var(--ease) }
-.edx-p.in .edx-txt > * { opacity: 1; transform: none }
-.edx-p.in .edx-txt > :nth-child(2) { transition-delay: .1s } .edx-p.in .edx-txt > :nth-child(3) { transition-delay: .18s }
-.edx-p.in .edx-txt > :nth-child(4) { transition-delay: .24s } .edx-p.in .edx-txt > :nth-child(5) { transition-delay: .3s }
-.edx-when { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; font: 500 14px var(--mono); color: rgba(255, 255, 255, .8); letter-spacing: .04em }
-.edx-st { font: 700 11.5px var(--mono); letter-spacing: .1em; text-transform: uppercase; padding: 6px 11px; border-radius: 999px; background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .3); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px) }
-.edx-st.live { background: var(--c2); color: #111; border-color: transparent; position: relative; padding-left: 24px }
-.edx-st.live::before { content: ''; position: absolute; left: 10px; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; border-radius: 50%; background: #111; animation: edx-blink 1.4s ease-in-out infinite }
+.edx-txt { max-width: 680px; transform: translateX(calc(var(--d) * 5%)); transition: transform .25s linear }
+.edx-txt > * { transition: opacity .8s var(--ease), transform .8s var(--ease) }
+.js .edx-p:not(.in) .edx-txt > * { opacity: 0; transform: translateY(18px) }
+.edx-p.in .edx-txt > :nth-child(2) { transition-delay: .1s } .edx-p.in .edx-txt > :nth-child(3) { transition-delay: .18s } .edx-p.in .edx-txt > :nth-child(4) { transition-delay: .26s }
+.edx-when { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; font: 500 13.5px var(--mono); color: var(--ink-2); letter-spacing: .03em }
+.edx-st { font: 700 11px var(--mono); letter-spacing: .1em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-2) }
+.edx-st.live { position: relative; padding-left: 22px; border-color: color-mix(in srgb, var(--c1) 40%, transparent); color: var(--cx); background: color-mix(in srgb, var(--c1) 8%, transparent) }
+.edx-st.live::before { content: ''; position: absolute; left: 9px; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; border-radius: 50%; background: currentColor; animation: edx-blink 1.4s ease-in-out infinite }
 @keyframes edx-blink { 50% { opacity: .2 } }
-.edx-p h3 { margin: 14px 0 0; font: 800 clamp(30px, 3.6vw, 54px)/1.02 var(--display); font-stretch: 115%; letter-spacing: -.02em; text-wrap: balance; color: #fff }
-.edx-school { margin-top: 14px; font: 600 clamp(17px, 1.5vw, 21px)/1.3 var(--body) }
-.edx-city { margin-top: 2px; color: rgba(255, 255, 255, .75); font-size: 15px }
-.edx-facts { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 22px 0 0 }
-.edx-facts li { font: 500 13px var(--mono); padding: 8px 13px; border-radius: 999px; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .22); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px) }
+.edx-p h3 { margin: 12px 0 0; font: 800 clamp(26px, 2.8vw, 42px)/1.05 var(--display); font-stretch: 112%; letter-spacing: -.02em; text-wrap: balance }
+.edx-school { margin-top: 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; font: 600 clamp(16px, 1.4vw, 19px)/1.3 var(--body) }
+.edx-est { font: 600 11.5px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2) }
+.edx-stats { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 22px 0 0 }
+.edx-stats li { display: grid; align-content: start; gap: 2px; flex: 1 1 0; min-width: 140px; max-width: 220px; padding: 12px 16px 13px; border-radius: 14px; background: var(--paper); border: 1px solid var(--rule); border-top: 2px solid var(--cx); transition: transform .35s var(--ease), border-color .3s }
+.edx-stats li:hover { transform: translateY(-3px) }
+.edx-stats b { font: 800 26px/1.05 var(--display); font-stretch: 110%; color: var(--cx) }
+.edx-stats span { font: 500 12px/1.35 var(--body); color: var(--ink-2) }
 
-.edx-ring { position: relative; width: clamp(104px, 9vw, 132px); aspect-ratio: 1; align-self: end; margin-bottom: 8px; z-index: 1 }
+.edx-ring { position: relative; width: clamp(96px, 8vw, 118px); aspect-ratio: 1; align-self: end; margin-bottom: 4px }
 .edx-ring svg { width: 100%; height: 100%; transform: rotate(-90deg) }
-.edx-ring circle { fill: rgba(0, 0, 0, .18); stroke: rgba(255, 255, 255, .2); stroke-width: 7 }
-.edx-ring .fg { fill: none; stroke: var(--c2); stroke-linecap: round; stroke-dasharray: var(--c); stroke-dashoffset: var(--o); transition: stroke-dashoffset 2.2s var(--ease) .4s; filter: drop-shadow(0 0 8px color-mix(in srgb, var(--c2) 60%, transparent)) }
+.edx-ring circle { fill: none; stroke: var(--rule); stroke-width: 6 }
+.edx-ring .fg { stroke: var(--cx); stroke-linecap: round; stroke-dasharray: var(--c); stroke-dashoffset: var(--o); transition: stroke-dashoffset 2.2s var(--ease) .4s }
 .js .edx-p:not(.in) .edx-ring .fg { stroke-dashoffset: var(--c) }
-.edx-ring > span { position: absolute; inset: 0; display: grid; place-items: center; font: 800 30px/1 var(--display) }
-.edx-ring small { font-size: 15px; margin-left: 1px }
-.edx-ring > span:has(small) { display: flex; align-items: center; justify-content: center }
-.edx-tick { width: 44%; height: 44%; transform: none !important; fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 40; stroke-dashoffset: 0; transition: stroke-dashoffset .9s var(--ease) 1.6s }
+.edx-ring > span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 800 26px/1 var(--display) }
+.edx-ring small { font-size: 13px; margin-left: 1px }
+.edx-tick { width: 42%; height: 42%; transform: none !important; fill: none; stroke: var(--cx); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 40; stroke-dashoffset: 0; transition: stroke-dashoffset .9s var(--ease) 1.6s }
 .js .edx-p:not(.in) .edx-tick { stroke-dashoffset: 40 }
-.edx-cr { position: absolute; left: clamp(28px, 5vw, 72px); bottom: 14px; font: 500 10.5px var(--mono); color: rgba(255, 255, 255, .55); letter-spacing: .03em }
 
 /* Alt bant: yıllar çizgisi */
 .edx-hud { display: none }
 
 /* Sabitlenen yatay sahne (geniş ekran) */
-.edx.pin { height: calc(var(--n) * 85vh + 30vh); width: 100vw; margin-inline: calc(50% - 50vw) }
-.edx.pin .edx-stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-rows: minmax(0, 1fr) auto; grid-template-columns: minmax(0, 1fr); padding: 140px 0 22px }
-.edx.pin .edx-track { display: flex; gap: 28px; padding-inline: var(--gut); height: 100%; will-change: transform; width: max-content }
-.edx.pin .edx-p { flex: 0 0 min(82vw, 1240px); min-height: 0; height: 100%; transform: scale(calc(1 - min(1, max(var(--d), calc(var(--d) * -1))) * .07)); transform-origin: center; transition: transform .25s linear, filter .4s }
-.edx.pin .edx-p:not(.act) { filter: saturate(.6) brightness(.8) }
+.edx.pin { height: calc(var(--n) * 80vh + 30vh); width: 100vw; margin-inline: calc(50% - 50vw) }
+.edx.pin .edx-stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-rows: minmax(0, 1fr) auto; grid-template-columns: minmax(0, 1fr); align-items: center; padding: 140px 0 22px }
+.edx.pin .edx-track { display: flex; align-items: center; gap: 24px; padding-inline: var(--gut); will-change: transform; width: max-content }
+.edx.pin .edx-p { flex: 0 0 min(78vw, 1160px); min-height: min(440px, 100%); transform: scale(calc(1 - min(1, max(var(--d), calc(var(--d) * -1))) * .06)); transition: transform .25s linear, opacity .4s; opacity: calc(1 - min(1, max(var(--d), calc(var(--d) * -1))) * .45) }
+.edx.pin .edx-in { min-height: inherit }
 .edx.pin .edx-hud { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 28px; padding: 12px var(--gut) 26px; font: 600 13px var(--mono); color: var(--ink-2) }
 .edx-line { position: relative; height: 2px; background: var(--rule) }
 .edx-fill { position: absolute; inset: 0 auto 0 0; width: var(--fill, 0%); background: linear-gradient(90deg, var(--acc), var(--num)) }
@@ -84,19 +76,18 @@
 @keyframes edx-nudge { 50% { transform: translateX(6px) } }
 
 @media (max-width: 899px), (max-height: 559px) {
-  .edx-p { min-height: 0; border-radius: 24px }
-  .edx-in { grid-template-columns: 1fr; justify-items: start; gap: 22px; padding: 28px 24px 46px }
-  .edx-med { width: 150px }
-  .edx-orbit text { font-size: 12.5px }
-  .edx-ring { position: absolute; right: 22px; top: 28px; width: 86px; margin: 0 }
-  .edx-ring > span { font-size: 22px }
-  .edx-p::before { background: linear-gradient(180deg, color-mix(in srgb, var(--c1) 55%, transparent) 0%, color-mix(in srgb, var(--c1) 88%, #000) 45%, color-mix(in srgb, var(--c1) 97%, #000)) }
-  .edx-no { font-size: 140px; bottom: auto; top: 150px; right: 18px }
-  .edx-cr { left: 24px; right: 24px }
+  .edx-p { border-radius: 22px }
+  .edx-in { grid-template-columns: 1fr; justify-items: start; gap: 20px; padding: 26px 22px 28px 27px }
+  .edx-med { width: 132px }
+  .edx-orbit text { font-size: 12px }
+  .edx-ring { position: absolute; right: 20px; top: 26px; width: 78px; margin: 0 }
+  .edx-ring > span { font-size: 20px }
+  .edx-wm { width: 80%; right: -30%; top: 30% }
+  .edx-stats li { min-width: 0; flex: 1 1 140px }
+  .edx-stats b { font-size: 22px }
 }
 @media (prefers-reduced-motion: reduce) {
-  .edx-orbit, .edx-dot, .edx-disc::after, .edx-now::after, .edx-hint .ar, .edx-st.live::before { animation: none }
-  .edx-disc, .edx-txt > * { opacity: 1; transform: none }
+  .edx-orbit, .edx-now::after, .edx-hint .ar, .edx-st.live::before { animation: none }
 }
 
 /* ── Yetkinlikler ───────────────────────────────────────── */
@@ -127,11 +118,14 @@
 .skx-apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 12px; list-style: none; padding: 0; margin: 0 }
 .skx-apps li { display: grid; justify-items: center; gap: 10px; padding: 16px 8px 14px; border-radius: 16px; background: var(--paper); border: 1px solid var(--rule); text-align: center; transition: opacity .6s var(--ease), transform .6s var(--ease), border-color .3s, box-shadow .4s; transition-delay: calc(var(--k) * .04s + .2s); perspective: 500px }
 .js .skx-c.pre .skx-apps li { opacity: 0; transform: translateY(16px) }
-.skx-tile { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: linear-gradient(150deg, color-mix(in srgb, var(--bg) 80%, #fff), var(--bg) 55%, color-mix(in srgb, var(--bg) 80%, #000)); color: var(--fg); font: 800 17px/1 var(--display); letter-spacing: -.01em; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 10px 20px -10px var(--bg); transition: transform .6s cubic-bezier(.2, 1.4, .3, 1) }
+.skx-tile { position: relative; width: 56px; height: 56px; border-radius: 17px; display: grid; place-items: center; overflow: hidden; background: linear-gradient(160deg, color-mix(in srgb, var(--bg) 16%, var(--paper)), color-mix(in srgb, var(--bg) 8%, var(--paper))); border: 1px solid color-mix(in srgb, var(--bg) 22%, transparent); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 8px 18px -14px var(--bg); transition: transform .6s cubic-bezier(.2, 1.4, .3, 1), background .4s, box-shadow .4s }
+.skx-tile svg { width: 26px; height: 26px; fill: light-dark(var(--bg), color-mix(in srgb, var(--bg) 62%, #fff)); transition: fill .4s, transform .6s var(--ease) }
+.skx-tile i { font: 800 16px var(--display); font-style: normal; color: var(--bg) }
+.skx-apps li:hover .skx-tile { background: var(--bg); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 14px 26px -12px var(--bg) }
+.skx-apps li:hover .skx-tile svg { fill: #fff; transform: scale(1.08) }
 .js .skx-c.pre .skx-tile { transform: rotateY(90deg) }
 .skx-apps b { font: 600 12.5px/1.25 var(--body); color: var(--ink-2) }
 .skx-apps li:hover { transition-delay: 0s; transform: translateY(-4px); border-color: color-mix(in srgb, var(--bg) 60%, var(--rule)); box-shadow: 0 16px 30px -22px var(--bg) }
-.skx-apps li:hover .skx-tile { transform: rotate(-8deg) scale(1.08) }
 .skx-apps li:hover b { color: var(--ink) }
 @media (max-width: 960px) { .skx-c.wide { grid-template-columns: 1fr } .skx-c.wide .skx-h { margin-bottom: 8px } }
 @media (max-width: 640px) {
@@ -139,7 +133,7 @@
   .skx-b li { font-size: 13px; padding: 6px 11px 6px 10px }
   .skx-apps { grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px }
   .skx-apps li { padding: 12px 4px 10px }
-  .skx-tile { width: 44px; height: 44px; font-size: 15px; border-radius: 12px }
+  .skx-tile { width: 48px; height: 48px; border-radius: 14px } .skx-tile svg { width: 22px; height: 22px }
 }
 
 /* ── Referanslar ────────────────────────────────────────── */
@@ -175,12 +169,15 @@
 .rfx-a { justify-self: start; margin-top: 12px; display: inline-flex; gap: 8px; align-items: center; padding: 9px 16px; border-radius: 999px; background: #fff; color: #0e2c4a; font-size: 14px; font-weight: 700; text-decoration: none; transition: background .3s, color .3s, gap .3s }
 .rfx-a:hover { background: var(--acc-bp); gap: 12px }
 @media (max-width: 960px) {
-  .rfx { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(84%, 360px); overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(var(--gut) * -1); padding: 4px var(--gut) 16px; scroll-padding-inline: var(--gut); scrollbar-width: none }
-  .rfx::-webkit-scrollbar { display: none }
-  .rfx-c { scroll-snap-align: start; min-height: 520px }
+  .rfx { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .rfx-c { min-height: 500px }
+}
+@media (max-width: 640px) {
+  .rfx { grid-template-columns: 1fr; gap: 14px }
+  .rfx-c { min-height: 440px }
 }
 @media (prefers-reduced-motion: reduce) { .rfx-c::before, .rfx-av i { animation: none } }
 
 /* Sağdan sola dillerde yatay sahne yönü korunur, panel içi metin sağdan sola akar */
 [dir=rtl] .edx { direction: ltr }
-[dir=rtl] .edx-in, [dir=rtl] .edx-cr { direction: rtl }
+[dir=rtl] .edx-in { direction: rtl }

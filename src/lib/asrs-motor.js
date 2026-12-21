@@ -346,10 +346,11 @@ export function etkiHaritasi() {
     if (satirDolu) for (const r of KALEMLER) for (const x of r.x || []) if (x[4] !== 'sel' && !['n', 'vay', 'm', 'kisi', 'verim'].includes(x[0])) S0.satir[r.k].x[x[0]] = 10;
     return S0;
   };
-  const imza = (R) => ({ satir: Object.fromEntries(R.satirlar.filter((r) => !r.r.oran).map((r) => [r.kod, `${r.miktar}|${r.cf}|${r.tutar}`])), tur: R.turetilen });
-  const fark = (a, b) => ({ satir: Object.keys(a.satir).filter((k) => a.satir[k] !== b.satir[k]), tur: ETKI_TURETILEN.map((t) => t[0]).filter((k) => a.tur[k] !== b.tur[k]) });
+  // Satır imzası: miktar, çarpan (vardiya × bölge) ve tutar ayrı tutulur; fark türü q (miktar), c (çarpan), t (yalnız tutar: fiyat, kur ya da oran tabanı)
+  const imza = (R) => ({ satir: Object.fromEntries(R.satirlar.map((r) => [r.kod, [r.r.oran ? null : r.miktar, `${r.cf}|${r.bolge}`, r.tutar]])), tur: R.turetilen });
+  const fark = (a, b) => ({ satir: Object.keys(a.satir).map((k) => { const x = a.satir[k], y = b.satir[k]; const t = (x[0] !== y[0] ? 'q' : '') + (x[1] !== y[1] ? 'c' : ''); return [k, t || (x[2] !== y[2] ? 't' : '')]; }).filter(([, t]) => t), tur: ETKI_TURETILEN.map((t) => t[0]).filter((k) => a.tur[k] !== b.tur[k]) });
   const out = {};
-  const ekle = (k, f) => { const o = (out[k] ||= { satir: new Set(), tur: new Set() }); f.satir.forEach((x) => o.satir.add(x)); f.tur.forEach((x) => o.tur.add(x)); };
+  const ekle = (k, f) => { const o = (out[k] ||= { satir: new Map(), tur: new Set() }); f.satir.forEach(([x, t]) => { const m = new Set([...(o.satir.get(x) || ''), ...t]); if (m.has('q') || m.has('c')) m.delete('t'); o.satir.set(x, [...m].sort().join('')); }); f.tur.forEach((x) => o.tur.add(x)); };
   for (const dolu of [false, true]) {
     const S0 = taban(dolu);
     const kopya = () => JSON.parse(JSON.stringify(S0));
@@ -366,7 +367,7 @@ export function etkiHaritasi() {
     }
     { const S = kopya(); S.kur.eurTl = 60; S.kur.usdTl = 50; ekle('kur', fark(ref, imza(hesapla(S)))); }
   }
-  return Object.fromEntries(Object.entries(out).map(([k, v]) => [k, { satir: KALEMLER.map((r) => r.k).filter((x) => v.satir.has(x)), tur: ETKI_TURETILEN.map((t) => t[0]).filter((x) => v.tur.has(x)) }]));
+  return Object.fromEntries(Object.entries(out).map(([k, v]) => [k, { satir: KALEMLER.map((r) => r.k).filter((x) => v.satir.has(x)), tip: Object.fromEntries([...v.satir]), tur: ETKI_TURETILEN.map((t) => t[0]).filter((x) => v.tur.has(x)) }]));
 }
 
 // ------------------------------------------------------------------ Durum

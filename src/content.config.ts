@@ -8,7 +8,7 @@ const yazilar = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    answer: z.string().optional(), // "Kısa cevap": yazının başında 2–3 cümlelik doğrudan cevap (arama ve yapay zeka alıntıları için)
+    answer: z.string().optional(), // "Kısa cevap": yazının başında 2–3 cümlelik doğrudan cevap (arama sonuçlarındaki alıntılar için)
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     tags: z.array(z.string()).default([]),

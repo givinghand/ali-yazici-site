@@ -8,7 +8,7 @@ m = json.load(sys.stdin)
 w = PdfWriter(clone_from=PdfReader(path))
 w.add_metadata({
     '/Title': m['title'],
-    '/Author': 'Ali K. Yazıcı',
+    '/Author': 'Ali Kasım Yazıcı',
     '/Subject': m['subject'],
     '/Keywords': m['keywords'],
     '/Creator': 'Ali K. Yazıcı',

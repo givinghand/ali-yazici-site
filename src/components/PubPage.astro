@@ -6,7 +6,7 @@ import Base from '../layouts/Base.astro';
 import { render } from 'astro:content';
 import Listen from './Listen.astro';
 import { readMins } from '../data/site';
-import { fmtDate, EMAIL, PUBLIC_SITE } from '../data/site';
+import { fmtDate, EMAIL, PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang; pub: any }
 const { lang = 'tr', pub } = Astro.props;
@@ -20,7 +20,7 @@ const slug = pub.id.replace(/^en\//, '');
 const url = PUBLIC_SITE + (tr ? `/yayinlar/${slug}/` : `/en/publications/${slug}/`);
 const status = d.wip ? T('Çalışma aşamasında', 'Work in progress') : '';
 const cite = `${d.authors.join(', ')} (${year}). ${d.title}. ${d.venue}${d.series ? `, ${d.series}` : ''}${d.version ? `, ${T('sürüm', 'version')} ${d.version}` : ''}.${d.wip ? ` [${status}]` : ''} ${d.doi ? `https://doi.org/${d.doi}` : url}`;
-const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: d.date.toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.keywords.join(', '), author: d.authors.map((name: string) => ({ '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url };
+const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: d.date.toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.keywords.join(', '), author: d.authors.map((name: string) => (/Yazıcı/.test(name) ? { '@type': 'Person', '@id': PERSON_ID, name, url: PUBLIC_SITE + '/' } : { '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url };
 ---
 <Base lang={lang} title={d.title} description={d.abstract.slice(0, 155)} type="article" bodyClass="paper">
   <div class="prog" aria-hidden="true"></div>

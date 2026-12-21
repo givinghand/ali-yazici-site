@@ -13,7 +13,8 @@ import '../styles/listen.css';
 import '../styles/profile.css';
 import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
 import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
-import { cv, EMAIL, LINKEDIN, PUBLIC_SITE, PERSON_ID } from '../data/site';
+import { cv, EMAIL, LINKEDIN, PUBLIC_SITE, PERSON_ID, SAME_AS } from '../data/site';
+import { NAME, FULL_NAME, NAME_VARIANTS, NAME_PARTS } from '../data/person';
 import { alternates, home, cvPdf, langInfo, LANGS, tt, isX, type Lang } from '../i18n';
 
 interface Props { title?: string; description?: string; lang?: Lang; image?: string; type?: string; darkTop?: boolean; alt?: string; bodyClass?: string }
@@ -24,8 +25,8 @@ const T = tt(lang);
 const info = langInfo(lang);
 // Uzun başlıklarda isim eki arama sonucunda kesildiği için eklenmez; açıklama ~155 karaktere sözcük sınırında kısaltılır
 // Ana sayfa başlığı uzmanlık alanlarını da taşır (aramada yalnız isim değil, konu da eşleşsin)
-const homeTitle = lang === 'tr' ? 'Ali K. Yazıcı — İnşaat Mühendisi | Maliyet ve Şantiye Yönetimi' : `Ali K. Yazıcı — ${t.title} | ${T('', 'Construction Cost & Site Management')}`;
-const fullTitle = title ? (title.length > 44 ? title : `${title} — Ali K. Yazıcı`) : homeTitle;
+// Ana sayfa başlığında tam ad (Ali Kasım Yazıcı) geçer; kısa ad (Ali K. Yazıcı) sayfa metninde ve diğer başlıklarda kullanılır
+const homeTitle = lang === 'tr' ? `${FULL_NAME} — İnşaat Mühendisi | Maliyet ve Şantiye Yönetimi` : `${FULL_NAME} — ${t.title} | ${T('', 'Construction Cost & Site Management')}`;
 const clip = (s: string, n = 155) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[\s,;:–—-]+$/, '') + '…');
 const desc = clip(description || t.tagline);
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -37,6 +38,10 @@ const path = Astro.url.pathname.slice(import.meta.env.BASE_URL.replace(/\/$/, ''
 // Menü: her dilde aynı yapı. Yeni dillerde araç, yazı ve yayınlar İngilizce sürüme gider.
 const hm = home(lang);
 const isHome = path === '/' || LANGS.some((x) => path === home(x.code).replace(/\/$/, ''));
+// Kişiyi anlatan sayfalar (ana sayfa ve Hakkımda): ProfilePage şeması bunlara verilir
+const isProfile = isHome || path === '/hakkimda' || LANGS.some((x) => path === home(x.code).replace(/\/$/, '') + '/about');
+// Hakkımda sayfasının başlık eki tam addır ("Hakkımda — Ali Kasım Yazıcı")
+const fullTitle = title ? (title.length > 44 ? title : `${title} — ${isProfile && !isHome ? FULL_NAME : NAME}`) : homeTitle;
 const links = lang === 'tr'
   ? [['/#ozet', 'Profil', '/'], ['/araclar', 'Araçlar', '/araclar'], ['/rehber', 'Rehber', '/rehber'], ['/yazilar', 'Yazılar', '/yazilar'], ['/yayinlar', 'Yayınlar', '/yayinlar']]
   : [[`${hm}#summary`, T('', 'Profile'), hm], ['/en/tools', T('', 'Tools'), '/en/tools'], ['/en/guide', T('', 'Guide'), '/en/guide'], ['/en/posts', T('', 'Posts'), '/en/posts'], ['/en/publications', T('', 'Publications'), '/en/publications']];
@@ -71,7 +76,7 @@ p=g&&(n.indexOf(g)>=0||b==='en'||!b)?g:(b||'en')}
 var to=A[p]||(p!=='tr'&&A.en)||null;if(to&&to!==A[d.lang])location.replace(to)}catch(e){}})();</script>
   <title>{fullTitle}</title>
   <meta name="description" content={desc} />
-  <meta name="author" content="Ali K. Yazıcı" />
+  <meta name="author" content={FULL_NAME} />
   <meta name="theme-color" content="#0e2c4a" />
   <link rel="canonical" href={canonical} />
   {LANGS.filter((x) => alts[x.code]).map((x) => <link rel="alternate" hreflang={x.code} href={absPage(alts[x.code]!)} />)}
@@ -101,11 +106,11 @@ var to=A[p]||(p!=='tr'&&A.en)||null;if(to&&to!==A[d.lang])location.replace(to)}c
   <link rel="preload" href={archivoUrl} as="font" type="font/woff2" crossorigin />
   <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
   <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': [
-    { '@type': 'WebSite', '@id': PUBLIC_SITE + '/#website', url: PUBLIC_SITE + '/', name: 'Ali K. Yazıcı', inLanguage: LANGS.map((x) => x.locale), publisher: { '@id': PERSON_ID }, author: { '@id': PERSON_ID } },
-    { '@type': 'Person', '@id': PERSON_ID, name: 'Ali K. Yazıcı', alternateName: 'Ali Yazıcı', jobTitle: t.title, description: t.tagline, url: PUBLIC_SITE + '/', image: PUBLIC_SITE + '/og.png',
+    { '@type': 'WebSite', '@id': PUBLIC_SITE + '/#website', url: PUBLIC_SITE + '/', name: NAME, alternateName: [FULL_NAME, 'alikyazici.com'], inLanguage: LANGS.map((x) => x.locale), publisher: { '@id': PERSON_ID }, author: { '@id': PERSON_ID } },
+    { '@type': 'Person', '@id': PERSON_ID, name: FULL_NAME, alternateName: NAME_VARIANTS, ...NAME_PARTS, jobTitle: t.title, description: t.tagline, url: PUBLIC_SITE + '/', image: PUBLIC_SITE + '/og.png',
     email: `mailto:${EMAIL}`, address: { '@type': 'PostalAddress', addressLocality: 'İstanbul', addressCountry: 'TR' },
     alumniOf: cv.tr.education.map((e: any) => ({ '@type': 'CollegeOrUniversity', name: e.school })),
-    sameAs: [LINKEDIN].filter(Boolean),
+    sameAs: SAME_AS,
     worksFor: t.experience.filter((e: any) => !e.end).map((e: any) => ({ '@type': 'Organization', name: e.org })),
     hasOccupation: { '@type': 'Occupation', name: t.title, occupationLocation: { '@type': 'Country', name: 'Türkiye' } },
     knowsAbout: t.skills.flatMap((g: any) => g.items).slice(0, 30),
@@ -113,7 +118,7 @@ var to=A[p]||(p!=='tr'&&A.en)||null;if(to&&to!==A[d.lang])location.replace(to)}c
     hasCredential: t.certifications.filter((c: any) => !/aday|candidate/i.test(c.name)).map((c: any) => ({ '@type': 'EducationalOccupationalCredential', name: c.name, recognizedBy: c.issuer ? { '@type': 'Organization', name: c.issuer } : undefined })),
   },
     // Ana sayfa bir profil sayfasıdır: Google "ProfilePage" ile kişiyi ve sayfayı eşleştirir
-    ...(isHome ? [{ '@type': 'ProfilePage', '@id': canonical.href + '#profile', url: canonical.href, name: fullTitle, inLanguage: info.locale, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, mainEntity: { '@id': PERSON_ID }, dateModified: new Date().toISOString().slice(0, 10) }] : []),
+    ...(isProfile ? [{ '@type': 'ProfilePage', '@id': canonical.href + '#profile', url: canonical.href, name: fullTitle, inLanguage: info.locale, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, mainEntity: { '@id': PERSON_ID }, dateModified: new Date().toISOString().slice(0, 10) }] : []),
   ] })} />
   <script is:inline>try{var th=localStorage.getItem('ay-theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
   <script is:inline>try{if(!sessionStorage.getItem('ay-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-go')}catch(e){}</script>
@@ -165,7 +170,7 @@ var to=A[p]||(p!=='tr'&&A.en)||null;if(to&&to!==A[d.lang])location.replace(to)}c
   <a class="totop" href="#main" aria-label={T('Sayfa başına dön', 'Back to top')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg></a>
   <footer class="foot">
     <div class="wrap">
-      <span>© {year} Ali K. Yazıcı</span>
+      <span>© {year} {FULL_NAME}</span>
       <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
       {LINKEDIN && <a href={LINKEDIN} rel="me noopener">LinkedIn</a>}
       <a href={lang === 'tr' ? '/sozluk' : '/en/glossary'}>{T('Sözlük', 'Glossary')}</a>

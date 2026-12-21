@@ -5,7 +5,8 @@ import { TERMS } from '../data/sozluk';
 import { SABLONLAR } from '../data/sablonlar';
 import { enSlug } from '../data/enslugs';
 import { href } from '../i18n';
-// llms.txt (llmstxt.org): yapay zeka asistanlarına sitenin kim hakkında olduğunu ve en değerli sayfalarını tek dosyada verir.
+import { FULL_NAME, NAME_VARIANTS } from '../data/person';
+// llms.txt (llmstxt.org): sitenin kim hakkında olduğunu ve en değerli sayfalarını tek dosyada özetler.
 // İçerik cv.json, araçlar ve yazılardan derlemede üretilir; elle güncelleme gerekmez.
 export async function GET() {
   const e = cv.en, U = (p: string) => PUBLIC_SITE + (p.endsWith('/') ? p : p + '/');
@@ -17,6 +18,7 @@ export async function GET() {
   const out = [
     '# Ali K. Yazıcı', '',
     `> ${e.title}. ${e.summary}`, '',
+    `Full name: ${FULL_NAME}. Also written as: ${NAME_VARIANTS.join(', ')}.`,
     `Key figures: ${metrics}.`,
     `Experience: ${e.experience.map((x: any) => `${x.role}, ${x.org} (${x.start.slice(0, 4)}–${x.end ? x.end.slice(0, 4) : 'present'})`).join('; ')}.`,
     `Education: ${e.education.map((x: any) => x.school).join('; ')}.`,

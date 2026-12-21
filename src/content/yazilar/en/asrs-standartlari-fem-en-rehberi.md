@@ -3,6 +3,7 @@ title: "ASRS standards guide: FEM, EN and VDI"
 description: "Which job each standard covers in automated warehouse (ASRS) projects: FEM 9.xxx and 10.2.xx, EN 15512, EN 15620, EN 16681, EN 528, VDI 4486 and more, with links to the official sources."
 answer: "In ASRS projects, racking design follows EN 15512, tolerances EN 15620, seismic design EN 16681, stacker crane safety EN 528, cycle time FEM 9.851 and acceptance and availability testing FEM 9.222. FEM documents are industry guidelines, EN are European standards and VDI are guidelines of the Association of German Engineers."
 date: 2026-12-11
+updated: 2026-12-21
 category: Kalite
 tags: [ASRS, FEM, EN 15512, EN 528, standards, racking, stacker-crane, automated-warehouse]
 ---
@@ -22,23 +23,23 @@ Short answer: the racking structure is designed to **EN 15512**, tolerances to *
 
 ## Standards at a glance
 
-| Job / question | Main standard | Supporting document |
-|---|---|---|
-| Structural design of the racking steel | EN 15512 | FEM 10.2.20 (worked example), EN 1993 |
-| Racking tolerances, deflections and clearances | EN 15620 | FEM 9.831-1, FEM 9.832 (miniload) |
-| Seismic design of racking | EN 16681 | FEM 10.2.08, EN 1998 |
-| Technical specification when ordering racking | EN 15629 | FEM 10.2.03 |
-| Use, damage and periodic inspection | EN 15635 | FEM 10.2.04, FEM 10.2.16 |
-| Terms and definitions | EN 15878 | FEM 9.001, FEM 9.101 |
-| Stacker crane (S/R machine) safety | EN 528 | FEM 9.842, FEM 9.754 (miniload) |
-| Stacker crane structure and mechanism design | FEM 9.311, FEM 9.512 | FEM 9.881 (drive selection) |
-| Cycle time and hourly throughput | FEM 9.851 | FEM 9.860 (shuttle systems) |
-| Acceptance test and availability | FEM 9.222 | FEM 9.221, VDI 4486, FEM 9.201 |
-| Interfaces between racking and machine | FEM 9.841 | FEM 10.2.10 |
-| Warehouse floor flatness | FEM 10.2.14 | EN 15620 |
-| Conveyor safety | EN 619 | — |
-| Machinery legislation (CE) | 2006/42/EC → (EU) 2023/1230 | National implementation |
-| Fire and sprinklers | EN 12845, FM DS 8-9, NFPA 13 | Local fire regulations |
+| Job | Main document and edition | Supporting | Scope | Team | Record to ask for at acceptance |
+|---|---|---|---|---|---|
+| Structural design of the racking steel | **EN 15512:2020 + A1:2022** | FEM 10.2.20 (2021), EN 1993 | Pallet racking; with Eurocodes when the rack carries the building | Structural | Approved calculation report |
+| Erection tolerances, deflections, clearances | **EN 15620:2021** | FEM 9.831-1 (2012), FEM 9.832 (2001) | Rack and pallet clearances; machine and floor excluded | Erection, survey | Survey record, unloaded and loaded |
+| Seismic design of racking | **EN 16681:2016** | FEM 10.2.08 (2011), EN 1998 | Pallet racking in seismic areas | Structural | Calculation stating spectrum and soil class |
+| Specification when ordering racking | **EN 15629:2008** | FEM 10.2.03 (2003) | Load, pallet and floor data given by the client | Client, procurement | Signed data sheet |
+| Use, damage and inspection | **EN 15635:2008** | FEM 10.2.04 (2001), FEM 10.2.16 (2017) | Operating period, damage classes | Operations | Annual inspection report |
+| Terms and definitions | **EN 15878:2010** | FEM 9.001, FEM 9.101 (2016) | Shared vocabulary | Contracts | Definitions clause in the specification |
+| Stacker crane safety | **EN 528:2021 + A1:2022** | FEM 9.842 (2014), FEM 9.754 (1988) | Rail-dependent S/R machines | Mechanical | CE declaration, protective function test |
+| Crane structure and mechanisms | **FEM 9.311 (1978), FEM 9.512 (1997)** | FEM 9.881 (2000) | Steel structure, drives and hoist | Mechanical | Fatigue and class calculation |
+| Cycle time and throughput | **FEM 9.851 (2003)** | FEM 9.860 (2017, shuttle) | Single and double cycles | Automation | Measured cycle table |
+| Acceptance test and availability | **FEM 9.222 (1989)** | FEM 9.221 (1981), VDI 4486, FEM 9.201 (2025) | Whole system, downtime accounting | Commissioning, client | Test duration and downtime log |
+| Rack-to-machine interfaces | **FEM 9.841 (2012)** | FEM 10.2.10 (2012) | Limits of rack, rail, machine, building | Coordination | Signed interface list |
+| Floor flatness | **FEM 10.2.14-1 (2018)** | EN 15620:2021 | Floor tolerance and settlement | Civil, survey | Level map before erection |
+| Conveyor safety | **EN 619:2022** | — | Unit load conveyors | Mechanical | CE declaration, emergency stop test |
+| Machinery legislation (CE) | **2006/42/EC; (EU) 2023/1230 from 20 Jan 2027** | National implementation | Machine and complete line | Mechanical, legal | Technical file and declaration |
+| Fire and sprinklers | **EN 12845:2015 + A1:2019, FM DS 8-9, NFPA 13** | EN 12845-2:2024 (ESFR) | Edition accepted by the insurer | Fire, insurer | Insurer approval, flow test |
 
 ## 1. Racking
 
@@ -90,7 +91,7 @@ The FEM racking group publishes codes that fill the gaps between EN standards. T
 
 ### EN 528 — Safety of rail-dependent S/R machines
 
-**What it does:** defines safety requirements for stacker cranes: modes from manned operation to fully automatic, end-of-aisle and collision measures, safe access for maintenance, electromagnetic compatibility. It is the main reference for the manufacturer placing the machine on the market with a CE mark. Current edition **EN 528:2021** (replacing the 2008 edition).
+**What it does:** defines safety requirements for stacker cranes: modes from manned operation to fully automatic, end-of-aisle and collision measures, safe access for maintenance, electromagnetic compatibility. It is the main reference for the manufacturer placing the machine on the market with a CE mark. Current edition **EN 528:2021 + A1:2022** (replacing the 2008 edition).
 
 **Official source:** [BSI — EN 528:2021](https://knowledge.bsigroup.com/products/rail-dependent-storage-and-retrieval-equipment-safety-requirements-for-s-r-machines)
 
@@ -146,6 +147,15 @@ Which rule applies is often decided by the **insurer**; that choice changes rack
 5. **Decide seismic and fire early:** EN 16681 and the sprinkler choice move tonnage and cost the most.
 
 To see the budget effect of these decisions, try the [ASRS turnkey cost engine](/en/tools/asrs-turnkey).
+
+## Change log
+
+| Date | What changed? |
+|---|---|
+| 21 Dec 2026 | Edition year, scope, team and acceptance record columns added to the table. A1:2022 for EN 528, the 2022 edition of EN 619 and EN 12845-2:2024 for ESFR sprinklers added. FEM years checked against the federation's publication list. |
+| 11 Dec 2026 | First published. |
+
+Next change to watch: the Machinery Regulation (EU) 2023/1230 applies from 20 January 2027. For machines delivered after that date, ask which legislation the CE declaration refers to.
 
 ## Frequently asked questions
 

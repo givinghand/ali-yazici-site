@@ -3,7 +3,7 @@ title: "İş programında kritik yol"
 description: "İş kırılım yapısından bağımlılıklara, süre tahmininden kritik yola: sahada gerçekten kullanılan bir iş programı nasıl kurulur ve nasıl güncel tutulur?"
 answer: "Kritik yol, iş programında birbirine bağlı aktivitelerden oluşan ve toplam süresi en uzun olan zincirdir; bu zincirdeki bir aktivitenin gecikmesi projenin bitişini doğrudan geciktirir. Kullanılabilir bir program için iş kırılım yapısı (WBS) kurulur, bağımlılıklar ve süreler belirlenir, kritik yol bulunur, kaynaklar dengelenir ve temel plan düzenli olarak güncellenir."
 date: 2026-05-15
-updated: 2026-12-20
+updated: 2026-12-21
 category: Planlama
 tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 ---
@@ -25,6 +25,25 @@ Süre = miktar ÷ (ekip sayısı × ekip verimi). Metraj ve [birim fiyat analizi
 ## 4. Kritik yol
 
 Kritik yol, başlangıçtan bitişe **bolluğu (float) sıfır olan** aktiviteler zinciridir. Bu zincirdeki her günlük gecikme, bitiş tarihini bir gün öteler. Pratikte yalnızca kritik yolu değil, bolluğu birkaç gün olan "kritiğe yakın" aktiviteleri de izlemek gerekir; küçük bir aksama onları kritik yapar.
+
+### Altı faaliyetli örnek
+
+Bir katın kaba işini altı faaliyete bölelim. Süreler iş günüdür; faaliyet, 0. günün sonunda başlar kabul edilir.
+
+| Faaliyet | Öncül | Süre | ES | EF | LS | LF | Bolluk |
+|---|---|---:|---:|---:|---:|---:|---:|
+| A Kolon ve perde donatısı | – | 3 | 0 | 3 | 0 | 3 | **0** |
+| B Kolon ve perde betonu | A | 2 | 3 | 5 | 3 | 5 | **0** |
+| C Döşeme kalıbı | B | 5 | 5 | 10 | 5 | 10 | **0** |
+| D Tesisat kılıfları hazırlığı | A | 3 | 3 | 6 | 7 | 10 | 4 |
+| E Döşeme donatısı ve kılıf montajı | C, D | 4 | 10 | 14 | 10 | 14 | **0** |
+| F Döşeme betonu | E | 1 | 14 | 15 | 14 | 15 | **0** |
+
+**İleri hesap:** ES, öncüllerin EF değerlerinin en büyüğüdür; EF = ES + süre. E faaliyeti C'yi (10) ve D'yi (6) bekler, bu yüzden 10. günde başlar. **Geri hesap:** LF, ardılların LS değerlerinin en küçüğüdür; LS = LF − süre. **Bolluk** = LS − ES.
+
+Kritik yol **A–B–C–E–F** ve kat süresi 15 gün. Tesisat kılıfları dört gün geç kalsa kat gecikmez; beşinci gün gecikirse yeni kritik yol D'den geçer. Kalıpta bir günlük gecikme ise doğrudan 16. güne taşınır.
+
+Bu tablo planı kurar; uygulaması bir zincirdir. Kritik faaliyetleri **[üç haftalık detay plan şablonuna](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** kişi sayısıyla yazın, gerçekleşeni [günlük raporda](/yazilar/gunluk-santiye-raporu-nasil-yazilir) saatle kaydedin, ay sonunda parasal karşılığını [kazanılmış değerle](/yazilar/kazanilmis-deger-analizi) okuyun.
 
 ## 5. Kaynak dengeleme
 

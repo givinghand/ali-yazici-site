@@ -9,6 +9,8 @@ import { prose, readMeter, calcFx } from './readfx';
 import { listen } from './listen';
 import { approach, tlFollow } from './homefx';
 import { landing } from './landing';
+import { sade } from '../lib/ara';
+import { olay } from './olay';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -137,12 +139,13 @@ function filters() {
     const bar = document.querySelector<HTMLElement>(`.filters[data-for="#${target.id}"]`);
     const cat = bar?.querySelector<HTMLElement>('[aria-pressed="true"]')?.dataset.f || '';
     const inp = document.querySelector<HTMLInputElement>(`[data-search="#${target.id}"]`);
-    const q = (inp?.value || '').trim().toLocaleLowerCase(document.documentElement.lang === 'en' ? 'en' : 'tr');
+    const q = sade((inp?.value || '').trim());
     let n = 0;
     target.querySelectorAll<HTMLElement>('[data-cat]').forEach((it) => {
-      const ok = (!cat || it.dataset.cat === cat) && (!q || q.split(/\s+/).every((w) => (it.dataset.q || it.textContent || '').includes(w)));
+      const ok = (!cat || it.dataset.cat === cat) && (!q || q.split(/\s+/).every((w) => ((it as any).ara ??= sade(it.dataset.q || it.textContent || '')).includes(w)));
       it.hidden = !ok; if (ok) { n++; it.classList.add('in'); }
     });
+    target.querySelectorAll<HTMLElement>('.gl-g').forEach((g) => { g.hidden = !g.querySelector('[data-cat]:not([hidden])'); });
     const none = document.querySelector<HTMLElement>('.psearch-none');
     if (none) none.hidden = n > 0;
   };
@@ -312,6 +315,35 @@ function langMenu() {
   });
 }
 
+// Dil önerisi: sayfa ziyaretçinin dilinde de varsa altta küçük bir bağlantı çıkar; kapatılınca bir daha gösterilmez
+function langSuggest() {
+  const k = document.documentElement.dataset.oner, w = document.querySelector<HTMLElement>('.oner');
+  if (!k || !w) return;
+  try { if (localStorage.getItem('ay-oner') === '0') return; } catch {}
+  const a = w.querySelector<HTMLElement>(`a[hreflang="${k}"]`);
+  if (!a) return;
+  a.hidden = false; w.hidden = false;
+  w.querySelector('button')!.onclick = () => { w.hidden = true; try { localStorage.setItem('ay-oner', '0'); } catch {} };
+}
+
+// İçeriğe geç: odak ana alana taşınır
+function skipLink() {
+  document.querySelector<HTMLAnchorElement>('.skip')!.onclick = (e) => {
+    const m = document.getElementById('main');
+    if (!m) return;
+    e.preventDefault(); m.focus({ preventScroll: true }); m.scrollIntoView();
+  };
+}
+
+// Sayaç açıksa: şablon indirme tıklaması ve yazıdan araca geçiş
+document.addEventListener('click', (e) => {
+  const a = (e.target as HTMLElement).closest?.('a[href]') as HTMLAnchorElement | null;
+  if (!a || a.origin !== location.origin) return;
+  const son = (p: string) => p.replace(/\/$/, '').split('/').pop() || '';
+  if (/\/sablonlar\/[^/]+\.xlsx$/.test(a.pathname)) olay('template_click', son(a.pathname));
+  else if (/\/(yazilar|posts)\/[^/]/.test(location.pathname) && a.closest('main') && /\/(araclar|tools)\/[^/]/.test(a.pathname)) olay('article_to_tool', `${son(location.pathname)}>${son(a.pathname)}`);
+});
+
 // Kurulum, sıra korunarak küçük parçalara bölünür; parçalar arasında tarayıcıya nefes aldırılır.
 // Böylece ana iş parçacığı tek uzun görevle kilitlenmez (TBT/INP düşer). Sayfa değişirse yarım kalan kurulum durur.
 let gen = 0;
@@ -328,7 +360,7 @@ async function init() {
     () => cleanups.push(edu(), certs(), split(), marquee()),
     () => cleanups.push(tilt(), spotlight()), () => cleanups.push(rails(), scrollFx()),
     () => cleanups.push(ripple(), approach(), tlFollow()),
-    () => { themeBtn(); langMenu(); nav(); }, reveal, typer, progress,
+    () => { themeBtn(); langMenu(); langSuggest(); skipLink(); nav(); }, reveal, typer, progress,
     () => { magnetic(); spy(); filters(); cleanups.push(extras()); },
     scrollStory, heroScroll,
     () => cleanups.push(interact()), () => cleanups.push(subnav(), filterInk(), liveOut()),

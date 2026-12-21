@@ -16,6 +16,7 @@ OLD_SITES = ['givinghand.github.io/ali-yazici-site']
 META = {
     'hakedis-icmal-sablonu.xlsx': ('Hakediş icmal şablonu / Progress payment summary', 'hakediş, hakediş icmali, kümülatif hakediş, progress payment, interim payment'),
     'birim-fiyat-analizi-sablonu.xlsx': ('Birim fiyat analizi şablonu / Unit rate analysis', 'birim fiyat analizi, poz, rayiç, unit rate analysis, estimating'),
+    'metraj-cetveli-sablonu.xlsx': ('Metraj cetveli şablonu / Quantity take-off sheet', 'metraj, metraj cetveli, minha, quantity take-off, measurement sheet'),
     'gunluk-santiye-raporu-sablonu.xlsx': ('Günlük şantiye raporu şablonu / Daily site report', 'günlük şantiye raporu, şantiye defteri, daily site report, site diary'),
     'beton-dokum-onay-formu.xlsx': ('Beton döküm onay formu / Concrete pour approval form', 'beton döküm kontrol listesi, döküm onayı, concrete pour checklist, pre-pour inspection'),
     'uc-haftalik-detay-plan-sablonu.xlsx': ('Üç haftalık detay plan / Three-week look-ahead', 'iş programı, detay plan, look-ahead schedule, short-term planning'),

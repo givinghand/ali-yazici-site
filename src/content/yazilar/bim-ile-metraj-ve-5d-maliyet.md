@@ -3,7 +3,7 @@ title: "BIM ile metraj ve 5D maliyet"
 description: "Modelden metraj almanın avantajları ve tuzakları, modelleme seviyesi, sınıflandırma, maliyet ve programla bağlantı: BIM'i teknik ofiste gerçekten işe yarar hale getirmek."
 answer: "BIM'in teknik ofis için asıl değeri modelin içindeki bilgidir: miktar, malzeme, konum ve zaman. Modelden metraj hızlı ve revizyonlarda tutarlıdır, ama modelleme seviyesi, sınıflandırma ve ölçü kuralı netleşmeden alınan miktarlar yanıltır. Modele iş programı eklenince 4D, maliyet eklenince 5D elde edilir."
 date: 2026-09-25
-updated: 2026-12-20
+updated: 2026-12-21
 category: Dijital inşaat
 tags: [BIM, 5D, metraj, maliyet, dijital-inşaat]
 ---
@@ -21,6 +21,19 @@ BIM (Yapı Bilgi Modellemesi) çoğu zaman üç boyutlu güzel bir model olarak 
 1. **Model, ölçü kuralını bilmez.** Modelden alınan net hacim, sözleşmenin ölçü kuralıyla aynı olmayabilir. Kiriş–döşeme kesişimi, boşluk düşümü ve fire kuralları ayrıca uygulanmalı. Bu kuralları [metraj yazısında](/yazilar/metraj-cikarirken-dogruluk) anlattım.
 2. **Modelleme seviyesi yetersiz olabilir.** Tasarım modelinde donatı, ankraj ya da küçük detaylar bulunmayabilir. Hangi kalemin modelden, hangisinin geleneksel yöntemle ölçüleceği baştan belirlenmeli.
 3. **Modelleme hataları metraja geçer.** Üst üste binen elemanlar, yanlış malzeme atamaları ya da çift modellenmiş duvarlar, miktarı sessizce bozar. Çakışma kontrolü metraj kontrolünün de parçasıdır.
+
+## Aynı döşeme, iki revizyon
+
+Örnek döşeme 12,00 × 8,00 m. A revizyonunda kalınlık 15 cm. B revizyonunda kalınlık 18 cm'ye çıkıyor ve 2,00 × 1,50 m'lik bir şaft açılıyor. Şaft mimari modelde var, ama statik modeldeki döşemeye boşluk olarak işlenmemiş.
+
+| Kalem | A: model | A: elle | B: model | B: elle | B farkı |
+|---|---:|---:|---:|---:|---:|
+| Döşeme alanı (m²) | 96,00 | 96,00 | 96,00 | 93,00 | +3,00 |
+| Beton (m³) | 14,40 | 14,40 | 17,28 | 16,74 | +0,54 |
+| Alt kalıp (m²) | 96,00 | 96,00 | 96,00 | 93,00 | +3,00 |
+| Şaft kenar kalıbı (m²) | 0,00 | 0,00 | 0,00 | 1,26 | −1,26 |
+
+A revizyonunda model kusursuz görünür; hata ancak B'de ortaya çıkar. Betonda %3 fazla, kenar kalıbında ise tamamı eksik. Aynı kat 12 kez tekrarlanıyorsa fark 6,48 m³ beton eder. Bu yüzden karşılaştırma toplamda değil, **kalem kalem ve her revizyonda** yapılmalı. Elle ölçüm için [metraj cetveli](/sablonlar/metraj-cetveli-sablonu.xlsx), beton ve kalıp oranlarının makul olup olmadığını görmek için [kaba yapı aracı](/araclar/kaba-yapi-maliyet) kullanılabilir.
 
 ## Sınıflandırma
 

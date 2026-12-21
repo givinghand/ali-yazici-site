@@ -531,5 +531,51 @@
    "tr": "Beton pompasıyla temel dökümü",
    "en": "Foundation pour with a concrete pump"
   }
+ ],
+ "kaba-insaat-yapi-yaklasik-maliyet-farki": [
+  {
+   "f": "dikmeler-altinda-betonarme-karkas",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Dikmeler altında betonarme karkas",
+   "en": "Concrete frame on formwork props"
+  },
+  {
+   "f": "duvarlari-orulmemis-yuksek-karkas",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Duvarları örülmemiş yüksek karkas",
+   "en": "High-rise concrete frame before the walls"
+  },
+  {
+   "f": "bitmis-beyaz-cepheli-apartman",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Bitmiş beyaz cepheli apartman",
+   "en": "Finished apartment block with a white façade"
+  }
+ ],
+ "asrs-yatirimi-geri-donus-suresi": [
+  {
+   "f": "kutulu-otomatik-depo-ve-raflar",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kutulu otomatik depo ve raflar",
+   "en": "Automated tote storage next to pallet racking"
+  },
+  {
+   "f": "hareket-halindeki-konveyor-hatti",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Hareket halindeki konveyör hattı",
+   "en": "Conveyor loop in motion"
+  },
+  {
+   "f": "kurulumu-biten-bos-raflar",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kurulumu biten boş raflar",
+   "en": "Newly installed empty pallet racking"
+  }
  ]
 }

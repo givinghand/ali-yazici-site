@@ -1,13 +1,13 @@
 ---
-// Kaba yapı maliyet motoru (TR/EN). Birim fiyatlar elle girilmez: baz ay fiyatları TÜİK Yİ-ÜFE alt endeksleri ve TÜFE ile otomatik güncellenir.
+// Kaba yapı maliyet motoru (TR/EN). Birim fiyatlar baz aydan TÜİK Yİ-ÜFE alt endeksleri ve TÜFE ile güncellenir; kullanıcı kendi fiyatını yazabilir.
 import Base from '../layouts/Base.astro';
+import Crumbs from './Crumbs.astro';
 import PageStage from './PageStage.astro';
-import { LISTS } from '../lib/asrs.js';
-import { tx } from '../lib/asrs-en.js';
+import { KDV_SECENEK } from '../lib/kaba-yapi.js';
 import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
-const T = tt(lang), L = tx(lang);
+const T = tt(lang), yuzde = (n: number) => (lang === 'en' ? `${n}%` : `%${n}`);
 const geo = [
   { id: 'alan', label: T('Toplam inşaat alanı', 'Total construction area'), unit: 'm²', v: 4200, step: 50 },
   { id: 'kat', label: T('Kat adedi', 'Number of storeys'), unit: T('kat', 'no.'), v: 9, step: 1 },
@@ -28,15 +28,14 @@ const prices = [
 const BAZ = '2026-11';
 const [by, bm] = BAZ.split('-').map(Number);
 const bazAd = new Date(Date.UTC(by, bm - 1, 1)).toLocaleDateString(lang === 'en' ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
-const kdvOpts = LISTS.kdv as [string, number][];
 import ToolInfo from './ToolInfo.astro';
 ---
-<Base lang={lang} title={T('Kaba inşaat maliyeti hesaplama (beton, demir, kalıp)', 'Structural frame cost calculator')} description={T('Alan, kat ve yapı tipinden beton, demir ve kalıp metrajını çıkarır; kaba inşaat maliyetini endekslerle güncel birim fiyatlarla kalem kalem hesaplar.', 'Derives concrete, rebar and formwork quantities from area, storeys and building type and prices the structural frame item by item with index-updated unit prices.')} darkTop>
+<Base lang={lang} title={T('Kaba İnşaat Maliyeti Hesaplama – Beton, Demir ve Kalıp', 'Structural Frame Cost Calculator – Concrete, Rebar, Formwork')} description={T('m² alanı ve metraj oranlarını girin. Beton, demir ve kalıp miktarlarıyla KDV hariç, brüt ve tevkifat sonrası tutarları ayrı görün.', 'Enter floor area and quantity ratios. See concrete, rebar and formwork quantities with net, gross and post-withholding totals, at dated Turkish market prices.')} darkTop>
   <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-203'], [T('Tür', 'Type'), 'Beta'], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
-    <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a> · Beta</p>
-    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Kaba yapı maliyet motoru.', 'Structural frame cost engine.')}</h1>
-    <p class="lede">{T('Betonarme karkasın beton, donatı ve kalıp metrajı, maliyeti ve fiyat duyarlılığı. Birim fiyatlar her ay endekslerle güncellenir.', 'Concrete, rebar and formwork quantities, cost and price sensitivity of a reinforced-concrete frame. Unit prices update monthly with the indices.')}</p>
+    <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('Kaba yapı', 'Structural frame')]]} />
+    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Kaba inşaat maliyeti hesaplama', 'Structural frame cost calculator')}</h1>
+    <p class="lede">{T(`Betonarme karkasın beton, donatı ve kalıp metrajı ile maliyeti. Fiyatlar ${bazAd} piyasasından, her ay endeksle güncellenir; kendi teklif fiyatınızı da yazabilirsiniz.`, `Concrete, rebar and formwork quantities and cost of a reinforced-concrete frame in Türkiye. Prices are Turkish market prices of ${bazAd}, index-updated monthly; you can type your own quotes.`)}</p>
   </header>
   </PageStage>
 
@@ -49,29 +48,39 @@ import ToolInfo from './ToolInfo.astro';
           <button type="button" data-p="ofis" aria-pressed="false">{T('Ticari / ofis', 'Commercial / office')}</button>
           <button type="button" data-p="depo" aria-pressed="false">{T('Depo / endüstriyel', 'Warehouse / industrial')}</button>
         </div>
+        <p class="note" style="margin-bottom:0"><button type="button" class="lnk" id="ornek">{T('100 m² örneğini yükle', 'Load the 100 m² example')}</button> {T('Tek katlı 100 m² konutun beton, demir ve kalıp miktarı.', 'Concrete, rebar and formwork for a single-storey 100 m² house.')}</p>
       </fieldset>
       {[[T('Proje', 'Project'), geo], [T('Metraj oranları', 'Quantity ratios'), ratio]].map(([title, list]: any) => (
         <fieldset>
           <legend>{title}</legend>
           {list.map((f: any) => (
             <label for={f.id}><span>{f.label}</span>
-              <span class="in"><input id={f.id} name={f.id} type="number" inputmode="decimal" min="0" step={f.step} value={f.v} data-def={f.v} /><em>{f.unit}</em></span>
+              <span class="in"><input id={f.id} name={f.id} type="number" inputmode="decimal" min="0" step={f.step} value={f.v} data-def={f.v} aria-describedby={`e-${f.id}`} /><em>{f.unit}</em></span>
+              <small class="err" id={`e-${f.id}`} hidden></small>
             </label>
           ))}
         </fieldset>
       ))}
       <fieldset>
         <legend>{T('Birim fiyatlar', 'Unit prices')}</legend>
-        <p class="note">{T(`Baz fiyatlar ${bazAd} piyasa fiyatlarıdır; endekslerle otomatik güncellenir.`, `Base prices are ${bazAd} market prices and update automatically with the indices.`)}</p>
+        <p class="note">{T(`Gri değerler ${bazAd} piyasa fiyatlarının endeksle güncel hâlidir. Tedarikçi ya da taşeron teklifiniz varsa üzerine yazın; boş bırakınca otomatik fiyat geri gelir.`, `Grey values are ${bazAd} market prices brought up to date with the indices. If you have a supplier or subcontractor quote, type over them; clear the field to return to the automatic price.`)}</p>
         {prices.map((p) => (
-          <div class="pr" data-id={p.id} data-base={p.base} data-idx={JSON.stringify(p.idx)}><span>{p.label}</span><b><span class="pv">—</span> {p.unit}</b><small>{p.src} · ×<span class="pk">—</span></small></div>
+          <label for={p.id} class="pr" data-id={p.id} data-base={p.base} data-idx={JSON.stringify(p.idx)}><span>{p.label}</span>
+            <span class="in"><input id={p.id} name={p.id} type="number" inputmode="decimal" min="0" step="any" data-def="" placeholder={String(p.base)} /><em>{p.unit}</em></span>
+            <small><span class="pa">{p.src} · × <span class="pk">—</span></span><span class="pe" hidden>{T('Sizin fiyatınız', 'Your price')}</span></small></label>
         ))}
+        <label for="fk"><span>{T('Fiyat kaynağı ve tarihi (isteğe bağlı)', 'Price source and date (optional)')}</span><span class="in"><input id="fk" name="fk" type="text" class="txt" data-def="" maxlength="80" placeholder={T('ör. teklif, 12.12.2026', 'e.g. quote, 12 Dec 2026')} /></span></label>
       </fieldset>
       <fieldset>
         <legend>{T('Ek oranlar', 'Add-ons')}</legend>
-        <label for="gg"><span>{T('Genel gider ve kâr', 'Overhead and profit')}</span><span class="in"><select id="gg" name="gg" data-def="15">{[0, 5, 10, 15, 20, 25, 30, 35].map((v) => <option value={v} selected={v === 15}>%{v}</option>)}</select></span></label>
+        <label for="gg"><span>{T('Genel gider ve kâr', 'Overhead and profit')}</span><span class="in"><select id="gg" name="gg" data-def="15">{[0, 5, 10, 15, 20, 25, 30, 35].map((v) => <option value={v} selected={v === 15}>{yuzde(v)}</option>)}</select></span></label>
         <label for="bk"><span>{T('Beklenmeyen giderler', 'Contingency')}</span><span class="in"><input id="bk" name="bk" type="number" inputmode="decimal" min="0" step="1" value="5" data-def="5" /><em>%</em></span></label>
-        <label for="kdv"><span>{T('KDV', 'VAT')}</span><span class="in"><select id="kdv" name="kdv" data-def="0">{kdvOpts.map(([n, v], i) => <option value={i} data-r={v} selected={i === 0}>{L(n)}</option>)}</select></span></label>
+        <label for="kdv"><span>{T('KDV', 'VAT')}</span><span class="in"><select id="kdv" name="kdv" data-def="0">{KDV_SECENEK.map(([o, t], i) => <option value={i} data-kdv={o} data-tev={t} selected={i === 0}>{yuzde(o)}{t ? ` · ${t}/10 ${T('tevkifat', 'withheld')}` : ''}</option>)}</select></span></label>
+      </fieldset>
+      <fieldset>
+        <legend>{T('Teklifle karşılaştır', 'Compare with a quote')}</legend>
+        <label for="tk"><span>{T('Aldığınız teklif, KDV hariç', 'Quote received, excl. VAT')}</span><span class="in"><input id="tk" name="tk" type="number" inputmode="decimal" min="0" step="any" data-def="" placeholder={T('isteğe bağlı', 'optional')} /><em>TL</em></span></label>
+        <p class="note" id="tk-out" style="margin-bottom:0">{T('Teklifin kapsamı beton, donatı, kalıp ve işçiliği aynı şekilde içermelidir.', 'The quote must cover the same concrete, rebar, formwork and labour scope.')}</p>
       </fieldset>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
         <button class="btn" type="button" id="reset">{T('Varsayılanlara dön', 'Reset to defaults')}</button>
@@ -80,10 +89,17 @@ import ToolInfo from './ToolInfo.astro';
 
     <div class="out" aria-live="polite">
       <div class="total bp">
-        <span>{T('Toplam kaba yapı maliyeti (KDV dahil)', 'Total structural frame cost (incl. VAT)')}</span>
-        <strong id="o-total">—</strong>
-        <div class="sub2"><div><small>{T('m² başına', 'Per m²')}</small><b id="o-m2">—</b></div><div><small>{T('Kat başına', 'Per storey')}</small><b id="o-kat">—</b></div><div><small>{T('KDV hariç', 'Excl. VAT')}</small><b id="o-net">—</b></div></div>
+        <span>{T('Kaba yapı bedeli, KDV hariç', 'Structural frame cost, excl. VAT')}</span>
+        <strong id="o-net">—</strong>
+        <dl class="kdvd">
+          <div><dt>{T('Hesaplanan KDV', 'VAT')} <small id="o-kdvo"></small></dt><dd id="o-kdv">—</dd></div>
+          <div class="b"><dt>{T('KDV dahil brüt tutar', 'Gross incl. VAT')}</dt><dd id="o-total">—</dd></div>
+          <div data-tev><dt>{T('Tevkifat kesintisi', 'VAT withheld by the client')} <small id="o-tevo"></small></dt><dd id="o-tev">—</dd></div>
+          <div class="b" data-tev><dt>{T('Satıcının net tahsilatı', 'Net received by the contractor')}</dt><dd id="o-tah">—</dd></div>
+        </dl>
+        <div class="sub2"><div><small>{T('m² başına (brüt)', 'Per m² (gross)')}</small><b id="o-m2">—</b></div><div><small>{T('Kat başına (brüt)', 'Per storey (gross)')}</small><b id="o-kat">—</b></div></div>
       </div>
+      <p class="msg bad" id="o-msg" role="status" hidden></p>
       <h3>{T('Metraj', 'Quantities')}</h3>
       <div class="qty">
         <div><b id="q-b">—</b><span>{T('m³ beton', 'm³ concrete')}</span></div>
@@ -95,8 +111,20 @@ import ToolInfo from './ToolInfo.astro';
       <h3>{T('Fiyat duyarlılığı', 'Price sensitivity')} <small class="muted">{T('birim fiyat %10 artarsa toplam ne kadar değişir', 'change in total if a unit price rises 10%')}</small></h3>
       <div id="sens" class="bars sens"></div>
       <p class="note" id="src" style="margin-top:16px"></p>
-      <button class="btn red" type="button" id="xlsx" style="margin-top:16px">{T('Excel olarak indir', 'Download as Excel')}</button>
-      <span id="copied" class="dim" style="margin-left:12px">{T('İmzalı ve korumalı .xlsx', 'Signed and protected .xlsx')}</span>
+      <div class="xls">
+        <label for="pad"><span>{T('Belgeye yazılacak proje adı', 'Project name for the document')}</span><span class="in"><input id="pad" type="text" class="txt" maxlength="80" placeholder={T('isteğe bağlı', 'optional')} /></span></label>
+        <div class="xb"><button class="btn red" type="button" id="xlsx">{T('Excel olarak indir', 'Download as Excel')}</button>
+        <button class="btn ghost" type="button" id="xlsxf">{T('Formüllü sürüm', 'Version with formulas')}</button></div>
+        <span id="copied" class="dim">{T('Belge numaralı, korumalı hesap özeti (.xlsx)', 'Numbered, protected calculation summary (.xlsx)')}</span>
+      </div>
+      <div class="next">
+        <h3>{T('Sonraki adım', 'Next step')}</h3>
+        <ul>
+          <li><a id="ln-ym" href={href('/araclar/yapi-yaklasik-maliyet', lang)}>{T('Aynı alanın yapı yaklaşık maliyeti', 'Official building unit cost for the same area')}</a>: {T('Bakanlık bedeli bitmiş yapının tamamını kapsar; bu hesap yalnız betonarme karkastır, bu yüzden daha düşüktür.', 'the official figure covers the finished building; this calculation covers the concrete frame only, so it is lower.')}</li>
+          <li><a href={lang === 'en' ? '/en/posts/quantity-takeoff-accuracy' : '/yazilar/metraj-cikarirken-dogruluk'}>{T('Metraj nasıl yapılır?', 'How to do a quantity take-off')}</a>: {T('oran yerine projeden ölçülen miktarla hesap.', 'replace the ratios with quantities measured from the drawings.')}</li>
+          <li><a href={lang === 'en' ? '/en/posts/how-to-do-unit-rate-analysis' : '/yazilar/birim-fiyat-analizi-nasil-yapilir'}>{T('Birim fiyat analizi', 'Unit price analysis')}</a>: {T('beton, demir ve kalıp fiyatının içinde ne var.', 'what is inside a concrete, rebar or formwork price.')}</li>
+        </ul>
+      </div>
     </div>
   </section>
   <ToolInfo lang={lang} slug="kaba-yapi-maliyet" />
@@ -115,8 +143,6 @@ import ToolInfo from './ToolInfo.astro';
   .in:focus-within { border-color: var(--acc) }
   .in select { flex: 1 1 auto; width: 0; min-height: 44px; border: 0; background: none; color: inherit; font: 500 14px var(--mono); padding: 0 8px; outline: none; cursor: pointer }
   .in select option { background: var(--paper); color: var(--ink) }
-  .pr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--rule); font-size: 15px }
-  .pr b { font: 500 15.5px var(--mono); color: var(--num); text-align: right; white-space: nowrap }
   .pr small { grid-column: 1 / -1; font: 500 11.5px var(--mono); color: var(--ink-2) }
   .in input { flex: 1 1 auto; width: 0; min-height: 44px; border: 0; background: none; color: inherit; font: 500 16px var(--mono); padding: 0 10px; text-align: right; outline: none }
   .in em { flex: none; font: 500 12.5px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px; white-space: nowrap }
@@ -124,14 +150,26 @@ import ToolInfo from './ToolInfo.astro';
   .seg { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 6px }
   .seg button { min-height: 44px; padding: 0 14px; border: 1px solid var(--rule); background: none; color: inherit; border-radius: 999px; font: 500 14.5px var(--body); cursor: pointer }
   .seg button[aria-pressed=true] { background: var(--ink); color: var(--paper); border-color: var(--ink) }
+  .err { grid-column: 1 / -1; color: var(--bad); font-size: 13.5px }
+  .in input.txt { text-align: left; font: 500 14.5px var(--body) }
+  .in input::placeholder { color: var(--ink-2); opacity: .9 }
+  .in.bad { border-color: var(--bad) }
+  .lnk { border: 0; background: none; padding: 0; min-height: 32px; color: var(--acc-ink); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer }
+  .kdvd { margin: 0 0 18px; display: grid; gap: 8px; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 14px }
+  .kdvd div { display: flex; justify-content: space-between; gap: 12px; align-items: baseline }
+  .kdvd div[hidden] { display: none }
+  .kdvd dt { color: #a9bed3; font-size: 14.5px } .kdvd dd { margin: 0; font: 500 15px var(--mono); white-space: nowrap; font-variant-numeric: tabular-nums }
+  .kdvd .b dt { color: inherit } .kdvd .b dd { font-weight: 700; font-size: 16.5px }
+  .msg.bad { color: var(--bad); margin: 14px 0 0 }
+  .xls { margin-top: 20px; display: grid; gap: 12px } .xls label { border: 0; padding: 0 } .xb { display: flex; flex-wrap: wrap; gap: 10px }
+  .next ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; font-size: 15px } .next a { color: var(--ink); font-weight: 600; text-underline-offset: 3px }
   .note { font-size: 14px; color: var(--ink-2); margin: 8px 0 20px }
   .total { padding: 28px; border-radius: 2px }
   .total > span { color: #a9bed3; font-size: 15px }
   .total strong { display: block; font: 800 clamp(40px, 5.5vw, 68px)/1.05 var(--display); font-stretch: 115%; margin: 8px 0 22px; letter-spacing: -.02em; word-break: break-word }
-  .sub2 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 16px }
+  .sub2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 16px }
   .sub2 small { display: block; color: #a9bed3; font-size: 13px }
   .sub2 b { font: 600 17px var(--mono) }
-  @media (max-width: 520px) { .sub2 { grid-template-columns: 1fr } }
   .out h3 { font-size: 20px; margin: 32px 0 12px }
   .out h3 small { font: 400 14px var(--body); margin-left: 6px }
   .qty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--rule) }
@@ -152,7 +190,9 @@ import ToolInfo from './ToolInfo.astro';
 </style>
 
 <script>
-  import { ozetExcel, formGirdileri } from '../scripts/xlsx';
+  import { ozetExcel, ST, type Satir, type Sheet } from '../scripts/xlsx';
+  import { kabaYapi } from '../lib/kaba-yapi.js';
+  import { olay } from '../scripts/olay';
   const EN = document.documentElement.lang === 'en';
   const Tr = (tr: string, en: string) => (EN ? en : tr);
   const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
@@ -166,7 +206,8 @@ import ToolInfo from './ToolInfo.astro';
   const tl = (n: number, d = 0) => n.toLocaleString(EN ? 'en-GB' : 'tr-TR', { maximumFractionDigits: d, minimumFractionDigits: d });
   const money = (n: number) => (EN ? `TRY ${tl(n)}` : `${tl(n)} TL`);
   const pct = (n: number) => (EN ? `${tl(n, 1)}%` : `%${tl(n, 1)}`);
-  const short = (n: number) => (n >= 1e6 ? (EN ? `TRY ${tl(n / 1e6, 2)}m` : `${tl(n / 1e6, 2)} milyon TL`) : money(n));
+  const pct0 = (n: number) => (EN ? `${n}%` : `%${n}`);
+  const short = (n: number) => (n >= 1e6 ? (EN ? `TRY ${tl(n / 1e6, 2)} m` : `${tl(n / 1e6, 2)} mn TL`) : money(n));
   const S = new Map<string, Record<string, number>>();
   let son = '';
 
@@ -174,11 +215,14 @@ import ToolInfo from './ToolInfo.astro';
     const form = document.getElementById('calc') as HTMLFormElement | null;
     if (!form || form.dataset.ready) return;
     form.dataset.ready = '1';
-    const inputs = [...form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input[type=number], select')];
+    const inputs = [...form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input, select')];
     const $ = (id: string) => document.getElementById(id)!;
-    const val = (id: string) => Math.max(0, parseFloat(($(id) as HTMLInputElement).value.replace(',', '.')) || 0);
-    let summary = '';
-    const price: Record<string, number> = {};
+    const ham = (id: string) => { const t = ($(id) as HTMLInputElement).value.trim().replace(',', '.'); return t === '' ? NaN : Number(t); };
+    const val = (id: string) => Math.max(0, ham(id) || 0);
+    let R: ReturnType<typeof kabaYapi> | null = null, sonGirdi = new Date();
+    const price: Record<string, number> = {}, oto: Record<string, number> = {}, carpan: Record<string, number> = {};
+    const FID = ['pb', 'pd', 'pk', 'pi', 'pp'];
+    const AD: Record<string, string> = { pb: Tr('Hazır beton', 'Ready-mix concrete'), pd: Tr('Donatı çeliği', 'Reinforcing steel'), pk: Tr('Kalıp', 'Formwork'), pi: Tr('Donatı işçiliği', 'Rebar fixing labour'), pp: Tr('Pompa ve döküm', 'Pumping and placing') };
 
     try {
       const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
@@ -199,54 +243,53 @@ import ToolInfo from './ToolInfo.astro';
           k += w * (g / b);
         }
         if (!ok) k = 1;
-        price[r.dataset.id!] = +r.dataset.base! * k;
-        r.querySelector('.pv')!.textContent = tl(price[r.dataset.id!]);
+        const id = r.dataset.id!;
+        oto[id] = +r.dataset.base! * k; carpan[id] = k;
+        const inp = $(id) as HTMLInputElement;
+        inp.placeholder = String(Math.round(oto[id] * 100) / 100);
+        const elle = ham(id) > 0;
+        price[id] = elle ? ham(id) : oto[id];
         r.querySelector('.pk')!.textContent = tl(k, 4);
+        (r.querySelector('.pa') as HTMLElement).hidden = elle; (r.querySelector('.pe') as HTMLElement).hidden = !elle;
       });
     };
 
+    const hata = (id: string, m: string) => { const e = $(`e-${id}`); e.textContent = m; e.hidden = !m; $(id).closest('.in')!.classList.toggle('bad', !!m); $(id).setAttribute('aria-invalid', String(!!m)); };
     const calc = () => {
-      const A = val('alan'), K = Math.max(1, val('kat'));
-      const vb = A * val('rb');
-      const td = vb * val('rd') / 1000;
-      const ak = A * val('rk');
-      const lines = [
-        [Tr('Hazır beton', 'Ready-mix concrete'), vb * price.pb],
-        [Tr('Donatı çeliği', 'Reinforcing steel'), td * price.pd],
-        [Tr('Kalıp', 'Formwork'), ak * price.pk],
-        [Tr('Donatı işçiliği', 'Rebar fixing labour'), td * price.pi],
-        [Tr('Pompa ve döküm', 'Pumping and placing'), vb * price.pp],
-      ] as [string, number][];
-      lines.sort((a, b) => b[1] - a[1]);
-      const direct = lines.reduce((s, l) => s + l[1], 0);
-      const kdv = +(($('kdv') as HTMLSelectElement).selectedOptions[0]?.dataset.r || 0);
-      const mult = (1 + val('gg') / 100) * (1 + val('bk') / 100);
-      const net = direct * mult;
-      const total = net * (1 + kdv);
-      $('o-total').textContent = money(total);
-      $('o-m2').textContent = A ? `${tl(total / A)} TL` : '—';
-      $('o-kat').textContent = short(total / K);
-      $('o-net').textContent = short(net);
-      $('q-b').textContent = tl(vb);
-      $('q-d').textContent = tl(td, 1);
-      $('q-k').textContent = tl(ak);
+      prices();
+      const A = ham('alan'), K = ham('kat');
+      const alanOk = A > 0;
+      hata('alan', alanOk ? '' : Tr('Sıfırdan büyük bir alan girin, ör. 4200.', 'Enter an area above zero, e.g. 4200.'));
+      const o = ($('kdv') as HTMLSelectElement).selectedOptions[0];
+      const kdv = +(o?.dataset.kdv || 0), tev = +(o?.dataset.tev || 0);
+      const x = kabaYapi({ alan: alanOk ? A : 0, kat: K, rb: val('rb'), rd: val('rd'), rk: val('rk'), gg: val('gg'), bk: val('bk'), kdv, tevkifat: tev, fiyat: price });
+      hata('kat', x.katOk ? '' : Tr('Kat sayısı 1, 2, 3 gibi pozitif bir tam sayı olmalı.', 'Storeys must be a positive whole number: 1, 2, 3…'));
+      const oranOk = ['rb', 'rd', 'rk'].every((id) => { const v = ham(id), ok = v >= 0; hata(id, ok ? '' : Tr('Sıfır ya da pozitif bir oran girin.', 'Enter zero or a positive ratio.')); return ok; });
+      const ok = alanOk && oranOk && x.dogrudan > 0;
+      R = ok ? x : null;
+      if (ok) sonGirdi = new Date();
+      const yaz = (id: string, t: string) => ($(id).textContent = ok ? t : '—');
+      yaz('o-net', money(x.haric)); yaz('o-kdv', money(x.kdvTutar)); yaz('o-total', money(x.brut)); yaz('o-tev', `− ${money(x.kesinti)}`); yaz('o-tah', money(x.net));
+      $('o-kdvo').textContent = `(${pct0(kdv)})`; $('o-tevo').textContent = tev ? `(${tev}/10)` : '';
+      form.closest('section')!.querySelectorAll<HTMLElement>('[data-tev]:not(option)').forEach((d) => (d.hidden = !tev));
+      yaz('o-m2', x.m2 ? (EN ? `TRY ${tl(x.m2)}` : `${tl(x.m2)} TL`) : '—');
+      $('o-kat').textContent = ok && x.katBasi ? short(x.katBasi) : '—';
+      const msg = $('o-msg'); msg.hidden = ok; msg.textContent = ok ? '' : Tr('Sonuç için işaretli alanları düzeltin.', 'Correct the marked fields to see the result.');
+      ['xlsx', 'xlsxf'].forEach((b) => (($(b) as HTMLButtonElement).disabled = !ok));
+      yaz('q-b', tl(x.beton)); yaz('q-d', tl(x.donati, x.donati < 100 ? 2 : 1)); yaz('q-k', tl(x.kalip));
+      const lines = FID.map((k) => [AD[k], (x.satir as any)[k].tutar] as [string, number]).sort((a, b) => b[1] - a[1]);
       const max = lines[0][1] || 1;
-      $('bars').innerHTML = lines.map(([n, v]) => `<div class="r"><span>${n}</span><span class="t"><i style="width:${(v / max) * 100}%"></i></span><span class="v">${pct(direct ? v / direct * 100 : 0)} · ${short(v)}</span></div>`).join('');
-      const sens = lines.map(([n, v]) => [n, v * 0.1 * mult * (1 + kdv)] as [string, number]);
+      $('bars').innerHTML = ok ? lines.map(([n, v]) => `<div class="r"><span>${n}</span><span class="t"><i style="width:${(v / max) * 100}%"></i></span><span class="v">${pct(v / x.dogrudan * 100)} · ${short(v)}</span></div>`).join('') : '';
+      const sens = lines.map(([n, v]) => [n, v * 0.1 * x.carpan * (1 + kdv / 100)] as [string, number]);
       const sm = sens[0][1] || 1;
-      $('sens').innerHTML = sens.map(([n, v]) => `<div class="r"><span>${n} ${EN ? "+10%" : "+%10"}</span><span class="t"><i style="width:${(v / sm) * 100}%"></i></span><span class="v">+${short(v)}</span></div>`).join('');
-      const kdvAd = ($('kdv') as HTMLSelectElement).selectedOptions[0]?.textContent || '';
-      summary = [
-        Tr(`Kaba yapı maliyet özeti — ${tl(A)} m², ${K} kat`, `Structural frame cost summary — ${tl(A)} m², ${K} storeys`),
-        Tr(`Beton: ${tl(vb)} m³ · Donatı: ${tl(td, 1)} ton · Kalıp: ${tl(ak)} m²`, `Concrete: ${tl(vb)} m³ · Rebar: ${tl(td, 1)} t · Formwork: ${tl(ak)} m²`),
-        ...lines.map(([n, v]) => `${n}: ${money(v)}`),
-        `${Tr('Doğrudan maliyet', 'Direct cost')}: ${money(direct)}`,
-        Tr(`Genel gider ve kâr %${val('gg')}, beklenmeyen %${val('bk')} → KDV hariç: ${money(net)}`, `Overhead and profit ${val('gg')}%, contingency ${val('bk')}% → excl. VAT: ${money(net)}`),
-        Tr(`Toplam (KDV ${kdvAd}): ${money(total)} · m² başına ${tl(A ? total / A : 0)} TL`, `Total (VAT ${kdvAd}): ${money(total)} · per m² ${tl(A ? total / A : 0)} TL`),
-      ].join('\n');
+      $('sens').innerHTML = ok ? sens.map(([n, v]) => `<div class="r"><span>${n} ${EN ? '+10%' : '+%10'}</span><span class="t"><i style="width:${(v / sm) * 100}%"></i></span><span class="v">+${short(v)}</span></div>`).join('') : '';
+      const tk = ham('tk'), to = $('tk-out');
+      if (!to.dataset.ilk) to.dataset.ilk = to.textContent || '';
+      to.textContent = ok && tk > 0 ? Tr(`Teklif, bu hesabın ${tk >= x.haric ? 'üzerinde' : 'altında'}: ${tk >= x.haric ? '+' : '−'}${money(Math.abs(tk - x.haric))} (${tk >= x.haric ? '+' : '−'}${pct(Math.abs(tk / x.haric - 1) * 100)}), ${tl(tk / A)} TL/m² KDV hariç.`, `The quote is ${tk >= x.haric ? 'above' : 'below'} this calculation: ${tk >= x.haric ? '+' : '−'}${money(Math.abs(tk - x.haric))} (${pct(Math.abs(tk / x.haric - 1) * 100)}), TRY ${tl(tk / A)}/m² excl. VAT.`) : to.dataset.ilk;
+      const ly = $('ln-ym') as HTMLAnchorElement; if (alanOk) ly.search = `?a=${A}`;
       try {
         const s: Record<string, string> = {};
-        inputs.forEach((i) => (s[i.id] = i.value));
+        inputs.forEach((i) => { if (i.id) s[i.id] = i.value; });
         s._p = form.querySelector<HTMLButtonElement>('.seg [aria-pressed=true]')?.dataset.p || '';
         localStorage.setItem(KEY, JSON.stringify(s));
       } catch {}
@@ -260,10 +303,18 @@ import ToolInfo from './ToolInfo.astro';
     } catch {}
     const ay = (k: string) => { if (!k) return ''; const [y, m] = k.split('-').map(Number); return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString(EN ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' }); };
     $('src').textContent = son ? Tr(`Birim fiyat endeksleri: TÜİK Yİ-ÜFE ve TÜFE · son veri ${ay(son)} · her ay otomatik güncellenir.`, `Unit price indices: TurkStat PPI and CPI · latest ${ay(son)} · updated automatically every month.`) : Tr('Endeks verisi yüklenemedi; baz fiyatlar kullanılıyor.', 'Index data could not be loaded; base prices are used.');
-    prices();
-
-    form.addEventListener('input', calc);
-    form.addEventListener('change', calc);
+    // Öbür araçtan ya da yazıdan gelen alan: ?a=1500&k=3
+    const q = new URLSearchParams(location.search);
+    if (Number(q.get('a')) > 0) ($('alan') as HTMLInputElement).value = String(Number(q.get('a')));
+    if (Number(q.get('k')) > 0) ($('kat') as HTMLInputElement).value = String(Math.round(Number(q.get('k'))));
+    let basladi = false;
+    const girdi = (e: Event) => { if (!basladi && e.isTrusted) { basladi = true; olay('tool_start', 'kaba-yapi'); } calc(); if (e.type === 'change' && e.isTrusted) olay(R ? 'calc_valid' : 'calc_error', 'kaba-yapi'); };
+    form.addEventListener('input', girdi);
+    form.addEventListener('change', girdi);
+    $('ornek').addEventListener('click', () => {
+      ($('alan') as HTMLInputElement).value = '100'; ($('kat') as HTMLInputElement).value = '1';
+      (form.querySelector('.seg button[data-p=konut]') as HTMLButtonElement).click();
+    });
     form.addEventListener('submit', (e) => e.preventDefault());
     form.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.addEventListener('click', () => {
       form.querySelectorAll('.seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
@@ -276,12 +327,57 @@ import ToolInfo from './ToolInfo.astro';
       form.querySelectorAll('.seg button').forEach((x, i) => x.setAttribute('aria-pressed', String(i === 0)));
       calc();
     });
-    $('xlsx').addEventListener('click', async () => {
+    const indirExcel = async (formullu: boolean) => {
+      calc();
+      if (!R) return;
+      const x = R, o = ($('kdv') as HTMLSelectElement).selectedOptions[0], kdv = +o.dataset.kdv!, tev = +o.dataset.tev!;
+      const H = (a: string[]) => a.map((v) => ({ v, s: ST.head }));
+      const HS = Tr('Hesap', 'Calculation'), GS = Tr('Girdiler', 'Inputs');
+      // Girdiler sayfası: 1. satır başlık; 2 alan, 3 kat, 4–6 oranlar, 7–8 ek oranlar, 9 KDV, 10 tevkifat payı
+      const girdiler: Satir[] = [
+        { ad: Tr('Toplam inşaat alanı', 'Total construction area'), v: val('alan'), birim: 'm²', g: true },
+        { ad: Tr('Kat adedi', 'Number of storeys'), v: x.katOk ? val('kat') : null, birim: Tr('kat', 'no.'), g: true },
+        { ad: Tr('Beton oranı', 'Concrete ratio'), v: val('rb'), birim: 'm³/m²', g: true },
+        { ad: Tr('Donatı oranı', 'Reinforcement ratio'), v: val('rd'), birim: 'kg/m³', g: true },
+        { ad: Tr('Kalıp oranı', 'Formwork ratio'), v: val('rk'), birim: 'm²/m²', g: true },
+        { ad: Tr('Genel gider ve kâr', 'Overhead and profit'), v: val('gg'), birim: '%', g: true },
+        { ad: Tr('Beklenmeyen giderler', 'Contingency'), v: val('bk'), birim: '%', g: true },
+        { ad: Tr('KDV oranı', 'VAT rate'), v: kdv, birim: '%', g: true },
+        { ad: Tr('Tevkifat payı (onda)', 'Share of VAT withheld (tenths)'), v: tev, birim: '/10', g: true },
+        { ad: Tr('Yapı tipi oranları', 'Building type ratios'), v: form.querySelector('.seg [aria-pressed=true]')?.textContent?.trim() || '' },
+        { ad: Tr('Elle girilen fiyatların kaynağı', 'Source of typed prices'), v: ($('fk') as HTMLInputElement).value.trim() || '—' },
+      ];
+      const mf: Record<string, string> = { pb: `${GS}!B2*${GS}!B4`, pp: `${GS}!B2*${GS}!B4`, pd: `${GS}!B2*${GS}!B4*${GS}!B5/1000`, pi: `${GS}!B2*${GS}!B4*${GS}!B5/1000`, pk: `${GS}!B2*${GS}!B6` };
+      const rows: any[][] = [H(EN ? ['Item', 'Quantity', 'Unit', 'Base price (TRY)', 'Index factor', 'Unit price used (TRY)', 'Amount (TRY)', 'Price source'] : ['Kalem', 'Miktar', 'Birim', 'Baz fiyat (TL)', 'Endeks çarpanı', 'Kullanılan birim fiyat (TL)', 'Tutar (TL)', 'Fiyat kaynağı'])];
+      FID.forEach((k, i) => { const y = (x.satir as any)[k], elle = ham(k) > 0, n = i + 2, pr = form.querySelector<HTMLElement>(`.pr[data-id="${k}"]`)!; rows.push([{ v: AD[k], s: ST.text }, { v: y.miktar, s: ST.num, f: mf[k] }, EN && y.birim === 'ton' ? 't' : y.birim, { v: elle ? null : +pr.dataset.base!, s: ST.num, g: !elle }, { v: elle ? null : carpan[k], s: ST.hass, g: !elle }, elle ? { v: y.bf, s: ST.num, g: true } : { v: y.bf, s: ST.num, f: `D${n}*E${n}` }, { v: y.tutar, s: ST.num, f: `B${n}*F${n}` }, { v: elle ? ($('fk') as HTMLInputElement).value.trim() || Tr('Kullanıcı girişi', 'Typed by the user') : pr.querySelector('.pa')!.textContent!.split(' · ×')[0], s: ST.text }]); });
+      const T = (ad: string, v: number, f: string) => [{ v: ad, s: ST.totL }, ...Array(5).fill({ v: null, s: ST.totL }), { v, s: ST.totM, f }, { v: null, s: ST.totL }];
+      rows.push(T(Tr('Doğrudan maliyet', 'Direct cost'), x.dogrudan, 'SUM(G2:G6)'), T(Tr('KDV hariç bedel', 'Cost excl. VAT'), x.haric, `G7*(1+${GS}!B7/100)*(1+${GS}!B8/100)`), T(Tr('Hesaplanan KDV', 'VAT'), x.kdvTutar, `G8*${GS}!B9/100`), T(Tr('KDV dahil brüt', 'Gross incl. VAT'), x.brut, 'G8+G9'), T(Tr('Tevkifat kesintisi', 'VAT withheld'), x.kesinti, `G9*${GS}!B10/10`), T(Tr('Net tahsilat', 'Net received'), x.net, 'G10-G11'));
+      const hesap: Sheet = { name: HS, cols: [26, 13, 8, 15, 14, 18, 18, 34], rows, freeze: 1, landscape: true };
+      const c2 = ST.num;
+      const ozet: Satir[] = [
+        { ad: Tr('Beton', 'Concrete'), v: x.beton, birim: 'm³', f: `${HS}!B2` },
+        { ad: Tr('Donatı', 'Rebar'), v: x.donati, birim: Tr('ton', 't'), f: `${HS}!B3` },
+        { ad: Tr('Kalıp', 'Formwork'), v: x.kalip, birim: 'm²', f: `${HS}!B4` },
+        { ad: Tr('Doğrudan maliyet', 'Direct cost'), v: x.dogrudan, birim: 'TL', f: `${HS}!G7`, s: c2 },
+        { ad: Tr('KDV hariç bedel', 'Cost excl. VAT'), v: x.haric, birim: 'TL', f: `${HS}!G8`, s: c2, not: Tr('Doğrudan × (1 + genel gider ve kâr) × (1 + beklenmeyen)', 'Direct × (1 + overhead and profit) × (1 + contingency)') },
+        { ad: Tr('Hesaplanan KDV', 'VAT'), v: x.kdvTutar, birim: 'TL', f: `${HS}!G9`, s: c2 },
+        { ad: Tr('KDV dahil brüt tutar', 'Gross incl. VAT'), v: x.brut, birim: 'TL', f: `${HS}!G10`, s: c2 },
+        { ad: Tr('Tevkifat kesintisi', 'VAT withheld'), v: x.kesinti, birim: 'TL', f: `${HS}!G11`, s: c2, not: tev ? Tr(`KDV’nin ${tev}/10’u alıcı tarafından ödenir`, `${tev}/10 of the VAT is paid by the client`) : Tr('Tevkifat seçilmedi', 'No withholding selected') },
+        { ad: Tr('Satıcının net tahsilatı', 'Net received by the contractor'), v: x.net, birim: 'TL', f: `${HS}!G12`, s: c2 },
+        { ad: Tr('m² başına (brüt)', 'Per m² (gross)'), v: x.m2, birim: 'TL/m²', f: `${HS}!G10/${GS}!B2` },
+        ...(x.katBasi ? [{ ad: Tr('Kat başına (brüt)', 'Per storey (gross)'), v: x.katBasi, birim: 'TL', f: `${HS}!G10/${GS}!B3` }] : []),
+      ];
       try {
-        const kod = await ozetExcel({ baslik: Tr('Kaba yapı maliyet özeti', 'Structural frame cost summary'), arac: Tr('kaba yapı maliyet', 'structural frame cost'), etiket: 'KABA', satirlar: summary.split('\n'), girdiler: formGirdileri(form), en: EN, dosya: Tr('Kaba_yapi', 'Structural_frame') });
+        const kod = await ozetExcel({ baslik: Tr('Kaba yapı maliyet özeti', 'Structural frame cost summary'), arac: Tr('kaba yapı maliyet', 'structural frame cost'), etiket: 'KABA', proje: ($('pad') as HTMLInputElement).value.trim(), formullu, ozet, girdiler, hesap, en: EN, dosya: Tr('Kaba_yapi', 'Structural_frame'), sonGirdi,
+          surum: 'v3', fiyatTarihi: Tr(`Baz fiyatlar ${ay(BAZ)}; endeks ${son ? ay(son) : 'yüklenemedi'}`, `Base prices ${ay(BAZ)}; index ${son ? ay(son) : 'not loaded'}`),
+          haric: Tr('Kazı, dolgu, temel zemin işleri, duvar, ince işler, mekanik ve elektrik tesisat, asansör, cephe, arsa, proje, ruhsat ve harçlar.', 'Excavation, backfill, ground works, walls, finishes, mechanical and electrical works, lifts, façade, land, design, permits and fees.'),
+          yontem: Tr('Miktarlar alan × metraj oranı ile bulunur; ara değerler yuvarlanmaz.', 'Quantities are area × ratio; intermediate values are not rounded.') });
         $('copied').textContent = `${Tr('İndirildi', 'Downloaded')} · ${kod}`;
+        olay('export_created', 'kaba-yapi');
       } catch (e) { console.error(e); $('copied').textContent = Tr('Excel oluşturulamadı', 'Could not create the Excel file'); }
-    });
+    };
+    $('xlsx').addEventListener('click', () => indirExcel(false));
+    $('xlsxf').addEventListener('click', () => indirExcel(true));
     calc();
   }
   document.addEventListener('astro:page-load', boot);

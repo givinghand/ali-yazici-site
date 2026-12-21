@@ -3,7 +3,7 @@ title: "Fiyat farkı nasıl hesaplanır?"
 description: "Kamu yapım işlerinde F = An × B × (Pn − 1) formülü: katsayılar, temel ve güncel endeks, negatif fiyat farkı ve en sık yapılan hatalar."
 answer: "Kamu yapım işlerinde fiyat farkı F = An × B × (Pn − 1) formülüyle hesaplanır. An fiyat farkına esas hakediş tutarı, B sabit katsayı (0,90), Pn ise ağırlık katsayılarıyla çarpılmış güncel ve temel endeks oranlarının toplamıdır. Endeksler TÜİK'in Yİ-ÜFE alt sektör ve TÜFE serilerinden alınır; Pn 1'in altındaysa fark negatif çıkar ve kesilir."
 date: 2026-04-24
-updated: 2026-12-20
+updated: 2026-12-21
 category: Maliyet
 tags: [fiyat-farkı, hakediş, Yİ-ÜFE, TÜFE, kamu-ihale]
 ---
@@ -32,12 +32,19 @@ Bazı sözleşmelerde ağırlıklı formül yerine **genel endeks** yöntemi ön
 
 ## Bir örnek
 
-İhale Kasım 2025'te yapılmış, Kasım 2026 için iş programına göre 10.000.000 TL'lik iş öngörülmüş olsun. Genel endeks yönteminde Yİ-ÜFE bu dönemde %28 artmışsa:
+İhale Kasım 2025'te yapılmış, Kasım 2026 için iş programına göre 10.000.000 TL'lik iş öngörülmüş olsun. Aynı hakediş iki yöntemle iki ayrı sonuç verir:
 
-- Pn ≈ 1,28
-- F = 10.000.000 × 0,90 × (1,28 − 1) ≈ **2.520.000 TL**
+| | Genel endeks | Ağırlıklı formül |
+|---|---:|---:|
+| Kullanılan endeks | Yİ-ÜFE genel | TÜFE ve Yİ-ÜFE alt sektörleri |
+| Pn | 1,279969 | 1,344744 |
+| Hesap | 10.000.000 × 0,90 × 0,279969 | 10.000.000 × 0,90 × 0,344744 |
+| **Fiyat farkı** | **2.519.722,47 TL** | **3.102.698,82 TL** |
+| Araçta aç | [genel endeks örneği](/araclar/fiyat-farki/?ornek=genel) | [ağırlıklı örnek](/araclar/fiyat-farki/?ornek=1) |
 
-Yani yükleniciye hakedişe ek olarak yaklaşık 2,5 milyon TL fiyat farkı ödenir. Aynı hesabı aylık olarak yapıp kümülatif izlemek, nakit akışı planı için de gereklidir.
+Ağırlıklı sütunda örnek katsayılar kullanıldı: a = 0,30, b1 = 0,20, b2 = 0,20, b3 = 0,10, b4 = 0,05, b5 = 0,05, c = 0,10. Aradaki 582.976,35 TL, bu ağırlıklarla oluşan sepetin genel endeksten hızlı artmasından gelir; başka katsayılarla sonuç ters dönebilir. Hangi yöntemin geçerli olduğunu hesap değil sözleşme belirler.
+
+Fiyat farkını aylık aylık olarak hesaplayıp kümülatif izlemek, nakit akışı planı için de gereklidir.
 
 ## Negatif fiyat farkı
 
@@ -77,3 +84,9 @@ Fiyat farkı hakediş bedelinin bir parçası olarak faturalandığı için gene
 ## Kısaca
 
 Formülün kendisi basit; asıl iş, doğru katsayıyı, doğru ayı ve doğru endeks satırını her ay tutarlı biçimde kullanmakta. Bu yazı genel bir rehberdir: resmi hesapta sözleşmeniz, ihale dokümanınız ve TÜİK'in yayımladığı tablolar esastır.
+
+## Kaynaklar
+
+- [4734 sayılı Kamu İhale Kanununa göre ihale edilen yapım işlerinde uygulanacak fiyat farkına ilişkin esaslar (Resmî Gazete 31.08.2013, sayı 28751; Bakanlık metni)](https://webdosya.csb.gov.tr/db/yfk/icerikler//8-yap-m--sler-nde-uygulanacak-f-yat-fark-na--l-sk-n-esaslar-29.11.2013-ve-sonrasi-20190924100020.doc): formül ve katsayılar 5. maddede.
+- [TÜİK veri portalı](https://data.tuik.gov.tr): Yİ-ÜFE alt sektör ve TÜFE tabloları.
+- [Kamu İhale Kurumu](https://www.kik.gov.tr): güncel mevzuat ve kurul kararları.

@@ -1,14 +1,17 @@
-// İmzalı, korumalı Excel (.xlsx) üretici. Bağımlılık yok: OOXML parçaları elle yazılır, ZIP "store" ile paketlenir.
+// Belge numaralı, korumalı Excel (.xlsx) üretici. Bağımlılık yok: OOXML parçaları elle yazılır, ZIP "store" ile paketlenir.
 // Her sayfanın başına imza bandı eklenir; sayfalar ve çalışma kitabı yapısı SHA-512 parola karmasıyla kilitlenir,
 // kilitli hücreler seçilemez, baskı üst ve alt bilgisinde imza ve belge numarası yer alır, dosya "son hâl" olarak işaretlenir.
+// İki sürüm: hesap özeti (sabit değerler, kilitli) ve formüllü sürüm (girdi hücreleri açık, sonuçlar formülle yeniden hesaplanır).
 // Not: Excel koruması şifreleme değildir; amaç imzanın sıradan düzenlemeyle kaldırılamamasıdır.
 
-export type Cell = string | number | null | undefined | { v: string | number | null | undefined; s?: number };
+export type Cell = string | number | null | undefined | { v: string | number | null | undefined; s?: number; f?: string; g?: boolean };
+// f: formüllü sürümde yazılacak formül. Satır numaraları sayfanın kendi satırlarına göredir (imza bandı sonradan eklenir).
+// g: formüllü sürümde düzenlenebilen girdi hücresi.
 export interface Sheet { name: string; cols: number[]; rows: Cell[][]; merges?: string[]; freeze?: number; landscape?: boolean }
-export interface Imza { yazar: string; site: string; baslik: string; arac: string; kod: string; en: boolean }
+export interface Imza { yazar: string; site: string; baslik: string; arac: string; kod: string; en: boolean; formullu?: boolean }
 
 // Stil kimlikleri (cellXfs sırası)
-export const ST = { def: 0, title: 1, meta: 2, head: 3, text: 4, num: 5, money: 6, factor: 7, totL: 8, totM: 9, band: 10, bandS: 11, grp: 12, cell: 13, pct: 14, label: 15, wrap: 16, mid: 17 } as const;
+export const ST = { def: 0, title: 1, meta: 2, head: 3, text: 4, num: 5, money: 6, factor: 7, totL: 8, totM: 9, band: 10, bandS: 11, grp: 12, cell: 13, pct: 14, label: 15, wrap: 16, mid: 17, inNum: 18, inTxt: 19, hass: 20, inHass: 21 } as const;
 
 // Parola karması (ECMA-376 agile, SHA-512, 100.000 tur). Parola depoda yok; yalnız site sahibinde.
 const PW = { alg: 'SHA-512', salt: 'YMusyAvCdQ52bxWzm02tLg==', hash: 'LEZprRENeT1AuEyAuKlGUR9+jZbx0EkIxQiQNoY7i7tisn38IxpS4EQzaeXl656zwXEGo3wUDxTTUl3Tfi7wdg==', spin: 100000 };
@@ -19,7 +22,7 @@ const ref = (c: number, r: number) => `${colL(c)}${r + 1}`;
 
 const STYLES = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">
-<numFmts count="4"><numFmt numFmtId="164" formatCode="#,##0.00"/><numFmt numFmtId="165" formatCode="#,##0"/><numFmt numFmtId="166" formatCode="0.000"/><numFmt numFmtId="167" formatCode="0.0%"/></numFmts>
+<numFmts count="5"><numFmt numFmtId="164" formatCode="#,##0.00"/><numFmt numFmtId="165" formatCode="#,##0"/><numFmt numFmtId="166" formatCode="0.000"/><numFmt numFmtId="167" formatCode="0.0%"/><numFmt numFmtId="168" formatCode="#,##0.00########"/></numFmts>
 <fonts count="7">
 <font><sz val="10"/><color rgb="FF101418"/><name val="Calibri"/><family val="2"/></font>
 <font><b/><sz val="16"/><color rgb="FF101418"/><name val="Calibri"/><family val="2"/></font>
@@ -29,15 +32,16 @@ const STYLES = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <font><sz val="9"/><color rgb="FFB8C4CC"/><name val="Calibri"/><family val="2"/></font>
 <font><b/><sz val="10"/><color rgb="FF09706A"/><name val="Calibri"/><family val="2"/></font>
 </fonts>
-<fills count="5"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill>
+<fills count="6"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill>
 <fill><patternFill patternType="solid"><fgColor rgb="FF0B7D76"/><bgColor indexed="64"/></patternFill></fill>
 <fill><patternFill patternType="solid"><fgColor rgb="FF101418"/><bgColor indexed="64"/></patternFill></fill>
-<fill><patternFill patternType="solid"><fgColor rgb="FFE6F2F1"/><bgColor indexed="64"/></patternFill></fill></fills>
+<fill><patternFill patternType="solid"><fgColor rgb="FFE6F2F1"/><bgColor indexed="64"/></patternFill></fill>
+<fill><patternFill patternType="solid"><fgColor rgb="FFFFF7DB"/><bgColor indexed="64"/></patternFill></fill></fills>
 <borders count="3"><border><left/><right/><top/><bottom/><diagonal/></border>
 <border><left/><right/><top/><bottom style="thin"><color rgb="FFD5D9DD"/></bottom><diagonal/></border>
 <border><left/><right/><top style="medium"><color rgb="FF101418"/></top><bottom/><diagonal/></border></borders>
 <cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>
-<cellXfs count="18">
+<cellXfs count="22">
 <xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/>
 <xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/>
 <xf numFmtId="0" fontId="2" fillId="0" borderId="0" xfId="0" applyFont="1" applyAlignment="1"><alignment wrapText="1" vertical="top"/></xf>
@@ -56,15 +60,22 @@ const STYLES = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <xf numFmtId="0" fontId="4" fillId="0" borderId="1" xfId="0" applyFont="1" applyBorder="1" applyAlignment="1"><alignment wrapText="1" vertical="top"/></xf>
 <xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment wrapText="1" vertical="top"/></xf>
 <xf numFmtId="0" fontId="0" fillId="0" borderId="1" xfId="0" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="top"/></xf>
+<xf numFmtId="164" fontId="0" fillId="5" borderId="1" xfId="0" applyNumberFormat="1" applyFill="1" applyBorder="1" applyAlignment="1" applyProtection="1"><alignment vertical="top"/><protection locked="0"/></xf>
+<xf numFmtId="0" fontId="0" fillId="5" borderId="1" xfId="0" applyFill="1" applyBorder="1" applyAlignment="1" applyProtection="1"><alignment horizontal="left" wrapText="1" vertical="top" indent="1"/><protection locked="0"/></xf>
+<xf numFmtId="168" fontId="0" fillId="0" borderId="1" xfId="0" applyNumberFormat="1" applyBorder="1" applyAlignment="1"><alignment vertical="top"/></xf>
+<xf numFmtId="168" fontId="0" fillId="5" borderId="1" xfId="0" applyNumberFormat="1" applyFill="1" applyBorder="1" applyAlignment="1" applyProtection="1"><alignment vertical="top"/><protection locked="0"/></xf>
 </cellXfs>
 <cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>
 </styleSheet>`;
+
+// Formüldeki satır numaralarını imza bandı kadar aşağı kaydırır (B3 → B8, 'Girdiler'!$B$3 → 'Girdiler'!$B$8)
+const kaydir = (f: string, off: number) => f.replace(/(\$?\b[A-Z]{1,2}\$?)(\d+)\b/g, (_, k, n) => `${k}${+n + off}`);
 
 function sheetXml(sh: Sheet, im: Imza, tarih: string) {
   const n = sh.cols.length, son = colL(n - 1);
   const band: Cell[][] = [
     [{ v: `${im.yazar} · ${im.site}`, s: ST.band }, ...Array(n - 1).fill({ v: null, s: ST.band })],
-    [{ v: `${im.kod} · ${tarih} · ${im.en ? 'generated with the original tool and design of ' : ''}${im.site}${im.en ? '; protected document' : ' özgün aracı ve tasarımıyla üretilmiştir; korumalı belge'}`, s: ST.bandS }, ...Array(n - 1).fill({ v: null, s: ST.bandS })],
+    [{ v: `${im.kod} · ${tarih} · ${im.en ? 'generated with the original tool and design of ' : ''}${im.site}${im.en ? (im.formullu ? '; recalculable version, yellow cells are editable' : '; protected calculation summary') : ` özgün aracı ve tasarımıyla üretilmiştir; ${im.formullu ? 'formüllü sürüm, sarı hücreler düzenlenebilir' : 'korumalı hesap özeti'}`}`, s: ST.bandS }, ...Array(n - 1).fill({ v: null, s: ST.bandS })],
     [{ v: im.baslik, s: ST.title }],
     [{ v: `${im.arac} · ${sh.name}`, s: ST.meta }],
     [],
@@ -75,7 +86,10 @@ function sheetXml(sh: Sheet, im: Imza, tarih: string) {
   const sd = rows.map((r, ri) => {
     const cs = r.map((c, ci) => {
       const o = c && typeof c === 'object' ? c : { v: c as any, s: typeof c === 'number' ? ST.num : ST.cell };
-      const s = o.s ?? 0, v = o.v;
+      const v = o.v, f = im.formullu ? (o as any).f as string | undefined : undefined;
+      let s = o.s ?? 0;
+      if (im.formullu && (o as any).g) s = typeof v === 'number' || v == null ? (s === ST.hass ? ST.inHass : ST.inNum) : ST.inTxt;
+      if (f) return `<c r="${ref(ci, ri)}" s="${s}"${typeof v === 'string' ? ' t="str"' : ''}><f>${esc(kaydir(f, off))}</f>${v === null || v === undefined || (typeof v === 'number' && !Number.isFinite(v)) ? '' : `<v>${esc(String(v))}</v>`}</c>`;
       if (v === null || v === undefined || v === '') return s ? `<c r="${ref(ci, ri)}" s="${s}"/>` : '';
       if (typeof v === 'number') return Number.isFinite(v) ? `<c r="${ref(ci, ri)}" s="${s}"><v>${v}</v></c>` : `<c r="${ref(ci, ri)}" s="${s}"/>`;
       return `<c r="${ref(ci, ri)}" s="${s}" t="inlineStr"><is><t xml:space="preserve">${esc(String(v))}</t></is></c>`;
@@ -86,7 +100,7 @@ function sheetXml(sh: Sheet, im: Imza, tarih: string) {
   const fr = (sh.freeze ?? 0) + off;
   const pane = sh.freeze ? `<pane ySplit="${fr}" topLeftCell="A${fr + 1}" activePane="bottomLeft" state="frozen"/>` : '';
   const ft = esc(`&L&8${im.yazar} · ${im.site}&C&8${im.kod}&R&8&P / &N`);
-  const hd = esc(`&L&8&K0B7D76${im.site}&R&8${im.baslik}`);
+  const hd = esc(`&L&8&K0B7D76${im.site}&R&8${im.baslik.replace(/&/g, '&&')}`);
   return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
 <sheetPr><pageSetUpPr fitToPage="1"/></sheetPr><dimension ref="A1:${son}${rows.length}"/>
@@ -94,7 +108,7 @@ function sheetXml(sh: Sheet, im: Imza, tarih: string) {
 <sheetFormatPr defaultRowHeight="15"/>
 <cols>${sh.cols.map((w, i) => `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`).join('')}</cols>
 <sheetData>${sd}</sheetData>
-<sheetProtection algorithmName="${PW.alg}" hashValue="${PW.hash}" saltValue="${PW.salt}" spinCount="${PW.spin}" sheet="1" objects="1" scenarios="1" selectLockedCells="1" selectUnlockedCells="1"/>
+<sheetProtection algorithmName="${PW.alg}" hashValue="${PW.hash}" saltValue="${PW.salt}" spinCount="${PW.spin}" sheet="1" objects="1" scenarios="1"${im.formullu ? '' : ' selectLockedCells="1" selectUnlockedCells="1"'}/>
 <mergeCells count="${merges.length}">${merges.map((m) => `<mergeCell ref="${m}"/>`).join('')}</mergeCells>
 <pageMargins left="0.4" right="0.4" top="0.6" bottom="0.6" header="0.3" footer="0.3"/>
 <pageSetup paperSize="9" orientation="${sh.landscape ? 'landscape' : 'portrait'}" fitToWidth="1" fitToHeight="0"/>
@@ -130,20 +144,20 @@ export function xlsx(sheets: Sheet[], im: Imza) {
   const now = new Date(); const iso = now.toISOString().replace(/\.\d+Z$/, 'Z');
   const tarih = now.toLocaleString(im.en ? 'en-GB' : 'tr-TR', { dateStyle: 'medium', timeStyle: 'short' });
   const names = sheets.map((s) => s.name.replace(/[\\/?*[\]:]/g, ' ').slice(0, 31));
-  const custom = [['_MarkAsFinal', 'bool', 'true'], [im.en ? 'Author' : 'Hazırlayan', 'lpwstr', im.yazar], [im.en ? 'Source' : 'Kaynak', 'lpwstr', im.site], [im.en ? 'Document no' : 'Belge no', 'lpwstr', im.kod]];
+  const custom = [['_MarkAsFinal', 'bool', im.formullu ? 'false' : 'true'], [im.en ? 'Author' : 'Hazırlayan', 'lpwstr', im.yazar], [im.en ? 'Source' : 'Kaynak', 'lpwstr', im.site], [im.en ? 'Document no' : 'Belge no', 'lpwstr', im.kod]];
   const files: [string, string][] = [
     ['[Content_Types].xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((_, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}<Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/><Override PartName="/docProps/app.xml" ContentType="application/vnd.openxmlformats-officedocument.extended-properties+xml"/><Override PartName="/docProps/custom.xml" ContentType="application/vnd.openxmlformats-officedocument.custom-properties+xml"/></Types>`],
     ['_rels/.rels', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/><Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties" Target="docProps/app.xml"/><Relationship Id="rId4" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/custom-properties" Target="docProps/custom.xml"/></Relationships>`],
     ['docProps/core.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>${esc(im.baslik)}</dc:title><dc:subject>${esc(im.arac)}</dc:subject><dc:creator>${esc(im.yazar)}</dc:creator><cp:keywords>${esc(`${im.site} ${im.kod}`)}</cp:keywords><dc:description>${esc(`${im.yazar} · ${im.site} · ${im.kod}`)}</dc:description><cp:lastModifiedBy>${esc(im.yazar)}</cp:lastModifiedBy><cp:contentStatus>Final</cp:contentStatus><dcterms:created xsi:type="dcterms:W3CDTF">${iso}</dcterms:created><dcterms:modified xsi:type="dcterms:W3CDTF">${iso}</dcterms:modified></cp:coreProperties>`],
+<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>${esc(im.baslik)}</dc:title><dc:subject>${esc(im.arac)}</dc:subject><dc:creator>${esc(im.yazar)}</dc:creator><cp:keywords>${esc(`${im.site} ${im.kod}`)}</cp:keywords><dc:description>${esc(`${im.yazar} · ${im.site} · ${im.kod}`)}</dc:description><cp:lastModifiedBy>${esc(im.yazar)}</cp:lastModifiedBy>${im.formullu ? '' : '<cp:contentStatus>Final</cp:contentStatus>'}<dcterms:created xsi:type="dcterms:W3CDTF">${iso}</dcterms:created><dcterms:modified xsi:type="dcterms:W3CDTF">${iso}</dcterms:modified></cp:coreProperties>`],
     ['docProps/app.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"><Application>Microsoft Excel</Application><DocSecurity>0</DocSecurity><Company>${esc(im.site)}</Company><Manager>${esc(im.yazar)}</Manager><HyperlinkBase>https://${esc(im.site)}/</HyperlinkBase></Properties>`],
     ['docProps/custom.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/custom-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">${custom.map(([k, t, v], i) => `<property fmtid="{D5CDD505-2E9C-101B-9397-08002B2CF9AE}" pid="${i + 2}" name="${esc(k)}"><vt:${t}>${esc(v)}</vt:${t}></property>`).join('')}</Properties>`],
     ['xl/workbook.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><workbookPr/><workbookProtection workbookAlgorithmName="${PW.alg}" workbookHashValue="${PW.hash}" workbookSaltValue="${PW.salt}" workbookSpinCount="${PW.spin}" lockStructure="1"/><bookViews><workbookView xWindow="0" yWindow="0" windowWidth="28800" windowHeight="15000"/></bookViews><sheets>${names.map((nm, i) => `<sheet name="${esc(nm)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join('')}</sheets><definedNames>${names.map((nm, i) => `<definedName name="_xlnm.Print_Titles" localSheetId="${i}">'${esc(nm.replace(/'/g, "''"))}'!$1:$2</definedName>`).join('')}</definedNames></workbook>`],
+<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><workbookPr/><workbookProtection workbookAlgorithmName="${PW.alg}" workbookHashValue="${PW.hash}" workbookSaltValue="${PW.salt}" workbookSpinCount="${PW.spin}" lockStructure="1"/><bookViews><workbookView xWindow="0" yWindow="0" windowWidth="28800" windowHeight="15000"/></bookViews><sheets>${names.map((nm, i) => `<sheet name="${esc(nm)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join('')}</sheets><definedNames>${names.map((nm, i) => `<definedName name="_xlnm.Print_Titles" localSheetId="${i}">'${esc(nm.replace(/'/g, "''"))}'!$1:$2</definedName>`).join('')}</definedNames>${im.formullu ? '<calcPr calcId="191029" fullCalcOnLoad="1"/>' : ''}</workbook>`],
     ['xl/_rels/workbook.xml.rels', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${sheets.map((_, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join('')}<Relationship Id="rId${sheets.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`],
     ['xl/styles.xml', STYLES],
@@ -164,34 +178,46 @@ export function indir(blob: Blob, name: string) {
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 
-// Basit araçlar için: özet satırları ("Etiket: değer") ve formdaki girdilerden imzalı çalışma kitabı
-export function formGirdileri(form: HTMLElement): [string, string][] {
-  const out: [string, string][] = [];
-  form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input, select').forEach((e) => {
-    if ((e as HTMLInputElement).type === 'hidden' || (e as HTMLInputElement).type === 'file' || e.closest('[hidden]')) return;
-    const lab = e.closest('label');
-    const ad = (lab?.querySelector('span')?.textContent || lab?.textContent || e.getAttribute('aria-label') || e.name || e.id || '').replace(/\s+/g, ' ').trim();
-    const v = e instanceof HTMLSelectElement ? e.selectedOptions[0]?.textContent?.trim() || '' : (e as HTMLInputElement).type === 'checkbox' ? ((e as HTMLInputElement).checked ? '✓' : '—') : e.value || e.placeholder || '';
-    if (ad) out.push([ad, v]);
-  });
-  return out;
+// Basit araçlar için: sayılar ayrı hücrede, birimi yanında; altında sürüm, fiyat tarihi, hariçler ve son giriş zamanı.
+export interface Satir { ad: string; v: string | number | null; birim?: string; not?: string; s?: number; f?: string; g?: boolean; toplam?: boolean }
+export interface OzetGirdi {
+  baslik: string; arac: string; etiket: string; proje: string; en: boolean; dosya: string; formullu?: boolean;
+  ozet: Satir[]; girdiler: Satir[]; hesap?: Sheet;
+  surum: string; fiyatTarihi: string; haric: string; yontem?: string; sonGirdi: Date;
 }
-export async function ozetExcel(o: { baslik: string; arac: string; etiket: string; satirlar: string[]; girdiler: [string, string][]; en: boolean; dosya: string }) {
-  const L = (v: string) => ({ v, s: ST.label });
-  const oz = o.satirlar.map((s) => { const i = s.indexOf(': '); return i > 0 && i < 60 ? [L(s.slice(0, i)), { v: s.slice(i + 2), s: ST.wrap }] : [{ v: s, s: ST.label }, null]; });
-  const kod = await belgeNo(o.etiket, JSON.stringify([o.satirlar, o.girdiler]));
+export async function ozetExcel(o: OzetGirdi) {
+  const L = (v: string, s: number = ST.label) => ({ v, s });
+  const t = (tr: string, en: string) => (o.en ? en : tr);
+  const satir = (x: Satir): Cell[] => [L(x.ad, x.toplam ? ST.totL : ST.label), { v: x.v, s: x.s ?? (typeof x.v === 'number' ? (x.toplam ? ST.totM : ST.num) : ST.wrap), f: x.f, g: x.g }, { v: x.birim || null, s: x.toplam ? ST.totL : ST.cell }, { v: x.not || null, s: x.toplam ? ST.totL : ST.text }];
+  const kod = await belgeNo(o.etiket, JSON.stringify([o.proje, o.ozet.map((x) => [x.ad, x.v]), o.girdiler.map((x) => [x.ad, x.v])]));
+  const zaman = o.sonGirdi.toLocaleString(o.en ? 'en-GB' : 'tr-TR', { dateStyle: 'medium', timeStyle: 'short' });
+  const proje = o.proje || t('Adsız proje', 'Untitled project');
+  const bas = (...a: string[]) => a.map((v) => ({ v, s: ST.head }));
+  const W = (v: string) => ({ v, s: ST.wrap });
+  const alt: Cell[][] = [
+    [],
+    [L(t('Proje', 'Project')), W(proje)],
+    [L(t('Sürüm', 'Version')), W(o.surum)],
+    [L(t('Fiyat ve veri tarihi', 'Price and data date')), W(o.fiyatTarihi)],
+    [L(t('Hariç tutulanlar', 'Exclusions')), W(o.haric)],
+    ...(o.yontem ? [[L(t('Yöntem', 'Method')), W(o.yontem)]] : []),
+    [L(t('Son geçerli giriş', 'Last valid input')), W(zaman)],
+  ];
+  const oz = [bas(t('Gösterge', 'Measure'), t('Değer', 'Value'), t('Birim', 'Unit'), t('Açıklama', 'Note')), ...o.ozet.map(satir), ...alt];
+  const merge = alt.map((r, i) => (r.length ? `B${1 + o.ozet.length + i + 1}:D${1 + o.ozet.length + i + 1}` : '')).filter(Boolean);
   const yil = new Date().getFullYear();
   const kn = [
-    [L(o.en ? 'Prepared by' : 'Hazırlayan'), 'Ali K. Yazıcı'],
-    [L(o.en ? 'Source' : 'Kaynak'), `https://alikyazici.com${location.pathname}`],
-    [L(o.en ? 'Document no' : 'Belge no'), kod],
-    [L(o.en ? 'Rights' : 'Hak'), { v: o.en ? `© ${yil} Ali K. Yazıcı. Produced with the original method and design of the alikyazici.com ${o.arac}. The signature, document number and source are an integral part of this document; it may not be reproduced or distributed with them removed or without attribution.` : `© ${yil} Ali K. Yazıcı. Bu belge alikyazici.com ${o.arac} aracının özgün yöntemi ve tasarımıyla üretilmiştir. İmza, belge numarası ve kaynak bilgisi belgenin ayrılmaz parçasıdır; kaldırılarak ya da kaynak gösterilmeden çoğaltılamaz, dağıtılamaz.`, s: ST.wrap }],
+    [L(t('Hazırlayan', 'Prepared by')), 'Ali K. Yazıcı'],
+    [L(t('Kaynak', 'Source')), `https://alikyazici.com${location.pathname}`],
+    [L(t('Belge no', 'Document no')), kod],
+    [L(t('Hak', 'Rights')), { v: t(`© ${yil} Ali K. Yazıcı. Bu belge alikyazici.com ${o.arac} aracının özgün yöntemi ve tasarımıyla üretilmiştir. Hazırlayan, belge numarası ve kaynak bilgisi belgenin ayrılmaz parçasıdır; kaldırılarak ya da kaynak gösterilmeden çoğaltılamaz, dağıtılamaz.`, `© ${yil} Ali K. Yazıcı. Produced with the original method and design of the alikyazici.com ${o.arac}. The author, document number and source are an integral part of this document; it may not be reproduced or distributed with them removed or without attribution.`), s: ST.wrap }],
   ];
   const blob = xlsx([
-    { name: o.en ? 'Summary' : 'Özet', cols: [44, 70], rows: oz },
-    { name: o.en ? 'Inputs' : 'Girdiler', cols: [52, 40], rows: [[{ v: o.en ? 'Input' : 'Girdi', s: ST.head }, { v: o.en ? 'Value' : 'Değer', s: ST.head }], ...o.girdiler.map(([a, b]) => [{ v: a, s: ST.text }, { v: b, s: ST.text }])], freeze: 1 },
-    { name: o.en ? 'Imprint' : 'Künye', cols: [20, 90], rows: kn },
-  ], { yazar: 'Ali K. Yazıcı', site: 'alikyazici.com', baslik: o.baslik, arac: o.arac, kod, en: o.en });
-  indir(blob, `${o.dosya}_${new Date().toISOString().slice(0, 10)}_${kod.slice(-8)}.xlsx`);
+    { name: t('Özet', 'Summary'), cols: [40, 24, 12, 48], rows: oz, merges: merge },
+    { name: t('Girdiler', 'Inputs'), cols: [46, 24, 12, 48], rows: [bas(t('Girdi', 'Input'), t('Değer', 'Value'), t('Birim', 'Unit'), t('Açıklama', 'Note')), ...o.girdiler.map(satir)], freeze: 1 },
+    ...(o.hesap ? [o.hesap] : []),
+    { name: t('Künye', 'Imprint'), cols: [20, 90], rows: kn },
+  ], { yazar: 'Ali K. Yazıcı', site: 'alikyazici.com', baslik: `${o.baslik} · ${proje}`, arac: o.arac, kod, en: o.en, formullu: o.formullu });
+  indir(blob, `${o.dosya}${o.formullu ? t('_formullu', '_formulas') : ''}_${new Date().toISOString().slice(0, 10)}_${kod.slice(-8)}.xlsx`);
   return kod;
 }

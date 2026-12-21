@@ -3,7 +3,7 @@ title: "The critical path in a programme"
 description: "From the work breakdown structure to dependencies, from duration estimates to the critical path: how to build a work programme that is actually used on site, and how to keep it up to date."
 answer: "The critical path is the longest chain of dependent activities in a work programme; any delay on it delays project completion directly. A usable programme is built by setting up the work breakdown structure (WBS), defining dependencies and durations, finding the critical path, levelling resources and updating against a baseline regularly."
 date: 2026-05-15
-updated: 2026-12-20
+updated: 2026-12-21
 category: Planlama
 tags: [work-programme, critical-path, CPM, Primavera, planning]
 ---
@@ -25,6 +25,25 @@ Duration = quantity ÷ (number of crews × crew productivity). The productivitie
 ## 4. The critical path
 
 The critical path is the chain of activities from start to finish **with zero float**. Each day of delay on this chain pushes the finish date by one day. In practice you need to watch not only the critical path but also "near-critical" activities with a few days of float; a small disruption makes them critical.
+
+### Example with six activities
+
+Split the structural work of one floor into six activities. Durations are working days and the first activity starts at the end of day 0.
+
+| Activity | Predecessor | Duration | ES | EF | LS | LF | Float |
+|---|---|---:|---:|---:|---:|---:|---:|
+| A Column and wall rebar | – | 3 | 0 | 3 | 0 | 3 | **0** |
+| B Column and wall concrete | A | 2 | 3 | 5 | 3 | 5 | **0** |
+| C Slab formwork | B | 5 | 5 | 10 | 5 | 10 | **0** |
+| D Preparing service sleeves | A | 3 | 3 | 6 | 7 | 10 | 4 |
+| E Slab rebar and sleeve fixing | C, D | 4 | 10 | 14 | 10 | 14 | **0** |
+| F Slab concrete | E | 1 | 14 | 15 | 14 | 15 | **0** |
+
+**Forward pass:** ES is the largest EF of the predecessors; EF = ES + duration. E waits for C (10) and D (6), so it starts on day 10. **Backward pass:** LF is the smallest LS of the successors; LS = LF − duration. **Float** = LS − ES.
+
+The critical path is **A–B–C–E–F** and the floor takes 15 days. If the sleeves are four days late the floor is not delayed; on the fifth day the critical path moves to D. One day lost on formwork goes straight to day 16.
+
+The table sets the plan; using it is a chain. Enter the critical activities with headcounts in the **[three-week look-ahead template](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, record what happened by the hour in the [daily report](/en/posts/daily-site-report-guide), and read its value at month end with [earned value](/en/posts/earned-value-analysis-evm).
 
 ## 5. Resource levelling
 

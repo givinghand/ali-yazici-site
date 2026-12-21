@@ -71,9 +71,9 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
       <canvas id="hero-cv" data-mode="center" aria-label={T('Çelik raflar, raylar, stacker crane, çatı, elektrik ve konveyörlerle sıfırdan kurulup çalışan otomatik depo çizimi', 'Drawing of an automated warehouse built from scratch, steel racks, rails, stacker cranes, roof, electrics and conveyors, then running')} role="img"></canvas>
       <div class="hx-copy">
         <p class="hx-chip"><b></b><span id="role" data-roles={JSON.stringify(t.roles)}>{t.roles[0]}</span><span class="caret"></span></p>
-        <h1 class="hx-name" aria-label="Ali K. Yazıcı">
+        <h1 class="hx-name"><span class="sr">Ali K. Yazıcı</span>
           {nameWords.map((w, wi) => <span class="hx-w" aria-hidden="true">{[...w].map((c, ci) => <span class="ch" style={`--c:${nameIdx(wi, ci)}`}>{c}</span>)}</span>)}
-          <span class="hx-shine" aria-hidden="true">{nameWords.map((w) => <span>{[...w].map((c) => <span>{c}</span>)}</span>)}</span>
+          <span class="hx-shine" aria-hidden="true">{nameWords.map((w) => <span>{[...w].map((c) => <span data-c={c}></span>)}</span>)}</span>
         </h1>
         <p class="hx-lede">{t.tagline}</p>
         <div class="hx-cta">

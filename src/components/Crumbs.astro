@@ -1,0 +1,15 @@
+---
+// Sayfa yolu (Ana sayfa / Araçlar / …) ve BreadcrumbList yapısal verisi. ld={false}: şema sayfada zaten varsa.
+import { PUBLIC_SITE } from '../data/site';
+import { home, tt, type Lang } from '../i18n';
+interface Props { lang?: Lang; items: [string, string?][]; ld?: boolean }
+const { lang = 'tr', items, ld = true } = Astro.props;
+const T = tt(lang);
+const all: [string, string?][] = [[T('Ana sayfa', 'Home'), home(lang)], ...items];
+const abs = (p: string) => PUBLIC_SITE + (p.endsWith('/') || p.includes('#') ? p : p + '/');
+const j = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: all.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(u ? { item: abs(u) } : {}) })) };
+---
+<nav class="crumb" aria-label={T('Sayfa yolu', 'Breadcrumb')}>
+  <ol>{all.map(([n, u], i) => <li>{u ? <a href={u}>{n}</a> : <span aria-current="page">{n}</span>}{i < all.length - 1 && <i aria-hidden="true">/</i>}</li>)}</ol>
+</nav>
+{ld && <script type="application/ld+json" set:html={JSON.stringify(j)} />}

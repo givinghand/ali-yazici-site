@@ -2,8 +2,9 @@
 // Yapı yaklaşık birim maliyeti hesaplayıcı (TR/EN). Değerler Bakanlık tebliğinden (src/data/yapi-maliyet.ts);
 // EUR karşılığı için TCMB kuru public/data/piyasa.json'dan okunur. Hesap tarayıcıda yapılır.
 import Base from '../layouts/Base.astro';
+import Crumbs from './Crumbs.astro';
 import PageStage from './PageStage.astro';
-import { GRUPLAR, YIL, RG } from '../data/yapi-maliyet';
+import { GRUPLAR, YIL, RG, ONCEKI, SINIRLAR } from '../data/yapi-maliyet';
 import { PERSON_ID } from '../data/site';
 import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang }
@@ -26,12 +27,12 @@ const faq = tr ? [
 ];
 const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }, { '@type': 'WebApplication', name: T(`Yapı yaklaşık maliyet hesaplama ${YIL}`, `Approximate building cost calculator ${YIL}`), applicationCategory: 'BusinessApplication', operatingSystem: 'Web', inLanguage: lang, offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' }, author: { '@id': PERSON_ID }, isAccessibleForFree: true }] };
 ---
-<Base lang={lang} title={T(`Yapı yaklaşık maliyet hesaplama ${YIL} (m² birim maliyet)`, `Approximate building cost calculator ${YIL} (Türkiye)`)} description={T(`${YIL} yapı yaklaşık birim maliyetleriyle inşaat maliyeti hesaplama: yapı sınıfı ve grubunu seçin, alanı girin; KDV dahil toplam, m² maliyeti ve EUR karşılığı anında çıkar.`, `Calculate building cost with Türkiye's ${YIL} approximate unit costs: pick the building class and group, enter the area, and get the total, cost per m² and EUR equivalent.`)} darkTop>
+<Base lang={lang} title={T(`${YIL} Yapı Yaklaşık Maliyet Hesaplama – 18 Grup`, `Türkiye Building Unit Cost Calculator ${YIL} – 18 Groups`)} description={T(`Yapı sınıfını, grubu ve inşaat alanını seçin. ${YIL} birim bedeliyle toplam maliyeti, KDV etkisini ve kapsamı görün.`, `Pick the building class, group and floor area. See the total at Türkiye's official ${YIL} unit costs, the VAT effect and what the figure covers.`)} darkTop>
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
   <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-204'], [T('Tür', 'Type'), T('Yayında', 'Live')], [T('Veri', 'Data'), `RG ${RG.sayi}`], ['Rev.', `${YIL}.02`]]}>
   <header class="phead wrap" style="padding-bottom:28px">
-    <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a> · {T('Yayında', 'Live')}</p>
-    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T(`Yapı yaklaşık maliyeti ${YIL}.`, `Building unit cost ${YIL}.`)}</h1>
+    <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('Yapı yaklaşık maliyeti', 'Building unit cost')]]} />
+    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Yapı yaklaşık maliyeti hesaplama', 'Building unit cost calculator')}</h1>
     <p class="lede">{T(`Bakanlığın ${YIL} birim maliyetleriyle yaklaşık yapı maliyeti; KDV ve güncel kurla EUR karşılığı.`, `Approximate building cost from the Ministry's ${YIL} unit costs, with VAT and the EUR equivalent at today's rate.`)}</p>
   </header>
   </PageStage>
@@ -40,12 +41,17 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
     <form id="ym" class="inputs" autocomplete="off">
       <fieldset>
         <legend>{T('Yapı', 'Building')}</legend>
+        <label for="y"><span>{T('Tebliğ yılı', 'Communiqué year')}</span><span class="in"><select id="y" name="y"><option value={YIL} selected>{YIL} · RG {RG.tarih}</option><option value={ONCEKI.yil}>{ONCEKI.yil} · RG {ONCEKI.rg.tarih}</option></select></span></label>
+        <p class="note" id="y-not"></p>
         <label for="g"><span>{T('Sınıf ve grup', 'Class and group')}</span><span class="in"><select id="g" name="g">{GRUPLAR.map((g) => <option value={g.id} data-tl={g.tl} selected={g.id === 'III.B'}>{g.id} · {fmt(g.tl)} TL/m²</option>)}</select></span></label>
         <p class="note" id="g-ex"></p>
-        <label for="a"><span>{T('Toplam inşaat alanı', 'Total floor area')}</span><span class="in"><input id="a" name="a" type="number" inputmode="decimal" min="0" step="10" value="1500" /><em>m²</em></span></label>
-        <label for="k"><span>{T('KDV', 'VAT')}</span><span class="in"><select id="k" name="k">{[[0, T('Hariç', 'Excluded')], [1, '%1'], [10, '%10'], [20, '%20']].map(([v, n]) => <option value={v} selected={v === 20}>{n}</option>)}</select></span></label>
+        <label for="a"><span>{T('Toplam inşaat alanı', 'Total floor area')}</span><span class="in"><input id="a" name="a" type="number" inputmode="decimal" min="0" step="any" value="1500" aria-describedby="e-a" /><em>m²</em></span><small class="err" id="e-a" hidden></small></label>
+        <label for="k"><span>{T('KDV', 'VAT')}</span><span class="in"><select id="k" name="k">{[[0, T('Hariç', 'Excluded')], [1, T('%1', '1%')], [10, T('%10', '10%')], [20, T('%20', '20%')]].map(([v, n]) => <option value={v} selected={v === 20}>{n}</option>)}</select></span></label>
       </fieldset>
-      <p class="note">{T(`Kaynak: ${RG.tarih} tarihli, ${RG.sayi} sayılı Resmî Gazete. Birim maliyetler %15 genel gider ve %10 yüklenici kârı içerir, KDV hariçtir.`, `Source: Official Gazette no. ${RG.sayi}, ${RG.tarih}. Unit costs include 15% overheads and 10% contractor profit and exclude VAT.`)}</p>
+      <fieldset>
+        <legend>{T('Sınıf sınırları', 'Class limits')}</legend>
+        <dl class="snr">{SINIRLAR.map((x) => <div><dt>{x[tr ? 'tr' : 'en'][0]}</dt><dd>{x[tr ? 'tr' : 'en'][1]} <span class="snb">{x.g.map((g) => <button type="button" data-g={g}>{g}</button>)}</span></dd></div>)}</dl>
+      </fieldset>
     </form>
     <div class="out" aria-live="polite">
       <div class="total bp">
@@ -54,17 +60,26 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
         <div class="sub2"><div><small>{T('KDV hariç', 'Excl. VAT')}</small><b id="o-net">—</b></div><div><small>{T('m² birim maliyet', 'Unit cost per m²')}</small><b id="o-m2">—</b></div><div><small>{T('EUR karşılığı', 'EUR equivalent')}</small><b id="o-eur">—</b></div></div>
       </div>
       <p class="note" id="o-kur"></p>
-      <p class="note">{T('Bu rakam yönetmelik referansıdır; arsa, proje ve ruhsat giderlerini içermez. Kaba yapı için kalem kalem hesap: ', 'This is a regulatory reference and excludes land, design and permit costs. For an item-by-item frame estimate: ')}<a class="link" href={href('/araclar/kaba-yapi-maliyet', lang)}>{T('kaba yapı maliyet motoru', 'structural frame cost engine')}</a>. {T('Tablonun nasıl kullanıldığı: ', 'How the table is used: ')}<a class="link" href={post}>{T('2026 yapı yaklaşık birim maliyetleri yazısı', 'the 2026 unit costs post')}</a>.</p>
+      <details class="kps" open>
+        <summary>{T('Bu bedel neleri kapsıyor?', 'What does this figure cover?')}</summary>
+        <ul>
+          <li><b>{T('Dahil:', 'Included:')}</b> {T('%15 genel gider ve %10 yüklenici kârı ile yapının tamamlanmış hâli.', 'the finished building, with 15% overheads and 10% contractor profit.')}</li>
+          <li><b>{T('Hariç:', 'Excluded:')}</b> {T('KDV, arsa bedeli, çevre düzenlemesi ve yapı dışındaki elektrik, su, kanalizasyon, doğal gaz ve zemin iyileştirme işleri.', 'VAT, land, landscaping and off-building electricity, water, sewer, gas and ground improvement works.')}</li>
+          <li><b>{T('Amacı:', 'Purpose:')}</b> {T('mimarlık ve mühendislik hizmet bedellerinin hesabına esastır; piyasa teklifi değildir.', 'the basis for architecture and engineering fees in Türkiye; it is not a market quote.')}</li>
+          <li><a href={RG.url} target="_blank" rel="noopener">{T(`Tebliğ: Resmî Gazete ${RG.tarih}, sayı ${RG.sayi}`, `Communiqué: Official Gazette ${RG.tarih}, no. ${RG.sayi} (Turkish)`)}</a></li>
+        </ul>
+      </details>
+      <p class="note">{T('Yalnız betonarme karkas için: ', 'For the concrete frame only: ')}<a class="link" id="ln-ky" href={href('/araclar/kaba-yapi-maliyet', lang)}>{T('aynı alanın kaba inşaat maliyeti', 'structural frame cost for the same area')}</a>. {T('Tablonun nasıl kullanıldığı: ', 'How the table is used: ')}<a class="link" href={post}>{T('2026 yapı yaklaşık birim maliyetleri yazısı', 'the 2026 unit costs post')}</a>.</p>
     </div>
   </section>
 
   <section class="wrap ym-tab" style="padding-bottom:clamp(64px,8vw,120px)">
     <h2>{T(`${YIL} yapı yaklaşık birim maliyetleri tablosu`, `${YIL} approximate building unit costs table`)}</h2>
-    <p class="note">{T('Değerler TL/m², KDV hariç. Örnek yapılar tebliğdeki listeden kısaltılmıştır.', 'Values in TRY/m², excluding VAT. Example buildings are shortened from the list in the communiqué.')}</p>
+    <p class="note">{T(`Değerler TL/m², KDV hariç; ${RG.gecerli} tarihinden geçerli. Örnek yapılar kısaltılmıştır, tam liste: `, `Values in TRY/m², excluding VAT, valid from ${RG.gecerli}. Example buildings are shortened; full list: `)}<a class="link" href={RG.url} target="_blank" rel="noopener">{T(`Resmî Gazete ${RG.sayi}`, `Official Gazette ${RG.sayi}`)}</a>. {T('Gruba dokununca hesaba taşınır.', 'Tap a group to use it in the calculation.')}</p>
     <div class="ym-scroll">
       <table>
-        <thead><tr><th>{T('Sınıf', 'Class')}</th><th>{T('Grup', 'Group')}</th><th class="r">TL/m²</th><th>{T('Örnek yapılar', 'Example buildings')}</th></tr></thead>
-        <tbody>{GRUPLAR.map((g) => <tr><td>{SINIF_AD[sinif(g.id)][tr ? 0 : 1]}</td><td><b>{g.id}</b></td><td class="r num">{fmt(g.tl)}</td><td>{tr ? g.tr : g.en}</td></tr>)}</tbody>
+        <thead><tr><th>{T('Sınıf', 'Class')}</th><th>{T('Grup', 'Group')}</th><th class="r">{YIL} TL/m²</th><th class="r">{ONCEKI.yil} TL/m²</th><th>{T('Örnek yapılar', 'Example buildings')}</th></tr></thead>
+        <tbody>{GRUPLAR.map((g) => <tr id={`g-${g.id}`}><td>{SINIF_AD[sinif(g.id)][tr ? 0 : 1]}</td><td><a class="gl" href={`?g=${g.id}`} data-g={g.id}>{g.id}</a></td><td class="r num">{fmt(g.tl)}</td><td class="r">{fmt(ONCEKI.tl[g.id])}</td><td>{tr ? g.tr : g.en}</td></tr>)}</tbody>
       </table>
     </div>
     <h2 style="margin-top:56px">{T('Sık sorulanlar', 'FAQ')}</h2>
@@ -86,6 +101,13 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
   .in input { text-align: right }
   .in select option { background: var(--paper); color: var(--ink) }
   .in em { flex: none; font: 500 12.5px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px }
+  .err { grid-column: 1 / -1; color: var(--bad); font-size: 13.5px }
+  .in.bad { border-color: var(--bad) }
+  .snr { margin: 0; font-size: 14.5px } .snr div { padding: 8px 0; border-bottom: 1px solid var(--rule) } .snr dt { font-weight: 700 } .snr dd { margin: 2px 0 0; color: var(--ink-2) }
+  .snb { display: inline-flex; gap: 6px; flex-wrap: wrap; vertical-align: middle }
+  .snb button { min-height: 32px; padding: 0 10px; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--acc-ink); font: 600 13px var(--mono); cursor: pointer }
+  .kps { border: 1px solid var(--rule); background: var(--paper-2); padding: 12px 16px; margin: 14px 0 } .kps summary { cursor: pointer; font-weight: 700; min-height: 28px } .kps ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14.5px }
+  .gl { font: 700 15px var(--mono); color: var(--acc-ink); text-underline-offset: 3px; display: inline-block; padding: 6px 0 }
   .note { font-size: 14px; color: var(--ink-2); margin: 8px 0 16px }
   .total { padding: 28px; border-radius: 2px }
   .total > span { color: #a9bed3; font-size: 15px }
@@ -108,7 +130,8 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
 </style>
 
 <script>
-  import { GRUPLAR } from '../data/yapi-maliyet';
+  import { GRUPLAR, ONCEKI, YIL, RG } from '../data/yapi-maliyet';
+  import { olay } from '../scripts/olay';
   const EN = document.documentElement.lang === 'en';
   const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   const n0 = (n: number, d = 0) => n.toLocaleString(EN ? 'en-GB' : 'tr-TR', { maximumFractionDigits: d, minimumFractionDigits: d });
@@ -119,25 +142,38 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
     const f = document.getElementById('ym') as HTMLFormElement | null;
     if (!f || f.dataset.on) return;
     f.dataset.on = '1';
-    const g = f.querySelector<HTMLSelectElement>('#g')!, a = f.querySelector<HTMLInputElement>('#a')!, k = f.querySelector<HTMLSelectElement>('#k')!;
+    const g = f.querySelector<HTMLSelectElement>('#g')!, a = f.querySelector<HTMLInputElement>('#a')!, k = f.querySelector<HTMLSelectElement>('#k')!, y = f.querySelector<HTMLSelectElement>('#y')!;
     try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s) { g.value = s.g; a.value = s.a; k.value = s.k; } } catch {}
+
+    // Yazıdan, tablodan ya da öbür araçtan gelen seçim: ?g=III.B&a=1500
+    const q = new URLSearchParams(location.search);
+    if (GRUPLAR.some((x) => x.id === q.get('g'))) g.value = q.get('g')!;
+    if (Number(q.get('a')) > 0) a.value = String(Number(q.get('a')));
     const $ = (id: string) => document.getElementById(id)!;
     const run = () => {
       const gr = GRUPLAR.find((x) => x.id === g.value) || GRUPLAR[0];
-      const area = Math.max(0, parseFloat(a.value) || 0), kdv = parseFloat(k.value) || 0;
-      const net = area * gr.tl, tot = net * (1 + kdv / 100);
+      const area = Number(a.value.trim().replace(',', '.')), ok = a.value.trim() !== '' && area > 0, kdv = parseFloat(k.value) || 0;
+      const eski = +y.value !== YIL, bf = eski ? ONCEKI.tl[gr.id] : gr.tl;
+      const net = area * bf, tot = net * (1 + kdv / 100);
       $('g-ex').textContent = (EN ? 'Examples: ' : 'Örnekler: ') + (EN ? gr.en : gr.tr);
-      $('o-total').textContent = tl(tot);
+      $('y-not').textContent = eski ? (EN ? `${ONCEKI.yil} values, for comparison only. The ${YIL} communiqué has applied since ${RG.gecerli}.` : `${ONCEKI.yil} bedelleri, yalnız karşılaştırma için. ${RG.gecerli} tarihinden beri ${YIL} tebliği geçerli.`) : (EN ? `Valid from ${RG.gecerli} until the ${YIL + 1} communiqué is published.` : `${RG.gecerli} tarihinden, ${YIL + 1} tebliği yayımlanana kadar geçerli.`);
+      const e = $('e-a'); e.hidden = ok; e.textContent = ok ? '' : (EN ? 'Enter an area above zero, e.g. 1500.' : 'Sıfırdan büyük bir alan girin, ör. 1500.');
+      a.closest('.in')!.classList.toggle('bad', !ok); a.setAttribute('aria-invalid', String(!ok));
+      $('o-total').textContent = ok ? tl(tot) : '—';
       $('o-kdvl').textContent = kdv ? (EN ? `(incl. ${kdv}% VAT)` : `(KDV %${kdv} dahil)`) : (EN ? '(excl. VAT)' : '(KDV hariç)');
-      $('o-net').textContent = tl(net);
-      $('o-m2').textContent = tl(gr.tl * (1 + kdv / 100));
-      $('o-eur').textContent = eur ? `€${n0(tot / eur)}` : '—';
-      $('o-kur').textContent = eur ? (EN ? `EUR at CBRT selling rate ${n0(eur, 4)} (${kurTarih}).` : `EUR, TCMB döviz satış kuru ${n0(eur, 4)} ile (${kurTarih}).`) : '';
+      $('o-net').textContent = ok ? tl(net) : '—';
+      $('o-m2').textContent = tl(bf * (1 + kdv / 100));
+      $('o-eur').textContent = eur && ok && !eski ? `€${n0(tot / eur)}` : '—';
+      $('o-kur').textContent = eur && !eski ? (EN ? `EUR at CBRT selling rate ${n0(eur, 4)} (${kurTarih}).` : `EUR, TCMB döviz satış kuru ${n0(eur, 4)} ile (${kurTarih}).`) : '';
       document.querySelectorAll('.ym-tab tbody tr').forEach((tr, i) => tr.classList.toggle('on', GRUPLAR[i]?.id === gr.id));
+      if (ok) ($('ln-ky') as HTMLAnchorElement).search = `?a=${area}`;
       try { localStorage.setItem(KEY, JSON.stringify({ g: g.value, a: a.value, k: k.value })); } catch {}
     };
-    f.addEventListener('input', run);
-    f.addEventListener('change', run);
+    let basladi = false;
+    const girdi = (e: Event) => { if (!basladi && e.isTrusted) { basladi = true; olay('tool_start', 'yapi-maliyet'); } run(); if (e.type === 'change' && e.isTrusted) olay(Number(a.value) > 0 ? 'calc_valid' : 'calc_error', 'yapi-maliyet'); };
+    f.addEventListener('input', girdi);
+    f.addEventListener('change', girdi);
+    document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); g.value = b.dataset.g!; run(); if (b.tagName === 'A') { history.replaceState(history.state, '', `?g=${g.value}`); f.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }));
     run();
     if (!eur) fetch(`${BASE}data/piyasa.json`, { cache: 'no-cache' }).then((r) => r.json()).then((j) => { eur = j?.kur?.EUR?.satis || 0; kurTarih = j?.kur?.tarih || ''; run(); }).catch(() => {});
   }

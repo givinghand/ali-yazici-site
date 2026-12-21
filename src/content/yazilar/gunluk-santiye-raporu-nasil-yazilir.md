@@ -3,6 +3,7 @@ title: "Günlük şantiye raporu nasıl yazılır?"
 description: "Günlük şantiye raporunda neler olmalı? Hava durumu, ekip ve ekipman sayıları, yapılan işler, gelen malzeme, talimatlar, gecikmeler ve fotoğraflar: örnek düzen, sık yapılan hatalar ve raporun hakediş ile gecikme taleplerindeki önemi."
 answer: "Günlük şantiye raporu, o gün sahada ne olduğunu kayda geçiren kısa belgedir. Tarih ve hava durumu, taşeron bazında ekip ve ekipman sayıları, bölge bölge yapılan işler, gelen malzeme, alınan talimatlar ve denetimler, yaşanan gecikme ve sorunlar ile fotoğrafları içerir. Aynı gün yazılır ve imzalanır; ek iş, hakediş ve süre uzatımı taleplerinde en güçlü dayanaklardan biridir."
 date: 2026-08-10
+updated: 2026-12-21
 category: Saha notları
 tags: [şantiye-yönetimi, raporlama, doküman, hakediş, temel-bilgi]
 ---
@@ -33,15 +34,29 @@ tags: [şantiye-yönetimi, raporlama, doküman, hakediş, temel-bilgi]
 
 | Bölüm | Örnek kayıt |
 |---|---|
-| Hava | Açık, 24 °C, rüzgâr hafif |
-| Ekip | Kalıp: 18 · Demir: 12 · Beton: 6 · İnce iş: 9 |
-| Ekipman | Kule vinç 1 (çalıştı) · Beton pompası 1 (14:00–18:00) |
-| Yapılan iş | B blok 4. kat döşeme kalıbı %80; A blok 2. kat kolon donatısı tamamlandı |
+| Hava | 24 °C, 10:15–11:45 yağmur |
+| Ekip | Kalıp: gündüz 18, akşam 10 (4 kişi iki vardiyada) · Demir: 12 · Beton: 6 · Elektrik: 4 · Mekanik: 5 · Net 51 kişi |
+| Ekipman | Kule vinç 1 · Beton pompası 1 (12:30–17:00) |
+| Yapılan iş | B blok 4. kat döşeme betonu 46 m³; A blok 2. kat kolon donatısı tamamlandı |
 | Malzeme | C30/37 hazır beton 46 m³ (irsaliye no. …); Ø16 donatı 12 ton |
 | Talimat | Kontrol mühendisi: A blok merdiven donatısı revizyon C'ye göre düzeltilecek |
-| Denetim | B blok 3. kat döşeme döküm onayı verildi; 6 adet küp numune alındı |
-| Gecikme | Pompa 1,5 saat geç geldi; B blok dökümü 14:00'e kaydı |
+| Denetim | B blok 4. kat döşeme döküm onayı verildi; 6 adet küp numune alındı |
+| Gecikme | Yağış 1,50 saat, beton ekibi 6 kişi (F-0412) · Vinç beklemesi 0,75 saat, kalıp ekibi 18 kişi (F-0416) |
 | Fotoğraf | F-0412 … F-0420 |
+
+Bekleme saatini kişi sayısıyla çarpın: yağış 6 × 1,50 = 9,0, vinç 18 × 0,75 = 13,5 adam-saat. O gün toplam **2,25 saat** ve **22,5 adam-saat** kayıp var. "Yağmur nedeniyle iş aksadı" cümlesi bir talebe dayanak olmaz, bu iki satır olur.
+
+## Bir gecikmenin izi
+
+| Tarih | Belge | İçerik |
+|---|---|---|
+| 10 Ağustos | Günlük rapor | Yağış 10:15–11:45, döküm başlangıcı 12:30'a kaydı, F-0412 |
+| 10 Ağustos | Döküm onay formu | Onay saati ve hava notu rapordaki saatle aynı |
+| 11 Ağustos | Gecikme bildirimi | Sözleşmenin bildirim maddesine atıf, rapor ve fotoğraf ekli |
+| 14 Ağustos | Haftalık program | B blok 4. kat dökümünün bolluğu: 0 gün, etki yarım gün |
+| 31 Ağustos | Aylık talep dosyası | Aynı nedenli günlerin toplamı ve kritik yola etkisi |
+
+Zincirin değeri tutarlılığındadır: saat, bölge ve fotoğraf numarası beş belgede de aynıysa itiraz edecek yer kalmaz. Bildirim süresi sözleşmeden sözleşmeye değişir; ilk hafta öğrenilip şablonun üstüne yazılmalıdır.
 
 ## Sık yapılan hatalar
 

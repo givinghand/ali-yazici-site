@@ -3,6 +3,7 @@ title: "Site culture: New Zealand vs Türkiye"
 description: "Differences I saw while working on a housing site in Auckland: the consent and inspection process, quantity and ordering discipline, documentation, team structure, and what could be carried over to Türkiye."
 answer: "Key differences I saw on an Auckland housing site: work is planned around staged council inspections, quantity and ordering discipline is tighter, documentation is digital and complete, and teams are smaller and specialised. Türkiye's strengths are speed and problem-solving on site."
 date: 2026-08-21
+updated: 2026-12-21
 category: Kariyer
 tags: [new-zealand, construction-site, cost, career, abroad]
 ---
@@ -12,6 +13,8 @@ After high-rise and housing sites in Türkiye, working on a housing project in A
 ## Consent and inspection
 
 In New Zealand, once the **building consent** is granted, the work progresses through **inspections** carried out by council inspectors who visit the site at set stages. At stages such as foundations, reinforcement, framing and services before they are closed in, you do not move to the next stage without approval. The result: the work programme is planned around inspection bookings, and "we'll fix it later" is not an option.
+
+A simple example shows the effect on the calendar: if the pre-line inspection finds a single defect, the wall cannot be closed and a new appointment is needed. If that is three working days away and a four-person plasterboard crew is waiting behind it, the loss is 3 days × 4 people = **12 man-days**, while the repair itself may take half an hour. The figures are chosen to illustrate the effect and do not belong to a particular project. The habit that came out of this on site: an **internal inspection** with the same list one day earlier.
 
 ## Quantity and ordering discipline
 

@@ -3,11 +3,25 @@ title: "Şantiye taşeron yönetim prosedürü"
 description: "Sözleşme, hakediş ve ücret güvencesi, saha izleme ve yaptırım merdiveni: taşeronun işi zamanında ve ek pazarlığa açmadan bitirmesini sağlayan, işçi ücretini güvenceye alan sistemli bir yönetim modeli."
 answer: "Etkili taşeron yönetimi, kozun iş başlamadan kurulmasına dayanır: doğru taşeron seçimi, net kapsam ve yaptırım maddeleri içeren sözleşme, işçi ücretini güvenceye alan hakediş ve belge kapısı, erken uyarı göstergeleri ve önceden ilan edilmiş bir yaptırım merdiveni. Kapanışta kesin hesap ve teminat iadesi aynı sisteme bağlanır."
 date: 2026-12-19
+updated: 2026-12-21
 category: Saha notları
 tags: [taşeron, sözleşme, hakediş, teminat, saha-yönetimi]
 ---
 
 Bu prosedür, taşeronun yapması gerekeni zamanında, eksiksiz ve ek pazarlığa açmadan yapmasını sağlayan, işçi ücretlerini güvenceye alan ve ana yüklenicinin kozunu iş sonuna kadar elde tutan bir yönetim modelidir. Kapsamı sözleşme hazırlığından kesin hesap ve teminat iadesine kadar taşeronun tüm süreci; taşeronun kullandığı alt taşeronlar da dahil.
+
+## Bir sayfalık özet
+
+| Aşama | Karar | Belge | Ödeme kuralı |
+|---|---|---|---|
+| İmzadan önce | Taşeron yeterli mi, kapsam matrisi tamam mı? | Ön yeterlilik formu, kapsam matrisi | Avans yalnızca teminat karşılığı |
+| Mobilizasyon | Kadro ve başlangıç toplantısı uygun mu? | İşçi listesi, toplantı tutanağı | Belgesiz personele giriş kartı yok |
+| Her hafta | Kişi sayısı ve ilerleme ardışık günlerde plan altında mı? | Puantaj, haftalık plan | Altındaysa yazılı uyarı, ödeme değişmez |
+| Her hakediş | Önceki ayın ücret ve SGK belgeleri geldi mi? | Belge kapısı listesi | Belge yoksa ödeme bekler |
+| Aksama | Hangi basamaktayız? | İhtar, tutanak, NCR | Kesinti ya da ikame ifa |
+| Kapanış | Eksikler ve kesin hesap bitti mi? | Eksik listesi, ibra | Teminat, son belgeden sonra |
+
+Karar ve ödeme adımlarının her biri sözleşmede bir maddeye dayanmalıdır; dayanaklar [5. bölümde](#5-sözleşme-maddeleri), imzadan önceki kontroller [taşeron sözleşmesinde 8 kontrol](/yazilar/taseron-sozlesmesinde-teknik-ofis-kontrolu) yazısında. Süre, oran ve tutarlar için kendi sözleşmeniz esastır.
 
 ## 1. Temel ilke
 

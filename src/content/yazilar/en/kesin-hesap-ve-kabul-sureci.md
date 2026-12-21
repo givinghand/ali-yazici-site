@@ -3,7 +3,7 @@ title: "Final account and acceptance"
 description: "Provisional acceptance, the snag list, final quantities, the final account file and final acceptance: what needs to be prepared so that money and bonds are released when the job ends."
 answer: "At project end the order is: before provisional acceptance the contractor prepares its own snag list, the acceptance committee's list is cleared, final quantities and the final account file are prepared, final acceptance releases the bond, and a close-out report is written. If this stage is rushed, the final payment can be delayed for months."
 date: 2026-10-09
-updated: 2026-12-20
+updated: 2026-12-21
 category: Kalite
 tags: [final-account, provisional-acceptance, final-acceptance, bond, technical-office]
 ---
@@ -17,6 +17,21 @@ Weeks before the work is complete, a **pre-inspection** should be made: work tha
 ## 2. The snag list
 
 Defects found during acceptance are entered in a list with the person responsible and a closing date. The list should include photographs and locations; each closed item should be documented the same way. This routine is the end-of-project version of the [stage approval](/en/posts/new-zealand-vs-turkey-construction-site-culture) logic in the quality process.
+
+One closed and one open record look like this:
+
+| Field | EK-001 | EK-002 |
+|---|---|---|
+| Location | Block B, level 3, flat 12 bathroom | Block B, level 3, flat 12 living room |
+| Description | Cracked wall tile | Sill sealant missing |
+| Owner | Tiling subcontractor | Joinery subcontractor |
+| Target date | 2 Oct 2026 | 5 Oct 2026 |
+| Photo | F-1182 (before), F-1207 (after) | F-1183 (before) |
+| Verified by | Supervising engineer | – |
+| Closed on | 1 Oct 2026 | – |
+| Status | **Signed off** | **Open** |
+
+What closes an item is not the repair but **the name and date of the person who verified it**. A line without an after photo and a verifier counts as open. The template counts the same way: every line with a description that has not been signed off is open, and empty lines are not counted.
 
 ## 3. Final quantities
 

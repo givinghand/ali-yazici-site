@@ -3,6 +3,7 @@
 // Liste, bir derginin içindekiler sayfası gibi kaynakça biçiminde dizilir.
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
+import { fmtDate } from '../data/site';
 import { tt, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
@@ -50,7 +51,10 @@ const rev = new Date().toISOString().slice(0, 7).replace('-', '.');
                     <cite>{p.data.title}.</cite>{' '}
                     <span class="pp-v">{p.data.venue}{p.data.series && `, ${p.data.series}`}.</span>
                     <span class="pp-tags"><span>{typ(p.data.type)}</span>{p.data.wip && <span class="pp-wipt">{T('Çalışma aşamasında', 'Work in progress')}</span>}{p.data.lang !== lang && <span>{T('İngilizce', 'In Turkish')}</span>}</span>
-                    <span class="pp-x">{p.data.abstract.length > 260 ? p.data.abstract.slice(0, p.data.abstract.lastIndexOf(' ', 260)) + ' …' : p.data.abstract}</span>
+                    {p.data.finding && <span class="pp-x"><b>{T('Bulgu', 'Finding')}:</b> {p.data.finding}</span>}
+                    {p.data.scope && <span class="pp-x"><b>{T('Kapsam', 'Scope')}:</b> {p.data.scope}</span>}
+                    {p.data.next && <span class="pp-x"><b>{T('Sürüm', 'Version')} {p.data.version}{p.data.updated && ` · ${fmtDate(p.data.updated, lang)}`}:</b> {p.data.next}</span>}
+                    {!p.data.finding && <span class="pp-x">{p.data.abstract.length > 260 ? p.data.abstract.slice(0, p.data.abstract.lastIndexOf(' ', 260)) + ' …' : p.data.abstract}</span>}
                   </span>
                 </a>
               </li>

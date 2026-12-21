@@ -3,6 +3,7 @@ title: "ASRS standartları: FEM, EN ve VDI rehberi"
 description: "Otomatik depo (ASRS) projelerinde kullanılan FEM 9.xxx ve 10.2.xx, EN 15512, EN 15620, EN 16681, EN 528, VDI 4486 gibi standartların her birinin hangi işe denk geldiği ve resmi kaynak linkleri."
 answer: "ASRS projelerinde raf yapısının hesabı EN 15512, toleranslar EN 15620, deprem tasarımı EN 16681, stacker crane güvenliği EN 528, çevrim süresi FEM 9.851, kabul ve erişilebilirlik testi FEM 9.222 ile yapılır. FEM sektör kılavuzu, EN Avrupa normu, VDI ise Alman mühendisler birliğinin yönergesidir."
 date: 2026-12-11
+updated: 2026-12-21
 category: Kalite
 tags: [ASRS, FEM, EN 15512, EN 528, standartlar, raf-sistemleri, stacker-crane, otomatik-depo]
 ---
@@ -22,23 +23,23 @@ Kısa cevap: raf yapısının hesabı **EN 15512**, toleranslar **EN 15620**, de
 
 ## Tek tabloda standartlar
 
-| İş / soru | Ana standart | Destekleyen belge |
-|---|---|---|
-| Raf çelik yapısının statik hesabı | EN 15512 | FEM 10.2.20 (çözümlü örnek), EN 1993 |
-| Raf montaj toleransları, sehim ve boşluklar | EN 15620 | FEM 9.831-1, FEM 9.832 (miniload) |
-| Depremde raf tasarımı | EN 16681 | FEM 10.2.08, EN 1998, TBDY 2018 |
-| Raf siparişinde teknik şartname | EN 15629 | FEM 10.2.03 |
-| Rafın kullanımı, hasar ve periyodik muayene | EN 15635 | FEM 10.2.04, FEM 10.2.16 |
-| Terimler ve tanımlar | EN 15878 | FEM 9.001, FEM 9.101 |
-| Stacker crane (S/R makinesi) güvenliği | EN 528 | FEM 9.842, FEM 9.754 (miniload) |
-| Stacker crane çelik yapı ve mekanizma hesabı | FEM 9.311, FEM 9.512 | FEM 9.881 (tahrik seçimi) |
-| Çevrim süresi ve saatlik kapasite | FEM 9.851 | FEM 9.860 (mekik/shuttle sistemleri) |
-| Kabul testi ve erişilebilirlik (availability) | FEM 9.222 | FEM 9.221, VDI 4486, FEM 9.201 |
-| Raf ile makine arasındaki arayüzler | FEM 9.841 | FEM 10.2.10 |
-| Depo zemini düzlemselliği | FEM 10.2.14 | EN 15620 |
-| Konveyör güvenliği | EN 619 | — |
-| Makine mevzuatı (CE) | 2006/42/AT → (AB) 2023/1230 | Makine Emniyeti Yönetmeliği |
-| Yangın ve sprinkler | EN 12845, FM DS 8-9, NFPA 13 | Binaların Yangından Korunması Hakkında Yönetmelik |
+| İş | Ana belge ve baskı | Destekleyen | Kapsam | İlgili ekip | Kabulde istenecek kayıt |
+|---|---|---|---|---|---|
+| Raf çelik yapısının statik hesabı | **EN 15512:2020 + A1:2022** | FEM 10.2.20 (2021), EN 1993 | Palet rafı; raf taşıyıcılı binada Eurocode ile birlikte | Statik | Onaylı hesap raporu |
+| Montaj toleransı, sehim ve boşluk | **EN 15620:2021** | FEM 9.831-1 (2012), FEM 9.832 (2001) | Raf ve palet boşlukları; makine ve zemin hariç | Montaj, harita | Yüksüz ve yüklü ölçüm tutanağı |
+| Depremde raf tasarımı | **EN 16681:2016** | FEM 10.2.08 (2011), EN 1998 | Deprem bölgesindeki palet rafı | Statik | Spektrum ve zemin sınıfı yazılı hesap |
+| Raf siparişinde şartname | **EN 15629:2008** | FEM 10.2.03 (2003) | İşverenin vereceği yük, palet, zemin bilgisi | İşveren, satın alma | İmzalı bilgi formu |
+| Kullanım, hasar ve muayene | **EN 15635:2008** | FEM 10.2.04 (2001), FEM 10.2.16 (2017) | İşletme dönemi, hasar sınıfları | İşletme | Yıllık muayene raporu |
+| Terimler ve tanımlar | **EN 15878:2010** | FEM 9.001, FEM 9.101 (2016) | Ortak sözlük | Sözleşme | Şartnamede tanım maddesi |
+| Stacker crane güvenliği | **EN 528:2021 + A1:2022** | FEM 9.842 (2014), FEM 9.754 (1988) | Raya bağlı S/R makinesi | Makine | CE uygunluk beyanı, koruma testi |
+| Crane yapısı ve mekanizması | **FEM 9.311 (1978), FEM 9.512 (1997)** | FEM 9.881 (2000) | Çelik yapı, tahrik ve kaldırma | Makine | Yorulma ve sınıf hesabı |
+| Çevrim süresi ve kapasite | **FEM 9.851 (2003)** | FEM 9.860 (2017, mekik) | Tek ve çift çevrim | Otomasyon | Ölçülmüş çevrim tablosu |
+| Kabul testi ve erişilebilirlik | **FEM 9.222 (1989)** | FEM 9.221 (1981), VDI 4486, FEM 9.201 (2025) | Sistemin tamamı, duruş hesabı | Devreye alma, işveren | Test süresi ve duruş kaydı |
+| Raf ile makine arayüzü | **FEM 9.841 (2012)** | FEM 10.2.10 (2012) | Raf, ray, makine, bina sınırları | Koordinasyon | İmzalı arayüz listesi |
+| Depo zemini düzlemselliği | **FEM 10.2.14-1 (2018)** | EN 15620:2021 | Zemin toleransı ve oturma | İnşaat, harita | Montaj öncesi kot haritası |
+| Konveyör güvenliği | **EN 619:2022** | — | Birim yük taşıyan konveyörler | Makine | CE beyanı, acil durdurma testi |
+| Makine mevzuatı (CE) | **2006/42/AT; 20.01.2027’den sonra (AB) 2023/1230** | Makine Emniyeti Yönetmeliği | Makine ve hat bütünü | Makine, hukuk | Teknik dosya ve beyan |
+| Yangın ve sprinkler | **EN 12845:2015 + A1:2019, FM DS 8-9, NFPA 13** | EN 12845-2:2024 (ESFR) | Sigortacının kabul ettiği baskı | Yangın, sigorta | Sigortacı onayı, akış testi |
 
 ## 1. Raf yapısı
 
@@ -92,7 +93,7 @@ FEM'in raf grubu (FEM R&S), EN standartlarının arasını dolduran kodlar yayı
 
 ### EN 528 — Raya bağlı S/R makinelerinin güvenliği
 
-**Ne işe yarar:** Stacker crane'in güvenlik gereklerini tanımlar: operatörlü kullanımdan tam otomatiğe kadar çalışma biçimleri, koridor sonu ve çarpışma önlemleri, bakımda güvenli erişim, elektromanyetik uyumluluk. Makineyi CE işaretiyle piyasaya süren üreticinin ana referansıdır. Güncel sürüm **EN 528:2021** (2008 sürümünün yerini aldı).
+**Ne işe yarar:** Stacker crane'in güvenlik gereklerini tanımlar: operatörlü kullanımdan tam otomatiğe kadar çalışma biçimleri, koridor sonu ve çarpışma önlemleri, bakımda güvenli erişim, elektromanyetik uyumluluk. Makineyi CE işaretiyle piyasaya süren üreticinin ana referansıdır. Güncel sürüm **EN 528:2021 + A1:2022** (2008 sürümünün yerini aldı).
 
 **Resmi kaynak:** [BSI — EN 528:2021](https://knowledge.bsigroup.com/products/rail-dependent-storage-and-retrieval-equipment-safety-requirements-for-s-r-machines)
 
@@ -148,6 +149,15 @@ Türkiye'de ayrıca **Binaların Yangından Korunması Hakkında Yönetmelik** u
 5. **Deprem ve yangın kararını erken alın:** EN 16681 ve sprinkler seçimi tonajı ve maliyeti en çok oynatan iki karardır.
 
 Bu kararların bütçeye etkisini görmek için [ASRS anahtar teslim hesap motorunu](/araclar/asrs-anahtar-teslim) deneyebilirsiniz.
+
+## Değişiklik günlüğü
+
+| Tarih | Ne değişti? |
+|---|---|
+| 21.12.2026 | Tabloya baskı yılı, kapsam, ilgili ekip ve kabul kaydı sütunları eklendi. EN 528 için A1:2022 eki, EN 619 için 2022 baskısı ve ESFR sprinkler için EN 12845-2:2024 işlendi. FEM yılları federasyonun yayın listesinden kontrol edildi. |
+| 11.12.2026 | İlk yayın. |
+
+Sırada izlenen değişiklik: (AB) 2023/1230 sayılı Makine Tüzüğü 20 Ocak 2027'de uygulanmaya başlıyor. Bu tarihten sonra teslim edilecek makinelerde CE beyanının hangi mevzuata göre verildiğini sorun.
 
 ## Sık sorulan sorular
 

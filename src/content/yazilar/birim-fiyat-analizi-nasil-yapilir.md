@@ -3,7 +3,7 @@ title: "Birim fiyat analizi nasıl yapılır?"
 description: "Malzeme, işçilik ve makine girdilerinden birim fiyata: analiz yapısı, verim ve fire varsayımları, genel gider ve kâr, analizlerin güncel tutulması."
 answer: "Birim fiyat analizi, bir iş kaleminin birim fiyatını malzeme, işçilik ve makine girdilerinden kurar: her girdi miktarı (verim ve fire dahil) birim fiyatıyla çarpılır, toplama genel gider ve kâr eklenir. Analizin değeri, fiyat değiştiğinde neyin değiştiğini göstermesidir; teklif, ek iş ve taşeron pazarlığında dayanak olur."
 date: 2026-03-20
-updated: 2026-12-20
+updated: 2026-12-21
 category: Maliyet
 tags: [birim-fiyat, analiz, teklif, maliyet, teknik-ofis]
 ---
@@ -52,7 +52,17 @@ Rakamlar yöntemi göstermek için seçilmiş örnek değerlerdir; kendi rayiçl
 | Genel gider ve kâr | %25 | 231,98 |
 | **Birim fiyat (KDV hariç)** | | **1.159,92** |
 
-Şimdi tek bir varsayımı değiştirelim: ekip günde 16 değil **12 m²** yapıyorsa birim işçilik 475 TL'ye çıkar ve birim fiyat **1.312,81 TL** olur. Yani verimdeki %25'lik bir hata fiyatı yaklaşık **%13** değiştiriyor; malzeme fiyatındaki aynı oranda bir hatadan daha az değil. Bu yüzden pazarlıkta ilk sorulması gereken soru "verimi neye göre aldınız?" sorusudur.
+Şimdi tek bir varsayımı değiştirelim: ekip günde 16 değil **12 m²** yapıyorsa birim işçilik 475 TL'ye çıkar ve birim fiyat **1.312,81 TL** olur. Yani verimdeki %25'lik bir hata fiyatı yaklaşık **%13** değiştiriyor; malzeme fiyatındaki aynı oranda bir hatadan daha az değil. Şablonda bu iki sonuç F19 (16 m²/gün) ve F22 (12 m²/gün) hücrelerinde, aradaki **152,89 TL/m²** fark F23 hücresinde durur.
+
+Bu yüzden pazarlıkta ilk sorulması gereken soru "verimi neye göre aldınız?" sorusudur.
+
+### Farkın programa etkisi
+
+2.000 m² seramikte 152,89 × 2.000 = **305.780 TL** ek maliyet demektir. Süre de değişir: 16 m²/gün verimle 125, 12 m²/gün verimle 167 ekip-gün gerekir. Beş ekiple bu 25 gün yerine 34 gün eder. Aradaki dokuz gün [iş programında](/yazilar/is-programi-ve-kritik-yol) bolluk yoksa bitişi öteler, 305.780 TL de [nakit akışında](/yazilar/nakit-akisi-ve-s-egrisi) o ayın harcamasına eklenir.
+
+### Kâr hangi tutar üzerinden?
+
+Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulanır. İki satıra ayırırsanız matrah değişir: önce %15 genel gider (139,19 TL) eklenir, kâr bunun üzerinden hesaplanır. 1.067,13 TL üzerinden %8,7 kâr 92,79 TL eder ve sonuç yine 1.159,92 TL olur. Aynı %25'i satış fiyatı üzerinden kâr marjı sanmak yaygın bir hatadır; 231,98 TL, satış fiyatının %20'sidir. Teklifte oranın yanına matrahını da yazın.
 
 ### Hazır şablon
 

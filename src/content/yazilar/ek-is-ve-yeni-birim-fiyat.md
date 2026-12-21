@@ -3,7 +3,7 @@ title: "Ek iş ve yeni birim fiyat süreci"
 description: "Sözleşmede bulunmayan bir iş ortaya çıktığında teknik ofisin izlemesi gereken sıra: tespit, kayıt, fiyat analizi, onay ve hakedişe yansıtma."
 answer: "Sözleşmede olmayan bir iş çıktığında sıra şudur: işin mevcut pozlarla karşılanıp karşılanmadığını tespit et, talimat ve saha kayıtlarıyla belgelendir, benzer pozlardan ya da analizle yeni birim fiyatı belirle, işverene onaylat, süreye etkisini bildir ve takip tablosuyla hakedişe yansıt. Ek işin parası, ne kadar iyi kayıt altına alındığına bağlıdır."
 date: 2026-07-10
-updated: 2026-12-20
+updated: 2026-12-21
 category: Maliyet
 tags: [ek-iş, yeni-birim-fiyat, sözleşme, hakediş, teknik-ofis]
 ---
@@ -30,6 +30,27 @@ Kamu işlerinde yeni birim fiyatlar, ilgili mevzuattaki sıraya göre belirlenir
 ## 4. Onay
 
 Fiyat, işveren veya idare tarafından onaylanmadan hakedişe girmez. Onay sürecini hızlandırmanın yolu, dosyayı itiraz edilecek yer bırakmayacak şekilde hazırlamaktır: kaynağı gösterilmemiş tek bir rayiç, tüm dosyayı geri döndürebilir.
+
+### 120 metre ek drenaj
+
+Kazı sırasında projede olmayan bir su çıkışı görülüyor ve 120 m drenaj hattı gerekiyor. Birim fiyat analizi metre başına şöyle kuruluyor (örnek rayiçler):
+
+| Girdi | Hesap | TL/m |
+|---|---|---:|
+| Drenaj borusu ve filtre keçesi | 1,05 m × 210 | 220,50 |
+| Çakıl dolgu | 0,35 m³ × 520 | 182,00 |
+| Kazı ve serme, makine | 0,08 saat × 1.900 | 152,00 |
+| İşçilik | 0,25 saat × 502 | 125,50 |
+| **Doğrudan maliyet** | | **680,00** |
+| Genel gider ve kâr | %25 | 170,00 |
+| **Birim fiyat** | | **850,00** |
+
+Tutar 120 × 850 = **102.000 TL**. Buradan sonra iki ayrı onay vardır ve karıştırılmamalıdır:
+
+- **İşe başlama onayı:** İşverenin yazılı talimatı. Tarih, güzergâh ve miktar içerir; fiyatı bağlamaz.
+- **Fiyat onayı:** 850 TL/m'nin yazılı kabulü. Bu gelene kadar iş yapılmış olsa da tutar hakedişe girmez.
+
+Takip tablosunda 102.000 TL, fiyat onayına kadar "bekleyen" satırında durur; onaylanınca "onaylı, henüz ödenmemiş" satırına, hakedişe girince son satıra geçer. İş aylar sonra ödenecekse sözleşmedeki [fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir) hükmünün yeni birim fiyata uygulanıp uygulanmadığını da onay yazısına ekletin: yeni fiyat bugünün rayiciyle kurulduysa temel ay değişir. Kontrol için [fiyat farkı aracı](/araclar/fiyat-farki) kullanılabilir.
 
 ## 5. Süreye etkisi
 

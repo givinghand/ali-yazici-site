@@ -3,7 +3,7 @@ title: "Metrajda doğruluk: yöntem ve kontrol"
 description: "Teknik ofiste metrajın güvenilir olması için izlenecek sıra: poz listesi, ölçü kuralları, metraj cetveli düzeni, çapraz kontrol ve revizyon takibi."
 answer: "Doğru metraj için önce poz listesi ve her pozun neyi kapsadığı netleşmeli, ölçü kuralı yazılı olmalı, metraj cetveli izlenebilir düzende tutulmalı, sonuçlar farklı bir yöntemle çapraz kontrol edilmeli, revizyonlar işlenmeli ve hesabı ikinci bir kişi gözden geçirmeli. Metraj bir hesap değil, kontrollü bir süreçtir."
 date: 2026-03-06
-updated: 2026-12-20
+updated: 2026-12-21
 category: Maliyet
 tags: [metraj, teknik-ofis, keşif, hakediş]
 ---
@@ -22,6 +22,20 @@ Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi ku
 
 İyi bir metraj cetvelinde her satır izlenebilir olmalı: **pafta no, aks/kat, açıklama, adet × boyutlar, miktar**. "Toplam 1.240 m³" yazan ama nereden geldiği görülmeyen bir tablo kontrol edilemez. Kat ve blok bazlı ara toplamlar, hem iş programına hem hakedişe doğrudan taşınabilir.
 
+### Kapı boşluklu bir duvar
+
+Aynı duvarı iki kişi ölçsün. Duvar 6,00 m boyunda ve 2,80 m yüksekliğinde, içinde 1,00 × 2,20 m bir kapı var. İkinci ölçümde duvar yüzeyi 16,74 m² bulunuyor.
+
+| Satır | Hesap | Birinci ölçüm | İkinci ölçüm |
+|---|---|---:|---:|
+| Brüt duvar | 6,00 × 2,80 | 16,80 m² | 16,74 m² |
+| Minha (kapı) | 1,00 × 2,20 | −2,20 m² | −2,20 m² |
+| **Net duvar** | brüt − minha | **14,60 m²** | **14,54 m²** |
+
+Fark 0,06 m², yani %0,4. Kabul sınırı %1 ise satır geçer; geçmeseydi paftaya dönülür, ortalama alınmazdı. Boşluk düşümünün hangi büyüklükten sonra yapılacağını sözleşmedeki ölçü kuralı söyler.
+
+**[Metraj cetveli şablonunu indir (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: bu duvar örnek satır olarak yüklüdür; minha satırı eksi işaretle girilir, ikinci ölçüm sütunu farkı kendiliğinden denetler.
+
 ## 4. Çapraz kontrol
 
 Her ana kalem için bağımsız bir sağlama yapılmalı:
@@ -30,7 +44,7 @@ Her ana kalem için bağımsız bir sağlama yapılmalı:
 - Donatı tonajı / beton hacmi (kg/m³) benzer projelerle uyumlu mu?
 - Duvar alanı ile sıva ve boya alanları birbirini tutuyor mu?
 
-Oranlar kesin sonuç vermez ama büyük hataları hızla yakalar. Kaba yapı için bu oranları [kaba yapı maliyet motorunda](/araclar/kaba-yapi-maliyet) kullandım.
+Oranlar kesin sonuç vermez ama büyük hataları hızla yakalar. Kaba yapı için bu oranları [kaba yapı maliyet motorunda](/araclar/kaba-yapi-maliyet) kullandım. Metraj henüz yokken toplam tutarı sınamak için Bakanlığın m² bedelini kullanan [yapı yaklaşık maliyeti aracı](/araclar/yapi-yaklasik-maliyet) işe yarar.
 
 ## 5. Revizyonları işleyin
 

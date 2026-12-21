@@ -27,6 +27,8 @@ export const EN_SLUG: Record<string, string> = {
   'santiye-sefi-nedir': 'what-does-a-site-manager-do',
   'gunluk-santiye-raporu-nasil-yazilir': 'daily-site-report-guide',
   'beton-dokumu-oncesi-kontrol-listesi': 'concrete-pour-checklist',
+  'kaba-insaat-yapi-yaklasik-maliyet-farki': 'structural-frame-vs-official-building-cost',
+  'asrs-yatirimi-geri-donus-suresi': 'asrs-payback-period',
 };
 const TR_SLUG: Record<string, string> = Object.fromEntries(Object.entries(EN_SLUG).map(([t, e]) => [e, t]));
 // İçerik kimliği (en/<tr-ad>) ya da Türkçe ad → İngilizce adres parçası

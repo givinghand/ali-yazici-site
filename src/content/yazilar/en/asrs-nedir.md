@@ -3,6 +3,7 @@ title: "What is an ASRS? Automated storage, simply"
 description: "What an ASRS (automated storage and retrieval system) is, how it works, and what stacker crane, shuttle and miniload mean. A plain-language explanation for complete beginners."
 answer: "An ASRS (automated storage and retrieval system) is a warehouse where machines, not people or forklifts, put goods into racking and take them out. Its main parts are high-bay racking, rail-guided stacker cranes or shuttles in the aisles, conveyors and warehouse management software. It stores far more pallets on the same plot and runs continuously with few errors."
 date: 2026-11-13
+updated: 2026-12-21
 category: Maliyet
 tags: [ASRS, automated-warehouse, stacker-crane, warehouse, basics]
 ---
@@ -35,6 +36,24 @@ Think of an ASRS as an apartment block:
 - **Stacker crane:** the lift, but one that moves both up-down and along the aisle. Usually one per aisle, running on a floor rail and guided by a top rail.
 - **Conveyors:** the corridors between the warehouse and the outside world. A pallet arriving by truck travels on conveyors to the stacker crane.
 - **Software (WMS and WCS):** the building manager. It knows which pallet is in which flat and which leaves first.
+
+## A pallet's journey
+
+<figure class="rota"><svg viewBox="0 0 360 236" role="img" aria-label="Route of a pallet from goods-in to the rack and from the rack to dispatch"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M150 26h200v52H150zM150 150h200v52H150z"/><path d="M175 26v52M200 26v52M225 26v52M250 26v52M275 26v52M300 26v52M325 26v52M175 150v52M200 150v52M225 150v52M250 150v52M275 150v52M300 150v52M325 150v52"/><path d="M150 114h200" stroke-width="3"/><path d="M8 88h112v16H8zM8 124h112v16H8z"/><path d="M120 84h20v60h-20z"/></g><path class="rin" d="M16 96H130V108H288V64"/><path class="rout" d="M262 64V120H130V132H16"/><path class="rin" d="M283 70l5-8 5 8"/><path class="rout" d="M22 127l-8 5 8 5"/><rect class="rcr" x="196" y="100" width="26" height="28"/><g class="rn"><g><circle cx="24" cy="74" r="10"/><text x="24" y="78">1</text></g><g><circle cx="72" cy="74" r="10"/><text x="72" y="78">2</text></g><g><circle cx="130" cy="70" r="10"/><text x="130" y="74">3</text></g><g><circle cx="209" cy="114" r="10"/><text x="209" y="118">4</text></g><g><circle cx="288" cy="50" r="10"/><text x="288" y="54">5</text></g><g><circle cx="130" cy="160" r="10"/><text x="130" y="164">6</text></g><g><circle cx="24" cy="156" r="10"/><text x="24" y="160">7</text></g></g><g class="rl"><text x="250" y="17">Rack</text><text x="250" y="220">Rack</text><text x="310" y="106">Aisle</text><text x="64" y="55">In</text><text x="64" y="184">Out</text></g></svg><figcaption>Plan view: the blue line shows inbound, the orange line outbound.</figcaption></figure>
+
+1. **Goods in:** a forklift places the pallet on the inbound conveyor and its barcode is read.
+2. **Contour check:** size and weight are checked; an overhanging or overweight pallet is sent back.
+3. **Inbound station:** the pallet waits for the machine at the head of the aisle.
+4. **Stacker crane:** it travels horizontally and vertically at the same time to the address given by the software.
+5. **Rack location:** the pallet is put away and the address is written to the stock record.
+6. **Outbound station:** the machine does not return empty; it picks up a nearby outbound pallet and brings it to the head of the aisle. This is called a **double cycle**.
+7. **Dispatch:** the pallet reaches the dock on the outbound conveyor.
+
+## How many machines?
+
+The racking decides how many pallets you store; the cycle time decides how many you move per hour. Example: 75 pallets come in and 75 go out per hour, 150 movements in total. If one machine makes 25 double cycles per hour it moves 50 pallets. Assume it is productively used 85% of the time: 150 ÷ (50 × 0.85) = 3.5, so at least **4 machines**.
+
+If the same warehouse needs 6 aisles to store 55,000 pallets, the aisles set the number of machines, not the movements, and the answer is 6. In the opposite case, few pallets and many movements, aisles are added for speed. The budget effect of each extra aisle is in the [comparison of 6 and 8 aisles](/en/posts/what-drives-asrs-warehouse-cost#6-versus-8-aisles).
 
 ## Types of ASRS
 

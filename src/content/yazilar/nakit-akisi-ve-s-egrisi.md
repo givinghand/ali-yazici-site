@@ -3,7 +3,7 @@ title: "Nakit akışı ve S-eğrisi"
 description: "Maliyet yüklü iş programından aylık harcama ve hakediş tahminine, kümülatif S-eğrisine ve finansman ihtiyacına: teknik ofisin nakit akışı tablosu nasıl kurulur?"
 answer: "Nakit akışı tablosu, maliyet yüklenmiş iş programından her ay için planlanan harcama ve hakediş gelirini çıkarır; kümülatif grafiği S şeklinde olduğu için S-eğrisi denir. Gelir, harcamadan hakediş onay ve ödeme süresi kadar geç geldiği için iki eğri arasındaki fark projenin finansman ihtiyacını gösterir."
 date: 2026-06-05
-updated: 2026-12-20
+updated: 2026-12-21
 category: Planlama
 tags: [nakit-akışı, S-eğrisi, finansman, iş-programı, hakediş]
 ---
@@ -29,6 +29,21 @@ Harcama yapıldığı ay çıkar; hakediş ise genellikle bir sonraki ay onaylan
 ## 4. Finansman ihtiyacı
 
 Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projenin **finansman ihtiyacını** gösterir. Bu farkın en büyük olduğu ay, işletme sermayesi ya da kredi limiti planlamasında esas alınır. Taşeron ödeme vadeleri ve malzeme tedarik koşulları bu açığı doğrudan etkiler.
+
+### 30 gün mü, 60 gün mü?
+
+Şablondaki örnekte toplam harcama 9.350.000 TL, tahsilat ise yapılan işin %90'ı. Harcama hiç değişmeden yalnızca tahsilat gecikmesi bir aydan iki aya çıkıyor:
+
+| Ay | Kümülatif harcama | Açık, 30 gün vade | Açık, 60 gün vade |
+|---|---:|---:|---:|
+| 3 | 1.450.000 | 865.000 | 1.270.000 |
+| 4 | 2.650.000 | 1.345.000 | 2.065.000 |
+| 5 | 4.150.000 | 1.765.000 | 2.845.000 |
+| **6** | **5.650.000** | **1.915.000** | **3.265.000** |
+| 7 | 6.950.000 | 1.865.000 | 3.215.000 |
+| 8 | 7.950.000 | 1.695.000 | 2.865.000 |
+
+Her iki durumda da en dar boğaz **6. ay**. Ama 60 günlük vadede bulunması gereken para 1.915.000 TL'den 3.265.000 TL'ye çıkar: aynı iş için **1.350.000 TL**, yani %70 daha fazla işletme sermayesi. Sözleşmede vade pazarlığı yaparken konuşulan tutar budur; bir aylık gecikmenin bedeli teklife finansman gideri olarak yazılmalıdır. Şablonun "Vade" sayfasında gecikme ayını ve tahsil edilen oranı değiştirip kendi rakamınızı görebilirsiniz.
 
 ## 5. Planlanan ve gerçekleşen
 

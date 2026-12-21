@@ -3,7 +3,7 @@ title: "Kesin hesap ve kabul süreci"
 description: "Geçici kabul, eksik–kusur listesi, kesin metraj, kesin hesap dosyası ve kesin kabul: işin bitişinde paranın ve teminatın serbest kalması için hazırlanması gerekenler."
 answer: "İş bitiminde sıra şudur: geçici kabulden önce yüklenici kendi eksik-kusur listesini çıkarır, kabul heyetinin listesi giderilir, kesin metraj ve kesin hesap dosyası hazırlanır, kesin kabulle teminat serbest kalır ve kapanış raporu yazılır. Bu aşama aceleye gelirse son hakediş aylarca gecikir."
 date: 2026-10-09
-updated: 2026-12-20
+updated: 2026-12-21
 category: Kalite
 tags: [kesin-hesap, geçici-kabul, kesin-kabul, teminat, teknik-ofis]
 ---
@@ -17,6 +17,21 @@ Saha ekibi için iş, son imalat bittiğinde biter. Teknik ofis için ise asıl 
 ## 2. Eksik ve kusur listesi
 
 Kabul sırasında tespit edilen eksik ve kusurlar, sorumlusu ve kapanış tarihiyle bir listeye işlenir. Liste fotoğraflı ve konum bilgili olmalı; kapatılan her madde aynı şekilde belgelendirilmelidir. Bu düzen, kalite sürecindeki [aşama onayı](/yazilar/yeni-zelanda-ve-turkiye-santiye-kulturu) mantığının proje sonundaki karşılığıdır.
+
+Kapanmış ve açık iki örnek kayıt şöyle görünür:
+
+| Alan | EK-001 | EK-002 |
+|---|---|---|
+| Yer | B blok, 3. kat, D12 banyo | B blok, 3. kat, D12 salon |
+| Tanım | Duvar seramiğinde çatlak karo | Pencere denizliği silikonu eksik |
+| Sorumlu | Seramik taşeronu | Doğrama taşeronu |
+| Hedef tarih | 02.10.2026 | 05.10.2026 |
+| Fotoğraf | F-1182 (önce), F-1207 (sonra) | F-1183 (önce) |
+| Doğrulayan | Kontrol mühendisi | – |
+| Kapanış tarihi | 01.10.2026 | – |
+| Durum | **Onaylandı** | **Açık** |
+
+Bir maddeyi kapatan şey işin yapılması değil, **doğrulayanın adı ve tarihidir**. Sonraki fotoğrafı ve doğrulayanı olmayan satır, listede açık sayılır. Şablon da böyle sayar: tanımı yazılmış ama onaylanmamış her satır açık maddedir, boş satırlar sayıya girmez.
 
 ## 3. Kesin metraj
 

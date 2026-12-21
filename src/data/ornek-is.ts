@@ -1,0 +1,68 @@
+// Proje sayfalarındaki "Örnek iş": yöntemi gösteren, rakamları temsili kısa çözümler (anahtar = firma slug'ı).
+// Projenin gerçek ölçü, fiyat ya da kayıtları buraya yazılmaz. TR/EN dışındaki diller İngilizce sayfaya bağlantı verir.
+type O = { h: string; p: string; th: string[]; tr: string[][]; s: string; l: [string, string][] };
+export const ORNEK: Record<string, { tr: O; en: O }> = {
+  'ucge-drs': {
+    tr: { h: 'Raf modülünde dikeylik sapması', p: 'İlk modülün üst kotunda 14 mm sapma ölçülüyor; örnek kabul sınırı 10 mm. İki yol var: devam edip sonda düzeltmek ya da durup her modülde ölçmek.',
+      th: ['Seçenek', 'Ek iş', 'Sonuçta sapma'], tr: [['Devam et, sonda düzelt', '6 modülün sökülüp takılması: 90 adam-gün', 'Öngörülemez'], ['Bir gün dur, her modülde ölç', '24 + 40 × 0,5 = 44 adam-gün', '6 mm']],
+      s: 'Karar: montaj bir gün durur, taban plakaları ayarlanır ve ölçüm her modülün onay şartı olur. İkinci seçenek hem 46 adam-gün daha azdır hem de makine rayı döşenmeden önce güven verir. ASRS aracındaki referans senaryo genel bir hesap örneğidir; proje kaydı olarak okunmamalıdır.',
+      l: [['ASRS standartları: tolerans ve kabul kaydı', '/yazilar/asrs-standartlari-fem-en-rehberi'], ['ASRS yatırımının geri dönüşü', '/yazilar/asrs-yatirimi-geri-donus-suresi']] },
+    en: { h: 'Verticality of a rack module', p: 'A deviation of 14 mm is measured at the top of the first module; the example tolerance is 10 mm. There are two ways: carry on and correct at the end, or stop and measure every module.',
+      th: ['Option', 'Extra work', 'Final deviation'], tr: [['Carry on, correct at the end', 'Dismantling and re-erecting 6 modules: 90 man-days', 'Unpredictable'], ['Stop for a day, measure every module', '24 + 40 × 0.5 = 44 man-days', '6 mm']],
+      s: 'Decision: erection stops for a day, the base plates are adjusted and the measurement becomes a condition for approving each module. The second option takes 46 man-days less and gives certainty before the crane rail is laid. The reference scenario in the ASRS tool is a general example and should not be read as a project record.',
+      l: [['ASRS standards: tolerance and acceptance record', '/yazilar/asrs-standartlari-fem-en-rehberi'], ['ASRS payback period', '/yazilar/asrs-yatirimi-geri-donus-suresi']] } },
+  'metag-holding': {
+    tr: { h: 'Üç teklifi aynı zemine getirmek', p: 'Aynı ekipman için üç teklif var; para birimi, teslim şekli ve kapsam farklı. Hepsi avroya, şantiye teslimine (DAP) ve süpervizör dahil kapsama çevriliyor. Örnek kur 1 € = 1,10 $.',
+      th: ['Teklif', 'Gelen fiyat', 'Eklenen', 'Eşitlenmiş fiyat'], tr: [['A: FOB, süpervizör dahil', '4.100.000 $', 'Navlun ve sigorta 210.000 €', '3.937.273 €'], ['B: DAP, süpervizör dahil', '4.050.000 €', '–', '4.050.000 €'], ['C: EXW, süpervizör hariç', '3.700.000 €', 'Taşıma 290.000 €, süpervizör 120.000 €', '4.110.000 €']],
+      s: 'En ucuz görünen C, eşitlemeden sonra en pahalı teklif olur; sıralama A, B, C diye değişir. Tabloya kurun tarihi ve her ekin kaynağı yazılmadan karar verilmez.',
+      l: [['Birim fiyat analizi nasıl yapılır?', '/yazilar/birim-fiyat-analizi-nasil-yapilir'], ['Taşeron sözleşmesinde 8 kontrol', '/yazilar/taseron-sozlesmesinde-teknik-ofis-kontrolu']] },
+    en: { h: 'Bringing three bids to one basis', p: 'Three bids for the same equipment differ in currency, delivery term and scope. All are converted to euros, delivery to site (DAP) and a scope that includes the supervisor. Example rate €1 = $1.10.',
+      th: ['Bid', 'Price received', 'Added', 'Levelled price'], tr: [['A: FOB, supervisor included', '$4,100,000', 'Freight and insurance €210,000', '€3,937,273'], ['B: DAP, supervisor included', '€4,050,000', '–', '€4,050,000'], ['C: EXW, supervisor excluded', '€3,700,000', 'Transport €290,000, supervisor €120,000', '€4,110,000']],
+      s: 'C looks cheapest and becomes the most expensive after levelling; the order changes to A, B, C. No decision is made until the table shows the date of the rate and the source of every addition.',
+      l: [['Unit rate analysis', '/yazilar/birim-fiyat-analizi-nasil-yapilir'], ['8 checks in a subcontract', '/yazilar/taseron-sozlesmesinde-teknik-ofis-kontrolu']] } },
+  'folkart': {
+    tr: { h: 'Bir odada revizyon farkı', p: 'Örnek oda 4,20 × 3,60 m ve 2,80 m yüksek. Revizyonda oda 30 cm daralıyor ve 1,80 × 1,50 m pencere ekleniyor. Kapı 0,90 × 2,10 m.',
+      th: ['Kalem', 'Önce', 'Sonra', 'Fark', '24 dairede'], tr: [['Duvar sıvası (m²)', '41,79', '37,41', '−4,38', '−105,12'], ['Zemin kaplaması (m²)', '15,12', '13,86', '−1,26', '−30,24'], ['Süpürgelik (m)', '14,70', '14,10', '−0,60', '−14,40']],
+      s: 'Tek odada önemsiz görünen fark, tekrar eden dairelerde sipariş miktarını değiştirir. Eski ve yeni metraj aynı birimle, aynı satırda ve revizyon numarasıyla yan yana durmalı.',
+      l: [['Metraj cetveli şablonu (.xlsx)', '/sablonlar/metraj-cetveli-sablonu.xlsx'], ['Metraj çıkarırken doğruluk', '/yazilar/metraj-cikarirken-dogruluk']] },
+    en: { h: 'Effect of a revision on one room', p: 'The example room is 4.20 × 3.60 m and 2.80 m high. The revision narrows it by 30 cm and adds a 1.80 × 1.50 m window. The door is 0.90 × 2.10 m.',
+      th: ['Item', 'Before', 'After', 'Difference', 'In 24 flats'], tr: [['Wall plaster (m²)', '41.79', '37.41', '−4.38', '−105.12'], ['Floor covering (m²)', '15.12', '13.86', '−1.26', '−30.24'], ['Skirting (m)', '14.70', '14.10', '−0.60', '−14.40']],
+      s: 'A difference that looks trivial in one room changes the order quantity across repeated flats. The old and new quantities belong side by side on the same line, in the same unit, with the revision number.',
+      l: [['Take-off sheet template (.xlsx)', '/sablonlar/metraj-cetveli-sablonu.xlsx'], ['Quantity take-off accuracy', '/yazilar/metraj-cikarirken-dogruluk']] } },
+  'hfc-group': {
+    tr: { h: 'Denetime bağlı malzeme siparişi', p: 'Bir katta modelden 96 m² alçı levha çıkıyor. Levha 1,20 × 2,40 m, yani 2,88 m². Sipariş, tesisat kapatma denetimi geçtikten sonra teslim edilecek şekilde veriliyor.',
+      th: ['Yöntem', 'Hesap', 'Levha', 'Artan'], tr: [['Göz kararı', '“Fazla olsun”', '45', '12 levha, 33,6 m²'], ['Model + %10 fire', '105,6 ÷ 2,88 = 36,7', '37', '4 levha, 10,6 m²']],
+      s: 'Teslim günü denetim randevusuna bağlanınca levha ne sahada bekler ne ekibi bekletir. Denetim ertelenirse sipariş de aynı gün ertelenir.',
+      l: [['Yeni Zelanda ve Türkiye şantiye kültürü', '/yazilar/yeni-zelanda-ve-turkiye-santiye-kulturu'], ['BIM ile metraj', '/yazilar/bim-ile-metraj-ve-5d-maliyet']] },
+    en: { h: 'Ordering material around an inspection', p: 'The model gives 96 m² of plasterboard for one floor. A sheet is 1.20 × 2.40 m, or 2.88 m². The order is timed to arrive after the pre-line inspection has passed.',
+      th: ['Method', 'Calculation', 'Sheets', 'Left over'], tr: [['By eye', '“Better too many”', '45', '12 sheets, 33.6 m²'], ['Model + 10% waste', '105.6 ÷ 2.88 = 36.7', '37', '4 sheets, 10.6 m²']],
+      s: 'When delivery is tied to the inspection date, the sheets neither wait on site nor hold up the crew. If the inspection moves, the order moves on the same day.',
+      l: [['New Zealand and Türkiye site culture', '/yazilar/yeni-zelanda-ve-turkiye-santiye-kulturu'], ['BIM for quantities', '/yazilar/bim-ile-metraj-ve-5d-maliyet']] } },
+  'dag-holding': {
+    tr: { h: 'Tekrar eden blokta kümülatif metraj', p: 'Altı eş blok var; bir blokta iç sıva 4.800 m². Taşeron bu dönem için 5.300 m² talep ediyor. Kontrol, blokların ilerleme yüzdesinden yapılıyor.',
+      th: ['Blok', 'Önceki', 'Bugün', 'Bu dönem (m²)'], tr: [['A', '%100', '%100', '0'], ['B', '%70', '%100', '1.440'], ['C', '%10', '%60', '2.400'], ['D', '%0', '%20', '960'], ['Toplam', '8.640 m²', '13.440 m²', '4.800']],
+      s: 'Talep, sahadaki ilerlemeden 500 m² fazla. Fark ay toplamında gizlenir, blok blok kümülatif tabloda hemen görünür. Bugünkü 13.440 m², sözleşmedeki 28.800 m²’nin %46,7’sidir ve icmale bu rakam girer.',
+      l: [['Hakediş icmali şablonu (.xlsx)', '/sablonlar/hakedis-icmal-sablonu.xlsx'], ['Hakediş nedir?', '/yazilar/hakedis-nedir']] },
+    en: { h: 'Cumulative quantities in repeated blocks', p: 'There are six identical blocks with 4,800 m² of internal plaster each. The subcontractor claims 5,300 m² for this period. The check uses the progress percentage of each block.',
+      th: ['Block', 'Before', 'Today', 'This period (m²)'], tr: [['A', '100%', '100%', '0'], ['B', '70%', '100%', '1,440'], ['C', '10%', '60%', '2,400'], ['D', '0%', '20%', '960'], ['Total', '8,640 m²', '13,440 m²', '4,800']],
+      s: 'The claim is 500 m² above the progress on site. The difference hides in a monthly total and shows at once in a cumulative table by block. Today’s 13,440 m² is 46.7% of the contract quantity of 28,800 m², and this is the figure that goes into the payment summary.',
+      l: [['Payment summary template (.xlsx)', '/sablonlar/hakedis-icmal-sablonu.xlsx'], ['What is a progress payment?', '/yazilar/hakedis-nedir']] } },
+  'tekfen-construction': {
+    tr: { h: 'Günlük üretim tablosu', p: 'Yol işinde bir günün üretimi. Her satırda miktarın yanında birimi ve nasıl ölçüldüğü yazar; ölçü yöntemi olmayan satır ilerlemeye sayılmaz.',
+      th: ['İş', 'Plan', 'Gerçekleşen', 'Ölçüm yöntemi'], tr: [['Kazı (m³, yerinde)', '1.200', '1.080', 'Sabah ve akşam topografya, kesit farkı'], ['Dolgu (m³, sıkışmış)', '900', '900', 'Tabaka alanı × kalınlık, sıkışma testi geçen'], ['Drenaj borusu (m)', '120', '96', 'Döşenmiş ve kotu onaylı boy'], ['Asfalt (t)', '640', '656', 'Kantar fişi, kalınlık karotuyla kontrol']],
+      s: 'Kazıda %10, drenajda %20 geri kalınmış; asfaltta 16 t fazla, kalınlık kontrolünü gerektirir. Kamyon sayısıyla ölçülen kazı kabarma nedeniyle fazla çıkar, bu yüzden birim “yerinde m³” olarak sabitlenir.',
+      l: [['Günlük şantiye raporu', '/yazilar/gunluk-santiye-raporu-nasil-yazilir'], ['Kazanılmış değer analizi', '/yazilar/kazanilmis-deger-analizi']] },
+    en: { h: 'Daily production table', p: 'One day of production on a road job. Each line states the unit and how the quantity was measured; a line without a measurement method does not count as progress.',
+      th: ['Work', 'Plan', 'Actual', 'Measurement method'], tr: [['Excavation (m³, in place)', '1,200', '1,080', 'Morning and evening survey, cross-section difference'], ['Fill (m³, compacted)', '900', '900', 'Layer area × thickness, passed compaction test'], ['Drainage pipe (m)', '120', '96', 'Laid length with approved levels'], ['Asphalt (t)', '640', '656', 'Weighbridge tickets, thickness checked by cores']],
+      s: 'Excavation is 10% and drainage 20% behind; asphalt is 16 t over, which calls for a thickness check. Excavation counted in truckloads comes out too high because of bulking, so the unit is fixed as cubic metres in place.',
+      l: [['Daily site report', '/yazilar/gunluk-santiye-raporu-nasil-yazilir'], ['Earned value analysis', '/yazilar/kazanilmis-deger-analizi']] } },
+  'kalyon-insaat': {
+    tr: { h: 'Kule vinçte düşey lojistik', p: 'Yüksek yapıda ekipler değil vinç saati yetmiyor. Bir vincin günde 10 saati var, gelecek üç haftanın planı 13 saat istiyor.',
+      th: ['İş', 'İstenen (saat/gün)', 'Karardan sonra, gündüz'], tr: [['Kalıp nakli', '5,0', '5,0'], ['Donatı nakli', '3,5', '0 (akşam vardiyası)'], ['Cephe paneli', '2,5', '2,5'], ['Beton kovası', '2,0', '2,0'], ['Toplam', '13,0', '9,5']],
+      s: 'Karar: donatı akşam vardiyasında kata çıkar, gündüz vinci kalıp ve cepheye kalır. İkinci vinç kiralamadan 3 saatlik açık kapanır. Karar üç haftalık plana vinç saati satırı olarak yazılır; ekip sayısı buna göre dağıtılır.',
+      l: [['Üç haftalık plan şablonu (.xlsx)', '/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx'], ['İş programı ve kritik yol', '/yazilar/is-programi-ve-kritik-yol']] },
+    en: { h: 'Vertical logistics on a tower crane', p: 'On a high-rise it is crane hours, not crews, that run out. One crane has 10 hours a day; the plan for the next three weeks asks for 13.',
+      th: ['Work', 'Requested (hours/day)', 'After the decision, daytime'], tr: [['Formwork lifts', '5.0', '5.0'], ['Rebar lifts', '3.5', '0 (evening shift)'], ['Façade panels', '2.5', '2.5'], ['Concrete skip', '2.0', '2.0'], ['Total', '13.0', '9.5']],
+      s: 'Decision: rebar goes up in the evening shift, leaving the daytime crane to formwork and façade. The 3-hour gap closes without hiring a second crane. The decision enters the three-week plan as a crane-hours line, and crews are allocated accordingly.',
+      l: [['Three-week look-ahead template (.xlsx)', '/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx'], ['Construction schedule and critical path', '/yazilar/is-programi-ve-kritik-yol']] } },
+};

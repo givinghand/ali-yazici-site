@@ -3,7 +3,7 @@ title: "Kazanılmış değer analizi (EVM)"
 description: "PV, EV ve AC ile maliyet ve süre performansını tek tabloda okumak: CPI, SPI, tamamlanma tahmini ve teknik ofiste pratik kullanımı."
 answer: "Kazanılmış değer analizi (EVM), maliyet ve süre performansını aynı ölçüyle okur: PV planlanan işin, EV fiilen yapılan işin bütçe tutarı, AC ise gerçekleşen maliyettir. CPI = EV / AC maliyet, SPI = EV / PV süre performansını gösterir; 1'in altı bütçe aşımı ya da gecikme demektir."
 date: 2026-06-19
-updated: 2026-12-20
+updated: 2026-12-21
 category: Planlama
 tags: [kazanılmış-değer, EVM, maliyet-kontrol, planlama, raporlama]
 ---
@@ -25,13 +25,19 @@ tags: [kazanılmış-değer, EVM, maliyet-kontrol, planlama, raporlama]
 
 ## Bir örnek
 
-Bütçesi 100 milyon TL olan bir işte, ay sonunda:
+Bütçesi (BAC) 10.000.000 TL olan bir işin kümülatif değerleri; aynı rakamlar şablonda örnek olarak yüklüdür:
 
-- PV = 40 milyon TL (program bu kadar iş öngörüyordu),
-- EV = 36 milyon TL (yapılan işin bütçe değeri),
-- AC = 40 milyon TL (harcanan).
+| Ay | PV | EV | AC | CPI = EV ÷ AC | SPI = EV ÷ PV | EAC = BAC ÷ CPI |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 500.000 | 450.000 | 480.000 | 0,94 | 0,90 | 10.666.667 |
+| 2 | 1.300.000 | 1.200.000 | 1.320.000 | 0,91 | 0,92 | 11.000.000 |
+| 3 | 2.600.000 | 2.300.000 | 2.550.000 | 0,90 | 0,88 | 11.086.957 |
+| 4 | 4.200.000 | 3.700.000 | 4.100.000 | 0,90 | 0,88 | 11.081.081 |
+| 5 | 5.800.000 | 5.100.000 | 5.650.000 | 0,90 | 0,88 | 11.078.431 |
 
-SPI = 36 ÷ 40 = **0,90**: program %10 geride. CPI = 36 ÷ 40 = **0,90**: her 1 TL harcamayla 0,90 TL'lik iş yapılıyor. Bu verimlilik sürerse tamamlanma maliyeti tahmini (EAC) = bütçe ÷ CPI ≈ **111 milyon TL** olur.
+**İlk ay:** CPI = 450.000 ÷ 480.000 = 0,9375. Harcanan her 1 TL, 0,94 TL'lik iş üretmiş. SPI = 450.000 ÷ 500.000 = 0,90; iş planın %10 gerisinde. EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
+
+**Beşinci ay:** Tahmin bütçeyi **1.078.431 TL**, yani %10,8 aşıyor. İlk ayda bu fark 666.667 TL idi; ikinci aydan sonra CPI 0,90 çevresinde sabitlendi. Bu, tek seferlik bir aksama değil süren bir verim sorunu olduğunu gösterir. Kalan 4.900.000 TL'lik iş bütçeye sığacaksa bundan sonraki CPI'nin 4.900.000 ÷ 4.350.000 = 1,13 olması gerekir. Bugüne kadar 0,90 ile çalışan bir ekipten 1,13 beklemek gerçekçi değildir; bütçe revizyonu bu ay konuşulmalı.
 
 ## Pratik kullanım
 

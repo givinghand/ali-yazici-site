@@ -3,6 +3,7 @@ title: "What does a site manager do?"
 description: "Who is the site manager (şantiye şefi), what are their duties, and how do they differ from a project manager? The daily rhythm, teams managed, documents used, skills needed and career path."
 answer: "A site manager is the technical lead responsible for building a project on site in line with its drawings, contract and programme. They plan and assign work, coordinate subcontractors and crews, check the quality of the work, manage materials and equipment, and report progress to the technical office and client. The project manager is responsible for the whole project; the site manager for delivery on site."
 date: 2026-06-29
+updated: 2026-12-21
 category: Kariyer
 tags: [site-management, career, subcontractors, planning, basics]
 ---
@@ -39,6 +40,20 @@ When I worked in New Zealand, most of what I did under the site manager title wa
 7. **Working with the technical office.** Providing site measurements, measurement sheets and variation records for quantities and payments on time. The technical office's job is explained in [what does a technical office do](/en/posts/what-is-a-construction-technical-office).
 8. **Client and supervisor relations.** Planning inspections with the supervising engineer or building control, following up minutes and closing out defects.
 
+## Site duty, legal duty
+
+The eight points above are the daily side of the job and come from the company's job description. **Legal responsibility** is separate: in Türkiye the duties of the site manager named on the building permit are set by regulation and cannot be passed on through an internal organisation chart.
+
+| | Site duty | Legal duty in Türkiye |
+|---|---|---|
+| Based on | Employment contract, organisation chart | Regulation on Site Managers |
+| Owed to | Project manager and client | Permit authority and the law |
+| Scope | Plan, crews, quality, materials, reports | Work in line with the permit and its drawings, site logbook and records, use of certified tradespeople |
+| Notice | Daily report | Telling the inspectors at least one day before starting any element of work |
+| On leaving | Handover record | Written notice of resignation to the authority on the same day |
+
+**Source (checked on 21 December 2026):** [Regulation on Site Managers, Official Gazette 02.03.2019, no. 30702 (in Turkish)](https://www.resmigazete.gov.tr/eskiler/2019/03/20190302.htm), article 8. It has been amended since; the [amendment of 18.11.2022](https://www.alomaliye.com/2022/11/18/santiye-sefleri-hakkinda-yonetmelikte-degisiklik-18-11-2022/), for example, changed the limits on how many jobs can be taken on at once. Read the current text before taking up the post. Other countries define the role differently.
+
 ## A site manager's day
 
 Every site is different, but the rhythm is usually similar:
@@ -48,6 +63,18 @@ Every site is different, but the rhythm is usually similar:
 - **Afternoon:** Planning the next day, chasing orders and deliveries, exchanging measurements and records with the technical office.
 - **End of day:** Writing the daily report and listing tomorrow's critical tasks.
 - **Weekly:** Coordination meeting, programme update and a detailed two-to-three-week look-ahead.
+
+### Example day plan
+
+| Time | Task | Output |
+|---|---|---|
+| 07:30 | Site walk, crane and pump confirmed | Day plan corrected |
+| 08:00 | 15-minute meeting with crew leaders | Who, where, how many |
+| 09:00 | Check of the block B level 4 slab | [Pour approval form](/sablonlar/beton-dokum-onay-formu.xlsx) |
+| 11:00 | Joint measurement with the technical office | Signed measurement sheet |
+| 13:30 | Pour starts, samples taken | Delivery notes and cube numbers |
+| 15:30 | Materials and crews confirmed for tomorrow | [Three-week look-ahead](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) updated |
+| 17:00 | Daily report | [Daily report](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx) signed |
 
 ## Documents they use
 

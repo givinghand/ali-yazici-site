@@ -27,9 +27,8 @@ const t = cv[lang];
 const T = tt(lang);
 const info = langInfo(lang);
 // Uzun başlıklarda isim eki arama sonucunda kesildiği için eklenmez; açıklama ~155 karaktere sözcük sınırında kısaltılır
-// Ana sayfa başlığı uzmanlık alanlarını da taşır (aramada yalnız isim değil, konu da eşleşsin)
-// Ana sayfa başlığında tam ad (Ali Kasım Yazıcı) geçer; kısa ad (Ali K. Yazıcı) sayfa metninde ve diğer başlıklarda kullanılır
-const homeTitle = lang === 'tr' ? `${FULL_NAME} — İnşaat Mühendisi | Maliyet ve Şantiye Yönetimi` : `${FULL_NAME} — ${t.title} | ${T('', 'Construction Cost & Site Management')}`;
+// Ana sayfa başlığı sitenin konusunu ve tam adı (Ali Kasım Yazıcı) taşır; kısa ad (Ali K. Yazıcı) diğer başlıklarda kullanılır
+const homeTitle = `${T('İnşaat Hesap Araçları ve Excel Şablonları', 'Construction Calculators and Excel Templates')} | ${FULL_NAME}`;
 const clip = (s: string, n = 155) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[\s,;:–—-]+$/, '') + '…');
 const desc = clip(description || t.tagline);
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -63,20 +62,22 @@ const cur = (k: string) => (k === hm ? path === k : path === k || path.startsWit
 // Sayfanın dil karşılıkları (alt verilmişse TR/EN eşi odur)
 const alts = alternates(path, lang);
 if (alt) { if (lang === 'tr') alts.en = alt; else if (lang === 'en') alts.tr = alt; }
-alts[lang] = path;
+if (path === '/404') Object.assign(alts, { tr: '/', en: '/en' }); else alts[lang] = path;
 const altJson = JSON.stringify(Object.fromEntries(Object.entries(alts).map(([k, v]) => [k, B + (v === '/' ? '/' : v + '/')])));
+const ONERI: Record<Lang, string> = { tr: 'Bu sayfayı Türkçe aç', en: 'Open this page in English', de: 'Diese Seite auf Deutsch öffnen', fr: 'Ouvrir cette page en français', es: 'Abrir esta página en español', ar: 'افتح هذه الصفحة بالعربية', ru: 'Открыть эту страницу на русском' };
 const year = new Date().getFullYear();
 // Sayfaya özel paylaşım görseli varsa onu, yoksa genel görseli kullan
 const ogAuto = `/og/${ogKey(path)}.png`;
 const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
 ---
 <!DOCTYPE html>
-<html lang={lang} dir={info.dir} data-alt={altJson} data-ui={JSON.stringify({ toc: T('İçindekiler', 'Contents'), on: T('Bu sayfada', 'On this page'), res: T('Sonuç', 'Result') })}>
+<html lang={lang} dir={info.dir} data-alt={altJson} data-kok={path === '/' ? '' : undefined} data-ui={JSON.stringify({ toc: T('İçindekiler', 'Contents'), on: T('Bu sayfada', 'On this page'), res: T('Sonuç', 'Result') })}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Yalnız kök adres (/) ziyaretçinin diline geçer. Doğrudan açılan her sayfa kendi dilinde kalır, dil önerisi altta bir düğmeyle sunulur. -->
   <script is:inline>(function(){try{var d=document.documentElement,A=JSON.parse(d.getAttribute('data-alt')||'{}'),K='ay-lang',S=['tr','en','de','fr','es','ar','ru'];
-document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('.lsm a[hreflang]');if(a)try{localStorage.setItem(K,a.getAttribute('hreflang'))}catch(_){}},true);
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('.lsm a[hreflang],.oner a[hreflang]');if(a)try{localStorage.setItem(K,a.getAttribute('hreflang'))}catch(_){}},true);
 if(navigator.webdriver||/bot|crawl|spider|slurp|preview|lighthouse|headless/i.test(navigator.userAgent))return;
 var r=document.referrer;if(r&&r.indexOf(location.origin)===0)return;
 var p=null;try{p=localStorage.getItem(K)}catch(_){}
@@ -87,7 +88,9 @@ var Z={tr:'Europe/Istanbul Asia/Istanbul Asia/Baku',de:'Europe/Berlin Europe/Vie
 for(k in Z)if((' '+Z[k]+' ').indexOf(' '+z+' ')>=0)g=k;
 if(!g&&/^America\/(Argentina|Mexico|Bogota|Lima|Santiago|Caracas|Montevideo|Asuncion|La_Paz|Guayaquil|Panama|Costa_Rica|Guatemala|El_Salvador|Tegucigalpa|Managua|Havana|Santo_Domingo|Monterrey|Cancun)/.test(z))g='es';
 p=g&&(n.indexOf(g)>=0||b==='en'||!b)?g:(b||'en')}
-var to=A[p]||(p!=='tr'&&A.en)||null;if(to&&to!==A[d.lang])location.replace(to)}catch(e){}})();</script>
+var q=A[p]?p:(p!=='tr'&&A.en?'en':null),to=q&&A[q];if(!to||q===d.lang)return;
+if(A.tr===location.pathname&&d.getAttribute('data-kok')!==null){location.replace(to);return}
+d.setAttribute('data-oner',q)}catch(e){}})();</script>
   <title>{fullTitle}</title>
   <meta name="description" content={desc} />
   <meta name="author" content={FULL_NAME} />
@@ -154,7 +157,6 @@ var to=A[p]||(p!=='tr'&&A.en)||null;if(to&&to!==A[d.lang])location.replace(to)}c
     <span class="intro-k">{T('PAFTA A-001 · YÜKLENİYOR', 'SHEET A-001 · LOADING')}</span>
   </div>
   <div class="sbar" aria-hidden="true"></div>
-  <a class="sr" href="#main">{T('İçeriğe geç', 'Skip to content')}</a>
   <header class="nav" class:list={{ 'on-bp': darkTop }}>
     <div class="wrap">
       <a class="brand" href={hm} aria-label={`Ali K. Yazıcı — ${T('ana sayfa', 'home')}`}><b>AKY</b><span class="bt">Ali K. Yazıcı</span></a>
@@ -200,6 +202,10 @@ var to=A[p]||(p!=='tr'&&A.en)||null;if(to&&to!==A[d.lang])location.replace(to)}c
   </header>
   <main id="main" tabindex="-1"><slot /></main>
   <a class="totop" href="#main" aria-label={T('Sayfa başına dön', 'Back to top')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg></a>
+  <div class="oner" hidden role="region" aria-label="Language">
+    {LANGS.filter((x) => x.code !== lang && alts[x.code]).map((x) => <a href={alts[x.code]} hreflang={x.code} lang={x.code} dir={x.dir} hidden>{ONERI[x.code]}</a>)}
+    <button type="button" aria-label={T('Kapat', 'Close')}>×</button>
+  </div>
   <footer class="foot">
     <div class="wrap">
       <span>© {year} {FULL_NAME}</span>

@@ -3,6 +3,7 @@ title: "Beton dökümü öncesi kontrol listesi"
 description: "Beton dökümünden önce neler kontrol edilmeli? Kalıp, donatı, paspayı, gömülü elemanlar, beton sınıfı ve sipariş, pompa ve ekip planı, hava durumu, numune ve kür hazırlığı: sahada kullanılabilecek madde madde liste."
 answer: "Beton dökümünden önce kalıbın ölçü, kot ve sağlamlığı; donatının çap, adet, aralık ve bindirmeleri; paspayı; gömülü tesisat ve ankrajlar; temizlik; beton sınıfı, miktar ve sevkiyat planı; pompa, vibratör ve ekip hazırlığı; hava durumu ve kür planı kontrol edilmelidir. Bu kontroller döküm onay formuyla kayda geçirilir; beton döküldükten sonra hata düzeltmek çok pahalıdır."
 date: 2026-03-31
+updated: 2026-12-21
 category: Kalite
 tags: [kalite, beton, betonarme, kontrol-listesi, şantiye-yönetimi]
 ---
@@ -79,6 +80,24 @@ Döküm günü sahada herkes acele eder: pompa gelmiştir, mikserler yoldadır, 
 ## Döküm onay formu
 
 Kontrollerin sonucu tek bir formda toplanmalıdır. Form; bölge ve elemanı, kontrol edilen maddeleri, varsa eksikleri ve kapanış durumunu, beton sınıfı ve miktarını, onay veren kişilerin imzasını içerir. Kontrol tarafının da imzaladığı bir form, döküm sonrası bir tartışmada en güçlü belgedir. Bu tür belgelerin numaralandırılması ve saklanması için [doküman kontrolü](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) kuralları geçerlidir.
+
+### Boş ve doldurulmuş form
+
+| Kontrol | Boş form | Doldurulmuş örnek |
+|---|---|---|
+| Bölge ve eleman | … | B blok, 4. kat döşemesi |
+| Beton sınıfı / miktar | … / … m³ | C30/37 / 46 m³ |
+| Kalıp ölçü ve kotu | Evet / Hayır | Evet |
+| Donatı çap, adet, aralık | Evet / Hayır | Evet |
+| Paspayı takozları | Evet / Hayır | **Hayır**: alt donatıda takoz aralığı 1,4 m, şartname 1,0 m |
+| Gömülü tesisat onayı | Evet / Hayır | Evet |
+| Numune planı | … | 6 küp |
+| **Sonuç** | Bekliyor | **Döküm yapılamaz** |
+| Eksiğin kapanışı | … | Takoz eklendi, 11.40'ta yeniden kontrol edildi, onay verildi |
+
+Şablonda tek bir "Hayır" onay hücresini kapatır. Formu projeye uyarlarken her satırın yanına dayandığı şartname maddesini yazın: örneğin paspayı kalınlığı statik projenin genel notlarından, numune sayısı beton şartnamesinden gelir. Maddesi yazılmayan bir kontrol, dökümü durdurmak gerektiğinde tartışılır; maddesi yazılı olan uygulanır.
+
+Döküm miktarını siparişten önce bir kez daha sınamak için [kaba yapı aracındaki](/araclar/kaba-yapi-maliyet) m² başına beton oranından yararlanabilirsiniz.
 
 ## Sık yapılan hatalar
 

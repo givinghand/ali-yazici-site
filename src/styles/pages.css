@@ -392,3 +392,83 @@ main section.calc, main section.ym-tab, .tinfo { width: calc(100% - 2 * var(--gu
 main section.calc, main section.ym-tab { padding: clamp(20px, 3vw, 40px) !important; margin-block: clamp(28px, 4vw, 48px) }
 @media (max-width: 700px) { main section.calc, main section.ym-tab, .tinfo { width: calc(100% - 16px); border-radius: 20px } }
 main .engine > form.inputs { padding: clamp(18px, 2.6vw, 32px); border-radius: 26px; background: var(--glass); border: 1px solid var(--glass-line); box-shadow: var(--glass-sh); -webkit-backdrop-filter: blur(16px) saturate(1.25); backdrop-filter: blur(16px) saturate(1.25) }
+
+/* Sayfa yolu, yazar satırı, dil önerisi ve İngilizce sayfa etiketi */
+.crumb ol { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0 0 16px; padding: 0; list-style: none; font: 500 13px/1.5 var(--mono) }
+.crumb li { display: flex; gap: 10px }
+.crumb i { font-style: normal; opacity: .5 }
+.crumb a { color: var(--acc-ink); text-decoration: none; border-bottom: 1px solid transparent }
+.crumb a:hover { border-color: currentColor }
+.bp .crumb, .ph .crumb { color: #b6c9de }
+.bp .crumb a, .ph .crumb a { color: var(--acc-bp) }
+.yazar { margin: 28px 0 0; padding: 14px 0 0; border-top: 1px solid color-mix(in srgb, var(--ink) 18%, transparent); font-size: 15px; line-height: 1.6 }
+.oner { position: fixed; z-index: 60; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; align-items: center; max-width: calc(100vw - 32px); border-radius: 999px; background: var(--ink); color: var(--paper); box-shadow: 0 12px 36px -12px rgba(0, 0, 0, .5); font-size: 15px }
+.oner[hidden], .oner a[hidden] { display: none }
+.oner a { color: inherit; font-weight: 600; padding: 12px 4px 12px 20px; text-decoration: none }
+.oner a:hover { text-decoration: underline }
+.oner button { border: 0; background: none; color: inherit; font-size: 22px; line-height: 1; padding: 10px 16px; cursor: pointer }
+@media print { .oner, .crumb { display: none } }
+a[data-en]::after { content: 'EN'; display: inline-block; margin-inline-start: .5em; padding: 1px 5px; border: 1px solid currentColor; border-radius: 4px; font: 600 10px/1.4 var(--mono); letter-spacing: .04em; vertical-align: middle; opacity: .75 }
+.psearch-none p { margin: 0 0 8px }
+.psearch-none ul { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none }
+.t-is { display: grid; gap: 8px; margin: 4px 0 14px; font-size: 14px; line-height: 1.45 }
+.t-is div { display: grid; grid-template-columns: 92px 1fr; gap: 10px }
+.t-is dt { font: 500 12px/1.7 var(--mono); color: var(--ink-2) }
+.t-is dd { margin: 0; overflow-wrap: anywhere }
+.gl-t .gl-orn { margin-top: 8px; padding-inline-start: 12px; border-inline-start: 2px solid var(--acc); font-size: 14.5px }
+.gl-t .gl-rel { margin-top: 6px; font-size: 14px; color: var(--ink-2) }
+.gd-d { margin: 0 0 20px; line-height: 1.7 }
+.gd-son { display: grid; gap: 10px; margin-top: 20px; padding: 16px 18px; background: color-mix(in srgb, var(--acc) 8%, transparent) }
+.gd-son p { margin: 0; line-height: 1.6 }
+.gd-son .more { justify-self: start }
+.tpl-g img { width: 100%; height: auto; margin-top: 8px; border: 1px solid color-mix(in srgb, var(--ink) 20%, transparent); background: #fff }
+.gd-p .tpl-s { text-transform: none; letter-spacing: 0; font-size: 13px }
+.gd-p .tpl-post { margin: 4px 0 6px }
+.gd-p .tpl-post a { display: inline-block; padding: 6px 0; border: 0; background: none; box-shadow: none; font-size: 15px; color: var(--acc-ink) }
+.gd-p .tpl-post a::before { content: none; counter-increment: none }
+.gd-p .tpl-post a:hover { transform: none; text-decoration: underline }
+
+/* Proje sayfası: örnek iş */
+.cs-ex { margin: 48px 0 40px; padding: clamp(18px, 3vw, 30px); border: 1px solid var(--rule); border-radius: 18px; background: var(--paper-2) }
+.cs-ex > .kicker { margin: 0 0 8px }
+.cs-ex > h2 { margin-top: 0 }
+.cs-ex > ul { margin: 14px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px 22px }
+.cs-ex > .fine { margin: 18px 0 0; padding: 0 }
+.cs-tw { overflow-x: auto; margin: 18px 0 }
+.cs-tw table, .hk table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45 }
+.cs-tw th, .cs-tw td { padding: 10px 12px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--rule) }
+.cs-tw thead th { font: 700 13px/1.35 var(--display); border-bottom: 1.5px solid var(--ink) }
+.cs-tw tbody th { font-weight: 600 }
+.cs-tw td { font-variant-numeric: tabular-nums }
+.cs-tw tr:last-child > * { border-bottom: 0 }
+
+/* Yazı içi: palet yolu şeması ve kümülatif hakediş tablosu */
+.prose > figure.rota, .prose > figure.hk { margin: 2em 0 }
+.rota svg { display: block; width: 100%; max-width: 520px; height: auto; margin-inline: auto; color: var(--ink-2) }
+.rota .rin, .rota .rout { fill: none; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round }
+.rota .rin { stroke: light-dark(#1f5fbf, #7fb2ff) }
+.rota .rout { stroke: var(--num) }
+.rota .rcr { fill: color-mix(in srgb, var(--acc) 30%, transparent); stroke: var(--acc); stroke-width: 2 }
+.rota .rn circle { fill: var(--ink) }
+.rota .rn text { fill: var(--paper); font: 700 11px/1 var(--display); text-anchor: middle }
+.rota .rl { fill: var(--ink); font: 600 11px/1 var(--display) }
+.rota .rl text { fill: var(--ink) }
+.rota figcaption, .hk figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--ink-2) }
+.hk .k { background: light-dark(#dbe8ff, #17305c) }
+.hk .p { background: light-dark(#ffe6d3, #55300f) }
+.hk .b { background: light-dark(#dcf3e2, #143f27); font-weight: 700 }
+@media (max-width: 480px) { .prose .hk table { font-size: 13px } .prose .hk th, .prose .hk td { padding: 8px 6px } .cs-tw table { font-size: 14px } .cs-tw th, .cs-tw td { padding: 9px 8px } }
+
+.tinfo-rel { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 22px }
+.prose .hk table { display: table }
+@media (max-width: 480px) { .prose .hk table { font-size: 12px } .prose .hk th, .prose .hk td { padding: 8px 5px } }
+/* Telefonda her satır başlığı ve etiketli değerleriyle alt alta durur; son sütun ekran dışında kalmaz */
+@media (max-width: 600px) {
+  .cs-tw thead { position: absolute; clip-path: inset(50%); height: 1px; overflow: hidden }
+  .cs-tw table, .cs-tw tbody { display: block }
+  .cs-tw tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--rule) }
+  .cs-tw tr:last-child { border-bottom: 0 }
+  .cs-tw tbody th, .cs-tw td { display: flex; justify-content: space-between; gap: 16px; padding: 3px 0; border: 0; text-align: end }
+  .cs-tw tbody th { text-align: start; font-size: 15px }
+  .cs-tw td::before { content: attr(data-l); color: var(--ink-2); text-align: start; flex: 0 0 42% }
+}

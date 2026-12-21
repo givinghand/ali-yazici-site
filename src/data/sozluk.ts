@@ -78,3 +78,13 @@ export const TERMS: Term[] = [
   { id: 'en-15512', g: 'depo', post: 'asrs-standartlari-fem-en-rehberi', tr: ['EN 15512 ve EN 15620', 'Çelik depo raflarının yapısal tasarımı (EN 15512) ve toleransları ile deformasyon sınırları (EN 15620) için Avrupa standartları.'], en: ['EN 15512 and EN 15620', 'European standards for the structural design of steel storage racking (EN 15512) and its tolerances and deformation limits (EN 15620).'] },
   { id: 'fem-9851', g: 'depo', post: 'asrs-standartlari-fem-en-rehberi', tr: ['FEM 9.851', 'Stacker crane çevrim süresinin nasıl hesaplanacağını tanımlayan FEM kılavuzu. Depo performans taahhütlerinin dayanağıdır.'], en: ['FEM 9.851', 'The FEM guideline defining how stacker crane cycle time is calculated; the basis of warehouse throughput guarantees.'] },
 ];
+
+// En çok aranan terimlere sayısal örnek
+export const ORNEK: Record<string, { tr: string; en: string }> = {
+  hakedis: { tr: '1.000 TL/m² duvardan bugüne kadar 3.100 m² yapıldı: 3.100.000 TL. Önceki hakediş 2.000.000 TL ise bu ayın brüt tutarı 1.100.000 TL’dir.', en: '3,100 m² of wall to date at TRY 1,000/m² is TRY 3,100,000. With TRY 2,000,000 already paid, this month’s gross amount is TRY 1,100,000.' },
+  metraj: { tr: '6,00 × 2,80 m duvar 16,80 m². 1,00 × 2,20 m kapı düşülünce net 14,60 m² kalır.', en: 'A 6.00 × 2.80 m wall is 16.80 m². Deducting a 1.00 × 2.20 m door leaves 14.60 m² net.' },
+  'fiyat-farki': { tr: '10.000.000 TL hakedişte Pn 1,3447443 ise fark 10.000.000 × 0,90 × 0,3447443 = 3.102.699 TL olur.', en: 'On a TRY 10,000,000 payment with Pn of 1.3447443, the adjustment is 10,000,000 × 0.90 × 0.3447443 = TRY 3,102,699.' },
+  'birim-fiyat-analizi': { tr: 'Günlüğü 5.700 TL olan ekip 16 m² yaparsa işçilik 356,25 TL/m², 12 m² yaparsa 475,00 TL/m² olur.', en: 'A crew costing TRY 5,700 a day adds TRY 356.25/m² at 16 m² a day and TRY 475.00/m² at 12 m².' },
+  'cpi-spi': { tr: 'PV 500.000, EV 450.000, AC 480.000 ise CPI 0,9375 ve SPI 0,90’dır: iş hem pahalı hem yavaş ilerliyor.', en: 'With PV 500,000, EV 450,000 and AC 480,000, CPI is 0.9375 and SPI 0.90: the work is over cost and behind.' },
+  bolluk: { tr: 'En erken 10. günde, en geç 14. günde bitebilen işin bolluğu 4 gündür.', en: 'An activity that can finish on day 10 at the earliest and day 14 at the latest has 4 days of float.' },
+};

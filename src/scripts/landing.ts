@@ -26,7 +26,7 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
     const sr = stage?.getBoundingClientRect();
     fit = !wide && !!sr && sr.height > 40;
     if (sr) st = { x: sr.left - r.left, y: sr.top - r.top, w: sr.width, h: sr.height };
-    if (wide) { s0 = Math.min(h / 12, w * 0.032); s1 = Math.min(h / 10.5, w * 0.037); cx0 = w * 0.72; cx1 = w * 0.7; cy0 = h * 0.86; cy1 = h * 0.9; }
+    if (wide) { s0 = Math.min(h / 12, w * 0.032); s1 = Math.min(h / 10.5, w * 0.037); const rtl = document.documentElement.dir === 'rtl'; cx0 = w * (rtl ? 0.28 : 0.72); cx1 = w * (rtl ? 0.3 : 0.7); cy0 = h * 0.86; cy1 = h * 0.9; }
     else { s0 = s1 = Math.min(w / 11, h / 23); cx0 = cx1 = w * 0.47; cy0 = cy1 = h * 0.6; }
     s = s0; cx = cx0; cy = cy0;
   };

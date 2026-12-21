@@ -3,8 +3,15 @@ title: "ASRS Depolarda Anahtar Teslim Maliyet: Parametrik Bir Model"
 type: Makale
 venue: "Çalışma metni, AKY Teknik Rapor Serisi"
 series: "AKY-TR-2026-01"
-version: "0.3"
+version: "0.4"
 date: 2026-12-18
+updated: 2026-12-21
+finding: "3.000 t çelikli, 4 koridorlu örnekte maliyetin %61'i çelik yapıdan gelir; sonucu en çok koridor sayısı ve tonaj değiştirir."
+scope: "Teklif öncesi, Sınıf 4 tahmin. Arsa, radye temel, idari bina, çatı-cephe kaplaması, mühendislik, kâr ve KDV hariç."
+next: "Katsayılar en az üç tamamlanmış projenin gerçekleşen tutarlarıyla karşılaştırıldığında 0.5 sürümü yayımlanacak."
+changelog:
+  - "0.4 · 21.12.2026 · Örnek senaryo hesap aracının v11 sürümüyle yeniden kuruldu ve iki sonuç karşılaştırıldı; fiyat tarihi ve kapsam dışı kalemler sabitlendi; tevkifat açıklaması düzeltildi."
+  - "0.3 · 18.12.2026 · İlk yayımlanan metin."
 authors: ["Ali K. Yazıcı"]
 abstract: "Bu çalışma, raf taşıyıcılı (rack-supported) otomatik depolama ve geri alma sistemleri (ASRS) için teklif öncesi aşamada kullanılabilecek parametrik bir anahtar teslim maliyet modeli önermektedir. Model; çelik tonajı, koridor sayısı, taban geometrisi ve kapsam seçeneklerinden yola çıkarak 17 pozluk bir keşif cetveli (BOQ) üretir, montaj işçiliğini beş alt ekip üzerinden adam-gün olarak hesaplar ve Türk lirası bazlı kalemleri TÜFE, Yİ-ÜFE ve TCMB avro kuruyla güncelleyerek sonucu avro ve Türk lirası olarak verir. 4 koridorlu, 3.000 ton çelikli örnek bir senaryoda model, kâr ve KDV hariç yaklaşık 10,3 milyon € maliyet, 1.839 €/m² taban alanı birim maliyeti ve 468 €/palet adresi göstergesi vermiştir; maliyetin %61'i çelik yapıdan kaynaklanmaktadır. Duyarlılık analizinde koridor sayısı ve çelik tonajı en etkili girdiler olarak öne çıkmıştır. Modelin katsayıları henüz saha verisiyle doğrulanmamıştır; metin çalışma aşamasındadır."
 keywords: ["ASRS", "otomatik depo", "raf taşıyıcılı bina", "maliyet tahmini", "parametrik model", "keşif cetveli", "stacker crane", "fiyat farkı"]
@@ -20,7 +27,7 @@ Otomatik depolama ve geri alma sistemleri (*Automated Storage and Retrieval Syst
 
 Yatırım kararının ilk aşamasında işveren ve yüklenicinin elinde genellikle yalnızca kapasite hedefi, kaba bir yerleşim ve çelik tonajı tahmini bulunur. Bu aşamada tedarikçi tekliflerinin toplanması haftalar sürer; buna karşılık bütçe onayı için kalem bazında savunulabilir bir rakama ihtiyaç vardır. Bu çalışmanın amacı, tam olarak bu boşluğu dolduran, girdileri az, kırılımı şeffaf ve her katsayısı izlenebilir bir maliyet modeli ortaya koymaktır.
 
-Önerilen model, yazarın sitesinde yayımlanan [ASRS anahtar teslim hesap motorunun](/araclar/asrs-anahtar-teslim) arkasındaki yöntemdir. Hesap motoru, aynı modelin bir hesap tablosu sürümüyle hücre hücre eşleşecek şekilde kodlanmıştır; bu metin ise yöntemin gerekçesini, varsayımlarını ve sınırlılıklarını belgelemektedir.
+Önerilen model, yazarın sitesinde yayımlanan [ASRS anahtar teslim hesap motorunun](/araclar/asrs-anahtar-teslim) arkasındaki yöntemdir. Bu metin yöntemin gerekçesini, varsayımlarını ve sınırlılıklarını belgeler. Araç o günden beri 17 pozdan 100'ün üzerinde kaleme ayrıntılandırılmıştır; iki sürümün aynı senaryodaki farkı [v11 ile karşılaştırma](#v11-ile-karşılaştırma) bölümünde verilir.
 
 ## Kapsam ve tanımlar
 
@@ -94,7 +101,7 @@ Burada *e* = 3,15 AG/t montaj verimliliği, *t*<sub>0</sub> = 900 t/koridor öl�
 | 4 | Ayak harita kontrolü ve ön hazırlık | 0,10 |
 | 5 | Ayak toplama tezgâhı | 0,12 |
 
-Ekiplere ek olarak vinç operatörleri, İSG, harita ve forklift destek kadrosu, kule veya mobil vinç kirası ve el aletleri hesaba katılır. Proje süresi, toplam AG'nin aylık 1.440 AG'lik standart kapasiteye bölünmesiyle bulunur ve en az üç ay alınır. Vinç adedi her iki koridora bir vinç olacak şekilde belirlenir.
+Ekiplere ek olarak vinç operatörleri, harita ve forklift destek kadrosu, kule veya mobil vinç kirası ve el aletleri hesaba katılır. Proje süresi, toplam AG'nin aylık 1.440 AG'lik standart kapasiteye bölünmesiyle bulunur ve en az üç ay alınır. Vinç adedi her iki koridora bir vinç olacak şekilde belirlenir.
 
 ### Otomasyon kalemleri
 
@@ -102,7 +109,7 @@ Stacker crane birim fiyatı, tek derinlikli palet makinesi için 380.000 € baz
 
 ### Endeks ve kur güncellemesi
 
-Türk lirası bazlı işçilik ve hizmet tarifeleri, model baz ayından son yayımlanan aya kadar güncellenir. İşçilik kalemleri için TÜFE ile asgari ücret artışının eşit ağırlıklı ortalaması, konaklama ve kişisel koruyucu donanım gibi kalemler için Yİ-ÜFE kullanılır:
+Türk lirası bazlı işçilik ve hizmet tarifeleri, model baz ayından son yayımlanan aya kadar güncellenir. İşçilik kalemleri için TÜFE ile asgari ücret artışının eşit ağırlıklı ortalaması, konaklama ve sarf malzemesi gibi kalemler için Yİ-ÜFE kullanılır:
 
 <div class="eq"><span><i>ε</i><sub>işçilik</sub> = 0,5 · ( TÜFE<sub>t</sub> / TÜFE<sub>0</sub> ) + 0,5 · ( AÜ<sub>t</sub> / AÜ<sub>0</sub> )</span><span class="eqn">(4)</span></div>
 
@@ -110,11 +117,11 @@ Burada AÜ asgari ücreti, 0 alt indisi model baz ayını, *t* alt indisi son ya
 
 ### Genel gider, kâr ve vergi
 
-Pozların toplamına %5 genel gider, sigorta (CAR/EAR) ve beklenmeyen gider payı eklenir. Kâr oranı kullanıcı tarafından seçilir. KDV, tevkifatlı seçeneklerde yüklenicinin fiilen tahsil ettiği oran üzerinden hesaplanır; örneğin 4/10 tevkifatlı yapım işlerinde %20 KDV'nin %12'si yüklenici tarafından tahsil edilir.
+Pozların toplamına %5 genel gider, sigorta (CAR/EAR) ve beklenmeyen gider payı eklenir. Kâr oranı kullanıcı tarafından seçilir. KDV, matrahın tamamı üzerinden hesaplanır. Tevkifat bu tutarı ya da işin maliyetini azaltmaz, yalnızca vergiyi kimin yatıracağını belirler: 4/10 tevkifatlı bir yapım işinde %20 KDV'nin 8 puanını alıcı doğrudan vergi dairesine öder, 12 puanı yükleniciye ödenir. Bu ayrım maliyet toplamında değil, tahsilat ve nakit akışında gösterilir.
 
 ## Örnek uygulama
 
-Model, Tablo 3'teki örnek senaryo ile çalıştırılmıştır. Senaryo varsayımsaldır ve belirli bir projeyi temsil etmez. Endeksler baz değerde (×1,00), kur 55,00 ₺/€ olarak sabitlenmiş; çatı-cephe kaplaması ile mühendislik paketi fiyatı girilmediği için kapsam dışı bırakılmıştır.
+Model, Tablo 3'teki örnek senaryo ile çalıştırılmıştır. Senaryo varsayımsaldır ve belirli bir projeyi temsil etmez. Fiyatlar 18.12.2026 tarihinde sabitlenmiştir: endeksler baz değerde (×1,00), kur 55,00 ₺/€. Çatı-cephe kaplaması ve mühendislik paketi kapsam dışıdır; arsa, zemin iyileştirme, radye temel, idari bina, kâr ve KDV de rakamlara dahil değildir.
 
 <div class="tbl-cap">Tablo 3. Örnek senaryo girdileri</div>
 
@@ -127,6 +134,8 @@ Model, Tablo 3'teki örnek senaryo ile çalıştırılmıştır. Senaryo varsay�
 | Konveyör / zemin rayı | 350 m palet konveyörü / 560 m |
 | Crane / yazılım / yangın | Tek derinlik / WCS + ERP / tavan + raf içi |
 | Vardiya | Çift vardiya, Pazar ve ek mesai |
+| Fiyat tarihi / kur | 18.12.2026 / 55,00 ₺/€ |
+| Kapsam dışı | Çatı ve cephe, mühendislik, radye temel, arsa, idari bina, kâr, KDV |
 
 Sonuçlar Tablo 4'te grup bazında özetlenmiştir. Kâr ve KDV hariç toplam maliyet 10.298.226 € (55,00 ₺/€ kurla yaklaşık 566,4 milyon ₺) olarak hesaplanmıştır. Montaj için 10.017 AG ve yaklaşık 7 aylık süre öngörülmüştür.
 
@@ -144,11 +153,28 @@ Sonuçlar Tablo 4'te grup bazında özetlenmiştir. Kâr ve KDV hariç toplam ma
 
 Çelik yapının toplam içindeki payının %61 çıkması, raf taşıyıcılı sistemlerde maliyetin ağırlıklı olarak tonaja bağlı olduğunu doğrulamaktadır. Çatı-cephe kaplaması ve mühendislik dahil edildiğinde bu payın bir miktar düşmesi beklenir.
 
+## v11 ile karşılaştırma
+
+Aynı senaryo, hesap aracının bugünkü v11 sürümünde hazır örnek olarak açılabilir: [3.000 t örneğini araçta aç](/araclar/asrs-anahtar-teslim/?ornek=makale). Tonaj, koridor, taban, palet, ayak, ray ve konveyör girdileri ile 55,00 ₺/€ kuru aynıdır; çatı-cephe ve mühendislik kalemleri kapalıdır. Araç bu girdilerle 11.878.847 € verir, yani metindeki sonuçtan 1.580.621 € (%15,3) yüksektir.
+
+<div class="tbl-cap">Tablo 5. Aynı senaryoda iki sürüm (kâr ve KDV hariç)</div>
+
+| Gösterge | Bu metin (17 poz) | Araç v11 (109 kalem) |
+|---|---:|---:|
+| Toplam maliyet | 10.298.226 € | 11.878.847 € |
+| Montaj işçiliği | 10.017 AG | 10.017 AG |
+| Montaj süresi | yaklaşık 7 ay | 10 ay |
+| Çelik malzeme ve montaj payı | %61,1 | %43,2 |
+| Finansal kalemler | %5 genel gider ve risk | 1.122.276 € (sigorta, teminat, finansman, kur riski, beklenmeyen gider) |
+| Saha altyapısı ve şantiye giderleri | pozların içinde | 1.007.983 € ayrı kalem |
+
+Fark tonaj ya da verim varsayımından gelmez; adam-gün iki hesapta da aynıdır. Araç, metinde tek yüzdeyle geçilen genel gider ve riski, saha altyapısını, şantiye giderlerini ve test kalemlerini ayrı ayrı fiyatlar. Süreyi de vinç sayısı ve vinç başına aylık kapasiteden türettiği için daha uzun bulur. Çelik payının %43'e inmesi aynı nedendendir: çelik ucuzlamamış, yanındaki kalemler görünür hâle gelmiştir. Araçtaki TL kalemleri güncel endeksle yenilendiğinden sonuç zamanla değişir; buradaki rakam 21.12.2026 tarihlidir.
+
 ## Duyarlılık analizi
 
-Her girdi tek tek değiştirilerek toplam maliyetteki değişim incelenmiştir (Tablo 5). Diğer tüm girdiler örnek senaryodaki değerinde tutulmuştur.
+Her girdi tek tek değiştirilerek toplam maliyetteki değişim incelenmiştir (Tablo 6). Analiz 17 pozluk model üzerinde yapılmıştır. Diğer tüm girdiler örnek senaryodaki değerinde tutulmuştur.
 
-<div class="tbl-cap">Tablo 5. Tek değişkenli duyarlılık (toplam maliyet, €)</div>
+<div class="tbl-cap">Tablo 6. Tek değişkenli duyarlılık (toplam maliyet, €)</div>
 
 | Değişiklik | Toplam (€) | Fark |
 |---|---:|---:|
@@ -182,7 +208,7 @@ Bu çalışma metninin sonraki sürümleri için öngörülen adımlar şunlard�
 2. Palet ölçüsü, yük sınıfı ve yükseklikten tonaj tahmini yapan bir alt model eklenmesi.
 3. FEM 9.851 çevrim süresi esaslarıyla saatlik kapasiteden crane sayısının türetilmesi.
 4. Monte Carlo benzetimiyle tek nokta tahmin yerine güven aralığı verilmesi ve AACE sınıf aralığıyla karşılaştırılması.
-5. Hesap motoru ile hesap tablosu sürümünün dört senaryoda hücre hücre eşleştiğinin ek olarak yayımlanması.
+5. Duyarlılık analizinin v11 kalem yapısıyla yinelenmesi.
 
 ## Kaynaklar
 

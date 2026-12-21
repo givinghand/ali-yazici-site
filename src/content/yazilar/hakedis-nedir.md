@@ -3,6 +3,7 @@ title: "Hakediş nedir, nasıl hesaplanır?"
 description: "Hakediş nedir, kim hazırlar, nasıl hesaplanır? Kümülatif mantık, ataşman, yeşil defter, kesintiler ve fiyat farkı: inşaatta hakedişi hiç bilmeyenler için en temelden, sayısal örnekle anlatım."
 answer: "Hakediş, inşaatta yapılan işin ölçülüp sözleşme fiyatlarıyla parasının istendiği dönemsel ödeme belgesidir. Kümülatif hazırlanır: o güne kadarki toplam işten önceki ödemeler düşülür, ardından teminat, vergi ve avans gibi kesintilerle net ödeme bulunur. Teknik ofis hazırlar, kontrol mühendisi ya da işveren onaylar."
 date: 2026-01-23
+updated: 2026-12-21
 category: Planlama
 tags: [hakediş, teknik-ofis, metraj, temel-bilgi, taşeron]
 ---
@@ -37,6 +38,10 @@ Bir duvar işi düşünelim. Sözleşmede **1 m² duvar = 1.000 TL** yazıyor, t
 | 2 nolu (Şubat) | 2.000 m² | 2.000.000 TL | 800.000 TL | 1.200.000 TL |
 | 3 nolu (Mart) | 3.100 m² | 3.100.000 TL | 2.000.000 TL | 1.100.000 TL |
 
+Aynı pozun ilk iki dönemini hücre hücre okuyalım. Mavi hücre başlangıçtan bugüne toplamı, turuncu hücre bir önceki hakedişin toplamını, yeşil hücre ikisinin farkını gösterir:
+
+<figure class="hk"><table><thead><tr><th>Poz Y.01</th><th>Kümülatif</th><th>Önceki</th><th>Bu dönem</th></tr></thead><tbody><tr><th scope="row">1. dönem</th><td class="k">800 m²<br>800.000 TL</td><td class="p">0 m²<br>0 TL</td><td class="b">800 m²<br>800.000 TL</td></tr><tr><th scope="row">2. dönem</th><td class="k">2.000 m²<br>2.000.000 TL</td><td class="p">800 m²<br>800.000 TL</td><td class="b">1.200 m²<br>1.200.000 TL</td></tr></tbody></table><figcaption>1. dönemin mavi hücresi, 2. dönemde turuncu hücreye taşınır. Yeşil hücre hiçbir zaman elle yazılmaz.</figcaption></figure>
+
 Mart hakedişinde, Şubat'ta yanlış ölçülmüş 50 m² fark çıktıysa, toplam metraj düzeltilir ve fark kendiliğinden bu ayın tutarına yansır. Kümülatif mantığın gücü budur.
 
 Bu tutar **brüt** tutardır. Yükleniciye ödenecek **net** tutara ulaşmak için kesintiler yapılır.
@@ -49,7 +54,7 @@ Sözleşmeye ve işin türüne göre değişmekle birlikte sık görülen kesint
 - **Avans mahsubu:** İşin başında avans verildiyse, her hakedişten bir kısmı geri düşülür.
 - **Vergiler:** Damga vergisi, KDV ve varsa stopaj.
 - **Malzeme ve hizmet bedelleri:** İşverenin yükleniciye verdiği malzeme, su, elektrik, yemek gibi giderler.
-- **Cezalar:** Gecikme, İSG ihlali gibi sözleşmede tanımlı cezalar.
+- **Cezalar:** Gecikme gibi sözleşmede tanımlı cezalar.
 
 Kesinti oranları her sözleşmede farklıdır; bir taşeronun şablonunu diğerine kopyalamak en sık yapılan hatadır. Bu ve benzeri hataları [hakediş hazırlarken yapılan 7 hata](/yazilar/hakedis-hazirlarken-yapilan-7-hata) yazısında anlattım.
 
@@ -58,6 +63,8 @@ Kesinti oranları her sözleşmede farklıdır; bir taşeronun şablonunu diğer
 Kümülatif mantığı, önceki hakedişi, kesintileri ve KDV'yi tek sayfada gösteren bir hakediş icmali şablonu hazırladım. Turuncu hücrelere kendi pozlarınızı, birim fiyatlarınızı ve oranlarınızı girin; bu ayın brüt ve net tutarı kendiliğinden hesaplanır:
 
 **[Hakediş icmal şablonunu indir (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
+
+Şablondaki örnekte üç poz var: brüt 1.790.000 TL'den teminat, avans ve damga vergisi düşülür, KDV eklenir ve ödenecek net tutar 1.862.530,80 TL çıkar. Sözleşmede fiyat farkı varsa aynı dönemin farkını [fiyat farkı aracında](/araclar/fiyat-farki) hesaplayıp icmale ayrı satır olarak ekleyin.
 
 ## Hakediş dosyası
 

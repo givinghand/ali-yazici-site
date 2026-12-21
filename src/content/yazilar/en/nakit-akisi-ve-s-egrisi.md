@@ -3,7 +3,7 @@ title: "Cash flow and the S-curve"
 description: "From a cost-loaded work programme to monthly spend and payment forecasts, the cumulative S-curve and the financing need: how the technical office builds a cash flow table."
 answer: "A cash flow table derives the planned monthly spend and payment income from a cost-loaded work programme; its cumulative chart is S-shaped, hence the S-curve. Because income arrives later than spending by the approval and payment period, the gap between the two curves shows the project's financing need."
 date: 2026-06-05
-updated: 2026-12-20
+updated: 2026-12-21
 category: Planlama
 tags: [cash-flow, S-curve, financing, work-programme, progress-payment]
 ---
@@ -29,6 +29,21 @@ Spending goes out in the month it is incurred; a progress payment, however, is u
 ## 4. Financing need
 
 The gap between the cumulative income curve and the cumulative cost curve shows the project's **financing need**. The month in which this gap is largest is the basis for working capital or credit line planning. Subcontractor payment terms and material supply conditions affect this gap directly.
+
+### 30 days or 60 days?
+
+In the template example total spend is TRY 9,350,000 and receipts are 90% of the work done. Spending stays the same; only the collection delay goes from one month to two:
+
+| Month | Cumulative spend | Gap at 30 days | Gap at 60 days |
+|---|---:|---:|---:|
+| 3 | 1,450,000 | 865,000 | 1,270,000 |
+| 4 | 2,650,000 | 1,345,000 | 2,065,000 |
+| 5 | 4,150,000 | 1,765,000 | 2,845,000 |
+| **6** | **5,650,000** | **1,915,000** | **3,265,000** |
+| 7 | 6,950,000 | 1,865,000 | 3,215,000 |
+| 8 | 7,950,000 | 1,695,000 | 2,865,000 |
+
+In both cases the tightest point is **month 6**. With 60-day terms, though, the money to be found rises from TRY 1,915,000 to TRY 3,265,000: **TRY 1,350,000** or 70% more working capital for the same job. That is the amount on the table when payment terms are negotiated, and the cost of one month's delay belongs in the bid as a financing cost. On the "Vade" (terms) sheet of the template you can change the delay and the share received and see your own figure.
 
 ## 5. Planned versus actual
 

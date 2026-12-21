@@ -3,6 +3,7 @@ title: "Types of warehouse racking"
 description: "What pallet racking systems are there? The differences, pros and best uses of selective, double-deep, drive-in, push-back, pallet flow, mobile, shuttle, cantilever and automated racking."
 answer: "The main pallet racking systems are selective, double-deep, drive-in, push-back, pallet flow, mobile, shuttle, cantilever and automated (ASRS). The choice is a trade-off between accessibility and density: selective suits direct access to every pallet, while dense systems such as drive-in, shuttle or ASRS suit many pallets of the same product."
 date: 2026-10-30
+updated: 2026-12-21
 category: Maliyet
 tags: [racking, warehouse, pallet-racking, ASRS, basics]
 ---
@@ -96,6 +97,20 @@ Systems up to 30–40 metres high where stacker cranes or shuttles replace forkl
 | ASRS | Very high (automatic) | Very high | Any | Very high |
 
 The relative cost column is only indicative; actual prices depend on load, height, seismic zone and scope.
+
+## One warehouse, five options
+
+The right way to compare racking types is to give them all the same requirement. Example: **1,000 products, 5,000 pallets, 80 × 120 cm pallets, 1,000 kg loads, 60 pallet movements per hour and mandatory FIFO.** That is 5 pallets per product on average, and this number decides most of the result.
+
+| Racking type | Fit | Why |
+|---|---|---|
+| Selective | Suitable | Direct access to every pallet and easy FIFO. The price is wide aisles and a large building. |
+| Double-deep | Borderline | With 5 pallets per product one lane stays half empty, and the rear pallet needs an extra move. |
+| Drive-in | Not suitable | A lane 6 deep and 4 high holds 24 pallets of a single product. 1,000 products would need 24,000 positions. |
+| Shuttle | Not suitable | The lane logic is the same; it starts to make sense at 20 or more pallets per product. |
+| ASRS (single-deep) | Suitable | Reaches every pallet and takes little space with narrow aisles. It pulls ahead when land is expensive or the warehouse runs more than two shifts. |
+
+Here the decision comes down to two options: **selective** and **single-deep ASRS**. With 50 pallets per product instead of 5, drive-in and shuttle would lead. If you stay on the automation side, enter your own dimensions for a 5,000-pallet scenario in the [ASRS cost tool](/en/tools/asrs-turnkey) and calculate the return in the [payback post](/en/posts/asrs-payback-period).
 
 ## Five questions to ask
 

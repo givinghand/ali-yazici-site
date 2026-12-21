@@ -3,7 +3,7 @@ title: "Doküman kontrolü ve revizyon yönetimi"
 description: "Numaralandırma, revizyon kodları, dağıtım listesi, eski paftaların geri çekilmesi ve RFI kaydı: teknik ofiste doküman kontrolünün temel kuralları."
 answer: "Doküman kontrolü, sahada eski revizyonlu bir paftayla imalat yapılmasını önleyen sistemdir. Temel kuralları: proje başında belirlenen numaralandırma düzeni, revizyon ve durum kodları, güncel doküman kayıt listesi, dağıtım listesi ve eski paftaların geri çekilmesi, değişikliklerin paftada işaretlenmesi, RFI kaydı ve ortak dijital veri ortamı."
 date: 2026-09-04
-updated: 2026-12-20
+updated: 2026-12-21
 category: Dijital inşaat
 tags: [doküman-kontrol, revizyon, RFI, teknik-ofis, kalite]
 ---
@@ -33,6 +33,21 @@ Revizyon bulutları ve revizyon tablosundaki kısa açıklama, değişikliğin n
 ## 6. RFI ve teknik sorgular
 
 Sahadan gelen sorular (RFI) numaralı, tarihli ve cevap süresi belirli şekilde kaydedilmeli. Cevap bir proje değişikliği gerektiriyorsa, revizyon sürecine bağlanmalı. Yanıtsız kalan RFI'ların listesi, haftalık toplantının sabit gündem maddesi olmalıdır.
+
+### A'dan B'ye bir pafta
+
+Merdiven donatısı paftası *PRJ-STR-DWG-B1-0102* üzerinden bütün zinciri izleyelim:
+
+| Tarih | Olay | Kayıt |
+|---|---|---|
+| 20 Ağustos | A revizyonu imalata uygun olarak dağıtılır | Sahaya 2, demir taşeronuna 1 kopya |
+| 1 Eylül | Demir ekibi bindirme boyunu sorar | RFI-001, cevap için 8 Eylül istenir |
+| 6 Eylül | Statik proje cevap verir, cevap paftayı değiştirir | RFI-001 iki gün erken cevaplandı |
+| 6 Eylül | B revizyonu yayımlanır | İlgili RFI: RFI-001, durum "imalata uygun" |
+| 6 Eylül | A revizyonunun **3 kopyası da geri alınır** | A satırı "geçersiz", geri çekme notu işlendi |
+| 7 Eylül | Ekip B kopyasını imzayla teslim alır | RFI-001 **kapandı** |
+
+RFI'ı kapatan şey cevabın gelmesi değil, cevabın sahaya ulaşmasıdır. A'nın üç kopyasından biri bile sahada kaldıysa RFI açık tutulur. Şablondaki iki sayfa bu bağı kurar: RFI listesindeki numara, doküman listesinde "İlgili RFI" sütununa yazılır.
 
 ## 7. Dijital ortak veri ortamı
 

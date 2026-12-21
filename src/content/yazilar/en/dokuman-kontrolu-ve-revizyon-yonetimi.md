@@ -3,7 +3,7 @@ title: "Document control and revisions"
 description: "Numbering, revision codes, distribution lists, withdrawal of old drawings and RFI logs: the basic rules of document control in the technical office."
 answer: "Document control is the system that stops work being built from an out-of-date drawing. Its core rules: a numbering scheme set at project start, revision and status codes, an up-to-date document register, distribution lists and withdrawal of superseded drawings, clouded changes, an RFI log and a common data environment."
 date: 2026-09-04
-updated: 2026-12-20
+updated: 2026-12-21
 category: Dijital inşaat
 tags: [document-control, revision, RFI, technical-office, quality]
 ---
@@ -33,6 +33,21 @@ Revision clouds and the short description in the revision table should show at f
 ## 6. RFIs and technical queries
 
 Questions from site (RFIs) should be logged with a number, a date and a set response time. If the answer requires a design change, it should be linked to the revision process. The list of unanswered RFIs should be a standing item on the weekly meeting agenda.
+
+### One drawing from A to B
+
+Follow the whole chain on the stair reinforcement drawing *PRJ-STR-DWG-B1-0102*:
+
+| Date | Event | Record |
+|---|---|---|
+| 20 August | Revision A issued for construction | 2 copies to site, 1 to the rebar subcontractor |
+| 1 September | The rebar crew asks about the lap length | RFI-001, reply requested by 8 September |
+| 6 September | The structural designer replies; the reply changes the drawing | RFI-001 answered two days early |
+| 6 September | Revision B issued | Related RFI: RFI-001, status "for construction" |
+| 6 September | **All 3 copies of revision A withdrawn** | Line A "superseded", withdrawal noted |
+| 7 September | The crew signs for the copy of B | RFI-001 **closed** |
+
+What closes an RFI is not the reply but the reply reaching the site. If even one of the three copies of A is still out there, the RFI stays open. The two sheets of the template make this link: the number in the RFI log goes into the "Related RFI" column of the document register.
 
 ## 7. Common data environment
 

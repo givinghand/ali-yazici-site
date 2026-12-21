@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
 import { getCollection } from 'astro:content';
 import { fmtDate, readMins } from '../data/site';
-import { tt, catName, type Lang } from '../i18n';
+import { tt, catName, href, type Lang } from '../i18n';
 import PostCover from './PostCover.astro';
 import { enSlug } from '../data/enslugs';
 interface Props { lang?: Lang }
@@ -24,7 +24,10 @@ const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${enSlug(id)}`);
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
     <label class="psearch"><span class="sr">{T('Yazılarda ara', 'Search posts')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#posts" placeholder={T('Yazılarda ara: hakediş, metraj, BIM…', 'Search posts: payment, take-off, BIM…')} autocomplete="off" /></label>
-    <p class="psearch-none" hidden>{T('Aramaya uygun yazı bulunamadı.', 'No posts match your search.')}</p>
+    <div class="psearch-none" role="status" hidden>
+      <p>{T('Aramaya uygun yazı bulunamadı. Bunlara bakın:', 'No posts match your search. Try these:')}</p>
+      <ul>{[['/yazilar/hakedis-nedir', T('Hakediş nedir?', 'What is a progress payment?')], ['/yazilar/metraj-cikarirken-dogruluk', T('Metraj nasıl kontrol edilir?', 'Checking a take-off')], ['/araclar/kaba-yapi-maliyet', T('Kaba yapı maliyeti aracı', 'Structural frame cost tool')], ['/araclar/fiyat-farki', T('Fiyat farkı aracı', 'Price escalation tool')], ['/sablonlar', T('Excel şablonları', 'Excel templates')], ['/sozluk', T('Sözlük', 'Glossary')]].map(([h, n]) => <li><a class="link" href={href(h, lang)}>{n}</a></li>)}</ul>
+    </div>
     {cats.length > 1 && (
       <div class="filters" data-for="#posts" role="group" aria-label={T('Kategori', 'Category')}>
         <button aria-pressed="true" data-f="">{T('Tümü', 'All')}</button>

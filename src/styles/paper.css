@@ -106,6 +106,12 @@ body.paper .cur-dot { background: var(--ink) }
 @media (max-width: 640px) { .pp-body table { display: block; overflow-x: auto } .pp-body .eq { font-size: 17px; justify-content: flex-start } }
 
 /* Atıf */
+.pp-sum { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 22px 0 0; padding: 14px 0; border-block: 1px solid var(--ink); font-size: 16px }
+.pp-sum dt { font-style: italic; font-weight: 700 }
+.pp-sum dd { margin: 0 }
+@media (max-width: 560px) { .pp-sum { grid-template-columns: 1fr; gap: 2px } .pp-sum dd { margin-bottom: 8px } }
+.pp-log { margin: 8px 0 24px; padding-left: 18px; font-size: 16px }
+.pp-log li + li { margin-top: 6px }
 .pp-foot { margin-top: 48px; padding-top: 16px; border-top: 3px double var(--ink) }
 .pp-foot h2 { font-size: 17px; font-variant: small-caps; letter-spacing: .12em }
 .pp-cite { margin-top: 8px; padding: 12px 16px; border: 1px solid var(--ink); font-size: 16px; overflow-wrap: anywhere }

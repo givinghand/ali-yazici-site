@@ -5,7 +5,7 @@ import PostCover from './PostCover.astro';
 import PageStage from './PageStage.astro';
 import { tools, toolStatus } from '../data/tools';
 import { tt, href, type Lang } from '../i18n';
-interface Props { lang?: Lang }
+interface Props { lang?: 'tr' | 'en' }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
 ---
@@ -13,7 +13,7 @@ const T = tt(lang);
   <PageStage lang={lang} variant="tools" meta={[[T('Pafta', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), String(tools.length)], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap">
     <p class="kicker">{T('Mühendislik araçları', 'Engineering tools')}</p>
-    <h1>{T('Hesap motorları.', 'Cost engines.')}</h1>
+    <h1>{T('İnşaat maliyeti hesaplama araçları', 'Construction cost calculators')}</h1>
     <p class="lede">{T('Teknik ofisin günlük hesapları, kalem kalem izlenebilir araçlar olarak.', 'Everyday technical-office calculations as tools you can trace item by item.')}</p>
     <p class="fresh" data-fresh data-lang={lang}><span class="dot"></span><span data-f-txt>{T('Veri durumu yükleniyor…', 'Loading data status…')}</span></p>
   </header>
@@ -26,11 +26,12 @@ const T = tt(lang);
           <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
           <h3>{x[lang].name}</h3>
           <p>{x[lang].text}</p>
+          {x.is && <dl class="t-is"><div><dt>{T('Hangi işte', 'Use it for')}</dt><dd>{x.is[lang][0]}</dd></div><div><dt>{T('Süre', 'Time')}</dt><dd>{x.is[lang][1]}</dd></div><div><dt>{T('Örnek çıktı', 'Sample output')}</dt><dd>{x.is[lang][2]}</dd></div></dl>}
           <div class="tags">{x[lang].tags.map((g) => <span>#{g}</span>)}</div>
         </a>
       ))}
     </div>
-    <p class="gd-end" style="max-width:none"><a class="more" href={lang === 'tr' ? '/sablonlar' : '/en/templates'}>{T('Ücretsiz Excel şablonları: hakediş, günlük rapor, döküm onayı, nakit akışı, EVM', 'Free Excel templates: payments, daily report, pour approval, cash flow, EVM')}</a></p>
+    <p class="gd-end" style="max-width:none"><a class="more" href={lang === 'tr' ? '/sablonlar' : '/en/templates'}>{T('Ücretsiz Excel şablonları: hakediş, metraj, günlük rapor, nakit akışı, EVM', 'Free Excel templates: payments, take-off, daily report, cash flow, EVM')}</a></p>
   </section>
   <p class="fine wrap">{T('Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
 </Base>

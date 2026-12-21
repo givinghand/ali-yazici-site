@@ -3,6 +3,7 @@
 // Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(Yn/Yo) + b4(Kn/Ko) + b5(Gn/Go) + c(Mn/Mo)
 // Bütün endeksler otomatik gelir: İşçilik → TÜFE genel; Ç → Yİ-ÜFE 23.x; D → 24.x; Y → 19.x; K → 16.x; G → sözleşmedeki sayı (varsayılan Yİ-ÜFE genel); M → 28.x
 import Base from '../layouts/Base.astro';
+import Crumbs from './Crumbs.astro';
 import PageStage from './PageStage.astro';
 import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang }
@@ -19,11 +20,11 @@ const rows = [
 ];
 import ToolInfo from './ToolInfo.astro';
 ---
-<Base lang={lang} title={T('Fiyat farkı hesaplama (Yİ-ÜFE, TÜFE) — online', 'Price escalation calculator (Turkish public works)')} description={T('Ücretsiz online fiyat farkı hesaplama: kamu yapım işlerinde F = An × B × (Pn − 1). TÜFE ve Yİ-ÜFE alt sektör endeksleri otomatik gelir, hakediş fiyat farkı anında çıkar.', 'Price escalation for Turkish public works with F = An × B × (Pn − 1): CPI and PPI sub-sector indices load automatically.')} darkTop>
+<Base lang={lang} title={T('Fiyat Farkı Hesaplama – Yİ-ÜFE, TÜFE ve Pn', 'Price Escalation Calculator – Turkish Public Works (CPI, PPI, Pn)')} description={T('Temel ve uygulama ayıyla hakediş tutarını girin. Pn’yi, endeks oranlarını ve ödenecek ya da kesilecek farkı hesaplayın.', 'Enter the base and application months with the payment amount. Get Pn, the index ratios and the amount payable or deductible under Turkish public-works rules.')} darkTop>
   <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-202'], [T('Tür', 'Type'), T('Canlı veri', 'Live data')], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
-    <p class="kicker"><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a> · {T('Canlı veri', 'Live data')}</p>
-    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Fiyat farkı hesaplayıcı.', 'Price escalation calculator.')}</h1>
+    <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('Fiyat farkı', 'Price escalation')]]} />
+    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Hakediş fiyat farkı hesaplama', 'Price escalation calculator')}</h1>
     <p class="lede">{T('Kamu yapım işlerinde hakediş fiyat farkı: F = An × B × (Pn − 1). Endeksler otomatik gelir.', 'Price escalation on Turkish public-works progress payments: F = An × B × (Pn − 1). Indices load automatically.')}</p>
   </header>
   </PageStage>
@@ -36,10 +37,11 @@ import ToolInfo from './ToolInfo.astro';
           <button type="button" data-m="w" aria-pressed="true">{T('Ağırlıklı formül', 'Weighted formula')}</button>
           <button type="button" data-m="g" aria-pressed="false">{T('Genel endeks (Yİ-ÜFE)', 'General index (PPI)')}</button>
         </div>
+        <p class="note" style="margin-bottom:0">{T('Hangisinin geçerli olduğu sözleşme ve ihale dokümanında yazar.', 'The contract and tender documents say which one applies.')} <button type="button" class="lnk" id="ornek">{T('Yazıdaki örneği yükle', 'Load the example from the guide')}</button> {T('Kasım 2025 → Kasım 2026, 10 milyon TL, ağırlıklı formül.', 'November 2025 → November 2026, TRY 10 million, weighted formula.')}</p>
       </fieldset>
       <fieldset>
         <legend>{T('Hakediş', 'Progress payment')}</legend>
-        <label for="an"><span>{T('An — fiyat farkına esas hakediş tutarı', 'An — payment amount subject to escalation')}</span><span class="in"><input id="an" type="text" inputmode="decimal" value="10.000.000" /><em>TL</em></span></label>
+        <label for="an"><span>{T('An — fiyat farkına esas hakediş tutarı', 'An — payment amount subject to escalation')}</span><span class="in"><input id="an" type="text" inputmode="decimal" value={T('10.000.000', '10,000,000')} aria-describedby="e-an" /><em>TL</em></span><small class="err" id="e-an" hidden></small></label>
         <div class="lbl"><span>{T('B — sabit katsayı (Esaslar gereği)', 'B — fixed coefficient (by regulation)')}</span><span class="fixed">{T('0,90', '0.90')}</span></div>
         <label for="mo"><span>{T('Temel ay (o) — ihale tarihinin bulunduğu ay', 'Base month (o) — month of the tender date')}</span><span class="in sel"><select id="mo"></select></span></label>
         <label for="mn"><span>{T('Uygulama ayı (n) — iş programına göre işin yapıldığı ay', 'Application month (n) — month the work is scheduled')}</span><span class="in sel"><select id="mn"></select></span></label>
@@ -52,9 +54,10 @@ import ToolInfo from './ToolInfo.astro';
           {rows.map((r) => (
             <div class="wr" role="row" data-id={r.id} data-codes={r.codes}>
               <span role="cell" class="wl"><b>{r.id}</b> <span class="nm">{r.label}</span><select class="code" aria-label={`${r.id} ${T('endeks kodu', 'index code')}`}></select></span>
-              <span role="cell" class="in" data-l={T('katsayı', 'coef.')}><input aria-label={`${r.id} ${T('katsayısı', 'coefficient')}`} class="w" type="text" inputmode="decimal" value={String(r.w).replace('.', ',')} /></span>
+              <span role="cell" class="in" data-l={T('katsayı', 'coef.')}><input aria-label={`${r.id} ${T('katsayısı', 'coefficient')}`} class="w" type="text" inputmode="decimal" value={lang === 'en' ? String(r.w) : String(r.w).replace('.', ',')} /></span>
               <span role="cell" class="ix io" data-l={T('temel (o)', 'base (o)')}>—</span>
               <span role="cell" class="ix inn" data-l={T('güncel (n)', 'current (n)')}>—</span>
+              <small class="err" hidden></small>
             </div>
           ))}
           <div class="wsum"><span>{T('Katsayı toplamı', 'Sum of coefficients')}</span><b id="wsum">—</b></div>
@@ -79,8 +82,12 @@ import ToolInfo from './ToolInfo.astro';
         <div><b id="q-m">—</b><span>{T('ay arası', 'months')}</span></div>
       </div>
       <p class="src dim" id="src"></p>
-      <button class="btn red" type="button" id="xlsx" style="margin-top:16px">{T('Excel olarak indir', 'Download as Excel')}</button>
-      <span id="copied" class="dim" style="margin-left:12px">{T('İmzalı ve korumalı .xlsx', 'Signed and protected .xlsx')}</span>
+      <div class="xls">
+        <label for="pad"><span>{T('Belgeye yazılacak proje adı', 'Project name for the document')}</span><span class="in"><input id="pad" type="text" class="txt" maxlength="80" placeholder={T('isteğe bağlı', 'optional')} /></span></label>
+        <div class="xb"><button class="btn red" type="button" id="xlsx">{T('Excel olarak indir', 'Download as Excel')}</button>
+        <button class="btn ghost" type="button" id="xlsxf">{T('Formüllü sürüm', 'Version with formulas')}</button></div>
+        <span id="copied" class="dim">{T('Belge numaralı, korumalı hesap özeti (.xlsx)', 'Numbered, protected calculation summary (.xlsx)')}</span>
+      </div>
       <details class="how">
         <summary>{T('Formül ve kurallar', 'Formula and rules')}</summary>
         {lang === 'tr' ? (
@@ -163,6 +170,10 @@ import ToolInfo from './ToolInfo.astro';
   .sub2 small { display: block; color: #a9bed3; font-size: 13px }
   .sub2 b { font: 600 16px var(--mono); word-break: break-word }
   @media (max-width: 520px) { .sub2 { grid-template-columns: 1fr } }
+  .err { grid-column: 1 / -1; color: var(--bad); font-size: 13.5px }
+  .lnk { border: 0; background: none; padding: 0; min-height: 32px; color: var(--acc-ink); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer }
+  .in input.txt { text-align: left; color: inherit; font: 500 14.5px var(--body) }
+  .xls { margin-top: 20px; display: grid; gap: 12px } .xls label { border: 0; padding: 0 } .xb { display: flex; flex-wrap: wrap; gap: 10px }
   .msg { margin: 14px 0 0; font-size: 15px }
   .msg.bad { color: var(--bad) }
   .msg.warn { color: var(--num); font-size: 14px }
@@ -187,18 +198,22 @@ import ToolInfo from './ToolInfo.astro';
 </style>
 
 <script>
-  import { ozetExcel, formGirdileri } from '../scripts/xlsx';
+  import { ozetExcel, ST, type Satir, type Sheet } from '../scripts/xlsx';
+  import { sayiOku } from '../lib/sayi.js';
+  import { B, agirlikliPn, fiyatFarki } from '../lib/fiyat-farki.js';
+  import { olay } from '../scripts/olay';
   const KEY = 'fiyat-farki:v2';
   const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   const EN = document.documentElement.lang === 'en';
   const Tr = (tr: string, en: string) => (EN ? en : tr);
-  const LOC = 'tr-TR';
+  const LOC = EN ? 'en-GB' : 'tr-TR';
   type Series = Map<string, number>;
   const S = new Map<string, { ad: string; s: Series }>();
   let mode: 'w' | 'g' = 'w';
 
-  const num = (s: string) => { const t = String(s).trim().replace(/\s/g, ''); if (!t) return NaN; return Number(t.includes(',') ? t.replace(/\./g, '').replace(',', '.') : /^\d{1,3}(\.\d{3})+$/.test(t) ? t.replace(/\./g, '') : t); };
-  const tl = (v: number) => v.toLocaleString(LOC, { style: 'currency', currency: 'TRY', maximumFractionDigits: 2 });
+  const num = (s: string) => sayiOku(s, EN) ?? NaN;
+  const tl = (v: number) => { const t = v.toLocaleString(LOC, { minimumFractionDigits: 2, maximumFractionDigits: 2 }); return EN ? `TRY ${t}` : `${t} TL`; };
+  const pc = (v: number, d: number) => (EN ? `${fx(v, d)}%` : `%${fx(v, d)}`);
   const fx = (v: number, d = 6) => v.toLocaleString(LOC, { minimumFractionDigits: d, maximumFractionDigits: d });
   const ayAd = (k: string) => { if (!k) return ''; const [y, m] = k.split('-').map(Number); return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString(EN ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' }); };
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -218,56 +233,70 @@ import ToolInfo from './ToolInfo.astro';
     document.querySelectorAll<HTMLElement>('.wr').forEach((r) => { s.rows[r.dataset.id!] = [r.querySelector<HTMLInputElement>('.w')!.value, r.querySelector<HTMLSelectElement>('.code')!.value]; });
     try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {}
   }
+  let sonGirdi = new Date();
   function calc() {
-    const an = num($<HTMLInputElement>('an').value), B = 0.9;
+    const anTxt = $<HTMLInputElement>('an').value, an = num(anTxt);
     const mo = $<HTMLSelectElement>('mo').value, mn = $<HTMLSelectElement>('mn').value;
-    $('an').parentElement!.classList.toggle('bad', !(an >= 0));
-    let pn = NaN, parts: [string, number][] = [], msg = '', bad = false;
+    const hata = (e: HTMLElement, m: string) => { e.textContent = m; e.hidden = !m; };
+    const anOk = an > 0;
+    $('an').parentElement!.classList.toggle('bad', !anOk);
+    $('an').setAttribute('aria-invalid', String(!anOk));
+    hata($('e-an'), anOk ? '' : !anTxt.trim() ? Tr('Hakediş tutarını girin.', 'Enter the payment amount.') : an <= 0 ? Tr('Sıfırdan büyük bir tutar girin.', 'Enter an amount above zero.') : Tr('Tutar okunamadı. Örnek yazım: 1.000.000,50', 'The amount could not be read. Example: 1,000,000.50'));
+    let pn = NaN, parts: [string, number][] = [], msg = '', bad = !anOk;
+    let satirlar: { id: string; ad: string; kod: string; w: number; io: number; inn: number }[] = [];
     if (mode === 'g') {
       const g = S.get('GENEL')?.s, o = g?.get(mo), n = g?.get(mn);
-      if (o && n) { pn = n / o; parts = [[Tr('Yİ-ÜFE genel', 'PPI general'), pn]]; }
+      if (o && n) { pn = n / o; parts = [[Tr('Yİ-ÜFE genel', 'PPI general'), pn]]; satirlar = [{ id: 'G', ad: Tr('Yİ-ÜFE genel', 'PPI general'), kod: 'GENEL', w: 1, io: o, inn: n }]; }
       else { msg = Tr('Seçilen ay için Yİ-ÜFE henüz yayımlanmadı.', 'PPI has not been published for the selected month yet.'); bad = true; }
     } else {
-      let sum = 0; pn = 0; const eksik: string[] = [];
+      const el = new Map<string, HTMLElement>();
       document.querySelectorAll<HTMLElement>('.wr').forEach((r) => {
-        const w = num(r.querySelector<HTMLInputElement>('.w')!.value), k = r.querySelector<HTMLSelectElement>('.code')!.value;
-        const s = S.get(k)?.s, io = s?.get(mo), inn = s?.get(mn);
-        const [eo, en] = [r.querySelector<HTMLElement>('.io')!, r.querySelector<HTMLElement>('.inn')!];
-        eo.textContent = io ? fx(io, 2) : '—'; en.textContent = inn ? fx(inn, 2) : '—';
-        eo.classList.toggle('bad', w > 0 && !io); en.classList.toggle('bad', w > 0 && !inn);
-        r.querySelector('.in')!.classList.toggle('bad', !(w >= 0));
-        sum += w || 0;
-        if (!(w >= 0)) { pn = NaN; return; }
-        if (w === 0) return;
-        if (!io || !inn) { eksik.push(`${r.dataset.id} (${k === 'TUFE' ? Tr('TÜFE', 'CPI') : k === 'GENEL' ? Tr('Yİ-ÜFE', 'PPI') : k})`); pn = NaN; return; }
-        const v = w * (inn / io); pn += v;
-        parts.push([`${r.dataset.id} · ${r.querySelector('.nm')!.textContent}`, v]);
+        const kod = r.querySelector<HTMLSelectElement>('.code')!.value, s = S.get(kod)?.s;
+        el.set(r.dataset.id!, r);
+        satirlar.push({ id: r.dataset.id!, ad: r.querySelector('.nm')!.textContent!, kod, w: num(r.querySelector<HTMLInputElement>('.w')!.value), io: s?.get(mo) ?? NaN, inn: s?.get(mn) ?? NaN });
       });
-      const sEl = $('wsum'); sEl.textContent = fx(sum, 2); sEl.classList.toggle('bad', Math.abs(sum - 1) > 1e-9);
-      if (eksik.length) { msg = Tr(`Seçilen aylar için yayımlanmış endeks yok: ${eksik.join(', ')}. Daha yeni bir ay ya da üst endeks kodunu seçin.`, `No published index for the selected months: ${eksik.join(', ')}. Choose a later month or the parent index code.`); bad = true; }
-      if (Math.abs(sum - 1) > 1e-9) { msg = Tr(`Katsayı toplamı ${fx(sum, 2)}; 1,00 olmalı.`, `Coefficients total ${fx(sum, 2)}; they must total 1.00.`); bad = true; }
+      const R = agirlikliPn(satirlar);
+      for (const x of satirlar) {
+        const r = el.get(x.id)!, h = (R.hata as any)[x.id] as string | undefined;
+        const [eo, en] = [r.querySelector<HTMLElement>('.io')!, r.querySelector<HTMLElement>('.inn')!];
+        eo.textContent = x.io > 0 ? fx(x.io, 2) : '—'; en.textContent = x.inn > 0 ? fx(x.inn, 2) : '—';
+        eo.classList.toggle('bad', x.w > 0 && !(x.io > 0)); en.classList.toggle('bad', x.w > 0 && !(x.inn > 0));
+        r.querySelector('.in')!.classList.toggle('bad', !!h);
+        r.querySelector('.w')!.setAttribute('aria-invalid', String(!!h));
+        hata(r.querySelector<HTMLElement>('.err')!, h === 'negatif' ? Tr('Katsayı eksi olamaz. Kalem yoksa 0 yazın.', 'A coefficient cannot be negative. Enter 0 if the item does not apply.') : h ? Tr('Katsayı okunamadı. Örnek: 0,25', 'The coefficient could not be read. Example: 0.25') : '');
+      }
+      const sEl = $('wsum'); sEl.textContent = fx(R.toplam, 2); sEl.classList.toggle('bad', !R.toplamOk);
+      if (R.eksik.length) msg = Tr(`Seçilen aylar için yayımlanmış endeks yok: ${R.eksik.join(', ')}. Daha yeni bir ay ya da üst endeks kodunu seçin.`, `No published index for the selected months: ${R.eksik.join(', ')}. Choose a later month or the parent index code.`);
+      if (!R.toplamOk) msg = Tr(`Katsayıların toplamı ${fx(R.toplam, 2)}; hesap için tam 1,00 olmalı.`, `The coefficients total ${fx(R.toplam, 2)}; they must be exactly 1.00.`);
+      if (Object.keys(R.hata).length) msg = Tr('İşaretli katsayıları düzeltin; toplam 1,00 olsa bile eksi katsayı kabul edilmez.', 'Correct the marked coefficients; negative values are not accepted even if the total is 1.00.');
+      if (!R.ok) bad = true;
+      pn = R.pn;
+      parts = R.parca.map((x: any) => [`${x.id} · ${satirlar.find((y) => y.id === x.id)!.ad}`, x.katki]);
     }
     if (mo > mn) { msg = Tr('Uygulama ayı temel aydan önce olamaz.', 'The application month cannot precede the base month.'); bad = true; }
-    const f = an * B * (pn - 1);
-    const okAll = isFinite(f) && !bad;
+    const f = fiyatFarki(an, pn);
+    const okAll = Number.isFinite(f) && !bad;
+    if (okAll) sonGirdi = new Date();
+    // Geçersiz girdide Pn, yüzde, tutar, çubuklar ve dosya birlikte durur
     const fEl = $('o-f');
     fEl.textContent = okAll ? tl(f) : '—';
     fEl.classList.toggle('neg', okAll && f < 0);
     $('o-lbl').textContent = okAll && f < 0 ? Tr('Negatif fiyat farkı (hakedişten kesilir)', 'Negative escalation (deducted from the payment)') : Tr('Fiyat farkı (F)', 'Price escalation (F)');
-    $('o-pn').textContent = isFinite(pn) ? fx(pn) : '—';
-    $('o-pct').textContent = isFinite(pn) ? `%${fx((pn - 1) * 100, 2)}` : '—';
-    $('o-ab').textContent = isFinite(an * B) ? tl(an * B) : '—';
+    $('o-pn').textContent = okAll ? fx(pn, 9) : '—';
+    $('o-pct').textContent = okAll ? pc((pn - 1) * 100, 2) : '—';
+    $('o-ab').textContent = okAll ? tl(an * B) : '—';
+    ['xlsx', 'xlsxf'].forEach((b) => ($<HTMLButtonElement>(b).disabled = !okAll));
     const m = $('o-msg');
-    m.textContent = msg || (okAll ? (f >= 0 ? Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında yükleniciye ödenecek tutar.`, `Amount payable to the contractor for ${ayAd(mo)} → ${ayAd(mn)}.`) : Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında hakedişten kesilecek tutar.`, `Amount deducted from the payment for ${ayAd(mo)} → ${ayAd(mn)}.`)) : '');
-    m.classList.toggle('bad', bad);
+    m.textContent = msg || (okAll ? (f >= 0 ? Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında yükleniciye ödenecek tutar.`, `Amount payable to the contractor for ${ayAd(mo)} → ${ayAd(mn)}.`) : Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında hakedişten kesilecek tutar.`, `Amount deducted from the payment for ${ayAd(mo)} → ${ayAd(mn)}.`)) : Tr('Sonuç için işaretli alanı düzeltin.', 'Correct the marked field to see the result.'));
+    m.classList.toggle('bad', !okAll);
     const max = Math.max(...parts.map((p) => p[1]), 0.0001);
-    $('bars').innerHTML = parts.map(([l, v]) => `<div class="r"><span>${l}</span><span class="t"><i style="width:${(v / max) * 100}%"></i></span><span class="v">${fx(v, 6)}</span></div>`).join('');
-    const ch = (k: string) => { const s = S.get(k)?.s; return s?.get(mo) && s?.get(mn) ? `%${fx((s.get(mn)! / s.get(mo)! - 1) * 100, 1)}` : '—'; };
+    $('bars').innerHTML = okAll ? parts.map(([l, v]) => `<div class="r"><span>${l}</span><span class="t"><i style="width:${(v / max) * 100}%"></i></span><span class="v">${fx(v, 6)}</span></div>`).join('') : '';
+    const ch = (k: string) => { const s = S.get(k)?.s; return s?.get(mo) && s?.get(mn) && mo <= mn ? pc((s.get(mn)! / s.get(mo)! - 1) * 100, 1) : '—'; };
     $('q-t').textContent = ch('TUFE'); $('q-y').textContent = ch('GENEL');
     const [y1, m1] = mo.split('-').map(Number), [y2, m2] = mn.split('-').map(Number);
-    $('q-m').textContent = String((y2 - y1) * 12 + m2 - m1);
+    $('q-m').textContent = mo <= mn ? String((y2 - y1) * 12 + m2 - m1) : '—';
     save();
-    return { an, B, pn, f, mo, mn, okAll };
+    return { an, pn, f, mo, mn, okAll, satirlar };
   }
   function setMode(m: 'w' | 'g') {
     mode = m;
@@ -278,17 +307,18 @@ import ToolInfo from './ToolInfo.astro';
   async function init() {
     const form = document.getElementById('ff'); if (!form || form.dataset.on) return; form.dataset.on = '1';
     form.addEventListener('submit', (e) => e.preventDefault());
-    let son = '', kaynak = '';
+    let son = '', kaynak = '', yenileme = '';
     try {
       const [p, e] = await Promise.all([fetch(`${BASE}data/piyasa.json`, { cache: 'no-cache' }).then((r) => r.json()), fetch(`${BASE}data/endeks.json`, { cache: 'no-cache' }).then((r) => r.json())]);
       for (const [k, v] of Object.entries<any>(e.kodlar || {})) if (k !== 'TUFE' && k !== 'ASGARI') S.set(k, { ad: v.ad, s: new Map(Object.entries<number>(v.seri)) });
       // TÜFE: TCMB'nin aylık değişimlerinden zincirlenmiş seri (TÜİK tablosuyla aynı oranları verir, en güncel aya kadar uzanır)
       S.set('TUFE', { ad: 'TÜFE', s: new Map((p.tufe?.seri || []).map((r: any) => [r[0], r[1]])) });
       son = [...(S.get('GENEL')?.s.keys() || [])].at(-1) || '';
-      kaynak = e.kaynak;
+      kaynak = e.kaynak; yenileme = String(p.guncelleme || e.guncelleme || '').slice(0, 10);
     } catch {}
     if (!S.size) { $('src').textContent = Tr('Endeks verisi şu an yüklenemedi; sayfayı yenileyin.', 'Index data could not be loaded; please refresh.'); return; }
-    $('src').textContent = Tr(`Kaynak: ${kaynak} · TÜFE: TCMB · son veri ${ayAd(son)}. Veriler her ay otomatik güncellenir.`, `Source: TurkStat PPI sub-sector indices (2003=100), compiled by hakedis.org · CPI: CBRT · latest ${ayAd(son)}. Updated automatically every month.`);
+    const yen = yenileme ? new Date(yenileme).toLocaleDateString(LOC, { day: 'numeric', month: 'long', year: 'numeric' }) : '—';
+    $('src').textContent = Tr(`Seri: TÜİK Yİ-ÜFE (2003=100) alt sektör sütunları, derleme ${kaynak}; TÜFE: TCMB aylık değişimlerinden zincirlenmiş genel endeks. Son veri ${ayAd(son)}, son yenileme ${yen}. Hesap endekslerin tam hassasiyetiyle yapılır, yalnız sonuç kuruşa yuvarlanır.`, `Series: TurkStat domestic PPI (2003=100) sub-sector columns, compiled by hakedis.org; CPI: general index chained from CBRT monthly changes. Latest data ${ayAd(son)}, last refreshed ${yen}. The calculation uses full index precision; only the result is rounded to kuruş.`);
     fillCodes();
     const months = [...S.get('GENEL')!.s.keys()].filter((k) => S.get('TUFE')!.s.has(k));
     const opts = months.slice().reverse().map((k) => `<option value="${k}">${ayAd(k)}</option>`).join('');
@@ -303,19 +333,61 @@ import ToolInfo from './ToolInfo.astro';
       if (months.includes(saved.mo)) mo.value = saved.mo; if (months.includes(saved.mn)) mn.value = saved.mn;
       document.querySelectorAll<HTMLElement>('.wr').forEach((r) => { const v = saved.rows?.[r.dataset.id!]; if (!v) return; r.querySelector<HTMLInputElement>('.w')!.value = v[0]; const c = r.querySelector<HTMLSelectElement>('.code')!; if ([...c.options].some((o) => o.value === v[1])) c.value = v[1]; });
     }
+    const ornek = () => {
+      setMode('w');
+      $<HTMLInputElement>('an').value = Tr('10.000.000', '10,000,000');
+      if (months.includes('2025-11')) mo.value = '2025-11'; if (months.includes('2026-11')) mn.value = '2026-11';
+      const W: Record<string, [string, string]> = { a: ['0,3', 'TUFE'], b1: ['0,2', '23'], b2: ['0,2', '24'], b3: ['0,1', '19'], b4: ['0,05', '16'], b5: ['0,05', 'GENEL'], c: ['0,1', '28'] };
+      document.querySelectorAll<HTMLElement>('.wr').forEach((r) => { const [w, k] = W[r.dataset.id!]; r.querySelector<HTMLInputElement>('.w')!.value = EN ? w.replace(',', '.') : w; r.querySelector<HTMLSelectElement>('.code')!.value = k; });
+    };
+    const q = new URLSearchParams(location.search);
+    if (q.get('ornek')) { ornek(); if (q.get('ornek') === 'genel') setMode('g'); }
+    $('ornek').addEventListener('click', () => { ornek(); calc(); });
     calc();
-    form.addEventListener('input', calc);
-    form.addEventListener('change', calc);
+    let basladi = false;
+    const girdi = (e: Event) => { if (!basladi && e.isTrusted) { basladi = true; olay('tool_start', 'fiyat-farki'); } const r = calc(); if (e.type === 'change' && e.isTrusted) olay(r.okAll ? 'calc_valid' : 'calc_error', 'fiyat-farki'); };
+    form.addEventListener('input', girdi);
+    form.addEventListener('change', girdi);
     document.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.addEventListener('click', () => { setMode(b.dataset.m as any); calc(); }));
     $('reset').addEventListener('click', () => { try { localStorage.removeItem(KEY); } catch {} location.reload(); });
-    $('xlsx').addEventListener('click', async () => {
+    const indirExcel = async (formullu: boolean) => {
       const r = calc();
-      const satirlar = [Tr(`Fiyat farkı (${mode === 'g' ? 'genel endeks' : 'ağırlıklı formül'})`, `Price escalation (${mode === 'g' ? 'general index' : 'weighted formula'})`), `${Tr('Temel ay', 'Base month')}: ${ayAd(r.mo)} · ${Tr('Uygulama ayı', 'Application month')}: ${ayAd(r.mn)}`, `An: ${tl(r.an)} · B: ${Tr('0,90', '0.90')}`, `Pn: ${fx(r.pn)}`, `F = An × B × (Pn − 1): ${r.okAll ? tl(r.f) : '—'}`];
+      if (!r.okAll) return;
+      const HS = Tr('Hesap', 'Calculation'), GS = Tr('Girdiler', 'Inputs');
+      const H = (a: string[]) => a.map((v) => ({ v, s: ST.head }));
+      const seri = (k: string) => (k === 'TUFE' ? Tr('TÜFE genel, TCMB zincir', 'CPI general, CBRT chain') : k === 'GENEL' ? Tr('TÜİK Yİ-ÜFE genel (2003=100)', 'TurkStat PPI general (2003=100)') : `${Tr('TÜİK Yİ-ÜFE', 'TurkStat PPI')} ${label(k)} (2003=100)`);
+      const n = r.satirlar.length, son1 = n + 1;
+      const rows: any[][] = [H(EN ? ['Item', 'Description', 'Index series', 'Coefficient', `Base index (${r.mo})`, `Application index (${r.mn})`, 'Ratio', 'Coefficient × ratio'] : ['Kalem', 'Açıklama', 'Endeks serisi', 'Katsayı', `Temel endeks (${r.mo})`, `Uygulama endeksi (${r.mn})`, 'Oran', 'Katsayı × oran'])];
+      r.satirlar.forEach((x, i) => { const k = i + 2, dolu = x.w > 0; rows.push([{ v: x.id, s: ST.mid }, { v: x.ad, s: ST.text }, { v: seri(x.kod), s: ST.text }, { v: x.w, s: ST.hass, g: true }, { v: x.io > 0 ? x.io : null, s: ST.hass, g: true }, { v: x.inn > 0 ? x.inn : null, s: ST.hass, g: true }, { v: dolu ? x.inn / x.io : null, s: ST.hass, f: `IF(D${k}=0,"",F${k}/E${k})` }, { v: dolu ? (x.w * x.inn) / x.io : 0, s: ST.hass, f: `IF(D${k}=0,0,D${k}*G${k})` }]); });
+      const bos = (m: number) => Array(m).fill({ v: null, s: ST.totL });
+      rows.push([{ v: 'Pn', s: ST.totL }, ...bos(2), { v: 1, s: ST.hass, f: `SUM(D2:D${son1})` }, ...bos(3), { v: r.pn, s: ST.hass, f: `SUM(H2:H${son1})` }]);
+      rows.push([{ v: 'F', s: ST.totL }, { v: 'An × B × (Pn − 1)', s: ST.totL }, ...bos(5), { v: Math.round(r.f * 100) / 100, s: ST.num, f: `ROUND(${GS}!B2*${GS}!B3*(H${son1 + 1}-1),2)` }]);
+      const hesap: Sheet = { name: HS, cols: [8, 34, 38, 11, 20, 20, 16, 18], rows, freeze: 1, landscape: true };
+      const girdiler: Satir[] = [
+        { ad: Tr('An, fiyat farkına esas hakediş tutarı', 'An, payment amount subject to escalation'), v: r.an, birim: 'TL', g: true },
+        { ad: Tr('B, sabit katsayı', 'B, fixed coefficient'), v: B, birim: '' },
+        { ad: Tr('Temel ay (o)', 'Base month (o)'), v: ayAd(r.mo) },
+        { ad: Tr('Uygulama ayı (n)', 'Application month (n)'), v: ayAd(r.mn) },
+        { ad: Tr('Yöntem', 'Method'), v: mode === 'g' ? Tr('Genel endeks (Yİ-ÜFE)', 'General index (PPI)') : Tr('Ağırlıklı formül', 'Weighted formula') },
+      ];
+      const ozet: Satir[] = [
+        { ad: r.f < 0 ? Tr('Negatif fiyat farkı (kesilir)', 'Negative escalation (deducted)') : Tr('Fiyat farkı (F)', 'Price escalation (F)'), v: Math.round(r.f * 100) / 100, birim: 'TL', f: `${HS}!H${son1 + 2}`, not: 'F = An × B × (Pn − 1)' },
+        { ad: 'Pn', v: r.pn, s: ST.hass, f: `${HS}!H${son1 + 1}` },
+        { ad: Tr('Değişim', 'Change'), v: r.pn - 1, s: ST.pct, f: `${HS}!H${son1 + 1}-1` },
+        { ad: 'An × B', v: r.an * B, birim: 'TL', f: `${GS}!B2*${GS}!B3` },
+        { ad: Tr('Temel ay → uygulama ayı', 'Base → application month'), v: `${ayAd(r.mo)} → ${ayAd(r.mn)}` },
+      ];
       try {
-        const kod = await ozetExcel({ baslik: Tr('Fiyat farkı hesabı', 'Price escalation'), arac: Tr('fiyat farkı', 'price escalation'), etiket: 'FF', satirlar, girdiler: formGirdileri(form), en: EN, dosya: Tr('Fiyat_farki', 'Price_escalation') });
+        const kod = await ozetExcel({ baslik: Tr('Fiyat farkı hesabı', 'Price escalation'), arac: Tr('fiyat farkı', 'price escalation'), etiket: 'FF', proje: $<HTMLInputElement>('pad').value.trim(), formullu, ozet, girdiler, hesap, en: EN, dosya: Tr('Fiyat_farki', 'Price_escalation'), sonGirdi,
+          surum: 'v3', fiyatTarihi: Tr(`Endeksler: son veri ${ayAd(son)}, son yenileme ${yen}`, `Indices: latest data ${ayAd(son)}, last refreshed ${yen}`),
+          haric: Tr('Avans mahsubu, KDV, damga vergisi, yüklenici kusurlu gecikme düzeltmesi ve sözleşmedeki özel hükümler.', 'Advance recovery, VAT, stamp duty, adjustments for contractor delay and special contract terms.'),
+          yontem: Tr('Endeksler ve Pn yuvarlanmadan kullanılır; yalnız F kuruşa yuvarlanır. Yöntem ve endeks seçimi sözleşmeyle teyit edilir.', 'Indices and Pn are used unrounded; only F is rounded to kuruş. Confirm the method and index choice with the contract.') });
         $('copied').textContent = `${Tr('İndirildi', 'Downloaded')} · ${kod}`;
+        olay('export_created', 'fiyat-farki');
       } catch (e) { console.error(e); $('copied').textContent = Tr('Excel oluşturulamadı', 'Could not create the Excel file'); }
-    });
+    };
+    $('xlsx').addEventListener('click', () => indirExcel(false));
+    $('xlsxf').addEventListener('click', () => indirExcel(true));
   }
   document.addEventListener('astro:page-load', init);
 </script>

@@ -3,7 +3,7 @@ title: "7 mistakes in preparing progress payments"
 description: "From quantities to measurement sheets, from deductions to price escalation: seven common mistakes that slow down the progress payment process in the technical office and lose money, and how to prevent them."
 answer: "Most progress payment problems come from process errors, not calculation errors. The seven most common: not verifying quantities on site, late measurement sheets, thinking monthly instead of cumulatively, applying deductions by habit, postponing variations, forgetting price escalation and delaying ERP entries."
 date: 2026-04-10
-updated: 2026-12-20
+updated: 2026-12-21
 category: Planlama
 tags: [progress-payment, technical-office, subcontractor, quantity-takeoff]
 ---
@@ -37,6 +37,22 @@ In public works, price escalation is a natural part of the payment, and the inde
 ## 7. Late ERP entry
 
 Amounts entered into the ERP after the payment is approved put cost reports a month behind. When payments, purchasing and cost coding run in the same flow, the budget-versus-actual comparison gets close to real time and management reports become reliable.
+
+## Mistake, record, fix
+
+Amounts are a worked example for a blockwork item at TRY 1,000/m² and a period with a gross value of TRY 1,790,000.
+
+| Mistake | Example loss | Record that proves it | Correcting line |
+|---|---:|---|---|
+| 1. Unverified quantities | 50 m² of wall not built × 1,000 = TRY 50,000 overpaid | Signed measurement sheet | Cumulative quantity 3,100 m² instead of 3,150 |
+| 2. Late measurement sheets | 120 m of covered pipe × 400 = TRY 48,000 unpaid | Measurement and photo taken before covering | Sheet dated in the same week as the work |
+| 3. Thinking monthly | Rounding of 10 m² a month for three months = TRY 30,000 | Cumulative take-off sheet | Previous payment = last approved total |
+| 4. Deductions by habit | Retention at 10% instead of 5%: TRY 89,500 over-deducted | Deduction clause of the contract | Rate cell set to 5% in the summary |
+| 5. Deferring variations | 120 m of drainage × 850 = TRY 102,000 on hold | Written instruction and approved rate | Status in the variation log: Approved |
+| 6. Forgotten escalation | TRY 3,102,698.82 not claimed in a TRY 10 million period | Index table and work programme | Separate escalation line in the summary |
+| 7. Late ERP entry | TRY 1,790,000 missing from the cost report for a month | Approved payment cover | Accrual entered on the approval date |
+
+Four of the correcting lines have a place in the **[payment summary template](/sablonlar/hakedis-icmal-sablonu.xlsx)**: cumulative quantity, previous payment, deduction rate and the check column.
 
 ## Checklist
 

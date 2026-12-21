@@ -3,6 +3,7 @@ title: "How to write a daily site report"
 description: "What belongs in a daily construction site report? Weather, crew and plant numbers, work done, deliveries, instructions, delays and photos: a sample layout, common mistakes and why the report matters for payments and delay claims."
 answer: "A daily site report is a short document recording what happened on site that day. It covers the date and weather, crew and plant numbers by subcontractor, work done area by area, deliveries, instructions and inspections, delays and issues, and photos. It is written and signed the same day, and is one of the strongest pieces of evidence for variations, payments and extension-of-time claims."
 date: 2026-08-10
+updated: 2026-12-21
 category: Saha notları
 tags: [site-management, reporting, documents, payments, basics]
 ---
@@ -33,15 +34,29 @@ What happens on site today will be asked about again three months later in a pay
 
 | Section | Sample entry |
 |---|---|
-| Weather | Clear, 24 °C, light wind |
-| Crews | Formwork: 18 · Rebar: 12 · Concrete: 6 · Finishes: 9 |
-| Plant | Tower crane 1 (working) · Concrete pump 1 (14:00–18:00) |
-| Work done | Block B level 4 slab formwork 80%; block A level 2 column rebar complete |
+| Weather | 24 °C, rain 10:15–11:45 |
+| Crews | Formwork: day 18, evening 10 (4 people on both shifts) · Rebar: 12 · Concrete: 6 · Electrical: 4 · Mechanical: 5 · Net 51 people |
+| Plant | Tower crane 1 · Concrete pump 1 (12:30–17:00) |
+| Work done | Block B level 4 slab concrete 46 m³; block A level 2 column rebar complete |
 | Deliveries | C30/37 ready-mix 46 m³ (note no. …); Ø16 rebar 12 t |
 | Instructions | Supervisor: block A stair rebar to be corrected to revision C |
-| Inspections | Block B level 3 slab pour approved; 6 cube samples taken |
-| Delays | Pump arrived 1.5 h late; block B pour moved to 14:00 |
+| Inspections | Block B level 4 slab pour approved; 6 cube samples taken |
+| Delays | Rain 1.50 h, concrete crew of 6 (F-0412) · Crane waiting 0.75 h, formwork crew of 18 (F-0416) |
 | Photos | F-0412 … F-0420 |
+
+Multiply the waiting time by the number of people: rain 6 × 1.50 = 9.0, crane 18 × 0.75 = 13.5 man-hours. That day lost **2.25 hours** and **22.5 man-hours** in total. "Work was disrupted by rain" does not support a claim; these two lines do.
+
+## Tracing one delay
+
+| Date | Document | Content |
+|---|---|---|
+| 10 August | Daily report | Rain 10:15–11:45, pour start moved to 12:30, F-0412 |
+| 10 August | Pour approval form | Approval time and weather note match the report |
+| 11 August | Delay notice | Refers to the notice clause, report and photo attached |
+| 14 August | Weekly programme | Float of the block B level 4 pour: 0 days, effect half a day |
+| 31 August | Monthly claim file | Sum of days with the same cause and effect on the critical path |
+
+The value of the chain is its consistency: if the time, area and photo number are the same in all five documents, there is little left to dispute. The notice period differs by contract; learn it in the first week and write it at the top of the template.
 
 ## Common mistakes
 

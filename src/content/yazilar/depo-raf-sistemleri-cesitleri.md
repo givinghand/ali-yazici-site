@@ -3,6 +3,7 @@ title: "Depo raf sistemleri çeşitleri"
 description: "Palet raf sistemleri nelerdir? Selektif, çift derin, drive-in, push-back, dinamik, mobil, shuttle, cantilever ve otomatik raf sistemlerinin farkları, avantajları ve hangi depoya uygun oldukları."
 answer: "Başlıca palet raf sistemleri: selektif, çift derin, drive-in, push-back, dinamik (palet akışlı), mobil, shuttle (mekikli), konsol ve otomatik (ASRS). Seçimi erişilebilirlik ile yoğunluk arasındaki denge belirler: her palete doğrudan erişim gerekiyorsa selektif, aynı üründen çok palet varsa drive-in, shuttle ya da ASRS gibi yoğun sistemler uygundur."
 date: 2026-10-30
+updated: 2026-12-21
 category: Maliyet
 tags: [raf-sistemleri, depo, palet-rafı, ASRS, temel-bilgi]
 ---
@@ -96,6 +97,20 @@ Forklift yerine stacker crane veya mekik gibi makinelerin çalıştığı, 30–
 | ASRS | Çok yüksek (otomatik) | Çok yüksek | Serbest | Çok yüksek |
 
 Göreli maliyet tablosu fikir vermek içindir; kesin fiyat yük, yükseklik, deprem bölgesi ve kapsamla değişir.
+
+## Aynı depo, beş seçenek
+
+Raf tiplerini karşılaştırmanın doğru yolu hepsine aynı ihtiyacı vermektir. Örnek ihtiyaç: **1.000 farklı ürün, 5.000 palet, 80 × 120 cm palet, 1.000 kg yük, saatte 60 palet hareketi ve FIFO zorunluluğu.** Ürün başına ortalama 5 palet düşer; sonucu en çok bu sayı belirler.
+
+| Raf tipi | Bu ihtiyaca uyumu | Neden |
+|---|---|---|
+| Selektif | Uygun | Her palete doğrudan ulaşılır, FIFO kolaydır. Bedeli geniş koridor ve büyük bina alanıdır. |
+| Çift derin | Sınırda | Ürün başına 5 palet olunca bir göz yarı boş kalır; arkadaki palet için ek hareket gerekir. |
+| Drive-in | Uygun değil | 6 derin, 4 katlı bir kanal 24 palet alır ve tek ürüne ayrılır. 1.000 ürün için 24.000 palet yeri gerekir. |
+| Shuttle | Uygun değil | Kanal mantığı aynıdır; ürün başına 20 palet ve üzerinde anlamlı hâle gelir. |
+| ASRS (tek derin) | Uygun | Her palete erişir, dar koridorla az alan kaplar. Arsa pahalıysa ya da depo iki vardiyadan fazla çalışıyorsa öne geçer. |
+
+Bu örnekte karar iki seçeneğe iner: **selektif** ve **tek derin ASRS**. Ürün başına palet 5 değil 50 olsaydı drive-in ve shuttle öne geçerdi. Otomasyon tarafında kalırsanız 5.000 paletlik bir senaryoyu [ASRS maliyet aracına](/araclar/asrs-anahtar-teslim) kendi ölçülerinizle girebilir, yatırımın geri dönüşünü [ayrı yazıda](/yazilar/asrs-yatirimi-geri-donus-suresi) hesaplayabilirsiniz.
 
 ## Seçerken sorulacak 5 soru
 

@@ -3,6 +3,7 @@ title: "Pre-pour concrete checklist"
 description: "What should be checked before a concrete pour? Formwork, reinforcement, cover, cast-in items, concrete grade and ordering, pump and crew planning, weather, sampling and curing: an item-by-item list for site use."
 answer: "Before a concrete pour, check the formwork's dimensions, levels and stability; the reinforcement's bar sizes, numbers, spacing and laps; cover; cast-in services and anchors; cleanliness; concrete grade, quantity and delivery plan; pump, vibrators and crew; and weather and curing. Record the checks on a pour approval form: fixing a mistake after the concrete is placed is very expensive."
 date: 2026-03-31
+updated: 2026-12-21
 category: Kalite
 tags: [quality, concrete, reinforced-concrete, checklist, site-management]
 ---
@@ -79,6 +80,24 @@ On pour day everyone is in a hurry: the pump has arrived, trucks are on the way,
 ## The pour approval form
 
 Bring the results of the checks together on a single form: the area and element, the items checked, any defects and their close-out, the concrete grade and quantity, and the signatures of those approving. A form also signed by the supervisor is the strongest document in any post-pour dispute. Numbering and filing such forms follows the rules of [document control](/en/posts/construction-document-control-and-revisions).
+
+### Blank and completed form
+
+| Check | Blank form | Completed example |
+|---|---|---|
+| Area and element | … | Block B, level 4 slab |
+| Concrete grade / volume | … / … m³ | C30/37 / 46 m³ |
+| Formwork size and level | Yes / No | Yes |
+| Rebar size, number, spacing | Yes / No | Yes |
+| Cover spacers | Yes / No | **No**: spacers at 1.4 m on bottom rebar, specification 1.0 m |
+| Cast-in services approved | Yes / No | Yes |
+| Sampling plan | … | 6 cubes |
+| **Result** | Pending | **Do not pour** |
+| Close-out | … | Spacers added, rechecked at 11:40, approved |
+
+In the template a single "No" blocks the approval cell. When you adapt the form, write the specification clause next to each line: cover thickness comes from the general notes of the structural drawings, the number of samples from the concrete specification. A check without a clause is argued about when the pour has to stop; a check with a clause is applied.
+
+To test the volume once more before ordering, use the concrete ratio per m² in the [structural frame tool](/en/tools/structural-frame-cost).
 
 ## Common mistakes
 

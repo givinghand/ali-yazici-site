@@ -3,7 +3,7 @@ title: "Variations and new unit rates"
 description: "The order the technical office should follow when work not in the contract arises: identification, recording, rate analysis, approval and inclusion in the progress payment."
 answer: "When work outside the contract arises, the order is: check whether existing items cover it, document it with instructions and site records, set a new unit rate from similar items or by analysis, get the client's approval, notify any time impact and track it into the progress payment. Getting paid for a variation depends on how well it was recorded."
 date: 2026-07-10
-updated: 2026-12-20
+updated: 2026-12-21
 category: Maliyet
 tags: [additional-work, new-unit-rate, contract, progress-payment, technical-office]
 ---
@@ -30,6 +30,27 @@ In Turkish public works, new unit rates are set in the order given in the releva
 ## 4. Approval
 
 The rate does not enter the payment until the employer or authority approves it. The way to speed up approval is to prepare the file so that it leaves nothing to object to: a single price without a source can send the whole file back.
+
+### 120 metres of extra drainage
+
+During excavation water appears where the design shows none, and a 120 m drainage line is needed. The rate analysis per metre (example rates):
+
+| Input | Calculation | TRY/m |
+|---|---|---:|
+| Drain pipe and filter fabric | 1.05 m × 210 | 220.50 |
+| Gravel fill | 0.35 m³ × 520 | 182.00 |
+| Excavation and placing, machine | 0.08 h × 1,900 | 152.00 |
+| Labour | 0.25 h × 502 | 125.50 |
+| **Direct cost** | | **680.00** |
+| Overheads and profit | 25% | 170.00 |
+| **Unit rate** | | **850.00** |
+
+The amount is 120 × 850 = **TRY 102,000**. From here there are two separate approvals that should not be confused:
+
+- **Approval to start:** the client's written instruction. It states the date, route and quantity; it does not fix the price.
+- **Approval of the rate:** written acceptance of TRY 850/m. Until it arrives the amount does not enter a payment, even if the work is done.
+
+In the variation log the TRY 102,000 stays on the "pending" line until the rate is approved, then moves to "approved, not yet in payment" and finally to the last line once paid. If payment is months away, have the approval letter say whether the [price escalation](/en/posts/price-escalation-calculation-turkish-public-works) clause applies to the new rate: if the rate was built with today's prices, the base month changes. The [escalation tool](/en/tools/price-escalation) can be used for a check.
 
 ## 5. Effect on time
 

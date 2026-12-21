@@ -13,7 +13,7 @@ import { TERMS } from '../data/sozluk';
 import { SABLONLAR } from '../data/sablonlar';
 import { STAGES } from '../data/rehber';
 import { enSlug } from '../data/enslugs';
-import { tt, href, catName, type Lang } from '../i18n';
+import { tt, href, catName, isX, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
@@ -53,22 +53,24 @@ const doors = [
   { h: rh('/sozluk'), ic: 'check', k: T('Sözlük', 'Glossary'), title: T('İnşaat yönetimi sözlüğü', 'Construction management glossary'), text: T('Hakedişten kritik yola, sahada geçen terimlerin kısa ve net tanımları.', 'Short, clear definitions of the terms used on site, from payments to critical path.'), stat: [String(TERMS.length), T('terim', 'terms')], go: T('Sözlüğe git', 'Open glossary') },
 ];
 ---
-<Base lang={lang} darkTop>
+<Base lang={lang} description={T('Kaba inşaat ve otomatik depo maliyetini hesaplayın. Hakediş, metraj ve günlük rapor için ücretsiz Excel şablonlarına ulaşın.', 'Calculate structural frame and automated warehouse costs. Get free Excel templates for progress payments, take-off and daily site reports.')} darkTop>
   <!-- Kahraman: kaydırdıkça yükselen yapı; Hesapla, Öğren, Uygula aşamaları sırayla açılır -->
   <section class="lx" data-nav-dark data-lx data-ph="0">
     <div class="lx-stick">
       <div class="lx-bg" aria-hidden="true"><i class="lx-a1"></i><i class="lx-a2"></i><span class="lx-grid"></span><span class="lx-spot"></span></div>
       <canvas id="lx-cv" role="img" aria-label={T('Kaydırdıkça kat kat yükselen bir yapı ve kule vinç çizimi', 'Drawing of a building rising floor by floor with a tower crane as you scroll')}></canvas>
       <div class="lx-copy">
-        <h1 class="lx-h" data-nosplit>{phases.map((p, i) => <span class="lx-w" style={`--i:${i}`}><span>{p.w}.</span></span>)}</h1>
+        <h1 class="lx-topic" data-nosplit>{T('İnşaat maliyeti ve hakediş araçları', 'Construction cost and payment tools')}</h1>
+        <p class="lx-h">{phases.map((p, i) => <span class="lx-w" style={`--i:${i}`}><span>{p.w}.</span></span>)}</p>
         <div class="lx-stage" aria-hidden="true"></div>
         <div class="lx-panes">
           <div class="lx-pane p0">
             <p class="lx-lede">{T('İnşaat maliyeti, hakediş ve şantiye yönetimi için ücretsiz hesap araçları, adım adım rehber, Excel şablonları ve teknik makaleler.', 'Free calculators, a step-by-step guide, Excel templates and technical papers on construction cost, progress payments and site management.')}</p>
             <div class="lx-cta">
-              <a class="btn red mag" href={rh('/araclar')}>{T('Araçlara göz at', 'Browse the tools')} <span class="ar">→</span></a>
-              <a class="lx-link" href={rh('/rehber')}>{T('Rehberle başla', 'Start with the guide')} <span class="ar">→</span></a>
+              <a class="btn red mag" href={rh('/araclar/kaba-yapi-maliyet')}>{T('Maliyet hesapla', 'Calculate cost')} <span class="ar">→</span></a>
+              <a class="lx-link" href={rh('/araclar/fiyat-farki')}>{T('Hakediş fiyat farkı', 'Payment escalation')} <span class="ar">→</span></a>
             </div>
+            <p class="lx-orn"><a href={rh('/araclar/fiyat-farki') + '/?ornek=1'}><small>{T('Örnek: 10.000.000 TL hakediş, Kasım 2025 → Kasım 2026', 'Example: TRY 10,000,000 payment, Nov 2025 → Nov 2026')}</small><b dir="ltr">{tr ? '3.102.698,82 TL' : 'TRY 3,102,698.82'}</b> <span>{T('fiyat farkı', 'escalation')}</span></a></p>
             <ul class="lx-facts">{[0, 1, 4, 5].map((i) => <li><a href={doors[i].h}><b>{doors[i].stat[0]}</b> {doors[i].stat[1]}</a></li>)}</ul>
           </div>
           {phases.map((p, i) => (
@@ -90,8 +92,13 @@ const doors = [
   <section id={id.exp} class="band wrap lx-sec anchor">
     <div class="head rv">
       <div><p class="kicker">{T('Bu sitede', 'On this site')}</p><h2>{T('Ne arıyorsanız,', 'Whatever you need,')} <br />{T('buradan başlayın.', 'start here.')}</h2></div>
-      <p>{T('Hesap yapmak için araçlar, okumak için yazılar ve rehber, işe hemen başlamak için şablonlar.', 'Tools to calculate, posts and a guide to read, templates to get started right away.')}</p>
+      <p>{T('Hesap yapmak için araçlar, okumak için yazılar ve rehber, işe hemen başlamak için şablonlar.', 'Tools to calculate, posts and a guide to read, templates to get started right away.')}{isX(lang) && <><br />{T('', 'Home, profile and project files are in this language; pages marked EN open in English.')}</>}</p>
     </div>
+    <ul class="lx-secim">
+      {[[rh('/araclar'), T('Hesap yapmak istiyorum', 'I want to calculate'), T('Örnek sonuçlarıyla dört araç', 'Four tools with sample results')],
+        [rh('/sablonlar'), T('Bir dosyaya ihtiyacım var', 'I need a file'), T('Formülleri hazır Excel şablonları', 'Excel templates with ready formulas')],
+        [rh('/rehber'), T('Nasıl yapılır?', 'How is it done?'), T('İşin sırasına göre rehber', 'A guide in the order the work happens')]].map(([h, a, b]) => <li><a href={h}><b>{a}</b><span>{b}</span></a></li>)}
+    </ul>
     <div class="lx-doors">
       {doors.map((d, i) => (
         <a class:list={['lx-door rv', `d${i}`]} href={d.h} style={`--rd:${i * 0.08}s`}>

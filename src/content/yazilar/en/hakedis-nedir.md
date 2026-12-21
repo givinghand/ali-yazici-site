@@ -3,6 +3,7 @@ title: "What is a progress payment (hakediş)?"
 description: "What a construction progress payment (hakediş in Turkish) is, who prepares it and how it is calculated: the cumulative logic, measurement records, deductions and price escalation, with a numerical example for complete beginners."
 answer: "A progress payment (hakediş in Turkish) is the periodic document that measures the work done and claims its value at contract rates. It is cumulative: payments made so far are subtracted from the total work to date, then retention, taxes and advance recovery give the net payment. The technical office prepares it; the supervising engineer or client approves it."
 date: 2026-01-23
+updated: 2026-12-21
 category: Planlama
 tags: [progress-payment, technical-office, quantities, basics, subcontractor]
 ---
@@ -37,6 +38,10 @@ Take a blockwork package. The contract says **1 m² of wall = 1,000 TL**, with 5
 | No. 2 (February) | 2,000 m² | 2,000,000 TL | 800,000 TL | 1,200,000 TL |
 | No. 3 (March) | 3,100 m² | 3,100,000 TL | 2,000,000 TL | 1,100,000 TL |
 
+Now read the first two periods of the same item cell by cell. Blue is the total to date, orange the total of the previous payment, green the difference:
+
+<figure class="hk"><table><thead><tr><th>Item Y.01</th><th>Cumulative</th><th>Previous</th><th>This period</th></tr></thead><tbody><tr><th scope="row">Period 1</th><td class="k">800 m²<br>TRY 800,000</td><td class="p">0 m²<br>TRY 0</td><td class="b">800 m²<br>TRY 800,000</td></tr><tr><th scope="row">Period 2</th><td class="k">2,000 m²<br>TRY 2,000,000</td><td class="p">800 m²<br>TRY 800,000</td><td class="b">1,200 m²<br>TRY 1,200,000</td></tr></tbody></table><figcaption>The blue cell of period 1 moves to the orange cell in period 2. The green cell is never typed by hand.</figcaption></figure>
+
 If a 50 m² error from February is found in March, the cumulative quantity is corrected and the difference flows into this month automatically. That is the strength of the cumulative approach.
 
 This is the **gross** amount. Deductions are made to reach the **net** amount paid.
@@ -49,7 +54,7 @@ They vary by contract and type of work, but common ones are:
 - **Advance recovery:** if an advance was paid at the start, part of it is deducted from each payment.
 - **Taxes:** stamp duty, VAT and any withholding.
 - **Materials and services:** materials, water, power or meals supplied by the client.
-- **Penalties:** delay or safety penalties defined in the contract.
+- **Penalties:** penalties defined in the contract, such as delay damages.
 
 Rates differ per contract; copying one subcontractor's template to another is the most common mistake. I covered this and others in [7 mistakes when preparing progress payments](/en/posts/progress-payment-7-common-mistakes).
 
@@ -58,6 +63,8 @@ Rates differ per contract; copying one subcontractor's template to another is th
 I prepared a payment summary template that shows the cumulative logic, the previous payment, deductions and VAT on one sheet. Enter your own items, rates and percentages in the orange cells; this month's gross and net amounts calculate by themselves:
 
 **[Download the progress payment summary template (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
+
+The example in the template has three items: retention, advance recovery and stamp duty are deducted from a gross TRY 1,790,000, VAT is added and the net payable comes to TRY 1,862,530.80. If the contract has an escalation clause, calculate the same period in the [price escalation tool](/en/tools/price-escalation) and add it to the summary as a separate line.
 
 ## What is in a payment file?
 

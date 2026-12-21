@@ -3,6 +3,7 @@ title: "Yeni Zelanda ve Türkiye şantiyeleri"
 description: "Auckland'da konut şantiyesinde çalışırken gördüğüm farklar: izin ve denetim süreci, metraj ve sipariş disiplini, dokümantasyon, ekip yapısı ve bunlardan Türkiye'ye taşınabilecekler."
 answer: "Auckland'daki bir konut şantiyesinde gözlediğim temel farklar: iş, belediye denetçilerinin aşama aşama yaptığı inspection'lara göre planlanıyor; metraj ve sipariş disiplini daha sıkı; dokümantasyon dijital ve eksiksiz; ekipler daha küçük ve uzmanlaşmış. Türkiye'nin güçlü yanı ise hız ve sahada çözüm üretme becerisi."
 date: 2026-08-21
+updated: 2026-12-21
 category: Kariyer
 tags: [yeni-zelanda, şantiye, maliyet, kariyer, yurtdışı]
 ---
@@ -12,6 +13,8 @@ Türkiye'de yüksek yapı ve konut sahalarından sonra Auckland'da bir konut pro
 ## İzin ve denetim
 
 Yeni Zelanda'da yapı ruhsatı (**building consent**) alındıktan sonra iş, belediyenin denetçilerinin belirli aşamalarda sahaya gelip yaptığı **inspection**'larla ilerler. Temel, donatı, yapı iskeleti ve kapatılmadan önceki tesisat gibi aşamalarda onay alınmadan sonraki aşamaya geçilmez. Sonuç: iş programı, denetim randevularına göre planlanır ve "sonra düzeltiriz" diye bir seçenek yoktur.
+
+Bunun takvime etkisini gösteren sade bir örnek: kapatma öncesi denetimde tek bir eksik bulunursa duvar kapatılamaz ve yeni bir randevu beklenir. Randevu üç iş günü sonraya veriliyorsa ve arkada dört kişilik alçıpan ekibi varsa kayıp 3 gün × 4 kişi = **12 adam-gün** eder; eksiğin giderilmesi ise yarım saat sürebilir. Rakamlar etkiyi anlatmak için seçilmiştir, belirli bir projeye ait değildir. Sahada bundan çıkan alışkanlık şuydu: denetimden bir gün önce aynı listeyle **iç denetim** yapmak.
 
 ## Metraj ve sipariş disiplini
 

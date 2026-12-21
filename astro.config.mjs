@@ -26,6 +26,10 @@ for (const [dir, url] of [['./src/content/yazilar/', (s) => `/yazilar/${s}/`], [
   }
 }
 
+// Araç, şablon, rehber ve sözlük sayfalarının son güncelleme tarihi (src/data/guncel.json)
+const GUNCEL = JSON.parse(fs.readFileSync('./src/data/guncel.json', 'utf8'));
+for (const [u, d] of Object.entries(GUNCEL.araclar)) for (const p of [u, GUNCEL.en[u]]) if (p) LASTMOD[SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + p + '/'] = new Date(d).toISOString();
+
 export default defineConfig({
   site: SITE,
   base: BASE,
@@ -39,7 +43,7 @@ export default defineConfig({
       console.warn(`i18n: ${m.length} eksik/eskimiş çeviri (İngilizce gösteriliyor)`);
       if (process.env.I18N_REPORT) fs.writeFileSync('i18n-eksik.txt', m.sort().join('\n') + '\n');
     } },
-  }, sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)), serialize: (item) => { const k = Object.keys(LASTMOD).find((u) => item.url.endsWith(u)); if (k) item.lastmod = LASTMOD[k]; return item; } })],
+  }, sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)), serialize: (item) => { const k = Object.keys(LASTMOD).find((u) => (u.startsWith('http') ? item.url === u : item.url.endsWith(u))); if (k) item.lastmod = LASTMOD[k]; return item; } })],
   vite: { define: { 'import.meta.env.PUBLIC_GOATCOUNTER': JSON.stringify(GC) } },
   markdown: { shikiConfig: { theme: 'github-dark-dimmed' } },
   security: {

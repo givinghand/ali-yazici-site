@@ -5,6 +5,7 @@
 import Base from '../layouts/Base.astro';
 import { render } from 'astro:content';
 import Listen from './Listen.astro';
+import Author from './Author.astro';
 import { readMins } from '../data/site';
 import { fmtDate, EMAIL, PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { tt, href, type Lang } from '../i18n';
@@ -20,7 +21,7 @@ const slug = pub.id.replace(/^en\//, '');
 const url = PUBLIC_SITE + (tr ? `/yayinlar/${slug}/` : `/en/publications/${slug}/`);
 const status = d.wip ? T('Çalışma aşamasında', 'Work in progress') : '';
 const cite = `${d.authors.join(', ')} (${year}). ${d.title}. ${d.venue}${d.series ? `, ${d.series}` : ''}${d.version ? `, ${T('sürüm', 'version')} ${d.version}` : ''}.${d.wip ? ` [${status}]` : ''} ${d.doi ? `https://doi.org/${d.doi}` : url}`;
-const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: d.date.toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.keywords.join(', '), author: d.authors.map((name: string) => (/Yazıcı/.test(name) ? { '@type': 'Person', '@id': PERSON_ID, name, url: PUBLIC_SITE + '/' } : { '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url };
+const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: d.date.toISOString().slice(0, 10), dateModified: (d.updated || d.date).toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.keywords.join(', '), author: d.authors.map((name: string) => (/Yazıcı/.test(name) ? { '@type': 'Person', '@id': PERSON_ID, name, url: PUBLIC_SITE + (tr ? '/hakkimda/' : '/en/about/') } : { '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url };
 ---
 <Base lang={lang} title={d.title} description={d.abstract.slice(0, 155)} type="article" bodyClass="paper">
   <div class="prog" aria-hidden="true"></div>
@@ -41,7 +42,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', head
         <h1>{d.title}</h1>
         <p class="pp-auth">{d.authors.map((a: string, i: number) => <span>{a}<sup>{i === 0 ? '1' : ''}</sup></span>)}</p>
         <p class="pp-aff"><sup>1</sup> {T('İnşaat Mühendisi, İstanbul, Türkiye', 'Civil Engineer, Istanbul, Türkiye')} · <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
-        <p class="pp-dates">{d.venue} · {fmtDate(d.date, lang)}{d.doi && <> · DOI: <a href={`https://doi.org/${d.doi}`}>{d.doi}</a></>}{d.pdf && <> · <a href={d.pdf}>PDF</a></>}{d.url && <> · <a href={d.url}>{T('Yayıncı sayfası', 'Publisher page')}</a></>}</p>
+        <p class="pp-dates">{d.venue} · {fmtDate(d.date, lang)}{d.updated && <> · {T('Güncelleme', 'Updated')}: {fmtDate(d.updated, lang)}</>}{d.doi && <> · DOI: <a href={`https://doi.org/${d.doi}`}>{d.doi}</a></>}{d.pdf && <> · <a href={d.pdf}>PDF</a></>}{d.url && <> · <a href={d.url}>{T('Yayıncı sayfası', 'Publisher page')}</a></>}</p>
       </header>
       <Listen lang={lang} mins={readMins(pub.body)} read=".pp-head h1|.pp-abs > p:not(.pp-kw)|.pp-body" />
       <section class="pp-abs" aria-labelledby="ozet">
@@ -49,13 +50,23 @@ const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', head
         <p>{d.abstract}</p>
         {d.keywords.length > 0 && <p class="pp-kw"><b>{T('Anahtar kelimeler', 'Keywords')}:</b> {d.keywords.join(' · ')}</p>}
       </section>
+      {(d.finding || d.scope || d.next) && (
+        <dl class="pp-sum">
+          {d.finding && <><dt>{T('Bulgu', 'Finding')}</dt><dd>{d.finding}</dd></>}
+          {d.scope && <><dt>{T('Kapsam', 'Scope')}</dt><dd>{d.scope}</dd></>}
+          {d.next && <><dt>{T('Sonraki sürüm', 'Next version')}</dt><dd>{d.next}</dd></>}
+        </dl>
+      )}
       <div class="prose pp-body"><Content /></div>
       <footer class="pp-foot">
+        {d.changelog.length > 0 && <><h2>{T('Sürüm notları', 'Version notes')}</h2><ul class="pp-log">{d.changelog.map((c: string) => <li>{c}</li>)}</ul></>}
         <h2>{T('Atıf için', 'How to cite')}</h2>
         <p class="pp-cite">{cite}</p>
+        <Author lang={lang} />
         <p class="pp-back"><a href={href('/yayinlar', lang)}>← {T('Tüm yayınlar', 'All publications')}</a></p>
       </footer>
     </div>
   </article>
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[T('Ana sayfa', 'Home'), PUBLIC_SITE + (tr ? '/' : '/en/')], [T('Yayınlar', 'Publications'), PUBLIC_SITE + (tr ? '/yayinlar/' : '/en/publications/')], [d.title]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(item ? { item } : {}) })) })} />
 </Base>

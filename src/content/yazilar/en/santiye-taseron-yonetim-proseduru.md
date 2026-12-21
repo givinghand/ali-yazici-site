@@ -3,6 +3,7 @@ title: "Site subcontractor management procedure"
 description: "Contract, progress payments and wage security, site monitoring and an enforcement ladder: a systematic model that gets subcontractors to finish on time without reopening the price, and keeps their workers paid."
 answer: "Effective subcontractor management rests on building leverage before work starts: careful subcontractor selection, a contract with clear scope and enforcement clauses, a payment and document gate that secures workers' wages, early warning indicators and an enforcement ladder announced in advance. Close-out, the final account and bond release follow the same system."
 date: 2026-12-19
+updated: 2026-12-21
 category: Saha notları
 tags: [subcontractor, contract, progress-payment, retention, site-management]
 ---
@@ -10,6 +11,19 @@ tags: [subcontractor, contract, progress-payment, retention, site-management]
 This procedure is a management model that gets the subcontractor to do what it must, on time, in full and without reopening the price; it secures workers' wages and keeps the main contractor's leverage in hand until the end of the job. It covers the whole subcontract cycle, from contract preparation to the final account and release of the bond, including any sub-subcontractors the subcontractor uses.
 
 The legal references are Turkish (Labour Code, Code of Obligations, Commercial Code), but the logic applies to most jurisdictions.
+
+## One-page summary
+
+| Stage | Decision | Document | Payment rule |
+|---|---|---|---|
+| Before signing | Is the subcontractor capable, is the scope matrix complete? | Prequalification form, scope matrix | Advance only against a bond |
+| Mobilisation | Are the crew and kick-off meeting in order? | Worker list, minutes | No access card without documents |
+| Every week | Are headcount and progress below plan on consecutive days? | Attendance, weekly plan | Written warning if below, payment unchanged |
+| Every payment | Have last month's wage and social security records arrived? | Payment gate list | No documents, payment waits |
+| Disruption | Which step are we on? | Notice, record, NCR | Deduction or step-in |
+| Close-out | Are snags and the final account finished? | Snag list, release | Bond after the last document |
+
+Each decision and payment step should rest on a contract clause; the clauses are in [section 5](#5-contract-clauses) and the checks before signing in [8 checks in a subcontract](/en/posts/subcontract-review-technical-office-checklist). For periods, rates and amounts, your own contract applies.
 
 ## 1. Core principle
 

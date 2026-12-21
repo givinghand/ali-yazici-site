@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
+import Crumbs from './Crumbs.astro';
+import Author from './Author.astro';
 import Listen from './Listen.astro';
 import { render, getCollection } from 'astro:content';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
@@ -32,7 +34,7 @@ const ldImages = [
   ...postImageList(post.id, lang).map((im) => ({ '@type': 'ImageObject', url: PUBLIC_SITE + im.url, contentUrl: PUBLIC_SITE + im.url, width: im.w, height: im.h, caption: im.alt, description: `${im.alt} · ${d.title}`, inLanguage: tr ? 'tr-TR' : 'en-GB', representativeOfPage: false })),
 ];
 const ld = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'BlogPosting', headline: d.title, description: d.description, ...(d.answer ? { abstract: d.answer } : {}), datePublished: d.date.toISOString().slice(0, 10), dateModified: (d.updated || d.date).toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.tags.join(', '), author: { '@type': 'Person', '@id': PERSON_ID, name: 'Ali K. Yazıcı', url: PUBLIC_SITE + '/' }, publisher: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, image: ldImages, thumbnailUrl: ldImages[0].url, wordCount: post.body.split(/\s+/).length, articleSection: catName(d.category, lang), mainEntityOfPage: pageUrl },
+  { '@type': 'BlogPosting', headline: d.title, description: d.description, ...(d.answer ? { abstract: d.answer } : {}), datePublished: d.date.toISOString().slice(0, 10), dateModified: (d.updated || d.date).toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.tags.join(', '), author: { '@type': 'Person', '@id': PERSON_ID, name: 'Ali K. Yazıcı', url: PUBLIC_SITE + (tr ? '/hakkimda/' : '/en/about/') }, publisher: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, image: ldImages, thumbnailUrl: ldImages[0].url, wordCount: post.body.split(/\s+/).length, articleSection: catName(d.category, lang), mainEntityOfPage: pageUrl },
   ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
   { '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: tr ? 'Ana sayfa' : 'Home', item: PUBLIC_SITE + (tr ? '/' : '/en/') },
@@ -43,11 +45,11 @@ const ld = { '@context': 'https://schema.org', '@graph': [
   <div class="prog" aria-hidden="true"></div>
   <PageStage lang={lang} variant="post" meta={[[T('Pafta', 'Sheet'), `B-${String(101 + (sheetNo < 0 ? 0 : sheetNo)).padStart(3, '0')}`], [T('Kategori', 'Category'), catName(d.category, lang)], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Çizen', 'Drawn by'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
   <header class="phead wrap ph-art"><div class="article">
-      <p class="kicker"><a class="link" href={href('/yazilar', lang)}>{T('Yazılar', 'Posts')}</a> · {catName(d.category, lang)}</p>
+      <Crumbs lang={lang} ld={false} items={[[T('Yazılar', 'Posts'), href('/yazilar', lang)], [catName(d.category, lang)]]} />
       <h1 style="font-size:clamp(34px,6vw,72px);text-wrap:balance">{d.title}</h1>
       <p class="lede">{d.description}</p>
       <div class="meta"><span>{fmtDate(d.date, lang)}</span><span>{readMins(post.body)} {T('dk okuma', 'min read')}</span>{d.updated && <span>{T('Güncelleme', 'Updated')}: {fmtDate(d.updated, lang)}</span>}<button type="button" class="ls-go" data-listen-go hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>{T('Sesli dinle', 'Listen')}</button></div>
-      <div class="dimline" style="margin-top:32px"><span>Ali K. Yazıcı · {T('İnşaat Mühendisi', 'Civil Engineer')}</span></div>
+      <div class="dimline" style="margin-top:32px"><span><a href={href('/hakkimda', lang)} rel="author">Ali K. Yazıcı</a> · {T('İnşaat Mühendisi', 'Civil Engineer')}</span></div>
   </div></header>
   </PageStage>
   <article class="wrap" style="padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(64px,8vw,120px)">
@@ -67,6 +69,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
     {post.rendered?.html ? <div class="article prose" set:html={withPostImages(post.rendered.html, post.id, tr ? 'tr' : 'en')} /> : <div class="article prose"><Content /></div>}
     <footer class="article" style="margin-top:56px">
       {d.tags.length > 0 && <ul class="chips">{d.tags.map((g: string) => <li>#{g}</li>)}</ul>}
+      <Author lang={lang} />
       <p class="pguide"><a class="link" href={tr ? '/rehber' : '/en/guide'}>{T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide')}</a> · <a class="link" href={tr ? '/sozluk' : '/en/glossary'}>{T('İnşaat yönetimi sözlüğü', 'Construction management glossary')}</a></p>
       {related.length > 0 && (
         <section class="related">

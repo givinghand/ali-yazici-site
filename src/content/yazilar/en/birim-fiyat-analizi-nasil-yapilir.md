@@ -3,7 +3,7 @@ title: "How to build a unit rate analysis"
 description: "From material, labour and plant inputs to a unit rate: analysis structure, productivity and waste assumptions, overheads and profit, and keeping analyses up to date."
 answer: "A unit rate analysis builds an item's price from material, labour and plant inputs: each input quantity (including productivity and waste) is multiplied by its unit price, then overheads and profit are added. Its value is showing what changed when the price changes; it backs bids, variations and subcontractor negotiations."
 date: 2026-03-20
-updated: 2026-12-20
+updated: 2026-12-21
 category: Maliyet
 tags: [unit-rate, analysis, tender, cost, technical-office]
 ---
@@ -52,7 +52,17 @@ The figures are example values chosen to show the method; replace them with your
 | Overheads and profit | 25% | 231.98 |
 | **Unit rate (excl. VAT)** | | **1,159.92** |
 
-Now change one assumption: if the crew lays **12 m²** a day instead of 16, unit labour rises to TRY 475 and the unit rate becomes **TRY 1,312.81**. A 25% error in productivity moves the price by about **13%**, no less than the same error in material prices. That is why the first question in a negotiation should be "what productivity did you assume?"
+Now change one assumption: if the crew lays **12 m²** a day instead of 16, unit labour rises to TRY 475 and the unit rate becomes **TRY 1,312.81**. A 25% error in productivity moves the price by about **13%**, no less than the same error in material prices. In the template these two results sit in cells F19 (16 m²/day) and F22 (12 m²/day), and the difference of **TRY 152.89/m²** in F23.
+
+That is why the first question in a negotiation should be "what productivity did you assume?"
+
+### Effect on the programme
+
+For 2,000 m² of tiling, 152.89 × 2,000 means **TRY 305,780** of extra cost. Duration changes too: 125 crew-days at 16 m²/day, 167 at 12 m²/day. With five crews that is 34 days instead of 25. If there is no float in the [programme](/en/posts/construction-schedule-and-critical-path), the nine days push the finish date, and the TRY 305,780 is added to that month's spend in the [cash flow](/en/posts/cash-flow-and-s-curve).
+
+### Profit on which base?
+
+The 25% in the table is a single line applied to the **direct cost** of TRY 927.94. Split it into two lines and the base changes: overheads of 15% (TRY 139.19) come first and profit is calculated on top. A profit of 8.7% on TRY 1,067.13 is TRY 92.79, and the result is again TRY 1,159.92. Mistaking the same 25% for a margin on the selling price is common; TRY 231.98 is 20% of the selling price. Write the base next to the percentage in your bid.
 
 ### Ready-made template
 

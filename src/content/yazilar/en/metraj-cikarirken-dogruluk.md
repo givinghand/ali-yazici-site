@@ -3,7 +3,7 @@ title: "Accuracy in quantity take-off"
 description: "The order to follow for reliable quantities in the technical office: item list, measurement rules, take-off sheet layout, cross-checks and revision tracking."
 answer: "For reliable quantities, first fix the item list and what each item includes, write down the measurement rule, keep the take-off sheet traceable, cross-check results with a different method, process every revision and have a second person review the work. Quantity take-off is a controlled process, not a single calculation."
 date: 2026-03-06
-updated: 2026-12-20
+updated: 2026-12-21
 category: Maliyet
 tags: [quantity-takeoff, technical-office, estimate, progress-payment]
 ---
@@ -22,6 +22,20 @@ Rules such as opening deductions, lap lengths, waste, and beam–slab intersecti
 
 In a good take-off sheet every row should be traceable: **drawing no., grid/floor, description, count × dimensions, quantity**. A table that says "total 1,240 m³" but does not show where it comes from cannot be checked. Subtotals by floor and block can be carried directly into both the work programme and the progress payment.
 
+### A wall with a door opening
+
+Let two people measure the same wall. It is 6.00 m long and 2.80 m high with a 1.00 × 2.20 m door. The second person finds a wall face of 16.74 m².
+
+| Line | Calculation | First measurement | Second measurement |
+|---|---|---:|---:|
+| Gross wall | 6.00 × 2.80 | 16.80 m² | 16.74 m² |
+| Deduction (door) | 1.00 × 2.20 | −2.20 m² | −2.20 m² |
+| **Net wall** | gross − deduction | **14.60 m²** | **14.54 m²** |
+
+The difference is 0.06 m², or 0.4%. With a tolerance of 1% the line passes; if it did not, you would go back to the drawing rather than take the average. The measurement rule in the contract says from what size openings are deducted.
+
+**[Download the take-off sheet template (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: this wall is loaded as the example line; the deduction is entered with a minus sign and the second-measurement column checks the difference by itself.
+
 ## 4. Cross-checks
 
 An independent check should be made for each main item:
@@ -31,6 +45,8 @@ An independent check should be made for each main item:
 - Do wall areas agree with plaster and paint areas?
 
 Ratios do not give a definite answer, but they catch large errors quickly. I used these ratios for the frame in the [structural frame cost engine](/en/tools/structural-frame-cost).
+
+Before any take-off exists, the [building unit cost tool](/en/tools/building-unit-cost), which uses the official cost per m², is a quick check on the total.
 
 ## 5. Track revisions
 

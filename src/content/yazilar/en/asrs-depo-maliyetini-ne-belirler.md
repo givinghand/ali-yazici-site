@@ -3,6 +3,7 @@ title: "What drives the cost of an ASRS warehouse?"
 description: "The main items behind the investment cost of automated storage and retrieval systems (ASRS): racking and steel structure, stacker cranes, conveyors, site works, software and currency risk."
 answer: "The main items that drive ASRS warehouse cost are capacity and geometry (pallet count, height, number of aisles), racking and steel structure, stacker cranes and conveyors, software and controls, site works, index and currency effects, and profit, risk and VAT. In rack-supported systems the steel structure usually takes the largest share."
 date: 2026-11-27
+updated: 2026-12-21
 category: Maliyet
 tags: [ASRS, warehouse, cost, racking, tender]
 ---
@@ -37,6 +38,25 @@ In the months between offer, contract and handover, exchange rates and price ind
 
 Overheads, profit, contingencies and VAT are added last. If the scope is unclear (for example, whether the building is included or who provides the fire system), the risk allowance grows. Clarifying the scope table is the cheapest way to lower the risk allowance.
 
+## 6 versus 8 aisles
+
+To see the effect of the number of aisles, everything else has to stay fixed. In the two columns below the steel is 5,500 t, capacity 55,000 pallets, footprint 12,000 m² and the scope is the same; only the aisles go from 6 to 8. One stacker crane works in each aisle, so the number of machines rises from 6 to 8 as well.
+
+| Item | 6 aisles, 6 cranes | 8 aisles, 8 cranes | Difference |
+|---|---:|---:|---:|
+| Mechanical (cranes, rail, conveyors, stations) | €3,422,000 | €4,506,000 | +€1,084,000 |
+| Steel and erection labour | €9,210,931 | €9,348,153 | +€137,222 |
+| Software, electrical, testing | €1,144,013 | €1,265,168 | +€121,155 |
+| Other items | €7,723,789 | €7,900,367 | +€176,578 |
+| **Total** | **€21,500,733** | **€23,019,688** | **+€1,518,955 (7.1%)** |
+| Per pallet | €391 | €419 | +€28 |
+
+About 71% of the difference comes from the machinery side. In return the erection period falls from 12 to 10 months and hourly throughput goes up. Adding a seventh, spare machine to the same 6 aisles brings the total to €21,920,626; if that machine cannot move between aisles, capacity does not increase.
+
+**Price date and scope:** 21 December 2026, ₺55.00/€. Includes the rack-supported building, roof and walls, automation, software, fire protection, engineering and site running costs; excludes land, raft foundation, office building, profit and VAT. The inputs are the reference scenario of the calculation tool, not a real project.
+
+You can open the same comparison in the tool: [8 aisles](/en/tools/asrs-turnkey/?koridor=8) · [6 aisles, 7 cranes](/en/tools/asrs-turnkey/?koridor=6&makine=7).
+
 ## Conclusion
 
-ASRS cost cannot be estimated with a single unit rate; capacity, height, scope and currency must be read together. To test the items with your own project, use the [cost engine](/en/tools/asrs-turnkey); for my experience on the site side, see the [ÜÇGE DRS case file](/en/projects/ucge-drs).
+ASRS cost cannot be estimated with a single unit rate; capacity, height, scope and currency must be read together. To test the items with your own project, use the [cost engine](/en/tools/asrs-turnkey); the reasoning behind the method is in the [paper on the parametric cost model](/en/publications/asrs-anahtar-teslim-maliyet-modeli) and the payback calculation in [ASRS payback period](/en/posts/asrs-payback-period); for my experience on the site side, see the [ÜÇGE DRS case file](/en/projects/ucge-drs).

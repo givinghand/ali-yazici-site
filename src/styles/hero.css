@@ -36,7 +36,7 @@
 /* parlama: aynı yazının üstünden geçen ışık bandı */
 .hx-shine { position: absolute; inset: 0 0 .06em; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 .24em; pointer-events: none; color: transparent; background: linear-gradient(100deg, transparent 42%, rgba(255, 255, 255, .95) 50%, rgba(160, 255, 240, .7) 53%, transparent 60%) 0 0 / 260% 100% no-repeat; -webkit-background-clip: text; background-clip: text; animation: hxshine 7s 2.1s cubic-bezier(.5, 0, .3, 1) infinite; background-position: 130% 0 }
 /* harfler tek tek: ad ile aynı genişlik (harf aralığı ve kerning eşleşsin) */
-.hx-shine > span { display: inline-flex } .hx-shine > span > span { display: inline-block }
+.hx-shine [data-c]::before { content: attr(data-c) } .hx-shine > span { display: inline-flex } .hx-shine > span > span { display: inline-block }
 @keyframes hxshine { 0% { background-position: 130% 0 } 35%, 100% { background-position: -30% 0 } }
 
 .hx-lede { max-width: 48ch; margin: clamp(16px, 2.6vh, 26px) 0 0; font-size: clamp(16px, 1.4vw, 20px); line-height: 1.5; color: #b6c9de; text-wrap: balance; animation: hxin 1.1s 1s var(--ease) both }

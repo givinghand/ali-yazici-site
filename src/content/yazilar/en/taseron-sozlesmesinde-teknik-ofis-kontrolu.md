@@ -1,9 +1,9 @@
 ---
 title: "8 checks in a subcontract"
-description: "Scope, unit rate schedule, measurement rule, deductions, payment terms, price escalation, work programme and HSE: what the technical office should look at before a subcontract is signed."
+description: "Scope, unit rate schedule, measurement rule, deductions, payment terms, price escalation, work programme and quality: what the technical office should look at before a subcontract is signed."
 answer: "Before a subcontract is signed, the technical office should check eight points: scope and interfaces, the unit rate schedule, the measurement rule, deductions and retention, payment terms, price escalation, programme and delay clauses, and quality obligations. Most disputes during progress payments come from gaps in these clauses."
 date: 2026-07-31
-updated: 2026-12-20
+updated: 2026-12-21
 category: Planlama
 tags: [subcontractor, contract, technical-office, progress-payment, procurement]
 ---
@@ -13,6 +13,16 @@ A subcontract is often seen as the job of the procurement and legal departments.
 ## 1. Scope and interfaces
 
 What the subcontractor will **not** do should be written as clearly as what it will do. Who provides scaffolding, who handles material transport and distribution to floors, who handles waste and cleaning? The points where two subcontractors meet (for example, between the frame and finishes) are the most frequent subject of dispute; that is why an interface table matters.
+
+For the three shared resources that cause most arguments, this matrix can be attached to the contract. The example shows the line between a formwork subcontractor and the main contractor:
+
+| Resource | Main contractor | Subcontractor | Where is the line? |
+|---|---|---|---|
+| Crane | Provides the tower crane, operator and power | Provides slings, signaller and load preparation | 3 hours a day allocated; more is requested a day ahead and charged |
+| Scaffolding | Erects and dismantles the façade scaffold | Erects its own falsework and working platforms | Changes to the façade scaffold only with the main contractor's approval |
+| Power | Brings it to the floor panel | Cables, extensions and lighting after the panel | Metered; the deduction is a separate line in the payment |
+
+The last column matters most: "the crane belongs to the main contractor" does not say who waits for it and for how long.
 
 ## 2. Unit rate schedule
 
@@ -34,13 +44,15 @@ The subcontractor's payment term should be considered together with the collecti
 
 On long-running work, the subcontractor will also ask for escalation. If it is not written which index, which base month and which formula will be used, a dispute is inevitable. Using the same logic as the main contract balances the risk.
 
+The two types of formula are side by side in the [price escalation post](/en/posts/price-escalation-calculation-turkish-public-works); before signing, calculate the same amount both ways in the [tool](/en/tools/price-escalation) and look at the difference.
+
 ## 7. Work programme and delay
 
 The subcontractor's programme should be consistent with the main programme; interim delivery dates and delay penalties should be stated clearly. Recording obligations (daily report, timesheets) should be defined to separate whether a delay comes from the subcontractor or the main contractor.
 
-## 8. HSE and quality
+## 8. Quality
 
-Personal protective equipment, training, permit-to-work processes and quality control points should be part of the contract. Who bears the cost of removing and redoing defective work should be written down.
+Quality control points, responsibility for samples and tests, and approval forms should be part of the contract. Who bears the cost of removing and redoing defective work should be written down.
 
 ## Quick check before signing
 

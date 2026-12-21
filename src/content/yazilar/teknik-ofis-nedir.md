@@ -3,6 +3,7 @@ title: "Teknik ofis nedir, ne iş yapar?"
 description: "İnşaatta teknik ofis nedir, teknik ofis mühendisi ne iş yapar? Metraj, hakediş, keşif, birim fiyat, iş programı, sözleşme ve raporlama görevleri; gereken beceriler, programlar ve kariyer yolu."
 answer: "Teknik ofis, bir inşaat projesinin sayılarını yöneten birimdir: metraj, hakediş, keşif, birim fiyat analizi, iş programı, sözleşme ve taşeron kontrolü ile yönetim raporlarını hazırlar. Saha \"nasıl yaparız?\" sorusuna, teknik ofis \"ne kadar, ne zaman, kaça ve kime?\" sorularına cevap verir."
 date: 2026-02-13
+updated: 2026-12-21
 category: Kariyer
 tags: [teknik-ofis, kariyer, hakediş, metraj, temel-bilgi]
 ---
@@ -48,6 +49,20 @@ Projelerin, revizyonların, yazışmaların ve tutanakların düzenli tutulması
 ### 8. Ek işler, fiyat farkı ve kesin hesap
 
 Sözleşmede olmayan işler için [yeni birim fiyat](/yazilar/ek-is-ve-yeni-birim-fiyat) yapmak, enflasyon farkını ([fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir)) hesaplamak ve iş bitince [kesin hesabı](/yazilar/kesin-hesap-ve-kabul-sureci) kapatmak.
+
+## İlk hafta teslim paketi
+
+Teknik ofiste yeni başlayan biri için en iyi alıştırma, küçük ama tamamlanmış bir paket teslim etmektir. Tek bir duvar poziyle beş günde kurulabilir:
+
+| Gün | İş | Teslim edilen dosya |
+|---|---|---|
+| 1 | Bir katın duvarlarını ölç, kapı boşluklarını düş | [Metraj cetveli](/sablonlar/metraj-cetveli-sablonu.xlsx) |
+| 2 | Paftalar arasında uyuşmayan bir ölçüyü sor | [RFI ve doküman listesi](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx) |
+| 3 | Duvarın birim fiyatını girdilerinden kur | [Birim fiyat analizi](/sablonlar/birim-fiyat-analizi-sablonu.xlsx) |
+| 4 | Sahada ölç, ataşmanla karşılaştır | Metraj cetvelinde ikinci ölçüm sütunu |
+| 5 | Kümülatif hakedişi doldur, neti açıkla | [Hakediş icmali](/sablonlar/hakedis-icmal-sablonu.xlsx) |
+
+Fizibilite aşamasında bir iş varsa pakete altıncı bir satır eklenir: yapının sınıf ve grubunu [yapı yaklaşık maliyeti aracında](/araclar/yapi-yaklasik-maliyet) seçip gerekçesini bir cümleyle yazmak. Paketin ölçütü çokluğu değil, her rakamın hangi paftadan ya da hangi fiyattan geldiğinin görülebilmesidir.
 
 ## Kimler çalışır?
 

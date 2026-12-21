@@ -1,0 +1,9 @@
+---
+// Yazar satırı: yazı, makale ve araç sayfalarının altında kısa uzmanlık bilgisi ve Hakkımda bağlantısı
+import { FULL_NAME } from '../data/person';
+import { about, tt, type Lang } from '../i18n';
+interface Props { lang?: Lang }
+const { lang = 'tr' } = Astro.props;
+const T = tt(lang);
+---
+<p class="yazar"><b>{FULL_NAME}</b>, {T('inşaat mühendisi. Maliyet, hakediş, taşeron yönetimi ve otomatik depo projelerinde çalışıyor.', 'civil engineer. Works on cost, progress payments, subcontractor management and automated warehouse projects.')} <a class="link" href={about(lang)}>{T('Hakkımda', 'About')} →</a></p>

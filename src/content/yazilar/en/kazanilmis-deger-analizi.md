@@ -3,7 +3,7 @@ title: "Earned value analysis (EVM)"
 description: "Reading cost and schedule performance on one sheet with PV, EV and AC: CPI, SPI, estimate at completion and practical use in the technical office."
 answer: "Earned value management (EVM) reads cost and schedule performance on the same scale: PV is the budgeted value of planned work, EV the budgeted value of work actually done, and AC the actual cost. CPI = EV / AC shows cost performance and SPI = EV / PV schedule performance; below 1 means overspend or delay."
 date: 2026-06-19
-updated: 2026-12-20
+updated: 2026-12-21
 category: Planlama
 tags: [earned-value, EVM, cost-control, planning, reporting]
 ---
@@ -25,13 +25,19 @@ The sentence "we have spent 60% of the budget" says nothing on its own. Is 60% o
 
 ## An example
 
-On a job with a budget of TRY 100 million, at month end:
+Cumulative values of a job with a budget (BAC) of TRY 10,000,000; the same figures are loaded in the template as an example:
 
-- PV = TRY 40 million (the work the programme foresaw),
-- EV = TRY 36 million (the budget value of the work done),
-- AC = TRY 40 million (spent).
+| Month | PV | EV | AC | CPI = EV ÷ AC | SPI = EV ÷ PV | EAC = BAC ÷ CPI |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 500,000 | 450,000 | 480,000 | 0.94 | 0.90 | 10,666,667 |
+| 2 | 1,300,000 | 1,200,000 | 1,320,000 | 0.91 | 0.92 | 11,000,000 |
+| 3 | 2,600,000 | 2,300,000 | 2,550,000 | 0.90 | 0.88 | 11,086,957 |
+| 4 | 4,200,000 | 3,700,000 | 4,100,000 | 0.90 | 0.88 | 11,081,081 |
+| 5 | 5,800,000 | 5,100,000 | 5,650,000 | 0.90 | 0.88 | 11,078,431 |
 
-SPI = 36 ÷ 40 = **0.90**: the programme is 10% behind. CPI = 36 ÷ 40 = **0.90**: every TRY 1 spent produces TRY 0.90 of work. If this efficiency continues, the estimate at completion (EAC) = budget ÷ CPI ≈ **TRY 111 million**.
+**Month 1:** CPI = 450,000 ÷ 480,000 = 0.9375. Every TRY 1 spent produced TRY 0.94 of work. SPI = 450,000 ÷ 500,000 = 0.90; the work is 10% behind plan. EAC = 10,000,000 ÷ 0.9375 = TRY 10,666,666.67.
+
+**Month 5:** the forecast exceeds the budget by **TRY 1,078,431**, or 10.8%. In month 1 the gap was TRY 666,667; from month 2 the CPI settled around 0.90. That points to a continuing productivity problem rather than a one-off disruption. To finish the remaining TRY 4,900,000 of work within budget, the CPI from now on would have to be 4,900,000 ÷ 4,350,000 = 1.13. Expecting 1.13 from a team that has been working at 0.90 is not realistic; the budget revision should be discussed this month.
 
 ## Practical use
 

@@ -1,36 +1,38 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
-import { SABLONLAR } from '../data/sablonlar';
+import Crumbs from './Crumbs.astro';
+import { SABLONLAR, SURUM, SURUM_TARIH } from '../data/sablonlar';
 import { enSlug } from '../data/enslugs';
-import { PUBLIC_SITE, PERSON_ID } from '../data/site';
+import { fmtDate, PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang), tr = lang === 'tr', k = tr ? 'tr' : 'en';
 const page = PUBLIC_SITE + (tr ? '/sablonlar/' : '/en/templates/');
 const postUrl = (s: string) => (tr ? `/yazilar/${s}` : `/en/posts/${enSlug(s)}`);
-const title = T('Ücretsiz inşaat Excel şablonları', 'Free construction Excel templates');
+const title = T(`${SABLONLAR.length} Ücretsiz İnşaat Excel Şablonu – Hakediş ve Şantiye`, `${SABLONLAR.length} Free Construction Excel Templates – Payments and Site`);
 const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': page, url: page, name: title, inLanguage: tr ? 'tr-TR' : 'en-GB', author: { '@id': PERSON_ID },
   mainEntity: { '@type': 'ItemList', itemListElement: SABLONLAR.map((s, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'DigitalDocument', name: s[k][0], description: s[k][1], encodingFormat: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', url: PUBLIC_SITE + '/sablonlar/' + s.file, isAccessibleForFree: true, author: { '@id': PERSON_ID } } })) } };
 ---
-<Base lang={lang} title={title} description={T(`Hakediş icmali, günlük şantiye raporu, beton döküm onay formu, nakit akışı ve S-eğrisi, EVM, ek iş, RFI ve eksik–kusur listesi: ${SABLONLAR.length} ücretsiz, formüllü, TR/EN Excel şablonu.`, `Progress payment summary, daily site report, pour approval form, cash flow and S-curve, EVM, variation log, RFI log and snag list: ${SABLONLAR.length} free bilingual Excel templates with formulas.`)} darkTop>
+<Base lang={lang} title={title} description={T('Hakediş icmali, metraj cetveli, birim fiyat analizi, nakit akışı ve günlük şantiye raporu dosyalarını indirin. Kullanım rehberlerine ulaşın.', 'Download the payment summary, take-off sheet, unit rate analysis, cash flow and daily site report files, each with a guide on how to use it.')} darkTop>
   <PageStage lang={lang} variant="tools" meta={[[T('Pafta', 'Sheet'), 'C-300'], [T('Tür', 'Type'), 'Excel'], [T('Şablon', 'Templates'), String(SABLONLAR.length)], [T('Dil', 'Language'), 'TR / EN']]}>
   <header class="phead wrap">
-    <p class="kicker">{T('Şablonlar', 'Templates')}</p>
-    <h1>{T('Ücretsiz Excel şablonları.', 'Free Excel templates.')}</h1>
+    <Crumbs lang={lang} items={[[T('Şablonlar', 'Templates')]]} />
+    <h1>{T('İnşaat için Excel şablonları', 'Excel templates for construction')}</h1>
     <p class="lede">{T('Teknik ofis ve şantiyede her gün kullanılan formlar; formüllü, Türkçe ve İngilizce başlıklı, yazdırmaya hazır.', 'Forms used every day in the technical office and on site; with formulas, Turkish and English headings, ready to print.')}</p>
   </header>
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
     <ol class="gd-p tpl">
       {SABLONLAR.map((s) => (
-        <li><a href={`/sablonlar/${s.file}`} download><b>{s[k][0]} <small>.xlsx ↓</small></b><span>{s[k][1]}</span></a>
+        <li class:list={[s.goster && 'tpl-g']}><a href={`/sablonlar/${s.file}`} download><b>{s[k][0]} <small>.xlsx ↓</small></b><span>{s[k][1]}</span>
+          {s.goster && <><img src={`/sablonlar/onizleme/${s.file.replace('.xlsx', '.webp')}`} width={s.goster[0]} height={s.goster[1]} loading="lazy" decoding="async" alt={T(`${s.tr[0]} ekran görüntüsü`, `Screenshot of the ${s.en[0].toLowerCase()}`)} /><small class="tpl-s">{s.goster[tr ? 2 : 3]} · {T('Sürüm', 'Version')} {SURUM}, {fmtDate(new Date(SURUM_TARIH), lang)}</small></>}</a>
         {s.post && <p class="tpl-post"><a class="link" href={postUrl(s.post)}>{T('Nasıl kullanılır: ilgili yazı', 'How to use it: related post')} →</a></p>}</li>
       ))}
     </ol>
     <p class="gd-end"><a class="more" href={href('/rehber', lang)}>{T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide')}</a></p>
   </section>
-  <p class="fine wrap">{T('Şablonlar serbestçe kullanılabilir ve paylaşılabilir; kaynak gösterilmesi rica olunur. Turuncu hücreler girdidir.', 'Templates are free to use and share; a credit is appreciated. Orange cells are inputs.')}</p>
+  <p class="fine wrap">{T('Şablonlar serbestçe kullanılabilir ve paylaşılabilir; kaynak gösterilmesi rica olunur. Turuncu hücreler girdidir. Sürüm 2.0: satır eklenince toplamlar büyür, eksik ya da çelişen girdi işaretlenir.', 'Templates are free to use and share; a credit is appreciated. Orange cells are inputs. Version 2.0: totals grow when rows are added, and missing or conflicting inputs are flagged.')}</p>
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 </Base>

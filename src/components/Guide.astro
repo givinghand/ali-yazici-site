@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
 import { getCollection } from 'astro:content';
 import { STAGES } from '../data/rehber';
+import { SABLONLAR } from '../data/sablonlar';
 import { TERMS } from '../data/sozluk';
 import { tools } from '../data/tools';
 import { enSlug } from '../data/enslugs';
@@ -40,6 +41,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
         <p class="gd-n" aria-hidden="true">{String(si + 1).padStart(2, '0')}</p>
         <h2 id={s.id}>{s[k][0]}</h2>
         <p class="gd-i">{s[k][1]}</p>
+        {s.dosya.length > 0 && <p class="gd-d"><b>{T('Bu aşamada teslim edilecek dosya', 'Files to deliver at this stage')}:</b> {s.dosya.map((f, i) => { const x = SABLONLAR.find((y) => y.file === f + '.xlsx'); return <>{i > 0 && ', '}<a class="link" href={`/sablonlar/${f}.xlsx`} download>{x ? x[k][0] : f}</a></>; })}</p>}
         <ol class="gd-p">
           {s.posts.map(post).filter(Boolean).map((p, i) => (
             <li><a href={postUrl(s.posts.filter(post)[i])}><b>{p!.data.title}</b><span>{p!.data.answer || p!.data.description}</span><small>{readMins(p!.body)} {T('dk okuma', 'min read')}</small></a></li>
@@ -51,6 +53,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
             {s.terms?.map((id) => { const t = TERMS.find((x) => x.id === id); return t && <a class="tag-g" href={`${gl}#${id}`}>{t[k][0]}</a>; })}
           </p>
         )}
+        <div class="gd-son"><p><b>{T('Aşama bitti mi?', 'Is this stage done?')}</b> {s.soru[k]}</p>
+        {STAGES[si + 1] ? <a class="more" href={`#${STAGES[si + 1].id}`}>{T('Sonraki aşama', 'Next stage')}: {STAGES[si + 1][k][0]}</a> : <a class="more" href={href('/araclar/asrs-anahtar-teslim', lang)}>{T('Sonraki adım: ön bütçeyi hesaplayın', 'Next step: work out the early budget')}</a>}</div>
       </section>
     ))}
     <p class="gd-end"><a class="more" href={tr ? '/sablonlar' : '/en/templates'}>{T('Ücretsiz Excel şablonları', 'Free Excel templates')}</a></p>

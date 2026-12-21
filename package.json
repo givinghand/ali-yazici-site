@@ -9,7 +9,8 @@
     "preview": "astro preview",
     "cv": "astro build && node scripts/make-pdf.mjs && python3 scripts/img-meta.py",
     "img-meta": "python3 scripts/img-meta.py",
-    "market": "node scripts/fetch-market.mjs"
+    "market": "node scripts/fetch-market.mjs",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",

@@ -3,7 +3,7 @@ title: "How is price escalation calculated?"
 description: "The F = An × B × (Pn − 1) formula in Turkish public works: coefficients, base and current indices, negative escalation and the most common mistakes."
 answer: "In Turkish public works, price escalation is calculated as F = An × B × (Pn − 1). An is the payment amount subject to escalation, B is the fixed coefficient (0.90), and Pn is the sum of current-to-base index ratios multiplied by their weights. Indices come from TurkStat's construction PPI sub-sectors and CPI; if Pn is below 1, the escalation is negative and deducted."
 date: 2026-04-24
-updated: 2026-12-20
+updated: 2026-12-21
 category: Maliyet
 tags: [price-escalation, progress-payment, Yİ-ÜFE, TÜFE, public-tender]
 ---
@@ -32,12 +32,19 @@ Some contracts specify the **general index** method instead of the weighted form
 
 ## An example
 
-Suppose the tender took place in November 2025 and the work programme foresees TRY 10,000,000 of work for November 2026. With the general index method, if Yİ-ÜFE rose by 28% in this period:
+Suppose the tender took place in November 2025 and the work programme foresees TRY 10,000,000 of work for November 2026. The same payment gives two different results with the two methods:
 
-- Pn ≈ 1.28
-- F = 10,000,000 × 0.90 × (1.28 − 1) ≈ **TRY 2,520,000**
+| | General index | Weighted formula |
+|---|---:|---:|
+| Index used | Yİ-ÜFE general | CPI and Yİ-ÜFE sub-sectors |
+| Pn | 1.279969 | 1.344744 |
+| Calculation | 10,000,000 × 0.90 × 0.279969 | 10,000,000 × 0.90 × 0.344744 |
+| **Escalation** | **TRY 2,519,722.47** | **TRY 3,102,698.82** |
+| Open in the tool | [general index example](/en/tools/price-escalation/?ornek=genel) | [weighted example](/en/tools/price-escalation/?ornek=1) |
 
-So the contractor is paid roughly TRY 2.5 million of escalation on top of the progress payment. Doing the same calculation monthly and tracking it cumulatively is also necessary for the cash flow plan.
+The weighted column uses example weights: a = 0.30, b1 = 0.20, b2 = 0.20, b3 = 0.10, b4 = 0.05, b5 = 0.05, c = 0.10. The difference of TRY 582,976.35 arises because the basket formed by these weights rose faster than the general index; other weights can reverse the result. The contract, not the calculation, decides which method applies.
+
+Doing the same calculation monthly and tracking it cumulatively is also necessary for the cash flow plan.
 
 ## Negative escalation
 
@@ -77,3 +84,9 @@ Because escalation is invoiced as part of the payment, VAT is generally charged 
 ## In short
 
 The formula itself is simple; the real work is using the right coefficient, the right month and the right index row consistently every month. This post is a general guide: for the official calculation, your contract, your tender documents and the tables published by TurkStat prevail.
+
+## Sources
+
+- [Principles on price differences for works tendered under Public Procurement Law 4734 (Official Gazette 31.08.2013, no. 28751; ministry text, in Turkish)](https://webdosya.csb.gov.tr/db/yfk/icerikler//8-yap-m--sler-nde-uygulanacak-f-yat-fark-na--l-sk-n-esaslar-29.11.2013-ve-sonrasi-20190924100020.doc): formula and weights are in article 5.
+- [TurkStat data portal](https://data.tuik.gov.tr): construction PPI sub-sector and CPI tables.
+- [Public Procurement Authority](https://www.kik.gov.tr): current legislation and board decisions (in Turkish).

@@ -3,11 +3,13 @@
 // isteğe bağlı `case: { challenge, approach, result, lesson }` alanı varsa ayrı bölümler olarak gösterilir.
 import fs from 'node:fs';
 import Base from '../layouts/Base.astro';
+import Crumbs from './Crumbs.astro';
 import Contact from './Contact.astro';
 import ProjMedia from './ProjMedia.astro';
 import { cv, fmtMonth, months, slugify } from '../data/site';
 import { firmLogo, logoWidth } from '../data/logos';
-import { tt, loc, href, home, about, projRoot, type Lang } from '../i18n';
+import { ORNEK } from '../data/ornek-is';
+import { tt, loc, href, home, about, projRoot, cvPdf, type Lang } from '../i18n';
 interface Props { lang: Lang; index: number }
 const { lang, index } = Astro.props;
 const tr = lang === 'tr';
@@ -34,29 +36,43 @@ const R: Record<string, [string, string, string][]> = {
   tool_kaba: [[href('/araclar/kaba-yapi-maliyet', lang), T('Kaba yapı maliyet motoru', 'Structural frame cost engine'), T('Araç', 'Tool')]],
   tool_ff: [[href('/araclar/fiyat-farki', lang), T('Yİ-ÜFE fiyat farkı hesaplayıcı', 'Price escalation calculator'), T('Araç', 'Tool')]],
   post_asrs: [[href('/yazilar/asrs-depo-maliyetini-ne-belirler', lang), T('ASRS depo maliyetini ne belirler?', 'What drives ASRS warehouse cost?'), T('Yazı', 'Article')]],
+  post_gd: [[href('/yazilar/asrs-yatirimi-geri-donus-suresi', lang), T('ASRS yatırımının geri dönüşü', 'ASRS payback period'), T('Yazı', 'Article')]],
+  post_kb: [[href('/yazilar/kaba-insaat-yapi-yaklasik-maliyet-farki', lang), T('Kaba inşaat ile yapı yaklaşık maliyeti', 'Structural frame vs official cost'), T('Yazı', 'Article')]],
   post_ff: [[href('/yazilar/fiyat-farki-nasil-hesaplanir', lang), T('Fiyat farkı nasıl hesaplanır?', 'How price escalation is calculated'), T('Yazı', 'Article')]],
   post_hk: [[href('/yazilar/hakedis-hazirlarken-yapilan-7-hata', lang), T('Hakediş hazırlarken yapılan 7 hata', '7 mistakes in progress payments'), T('Yazı', 'Article')]],
   post_nz: [[href('/yazilar/yeni-zelanda-ve-turkiye-santiye-kulturu', lang), T('Yeni Zelanda ve Türkiye şantiye kültürü', 'NZ vs Türkiye site culture'), T('Yazı', 'Article')]],
 };
 const keys: string[] = [];
-if (e.scene === 'racks') keys.push('tool_asrs', 'post_asrs');
+if (e.scene === 'racks') keys.push('tool_asrs', 'post_asrs', 'post_gd');
 if (e.country === 'NZ') keys.push('post_nz');
 if (e.domains.includes('tender')) keys.push('tool_asrs', 'tool_kaba', 'tool_ff');
-if (e.domains.includes('cost')) keys.push('tool_ff', 'post_ff', 'tool_kaba');
+if (e.domains.includes('cost')) keys.push('tool_ff', 'post_kb', 'post_ff', 'tool_kaba');
 if (e.domains.includes('planning')) keys.push('post_hk');
 if (e.domains.includes('site') && !keys.length) keys.push('tool_kaba', 'post_hk');
 if (e.domains.includes('quality')) keys.push('post_hk');
 const related = [...new Map(keys.flatMap((k) => R[k]).map((r) => [r[0], r])).values()].slice(0, 4);
 const c = e.case || {};
+// Örnek iş: TR metin doğrudan, diğer diller EN metin + ui sözlüğünden; tablo sayıları dilin yazımına çevrilir
+const o = ORNEK[s];
+const ox = (a: string, b: string) => (/\p{L}{2,}/u.test(b) ? T(a, b) : tr ? a : b);
+const num = (x: string) => (tr || lang === 'en' || lang === 'ar' ? x : x.replace(/([€$])(\d[\d,.]*\d)/g, '$2\u00a0$1').replace(/\d[\d,.]*\d/g, (n) => n.replace(/[.,]/g, (m) => (m === '.' ? ',' : lang === 'de' || lang === 'es' ? '.' : '\u00a0'))));
+const ex = o && {
+  h: T(o.tr.h, o.en.h), p: T(o.tr.p, o.en.p), s: T(o.tr.s, o.en.s),
+  th: o.en.th.map((b, i) => T(o.tr.th[i], b)),
+  rows: o.en.tr.map((r, i) => r.map((b, j) => num(ox(o.tr.tr[i][j], b)).replace(/(\d) (?=[€$]|m²|м²|م²)/g, '$1\u00a0'))),
+  links: o.en.l.map(([b, u], i) => [T(o.tr.l[i][0], b), u.endsWith('.xlsx') ? B + u : href(u, lang)]),
+};
 const title = `${e.project || e.org}`;
 // Arama sonucunda ~65 karakterden sonrası kesilir: uzun proje adlarında " — " sonrası açıklama başlıktan düşer
 const head = title.split(' — ')[0];
-const pageTitle = [`${title} · ${e.org}`, `${head} · ${e.org}`, title].find((x) => x.length <= 65) || head;
+// Başlık proje adını korur, görev sayfanın dilinde yazılır (diller arasında aynı başlık oluşmaz)
+const pageTitle = [`${head}: ${e.role} · ${e.org}`, `${head}: ${e.role}`, `${e.org}: ${e.role}`].find((x) => x.length <= 68) || `${e.org}: ${e.role}`;
 ---
 <Base title={pageTitle} description={e.text} lang={lang} darkTop>
   <section class="bp bp-grid cs-stage" data-nav-dark style="margin-top:-69px;padding-top:69px">
     <ProjMedia slug={s} lang={lang} hero eager />
     <header class="phead wrap cs-head">
+      <Crumbs lang={lang} items={[[T('Hakkımda', 'About'), about(lang)], [T('Projeler', 'Projects'), `${about(lang)}#${tr ? 'projeler' : 'projects'}`], [e.org]]} />
       <p class="kicker">{L.kicker} · {String(index + 1).padStart(2, '0')}/{String(list.length).padStart(2, '0')}</p>
       <h1 class="cs-h1">{title}</h1>
       <div class="cs-meta">
@@ -84,6 +100,7 @@ const pageTitle = [`${title} · ${e.org}`, `${head} · ${e.org}`, title].find((x
         <h2 class="sub">{L.areas}</h2>
         <ul class="chips">{chips.map((g: string) => <li>{g}</li>)}</ul>
         <p class="cs-coord num">{e.coord === 'TR' ? country('TR') : e.coord} · {country(e.country)}</p>
+        <p><a class="link" href={B + cvPdf(lang)} hreflang={lang}>{T('CV (PDF)', 'CV (PDF)')}</a></p>
       </aside>
       <div class="cs-main">
         <h2>{L.ctx}</h2>
@@ -94,6 +111,17 @@ const pageTitle = [`${title} · ${e.org}`, `${head} · ${e.org}`, title].find((x
         <ol class="cs-steps">{e.details.map((d: string, i: number) => <li class="rv" style={`--rd:${i * 0.05}s`}><span class="num">{String(i + 1).padStart(2, '0')}</span><p>{d}</p></li>)}</ol>
         {c.result && <><h2>{L.rs}</h2><p>{c.result}</p></>}
         {c.lesson && <><h2>{L.ls}</h2><p>{c.lesson}</p></>}
+        {ex && (
+          <div class="cs-ex">
+            <p class="kicker">{T('Örnek iş', 'Worked example')}</p>
+            <h2>{ex.h}</h2>
+            <p>{ex.p}</p>
+            <div class="cs-tw" tabindex="0" role="region" aria-label={ex.h}><table><thead><tr>{ex.th.map((h) => <th scope="col">{h}</th>)}</tr></thead><tbody>{ex.rows.map((r) => <tr>{r.map((x, j) => (j ? <td data-l={ex.th[j]}>{x}</td> : <th scope="row">{x}</th>))}</tr>)}</tbody></table></div>
+            <p>{ex.s}</p>
+            <ul>{ex.links.map(([n, u]) => <li><a class="link" href={u} {...(u.endsWith('.xlsx') ? { download: true } : {})}>{n}</a></li>)}</ul>
+            <p class="fine">{T('Rakamlar yöntemi göstermek için seçildi; proje kaydı değildir.', 'The figures were chosen to show the method; they are not project records.')}</p>
+          </div>
+        )}
         {ref && (
           <div class="cs-ref">
             <p class="kicker">{L.refT}</p>

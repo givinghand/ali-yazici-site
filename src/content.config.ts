@@ -35,6 +35,11 @@ const yayinlar = defineCollection({
     keywords: z.array(z.string()).default([]),   // makale başındaki "Anahtar kelimeler"
     wip: z.boolean().default(false),              // true: "Çalışma aşamasında" damgası ve uyarı kutusu
     version: z.string().optional(),               // çalışma metni sürümü, ör. "0.3"
+    updated: z.coerce.date().optional(),
+    finding: z.string().optional(),               // listede ve sayfada tek cümlelik bulgu
+    scope: z.string().optional(),                 // kapsam ve hariçler
+    next: z.string().optional(),                  // sonraki sürümü tetikleyen koşul
+    changelog: z.array(z.string()).default([]),   // sürüm notları, en yeni üstte
     series: z.string().optional(),                // rapor numarası, ör. "AKY-TR-2026-01"
     draft: z.boolean().default(false),
   }),

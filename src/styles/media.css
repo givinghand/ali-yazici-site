@@ -1,0 +1,68 @@
+/* ==========================================================================
+   Proje görselleri (ProjMedia.astro + scripts/media.ts)
+   Pafta mavisi ton + ızgara → üzerine gelince / ortaya gelince renklenir.
+   Açılış: soldan sağa perde, ardından tek seferlik tarama çizgisi.
+   ========================================================================== */
+.pm { --py: 0; margin: 0 0 22px; position: relative }
+.pm-frame { position: relative; overflow: hidden; border-radius: 18px; aspect-ratio: 16 / 9; background: var(--bp); isolation: isolate;
+  box-shadow: 0 30px 60px -38px rgba(0, 0, 0, .6); clip-path: inset(0 0 0 0 round 18px); transition: clip-path 1.25s var(--ease), box-shadow .6s, transform .6s var(--ease) }
+.js .pm:not(.in) .pm-frame { clip-path: inset(0 100% 0 0 round 18px) }
+.pm-frame img { position: absolute; inset: -9% 0; width: 100%; height: 118%; object-fit: cover; object-position: var(--pos);
+  transform: translate3d(0, calc(var(--py) * 6%), 0) scale(1.06); filter: grayscale(.85) contrast(1.08) brightness(.92);
+  transition: filter .9s var(--ease), transform 1.4s var(--ease); will-change: transform; animation: pm-kb 26s ease-in-out infinite alternate }
+@keyframes pm-kb { to { scale: 1.07 } }
+.pm-tint { position: absolute; inset: 0; background: linear-gradient(160deg, color-mix(in srgb, var(--bp) 55%, transparent), color-mix(in srgb, var(--acc) 38%, transparent));
+  mix-blend-mode: multiply; transition: opacity .9s var(--ease) }
+.pm-grid { position: absolute; inset: 0; pointer-events: none; opacity: .55; transition: opacity .9s var(--ease);
+  background-image: linear-gradient(rgba(180, 210, 240, .16) 1px, transparent 1px), linear-gradient(90deg, rgba(180, 210, 240, .16) 1px, transparent 1px); background-size: 32px 32px }
+.pm-scan { position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--acc), #9ff 50%, var(--acc), transparent);
+  box-shadow: 0 0 18px var(--acc); opacity: 0; pointer-events: none }
+.pm.in .pm-scan { animation: pm-scan 1.8s var(--ease) 1s both }
+@keyframes pm-scan { 0% { opacity: 0; transform: translateY(0) } 10% { opacity: 1 } 90% { opacity: 1 } 100% { opacity: 0; transform: translateY(var(--sh, 420px)) } }
+/* Köşe işaretleri: pafta kesim izleri */
+.pm-ticks i { position: absolute; width: 18px; height: 18px; border: 0 solid rgba(220, 235, 250, .85); transition: inset .7s var(--ease), opacity .7s }
+.pm-ticks i:nth-child(1) { top: 12px; left: 12px; border-width: 2px 0 0 2px }
+.pm-ticks i:nth-child(2) { top: 12px; right: 12px; border-width: 2px 2px 0 0 }
+.pm-ticks i:nth-child(3) { bottom: 12px; left: 12px; border-width: 0 0 2px 2px }
+.pm-ticks i:nth-child(4) { bottom: 12px; right: 12px; border-width: 0 2px 2px 0 }
+/* Etkin durum: masaüstünde üzerine gelince, dokunmatikte ortadayken ya da dokununca */
+.pm:hover .pm-frame img, .pm.live .pm-frame img, .pm.held .pm-frame img, .tl-card:hover .pm-frame img { filter: none; transform: translate3d(0, calc(var(--py) * 6%), 0) scale(1.12) }
+.pm:hover .pm-tint, .pm.live .pm-tint, .pm.held .pm-tint, .tl-card:hover .pm-tint { opacity: .12 }
+.pm:hover .pm-grid, .pm.live .pm-grid, .pm.held .pm-grid, .tl-card:hover .pm-grid { opacity: .12 }
+.pm:hover .pm-ticks i:nth-child(1), .pm.live .pm-ticks i:nth-child(1) { top: 20px; left: 20px }
+.pm:hover .pm-ticks i:nth-child(2), .pm.live .pm-ticks i:nth-child(2) { top: 20px; right: 20px }
+.pm:hover .pm-ticks i:nth-child(3), .pm.live .pm-ticks i:nth-child(3) { bottom: 20px; left: 20px }
+.pm:hover .pm-ticks i:nth-child(4), .pm.live .pm-ticks i:nth-child(4) { bottom: 20px; right: 20px }
+.pm:active .pm-frame { transform: scale(.985) }
+
+/* Zaman çizgisi kartının üstünde: karttan taşan tam genişlik bant */
+.tl-card > .pm { margin: calc(-1 * clamp(22px, 3vw, 38px)) calc(-1 * clamp(22px, 3vw, 38px)) 22px }
+.tl-card > .pm .pm-frame { border-radius: 24px 24px 0 0; clip-path: inset(0 0 0 0 round 24px 24px 0 0); aspect-ratio: 21 / 9; box-shadow: none }
+.js .tl-card > .pm:not(.in) .pm-frame { clip-path: inset(0 100% 0 0 round 24px 24px 0 0) }
+
+/* Proje dosyası: başlığın arkasında tam genişlik sahne */
+.pm-hero { position: absolute; inset: 0; margin: 0; z-index: 0; pointer-events: auto }
+.pm-hero .pm-frame { position: absolute; inset: 0; aspect-ratio: auto; border-radius: 0; clip-path: none; box-shadow: none }
+.js .pm-hero:not(.in) .pm-frame { clip-path: none }
+.pm-hero .pm-frame img { animation-duration: 34s; filter: grayscale(.6) contrast(1.05) brightness(.8) }
+.pm-hero .pm-tint { background: linear-gradient(180deg, color-mix(in srgb, var(--bp) 70%, transparent) 0%, color-mix(in srgb, var(--bp) 55%, transparent) 45%, var(--bp) 100%); mix-blend-mode: normal; opacity: 1 !important }
+.pm-hero .pm-grid { opacity: .5 !important }
+.pm-hero .pm-ticks { display: none }
+.pm-hero .pm-scan { --sh: 70vh }
+.pm-hero:hover .pm-frame img, .pm-hero.live .pm-frame img, .pm-hero.held .pm-frame img { filter: grayscale(.1) contrast(1.05) brightness(.85) }
+.pm-hero .pm-cap { display: none }
+.pm-hero .pm-badge { color: #bfe; border-color: rgba(180, 230, 230, .45) }
+.cs-stage { position: relative; isolation: isolate }
+.cs-stage > .phead { position: relative; z-index: 1 }
+
+@media (max-width: 700px) {
+  .tl-card > .pm .pm-frame { aspect-ratio: 16 / 10 }
+  }
+@media (prefers-reduced-motion: reduce) {
+  .pm-frame, .pm-frame img { transition: none; animation: none }
+  .js .pm:not(.in) .pm-frame, .js .tl-card > .pm:not(.in) .pm-frame { clip-path: none }
+  .pm.in .pm-scan { animation: none }
+}
+/* Başlık bilgileri künyenin üstünde kalsın */
+.cs-stage:has(.pm-hero) .cs-head { padding-bottom: calc(clamp(40px, 6vw, 72px) + 40px) }
+@media (max-width: 700px) { .cs-stage:has(.pm-hero) .cs-head { padding-bottom: 104px } }

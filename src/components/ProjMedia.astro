@@ -1,0 +1,27 @@
+---
+// Proje görseli: pafta mavisi tonlu, kaydırdıkça perdeyle açılan, paralaks ve yavaş yakınlaşmalı fotoğraf.
+// Görseller public/gorseller/projeler/<kisa-ad>-{800,1600}.webp; künye ve lisans src/data/media.json içinde (sitede gösterilmez).
+// Üzerine gelince (masaüstü) ya da ekranın ortasına gelince (dokunmatik) renkler açılır.
+import media from '../data/media.json';
+import { ui, type Lang } from '../i18n';
+interface Props { slug: string; lang: Lang; hero?: boolean; eager?: boolean }
+const { slug, lang, hero = false, eager = false } = Astro.props;
+const m = (media as Record<string, any>)[slug];
+const tr = lang === 'tr';
+const B = import.meta.env.BASE_URL.replace(/\/$/, '');
+const src = (w: number) => `${B}/gorseller/projeler/${slug}-${w}.webp`;
+const ml = (o: any) => (tr ? o.tr : lang === 'en' ? o.en : ui(lang, o.en));
+---
+{m && (
+  <figure class:list={['pm', hero && 'pm-hero']} data-pm style={`--pos:${m.pos || '50% 50%'}`}>
+    <div class="pm-frame">
+      <img src={src(1600)} srcset={`${src(800)} 800w, ${src(1600)} 1600w`} sizes={hero ? '100vw' : '(max-width: 900px) 92vw, 760px'}
+        width={m.w} height={m.h} alt={ml(m.alt)} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : 'auto'} />
+      <span class="pm-tint" aria-hidden="true"></span>
+      <span class="pm-grid" aria-hidden="true"></span>
+      <span class="pm-scan" aria-hidden="true"></span>
+      <span class="pm-ticks" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </div>
+  </figure>
+)}
+<script>import '../scripts/media.ts';</script>

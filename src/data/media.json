@@ -1,0 +1,121 @@
+{
+  "kalyon-insaat": {
+    "w": 1600,
+    "h": 1198,
+    "pos": "62% 40%",
+    "rep": false,
+    "author": "Acode37",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:IFM_G%C3%B6rsel.jpg",
+    "alt": {
+      "tr": "Alacakaranlıkta İstanbul Finans Merkezi; ortada cam cepheli Ziraat Kuleleri",
+      "en": "Istanbul Finance Center at dusk, with the glass Ziraat Towers in the centre"
+    },
+    "caption": {
+      "tr": "İstanbul Finans Merkezi, Ataşehir — Ziraat Kuleleri",
+      "en": "Istanbul Finance Center, Ataşehir — Ziraat Towers"
+    }
+  },
+  "tekfen-construction": {
+    "w": 1600,
+    "h": 1000,
+    "pos": "50% 55%",
+    "rep": false,
+    "author": "Tekfen İnşaat",
+    "license": "",
+    "source": "https://www.tekfeninsaat.com.tr/",
+    "alt": {
+      "tr": "Doha'da çok katlı otoyol kavşağının havadan görünümü",
+      "en": "Aerial view of a multi-level expressway interchange in Doha"
+    },
+    "caption": {
+      "tr": "Tekfen İnşaat, Katar otoyol projeleri — Al Khor Expressway",
+      "en": "Tekfen Construction, Qatar expressway works — Al Khor Expressway"
+    }
+  },
+  "folkart": {
+    "w": 1600,
+    "h": 763,
+    "pos": "50% 45%",
+    "rep": false,
+    "author": "Folkart",
+    "license": "",
+    "source": "https://www.folkart.com.tr/folkart-mona-mavisehir",
+    "alt": {
+      "tr": "Folkart Mona Mavişehir'in kavisli balkonlu cephesi, alacakaranlıkta giriş",
+      "en": "Folkart Mona Mavişehir's curved-balcony façade and entrance at dusk"
+    },
+    "caption": {
+      "tr": "Folkart Mona, Mavişehir — Karşıyaka, İzmir",
+      "en": "Folkart Mona, Mavişehir — Karşıyaka, İzmir"
+    }
+  },
+  "ucge-drs": {
+    "w": 1600,
+    "h": 900,
+    "pos": "50% 45%",
+    "rep": false,
+    "author": "ÜÇGE DRS",
+    "license": "",
+    "source": "https://ucgedrs.com/",
+    "alt": {
+      "tr": "Korteks otomatik deposunda yüksek raflar ve stacker crane'ler",
+      "en": "High-bay racks and stacker cranes in the Korteks automated warehouse"
+    },
+    "caption": {
+      "tr": "ÜÇGE DRS — Korteks otomatik depo (ASRS)",
+      "en": "ÜÇGE DRS — Korteks automated warehouse (ASRS)"
+    }
+  },
+  "metag-holding": {
+    "w": 1024,
+    "h": 504,
+    "pos": "50% 50%",
+    "rep": false,
+    "author": "Metag",
+    "license": "",
+    "source": "https://www.metag.com.tr/project-category/roads-and-bridges/",
+    "alt": {
+      "tr": "Romanya'da otoyol çevre yolu inşaatında silindir ve greyderler",
+      "en": "Rollers and graders on a bypass road site in Romania"
+    },
+    "caption": {
+      "tr": "Metag, Avrupa yol projeleri — M3 Slobozia Mare çevre yolu, Romanya",
+      "en": "Metag European road works — M3 Slobozia Mare bypass, Romania"
+    }
+  },
+  "dag-holding": {
+    "w": 1600,
+    "h": 900,
+    "pos": "50% 45%",
+    "rep": false,
+    "author": "Emlak Konut",
+    "license": "",
+    "source": "https://www.emlakkonut.com.tr/tr-TR/tual-adalar",
+    "alt": {
+      "tr": "Kartal'da Tual Adalar'ın konut kuleleri ve alçak blokları, havadan",
+      "en": "Aerial view of Tual Adalar's residential towers and low-rise blocks in Kartal"
+    },
+    "caption": {
+      "tr": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, İstanbul",
+      "en": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul"
+    }
+  },
+  "hfc-group": {
+    "w": 1600,
+    "h": 1066,
+    "pos": "50% 45%",
+    "rep": false,
+    "author": "HFC Group",
+    "license": "",
+    "source": "https://hfc.co.nz/residential/apartments/beach-and-cavalli-apartments/",
+    "alt": {
+      "tr": "Beach and Cavalli Apartments'ın beyaz ve siyah cepheli iki binası, havadan",
+      "en": "Aerial view of the white-and-black façades of the two Beach and Cavalli Apartments buildings"
+    },
+    "caption": {
+      "tr": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
+      "en": "Beach and Cavalli Apartments — East Coast Bays, Auckland"
+    }
+  }
+}

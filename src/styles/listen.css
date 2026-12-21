@@ -1,0 +1,78 @@
+/* ==========================================================================
+   Sesli dinleme çubuğu (components/Listen.astro, scripts/listen.ts).
+   Yazının başında durur, okurken menünün hemen altına yapışır. Okunan paragraf işaretlenir.
+   Makale teması (body.paper) siyah-beyaz ve köşesiz alır.
+   ========================================================================== */
+.listen { position: sticky; top: 78px; z-index: 40; margin-bottom: 26px; transition: top .55s var(--ease) }
+/* İçindekiler şeridi açıkken onun altına iner */
+.sub-on .listen { top: 132px }
+.listen[hidden] { display: none }
+.ls-bar { display: flex; align-items: center; gap: 14px; padding: 7px 10px 7px 7px; border: 1px solid var(--rule); border-radius: 999px;
+  background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3);
+  box-shadow: 0 14px 34px -26px rgba(0, 0, 0, .55); transition: border-color .3s, box-shadow .4s }
+.listen.on .ls-bar { border-color: color-mix(in srgb, var(--acc) 55%, var(--rule)); box-shadow: 0 18px 40px -24px rgba(0, 0, 0, .6) }
+.listen button { display: inline-grid; place-items: center; border: 0; background: none; color: inherit; cursor: pointer; font: inherit; padding: 0 }
+.listen button:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px }
+.listen button:disabled { opacity: .35; cursor: default }
+.listen svg { width: 18px; height: 18px; fill: currentColor }
+
+.ls-play { flex: none; width: 44px; height: 44px; border-radius: 50% !important; background: var(--acc) !important; color: #fff !important; position: relative; transition: transform .3s var(--ease) }
+.ls-play:hover { transform: scale(1.06) }
+.ls-play svg { width: 20px; height: 20px }
+.ls-play .i-pause, .listen.playing .ls-play .i-play { display: none }
+.listen.playing .ls-play .i-pause { display: block }
+.listen.playing .ls-play::after { content: ''; position: absolute; inset: -5px; border-radius: 50%; border: 2px solid var(--acc); opacity: 0; animation: ls-ping 1.8s var(--ease) infinite }
+@keyframes ls-ping { 0% { opacity: .55; transform: scale(.9) } 100% { opacity: 0; transform: scale(1.25) } }
+
+.ls-main { flex: 1; min-width: 0; display: grid; gap: 7px }
+.ls-t { display: flex; align-items: baseline; gap: 10px; min-width: 0; font: 500 13px/1.2 var(--mono); color: var(--ink-2) }
+.ls-lbl { font: 650 14.5px/1.2 var(--body); color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.ls-time { white-space: nowrap; font-variant-numeric: tabular-nums }
+.ls-track { display: block; height: 3px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 12%, transparent); overflow: hidden }
+.ls-track i { display: block; height: 100%; background: var(--acc); transform-origin: left; transform: scaleX(0); transition: transform .5s linear }
+
+.ls-ctl { display: flex; align-items: center; gap: 2px; flex: none }
+.ls-step, .ls-stop { width: 36px; height: 36px; border-radius: 50% !important; color: var(--ink-2) !important; transition: background .25s, color .25s }
+.ls-step svg, .ls-stop svg { width: 16px; height: 16px }
+.ls-step path:first-child { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round }
+.ls-step:not(:disabled):hover, .ls-stop:hover { background: color-mix(in srgb, var(--ink) 8%, transparent) !important; color: var(--ink) !important }
+.ls-rate { min-width: 46px; height: 32px; padding: 0 10px !important; border-radius: 999px !important; border: 1px solid var(--rule) !important; font: 600 13px/1 var(--mono) !important; color: var(--ink) !important; font-variant-numeric: tabular-nums; transition: border-color .25s }
+.ls-rate:hover { border-color: var(--acc) !important }
+.listen:not(.on) .ls-step { display: none }
+
+.listen.done .ls-bar { animation: ls-done .9s var(--ease) }
+@keyframes ls-done { 40% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--acc) 35%, transparent) } }
+.ls-note { margin: 8px 18px 0; font: 400 12.5px/1.4 var(--body); color: var(--ink-2) }
+
+/* Okunan blok */
+.ls-blk { transition: background-color .35s, box-shadow .35s }
+.listen-on .ls-blk { cursor: pointer }
+.listen-on .ls-blk:hover:not(.ls-now) { background-color: color-mix(in srgb, var(--ink) 4%, transparent) }
+.ls-now { background-color: color-mix(in srgb, var(--acc) 12%, transparent) !important; box-shadow: -14px 0 0 color-mix(in srgb, var(--acc) 12%, transparent), 14px 0 0 color-mix(in srgb, var(--acc) 12%, transparent), inset 3px 0 0 var(--acc); border-radius: 4px; scroll-margin-top: 160px }
+
+@media (max-width: 700px) {
+  .listen { top: 74px; margin-bottom: 20px }
+  .sub-on .listen { top: 128px }
+  .ls-bar { gap: 10px; padding: 6px 8px 6px 6px }
+  .ls-play { width: 40px; height: 40px }
+  .ls-step { width: 32px; height: 32px }
+  .ls-lbl { font-size: 13.5px }
+  .listen.on .ls-time { display: none }
+}
+@media (prefers-reduced-motion: reduce) { .listen.playing .ls-play::after { animation: none } }
+
+/* Makale teması */
+body.paper .ls-bar { border-radius: 0; border-color: var(--ink); background: color-mix(in srgb, var(--paper) 94%, transparent); box-shadow: none }
+body.paper .ls-play { background: var(--ink) !important; color: var(--paper) !important }
+body.paper .listen.playing .ls-play::after { border-color: var(--ink) }
+body.paper .ls-lbl { font-family: var(--serif) ; font-size: 16px; font-weight: 700 }
+body.paper .ls-t, body.paper .ls-rate { font-family: var(--serif) !important }
+body.paper .ls-rate { border-radius: 0 !important; border-color: var(--ink) !important }
+body.paper .ls-track i { background: var(--ink) }
+body.paper .ls-now { background-color: color-mix(in srgb, var(--ink) 8%, transparent) !important; box-shadow: -10px 0 0 color-mix(in srgb, var(--ink) 8%, transparent), 10px 0 0 color-mix(in srgb, var(--ink) 8%, transparent), inset 3px 0 0 var(--ink); border-radius: 0 }
+
+/* Sayfa başlığında (pafta üstünde) "Sesli dinle" */
+.ls-go { display: inline-flex; align-items: center; gap: 7px; margin: -4px 0; padding: 4px 12px 4px 8px; border: 1px solid color-mix(in srgb, currentColor 35%, transparent); border-radius: 999px; background: none; color: inherit; font: inherit; cursor: pointer; transition: border-color .25s, background .25s }
+.ls-go[hidden] { display: none }
+.ls-go svg { width: 14px; height: 14px; fill: var(--acc-bp, var(--acc)) }
+.ls-go:hover { border-color: var(--acc-bp, var(--acc)); background: color-mix(in srgb, var(--acc-bp, var(--acc)) 14%, transparent) }

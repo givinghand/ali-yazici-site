@@ -1,0 +1,150 @@
+/* ==========================================================================
+   Akademik makale teması (body.paper): yayın listesi ve makale sayfaları
+   Sitenin pafta temasından bilinçli olarak ayrılır: Times New Roman, yalnızca
+   siyah ve beyaz, dergi künyesi, numaralı bölümler, üç çizgili tablolar.
+   ========================================================================== */
+body.paper {
+  --paper: light-dark(#ffffff, #0d0d0d);
+  --nav-bg: light-dark(#ffffff, #0d0d0d);
+  --paper-2: light-dark(#f2f2f2, #1a1a1a);
+  --ink: light-dark(#000000, #f2f2f2);
+  --ink-2: light-dark(#3a3a3a, #bdbdbd);
+  --rule: light-dark(#000000, #f2f2f2);
+  --acc: var(--ink); --acc-ink: var(--ink); --acc-bp: var(--ink); --num: var(--ink); --hov: var(--ink-2);
+  --mark: light-dark(#e6e6e6, #333);
+  --serif: 'Times New Roman', Times, 'Liberation Serif', 'Nimbus Roman', 'TeX Gyre Termes', serif;
+  --display: var(--serif); --body: var(--serif); --mono: var(--serif);
+  font: 19px/1.6 var(--serif);
+  -webkit-font-smoothing: auto;
+}
+body.paper ::selection { background: var(--ink); color: var(--paper) }
+body.paper h1, body.paper h2, body.paper h3, body.paper h4 { font-family: var(--serif); font-stretch: normal; letter-spacing: 0; font-weight: 700 }
+
+/* Üst menü ve alt bilgi: siyah-beyaz */
+body.paper .nav { background: var(--paper); color: var(--ink); border-bottom: 1px solid var(--ink); backdrop-filter: none; -webkit-backdrop-filter: none }
+body.paper .nav ul:not(.lsm) a { font: 400 17px var(--serif); border-radius: 0 }
+body.paper .nav ul:not(.lsm) a small { font-family: var(--serif) }
+body.paper .brand { font: 700 18px/1 var(--serif) }
+body.paper .brand b { background: var(--ink); color: var(--paper); border-radius: 0; font-family: var(--serif) }
+body.paper .foot { background: var(--paper); color: var(--ink); border-top: 1px solid var(--ink) }
+body.paper .foot a:hover { color: var(--ink-2) }
+body.paper .totop { background: var(--ink); color: var(--paper); border-radius: 0; box-shadow: none }
+body.paper .prog, body.paper .sbar { background: var(--ink) }
+body.paper .cur-dot { background: var(--ink) }
+
+/* Kâğıt */
+.pp { padding-block: clamp(28px, 5vw, 64px) clamp(64px, 8vw, 120px) }
+.pp-sheet { max-width: 820px; margin-inline: auto; position: relative }
+.pp-mast { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-bottom: 8px; border-bottom: 3px double var(--ink); font-size: 15px; font-style: italic }
+.pp-mast a { text-decoration: none }
+.pp-mast a:hover { text-decoration: underline }
+
+/* Çalışma aşamasında uyarısı ve damga */
+.pp-wip { position: relative; margin-top: 22px; padding: 14px 18px 14px 18px; border: 1px solid var(--ink); font-size: 16px; line-height: 1.5 }
+.pp-wip b { font-variant: small-caps; letter-spacing: .04em }
+.pp-stamp { position: absolute; right: 14px; top: -20px; padding: 4px 12px; border: 3px double var(--ink); background: var(--paper); font: 700 16px/1 var(--serif); letter-spacing: .22em; text-transform: uppercase; rotate: -6deg; animation: pp-stamp .7s .3s cubic-bezier(.2, .9, .3, 1.3) both }
+@keyframes pp-stamp { from { opacity: 0; scale: 1.8; rotate: -14deg } to { opacity: 1; scale: 1; rotate: -6deg } }
+
+/* Başlık bloğu */
+.pp-head { text-align: center; padding: clamp(28px, 5vw, 56px) 0 28px }
+.pp-type { font-variant: small-caps; letter-spacing: .14em; font-size: 15px; margin-bottom: 18px }
+.pp-head h1 { font-size: clamp(28px, 3.6vw, 40px); line-height: 1.22; font-weight: 700; text-wrap: balance }
+.pp-auth { margin-top: 26px; font-size: 20px }
+.pp-auth span + span::before { content: ', ' }
+.pp-aff, .pp-dates { margin-top: 6px; font-size: 15px; font-style: italic; color: var(--ink-2) }
+.pp-aff a, .pp-dates a, .pp-back a, .pp-body a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; background: none !important }
+.pp-lede { max-width: 60ch; margin: 18px auto 0; font-size: 18px; color: var(--ink-2) }
+.pp-head > * { animation: pp-in .8s var(--ease) both }
+.pp-head > :nth-child(2) { animation-delay: .08s } .pp-head > :nth-child(3) { animation-delay: .16s } .pp-head > :nth-child(n+4) { animation-delay: .24s }
+@keyframes pp-in { from { opacity: 0; transform: translateY(14px) } }
+
+/* Özet */
+.pp-abs { margin: 0 clamp(0px, 4vw, 48px); padding: 18px 0 20px; border-block: 1px solid var(--ink); font-size: 17px; line-height: 1.55; text-align: justify; hyphens: auto }
+.pp-abs h2 { font-size: 17px; text-align: center; font-variant: small-caps; letter-spacing: .12em; margin-bottom: 10px }
+.pp-kw { margin-top: 10px; text-align: left }
+.pp-kw b { font-style: italic; font-weight: 700 }
+
+/* Gövde: numaralı bölümler */
+.pp-body { margin-top: 36px; font-size: 19px; line-height: 1.62; text-align: justify; hyphens: auto; counter-reset: h2 }
+.pp-body > * + * { margin-top: .85em }
+.pp-body h2 { font-size: 22px; margin-top: 2em; counter-increment: h2; counter-reset: h3; text-align: left; hyphens: manual }
+.pp-body h2 { padding-top: 0 }
+.pp-body h2::after { content: none }
+.pp-body h2::before { content: none }
+.pp-body h2:not(:last-of-type)::before { content: counter(h2) '.\00a0\00a0'; display: inline; font: inherit; letter-spacing: 0; color: inherit; margin: 0 }
+.pp-body h3 { font-size: 19px; font-style: italic; font-weight: 700; margin-top: 1.5em; counter-increment: h3; text-align: left }
+.pp-body h3::before { content: counter(h2) '.' counter(h3) '\00a0\00a0'; font-style: normal }
+.pp-body strong { font-weight: 700 }
+.pp-body ol, .pp-body ul { padding-left: 1.4em }
+.pp-body ul { list-style: disc } .pp-body ul > li::before { content: none }
+.pp-body ol > li::marker { color: var(--ink); font: inherit }
+.pp-body li:hover { transform: none }
+.pp-body strong { background: none !important }
+.pp-body li + li { margin-top: .3em }
+.pp-body code { font-family: var(--serif); font-size: 1em }
+/* Kaynakça: [1] biçimi */
+.pp-body h2:last-of-type ~ ol { list-style: none; padding: 0; counter-reset: ref; font-size: 16.5px; line-height: 1.5; text-align: left }
+.pp-body h2:last-of-type ~ ol > li { counter-increment: ref; display: block !important; position: relative; padding-left: 2.6em }
+.pp-body h2:last-of-type ~ ol > li::before { content: '[' counter(ref) ']'; position: absolute; left: 0; top: 0 }
+
+/* Denklemler */
+.pp-body .eq { display: flex; align-items: baseline; justify-content: center; gap: 24px; position: relative; margin-block: 1.1em; font-size: 20px; text-align: center }
+.pp-body .eq .eqn { position: absolute; right: 0 }
+.pp-body .eq sub { font-size: .7em }
+
+/* Tablolar: üç çizgili (booktabs) */
+.pp-body .tbl-cap { margin-top: 1.6em; font-size: 16.5px; text-align: center; font-variant: small-caps; letter-spacing: .03em }
+.pp-body .tbl-cap + table { margin-top: .5em }
+.pp-body table { border-radius: 0; border-left: 0; border-right: 0; background: none; width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.4; text-align: left; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); font-variant-numeric: tabular-nums; display: table }
+.pp-body th, .pp-body td { font-family: var(--serif); border-bottom: 0; background: none }
+.pp-body thead th { border-bottom: 1px solid var(--ink); font-weight: 700; font-size: 16px; padding: 7px 10px }
+.pp-body td { padding: 5px 10px; vertical-align: top }
+.pp-body th[align=right], .pp-body td[align=right] { text-align: right }
+.pp-body tbody tr:has(strong) td { border-top: 1px solid var(--ink) }
+.pp-body tbody tr { transition: background .2s }
+.pp-body tbody tr:hover { background: var(--paper-2) }
+@media (max-width: 640px) { .pp-body table { display: block; overflow-x: auto } .pp-body .eq { font-size: 17px; justify-content: flex-start } }
+
+/* Atıf */
+.pp-foot { margin-top: 48px; padding-top: 16px; border-top: 3px double var(--ink) }
+.pp-foot h2 { font-size: 17px; font-variant: small-caps; letter-spacing: .12em }
+.pp-cite { margin-top: 8px; padding: 12px 16px; border: 1px solid var(--ink); font-size: 16px; overflow-wrap: anywhere }
+.pp-back { margin-top: 28px; font-size: 17px }
+
+/* Yayın listesi */
+.pp-ix { padding-bottom: 36px }
+body.paper .filters { justify-content: center; gap: 0; margin-bottom: 0; border-top: 1px solid var(--ink) }
+body.paper .filters button { border: 0; border-radius: 0; font: 400 17px var(--serif); padding: 0 16px; min-height: 42px; background: none !important; color: var(--ink) !important }
+body.paper .filters button[aria-pressed=true] { text-decoration: underline; text-underline-offset: 5px; font-weight: 700 }
+body.paper .filters .f-ink { display: none }
+.pp-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink) }
+.pp-list li { border-bottom: 1px solid var(--ink) }
+.pp-list li[hidden] { display: none }
+.pp-list a { display: grid; grid-template-columns: 3em 1fr; gap: 8px; padding: 22px 0; text-decoration: none; transition: padding .4s var(--ease), background .3s }
+.pp-list a:hover { background: var(--paper-2); padding-inline: 14px }
+.pp-list cite { font-style: italic; font-weight: 700; font-size: 20px; line-height: 1.35 }
+.pp-list a:hover cite { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px }
+.pp-a, .pp-v { font-size: 17px }
+.pp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; font-size: 14px; font-variant: small-caps; letter-spacing: .06em }
+.pp-tags span { border: 1px solid var(--ink); padding: 1px 8px }
+.pp-tags .pp-wipt { background: var(--ink); color: var(--paper) }
+.pp-x { display: block; margin-top: 8px; font-size: 16px; color: var(--ink-2); text-align: justify; hyphens: auto }
+.pp-empty { text-align: center; font-style: italic; padding: 48px 0; border-top: 1px solid var(--ink) }
+
+/* Yan içindekiler rayı da siyah-beyaz */
+body.paper .tocdock { font-family: var(--serif) }
+
+@media (prefers-reduced-motion: reduce) { .pp-stamp, .pp-head > * { animation: none } }
+@media print {
+  body.paper { font-size: 11pt; background: #fff; color: #000 }
+  .pp-stamp { animation: none }
+  .pp-list a:hover { background: none; padding-inline: 0 }
+}
+.pp-body tbody tr:hover td:first-child { box-shadow: none }
+
+/* Hazırlanan çalışmalar */
+.pp-prep { margin-top: 56px }
+.pp-prep h2 { font-size: 24px; margin: 0 0 6px; text-align: center }
+.pp-prep .pp-lede { text-align: center; margin-bottom: 20px }
+.pp-plan .pp-row { display: grid; grid-template-columns: 3em 1fr; gap: 8px; padding: 18px 0; color: var(--ink-2) }
+.pp-plan cite { font-size: 18px; font-weight: 400 }

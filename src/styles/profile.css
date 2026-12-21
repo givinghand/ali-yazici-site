@@ -1,0 +1,288 @@
+/* Profil vitrini: eğitim (yatay sabitlenen sahne), yetkinlik rozetleri, referans kartları.
+   Bileşenler: Edu.astro, Skills.astro, Refs.astro · betik: scripts/edu.ts */
+
+/* ── Eğitim ─────────────────────────────────────────────── */
+.edx { position: relative; --p: 0 }
+.edx-track { display: grid; gap: 18px }
+.edx-p { position: relative; isolation: isolate; overflow: hidden; border-radius: 28px; color: var(--ink); background:
+  radial-gradient(90% 120% at 0% 0%, color-mix(in srgb, var(--c1) 10%, transparent), transparent 60%),
+  var(--paper-2); border: 1px solid var(--rule); --d: 0; --mx: 0; --my: 0; --cx: light-dark(var(--c1), var(--c2)) }
+.edx-p::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 5px; background: linear-gradient(180deg, var(--c1), color-mix(in srgb, var(--c2) 80%, var(--c1))) }
+.edx-p::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(40% 60% at calc(25% + var(--mx) * 30%) calc(45% + var(--my) * 30%), color-mix(in srgb, var(--c1) 9%, transparent), transparent 70%) }
+.edx-wm { position: absolute; z-index: -1; right: -6%; top: 50%; width: min(52%, 520px); aspect-ratio: 1; object-fit: contain; opacity: .07; transform: translateY(-50%) rotate(calc(var(--d) * 25deg - 8deg)); filter: grayscale(1); pointer-events: none; transition: transform .25s linear }
+:root[data-theme=dark] .edx-wm { filter: grayscale(1) invert(1); opacity: .1 }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .edx-wm { filter: grayscale(1) invert(1); opacity: .1 } }
+.edx-in { position: relative; height: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(24px, 4vw, 60px); padding: clamp(28px, 4.5vw, 64px) clamp(28px, 4.5vw, 64px) clamp(28px, 4.5vw, 64px) calc(clamp(28px, 4.5vw, 64px) + 5px) }
+
+/* Madalyon: resmî amblem, çevresinde yavaş dönen künye */
+.edx-med { position: relative; width: clamp(168px, 16vw, 220px); aspect-ratio: 1; display: grid; place-items: center; transform: perspective(800px) rotateY(calc(var(--d) * -40deg + var(--mx) * 14deg)) rotateX(calc(var(--my) * -14deg)); transition: transform .5s var(--ease) }
+.edx-orbit { position: absolute; inset: 0; width: 100%; height: 100%; animation: edx-rot 40s linear infinite; overflow: visible }
+.edx-orbit text { font: 600 9.5px var(--mono); letter-spacing: .08em; fill: color-mix(in srgb, var(--c1) 55%, var(--ink-2)) }
+.edx-disc { position: relative; width: 72%; aspect-ratio: 1; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 0 0 1px var(--rule), 0 0 0 8px color-mix(in srgb, var(--c1) 7%, transparent), 0 24px 44px -24px color-mix(in srgb, var(--c1) 70%, #000); transition: transform 1.3s cubic-bezier(.2, 1.4, .3, 1), opacity .6s }
+.js .edx-p:not(.in) .edx-disc { transform: scale(.6) rotate(-120deg); opacity: 0 }
+.edx-disc img { width: 72%; height: 72%; object-fit: contain }
+@keyframes edx-rot { to { transform: rotate(360deg) } }
+
+.edx-txt { max-width: 790px; transform: translateX(calc(var(--d) * 5%)); transition: transform .25s linear }
+.edx-txt > * { transition: opacity .8s var(--ease), transform .8s var(--ease) }
+.js .edx-p:not(.in) .edx-txt > * { opacity: 0; transform: translateY(18px) }
+.edx-p.in .edx-txt > :nth-child(2) { transition-delay: .1s } .edx-p.in .edx-txt > :nth-child(3) { transition-delay: .18s } .edx-p.in .edx-txt > :nth-child(4) { transition-delay: .26s }
+.edx-when { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; font: 500 13.5px var(--mono); color: var(--ink-2); letter-spacing: .03em }
+.edx-st { font: 700 12px var(--mono); letter-spacing: .1em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-2) }
+.edx-st.live { position: relative; padding-left: 22px; border-color: color-mix(in srgb, var(--c1) 40%, transparent); color: var(--cx); background: color-mix(in srgb, var(--c1) 8%, transparent) }
+.edx-st.live::before { content: ''; position: absolute; left: 9px; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; border-radius: 50%; background: currentColor; animation: edx-blink 1.4s ease-in-out infinite }
+@keyframes edx-blink { 50% { opacity: .2 } }
+.edx-p h3 { margin: 12px 0 0; font: 800 clamp(26px, 2.8vw, 42px)/1.05 var(--display); font-stretch: 112%; letter-spacing: -.02em; text-wrap: balance }
+.edx-school { margin-top: 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; font: 600 clamp(16px, 1.4vw, 19px)/1.3 var(--body) }
+.edx-est { font: 600 12.5px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2) }
+.edx-stats { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 22px 0 0 }
+.edx-stats li { display: grid; align-content: start; gap: 2px; flex: 1 1 0; min-width: 132px; max-width: 220px; padding: 12px 16px 13px; border-radius: 14px; background: var(--paper); border: 1px solid var(--rule); border-top: 2px solid var(--cx); transition: transform .35s var(--ease), border-color .3s }
+.edx-stats li:hover { transform: translateY(-3px) }
+.edx-stats b { font: 800 26px/1.05 var(--display); font-stretch: 110%; color: var(--cx) }
+.edx-stats span { font: 500 12px/1.35 var(--body); color: var(--ink-2) }
+
+.edx-ring { position: relative; width: clamp(96px, 8vw, 118px); aspect-ratio: 1; align-self: end; margin-bottom: 4px }
+.edx-ring svg { width: 100%; height: 100%; transform: rotate(-90deg) }
+.edx-ring circle { fill: none; stroke: var(--rule); stroke-width: 6 }
+.edx-ring .fg { stroke: var(--cx); stroke-linecap: round; stroke-dasharray: var(--c); stroke-dashoffset: var(--o); transition: stroke-dashoffset 2.2s var(--ease) .4s }
+.js .edx-p:not(.in) .edx-ring .fg { stroke-dashoffset: var(--c) }
+.edx-ring > span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 800 26px/1 var(--display) }
+.edx-ring small { font-size: 13px; margin-left: 1px }
+.edx-tick { width: 42%; height: 42%; transform: none !important; fill: none; stroke: var(--cx); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 40; stroke-dashoffset: 0; transition: stroke-dashoffset .9s var(--ease) 1.6s }
+.js .edx-p:not(.in) .edx-tick { stroke-dashoffset: 40 }
+
+/* Alt bant: yıllar çizgisi */
+.edx-hud { display: none }
+
+/* Sabitlenen yatay sahne (geniş ekran) */
+.edx.pin { height: calc(var(--n) * 80vh + 30vh); width: 100vw; margin-inline: calc(50% - 50vw) }
+.edx.pin .edx-stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-rows: minmax(0, 1fr) auto; grid-template-columns: minmax(0, 1fr); align-items: center; padding: 140px 0 22px }
+.edx.pin .edx-track { display: flex; align-items: center; gap: 24px; padding-inline: var(--gut); will-change: transform; width: max-content }
+.edx.pin .edx-p { flex: 0 0 min(78vw, 1160px); min-height: min(440px, 100%); transform: scale(calc(1 - min(1, max(var(--d), calc(var(--d) * -1))) * .06)); transition: transform .25s linear, opacity .4s; opacity: calc(1 - min(1, max(var(--d), calc(var(--d) * -1))) * .45) }
+.edx.pin .edx-in { min-height: inherit }
+.edx.pin .edx-hud { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 28px; padding: 12px var(--gut) 26px; font: 600 13px var(--mono); color: var(--ink-2) }
+.edx-line { position: relative; height: 2px; background: var(--rule) }
+.edx-fill { position: absolute; inset: 0 auto 0 0; width: var(--fill, 0%); background: linear-gradient(90deg, var(--acc), var(--num)) }
+.edx-mk { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--paper); border: 2px solid var(--rule); transition: border-color .4s, background .4s, transform .4s var(--ease) }
+.edx-mk em, .edx-now em { position: absolute; left: 50%; top: 16px; transform: translateX(-50%); font-style: normal; color: var(--ink-2) }
+.edx-mk.act { border-color: var(--acc); background: var(--acc); transform: scale(1.25) }
+.edx-mk.act em { color: var(--ink) }
+.edx-now em { top: 12px; color: var(--num); font-size: 11.5px; text-transform: uppercase; letter-spacing: .08em }
+.edx-now { position: absolute; top: 50%; width: 2px; height: 16px; margin-top: -8px; background: var(--num) }
+.edx-now::after { content: ''; position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; margin: -5px; border-radius: 50%; background: var(--num); animation: edx-ping 1.8s ease-out infinite }
+@keyframes edx-ping { from { transform: scale(.6); opacity: .9 } to { transform: scale(2.8); opacity: 0 } }
+.edx-hint { color: var(--acc-ink); opacity: calc(1 - var(--p) * 3) }
+.edx-hint .ar { display: inline-block; animation: edx-nudge 1.4s ease-in-out infinite }
+@keyframes edx-nudge { 50% { transform: translateX(6px) } }
+
+@media (max-width: 899px), (max-height: 559px) {
+  .edx-p { border-radius: 22px }
+  .edx-in { grid-template-columns: 1fr; justify-items: start; gap: 20px; padding: 26px 22px 28px 27px }
+  .edx-med { width: 132px }
+  .edx-orbit text { font-size: 12px }
+  .edx-ring { position: absolute; right: 20px; top: 26px; width: 78px; margin: 0 }
+  .edx-ring > span { font-size: 20px }
+  .edx-wm { width: 80%; right: -30%; top: 30% }
+  .edx-stats li { min-width: 0; flex: 1 1 140px }
+  .edx-stats b { font-size: 22px }
+}
+@media (prefers-reduced-motion: reduce) {
+  .edx-orbit, .edx-now::after, .edx-hint .ar, .edx-st.live::before { animation: none }
+}
+
+/* ── Yetkinlikler ───────────────────────────────────────── */
+.skx { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px }
+.skx-c { --t: var(--acc); position: relative; overflow: hidden; isolation: isolate; padding: clamp(22px, 2.4vw, 32px); border-radius: 24px; border: 1px solid var(--rule); background: var(--paper-2); transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .4s, box-shadow .5s; transition-delay: var(--rd, 0s) }
+.skx-c.t-num { --t: var(--num) }
+.skx-c.wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(240px, 1fr) 2fr; align-items: center; gap: 12px 32px }
+.skx-c.wide .skx-h { margin: 0 }
+.skx-soft { grid-column: 1 / -1 }
+.skx-c::before { content: ''; position: absolute; inset: 0 0 auto; height: 3px; background: linear-gradient(90deg, var(--t), transparent 80%); transform-origin: left; transition: transform 1.2s var(--ease) calc(var(--rd, 0s) + .2s) }
+.js .skx-c.pre::before { transform: scaleX(0) }
+.skx-c::after { content: ''; position: absolute; z-index: -1; right: -20%; top: -40%; width: 60%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--t) 18%, transparent), transparent 70%); transition: transform 1.2s var(--ease) }
+.skx-c:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--t) 45%, var(--rule)); box-shadow: 0 30px 60px -40px color-mix(in srgb, var(--t) 70%, transparent) }
+.skx-c:hover::after { transform: scale(1.4) translate(-10%, 10%) }
+.skx-h { display: flex; align-items: center; gap: 16px; margin-bottom: 20px }
+.skx-ic { flex: none; width: 58px; height: 58px; border-radius: 16px; display: grid; place-items: center; background: color-mix(in srgb, var(--t) 12%, var(--paper)); border: 1px solid color-mix(in srgb, var(--t) 30%, transparent) }
+.skx-ic .ic { width: 38px; height: 38px; stroke: var(--ink); fill: none; stroke-width: 1.6 }
+.skx-ic .ic .r { stroke: var(--t) }
+.skx-h h3 { font-size: clamp(19px, 1.7vw, 23px); line-height: 1.15 }
+.skx-h p { margin-top: 4px; font: 500 12.5px var(--mono); color: var(--ink-2); letter-spacing: .02em }
+.skx-b { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0 }
+.skx-b li { display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px 7px 11px; border-radius: 10px; font: 600 13.5px/1.2 var(--body); background: var(--paper); border: 1px solid var(--rule); color: var(--ink); transition: opacity .5s var(--ease), transform .5s var(--ease), border-color .3s, background .3s, color .3s, box-shadow .3s; transition-delay: calc(var(--k) * .03s + .15s) }
+.skx-b li i { width: 7px; height: 7px; flex: none; transform: rotate(45deg); background: var(--t); transition: transform .4s var(--ease) }
+.js .skx-c.pre .skx-b li { opacity: 0; transform: translateY(12px) scale(.92) }
+.skx-b li:hover { transition-delay: 0s; transform: translateY(-2px); border-color: var(--t); color: var(--ink); background: color-mix(in srgb, var(--t) 10%, var(--paper)); box-shadow: 0 8px 18px -12px var(--t) }
+.skx-b li:hover i { transform: rotate(225deg) scale(1.2) }
+
+.skx-apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 12px; list-style: none; padding: 0; margin: 0 }
+.skx-apps li { display: grid; justify-items: center; gap: 10px; padding: 16px 8px 14px; border-radius: 16px; background: var(--paper); border: 1px solid var(--rule); text-align: center; transition: opacity .6s var(--ease), transform .6s var(--ease), border-color .3s, box-shadow .4s; transition-delay: calc(var(--k) * .04s + .2s); perspective: 500px }
+.js .skx-c.pre .skx-apps li { opacity: 0; transform: translateY(16px) }
+.skx-tile { position: relative; width: 56px; height: 56px; border-radius: 17px; display: grid; place-items: center; overflow: hidden; background: linear-gradient(160deg, color-mix(in srgb, var(--bg) 16%, var(--paper)), color-mix(in srgb, var(--bg) 8%, var(--paper))); border: 1px solid color-mix(in srgb, var(--bg) 22%, transparent); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 8px 18px -14px var(--bg); transition: transform .6s cubic-bezier(.2, 1.4, .3, 1), background .4s, box-shadow .4s }
+.skx-tile svg { width: 26px; height: 26px; fill: light-dark(var(--bg), color-mix(in srgb, var(--bg) 62%, #fff)); transition: fill .4s, transform .6s var(--ease) }
+.skx-tile i { font: 800 16px var(--display); font-style: normal; color: var(--bg) }
+.skx-apps li:hover .skx-tile { background: var(--bg); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 14px 26px -12px var(--bg) }
+.skx-apps li:hover .skx-tile svg { fill: #fff; transform: scale(1.08) }
+.js .skx-c.pre .skx-tile { transform: rotateY(90deg) }
+.skx-apps b { font: 600 12.5px/1.25 var(--body); color: var(--ink-2) }
+.skx-apps li:hover { transition-delay: 0s; transform: translateY(-4px); border-color: color-mix(in srgb, var(--bg) 60%, var(--rule)); box-shadow: 0 16px 30px -22px var(--bg) }
+.skx-apps li:hover b { color: var(--ink) }
+@media (max-width: 960px) { .skx-c.wide { grid-template-columns: 1fr } .skx-c.wide .skx-h { margin-bottom: 8px } }
+@media (max-width: 640px) {
+  .skx { grid-template-columns: 1fr }
+  .skx-b li { font-size: 13px; padding: 6px 11px 6px 10px }
+  .skx-apps { grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px }
+  .skx-apps li { padding: 12px 4px 10px }
+  .skx-tile { width: 48px; height: 48px; border-radius: 14px } .skx-tile svg { width: 22px; height: 22px }
+}
+
+/* ── Referanslar: eğitim panelleriyle aynı sade dil ─────── */
+.rfx { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px }
+.rfx-c { --cx: light-dark(var(--c1), var(--c2)); position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; min-height: 380px; padding: 26px 26px 24px 31px; border-radius: 24px; color: var(--ink); background: radial-gradient(90% 90% at 0% 0%, color-mix(in srgb, var(--c1) 8%, transparent), transparent 60%), var(--paper-2); border: 1px solid var(--rule); transition: opacity 1s var(--ease), transform .7s var(--ease), border-color .4s, box-shadow .6s; transition-delay: var(--rd, 0s) }
+.rfx-c::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 5px; background: linear-gradient(180deg, var(--c1), color-mix(in srgb, var(--c2) 80%, var(--c1))); transform-origin: top; transition: transform 1.2s var(--ease) calc(var(--rd, 0s) + .2s) }
+.js .rfx-c.pre::before { transform: scaleY(0) }
+.rfx-wm { position: absolute; z-index: -1; right: -14%; bottom: -10%; width: 70%; max-height: 60%; object-fit: contain; opacity: .06; filter: grayscale(1); transform: rotate(-8deg); transition: transform 1.6s var(--ease), opacity 1s; pointer-events: none }
+:root[data-theme=dark] .rfx-wm { filter: grayscale(1) invert(1); opacity: .09 }
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) .rfx-wm { filter: grayscale(1) invert(1); opacity: .09 } }
+.js .rfx-c.pre .rfx-wm { transform: rotate(-24deg) scale(.9); opacity: 0 }
+@media (hover: hover) {
+  .rfx-c:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--cx) 40%, var(--rule)); box-shadow: 0 30px 60px -44px color-mix(in srgb, var(--c1) 80%, transparent) }
+  .rfx-c:hover .rfx-wm { transform: rotate(-2deg) scale(1.04) }
+}
+.rfx-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 26px }
+.rfx-lg { display: grid; place-items: center; height: 60px; min-width: 60px; max-width: 70%; padding: 10px 16px; border-radius: 16px; background: #fff; box-shadow: 0 0 0 1px var(--rule), 0 0 0 6px color-mix(in srgb, var(--c1) 6%, transparent), 0 16px 30px -22px color-mix(in srgb, var(--c1) 70%, #000); transition: transform 1s cubic-bezier(.2, 1.3, .3, 1) calc(var(--rd, 0s) + .2s), opacity .6s calc(var(--rd, 0s) + .2s) }
+.js .rfx-c.pre .rfx-lg { transform: scale(.7); opacity: 0 }
+.rfx-lg img { height: 40px; width: auto; max-width: 100%; object-fit: contain }
+.rfx-lg b { font: 800 18px/1 var(--display); color: var(--c1) }
+.rfx-y { font: 600 12.5px var(--mono); letter-spacing: .06em; color: var(--ink-2); white-space: nowrap }
+.rfx-c h3 { font-size: clamp(21px, 1.8vw, 25px); line-height: 1.12; font-stretch: 106%; text-wrap: balance }
+.rfx-t { margin-top: 6px; color: var(--ink-2); font-size: 14.5px; line-height: 1.45 }
+.rfx-o { margin: 10px 0 22px; font: 700 12.5px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--cx) }
+.rfx-c > :is(h3, .rfx-t, .rfx-o, .rfx-ctx, .rfx-a) { transition: opacity .8s var(--ease), transform .8s var(--ease) }
+.js .rfx-c.pre > :is(h3, .rfx-t, .rfx-o, .rfx-ctx, .rfx-a) { opacity: 0; transform: translateY(14px) }
+.rfx-c > .rfx-t { transition-delay: calc(var(--rd, 0s) + .06s) } .rfx-c > .rfx-o { transition-delay: calc(var(--rd, 0s) + .12s) } .rfx-c > .rfx-ctx { transition-delay: calc(var(--rd, 0s) + .18s) } .rfx-c > .rfx-a { transition-delay: calc(var(--rd, 0s) + .24s) }
+.rfx-ctx { margin-top: auto; padding-top: 18px; border-top: 1px solid var(--rule); display: grid; gap: 3px }
+.rfx-ctx small { font: 600 10.5px var(--mono); color: var(--ink-2); text-transform: uppercase; letter-spacing: .12em; margin-bottom: 4px }
+.rfx-ctx span { font-size: 14.5px; font-weight: 600; line-height: 1.4 }
+.rfx-ctx .rfx-p { font-weight: 400; color: var(--ink-2) }
+.rfx-a { align-self: flex-start; margin-top: 16px; display: inline-flex; gap: 8px; align-items: center; font-size: 14px; font-weight: 700; color: var(--cx); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--cx) 35%, transparent); padding-bottom: 2px; transition: gap .3s var(--ease), border-color .3s }
+.rfx-a:hover { gap: 12px; border-color: var(--cx) }
+@media (max-width: 960px) { .rfx { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+@media (max-width: 640px) {
+  .rfx { grid-template-columns: 1fr; gap: 12px }
+  .rfx-c { min-height: 0; padding: 22px 22px 22px 27px; border-radius: 20px }
+  .rfx-top { margin-bottom: 18px }
+  .rfx-lg { height: 52px; padding: 8px 14px } .rfx-lg img { height: 34px }
+}
+
+/* Sağdan sola dillerde yatay sahne yönü korunur, panel içi metin sağdan sola akar */
+[dir=rtl] .edx { direction: ltr }
+[dir=rtl] .edx-in { direction: rtl }
+
+/* Eğitim: derece düzeyi ve öğretim dili, sıralama rozetlerinin solunda küçük etiket */
+.edx-stats li.edx-lv { flex: none; min-width: 0; max-width: none; align-self: center; display: grid; gap: 5px; padding: 10px 14px; border-radius: 12px; background: transparent; border: 1px dashed color-mix(in srgb, var(--cx) 45%, var(--rule)); border-top-width: 1px }
+.edx-stats li.edx-lv:hover { transform: none }
+.edx-lv span { font: 700 10.5px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--cx) }
+.edx-lv span + span { color: var(--ink-2); padding-top: 5px; border-top: 1px solid var(--rule) }
+@media (max-width: 899px), (max-height: 559px) { .edx-stats li.edx-lv { flex: none } }
+
+/* ── Sertifikalar: yana kaydırılan kart şeridi ──────────── */
+.csx { position: relative; --cw: 292px }
+.csx-track { display: flex; gap: 16px; list-style: none; margin: 0 calc(50% - 50vw) 0 0; padding: 8px var(--gut) 22px 0; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 0; scrollbar-width: none; overscroll-behavior-x: contain; outline: none; cursor: grab; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 120px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 120px), transparent); transition: -webkit-mask-image .4s, mask-image .4s }
+.csx-track::-webkit-scrollbar { display: none }
+.csx.end .csx-track { -webkit-mask-image: none; mask-image: none }
+.csx-track.drag { cursor: grabbing; scroll-snap-type: none; user-select: none }
+.csx-track:focus-visible { outline: 2px solid var(--acc); outline-offset: 4px; border-radius: 22px }
+.csx-c { position: relative; flex: 0 0 var(--cw); scroll-snap-align: start; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; min-height: 318px; padding: 22px 22px 20px; border-radius: 22px; background: var(--paper-2); border: 1px solid var(--rule); --cx: light-dark(var(--cc), color-mix(in srgb, var(--cc) 55%, #fff)); transition: opacity .8s var(--ease), transform .8s var(--ease), border-color .4s, box-shadow .5s; transition-delay: calc(var(--k) * .06s) }
+.csx-c::before { content: ''; position: absolute; inset: 0 0 auto; height: 3px; background: linear-gradient(90deg, var(--cc), transparent 85%) }
+.csx-c::after { content: ''; position: absolute; z-index: -1; right: -30%; top: -30%; width: 75%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--cc) 12%, transparent), transparent 70%); transition: transform 1s var(--ease) }
+.js .csx.pre .csx-c { opacity: 0; transform: translateX(48px) }
+@media (hover: hover) {
+  .csx-c:hover { transition-delay: 0s; transform: translateY(-4px); border-color: color-mix(in srgb, var(--cc) 45%, var(--rule)); box-shadow: 0 26px 50px -36px color-mix(in srgb, var(--cc) 80%, transparent) }
+  .csx-c:hover::after { transform: scale(1.35) translate(-8%, 8%) }
+  .csx-c:hover .csx-mk { transform: rotate(-6deg) scale(1.05) }
+}
+.csx-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 22px }
+.csx-mk { display: grid; place-items: center; min-width: 58px; height: 58px; padding: 0 12px; border-radius: 16px; background: linear-gradient(160deg, color-mix(in srgb, var(--cc) 92%, #fff), var(--cc)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 12px 22px -14px var(--cc); transition: transform .6s cubic-bezier(.2, 1.4, .3, 1) }
+.csx-mk b { font: 800 17px/1 var(--display); font-stretch: 110%; letter-spacing: .02em; color: #fff }
+.csx-no { font: 600 12px var(--mono); color: var(--ink-2); letter-spacing: .08em; opacity: .7 }
+.csx-tag { align-self: flex-start; font: 700 12px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: light-dark(color-mix(in srgb, var(--cc) 70%, #000), var(--cx)); margin-bottom: 8px }
+.csx-c h3 { font-size: 21px; line-height: 1.15; font-stretch: 105%; text-wrap: balance }
+.csx-c p { margin-top: 6px; color: var(--ink-2); font-size: 14px; line-height: 1.45 }
+.csx-foot { margin-top: auto; padding-top: 18px; border-top: 1px solid var(--rule); min-height: 82px; display: flex; align-items: flex-end }
+.csx-sc { display: flex; align-items: center; gap: 12px }
+.csx-sc svg { width: 58px; height: 58px; transform: rotate(-90deg); flex: none }
+.csx-sc circle { fill: none; stroke: var(--rule); stroke-width: 6 }
+.csx-sc .arc { stroke: var(--cx); stroke-linecap: round; stroke-dasharray: calc(var(--p) * var(--s, 0) * 100) 100; transition: stroke-dasharray 1.6s .3s var(--ease) }
+.csx-sc b { font: 800 32px/1 var(--display); font-stretch: 115%; color: var(--cx) }
+.csx-sc small { font: 600 14px var(--display); color: var(--ink-2) }
+.csx-ok { display: inline-flex; align-items: center; gap: 8px; font: 600 12.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2) }
+.csx-ok svg { width: 22px; height: 22px; fill: none; stroke: var(--cx); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
+.csx-c.wip { background: repeating-linear-gradient(135deg, transparent 0 14px, color-mix(in srgb, var(--cc) 4%, transparent) 14px 15px), var(--paper-2) }
+.csx-ui { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 16px; margin-top: 4px }
+.csx-n { font: 600 13px var(--mono); color: var(--ink-2); letter-spacing: .06em; min-width: 64px }
+.csx-n b { color: var(--ink); font-weight: 700 }
+.csx-bar { position: relative; height: 2px; background: var(--rule); overflow: hidden; border-radius: 2px }
+.csx-bar i { position: absolute; inset: 0 auto 0 0; width: var(--w, 20%); transform: translateX(var(--x, 0%)); background: linear-gradient(90deg, var(--acc), var(--num)); transition: transform .15s linear }
+.csx-btn { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); cursor: pointer; transition: background .3s, border-color .3s, color .3s, opacity .3s, transform .3s var(--ease) }
+.csx-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+.csx-btn:disabled { opacity: .35; cursor: default }
+@media (hover: hover) { .csx-btn:not(:disabled):hover { background: var(--ink); color: var(--paper); border-color: var(--ink) } }
+.csx-btn:not(:disabled):active { transform: scale(.94) }
+/* Geniş ekran: bölüm sabitlenir, dikey kaydırma kartları yana taşır (edu.ts certs) */
+.csx-sec.pin .csx-stick { position: sticky }
+.csx-sec.pin .csx-track { scroll-snap-type: none; overflow-x: hidden; cursor: default; margin-inline: calc(50% - 50vw); padding-inline: calc(50vw - 50%);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 80px, #000 calc(100% - 80px), transparent); mask-image: linear-gradient(90deg, transparent, #000 80px, #000 calc(100% - 80px), transparent) }
+@media (max-width: 760px) {
+  .csx { --cw: 76% }
+  .csx-track { margin-inline: calc(-1 * var(--gut)); padding-inline: var(--gut); scroll-padding-inline: var(--gut); cursor: auto; -webkit-mask-image: none; mask-image: none }
+  .csx-c { min-height: 300px; transform: scale(.96); opacity: .75 }
+  .csx-c.on { transform: none; opacity: 1 }
+  .csx-btn { display: none }
+  .csx-ui { grid-template-columns: auto minmax(0, 1fr) }
+}
+@media (prefers-reduced-motion: reduce) { .csx-c, .csx-bar i { transition: none } }
+[dir=rtl] .csx-track { margin: 0 0 0 calc(50% - 50vw); padding: 8px 0 22px var(--gut); -webkit-mask-image: linear-gradient(270deg, #000 calc(100% - 120px), transparent); mask-image: linear-gradient(270deg, #000 calc(100% - 120px), transparent) }
+[dir=rtl] .csx-btn svg { transform: scaleX(-1) }
+@media (max-width: 760px) { [dir=rtl] .csx-track { margin-inline: calc(-1 * var(--gut)); padding-inline: var(--gut); -webkit-mask-image: none; mask-image: none } }
+
+/* ── Diller ─────────────────────────────────────────────── */
+.lgx { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px }
+.lgx-c { grid-column: span 2; position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; gap: 4px; min-height: 212px; padding: 24px 24px 22px; border-radius: 24px; background: var(--paper-2); border: 1px solid var(--rule); transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .4s, box-shadow .5s; transition-delay: var(--rd, 0s) }
+.lgx-c.big { grid-column: span 3; min-height: 236px; background: radial-gradient(90% 120% at 100% 100%, color-mix(in srgb, var(--acc) 9%, transparent), transparent 60%), var(--paper-2) }
+.lgx-c::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 4px; background: linear-gradient(180deg, var(--acc), var(--num)); transform-origin: top; transition: transform 1.1s var(--ease) calc(var(--rd, 0s) + .15s) }
+.js .lgx-c.pre::before { transform: scaleY(0) }
+@media (hover: hover) { .lgx-c:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--acc) 40%, var(--rule)); box-shadow: 0 28px 54px -40px color-mix(in srgb, var(--acc) 80%, transparent) } .lgx-c:hover .lgx-wm { transform: translateX(-10px) } }
+.lgx-wm { position: absolute; z-index: -1; right: -6px; bottom: -14px; font: 800 clamp(64px, 7vw, 104px)/1 var(--display); font-stretch: 112%; letter-spacing: -.03em; white-space: nowrap; color: color-mix(in srgb, var(--ink) 5%, transparent); transition: transform 1.4s var(--ease), opacity 1s var(--ease); pointer-events: none; user-select: none }
+.lgx-c:not(.big) .lgx-wm { font-size: clamp(52px, 5vw, 76px) }
+.lgx-wm:lang(ar) { font-family: 'Plex Arabic', var(--display); right: auto; left: 12px }
+.js .lgx-c.pre .lgx-wm { transform: translateX(40px); opacity: 0 }
+.lgx-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px }
+.lgx-code { font: 800 13px/1 var(--mono); letter-spacing: .1em; padding: 7px 9px; border-radius: 8px; color: var(--paper); background: var(--ink) }
+.lgx-lv { font: 700 12px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--acc-ink); text-align: end }
+.lgx-c h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.1; font-stretch: 108% }
+.lgx-nat { font: 500 13px var(--mono); color: var(--ink-2); letter-spacing: .02em }
+.lgx-nat:lang(ar) { font-family: 'Plex Arabic', var(--body); font-size: 15px }
+.lgx-m { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; margin-top: auto; padding-top: 22px; max-width: 320px }
+.lgx-m i { height: 6px; border-radius: 3px; background: var(--rule); position: relative; overflow: hidden }
+.lgx-m i.f::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(90deg, var(--acc), color-mix(in srgb, var(--acc) 40%, var(--num))); transform-origin: left; transition: transform .45s var(--ease) calc(var(--rd, 0s) + .3s + var(--k) * .07s) }
+.js .lgx-c.pre .lgx-m i.f::after { transform: scaleX(0) }
+[dir=rtl] .lgx-m i.f::after { transform-origin: right }
+.lgx-proof { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 16px 0 0 }
+.lgx-proof li { display: inline-flex; align-items: baseline; gap: 2px; padding: 7px 12px; border-radius: 10px; background: var(--paper); border: 1px solid var(--rule) }
+.lgx-proof b { font: 800 18px/1 var(--display); color: var(--num) }
+.lgx-proof small { font: 600 12px var(--display); color: var(--ink-2) }
+.lgx-proof span { margin-inline-start: 8px; font: 600 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2) }
+@media (max-width: 900px) { .lgx { grid-template-columns: repeat(2, minmax(0, 1fr)) } .lgx-c, .lgx-c.big { grid-column: span 1 } .lgx-c.big { grid-column: 1 / -1 } }
+@media (max-width: 560px) {
+  .lgx { grid-template-columns: 1fr; gap: 10px }
+  .lgx-c, .lgx-c.big { grid-column: auto; min-height: 0; padding: 18px 20px 18px 22px; border-radius: 18px }
+  .lgx-top { margin-bottom: 8px }
+  .lgx-m { padding-top: 14px }
+  .lgx-wm, .lgx-c:not(.big) .lgx-wm { font-size: 58px; bottom: -10px }
+}
+@media (prefers-reduced-motion: reduce) { .lgx-m i.f::after, .lgx-wm, .lgx-c::before { transition: none } }
+[dir=rtl] .csx-n { direction: ltr; unicode-bidi: isolate }
+[dir=rtl] :is(.lgx-c, .rfx-c)::before { inset: 0 0 0 auto }
+[dir=rtl] .rfx-c { padding: 26px 31px 24px 26px }
+[dir=rtl] .rfx-wm { right: auto; left: -14% }

@@ -1,0 +1,65 @@
+---
+// Bir girdinin etkilediği türetilen değerler (canlı) ve kalem grupları. Veri AsrsTool'da etkiHaritasi()'ndan gelir.
+import { GRUPLAR, ETKI_TURETILEN } from '../lib/asrs-motor.js';
+interface Props { en: boolean; fx: { tur: string[]; turAll: string[]; n: number; kodlar: string[]; gr: [string, number][]; gost: string[]; liste: [string, [string, string, string][]][] } }
+const { fx, en } = Astro.props;
+const T = (tr: string, e: string) => (en ? e : tr);
+const GR = Object.fromEntries(GRUPLAR.map(([k, ad, e]) => [k, en ? e : ad]));
+const TA = Object.fromEntries(ETKI_TURETILEN.map(([k, tr, e]) => [k, en ? e : tr]));
+const bos = !fx.tur.length && !fx.n && !fx.gost.length;
+// Etki türü: q miktar, c çarpan (vardiya, bölge), t tutar (birim fiyat, kur ya da yüzde kaleminin tabanı)
+const TIP: Record<string, [string, string]> = { q: [T('miktar', 'quantity'), T('Kalemin miktarı değişir', 'The item quantity changes')], c: [T('çarpan', 'factor'), T('Tutar çarpanı değişir (vardiya, bölge)', 'The amount factor changes (shift, region)')], t: [T('tutar', 'amount'), T('Miktar aynı; birim fiyat, kur ya da yüzde tabanı üzerinden tutar değişir', 'Same quantity; the amount changes through unit price, FX or a percentage base')] };
+const tip = (t: string) => t.split('').map((c) => TIP[c]?.[0]).join(' + ');
+const tipT = (t: string) => t.split('').map((c) => TIP[c]?.[1]).join('; ');
+---
+{bos ? <small class="fx fx-none">{T('↳ bilgi amaçlı, hesaba girmez', '↳ for reference, not used in the calculation')}</small> : (
+  <small class="fx">
+    <span class="fx-a" aria-hidden="true">↳</span>
+    {fx.tur.map((k) => <span class="fx-v" data-fx={k}>{TA[k]}</span>)}
+    {fx.gost.map((g) => <span class="fx-g">{g}</span>)}
+    {fx.n ? (
+      <details class="fx-d">
+        <summary>{fx.n} {T('kalem', fx.n === 1 ? 'item' : 'items')}</summary>
+        <span class="fx-l">
+          {fx.turAll.length > fx.tur.length ? <span class="fx-x">{fx.turAll.slice(fx.tur.length).map((k) => TA[k]).join(' · ')}</span> : null}
+          <span class="fx-lg">{Object.keys(TIP).map((k) => <span class={`fx-t t-${k}`} title={TIP[k][1]}>{TIP[k][0]}</span>)}</span>
+          {fx.liste.map(([g, rows]) => (
+            <span class="fx-gr">
+              <a class="fx-gh" href={`#s-g-${g}`}><code>{g}</code> {GR[g]} <b>{rows.length}</b></a>
+              {rows.map(([k, ad, t]) => <a class="fx-k" href={`#k-${k}`} title={`${k} · ${tipT(t)}`}><code>{k}</code> {ad} <span class={`fx-t t-${t[0]}`}>{tip(t)}</span></a>)}
+            </span>
+          ))}
+        </span>
+      </details>
+    ) : null}
+  </small>
+)}
+
+<style>
+  .fx { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 6px; margin-top: 3px; font: 500 11.5px/1.35 var(--mono); color: var(--ink-2) }
+  .fx-a { color: var(--acc); font-weight: 700 }
+  .fx-v, .fx-g { padding: 0 6px; border: 1px solid var(--rule); border-radius: 999px; white-space: nowrap }
+  .fx-v:global(.on) { border-color: color-mix(in srgb, var(--acc) 55%, var(--rule)); color: var(--ink) }
+  .fx-g { border-style: dashed }
+  .fx-d { display: inline }
+  .fx-d > summary { display: inline; cursor: pointer; list-style: none; text-decoration: underline dotted; text-underline-offset: 3px }
+  .fx-d > summary::-webkit-details-marker { display: none }
+  .fx-d > summary::after { content: ' ▾' }
+  .fx-d[open] > summary::after { content: ' ▴' }
+  .fx-l { display: flex; flex-wrap: wrap; gap: 3px 10px; margin-top: 4px; width: 100% }
+  .fx-d[open] { flex-basis: 100% }
+  .fx-l a { color: inherit; text-decoration: none; white-space: nowrap }
+  .fx-l a:hover { color: var(--acc-ink) }
+  .fx-l b { color: var(--acc-ink) }
+  .fx-x { flex-basis: 100% }
+  .fx-none { opacity: .7 }
+  .fx-lg { display: flex; gap: 6px; flex-basis: 100%; opacity: .85 }
+  .fx-gr { display: flex; flex-wrap: wrap; gap: 2px 12px; flex-basis: 100%; padding: 5px 0 4px; border-top: 1px dashed var(--rule) }
+  .fx-gh { flex-basis: 100%; font-weight: 700; color: var(--ink) !important }
+  .fx-k { font-weight: 400 }
+  .fx-k code { color: var(--acc-ink) }
+  .fx-t { display: inline-block; padding: 0 5px; border-radius: 3px; font-size: 10.5px; line-height: 1.5; border: 1px solid var(--rule) }
+  .fx-t.t-q { background: color-mix(in srgb, var(--acc) 14%, transparent); border-color: color-mix(in srgb, var(--acc) 40%, var(--rule)) }
+  .fx-t.t-c { background: color-mix(in srgb, #c77d1a 16%, transparent); border-color: color-mix(in srgb, #c77d1a 45%, var(--rule)) }
+  .fx-t.t-t { border-style: dashed }
+</style>

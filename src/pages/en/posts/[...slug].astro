@@ -1,0 +1,15 @@
+---
+import PostPage from '../../../components/PostPage.astro';
+import Redirect from '../../../components/Redirect.astro';
+import { getCollection } from 'astro:content';
+import { enSlug } from '../../../data/enslugs';
+export async function getStaticPaths() {
+  const posts = (await getCollection('yazilar', (p) => !p.data.draft && p.id.startsWith('en/'))).sort((a, b) => +b.data.date - +a.data.date);
+  const pages = posts.map((post, i) => ({ params: { slug: enSlug(post.id) }, props: { post, next: posts[i + 1] || null, prev: posts[i - 1] || null, to: '' } }));
+  // Eski, Türkçe adlı İngilizce adresler yeni İngilizce adrese yönlenir (site haritasına girmez: noindex)
+  const old = posts.filter((p) => enSlug(p.id) !== p.id.slice(3)).map((p) => ({ params: { slug: p.id.slice(3) }, props: { post: null, next: null, prev: null, to: `/en/posts/${enSlug(p.id)}/` } }));
+  return [...pages, ...old];
+}
+const { post, next, prev, to } = Astro.props;
+---
+{to ? <Redirect to={to} /> : <PostPage lang="en" post={post} next={next} prev={prev} />}

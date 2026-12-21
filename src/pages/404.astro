@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import PageStage from '../components/PageStage.astro';
+---
+<Base title="404 — Sayfa bulunamadı / Page not found" description="Aradığınız sayfa bulunamadı. The page you are looking for was not found." darkTop>
+  <PageStage variant="404" cue={false} meta={[['Pafta / Sheet', '???'], ['Durum / Status', '404'], ['Rev.', '—']]}>
+  <header class="phead wrap nf">
+    <p class="kicker">404 · Pafta bulunamadı / Sheet not found</p>
+    <h1>Bu sayfa çizilmemiş.</h1>
+    <p class="lede">Aradığınız sayfa taşınmış ya da hiç var olmamış olabilir. <span lang="en">This page has moved or never existed.</span></p>
+    <div class="nf-links">
+      <a class="btn red" href="/">Ana sayfa</a>
+      <a class="btn ghost" href="/en">Home (English)</a>
+      <a class="btn ghost" href="/araclar">Araçlar</a>
+      <a class="btn ghost" href="/yazilar">Yazılar</a>
+    </div>
+  </header>
+  </PageStage>
+</Base>

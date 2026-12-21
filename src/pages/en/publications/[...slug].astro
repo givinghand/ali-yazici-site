@@ -1,0 +1,9 @@
+---
+import PubPage from '../../../components/PubPage.astro';
+import { getCollection } from 'astro:content';
+export async function getStaticPaths() {
+  return (await getCollection('yayinlar', (p) => !p.data.draft && p.data.lang === 'en')).map((pub) => ({ params: { slug: pub.id.replace(/^en\//, '') }, props: { pub } }));
+}
+const { pub } = Astro.props;
+---
+<PubPage lang="en" pub={pub} />

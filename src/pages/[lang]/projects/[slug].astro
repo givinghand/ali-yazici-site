@@ -1,0 +1,12 @@
+---
+// Ek diller için proje dosyaları: /de/projects/<firma> vb.
+import Case from '../../../components/Case.astro';
+import { cv, slugify } from '../../../data/site';
+import { XLANGS, type XLang } from '../../../i18n';
+export function getStaticPaths() {
+  return XLANGS.flatMap((lang) => cv.en.experience.map((e: any, index: number) => ({ params: { lang, slug: slugify(e.org) }, props: { index } })));
+}
+const lang = Astro.params.lang as XLang;
+const { index } = Astro.props as { index: number };
+---
+<Case lang={lang} index={index} />

@@ -121,12 +121,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
           <label class="row"><span>{T("Bölgesel ücret endeksi", "Regional wage index")}<small class="dim"> · SGK {BOLGE_KAYNAK.yil}</small></span>
             <span class="selw"><select name="bolge:tip">{BOLGE_TIP.map(([v, a, e]) => <option value={v}>{en ? e : a}</option>)}</select></span>
           </label>
-          <label class="row"><span>{T("Birim fiyatlarınız hangi ile göre?", "Which province are your unit rates from?")}<small class="dim"> {T("Fiyatı aldığınız il; bilmiyorsanız Türkiye ortalaması kalsın.", "Where you got the rates; leave the Türkiye average if unsure.")}</small></span>
-            <span class="selw"><select name="bolge:baz"><option value="">{T("Türkiye ortalaması (100)", "Türkiye average (100)")}</option>{ilSirali.map(([ad]) => <option value={ad}>{ad}</option>)}</select></span>
-          </label>
           <small class="bfx"><span aria-hidden="true">↳</span> {T("yalnız TL ücret kalemleri:", "TRY wage items only:")} {ucretGr.map(([g, n]) => <a href={`#s-g-${g}`}><code>{g}</code> <b>{n}</b></a>)}<a href="#kab-bolge">{T("endeks tablosu", "index table")}</a></small>
           <p class="lokout" id="bolge-out">—</p>
-          <p class="lokout dim">{T("Üretim tesisi lokasyonu ve nakliye mesafesi bir sonraki sürümde eklenecek.", "Factory location and freight distance will be added in the next version.")}</p>
         </div>
       </fieldset>
 
@@ -310,7 +306,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       ))}
       <div class="kabg" id="kab-bolge">
         <h3>{T("Bölgesel ücret endeksi", "Regional wage index")}</h3>
-        <p class="hint">{T(`Kaynak: ${BOLGE_KAYNAK.ad} (resmi, il bazında). Endeks = ilin prime esas ortalama günlük kazancı ÷ Türkiye sigortalı ağırlıklı ortalaması × 100. Çarpan = proje ili endeksi ÷ fiyat bazı ili endeksi (baz seçilmezse Türkiye = 100; bu bir kabuldür). Yalnız TL ile fiyatlanan ${UCRET.size} ücret kalemine uygulanır: montaj ekipleri, montaj şefi, haritacı, SGK primi ve gelir vergisi, karot ve grout işçiliği, destek ekibi, vinç ve forklift operatörleri, saha uzmanları ve işyeri hekimi, güvenlik ve temizlik. Malzeme, ekipman, kira, nakliye, konaklama, yemek ve döviz kalemleri değişmez. Özel sektör endeksi genel ücret düzeyidir. Geçici iş yeri endeksi şantiyelere en yakın ölçüdür ama büyük tek projelerden etkilenebilir (ör. tek bir büyük santral inşaatı ilin ortalamasını yükseltir). Konaklama ve yemek gibi yerel fiyat farkları için resmi il bazında birim fiyat endeksi yoktur; TÜİK Bölgesel Satın Alma Gücü Paritesi yalnız 26 bölge düzeyindedir ve bu sürümde kullanılmaz. Arazi ve yer şekli için resmi bir maliyet endeksi bulunmadığından eklenmemiştir. Veri yılda bir güncellenir (scripts/bolge-endeks.py).`, `Source: ${BOLGE_KAYNAK.en} (official, by province). Index = the province's average daily insurable earnings ÷ the insured-weighted Türkiye average × 100. Factor = project province index ÷ price-basis province index (Türkiye = 100 when no basis is chosen; this is an assumption). It applies only to the ${UCRET.size} wage items priced in TRY: erection crews, erection manager, surveyor, social security and income tax, coring and grouting labour, support crew, crane and forklift operators, site specialists and workplace physician, security and cleaning. Materials, equipment, rental, freight, lodging, meals and foreign-currency items do not change. The private-sector index is the general wage level. The temporary-workplace index is the closest measure for building sites but can be skewed by a single large project (e.g. one large power plant site lifts the provincial average). There is no official provincial unit-price index for local prices such as lodging and meals; TurkStat's regional purchasing power parity covers only 26 regions and is not used in this version. No official cost index exists for terrain, so none is applied. The data are updated yearly (scripts/bolge-endeks.py).`)}</p>
+        <p class="hint">{T(`Kaynak: ${BOLGE_KAYNAK.ad} (resmi, il bazında). Endeks = ilin prime esas ortalama günlük kazancı ÷ Türkiye sigortalı ağırlıklı ortalaması × 100. Çarpan = proje ili endeksi ÷ 100; birim fiyatlar Türkiye ortalaması düzeyinde kabul edilir. Yalnız TL ile fiyatlanan ${UCRET.size} ücret kalemine uygulanır: montaj ekipleri, montaj şefi, haritacı, SGK primi ve gelir vergisi, karot ve grout işçiliği, destek ekibi, vinç ve forklift operatörleri, saha uzmanları ve işyeri hekimi, güvenlik ve temizlik. Malzeme, ekipman, kira, nakliye, konaklama, yemek ve döviz kalemleri değişmez. Özel sektör endeksi genel ücret düzeyidir. Geçici iş yeri endeksi şantiyelere en yakın ölçüdür ama büyük tek projelerden etkilenebilir (ör. tek bir büyük santral inşaatı ilin ortalamasını yükseltir). Konaklama ve yemek gibi yerel fiyat farkları için resmi il bazında birim fiyat endeksi yoktur; TÜİK Bölgesel Satın Alma Gücü Paritesi yalnız 26 bölge düzeyindedir ve bu sürümde kullanılmaz. Arazi ve yer şekli için resmi bir maliyet endeksi bulunmadığından eklenmemiştir. Veri yılda bir güncellenir (scripts/bolge-endeks.py).`, `Source: ${BOLGE_KAYNAK.en} (official, by province). Index = the province's average daily insurable earnings ÷ the insured-weighted Türkiye average × 100. Factor = project province index ÷ 100; unit prices are assumed to be at the Türkiye average level. It applies only to the ${UCRET.size} wage items priced in TRY: erection crews, erection manager, surveyor, social security and income tax, coring and grouting labour, support crew, crane and forklift operators, site specialists and workplace physician, security and cleaning. Materials, equipment, rental, freight, lodging, meals and foreign-currency items do not change. The private-sector index is the general wage level. The temporary-workplace index is the closest measure for building sites but can be skewed by a single large project (e.g. one large power plant site lifts the provincial average). There is no official provincial unit-price index for local prices such as lodging and meals; TurkStat's regional purchasing power parity covers only 26 regions and is not used in this version. No official cost index exists for terrain, so none is applied. The data are updated yearly (scripts/bolge-endeks.py).`)}</p>
         <p class="dim"><a href={BOLGE_KAYNAK.url} rel="noopener" target="_blank">{T("SGK İstatistik Yıllıkları", "SGK Statistical Yearbooks")}</a></p>
         <div class="bolt">
           <div class="hd"><span>{T("İl", "Province")}</span><span>{T("Özel", "Priv.")}</span><span>{T("Geçici", "Temp.")}</span></div>
@@ -726,14 +722,14 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     let market: any = null;
     let X: any = null;
     let last: any = null;
-    let lok: any = { proje: null, uretim: null };
+    let lok: any = { proje: null };
     const prevT: Record<string, number | null> = {};
 
     // ------------------------------------------------ form <-> durum
     function read() {
       const S: any = bosDurum();
       S.lok = lok;
-      S.bolge = { tip: el('bolge:tip')!.value, baz: el('bolge:baz')!.value };
+      S.bolge = { tip: el('bolge:tip')!.value, baz: '' };
       S.proje.ad = el('p:ad')!.value.trim();
       S.kutuphane = el('kutuphane')!.checked;
       for (const [k] of PROJE_SEC) S.proje[k] = el(`p:${k}`)!.value;
@@ -758,8 +754,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     function write(S: any) {
       const B = bosDurum();
       S = { ...B, ...S, proje: { ...B.proje, ...S.proje }, kur: { ...B.kur, ...S.kur }, satir: { ...B.satir, ...S.satir } };
-      lok = S.lok || { proje: null, uretim: null };
-      el('bolge:tip')!.value = S.bolge?.tip || 'ozel'; el('bolge:baz')!.value = S.bolge?.baz || '';
+      lok = S.lok || { proje: null };
+      el('bolge:tip')!.value = S.bolge?.tip || 'ozel';
       el('p:ad')!.value = S.proje.ad || '';
       el('kutuphane')!.checked = S.kutuphane !== false;
       for (const [k] of PROJE_SEC) el(`p:${k}`)!.value = S.proje[k] || '';

@@ -67,7 +67,7 @@ export const GRUPLAR = [
 // ------------------------------------------------------------------ Bölgesel ücret endeksi
 // Kaynak: SGK İstatistik Yıllığı, Tablo 1.17 (il bazında prime esas ortalama günlük kazanç). Türkiye sigortalı
 // ağırlıklı ortalaması = 100. Yalnız TL ile fiyatlanan ücret kalemlerine (UCRET) uygulanır; malzeme, ekipman,
-// kira, konaklama, yemek ve döviz kalemleri değişmez. Çarpan = proje ili endeksi ÷ fiyat bazı ili endeksi.
+// kira, konaklama, yemek ve döviz kalemleri değişmez. Çarpan = proje ili endeksi ÷ 100 (birim fiyatlar Türkiye ortalaması düzeyinde).
 export { BOLGE_KAYNAK };
 export const BOLGE_TIP = [
   ['ozel', 'Özel sektör ücret düzeyi', 'Private-sector wage level'],
@@ -127,7 +127,7 @@ export const KALEMLER = [
   { k: 'ST-07', g: 'ST', yeni: 1, ad: 'Raf aksesuarları (ayak koruyucu, palet dayama, etiket)', en: 'Rack accessories (upright guards, pallet stops, labels)', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'EUR' },
 
   // 4.2 Nakliye ve lojistik
-  { k: 'LG-01', g: 'LG', ad: 'Fabrika → şantiye nakliye', en: 'Factory → site freight', b: 'sefer', f: 'MAX(⌈tonaj / araç kapasitesi⌉, ⌈hacim / araç hacmi⌉); km bazlı fiyatta × mesafe', fe: 'MAX(⌈tonnage / truck capacity⌉, ⌈volume / truck volume⌉); × distance for per-km pricing', x: [['tip', 'Araç tipi', 'Vehicle type', '', 'sel', [['tir', 'Tır', 'Articulated truck'], ['lowbed', 'Lowbed', 'Low-bed'], ['konteyner', 'Konteyner', 'Container']]], XA('kap', 'Araç kapasitesi', 'Vehicle capacity', 'ton'), XA('hacim', 'Araç hacmi', 'Vehicle volume', 'm³'), ['fiyat', 'Fiyatlama', 'Pricing', '', 'sel', [['sefer', 'Sefer başı', 'Per trip'], ['km', 'Km başı', 'Per km']]], XA('km', 'Mesafe (ileride haritadan)', 'Distance (later from the map)', 'km')], q: (g, h, x) => { const n = arac(g, h); return x.fiyat === 'km' ? n * g('x.km') : n; }, b2: (x) => (x.fiyat === 'km' ? 'araç-km' : 'sefer'), pb: 'TL', endeks: '19.2' },
+  { k: 'LG-01', g: 'LG', ad: 'Fabrika → şantiye nakliye', en: 'Factory → site freight', b: 'sefer', f: 'MAX(⌈tonaj / araç kapasitesi⌉, ⌈hacim / araç hacmi⌉)', fe: 'MAX(⌈tonnage / truck capacity⌉, ⌈volume / truck volume⌉)', x: [['tip', 'Araç tipi', 'Vehicle type', '', 'sel', [['tir', 'Tır', 'Articulated truck'], ['lowbed', 'Lowbed', 'Low-bed'], ['konteyner', 'Konteyner', 'Container']]], XA('kap', 'Araç kapasitesi', 'Vehicle capacity', 'ton'), XA('hacim', 'Araç hacmi', 'Vehicle volume', 'm³')], q: (g, h) => arac(g, h), pb: 'TL', endeks: '19.2' },
   { k: 'LG-02', g: 'LG', ad: 'Yükleme / boşaltma (vinç, forklift)', en: 'Loading / unloading (crane, forklift)', b: 'sefer', f: 'LG-01 araç sayısı', fe: 'LG-01 vehicle count', q: (g) => g('d.arac'), pb: 'TL' },
   { k: 'LG-03', g: 'LG', ad: 'Nakliye sigortası', en: 'Transit insurance', b: '€', f: 'Çelik malzeme (ST) toplamı × oran', fe: 'Steel material (ST) total × rate', oran: ['ST'], pb: '%' },
   { k: 'LG-04', g: 'LG', ad: 'Gümrük ve ithalat masrafları (ithal ekipman)', en: 'Customs and import costs (imported equipment)', b: 'paket', f: 'Paket (ithal ekipman yoksa kapsam dışı bırakın)', fe: 'Lump sum (set out of scope if nothing is imported)', q: paket, pb: 'EUR' },
@@ -294,14 +294,6 @@ function arac(g, h) {
   return a;
 }
 
-// ------------------------------------------------------------------ Lokasyon
-export function mesafeKm(a, b) {
-  if (!a || !b) return null;
-  const R = 6371, r = Math.PI / 180;
-  const dLat = (b.lat - a.lat) * r, dLon = (b.lon - a.lon) * r;
-  const s = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLon / 2) ** 2;
-  return 2 * R * Math.asin(Math.sqrt(s));
-}
 
 // ------------------------------------------------------------------ Endeks güncellemesi
 // X = { seri: { KOD: { 'YYYY-MM': değer } } }. Oran = son yayımlanan ay ÷ fiyat ayı (ya da ondan önceki en yakın ay).
@@ -374,7 +366,7 @@ export function etkiHaritasi() {
 export const bosDurum = () => ({
   surum: SURUM,
   kutuphane: true,
-  lok: { proje: null, uretim: null },
+  lok: { proje: null },
   bolge: { tip: 'ozel', baz: '' },
   proje: { ad: '', ...Object.fromEntries(PROJE_SEC.map((r) => [r[0], ''])), ...Object.fromEntries(PROJE.map((r) => [r[0], null])) },
   kur: { eurTl: null, usdTl: null, tarih: '', kaynak: '' },
@@ -613,7 +605,6 @@ export function hesapla(S, X = null) {
     const kv = (id) => KABUL_MAP[id]?.deger;
     if (isN(P.tonaj) && P.tonaj > 0 && isN(P.koridor) && P.koridor > 0) {
       const tk = P.tonaj / P.koridor;
-      if (tk < kv('U.korTonAlt')) ek('korTon', `Koridor başına ${f(tk)} t çok düşük: vinç sayısı ve ölçek çarpanı yüksek çıkar. Koridor ve tonajı kontrol edin.`, `${fe(tk)} t per aisle is very low: crane count and scale factor come out high. Check aisles and tonnage.`);
       if (tk > kv('U.korTonUst')) ek('korTon', `Koridor başına ${f(tk)} t çok yüksek: vinç sayısı az, montaj süresi uzun çıkar.`, `${fe(tk)} t per aisle is very high: few cranes and a long erection duration.`);
     }
     if (isN(P.tonaj) && P.tonaj > 0 && isN(P.palet) && P.palet > 0) {
@@ -661,7 +652,6 @@ export function hesapla(S, X = null) {
     kalib,
     uyarilar: uyarilar(),
     referans: [...refP],
-    mesafe: mesafeKm(S.lok?.uretim, S.lok?.proje),
     bolge: { ...BK, kalem: satirlar.filter((x) => isN(x.bolge)).map((x) => x.kod), fark: sumOf(satirlar.filter((x) => isN(x.bolge) && isN(x.tutar)).map((x) => x.tutar - x.tutar / x.bolge)) },
   };
 }

@@ -8,6 +8,7 @@ import { autoReveal, sectionGates, subnav, filterInk, liveOut, wideTables, postI
 import { prose, readMeter, calcFx } from './readfx';
 import { listen } from './listen';
 import { approach, tlFollow } from './homefx';
+import { landing } from './landing';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -321,6 +322,7 @@ async function init() {
   document.documentElement.classList.add('js');
   const steps: (() => void)[] = [
     () => { const cv = document.getElementById('hero-cv') as HTMLCanvasElement | null; if (cv) cleanups.push(hero(cv)); },
+    () => cleanups.push(landing()),
     intro, cursor, ambient, autoReveal, () => cleanups.push(sectionGates()),
     () => cleanups.push(stage(), flyStage()),
     () => cleanups.push(edu(), certs(), split(), marquee()),

@@ -917,3 +917,24 @@ html[dir=rtl] .sn-rail { direction: ltr }
   html :is(.more, .cs-nav a, .rfx-a, .hx-link):hover { transform: translateY(-1px) }
 }
 @media (prefers-reduced-motion: reduce) { html :is(.more, .nav ul:not(.lsm) a, .cs-nav a, .gd-x a, .sn-rail a, .rfx-a, .hx-link)::before { transition: opacity .2s } }
+
+/* --- üst menü: Araçlar ve Yazılar açılır paneli (yalnız masaüstü) --- */
+.nav .has-dd { position: relative }
+.nav .has-dd > a { display: flex !important; align-items: center; gap: 6px }
+.nav .dd-car { width: 10px; height: 10px; fill: none; stroke: currentColor; stroke-width: 1.8; opacity: .7; transition: transform .3s var(--ease) }
+.nav .dd, .nav .dd-car { display: none }
+@media (min-width: 901px) {
+  .nav .dd-car { display: block }
+  .nav .dd { display: block; position: absolute; top: calc(100% + 10px); left: 50%; width: 360px; margin-left: -180px; padding: 16px 14px 12px; background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 16px; box-shadow: 0 30px 60px -24px rgba(0, 0, 0, .45); opacity: 0; transform: translateY(-8px); pointer-events: none; visibility: hidden; transition: opacity .2s, transform .3s var(--ease), visibility 0s .3s; z-index: 60 }
+  .nav .dd::before { content: ''; position: absolute; inset: -12px 0 auto; height: 12px }
+  .nav .has-dd:is(:hover, :focus-within) .dd { opacity: 1; transform: none; pointer-events: auto; visibility: visible; transition: opacity .2s, transform .3s var(--ease), visibility 0s }
+  .nav .has-dd:is(:hover, :focus-within) .dd-car { transform: rotate(180deg) }
+  .nav .dd-k { margin: 0 8px 8px; font: 500 11px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--acc-ink) }
+  .nav .dd-l { display: grid; gap: 2px }
+  .nav .has-dd .dd a { display: flex; flex-direction: column; gap: 3px; padding: 10px 10px; border-radius: 10px; font: 600 14.5px/1.3 var(--body); color: var(--ink); text-decoration: none; transition: background .2s }
+  .nav .has-dd .dd a small { display: block; font: 500 11.5px/1.2 var(--mono); color: var(--ink-2); letter-spacing: .02em }
+  .nav .has-dd .dd a:hover { background: var(--paper-2) }
+  html .nav .has-dd .dd a::before, html .nav .has-dd .dd a::after { display: none }
+  .nav .dd-f { display: flex; justify-content: space-between; gap: 8px; margin: 8px 0 0; padding: 10px 2px 0; border-top: 1px solid var(--rule) }
+  .nav .has-dd .dd .dd-f a { display: inline-flex; flex-direction: row; padding: 6px 8px; font: 600 13px/1 var(--body); color: var(--acc-ink) }
+}

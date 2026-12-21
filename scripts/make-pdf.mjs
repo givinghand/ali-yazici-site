@@ -1,4 +1,4 @@
-// dist/ klasörünü yerel olarak sunar; CV sayfalarından 7 dilde PDF, ana sayfadan og.png üretir.
+// dist/ klasörünü yerel olarak sunar; CV sayfalarından 7 dilde PDF, ana sayfadan og.png üretir (Hakkımda görselleri public/og/*about.png, hakkimda.png ayrıdır).
 // Kullanım: npm run cv   (çıktılar public/ altına yazılır; ardından tekrar build alın)
 import http from 'node:http';
 import fs from 'node:fs';
@@ -47,7 +47,7 @@ for (const lang of ['tr', 'en', 'de', 'fr', 'es', 'ar', 'ru']) {
 // Paylaşım görseli: animasyon tamamlandıktan sonra kahraman alanı
 const og = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
 await og.goto(`${base}/`, { waitUntil: 'networkidle' });
-await og.waitForTimeout(24000); // ASRS döngüsü: konveyör ve crane çalışırken
+await og.waitForTimeout(15000); // yapı tamamlanmış, pencereler yanarken
 await og.screenshot({ path: 'public/og.png', clip: { x: 0, y: 0, width: 1200, height: 630 } });
 console.log('og.png');
 // Sayfa bazlı görseller: dist/og/<ad>/ -> public/og/<ad>.png

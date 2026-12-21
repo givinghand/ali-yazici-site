@@ -7,7 +7,7 @@ import Contact from './Contact.astro';
 import ProjMedia from './ProjMedia.astro';
 import { cv, fmtMonth, months, slugify } from '../data/site';
 import { firmLogo, logoWidth } from '../data/logos';
-import { tt, loc, href, home, projRoot, type Lang } from '../i18n';
+import { tt, loc, href, home, about, projRoot, type Lang } from '../i18n';
 interface Props { lang: Lang; index: number }
 const { lang, index } = Astro.props;
 const tr = lang === 'tr';
@@ -110,7 +110,7 @@ const pageTitle = [`${title} · ${e.org}`, `${head} · ${e.org}`, title].find((x
     </div>
     <nav class="cs-nav" aria-label={T('Proje gezinme', 'Project navigation')}>
       {prev ? <a href={`${root}/${slugify(prev.org)}`}><small>← {L.prev}</small>{prev.project || prev.org}</a> : <span></span>}
-      <a class="cs-all" href={tr ? '/projeler' : `${home(lang)}#projects`}>{L.back}</a>
+      <a class="cs-all" href={`${about(lang)}#${tr ? 'projeler' : 'projects'}`}>{L.back}</a>
       {next ? <a class="nx" href={`${root}/${slugify(next.org)}`}><small>{L.next} →</small>{next.project || next.org}</a> : <span></span>}
     </nav>
   </section>

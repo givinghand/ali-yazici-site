@@ -1,8 +1,8 @@
 ---
 // Ek diller (DE/FR/ES/AR/RU) için ana sayfa. TR / ve EN /en ayrı dosyalardadır.
-import Home from '../../components/Home.astro';
+import Landing from '../../components/Landing.astro';
 import { XLANGS, type XLang } from '../../i18n';
 export function getStaticPaths() { return XLANGS.map((lang) => ({ params: { lang } })); }
 const lang = Astro.params.lang as XLang;
 ---
-<Home lang={lang} />
+<Landing lang={lang} />

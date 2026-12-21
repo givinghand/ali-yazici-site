@@ -1,6 +1,6 @@
 ---
-// Ana sayfa (TR/EN aynı içerik): tanıtım, içindekiler, özet, yaklaşım, projeler, firmalar, eğitim, sertifikalar,
-// yetkinlikler, diller, üyelikler, referanslar, araçlar, yazılar ve iletişim tek sayfada.
+// Hakkımda sayfası (tüm dillerde aynı içerik): tanıtım, içindekiler, özet, yaklaşım, projeler, firmalar, eğitim,
+// sertifikalar, yetkinlikler, diller, üyelikler, referanslar, araçlar, yazılar ve iletişim tek sayfada.
 import Base from '../layouts/Base.astro';
 import '../styles/home.css';
 import '../styles/hero.css';
@@ -13,6 +13,7 @@ import Profile from './Profile.astro';
 import Icon from './Icon.astro';
 import { getCollection } from 'astro:content';
 import { cv, fmtDate } from '../data/site';
+import { FULL_NAME } from '../data/person';
 import { tools, toolStatus, toolText } from '../data/tools';
 import { tt, ui, href, catName, cvPdf as pdfOf, type Lang } from '../i18n';
 import PostCover from './PostCover.astro';
@@ -62,7 +63,7 @@ const metricTxt = (m: any) => (m.dec ? String(m.value).replace('.', decSep) : St
 const byAuto = (a: string) => t.metrics.find((m: any) => m.auto === a);
 const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.find((m: any) => !m.auto)].filter(Boolean);
 ---
-<Base lang={lang} darkTop>
+<Base lang={lang} darkTop title={T('Hakkımda', 'About')} description={t.tagline}>
   <!-- Kahraman: ürün lansmanı gibi açılan sahne. Ad harf harf gelir; kaydırınca otomatik depo büyür, rakamlar çevresinde belirir. -->
   <section class="hero hx" data-nav-dark data-hx>
     <div class="hx-stick">
@@ -106,6 +107,7 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
       <div class="ozx-side rv">
         <p class="kicker">{T('Özet', 'Summary')}</p>
         <h2 class="ozx-h">{ozH[0]} <em>{ozH[1]}</em></h2>
+        <p class="ozx-by">{FULL_NAME} · {t.title}</p>
         <div class="ozx-seal" aria-hidden="true">
           <svg viewBox="0 0 200 200"><defs><path id="ozx-c" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0" /></defs><circle cx="100" cy="100" r="94" /><circle cx="100" cy="100" r="58" /><text direction="ltr"><textPath href="#ozx-c" textLength="470" lengthAdjust="spacing">{[T('Saha', 'Site'), T('Teknik ofis', 'Technical office'), T('İhale', 'Tender'), T('Kalite', 'Quality')].join(' · ')} ·</textPath></text></svg>
           <b>AKY</b>

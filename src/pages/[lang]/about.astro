@@ -1,0 +1,8 @@
+---
+// Ek diller (DE/FR/ES/AR/RU) için Hakkımda sayfası. TR /hakkimda ve EN /en/about ayrı dosyalardadır.
+import About from '../../components/About.astro';
+import { XLANGS, type XLang } from '../../i18n';
+export function getStaticPaths() { return XLANGS.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as XLang;
+---
+<About lang={lang} />

@@ -1,0 +1,173 @@
+/* ==========================================================================
+   Ana sayfa (landing): Landing.astro, scripts/landing.ts
+   Kahraman masaüstünde sabitlenir (--lp: 0 → 1): başlık uzaklaşır, üç kelime sırayla gelir,
+   rakamlar altta belirir; arkada kat kat yükselen yapı. Mobilde sabitleme yok, içerik alt alta akar.
+   ========================================================================== */
+.lx { --lp: 0; position: relative; height: 300vh; margin-top: -69px; background: #030912; color: var(--bp-ink) }
+.lx-stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; isolation: isolate }
+.lx-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: radial-gradient(110% 80% at 70% 110%, #123c66 0%, #08203a 42%, #030a15 80%) }
+.lx-bg i { position: absolute; width: 60vmax; aspect-ratio: 1; border-radius: 50%; filter: blur(90px); mix-blend-mode: screen }
+.lx-a1 { left: -20vmax; top: -24vmax; background: radial-gradient(circle, rgba(95, 224, 211, .36), transparent 62%); animation: hxo1 24s ease-in-out infinite alternate }
+.lx-a2 { right: -16vmax; bottom: -30vmax; background: radial-gradient(circle, rgba(255, 150, 100, .22), transparent 60%); animation: hxo3 30s ease-in-out infinite alternate; opacity: calc(.7 + var(--lp) * .5) }
+.lx-grid { position: absolute; left: -40%; right: -40%; bottom: -2%; height: 55%; background-image: linear-gradient(rgba(150, 200, 255, .11) 1px, transparent 1px), linear-gradient(90deg, rgba(150, 200, 255, .11) 1px, transparent 1px); background-size: 72px 72px; transform: perspective(700px) rotateX(64deg); transform-origin: 50% 100%; mask: linear-gradient(to top, #000, transparent 80%); -webkit-mask: linear-gradient(to top, #000, transparent 80%) }
+.lx-spot { position: absolute; inset: 0; background: radial-gradient(520px circle at var(--mx, 70%) var(--my, 50%), rgba(130, 200, 255, .12), transparent 70%) }
+.lx canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1 }
+
+/* --- başlık katmanı (solda) --- */
+.lx-copy { position: absolute; left: max(var(--gut), calc((100% - var(--max)) / 2)); top: calc(69px + clamp(24px, 10vh, 140px)); width: min(46%, 640px); opacity: clamp(0, calc(1 - var(--lp) * 5), 1); transform: translateY(calc(var(--lp) * -140px)); filter: blur(calc(var(--lp) * 18px)); will-change: transform, opacity }
+.lx-eye { display: inline-flex; align-items: center; gap: 10px; margin: 0; padding: 8px 16px 8px 12px; border-radius: 999px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font: 500 clamp(12px, 1vw, 14px)/1.3 var(--mono); color: #d3e2f1; animation: hxin 1s .1s var(--ease) both }
+.lx-eye b { width: 8px; height: 8px; border-radius: 50%; background: var(--acc-bp); animation: ping 2s infinite; flex: none }
+.lx-h { margin: clamp(14px, 2.6vh, 30px) 0 0; font: 800 clamp(40px, min(6.2vw, 9.4vh), 104px)/.98 var(--display); font-stretch: 122%; letter-spacing: -.035em }
+.lx-hl { display: block; overflow: hidden; padding-bottom: .08em }
+.lx-hl > span { display: block; background: linear-gradient(180deg, #fff 0%, #eef5fc 45%, #9ab3cd 100%); -webkit-background-clip: text; background-clip: text; color: transparent; animation: lxup 1.2s cubic-bezier(.16, .84, .12, 1) both }
+.lx-hl:nth-child(2) > span { animation-delay: .14s }
+.lx-hl em { font-style: normal; background: linear-gradient(90deg, var(--acc-bp), #8fb6ff); -webkit-background-clip: text; background-clip: text; color: transparent }
+@keyframes lxup { from { transform: translateY(105%); filter: blur(10px) } }
+.lx-lede { max-width: 44ch; margin: clamp(12px, 2.6vh, 28px) 0 0; font-size: clamp(16px, 1.3vw, 19px); line-height: 1.55; color: #b6c9de; animation: hxin 1.1s .7s var(--ease) both }
+.lx-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: clamp(22px, 3.4vh, 34px); animation: hxin 1.1s .9s var(--ease) both }
+.lx-cta .btn { box-shadow: 0 14px 44px -12px rgba(95, 224, 211, .55) }
+.lx-link { display: inline-flex; align-items: center; gap: 8px; font: 600 16px/1 var(--body); color: var(--acc-bp); text-decoration: none; padding: 10px 2px; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .45s var(--ease) }
+.lx-link:hover { background-size: 100% 1.5px }
+.intro-go .lx :is(.lx-eye, .lx-hl > span, .lx-lede, .lx-cta) { animation-play-state: paused }
+
+/* --- üç kelime: kaydırdıkça solda sırayla --- */
+.lx-words { position: absolute; left: max(var(--gut), calc((100% - var(--max)) / 2)); top: max(100px, calc(50% - 230px)); width: min(44%, 600px); margin: 0; padding: 0; list-style: none; display: grid; gap: clamp(14px, 3vh, 30px) }
+.lx-words li { display: grid; grid-template-columns: auto 1fr; gap: 4px 18px; align-items: baseline; transition: opacity .8s var(--ease), transform 1s var(--ease), filter .8s var(--ease) }
+.lx-words b { font: 500 13px var(--mono); color: var(--acc-bp); letter-spacing: .06em }
+.lx-words strong { font: 800 clamp(40px, 5.4vw, 88px)/1 var(--display); font-stretch: 122%; letter-spacing: -.035em; background: linear-gradient(180deg, #fff, #9ab3cd); -webkit-background-clip: text; background-clip: text; color: transparent }
+.lx-words li:nth-child(3) strong { background: linear-gradient(90deg, var(--num-bp), #ffd166); -webkit-background-clip: text; background-clip: text }
+.lx-words span { grid-column: 2; max-width: 40ch; color: #b6c9de; font-size: clamp(15px, 1.15vw, 17px); line-height: 1.5 }
+.js .lx-words li:not(.on) { opacity: 0; transform: translateY(40px); filter: blur(10px) }
+
+/* --- rakamlar: en altta şerit --- */
+.lx-stats { position: absolute; left: max(var(--gut), calc((100% - var(--max)) / 2)); width: min(54%, 760px); bottom: clamp(24px, 5vh, 56px); margin: 0; padding: 18px 0 0; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; border-top: 1px solid rgba(180, 210, 240, .22) }
+.lx-stats li { display: grid; gap: 6px; white-space: nowrap; transition: opacity .8s var(--ease), transform 1s var(--ease); transition-delay: calc(var(--i) * 90ms) }
+.lx-stats strong { font: 800 clamp(28px, 2.8vw, 46px)/1 var(--display); font-stretch: 118%; letter-spacing: -.02em; color: #fff }
+.lx-stats li:first-child strong { color: var(--num-bp) }
+.lx-stats em { font-style: normal; font-size: .42em; margin-inline-start: 4px; color: var(--acc-bp); letter-spacing: 0 }
+.lx-stats span { font: 500 12px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: #9fb6cc }
+.js .lx-stats:not(.on) li { opacity: 0; transform: translateY(30px) }
+.lx-stats { transition: border-color .8s var(--ease) }
+.js .lx-stats:not(.on) { border-color: transparent }
+@media (max-height: 760px) and (min-width: 901px) { .lx-cue { display: none } .lx-cta { margin-top: 18px } }
+
+.lx-cue { position: absolute; left: max(var(--gut), calc((100% - var(--max)) / 2)); bottom: 28px; display: flex; align-items: center; gap: 12px; color: #9fb6cc; font: 500 12px var(--mono); text-decoration: none; opacity: clamp(0, calc(1 - var(--lp) * 8), 1) }
+.lx-cue i { width: 1px; height: 38px; background: linear-gradient(var(--acc-bp), transparent); animation: cue 2.2s ease-in-out infinite }
+@keyframes cue { 0% { transform: scaleY(0); transform-origin: top } 50% { transform: scaleY(1); transform-origin: top } 51% { transform-origin: bottom } 100% { transform: scaleY(0); transform-origin: bottom } }
+
+/* mobil, dar ekran ve hareket azaltıldığında: sabitleme yok */
+@media (max-width: 900px), (prefers-reduced-motion: reduce) {
+  .lx { height: auto }
+  .lx-stick { position: relative; height: auto; min-height: 100svh; padding: calc(69px + 48px) var(--gut) 40px; display: flex; flex-direction: column; gap: 40px }
+  .lx canvas { position: relative; inset: auto; order: 2; width: calc(100% + 2 * var(--gut)); height: 52svh; margin: -24px calc(-1 * var(--gut)) -40px }
+  .lx-copy { order: 1 } .lx-words { order: 3 } .lx-stats { order: 4 }
+  .lx-copy, .lx-words, .lx-stats, .lx-cue { position: relative; left: auto; right: auto; top: auto; bottom: auto; width: auto; max-width: 640px; opacity: 1; transform: none; filter: none }
+  .lx-cue { display: none }
+  .lx-h { font-size: clamp(40px, 11vw, 64px) }
+  .lx-words { gap: 22px }
+  .lx-words strong { font-size: clamp(36px, 10vw, 56px) }
+  .lx-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 16px }
+}
+
+/* --- keşfet: dört kapı --- */
+.lx-sec .head h2 br { display: inline }
+.lx-doors { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 18px }
+.lx-door { --dc: var(--acc); position: relative; grid-column: span 6; display: flex; flex-direction: column; gap: 12px; min-height: 340px; padding: clamp(24px, 2.6vw, 36px); border: 1px solid var(--card-line, var(--rule)); border-radius: 26px; background: var(--card, var(--paper-2)); box-shadow: var(--card-sh); color: var(--ink); text-decoration: none; overflow: hidden; isolation: isolate; transition: opacity 1s var(--ease), transform .6s var(--ease), box-shadow .4s, border-color .3s; transition-delay: var(--rd, 0s) }
+.lx-door.d0 { grid-column: span 7; background: var(--bp); color: var(--bp-ink); border-color: transparent; --dc: var(--acc-bp) }
+.lx-door.d1 { grid-column: span 5 }
+.lx-door.d2 { grid-column: span 5 }
+.lx-door.d3 { grid-column: span 7 }
+.lx-door.d0::before { content: ''; position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(var(--bp-line) 1px, transparent 1px), linear-gradient(90deg, var(--bp-line) 1px, transparent 1px); background-size: 32px 32px; mask: radial-gradient(120% 90% at 100% 0%, #000, transparent 70%); -webkit-mask: radial-gradient(120% 90% at 100% 0%, #000, transparent 70%) }
+.lx-door::after { content: ''; position: absolute; width: 380px; aspect-ratio: 1; right: -140px; top: -160px; z-index: -1; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--dc) 22%, transparent), transparent 65%); transition: transform .8s var(--ease) }
+.lx-door:hover::after { transform: translate(-30px, 30px) scale(1.15) }
+.lx-door:hover { transform: translateY(-4px); box-shadow: var(--card-sh-h, 0 30px 60px -36px rgba(0, 0, 0, .5)); border-color: color-mix(in srgb, var(--acc) 50%, transparent) }
+.lx-dn { position: absolute; right: clamp(22px, 2.4vw, 34px); top: clamp(18px, 2vw, 28px); font: 800 clamp(48px, 5vw, 80px)/1 var(--display); font-stretch: 120%; color: transparent; -webkit-text-stroke: 1px color-mix(in srgb, currentColor 28%, transparent) }
+.lx-door .ic { width: 52px; height: 52px; stroke: currentColor; fill: none; stroke-width: 1.5; color: color-mix(in srgb, currentColor 80%, transparent) }
+.lx-door .ic .r { stroke: var(--dc) }
+.lx-dk { margin: 6px 0 0; font: 500 12.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--dc) }
+.lx-door h3 { font-size: clamp(26px, 2.6vw, 38px); font-stretch: 115% }
+.lx-dt { margin: 0; max-width: 46ch; color: color-mix(in srgb, currentColor 78%, transparent); line-height: 1.55 }
+.lx-door dl { display: flex; flex-wrap: wrap; gap: 14px 34px; margin: auto 0 0; padding-top: 14px }
+.lx-door dl div { display: grid; gap: 2px }
+.lx-door dt { font: 800 clamp(24px, 2.4vw, 34px)/1 var(--display); font-stretch: 115%; color: var(--num) }
+.lx-door.d0 dt { color: var(--num-bp) }
+.lx-door dd { margin: 0; font: 500 12px var(--mono); color: color-mix(in srgb, currentColor 70%, transparent) }
+.lx-go { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; font-weight: 600; color: var(--dc) }
+.lx-go .ar { transition: transform .35s var(--ease) }
+a:hover .lx-go .ar { transform: translateX(5px) }
+@media (max-width: 900px) { .lx-door, .lx-door.d0, .lx-door.d1, .lx-door.d2, .lx-door.d3 { grid-column: 1 / -1; min-height: 0 } }
+
+/* --- araç vitrini: koyu bant, masaüstünde sabitlenip yana akar --- */
+.lx-tools { --ltp: 0; position: relative; background: #061424; color: var(--bp-ink) }
+.lx-tools.pin { height: calc(100vh + var(--lt-h, 0px)) }
+.lt-stick { padding-block: clamp(56px, 8vw, 110px); overflow: hidden }
+.lx-tools.pin .lt-stick { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: 60px 40px }
+.lt-head { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; gap: 24px; margin-bottom: clamp(28px, 4vw, 48px); padding-bottom: 20px; border-bottom: 1.5px solid rgba(180, 210, 240, .3) }
+.lt-head h2 { font-size: clamp(32px, 5vw, 56px) }
+.lt-head > p { justify-self: end; max-width: 44ch; color: #b6c9de; margin: 0 }
+.lx-tools .kicker { color: var(--acc-bp) }
+.lt-track { display: flex; gap: 20px; padding-inline: max(var(--gut), calc((100% - var(--max)) / 2 + var(--gut))); will-change: transform }
+.lt-track::after { content: ''; flex: 0 0 max(1px, calc(var(--gut) - 20px)) }
+.lt-card { position: relative; flex: 0 0 clamp(300px, 30vw, 400px); display: flex; flex-direction: column; gap: 12px; padding: 0 0 24px; border-radius: 22px; background: rgba(255, 255, 255, .05); border: 1px solid rgba(180, 210, 240, .16); color: inherit; text-decoration: none; overflow: hidden; transition: border-color .3s, transform .5s var(--ease), background .3s }
+.lt-card > :not(.pcv) { margin-inline: 24px }
+.lt-card .pcv { display: block; width: 100%; height: 170px; border-bottom: 1px solid rgba(180, 210, 240, .14) }
+a.lt-card:hover { border-color: rgba(95, 224, 211, .55); background: rgba(255, 255, 255, .08); transform: translateY(-4px) }
+.lt-n { position: absolute; top: 14px; right: 16px; margin: 0 !important; font: 500 12px var(--mono); color: #9fb6cc; background: rgba(3, 10, 21, .6); padding: 4px 8px; border-radius: 6px }
+.lt-card .st { align-self: flex-start; font: 500 12px var(--mono); padding: 4px 10px; border-radius: 999px; border: 1px solid rgba(95, 224, 211, .5); color: var(--acc-bp) }
+.lt-card h3 { font-size: clamp(20px, 1.7vw, 24px); line-height: 1.15 }
+.lt-card p { margin: 0; color: #b6c9de; font-size: 15px; line-height: 1.55 }
+.lt-go { margin-top: auto !important; display: inline-flex; gap: 8px; font-weight: 600; color: var(--acc-bp) }
+.lt-more, .lt-next { padding-top: 56px }
+.lt-more { background: linear-gradient(160deg, rgba(95, 224, 211, .16), rgba(255, 255, 255, .04)) }
+.lt-card ul { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; font: 500 13px/1.4 var(--mono); color: #cfe0f0 }
+.lt-card ul li::before { content: '— '; color: var(--acc-bp) }
+.lt-next { border-style: dashed; background: none }
+.lt-next .lt-n { position: static; align-self: flex-start; color: var(--num-bp) }
+.lt-bar { margin-top: 28px; height: 2px; background: rgba(180, 210, 240, .16); position: relative; overflow: hidden; display: none }
+.lx-tools.pin .lt-bar { display: block }
+.lt-bar { margin-inline: 0 }
+.lt-bar i { position: absolute; inset: 0; background: var(--acc-bp); transform-origin: 0 50%; transform: scaleX(var(--ltp)) }
+@media (max-width: 900px) {
+  .lt-head { grid-template-columns: 1fr } .lt-head > p { justify-self: start }
+  .lt-track { overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; scrollbar-width: none }
+  .lt-track::-webkit-scrollbar { display: none }
+  .lt-card { flex-basis: 82%; scroll-snap-align: center }
+}
+
+/* --- güncel: öne çıkan yazı + liste --- */
+.lx-news { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 40px); align-items: start }
+.lx-feat { display: flex; flex-direction: column; gap: 12px; padding: 0 0 26px; border-radius: 24px; overflow: hidden; background: var(--card, var(--paper-2)); border: 1px solid var(--card-line, var(--rule)); box-shadow: var(--card-sh); color: var(--ink); text-decoration: none; transition: opacity 1s var(--ease), transform .6s var(--ease), box-shadow .4s }
+.lx-feat > :not(.pcv) { margin-inline: 26px }
+.lx-feat .pcv { display: block; width: 100%; height: clamp(180px, 18vw, 250px); transition: transform .9s var(--ease) }
+.lx-feat:hover { transform: translateY(-4px); box-shadow: var(--card-sh-h, 0 30px 60px -36px rgba(0, 0, 0, .5)) }
+.lx-feat .meta { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font: 500 12.5px var(--mono); color: var(--ink-2) }
+.lx-feat .meta b { color: var(--acc-ink); font-weight: 500 }
+.lx-feat .meta em { font-style: normal; color: #fff; background: var(--num); padding: 2px 8px; border-radius: 999px }
+.lx-feat h3 { font-size: clamp(24px, 2.4vw, 34px); line-height: 1.12 }
+.lx-feat p { margin: 0; color: var(--ink-2); line-height: 1.55 }
+.lx-feat .lx-go { color: var(--acc-ink) }
+.lx-list { margin: 0; padding: 0; list-style: none; border-top: 1.5px solid var(--ink) }
+.lx-list li { border-bottom: 1px solid var(--rule); transition: opacity 1s var(--ease), transform .6s var(--ease); transition-delay: var(--rd, 0s) }
+.lx-list a { position: relative; display: grid; grid-template-columns: 54px minmax(0, 1fr) 28px; grid-template-areas: 'n m a' 'n t a'; gap: 4px 12px; align-items: center; padding: 20px 6px; color: var(--ink); text-decoration: none; transition: background .25s, padding .35s var(--ease) }
+.lx-list a:hover { background: color-mix(in srgb, var(--acc) 7%, transparent); padding-inline-start: 14px }
+.lx-ln { grid-area: n; align-self: start; font: 500 12.5px var(--mono); color: var(--ink-2); padding-top: 3px }
+.lx-lm { grid-area: m; font: 500 12px var(--mono); color: var(--ink-2) }
+.lx-lm b { color: var(--acc-ink); font-weight: 500 }
+.lx-list strong { grid-area: t; font: 700 clamp(17px, 1.35vw, 20px)/1.3 var(--display); font-stretch: 105% }
+.lx-list .ar { grid-area: a; color: var(--acc-ink); transition: transform .35s var(--ease) }
+.lx-list a:hover .ar { transform: translateX(4px) }
+.lx-pub a { background: color-mix(in srgb, var(--num) 6%, transparent) }
+.lx-pub .lx-ln { color: var(--num); font-size: 11px }
+.lx-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; margin-top: clamp(48px, 6vw, 80px); padding: clamp(28px, 3.4vw, 44px); border-radius: 26px; background: var(--bp); color: var(--bp-ink); background-image: linear-gradient(var(--bp-line) 1px, transparent 1px), linear-gradient(90deg, var(--bp-line) 1px, transparent 1px); background-size: 32px 32px; transition: opacity 1s var(--ease), transform .6s var(--ease) }
+.lx-end .kicker { color: var(--acc-bp); margin-bottom: 10px }
+.lx-end-t { margin: 0; max-width: 34ch; font: 700 clamp(20px, 2vw, 28px)/1.25 var(--display); font-stretch: 108% }
+.lx-end-a { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px }
+.lx-end .btn:not(.red) { --b: var(--bp-ink); color: var(--bp-ink) }
+.lx-end .btn:not(.red):hover { color: var(--bp) }
+.lx-end .btn.red::before { background: #fff } .lx-end .btn.red:hover { color: var(--bp) }
+.lx-mail { font: 500 14px var(--mono); color: #cfe0f0; text-decoration: none; border-bottom: 1px solid rgba(207, 224, 240, .4) }
+.lx-mail:hover { color: #fff; border-color: #fff }
+@media (max-width: 900px) { .lx-news { grid-template-columns: 1fr } }
+
+[dir=rtl] .lx-words, [dir=rtl] .lx-copy { text-align: right }
+[dir=rtl] .ar { display: inline-block; transform: scaleX(-1) }

@@ -15,7 +15,10 @@ import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
 import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
 import { cv, EMAIL, LINKEDIN, PUBLIC_SITE, PERSON_ID, SAME_AS } from '../data/site';
 import { NAME, FULL_NAME, NAME_VARIANTS, NAME_PARTS } from '../data/person';
-import { alternates, home, cvPdf, langInfo, LANGS, tt, isX, type Lang } from '../i18n';
+import { alternates, home, about, href, cvPdf, langInfo, LANGS, tt, isX, type Lang } from '../i18n';
+import { getCollection } from 'astro:content';
+import { tools, toolText } from '../data/tools';
+import { enSlug } from '../data/enslugs';
 
 interface Props { title?: string; description?: string; lang?: Lang; image?: string; type?: string; darkTop?: boolean; alt?: string; bodyClass?: string }
 const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false, alt, bodyClass } = Astro.props;
@@ -42,9 +45,20 @@ const isHome = path === '/' || LANGS.some((x) => path === home(x.code).replace(/
 const isProfile = isHome || path === '/hakkimda' || LANGS.some((x) => path === home(x.code).replace(/\/$/, '') + '/about');
 // Hakkımda sayfasının başlık eki tam addır ("Hakkımda — Ali Kasım Yazıcı")
 const fullTitle = title ? (title.length > 44 ? title : `${title} — ${isProfile && !isHome ? FULL_NAME : NAME}`) : homeTitle;
-const links = lang === 'tr'
-  ? [['/#ozet', 'Profil', '/'], ['/araclar', 'Araçlar', '/araclar'], ['/rehber', 'Rehber', '/rehber'], ['/yazilar', 'Yazılar', '/yazilar'], ['/yayinlar', 'Yayınlar', '/yayinlar']]
-  : [[`${hm}#summary`, T('', 'Profile'), hm], ['/en/tools', T('', 'Tools'), '/en/tools'], ['/en/guide', T('', 'Guide'), '/en/guide'], ['/en/posts', T('', 'Posts'), '/en/posts'], ['/en/publications', T('', 'Publications'), '/en/publications']];
+// Üst menü: Hakkımda, Araçlar, Yazılar, Rehber, Yayınlar. Masaüstünde Araçlar ve Yazılar açılır panel taşır.
+const ab = about(lang);
+const links: [string, string, string, string?][] = [
+  [ab, T('Hakkımda', 'About'), ab],
+  [href('/araclar', lang), T('Araçlar', 'Tools'), href('/araclar', lang), 'tools'],
+  [href('/yazilar', lang), T('Yazılar', 'Posts'), href('/yazilar', lang), 'posts'],
+  [href('/rehber', lang), T('Rehber', 'Guide'), href('/rehber', lang)],
+  [href('/yayinlar', lang), T('Yayınlar', 'Publications'), href('/yayinlar', lang)],
+];
+const ddTools = tools.filter((x) => x.status !== 'planned').map((x) => ({ h: href(`/araclar/${x.slug}`, lang), n: toolText(x, lang).name, g: toolText(x, lang).tags[0] }));
+const ddPosts = (await getCollection('yazilar', (p) => !p.data.draft && (lang === 'tr' ? !p.id.startsWith('en/') : p.id.startsWith('en/'))))
+  .sort((a, b) => +b.data.date - +a.data.date).slice(0, 3)
+  .map((p) => ({ h: lang === 'tr' ? `/yazilar/${p.id}` : `/en/posts/${enSlug(p.id.replace(/^en\//, ''))}`, n: p.data.title, d: p.data.date }));
+const dfmt = new Intl.DateTimeFormat(info.locale, { day: 'numeric', month: 'short', year: 'numeric' });
 const cur = (k: string) => (k === hm ? path === k : path === k || path.startsWith(k + '/'));
 // Sayfanın dil karşılıkları (alt verilmişse TR/EN eşi odur)
 const alts = alternates(path, lang);
@@ -146,7 +160,25 @@ var to=A[p]||(p!=='tr'&&A.en)||null;if(to&&to!==A[d.lang])location.replace(to)}c
       <a class="brand" href={hm} aria-label={`Ali K. Yazıcı — ${T('ana sayfa', 'home')}`}><b>AKY</b><span class="bt">Ali K. Yazıcı</span></a>
       <button class="menu-btn" aria-label={T('Menü', 'Menu')} aria-expanded="false"><i></i></button>
       <ul>
-        {links.map(([h, l, k], i) => <li style={`--i:${i}`}><a href={h} aria-current={cur(k) ? 'page' : undefined}><small>{String(i + 1).padStart(2, '0')}</small>{l}</a></li>)}
+        {links.map(([h, l, k, dd], i) => (
+          <li style={`--i:${i}`} class:list={[dd && 'has-dd']}>
+            <a href={h} aria-current={cur(k) ? 'page' : undefined}><small>{String(i + 1).padStart(2, '0')}</small>{l}{dd && <svg class="dd-car" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>}</a>
+            {dd === 'tools' && (
+              <div class="dd">
+                <p class="dd-k">{T('Hesap motorları', 'Cost engines')}</p>
+                <div class="dd-l">{ddTools.map((x) => <a href={x.h}><span>{x.n}</span><small>{x.g}</small></a>)}</div>
+                <p class="dd-f"><a href={h}>{T('Tüm araçlar', 'All tools')} →</a><a href={href('/sablonlar', lang)}>{T('Excel şablonları', 'Excel templates')} →</a></p>
+              </div>
+            )}
+            {dd === 'posts' && (
+              <div class="dd">
+                <p class="dd-k">{T('Son yazılar', 'Latest posts')}</p>
+                <div class="dd-l">{ddPosts.map((x) => <a href={x.h}><span dir="auto">{x.n}</span><small>{dfmt.format(x.d)}</small></a>)}</div>
+                <p class="dd-f"><a href={h}>{T('Tüm yazılar', 'All posts')} →</a><a href={href('/sozluk', lang)}>{T('Sözlük', 'Glossary')} →</a></p>
+              </div>
+            )}
+          </li>
+        ))}
         <li class="m-foot" style={`--i:${links.length}`}><a href={`mailto:${EMAIL}`}>{EMAIL}</a><a href={cvPdf(lang)} download>{T('CV (PDF) ↓', 'Résumé (PDF) ↓')}</a></li>
       </ul>
       <button class="theme" type="button" role="switch" aria-checked="false" aria-label={T('Koyu tema', 'Dark theme')} title={T('Açık / koyu tema', 'Light / dark theme')} data-l-light={T('Açık temaya geç', 'Switch to light theme')} data-l-dark={T('Koyu temaya geç', 'Switch to dark theme')}>

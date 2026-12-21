@@ -1,0 +1,241 @@
+// Ana sayfa (landing) kahramanı: kat kat yükselen bir yapı ve kule vinç, pafta çizimi.
+// Döngü: temel → kolonlar ve döşemeler kat kat → cephe → ışıklar; tamamlanınca bir süre bekler, söner, baştan başlar.
+// Masaüstünde bölüm sabitlenir; kaydırma ilerlemesi (--lp) metin aşamalarını ve kameranın yaklaşmasını yönetir,
+// kurulumu da ileri sarar. Mobilde ve hareket azaltıldığında sabitleme yok, içerik alt alta akar.
+type V3 = [number, number, number];
+
+function tower(cv: HTMLCanvasElement) {
+  const ctx = cv.getContext('2d')!;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const W = '#eaf2fb', ACC = '#5fe0d3', NUM = '#ffa877', DIM = '#7f9bb8', STEEL = '#b9d3ee', LIT = '#ffd166';
+  // yapı: 4 × 3 aks, 16 kat; çekirdek ortada
+  const BX = 4, BY = 3, NF = 16, FH = 0.5, CX = BX / 2, CY = BY / 2;
+  const MAST: [number, number] = [BX + 1.3, CY + 0.2];
+  const F0 = 0.8, FD = 0.42, CYCLE = 24, FADE = 1.4;
+  const DONE = F0 + NF * FD + 1.2;
+  let w = 0, h = 0, dpr = 1, s = 30, cx = 0, cy = 0, s0 = 30, s1 = 40, cx0 = 0, cx1 = 0, cy0 = 0, cy1 = 0;
+  let yaw = -0.55, t0 = performance.now(), raf = 0, visible = true, mX = 0;
+  const size = () => {
+    const r = cv.getBoundingClientRect();
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    w = r.width; h = r.height;
+    cv.width = w * dpr; cv.height = h * dpr;
+    const wide = w > 900;
+    s0 = wide ? Math.min(h / 12, w * 0.032) : Math.min(w / 11, h / 16);
+    s1 = wide ? Math.min(h / 11.5, w * 0.036) : s0;
+    cx0 = wide ? w * 0.7 : w * 0.56; cx1 = wide ? w * 0.68 : cx0;
+    cy0 = wide ? h * 0.86 : h - s0 * 1.6; cy1 = wide ? h * 0.9 : cy0;
+    s = s0; cx = cx0; cy = cy0;
+  };
+  const P = ([x, y, z]: V3): [number, number] => {
+    const X = x - CX, Y = y - CY, c = Math.cos(yaw), sn = Math.sin(yaw);
+    return [cx + (X * c - Y * sn) * s, cy + ((X * sn + Y * c) * 0.5 - z) * s];
+  };
+  const line = (a: V3, b: V3, col: string, lw = 1, al = 1) => {
+    if (al <= 0.003) return;
+    const [x1, y1] = P(a), [x2, y2] = P(b);
+    ctx.globalAlpha = Math.min(1, al); ctx.strokeStyle = col; ctx.lineWidth = lw;
+    ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+  };
+  const lerp3 = (a: V3, b: V3, k: number): V3 => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
+  const grow = (a: V3, b: V3, k: number, col: string, lw = 1, al = 1) => { if (k > 0) line(a, lerp3(a, b, Math.min(1, k)), col, lw, al); };
+  const poly = (pts: V3[], fill: string, al: number) => {
+    if (al <= 0.003) return;
+    ctx.globalAlpha = al; ctx.fillStyle = fill; ctx.beginPath();
+    pts.forEach((p, i) => { const [x, y] = P(p); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); });
+    ctx.closePath(); ctx.fill();
+  };
+  const dot = (p: V3, r: number, col: string, al = 1) => {
+    if (al <= 0.003) return;
+    const [x, y] = P(p); ctx.globalAlpha = Math.min(1, al); ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill();
+  };
+  const text = (str: string, x: number, y: number, col = DIM, al = 1) => {
+    ctx.globalAlpha = al; ctx.fillStyle = col; ctx.font = `500 ${Math.max(10, Math.min(12.5, s * 0.36))}px "JetBrains Mono", monospace`;
+    ctx.direction = 'ltr'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillText(str, x, y);
+  };
+  const cl = (k: number) => Math.min(1, Math.max(0, k));
+  const ease = (k: number) => 1 - Math.pow(1 - cl(k), 3);
+  const io3 = (k: number) => { k = cl(k); return k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; };
+  // pencere ışıkları: her kat ve cephe gözü için sabit rastgele sıra
+  let seed = 11;
+  const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+  const lights = Array.from({ length: NF }, () => Array.from({ length: BX + BY }, () => rnd()));
+
+  function frame(now: number) {
+    if (document.documentElement.classList.contains('intro-go')) t0 = now;
+    const hz = (cv as any).hz || 0;
+    const k = io3(hz / 0.7);
+    s = s0 + (s1 - s0) * k; cx = cx0 + (cx1 - cx0) * k; cy = cy0 + (cy1 - cy0) * k;
+    // kaydırma kurulumu ileri sarar (geri almaz)
+    if (!reduce && hz > 0.01) {
+      const need = DONE * io3(hz / 0.8), cur = ((now - t0) / 1000) % CYCLE;
+      if (need > cur && cur < DONE) t0 = now - need * 1000;
+    }
+    const T = reduce ? DONE + 3 : ((now - t0) / 1000) % CYCLE;
+    const fade = 1 - cl((T - (CYCLE - FADE)) / FADE);
+    yaw += ((-0.55 + mX + Math.sin(now / 9000) * 0.06) - yaw) * 0.04;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    ctx.lineCap = 'round';
+
+    // zemin: parsel sınırı, aks çizgileri, ölçü
+    const site: V3[] = [[-1.6, -1.4, 0], [BX + 2.6, -1.4, 0], [BX + 2.6, BY + 1.4, 0], [-1.6, BY + 1.4, 0]];
+    ctx.setLineDash([4, 5]);
+    site.forEach((p, i) => line(p, site[(i + 1) % 4], DIM, 1, 0.45 * fade));
+    ctx.setLineDash([]);
+    for (let i = 0; i <= BX; i++) line([i, -0.9, 0], [i, BY + 0.9, 0], DIM, 0.6, 0.22 * fade);
+    for (let j = 0; j <= BY; j++) line([-0.9, j, 0], [BX + 0.9, j, 0], DIM, 0.6, 0.22 * fade);
+    // temel plağı
+    const fk = ease(T / F0);
+    poly([[-0.15, -0.15, 0], [BX + 0.15, -0.15, 0], [BX + 0.15, BY + 0.15, 0], [-0.15, BY + 0.15, 0]], '#1d4a74', 0.55 * fk * fade);
+    for (const [a, b] of [[[-0.15, -0.15, 0], [BX + 0.15, -0.15, 0]], [[BX + 0.15, -0.15, 0], [BX + 0.15, BY + 0.15, 0]], [[BX + 0.15, BY + 0.15, 0], [-0.15, BY + 0.15, 0]], [[-0.15, BY + 0.15, 0], [-0.15, -0.15, 0]]] as [V3, V3][]) grow(a, b, fk * 1.2, ACC, 1.2, 0.8 * fade);
+
+    // katlar: kolonlar yükselir, döşeme kenarları çizilir, cephe gözleri iki kat geriden gelir
+    let top = 0;
+    for (let f = 0; f < NF; f++) {
+      const ts = F0 + f * FD, colK = ease((T - ts) / (FD * 0.7)), slabK = ease((T - ts - FD * 0.45) / (FD * 0.9));
+      if (colK <= 0) break;
+      const z0 = f * FH, z1 = z0 + FH;
+      // kolonlar (dış akslar)
+      for (let i = 0; i <= BX; i++) for (const j of [0, BY]) grow([i, j, z0], [i, j, z1], colK, STEEL, 1, 0.75 * fade);
+      for (const i of [0, BX]) for (let j = 1; j < BY; j++) grow([i, j, z0], [i, j, z1], colK, STEEL, 1, 0.6 * fade);
+      if (slabK > 0) {
+        top = z1;
+        const e: V3[] = [[0, 0, z1], [BX, 0, z1], [BX, BY, z1], [0, BY, z1]];
+        poly(e, '#2a5d8f', 0.16 * slabK * fade);
+        e.forEach((p, i) => grow(p, e[(i + 1) % 4], slabK, f === NF - 1 ? ACC : W, f === NF - 1 ? 1.6 : 1.1, 0.85 * fade));
+      }
+      // cephe: camlar ve ışıklar (iki kat gecikmeli)
+      const gk = ease((T - ts - FD * 2.2) / 0.6);
+      if (gk > 0) {
+        poly([[0, 0, z0], [BX, 0, z0], [BX, 0, z1], [0, 0, z1]], '#5fe0d3', 0.05 * gk * fade);
+        poly([[BX, 0, z0], [BX, BY, z0], [BX, BY, z1], [BX, 0, z1]], '#8fb6ff', 0.06 * gk * fade);
+        for (let i = 0; i < BX; i++) line([i + 0.5, 0, z0 + 0.06], [i + 0.5, 0, z1 - 0.06], ACC, 0.6, 0.35 * gk * fade);
+        for (let j = 0; j < BY; j++) line([BX, j + 0.5, z0 + 0.06], [BX, j + 0.5, z1 - 0.06], ACC, 0.6, 0.3 * gk * fade);
+        // ışıklar: yapı tamamlanınca pencereler tek tek yanar
+        const lt = T - DONE;
+        for (let i = 0; i < BX + BY; i++) {
+          const lk = cl((lt - lights[f][i] * 3.5) / 0.4);
+          if (lk <= 0 || lights[f][(i + 3) % (BX + BY)] < 0.3) continue;
+          const pts: V3[] = i < BX
+            ? [[i + 0.12, 0, z0 + 0.1], [i + 0.88, 0, z0 + 0.1], [i + 0.88, 0, z1 - 0.12], [i + 0.12, 0, z1 - 0.12]]
+            : [[BX, i - BX + 0.12, z0 + 0.1], [BX, i - BX + 0.88, z0 + 0.1], [BX, i - BX + 0.88, z1 - 0.12], [BX, i - BX + 0.12, z1 - 0.12]];
+          poly(pts, LIT, (i < BX ? 0.5 : 0.36) * lk * fade);
+        }
+      }
+    }
+    // çekirdek (asansör kuyusu) bir kat önden gider
+    const coreH = Math.min(NF * FH + 0.4, top + FH * 1.2);
+    if (top > 0) for (const [x, y] of [[1.4, 1], [2.6, 1], [2.6, 2], [1.4, 2]]) line([x, y, 0], [x, y, coreH], NUM, 1, 0.5 * fade);
+    if (top > 0) { const c: V3[] = [[1.4, 1, coreH], [2.6, 1, coreH], [2.6, 2, coreH], [1.4, 2, coreH]]; c.forEach((p, i) => line(p, c[(i + 1) % 4], NUM, 1, 0.55 * fade)); }
+
+    // kule vinç: gövde yapıyla birlikte yükselir, bom yavaşça döner, kanca yük taşır
+    const craneK = ease((T - 0.3) / 1);
+    if (craneK > 0) {
+      const mh = Math.max(top, FH * 3) + 1.6;
+      const [mx, my] = MAST;
+      const mA = 0.9 * craneK * fade;
+      for (const [dx, dy] of [[-0.14, -0.14], [0.14, -0.14], [0.14, 0.14], [-0.14, 0.14]]) grow([mx + dx, my + dy, 0], [mx + dx, my + dy, mh], craneK, NUM, 1.2, mA);
+      for (let z = 0, f = 0; z < mh - 0.3; z += 0.3, f ^= 1) line([mx - 0.14, my + (f ? 0.14 : -0.14), z], [mx - 0.14, my + (f ? -0.14 : 0.14), z + 0.3], NUM, 0.5, mA * 0.45);
+      const done = T > DONE;
+      const ang = done ? 2.75 + Math.sin(now / 5200) * 0.08 : 2.8 + Math.sin(T * 0.55) * 0.3;
+      const dx = Math.cos(ang), dy = Math.sin(ang);
+      const tip: V3 = [mx + dx * 6, my + dy * 6, mh + 0.25], tail: V3 = [mx - dx * 2, my - dy * 2, mh + 0.25], cap: V3 = [mx, my, mh + 1.1];
+      line([mx, my, mh + 0.25], tip, NUM, 1.6, mA); line([mx, my, mh + 0.25], tail, NUM, 1.6, mA);
+      line(cap, tip, NUM, 0.7, mA * 0.6); line(cap, tail, NUM, 0.7, mA * 0.6); line([mx, my, mh], cap, NUM, 1.2, mA);
+      // karşı ağırlık
+      const cw = lerp3([mx, my, mh + 0.25], tail, 0.85);
+      line([cw[0], cw[1], cw[2] - 0.2], [cw[0], cw[1], cw[2] + 0.1], NUM, 5, mA * 0.8);
+      // araba + halat + yük
+      const r = done ? 3.4 : 2.6 + Math.sin(T * 1.1) * 1.8;
+      const tr: V3 = [mx + dx * r, my + dy * r, mh + 0.25];
+      const hookZ = done ? mh - 0.6 : Math.max(top + 0.3, mh - 0.5 - (0.5 + 0.5 * Math.sin(T * 1.6)) * (mh - top - 0.6));
+      line(tr, [tr[0], tr[1], hookZ], W, 0.7, mA * 0.8);
+      dot(tr, 2.2, W, mA);
+      if (!done) {
+        const b: V3 = [tr[0] - 0.22, tr[1] - 0.12, hookZ - 0.28];
+        poly([[b[0], b[1], b[2]], [b[0] + 0.44, b[1], b[2]], [b[0] + 0.44, b[1], b[2] + 0.22], [b[0], b[1], b[2] + 0.22]], NUM, 0.75 * mA);
+      }
+      // uç ışığı
+      dot(tip, 2.4, '#ff6b6b', mA * (Math.sin(now / 260) > 0 ? 1 : 0.25));
+      // kot etiketi
+      const [lx, ly] = P([BX + 0.15, 0, top]);
+      const fl = Math.round(top / FH);
+      if (fl > 0) {
+        ctx.setLineDash([2, 4]); line([BX + 0.1, 0, top], [BX + 0.9, -0.5, top], DIM, 0.8, 0.6 * fade); ctx.setLineDash([]);
+        const [tx, ty] = P([BX + 0.9, -0.5, top]);
+        text(`+${(fl * 3.2).toFixed(1)} m  ·  ${String(fl).padStart(2, '0')}/${NF}`, tx + 6, ty, DIM, 0.85 * fade);
+        void lx; void ly;
+      }
+    }
+    ctx.globalAlpha = 1;
+    if (visible && !reduce) raf = requestAnimationFrame(frame);
+  }
+  const onMove = (e: PointerEvent) => { mX = (e.clientX / innerWidth - 0.5) * 0.18; };
+  const ro = new ResizeObserver(() => { size(); if (reduce) frame(performance.now()); });
+  ro.observe(cv);
+  const ob = new IntersectionObserver(([e]) => { visible = e.isIntersecting; cancelAnimationFrame(raf); if (visible) raf = requestAnimationFrame(frame); });
+  ob.observe(cv);
+  addEventListener('pointermove', onMove, { passive: true });
+  size(); frame(performance.now());
+  return () => { cancelAnimationFrame(raf); ro.disconnect(); ob.disconnect(); removeEventListener('pointermove', onMove); };
+}
+
+// Sabitli kahraman: kaydırma ilerlemesi --lp (0 → 1), aşamalar sırayla açılır (.on)
+function heroPin(hx: HTMLElement) {
+  const cv = hx.querySelector<HTMLCanvasElement>('canvas');
+  const steps = [...hx.querySelectorAll<HTMLElement>('[data-at]')];
+  const stick = hx.querySelector<HTMLElement>('.lx-stick');
+  const pinned = () => !!stick && getComputedStyle(stick).position === 'sticky';
+  let raf = 0;
+  const f = () => {
+    raf = 0;
+    if (!pinned()) { hx.style.setProperty('--lp', '0'); if (cv) (cv as any).hz = 0; steps.forEach((el) => el.classList.add('on')); return; }
+    const r = hx.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
+    hx.style.setProperty('--lp', p.toFixed(4));
+    if (cv) (cv as any).hz = p;
+    steps.forEach((el) => el.classList.toggle('on', p >= +(el.dataset.at || 0)));
+  };
+  const on = () => { if (!raf) raf = requestAnimationFrame(f); };
+  const mv = (e: PointerEvent) => { const r = hx.getBoundingClientRect(); hx.style.setProperty('--mx', `${e.clientX - r.left}px`); hx.style.setProperty('--my', `${e.clientY - r.top}px`); };
+  f();
+  addEventListener('scroll', on, { passive: true }); addEventListener('resize', on);
+  hx.addEventListener('pointermove', mv, { passive: true });
+  return () => { removeEventListener('scroll', on); removeEventListener('resize', on); hx.removeEventListener('pointermove', mv); cancelAnimationFrame(raf); };
+}
+
+// Araç vitrini: masaüstünde bölüm sabitlenir, kartlar dikey kaydırmayla yana akar
+function toolTrack(sec: HTMLElement) {
+  const track = sec.querySelector<HTMLElement>('.lt-track');
+  if (!track) return () => {};
+  let raf = 0;
+  const f = () => {
+    raf = 0;
+    const wide = matchMedia('(min-width: 901px)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const over = Math.max(0, track.scrollWidth - track.clientWidth);
+    if (!wide || !over) { sec.style.removeProperty('--lt-h'); track.style.transform = ''; sec.classList.remove('pin'); return; }
+    sec.classList.add('pin');
+    sec.style.setProperty('--lt-h', `${over}px`);
+    const r = sec.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
+    track.style.transform = `translate3d(${(document.documentElement.dir === 'rtl' ? 1 : -1) * p * over}px,0,0)`;
+    sec.style.setProperty('--ltp', p.toFixed(3));
+  };
+  const on = () => { if (!raf) raf = requestAnimationFrame(f); };
+  f();
+  addEventListener('scroll', on, { passive: true }); addEventListener('resize', on);
+  return () => { removeEventListener('scroll', on); removeEventListener('resize', on); cancelAnimationFrame(raf); };
+}
+
+export function landing(): () => void {
+  const hx = document.querySelector<HTMLElement>('[data-lx]');
+  if (!hx) return () => {};
+  const out: (() => void)[] = [];
+  const cv = hx.querySelector<HTMLCanvasElement>('#lx-cv');
+  if (cv) out.push(tower(cv));
+  out.push(heroPin(hx));
+  const lt = document.querySelector<HTMLElement>('[data-lt]');
+  if (lt) out.push(toolTrack(lt));
+  return () => out.forEach((c) => c());
+}

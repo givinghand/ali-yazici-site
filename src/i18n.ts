@@ -1,4 +1,4 @@
-// Diller. TR ve EN sitenin tamamını taşır; DE/FR/ES/AR/RU ana sayfa, proje dosyaları ve CV'yi taşır.
+// Diller. TR ve EN sitenin tamamını taşır; DE/FR/ES/AR/RU ana sayfa, Hakkımda, proje dosyaları ve CV'yi taşır.
 // Yeni dillerin metinleri src/data/i18n/<dil>.json içindedir:
 //   ui: İngilizce arayüz metni → çeviri (bileşenlerdeki T('Türkçe', 'English') çağrıları buradan okunur)
 //   cv: cv.json'daki İngilizce alanın yolu → [İngilizce metnin özeti, çeviri]; İngilizce metin değişirse
@@ -44,6 +44,7 @@ export const locale = (l: Lang) => langInfo(l).locale;
 
 const PAIRS: [string, string][] = [
   ['/', '/en'],
+  ['/hakkimda', '/en/about'],
   ['/araclar', '/en/tools'],
   ['/araclar/asrs-anahtar-teslim', '/en/tools/asrs-turnkey'],
   ['/araclar/fiyat-farki', '/en/tools/price-escalation'],
@@ -71,17 +72,17 @@ export function altOf(path: string, lang: Lang): string {
 // Herhangi bir dildeki yolun Türkçe karşılığı
 function toTr(p: string): string {
   const m = p.match(/^\/(de|fr|es|ar|ru)(\/.*)?$/);
-  if (m) { const r = m[2] || ''; return r.startsWith('/projects/') ? '/projeler/' + r.slice(10) : '/'; }
+  if (m) { const r = m[2] || ''; return r.startsWith('/projects/') ? '/projeler/' + r.slice(10) : r === '/about' ? '/hakkimda' : '/'; }
   if (p === '/en' || p.startsWith('/en/')) return altOf(p, 'en');
   return p;
 }
-// Bir sayfanın tüm dillerdeki karşılıkları. Yeni diller yalnızca ana sayfa ve proje dosyalarını taşır.
+// Bir sayfanın tüm dillerdeki karşılıkları. Yeni diller yalnızca ana sayfa, Hakkımda ve proje dosyalarını taşır.
 export function alternates(path: string, lang: Lang): Partial<Record<Lang, string>> {
   const p = path.replace(/\/+$/, '') || '/';
   const trp = lang === 'tr' ? p : toTr(p);
   const out: Partial<Record<Lang, string>> = { tr: trp, en: altOf(trp, 'tr') };
   const proj = trp.startsWith('/projeler/') ? trp.slice(10) : null;
-  if (trp === '/' || proj) for (const x of XLANGS) out[x] = proj ? `/${x}/projects/${proj}` : `/${x}`;
+  if (trp === '/' || trp === '/hakkimda' || proj) for (const x of XLANGS) out[x] = proj ? `/${x}/projects/${proj}` : trp === '/' ? `/${x}` : `/${x}/about`;
   return out;
 }
 // Dile göre yol: href('/araclar/fiyat-farki', 'en') → '/en/tools/price-escalation'.
@@ -93,6 +94,7 @@ export const href = (trPath: string, lang: Lang) => {
 };
 // Dilin ana sayfası ve proje kökü
 export const home = (l: Lang) => (l === 'tr' ? '/' : `/${l}`);
+export const about = (l: Lang) => (l === 'tr' ? '/hakkimda' : `/${l}/about`);
 export const projRoot = (l: Lang) => (l === 'tr' ? '/projeler' : `/${l}/projects`);
 export const cvPdf = (l: Lang) => `/cv/Ali_Yazici_CV_${l.toUpperCase()}.pdf`;
 

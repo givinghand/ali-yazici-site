@@ -281,3 +281,4 @@ main .disc > article > b { font-size: min(34px, 100cqi / var(--len, 6) * 1.45); 
 .tl-years b { transition: opacity .8s var(--ease), color .8s, transform .8s var(--ease) }
 .tl-item:not(.seen) .tl-years b { transform: translateY(8px) }
 @media (prefers-reduced-motion: reduce) { .tl-puck { display: none } .tl-rail i { height: 100% } }
+.ozx-by { margin: 14px 0 0; font: 500 13px/1.4 var(--mono); letter-spacing: .04em; color: var(--ink-2) }

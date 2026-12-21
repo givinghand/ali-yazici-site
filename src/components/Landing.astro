@@ -7,24 +7,17 @@ import '../styles/landing.css';
 import Icon from './Icon.astro';
 import PostCover from './PostCover.astro';
 import { getCollection } from 'astro:content';
-import { cv, fmtDate, EMAIL, LINKEDIN } from '../data/site';
-import { FULL_NAME } from '../data/person';
+import { fmtDate } from '../data/site';
 import { tools, toolStatus, toolText } from '../data/tools';
 import { TERMS } from '../data/sozluk';
 import { SABLONLAR } from '../data/sablonlar';
+import { STAGES } from '../data/rehber';
 import { enSlug } from '../data/enslugs';
-import { tt, href, about, catName, cvPdf, type Lang } from '../i18n';
+import { tt, href, catName, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
-const t = cv[lang];
 const tr = lang === 'tr';
-const ab = about(lang);
-const decSep = /^(tr|de|fr|es|ru)$/.test(lang) ? ',' : '.';
-const metricTxt = (m: any) => (m.dec ? String(m.value).replace('.', decSep) : String(m.value));
-const byAuto = (a: string) => t.metrics.find((m: any) => m.auto === a);
-const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.find((m: any) => !m.auto)].filter(Boolean);
-const budget = byAuto('budget');
 
 // Yazılar: bu dildeki en yeniler (ek dillerde İngilizce)
 const posts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/'))))
@@ -39,42 +32,54 @@ const live = tools.filter((x) => x.status !== 'planned');
 const next = tools.filter((x) => x.status === 'planned');
 
 const id = tr ? { exp: 'kesfet', tools: 'araclar', news: 'guncel' } : { exp: 'explore', tools: 'tools', news: 'latest' };
-const words = [
-  [T('Maliyet', 'Cost'), T('Keşiften kesin hesaba; her kalemin miktarı, birim fiyatı ve kaynağı belli.', 'From estimate to final account; every item with its quantity, unit rate and source.')],
-  [T('Program', 'Programme'), T('İş programı, kritik yol ve nakit akışı aynı tabloda.', 'Work programme, critical path and cash flow on one sheet.')],
-  [T('Saha', 'Site'), T('Taşeron, kalite ve imalat; sahadan masaya.', 'Subcontractors, quality and production; from site to desk.')],
+const rh = (x: string) => href(x, lang);
+const sab = SABLONLAR.slice(0, 3).map((s) => ({ h: rh('/sablonlar'), n: tr ? s.tr[0] : s.en[0], g: '.xlsx' }));
+// Kahraman: üç aşama (Hesapla, Öğren, Uygula); her aşamada sitenin ilgili bölümüne bağlantılar
+const phases = [
+  { w: T('Hesapla', 'Calculate'), d: T('Maliyet, hakediş ve fiyat farkı hesapları tarayıcıda; canlı kur ve resmî endekslerle, her sonuç kaynağıyla.', 'Cost, payment and escalation calculations in the browser, with live rates and official indices; every result with its source.'),
+    links: live.map((x) => ({ h: rh(`/araclar/${x.slug}`), n: toolText(x, lang).name, g: toolText(x, lang).tags[0] })), go: [rh('/araclar'), T('Tüm araçlar', 'All tools')] },
+  { w: T('Öğren', 'Learn'), d: T('İhaleden kesin hesaba, işin akışına göre sıralanmış yazılar, rehber ve sözlük.', 'Posts, a guide and a glossary, ordered the way the work flows from tender to final account.'),
+    links: [{ h: rh('/rehber'), n: T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide'), g: T('Rehber', 'Guide') }, { h: rh('/sozluk'), n: T('İnşaat yönetimi sözlüğü', 'Construction management glossary'), g: `${TERMS.length} ${T('terim', 'terms')}` },
+      ...latest.slice(0, 2).map((p) => ({ h: postHref(p), n: p.data.title, g: catName(p.data.category, lang) }))], go: [rh('/yazilar'), T('Tüm yazılar', 'All posts')] },
+  { w: T('Uygula', 'Apply'), d: T('Formülleri hazır Excel şablonları ve teknik makaleler; indirip kendi projenize uyarlayın.', 'Excel templates with ready formulas and technical papers; download and adapt them to your project.'),
+    links: [...sab, ...(pub ? [{ h: pubHref, n: pub.data.title, g: T('Makale', 'Paper') }] : [])], go: [rh('/sablonlar'), T('Tüm şablonlar', 'All templates')] },
 ];
 const doors = [
-  { h: ab, n: '01', ic: 'portfolio', k: T('Profil', 'Profile'), title: T('Hakkımda', 'About'), text: T('Türkiye, Katar ve Yeni Zelanda’da yedi rol: projeler, firmalar, eğitim, sertifikalar ve referanslar.', 'Seven roles in Türkiye, Qatar and New Zealand: projects, companies, education, certifications and references.'), stat: [[metricTxt(budget) + budget.suffix, T('proje portföyü', 'project portfolio')], ['3', T('ülke', 'countries')]], go: T('Profili incele', 'View profile') },
-  { h: href('/araclar', lang), n: '02', ic: 'cost', k: T('Araçlar', 'Tools'), title: T('Hesap motorları', 'Cost engines'), text: T('Maliyet, hakediş ve fiyat farkı hesapları tarayıcıda; canlı TCMB kurları ve resmî TÜİK endeksleriyle.', 'Cost, progress payment and escalation calculations in the browser, with live central-bank rates and official indices.'), stat: [[String(live.length), T('hesap aracı', 'calculators')], [String(SABLONLAR.length), T('Excel şablonu', 'Excel templates')]], go: T('Araçlara git', 'Open tools') },
-  { h: href('/yazilar', lang), n: '03', ic: 'doc', k: T('Yazılar', 'Posts'), title: T('Sahadan notlar', 'Notes from the site'), text: T('Hakediş, metraj, iş programı ve kalite üzerine sade, uygulamaya dönük yazılar ve rehberler.', 'Plain, practical posts and guides on progress payments, take-off, programming and quality.'), stat: [[String(posts.length), T('yazı', 'posts')], [String(TERMS.length), T('terimlik sözlük', 'glossary terms')]], go: T('Yazıları oku', 'Read posts') },
-  { h: href('/yayinlar', lang), n: '04', ic: 'paper', k: T('Yayınlar', 'Publications'), title: T('Teknik makaleler', 'Technical papers'), text: T('Maliyet modelleri ve yöntem notları; kaynakları ve sürümleriyle.', 'Cost models and method notes, with sources and versions.'), stat: [[String(pubAll.filter((p) => p.data.lang === 'tr').length), T('makale', 'papers')]], go: T('Yayınlara git', 'Open publications') },
+  { h: rh('/araclar'), ic: 'cost', k: T('Araçlar', 'Tools'), title: T('Hesap motorları', 'Cost engines'), text: T('ASRS depo maliyeti, Yİ-ÜFE fiyat farkı, yapı yaklaşık maliyeti ve kaba yapı metrajı; ücretsiz, kayıt gerektirmez.', 'ASRS warehouse cost, price escalation, building unit cost and frame quantities; free, no sign-up.'), stat: [String(live.length), T('hesap aracı', 'calculators')], go: T('Araçlara git', 'Open tools') },
+  { h: rh('/yazilar'), ic: 'doc', k: T('Yazılar', 'Posts'), title: T('Sahadan notlar', 'Notes from the site'), text: T('Hakediş, metraj, iş programı, taşeron ve kalite üzerine sade, uygulamaya dönük yazılar.', 'Plain, practical posts on payments, take-off, programming, subcontractors and quality.'), stat: [String(posts.length), T('yazı', 'posts')], go: T('Yazıları oku', 'Read posts') },
+  { h: rh('/rehber'), ic: 'time', k: T('Rehber', 'Guide'), title: T('Adım adım rehber', 'Step-by-step guide'), text: T('Yeni başlayanlar için: ihaleden kesin hesaba, hangi yazıyı ve aracı ne zaman kullanacağınız.', 'For newcomers: which post and tool to use at each step, from tender to final account.'), stat: [String(STAGES.length), T('aşama', 'stages')], go: T('Rehbere git', 'Open guide') },
+  { h: rh('/yayinlar'), ic: 'paper', k: T('Yayınlar', 'Publications'), title: T('Teknik makaleler', 'Technical papers'), text: T('Maliyet modelleri ve yöntem notları; kaynakları ve sürümleriyle.', 'Cost models and method notes, with sources and versions.'), stat: [String(pubAll.filter((p) => p.data.lang === 'tr').length), T('makale', 'papers')], go: T('Yayınlara git', 'Open publications') },
+  { h: rh('/sablonlar'), ic: 'calc', k: T('Şablonlar', 'Templates'), title: T('Excel şablonları', 'Excel templates'), text: T('Hakediş icmali, günlük rapor, nakit akışı, kazanılmış değer ve daha fazlası; formülleriyle.', 'Payment summary, daily report, cash flow, earned value and more; with formulas.'), stat: [String(SABLONLAR.length), T('şablon', 'templates')], go: T('Şablonlara git', 'Open templates') },
+  { h: rh('/sozluk'), ic: 'check', k: T('Sözlük', 'Glossary'), title: T('İnşaat yönetimi sözlüğü', 'Construction management glossary'), text: T('Hakedişten kritik yola, sahada geçen terimlerin kısa ve net tanımları.', 'Short, clear definitions of the terms used on site, from payments to critical path.'), stat: [String(TERMS.length), T('terim', 'terms')], go: T('Sözlüğe git', 'Open glossary') },
 ];
 ---
 <Base lang={lang} darkTop>
-  <!-- Kahraman: kat kat yükselen yapı; kaydırdıkça üç kelime ve rakamlar gelir -->
-  <section class="lx" data-nav-dark data-lx>
+  <!-- Kahraman: kaydırdıkça yükselen yapı; Hesapla, Öğren, Uygula aşamaları sırayla açılır -->
+  <section class="lx" data-nav-dark data-lx data-ph="0">
     <div class="lx-stick">
       <div class="lx-bg" aria-hidden="true"><i class="lx-a1"></i><i class="lx-a2"></i><span class="lx-grid"></span><span class="lx-spot"></span></div>
-      <canvas id="lx-cv" role="img" aria-label={T('Kat kat yükselen bir yapı ve kule vinç çizimi', 'Drawing of a building rising floor by floor with a tower crane')}></canvas>
+      <canvas id="lx-cv" role="img" aria-label={T('Kaydırdıkça kat kat yükselen bir yapı ve kule vinç çizimi', 'Drawing of a building rising floor by floor with a tower crane as you scroll')}></canvas>
       <div class="lx-copy">
-        <p class="lx-eye"><b></b>{FULL_NAME} · {t.title}</p>
-        <h1 class="lx-h">
-          <span class="lx-hl"><span>{T('Maliyet, program', 'Cost, programme')}</span></span>
-          <span class="lx-hl"><span>{T('ve saha;', 'and site,')} <em>{T('tek elden.', 'in one hand.')}</em></span></span>
-        </h1>
-        <p class="lx-lede">{T('İnşaat maliyeti, hakediş ve şantiye yönetimi için hesap araçları, rehberler ve sahadan notlar. Ali K. Yazıcı’nın kişisel sitesi.', 'Calculators, guides and site notes on construction cost, progress payments and site management. The personal site of Ali K. Yazıcı.')}</p>
-        <div class="lx-cta">
-          <a class="btn red mag" href={href('/araclar', lang)}>{T('Araçları keşfet', 'Explore the tools')} <span class="ar">→</span></a>
-          <a class="lx-link" href={ab}>{T('Hakkımda', 'About me')} <span class="ar">→</span></a>
+        <h1 class="lx-h" data-nosplit>{phases.map((p, i) => <span class="lx-w" style={`--i:${i}`}><span>{p.w}.</span></span>)}</h1>
+        <div class="lx-panes">
+          <div class="lx-pane p0">
+            <p class="lx-lede">{T('İnşaat maliyeti, hakediş ve şantiye yönetimi için ücretsiz hesap araçları, adım adım rehber, Excel şablonları ve teknik makaleler.', 'Free calculators, a step-by-step guide, Excel templates and technical papers on construction cost, progress payments and site management.')}</p>
+            <div class="lx-cta">
+              <a class="btn red mag" href={rh('/araclar')}>{T('Araçlara göz at', 'Browse the tools')} <span class="ar">→</span></a>
+              <a class="lx-link" href={rh('/rehber')}>{T('Rehberle başla', 'Start with the guide')} <span class="ar">→</span></a>
+            </div>
+          </div>
+          {phases.map((p, i) => (
+            <div class={`lx-pane p${i + 1}`}>
+              <p class="lx-pn"><b>{String(i + 1).padStart(2, '0')}</b> / 03</p>
+              <p class="lx-pd">{p.d}</p>
+              <ul class="lx-pl">{p.links.slice(0, 4).map((l, k) => <li style={`--k:${k}`}><a href={l.h} tabindex="-1"><span dir="auto">{l.n}</span><small>{l.g}</small></a></li>)}</ul>
+              <a class="lx-pgo" href={p.go[0]} tabindex="-1">{p.go[1]} <span class="ar">→</span></a>
+            </div>
+          ))}
         </div>
       </div>
-      <ol class="lx-words">
-        {words.map(([w, d], i) => <li data-at={(0.18 + i * 0.17).toFixed(2)} style={`--i:${i}`}><b>{String(i + 1).padStart(2, '0')}</b><strong>{w}.</strong><span>{d}</span></li>)}
-      </ol>
-      <ul class="lx-stats" data-at="0.7">
-        {specs.map((m: any, i: number) => <li style={`--i:${i}`}><strong>{metricTxt(m)}<em>{m.suffix}</em></strong><span>{m.label}</span></li>)}
-      </ul>
+      <div class="lx-hud" aria-hidden="true">{phases.map(() => <i><u></u></i>)}</div>
       <a class="lx-cue" href={`#${id.exp}`}><i></i><span>{T('Aşağı kaydırın', 'Scroll down')}</span></a>
     </div>
   </section>
@@ -82,18 +87,18 @@ const doors = [
   <!-- Keşfet: sitenin dört bölümü -->
   <section id={id.exp} class="band wrap lx-sec anchor">
     <div class="head rv">
-      <div><p class="kicker">{T('Bu sitede', 'On this site')}</p><h2>{T('Dört kapı,', 'Four doors,')} <br />{T('tek disiplin.', 'one discipline.')}</h2></div>
-      <p>{T('Kim olduğumu merak edenler Hakkımda’ya, hesap yapmak isteyenler Araçlar’a, okumak isteyenler Yazılar’a.', 'Curious who I am? Go to About. Need a number? Tools. Want to read? Posts.')}</p>
+      <div><p class="kicker">{T('Bu sitede', 'On this site')}</p><h2>{T('Ne arıyorsanız,', 'Whatever you need,')} <br />{T('buradan başlayın.', 'start here.')}</h2></div>
+      <p>{T('Hesap yapmak için araçlar, okumak için yazılar ve rehber, işe hemen başlamak için şablonlar.', 'Tools to calculate, posts and a guide to read, templates to get started right away.')}</p>
     </div>
     <div class="lx-doors">
       {doors.map((d, i) => (
         <a class:list={['lx-door rv', `d${i}`]} href={d.h} style={`--rd:${i * 0.08}s`}>
-          <span class="lx-dn" aria-hidden="true">{d.n}</span>
+          <span class="lx-dn" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
           <Icon name={d.ic} />
           <p class="lx-dk">{d.k}</p>
           <h3>{d.title}</h3>
           <p class="lx-dt">{d.text}</p>
-          <dl>{d.stat.map(([v, l]) => <div><dt>{v}</dt><dd>{l}</dd></div>)}</dl>
+          <dl><div><dt>{d.stat[0]}</dt><dd>{d.stat[1]}</dd></div></dl>
           <span class="lx-go">{d.go} <span class="ar">→</span></span>
         </a>
       ))}
@@ -176,17 +181,10 @@ const doors = [
         )}
       </ol>
     </div>
-    <div class="lx-end rv">
-      <div>
-        <p class="kicker">{T('Daha fazlası', 'More')}</p>
-        <p class="lx-end-t">{T('Projeler, firmalar ve referansların tamamı Hakkımda sayfasında.', 'All projects, companies and references are on the About page.')}</p>
-      </div>
-      <div class="lx-end-a">
-        <a class="btn red mag" href={ab}>{T('Hakkımda', 'About me')} <span class="ar">→</span></a>
-        <a class="btn" href={cvPdf(lang)} download>{T('CV indir (PDF)', 'Download CV (PDF)')} <span class="ar">↓</span></a>
-        <a class="lx-mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
-        {LINKEDIN && <a class="lx-mail" href={LINKEDIN} rel="me noopener">LinkedIn</a>}
-      </div>
-    </div>
+    <a class="lx-end rv" href={rh('/rehber')}>
+      <span class="lx-end-k">{T('Yeni başlıyorsanız', 'New to this?')}</span>
+      <span class="lx-end-t">{T('Şantiyede kim ne yapar, para ve iş nasıl döner? Rehber, yazıları ve araçları işin sırasına göre dizer.', 'Who does what on site, and how do money and work flow? The guide puts posts and tools in the order the work happens.')}</span>
+      <span class="btn red">{T('Rehbere git', 'Open guide')} <span class="ar">→</span></span>
+    </a>
   </section>
 </Base>

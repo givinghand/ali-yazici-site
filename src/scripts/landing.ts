@@ -1,7 +1,7 @@
-// Ana sayfa (landing) kahramanı: kat kat yükselen bir yapı ve kule vinç, pafta çizimi.
-// Döngü: temel → kolonlar ve döşemeler kat kat → cephe → ışıklar; tamamlanınca bir süre bekler, söner, baştan başlar.
-// Masaüstünde bölüm sabitlenir; kaydırma ilerlemesi (--lp) metin aşamalarını ve kameranın yaklaşmasını yönetir,
-// kurulumu da ileri sarar. Mobilde ve hareket azaltıldığında sabitleme yok, içerik alt alta akar.
+// Ana sayfa kahramanı: kat kat yükselen bir yapı ve kule vinç, pafta çizimi.
+// Bölüm her ekranda sabitlenir; yapının kat sayısı kaydırmaya bağlıdır (aşağı kaydırınca yükselir, yukarıda geri iner).
+// Açılışta ilk katlar kendiliğinden kurulur; vinç her zaman çalışır. Sonda pencereler yanar.
+// Hareket azaltıldığında sabitleme yok, yapı tamamlanmış çizilir ve içerik alt alta akar.
 type V3 = [number, number, number];
 
 function tower(cv: HTMLCanvasElement) {
@@ -11,20 +11,18 @@ function tower(cv: HTMLCanvasElement) {
   // yapı: 4 × 3 aks, 16 kat; çekirdek ortada
   const BX = 4, BY = 3, NF = 16, FH = 0.5, CX = BX / 2, CY = BY / 2;
   const MAST: [number, number] = [BX + 1.3, CY + 0.2];
-  const F0 = 0.8, FD = 0.42, CYCLE = 24, FADE = 1.4;
+  const F0 = 0.8, FD = 0.42;
   const DONE = F0 + NF * FD + 1.2;
   let w = 0, h = 0, dpr = 1, s = 30, cx = 0, cy = 0, s0 = 30, s1 = 40, cx0 = 0, cx1 = 0, cy0 = 0, cy1 = 0;
-  let yaw = -0.55, t0 = performance.now(), raf = 0, visible = true, mX = 0;
+  let yaw = -0.55, t0 = performance.now(), raf = 0, visible = true, mX = 0, bk = 0;
   const size = () => {
     const r = cv.getBoundingClientRect();
     dpr = Math.min(devicePixelRatio || 1, 2);
     w = r.width; h = r.height;
     cv.width = w * dpr; cv.height = h * dpr;
     const wide = w > 900;
-    s0 = wide ? Math.min(h / 12, w * 0.032) : Math.min(w / 11, h / 16);
-    s1 = wide ? Math.min(h / 11.5, w * 0.036) : s0;
-    cx0 = wide ? w * 0.7 : w * 0.56; cx1 = wide ? w * 0.68 : cx0;
-    cy0 = wide ? h * 0.86 : h - s0 * 1.6; cy1 = wide ? h * 0.9 : cy0;
+    if (wide) { s0 = Math.min(h / 12, w * 0.032); s1 = Math.min(h / 10.5, w * 0.037); cx0 = w * 0.72; cx1 = w * 0.7; cy0 = h * 0.86; cy1 = h * 0.9; }
+    else { s0 = s1 = Math.min(w / 11, h / 23); cx0 = cx1 = w * 0.47; cy0 = cy1 = h * 0.6; }
     s = s0; cx = cx0; cy = cy0;
   };
   const P = ([x, y, z]: V3): [number, number] => {
@@ -66,13 +64,13 @@ function tower(cv: HTMLCanvasElement) {
     const hz = (cv as any).hz || 0;
     const k = io3(hz / 0.7);
     s = s0 + (s1 - s0) * k; cx = cx0 + (cx1 - cx0) * k; cy = cy0 + (cy1 - cy0) * k;
-    // kaydırma kurulumu ileri sarar (geri almaz)
-    if (!reduce && hz > 0.01) {
-      const need = DONE * io3(hz / 0.8), cur = ((now - t0) / 1000) % CYCLE;
-      if (need > cur && cur < DONE) t0 = now - need * 1000;
-    }
-    const T = reduce ? DONE + 3 : ((now - t0) / 1000) % CYCLE;
-    const fade = 1 - cl((T - (CYCLE - FADE)) / FADE);
+    // kurulum: açılışta ilk dört kat kendiliğinden, sonrası kaydırmayla (yumuşatılarak)
+    const auto = ease((now - t0) / 2400) * 0.3;
+    const want = reduce ? 1 : Math.max(auto, Math.min(1, 0.3 + hz * 0.82));
+    bk += (want - bk) * (reduce ? 1 : 0.09);
+    const T = F0 * 0.6 + bk * (DONE - F0 * 0.6);
+    const lit = cl((hz - 0.82) / 0.16);
+    const fade = 1;
     yaw += ((-0.55 + mX + Math.sin(now / 9000) * 0.06) - yaw) * 0.04;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
@@ -112,10 +110,9 @@ function tower(cv: HTMLCanvasElement) {
         poly([[BX, 0, z0], [BX, BY, z0], [BX, BY, z1], [BX, 0, z1]], '#8fb6ff', 0.06 * gk * fade);
         for (let i = 0; i < BX; i++) line([i + 0.5, 0, z0 + 0.06], [i + 0.5, 0, z1 - 0.06], ACC, 0.6, 0.35 * gk * fade);
         for (let j = 0; j < BY; j++) line([BX, j + 0.5, z0 + 0.06], [BX, j + 0.5, z1 - 0.06], ACC, 0.6, 0.3 * gk * fade);
-        // ışıklar: yapı tamamlanınca pencereler tek tek yanar
-        const lt = T - DONE;
+        // ışıklar: kaydırmanın sonunda pencereler tek tek yanar
         for (let i = 0; i < BX + BY; i++) {
-          const lk = cl((lt - lights[f][i] * 3.5) / 0.4);
+          const lk = reduce ? 1 : cl((lit - lights[f][i] * 0.8) / 0.2);
           if (lk <= 0 || lights[f][(i + 3) % (BX + BY)] < 0.3) continue;
           const pts: V3[] = i < BX
             ? [[i + 0.12, 0, z0 + 0.1], [i + 0.88, 0, z0 + 0.1], [i + 0.88, 0, z1 - 0.12], [i + 0.12, 0, z1 - 0.12]]
@@ -137,8 +134,9 @@ function tower(cv: HTMLCanvasElement) {
       const mA = 0.9 * craneK * fade;
       for (const [dx, dy] of [[-0.14, -0.14], [0.14, -0.14], [0.14, 0.14], [-0.14, 0.14]]) grow([mx + dx, my + dy, 0], [mx + dx, my + dy, mh], craneK, NUM, 1.2, mA);
       for (let z = 0, f = 0; z < mh - 0.3; z += 0.3, f ^= 1) line([mx - 0.14, my + (f ? 0.14 : -0.14), z], [mx - 0.14, my + (f ? -0.14 : 0.14), z + 0.3], NUM, 0.5, mA * 0.45);
-      const done = T > DONE;
-      const ang = done ? 2.75 + Math.sin(now / 5200) * 0.08 : 2.8 + Math.sin(T * 0.55) * 0.3;
+      const done = T >= DONE - 0.3;
+      const tt = now / 1000;
+      const ang = 2.8 + Math.sin(tt * 0.45) * (done ? 0.1 : 0.3);
       const dx = Math.cos(ang), dy = Math.sin(ang);
       const tip: V3 = [mx + dx * 6, my + dy * 6, mh + 0.25], tail: V3 = [mx - dx * 2, my - dy * 2, mh + 0.25], cap: V3 = [mx, my, mh + 1.1];
       line([mx, my, mh + 0.25], tip, NUM, 1.6, mA); line([mx, my, mh + 0.25], tail, NUM, 1.6, mA);
@@ -147,9 +145,9 @@ function tower(cv: HTMLCanvasElement) {
       const cw = lerp3([mx, my, mh + 0.25], tail, 0.85);
       line([cw[0], cw[1], cw[2] - 0.2], [cw[0], cw[1], cw[2] + 0.1], NUM, 5, mA * 0.8);
       // araba + halat + yük
-      const r = done ? 3.4 : 2.6 + Math.sin(T * 1.1) * 1.8;
+      const r = 2.8 + Math.sin(tt * 0.8) * (done ? 0.6 : 1.8);
       const tr: V3 = [mx + dx * r, my + dy * r, mh + 0.25];
-      const hookZ = done ? mh - 0.6 : Math.max(top + 0.3, mh - 0.5 - (0.5 + 0.5 * Math.sin(T * 1.6)) * (mh - top - 0.6));
+      const hookZ = Math.max(top + 0.3, mh - 0.5 - (0.5 + 0.5 * Math.sin(tt * 1.2)) * Math.max(0.2, mh - top - 0.6));
       line(tr, [tr[0], tr[1], hookZ], W, 0.7, mA * 0.8);
       dot(tr, 2.2, W, mA);
       if (!done) {
@@ -171,7 +169,7 @@ function tower(cv: HTMLCanvasElement) {
     ctx.globalAlpha = 1;
     if (visible && !reduce) raf = requestAnimationFrame(frame);
   }
-  const onMove = (e: PointerEvent) => { mX = (e.clientX / innerWidth - 0.5) * 0.18; };
+  void DIM; const onMove = (e: PointerEvent) => { mX = (e.clientX / innerWidth - 0.5) * 0.18; };
   const ro = new ResizeObserver(() => { size(); if (reduce) frame(performance.now()); });
   ro.observe(cv);
   const ob = new IntersectionObserver(([e]) => { visible = e.isIntersecting; cancelAnimationFrame(raf); if (visible) raf = requestAnimationFrame(frame); });
@@ -181,28 +179,35 @@ function tower(cv: HTMLCanvasElement) {
   return () => { cancelAnimationFrame(raf); ro.disconnect(); ob.disconnect(); removeEventListener('pointermove', onMove); };
 }
 
-// Sabitli kahraman: kaydırma ilerlemesi --lp (0 → 1), aşamalar sırayla açılır (.on)
+// Sabitli kahraman: kaydırma ilerlemesi --lp (0 → 1) ve etkin aşama data-ph (0: giriş, 1–3: Hesapla, Öğren, Uygula)
 function heroPin(hx: HTMLElement) {
   const cv = hx.querySelector<HTMLCanvasElement>('canvas');
-  const steps = [...hx.querySelectorAll<HTMLElement>('[data-at]')];
   const stick = hx.querySelector<HTMLElement>('.lx-stick');
+  const panes = [...hx.querySelectorAll<HTMLElement>('.lx-pane')];
   const pinned = () => !!stick && getComputedStyle(stick).position === 'sticky';
-  let raf = 0;
+  let raf = 0, ph = -1;
+  const setPh = (n: number) => {
+    if (n === ph) return;
+    ph = n; hx.dataset.ph = String(n);
+    panes.forEach((el, i) => { const on = i === n; el.toggleAttribute('inert', !on); el.querySelectorAll('a').forEach((a) => a.removeAttribute('tabindex')); });
+  };
   const f = () => {
     raf = 0;
-    if (!pinned()) { hx.style.setProperty('--lp', '0'); if (cv) (cv as any).hz = 0; steps.forEach((el) => el.classList.add('on')); return; }
+    if (!pinned()) { hx.style.setProperty('--lp', '1'); if (cv) (cv as any).hz = 1; hx.dataset.ph = 'all'; panes.forEach((el) => el.removeAttribute('inert')); return; }
     const r = hx.getBoundingClientRect();
     const p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
     hx.style.setProperty('--lp', p.toFixed(4));
     if (cv) (cv as any).hz = p;
-    steps.forEach((el) => el.classList.toggle('on', p >= +(el.dataset.at || 0)));
+    document.documentElement.classList.toggle('in-lx', r.bottom > innerHeight + 2);
+    setPh(p < 0.1 ? 0 : p < 0.4 ? 1 : p < 0.7 ? 2 : 3);
+    hx.querySelectorAll<HTMLElement>('.lx-hud u').forEach((u, i) => u.style.transform = `scaleX(${Math.min(1, Math.max(0, (p - 0.1 - i * 0.3) / 0.3)).toFixed(3)})`);
   };
   const on = () => { if (!raf) raf = requestAnimationFrame(f); };
   const mv = (e: PointerEvent) => { const r = hx.getBoundingClientRect(); hx.style.setProperty('--mx', `${e.clientX - r.left}px`); hx.style.setProperty('--my', `${e.clientY - r.top}px`); };
   f();
   addEventListener('scroll', on, { passive: true }); addEventListener('resize', on);
   hx.addEventListener('pointermove', mv, { passive: true });
-  return () => { removeEventListener('scroll', on); removeEventListener('resize', on); hx.removeEventListener('pointermove', mv); cancelAnimationFrame(raf); };
+  return () => { removeEventListener('scroll', on); removeEventListener('resize', on); hx.removeEventListener('pointermove', mv); cancelAnimationFrame(raf); document.documentElement.classList.remove('in-lx'); };
 }
 
 // Araç vitrini: masaüstünde bölüm sabitlenir, kartlar dikey kaydırmayla yana akar

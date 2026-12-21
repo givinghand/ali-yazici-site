@@ -15,7 +15,7 @@ export async function ogCards(): Promise<OgCard[]> {
     { key: 'en-tools', kicker: 'Tools', title: 'Engineering calculations in your browser.', sub: 'Cost, progress payments, price escalation — live CBRT and TurkStat data', lang: 'en' },
     { key: 'yazilar', kicker: 'Yazılar', title: 'Saha notları ve maliyet analizleri.', sub: 'Planlama, hakediş, ihale ve kalite üzerine', lang: 'tr' },
     { key: 'en-posts', kicker: 'Posts', title: 'Site notes and cost analysis.', sub: 'On planning, progress payments, tendering and quality', lang: 'en' },
-    { key: 'en', kicker: 'Ali Kasım Yazıcı', title: 'Cost, programme and site, in one hand.', sub: 'Calculators, guides and site notes on construction cost, payments and site management', lang: 'en' },
+    { key: 'en', kicker: 'alikyazici.com', title: 'Calculate. Learn. Apply.', sub: 'Free calculators, a step-by-step guide, Excel templates and technical papers on construction cost and site management', lang: 'en' },
     { key: 'rehber', kicker: 'Rehber', title: 'Şantiye yöneticisi ve teknik ofis rehberi.', sub: 'İhaleden kesin hesaba, işin akışına göre yazılar, araçlar ve terimler', lang: 'tr' },
     { key: 'en-guide', kicker: 'Guide', title: 'Site manager and technical office guide.', sub: 'From tender to final account: posts, tools and terms in the order the work happens', lang: 'en' },
     { key: 'sozluk', kicker: 'Sözlük', title: 'İnşaat yönetimi sözlüğü.', sub: 'Hakediş, metraj, fiyat farkı, kritik yol, EVM, ASRS ve daha fazlası', lang: 'tr' },

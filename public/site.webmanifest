@@ -1,0 +1,13 @@
+{
+ "name": "Ali K. Yazıcı — İnşaat Maliyet ve Şantiye Yönetimi",
+ "short_name": "Ali K. Yazıcı",
+ "start_url": "/",
+ "scope": "/",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#0e2c4a",
+ "icons": [
+  { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+  { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+ ]
+}

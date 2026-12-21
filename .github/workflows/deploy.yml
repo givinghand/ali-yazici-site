@@ -1,0 +1,83 @@
+# Siteyi derleyip GitHub Pages'e yayınlar.
+# Tetikleyiciler: main'e her push, piyasa verisi iş akışının başarıyla bitmesi, elle çalıştırma.
+name: Yayınla
+
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [Piyasa verisi]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+# En az yetki: yalnızca okuma + Pages'e yayın
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - id: pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - run: npm ci --ignore-scripts
+      - run: npm run build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          GOATCOUNTER: ${{ vars.GOATCOUNTER }}
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      # IndexNow: yeni ve güncellenen sayfaları Bing'e (ve ChatGPT/Copilot aramasına), Yandex'e anında bildirir.
+      # main'e push'ta son 14 günde değişen yazılar ve ana sayfalar, elle çalıştırmada (Actions → Yayınla → Run workflow)
+      # site haritasındaki tüm adresler gönderilir (ör. alan adı değişince). Hata yayını etkilemez.
+      - name: IndexNow
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        env:
+          PAGE_URL: ${{ steps.deploy.outputs.page_url }}
+          ALL: ${{ github.event_name == 'workflow_dispatch' }}
+          KEY: 9514ab44ccf2dcafb2429d60bea08827
+        run: |
+          sleep 30
+          node -e '
+            const base = process.env.PAGE_URL.replace(/\/$/, ""), key = process.env.KEY;
+            (async () => {
+              const xml = await (await fetch(base + "/sitemap-0.xml")).text();
+              const since = Date.now() - 14 * 864e5;
+              const urls = [...xml.matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?/g)]
+                .filter(([, u, m]) => process.env.ALL === "true" || (m && Date.parse(m) >= since) || /^\/(en\/)?(rehber\/|guide\/|sozluk\/|glossary\/)?$/.test(u.slice(base.length) || "/"))
+                .map(([, u]) => u);
+              const host = new URL(base).host;
+              const r = await fetch("https://api.indexnow.org/indexnow", { method: "POST", headers: { "Content-Type": "application/json; charset=utf-8" },
+                body: JSON.stringify({ host, key, keyLocation: base + "/" + key + ".txt", urlList: urls }) });
+              console.log("IndexNow", r.status, urls.length, "adres");
+            })();
+          '

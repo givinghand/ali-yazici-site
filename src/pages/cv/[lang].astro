@@ -1,0 +1,133 @@
+---
+// ATS uyumlu tek tip özgeçmiş. `npm run cv` bunu PDF'e çevirir (public/cv/*.pdf).
+// Kurallar: tek sütun, standart başlıklar, gerçek metin, görsel/ikon/tablo yok, ligatür yok.
+import { cv, EMAIL, LINKEDIN, PUBLIC_SITE, slugify } from '../../data/site';
+import { getCollection } from 'astro:content';
+import { tools, toolText } from '../../data/tools';
+import { LANGS, loc as locL, tt, langInfo, href, projRoot, locale, type Lang } from '../../i18n';
+import plexAr from '../../assets/fonts/plex-arabic-400.woff2?url';
+import plexArB from '../../assets/fonts/plex-arabic-700.woff2?url';
+export function getStaticPaths() { return LANGS.map((l) => ({ params: { lang: l.code } })); }
+const lang = Astro.params.lang as Lang;
+const T = tt(lang);
+const info = langInfo(lang);
+const t = cv[lang];
+const tr = lang === 'tr';
+const L = locL(lang,
+  { sum: 'Profesyonel Özet', key: 'Öne Çıkan Başarılar', exp: 'İş Deneyimi', edu: 'Eğitim', cert: 'Sertifikalar', skills: 'Yetkinlikler', langs: 'Diller', more: 'Üyelikler ve Gönüllülük', refs: 'Referanslar', dig: 'Dijital Araçlar ve Yazılar', reloc: 'yer değişikliğine açık', now: 'Halen', kw: 'Anahtar kelimeler', hon: 'Ödül' },
+  { sum: 'Professional Summary', key: 'Key Achievements', exp: 'Work Experience', edu: 'Education', cert: 'Certifications', skills: 'Skills', langs: 'Languages', more: 'Memberships and Volunteering', refs: 'References', dig: 'Digital Tools and Writing', reloc: 'open to relocation', now: 'Present', kw: 'Keywords', hon: 'Honor' });
+const siteUrl = PUBLIC_SITE;
+const site = PUBLIC_SITE.replace(/^https:\/\//, '');
+const md = (s: string | null) => (s ? `${s.slice(5, 7)}/${s.slice(0, 4)}` : L.now);
+const loc = `${cv.location.city}, ${(cv.countries as any).TR?.[lang] || cv.location.country}`;
+// Paragraf metnini cümle cümle maddeye böl.
+// Kısaltmalardan sonra bölünmez (Mio. USD, тыс. EUR); Kiril ve Arap harfleriyle başlayan cümleler de bölünür.
+const bullets = (s: string) => s.split(/(?<=[.;])(?<!(?<!\p{L})(?:Mio|Mrd|Tsd|ca|inkl|bzw|тыс|млн|млрд)\.)\s+(?=[A-ZÇĞİÖŞÜ0-9А-ЯЁ\u0600-\u06FF])/u).map((x) => x.replace(/[.;]$/, '')).filter(Boolean);
+const caseUrl = (org: string) => `${siteUrl}${projRoot(lang)}/${slugify(org)}`;
+const live = tools.filter((x) => x.status !== 'planned');
+const nPosts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/')))).length;
+const toolsUrl = `${siteUrl}${href('/araclar', lang)}`, postsUrl = `${siteUrl}${href('/yazilar', lang)}`;
+// PDF bilgileri ve alt bilgi (make-pdf.mjs okur)
+const kws = [...new Set([...t.skills.flatMap((g: any) => g.items), ...t.experience.flatMap((e: any) => e.tags)])];
+const pdfMeta = { title: `${cv.name} — ${t.title} — ${T('Özgeçmiş', 'Resume')}`, subject: t.tagline, keywords: kws.join(', '), lang: info.locale, resume: T('Özgeçmiş', 'Resume'), updated: T('Güncelleme', 'Updated') };
+const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` (${T('devam ediyor', 'in progress')})` : ''}`;
+---
+<!DOCTYPE html>
+<html lang={lang} dir={info.dir}>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{cv.name} — {t.title} — {T('Özgeçmiş', 'Resume')}</title>
+<meta name="author" content={cv.name} />
+<meta name="robots" content="noindex" />
+<meta name="x-pdf" content={JSON.stringify(pdfMeta)} />
+<style is:inline set:html={`@font-face { font-family: 'Plex Arabic'; font-weight: 400; src: url(${plexAr}) format('woff2') } @font-face { font-family: 'Plex Arabic'; font-weight: 700; src: url(${plexArB}) format('woff2') }`}></style>
+<style>
+  @page { size: A4; margin: 12mm 15mm 12mm }
+  * { box-sizing: border-box; margin: 0; padding: 0 }
+  body { font: 9.6pt/1.24 Arial, 'Liberation Sans', Helvetica, 'Plex Arabic', sans-serif; color: #111; background: #fff; font-variant-ligatures: none; font-kerning: normal }
+  h1 { font-size: 21pt; line-height: 1.1; letter-spacing: .2pt }
+  .title { font-size: 10.5pt; font-weight: bold; color: #0b5f5a; margin-top: 1.2mm }
+  .contact { margin-top: 1.6mm; font-size: 9.3pt; color: #222 }
+  .contact a, .sub a, p a { color: inherit; text-decoration: none }
+  .contact { font-size: 9pt } .contact a { white-space: nowrap }
+  h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: .6pt; color: #0b5f5a; border-bottom: .3mm solid #0b5f5a; padding-bottom: .7mm; margin: 3.2mm 0 1.4mm }
+  h2 small { text-transform: none; letter-spacing: 0; font-weight: 400; font-size: 8.5pt; color: #555 }
+  p, li { font-size: 9.5pt }
+  ul { padding-inline-start: 4.6mm }
+  li { margin: .25mm 0 }
+  .job { margin-top: 1.9mm; break-inside: avoid-page }
+  .job:first-of-type { margin-top: 0 }
+  .jh { display: flex; justify-content: space-between; gap: 4mm; align-items: baseline }
+  .jh h3 { font-size: 10.4pt }
+  .jh span { white-space: nowrap }
+  .jh span, .sub { font-size: 9.4pt; color: #333 }
+  .sub { margin-bottom: .6mm }
+  .kw { font-size: 9pt; color: #333; margin-top: .6mm }
+  .line { margin: .8mm 0 }
+  .line b { font-weight: bold }
+  @media screen { body { max-width: 178mm; margin: 24px auto; padding: 0 10px } }
+  /* Almanca, Fransızca, İspanyolca ve Rusça metinler daha uzun: iki sayfaya sığması için biraz sıkı dizilir */
+  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) body { line-height: 1.24 }
+  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) :is(p, li) { font-size: 9.05pt }
+  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) h2 { margin: 3mm 0 1.3mm }
+  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) li { margin: .2mm 0 }
+  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) .job { margin-top: 1.8mm }
+  /* Almanca, Fransızca, İspanyolca ve Rusça en uzunları: bir kademe daha sıkı */
+  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) body { line-height: 1.21 }
+  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) :is(p, li) { font-size: 8.95pt }
+  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) .job { margin-top: 1.5mm }
+  html[lang=tr] :is(p, li) { font-size: 9.35pt }
+</style>
+</head>
+<body>
+  <header>
+    <h1>{cv.name}</h1>
+    <p class="title">{t.title} | {t.roles.slice(0, 3).join(' | ')}</p>
+    <p class="contact">
+      {loc} ({L.reloc}) | <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+      {LINKEDIN && <> | <a href={LINKEDIN}>{LINKEDIN.replace(/^https:\/\/(www\.)?/, '')}</a></>}
+      {site && <> | <a href={siteUrl}>{site}</a></>}
+    </p>
+  </header>
+
+  <h2>{L.sum}</h2>
+  <p>{t.summary}</p>
+
+  <h2>{L.key}</h2>
+  <ul>{t.highlights.map((h: any) => <li><b>{h.title}:</b> {h.text}</li>)}</ul>
+
+  <h2>{L.exp}</h2>
+  {t.experience.map((e: any) => (
+    <div class="job">
+      <div class="jh"><h3>{e.role}</h3><span>{md(e.start)} – {md(e.end)}</span></div>
+      <p class="sub"><b><a href={caseUrl(e.org)}>{e.org}</a></b> | {e.place}</p>
+      <ul>{bullets(e.text).map((b) => <li>{b}</li>)}</ul>
+      <p class="kw"><b>{L.kw}:</b> {e.tags.join(', ')}</p>
+    </div>
+  ))}
+
+  <h2>{L.edu}</h2>
+  {t.education.map((e: any) => (
+    <div class="jh line"><span style="color:#111"><b>{e.degree}</b> | {e.school}</span><span>{edu(e)}</span></div>
+  ))}
+
+  <h2>{L.cert}</h2>
+  <p>{t.certifications.map((c: any) => `${c.name}${c.score ? ` (${c.score}/${c.max})` : ''}${c.issuer ? ` – ${c.issuer}` : ''}`).join('; ')}</p>
+
+  <h2>{L.skills}</h2>
+  {t.skills.map((g: any) => <p class="line"><b>{g.group}:</b> {g.items.join(', ')}</p>)}
+
+  <h2>{L.dig}</h2>
+  <p>{T('Tarayıcıda çalışan, TCMB ve TÜİK verisini otomatik çeken hesap araçları: ', 'Browser-based calculation tools that pull CBRT and TurkStat data automatically: ')}{live.map((x) => toolText(x, lang).name).join(', ')} (<a href={toolsUrl}>{toolsUrl.replace(/^https:\/\//, '')}</a>). {T('Teknik ofis, maliyet ve planlama üzerine {n} yazı', '{n} posts on technical office, cost and planning').replace('{n}', String(nPosts))} (<a href={postsUrl}>{postsUrl.replace(/^https:\/\//, '')}</a>).</p>
+
+  <h2>{L.langs}</h2>
+  <p>{t.languages.map((l: any) => `${l.name} (${l.level})`).join(', ')}</p>
+
+  <h2>{L.more}</h2>
+  <p>{[...t.memberships, ...t.volunteering, ...t.honors.map((h: string) => `${L.hon}: ${h}`)].join('; ')}</p>
+
+  <h2>{L.refs} <small class="kw">({t.references_note.replace(/\.$/, '').toLocaleLowerCase(locale(lang))})</small></h2>
+  <ul>{t.references.map((r: any) => <li><b>{r.name}</b> | {r.title} | {r.org}</li>)}</ul>
+</body>
+</html>

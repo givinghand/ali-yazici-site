@@ -1,0 +1,29 @@
+---
+// Apple tarzı sahne: bölüm sabitlenir, kaydırdıkça satırlar sırayla belirir. dark: lansman gibi koyu sahne.
+// fly: her satır dağınık harflerden toplanıp büyür, sonra kameraya doğru uçup geçer; arkada uçan cisimler (flystage.ts).
+const { kicker, lines, label, dark = false, fly = false, tags = '' } = Astro.props as { kicker: string; lines: string[]; label: string; dark?: boolean; fly?: boolean; tags?: string };
+---
+{fly ? (
+  <section class:list={['stage', 'stage-fly', { 'stage-dark': dark }]} data-stage data-fly aria-label={label} data-nav-dark={dark ? '' : undefined}>
+    <div class="stage-in">
+      <canvas class="fly-cv" aria-hidden="true" data-tags={tags}></canvas>
+      <span class="stage-orb" aria-hidden="true"></span>
+      {dark && <span class="stage-rays" aria-hidden="true"></span>}
+      <p class="kicker">{kicker}</p>
+      <h2 class="fly-h">{lines.map((l, i) => <b class="fl" style={`--i:${i}`}>{l}</b>)}</h2>
+      <div class="fly-hud" aria-hidden="true">
+        <span class="fly-n"><b>01</b> / {String(lines.length).padStart(2, '0')}</span>
+        {lines.map(() => <i><u></u></i>)}
+      </div>
+    </div>
+  </section>
+) : (
+  <section class:list={['stage', { 'stage-dark': dark }]} data-stage aria-label={label} data-nav-dark={dark ? '' : undefined}>
+    <div class="stage-in">
+      <span class="stage-orb" aria-hidden="true"></span>
+      {dark && <span class="stage-rays" aria-hidden="true"></span>}
+      <p class="kicker">{kicker}</p>
+      <h2>{lines.map((l, i) => <span style={`--i:${i}`}>{l}</span>)}</h2>
+    </div>
+  </section>
+)}

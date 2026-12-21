@@ -1,0 +1,274 @@
+// Yazıları sesli dinleme (Listen.astro). Tarayıcının konuşma sentezi (Web Speech API) kullanılır:
+// sunucu, anahtar ya da ses dosyası gerekmez; ses cihazın kendi (çoğu zaman yapay zeka tabanlı) sesidir.
+// - Metin, sayfadaki sırayla paragraf/başlık/madde bloklarına, bloklar da kısa cümle parçalarına bölünür
+//   (Chrome uzun tek parçayı ~15 sn sonra kesiyor).
+// - Duraklatma, tarayıcıların pause/resume hatalarından kaçınmak için iptal + aynı parçadan yeniden başlatmadır.
+// - Okunan blok vurgulanır; ekran dışına çıkarsa (okur o sırada kaydırmıyorsa) görünüme getirilir.
+// - Dinleme açıkken bir paragrafa tıklamak oradan devam ettirir.
+
+type Clean = () => void;
+type Chunk = { t: string; b: number; c: number }; // metin, blok sırası, öncesindeki karakter sayısı
+
+const BLOCKS = 'h1,h2,h3,h4,h5,p,li,blockquote,dt,dd';
+const SKIP = 'table,figure,pre,nav,.ptoc,.chips,[aria-hidden="true"],.listen,.kicker';
+const RATES = [1, 1.25, 1.5, 0.8];
+
+function clean(el: HTMLElement) {
+  const c = el.cloneNode(true) as HTMLElement;
+  c.querySelectorAll('.hlink,sup,svg,script,style,[aria-hidden="true"],ul,ol').forEach((n) => n !== c && n.remove());
+  let t = (c.textContent || '').replace(/\s+/g, ' ').trim();
+  t = t.replace(/[→⟶➝]/g, ', ').replace(/[#*_|]/g, ' ').replace(/\s+([,.;:!?])/g, '$1').replace(/\s{2,}/g, ' ');
+  if (t && /^H\d$/.test(el.tagName) && !/[.!?:…]$/.test(t)) t += '.';
+  return t;
+}
+
+// Bir bloğu ~200 karakteri geçmeyen parçalara böler: önce cümleler, uzun cümle noktalı virgül,
+// iki nokta ve virgüllerden, gerekirse boşluklardan; kısa parçalar sınırı aşmadan birleştirilir.
+const MAX = 200;
+function greedy(parts: string[], out: string[]) {
+  let cur = '';
+  for (const p of parts) {
+    if (cur && (cur + ' ' + p).length > MAX) { out.push(cur); cur = p; } else cur = cur ? cur + ' ' + p : p;
+  }
+  if (cur) out.push(cur);
+}
+function pieces(t: string) {
+  const sent = (t.match(/(?:[^.!?…]|[.!?…](?![.!?…]*(?:\s|$)))+(?:[.!?…]+|$)/g) || [t]).map((x) => x.trim()).filter(Boolean);
+  const flat: string[] = [];
+  for (const x of sent) {
+    if (x.length <= MAX) { flat.push(x); continue; }
+    const sub: string[] = [];
+    for (const c of x.split(/(?<=[;:,])\s+/)) {
+      if (c.length <= MAX) sub.push(c);
+      else greedy(c.split(/\s+/), sub);
+    }
+    greedy(sub, flat);
+  }
+  const out: string[] = [];
+  greedy(flat, out);
+  return out;
+}
+
+function pickVoice(lang: string) {
+  const vs = speechSynthesis.getVoices();
+  const base = lang.slice(0, 2).toLowerCase();
+  const pref = base === 'tr' ? 'tr-tr' : base === 'en' ? 'en-gb' : '';
+  const score = (v: SpeechSynthesisVoice) => {
+    const l = v.lang.replace('_', '-').toLowerCase(), n = v.name;
+    let s = 0;
+    if (/natural|neural|online/i.test(n)) s += 6;
+    if (/google/i.test(n)) s += 4;
+    if (/premium|enhanced|siri/i.test(n)) s += 3;
+    if (l === pref) s += 2; else if (l === 'en-us') s += 1;
+    if (v.localService === false) s += 1;
+    if (/compact|eloquence|espeak/i.test(n)) s -= 4;
+    return s;
+  };
+  return vs.filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith(base)).sort((a, b) => score(b) - score(a))[0] || null;
+}
+
+const voicesReady = () => new Promise<void>((res) => {
+  if (speechSynthesis.getVoices().length) return res();
+  const t = setTimeout(res, 1200);
+  speechSynthesis.addEventListener('voiceschanged', () => { clearTimeout(t); res(); }, { once: true });
+});
+
+export function listen(): Clean {
+  const box = document.querySelector<HTMLElement>('[data-listen]');
+  if (!box || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return () => {};
+  const synth = window.speechSynthesis;
+  const lang = document.documentElement.lang || 'tr';
+  const tr = lang.startsWith('tr');
+
+  // Okunacak bloklar, sayfa sırasıyla
+  const blocks: HTMLElement[] = [];
+  const seen = new Set<HTMLElement>();
+  (box.dataset.read || '').split('|').forEach((sel) => {
+    document.querySelectorAll<HTMLElement>(sel.trim()).forEach((root) => {
+      const list = root.matches(BLOCKS) ? [root] : [...root.querySelectorAll<HTMLElement>(BLOCKS)];
+      for (const el of list) {
+        if (seen.has(el) || el.closest(SKIP)) continue;
+        // Başka bir bloğun içindeki blok (alıntıdaki p, maddedeki p) bir kez okunur; iç içe maddeler ayrı okunur
+        const up = el.parentElement?.closest(BLOCKS);
+        if (up && up !== root && root.contains(up) && !(el.matches('li') && up.matches('li'))) continue;
+        seen.add(el); blocks.push(el);
+      }
+    });
+  });
+  const chunks: Chunk[] = [];
+  const first: number[] = []; // her bloğun ilk parça sırası
+  let chars = 0;
+  const live: HTMLElement[] = [];
+  const sec: string[] = []; // her bloğun bağlı olduğu başlık (çubukta gösterilir)
+  let head = '';
+  blocks.forEach((el) => {
+    const t = clean(el);
+    if (!t) return;
+    const b = live.length;
+    if (/^H[12]$/.test(el.tagName)) head = t.replace(/\.$/, '');
+    sec.push(head);
+    live.push(el);
+    first.push(chunks.length);
+    for (const p of pieces(t)) { chunks.push({ t: p, b, c: chars }); chars += p.length + 1; }
+  });
+  if (!chunks.length) return () => {};
+  live.forEach((el) => el.classList.add('ls-blk'));
+
+  const $ = <T extends HTMLElement>(s: string) => box.querySelector<T>(s)!;
+  const play = $<HTMLButtonElement>('.ls-play'), back = $<HTMLButtonElement>('.ls-back'), fwd = $<HTMLButtonElement>('.ls-fwd');
+  const rateB = $<HTMLButtonElement>('.ls-rate'), stopB = $<HTMLButtonElement>('.ls-stop');
+  const lbl = $('.ls-lbl'), time = $('.ls-time'), bar = $('.ls-track i'), note = $<HTMLElement>('.ls-note');
+  const words = chunks.reduce((n, c) => n + c.t.split(/\s+/).length, 0);
+  const WPM = 155;
+  const unit = tr ? 'dk' : 'min';
+  const idleLbl = lbl.textContent || '';
+
+  let rate = Number(localStorage.getItem('ay-rate')) || 1;
+  if (!RATES.includes(rate)) rate = 1;
+  let state: 'idle' | 'play' | 'pause' = 'idle';
+  let i = 0, tok = 0, fails = 0, cur: HTMLElement | null = null, lastUser = 0, voice: SpeechSynthesisVoice | null = null, voiceDone = false;
+  const keep = new Set<SpeechSynthesisUtterance>(); // Safari/Chrome: referansı tutulmayan ifade "end" vermeden kaybolabiliyor
+
+  const fmtRate = (r: number) => `${String(r).replace('.', tr ? ',' : '.')}×`;
+  const left = (k: number) => {
+    const w = chunks.slice(k).reduce((n, c) => n + c.t.split(/\s+/).length, 0);
+    return Math.max(1, Math.round(w / (WPM * rate)));
+  };
+  const ui = () => {
+    box.classList.toggle('on', state !== 'idle');
+    box.classList.toggle('playing', state === 'play');
+    document.documentElement.classList.toggle('listen-on', state !== 'idle');
+    const l = state === 'play' ? play.dataset.lPause : state === 'pause' ? play.dataset.lResume : play.dataset.lPlay;
+    play.setAttribute('aria-label', l || '');
+    play.setAttribute('aria-pressed', String(state === 'play'));
+    stopB.hidden = state === 'idle';
+    back.disabled = fwd.disabled = state === 'idle';
+    rateB.textContent = fmtRate(rate);
+    lbl.textContent = state === 'idle' ? idleLbl : sec[chunks[i].b] || idleLbl;
+    time.textContent = `${state === 'idle' ? Math.max(1, Math.round(words / (WPM * rate))) : left(i)} ${unit}${state === 'idle' ? '' : tr ? ' kaldı' : ' left'}`;
+    bar.style.transform = `scaleX(${state === 'idle' ? 0 : (chunks[i].c / chars).toFixed(4)})`;
+  };
+  const mark = (el: HTMLElement | null) => {
+    if (cur === el) return;
+    cur?.classList.remove('ls-now');
+    cur = el;
+    if (!el) return;
+    el.classList.add('ls-now');
+    if (Date.now() - lastUser < 5000) return;
+    const r = el.getBoundingClientRect();
+    if (r.top < 150 || r.bottom > innerHeight - 40) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  };
+  const speak = (k: number) => {
+    const my = ++tok;
+    i = Math.max(0, Math.min(k, chunks.length - 1));
+    const ch = chunks[i];
+    const u = new SpeechSynthesisUtterance(ch.t);
+    u.lang = voice?.lang || (tr ? 'tr-TR' : 'en-GB');
+    if (voice) u.voice = voice;
+    u.rate = rate;
+    u.onstart = () => { fails = 0; if (my === tok) { mark(live[ch.b]); ui(); } };
+    u.onend = () => {
+      keep.delete(u);
+      if (my !== tok) return;
+      if (i + 1 < chunks.length) speak(i + 1); else stop(true);
+    };
+    u.onerror = (e) => {
+      keep.delete(u);
+      if (my !== tok || e.error === 'interrupted' || e.error === 'canceled') return;
+      // Ses motoru hiç çalışmıyorsa parçaları boşuna tüketmeden durur ve not düşer
+      if (++fails >= 2 || e.error === 'not-allowed' || e.error === 'synthesis-unavailable') { stop(); note.textContent = note.dataset.lNoengine || ''; note.hidden = false; return; }
+      if (i + 1 < chunks.length) speak(i + 1); else stop();
+    };
+    keep.add(u);
+    state = 'play';
+    mark(live[ch.b]);
+    ui();
+    synth.speak(u);
+    if (synth.paused) synth.resume();
+  };
+  const halt = () => { tok++; synth.cancel(); };
+  function stop(finished = false) {
+    halt();
+    state = 'idle';
+    mark(null);
+    i = 0;
+    ui();
+    if (finished) { box.classList.add('done'); setTimeout(() => box.classList.remove('done'), 2400); }
+  }
+  const start = async (k: number) => {
+    if (!voiceDone) {
+      await voicesReady();
+      voice = pickVoice(lang);
+      voiceDone = true;
+      if (!voice && speechSynthesis.getVoices().length) { note.textContent = note.dataset.lNovoice || ''; note.hidden = false; }
+    }
+    halt();
+    speak(k);
+  };
+
+  const onPlay = () => {
+    if (state === 'play') { halt(); state = 'pause'; ui(); return; }
+    start(state === 'pause' ? i : 0);
+  };
+  const jump = (d: number) => {
+    if (state === 'idle') return;
+    const b = chunks[i].b;
+    const target = d < 0 ? (i > first[b] ? b : Math.max(0, b - 1)) : Math.min(live.length - 1, b + 1);
+    lastUser = 0;
+    if (state === 'pause') { i = first[target]; mark(live[target]); ui(); return; }
+    halt(); speak(first[target]);
+  };
+  const onRate = () => {
+    rate = RATES[(RATES.indexOf(rate) + 1) % RATES.length];
+    localStorage.setItem('ay-rate', String(rate));
+    if (state === 'play') { halt(); speak(i); } else ui();
+  };
+  const onBlock = (e: MouseEvent) => {
+    if (state === 'idle') return;
+    const t = e.target as HTMLElement;
+    if (t.closest('a,button,input,select,textarea,summary') || getSelection()?.toString()) return;
+    const el = t.closest<HTMLElement>('.ls-blk');
+    const b = el ? live.indexOf(el) : -1;
+    if (b < 0) return;
+    lastUser = 0;
+    halt(); speak(first[b]);
+  };
+  const onKey = (e: KeyboardEvent) => {
+    if (state === 'idle' || e.key !== 'Escape') return;
+    stop();
+  };
+  const onUser = () => { lastUser = Date.now(); };
+  const onLeave = () => { if (state !== 'idle') { tok++; synth.cancel(); } };
+
+  play.addEventListener('click', onPlay);
+  // Sayfa başlığındaki "Sesli dinle" düğmesi: çubuğa kaydırır ve baştan başlatır
+  const go = document.querySelector<HTMLButtonElement>('[data-listen-go]');
+  const onGo = () => { lastUser = 0; box.scrollIntoView({ block: 'start', behavior: 'smooth' }); if (state !== 'play') start(state === 'pause' ? i : 0); };
+  if (go) { go.hidden = false; go.addEventListener('click', onGo); }
+  back.addEventListener('click', () => jump(-1));
+  fwd.addEventListener('click', () => jump(1));
+  rateB.addEventListener('click', onRate);
+  stopB.addEventListener('click', () => stop());
+  document.addEventListener('click', onBlock);
+  document.addEventListener('keydown', onKey);
+  addEventListener('wheel', onUser, { passive: true });
+  addEventListener('touchmove', onUser, { passive: true });
+  addEventListener('pagehide', onLeave);
+  document.addEventListener('astro:before-preparation', onLeave);
+  synth.cancel();
+  box.hidden = false;
+  ui();
+
+  return () => {
+    onLeave();
+    document.removeEventListener('click', onBlock);
+    document.removeEventListener('keydown', onKey);
+    removeEventListener('wheel', onUser);
+    removeEventListener('touchmove', onUser);
+    removeEventListener('pagehide', onLeave);
+    document.removeEventListener('astro:before-preparation', onLeave);
+    document.documentElement.classList.remove('listen-on');
+    go?.removeEventListener('click', onGo);
+    live.forEach((el) => el.classList.remove('ls-blk', 'ls-now'));
+  };
+}

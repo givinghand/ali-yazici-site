@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from './Icon.astro';
+import PostCover from './PostCover.astro';
+import PageStage from './PageStage.astro';
+import { tools, toolStatus } from '../data/tools';
+import { tt, href, type Lang } from '../i18n';
+interface Props { lang?: Lang }
+const { lang = 'tr' } = Astro.props;
+const T = tt(lang);
+---
+<Base lang={lang} title={T('İnşaat hesap araçları: fiyat farkı, yapı maliyeti, ASRS', 'Construction calculators: escalation, building cost, ASRS')} description={T('Ücretsiz online inşaat hesap araçları: Yİ-ÜFE fiyat farkı, 2026 yapı yaklaşık maliyeti, kaba inşaat maliyeti ve ASRS anahtar teslim maliyet. Endeksler ve kur otomatik güncellenir.', 'Free online construction calculators: Turkish price escalation, 2026 building unit cost, structural frame cost and turnkey ASRS cost, with indices and exchange rates updated automatically.')} darkTop>
+  <PageStage lang={lang} variant="tools" meta={[[T('Pafta', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), String(tools.length)], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
+  <header class="phead wrap">
+    <p class="kicker">{T('Mühendislik araçları', 'Engineering tools')}</p>
+    <h1>{T('Hesap motorları.', 'Cost engines.')}</h1>
+    <p class="lede">{T('Teknik ofisin günlük hesapları, kalem kalem izlenebilir araçlar olarak.', 'Everyday technical-office calculations as tools you can trace item by item.')}</p>
+    <p class="fresh" data-fresh data-lang={lang}><span class="dot"></span><span data-f-txt>{T('Veri durumu yükleniyor…', 'Loading data status…')}</span></p>
+  </header>
+  </PageStage>
+  <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
+    <div class="grid3">
+      {tools.map((x, i) => (
+        <a class:list={['tool rv', x.status]} style={`--rd:${(i % 3) * 0.08}s`} href={x.status === 'planned' ? undefined : href(`/araclar/${x.slug}`, lang)} aria-disabled={x.status === 'planned' ? 'true' : undefined}>
+          <PostCover slug={`arac-${x.slug}`} cat={x.tr.tags[0]} />
+          <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
+          <h3>{x[lang].name}</h3>
+          <p>{x[lang].text}</p>
+          <div class="tags">{x[lang].tags.map((g) => <span>#{g}</span>)}</div>
+        </a>
+      ))}
+    </div>
+    <p class="gd-end" style="max-width:none"><a class="more" href={lang === 'tr' ? '/sablonlar' : '/en/templates'}>{T('Ücretsiz Excel şablonları: hakediş, günlük rapor, döküm onayı, nakit akışı, EVM', 'Free Excel templates: payments, daily report, pour approval, cash flow, EVM')}</a></p>
+  </section>
+  <p class="fine wrap">{T('Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
+</Base>

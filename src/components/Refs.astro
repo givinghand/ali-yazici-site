@@ -1,0 +1,54 @@
+---
+// Referanslar: eğitim panelleriyle aynı sade dil. Kurum rengi şerit, soluk kurum amblemi filigran,
+// beyaz disk içinde logo, kişi ve ortak çalışma dönemi. İletişim bilgileri sitede yayınlanmaz.
+import fs from 'node:fs';
+import { cv, slugify } from '../data/site';
+import { school } from '../data/schools';
+import { tt, projRoot, type Lang } from '../i18n';
+const { lang = 'tr' } = Astro.props as { lang?: Lang };
+const T = tt(lang);
+const t = cv[lang];
+const B = import.meta.env.BASE_URL.replace(/\/$/, '');
+const logo = (s: string) => { for (const ext of ['svg', 'png', 'webp']) if (fs.existsSync(`public/logos/${s}.${ext}`)) return `${B}/logos/${s}.${ext}`; return null; };
+// Kurum renkleri (logodan): birinci renk açık temada, ikinci renk koyu temada vurgu
+const TONE: Record<string, [string, string]> = { 'dag-holding': ['#1b1d22', '#e0464b'], 'kalyon-insaat': ['#0a2a66', '#5aa9ff'] };
+const yrs = (a: string, b: string | null) => `${a.slice(0, 4)}–${b ? b.slice(0, 4) : T('bugün', 'now')}`;
+// Referansın kurumu deneyimlerde ya da eğitimde geçiyorsa birlikte geçen dönem ve görsel bulunur
+const ctx = (r: any) => {
+  const w = (o: string) => o.split(' ')[0];
+  const e = t.experience.find((x: any) => x.org === r.org) || t.experience.find((x: any) => w(x.org) === w(r.org));
+  if (e) {
+    const slug = slugify(e.org), [c1, c2] = TONE[slug] || ['#0e2c4a', '#5aa9ff'];
+    return { logo: logo(slug), wm: '', c1, c2, role: e.role, yrs: yrs(e.start, e.end), proj: (e.project || '').split(' — ')[0], href: `${projRoot(lang)}/${slug}` };
+  }
+  const k = t.education.findIndex((x: any) => x.school === r.org), s = t.education[k], sc = s && (school(s.school) || school(cv.en.education[k]?.school));
+  if (s && sc) return { logo: `${B}/logos/okul/${sc.wide || sc.logo}`, wm: `${B}/logos/okul/${sc.logo}`, c1: sc.color, c2: sc.color2, role: s.title || s.degree, yrs: yrs(s.start, s.end), proj: '', href: '' };
+  return { logo: null, wm: '', c1: '#0e2c4a', c2: '#5aa9ff', role: '', yrs: '', proj: '', href: '' };
+};
+const mono = (o: string) => o.split(/\s+/).filter((w) => /^[A-ZÇĞİÖŞÜ]/.test(w)).map((w) => w[0]).slice(0, 3).join('');
+---
+<div class="rfx">
+  {t.references.map((r: any, i: number) => {
+    const c = ctx(r);
+    return (
+      <article class="rfx-c rv" style={`--rd:${i * 0.1}s;--c1:${c.c1};--c2:${c.c2}`}>
+        {(c.wm || c.logo) && <img class="rfx-wm" src={c.wm || c.logo} alt="" aria-hidden="true" loading="lazy" decoding="async" />}
+        <div class="rfx-top">
+          <span class="rfx-lg">{c.logo ? <img src={c.logo} alt={r.org} loading="lazy" decoding="async" /> : <b>{mono(r.org)}</b>}</span>
+          {c.yrs && <span class="rfx-y">{c.yrs}</span>}
+        </div>
+        <h3>{r.name}</h3>
+        <p class="rfx-t">{r.title}</p>
+        <p class="rfx-o">{r.org}</p>
+        {c.role && (
+          <div class="rfx-ctx">
+            <small>{T('Ortak çalışma dönemi', 'Worked together')}</small>
+            <span>{c.role}</span>
+            {c.proj && <span class="rfx-p">{c.proj}</span>}
+          </div>
+        )}
+        {c.href && <a class="rfx-a" href={c.href}>{T('Proje dosyası', 'Case file')} <span class="ar">→</span></a>}
+      </article>
+    );
+  })}
+</div>

@@ -1,0 +1,118 @@
+---
+// Proje vaka sayfası (TR/EN ortak). Yalnızca cv.json'daki doğrulanmış bilgiler kullanılır;
+// isteğe bağlı `case: { challenge, approach, result, lesson }` alanı varsa ayrı bölümler olarak gösterilir.
+import fs from 'node:fs';
+import Base from '../layouts/Base.astro';
+import Contact from './Contact.astro';
+import ProjMedia from './ProjMedia.astro';
+import { cv, fmtMonth, months, slugify } from '../data/site';
+import { firmLogo, logoWidth } from '../data/logos';
+import { tt, loc, href, home, projRoot, type Lang } from '../i18n';
+interface Props { lang: Lang; index: number }
+const { lang, index } = Astro.props;
+const tr = lang === 'tr';
+const T = tt(lang);
+const t = cv[lang];
+const list = t.experience as any[];
+const e = list[index];
+const s = slugify(e.org);
+const root = projRoot(lang);
+const prev = list[index - 1], next = list[index + 1];
+const country = (c: string) => (cv.countries as any)[c][lang];
+const B = import.meta.env.BASE_URL.replace(/\/$/, '');
+const lg = firmLogo(s);
+const ref = (t.references as any[]).find((r) => r.org.split(' ')[0] === e.org.split(' ')[0]);
+const dom = (t.domains as any);
+// Alan ve etiketler tek listede, tekrarsız (ör. "İhale" iki kez görünmesin)
+const chips = [...e.domains.map((d: string) => dom[d]), ...e.tags].filter((g: string, i: number, a: string[]) => g && a.findIndex((x) => x.toLocaleLowerCase(lang) === g.toLocaleLowerCase(lang)) === i);
+const L = loc(lang,
+  { kicker: 'Proje dosyası', ctx: 'Bağlam', role: 'Rol ve kapsam', resp: 'Sorumluluklar ve yöntem', kpi: 'Göstergeler', areas: 'Uzmanlık alanları', ch: 'Zorluk', ap: 'Yaklaşım', rs: 'Sonuç', ls: 'Öğrenilen', rel: 'İlgili araçlar ve yazılar', refT: 'Referans', back: 'Tüm projeler', prev: 'Önceki', next: 'Sonraki', mo: 'ay', now: 'Devam ediyor' },
+  { kicker: 'Case file', ctx: 'Context', role: 'Role & scope', resp: 'Responsibilities & method', kpi: 'Key figures', areas: 'Areas of expertise', ch: 'Challenge', ap: 'Approach', rs: 'Result', ls: 'Lesson', rel: 'Related tools & articles', refT: 'Reference', back: 'All projects', prev: 'Previous', next: 'Next', mo: 'mo', now: 'Ongoing' });
+// İlgili araç ve yazılar: görev alanına göre
+const R: Record<string, [string, string, string][]> = {
+  tool_asrs: [[href('/araclar/asrs-anahtar-teslim', lang), T('ASRS anahtar teslim hesap motoru', 'ASRS turnkey cost engine'), T('Araç', 'Tool')]],
+  tool_kaba: [[href('/araclar/kaba-yapi-maliyet', lang), T('Kaba yapı maliyet motoru', 'Structural frame cost engine'), T('Araç', 'Tool')]],
+  tool_ff: [[href('/araclar/fiyat-farki', lang), T('Yİ-ÜFE fiyat farkı hesaplayıcı', 'Price escalation calculator'), T('Araç', 'Tool')]],
+  post_asrs: [[href('/yazilar/asrs-depo-maliyetini-ne-belirler', lang), T('ASRS depo maliyetini ne belirler?', 'What drives ASRS warehouse cost?'), T('Yazı', 'Article')]],
+  post_ff: [[href('/yazilar/fiyat-farki-nasil-hesaplanir', lang), T('Fiyat farkı nasıl hesaplanır?', 'How price escalation is calculated'), T('Yazı', 'Article')]],
+  post_hk: [[href('/yazilar/hakedis-hazirlarken-yapilan-7-hata', lang), T('Hakediş hazırlarken yapılan 7 hata', '7 mistakes in progress payments'), T('Yazı', 'Article')]],
+  post_nz: [[href('/yazilar/yeni-zelanda-ve-turkiye-santiye-kulturu', lang), T('Yeni Zelanda ve Türkiye şantiye kültürü', 'NZ vs Türkiye site culture'), T('Yazı', 'Article')]],
+};
+const keys: string[] = [];
+if (e.scene === 'racks') keys.push('tool_asrs', 'post_asrs');
+if (e.country === 'NZ') keys.push('post_nz');
+if (e.domains.includes('tender')) keys.push('tool_asrs', 'tool_kaba', 'tool_ff');
+if (e.domains.includes('cost')) keys.push('tool_ff', 'post_ff', 'tool_kaba');
+if (e.domains.includes('planning')) keys.push('post_hk');
+if (e.domains.includes('site') && !keys.length) keys.push('tool_kaba', 'post_hk');
+if (e.domains.includes('quality')) keys.push('post_hk');
+const related = [...new Map(keys.flatMap((k) => R[k]).map((r) => [r[0], r])).values()].slice(0, 4);
+const c = e.case || {};
+const title = `${e.project || e.org}`;
+// Arama sonucunda ~65 karakterden sonrası kesilir: uzun proje adlarında " — " sonrası açıklama başlıktan düşer
+const head = title.split(' — ')[0];
+const pageTitle = [`${title} · ${e.org}`, `${head} · ${e.org}`, title].find((x) => x.length <= 65) || head;
+---
+<Base title={pageTitle} description={e.text} lang={lang} darkTop>
+  <section class="bp bp-grid cs-stage" data-nav-dark style="margin-top:-69px;padding-top:69px">
+    <ProjMedia slug={s} lang={lang} hero eager />
+    <header class="phead wrap cs-head">
+      <p class="kicker">{L.kicker} · {String(index + 1).padStart(2, '0')}/{String(list.length).padStart(2, '0')}</p>
+      <h1 class="cs-h1">{title}</h1>
+      <div class="cs-meta">
+        {lg && <span class="cs-logo"><img src={lg.src} alt={`${e.org}`} style={`width:${logoWidth(lg.r, 190 * 34, 230, 52)}px;aspect-ratio:${lg.r.toFixed(3)}`} /></span>}
+        <dl>
+          <div><dt>{T('Firma', 'Company')}</dt><dd>{e.org}</dd></div>
+          <div><dt>{T('Rol', 'Role')}</dt><dd>{e.role}</dd></div>
+          <div><dt>{T('Konum', 'Location')}</dt><dd>{e.place}</dd></div>
+          <div><dt>{T('Süre', 'Period')}</dt><dd><span class="num">{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</span> · {months(e.start, e.end)} {L.mo}{!e.end && <em class="cs-now">{L.now}</em>}</dd></div>
+        </dl>
+      </div>
+    </header>
+  </section>
+
+  {e.kpis?.length > 0 && (
+    <section class="wrap cs-kpi">
+      <p class="kicker">{L.kpi}</p>
+      <div class="kpis big">{e.kpis.map(([v, l]: [string, string]) => <div class="rv"><b>{v}</b><span>{l}</span></div>)}</div>
+    </section>
+  )}
+
+  <section class="band wrap cs-body">
+    <div class="cs-grid">
+      <aside class="cs-side">
+        <h2 class="sub">{L.areas}</h2>
+        <ul class="chips">{chips.map((g: string) => <li>{g}</li>)}</ul>
+        <p class="cs-coord num">{e.coord === 'TR' ? country('TR') : e.coord} · {country(e.country)}</p>
+      </aside>
+      <div class="cs-main">
+        <h2>{L.ctx}</h2>
+        <p class="cs-lede">{e.text}</p>
+        {c.challenge && <><h2>{L.ch}</h2><p>{c.challenge}</p></>}
+        <h2>{c.approach ? L.ap : L.resp}</h2>
+        {c.approach && <p>{c.approach}</p>}
+        <ol class="cs-steps">{e.details.map((d: string, i: number) => <li class="rv" style={`--rd:${i * 0.05}s`}><span class="num">{String(i + 1).padStart(2, '0')}</span><p>{d}</p></li>)}</ol>
+        {c.result && <><h2>{L.rs}</h2><p>{c.result}</p></>}
+        {c.lesson && <><h2>{L.ls}</h2><p>{c.lesson}</p></>}
+        {ref && (
+          <div class="cs-ref">
+            <p class="kicker">{L.refT}</p>
+            <p><b>{ref.name}</b> — {ref.title}, {ref.org}</p>
+          </div>
+        )}
+        {related.length > 0 && (
+          <>
+            <h2>{L.rel}</h2>
+            <ul class="cs-rel">{related.map(([h, n, k]) => <li><a href={h}><small>{k}</small>{n}<span class="ar">→</span></a></li>)}</ul>
+          </>
+        )}
+      </div>
+    </div>
+    <nav class="cs-nav" aria-label={T('Proje gezinme', 'Project navigation')}>
+      {prev ? <a href={`${root}/${slugify(prev.org)}`}><small>← {L.prev}</small>{prev.project || prev.org}</a> : <span></span>}
+      <a class="cs-all" href={tr ? '/projeler' : `${home(lang)}#projects`}>{L.back}</a>
+      {next ? <a class="nx" href={`${root}/${slugify(next.org)}`}><small>{L.next} →</small>{next.project || next.org}</a> : <span></span>}
+    </nav>
+  </section>
+  <Contact lang={lang} />
+</Base>

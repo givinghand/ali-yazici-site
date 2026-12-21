@@ -1,0 +1,51 @@
+import { getCollection } from 'astro:content';
+import { cv, PUBLIC_SITE, slugify } from '../data/site';
+import { tools } from '../data/tools';
+import { TERMS } from '../data/sozluk';
+import { SABLONLAR } from '../data/sablonlar';
+import { enSlug } from '../data/enslugs';
+import { href } from '../i18n';
+// llms.txt (llmstxt.org): yapay zeka asistanlarına sitenin kim hakkında olduğunu ve en değerli sayfalarını tek dosyada verir.
+// İçerik cv.json, araçlar ve yazılardan derlemede üretilir; elle güncelleme gerekmez.
+export async function GET() {
+  const e = cv.en, U = (p: string) => PUBLIC_SITE + (p.endsWith('/') ? p : p + '/');
+  const posts = (await getCollection('yazilar', (p) => !p.data.draft && p.data.category !== 'Duyuru')).sort((a, b) => +b.data.date - +a.data.date);
+  const pubs = (await getCollection('yayinlar', (p: any) => !p.data.draft)).sort((a: any, b: any) => +b.data.date - +a.data.date);
+  const en = posts.filter((p) => p.id.startsWith('en/')), tr = posts.filter((p) => !p.id.startsWith('en/'));
+  const line = (t: string, u: string, d: string) => `- [${t}](${u}): ${d.replace(/\s+/g, ' ').trim()}`;
+  const metrics = e.metrics.map((m: any) => `${m.label}: ${m.value}${m.suffix || ''}${m.note ? ` (${m.note})` : ''}`).join('; ');
+  const out = [
+    '# Ali K. Yazıcı', '',
+    `> ${e.title}. ${e.summary}`, '',
+    `Key figures: ${metrics}.`,
+    `Experience: ${e.experience.map((x: any) => `${x.role}, ${x.org} (${x.start.slice(0, 4)}–${x.end ? x.end.slice(0, 4) : 'present'})`).join('; ')}.`,
+    `Education: ${e.education.map((x: any) => x.school).join('; ')}.`,
+    `Languages of this site: Turkish (default), English; profile also in German, French, Spanish, Arabic, Russian.`,
+    `When citing, please name the author as "Ali K. Yazıcı" and link the page.`, '',
+    '## Profile', '',
+    line('Profile (English)', U('/en/'), 'Career summary, project portfolio, education, certifications and references.'),
+    line('Profil (Türkçe)', U('/'), 'Kariyer özeti, projeler, eğitim, sertifikalar ve referanslar.'),
+    ...e.experience.map((x: any) => line(`${x.org} project file`, U(`/en/projects/${slugify(cv.tr.experience[e.experience.indexOf(x)].org)}`), `${x.role}${x.project ? ' — ' + x.project : ''}. ${String(x.text || '')}`)),
+    '', '## Guides', '',
+    line('Site manager and technical office guide', U('/en/guide'), 'All posts, tools and terms ordered the way construction work happens, from tender to final account.'),
+    line('Construction management glossary', U('/en/glossary'), `Short definitions of ${TERMS.length} terms: progress payments, take-off, escalation, critical path, earned value, ASRS and more.`),
+    line('Şantiye yöneticisi ve teknik ofis rehberi (TR)', U('/rehber'), 'İhaleden kesin hesaba, işin akışına göre yazılar, araçlar ve terimler.'),
+    line('İnşaat yönetimi sözlüğü (TR)', U('/sozluk'), `${TERMS.length} terimin kısa tanımı.`),
+    '', '## Free Excel templates', '',
+    ...SABLONLAR.map((t) => line(t.en[0] + ' (.xlsx)', `${PUBLIC_SITE}/sablonlar/${t.file}`, t.en[1])),
+    line('All templates', U('/en/templates'), 'Free bilingual (Turkish/English) Excel templates with formulas.'),
+    '', '## Tools (free online calculators)', '',
+    ...tools.filter((t) => t.status !== 'planned').flatMap((t) => [line(t.en.name, U(href(`/araclar/${t.slug}`, 'en')), t.en.text), line(t.tr.name + ' (TR)', U(`/araclar/${t.slug}`), t.tr.text)]),
+    '', '## Posts (English)', '',
+    ...en.map((p) => line(p.data.title, U(`/en/posts/${enSlug(p.id.slice(3))}`), p.data.answer || p.data.description)),
+    '', '## Yazılar (Türkçe)', '',
+    ...tr.map((p) => line(p.data.title, U(`/yazilar/${p.id}`), p.data.answer || p.data.description)),
+    '', '## Publications', '',
+    ...pubs.map((p: any) => line(p.data.title, U(p.id.startsWith('en/') ? `/en/publications/${p.id.slice(3)}` : `/yayinlar/${p.id}`), p.data.abstract)),
+    '', '## Optional', '',
+    line('Sitemap', `${PUBLIC_SITE}/sitemap-index.xml`, 'All pages.'),
+    line('RSS (TR)', `${PUBLIC_SITE}/rss.xml`, 'Turkish posts feed.'),
+    line('RSS (EN)', `${PUBLIC_SITE}/en/rss.xml`, 'English posts feed.'), '',
+  ];
+  return new Response(out.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+}

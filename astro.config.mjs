@@ -1,0 +1,62 @@
+import { defineConfig } from 'astro/config';
+import fs from 'node:fs';
+import sitemap from '@astrojs/sitemap';
+
+// Yayın adresi: kendi alan adı (alikyazici.com, kökte). GitHub Actions bunu Pages ayarından da verir (SITE_URL, BASE_PATH).
+export const SITE = process.env.SITE_URL || 'https://alikyazici.com';
+const BASE = process.env.BASE_PATH || '/';
+// Ziyaret istatistiği (GoatCounter, çerezsiz). Boşsa hiçbir sayaç betiği eklenmez.
+// Açmak için: GitHub → Settings → Secrets and variables → Actions → Variables → GOATCOUNTER = hesap kodu (ör. alikyazici).
+const GC = (process.env.GOATCOUNTER || '').trim().toLowerCase();
+if (GC && !/^[a-z0-9-]{2,40}$/.test(GC)) throw new Error('GOATCOUNTER geçersiz: yalnızca hesap kodu girin');
+const GC_HOST = GC ? `https://${GC}.goatcounter.com` : '';
+// Yalnızca yönlendirme yapan (noindex) sayfalar site haritasına girmez
+const OLD_EN = [...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'([a-z0-9-]+)': '([a-z0-9-]+)'/g)].filter((m) => m[1] !== m[2]).map((m) => `/en/posts/${m[1]}/`);
+// Yönlendirme sayfaları (Redirect bileşeni kullanan statik dosyalar): dosya adı adresin son parçasıdır
+const REDIR_SLUGS = [...new Set(fs.globSync ? fs.globSync('src/pages/**/*.astro').filter((f) => !/\[/.test(f.split('/').pop()) && fs.readFileSync(f, 'utf8').includes('<Redirect')).map((f) => '/' + f.split('/').pop().replace('.astro', '') + '/') : [])];
+const REDIRECTS = ['/hakkimda/', '/projeler/', ...OLD_EN, ...REDIR_SLUGS];
+// Site haritasında yazıların son değişiklik tarihi (updated, yoksa date): arama motorları güncellenen sayfayı önce tarar
+const EN_MAP = Object.fromEntries([...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'([a-z0-9-]+)': '([a-z0-9-]+)'/g)].map((m) => [m[1], m[2]]));
+const LASTMOD = {};
+for (const [dir, url] of [['./src/content/yazilar/', (s) => `/yazilar/${s}/`], ['./src/content/yazilar/en/', (s) => `/en/posts/${EN_MAP[s] || s}/`]]) {
+  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.md') && !f.startsWith('_'))) {
+    const fm = fs.readFileSync(dir + f, 'utf8').split('---')[1] || '';
+    const d = (fm.match(/^updated:\s*(\S+)/m) || fm.match(/^date:\s*(\S+)/m) || [])[1];
+    if (d) LASTMOD[url(f.slice(0, -3))] = new Date(d).toISOString();
+  }
+}
+
+export default defineConfig({
+  site: SITE,
+  base: BASE,
+  trailingSlash: 'ignore',
+  integrations: [{
+    // Ek dillerde (DE/FR/ES/AR/RU) eksik ya da eskimiş çevirileri derleme sonunda listeler (I18N_REPORT=1 ile tamamı)
+    name: 'i18n-report',
+    hooks: { 'astro:build:done': () => {
+      const m = [...(globalThis.__i18nMiss || [])];
+      if (!m.length) return console.log('i18n: tüm çeviriler tam');
+      console.warn(`i18n: ${m.length} eksik/eskimiş çeviri (İngilizce gösteriliyor)`);
+      if (process.env.I18N_REPORT) fs.writeFileSync('i18n-eksik.txt', m.sort().join('\n') + '\n');
+    } },
+  }, sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)), serialize: (item) => { const k = Object.keys(LASTMOD).find((u) => item.url.endsWith(u)); if (k) item.lastmod = LASTMOD[k]; return item; } })],
+  vite: { define: { 'import.meta.env.PUBLIC_GOATCOUNTER': JSON.stringify(GC) } },
+  markdown: { shikiConfig: { theme: 'github-dark-dimmed' } },
+  security: {
+    // İçerik Güvenlik Politikası: Astro, sayfadaki betik ve stillerin özetlerini (hash) hesaplayıp
+    // her sayfaya <meta http-equiv="content-security-policy"> olarak yazar. Yabancı betik çalıştırılamaz.
+    csp: {
+      directives: [
+        "default-src 'self'",
+        `img-src 'self' data:${GC ? ' ' + GC_HOST : ''}`,
+        "font-src 'self'",
+        `connect-src 'self' https://open.er-api.com${GC ? ' ' + GC_HOST : ''}`,
+        "object-src 'none'",
+        "base-uri 'self'",
+        "form-action 'self' mailto:",
+      ],
+      ...(GC ? { scriptDirective: { resources: ["'self'", 'https://gc.zgo.at'] } } : {}),
+      styleDirective: { resources: ["'self'", { resource: "'unsafe-inline'", kind: 'attribute' }] },
+    },
+  },
+});

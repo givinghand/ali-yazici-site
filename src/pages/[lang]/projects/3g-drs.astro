@@ -1,0 +1,8 @@
+---
+// Eski adres: proje sayfasının adresi değişti.
+import Redirect from '../../../components/Redirect.astro';
+import { XLANGS } from '../../../i18n';
+export function getStaticPaths() { return XLANGS.map((lang) => ({ params: { lang } })); }
+const { lang } = Astro.params;
+---
+<Redirect to={`/${lang}/projects/ucge-drs`} />

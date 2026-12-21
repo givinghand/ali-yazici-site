@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
+import { getCollection } from 'astro:content';
+import { STAGES } from '../data/rehber';
+import { TERMS } from '../data/sozluk';
+import { tools } from '../data/tools';
+import { enSlug } from '../data/enslugs';
+import { PUBLIC_SITE, PERSON_ID, readMins } from '../data/site';
+import { tt, href, type Lang } from '../i18n';
+interface Props { lang?: Lang }
+const { lang = 'tr' } = Astro.props;
+const T = tt(lang), tr = lang === 'tr', k = tr ? 'tr' : 'en';
+const all = await getCollection('yazilar', (p) => !p.data.draft);
+const post = (s: string) => all.find((p) => p.id === (tr ? s : `en/${s}`));
+const postUrl = (s: string) => (tr ? `/yazilar/${s}` : `/en/posts/${enSlug(s)}`);
+const gl = tr ? '/sozluk' : '/en/glossary';
+const page = PUBLIC_SITE + (tr ? '/rehber/' : '/en/guide/');
+const items = STAGES.flatMap((s) => s.posts).map((s) => post(s)).filter(Boolean);
+const mins = items.reduce((n, p) => n + readMins(p!.body), 0);
+const title = T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide');
+const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': page, url: page, name: title, inLanguage: tr ? 'tr-TR' : 'en-GB', author: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' },
+  mainEntity: { '@type': 'ItemList', numberOfItems: items.length, itemListElement: STAGES.flatMap((s) => s.posts).filter(post).map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: PUBLIC_SITE + postUrl(s) + '/', name: post(s)!.data.title })) } };
+---
+<Base lang={lang} title={title} description={T('İhaleden kesin hesaba: metraj, birim fiyat, taşeron, iş programı, hakediş, fiyat farkı ve kapanış. Şantiye yöneticileri ve teknik ofis için işin akışına göre sıralı yazılar, araçlar ve sözlük.', 'From tender to final account: take-off, unit rates, subcontractors, programme, payments, escalation and close-out. Posts, tools and a glossary for site managers and technical offices, in the order the work happens.')} darkTop>
+  <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'A-000'], [T('Tür', 'Type'), T('Rehber', 'Guide')], [T('Aşama', 'Stages'), String(STAGES.length)], [T('Yazı', 'Posts'), String(items.length)], [T('Toplam okuma', 'Total reading'), `${mins} ${T('dk', 'min')}`]]}>
+  <header class="phead wrap">
+    <p class="kicker">{T('Rehber', 'Guide')}</p>
+    <h1>{T('Şantiye yöneticisi ve teknik ofis rehberi.', 'Site manager and technical office guide.')}</h1>
+    <p class="lede">{T('İhaleden kesin hesaba, işin akışına göre sıralanmış yazılar, hesap araçları ve terimler.', 'Posts, calculators and terms ordered the way the work happens, from tender to final account.')}</p>
+  </header>
+  </PageStage>
+  <section class="wrap gd" style="padding-bottom:clamp(64px,8vw,120px)">
+    <nav class="article ptoc" aria-label={T('Aşamalar', 'Stages')}>
+      <p class="kicker">{T('Aşamalar', 'Stages')}</p>
+      <ol>{STAGES.map((s) => <li><a href={`#${s.id}`}><span>{s[k][0]}</span></a></li>)}</ol>
+    </nav>
+    {STAGES.map((s, si) => (
+      <section class="gd-s" aria-labelledby={s.id}>
+        <p class="gd-n" aria-hidden="true">{String(si + 1).padStart(2, '0')}</p>
+        <h2 id={s.id}>{s[k][0]}</h2>
+        <p class="gd-i">{s[k][1]}</p>
+        <ol class="gd-p">
+          {s.posts.map(post).filter(Boolean).map((p, i) => (
+            <li><a href={postUrl(s.posts.filter(post)[i])}><b>{p!.data.title}</b><span>{p!.data.answer || p!.data.description}</span><small>{readMins(p!.body)} {T('dk okuma', 'min read')}</small></a></li>
+          ))}
+        </ol>
+        {(s.tools?.length || s.terms?.length) && (
+          <p class="gd-x">
+            {s.tools?.map((t) => <a class="tag-t" href={href(`/araclar/${t}`, lang)}>{T('Araç', 'Tool')}: {tools.find((x) => x.slug === t)?.[k].name}</a>)}
+            {s.terms?.map((id) => { const t = TERMS.find((x) => x.id === id); return t && <a class="tag-g" href={`${gl}#${id}`}>{t[k][0]}</a>; })}
+          </p>
+        )}
+      </section>
+    ))}
+    <p class="gd-end"><a class="more" href={tr ? '/sablonlar' : '/en/templates'}>{T('Ücretsiz Excel şablonları', 'Free Excel templates')}</a></p>
+    <p class="gd-end" style="border:0;margin-top:0"><a class="more" href={gl}>{T('Tüm terimler: inşaat yönetimi sözlüğü', 'All terms: construction management glossary')}</a></p>
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>

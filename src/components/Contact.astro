@@ -1,0 +1,25 @@
+---
+import { EMAIL, LINKEDIN, cv } from '../data/site';
+import { tt, cvPdf, type Lang } from '../i18n';
+const { lang = 'tr' } = Astro.props as { lang?: Lang };
+const T = tt(lang);
+---
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <p class="kicker">{T('İletişim', 'Contact')}</p>
+    <div class="row">
+      <div>
+        <h2 class="rv">{T('Bir sonraki projeyi konuşalım.', 'Let’s talk about the next project.')}</h2>
+        <p class="muted rv" style="margin-top:24px;max-width:46ch">{cv[lang].ui.contact_text}</p>
+      </div>
+      <div class="rv">
+        <a class="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
+        <ul>
+          <li><span>{T('Konum', 'Location')}</span><span>{T('İstanbul, Türkiye', 'İstanbul, Türkiye')}</span></li>
+          {LINKEDIN && <li><span>LinkedIn</span><a class="link" href={LINKEDIN} rel="me noopener">{LINKEDIN.replace('https://www.', '')}</a></li>}
+          <li><span>CV</span><span><a class="link" href={cvPdf(lang)} download>{T('CV indir (PDF)', 'Download CV (PDF)')}</a></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

@@ -61,6 +61,7 @@ const doors = [
       <canvas id="lx-cv" role="img" aria-label={T('Kaydırdıkça kat kat yükselen bir yapı ve kule vinç çizimi', 'Drawing of a building rising floor by floor with a tower crane as you scroll')}></canvas>
       <div class="lx-copy">
         <h1 class="lx-h" data-nosplit>{phases.map((p, i) => <span class="lx-w" style={`--i:${i}`}><span>{p.w}.</span></span>)}</h1>
+        <div class="lx-stage" aria-hidden="true"></div>
         <div class="lx-panes">
           <div class="lx-pane p0">
             <p class="lx-lede">{T('İnşaat maliyeti, hakediş ve şantiye yönetimi için ücretsiz hesap araçları, adım adım rehber, Excel şablonları ve teknik makaleler.', 'Free calculators, a step-by-step guide, Excel templates and technical papers on construction cost, progress payments and site management.')}</p>
@@ -68,6 +69,7 @@ const doors = [
               <a class="btn red mag" href={rh('/araclar')}>{T('Araçlara göz at', 'Browse the tools')} <span class="ar">→</span></a>
               <a class="lx-link" href={rh('/rehber')}>{T('Rehberle başla', 'Start with the guide')} <span class="ar">→</span></a>
             </div>
+            <ul class="lx-facts">{[0, 1, 4, 5].map((i) => <li><a href={doors[i].h}><b>{doors[i].stat[0]}</b> {doors[i].stat[1]}</a></li>)}</ul>
           </div>
           {phases.map((p, i) => (
             <div class={`lx-pane p${i + 1}`}>
@@ -79,7 +81,7 @@ const doors = [
           ))}
         </div>
       </div>
-      <div class="lx-hud" aria-hidden="true">{phases.map(() => <i><u></u></i>)}</div>
+      <ol class="lx-hud" aria-hidden="true">{phases.map((p, i) => <li><span><b>{String(i + 1).padStart(2, '0')}</b> {p.w}</span><i><u></u></i></li>)}</ol>
       <a class="lx-cue" href={`#${id.exp}`}><i></i><span>{T('Aşağı kaydırın', 'Scroll down')}</span></a>
     </div>
   </section>

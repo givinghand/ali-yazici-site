@@ -4,7 +4,7 @@
 // Hareket azaltıldığında sabitleme yok, yapı tamamlanmış çizilir ve içerik alt alta akar.
 type V3 = [number, number, number];
 
-function tower(cv: HTMLCanvasElement) {
+function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
   const ctx = cv.getContext('2d')!;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const W = '#eaf2fb', ACC = '#5fe0d3', NUM = '#ffa877', DIM = '#7f9bb8', STEEL = '#b9d3ee', LIT = '#ffd166';
@@ -15,12 +15,17 @@ function tower(cv: HTMLCanvasElement) {
   const DONE = F0 + NF * FD + 1.2;
   let w = 0, h = 0, dpr = 1, s = 30, cx = 0, cy = 0, s0 = 30, s1 = 40, cx0 = 0, cx1 = 0, cy0 = 0, cy1 = 0;
   let yaw = -0.55, t0 = performance.now(), raf = 0, visible = true, mX = 0, bk = 0;
+  // dar ekranda yapı yalnızca başlık ile panel arasındaki boş alana (stage) çizilir; kamera yapı yükseldikçe geri çekilir
+  let wide = true, st = { x: 0, y: 0, w: 0, h: 0 }, fit = false;
   const size = () => {
     const r = cv.getBoundingClientRect();
     dpr = Math.min(devicePixelRatio || 1, 2);
     w = r.width; h = r.height;
     cv.width = w * dpr; cv.height = h * dpr;
-    const wide = w > 900;
+    wide = w > 900;
+    const sr = stage?.getBoundingClientRect();
+    fit = !wide && !!sr && sr.height > 40;
+    if (sr) st = { x: sr.left - r.left, y: sr.top - r.top, w: sr.width, h: sr.height };
     if (wide) { s0 = Math.min(h / 12, w * 0.032); s1 = Math.min(h / 10.5, w * 0.037); cx0 = w * 0.72; cx1 = w * 0.7; cy0 = h * 0.86; cy1 = h * 0.9; }
     else { s0 = s1 = Math.min(w / 11, h / 23); cx0 = cx1 = w * 0.47; cy0 = cy1 = h * 0.6; }
     s = s0; cx = cx0; cy = cy0;
@@ -47,9 +52,9 @@ function tower(cv: HTMLCanvasElement) {
     if (al <= 0.003) return;
     const [x, y] = P(p); ctx.globalAlpha = Math.min(1, al); ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill();
   };
-  const text = (str: string, x: number, y: number, col = DIM, al = 1) => {
+  const text = (str: string, x: number, y: number, col = DIM, al = 1, align: CanvasTextAlign = 'left') => {
     ctx.globalAlpha = al; ctx.fillStyle = col; ctx.font = `500 ${Math.max(10, Math.min(12.5, s * 0.36))}px "JetBrains Mono", monospace`;
-    ctx.direction = 'ltr'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillText(str, x, y);
+    ctx.direction = 'ltr'; ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.fillText(str, x, y);
   };
   const cl = (k: number) => Math.min(1, Math.max(0, k));
   const ease = (k: number) => 1 - Math.pow(1 - cl(k), 3);
@@ -59,17 +64,41 @@ function tower(cv: HTMLCanvasElement) {
   const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
   const lights = Array.from({ length: NF }, () => Array.from({ length: BX + BY }, () => rnd()));
 
+  // projeksiyonun s = 1, merkez 0 iken kapladığı alan: parsel, yapı, vinç gövdesi ve bomun salınım aralığı
+  const bbox = (topv: number, mhv: number) => {
+    const sv = s, xv = cx, yv = cy; s = 1; cx = 0; cy = 0;
+    const [mx, my] = MAST;
+    const pts: V3[] = [[-1.6, -1.4, 0], [BX + 2.6, -1.4, 0], [BX + 2.6, BY + 1.4, 0], [-1.6, BY + 1.4, 0], [0, 0, topv], [BX, 0, topv], [BX, BY, topv], [0, BY, topv], [mx, my, mhv + 1.1], [BX + 2.4, -0.5, topv], [-2.6, BY, topv]];
+    for (const a of [2.45, 2.8, 3.15]) { pts.push([mx + Math.cos(a) * 6, my + Math.sin(a) * 6, mhv + 0.25], [mx - Math.cos(a) * 2, my - Math.sin(a) * 2, mhv + 0.25]); }
+    let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+    for (const q of pts) { const [x, y] = P(q); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+    s = sv; cx = xv; cy = yv;
+    return { x0, x1, y0, y1 };
+  };
+  let fs = 0, fx = 0, fy = 0, topS = 0;
+
   function frame(now: number) {
     if (document.documentElement.classList.contains('intro-go')) t0 = now;
     const hz = (cv as any).hz || 0;
-    const k = io3(hz / 0.7);
-    s = s0 + (s1 - s0) * k; cx = cx0 + (cx1 - cx0) * k; cy = cy0 + (cy1 - cy0) * k;
+    if (!fit) { const k = io3(hz / 0.7); s = s0 + (s1 - s0) * k; cx = cx0 + (cx1 - cx0) * k; cy = cy0 + (cy1 - cy0) * k; }
     // kurulum: açılışta ilk dört kat kendiliğinden, sonrası kaydırmayla (yumuşatılarak)
     const auto = ease((now - t0) / 2400) * 0.3;
     const want = reduce ? 1 : Math.max(auto, Math.min(1, 0.3 + hz * 0.82));
     bk += (want - bk) * (reduce ? 1 : 0.09);
     const T = F0 * 0.6 + bk * (DONE - F0 * 0.6);
     const lit = cl((hz - 0.82) / 0.16);
+    if (fit) {
+      // kamera: mevcut kat yüksekliğine göre çerçevele (en az 7 kat), alt kenar stage'in altına oturur
+      const fl = Math.max(7, Math.min(NF, (T - F0) / FD + 1));
+      topS = fl * FH;
+      const b = bbox(topS, topS + 1.6);
+      const ts = Math.min((st.w * 0.96) / (b.x1 - b.x0), (st.h * 0.94) / (b.y1 - b.y0));
+      const tx = st.x + st.w / 2 - ts * (b.x0 + b.x1) / 2, ty = st.y + st.h - ts * b.y1;
+      if (!fs) { fs = ts; fx = tx; fy = ty; }
+      const q = reduce ? 1 : 0.08;
+      fs += (ts - fs) * q; fx += (tx - fx) * q; fy += (ty - fy) * q;
+      s = fs; cx = fx; cy = fy;
+    }
     const fade = 1;
     yaw += ((-0.55 + mX + Math.sin(now / 9000) * 0.06) - yaw) * 0.04;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -157,13 +186,13 @@ function tower(cv: HTMLCanvasElement) {
       // uç ışığı
       dot(tip, 2.4, '#ff6b6b', mA * (Math.sin(now / 260) > 0 ? 1 : 0.25));
       // kot etiketi
-      const [lx, ly] = P([BX + 0.15, 0, top]);
       const fl = Math.round(top / FH);
       if (fl > 0) {
-        ctx.setLineDash([2, 4]); line([BX + 0.1, 0, top], [BX + 0.9, -0.5, top], DIM, 0.8, 0.6 * fade); ctx.setLineDash([]);
-        const [tx, ty] = P([BX + 0.9, -0.5, top]);
-        text(`+${(fl * 3.2).toFixed(1)} m  ·  ${String(fl).padStart(2, '0')}/${NF}`, tx + 6, ty, DIM, 0.85 * fade);
-        void lx; void ly;
+        // etiket yapının solunda: vinç gövdesi ve bomla çakışmaz
+        const c = ([[0, 0, top], [0, BY, top], [BX, 0, top], [BX, BY, top]] as V3[]).map(P).sort((a, b) => a[0] - b[0])[0];
+        ctx.setLineDash([2, 4]); ctx.globalAlpha = 0.6 * fade; ctx.strokeStyle = DIM; ctx.lineWidth = 0.8;
+        ctx.beginPath(); ctx.moveTo(c[0] - 4, c[1]); ctx.lineTo(c[0] - 22, c[1]); ctx.stroke(); ctx.setLineDash([]);
+        text(fit ? `+${(fl * 3.2).toFixed(1)} m` : `+${(fl * 3.2).toFixed(1)} m  ·  ${String(fl).padStart(2, '0')}/${NF}`, c[0] - 26, c[1], DIM, 0.9 * fade, 'right');
       }
     }
     ctx.globalAlpha = 1;
@@ -171,7 +200,7 @@ function tower(cv: HTMLCanvasElement) {
   }
   void DIM; const onMove = (e: PointerEvent) => { mX = (e.clientX / innerWidth - 0.5) * 0.18; };
   const ro = new ResizeObserver(() => { size(); if (reduce) frame(performance.now()); });
-  ro.observe(cv);
+  ro.observe(cv); if (stage) ro.observe(stage);
   const ob = new IntersectionObserver(([e]) => { visible = e.isIntersecting; cancelAnimationFrame(raf); if (visible) raf = requestAnimationFrame(frame); });
   ob.observe(cv);
   addEventListener('pointermove', onMove, { passive: true });
@@ -200,7 +229,11 @@ function heroPin(hx: HTMLElement) {
     if (cv) (cv as any).hz = p;
     document.documentElement.classList.toggle('in-lx', r.bottom > innerHeight + 2);
     setPh(p < 0.1 ? 0 : p < 0.4 ? 1 : p < 0.7 ? 2 : 3);
-    hx.querySelectorAll<HTMLElement>('.lx-hud u').forEach((u, i) => u.style.transform = `scaleX(${Math.min(1, Math.max(0, (p - 0.1 - i * 0.3) / 0.3)).toFixed(3)})`);
+    hx.querySelectorAll<HTMLElement>('.lx-hud li').forEach((li, i) => {
+      const k = Math.min(1, Math.max(0, (p - 0.1 - i * 0.3) / 0.3));
+      li.querySelector<HTMLElement>('u')!.style.transform = `scaleX(${k.toFixed(3)})`;
+      li.classList.toggle('on', ph === i + 1);
+    });
   };
   const on = () => { if (!raf) raf = requestAnimationFrame(f); };
   const mv = (e: PointerEvent) => { const r = hx.getBoundingClientRect(); hx.style.setProperty('--mx', `${e.clientX - r.left}px`); hx.style.setProperty('--my', `${e.clientY - r.top}px`); };
@@ -238,7 +271,7 @@ export function landing(): () => void {
   if (!hx) return () => {};
   const out: (() => void)[] = [];
   const cv = hx.querySelector<HTMLCanvasElement>('#lx-cv');
-  if (cv) out.push(tower(cv));
+  if (cv) out.push(tower(cv, hx.querySelector<HTMLElement>('.lx-stage')));
   out.push(heroPin(hx));
   const lt = document.querySelector<HTMLElement>('[data-lt]');
   if (lt) out.push(toolTrack(lt));

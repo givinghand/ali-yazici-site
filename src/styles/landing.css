@@ -36,7 +36,7 @@
 .lx-cta .btn { box-shadow: 0 14px 44px -12px rgba(95, 224, 211, .55) }
 .lx-link, .lx-pgo { display: inline-flex; align-items: center; gap: 8px; font: 600 16px/1 var(--body); color: var(--acc-bp); text-decoration: none; padding: 10px 2px; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .45s var(--ease) }
 .lx-link:hover, .lx-pgo:hover { background-size: 100% 1.5px }
-.lx-pn { margin: 0 0 10px; font: 500 12.5px var(--mono); letter-spacing: .08em; color: #8aa3bb; unicode-bidi: plaintext }
+.lx-pn { display: none; margin: 0 0 10px; font: 500 12.5px var(--mono); letter-spacing: .08em; color: #8aa3bb; unicode-bidi: plaintext }
 .lx-pn b { color: var(--acc-bp); font-weight: 500 }
 .p3 .lx-pn b { color: var(--num-bp) }
 .lx-pd { margin: 0 0 14px; font-size: clamp(15.5px, 1.2vw, 18px); line-height: 1.5; color: #c9d8e7; max-width: 48ch }
@@ -49,35 +49,63 @@
 .lx-pl small { flex: none; font: 500 11.5px var(--mono); color: #8fb0cc; letter-spacing: .03em }
 .lx-pgo { margin-top: 10px }
 
-/* --- ilerleme çubukları ve kaydırma işareti --- */
-.lx-hud { position: absolute; inset-inline-start: max(var(--gut), calc((100% - var(--max)) / 2)); bottom: clamp(22px, 4.5vh, 44px); display: flex; gap: 8px; width: min(320px, 50%) }
-.lx-hud i { flex: 1; height: 3px; border-radius: 3px; background: rgba(180, 210, 240, .18); overflow: hidden }
+/* giriş panelinde sitenin içeriği: sayılar, bağlantılı */
+.lx-facts { display: flex; flex-wrap: wrap; gap: 8px; margin: clamp(18px, 3vh, 30px) 0 0; padding: 0; list-style: none; animation: hxin 1.1s 1s var(--ease) both }
+.lx-facts a { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(180, 210, 240, .16); background: rgba(255, 255, 255, .04); color: #a9bfd4; font-size: 13px; text-decoration: none; transition: border-color .25s, color .25s, background .25s }
+.lx-facts b { font: 600 14px/1 var(--mono); color: #eaf2fb }
+.lx-facts a:hover { border-color: rgba(95, 224, 211, .5); color: #eaf2fb; background: rgba(95, 224, 211, .08) }
+.intro-go .lx .lx-facts { animation-play-state: paused }
+
+/* --- aşama göstergesi: etiketli üç çubuk --- */
+.lx-stage { display: none }
+.lx-hud { position: absolute; inset-inline-start: max(var(--gut), calc((100% - var(--max)) / 2)); bottom: clamp(22px, 4.5vh, 44px); display: flex; gap: 10px; width: min(420px, 50%); margin: 0; padding: 0; list-style: none }
+.lx-hud li { flex: 1; display: grid; gap: 8px }
+.lx-hud span { font: 500 11.5px/1 var(--mono); letter-spacing: .06em; color: #6f88a1; transition: color .4s var(--ease); white-space: nowrap }
+.lx-hud b { font-weight: 500; color: #4f6782; margin-inline-end: 4px; transition: color .4s var(--ease) }
+.lx-hud li.on span { color: #eaf2fb }
+.lx-hud li.on b { color: var(--acc-bp) }
+.lx-hud li:nth-child(3).on b { color: var(--num-bp) }
+.lx-hud i { height: 3px; border-radius: 3px; background: rgba(180, 210, 240, .16); overflow: hidden }
 .lx-hud u { display: block; height: 100%; background: var(--acc-bp); transform-origin: 0 50%; transform: scaleX(0) }
-.lx-hud i:nth-child(3) u { background: var(--num-bp) }
+.lx-hud li:nth-child(3) u { background: var(--num-bp) }
 .lx-cue { position: absolute; right: max(var(--gut), calc((100% - var(--max)) / 2)); bottom: 26px; display: flex; align-items: center; gap: 12px; color: #9fb6cc; font: 500 12px var(--mono); text-decoration: none; opacity: clamp(0, calc(1 - var(--lp) * 10), 1) }
 .lx-cue i { width: 1px; height: 38px; background: linear-gradient(var(--acc-bp), transparent); animation: cue 2.2s ease-in-out infinite }
 @keyframes cue { 0% { transform: scaleY(0); transform-origin: top } 50% { transform: scaleY(1); transform-origin: top } 51% { transform-origin: bottom } 100% { transform: scaleY(0); transform-origin: bottom } }
 
-/* mobil: sabitleme sürer; yapı ortada arka planda, panel cam zeminde altta */
+/* mobil: sabitleme sürer. Dikey düzen: başlık, yapı alanı (stage), aşama içeriği, gösterge. Hiçbir katman üst üste binmez;
+   canvas yapıyı yalnızca .lx-stage kutusunun içine sığdırır. */
 @media (max-width: 900px) {
-  .lx { height: 360svh }
-  .lx-copy { inset-inline: var(--gut); top: calc(69px + 22px); width: auto; bottom: 64px; display: flex; flex-direction: column }
-  .lx-h { font-size: clamp(34px, 10.4vw, 56px); gap: 0 .24em }
-  .lx canvas { opacity: .6 }
-  .lx:is([data-ph="1"], [data-ph="2"], [data-ph="3"]) .lx-h { display: grid }
-  .lx:is([data-ph="1"], [data-ph="2"], [data-ph="3"]) .lx-w { grid-area: 1 / 1 }
-  .lx:is([data-ph="1"], [data-ph="2"], [data-ph="3"]) .lx-w > span { opacity: 0; filter: blur(6px); transform: translateY(30%) }
-  .lx-panes { margin-top: auto }
-  .lx-pane { max-width: none; padding: 16px; border-radius: 18px; background: rgba(4, 14, 28, .62); border: 1px solid rgba(180, 210, 240, .14); backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3) }
-  .lx-lede { font-size: 16px; color: #d3e2f1 }
-  .lx-pd { font-size: 15px; margin-bottom: 10px }
-  .lx-pl a { padding: 9px 12px; font-size: 14px }
+  .lx { height: 360vh; height: 360svh }
+  .lx-stick { height: 100vh; height: 100dvh }
+  .lx-copy { position: absolute; inset: 69px 0 calc(max(18px, env(safe-area-inset-bottom)) + 26px + clamp(22px, 3.8vh, 34px)); width: auto; padding: clamp(14px, 3.2vh, 28px) var(--gut) 0; display: flex; flex-direction: column }
+  .lx-h { flex: none; font-size: clamp(32px, 10.2vw, 54px); gap: 0 .24em }
+  .lx-stage { display: block; flex: 1 1 auto; min-height: 90px }
+  .lx-panes { flex: none; margin: 0 }
+  .lx-pane { max-width: none }
+  .js .lx:not([data-ph="all"]) .lx-pane { transform: translateY(14px) }
+  .lx-pn { display: none }
+  .lx-lede { font-size: 15.5px; line-height: 1.5; color: #c4d5e6 }
+  .lx-cta { margin-top: 16px; gap: 10px 22px }
+  .lx-cta .btn { padding: 13px 20px; font-size: 15px }
+  .lx-pd { font-size: 14.5px; line-height: 1.45; margin-bottom: 10px; color: #b9cbdd }
+  .lx-pl { gap: 0; border-top: 1px solid rgba(180, 210, 240, .14) }
+  .lx-pl a { padding: 11px 2px; border: 0; border-bottom: 1px solid rgba(180, 210, 240, .14); border-radius: 0; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; font-size: 14.5px }
+  .lx-pl a::after { content: '→'; color: var(--acc-bp); font-weight: 500 }
+  [dir=rtl] .lx-pl a::after { content: '←' }
   .lx-pl small { display: none }
-  .lx-hud { inset-inline: var(--gut); width: auto; bottom: 26px }
+  .lx-pl li:nth-child(n+4) { display: none }
+  .lx-pl span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0 }
+  .lx-pane.p0 { align-self: end }
+  .lx-facts { margin-top: 16px; gap: 6px }
+  .lx-facts a { padding: 6px 10px; font-size: 12.5px }
+  .lx-pgo { margin-top: 4px; padding: 10px 0 0; font-size: 15px }
+  .lx-hud { inset-inline: var(--gut); width: auto; bottom: max(18px, env(safe-area-inset-bottom)) }
+  .lx-hud span { font-size: 11px }
   .lx-cue { display: none }
 }
-@media (max-width: 900px) and (max-height: 700px) { .lx-pl li:nth-child(n+4) { display: none } .lx-pd { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden } }
-@media (min-width: 901px) and (max-height: 760px) { .lx-cue { display: none } .lx-pl a { padding: 8px 12px } }
+@media (max-width: 900px) and (max-height: 720px) { .lx-facts { display: none } .lx-pl li:nth-child(n+3) { display: none } .lx-pd { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden } }
+@media (max-width: 900px) and (max-height: 600px) { .lx-pd { display: none } .lx-lede { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden } }
+@media (min-width: 901px) and (max-height: 820px) { .lx-cue { display: none } .lx-pl a { padding: 8px 12px } .lx-pl li:nth-child(n+4) { display: none } .lx-copy { top: calc(69px + clamp(20px, 6vh, 60px)) } }
 @media (prefers-reduced-motion: reduce) {
   .lx { height: auto }
   .lx-stick { position: relative; height: auto; min-height: 100svh; padding: calc(69px + 40px) var(--gut) 48px }

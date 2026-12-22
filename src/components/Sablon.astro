@@ -1,0 +1,50 @@
+---
+// Tek şablon sayfası: ekran görüntüsü, formüller, doldurma adımları, örnek, sorular ve indirme
+import fs from 'node:fs';
+import Detay from './Detay.astro';
+import { SABLONLAR, SURUM, SURUM_TARIH } from '../data/sablonlar';
+import { SABLON_DETAY } from '../data/sablon-detay';
+import { SABLON_EN, TERIM_EN } from '../data/adresler';
+import { TERMS } from '../data/sozluk';
+import { tools } from '../data/tools';
+import { enSlug } from '../data/enslugs';
+import { PUBLIC_SITE, PERSON_ID, fmtDate } from '../data/site';
+import { getEntry } from 'astro:content';
+import { tt, href } from '../i18n';
+interface Props { lang: 'tr' | 'en'; id: string }
+const { lang, id } = Astro.props;
+const T = tt(lang), tr = lang === 'tr', k = tr ? 'tr' : 'en';
+const s = SABLONLAR.find((x) => x.file === id + '.xlsx')!, d = SABLON_DETAY[id], m = d[k];
+const kok = tr ? '/sablonlar' : '/en/templates', yol = (x: string) => `${kok}/${tr ? x : SABLON_EN[x]}`;
+const dosya = `/sablonlar/${s.file}`, gor = `/sablonlar/onizleme/${id}.webp`, kb = Math.max(1, Math.round(fs.statSync(`public${dosya}`).size / 1024));
+const post = s.post ? await getEntry('yazilar', tr ? s.post : `en/${s.post}`) : null;
+const arac = d.arac ? tools.find((x) => x.slug === d.arac) : null;
+const url = PUBLIC_SITE + yol(id) + '/';
+const benzer = SABLONLAR.filter((x) => x !== s && SABLON_DETAY[x.file.slice(0, -5)].t.some((t) => d.t.includes(t))).concat(SABLONLAR.filter((x) => x !== s)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 4);
+const ld = [
+  { '@type': 'DigitalDocument', '@id': url + '#dosya', name: m.ad, description: s[k][1], url, encodingFormat: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', encoding: { '@type': 'MediaObject', contentUrl: PUBLIC_SITE + dosya, contentSize: `${kb} KB` }, version: SURUM, dateModified: SURUM_TARIH, inLanguage: ['tr-TR', 'en-GB'], isAccessibleForFree: true, author: { '@id': PERSON_ID }, image: PUBLIC_SITE + gor },
+  { '@type': 'HowTo', name: T(`${m.ad} nasıl doldurulur?`, `How to fill in the ${m.ad}`), step: m.n.map((x, i) => ({ '@type': 'HowToStep', position: i + 1, text: x })) },
+];
+---
+<Detay lang={lang} variant="tools" title={m.ad} h1={m.ad} description={`${s[k][1]} ${T('Formüller, örnek ve ücretsiz indirme.', 'Formulas, example and free download.')}`} lede={s[k][1]}
+  crumbs={[[T('Şablonlar', 'Templates'), kok], [s[k][0]]]} meta={[[T('Pafta', 'Sheet'), `C-${301 + SABLONLAR.indexOf(s)}`], [T('Tür', 'Type'), 'Excel (.xlsx)'], [T('Sürüm', 'Version'), SURUM], [T('Dil', 'Language'), 'TR / EN']]} faq={m.s} ld={ld}
+  yan={[{ ad: T('Hesapla', 'Calculate'), link: arac ? [[arac[k].name, href(`/araclar/${arac.slug}`, lang)]] : [] }, { ad: T('Ayrıntılı yazı', 'Full post'), link: post ? [[post.data.title, tr ? `/yazilar/${s.post}` : `/en/posts/${enSlug(s.post!)}`]] : [] }, { ad: T('Terimler', 'Terms'), link: d.t.map((t) => [TERMS.find((x) => x.id === t)![k][0], tr ? `/sozluk/${t}` : `/en/glossary/${TERIM_EN[t]}`]) }]}
+  image={`/og/${tr ? 'sablonlar' : 'en-templates'}.png`}>
+  <p>{m.g}</p>
+  <p class="dt-ind"><a class="btn" href={dosya} download>{T('Excel dosyasını indir', 'Download the Excel file')} ↓</a><small class="dt-not">{T(`Ücretsiz, ${kb} KB, sürüm ${SURUM} (${fmtDate(new Date(SURUM_TARIH), lang)})`, `Free, ${kb} KB, version ${SURUM} (${fmtDate(new Date(SURUM_TARIH), lang)})`)}</small></p>
+  <figure class="dt-im"><img src={gor} width={d.boyut[0]} height={d.boyut[1]} decoding="async" alt={T(`${s.tr[0]} ekran görüntüsü, örnek veriyle`, `Screenshot of the ${s.en[0].toLowerCase()} with example data`)} /><figcaption>{T('Turuncu hücreler girdidir, öbürleri hesaplanır.', 'Orange cells are inputs; the rest is calculated.')}</figcaption></figure>
+  <h2>{T('Hangi formüller var?', 'Formulas inside')}</h2>
+  <div class="dt-tw"><table>
+    <thead><tr><th>{T('Hücre', 'Cell')}</th><th>{T('Hesap', 'Calculation')}</th><th>{T('Ne gösterir?', 'What it shows')}</th></tr></thead>
+    <tbody>{m.f.map(([h, f, a]) => <tr><th>{h}</th><td>{f}</td><td>{a}</td></tr>)}</tbody>
+  </table></div>
+  <h2>{T('Nasıl doldurulur?', 'How to fill it in')}</h2>
+  <ol>{m.n.map((x) => <li>{x}</li>)}</ol>
+  <p class="dt-orn"><b>{T('Örnek senaryo', 'Example scenario')}</b>{m.o}</p>
+  <p class="dt-hata"><b>{T('Sık yapılan hata', 'Common mistake')}</b>{m.h}</p>
+  <Fragment slot="son">
+    <h2>{T('Öbür şablonlar', 'Other templates')}</h2>
+    <ul class="dt-lnk">{benzer.map((x) => <li><a href={yol(x.file.slice(0, -5))}><b>{x[k][0]}</b><small>{x[k][1]}</small></a></li>)}</ul>
+    <p class="dt-not">{T('Şablonlar serbestçe kullanılır ve paylaşılır; kaynak gösterilmesi rica olunur.', 'Templates are free to use and share; a credit is appreciated.')}</p>
+  </Fragment>
+</Detay>

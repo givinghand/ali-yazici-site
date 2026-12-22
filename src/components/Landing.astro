@@ -95,7 +95,7 @@ const doors = [
       <p>{T('Hesap yapmak için araçlar, okumak için yazılar ve rehber, işe hemen başlamak için şablonlar.', 'Tools to calculate, posts and a guide to read, templates to get started right away.')}{isX(lang) && <><br />{T('', 'Home, profile and project files are in this language; pages marked EN open in English.')}</>}</p>
     </div>
     <ul class="lx-secim">
-      {[[rh('/araclar'), T('Hesap yapmak istiyorum', 'I want to calculate'), T('Örnek sonuçlarıyla dört araç', 'Four tools with sample results')],
+      {[[rh('/araclar'), T('Hesap yapmak istiyorum', 'I want to calculate'), T('Örnek sonuçlarıyla beş araç', 'Five tools with sample results')],
         [rh('/sablonlar'), T('Bir dosyaya ihtiyacım var', 'I need a file'), T('Formülleri hazır Excel şablonları', 'Excel templates with ready formulas')],
         [rh('/rehber'), T('Nasıl yapılır?', 'How is it done?'), T('İşin sırasına göre rehber', 'A guide in the order the work happens')]].map(([h, a, b]) => <li><a href={h}><b>{a}</b><span>{b}</span></a></li>)}
     </ul>

@@ -649,6 +649,8 @@ export function hesapla(S, X = null) {
     const uz = kapsamUyumsuz(S);
     if (uz.length) ek('kapsam', `Seçilen depo tipinde beklenmeyen ${uz.length} kalem hesapta: ${uz.join(', ')}. İşi kimin üstlendiğini doğrulayın.`, `${uz.length} items not expected for this warehouse type are still included: ${uz.join(', ')}. Confirm who is responsible for them.`);
     if (isN(P.crane) && P.crane > 0 && isN(P.koridor) && P.koridor > 0 && S.satir['MK-01'].on && P.crane !== P.koridor) ek('crane', P.crane > P.koridor ? `${f(P.koridor)} koridora ${f(P.crane)} makine girildi. Her koridorda bir makine çalışıyorsa fazlası yedek ya da yanlış girdidir.` : `${f(P.koridor)} koridora ${f(P.crane)} makine girildi. Koridor değiştiren makine ve transfer aracı (MK-05) gerekir.`, P.crane > P.koridor ? `${fe(P.crane)} machines entered for ${fe(P.koridor)} aisles. With one machine per aisle, the extra one is a spare or an input error.` : `${fe(P.crane)} machines entered for ${fe(P.koridor)} aisles. Aisle-changing machines and transfer cars (MK-05) are needed.`);
+    if (isN(S.kar) && S.kar < 0) ek('kar', `Kâr oranı eksi (%${f(S.kar, 2)}): teklif, maliyetin ${f((maliyet * -S.kar) / 100)} € altında. Bilerek zararına teklif değilse oranı düzeltin.`, `The margin is negative (${fe(S.kar, 2)}%): the bid is €${fe((maliyet * -S.kar) / 100)} below cost. Correct the rate unless you intend to bid at a loss.`);
+    if (isN(S.kdv) && S.kdv < 0) ek('kdv', `KDV oranı eksi olamaz (%${f(S.kdv, 2)}).`, `The VAT rate cannot be negative (${fe(S.kdv, 2)}%).`);
     if (!LIB) return u;
     const kv = (id) => KABUL_MAP[id]?.deger;
     if (isN(P.tonaj) && P.tonaj > 0 && isN(P.koridor) && P.koridor > 0) {

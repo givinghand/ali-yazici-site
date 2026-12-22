@@ -1,0 +1,49 @@
+// Yazılarda geçen sözlük terimlerinin ilk geçişini terim sayfasına bağlar (PostPage.astro).
+// Bir yazıda en çok 8 terim; başlık, bağlantı, tablo, kod ve kaynakça içindeki geçişler atlanır.
+import { TERIM_EN } from '../data/adresler';
+// Aranan yazımlar. TR'de sona ek gelebilir (metraj → metrajı); tam: true ise yalnız bu yazım ya da kesmeli ek
+const TR_AD = {
+  'yaklasik-maliyet': 'yaklaşık maliyet', kesif: 'keşif özeti', 'mukayeseli-kesif': 'mukayeseli keşif', boq: '=BOQ', 'birim-fiyat-sozlesme': 'birim fiyatlı sözleşme', 'goturu-bedel': 'götürü bedel', fidic: '=FIDIC', jv: 'ortak girişim', teminat: 'kesin teminat', 'ara-yuz': 'ara yüz', 'is-artisi': 'iş artış', 'sure-uzatimi': 'süre uzatım',
+  metraj: 'metraj', poz: '=poz', 'birim-fiyat-analizi': 'birim fiyat analiz', fire: '=fire', 'deger-muhendisligi': 'değer mühendisliği', 'ek-is': 'ek iş', '5d-bim': '=5D BIM',
+  hakedis: 'hakediş', kumulatif: 'kümülatif', atasman: 'ataşman', 'yesil-defter': 'yeşil defter', 'fiyat-farki': 'fiyat fark', 'yi-ufe': '=Yİ-ÜFE', 'kesin-hesap': 'kesin hesap', 'gecici-kabul': 'geçici kabul', pursantaj: 'pursantaj', 'kdv-tevkifati': 'KDV tevkifat', avans: '=avans',
+  'is-programi': 'iş program', wbs: '=WBS', 'kritik-yol': 'kritik yol', 's-egrisi': '=S-eğrisi', 'nakit-akisi': 'nakit akış', evm: 'kazanılmış değer', 'cpi-spi': '=CPI', 'look-ahead': '=look-ahead', bolluk: '=bolluk',
+  'teknik-ofis': 'teknik ofis', rfi: '=RFI', cde: 'ortak veri ortam', mobilizasyon: 'mobilizasyon', 'santiye-sefi': 'şantiye şefi', 'gunluk-rapor': 'günlük rapor', paspayi: 'paspay', 'dokum-onayi': 'döküm onay', 'soguk-derz': 'soğuk derz', 'as-built': '=as-built', 'imalat-projesi': '=shop drawing',
+  'stacker-crane': '=stacker crane', 'raf-tasiyicili': 'raf taşıyıcılı', 'selektif-raf': 'selektif', 'en-15512': '=EN 15512', 'fem-9851': '=FEM 9.851',
+};
+const EN_AD = {
+  boq: 'bill of quantities', 'birim-fiyat-sozlesme': 'unit price contract', 'goturu-bedel': 'lump sum', fidic: 'FIDIC', jv: 'joint venture', teminat: 'performance bond', 'ara-yuz': 'interface matrix', 'sure-uzatimi': 'extension of time', metraj: 'take-off', 'birim-fiyat-analizi': 'unit rate analysis', 'deger-muhendisligi': 'value engineering', 'ek-is': 'variation', '5d-bim': '5D BIM',
+  hakedis: 'progress payment', atasman: 'measurement sheet', 'fiyat-farki': 'price escalation', 'yi-ufe': 'Yİ-ÜFE', 'kesin-hesap': 'final account', 'gecici-kabul': 'provisional acceptance', 'kdv-tevkifati': 'VAT withholding', wbs: 'WBS', 'kritik-yol': 'critical path', 's-egrisi': 'S-curve', 'nakit-akisi': 'cash flow', evm: 'earned value', 'cpi-spi': 'CPI', 'look-ahead': 'look-ahead', bolluk: 'float',
+  'teknik-ofis': 'technical office', rfi: 'RFI', cde: 'common data environment', mobilizasyon: 'mobilisation', 'eksik-kusur': 'snag list', 'santiye-sefi': 'site manager', 'gunluk-rapor': 'daily report', paspayi: 'concrete cover', kur: 'curing', 'dokum-onayi': 'pour approval', 'soguk-derz': 'cold joint', 'as-built': 'as-built', 'imalat-projesi': 'shop drawing', 'stacker-crane': 'stacker crane', 'raf-tasiyicili': 'rack-supported', 'selektif-raf': 'selective', 'en-15512': 'EN 15512', 'fem-9851': 'FEM 9.851',
+};
+const kac = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const kur = (m: Record<string, string>, en: boolean) => Object.entries(m).map(([id, ad]) => {
+  const tam = ad[0] === '=', a = tam ? ad.slice(1) : ad;
+  // Türkçe büyük/küçük harf eşliği (İ/i, I/ı) elle kurulur
+  const desen = [...a].map((c) => { const k = c.toLocaleLowerCase(en ? 'en' : 'tr'), b = c.toLocaleUpperCase(en ? 'en' : 'tr'); return k === b ? kac(c) : tam && c === b && a.length < 9 ? kac(c) : `[${k}${b}]`; }).join('');
+  return { id, re: new RegExp(`(?<![\\p{L}\\d-])${desen}${en ? '(?:s)?' : tam ? "(?:[’']\\p{L}+)?" : "\\p{L}{0,7}(?:[’']\\p{L}+)?"}(?![\\p{L}\\d-])`, 'u') };
+}).sort((x, y) => y.re.source.length - x.re.source.length);
+const LISTE = { tr: kur(TR_AD, false), en: kur(EN_AD, true) };
+// Çok anlamlı terimler yalnız ilgili yazılarda bağlanır (CPI tüketici fiyat endeksi, bolluk genel söz olabilir)
+const DAR: Record<string, RegExp> = { 'cpi-spi': /kazanilmis/, bolluk: /is-programi/ };
+const ATLA = new Set(['a', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'code', 'pre', 'table', 'button', 'figure', 'script', 'style']);
+export function terimBag(html: string, slug: string, en: boolean) {
+  const kalan = LISTE[en ? 'en' : 'tr'].filter((t) => !slug.startsWith(t.id) && (!DAR[t.id] || DAR[t.id].test(slug)));
+  const son = html.search(/<h2[^>]*>\s*(Kaynak|Source|Reference)/);
+  let sayi = 0, atla = 0, konum = 0;
+  return html.replace(/<(\/?)([a-z0-9]+)[^>]*>|[^<]+/gi, (parca, kapa, etiket) => {
+    const yer = konum; konum += parca.length;
+    if (etiket) { if (ATLA.has(etiket.toLowerCase())) atla += kapa ? -1 : 1; return parca; }
+    if (atla || (son >= 0 && yer > son)) return parca;
+    let cikti = '', kuyruk = parca;
+    while (sayi < 8) {
+      let ilk: { t: (typeof kalan)[number]; m: RegExpExecArray } | null = null;
+      for (const t of kalan) { const m = t.re.exec(kuyruk); if (m && (!ilk || m.index < ilk.m.index)) ilk = { t, m }; }
+      if (!ilk) break;
+      const { t, m } = ilk;
+      cikti += `${kuyruk.slice(0, m.index)}<a class="trm" href="${en ? `/en/glossary/${TERIM_EN[t.id]}` : `/sozluk/${t.id}`}">${m[0]}</a>`;
+      kuyruk = kuyruk.slice(m.index + m[0].length);
+      kalan.splice(kalan.indexOf(t), 1); sayi++;
+    }
+    return cikti + kuyruk;
+  });
+}

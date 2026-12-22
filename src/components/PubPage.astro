@@ -8,6 +8,7 @@ import Listen from './Listen.astro';
 import Author from './Author.astro';
 import { readMins } from '../data/site';
 import { fmtDate, EMAIL, PUBLIC_SITE, PERSON_ID } from '../data/site';
+import fs from 'node:fs';
 import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang; pub: any }
 const { lang = 'tr', pub } = Astro.props;
@@ -21,7 +22,14 @@ const slug = pub.id.replace(/^en\//, '');
 const url = PUBLIC_SITE + (tr ? `/yayinlar/${slug}/` : `/en/publications/${slug}/`);
 const status = d.wip ? T('Çalışma aşamasında', 'Work in progress') : '';
 const cite = `${d.authors.join(', ')} (${year}). ${d.title}. ${d.venue}${d.series ? `, ${d.series}` : ''}${d.version ? `, ${T('sürüm', 'version')} ${d.version}` : ''}.${d.wip ? ` [${status}]` : ''} ${d.doi ? `https://doi.org/${d.doi}` : url}`;
-const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: d.date.toISOString().slice(0, 10), dateModified: (d.updated || d.date).toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.keywords.join(', '), author: d.authors.map((name: string) => (/Yazıcı/.test(name) ? { '@type': 'Person', '@id': PERSON_ID, name, url: PUBLIC_SITE + (tr ? '/hakkimda/' : '/en/about/') } : { '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url };
+// scripts/yayin-pdf.mjs ile üretilen PDF; yayıncının kendi PDF'i varsa o öne geçer
+const uret = `/yayinlar/pdf/${slug}-${lang}.pdf`;
+const pdf = d.pdf || (fs.existsSync(`public${uret}`) ? uret : '');
+const pdfKb = !d.pdf && pdf ? Math.round(fs.statSync(`public${pdf}`).size / 1024) : 0;
+const anahtar = `yazici${year}${slug.split('-')[0]}`;
+const bib = [`@${/tez/i.test(d.type) ? 'phdthesis' : /makale|dergi/i.test(d.type) && !d.wip ? 'article' : 'techreport'}{${anahtar},`, `  author = {${d.authors.map((a: string) => { const p = a.split(' '); return `${p.pop()}, ${p.join(' ')}`; }).join(' and ')}},`, `  title = {${d.title}},`, `  year = {${year}},`, d.wip ? `  institution = {alikyazici.com},` : `  journal = {${d.venue}},`, d.series && `  number = {${d.series}},`, (d.version || d.wip) && `  note = {${[d.version && `${T('Sürüm', 'Version')} ${d.version}`, status].filter(Boolean).join(', ')}},`, d.doi && `  doi = {${d.doi}},`, `  url = {${url}}`, '}'].filter(Boolean).join('\n');
+const ris = ['TY  - ' + (d.wip ? 'RPRT' : 'JOUR'), ...d.authors.map((a: string) => { const p = a.split(' '); return `AU  - ${p.pop()}, ${p.join(' ')}`; }), `TI  - ${d.title}`, `PY  - ${year}`, d.series && `M1  - ${d.series}`, ...d.keywords.map((k: string) => `KW  - ${k}`), d.doi && `DO  - ${d.doi}`, `UR  - ${url}`, 'ER  - '].filter(Boolean).join('\r\n');
+const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: d.date.toISOString().slice(0, 10), dateModified: (d.updated || d.date).toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.keywords.join(', '), author: d.authors.map((name: string) => (/Yazıcı/.test(name) ? { '@type': 'Person', '@id': PERSON_ID, name, url: PUBLIC_SITE + (tr ? '/hakkimda/' : '/en/about/') } : { '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url, ...(d.series ? { identifier: d.series } : {}), ...(pdf ? { encoding: { '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: new URL(pdf, PUBLIC_SITE).href } } : {}) };
 ---
 <Base lang={lang} title={d.title} description={d.abstract.slice(0, 155)} type="article" bodyClass="paper">
   <div class="prog" aria-hidden="true"></div>
@@ -42,7 +50,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', head
         <h1>{d.title}</h1>
         <p class="pp-auth">{d.authors.map((a: string, i: number) => <span>{a}<sup>{i === 0 ? '1' : ''}</sup></span>)}</p>
         <p class="pp-aff"><sup>1</sup> {T('İnşaat Mühendisi, İstanbul, Türkiye', 'Civil Engineer, Istanbul, Türkiye')} · <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
-        <p class="pp-dates">{d.venue} · {fmtDate(d.date, lang)}{d.updated && <> · {T('Güncelleme', 'Updated')}: {fmtDate(d.updated, lang)}</>}{d.doi && <> · DOI: <a href={`https://doi.org/${d.doi}`}>{d.doi}</a></>}{d.pdf && <> · <a href={d.pdf}>PDF</a></>}{d.url && <> · <a href={d.url}>{T('Yayıncı sayfası', 'Publisher page')}</a></>}</p>
+        <p class="pp-dates">{d.venue} · {fmtDate(d.date, lang)}{d.updated && <> · {T('Güncelleme', 'Updated')}: {fmtDate(d.updated, lang)}</>}{d.doi && <> · DOI: <a href={`https://doi.org/${d.doi}`}>{d.doi}</a></>}{d.url && <> · <a href={d.url}>{T('Yayıncı sayfası', 'Publisher page')}</a></>}</p>
+        <p class="pp-act">{pdf && <a href={pdf} download>{T('PDF indir', 'Download PDF')}{pdfKb > 0 && ` (${pdfKb} KB)`}</a>}<a href="#atif">{T('Atıf yap', 'Cite')}</a></p>
       </header>
       <Listen lang={lang} mins={readMins(pub.body)} read=".pp-head h1|.pp-abs > p:not(.pp-kw)|.pp-body" />
       <section class="pp-abs" aria-labelledby="ozet">
@@ -60,13 +69,24 @@ const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', head
       <div class="prose pp-body"><Content /></div>
       <footer class="pp-foot">
         {d.changelog.length > 0 && <><h2>{T('Sürüm notları', 'Version notes')}</h2><ul class="pp-log">{d.changelog.map((c: string) => <li>{c}</li>)}</ul></>}
-        <h2>{T('Atıf için', 'How to cite')}</h2>
-        <p class="pp-cite">{cite}</p>
+        <h2 id="atif">{T('Atıf için', 'How to cite')}</h2>
+        <p class="pp-cite" id="atif-metin">{cite}</p>
+        <p class="pp-act pp-noprint"><button type="button" data-kopya="atif-metin">{T('Atfı kopyala', 'Copy citation')}</button><button type="button" data-kopya="atif-bib">{T('BibTeX kopyala', 'Copy BibTeX')}</button><a href={`data:application/x-research-info-systems;charset=utf-8,${encodeURIComponent(ris)}`} download={`${anahtar}.ris`}>RIS</a><span role="status" class="pp-ok" data-tamam={T('Kopyalandı', 'Copied')} data-olmadi={T('Kopyalanamadı, metni seçin', 'Could not copy, select the text')}></span></p>
+        <details class="pp-bib pp-noprint"><summary>BibTeX</summary><pre id="atif-bib">{bib}</pre></details>
         <Author lang={lang} />
         <p class="pp-back"><a href={href('/yayinlar', lang)}>← {T('Tüm yayınlar', 'All publications')}</a></p>
       </footer>
     </div>
   </article>
+  <script>
+    document.addEventListener('click', async (e) => {
+      const b = (e.target as HTMLElement).closest?.<HTMLElement>('[data-kopya]');
+      if (!b) return;
+      const s = b.parentElement!.querySelector<HTMLElement>('.pp-ok')!;
+      try { await navigator.clipboard.writeText(document.getElementById(b.dataset.kopya!)!.textContent!); s.textContent = s.dataset.tamam!; } catch { s.textContent = s.dataset.olmadi!; }
+      setTimeout(() => { s.textContent = ''; }, 2500);
+    });
+  </script>
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
   <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[T('Ana sayfa', 'Home'), PUBLIC_SITE + (tr ? '/' : '/en/')], [T('Yayınlar', 'Publications'), PUBLIC_SITE + (tr ? '/yayinlar/' : '/en/publications/')], [d.title]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(item ? { item } : {}) })) })} />
 </Base>

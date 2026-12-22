@@ -3,6 +3,7 @@ title: "Structural frame vs official building cost"
 description: "Why do a structural frame estimate and Türkiye's official building unit cost differ for the same 1,500 m² apartment block? Scope of each, what is included and excluded, and when to use which."
 answer: "A structural frame estimate prices only the concrete frame: concrete, rebar and formwork. Türkiye's approximate building cost is the official price per m² of a finished building and also covers walls, services and finishes. For a five-storey, 1,500 m² residential block the first gives TRY 9,964,411 and the second TRY 31,575,000, both before VAT. They are not two prices for one job but prices for two scopes."
 date: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
 tags: [structural-frame, building-unit-cost, cost, unit-cost, tender]
 ---
@@ -65,7 +66,8 @@ There are no quantities here, only class and area: 1,500 × 21,050 = TRY 31,575,
 ## Which one, where?
 
 - **Checking a frame subcontractor's quote:** the frame estimate. Comparing the quote with the official figure makes it look cheap for no reason.
-- **Base for design and inspection fees:** the official building cost. The frame figure cannot be used here.
+- **Base for design fees:** the official building cost. The frame figure cannot be used here.
+- **Base for the building inspection fee:** neither; the inspection regulation has its own unit costs. The [inspection fee calculator](/en/tools/building-inspection-fee) uses them.
 - **First budget for an investor:** both. The official figure gives a feel for the lower bound of the total; the frame estimate shows what will be spent in the first months.
 - **Loan and cash planning:** the frame estimate, split into months in the [cash flow table](/en/posts/cash-flow-and-s-curve).
 

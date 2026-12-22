@@ -73,6 +73,9 @@ body.paper .rm-s { font: italic 400 13px/1.2 var(--serif) }
 
 /* ── Hesap araçları ────────────────────────────────────── */
 main .out, main .ticker, main .bars .v, main .qty { font-variant-numeric: tabular-nums }
+/* Sayan rakam: metin son değerdir (0 punto), görünen ara değer data-tw'den çizilir */
+.tw { font-size: 0 !important }
+.tw::after { content: attr(data-tw); content: attr(data-tw) / ""; font-size: var(--twf); letter-spacing: var(--twl) }
 main .out .tw, main .ticker .tw { text-shadow: 0 0 18px color-mix(in srgb, currentColor 35%, transparent) }
 /* Değeri değişen girdinin satırında kısa iz */
 main :is(.inputs, .calc) label.tick { animation: rd-tick .7s var(--ease) }

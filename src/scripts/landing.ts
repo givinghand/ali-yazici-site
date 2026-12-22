@@ -78,7 +78,6 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
   let fs = 0, fx = 0, fy = 0, topS = 0;
 
   function frame(now: number) {
-    if (document.documentElement.classList.contains('intro-go')) t0 = now;
     const hz = (cv as any).hz || 0;
     if (!fit) { const k = io3(hz / 0.7); s = s0 + (s1 - s0) * k; cx = cx0 + (cx1 - cx0) * k; cy = cy0 + (cy1 - cy0) * k; }
     // kurulum: açılışta ilk dört kat kendiliğinden, sonrası kaydırmayla (yumuşatılarak)

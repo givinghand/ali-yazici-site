@@ -1,0 +1,6 @@
+---
+import Term from '../../components/Term.astro';
+import { TERMS } from '../../data/sozluk';
+export const getStaticPaths = () => TERMS.map((t) => ({ params: { slug: t.id }, props: { id: t.id } }));
+---
+<Term lang="tr" id={Astro.props.id} />

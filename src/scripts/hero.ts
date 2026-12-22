@@ -124,7 +124,6 @@ export function hero(cv: HTMLCanvasElement) {
   });
 
   function frame(now: number) {
-    if (document.documentElement.classList.contains('intro-go')) t0 = now; // perde kalkınca baştan başlar
     if (center) {
       const k = io3(((cv as any).hz || 0) / 0.6);
       s = s0 + (s1 - s0) * k; cy = cy0 + (cy1 - cy0) * k;

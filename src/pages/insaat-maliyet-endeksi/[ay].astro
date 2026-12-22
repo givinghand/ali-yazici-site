@@ -1,0 +1,6 @@
+---
+import Endeks from '../../components/Endeks.astro';
+import { ENDEKS_AYLAR } from '../../lib/veri';
+export const getStaticPaths = () => ENDEKS_AYLAR.map((ay) => ({ params: { ay }, props: { ay } }));
+---
+<Endeks lang="tr" ay={Astro.props.ay} />

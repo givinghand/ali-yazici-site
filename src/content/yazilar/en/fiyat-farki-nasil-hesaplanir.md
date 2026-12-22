@@ -3,7 +3,7 @@ title: "How is price escalation calculated?"
 description: "The F = An × B × (Pn − 1) formula in Turkish public works: coefficients, base and current indices, negative escalation and the most common mistakes."
 answer: "In Turkish public works, price escalation is calculated as F = An × B × (Pn − 1). An is the payment amount subject to escalation, B is the fixed coefficient (0.90), and Pn is the sum of current-to-base index ratios multiplied by their weights. Indices come from TurkStat's construction PPI sub-sectors and CPI; if Pn is below 1, the escalation is negative and deducted."
 date: 2026-04-24
-updated: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
 tags: [price-escalation, progress-payment, Yİ-ÜFE, TÜFE, public-tender]
 ---
@@ -20,9 +20,22 @@ When inflation runs high, whether a construction contract ends in profit or loss
 
 ## How is Pn built?
 
-**Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(Yn/Yo) + b4(Kn/Ko) + b5(Gn/Go) + c(Mn/Mo)**
+For tenders announced on or after 28 March 2022 the formula has a separate diesel term:
 
-Each term represents an input group: labour, non-metallic mineral products such as cement and concrete, iron and steel, fuel, wood products, other materials, and machinery and equipment. The coefficients are set by **the contracting authority in the tender documents**; they add up to 1 and cannot be changed during execution.
+**Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(AYn/AYo) + b4(Yn/Yo) + b5(Kn/Ko) + b6(Gn/Go) + c(Mn/Mo)**
+
+| Weight | Input | Source |
+|---|---|---|
+| a | Labour | CPI, general |
+| b1 | Non-metallic mineral products such as cement, concrete and brick | PPI 23 |
+| b2 | Iron and steel | PPI 24 |
+| b3 | Diesel | EPDK selling price, TRY/litre |
+| b4 | Other solid and liquid fuels | PPI 19 |
+| b5 | Wood and cork products | PPI 16 |
+| b6 | Other materials | PPI, general |
+| c | Machinery and equipment | PPI 28 |
+
+Diesel uses a price, not an index: AYo is the price on the tender date and AYn the average for the month of execution, both excluding VAT. In works announced earlier, b3 is fuel, b4 wood and b5 other materials, with no diesel term. The coefficients are set by **the contracting authority in the tender documents**; they add up to 1 and cannot be changed during execution.
 
 - **"o" (base) index:** The index of the month in which the tender date falls.
 - **"n" (current) index:** The index of the month in which the work should be done according to the approved work programme. Not the month the payment is prepared.
@@ -42,13 +55,13 @@ Suppose the tender took place in November 2025 and the work programme foresees T
 | **Escalation** | **TRY 2,519,722.47** | **TRY 3,102,698.82** |
 | Open in the tool | [general index example](/en/tools/price-escalation/?ornek=genel) | [weighted example](/en/tools/price-escalation/?ornek=1) |
 
-The weighted column uses example weights: a = 0.30, b1 = 0.20, b2 = 0.20, b3 = 0.10, b4 = 0.05, b5 = 0.05, c = 0.10. The difference of TRY 582,976.35 arises because the basket formed by these weights rose faster than the general index; other weights can reverse the result. The contract, not the calculation, decides which method applies.
+The weighted column uses example weights: a = 0.30, b1 = 0.20, b2 = 0.20, b3 (diesel) = 0, b4 = 0.10, b5 = 0.05, b6 = 0.05, c = 0.10. The difference of TRY 582,976.35 arises because the basket formed by these weights rose faster than the general index; other weights can reverse the result. The contract, not the calculation, decides which method applies.
 
 Doing the same calculation monthly and tracking it cumulatively is also necessary for the cash flow plan.
 
 ## Negative escalation
 
-If Pn falls below 1 (the index declines), escalation is **negative** and is deducted from the payment. In this case the advance is not deducted from An. Periods of falling indices are rare, but the weighted formula can give a negative result, especially for volatile items such as iron and steel.
+If Pn falls below 1 (the index declines), escalation is **negative** and is deducted from the payment. In this case the advance is not deducted from An. When Pn is above 1, the advance recovered in that payment comes off An first. Periods of falling indices are rare, but the weighted formula can give a negative result, especially for volatile items such as iron and steel.
 
 ## Common mistakes
 
@@ -60,7 +73,7 @@ If Pn falls below 1 (the index declines), escalation is **negative** and is dedu
 
 ## Calculation checklist
 
-- Were the escalation clause and coefficients (a, b1, b2, c, d, e…) taken exactly from the contract documents?
+- Were the escalation clause and coefficients (a, b1–b6, c) taken exactly from the contract documents?
 - Is the base index the month of the bid date?
 - Is the current index that of the month the work was due under the programme?
 - If the delay is the contractor's fault, was the lower index applied?
@@ -75,6 +88,9 @@ Only if the contract says so. In private contracts the parties can set the formu
 **Which month is the base index?**
 The month in which the tender (bid) date falls, not the month the contract was signed.
 
+**Which works have a diesel term?**
+Public tenders announced on or after 28 March 2022. In their weight table b3 is diesel; in earlier works b3 is the general fuel index.
+
 **Where do the indices come from?**
 From TurkStat's construction PPI sub-sector indices and the CPI. The site's [price escalation calculator](/en/tools/price-escalation) loads these series automatically.
 
@@ -88,5 +104,6 @@ The formula itself is simple; the real work is using the right coefficient, the 
 ## Sources
 
 - [Principles on price differences for works tendered under Public Procurement Law 4734 (Official Gazette 31.08.2013, no. 28751; ministry text, in Turkish)](https://webdosya.csb.gov.tr/db/yfk/icerikler//8-yap-m--sler-nde-uygulanacak-f-yat-fark-na--l-sk-n-esaslar-29.11.2013-ve-sonrasi-20190924100020.doc): formula and weights are in article 5.
+- Presidential Decision 5202 (Official Gazette 24.02.2022, no. 31760): the amendment that added the diesel term for works announced after 28.03.2022.
 - [TurkStat data portal](https://data.tuik.gov.tr): construction PPI sub-sector and CPI tables.
 - [Public Procurement Authority](https://www.kik.gov.tr): current legislation and board decisions (in Turkish).

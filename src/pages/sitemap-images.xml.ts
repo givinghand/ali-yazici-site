@@ -3,6 +3,8 @@ import { PUBLIC_SITE } from '../data/site';
 import { enSlug } from '../data/enslugs';
 import { postImageList } from '../data/post-images';
 import { ogKey } from '../data/og';
+import { SABLONLAR } from '../data/sablonlar';
+import { SABLON_EN } from '../data/adresler';
 import media from '../data/media.json';
 import fs from 'node:fs';
 
@@ -23,9 +25,13 @@ export async function GET() {
     if (!fs.existsSync(`public${img}`)) continue;
     for (const path of [`/projeler/${key}`, `/en/projects/${key}`]) pages.push([path, [img, ...og(path)]]);
   }
-  for (const path of ['/', '/en', '/araclar', '/en/tools', '/yazilar', '/en/posts', '/rehber', '/en/guide', '/sozluk', '/en/glossary', '/sablonlar', '/en/templates']) {
+  for (const path of ['/', '/en', '/araclar', '/en/tools', '/yazilar', '/en/posts', '/rehber', '/en/guide', '/sozluk', '/en/glossary', '/sablonlar', '/en/templates', '/yapi-maliyeti', '/en/building-cost', '/insaat-maliyet-endeksi', '/en/construction-cost-index']) {
     const imgs = path === '/' || path === '/en' ? ['/og.png', ...Object.keys(media).map((k) => `/gorseller/projeler/${k}-1600.webp`)] : og(path);
     if (imgs.length) pages.push([path, imgs]);
+  }
+  for (const t of SABLONLAR) {
+    const ad = t.file.replace('.xlsx', ''), img = `/sablonlar/onizleme/${ad}.webp`;
+    if (fs.existsSync(`public${img}`)) for (const path of [`/sablonlar/${ad}`, `/en/templates/${SABLON_EN[ad]}`]) pages.push([path, [img]]);
   }
   const loc = (p: string) => PUBLIC_SITE + (p === '/' ? '/' : p.replace(/\/?$/, '/'));
   const xml = ['<?xml version="1.0" encoding="UTF-8"?>',

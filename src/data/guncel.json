@@ -1,4 +1,28 @@
 {
-  "araclar": { "/araclar/asrs-anahtar-teslim": "2026-12-21", "/araclar/fiyat-farki": "2026-12-21", "/araclar/yapi-yaklasik-maliyet": "2026-12-21", "/araclar/kaba-yapi-maliyet": "2026-12-21", "/araclar": "2026-12-21", "/sablonlar": "2026-12-21", "/rehber": "2026-12-21", "/sozluk": "2026-12-21" },
-  "en": { "/araclar/asrs-anahtar-teslim": "/en/tools/asrs-turnkey", "/araclar/fiyat-farki": "/en/tools/price-escalation", "/araclar/yapi-yaklasik-maliyet": "/en/tools/building-unit-cost", "/araclar/kaba-yapi-maliyet": "/en/tools/structural-frame-cost", "/araclar": "/en/tools", "/sablonlar": "/en/templates", "/rehber": "/en/guide", "/sozluk": "/en/glossary" }
+  "araclar": {
+    "/araclar/asrs-anahtar-teslim": "2026-12-22",
+    "/araclar/fiyat-farki": "2026-12-22",
+    "/araclar/yapi-yaklasik-maliyet": "2026-12-22",
+    "/araclar/kaba-yapi-maliyet": "2026-12-22",
+    "/araclar": "2026-12-22",
+    "/sablonlar": "2026-12-22",
+    "/rehber": "2026-12-22",
+    "/sozluk": "2026-12-22",
+    "/araclar/yapi-denetim-bedeli": "2026-12-22",
+    "/yapi-maliyeti": "2026-12-22",
+    "/insaat-maliyet-endeksi": "2026-12-22"
+  },
+  "en": {
+    "/araclar/asrs-anahtar-teslim": "/en/tools/asrs-turnkey",
+    "/araclar/fiyat-farki": "/en/tools/price-escalation",
+    "/araclar/yapi-yaklasik-maliyet": "/en/tools/building-unit-cost",
+    "/araclar/kaba-yapi-maliyet": "/en/tools/structural-frame-cost",
+    "/araclar": "/en/tools",
+    "/sablonlar": "/en/templates",
+    "/rehber": "/en/guide",
+    "/sozluk": "/en/glossary",
+    "/araclar/yapi-denetim-bedeli": "/en/tools/building-inspection-fee",
+    "/yapi-maliyeti": "/en/building-cost",
+    "/insaat-maliyet-endeksi": "/en/construction-cost-index"
+  }
 }

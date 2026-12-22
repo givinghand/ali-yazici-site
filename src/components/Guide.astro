@@ -6,6 +6,7 @@ import { STAGES } from '../data/rehber';
 import { SABLONLAR } from '../data/sablonlar';
 import { TERMS } from '../data/sozluk';
 import { tools } from '../data/tools';
+import { TERIM_EN, SABLON_EN } from '../data/adresler';
 import { enSlug } from '../data/enslugs';
 import { PUBLIC_SITE, PERSON_ID, readMins } from '../data/site';
 import { tt, href, type Lang } from '../i18n';
@@ -41,16 +42,16 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
         <p class="gd-n" aria-hidden="true">{String(si + 1).padStart(2, '0')}</p>
         <h2 id={s.id}>{s[k][0]}</h2>
         <p class="gd-i">{s[k][1]}</p>
-        {s.dosya.length > 0 && <p class="gd-d"><b>{T('Bu aşamada teslim edilecek dosya', 'Files to deliver at this stage')}:</b> {s.dosya.map((f, i) => { const x = SABLONLAR.find((y) => y.file === f + '.xlsx'); return <>{i > 0 && ', '}<a class="link" href={`/sablonlar/${f}.xlsx`} download>{x ? x[k][0] : f}</a></>; })}</p>}
+        {s.tools?.length && <p class="gd-t">{s.tools.map((t) => <a class="btn" href={href(`/araclar/${t}`, lang)}>{tools.find((x) => x.slug === t)?.[k].name} →</a>)}</p>}
+        {s.dosya.length > 0 && <p class="gd-d"><b>{T('Bu aşamada teslim edilecek dosya', 'Files to deliver at this stage')}:</b> {s.dosya.map((f, i) => { const x = SABLONLAR.find((y) => y.file === f + '.xlsx'); return <>{i > 0 && ', '}<a class="link" href={tr ? `/sablonlar/${f}` : `/en/templates/${SABLON_EN[f]}`}>{x ? x[k][0] : f}</a></>; })}</p>}
         <ol class="gd-p">
           {s.posts.map(post).filter(Boolean).map((p, i) => (
             <li><a href={postUrl(s.posts.filter(post)[i])}><b>{p!.data.title}</b><span>{p!.data.answer || p!.data.description}</span><small>{readMins(p!.body)} {T('dk okuma', 'min read')}</small></a></li>
           ))}
         </ol>
-        {(s.tools?.length || s.terms?.length) && (
+        {s.terms?.length && (
           <p class="gd-x">
-            {s.tools?.map((t) => <a class="tag-t" href={href(`/araclar/${t}`, lang)}>{T('Araç', 'Tool')}: {tools.find((x) => x.slug === t)?.[k].name}</a>)}
-            {s.terms?.map((id) => { const t = TERMS.find((x) => x.id === id); return t && <a class="tag-g" href={`${gl}#${id}`}>{t[k][0]}</a>; })}
+            {s.terms?.map((id) => { const t = TERMS.find((x) => x.id === id); return t && <a class="tag-g" href={`${gl}/${tr ? id : TERIM_EN[id]}`}>{t[k][0]}</a>; })}
           </p>
         )}
         <div class="gd-son"><p><b>{T('Aşama bitti mi?', 'Is this stage done?')}</b> {s.soru[k]}</p>

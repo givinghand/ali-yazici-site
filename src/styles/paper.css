@@ -141,7 +141,19 @@ body.paper .filters .f-ink { display: none }
 body.paper .tocdock { font-family: var(--serif) }
 
 @media (prefers-reduced-motion: reduce) { .pp-stamp, .pp-head > * { animation: none } }
+.pp-act { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0 0 }
+.pp-head .pp-act { justify-content: center }
+.pp-act a, .pp-act button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--ink); background: none; color: var(--ink); font: inherit; font-size: 16px; text-decoration: none; cursor: pointer; border-radius: 0 }
+.pp-act a:hover, .pp-act button:hover { background: var(--ink); color: #fff }
+.pp-bib { margin-top: 12px; font-size: 15px } .pp-bib summary { cursor: pointer; padding: 8px 0 } .pp-bib pre { overflow-x: auto; margin: 0; padding: 12px 16px; border: 1px solid var(--ink); background: none; color: var(--ink); font: 13px/1.5 ui-monospace, monospace }
 @media print {
+  /* Ekrandaki belirme hareketi yazdırmada içeriği gizli bırakmasın; sayfa çerçevesi basılmasın */
+  body.paper .pp, body.paper .pp * { opacity: 1 !important; transform: none !important; clip-path: none !important; filter: none !important; animation: none !important; transition: none !important }
+  body.paper .pp-sheet { box-shadow: none !important; border: 0 !important; background: none !important; margin: 0 !important; padding: 0 !important; max-width: none !important }
+  body.paper .pp-sheet::before, body.paper .pp-sheet::after { display: none !important }
+  body.paper .pp { padding: 0 !important; max-width: none !important; width: auto !important }
+  .pp :has(+ table), .pp :has(+ .tw) { break-after: avoid } .pp table, .pp figure, .pp blockquote, .pp-sum { break-inside: avoid } .pp h2, .pp h3 { break-after: avoid }
+  .pp-act, .pp-noprint, .pp-back, .listen, .crumb, .tocdock { display: none !important }
   body.paper { font-size: 11pt; background: #fff; color: #000 }
   .pp-stamp { animation: none }
   .pp-list a:hover { background: none; padding-inline: 0 }

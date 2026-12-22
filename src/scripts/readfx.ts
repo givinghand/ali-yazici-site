@@ -1,5 +1,7 @@
 // Okuma ve hesap sayfalarının ince hareket katmanı.
 // - tween(): bir metindeki sayıları eski değerden yenisine akıtarak sayar (biçimi bozmadan).
+//   Sayfadaki metin her an son değerdir; ara değerler yalnız görüntüde (::after) akar. Böylece hesap
+//   yarıda okunsa, kopyalansa ya da ekran okuyucuyla dinlense de doğru sonuç alınır.
 // - prose(): yazı ve makale gövdesinde kalın ifadelerin vurgusu, liste maddelerinin sırayla
 //   gelmesi, tablo satırları ve sayısal hücrelerin sayması, başlıklarda bağlantı kopyalama.
 // - readMeter(): sol altta kalan okuma süresi ve bölüm halkası.
@@ -59,20 +61,38 @@ function plan(txt: string) {
 // Metindeki sayıların değerleri (biçimi tanınmıyorsa null)
 export const values = (txt: string) => plan(txt)?.t.map((k) => k.v) || null;
 const runs = new WeakMap<Element, number>();
-export const written = new WeakMap<Element, string>();
+// Ekranda o an görünen ara değer: yeni hesap gelirse sayma buradan sürer
+const shown = new WeakMap<Element, string>();
+export const showing = (el: Element) => shown.get(el);
+// Metne dokunmadan ara değeri gösterir (read.css → .tw::after)
+export function overlay(el: HTMLElement, s: string) {
+  if (!el.classList.contains('tw')) {
+    const c = getComputedStyle(el);
+    el.style.setProperty('--twf', c.fontSize); el.style.setProperty('--twl', c.letterSpacing);
+    el.classList.add('tw');
+  }
+  shown.set(el, s);
+  el.dataset.tw = s;
+}
+export function settle(el: HTMLElement) {
+  cancelAnimationFrame(runs.get(el) || 0);
+  runs.delete(el); shown.delete(el);
+  el.classList.remove('tw'); delete el.dataset.tw;
+  el.style.removeProperty('--twf'); el.style.removeProperty('--twl');
+}
 // el'deki metni "to" metnine akıtır; "from" sayıları başlangıçtır (yoksa 0).
 export function tween(el: HTMLElement, to: string, from: string | null, dur = 900, done?: () => void) {
   const p = plan(to);
-  if (!p || reduce()) { if (el.textContent !== to) { written.set(el, to); el.textContent = to; } done?.(); return false; }
+  settle(el);
+  if (el.textContent !== to) el.textContent = to;
+  if (!p || reduce()) { done?.(); return false; }
   const f = from ? toks(from, p.L) : null;
   const start = p.t.map((k, i) => (f && f.length === p.t.length ? f[i].v : 0));
-  if (start.every((v, i) => v === p.t[i].v)) { if (el.textContent !== to) { written.set(el, to); el.textContent = to; } done?.(); return false; }
+  if (start.every((v, i) => v === p.t[i].v)) { done?.(); return false; }
   // Sabit metin parçaları
   const segs: string[] = []; let last = 0;
   p.t.forEach((k) => { const i = to.indexOf(k.s, last); segs.push(to.slice(last, i)); last = i + k.s.length; });
   segs.push(to.slice(last));
-  cancelAnimationFrame(runs.get(el) || 0);
-  el.classList.add('tw');
   const t0 = performance.now();
   const ease = (x: number) => 1 - Math.pow(1 - x, 4);
   const step = (now: number) => {
@@ -83,12 +103,9 @@ export function tween(el: HTMLElement, to: string, from: string | null, dur = 90
       const q = p.parts[i];
       s += (x >= 1 ? k.s : fmt(v, q.d, q.g, p.L).replace('-', q.neg)) + segs[i + 1];
     });
-    written.set(el, s);
-    el.textContent = s;
-    if (x < 1) runs.set(el, requestAnimationFrame(step));
-    else { runs.delete(el); el.classList.remove('tw'); done?.(); }
+    if (x < 1) { overlay(el, s); runs.set(el, requestAnimationFrame(step)); }
+    else { settle(el); done?.(); }
   };
-  // İlk kare hemen yazılır: araç son değeri yazdıktan sonra ekrana bir an bile çıkmasın
   step(t0);
   return true;
 }

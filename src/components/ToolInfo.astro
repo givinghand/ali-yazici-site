@@ -13,7 +13,7 @@ const info = TOOL_INFO[slug], tool = tools.find((x) => x.slug === slug)!;
 const d = info[k];
 const url = PUBLIC_SITE + href(`/araclar/${slug}`, lang) + '/';
 const ld = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'WebApplication', '@id': url + '#app', name: tool[k].name, description: tool[k].text, url, applicationCategory: 'BusinessApplication', operatingSystem: 'Web', inLanguage: k === 'tr' ? 'tr-TR' : 'en-GB', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, author: { '@id': PERSON_ID } },
+  { '@type': ['SoftwareApplication', 'WebApplication'], '@id': url + '#app', name: tool[k].name, description: tool[k].text, url, applicationCategory: 'BusinessApplication', operatingSystem: 'Web', inLanguage: k === 'tr' ? 'tr-TR' : 'en-GB', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, author: { '@id': PERSON_ID } },
   { '@type': 'FAQPage', mainEntity: d.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } ] };
 ---
 <section class="wrap tinfo">

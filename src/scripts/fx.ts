@@ -1,4 +1,4 @@
-// Görsel efektler: açılış perdesi, kelime kelime başlıklar, hız duyarlı kayan şerit,
+// Görsel efektler: açılış çerçevesi, kelime kelime başlıklar, hız duyarlı kayan şerit,
 // imleç halkası, 3B kart eğimi, pafta ızgarası ışığı, mobil kaydırmalı kart dizileri.
 // Hepsi "prefers-reduced-motion" tercihine uyar ve sayfa geçişlerinde temizlenir.
 
@@ -6,25 +6,17 @@ type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = () => matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-// ------------------------------------------------------------------ açılış perdesi
+// ------------------------------------------------------------------ açılış: pafta çerçevesi
+// İlk ziyarette ekranın kenarına pafta çerçevesi çizilir. İçeriği örtmez, tıklamayı ve kaydırmayı engellemez.
 export function intro() {
-  const el = document.querySelector<HTMLElement>('.intro');
-  if (!el) return;
-  if (!document.documentElement.classList.contains('intro-go') || reduce()) { el.remove(); return; }
-  try { sessionStorage.setItem('ay-intro', '1'); } catch {}
-  const n = el.querySelector<HTMLElement>('.intro-n');
-  const t0 = performance.now(), D = 1250;
-  const step = (t: number) => {
-    const k = Math.min(1, (t - t0) / D);
-    if (n) n.textContent = String(Math.round(100 * (1 - Math.pow(1 - k, 3)))).padStart(3, '0');
-    if (k < 1) requestAnimationFrame(step);
-    else {
-      el.classList.add('done');
-      document.documentElement.classList.remove('intro-go');
-      setTimeout(() => el.remove(), 1100);
-    }
-  };
-  requestAnimationFrame(step);
+  let ilk = false;
+  try { ilk = !sessionStorage.getItem('ay-intro'); sessionStorage.setItem('ay-intro', '1'); } catch {}
+  if (!ilk || reduce()) return;
+  const el = document.createElement('div');
+  el.className = 'intro'; el.setAttribute('aria-hidden', 'true');
+  el.innerHTML = '<i></i><i></i><i></i><i></i>';
+  document.body.append(el);
+  setTimeout(() => el.remove(), 2200);
 }
 
 // ------------------------------------------------------------------ kelime kelime başlıklar
@@ -58,6 +50,8 @@ export function split(): Clean {
     h.classList.add('sx');
   });
   if (reduce()) { hs.forEach((h) => h.classList.add('sx-on')); return () => {}; }
+  // İlk ekrandaki başlık zaten okunuyor: gizlenmez, yalnız yerine hafifçe oturur
+  hs.filter((h) => h.getBoundingClientRect().top < innerHeight * 0.92).forEach((h) => h.classList.add('sx-now', 'sx-on'));
   const io = new IntersectionObserver((es) => es.forEach((e) => {
     if (e.isIntersecting) { e.target.classList.add('sx-on'); io.unobserve(e.target); }
   }), { rootMargin: matchMedia('(max-width: 700px)').matches ? '0px 0px 12% 0px' : '0px 0px -6% 0px' });

@@ -1,0 +1,62 @@
+/* Terim, şablon, maliyet ve endeks sayfaları (Detay.astro) */
+.dt { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; padding-block: clamp(28px, 4vw, 56px) clamp(56px, 7vw, 104px) }
+.dt.tek { grid-template-columns: minmax(0, 1fr) }
+.dt > * { min-width: 0 }
+.dt-m { border-radius: 26px; padding: clamp(20px, 3.6vw, 48px) }
+.dt-m > * { max-width: 74ch }
+.dt-m > :is(.dt-tw, .dt-kart, .dt-im, .dt-iki, .dt-ay, .dt-lnk) { max-width: none }
+.dt-m > :first-child { margin-top: 0 }
+.dt-m p { line-height: 1.7; margin: 0 0 14px }
+.dt-m h2 { font-size: clamp(22px, 2.6vw, 30px); margin: 40px 0 12px; scroll-margin-top: 96px }
+.dt-m h3 { font-size: 18px; margin: 24px 0 6px }
+.dt-m :is(ol, ul):not([class]) { margin: 0 0 14px; padding-inline-start: 22px; display: grid; gap: 8px; line-height: 1.6 }
+.dt-m li::marker { color: var(--acc-ink); font-weight: 700 }
+.dt-tan { font-size: clamp(18px, 2vw, 21px); line-height: 1.6 !important; padding-inline-start: 18px; border-inline-start: 4px solid var(--acc) }
+.dt-orn, .dt-hata { padding: 16px 18px; border-radius: 14px; margin: 18px 0; line-height: 1.65; background: color-mix(in srgb, var(--acc) 9%, transparent) }
+.dt-orn b:first-child, .dt-hata b:first-child { display: block; font: 700 13px var(--mono); margin-bottom: 4px; color: var(--acc-ink) }
+.dt-hata { background: color-mix(in srgb, var(--num) 12%, transparent) }
+.dt-hata b:first-child { color: var(--num) }
+.dt-faq { margin: 0 } .dt-faq dt { font-weight: 700; font-size: 17px; margin-top: 18px } .dt-faq dd { margin: 6px 0 0; line-height: 1.65; color: var(--ink-2) }
+.dt-tw { overflow-x: auto; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2); margin: 0 0 14px }
+.dt-tw table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45 }
+.dt-tw :is(th, td) { text-align: start; padding: 10px 14px; border-bottom: 1px solid var(--rule); vertical-align: top }
+.dt-tw thead th { font: 600 13px var(--mono); color: var(--ink-2); background: color-mix(in srgb, var(--ink) 5%, transparent) }
+.dt-tw tbody th { font-weight: 500 }
+.dt-tw tbody th a { white-space: nowrap }
+.dt-tw .r { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap }
+.dt-tw tr:last-child > * { border-bottom: 0 }
+.dt-tw tr.top > * { font-weight: 700; border-top: 1.5px solid var(--ink) }
+.dt-tw tr.on { background: color-mix(in srgb, var(--acc) 12%, transparent) }
+.dt-kart { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 12px }
+.dt-kart li { padding: 16px 18px; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2) }
+.dt-kart small { display: block; font-size: 13.5px; line-height: 1.4; color: var(--ink-2) }
+.dt-kart b { display: block; font: 800 clamp(18px, 1.9vw, 23px)/1.2 var(--display); white-space: nowrap; margin: 6px 0 4px; font-variant-numeric: tabular-nums }
+.dt-not { font-size: 14px; color: var(--ink-2) }
+.dt-im img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 12px; background: #fff }
+.dt-im { margin: 0 0 18px } .dt-im figcaption { font-size: 13.5px; color: var(--ink-2); margin-top: 8px }
+.dt-iki { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 4px 32px }
+.dt-iki h3 { margin-top: 8px }
+.dt-lnk { list-style: none; margin: 0 0 14px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 10px }
+.dt-lnk a { display: grid; gap: 4px; height: 100%; padding: 14px 16px; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2); color: inherit; text-decoration: none; transition: border-color .2s, transform .25s var(--ease) }
+.dt-lnk a:hover { border-color: var(--acc); transform: translateY(-2px) }
+.dt-lnk b { font-size: 16px } .dt-lnk small { color: var(--ink-2); font-size: 14px; line-height: 1.4 }
+.dt-ay { display: grid; gap: 7px; margin: 0 0 14px; padding: 0; list-style: none; font-size: 14.5px }
+.dt-ay li { display: grid; grid-template-columns: minmax(96px, 128px) minmax(0, 1fr) auto; gap: 12px; align-items: center }
+.dt-ay i { height: 14px; border-radius: 0 4px 4px 0; background: var(--acc); width: calc(var(--w) * 1%) }
+.dt-ay b { font: 600 14px var(--mono); font-variant-numeric: tabular-nums }
+.dt-s { position: sticky; top: 92px; display: grid; gap: 14px }
+.dt-s > * { border: 1px solid var(--glass-line); background: var(--glass); border-radius: 18px; padding: 16px 18px }
+.dt-s h2 { font: 700 13px var(--mono); color: var(--ink-2); margin: 0 0 10px }
+.dt-s ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px }
+.dt-s li a { display: block; padding: 7px 0; line-height: 1.4; color: var(--acc-ink); text-decoration: none }
+.dt-s li a:hover { text-decoration: underline; text-underline-offset: 3px }
+.dt-s .btn { width: 100%; justify-content: center }
+.dt-nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; margin-top: 40px; padding-top: 18px; border-top: 1.5px solid var(--ink) }
+@media (max-width: 960px) { .dt { grid-template-columns: minmax(0, 1fr) } .dt-s { position: static; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)) } }
+@media (max-width: 700px) { .dt-m { border-radius: 20px; margin-inline: calc(-1 * var(--gut) + 8px) } .dt-tw table { font-size: 14px } .dt-tw :is(th, td) { padding: 9px 10px } .dt-ay li { grid-template-columns: 82px minmax(0, 1fr) auto; font-size: 13.5px; gap: 8px } }
+.tpl .tpl-post { display: flex; flex-wrap: wrap; gap: 2px 20px }
+.dt-ind { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; margin: 18px 0 }
+.gd-t { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px } .gd-t .btn { font-size: 14.5px }
+.prose a.trm { color: inherit; text-decoration: underline dotted; text-underline-offset: 4px; text-decoration-color: var(--acc) } .prose a.trm:hover { color: var(--acc-ink) }
+.t-ara { display: grid; gap: 8px; margin: 0 0 14px; font-size: 14.5px } .t-ara img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 10px; background: #fff } .t-ara a { color: var(--acc-ink) }
+@media (min-width: 701px) { .dt-tw :is(th, td) { padding-inline: 8px } .dt-tw table { font-size: 14.5px } }

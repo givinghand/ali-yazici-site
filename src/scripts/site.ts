@@ -5,7 +5,7 @@ import { stage } from './stage';
 import { flyStage } from './flystage';
 import { edu, certs } from './edu';
 import { autoReveal, sectionGates, subnav, filterInk, liveOut, wideTables, postImages } from './pagefx';
-import { prose, readMeter, calcFx } from './readfx';
+import { prose, readMeter, calcFx, overlay, settle } from './readfx';
 import { listen } from './listen';
 import { approach, tlFollow } from './homefx';
 import { landing } from './landing';
@@ -47,14 +47,14 @@ function count(el: HTMLElement) {
   el.dataset.done = '1';
   const to = +(el.dataset.to || 0), dec = +(el.dataset.dec || 0);
   const fmt = (v: number) => (dec ? v.toFixed(dec).replace('.', /^(tr|de|fr|es|ru)$/.test(document.documentElement.lang) ? ',' : '.') : String(Math.round(v)));
-  if (reduce()) { el.textContent = fmt(to); return; }
+  // Metin her zaman gerçek değerdir; sayma yalnız görüntüde akar (readfx.ts → overlay)
+  el.textContent = fmt(to);
+  if (reduce()) return;
   const t0 = performance.now(), d = 1600;
   const step = (now: number) => {
     const k = Math.min(1, (now - t0) / d), e = 1 - Math.pow(1 - k, 4);
-    el.textContent = fmt(to * e);
-    if (k < 1) requestAnimationFrame(step);
+    if (k < 1) { overlay(el, fmt(to * e)); requestAnimationFrame(step); } else settle(el);
   };
-  el.textContent = '0';
   requestAnimationFrame(step);
 }
 

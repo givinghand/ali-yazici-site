@@ -3,7 +3,7 @@ title: "2026 yapı yaklaşık birim maliyetleri"
 description: "2026 yapı yaklaşık birim maliyetleri tablosu (Resmî Gazete 33157): yapı sınıfı ve grubu nasıl seçilir, m² maliyeti nasıl hesaplanır, KDV ve sık yapılan hatalar, örnek hesapla."
 answer: "2026 yapı yaklaşık birim maliyetleri, Bakanlık tebliğiyle 3 Şubat 2026 tarihli 33157 sayılı Resmî Gazete'de yayımlandı ve 1 Ocak 2026'dan itibaren geçerli. Yapı yaklaşık maliyeti, yapının sınıf ve grubuna karşılık gelen m² birim maliyetin toplam inşaat alanıyla çarpılmasıyla bulunur; ruhsat harcı, proje ve fenni mesuliyet bedelleri bu tutara göre hesaplanır."
 date: 2026-02-27
-updated: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
 tags: [yapı-yaklaşık-maliyeti, birim-maliyet, maliyet, ruhsat, temel-bilgi]
 ---
@@ -25,11 +25,12 @@ Yani bu bir piyasa fiyatı değil, **resmî hesaplarda kullanılan bir referanst
 ## Nerede kullanılır?
 
 1. **Mimarlık ve mühendislik hizmet bedelleri:** Proje müellif ücretleri bu maliyet üzerinden hesaplanır. Tebliğin asıl amacı budur.
-2. **Yapı denetim hizmet bedeli:** Denetim ücreti, yapı maliyetinin belirli bir oranı olarak bu tablodan hesaplanır.
-3. **Ruhsat ve harçlar:** Belediyelerdeki bazı harç ve teminat hesaplarında referans alınır.
-4. **İlk aşama bütçe kontrolü:** Yatırımcı ya da teknik ofis, kendi maliyet tahmininin makul aralıkta olup olmadığını bu tabloyla hızlıca sınar.
+2. **Ruhsat harcı ve teminatlar:** Belediyelerdeki bazı harç ve teminat hesaplarında referans alınır.
+3. **İlk aşama bütçe kontrolü:** Yatırımcı ya da teknik ofis, kendi maliyet tahmininin makul aralıkta olup olmadığını bu tabloyla hızlıca sınar.
 
-Dördüncü madde benim en çok kullandığım: Bir teklif ya da fizibilite rakamı, aynı gruptaki resmî birim maliyetin çok altındaysa ya kapsamda eksik vardır ya da bir kalem unutulmuştur.
+**Yapı denetim hizmet bedeli artık bu tablodan hesaplanmaz.** 12 Haziran 2025'teki yönetmelik değişikliğinden beri kendi birim maliyetleri vardır; hesap için [yapı denetim bedeli aracına](/araclar/yapi-denetim-bedeli) bakın.
+
+Üçüncü madde benim en çok kullandığım: Bir teklif ya da fizibilite rakamı, aynı gruptaki resmî birim maliyetin çok altındaysa ya kapsamda eksik vardır ya da bir kalem unutulmuştur.
 
 ## 2026 tablosu
 
@@ -85,7 +86,7 @@ Diyelim ki beş katlı, yüksekliği 21,50 m'yi aşmayan ve toplam inşaat alan�
 3. **KDV dahil:** Oran yapının niteliğine göre değişir. %20 KDV ile 31.575.000 × 1,20 = **37.890.000 TL**.
 4. **Metrekare başına (KDV dahil):** 21.050 × 1,20 = **25.260 TL/m²**.
 
-Bu rakam, örneğin yapı denetim ücretinin ve proje bedellerinin hesaplanacağı tabandır. Gerçek yapım maliyeti ise kullanılan malzeme kalitesine, zemin koşullarına ve piyasa fiyatlarına göre bundan sapabilir.
+Bu rakam, örneğin proje hizmet bedellerinin hesaplanacağı tabandır. Gerçek yapım maliyeti ise kullanılan malzeme kalitesine, zemin koşullarına ve piyasa fiyatlarına göre bundan sapabilir.
 
 ## Sık yapılan hatalar
 

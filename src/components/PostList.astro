@@ -17,8 +17,8 @@ const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${enSlug(id)}`);
 <Base lang={lang} title={T('İnşaat yönetimi yazıları: hakediş, metraj, maliyet, planlama', 'Construction management articles: payments, take-off, cost, planning')} description={T('Hakediş, metraj, birim fiyat, fiyat farkı, iş programı, taşeron yönetimi ve ASRS depo projeleri: şantiye yöneticileri ve teknik ofis için sahadan, örnekli yazılar.', 'Progress payments, take-off, unit rates, escalation, programmes, subcontractor management and ASRS warehouses: practical articles for site managers and technical offices.')} darkTop>
   <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'B-100'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Kategori', 'Categories'), String(cats.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`], ['Rev.', REV]]}>
   <header class="phead wrap">
-    <p class="kicker">Blog</p>
-    <h1>{T('Yazılar.', 'Posts.')}</h1>
+    <p class="kicker">{T('Yazılar', 'Posts')}</p>
+    <h1 style="font-size:clamp(36px,5.6vw,76px)">{T('İnşaat yönetimi, hakediş ve maliyet yazıları', 'Construction management, payment and cost articles')}</h1>
     <p class="lede">{T('Saha notları; maliyet, hakediş ve planlama analizleri; teknik ofis ve kalite üzerine deneyimler. Yeni yazılar ', 'Site notes; cost, progress payment and planning analysis; experience from the technical office and quality control. New posts can be followed via ')}<a class="link" href={tr ? '/rss.xml' : '/en/rss.xml'}>RSS</a>{T(' ile takip edilebilir.', '.')}</p>
   </header>
   </PageStage>

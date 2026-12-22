@@ -18,21 +18,20 @@
 .lx-copy { position: absolute; inset-inline-start: max(var(--gut), calc((100% - var(--max)) / 2)); top: calc(69px + clamp(28px, 9vh, 120px)); width: min(50%, 660px) }
 .lx-h { display: flex; flex-wrap: wrap; gap: 0 .28em; margin: 0; font: 800 clamp(42px, min(6.4vw, 10vh), 108px)/1 var(--display); font-stretch: 122%; letter-spacing: -.035em }
 .lx-w { display: inline-block; overflow: hidden; padding-bottom: .1em }
-.lx-w > span { display: inline-block; background: linear-gradient(180deg, #fff 0%, #eef5fc 45%, #9ab3cd 100%); -webkit-background-clip: text; background-clip: text; color: transparent; animation: lxup 1.1s calc(.15s + var(--i) * .14s) cubic-bezier(.16, .84, .12, 1) both; transition: opacity .6s var(--ease), filter .6s var(--ease), transform .7s var(--ease) }
+.lx-w > span { display: inline-block; background: linear-gradient(180deg, #fff 0%, #eef5fc 45%, #9ab3cd 100%); -webkit-background-clip: text; background-clip: text; color: transparent; animation: lxup .9s calc(var(--i) * .08s) cubic-bezier(.16, .84, .12, 1) both; transition: opacity .6s var(--ease), filter .6s var(--ease), transform .7s var(--ease) }
 .lx-w:nth-child(2) > span { background-image: linear-gradient(90deg, var(--acc-bp), #8fb6ff) }
 .lx-w:nth-child(3) > span { background-image: linear-gradient(90deg, var(--num-bp), #ffd166) }
-@keyframes lxup { from { transform: translateY(105%); filter: blur(10px) } }
+@keyframes lxup { from { transform: translateY(.16em) } }
 /* etkin aşamanın kelimesi parlak, diğerleri sönük */
 .lx:is([data-ph="1"], [data-ph="2"], [data-ph="3"]) .lx-w > span { opacity: .22; filter: blur(1.5px) }
 .lx[data-ph="1"] .lx-w:nth-child(1) > span, .lx[data-ph="2"] .lx-w:nth-child(2) > span, .lx[data-ph="3"] .lx-w:nth-child(3) > span { opacity: 1; filter: none; transform: translateY(-2px) }
-.intro-go .lx :is(.lx-w > span, .lx-lede, .lx-cta) { animation-play-state: paused }
 
 .lx-panes { display: grid; margin-top: clamp(18px, 3.4vh, 36px) }
 .lx-pane { grid-area: 1 / 1; align-self: start; transition: opacity .55s var(--ease), transform .7s var(--ease), filter .55s var(--ease), visibility 0s .7s; max-width: 560px }
 .js .lx:not([data-ph="all"]) .lx-pane { opacity: 0; transform: translateY(26px); filter: blur(8px); visibility: hidden; pointer-events: none }
 .js .lx[data-ph="0"] .p0, .js .lx[data-ph="1"] .p1, .js .lx[data-ph="2"] .p2, .js .lx[data-ph="3"] .p3 { opacity: 1; transform: none; filter: none; visibility: visible; pointer-events: auto; transition-delay: .12s, .12s, .12s, 0s }
-.lx-lede { margin: 0; font-size: clamp(16px, 1.3vw, 19px); line-height: 1.55; color: #b6c9de; animation: hxin 1.1s .6s var(--ease) both; max-width: 46ch }
-.lx-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: clamp(20px, 3vh, 32px); animation: hxin 1.1s .8s var(--ease) both }
+.lx-lede { margin: 0; font-size: clamp(16px, 1.3vw, 19px); line-height: 1.55; color: #b6c9de; animation: slip .8s 0.07s var(--ease) both; max-width: 46ch }
+.lx-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: clamp(20px, 3vh, 32px); animation: slip .8s 0.10s var(--ease) both }
 .lx-cta .btn { box-shadow: 0 14px 44px -12px rgba(95, 224, 211, .55) }
 .lx-link, .lx-pgo { display: inline-flex; align-items: center; gap: 8px; font: 600 16px/1 var(--body); color: var(--acc-bp); text-decoration: none; padding: 10px 2px; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .45s var(--ease) }
 .lx-link:hover, .lx-pgo:hover { background-size: 100% 1.5px }
@@ -50,11 +49,10 @@
 .lx-pgo { margin-top: 10px }
 
 /* giriş panelinde sitenin içeriği: sayılar, bağlantılı */
-.lx-facts { display: flex; flex-wrap: wrap; gap: 8px; margin: clamp(18px, 3vh, 30px) 0 0; padding: 0; list-style: none; animation: hxin 1.1s 1s var(--ease) both }
+.lx-facts { display: flex; flex-wrap: wrap; gap: 8px; margin: clamp(18px, 3vh, 30px) 0 0; padding: 0; list-style: none; animation: slip .8s 0.12s var(--ease) both }
 .lx-facts a { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(180, 210, 240, .16); background: rgba(255, 255, 255, .04); color: #a9bfd4; font-size: 13px; text-decoration: none; transition: border-color .25s, color .25s, background .25s }
 .lx-facts b { font: 600 14px/1 var(--mono); color: #eaf2fb }
 .lx-facts a:hover { border-color: rgba(95, 224, 211, .5); color: #eaf2fb; background: rgba(95, 224, 211, .08) }
-.intro-go .lx .lx-facts { animation-play-state: paused }
 
 /* --- aşama göstergesi: etiketli üç çubuk --- */
 .lx-stage { display: none }
@@ -217,13 +215,12 @@ a.lt-card:hover { border-color: rgba(95, 224, 211, .55); background: rgba(255, 2
 .in-lx .totop { opacity: 0 !important; pointer-events: none }
 
 /* Konu başlığı, örnek sonuç ve üç giriş seçeneği */
-.lx-topic { margin: 0 0 clamp(8px, 1.4vh, 16px); font: 600 clamp(15px, 1.45vw, 21px)/1.3 var(--body); letter-spacing: 0; color: var(--acc-bp); animation: hxin 1.1s .1s var(--ease) both }
-.lx-orn { margin: clamp(16px, 2.6vh, 26px) 0 0; animation: hxin 1.1s .9s var(--ease) both }
+.lx-topic { margin: 0 0 clamp(8px, 1.4vh, 16px); font: 600 clamp(15px, 1.45vw, 21px)/1.3 var(--body); letter-spacing: 0; color: var(--acc-bp); animation: slip .8s 0.01s var(--ease) both }
+.lx-orn { margin: clamp(16px, 2.6vh, 26px) 0 0; animation: slip .8s 0.11s var(--ease) both }
 .lx-orn a { display: inline-block; color: #c4d5e6; text-decoration: none; border-inline-start: 2px solid var(--num-bp); padding-inline-start: 12px; line-height: 1.45 }
 .lx-orn small { display: block; font-size: 13px }
 .lx-orn b { font: 600 19px/1.4 var(--mono); color: #fff }
 .lx-orn a:hover b { text-decoration: underline; text-underline-offset: 4px }
-.intro-go .lx :is(.lx-topic, .lx-orn) { animation-play-state: paused }
 .lx-secim { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin: 0 0 28px; padding: 0; list-style: none; border-block: 1.5px solid var(--ink) }
 .lx-secim li + li { border-inline-start: 1px solid var(--rule) }
 .lx-secim a { display: grid; gap: 4px; height: 100%; padding: 18px 20px; color: var(--ink); text-decoration: none }

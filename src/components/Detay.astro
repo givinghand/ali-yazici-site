@@ -1,0 +1,42 @@
+---
+// Terim, şablon, maliyet ve endeks sayfalarının ortak iskeleti: üst sahne, içerik panosu, yan bağlantılar, SSS ve yapısal veri
+import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
+import Crumbs from './Crumbs.astro';
+import { PUBLIC_SITE, PERSON_ID } from '../data/site';
+import { tt, type Lang } from '../i18n';
+type Link = [string, string];
+interface Props { lang: 'tr' | 'en'; title: string; description: string; h1: string; lede: string; crumbs: [string, string?][]; meta: [string, string][]; variant?: 'posts' | 'post' | 'tools' | 'tool' | 'pubs' | 'pub'; faq?: [string, string][]; ld?: object[]; yan?: { ad: string; link: Link[] }[]; image?: string }
+const { lang, title, description, h1, lede, crumbs, meta, variant = 'post', faq = [], ld = [], yan = [], image } = Astro.props;
+const T = tt(lang as Lang);
+const url = PUBLIC_SITE + Astro.url.pathname.replace(/\/?$/, '/');
+const graph = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'WebPage', '@id': url + '#page', url, name: title, description, inLanguage: lang === 'tr' ? 'tr-TR' : 'en-GB', isPartOf: { '@id': PUBLIC_SITE + '/#website' }, author: { '@id': PERSON_ID } },
+  ...ld,
+  ...(faq.length ? [{ '@type': 'FAQPage', '@id': url + '#sss', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
+] };
+const yanlar = yan.filter((y) => y.link.length);
+const yanVar = yanlar.length > 0 || Astro.slots.has('yan');
+---
+<Base lang={lang} title={title} description={description} image={image} darkTop>
+  <PageStage lang={lang} variant={variant} meta={meta}>
+  <header class="phead wrap">
+    <Crumbs lang={lang} items={crumbs} />
+    <h1 style="font-size:clamp(34px,5.4vw,72px)">{h1}</h1>
+    <p class="lede">{lede}</p>
+    <slot name="ust" />
+  </header>
+  </PageStage>
+  <div class:list={['wrap dt', !yanVar && 'tek']}>
+    <article class="dt-m glass">
+      <slot />
+      {faq.length > 0 && <><h2>{T('Sık sorulanlar', 'FAQ')}</h2><dl class="dt-faq">{faq.map(([q, a]) => <><dt>{q}</dt><dd>{a}</dd></>)}</dl></>}
+      <slot name="son" />
+    </article>
+    {yanVar && <aside class="dt-s" aria-label={T('İlgili sayfalar', 'Related pages')}>
+      <slot name="yan" />
+      {yanlar.map((y) => <nav aria-label={y.ad}><h2>{y.ad}</h2><ul>{y.link.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul></nav>)}
+    </aside>}
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(graph)} />
+</Base>

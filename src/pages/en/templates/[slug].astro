@@ -1,0 +1,7 @@
+---
+import Sablon from '../../../components/Sablon.astro';
+import { SABLON_DETAY } from '../../../data/sablon-detay';
+import { SABLON_EN } from '../../../data/adresler';
+export const getStaticPaths = () => Object.keys(SABLON_DETAY).map((id) => ({ params: { slug: SABLON_EN[id] }, props: { id } }));
+---
+<Sablon lang="en" id={Astro.props.id} />

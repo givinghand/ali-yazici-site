@@ -3,7 +3,7 @@ title: "Türkiye's 2026 building unit costs"
 description: "Türkiye's 2026 approximate building unit costs (Official Gazette 33157): how to pick the building class and group, how to calculate the cost per m², VAT and common mistakes, with a worked example."
 answer: "Türkiye's 2026 approximate building unit costs were published in Official Gazette no. 33157 on 3 February 2026 and apply from 1 January 2026. The approximate building cost is the unit cost per m² for the building's class and group multiplied by the total construction area; permit fees, design and site supervision fees are based on this figure."
 date: 2026-02-27
-updated: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
 tags: [building-unit-cost, unit-cost, cost, permits, basics]
 ---
@@ -25,7 +25,7 @@ So this is not a market price; it is **a reference used in official calculations
 ## Where is it used?
 
 1. **Architecture and engineering fees:** Design fees are calculated on this cost. This is the main purpose of the communiqué.
-2. **Building inspection fees:** The inspection fee is a set percentage of the building cost taken from this table.
+2. **Building inspection:** The inspection fee no longer uses this table. Since the regulation changed on 12 June 2025 it has its own unit costs; see the [building inspection fee calculator](/en/tools/building-inspection-fee).
 3. **Permits and charges:** Some municipal charges and guarantees use it as a reference.
 4. **Early budget checks:** An investor or technical office can quickly test whether its own estimate is in a reasonable range.
 
@@ -85,7 +85,7 @@ Say a five-storey apartment building no higher than 21.50 m with a total floor a
 3. **Incl. VAT:** The rate depends on the building. At 20% VAT: 31,575,000 × 1.20 = **TRY 37,890,000**.
 4. **Per m² (incl. VAT):** 21,050 × 1.20 = **TRY 25,260/m²**.
 
-This figure is the base for, for example, the building inspection fee and design fees. The real construction cost can differ depending on material quality, ground conditions and market prices.
+This figure is the base for, for example, design fees. The real construction cost can differ depending on material quality, ground conditions and market prices.
 
 ## Common mistakes
 

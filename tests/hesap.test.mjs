@@ -5,7 +5,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { hesapla, bosDurum, endeksSeti, kapsamFarki, KALEMLER } from '../src/lib/asrs-motor.js';
 import { kabaYapi, KDV_SECENEK } from '../src/lib/kaba-yapi.js';
-import { agirlikliPn, fiyatFarki } from '../src/lib/fiyat-farki.js';
+import { agirlikliPn, fiyatFarki, anEsas, dusukPn } from '../src/lib/fiyat-farki.js';
+import { denetimBedeli, birimMaliyet, oranBul } from '../src/lib/yapi-denetim.js';
 import { sayiOku } from '../src/lib/sayi.js';
 
 const V = JSON.parse(readFileSync(new URL('./veri/fiyat-paketi-2026-12-21.json', import.meta.url)));
@@ -91,4 +92,16 @@ test('Sayı yazımı', () => {
   assert.equal(sayiOku('1.000.000,50', false), 1000000.5); assert.equal(sayiOku('10.000.000', false), 1e7);
   assert.equal(sayiOku('0,42', false), 0.42); assert.equal(sayiOku('0.420', false), 0.42); assert.equal(sayiOku('0.25', true), 0.25);
   assert.equal(sayiOku('', true), null); assert.ok(Number.isNaN(sayiOku('1.0.0,5x', false))); assert.ok(Number.isNaN(sayiOku('12,34,5', true)));
+});
+
+test('Yapı denetim bedeli: 1.500 m² III. sınıf', () => {
+  yakin(birimMaliyet('II'), 19392); assert.equal(oranBul(1000, 1), 1.75); assert.equal(oranBul(1001, 1), 1.5);
+  const r = denetimBedeli({ alan: 1500, sinif: 'III' });
+  const v = Object.values(r).filter((x) => typeof x === 'number');
+  assert.ok(v.some((x) => Math.abs(x - 436320) < 0.01), 'bedel 436.320'); assert.ok(v.some((x) => Math.abs(x - 523584) < 0.01), 'KDV dahil 523.584');
+});
+test('Fiyat farkı: avans ve gecikme kuralları', () => {
+  assert.equal(anEsas(1000, 1.2, 100), 900); assert.equal(anEsas(1000, 0.9, 100), 1000);
+  yakin(fiyatFarki(1000, 1.2, { avans: 100 }), 162); yakin(fiyatFarki(1000, 0.9, { avans: 100 }), -90);
+  assert.equal(dusukPn(1.3, 1.2), 1.2); assert.ok(Number.isNaN(dusukPn(1.3, NaN)));
 });

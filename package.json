@@ -5,8 +5,9 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/base-path.mjs",
+    "build": "astro build && node scripts/base-path.mjs && node scripts/denetle.mjs",
     "preview": "astro preview",
+    "yayin-pdf": "node scripts/yayin-pdf.mjs",
     "cv": "astro build && node scripts/make-pdf.mjs && python3 scripts/img-meta.py",
     "img-meta": "python3 scripts/img-meta.py",
     "market": "node scripts/fetch-market.mjs",

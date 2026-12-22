@@ -15,10 +15,10 @@
 .ph .phead { padding-block: clamp(48px, 8vw, 120px) clamp(28px, 4vw, 44px); width: 100% }
 .ph .phead h1 { color: #fff; text-shadow: 0 2px 40px rgba(14, 44, 74, .6) }
 .ph .phead h1::after { content: ''; display: block; width: min(100%, 420px); height: 2px; margin-top: clamp(18px, 2.4vw, 28px); background: linear-gradient(90deg, var(--acc-bp), var(--num-bp) 45%, transparent); transform-origin: left; animation: ph-line 1.4s .7s var(--ease) both }
-.ph .phead p.lede { color: #c9d8e8; animation: fade 1s .55s var(--ease) both }
-.ph .phead .kicker { animation: ph-kick .9s .15s var(--ease) both }
+.ph .phead p.lede { color: #c9d8e8; animation: slip .8s .05s var(--ease) both }
+.ph .phead .kicker { animation: slip .8s var(--ease) both }
 .ph .phead .kicker::before { animation: ph-line .9s .35s var(--ease) both; transform-origin: left }
-.ph .phead .meta, .ph .phead .dimline, .ph .phead .fresh, .ph .phead .nf-links, .ph .phead > div:last-child:not(.article) { animation: fade 1s .75s var(--ease) both }
+.ph .phead .meta, .ph .phead .dimline, .ph .phead .fresh, .ph .phead .nf-links, .ph .phead > div:last-child:not(.article) { animation: slip .8s .1s var(--ease) both }
 .ph .phead .meta, .ph .dimline, .ph .fresh { color: #bfd0e2 }
 .ph .phead .meta span { display: inline-flex; align-items: center; gap: 8px }
 .ph .phead .meta span + span::before { content: ''; width: 4px; height: 4px; border-radius: 50%; background: var(--acc-bp) }
@@ -29,9 +29,9 @@
 .ph-art h1 { max-width: 20ch !important }
 .ph-foot { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; width: 100%; padding-bottom: 28px }
 .ph-foot .tblock { position: static; margin: 0; grid-template-columns: repeat(var(--cols, 3), auto); animation: none }
-.ph-foot .tblock div { animation: ph-cell .7s var(--ease) both; animation-delay: calc(1s + var(--i) * 70ms); transition: background .3s, color .3s }
+.ph-foot .tblock div { animation: ph-cell .7s var(--ease) both; animation-delay: calc(.15s + var(--i) * 50ms); transition: background .3s, color .3s }
 .ph-foot .tblock div:hover { background: rgba(95, 224, 211, .12); color: #fff }
-.ph-cue { position: static; animation: fade 1s 1.2s var(--ease) both }
+.ph-cue { position: static; animation: slip .8s .15s var(--ease) both }
 .ph-cue:hover { color: #fff }
 .ph-end { display: block; height: 0; scroll-margin-top: 70px }
 .ph-end + :not(article) { margin-top: clamp(36px, 5vw, 64px) }
@@ -51,8 +51,7 @@
 }
 @keyframes ph-scan { 0% { background-position: 0 100% } 55%, 100% { background-position: 0 0 } }
 @keyframes ph-line { from { transform: scaleX(0) } }
-@keyframes ph-kick { from { opacity: 0; transform: translateX(-18px) } }
-@keyframes ph-cell { from { opacity: 0; transform: translateY(8px) } }
+@keyframes ph-cell { from { opacity: .35; transform: translateY(8px) } }
 
 /* ── Yazı gövdesi ──────────────────────────────────────── */
 .prose { counter-reset: h2 }
@@ -472,3 +471,4 @@ a[data-en]::after { content: 'EN'; display: inline-block; margin-inline-start: .
   .cs-tw tbody th { text-align: start; font-size: 15px }
   .cs-tw td::before { content: attr(data-l); color: var(--ink-2); text-align: start; flex: 0 0 42% }
 }
+@media (min-width: 901px) { .nav ul:not(.lsm) li > a[data-en]::after { display: none } }

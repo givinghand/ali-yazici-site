@@ -1,0 +1,60 @@
+---
+// Tek terim sayfası: tanım, açıklama, örnek, uygulama adımları, sık hata, sorular ve ilgili yazı/araç/şablon
+import Detay from './Detay.astro';
+import { TERMS, GROUPS, ORNEK } from '../data/sozluk';
+import { DETAY } from '../data/terim';
+import { SABLONLAR } from '../data/sablonlar';
+import { tools } from '../data/tools';
+import { TERIM_EN, SABLON_EN } from '../data/adresler';
+import { enSlug } from '../data/enslugs';
+import { PUBLIC_SITE } from '../data/site';
+import { getEntry } from 'astro:content';
+import { tt, href } from '../i18n';
+interface Props { lang: 'tr' | 'en'; id: string }
+const { lang, id } = Astro.props;
+const T = tt(lang), tr = lang === 'tr', k = tr ? 'tr' : 'en';
+const t = TERMS.find((x) => x.id === id)!, dt = DETAY[id], d = dt[k];
+const g = GROUPS.find((x) => x.id === t.g)!;
+const ad = t[k][0], kisa = ad.replace(/ \([^)]*\)$/, '');
+const kok = tr ? '/sozluk' : '/en/glossary';
+const yol = (x: string) => `${kok}/${tr ? x : TERIM_EN[x]}`;
+const adi = (x: string) => TERMS.find((y) => y.id === x)![k][0];
+const postYol = t.post && (tr ? `/yazilar/${t.post}` : `/en/posts/${enSlug(t.post)}`);
+const post = t.post ? await getEntry('yazilar', tr ? t.post : `en/${t.post}`) : null;
+const tool = t.tool ? tools.find((x) => x.slug === t.tool) : null;
+const sab = dt.s ? SABLONLAR.find((x) => x.file === dt.s + '.xlsx') : null;
+// Aynı adı taşıyan ayrıntılı yazı varsa sayfa kısa tanım olarak adlandırılır, yazı öne çıkarılır
+const yaziVar = ['hakedis', 'asrs', 'teknik-ofis', 'santiye-sefi'].includes(id);
+const cogul = !tr && /(CPI and SPI|EN 15512|drawings|weights|deductions)/i.test(kisa);
+const h1 = yaziVar ? T(`${kisa}: kısa tanım ve örnek`, `${kisa}: definition and example`) : T(`${kisa} nedir?`, `What ${cogul ? 'are' : 'is'} ${/^[A-Z][a-z]/.test(kisa) ? kisa[0].toLowerCase() + kisa.slice(1) : kisa}?`);
+const uzun = h1 + T(' Örnek ve sık hatalar', ' Example and common mistakes');
+const title = yaziVar || uzun.length > 62 ? h1 : uzun;
+const liste = TERMS.filter((x) => x.g === t.g).sort((a, b) => a[k][0].localeCompare(b[k][0], k));
+const i = liste.findIndex((x) => x.id === id), once = liste[i - 1], sonra = liste[i + 1];
+const orn = ORNEK[id]?.[k] || d.o;
+const sayfa = PUBLIC_SITE + kok + '/';
+const ld = [{ '@type': 'DefinedTerm', '@id': PUBLIC_SITE + yol(id) + '/#terim', name: ad, description: t[k][1], url: PUBLIC_SITE + yol(id) + '/', inDefinedTermSet: sayfa + '#set', inLanguage: tr ? 'tr-TR' : 'en-GB' }];
+const yan = [
+  { ad: T('Hesapla', 'Calculate'), link: tool ? [[tool[k].name, href(`/araclar/${tool.slug}`, lang)]] : [] },
+  { ad: T('Excel şablonu', 'Excel template'), link: sab ? [[sab[k][0], tr ? `/sablonlar/${dt.s}` : `/en/templates/${SABLON_EN[dt.s!]}`]] : [] },
+  { ad: T('Ayrıntılı yazı', 'Full post'), link: post ? [[post.data.title, postYol!]] : [] },
+  { ad: T('Birlikte okunanlar', 'Related terms'), link: dt.b.map((x) => [adi(x), yol(x)]) },
+] as { ad: string; link: [string, string][] }[];
+---
+<Detay lang={lang} title={title} description={`${t[k][1]} ${T('Örnek, uygulama adımları ve sık yapılan hata.', 'Example, steps in practice and a common mistake.')}`} h1={h1} lede={t[k][1]}
+  crumbs={[[T('Sözlük', 'Glossary'), kok], [g[k], `${kok}#${g.id}`], [kisa]]}
+  meta={[[T('Pafta', 'Sheet'), `D-${101 + TERMS.indexOf(t)}`], [T('Tür', 'Type'), T('Terim', 'Term')], [T('Bölüm', 'Section'), g[k]], [tr ? 'İngilizcesi' : 'In Turkish', t[tr ? 'en' : 'tr'][0].replace(/ \([^)]*\)$/, '')]]}
+  faq={d.f} ld={ld} yan={yan} image={`/og/${tr ? 'sozluk' : 'en-glossary'}.png`}>
+  <h2>{T('Ne işe yarar?', 'What it is for')}</h2>
+  <p>{d.u}</p>
+  {orn && <p class="dt-orn"><b>{T('Örnek', 'Example')}</b>{orn}</p>}
+  {ORNEK[id] && d.o && d.o !== orn && <p class="dt-orn"><b>{T('İkinci örnek', 'Second example')}</b>{d.o}</p>}
+  <h2>{T('Uygulamada', 'In practice')}</h2>
+  <ol>{d.n.map((x) => <li>{x}</li>)}</ol>
+  <p class="dt-hata"><b>{T('Sık yapılan hata', 'Common mistake')}</b>{d.h}</p>
+  {post && <p>{T('Konunun tamamı: ', 'The full topic: ')}<a class="link" href={postYol}>{post.data.title}</a>.</p>}
+  <nav class="dt-nav" slot="son" aria-label={T('Bölümdeki terimler', 'Terms in this section')}>
+    {once ? <a class="link" href={yol(once.id)} rel="prev">← {once[k][0]}</a> : <a class="link" href={`${kok}#${g.id}`}>← {g[k]}</a>}
+    {sonra ? <a class="link" href={yol(sonra.id)} rel="next">{sonra[k][0]} →</a> : <a class="link" href={kok}>{T('Tüm terimler', 'All terms')} →</a>}
+  </nav>
+</Detay>

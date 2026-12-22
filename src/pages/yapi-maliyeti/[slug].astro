@@ -1,0 +1,6 @@
+---
+import Maliyet from '../../components/Maliyet.astro';
+import { SENARYO } from '../../data/senaryo';
+export const getStaticPaths = () => SENARYO.map((s) => ({ params: { slug: s.id }, props: { id: s.id } }));
+---
+<Maliyet lang="tr" id={Astro.props.id} />

@@ -1,6 +1,6 @@
 // Ücretsiz Excel şablonları (/sablonlar, /en/templates). Dosyalar public/sablonlar/ altında; tamamını scripts/sablonlar.py üretir.
 // post: ilgili yazının Türkçe adı.
-// goster: listenin başında ekran görüntüsüyle verilenler → [genişlik, yükseklik, içindeki sayfalar TR, EN] (public/sablonlar/onizleme/<ad>.webp)
+// goster: listede ekran görüntüsüyle verilenler → [genişlik, yükseklik, içindeki sayfalar TR, EN]. Bütün görüntüler public/sablonlar/onizleme/<ad>.webp; ayrıntı metinleri sablon-detay.ts
 export type Sablon = { file: string; post?: string; goster?: [number, number, string, string]; tr: [string, string]; en: [string, string] };
 export const SURUM = '2.0', SURUM_TARIH = '2026-12-21';
 export const SABLONLAR: Sablon[] = [

@@ -3,6 +3,7 @@ import { cv, PUBLIC_SITE, slugify } from '../data/site';
 import { tools } from '../data/tools';
 import { TERMS } from '../data/sozluk';
 import { SABLONLAR } from '../data/sablonlar';
+import { TERIM_EN, SABLON_EN } from '../data/adresler';
 import { enSlug } from '../data/enslugs';
 import { href } from '../i18n';
 import { FULL_NAME, NAME_VARIANTS } from '../data/person';
@@ -36,10 +37,19 @@ export async function GET() {
     line('Şantiye yöneticisi ve teknik ofis rehberi (TR)', U('/rehber'), 'İhaleden kesin hesaba, işin akışına göre yazılar, araçlar ve terimler.'),
     line('İnşaat yönetimi sözlüğü (TR)', U('/sozluk'), `${TERMS.length} terimin kısa tanımı.`),
     '', '## Free Excel templates', '',
-    ...SABLONLAR.map((t) => line(t.en[0] + ' (.xlsx)', `${PUBLIC_SITE}/sablonlar/${t.file}`, t.en[1])),
+    ...SABLONLAR.map((t) => line(t.en[0] + ' (.xlsx)', U(`/en/templates/${SABLON_EN[t.file.replace('.xlsx', '')]}`), t.en[1])),
     line('All templates', U('/en/templates'), 'Free bilingual (Turkish/English) Excel templates with formulas.'),
     '', '## Tools (free online calculators)', '',
     ...tools.filter((t) => t.status !== 'planned').flatMap((t) => [line(t.en.name, U(href(`/araclar/${t.slug}`, 'en')), t.en.text), line(t.tr.name + ' (TR)', U(`/araclar/${t.slug}`), t.tr.text)]),
+    '', '## Cost figures (updated with official data)', '',
+    line('Building cost in Türkiye', U('/en/building-cost'), 'Ready calculations for 100, 150, 200 and 300 m² houses and classes III.A, III.B and IV.A from the official unit costs, with frame items and building inspection fee.'),
+    line('Yapı maliyeti (TR)', U('/yapi-maliyeti'), '100, 150, 200, 300 m² ev, apartman ve villa için resmî birim maliyetle hazır hesaplar.'),
+    line('Construction cost index', U('/en/construction-cost-index'), 'Monthly and annual change in concrete, steel, cement, timber and fuel in Türkiye, one page per month.'),
+    line('İnşaat maliyet endeksi (TR)', U('/insaat-maliyet-endeksi'), 'Beton, demir, çimento, kereste ve akaryakıtta aylık ve yıllık değişim.'),
+    '', '## Glossary (English)', '',
+    ...TERMS.map((t) => line(t.en[0], U(`/en/glossary/${TERIM_EN[t.id]}`), t.en[1])),
+    '', '## Sözlük (Türkçe)', '',
+    ...TERMS.map((t) => line(t.tr[0], U(`/sozluk/${t.id}`), t.tr[1])),
     '', '## Posts (English)', '',
     ...en.map((p) => line(p.data.title, U(`/en/posts/${enSlug(p.id.slice(3))}`), p.data.answer || p.data.description)),
     '', '## Yazılar (Türkçe)', '',

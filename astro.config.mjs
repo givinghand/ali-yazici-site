@@ -18,6 +18,12 @@ const REDIRECTS = ['/projeler/', ...OLD_EN, ...REDIR_SLUGS];
 // Site haritasında yazıların son değişiklik tarihi (updated, yoksa date): arama motorları güncellenen sayfayı önce tarar
 const EN_MAP = Object.fromEntries([...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'([a-z0-9-]+)': '([a-z0-9-]+)'/g)].map((m) => [m[1], m[2]]));
 const LASTMOD = {};
+// Dil karşılıkları derlenen sayfanın kendi hreflang etiketlerinden okunur; site haritası ile sayfa hep aynı kalır
+const dilKarsiliklari = (url) => {
+  const p = new URL(url).pathname.slice(BASE.replace(/\/$/, '').length), f = `./dist${p.replace(/\/?$/, '/')}index.html`;
+  if (!fs.existsSync(f)) return [];
+  return [...fs.readFileSync(f, 'utf8').matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => ({ lang: m[1], url: m[2] }));
+};
 for (const [dir, url] of [['./src/content/yazilar/', (s) => `/yazilar/${s}/`], ['./src/content/yazilar/en/', (s) => `/en/posts/${EN_MAP[s] || s}/`]]) {
   for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.md') && !f.startsWith('_'))) {
     const fm = fs.readFileSync(dir + f, 'utf8').split('---')[1] || '';
@@ -29,6 +35,9 @@ for (const [dir, url] of [['./src/content/yazilar/', (s) => `/yazilar/${s}/`], [
 // Araç, şablon, rehber ve sözlük sayfalarının son güncelleme tarihi (src/data/guncel.json)
 const GUNCEL = JSON.parse(fs.readFileSync('./src/data/guncel.json', 'utf8'));
 for (const [u, d] of Object.entries(GUNCEL.araclar)) for (const p of [u, GUNCEL.en[u]]) if (p) LASTMOD[SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + p + '/'] = new Date(d).toISOString();
+
+// Terim, şablon, maliyet ve endeks alt sayfaları bağlı oldukları bölümün tarihini alır
+const altGuncel = (u) => { const k = Object.keys(LASTMOD).filter((x) => x.startsWith('http') && u.startsWith(x)).sort((a, b) => b.length - a.length)[0]; return k ? LASTMOD[k] : undefined; };
 
 export default defineConfig({
   site: SITE,
@@ -43,7 +52,7 @@ export default defineConfig({
       console.warn(`i18n: ${m.length} eksik/eskimiş çeviri (İngilizce gösteriliyor)`);
       if (process.env.I18N_REPORT) fs.writeFileSync('i18n-eksik.txt', m.sort().join('\n') + '\n');
     } },
-  }, sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)), serialize: (item) => { const k = Object.keys(LASTMOD).find((u) => (u.startsWith('http') ? item.url === u : item.url.endsWith(u))); if (k) item.lastmod = LASTMOD[k]; return item; } })],
+  }, sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)), serialize: (item) => { const k = Object.keys(LASTMOD).find((u) => (u.startsWith('http') ? item.url === u : item.url.endsWith(u))); if (k) item.lastmod = LASTMOD[k]; else item.lastmod = altGuncel(item.url); const l = dilKarsiliklari(item.url); if (l.length > 1) item.links = l; return item; } })],
   vite: { define: { 'import.meta.env.PUBLIC_GOATCOUNTER': JSON.stringify(GC) } },
   markdown: { shikiConfig: { theme: 'github-dark-dimmed' } },
   security: {

@@ -3,6 +3,7 @@ title: "Kaba inşaat ve yapı yaklaşık maliyeti farkı"
 description: "Aynı 1.500 m² apartman için kaba inşaat hesabı ile yapı yaklaşık maliyeti neden farklı çıkar? İki hesabın kapsamı, dahil ve hariç kalemler, hangisinin nerede kullanılacağı."
 answer: "Kaba inşaat hesabı yalnızca betonarme karkası, yani beton, donatı ve kalıbı fiyatlar. Yapı yaklaşık maliyeti ise Bakanlığın bitmiş yapı için yayımladığı m² bedelidir; duvar, tesisat ve ince işleri de kapsar. 1.500 m²'lik beş katlı bir konutta ilki KDV hariç 9.964.411 TL, ikincisi 31.575.000 TL çıkar. İkisi aynı işin iki fiyatı değil, iki ayrı kapsamın fiyatıdır."
 date: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
 tags: [kaba-inşaat, yapı-yaklaşık-maliyeti, maliyet, birim-maliyet, teklif]
 ---
@@ -65,7 +66,8 @@ Burada miktar yoktur, yalnızca sınıf ve alan vardır: 1.500 × 21.050 = 31.57
 ## Hangisini nerede kullanmalı?
 
 - **Karkas taşeronunun teklifini kontrol etmek:** kaba yapı hesabı. Resmî bedelle kıyaslamak teklifi haksız yere ucuz gösterir.
-- **Proje ve yapı denetim bedelinin matrahı:** yapı yaklaşık maliyeti. Kaba yapı rakamı burada kullanılamaz.
+- **Proje hizmet bedelinin matrahı:** yapı yaklaşık maliyeti. Kaba yapı rakamı burada kullanılamaz.
+- **Yapı denetim bedelinin matrahı:** ikisi de değil; yönetmeliğin kendi birim maliyeti. [Yapı denetim bedeli aracı](/araclar/yapi-denetim-bedeli) bunu kullanır.
 - **Yatırımcıya ilk bütçe:** ikisi birden. Resmî bedel toplam için alt sınır fikri verir, kaba yapı hesabı ilk aylarda ne harcanacağını gösterir.
 - **Kredi ve nakit planı:** kaba yapı hesabı, [nakit akışı tablosuna](/yazilar/nakit-akisi-ve-s-egrisi) aylara bölünerek girer.
 

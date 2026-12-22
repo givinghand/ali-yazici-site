@@ -2,7 +2,7 @@
 // rayı, filtrelerde kayan seçim hapı, hesap araçlarında değişen sonuçların parlaması ve
 // çubukların büyüyerek gelmesi. Hepsi "prefers-reduced-motion" tercihine uyar.
 
-import { tween, written, values, deltaChip } from './readfx';
+import { tween, showing, settle, values, deltaChip } from './readfx';
 
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -253,11 +253,11 @@ export function liveOut(): Clean {
       if (!el || !el.matches?.(SEL) || el.closest('.bars')) return;
       if (seen.has(el)) return;
       const txt = el.textContent || '';
-      if (written.get(el) === txt) return; // kendi ara yazımımız
-      const prev = written.get(el) ?? last.get(el);
-      if (prev === txt) return;
+      const prev = showing(el) ?? last.get(el);
+      if (last.get(el) === txt) return;
       last.set(el, txt);
-      if (txt === '—') return;
+      settle(el); // süren sayma durur; yeni değer (ya da "—") hemen geçerlidir
+      if (txt === '—' || prev === txt) return;
       seen.add(el);
       flow(el, txt, prev && prev !== '—' ? prev : null);
     });

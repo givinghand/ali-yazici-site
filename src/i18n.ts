@@ -4,6 +4,7 @@
 //   cv: cv.json'daki İngilizce alanın yolu → [İngilizce metnin özeti, çeviri]; İngilizce metin değişirse
 //       özet tutmaz ve o alan çeviri güncellenene kadar İngilizce gösterilir (derlemede uyarı verilir).
 import { enSlug, trSlug } from './data/enslugs';
+import { TERIM_EN, SABLON_EN, MALIYET_EN } from './data/adresler';
 import de from './data/i18n/de.json';
 import fr from './data/i18n/fr.json';
 import es from './data/i18n/es.json';
@@ -50,13 +51,19 @@ const PAIRS: [string, string][] = [
   ['/araclar/fiyat-farki', '/en/tools/price-escalation'],
   ['/araclar/kaba-yapi-maliyet', '/en/tools/structural-frame-cost'],
   ['/araclar/yapi-yaklasik-maliyet', '/en/tools/building-unit-cost'],
+  ['/araclar/yapi-denetim-bedeli', '/en/tools/building-inspection-fee'],
+  ['/yapi-maliyeti', '/en/building-cost'],
+  ['/insaat-maliyet-endeksi', '/en/construction-cost-index'],
   ['/yazilar', '/en/posts'],
   ['/yayinlar', '/en/publications'],
   ['/rehber', '/en/guide'],
   ['/sozluk', '/en/glossary'],
   ['/sablonlar', '/en/templates'],
 ];
-const PREFIX: [string, string][] = [['/projeler/', '/en/projects/'], ['/yazilar/', '/en/posts/'], ['/yayinlar/', '/en/publications/']];
+const PREFIX: [string, string][] = [['/projeler/', '/en/projects/'], ['/yazilar/', '/en/posts/'], ['/yayinlar/', '/en/publications/'], ['/insaat-maliyet-endeksi/', '/en/construction-cost-index/']];
+// Terim, şablon ve maliyet sayfaları: Türkçe adres ↔ İngilizce adres (src/data/adresler.ts)
+const SLUGS: [string, string, Record<string, string>][] = [['/sozluk/', '/en/glossary/', TERIM_EN], ['/sablonlar/', '/en/templates/', SABLON_EN], ['/yapi-maliyeti/', '/en/building-cost/', MALIYET_EN]];
+const ters = (o: Record<string, string>, v: string) => Object.keys(o).find((k) => o[k] === v);
 
 // Verilen yolun öbür dildeki (TR↔EN) karşılığı (bulunamazsa o dilin ana sayfası)
 export function altOf(path: string, lang: Lang): string {
@@ -66,6 +73,10 @@ export function altOf(path: string, lang: Lang): string {
   if (lang === 'tr' && p.startsWith('/yazilar/')) return '/en/posts/' + enSlug(p.slice(9));
   if (lang === 'en' && p.startsWith('/en/posts/')) return '/yazilar/' + trSlug(p.slice(10));
   for (const [a, b] of PAIRS) { if (lang === 'tr' && p === a) return b; if (lang === 'en' && p === b) return a; }
+  for (const [a, b, m] of SLUGS) {
+    if (lang === 'tr' && p.startsWith(a)) { const v = m[p.slice(a.length)]; if (v) return b + v; }
+    if (lang === 'en' && p.startsWith(b)) { const v = ters(m, p.slice(b.length)); if (v) return a + v; }
+  }
   for (const [a, b] of PREFIX) { if (lang === 'tr' && p.startsWith(a)) return b + p.slice(a.length); if (lang === 'en' && p.startsWith(b)) return a + p.slice(b.length); }
   return lang === 'tr' ? '/en' : '/';
 }

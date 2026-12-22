@@ -1,4 +1,4 @@
-// ASRS hesap motoru: varsayımlar ve kabuller kütüphanesi.
+// AS/RS hesap motoru: varsayımlar ve kabuller kütüphanesi.
 // Kaynak: iki derleme.
 //   U = saha maliyet icmali ve günlük puantaj derlemesi (kalibrasyon seti).
 //   M = fiziksel oranlı TL/EUR fiyatlandırma modeli.
@@ -15,26 +15,26 @@ const D = 'DOĞRULANMIŞ', K = 'KAYNAKLI', KB = 'KABUL';
 // [id, grup, ad, en, değer, birim, pb, ay, endeks, durum, kaynak, açıklama]
 export const KABULLER = [
   // ---------------------------------------------------------------- Montaj verimi ve ekip yapısı (fiziksel, enflasyondan bağımsız)
-  ['F.agTon', 'Montaj verimi', 'Çelik montaj verimi', 'Steel erection productivity', 3.15, 'AG/ton', null, '2026-12', null, D, M("Parametreler (Fiziksel)!B5"), 'Kalibrasyon seti puantajı: 17.302 fiili çelikçi adam-günü ÷ 5.500 ton (5.000 t + 500 t artış) = 3,15 AG/t.'],
-  ['F.pay.MO-01', 'Montaj verimi', 'Ekip payı: sıkım tezgahında modül montajı', 'Crew share: module assembly on the jig', 0.28, 'pay', null, '2026-12', null, KB, M("Fiyatlandırma Motoru!C21"), 'Toplam montaj adam-gününün bu ekibe düşen payı.'],
-  ['F.pay.MO-02', 'Montaj verimi', 'Ekip payı: modüller arası ara örme', 'Crew share: infill between modules', 0.30, 'pay', null, '2026-12', null, KB, M("Fiyatlandırma Motoru!C22"), 'Deprem modül aralığı çarpanı yalnızca bu ekibe uygulanır.'],
-  ['F.pay.MO-03', 'Montaj verimi', 'Ekip payı: cıvata tamamlama ve sıkım', 'Crew share: bolt completion and torquing', 0.20, 'pay', null, '2026-12', null, KB, M("Fiyatlandırma Motoru!C23"), ''],
-  ['F.pay.MO-04', 'Montaj verimi', 'Ekip payı: harita kontrolü ve grout dökümü', 'Crew share: survey check and grouting', 0.10, 'pay', null, '2026-12', null, KB, M("Fiyatlandırma Motoru!C24"), ''],
-  ['F.pay.MO-05', 'Montaj verimi', 'Ekip payı: ayak toplama tezgahı', 'Crew share: upright assembly jig', 0.12, 'pay', null, '2026-12', null, KB, M("Fiyatlandırma Motoru!C25"), 'Beş ekibin payları toplamı 1,00.'],
+  ['F.agTon', 'Montaj verimi', 'Çelik montaj verimi', 'Steel erection productivity', 3.15, 'kişi-gün/ton', null, '2026-12', null, D, M("Parametreler (Fiziksel)!B5"), 'Kalibrasyon seti puantajı: 17.302 fiili çelikçi kişi-günü ÷ 5.500 ton (5.000 t + 500 t artış) = 3,15 kişi-gün/t.'],
+  ['F.pay.MO-01', 'Montaj verimi', 'Ekip payı: sıkım tezgahında modül montajı', 'Crew share: module assembly on the jig', 0.28, 'pay', null, '2026-12', null, KB, M("Fiyatlandırma!C21"), 'Toplam montaj kişi-gününün bu ekibe düşen payı.'],
+  ['F.pay.MO-02', 'Montaj verimi', 'Ekip payı: modüller arası ara örme', 'Crew share: infill between modules', 0.30, 'pay', null, '2026-12', null, KB, M("Fiyatlandırma!C22"), 'Deprem modül aralığı çarpanı yalnızca bu ekibe uygulanır.'],
+  ['F.pay.MO-03', 'Montaj verimi', 'Ekip payı: cıvata tamamlama ve sıkım', 'Crew share: bolt completion and torquing', 0.20, 'pay', null, '2026-12', null, KB, M("Fiyatlandırma!C23"), ''],
+  ['F.pay.MO-04', 'Montaj verimi', 'Ekip payı: harita kontrolü ve grout dökümü', 'Crew share: survey check and grouting', 0.10, 'pay', null, '2026-12', null, KB, M("Fiyatlandırma!C24"), ''],
+  ['F.pay.MO-05', 'Montaj verimi', 'Ekip payı: ayak toplama tezgahı', 'Crew share: upright assembly jig', 0.12, 'pay', null, '2026-12', null, KB, M("Fiyatlandırma!C25"), 'Beş ekibin payları toplamı 1,00.'],
   ['F.korTon', 'Montaj verimi', 'Ölçek bazı: koridor başına tonaj', 'Scale base: tonnes per aisle', 900, 'ton/koridor', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B6"), 'Ölçek çarpanı = %70 + %30 × (koridor × 900 ÷ tonaj); oran 0,5–2 aralığında sınırlanır.'],
-  ['F.craneKor', 'Montaj verimi', 'Koridor başına stacker crane', 'Stacker cranes per aisle', 1, 'adet/koridor', null, '2026-12', null, KB, 'Motor kabulü', 'Tek derin birim yük AS/RS\'te her koridorda bir stacker crane çalışır. Crane adedi girilmezse koridor sayısı kullanılır; transfer arabalı ya da çift derin sistemlerde adedi girin.'],
+  ['F.craneKor', 'Montaj verimi', 'Koridor başına istif makinesi', 'Stacker cranes per aisle', 1, 'adet/koridor', null, '2026-12', null, KB, 'Araç varsayımı', 'Tek derin birim yük AS/RS\'te bu senaryoda her koridor için bir istif makinesi varsayıldı. Makine adedi girilmezse koridor sayısı kullanılır; transfer arabalı ya da çift derin sistemlerde adedi girin.'],
   ['F.olcekAlt', 'Montaj verimi', 'Ölçek oranı alt sınırı', 'Scale ratio lower bound', 0.5, '×', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Koridor başına tonaj çok yüksekse (koridor × 900 ÷ tonaj < 0,5) oran 0,5 alınır; verim en fazla %15 iyileşir.'],
-  ['F.olcekUst', 'Montaj verimi', 'Ölçek oranı üst sınırı', 'Scale ratio upper bound', 2, '×', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Koridor başına tonaj çok düşükse oran 2 alınır; adam-gün en fazla %30 artar.'],
+  ['F.olcekUst', 'Montaj verimi', 'Ölçek oranı üst sınırı', 'Scale ratio upper bound', 2, '×', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Koridor başına tonaj çok düşükse oran 2 alınır; kişi-gün en fazla %30 artar.'],
   ['F.tonAgirlik', 'Montaj verimi', 'Ölçekte tonaj ağırlığı', 'Tonnage weight in scaling', 0.70, 'pay', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B17"), '%70 tonaj, %30 koridor ağırlığı.'],
-  ['F.pikOran', 'Montaj verimi', 'Pik / ortalama saha mevcudu', 'Peak / average site headcount', 1.39, '×', null, '2026-12', null, D, U('puantaj'), 'Kalibrasyon seti: pik ayında günlük ortalama 77 kişi ÷ ortalama 55,5 kişi (17.302 AG ÷ 12 ay ÷ 26 gün) = 1,39. Pik = adam-gün ÷ (süre × 26) × 1,39; süre kısalırsa pik artar.'],
+  ['F.pikOran', 'Montaj verimi', 'Pik / ortalama saha mevcudu', 'Peak / average site headcount', 1.39, '×', null, '2026-12', null, D, U('puantaj'), 'Kalibrasyon seti: pik ayında günlük ortalama 77 kişi ÷ ortalama 55,5 kişi (17.302 kişi-gün ÷ 12 ay ÷ 26 gün) = 1,39. Pik = kişi-gün ÷ (süre × 26) × 1,39; süre kısalırsa pik artar.'],
   ['F.devir', 'Montaj verimi', 'Personel devir çarpanı', 'Staff turnover factor', 3, '×', null, '2026-12', null, D, M("Parametreler (Fiziksel)!B11"), 'Kalibrasyon seti: 12 aylık montajda projeye girip çıkan 230 kişi ÷ pik 77 kişi = 2,99. Süreyle ölçeklenir: 1 + (3 − 1) × süre ÷ 12, en fazla 4.'],
   ['F.devirUst', 'Montaj verimi', 'Personel devir çarpanı üst sınırı', 'Staff turnover factor cap', 4, '×', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Uzun projelerde devir çarpanı bu değerle sınırlanır.'],
   ['U.korTonUst', 'Tutarlılık', 'Koridor başına tonaj: üst uyarı sınırı', 'Tonnes per aisle: upper warning bound', 1500, 'ton/koridor', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Bunun üstünde vinç sayısı az, montaj süresi uzun çıkar.'],
   ['U.pikVinc', 'Tutarlılık', 'Kule vinç başına en fazla pik kişi', 'Max peak headcount per tower crane', 45, 'kişi/vinç', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Kalibrasyon setinde 77 kişi ÷ 3 vinç ≈ 26 kişi/vinç. 45 üstü sahada kanca darboğazı ve güvenli çalışma alanı sorunu demektir.'],
   ['U.palTon', 'Tutarlılık', 'Ton başına palet pozisyonu aralığı', 'Pallet positions per tonne range', '4–20', 'palet/ton', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Kalibrasyon seti 10 palet/ton. Aralık dışı değerlerde tonaj ya da palet sayısını kontrol edin.'],
-  ['F.kapasite', 'Montaj verimi', 'Kule vinç başına aylık montaj kapasitesi (çift vardiya)', 'Monthly erection capacity per tower crane (double shift)', 480, 'AG/vinç-ay', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B16"), 'Modeldeki 1.440 AG/ay ÷ 3 kule vinç. Montaj süresi = adam-gün ÷ (vinç × 480 × vardiya profili payı), en az 3 ay. Yalnız gündüz: ÷ (1 + gece payı) ÷ (1 + Pazar payı); gündüz + Pazar: ÷ (1 + gece payı). Vinç kancası darboğazdır.'],
-  ['F.minSure', 'Montaj verimi', 'En kısa montaj süresi', 'Minimum erection duration', 3, 'ay', null, '2026-12', null, KB, M("Fiyatlandırma Motoru!J12"), ''],
-  ['F.pazarPay', 'Montaj verimi', 'Pazar fiili çalışma payı', 'Sunday working share', 0.138, 'pay', null, '2026-12', null, D, M("Parametreler (Fiziksel)!B8"), 'Kalibrasyon seti puantajı: 2.388 Pazar adam-günü ÷ 17.302 = 0,138. Pazar ×1,5 yevmiye.'],
+  ['F.kapasite', 'Montaj verimi', 'Kule vinç başına aylık montaj kapasitesi (çift vardiya)', 'Monthly erection capacity per tower crane (double shift)', 480, 'kişi-gün/vinç-ay', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B16"), 'Modeldeki 1.440 kişi-gün/ay ÷ 3 kule vinç. Montaj süresi = kişi-gün ÷ (vinç × 480 × vardiya profili payı), en az 3 ay. Yalnız gündüz: ÷ (1 + gece payı) ÷ (1 + Pazar payı); gündüz + Pazar: ÷ (1 + gece payı). Vinç kancası darboğazdır.'],
+  ['F.minSure', 'Montaj verimi', 'En kısa montaj süresi', 'Minimum erection duration', 3, 'ay', null, '2026-12', null, KB, M("Fiyatlandırma!J12"), ''],
+  ['F.pazarPay', 'Montaj verimi', 'Pazar fiili çalışma payı', 'Sunday working share', 0.138, 'pay', null, '2026-12', null, D, M("Parametreler (Fiziksel)!B8"), 'Kalibrasyon seti puantajı: 2.388 Pazar kişi-günü ÷ 17.302 = 0,138. Pazar ×1,5 yevmiye.'],
   ['F.ekSaat', 'Montaj verimi', 'İlave saatlik mesai payı', 'Additional overtime share', 0.077, 'pay', null, '2026-12', null, D, M("Parametreler (Fiziksel)!B9"), 'Kalibrasyon seti puantajı: 1.331 eşdeğer gün ÷ 17.302 = 0,077 (gece vardiyalı dönemde, günlerin yarısında 1 saat × 1,5).'],
   ['F.isGunu', 'Montaj verimi', 'Aylık iş günü', 'Working days per month', 26, 'gün/ay', null, '2026-12', null, KB, U('I13:I28'), 'Aylık ücretler 26 iş gününe bölünerek yevmiyeye çevrildi.'],
   ['F.gecePay', 'Montaj verimi', 'Gece vardiyalı ay payı', 'Share of months with night shift', 0.333, 'pay', null, '2026-12', null, KB, U('H22'), 'Kalibrasyon seti: 12 aylık montajın 4 ayında gece vardiyası (A sınıfı ilave uzman 4 ay).'],
@@ -57,22 +57,22 @@ export const KABULLER = [
   ['F.dep.yok', 'Çarpanlar', 'Deprem modülü yok', 'No seismic module', 0.55, '×', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B39"), ''],
 
   // ---------------------------------------------------------------- İşçilik ücretleri (TL)
-  ['L.yevmiye', 'İşçilik', 'Çelikçi net yevmiyesi', 'Steel erector net day rate', 80000 / 26, 'TL/AG', 'TL', '2026-07', 'KARMA', K, U('I14'), 'Piyasa araştırması ve saha taraması: 2026 ortalama net 80.000 TL/ay ÷ 26 iş günü. Yıl ortalaması olduğu için fiyat ayı Temmuz 2026.'],
-  ['L.yevmiye2025', 'İşçilik', 'Çelikçi net yevmiyesi, 2025', 'Steel erector net day rate, 2025', (22104.67 * 2.85) / 26, 'TL/AG', 'TL', '2025-07', 'KARMA', K, U('I13'), '2025 net asgari ücret 22.104,67 TL × 2,85 ÷ 26. Referans; kaleme bağlı değil.'],
-  ['L.sgk', 'İşçilik', 'SGK ve işsizlik primi', 'Social security and unemployment premium', 26428 / 26, 'TL/AG', 'TL', '2026-07', 'KARMA', K, U('I26'), '50.000 TL net maaşın 12 aylık ortalama brütü 68.201 TL × %38,75 = 26.428 TL/ay ÷ 26.'],
-  ['L.gv', 'İşçilik', 'Gelir vergisi ve muhtasar yükü', 'Income tax and withholding', 7970.56 / 26, 'TL/AG', 'TL', '2026-07', 'KARMA', K, U('I60'), '50.000 TL net maaşın 12 aylık ortalama gelir ve damga vergisi 7.970,56 TL/ay ÷ 26.'],
-  ['L.yemek', 'İşçilik', 'Personel yemeği', 'Staff meals', 518, 'TL/AG', 'TL', '2026-07', 'TUFE', K, U('I28'), 'Piyasa teklifi, Temmuz–Aralık 2026. İlk 12 ay 460 TL idi.'],
-  ['L.yemek2025', 'İşçilik', 'Personel yemeği, Tem 2025 – Haz 2026', 'Staff meals, Jul 2025 – Jun 2026', 460, 'TL/AG', 'TL', '2025-07', 'TUFE', K, U('I27'), 'Referans; kaleme bağlı değil.'],
-  ['L.konak', 'İşçilik', 'Koğuş ve konaklama', 'Dormitory and lodging', 350, 'TL/AG', 'TL', '2026-01', 'GENEL', K, U('I29'), 'İcmalde kapsam dışı (—) bırakılmış; çelikçi, vinç ve forklift operatörlerinin fiili günleriyle çarpılır.'],
-  ['L.op', 'İşçilik', 'Kule vinç operatörü yevmiyesi', 'Tower crane operator day rate', 120000 / 26, 'TL/AG', 'TL', '2026-07', 'KARMA', K, U('I18'), 'Piyasa rayici 120.000 TL/ay ÷ 26.'],
+  ['L.yevmiye', 'İşçilik', 'Çelikçi net yevmiyesi', 'Steel erector net day rate', 80000 / 26, 'TL/kişi-gün', 'TL', '2026-07', 'KARMA', K, U('I14'), 'Piyasa araştırması ve saha taraması: 2026 ortalama net 80.000 TL/ay ÷ 26 iş günü. Yıl ortalaması olduğu için fiyat ayı Temmuz 2026.'],
+  ['L.yevmiye2025', 'İşçilik', 'Çelikçi net yevmiyesi, 2025', 'Steel erector net day rate, 2025', (22104.67 * 2.85) / 26, 'TL/kişi-gün', 'TL', '2025-07', 'KARMA', K, U('I13'), '2025 net asgari ücret 22.104,67 TL × 2,85 ÷ 26. Referans; kaleme bağlı değil.'],
+  ['L.sgk', 'İşçilik', 'SGK ve işsizlik primi', 'Social security and unemployment premium', 26428 / 26, 'TL/kişi-gün', 'TL', '2026-07', 'KARMA', K, U('I26'), '50.000 TL net maaşın 12 aylık ortalama brütü 68.201 TL × %38,75 = 26.428 TL/ay ÷ 26.'],
+  ['L.gv', 'İşçilik', 'Gelir vergisi ve muhtasar yükü', 'Income tax and withholding', 7970.56 / 26, 'TL/kişi-gün', 'TL', '2026-07', 'KARMA', K, U('I60'), '50.000 TL net maaşın 12 aylık ortalama gelir ve damga vergisi 7.970,56 TL/ay ÷ 26.'],
+  ['L.yemek', 'İşçilik', 'Personel yemeği', 'Staff meals', 518, 'TL/kişi-gün', 'TL', '2026-07', 'TUFE', K, U('I28'), 'Piyasa teklifi, Temmuz–Aralık 2026. İlk 12 ay 460 TL idi.'],
+  ['L.yemek2025', 'İşçilik', 'Personel yemeği, Tem 2025 – Haz 2026', 'Staff meals, Jul 2025 – Jun 2026', 460, 'TL/kişi-gün', 'TL', '2025-07', 'TUFE', K, U('I27'), 'Referans; kaleme bağlı değil.'],
+  ['L.konak', 'İşçilik', 'Koğuş ve konaklama', 'Dormitory and lodging', 350, 'TL/kişi-gün', 'TL', '2026-01', 'GENEL', K, U('I29'), 'İcmalde kapsam dışı (—) bırakılmış; çelikçi, vinç ve forklift operatörlerinin fiili günleriyle çarpılır.'],
+  ['L.op', 'İşçilik', 'Kule vinç operatörü yevmiyesi', 'Tower crane operator day rate', 120000 / 26, 'TL/kişi-gün', 'TL', '2026-07', 'KARMA', K, U('I18'), 'Piyasa rayici 120.000 TL/ay ÷ 26.'],
   ['L.isgC', 'İşçilik', 'C sınıfı İSG uzmanı (gündüz)', 'Class C HSE specialist (day)', 80000, 'TL/ay', 'TL', '2026-07', 'KARMA', K, U('I21'), 'Tam zamanlı; piyasa ücreti.'],
   ['L.isgA', 'İşçilik', 'A sınıfı İSG uzmanı (gece vardiyası)', 'Class A HSE specialist (night shift)', 90000, 'TL/ay', 'TL', '2026-07', 'KARMA', K, U('I22'), 'Gece vardiyası olan aylarda.'],
   ['L.harita', 'İşçilik', 'Haritacı / ölçüm mühendisi', 'Surveyor / survey engineer', 80000, 'TL/ay', 'TL', '2026-07', 'KARMA', K, U('I23'), 'Tam zamanlı, piyasa ücreti.'],
   ['L.forkOp', 'İşçilik', 'Forklift operatörü', 'Forklift operator', 75000, 'TL/ay', 'TL', '2026-07', 'KARMA', K, U('I24'), 'Piyasa rayici.'],
-  ['L.temizlik', 'İşçilik', 'Şantiye temizlik işçiliği', 'Site cleaning labour', 3200, 'TL/AG', 'TL', '2026-01', 'KARMA', KB, M("Parametreler (Fiziksel)!F45"), 'Ön kabul; teklif ve saha verisiyle teyit edilmeli.'],
-  ['L.elDestek', 'İşçilik', 'Elektrik / crane ön hazırlık işçiliği', 'Electrical / crane preparation labour', 4800, 'TL/AG', 'TL', '2026-01', 'KARMA', KB, M("Parametreler (Fiziksel)!F46"), 'Ön kabul; teklif ve saha verisiyle teyit edilmeli.'],
-  ['F.temizlikAG', 'İşçilik', 'Temizlik verimi', 'Cleaning productivity', 6.5, 'AG / 1.000 m² / ay', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B20"), ''],
-  ['F.elKor', 'İşçilik', 'Elektrik / crane ön hazırlık', 'Electrical / crane preparation', 25, 'AG/koridor', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B21"), ''],
+  ['L.temizlik', 'İşçilik', 'Şantiye temizlik işçiliği', 'Site cleaning labour', 3200, 'TL/kişi-gün', 'TL', '2026-01', 'KARMA', KB, M("Parametreler (Fiziksel)!F45"), 'Ön kabul; teklif ve saha verisiyle teyit edilmeli.'],
+  ['L.elDestek', 'İşçilik', 'Elektrik ve istif makinesi ön hazırlık işçiliği', 'Electrical / crane preparation labour', 4800, 'TL/kişi-gün', 'TL', '2026-01', 'KARMA', KB, M("Parametreler (Fiziksel)!F46"), 'Ön kabul; teklif ve saha verisiyle teyit edilmeli.'],
+  ['F.temizlikAG', 'İşçilik', 'Temizlik verimi', 'Cleaning productivity', 6.5, 'kişi-gün / 1.000 m² / ay', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B20"), ''],
+  ['F.elKor', 'İşçilik', 'Elektrik ve istif makinesi ön hazırlık', 'Electrical / crane preparation', 25, 'kişi-gün/koridor', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B21"), ''],
 
   // ---------------------------------------------------------------- Vinç (faturalar ve teklifler)
   ['V.korVinc', 'Vinç', 'Vinç başına koridor', 'Aisles per crane', 2, 'koridor/vinç', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B13"), 'Her 2 koridora 1 kule vinç.'],
@@ -91,7 +91,7 @@ export const KABULLER = [
   ['V.mobilGun', 'Vinç', 'Kule vinç başına mobil vinç günü', 'Mobile crane days per tower crane', 4, 'gün', null, '2026-12', null, D, U('H45'), '3 kule vinç × 4 gün = 12 gün.'],
   ['V.bakim', 'Vinç', 'Kule vinç bakım, servis, arıza ve parça', 'Tower crane maintenance, service, breakdown, parts', 338000 / 20, 'TL/vinç-ay', 'TL', '2026-09', 'GENEL', D, U('I46'), 'Faturalı 25.000 + 54.000 + 126.000 + 133.000 = 338.000 TL ÷ 20 vinç-ay.'],
   ['V.deplasman', 'Vinç', 'Kule vinç saha içi yer değiştirme', 'Tower crane relocation on site', 200000, 'TL/adet', 'TL', '2026-09', 'GENEL', D, U('I37'), 'Saha içi söküm ve yeniden kurulum; faturadan teyitli.'],
-  ['V.opAG', 'Vinç', 'Kule vinç operatörü adam-günü (çift vardiya)', 'Tower crane operator man-days (double shift)', 36, 'AG/vinç/ay', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B14"), 'Yalnız gündüz çalışmada %55 alınır.'],
+  ['V.opAG', 'Vinç', 'Kule vinç operatörü kişi-günü (çift vardiya)', 'Tower crane operator person-days (double shift)', 36, 'kişi-gün/vinç/ay', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B14"), 'Yalnız gündüz çalışmada %55 alınır.'],
   ['V.opGunduz', 'Vinç', 'Gündüz çalışmada operatör payı', 'Operator share in day-only work', 0.55, 'pay', null, '2026-12', null, KB, M("Destek & İlave Ekipler!D6"), ''],
   ['V.opMesai', 'Vinç', 'Operatör ek mesai payı (gece vardiyası)', 'Operator overtime share (night shift)', 0.43, 'pay', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B15"), 'Kalibrasyon seti: Pazar ×2 ve günlük ek saat ×2 = 379 eşdeğer gün ÷ 874 operatör günü.'],
   ['V.kiraEur', 'Vinç', 'Kule vinç aylık kirası (EUR)', 'Tower crane monthly rent (EUR)', 4500, 'EUR/vinç-ay', 'EUR', '2026-01', null, KB, M("Parametreler (Fiziksel)!F20"), 'Referans; fatura (TL) tercih edildi.'],
@@ -126,7 +126,7 @@ export const KABULLER = [
   ['K.ranza', 'KKD ve belgeler', 'Koğuş demirbaşı: ranza ve yatak', 'Dormitory fixtures: bunk and mattress', 4000, 'TL/pik kişi', 'TL', '2026-12', 'GENEL', K, U('I52'), 'Pik ay günlük ortalama mevcut üzerinden.'],
 
   // ---------------------------------------------------------------- İlave disiplinler
-  ['F.rayKor', 'İlave disiplinler', 'Crane rayı metrajı (alt + üst)', 'Crane rail length (bottom + top)', 240, 'm/koridor', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B18"), ''],
+  ['F.rayKor', 'İlave disiplinler', 'İstif makinesi rayı metrajı (alt + üst)', 'Crane rail length (bottom + top)', 240, 'm/koridor', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B18"), ''],
   ['F.rayMontaj', 'İlave disiplinler', 'Raycı montajı', 'Rail installation', 65, 'EUR/m', 'EUR', '2026-01', null, KB, M("Parametreler (Fiziksel)!F43"), 'Ön kabul; teklif ve saha verisiyle teyit edilmeli.'],
   ['F.karotHat', 'İlave disiplinler', 'Raf hattı başına karot / ankraj', 'Core holes / anchors per rack line', 120, 'delik/hat', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B19"), 'Raf hattı = koridor × 2. Ayak ve ankraj sayısı girilirse o kullanılır.'],
   ['F.karot', 'İlave disiplinler', 'Karot ve kimyasal ankraj işçiliği', 'Core drilling and chemical anchor labour', 1800, 'TL/delik', 'TL', '2026-01', 'GENEL', KB, M("Parametreler (Fiziksel)!F44"), 'Ön kabul; teklif ve saha verisiyle teyit edilmeli.'],
@@ -172,7 +172,7 @@ export const REFERANS_EK = [
   RX('ST-05.3', 'adet', 'Ray konsolu (koridor başına)', 'Rail brackets (per aisle)', 100, 'adet/koridor', 'Üst rayda yaklaşık 2,4 m aralık.', 'koridor'),
   RX('LG-01', 'kap', 'Araç kapasitesi', 'Vehicle capacity', 24, 'ton'),
   RX('LG-01', 'hacim', 'Araç hacmi', 'Vehicle volume', 90, 'm³'),
-  RX('LG-05', 'n', 'Ekipman sevkiyatı', 'Equipment shipments', 12, 'sefer', 'Crane, konveyör ve panolar.'),
+  RX('LG-05', 'n', 'Ekipman sevkiyatı', 'Equipment shipments', 12, 'sefer', 'İstif makinesi, konveyör ve panolar.'),
   RX('MO-06', 'kisi', 'Montaj şefi ve formen', 'Erection manager and foremen', 5, 'kişi', '1 şef + 4 formen.'),
   RX('VE-04', 'gun', 'Mobil vinç günü', 'Mobile crane days', 30, 'gün'),
   RX('VE-05', 'adet', 'Manlift adedi', 'Aerial work platforms', 4, 'adet'),
@@ -237,8 +237,8 @@ export const REFERANS_EK = [
   RF('RC-08', 'Referans fiyatlar', 'Rampa ve dock ekipmanı', 'Dock leveller and shelter', 6500, 'EUR/adet', 'EUR', null),
   RF('RC-09', 'Referans fiyatlar', 'İklimlendirme', 'Climate control', 6, 'EUR/m³', 'EUR', null),
   // Mekanik ve otomasyon
-  RF('MK-01', 'Referans fiyatlar', 'Stacker crane (40 m, tek palet)', 'Stacker crane (40 m, single pallet)', 380000, 'EUR/adet', 'EUR', null),
-  RF('MK-02', 'Referans fiyatlar', 'Crane rayı ve bağlantıları', 'Crane rail and fixings', 45, 'EUR/m', 'EUR', null),
+  RF('MK-01', 'Referans fiyatlar', 'İstif makinesi (40 m, tek palet)', 'Stacker crane (40 m, single pallet)', 380000, 'EUR/adet', 'EUR', null),
+  RF('MK-02', 'Referans fiyatlar', 'İstif makinesi rayı ve bağlantıları', 'Crane rail and fixings', 45, 'EUR/m', 'EUR', null),
   RF('MK-03', 'Referans fiyatlar', 'Busbar', 'Busbar', 55, 'EUR/m', 'EUR', null),
   RF('MK-04', 'Referans fiyatlar', 'Palet konveyörü', 'Pallet conveyor', 1800, 'EUR/m', 'EUR', null),
   RF('MK-05', 'Referans fiyatlar', 'Transfer aracı / asansör', 'Transfer car / lift', 60000, 'EUR/adet', 'EUR', null),
@@ -315,7 +315,7 @@ export const ENDEKS_AD = {
 
 // Kalibrasyon seti özeti (kalibrasyon referansı, U dosyası, KDV hariç TL)
 export const REFERANS = {
-  ad: 'Palet ASRS, çelik montajı', donem: '18 ay', tonaj: 5500, tonajNot: '5.000 t + 500 t artış',
+  ad: 'Palet AS/RS, çelik montajı', donem: '18 ay', tonaj: 5500, tonajNot: '5.000 t + 500 t artış',
   toplamTL: 116722583.72, esdegerAG: 22616.5, fiiliAG: 17302, pikKisi: 77, toplamKisi: 230, vinc: '16 t + 14 t + 18 t kule vinç (20 kira ayı)',
   gruplar: [
     ['Personel, işçilik ve barınma', 98043871.48], ['Vinç maliyetleri', 8382500], ['KKD, koğuş ve belgeler', 1559650], ['Ekipman ve makine', 2995000], ['Vergi ve tahakkuk', 5741562.24],

@@ -7,6 +7,7 @@ const yazilar = defineCollection({
   loader: glob({ pattern: '**/[^_]*.md', base: './src/content/yazilar' }),
   schema: z.object({
     title: z.string(),
+    seo: z.string().optional(),
     description: z.string(),
     answer: z.string().optional(), // "Kısa cevap": yazının başında 2–3 cümlelik doğrudan cevap (arama sonuçlarındaki alıntılar için)
     date: z.coerce.date(),
@@ -27,13 +28,14 @@ const yayinlar = defineCollection({
     date: z.coerce.date(),
     authors: z.array(z.string()).default(['Ali K. Yazıcı']),
     abstract: z.string(),
+    description: z.string().optional(),           // arama sonuçlarındaki açıklama; yoksa özetten alınır
     doi: z.string().optional(),
     url: z.string().url().optional(),
     pdf: z.string().optional(),   // public/yayinlar/dosya.pdf -> "/yayinlar/dosya.pdf"
     tags: z.array(z.string()).default([]),
     lang: z.enum(['tr', 'en']).default('tr'),
     keywords: z.array(z.string()).default([]),   // makale başındaki "Anahtar kelimeler"
-    wip: z.boolean().default(false),              // true: "Çalışma aşamasında" damgası ve uyarı kutusu
+    wip: z.boolean().default(false),              // true: "Çalışma metni" durum satırı ve uyarı kutusu
     version: z.string().optional(),               // çalışma metni sürümü, ör. "0.3"
     updated: z.coerce.date().optional(),
     finding: z.string().optional(),               // listede ve sayfada tek cümlelik bulgu

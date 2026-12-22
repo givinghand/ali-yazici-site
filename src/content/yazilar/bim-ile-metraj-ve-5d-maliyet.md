@@ -1,26 +1,29 @@
 ---
-title: "BIM ile metraj ve 5D maliyet"
-description: "Modelden metraj almanın avantajları ve tuzakları, modelleme seviyesi, sınıflandırma, maliyet ve programla bağlantı: BIM'i teknik ofiste gerçekten işe yarar hale getirmek."
-answer: "BIM'in teknik ofis için asıl değeri modelin içindeki bilgidir: miktar, malzeme, konum ve zaman. Modelden metraj hızlı ve revizyonlarda tutarlıdır, ama modelleme seviyesi, sınıflandırma ve ölçü kuralı netleşmeden alınan miktarlar yanıltır. Modele iş programı eklenince 4D, maliyet eklenince 5D elde edilir."
+title: "Modeldeki beton hacmi hakedişe aynen geçer mi?"
+seo: "BIM ile metraj ve 5D maliyet"
+description: "Modelden alınan beton hacmini pafta ve sözleşmenin ölçüm kuralıyla karşılaştırın. Poz kodlarıyla 5D maliyet ilişkisini kurun."
+answer: "Çoğu zaman düzeltilmeden geçmez. Modelde tanımlı ölçüm kuralı sözleşmedekiyle uyuşmayabilir; kiriş–döşeme birleşimi, boşluk düşümü ve fire ayrıca kontrol edilir. Modele iş programı bağlanınca 4D, maliyet bağlanınca 5D elde edilir. Önce bir katta model ve pafta miktarını karşılaştırın, fark açıklanınca diğer katlara geçin."
 date: 2026-09-25
-updated: 2026-12-21
+updated: 2026-12-22
 category: Dijital inşaat
 tags: [BIM, 5D, metraj, maliyet, dijital-inşaat]
 ---
 
-BIM (Yapı Bilgi Modellemesi) çoğu zaman üç boyutlu güzel bir model olarak sunulur. Teknik ofis için asıl değeri ise modelin içindeki **bilgidir**: miktar, malzeme, konum ve zaman. Modele maliyet bilgisi eklendiğinde buna **5D** denir (3D model + 4D zaman + 5D maliyet).
+Kiriş ve döşeme birleşiminde aynı beton iki kez ölçülebilir. Önce bir katı seçin. Modelden aldığınız hacmi paftayla ve sözleşmedeki ölçüm kuralıyla karşılaştırın. Farkı açıklayabildiğinizde hesabı diğer katlara uygulayın.
+
+BIM (Yapı Bilgi Modellemesi), üç boyutlu yapı modelini miktar, malzeme ve konum bilgisiyle birlikte tutar. Modele iş programı bağlanınca **4D**, maliyet bağlanınca **5D** denir.
 
 ## Modelden metraj
 
-- **Hız:** Beton, kalıp, duvar ve kaplama miktarları modelden dakikalar içinde alınır.
+- **Hız:** Beton, kalıp, duvar ve kaplama miktarları modelden tek listede alınır.
 - **Tutarlılık:** Revizyon geldiğinde metraj yeniden hesaplanır; değişen miktarlar karşılaştırılabilir.
-- **Görsellik:** Bir miktarın nereden geldiği modelde seçilerek gösterilebilir; bu, hakediş tartışmalarını kısaltır.
+- **Görsellik:** Bir miktarın nereden geldiği modelde seçilerek gösterilebilir; hakediş görüşmesinde ölçünün yerini aramak gerekmez.
 
 ## Tuzaklar
 
-1. **Model, ölçü kuralını bilmez.** Modelden alınan net hacim, sözleşmenin ölçü kuralıyla aynı olmayabilir. Kiriş–döşeme kesişimi, boşluk düşümü ve fire kuralları ayrıca uygulanmalı. Bu kuralları [metraj yazısında](/yazilar/metraj-cikarirken-dogruluk) anlattım.
+1. **Ölçüm kuralı farklı olabilir.** Modelde tanımlı ölçüm kuralı sözleşmedekiyle uyuşmayabilir. Kiriş–döşeme kesişimi, boşluk düşümü ve fire kuralları ayrıca uygulanmalı. Bu kuralları [metraj yazısında](/yazilar/metraj-cikarirken-dogruluk) anlattım.
 2. **Modelleme seviyesi yetersiz olabilir.** Tasarım modelinde donatı, ankraj ya da küçük detaylar bulunmayabilir. Hangi kalemin modelden, hangisinin geleneksel yöntemle ölçüleceği baştan belirlenmeli.
-3. **Modelleme hataları metraja geçer.** Üst üste binen elemanlar, yanlış malzeme atamaları ya da çift modellenmiş duvarlar, miktarı sessizce bozar. Çakışma kontrolü metraj kontrolünün de parçasıdır.
+3. **Modelleme hataları metraja geçer.** Üst üste binen elemanlar, yanlış malzeme atamaları ya da çift modellenmiş duvarlar toplam miktarı değiştirir. Çakışma kontrolü metraj kontrolünün de parçasıdır.
 
 ## Aynı döşeme, iki revizyon
 
@@ -33,11 +36,11 @@ BIM (Yapı Bilgi Modellemesi) çoğu zaman üç boyutlu güzel bir model olarak 
 | Alt kalıp (m²) | 96,00 | 96,00 | 96,00 | 93,00 | +3,00 |
 | Şaft kenar kalıbı (m²) | 0,00 | 0,00 | 0,00 | 1,26 | −1,26 |
 
-A revizyonunda model kusursuz görünür; hata ancak B'de ortaya çıkar. Betonda %3 fazla, kenar kalıbında ise tamamı eksik. Aynı kat 12 kez tekrarlanıyorsa fark 6,48 m³ beton eder. Bu yüzden karşılaştırma toplamda değil, **kalem kalem ve her revizyonda** yapılmalı. Elle ölçüm için [metraj cetveli](/sablonlar/metraj-cetveli-sablonu.xlsx), beton ve kalıp oranlarının makul olup olmadığını görmek için [kaba yapı aracı](/araclar/kaba-yapi-maliyet) kullanılabilir.
+A revizyonunda model ile elle ölçüm aynıdır; hata ancak B'de ortaya çıkar. Betonda %3 fazla, kenar kalıbında ise tamamı eksik. Aynı kat 12 kez tekrarlanıyorsa fark 6,48 m³ beton eder. Bu yüzden karşılaştırma toplamda değil, **kalem kalem ve her revizyonda** yapılmalı. Elle ölçüm için [metraj cetveli](/sablonlar/metraj-cetveli-sablonu.xlsx), beton ve kalıp oranlarının makul olup olmadığını görmek için [kaba yapı aracı](/araclar/kaba-yapi-maliyet) kullanılabilir.
 
 ## Sınıflandırma
 
-Model elemanlarının poz listesine bağlanması için ortak bir **sınıflandırma** gerekir. Her elemana poz kodu ya da maliyet kodu atanırsa, modelden çıkan miktar doğrudan [birim fiyat analizleriyle](/yazilar/birim-fiyat-analizi-nasil-yapilir) çarpılabilir. Sınıflandırma yapılmamış bir model, güzel ama maliyet açısından sessizdir.
+Model elemanlarının poz listesine bağlanması için ortak bir **sınıflandırma** gerekir. Her elemana poz kodu ya da maliyet kodu atanırsa, modelden çıkan miktar ilgili pozun [birim fiyatıyla](/yazilar/birim-fiyat-analizi-nasil-yapilir) çarpılabilir. Çarpmadan önce iki tarafın ölçü birimini karşılaştırın: poz m² ile, model m³ ile çalışıyorsa sonuç anlamsız olur.
 
 ## 4D ve 5D
 
@@ -45,9 +48,9 @@ Model elemanları [iş programındaki](/yazilar/is-programi-ve-kritik-yol) aktiv
 
 ## Nereden başlamalı?
 
-- Önce tek bir kalemle (örneğin kaba yapı betonu ve kalıbı) pilot yapın.
+- Önce bir döşemenin beton hacmini iki yöntemle ölçün: modelden ve paftadan.
 - Modelleme ve sınıflandırma kurallarını yazılı hale getirin.
-- Model metrajını geleneksel metrajla birkaç kez karşılaştırın; fark nedenlerini kayda geçin.
+- Farkın nedenini ve kullandığınız model sürümünü metraj cetveline yazın.
 - Doküman tarafında ortak veri ortamı kurun; düzeni [doküman kontrolü yazısında](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) anlattım.
 
 ## BIM metraj kontrol listesi
@@ -68,11 +71,9 @@ Model elemanları [iş programındaki](/yazilar/is-programi-ve-kritik-yol) aktiv
 Sözleşme izin veriyorsa ve model sahadaki son durumu yansıtıyorsa evet. Ancak sözleşmedeki ölçü kuralı modelin hesapladığından farklı olabilir; bu yüzden düzeltme ve kontrol şarttır.
 
 **BIM metrajı için hangi programlar kullanılır?**
-Revit, Tekla ve Archicad gibi modelleme araçlarının yanında Navisworks, Solibri ya da maliyet odaklı yazılımlar kullanılır. Araçtan çok sınıflandırma düzeni ve modelleme kuralları belirleyicidir.
+Revit, Tekla ve Archicad gibi modelleme araçlarının yanında Navisworks, Solibri ya da maliyet odaklı yazılımlar kullanılır. Hangi araç seçilirse seçilsin sınıflandırma düzeni ve modelleme kuralları önceden yazılmalıdır.
 
 **Teknik ofis BIM'e nereden başlamalı?**
-Tek bir pilot kalemle, örneğin betonarme metrajıyla. Modelden alınan miktar elle çıkarılanla karşılaştırılır, farklar kurala bağlanır ve kapsam adım adım genişletilir. Elle metrajın kuralları [metrajda doğruluk](/yazilar/metraj-cikarirken-dogruluk) yazısında.
+Tek bir döşemenin beton hacmiyle. Modelden alınan miktar paftadan çıkarılanla karşılaştırılır, fark kurala bağlanır, sonra kat ve blok eklenir. Elle metrajın kuralları [metrajda doğruluk](/yazilar/metraj-cikarirken-dogruluk) yazısında.
 
-## Kısaca
-
-BIM, teknik ofisin işini ortadan kaldırmaz, **değiştirir**: ölçmekten çok kontrol etmeye ve kurallar koymaya. Doğru kurulduğunda metraj, maliyet ve program tek bir modelde konuşur.
+**[Metraj cetvelini indir (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: model miktarını birinci, elle ölçümü ikinci ölçüm sütununa yazın; farkı dosya hesaplar.

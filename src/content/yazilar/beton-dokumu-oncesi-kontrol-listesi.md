@@ -1,18 +1,21 @@
 ---
-title: "Beton dökümü öncesi kontrol listesi"
-description: "Beton dökümünden önce neler kontrol edilmeli? Kalıp, donatı, paspayı, gömülü elemanlar, beton sınıfı ve sipariş, pompa ve ekip planı, hava durumu, numune ve kür hazırlığı: sahada kullanılabilecek madde madde liste."
-answer: "Beton dökümünden önce kalıbın ölçü, kot ve sağlamlığı; donatının çap, adet, aralık ve bindirmeleri; paspayı; gömülü tesisat ve ankrajlar; temizlik; beton sınıfı, miktar ve sevkiyat planı; pompa, vibratör ve ekip hazırlığı; hava durumu ve kür planı kontrol edilmelidir. Bu kontroller döküm onay formuyla kayda geçirilir; beton döküldükten sonra hata düzeltmek çok pahalıdır."
+title: "Dökümden önce hangi kontrolün kaydı gerekir?"
+seo: "Beton dökümü öncesi kontrol listesi"
+description: "Kalıp, donatı, tesisat geçişleri ve beton sevkiyatını döküm öncesi kontrol edin. Açık maddeleri ve onayları formda izleyin."
+answer: "Dökümden önce kalıbın ölçü, kot ve sağlamlığı; donatının çap, adet, aralık ve bindirmeleri; paspayı; gömülü tesisat ve ankrajlar; temizlik; beton sınıfı, miktarı ve sevkiyatı; pompa, vibratör ve ekip; hava durumu ve kür planı kontrol edilir. Her kontrol bölge, geçerli pafta ve varsa uygunsuzluğun nasıl kapatıldığı ile kaydedilir. Dökümü başlatma kararını projede yetkilendirilen kişi verir; formdaki durum hücresi onay yerine geçmez."
 date: 2026-03-31
-updated: 2026-12-21
+updated: 2026-12-22
 category: Kalite
 tags: [kalite, beton, betonarme, kontrol-listesi, şantiye-yönetimi]
 ---
 
-Betonarmede geri dönüşü en zor an, betonun döküldüğü andır. Kalıp kayarsa, donatı eksikse ya da bir tesisat borusu unutulursa, düzeltmek için ya kırmak ya da sonradan güçlendirmek gerekir. Bu yüzden dökümden önceki bir saatlik kontrol, sonraki haftaların en ucuz sigortasıdır. Bu yazıda sahada kullandığım kontrol sırasını paylaşıyorum.
+Pompa sahaya geldiğinde tesisat geçişlerinden biri hâlâ açıksa döküm kararı kime ait? Formda yalnız işaret kutusu bulunması yetmez. Kontrol edilen bölgeyi, geçerli paftayı ve uygunsuzluğun nasıl kapatıldığını kaydedin.
+
+Beton döküldükten sonra fark edilen bir uygunsuzluğun nasıl giderileceğine yetkili teknik ekip karar verir; aşağıdaki sıra, o karara gerek kalmadan eksikleri görmek içindir.
 
 ## Neden bir liste?
 
-Döküm günü sahada herkes acele eder: pompa gelmiştir, mikserler yoldadır, ekip hazırdır. Bu baskı altında kontrolün hafızaya bırakılması, bir maddenin atlanması demektir. Yazılı liste, kontrolü kişiden bağımsız hale getirir ve döküm onayının dayanağı olur.
+Döküm günü pompa gelmiş, mikserler yola çıkmıştır; bir madde kolayca atlanır. Yazılı liste, kontrolü kimin yaptığından bağımsız olarak aynı sırayla yürütür ve döküm onayına dayanak olur.
 
 ## 1. Kalıp
 
@@ -48,7 +51,7 @@ Döküm günü sahada herkes acele eder: pompa gelmiştir, mikserler yoldadır, 
 ## 5. Temizlik
 
 - Kalıp içinde tel, çivi, ahşap parçası, toz ve su birikintisi kalmadı mı?
-- Önceki dökümle birleşim yüzeyi (soğuk derz) temizlenip hazırlandı mı?
+- Projede gösterilen inşaat derzinde önceki dökümün yüzeyi temizlenip hazırlandı mı? (Planlı inşaat derzi, dökümdeki gecikmeden doğan [soğuk derzle](https://www.concrete.org/Portals/0/Files/PDF/ACI_Concrete_Terminology.pdf) aynı şey değildir.)
 
 ## 6. Beton siparişi ve sevkiyat
 
@@ -74,12 +77,12 @@ Döküm günü sahada herkes acele eder: pompa gelmiştir, mikserler yoldadır, 
 
 - Numune alınacak sayı ve sıklık şartnameye göre planlandı mı?
 - Numune kalıpları ve etiketleri hazır mı?
-- Döküm onay formu ilgili taraflarca imzalandı mı?
+- Döküm kontrol formu ilgili taraflarca imzalandı, döküm izni kaydedildi mi?
 - Döküm saati, bölge, miktar ve irsaliyeler günlük rapora işlenecek mi? Raporun düzeni [günlük şantiye raporu](/yazilar/gunluk-santiye-raporu-nasil-yazilir) yazısında.
 
-## Döküm onay formu
+## Döküm kontrol formu
 
-Kontrollerin sonucu tek bir formda toplanmalıdır. Form; bölge ve elemanı, kontrol edilen maddeleri, varsa eksikleri ve kapanış durumunu, beton sınıfı ve miktarını, onay veren kişilerin imzasını içerir. Kontrol tarafının da imzaladığı bir form, döküm sonrası bir tartışmada en güçlü belgedir. Bu tür belgelerin numaralandırılması ve saklanması için [doküman kontrolü](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) kuralları geçerlidir.
+Kontrollerin sonucu tek bir formda toplanmalıdır. Form; bölge ve elemanı, kontrol edilen maddeleri, varsa eksikleri ve kapanış durumunu, beton sınıfı ve miktarını, onay veren kişilerin imzasını içerir. Kontrol tarafının da imzaladığı form, hangi maddenin ne zaman kapatıldığını sonradan da gösterir. Bu tür belgelerin numaralandırılması ve saklanması için [doküman kontrolü](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) kuralları geçerlidir.
 
 ### Boş ve doldurulmuş form
 
@@ -92,10 +95,11 @@ Kontrollerin sonucu tek bir formda toplanmalıdır. Form; bölge ve elemanı, ko
 | Paspayı takozları | Evet / Hayır | **Hayır**: alt donatıda takoz aralığı 1,4 m, şartname 1,0 m |
 | Gömülü tesisat onayı | Evet / Hayır | Evet |
 | Numune planı | … | 6 küp |
-| **Sonuç** | Bekliyor | **Döküm yapılamaz** |
-| Eksiğin kapanışı | … | Takoz eklendi, 11.40'ta yeniden kontrol edildi, onay verildi |
+| **Durum** | Bekliyor | **Açık madde var** |
+| Eksiğin kapanışı | … | Takoz eklendi, 11.40'ta yeniden kontrol edildi; durum "Yetkili incelemesine hazır" oldu |
+| Yetkili onayı | Ad, saat, imza | Kontrol mühendisi, 11.55, imzalı |
 
-Şablonda tek bir "Hayır" onay hücresini kapatır. Formu projeye uyarlarken her satırın yanına dayandığı şartname maddesini yazın: örneğin paspayı kalınlığı statik projenin genel notlarından, numune sayısı beton şartnamesinden gelir. Maddesi yazılmayan bir kontrol, dökümü durdurmak gerektiğinde tartışılır; maddesi yazılı olan uygulanır.
+Şablondaki durum hücresi, formda açık veya eksik madde kalıp kalmadığını gösterir; döküm için yetkili kişinin onayını ayrıca kaydedin. Formu projeye uyarlarken her satırın yanına dayandığı şartname maddesini yazın: örneğin paspayı kalınlığı statik projenin genel notlarından, numune sayısı beton şartnamesinden gelir. Maddesi yazılmayan bir kontrol, dökümü durdurmak gerektiğinde tartışılır; maddesi yazılı olan uygulanır.
 
 Döküm miktarını siparişten önce bir kez daha sınamak için [kaba yapı aracındaki](/araclar/kaba-yapi-maliyet) m² başına beton oranından yararlanabilirsiniz.
 
@@ -103,14 +107,14 @@ Döküm miktarını siparişten önce bir kez daha sınamak için [kaba yapı ar
 
 1. **Kontrolü pompa geldikten sonra yapmak.** Kontrol, sipariş onayından önce bitmeli; pompa beklerken yapılan kontrol aceleye gelir.
 2. **Paspayını sona bırakmak.** Döşemede paspayı takozları eksikse, donatı kalıba yaslanır ve dayanıklılık düşer.
-3. **Tesisat onayını almamak.** Unutulan bir boru geçişi, döküm sonrası karot ve tamir maliyeti demektir.
-4. **Miktarı tahminle sipariş etmek.** Eksik beton soğuk derz, fazla beton israf demektir. Miktar metrajla kontrol edilmeli; yöntem [metrajda doğruluk](/yazilar/metraj-cikarirken-dogruluk) yazısında.
+3. **Tesisat onayını almamak.** Unutulan bir boru geçişi, döküm sonrasında karot ve onarım gerektirebilir.
+4. **Miktarı tahminle sipariş etmek.** Beton tedarikindeki kesinti, döküm sürekliliğini bozarak soğuk derz riskini artırabilir; fazla sipariş ise atık ve ek bedel yaratır. Miktar metrajla kontrol edilmeli; yöntem [metrajda doğruluk](/yazilar/metraj-cikarirken-dogruluk) yazısında.
 5. **Kür planı yapmamak.** İlk günlerde kurumaya bırakılan beton, tasarım dayanımına ulaşamayabilir ve çatlar.
 
 ## Sık sorulan sorular
 
-**Beton dökümü için onayı kim verir?**
-Genellikle şantiye şefi ya da yetkilendirdiği saha mühendisi kontrolü yapar; kontrol mühendisi ya da yapı denetimi de onaylar. Yetki dağılımı sözleşmede ve proje kalite planında yazılmalıdır. Şantiye şefinin diğer görevleri [şantiye şefi nedir](/yazilar/santiye-sefi-nedir) yazısında.
+**Bu projede dökümü serbest bırakma yetkisi kimde?**
+Cevap kalite planında ve denetim usulünde yazılı olmalıdır. Çoğu projede saha mühendisi kontrolü yapar, kontrol mühendisi ya da yapı denetimi inceler. Excel formundaki durum hücresi bu onayın yerine geçmez. Şantiye şefinin diğer görevleri [şantiye şefi nedir](/yazilar/santiye-sefi-nedir) yazısında.
 
 **Yağmurda beton dökülür mü?**
 Hafif ve kısa süreli yağışta önlem alınarak dökülebilir; şiddetli yağışta su/çimento oranı bozulacağı ve yüzey zarar göreceği için dökümün ertelenmesi daha doğrudur. Döküm sonrası yüzey örtüyle korunmalıdır.
@@ -121,8 +125,5 @@ Elemanın türüne, açıklığa, betonun sınıfına ve hava sıcaklığına ba
 **Numune neden alınır?**
 Sahaya gelen betonun istenen dayanımda olduğunu kanıtlamak için. Numuneler belirli günlerde (genellikle 7 ve 28 gün) kırılarak dayanım ölçülür; sonuçlar hakediş ve kabul aşamasında da istenir.
 
-**[Beton döküm onay formunu indir (.xlsx)](/sablonlar/beton-dokum-onay-formu.xlsx)** · [Tüm şablonlar](/sablonlar)
+**[Beton döküm kontrol formunu indir (.xlsx)](/sablonlar/beton-dokum-onay-formu.xlsx)** · [Tüm şablonlar](/sablonlar)
 
-## Kısaca
-
-Beton dökümü öncesi kontrol kalıp, donatı, paspayı, gömülü elemanlar, temizlik, sipariş, ekipman, hava ve numune başlıklarından oluşur. Liste yazılı, form imzalı olduğunda döküm günü sürpriz değil, rutin olur.

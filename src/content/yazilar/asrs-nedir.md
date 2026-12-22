@@ -1,20 +1,21 @@
 ---
-title: "ASRS nedir? Otomatik depo, en basit haliyle"
-description: "ASRS (otomatik depolama ve geri alma sistemi) nedir, nasıl çalışır, stacker crane, mekik ve miniload ne demek? Hiç bilmeyenler için en temelden, örneklerle anlatım."
-answer: "ASRS (Automated Storage and Retrieval System), ürünü rafa koyma ve raftan alma işini insan ya da forklift yerine makinelerin yaptığı otomatik depodur. Temel parçaları yüksek raf yapısı, koridorda raylı hareket eden stacker crane ya da mekikler, konveyörler ve depo yönetim yazılımıdır. Aynı arsada çok daha fazla palet saklar ve hatasız, sürekli çalışır."
+title: "Bir palet otomatik depoda nasıl yerini bulur?"
+seo: "ASRS nedir? Otomatik depo, en basit haliyle"
+description: "Otomatik depoda bir paletin girişten raf gözüne yolunu izleyin. WMS, WCS, konveyör ve istif makinesinin görevlerini öğrenin."
+answer: "AS/RS (ASRS), otomatik depolama ve geri alma sistemidir: ürünü rafa koyma ve raftan alma işini forklift yerine raylı istif makineleri ya da mekikler yapar. Temel parçaları yüksek raf, istif makinesi, konveyörler ve depo yazılımıdır. Dar koridorla aynı arsaya daha çok palet sığar ve manuel taşıma ihtiyacı azalır; arıza, bakım ve beklemeler ise sistemin kullanılabilirliğini etkiler."
 date: 2026-11-13
-updated: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
-tags: [ASRS, otomatik-depo, stacker-crane, depo, temel-bilgi]
+tags: [AS/RS, otomatik-depo, stacker-crane, depo, temel-bilgi]
 ---
 
-**ASRS**, İngilizce *Automated Storage and Retrieval System* kelimelerinin kısaltmasıdır. Türkçesi **otomatik depolama ve geri alma sistemi**. En basit haliyle: **ürünü rafa koyan ve raftan alan işi insan ya da forklift yerine makinenin yaptığı depo.**
+Girişte paletin kimliği okunur. Depo yazılımı uygun adresi seçer. Konveyör paleti teslim noktasına taşır ve istif makinesi onu raf gözüne yerleştirir. Bu yazı, raylı bir sistemde bu dört adımı izliyor.
 
-Bu yazıyı, konuyu hiç bilmeyen birine anlatır gibi yazdım. Sonunda "ASRS nedir, neden pahalıdır, kime lazımdır?" sorularına rahatça cevap verebileceksiniz.
+Bu düzenin adı **otomatik depolama ve geri alma sistemi (AS/RS)**; İngilizcesi *Automated Storage and Retrieval System*, aramalarda ASRS olarak da geçer.
 
 ## Önce normal bir depo
 
-Klasik bir depoda raflar vardır, aralarında koridorlar vardır. Forklift operatörü paleti alır, koridora girer, çatalı kaldırır ve paleti rafa koyar. Bir ürün lazım olduğunda yine forklift gidip getirir.
+Klasik bir depoda raflar vardır, aralarında koridorlar vardır. Forklift operatörü paleti alır, koridora girer, çatalı kaldırır ve paleti rafa koyar. Ürün istendiğinde paleti yine forklift getirir.
 
 Bu düzende üç sınır vardır:
 
@@ -22,20 +23,18 @@ Bu düzende üç sınır vardır:
 2. **Koridor genişliği:** Forkliftin dönebilmesi için koridorlar geniş olmalıdır; bu da boşa giden alan demektir.
 3. **İnsan:** Gece, hafta sonu, hata, yorgunluk.
 
-## ASRS neyi çözer?
+## AS/RS neyi çözer?
 
-ASRS'de raflar **30–40 metreye** kadar yükselebilir. Koridorlarda forklift yerine raya bağlı, uzun bir makine çalışır. Bu makine yalnızca ileri-geri gider ve yukarı-aşağı kalkar; dönmesi gerekmediği için koridor çok dardır. Bilgisayar hangi paletin nerede olduğunu bilir ve makineye "3. koridor, 47. sütun, 18. kat" der. Makine gider, alır, getirir.
+AS/RS'de raflar **30–40 metreye** kadar yükselebilir. Koridorda forklift yerine raya bağlı bir istif makinesi (stacker crane) çalışır. İleri-geri ve yukarı-aşağı hareket eder; dönmesi gerekmediği için koridor dardır. Bilgisayar hangi paletin nerede olduğunu bilir ve makineye "3. koridor, 47. sütun, 18. kat" der. Makine gider, alır, getirir.
 
-Sonuç: **Aynı arsaya kat kat fazla palet sığar**, depo 7/24 çalışır ve "ürün nerede?" diye aranmaz.
+Aynı arsaya daha fazla palet sığar, manuel taşıma ihtiyacı azalır ve her paletin adresi kayıtlıdır. Arızalar, bakımlar ve beklemeler sistemin kullanılabilirliğini etkiler.
 
-## ASRS'nin parçaları
+## AS/RS'nin parçaları
 
-Bir ASRS'yi bir apartmana benzetebilirsiniz:
-
-- **Raf (çelik yapı):** Apartmanın kendisi. Her göz bir daire, her palet bir kiracı. Bazı ASRS'lerde raf aynı zamanda binanın taşıyıcısıdır; duvar ve çatı doğrudan rafa asılır. Buna **raf taşıyıcılı (rack-supported) depo** denir.
-- **Stacker crane (istif vinci):** Apartmanın asansörü, ama hem yukarı-aşağı hem ileri-geri giden bir asansör. Her koridorda genellikle bir tane bulunur. Raya oturur, üstten de bir kılavuz raya tutunur.
-- **Konveyörler:** Depo ile dış dünya arasındaki koridorlar. Kamyondan gelen palet konveyörle stacker crane'e kadar taşınır.
-- **Yazılım (WMS ve WCS):** Apartmanın yöneticisi. Hangi palet hangi dairede, hangisi önce çıkacak, hepsini o bilir.
+- **Raf (çelik yapı):** Paletlerin durduğu gözlerden oluşur. Bazı sistemlerde raf aynı zamanda binanın taşıyıcısıdır; duvar ve çatı doğrudan rafa asılır. Buna **raf taşıyıcılı (rack-supported) depo** denir.
+- **İstif makinesi (stacker crane, SRM):** Paleti koridor boyunca ve düşeyde aynı anda taşır. Alttaki raya oturur, üstten kılavuz raya tutunur. Yerleşimlerin çoğunda her koridorda bir tane bulunur.
+- **Konveyörler:** Rampadan gelen paleti istif makinesinin teslim noktasına taşır.
+- **Yazılım (WMS ve WCS):** WMS stok ve adres bilgisini tutar. WCS taşıma işlerini ekipmanlar arasında koordine eder. Bu bir örnek görev dağılımıdır; gerçek sınır projedeki entegrasyona bağlıdır. Bir kaydın bu yazılımlar arasındaki yolu için [palet izi örneğine](/yazilar/wms-wcs-plc-palet-izi) bakın.
 
 ## Bir paletin yolculuğu
 
@@ -44,7 +43,7 @@ Bir ASRS'yi bir apartmana benzetebilirsiniz:
 1. **Mal kabul:** Palet forkliftle giriş konveyörüne bırakılır, barkodu okunur.
 2. **Kontur kontrolü:** Ölçü ve ağırlık denetlenir; taşan ya da ağır palet geri çevrilir.
 3. **Giriş istasyonu:** Palet koridor başında makineyi bekler.
-4. **Stacker crane:** Yazılımın verdiği adrese aynı anda yatay ve düşey gider.
+4. **İstif makinesi:** Yazılımın verdiği adrese aynı anda yatay ve düşey gider.
 5. **Raf gözü:** Palet bırakılır, adres stok kaydına işlenir.
 6. **Çıkış istasyonu:** Makine boş dönmez; yakındaki bir çıkış paletini alıp koridor başına getirir. Buna **çift çevrim** denir.
 7. **Sevkiyat:** Palet çıkış konveyöründen rampaya ulaşır.
@@ -53,20 +52,20 @@ Bir ASRS'yi bir apartmana benzetebilirsiniz:
 
 Raf kaç palet saklayacağınızı, çevrim süresi ise saatte kaç palet hareket ettireceğinizi belirler. Örnek: depoya saatte 75 palet giriyor, 75 palet çıkıyor; toplam 150 hareket. Bir makine saatte 25 çift çevrim yapıyorsa 50 palet taşır. Makinenin zamanının %85'ini verimli kullandığını kabul edelim: 150 ÷ (50 × 0,85) = 3,5, yani en az **4 makine**.
 
-Aynı depoda 55.000 palet için 6 koridor gerekiyorsa makine sayısını hareket değil koridor belirler ve 6 olur. Tersi durumda, yani az palet ve çok hareket varsa, hız için koridor eklemek gerekir. Her ek koridorun bütçeye etkisi [6 ve 8 koridor karşılaştırmasında](/yazilar/asrs-depo-maliyetini-ne-belirler#6-ve-8-koridor).
+Aynı depoda 55.000 palet için 6 koridor gerekiyorsa bu yerleşimde altı koridor için altı makine gerekir. Sonra yoğun saatteki talebin karşılanıp karşılanmadığı kontrol edilir: 6 × 50 × 0,85 = 255 hareket, 150 hareketlik talebin üzerindedir. Tersi durumda, yani az palet ve çok hareket varsa, hız için koridor eklemek gerekir. Her ek koridorun bütçeye etkisi [6 ve 8 koridor karşılaştırmasında](/yazilar/asrs-depo-maliyetini-ne-belirler#6-ve-8-koridor).
 
-## ASRS türleri
+## AS/RS türleri
 
 | Tür | Ne taşır? | Kısaca |
 |---|---|---|
-| **Palet ASRS (stacker crane'li)** | Palet | En yaygın tip. Yüksek raf, dar koridor, her koridorda bir makine. |
+| **Palet AS/RS (istif makineli)** | Palet | Yüksek raf, dar koridor; çoğunlukla koridor başına bir makine. |
 | **Miniload** | Kasa, koli, kutu | Küçük parçalar için hafif ve hızlı versiyon. E-ticaret ve yedek parça depolarında sık görülür. |
-| **Mekikli (shuttle) sistem** | Palet veya kasa | Her katta raylar üzerinde koşan küçük arabalar (mekikler) ve bunları kat arasında taşıyan asansörler. Çok yüksek hız gerektiğinde tercih edilir. |
-| **Soğuk hava ASRS** | Palet | Eksi 25 derecede insan çalıştırmak zor olduğu için otomasyon burada çok mantıklıdır. |
+| **Mekikli (shuttle) sistem** | Palet veya kasa | Her katta raylar üzerinde koşan küçük arabalar (mekikler) ve bunları kat arasında taşıyan asansörler. Saatlik hareket sayısı yüksek olduğunda tercih edilir. |
+| **Soğuk hava AS/RS** | Palet | −25 °C gibi sıcaklıklarda personelin koridorda çalışma süresini azaltır. |
 
-## ASRS kime lazım?
+## Hangi depoya uygun?
 
-Şu sorulara "evet" diyorsanız ASRS'yi düşünmeye değer:
+Şu sorulardan birkaçına "evet" diyorsanız AS/RS'yi klasik depo ile karşılaştırın:
 
 - Arsa pahalı ya da genişleme alanı yok mu?
 - Günde çok sayıda palet giriş-çıkışı mı var?
@@ -74,30 +73,30 @@ Aynı depoda 55.000 palet için 6 koridor gerekiyorsa makine sayısını hareket
 - Soğuk hava, ilaç ya da gıda gibi kontrollü ortam gerekiyor mu?
 - Hatalı sevkiyatın maliyeti yüksek mi?
 
-Az sayıda paleti ara sıra hareket ettiren bir depo için ASRS genellikle gereksiz bir yatırımdır; klasik raf ve forklift daha ekonomiktir.
+Az sayıda paleti ara sıra hareket ettiren bir depo için klasik raf ve forklift çoğunlukla daha ekonomiktir.
 
-## Neden pahalı?
+## Bütçeyi ne büyütür?
 
-Çünkü bir ASRS aslında **üç işin birleşimidir**: çelik yapı (raf ve çoğu zaman bina), makine (stacker crane, konveyör) ve yazılım. Üstüne yüksek binanın zemin, temel, yangın ve deprem gereksinimleri gelir. Bu kalemleri tek tek [ASRS depo maliyetini ne belirler?](/yazilar/asrs-depo-maliyetini-ne-belirler) yazısında anlattım. Kendi projenizin kaba bütçesini görmek için [ASRS anahtar teslim hesap motorunu](/araclar/asrs-anahtar-teslim) kullanabilirsiniz.
+Bir AS/RS üç işi birleştirir: çelik yapı (raf ve çoğu zaman bina), makine (istif makinesi, konveyör) ve yazılım. Bunlara yüksek binanın zemin, temel, yangın ve deprem gereksinimleri eklenir. Bu kalemleri tek tek [iki koridorun bütçeye etkisi](/yazilar/asrs-depo-maliyetini-ne-belirler) yazısında anlattım. Kendi projenizin ön bütçesi için [otomatik depo bütçe aracını](/araclar/asrs-anahtar-teslim) kullanabilirsiniz.
 
-## 6 temel terim
+## Altı temel terim
 
 - **Çevrim (cycle):** Makinenin bir paleti alıp yerine koyup geri dönmesi. "Saatte 40 çevrim" kapasiteyi anlatır.
 - **Tek derin / çift derin:** Rafta arka arkaya bir palet mi yoksa iki palet mi saklandığı.
 - **Ön bölge (pre-zone):** Konveyörlerin, kontrol istasyonlarının ve paletlerin içeri girmeden kontrol edildiği alan.
 - **Kontur kontrolü:** Paletin taşıp taşmadığını ölçen ışık kapısı; taşan palet rafa giremez.
-- **Erişilebilirlik (availability):** Sistemin çalışması gereken sürenin yüzde kaçında gerçekten çalıştığı.
+- **Sistem kullanılabilirliği (availability):** Planlanan çalışma süresinin yüzde kaçında sistemin iş yapabilir durumda olduğu. Ölçüm süresi ve hangi duruşların sayılacağı sözleşmede yazılır; rafta tek tek palete ulaşabilme anlamındaki erişimle karıştırılmamalıdır.
 - **WMS / WCS:** Depo yönetim yazılımı / makineleri yöneten kontrol yazılımı.
 
 ## Sık sorulan sorular
 
-**ASRS ile otomatik depo aynı şey mi?**
-Evet, günlük kullanımda aynı anlamdadır. "Otomatik depo", "otomatik raf sistemi", "high-bay depo" da sık kullanılan isimlerdir.
+**AS/RS ile otomatik depo aynı şey mi?**
+Günlük kullanımda çoğu zaman evet. AS/RS, AS-RS ve ASRS aynı kısaltmanın yazımlarıdır. "High-bay" ise yalnızca yüksek raflı depoyu anlatır; otomatik olması gerekmez.
 
 **Stacker crane ile forklift arasındaki fark nedir?**
-Forklift serbestçe dolaşan, insanın kullandığı bir araçtır. Stacker crane ise koridora sabitlenmiş, raya bağlı ve bilgisayarın yönettiği bir makinedir; çok daha yükseğe ve daha hassas çalışır.
+Forklift serbestçe dolaşan, operatörün kullandığı bir araçtır. Stacker crane, yani istif makinesi, koridordaki raya bağlıdır ve kontrol yazılımından gelen görevleri yapar.
 
 **Hangi standartlara göre yapılır?**
-Raf için EN 15512 ve EN 15620, makine için EN 528, performans için FEM 9.851 gibi standartlar kullanılır. Hepsini resmi linkleriyle [ASRS standartları rehberinde](/yazilar/asrs-standartlari-fem-en-rehberi) topladım.
+Raf için EN 15512 ve EN 15620, makine için EN 528, çevrim süresi hesabı için FEM 9.851 gibi belgeler kullanılır. Hepsini kaynak bağlantılarıyla [AS/RS standartları yazısında](/yazilar/asrs-standartlari-fem-en-rehberi) topladım.
 
-Sıradaki adım olarak [depo raf sistemleri çeşitleri](/yazilar/depo-raf-sistemleri-cesitleri) yazısı, ASRS'nin raf dünyasındaki yerini gösteriyor. Sahadaki deneyimim için [ÜÇGE DRS proje dosyasına](/projeler/ucge-drs) bakabilirsiniz.
+Sıradaki adım olarak [depo raf sistemleri çeşitleri](/yazilar/depo-raf-sistemleri-cesitleri) yazısı, AS/RS'yi diğer raf tipleriyle karşılaştırıyor. Sahadaki deneyimim için [ÜÇGE DRS proje dosyasına](/projeler/ucge-drs) bakabilirsiniz.

@@ -1,20 +1,21 @@
 ---
-title: "Turnkey Cost of ASRS Warehouses: A Parametric Model"
+title: "A preliminary cost model for rack-supported automated warehouses"
+description: "An estimated cost for a four-aisle automated warehouse in 17 work items. Review the assumptions of the model and the work left out of scope."
 type: Makale
 venue: "Working paper, AKY Technical Report Series"
 series: "AKY-TR-2026-01"
 version: "0.4"
 date: 2026-12-18
 updated: 2026-12-21
-finding: "In the 3,000 t, 4-aisle example 61% of the cost comes from the steel structure; aisle count and tonnage move the result most."
-scope: "Pre-tender, Class 4 estimate. Excludes land, raft foundation, office building, roof and wall cladding, engineering, profit and VAT."
+finding: "In the 4-aisle example using 3,000 tonnes of steel, 61% of the cost comes from the steel structure. In this scenario the cost was most sensitive to the number of aisles and the steel tonnage."
+scope: "Pre-tender cost estimate. Excludes land, raft foundation, office building, roof and wall cladding, engineering, profit and VAT."
 next: "Version 0.5 will follow once the coefficients have been compared with actual costs from at least three completed projects."
 changelog:
-  - "0.4 · 21 Dec 2026 · The example scenario was rebuilt in version v11 of the calculation tool and the two results compared; price date and exclusions fixed; VAT withholding wording corrected."
+  - "0.4 · 21 Dec 2026 · The example scenario was rebuilt in version v11 of the calculation tool and the two results compared; price date and exclusions fixed; VAT withholding wording corrected. On 22 Dec 2026 the title, abstract and terms were revised; the calculation and results did not change."
   - "0.3 · 18 Dec 2026 · First published text."
 authors: ["Ali K. Yazıcı"]
-abstract: "This paper proposes a parametric turnkey cost model for rack-supported automated storage and retrieval systems (ASRS) at the pre-tender stage. Starting from steel tonnage, number of aisles, footprint geometry and scope options, the model produces a 17-item bill of quantities (BOQ), computes erection labour in man-days across five sub-crews, and escalates lira-based items with the Turkish CPI, the construction producer price index and the CBRT euro rate, reporting results in both euros and lira. For an illustrative scenario with 4 aisles and 3,000 t of steel, the model gives a cost of about €10.3 million excluding profit and VAT, a footprint unit cost of €1,839/m² and €468 per pallet location; 61% of the cost comes from the steel structure. In a sensitivity analysis the number of aisles and the steel tonnage were the most influential inputs. The model's coefficients have not yet been validated against site data; this is a working paper."
-keywords: ["ASRS", "automated warehouse", "rack-supported building", "cost estimating", "parametric model", "bill of quantities", "stacker crane", "price escalation"]
+abstract: "This paper sets out a preliminary cost model for rack-supported automated storage and retrieval systems (AS/RS) before tender. With 3,000 tonnes of steel and four aisles, the model gives about €10.3 million for 17 work items: €1,839 per m² of footprint and €468 per pallet position, with 61% of the amount in the steel structure. Profit, VAT and the work left out of scope are not included. The v11 calculation, which has a wider scope, gives about €11.88 million with the same inputs. Lira-based items are updated with the consumer price index, Türkiye's domestic producer price index (D-PPI) and the CBRT euro rate. In this scenario the cost was most sensitive to the number of aisles and the steel tonnage: it rose 12.8% when the aisles went from 4 to 6 and 10.4% when the tonnage went from 3,000 to 3,500 t, with the other inputs held constant each time. The comparison with actual project costs is not yet complete."
+keywords: ["AS/RS", "automated warehouse", "rack-supported building", "cost estimating", "preliminary cost model", "bill of quantities", "stacker crane", "price updating"]
 tags: [asrs, cost, warehouse]
 lang: en
 wip: true
@@ -23,17 +24,17 @@ draft: false
 
 ## Introduction
 
-Automated storage and retrieval systems (ASRS) provide far more pallet locations on the same plot than a conventional warehouse, and they are spreading quickly in logistics, food, pharmaceuticals and retail. In these structures, which reach 30–45 metres in height, the racking often also acts as the building's structural frame, with roof and wall cladding fixed directly to the rack frames. The industry calls this a *rack-supported* or *rack-clad* building.
+Automated storage and retrieval systems (AS/RS) can provide more pallet positions on the same plot than a conventional warehouse. They are used in logistics, food, pharmaceuticals and retail. In high-bay applications the racking often also acts as the building's structural frame, with roof and wall cladding fixed directly to the rack frames. The industry calls this a *rack-supported* or *rack-clad* building.
 
-At the first stage of an investment decision, the client and the contractor usually have only a capacity target, a rough layout and an estimate of steel tonnage. Collecting supplier quotations takes weeks, yet budget approval needs a defensible figure broken down by item. The aim of this paper is to set out a cost model that fills exactly this gap: few inputs, a transparent breakdown, and coefficients that can each be traced.
+At the first stage of an investment decision, the client and the contractor usually have only a capacity target, a rough layout and an estimate of steel tonnage. Collecting supplier quotations takes weeks, yet budget approval needs a defensible figure broken down by item. This paper sets out a cost model with few inputs, a visible breakdown and coefficients that can each be traced.
 
-The proposed model is the method behind the [ASRS turnkey calculation engine](/en/tools/asrs-turnkey) published on the author's site. This paper documents the rationale, assumptions and limitations of the method. Since then the tool has been broken down from 17 items to more than 100; the difference between the two versions for the same scenario is given in [Comparison with v11](#comparison-with-v11).
+The proposed model is the method used in the first version of the [automated warehouse investment budget tool](/en/tools/asrs-turnkey) published on the author's site. This paper documents the rationale, assumptions and limitations of the method. Since then the tool has been broken down from 17 items to more than 100; the difference between the two versions for the same scenario is given in [Comparison with v11](#comparison-with-v11).
 
 ## Scope and definitions
 
-**Turnkey scope.** Here "turnkey" covers fabrication and erection of the rack steel structure, stacker cranes and conveyors, floor rail and electrical infrastructure, anchoring and grouting, fire detection and suppression, software, engineering, project management, transport and commissioning. Land, ground improvement, the raft foundation and office buildings are excluded.
+**Cost scope.** The result is an investment cost for a defined scope. The model covers fabrication and erection of the rack steel structure, stacker cranes and conveyors, floor rail and electrical infrastructure, anchoring and grouting, fire detection and suppression, software, engineering, project management, transport and commissioning. Land, ground improvement, the raft foundation and office buildings are excluded; in the illustrative scenario, roof and wall cladding and engineering are switched off as well.
 
-**Estimate class.** In terms of input maturity the model corresponds to a *Class 4* (feasibility) estimate under AACE International Recommended Practice 18R-97 [1]. The expected accuracy range for this class is −15% to −30% on the low side and +20% to +50% on the high side. The single figure the model produces should be read as the centre of that range.
+**Estimate class.** This is a pre-tender cost estimate: beyond a capacity target, a rough layout and a steel tonnage there is no project definition. AACE International Recommended Practice 18R-97 was written for the process industries [1], so I have not assigned one of its estimate classes or accuracy ranges to this warehouse model. The model's own error range will be given once it has been compared with completed projects.
 
 **Currency.** Automation equipment and steel are priced in euros on the European market, so the model's base currency is the euro. Local labour and service items are calculated in Turkish lira and converted at the period's exchange rate.
 
@@ -43,9 +44,9 @@ The proposed model is the method behind the [ASRS turnkey calculation engine](/e
 
 The model takes three groups of inputs:
 
-1. **Geometry and capacity:** number of aisles *n*, total steel tonnage *T*, footprint length and width (*L*, *W*), structure height *H*, number of pallet locations, number of rack legs and anchors per leg, floor rail length.
+1. **Geometry and capacity:** number of aisles *n*, total steel tonnage *T*, footprint length and width (*L*, *W*), structure height *H*, number of pallet positions, number of rack legs and anchors per leg, floor rail length.
 2. **Technical options:** warehouse type, footprint shape, steel grade (S235–S460), corrosion protection, bolt grade, seismic bracing frequency, stacker crane type, conveyor type and transfer intensity, software scope, floor and grout type, fire system, shift pattern.
-3. **Economic inputs:** CPI, construction PPI and euro rate (live or scenario), profit margin, VAT and withholding rate.
+3. **Economic inputs:** CPI, D-PPI and euro rate (live or scenario), profit margin, VAT and withholding rate.
 
 When an input is missing, the model flags the item as "MISSING DATA" rather than writing zero, so a missing input cannot silently lower the total.
 
@@ -58,8 +59,8 @@ The total cost is split into 17 items under four groups (Table 1). Each item's u
 | Group | Item | Description | Unit |
 |---|---|---|---|
 | 1. Steel structure | 1.01 | Steel material (fabrication, coating, bolts) | t |
-| | 1.02 | Steel erection labour (crews, cranes, consumables) | man-day |
-| 2. Automation | 2.01 | Stacker crane | no. |
+| | 1.02 | Steel erection labour (crews, cranes, consumables) | person-day |
+| 2. Automation | 2.01 | Stacker crane (SRM) | no. |
 | | 2.02 | Conveyor systems | m |
 | | 2.03 | Floor rail and busbar | m |
 | | 2.04 | Electrical, panels and site cabling | aisle |
@@ -83,15 +84,15 @@ Here *p*<sub>0</sub> = €1,350/t. The grade factor is 1.00 for S235, 1.09 for S
 
 ### Erection labour
 
-Erection labour is calculated in man-days (MD) as steel tonnage times physical erection productivity, with a scale correction factor:
+Erection labour is calculated in person-days (*N*; man-days in earlier versions) as steel tonnage times physical erection productivity, with a scale correction factor:
 
 <div class="eq"><span><i>β</i> = <i>k</i><sub>type</sub> · <i>k</i><sub>shape</sub> · ( 0.7 + 0.3 · <i>n</i> · <i>t</i><sub>0</sub> / <i>T</i> )</span><span class="eqn">(2)</span></div>
 
-<div class="eq"><span><i>MD</i> = <i>T</i> · <i>e</i> · <i>β</i></span><span class="eqn">(3)</span></div>
+<div class="eq"><span><i>N</i> = <i>T</i> · <i>e</i> · <i>β</i></span><span class="eqn">(3)</span></div>
 
-where *e* = 3.15 MD/t and *t*<sub>0</sub> = 900 t per aisle. As tonnage per aisle grows (large projects), *β* falls, so labour per tonne decreases. Total MD are allocated to five sub-crews (Table 2). For each crew the model also computes peak headcount, a turnover multiplier, torque tools and access equipment; seismic bracing frequency multiplies only crew 2, which installs the bracing between modules.
+where *e* = 3.15 person-days/t and *t*<sub>0</sub> = 900 t per aisle. As tonnage per aisle grows (large projects), *β* falls, so labour per tonne decreases. Total person-days are allocated to five sub-crews (Table 2). For each crew the model also computes peak headcount, a turnover multiplier, torque tools and access equipment; seismic bracing frequency multiplies only crew 2, which installs the bracing between modules.
 
-<div class="tbl-cap">Table 2. Erection sub-crews and MD shares</div>
+<div class="tbl-cap">Table 2. Erection sub-crews and person-day shares</div>
 
 | No. | Crew | Share |
 |---|---|---|
@@ -101,15 +102,15 @@ where *e* = 3.15 MD/t and *t*<sub>0</sub> = 900 t per aisle. As tonnage per aisl
 | 4 | Leg survey and preparation | 0.10 |
 | 5 | Leg assembly bench | 0.12 |
 
-Crane operators, survey and forklift support staff, tower or mobile crane hire and hand tools are added on top. Duration is total MD divided by a standard monthly capacity of 1,440 MD, with a minimum of three months. One crane is assumed for every two aisles.
+Crane operators, survey and forklift support staff, tower or mobile crane hire and hand tools are added on top. Duration is total person-days divided by a standard monthly capacity of 1,440, with a minimum of three months. One crane is assumed for every two aisles.
 
 ### Automation items
 
-The stacker crane rate starts from €380,000 for a single-deep pallet machine and is multiplied by the crane type (double-deep ×1.18, high-speed twin mast ×1.32) and the warehouse type factor. The number of machines equals the number of aisles. Cycle times and calculation principles for these machines are set out in FEM 9.851 [5] and FEM 9.831 [6]; this version does not take cycle time as an input and assumes the capacity target is met by the number of aisles. The conveyor rate is a base of €1,650/m multiplied by conveyor type and transfer intensity factors.
+The stacker crane rate starts from €380,000 for a single-deep pallet machine and is multiplied by the crane type (double-deep ×1.18, high-speed twin mast ×1.32) and the warehouse type factor. The model assumes one stacker crane per aisle. Cycle times and calculation principles for these machines are set out in FEM 9.851 [5] and FEM 9.831 [6]; this version does not take cycle time as an input and assumes the capacity target is met by the number of aisles. The conveyor rate is a base of €1,650/m multiplied by conveyor type and transfer intensity factors.
 
-### Index and exchange-rate escalation
+### Index and exchange-rate updating
 
-Lira-based labour and service rates are escalated from the model's base month to the latest published month. Labour items use an equal-weighted mean of CPI and the minimum wage increase; items such as accommodation and consumables use the construction PPI:
+Lira-based labour and service rates are escalated from the model's base month to the latest published month. Labour items use an equal-weighted mean of CPI and the minimum wage increase; items such as accommodation and consumables use Türkiye's domestic producer price index (D-PPI):
 
 <div class="eq"><span><i>ε</i><sub>labour</sub> = 0.5 · ( CPI<sub>t</sub> / CPI<sub>0</sub> ) + 0.5 · ( MW<sub>t</sub> / MW<sub>0</sub> )</span><span class="eqn">(4)</span></div>
 
@@ -127,17 +128,17 @@ The model was run with the illustrative scenario in Table 3. The scenario is hyp
 
 | Input | Value |
 |---|---|
-| Warehouse type / aisles | Pallet ASRS / 4 |
+| Warehouse type / aisles | Pallet AS/RS / 4 |
 | Steel tonnage, grade, coating | 3,000 t, S355, pre-galvanised |
 | Footprint, height | 140 m × 40 m, 32 m |
-| Pallet locations / rack legs | 22,000 / 1,400 (4 anchors per leg) |
+| Pallet positions / rack legs | 22,000 / 1,400 (4 anchors per leg) |
 | Conveyor / floor rail | 350 m pallet conveyor / 560 m |
 | Crane / software / fire | Single-deep / WCS + ERP / ceiling + in-rack |
 | Shifts | Double shift with Sunday and overtime |
 | Price date / rate | 18 Dec 2026 / ₺55.00/€ |
 | Exclusions | Roof and walls, engineering, raft foundation, land, office building, profit, VAT |
 
-Table 4 summarises the results by group. Total cost excluding profit and VAT is €10,298,226 (about ₺566.4 million at ₺55.00/€). Erection requires 10,017 MD over roughly 7 months.
+Table 4 summarises the results by group. Total cost excluding profit and VAT is €10,298,226 (about ₺566.4 million at ₺55.00/€). Erection requires 10,017 person-days over roughly 7 months.
 
 <div class="tbl-cap">Table 4. Illustrative scenario results (excluding profit and VAT)</div>
 
@@ -149,26 +150,26 @@ Table 4 summarises the results by group. Total cost excluding profit and VAT is 
 | 4. Software, management and risk | 1,033,392 | 10.0% |
 | **Total** | **10,298,226** | **100%** |
 | Footprint unit cost | €1,839/m² | |
-| Cost per pallet location | €468/pallet | |
+| Cost per pallet position | €468/pallet | |
 
-The 61% share of the steel structure confirms that cost in rack-supported systems is driven mainly by tonnage. Including cladding and engineering would be expected to lower this share somewhat.
+The 61% share of the steel structure shows that in this scenario the cost depends mainly on tonnage. Including cladding and engineering would be expected to lower this share somewhat.
 
 ## Comparison with v11
 
-The same scenario opens as a ready-made example in the current v11 version of the tool: [open the 3,000 t example](/en/tools/asrs-turnkey/?ornek=makale). Tonnage, aisles, footprint, pallets, legs, rail and conveyor inputs and the ₺55.00/€ rate are identical; the envelope and engineering items are switched off. With these inputs the tool gives €11,878,847, which is €1,580,621 (15.3%) above the figure in this paper.
+The same scenario opens as an example in the current v11 version of the tool: [open the 3,000 t example](/en/tools/asrs-turnkey/?ornek=makale). Tonnage, aisles, footprint, pallets, legs, rail and conveyor inputs and the ₺55.00/€ rate are identical; the envelope and engineering items are switched off. With these inputs the tool gives €11,878,847, which is €1,580,621 (15.3%) above the figure in this paper.
 
 <div class="tbl-cap">Table 5. Two versions, same scenario (excluding profit and VAT)</div>
 
 | Indicator | This paper (17 items) | Tool v11 (109 items) |
 |---|---:|---:|
 | Total cost | €10,298,226 | €11,878,847 |
-| Erection labour | 10,017 MD | 10,017 MD |
+| Erection labour | 10,017 person-days | 10,017 person-days |
 | Erection duration | about 7 months | 10 months |
 | Share of steel material and erection | 61.1% | 43.2% |
 | Financial items | 5% overheads and risk | €1,122,276 (insurance, bonds, financing, FX risk, contingency) |
 | Site preparation and site running costs | inside other items | €1,007,983 as separate items |
 
-The difference does not come from tonnage or productivity; man-days are the same in both. The tool prices overheads and risk, site preparation, site running costs and testing separately, where the paper uses a single percentage. It also derives duration from the number of cranes and the monthly capacity per crane, which gives a longer programme. The steel share falls to 43% for the same reason: steel has not become cheaper, the items next to it have become visible. Lira items in the tool follow current indices, so the result changes over time; the figure here is dated 21 December 2026.
+The difference does not come from tonnage or productivity; person-days are the same in both. The tool prices overheads and risk, site preparation, site running costs and testing separately, where the paper uses a single percentage. It also derives duration from the number of cranes and the monthly capacity per crane, which gives a longer programme. The steel share falls to 43% for the same reason: steel has not become cheaper, the items next to it have become visible. Lira items in the tool follow current indices, so the result changes over time; the figure here is dated 21 December 2026.
 
 ## Sensitivity analysis
 
@@ -190,7 +191,7 @@ Each input was changed one at a time and the change in total cost recorded (Tabl
 | Rate ₺55 → ₺70/€ | 10,020,692 | −2.7% |
 | Steel grade: S235 | 9,915,501 | −3.7% |
 
-Number of aisles and steel tonnage are, as expected, the two most influential inputs. A notable finding is the direction of the exchange-rate effect: the euro total *falls* as the lira weakens, because local labour and service rates are escalated by indices that rise more slowly than the rate. This only holds over a short period in which indices lag the exchange rate; on real projects, index and rate should be scenario-tested together.
+In this scenario the cost was most sensitive to the number of aisles and the steel tonnage. The aisles were changed from 4 to 6 and the tonnage from 3,000 t to 2,500 and 3,500 t, with the other inputs held at their Table 3 values each time. The ranges differ, so the percentages are not a direct ranking of influence. The exchange-rate effect runs the other way: the euro total *falls* as the lira weakens, because local labour and service rates are escalated by indices that rise more slowly than the rate. This only holds over a short period in which indices lag the exchange rate; on real projects, index and rate should be scenario-tested together.
 
 ## Discussion and limitations
 
@@ -207,7 +208,7 @@ Planned work for later versions of this paper:
 1. Calibrate the coefficients against actual costs from at least three completed projects and report the verified-data share.
 2. Add a sub-model that estimates tonnage from pallet size, load class and height.
 3. Derive crane count from hourly throughput using FEM 9.851 cycle-time principles.
-4. Replace the single-point estimate with a confidence interval from Monte Carlo simulation and compare it with the AACE class range.
+4. Replace the single-point estimate with a range from Monte Carlo simulation.
 5. Repeat the sensitivity analysis with the v11 item structure.
 
 ## References

@@ -577,5 +577,156 @@
    "tr": "Kurulumu biten boş raflar",
    "en": "Newly installed empty pallet racking"
   }
+ ],
+ "asrs-testinde-durus-kaydi": [
+  {
+   "f": "rulolu-konveyor-hatlariyla-depo",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Rulolu konveyör hatlarıyla depo",
+   "en": "Warehouse with roller conveyor lines"
+  },
+  {
+   "f": "istif-makinesi-koridoru-ve-raflar",
+   "w": 1600,
+   "h": 1040,
+   "tr": "İstif makinesi koridoru ve raflar",
+   "en": "Stacker crane aisle and racking"
+  }
+ ],
+ "wms-wcs-plc-palet-izi": [
+  {
+   "f": "konveyorde-ilerleyen-kasalar",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Konveyörde ilerleyen kasalar",
+   "en": "Bins moving along a conveyor"
+  },
+  {
+   "f": "kontrol-panosunda-haberlesme-modulleri",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kontrol panosunda haberleşme modülleri",
+   "en": "Communication modules in a control panel"
+  }
+ ],
+ "fat-ve-sat-tekrar-test": [
+  {
+   "f": "elektrik-panosu-ve-kontrol-cihazlari",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Elektrik panosu ve kontrol cihazları",
+   "en": "Electrical panel with controllers"
+  },
+  {
+   "f": "uyari-lambali-konveyor-hatti",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Uyarı lambalı konveyör hattı",
+   "en": "Conveyor line with status lights"
+  }
+ ],
+ "vinc-beklemesi-ve-ekip": [
+  {
+   "f": "mavi-gokyuzunde-kule-vinc",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Mavi gökyüzünde kule vinç",
+   "en": "Tower crane against a blue sky"
+  },
+  {
+   "f": "kancasi-bos-duran-vinc",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kancası boş duran vinç",
+   "en": "Crane with an empty hook"
+  }
+ ],
+ "eksik-parca-ve-raf-modulu": [
+  {
+   "f": "montaji-suren-raf-modulleri",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Bölümler hâlinde kurulmuş raflar",
+   "en": "Racking set up in separate sections"
+  },
+  {
+   "f": "karisik-civata-ve-somunlar",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Karışık cıvata ve somunlar",
+   "en": "Assorted bolts and nuts"
+  }
+ ],
+ "montaj-teklifi-karsilastirma": [
+  {
+   "f": "makasli-platformda-celik-cati-montaji",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Makaslı platformda çelik çatı montajı",
+   "en": "Steel roof erection from a scissor lift"
+  },
+  {
+   "f": "kule-vinc-ve-celik-kolonlar",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kule vinç ve çelik kolonlar",
+   "en": "Tower crane and steel columns"
+  },
+  {
+   "f": "celik-hal-iskeleti-ve-vincler",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Çelik hal iskeleti ve vinçler",
+   "en": "Steel hall frame and cranes"
+  }
+ ],
+ "kalip-metraji-iki-olcum-kurali": [
+  {
+   "f": "kalip-dikmeleri-ve-betonarme-perdeler",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kalıp dikmeleri ve betonarme perdeler",
+   "en": "Formwork props and concrete walls"
+  },
+  {
+   "f": "betonarme-karkasta-bosluklar",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Betonarme karkasta boşluklar",
+   "en": "Openings in a concrete frame"
+  }
+ ],
+ "hakedis-ve-tahsilat-tarihleri": [
+  {
+   "f": "kareli-kagit-uzerinde-hesap-makinesi",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kareli kâğıt üzerinde hesap makinesi",
+   "en": "Calculator on squared paper"
+  },
+  {
+   "f": "grafikler-uzerinde-telefonla-hesap",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Grafikler üzerinde telefonla hesap",
+   "en": "Phone calculator on printed charts"
+  }
+ ],
+ "hakedis-ingilizce-karsiligi": [
+  {
+   "f": "dizustu-bilgisayarda-yazisma",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Dizüstü bilgisayarda yazışma",
+   "en": "Writing on a laptop"
+  },
+  {
+   "f": "defter-yaninda-bilgisayarda-yazan-eller",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Defter yanında bilgisayarda yazan eller",
+   "en": "Hands typing beside a notebook"
+  }
  ]
 }

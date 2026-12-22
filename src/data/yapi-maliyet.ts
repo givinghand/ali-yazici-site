@@ -2,9 +2,9 @@
 // Kaynak: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tebliği, Resmî Gazete 03.02.2026 sayı 33157 (1 Ocak 2026'dan geçerli).
 // Yeni yıl tebliği yayımlanınca: eski yılın tl değerleri ONCEKI'ye taşınır, YIL, RG ve tl güncellenir.
 export const YIL = 2026;
-export const RG = { tarih: '03.02.2026', sayi: '33157', url: 'https://www.resmigazete.gov.tr/eskiler/2026/02/20260203-5.htm', gecerli: '01.01.2026' };
+export const RG = { tarih: '03.02.2026', uzun: '3 Şubat 2026', en: '3 February 2026', sayi: '33157', url: 'https://www.resmigazete.gov.tr/eskiler/2026/02/20260203-4.htm', gecerli: '01.01.2026' };
 // Bir önceki yılın bedelleri (Resmî Gazete 31.01.2025, sayı 32799; 1 Ocak 2025'ten geçerli)
-export const ONCEKI = { yil: 2025, rg: { tarih: '31.01.2025', sayi: '32799' }, tl: { 'I.A': 2100, 'I.B': 3050, 'I.C': 3300, 'I.D': 3900, 'II.A': 6600, 'II.B': 10200, 'II.C': 12400, 'III.A': 17100, 'III.B': 18200, 'III.C': 19150, 'IV.A': 21500, 'IV.B': 27500, 'IV.C': 32600, 'V.A': 34400, 'V.B': 35600, 'V.C': 39500, 'V.D': 43400, 'V.E': 86250 } as Record<string, number> };
+export const ONCEKI = { yil: 2025, rg: { tarih: '31.01.2025', uzun: '31 Ocak 2025', en: '31 January 2025', sayi: '32799', url: 'https://www.turmob.org.tr/arsiv/mbs/resmigazete/32799-rg.pdf' }, tl: { 'I.A': 2100, 'I.B': 3050, 'I.C': 3300, 'I.D': 3900, 'II.A': 6600, 'II.B': 10200, 'II.C': 12400, 'III.A': 17100, 'III.B': 18200, 'III.C': 19150, 'IV.A': 21500, 'IV.B': 27500, 'IV.C': 32600, 'V.A': 34400, 'V.B': 35600, 'V.C': 39500, 'V.D': 43400, 'V.E': 86250 } as Record<string, number> };
 export type Grup = { id: string; tl: number; tr: string; en: string };
 export const GRUPLAR: Grup[] = [
   { id: 'I.A', tl: 2600, tr: 'Basit tarımsal yapılar, pergola, 3 m’ye kadar bahçe duvarı, plastik örtülü sera', en: 'Basic farm structures, pergolas, garden walls up to 3 m, plastic-covered greenhouses' },
@@ -30,6 +30,6 @@ export const GRUPLAR: Grup[] = [
 // Sınıf seçiminde en çok karıştırılan sınırlar
 export const SINIRLAR: { tr: [string, string]; en: [string, string]; g: string[] }[] = [
   { g: ['III.A', 'III.B', 'III.C'], tr: ['Apartman', 'Üç kata kadar (üç kat dahil) III.A. Üç katın üzeri ve yüksekliği 21,50 m’ye kadar (dahil) III.B. 21,50 m’den yüksek, 30,50 m’ye kadar III.C.'], en: ['Apartment block', 'Up to and including three storeys: III.A. Above three storeys and up to 21.50 m: III.B. Over 21.50 m and up to 30.50 m: III.C.'] },
-  { g: ['IV.C', 'V.B', 'V.C'], tr: ['Hastane', '200’den az yatak IV.C, 200–399 yatak V.B, 400 ve üzeri yatak V.C. 400 yatak V.C’dedir.'], en: ['Hospital', 'Fewer than 200 beds: IV.C. 200 to 399 beds: V.B. 400 beds or more: V.C.'] },
+  { g: ['IV.C', 'V.B', 'V.C'], tr: ['Hastane', '200’den az yatak IV.C, 200–399 yatak V.B, 400 ve üzeri yatak V.C. Örneğin 399 yataklı hastane V.B, 400 yataklı hastane V.C grubuna girer.'], en: ['Hospital', 'Fewer than 200 beds: IV.C. 200 to 399 beds: V.B. 400 beds or more: V.C. A hospital with 399 beds is in V.B; one with 400 beds is in V.C.'] },
   { g: ['II.A', 'III.A'], tr: ['Depo', 'Genel amaçlı depo II.A. Soğuk hava ve kimyasal madde deposu gibi özelliği olan depo III.A. Raf, makine ve otomasyon bedeli bu tabloda yoktur.'], en: ['Warehouse', 'General-purpose warehouse: II.A. Special-purpose warehouse such as cold storage or chemicals: III.A. Racking, machines and automation are not covered by this table.'] },
 ];

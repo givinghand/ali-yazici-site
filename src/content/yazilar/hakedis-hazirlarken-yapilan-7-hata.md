@@ -1,14 +1,17 @@
 ---
-title: "Hakediş hazırlarken yapılan 7 hata"
-description: "Metrajdan ataşmana, kesintilerden fiyat farkına: teknik ofiste hakediş sürecini yavaşlatan ve para kaybettiren yedi yaygın hata ve önlemleri."
-answer: "Hakedişte sorunların çoğu hesap hatasından değil süreç hatasından doğar. En sık yedi hata: metrajı sahada doğrulamamak, ataşmanı geciktirmek, kümülatif yerine aylık düşünmek, kesintileri ezbere yapmak, ek işi sonraya bırakmak, fiyat farkını unutmak ve ERP kaydını geciktirmek."
+title: "Hakediş dosyasını göndermeden önce yedi kontrol"
+seo: "Hakediş hazırlarken yapılan 7 hata"
+description: "Metrajdan ERP kaydına yedi hakediş hatasını inceleyin. Dosyayı onaya göndermeden önce ataşman ve kesintileri kontrol edin."
+answer: "Dosyayı onaya göndermeden önce yedi noktaya bakın: miktarların sahadaki ölçülerle uyumu, imzalı ataşmanlar, birikimli hesap, sözleşmeye özgü kesintiler, ek işlerin yazılı onayı, fiyat farkının ayı ve maliyet kaydı. Bir kalemi kontrol ederken önce ölçüye, sonra imzalı ataşmana ve sözleşme satırına bakılır."
 date: 2026-04-10
-updated: 2026-12-21
+updated: 2026-12-22
 category: Planlama
 tags: [hakediş, teknik-ofis, taşeron, metraj]
 ---
 
-Teknik ofiste en çok zaman alan iş çoğu zaman hakediştir. 84 taşeronun hakedişini aynı anda yürüttüğüm dönemde gördüğüm şu oldu: sorunların büyük kısmı hesap hatasından değil, **süreç hatasından** doğuyor. Aşağıdaki yedi madde, en sık karşılaştıklarım.
+84 taşeronun hakedişini takip ederken şunu gördüm. Hesabın tutması tek başına yetmiyor. Bir kalemi kontrol ederken önce ölçüye, sonra imzalı ataşmana ve sözleşme satırına bakmak gerekiyor.
+
+Aşağıdaki yedi hata bu sıranın bir adımı atlandığında ortaya çıkıyor.
 
 ## 1. Sahada doğrulamamak
 
@@ -16,7 +19,7 @@ Projeden çıkan metraj ile sahada yapılan iş her zaman aynı değildir. Reviz
 
 ## 2. Ataşmanı geciktirmek
 
-Ay sonunda geriye dönük ölçü almak hem zor hem tartışmalıdır. Ataşmanlar imalatla birlikte, kontrol mühendisiyle beraber hazırlanırsa hakediş dönemi günler yerine saatler sürer.
+Üstü kapanan imalat ay sonunda ölçülemez. Ataşmanı imalat sürerken, kontrol mühendisiyle birlikte hazırlayın.
 
 ## 3. Aylık düşünmek
 
@@ -24,11 +27,11 @@ Hakediş **kümülatif** ilerler: bu ayın tutarı, toplam yapılan işten önce
 
 ## 4. Ezbere kesinti
 
-Teminat, avans mahsubu, vergi ve SGK kesintileri, malzeme ve hizmet bedelleri sözleşmeye göre değişir. Bir taşeronun şablonunu diğerine kopyalamak, en sık rastlanan hata kaynağıdır. Her sözleşme için kesinti tablosu bir kez hazırlanıp onaylanmalı.
+Teminat, avans mahsubu, vergi ve SGK kesintileri, malzeme ve hizmet bedelleri sözleşmeye göre değişir. Bir taşeronun kesinti tablosunu diğerine kopyalamayın. Her sözleşme için kesinti tablosu bir kez hazırlanıp onaylanmalı.
 
 ## 5. Ek işi ertelemek
 
-Ek iş ve yeni birim fiyatlar yazılı onay olmadan yapılırsa, hakedişte tartışma kaçınılmazdır. İş başlamadan tutanak, fiyat analizi ve onay alınmalı; aksi halde iş yapılmış ama ödenememiş olur.
+Yazılı onayı olmayan ek iş, yapılmış olsa da hakedişe giremeyebilir. İş başlamadan tutanağı, fiyat analizini ve onayı dosyaya koyun.
 
 ## 6. Fiyat farkını unutmak
 
@@ -36,7 +39,7 @@ Kamu işlerinde fiyat farkı hakedişin doğal parçasıdır ve endeks ayı **i�
 
 ## 7. ERP'yi geciktirmek
 
-Hakediş onaylandıktan sonra ERP'ye işlenen tutarlar, maliyet raporlarını bir ay geriden getirir. Hakediş, satın alma ve maliyet kodlaması aynı akışta işlendiğinde bütçe–gerçekleşen karşılaştırması gerçek zamanlıya yaklaşır ve yönetim raporları güvenilir hale gelir.
+Onayı bekleyen tutarlar ayrı izlenmezse maliyet raporu, yapılmış işin bir bölümünü göstermez. Onay bekleyen hakedişi tahakkuk olarak ayrı satırda tutun; hakediş, satın alma ve maliyet kodları aynı kırılımı kullansın.
 
 ## Hata, belge, düzeltme
 
@@ -50,25 +53,26 @@ Tutarlar, birim fiyatı 1.000 TL olan bir duvar işi ve brüt 1.790.000 TL'lik b
 | 4. Ezbere kesinti | Teminat %5 yerine %10: 89.500 TL fazla kesinti | Sözleşmenin kesinti maddesi | İcmalde oran hücresi %5 |
 | 5. Ek işi ertelemek | 120 m drenaj × 850 = 102.000 TL beklemede | Yazılı talimat ve onaylı fiyat | Ek iş tablosunda durum: Onaylandı |
 | 6. Fiyat farkını unutmak | 10 milyon TL'lik dönemde 3.102.698,82 TL istenmez | Endeks tablosu ve iş programı | İcmale ayrı fiyat farkı satırı |
-| 7. ERP'yi geciktirmek | 1.790.000 TL maliyet raporunda bir ay eksik görünür | Onaylı hakediş kapağı | Onay günü tahakkuk kaydı |
+| 7. ERP'yi geciktirmek | Onay bekleyen 1.790.000 TL o ayın maliyet raporunda görünmez | Onaylı hakediş kapağı | Onay günü tahakkuk kaydı |
 
 Düzeltme satırlarının dördü doğrudan **[hakediş icmali şablonunda](/sablonlar/hakedis-icmal-sablonu.xlsx)** karşılık bulur: kümülatif miktar, önceki hakediş, kesinti oranı ve kontrol sütunu.
 
 ## Kontrol listesi
 
+- Miktarlar sahadaki ölçülerle karşılaştırıldı mı?
 - Ataşmanlar imzalı ve imalatla eş zamanlı mı?
-- Kümülatif miktarlar sözleşme miktarını aşıyor mu?
+- Sözleşme miktarını aşan kalemler varsa onay dayanakları dosyada mı?
 - Kesinti tablosu bu sözleşmeye mi ait?
 - Ek işlerin yazılı onayı var mı?
 - Fiyat farkı ayı iş programıyla uyumlu mu?
 - ERP kaydı ve maliyet kodu girildi mi?
 
-Bu altı soruya her ay "evet" diyebilmek, hakediş dönemini kriz olmaktan çıkarır. Planlama ve hakediş tarafındaki deneyimimi [proje dosyasında](/projeler/dag-holding) daha ayrıntılı anlattım.
+Bu yedi kontrole verilen cevaplar, eksik belgeleri dosya onaya gitmeden görmenizi sağlar. Sözleşmenizde karşılığı olmayan bir madde varsa (örneğin fiyat farkı yoksa) "uygulanmaz" yazıp gerekçesini not edin. Planlama ve hakediş tarafındaki deneyimimi [proje dosyasında](/projeler/dag-holding) daha ayrıntılı anlattım.
 
 ## Sık sorulan sorular
 
 **Hakediş neden kümülatif hazırlanır?**
-Her dönemde işin başından o güne kadarki toplam hesaplanıp önceki ödemeler düşüldüğü için, bir ayda yapılan hata sonraki ayda kendiliğinden düzelir. Aylık düşünmek bu güvenceyi ortadan kaldırır. Temel mantık [hakediş nedir](/yazilar/hakedis-nedir) yazısında.
+Her dönemde işin başından o güne kadarki toplam hesaplanıp önceki dönemlerin toplam tutarı düşülür. Bir ayda yapılan ölçü hatası, birikimli miktar düzeltildiğinde sonraki dönemde kapanır. Temel mantık [hakediş nedir](/yazilar/hakedis-nedir) yazısında.
 
 **Ataşman kim tarafından imzalanır?**
 Ölçüyü yapan yüklenici ya da taşeron temsilcisi ile işveren veya kontrol tarafının temsilcisi birlikte imzalar. İmzasız ölçü, hakedişte tartışma konusudur.

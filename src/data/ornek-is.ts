@@ -1,25 +1,25 @@
-// Proje sayfalarındaki "Örnek iş": yöntemi gösteren, rakamları temsili kısa çözümler (anahtar = firma slug'ı).
+// Proje sayfalarındaki "Örnek iş": yöntemi gösteren, rakamları temsilî kısa çözümler (anahtar = firma slug'ı).
 // Projenin gerçek ölçü, fiyat ya da kayıtları buraya yazılmaz. TR/EN dışındaki diller İngilizce sayfaya bağlantı verir.
 type O = { h: string; p: string; th: string[]; tr: string[][]; s: string; l: [string, string][] };
 export const ORNEK: Record<string, { tr: O; en: O }> = {
   'ucge-drs': {
     tr: { h: 'Raf modülünde dikeylik sapması', p: 'İlk modülün üst kotunda 14 mm sapma ölçülüyor; örnek kabul sınırı 10 mm. İki yol var: devam edip sonda düzeltmek ya da durup her modülde ölçmek.',
-      th: ['Seçenek', 'Ek iş', 'Sonuçta sapma'], tr: [['Devam et, sonda düzelt', '6 modülün sökülüp takılması: 90 adam-gün', 'Öngörülemez'], ['Bir gün dur, her modülde ölç', '24 + 40 × 0,5 = 44 adam-gün', '6 mm']],
-      s: 'Karar: montaj bir gün durur, taban plakaları ayarlanır ve ölçüm her modülün onay şartı olur. İkinci seçenek hem 46 adam-gün daha azdır hem de makine rayı döşenmeden önce güven verir. ASRS aracındaki referans senaryo genel bir hesap örneğidir; proje kaydı olarak okunmamalıdır.',
-      l: [['ASRS standartları: tolerans ve kabul kaydı', '/yazilar/asrs-standartlari-fem-en-rehberi'], ['ASRS yatırımının geri dönüşü', '/yazilar/asrs-yatirimi-geri-donus-suresi']] },
+      th: ['Seçenek', 'Ek iş', 'Sonuçta sapma'], tr: [['Devam et, sonda düzelt', '6 modülün sökülüp takılması: 90 kişi-gün', 'Öngörülemez'], ['Bir gün dur, her modülde ölç', '24 + 40 × 0,5 = 44 kişi-gün', '6 mm']],
+      s: 'Karar: montaj bir gün durur, taban plakaları ayarlanır ve ölçüm her modülün onay şartı olur. İkinci seçenek hem 46 kişi-gün daha azdır hem de makine rayı döşenmeden önce güven verir. AS/RS aracındaki referans senaryo genel bir hesap örneğidir; proje kaydı olarak okunmamalıdır.',
+      l: [['Sekiz eksik parça hangi modülü durdurur?', '/yazilar/eksik-parca-ve-raf-modulu'], ['AS/RS standartları: tolerans ve kabul kaydı', '/yazilar/asrs-standartlari-fem-en-rehberi'], ['AS/RS yatırımının geri dönüşü', '/yazilar/asrs-yatirimi-geri-donus-suresi']] },
     en: { h: 'Verticality of a rack module', p: 'A deviation of 14 mm is measured at the top of the first module; the example tolerance is 10 mm. There are two ways: carry on and correct at the end, or stop and measure every module.',
-      th: ['Option', 'Extra work', 'Final deviation'], tr: [['Carry on, correct at the end', 'Dismantling and re-erecting 6 modules: 90 man-days', 'Unpredictable'], ['Stop for a day, measure every module', '24 + 40 × 0.5 = 44 man-days', '6 mm']],
-      s: 'Decision: erection stops for a day, the base plates are adjusted and the measurement becomes a condition for approving each module. The second option takes 46 man-days less and gives certainty before the crane rail is laid. The reference scenario in the ASRS tool is a general example and should not be read as a project record.',
-      l: [['ASRS standards: tolerance and acceptance record', '/yazilar/asrs-standartlari-fem-en-rehberi'], ['ASRS payback period', '/yazilar/asrs-yatirimi-geri-donus-suresi']] } },
+      th: ['Option', 'Extra work', 'Final deviation'], tr: [['Carry on, correct at the end', 'Dismantling and re-erecting 6 modules: 90 person-days', 'Unpredictable'], ['Stop for a day, measure every module', '24 + 40 × 0.5 = 44 person-days', '6 mm']],
+      s: 'Decision: erection stops for a day, the base plates are adjusted and the measurement becomes a condition for approving each module. The second option takes 46 person-days less and gives certainty before the crane rail is laid. The reference scenario in the AS/RS tool is a general example and should not be read as a project record.',
+      l: [['Which modules do eight missing parts stop?', '/yazilar/eksik-parca-ve-raf-modulu'], ['AS/RS standards: tolerance and acceptance record', '/yazilar/asrs-standartlari-fem-en-rehberi'], ['AS/RS payback period', '/yazilar/asrs-yatirimi-geri-donus-suresi']] } },
   'metag-holding': {
     tr: { h: 'Üç teklifi aynı zemine getirmek', p: 'Aynı ekipman için üç teklif var; para birimi, teslim şekli ve kapsam farklı. Hepsi avroya, şantiye teslimine (DAP) ve süpervizör dahil kapsama çevriliyor. Örnek kur 1 € = 1,10 $.',
       th: ['Teklif', 'Gelen fiyat', 'Eklenen', 'Eşitlenmiş fiyat'], tr: [['A: FOB, süpervizör dahil', '4.100.000 $', 'Navlun ve sigorta 210.000 €', '3.937.273 €'], ['B: DAP, süpervizör dahil', '4.050.000 €', '–', '4.050.000 €'], ['C: EXW, süpervizör hariç', '3.700.000 €', 'Taşıma 290.000 €, süpervizör 120.000 €', '4.110.000 €']],
       s: 'En ucuz görünen C, eşitlemeden sonra en pahalı teklif olur; sıralama A, B, C diye değişir. Tabloya kurun tarihi ve her ekin kaynağı yazılmadan karar verilmez.',
-      l: [['Birim fiyat analizi nasıl yapılır?', '/yazilar/birim-fiyat-analizi-nasil-yapilir'], ['Taşeron sözleşmesinde 8 kontrol', '/yazilar/taseron-sozlesmesinde-teknik-ofis-kontrolu']] },
+      l: [['İki montaj teklifini eş kapsama getirmek', '/yazilar/montaj-teklifi-karsilastirma'], ['Birim fiyat analizi nasıl yapılır?', '/yazilar/birim-fiyat-analizi-nasil-yapilir'], ['Taşeron sözleşmesinde 8 kontrol', '/yazilar/taseron-sozlesmesinde-teknik-ofis-kontrolu']] },
     en: { h: 'Bringing three bids to one basis', p: 'Three bids for the same equipment differ in currency, delivery term and scope. All are converted to euros, delivery to site (DAP) and a scope that includes the supervisor. Example rate €1 = $1.10.',
       th: ['Bid', 'Price received', 'Added', 'Levelled price'], tr: [['A: FOB, supervisor included', '$4,100,000', 'Freight and insurance €210,000', '€3,937,273'], ['B: DAP, supervisor included', '€4,050,000', '–', '€4,050,000'], ['C: EXW, supervisor excluded', '€3,700,000', 'Transport €290,000, supervisor €120,000', '€4,110,000']],
       s: 'C looks cheapest and becomes the most expensive after levelling; the order changes to A, B, C. No decision is made until the table shows the date of the rate and the source of every addition.',
-      l: [['Unit rate analysis', '/yazilar/birim-fiyat-analizi-nasil-yapilir'], ['8 checks in a subcontract', '/yazilar/taseron-sozlesmesinde-teknik-ofis-kontrolu']] } },
+      l: [['Bringing two erection quotes to equal scope', '/yazilar/montaj-teklifi-karsilastirma'], ['Unit rate analysis', '/yazilar/birim-fiyat-analizi-nasil-yapilir'], ['8 checks in a subcontract', '/yazilar/taseron-sozlesmesinde-teknik-ofis-kontrolu']] } },
   'folkart': {
     tr: { h: 'Bir odada revizyon farkı', p: 'Örnek oda 4,20 × 3,60 m ve 2,80 m yüksek. Revizyonda oda 30 cm daralıyor ve 1,80 × 1,50 m pencere ekleniyor. Kapı 0,90 × 2,10 m.',
       th: ['Kalem', 'Önce', 'Sonra', 'Fark', '24 dairede'], tr: [['Duvar sıvası (m²)', '41,79', '37,41', '−4,38', '−105,12'], ['Zemin kaplaması (m²)', '15,12', '13,86', '−1,26', '−30,24'], ['Süpürgelik (m)', '14,70', '14,10', '−0,60', '−14,40']],

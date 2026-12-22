@@ -1,18 +1,21 @@
 ---
-title: "Hakediş nedir, nasıl hesaplanır?"
-description: "Hakediş nedir, kim hazırlar, nasıl hesaplanır? Kümülatif mantık, ataşman, yeşil defter, kesintiler ve fiyat farkı: inşaatta hakedişi hiç bilmeyenler için en temelden, sayısal örnekle anlatım."
-answer: "Hakediş, inşaatta yapılan işin ölçülüp sözleşme fiyatlarıyla parasının istendiği dönemsel ödeme belgesidir. Kümülatif hazırlanır: o güne kadarki toplam işten önceki ödemeler düşülür, ardından teminat, vergi ve avans gibi kesintilerle net ödeme bulunur. Teknik ofis hazırlar, kontrol mühendisi ya da işveren onaylar."
+title: "Birikimli tutardan bu ayın hakedişine"
+seo: "Hakediş nedir, nasıl hesaplanır?"
+description: "Birikimli ölçülerden aylık brüt imalat tutarını bulun. Kesintiler ve vergilerle net hakediş hesabını örnek tabloda izleyin."
+answer: "Hakediş, belirli bir tarihe kadar yapılan işin miktarını ve karşılığını gösteren hesaptır. Birikimli hazırlanır: işin başından bugüne kadarki tutardan önceki dönemlerin toplam tutarı düşülür, kalan bu dönemin brüt tutarıdır. Teminat, avans ve vergi gibi kesintilerle ödenecek net tutara geçilir. Teknik ofis hazırlar, kontrol mühendisi inceler, işveren onaylar."
 date: 2026-01-23
-updated: 2026-12-21
+updated: 2026-12-22
 category: Planlama
 tags: [hakediş, teknik-ofis, metraj, temel-bilgi, taşeron]
 ---
 
-İnşaatta en çok duyduğunuz kelimelerden biri **hakediş**tir. Kelimenin anlamı aslında her şeyi anlatır: **yapılan işin karşılığında hak edilen para.** Bu yazıda hakedişi, hiç bilmeyen birine anlatır gibi, adım adım ve sayısal bir örnekle anlatıyorum.
+Geçen ay sonuna kadar 80 m³, bu ay sonuna kadar 110 m³ beton ölçüldüyse aradaki fark 30 m³’tür. Birim fiyat değişmemişse bu miktarı fiyatla çarparak dönemin brüt imalat tutarını bulursunuz.
+
+**Hakediş**, belirli bir tarihe kadar yapılan işin miktarını ve karşılığını gösteren hesaptır. Üç aşaması vardır: dosya hazırlanır, onaylanan bedel belli olur, ödeme bankaya geçer. Hesabı önce bu beton kaleminin mantığıyla, sonra bir duvar işinin üç aylık tablosuyla izleyelim.
 
 ## Hakediş neden var?
 
-Bir bina yapmak aylar, bazen yıllar sürer. Yüklenici (müteahhit) bütün işi bitirip parasını en sonda alsaydı, bu kadar uzun süre işçi, malzeme ve makine parasını cebinden ödemesi gerekirdi. Bu yüzden iş **parça parça ölçülür ve parça parça ödenir.** Genellikle her ay, o güne kadar yapılan iş ölçülür ve karşılığı ödenir. Bu ödeme belgesine hakediş denir.
+Bir bina yapmak aylar, bazen yıllar sürer. Yüklenici (müteahhit) bedeli en sonda alsaydı işçi, malzeme ve makine giderini bu süre boyunca kendisi finanse ederdi. Bu yüzden iş **parça parça ölçülür ve parça parça ödenir.** Genellikle her ay, o güne kadar yapılan iş ölçülür ve karşılığı ödenir. Bu ödeme belgesine hakediş denir.
 
 ## Kim hazırlar, kim onaylar?
 
@@ -22,11 +25,13 @@ Bir bina yapmak aylar, bazen yıllar sürer. Yüklenici (müteahhit) bütün iş
 
 Aynı mantık ana yüklenici ile taşeron arasında da işler. Büyük bir şantiyede teknik ofis hem işverene hakediş verir hem de onlarca taşeronun hakedişini kontrol eder.
 
-## Altın kural: kümülatif
+Yabancı ortaklı işlerde başvuru, onay ve ödeme ayrı sözcüklerle anlatılır: [hakedişin İngilizcesi](/yazilar/hakedis-ingilizce-karsiligi).
 
-Hakediş **toplam** üzerinden ilerler. Her ay, "bu ay ne yaptık?" diye değil, "**başlangıçtan bugüne toplam ne yaptık?**" diye ölçülür. Sonra önceki ödemeler düşülür, kalan bu ayın hakedişidir.
+## Birikimli hesap
 
-Neden? Çünkü aylık hesaplayıp toplamak, küçük hataları biriktirir. Toplamdan gitmek, her ay kendi kendini düzelten bir sistem kurar.
+Her dönem, işin başından o güne kadar yapılan toplam miktar ölçülür ve birim fiyatla çarpılır. Bu birikimli (kümülatif) tutardan önceki dönemlerin toplam tutarı düşülür; kalan, bu dönemin hakedişidir.
+
+Böylece önceki aylarda hesaplanan imalatı ikinci kez eklemeyiz ve eski bir ölçü hatası, toplam düzeltildiğinde kapanır.
 
 ## Basit bir örnek
 
@@ -42,7 +47,7 @@ Aynı pozun ilk iki dönemini hücre hücre okuyalım. Mavi hücre başlangıçt
 
 <figure class="hk"><table><thead><tr><th>Poz Y.01</th><th>Kümülatif</th><th>Önceki</th><th>Bu dönem</th></tr></thead><tbody><tr><th scope="row">1. dönem</th><td class="k">800 m²<br>800.000 TL</td><td class="p">0 m²<br>0 TL</td><td class="b">800 m²<br>800.000 TL</td></tr><tr><th scope="row">2. dönem</th><td class="k">2.000 m²<br>2.000.000 TL</td><td class="p">800 m²<br>800.000 TL</td><td class="b">1.200 m²<br>1.200.000 TL</td></tr></tbody></table><figcaption>1. dönemin mavi hücresi, 2. dönemde turuncu hücreye taşınır. Yeşil hücre hiçbir zaman elle yazılmaz.</figcaption></figure>
 
-Mart hakedişinde, Şubat'ta yanlış ölçülmüş 50 m² fark çıktıysa, toplam metraj düzeltilir ve fark kendiliğinden bu ayın tutarına yansır. Kümülatif mantığın gücü budur.
+Mart hakedişinde, Şubat'ta yanlış ölçülmüş 50 m² fark çıktıysa, toplam metraj düzeltilir ve fark bu ayın tutarına yansır.
 
 Bu tutar **brüt** tutardır. Yükleniciye ödenecek **net** tutara ulaşmak için kesintiler yapılır.
 
@@ -56,11 +61,11 @@ Sözleşmeye ve işin türüne göre değişmekle birlikte sık görülen kesint
 - **Malzeme ve hizmet bedelleri:** İşverenin yükleniciye verdiği malzeme, su, elektrik, yemek gibi giderler.
 - **Cezalar:** Gecikme gibi sözleşmede tanımlı cezalar.
 
-Kesinti oranları her sözleşmede farklıdır; bir taşeronun şablonunu diğerine kopyalamak en sık yapılan hatadır. Bu ve benzeri hataları [hakediş hazırlarken yapılan 7 hata](/yazilar/hakedis-hazirlarken-yapilan-7-hata) yazısında anlattım.
+Kesinti oranları her sözleşmede farklıdır. Göndermeden önce bakılacak noktaları [hakediş hazırlarken yapılan 7 hata](/yazilar/hakedis-hazirlarken-yapilan-7-hata) yazısında anlattım.
 
 ### Hazır şablon
 
-Kümülatif mantığı, önceki hakedişi, kesintileri ve KDV'yi tek sayfada gösteren bir hakediş icmali şablonu hazırladım. Turuncu hücrelere kendi pozlarınızı, birim fiyatlarınızı ve oranlarınızı girin; bu ayın brüt ve net tutarı kendiliğinden hesaplanır:
+Kümülatif mantığı, önceki hakedişi, kesintileri ve KDV'yi tek sayfada gösteren bir hakediş icmali şablonu hazırladım. Turuncu hücrelere kendi pozlarınızı, birim fiyatlarınızı ve sözleşmenizdeki oranları girin. Dosya, girdiğiniz kesinti ve vergi oranlarına göre örnek net tutarı hesaplar; hangi kesintinin uygulanacağını sözleşmeden siz okursunuz:
 
 **[Hakediş icmal şablonunu indir (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
 
@@ -70,7 +75,7 @@ Kümülatif mantığı, önceki hakedişi, kesintileri ve KDV'yi tek sayfada gö
 
 - **Hakediş kapağı ve özeti (icmal):** Toplam tutar, önceki hakedişler, kesintiler, net ödeme.
 - **Metraj cetvelleri:** Her kalemden ne kadar yapıldığı. Metrajın nasıl doğru çıkarılacağını [ayrı bir yazıda](/yazilar/metraj-cikarirken-dogruluk) anlattım.
-- **Ataşmanlar:** Sahada alınan ölçülerin, krokilerin imzalı kayıtları. Metrajın kanıtıdır.
+- **Ataşmanlar:** Sahada alınan ölçülerin ve krokilerin imzalı kayıtları. Metraj bunlara dayanır.
 - **Yeşil defter:** Kamu işlerinde, imalatların ölçülerinin ve hesaplarının işlendiği resmi defter. Ataşmanlardan gelen ölçüler buraya aktarılır.
 - **Fiyat farkı hesabı:** Sözleşmede varsa, enflasyon nedeniyle oluşan farkın hesabı. Nasıl yapıldığını [fiyat farkı yazısında](/yazilar/fiyat-farki-nasil-hesaplanir) anlattım; kontrol için [fiyat farkı hesaplayıcısını](/araclar/fiyat-farki) kullanabilirsiniz.
 
@@ -99,4 +104,4 @@ Genellikle teknik ofisteki inşaat mühendisi, mimar ya da teknikerler hazırlar
 Hayır. Hakediş, ödenecek tutarı belirleyen teknik ve mali belgedir. Fatura, hakediş onaylandıktan sonra o tutar üzerinden kesilir.
 
 **Fazla ödenen hakediş ne olur?**
-Kümülatif sistem sayesinde sonraki hakedişte toplam düzeltilir ve fark kendiliğinden düşülür. Son düzeltme kesin hesapta yapılır.
+Sonraki hakedişte birikimli toplam düzeltilir ve fark o dönemin tutarından düşülür. Son düzeltme kesin hesapta yapılır.

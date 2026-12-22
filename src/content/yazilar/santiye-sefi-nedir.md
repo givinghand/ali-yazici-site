@@ -1,20 +1,23 @@
 ---
-title: "Şantiye şefi nedir, ne iş yapar?"
-description: "Şantiye şefi kimdir, görevleri nelerdir, şantiye yöneticisi ve proje müdüründen farkı ne? Günlük ritim, yönettiği ekipler, kullandığı belgeler, gereken beceriler ve kariyer yolu."
-answer: "Şantiye şefi, bir yapının sahada projesine, sözleşmesine ve programına uygun yapılmasından sorumlu teknik yöneticidir. İşleri planlar ve dağıtır, taşeronları ve ekipleri koordine eder, imalatın kalitesini kontrol eder, malzeme ve ekipman ihtiyacını yönetir ve ilerlemeyi teknik ofis ile işverene raporlar. Proje müdürü projenin tamamından, şantiye şefi sahadaki uygulamadan sorumludur."
+title: "Şantiye şefinin günlük işleri ve resmî sorumlulukları"
+seo: "Şantiye şefi nedir, ne iş yapar?"
+description: "Şantiye şefinin günlük işlerini, kullandığı belgeleri ve Türkiye’deki resmî görevlerini ayrı başlıklarda inceleyin."
+answer: "Şantiye şefi, bir yapının sahada projesine, sözleşmesine ve programına uygun yapılmasını yöneten teknik kişidir: günlük işleri dağıtır, ekipleri koordine eder, imalatı kontrol eder ve ilerlemeyi kaydeder. Türkiye’de ruhsata kayıtlı şantiye şefinin ayrıca yönetmelikle belirlenmiş resmî yükümlülükleri vardır; firmadaki unvan tek başına bu atamanın kanıtı değildir."
 date: 2026-06-29
-updated: 2026-12-21
+updated: 2026-12-22
 category: Kariyer
 tags: [şantiye-yönetimi, kariyer, taşeron, planlama, temel-bilgi]
 ---
 
-Bir şantiyeye girdiğinizde herkesin bir sorusu vardır: beton ne zaman geliyor, bu paftanın son revizyonu hangisi, kalıpçı yarın kaç kişiyle gelecek, işveren denetimi saat kaçta? Bu soruların toplandığı kişi **şantiye şefidir**. Bu yazıda şantiye şefinin ne yaptığını, inşaata yeni başlayan birine anlatır gibi anlatıyorum.
+Sabah ilk iş, o gün hangi imalatların başlayabileceğini kontrol etmek. Güncel pafta var mı, ekip hazır mı, gerekli kontrol yapılmış mı? Bu iş dağılımı firmaya göre değişir. Resmî şantiye şefliği sorumluluklarını ayrı ele alıyorum.
+
+Günlük görevleri bir döküm günü üzerinden anlatacağım; saat saat plan yazının ortasında.
 
 ## Kısaca şantiye şefi
 
 Şantiye şefi, yapının sahada **projesine, sözleşmesine ve iş programına uygun** yapılmasından sorumlu teknik yöneticidir. Genellikle inşaat mühendisi ya da mimardır. Büyük projelerde bir şantiye şefinin altında blok ya da disiplin şefleri, saha mühendisleri ve formenler çalışır; küçük projelerde şef bu işlerin çoğunu tek başına yürütür.
 
-Bir benzetmeyle: proje müdürü gemiyi limana götürecek rotayı çizer, şantiye şefi ise güvertede her gün o rotada kalınmasını sağlar.
+Örnek bir organizasyonda proje müdürü kaynak ve sözleşme kararlarını koordine eder, şantiye şefi sahadaki uygulamayı yönetir.
 
 ## Şantiye şefi, şantiye yöneticisi, proje müdürü
 
@@ -52,11 +55,15 @@ Yukarıdaki sekiz madde işin günlük tarafıdır ve firmanın görev tanımın
 | Bildirim | Günlük rapor | İmalata başlamadan en az bir gün önce denetim sorumlularına haber verme |
 | Ayrılırken | Devir teslim tutanağı | İstifanın aynı gün ilgili idareye yazılı bildirimi |
 
-**Kaynak (21.12.2026'da kontrol edildi):** [Şantiye Şefleri Hakkında Yönetmelik, Resmî Gazete 02.03.2019, sayı 30702](https://www.resmigazete.gov.tr/eskiler/2019/03/20190302.htm), 8. madde. Yönetmelik sonradan değişti; örneğin [18.11.2022 değişikliği](https://www.alomaliye.com/2022/11/18/santiye-sefleri-hakkinda-yonetmelikte-degisiklik-18-11-2022/) aynı anda üstlenilebilecek iş sınırlarını yeniden düzenledi. Göreve başlamadan güncel metni okuyun.
+### Şantiye-M ve elektronik defter
 
-## Bir şantiye şefinin günü
+Yönetmeliğin [16.09.2025 değişikliğiyle](https://www.resmigazete.gov.tr/eskiler/2025/09/20250916-2.htm) şantiye defteri kayıtları **1 Ocak 2026’dan itibaren** Bakanlığın [Şantiye-M uygulaması](https://meslekihizmetler.csb.gov.tr/haberler/santiye-m-uygulamasi-1-ocak-2026-da-zorunlu-olacak-302363) üzerinden tutuluyor. Şantiyedeki faaliyetleri iş programına uygun biçimde şef işler ve bilgilerin doğruluğundan şef sorumludur. Yetki belgeli ustalar da aynı sisteme kaydedilir; usta takibi yapı alanına göre kademeli başlıyor. Defter kaydı, mevzuattaki diğer bildirimlerin yerine geçmez. İşinizin kapsamını ve geçiş tarihlerini Bakanlık duyurusundan kontrol edin.
 
-Her şantiye farklıdır, ama ritim çoğunlukla benzer:
+**Kaynak (22.12.2026'da kontrol edildi):** [Şantiye Şefleri Hakkında Yönetmelik, Resmî Gazete 02.03.2019, sayı 30702](https://www.resmigazete.gov.tr/eskiler/2019/03/20190302.htm), 8. madde. Yönetmelik sonradan değişti: [18.11.2022 değişikliği](https://www.alomaliye.com/2022/11/18/santiye-sefleri-hakkinda-yonetmelikte-degisiklik-18-11-2022/) aynı anda üstlenilebilecek iş sınırlarını yeniden düzenledi. Göreve başlamadan güncel metni okuyun.
+
+## Örnek iş günü
+
+Bir konut şantiyesinden örnek; saatler ve sıra işe göre değişir:
 
 - **Sabah, iş başlamadan:** Saha turu, günün işlerinin ekip başlarıyla kısa toplantıda paylaşılması, gelecek malzeme ve ekipmanın teyidi.
 - **Gün içinde:** İmalat kontrolleri, taşeronlarla karşılaşılan sorunların çözümü, teknik sorular, işveren ya da denetim ziyaretleri.
@@ -64,13 +71,13 @@ Her şantiye farklıdır, ama ritim çoğunlukla benzer:
 - **Gün sonunda:** Günlük raporun yazılması, yarın kritik olan işlerin listelenmesi.
 - **Haftalık:** Haftalık koordinasyon toplantısı, program güncellemesi ve önümüzdeki iki-üç haftanın detaylı planı (look-ahead).
 
-### Örnek günlük plan
+### Döküm gününün planı
 
 | Saat | İş | Çıktı |
 |---|---|---|
 | 07.30 | Saha turu, vinç ve pompa teyidi | Gün planında düzeltme |
 | 08.00 | Ekip başlarıyla 15 dakikalık toplantı | Kim, nerede, kaç kişi |
-| 09.00 | B blok 4. kat döşeme kontrolü | [Döküm onay formu](/sablonlar/beton-dokum-onay-formu.xlsx) |
+| 09.00 | B blok 4. kat döşeme kontrolü | [Döküm kontrol formu](/sablonlar/beton-dokum-onay-formu.xlsx) |
 | 11.00 | Teknik ofisle ataşman ölçüsü | İmzalı ataşman |
 | 13.30 | Döküm başlangıcı, numune | İrsaliye ve küp numaraları |
 | 15.30 | Yarının malzeme ve ekip teyidi | [Üç haftalık plan](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) güncel |
@@ -91,15 +98,15 @@ Her şantiye farklıdır, ama ritim çoğunlukla benzer:
 - **Teknik bilgi:** Betonarme, çelik, ince işler ve tesisatın uygulama sırası ve kontrol noktaları.
 - **Planlama:** Büyük resmi günlük işe çevirebilmek, darboğazı önceden görmek.
 - **İletişim ve otorite:** Taşeron, işveren ve ekip arasında net, kayda dayalı ve tutarlı olmak.
-- **Sayılarla rahat olmak:** Metraj, hakediş ve maliyet mantığını bilmek; sahadaki her kararın bir maliyeti olduğunu görmek.
-- **Kayıt disiplini:** Yazılı olmayan talimat ve tutanak, tartışma anında yoktur.
+- **Sayılarla rahat olmak:** Metraj, hakediş ve maliyet mantığını bilmek; saha kararının bütçeye etkisini hesaplayabilmek.
+- **Kayıt:** Sözlü talimatı aynı gün yazıya çevirmek.
 - **Yazılım:** Excel, iş programı yazılımı (MS Project, Primavera P6) ve giderek artan oranda Procore gibi saha yönetim uygulamaları.
 
 ## Kariyer yolu
 
-Tipik bir yol: **saha mühendisi → blok / disiplin şefi → şantiye şefi → proje müdürü.** Teknik ofiste birkaç yıl geçirmiş bir şantiye şefi, sahadaki kararların maliyetini daha iyi okur; bu yüzden iki tarafı da görmek kariyer için büyük avantajdır.
+Tipik bir yol: **saha mühendisi → blok / disiplin şefi → şantiye şefi → proje müdürü.** Teknik ofiste birkaç yıl geçirmiş bir şantiye şefi, sahadaki kararların maliyetini daha iyi okur; iki tarafta da çalışmak bu yüzden yararlıdır.
 
-## Şantiye şefi kontrol listesi
+## Günlük saha kontrolü
 
 - Bu haftanın ve gelecek iki haftanın detaylı planı ekiplerle paylaşıldı mı?
 - Kritik malzemelerin siparişi teslim süresine göre verildi mi?
@@ -107,6 +114,8 @@ Tipik bir yol: **saha mühendisi → blok / disiplin şefi → şantiye şefi �
 - Bugünkü kritik imalatların kontrolü ve onayı yapıldı mı?
 - Günlük rapor yazıldı, ekip sayıları ve sorunlar kayda geçti mi?
 - Ek işler ve saha değişiklikleri yazılı olarak teknik ofise iletildi mi?
+
+**Resmî kayıtlar ayrı tutulur:** ruhsata kayıtlı şef için Şantiye-M’deki defter girişi, usta kayıtları ve imalat öncesi denetim bildirimi bu listenin yerine geçmez, bu liste de onların.
 
 ## Sık sorulan sorular
 
@@ -124,6 +133,3 @@ Küçük projelerde olabilir, ama çoğu firmada önce saha mühendisi olarak bi
 
 **[Üç haftalık detay plan şablonunu indir (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [Tüm şablonlar](/sablonlar)
 
-## Kısaca
-
-Şantiye şefi, iş programını sahada gerçeğe çeviren kişidir. İyi bir şef planı günlük işe böler, ekipleri birbirine bağlar, kaliteyi kontrol eder ve her şeyi kayda geçirir. Bu dört alışkanlık oturduğunda şantiye sürprizlerle değil, programla yönetilir.

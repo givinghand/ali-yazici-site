@@ -1,18 +1,21 @@
 ---
-title: "Pre-pour concrete checklist"
-description: "What should be checked before a concrete pour? Formwork, reinforcement, cover, cast-in items, concrete grade and ordering, pump and crew planning, weather, sampling and curing: an item-by-item list for site use."
-answer: "Before a concrete pour, check the formwork's dimensions, levels and stability; the reinforcement's bar sizes, numbers, spacing and laps; cover; cast-in services and anchors; cleanliness; concrete grade, quantity and delivery plan; pump, vibrators and crew; and weather and curing. Record the checks on a pour approval form: fixing a mistake after the concrete is placed is very expensive."
+title: "What to record before authorising a concrete pour"
+seo: "Pre-pour concrete checklist"
+description: "Check formwork, reinforcement, service penetrations and concrete delivery before the pour. Track open items and approvals on the form."
+answer: "Before a pour, check the formwork's dimensions, levels and stability; bar sizes, numbers, spacing and laps; cover; cast-in services and anchors; cleanliness; concrete grade, quantity and delivery; pump, vibrators and crew; weather and curing. Record each check with the area, the current drawing and how any defect was closed. The person authorised in the project decides to start the pour; the status cell on the form is not an approval."
 date: 2026-03-31
-updated: 2026-12-21
+updated: 2026-12-22
 category: Kalite
 tags: [quality, concrete, reinforced-concrete, checklist, site-management]
 ---
 
-In reinforced concrete, the hardest moment to undo is the pour. If the formwork moves, a bar is missing or a service pipe is forgotten, fixing it means breaking out or strengthening later. An hour of checks before the pour is the cheapest insurance for the weeks that follow. In this post I share the sequence I use on site.
+Check the reinforcement and embedded items while they are still visible, before the pour. If the pump has arrived and one service penetration is still open, who decides? A tick box is not enough: record the area checked, the current drawing and how the defect was closed.
+
+How to remedy a defect found after the pour is for the authorised technical team to decide; the sequence below is meant to find it before that point.
 
 ## Why a list?
 
-On pour day everyone is in a hurry: the pump has arrived, trucks are on the way, the crew is ready. Under that pressure, relying on memory means something gets skipped. A written list makes the check independent of the person and becomes the basis of the pour approval.
+On pour day the pump has arrived and the trucks are on the way; an item is easily skipped. A written list runs the check in the same order whoever carries it out, and supports the pour approval.
 
 ## 1. Formwork
 
@@ -48,7 +51,7 @@ On pour day everyone is in a hurry: the pump has arrived, trucks are on the way,
 ## 5. Cleanliness
 
 - Is the formwork free of wire, nails, timber offcuts, dust and standing water?
-- Has the joint surface with the previous pour (cold joint) been cleaned and prepared?
+- Has the surface of the previous pour been cleaned and prepared at the construction joint shown on the drawings? (A planned construction joint is not the same as a [cold joint](https://www.concrete.org/Portals/0/Files/PDF/ACI_Concrete_Terminology.pdf), which results from a delay during the pour.)
 
 ## 6. Concrete order and delivery
 
@@ -74,12 +77,12 @@ On pour day everyone is in a hurry: the pump has arrived, trucks are on the way,
 
 - Are the number and frequency of samples planned to the specification?
 - Are sample moulds and labels ready?
-- Has the pour approval form been signed by the relevant parties?
+- Has the pre-pour check form been signed by the relevant parties and permission to pour recorded?
 - Will the pour time, area, quantity and delivery notes go into the daily report? The layout is in [how to write a daily site report](/en/posts/daily-site-report-guide).
 
-## The pour approval form
+## The pre-pour check form
 
-Bring the results of the checks together on a single form: the area and element, the items checked, any defects and their close-out, the concrete grade and quantity, and the signatures of those approving. A form also signed by the supervisor is the strongest document in any post-pour dispute. Numbering and filing such forms follows the rules of [document control](/en/posts/construction-document-control-and-revisions).
+Bring the results of the checks together on a single form: the area and element, the items checked, any defects and their close-out, the concrete grade and quantity, and the signatures of those approving. A form also signed by the supervisor shows later which item was closed and when. Numbering and filing such forms follows the rules of [document control](/en/posts/construction-document-control-and-revisions).
 
 ### Blank and completed form
 
@@ -92,10 +95,11 @@ Bring the results of the checks together on a single form: the area and element,
 | Cover spacers | Yes / No | **No**: spacers at 1.4 m on bottom rebar, specification 1.0 m |
 | Cast-in services approved | Yes / No | Yes |
 | Sampling plan | … | 6 cubes |
-| **Result** | Pending | **Do not pour** |
-| Close-out | … | Spacers added, rechecked at 11:40, approved |
+| **Status** | Pending | **Open item** |
+| Close-out | … | Spacers added, rechecked at 11:40; status became "Ready for authorised review" |
+| Authorised approval | Name, time, signature | Supervising engineer, 11:55, signed |
 
-In the template a single "No" blocks the approval cell. When you adapt the form, write the specification clause next to each line: cover thickness comes from the general notes of the structural drawings, the number of samples from the concrete specification. A check without a clause is argued about when the pour has to stop; a check with a clause is applied.
+The status cell in the template shows whether any item is open or missing; record the approval of the authorised person separately. When you adapt the form, write the specification clause next to each line: cover thickness comes from the general notes of the structural drawings, the number of samples from the concrete specification. A check without a clause is argued about when the pour has to stop; a check with a clause is applied.
 
 To test the volume once more before ordering, use the concrete ratio per m² in the [structural frame tool](/en/tools/structural-frame-cost).
 
@@ -103,14 +107,14 @@ To test the volume once more before ordering, use the concrete ratio per m² in 
 
 1. **Checking after the pump arrives.** Checks should finish before the order is confirmed; checks done while the pump waits are rushed.
 2. **Leaving cover to the end.** Missing slab spacers let the bars sit on the formwork and reduce durability.
-3. **Skipping the services sign-off.** A forgotten penetration means coring and repair after the pour.
-4. **Ordering by guesswork.** Too little concrete means a cold joint; too much means waste. Check the quantity against the take-off; the method is in [accuracy in quantity take-off](/en/posts/quantity-takeoff-accuracy).
+3. **Skipping the services sign-off.** A forgotten penetration may require coring and repair after the pour.
+4. **Ordering by guesswork.** A break in supply interrupts the pour and raises the risk of a cold joint; over-ordering creates waste and extra cost. Check the quantity against the take-off; the method is in [accuracy in quantity take-off](/en/posts/quantity-takeoff-accuracy).
 5. **No curing plan.** Concrete left to dry out in the first days may not reach its design strength and can crack.
 
 ## Frequently asked questions
 
-**Who approves a concrete pour?**
-Usually the site manager or an authorised site engineer carries out the check, and the supervising engineer or building control also approves. Authority should be set out in the contract and the project quality plan. The site manager's other duties are in [what does a site manager do](/en/posts/what-does-a-site-manager-do).
+**Who has the authority to release the pour in this project?**
+The answer should be written in the quality plan and the inspection procedure. In most projects the site engineer checks and the supervising engineer or building inspection reviews. The status cell in the Excel form does not replace that approval. The site manager's other duties are in [what does a site manager do](/en/posts/what-does-a-site-manager-do).
 
 **Can concrete be poured in the rain?**
 In light, brief rain it can be poured with precautions; in heavy rain it is better to postpone because the water/cement ratio and the surface will suffer. After the pour the surface should be covered.
@@ -121,8 +125,5 @@ It depends on the element, span, concrete grade and temperature. Side forms can 
 **Why are samples taken?**
 To prove that the delivered concrete has the required strength. Samples are crushed at set ages (usually 7 and 28 days); the results are also requested at payment and acceptance.
 
-**[Download the concrete pour approval form (.xlsx)](/sablonlar/beton-dokum-onay-formu.xlsx)** · [All templates](/en/templates)
+**[Download the pre-pour check form (.xlsx)](/sablonlar/beton-dokum-onay-formu.xlsx)** · [All templates](/en/templates)
 
-## In short
-
-The pre-pour check covers formwork, reinforcement, cover, cast-in items, cleanliness, ordering, plant, weather and sampling. With a written list and a signed form, pour day becomes routine instead of a surprise.

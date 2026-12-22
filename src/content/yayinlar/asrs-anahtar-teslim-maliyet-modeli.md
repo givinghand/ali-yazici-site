@@ -1,20 +1,21 @@
 ---
-title: "ASRS Depolarda Anahtar Teslim Maliyet: Parametrik Bir Model"
+title: "Raf taşıyıcılı otomatik depolar için ön maliyet modeli"
+description: "Dört koridorlu otomatik depo örneğinde 17 iş kalemiyle tahmini maliyet hesabı. Model varsayımlarını ve kapsam dışı işleri inceleyin."
 type: Makale
 venue: "Çalışma metni, AKY Teknik Rapor Serisi"
 series: "AKY-TR-2026-01"
 version: "0.4"
 date: 2026-12-18
 updated: 2026-12-21
-finding: "3.000 t çelikli, 4 koridorlu örnekte maliyetin %61'i çelik yapıdan gelir; sonucu en çok koridor sayısı ve tonaj değiştirir."
-scope: "Teklif öncesi, Sınıf 4 tahmin. Arsa, radye temel, idari bina, çatı-cephe kaplaması, mühendislik, kâr ve KDV hariç."
+finding: "3.000 ton çelik kullanılan, 4 koridorlu örnekte maliyetin %61'i çelik yapıdan geliyor. Bu senaryoda maliyet en çok koridor sayısına ve çelik tonajına duyarlıydı."
+scope: "Teklif öncesi maliyet tahmini. Arsa, radye temel, idari bina, çatı-cephe kaplaması, mühendislik, kâr ve KDV hariç."
 next: "Katsayılar en az üç tamamlanmış projenin gerçekleşen tutarlarıyla karşılaştırıldığında 0.5 sürümü yayımlanacak."
 changelog:
-  - "0.4 · 21.12.2026 · Örnek senaryo hesap aracının v11 sürümüyle yeniden kuruldu ve iki sonuç karşılaştırıldı; fiyat tarihi ve kapsam dışı kalemler sabitlendi; tevkifat açıklaması düzeltildi."
+  - "0.4 · 21.12.2026 · Örnek senaryo hesap aracının v11 sürümüyle yeniden kuruldu ve iki sonuç karşılaştırıldı; fiyat tarihi ve kapsam dışı kalemler sabitlendi; tevkifat açıklaması düzeltildi. 22.12.2026'da başlık, özet ve terimler gözden geçirildi; hesap ve sonuçlar değişmedi."
   - "0.3 · 18.12.2026 · İlk yayımlanan metin."
 authors: ["Ali K. Yazıcı"]
-abstract: "Bu çalışma, raf taşıyıcılı (rack-supported) otomatik depolama ve geri alma sistemleri (ASRS) için teklif öncesi aşamada kullanılabilecek parametrik bir anahtar teslim maliyet modeli önermektedir. Model; çelik tonajı, koridor sayısı, taban geometrisi ve kapsam seçeneklerinden yola çıkarak 17 pozluk bir keşif cetveli (BOQ) üretir, montaj işçiliğini beş alt ekip üzerinden adam-gün olarak hesaplar ve Türk lirası bazlı kalemleri TÜFE, Yİ-ÜFE ve TCMB avro kuruyla güncelleyerek sonucu avro ve Türk lirası olarak verir. 4 koridorlu, 3.000 ton çelikli örnek bir senaryoda model, kâr ve KDV hariç yaklaşık 10,3 milyon € maliyet, 1.839 €/m² taban alanı birim maliyeti ve 468 €/palet adresi göstergesi vermiştir; maliyetin %61'i çelik yapıdan kaynaklanmaktadır. Duyarlılık analizinde koridor sayısı ve çelik tonajı en etkili girdiler olarak öne çıkmıştır. Modelin katsayıları henüz saha verisiyle doğrulanmamıştır; metin çalışma aşamasındadır."
-keywords: ["ASRS", "otomatik depo", "raf taşıyıcılı bina", "maliyet tahmini", "parametrik model", "keşif cetveli", "stacker crane", "fiyat farkı"]
+abstract: "Raf taşıyıcılı (rack-supported) otomatik depolama ve geri alma sistemleri (AS/RS) için teklif öncesinde kullanılabilecek bir ön maliyet modeli sunuyorum. Model, 3.000 ton çelik ve dört koridor varsayımıyla 17 iş kalemi için yaklaşık 10,3 milyon avro hesaplıyor. Bu, taban alanı başına 1.839 €/m², palet yeri başına 468 € demek; tutarın %61'i çelik yapıdan geliyor. Kâr, KDV ve kapsam dışında bırakılan işler bu tutara dahil değil. Kapsamı daha geniş olan v11 hesabı aynı girdilerle yaklaşık 11,88 milyon avro veriyor. Bu senaryoda maliyet en çok koridor sayısına ve çelik tonajına duyarlıydı: koridor 4'ten 6'ya çıkınca %12,8, tonaj 3.000 tondan 3.500 tona çıkınca %10,4 arttı; her denemede diğer girdiler sabit tutuldu. Gerçekleşen maliyetlerle karşılaştırma henüz tamamlanmadı."
+keywords: ["AS/RS", "otomatik depo", "raf taşıyıcılı bina", "maliyet tahmini", "ön maliyet modeli", "keşif cetveli", "istif makinesi (SRM)", "fiyat güncelleme"]
 tags: [asrs, maliyet, depo]
 lang: tr
 wip: true
@@ -23,17 +24,17 @@ draft: false
 
 ## Giriş
 
-Otomatik depolama ve geri alma sistemleri (*Automated Storage and Retrieval Systems*, ASRS), aynı arsa üzerinde konvansiyonel depoya göre çok daha fazla palet adresi sağladığı için lojistik, gıda, ilaç ve perakende sektörlerinde hızla yaygınlaşmaktadır. Yüksekliği 30–45 metreye ulaşan bu yapılarda raf sistemi çoğu zaman binanın taşıyıcı sistemi olarak da çalışır; çatı ve cephe kaplaması doğrudan raf çerçevelerine bağlanır. Bu çözüm literatürde ve sektörde *rack-supported* ya da *rack-clad* bina olarak anılır.
+Otomatik depolama ve geri alma sistemleri (*Automated Storage and Retrieval Systems*, AS/RS), aynı arsa üzerinde konvansiyonel depoya göre daha fazla palet yeri sağlayabilir. Lojistik, gıda, ilaç ve perakende sektörlerinde kullanılır. Yüksek raflı uygulamalarda raf sistemi çoğu zaman binanın taşıyıcı sistemi olarak da çalışır; çatı ve cephe kaplaması doğrudan raf çerçevelerine bağlanır. Bu çözüm literatürde ve sektörde *rack-supported* ya da *rack-clad* bina olarak anılır.
 
-Yatırım kararının ilk aşamasında işveren ve yüklenicinin elinde genellikle yalnızca kapasite hedefi, kaba bir yerleşim ve çelik tonajı tahmini bulunur. Bu aşamada tedarikçi tekliflerinin toplanması haftalar sürer; buna karşılık bütçe onayı için kalem bazında savunulabilir bir rakama ihtiyaç vardır. Bu çalışmanın amacı, tam olarak bu boşluğu dolduran, girdileri az, kırılımı şeffaf ve her katsayısı izlenebilir bir maliyet modeli ortaya koymaktır.
+Yatırım kararının ilk aşamasında işveren ve yüklenicinin elinde genellikle yalnızca kapasite hedefi, kaba bir yerleşim ve çelik tonajı tahmini bulunur. Bu aşamada tedarikçi tekliflerinin toplanması haftalar sürer; buna karşılık bütçe onayı için kalem bazında savunulabilir bir rakama ihtiyaç vardır. Bu çalışmada az girdiyle çalışan, kırılımı görünen ve her katsayısı izlenebilen bir maliyet modeli kurdum.
 
-Önerilen model, yazarın sitesinde yayımlanan [ASRS anahtar teslim hesap motorunun](/araclar/asrs-anahtar-teslim) arkasındaki yöntemdir. Bu metin yöntemin gerekçesini, varsayımlarını ve sınırlılıklarını belgeler. Araç o günden beri 17 pozdan 100'ün üzerinde kaleme ayrıntılandırılmıştır; iki sürümün aynı senaryodaki farkı [v11 ile karşılaştırma](#v11-ile-karşılaştırma) bölümünde verilir.
+Önerilen model, yazarın sitesinde yayımlanan [otomatik depo yatırım bütçesi aracının](/araclar/asrs-anahtar-teslim) ilk sürümünde kullanılan yöntemdir. Bu metin yöntemin gerekçesini, varsayımlarını ve sınırlılıklarını belgeler. Araç o günden beri 17 pozdan 100'ün üzerinde kaleme ayrıntılandırılmıştır; iki sürümün aynı senaryodaki farkı [v11 ile karşılaştırma](#v11-ile-karşılaştırma) bölümünde verilir.
 
 ## Kapsam ve tanımlar
 
-**Anahtar teslim kapsamı.** Bu çalışmada "anahtar teslim" ifadesi; raf çelik yapısının imalatı ve montajı, stacker crane ve konveyör sistemleri, zemin rayı ve elektrik altyapısı, ankraj ve grout işleri, yangın algılama ve söndürme, yazılım, mühendislik, proje yönetimi, nakliye ve devreye alma kalemlerini kapsar. Arsa, zemin iyileştirme, radye temel ve idari bina kapsam dışıdır.
+**Maliyet kapsamı.** Hesap, tanımlı bir kapsam için yatırım maliyetidir. Raf çelik yapısının imalatı ve montajı, istif makineleri ve konveyör sistemleri, zemin rayı ve elektrik altyapısı, ankraj ve grout işleri, yangın algılama ve söndürme, yazılım, mühendislik, proje yönetimi, nakliye ve devreye alma kalemleri modelde yer alır. Arsa, zemin iyileştirme, radye temel ve idari bina kapsam dışıdır; örnek senaryoda çatı-cephe kaplaması ve mühendislik de kapatılmıştır.
 
-**Tahmin sınıfı.** Girdi düzeyi bakımından model, AACE International'ın 18R-97 sayılı önerilen uygulamasındaki sınıflandırmaya göre *Sınıf 4* (fizibilite) tahminine karşılık gelir [1]. Bu sınıf için beklenen doğruluk aralığı alt tarafta −%15 ile −%30, üst tarafta +%20 ile +%50 arasındadır. Modelin ürettiği tek rakam, bu aralığın merkezi olarak okunmalıdır.
+**Tahmin sınıfı.** Hesap bir teklif öncesi maliyet tahminidir: kapasite hedefi, kaba yerleşim ve çelik tonajı dışında proje tanımı yoktur. AACE International'ın 18R-97 sayılı önerilen uygulaması süreç endüstrileri için yazılmıştır [1]; oradaki bir tahmin sınıfını ve doğruluk aralığını bu depo modeline doğrudan atamadım. Modelin kendi hata aralığı, tamamlanmış projelerle karşılaştırma yapılınca verilecek.
 
 **Para birimi.** Otomasyon ekipmanı ve çelik malzeme Avrupa pazarında avro ile fiyatlandığı için modelin taban para birimi avrodur. Yerli işçilik ve hizmet kalemleri Türk lirası ile hesaplanır ve dönem kuruyla avroya çevrilir.
 
@@ -43,8 +44,8 @@ Yatırım kararının ilk aşamasında işveren ve yüklenicinin elinde genellik
 
 Model, kullanıcıdan üç grup girdi alır:
 
-1. **Geometri ve kapasite:** koridor sayısı *n*, toplam çelik tonajı *T*, taban uzunluğu ve genişliği (*L*, *W*), yapı yüksekliği *H*, palet adresi sayısı, raf ayağı ve ayak başına ankraj adedi, zemin rayı uzunluğu.
-2. **Teknik seçenekler:** depo tipi, taban formu, çelik sınıfı (S235–S460), korozyon koruması, cıvata sınıfı, deprem bağlantı sıklığı, stacker crane tipi, konveyör tipi ve transfer yoğunluğu, yazılım kapsamı, zemin ve grout tipi, yangın sistemi, vardiya düzeni.
+1. **Geometri ve kapasite:** koridor sayısı *n*, toplam çelik tonajı *T*, taban uzunluğu ve genişliği (*L*, *W*), yapı yüksekliği *H*, palet yeri sayısı, raf ayağı ve ayak başına ankraj adedi, zemin rayı uzunluğu.
+2. **Teknik seçenekler:** depo tipi, taban formu, çelik sınıfı (S235–S460), korozyon koruması, cıvata sınıfı, deprem bağlantı sıklığı, istif makinesi tipi, konveyör tipi ve transfer yoğunluğu, yazılım kapsamı, zemin ve grout tipi, yangın sistemi, vardiya düzeni.
 3. **Ekonomik girdiler:** TÜFE, Yİ-ÜFE ve avro kuru (canlı ya da senaryo), kâr oranı, KDV ve tevkifat oranı.
 
 Girdi eksik olduğunda model sıfır yazmak yerine ilgili kalemi "EKSİK VERİ" olarak işaretler. Böylece eksik bir girdinin toplamı sessizce düşürmesi engellenir.
@@ -58,8 +59,8 @@ Toplam maliyet, dört grup altında 17 poza ayrılmıştır (Tablo 1). Her pozun
 | Grup | Poz | Kalem | Birim |
 |---|---|---|---|
 | 1. Çelik yapı | 1.01 | Çelik malzeme (imalat, kaplama, cıvata) | ton |
-| | 1.02 | Çelik montaj işçiliği (ekip, vinç, sarf) | adam-gün |
-| 2. Otomasyon | 2.01 | Stacker crane | adet |
+| | 1.02 | Çelik montaj işçiliği (ekip, vinç, sarf) | kişi-gün |
+| 2. Otomasyon | 2.01 | İstif makinesi (SRM, stacker crane) | adet |
 | | 2.02 | Konveyör sistemleri | m |
 | | 2.03 | Zemin rayı ve busbar | m |
 | | 2.04 | Elektrik, pano ve saha kablolaması | koridor |
@@ -83,15 +84,15 @@ Burada *p*<sub>0</sub> = 1.350 €/t baz fiyattır. Sınıf katsayısı S235 iç
 
 ### Montaj işçiliği
 
-Montaj işçiliği, çelik tonajı ile fiziksel montaj verimliliğinin çarpımından elde edilen adam-gün (AG) üzerinden hesaplanır. Ölçek etkisi için bir düzeltme katsayısı tanımlanmıştır:
+Montaj işçiliği, çelik tonajı ile fiziksel montaj verimliliğinin çarpımından elde edilen kişi-gün (*N*; önceki sürümlerdeki adıyla adam-gün) üzerinden hesaplanır. Ölçek etkisi için bir düzeltme katsayısı tanımlanmıştır:
 
 <div class="eq"><span><i>β</i> = <i>k</i><sub>tip</sub> · <i>k</i><sub>form</sub> · ( 0,7 + 0,3 · <i>n</i> · <i>t</i><sub>0</sub> / <i>T</i> )</span><span class="eqn">(2)</span></div>
 
-<div class="eq"><span><i>AG</i> = <i>T</i> · <i>e</i> · <i>β</i></span><span class="eqn">(3)</span></div>
+<div class="eq"><span><i>N</i> = <i>T</i> · <i>e</i> · <i>β</i></span><span class="eqn">(3)</span></div>
 
-Burada *e* = 3,15 AG/t montaj verimliliği, *t*<sub>0</sub> = 900 t/koridor ölçek bazıdır. Koridor başına tonaj arttıkça (büyük ölçekli projeler) *β* küçülür, yani ton başına işçilik azalır. Toplam AG beş alt ekibe paylaştırılır (Tablo 2). Her ekip için pik kişi sayısı, işçi devir çarpanı, tork cihazı ve erişim ekipmanı ihtiyacı ayrıca hesaplanır; deprem bağlantı sıklığı yalnızca bağlantı elemanlarını ören 2 numaralı ekibin AG değerini çarpar.
+Burada *e* = 3,15 kişi-gün/t montaj verimliliği, *t*<sub>0</sub> = 900 t/koridor ölçek bazıdır. Koridor başına tonaj arttıkça (büyük ölçekli projeler) *β* küçülür, yani ton başına işçilik azalır. Toplam kişi-gün beş alt ekibe paylaştırılır (Tablo 2). Her ekip için pik kişi sayısı, işçi devir çarpanı, tork cihazı ve erişim ekipmanı ihtiyacı ayrıca hesaplanır; deprem bağlantı sıklığı yalnızca bağlantı elemanlarını ören 2 numaralı ekibin kişi-gün değerini çarpar.
 
-<div class="tbl-cap">Tablo 2. Montaj alt ekipleri ve AG payları</div>
+<div class="tbl-cap">Tablo 2. Montaj alt ekipleri ve kişi-gün payları</div>
 
 | No | Ekip | Pay |
 |---|---|---|
@@ -101,11 +102,11 @@ Burada *e* = 3,15 AG/t montaj verimliliği, *t*<sub>0</sub> = 900 t/koridor öl�
 | 4 | Ayak harita kontrolü ve ön hazırlık | 0,10 |
 | 5 | Ayak toplama tezgâhı | 0,12 |
 
-Ekiplere ek olarak vinç operatörleri, harita ve forklift destek kadrosu, kule veya mobil vinç kirası ve el aletleri hesaba katılır. Proje süresi, toplam AG'nin aylık 1.440 AG'lik standart kapasiteye bölünmesiyle bulunur ve en az üç ay alınır. Vinç adedi her iki koridora bir vinç olacak şekilde belirlenir.
+Ekiplere ek olarak vinç operatörleri, harita ve forklift destek kadrosu, kule veya mobil vinç kirası ve el aletleri hesaba katılır. Proje süresi, toplam kişi-günün aylık 1.440 kişi-günlük standart kapasiteye bölünmesiyle bulunur ve en az üç ay alınır. Vinç adedi her iki koridora bir vinç olacak şekilde belirlenir.
 
 ### Otomasyon kalemleri
 
-Stacker crane birim fiyatı, tek derinlikli palet makinesi için 380.000 € baz alınarak crane tipi (çift derinlik ×1,18, yüksek hızlı çift mast ×1,32) ve depo tipi katsayısıyla çarpılır. Makine sayısı koridor sayısına eşittir. Makinelerin çevrim süresi ve hesap esasları FEM 9.851 [5] ve FEM 9.831 [6] dokümanlarında tanımlıdır; bu sürüm çevrim süresini bir girdi olarak almamakta, kapasite hedefinin koridor sayısıyla karşılandığını varsaymaktadır. Konveyör birim fiyatı 1.650 €/m baz değerin konveyör tipi ve transfer yoğunluğu katsayılarıyla çarpılmasıyla bulunur.
+İstif makinesi birim fiyatı, tek derinlikli palet makinesi için 380.000 € baz alınarak makine tipi (çift derinlik ×1,18, yüksek hızlı çift mast ×1,32) ve depo tipi katsayısıyla çarpılır. Bu modelde her koridor için bir istif makinesi varsayılmıştır. Makinelerin çevrim süresi ve hesap esasları FEM 9.851 [5] ve FEM 9.831 [6] dokümanlarında tanımlıdır; bu sürüm çevrim süresini bir girdi olarak almamakta, kapasite hedefinin koridor sayısıyla karşılandığını varsaymaktadır. Konveyör birim fiyatı 1.650 €/m baz değerin konveyör tipi ve transfer yoğunluğu katsayılarıyla çarpılmasıyla bulunur.
 
 ### Endeks ve kur güncellemesi
 
@@ -127,17 +128,17 @@ Model, Tablo 3'teki örnek senaryo ile çalıştırılmıştır. Senaryo varsay�
 
 | Girdi | Değer |
 |---|---|
-| Depo tipi / koridor sayısı | Palet ASRS / 4 |
+| Depo tipi / koridor sayısı | Paletli AS/RS / 4 |
 | Çelik tonajı, sınıf, kaplama | 3.000 t, S355, pregalvaniz |
 | Taban ölçüleri, yükseklik | 140 m × 40 m, 32 m |
-| Palet adresi / raf ayağı | 22.000 / 1.400 (ayak başı 4 ankraj) |
+| Palet yeri / raf ayağı | 22.000 / 1.400 (ayak başı 4 ankraj) |
 | Konveyör / zemin rayı | 350 m palet konveyörü / 560 m |
-| Crane / yazılım / yangın | Tek derinlik / WCS + ERP / tavan + raf içi |
+| İstif makinesi / yazılım / yangın | Tek derinlik / WCS + ERP / tavan + raf içi |
 | Vardiya | Çift vardiya, Pazar ve ek mesai |
 | Fiyat tarihi / kur | 18.12.2026 / 55,00 ₺/€ |
 | Kapsam dışı | Çatı ve cephe, mühendislik, radye temel, arsa, idari bina, kâr, KDV |
 
-Sonuçlar Tablo 4'te grup bazında özetlenmiştir. Kâr ve KDV hariç toplam maliyet 10.298.226 € (55,00 ₺/€ kurla yaklaşık 566,4 milyon ₺) olarak hesaplanmıştır. Montaj için 10.017 AG ve yaklaşık 7 aylık süre öngörülmüştür.
+Sonuçlar Tablo 4'te grup bazında özetlenmiştir. Kâr ve KDV hariç toplam maliyet 10.298.226 € (55,00 ₺/€ kurla yaklaşık 566,4 milyon ₺) olarak hesaplanmıştır. Montaj için 10.017 kişi-gün ve yaklaşık 7 aylık süre öngörülmüştür.
 
 <div class="tbl-cap">Tablo 4. Örnek senaryo sonuçları (kâr ve KDV hariç)</div>
 
@@ -149,26 +150,26 @@ Sonuçlar Tablo 4'te grup bazında özetlenmiştir. Kâr ve KDV hariç toplam ma
 | 4. Yazılım, yönetim ve risk | 1.033.392 | %10,0 |
 | **Toplam** | **10.298.226** | **%100** |
 | Taban alanı birim maliyeti | 1.839 €/m² | |
-| Palet adresi başına maliyet | 468 €/palet | |
+| Palet yeri başına maliyet | 468 €/palet | |
 
-Çelik yapının toplam içindeki payının %61 çıkması, raf taşıyıcılı sistemlerde maliyetin ağırlıklı olarak tonaja bağlı olduğunu doğrulamaktadır. Çatı-cephe kaplaması ve mühendislik dahil edildiğinde bu payın bir miktar düşmesi beklenir.
+Çelik yapının toplam içindeki payının %61 çıkması, raf taşıyıcılı sistemlerde bu senaryoda maliyetin ağırlıklı olarak tonaja bağlı olduğunu gösterir. Çatı-cephe kaplaması ve mühendislik dahil edildiğinde bu payın bir miktar düşmesi beklenir.
 
 ## v11 ile karşılaştırma
 
-Aynı senaryo, hesap aracının bugünkü v11 sürümünde hazır örnek olarak açılabilir: [3.000 t örneğini araçta aç](/araclar/asrs-anahtar-teslim/?ornek=makale). Tonaj, koridor, taban, palet, ayak, ray ve konveyör girdileri ile 55,00 ₺/€ kuru aynıdır; çatı-cephe ve mühendislik kalemleri kapalıdır. Araç bu girdilerle 11.878.847 € verir, yani metindeki sonuçtan 1.580.621 € (%15,3) yüksektir.
+Aynı senaryo, hesap aracının bugünkü v11 sürümünde örnek olarak açılabilir: [3.000 t örneğini araçta aç](/araclar/asrs-anahtar-teslim/?ornek=makale). Tonaj, koridor, taban, palet, ayak, ray ve konveyör girdileri ile 55,00 ₺/€ kuru aynıdır; çatı-cephe ve mühendislik kalemleri kapalıdır. Araç bu girdilerle 11.878.847 € verir, yani metindeki sonuçtan 1.580.621 € (%15,3) yüksektir.
 
 <div class="tbl-cap">Tablo 5. Aynı senaryoda iki sürüm (kâr ve KDV hariç)</div>
 
 | Gösterge | Bu metin (17 poz) | Araç v11 (109 kalem) |
 |---|---:|---:|
 | Toplam maliyet | 10.298.226 € | 11.878.847 € |
-| Montaj işçiliği | 10.017 AG | 10.017 AG |
+| Montaj işçiliği | 10.017 kişi-gün | 10.017 kişi-gün |
 | Montaj süresi | yaklaşık 7 ay | 10 ay |
 | Çelik malzeme ve montaj payı | %61,1 | %43,2 |
 | Finansal kalemler | %5 genel gider ve risk | 1.122.276 € (sigorta, teminat, finansman, kur riski, beklenmeyen gider) |
 | Saha altyapısı ve şantiye giderleri | pozların içinde | 1.007.983 € ayrı kalem |
 
-Fark tonaj ya da verim varsayımından gelmez; adam-gün iki hesapta da aynıdır. Araç, metinde tek yüzdeyle geçilen genel gider ve riski, saha altyapısını, şantiye giderlerini ve test kalemlerini ayrı ayrı fiyatlar. Süreyi de vinç sayısı ve vinç başına aylık kapasiteden türettiği için daha uzun bulur. Çelik payının %43'e inmesi aynı nedendendir: çelik ucuzlamamış, yanındaki kalemler görünür hâle gelmiştir. Araçtaki TL kalemleri güncel endeksle yenilendiğinden sonuç zamanla değişir; buradaki rakam 21.12.2026 tarihlidir.
+Fark tonaj ya da verim varsayımından gelmez; kişi-gün iki hesapta da aynıdır. Araç, metinde tek yüzdeyle geçilen genel gider ve riski, saha altyapısını, şantiye giderlerini ve test kalemlerini ayrı ayrı fiyatlar. Süreyi de vinç sayısı ve vinç başına aylık kapasiteden türettiği için daha uzun bulur. Çelik payının %43'e inmesi aynı nedendendir: çelik ucuzlamamış, yanındaki kalemler görünür hâle gelmiştir. Araçtaki TL kalemleri güncel endeksle yenilendiğinden sonuç zamanla değişir; buradaki rakam 21.12.2026 tarihlidir.
 
 ## Duyarlılık analizi
 
@@ -183,20 +184,20 @@ Her girdi tek tek değiştirilerek toplam maliyetteki değişim incelenmiştir (
 | Çelik tonajı 3.000 → 2.500 t | 9.228.137 | −%10,4 |
 | Kaplama: sıcak daldırma galvaniz | 10.928.226 | +%6,1 |
 | TÜFE +%25 | 10.618.998 | +%3,1 |
-| Crane: çift derinlik | 10.585.506 | +%2,8 |
+| İstif makinesi: çift derinlik | 10.585.506 | +%2,8 |
 | Deprem bağlantısı her aksta | 10.452.857 | +%1,5 |
 | Kur 55 → 50 ₺/€ | 10.427.741 | +%1,3 |
 | Vardiya: yalnız gündüz | 10.159.139 | −%1,3 |
 | Kur 55 → 70 ₺/€ | 10.020.692 | −%2,7 |
 | Çelik sınıfı: S235 | 9.915.501 | −%3,7 |
 
-Koridor sayısı ve çelik tonajı, beklendiği gibi en etkili iki girdidir. Dikkat çekici bir bulgu kurun etkisinin yönüdür: avro bazlı toplam, Türk lirası değer kaybettikçe *azalmaktadır*. Bunun nedeni, yerli işçilik ve hizmet tarifelerinin endeksle güncellenmesine karşın kurdan daha yavaş artmasıdır. Ancak bu durum, endekslerin kur ile birlikte hareket etmediği kısa bir dönem için geçerlidir; gerçek projelerde endeks ve kur birlikte senaryolaştırılmalıdır.
+Bu senaryoda maliyet en çok koridor sayısına ve çelik tonajına duyarlıydı. Koridor sayısı 4'ten 6'ya, tonaj 3.000 tondan 2.500 ve 3.500 tona değiştirildi; her denemede öbür girdiler Tablo 3'teki değerinde kaldı. Aralıklar farklı olduğu için yüzdeleri doğrudan bir etki sıralaması saymayın. Kurun etkisi ters yöndedir: avro bazlı toplam, Türk lirası değer kaybettikçe *azalmaktadır*. Bunun nedeni, yerli işçilik ve hizmet tarifelerinin endeksle güncellenmesine karşın kurdan daha yavaş artmasıdır. Ancak bu durum, endekslerin kur ile birlikte hareket etmediği kısa bir dönem için geçerlidir; gerçek projelerde endeks ve kur birlikte senaryolaştırılmalıdır.
 
 ## Tartışma ve sınırlılıklar
 
 Modelin en önemli sınırlılığı katsayılarının kaynağıdır. Katsayı tablosundaki değerlerin tamamı şu an "doğrulanmamış tahmin" olarak etiketlidir; örnek senaryoda doğrulanmış veriye dayanan maliyet oranı %0'dır. Bu nedenle sonuçlar, karşılaştırma ve senaryo üretme amacıyla kullanılmalı, bütçe rakamı olarak doğrudan alınmamalıdır.
 
-İkinci sınırlılık, kapasite ile geometri arasındaki ilişkinin modelde kurulmamış olmasıdır. Tonaj, koridor sayısı ve palet adedi birbirinden bağımsız girdi olarak alınmaktadır; gerçekte bu üçü raf yüksekliği, palet ölçüsü ve yük sınıfı üzerinden birbirine bağlıdır. Üçüncü olarak, stacker crane sayısı yalnızca koridor sayısından türetilmekte; saatlik giriş-çıkış hedefi ve çevrim süresi henüz hesaba katılmamaktadır.
+İkinci sınırlılık, kapasite ile geometri arasındaki ilişkinin modelde kurulmamış olmasıdır. Tonaj, koridor sayısı ve palet adedi birbirinden bağımsız girdi olarak alınmaktadır; gerçekte bu üçü raf yüksekliği, palet ölçüsü ve yük sınıfı üzerinden birbirine bağlıdır. Üçüncü olarak, istif makinesi sayısı yalnızca koridor sayısından türetilmekte; saatlik giriş-çıkış hedefi ve çevrim süresi henüz hesaba katılmamaktadır.
 
 Son olarak, zemin düzlemsellik toleransları (EN 15620 [8]) ve bunun beton maliyetine etkisi model kapsamı dışında kalmıştır. Raf taşıyıcılı yapılarda bu kalem ayrı bir inşaat bütçesi olarak ele alınmalıdır.
 
@@ -206,8 +207,8 @@ Bu çalışma metninin sonraki sürümleri için öngörülen adımlar şunlard�
 
 1. Tamamlanmış en az üç projenin gerçekleşen maliyetleriyle katsayıların kalibre edilmesi ve doğrulanmış veri oranının raporlanması.
 2. Palet ölçüsü, yük sınıfı ve yükseklikten tonaj tahmini yapan bir alt model eklenmesi.
-3. FEM 9.851 çevrim süresi esaslarıyla saatlik kapasiteden crane sayısının türetilmesi.
-4. Monte Carlo benzetimiyle tek nokta tahmin yerine güven aralığı verilmesi ve AACE sınıf aralığıyla karşılaştırılması.
+3. FEM 9.851 çevrim süresi esaslarıyla saatlik kapasiteden makine sayısının türetilmesi.
+4. Monte Carlo benzetimiyle tek nokta tahmin yerine tahmin aralığı verilmesi.
 5. Duyarlılık analizinin v11 kalem yapısıyla yinelenmesi.
 
 ## Kaynaklar

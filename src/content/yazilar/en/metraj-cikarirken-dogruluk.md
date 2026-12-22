@@ -1,14 +1,17 @@
 ---
-title: "Accuracy in quantity take-off"
-description: "The order to follow for reliable quantities in the technical office: item list, measurement rules, take-off sheet layout, cross-checks and revision tracking."
-answer: "For reliable quantities, first fix the item list and what each item includes, write down the measurement rule, keep the take-off sheet traceable, cross-check results with a different method, process every revision and have a second person review the work. Quantity take-off is a controlled process, not a single calculation."
+title: "Reconciling two quantity take-offs for the same wall"
+seo: "Accuracy in quantity take-off"
+description: "Find the difference between two measurements of one wall. Check the door opening, drawing revision and measurement rule on the take-off sheet."
+answer: "Before you interpret the difference between two measurements, check that both use the same drawing revision and the same measurement rule. In the example a wall is measured as 16.80 m² and 16.74 m²; after deducting the door the net quantities are 14.60 and 14.54 m², a difference of 0.4%. A reliable take-off needs written item descriptions and rules, a traceable sheet and a check by a second person."
 date: 2026-03-06
-updated: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
 tags: [quantity-takeoff, technical-office, estimate, progress-payment]
 ---
 
-Tender, budget, purchasing and progress payments are all fed from the same place: **quantities**. An error in the take-off repeats in every link of the chain. That is why, in the technical office, quantity take-off should be treated not as a "calculation" but as **a controlled process**.
+The first measurement of a wall gave 16.80 m² and the second 16.74 m². Before deducting the door opening, compare the drawing revision and the lengths taken. The net difference only means something if both measurements follow the same rule.
+
+A quantity error can affect the tender, the purchase order and the next payment application. That is why the checks below are made while the quantities are being taken off.
 
 ## 1. Item list first
 
@@ -16,11 +19,11 @@ Before the take-off starts, the work items and their descriptions must be clear.
 
 ## 2. Write the rule down
 
-Rules such as opening deductions, lap lengths, waste, and beam–slab intersections must be applied the same way on every project. If the rule is not written down, two engineers will get different results from the same drawing. A short "measurement rules" page ends most disputes before they start.
+Rules such as opening deductions, lap lengths, waste, and beam–slab intersections must be applied the same way on every project. If the rule is not written down, two engineers will get different results from the same drawing. Collect the rules on one page and attach it to the take-off sheet.
 
 ## 3. Take-off sheet layout
 
-In a good take-off sheet every row should be traceable: **drawing no., grid/floor, description, count × dimensions, quantity**. A table that says "total 1,240 m³" but does not show where it comes from cannot be checked. Subtotals by floor and block can be carried directly into both the work programme and the progress payment.
+In a good take-off sheet every row should be traceable: **drawing no., grid/floor, description, count × dimensions, quantity**. A table that only says "total 1,240 m³" cannot be checked. Subtotals by floor and block can be carried directly into both the work programme and the progress payment.
 
 ### A wall with a door opening
 
@@ -32,9 +35,9 @@ Let two people measure the same wall. It is 6.00 m long and 2.80 m high with a 1
 | Deduction (door) | 1.00 × 2.20 | −2.20 m² | −2.20 m² |
 | **Net wall** | gross − deduction | **14.60 m²** | **14.54 m²** |
 
-The difference is 0.06 m², or 0.4%. With a tolerance of 1% the line passes; if it did not, you would go back to the drawing rather than take the average. The measurement rule in the contract says from what size openings are deducted.
+The difference is 0.06 m², or 0.4%. If the acceptance limit is 1%, the line passes; if it did not, you would go back to the drawing instead of taking the average.
 
-**[Download the take-off sheet template (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: this wall is loaded as the example line; the deduction is entered with a minus sign and the second-measurement column checks the difference by itself.
+**[Download the take-off sheet template (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: this wall is loaded as the example line; the deduction is entered with a minus sign, and the second-measurement column compares the difference with the acceptance limit. Not every opening is deducted; the measurement rule in the contract says from what size. For one wall measured under two rules, see the [formwork example](/en/posts/formwork-measurement-two-rules).
 
 ## 4. Cross-checks
 
@@ -44,7 +47,7 @@ An independent check should be made for each main item:
 - Is the reinforcement tonnage / concrete volume (kg/m³) consistent with similar projects?
 - Do wall areas agree with plaster and paint areas?
 
-Ratios do not give a definite answer, but they catch large errors quickly. I used these ratios for the frame in the [structural frame cost engine](/en/tools/structural-frame-cost).
+Ratios are an approximate check; they show large gaps such as a wrong unit or a forgotten floor. You can see them in the [structural frame cost tool](/en/tools/structural-frame-cost).
 
 Before any take-off exists, the [building unit cost tool](/en/tools/building-unit-cost), which uses the official cost per m², is a quick check on the total.
 
@@ -71,14 +74,11 @@ For critical items, the person who takes off the quantities and the person who c
 A take-off gives the quantities of work items. An estimate multiplies those quantities by unit rates and sums them. The take-off comes first and the estimate is built on it.
 
 **Should take-offs be done in Excel or in dedicated software?**
-Either works. What matters is that the layout is traceable: you should see which drawing and which dimension every line comes from. Quantities taken from a BIM model need the same checks; see [BIM take-off and 5D cost](/en/posts/bim-quantity-takeoff-and-5d-cost).
+Either works. You should be able to see which drawing and which dimension every line comes from. Quantities taken from a BIM model need the same checks; see [BIM take-off and 5D cost](/en/posts/bim-quantity-takeoff-and-5d-cost).
 
 **What is a ratio check?**
 Comparing a total quantity with typical ratios from similar buildings. If the rebar kg / concrete m³ ratio is far from what a building of the same type would show, there is a dimension or unit error somewhere.
 
 **Why does the payment quantity differ from the design quantity?**
-Payments follow the work actually built on site and recorded on measurement sheets. Site changes, revisions and items not built create the gap, which is why the design take-off is only a control tool.
+Payments follow the work actually built on site and recorded on measurement sheets. Site changes, revisions and items not built create the gap, so explainable differences between the budget take-off and the as-built take-off are normal.
 
-## In short
-
-Accurate quantities are the sum of clear item descriptions, a written measurement rule, a traceable sheet, ratio checks and revision tracking. Once these five are in place, the differences between tender and payment can also be explained.

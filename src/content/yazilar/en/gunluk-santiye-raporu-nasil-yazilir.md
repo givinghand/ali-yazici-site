@@ -1,19 +1,22 @@
 ---
-title: "How to write a daily site report"
-description: "What belongs in a daily construction site report? Weather, crew and plant numbers, work done, deliveries, instructions, delays and photos: a sample layout, common mistakes and why the report matters for payments and delay claims."
-answer: "A daily site report is a short document recording what happened on site that day. It covers the date and weather, crew and plant numbers by subcontractor, work done area by area, deliveries, instructions and inspections, delays and issues, and photos. It is written and signed the same day, and is one of the strongest pieces of evidence for variations, payments and extension-of-time claims."
+title: "Counting workers across overlapping shifts"
+seo: "How to write a daily site report"
+description: "Count people who work both shifts once. Follow waiting time, daily output and deliveries in a sample site report."
+answer: "Subtract people who work both shifts once from the shift totals: with 18 on days, 10 in the evening and 4 on both, there are 24 different formwork workers on site. A daily report records weather, crews and plant, work by area, deliveries, instructions, inspections, delays and photos on the same day. Work completed and work accepted are written separately."
 date: 2026-08-10
-updated: 2026-12-21
+updated: 2026-12-22
 category: Saha notları
 tags: [site-management, reporting, documents, payments, basics]
 ---
 
-What happens on site today will be asked about again three months later in a payment or extension-of-time dispute: "How many people were on site that day? Why was the concrete late? When did the revised drawing arrive?" The answers are in a **daily site report** written on that day. In this post I explain why the report matters and how to write it.
+Eighteen formwork workers were on the day shift and ten on the evening shift. Four people worked both. The daily report shows **24 different formwork workers**; to find the total hours you need each person's start and finish time.
+
+A daily site report should show who was on site, what they completed and why any work stopped. Three months later the same record is opened again for a payment or a time claim.
 
 ## Why the daily report matters
 
 - **Memory:** Sites move fast; even last week is hard to recall accurately without a record.
-- **Evidence:** For variations, delays and extension-of-time claims, a written record from the day is stronger than any explanation prepared later.
+- **Evidence:** Variations, delays and extension-of-time claims rely on the record written that day.
 - **Control:** The gap between the crew size a subcontractor claims and the number counted on site only shows up in daily records.
 - **Planning:** Actual productivity is the most reliable input for estimating the duration of later work.
 
@@ -35,33 +38,37 @@ What happens on site today will be asked about again three months later in a pay
 | Section | Sample entry |
 |---|---|
 | Weather | 24 °C, rain 10:15–11:45 |
-| Crews | Formwork: day 18, evening 10 (4 people on both shifts) · Rebar: 12 · Concrete: 6 · Electrical: 4 · Mechanical: 5 · Net 51 people |
-| Plant | Tower crane 1 · Concrete pump 1 (12:30–17:00) |
-| Work done | Block B level 4 slab concrete 46 m³; block A level 2 column rebar complete |
+| Crews | Formwork: day 18, evening 10 (4 people on both shifts) · Rebar: 12 · Concrete: 6 · Electrical: 4 · Mechanical: 5 · Different people on site: 51 |
+| Plant | Tower crane 1 · 1 concrete pump on site for 4 h 30 min (12:30–17:00); actual pumping 3 h 10 min |
+| Work done | Block B level 4 slab concrete 46 m³; block A level 2 column rebar complete, awaiting inspection |
 | Deliveries | C30/37 ready-mix 46 m³ (note no. …); Ø16 rebar 12 t |
 | Instructions | Supervisor: block A stair rebar to be corrected to revision C |
 | Inspections | Block B level 4 slab pour approved; 6 cube samples taken |
 | Delays | Rain 1.50 h, concrete crew of 6 (F-0412) · Crane waiting 0.75 h, formwork crew of 18 (F-0416) |
 | Photos | F-0412 … F-0420 |
 
-Multiply the waiting time by the number of people: rain 6 × 1.50 = 9.0, crane 18 × 0.75 = 13.5 man-hours. That day lost **2.25 hours** and **22.5 man-hours** in total. "Work was disrupted by rain" does not support a claim; these two lines do.
+The 51 people are found like this: formwork 18 + 10 − 4 = 24, other crews 12 + 6 + 4 + 5 = 27. Nobody in these crews appears on two lists; if someone did, they would also be subtracted once.
+
+Multiply the waiting time by the number of people: rain 6 × 1.50 = 9.0, crane 18 × 0.75 = 13.5 person-hours. Waiting that day came to **22.5 person-hours**. Instead of "work was disrupted by rain", write the time, the crew and the number of people. The sum changes if part of the crew moves to other work: [the crane waited two hours, what about the crew?](/en/posts/crane-waiting-time-and-crew)
+
+"Completed" and "accepted" are two stages. If the work is done but not inspected, add "awaiting inspection" to the line.
 
 ## Tracing one delay
 
 | Date | Document | Content |
 |---|---|---|
 | 10 August | Daily report | Rain 10:15–11:45, pour start moved to 12:30, F-0412 |
-| 10 August | Pour approval form | Approval time and weather note match the report |
+| 10 August | Pre-pour check form | Approval time and weather note match the report |
 | 11 August | Delay notice | Refers to the notice clause, report and photo attached |
 | 14 August | Weekly programme | Float of the block B level 4 pour: 0 days, effect half a day |
 | 31 August | Monthly claim file | Sum of days with the same cause and effect on the critical path |
 
-The value of the chain is its consistency: if the time, area and photo number are the same in all five documents, there is little left to dispute. The notice period differs by contract; learn it in the first week and write it at the top of the template.
+The time, area and photo number must be the same in all five documents; if they differ, correct that first. The notice period differs by contract; learn it in the first week and write it at the top of the template.
 
 ## Common mistakes
 
-1. **Writing it the next day.** If the report is not written the same day, details are lost and its value as evidence drops.
-2. **Vague wording.** "Works continued" says nothing. Write the area, quantity and crew.
+1. **Writing it the next day.** Headcount and times can be checked on site the same day; the next day they are only remembered.
+2. **Vague wording.** Instead of "works continued", write the area, quantity and crew.
 3. **Leaving delays out.** A delay omitted "to avoid trouble" will be ignored later when time is claimed.
 4. **Keeping photos separate.** A photo not linked to the report invites argument about which day and which work it shows.
 5. **Copying the subcontractor's figures.** Count crews on site; payments and productivity depend on it.
@@ -101,6 +108,3 @@ At least until the final account and final acceptance are complete, and usually 
 
 **[Download the daily site report template (.xlsx)](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx)** · [All templates](/en/templates)
 
-## In short
-
-A good daily report is short, concrete and written the same day: how many people, which work, which materials, which instructions, which delays. Five minutes today can settle a payment or time dispute on a single page months later.

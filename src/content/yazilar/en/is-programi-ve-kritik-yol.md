@@ -1,14 +1,17 @@
 ---
-title: "The critical path in a programme"
-description: "From the work breakdown structure to dependencies, from duration estimates to the critical path: how to build a work programme that is actually used on site, and how to keep it up to date."
-answer: "The critical path is the longest chain of dependent activities in a work programme; any delay on it delays project completion directly. A usable programme is built by setting up the work breakdown structure (WBS), defining dependencies and durations, finding the critical path, levelling resources and updating against a baseline regularly."
+title: "How float affects a 15-day floor cycle"
+seo: "The critical path in a programme"
+description: "Work out the float in a 15-day floor programme. Compare how formwork and service delays affect the finish date."
+answer: "A delay shorter than an activity's float does not move the finish date if other conditions stay the same. In the example, preparing the service sleeves has four days of float, so a two-day delay leaves the 15-day finish unchanged. Formwork is on the critical path, so the same delay moves the finish to day 17. The critical path is the chain of activities with zero total float."
 date: 2026-05-15
-updated: 2026-12-21
+updated: 2026-12-22
 category: Planlama
 tags: [work-programme, critical-path, CPM, Primavera, planning]
 ---
 
-On most projects, the work programme is a Gantt chart attached to the tender file and then forgotten. Yet when built correctly, it is the only tool that shows **which task's delay will delay the project**. In this post I summarise the order I use on site.
+In the example the floor takes 15 days and the service sleeves have four days of float. If other conditions stay the same, a two-day delay there does not change the finish date. Apply the same delay to a critical activity: if the formwork is two days late, the floor finishes on day 17.
+
+The programme shows which activities can slip without delaying completion, provided [the logic and calendars are up to date](https://www.gao.gov/assets/d1689G.pdf).
 
 ## 1. Work breakdown structure (WBS)
 
@@ -24,7 +27,7 @@ Duration = quantity ÷ (number of crews × crew productivity). The productivitie
 
 ## 4. The critical path
 
-The critical path is the chain of activities from start to finish **with zero float**. Each day of delay on this chain pushes the finish date by one day. In practice you need to watch not only the critical path but also "near-critical" activities with a few days of float; a small disruption makes them critical.
+The critical path is the chain of activities from start to finish **with zero total float**. Without date constraints or differing calendars, each day of delay on this chain pushes the finish date by one day. In practice you need to watch not only the critical path but also "near-critical" activities with a few days of float; a small disruption makes them critical.
 
 ### Example with six activities
 
@@ -39,11 +42,11 @@ Split the structural work of one floor into six activities. Durations are workin
 | E Slab rebar and sleeve fixing | C, D | 4 | 10 | 14 | 10 | 14 | **0** |
 | F Slab concrete | E | 1 | 14 | 15 | 14 | 15 | **0** |
 
-**Forward pass:** ES is the largest EF of the predecessors; EF = ES + duration. E waits for C (10) and D (6), so it starts on day 10. **Backward pass:** LF is the smallest LS of the successors; LS = LF − duration. **Float** = LS − ES.
+**Forward pass:** ES is the largest EF of the predecessors; EF = ES + duration. E waits for C (10) and D (6), so it starts on day 10. **Backward pass:** LF is the smallest LS of the successors; LS = LF − duration. **Total float** = latest start (LS) − earliest start (ES); it is the time that can be used without changing the finish date. **Free float** is the delay that does not affect the earliest start of the next activity: for D it is 10 − 6 = 4 days. The [crane waiting example](/en/posts/crane-waiting-time-and-crew) shows three outcomes of a two-hour stop, depending on float.
 
-The critical path is **A–B–C–E–F** and the floor takes 15 days. If the sleeves are four days late the floor is not delayed; on the fifth day the critical path moves to D. One day lost on formwork goes straight to day 16.
+The critical path is **A–B–C–E–F** and the floor takes 15 days. If the sleeves are four days late the floor is not delayed; on the fifth day the critical path runs through D. A two-day delay in formwork moves the finish to day 17.
 
-The table sets the plan; using it is a chain. Enter the critical activities with headcounts in the **[three-week look-ahead template](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, record what happened by the hour in the [daily report](/en/posts/daily-site-report-guide), and read its value at month end with [earned value](/en/posts/earned-value-analysis-evm).
+Enter the activities on A–B–C–E–F with headcounts in the **[three-week look-ahead template](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, record what happened by the hour in the [daily report](/en/posts/daily-site-report-guide), and read its value at month end with [earned value](/en/posts/earned-value-analysis-evm).
 
 ## 5. Resource levelling
 
@@ -51,7 +54,7 @@ A programme that looks right by its dependencies cannot be executed if it needs 
 
 ## 6. Baseline and updates
 
-The approved programme is frozen as the **baseline**. Then each week or month, actual start and finish dates and remaining durations are entered. Comparing the baseline with the current programme shows where the delay began; it is also the strongest document in extension of time claims.
+The approved programme is frozen as the **baseline**. Then each week or month, actual start and finish dates and remaining durations are entered. Comparing the baseline with the current programme shows where the delay began and is attached to extension of time claims.
 
 ## Common mistakes
 
@@ -80,8 +83,6 @@ If the contract is silent, it is disputed. In practice many contracts treat floa
 Usually monthly, alongside the payment cycle; every two weeks on fast-moving work. Each update records actual dates, re-estimates remaining durations and compares against the baseline.
 
 **Primavera or MS Project?**
-Primavera P6 is common on large, multi-party projects and MS Project on mid-sized work. The logic matters more than the tool: the right breakdown, the right dependencies and regular updates.
+Primavera P6 is common on large, multi-party projects and MS Project on mid-sized work. In both, the result depends on the breakdown, dependencies and updates you enter.
 
-## In short
-
-A good work programme is built with a breakdown consistent with cost, correct dependencies, productivity-based durations and regular updates. I explain the step from programme to cash flow in the [cash flow and S-curve post](/en/posts/cash-flow-and-s-curve).
+For the step from programme to monthly spend, see the [cash flow and S-curve post](/en/posts/cash-flow-and-s-curve).

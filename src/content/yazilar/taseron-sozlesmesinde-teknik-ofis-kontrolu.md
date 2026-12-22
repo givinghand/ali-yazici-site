@@ -1,18 +1,21 @@
 ---
-title: "Taşeron sözleşmesinde 8 kontrol"
-description: "Kapsam, birim fiyat listesi, ölçüm kuralı, kesintiler, ödeme vadesi, fiyat farkı, iş programı ve kalite: taşeron sözleşmesi imzalanmadan önce teknik ofisin bakması gerekenler."
-answer: "Taşeron sözleşmesi imzalanmadan önce teknik ofis sekiz maddeyi kontrol etmeli: kapsam ve ara yüzler, birim fiyat listesi, ölçüm kuralı, kesintiler ve teminat, ödeme vadesi, fiyat farkı, iş programı ve gecikme hükümleri, kalite yükümlülükleri. Hakediş döneminde çıkan tartışmaların çoğu bu maddelerdeki boşluklardan doğar."
+title: "Taşeron sözleşmesinde imzadan önce sekiz kontrol"
+seo: "Taşeron sözleşmesinde 8 kontrol"
+description: "Taşeron sözleşmesinde imzadan önce ölçü birimi, kapsam, fiyat değişimi ve bildirim süreleri için sekiz kontrol."
+answer: "İmzadan önce sekiz maddeye bakılır: kapsam ve sorumluluk sınırları, birim fiyat listesi, ölçüm kuralı, kesintiler ve teminat, ödeme vadesi, fiyat değişimi, iş programı ve bildirim süreleri, kalite. Her kalemin kapsamı, ölçü birimi ve dayanak belgesi yan yana yazılırsa uyuşmazlık yaratabilecek farklar imzadan önce görülür."
 date: 2026-07-31
-updated: 2026-12-21
+updated: 2026-12-22
 category: Planlama
 tags: [taşeron, sözleşme, teknik-ofis, hakediş, satın-alma]
 ---
 
-Taşeron sözleşmesi çoğu zaman satın alma ve hukuk biriminin işi gibi görülür. Oysa hakediş döneminde çıkan tartışmaların çoğu, sözleşmedeki **teknik boşluklardan** doğar. İmzadan önce teknik ofisin şu sekiz maddeye bakması, aylarca sürecek tartışmaları önler.
+Ana sözleşmede m³, taşeron teklifinde m² üzerinden fiyatlanan bir iş düşünün. Kalınlık değişirse maliyeti kim üstlenecek? İmzadan önce her kalemin kapsamını, ölçü kuralını ve dayanak belgesini yan yana yazın.
 
-## 1. Kapsam ve ara yüzler
+Aşağıdaki sekiz kontrol, uyuşmazlık yaratabilecek ölçü ve kapsam farklarını görünür kılar.
 
-Taşeronun yapacağı iş kadar, **yapmayacağı** iş de yazılmalı. İskele kimde, malzeme nakli ve kat dağıtımı kimde, atık ve temizlik kimde? İki taşeronun kesiştiği yerler (örneğin kaba inşaat ile ince işler arası) en sık tartışma konusudur; ara yüz tablosu bu yüzden önemlidir.
+## 1. Kapsam ve sınırlar
+
+Taşeronun yapacağı iş kadar, **yapmayacağı** iş de yazılmalı. İskele kimde, malzeme nakli ve kat dağıtımı kimde, atık ve temizlik kimde? İki taşeronun kesiştiği yerleri (örneğin kaba inşaat ile ince işler arası) iş kapsamı ve sorumluluk matrisinde ayrı satır olarak yazın.
 
 En çok tartışılan üç ortak kaynak için sözleşmenin ekine şu matris konabilir. Örnek, kalıp taşeronu ile ana yüklenici arasındaki sınırı gösterir:
 
@@ -22,15 +25,17 @@ En çok tartışılan üç ortak kaynak için sözleşmenin ekine şu matris kon
 | İskele | Cephe iskelesini kurar ve söker | Kalıp altı ve çalışma iskelesini kendi kurar | Cephe iskelesinde değişiklik yalnızca ana yüklenicinin onayıyla |
 | Enerji | Kat panosuna kadar getirir | Panodan sonraki kablo, uzatma ve aydınlatma | Tüketim sayaçla ölçülür, kesinti hakedişte ayrı satırdır |
 
-Son sütun en önemlisidir: "vinç ana yükleniciye ait" cümlesi, vinci kimin ne kadar bekleyeceğini söylemez.
+Son sütunu boş bırakmayın: "vinç ana yükleniciye ait" cümlesi, vinci kimin ne kadar bekleyeceğini söylemez.
 
 ## 2. Birim fiyat listesi
 
 Her kalemin tanımı ana sözleşmedeki pozla uyumlu olmalı. Tanımda neyin dahil olduğu açık değilse, hakedişte "bu fiyatın içinde değildi" tartışması başlar. Listede bulunmayan işler için yeni fiyatın nasıl belirleneceği de yazılmalı; süreci [ek iş yazısında](/yazilar/ek-is-ve-yeni-birim-fiyat) anlattım.
 
+Birden fazla teklif varsa fiyatlardan önce kapsamı eşitleyin; [iki montaj teklifinin karşılaştırması](/yazilar/montaj-teklifi-karsilastirma) sıralamanın nasıl değiştiğini gösterir.
+
 ## 3. Ölçüm kuralı
 
-Metraj hangi kurala göre yapılacak? Boşluk düşümü, fire, ölçü birimi (m², m³, ton, adet) ana sözleşmeyle aynı mı? Ana sözleşmede m³ ödenen bir işin taşerona m² ödenmesi, maliyet takibini bozar.
+Metraj hangi kurala göre yapılacak? Boşluk düşümü, fire, ölçü birimi (m², m³, ton, adet) ana sözleşmeyle aynı mı? Ana sözleşmede m³, taşeronda m² ödenen bir iş için dönüşüm kuralı yazılmamışsa maliyet karşılaştırması güçleşir. Kalınlığı ve kabul edilen toleransı aynı satıra yazın.
 
 ## 4. Kesintiler ve teminat
 
@@ -40,13 +45,13 @@ Teminat oranı, iade koşulu, avans ve mahsup yöntemi, ortak gider kesintileri 
 
 Taşeron ödeme vadesi, ana sözleşmedeki hakediş tahsilat vadesiyle birlikte düşünülmeli. Taşerona ana işverenden önce ödeme yapılması, [nakit akışında](/yazilar/nakit-akisi-ve-s-egrisi) açık yaratır.
 
-## 6. Fiyat farkı
+## 6. Fiyat değişimi
 
-Uzun süreli işlerde taşeron da fiyat farkı talep eder. Hangi endeksle, hangi temel ayla ve hangi formülle hesaplanacağı yazılı değilse tartışma kaçınılmazdır. Ana sözleşmeyle aynı mantığı kullanmak, riski dengeler. Formülün iki türü [fiyat farkı yazısında](/yazilar/fiyat-farki-nasil-hesaplanir) yan yana; imzadan önce aynı tutarı [araçta](/araclar/fiyat-farki) iki yöntemle hesaplayıp farkı görün.
+Uzun süreli işlerde fiyat değişimlerinin nasıl ele alınacağını taraflar önceden belirlemeli. Fiyat farkı ödenecekse endeksi, temel ayı ve formülü yazın; ödenmeyecekse bunu da açıkça belirtin. Formülün iki türü [fiyat farkı yazısında](/yazilar/fiyat-farki-nasil-hesaplanir) yan yana; imzadan önce aynı tutarı [araçta](/araclar/fiyat-farki) iki yöntemle hesaplayıp farkı görün.
 
 ## 7. İş programı ve gecikme
 
-Taşeronun iş programı ana programla uyumlu olmalı; ara teslim tarihleri ve gecikme cezaları açıkça belirtilmeli. Gecikmenin taşerondan mı, ana yükleniciden mi kaynaklandığını ayırmak için kayıt yükümlülükleri (günlük rapor, puantaj) tanımlanmalı.
+Taşeronun iş programı ana programla uyumlu olmalı; ara teslim tarihleri ve gecikme cezaları açıkça belirtilmeli. Gecikmenin taşerondan mı, ana yükleniciden mi kaynaklandığını ayırmak için kayıt yükümlülükleri (günlük rapor, puantaj) tanımlanmalı. Gecikme ve değişiklik bildirimleri için süre ve bildirim adresini de bu maddeye ekleyin.
 
 ## 8. Kalite
 
@@ -54,18 +59,30 @@ Kalite kontrol noktaları, numune ve test sorumluluğu ile onay formları sözle
 
 ## İmzadan önce hızlı kontrol
 
-- Kapsam ve ara yüz tablosu sözleşmenin eki mi?
+- Kapsam ve sorumluluk matrisi sözleşmenin eki mi?
 - Birim fiyat listesindeki her pozun tanımı ana sözleşmeyle uyumlu mu?
 - Ölçüm kuralı yazılı ve ana sözleşmedeki kuralla aynı mı?
 - Kesinti listesi ve teminat oranı açık mı?
 - Ödeme vadesi ana sözleşmedeki tahsilat süresiyle dengeli mi?
-- Fiyat farkı hükmü var mı, varsa ana sözleşmedekiyle uyumlu mu?
+- Fiyat değişimi maddesi yazıldı mı, ana sözleşmedekiyle farkı not edildi mi?
 - Ara hedef tarihleri ve gecikme cezası iş programına bağlı mı?
+- Kalite kontrol noktaları, numune sorumluluğu ve bildirim süreleri yazılı mı?
+
+### Hakediş belgelerinin kontrolü
+
+Taşeronun her dönem getireceği belgeleri ve kontrol eden kişiyi sözleşme ekinde gösterin:
+
+| Belge | Hazırlayan | Kontrol eden |
+|---|---|---|
+| İmzalı ataşman ve metraj | Taşeron saha sorumlusu | Teknik ofis mühendisi |
+| Kalite kontrol formları | Taşeron | Kalite sorumlusu |
+| Bordro, banka dekontu, SGK belgeleri | Taşeron muhasebesi | Ana yüklenici muhasebesi |
+| Ek iş talimatı ve onaylı fiyat | Şantiye şefi | Proje müdürü |
 
 ## Sık sorulan sorular
 
 **Taşeron sözleşmesinde en sık eksik kalan madde nedir?**
-Ara yüzler. İki taşeronun kesiştiği işlerde kimin ne yapacağı yazılmazsa, iskele, nakliye, temizlik ve rötuş gibi işler her ay tartışma konusu olur.
+İki taşeronun kesiştiği işler. İskele, nakliye, temizlik ve rötuşu kimin yapacağı yazılmazsa iki teklifte de fiyatı bulunmayabilir.
 
 **Ana sözleşme ile taşeron sözleşmesi neden uyumlu olmalı?**
 Ana yüklenici işverene karşı hangi kural ve sürelerle bağlıysa, taşerondan da aynısını isteyebilmelidir. Ölçüm kuralı ya da ödeme vadesi farklıysa aradaki risk ana yüklenicinin üstünde kalır.
@@ -74,8 +91,6 @@ Ana yüklenici işverene karşı hangi kural ve sürelerle bağlıysa, taşerond
 Yalnızca bitiş tarihine değil, kritik ara hedeflere de bağlanmalı ve iş programına referans vermelidir. Uygulanabilir olması için oranın makul ve ölçülebilir olması gerekir.
 
 **Taşeronu sahada nasıl yönetirim?**
-Sözleşme yalnızca başlangıçtır. Hakediş ve belge kapısı, erken uyarı göstergeleri ve yaptırım merdiveniyle kurulan sistem [şantiye taşeron yönetim prosedürü](/yazilar/santiye-taseron-yonetim-proseduru) yazısında ayrıntılı olarak anlatılıyor.
+İlerleme, belge ve uyuşmazlık takibinin nasıl kurulacağı [taşeron takip prosedürü](/yazilar/santiye-taseron-yonetim-proseduru) yazısında.
 
-## Kısaca
-
-İyi bir taşeron sözleşmesi, hakediş masasındaki tartışmayı imzadan önce bitirir. Teknik ofisin bu sekiz maddeyi kontrol etmesi, birkaç saatlik işle aylarca süren uyuşmazlıkları önler. Bu yazı genel bir kontrol listesidir; hukuki değerlendirme yerine geçmez.
+<p class="fine">Genel bir teknik kontrol listesidir; hukuki değerlendirme yerine geçmez.</p>

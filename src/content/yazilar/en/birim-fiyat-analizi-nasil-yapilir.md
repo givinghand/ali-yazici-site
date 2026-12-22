@@ -1,14 +1,17 @@
 ---
-title: "How to build a unit rate analysis"
-description: "From material, labour and plant inputs to a unit rate: analysis structure, productivity and waste assumptions, overheads and profit, and keeping analyses up to date."
-answer: "A unit rate analysis builds an item's price from material, labour and plant inputs: each input quantity (including productivity and waste) is multiplied by its unit price, then overheads and profit are added. Its value is showing what changed when the price changes; it backs bids, variations and subcontractor negotiations."
+title: "How crew output affects the unit rate"
+seo: "How to build a unit rate analysis"
+description: "How do labour and the total unit rate change when daily output falls from 16 m² to 12 m²? Follow the calculation in Excel."
+answer: "A unit rate analysis shows the share of materials, labour and plant in the rate on separate lines, then adds overheads and profit. In the tiling example, when daily output falls from 16 m² to 12 m², unit labour rises from TRY 356.25 to TRY 475 and the unit rate from TRY 1,159.92 to TRY 1,312.81."
 date: 2026-03-20
-updated: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
 tags: [unit-rate, analysis, tender, cost, technical-office]
 ---
 
-The price of a work item is a single line as a figure; but behind it there is an **analysis**. The analysis shows why the figure is what it is and explains what changed when the price changes. In tenders, in additional work and in subcontractor negotiations it answers the same question: *what is this price based on?*
+A unit rate shows what one measured unit of work costs. The breakdown explains how materials, labour and plant contribute. When the same crew completes less area, unit labour cost goes up: in the example daily output falls by a quarter and, with material prices unchanged, the unit rate rises from TRY 1,159.92 to **TRY 1,312.81**.
+
+In tenders, variations and subcontractor negotiations this **unit rate analysis** is what supports the price.
 
 ## Structure of the analysis
 
@@ -20,21 +23,21 @@ A unit rate analysis consists of three input groups:
 
 **Overheads and profit** are added to the sum of these three. In public works, the logic of the official unit price books guides the structure of rates and analyses; in the private sector, the company's own actual data should be the basis.
 
-## Productivity
+## Daily output and price
 
-Material quantities come from the drawings; disputes mostly arise over **productivity**. How many square metres of formwork a crew erects per day changes with storey height, number of repetitions, weather and equipment. Updating the productivity assumption with actual data from site turns the analysis from a guess into a measurement.
+How does a crew's daily output affect the price? Material quantities are measured from the drawings; labour rests on an assumed **output**. How many square metres of formwork a crew erects per day changes with storey height, number of repetitions, weather and equipment. Update the assumption with the daily records from site.
 
 ## Waste and losses
 
-It is easy to pass over waste with "let's put 5%", but the difference by item is large: pump and formwork losses in ready-mix concrete, cutting offcuts and laps in reinforcement, cutting and breakage in tiles. A justified waste rate for each item improves the accuracy of both the tender and purchasing.
+Waste has a different cause in each item: pump and formwork losses in ready-mix concrete, cutting offcuts and laps in reinforcement, cutting and breakage in tiles. Instead of one general percentage, write a waste rate and its reason for each item.
 
 ## Overheads and profit
 
-Site overheads (staff, site office, energy, insurance, bond costs) and head office costs are distributed over the unit rates. The profit rate is set by the market and the level of risk. In the cost engines on this site I left profit selectable from 0% to 35%, because it comes not from the analysis but from **a commercial decision**.
+Site overheads (staff, site office, energy, insurance, bond costs) and head office costs are distributed over the unit rates. The profit rate is set by the market and the level of risk. In the tools on this site profit can be set from 0% to 35%, because it is **a commercial decision** and not a result of the analysis.
 
-## Keeping the analysis alive
+## Updating the analysis
 
-If an analysis is done once and left, it loses its validity within a few months. It needs updating as material prices and labour costs change. A practical way: link the inputs to index groups (cement and concrete, iron and steel, labour and so on) and update the analysis automatically as the index changes. The [structural frame cost engine](/en/tools/structural-frame-cost) updates its unit rates this way, using Yİ-ÜFE and TÜFE.
+The analysis needs updating as material prices and labour costs change. One way is to link the inputs to index groups (cement and concrete, iron and steel, labour). The [structural frame cost tool](/en/tools/structural-frame-cost) updates its unit rates this way, using Yİ-ÜFE and TÜFE.
 
 ## Example: wall tiling
 
@@ -52,17 +55,17 @@ The figures are example values chosen to show the method; replace them with your
 | Overheads and profit | 25% | 231.98 |
 | **Unit rate (excl. VAT)** | | **1,159.92** |
 
-Now change one assumption: if the crew lays **12 m²** a day instead of 16, unit labour rises to TRY 475 and the unit rate becomes **TRY 1,312.81**. A 25% error in productivity moves the price by about **13%**, no less than the same error in material prices. In the template these two results sit in cells F19 (16 m²/day) and F22 (12 m²/day), and the difference of **TRY 152.89/m²** in F23.
+Now change one assumption: if the crew lays **12 m²** a day instead of 16, unit labour rises to TRY 475 and the unit rate becomes **TRY 1,312.81**. The unit rate rises by about **13%**. In the template these two results sit in cells F19 (16 m²/day) and F22 (12 m²/day), and the difference of **TRY 152.89/m²** in F23.
 
-That is why the first question in a negotiation should be "what productivity did you assume?"
+So the first question about a subcontractor's quote should be: "How many m² a day did you assume, and on which job did you measure it?"
 
 ### Effect on the programme
 
-For 2,000 m² of tiling, 152.89 × 2,000 means **TRY 305,780** of extra cost. Duration changes too: 125 crew-days at 16 m²/day, 167 at 12 m²/day. With five crews that is 34 days instead of 25. If there is no float in the [programme](/en/posts/construction-schedule-and-critical-path), the nine days push the finish date, and the TRY 305,780 is added to that month's spend in the [cash flow](/en/posts/cash-flow-and-s-curve).
+For 2,000 m² of tiling, 152.89 × 2,000 means **TRY 305,780** of extra cost. Duration changes too: 2,000 ÷ 16 = 125 crew-days at 16 m²/day, and 2,000 ÷ 12 = 166.7, rounded up to 167 crew-days, at 12 m²/day. With five crews that is 125 ÷ 5 = 25 days against 167 ÷ 5 = 33.4, so 34 working days. If there is no float in the [programme](/en/posts/construction-schedule-and-critical-path), the nine days push the finish date, and the TRY 305,780 is added to that month's spend in the [cash flow](/en/posts/cash-flow-and-s-curve).
 
 ### Profit on which base?
 
-The 25% in the table is a single line applied to the **direct cost** of TRY 927.94. Split it into two lines and the base changes: overheads of 15% (TRY 139.19) come first and profit is calculated on top. A profit of 8.7% on TRY 1,067.13 is TRY 92.79, and the result is again TRY 1,159.92. Mistaking the same 25% for a margin on the selling price is common; TRY 231.98 is 20% of the selling price. Write the base next to the percentage in your bid.
+The 25% in the table is a single line applied to the **direct cost** of TRY 927.94. Split it into two lines and the base changes: overheads of 15% (TRY 139.19) come first and profit is calculated on top. The remaining profit of TRY 92.79 is about 8.70% of TRY 1,067.13, and the total is again TRY 1,159.92. Round the rate to 8.7% and multiply back and you get TRY 92.84, so work from the amount. Mistaking the same 25% for a margin on the selling price is common; TRY 231.98 is 20% of the selling price. Write the base next to the percentage in your bid.
 
 ### Ready-made template
 
@@ -93,6 +96,3 @@ At least monthly when input prices move quickly. For index-based updates, the lo
 **How is a new rate set for a variation?**
 First derive it from similar items in the contract; if there are none, build an analysis with the structure in this post and submit it for the client's approval. The process is in [variations and new unit rates](/en/posts/variations-and-new-unit-rates).
 
-## In short
-
-A good analysis consists of a measurable quantity, realistic productivity, justified waste and a clear overhead–profit structure. Such an analysis is also the strongest basis in a price negotiation.

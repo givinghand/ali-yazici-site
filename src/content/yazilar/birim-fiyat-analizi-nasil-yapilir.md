@@ -1,14 +1,17 @@
 ---
-title: "Birim fiyat analizi nasıl yapılır?"
-description: "Malzeme, işçilik ve makine girdilerinden birim fiyata: analiz yapısı, verim ve fire varsayımları, genel gider ve kâr, analizlerin güncel tutulması."
-answer: "Birim fiyat analizi, bir iş kaleminin birim fiyatını malzeme, işçilik ve makine girdilerinden kurar: her girdi miktarı (verim ve fire dahil) birim fiyatıyla çarpılır, toplama genel gider ve kâr eklenir. Analizin değeri, fiyat değiştiğinde neyin değiştiğini göstermesidir; teklif, ek iş ve taşeron pazarlığında dayanak olur."
+title: "Ekip günde 16 yerine 12 m² yaparsa fiyat nasıl değişir?"
+seo: "Birim fiyat analizi nasıl yapılır?"
+description: "Günlük üretim 16 m²’den 12 m²’ye düştüğünde işçilik ve toplam birim fiyat nasıl değişir? Hesabı Excel’de izleyin."
+answer: "Birim fiyat analizi; malzeme, işçilik ve makinenin birim fiyattaki payını ayrı satırlarda gösterir, toplama genel gider ve kârı ekler. Örnekteki seramik işinde günlük üretim 16 m²’den 12 m²’ye düşünce birim işçilik 356,25 TL’den 475 TL’ye, birim fiyat 1.159,92 TL’den 1.312,81 TL’ye çıkar."
 date: 2026-03-20
-updated: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
 tags: [birim-fiyat, analiz, teklif, maliyet, teknik-ofis]
 ---
 
-Bir iş kaleminin fiyatı, rakam olarak tek satırdır; ama arkasında bir **analiz** vardır. Analiz, o rakamın neden o olduğunu gösterir ve fiyat değiştiğinde neyin değiştiğini açıklar. Teklifte, ek işte ve taşeron pazarlığında aynı soruya cevap verir: *Bu fiyat neye dayanıyor?*
+Aynı ekip daha az alan tamamladığında birim işçilik maliyeti yükselir. Örnekte günlük üretim dörtte bir azalıyor. Malzeme fiyatları sabitken toplam birim fiyat 1.159,92 TL’den **1.312,81 TL**’ye çıkıyor.
+
+**Birim fiyat analizi**; malzeme, işçilik ve makinenin birim fiyattaki payını satır satır gösterir. Teklifte, ek işte ve taşeron görüşmesinde fiyatın dayanağı bu tablodur.
 
 ## Analizin yapısı
 
@@ -20,21 +23,21 @@ Bir birim fiyat analizi üç girdi grubundan oluşur:
 
 Bu üçünün toplamına **genel gider ve kâr** eklenir. Kamu işlerinde rayiç ve analiz yapısı için resmi birim fiyat kitaplarının mantığı yol göstericidir; özel sektörde ise firmanın kendi gerçekleşen verileri esas alınmalıdır.
 
-## Verim: analizin kalbi
+## Günlük üretim ve fiyat
 
-Malzeme miktarları paftadan gelir; tartışma çoğunlukla **verimde** çıkar. Bir ekibin günde kaç metrekare kalıp kurduğu; kat yüksekliği, tekrar sayısı, hava koşulları ve ekipmana göre değişir. Verim varsayımını sahadan gelen gerçekleşen verilerle güncellemek, analizi tahmin olmaktan çıkarır.
+Bir ekibin günlük üretimi fiyatı nasıl etkiler? Malzeme miktarları paftadan ölçülür; işçilik ise **verim** varsayımına dayanır. Bir ekibin günde kaç metrekare kalıp kurduğu; kat yüksekliği, tekrar sayısı, hava koşulları ve ekipmana göre değişir. Verim varsayımını sahadaki günlük kayıtlarla güncelleyin.
 
 ## Fire ve zayiat
 
-Fireyi "%5 koyalım" diye geçmek kolaydır, ama kalem bazında fark büyüktür: hazır betonda pompa ve kalıp kaybı, donatıda kesim artığı ve bindirme, seramikte kesim ve kırılma. Her kalem için gerekçeli bir fire oranı, hem teklifin hem satın almanın doğruluğunu artırır.
+Fire her kalemde farklı nedenle oluşur: hazır betonda pompa ve kalıp kaybı, donatıda kesim artığı ve bindirme, seramikte kesim ve kırılma. Tek bir genel oran yerine her kalemin fire oranını ve gerekçesini ayrı yazın.
 
 ## Genel gider ve kâr
 
-Şantiye genel giderleri (ekip, şantiye binası, enerji, sigorta, teminat maliyeti) ve firma merkez giderleri birim fiyatlara dağıtılır. Kâr oranı ise piyasa ve risk düzeyine göre belirlenir. Sitedeki hesap motorlarında kârı %0–35 aralığında seçmeli bıraktım; çünkü bu, analizden değil **ticari karardan** gelir.
+Şantiye genel giderleri (ekip, şantiye binası, enerji, sigorta, teminat maliyeti) ve firma merkez giderleri birim fiyatlara dağıtılır. Kâr oranı ise piyasa ve risk düzeyine göre belirlenir. Sitedeki hesap araçlarında kârı %0–35 aralığında seçmeli bıraktım; kâr oranı analizin değil **ticari kararın** sonucudur.
 
-## Analizi canlı tutmak
+## Analizi güncellemek
 
-Analiz bir kez yapılıp bırakılırsa, birkaç ay içinde geçerliliğini yitirir. Malzeme rayiçleri ve işçilik maliyeti değiştikçe güncellemek gerekir. Pratik bir yol: girdileri endeks gruplarına bağlamak (çimento ve beton, demir-çelik, işçilik gibi) ve endeks değiştikçe analizi otomatik güncellemek. [Kaba yapı maliyet motoru](/araclar/kaba-yapi-maliyet) birim fiyatları bu şekilde, Yİ-ÜFE ve TÜFE ile güncelliyor.
+Malzeme rayiçleri ve işçilik maliyeti değiştikçe güncellemek gerekir. Bunun için girdileri endeks gruplarına (çimento ve beton, demir-çelik, işçilik) bağlayabilirsiniz. [Kaba yapı maliyet aracı](/araclar/kaba-yapi-maliyet) birim fiyatları bu şekilde, Yİ-ÜFE ve TÜFE ile güncelliyor.
 
 ## Örnek: seramik kaplama
 
@@ -52,17 +55,17 @@ Rakamlar yöntemi göstermek için seçilmiş örnek değerlerdir; kendi rayiçl
 | Genel gider ve kâr | %25 | 231,98 |
 | **Birim fiyat (KDV hariç)** | | **1.159,92** |
 
-Şimdi tek bir varsayımı değiştirelim: ekip günde 16 değil **12 m²** yapıyorsa birim işçilik 475 TL'ye çıkar ve birim fiyat **1.312,81 TL** olur. Yani verimdeki %25'lik bir hata fiyatı yaklaşık **%13** değiştiriyor; malzeme fiyatındaki aynı oranda bir hatadan daha az değil. Şablonda bu iki sonuç F19 (16 m²/gün) ve F22 (12 m²/gün) hücrelerinde, aradaki **152,89 TL/m²** fark F23 hücresinde durur.
+Şimdi tek bir varsayımı değiştirelim: günlük üretim 16 m²’den **12 m²**’ye düşerse birim işçilik 475 TL'ye çıkar ve birim fiyat **1.312,81 TL** olur. Birim fiyattaki artış yaklaşık **%13**. Şablonda bu iki sonuç F19 (16 m²/gün) ve F22 (12 m²/gün) hücrelerinde, aradaki **152,89 TL/m²** fark F23 hücresinde durur.
 
-Bu yüzden pazarlıkta ilk sorulması gereken soru "verimi neye göre aldınız?" sorusudur.
+Taşeron teklifini görüşürken ilk soru şu olmalı: "Günlük üretimi kaç m² aldınız ve bunu hangi işte ölçtünüz?"
 
 ### Farkın programa etkisi
 
-2.000 m² seramikte 152,89 × 2.000 = **305.780 TL** ek maliyet demektir. Süre de değişir: 16 m²/gün verimle 125, 12 m²/gün verimle 167 ekip-gün gerekir. Beş ekiple bu 25 gün yerine 34 gün eder. Aradaki dokuz gün [iş programında](/yazilar/is-programi-ve-kritik-yol) bolluk yoksa bitişi öteler, 305.780 TL de [nakit akışında](/yazilar/nakit-akisi-ve-s-egrisi) o ayın harcamasına eklenir.
+2.000 m² seramikte 152,89 × 2.000 = **305.780 TL** ek maliyet demektir. Süre de değişir: 16 m²/gün verimle 2.000 ÷ 16 = 125 ekip-gün, 12 m²/gün verimle 2.000 ÷ 12 = 166,7, yukarı yuvarlanınca 167 ekip-gün gerekir. Beş ekiple 125 ÷ 5 = 25 gün, 167 ÷ 5 = 33,4, yani 34 iş günü eder. Aradaki dokuz gün [iş programında](/yazilar/is-programi-ve-kritik-yol) bolluk yoksa bitişi öteler, 305.780 TL de [nakit akışında](/yazilar/nakit-akisi-ve-s-egrisi) o ayın harcamasına eklenir.
 
 ### Kâr hangi tutar üzerinden?
 
-Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulanır. İki satıra ayırırsanız matrah değişir: önce %15 genel gider (139,19 TL) eklenir, kâr bunun üzerinden hesaplanır. 1.067,13 TL üzerinden %8,7 kâr 92,79 TL eder ve sonuç yine 1.159,92 TL olur. Aynı %25'i satış fiyatı üzerinden kâr marjı sanmak yaygın bir hatadır; 231,98 TL, satış fiyatının %20'sidir. Teklifte oranın yanına matrahını da yazın.
+Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulanır. İki satıra ayırırsanız matrah değişir: önce %15 genel gider (139,19 TL) eklenir, kâr bunun üzerinden hesaplanır. Geriye kalan 92,79 TL kârın 1.067,13 TL’ye oranı yaklaşık %8,70’tir ve toplam yine 1.159,92 TL olur. Oranı %8,7 diye yuvarlayıp geri çarparsanız 92,84 TL bulursunuz; bu yüzden tutarı esas alın. Aynı %25'i satış fiyatı üzerinden kâr marjı sanmak yaygın bir hatadır; 231,98 TL, satış fiyatının %20'sidir. Teklifte oranın yanına matrahını da yazın.
 
 ### Hazır şablon
 
@@ -93,6 +96,3 @@ Girdi fiyatlarının hızlı değiştiği dönemlerde en az ayda bir. Endekse ba
 **Ek işte yeni birim fiyat nasıl belirlenir?**
 Önce sözleşmedeki benzer pozlardan türetilir; benzer poz yoksa bu yazıdaki yapıyla analiz yapılır ve işverenin onayına sunulur. Süreç [ek iş ve yeni birim fiyat](/yazilar/ek-is-ve-yeni-birim-fiyat) yazısında.
 
-## Kısaca
-
-İyi bir analiz; ölçülebilir miktar, gerçekçi verim, gerekçeli fire ve açık bir genel gider–kâr yapısından oluşur. Böyle bir analiz, fiyat pazarlığında da en güçlü dayanaktır.

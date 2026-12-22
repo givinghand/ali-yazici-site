@@ -18,14 +18,14 @@ export async function ogCards(): Promise<OgCard[]> {
     { key: 'en', kicker: 'alikyazici.com', title: 'Calculate. Learn. Apply.', sub: 'Free calculators, a step-by-step guide, Excel templates and technical papers on construction cost and site management', lang: 'en' },
     { key: 'rehber', kicker: 'Rehber', title: 'Şantiye yöneticisi ve teknik ofis rehberi.', sub: 'İhaleden kesin hesaba, işin akışına göre yazılar, araçlar ve terimler', lang: 'tr' },
     { key: 'en-guide', kicker: 'Guide', title: 'Site manager and technical office guide.', sub: 'From tender to final account: posts, tools and terms in the order the work happens', lang: 'en' },
-    { key: 'sozluk', kicker: 'Sözlük', title: 'İnşaat yönetimi sözlüğü.', sub: 'Hakediş, metraj, fiyat farkı, kritik yol, EVM, ASRS ve daha fazlası', lang: 'tr' },
-    { key: 'en-glossary', kicker: 'Glossary', title: 'Construction management glossary.', sub: 'Payments, take-off, escalation, critical path, EVM, ASRS and more', lang: 'en' },
-    { key: 'sablonlar', kicker: 'Şablonlar', title: 'Ücretsiz inşaat Excel şablonları.', sub: 'Hakediş, günlük rapor, döküm onayı, nakit akışı, EVM, ek iş, RFI', lang: 'tr' },
-    { key: 'en-templates', kicker: 'Templates', title: 'Free construction Excel templates.', sub: 'Payments, daily report, pour approval, cash flow, EVM, variations, RFIs', lang: 'en' },
+    { key: 'sozluk', kicker: 'Sözlük', title: 'İnşaat yönetimi sözlüğü.', sub: 'Hakediş, metraj, fiyat farkı, kritik yol, EVM, AS/RS ve daha fazlası', lang: 'tr' },
+    { key: 'en-glossary', kicker: 'Glossary', title: 'Construction management glossary.', sub: 'Payments, take-off, escalation, critical path, EVM, AS/RS and more', lang: 'en' },
+    { key: 'sablonlar', kicker: 'Şablonlar', title: 'Ücretsiz inşaat Excel şablonları.', sub: 'Hakediş, günlük rapor, döküm kontrolü, nakit akışı, EVM, ek iş, RFI', lang: 'tr' },
+    { key: 'en-templates', kicker: 'Templates', title: 'Free construction Excel templates.', sub: 'Payments, daily report, pre-pour checks, cash flow, EVM, variations, RFIs', lang: 'en' },
     { key: 'yapi-maliyeti', kicker: 'Yapı maliyeti', title: 'Ev ve bina yapmak kaça mal olur?', sub: '100, 150, 200, 300 m² ev, apartman ve villa için resmî birim maliyetle hesap', lang: 'tr' },
     { key: 'en-building-cost', kicker: 'Building cost', title: 'What does it cost to build in Türkiye?', sub: 'Houses from 100 to 300 m², apartments and villas, from official unit costs', lang: 'en' },
-    { key: 'insaat-maliyet-endeksi', kicker: 'Maliyet endeksi', title: 'Aylık inşaat maliyet endeksi.', sub: 'Çimento, demir, kereste ve akaryakıttaki aylık ve yıllık değişim', lang: 'tr' },
-    { key: 'en-construction-cost-index', kicker: 'Cost index', title: 'Monthly construction cost index.', sub: 'Monthly and yearly change in cement, steel, timber and fuel', lang: 'en' },
+    { key: 'insaat-maliyet-endeksi', kicker: 'Maliyet endeksi', title: 'İnşaat maliyetlerinde aylık değişim.', sub: 'Çimento, demir, kereste ve akaryakıttaki aylık ve yıllık değişim', lang: 'tr' },
+    { key: 'en-construction-cost-index', kicker: 'Cost index', title: 'Monthly changes in construction costs.', sub: 'Monthly and yearly change in cement, steel, timber and fuel', lang: 'en' },
   ];
   const toolPath: Record<string, string> = { 'asrs-anahtar-teslim': 'asrs-turnkey', 'fiyat-farki': 'price-escalation', 'kaba-yapi-maliyet': 'structural-frame-cost', 'yapi-yaklasik-maliyet': 'building-unit-cost', 'yapi-denetim-bedeli': 'building-inspection-fee' };
   for (const t of tools.filter((x) => x.status !== 'planned')) {

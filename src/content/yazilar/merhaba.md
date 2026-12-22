@@ -1,34 +1,36 @@
 ---
-title: "Bu sitede neler olacak?"
-description: "Saha notları, maliyet motorları ve akademik çalışmalar için tek bir adres: sitenin amacı ve yakında gelecekler."
+title: "Bu siteyi neden kurdum?"
+seo: "Bu sitede neler olacak?"
+description: "Şantiyede kullandığım hesapları ve örnek dosyaları neden paylaşıyorum? İlk kez gelenler için araçlar ve rehber."
 date: 2026-01-09
-updated: 2026-12-21
+updated: 2026-12-22
 category: Duyuru
 tags: [duyuru, yol-haritası]
 ---
 
-Altı yılı aşkın süre boyunca İstanbul'da yüksek yapıda, Doha'da otoyolda, Auckland'da konut sahasında ve İzmir'de premium konut projesinde çalıştım. Her sahada aynı soruyla karşılaştım: **kalite, maliyet ve zaman aynı tabloda nasıl yönetilir?**
+Bir işin miktarını sahada ölçüp hakediş dosyasına taşıyana kadar birkaç farklı tablo açıyoruz. Bu sitede, kullandığım hesapların nasıl kurulduğunu göstermek ve aynı işi yapanların kendi sayılarını deneyebilmesini sağlamak istedim.
 
-Bu site, o sorunun etrafında biriken çalışmaların adresi.
+İstanbul, Doha, Auckland ve İzmir’deki projelerde çalışırken aynı üç kaydı yan yana tutmam gerekti: sahada ölçülen miktar, harcanan para ve programdaki tarih. Buradaki dosyalar o ihtiyaçtan çıktı. Bu yazı ilk kez 9 Ocak 2026’da yayımlandı; aşağıdaki listeler siteyle birlikte güncelleniyor.
 
-**İlk kez mi geldiniz?** En kısa yol [rehber](/rehber): ihaleden kesin hesaba sekiz aşamayı, her aşamanın dosyasını ve aracını sırayla gösterir.
+**İlk kez mi geldiniz?** En kısa yol [rehber](/rehber): ihaleden kesin hesaba yedi iş aşamasını, her aşamanın dosyasını ve aracını sırayla gösterir. Otomatik depo projeleri için ayrı bir bölüm var.
 
 ## Burada neler bulacaksınız
 
-- **Yazılar:** Sahadan notlar; planlama, hakediş, ihale ve kalite süreçlerinden çıkarılan dersler.
-- **Araçlar:** Teknik ofiste kullandığım hesapların tarayıcıda çalışan hâlleri: [kaba yapı](/araclar/kaba-yapi-maliyet), [yapı yaklaşık maliyeti](/araclar/yapi-yaklasik-maliyet), [fiyat farkı](/araclar/fiyat-farki) ve [ASRS depo](/araclar/asrs-anahtar-teslim).
-- **Şablonlar:** On bir [Excel dosyası](/sablonlar); hakedişten eksik–kusur listesine.
-- **Yayınlar:** Teknik makaleler, dergi yazıları ve University of Maryland'deki inşaat yönetimi çalışmaları.
+- **Yazılar:** Planlama, hakediş, ihale ve kalite üzerine örnek hesaplar ve saha notları.
+- **Araçlar:** Tarayıcıda çalışan beş hesap: [kaba yapı](/araclar/kaba-yapi-maliyet), [yapı yaklaşık maliyeti](/araclar/yapi-yaklasik-maliyet), [yapı denetim bedeli](/araclar/yapi-denetim-bedeli), [fiyat farkı](/araclar/fiyat-farki) ve [otomatik depo bütçesi](/araclar/asrs-anahtar-teslim).
+- **Şablonlar:** On bir [Excel dosyası](/sablonlar) ve kullanım örnekleri.
+- **Yayınlar:** Teknik çalışma metinleri; ilki otomatik depo yatırım maliyeti üzerine.
 
 ## Sürüm kaydı
 
 | Tarih | Yenilik |
 |---|---|
-| 21.12.2026 | Örnek dolu ve boş sayfalı 11 şablon, metraj cetveli, ASRS aracında depo tipine göre kapsam ve koridor–makine eşleşmesi, kaba yapıda birim fiyat girişi, yazılara çözümlü örnekler |
-| 18.12.2026 | ASRS maliyet modelinin ilk metni |
+| 22.12.2026 | Yapı denetim bedeli aracı, otomatik depo aracında alternatif depo bedeliyle geri ödeme hesabı, şablonlarda onay ve doğrulama durumları, yazıların tamamında metin düzenlemesi |
+| 21.12.2026 | 11 Excel şablonu ve kullanım örnekleri, metraj cetveli, otomatik depo aracında depo tipine göre kapsam, kaba yapıda birim fiyat girişi |
+| 18.12.2026 | Otomatik depo maliyet modelinin ilk çalışma metni |
 | 27.02.2026 | 2026 yapı yaklaşık birim maliyetleri |
 | 09.01.2026 | Sitenin ilk yazısı |
 
 ## Sıradaki adımlar
 
-İş programından nakit akışı ve S-eğrisi üreten araç geliştirme aşamasında; o gelene kadar [Excel şablonu](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx) aynı işi görür. Yeni yazılardan haberdar olmak için [RSS akışını](/rss.xml) takip edebilir ya da doğrudan [e-posta](mailto:akyaz0261@gmail.com) ile ulaşabilirsiniz.
+İş programından nakit akışı ve S-eğrisi üreten araç geliştirme aşamasında; o gelene kadar [Excel şablonunu](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx) kullanabilirsiniz. Yeni yazılardan haberdar olmak için [RSS akışını](/rss.xml) takip edebilir ya da doğrudan [e-posta](mailto:akyaz0261@gmail.com) ile ulaşabilirsiniz.

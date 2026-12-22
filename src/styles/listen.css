@@ -42,6 +42,12 @@
 
 .listen.done .ls-bar { animation: ls-done .9s var(--ease) }
 @keyframes ls-done { 40% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--acc) 35%, transparent) } }
+/* Tablo okuma seçimi: yalnız dinleme açıkken ve sayfada tablo varken görünür */
+.listen .ls-tbl { display: none; align-items: center; gap: 8px; margin: 8px 0 0 18px; min-height: 32px; padding: 0 12px; border: 1px solid var(--rule); border-radius: 999px; background: var(--paper); font: 500 13px/1 var(--body); color: var(--ink-2) }
+.listen.on .ls-tbl:not([hidden]) { display: inline-flex }
+.ls-tbl::before { content: ''; width: 9px; height: 9px; border: 1.5px solid currentColor; border-radius: 2px }
+.ls-tbl[aria-pressed=true] { color: var(--ink); border-color: var(--acc) }
+.ls-tbl[aria-pressed=true]::before { background: var(--acc); border-color: var(--acc) }
 .ls-note { margin: 8px 18px 0; font: 400 12.5px/1.4 var(--body); color: var(--ink-2) }
 
 /* Okunan blok */

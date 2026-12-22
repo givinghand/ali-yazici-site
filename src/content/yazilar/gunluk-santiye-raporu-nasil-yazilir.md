@@ -1,19 +1,21 @@
 ---
-title: "Günlük şantiye raporu nasıl yazılır?"
-description: "Günlük şantiye raporunda neler olmalı? Hava durumu, ekip ve ekipman sayıları, yapılan işler, gelen malzeme, talimatlar, gecikmeler ve fotoğraflar: örnek düzen, sık yapılan hatalar ve raporun hakediş ile gecikme taleplerindeki önemi."
-answer: "Günlük şantiye raporu, o gün sahada ne olduğunu kayda geçiren kısa belgedir. Tarih ve hava durumu, taşeron bazında ekip ve ekipman sayıları, bölge bölge yapılan işler, gelen malzeme, alınan talimatlar ve denetimler, yaşanan gecikme ve sorunlar ile fotoğrafları içerir. Aynı gün yazılır ve imzalanır; ek iş, hakediş ve süre uzatımı taleplerinde en güçlü dayanaklardan biridir."
+title: "İki vardiyada da çalışan işçiyi nasıl sayarsınız?"
+seo: "Günlük şantiye raporu nasıl yazılır?"
+description: "İki vardiyaya katılan personeli bir kez sayın. Beklemeleri, günlük imalatı ve teslimatları örnek saha raporunda izleyin."
+answer: "Vardiya toplamlarından iki vardiyada da çalışanlar bir kez düşülür: gündüz 18, akşam 10 ve ortak 4 kişi varsa sahada 24 farklı kalıpçı vardır. Günlük rapor; hava durumu, ekip ve ekipman sayısı, bölge bölge imalat, gelen malzeme, talimat, kontrol, bekleme ve fotoğrafları aynı gün kaydeder. Tamamlanan iş ile kabul edilen iş ayrı yazılır."
 date: 2026-08-10
-updated: 2026-12-21
+updated: 2026-12-22
 category: Saha notları
 tags: [şantiye-yönetimi, raporlama, doküman, hakediş, temel-bilgi]
 ---
 
-Şantiyede bugün olan biten, üç ay sonra bir hakediş ya da süre uzatımı tartışmasında yeniden sorulur: "O gün sahada kaç kişi vardı? Beton neden gecikti? Revizyon paftası ne zaman geldi?" Bu soruların cevabı, o gün yazılmış bir **günlük şantiye raporundadır**. Bu yazıda raporun neden önemli olduğunu ve nasıl yazılacağını anlatıyorum.
+Gündüz 18, akşam 10 kalıpçı çalıştı. Dört kişi her iki vardiyada da çalıştı. Günlük raporda **24 ayrı kalıpçı** var. Çalışılan toplam saati bulmak içinse her birinin giriş ve çıkışına bakmak gerekir.
+
+Bugünkü vardiya, imalat ve bekleme kayıtları üç ay sonra bir hakediş ya da süre talebinde yeniden açılır: O gün sahada kaç kişi vardı, beton neden gecikti, revizyon paftası ne zaman geldi?
 
 ## Günlük rapor neden önemli?
 
-- **Hafıza:** Şantiye hızlı akar; bir hafta önceki günü bile kayıt olmadan doğru hatırlamak zordur.
-- **Kanıt:** Ek iş, gecikme ve süre uzatımı taleplerinde o güne ait yazılı kayıt, sonradan hazırlanan her açıklamadan güçlüdür.
+- **Dayanak:** Ek iş, gecikme ve süre uzatımı taleplerinde o gün yazılmış kayıt kullanılır.
 - **Kontrol:** Taşeronun beyan ettiği ekip sayısı ile sahada sayılan arasındaki fark, ancak günlük kayıtla görünür.
 - **Planlama:** Gerçekleşen verimler, sonraki işlerin süre tahmininde en güvenilir veridir.
 
@@ -35,33 +37,37 @@ tags: [şantiye-yönetimi, raporlama, doküman, hakediş, temel-bilgi]
 | Bölüm | Örnek kayıt |
 |---|---|
 | Hava | 24 °C, 10:15–11:45 yağmur |
-| Ekip | Kalıp: gündüz 18, akşam 10 (4 kişi iki vardiyada) · Demir: 12 · Beton: 6 · Elektrik: 4 · Mekanik: 5 · Net 51 kişi |
-| Ekipman | Kule vinç 1 · Beton pompası 1 (12:30–17:00) |
-| Yapılan iş | B blok 4. kat döşeme betonu 46 m³; A blok 2. kat kolon donatısı tamamlandı |
+| Ekip | Kalıp: gündüz 18, akşam 10 (4 kişi iki vardiyada) · Demir: 12 · Beton: 6 · Elektrik: 4 · Mekanik: 5 · Sahadaki farklı çalışan sayısı 51 |
+| Ekipman | Kule vinç 1 · 1 beton pompası sahada 4 saat 30 dakika kaldı (12.30–17.00); fiilî pompalama 3 saat 10 dakika |
+| Yapılan iş | B blok 4. kat döşeme betonu 46 m³; A Blok, 2. kat kolon donatısı tamamlandı, kontrolü bekliyor |
 | Malzeme | C30/37 hazır beton 46 m³ (irsaliye no. …); Ø16 donatı 12 ton |
 | Talimat | Kontrol mühendisi: A blok merdiven donatısı revizyon C'ye göre düzeltilecek |
 | Denetim | B blok 4. kat döşeme döküm onayı verildi; 6 adet küp numune alındı |
 | Gecikme | Yağış 1,50 saat, beton ekibi 6 kişi (F-0412) · Vinç beklemesi 0,75 saat, kalıp ekibi 18 kişi (F-0416) |
 | Fotoğraf | F-0412 … F-0420 |
 
-Bekleme saatini kişi sayısıyla çarpın: yağış 6 × 1,50 = 9,0, vinç 18 × 0,75 = 13,5 adam-saat. O gün toplam **2,25 saat** ve **22,5 adam-saat** kayıp var. "Yağmur nedeniyle iş aksadı" cümlesi bir talebe dayanak olmaz, bu iki satır olur.
+51 kişi şöyle bulunur: kalıpta 18 + 10 − 4 = 24, diğer ekiplerde 12 + 6 + 4 + 5 = 27. Bu ekipler arasında iki listede birden adı geçen kimse yoktur; varsa o da bir kez düşülür.
+
+Bekleme saatini kişi sayısıyla çarpın: yağış 6 × 1,50 = 9,0, vinç 18 × 0,75 = 13,5 kişi-saat. O gün toplam **22,5 kişi-saat** bekleme var. Kayda "yağmur nedeniyle iş aksadı" yerine saati, ekibi ve kişi sayısını yazın. Ekibin bir bölümü başka işe geçerse hesap değişir: [vinç iki saat bekledi, peki ekip?](/yazilar/vinc-beklemesi-ve-ekip)
+
+"Tamamlandı" ile "kabul edildi" iki ayrı aşamadır. İmalat bittiyse ama kontrolü yapılmadıysa satıra "kontrolü bekliyor" ekleyin.
 
 ## Bir gecikmenin izi
 
 | Tarih | Belge | İçerik |
 |---|---|---|
 | 10 Ağustos | Günlük rapor | Yağış 10:15–11:45, döküm başlangıcı 12:30'a kaydı, F-0412 |
-| 10 Ağustos | Döküm onay formu | Onay saati ve hava notu rapordaki saatle aynı |
+| 10 Ağustos | Döküm kontrol formu | Onay saati ve hava notu rapordaki saatle aynı |
 | 11 Ağustos | Gecikme bildirimi | Sözleşmenin bildirim maddesine atıf, rapor ve fotoğraf ekli |
 | 14 Ağustos | Haftalık program | B blok 4. kat dökümünün bolluğu: 0 gün, etki yarım gün |
 | 31 Ağustos | Aylık talep dosyası | Aynı nedenli günlerin toplamı ve kritik yola etkisi |
 
-Zincirin değeri tutarlılığındadır: saat, bölge ve fotoğraf numarası beş belgede de aynıysa itiraz edecek yer kalmaz. Bildirim süresi sözleşmeden sözleşmeye değişir; ilk hafta öğrenilip şablonun üstüne yazılmalıdır.
+Beş belgede de saat, bölge ve fotoğraf numarası aynı olmalıdır; farklıysa önce o düzeltilir. Bildirim süresi sözleşmeden sözleşmeye değişir; ilk hafta öğrenilip şablonun üstüne yazılmalıdır.
 
 ## Sık yapılan hatalar
 
-1. **Ertesi gün yazmak.** Rapor aynı gün yazılmazsa ayrıntılar kaybolur ve belgenin kanıt değeri düşer.
-2. **Genel ifadeler.** "İşler devam etti" bir şey söylemez. Bölge, miktar ve ekip yazılmalı.
+1. **Ertesi gün yazmak.** Kişi sayısı ve saatler aynı gün sahada doğrulanabilir, ertesi gün yalnızca hatırlanır.
+2. **Genel ifadeler.** "İşler devam etti" yerine bölge, miktar ve ekip yazın.
 3. **Gecikmeyi yazmamak.** "Sorun çıkmasın" diye yazılmayan bir gecikme, ileride süre uzatımı istenirken yok sayılır.
 4. **Fotoğrafı ayrı tutmak.** Rapora bağlanmayan fotoğraf, hangi günü ve hangi işi gösterdiği tartışmalı hale gelir.
 5. **Taşeron beyanını kopyalamak.** Ekip sayısı sahada sayılmalı; hakediş ve verim hesabı buna dayanır.
@@ -101,6 +107,3 @@ En az kesin hesap ve kesin kabul tamamlanana kadar; uyuşmazlık ihtimaline kar�
 
 **[Günlük şantiye raporu şablonunu indir (.xlsx)](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx)** · [Tüm şablonlar](/sablonlar)
 
-## Kısaca
-
-İyi bir günlük rapor kısa, somut ve aynı gün yazılmıştır: kaç kişi, hangi iş, hangi malzeme, hangi talimat, hangi gecikme. Bugün beş dakika süren bu kayıt, aylar sonra bir hakediş ya da süre tartışmasını tek sayfada bitirebilir.

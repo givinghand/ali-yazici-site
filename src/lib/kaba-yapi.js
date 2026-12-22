@@ -11,6 +11,13 @@ export const FIYAT = { pb: { baz: 4250, idx: [['23.63', 1]] }, pp: { baz: 450, i
 export const BETON = { 'C25/30': 0.96, 'C30/37': 1, 'C35/45': 1.05, 'C40/50': 1.11 };
 // Temel ayrı hesaplanırsa: oturum alanı (toplam alan ÷ kat) başına eşdeğer beton kalınlığı (m), donatı (kg/m³) ve kalıp (m²/m²) kabulleri
 export const TEMEL = { dahil: null, tekil: { h: 0.25, d: 80, k: 0.8 }, surekli: { h: 0.35, d: 90, k: 1 }, radye: { h: 0.6, d: 100, k: 0.15 } };
+// Tarihli örnek: girdiler ve birim fiyatlar bu tarihte sabittir, endeks ilerleyince kendiliğinden değişmez.
+// "Bugünün verileriyle yenile" yalnız fiyatları boşaltır; araç o zaman güncel endeksle hesaplar.
+export const ORNEK_100 = {
+  tarih: '2026-12-22', fiyatAyi: '2026-11',
+  girdi: { alan: 100, kat: 1, ...TIPLER.konut, bs: 'C30/37', tt: 'radye', th: 0.6, gg: 15, bk: 5, kdv: 0 },
+  fiyat: { pb: 4250, pp: 450, pd: 27500, pi: 6500, pk: 780 },
+};
 // seri: kod → { 'YYYY-AA': değer }. Endeks eksikse çarpan 1 kalır.
 export function endeksCarpani(idx, seri) {
   let k = 0;

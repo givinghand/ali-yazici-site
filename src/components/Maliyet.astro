@@ -1,5 +1,5 @@
 ---
-// Hazır maliyet sayfası: resmî bedel, kaba yapı kalemleri, karşılaştırma, yapı denetim ve sorular
+// Örnek yapı hesabı: yaklaşık maliyet, kaba yapı kalemleri, karşılaştırma, yapı denetim ve sorular
 import Detay from './Detay.astro';
 import MaliyetLinks from './MaliyetLinks.astro';
 import { SENARYO } from '../data/senaryo';
@@ -34,40 +34,41 @@ const arac = (slug: string, q: string) => href(`/araclar/${slug}`, lang) + '/' +
 const yazi = (p: string) => (tr ? `/yazilar/${p}` : `/en/posts/${enSlug(p)}`);
 const pay = Math.round((k.haric / net) * 100);
 const faq: [string, string][] = [
-  ev ? [T(`${n(s.alan)} m² ev ${YIL}’da kaça mal olur?`, `How much does a ${n(s.alan)} m² house cost in Türkiye in ${YIL}?`), T(`Resmî birim bedelle ${tl(net)} (KDV hariç), %20 KDV ile ${tl(brut)}. Yalnız betonarme karkas için hesap ${tl(k.brut)} (KDV dahil). Resmî bedel bir teklif değildir; malzeme seçimi, zemin ve bölge gerçek fiyatı değiştirir.`, `At the official unit cost ${tl(net)} excluding VAT, or ${tl(brut)} with 20% VAT. The concrete frame alone comes to ${tl(k.brut)} including VAT. The official figure is not a quote; finishes, ground and region change the real price.`)]
-    : [T(`${g.id} sınıfı ${YIL} m² birim maliyeti kaç TL?`, `What is the ${YIL} unit cost of class ${g.id}?`), T(`KDV hariç ${n(g.tl)} TL/m². ${YIL - 1}’te ${n(onceki)} TL/m² idi; artış %${n((g.tl / onceki - 1) * 100, 1)}.`, `TRY ${n(g.tl)}/m² excluding VAT. In ${YIL - 1} it was TRY ${n(onceki)}/m², a rise of ${n((g.tl / onceki - 1) * 100, 1)}%.`)],
+  ev ? [T(`${n(s.alan)} m² evin ${YIL} yaklaşık maliyeti ne kadar?`, `What is the ${YIL} official cost basis of a ${n(s.alan)} m² house?`), T(`${YIL} birim bedeliyle KDV hariç ${tl(net)}, örnek %20 KDV ile ${tl(brut)}. Yalnız betonarme karkas için hesap ${tl(k.brut)} (KDV dahil). Yaklaşık maliyet bir teklif değildir; malzeme seçimi, zemin ve bölge gerçek fiyatı değiştirir.`, `At the official unit cost ${tl(net)} excluding VAT, or ${tl(brut)} with VAT at the example rate of 20%. The concrete frame alone comes to ${tl(k.brut)} including VAT. The official figure is not a quote; finishes, ground and region change the real price.`)]
+    : [T(`${m.ad} için ${YIL} birim maliyeti kaç TL?`, `What is the ${YIL} unit cost of ${m.ad[0].toLowerCase()}${m.ad.slice(1)}?`), T(`KDV hariç ${n(g.tl)} TL/m². ${YIL - 1}’te ${n(onceki)} TL/m² idi; artış %${n((g.tl / onceki - 1) * 100, 1)}.`, `TRY ${n(g.tl)}/m² excluding VAT. In ${YIL - 1} it was TRY ${n(onceki)}/m², a rise of ${n((g.tl / onceki - 1) * 100, 1)}%.`)],
   [T('Bu bedele neler dahil?', 'What does this figure include?'), T('Yapının tamamlanmış hâli, %15 genel gider ve %10 yüklenici kârı dahildir. KDV, arsa, çevre düzenlemesi, bina dışı altyapı bağlantıları ve zemin iyileştirme hariçtir.', 'The finished building with 15% overheads and 10% contractor profit. VAT, land, landscaping, off-building utility connections and ground improvement are excluded.')],
   ev ? [T('Tek kat mı, iki kat mı daha ucuz?', 'Is one storey or two cheaper?'), T(`Radye temel kabulüyle ${n(s.alan)} m² evin karkası tek katta ${diger[0].c}, iki katta ${diger[1].c} tutar. Fark temelden gelir; merdiven, çatı ve cephe bu hesabın dışındadır.`, `Assuming a raft foundation, the frame of a ${n(s.alan)} m² house costs ${diger[0].c} on one storey and ${diger[1].c} on two. The difference comes from the foundation; stairs, roof and façade are outside this figure.`)]
-    : [T(`${g.id} sınıfında yapı denetim bedeli nasıl hesaplanır?`, `How is the inspection fee worked out for class ${g.id}?`), T(`${sinif}. sınıf için ${YIL} birim maliyeti ${n(den.bm)} TL/m²’dir ve yaklaşık maliyet tablosundan ayrıdır. ${n(s.alan)} m² ve bir yıla kadar sürede oran %${n(den.oran, 2)}, bedel ${tl(den.haric)} + KDV’dir.`, `For class ${sinif} the ${YIL} unit cost is TRY ${n(den.bm)}/m², separate from the approximate cost table. For ${n(s.alan)} m² and up to one year the rate is ${n(den.oran, 2)}% and the fee ${tl(den.haric)} + VAT.`)],
+    : [T(`${m.ad} için yapı denetim bedeli nasıl hesaplanır?`, `How is the inspection fee worked out for ${m.ad[0].toLowerCase()}${m.ad.slice(1)}?`), T(`${sinif}. sınıf için ${YIL} birim maliyeti ${n(den.bm)} TL/m²’dir ve yaklaşık maliyet tablosundan ayrıdır. ${n(s.alan)} m² ve bir yıla kadar sürede oran %${n(den.oran, 2)}, bedel ${tl(den.haric)} + KDV’dir.`, `For class ${sinif} the ${YIL} unit cost is TRY ${n(den.bm)}/m², separate from the approximate cost table. For ${n(s.alan)} m² and up to one year the rate is ${n(den.oran, 2)}% and the fee ${tl(den.haric)} + VAT.`)],
   ev ? [T(`${n(s.alan)} m² evde yapı denetim zorunlu mu?`, `Does a ${n(s.alan)} m² house need building inspection?`), muaf ? T('Müstakil ev bodrum hariç en çok iki katlı ve toplam 200 m²’yi geçmiyorsa 4708 sayılı Kanun kapsamı dışındadır. Üçüncü kat ya da 200 m²’nin üstü denetimi zorunlu kılar.', 'A detached house of up to two storeys above the basement and 200 m² in total is outside Law 4708. A third storey or more than 200 m² makes inspection mandatory.') : T(`Evet. ${YIL} birim maliyetiyle bedel ${tl(den.haric)} + KDV’dir (bir yıla kadar süre, %${n(den.oran, 2)}).`, `Yes. At the ${YIL} unit cost the fee is ${tl(den.haric)} + VAT (up to one year, ${n(den.oran, 2)}%).`)]
-    : [T('Müteahhit teklifi neden farklı çıkar?', 'Why does a contractor’s quote differ?'), T('Resmî bedel ülke geneli için tek değerdir. Teklifte zemin, bölge, malzeme seçimi, ödeme vadesi ve piyasa fiyatı vardır.', 'The official figure is a single national value. A quote reflects ground, region, finishes, payment terms and market prices.')],
+    : [T('Müteahhit teklifi neden farklı çıkar?', 'Why does a contractor’s quote differ?'), T('Yaklaşık birim maliyet ülke geneli için tek değerdir. Teklifte zemin, bölge, malzeme seçimi, ödeme vadesi ve piyasa fiyatı vardır.', 'The official figure is a single national value. A quote reflects ground, region, finishes, payment terms and market prices.')],
 ];
 const kok = tr ? '/yapi-maliyeti' : '/en/building-cost';
 ---
-<Detay lang={lang} variant="tool" title={m.baslik} h1={m.baslik}
-  description={T(`${m.tarif[0].toLocaleUpperCase('tr')}${m.tarif.slice(1)} için ${YIL} resmî maliyeti ${tl(brut)} (KDV dahil). Kaba yapı kalemleri, karşılaştırma tablosu ve yapı denetim bedeli.`, `Official ${YIL} cost in Türkiye for ${m.tarif}: ${tl(brut)} with VAT. Frame items, comparison table and building inspection fee.`)}
-  lede={T(`${m.tarif[0].toLocaleUpperCase('tr')}${m.tarif.slice(1)} için resmî birim bedel, kaba yapı kalemleri ve yapı denetimi tek sayfada.`, `Official unit cost, frame items and building inspection on one page for ${m.tarif}.`)}
+<Detay lang={lang} variant="tool" title={m.seo} h1={m.baslik}
+  description={T(`${m.tarif[0].toLocaleUpperCase('tr')}${m.tarif.slice(1)} için ${YIL} yaklaşık maliyeti KDV hariç ${tl(net)}. Kaba yapı kalemleri, karşılaştırma tablosu ve yapı denetim bedeli ayrı.`, `${YIL} official cost basis in Türkiye for ${m.tarif}: ${tl(net)} excluding VAT. Frame items, comparison table and inspection fee shown separately.`)}
+  lede={T(`${m.tarif[0].toLocaleUpperCase('tr')}${m.tarif.slice(1)} örneği. ${tl(net)} + örnek %20 KDV = ${tl(brut)}. Bu tutar mimarlık ve mühendislik hizmet bedellerinin hesap tabanıdır, uygulama bütçesi değildir.`, `Example: ${m.tarif}. ${tl(net)} + 20% VAT (example rate) = ${tl(brut)}. This is the basis for architecture and engineering fees, not a construction budget.`)}
   image={`/og/${T('yapi-maliyeti', 'en-building-cost')}.png`}
-  crumbs={[[T('Yapı maliyeti', 'Building cost'), kok], [m.ad]]}
+  crumbs={[[T('Örnek yapı hesapları', 'Worked building examples'), kok], [m.ad]]}
   meta={[[T('Pafta', 'Sheet'), `C-${401 + SENARYO.indexOf(s)}`], [T('Alan', 'Area'), `${n(s.alan)} m²`], [T('Grup', 'Group'), g.id], [T('Endeks', 'Index'), ayAd(SON_AY, tr)]]}
   faq={faq}
   yan={[{ ad: T('Kendi yapın için hesapla', 'Calculate your own'), link: [[T('Yapı yaklaşık maliyeti', 'Building unit cost'), arac('yapi-yaklasik-maliyet', `?g=${g.id}&a=${s.alan}`)], [T('Kaba yapı maliyeti', 'Structural frame cost'), arac('kaba-yapi-maliyet', `?a=${s.alan}&k=${s.kat}${ev ? '&t=radye' : ''}`)], [T('Yapı denetim bedeli', 'Building inspection fee'), arac('yapi-denetim-bedeli', `?a=${s.alan}&s=${sinif}`)]] },
-    { ad: T('Oku', 'Read'), link: [[T('2026 birim maliyetleri', '2026 unit costs'), yazi('yapi-yaklasik-birim-maliyetleri-2026')], [T('Kaba inşaat ile resmî bedel farkı', 'Frame cost versus official cost'), yazi('kaba-insaat-yapi-yaklasik-maliyet-farki')], [T('Aylık maliyet endeksi', 'Monthly cost index'), tr ? '/insaat-maliyet-endeksi' : '/en/construction-cost-index']] }]}>
+    { ad: T('Oku', 'Read'), link: [[T('2026 birim maliyetleri', '2026 unit costs'), yazi('yapi-yaklasik-birim-maliyetleri-2026')], [T('Kaba inşaat ile yaklaşık maliyet farkı', 'Frame cost versus official cost basis'), yazi('kaba-insaat-yapi-yaklasik-maliyet-farki')], [T('Aylık kaba yapı maliyeti', 'Monthly frame cost'), tr ? '/insaat-maliyet-endeksi' : '/en/construction-cost-index']] }]}>
   <ul class="dt-kart">
-    <li><small>{T('Resmî bedel, KDV dahil', 'Official cost, incl. VAT')}</small><b>{tl(brut)}</b><small>{n(s.alan)} m² × {n(g.tl)} {T('TL + %20 KDV', 'TRY + 20% VAT')}</small></li>
-    <li><small>{T('EUR karşılığı', 'EUR equivalent')}</small><b>{eur(brut / EUR)}</b><small>{T(`TCMB satış ${n(EUR, 4)}, ${fmtDate(new Date(KUR_TARIH), lang)}`, `CBRT selling ${n(EUR, 4)}, ${fmtDate(new Date(KUR_TARIH), lang)}`)}</small></li>
-    <li><small>{T('Yalnız kaba yapı, KDV dahil', 'Frame only, incl. VAT')}</small><b>{tl(k.brut)}</b><small>{T(`Resmî bedelin %${pay} kadarı, ikisi de KDV hariç`, `${pay}% of the official cost, both excl. VAT`)}</small></li>
+    <li><small>{T('Yaklaşık maliyet, KDV hariç', 'Official cost basis, excluding VAT')}</small><b>{tl(net)}</b><small>{n(s.alan)} m² × {n(g.tl)} {T('TL', 'TRY')}</small></li>
+    <li><small>{T('Örnek %20 KDV ile', 'With VAT at an example 20%')}</small><b>{tl(brut)}</b><small>{T('Oran işe göre değişir', 'The rate depends on the job')}</small></li>
+    <li><small>{T('EUR karşılığı, KDV dahil', 'EUR equivalent, incl. VAT')}</small><b>{eur(brut / EUR)}</b><small>{T(`TCMB satış ${n(EUR, 4)}, ${fmtDate(new Date(KUR_TARIH), lang)}`, `CBRT selling ${n(EUR, 4)}, ${fmtDate(new Date(KUR_TARIH), lang)}`)}</small></li>
+    <li><small>{T('Yalnız kaba yapı, KDV dahil', 'Frame only, incl. VAT')}</small><b>{tl(k.brut)}</b><small>{T(`${ev ? 'Radye temel dahil' : 'Temel, oranların içinde'}. KDV hariç yaklaşık maliyetin %${pay} kadarı`, `${ev ? 'Including a raft foundation' : 'Foundation within the ratios'}. ${pay}% of the official basis, both excl. VAT`)}</small></li>
   </ul>
-  <h2>{T('Resmî bedel nasıl çıkıyor?', 'How the official cost adds up')}</h2>
-  <p>{T(`Bu yapı ${YIL} tebliğinde ${g.id} grubundadır. Birim bedel ${n(g.tl)} TL/m²; ${YIL - 1}’te ${n(onceki)} TL idi, artış %${n((g.tl / onceki - 1) * 100, 1)}.`, `This building is in group ${g.id} of the ${YIL} communiqué. The unit cost is TRY ${n(g.tl)}/m²; in ${YIL - 1} it was TRY ${n(onceki)}, a rise of ${n((g.tl / onceki - 1) * 100, 1)}%.`)}</p>
+  <h2>{T('Yaklaşık maliyet nasıl çıkıyor?', 'How the official cost basis adds up')}</h2>
+  <p>{T(`Bu yapı ${YIL} tebliğinde ${sinif}. sınıf, ${g.id.split('.')[1]} grubunda (${g.id}) varsayıldı. Birim bedel ${n(g.tl)} TL/m²; ${YIL - 1}’te ${n(onceki)} TL idi, artış %${n((g.tl / onceki - 1) * 100, 1)}.`, `The example assumes class ${sinif}, group ${g.id.split('.')[1]} (${g.id}) of the ${YIL} communiqué. The unit cost is TRY ${n(g.tl)}/m²; in ${YIL - 1} it was TRY ${n(onceki)}, a rise of ${n((g.tl / onceki - 1) * 100, 1)}%.`)}</p>
   <div class="dt-tw"><table>
-    <thead><tr><th>{T('Grup', 'Group')}</th><th class="r">TL/m²</th><th class="r">{n(s.alan)} m², {T('KDV hariç', 'excl. VAT')}</th><th class="r">{T('KDV dahil', 'Incl. VAT')}</th></tr></thead>
+    <thead><tr><th>{T('Grup', 'Group')}</th><th class="r">TL/m²</th><th class="r">{n(s.alan)} m², {T('KDV hariç', 'excl. VAT')}</th><th class="r">{T('Örnek %20 KDV ile', 'With 20% VAT (example)')}</th></tr></thead>
     <tbody>{komsu.map((x) => <tr class:list={[x.id === g.id && 'on']}><th>{x.id}</th><td class="r">{n(x.tl)}</td><td class="r">{tl(x.tl * s.alan)}</td><td class="r">{tl(x.tl * s.alan * 1.2)}</td></tr>)}</tbody>
   </table></div>
-  <p class="dt-not">{T('Kaynak: ', 'Source: ')}<a class="link" href={RG.url} rel="noopener">{T(`Resmî Gazete ${RG.tarih}, sayı ${RG.sayi}`, `Official Gazette ${RG.tarih}, no. ${RG.sayi} (Turkish)`)}</a>. {T('Bir üst ve bir alt grup, sınıf seçiminin sonucu ne kadar değiştirdiğini gösterir.', 'Neighbouring groups show how much the choice of class changes the result.')}</p>
+  <p class="dt-not">{T('Kaynak: ', 'Source: ')}<a class="link" href={RG.url} rel="noopener">{T(`${YIL} yapı yaklaşık birim maliyetleri · ${RG.uzun} · ${RG.sayi}`, `${YIL} approximate building unit costs · ${RG.en} · no. ${RG.sayi} (Turkish)`)}</a>. {T('Bir üst ve bir alt grup, sınıf seçiminin sonucu ne kadar değiştirdiğini gösterir.', 'Neighbouring groups show how much the choice of class changes the result.')}</p>
 
   <h2>{T('Kaba yapı kalem kalem', 'Frame cost item by item')}</h2>
-  <p>{ev ? T(`Üst yapıda 0,42 m³/m² beton, 105 kg/m³ donatı ve 2,6 m²/m² kalıp; ${n(s.alan / s.kat)} m² oturum alanında 60 cm radye temel kabul edildi.`, `The superstructure assumes 0.42 m³/m² of concrete, 105 kg/m³ of rebar and 2.6 m²/m² of formwork, with a 60 cm raft on a ${n(s.alan / s.kat)} m² footprint.`) : T('0,42 m³/m² beton, 105 kg/m³ donatı ve 2,6 m²/m² kalıp kabul edildi; temel bu oranların içindedir.', 'Assumes 0.42 m³/m² of concrete, 105 kg/m³ of rebar and 2.6 m²/m² of formwork; the foundation is within these ratios.')} {T(`Birim fiyatlar ${ayAd(SON_AY, tr)} endeksiyle günceldir.`, `Unit prices follow the ${ayAd(SON_AY, tr)} indices.`)}</p>
+  <p>{ev ? T(`Üst yapıda 0,42 m³/m² beton, 105 kg/m³ donatı ve 2,6 m²/m² kalıp; ${n(s.alan / s.kat)} m² oturum alanında 60 cm radye temel varsayıldı. Beton: ${n(k.beton - k.temelBeton)} m³ üst yapı + ${n(k.temelBeton)} m³ radye.`, `The superstructure assumes 0.42 m³/m² of concrete, 105 kg/m³ of rebar and 2.6 m²/m² of formwork, with a 60 cm raft on a ${n(s.alan / s.kat)} m² footprint. Concrete: ${n(k.beton - k.temelBeton)} m³ superstructure + ${n(k.temelBeton)} m³ raft.`) : T('0,42 m³/m² beton, 105 kg/m³ donatı ve 2,6 m²/m² kalıp varsayıldı. Temel bu oranlara dahildir. Oranlar başlangıç değeridir, statik proje miktarı değildir.', 'Assumes 0.42 m³/m² of concrete, 105 kg/m³ of rebar and 2.6 m²/m² of formwork; the foundation is within these ratios. They are starting values, not design quantities.')} {T(`Birim fiyatlar ${ayAd(SON_AY, tr)} endeksiyle günceldir.`, `Unit prices follow the ${ayAd(SON_AY, tr)} indices.`)}</p>
   <div class="dt-tw"><table>
     <thead><tr><th>{T('Kalem', 'Item')}</th><th class="r">{T('Miktar', 'Quantity')}</th><th class="r">{T('Birim fiyat', 'Unit price')}</th><th class="r">{T('Tutar', 'Amount')}</th></tr></thead>
     <tbody>
@@ -81,7 +82,7 @@ const kok = tr ? '/yapi-maliyeti' : '/en/building-cost';
 
   <h2>{ev ? T('Kat sayısı neyi değiştirir?', 'What the number of storeys changes') : T('Alana göre karşılaştırma', 'Comparison by area')}</h2>
   <div class="dt-tw"><table>
-    <thead><tr>{(ev ? [T('Yerleşim', 'Layout'), T('Oturum alanı', 'Footprint'), T('Beton', 'Concrete'), T('Kaba yapı, KDV dahil', 'Frame, incl. VAT')] : [T('Alan', 'Area'), T('Resmî bedel, KDV hariç', 'Official, excl. VAT'), T('KDV dahil', 'Incl. VAT'), T('Yapı denetim, KDV hariç', 'Inspection, excl. VAT')]).map((h, j) => <th class={j ? 'r' : undefined}>{h}</th>)}</tr></thead>
+    <thead><tr>{(ev ? [T('Yerleşim', 'Layout'), T('Oturum alanı', 'Footprint'), T('Beton', 'Concrete'), T('Kaba yapı, KDV dahil', 'Frame, incl. VAT')] : [T('Alan', 'Area'), T('Yaklaşık maliyet, KDV hariç', 'Official basis, excl. VAT'), T('Örnek %20 KDV ile', 'With 20% VAT (example)'), T('Yapı denetim, KDV hariç', 'Inspection, excl. VAT')]).map((h, j) => <th class={j ? 'r' : undefined}>{h}</th>)}</tr></thead>
     <tbody>{diger.map((x) => <tr class:list={[x.on && 'on']}><th>{x.ad}</th><td class="r">{x.a}</td><td class="r">{x.b}</td><td class="r">{x.c}</td></tr>)}</tbody>
   </table></div>
 
@@ -92,14 +93,16 @@ const kok = tr ? '/yapi-maliyeti' : '/en/building-cost';
   <p>{muaf ? T('Müstakil, en çok iki katlı ve toplam 200 m²’yi geçmeyen yapı olduğu için yapı denetim zorunlu değildir; şantiye şefi ve fenni mesul yine gerekir. Kapsama girseydi ', 'As a detached building of at most two storeys and 200 m², it does not need building inspection, though a site manager and technical supervision are still required. If it did, ') : T('Bu yapı 4708 sayılı Kanun kapsamında yapı denetimine tabidir. ', 'This building needs inspection under Law 4708. ')}{T(`${YIL} bedeli ${n(s.alan)} m² × ${n(den.bm)} TL × %${n(den.oran, 2)} = ${tl(den.haric)}, KDV ile ${tl(den.toplam)} ${muaf ? 'olurdu' : 'olur'}.`, `${muaf ? 'the' : 'The'} ${YIL} fee ${muaf ? 'would be' : 'is'} ${n(s.alan)} m² × TRY ${n(den.bm)} × ${n(den.oran, 2)}% = ${tl(den.haric)}, or ${tl(den.toplam)} with VAT.`)}{s.alan <= 500 && T(` 500 m² ve altında oran %${n(AZAMI_KUCUK, 1)}’e kadar çıkabilir.`, ` Up to 500 m² the rate can go as high as ${n(AZAMI_KUCUK, 1)}%.`)}</p>
 
   <h2>{T('Bütçeye ayrıca eklenecekler', 'What to add to the budget')}</h2>
+  <p>{T('Yaklaşık maliyet uygulama bütçesi değildir. Bütçe kurarken şunları ayrıca fiyatlandırın:', 'The official cost basis is not a construction budget. Price these separately:')}</p>
   <ul>
     <li>{T('Arsa, harita ve zemin etüdü', 'Land, survey and soil investigation')}</li>
+    <li>{T('Zemin iyileştirme ve bina dışı altyapı bağlantıları', 'Ground improvement and off-building utility connections')}</li>
     <li>{T('Mimari, statik, mekanik ve elektrik proje bedelleri', 'Architectural, structural, mechanical and electrical design fees')}</li>
     <li>{T('Ruhsat harçları, otopark bedeli, SGK ve iskân giderleri', 'Permit charges, parking fee, social security and occupancy permit costs')}</li>
     <li>{T('Elektrik, su, doğal gaz abonelikleri ve bahçe düzenlemesi', 'Electricity, water and gas connections, and landscaping')}</li>
   </ul>
   <Fragment slot="son">
-    <h2>{T('Öbür hazır hesaplar', 'Other ready calculations')}</h2>
+    <h2>{T('Diğer örnek hesaplar', 'Other examples')}</h2>
     <MaliyetLinks lang={lang} haric={id} />
   </Fragment>
 </Detay>

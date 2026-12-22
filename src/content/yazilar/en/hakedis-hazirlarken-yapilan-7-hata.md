@@ -1,14 +1,17 @@
 ---
-title: "7 mistakes in preparing progress payments"
-description: "From quantities to measurement sheets, from deductions to price escalation: seven common mistakes that slow down the progress payment process in the technical office and lose money, and how to prevent them."
-answer: "Most progress payment problems come from process errors, not calculation errors. The seven most common: not verifying quantities on site, late measurement sheets, thinking monthly instead of cumulatively, applying deductions by habit, postponing variations, forgetting price escalation and delaying ERP entries."
+title: "Seven checks before submitting a payment application"
+seo: "7 mistakes in preparing progress payments"
+description: "Seven payment mistakes from quantities to the ERP entry. Check measurement sheets and deductions before sending the file for approval."
+answer: "Check seven points before sending the file for approval: quantities against site measurements, signed measurement sheets, the cumulative calculation, contract-specific deductions, written approval of variations, the month of the price adjustment and the cost entry. For each item, look at the measurement first, then the signed sheet and the contract line."
 date: 2026-04-10
-updated: 2026-12-21
+updated: 2026-12-22
 category: Planlama
 tags: [progress-payment, technical-office, subcontractor, quantity-takeoff]
 ---
 
-In the technical office, the job that takes the most time is often the progress payment. When I was running payments for 84 subcontractors at the same time, what I saw was this: most problems come not from calculation errors but from **process errors**. The seven items below are the ones I came across most often.
+While reviewing payment applications from 84 subcontractors, I learned to check measurement records before reconciling totals. For each item, look at the measurement first, then the signed sheet and the contract line.
+
+The seven mistakes below appear when one step of that order is skipped.
 
 ## 1. Unverified quantities
 
@@ -16,7 +19,7 @@ Quantities taken from the drawings and the work done on site are not always the 
 
 ## 2. Late measurement sheets
 
-Taking measurements retrospectively at month end is both difficult and contentious. If measurement sheets are prepared together with production and with the supervising engineer, the payment period takes hours instead of days.
+Work that has been covered cannot be measured at month end. Prepare the measurement sheet while the work is going on, together with the supervising engineer.
 
 ## 3. Thinking monthly
 
@@ -24,11 +27,11 @@ A progress payment moves **cumulatively**: this month's amount is found by deduc
 
 ## 4. Deductions by habit
 
-Retention, advance recovery, tax and social security deductions, material and service charges vary by contract. Copying one subcontractor's template to another is the most common source of error. A deduction table should be prepared and approved once for each contract.
+Retention, advance recovery, tax and social security deductions, material and service charges vary by contract. Do not copy one subcontractor's deduction table to another. A deduction table should be prepared and approved once for each contract.
 
 ## 5. Deferring variations
 
-If additional work and new unit rates are carried out without written approval, a dispute at payment time is inevitable. A record, a rate analysis and approval should be obtained before the work starts; otherwise the work is done but cannot be paid.
+A variation without written approval may not enter the payment even if the work is done. Put the record, the rate analysis and the approval in the file before work starts.
 
 ## 6. Forgotten escalation
 
@@ -36,7 +39,7 @@ In public works, price escalation is a natural part of the payment, and the inde
 
 ## 7. Late ERP entry
 
-Amounts entered into the ERP after the payment is approved put cost reports a month behind. When payments, purchasing and cost coding run in the same flow, the budget-versus-actual comparison gets close to real time and management reports become reliable.
+If amounts awaiting approval are not tracked separately, the cost report misses part of the work already done. Keep payments awaiting approval on a separate accrual line, and use the same breakdown for payments, purchasing and cost codes.
 
 ## Mistake, record, fix
 
@@ -50,25 +53,26 @@ Amounts are a worked example for a blockwork item at TRY 1,000/m² and a period 
 | 4. Deductions by habit | Retention at 10% instead of 5%: TRY 89,500 over-deducted | Deduction clause of the contract | Rate cell set to 5% in the summary |
 | 5. Deferring variations | 120 m of drainage × 850 = TRY 102,000 on hold | Written instruction and approved rate | Status in the variation log: Approved |
 | 6. Forgotten escalation | TRY 3,102,698.82 not claimed in a TRY 10 million period | Index table and work programme | Separate escalation line in the summary |
-| 7. Late ERP entry | TRY 1,790,000 missing from the cost report for a month | Approved payment cover | Accrual entered on the approval date |
+| 7. Late ERP entry | TRY 1,790,000 awaiting approval does not appear in that month's cost report | Approved payment cover | Accrual entered on the approval date |
 
 Four of the correcting lines have a place in the **[payment summary template](/sablonlar/hakedis-icmal-sablonu.xlsx)**: cumulative quantity, previous payment, deduction rate and the check column.
 
 ## Checklist
 
+- Have the quantities been compared with site measurements?
 - Are the measurement sheets signed and prepared alongside production?
-- Do cumulative quantities exceed contract quantities?
+- If any item exceeds the contract quantity, is the approval in the file?
 - Does the deduction table belong to this contract?
 - Is there written approval for additional work?
 - Is the escalation month consistent with the work programme?
 - Have the ERP record and cost code been entered?
 
-Being able to answer "yes" to these six questions every month takes the crisis out of the payment period. I describe my experience on the planning and payment side in more detail in the [case file](/en/projects/dag-holding).
+The answers to these seven checks show missing documents before the file goes for approval. If an item has no counterpart in your contract (for example no price adjustment), write "not applicable" and note the reason. My planning and payment experience is described in more detail in the [project file](/en/projects/dag-holding).
 
 ## Frequently asked questions
 
 **Why are progress payments prepared cumulatively?**
-Each period calculates the total from project start to date and subtracts previous payments, so an error made one month corrects itself the next. Thinking month by month removes that safeguard. The basic logic is in [what is a progress payment](/en/posts/what-is-a-progress-payment-hakedis).
+Each period calculates the total from project start to date and subtracts the total of earlier periods. A measurement error made one month closes in the next period once the cumulative quantity is corrected. The basic logic is in [what is a progress payment](/en/posts/what-is-a-progress-payment-hakedis).
 
 **Who signs a measurement sheet?**
 The contractor's or subcontractor's representative who measured the work signs it together with the client's or supervisor's representative. An unsigned measurement becomes a dispute at payment time.

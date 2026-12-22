@@ -1,14 +1,17 @@
 ---
-title: "2026 yapı yaklaşık birim maliyetleri"
-description: "2026 yapı yaklaşık birim maliyetleri tablosu (Resmî Gazete 33157): yapı sınıfı ve grubu nasıl seçilir, m² maliyeti nasıl hesaplanır, KDV ve sık yapılan hatalar, örnek hesapla."
-answer: "2026 yapı yaklaşık birim maliyetleri, Bakanlık tebliğiyle 3 Şubat 2026 tarihli 33157 sayılı Resmî Gazete'de yayımlandı ve 1 Ocak 2026'dan itibaren geçerli. Yapı yaklaşık maliyeti, yapının sınıf ve grubuna karşılık gelen m² birim maliyetin toplam inşaat alanıyla çarpılmasıyla bulunur; ruhsat harcı, proje ve fenni mesuliyet bedelleri bu tutara göre hesaplanır."
+title: "2026 yapı grubunu seçme ve birim maliyeti okuma"
+seo: "2026 yapı yaklaşık birim maliyetleri"
+description: "2026 yapı yaklaşık birim maliyetleri tablosunda yapı grubunu bulun. Alan ve KDV etkisini apartman örneğiyle hesaplayın."
+answer: "Yapınızı tarif eden satırı 3 Şubat 2026 tarihli ve 33157 sayılı Resmî Gazete’deki tebliğde bulun, o satırdaki KDV hariç TL/m² bedelini toplam inşaat alanıyla çarpın. Örnek: üç katın üzerinde, 21,50 m’ye kadar bir konut III.B grubundadır; 1.500 × 21.050 = 31.575.000 TL. Bu tutar mimarlık ve mühendislik hizmet bedellerinde kullanılır, yapım bütçesi değildir."
 date: 2026-02-27
 updated: 2026-12-22
 category: Maliyet
 tags: [yapı-yaklaşık-maliyeti, birim-maliyet, maliyet, ruhsat, temel-bilgi]
 ---
 
-Her yıl başında inşaat sektörünün beklediği bir tablo yayımlanır: **yapı yaklaşık birim maliyetleri.** 2026 değerleri, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tebliğiyle **3 Şubat 2026 tarihli, 33157 sayılı Resmî Gazete'de** yayımlandı ve 1 Ocak 2026'dan itibaren geçerli. Bu yazıda tablonun ne işe yaradığını, yapınızın hangi gruba girdiğini nasıl bulacağınızı ve hesabı adım adım anlatıyorum.
+Aynı alan, farklı kullanım ve yükseklik koşullarında başka bir gruba girebilir. Önce tebliğde yapıyı tarif eden satırı bulun. Sonra o satırdaki KDV hariç bedeli toplam inşaat alanıyla çarpın.
+
+Mimarlık ve mühendislik hizmet bedellerinde kullanılan tablo, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tebliğiyle [3 Şubat 2026 tarihli, 33157 sayılı Resmî Gazete'de](https://www.resmigazete.gov.tr/eskiler/2026/02/20260203-4.htm) yayımlandı ve 1 Ocak 2026'dan itibaren geçerli.
 
 Hesabı elle yapmak istemezseniz [yapı yaklaşık maliyet hesaplayıcısı](/araclar/yapi-yaklasik-maliyet) sınıf ve grubu seçip alanı girdiğinizde toplamı, KDV'yi ve EUR karşılığını anında verir.
 
@@ -20,7 +23,7 @@ Bakanlığın, yapıları karmaşıklığına ve kullanımına göre beş sını
 - **KDV hariçtir,**
 - arsa bedeli, proje, ruhsat ve harç giderlerini içermez.
 
-Yani bu bir piyasa fiyatı değil, **resmî hesaplarda kullanılan bir referanstır.**
+Bu bedel piyasa fiyatı ya da teklif değildir; resmî hesaplarda kullanılır.
 
 ## Nerede kullanılır?
 
@@ -28,11 +31,11 @@ Yani bu bir piyasa fiyatı değil, **resmî hesaplarda kullanılan bir referanst
 2. **Ruhsat harcı ve teminatlar:** Belediyelerdeki bazı harç ve teminat hesaplarında referans alınır.
 3. **İlk aşama bütçe kontrolü:** Yatırımcı ya da teknik ofis, kendi maliyet tahmininin makul aralıkta olup olmadığını bu tabloyla hızlıca sınar.
 
-**Yapı denetim hizmet bedeli artık bu tablodan hesaplanmaz.** 12 Haziran 2025'teki yönetmelik değişikliğinden beri kendi birim maliyetleri vardır; hesap için [yapı denetim bedeli aracına](/araclar/yapi-denetim-bedeli) bakın.
-
-Üçüncü madde benim en çok kullandığım: Bir teklif ya da fizibilite rakamı, aynı gruptaki resmî birim maliyetin çok altındaysa ya kapsamda eksik vardır ya da bir kalem unutulmuştur.
+Teklifleri ilk kez karşılaştırırken bu değeri ön kontrol için kullanıyorum. Bir teklif, aynı gruptaki birim maliyetin çok altındaysa önce kapsamına bakarım.
 
 ## 2026 tablosu
+
+**Yapı denetim hizmet bedelini [ayrı araçta](/araclar/yapi-denetim-bedeli) hesaplayın.** Bu tabloda mimarlık ve mühendislik hizmetlerine esas birim bedeller var; yapı denetiminin 12 Haziran 2025'ten beri kendi birim maliyetleri bulunuyor.
 
 | Sınıf | Grup | TL/m² (KDV hariç) | Örnek yapılar |
 | --- | --- | --- | --- |
@@ -55,7 +58,7 @@ Yani bu bir piyasa fiyatı değil, **resmî hesaplarda kullanılan bir referanst
 | V | V.D | 53.500 | Havalimanı terminalleri, metro istasyonları, 5 yıldızlı oteller |
 | V | V.E | 103.500 | Rüzgâr enerjisi santralleri |
 
-Örnek yapılar tebliğdeki uzun listeden kısaltılmıştır; kesin sınıflandırma için tebliğin kendisine bakın.
+Tabloda her gruptan seçilmiş örnekler var; tam liste ve kesin sınıflandırma tebliğin kendisindedir.
 
 ## 2025 ile karşılaştırma
 
@@ -67,11 +70,11 @@ Yani bu bir piyasa fiyatı değil, **resmî hesaplarda kullanılan bir referanst
 | III.C 30,50 m'ye kadar konut | 19.150 | 23.400 | %22,2 |
 | IV.A 51,50 m'ye kadar konut | 21.500 | 26.450 | %23,0 |
 
-Bu sayfa **2026 yılına aittir** ve öyle kalacak; eski tarihli bir hesabı kontrol ederken doğru yılı bulabilmeniz için tablo değiştirilmez. 2027 tebliği yayımlandığında yeni yıl ayrı bir tabloyla eklenecek ve bu bölümde 2026–2027 değişimi gösterilecek. O zamana kadar 1 Ocak 2027 sonrası işlemler için idarenin hangi tabloyu esas aldığını sorun.
+Bu sayfa **2026 yılına aittir**; eski tarihli bir hesabı kontrol ederken doğru yılı bulabilmeniz için tablo değiştirilmez. 2027 tebliği yayımlandığında yeni yıl ayrı bir tabloyla eklenecek ve bu bölümde 2026–2027 değişimi gösterilecek. O zamana kadar 1 Ocak 2027 sonrası işlemler için idarenin hangi tabloyu esas aldığını sorun.
 
 ## Yapınız hangi grupta?
 
-Grup seçimi hesabın en kritik adımıdır, çünkü iki komşu grup arasında metrekare başına binlerce lira fark vardır. Üç kural işinizi kolaylaştırır:
+İki komşu grup arasında metrekare başına binlerce lira fark olabilir. Seçerken üç noktaya bakın:
 
 - **Kullanım amacına bakın:** Aynı yükseklikte bir konut ile bir otel farklı gruplara girer.
 - **Konutta yüksekliğe bakın:** Üç kata kadar, üç kat dahil, konut III.A; üç katın üzerinde ve yüksekliği 21,50 m'ye kadar (dahil) konut III.B grubundadır. Daha yüksek konutlar ve karma yapılar üst gruplara çıkar.
@@ -97,9 +100,10 @@ Bu rakam, örneğin proje hizmet bedellerinin hesaplanacağı tabandır. Gerçek
 
 ## Teknik ofis için kısa not
 
-Fizibilite aşamasında kendi maliyet tahmininizi bu tabloyla karşılaştırmak iyi bir alışkanlıktır. Kendi rakamınız aynı gruptaki birim maliyetin belirgin biçimde altındaysa, önce kapsamı kontrol edin: Çoğu zaman eksik olan şey tesisat, dış saha ya da genel giderdir. Ardından [birim fiyat analizi](/yazilar/birim-fiyat-analizi-nasil-yapilir) ve sözleşme süresince enflasyon etkisi için [fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir) yazılarına bakabilirsiniz.
+Fizibilite aşamasında kendi maliyet tahmininizi bu tabloyla karşılaştırmak iyi bir alışkanlıktır. Kendi rakamınız belirgin biçimde altındaysa tesisat, dış saha ve genel giderin hesaba girip girmediğini kontrol edin. Ardından [birim fiyat analizi](/yazilar/birim-fiyat-analizi-nasil-yapilir) ve sözleşme süresince enflasyon etkisi için [fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir) yazılarına bakabilirsiniz.
 
 ## Kaynak
 
-- [2026 yılı yapı yaklaşık birim maliyetleri hakkında tebliğ, Resmî Gazete 03.02.2026, sayı 33157 (Hukuki Haber metni)](https://www.hukukihaber.net/mimarlik-ve-muhendislik-hizmet-bedellerinin-hesabinda-kullanilacak-2026-yili-yapi-yaklasik-birim-maliyetleri-hakkinda-teblig)
+- [2026 yılı yapı yaklaşık birim maliyetleri hakkında tebliğ, Resmî Gazete 03.02.2026, sayı 33157](https://www.resmigazete.gov.tr/eskiler/2026/02/20260203-4.htm)
+- [Aynı tebliğin Hukuki Haber’deki metni](https://www.hukukihaber.net/mimarlik-ve-muhendislik-hizmet-bedellerinin-hesabinda-kullanilacak-2026-yili-yapi-yaklasik-birim-maliyetleri-hakkinda-teblig)
 - [2026 yılı yapı yaklaşık maliyetleri yayımlandı (hakedis.org)](https://www.hakedis.org/2026-yili-yapi-yaklasik-maliyetleri-yayimlandi/)

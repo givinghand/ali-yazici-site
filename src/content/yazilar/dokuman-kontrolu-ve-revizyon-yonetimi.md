@@ -1,14 +1,17 @@
 ---
-title: "Doküman kontrolü ve revizyon yönetimi"
-description: "Numaralandırma, revizyon kodları, dağıtım listesi, eski paftaların geri çekilmesi ve RFI kaydı: teknik ofiste doküman kontrolünün temel kuralları."
-answer: "Doküman kontrolü, sahada eski revizyonlu bir paftayla imalat yapılmasını önleyen sistemdir. Temel kuralları: proje başında belirlenen numaralandırma düzeni, revizyon ve durum kodları, güncel doküman kayıt listesi, dağıtım listesi ve eski paftaların geri çekilmesi, değişikliklerin paftada işaretlenmesi, RFI kaydı ve ortak dijital veri ortamı."
+title: "Yeni pafta geldiğinde eski kopyalar nasıl toplanır?"
+seo: "Doküman kontrolü ve revizyon yönetimi"
+description: "Bir paftanın üç kopyasını geri çekme örneğiyle RFI yanıtlarını, revizyonları ve dağıtım listesini takip edin."
+answer: "Yeni revizyon yayımlandığında iki iş birlikte yapılır: yeni pafta dağıtım listesindekilere teslim edilir, eski kopyalar tek tek geri alınıp geçersiz olarak işaretlenir. Kayıt listesinde yanıt tarihi, dağıtım ve geri çekme ayrı sütunlarda izlenir. Numaralandırma düzeni, revizyon ve durum kodları proje başında yazılır."
 date: 2026-09-04
-updated: 2026-12-21
+updated: 2026-12-22
 category: Dijital inşaat
 tags: [doküman-kontrol, revizyon, RFI, teknik-ofis, kalite]
 ---
 
-Sahada yapılan en pahalı hatalardan biri, **eski revizyon** bir paftayla imalat yapmaktır. Sökme, yeniden yapma, gecikme ve tartışma; hepsi tek bir yanlış kâğıttan çıkar. Doküman kontrolü, bu riski sistemli şekilde sıfıra yaklaştırmanın yoludur.
+A revizyonunun üç kopyasını sahaya dağıttınız. İkisi geri geldi, üçüncüsü kalıp ekibinde. B revizyonu onaylanmış olsa da eski çizim hâlâ kullanılabilir. Kayıtta yanıt tarihini, dağıtımı ve geri çekmeyi ayrı izleyin.
+
+Geçerliliğini yitirmiş bir paftayla çalışan ekip eski detayı uygularsa imalatı söküp yeniden yapmak gerekebilir. Aynı risk tabletteki eski dosyada da vardır.
 
 ## 1. Numaralandırma düzeni
 
@@ -20,15 +23,15 @@ Revizyon numarası (A, B, C ya da 00, 01, 02) ile dokümanın **durumu** ayrı �
 
 ## 3. Doküman kayıt listesi
 
-Teknik ofis, tüm dokümanların güncel revizyonunu, durumunu ve tarihini gösteren bir **kayıt listesi** tutar. Bu liste, "en son hangi revizyon?" sorusunun tek doğru cevabıdır. Metraj, hakediş ve satın alma, bu listeye referansla yapılmalıdır; metraj tarafını [metraj yazısında](/yazilar/metraj-cikarirken-dogruluk) anlattım.
+Teknik ofis, tüm dokümanların güncel revizyonunu, durumunu ve tarihini gösteren bir **kayıt listesi** tutar. "En son hangi revizyon?" sorusunun cevabı buradan okunur. Metraj, hakediş ve satın alma, bu listeye referansla yapılmalıdır; metraj tarafını [metraj yazısında](/yazilar/metraj-cikarirken-dogruluk) anlattım.
 
 ## 4. Dağıtım ve geri çekme
 
 Yeni revizyon yayımlandığında iki şey aynı anda yapılır: yeni pafta dağıtım listesindeki herkese iletilir, **eski paftalar geri çekilir**. Basılı paftalarda eskiler "iptal" damgasıyla işaretlenmeli ya da toplanmalı. Dağıtım, alındı kaydıyla tutulmalı.
 
-## 5. Değişikliği görünür kılmak
+## 5. Değişikliği gösterin
 
-Revizyon bulutları ve revizyon tablosundaki kısa açıklama, değişikliğin ne olduğunu ilk bakışta göstermeli. "Genel revizyon" açıklaması, sahada kimsenin neyin değiştiğini bilmemesi demektir.
+Revizyon bulutları ve revizyon tablosundaki kısa açıklama, değişikliğin ne olduğunu ilk bakışta göstermeli. "Genel revizyon" yazmak yerine değişen detayı ve aksı belirtin.
 
 ## 6. RFI ve teknik sorgular
 
@@ -45,13 +48,13 @@ Merdiven donatısı paftası *PRJ-STR-DWG-B1-0102* üzerinden bütün zinciri iz
 | 6 Eylül | Statik proje cevap verir, cevap paftayı değiştirir | RFI-001 iki gün erken cevaplandı |
 | 6 Eylül | B revizyonu yayımlanır | İlgili RFI: RFI-001, durum "imalata uygun" |
 | 6 Eylül | A revizyonunun **3 kopyası da geri alınır** | A satırı "geçersiz", geri çekme notu işlendi |
-| 7 Eylül | Ekip B kopyasını imzayla teslim alır | RFI-001 **kapandı** |
+| 7 Eylül | Ekip, B revizyonunu teslim alıp dağıtım listesini imzalar | RFI-001 takip kaydı **kapandı** |
 
-RFI'ı kapatan şey cevabın gelmesi değil, cevabın sahaya ulaşmasıdır. A'nın üç kopyasından biri bile sahada kaldıysa RFI açık tutulur. Şablondaki iki sayfa bu bağı kurar: RFI listesindeki numara, doküman listesinde "İlgili RFI" sütununa yazılır.
+Bu örnekte dağıtım tamamlanana kadar takip kaydı açık tutuluyor: A'nın üç kopyasından biri sahada kaldıysa kayıt kapanmaz. Sözleşmenizde RFI yanıtla kapanıyorsa "Yanıtlandı" ve "Sahada uygulandı" için iki ayrı durum sütunu kullanın. Şablondaki iki sayfa bu bağı kurar: RFI listesindeki numara, doküman listesinde "İlgili RFI" sütununa yazılır.
 
 ## 7. Dijital ortak veri ortamı
 
-Bulut tabanlı bir ortak veri ortamı (CDE), sürüm kontrolünü ve dağıtımı otomatikleştirir; sahadaki tablet her zaman güncel paftayı gösterir. Ama araç, prosedürün yerini tutmaz: numaralandırma ve durum kuralları yoksa dijital ortam da karmaşık olur. BIM ile ilişkisini [5D yazısında](/yazilar/bim-ile-metraj-ve-5d-maliyet) ele aldım.
+Bulut tabanlı bir ortak veri ortamı (CDE), sürüm kontrolünü ve dağıtımı otomatikleştirir; sahadaki tablet her zaman güncel paftayı gösterir. Numaralandırma ve durum kuralları yine de önceden yazılmalıdır; yoksa aynı pafta iki farklı adla yüklenir. BIM ile ilişkisini [5D yazısında](/yazilar/bim-ile-metraj-ve-5d-maliyet) ele aldım.
 
 ## Doküman kontrol listesi
 
@@ -80,6 +83,3 @@ Sahadaki günlük kayıtların düzeni için [günlük şantiye raporu](/yazilar
 
 **[RFI ve doküman kayıt listesini indir (.xlsx)](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx)** · [Tüm şablonlar](/sablonlar)
 
-## Kısaca
-
-Doküman kontrolü; tek numaralandırma, açık durum kodları, güncel kayıt listesi, kayıtlı dağıtım ve eski paftaların geri çekilmesidir. Bu beşi oturduğunda, "yanlış paftayla yaptık" cümlesi sahadan kaybolur.

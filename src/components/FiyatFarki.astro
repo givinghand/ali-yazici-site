@@ -2,7 +2,7 @@
 // Kamu yapım işleri fiyat farkı: F = An × B × (Pn − 1), B = 0,90 (Esaslar md. 5)
 // Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(AYn/AYo) + b4(Yn/Yo) + b5(Kn/Ko) + b6(Gn/Go) + c(Mn/Mo)  (ilanı 28.03.2022 ve sonrası)
 // Daha eski ilanlarda motorin (AY) terimi yoktur: b3 yakıt, b4 ağaç, b5 diğer malzemeler.
-// Bütün endeksler otomatik gelir: İşçilik → TÜFE genel; Ç → Yİ-ÜFE 23.x; D → 24.x; Y → 19.x; K → 16.x; G → sözleşmedeki sayı (varsayılan Yİ-ÜFE genel); M → 28.x
+// Endeks kaynakları: İşçilik → TÜFE genel; Ç → Yİ-ÜFE 23.x; D → 24.x; Y → 19.x; K → 16.x; G → sözleşmedeki sayı (varsayılan Yİ-ÜFE genel); M → 28.x
 import Base from '../layouts/Base.astro';
 import Crumbs from './Crumbs.astro';
 import PageStage from './PageStage.astro';
@@ -23,12 +23,12 @@ const rows = [
 ];
 import ToolInfo from './ToolInfo.astro';
 ---
-<Base lang={lang} title={T('Fiyat Farkı Hesaplama – Yİ-ÜFE, TÜFE ve Pn', 'Price Escalation Calculator – Turkish Public Works (CPI, PPI, Pn)')} description={T('Temel ve uygulama ayıyla hakediş tutarını girin. Pn’yi, endeks oranlarını ve ödenecek ya da kesilecek farkı hesaplayın.', 'Enter the base and application months with the payment amount. Get Pn, the index ratios and the amount payable or deductible under Turkish public-works rules.')} darkTop>
+<Base lang={lang} title={T('Hakediş Fiyat Farkı Hesaplama – Yİ-ÜFE, TÜFE ve Pn', 'Price Adjustment Calculator – Turkish Public Works (CPI, D-PPI, Pn)')} description={T('İhale ve uygulama ayını seçin. Ağırlıklı fiyat farkı hesabını 10 milyon TL tutarındaki hakediş örneğiyle kontrol edin.', 'Select the tender month and the application month. Check the weighted price adjustment with a worked example for a TRY 10 million payment.')} darkTop>
   <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-202'], [T('Tür', 'Type'), T('Canlı veri', 'Live data')], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('Fiyat farkı', 'Price escalation')]]} />
-    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Hakediş fiyat farkı hesaplama', 'Price escalation calculator')}</h1>
-    <p class="lede">{T('Kamu yapım işlerinde hakediş fiyat farkı: F = An × B × (Pn − 1). Endeksler otomatik gelir.', 'Price escalation on Turkish public-works progress payments: F = An × B × (Pn − 1). Indices load automatically.')}</p>
+    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Hakedişte fiyat farkı hesabı', 'Check price adjustments under a Turkish public works contract')}</h1>
+    <p class="lede">{T('İhale dokümanındaki yöntemi seçin. Fiyat farkına esas tutarı girin ve iş programındaki uygulama ayını kontrol edin. Gecikme varsa fiilî ayı ayrıca değerlendirin.', 'Select the method stated in the tender documents. Enter the amount subject to adjustment and check the application month in the work programme. If the work was late, assess the actual month as well.')}</p>
   </header>
   </PageStage>
 
@@ -38,7 +38,7 @@ import ToolInfo from './ToolInfo.astro';
         <legend>{T('Yöntem', 'Method')}</legend>
         <div class="seg" role="group" aria-label={T('Hesap yöntemi', 'Calculation method')}>
           <button type="button" data-m="w" aria-pressed="true">{T('Ağırlıklı formül', 'Weighted formula')}</button>
-          <button type="button" data-m="g" aria-pressed="false">{T('Genel endeks (Yİ-ÜFE)', 'General index (PPI)')}</button>
+          <button type="button" data-m="g" aria-pressed="false">{T('Genel endeks (Yİ-ÜFE)', 'General index (D-PPI)')}</button>
         </div>
         <label for="fs" id="fs-l"><span>{T('İhalenin ilan tarihi', 'Tender notice date')}</span><span class="in sel"><select id="fs"><option value="yeni">{T('28.03.2022 ve sonrası (b1–b6)', '28 Mar 2022 or later (b1–b6)')}</option><option value="eski">{T('28.03.2022 öncesi (b1–b5)', 'Before 28 Mar 2022 (b1–b5)')}</option></select></span></label>
         <p class="note" style="margin-bottom:0">{T('Hangisinin geçerli olduğu sözleşme ve ihale dokümanında yazar.', 'The contract and tender documents say which one applies.')} <button type="button" class="lnk" id="ornek">{T('Yazıdaki örneği yükle', 'Load the example from the guide')}</button> {T('Kasım 2025 → Kasım 2026, 10 milyon TL, ağırlıklı formül.', 'November 2025 → November 2026, TRY 10 million, weighted formula.')}</p>
@@ -49,17 +49,18 @@ import ToolInfo from './ToolInfo.astro';
         <label for="av"><span>{T('Bu hakedişte mahsup edilen avans', 'Advance recovered in this payment')}</span><span class="in"><input id="av" type="text" inputmode="decimal" value="" placeholder={T('yoksa boş', 'blank if none')} aria-describedby="e-av" /><em>TL</em></span><small class="err" id="e-av" hidden></small></label>
         <label for="bk"><span>{T('B — sabit katsayı (kamu işlerinde 0,90)', 'B — fixed coefficient (0.90 in public works)')}</span><span class="in"><input id="bk" type="text" inputmode="decimal" value={T('0,90', '0.90')} aria-describedby="e-bk" /></span><small class="err" id="e-bk" hidden></small></label>
         <label for="mo"><span>{T('Temel ay (o) — ihale tarihinin bulunduğu ay', 'Base month (o) — month of the tender date')}</span><span class="in sel"><select id="mo"></select></span></label>
-        <label for="mn"><span>{T('Uygulama ayı (n) — iş programına göre işin yapıldığı ay', 'Application month (n) — month the work is scheduled')}</span><span class="in sel"><select id="mn"></select></span></label>
-        <label for="gc" class="chk"><input id="gc" type="checkbox" /><span>{T('İş, yüklenicinin kusuruyla programdan geç yapıldı', 'The work was done late through the contractor’s fault')}</span></label>
+        <label for="mn"><span>{T('Uygulama ayı (n) — onaylı iş programında işin yapılması gereken ay', 'Application month (n) — month in which the approved programme requires the work')}</span><span class="in sel"><select id="mn"></select></span></label>
+        <label for="gc" class="chk"><input id="gc" type="checkbox" /><span>{T('İş yükleniciden kaynaklanan bir nedenle gecikti', 'The work was late for a reason attributable to the contractor')}</span></label>
+        <p class="note" style="margin:6px 0 0">{T('Süre uzatımı verildiyse yürürlükteki revize iş programını esas alın.', 'If an extension of time was granted, use the revised programme in force.')}</p>
         <div id="gc-k" hidden>
           <label for="mf"><span>{T('İşin fiilen yapıldığı ay', 'Month the work was actually done')}</span><span class="in sel"><select id="mf"></select></span></label>
-          <label for="ayf" id="ayf-l"><span>{T('Fiili ayın motorin fiyatı (AYn)', 'Diesel price in the actual month (AYn)')}</span><span class="in"><input id="ayf" type="text" inputmode="decimal" /><em>{T('TL/lt', 'TRY/l')}</em></span></label>
+          <label for="ayf" id="ayf-l"><span>{T('İşin yapıldığı aydaki motorin fiyatı (AYn, TL/litre)', 'Diesel price in the month the work was done (AYn, TRY/litre)')}</span><span class="in"><input id="ayf" type="text" inputmode="decimal" /><em>{T('TL/lt', 'TRY/l')}</em></span></label>
           <p class="note" style="margin-bottom:0">{T('İki ayın Pn’i ayrı hesaplanır, düşük olan uygulanır.', 'Pn is calculated for both months and the lower one applies.')}</p>
         </div>
       </fieldset>
       <fieldset id="wset">
         <legend>{T('Katsayılar ve endeksler', 'Coefficients and indices')}</legend>
-        <p class="note">{T('Katsayılar ve her kalemin endeks kodu ihale dokümanında yazar; toplam 1,00 olmalıdır. Endeks değerleri seçilen aylara göre otomatik gelir.', 'The coefficients and each item’s index code are given in the tender documents; they must total 1.00. Index values load automatically for the selected months.')}</p>
+        <p class="note">{T('Katsayılar ve her kalemin endeks kodu ihale dokümanında yazar; toplam 1,00 olmalıdır. Seçtiğiniz aylara ait endeksler yüklenir. Kodları ihale dokümanıyla karşılaştırın.', 'The coefficients and each item’s index code are given in the tender documents; they must total 1.00. The indices for the selected months are loaded. Check each index code against the tender documents before using the result.')}</p>
         <div class="wt" role="table" aria-label={T('Katsayı ve endeks tablosu', 'Coefficient and index table')}>
           <div class="wh" role="row"><span role="columnheader">{T('Kalem', 'Item')}</span><span role="columnheader">{T('Katsayı', 'Coef.')}</span><span role="columnheader">{T('Temel (o)', 'Base (o)')}</span><span role="columnheader">{T('Güncel (n)', 'Current (n)')}</span></div>
           {rows.map((r) => (
@@ -95,7 +96,7 @@ import ToolInfo from './ToolInfo.astro';
       <h3>{T('Endeks değişimi', 'Index change')} <small class="muted">{T('temel aydan uygulama ayına', 'from base to application month')}</small></h3>
       <div class="qty">
         <div><b id="q-t">—</b><span>{T('TÜFE', 'CPI')}</span></div>
-        <div><b id="q-y">—</b><span>{T('Yİ-ÜFE', 'PPI')}</span></div>
+        <div><b id="q-y">—</b><span>{T('Yİ-ÜFE', 'D-PPI')}</span></div>
         <div><b id="q-m">—</b><span>{T('ay arası', 'months')}</span></div>
       </div>
       <p class="src dim" id="src"></p>
@@ -113,17 +114,17 @@ import ToolInfo from './ToolInfo.astro';
             <li><b>Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(AYn/AYo) + b4(Yn/Yo) + b5(Kn/Ko) + b6(Gn/Go) + c(Mn/Mo)</b>. Katsayıları idare ihale dokümanında belirler; toplamı 1'dir.</li>
             <li>İlanı 28.03.2022'den önce yapılan işlerde motorin terimi yoktur: b3 yakıt, b4 ağaç, b5 diğer malzemelerdir.</li>
             <li>İşçilik için TÜİK TÜFE genel endeksi; Ç için Yİ-ÜFE 23, D için 24, Y için 19, K için 16, M için 28 numaralı sütunlar veya bunların alt endeksleri kullanılır. G, sözleşmedeki sayıdır (çoğunlukla Yİ-ÜFE genel).</li>
-            <li>Temel endeks ihale tarihinin bulunduğu ayın, güncel endeks iş programına göre işin yapılması gereken ayın endeksidir.</li>
+            <li>Temel endeks ihale tarihinin bulunduğu ayın, güncel endeks onaylı iş programında işin yapılması gereken ayın endeksidir.</li>
             <li>Mahsup edilen avans An'dan düşülür. Pn &lt; 1 ise fiyat farkı negatiftir ve hakedişten kesilir; bu durumda avans düşülmez.</li>
-            <li>Yüklenici kusuruyla gecikmede, programdaki ay ile fiilen yapılan ayın endekslerinden düşük olanı esas alınır.</li>
+            <li>Yükleniciden kaynaklanan gecikmede, programdaki ay ile fiilen yapılan ayın endekslerinden düşük olanı esas alınır.</li>
           </ul>
         ) : (
           <ul>
             <li><b>F = An × B × (Pn − 1)</b>. B = 0.90: escalation is paid on 90% of the payment; the contractor’s 10% margin is excluded. Change B if a private contract states another rate.</li>
             <li><b>Pn = a(İn/İo) + b1(Çn/Ço) + b2(Dn/Do) + b3(AYn/AYo) + b4(Yn/Yo) + b5(Kn/Ko) + b6(Gn/Go) + c(Mn/Mo)</b>. The employer sets the coefficients in the tender documents; they total 1.</li>
             <li>Tenders announced before 28 March 2022 have no diesel term: b3 is fuel, b4 wood and b5 other materials.</li>
-            <li>Labour uses the TurkStat CPI general index; Ç uses PPI column 23, D 24, Y 19, K 16 and M 28, or their sub-indices. G is the index named in the contract (usually the general PPI).</li>
-            <li>The base index is that of the tender month; the current index is that of the month in which the work is scheduled.</li>
+            <li>Labour uses the TurkStat CPI general index; Ç uses D-PPI column 23, D 24, Y 19, K 16 and M 28, or their sub-indices. G is the index named in the contract (usually the general D-PPI).</li>
+            <li>The base index is that of the tender month; the current index is that of the month in which the approved programme requires the work.</li>
             <li>The recovered advance is deducted from An. If Pn &lt; 1 the escalation is negative and is deducted from the payment; the advance is not deducted in that case.</li>
             <li>For delays caused by the contractor, the lower of the scheduled-month and actual-month indices applies.</li>
           </ul>
@@ -337,9 +338,9 @@ import ToolInfo from './ToolInfo.astro';
     $('o-abl').textContent = okAll && av > 0 && pn >= 1 ? Tr('(An − avans) × B', '(An − advance) × B') : 'An × B';
     ['xlsx', 'xlsxf'].forEach((b) => ($<HTMLButtonElement>(b).disabled = !okAll));
     const m = $('o-msg');
-    m.textContent = msg || (okAll ? (f >= 0 ? Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında yükleniciye ödenecek tutar.`, `Amount payable to the contractor for ${ayAd(mo)} → ${ayAd(mn)}.`) : Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında hakedişten kesilecek tutar.`, `Amount deducted from the payment for ${ayAd(mo)} → ${ayAd(mn)}.`)) : Tr('Sonuç için işaretli alanı düzeltin.', 'Correct the marked field to see the result.'));
+    m.textContent = msg || (okAll ? (f >= 0 ? Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında yükleniciye ödenecek tutar.`, `Amount payable to the contractor for ${ayAd(mo)} → ${ayAd(mn)}.`) : Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında hakedişten kesilecek tutar.`, `Amount deducted from the payment for ${ayAd(mo)} → ${ayAd(mn)}.`)) : Tr('Hesaplanamadı. İşaretli alanı düzeltin.', 'Not calculated. Correct the marked field.'));
     if (okAll && !msg) {
-      if (gec) m.textContent += ' ' + (ay2 === mf ? Tr(`Fiili ayın (${ayAd(mf)}) Pn’i daha düşük olduğu için o ay uygulandı.`, `The actual month (${ayAd(mf)}) has the lower Pn, so it applies.`) : Tr(`Programdaki ayın (${ayAd(mn)}) Pn’i daha düşük olduğu için o ay uygulandı.`, `The scheduled month (${ayAd(mn)}) has the lower Pn, so it applies.`));
+      if (gec) m.textContent += ' ' + (ay2 === mf ? Tr(`Fiilî ayın (${ayAd(mf)}) Pn’i daha düşük olduğu için o ay uygulandı.`, `The actual month (${ayAd(mf)}) has the lower Pn, so it applies.`) : Tr(`Programdaki ayın (${ayAd(mn)}) Pn’i daha düşük olduğu için o ay uygulandı.`, `The scheduled month (${ayAd(mn)}) has the lower Pn, so it applies.`));
       if (av > 0 && pn < 1) m.textContent += ' ' + Tr('Pn 1’in altında olduğu için avans An’dan düşülmedi.', 'Pn is below 1, so the advance is not deducted from An.');
     }
     m.classList.toggle('bad', !okAll);
@@ -376,7 +377,7 @@ import ToolInfo from './ToolInfo.astro';
       son = [...(S.get('GENEL')?.s.keys() || [])].at(-1) || '';
       kaynak = e.kaynak; yenileme = String(p.guncelleme || e.guncelleme || '').slice(0, 10);
     } catch {}
-    if (!S.size) { $('src').textContent = Tr('Endeks verisi şu an yüklenemedi; sayfayı yenileyin.', 'Index data could not be loaded; please refresh.'); return; }
+    if (!S.size) { $('src').textContent = Tr('Endeks verisi yüklenemedi. Bağlantınızı kontrol edip sayfayı yenileyin; tutarlar hesaplanmadı.', 'The index data could not be loaded. Check your connection and reload the page; no amount has been calculated.'); return; }
     const yen = yenileme ? new Date(yenileme).toLocaleDateString(LOC, { day: 'numeric', month: 'long', year: 'numeric' }) : '—';
     $('src').textContent = Tr(`Seri: TÜİK Yİ-ÜFE (2003=100) alt sektör sütunları, derleme ${kaynak}; TÜFE: TCMB aylık değişimlerinden zincirlenmiş genel endeks. Son veri ${ayAd(son)}, son yenileme ${yen}. Hesap endekslerin tam hassasiyetiyle yapılır, yalnız sonuç kuruşa yuvarlanır.`, `Series: TurkStat domestic PPI (2003=100) sub-sector columns, compiled by hakedis.org; CPI: general index chained from CBRT monthly changes. Latest data ${ayAd(son)}, last refreshed ${yen}. The calculation uses full index precision; only the result is rounded to kuruş.`);
     fillCodes();
@@ -427,7 +428,7 @@ import ToolInfo from './ToolInfo.astro';
       if (!r.okAll) return;
       const HS = Tr('Hesap', 'Calculation'), GS = Tr('Girdiler', 'Inputs');
       const H = (a: string[]) => a.map((v) => ({ v, s: ST.head }));
-      const seri = (k: string) => (k === 'AY' ? Tr('Motorin satış fiyatı, TL/litre (kullanıcı girişi)', 'Diesel selling price, TRY/litre (user input)') : k === 'TUFE' ? Tr('TÜFE genel, TCMB zincir', 'CPI general, CBRT chain') : k === 'GENEL' ? Tr('TÜİK Yİ-ÜFE genel (2003=100)', 'TurkStat PPI general (2003=100)') : `${Tr('TÜİK Yİ-ÜFE', 'TurkStat PPI')} ${label(k)} (2003=100)`);
+      const seri = (k: string) => (k === 'AY' ? Tr('Motorin satış fiyatı, TL/litre (kullanıcı girişi)', 'Diesel selling price, TRY/litre (user input)') : k === 'TUFE' ? Tr('TÜFE genel, TCMB zincir', 'CPI general, CBRT chain') : k === 'GENEL' ? Tr('TÜİK Yİ-ÜFE genel (2003=100)', 'TurkStat D-PPI general (2003=100)') : `${Tr('TÜİK Yİ-ÜFE', 'TurkStat D-PPI')} ${label(k)} (2003=100)`);
       const n = r.satirlar.length, son1 = n + 1;
       const rows: any[][] = [H(EN ? ['Item', 'Description', 'Index series', 'Coefficient', `Base index (${r.mo})`, `Application index (${r.mn})`, 'Ratio', 'Coefficient × ratio'] : ['Kalem', 'Açıklama', 'Endeks serisi', 'Katsayı', `Temel endeks (${r.mo})`, `Uygulama endeksi (${r.mn})`, 'Oran', 'Katsayı × oran'])];
       r.satirlar.forEach((x, i) => { const k = i + 2, dolu = x.w > 0; rows.push([{ v: x.id, s: ST.mid }, { v: x.ad, s: ST.text }, { v: seri(x.kod), s: ST.text }, { v: x.w, s: ST.hass, g: true }, { v: x.io > 0 ? x.io : null, s: ST.hass, g: true }, { v: x.inn > 0 ? x.inn : null, s: ST.hass, g: true }, { v: dolu ? x.inn / x.io : null, s: ST.hass, f: `IF(D${k}=0,"",F${k}/E${k})` }, { v: dolu ? (x.w * x.inn) / x.io : 0, s: ST.hass, f: `IF(D${k}=0,0,D${k}*G${k})` }]); });
@@ -440,9 +441,9 @@ import ToolInfo from './ToolInfo.astro';
         { ad: Tr('B, sabit katsayı', 'B, fixed coefficient'), v: r.bk, birim: '', g: true },
         { ad: Tr('Temel ay (o)', 'Base month (o)'), v: ayAd(r.mo) },
         { ad: Tr('Uygulama ayı (n)', 'Application month (n)'), v: ayAd(r.mn) },
-        { ad: Tr('Yöntem', 'Method'), v: mode === 'g' ? Tr('Genel endeks (Yİ-ÜFE)', 'General index (PPI)') : formul === 'eski' ? Tr('Ağırlıklı formül, b1–b5 (ilan 28.03.2022 öncesi)', 'Weighted formula, b1–b5 (notice before 28 Mar 2022)') : Tr('Ağırlıklı formül, b1–b6', 'Weighted formula, b1–b6') },
+        { ad: Tr('Yöntem', 'Method'), v: mode === 'g' ? Tr('Genel endeks (Yİ-ÜFE)', 'General index (D-PPI)') : formul === 'eski' ? Tr('Ağırlıklı formül, b1–b5 (ilan 28.03.2022 öncesi)', 'Weighted formula, b1–b5 (notice before 28 Mar 2022)') : Tr('Ağırlıklı formül, b1–b6', 'Weighted formula, b1–b6') },
         { ad: Tr('Mahsup edilen avans', 'Advance recovered'), v: r.av, birim: 'TL', g: true, not: Tr('Pn 1’in altındaysa An’dan düşülmez', 'Not deducted from An when Pn is below 1') },
-        ...(r.gec ? [{ ad: Tr('Yüklenici kusuruyla gecikme', 'Delay through contractor’s fault'), v: Tr(`Program ${ayAd(r.prog)}, fiili ${ayAd(r.fiili)}; Pn’i düşük olan ay uygulandı`, `Scheduled ${ayAd(r.prog)}, actual ${ayAd(r.fiili)}; the month with the lower Pn applies`) }] : []),
+        ...(r.gec ? [{ ad: Tr('Yükleniciden kaynaklanan gecikme', 'Delay attributable to the contractor'), v: Tr(`Program ${ayAd(r.prog)}, fiilî ${ayAd(r.fiili)}; Pn’i düşük olan ay uygulandı`, `Scheduled ${ayAd(r.prog)}, actual ${ayAd(r.fiili)}; the month with the lower Pn applies`) }] : []),
       ];
       const ozet: Satir[] = [
         { ad: r.f < 0 ? Tr('Negatif fiyat farkı (kesilir)', 'Negative escalation (deducted)') : Tr('Fiyat farkı (F)', 'Price escalation (F)'), v: Math.round(r.f * 100) / 100, birim: 'TL', f: `${HS}!H${son1 + 2}`, not: Tr('F = (An − avans) × B × (Pn − 1)', 'F = (An − advance) × B × (Pn − 1)') },

@@ -1,14 +1,17 @@
 ---
-title: "İş programında kritik yol"
-description: "İş kırılım yapısından bağımlılıklara, süre tahmininden kritik yola: sahada gerçekten kullanılan bir iş programı nasıl kurulur ve nasıl güncel tutulur?"
-answer: "Kritik yol, iş programında birbirine bağlı aktivitelerden oluşan ve toplam süresi en uzun olan zincirdir; bu zincirdeki bir aktivitenin gecikmesi projenin bitişini doğrudan geciktirir. Kullanılabilir bir program için iş kırılım yapısı (WBS) kurulur, bağımlılıklar ve süreler belirlenir, kritik yol bulunur, kaynaklar dengelenir ve temel plan düzenli olarak güncellenir."
+title: "Bir iş iki gün gecikirse kat teslimi de gecikir mi?"
+seo: "İş programında kritik yol"
+description: "15 günlük kat programında bolluğu hesaplayın. Kalıp ve tesisat gecikmelerinin bitiş tarihini nasıl etkilediğini karşılaştırın."
+answer: "Gecikme işin bolluğundan azsa ve diğer koşullar aynı kalırsa hayır. Örnek katta tesisat kılıflarının dört gün bolluğu vardır; iki günlük gecikme 15 günlük bitişi değiştirmez. Kalıp ise kritik yoldadır, iki günlük gecikme bitişi 17. güne taşır. Kritik yol, toplam bolluğu sıfır olan işler zinciridir."
 date: 2026-05-15
-updated: 2026-12-21
+updated: 2026-12-22
 category: Planlama
 tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 ---
 
-İş programı, çoğu projede ihale dosyasına eklenip unutulan bir Gantt şemasıdır. Oysa doğru kurulduğunda **hangi işin gecikmesinin projeyi geciktireceğini** gösteren tek araçtır. Bu yazıda, sahada kullandığım sırayı özetliyorum.
+Örnekte katın tamamlanması 15 gün sürüyor. Tesisat kılıflarında dört gün bolluk var. Diğer koşullar aynı kalırsa bu işteki iki günlük gecikme teslim tarihini değiştirmiyor. Aynı gecikmeyi kritik bir işe uygulayalım: kalıp iki gün gecikirse kat 17. günde biter.
+
+İş programı, bağımlılıklar ve takvimler doğru girildiğinde [gecikmenin etkisini gösterir](https://www.gao.gov/assets/d1689G.pdf). İlerleme bilgisiyle güncellenmeyen bir Gantt şemasından bu cevap okunamaz.
 
 ## 1. İş kırılım yapısı (WBS)
 
@@ -24,7 +27,7 @@ Süre = miktar ÷ (ekip sayısı × ekip verimi). Metraj ve [birim fiyat analizi
 
 ## 4. Kritik yol
 
-Kritik yol, başlangıçtan bitişe **bolluğu (float) sıfır olan** aktiviteler zinciridir. Bu zincirdeki her günlük gecikme, bitiş tarihini bir gün öteler. Pratikte yalnızca kritik yolu değil, bolluğu birkaç gün olan "kritiğe yakın" aktiviteleri de izlemek gerekir; küçük bir aksama onları kritik yapar.
+Kritik yol, başlangıçtan bitişe **toplam bolluğu (float) sıfır olan** aktiviteler zinciridir. Tarih kısıtı ve farklı çalışma takvimi yoksa bu zincirdeki bir günlük gecikme bitişi bir gün öteler. Pratikte yalnızca kritik yolu değil, bolluğu birkaç gün olan "kritiğe yakın" aktiviteleri de izlemek gerekir; küçük bir aksama onları kritik yapar.
 
 ### Altı faaliyetli örnek
 
@@ -39,11 +42,11 @@ Bir katın kaba işini altı faaliyete bölelim. Süreler iş günüdür; faaliy
 | E Döşeme donatısı ve kılıf montajı | C, D | 4 | 10 | 14 | 10 | 14 | **0** |
 | F Döşeme betonu | E | 1 | 14 | 15 | 14 | 15 | **0** |
 
-**İleri hesap:** ES, öncüllerin EF değerlerinin en büyüğüdür; EF = ES + süre. E faaliyeti C'yi (10) ve D'yi (6) bekler, bu yüzden 10. günde başlar. **Geri hesap:** LF, ardılların LS değerlerinin en küçüğüdür; LS = LF − süre. **Bolluk** = LS − ES.
+**İleri hesap:** ES, öncüllerin EF değerlerinin en büyüğüdür; EF = ES + süre. E faaliyeti C'yi (10) ve D'yi (6) bekler, bu yüzden 10. günde başlar. **Geri hesap:** LF, ardılların LS değerlerinin en küçüğüdür; LS = LF − süre. **Toplam bolluk** = en geç başlama (LS) − en erken başlama (ES); bitiş tarihini değiştirmeden kullanılabilecek süredir. **Serbest bolluk** ise ardıl işin en erken başlamasını etkilemeyen gecikmedir: D için 10 − 6 = 4 gün. İki saatlik bir duruşun bolluğa göre üç farklı sonucunu [vinç beklemesi örneğinde](/yazilar/vinc-beklemesi-ve-ekip) görebilirsiniz.
 
-Kritik yol **A–B–C–E–F** ve kat süresi 15 gün. Tesisat kılıfları dört gün geç kalsa kat gecikmez; beşinci gün gecikirse yeni kritik yol D'den geçer. Kalıpta bir günlük gecikme ise doğrudan 16. güne taşınır.
+Kritik yol **A–B–C–E–F** ve kat süresi 15 gün. Tesisat kılıfları dört güne kadar gecikirse kat gecikmez; beşinci gün gecikirse kritik yol D'den geçer. Kalıpta iki günlük gecikme ise bitişi 17. güne taşır.
 
-Bu tablo planı kurar; uygulaması bir zincirdir. Kritik faaliyetleri **[üç haftalık detay plan şablonuna](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** kişi sayısıyla yazın, gerçekleşeni [günlük raporda](/yazilar/gunluk-santiye-raporu-nasil-yazilir) saatle kaydedin, ay sonunda parasal karşılığını [kazanılmış değerle](/yazilar/kazanilmis-deger-analizi) okuyun.
+A–B–C–E–F dizisindeki işleri **[üç haftalık plana](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** kişi sayısıyla aktarın, gerçekleşeni [günlük raporda](/yazilar/gunluk-santiye-raporu-nasil-yazilir) saatle kaydedin, ay sonunda parasal karşılığını [kazanılmış değerle](/yazilar/kazanilmis-deger-analizi) okuyun.
 
 ## 5. Kaynak dengeleme
 
@@ -51,7 +54,7 @@ Bağımlılıklara göre doğru görünen bir program, aynı hafta üç kalıp e
 
 ## 6. Temel plan ve güncelleme
 
-Onaylanan program **temel plan** (baseline) olarak dondurulur. Sonra her hafta ya da ay, gerçekleşen başlangıç–bitiş tarihleri ve kalan süreler girilir. Temel plan ile güncel programın karşılaştırması, gecikmenin nerede başladığını gösterir; süre uzatımı taleplerinde de en güçlü belgedir.
+Onaylanan program **temel plan** (baseline) olarak dondurulur. Sonra her hafta ya da ay, gerçekleşen başlangıç–bitiş tarihleri ve kalan süreler girilir. Temel plan ile güncel programın karşılaştırması, gecikmenin nerede başladığını gösterir ve süre uzatımı talebine eklenir.
 
 ## Sık yapılan hatalar
 
@@ -80,8 +83,6 @@ Sözleşmede yazmıyorsa tartışmalıdır. Uygulamada çoğu sözleşme bolluğ
 Genellikle ayda bir, hakediş dönemiyle aynı anda; hızlı ilerleyen işlerde iki haftada bir. Güncellemede gerçekleşen tarihler girilir, kalan süreler yeniden tahmin edilir ve temel planla karşılaştırılır.
 
 **Primavera mı, MS Project mi?**
-Büyük ve çok paydaşlı projelerde Primavera P6, orta ölçekli işlerde MS Project yaygındır. Araçtan çok mantık önemlidir: doğru kırılım, doğru bağımlılık ve düzenli güncelleme.
+Büyük ve çok paydaşlı projelerde Primavera P6, orta ölçekli işlerde MS Project yaygındır. İkisinde de sonuç, girilen kırılıma, bağımlılığa ve güncellemeye bağlıdır.
 
-## Kısaca
-
-İyi bir iş programı; maliyetle uyumlu bir kırılım, doğru bağımlılıklar, verime dayalı süreler ve düzenli güncellemeyle kurulur. Programdan nakit akışına geçişi [nakit akışı ve S-eğrisi yazısında](/yazilar/nakit-akisi-ve-s-egrisi) anlattım.
+Programdan aylık harcamaya geçiş için [nakit akışı ve S-eğrisi yazısına](/yazilar/nakit-akisi-ve-s-egrisi) bakabilirsiniz.

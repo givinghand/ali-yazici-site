@@ -1,14 +1,17 @@
 ---
-title: "Nakit akışı ve S-eğrisi"
-description: "Maliyet yüklü iş programından aylık harcama ve hakediş tahminine, kümülatif S-eğrisine ve finansman ihtiyacına: teknik ofisin nakit akışı tablosu nasıl kurulur?"
-answer: "Nakit akışı tablosu, maliyet yüklenmiş iş programından her ay için planlanan harcama ve hakediş gelirini çıkarır; kümülatif grafiği S şeklinde olduğu için S-eğrisi denir. Gelir, harcamadan hakediş onay ve ödeme süresi kadar geç geldiği için iki eğri arasındaki fark projenin finansman ihtiyacını gösterir."
+title: "Tahsilat bir ay gecikince ne kadar ek para gerekir?"
+seo: "Nakit akışı ve S-eğrisi"
+description: "Tahsilat bir ay geciktiğinde nakit açığı ne kadar büyür? Aynı harcamayla iki ödeme senaryosunu karşılaştırın."
+answer: "Örnekte altıncı ayın sonundaki en yüksek birikimli nakit açığı 1.915.000 TL’dir; tahsilat bir ay daha gecikince 3.265.000 TL’ye çıkar. Nakit akışı tablosu her ay için harcamayı ve tahsilatı ayrı yazar, birikimli farkın en büyük olduğu ay gereken işletme sermayesini gösterir. Birikimli harcama grafiğine S-eğrisi denir."
 date: 2026-06-05
-updated: 2026-12-21
+updated: 2026-12-22
 category: Planlama
 tags: [nakit-akışı, S-eğrisi, finansman, iş-programı, hakediş]
 ---
 
-Bir proje kâğıt üzerinde kârlı olup nakit sıkışıklığı yüzünden zor duruma düşebilir. Bunu önlemenin yolu, iş programını parayla konuşturmaktır: **nakit akışı tablosu** ve onun grafiği olan **S-eğrisi**.
+Örnekte altıncı ayın sonundaki nakit açığı 1.915.000 TL. Ödemeler bir ay daha geciktiğinde aynı iş için 3.265.000 TL gerekiyor. İki senaryo arasındaki **1.350.000 TL** fark, vade görüşmesinde hesaba katılmalı.
+
+Bu sayıları bulmak için önce her işin maliyetini ödeme yapılacak aylara dağıtın. Ortaya çıkan tabloya **nakit akışı tablosu**, birikimli grafiğine **S-eğrisi** denir.
 
 ## 1. Programa maliyet yükle
 
@@ -18,9 +21,9 @@ Her aktiviteye bütçedeki tutarı atanır. Aktivite süresince harcamanın nas�
 
 Projenin başında hazırlık ve mobilizasyon nedeniyle harcama yavaş artar, ortada imalatlar paralel yürüdüğü için hızlanır, sonda ince işler ve kabul süreçleriyle yine yavaşlar. Kümülatif harcamanın zamana göre grafiği bu yüzden "S" biçimindedir. Eğrinin beklenmedik bir şekli (örneğin başta çok dik), programda ya da bütçe dağılımında bir sorun olduğunu gösterebilir.
 
-## 3. Gelir gecikmeli gelir
+## 3. Tahsilat hangi ayda?
 
-Harcama yapıldığı ay çıkar; hakediş ise genellikle bir sonraki ay onaylanır ve ödemesi sonra gelir. Bu gecikmeye ek olarak:
+Hakediş hangi ayda tahsil edilir? Harcama yapıldığı ay çıkar; hakediş ise genellikle bir sonraki ay onaylanır ve ödemesi sonra gelir. Bu gecikmeye ek olarak:
 
 - **Teminat ve kesintiler** hakediş tutarını azaltır.
 - **Avans** başta nakit girişi sağlar, sonra hakedişlerden mahsup edilir.
@@ -30,11 +33,11 @@ Harcama yapıldığı ay çıkar; hakediş ise genellikle bir sonraki ay onaylan
 
 Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projenin **finansman ihtiyacını** gösterir. Bu farkın en büyük olduğu ay, işletme sermayesi ya da kredi limiti planlamasında esas alınır. Taşeron ödeme vadeleri ve malzeme tedarik koşulları bu açığı doğrudan etkiler.
 
-### 30 gün mü, 60 gün mü?
+### Bir ay mı, iki ay mı?
 
-Şablondaki örnekte toplam harcama 9.350.000 TL, tahsilat ise yapılan işin %90'ı. Harcama hiç değişmeden yalnızca tahsilat gecikmesi bir aydan iki aya çıkıyor:
+Şablondaki örnekte toplam harcama 9.350.000 TL. Vade örneğinde tahsilat, önceki dönemin harcama tutarının %90'ı alınarak temsil ediliyor; elinizde hakediş tutarları varsa ayrı sütuna onları yazın. Harcama hiç değişmeden yalnızca tahsilat gecikmesi bir aydan iki aya çıkıyor. Tablo ay bazında çalışır, gün gün takvim hesabı yapmaz:
 
-| Ay | Kümülatif harcama | Açık, 30 gün vade | Açık, 60 gün vade |
+| Ay | Birikimli harcama | Açık, tahsilat 1 ay sonra | Açık, tahsilat 2 ay sonra |
 |---|---:|---:|---:|
 | 3 | 1.450.000 | 865.000 | 1.270.000 |
 | 4 | 2.650.000 | 1.345.000 | 2.065.000 |
@@ -43,7 +46,7 @@ Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projen
 | 7 | 6.950.000 | 1.865.000 | 3.215.000 |
 | 8 | 7.950.000 | 1.695.000 | 2.865.000 |
 
-Her iki durumda da en dar boğaz **6. ay**. Ama 60 günlük vadede bulunması gereken para 1.915.000 TL'den 3.265.000 TL'ye çıkar: aynı iş için **1.350.000 TL**, yani %70 daha fazla işletme sermayesi. Sözleşmede vade pazarlığı yaparken konuşulan tutar budur; bir aylık gecikmenin bedeli teklife finansman gideri olarak yazılmalıdır. Şablonun "Vade" sayfasında gecikme ayını ve tahsil edilen oranı değiştirip kendi rakamınızı görebilirsiniz.
+En yüksek birikimli nakit açığı iki durumda da **6. ayda**. Tahsilat iki ay sonra yapılırsa bulunması gereken para 1.915.000 TL'den 3.265.000 TL'ye çıkar: aynı iş için **1.350.000 TL**, yani %70 daha fazla işletme sermayesi. Vade görüşmesinden önce bu tutarın finansman giderini hesaplayıp teklife ayrı satır olarak yazın. Şablonun "Vade" sayfasında gecikme ayını ve tahsil edilen oranı değiştirip kendi rakamınızı görebilirsiniz.
 
 ## 5. Planlanan ve gerçekleşen
 
@@ -53,7 +56,7 @@ Proje ilerledikçe gerçekleşen harcama ve hakedişler aynı grafiğe işlenir.
 
 - Nakit akışını iş programından ayrı bir Excel'de değil, programla aynı kırılımda tutun.
 - Enflasyonun yüksek olduğu dönemlerde tabloyu sabit fiyatla değil, endeks varsayımıyla kurun.
-- Her ay güncelleyin; nakit akışı tablosu yaşayan bir belgedir.
+- Her ay gerçekleşen harcama ve tahsilatla güncelleyin. Onay ile tahsilat ayını karıştırmamak için [altı tarihli hakediş satırını](/yazilar/hakedis-ve-tahsilat-tarihleri) tutun.
 
 ## Nakit akışı kontrol listesi
 
@@ -80,6 +83,3 @@ Ayda bir, iş programı ve hakediş güncellemesiyle birlikte. Yüksek enflasyon
 
 **[Nakit akışı ve S-eğrisi şablonunu indir (.xlsx)](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx)** · [Tüm şablonlar](/sablonlar)
 
-## Kısaca
-
-S-eğrisi, iş programının finans diliyle anlatımıdır. Gelir ve gider eğrileri arasındaki açığı önceden görmek, projeyi teknik değil finansal bir krizden korur.

@@ -9,7 +9,7 @@ import { prose, readMeter, calcFx, overlay, settle } from './readfx';
 import { listen } from './listen';
 import { approach, tlFollow } from './homefx';
 import { landing } from './landing';
-import { sade } from '../lib/ara';
+import { kayit, puan } from '../lib/ara';
 import { olay } from './olay';
 
 let cleanups: (() => void)[] = [];
@@ -79,13 +79,14 @@ function typer() {
 function nav() {
   const n = document.querySelector<HTMLElement>('.nav');
   if (!n) return;
-  const btn = n.querySelector('.menu-btn');
+  const btn = n.querySelector<HTMLElement>('.menu-btn');
   btn?.addEventListener('click', () => {
     const o = n.classList.toggle('open');
     document.documentElement.classList.toggle('open-menu', o);
     btn.setAttribute('aria-expanded', String(o));
+    btn.setAttribute('aria-label', (o ? btn.dataset.kapat : btn.dataset.ac) || '');
   });
-  n.querySelectorAll('ul a').forEach((a) => a.addEventListener('click', () => { n.classList.remove('open'); document.documentElement.classList.remove('open-menu'); }));
+  n.querySelectorAll('ul a').forEach((a) => a.addEventListener('click', () => { n.classList.remove('open'); document.documentElement.classList.remove('open-menu'); btn?.setAttribute('aria-expanded', 'false'); btn?.setAttribute('aria-label', btn.dataset.ac || ''); }));
   document.documentElement.classList.remove('open-menu');
   const dark = [...document.querySelectorAll<HTMLElement>('[data-nav-dark]')];
   const check = () => {
@@ -139,13 +140,21 @@ function filters() {
     const bar = document.querySelector<HTMLElement>(`.filters[data-for="#${target.id}"]`);
     const cat = bar?.querySelector<HTMLElement>('[aria-pressed="true"]')?.dataset.f || '';
     const inp = document.querySelector<HTMLInputElement>(`[data-search="#${target.id}"]`);
-    const q = sade((inp?.value || '').trim());
+    const q = (inp?.value || '').trim();
     let n = 0;
-    target.querySelectorAll<HTMLElement>('[data-cat]').forEach((it) => {
-      const ok = (!cat || it.dataset.cat === cat) && (!q || q.split(/\s+/).every((w) => ((it as any).ara ??= sade(it.dataset.q || it.textContent || '')).includes(w)));
-      it.hidden = !ok; if (ok) { n++; it.classList.add('in'); }
+    const items = [...target.querySelectorAll<HTMLElement>('[data-cat]')];
+    const puanlar = items.map((it) => (cat && it.dataset.cat !== cat ? 0 : puan((it as any).ara ??= kayit(it.dataset.q || it.textContent || '', it.dataset.ad || ''), q)));
+    // Türkçe harfiyle birebir eşleşen kayıt varsa yalnız onlar gösterilir (kür yazınca döviz kuru gelmez)
+    const tam = /[çğıöşüâî]/i.test(q) && puanlar.some((p) => p > 1);
+    items.forEach((it, i) => {
+      const p = puanlar[i], ok = p > (tam ? 1 : 0);
+      it.hidden = !ok; it.style.order = q && p === 3 ? '-1' : '';
+      if (ok) { n++; it.classList.add('in'); }
     });
-    target.querySelectorAll<HTMLElement>('.gl-g').forEach((g) => { g.hidden = !g.querySelector('[data-cat]:not([hidden])'); });
+    target.querySelectorAll<HTMLElement>('.gl-g').forEach((g) => {
+      const acik = [...g.querySelectorAll<HTMLElement>('[data-cat]:not([hidden])')];
+      g.hidden = !acik.length; g.style.order = acik.some((x) => x.style.order === '-1') ? '-1' : '';
+    });
     const none = document.querySelector<HTMLElement>('.psearch-none');
     if (none) none.hidden = n > 0;
   };
@@ -274,10 +283,10 @@ function extras() {
       const tufe = Array.isArray(p.tufe?.seri) ? p.tufe.seri[p.tufe.seri.length - 1]?.[0] : last(p.tufe?.seri);
       const yi = last(e.kodlar?.GENEL?.seri);
       fr.querySelector('[data-f-txt]')!.textContent = en
-        ? `Data updated automatically · CBRT FX: ${gun(p.kur.tarih)} · CPI: ${ay(tufe)} · PPI sub-indices: ${ay(yi)}`
-        : `Veriler otomatik güncellenir · TCMB kuru: ${gun(p.kur.tarih)} · TÜFE: ${ay(tufe)} · Yİ-ÜFE alt endeksleri: ${ay(yi)}`;
+        ? `CBRT rate: ${gun(p.kur.tarih)} · CPI: ${ay(tufe)} · D-PPI sub-indices: ${ay(yi)}`
+        : `TCMB kuru: ${gun(p.kur.tarih)} · TÜFE: ${ay(tufe)} · Yİ-ÜFE alt endeksleri: ${ay(yi)}`;
       fr.classList.add('ok');
-    }).catch(() => { fr.querySelector('[data-f-txt]')!.textContent = en ? 'Data status unavailable' : 'Veri durumu alınamadı'; });
+    }).catch(() => { fr.querySelector('[data-f-txt]')!.textContent = en ? 'Current data could not be reached. Check the date of the last record.' : 'Güncel verilere ulaşılamadı. Son kayıt tarihini kontrol edin.'; });
   }
   return () => { document.removeEventListener('click', onClick); removeEventListener('scroll', onScroll); };
 }

@@ -1,20 +1,23 @@
 ---
-title: "What does a site manager do?"
-description: "Who is the site manager (şantiye şefi), what are their duties, and how do they differ from a project manager? The daily rhythm, teams managed, documents used, skills needed and career path."
-answer: "A site manager is the technical lead responsible for building a project on site in line with its drawings, contract and programme. They plan and assign work, coordinate subcontractors and crews, check the quality of the work, manage materials and equipment, and report progress to the technical office and client. The project manager is responsible for the whole project; the site manager for delivery on site."
+title: "Site management duties and the statutory role in Türkiye"
+seo: "What does a site manager do?"
+description: "A site manager's daily work and documents, with the statutory duties in Türkiye covered under separate headings."
+answer: "The site manager is the technical lead who runs the work on site in line with the drawings, contract and programme: they assign daily tasks, coordinate crews, check the work and record progress. In Türkiye, the site manager named on the building permit also has statutory duties set by regulation; a job title in the company is not proof of that appointment."
 date: 2026-06-29
-updated: 2026-12-21
+updated: 2026-12-22
 category: Kariyer
 tags: [site-management, career, subcontractors, planning, basics]
 ---
 
-Walk onto any construction site and everyone has a question: when is the concrete arriving, which is the latest revision of this drawing, how many people will the formwork crew bring tomorrow, what time is the client's inspection? These questions all end up with one person: the **site manager** (in Turkish, *şantiye şefi*). In this post I explain what a site manager does, as if to someone new to construction.
+On a pour day, the **site manager** (in Turkish, *şantiye şefi*) checks that drawings, crews and inspections are in place. The first job every morning is to see which work can start. How the tasks are split varies by company; the statutory duties of the role are covered separately.
+
+I describe the daily work through one pour day; the hour-by-hour plan is halfway down the page.
 
 ## The site manager in brief
 
 The site manager is the technical lead responsible for building the project on site **in line with its drawings, contract and programme**. They are usually a civil engineer or architect. On large projects a site manager has block or discipline leads, site engineers and foremen reporting to them; on small projects the manager handles most of this alone.
 
-An analogy: the project manager plots the course to the port, and the site manager keeps the ship on that course every day on deck.
+In a typical organisation the project manager coordinates resources and contract decisions, and the site manager runs the work on site.
 
 ## Site manager, construction manager, project manager
 
@@ -52,11 +55,15 @@ The eight points above are the daily side of the job and come from the company's
 | Notice | Daily report | Telling the inspectors at least one day before starting any element of work |
 | On leaving | Handover record | Written notice of resignation to the authority on the same day |
 
-**Source (checked on 21 December 2026):** [Regulation on Site Managers, Official Gazette 02.03.2019, no. 30702 (in Turkish)](https://www.resmigazete.gov.tr/eskiler/2019/03/20190302.htm), article 8. It has been amended since; the [amendment of 18.11.2022](https://www.alomaliye.com/2022/11/18/santiye-sefleri-hakkinda-yonetmelikte-degisiklik-18-11-2022/), for example, changed the limits on how many jobs can be taken on at once. Read the current text before taking up the post. Other countries define the role differently.
+### Şantiye-M and the electronic diary
 
-## A site manager's day
+Under the [amendment of 16.09.2025](https://www.resmigazete.gov.tr/eskiler/2025/09/20250916-2.htm), site diary entries have been kept in the Ministry's [Şantiye-M application](https://meslekihizmetler.csb.gov.tr/haberler/santiye-m-uygulamasi-1-ocak-2026-da-zorunlu-olacak-302363) **since 1 January 2026**. The site manager enters the site activities in line with the programme and is responsible for their accuracy. Certified tradespeople are registered in the same system; their tracking starts in phases by building area. A diary entry does not replace the other notices required by law. Check the scope and the transition dates for your job in the Ministry's announcement (in Turkish).
 
-Every site is different, but the rhythm is usually similar:
+**Source (checked on 22 December 2026):** [Regulation on Site Managers, Official Gazette 02.03.2019, no. 30702 (in Turkish)](https://www.resmigazete.gov.tr/eskiler/2019/03/20190302.htm), article 8. It has been amended since; the [amendment of 18.11.2022](https://www.alomaliye.com/2022/11/18/santiye-sefleri-hakkinda-yonetmelikte-degisiklik-18-11-2022/) changed the limits on how many jobs can be taken on at once. Read the current text before taking up the post. Other countries define the role differently.
+
+## A sample working day
+
+An example from a housing site; times and order vary by job:
 
 - **Morning, before work starts:** Site walk, a short briefing with crew leads on the day's tasks, confirming deliveries and plant.
 - **During the day:** Inspections, solving problems with subcontractors, technical questions, client or supervisor visits.
@@ -64,13 +71,13 @@ Every site is different, but the rhythm is usually similar:
 - **End of day:** Writing the daily report and listing tomorrow's critical tasks.
 - **Weekly:** Coordination meeting, programme update and a detailed two-to-three-week look-ahead.
 
-### Example day plan
+### Plan for a pour day
 
 | Time | Task | Output |
 |---|---|---|
 | 07:30 | Site walk, crane and pump confirmed | Day plan corrected |
 | 08:00 | 15-minute meeting with crew leaders | Who, where, how many |
-| 09:00 | Check of the block B level 4 slab | [Pour approval form](/sablonlar/beton-dokum-onay-formu.xlsx) |
+| 09:00 | Check of the block B level 4 slab | [Pre-pour check form](/sablonlar/beton-dokum-onay-formu.xlsx) |
 | 11:00 | Joint measurement with the technical office | Signed measurement sheet |
 | 13:30 | Pour starts, samples taken | Delivery notes and cube numbers |
 | 15:30 | Materials and crews confirmed for tomorrow | [Three-week look-ahead](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) updated |
@@ -91,15 +98,15 @@ Every site is different, but the rhythm is usually similar:
 - **Technical knowledge:** The construction sequence and checkpoints for concrete, steel, finishes and services.
 - **Planning:** Turning the big picture into daily work and spotting bottlenecks early.
 - **Communication and authority:** Being clear, record-based and consistent with subcontractors, client and crews.
-- **Comfort with numbers:** Understanding quantities, payments and cost, and seeing that every site decision has a price.
-- **Record discipline:** An instruction or agreement that is not written down does not exist when a dispute starts.
+- **Comfort with numbers:** Understanding quantities, payments and cost, and working out how a site decision affects the budget.
+- **Records:** Turning a verbal instruction into writing the same day.
 - **Software:** Excel, scheduling software (MS Project, Primavera P6) and, increasingly, site management apps such as Procore.
 
 ## Career path
 
-A typical path: **site engineer → block or discipline lead → site manager → project manager.** A site manager who has spent a few years in the technical office reads the cost of site decisions better, so seeing both sides is a big career advantage.
+A typical path: **site engineer → block or discipline lead → site manager → project manager.** A site manager who has spent a few years in the technical office reads the cost of site decisions better, which is why working on both sides is useful.
 
-## Site manager checklist
+## Daily site check
 
 - Has this week's and the next two weeks' detailed plan been shared with the crews?
 - Have critical materials been ordered in line with their lead times?
@@ -107,6 +114,8 @@ A typical path: **site engineer → block or discipline lead → site manager �
 - Have today's critical works been inspected and approved?
 - Has the daily report been written, with crew numbers and issues recorded?
 - Have variations and site changes been passed to the technical office in writing?
+
+**Statutory records are kept separately:** for the site manager named on the permit, the Şantiye-M diary entry, the registration of tradespeople and the notice before each element of work are not replaced by this list, nor do they replace it.
 
 ## Frequently asked questions
 
@@ -124,6 +133,3 @@ On small projects, yes, but most firms expect a few years as a site engineer fir
 
 **[Download the three-week look-ahead template (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [All templates](/en/templates)
 
-## In short
-
-The site manager turns the programme into reality on site. A good manager breaks the plan into daily work, connects the crews, checks quality and records everything. When those four habits are in place, the site is run by the programme, not by surprises.

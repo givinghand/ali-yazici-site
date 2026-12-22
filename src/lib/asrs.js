@@ -46,7 +46,7 @@ export const LISTS = {
 // [anahtar, parametre, değer, birim, açıklama, kaynak durumu]
 const ORJ = 'Orijinal model değeri — kaynak belirtilmemiş, doğrulanmalı';
 export const PARAMS = [
-  ['H5', 'Çelik Montaj Verimliliği', 3.15, 'AG/ton', 'Fiziksel adam-gün / ton', ORJ],
+  ['H5', 'Çelik Montaj Verimliliği', 3.15, 'AG/ton', 'Fiziksel kişi-gün / ton', ORJ],
   ['H6', 'Koridor Yoğunluğu Bazı', 900, 'ton/kor', 'Ölçek ağırlığı bazı', ORJ],
   ['H7', 'Pazar Fiili Payı', 0.138, '%', '×1,5 eşdeğer yevmiye', ORJ],
   ['H8', 'İlave Fazla Mesai Payı', 0.077, '%', 'Saatlik fazla mesai', ORJ],
@@ -101,7 +101,7 @@ export const EKIPLER = [
 // BOQ kalemleri: poz, ad, birim, kategori
 export const KALEMLER = [
   ['1.01', 'Çelik Malzeme (İmalat + Kaplama + Cıvata)', 'ton', 1],
-  ['1.02', 'Çelik Montaj İşçiliği (Ekip + Vinç + Sarf)', 'adam-gün', 1],
+  ['1.02', 'Çelik Montaj İşçiliği (Ekip + Vinç + Sarf)', 'kişi-gün', 1],
   ['2.01', 'Stacker Crane (Koridor Başı)', 'adet', 2],
   ['2.02', 'Konveyör Sistemleri', 'mt', 2],
   ['2.03', 'Zemin Rayı & Busbar (Malzeme + Montaj)', 'mt', 2],

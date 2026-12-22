@@ -1,7 +1,7 @@
 ---
 // Makale / yayın sayfası: sitenin pafta temasından bilinçli olarak ayrılan akademik tema.
 // Times New Roman, yalnızca siyah ve beyaz; dergi künyesi, numaralı bölümler, denklem ve
-// tablo başlıkları, kaynakça. wip: true olan metinlerde "Çalışma aşamasında" damgası çıkar.
+// tablo başlıkları, kaynakça. wip: true olan metinlerde tek durum satırı çıkar (Çalışma metni · Sürüm · tarih).
 import Base from '../layouts/Base.astro';
 import { render } from 'astro:content';
 import Listen from './Listen.astro';
@@ -20,8 +20,9 @@ const typ = tr ? d.type : TYPE_EN[d.type] || d.type;
 const year = d.date.getUTCFullYear();
 const slug = pub.id.replace(/^en\//, '');
 const url = PUBLIC_SITE + (tr ? `/yayinlar/${slug}/` : `/en/publications/${slug}/`);
-const status = d.wip ? T('Çalışma aşamasında', 'Work in progress') : '';
-const cite = `${d.authors.join(', ')} (${year}). ${d.title}. ${d.venue}${d.series ? `, ${d.series}` : ''}${d.version ? `, ${T('sürüm', 'version')} ${d.version}` : ''}.${d.wip ? ` [${status}]` : ''} ${d.doi ? `https://doi.org/${d.doi}` : url}`;
+const status = d.wip ? T('Çalışma metni', 'Working paper') : '';
+const durum = [status, d.version && `${T('Sürüm', 'Version')} ${d.version}`, fmtDate(d.updated || d.date, lang)].filter(Boolean).join(' · ');
+const cite = `${d.authors.join(', ')} (${year}). ${d.title}. ${d.venue}${d.series ? `, ${d.series}` : ''}${d.version ? `, ${T('sürüm', 'version')} ${d.version}` : ''}. ${d.doi ? `https://doi.org/${d.doi}` : url}`;
 // scripts/yayin-pdf.mjs ile üretilen PDF; yayıncının kendi PDF'i varsa o öne geçer
 const uret = `/yayinlar/pdf/${slug}-${lang}.pdf`;
 const pdf = d.pdf || (fs.existsSync(`public${uret}`) ? uret : '');
@@ -31,26 +32,25 @@ const bib = [`@${/tez/i.test(d.type) ? 'phdthesis' : /makale|dergi/i.test(d.type
 const ris = ['TY  - ' + (d.wip ? 'RPRT' : 'JOUR'), ...d.authors.map((a: string) => { const p = a.split(' '); return `AU  - ${p.pop()}, ${p.join(' ')}`; }), `TI  - ${d.title}`, `PY  - ${year}`, d.series && `M1  - ${d.series}`, ...d.keywords.map((k: string) => `KW  - ${k}`), d.doi && `DO  - ${d.doi}`, `UR  - ${url}`, 'ER  - '].filter(Boolean).join('\r\n');
 const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: d.date.toISOString().slice(0, 10), dateModified: (d.updated || d.date).toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.keywords.join(', '), author: d.authors.map((name: string) => (/Yazıcı/.test(name) ? { '@type': 'Person', '@id': PERSON_ID, name, url: PUBLIC_SITE + (tr ? '/hakkimda/' : '/en/about/') } : { '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url, ...(d.series ? { identifier: d.series } : {}), ...(pdf ? { encoding: { '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: new URL(pdf, PUBLIC_SITE).href } } : {}) };
 ---
-<Base lang={lang} title={d.title} description={d.abstract.slice(0, 155)} type="article" bodyClass="paper">
+<Base lang={lang} title={d.title} description={d.description || d.abstract} type="article" bodyClass="paper">
   <div class="prog" aria-hidden="true"></div>
   <article class="pp wrap">
     <div class="pp-sheet">
       <div class="pp-mast">
         <a href={href('/yayinlar', lang)}>{T('Ali K. Yazıcı · Yayınlar', 'Ali K. Yazıcı · Publications')}</a>
-        <span>{d.series || typ}{d.version && ` · ${T('Sürüm', 'Version')} ${d.version}`}</span>
+        <span>{d.series || typ}</span>
       </div>
       {d.wip && (
         <aside class="pp-wip" role="note">
-          <span class="pp-stamp" aria-hidden="true">{T('Taslak', 'Draft')}</span>
-          <p><b>{status}.</b> {T('Bu metin bir çalışma taslağıdır; yöntem, katsayılar ve sonuçlar değişebilir. Bulgular henüz saha verisiyle doğrulanmamıştır. Atıf yapmadan önce lütfen yazarla iletişime geçin.', 'This text is a working draft; the method, coefficients and results may change. Findings have not yet been validated against site data. Please contact the author before citing.')}</p>
+          <p><b>{durum}.</b> {T('Yöntem, katsayılar ve sonuçlar sonraki sürümlerde değişebilir. Gerçekleşen proje maliyetleriyle karşılaştırma henüz tamamlanmadı. Atıf yaparken sürüm numarasını yazın.', 'The method, coefficients and results may change in later versions. The comparison with actual project costs is not yet complete. Quote the version number when citing.')}</p>
         </aside>
       )}
       <header class="pp-head">
-        <p class="pp-type">{typ}</p>
+        <p class="pp-type">{d.wip ? status : typ}</p>
         <h1>{d.title}</h1>
         <p class="pp-auth">{d.authors.map((a: string, i: number) => <span>{a}<sup>{i === 0 ? '1' : ''}</sup></span>)}</p>
         <p class="pp-aff"><sup>1</sup> {T('İnşaat Mühendisi, İstanbul, Türkiye', 'Civil Engineer, Istanbul, Türkiye')} · <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
-        <p class="pp-dates">{d.venue} · {fmtDate(d.date, lang)}{d.updated && <> · {T('Güncelleme', 'Updated')}: {fmtDate(d.updated, lang)}</>}{d.doi && <> · DOI: <a href={`https://doi.org/${d.doi}`}>{d.doi}</a></>}{d.url && <> · <a href={d.url}>{T('Yayıncı sayfası', 'Publisher page')}</a></>}</p>
+        <p class="pp-dates">{d.wip ? <>{durum} · {T('ilk yayın', 'first published')} {fmtDate(d.date, lang)}</> : <>{d.venue} · {fmtDate(d.date, lang)}{d.updated && <> · {T('Güncelleme', 'Updated')}: {fmtDate(d.updated, lang)}</>}</>}{d.doi && <> · DOI: <a href={`https://doi.org/${d.doi}`}>{d.doi}</a></>}{d.url && <> · <a href={d.url}>{T('Yayıncı sayfası', 'Publisher page')}</a></>}</p>
         <p class="pp-act">{pdf && <a href={pdf} download>{T('PDF indir', 'Download PDF')}{pdfKb > 0 && ` (${pdfKb} KB)`}</a>}<a href="#atif">{T('Atıf yap', 'Cite')}</a></p>
       </header>
       <Listen lang={lang} mins={readMins(pub.body)} read=".pp-head h1|.pp-abs > p:not(.pp-kw)|.pp-body" />

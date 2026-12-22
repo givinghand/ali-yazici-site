@@ -1,14 +1,17 @@
 ---
-title: "Earned value analysis (EVM)"
-description: "Reading cost and schedule performance on one sheet with PV, EV and AC: CPI, SPI, estimate at completion and practical use in the technical office."
-answer: "Earned value management (EVM) reads cost and schedule performance on the same scale: PV is the budgeted value of planned work, EV the budgeted value of work actually done, and AC the actual cost. CPI = EV / AC shows cost performance and SPI = EV / PV schedule performance; below 1 means overspend or delay."
+title: "Reading cost and schedule performance from earned value"
+seo: "Earned value analysis (EVM)"
+description: "Measure cost and schedule performance with PV, EV and AC. Interpret CPI and SPI at the same reporting date."
+answer: "The share of the budget spent does not show physical progress. Earned value analysis (EVM) compares the budgeted value of completed work (EV) with the actual cost (AC) and the planned value (PV) at the same date: CPI = EV ÷ AC and SPI = EV ÷ PV. Even on a late job EV and PV meet at completion, so check the finish date separately."
 date: 2026-06-19
-updated: 2026-12-21
+updated: 2026-12-22
 category: Planlama
 tags: [earned-value, EVM, cost-control, planning, reporting]
 ---
 
-The sentence "we have spent 60% of the budget" says nothing on its own. Is 60% of the work finished, or 40%? The **earned value method** (Earned Value Management, EVM) lets you read cost and schedule performance with the same measure.
+Spending 60% of the budget tells us little about how much of the work is complete. Find the budgeted value of the completed work first. Compared with the actual cost at the same date it gives cost performance; compared with the planned value it gives progress against the programme.
+
+This is the **earned value method** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
 ## Three basic quantities
 
@@ -35,9 +38,9 @@ Cumulative values of a job with a budget (BAC) of TRY 10,000,000; the same figur
 | 4 | 4,200,000 | 3,700,000 | 4,100,000 | 0.90 | 0.88 | 11,081,081 |
 | 5 | 5,800,000 | 5,100,000 | 5,650,000 | 0.90 | 0.88 | 11,078,431 |
 
-**Month 1:** CPI = 450,000 ÷ 480,000 = 0.9375. Every TRY 1 spent produced TRY 0.94 of work. SPI = 450,000 ÷ 500,000 = 0.90; the work is 10% behind plan. EAC = 10,000,000 ÷ 0.9375 = TRY 10,666,666.67.
+**Month 1:** CPI = 450,000 ÷ 480,000 = 0.9375. Every TRY 1 spent produced TRY 0.94 of work. SPI = 450,000 ÷ 500,000 = 0.90; the work is 10% behind plan. If the current cost performance continues, EAC = 10,000,000 ÷ 0.9375 = TRY 10,666,666.67.
 
-**Month 5:** the forecast exceeds the budget by **TRY 1,078,431**, or 10.8%. In month 1 the gap was TRY 666,667; from month 2 the CPI settled around 0.90. That points to a continuing productivity problem rather than a one-off disruption. To finish the remaining TRY 4,900,000 of work within budget, the CPI from now on would have to be 4,900,000 ÷ 4,350,000 = 1.13. Expecting 1.13 from a team that has been working at 0.90 is not realistic; the budget revision should be discussed this month.
+**Month 5:** the forecast exceeds the budget by **TRY 1,078,431**, or 10.8%. In month 1 the gap was TRY 666,667; from month 2 the CPI settled around 0.90. The deviation was not limited to month 1; it stayed at the same level for four months. To finish the remaining TRY 4,900,000 of work within budget, the CPI from now on would have to be 4,900,000 ÷ 4,350,000 = 1.13. The value so far is 0.90, so write down item by item what will change to reach that target; if you cannot, discuss the budget revision this month.
 
 ## Practical use
 
@@ -61,19 +64,16 @@ EVM shows that a problem exists and how big it is; it does not show **why**. If 
 ## Frequently asked questions
 
 **What does a CPI below 1 mean?**
-The budgeted value of the work done is less than the money spent, so the project is over budget. A CPI of 0.90 means 0.90 units of work were delivered for every 1 unit spent.
+The work done so far has cost more than its budgeted value. What happens by the end of the job needs a separate assumption. For example, a CPI of 0.90 means 0.90 units of work were delivered for every 1 unit spent.
 
 **Why does SPI become misleading near the end?**
-When the work is finished, EV equals PV and SPI returns to 1 even if the project finished late. Near completion, schedule performance should also be tracked through the critical path in the programme.
+Even on a late job EV and PV can meet at completion, and SPI shows 1. SPI does not give days of delay; check the critical path and the finish date in the programme separately.
 
 **How is EAC calculated?**
-The most common formula is EAC = BAC / CPI: what the job will cost in total if current cost performance continues. BAC is the total budget.
+If the current cost performance continues, EAC = BAC ÷ CPI. BAC is the total budget. If no work has been done yet, EV and CPI are zero; EAC is not calculated for that month and the cell reads "not yet calculated". If AC is zero, CPI is undefined.
 
 **Is EVM useful on small projects?**
 In a simplified form, yes. Tracking monthly PV, EV and AC for a few main items is enough to show problems early. The [S-curve](/en/posts/cash-flow-and-s-curve) can serve as the planned value.
 
 **[Download the earned value (EVM) template (.xlsx)](/sablonlar/kazanilmis-deger-evm-sablonu.xlsx)** · [All templates](/en/templates)
 
-## In short
-
-Earned value turns the question "how much have we spent" into "what did we get for what we spent". Seeing CPI, SPI and EAC on a single page of the monthly report alerts management before a problem grows.

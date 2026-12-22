@@ -1,14 +1,17 @@
 ---
-title: "Ek iş ve yeni birim fiyat süreci"
-description: "Sözleşmede bulunmayan bir iş ortaya çıktığında teknik ofisin izlemesi gereken sıra: tespit, kayıt, fiyat analizi, onay ve hakedişe yansıtma."
-answer: "Sözleşmede olmayan bir iş çıktığında sıra şudur: işin mevcut pozlarla karşılanıp karşılanmadığını tespit et, talimat ve saha kayıtlarıyla belgelendir, benzer pozlardan ya da analizle yeni birim fiyatı belirle, işverene onaylat, süreye etkisini bildir ve takip tablosuyla hakedişe yansıt. Ek işin parası, ne kadar iyi kayıt altına alındığına bağlıdır."
+title: "Yeni birim fiyat için hangi kayıtlar gerekir?"
+seo: "Ek iş ve yeni birim fiyat süreci"
+description: "Bir ek iş talebinin kapsamını, miktarını ve süre etkisini kaydedin. Yeni birim fiyat önerisini dayanaklarıyla hazırlayın."
+answer: "Önce talebin sözleşmedeki bir poza girip girmediğine bakılır. Girmiyorsa yazılı talimat, ölçü, fotoğraf ve etkilenen paftalar kaydedilir; yeni birim fiyat, sözleşmede ya da uygulanacak mevzuatta yazan yönteme göre analizle önerilir. Bedel ve süre etkisi ayrı izlenir; tutar hakedişe fiyat onayından sonra girer."
 date: 2026-07-10
-updated: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
 tags: [ek-iş, yeni-birim-fiyat, sözleşme, hakediş, teknik-ofis]
 ---
 
-Hiçbir proje, sözleşme imzalandığı gün tarif edildiği gibi bitmez. Proje revizyonları, zemin sürprizleri ve işverenin yeni talepleri, sözleşmede **bulunmayan işleri** ortaya çıkarır. Bu işlerin parasını alabilmek, yapıldıkları kadar **kayıt altına alınma** biçimlerine bağlıdır.
+İşveren yeni bir imalat istediğinde önce sözleşmedeki iş tarifini açın. Talebin mevcut poza girip girmediğini, talimat tarihini ve miktarı kaydedin. Bedel ve süre etkisini ayrı izleyin.
+
+Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni talebi sözleşmede bulunmayan bir işi gündeme getirebilir. Aşağıda böyle bir işin tespitten hakedişe kadar izlediği yol var.
 
 ## 1. Tespit
 
@@ -16,11 +19,11 @@ Hiçbir proje, sözleşme imzalandığı gün tarif edildiği gibi bitmez. Proje
 
 ## 2. Kayıt
 
-Sözleşme dışı iş, idare veya işveren talimatıyla ve **yazılı olarak** başlamalıdır. Talimatın tarihi, kapsamı, etkilenen paftalar ve fotoğraflar kayda geçmelidir. "Önce yapalım, sonra konuşuruz" yaklaşımı, işin yapılıp ödenmemesiyle sonuçlanan en yaygın hatadır.
+Sözleşme dışı iş, idare veya işveren talimatıyla ve **yazılı olarak** başlamalıdır. Talimatın tarihi, kapsamı, etkilenen paftalar ve fotoğraflar kayda geçmelidir. Talimat yazılı değilse işin kapsamı ve bedeli sonradan ispatlanmak zorunda kalır.
 
 ## 3. Fiyat belirleme
 
-Kamu işlerinde yeni birim fiyatlar, ilgili mevzuattaki sıraya göre belirlenir: önce sözleşmedeki benzer birim fiyatlardan yararlanma, sonra resmi birim fiyatlar ve analizler, sonra piyasa rayiçleriyle analiz. Özel sektörde sözleşmedeki mekanizma esas alınır. Her iki durumda da güçlü bir dosyanın içeriği aynıdır:
+Uygulanacak hükümde analizlerin ve rayiçlerin nasıl seçileceğini ayrı kontrol edin. Kamu işlerinde sözleşme türüne göre geçerli genel şartname maddesini (örneğin [Kamu İhale Genel Tebliği](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=13354&MevzuatTertip=5&MevzuatTur=9) ve Yapım İşleri Genel Şartnamesi), özel sektörde sözleşmedeki maddeyi dosyaya ekleyin ve kullandığınız satırı işaretleyin. Dosyada şunlar bulunmalı:
 
 - İşin tanımı ve neden sözleşme dışı olduğu,
 - Miktar ve metraj,
@@ -29,7 +32,7 @@ Kamu işlerinde yeni birim fiyatlar, ilgili mevzuattaki sıraya göre belirlenir
 
 ## 4. Onay
 
-Fiyat, işveren veya idare tarafından onaylanmadan hakedişe girmez. Onay sürecini hızlandırmanın yolu, dosyayı itiraz edilecek yer bırakmayacak şekilde hazırlamaktır: kaynağı gösterilmemiş tek bir rayiç, tüm dosyayı geri döndürebilir.
+Fiyat, işveren veya idare tarafından onaylanmadan hakedişe girmez. Göndermeden önce her rayicin yanında kaynağı ve tarihi olduğunu kontrol edin; kaynağı yazılmamış bir satır dosyanın iadesine neden olabilir.
 
 ### 120 metre ek drenaj
 
@@ -54,11 +57,13 @@ Takip tablosunda 102.000 TL, fiyat onayına kadar "bekleyen" satırında durur; 
 
 ## 5. Süreye etkisi
 
-Ek iş yalnızca para değil, **zaman** da demektir. İşin kritik yola etkisi [iş programı](/yazilar/is-programi-ve-kritik-yol) üzerinde gösterilmeli ve gerekiyorsa süre uzatımı aynı anda talep edilmelidir. Sonradan yapılan süre talebi, kanıtlanması en zor taleptir.
+Ek iş hangi faaliyeti kaç gün etkiliyor? Bunu güncel [iş programı](/yazilar/is-programi-ve-kritik-yol) üzerinde gösterin. Bitiş tarihi değişiyorsa süre talebini sözleşmedeki bildirim süresi içinde, bedel talebiyle birlikte ama ayrı satırda iletin.
 
 ## 6. Takip tablosu
 
-Teknik ofiste her ek iş için tek satırlık bir takip tablosu tutulmalı: talimat tarihi, durum (hazırlanıyor, sunuldu, onaylandı, reddedildi), tutar, süre etkisi ve hakedişe girdiği ay. Bu tablo, proje sonunda [kesin hesabın](/yazilar/kesin-hesap-ve-kabul-sureci) da omurgasıdır.
+Teknik ofiste her ek iş için tek satırlık bir takip tablosu tutulmalı: talimat tarihi, durum (hazırlanıyor, sunuldu, onaylandı, reddedildi), tutar, süre etkisi ve hakedişe girdiği ay. Aynı tablo proje sonunda [kesin hesap](/yazilar/kesin-hesap-ve-kabul-sureci) dosyasına girer.
+
+Onaylanan tutarın bankaya ne zaman geçtiğini izlemek için [hakediş ve tahsilat tarihleri](/yazilar/hakedis-ve-tahsilat-tarihleri) örneğindeki tabloyu kullanabilirsiniz.
 
 ## Ek iş kontrol listesi
 
@@ -78,13 +83,11 @@ Hayır. İş artışı, sözleşmedeki mevcut bir pozun miktarının artmasıdı
 Mümkünse hayır. Başlamak zorunluysa yazılı talimat, ölçü ve fotoğraf mutlaka alınmalı; fiyat sonradan konuşulsa da işin yapıldığı tartışmaya açılmamalıdır.
 
 **Yeni birim fiyat nasıl belirlenir?**
-Önce sözleşmedeki benzer pozlardan türetilir; benzer poz yoksa [birim fiyat analizi](/yazilar/birim-fiyat-analizi-nasil-yapilir) yapılır ve işverenin onayına sunulur.
+Sözleşmede ya da uygulanan mevzuatta yazan yönteme göre. Benzer bir poz kullanılabiliyorsa dayanağı gösterilir, kullanılamıyorsa [birim fiyat analizi](/yazilar/birim-fiyat-analizi-nasil-yapilir) hazırlanıp onaya sunulur.
 
 **Ek işin süreye etkisi nasıl istenir?**
 İş programında ek işin hangi aktiviteleri etkilediği gösterilir ve kritik yolu uzatıp uzatmadığı ortaya konur. Kritik yolu etkilemeyen bir ek iş genellikle süre uzatımı gerektirmez.
 
 **[Ek iş takip tablosunu indir (.xlsx)](/sablonlar/ek-is-takip-tablosu.xlsx)** · [Tüm şablonlar](/sablonlar)
 
-## Kısaca
-
-Ek işin parası, sahada değil teknik ofiste kazanılır. Yazılı talimat, eksiksiz analiz ve süre etkisinin aynı anda sunulması, onay sürecini kısaltır. Bu yazı genel bir rehberdir; kamu işlerinde güncel mevzuat ve sözleşme hükümleri esastır.
+<p class="fine">Genel bilgilendirme amaçlıdır; kamu işlerinde güncel mevzuat ve sözleşme hükümleri esastır.</p>

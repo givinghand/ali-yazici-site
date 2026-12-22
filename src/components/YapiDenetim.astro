@@ -13,12 +13,12 @@ const T = tt(lang as Lang), tr = lang === 'tr', { n } = yazim(tr);
 const SINIF = Object.keys(GRUP) as (keyof typeof GRUP)[];
 const asama = tr ? ['Ruhsat alınınca (proje inceleme)', 'Kazı ve temel üst kotu', 'Taşıyıcı sistem', 'Çatı, duvar, kapı kasası, tesisat altyapısı', 'Mekanik, elektrik ve kalan yapı kısımları', 'İş bitirme tutanağı onaylanınca'] : ['Permit issued (design review)', 'Excavation and foundation', 'Structural frame', 'Roof, walls, door frames, services rough-in', 'Mechanical, electrical and remaining work', 'Completion record approved'];
 ---
-<Base lang={lang} title={T(`Yapı Denetim Bedeli Hesaplama ${YIL}`, `Building Inspection Fee ${YIL} (Türkiye)`)} description={T(`${YIL} yapı denetim hizmet bedelini alan, yapı sınıfı ve süreyle hesaplayın. Oran tablosu, OSB indirimi, KDV ve taksitler aynı sayfada.`, `Work out Türkiye's ${YIL} building inspection fee from area, class and duration, with the rate table, zone discount, VAT and instalments.`)} darkTop>
+<Base lang={lang} title={T(`Yapı Denetim Bedeli Hesaplama ${YIL}`, `Building Inspection Fee ${YIL} (Türkiye)`)} description={T('Yapı sınıfı, alan ve süreye göre denetim hizmet bedelini hesaplayın. Uygulanan oranı ve altı taksiti ayrı görün.', 'Calculate the building inspection fee in Türkiye from class, area and duration. See the rate applied and the six instalments separately.')} darkTop>
   <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-205'], [T('Tür', 'Type'), T('Yayında', 'Live')], [T('Veri', 'Data'), 'RG 32924'], ['Rev.', `${YIL}.01`]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('Yapı denetim bedeli', 'Building inspection fee')]]} />
-    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Yapı denetim bedeli hesaplama', 'Building inspection fee calculator')}</h1>
-    <p class="lede">{T(`İnşaat alanı, yapı sınıfı ve süreyle ${YIL} hizmet bedeli; indirim, KDV ve taksitlerle.`, `The ${YIL} fee in Türkiye from floor area, building class and duration, with discounts, VAT and instalments.`)}</p>
+    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Yapı denetim hizmet bedeli ve taksitler', 'Estimate building inspection fees and instalments in Türkiye')}</h1>
+    <p class="lede">{T('İnşaat alanını, sınıfı ve yapım süresini seçin. Sonuçta esas alınan birim maliyeti, hizmet oranını ve varsa bölge indirimini ayrı ayrı görebilirsiniz.', 'Select the floor area, class and construction period. The result shows the unit cost, the service rate and any zone discount separately.')}</p>
   </header>
   </PageStage>
   <section class="wrap calc" style="padding-bottom:clamp(48px,6vw,88px)">
@@ -32,8 +32,10 @@ const asama = tr ? ['Ruhsat alınınca (proje inceleme)', 'Kazı ve temel üst k
       </fieldset>
       <fieldset>
         <legend>{T('Sözleşme', 'Contract')}</legend>
-        <label for="yd-o"><span>{T('Oran (boşsa tablo)', 'Rate (blank = table)')}</span><span class="in"><input id="yd-o" type="text" inputmode="decimal" aria-describedby="yd-eo" /><em>%</em></span><small class="err" id="yd-eo" hidden></small></label>
-        <label class="ck" for="yd-m"><span>{T('Müstakil ev, bodrum hariç en çok 2 kat', 'Detached house, at most 2 storeys above basement')}</span><input id="yd-m" type="checkbox" /></label>
+        <label for="yd-o"><span>{T('Sözleşmedeki hizmet oranı (%)', 'Service rate in the contract (%)')}</span><span class="in"><input id="yd-o" type="text" inputmode="decimal" aria-describedby="yd-eo" /><em>%</em></span><small class="err" id="yd-eo" hidden></small></label>
+        <p class="note">{T('Boş bırakırsanız tablodaki oran kullanılır.', 'If you leave it blank, the rate in the table is used.')}</p>
+        <label class="ck" for="yd-m"><span>{T('Müstakil evim bodrum dışında en fazla iki katlı', 'My detached house has at most two storeys above the basement')}</span><input id="yd-m" type="checkbox" /></label>
+        <p class="note" style="margin-bottom:0">{T('Yalnız toplam alanı 200 m² ve altındaki müstakil evde sonucu değiştirir: bu ev yapı denetimi zorunluluğu dışında kalır.', 'It only matters for a detached house of 200 m² or less in total: such a house is outside mandatory building inspection.')}</p>
       </fieldset>
       <button class="btn" type="button" id="yd-r">{T('Varsayılanlara dön', 'Reset to defaults')}</button>
     </form>
@@ -55,18 +57,18 @@ const asama = tr ? ['Ruhsat alınınca (proje inceleme)', 'Kazı ve temel üst k
   </section>
   <section class="wrap ym-tab" style="padding-bottom:clamp(48px,6vw,88px)">
     <h2>{T('Hizmet bedeli oranları', 'Fee rates')}</h2>
-    <p class="note">{T('Oran, toplam inşaat alanına ve yapım süresine göre seçilir. 500 m² ve altında sözleşmeyle %3,5’e kadar artırılabilir.', 'The rate depends on total floor area and construction period. Up to 500 m² it can be raised by contract to 3.5%.')}</p>
+    <p class="note">{T('Oran, toplam inşaat alanına ve yapım süresine göre seçilir ve alanın tamamına uygulanır. 500 m² ve altında sözleşmeyle %3,5’e kadar artırılabilir.', 'The rate depends on total floor area and construction period and applies to the whole area. Up to 500 m² it can be raised by contract to 3.5%.')}</p>
     <div class="ym-scroll"><table id="yd-tab">
-      <thead><tr><th>{T('Süre', 'Period')}</th><th class="r">{T('1.000 m² ve altı', 'Up to 1,000 m²')}</th><th class="r">{T('1.000–50.000 m²', '1,000–50,000 m²')}</th><th class="r">{T('50.000 m² üzeri', 'Over 50,000 m²')}</th></tr></thead>
+      <thead><tr><th>{T('Süre', 'Period')}</th><th class="r">{T('1.000 m² ve altı', 'Up to and incl. 1,000 m²')}</th><th class="r">{T('1.000 m² üzeri – 50.000 m² dahil', 'Over 1,000 up to and incl. 50,000 m²')}</th><th class="r">{T('50.000 m² üzeri', 'Over 50,000 m²')}</th></tr></thead>
       <tbody>{Object.entries(ORAN).map(([y, o]) => <tr data-y={y}><td>{y === '1' ? T('1 yıla kadar', 'Up to 1 year') : T(`${y} yıl`, `${y} years`)}</td>{o.map((x) => <td class="r">{T(`%${n(x, 2)}`, `${n(x, 2)}%`)}</td>)}</tr>)}</tbody>
     </table></div>
     <h2 style="margin-top:48px">{T('Hizmete esas birim maliyetler', 'Unit costs used for the fee')}</h2>
-    <p class="note">{T('Haziran 2025’teki yönetmelik değişikliğinden beri bedel, yapı yaklaşık birim maliyeti tablosundan değil bu üç değerden hesaplanır. Değerler her 1 Ocak’ta önceki yılın TÜFE ve Yİ-ÜFE artışlarının ortalamasıyla yenilenir.', 'Since the June 2025 amendment the fee uses these three values, not the approximate building cost table. They are updated every 1 January by the average of the previous year’s CPI and PPI increases.')}</p>
+    <p class="note">{T('Haziran 2025’teki yönetmelik değişikliğinden beri bedel, yapı yaklaşık birim maliyeti tablosundan alınmıyor. Yapı denetimi için kullanılan üç gruptan size uygun olanın birim bedeli üzerinden hesaplanıyor. Değerler her 1 Ocak’ta önceki yılın TÜFE ve Yİ-ÜFE artışlarının ortalamasıyla yenilenir.', 'Since the June 2025 amendment the fee no longer uses the approximate building cost table. It uses the unit cost of whichever of the three inspection groups applies to your building. They are updated every 1 January by the average of the previous year’s CPI and D-PPI increases.')}</p>
     <div class="ym-scroll"><table>
       <thead><tr><th>{T('Grup', 'Group')}</th><th>{T('Yapı sınıfı', 'Building class')}</th><th class="r">2025 TL/m²</th><th class="r">{YIL} TL/m²</th></tr></thead>
       <tbody>{(['I', 'II', 'III'] as const).map((g) => <tr><td>{g}</td><td>{SINIF.filter((s) => GRUP[s] === g).join(', ')}</td><td class="r">{n(birimMaliyet(g, 2025))}</td><td class="r num">{n(birimMaliyet(g))}</td></tr>)}</tbody>
     </table></div>
-    <p class="note">{T('Dayanak: Yapı Denetimi Uygulama Yönetmeliği md. 26 ve 27, Resmî Gazete 12.06.2025 sayı 32924. 2026 değerleri, 2025 yılı TÜFE artışı %30,89 ve Yİ-ÜFE artışı %27,67’nin ortalaması olan %29,28 ile hesaplandı.', 'Basis: Building Inspection Implementation Regulation, Articles 26 and 27, Official Gazette 12.06.2025 no. 32924. The 2026 values use 29.28%, the average of the 2025 CPI rise of 30.89% and PPI rise of 27.67%.')}</p>
+    <p class="note">{T('Dayanak: Yapı Denetimi Uygulama Yönetmeliği md. 26 ve 27, Resmî Gazete 12.06.2025 sayı 32924. 2026 değerleri, 2025 yılı TÜFE artışı %30,89 ve Yİ-ÜFE artışı %27,67’nin ortalaması olan %29,28 ile hesaplandı.', 'Basis: Building Inspection Implementation Regulation, Articles 26 and 27, Official Gazette 12.06.2025 no. 32924. The 2026 values use 29.28%, the average of the 2025 CPI rise of 30.89% and D-PPI rise of 27.67%.')}</p>
   </section>
   <ToolInfo lang={lang} slug="yapi-denetim-bedeli" />
   <p class="fine wrap">{T('Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>

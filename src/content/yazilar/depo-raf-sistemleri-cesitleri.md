@@ -1,32 +1,34 @@
 ---
-title: "Depo raf sistemleri çeşitleri"
-description: "Palet raf sistemleri nelerdir? Selektif, çift derin, drive-in, push-back, dinamik, mobil, shuttle, cantilever ve otomatik raf sistemlerinin farkları, avantajları ve hangi depoya uygun oldukları."
-answer: "Başlıca palet raf sistemleri: selektif, çift derin, drive-in, push-back, dinamik (palet akışlı), mobil, shuttle (mekikli), konsol ve otomatik (ASRS). Seçimi erişilebilirlik ile yoğunluk arasındaki denge belirler: her palete doğrudan erişim gerekiyorsa selektif, aynı üründen çok palet varsa drive-in, shuttle ya da ASRS gibi yoğun sistemler uygundur."
+title: "Raf seçerken hangi palete ne zaman erişmek gerekir?"
+seo: "Depo raf sistemleri çeşitleri"
+description: "Palet erişimi, stok çıkış sırası ve alan ihtiyacına göre selektif, çift derinlikli ve mekikli rafları karşılaştırın."
+answer: "Başlıca palet raf sistemleri selektif, çift derin, drive-in, push-back, dinamik (palet akışlı), mobil, mekikli (shuttle), konsol ve otomatik (AS/RS) raflardır. Her palete doğrudan erişim gerekiyorsa selektif raf, aynı üründen çok palet varsa drive-in ya da mekikli raf öne çıkar. AS/RS'de erişim, seçilen yerleşime ve depolama derinliğine bağlıdır."
 date: 2026-10-30
-updated: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
-tags: [raf-sistemleri, depo, palet-rafı, ASRS, temel-bilgi]
+tags: [raf-sistemleri, depo, palet-rafı, AS/RS, temel-bilgi]
 ---
 
-Depo kurarken ilk soru genellikle "kaç palet sığar?" olur. Ama doğru soru şudur: **Ürünlerime ne sıklıkla, hangi sırayla erişmem gerekiyor?** Raf tipini bu belirler. Bu yazıda en yaygın raf sistemlerini, hiç bilmeyen birine anlatır gibi tek tek anlatıyorum.
+Bir ürünün üç partisi aynı kanalda duruyorsa sevk tarihi en yakın paleti öndekileri taşımadan alabilir misiniz? Raf seçimini bu soruyla başlatın. Sonra palet yeri sayısını ve saatteki işlem talebini karşılaştırın.
 
-## Önce iki temel kavram
+## Önce üç temel kavram
 
-- **Erişilebilirlik:** Her palete, başka bir paleti yerinden oynatmadan ulaşabiliyor musunuz?
+- **Erişim:** Her palete, başka bir paleti yerinden oynatmadan ulaşabiliyor musunuz?
 - **Yoğunluk:** Aynı alana kaç palet sığdırabiliyorsunuz?
 
-Bu ikisi neredeyse her zaman birbirine terstir. Erişim arttıkça yoğunluk düşer, yoğunluk arttıkça erişim zorlaşır. Raf seçimi bu dengeyi kurmaktır.
+Çoğu raf tipinde yoğunluk arttıkça tek tek palete erişim zorlaşır.
 
-İkinci kavram stok çıkış sırasıdır:
+Üçüncü konu stok çıkış sırasıdır:
 
-- **FIFO (ilk giren ilk çıkar):** Süt, ilaç gibi son kullanma tarihi olan ürünler.
+- **FIFO (ilk giren ilk çıkar):** Paletler giriş sırasına göre çıkar.
+- **FEFO (son kullanma tarihi en yakın olan önce çıkar):** İlaç ve gıdada son kullanma tarihi belirleyiciyse giriş sırası yetmez; [FEFO ayrıca değerlendirilir](https://emanual.who.int/p17new/s09/Pages/9-3-4-Warehouse-and-Stock-Management.aspx).
 - **LIFO (son giren ilk çıkar):** Bozulmayan, tek tip ürünler; inşaat malzemesi gibi.
 
 ## 1. Selektif palet rafı
 
-Depolarda en sık gördüğünüz turuncu kirişli, mavi dikmeli raflardır. Her palet koridora bakar; forklift istediği palete doğrudan ulaşır.
+Her palet koridora bakar; forklift istediği palete doğrudan ulaşır.
 
-- **Artısı:** Her palete %100 erişim, ucuz, esnek, kolay kurulur.
+- **Artısı:** Her palete doğrudan erişim, düşük ilk maliyet, kolay kurulum.
 - **Eksisi:** Koridorlar çok yer kaplar; alan verimi düşüktür.
 - **Kime uygun:** Ürün çeşidi fazla, her üründen az palet olan depolar.
 
@@ -68,7 +70,7 @@ Raflar zemindeki raylar üzerinde hareket eden tabanlara oturur. Tek bir koridor
 
 ## 7. Shuttle (mekikli) raf
 
-Rafın içindeki raylarda pille çalışan bir mekik paletleri derinliğe taşır. Forklift mekiği ilgili kanala koyar, mekik gerisini yapar. Yarı otomatik bir sistemdir; tam otomatik versiyonu ASRS'ye girer.
+Rafın içindeki raylarda akülü bir palet mekiği çalışır. Forklift mekiği ilgili kanala koyar; mekik, paleti kanal içinde belirlenen konuma taşır. Yarı otomatik bir sistemdir; tam otomatik kurulumu AS/RS sayılır.
 
 - **Kime uygun:** Drive-in yoğunluğu isteyip forklifti rafa sokmak istemeyenler.
 
@@ -78,9 +80,9 @@ Rafın içindeki raylarda pille çalışan bir mekik paletleri derinliğe taşı
 
 - **Kime uygun:** Yapı marketleri, çelik ve inşaat malzemesi depoları.
 
-## 9. Otomatik raf (ASRS)
+## 9. Otomatik raf (AS/RS)
 
-Forklift yerine stacker crane veya mekik gibi makinelerin çalıştığı, 30–40 metreye çıkabilen sistemlerdir. En yüksek yoğunluk ve hızı verir, ama en pahalı seçenektir. Ayrıntısını [ASRS nedir?](/yazilar/asrs-nedir) yazısında anlattım.
+Forklift yerine istif makinesi (stacker crane) veya mekiklerin çalıştığı, 30–40 metreye çıkabilen sistemlerdir. İlk yatırımı diğer seçeneklerden yüksektir. Tek derin yerleşimde her palete doğrudan ulaşılır; çift derin ya da kanallı yerleşimde öndeki paleti taşımak gerekebilir. Bir paletin izlediği yol [AS/RS nedir?](/yazilar/asrs-nedir) yazısında.
 
 ## Hızlı karşılaştırma
 
@@ -94,7 +96,7 @@ Forklift yerine stacker crane veya mekik gibi makinelerin çalıştığı, 30–
 | Dinamik | Orta | Yüksek | FIFO | Yüksek |
 | Mobil | Yüksek | Yüksek | Serbest | Yüksek |
 | Shuttle | Orta | Yüksek | FIFO / LIFO | Orta–yüksek |
-| ASRS | Çok yüksek (otomatik) | Çok yüksek | Serbest | Çok yüksek |
+| AS/RS | Yerleşime ve depolama derinliğine bağlı | Çok yüksek | Yazılımla belirlenir | Çok yüksek |
 
 Göreli maliyet tablosu fikir vermek içindir; kesin fiyat yük, yükseklik, deprem bölgesi ve kapsamla değişir.
 
@@ -104,25 +106,25 @@ Raf tiplerini karşılaştırmanın doğru yolu hepsine aynı ihtiyacı vermekti
 
 | Raf tipi | Bu ihtiyaca uyumu | Neden |
 |---|---|---|
-| Selektif | Uygun | Her palete doğrudan ulaşılır, FIFO kolaydır. Bedeli geniş koridor ve büyük bina alanıdır. |
+| Selektif | Uygun | Her palete doğrudan ulaşılır, giriş sırasına göre çıkış planlanabilir. Bedeli geniş koridor ve büyük bina alanıdır. |
 | Çift derin | Sınırda | Ürün başına 5 palet olunca bir göz yarı boş kalır; arkadaki palet için ek hareket gerekir. |
 | Drive-in | Uygun değil | 6 derin, 4 katlı bir kanal 24 palet alır ve tek ürüne ayrılır. 1.000 ürün için 24.000 palet yeri gerekir. |
 | Shuttle | Uygun değil | Kanal mantığı aynıdır; ürün başına 20 palet ve üzerinde anlamlı hâle gelir. |
-| ASRS (tek derin) | Uygun | Her palete erişir, dar koridorla az alan kaplar. Arsa pahalıysa ya da depo iki vardiyadan fazla çalışıyorsa öne geçer. |
+| AS/RS (tek derin) | Uygun | Her palete erişir, dar koridorla az alan kaplar. Arsa pahalıysa ya da depo iki vardiyadan fazla çalışıyorsa öne geçer. |
 
-Bu örnekte karar iki seçeneğe iner: **selektif** ve **tek derin ASRS**. Ürün başına palet 5 değil 50 olsaydı drive-in ve shuttle öne geçerdi. Otomasyon tarafında kalırsanız 5.000 paletlik bir senaryoyu [ASRS maliyet aracına](/araclar/asrs-anahtar-teslim) kendi ölçülerinizle girebilir, yatırımın geri dönüşünü [ayrı yazıda](/yazilar/asrs-yatirimi-geri-donus-suresi) hesaplayabilirsiniz.
+Bu örnekte karar iki seçeneğe iner: **selektif** ve **tek derin AS/RS**. Ürün başına palet 5 değil 50 olsaydı drive-in ve shuttle öne geçerdi. Otomasyon tarafında kalırsanız 5.000 paletlik bir senaryoyu [otomatik depo bütçe aracına](/araclar/asrs-anahtar-teslim) kendi ölçülerinizle girebilir, yatırımın geri dönüşünü [ayrı yazıda](/yazilar/asrs-yatirimi-geri-donus-suresi) hesaplayabilirsiniz.
 
 ## Seçerken sorulacak 5 soru
 
 1. Kaç farklı ürün (SKU) var, her birinden kaç palet?
 2. Günde kaç palet giriyor, kaç palet çıkıyor?
-3. FIFO zorunlu mu?
+3. FIFO ya da FEFO zorunlu mu?
 4. Bina yüksekliği ve zemin ne durumda?
 5. Bütçe yalnızca rafı mı, forklift ve yazılımı da mı kapsıyor?
 
 ## Güvenlik ve standartlar
 
-Hangi tip seçilirse seçilsin, raf bir çelik yapıdır ve hesabı standarda göre yapılmalıdır. Palet rafları için EN 15512, toleranslar için EN 15620, deprem için EN 16681, kullanım ve periyodik muayene için EN 15635 esas alınır. Hepsini resmi linkleriyle [ASRS standartları rehberinde](/yazilar/asrs-standartlari-fem-en-rehberi) topladım.
+Hangi tip seçilirse seçilsin, raf bir çelik yapıdır ve hesabı standarda göre yapılmalıdır. Palet rafları için EN 15512, toleranslar için EN 15620, deprem için EN 16681, kullanım ve periyodik muayene için EN 15635 esas alınır. Hepsini resmi linkleriyle [AS/RS standartları rehberinde](/yazilar/asrs-standartlari-fem-en-rehberi) topladım.
 
 ## Sık sorulan sorular
 

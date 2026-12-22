@@ -9,19 +9,20 @@ import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: 'tr' | 'en' }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
+const acik = tools.filter((x) => x.status !== 'planned').length;
 // Hazırlanan araçlar yayınlanana kadar aynı işi gören şablon
 const ARA: Record<string, { f: string; b: [number, number]; tr: string; en: string }> = {
-  'nakit-akisi': { f: 'nakit-akisi-s-egrisi-sablonu', b: [1400, 355], tr: 'Araç hazırlanırken aynı hesabı Excel’de yapabilirsiniz: aylık harcama, tahsilat ve en derin açık.', en: 'While the tool is in the works, do the same in Excel: monthly spending, receipts and the deepest gap.' },
-  'ihale-teklif': { f: 'birim-fiyat-analizi-sablonu', b: [1400, 512], tr: 'Araç hazırlanırken taşeron tekliflerini kendi birim fiyatınızla karşılaştırın.', en: 'While the tool is in the works, compare subcontract bids with your own unit rate.' },
+  'nakit-akisi': { f: 'nakit-akisi-s-egrisi-sablonu', b: [1400, 338], tr: 'Araç hazırlanırken aynı hesabı Excel’de yapabilirsiniz: aylık harcama, tahsilat ve nakit açığının en yüksek olduğu ay ve tutar.', en: 'While the tool is being prepared, do the same in Excel: monthly spending, receipts, and the month and amount of the largest cash shortfall.' },
+  'ihale-teklif': { f: 'birim-fiyat-analizi-sablonu', b: [1400, 511], tr: 'Araç hazırlanırken taşeron tekliflerini kendi birim fiyatınızla karşılaştırın.', en: 'While the tool is being prepared, compare subcontract bids with your own unit rate.' },
 };
 ---
-<Base lang={lang} title={T('İnşaat hesap araçları: fiyat farkı, yapı maliyeti, ASRS', 'Construction calculators: escalation, building cost, ASRS')} description={T('Ücretsiz online inşaat hesap araçları: Yİ-ÜFE fiyat farkı, 2026 yapı yaklaşık maliyeti, kaba inşaat maliyeti ve ASRS anahtar teslim maliyet. Endeksler ve kur otomatik güncellenir.', 'Free online construction calculators: Turkish price escalation, 2026 building unit cost, structural frame cost and turnkey ASRS cost, with indices and exchange rates updated automatically.')} darkTop>
-  <PageStage lang={lang} variant="tools" meta={[[T('Pafta', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), String(tools.length)], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
+<Base lang={lang} title={T('İnşaat hesap araçları: fiyat farkı, yapı maliyeti, ASRS', 'Construction calculators: escalation, building cost, ASRS')} description={T('Otomatik depo, fiyat farkı, kaba yapı, yapı denetimi ve yapı yaklaşık maliyeti için beş araç. Örnek girdileri ve sonuçları karşılaştırın.', 'Five calculators for automated warehouses, price escalation, structural frames, inspection fees and building unit costs. Compare inputs and results.')} darkTop>
+  <PageStage lang={lang} variant="tools" meta={[[T('Pafta', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), T(`${acik} araç kullanıma açık · ${tools.length - acik} araç hazırlanıyor`, `${acik} available · ${tools.length - acik} in preparation`)], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap">
-    <p class="kicker">{T('Mühendislik araçları', 'Engineering tools')}</p>
-    <h1>{T('İnşaat maliyeti hesaplama araçları', 'Construction cost calculators')}</h1>
-    <p class="lede">{T('Teknik ofisin günlük hesapları, kalem kalem izlenebilir araçlar olarak.', 'Everyday technical-office calculations as tools you can trace item by item.')}</p>
-    <p class="fresh" data-fresh data-lang={lang}><span class="dot"></span><span data-f-txt>{T('Veri durumu yükleniyor…', 'Loading data status…')}</span></p>
+    <p class="kicker">{T('İnşaat maliyeti hesaplama araçları', 'Construction cost calculators')}</p>
+    <h1>{T('Hangi hesabı yapmak istiyorsunuz?', 'Choose a calculator by the decision you need to make')}</h1>
+    <p class="lede">{T('Beş aracı şimdi kullanabilirsiniz. Teklif karşılaştırması ve nakit akışı için şimdilik Excel dosyalarını indirin. Her hesabın altında kullanılan miktarları, fiyatları ve varsayımları inceleyin.', 'Choose a calculator to see the inputs, assumptions and cost breakdown. Five are available now; for bid comparison and cash flow, download the Excel files for the time being.')}</p>
+    <p class="fresh" data-fresh data-lang={lang}><span class="dot"></span><span data-f-txt>{T('Kur ve endeksler alınıyor…', 'Loading exchange rate and indices…')}</span></p>
   </header>
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
@@ -32,15 +33,15 @@ const ARA: Record<string, { f: string; b: [number, number]; tr: string; en: stri
           <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
           <h3>{x[lang].name}</h3>
           <p>{x[lang].text}</p>
-          {x.is && <dl class="t-is"><div><dt>{T('Hangi işte', 'Use it for')}</dt><dd>{x.is[lang][0]}</dd></div><div><dt>{T('Süre', 'Time')}</dt><dd>{x.is[lang][1]}</dd></div><div><dt>{T('Örnek çıktı', 'Sample output')}</dt><dd>{x.is[lang][2]}</dd></div></dl>}
+          {x.is && <dl class="t-is"><div><dt>{T('Ne zaman kullanılır?', 'When to use it')}</dt><dd>{x.is[lang][0]}</dd></div><div><dt>{T('Süre', 'Time')}</dt><dd>{x.is[lang][1]}</dd></div><div><dt>{T('Örnek çıktı', 'Sample output')}</dt><dd>{x.is[lang][2]}</dd></div></dl>}
           {ARA[x.slug] && <div class="t-ara"><img src={`/sablonlar/onizleme/${ARA[x.slug].f}.webp`} width={ARA[x.slug].b[0]} height={ARA[x.slug].b[1]} loading="lazy" decoding="async" alt="" /><span>{ARA[x.slug][lang]} <a href={lang === 'tr' ? `/sablonlar/${ARA[x.slug].f}` : `/en/templates/${SABLON_EN[ARA[x.slug].f]}`}>{T('Excel şablonunu aç', 'Open the Excel template')} →</a></span></div>}
           <div class="tags">{x[lang].tags.map((g) => <span>#{g}</span>)}</div>
         </Et>
       ); })}
     </div>
-    <p class="gd-end" style="max-width:none"><a class="more" href={href('/yapi-maliyeti', lang)}>{T('Hazır hesaplar: 100, 150, 200 ve 300 m² ev maliyeti', 'Ready figures: 100, 150, 200 and 300 m² house cost')}</a></p>
-    <p class="gd-end" style="max-width:none;border:0;margin-top:0"><a class="more" href={href('/insaat-maliyet-endeksi', lang)}>{T('Aylık inşaat maliyet endeksi', 'Monthly construction cost index')}</a></p>
+    <p class="gd-end" style="max-width:none"><a class="more" href={href('/yapi-maliyeti', lang)}>{T('Örnek hesaplar: 100, 150, 200 ve 300 m² müstakil evler', 'Worked examples: 100, 150, 200 and 300 m² houses')}</a></p>
+    <p class="gd-end" style="max-width:none;border:0;margin-top:0"><a class="more" href={href('/insaat-maliyet-endeksi', lang)}>{T('Kaba yapı maliyetinin aylık değişimi', 'Monthly changes in the structural frame cost')}</a></p>
     <p class="gd-end" style="max-width:none;border:0;margin-top:0"><a class="more" href={lang === 'tr' ? '/sablonlar' : '/en/templates'}>{T('Ücretsiz Excel şablonları: hakediş, metraj, günlük rapor, nakit akışı, EVM', 'Free Excel templates: payments, take-off, daily report, cash flow, EVM')}</a></p>
   </section>
-  <p class="fine wrap">{T('Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
+  <p class="fine wrap">{T('Hesaplar tarayıcınızda çalışır. Girdiğiniz bilgiler başka yere gönderilmez, yalnız bu cihazda saklanır.', 'Calculations run in your browser. Your inputs are not sent anywhere and are stored only on this device.')}</p>
 </Base>

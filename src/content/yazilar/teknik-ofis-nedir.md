@@ -1,34 +1,42 @@
 ---
-title: "Teknik ofis nedir, ne iş yapar?"
-description: "İnşaatta teknik ofis nedir, teknik ofis mühendisi ne iş yapar? Metraj, hakediş, keşif, birim fiyat, iş programı, sözleşme ve raporlama görevleri; gereken beceriler, programlar ve kariyer yolu."
-answer: "Teknik ofis, bir inşaat projesinin sayılarını yöneten birimdir: metraj, hakediş, keşif, birim fiyat analizi, iş programı, sözleşme ve taşeron kontrolü ile yönetim raporlarını hazırlar. Saha \"nasıl yaparız?\" sorusuna, teknik ofis \"ne kadar, ne zaman, kaça ve kime?\" sorularına cevap verir."
+title: "Teknik ofis bir imalatı nasıl takip eder?"
+seo: "Teknik ofis nedir, ne iş yapar?"
+description: "Teknik ofiste bir imalatın paftadan metraja, fiyat analizine ve hakedişe nasıl geçtiğini örnek görevlerle izleyin."
+answer: "Teknik ofis, inşaat projesinin miktar, fiyat ve program kayıtlarını tutan birimdir. Bir imalatı dört adımda izler: paftadan miktarı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. İş programı, sözleşme ve taşeron kontrolü, doküman yönetimi, fiyat farkı ve kesin hesap da görevleri arasındadır."
 date: 2026-02-13
-updated: 2026-12-21
+updated: 2026-12-22
 category: Kariyer
 tags: [teknik-ofis, kariyer, hakediş, metraj, temel-bilgi]
 ---
 
-Şantiyede iki dünya vardır: işin yapıldığı **saha** ve işin hesabının tutulduğu **teknik ofis**. Saha "nasıl yaparız?" sorusuna, teknik ofis ise "**ne kadar, ne zaman, kaça ve kime?**" sorularına cevap verir. Bu yazıda teknik ofisi, inşaata yeni başlayan birine anlatır gibi anlatıyorum.
+Bir katın duvarları için iş önce paftada başlar. Teknik ofis miktarı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. Bir satırın bu dört aşamada nasıl değiştiğine bakalım.
 
-## Kısaca teknik ofis
+Saha ve teknik ofis ekipleri aynı imalatı farklı kayıtlarla izler. Örnekte bir duvarın metrajını ve hakedişini birlikte izleyeceğiz.
 
-Teknik ofis, bir inşaat projesinin **sayılarını yöneten** birimdir. Projeden ne kadar malzeme çıkacağını hesaplar, yapılan işin parasını ister, taşeronların parasını kontrol eder, işin takvimini tutar ve yönetime "proje nerede?" sorusunun cevabını verir.
+## Bir duvarın dört kaydı
 
-Bir benzetmeyle: saha ekibi orkestra ise teknik ofis notaları ve bütçeyi tutan kişidir. Herkes çalar, ama kimin ne zaman gireceği ve konserin kaça mal olacağı orada bilinir.
+| Aşama | Kayıt | Örnek |
+|---|---|---|
+| 1. Pafta | Metraj cetveli | 6,00 × 2,80 − 1,00 × 2,20 = 14,60 m² |
+| 2. Fiyat | Birim fiyat listesi | 14,60 × 1.000 = 14.600 TL (sözleşme fiyatıyla) |
+| 3. Saha | İmzalı ataşman | Ölçülen net 14,54 m² |
+| 4. Hakediş | Birikimli icmal | 14,54 × 1.000 = 14.540 TL |
+
+Paftadaki miktar bütçeyi, sahada ölçülen miktar ödemeyi belirler. Rakamlar örnektir; ölçü ayrıntısı [iki metraj arasındaki fark](/yazilar/metraj-cikarirken-dogruluk) yazısında.
 
 ## 8 temel görev
 
 ### 1. Metraj
 
-Projeden, yapılacak işlerin miktarını çıkarmak: kaç m³ beton, kaç ton demir, kaç m² sıva. Teknik ofisin alfabesidir. Ayrıntısı [metraj çıkarırken doğruluk](/yazilar/metraj-cikarirken-dogruluk) yazısında.
+Projeden, yapılacak işlerin miktarını çıkarmak: kaç m³ beton, kaç ton demir, kaç m² sıva. Ayrıntısı [metraj çıkarırken doğruluk](/yazilar/metraj-cikarirken-dogruluk) yazısında.
 
 ### 2. Keşif ve maliyet tahmini
 
-Metrajı birim fiyatlarla çarparak işin toplam maliyetini tahmin etmek. Teklif aşamasında şirketin kazanıp kazanmayacağını bu hesap belirler. Birim fiyatın nasıl kurulduğunu [birim fiyat analizi](/yazilar/birim-fiyat-analizi-nasil-yapilir) yazısında anlattım.
+Metrajı birim fiyatlarla çarparak işin toplam maliyetini tahmin etmek. Teklif tutarı bu hesaba dayanır. Birim fiyatın nasıl kurulduğunu [birim fiyat analizi](/yazilar/birim-fiyat-analizi-nasil-yapilir) yazısında anlattım.
 
 ### 3. Hakediş
 
-Yapılan işin parasını işverenden istemek ve taşeronların hakedişlerini kontrol etmek. Teknik ofiste en çok zamanı alan iştir. Sıfırdan anlatımı için [hakediş nedir?](/yazilar/hakedis-nedir) yazısına bakabilirsiniz.
+Yapılan işin parasını işverenden istemek ve taşeronların hakedişlerini kontrol etmek. Örnek hesap için [hakediş nedir?](/yazilar/hakedis-nedir) yazısına bakabilirsiniz.
 
 ### 4. Sözleşme ve taşeron yönetimi
 
@@ -48,7 +56,7 @@ Projelerin, revizyonların, yazışmaların ve tutanakların düzenli tutulması
 
 ### 8. Ek işler, fiyat farkı ve kesin hesap
 
-Sözleşmede olmayan işler için [yeni birim fiyat](/yazilar/ek-is-ve-yeni-birim-fiyat) yapmak, enflasyon farkını ([fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir)) hesaplamak ve iş bitince [kesin hesabı](/yazilar/kesin-hesap-ve-kabul-sureci) kapatmak.
+Sözleşmede olmayan işler için [yeni birim fiyat analizi](/yazilar/ek-is-ve-yeni-birim-fiyat) hazırlamak, sözleşme hükümlerine göre [fiyat farkını](/yazilar/fiyat-farki-nasil-hesaplanir) hesaplamak ve iş bitince [kesin hesabı](/yazilar/kesin-hesap-ve-kabul-sureci) kapatmak.
 
 ## İlk hafta teslim paketi
 
@@ -62,7 +70,7 @@ Teknik ofiste yeni başlayan biri için en iyi alıştırma, küçük ama tamaml
 | 4 | Sahada ölç, ataşmanla karşılaştır | Metraj cetvelinde ikinci ölçüm sütunu |
 | 5 | Kümülatif hakedişi doldur, neti açıkla | [Hakediş icmali](/sablonlar/hakedis-icmal-sablonu.xlsx) |
 
-Fizibilite aşamasında bir iş varsa pakete altıncı bir satır eklenir: yapının sınıf ve grubunu [yapı yaklaşık maliyeti aracında](/araclar/yapi-yaklasik-maliyet) seçip gerekçesini bir cümleyle yazmak. Paketin ölçütü çokluğu değil, her rakamın hangi paftadan ya da hangi fiyattan geldiğinin görülebilmesidir.
+Fizibilite aşamasında bir iş varsa pakete altıncı bir satır eklenir: yapının sınıf ve grubunu [yapı yaklaşık maliyeti aracında](/araclar/yapi-yaklasik-maliyet) seçip gerekçesini bir cümleyle yazmak. Paketi kontrol ederken her rakamın hangi paftadan ya da hangi fiyattan geldiğini arayın.
 
 ## Kimler çalışır?
 
@@ -72,7 +80,7 @@ Genellikle **inşaat mühendisleri**, **mimarlar** ve **inşaat teknikerleri**. 
 
 | Beceri / program | Ne için kullanılır? |
 |---|---|
-| **Proje okuma** | Mimari, statik ve tesisat projelerini anlamak. Her şeyin temeli. |
+| **Proje okuma** | Mimari, statik ve tesisat projelerinden ölçü ve detay bulmak. |
 | **Excel** | Metraj, hakediş, keşif, raporlama. Teknik ofisin ana aracıdır. |
 | **AutoCAD** | Projeden ölçü almak, ataşman çizmek. |
 | **MS Project veya Primavera P6** | İş programı ve gecikme takibi. |
@@ -80,11 +88,11 @@ Genellikle **inşaat mühendisleri**, **mimarlar** ve **inşaat teknikerleri**. 
 | **ERP (SAP, Logo, Netsis vb.)** | Satın alma, taşeron ve maliyet kayıtları. |
 | **Mevzuat bilgisi** | Kamu işlerinde ihale ve hakediş mevzuatı, birim fiyat tarifleri. |
 
-Programlar öğrenilir; asıl fark yaratan **düzen** ve **dikkattir**. Teknik ofiste bir virgül hatası, bir taşeronun parasını ya da şirketin kârını değiştirebilir.
+Hangi program kullanılırsa kullanılsın her satırın kaynağını yazmak gerekir; kaymış bir virgül taşeronun ödemesini on kat değiştirebilir.
 
 ## Saha mı, teknik ofis mi?
 
-İkisi birbirinin alternatifi değil, tamamlayıcısıdır. Sahada çalışmış bir teknik ofis mühendisi, metrajın sahada nasıl göründüğünü bilir ve hatayı daha kolay yakalar. Teknik ofiste çalışmış bir saha mühendisi de işin parasını ve takvimini daha iyi düşünür. Mümkünse kariyerin başında ikisini de görmek büyük avantajdır. Sahadaki tarafı, yani şantiye şefinin işini [şantiye şefi nedir](/yazilar/santiye-sefi-nedir) yazısında anlattım.
+Sahada çalışmış bir teknik ofis mühendisi, metrajın sahada nasıl göründüğünü bilir ve hatayı daha kolay yakalar. Teknik ofiste çalışmış bir saha mühendisi de işin parasını ve takvimini daha iyi düşünür. Mümkünse kariyerin başında ikisinde de çalışın. Sahadaki tarafı, yani şantiye şefinin işini [şantiye şefi nedir](/yazilar/santiye-sefi-nedir) yazısında anlattım.
 
 ## Kariyer yolu
 
@@ -102,4 +110,4 @@ Evet. Teknik ofis, yeni mezunlar için projenin bütününü görmenin en hızl�
 Küçük projelerde planlama teknik ofisin içindedir. Büyük projelerde planlama ayrı bir birim olabilir, ama teknik ofisle sürekli birlikte çalışır.
 
 **Teknik ofiste hangi Excel bilgisi gerekir?**
-DÜŞEYARA/ÇAPRAZARA, ETOPLA, özet tablolar, koşullu biçimlendirme ve düzgün tablo kurma alışkanlığı çoğu işin yüzde doksanını çözer.
+DÜŞEYARA/ÇAPRAZARA, ETOPLA, özet tablolar, koşullu biçimlendirme ve her satırı kaynağına bağlayan düzenli bir tablo kurmak günlük işlerin çoğu için yeterlidir.

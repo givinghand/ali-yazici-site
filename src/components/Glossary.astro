@@ -22,18 +22,18 @@ const ld = { '@context': 'https://schema.org', '@type': 'DefinedTermSet', '@id':
 const ad = (t: any) => sade(t[k][0].split(' (')[0]);
 const ilgili = (t: any) => { const d = sade(t[k][1]); return TERMS.filter((o) => o.id !== t.id && ad(o).length > 3 && !ad(t).includes(ad(o)) && new RegExp('(^|[^a-z0-9])' + ad(o).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(d)).slice(0, 3); };
 ---
-<Base lang={lang} title={T('İnşaat yönetimi sözlüğü', 'Construction management glossary')} description={T(`Hakediş, metraj, fiyat farkı, kritik yol, kazanılmış değer, ASRS ve daha fazlası: şantiye yöneticileri ve teknik ofis için ${TERMS.length} terimin kısa ve net tanımı.`, `Progress payments, take-off, escalation, critical path, earned value, ASRS and more: short, clear definitions of ${TERMS.length} terms for site managers and technical offices.`)} darkTop>
+<Base lang={lang} title={T('İnşaat yönetimi sözlüğü', 'Construction management glossary')} description={T(`Şantiyede ve teknik ofiste kullanılan ${TERMS.length} terimin anlamını, İngilizce karşılığını ve uygulama örneğini bulun.`, `Find the meaning of ${TERMS.length} construction terms, their Turkish equivalents and an example of how each is used on site.`)} darkTop>
   <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'D-100'], [T('Tür', 'Type'), T('Sözlük', 'Glossary')], [T('Terim', 'Terms'), String(TERMS.length)], [T('Bölüm', 'Sections'), String(GROUPS.length)]]}>
   <header class="phead wrap">
     <p class="kicker">{T('Sözlük', 'Glossary')}</p>
-    <h1>{T('İnşaat yönetimi sözlüğü.', 'Construction management glossary.')}</h1>
-    <p class="lede">{T('Şantiyede ve teknik ofiste her gün geçen terimler, kısa ve net tanımlarıyla.', 'Terms used every day on site and in the technical office, with short, clear definitions.')} <a class="link" href={href('/rehber', lang)}>{T('Rehbere dön', 'Back to the guide')}</a></p>
+    <h1>{T('Şantiyede ve teknik ofiste kullanılan terimler', 'Construction terms in Turkish and English')}</h1>
+    <p class="lede">{T('Terimi Türkçe adıyla veya kısaltmasıyla arayın. Örnekte hangi belgeye bakacağınızı ve terimin hesapta neyi değiştirdiğini görebilirsiniz.', 'Look up a construction term, its Turkish equivalent and an example of how it is used on site.')} <a class="link" href={href('/rehber', lang)}>{T('Rehbere dön', 'Back to the guide')}</a></p>
   </header>
   </PageStage>
   <section class="wrap gl" style="padding-bottom:clamp(64px,8vw,120px)">
     <label class="psearch"><span class="sr">{T('Sözlükte ara', 'Search the glossary')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#terms" placeholder={T('Terim ara: hakediş, RFI, WBS…', 'Search terms: payment, RFI, WBS…')} autocomplete="off" /></label>
     <div class="psearch-none" role="status" hidden>
-      <p>{T('Aramaya uygun terim bulunamadı. Yazılarda arayabilir ya da rehbere bakabilirsiniz.', 'No terms match your search. Try the posts or the guide.')}</p>
+      <p>{T('Bu yazımla kayıt bulamadık. Kısaltmayı veya kelimenin yalnız bir bölümünü deneyin.', 'We found no entry for this spelling. Try the abbreviation or just part of the word.')}</p>
       <ul><li><a class="link" href={href('/yazilar', lang)}>{T('Yazılar', 'Posts')}</a></li><li><a class="link" href={href('/rehber', lang)}>{T('Rehber', 'Guide')}</a></li><li><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a></li></ul>
     </div>
     <nav class="gl-nav" aria-label={T('Bölümler', 'Sections')}>{GROUPS.map((g) => <a href={`#${g.id}`}>{g[k]}</a>)}</nav>
@@ -43,13 +43,13 @@ const ilgili = (t: any) => { const d = sade(t[k][1]); return TERMS.filter((o) =>
           <h2 id={g.id}>{g[k]}</h2>
           <dl>
             {sorted(g.id).map((t) => (
-              <div class="gl-t" id={t.id} data-cat={t.g} data-q={(t[k][0] + ' ' + t[k][1]).toLocaleLowerCase(tr ? 'tr' : 'en')}>
+              <div class="gl-t" id={t.id} data-cat={t.g} data-ad={`${t.tr[0]} ${t.en[0]}`} data-q={`${t.tr[0]} ${t.en[0]} ${t[k][1]} ${ORNEK[t.id]?.[k] || ''}`}>
                 <dt><a href={yol(t.id)}>{t[k][0]}</a></dt>
                 <dd>
                   <p>{t[k][1]}</p>
                   {ORNEK[t.id] && <p class="gl-orn"><b>{T('Örnek', 'Example')}</b> {ORNEK[t.id][k]}</p>}
                   {ilgili(t).length > 0 && <p class="gl-rel">{T('İlgili', 'See also')}: {ilgili(t).map((o, i) => <>{i > 0 && ', '}<a class="link" href={yol(o.id)}>{o[k][0].split(' (')[0]}</a></>)}</p>}
-                  {<p class="gl-more"><a class="link" href={yol(t.id)}>{T('Ayrıntı ve örnek', 'Details and example')} →</a>{t.post && <a class="link" href={postUrl(t.post)}>{T('Yazının tamamı', 'Read the full post')} →</a>}{t.tool && <a class="link" href={href(`/araclar/${t.tool}`, lang)}>{toolName(t.tool)} →</a>}</p>}
+                  {<p class="gl-more"><a class="link" href={yol(t.id)}>{T('Ayrıntı ve örnek', 'Details and example')} →</a>{t.post && <a class="link" href={postUrl(t.post)}>{T('İlgili uygulama yazısı', 'Related practical post')} →</a>}{t.tool && <a class="link" href={href(`/araclar/${t.tool}`, lang)}>{toolName(t.tool)} →</a>}</p>}
                 </dd>
               </div>
             ))}

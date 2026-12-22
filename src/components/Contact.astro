@@ -9,7 +9,7 @@ const T = tt(lang);
     <p class="kicker">{T('İletişim', 'Contact')}</p>
     <div class="row">
       <div>
-        <h2 class="rv">{T('Bir sonraki projeyi konuşalım.', 'Let’s talk about the next project.')}</h2>
+        <h2 class="rv">{T('Proje hakkında e-posta yazın', 'Write to me about a project')}</h2>
         <p class="muted rv" style="margin-top:24px;max-width:46ch">{cv[lang].ui.contact_text}</p>
       </div>
       <div class="rv">
@@ -17,7 +17,7 @@ const T = tt(lang);
         <ul>
           <li><span>{T('Konum', 'Location')}</span><span>{T('İstanbul, Türkiye', 'İstanbul, Türkiye')}</span></li>
           {LINKEDIN && <li><span>LinkedIn</span><a class="link" href={LINKEDIN} rel="me noopener">{LINKEDIN.replace('https://www.', '')}</a></li>}
-          <li><span>CV</span><span><a class="link" href={cvPdf(lang)} download>{T('CV indir (PDF)', 'Download CV (PDF)')}</a></span></li>
+          <li><span>{T('Öz geçmiş', 'CV')}</span><span><a class="link" href={cvPdf(lang)} download>{T('Öz geçmişi indir (PDF)', 'Download CV (PDF)')}</a></span></li>
         </ul>
       </div>
     </div>

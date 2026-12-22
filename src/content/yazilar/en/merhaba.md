@@ -1,34 +1,36 @@
 ---
-title: "What will this site be about?"
-description: "One address for site notes, cost engines and academic work: the purpose of the site and what is coming next."
+title: "Why I built these tools for site engineers"
+seo: "What will this site be about?"
+description: "Why I share the calculations and sample files I use on site, with tools and a guide for first-time visitors."
 date: 2026-01-09
-updated: 2026-12-21
+updated: 2026-12-22
 category: Duyuru
 tags: [announcement, roadmap]
 ---
 
-For more than six years I have worked on a high-rise in İstanbul, a motorway in Doha, a housing site in Auckland and a premium residential project in İzmir. On every site I faced the same question: **how do you manage quality, cost and time on one sheet?**
+Between measuring a quantity on site and entering it in a payment file we open several different tables. With this site I wanted to show how the calculations I use are built, and let people who do the same job try their own numbers.
 
-This site is the home of the work that has built up around that question.
+On projects in Istanbul, Doha, Auckland and İzmir, I kept returning to the same question. How do site decisions affect cost and time? The files here came out of keeping three records side by side: the quantity measured, the money spent and the date in the programme. This post was first published on 9 January 2026; the lists below are updated with the site.
 
-**First time here?** The shortest route is the [guide](/en/guide): it walks through eight stages from tender to final account, with the file and tool for each.
+**First time here?** The shortest route is the [guide](/en/guide): it walks through seven stages of work from tender to final account, with the file and tool for each. Automated warehouse projects have a separate section.
 
 ## What you will find here
 
-- **Posts:** Notes from site; lessons drawn from planning, progress payments, tendering and quality processes.
-- **Tools:** Browser versions of the calculations I use in the technical office: [structural frame](/en/tools/structural-frame-cost), [building unit cost](/en/tools/building-unit-cost), [price escalation](/en/tools/price-escalation) and [ASRS warehouse](/en/tools/asrs-turnkey).
-- **Templates:** Eleven [Excel files](/en/templates), from progress payments to the snag list.
-- **Publications:** Technical papers, magazine articles and construction management work from the University of Maryland.
+- **Posts:** Worked examples and site notes on planning, payments, tendering and quality.
+- **Tools:** Five calculations that run in the browser: [structural frame](/en/tools/structural-frame-cost), [building unit cost](/en/tools/building-unit-cost), [building inspection fee](/en/tools/building-inspection-fee), [price adjustment](/en/tools/price-escalation) and the [automated warehouse budget](/en/tools/asrs-turnkey).
+- **Templates:** Eleven [Excel files](/en/templates) with worked examples.
+- **Publications:** Technical working papers; the first is on the investment cost of automated warehouses.
 
 ## Release log
 
 | Date | What is new |
 |---|---|
-| 21 Dec 2026 | 11 templates with completed and blank sheets, a take-off sheet, scope by warehouse type and aisle–crane matching in the ASRS tool, unit price entry in the frame tool, worked examples in the posts |
-| 18 Dec 2026 | First text of the ASRS cost model |
+| 22 Dec 2026 | Building inspection fee tool, payback against the price of an alternative warehouse in the automated warehouse tool, approval and verification statuses in the templates, text revision in all posts |
+| 21 Dec 2026 | 11 Excel templates with worked examples, take-off sheet, scope by warehouse type in the automated warehouse tool, unit price entry in the frame tool |
+| 18 Dec 2026 | First working paper on the automated warehouse cost model |
 | 27 Feb 2026 | 2026 approximate building unit costs |
 | 9 Jan 2026 | First post on the site |
 
 ## Next steps
 
-A tool that produces cash flow and an S-curve from the work programme is in development; until then the [Excel template](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx) does the same job. To hear about new posts, follow the [RSS feed](/rss.xml) or get in touch directly by [email](mailto:akyaz0261@gmail.com).
+A tool that produces cash flow and an S-curve from the work programme is in development; until then you can use the [Excel template](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx). To hear about new posts, follow the [RSS feed](/rss.xml) or get in touch directly by [email](mailto:akyaz0261@gmail.com).

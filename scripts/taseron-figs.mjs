@@ -17,49 +17,49 @@ const svg = (w, h, body, title) => `<svg xmlns="http://www.w3.org/2000/svg" view
 
 const T = {
   tr: {
-    f1: { title: 'Koz iş başlamadan kurulur: kaldıraç işin ilerlemesiyle azalır', y: 'Ana yüklenicinin kozu (göreli)', x: 'İşin ilerlemesi (%)',
+    f1: { title: 'Kalan iş için eldeki güvence, iş ilerledikçe nasıl değişir?', y: 'Eldeki sözleşme güvencesi (göreli)', x: 'İşin ilerlemesi (%)',
       marks: [['Sözleşme', 'imzası'], ['İşin', 'ortası'], ['Bitime', '10 gün']],
-      a1: ['Elde tutulan teminat ve kesintiler', 'kozu iş sonuna kadar korur'], a2: ['Taşeronun pazarlık gücü', 'en yüksek nokta'],
-      l1: 'Sistemli yönetim (teminat + kesinti + belge kapısı + ikame hakkı)', l2: 'Sistemsiz yönetim (iyi niyet ve sözlü talimat)' },
+      a1: ['Teminat ve kesinti, kalan işi', 'iş sonuna kadar karşılar'], a2: ['Kalan iş için', 'güvence en düşük'],
+      l1: 'Teminat, kesinti ve belge listesi sözleşmede yazılı', l2: 'Yalnızca sözlü anlaşma' },
     f2: { title: 'Sahada yaşanan vakalar, kök nedenler ve karşılık gelen kontroller', h: ['SORUN', 'KÖK NEDEN', 'KONTROL / ÖNLEM'],
       rows: [
-        [['Alt taşeron işçisi', '4 ay ücret alamadı,', 'tehlikeli eylem'], ['Ücret ödemesi hiç', 'kontrol edilmedi; izinsiz', 'alt taşeron zinciri'], ['Belge kapısı', 'Doğrudan ödeme yetkisi', 'Alt taşeron onay şartı']],
-        [['Bitime 10 gün kala', 'ekip sahadan çekildi,', 'ek para baskısı'], ['Elde teminat/kesinti yok;', 'yedek ekip yok; fiyat', 'şikâyeti erken görülmedi'], ['Teminat + kesinti', 'İş durdurmama maddesi', 'Yedek taşeron havuzu']],
+        [['Alt taşeron işçisi', '4 ay ücret alamadı,', 'tehlikeli eylem'], ['Ücret ödemesi hiç', 'kontrol edilmedi; izinsiz', 'alt taşeron zinciri'], ['Aylık belge kontrolü', 'Doğrudan ödeme maddesi', 'Alt taşeron onay şartı']],
+        [['Bitime 10 gün kala', 'ekip sahadan çekildi,', 'ek bedel istendi'], ['Teminat ve kesinti yok,', 'yedek ekip yok, fiyat', 'itirazı geç kaydedildi'], ['Teminat + kesinti', 'Uyuşmazlık usulü maddesi', 'Yedek taşeron havuzu']],
         [['Karotçu kendi suyunu', 'temizlemiyor,', 'işi yavaşlatıyor'], ['Kapsam sözleşmede açık', 'yazılmadı; ikame hakkı', 've cezası yok'], ['Kapsam matrisi', 'TBK 473/2 ikame maddesi', 'Günlük alan teslimi']],
       ] },
-    f3: { title: 'Belgesiz hakediş ödenmez: ücret güvencesi hakediş akışının içinde',
-      steps: [['Metraj ve', 'imalat tespiti'], ['Kalite / NCR', 'kontrolü'], ['BELGE KAPISI', 'Bordro, dekont,', 'MUHSGK, puantaj'], ['Kesintiler', 'Teminat · ceza', 'İkame masrafı'], ['Onay', 'Şantiye şefi +', 'proje müdürü'], ['Ödeme']],
-      b1: ['Belge eksik / işçi ücreti ödenmemiş:', 'hakediş bekletilir; ödenmeyen net ücret', 'hakedişten kesilip işçi hesabına yatırılır.'],
+    f3: { title: 'Hakediş incelemesinde ücret ve SGK belgelerinin yeri',
+      steps: [['Metraj ve', 'imalat tespiti'], ['Kalite / NCR', 'kontrolü'], ['Belge kontrolü', 'Bordro, dekont,', 'MUHSGK, puantaj'], ['Kesintiler', 'Teminat · ceza', 'İkame masrafı'], ['Onay', 'Şantiye şefi +', 'proje müdürü'], ['Ödeme']],
+      b1: ['Belge eksik ya da ücret ödenmemişse:', 'kalemi ve tutarı kaydedin; kararı yetkili', 'birim sözleşme ve mevzuata göre verir.'],
       b2: ['Ödeme sırası: önce işçi ücretleri', '(doğrudan veya dekontla teyitli),', 'sonra taşeron payı.'] },
-    f4: { title: 'Yaptırım merdiveni: her basamak yazılı kayda dayanır',
-      steps: [['Sözlü uyarı', '+ kayıt'], ['Yazılı uyarı', '/ NCR'], ['Resmi ihtar'], ['Mali yaptırım'], ['İkame ifa'], ['Fesih']],
-      sub: [['Aynı gün fotoğraf', '+ şantiye günlüğü'], ['E-posta + imzalı', 'form, süre yazılır'], ['Noter / KEP', 'süre + ikame uyarısı'], ['Hakediş blokajı', 'cezai şart kesintisi'], ['İş üçüncü kişiye,', 'masraf + genel gider'], ['Teminat irat,', 'fark maliyeti rücu']],
-      rule: 'Her basamak bir öncekinden ağırdır ve önceden ilan edilmiştir. Basamak atlanabilir, geri dönülmez.' },
+    f4: { title: 'Bildirim adımları: her adım yazılı kayda dayanır',
+      steps: [['Sözlü uyarı', '+ kayıt'], ['Yazılı uyarı', '/ NCR'], ['Resmi ihtar'], ['Mali hüküm'], ['İkame ifa'], ['Fesih']],
+      sub: [['Aynı gün fotoğraf', '+ şantiye günlüğü'], ['E-posta + imzalı', 'form, süre yazılır'], ['Noter / KEP', 'süre + ikame uyarısı'], ['Sözleşmede yazan', 'ceza ya da kesinti'], ['İş üçüncü kişiye,', 'masraf + genel gider'], ['Teminat irat,', 'fark maliyeti rücu']],
+      rule: 'Sıra, başlangıç toplantısında taşerona yazılı verilir. Atlanan adımın gerekçesi kaydedilir.' },
   },
   en: {
-    f1: { title: 'Leverage is built before work starts and erodes as the job progresses', y: 'Main contractor leverage (relative)', x: 'Work progress (%)',
+    f1: { title: 'How contract security changes as the remaining work shrinks', y: 'Contract security held (relative)', x: 'Work progress (%)',
       marks: [['Contract', 'signed'], ['Mid-', 'point'], ['10 days', 'to finish']],
-      a1: ['Retained bond and retention', 'keep leverage to the end'], a2: ['Subcontractor bargaining', 'power at its peak'],
-      l1: 'Systematic control (bond + retention + document gate + step-in right)', l2: 'No system (goodwill and verbal instructions)' },
+      a1: ['Bond and retention cover', 'the remaining work'], a2: ['Least security for', 'the remaining work'],
+      l1: 'Bond, retention and document list written into the subcontract', l2: 'Verbal agreement only' },
     f2: { title: 'Site cases, root causes and the matching controls', h: ['PROBLEM', 'ROOT CAUSE', 'CONTROL'],
       rows: [
-        [['Sub-subcontractor workers', 'unpaid for 4 months,', 'dangerous protest'], ['Wage payments never', 'checked; unapproved', 'subcontracting chain'], ['Document gate', 'Direct payment right', 'Sub-subcontract approval']],
-        [['Crew pulled off site', '10 days before finish,', 'demand for more money'], ['No bond or retention held;', 'no back-up crew; price', 'complaints missed early'], ['Bond + retention', 'No-stoppage clause', 'Back-up subcontractor pool']],
+        [['Sub-subcontractor workers', 'unpaid for 4 months,', 'dangerous protest'], ['Wage payments never', 'checked; unapproved', 'subcontracting chain'], ['Monthly document check', 'Direct payment clause', 'Sub-subcontract approval']],
+        [['Crew pulled off site', '10 days before finish,', 'demand for more money'], ['No bond or retention held;', 'no back-up crew; price', 'complaints missed early'], ['Bond + retention', 'Dispute procedure clause', 'Back-up subcontractor pool']],
         [['Core driller leaves', 'own slurry water,', 'slows the work'], ['Scope not written', 'clearly; no step-in right', 'or penalty'], ['Scope matrix', 'Step-in clause (TBK 473/2)', 'Daily area handover']],
       ] },
-    f3: { title: 'No documents, no payment: wage security built into the payment flow',
-      steps: [['Measurement', 'and works check'], ['Quality / NCR', 'check'], ['DOCUMENT GATE', 'Payroll, bank slips,', 'SSI, timesheets'], ['Deductions', 'Bond · penalties', 'Step-in costs'], ['Approval', 'Site manager +', 'project manager'], ['Payment']],
-      b1: ['Missing documents / unpaid wages:', 'payment is held; unpaid net wages are', 'deducted and paid into workers\u2019 accounts.'],
+    f3: { title: 'Where wage and social security records are checked',
+      steps: [['Measurement', 'and works check'], ['Quality / NCR', 'check'], ['Document check', 'Payroll, bank slips,', 'SSI, timesheets'], ['Deductions', 'Bond · penalties', 'Step-in costs'], ['Approval', 'Site manager +', 'project manager'], ['Payment']],
+      b1: ['Missing documents or unpaid wages:', 'record the item and amount; the authorised', 'team decides under contract and law.'],
       b2: ['Payment order: workers\u2019 wages first', '(paid directly or proven by bank slip),', 'then the subcontractor\u2019s share.'] },
-    f4: { title: 'Enforcement ladder: every step rests on a written record',
-      steps: [['Verbal warning', '+ record'], ['Written', 'warning / NCR'], ['Formal notice'], ['Financial', 'sanction'], ['Step-in'], ['Termination']],
-      sub: [['Same-day photos', '+ site diary'], ['E-mail + signed form,', 'deadline stated'], ['Notary / registered', 'e-mail, step-in warning'], ['Payment hold,', 'penalty deduction'], ['Work given to others,', 'cost + overhead'], ['Bond called,', 'extra cost recovered']],
-      rule: 'Each step is heavier than the last and announced in advance. Steps can be skipped, never reversed.' },
+    f4: { title: 'Notice steps: every step rests on a written record',
+      steps: [['Verbal warning', '+ record'], ['Written', 'warning / NCR'], ['Formal notice'], ['Contract', 'remedy'], ['Step-in'], ['Termination']],
+      sub: [['Same-day photos', '+ site diary'], ['E-mail + signed form,', 'deadline stated'], ['Notary / registered', 'e-mail, step-in warning'], ['Penalty or deduction', 'set in the contract'], ['Work given to others,', 'cost + overhead'], ['Bond called,', 'extra cost recovered']],
+      rule: 'The sequence is given to the subcontractor in writing at the kick-off. Record the reason for any skipped step.' },
   },
 };
 
 for (const [lang, t] of Object.entries(T)) {
-  // Şekil 1: koz eğrisi
+  // Şekil 1: güvence eğrisi
   {
     const W = 1000, H = 560, x0 = 90, x1 = 950, y0 = 80, y1 = 420;
     const X = (p) => x0 + (x1 - x0) * p / 100, Y = (v) => y1 - (y1 - y0) * v;
@@ -79,7 +79,7 @@ for (const [lang, t] of Object.entries(T)) {
     s += `<text transform="translate(44 ${(y0 + y1) / 2}) rotate(-90)" font-size="15" fill="${C.dim}" text-anchor="middle">${esc(f.y)}</text>` + lines((x0 + x1) / 2, y1 + 56, [f.x], 15, C.dim);
     s += `<path d="M150 512h44" stroke="${C.teal}" stroke-width="4.5"/>` + lines(206, 517, [f.l1], 15, C.ink, 'start');
     s += `<path d="M150 540h44" stroke="${C.org}" stroke-width="4" stroke-dasharray="12 8"/>` + lines(206, 545, [f.l2], 15, C.ink, 'start');
-    fs.writeFileSync(OUT + `koz-egrisi-${lang}.svg`, svg(W, H + 10, s, f.title));
+    fs.writeFileSync(OUT + `guvence-egrisi-${lang}.svg`, svg(W, H + 10, s, f.title));
   }
   // Şekil 2: sorun → kök neden → kontrol
   {

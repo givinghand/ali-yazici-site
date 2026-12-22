@@ -1,0 +1,85 @@
+---
+title: "Vinç iki saat bekledi. Peki ekip?"
+seo: "Vinç beklemesi, kişi-saat ve program etkisi"
+description: "İki saatlik vinç duruşunda makine-saati, kişi-saati ve iş programı etkisini ayrı hesaplayın. Örnekte bekleme 16 değil 11,5 kişi-saat."
+answer: "Vinç beklemesi, ekip beklemesi ve program gecikmesi üç ayrı sayıdır. Örnekte vinç 2 saat durdu; sekiz kişiden üçü yarım saat sonra başka işe geçtiği için ekip 16 değil 11,5 kişi-saat bekledi. Projenin gecikip gecikmediği ise eksik kalan işin bolluğuna bakılarak vardiya sonunda anlaşılır."
+date: 2026-12-22
+category: Planlama
+tags: [bekleme, kişi-saat, günlük-rapor, kritik-yol, vinç, montaj, süre-uzatımı]
+---
+
+Günlük raporda 120 dakika bekleme var. Ekibin bir kısmı o sırada başka aksa geçti. Süre talebine ne yazılır?
+
+Bu yazı için kurulan örnekteki saatler, ekip büyüklüğü ve iş programı temsilîdir. Belirli bir projeye ait kayıt kullanılmadı.
+
+## Saat 10.00’da iş durdu
+
+Saat 12.00’de vinç yeniden çalışmaya başladı. Günlük rapora “İki saat kayıp” yazıp geçmek kolay. Fakat ay sonunda ekip puantajını kontrol eden kişi, o iki saatte kimin ne yaptığını nereden bilecek?
+
+## Üç kişi başka işe geçti
+
+İlk yarım saat sekiz kişi de bekledi. Saat 10.30’da üç kişi, aynı vardiyada planlanmış başka bir işte görevlendirildi. Kalan beş kişi öğlene kadar bekledi. Operatörü bu sekiz kişilik ekibe dahil etmiyoruz.
+
+| Zaman | Bekleyen | Süre | Bekleme toplamı |
+|---|---:|---:|---:|
+| 10.00–10.30 | 8 kişi | 0,5 saat | 4 kişi-saat |
+| 10.30–12.00 | 5 kişi | 1,5 saat | 7,5 kişi-saat |
+| **Toplam** | | **2 saat** | **11,5 kişi-saat** |
+
+## 16 yazsaydık ne olurdu?
+
+Üç kişinin diğer işte geçirdiği 4,5 kişi-saati de beklemeye eklerdik. Bu yüzden raporda “vinç beklemesi 2 saat” ve “ekibin beklemesi 11,5 kişi-saat” ayrı satırlarda durmalı. Varsa aynı aralıktaki diğer duruşları da ikinci kez saymamak gerekir.
+
+## Çakışan duruşlar
+
+Aynı sabah 11.15–11.45 arasında rüzgâr da kaldırma sınırının üzerine çıktı. Vinç zaten arızalıydı. Rapora iki neden de yazılır, süre bir kez sayılır:
+
+| Neden | Başlangıç–bitiş | Süre | Vinç beklemesine eklenen | Ekip beklemesine eklenen |
+|---|---|---:|---:|---:|
+| Vinç arızası | 10.00–12.00 | 2 saat | 2 saat | 11,5 kişi-saat |
+| Rüzgâr sınırı | 11.15–11.45 | 0,5 saat | 0 (arızayla çakışıyor) | 0 (arızayla çakışıyor) |
+| **Rapora giren** | 10.00–12.00 | | **2 saat** | **11,5 kişi-saat** |
+
+Rüzgâr satırını yine de tutun. Vinç o sırada çalışır durumda olsaydı bile yarım saat kaldırma yapılamayacaktı; süre talebini inceleyen taraf bunu soracaktır.
+
+## Teslim tarihi değişti mi?
+
+Bunu öğrenmek için vardiya sonunda kaç kaldırma yapıldığına ve ertesi işin ne zaman başlayabildiğine bakın. Güncel programı açın. İşin kullanılabilir bolluğu var mıydı? Eksik kalan imalat sonraki vardiyada tamamlandı mı? Bu kayıtlar olmadan iki saati proje gecikmesi diye yazmayın.
+
+Aynı iki saatin üç farklı sonucu olabilir. Planlanan kaldırma 24, vardiya sonunda yapılan 20 olsun:
+
+| Durum | Ertesi gün ne oldu? | Bitiş tarihine etkisi |
+|---|---|---|
+| Kalan 4 kaldırma aynı akşam tamamlandı | Sıradaki iş zamanında başladı | Yok |
+| 4 kaldırma ertesi sabaha kaldı, işin 1 gün bolluğu var | Bolluğun bir bölümü kullanıldı | Yok; kalan bolluk azaldı |
+| 4 kaldırma ertesi sabaha kaldı, iş kritik yolda | Sıradaki iş yarım gün geç başladı | Yarım gün; sonraki işler kısaltılmadıysa |
+
+Süre talebi üçüncü durumda konuşulur. İkinci durumda bitiş tarihi değişmese de kullanılan bolluğu kaydedin; aynı bolluğu bir sonraki duruş da isteyebilir. Bolluk ve kritik yolun nasıl bulunduğu [iş programı ve kritik yol](/yazilar/is-programi-ve-kritik-yol) yazısında.
+
+## Rapora ne yazılır?
+
+> 10.00–12.00 arasında kaldırma yapılmadı. 10.30’da üç kişi başka işe geçti. Vinç 12.00’de çalıştı. Ekip beklemesi 11,5 kişi-saat. Program etkisi vardiya sonunda değerlendirilecek.
+
+Bu satırın yanına şunları ekleyin:
+
+- Vinç kira şekli (saatlik mi, aylık mı) ve arıza kaydının numarası,
+- Başka işe geçen üç kişinin adı ve çalıştığı aks,
+- Vardiya sonunda planlanan ve yapılan kaldırma sayısı,
+- Program etkisini kimin, hangi gün değerlendireceği.
+
+Kayıt düzeni için [günlük şantiye raporu şablonunu](/sablonlar/gunluk-santiye-raporu-sablonu), kalan dört kaldırmayı yeniden sıraya koymak için [üç haftalık detay planı](/sablonlar/uc-haftalik-detay-plan-sablonu) kullanabilirsiniz.
+
+## Sık sorulan sorular
+
+**Ekip beklemesi doğrudan bedel talebine yazılır mı?**
+Kişi-saat bir miktardır, bedel değildir. Ödenip ödenmeyeceğini duruşun nedeni ve sözleşmedeki bekleme maddesi belirler. Miktarı kaydedin, birim bedeli sözleşmeden alın.
+
+**Operatör neden hesaba katılmadı?**
+Bu örnekte operatör vinç kirasının içinde. Sizin sözleşmenizde ayrı ödeniyorsa ayrı satırda gösterin; ekip toplamına eklerseniz iki kez ödenebilir.
+
+**Kısa duruşları da yazmak gerekir mi?**
+Evet. On dakikalık beş duruş tek tek önemsiz görünür, toplamı sekiz saatlik bir vardiyanın yaklaşık onda biridir. Alt sınırı ekibinizle belirleyin ve her gün aynısını uygulayın.
+
+## Kaynaklar
+
+- [GAO Schedule Assessment Guide: bolluk ve kritik yol](https://www.gao.gov/assets/d1689G.pdf)

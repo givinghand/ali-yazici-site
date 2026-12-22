@@ -18,7 +18,7 @@ META = {
     'birim-fiyat-analizi-sablonu.xlsx': ('Birim fiyat analizi şablonu / Unit rate analysis', 'birim fiyat analizi, poz, rayiç, unit rate analysis, estimating'),
     'metraj-cetveli-sablonu.xlsx': ('Metraj cetveli şablonu / Quantity take-off sheet', 'metraj, metraj cetveli, minha, quantity take-off, measurement sheet'),
     'gunluk-santiye-raporu-sablonu.xlsx': ('Günlük şantiye raporu şablonu / Daily site report', 'günlük şantiye raporu, şantiye defteri, daily site report, site diary'),
-    'beton-dokum-onay-formu.xlsx': ('Beton döküm onay formu / Concrete pour approval form', 'beton döküm kontrol listesi, döküm onayı, concrete pour checklist, pre-pour inspection'),
+    'beton-dokum-onay-formu.xlsx': ('Beton döküm kontrol formu / Pre-pour check form', 'beton döküm kontrol listesi, döküm onayı, concrete pour checklist, pre-pour inspection'),
     'uc-haftalik-detay-plan-sablonu.xlsx': ('Üç haftalık detay plan / Three-week look-ahead', 'iş programı, detay plan, look-ahead schedule, short-term planning'),
     'nakit-akisi-s-egrisi-sablonu.xlsx': ('Nakit akışı ve S-eğrisi şablonu / Cash flow and S-curve', 'nakit akışı, S-eğrisi, finansman ihtiyacı, cash flow, S-curve'),
     'kazanilmis-deger-evm-sablonu.xlsx': ('Kazanılmış değer (EVM) şablonu / Earned value analysis', 'kazanılmış değer, EVM, CPI, SPI, EAC, earned value management'),

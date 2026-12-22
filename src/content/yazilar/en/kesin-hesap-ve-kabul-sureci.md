@@ -1,24 +1,29 @@
 ---
-title: "Final account and acceptance"
-description: "Provisional acceptance, the snag list, final quantities, the final account file and final acceptance: what needs to be prepared so that money and bonds are released when the job ends."
-answer: "At project end the order is: before provisional acceptance the contractor prepares its own snag list, the acceptance committee's list is cleared, final quantities and the final account file are prepared, final acceptance releases the bond, and a close-out report is written. If this stage is rushed, the final payment can be delayed for months."
+title: "Tracking defects from repair to sign-off"
+seo: "Final account and acceptance"
+description: "Record defects at provisional acceptance. Track repair, verification, final quantities and account documents separately."
+answer: "A defect closes when the inspection team verifies the repair, not when the repair is done; in between the entry stays at \"Fixed, awaiting sign-off\". The order of acceptance: the contractor lists its own snags, the committee's items are repaired and verified, final quantities and the final account file are prepared, then final acceptance follows. For release of the bond, check the acceptance record and the other release conditions in the contract."
 date: 2026-10-09
-updated: 2026-12-21
+updated: 2026-12-22
 category: Kalite
 tags: [final-account, provisional-acceptance, final-acceptance, bond, technical-office]
 ---
 
-For the site team, the job ends when the last piece of work is finished. For the technical office, the busiest period starts then: **final account and acceptance**. If this stage is rushed, the final payment is delayed for months and bonds are not released.
+A subcontractor may have finished the repair. If the inspection team has not checked it yet, keep the entry at "Fixed, awaiting sign-off". Add the name of the person who verified it, the inspection date and any photo to the acceptance file.
+
+Once construction is complete, the site team verifies repairs while the commercial team prepares the final account.
 
 ## 1. Provisional acceptance
 
-Weeks before the work is complete, a **pre-inspection** should be made: work that is missing, defective or lacking documents according to the design and specification is listed. Every defect the acceptance committee finds delays acceptance; that is why the contractor should produce the list itself before the committee does.
+Weeks before the work is complete, a **pre-inspection** should be made: work that is missing, defective or lacking documents according to the design and specification is listed. The contractor should produce this list before the acceptance committee does.
+
+If equipment was tested at the factory, decide before acceptance which items need testing again on site; the [FAT and SAT example](/en/posts/fat-sat-retest-decision) gives four questions for that.
 
 ## 2. The snag list
 
 Defects found during acceptance are entered in a list with the person responsible and a closing date. The list should include photographs and locations; each closed item should be documented the same way. This routine is the end-of-project version of the [stage approval](/en/posts/new-zealand-vs-turkey-construction-site-culture) logic in the quality process.
 
-One closed and one open record look like this:
+Two sample records, one closed and one awaiting sign-off:
 
 | Field | EK-001 | EK-002 |
 |---|---|---|
@@ -26,16 +31,16 @@ One closed and one open record look like this:
 | Description | Cracked wall tile | Sill sealant missing |
 | Owner | Tiling subcontractor | Joinery subcontractor |
 | Target date | 2 Oct 2026 | 5 Oct 2026 |
-| Photo | F-1182 (before), F-1207 (after) | F-1183 (before) |
+| Photo | F-1182 (before), F-1207 (after) | F-1183 (before), F-1215 (after) |
 | Verified by | Supervising engineer | – |
 | Closed on | 1 Oct 2026 | – |
-| Status | **Signed off** | **Open** |
+| Status | **Signed off** | **Fixed, awaiting sign-off** |
 
-What closes an item is not the repair but **the name and date of the person who verified it**. A line without an after photo and a verifier counts as open. The template counts the same way: every line with a description that has not been signed off is open, and empty lines are not counted.
+An item closes when **the verifier's name and the inspection date** are entered. The template counts the description and status columns: "Fixed, awaiting sign-off" and "Signed off" appear in separate counters, and signed-off lines without a verifier or closing date are flagged as "Verification missing". A photo taken before the closing date is flagged as well; you check what it shows.
 
 ## 3. Final quantities
 
-The final account rests on the **final quantities** of all work done. If measurement sheets were prepared regularly during the job, the final quantities are largely their sum. If not, measuring work that has been closed in becomes impossible. So the quality of the final account is actually decided at the first progress payment; that is also why the [progress payment mistakes post](/en/posts/progress-payment-7-common-mistakes) matters.
+The final account rests on the **final quantities** of all work done. If measurement sheets were prepared regularly during the job, the final quantities are largely their sum. If not, covered work may have to be opened up to be measured. How to check the sheets every period is in the [payment application checks](/en/posts/progress-payment-7-common-mistakes).
 
 ## 4. The final account file
 
@@ -48,15 +53,15 @@ A typical final account file contains:
 - As-built drawings,
 - Material test reports and certificates.
 
-Each item in the file should refer to the relevant approval letter. A row without a source is the row most often disputed.
+Give the number of the relevant approval letter for each item in the file.
 
 ## 5. Final acceptance and bonds
 
-In Turkish public works, a **guarantee (maintenance) period** starts after provisional acceptance; at the end of this period, the rest of the bond is returned with final acceptance. Remedying defects that appear during this period is the contractor's responsibility. Keeping maintenance and defect records throughout the guarantee period speeds up final acceptance.
+In Turkish public works, a **guarantee (maintenance) period** starts after provisional acceptance; final acceptance follows at the end of this period. The rest of the bond is not paid back by itself; check the acceptance record, the social security and tax documents and the other release conditions in the contract together. Remedying defects that appear during this period is the contractor's responsibility. Keeping maintenance and defect records throughout the guarantee period speeds up final acceptance.
 
 ## 6. Close-out report
 
-The technical office's last job is the project's **lessons learned report**: budget versus actual, productivity values, recurring problems. This report is the most valuable input to the next tender.
+In the close-out report write the budget-versus-actual comparison, the measured productivity and the recurring problems; the next tender uses these values.
 
 ## Close-out checklist
 
@@ -70,7 +75,7 @@ The technical office's last job is the project's **lessons learned report**: bud
 ## Frequently asked questions
 
 **What is the difference between provisional and final acceptance?**
-Provisional acceptance is the inspection and handover when the work is complete. Final acceptance is the last inspection when the contract's defects period ends; after it, the remaining part of the bond is returned.
+Provisional acceptance is the inspection and handover when the work is complete. Final acceptance is the last inspection when the contract's defects period ends; the remaining part of the bond is requested after it, provided the release conditions are met.
 
 **When is the final account prepared?**
 After completion, usually in parallel with provisional acceptance. The earlier the final measurement starts, the sooner the final payment is made; it is important to finish measurements before the site team disperses.
@@ -83,6 +88,4 @@ Mostly because of missing documents, open snag items or an unfinished final acco
 
 **[Download the snag list template (.xlsx)](/sablonlar/eksik-kusur-listesi.xlsx)** · [All templates](/en/templates)
 
-## In short
-
-The final account starts not in the last month of the project but in the first. Regular measurement sheets, recorded approvals and documented snag closures are the only way to release the final payment and the bond on time. This post is a general guide; for periods and rates, the contract and current legislation prevail.
+<p class="fine">General information only; for periods and rates, the contract and current legislation prevail.</p>

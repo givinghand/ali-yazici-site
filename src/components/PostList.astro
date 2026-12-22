@@ -14,18 +14,18 @@ const cats = [...new Set(posts.map((p) => p.data.category))];
 const REV = new Date().toISOString().slice(0, 7).replace('-', '.');
 const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${enSlug(id)}`);
 ---
-<Base lang={lang} title={T('İnşaat yönetimi yazıları: hakediş, metraj, maliyet, planlama', 'Construction management articles: payments, take-off, cost, planning')} description={T('Hakediş, metraj, birim fiyat, fiyat farkı, iş programı, taşeron yönetimi ve ASRS depo projeleri: şantiye yöneticileri ve teknik ofis için sahadan, örnekli yazılar.', 'Progress payments, take-off, unit rates, escalation, programmes, subcontractor management and ASRS warehouses: practical articles for site managers and technical offices.')} darkTop>
+<Base lang={lang} title={T('İnşaat yönetimi yazıları: hakediş, metraj, maliyet, planlama', 'Construction management articles: payments, take-off, cost, planning')} description={T('Hakediş, maliyet, iş programı ve şantiye yönetimi üzerine saha notları, örnek hesaplar ve uygulama yazıları.', 'Site notes, worked examples and practical guides on progress payments, cost, work programmes and site management.')} darkTop>
   <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'B-100'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Kategori', 'Categories'), String(cats.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`], ['Rev.', REV]]}>
   <header class="phead wrap">
     <p class="kicker">{T('Yazılar', 'Posts')}</p>
-    <h1 style="font-size:clamp(36px,5.6vw,76px)">{T('İnşaat yönetimi, hakediş ve maliyet yazıları', 'Construction management, payment and cost articles')}</h1>
-    <p class="lede">{T('Saha notları; maliyet, hakediş ve planlama analizleri; teknik ofis ve kalite üzerine deneyimler. Yeni yazılar ', 'Site notes; cost, progress payment and planning analysis; experience from the technical office and quality control. New posts can be followed via ')}<a class="link" href={tr ? '/rss.xml' : '/en/rss.xml'}>RSS</a>{T(' ile takip edilebilir.', '.')}</p>
+    <h1 style="font-size:clamp(36px,5.6vw,76px)">{T('Şantiyeden notlar ve örnek hesaplar', 'Site notes, worked examples and construction guides')}</h1>
+    <p class="lede">{T('Bir konu seçin veya kullandığınız belgeyi arayın. Hakediş yazılarında örnek hesapları, saha notlarında ise teknik ofiste ve kalite kontrollerinde karşılaştığım sorunları bulabilirsiniz. Yeni yazıları takip etmek için ', 'Field notes and worked examples cover construction planning, cost control and payment applications. Pick a topic or search for the document you are working on. To follow new posts, subscribe to the ')}<a class="link" href={tr ? '/rss.xml' : '/en/rss.xml'}>{T('RSS akışına', 'RSS feed')}</a>{T(' abone olun.', '.')}</p>
   </header>
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
     <label class="psearch"><span class="sr">{T('Yazılarda ara', 'Search posts')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#posts" placeholder={T('Yazılarda ara: hakediş, metraj, BIM…', 'Search posts: payment, take-off, BIM…')} autocomplete="off" /></label>
     <div class="psearch-none" role="status" hidden>
-      <p>{T('Aramaya uygun yazı bulunamadı. Bunlara bakın:', 'No posts match your search. Try these:')}</p>
+      <p>{T('Bu ifadeyle eşleşen yazı bulamadık. Daha kısa bir terim deneyin veya bunlara bakın:', 'We found no posts for this search. Try a shorter term, or start here:')}</p>
       <ul>{[['/yazilar/hakedis-nedir', T('Hakediş nedir?', 'What is a progress payment?')], ['/yazilar/metraj-cikarirken-dogruluk', T('Metraj nasıl kontrol edilir?', 'Checking a take-off')], ['/araclar/kaba-yapi-maliyet', T('Kaba yapı maliyeti aracı', 'Structural frame cost tool')], ['/araclar/fiyat-farki', T('Fiyat farkı aracı', 'Price escalation tool')], ['/sablonlar', T('Excel şablonları', 'Excel templates')], ['/sozluk', T('Sözlük', 'Glossary')]].map(([h, n]) => <li><a class="link" href={href(h, lang)}>{n}</a></li>)}</ul>
     </div>
     {cats.length > 1 && (
@@ -36,12 +36,12 @@ const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${enSlug(id)}`);
     )}
     <div class="grid3" id="posts">
       {posts.map((p, i) => (
-        <a class="post rv" data-cat={p.data.category} data-q={[p.data.title, p.data.description, ...p.data.tags, catName(p.data.category, lang)].join(' ').toLocaleLowerCase(tr ? 'tr' : 'en')} style={`--rd:${(i % 3) * 0.08}s`} href={url(p.id)}>
+        <a class="post rv" data-cat={p.data.category} data-ad={p.data.title} data-q={[p.data.title, p.data.description, ...p.data.tags, catName(p.data.category, lang)].join(' ')} style={`--rd:${(i % 3) * 0.08}s`} href={url(p.id)} aria-label={`${p.data.title}. ${catName(p.data.category, lang)}, ${readMins(p.body)} ${T('dk', 'min')}`}>
           <PostCover slug={p.id} cat={p.data.category} no={String(i + 1).padStart(2, '0')} />
           <span class="meta"><b>{catName(p.data.category, lang)}</b><span>{fmtDate(p.data.date, lang)}</span><span>{readMins(p.body)} {T('dk', 'min')}</span></span>
           <h3>{p.data.title}</h3>
           <p>{p.data.description}</p>
-          <span class="more">{T('Oku', 'Read')}</span>
+          <span class="more">{T('Yazıyı oku', 'Read the post')}</span>
           <span class="pn" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
         </a>
       ))}

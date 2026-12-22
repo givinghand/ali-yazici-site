@@ -26,8 +26,8 @@ const ld = [
   { '@type': 'HowTo', name: T(`${m.ad} nasıl doldurulur?`, `How to fill in the ${m.ad}`), step: m.n.map((x, i) => ({ '@type': 'HowToStep', position: i + 1, text: x })) },
 ];
 ---
-<Detay lang={lang} variant="tools" title={m.ad} h1={m.ad} description={`${s[k][1]} ${T('Formüller, örnek ve ücretsiz indirme.', 'Formulas, example and free download.')}`} lede={s[k][1]}
-  crumbs={[[T('Şablonlar', 'Templates'), kok], [s[k][0]]]} meta={[[T('Pafta', 'Sheet'), `C-${301 + SABLONLAR.indexOf(s)}`], [T('Tür', 'Type'), 'Excel (.xlsx)'], [T('Sürüm', 'Version'), SURUM], [T('Dil', 'Language'), 'TR / EN']]} faq={m.s} ld={ld}
+<Detay lang={lang} variant="tools" title={m.ad} h1={m.h1 || m.ad} description={`${s[k][1]} ${T('Formüller, örnek ve ücretsiz indirme.', 'Formulas, example and free download.')}`} lede={s[k][1]}
+  crumbs={[[T('Şablonlar', 'Templates'), kok], [s[k][0]]]} meta={[[T('Pafta', 'Sheet'), `C-${301 + SABLONLAR.indexOf(s)}`], [T('Tür', 'Type'), 'Excel (.xlsx)'], [T('Sayfalar', 'Sheets'), s.yapi[tr ? 0 : 1]], [T('Sürüm', 'Version'), SURUM], [T('Dil', 'Language'), 'TR / EN']]} faq={m.s} ld={ld}
   yan={[{ ad: T('Hesapla', 'Calculate'), link: arac ? [[arac[k].name, href(`/araclar/${arac.slug}`, lang)]] : [] }, { ad: T('Ayrıntılı yazı', 'Full post'), link: post ? [[post.data.title, tr ? `/yazilar/${s.post}` : `/en/posts/${enSlug(s.post!)}`]] : [] }, { ad: T('Terimler', 'Terms'), link: d.t.map((t) => [TERMS.find((x) => x.id === t)![k][0], tr ? `/sozluk/${t}` : `/en/glossary/${TERIM_EN[t]}`]) }]}
   image={`/og/${tr ? 'sablonlar' : 'en-templates'}.png`}>
   <p>{m.g}</p>

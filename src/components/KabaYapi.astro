@@ -1,5 +1,5 @@
 ---
-// Kaba yapı maliyet motoru (TR/EN). Birim fiyatlar baz aydan TÜİK Yİ-ÜFE alt endeksleri ve TÜFE ile güncellenir; kullanıcı kendi fiyatını yazabilir.
+// Kaba inşaat maliyeti aracı (TR/EN). Birim fiyatlar baz aydan TÜİK Yİ-ÜFE alt endeksleri ve TÜFE ile güncellenir; kullanıcı kendi fiyatını yazabilir.
 import Base from '../layouts/Base.astro';
 import Crumbs from './Crumbs.astro';
 import PageStage from './PageStage.astro';
@@ -21,22 +21,22 @@ const ratio = [
 ];
 // Baz fiyat ve endeksler src/lib/kaba-yapi.js'te. Endeks kodları TÜİK Yİ-ÜFE (2003=100); TUFE = işçilik.
 const prices = [
-  { id: 'pb', label: T('Hazır beton', 'Ready-mix concrete'), unit: 'TL/m³', base: FIYAT.pb.baz, idx: FIYAT.pb.idx, src: T('Yİ-ÜFE 23.63 hazır beton', 'PPI 23.63 ready-mix concrete') },
+  { id: 'pb', label: T('Hazır beton', 'Ready-mix concrete'), unit: 'TL/m³', base: FIYAT.pb.baz, idx: FIYAT.pb.idx, src: T('Yİ-ÜFE 23.63 hazır beton', 'D-PPI 23.63 ready-mix concrete') },
   { id: 'pp', label: T('Pompa ve döküm işçiliği', 'Pumping and placing labour'), unit: 'TL/m³', base: FIYAT.pp.baz, idx: FIYAT.pp.idx, src: T('TÜFE (işçilik)', 'CPI (labour)') },
-  { id: 'pd', label: T('Donatı çeliği (B500C)', 'Reinforcing steel (B500C)'), unit: 'TL/ton', base: FIYAT.pd.baz, idx: FIYAT.pd.idx, src: T('Yİ-ÜFE 24.1 demir-çelik', 'PPI 24.1 iron and steel') },
+  { id: 'pd', label: T('Donatı çeliği (B500C)', 'Reinforcing steel (B500C)'), unit: 'TL/ton', base: FIYAT.pd.baz, idx: FIYAT.pd.idx, src: T('Yİ-ÜFE 24.1 demir-çelik', 'D-PPI 24.1 iron and steel') },
   { id: 'pi', label: T('Donatı işçiliği', 'Rebar fixing labour'), unit: 'TL/ton', base: FIYAT.pi.baz, idx: FIYAT.pi.idx, src: T('TÜFE (işçilik)', 'CPI (labour)') },
-  { id: 'pk', label: T('Kalıp (malzeme + işçilik)', 'Formwork (material + labour)'), unit: 'TL/m²', base: FIYAT.pk.baz, idx: FIYAT.pk.idx, src: T('%50 Yİ-ÜFE 16 ağaç ürünleri + %50 TÜFE', '50% PPI 16 wood products + 50% CPI') },
+  { id: 'pk', label: T('Kalıp (malzeme + işçilik)', 'Formwork (material + labour)'), unit: 'TL/m²', base: FIYAT.pk.baz, idx: FIYAT.pk.idx, src: T('%50 Yİ-ÜFE 16 ağaç ürünleri + %50 TÜFE', '50% D-PPI 16 wood products + 50% CPI') },
 ];
 const [by, bm] = BAZ.split('-').map(Number);
 const bazAd = new Date(Date.UTC(by, bm - 1, 1)).toLocaleDateString(lang === 'en' ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 import ToolInfo from './ToolInfo.astro';
 ---
-<Base lang={lang} title={T('Kaba İnşaat Maliyeti Hesaplama – Beton, Demir ve Kalıp', 'Structural Frame Cost Calculator – Concrete, Rebar, Formwork')} description={T('m² alanı ve metraj oranlarını girin. Beton, demir ve kalıp miktarlarıyla KDV hariç, brüt ve tevkifat sonrası tutarları ayrı görün.', 'Enter floor area and quantity ratios. See concrete, rebar and formwork quantities with net, gross and post-withholding totals, at dated Turkish market prices.')} darkTop>
+<Base lang={lang} title={T('Kaba İnşaat Maliyeti Hesaplama – Beton, Demir ve Kalıp', 'Structural Frame Cost Calculator – Concrete, Rebar, Formwork')} description={T('Beton, donatı ve kalıp için tahmini miktarları hesaplayın. İşverenin sağladığı malzemeyi ve temel bedelini ayrı değerlendirin.', 'Estimate concrete, rebar and formwork quantities. Treat client-supplied materials and the foundation cost separately.')} darkTop>
   <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-203'], [T('Tür', 'Type'), 'Beta'], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('Kaba yapı', 'Structural frame')]]} />
-    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Kaba inşaat maliyeti hesaplama', 'Structural frame cost calculator')}</h1>
-    <p class="lede">{T(`Betonarme karkasın beton, donatı ve kalıp metrajı ile maliyeti. Fiyatlar ${bazAd} piyasasından, her ay endeksle güncellenir; kendi teklif fiyatınızı da yazabilirsiniz.`, `Concrete, rebar and formwork quantities and cost of a reinforced-concrete frame in Türkiye. Prices are Turkish market prices of ${bazAd}, index-updated monthly; you can type your own quotes.`)}</p>
+    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Betonarme karkas için ön maliyet', 'Estimate concrete, reinforcement and formwork quantities')}</h1>
+    <p class="lede">{T('Toplam alanı ve yapı türünü girin. Araç, seçilen oranlarla beton, donatı ve kalıp miktarlarını tahmin eder. Temeli ayrıca hesaplarsanız oranlarda temel payı kalmadığını kontrol edin.', 'Enter the total area and the building type. The tool estimates concrete, rebar and formwork from the selected ratios. If you price the foundation separately, check that the ratios no longer include it.')}</p>
   </header>
   </PageStage>
 
@@ -50,10 +50,11 @@ import ToolInfo from './ToolInfo.astro';
           <button type="button" data-p="depo" aria-pressed="false">{T('Depo / endüstriyel', 'Warehouse / industrial')}</button>
           <span class="ozel" id="ozel" hidden>{T('Özel oranlar', 'Custom ratios')}</span>
         </div>
-        <p class="note geri" id="geri" hidden>{T('Bağlantıdaki değerlerle açıldı.', 'Opened with the values in the link.')} <button type="button" class="lnk" id="geri-b">{T('Önceki girdilerime dön', 'Restore my previous inputs')}</button></p>
-        <p class="note" style="margin-bottom:0"><button type="button" class="lnk" id="ornek">{T('100 m² örneğini yükle', 'Load the 100 m² example')}</button> {T('Tek katlı 100 m² konutun beton, demir ve kalıp miktarı.', 'Concrete, rebar and formwork for a single-storey 100 m² house.')}</p>
+        <p class="note geri" id="geri" hidden>{T('Örnek değerler yüklü.', 'Example values are loaded.')} <button type="button" class="lnk" id="geri-b">{T('Önceki girdilerime dön', 'Restore my previous inputs')}</button></p>
+        <p class="note" style="margin-bottom:0"><button type="button" class="lnk" id="ornek">{T('100 m² örneğini yükle', 'Load the 100 m² example')}</button> {T('Tek katlı konut, radye temel ve Kasım 2026 fiyatları birlikte gelir.', 'Loads a single-storey house with a raft foundation and November 2026 prices.')}</p>
+        <p class="note geri" id="or-not" style="margin:10px 0 0" hidden><span id="or-t"></span> <button type="button" class="lnk" id="or-y">{T('Bugünün verileriyle yenile', 'Update with today’s data')}</button></p>
       </fieldset>
-      {[[T('Proje', 'Project'), geo], [T('Metraj oranları', 'Quantity ratios'), ratio]].map(([title, list]: any) => (
+      {[[T('Proje', 'Project'), geo], [T('Miktar oranları', 'Quantity ratios'), ratio]].map(([title, list]: any) => (
         <fieldset>
           <legend>{title}</legend>
           {list.map((f: any) => (
@@ -65,7 +66,7 @@ import ToolInfo from './ToolInfo.astro';
           {list === geo && <p class="note" style="margin-bottom:0">{T('Kat adedi yalnız kat başına tutarı ve ayrı hesaplanan temelin oturum alanını etkiler; toplam alan aynı kalır.', 'The number of storeys only affects the cost per storey and the footprint of a separately priced foundation; the total area stays the same.')}</p>}
           {list === ratio && <>
             <label for="bs"><span>{T('Beton sınıfı', 'Concrete class')}</span><span class="in"><select id="bs" name="bs" data-def="C30/37">{Object.keys(BETON).map((v) => <option value={v} selected={v === 'C30/37'}>{v}</option>)}</select></span></label>
-            <label for="tt"><span>{T('Temel', 'Foundation')}</span><span class="in"><select id="tt" name="tt" data-def="dahil">{[['dahil', T('Oranların içinde', 'Included in the ratios')], ['tekil', T('Tekil temel + bağ kirişi', 'Pad footings + tie beams')], ['surekli', T('Sürekli temel', 'Strip foundation')], ['radye', T('Radye temel', 'Raft foundation')]].map(([v, n]) => <option value={v}>{n}</option>)}</select></span></label>
+            <label for="tt"><span>{T('Temel', 'Foundation')}</span><span class="in"><select id="tt" name="tt" data-def="dahil">{[['dahil', T('Temel, yukarıdaki miktar oranlarına dahil', 'Foundation included in the ratios above')], ['tekil', T('Tekil temel + bağ kirişi', 'Pad footings + tie beams')], ['surekli', T('Sürekli temel', 'Strip foundation')], ['radye', T('Radye temel', 'Raft foundation')]].map(([v, n]) => <option value={v}>{n}</option>)}</select></span></label>
             <label for="th" id="th-l" hidden><span>{T('Eşdeğer temel kalınlığı', 'Equivalent foundation thickness')}</span><span class="in"><input id="th" name="th" type="text" inputmode="decimal" value="" data-def="" aria-describedby="e-th" /><em>m</em></span><small class="err" id="e-th" hidden></small></label>
             <p class="note" id="t-not" hidden></p>
           </>}
@@ -73,7 +74,8 @@ import ToolInfo from './ToolInfo.astro';
       ))}
       <fieldset>
         <legend>{T('Birim fiyatlar', 'Unit prices')}</legend>
-        <p class="note">{T(`Gri değerler ${bazAd} piyasa fiyatlarının endeksle güncel hâlidir. Tedarikçi ya da taşeron teklifiniz varsa üzerine yazın; boş bırakınca otomatik fiyat geri gelir. Malzemeyi işveren veriyorsa 0 yazın.`, `Grey values are ${bazAd} market prices brought up to date with the indices. If you have a supplier or subcontractor quote, type over them; clear the field to return to the automatic price. Enter 0 if the client supplies the material.`)}</p>
+        <p class="note">{T(`Başlangıç fiyatları ${bazAd} dönemine ait. Güncellemede kullanılan endeks her kalemin altında. Tedarikçi ya da taşeron teklifiniz varsa üzerine yazın.`, `Starting prices date from ${bazAd}. The index used to update them is shown under each item. If you have a supplier or subcontractor quote, type over them.`)}</p>
+        <p class="note">{T('İşverenin sağladığı malzeme için 0 girin. Alanı boş bırakırsanız örnek fiyat kullanılır. Malzeme bedeli sıfır olsa da pompa ve işçilik kalemleri hesapta kalır.', 'Enter 0 for materials supplied by the client. If you leave the field blank, the example price is used. Pumping and labour stay in the calculation even when the material price is zero.')}</p>
         {prices.map((p) => (
           <label for={p.id} class="pr" data-id={p.id} data-base={p.base} data-idx={JSON.stringify(p.idx)}><span>{p.label}</span>
             <span class="in"><input id={p.id} name={p.id} type="text" inputmode="decimal" data-def="" placeholder={yaz(p.base)} aria-describedby={`e-${p.id}`} /><em>{p.unit}</em></span>
@@ -111,7 +113,7 @@ import ToolInfo from './ToolInfo.astro';
         <div class="sub2"><div><small>{T('m² başına (brüt)', 'Per m² (gross)')}</small><b id="o-m2">—</b></div><div><small>{T('Kat başına (brüt)', 'Per storey (gross)')}</small><b id="o-kat">—</b></div></div>
       </div>
       <p class="msg bad" id="o-msg" role="status" hidden></p>
-      <h3>{T('Metraj', 'Quantities')}</h3>
+      <h3>{T('Tahmini miktarlar', 'Estimated quantities')}</h3>
       <div class="qty">
         <div><b id="q-b">—</b><span>{T('m³ beton', 'm³ concrete')}</span></div>
         <div><b id="q-d">—</b><span>{T('ton donatı', 't rebar')}</span></div>
@@ -139,7 +141,7 @@ import ToolInfo from './ToolInfo.astro';
     </div>
   </section>
   <ToolInfo lang={lang} slug="kaba-yapi-maliyet" />
-  <p class="fine wrap">{T('Ön fizibilite ve teklif kontrolü içindir; kesin metrajın yerini tutmaz. Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'For pre-feasibility and bid checks; it does not replace a detailed take-off. Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
+  <p class="fine wrap">{T('Tahmini miktarlar ön bütçe ve teklif kontrolü içindir. Sözleşme bedeli için projeden ölçülen metrajı kullanın. Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'The estimated quantities are for early budgets and bid checks. Use quantities measured from the drawings for a contract price. Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
 </Base>
 
 <style>
@@ -204,7 +206,7 @@ import ToolInfo from './ToolInfo.astro';
 <script>
   import { ozetExcel, ST, type Satir, type Sheet } from '../scripts/xlsx';
   import { sayiOku } from '../lib/sayi.js';
-  import { kabaYapi, endeksCarpani, TIPLER as PRESETS, TEMEL, BETON, BAZ } from '../lib/kaba-yapi.js';
+  import { kabaYapi, endeksCarpani, TIPLER as PRESETS, TEMEL, BETON, BAZ, ORNEK_100 } from '../lib/kaba-yapi.js';
   import { olay } from '../scripts/olay';
   const EN = document.documentElement.lang === 'en';
   const Tr = (tr: string, en: string) => (EN ? en : tr);
@@ -240,6 +242,7 @@ import ToolInfo from './ToolInfo.astro';
     let bagli = qa > 0 || qk > 0 || !!qp || Object.hasOwn(TEMEL, qt), onceki: Record<string, string> | null = null;
     try { onceki = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch {}
     const yukle = (o: Record<string, string>) => inputs.forEach((i) => { if (o[i.id] != null) i.value = o[i.id]; });
+    if (q.get('ornek') === '100') bagli = true;
     if (bagli) {
       if (qa > 0) koy('alan', qa);
       if (qk > 0) koy('kat', Math.round(qk));
@@ -278,7 +281,7 @@ import ToolInfo from './ToolInfo.astro';
       $('th-l').hidden = !tk0; $('t-not').hidden = !tk0;
       if (tk0) {
         th.placeholder = tl(tk0.h, 2);
-        $('t-not').textContent = Tr(`Oturum alanı = toplam alan ÷ kat. Kabuller: ${tl(tk0.d)} kg/m³ donatı, ${tl(tk0.k, 2)} m²/m² kalıp; kalınlığı projenizden yazabilirsiniz. Beton oranınız temeli zaten kapsıyorsa “Oranların içinde” seçin.`, `Footprint = total area ÷ storeys. Assumptions: ${tl(tk0.d)} kg/m³ rebar, ${tl(tk0.k, 2)} m²/m² formwork; type the thickness from your design. If your concrete ratio already covers the foundation, choose “Included in the ratios”.`);
+        $('t-not').textContent = Tr(`Oturum alanı = toplam alan ÷ kat. Kabuller: ${tl(tk0.d)} kg/m³ donatı, ${tl(tk0.k, 2)} m²/m² kalıp; kalınlığı projenizden yazabilirsiniz. Beton oranınız temeli zaten kapsıyorsa “Temel, yukarıdaki miktar oranlarına dahil” seçin.`, `Footprint = total area ÷ storeys. Assumptions: ${tl(tk0.d)} kg/m³ rebar, ${tl(tk0.k, 2)} m²/m² formwork; type the thickness from your design. If your concrete ratio already covers the foundation, choose “Foundation included in the ratios above”.`);
       }
       const thOk = !tk0 || bos('th') || ham('th') >= 0;
       hata('th', thOk ? '' : Tr('Sıfır ya da pozitif bir kalınlık yazın, ör. 0,60.', 'Enter zero or a positive thickness, e.g. 0.60.'));
@@ -287,7 +290,7 @@ import ToolInfo from './ToolInfo.astro';
       const x = kabaYapi({ temel, alan: alanOk ? A : 0, kat: K, rb: val('rb'), rd: val('rd'), rk: val('rk'), gg: val('gg'), bk: val('bk'), kdv, tevkifat: tev, fiyat: price });
       hata('kat', x.katOk ? '' : Tr('Kat sayısı 1, 2, 3 gibi pozitif bir tam sayı olmalı.', 'Storeys must be a positive whole number: 1, 2, 3…'));
       const oranOk = ['rb', 'rd', 'rk'].map((id) => { const v = ham(id), ok = v >= 0; hata(id, ok ? '' : Tr('Sıfır ya da pozitif bir oran girin.', 'Enter zero or a positive ratio.')); return ok; }).every(Boolean);
-      const fiyatOk = FID.map((id) => { const ok = bos(id) || ham(id) >= 0; hata(id, ok ? '' : Tr('Sıfır ya da pozitif bir fiyat yazın; otomatik fiyat için boş bırakın.', 'Enter zero or a positive price, or clear the field for the automatic one.')); return ok; }).every(Boolean);
+      const fiyatOk = FID.map((id) => { const ok = bos(id) || ham(id) >= 0; hata(id, ok ? '' : Tr('Sıfır ya da pozitif bir fiyat yazın; örnek fiyat için boş bırakın.', 'Enter zero or a positive price, or clear the field for the example price.')); return ok; }).every(Boolean);
       const bkOk = bos('bk') || ham('bk') >= 0; hata('bk', bkOk ? '' : Tr('Sıfır ya da pozitif bir oran girin.', 'Enter zero or a positive rate.'));
       const girdiOk = alanOk && oranOk && fiyatOk && bkOk && thOk && (!temel || x.katOk), ok = girdiOk && x.dogrudan > 0;
       const tip = Object.keys(PRESETS).find((p) => Object.entries((PRESETS as any)[p]).every(([k, v]) => ham(k) === v));
@@ -301,7 +304,7 @@ import ToolInfo from './ToolInfo.astro';
       form.closest('section')!.querySelectorAll<HTMLElement>('[data-tev]:not(option)').forEach((d) => (d.hidden = !tev));
       yaz('o-m2', x.m2 ? (EN ? `TRY ${tl(x.m2)}` : `${tl(x.m2)} TL`) : '—');
       $('o-kat').textContent = ok && x.katBasi ? short(x.katBasi) : '—';
-      const msg = $('o-msg'); msg.hidden = ok; msg.textContent = ok ? '' : girdiOk ? Tr('Metraj oranlarının ya da fiyatların hepsi sıfır; hesaplanacak tutar yok.', 'All ratios or prices are zero; there is nothing to calculate.') : Tr('Sonuç için işaretli alanları düzeltin.', 'Correct the marked fields to see the result.');
+      const msg = $('o-msg'); msg.hidden = ok; msg.textContent = ok ? '' : girdiOk ? Tr('Hesaplanamadı. Miktar oranlarının ya da fiyatların hepsi sıfır.', 'Not calculated. All ratios or prices are zero.') : Tr('Hesaplanamadı. İşaretli alanları düzeltin.', 'Not calculated. Correct the marked fields.');
       ['xlsx', 'xlsxf'].forEach((b) => (($(b) as HTMLButtonElement).disabled = !ok));
       yaz('q-b', tl(x.beton)); yaz('q-d', tl(x.donati, x.donati < 100 ? 2 : 1)); yaz('q-k', tl(x.kalip));
       const lines = FID.map((k) => [AD[k], (x.satir as any)[k].tutar] as [string, number]).sort((a, b) => b[1] - a[1]);
@@ -320,6 +323,7 @@ import ToolInfo from './ToolInfo.astro';
         inputs.forEach((i) => { if (i.id) s[i.id] = i.value; });
         if (!bagli) localStorage.setItem(KEY, JSON.stringify(s));
       } catch {}
+      ornekNot();
     };
 
     const ay = (k: string) => { if (!k) return ''; const [y, m] = k.split('-').map(Number); return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString(EN ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric', timeZone: 'UTC' }); };
@@ -327,10 +331,22 @@ import ToolInfo from './ToolInfo.astro';
     const girdi = (e: Event) => { if (!basladi && e.isTrusted) { basladi = true; olay('tool_start', 'kaba-yapi'); } bagKopar(); calc(); if (e.type === 'change' && e.isTrusted) olay(R ? 'calc_valid' : 'calc_error', 'kaba-yapi'); };
     form.addEventListener('input', girdi);
     form.addEventListener('change', girdi);
-    $('ornek').addEventListener('click', () => {
-      koy('alan', 100); koy('kat', 1);
-      (form.querySelector('.seg button[data-p=konut]') as HTMLButtonElement).click();
-    });
+    // Tarihli örnek: alan, kat, temel, KDV ve fiyat tarihi birlikte yüklenir. Fiyatlar alanlara yazıldığı için endeks ilerleyince değişmez.
+    const ORNEK_FK = Tr('Tarihli örnek, Kasım 2026 fiyatları', 'Dated example, November 2026 prices');
+    const ornekNot = () => {
+      const acik = ($('fk') as HTMLInputElement).value === ORNEK_FK && FID.every((k) => ham(k) === (ORNEK_100.fiyat as any)[k]);
+      $('or-not').hidden = !acik;
+      if (acik) $('or-t').textContent = Tr(`Tarihli örnek: 22.12.2026, Kasım 2026 fiyatları.${R && R.temelBeton ? ` Temel dahil ${tl(R.beton)} m³ beton; yalnız üst yapıda ${tl(R.beton - R.temelBeton)} m³.` : ''} Tutarlar siz yenilemeden değişmez.`, `Dated example: 22 Dec 2026, November 2026 prices.${R && R.temelBeton ? ` ${tl(R.beton)} m³ of concrete including the foundation; ${tl(R.beton - R.temelBeton)} m³ in the superstructure alone.` : ''} The amounts stay fixed until you update them.`);
+    };
+    const ornekYukle = () => {
+      if (!bagli) onceki = Object.fromEntries(inputs.filter((i) => i.id).map((i) => [i.id, i.value]));
+      inputs.forEach((i) => (i.value = i.dataset.def!));
+      Object.entries(ORNEK_100.girdi).forEach(([k, v]) => koy(k, v as number | string));
+      ornekFiyat();
+    };
+    const ornekFiyat = () => { Object.entries(ORNEK_100.fiyat).forEach(([k, v]) => koy(k, v)); koy('fk', ORNEK_FK); };
+    $('ornek').addEventListener('click', () => { bagKopar(); ornekYukle(); $('geri').hidden = false; calc(); });
+    $('or-y').addEventListener('click', () => { [...FID, 'fk'].forEach((k) => koy(k, '')); calc(); });
     form.addEventListener('submit', (e) => e.preventDefault());
     form.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.addEventListener('click', () => {
       bagKopar();
@@ -342,7 +358,7 @@ import ToolInfo from './ToolInfo.astro';
       bagKopar();
       calc();
     });
-    $('geri-b').addEventListener('click', () => { if (onceki) yukle(onceki); bagKopar(); calc(); $('alan').focus(); });
+    $('geri-b').addEventListener('click', () => { if (onceki) yukle(onceki); bagKopar(); $('geri').hidden = true; calc(); $('alan').focus(); });
     const indirExcel = async (formullu: boolean) => {
       calc();
       if (!R) return;
@@ -362,7 +378,7 @@ import ToolInfo from './ToolInfo.astro';
         { ad: Tr('Tevkifat payı (onda)', 'Share of VAT withheld (tenths)'), v: tev, birim: '/10', g: true },
         { ad: Tr('Yapı tipi oranları', 'Building type ratios'), v: form.querySelector('.seg [aria-pressed=true]')?.textContent?.trim() || Tr('Özel', 'Custom') },
         { ad: Tr('Elle girilen fiyatların kaynağı', 'Source of typed prices'), v: ($('fk') as HTMLInputElement).value.trim() || '—' },
-        { ad: Tr('Eşdeğer temel kalınlığı', 'Equivalent foundation thickness'), v: TT ? TT.h : 0, birim: 'm', g: true, not: TT ? ($('tt') as HTMLSelectElement).selectedOptions[0].textContent || '' : Tr('Temel, oranların içinde', 'Foundation included in the ratios') },
+        { ad: Tr('Eşdeğer temel kalınlığı', 'Equivalent foundation thickness'), v: TT ? TT.h : 0, birim: 'm', g: true, not: TT ? ($('tt') as HTMLSelectElement).selectedOptions[0].textContent || '' : Tr('Temel, miktar oranlarına dahil', 'Foundation included in the ratios') },
         { ad: Tr('Temel donatısı', 'Foundation reinforcement'), v: TT ? TT.d : 0, birim: 'kg/m³', g: true },
         { ad: Tr('Temel kalıbı', 'Foundation formwork'), v: TT ? TT.k : 0, birim: 'm²/m²', g: true },
         { ad: Tr('Beton sınıfı', 'Concrete class'), v: ($('bs') as HTMLSelectElement).value },
@@ -394,13 +410,15 @@ import ToolInfo from './ToolInfo.astro';
         const kod = await ozetExcel({ baslik: Tr('Kaba yapı maliyet özeti', 'Structural frame cost summary'), arac: Tr('kaba yapı maliyet', 'structural frame cost'), etiket: 'KABA', proje: ($('pad') as HTMLInputElement).value.trim(), formullu, ozet, girdiler, hesap, en: EN, dosya: Tr('Kaba_yapi', 'Structural_frame'), sonGirdi,
           surum: 'v4', fiyatTarihi: Tr(`Baz fiyatlar ${ay(BAZ)}; endeks ${son ? ay(son) : 'yüklenemedi'}`, `Base prices ${ay(BAZ)}; index ${son ? ay(son) : 'not loaded'}`),
           haric: Tr('Kazı, dolgu, temel zemin işleri, duvar, ince işler, mekanik ve elektrik tesisat, asansör, cephe, arsa, proje, ruhsat ve harçlar.', 'Excavation, backfill, ground works, walls, finishes, mechanical and electrical works, lifts, façade, land, design, permits and fees.'),
-          yontem: Tr('Miktarlar alan × metraj oranı ile bulunur; ara değerler yuvarlanmaz.', 'Quantities are area × ratio; intermediate values are not rounded.') });
+          yontem: Tr('Miktarlar alan × miktar oranı ile bulunur; ara değerler yuvarlanmaz.', 'Quantities are area × ratio; intermediate values are not rounded.') });
         $('copied').textContent = `${Tr('İndirildi', 'Downloaded')} · ${kod}`;
         olay('export_created', 'kaba-yapi');
       } catch (e) { console.error(e); $('copied').textContent = Tr('Excel oluşturulamadı', 'Could not create the Excel file'); }
     };
     $('xlsx').addEventListener('click', () => indirExcel(false));
     $('xlsxf').addEventListener('click', () => indirExcel(true));
+    if (q.get('ornek') === '100') ornekYukle();
+    else if (bagli && q.get('fiyat') === ORNEK_100.fiyatAyi) ornekFiyat();
     calc(); // endeks beklenmeden baz fiyatla ilk sonuç
     if (!S.size) try {
       const [p, e] = await Promise.all([fetch(`${BASE}data/piyasa.json`, { cache: 'no-cache' }).then((r) => r.json()), fetch(`${BASE}data/endeks.json`, { cache: 'no-cache' }).then((r) => r.json())]);
@@ -408,7 +426,7 @@ import ToolInfo from './ToolInfo.astro';
       S.set('TUFE', Object.fromEntries((p.tufe?.seri || []).map((r: any) => [r[0], r[1]])));
       son = Object.keys(S.get('GENEL') || {}).sort().at(-1) || '';
     } catch {}
-    $('src').textContent = son ? Tr(`Birim fiyat endeksleri: TÜİK Yİ-ÜFE ve TÜFE · son veri ${ay(son)} · her ay otomatik güncellenir.`, `Unit price indices: TurkStat PPI and CPI · latest ${ay(son)} · updated automatically every month.`) : Tr('Endeks verisi yüklenemedi; baz fiyatlar kullanılıyor.', 'Index data could not be loaded; base prices are used.');
+    $('src').textContent = son ? Tr(`Birim fiyat endeksleri: TÜİK Yİ-ÜFE ve TÜFE · son veri ${ay(son)} · her ay yenilenir.`, `Unit price indices: TurkStat D-PPI and CPI · latest ${ay(son)} · refreshed every month.`) : Tr(`Endeks verisi yüklenemedi. Tutarlar ${ay(BAZ)} fiyatlarıyla, güncellenmeden hesaplandı.`, `The index data could not be loaded. Amounts use ${ay(BAZ)} prices without updating.`);
     calc();
   }
   document.addEventListener('astro:page-load', boot);

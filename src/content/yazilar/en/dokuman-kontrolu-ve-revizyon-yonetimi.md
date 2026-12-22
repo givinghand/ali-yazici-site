@@ -1,14 +1,17 @@
 ---
-title: "Document control and revisions"
-description: "Numbering, revision codes, distribution lists, withdrawal of old drawings and RFI logs: the basic rules of document control in the technical office."
-answer: "Document control is the system that stops work being built from an out-of-date drawing. Its core rules: a numbering scheme set at project start, revision and status codes, an up-to-date document register, distribution lists and withdrawal of superseded drawings, clouded changes, an RFI log and a common data environment."
+title: "How to withdraw superseded drawings from site"
+seo: "Document control and revisions"
+description: "Track RFI replies, revisions and the distribution list through an example that withdraws three copies of one drawing."
+answer: "When a new revision is issued, two things happen together: the new drawing goes to everyone on the distribution list, and each old copy is collected and marked superseded. The register tracks the reply date, distribution and withdrawal in separate columns. The numbering system and the revision and status codes are written at the start of the project."
 date: 2026-09-04
-updated: 2026-12-21
+updated: 2026-12-22
 category: Dijital inşaat
 tags: [document-control, revision, RFI, technical-office, quality]
 ---
 
-One of the most expensive mistakes on site is building from an **old revision** of a drawing. Demolition, rework, delay and dispute all come from a single wrong sheet of paper. Document control is the way to bring this risk systematically close to zero.
+Three copies of revision A went to site. Two came back and the third is with the formwork crew. Revision B may be approved, but the old drawing can still be used. Track the reply date, the distribution and the withdrawal separately.
+
+Work started from a superseded drawing can lead to rework. Track every copy when issuing the new revision, including the old file on a tablet.
 
 ## 1. One numbering system
 
@@ -20,15 +23,15 @@ The revision number (A, B, C or 00, 01, 02) and the document's **status** are di
 
 ## 3. Document register
 
-The technical office keeps a **register** showing the current revision, status and date of every document. This list is the only correct answer to the question "which is the latest revision?". Quantities, payments and purchasing should be done with reference to this register; I covered the quantity side in the [quantity take-off post](/en/posts/quantity-takeoff-accuracy).
+The technical office keeps a **register** showing the current revision, status and date of every document. The question "which is the latest revision?" is answered from this list. Quantities, payments and purchasing should be done with reference to this register; I covered the quantity side in the [quantity take-off post](/en/posts/quantity-takeoff-accuracy).
 
 ## 4. Distribution and withdrawal
 
 When a new revision is issued, two things are done at the same time: the new drawing is sent to everyone on the distribution list, and **the old drawings are withdrawn**. On printed drawings, old ones should be stamped "superseded" or collected. Distribution should be kept with a record of receipt.
 
-## 5. Making the change visible
+## 5. Show the change
 
-Revision clouds and the short description in the revision table should show at first glance what changed. A "general revision" description means nobody on site knows what changed.
+Revision clouds and the short description in the revision table should show at first glance what changed. Instead of "general revision", name the detail and grid line that changed.
 
 ## 6. RFIs and technical queries
 
@@ -45,13 +48,13 @@ Follow the whole chain on the stair reinforcement drawing *PRJ-STR-DWG-B1-0102*:
 | 6 September | The structural designer replies; the reply changes the drawing | RFI-001 answered two days early |
 | 6 September | Revision B issued | Related RFI: RFI-001, status "for construction" |
 | 6 September | **All 3 copies of revision A withdrawn** | Line A "superseded", withdrawal noted |
-| 7 September | The crew signs for the copy of B | RFI-001 **closed** |
+| 7 September | The crew signs for the copy of B | RFI-001 tracking entry **closed** |
 
-What closes an RFI is not the reply but the reply reaching the site. If even one of the three copies of A is still out there, the RFI stays open. The two sheets of the template make this link: the number in the RFI log goes into the "Related RFI" column of the document register.
+In this example the tracking entry stays open until distribution is complete: if one of the three copies of A is still on site, the entry does not close. If your contract closes an RFI with the reply, use two status columns, "Answered" and "Applied on site". The two sheets of the template make this link: the number in the RFI log goes into the "Related RFI" column of the document register.
 
 ## 7. Common data environment
 
-A cloud-based common data environment (CDE) automates version control and distribution; the tablet on site always shows the current drawing. But the tool does not replace the procedure: without numbering and status rules, the digital environment becomes messy too. I covered its relationship with BIM in the [5D post](/en/posts/bim-quantity-takeoff-and-5d-cost).
+A cloud-based common data environment (CDE) automates version control and distribution; the tablet on site always shows the current drawing. Numbering and status rules still have to be written first; otherwise the same drawing is uploaded under two names. I covered its relationship with BIM in the [5D post](/en/posts/bim-quantity-takeoff-and-5d-cost).
 
 ## Document control checklist
 
@@ -80,6 +83,3 @@ For how to keep daily records on site, see [how to write a daily site report](/e
 
 **[Download the RFI log and document register (.xlsx)](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx)** · [All templates](/en/templates)
 
-## In short
-
-Document control is a single numbering system, clear status codes, a current register, recorded distribution and withdrawal of old drawings. Once these five are in place, the sentence "we built it from the wrong drawing" disappears from site.

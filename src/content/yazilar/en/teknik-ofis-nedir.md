@@ -1,36 +1,44 @@
 ---
-title: "What does a technical office do?"
-description: "What the technical office on a construction project does: quantities, progress payments, estimating, unit rates, programme, contracts and reporting, plus the skills, software and career path, explained for beginners."
-answer: "The technical office is the unit that manages a construction project's numbers: quantities, progress payments, estimates, unit rate analysis, the work programme, contracts, subcontractor checks and management reports. The site answers \"how do we build it?\"; the technical office answers \"how much, when, at what cost and by whom?\""
+title: "From wall drawings to a payment application"
+seo: "What does a technical office do?"
+description: "Follow one item of work through the technical office, from drawing to take-off, rate analysis and payment, with sample tasks."
+answer: "The technical office keeps the quantity, price and programme records of a construction project. It follows an item in four steps: take the quantity off the drawing, match it with the tender rate, check the finished work with the site team and carry it into the payment. The programme, contracts and subcontractor checks, document control, price adjustment and final account are also among its tasks."
 date: 2026-02-13
-updated: 2026-12-21
+updated: 2026-12-22
 category: Kariyer
 tags: [technical-office, career, progress-payment, quantities, basics]
 ---
 
-A construction site has two worlds: the **site**, where the work is built, and the **technical office**, where the work is counted. The site answers "how do we build it?"; the technical office answers "**how much, when, at what cost and by whom?**". In this post I explain the technical office as if to someone just starting out in construction.
+The project controls team links site measurements to the programme, budget and payment records. For the walls of one floor the work starts on the drawing: the technical office takes off the quantity, matches it with the tender rate, checks the finished work with the site team and carries it into the payment. Here is how one line changes through those four stages.
 
 The Turkish *teknik ofis* combines roles that in English-speaking markets are often split between the quantity surveyor, cost engineer, planner and document controller.
 
-## The short version
+Site and technical office teams follow the same work in different records.
 
-The technical office is the unit that **manages a project's numbers**. It calculates how much material the design needs, claims payment for work done, checks subcontractors' payments, keeps the programme and tells management where the project stands.
+## Four records of one wall
 
-An analogy: if the site team is the orchestra, the technical office holds the score and the budget. Everyone plays, but who comes in when, and what the concert costs, is known there.
+| Stage | Record | Example |
+|---|---|---|
+| 1. Drawing | Take-off sheet | 6.00 × 2.80 − 1.00 × 2.20 = 14.60 m² |
+| 2. Price | Unit rate schedule | 14.60 × 1,000 = TRY 14,600 (at contract rate) |
+| 3. Site | Signed measurement sheet | Net 14.54 m² measured |
+| 4. Payment | Cumulative summary | 14.54 × 1,000 = TRY 14,540 |
+
+The drawing quantity sets the budget; the quantity measured on site sets the payment. The figures are examples; the measurement is explained in [reconciling two take-offs](/en/posts/quantity-takeoff-accuracy).
 
 ## Eight core jobs
 
 ### 1. Quantity take-off
 
-Measuring quantities from the drawings: cubic metres of concrete, tonnes of rebar, square metres of plaster. The alphabet of the technical office. See [accuracy in quantity take-off](/en/posts/quantity-takeoff-accuracy).
+Measuring quantities from the drawings: cubic metres of concrete, tonnes of rebar, square metres of plaster. See [accuracy in quantity take-off](/en/posts/quantity-takeoff-accuracy).
 
 ### 2. Estimating
 
-Multiplying quantities by unit rates to estimate total cost. At tender stage this decides whether the company wins and makes money. How rates are built is in [unit rate analysis](/en/posts/how-to-do-unit-rate-analysis).
+Multiplying quantities by unit rates to estimate total cost. The tender price rests on this calculation. How rates are built is in [unit rate analysis](/en/posts/how-to-do-unit-rate-analysis).
 
 ### 3. Progress payments
 
-Claiming payment from the client and checking subcontractor payments; the most time-consuming job. For a from-scratch explanation, see [What is a progress payment?](/en/posts/what-is-a-progress-payment-hakedis).
+Claiming payment from the client and checking subcontractor payments. For a worked example, see [this month's payment from cumulative measurements](/en/posts/what-is-a-progress-payment-hakedis).
 
 ### 4. Contracts and subcontractors
 
@@ -50,7 +58,7 @@ Keeping drawings, revisions, correspondence and minutes in order, so nobody buil
 
 ### 8. Variations, escalation and final account
 
-Building [new unit rates](/en/posts/variations-and-new-unit-rates) for work outside the contract, calculating [price escalation](/en/posts/price-escalation-calculation-turkish-public-works) and closing the [final account](/en/posts/final-account-and-acceptance).
+Building [new unit rates](/en/posts/variations-and-new-unit-rates) for work outside the contract, calculating the [price adjustment](/en/posts/price-escalation-calculation-turkish-public-works) and closing the [final account](/en/posts/final-account-and-acceptance).
 
 ## First-week package
 
@@ -64,7 +72,7 @@ The best exercise for a newcomer to the technical office is a small but complete
 | 4 | Measure on site, compare with the measurement sheet | Second-measurement column of the take-off sheet |
 | 5 | Fill in the cumulative payment, explain the net amount | [Payment summary](/sablonlar/hakedis-icmal-sablonu.xlsx) |
 
-If there is a job at feasibility stage, add a sixth line: choose the building's class and group in the [building unit cost tool](/en/tools/building-unit-cost) and justify it in one sentence. What matters is not the volume but being able to see which drawing or price every figure comes from.
+If there is a job at feasibility stage, add a sixth line: choose the building's class and group in the [building unit cost tool](/en/tools/building-unit-cost) and justify it in one sentence. When you review the package, look for the drawing or price behind every figure.
 
 ## Who works there?
 
@@ -74,18 +82,18 @@ Usually **civil engineers**, **architects** and **construction technicians**. On
 
 | Skill / software | Used for |
 |---|---|
-| **Reading drawings** | Understanding architectural, structural and MEP drawings. The foundation of everything. |
+| **Reading drawings** | Finding dimensions and details in architectural, structural and MEP drawings. |
 | **Excel** | Quantities, payments, estimates, reports. The main tool. |
 | **AutoCAD** | Measuring from drawings, sketching measurement records. |
 | **MS Project or Primavera P6** | Programme and delay tracking. |
 | **BIM (Revit, Navisworks, etc.)** | Model-based quantities and 5D cost; see [BIM for quantities](/en/posts/bim-quantity-takeoff-and-5d-cost). |
 | **ERP (SAP and similar)** | Purchasing, subcontract and cost records. |
 
-Software can be learned; what really makes the difference is **order** and **attention to detail**. In the technical office a misplaced decimal can change a subcontractor's payment or the company's profit.
+Whichever program you use, write the source of every line; a misplaced decimal can change a subcontractor's payment tenfold.
 
 ## Site or office?
 
-They complement each other. A technical office engineer with site experience knows what a quantity looks like on site and spots errors faster; a site engineer with office experience thinks better about cost and time. Seeing both early in a career is a big advantage. I compare roles across countries in [New Zealand and Türkiye site culture](/en/posts/new-zealand-vs-turkey-construction-site-culture). The site side, the site manager's job, is covered in [what does a site manager do](/en/posts/what-does-a-site-manager-do).
+A technical office engineer with site experience knows what a quantity looks like on site and spots errors more easily; a site engineer with office experience thinks better about cost and time. Work in both early in your career if you can. I compare roles across countries in [New Zealand and Türkiye site culture](/en/posts/new-zealand-vs-turkey-construction-site-culture). The site side, the site manager's job, is covered in [what does a site manager do](/en/posts/what-does-a-site-manager-do).
 
 ## Career path
 

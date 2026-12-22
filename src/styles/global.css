@@ -676,7 +676,8 @@ main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background
 
 /* Proje vaka sayfaları */
 .cs-head { padding-bottom: clamp(40px, 6vw, 72px) }
-.cs-h1 { font-size: clamp(40px, 6.4vw, 92px) !important; max-width: 18ch !important }
+.cs-h1 { font-size: clamp(40px, 6.4vw, 92px) !important; max-width: 18ch !important; overflow-wrap: break-word }
+@media (max-width: 600px) { :is(html[lang=ru], html[lang=de], html[lang=fr], html[lang=es]) .cs-h1 { font-size: clamp(26px, 8.2vw, 40px) !important } }
 .cs-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 36px; margin-top: 36px }
 .cs-logo { display: grid; place-items: center; height: 72px; padding: 10px 18px; background: #fff; border-radius: 12px }
 .cs-logo img { display: block; height: auto; max-height: 52px; max-width: min(230px, 60vw); object-fit: contain }
@@ -684,7 +685,7 @@ main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background
 .cs-meta dt { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--acc-bp) }
 .cs-meta dd { margin: 4px 0 0; font-weight: 600; color: #eaf2fb }
 .cs-meta .num { color: var(--num-bp) }
-.cs-now { font-style: normal; margin-left: 8px; padding: 2px 8px; border-radius: 999px; background: var(--acc); color: #fff; font-size: 12px }
+.cs-now { display: inline-block; font-style: normal; margin-inline-start: 8px; line-height: 1.4; padding: 2px 8px; border-radius: 999px; background: var(--acc); color: #fff; font-size: 12px }
 .cs-kpi { padding-top: clamp(36px, 5vw, 64px) }
 .kpis.big b { font-size: clamp(26px, 3vw, 38px); color: var(--num); white-space: nowrap }
 .cs-grid { display: grid; grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px) }

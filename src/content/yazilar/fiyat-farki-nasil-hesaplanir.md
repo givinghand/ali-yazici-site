@@ -1,20 +1,23 @@
 ---
-title: "Fiyat farkı nasıl hesaplanır?"
-description: "Kamu yapım işlerinde F = An × B × (Pn − 1) formülü: katsayılar, temel ve güncel endeks, negatif fiyat farkı ve en sık yapılan hatalar."
-answer: "Kamu yapım işlerinde fiyat farkı F = An × B × (Pn − 1) formülüyle hesaplanır. An fiyat farkına esas hakediş tutarı, B sabit katsayı (0,90), Pn ise ağırlık katsayılarıyla çarpılmış güncel ve temel endeks oranlarının toplamıdır. Endeksler TÜİK'in Yİ-ÜFE alt sektör ve TÜFE serilerinden alınır; Pn 1'in altındaysa fark negatif çıkar ve kesilir."
+title: "Aynı hakedişte iki yöntem neden farklı sonuç verir?"
+seo: "Fiyat farkı nasıl hesaplanır?"
+description: "10 milyon TL’lik hakedişte genel ve ağırlıklı endeks sonuçları neden ayrışıyor? Ay, katsayı ve yuvarlama etkisini inceleyin."
+answer: "Kamu yapım işlerinde fiyat farkı F = An × B × (Pn − 1) formülüyle hesaplanır. An fiyat farkına esas tutar, B sabit katsayı (0,90), Pn endeks oranıdır. Genel yöntemde Pn tek endeksten, ağırlıklı yöntemde ihale dokümanındaki katsayılarla sekiz terimden gelir; 10 milyon TL’lik örnekte iki sonuç arasında 582.976,35 TL fark vardır. Hangi yöntemin geçerli olduğunu sözleşme ve ihale dokümanı belirler."
 date: 2026-04-24
 updated: 2026-12-22
 category: Maliyet
 tags: [fiyat-farkı, hakediş, Yİ-ÜFE, TÜFE, kamu-ihale]
 ---
 
-Enflasyonun yüksek seyrettiği dönemlerde bir yapım sözleşmesinin kârlı mı zararlı mı biteceğini çoğu zaman **fiyat farkı** belirler. Formül kısa, ama her terimi doğru yerden beslenmezse sonuç kolayca yanlış çıkar. Bu yazıda formülü parça parça açıyorum; hesabı denemek isterseniz [fiyat farkı hesaplayıcısı](/araclar/fiyat-farki) TÜFE ve Yİ-ÜFE'yi canlı olarak dolduruyor.
+10 milyon liralık örnekte genel endeksle ağırlıklı hesabın arasında **582.976,35 TL** var. Yöntemi sözleşme ve ihale dokümanı belirliyor. İki hesap arasındaki farkı anlamak için endeks kodlarını ve ayları karşılaştıralım.
+
+Yanlış aya veya seriye ait endeks seçilirse formül doğru olsa da sonuç yanlış çıkar. [Fiyat farkı aracı](/araclar/fiyat-farki) seçtiğiniz aylara ait endeksleri yükler; kodları ihale dokümanınızla karşılaştırın.
 
 ## Formül
 
 **F = An × B × (Pn − 1)**
 
-- **An:** Fiyat farkına esas hakediş tutarı. O ay iş programına göre yapılması gereken işin sözleşme fiyatlarıyla tutarı.
+- **An:** Fiyat farkına esas hakediş tutarı. Onaylı iş programında o ay yapılması gereken işin sözleşme fiyatlarıyla tutarı.
 - **B:** Sabit katsayı, **0,90**. Hakedişin %90'ı için fiyat farkı hesaplanır; kalan %10, yüklenici kârı kabul edildiğinden fiyat farkı almaz.
 - **Pn:** Fiyat farkı katsayısı. Girdilerin ihale ayından uygulama ayına ne kadar pahalandığını ağırlıklı olarak gösterir.
 
@@ -35,7 +38,7 @@ Enflasyonun yüksek seyrettiği dönemlerde bir yapım sözleşmesinin kârlı m
 | b6 | Diğer malzemeler | Yİ-ÜFE genel |
 | c | Makine ve ekipman | Yİ-ÜFE 28 |
 
-Motorinde endeks değil fiyat kullanılır: AYo ihale tarihindeki, AYn uygulama ayındaki ortalama satış fiyatıdır, ikisi de KDV hariçtir. Daha önce ilan edilen işlerde b3 yakıt, b4 ağaç, b5 diğer malzemedir; motorin terimi yoktur. Katsayıları **idare ihale dokümanında** belirler; toplamları 1'dir ve uygulama sırasında değiştirilemez.
+Motorinde endeks değil fiyat kullanılır: AYo ihale tarihindeki, AYn uygulama ayındaki ortalama satış fiyatıdır, ikisi de KDV hariçtir. Daha önce ilan edilen işlerde motorin terimi bulunmaz ve katsayı sırası farklıdır; ilan tarihinize ve ihale dokümanınıza göre geçerli katsayı tablosunu kontrol edin. Katsayıları **idare ihale dokümanında** belirler; toplamları 1'dir ve uygulama sırasında değiştirilemez.
 
 - **"o" (temel) endeks:** İhale tarihinin içinde bulunduğu ayın endeksi.
 - **"n" (güncel) endeks:** İdarece onaylı iş programına göre işin yapılması gereken ayın endeksi. Hakedişin düzenlendiği ay değil.
@@ -51,13 +54,15 @@ Bazı sözleşmelerde ağırlıklı formül yerine **genel endeks** yöntemi ön
 |---|---:|---:|
 | Kullanılan endeks | Yİ-ÜFE genel | TÜFE ve Yİ-ÜFE alt sektörleri |
 | Pn | 1,279969 | 1,344744 |
-| Hesap | 10.000.000 × 0,90 × 0,279969 | 10.000.000 × 0,90 × 0,344744 |
-| **Fiyat farkı** | **2.519.722,47 TL** | **3.102.698,82 TL** |
+| Görünen katsayıyla | 10.000.000 × 0,90 × 0,279969 ≈ 2.519.721 TL | 10.000.000 × 0,90 × 0,344744 ≈ 3.102.696 TL |
+| **Tam hassasiyetle fiyat farkı** | **2.519.722,47 TL** | **3.102.698,82 TL** |
 | Araçta aç | [genel endeks örneği](/araclar/fiyat-farki/?ornek=genel) | [ağırlıklı örnek](/araclar/fiyat-farki/?ornek=1) |
 
-Ağırlıklı sütunda örnek katsayılar kullanıldı: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (motorin) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Aradaki 582.976,35 TL, bu ağırlıklarla oluşan sepetin genel endeksten hızlı artmasından gelir; başka katsayılarla sonuç ters dönebilir. Hangi yöntemin geçerli olduğunu hesap değil sözleşme belirler.
+Tablodaki Pn altı haneye yuvarlandığı için elle yapılan çarpma birkaç lira farklı çıkar; araç yuvarlanmamış katsayıyı kullanır. Resmî hesapta kaç hane kullanılacağını ihale dokümanınızdan kontrol edin.
 
-Fiyat farkını aylık aylık olarak hesaplayıp kümülatif izlemek, nakit akışı planı için de gereklidir.
+Ağırlıklı sütunda örnek katsayılar kullanıldı: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (motorin) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Aradaki 582.976,35 TL, bu ağırlıklarla oluşan sepetin genel endeksten hızlı artmasından gelir; başka katsayılarla sonuç ters dönebilir. Geçerli yöntemi sonucun büyüklüğüne bakarak değil, sözleşmeden okuyun.
+
+Fiyat farkını her ay ayrı ayrı hesaplayıp birikimli toplamını izleyin; aynı satır nakit akışı planına da girer.
 
 ## Negatif fiyat farkı
 
@@ -66,7 +71,7 @@ Pn 1'in altına düşerse (endeks gerilerse) fiyat farkı **negatif** olur ve ha
 ## Sık yapılan hatalar
 
 1. **Hakediş ayının endeksini kullanmak.** Esas olan iş programındaki aydır. Gecikme yüklenicinin kusurundan kaynaklanıyorsa, programdaki ay ile fiilen yapılan ayın endekslerinden **düşük olanı** uygulanır.
-2. **Katsayıları "makul" görünen değerlerle değiştirmek.** Katsayılar sözleşmenin parçasıdır; hesap yalnızca dokümandaki değerlerle yapılır.
+2. **Örnek katsayıyla hesap yapmak.** Katsayılar sözleşmenin parçasıdır; hesap yalnızca dokümandaki değerlerle yapılır.
 3. **Yanlış endeks satırını okumak.** Alt sektör endekslerinde satır kodu kayması sık rastlanan bir hatadır. Her ay aynı tablo ve aynı satırdan okunduğunu iki kişi kontrol etmeli.
 4. **Temel ayı sözleşme ayı sanmak.** Temel ay, ihale (teklif) tarihinin bulunduğu aydır.
 5. **Fiyat farkını nakit akışına eklememek.** Yüksek enflasyonda fiyat farkı, hakedişin önemli bir kısmına ulaşabilir; finansman planına girmezse işletme sermayesi beklenmedik şekilde sıkışır.
@@ -89,7 +94,7 @@ Ancak sözleşmede yazıyorsa. Özel sektörde formül ve endeksler taraflarca s
 İhale (teklif) tarihinin bulunduğu ayın endeksidir; sözleşmenin imzalandığı ay değildir.
 
 **Motorin terimi hangi işlerde var?**
-İlanı 28 Mart 2022 ve sonrasında yapılan kamu ihalelerinde. İhale dokümanındaki katsayı tablosunda b3 satırı motorindir; önceki işlerde b3 genel yakıt endeksidir.
+İlanı 28 Mart 2022 ve sonrasında yapılan kamu ihalelerinde. İhale dokümanındaki katsayı tablosunda b3 satırı motorindir. Önceki işlerde b3’ün hangi endeksi gösterdiğini ilan dönemine ve ihale dokümanına bakarak kontrol edin.
 
 **Endeksler nereden alınır?**
 TÜİK'in yayımladığı Yİ-ÜFE alt sektör endekslerinden ve TÜFE'den. Sitedeki [fiyat farkı hesaplayıcısı](/araclar/fiyat-farki) bu serileri otomatik olarak getirir.
@@ -97,13 +102,13 @@ TÜİK'in yayımladığı Yİ-ÜFE alt sektör endekslerinden ve TÜFE'den. Site
 **Fiyat farkı KDV'ye tabi midir?**
 Fiyat farkı hakediş bedelinin bir parçası olarak faturalandığı için genel olarak KDV hesaplanır. Sözleşmenize özel vergi uygulamasını mali müşavirinizle doğrulayın.
 
-## Kısaca
-
-Formülün kendisi basit; asıl iş, doğru katsayıyı, doğru ayı ve doğru endeks satırını her ay tutarlı biçimde kullanmakta. Bu yazı genel bir rehberdir: resmi hesapta sözleşmeniz, ihale dokümanınız ve TÜİK'in yayımladığı tablolar esastır.
+<p class="fine">Genel bilgilendirme amaçlıdır; resmî hesapta sözleşmeniz, ihale dokümanınız ve TÜİK’in yayımladığı tablolar esastır.</p>
 
 ## Kaynaklar
 
 - [4734 sayılı Kamu İhale Kanununa göre ihale edilen yapım işlerinde uygulanacak fiyat farkına ilişkin esaslar (Resmî Gazete 31.08.2013, sayı 28751; Bakanlık metni)](https://webdosya.csb.gov.tr/db/yfk/icerikler//8-yap-m--sler-nde-uygulanacak-f-yat-fark-na--l-sk-n-esaslar-29.11.2013-ve-sonrasi-20190924100020.doc): formül ve katsayılar 5. maddede.
 - 5202 sayılı Cumhurbaşkanı Kararı (Resmî Gazete 24.02.2022, sayı 31760): motorin terimini ekleyen ve 28.03.2022'den sonra ilan edilen işlere uygulanan değişiklik.
+- [Esaslarda yapılan değişiklikler işlenmiş metin (30.10.2023)](https://webdosya.csb.gov.tr/db/corum/icerikler/yap-m_-sler-nde_uygulanacak_f-yat_fark-na_-l-sk-n_esaslar_deg-s-kl-kler_-slenm-s-20231030134645.pdf)
+- [Kamu İhale Kurumu duyurusu, 30.07.2025: mevzuat değişikliği](https://ihale.gov.tr/Duyuru/759/kamu_ihale_mevzuatinda_degisiklik_duyurusu.html)
 - [TÜİK veri portalı](https://data.tuik.gov.tr): Yİ-ÜFE alt sektör ve TÜFE tabloları.
 - [Kamu İhale Kurumu](https://www.kik.gov.tr): güncel mevzuat ve kurul kararları.

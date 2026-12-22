@@ -23,8 +23,8 @@
       "Planlama ve Hakediş",
       "Kalite Kontrol"
     ],
-    "tagline": "Türkiye, Katar ve Yeni Zelanda'da sahadan masaya, kalite–maliyet–zaman üçgenini sıfır hata vizyonuyla yöneten inşaat mühendisi.",
-    "summary": "İTÜ mezunu inşaat mühendisi. Türkiye'nin dev projelerinden Katar'ın dinamik sahalarına ve Yeni Zelanda'nın yüksek teknik standartlarına uzanan 6 yılı aşkın deneyimle, 2 milyar euroyu aşan proje portföyünde saha yönetimi, kalite kontrol, planlama-hakediş ve ihale süreçlerinde görev aldı. Kalite–maliyet–zaman üçgenini 'sıfır hata' vizyonuyla yönetiyor. Şu anda ÜÇGE DRS'te saha operasyonları süpervizörü; University of Maryland'de inşaat yönetimi yüksek lisansına devam ediyor. LEED Green Associate.",
+    "tagline": "2021'den bu yana Türkiye, Katar ve Yeni Zelanda'da saha yönetimi, kalite kontrol ve hakediş işlerinde çalışan inşaat mühendisi.",
+    "summary": "İTÜ mezunu inşaat mühendisi. 2021'den bu yana Türkiye, Katar ve Yeni Zelanda'da saha yönetimi, kalite kontrol, planlama, hakediş ve ihale süreçlerinde görev aldı; çalıştığı projelerin toplam büyüklüğü 2 milyar euronun üzerinde. İmalat miktarlarını sahada kontrol edip hakediş ve maliyet kayıtlarıyla karşılaştırıyor. Şu anda ÜÇGE DRS'te saha operasyonları süpervizörü; University of Maryland'de inşaat yönetimi yüksek lisansına devam ediyor. LEED Green Associate.",
     "metrics": [
       {
         "value": 6,
@@ -35,41 +35,41 @@
       {
         "value": 1,
         "suffix": "B+ EUR",
-        "label": "Proje portföyü",
-        "note": "Kamuya açık proje bütçeleri toplamı",
+        "label": "Çalışılan projelerin büyüklüğü",
+        "note": "Yatırım, yapım ve sözleşme bedelleri kamuya açık projelerin toplamı",
         "auto": "budget"
       },
       {
         "value": 0,
         "suffix": "K EUR",
-        "label": "Toplam tasarruf",
-        "note": "Proje bazlı tasarrufların toplamı",
+        "label": "Bildirilen tasarruf",
+        "note": "Yedi projede bildirilen tutarların toplamı",
         "auto": "saving"
       },
       {
         "auto": "team",
         "value": 0,
         "suffix": "+",
-        "label": "Yönetilen ekip",
-        "note": "Sahada planlanan ve yönetilen personel"
+        "label": "Ekip büyüklükleri toplamı",
+        "note": "Beş projede, farklı dönemlerde. En büyüğü 218 kişi"
       }
     ],
     "highlights": [
       {
-        "title": "Bütçe ve maliyet optimizasyonu",
-        "text": "Yedi projede değer mühendisliği, metraj–hakediş kontrolü ve çakışma analiziyle toplam 9,8M+ EUR tasarruf."
+        "title": "Bütçe ve maliyet kontrolü",
+        "text": "Yedi projede bildirilen tasarrufların toplamı 9,8M+ EUR. Değer mühendisliği önerileri, metraj–hakediş kontrolü ve imalat öncesi çakışma incelemesiyle."
       },
       {
         "title": "Proje ölçeği",
-        "text": "Al Khor Otoyolu (1,95 milyar EUR), Folkart Mona Mavişehir (374 milyon EUR), Tual Adalar ve Abdi İbrahim ULMP ASRS projeleriyle 2 milyar euroyu aşan proje büyüklüğünde görev."
+        "text": "Al Khor Otoyolu (1,95 milyar EUR), Folkart Mona Mavişehir (374 milyon EUR), Tual Adalar ve Abdi İbrahim ULMP otomatik deposu dahil, toplam büyüklüğü 2 milyar euroyu aşan projelerde görev."
       },
       {
         "title": "Teklif ve ihale",
-        "text": "Afrika ağırlıklı olmak üzere Avrupa, Asya ve Rusya'daki uluslararası ihalelerde ihale tespiti, BOQ fiyatlandırması, yerel taşeron ve JV anlaşmaları ile teklif paketinin hazırlanması."
+        "text": "Afrika ağırlıklı olmak üzere Avrupa, Asya ve Rusya'daki ihalelerde iş kalemleri ve miktar cetvelinin (BOQ) fiyatlandırılması, yerel taşeron ve ortak girişim görüşmeleri, teklif dosyasının hazırlanması."
       },
       {
         "title": "Taşeron yönetimi",
-        "text": "84 taşeronun hakediş, sözleşme ve ilerleme süreçleri ERP üzerinden sıfır hatayla yürütüldü."
+        "text": "84 taşeronun aylık hakedişlerinde ilerleme miktarı, ataşman ve kesintiler SAP üzerinde sırayla kontrol edildi."
       }
     ],
     "experience": [
@@ -79,7 +79,7 @@
         "role": "Saha Operasyonları Süpervizörü",
         "start": "2026-05",
         "end": null,
-        "text": "Abdi İbrahim ULMP otomatik depo (ASRS) projesi başta olmak üzere depo raf sistemleri projelerinde saha operasyonlarının yönetimi: 15,5 milyon EUR bütçeli, 55.000 palet kapasiteli ASRS kurulumunda 107 kişilik montaj ekiplerinin planlanması ve koordinasyonu, tolerans ve kalite takibi, proje ve müşteri ekipleriyle saha koordinasyonu.",
+        "text": "Abdi İbrahim ULMP otomatik depo projesinde saha operasyonlarının yönetimi: 15,5 milyon EUR bütçeli, 55.000 palet kapasiteli kurulumda 107 kişilik montaj ekiplerinin planlanması ve koordinasyonu, tolerans ve kalite takibi, müşteri ve proje ekipleriyle saha koordinasyonu; proje kabul hazırlığında.",
         "tags": [
           "Depo raf sistemleri",
           "Saha operasyonları",
@@ -95,7 +95,11 @@
         ],
         "scene": "racks",
         "coord": "41.01°N 28.98°E",
-        "project": "Abdi İbrahim ULMP otomatik depo (ASRS) projesi — İstanbul",
+        "project": "Abdi İbrahim ULMP otomatik depo (AS/RS) projesi — İstanbul",
+        "h": "Abdi İbrahim otomatik deposunda raf montajı",
+        "lede": "55.000 paletlik depoda günlük montaj sırasını sahaya ulaşan parçalara göre belirliyorum. Her bölümde aks, kot ve ankraj ölçülerini kontrol ediyor, teslim öncesi açık işleri müşteri ekibiyle paylaşıyorum.",
+        "desc": "55.000 paletlik otomatik depoda sevkiyat sırası, raf montajı ve tolerans kontrolleri nasıl planlanıyor?",
+        "status": "kabul-hazirligi",
         "kpis": [
           [
             "15,5M EUR",
@@ -120,17 +124,17 @@
           "Statik proje ve yerleşim planına göre aks, kot ve ankraj kontrolleri; dikme, kiriş ve bağlantı elemanlarında montaj toleranslarını denetleme.",
           "Malzemeyi sahada karşılama, eksik ve hasarlı parçayı montajdan önce tespit edip tedarikçiye iade ve tamamlama sürecini yürütme; stok mutabakatı.",
           "Forklift ve platform gibi saha ekipmanlarının montaj sırasına göre planlanması; mekanik ve otomasyon ekipleriyle ara yüz koordinasyonu.",
-          "Müşteri ve proje yönetimine ilerleme raporlaması; teslim öncesi kontrol listeleriyle kabulü tek turda kapatma."
+          "Müşteri ve proje yönetimine ilerleme raporlaması; ilk kabul incelemesinden önce açık maddeleri gidermek için teslim öncesi kontrol listeleri."
         ],
         "team": 107,
         "sources": [],
         "budget_eur": 15500000,
         "budget_note": null,
         "case": {
-          "challenge": "Abdi İbrahim ULMP otomatik deposunda raf sistemi, binanın kendisini taşıyan yüksek bir çelik yapı. 15,5 milyon EUR bütçeli, 55.000 palet kapasiteli kurulumda montaj, sevkiyat sırasına bağlı ilerliyor; aks, kot ve ankraj toleranslarındaki küçük bir sapma bile stacker crane devreye almasını ve kabulü geciktirebiliyor.",
-          "approach": "Montaj programını sevkiyat sırasına göre kurdu ve ekiplerin günlük iş emirlerini buna bağladı. Malzemeyi sahada karşılayıp eksik ve hasarlı parçayı montajdan önce ayırdı, iade ve tamamlamayı tedarikçiyle aynı gün başlattı. Toleransları her bölümde montaj ilerlerken ölçtü; teslim öncesi kontrol listelerini müşteri ekibiyle önceden paylaştı.",
-          "result": "Eksik ve hasarlı parça montaj başlamadan yakalandığı için ekipler malzeme beklemeden çalıştı ve sökme–yeniden montaj yapılmadı. Stok mutabakatı sahada güncel tutuldu; kabul, teslim öncesi kontrol listeleriyle tek turda kapatılacak şekilde yürüyor.",
-          "lesson": "Raf montajında maliyetin büyük kısmı malzemede değil beklemede ve yeniden işte kaybediliyor. Parçayı montajdan önce, toleransı montaj sırasında kontrol etmek ikisini birden önlüyor."
+          "challenge": "Abdi İbrahim ULMP otomatik deposunda raf sistemi, çatıyı ve cepheyi de taşıyan yüksek bir çelik yapı. 15,5 milyon EUR bütçeli, 55.000 palet kapasiteli kurulumda montaj, sevkiyat sırasına bağlı ilerliyor. Aks, kot ve ankraj toleranslarındaki küçük bir sapma bile istif makinesinin devreye alınmasını ve kabulü geciktirebiliyor.",
+          "approach": "Montaj programını sevkiyat sırasına göre kurdum ve ekiplerin günlük iş emirlerini buna bağladım. Malzemeyi sahada karşılayıp eksik ve hasarlı parçayı montajdan önce ayırıyor, iade ve tamamlamayı tedarikçiyle aynı gün başlatıyorum. Toleransları her bölümde montaj ilerlerken ölçüyoruz. Kontrol listelerini teslimden önce müşteri ekibiyle paylaşıyorum.",
+          "result": "Eksik ve hasarlı parçaları montaj başlamadan ayırabiliyoruz; stok mutabakatı sahada güncel tutuluyor. Proje kabul hazırlığında. İlk kabul incelemesinden önce açık maddeleri gidermeyi hedefliyoruz.",
+          "lesson": "Eksik parça ekibi bekletir. Geç fark edilen ölçü hatası ise söküm ve yeniden montaj gerektirebilir. Parçayı montajdan önce, toleransı montaj sırasında kontrol etmek bu iki riski azaltıyor."
         },
         "saving_eur": 230000
       },
@@ -140,7 +144,7 @@
         "role": "Teklif, İhale ve İş Geliştirme Danışmanı (harici)",
         "start": "2024-05",
         "end": null,
-        "text": "1967'den bu yana 20'yi aşkın ülkede 300'ü aşkın proje tamamlayan, 2010'dan beri ENR'nin dünyanın en büyük uluslararası kontraktörleri listesinde yer alan ve Türkiye'nin sayılı müteahhitlerinden Metag Holding'de diğer görevlere paralel harici danışmanlık. Teklif ve ihale sürecinin tüm aşamalarını yürütüyor: uygun ihalelerin tespiti ve ihale evrakının analizi, yerel taşeron ve ortak girişim (JV) anlaşmalarıyla iş geliştirme, BOQ fiyatlandırması ve ihale paketinin hazırlanması. İhaleler Afrika ağırlıklı olmak üzere Avrupa, Asya ve Rusya'da sürüyor.",
+        "text": "Diğer görevlere paralel dış danışmanlık. Metag Holding 1967'de kuruldu ve ENR'nin uluslararası yükleniciler listesinde yer alıyor; uygun ihalelerin tespiti ve ihale evrakının incelenmesi, yerel taşeron ve ortak girişim (JV) görüşmeleri, iş kalemleri ve miktar cetvelinin (BOQ) fiyatlandırılması ve teklif dosyasının hazırlanması. İhaleler Afrika ağırlıklı olmak üzere Avrupa, Asya ve Rusya'da sürüyor.",
         "tags": [
           "İhale ve teklif",
           "İş geliştirme",
@@ -157,14 +161,17 @@
         "scene": "tender",
         "coord": "39.93°N 32.86°E",
         "project": "Afrika, Avrupa, Asya ve Rusya ihaleleri — teklif ve iş geliştirme",
+        "h": "Uluslararası yapım ihalelerinde teklif hazırlığı",
+        "lede": "Metag’a dışarıdan danışmanlık veriyorum. İhale dosyasındaki iş kalemlerini yerel tekliflerle karşılaştırıyor, ortakların üstleneceği işleri fiyatlandırmadan önce netleştiriyorum.",
+        "desc": "Uluslararası ihalelerde Metag için yerel teklifler, ortak girişim kapsamı ve iş kalemleri nasıl değerlendiriliyor?",
         "kpis": [
           [
             "600M+ EUR",
-            "teklif verilen ihale hacmi"
+            "teklif sunulan ihalelerin toplam değeri"
           ],
           [
             "40+",
-            "yönetilen taşeron teklifi"
+            "incelenen alt yüklenici teklifi"
           ],
           [
             "1,2M+ EUR",
@@ -177,22 +184,22 @@
         ],
         "image": "",
         "details": [
-          "Metag'ın referans ve yeterliliklerine uygun ihalelerin tespiti; ulusal ve uluslararası ihale duyurularını tarayıp git/gitme kararı için ön değerlendirme.",
+          "Metag'ın referans ve yeterliliklerine uygun ihalelerin tespiti; ulusal ve uluslararası ihale duyurularını tarayıp teklife girme kararı için ön değerlendirme.",
           "İhale evrakının (idari ve teknik şartname, sözleşme taslağı, finansman koşulları) analizi; kapsam, risk ve yeterlilik listesinin çıkarılması.",
           "İş geliştirme: hedef ülkelerde yerel taşeron, tedarikçi ve ortak girişim (JV) adaylarının belirlenmesi; iş bölümü ve ön anlaşma görüşmeleri.",
-          "BOQ fiyatlandırması: paftalardan metraj ve poz bazlı birim fiyat analizi; malzeme, işçilik ve makine girdilerini yerel piyasa rayiçleriyle doğrulama.",
+          "İş kalemleri ve miktar cetvelinin fiyatlandırması: paftalardan metraj ve poz bazlı birim fiyat analizi; malzeme, işçilik ve makine girdilerini yerel piyasa rayiçleriyle doğrulama.",
           "Taşeron ve tedarikçi tekliflerini aynı kapsam tablosunda teknik ve ticari karşılaştırma; nakit akışı ve kâr-zarar senaryolarıyla teklif fiyatı ve risk payı için karar tablosu.",
-          "Teknik ve mali teklif, yeterlilik ve teminat evrakıyla ihale paketini eksiksiz ve süresinde hazırlayıp teslim etme."
+          "Teknik ve mali teklif, yeterlilik ve teminat evrakıyla teklif dosyasını hazırlayıp son tarihten önce teslim etme."
         ],
         "team": null,
         "sources": [],
         "budget_eur": null,
         "budget_note": null,
         "case": {
-          "challenge": "Metag, Afrika ağırlıklı olmak üzere Avrupa, Asya ve Rusya'da kamu kurumlarının ve uluslararası finans kuruluşlarının altyapı ve üstyapı ihalelerine giriyor. Teklif süresi kısa, kapsam geniş; her ülkede doğru yerel taşeronu ve ortağı bulmak gerekiyor ve kapsam dışı kalan tek bir kalem kazanılan ihaleyi zarara çevirebiliyor.",
-          "approach": "Uygun ihaleleri erken tespit etti, ihale evrakını analiz ederek kapsam ve risk listesini çıkardı. Hedef ülkede yerel taşeron ve JV adaylarıyla ön görüşmeleri yürütüp iş bölümünü teklif öncesinde netleştirdi. Paftalardan metrajı alıp BOQ'yu yerel rayiçlerle fiyatlandırdı, taşeron ve tedarikçi tekliflerini aynı kapsam tablosuna oturttu. Sonucu yaklaşık maliyet, nakit akışı ve kâr-zarar senaryolarıyla tek bir karar tablosunda topladı ve ihale paketini teslime hazırladı.",
-          "result": "Üst yönetim teklif fiyatına, risk payına ve ortaklık yapısına aynı kapsama oturtulmuş ve senaryolarla sınanmış verilerle karar veriyor. İhale paketleri yeterlilik ve teminat evraklarıyla birlikte eksiksiz ve süresinde teslim ediliyor.",
-          "lesson": "İhalede en pahalı hata yanlış birim fiyat değil, görülmeyen kapsam. Teklifleri aynı tabloya oturtmak pazarlıktan önce paranın nerede kaçtığını gösteriyor."
+          "challenge": "Metag, Afrika ağırlıklı olmak üzere Avrupa, Asya ve Rusya'da kamu kurumlarının ve uluslararası finans kuruluşlarının ihalelerine giriyor. Teklif süresi kısa, kapsam geniş. Her ülkede yerel taşeron ve ortak bulmak gerekiyor; fiyatlandırılmamış tek bir iş kalemi kazanılan ihaleyi zarara çevirebilir.",
+          "approach": "İhale evrakını inceleyip kapsam ve risk listesini çıkarıyorum. Hedef ülkede yerel taşeron ve ortak adaylarıyla görüşüyor, iş bölümünü fiyatlandırmadan önce netleştiriyorum. Metrajı paftalardan alıp iş kalemlerini yerel fiyatlarla hesaplıyor, taşeron ve tedarikçi tekliflerini aynı kapsam tablosunda karşılaştırıyorum.",
+          "result": "Yönetim teklif fiyatına, risk payına ve ortaklık yapısına aynı kapsama getirilmiş tekliflerle karar veriyor. Teklif dosyasında yeterlilik ve teminat belgeleri de aynı kontrol listesinden izleniyor.",
+          "lesson": "İhalede gözden kaçan bir iş kalemi, yanlış birim fiyattan daha pahalıya gelebilir. Teklifleri aynı tabloya yazınca eksik kapsamı pazarlıktan önce görebiliyorsunuz."
         },
         "saving_eur": 1200000
       },
@@ -202,9 +209,9 @@
         "role": "Kaba İnşaat Şefi",
         "start": "2025-04",
         "end": "2026-05",
-        "text": "374 milyon EUR yatırım bedelli, 7 bloklu premium konut projesi Folkart Mona Mavişehir'de binaların kaba yapısından sorumlu kaba inşaat şefi. 5 mühendis dahil 93 kişilik ekiple temel, kalıp, donatı ve beton imalatlarını yönetti; taşeron metraj ve hakediş kontrollerini, Dünya Bankası kriterlerine uygun ilerleme, kalite ve çevre raporlamasını yürüttü. Yapı denetim firması ve yerel otoritelerle resmî süreçleri koordine etti.",
+        "text": "374 milyon EUR yatırım bedelli, 7 bloktan oluşan konut projesi Folkart Mona Mavişehir'de kaba yapıdan sorumlu kaba inşaat şefi. 5 mühendis dahil 93 kişilik ekiple temel, kalıp, donatı ve beton imalatlarını yönetti; taşeron metraj ve hakediş kontrollerini, Dünya Bankası kriterlerine göre ilerleme, kalite ve çevre raporlarını yürüttü. İlgili imalat başlamadan yapı denetim ve başvuru tarihlerini planladı.",
         "tags": [
-          "Premium konut",
+          "Konut",
           "Kaba inşaat",
           "Betonarme",
           "Primavera P6"
@@ -220,6 +227,9 @@
         "scene": "mixed",
         "coord": "38.42°N 27.14°E",
         "project": "Folkart Mona Mavişehir — Karşıyaka, İzmir",
+        "h": "Yedi blokta kaba yapı programı",
+        "lede": "Mavişehir’deki yedi blokta temel, kalıp, donatı ve beton işlerini 93 kişilik ekiple yürüttüm. Her hafta kritik yolu kontrol ederek gecikme riski olan bloklara ekip ve ekipman ayırdım.",
+        "desc": "Mavişehir’de yedi blokta kaba yapı imalatlarını, haftalık iş programını ve taşeron metrajlarını nasıl takip ettim?",
         "kpis": [
           [
             "374M EUR",
@@ -235,23 +245,23 @@
           ],
           [
             "7",
-            "blok premium konut"
+            "bloktan oluşan konut projesi"
           ]
         ],
         "image": "",
         "details": [
           "980 fore kazık ve 4.700 jet grout kolonlu zemin iyileştirmesi üzerine oturan 7 bloğun kaba yapı (kalıp, donatı, beton) imalatlarını blok bazında günlük ve haftalık planlama.",
           "Primavera P6'da blok bazlı iş programı; malzeme tedariki ve taşeron mobilizasyonunu programa bağlayarak blokların birbirini beklemesini önleme.",
-          "Taşeron metraj ve hakediş kontrolleri; poz tanımı ve ölçü kuralı uyuşmazlıklarını hakediş masasına gelmeden sahada çözme.",
+          "Taşeron metraj ve hakediş kontrolleri; poz tanımı ve ölçü kuralından doğan miktar farklarını hakediş dosyası hazırlanmadan önce sahada çözme.",
           "İmalat kabul ve kalite kontrolleri; uygunsuzlukları fotoğraflı ve konumlu listeyle kapatarak tekrar eden hataları ekip eğitimine geri besleme.",
-          "Dünya Bankası kriterlerine uygun ilerleme, kalite ve çevre raporları; denetimlerde eksik kayıt bırakmayan doküman düzeni.",
+          "Dünya Bankası kriterlerine göre ilerleme, kalite ve çevre raporları; denetimde istenen kayıtların önceden dosyalanması.",
           "Statik ve mimari proje ekipleriyle kaba yapı detaylarının (döşeme boşlukları, ankrajlar, tesisat geçişleri) koordinasyonu; yapı denetim, belediye ve altyapı kurumlarıyla resmî süreçler."
         ],
         "case": {
-          "challenge": "374 milyon EUR yatırım bedelli Folkart Mona Mavişehir'de 7 bloğun kaba yapısı aynı anda ilerliyordu. 5 mühendis dahil 93 kişilik ekiple programı tutturmak, taşeron metraj ve hakedişlerini kontrol altında tutmak ve Dünya Bankası raporlama beklentilerini karşılamak gerekiyordu.",
-          "approach": "İş programını Primavera P6'da güncel tuttu ve kritik hattı haftalık izledi; gecikme riski görülen kalemlere ekip ve ekipmanı önceden kaydırdı. Taşeron imalatlarını kabul ve kalite kontrolleriyle kapattı, yapı denetim ve yerel kurumlarla resmî süreçleri programın önünde yürüttü. Taşeron metraj ve hakediş uyuşmazlıklarını hakediş masasına gelmeden sahada çözdü.",
-          "result": "Blok bazlı iş programı malzeme tedariki ve taşeron mobilizasyonuna bağlandı; bloklar birbirini beklemeden ilerledi. İlerleme, kalite ve çevre raporları Dünya Bankası formatlarında düzenli teslim edildi.",
-          "lesson": "Kritik hattı korumanın yolu, kaynağı gecikme ortaya çıktıktan sonra değil, risk görüldüğü hafta kaydırmak. Metraj uyuşmazlığı da aynı mantıkla sahada, hakediş masasına gelmeden çözülünce maliyet kontrolde kalıyor."
+          "challenge": "374 milyon EUR yatırım bedelli Folkart Mona Mavişehir'de 7 bloğun kaba yapısı aynı anda ilerliyordu. 5 mühendis dahil 93 kişilik ekiple programı izlemek, taşeron metraj ve hakedişlerini kontrol etmek ve Dünya Bankası raporlarını hazırlamak gerekiyordu.",
+          "approach": "İş programını Primavera P6'da güncel tuttum ve kritik yolu her hafta kontrol ettim. Gecikme riski gördüğüm bloklara ekip ve ekipmanı önceden ayırdım. İlgili imalat başlamadan denetim ve başvuru tarihlerini planladım. Hakediş dosyasını hazırlamadan önce miktar farklarını taşeronla sahada çözdük.",
+          "result": "Blok bazlı iş programı malzeme tedariki ve taşeron mobilizasyonuna bağlandı; hangi bloğun neyi beklediği haftalık programda görünüyordu. İlerleme, kalite ve çevre raporlarını Dünya Bankası formatlarında düzenli teslim ettik.",
+          "lesson": "Kaynağı gecikme ortaya çıktıktan sonra değil, riski gördüğünüz hafta kaydırın. Metraj farkını da ölçü kolayca tekrarlanabiliyorken sahada çözmek hakediş dosyasını kısaltıyor."
         },
         "team": 93,
         "sources": [
@@ -274,7 +284,7 @@
         "role": "Şantiye Şefi",
         "start": "2024-05",
         "end": "2025-04",
-        "text": "Auckland North Shore'da 5 katlı Beach ve 4 katlı Cavalli binalarından oluşan ultra premium konut kompleksi Beach and Cavalli Apartments'ın saha operasyonları. NZBC'ye uygun imalatlarda 157 kişilik yerel ve yabancı ekibin BIM ve Procore üzerinden teknik koordinasyonu; metraj, bütçe ve tedarik ERP ile kontrol edilerek malzeme israfı en aza indirildi.",
+        "text": "Auckland North Shore'da kısmen ortak bodrumlu iki konut binasının (5 katlı Beach, 4 katlı Cavalli) saha operasyonları. NZBC'ye göre yürütülen imalatlarda 157 kişilik yerel ve yabancı ekibin BIM ve Procore üzerinden teknik koordinasyonu; fazla siparişi önlemek için satın alma miktarlarını modelden alınan metrajla karşılaştırma, bütçe takibini ERP üzerinde yürütme.",
         "tags": [
           "NZ Building Code",
           "BIM",
@@ -291,6 +301,9 @@
         "scene": "house",
         "coord": "36.85°S 174.76°E",
         "project": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
+        "h": "Auckland’da iki binanın saha koordinasyonu",
+        "lede": "Beach ve Cavalli binalarının bodrumu kısmen ortaktı. İş sırasını belirlerken ekiplerin aynı alanda çalışacağı tarihleri ve belediyenin denetim randevularını programa işledim.",
+        "desc": "Auckland’da iki konut binasının imalatlarını belediye denetimleri, model kontrolleri ve malzeme siparişleriyle nasıl eşleştirdim?",
         "kpis": [
           [
             "40M EUR",
@@ -306,26 +319,26 @@
           ],
           [
             "5 + 4",
-            "katlı iki bina, ortak bodrum"
+            "katlı iki bina, kısmen ortak bodrum"
           ]
         ],
         "image": "",
         "details": [
-          "Konut imalatlarını NZBC ve onaylı projelere göre yürütme; building consent ve belediye inspection randevularını iş programına sabit kilometre taşı olarak işleme.",
-          "BIM modelinde disiplinler arası çakışma kontrolü; çakışmaları imalattan önce RFI ile kapatma, Procore'da RFI, doküman ve saha kayıtlarını tek yerde tutma.",
+          "Konut imalatlarını NZBC ve onaylı projelere göre yürütme; yapı izni (building consent) sürecini ve belediye denetimlerinin tarihlerini iş programına işleme.",
+          "BIM modelinde disiplinler arası çakışma kontrolü; çakışmalar için bilgi talebi (RFI) açma ve yanıtları Procore'da izleme.",
           "Çok uluslu ekiplerin ve alt yüklenicilerin günlük iş planlaması; ara yüz işlerini (kaba–ince, tesisat–kaplama) sıralayarak bekleme sürelerini azaltma.",
-          "ERP üzerinden metraj, bütçe ve satın alma takibi; sipariş miktarlarını model metrajıyla eşleştirerek malzeme fire ve fazla siparişi düşürme.",
-          "Kısmen ortak bodrum üzerinde yükselen iki binanın imalat sırası ve saha lojistiğinin birlikte planlanması; penthouse katlarındaki premium detayların teslim öncesi kontrolü."
+          "ERP üzerinden metraj, bütçe ve satın alma takibi; sipariş miktarlarını model metrajıyla karşılaştırarak fazla siparişi önleme.",
+          "Kısmen ortak bodrum üzerinde yükselen iki binanın imalat sırasını ve saha lojistiğini birlikte planlama; çatı katı dairelerinin teslim öncesi kontrolü."
         ],
         "team": 157,
         "sources": [],
         "budget_eur": null,
         "budget_note": null,
         "case": {
-          "challenge": "Beach and Cavalli Apartments'ta imalatlar Yeni Zelanda yapı yönetmeliğine (NZBC) ve belediye denetimlerine bağlı ilerliyordu. Kısmen ortak bodrum üzerinde yükselen iki bina, yerel ve yabancı ekipler, alt yükleniciler ve tasarım disiplinleri arasındaki ara yüz işleri bekleme ve malzeme fazlası riskini artırıyordu.",
-          "approach": "Building consent ve belediye inspection randevularını iş programına sabit kilometre taşı olarak işledi. Disiplinler arası çakışmaları BIM modelinde imalattan önce bulup RFI ile kapattı; RFI, doküman ve saha kayıtlarını Procore'da tek yerde tuttu. ERP'deki sipariş miktarlarını model metrajıyla eşleştirdi ve ara yüz işlerini sıralayarak ekiplerin birbirini beklemesini azalttı.",
-          "result": "Çakışmalar sahaya inmeden çözüldüğü için yeniden iş azaldı. Sipariş miktarları model metrajına bağlandığı için malzeme firesi ve fazla sipariş düştü; bütçe ve satın alma ERP üzerinden izlenebilir kaldı.",
-          "lesson": "Model metrajı ile sipariş miktarını eşlemek, sahada israfı önlemenin en ucuz yolu. Denetim randevularını programın parçası yapmak da beklemeyi plana çeviriyor."
+          "challenge": "Beach and Cavalli Apartments'ta imalatlar Yeni Zelanda yapı yönetmeliğine (NZBC) ve belediye denetimlerine bağlı ilerliyordu. İki binanın bodrumu kısmen ortaktı. Yerel ve yabancı ekiplerin aynı alana aynı gün girmesi bekleme, yanlış miktar ise fazla malzeme demekti.",
+          "approach": "Yapı izni (building consent) sürecini ve belediye denetimlerinin tarihlerini iş programına işledim. Disiplinler arası çakışmaları BIM modelinde imalattan önce aradım; bulduklarım için bilgi talebi (RFI) açtım ve yanıtları Procore'da izledim. Fazla siparişi önlemek için satın alma miktarlarını modelden aldığım metrajla karşılaştırdım.",
+          "result": "Yanıtı beklenen RFI'lar ve denetim tarihleri aynı programda görünüyordu; ekiplerin sırasını buna göre değiştirebildik. Siparişler model metrajına, bütçe ve satın alma kayıtları ERP'ye bağlıydı.",
+          "lesson": "Siparişten önce model metrajına bakmak, sahada artan malzemeyi azaltmanın ucuz bir yolu. Denetim randevusunu programa yazınca bekleme süresi önceden planlanabiliyor."
         },
         "saving_eur": 420000
       },
@@ -335,7 +348,7 @@
         "role": "Planlama ve Hakediş Mühendisi",
         "start": "2023-04",
         "end": "2024-05",
-        "text": "555 konutlu, 6 bloklu Emlak Konut projesi Tual Adalar'ın (Kartal) planlama ve hakediş süreçleri. Emlak Konut ile resmî yazışma ve evrak işlerini, mukayeseli keşif, iş programı hazırlama ve güncelleme süreçlerini yürüttü; 84 taşeronun sözleşme, ilerleme ve hakediş dosyalarını SAP ERP üzerinde sıfır hatayla onaya taşıdı. Mimari–statik çakışmaların erken tespiti ve değer mühendisliğiyle 700.000 EUR net tasarruf sağladı.",
+        "text": "555 konutlu, 6 bloklu Emlak Konut projesi Tual Adalar'ın (Kartal) planlama ve hakediş süreçleri. Emlak Konut ile resmî yazışmaları, mukayeseli keşifleri ve iş programının aylık güncellemesini yürüttü; 84 taşeronun sözleşme, ilerleme ve hakediş dosyalarını SAP ERP üzerinde kontrol edip onaya sundu. Mimari–statik çakışmaların erken tespiti ve değer mühendisliği önerileriyle proje için bildirilen tasarruf 700.000 EUR.",
         "tags": [
           "Teknik ofis",
           "Hakediş",
@@ -353,6 +366,9 @@
         "scene": "plan",
         "coord": "41.01°N 28.98°E",
         "project": "Tual Adalar (Emlak Konut) — Kartal, İstanbul",
+        "h": "Tual Adalar’da 84 taşeronun hakediş takibi",
+        "lede": "Her ay 84 taşeronun ilerleme kayıtlarını sözleşme ve ataşmanlarla karşılaştırdım. SAP’de ortak maliyet kodları kullanarak hakediş ile satın alma kayıtlarını eşleştirdim.",
+        "desc": "Tual Adalar’da 84 taşeronun hakediş kayıtlarını imzalı ataşmanlarla ve SAP maliyet kodlarıyla nasıl izledim?",
         "kpis": [
           [
             "126M EUR",
@@ -360,7 +376,7 @@
           ],
           [
             "84",
-            "yönetilen taşeron"
+            "taşeronun hakedişi"
           ],
           [
             "700K EUR",
@@ -376,15 +392,15 @@
           "Emlak Konut ile resmî yazışmalar, onay ve evrak süreçleri; işveren talimatlarını ve onaylarını kayıt altında takip etme.",
           "Mukayeseli keşif: proje değişikliklerinde sözleşme keşfiyle yeni keşfi kalem bazında karşılaştırma; artış–azalış ve yeni birim fiyat hesapları.",
           "İş programının hazırlanması ve aylık güncellenmesi; ilerleme ölçümü ve nakit akışı tahmini.",
-          "84 taşeronun sözleşme, ataşman ve aylık hakedişlerini SAP ERP'de tek kontrol akışına bağlayarak taşeron hakediş yönetimi; mükerrer ödeme ve metraj aşımını onaydan önce yakalayarak sıfır hatalı onay.",
-          "Mimari ve statik paftaları karşılaştırmalı kontrol ederek çakışmaları imalattan önce tespit etme; değer mühendisliği önerileriyle 700.000 EUR net tasarruf.",
+          "84 taşeronun aylık hakedişlerinde ilerleme miktarı, ataşman ve kesintileri SAP ERP üzerinde sırayla kontrol etme; mükerrer ödeme ve metraj aşımını onaydan önce ayırma.",
+          "Mimari ve statik paftaları karşılaştırarak çakışmaları imalattan önce tespit etme; değer mühendisliği önerileriyle bildirilen 700.000 EUR tasarruf.",
           "SAP ERP'de satın alma talepleri ve maliyet kodlaması; aylık bütçe–gerçekleşen raporlarıyla sapmaları sipariş aşamasında görünür kılma."
         ],
         "case": {
-          "challenge": "555 konutlu, 6 bloklu Tual Adalar'da işverenle yazışmalar, proje değişikliklerinin mukayeseli keşifleri, iş programı ve 84 taşeronun sözleşme, ilerleme ve hakediş dosyaları her ay aynı takvime sıkışıyordu. Tek bir hatalı hakediş hem nakit akışını hem de taşeron ilişkisini bozabiliyordu.",
-          "approach": "Hakediş, sözleşme ve satın alma kayıtlarını SAP ERP üzerinde aynı maliyet kodlarına bağladı; her taşeron için ilerleme ölçümü, ataşman ve kesinti kontrolü tek bir akışta yapıldı. Proje değişikliklerini mukayeseli keşifle işverene sundu, iş programını her ay güncelledi. Paralel olarak mimari ve statik projeleri karşılaştırıp çakışmaları imalattan önce işaretledi ve her biri için değer mühendisliği alternatifi hazırladı.",
-          "result": "84 taşeronun hakedişleri sıfır hatayla onaylandı. Erken tespit edilen çakışmalar ve değer mühendisliği önerileriyle 700.000 EUR net tasarruf sağlandı; aylık bütçe–gerçekleşen raporları yönetime düzenli veri sağladı.",
-          "lesson": "Hakediş hatası çoğu zaman hesapta değil, kayıtlar arasındaki kopuklukta doğuyor. Sözleşme, ölçüm ve maliyet kodu aynı yerde buluştuğunda kontrol bir alışkanlığa dönüşüyor."
+          "challenge": "555 konutlu, 6 bloklu Tual Adalar'da işverenle yazışmalar, proje değişikliklerinin mukayeseli keşifleri ve 84 taşeronun dosyaları birlikte yürüyordu. Her ay hem iş programını güncelliyor hem de hakediş dosyalarını hazırlıyordum. Hatalı bir hakediş hem nakit akışını hem de taşeronla ilişkiyi bozabilirdi.",
+          "approach": "Hakediş, sözleşme ve satın alma kayıtlarını SAP ERP üzerinde aynı maliyet kodlarına bağladım. Her dosyada ilerleme miktarını, ataşmanı ve kesintileri sırayla kontrol ettim. Proje değişikliklerini mukayeseli keşifle işverene sundum. Mimari ve statik projeleri karşılaştırıp çakışmaları imalattan önce işaretledim, uygun olanlara değer mühendisliği alternatifi hazırladım.",
+          "result": "Kontrollerini tamamladığım dosyaları onaya sundum. Çakışmaların erken görülmesi ve değer mühendisliği önerileriyle proje için bildirilen tasarruf 700 bin avro. Aylık bütçe–gerçekleşen raporları yönetime aynı maliyet kodlarıyla gitti.",
+          "lesson": "Hakedişte gördüğüm farkların çoğu çarpma hatası değil, kayıtlar arasındaki uyumsuzluktu. Sözleşme, ölçüm ve maliyet kodu aynı satırda durunca eksik olan hemen görünüyor."
         },
         "team": null,
         "sources": [
@@ -408,7 +424,7 @@
         "role": "Saha Mühendisi",
         "start": "2022-05",
         "end": "2023-04",
-        "text": "1,95 milyar EUR bedelli, 34 km'lik Al Khor Otoyolu projesinde saha imalatlarını ve kalite denetimlerini yürüttü. 218 kişilik ağır iş makinesi, asfalt ve toprak işleri ekibini yönetti; imalatların FIDIC şartnamelerine tam uyumunu sağladı, kök neden analizi ve DÖF süreçlerini kalite sistemine entegre etti.",
+        "text": "1,95 milyar EUR sözleşme bedelli, 34 km'lik Al Khor Otoyolu projesinde saha imalatlarını ve kalite denetimlerini yürüttü. İş makinesi operatörleriyle asfalt ve toprak işlerinde çalışan toplam 218 kişiyi yönetti; sözleşmedeki bildirimleri ve proje teknik şartnamesindeki kabul koşullarını takip etti, uygunsuzluklarda kök neden analizi yaptı.",
         "tags": [
           "Otoyol",
           "FIDIC",
@@ -424,6 +440,9 @@
         "scene": "highway",
         "coord": "25.29°N 51.53°E",
         "project": "Al Khor Otoyolu — Doha, Katar",
+        "h": "Al Khor Otoyolu’nda günlük imalat ve kalite takibi",
+        "lede": "Toprak işleri ve asfalt ekiplerinin vardiyalarını günlük üretim hedeflerine göre planladım. Numune ve muayene sırasını da programa ekledim. Böylece bir sonraki imalatın hangi kontrolü beklediğini görebildik.",
+        "desc": "Doha’daki Al Khor Otoyolu’nda ekip planını, günlük imalat hedeflerini ve kalite kontrollerini nasıl koordine ettim?",
         "kpis": [
           [
             "1,95 mlr EUR",
@@ -446,16 +465,16 @@
         "details": [
           "Toprak işleri, alt temel, asfalt kaplama ve sanat yapısı imalatlarını günlük miktar hedefleriyle yürütme; gerçekleşen verimi programla her gün karşılaştırma.",
           "Ağır iş makinesi filosu ve ekiplerin vardiya planlaması; imalat sırasını yeniden düzenleyerek makinelerin boşta bekleme süresini azaltma.",
-          "İmalat sırası, makine verimi ve yeniden işin azaltılmasıyla toplam 5M+ EUR tasarruf.",
-          "FIDIC ve proje şartnamelerine göre muayene ve test planı (ITP); numune, laboratuvar ve danışmanla imalat kabulleri.",
+          "İmalat sırası ve makine planının iyileştirilmesi, hatalı imalatların tekrarlanmasının azaltılmasıyla bildirilen toplam 5M+ EUR tasarruf.",
+          "Proje teknik şartnamesine göre muayene ve test planı (ITP); muayene taleplerini imalat sırasına göre iletme, numune ve laboratuvar takibi.",
           "Uygunsuzluklarda kök neden analizi ve DÖF; tekrar eden hataları kalite sistemine ve ekip talimatlarına geri besleme.",
           "Çok uluslu ekiplerle İngilizce saha yönetimi, günlük raporlar ve puantaj."
         ],
         "case": {
-          "challenge": "1,95 milyar EUR bedelli, 34 km'lik Al Khor Otoyolu projesinde toprak işleri, alt temel, asfalt ve sanat yapıları; ağır iş makineleri ve çok uluslu ekiplerle, Körfez iklim koşullarında yürüyordu. Danışman, imalatların FIDIC ve proje şartnamelerine tam uyumunu bekliyordu.",
-          "approach": "Ağır iş makinesi ve ekip planını günlük imalat miktarlarına göre kurdu; test, numune ve muayeneleri imalat sırasına bağlayarak kabulleri bekletmeden aldı. Her uygunsuzluk için kök neden analizi yaptı ve düzeltici-önleyici faaliyetleri (DÖF) kalite sistemine işleyerek kapanana kadar takip etti.",
-          "result": "İmalatlar FIDIC şartnamelerine %100 uyumla kabul edildi; testlerin imalat sırasına bağlanması ve makine planının iyileştirilmesiyle 5M+ EUR tasarruf sağlandı. Kök neden analizi ve DÖF süreçleri kalite sisteminin kalıcı parçası oldu.",
-          "lesson": "Ağır işlerde tekrar eden bir hatayı kök nedenine kadar izlemek, yeniden işi ve onun maliyetini birlikte azaltıyor."
+          "challenge": "1,95 milyar EUR sözleşme bedelli, 34 km'lik Al Khor Otoyolu projesinde toprak işleri, alt temel, asfalt ve sanat yapıları çok uluslu ekiplerle, Körfez iklim koşullarında yürüyordu. Sözleşmenin bildirim kuralları ile teknik şartnamenin deney ve kabul kriterleri ayrı belgelerdeydi.",
+          "approach": "Makine ve ekip planını günlük imalat miktarlarına göre kurdum. Muayene taleplerini imalat sırasına göre ilettim, numune ve test tarihlerini programa ekledim. Sözleşmedeki bildirimleri ve proje teknik şartnamesindeki kabul koşullarını takip ettim. Uygunsuzluklarda kök neden analizi yapıp düzeltici ve önleyici faaliyetleri (DÖF) kapanana kadar izledim.",
+          "result": "Bir sonraki imalatın hangi kontrolü beklediğini programda görebildik. Makine planının iyileştirilmesi ve hatalı imalatların tekrarlanmasının azaltılmasıyla bildirilen toplam tasarruf 5 milyon avronun üzerinde.",
+          "lesson": "Tekrar eden bir hatayı kök nedenine kadar izlemezseniz aynı düzeltmeyi yeniden yapıyorsunuz. Kök neden kaydına bir sonraki kontrol tarihini de yazın."
         },
         "team": 218,
         "sources": [
@@ -474,7 +493,7 @@
         "role": "Kalite Kontrol Mühendisi",
         "start": "2021-07",
         "end": "2022-05",
-        "text": "İstanbul Finans Merkezi Ziraat Bankası Genel Müdürlük Kuleleri'nde (430.986 m², 46 ve 40 katlı iki kule, LEED Platinum) yüksek yapı kaba ve ince imalatlarının kalite kontrolü. Uygulama projesine uygunluk denetimi, malzeme onay ve test süreçleri; 18 kişilik kalite ekibini yönetti, 100+ saha çalışanının günlük planlamasına destek verdi, metraj, puantaj ve irsaliye arşivi.",
+        "text": "İstanbul Finans Merkezi Ziraat Bankası Genel Müdürlük Kuleleri'nde (toplam 430.986 m², 46 ve 40 katlı iki kule, LEED Platinum hedefi) kaba ve ince imalatların kalite kontrolü. Uygulama projesine uygunluk denetimi, malzeme onay ve test süreçleri; 18 kişilik kalite ekibini yönetti. 100'ü aşkın saha çalışanının günlük planlamasına destek verdi; metraj cetvellerini, puantajları ve irsaliyeleri hakediş dosyasına göre arşivledi.",
         "tags": [
           "QA/QC",
           "Yüksek yapı",
@@ -491,6 +510,9 @@
         "scene": "towers",
         "coord": "41.01°N 29.13°E",
         "project": "İstanbul Finans Merkezi — Ziraat Bankası Genel Müdürlük Kuleleri",
+        "h": "İstanbul Finans Merkezi’nde döküm öncesi kontroller",
+        "lede": "46 ve 40 katlı iki kulede 18 kişilik kalite kontrol ekibini yönettim. Döküm öncesinde kalıp ve donatıyı kontrol ettik. Malzeme onaylarını ve laboratuvar sonuçlarını ilgili imalatın kayıtlarıyla eşleştirdik.",
+        "desc": "İstanbul Finans Merkezi’ndeki iki kulede kalıp, donatı, malzeme onayı ve laboratuvar sonuçlarını nasıl takip ettik?",
         "kpis": [
           [
             "650M EUR",
@@ -506,16 +528,16 @@
           ],
           [
             "430.986 m²",
-            "46 + 40 katlı iki kule"
+            "46 ve 40 katlı iki kule"
           ]
         ],
         "image": "",
         "details": [
-          "Kalıp, donatı ve beton imalatlarında döküm öncesi kontroller ve kontrol formları; onaysız dökümü önleyen aşama onayı düzeni.",
+          "Kalıp ve donatıda döküm öncesi kontroller ve kontrol formları; yetkili onayı alınmadan döküme geçilmemesi.",
           "Duvar, sıva, kaplama ve cephe imalatlarında uygulama projesine uygunluk denetimi; 27 cephe sistemli kulelerde ara yüz detaylarının kontrolü.",
           "Malzeme onay talepleri, laboratuvar test sonuçlarının takibi ve uygunsuzluk raporları.",
-          "Metraj, puantaj ve irsaliye kayıtlarını hakedişe doğrudan aktarılabilir düzende tutma ve arşivleme.",
-          "100+ saha çalışanının günlük iş planlamasına destek ve kalite planının sahada uygulanması."
+          "Metraj cetvellerini, puantajları ve irsaliyeleri hakediş dosyasına göre arşivleme.",
+          "100'ü aşkın saha çalışanının günlük iş planlamasına destek ve kalite planının sahada uygulanması."
         ],
         "team": 18,
         "sources": [
@@ -531,10 +553,10 @@
         "budget_eur": null,
         "budget_note": null,
         "case": {
-          "challenge": "İstanbul Finans Merkezi'ndeki Ziraat Bankası Genel Müdürlük Kuleleri, 430.986 m² inşaat alanı ve 46 ile 40 katlı iki kulesiyle LEED Platinum hedefli bir yüksek yapı. Kaba ve ince imalatlar 100+ saha çalışanıyla aynı anda yürüyor; onaysız bir döküm ya da cephe ara yüzündeki bir hata pahalı yeniden işe dönüşebiliyordu.",
-          "approach": "Kalıp, donatı ve beton imalatlarında döküm öncesi kontrol formlarıyla aşama onayı düzeni kurdu; onay olmadan döküm yapılmadı. İnce işlerde ve 27 cephe sistemli kulelerde ara yüz detaylarını uygulama projesine göre denetledi. Malzeme onaylarını ve laboratuvar testlerini takip etti; metraj, puantaj ve irsaliyeyi hakedişe doğrudan aktarılabilir düzende tuttu.",
-          "result": "Aşama onayı sayesinde dökümler kontrol formu tamamlanmadan yapılmadı ve uygunsuzluklar raporlanarak kapatıldı. Metraj, puantaj ve irsaliye kayıtları hakediş hazırlığında yeniden derlemeye gerek kalmadan kullanıldı.",
-          "lesson": "Kalite kontrolün maliyete en büyük katkısı, hatayı betondan önce yakalamak. Kayıtları ilk günden hakediş düzeninde tutmak da teknik ofisin işini yarıya indiriyor."
+          "challenge": "İstanbul Finans Merkezi'ndeki Ziraat Bankası Genel Müdürlük Kuleleri, toplam 430.986 m² inşaat alanı ve 46 ile 40 katlı iki kulesiyle LEED Platinum hedefli bir proje. Kaba ve ince imalatlar 100'ü aşkın saha çalışanıyla aynı anda yürüyordu. Onaysız bir döküm ya da cephedeki bir ölçü hatası yüksek maliyetli söküm ve düzeltme işlerine dönüşebilirdi.",
+          "approach": "Kalıp ve donatıda döküm öncesi kontrol formu kullandık; yetkili onayı olmadan döküme geçmedik. İnce işlerde ve 27 cephe sistemli kulelerde birleşim detaylarını uygulama projesine göre denetledik. Malzeme onaylarını ve laboratuvar sonuçlarını ilgili imalatın kaydıyla eşleştirdim. Metraj cetvellerini, puantajları ve irsaliyeleri hakediş dosyasına göre arşivledim.",
+          "result": "Her dökümün kontrol formu, onayı ve laboratuvar sonucu aynı kayıtta bulunuyordu; uygunsuzluklar raporlanıp kapatıldı. Hakediş hazırlanırken metraj, puantaj ve irsaliye kayıtları yeniden toplanmadan kullanılabildi.",
+          "lesson": "Hatayı beton dökülmeden bulmak, sonradan kırıp düzeltmekten çok daha ucuz. Kayıtları ilk günden hakediş sırasına göre dosyalamak ay sonunda arama işini azaltıyor."
         },
         "saving_eur": 350000
       }
@@ -804,7 +826,6 @@
     "honors": [
       "Koç Üniversitesi SPIE Güneş Enerjili Model Tekne Yarışması"
     ],
-    "references_note": "İletişim bilgileri talep üzerine paylaşılır.",
     "badges": [
       {
         "icon": "hardhat",
@@ -820,7 +841,7 @@
           "Risk analizi",
           "Değer mühendisliği",
           "Depo raf sistemleri",
-          "ASRS kurulumu",
+          "AS/RS kurulumu",
           "Paydaş koordinasyonu"
         ]
       },
@@ -887,7 +908,11 @@
         ]
       }
     ],
-    "software_lead": "Her gün açık olan araçlar"
+    "software_lead": "Her gün açık olan araçlar",
+    "desc": "İnşaat mühendisi Ali Kasım Yazıcı’nın Türkiye, Katar ve Yeni Zelanda’daki saha, planlama ve otomatik depo projelerini inceleyin.",
+    "hero": "Türkiye, Katar ve Yeni Zelanda’da saha yönetimi, kalite kontrol ve hakediş işlerinde çalıştım. Şimdi ÜÇGE DRS’te otomatik depo montajını planlıyorum.",
+    "about": "2021’den bu yana üç ülkede saha yönetimi, kalite kontrol, planlama, hakediş ve ihale işlerinde çalıştım. İmalat miktarlarını sahada kontrol ediyor, hakediş ve maliyet kayıtlarıyla karşılaştırıyorum. Hataları montajdan önce yakalamak için sevkiyat ve ölçüm kayıtlarını birlikte izliyorum. Bu sitede sahadaki bir ölçünün bütçeye, iş programına ve hakedişe nasıl yansıdığını anlatıyorum. İTÜ İnşaat Mühendisliği mezunuyum; University of Maryland’de inşaat yönetimi yüksek lisansına devam ediyorum.",
+    "references_note": "İletişim bilgileri istek üzerine verilir."
   },
   "en": {
     "lang": "en",
@@ -899,8 +924,8 @@
       "Planning & Progress Payments",
       "Quality Control"
     ],
-    "tagline": "Civil engineer managing the quality–cost–time triangle with a zero-defect mindset, from site to office, across Türkiye, Qatar and New Zealand.",
-    "summary": "İTÜ-educated civil engineer. 6+ years from Türkiye's mega projects to Qatar's fast-paced sites and New Zealand's high technical standards, working in site management, quality control, planning and progress payments, and tendering on a EUR 2B+ project portfolio. Manages the quality–cost–time triangle with a zero-defect vision. Currently Site Operations Supervisor at ÜÇGE DRS; pursuing an M.S. in Construction Management at the University of Maryland. LEED Green Associate.",
+    "tagline": "Civil engineer with site management and project controls experience in Türkiye, Qatar and New Zealand since 2021.",
+    "summary": "Civil engineer, İTÜ graduate. Since 2021 has worked in site management, quality control, planning, progress payments and tendering in Türkiye, Qatar and New Zealand, on projects with a combined value of more than EUR 2 billion. Checks quantities on site and compares them with payment and cost records. Currently Site Operations Supervisor at ÜÇGE DRS; studying for an M.S. in Construction Management at the University of Maryland. LEED Green Associate.",
     "metrics": [
       {
         "value": 6,
@@ -911,41 +936,41 @@
       {
         "value": 1,
         "suffix": "B+ EUR",
-        "label": "Project portfolio",
-        "note": "Sum of public project budgets",
+        "label": "Combined project value",
+        "note": "Projects with a public investment, construction or contract value",
         "auto": "budget"
       },
       {
         "value": 0,
         "suffix": "K EUR",
-        "label": "Total savings",
-        "note": "Sum of project-level savings",
+        "label": "Reported savings",
+        "note": "Sum of the amounts reported on seven projects",
         "auto": "saving"
       },
       {
         "auto": "team",
         "value": 0,
         "suffix": "+",
-        "label": "Team managed",
-        "note": "Site staff planned and managed"
+        "label": "Combined team sizes",
+        "note": "Five projects at different times. The largest was 218 people"
       }
     ],
     "highlights": [
       {
-        "title": "Budget and cost optimisation",
-        "text": "EUR 9.8M+ in total savings across seven projects through value engineering, quantity and payment control, and clash detection."
+        "title": "Budget and cost control",
+        "text": "Savings reported on seven projects total EUR 9.8M+, from value engineering proposals, quantity and payment checks, and clash reviews before construction."
       },
       {
         "title": "Project scale",
-        "text": "Roles across more than EUR 2 billion in project value: the Al Khor Expressway (EUR 1.95B), Folkart Mona Mavişehir (EUR 374M), Tual Adalar and the Abdi İbrahim ULMP ASRS."
+        "text": "Roles on projects worth more than EUR 2 billion in total, including the Al Khor Expressway (EUR 1.95B), Folkart Mona Mavişehir (EUR 374M), Tual Adalar and the Abdi İbrahim ULMP automated warehouse."
       },
       {
         "title": "Bids and tenders",
-        "text": "Tender identification, BOQ pricing, local subcontractor and JV agreements and bid package preparation for international tenders, mainly in Africa and also in Europe, Asia and Russia."
+        "text": "BOQ pricing, talks with local subcontractors and joint venture partners, and bid preparation for tenders mainly in Africa and also in Europe, Asia and Russia."
       },
       {
         "title": "Subcontractor management",
-        "text": "Progress payments, contracts and progress tracking of 84 subcontractors run through ERP with zero errors."
+        "text": "Progress, measurement records and deductions in the monthly payment applications of 84 subcontractors were checked in SAP."
       }
     ],
     "experience": [
@@ -955,7 +980,7 @@
         "role": "Site Operations Supervisor",
         "start": "2026-05",
         "end": null,
-        "text": "Runs site operations on warehouse racking projects, led by the Abdi İbrahim ULMP automated warehouse (ASRS): planning and coordinating 107 installation crew members on the EUR 15.5 million, 55,000-pallet ASRS build, tracking tolerances and quality, and coordinating on site with project and client teams.",
+        "text": "Runs site operations on the Abdi İbrahim ULMP automated warehouse: planning and coordinating 107 installation crew members on the EUR 15.5 million, 55,000-pallet project, tracking tolerances and quality, and coordinating with the client and project teams. The project is being prepared for handover.",
         "tags": [
           "Warehouse racking",
           "Site operations",
@@ -971,7 +996,11 @@
         ],
         "scene": "racks",
         "coord": "41.01°N 28.98°E",
-        "project": "Abdi İbrahim ULMP automated warehouse (ASRS) project — Istanbul",
+        "project": "Abdi İbrahim ULMP automated warehouse (AS/RS) project — Istanbul",
+        "h": "Planning rack installation for a 55,000-pallet automated warehouse",
+        "lede": "I set the daily installation order by the parts that have reached site. In each section I check grid lines, levels and anchors. I share progress reports with the client and use checklists to prepare for handover.",
+        "desc": "How delivery sequence, rack installation and tolerance checks are planned in a 55,000-pallet automated warehouse.",
+        "status": "kabul-hazirligi",
         "kpis": [
           [
             "EUR 15.5M",
@@ -996,17 +1025,17 @@
           "Checked grids, levels and anchors against the structural design and layout; inspected installation tolerances of uprights, beams and connections.",
           "Received materials on site, caught missing and damaged parts before installation and ran supplier returns and replacements; stock reconciliation.",
           "Planned forklifts, platforms and other site equipment around the installation sequence; coordinated interfaces with the mechanical and automation teams.",
-          "Reported progress to the client and project management; closed handover in a single round with pre-handover checklists."
+          "Reports progress to the client and project management; uses pre-handover checklists to clear open items before the first acceptance inspection."
         ],
         "team": 107,
         "sources": [],
         "budget_eur": 15500000,
         "budget_note": null,
         "case": {
-          "challenge": "In the Abdi İbrahim ULMP automated warehouse, the racking is a tall steel structure that carries the building itself. On a EUR 15.5 million, 55,000-pallet installation, erection follows the delivery sequence, and a small deviation in grid, level or anchor tolerances can delay stacker crane commissioning and handover.",
-          "approach": "Built the erection programme around the delivery sequence and tied crews' daily work orders to it. Received materials on site and set missing or damaged parts aside before erection, starting returns and replacements with the supplier the same day. Measured tolerances section by section as erection progressed and shared pre-handover checklists with the client team in advance.",
-          "result": "Because missing and damaged parts were caught before erection, crews never waited for material and nothing had to be dismantled and re-erected. Stock reconciliation stayed current on site, and handover is being run to close in a single round with the pre-handover checklists.",
-          "lesson": "In racking erection most cost is lost not in material but in waiting and rework. Checking parts before erection and tolerances during it prevents both."
+          "challenge": "In the Abdi İbrahim ULMP automated warehouse, the racking is a tall steel structure that also carries the roof and the façade. On a EUR 15.5 million, 55,000-pallet installation, erection follows the delivery sequence, and a small deviation in grid, level or anchor tolerances can delay stacker crane commissioning and handover.",
+          "approach": "I built the erection programme around the delivery sequence and tied the crews' daily work orders to it. I receive materials on site, set missing or damaged parts aside before erection and start returns and replacements with the supplier the same day. We measure tolerances section by section as erection progresses, and I share the checklists with the client team ahead of handover.",
+          "result": "Missing and damaged parts are set aside before erection starts, and stock reconciliation is kept current on site. The project is being prepared for handover. We aim to clear the open items before the first acceptance inspection.",
+          "lesson": "A missing part keeps a crew waiting. A measurement error found late may mean dismantling and re-erecting. Checking parts before erection and tolerances during it reduces both risks."
         },
         "saving_eur": 230000
       },
@@ -1016,7 +1045,7 @@
         "role": "Bid, Tender & Business Development Consultant (external)",
         "start": "2024-05",
         "end": null,
-        "text": "External consultancy, alongside other roles, for Metag Holding: founded in 1967, more than 300 projects completed in over 20 countries, listed among ENR's Top International Contractors since 2010 and one of Türkiye's leading contractors. Runs every stage of the bid and tender process: identifying suitable tenders and analysing tender documents, business development through local subcontractor and joint venture (JV) agreements, BOQ pricing and preparing the bid package. Tenders are mainly in Africa, and also in Europe, Asia and Russia.",
+        "text": "External consultancy on international tenders, alongside site management work. Metag Holding was founded in 1967 and is listed among ENR's Top International Contractors; identifying suitable tenders and reviewing tender documents, talks with local subcontractors and joint venture (JV) partners, pricing the bill of quantities (BOQ) and preparing the bid. Tenders are mainly in Africa, and also in Europe, Asia and Russia.",
         "tags": [
           "Bids & tenders",
           "Business development",
@@ -1033,14 +1062,17 @@
         "scene": "tender",
         "coord": "39.93°N 32.86°E",
         "project": "Tenders in Africa, Europe, Asia and Russia — bids and business development",
+        "h": "Preparing international construction bids as an external consultant",
+        "lede": "I advise Metag on international tenders alongside my site management work. I compare the bill of quantities with local quotes and settle which partner will do what before we price the work.",
+        "desc": "How local quotes, joint venture scope and bill items are assessed for Metag’s international tenders.",
         "kpis": [
           [
             "EUR 600M+",
-            "tender volume bid"
+            "total value of tenders bid for"
           ],
           [
             "40+",
-            "subcontractor quotes managed"
+            "subcontractor quotes reviewed"
           ],
           [
             "EUR 1.2M+",
@@ -1066,9 +1098,9 @@
         "budget_note": null,
         "case": {
           "challenge": "Metag bids for infrastructure and building tenders from public owners and international finance institutions, mainly in Africa and also in Europe, Asia and Russia. Bid periods are short and scopes wide; each country needs the right local subcontractors and partners, and one excluded item can turn a won tender into a loss.",
-          "approach": "Identified suitable tenders early and analysed the tender documents to build a scope and risk list. Led early talks with local subcontractors and JV candidates in the target country and settled the work split before bidding. Took quantities from the drawings, priced the BOQ at local rates and levelled subcontractor and supplier quotes into one scope table. Brought the estimate, cash flow and profit-and-loss scenarios into a single decision table and prepared the bid package for submission.",
-          "result": "Senior management sets the bid price, risk allowance and partnership structure on data that is levelled to one scope and tested with scenarios. Bid packages, qualification and bond documents are submitted complete and on time.",
-          "lesson": "The most expensive tender mistake is not a wrong unit rate but unseen scope. Levelling quotes into one table shows where money leaks before negotiation starts."
+          "approach": "I review the tender documents and build a scope and risk list. I meet local subcontractors and possible partners in the target country and settle the work split before pricing. I take quantities from the drawings, price the bill items at local rates and compare subcontractor and supplier quotes on one scope table.",
+          "result": "Management decides the bid price, risk allowance and partnership structure on quotes brought to the same scope. Qualification and bond documents are tracked on the same checklist as the bid.",
+          "lesson": "An item missed in a tender can cost more than a wrong unit rate. Writing the quotes into one table shows the missing scope before negotiation starts."
         },
         "saving_eur": 1200000
       },
@@ -1078,9 +1110,9 @@
         "role": "Structural Works Manager",
         "start": "2025-04",
         "end": "2026-05",
-        "text": "Structural works manager on Folkart Mona Mavişehir, a EUR 374 million, 7-block premium residential development, responsible for the buildings' structural frame. Led a 93-person team, including 5 engineers, through foundation, formwork, rebar and concrete works; ran subcontractor take-off and payment checks and World Bank–standard progress, quality and environmental reporting.",
+        "text": "Structural works manager on Folkart Mona Mavişehir, a EUR 374 million development of 7 residential blocks. Led a 93-person team, including 5 engineers, through foundation, formwork, rebar and concrete works; ran subcontractor quantity and payment checks and progress, quality and environmental reports to World Bank criteria. Planned inspection and application dates before the related work started.",
         "tags": [
-          "Premium residential",
+          "Residential",
           "Structural works",
           "Reinforced concrete",
           "Primavera P6"
@@ -1096,6 +1128,9 @@
         "scene": "mixed",
         "coord": "38.42°N 27.14°E",
         "project": "Folkart Mona Mavişehir — Karşıyaka, İzmir",
+        "h": "Coordinating structural work across seven residential blocks",
+        "lede": "I led the structural works team across seven residential blocks in İzmir. Every week I checked the critical path and moved crews and equipment to the blocks at risk of delay.",
+        "desc": "How structural works, the weekly programme and subcontractor quantities were tracked across seven blocks in Mavişehir, İzmir.",
         "kpis": [
           [
             "EUR 374M",
@@ -1111,23 +1146,23 @@
           ],
           [
             "7",
-            "premium residential blocks"
+            "residential blocks"
           ]
         ],
         "image": "",
         "details": [
           "Planned structural works (formwork, rebar, concrete) of 7 blocks, block by block, daily and weekly, on ground improved with 980 bored piles and 4,700 jet-grout columns.",
           "Block-based Primavera P6 programme; tied material procurement and subcontractor mobilisation to the programme so blocks did not wait on each other.",
-          "Subcontractor take-off and progress-payment checks; settled item-definition and measurement-rule disputes on site before they reached the payment table.",
+          "Subcontractor quantity and payment checks; resolved quantity differences arising from item descriptions and measurement rules on site before the payment file was prepared.",
           "Inspection and acceptance of works; closed non-conformities with photo- and location-tagged lists and fed recurring defects back into crew briefings.",
-          "Progress, quality and environmental reports to World Bank criteria; a document system that left no record gaps at audits.",
+          "Progress, quality and environmental reports to World Bank criteria; filed the records needed for audits in advance.",
           "Coordinated structural details (slab openings, anchors, service penetrations) with the structural and architectural design teams; statutory processes with building inspection, the municipality and utilities."
         ],
         "case": {
           "challenge": "On Folkart Mona Mavişehir, a 7-block development with a EUR 374 million investment value, the structural frames of all blocks were rising at the same time. With a 93-person team including 5 engineers, the programme had to hold, subcontractor quantities and payments had to stay under control, and World Bank reporting expectations had to be met.",
-          "approach": "Kept the programme current in Primavera P6 and tracked the critical path weekly, moving crews and equipment to at-risk activities before delays showed. Closed out subcontractor works through inspection and quality checks, and ran permits with the building inspector and local authorities ahead of the programme. Settled subcontractor quantity and payment disputes on site before they reached the payment desk.",
-          "result": "The block-by-block programme was tied to material procurement and subcontractor mobilisation, so blocks progressed without waiting on each other. Progress, quality and environmental reports were delivered on schedule in World Bank formats.",
-          "lesson": "You protect the critical path by moving resources in the week a risk appears, not after the delay is visible. Quantity disputes work the same way: settled on site before the payment desk, they keep cost under control."
+          "approach": "I kept the programme current in Primavera P6 and checked the critical path every week, moving crews and equipment to the blocks at risk before a delay showed. I planned inspection and application dates before the related work started. We resolved quantity differences with subcontractors on site before the payment file was prepared.",
+          "result": "The block-by-block programme was tied to material procurement and subcontractor mobilisation, so the weekly programme showed what each block was waiting for. Progress, quality and environmental reports were delivered on schedule in World Bank formats.",
+          "lesson": "Move resources in the week you see the risk, not after the delay appears. Resolving a quantity difference on site, while the measurement can still be repeated, also shortens the payment file."
         },
         "team": 93,
         "sources": [
@@ -1150,7 +1185,7 @@
         "role": "Site Manager",
         "start": "2024-05",
         "end": "2025-04",
-        "text": "Site operations for Beach and Cavalli Apartments, an ultra-premium residential complex of the 5-level Beach and 4-level Cavalli buildings on Auckland's North Shore. Technical coordination of 157 local and international crew members via BIM and Procore on NZBC-compliant works; quantities, budget and procurement controlled through ERP to minimise material waste.",
+        "text": "Site operations for two apartment buildings on Auckland's North Shore with a partly shared basement: the 5-level Beach and the 4-level Cavalli. Technical coordination of 157 local and international crew members via BIM and Procore on works built to the NZBC; compared purchase quantities with the model take-off to prevent over-ordering and tracked the budget in ERP.",
         "tags": [
           "NZ Building Code",
           "BIM",
@@ -1167,6 +1202,9 @@
         "scene": "house",
         "coord": "36.85°S 174.76°E",
         "project": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
+        "h": "Coordinating inspections and trades across two Auckland buildings",
+        "lede": "The two apartment buildings share part of the basement, so the teams had to coordinate access and inspections. I put the council inspection bookings and the dates when crews would share an area into the programme.",
+        "desc": "How works on two Auckland apartment buildings were matched to council inspections, model checks and material orders.",
         "kpis": [
           [
             "EUR 40M",
@@ -1182,26 +1220,26 @@
           ],
           [
             "5 + 4",
-            "levels, two buildings, shared basement"
+            "levels, two buildings, partly shared basement"
           ]
         ],
         "image": "",
         "details": [
-          "Delivered residential works to the NZBC and approved drawings; set building-consent and council inspection dates as fixed milestones in the programme.",
-          "Cross-discipline clash checks on the BIM model; closed clashes by RFI before construction and kept RFIs, documents and site records in Procore.",
+          "Delivered residential works to the NZBC and approved drawings; tracked the building consent process and council inspection dates in the programme.",
+          "Cross-discipline clash checks on the BIM model; raised RFIs for the clashes and tracked the replies in Procore.",
           "Daily planning for multinational crews and subcontractors; sequenced interface works (structure–finishes, services–linings) to cut waiting time.",
-          "Take-off, budget and procurement tracking in ERP; matched order quantities to model take-off to reduce material waste and over-ordering.",
-          "Planned the work sequence and site logistics of two buildings rising over a partially shared basement; pre-handover checks of premium details on the penthouse levels."
+          "Quantity, budget and procurement tracking in ERP; compared order quantities with the model take-off to prevent over-ordering.",
+          "Planned the work sequence and site logistics of two buildings over a partly shared basement; pre-handover checks of the penthouse levels."
         ],
         "team": 157,
         "sources": [],
         "budget_eur": null,
         "budget_note": null,
         "case": {
-          "challenge": "At Beach and Cavalli Apartments, works progressed subject to the New Zealand Building Code (NZBC) and council inspections. Two buildings over a partially shared basement, with interfaces between local and international crews, subcontractors and design disciplines, raised the risk of waiting time and surplus material.",
-          "approach": "Fixed building consent and council inspection bookings into the programme as milestones. Found clashes between disciplines in the BIM model before construction and closed them through RFIs, keeping RFIs, documents and site records in one place in Procore. Matched ERP order quantities to model quantities and sequenced interface works so crews waited less on each other.",
-          "result": "Clashes were resolved before reaching site, which cut rework. With orders tied to model quantities, material waste and over-ordering fell, and budget and procurement stayed traceable in the ERP.",
-          "lesson": "Matching model quantities to order quantities is the cheapest way to prevent waste on site. Treating inspection bookings as part of the programme turns waiting into planning."
+          "challenge": "At Beach and Cavalli Apartments, works progressed subject to the New Zealand Building Code (NZBC) and council inspections. The two buildings shared part of a basement. Crews entering the same area on the same day meant waiting, and a wrong quantity meant surplus material.",
+          "approach": "I tracked the building consent process and the council inspection dates in the programme. I looked for clashes between disciplines in the BIM model before construction, raised RFIs for the ones I found and tracked the replies in Procore. To prevent over-ordering, I compared purchase quantities with the model take-off.",
+          "result": "Open RFIs and inspection dates were visible in the same programme, so we could change the order of the crews around them. Orders were tied to model quantities, and budget and purchase records were kept in the ERP.",
+          "lesson": "Checking the model take-off before ordering is a cheap way to reduce leftover material on site. Once the inspection booking is in the programme, waiting time can be planned."
         },
         "saving_eur": 420000
       },
@@ -1211,7 +1249,7 @@
         "role": "Planning & Progress Payment Engineer",
         "start": "2023-04",
         "end": "2024-05",
-        "text": "Planning and progress payments on Tual Adalar (Kartal), a 555-home, 6-block Emlak Konut development. Handled official correspondence and documentation with Emlak Konut, comparative estimates, and preparing and updating the work programme; took contracts, progress and payment files of 84 subcontractors to approval in SAP ERP with zero errors. Delivered EUR 700,000 net savings through early detection of architectural–structural clashes and value engineering.",
+        "text": "Planning and progress payments on Tual Adalar (Kartal), a 555-home, 6-block Emlak Konut development. Handled official correspondence with Emlak Konut, comparative estimates and monthly programme updates; checked the contract, progress and payment files of 84 subcontractors in SAP ERP and submitted them for approval. Reported savings of EUR 700,000 from early detection of architectural–structural clashes and value engineering proposals.",
         "tags": [
           "Technical office",
           "Progress payments",
@@ -1229,6 +1267,9 @@
         "scene": "plan",
         "coord": "41.01°N 28.98°E",
         "project": "Tual Adalar (Emlak Konut) — Kartal, Istanbul",
+        "h": "Reviewing monthly payment applications from 84 subcontractors",
+        "lede": "At Tual Adalar, I reviewed monthly payment applications from 84 subcontractors. I compared progress with the contracts and measurement records, and matched payments to purchases through shared cost codes in SAP.",
+        "desc": "How payment records of 84 subcontractors at Tual Adalar were tracked with signed measurements and SAP cost codes.",
         "kpis": [
           [
             "EUR 126M",
@@ -1236,7 +1277,7 @@
           ],
           [
             "84",
-            "subcontractors managed"
+            "subcontractor payment files"
           ],
           [
             "EUR 700K",
@@ -1252,15 +1293,15 @@
           "Official correspondence, approvals and documentation with Emlak Konut; kept a tracked record of employer instructions and approvals.",
           "Comparative estimates: compared the contract estimate with revised estimates item by item for design changes; quantity increases and decreases and new unit rates.",
           "Prepared the work programme and updated it monthly; progress measurement and cash-flow forecasting.",
-          "Managed subcontractor progress payments by putting contracts, measurement sheets and monthly payments of 84 subcontractors into a single control flow in SAP ERP; caught duplicate payments and quantity overruns before approval, with zero-error approvals.",
-          "Cross-checked architectural and structural drawings to catch clashes before construction; value-engineering proposals delivered EUR 700,000 net savings.",
+          "Checked progress, measurement sheets and deductions in the monthly payments of 84 subcontractors in SAP ERP; picked out duplicate payments and quantity overruns before approval.",
+          "Cross-checked architectural and structural drawings to find clashes before construction; reported savings of EUR 700,000 from value engineering proposals.",
           "Purchase requests and cost coding in SAP ERP; monthly budget-vs-actual reports that showed overruns at order stage."
         ],
         "case": {
-          "challenge": "On Tual Adalar, a 555-home, 6-block Emlak Konut scheme, employer correspondence, comparative estimates for design changes, the work programme and the contract, progress and payment files of 84 subcontractors all fell due on the same monthly calendar. A single wrong progress payment could hurt both cash flow and the subcontractor relationship.",
-          "approach": "Tied progress payments, contracts and purchasing to the same cost codes in SAP ERP, so measurement, attachments and deductions for every subcontractor were checked in one flow. Submitted design changes to the employer with comparative estimates and updated the work programme every month. In parallel, compared the architectural and structural drawings, flagged clashes before construction and prepared a value-engineering alternative for each.",
-          "result": "Progress payments for all 84 subcontractors were approved with zero errors. Early clash detection and value-engineering proposals delivered EUR 700,000 in net savings, and monthly budget-versus-actual reports gave management steady data.",
-          "lesson": "Payment errors rarely come from the arithmetic; they come from gaps between records. Once contract, measurement and cost code meet in one place, control becomes a habit."
+          "challenge": "On Tual Adalar, a 555-home, 6-block Emlak Konut scheme, employer correspondence, comparative estimates for design changes and the files of 84 subcontractors ran side by side. Every month I both updated the programme and prepared the payment files. One wrong payment could hurt cash flow and the relationship with the subcontractor.",
+          "approach": "I tied payments, contracts and purchases to the same cost codes in SAP ERP. In each file I checked the progress quantity, the measurement record and the deductions in that order. I submitted design changes to the employer with comparative estimates. I compared the architectural and structural drawings, marked clashes before construction and prepared value engineering alternatives where they made sense.",
+          "result": "I submitted the files for approval once the checks were complete. The savings reported for the project from early clash detection and value engineering proposals are EUR 700,000. Monthly budget-versus-actual reports went to management under the same cost codes.",
+          "lesson": "Most of the differences I found in payments were not arithmetic errors but mismatches between records. When contract, measurement and cost code sit on one line, the missing piece is easy to see."
         },
         "team": null,
         "sources": [
@@ -1284,7 +1325,7 @@
         "role": "Site Engineer",
         "start": "2022-05",
         "end": "2023-04",
-        "text": "Ran site works and quality inspections on the 34 km Al Khor Expressway, a EUR 1.95 billion contract. Managed 218 heavy plant, asphalt and earthworks crew members; ensured full compliance with FIDIC specifications and built root-cause analysis and CAPA into the quality system.",
+        "text": "Ran site works and quality inspections on the 34 km Al Khor Expressway, a EUR 1.95 billion contract. Coordinated 218 people across the plant, asphalt and earthworks teams; tracked contract notices and the acceptance criteria in the project specification, and carried out root-cause analysis on non-conformities.",
         "tags": [
           "Highway",
           "FIDIC",
@@ -1300,6 +1341,9 @@
         "scene": "highway",
         "coord": "25.29°N 51.53°E",
         "project": "Al Khor Expressway — Doha, Qatar",
+        "h": "Planning earthworks, asphalt production and inspections in Qatar",
+        "lede": "I coordinated 218 people across the plant, asphalt and earthworks teams. I planned shifts against daily production targets and added sampling and inspections to the programme, so we could see which check the next activity was waiting for.",
+        "desc": "How crews, daily production targets and quality checks were coordinated on the Al Khor Expressway in Doha.",
         "kpis": [
           [
             "EUR 1.95B",
@@ -1322,16 +1366,16 @@
         "details": [
           "Delivered earthworks, sub-base, asphalt paving and structures against daily quantity targets; compared actual productivity with the programme every day.",
           "Shift planning for the heavy-plant fleet and crews; resequenced works to cut idle plant time.",
-          "EUR 5M+ in total savings through work sequencing, plant productivity and reduced rework.",
-          "Inspection and test plans (ITP) to FIDIC and project specifications; samples, laboratory tests and acceptance of works with the consultant.",
+          "EUR 5M+ in total reported savings from work sequencing, better plant use and fewer repeated defects.",
+          "Inspection and test plans (ITP) to the project specification; submitted inspection requests in the order of the works and tracked samples and laboratory tests.",
           "Root-cause analysis and CAPA for non-conformities; fed recurring defects back into the quality system and crew instructions.",
           "Site management in English with multinational crews, daily reports and timesheets."
         ],
         "case": {
-          "challenge": "On the 34 km Al Khor Expressway, a EUR 1.95B contract, earthworks, sub-base, asphalt and structures ran with heavy plant and multinational crews in Gulf conditions. The consultant expected full compliance with FIDIC and project specifications.",
-          "approach": "Built the plant and crew plan around daily production quantities and linked testing, sampling and inspections to the work sequence so approvals never held up production. Ran a root-cause analysis for every non-conformance, logged corrective and preventive actions in the quality system and tracked them to closure.",
-          "result": "Works were accepted with 100% FIDIC compliance; linking tests to the work sequence and tightening the plant plan delivered EUR 5M+ in savings. Root-cause analysis and CAPA became a permanent part of the quality system.",
-          "lesson": "On heavy civil works, tracing a repeated defect back to its root cause cuts rework and the cost that comes with it."
+          "challenge": "On the 34 km Al Khor Expressway, a EUR 1.95B contract, earthworks, sub-base, asphalt and structures ran with multinational crews in Gulf conditions. The contract's notice rules and the specification's test and acceptance criteria sat in separate documents.",
+          "approach": "I built the plant and crew plan around daily production quantities. I submitted inspection requests in the order of the works and added sampling and test dates to the programme. I tracked contract notices and the acceptance criteria in the project specification. For non-conformities I ran a root-cause analysis and followed the corrective and preventive actions to closure.",
+          "result": "The programme showed which check the next activity was waiting for. Total reported savings from the improved plant plan and fewer repeated defects are above EUR 5 million.",
+          "lesson": "If you do not trace a repeated defect to its root cause, you end up making the same repair again. Write the date of the next check into the root-cause record as well."
         },
         "team": 218,
         "sources": [
@@ -1350,7 +1394,7 @@
         "role": "Quality Control Engineer",
         "start": "2021-07",
         "end": "2022-05",
-        "text": "Quality control of high-rise structural and finishing works on the Ziraat Bank HQ Towers, Istanbul Finance Center (430,986 m², 46- and 40-floor towers, LEED Platinum). Checked works against shop drawings, ran material approvals and tests; led an 18-person QC team, supported daily planning for 100+ site workers and archived take-off, timesheet and delivery records.",
+        "text": "Quality control of structural and finishing works on the Ziraat Bank HQ Towers, Istanbul Finance Center (430,986 m² in total, two towers of 46 and 40 floors, LEED Platinum target). Checked works against shop drawings and ran material approvals and tests; led an 18-person quality control team. Supported daily planning for more than 100 site workers and filed quantity sheets, timesheets and delivery notes to match the payment file.",
         "tags": [
           "QA/QC",
           "High-rise",
@@ -1367,6 +1411,9 @@
         "scene": "towers",
         "coord": "41.01°N 29.13°E",
         "project": "Istanbul Finance Center — Ziraat Bank Headquarters Towers",
+        "h": "Quality control for two high-rise towers in Istanbul",
+        "lede": "I led an 18-person quality control team on the structural works and finishes for two towers. We checked formwork and reinforcement before each pour and matched material approvals and laboratory results to the records of the work.",
+        "desc": "How formwork, reinforcement, material approvals and laboratory results were tracked on two towers at Istanbul Finance Center.",
         "kpis": [
           [
             "EUR 650M",
@@ -1382,16 +1429,16 @@
           ],
           [
             "430,986 m²",
-            "46- and 40-floor twin towers"
+            "two towers, 46 and 40 floors"
           ]
         ],
         "image": "",
         "details": [
-          "Pre-pour checks of formwork, rebar and concrete with inspection forms; a hold-point routine that prevented unapproved pours.",
+          "Pre-pour checks of formwork and rebar with inspection forms; no pour without authorised approval.",
           "Checked masonry, plaster, cladding and façade works against shop drawings; inspected interface details on towers with 27 façade systems.",
           "Material approval requests, laboratory test tracking and non-conformance reports.",
-          "Kept take-off, timesheet and delivery-note records in a format that fed straight into progress payments, and archived them.",
-          "Supported daily planning for 100+ site workers and applied the quality plan on site."
+          "Filed quantity sheets, timesheets and delivery notes to match the payment file.",
+          "Supported daily planning for more than 100 site workers and applied the quality plan on site."
         ],
         "team": 18,
         "sources": [
@@ -1407,10 +1454,10 @@
         "budget_eur": null,
         "budget_note": null,
         "case": {
-          "challenge": "The Ziraat Bank Headquarters Towers at Istanbul Finance Center, with 430,986 m² of floor area and two towers of 46 and 40 storeys, targeted LEED Platinum. Structural and finishing works ran in parallel with 100+ site workers, and an unapproved pour or a façade interface error could turn into costly rework.",
-          "approach": "Set up a stage-approval routine with pre-pour checklists for formwork, rebar and concrete, and no pour went ahead without approval. Inspected interface details in finishing works and on the towers' 27 façade systems against the construction drawings. Tracked material approvals and laboratory tests, and kept quantities, timesheets and delivery notes in a format that fed straight into progress payments.",
-          "result": "With stage approval, no pour went ahead before its checklist was complete, and non-conformances were reported and closed. Quantity, timesheet and delivery records were used in payment preparation without being compiled again.",
-          "lesson": "Quality control saves the most money by catching errors before the concrete. Keeping records in payment-ready form from day one halves the technical office's work."
+          "challenge": "The Ziraat Bank Headquarters Towers at Istanbul Finance Center, with 430,986 m² of floor area in total and two towers of 46 and 40 storeys, targeted LEED Platinum. Structural and finishing works ran in parallel with more than 100 site workers. An unapproved pour or a façade dimension error could have led to costly removal and repair.",
+          "approach": "We used pre-pour checklists for formwork and rebar and did not pour without authorised approval. We checked connection details in the finishes and in the towers' 27 façade systems against the construction drawings. I matched material approvals and laboratory results to the record of each piece of work, and filed quantity sheets, timesheets and delivery notes to match the payment file.",
+          "result": "The checklist, approval and laboratory result for each pour were kept in one record, and non-conformities were reported and closed. When the payment was prepared, quantity, timesheet and delivery records could be used without compiling them again.",
+          "lesson": "Finding an error before the concrete is poured is far cheaper than breaking it out later. Filing records in payment order from day one cuts the searching at month end."
         },
         "saving_eur": 350000
       }
@@ -1680,7 +1727,6 @@
     "honors": [
       "Koç University SPIE Solar-Powered Model Boat Competition"
     ],
-    "references_note": "Contact details available on request.",
     "badges": [
       {
         "icon": "hardhat",
@@ -1696,7 +1742,7 @@
           "Risk analysis",
           "Value engineering",
           "Warehouse racking",
-          "ASRS installation",
+          "AS/RS installation",
           "Stakeholder coordination"
         ]
       },
@@ -1763,7 +1809,11 @@
         ]
       }
     ],
-    "software_lead": "The tools open every day"
+    "software_lead": "The tools open every day",
+    "desc": "Site, planning and automated warehouse projects by civil engineer Ali Kasım Yazıcı in Türkiye, Qatar and New Zealand.",
+    "hero": "I’m a civil engineer with site management and project controls experience in Türkiye, Qatar and New Zealand. I now plan automated warehouse installation at ÜÇGE DRS.",
+    "about": "Since 2021 I have worked in site management, quality control, planning, progress payments and tendering in three countries. I check quantities on site and compare them with the payment and cost records. To catch errors before installation, I follow delivery and survey records together. On this site I explain how a measurement taken on site affects the budget, the programme and the progress payment. I graduated in civil engineering from İTÜ and am studying for a master’s in construction management at the University of Maryland.",
+    "references_note": "Contact details available on request."
   },
   "countries": {
     "TR": {

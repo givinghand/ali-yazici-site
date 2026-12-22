@@ -1,7 +1,7 @@
 ---
 // Tek terim sayfası: tanım, açıklama, örnek, uygulama adımları, sık hata, sorular ve ilgili yazı/araç/şablon
 import Detay from './Detay.astro';
-import { TERMS, GROUPS, ORNEK } from '../data/sozluk';
+import { TERMS, GROUPS, ORNEK, EK_YAZI } from '../data/sozluk';
 import { DETAY } from '../data/terim';
 import { SABLONLAR } from '../data/sablonlar';
 import { tools } from '../data/tools';
@@ -21,6 +21,8 @@ const yol = (x: string) => `${kok}/${tr ? x : TERIM_EN[x]}`;
 const adi = (x: string) => TERMS.find((y) => y.id === x)![k][0];
 const postYol = t.post && (tr ? `/yazilar/${t.post}` : `/en/posts/${enSlug(t.post)}`);
 const post = t.post ? await getEntry('yazilar', tr ? t.post : `en/${t.post}`) : null;
+const ek = EK_YAZI[id], ekYazi = ek ? await getEntry('yazilar', tr ? ek : `en/${ek}`) : null;
+const yazilar = [...(post ? [[post.data.title, postYol!]] : []), ...(ekYazi ? [[ekYazi.data.title, tr ? `/yazilar/${ek}` : `/en/posts/${enSlug(ek)}`]] : [])];
 const tool = t.tool ? tools.find((x) => x.slug === t.tool) : null;
 const sab = dt.s ? SABLONLAR.find((x) => x.file === dt.s + '.xlsx') : null;
 // Aynı adı taşıyan ayrıntılı yazı varsa sayfa kısa tanım olarak adlandırılır, yazı öne çıkarılır
@@ -37,11 +39,11 @@ const ld = [{ '@type': 'DefinedTerm', '@id': PUBLIC_SITE + yol(id) + '/#terim', 
 const yan = [
   { ad: T('Hesapla', 'Calculate'), link: tool ? [[tool[k].name, href(`/araclar/${tool.slug}`, lang)]] : [] },
   { ad: T('Excel şablonu', 'Excel template'), link: sab ? [[sab[k][0], tr ? `/sablonlar/${dt.s}` : `/en/templates/${SABLON_EN[dt.s!]}`]] : [] },
-  { ad: T('Ayrıntılı yazı', 'Full post'), link: post ? [[post.data.title, postYol!]] : [] },
+  { ad: T('İlgili uygulama yazısı', 'Related practical post'), link: yazilar },
   { ad: T('Birlikte okunanlar', 'Related terms'), link: dt.b.map((x) => [adi(x), yol(x)]) },
 ] as { ad: string; link: [string, string][] }[];
 ---
-<Detay lang={lang} title={title} description={`${t[k][1]} ${T('Örnek, uygulama adımları ve sık yapılan hata.', 'Example, steps in practice and a common mistake.')}`} h1={h1} lede={t[k][1]}
+<Detay lang={lang} title={title} description={t[k][1]} h1={h1} lede={t[k][1]}
   crumbs={[[T('Sözlük', 'Glossary'), kok], [g[k], `${kok}#${g.id}`], [kisa]]}
   meta={[[T('Pafta', 'Sheet'), `D-${101 + TERMS.indexOf(t)}`], [T('Tür', 'Type'), T('Terim', 'Term')], [T('Bölüm', 'Section'), g[k]], [tr ? 'İngilizcesi' : 'In Turkish', t[tr ? 'en' : 'tr'][0].replace(/ \([^)]*\)$/, '')]]}
   faq={d.f} ld={ld} yan={yan} image={`/og/${tr ? 'sozluk' : 'en-glossary'}.png`}>
@@ -52,7 +54,7 @@ const yan = [
   <h2>{T('Uygulamada', 'In practice')}</h2>
   <ol>{d.n.map((x) => <li>{x}</li>)}</ol>
   <p class="dt-hata"><b>{T('Sık yapılan hata', 'Common mistake')}</b>{d.h}</p>
-  {post && <p>{T('Konunun tamamı: ', 'The full topic: ')}<a class="link" href={postYol}>{post.data.title}</a>.</p>}
+  {post && <p>{T('İlgili uygulama yazısı: ', 'Related practical post: ')}<a class="link" href={postYol}>{post.data.title}</a>.</p>}
   <nav class="dt-nav" slot="son" aria-label={T('Bölümdeki terimler', 'Terms in this section')}>
     {once ? <a class="link" href={yol(once.id)} rel="prev">← {once[k][0]}</a> : <a class="link" href={`${kok}#${g.id}`}>← {g[k]}</a>}
     {sonra ? <a class="link" href={yol(sonra.id)} rel="next">{sonra[k][0]} →</a> : <a class="link" href={kok}>{T('Tüm terimler', 'All terms')} →</a>}

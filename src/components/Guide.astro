@@ -20,16 +20,17 @@ const gl = tr ? '/sozluk' : '/en/glossary';
 const page = PUBLIC_SITE + (tr ? '/rehber/' : '/en/guide/');
 const items = STAGES.flatMap((s) => s.posts).map((s) => post(s)).filter(Boolean);
 const mins = items.reduce((n, p) => n + readMins(p!.body), 0);
+const asama = STAGES.filter((s) => s.id !== 'depo').length;
 const title = T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide');
 const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': page, url: page, name: title, inLanguage: tr ? 'tr-TR' : 'en-GB', author: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' },
   mainEntity: { '@type': 'ItemList', numberOfItems: items.length, itemListElement: STAGES.flatMap((s) => s.posts).filter(post).map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: PUBLIC_SITE + postUrl(s) + '/', name: post(s)!.data.title })) } };
 ---
-<Base lang={lang} title={title} description={T('İhaleden kesin hesaba: metraj, birim fiyat, taşeron, iş programı, hakediş, fiyat farkı ve kapanış. Şantiye yöneticileri ve teknik ofis için işin akışına göre sıralı yazılar, araçlar ve sözlük.', 'From tender to final account: take-off, unit rates, subcontractors, programme, payments, escalation and close-out. Posts, tools and a glossary for site managers and technical offices, in the order the work happens.')} darkTop>
-  <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'A-000'], [T('Tür', 'Type'), T('Rehber', 'Guide')], [T('Aşama', 'Stages'), String(STAGES.length)], [T('Yazı', 'Posts'), String(items.length)], [T('Toplam okuma', 'Total reading'), `${mins} ${T('dk', 'min')}`]]}>
+<Base lang={lang} title={title} description={T('İhaleden kesin hesaba her aşamada gereken belgeyi bulun. Otomatik depo projeleri için ayrı bir okuma listesi de var.', 'Find the document you need at each stage from tender to final account, with a separate reading list for automated warehouse projects.')} darkTop>
+  <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'A-000'], [T('Tür', 'Type'), T('Rehber', 'Guide')], [T('Kapsam', 'Contents'), T(`${asama} iş aşaması ve bir otomatik depo bölümü`, `${asama} work stages and an automated warehouse section`)], [T('Yazı', 'Posts'), T(`Rehberdeki ${items.length} yazı`, `${items.length} posts in the guide`)], [T('Toplam okuma', 'Total reading'), `${mins} ${T('dk', 'min')}`]]}>
   <header class="phead wrap">
     <p class="kicker">{T('Rehber', 'Guide')}</p>
-    <h1>{T('Şantiye yöneticisi ve teknik ofis rehberi.', 'Site manager and technical office guide.')}</h1>
-    <p class="lede">{T('İhaleden kesin hesaba, işin akışına göre sıralanmış yazılar, hesap araçları ve terimler.', 'Posts, calculators and terms ordered the way the work happens, from tender to final account.')}</p>
+    <h1>{T('İhaleden kesin hesaba şantiye rehberi', 'A practical guide from tender to final account')}</h1>
+    <p class="lede">{T('İlk kez hakediş hazırlayacaksanız ölçüm ve ataşmanla başlayın. Projeyi baştan takip etmek istiyorsanız teklif, sözleşme ve iş programı bölümlerini sırayla okuyun. Otomatik depo işleri için ayrı bir bölüm var.', 'Follow the project from tender to final account, with a checklist and related tools at each stage. Automated warehouse projects have their own section.')}</p>
   </header>
   </PageStage>
   <section class="wrap gd" style="padding-bottom:clamp(64px,8vw,120px)">
@@ -39,7 +40,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
     </nav>
     {STAGES.map((s, si) => (
       <section class="gd-s" aria-labelledby={s.id}>
-        <p class="gd-n" aria-hidden="true">{String(si + 1).padStart(2, '0')}</p>
+        <p class="gd-n" aria-hidden="true">{s.id === 'depo' ? '+' : String(si + 1).padStart(2, '0')}</p>
         <h2 id={s.id}>{s[k][0]}</h2>
         <p class="gd-i">{s[k][1]}</p>
         {s.tools?.length && <p class="gd-t">{s.tools.map((t) => <a class="btn" href={href(`/araclar/${t}`, lang)}>{tools.find((x) => x.slug === t)?.[k].name} →</a>)}</p>}
@@ -54,8 +55,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
             {s.terms?.map((id) => { const t = TERMS.find((x) => x.id === id); return t && <a class="tag-g" href={`${gl}/${tr ? id : TERIM_EN[id]}`}>{t[k][0]}</a>; })}
           </p>
         )}
-        <div class="gd-son"><p><b>{T('Aşama bitti mi?', 'Is this stage done?')}</b> {s.soru[k]}</p>
-        {STAGES[si + 1] ? <a class="more" href={`#${STAGES[si + 1].id}`}>{T('Sonraki aşama', 'Next stage')}: {STAGES[si + 1][k][0]}</a> : <a class="more" href={href('/araclar/asrs-anahtar-teslim', lang)}>{T('Sonraki adım: ön bütçeyi hesaplayın', 'Next step: work out the early budget')}</a>}</div>
+        <div class="gd-son"><p><b>{T('Bir sonraki işe geçmeden önce kontrol edin:', 'Check this before moving on:')}</b> {s.soru[k]}</p>
+        {STAGES[si + 1] ? <a class="more" href={`#${STAGES[si + 1].id}`}>{STAGES[si + 1].id === 'depo' ? T('Ayrı bölüm', 'Separate section') : T('Sonraki aşama', 'Next stage')}: {STAGES[si + 1][k][0]}</a> : <a class="more" href={href('/araclar/asrs-anahtar-teslim', lang)}>{T('Otomatik deponun ön bütçesini hesaplayın', 'Estimate the budget for an automated warehouse')}</a>}</div>
       </section>
     ))}
     <p class="gd-end"><a class="more" href={tr ? '/sablonlar' : '/en/templates'}>{T('Ücretsiz Excel şablonları', 'Free Excel templates')}</a></p>

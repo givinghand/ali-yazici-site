@@ -15,7 +15,7 @@ const T = (tr: string, e: string) => (en ? e : tr);
 const B0 = bosDurum();
 
 // Birim çevirisi
-const UEN: Record<string, string> = { adet: 'pcs', ton: 't', 'adam-gün': 'man-days', sefer: 'trips', 'araç-km': 'vehicle-km', aks: 'grid lines', delik: 'holes', ayak: 'uprights', paket: 'lump sum', 'kişi-ay': 'person-months', 'vinç-ay': 'crane-months', 'vinç': 'cranes', 'gün': 'days', 'adet-ay': 'unit-months', ay: 'months', koridor: 'aisles', 'kişi': 'people', kontrol: 'inspections', 'yıl': 'years', 'araç-ay': 'vehicle-months', 'ton/gün': 't/day', 'adet/ton': 'pcs/t' };
+const UEN: Record<string, string> = { adet: 'pcs', ton: 't', 'kişi-gün': 'person-days', sefer: 'trips', 'araç-km': 'vehicle-km', aks: 'grid lines', delik: 'holes', ayak: 'uprights', paket: 'lump sum', 'kişi-ay': 'person-months', 'vinç-ay': 'crane-months', 'vinç': 'cranes', 'gün': 'days', 'adet-ay': 'unit-months', ay: 'months', koridor: 'aisles', 'kişi': 'people', kontrol: 'inspections', 'yıl': 'years', 'araç-ay': 'vehicle-months', 'ton/gün': 't/day', 'adet/ton': 'pcs/t' };
 const U = (u: string) => (en ? UEN[u] ?? u : u);
 
 // İlk fiyat için yeterli girdiler; kalanlar "Ayrıntılı girdiler" altında
@@ -29,6 +29,7 @@ const nav: [string, string, string][] = [
 ];
 const GRP_EN: Record<string, string> = { 'Referans proje': 'Reference project', 'Referans girdiler': 'Reference inputs', 'Referans fiyatlar': 'Reference prices', 'Tutarlılık': 'Consistency checks', 'Montaj verimi': 'Erection productivity', 'Çarpanlar': 'Factors', 'İşçilik': 'Labour', 'Vinç': 'Cranes', Ekipman: 'Equipment', 'KKD ve belgeler': 'PPE and certificates', 'İlave disiplinler': 'Additional trades', Finansal: 'Financial' };
 const kabGruplar = [...new Set(KABULLER.map((r) => r[1]))];
+const DUR_TR: Record<string, string> = { KABUL: 'VARSAYIM' };
 const DUR_EN: Record<string, string> = { 'DOĞRULANMIŞ': 'VERIFIED', 'KAYNAKLI': 'SOURCED', 'KABUL': 'ASSUMED' };
 const durCls = (d: string) => (d === 'DOĞRULANMIŞ' ? 'ok' : d === 'KAYNAKLI' ? 'warn' : 'kb');
 const nfS = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { maximumFractionDigits: 4 });
@@ -55,27 +56,27 @@ const ucretGr: [string, number][] = GRUPLAR.map(([g]) => [g, KALEMLER.filter((r:
 const KAYNAKCA: { g: string; ad: string; en: string; url?: string; kul: string; kule: string; tarih?: string }[] = [
   { g: 'veri', ad: 'TCMB, gösterge niteliğindeki döviz kurları (döviz satış)', en: 'CBRT indicative exchange rates (selling)', url: 'https://www.tcmb.gov.tr/kurlar/today.xml', kul: 'EUR/TL ve USD/TL kuru; her iş günü otomatik', kule: 'EUR/TRY and USD/TRY; automatic every business day', tarih: 'kur' },
   { g: 'veri', ad: 'TÜİK / TCMB, tüketici fiyat endeksi (TÜFE)', en: 'TurkStat / CBRT consumer price index (CPI)', url: 'https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Tuketici+Fiyatlari', kul: 'İşçilik ve hizmet fiyatlarının güncellenmesi (TÜFE ve %50 TÜFE + %50 asgari ücret)', kule: 'Escalation of labour and service prices (CPI and 50% CPI + 50% minimum wage)', tarih: 'tufe' },
-  { g: 'veri', ad: 'TÜİK / TCMB, yurt içi üretici fiyat endeksi (Yİ-ÜFE)', en: 'TurkStat / CBRT domestic producer price index (PPI)', url: 'https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Uretici+Fiyatlari', kul: 'Genel üretici fiyatları', kule: 'General producer prices', tarih: 'yiufe' },
-  { g: 'veri', ad: 'TÜİK, Yİ-ÜFE alt sektör endeksleri (2003=100): 24.1 ana demir-çelik, 28 makine ve ekipman, 28.22 kaldırma ve taşıma ekipmanı, 23.63 hazır beton, 19.2 rafine petrol ürünleri; brüt asgari ücret', en: 'TurkStat PPI sub-sector indices (2003=100): 24.1 basic iron and steel, 28 machinery and equipment, 28.22 lifting and handling equipment, 23.63 ready-mix concrete, 19.2 refined petroleum; gross minimum wage', url: 'https://www.hakedis.org/endeksler/yapim-isleri-fiyat-farki-endeksleri-kasim-2013-sonrasi', kul: 'Çelik, ekipman, beton, akaryakıt ve ücret kalemlerinin baz ayından güncellenmesi', kule: 'Escalation of steel, equipment, concrete, fuel and wage items from their base month', tarih: 'endeks' },
+  { g: 'veri', ad: 'TÜİK / TCMB, yurt içi üretici fiyat endeksi (Yİ-ÜFE)', en: 'TurkStat / CBRT domestic producer price index (D-PPI)', url: 'https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Uretici+Fiyatlari', kul: 'Genel üretici fiyatları', kule: 'General producer prices', tarih: 'yiufe' },
+  { g: 'veri', ad: 'TÜİK, Yİ-ÜFE alt sektör endeksleri (2003=100): 24.1 ana demir-çelik, 28 makine ve ekipman, 28.22 kaldırma ve taşıma ekipmanı, 23.63 hazır beton, 19.2 rafine petrol ürünleri; brüt asgari ücret', en: 'TurkStat D-PPI sub-sector indices (2003=100): 24.1 basic iron and steel, 28 machinery and equipment, 28.22 lifting and handling equipment, 23.63 ready-mix concrete, 19.2 refined petroleum; gross minimum wage', url: 'https://www.hakedis.org/endeksler/yapim-isleri-fiyat-farki-endeksleri-kasim-2013-sonrasi', kul: 'Çelik, ekipman, beton, akaryakıt ve ücret kalemlerinin baz ayından güncellenmesi', kule: 'Escalation of steel, equipment, concrete, fuel and wage items from their base month', tarih: 'endeks' },
   { g: 'veri', ad: `SGK İstatistik Yıllığı ${BOLGE_KAYNAK.yil}, Tablo 1.17: il bazında prime esas ortalama günlük kazanç`, en: `SGK Statistical Yearbook ${BOLGE_KAYNAK.yil}, Table 1.17: average daily insurable earnings by province`, url: BOLGE_KAYNAK.url, kul: 'Bölgesel ücret endeksi (TL ücret kalemleri)', kule: 'Regional wage index (TRY wage items)' },
   { g: 'veri', ad: 'Natural Earth 1:10m, idari sınırlar (kamu malı)', en: 'Natural Earth 1:10m admin boundaries (public domain)', url: 'https://www.naturalearthdata.com/', kul: 'İl haritası ve konum', kule: 'Province map and location' },
   { g: 'std', ad: 'EN 15512: Sabit çelik depolama sistemleri, ayarlanabilir palet rafı, yapısal tasarım ilkeleri', en: 'EN 15512: Steel static storage systems, adjustable pallet racking, principles for structural design', url: 'https://knowledge.bsigroup.com/', kul: 'Raf yapısı, deprem bağlantıları', kule: 'Rack structure, seismic connections' },
   { g: 'std', ad: 'EN 15620: Ayarlanabilir palet rafı, toleranslar, deformasyonlar ve boşluklar', en: 'EN 15620: Adjustable pallet racking, tolerances, deformations and clearances', url: 'https://knowledge.bsigroup.com/', kul: 'Tolerans ölçümü ve yük testi (TD-07), zemin düzlüğü', kule: 'Tolerance survey and load test (TD-07), floor flatness' },
-  { g: 'std', ad: 'EN 528: Raylı istifleme makineleri (stacker crane), güvenlik', en: 'EN 528: Rail dependent storage and retrieval equipment, safety', url: 'https://knowledge.bsigroup.com/', kul: 'Stacker crane, ray ve bakım alanı kalemleri', kule: 'Stacker crane, rail and maintenance area items' },
-  { g: 'std', ad: 'FEM 9.851: Otomatik depo sistemlerinde performans verileri ve çevrim süreleri', en: 'FEM 9.851: Performance data of S/R machines, cycle times', url: 'https://www.fem-eur.com/', kul: 'Koridor, crane sayısı ve kapasite kontrolleri', kule: 'Aisle, crane count and capacity checks' },
+  { g: 'std', ad: 'EN 528: Raylı istif makineleri (SRM), güvenlik', en: 'EN 528: Rail dependent storage and retrieval equipment, safety', url: 'https://knowledge.bsigroup.com/', kul: 'İstif makinesi, ray ve bakım alanı kalemleri', kule: 'Stacker crane, rail and maintenance area items' },
+  { g: 'std', ad: 'FEM 9.851: Otomatik depo sistemlerinde performans verileri ve çevrim süreleri', en: 'FEM 9.851: Performance data of S/R machines, cycle times', url: 'https://www.fem-eur.com/', kul: 'Koridor, istif makinesi sayısı ve kapasite kontrolleri', kule: 'Aisle, stacker crane count and capacity checks' },
   { g: 'std', ad: 'TBDY 2018: Türkiye Bina Deprem Yönetmeliği (AFAD deprem tehlike haritası, Ss)', en: 'TBDY 2018: Turkish Building Earthquake Code (AFAD hazard map, Ss)', url: 'https://tdth.afad.gov.tr/', kul: 'Deprem girdisi (Ss) ve deprem modülü uyarısı', kule: 'Seismic input (Ss) and seismic module check' },
   { g: 'ref', ad: 'Referans proje: saha maliyet icmali ve günlük puantaj derlemesi (U), fiyatlandırma modeli (M), anonim kalibrasyon seti', en: 'Reference project: compiled site cost summary and daily timesheets (U), pricing model (M), anonymised calibration set', kul: 'Verimlilik, ekip payları, oranlar ve referans birim fiyatlar', kule: 'Productivities, crew shares, ratios and reference unit prices' },
-  { g: 'ref', ad: 'Piyasa araştırması ve benzer proje teklifleri, Aralık 2026', en: 'Market survey and comparable project quotes, December 2026', kul: 'Kaynağı KABUL olan referans fiyatlar', kule: 'Reference prices marked ASSUMED' },
+  { g: 'ref', ad: 'Piyasa araştırması ve benzer proje teklifleri, Aralık 2026', en: 'Market survey and comparable project quotes, December 2026', kul: 'Durumu VARSAYIM olan referans fiyatlar', kule: 'Reference prices marked ASSUMED' },
 ];
 const KG: Record<string, [string, string]> = { veri: ['Veri ve endeksler (otomatik)', 'Data and indices (automatic)'], std: ['Standartlar ve yönetmelikler', 'Standards and codes'], ref: ['Referans proje', 'Reference project'] };
 const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 ---
-<Base lang={lang} title={T('ASRS Depo Maliyeti Hesaplama – €/Palet ve €/Ton', 'ASRS Cost Calculator – €/Pallet and €/Tonne')} description={T('Raf tonajı, koridor ve makine sayısıyla ön bütçe hazırlayın. İşçilik, otomasyon ve kabuk maliyetlerini ayrı inceleyin.', 'Build an early budget from rack tonnage, aisles and cranes. Review labour, automation and envelope costs separately, with dated prices and visible assumptions.')} darkTop>
-  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-201'], [T('Tür', 'Type'), T('Hesap motoru', 'Cost engine')], [T('Sürüm', 'Version'), SURUM], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
+<Base lang={lang} title={T('Otomatik Depo (AS/RS) Maliyeti Hesaplama – ASRS €/Palet', 'AS/RS Cost Calculator – Automated Warehouse €/Pallet')} description={T('Koridor sayısı ve çelik tonajıyla otomatik depo ön bütçesi çıkarın. Kendi tekliflerinizi referans fiyatlardan ayırın.', 'Build an early budget for an automated warehouse from the number of aisles and the steel tonnage. Keep your own quotes apart from the reference prices.')} darkTop>
+  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-201'], [T('Tür', 'Type'), T('Hesap aracı', 'Calculator')], [T('Sürüm', 'Version'), SURUM], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap ahead">
-    <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('ASRS maliyeti', 'ASRS cost')]]} />
-    <h1 class="split">{T('Otomatik depo yatırım maliyeti', 'Automated warehouse investment cost')}</h1>
-    <p class="lede">{T(`Tonaj, koridor ve bina ölçüsüyle ASRS ön bütçesi. Boş bıraktığınız değerler 5.500 tonluk referans projeden gelir; fiyatlar kaynağı ve tarihiyle görünür.`, `An early ASRS budget from tonnage, aisles and building size, priced on Turkish wages and indices and the CBRT rate. Values you leave blank come from a 5,500 t reference project, each with its source and date.`)}</p>
+    <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('AS/RS bütçesi', 'AS/RS budget')]]} />
+    <h1 class="split">{T('Otomatik deponun yatırım bütçesi', 'Estimate the installed cost of an automated warehouse')}</h1>
+    <p class="lede">{T('Tonajı, koridor sayısını ve bina ölçülerini girin. Referans proje açıksa araç boş alanları örnek verilerle tamamlar. Sonucu karşılaştırırken kaç kalemde kendi teklifinizi kullandığınızı kontrol edin. Hesap, Türkiye işçilik ücretlerine, yayımlanmış fiyat endekslerine ve aşağıdaki TCMB kuruna dayanır.', 'Enter the tonnage, the number of aisles and the building dimensions. If the reference project is on, the tool fills blank fields with example data. When you compare results, check how many items use your own quotes. The estimate uses Turkish labour rates, published price indices and the CBRT exchange rate shown below.')}</p>
   </header>
   </PageStage>
 
@@ -89,7 +90,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       </div>
       <div class="tk"><span class="lbl">USD / TL</span><b id="tk-usd">—</b><small id="tk-usd-d" class="delta"></small></div>
       <div class="tk"><span class="lbl">{T("TÜFE yıllık", "CPI y/y")}</span><b id="tk-tufe">—</b><small id="tk-tufe-m"></small></div>
-      <div class="tk"><span class="lbl">{T("Yİ-ÜFE yıllık", "PPI y/y")}</span><b id="tk-ufe">—</b><small id="tk-ufe-m"></small></div>
+      <div class="tk"><span class="lbl">{T("Yİ-ÜFE yıllık", "D-PPI y/y")}</span><b id="tk-ufe">—</b><small id="tk-ufe-m"></small></div>
       <div class="tk tk-src"><span class="lbl">{T("Kaynak", "Source")}</span><small id="tk-src">{T("Veriler yükleniyor…", "Loading data…")}</small></div>
     </div>
   </section>
@@ -104,14 +105,15 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         <button class="btn ghost" type="button" data-act="temizle">{T("Formu temizle", "Clear form")}</button>
         <button class="btn ghost" type="button" data-act="makale">{T('3.000 t örneğini yükle', 'Load the 3,000 t example')}</button>
         <button class="btn ghost" type="button" data-act="geri" hidden>{T('Kendi girdilerime dön', 'Back to my inputs')}</button>
+        <button class="btn ghost" type="button" data-act="bugun" hidden>{T('Bugünün verileriyle yenile', 'Update with today’s data')}</button>
         <span class="dim" id="ornek-not">{T("Girdileriniz bu tarayıcıda kendiliğinden saklanır.", "Your inputs are kept in this browser automatically.")}</span>
       </div>
 
       <fieldset id="s-proje" class="sec">
-        <legend><b>01</b>{T("Temel proje faktörleri", "Core project factors")}</legend>
+        <legend><b>01</b>{T("Depo ölçüleri ve kapasite", "Warehouse dimensions and capacity")}</legend>
         <p class="hint">{T('Depo tipi ve altı ölçü ilk fiyat için yeterli. Boş bırakılan kutunun gri değeri referans projeden gelir. Palet sayısı toplam tutarı değiştirmez; palet başına maliyeti hesaplamak için kullanılır.', 'The warehouse type and six dimensions are enough for a first price. Grey values in blank boxes come from the reference project. The pallet count does not change the total; it is used to work out the cost per pallet.')}</p>
         <label class="row"><span>{T("Proje adı", "Project name")}</span><span class="in"><input name="p:ad" type="text" class="txt" placeholder={T("girilmedi", "not entered")} /></span></label>
-        <label class="row libsw"><span>{T("Referans proje", "Reference project")} <b class="ref-st" data-o="refSt">{T("açık", "on")}</b><small>{T("Açıkken boş bıraktığınız her değer referans projeden gelir; gri yazılar onun değerleridir. Kendi projeniz için kapatın: her şey sıfırlanır, hesap yalnız sizin girdiğiniz verilerle çalışır.", "When on, every value you leave blank comes from the reference project; grey text shows its values. Switch it off for your own project: everything resets and the engine uses only the data you enter.")}</small></span>
+        <label class="row libsw"><span>{T("Referans proje", "Reference project")} <b class="ref-st" data-o="refSt">{T("açık", "on")}</b><small>{T("Açıkken boş bıraktığınız her değer referans projeden gelir; gri yazılar onun değerleridir. Kapatınca referans değerleri hesaptan çıkar. Elle girdiğiniz bilgiler korunur.", "When on, every value you leave blank comes from the reference project; grey text shows its values. Switching it off removes the reference values. Information you entered yourself is kept.")}</small></span>
           <span class="sw"><input type="checkbox" name="kutuphane" checked /><i class="switch" aria-hidden="true"></i></span>
         </label>
         {[false, true].map((ayr) => {
@@ -167,16 +169,17 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       </fieldset>
 
       <fieldset id="s-geri" class="sec">
-        <legend>{T('Basit geri dönüş', 'Simple payback')}</legend>
-        <p class="hint">{T('Yatırım ÷ yıllık net tasarruf. İndirgeme, vergi ve enflasyon içermez.', 'Investment ÷ annual net saving. No discounting, tax or inflation.')}</p>
+        <legend>{T('Basit geri ödeme süresi', 'Simple payback')}</legend>
+        <p class="hint">{T('Alternatif deponun bedelini yazarsanız ek yatırım, yazmazsanız toplam yatırım yıllık net tasarrufa bölünür. İskonto, vergi ve enflasyon hesaba katılmaz.', 'With the cost of the alternative warehouse, the additional investment is divided by the annual net saving; without it, the total investment is. Discounting, tax and inflation are not included.')}</p>
         <label class="row"><span>{T('Yıllık tasarruf (işçilik, alan, hata, enerji)', 'Annual saving (labour, space, errors, energy)')}</span><span class="in"><input name="g:tas" type="text" inputmode="decimal" placeholder={T('girilmedi', 'not entered')} /><em>€/{T('yıl', 'yr')}</em></span></label>
         <label class="row"><span>{T('Yıllık ek gider (bakım, yazılım, yedek parça)', 'Added annual cost (maintenance, software, spares)')}</span><span class="in"><input name="g:gid" type="text" inputmode="decimal" placeholder={T('girilmedi', 'not entered')} /><em>€/{T('yıl', 'yr')}</em></span></label>
+        <label class="row"><span>{T('Alternatif deponun yatırım bedeli (€)', 'Investment cost of the alternative warehouse (€)')}<small>{T('Aynı kapasite ve hizmet düzeyi için diğer teklifin toplam bedelini yazın. Arazi, bina ve vergileri iki seçenekte de aynı kapsamda tutun.', 'Enter the total of the other quote for the same capacity and service level. Keep land, building and taxes in the same scope for both options.')}</small></span><span class="in"><input name="g:alt" type="text" inputmode="decimal" placeholder={T('isteğe bağlı', 'optional')} /><em>€</em></span></label>
         <p class="lokout" id="geri-out">—</p>
       </fieldset>
 
       <div class="legend-k">
         <p><b>{T("Kalem satırı nasıl okunur?", "How to read an item row")}</b> {T("Miktar kutusunda formülün sonucu gri yazıyla görünür; üzerine yazarsanız elle girilen miktar kullanılır. Birim fiyatı kendi para biriminde yazın, sonra “Kaynak ve tarih” altında kaynağını ve tarihini girin. Kaynak ve tarih olmadan fiyat toplama katılmaz.", "The quantity box shows the formula result in grey; type over it to use a manual quantity. Enter the unit price in its own currency, then add its source and date under “Source and date”. Without a source and date the price is not added to the total.")}</p>
-        <p><span class="chip ok">{T("DOĞRULANMIŞ", "VERIFIED")}</span> {T("proje verisi, fatura veya teklif", "project data, invoice or quote")} · <span class="chip warn">{T("KAYNAKLI", "SOURCED")}</span> {T("katalog, tedarikçi listesi, resmî endeks", "catalogue, supplier list, official index")} · <span class="chip kb">{T("KABUL", "ASSUMED")}</span> {T("mühendislik kabulü, kütüphaneden", "engineering assumption, from the library")} · <span class="chip bad">{T("EKSİK VERİ", "MISSING DATA")}</span> {T("henüz yok", "not available yet")} · <span class="chip new">{T("YENİ", "NEW")}</span> {T("standart listeye ek kalem", "item added to the standard list")}</p>
+        <p><span class="chip ok">{T("DOĞRULANMIŞ", "VERIFIED")}</span> {T("proje verisi, fatura veya teklif", "project data, invoice or quote")} · <span class="chip warn">{T("KAYNAKLI", "SOURCED")}</span> {T("katalog, tedarikçi listesi, resmî endeks", "catalogue, supplier list, official index")} · <span class="chip kb">{T("VARSAYIM", "ASSUMED")}</span> {T("mühendislik varsayımı, referans projeden", "engineering assumption, from the reference project")} · <span class="chip bad">{T("EKSİK VERİ", "MISSING DATA")}</span> {T("henüz yok", "not available yet")} · <span class="chip new">{T("YENİ", "NEW")}</span> {T("standart listeye ek kalem", "item added to the standard list")}</p>
       </div>
 
       {GRUPLAR.map(([gk, gad, gen], gi) => (
@@ -260,7 +263,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         <div class="covbar"><i id="cov-i"></i></div>
         <p id="cov-txt">—</p>
         <p id="cov-st" class="covst"></p>
-        <div id="teyit" class="teyit" hidden><b>{T('Önce bu fiyatları teyit edin', 'Confirm these prices first')}</b><ol></ol></div>
+        <div id="teyit" class="teyit" hidden><b>{T('Tutarı en çok etkileyen üç varsayım. Önce bunlar için teklif alın.', 'The three assumptions with the largest amounts. Get quotes for these first.')}</b><ol></ol></div>
         <ul id="uy" class="uy" hidden></ul>
         <details class="covd"><summary>{T("Eksik kalemler", "Missing items")}</summary><p id="cov-list">—</p></details>
       </div>
@@ -278,8 +281,9 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         <div><small>{T("€ / ton çelik", "€ / t steel")}</small><b data-o="eurTon">—</b></div>
         <div><small>{T("€ / palet pozisyonu", "€ / pallet position")}</small><b data-o="eurPalet">—</b></div>
         <div><small>{T("€ / m² taban", "€ / m² footprint")}</small><b data-o="eurM2">—</b></div>
-        <div><small>{T("Montaj adam-günü", "Erection man-days")}</small><b data-o="adamGun">—</b></div>
+        <div><small>{T("Montaj kişi-günü", "Erection person-days")}</small><b data-o="adamGun">—</b></div>
       </div>
+      <p class="dim kpi-n"><small>{T('Palet yeri sayısı toplam tutarı değiştirmez, yalnız palet başına maliyeti değiştirir.', 'The number of pallet positions does not change the total; it only changes the cost per position.')}</small></p>
 
       <h3>{T("Gruplara göre dağılım", "Cost by group")} <small class="muted">{T("verili kalemler", "priced items")}</small></h3>
       <div class="cats" id="cats">
@@ -297,18 +301,18 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   </div>
 
   <section class="wrap disclaimer">
-    {en ? <p>The engine is for pre-feasibility and bid checking. Reference project values are labelled with their source and status; your own inputs always override them. All calculations run in your browser and inputs are stored only on this device. Map: Natural Earth (public domain), simplified. FX shown in the ticker: CBRT indicative selling rate.</p> : <p>Motor ön fizibilite ve teklif kontrolü içindir. Referans proje değerleri kaynağı ve durumuyla etiketlidir; sizin girdiğiniz değer her zaman önce gelir. Hesaplar tamamen tarayıcınızda çalışır, girdiler yalnızca bu cihazda saklanır. Harita: Natural Earth (kamu malı), sadeleştirilmiş. Şeritteki kur: TCMB gösterge niteliğindeki döviz satış kuru.</p>}
+    {en ? <p>The tool is for pre-feasibility and bid checking. Reference project values are labelled with their source and status; your own inputs always override them. All calculations run in your browser and inputs are stored only on this device. Map: Natural Earth (public domain), simplified. FX shown in the ticker: CBRT indicative selling rate.</p> : <p>Araç ön fizibilite ve teklif kontrolü içindir. Referans proje değerleri kaynağı ve durumuyla etiketlidir; sizin girdiğiniz değer her zaman önce gelir. Hesaplar tamamen tarayıcınızda çalışır, girdiler yalnızca bu cihazda saklanır. Harita: Natural Earth (kamu malı), sadeleştirilmiş. Şeritteki kur: TCMB gösterge niteliğindeki döviz satış kuru.</p>}
   </section>
 
   <section class="wrap kab" id="s-kabul">
     <details class="kabd">
-      <summary><b>{T("Referans proje: varsayımlar ve kabuller", "Reference project: assumptions and acceptances")}</b><span>{KABULLER.length} {T("kayıt · kaynak hücresi, baz ayı ve güncelleme endeksiyle", "entries · with source cell, base month and escalation index")}</span></summary>
-      <p class="hint">{T("Motorun kullandığı her verimlilik, oran ve birim fiyat burada tutulur. Kaynak: saha maliyet icmali ve günlük puantaj derlemesi (U) ile fiyatlandırma modeli (M). Tutarlar baz ayından son yayımlanan aya kadar ilgili TÜİK/TCMB endeksiyle otomatik güncellenir; endeksi olmayan fiziksel oranlar sabit kalır. Bir kalemde kendi fiyatınızı girerseniz kütüphane değeri kullanılmaz.", "Every productivity, ratio and unit price the engine uses is kept here. Sources: a compiled site cost summary and daily timesheet set (U) and a pricing model (M). Amounts are escalated from their base month to the latest published month with the matching TurkStat/CBRT index; physical ratios without an index stay fixed. Any price you enter in an item overrides the library value.")} <span id="kab-endeks"></span></p>
+      <summary><b>{T("Referans proje: varsayımlar", "Reference project: assumptions")}</b><span>{KABULLER.length} {T("kayıt · kaynak hücresi, baz ayı ve güncelleme endeksiyle", "entries · with source cell, base month and escalation index")}</span></summary>
+      <p class="hint">{T("Aracın kullandığı her verimlilik, oran ve birim fiyat burada tutulur. Kaynak: saha maliyet icmali ve günlük puantaj derlemesi (U) ile fiyatlandırma modeli (M). Tutarlar baz ayından son yayımlanan aya kadar ilgili TÜİK/TCMB endeksiyle otomatik güncellenir; endeksi olmayan fiziksel oranlar sabit kalır. Bir kalemde kendi fiyatınızı girerseniz kütüphane değeri kullanılmaz.", "Every productivity, ratio and unit price the tool uses is kept here. Sources: a compiled site cost summary and daily timesheet set (U) and a pricing model (M). Amounts are escalated from their base month to the latest published month with the matching TurkStat/CBRT index; physical ratios without an index stay fixed. Any price you enter in an item overrides the library value.")} <span id="kab-endeks"></span></p>
       {kabGruplar.map((gr) => (
         <div class="kabg">
           <h3>{en ? GRP_EN[gr] ?? gr : gr}</h3>
           <div class="kabt"><table class="kt">
-            <thead><tr><th>{T("Kod", "Code")}</th><th>{T("Kabul", "Assumption")}</th><th>{T("Baz değer", "Base value")}</th><th>{T("Endeks", "Index")}</th><th>{T("Güncel", "Current")}</th><th>{T("Durum", "Status")}</th><th>{T("Kaynak ve açıklama", "Source and note")}</th><th>{T("Kullanan kalemler", "Used by")}</th></tr></thead>
+            <thead><tr><th>{T("Kod", "Code")}</th><th>{T("Varsayım", "Assumption")}</th><th>{T("Baz değer", "Base value")}</th><th>{T("Endeks", "Index")}</th><th>{T("Güncel", "Current")}</th><th>{T("Durum", "Status")}</th><th>{T("Kaynak ve açıklama", "Source and note")}</th><th>{T("Kullanan kalemler", "Used by")}</th></tr></thead>
             <tbody>
               {KABULLER.filter((r) => r[1] === gr).map(([id, , ad, e, deger, birim, pb, ay, endeks, durum, kaynak, aciklama]: any) => (
                 <tr id={`kab-${id}`}>
@@ -317,7 +321,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
                   <td class="num" data-l={T('Baz', 'Base')}>{typeof deger === 'string' ? deger : nfS.format(deger)} <small>{birim}</small>{endeks ? <small class="dim"> · {ayS(ay)}</small> : null}</td>
                   <td>{endeks ? <small>{(ENDEKS_AD as any)[endeks]?.[en ? 1 : 0] ?? endeks}</small> : <small class="dim">{T("sabit", "fixed")}</small>}</td>
                   <td class="num" data-l={T('Güncel', 'Current')} data-kab={id}>{endeks ? '…' : typeof deger === 'string' ? deger : nfS.format(deger)}</td>
-                  <td><span class={`chip ${durCls(durum)}`}>{en ? DUR_EN[durum] : durum}</span></td>
+                  <td><span class={`chip ${durCls(durum)}`}>{en ? DUR_EN[durum] : DUR_TR[durum] ?? durum}</span></td>
                   <td><small>{kaynak}</small>{!en && aciklama ? <small class="dim"> {aciklama}</small> : null}</td>
                   <td data-l={T('Kullanan', 'Used by')} data-kabk={id}><small class="dim">—</small></td>
                 </tr>
@@ -337,25 +341,25 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       </div>
       <div class="kabg ref">
         <h3>{T("Kalibrasyon seti", "Calibration set")}</h3>
-        <p><b>{en ? 'Pallet ASRS, steel erection' : REFERANS.ad}</b> · {en ? '18 months' : REFERANS.donem} · {nf0.format(REFERANS.tonaj)} t · {T("KDV hariç", "excl. VAT")} <b>{nf0.format(REFERANS.toplamTL)} ₺</b></p>
+        <p><b>{en ? 'Pallet AS/RS, steel erection' : REFERANS.ad}</b> · {en ? '18 months' : REFERANS.donem} · {nf0.format(REFERANS.tonaj)} t · {T("KDV hariç", "excl. VAT")} <b>{nf0.format(REFERANS.toplamTL)} ₺</b></p>
         <div class="refg">
           <dl>
-            <div><dt>{T("Fiili çelikçi adam-günü", "Actual erector man-days")}</dt><dd>{nf0.format(REFERANS.fiiliAG)}</dd></div>
-            <div><dt>{T("Eşdeğer adam-gün (mesai çarpanlı)", "Equivalent man-days (with overtime)")}</dt><dd>{nfS.format(REFERANS.esdegerAG)}</dd></div>
+            <div><dt>{T("Fiili çelikçi kişi-günü", "Actual erector person-days")}</dt><dd>{nf0.format(REFERANS.fiiliAG)}</dd></div>
+            <div><dt>{T("Eşdeğer kişi-gün (mesai çarpanlı)", "Equivalent person-days (with overtime)")}</dt><dd>{nfS.format(REFERANS.esdegerAG)}</dd></div>
             <div><dt>{T("Pik / toplam kişi", "Peak / total people")}</dt><dd>{REFERANS.pikKisi} / {REFERANS.toplamKisi}</dd></div>
             <div><dt>{T("Kule vinç", "Tower cranes")}</dt><dd>{en ? '16 t + 14 t + 18 t (20 crane-months)' : REFERANS.vinc}</dd></div>
           </dl>
           <table><thead><tr><th>{T("Maliyet grubu", "Cost group")}</th><th>₺</th></tr></thead><tbody>
             {REFERANS.gruplar.map(([a, v]) => <tr><td>{RL(a as string)}</td><td class="num">{nf0.format(v as number)}</td></tr>)}
           </tbody></table>
-          <table><thead><tr><th>{T("Eşdeğer adam-gün kırılımı", "Equivalent man-day breakdown")}</th><th>AG</th></tr></thead><tbody>
+          <table><thead><tr><th>{T("Eşdeğer kişi-gün kırılımı", "Equivalent person-day breakdown")}</th><th>{T("kişi-gün", "person-days")}</th></tr></thead><tbody>
             {REFERANS.esdegerKirilim.map(([a, v]) => <tr><td>{RL(a as string)}</td><td class="num">{nfS.format(v as number)}</td></tr>)}
           </tbody></table>
           <table><thead><tr><th>{T("Aksama nedenleri", "Lost-day causes")} ({REFERANS.aksama.toplam} {T("gün", "days")}: {T("taşeron", "subcontractor")} {REFERANS.aksama.taseron}, {T("harici", "external")} {REFERANS.aksama.harici})</th><th>{T("gün", "days")}</th></tr></thead><tbody>
             {REFERANS.aksama.nedenler.map(([a, v]) => <tr><td>{RL(a as string)}</td><td class="num">{v}</td></tr>)}
           </tbody></table>
         </div>
-        <p class="dim"><small>{T(`Taşeron kaynaklı ${REFERANS.duraklamaKesinti.gun} duruş günü: ${nfS.format(REFERANS.duraklamaKesinti.esdegerAG)} eşdeğer AG, ${nf0.format(REFERANS.duraklamaKesinti.tl)} ₺ (FN-09 opsiyonel kesinti). ${REFERANS.tonajNot}.`, `Subcontractor-caused stoppage of ${REFERANS.duraklamaKesinti.gun} days: ${nfS.format(REFERANS.duraklamaKesinti.esdegerAG)} equivalent MD, ${nf0.format(REFERANS.duraklamaKesinti.tl)} ₺ (optional deduction FN-09).`)}</small></p>
+        <p class="dim"><small>{T(`Taşeron kaynaklı ${REFERANS.duraklamaKesinti.gun} duruş günü: ${nfS.format(REFERANS.duraklamaKesinti.esdegerAG)} eşdeğer kişi-gün, ${nf0.format(REFERANS.duraklamaKesinti.tl)} ₺ (FN-09 opsiyonel kesinti). ${REFERANS.tonajNot}.`, `Subcontractor-caused stoppage of ${REFERANS.duraklamaKesinti.gun} days: ${nfS.format(REFERANS.duraklamaKesinti.esdegerAG)} equivalent person-days, ${nf0.format(REFERANS.duraklamaKesinti.tl)} ₺ (optional deduction FN-09).`)}</small></p>
       </div>
     </details>
     <div class="kaynakca" id="s-kaynak">
@@ -450,6 +454,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
 
   /* --- form --- */
   .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 28px }
+  .toolbar .btn[hidden] { display: none }
   .toolbar.tight { margin: 12px 0 }
   .sec { border: 0; margin: 0 0 34px; padding: 0; scroll-margin-top: 130px; min-width: 0 }
   .sec legend, .sech { display: flex; align-items: baseline; gap: 12px; width: 100%; font: 800 22px/1.1 var(--display); font-stretch: 112%; padding: 0 0 12px; border-bottom: 1.5px solid var(--ink); margin-bottom: 4px }
@@ -696,7 +701,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
 
 <script>
   import { xlsx, belgeNo, indir, ST as XS } from '../scripts/xlsx';
-  import { hesapla, bosDurum, PROJE, PROJE_SEC, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, kabulDeger, bolgeEndeks, kapsamFarki, SURUM, BOLGE_KAYNAK } from '../lib/asrs-motor.js';
+  import { hesapla, bosDurum, PROJE, PROJE_SEC, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, endeksKes, kabulDeger, bolgeEndeks, kapsamFarki, SURUM, BOLGE_KAYNAK } from '../lib/asrs-motor.js';
+  import { geriOdeme } from '../lib/geri-odeme.js';
   import { olay } from '../scripts/olay';
   import { KABULLER, ENDEKS_AD } from '../data/asrs-kabuller.js';
   const KABUL_REF: Record<string, any> = Object.fromEntries((KABULLER as any[]).filter((r) => /^[PX]\./.test(r[0])).map((r) => [r[0], r[4]]));
@@ -718,7 +724,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   const pc = (v: number, d = 1) => (EN ? `${fmt(v, d)}%` : `%${fmt(v, d)}`);
   const pct = (v: number) => `${v >= 0 ? '+' : '−'}${pc(Math.abs(v) * 100)}`;
   const shortE = (v: number) => (Math.abs(v) >= 1e6 ? `${F[2].format(v / 1e6)} M€` : eur(v));
-  const DUR: Record<string, string> = EN ? { [DOG]: 'VERIFIED', [KAY]: 'SOURCED', [KAB]: 'ASSUMED', [EKS]: 'MISSING DATA', [KD]: 'OUT OF SCOPE' } : { [DOG]: DOG, [KAY]: KAY, [KAB]: KAB, [EKS]: EKS, [KD]: KD };
+  const DUR: Record<string, string> = EN ? { [DOG]: 'VERIFIED', [KAY]: 'SOURCED', [KAB]: 'ASSUMED', [EKS]: 'MISSING DATA', [KD]: 'OUT OF SCOPE' } : { [DOG]: DOG, [KAY]: KAY, [KAB]: 'VARSAYIM', [EKS]: EKS, [KD]: KD };
   const chipCls = (d: string) => (d === DOG ? 'ok' : d === KAY ? 'warn' : d === KAB ? 'kb' : d === EKS ? 'bad' : 'off');
   const fs = (v: any) => (isN(v) ? new Intl.NumberFormat(EN ? 'en-GB' : 'tr-TR', { maximumFractionDigits: Math.abs(v) >= 100 ? 0 : Math.abs(v) >= 1 ? 2 : 4 }).format(v) : '—');
   const parse = (s: string) => {
@@ -732,7 +738,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   };
   const numStr = (v: any) => (isN(v) ? (EN ? String(v) : String(v).replace('.', ',')) : '');
   const ayAd = (a: string) => { const [y, m] = a.split('-'); return `${(EN ? ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] : ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'])[+m - 1]} ${y}`; };
-  const UEN: Record<string, string> = { adet: 'pcs', ton: 't', 'adam-gün': 'man-days', sefer: 'trips', 'araç-km': 'vehicle-km', aks: 'grid lines', delik: 'holes', ayak: 'uprights', paket: 'lump sum', 'kişi-ay': 'person-months', 'vinç-ay': 'crane-months', 'vinç': 'cranes', 'gün': 'days', 'adet-ay': 'unit-months', ay: 'months', koridor: 'aisles', 'kişi': 'people', kontrol: 'inspections', 'yıl': 'years', 'araç-ay': 'vehicle-months' };
+  const UEN: Record<string, string> = { adet: 'pcs', ton: 't', 'kişi-gün': 'person-days', sefer: 'trips', 'araç-km': 'vehicle-km', aks: 'grid lines', delik: 'holes', ayak: 'uprights', paket: 'lump sum', 'kişi-ay': 'person-months', 'vinç-ay': 'crane-months', 'vinç': 'cranes', 'gün': 'days', 'adet-ay': 'unit-months', ay: 'months', koridor: 'aisles', 'kişi': 'people', kontrol: 'inspections', 'yıl': 'years', 'araç-ay': 'vehicle-months' };
   const U = (u: string) => (EN ? UEN[u] ?? u : u);
 
   // Değer hemen son hâline yazılır; sayma efekti (pagefx → liveOut) yalnız görüntüdür ve yeni girdide iptal olur
@@ -758,7 +764,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     const outs = (k: string) => $$(`[data-o="${k}"]`);
     const rowEl: Record<string, HTMLElement> = Object.fromEntries($$('.kl', form).map((r) => [r.dataset.kod!, r]));
     let market: any = null;
-    let X: any = null;
+    let X: any = null, XB: any = null; // XB güncel endeks paketi; X tarihli örnekte örneğin ayında kesilir
     let last: any = null;
     let lok: any = { proje: null };
     let kapsam: any = { tip: '', baz: '', karar: '' }, bekliyor = false, sonGirdi = new Date();
@@ -774,7 +780,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       for (const [k] of PROJE_SEC) S.proje[k] = el(`p:${k}`)!.value;
       for (const [k] of PROJE) S.proje[k] = parse(el(`p:${k}`)!.value);
       S.kur = { eurTl: parse(el('k:eurTl')!.value), usdTl: parse(el('k:usdTl')!.value), tarih: el('k:tarih')!.value, kaynak: el('k:kaynak')!.value.trim() };
-      S.geri = { tas: parse(el('g:tas')!.value), gid: parse(el('g:gid')!.value) };
+      S.geri = { tas: parse(el('g:tas')!.value), gid: parse(el('g:gid')!.value), alt: parse(el('g:alt')!.value) };
       S.kapsam = kapsam;
       S.kar = parse(el('kar')!.value); S.kdv = parse(el('kdv')!.value);
       for (const r of KALEMLER as any[]) {
@@ -803,7 +809,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       for (const [k] of PROJE) el(`p:${k}`)!.value = numStr(S.proje[k]);
       el('k:eurTl')!.value = numStr(S.kur.eurTl); el('k:usdTl')!.value = numStr(S.kur.usdTl);
       el('k:tarih')!.value = S.kur.tarih || ''; el('k:kaynak')!.value = S.kur.kaynak || '';
-      el('g:tas')!.value = numStr(S.geri?.tas); el('g:gid')!.value = numStr(S.geri?.gid);
+      el('g:tas')!.value = numStr(S.geri?.tas); el('g:gid')!.value = numStr(S.geri?.gid); el('g:alt')!.value = numStr(S.geri?.alt);
       kapsam = S.kapsam?.tip === (S.proje.depoTipi || '') ? S.kapsam : { tip: S.proje.depoTipi || '', baz: S.proje.depoTipi || '', karar: '' };
       el('kar')!.value = numStr(S.kar); el('kdv')!.value = numStr(S.kdv);
       for (const r of KALEMLER as any[]) {
@@ -927,7 +933,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
           const birim = L.pb ? `${L.pb === 'EUR' ? '€' : L.pb === 'USD' ? '$' : '₺'}` : '';
           lt = `${Tr('Referans', 'Reference')} ${kLink(L.id)}: ${fs(L.deger)} ${birim}${e && e.oran !== 1 ? ` (${ayAd(e.baz)}) × ${fmt(e.oran, 3)} (${(ENDEKS_AD as any)[L.endeks]?.[EN ? 1 : 0] ?? L.endeks}) → ${fs(L.guncel)} ${birim} (${ayAd(e.son)})` : ''}`;
         }
-        if (row.aktif && kl.length) lt += `${lt ? ' · ' : ''}${Tr('Miktar kabulleri', 'Quantity assumptions')}: ${kl.map(kLink).join(', ')}`;
+        if (row.aktif && kl.length) lt += `${lt ? ' · ' : ''}${Tr('Miktar varsayımları', 'Quantity assumptions')}: ${kl.map(kLink).join(', ')}`;
         if (row.aktif && isN(row.bolge)) lt += `${lt ? ' · ' : ''}${Tr('Bölge', 'Region')} <a href="#kab-bolge">× ${fmt(row.bolge, 3)}</a> (${R.bolge.il})`;
         ln.innerHTML = lt;
         if (row.lib && !row.r.oran && !el(`${row.kod}:bf`)!.value.trim()) el(`${row.kod}:pb`)!.value = row.pb;
@@ -953,16 +959,16 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       outs('kdv')[0].textContent = T.kdv ? eur(T.kdv.eur) : Tr('oran girilmedi', 'rate not entered');
       outs('teklifKdv')[0].textContent = eur(T.teklifKdv.eur);
 
-      const C = R.kapsam;
+      const C = R.kapsam, top0 = R.toplam.maliyet.eur || 0;
       const kontrolGerek = bekliyor || R.kapsamUyumsuz.length > 0;
       const tam = C.verili === C.toplam && C.toplam > 0 && !kontrolGerek;
       if (C.verili) sonGirdi = new Date();
       outs('mbas')[0].textContent = !C.toplam ? Tr('Kapsam seçilmedi', 'No scope selected') : tam ? Tr('Toplam maliyet · KDV hariç', 'Total cost · excl. VAT') : kontrolGerek && C.verili === C.toplam ? Tr('Kapsamı kontrol edilecek maliyet · KDV hariç', 'Cost with scope to confirm · excl. VAT') : Tr('Kısmi maliyet · eksik veri var · KDV hariç', 'Partial cost · data missing · excl. VAT');
-      const pillTxt = tam ? Tr('✓ TAM', '✓ COMPLETE') : !C.toplam ? Tr('KAPSAM YOK', 'NO SCOPE') : kontrolGerek && C.verili === C.toplam ? Tr('KAPSAM KONTROLÜ', 'CHECK SCOPE') : `${C.verili}/${C.toplam} ${Tr('VERİLİ', 'PRICED')}`;
+      const pillTxt = tam ? Tr(`${C.toplam} KALEM FİYATLANDI`, `${C.toplam} ITEMS PRICED`) : !C.toplam ? Tr('KAPSAM YOK', 'NO SCOPE') : kontrolGerek && C.verili === C.toplam ? Tr('KAPSAM KONTROLÜ', 'CHECK SCOPE') : `${C.verili}/${C.toplam} ${Tr('VERİLİ', 'PRICED')}`;
       [$('#o-pill'), ...outs('dockPill')].forEach((p) => { p.textContent = pillTxt; p.className = `pill ${tam ? 'ok' : 'bad'}`; });
       ($('#cov-i') as HTMLElement).style.width = `${C.oran * 100}%`;
       $('#cov-txt').textContent = !C.toplam ? Tr('Hiçbir kalem kapsamda değil. Hesap için en az bir kalemi açın.', 'No item is in scope. Switch on at least one item.')
-        : Tr(`Fiyatlı satır: ${C.verili} / ${C.toplam}. Fiyatı olan satır, teyit edilmiş satır demek değildir; tutarın dayanağı:`, `Priced rows: ${C.verili} / ${C.toplam}. A priced row is not a confirmed one; the amount rests on:`);
+        : Tr(`${C.verili === C.toplam ? `${C.toplam} kalem fiyatlandı` : `${C.toplam} kalemden ${C.verili} tanesi fiyatlandı`}. ${top0 > 0 ? `Tutarın ${pc((C.tutarKB / top0) * 100, 0)}’i mühendislik varsayımlarına dayanıyor.` : ''}`, `${C.verili === C.toplam ? `${C.toplam} items priced` : `${C.verili} of ${C.toplam} items priced`}. ${top0 > 0 ? `${pc((C.tutarKB / top0) * 100, 0)} of the amount rests on engineering assumptions.` : ''}`);
       const ty = $('#teyit');
       ty.hidden = !R.teyit.length;
       $('ol', ty).innerHTML = R.teyit.map((x: any) => `<li><a href="#k-${x.kod}">${x.kod} ${EN ? x.r.en : x.r.ad}</a> · ${eur(x.tutar)}</li>`).join('');
@@ -970,19 +976,23 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       uy.hidden = !R.uyarilar.length;
       uy.innerHTML = R.uyarilar.map((x: any) => `<li>${EN ? x.en : x.tr}</li>`).join('');
       $('#cov-list').textContent = C.eksik.length ? C.eksik.join(', ') : Tr('Eksik kalem yok.', 'No missing items.');
-      const top0 = R.toplam.maliyet.eur || 0;
-      const sp = (n: number, t: number, a: string) => `${n} ${a} (${top0 > 0 ? pc((t / top0) * 100, 0) : '—'})`;
+      const sp = (n: number, t: number, a: string) => `${a}: ${n} ${Tr('kalem', 'items')}, ${Tr('tutarın', '')} ${top0 > 0 ? pc((t / top0) * 100, 0) : '—'}${Tr('’i', ' of the amount')}`.replace('  ', ' ');
       $('#cov-st').textContent = C.verili ? `${sp(C.d, C.tutarD, DUR[DOG])} · ${sp(C.k, C.tutarK, DUR[KAY])} · ${sp(C.kb, C.tutarKB, DUR[KAB])}` : '';
 
       // Basit geri dönüş
-      const net = (S.geri.tas || 0) - (S.geri.gid || 0), yat = T.teklif.eur;
-      $('#geri-out').textContent = !isN(S.geri.tas) ? Tr('Yıllık tasarrufu girince süre hesaplanır.', 'Enter the annual saving to get the payback time.') : net <= 0 ? Tr('Yıllık net tasarruf sıfır ya da eksi; bu girdilerle geri dönüş yok.', 'Annual net saving is zero or negative; there is no payback with these inputs.') : !yat ? '—' : `${eur(yat)} ÷ ${eur(net)}/${Tr('yıl', 'yr')} = ${fmt(yat / net, 1)} ${Tr('yıl', 'years')}${tam ? '' : Tr(' (kısmi maliyetle)', ' (on partial cost)')}`;
+      const GO = geriOdeme({ yatirim: T.teklif.eur, alternatif: S.geri.alt, tasarruf: S.geri.tas, gider: S.geri.gid });
+      const kisim = tam ? '' : Tr(' Bedel kısmi: eksik fiyatlar var.', ' The cost is partial: some prices are missing.');
+      $('#geri-out').textContent = GO.durum === 'bedel-yok' ? '—'
+        : GO.durum === 'ek-yatirim-yok' ? Tr('Otomasyon için ek yatırım gerekmiyor. İki seçeneğin işletme giderlerini yine karşılaştırın.', 'Automation needs no additional investment. Still compare the operating costs of the two options.') + kisim
+        : GO.durum === 'tasarruf-yok' ? Tr('Yıllık tasarrufu girince süre hesaplanır.', 'Enter the annual saving to get the payback time.')
+        : GO.durum === 'geri-donus-yok' ? Tr('Yıllık net tasarruf sıfır ya da eksi; bu girdilerle geri dönüş yok.', 'Annual net saving is zero or negative; there is no payback with these inputs.')
+        : `${GO.karsilastirma ? Tr('Ek yatırım', 'Additional investment') : Tr('Toplam yatırım', 'Total investment')} ${eur(GO.esas)} ÷ ${eur(GO.net)}/${Tr('yıl', 'yr')} = ${fmt(GO.yil, 1)} ${Tr('yıl', 'years')}.${GO.karsilastirma ? '' : Tr(' Klasik depo da kurulacaksa alternatifin bedelini yazın; o zaman yalnız aradaki fark hesaplanır.', ' If a conventional warehouse is the alternative, enter its cost; only the difference is then used.')}${kisim}`;
 
       const TU = R.turetilen;
       // Girdi altındaki etki satırları: türetilen değer canlı yazılır
       const FXF: Record<string, (v: number) => string> = {
-        crane: (v) => `${fmt(v)} stacker crane`, vinc: (v) => `${fmt(v)} ${Tr('kule vinç', v === 1 ? 'tower crane' : 'tower cranes')}`, ray: (v) => `${fmt(v)} m ${Tr('ray', 'rail')}`,
-        sure: (v) => `${fmt(v)} ${Tr('ay montaj', 'months erection')}`, adamGun: (v) => `${fmt(v)} ${Tr('adam-gün', 'man-days')}`, pikKisi: (v) => `${fmt(v)} ${Tr('pik kişi', 'peak people')}`,
+        crane: (v) => `${fmt(v)} ${Tr('istif makinesi', EN && v === 1 ? 'stacker crane' : 'stacker cranes')}`, vinc: (v) => `${fmt(v)} ${Tr('kule vinç', v === 1 ? 'tower crane' : 'tower cranes')}`, ray: (v) => `${fmt(v)} m ${Tr('ray', 'rail')}`,
+        sure: (v) => `${fmt(v)} ${Tr('ay montaj', 'months erection')}`, adamGun: (v) => `${fmt(v)} ${Tr('kişi-gün', 'person-days')}`, pikKisi: (v) => `${fmt(v)} ${Tr('pik kişi', 'peak people')}`,
         delik: (v) => `${fmt(v)} ${Tr('ankraj deliği', 'anchor holes')}`, vardiya: (v) => `× ${fmt(v, 3)} ${Tr('vardiya', 'shift')}`,
       };
       $$('[data-fx]').forEach((x) => { const k = x.dataset.fx!; const v = (TU as any)[k]; if (!x.dataset.ad) x.dataset.ad = x.textContent || ''; x.textContent = isN(v) ? FXF[k](v) : x.dataset.ad; x.classList.toggle('on', isN(v)); });
@@ -1052,7 +1062,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       else {
         const sm = R.kalib.filter((x: any) => isN(x.model));
         const tm = sm.reduce((s: number, x: any) => s + x.model, 0), tg = sm.reduce((s: number, x: any) => s + x.gercek, 0);
-        kb.innerHTML = `<table><thead><tr><th>${Tr('Kalem', 'Item')}</th><th>${Tr('Motor', 'Engine')}</th><th>${Tr('Gerçekleşen', 'Actual')}</th><th>${Tr('Fark', 'Gap')}</th></tr></thead><tbody>${R.kalib.map((x: any) => `<tr><td><code>${x.kod}</code> ${EN ? x.r.en : x.r.ad}</td><td>${isN(x.model) ? eur(x.model) : DUR[EKS]}</td><td>${eur(x.gercek)}</td><td>${isN(x.oran) ? pct(x.oran) : '—'}</td></tr>`).join('')}</tbody><tfoot><tr><td><b>${Tr('Karşılaştırılabilen toplam', 'Comparable total')}</b></td><td>${eur(tm)}</td><td>${eur(tg)}</td><td>${tg ? pct((tm - tg) / tg) : '—'}</td></tr></tfoot></table>`;
+        kb.innerHTML = `<table><thead><tr><th>${Tr('Kalem', 'Item')}</th><th>${Tr('Araç', 'Tool')}</th><th>${Tr('Gerçekleşen', 'Actual')}</th><th>${Tr('Fark', 'Gap')}</th></tr></thead><tbody>${R.kalib.map((x: any) => `<tr><td><code>${x.kod}</code> ${EN ? x.r.en : x.r.ad}</td><td>${isN(x.model) ? eur(x.model) : DUR[EKS]}</td><td>${eur(x.gercek)}</td><td>${isN(x.oran) ? pct(x.oran) : '—'}</td></tr>`).join('')}</tbody><tfoot><tr><td><b>${Tr('Karşılaştırılabilen toplam', 'Comparable total')}</b></td><td>${eur(tm)}</td><td>${eur(tg)}</td><td>${tg ? pct((tm - tg) / tg) : '—'}</td></tr></tfoot></table>`;
       }
 
       // Boş proje girdilerini işaretle
@@ -1105,19 +1115,28 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     // Örnek senaryolar: makaledeki 3.000 t depo ve yazılardaki koridor karşılaştırması. Kendi girdileriniz ayrıca saklanır.
     const YEDEK = `${KEY}:yedek`;
     const geriBtn = $('[data-act="geri"]');
+    const DONEM = `${KEY}:donem`, bugunBtn = $('[data-act="bugun"]');
+    // Tarihli örnek açıkken endeksler Kasım 2026'da durur; kullanıcı yenilemeden eski tutar değişmez
+    const donemKur = (ay: string, not = '') => {
+      try { if (ay) localStorage.setItem(DONEM, JSON.stringify([ay, not])); else localStorage.removeItem(DONEM); } catch {}
+      X = ay ? endeksKes(XB, ay) : XB; bugunBtn.hidden = !ay;
+      if (not) $('#ornek-not').textContent = not;
+      kabulGuncel();
+    };
+    const ORNEK_KUR = { eurTl: 54.9999, usdTl: 51.4406, tarih: '2026-12-21', kaynak: Tr('Tarihli örnekte sabit kur', 'Fixed rate of the dated example') };
     function ornekYukle(ayar: (S: any) => void, not: string) {
       try { if (!localStorage.getItem(YEDEK)) localStorage.setItem(YEDEK, JSON.stringify(read())); } catch {}
-      const S: any = bosDurum(); ayar(S);
-      write(S); if (!isN(S.kur.eurTl)) tcmbDoldur();
-      geriBtn.hidden = false; $('#ornek-not').textContent = not;
+      const S: any = bosDurum(); Object.assign(S.kur, ORNEK_KUR); ayar(S);
+      write(S); donemKur('2026-11', not);
+      geriBtn.hidden = false;
       render();
     }
     const makale = () => ornekYukle((S) => {
-      Object.assign(S.proje, { ad: Tr('Makale örneği, 3.000 t', 'Paper example, 3,000 t'), depoTipi: 'rackclad', tonaj: 3000, koridor: 4, palet: 22000, L: 140, W: 40, H: 32, ayak: 1400, ankrajAyak: 4 });
-      Object.assign(S.kur, { eurTl: 55, usdTl: 51.4406, tarih: '2026-12-18', kaynak: Tr('Makalede sabitlenen kur', 'Rate fixed in the paper') });
+      Object.assign(S.proje, { ad: Tr('Çalışma metni örneği, 3.000 t', 'Paper example, 3,000 t'), depoTipi: 'rackclad', tonaj: 3000, koridor: 4, palet: 22000, L: 140, W: 40, H: 32, ayak: 1400, ankrajAyak: 4 });
+      Object.assign(S.kur, { eurTl: 55, usdTl: 51.4406, tarih: '2026-12-18', kaynak: Tr('Çalışma metninde sabitlenen kur', 'Rate fixed in the paper') });
       S.satir['MK-04'].x.m = 350; S.satir['MK-02'].x.m = 560; S.satir['MK-03'].x.m = 560;
       for (const r of KALEMLER as any[]) if (r.g === 'RC' || r.g === 'MH') S.satir[r.k].on = false;
-    }, Tr('Makaledeki örnek yüklü: çatı, cephe ve mühendislik kapsam dışı, kur 55 ₺/€. Araçta fiyat kalemi daha ayrıntılı olduğu için sonuç makaledeki 10,3 M€ ile aynı değildir.', 'Paper example loaded: roof, façade and engineering out of scope, 55 ₺/€. The tool prices more items, so the result differs from the paper’s €10.3 m.'));
+    }, Tr('Çalışma metnindeki örnek yüklü: çatı, cephe ve mühendislik kapsam dışı, kur 55 ₺/€, endeksler Kasım 2026. Tutarlar siz yenilemeden değişmez. Araçta fiyat kalemi daha ayrıntılı olduğu için sonuç metindeki 10,3 M€ ile aynı değildir.', 'Paper example loaded: roof, façade and engineering out of scope, 55 ₺/€, November 2026 indices. The amounts stay fixed until you update them. The tool prices more items, so the result differs from the paper’s €10.3 m.'));
 
     // ------------------------------------------------ canlı şerit ve TCMB kuru
     function ticker() {
@@ -1188,12 +1207,13 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     const q = new URLSearchParams(location.search);
     const qOrnek = () => {
       if (q.get('ornek') === 'makale') makale();
-      else if (Number(q.get('koridor')) > 0) ornekYukle((S) => { S.proje.koridor = Number(q.get('koridor')); if (Number(q.get('makine')) > 0) S.proje.crane = Number(q.get('makine')); }, Tr(`Referans proje, ${q.get('koridor')} koridorla yüklü.`, `Reference project loaded with ${q.get('koridor')} aisles.`));
+      else if (Number(q.get('koridor')) > 0) ornekYukle((S) => { S.proje.koridor = Number(q.get('koridor')); if (Number(q.get('makine')) > 0) S.proje.crane = Number(q.get('makine')); }, Tr(`Referans proje, ${q.get('koridor')} koridorla yüklü. Kur 21.12.2026, endeksler Kasım 2026; tutarlar siz yenilemeden değişmez.`, `Reference project loaded with ${q.get('koridor')} aisles. Exchange rate of 21 Dec 2026, November 2026 indices; the amounts stay fixed until you update them.`));
     };
     loadMarket().then(([m, ex]) => {
       market = m;
-      if (m || ex) X = endeksSeti(ex, m);
-      kabulGuncel();
+      if (m || ex) XB = endeksSeti(ex, m);
+      let donem = ['', '']; try { donem = JSON.parse(localStorage.getItem(DONEM) || '["",""]'); } catch {}
+      donemKur(donem[0], donem[1]);
       ticker();
       // Kur boşsa TCMB kuru tarihi ve kaynağıyla doldurulur; kullanıcı değiştirebilir
       // TCMB'den otomatik dolmuş kur, yeni bülten gelince kendiliğinden güncellenir; elle girilen kur (başka kaynak) korunur
@@ -1221,9 +1241,10 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       if (!b || !document.body.contains(form)) return;
       const act = b.dataset.act;
       if (act === 'tcmb') { tcmbDoldur(); render(); }
-      if (act === 'temizle') { write(bosDurum()); tcmbDoldur(); render(); }
+      if (act === 'temizle') { donemKur('', Tr('Girdileriniz bu tarayıcıda kendiliğinden saklanır.', 'Your inputs are kept in this browser automatically.')); write(bosDurum()); tcmbDoldur(); render(); }
       if (act === 'makale') makale();
-      if (act === 'geri') { try { write(JSON.parse(localStorage.getItem(YEDEK)!)); localStorage.removeItem(YEDEK); } catch {} geriBtn.hidden = true; $('#ornek-not').textContent = Tr('Kendi girdileriniz geri yüklendi.', 'Your own inputs are back.'); history.replaceState(history.state, '', location.pathname); render(); }
+      if (act === 'bugun') { donemKur('', Tr('Örneğin ölçüleri korundu; kur ve endeksler güncel verilerle yenilendi.', 'The example keeps its dimensions; the rate and indices now use current data.')); tcmbDoldur(); render(); }
+      if (act === 'geri') { try { write(JSON.parse(localStorage.getItem(YEDEK)!)); localStorage.removeItem(YEDEK); } catch {} donemKur(''); geriBtn.hidden = true; $('#ornek-not').textContent = Tr('Kendi girdileriniz geri yüklendi.', 'Your own inputs are back.'); history.replaceState(history.state, '', location.pathname); render(); }
       if ((act === 'xlsx' || act === 'xlsxf') && last) excel(act === 'xlsxf').catch((e) => { console.error(e); $('#io-msg').textContent = Tr('Excel oluşturulamadı.', 'Could not create the Excel file.'); });
     });
     async function excel(formullu: boolean) {
@@ -1305,8 +1326,11 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         [L(Tr('Palet pozisyonu başına', 'Per pallet position')), nm(R.gosterge.eurPalet), Tr('€/palet', '€/pallet')],
         [L(Tr('Taban m² başına', 'Per m² of footprint')), nm(R.gosterge.eurM2), '€/m²'],
         [L(Tr('Montaj süresi', 'Erection duration')), nm(TU.sure), Tr('ay', 'months')],
-        [L(Tr('Montaj adam-günü', 'Erection man-days')), nm(TU.adamGun), Tr('adam-gün', 'man-days')],
-        ...(isN(S.geri.tas) ? [[L(Tr('Yıllık net tasarruf', 'Annual net saving')), nm(S.geri.tas - (S.geri.gid || 0)), Tr('€/yıl', '€/yr')], [L(Tr('Basit geri dönüş', 'Simple payback')), S.geri.tas - (S.geri.gid || 0) > 0 ? nm(T.teklif.eur / (S.geri.tas - (S.geri.gid || 0))) : W(Tr('yok', 'none')), Tr('yıl', 'years')]] : []),
+        [L(Tr('Montaj kişi-günü', 'Erection person-days')), nm(TU.adamGun), Tr('kişi-gün', 'person-days')],
+        ...(isN(S.geri.tas) ? (() => { const g = geriOdeme({ yatirim: T.teklif.eur, alternatif: S.geri.alt, tasarruf: S.geri.tas, gider: S.geri.gid }); return [
+          [L(Tr('Yıllık net tasarruf', 'Annual net saving')), nm(g.net), Tr('€/yıl', '€/yr')],
+          ...(g.karsilastirma ? [[L(Tr('Alternatif deponun yatırım bedeli', 'Investment cost of the alternative warehouse')), nm(S.geri.alt), '€'], [L(Tr('Ek yatırım', 'Additional investment')), nm(g.esas), '€']] : []),
+          [L(g.karsilastirma ? Tr('Basit geri ödeme süresi, ek yatırım', 'Simple payback, additional investment') : Tr('Basit geri ödeme süresi, toplam yatırım', 'Simple payback, total investment')), g.durum === 'tamam' ? nm(g.yil) : W(g.durum === 'ek-yatirim-yok' ? Tr('ek yatırım yok', 'no additional investment') : Tr('yok', 'none')), Tr('yıl', 'years')]]; })() : []),
         [],
         H([Tr('Tutarın dayanağı', 'Basis of the amount'), Tr('Tutar (EUR)', 'Amount (EUR)'), Tr('Pay', 'Share'), Tr('Satır', 'Rows')]),
         ...([[DOG, C.tutarD, C.d], [KAY, C.tutarK, C.k], [KAB, C.tutarKB, C.kb]] as any[]).map(([d, t, n]) => [L(DUR[d]), nm(t), { v: T.maliyet.eur ? t / T.maliyet.eur : null, s: XS.pct }, { v: n, s: XS.money }]),
@@ -1317,7 +1341,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       ];
       const alt: any[][] = [
         [L(Tr('Proje', 'Project')), W(proje)],
-        [L(Tr('Sürüm', 'Version')), W(`${Tr('ASRS hesap motoru', 'ASRS cost engine')} ${SURUM}`)],
+        [L(Tr('Sürüm', 'Version')), W(`${Tr('AS/RS maliyet aracı', 'AS/RS cost tool')} ${SURUM}`)],
         [L(Tr('Fiyat ve kur tarihi', 'Price and FX date')), W(`${Tr('Kur', 'FX')} ${S.kur.tarih || '—'} · ${$('#kab-endeks').textContent}`)],
         [L(Tr('Eksik veri kodları', 'Codes with missing data')), W(eksik)],
         [L(Tr('Kapsam dışı kodlar', 'Codes out of scope')), W(haric)],
@@ -1332,9 +1356,9 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       const kn: any[][] = [
         [L(Tr('Hazırlayan', 'Prepared by')), 'Ali K. Yazıcı'],
         [L(Tr('Kaynak', 'Source')), `https://alikyazici.com${location.pathname}`],
-        [L(Tr('Hak', 'Rights')), W(Tr(`© ${yil} Ali K. Yazıcı. Bu belge alikyazici.com ASRS maliyet aracının özgün yöntemi ve tasarımıyla üretilmiştir. Hazırlayan, belge numarası ve kaynak bilgisi belgenin ayrılmaz parçasıdır; kaldırılarak ya da kaynak gösterilmeden çoğaltılamaz, dağıtılamaz.`, `© ${yil} Ali K. Yazıcı. This document was produced with the original method and design of the alikyazici.com ASRS cost tool. The author, document number and source are an integral part of it; it may not be reproduced or distributed with them removed or without attribution.`))],
+        [L(Tr('Hak', 'Rights')), W(Tr(`© ${yil} Ali K. Yazıcı. Bu belge alikyazici.com AS/RS maliyet aracının özgün yöntemi ve tasarımıyla üretilmiştir. Hazırlayan, belge numarası ve kaynak bilgisi belgenin ayrılmaz parçasıdır; kaldırılarak ya da kaynak gösterilmeden çoğaltılamaz, dağıtılamaz.`, `© ${yil} Ali K. Yazıcı. This document was produced with the original method and design of the alikyazici.com AS/RS cost tool. The author, document number and source are an integral part of it; it may not be reproduced or distributed with them removed or without attribution.`))],
         [L(Tr('Kapsam', 'Scope')), W(Tr('Ön fizibilite ve teklif kontrolü içindir; ayrıntılı metrajın yerini tutmaz. Durumu EKSİK VERİ olan kalemler toplama katılmaz. Yüzde kalemlerinin matrahı Kırılım sayfasında yazılıdır.', 'For pre-feasibility and bid checks; it does not replace a detailed take-off. Items with MISSING DATA status are excluded from totals. The base of each percentage item is stated on the Breakdown sheet.'))],
-        [L(Tr('Veri kaynakları', 'Data sources')), W(Tr(`Kur: ${S.kur.kaynak || '—'}. Fiyat güncelleme: TÜİK Yİ-ÜFE alt endeksleri, TCMB TÜFE ve asgari ücret. Bölgesel ücret: SGK İstatistik Yıllığı ${BOLGE_KAYNAK.yil}, Tablo 1.17.`, `FX: ${S.kur.kaynak || '—'}. Price escalation: TurkStat domestic PPI sub-indices, CBRT CPI and minimum wage. Regional wages: SGK Statistical Yearbook ${BOLGE_KAYNAK.yil}, Table 1.17.`))],
+        [L(Tr('Veri kaynakları', 'Data sources')), W(Tr(`Kur: ${S.kur.kaynak || '—'}. Fiyat güncelleme: TÜİK Yİ-ÜFE alt endeksleri, TCMB TÜFE ve asgari ücret. Bölgesel ücret: SGK İstatistik Yıllığı ${BOLGE_KAYNAK.yil}, Tablo 1.17.`, `FX: ${S.kur.kaynak || '—'}. Price escalation: TurkStat D-PPI sub-indices, CBRT CPI and minimum wage. Regional wages: SGK Statistical Yearbook ${BOLGE_KAYNAK.yil}, Table 1.17.`))],
       ];
       const kod = await belgeNo('ASRS', JSON.stringify([S, T]));
       kn.splice(2, 0, [L(Tr('Belge no', 'Document no')), kod]);
@@ -1343,7 +1367,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         { name: GRS, cols: [50, 24, 12, 44], rows: gr, freeze: 1, merges: grM },
         { name: KRS, cols: [9, 38, 38, 13, 11, 13, 6, 13, 11, 11, 15, 15, 36, 11, ...(ekli ? [30, 14, 14, 10] : [])], rows: kr, freeze: 1, landscape: true },
         { name: Tr('Künye', 'Imprint'), cols: [20, 90], rows: kn },
-      ], { yazar: 'Ali K. Yazıcı', site: 'alikyazici.com', baslik: `${Tr('ASRS yatırım maliyeti', 'ASRS investment cost')} · ${proje}`, arac: Tr('ASRS hesap motoru', 'ASRS cost engine'), kod, en: EN, formullu });
+      ], { yazar: 'Ali K. Yazıcı', site: 'alikyazici.com', baslik: `${Tr('AS/RS yatırım bütçesi', 'AS/RS investment budget')} · ${proje}`, arac: Tr('AS/RS maliyet aracı', 'AS/RS cost tool'), kod, en: EN, formullu });
       indir(blob, `ASRS${formullu ? Tr('_formullu', '_formulas') : ''}_${stamp()}_${kod.slice(-8)}.xlsx`);
       $('#io-msg').textContent = `${Tr('İndirildi', 'Downloaded')} · ${kod}`;
       olay('export_created', 'asrs');

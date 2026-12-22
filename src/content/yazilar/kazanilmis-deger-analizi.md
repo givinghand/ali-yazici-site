@@ -1,14 +1,17 @@
 ---
-title: "Kazanılmış değer analizi (EVM)"
-description: "PV, EV ve AC ile maliyet ve süre performansını tek tabloda okumak: CPI, SPI, tamamlanma tahmini ve teknik ofiste pratik kullanımı."
-answer: "Kazanılmış değer analizi (EVM), maliyet ve süre performansını aynı ölçüyle okur: PV planlanan işin, EV fiilen yapılan işin bütçe tutarı, AC ise gerçekleşen maliyettir. CPI = EV / AC maliyet, SPI = EV / PV süre performansını gösterir; 1'in altı bütçe aşımı ya da gecikme demektir."
+title: "Bütçenin %60’ı harcandı. İşin ne kadarı bitti?"
+seo: "Kazanılmış değer analizi (EVM)"
+description: "PV, EV ve AC ile maliyet ve program performansını ölçün. CPI ve SPI değerlerini aynı rapor tarihinde yorumlayın."
+answer: "Harcama oranı tek başına fiziksel ilerlemeyi göstermez. Kazanılmış değer analizinde (EVM) tamamlanan işin bütçedeki karşılığı (EV), aynı tarihteki gerçekleşen maliyetle (AC) ve planlanan değerle (PV) karşılaştırılır: CPI = EV ÷ AC, SPI = EV ÷ PV. İş geç bitse bile tamamlandığında EV ve PV eşitlenebilir; bu yüzden bitiş tarihini ayrıca kontrol edin."
 date: 2026-06-19
-updated: 2026-12-21
+updated: 2026-12-22
 category: Planlama
 tags: [kazanılmış-değer, EVM, maliyet-kontrol, planlama, raporlama]
 ---
 
-"Bütçenin %60'ını harcadık" cümlesi tek başına bir şey söylemez. İşin %60'ı mı bitti, yoksa %40'ı mı? **Kazanılmış değer yöntemi** (Earned Value Management, EVM), maliyet ve süre performansını aynı ölçüyle okumayı sağlar.
+Önce tamamlanan işin bütçedeki karşılığını bulun. Bu tutarı aynı tarihte gerçekleşen maliyetle karşılaştırırsanız maliyet performansını, planlanan değerle karşılaştırırsanız programa göre ilerlemeyi ölçersiniz.
+
+Bu hesaba **kazanılmış değer yöntemi** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)) denir.
 
 ## Üç temel büyüklük
 
@@ -35,9 +38,9 @@ Bütçesi (BAC) 10.000.000 TL olan bir işin kümülatif değerleri; aynı rakam
 | 4 | 4.200.000 | 3.700.000 | 4.100.000 | 0,90 | 0,88 | 11.081.081 |
 | 5 | 5.800.000 | 5.100.000 | 5.650.000 | 0,90 | 0,88 | 11.078.431 |
 
-**İlk ay:** CPI = 450.000 ÷ 480.000 = 0,9375. Harcanan her 1 TL, 0,94 TL'lik iş üretmiş. SPI = 450.000 ÷ 500.000 = 0,90; iş planın %10 gerisinde. EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
+**İlk ay:** CPI = 450.000 ÷ 480.000 = 0,9375. Harcanan her 1 TL, 0,94 TL'lik iş üretmiş. SPI = 450.000 ÷ 500.000 = 0,90; iş planın %10 gerisinde. Mevcut maliyet performansı sürerse EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
 
-**Beşinci ay:** Tahmin bütçeyi **1.078.431 TL**, yani %10,8 aşıyor. İlk ayda bu fark 666.667 TL idi; ikinci aydan sonra CPI 0,90 çevresinde sabitlendi. Bu, tek seferlik bir aksama değil süren bir verim sorunu olduğunu gösterir. Kalan 4.900.000 TL'lik iş bütçeye sığacaksa bundan sonraki CPI'nin 4.900.000 ÷ 4.350.000 = 1,13 olması gerekir. Bugüne kadar 0,90 ile çalışan bir ekipten 1,13 beklemek gerçekçi değildir; bütçe revizyonu bu ay konuşulmalı.
+**Beşinci ay:** Tahmin bütçeyi **1.078.431 TL**, yani %10,8 aşıyor. İlk ayda bu fark 666.667 TL idi; ikinci aydan sonra CPI 0,90 çevresinde sabitlendi. Sapma ilk aya özgü kalmamış, dört ay boyunca aynı düzeyde sürmüştür. Kalan 4.900.000 TL'lik iş bütçeye sığacaksa bundan sonraki CPI'nin 4.900.000 ÷ 4.350.000 = 1,13 olması gerekir. Bugüne kadarki değer 0,90 olduğuna göre bu hedef için neyin değişeceğini kalem kalem yazın; yazılamıyorsa bütçe revizyonunu bu ay görüşün.
 
 ## Pratik kullanım
 
@@ -61,19 +64,16 @@ EVM bir sorunun varlığını ve büyüklüğünü gösterir, **nedenini** göst
 ## Sık sorulan sorular
 
 **CPI 1'in altındaysa ne anlama gelir?**
-Yapılan işin bütçe değeri, harcanan paradan azdır; yani proje bütçeyi aşıyordur. Örneğin CPI 0,90 ise, harcanan her 1 birim para karşılığında 0,90 birimlik iş yapılmıştır.
+Bugüne kadar yapılan iş, bütçedeki karşılığından daha pahalıya mal olmuştur. İş sonunda ne olacağı ayrı bir varsayım gerektirir. Örneğin CPI 0,90 ise, harcanan her 1 birim para karşılığında 0,90 birimlik iş yapılmıştır.
 
 **SPI neden proje sonuna doğru yanıltıcı olur?**
-İş bittiğinde EV, PV'ye eşitlenir ve SPI gecikmeli bitse bile 1'e döner. Bu yüzden proje sonuna yaklaşırken süre performansı iş programındaki kritik yol üzerinden de izlenmelidir.
+İş geç bitse bile tamamlandığında EV ve PV eşitlenebilir ve SPI 1 görünür. SPI gecikme günü vermez; süreyi iş programındaki kritik yoldan ve bitiş tarihinden ayrıca kontrol edin.
 
 **EAC nasıl hesaplanır?**
-En yaygın formül EAC = BAC / CPI'dır; yani mevcut maliyet performansı sürerse işin toplam kaça biteceği. BAC toplam bütçedir.
+Mevcut maliyet performansı sürerse EAC = BAC ÷ CPI. BAC toplam bütçedir. Henüz iş yapılmadıysa EV ve CPI sıfırdır; o ay EAC hesaplanmaz, hücreye "henüz hesaplanmaz" yazılır. AC sıfırsa CPI da tanımsızdır.
 
 **EVM küçük projelerde de kullanılır mı?**
 Basitleştirilmiş haliyle evet. Birkaç ana iş kalemi için aylık PV, EV ve AC izlemek bile sorunları erken gösterir. Planlanan değer için [S-eğrisi](/yazilar/nakit-akisi-ve-s-egrisi) kullanılabilir.
 
 **[Kazanılmış değer (EVM) şablonunu indir (.xlsx)](/sablonlar/kazanilmis-deger-evm-sablonu.xlsx)** · [Tüm şablonlar](/sablonlar)
 
-## Kısaca
-
-Kazanılmış değer, "ne kadar harcadık" sorusunu "harcadığımızın karşılığında ne aldık" sorusuna çevirir. Aylık raporun tek sayfasında CPI, SPI ve EAC'yi görmek, yönetime sorun büyümeden haber verir.

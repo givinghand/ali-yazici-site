@@ -1,14 +1,17 @@
 ---
-title: "Türkiye's 2026 building unit costs"
-description: "Türkiye's 2026 approximate building unit costs (Official Gazette 33157): how to pick the building class and group, how to calculate the cost per m², VAT and common mistakes, with a worked example."
-answer: "Türkiye's 2026 approximate building unit costs were published in Official Gazette no. 33157 on 3 February 2026 and apply from 1 January 2026. The approximate building cost is the unit cost per m² for the building's class and group multiplied by the total construction area; permit fees, design and site supervision fees are based on this figure."
+title: "Finding the right building group in Türkiye’s 2026 unit cost schedule"
+seo: "Türkiye's 2026 building unit costs"
+description: "Find the building group in Türkiye's 2026 approximate unit cost schedule. Work out the effect of area and VAT with an apartment example."
+answer: "Find the line that describes your building in the communiqué in Official Gazette no. 33157 of 3 February 2026 and multiply its TRY/m² rate before VAT by the total floor area. Example: housing above three storeys and up to 21.50 m is group III.B; 1,500 × 21,050 = TRY 31,575,000. The amount is used for architectural and engineering service fees and is not a construction budget."
 date: 2026-02-27
 updated: 2026-12-22
 category: Maliyet
 tags: [building-unit-cost, unit-cost, cost, permits, basics]
 ---
 
-Every year the Turkish construction sector waits for one table: the **approximate building unit costs** (yapı yaklaşık birim maliyetleri). The 2026 values were published by the Ministry of Environment, Urbanisation and Climate Change in the **Official Gazette no. 33157 of 3 February 2026**, effective from 1 January 2026. In this post I explain what the table is for, how to find your building's group and how to do the calculation step by step.
+Türkiye’s 2026 schedule lists the unit costs used to calculate architectural and engineering service fees. The same area can fall into a different group when the use or height changes. Find the line in the communiqué that describes the building, then multiply its rate before VAT by the total floor area.
+
+The **approximate building unit costs** (yapı yaklaşık birim maliyetleri) were published by the Ministry of Environment, Urbanisation and Climate Change in the [Official Gazette no. 33157 of 3 February 2026](https://www.resmigazete.gov.tr/eskiler/2026/02/20260203-4.htm) and apply from 1 January 2026.
 
 If you would rather not calculate by hand, the [building unit cost calculator](/en/tools/building-unit-cost) gives the total, VAT and EUR equivalent as soon as you pick the class and group and enter the area.
 
@@ -20,7 +23,7 @@ It is the approximate **cost per square metre** the Ministry sets for each group
 - **exclude VAT**,
 - exclude land, design, permit and fee costs.
 
-So this is not a market price; it is **a reference used in official calculations.**
+This is not a market price or a quote; it is used in official calculations.
 
 ## Where is it used?
 
@@ -29,7 +32,9 @@ So this is not a market price; it is **a reference used in official calculations
 3. **Permits and charges:** Some municipal charges and guarantees use it as a reference.
 4. **Early budget checks:** An investor or technical office can quickly test whether its own estimate is in a reasonable range.
 
-The fourth is the one I use most: if a bid or feasibility figure is well below the official unit cost for the same group, either scope is missing or an item has been forgotten.
+I use the fourth as a first check when comparing quotes: if a quote is well below the official unit cost for the same group, I look at its scope first.
+
+**Calculate the building inspection fee in its [own tool](/en/tools/building-inspection-fee).** This table holds the unit costs for architectural and engineering services; building inspection has had its own unit costs since 12 June 2025.
 
 ## The 2026 table
 
@@ -54,7 +59,7 @@ The fourth is the one I use most: if a bid or feasibility figure is well below t
 | V | V.D | 53,500 | Airport terminals, metro stations, 5-star hotels |
 | V | V.E | 103,500 | Wind power plants |
 
-Example buildings are shortened from the long list in the communiqué; check the communiqué itself for a definitive classification.
+The table shows selected examples from each group; the full list and the definitive classification are in the communiqué.
 
 ## Compared with 2025
 
@@ -66,11 +71,11 @@ Example buildings are shortened from the long list in the communiqué; check the
 | III.C housing up to 30.50 m | 19,150 | 23,400 | 22.2% |
 | IV.A housing up to 51.50 m | 21,500 | 26,450 | 23.0% |
 
-This page belongs to **2026** and stays that way; the table is not changed, so you can find the right year when checking an older calculation. When the 2027 communiqué is published, the new year will get its own table and this section will show the change from 2026 to 2027. Until then, ask the authority which table it applies to transactions after 1 January 2027.
+This page belongs to **2026**; the table is not changed, so that you can find the right year when checking an older calculation. When the 2027 communiqué is published, the new year will get its own table and this section will show the change from 2026 to 2027. Until then, ask the authority which table it applies to transactions after 1 January 2027.
 
 ## Which group applies?
 
-Choosing the group is the most critical step, because neighbouring groups differ by thousands of lira per square metre. Three rules help:
+Neighbouring groups can differ by thousands of lira per square metre. Look at three points when choosing:
 
 - **Look at the use:** A residential building and a hotel of the same height fall into different groups.
 - **For housing, look at the height:** Housing up to and including three storeys is III.A; housing above three storeys and up to 21.50 m (inclusive) is III.B. Taller housing and mixed-use buildings move up.
@@ -96,9 +101,10 @@ This figure is the base for, for example, design fees. The real construction cos
 
 ## Technical office note
 
-At feasibility stage it is a good habit to compare your own estimate with this table. If your figure is clearly below the unit cost for the same group, check scope first: what is missing is usually building services, external works or overheads. Then see the posts on [unit rate analysis](/en/posts/how-to-do-unit-rate-analysis) and, for inflation during the contract, [price escalation](/en/posts/price-escalation-calculation-turkish-public-works).
+At feasibility stage it is a good habit to compare your own estimate with this table. If your figure is clearly below, check whether services, external works and overheads are included. Then see the posts on [unit rate analysis](/en/posts/how-to-do-unit-rate-analysis) and, for inflation during the contract, [price escalation](/en/posts/price-escalation-calculation-turkish-public-works).
 
 ## Sources
 
-- [Communiqué on 2026 approximate building unit costs, Official Gazette 03.02.2026, no. 33157 (text on Hukuki Haber, in Turkish)](https://www.hukukihaber.net/mimarlik-ve-muhendislik-hizmet-bedellerinin-hesabinda-kullanilacak-2026-yili-yapi-yaklasik-birim-maliyetleri-hakkinda-teblig)
+- [Communiqué on 2026 approximate building unit costs, Official Gazette 03.02.2026, no. 33157 (in Turkish)](https://www.resmigazete.gov.tr/eskiler/2026/02/20260203-4.htm)
+- [The same communiqué on Hukuki Haber (in Turkish)](https://www.hukukihaber.net/mimarlik-ve-muhendislik-hizmet-bedellerinin-hesabinda-kullanilacak-2026-yili-yapi-yaklasik-birim-maliyetleri-hakkinda-teblig)
 - [2026 approximate building costs published (hakedis.org, in Turkish)](https://www.hakedis.org/2026-yili-yapi-yaklasik-maliyetleri-yayimlandi/)

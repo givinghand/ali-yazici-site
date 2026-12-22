@@ -4,22 +4,39 @@
 //   (Chrome uzun tek parçayı ~15 sn sonra kesiyor).
 // - Duraklatma, tarayıcıların pause/resume hatalarından kaçınmak için iptal + aynı parçadan yeniden başlatmadır.
 // - Okunan blok vurgulanır; ekran dışına çıkarsa (okur o sırada kaydırmıyorsa) görünüme getirilir.
+// - Birim, kısaltma, formül ve sayılar lib/seslendir.js'teki konuşma karşılıklarıyla okunur.
+// - Tablo tek cümleyle özetlenir; satır satır okuma dinleyicinin seçimine bağlıdır.
 // - Dinleme açıkken bir paragrafa tıklamak oradan devam ettirir.
+
+import { seslendir, tabloOzet } from '../lib/seslendir.js';
 
 type Clean = () => void;
 type Chunk = { t: string; b: number; c: number }; // metin, blok sırası, öncesindeki karakter sayısı
 
-const BLOCKS = 'h1,h2,h3,h4,h5,p,li,blockquote,dt,dd';
-const SKIP = 'table,figure,pre,nav,.ptoc,.chips,[aria-hidden="true"],.listen,.kicker';
+const BLOCKS = 'h1,h2,h3,h4,h5,p,li,blockquote,dt,dd,table';
+const SKIP = 'figure,pre,nav,.ptoc,.chips,[aria-hidden="true"],.listen,.kicker';
 const RATES = [1, 1.25, 1.5, 0.8];
 
-function clean(el: HTMLElement) {
+const metin = (el: HTMLElement) => {
+  const c = el.cloneNode(true) as HTMLElement;
+  c.querySelectorAll('.hlink,sup,svg,[aria-hidden="true"]').forEach((n) => n.remove());
+  return (c.textContent || '').replace(/\s+/g, ' ').trim();
+};
+function clean(el: HTMLElement, lang: string) {
+  if (el.matches('table')) {
+    const bas = [...el.querySelectorAll('thead th, thead td')].map((h) => (h.textContent || '').replace(/\s+/g, ' ').trim());
+    return seslendir(tabloOzet(bas, el.querySelectorAll('tbody tr').length, lang), lang);
+  }
+  if (el.matches('tr')) { // "Süre: 0,5 saat" biçiminde, sütun başlığıyla birlikte
+    const bas = [...(el.closest('table')?.querySelectorAll('thead th, thead td') || [])].map((h) => (h.textContent || '').trim());
+    return seslendir([...el.children].map((c, i) => { const v = (c.textContent || '').replace(/\s+/g, ' ').trim(); return v && (i && bas[i] ? `${bas[i]}: ${v}` : v); }).filter(Boolean).join('; ') + '.', lang);
+  }
   const c = el.cloneNode(true) as HTMLElement;
   c.querySelectorAll('.hlink,sup,svg,script,style,[aria-hidden="true"],ul,ol').forEach((n) => n !== c && n.remove());
   let t = (c.textContent || '').replace(/\s+/g, ' ').trim();
   t = t.replace(/[→⟶➝]/g, ', ').replace(/[#*_|]/g, ' ').replace(/\s+([,.;:!?])/g, '$1').replace(/\s{2,}/g, ' ');
   if (t && /^H\d$/.test(el.tagName) && !/[.!?:…]$/.test(t)) t += '.';
-  return t;
+  return seslendir(t, lang);
 }
 
 // Bir bloğu ~200 karakteri geçmeyen parçalara böler: önce cümleler, uzun cümle noktalı virgül,
@@ -87,11 +104,12 @@ export function listen(): Clean {
     document.querySelectorAll<HTMLElement>(sel.trim()).forEach((root) => {
       const list = root.matches(BLOCKS) ? [root] : [...root.querySelectorAll<HTMLElement>(BLOCKS)];
       for (const el of list) {
-        if (seen.has(el) || el.closest(SKIP)) continue;
+        if (seen.has(el) || el.closest(SKIP) || (!el.matches('table') && el.closest('table'))) continue;
         // Başka bir bloğun içindeki blok (alıntıdaki p, maddedeki p) bir kez okunur; iç içe maddeler ayrı okunur
         const up = el.parentElement?.closest(BLOCKS);
         if (up && up !== root && root.contains(up) && !(el.matches('li') && up.matches('li'))) continue;
         seen.add(el); blocks.push(el);
+        if (el.matches('table')) blocks.push(...el.querySelectorAll<HTMLElement>('tbody tr'));
       }
     });
   });
@@ -100,25 +118,31 @@ export function listen(): Clean {
   let chars = 0;
   const live: HTMLElement[] = [];
   const sec: string[] = []; // her bloğun bağlı olduğu başlık (çubukta gösterilir)
-  let head = '';
-  blocks.forEach((el) => {
-    const t = clean(el);
-    if (!t) return;
-    const b = live.length;
-    if (/^H[12]$/.test(el.tagName)) head = t.replace(/\.$/, '');
-    sec.push(head);
-    live.push(el);
-    first.push(chunks.length);
-    for (const p of pieces(t)) { chunks.push({ t: p, b, c: chars }); chars += p.length + 1; }
-  });
+  let satirli = false; // tablolar satır satır okunsun mu
+  try { satirli = localStorage.getItem('ay-tablo') === '1'; } catch {}
+  const kur = () => {
+    chars = 0; chunks.length = first.length = live.length = sec.length = 0;
+    let head = '';
+    blocks.forEach((el) => {
+      if (el.matches('tr') && !satirli) return;
+      const t = clean(el, lang);
+      if (!t) return;
+      const b = live.length;
+      if (/^H[12]$/.test(el.tagName)) head = metin(el);
+      sec.push(head);
+      live.push(el);
+      first.push(chunks.length);
+      for (const p of pieces(t)) { chunks.push({ t: p, b, c: chars }); chars += p.length + 1; }
+    });
+    blocks.forEach((el) => el.classList.toggle('ls-blk', live.includes(el)));
+  };
+  kur();
   if (!chunks.length) return () => {};
-  live.forEach((el) => el.classList.add('ls-blk'));
 
   const $ = <T extends HTMLElement>(s: string) => box.querySelector<T>(s)!;
   const play = $<HTMLButtonElement>('.ls-play'), back = $<HTMLButtonElement>('.ls-back'), fwd = $<HTMLButtonElement>('.ls-fwd');
   const rateB = $<HTMLButtonElement>('.ls-rate'), stopB = $<HTMLButtonElement>('.ls-stop');
   const lbl = $('.ls-lbl'), time = $('.ls-time'), bar = $('.ls-track i'), note = $<HTMLElement>('.ls-note');
-  const words = chunks.reduce((n, c) => n + c.t.split(/\s+/).length, 0);
   const WPM = 155;
   const unit = tr ? 'dk' : 'min';
   const idleLbl = lbl.textContent || '';
@@ -145,7 +169,7 @@ export function listen(): Clean {
     back.disabled = fwd.disabled = state === 'idle';
     rateB.textContent = fmtRate(rate);
     lbl.textContent = state === 'idle' ? idleLbl : sec[chunks[i].b] || idleLbl;
-    time.textContent = `${state === 'idle' ? Math.max(1, Math.round(words / (WPM * rate))) : left(i)} ${unit}${state === 'idle' ? '' : tr ? ' kaldı' : ' left'}`;
+    time.textContent = `${left(state === 'idle' ? 0 : i)} ${unit}${state === 'idle' ? '' : tr ? ' kaldı' : ' left'}`;
     bar.style.transform = `scaleX(${state === 'idle' ? 0 : (chunks[i].c / chars).toFixed(4)})`;
   };
   const mark = (el: HTMLElement | null) => {
@@ -223,6 +247,22 @@ export function listen(): Clean {
     localStorage.setItem('ay-rate', String(rate));
     if (state === 'play') { halt(); speak(i); } else ui();
   };
+  // Tablo satırlarını aç/kapat: okuma, bulunduğu yerden sürer
+  const tblB = $<HTMLButtonElement>('.ls-tbl');
+  tblB.hidden = !blocks.some((el) => el.matches('table'));
+  tblB.setAttribute('aria-pressed', String(satirli));
+  const onTablo = () => {
+    const el = live[chunks[i].b], sira = blocks.indexOf(el);
+    satirli = !satirli;
+    try { localStorage.setItem('ay-tablo', satirli ? '1' : '0'); } catch {}
+    tblB.setAttribute('aria-pressed', String(satirli));
+    if (state === 'play') halt();
+    kur();
+    let b = live.findIndex((x) => blocks.indexOf(x) >= sira); if (b < 0) b = live.length - 1;
+    i = state === 'idle' ? 0 : first[b];
+    if (state === 'play') speak(i); else { if (state === 'pause') mark(live[b]); ui(); }
+  };
+  tblB.addEventListener('click', onTablo);
   const onBlock = (e: MouseEvent) => {
     if (state === 'idle') return;
     const t = e.target as HTMLElement;
@@ -269,6 +309,6 @@ export function listen(): Clean {
     document.removeEventListener('astro:before-preparation', onLeave);
     document.documentElement.classList.remove('listen-on');
     go?.removeEventListener('click', onGo);
-    live.forEach((el) => el.classList.remove('ls-blk', 'ls-now'));
+    blocks.forEach((el) => el.classList.remove('ls-blk', 'ls-now'));
   };
 }

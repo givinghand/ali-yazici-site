@@ -1,5 +1,5 @@
 ---
-// Hazır maliyet sayfalarına kartlar: resmî bedel, KDV dahil
+// Örnek yapı hesaplarına kartlar: KDV hariç tutar ve örnek %20 KDV birlikte
 import { SENARYO } from '../data/senaryo';
 import { MALIYET_EN } from '../data/adresler';
 import { GRUPLAR } from '../data/yapi-maliyet';
@@ -9,5 +9,5 @@ const { lang = 'tr', haric } = Astro.props;
 const tr = lang === 'tr', { n, tl } = yazim(tr);
 ---
 <ul class="dt-lnk">
-  {SENARYO.filter((s) => s.id !== haric).map((s) => { const b = GRUPLAR.find((g) => g.id === s.g)!.tl * s.alan * 1.2; return <li><a href={tr ? `/yapi-maliyeti/${s.id}` : `/en/building-cost/${MALIYET_EN[s.id]}`}><b>{s[lang].baslik}</b><small>{n(s.alan)} m² · {s.g} · {tl(b)}</small></a></li>; })}
+  {SENARYO.filter((s) => s.id !== haric).map((s) => { const b = GRUPLAR.find((g) => g.id === s.g)!.tl * s.alan; return <li><a href={tr ? `/yapi-maliyeti/${s.id}` : `/en/building-cost/${MALIYET_EN[s.id]}`}><b>{s[lang].baslik}</b><small>{tr ? `${tl(b)} + örnek %20 KDV = ${tl(b * 1.2)}` : `${tl(b)} + 20% VAT (example) = ${tl(b * 1.2)}`}</small></a></li>; })}
 </ul>

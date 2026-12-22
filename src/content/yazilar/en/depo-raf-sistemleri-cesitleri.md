@@ -1,32 +1,34 @@
 ---
-title: "Types of warehouse racking"
-description: "What pallet racking systems are there? The differences, pros and best uses of selective, double-deep, drive-in, push-back, pallet flow, mobile, shuttle, cantilever and automated racking."
-answer: "The main pallet racking systems are selective, double-deep, drive-in, push-back, pallet flow, mobile, shuttle, cantilever and automated (ASRS). The choice is a trade-off between accessibility and density: selective suits direct access to every pallet, while dense systems such as drive-in, shuttle or ASRS suit many pallets of the same product."
+title: "Choosing racking by pallet access and stock rotation"
+seo: "Types of warehouse racking"
+description: "Compare selective, double-deep and shuttle racking by pallet access, stock rotation and floor space."
+answer: "The main pallet racking systems are selective, double-deep, drive-in, push-back, pallet flow, mobile, shuttle, cantilever and automated (AS/RS). Selective racking suits direct access to every pallet; drive-in and shuttle racking suit many pallets of the same product. In an AS/RS, access depends on the layout and storage depth."
 date: 2026-10-30
-updated: 2026-12-21
+updated: 2026-12-22
 category: Maliyet
-tags: [racking, warehouse, pallet-racking, ASRS, basics]
+tags: [racking, warehouse, pallet-racking, AS/RS, basics]
 ---
 
-When setting up a warehouse the first question is usually "how many pallets will fit?". The right question is: **how often, and in what order, do I need to reach my goods?** That decides the racking type. In this post I go through the most common racking systems as if explaining them to a complete beginner.
+How often do operators need to reach a particular pallet, and which pallet must leave first? Suppose three batches of a product share one lane: can you take the one with the earliest dispatch date without moving those in front? Start there, then compare the number of pallet locations and the movements per hour.
 
-## Two basic ideas first
+## Three basic ideas first
 
 - **Accessibility:** can you reach every pallet without moving another one?
 - **Density:** how many pallets fit in the same area?
 
-These two almost always pull against each other. More access means less density, and more density means harder access. Choosing racking is about striking that balance.
+In most racking types, access to individual pallets gets harder as density goes up.
 
-The second idea is stock rotation:
+The third idea is stock rotation:
 
-- **FIFO (first in, first out):** products with expiry dates, such as milk or medicine.
+- **FIFO (first in, first out):** pallets leave in the order they arrived.
+- **FEFO (first expired, first out):** for medicine and food where the expiry date decides, arrival order is not enough; [FEFO is considered separately](https://emanual.who.int/p17new/s09/Pages/9-3-4-Warehouse-and-Stock-Management.aspx).
 - **LIFO (last in, first out):** non-perishable, uniform products, such as building materials.
 
 ## 1. Selective racking
 
-The orange-beam, blue-upright racking you see in most warehouses. Every pallet faces an aisle, so the forklift reaches any pallet directly.
+Every pallet faces an aisle, so the forklift reaches any pallet directly.
 
-- **Pros:** 100% access, cheap, flexible, easy to install.
+- **Pros:** direct access to every pallet, low first cost, easy to install.
 - **Cons:** aisles take a lot of space; low floor efficiency.
 - **Best for:** many product lines with few pallets each.
 
@@ -68,7 +70,7 @@ Racks sit on bases that move on floor rails. Only one aisle is open; the racks s
 
 ## 7. Shuttle racking
 
-A battery-powered shuttle carries pallets along rails deep inside the racking. The forklift places the shuttle in a lane and the shuttle does the rest. It is semi-automatic; the fully automatic version is a type of ASRS.
+A battery-powered pallet shuttle runs on rails inside the racking. The forklift places the shuttle in the lane, and the shuttle takes the pallet to its set position in that lane. It is semi-automatic; the fully automatic version counts as an AS/RS.
 
 - **Best for:** drive-in density without driving forklifts into the racking.
 
@@ -78,9 +80,9 @@ Arms without front uprights, for long goods: pipes, profiles, timber, sheets.
 
 - **Best for:** builders' merchants, steel and construction material yards.
 
-## 9. Automated racking (ASRS)
+## 9. Automated racking (AS/RS)
 
-Systems up to 30–40 metres high where stacker cranes or shuttles replace forklifts. Highest density and speed, but the most expensive option. I explain it in [What is an ASRS?](/en/posts/what-is-asrs-automated-warehouse).
+Systems up to 30–40 metres high where stacker cranes or shuttles replace forklifts. The first cost is higher than the other options. A single-deep layout reaches every pallet directly; in a double-deep or lane layout the front pallet may have to be moved. The path a pallet takes is in [how a pallet moves through an automated warehouse](/en/posts/what-is-asrs-automated-warehouse).
 
 ## Quick comparison
 
@@ -94,7 +96,7 @@ Systems up to 30–40 metres high where stacker cranes or shuttles replace forkl
 | Pallet flow | Medium | High | FIFO | High |
 | Mobile | High | High | Any | High |
 | Shuttle | Medium | High | FIFO / LIFO | Medium–high |
-| ASRS | Very high (automatic) | Very high | Any | Very high |
+| AS/RS | Depends on layout and storage depth | Very high | Set by the software | Very high |
 
 The relative cost column is only indicative; actual prices depend on load, height, seismic zone and scope.
 
@@ -104,25 +106,25 @@ The right way to compare racking types is to give them all the same requirement.
 
 | Racking type | Fit | Why |
 |---|---|---|
-| Selective | Suitable | Direct access to every pallet and easy FIFO. The price is wide aisles and a large building. |
+| Selective | Suitable | Direct access to every pallet; dispatch can follow arrival order. The price is wide aisles and a large building. |
 | Double-deep | Borderline | With 5 pallets per product one lane stays half empty, and the rear pallet needs an extra move. |
 | Drive-in | Not suitable | A lane 6 deep and 4 high holds 24 pallets of a single product. 1,000 products would need 24,000 positions. |
 | Shuttle | Not suitable | The lane logic is the same; it starts to make sense at 20 or more pallets per product. |
-| ASRS (single-deep) | Suitable | Reaches every pallet and takes little space with narrow aisles. It pulls ahead when land is expensive or the warehouse runs more than two shifts. |
+| AS/RS (single-deep) | Suitable | Reaches every pallet and takes little space with narrow aisles. It pulls ahead when land is expensive or the warehouse runs more than two shifts. |
 
-Here the decision comes down to two options: **selective** and **single-deep ASRS**. With 50 pallets per product instead of 5, drive-in and shuttle would lead. If you stay on the automation side, enter your own dimensions for a 5,000-pallet scenario in the [ASRS cost tool](/en/tools/asrs-turnkey) and calculate the return in the [payback post](/en/posts/asrs-payback-period).
+Here the decision comes down to two options: **selective** and **single-deep AS/RS**. With 50 pallets per product instead of 5, drive-in and shuttle would lead. If you stay on the automation side, enter your own dimensions for a 5,000-pallet scenario in the [AS/RS cost tool](/en/tools/asrs-turnkey) and calculate the return in the [payback post](/en/posts/asrs-payback-period).
 
 ## Five questions to ask
 
 1. How many different products (SKUs), and how many pallets of each?
 2. How many pallets come in and go out per day?
-3. Is FIFO mandatory?
+3. Is FIFO or FEFO mandatory?
 4. What are the building height and floor like?
 5. Does the budget cover only racking, or forklifts and software too?
 
 ## Safety and standards
 
-Whatever the type, racking is a steel structure and must be designed to a standard: EN 15512 for pallet racking, EN 15620 for tolerances, EN 16681 for seismic design and EN 15635 for use and periodic inspection. I collected them all with official links in the [ASRS standards guide](/en/posts/asrs-standards-guide-fem-en-vdi).
+Whatever the type, racking is a steel structure and must be designed to a standard: EN 15512 for pallet racking, EN 15620 for tolerances, EN 16681 for seismic design and EN 15635 for use and periodic inspection. I collected them all with official links in the [AS/RS standards guide](/en/posts/asrs-standards-guide-fem-en-vdi).
 
 ## Frequently asked questions
 

@@ -29,6 +29,15 @@ export const EN_SLUG: Record<string, string> = {
   'beton-dokumu-oncesi-kontrol-listesi': 'concrete-pour-checklist',
   'kaba-insaat-yapi-yaklasik-maliyet-farki': 'structural-frame-vs-official-building-cost',
   'asrs-yatirimi-geri-donus-suresi': 'asrs-payback-period',
+  'asrs-testinde-durus-kaydi': 'asrs-test-downtime-record',
+  'wms-wcs-plc-palet-izi': 'wms-wcs-plc-pallet-trace',
+  'fat-ve-sat-tekrar-test': 'fat-sat-retest-decision',
+  'vinc-beklemesi-ve-ekip': 'crane-waiting-time-and-crew',
+  'eksik-parca-ve-raf-modulu': 'missing-parts-and-rack-modules',
+  'montaj-teklifi-karsilastirma': 'comparing-erection-quotes',
+  'kalip-metraji-iki-olcum-kurali': 'formwork-measurement-two-rules',
+  'hakedis-ve-tahsilat-tarihleri': 'approved-payment-to-cash',
+  'hakedis-ingilizce-karsiligi': 'hakedis-in-english',
 };
 const TR_SLUG: Record<string, string> = Object.fromEntries(Object.entries(EN_SLUG).map(([t, e]) => [e, t]));
 // İçerik kimliği (en/<tr-ad>) ya da Türkçe ad → İngilizce adres parçası

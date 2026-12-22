@@ -492,7 +492,6 @@
   "Which modules do eight missing parts stop?": "Quels modules sont bloqués par huit pièces manquantes ?",
   "12 sheets left over": "12 plaques en trop",
   "13.0 hours": "13.0 heures",
-  "3 countries, 7 roles": "3 pays, 7 fonctions",
   "3.5 hours": "3.5 heures",
   "37 sheets": "37 plaques",
   "4 sheets left over": "4 plaques en trop",
@@ -508,11 +507,9 @@
   "Bid and cost": "Offre et coûts",
   "Card view": "Vue en cartes",
   "Close-out": "Clôture",
-  "Combined size of the projects": "Volume total des projets",
   "Compare the tools": "Comparer les outils",
   "Contract and subcontractors": "Contrat et sous-traitants",
   "Converted €3,727,273 + scope €210,000": "Converti €3,727,273 + périmètre €210,000",
-  "Countries and roles": "Pays et fonctions",
   "Crane hours in one day": "Heures de grue sur une journée",
   "Currency adjustment": "Conversion de devise",
   "Dark": "Sombre",
@@ -526,7 +523,6 @@
   "Estimate a cost": "Estimer un coût",
   "Estimate construction costs and check payments. Find guides and Excel templates.": "Estimez les coûts de construction et vérifiez les décomptes. Guides et modèles Excel à disposition.",
   "Example limit": "Limite de l’exemple",
-  "Example project": "Exemple de projet",
   "Example reading 14 mm": "Mesure de l’exemple 14 mm",
   "Example scenario. 10 mm is an assumption for this example; each project specification sets its own limit.": "Scénario d’exemple. 10 mm est une hypothèse pour cet exemple ; chaque cahier des charges fixe sa propre limite.",
   "Excavation is measured in m³ and drainage in metres; the two lines are never added.": "Le déblai se mesure en m³ et le drainage en mètres ; les deux lignes ne s’additionnent pas.",
@@ -550,7 +546,6 @@
   "Plan and actual, each work in its own unit": "Prévu et réalisé, chaque travail dans son unité",
   "Planning and control": "Planification et suivi",
   "Plaster −105.12 m²": "Enduit −105.12 m²",
-  "Play the scene": "Lancer la scène",
   "Pre-line inspection": "Contrôle avant fermeture",
   "Previous post": "Article précédent",
   "Previous tool": "Outil précédent",
@@ -574,7 +569,6 @@
   "Three bids on one basis: euros, delivered to site, supervisor included": "Trois offres sur une même base : euros, livré sur chantier, superviseur inclus",
   "Total change across 24 flats": "Variation totale pour 24 logements",
   "Total from the blocks": "Total des blocs",
-  "Total savings": "Économies totales",
   "Two orders for the same floor": "Deux commandes pour le même étage",
   "Your most recent tools come first": "Vos derniers outils ouverts en premier",
   "floor −30.24 m²": "sol −30.24 m²",
@@ -584,8 +578,7 @@
   "open with example": "ouvrir avec un exemple",
   "project limit 10 mm": "limite du projet 10 mm",
   "show sub-items": "afficher les sous-rubriques",
-  "skirting −14.40 m": "plinthe −14.40 m",
-  "€{n}B+": "{n}+ Md €"
+  "skirting −14.40 m": "plinthe −14.40 m"
  },
  "cv": {
   "title": [

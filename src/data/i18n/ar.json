@@ -492,7 +492,6 @@
   "Which modules do eight missing parts stop?": "أي الوحدات توقفها ثماني قطع ناقصة؟",
   "12 sheets left over": "يتبقى 12 لوحاً",
   "13.0 hours": "13.0 ساعة",
-  "3 countries, 7 roles": "3 دول، 7 مناصب",
   "3.5 hours": "3.5 ساعة",
   "37 sheets": "37 لوحاً",
   "4 sheets left over": "يتبقى 4 ألواح",
@@ -508,11 +507,9 @@
   "Bid and cost": "العروض والتكلفة",
   "Card view": "عرض البطاقات",
   "Close-out": "الإغلاق",
-  "Combined size of the projects": "الحجم الإجمالي للمشاريع",
   "Compare the tools": "قارن الأدوات",
   "Contract and subcontractors": "العقد والمقاولون الفرعيون",
   "Converted €3,727,273 + scope €210,000": "بعد التحويل €3,727,273 + النطاق €210,000",
-  "Countries and roles": "الدول والمناصب",
   "Crane hours in one day": "ساعات الرافعة في يوم واحد",
   "Currency adjustment": "تحويل العملة",
   "Dark": "داكن",
@@ -526,7 +523,6 @@
   "Estimate a cost": "تقدير تكلفة",
   "Estimate construction costs and check payments. Find guides and Excel templates.": "قدّر تكاليف البناء وراجع المستخلصات. مع أدلة وقوالب إكسل.",
   "Example limit": "حدّ المثال",
-  "Example project": "مشروع نموذجي",
   "Example reading 14 mm": "قياس المثال 14 مم",
   "Example scenario. 10 mm is an assumption for this example; each project specification sets its own limit.": "سيناريو توضيحي. قيمة 10 مم افتراض لهذا المثال؛ ومواصفات كل مشروع هي التي تحدد الحدّ.",
   "Excavation is measured in m³ and drainage in metres; the two lines are never added.": "يُقاس الحفر بالمتر المكعب والتصريف بالمتر الطولي؛ ولا يُجمع البندان معاً.",
@@ -550,7 +546,6 @@
   "Plan and actual, each work in its own unit": "المخطط والمنفذ، كل عمل بوحدته",
   "Planning and control": "التخطيط والمتابعة",
   "Plaster −105.12 m²": "لياسة −105.12 م²",
-  "Play the scene": "شغّل المشهد",
   "Pre-line inspection": "الفحص قبل الإغلاق",
   "Previous post": "المقال السابق",
   "Previous tool": "الأداة السابقة",
@@ -574,7 +569,6 @@
   "Three bids on one basis: euros, delivered to site, supervisor included": "ثلاثة عروض على أساس واحد: باليورو، التسليم في الموقع، يشمل المشرف",
   "Total change across 24 flats": "إجمالي التغيير في 24 شقة",
   "Total from the blocks": "مجموع الكتل",
-  "Total savings": "إجمالي الوفر",
   "Two orders for the same floor": "طلبيتان للطابق نفسه",
   "Your most recent tools come first": "أدواتك الأخيرة أولاً",
   "floor −30.24 m²": "أرضية −30.24 م²",
@@ -584,8 +578,7 @@
   "open with example": "افتح مع مثال",
   "project limit 10 mm": "حدّ المشروع 10 مم",
   "show sub-items": "عرض العناصر الفرعية",
-  "skirting −14.40 m": "وزرة −14.40 م",
-  "€{n}B+": "{n}+ مليار يورو"
+  "skirting −14.40 m": "وزرة −14.40 م"
  },
  "cv": {
   "title": [

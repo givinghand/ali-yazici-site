@@ -235,7 +235,7 @@ test('A04 kat boşsa saçaktan bulunur, kapasite geometriyle iki yönlü karşı
   const S = durum(); S.proje.kat = null; const R = hesapla(S, X);
   assert.equal(R.turetilenProje.kat, 18); assert.deepEqual(R.anaEksik, []); yakin(R.toplam.maliyet.eur, REF);
   const S2 = durum({ kat: null, H: 30 }); assert.equal(hesapla(S2, X).turetilenProje.kat, 13); // ⌊(30 − 2,5) ÷ 2,0⌋
-  const K = durum(); K.proje.kat = null; K.kutuphane = false; assert.ok(hesapla(K, X).anaEksik.includes('kat'));
+  const K = durum(); K.proje.kat = null; K.kutuphane = false; assert.equal(hesapla(K, X).turetilenProje.kat, 18); assert.ok(!hesapla(K, X).anaEksik.includes('kat'));
   const A = durum({ palet: 40000 }); assert.ok(hesapla(A, X).uyarilar.some((u) => u.kod === 'yerlesimAz'));
   assert.ok(!hesapla(durum(), X).uyarilar.some((u) => u.kod === 'yerlesimAz' || u.kod === 'yerlesim'));
 });

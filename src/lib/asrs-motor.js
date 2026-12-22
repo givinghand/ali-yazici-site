@@ -53,7 +53,7 @@ export const PROJE_SEC = [
 ];
 export const DEPO_TIPI = PROJE_SEC[0][3];
 // Ana parametreler: hepsi girilmeden hesap yapılmaz
-// Kat sayısı ana parametredir ama boş bırakılırsa saçaktan bulunur: ⌊(H − raf altı/üstü boşluk) ÷ kat aralığı⌋ (referans proje kapalıyken zorunlu)
+// Kat sayısı ana parametredir ama boş bırakılırsa saçaktan bulunur: ⌊(H − raf altı/üstü boşluk) ÷ kat aralığı⌋ (referans proje kapalıyken de)
 export const ZORUNLU = ['depoTipi', 'palet', 'H', 'koridor', 'derinlik', 'L', 'W', 'tonaj', 'ayak'];
 
 // ------------------------------------------------------------------ Gruplar
@@ -514,10 +514,10 @@ export function hesapla(S, X = null) {
   for (const k of ZORUNLU) if (anaDolu(k)) { P[k] = PU[k]; refP.delete(k); }
   const turP = {};
   if (anaDolu('kat')) { P.kat = PU.kat; refP.delete('kat'); }
-  else if (LIB && anaDolu('depoTipi') && anaDolu('H') && AILE[PU.depoTipi]) {
+  else if (anaDolu('depoTipi') && anaDolu('H') && AILE[PU.depoTipi]) {
     const ka = KABUL_MAP[`G.kat.${AILE[PU.depoTipi]}`].deger;
     P.kat = Math.max(1, Math.floor((PU.H - KABUL_MAP['G.altUst'].deger) / ka + 1e-9)); turP.kat = P.kat; refP.delete('kat');
-  } else if (!LIB) anaEksik.push('kat');
+  }
   // İkincil değerler yalnız girilen ana parametrelerden hesaplanır: aks = boy ÷ aks aralığı, sevkiyat hacmi = tonaj × oran
   if (LIB && !anaEksik.length) {
     if (!(isN(PU.aks) && PU.aks > 0)) { P.aks = Math.ceil(P.L / KABUL_MAP['G.aksAra'].deger - 1e-9); turP.aks = P.aks; refP.delete('aks'); }

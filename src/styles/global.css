@@ -492,6 +492,16 @@ h3.sub { font-size: 20px; margin: 36px 0 8px }
 .cur-ring.read::before { transform: scale(.62); border-color: var(--acc); background: color-mix(in srgb, var(--acc) 20%, transparent); opacity: 1 }
 .cur-ring.dark.read::before { border-color: var(--acc-bp) }
 .cur-ring.dark.hov::before { border-color: var(--acc-bp); background: color-mix(in srgb, var(--acc-bp) 16%, transparent) }
+/* Sıvı cam imleç katmanları (scripts/sivi.ts): kırılma, ışık, nokta */
+.lq-b, .lq-cv, .lq-svg { position: fixed; left: 0; top: 0; pointer-events: none; margin: 0; max-width: none }
+.lq-b { z-index: 298; display: none; contain: strict; -webkit-backdrop-filter: blur(5px) saturate(1.5) brightness(1.04); backdrop-filter: blur(5px) saturate(1.5) brightness(1.04) }
+.lq-cv { z-index: 299 }
+.lq-svg { width: 0; height: 0 }
+.cur-dot.lq-dot { width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px }
+.lq-dot::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: var(--acc-ink); transition: transform .28s var(--ease) .06s, border-radius .2s }
+.cur-dot.lq-dot { background: none }
+.lq-hold .lq-dot::after { transform: scale(0); transition-delay: 0s }
+.lq-hold .lq-dot.txt::after { transform: scale(.4, 3.8); border-radius: 0 }
 /* sistem imleci tamamen gizli: kendi imlecimiz var */
 html.cur-on, html.cur-on * { cursor: none !important }
 
@@ -921,6 +931,13 @@ html[dir=rtl] .sn-rail { direction: ltr }
   html :is(.more, .cs-nav a, .rfx-a, .hx-link):hover { transform: translateY(-1px) }
 }
 @media (prefers-reduced-motion: reduce) { html :is(.more, .nav ul:not(.lsm) a, .cs-nav a, .gd-x a, .sn-rail a, .rfx-a, .hx-link)::before { transition: opacity .2s } }
+
+/* Sıvı cam imleç açıkken hapı imleç çizer: öğenin kendi hapı ve kart çerçevesi susar */
+@media (hover: hover) {
+  html.lq-on :is(.more, .nav ul:not(.lsm) a, .cs-nav a, .gd-x a, .sn-rail a, .rfx-a, .hx-link)::before { opacity: 0 !important }
+  html.lq-on :is(main :is(p, li, dd, td, blockquote) a:not([class]), main a.link, .foot a):hover { background-size: 0% 1px, 100% 0%; box-shadow: none }
+  html.lq-on { --card-sh-h: 0 30px 56px -26px light-dark(rgba(11, 125, 118, .42), rgba(63, 208, 196, .3)) }
+}
 
 /* --- üst menü: Araçlar ve Yazılar açılır paneli (yalnız masaüstü) --- */
 .nav .has-dd { position: relative }

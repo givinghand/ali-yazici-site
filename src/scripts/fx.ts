@@ -2,6 +2,8 @@
 // imleç halkası, 3B kart eğimi, pafta ızgarası ışığı, mobil kaydırmalı kart dizileri.
 // Hepsi "prefers-reduced-motion" tercihine uyar ve sayfa geçişlerinde temizlenir.
 
+import { sivi } from './sivi';
+
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = () => matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -134,6 +136,8 @@ export function ambient() {
 export function cursor() {
   if (cursorBuilt || !fine()) return;
   cursorBuilt = true;
+  // Sıvı cam imleç; WebGL yoksa ya da hareket azaltma açıksa aşağıdaki nokta + halka kullanılır
+  if (!reduce() && sivi()) return;
   const root = document.documentElement;
   root.classList.add('cur-on');
   const dot = document.createElement('div'); dot.className = 'cur-dot';

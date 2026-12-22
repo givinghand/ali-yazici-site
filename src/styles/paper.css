@@ -30,7 +30,7 @@ body.paper .foot { background: var(--paper); color: var(--ink); border-top: 1px 
 body.paper .foot a:hover { color: var(--ink-2) }
 body.paper .totop { background: var(--ink); color: var(--paper); border-radius: 0; box-shadow: none }
 body.paper .prog, body.paper .sbar { background: var(--ink) }
-body.paper .cur-dot { background: var(--ink) }
+body.paper .cur-dot:not(.lq-dot), body.paper .lq-dot::after { background: var(--ink) }
 
 /* Kâğıt */
 .pp { padding-block: clamp(28px, 5vw, 64px) clamp(64px, 8vw, 120px) }

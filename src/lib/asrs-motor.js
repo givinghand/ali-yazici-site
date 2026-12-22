@@ -108,7 +108,7 @@ const FN_TABAN = GRUPLAR.map((g) => g[0]).filter((g) => g !== 'FN' && g !== 'TS'
 const p = (k) => `p.${k}`;
 const tonaj = (g) => g(p('tonaj'));
 const taban = (g) => g(p('L')) * g(p('W'));
-const cephe = (g) => 2 * (g(p('L')) + g(p('W'))) * g(p('H'));
+const cephe = (g) => 2 * (g(p('L')) + g(p('W'))) * g('d.formF') * g(p('H'));
 const paket = () => 1;
 const XA = (k, tr, en, b) => [k, tr, en, b];
 const adet = XA('adet', 'Adet', 'Quantity', 'adet');
@@ -125,7 +125,7 @@ const EKIPLER = [
 
 export const KALEMLER = [
   // 4.1 Çelik malzeme
-  { k: 'ST-01', g: 'ST', ad: 'Hammadde (rulo / sac / profil)', en: 'Raw material (coil / sheet / section)', b: 'ton', f: 'Tonaj × (1 + kesim firesi)', fe: 'Tonnage × (1 + cutting scrap)', x: [XA('fire', 'Kesim firesi', 'Cutting scrap', '%')], q: (g) => tonaj(g) * (1 + g('x.fire') / 100), pb: 'EUR', endeks: '24.1' },
+  { k: 'ST-01', g: 'ST', cfLib: (g) => g('d.celIklim'), ad: 'Hammadde (rulo / sac / profil)', en: 'Raw material (coil / sheet / section)', b: 'ton', f: 'Tonaj × (1 + kesim firesi)', fe: 'Tonnage × (1 + cutting scrap)', x: [XA('fire', 'Kesim firesi', 'Cutting scrap', '%')], q: (g) => tonaj(g) * (1 + g('x.fire') / 100), pb: 'EUR', endeks: '24.1' },
   { k: 'ST-02', g: 'ST', ad: 'İmalat (rulo form, kesme, delme, kaynak)', en: 'Fabrication (roll forming, cutting, punching, welding)', b: 'ton', f: 'Tonaj', fe: 'Tonnage', q: tonaj, pb: 'EUR', endeks: '24.3' },
   { k: 'ST-03', g: 'ST', ad: 'Yüzey işlemi', en: 'Surface treatment', b: 'ton', f: 'Seçilen işlemin uygulandığı tonaj', fe: 'Tonnage receiving the selected treatment', x: [['islem', 'İşlem', 'Treatment', '', 'sel', [['pregalv', 'Pregalvaniz', 'Pre-galvanised'], ['hdg', 'Sıcak daldırma galvaniz (HDG)', 'Hot-dip galvanised (HDG)'], ['boya', 'Boya / toz boya', 'Paint / powder coat']]], XA('pay', 'İşlem gören tonaj payı', 'Share of tonnage treated', '%')], q: (g) => tonaj(g) * g('x.pay') / 100, pb: 'EUR' },
   { k: 'ST-04', g: 'ST', ad: 'Cıvata, somun, rondela', en: 'Bolts, nuts, washers', b: 'adet', f: 'Bağlantı adedi; adet yoksa tonaj × ton başına bağlantı (kaynaklı oran)', fe: 'Connection count; without it, tonnage × connections per tonne (sourced ratio)', x: [XA('adet', 'Bağlantı adedi', 'Connection count', 'adet'), XA('oran', 'Ton başına bağlantı', 'Connections per tonne', 'adet/ton')], q: (g, h) => (h('x.adet') ? g('x.adet') : h('x.oran') ? tonaj(g) * g('x.oran') : g('x.adet') * g('x.oran')), pb: 'EUR' },
@@ -133,7 +133,7 @@ export const KALEMLER = [
   { k: 'ST-05.2', g: 'ST', ad: 'Deprem bağlantıları', en: 'Seismic connections', b: 'adet', f: 'Statik projeden adet; yoksa ayak × ayak başına bağlantı × Ss oranı', fe: 'Count from the structural design; otherwise uprights × connections per upright × Ss ratio', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => Math.round(g(p('ayak')) * g('k.C.depBag') * Math.min(2, Math.max(0.25, g(p('ss')) / g('k.C.ssRef'))))), pb: 'EUR' },
   { k: 'ST-05.3', g: 'ST', ad: 'Ray konsolları', en: 'Rail brackets', b: 'adet', f: 'İmalat çiziminden adet; yoksa koridor hareket boyu ÷ konsol aralığı', fe: 'Count from shop drawings; otherwise aisle travel length ÷ bracket spacing', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => Math.ceil(g('d.korUzun') / g('k.F.konsolAra') - 1e-9)), pb: 'EUR' },
   { k: 'ST-06', g: 'ST', ad: 'Yedek malzeme (montaj yedeği)', en: 'Spare material (erection spares)', b: '€', f: 'Kesim firesi ST-01’de', fe: 'Cutting scrap is in ST-01', oran: ['ST'], pb: '%' },
-  { k: 'ST-07', g: 'ST', yeni: 1, ad: 'Raf aksesuarları (ayak koruyucu, palet dayama, etiket)', en: 'Rack accessories (upright guards, pallet stops, labels)', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'EUR' },
+  { k: 'ST-07', g: 'ST', yeni: 1, ad: 'Raf aksesuarları (ayak koruyucu, palet dayama, etiket)', en: 'Rack accessories (upright guards, pallet stops, labels)', b: 'koridor', f: 'Koridor sayısı (koridor başı ve raf hattı aksesuarları)', fe: 'Number of aisles (aisle-end and rack-line accessories)', q: (g) => g(p('koridor')), pb: 'EUR' },
 
   // 4.2 Nakliye ve lojistik
   { k: 'LG-01', g: 'LG', ad: 'Fabrika → şantiye nakliye', en: 'Factory → site freight', b: 'sefer', f: 'MAX(⌈tonaj / araç kapasitesi⌉, ⌈hacim / araç hacmi⌉)', fe: 'MAX(⌈tonnage / truck capacity⌉, ⌈volume / truck volume⌉)', x: [['tip', 'Araç tipi', 'Vehicle type', '', 'sel', [['tir', 'Tır', 'Articulated truck'], ['lowbed', 'Lowbed', 'Low-bed'], ['konteyner', 'Konteyner', 'Container']]], XA('kap', 'Araç kapasitesi', 'Vehicle capacity', 'ton'), XA('hacim', 'Araç hacmi', 'Vehicle volume', 'm³')], q: (g, h) => arac(g, h), pb: 'TL', endeks: '19.2' },
@@ -152,7 +152,7 @@ export const KALEMLER = [
   { k: 'SA-05.1', g: 'SA', ad: 'Grout malzemesi', en: 'Grout material', b: 'ayak', f: 'Ayak sayısı', fe: 'Number of uprights', q: (g) => g(p('ayak')), pb: 'EUR', endeks: '23.5' },
   { k: 'SA-05.2', g: 'SA', off: 1, ad: 'Grout işçiliği', en: 'Grouting labour', b: 'ayak', f: 'Ayak sayısı (MO-04 ekibi grout yapıyorsa kapsam dışı bırakın)', fe: 'Number of uprights (set out of scope if crew MO-04 grouts)', q: (g) => g(p('ayak')), pb: 'TL' },
   { k: 'SA-06', g: 'SA', yeni: 1, ad: 'Zemin etüdü ve plaka yükleme deneyi', en: 'Ground investigation and plate load test', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
-  { k: 'SA-07', g: 'SA', yeni: 1, ad: 'Radye temel / zemin betonu (yüklenici kapsamındaysa)', en: 'Raft foundation / floor slab (if in contractor scope)', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'TL', endeks: '23.63' },
+  { k: 'SA-07', g: 'SA', cfLib: (g) => g('d.temelK'), yeni: 1, ad: 'Radye temel / zemin betonu (yüklenici kapsamındaysa)', en: 'Raft foundation / floor slab (if in contractor scope)', b: 'm²', f: 'L × W; referans fiyat zemin yükü ((palet × yük + tonaj) ÷ taban) ve dondurucu depoda zemin ısıtmasıyla büyür', fe: 'L × W; the reference price grows with floor load ((pallets × load + tonnage) ÷ footprint) and with under-floor heating in freezer stores', q: taban, pb: 'TL', endeks: '23.63' },
 
   // 4.4 Montaj işçiliği: ekip kişi-günü = kişi × (tonaj ÷ ekip verimi); verim girilmezse tonaj × kişi-gün/ton × ekip payı × ölçek (× deprem çarpanı)
   ...EKIPLER.map(([k, ad, en, tip]) => ({
@@ -195,7 +195,7 @@ export const KALEMLER = [
   // 4.7 Rack-clad yapı kabuğu
   { k: 'RC-01', g: 'RC', ad: 'Çatı kaplama', en: 'Roof cladding', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'EUR' },
   { k: 'RC-02', g: 'RC', ad: 'Cephe kaplama', en: 'Wall cladding', b: 'm²', f: '2 × (L + W) × H', fe: '2 × (L + W) × H', q: cephe, pb: 'EUR' },
-  { k: 'RC-03', g: 'RC', ad: 'Yalıtım', en: 'Insulation', b: 'm²', f: 'Çatı + cephe alanı', fe: 'Roof + wall area', q: (g) => taban(g) + cephe(g), pb: 'EUR' },
+  { k: 'RC-03', g: 'RC', cfLib: (g) => g('d.yalIklim'), ad: 'Yalıtım', en: 'Insulation', b: 'm²', f: 'Çatı + cephe alanı', fe: 'Roof + wall area', q: (g) => taban(g) + cephe(g), pb: 'EUR' },
   { k: 'RC-04', g: 'RC', ad: 'Oluk ve yağmur iniş', en: 'Gutters and downpipes', b: 'm', f: 'Çatı planından metraj', fe: 'Length from the roof plan', x: [XA('m', 'Metraj', 'Length', 'm')], q: (g) => g('x.m'), pb: 'TL' },
   { k: 'RC-05', g: 'RC', ad: 'Aydınlatma', en: 'Lighting', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'TL' },
   { k: 'RC-06', g: 'RC', ad: 'Kapılar', en: 'Doors', b: 'adet', f: 'Adet', fe: 'Quantity', x: [adet], q: (g) => g('x.adet'), pb: 'EUR' },
@@ -208,9 +208,9 @@ export const KALEMLER = [
   { k: 'MK-02', g: 'MK', ad: 'İstif makinesi rayı malzemesi', en: 'Crane rail material', b: 'm', f: 'Ray metrajı; girilmezse koridor × hareket boyu × 2 (alt ray + üst kılavuz)', fe: 'Rail length; otherwise aisles × travel length × 2 (bottom rail + top guide)', x: [XA('m', 'Ray metrajı', 'Rail length', 'm')], q: (g) => g('d.ray'), pb: 'EUR', endeks: '24.1' },
   { k: 'MK-02.1', g: 'MK', yeni: 1, ad: 'İstif makinesi rayı montaj işçiliği', en: 'Crane rail installation labour', b: 'm', f: 'MK-02 ray metrajı', fe: 'MK-02 rail length', q: (g) => g('d.ray'), lib: 'F.rayMontaj', pb: 'EUR' },
   { k: 'MK-03', g: 'MK', ad: 'Busbar / enerji hattı', en: 'Busbar / power rail', b: 'm', f: 'Busbar metrajı; girilmezse koridor × hareket boyu', fe: 'Busbar length; otherwise aisles × travel length', x: [XA('m', 'Busbar metrajı', 'Busbar length', 'm')], q: (g, h) => xOr(g, h, 'x.m', () => g('d.korUzun') * g('k.F.busKat')), pb: 'EUR' },
-  { k: 'MK-04', g: 'MK', ad: 'Konveyör hatları', en: 'Conveyor lines', b: 'm', f: 'Konveyör metrajı', fe: 'Conveyor length', x: [XA('m', 'Konveyör metrajı', 'Conveyor length', 'm')], q: (g) => g('x.m'), pb: 'EUR', endeks: '28.22' },
+  { k: 'MK-04', g: 'MK', cfLib: (g) => g('d.yukK'), ad: 'Konveyör hatları', en: 'Conveyor lines', b: 'm', f: 'Konveyör metrajı', fe: 'Conveyor length', x: [XA('m', 'Konveyör metrajı', 'Conveyor length', 'm')], q: (g) => g('x.m'), pb: 'EUR', endeks: '28.22' },
   { k: 'MK-05', g: 'MK', ad: 'Transfer araçları ve asansörler', en: 'Transfer cars and lifts', b: 'adet', f: 'Adet; girilmezse shuttle depoda max(koridor, ⌈pik hareket ÷ asansör kapasitesi⌉), makine koridordan azsa 1 transfer aracı, yoksa 0', fe: 'Quantity; otherwise in a shuttle store max(aisles, ⌈peak moves ÷ lift capacity⌉), one transfer car if machines are fewer than aisles, else 0', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => g('d.lift')), libF: (sel) => (sel('depoTipi') === 'shuttle' ? 'R.MK-05.lift' : 'R.MK-05'), pb: 'EUR' },
-  { k: 'MK-06', g: 'MK', ad: 'P&D istasyonları', en: 'P&D stations', b: 'adet', f: 'Adet', fe: 'Quantity', x: [adet], q: (g) => g('x.adet'), pb: 'EUR' },
+  { k: 'MK-06', g: 'MK', cfLib: (g) => g('d.yukK'), ad: 'P&D istasyonları', en: 'P&D stations', b: 'adet', f: 'Adet', fe: 'Quantity', x: [adet], q: (g) => g('x.adet'), pb: 'EUR' },
   { k: 'MK-07', g: 'MK', ad: 'Palet kontur kontrolü', en: 'Pallet profile check', b: 'adet', f: 'Adet', fe: 'Quantity', x: [adet], q: (g) => g('x.adet'), pb: 'EUR' },
   { k: 'MK-08', g: 'MK', yeni: 1, ad: 'İstif makinesi bakım alanı, çit ve erişim merdivenleri', en: 'Crane maintenance area, fencing and access ladders', b: 'koridor', f: 'Koridor sayısı', fe: 'Number of aisles', q: (g) => g(p('koridor')), pb: 'EUR' },
   { k: 'MK-09', g: 'MK', yeni: 1, off: 1, ad: 'Mekik, mini-load ya da tepsi makinesi', en: 'Shuttle, mini-load or tray machine', b: 'adet', f: 'Adet; girilmezse shuttle depoda max(koridor, ⌈pik hareket ÷ araç kapasitesi⌉), mini-load ve tepside koridor başına bir makine (lift MK-05’te). Mini-load ve tepsi için referans fiyat piyasa tahminidir, teklifle değiştirin', fe: 'Quantity; otherwise in a shuttle store max(aisles, ⌈peak moves ÷ vehicle capacity⌉), one machine per aisle for mini-load and tray (lifts in MK-05). The mini-load and tray reference price is a market estimate; replace it with a quote', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => g('d.mekik')), libF: (sel) => (sel('depoTipi') === 'shuttle' ? 'R.MK-09.shuttle' : AILE[sel('depoTipi')] === 'kutu' ? 'R.MK-09.kutu' : null), pb: 'EUR' },
@@ -223,7 +223,7 @@ export const KALEMLER = [
   { k: 'EL-05', g: 'EL', ad: 'Topraklama', en: 'Earthing', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
   { k: 'EL-06', g: 'EL', yeni: 1, ad: 'Yıldırımdan korunma (paratoner)', en: 'Lightning protection', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
   { k: 'EL-07', g: 'EL', yeni: 1, ad: 'UPS ve jeneratör', en: 'UPS and generator', b: 'adet', f: 'Adet', fe: 'Quantity', x: [adet], q: (g) => g('x.adet'), pb: 'EUR' },
-  { k: 'EL-08', g: 'EL', yeni: 1, ad: 'Elektrik ve istif makinesi ön hazırlık ekibi', en: 'Electrical and stacker crane preparation crew', b: 'kişi-gün', f: 'Koridor × koridor başına kişi-gün', fe: 'Aisles × person-days per aisle', q: (g) => g(p('koridor')) * g('k.F.elKor'), lib: 'L.elDestek', pb: 'TL' },
+  { k: 'EL-08', g: 'EL', yeni: 1, ad: 'Elektrik ve istif makinesi ön hazırlık ekibi', en: 'Electrical and stacker crane preparation crew', b: 'kişi-gün', f: 'Makine × makine başına kişi-gün', fe: 'Machines × person-days per machine', q: (g) => g('d.makine') * g('k.F.elKor'), lib: 'L.elDestek', pb: 'TL' },
 
   // 4.10 Yazılım
   { k: 'YZ-01', g: 'YZ', ad: 'WMS lisansı', en: 'WMS licence', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'EUR' },
@@ -234,19 +234,19 @@ export const KALEMLER = [
 
   // 4.11 Yangın
   { k: 'YG-01', g: 'YG', ad: 'Yangın algılama', en: 'Fire detection', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'EUR' },
-  { k: 'YG-02', g: 'YG', ad: 'Raf içi sprinkler', en: 'In-rack sprinklers', b: 'm²·kat', f: 'L × W × sprinkler katı (⌈H ÷ kat aralığı⌉)', fe: 'L × W × sprinkler levels (⌈H ÷ level spacing⌉)', q: (g) => taban(g) * Math.ceil(g(p('H')) / g('k.C.sprAra') - 1e-9), pb: 'EUR' },
-  { k: 'YG-03', g: 'YG', ad: 'Tavan ESFR', en: 'Ceiling ESFR', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'EUR' },
+  { k: 'YG-02', g: 'YG', cfLib: (g) => g('d.sprIklim'), ad: 'Raf içi sprinkler', en: 'In-rack sprinklers', b: 'm²·kat', f: 'L × W × sprinkler katı (⌈raf kat sayısı × kat aralığı ÷ sprinkler aralığı⌉)', fe: 'L × W × sprinkler levels (⌈rack levels × level pitch ÷ sprinkler spacing⌉)', q: (g) => taban(g) * g('d.sprKat'), pb: 'EUR' },
+  { k: 'YG-03', g: 'YG', cfLib: (g) => g('d.sprIklim'), ad: 'Tavan ESFR', en: 'Ceiling ESFR', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'EUR' },
   { k: 'YG-04', g: 'YG', off: 1, ad: 'Oksijen azaltma sistemi', en: 'Oxygen reduction system', b: 'm³', f: 'L × W × H', fe: 'L × W × H', q: (g) => taban(g) * g(p('H')), pb: 'EUR' },
   { k: 'YG-05', g: 'YG', yeni: 1, ad: 'Yangın suyu deposu ve pompa dairesi', en: 'Fire water tank and pump room', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
 
   // 4.12 Test, devreye alma, teslim
   { k: 'TD-01', g: 'TD', ad: 'FAT (fabrika kabul testi)', en: 'FAT (factory acceptance test)', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'EUR' },
-  { k: 'TD-02', g: 'TD', ad: 'SAT ve devreye alma', en: 'SAT and commissioning', b: 'koridor', f: 'Koridor sayısı', fe: 'Number of aisles', q: (g) => g(p('koridor')), pb: 'EUR' },
+  { k: 'TD-02', g: 'TD', ad: 'SAT ve devreye alma', en: 'SAT and commissioning', b: 'adet', f: 'Makine sayısı', fe: 'Number of machines', q: (g) => g('d.makine'), pb: 'EUR' },
   { k: 'TD-03', g: 'TD', ad: 'Eğitim', en: 'Training', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'EUR' },
   { k: 'TD-04', g: 'TD', ad: 'Dokümantasyon', en: 'Documentation', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'EUR' },
   { k: 'TD-05', g: 'TD', ad: 'As-built çizimler', en: 'As-built drawings', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
   { k: 'TD-06', g: 'TD', off: 1, ad: 'Validasyon (IQ / OQ / PQ, ilaç projelerinde)', en: 'Validation (IQ / OQ / PQ, pharma projects)', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'EUR' },
-  { k: 'TD-07', g: 'TD', yeni: 1, ad: 'Raf tolerans ölçümü ve yük testi (EN 15620)', en: 'Rack tolerance survey and load test (EN 15620)', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
+  { k: 'TD-07', g: 'TD', yeni: 1, ad: 'Raf tolerans ölçümü ve yük testi (EN 15620)', en: 'Rack tolerance survey and load test (EN 15620)', b: 'koridor', f: 'Koridor sayısı (ölçüm raf hattı boyunca yapılır)', fe: 'Number of aisles (surveyed along each rack line)', q: (g) => g(p('koridor')), pb: 'TL' },
 
   // 4.13 Mühendislik ve proje yönetimi
   { k: 'MH-01', g: 'MH', ad: 'Statik hesap', en: 'Structural calculation', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'EUR' },
@@ -286,7 +286,7 @@ export const KALEMLER = [
     ['FN-06', 'Beklenmeyen giderler', 'Contingency'],
     ['FN-07', 'Damga vergisi (sözleşme)', 'Stamp duty (contract)', 1, 'N.damga'],
     ['FN-08', 'Fiyat artışı (eskalasyon) payı', 'Price escalation allowance', 1],
-  ].map(([k, ad, en, yeni, lib]) => ({ k, g: 'FN', yeni, lib, ad, en, b: '€', f: '', fe: '', oran: FN_TABAN, pb: '%' })),
+  ].map(([k, ad, en, yeni, lib]) => ({ k, g: 'FN', yeni, lib, ad, en, b: '€', f: '', fe: '', oran: FN_TABAN, pb: '%', ...(['FN-01', 'FN-03', 'FN-08'].includes(k) ? { cfLib: (g) => g('d.sureK') } : {}) })),
   { k: 'FN-09', g: 'FN', yeni: 1, off: 1, lib: 'N.durus', kesinti: 1, ad: 'Taşeron kaynaklı duruş kesintisi', en: 'Subcontractor-caused stoppage deduction', b: '€', f: 'Oranı artı da eksi de yazsanız bedelden düşülür', fe: 'Always deducted, whether the rate is typed as plus or minus', oran: ['MO', 'VE', 'SG'], pb: '%' },
 
   // 4.15 Teslim sonrası
@@ -595,7 +595,7 @@ export function hesapla(S, X = null) {
       case 'kisi': { const dv = Math.min(libVal('F.devirUst', my), 1 + (libVal('F.devir', my) - 1) * (ay(g) / 12)); v = Math.round(g('d.pikKisi') * Math.max(1, dv)); break; }
       case 'delik': v = isN(P.ayak) && isN(P.ankrajAyak) ? P.ayak * P.ankrajAyak : g(p('koridor')) * 2 * libVal('F.karotHat', my); break;
       case 'arac': { const x = S.satir['LG-01'].x; let bos = false; const val = (k) => (k.startsWith('p.') ? P[k.slice(2)] : x[k.slice(2)] ?? (LIB ? KABUL_MAP[`X.LG-01.${k.slice(2)}`]?.deger : null)); const a = arac((k) => { const n = val(k); if (!isN(n)) { bos = true; my.eksik.push(k === 'x.kap' ? 'x.kap@LG-01' : k); } return n; }, (k) => isN(val(k))); v = bos ? null : a; break; }
-      case 'vinc': { const n = S.satir['VE-01'].x.n; v = isN(n) && n >= 0 ? n : Math.max(1, Math.ceil(g(p('koridor')) / libVal('V.korVinc', my) - 1e-9), Math.ceil(tonaj(g) / libVal('V.tonVinc', my) - 1e-9)); break; }
+      case 'vinc': { const n = S.satir['VE-01'].x.n; v = isN(n) && n >= 0 ? n : Math.max(1, Math.ceil(g(p('koridor')) / libVal('V.korVinc', my) - 1e-9), Math.ceil(tonaj(g) / libVal('V.tonVinc', my) - 1e-9), Math.ceil(g(p('L')) / libVal('V.erisim', my) - 1e-9)); break; }
       case 'vincAy': { const n = S.satir['VE-01'].x.vay; v = isN(n) ? n : g('d.vinc') * ay(g) * (LIB ? libVal('V.kullanim', my) : 1); break; }
       case 'olcek': {
         const dt = sel('depoTipi'), fm = sel('form');
@@ -649,6 +649,29 @@ export function hesapla(S, X = null) {
         break;
       }
       case 'iklim': v = sel('sicaklik') === 'donuk' ? libVal('C.iklimDonuk', my) : 1; break;
+      // Ölçek ve koşul kuralları (referans projede 1,00 ya da referans adetleri verir)
+      case 'makine': v = S.satir['MK-01'].on && AILE[sel('depoTipi')] !== 'shuttle' && AILE[sel('depoTipi')] !== 'kutu' ? (isN(P.crane) && P.crane > 0 ? P.crane : g('d.craneT')) : g(p('koridor')); break;
+      case 'har': v = isN(P.hareket) && P.hareket > 0 ? P.hareket : g(p('palet')) * libVal('G.hareketOran', my); break;
+      case 'formF': { const f = sel('form'); v = f === 'kose' ? libVal('S.formKose', my) : f === 'coklu' ? libVal('S.formCoklu', my) : 1; break; }
+      case 'dumanN': v = Math.max(1, Math.ceil(taban(g) / libVal('S.dumanAlan', my) - 1e-6)); break;
+      case 'kapiN': v = Math.max(2, Math.ceil((2 * (g(p('L')) + g(p('W'))) * g('d.formF')) / libVal('S.kapiCevre', my) - 1e-6)); break;
+      case 'rampaN': v = Math.max(1, Math.ceil(g('d.har') / libVal('S.rampaHar', my) - 1e-6)); break;
+      case 'konturN': v = Math.max(1, Math.ceil(g('d.har') / libVal('S.konturHar', my) - 1e-6)); break;
+      case 'pdN': v = Math.max(g(p('koridor')) * libVal('S.pdKor', my), Math.ceil(g('d.har') / libVal('S.pdHar', my) - 1e-6)); break;
+      case 'konvKor': { const A = g(p('koridor')); v = A * Math.min(1.6, Math.max(1, Math.sqrt(g('d.har') / (A * libVal('S.konvHarKor', my))))); break; }
+      case 'trafoN': v = Math.max(1, Math.ceil(g('d.makine') / libVal('S.trafoMakine', my) - 1e-6)); break;
+      case 'yuk': v = isN(P.yuk) && P.yuk > 0 ? P.yuk : libVal(`G.yuk.${AILE[sel('depoTipi')] || 'palet'}`, my); break;
+      case 'yukK': v = Math.pow(g('d.yuk') / 1000, libVal('S.konvYukUs', my)); break;
+      case 'temelK': {
+        const q = (g(p('palet')) * g('d.yuk') + tonaj(g) * 1000) / taban(g);
+        v = Math.min(1.6, Math.max(0.75, Math.pow(q / libVal('S.temelQ', my), libVal('S.temelUs', my)))) * (sel('sicaklik') === 'donuk' ? libVal('S.temelDonuk', my) : 1);
+        break;
+      }
+      case 'sprKat': v = Math.max(1, Math.ceil((g(p('kat')) * libVal(`G.kat.${AILE[sel('depoTipi')] || 'palet'}`, my)) / libVal('C.sprAra', my) - 1e-9)); break;
+      case 'sprIklim': v = sel('sicaklik') === 'donuk' ? libVal('S.sprDonuk', my) : 1; break;
+      case 'yalIklim': v = sel('sicaklik') === 'donuk' ? libVal('S.yalDonuk', my) : sel('sicaklik') === 'soguk' ? libVal('S.yalSoguk', my) : 1; break;
+      case 'celIklim': v = sel('sicaklik') === 'donuk' ? libVal('S.celikDonuk', my) : 1; break;
+      case 'sureK': v = g(p('projeSure')) / libVal('S.sureRef', my); break;
       case 'lift': {
         const A = g(p('koridor'));
         if (sel('depoTipi') === 'shuttle') v = Math.max(A, isN(P.hareket) && P.hareket > 0 ? Math.ceil(P.hareket / libVal('C.qLift', my) - 1e-9) : 0);
@@ -728,7 +751,9 @@ export function hesapla(S, X = null) {
     row.eksikGirdi = verili.length ? [] : ['taban'];
     const { durum, neden } = durumHesap(row, isN(row.miktar));
     row.durum = durum; row.neden = neden; row.bfEur = null;
-    row.tutar = durum !== E && durum !== KD ? (row.miktar * row.bf) / 100 : null;
+    let cfO = 1;
+    if (row.r.cfLib && row.lib && durum !== E && durum !== KD) { const c0 = { eksik: [], kabul: new Set(), turetilen: new Set() }; const [g] = resolver(c0, S.satir[row.kod], row.kod); cfO = row.r.cfLib(g); c0.kabul.forEach((k) => row.kabul.add(k)); if (!isN(cfO)) cfO = 1; row.cf = cfO; }
+    row.tutar = durum !== E && durum !== KD ? (row.miktar * row.bf * cfO) / 100 : null;
     if (anaEksik.length && row.aktif) { row.durum = E; row.neden = ['ana']; row.tutar = null; }
   }
 

@@ -53,7 +53,8 @@ export const PROJE_SEC = [
 ];
 export const DEPO_TIPI = PROJE_SEC[0][3];
 // Ana parametreler: hepsi girilmeden hesap yapılmaz
-export const ZORUNLU = ['depoTipi', 'palet', 'H', 'koridor', 'derinlik', 'kat', 'L', 'W', 'tonaj', 'ayak'];
+// Kat sayısı ana parametredir ama boş bırakılırsa saçaktan bulunur: ⌊(H − raf altı/üstü boşluk) ÷ kat aralığı⌋ (referans proje kapalıyken zorunlu)
+export const ZORUNLU = ['depoTipi', 'palet', 'H', 'koridor', 'derinlik', 'L', 'W', 'tonaj', 'ayak'];
 
 // ------------------------------------------------------------------ Gruplar
 export const GRUPLAR = [
@@ -511,8 +512,13 @@ export function hesapla(S, X = null) {
   const anaDolu = (k) => (k === 'depoTipi' || k === 'derinlik' ? !!PU[k] : isN(PU[k]) && PU[k] > 0);
   const anaEksik = ZORUNLU.filter((k) => !anaDolu(k));
   for (const k of ZORUNLU) if (anaDolu(k)) { P[k] = PU[k]; refP.delete(k); }
-  // İkincil değerler yalnız girilen ana parametrelerden hesaplanır: aks = boy ÷ aks aralığı, sevkiyat hacmi = tonaj × oran
   const turP = {};
+  if (anaDolu('kat')) { P.kat = PU.kat; refP.delete('kat'); }
+  else if (LIB && anaDolu('depoTipi') && anaDolu('H') && AILE[PU.depoTipi]) {
+    const ka = KABUL_MAP[`G.kat.${AILE[PU.depoTipi]}`].deger;
+    P.kat = Math.max(1, Math.floor((PU.H - KABUL_MAP['G.altUst'].deger) / ka + 1e-9)); turP.kat = P.kat; refP.delete('kat');
+  } else if (!LIB) anaEksik.push('kat');
+  // İkincil değerler yalnız girilen ana parametrelerden hesaplanır: aks = boy ÷ aks aralığı, sevkiyat hacmi = tonaj × oran
   if (LIB && !anaEksik.length) {
     if (!(isN(PU.aks) && PU.aks > 0)) { P.aks = Math.ceil(P.L / KABUL_MAP['G.aksAra'].deger - 1e-9); turP.aks = P.aks; refP.delete('aks'); }
     if (!(isN(PU.hacim) && PU.hacim >= 0)) { P.hacim = Math.round(P.tonaj * KABUL_MAP['G.hacimTon'].deger); turP.hacim = P.hacim; refP.delete('hacim'); }
@@ -793,6 +799,7 @@ export function hesapla(S, X = null) {
     if (!LIB) return u;
     if (Y) {
       if (Y.d && P.palet > Y.kapasite) ek('yerlesim', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derin × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)}. Kapasiteyi ya da yerleşimi kontrol edin.`, `${fe(Y.A)} aisles × ${Y.d === 2 ? 'double' : 'single'}-deep × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered is ${fe(P.palet)}. Check the capacity or the layout.`);
+      else if (Y.d && P.palet < Y.kapasite * 0.9) ek('yerlesimAz', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derin × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)} bundan %${f((1 - P.palet / Y.kapasite) * 100)} az. Kapasiteyi, kat sayısını ya da boyu kontrol edin.`, `${fe(Y.A)} aisles × ${Y.d === 2 ? 'double' : 'single'}-deep × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered, ${fe(P.palet)}, is ${fe((1 - P.palet / Y.kapasite) * 100)}% lower. Check the capacity, the level count or the length.`);
       if (Y.Wgerek && Y.W < Y.Wgerek) ek('en', `${f(Y.A)} koridor ${Y.d === 2 ? 'çift' : 'tek'} derin raf için en az ${f(Y.Wgerek, 1)} m en gerekir; girilen en ${f(Y.W, 1)} m.`, `${fe(Y.A)} aisles of ${Y.d === 2 ? 'double' : 'single'}-deep racking need at least ${fe(Y.Wgerek, 1)} m width; the width entered is ${fe(Y.W, 1)} m.`);
       if (Y.kat > Y.katMax) ek('kat', `${f(Y.kat)} kat ${f(P.H)} m saçağa sığmaz; bu depo tipinde kat aralığı yaklaşık ${f(Y.katAra, 2)} m, en çok ${f(Y.katMax)} kat.`, `${fe(Y.kat)} levels do not fit a ${fe(P.H)} m eaves height; with about ${fe(Y.katAra, 2)} m per level this type allows at most ${fe(Y.katMax)}.`);
       if (Y.tonajBek && Math.abs(P.tonaj / Y.tonajBek - 1) > 0.35) ek('tonajKontrol', `Girilen tonaj (${f(P.tonaj)} t) bu konum sayısı ve yükseklik için olağan değerden (yaklaşık ${f(Y.tonajBek)} t) %${f(Math.abs(P.tonaj / Y.tonajBek - 1) * 100)} ${P.tonaj > Y.tonajBek ? 'yüksek' : 'düşük'}. Statik hesabı kontrol edin.`, `The tonnage entered (${fe(P.tonaj)} t) is ${fe(Math.abs(P.tonaj / Y.tonajBek - 1) * 100)}% ${P.tonaj > Y.tonajBek ? 'above' : 'below'} the usual value for these positions and height (about ${fe(Y.tonajBek)} t). Check the structural design.`);

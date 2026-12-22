@@ -230,3 +230,12 @@ test('Fiyat farkı: avans ve gecikme kuralları', () => {
   yakin(fiyatFarki(1000, 1.2, { avans: 100 }), 162); yakin(fiyatFarki(1000, 0.9, { avans: 100 }), -90);
   assert.equal(dusukPn(1.3, 1.2), 1.2); assert.ok(Number.isNaN(dusukPn(1.3, NaN)));
 });
+
+test('A04 kat boşsa saçaktan bulunur, kapasite geometriyle iki yönlü karşılaştırılır', () => {
+  const S = durum(); S.proje.kat = null; const R = hesapla(S, X);
+  assert.equal(R.turetilenProje.kat, 18); assert.deepEqual(R.anaEksik, []); yakin(R.toplam.maliyet.eur, REF);
+  const S2 = durum({ kat: null, H: 30 }); assert.equal(hesapla(S2, X).turetilenProje.kat, 13); // ⌊(30 − 2,5) ÷ 2,0⌋
+  const K = durum(); K.proje.kat = null; K.kutuphane = false; assert.ok(hesapla(K, X).anaEksik.includes('kat'));
+  const A = durum({ palet: 40000 }); assert.ok(hesapla(A, X).uyarilar.some((u) => u.kod === 'yerlesimAz'));
+  assert.ok(!hesapla(durum(), X).uyarilar.some((u) => u.kod === 'yerlesimAz' || u.kod === 'yerlesim'));
+});

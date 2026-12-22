@@ -15,6 +15,7 @@ import { kayit, puan, sira, yerler } from '../lib/ara';
 import { olay } from './olay';
 import { kaydirinca, simdi, degisken } from './kare';
 import { uyku } from './uyku';
+import { isikKur } from './isik';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -381,7 +382,7 @@ function heroScroll() {
   const hx = document.querySelector<HTMLElement>('[data-hx]');
   if (!hx) return;
   const specs = [...hx.querySelectorAll<HTMLElement>('.hx-s')];
-  const cv = hx.querySelector<HTMLCanvasElement>('canvas');
+  const cv = hx.querySelector<HTMLCanvasElement>('#hero-cv');
   const show = (el: HTMLElement, on: boolean) => {
     el.classList.toggle('on', on);
     if (on) el.querySelectorAll<HTMLElement>('.count').forEach(count);
@@ -549,4 +550,5 @@ async function init() {
   }
 }
 
+isikKur();
 document.addEventListener('astro:page-load', init);

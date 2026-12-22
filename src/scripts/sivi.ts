@@ -19,6 +19,7 @@ interface Group {
 }
 interface Layer { el: HTMLElement; set: (b: V4, lens: V4 | null, r: number, k: number) => void; busy: boolean }
 
+const bekle = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 const HIT = 'a[href], button:not(:disabled), summary, select, [role=button], input:not([type=hidden]):not([type=range]):not(:disabled), textarea, label:has(input[type=checkbox], input[type=radio], input[type=file]), [data-act], [data-pm], .listen-on .ls-blk';
 const TXT = 'input:not([type=checkbox]):not([type=radio]):not([type=button]):not([type=submit]):not([type=reset]):not([type=file]):not([type=color]), textarea';
 const DARK = '.bp, .foot, .nav.open, .nav.on-bp, [data-nav-dark], .stage-dark, .ph, .cs-stage';
@@ -154,22 +155,26 @@ void main() {
   gl_FragColor = c * uAl;
 }`;
 
-function painter() {
+// Gölgelendirici arka planda derlenir: sonucu hemen sormak (LINK_STATUS) sayfayı derleme bitene kadar kilitler
+async function painter() {
   const cv = document.createElement('canvas');
   cv.className = 'lq-cv'; cv.setAttribute('aria-hidden', 'true');
   const gl = cv.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false, depth: false, powerPreference: 'low-power' });
   if (!gl) return null;
   const sh = (t: number, s: string) => { const o = gl.createShader(t)!; gl.shaderSource(o, s); gl.compileShader(o); return o; };
   const pr = gl.createProgram()!;
+  const par = gl.getExtension('KHR_parallel_shader_compile');
   gl.attachShader(pr, sh(gl.VERTEX_SHADER, 'attribute vec2 a; void main() { gl_Position = vec4(a, 0., 1.); }'));
   gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, FS));
+  gl.bindAttribLocation(pr, 0, 'a');
   gl.linkProgram(pr);
+  if (par) while (!gl.isContextLost() && !gl.getProgramParameter(pr, par.COMPLETION_STATUS_KHR)) await bekle(40);
   if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return null;
   gl.useProgram(pr);
   gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
   gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
-  gl.enableVertexAttribArray(0); gl.bindAttribLocation(pr, 0, 'a');
-  gl.vertexAttribPointer(gl.getAttribLocation(pr, 'a'), 2, gl.FLOAT, false, 0, 0);
+  gl.enableVertexAttribArray(0);
+  gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
   gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.enable(gl.SCISSOR_TEST);
   const u = (n: string) => gl.getUniformLocation(pr, n);
   const U = { C: u('uC'), R: u('uR'), D: u('uD'), Da: u('uDa'), N: u('uN'), Nr: u('uNr'), S: u('uS'), W: u('uW'), P: u('uP'), H: u('uH'), Dpr: u('uDpr'), Al: u('uAl'), Dk: u('uDk'), Pg: u('uPg'), A: u('uA') };
@@ -215,7 +220,7 @@ function lensMaps() {
   if (maps) return maps;
   const N = 48, make = (w: number, h: number, dir: (x: number, y: number) => [number, number, number]) => {
     const c = document.createElement('canvas'); c.width = w; c.height = h;
-    const x = c.getContext('2d')!, im = x.createImageData(w, h);
+    const x = c.getContext('2d', { willReadFrequently: true })!, im = x.createImageData(w, h);
     for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
       // dir: dışa bakan yön ve kenardan derinlik (0 kenar, 1 merkez)
       const [nx, ny, t] = dir((i + 0.5) / w, (j + 0.5) / h), q = clamp(1 - t / 0.6, 0, 1), m = 1 - Math.sqrt(1 - q * q), k = (j * w + i) * 4;
@@ -319,9 +324,11 @@ function rects(s: Spec): V4[] {
 }
 
 // ------------------------------------------------------------------ davranış
-export function sivi(): boolean {
-  const maybe = painter();
+// Hazır olana kadar tarayıcının kendi imleci görünür; hazır olunca damla ilk fare hareketinde belirir
+export async function sivi(): Promise<boolean> {
+  const maybe = await painter();
   if (!maybe) return false;
+  if (LENS) { lensMaps(); await bekle(0); }
   const pt = maybe, root = document.documentElement;
   const dot = document.createElement('div'); dot.className = 'cur-dot lq-dot';
   const layers = [0, 1, 2, 3].map(layer);

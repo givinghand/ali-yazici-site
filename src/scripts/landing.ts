@@ -214,7 +214,7 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
 // Aşama düğmeleri doğrudan ilgili konuma götürür; ekran dönünce kalınan aşama korunur.
 const SINIR = [0, 0.12, 0.42, 0.72], HEDEF = [0, 0.26, 0.56, 0.98];
 function heroPin(hx: HTMLElement) {
-  const cv = hx.querySelector<HTMLCanvasElement>('canvas');
+  const cv = hx.querySelector<HTMLCanvasElement>('#lx-cv');
   const stick = hx.querySelector<HTMLElement>('.lx-stick');
   const copy = hx.querySelector<HTMLElement>('.lx-copy');
   const panes = [...hx.querySelectorAll<HTMLElement>('.lx-pane')];

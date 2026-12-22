@@ -158,9 +158,9 @@ main .disc > article > b { font-size: min(34px, 100cqi / var(--len, 6) * 1.45); 
 .ozx-bg { position: absolute; inset: 0; z-index: -1; pointer-events: none }
 .ozx-bg::before { content: ''; position: absolute; inset: 0; background-image: linear-gradient(color-mix(in srgb, var(--ink) 6%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--ink) 6%, transparent) 1px, transparent 1px); background-size: 56px 56px; mask: radial-gradient(70% 60% at 30% 40%, #000, transparent 75%); -webkit-mask: radial-gradient(70% 60% at 30% 40%, #000, transparent 75%) }
 .ozx-bg i { position: absolute; width: 46vmax; aspect-ratio: 1; border-radius: 50%; opacity: .55 }
-.ozx-bg i::before { content: ''; position: absolute; inset: 0; border-radius: inherit; filter: blur(80px) }
-.ozx-bg i:first-child::before { background: radial-gradient(circle, color-mix(in srgb, var(--acc) 30%, transparent), transparent 65%) }
-.ozx-bg i:last-child::before { background: radial-gradient(circle, color-mix(in srgb, var(--num) 20%, transparent), transparent 65%) }
+.ozx-bg i { --bl: 80px }
+.ozx-bg i:first-child { color: color-mix(in srgb, var(--acc) 30%, transparent) }
+.ozx-bg i:last-child { color: color-mix(in srgb, var(--num) 20%, transparent) }
 .ozx-bg i:first-child { left: -14vmax; top: -10vmax; animation: ozb1 24s ease-in-out infinite alternate }
 .ozx-bg i:last-child { right: -16vmax; bottom: -18vmax; animation: ozb2 30s ease-in-out infinite alternate }
 @keyframes ozb1 { to { transform: translate(10vmax, 8vmax) scale(1.1) } }

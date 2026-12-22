@@ -205,11 +205,11 @@
 /* ── İletişim: aurora ve parıldayan başlık ─────────────── */
 .contact { isolation: isolate }
 .ct-i { position: absolute; z-index: -1; pointer-events: none; animation: aurora 16s ease-in-out infinite alternate }
-.ct-i::before { content: ''; position: absolute; inset: 0; border-radius: 50%; filter: blur(60px) }
+.ct-i { --bl: 60px }
 .ct-1 { width: 520px; height: 520px; left: -120px; top: -160px }
-.ct-1::before { background: light-dark(color-mix(in srgb, var(--acc) 16%, transparent), color-mix(in srgb, var(--acc) 30%, transparent)) }
+.ct-1 { color: light-dark(color-mix(in srgb, var(--acc) 16%, transparent), color-mix(in srgb, var(--acc) 30%, transparent)) }
 .ct-2 { width: 440px; height: 440px; right: -100px; bottom: -180px; animation-delay: -8s }
-.ct-2::before { background: light-dark(color-mix(in srgb, var(--num) 10%, transparent), color-mix(in srgb, var(--num) 20%, transparent)) }
+.ct-2 { color: light-dark(color-mix(in srgb, var(--num) 10%, transparent), color-mix(in srgb, var(--num) 20%, transparent)) }
 @keyframes aurora { 0% { transform: translate(0, 0) scale(1) } 50% { transform: translate(80px, 40px) scale(1.15) } 100% { transform: translate(-40px, 70px) scale(.95) } }
 .contact h2 { background: linear-gradient(100deg, var(--ink) 35%, var(--acc-ink) 55%, var(--ink) 75%) 0 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sx-sheen 9s ease-in-out infinite }
 .contact .mail { border-bottom: 0; background: linear-gradient(90deg, var(--acc), var(--num)) 0 100% / 100% 2px no-repeat; transition: background-size .5s var(--ease), color .3s }

@@ -139,8 +139,14 @@ export function ambient() {
 export function cursor() {
   if (cursorBuilt || !fine()) return;
   cursorBuilt = true;
-  // Sıvı cam imleç; WebGL yoksa ya da hareket azaltma açıksa aşağıdaki nokta + halka kullanılır
-  if (!reduce() && sivi()) return;
+  // Sıvı cam imleç; WebGL yoksa ya da hareket azaltma açıksa nokta + halka kullanılır. Kurulum, sayfa
+  // açılıp tarayıcı boşa çıkınca başlar: açılış animasyonlarıyla aynı anda çalışıp onları takmasın.
+  if (reduce()) { halka(); return; }
+  const kur = () => { sivi().then((ok) => { if (!ok) halka(); }, halka); };
+  const bosta = () => ('requestIdleCallback' in window ? requestIdleCallback(kur, { timeout: 1500 }) : setTimeout(kur, 300));
+  if (document.readyState === 'complete') bosta(); else addEventListener('load', bosta, { once: true });
+}
+function halka() {
   const root = document.documentElement;
   root.classList.add('cur-on');
   const dot = document.createElement('div'); dot.className = 'cur-dot';

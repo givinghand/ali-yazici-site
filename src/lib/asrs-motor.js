@@ -152,7 +152,6 @@ export const KALEMLER = [
   { k: 'SA-05.1', g: 'SA', ad: 'Grout malzemesi', en: 'Grout material', b: 'ayak', f: 'Ayak sayısı', fe: 'Number of uprights', q: (g) => g(p('ayak')), pb: 'EUR', endeks: '23.5' },
   { k: 'SA-05.2', g: 'SA', off: 1, ad: 'Grout işçiliği', en: 'Grouting labour', b: 'ayak', f: 'Ayak sayısı (MO-04 ekibi grout yapıyorsa kapsam dışı bırakın)', fe: 'Number of uprights (set out of scope if crew MO-04 grouts)', q: (g) => g(p('ayak')), pb: 'TL' },
   { k: 'SA-06', g: 'SA', yeni: 1, ad: 'Zemin etüdü ve plaka yükleme deneyi', en: 'Ground investigation and plate load test', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
-  { k: 'SA-07', g: 'SA', cfLib: (g) => g('d.temelK'), yeni: 1, ad: 'Radye temel / zemin betonu (yüklenici kapsamındaysa)', en: 'Raft foundation / floor slab (if in contractor scope)', b: 'm²', f: 'L × W; referans fiyat zemin yükü ((palet × yük + tonaj) ÷ taban) ve dondurucu depoda zemin ısıtmasıyla büyür', fe: 'L × W; the reference price grows with floor load ((pallets × load + tonnage) ÷ footprint) and with under-floor heating in freezer stores', q: taban, pb: 'TL', endeks: '23.63' },
 
   // 4.4 Montaj işçiliği: ekip kişi-günü = kişi × (tonaj ÷ ekip verimi); verim girilmezse tonaj × kişi-gün/ton × ekip payı × ölçek (× deprem çarpanı)
   ...EKIPLER.map(([k, ad, en, tip]) => ({
@@ -193,10 +192,10 @@ export const KALEMLER = [
   { k: 'VE-11', g: 'VE', yeni: 1, ad: 'Vinç sapanları ve mapa takımları', en: 'Crane slings and shackle sets', b: 'adet', f: 'Adet; girilmezse ⌈vinç × vinç başına takım⌉', fe: 'Quantity; otherwise ⌈cranes × sets per crane⌉', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => Math.ceil(g('d.vinc') * g('k.E.sapanVinc') - 1e-9)), lib: 'E.sapan', pb: 'TL' },
 
   // 4.7 Rack-clad yapı kabuğu
-  { k: 'RC-01', g: 'RC', ad: 'Çatı kaplama', en: 'Roof cladding', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'EUR' },
-  { k: 'RC-02', g: 'RC', ad: 'Cephe kaplama', en: 'Wall cladding', b: 'm²', f: '2 × (L + W) × H', fe: '2 × (L + W) × H', q: cephe, pb: 'EUR' },
-  { k: 'RC-03', g: 'RC', cfLib: (g) => g('d.yalIklim'), ad: 'Yalıtım', en: 'Insulation', b: 'm²', f: 'Çatı + cephe alanı', fe: 'Roof + wall area', q: (g) => taban(g) + cephe(g), pb: 'EUR' },
-  { k: 'RC-04', g: 'RC', ad: 'Oluk ve yağmur iniş', en: 'Gutters and downpipes', b: 'm', f: 'Çatı planından metraj', fe: 'Length from the roof plan', x: [XA('m', 'Metraj', 'Length', 'm')], q: (g) => g('x.m'), pb: 'TL' },
+  { k: 'RC-01', g: 'RC', off: 1, not: 'Bina kabuğu işveren kapsamındadır; yalnız sözleşmede yükleniciye verilmişse açın.', note: 'The building envelope is in the client’s scope; switch on only if the contract gives it to the contractor.', ad: 'Çatı kaplama', en: 'Roof cladding', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'EUR' },
+  { k: 'RC-02', g: 'RC', off: 1, not: 'Bina kabuğu işveren kapsamındadır; yalnız sözleşmede yükleniciye verilmişse açın.', note: 'The building envelope is in the client’s scope; switch on only if the contract gives it to the contractor.', ad: 'Cephe kaplama', en: 'Wall cladding', b: 'm²', f: '2 × (L + W) × H', fe: '2 × (L + W) × H', q: cephe, pb: 'EUR' },
+  { k: 'RC-03', g: 'RC', off: 1, not: 'Bina kabuğu işveren kapsamındadır; yalnız sözleşmede yükleniciye verilmişse açın.', note: 'The building envelope is in the client’s scope; switch on only if the contract gives it to the contractor.', ad: 'Yalıtım', en: 'Insulation', b: 'm²', f: 'Çatı + cephe alanı', fe: 'Roof + wall area', q: (g) => taban(g) + cephe(g), pb: 'EUR' },
+  { k: 'RC-04', g: 'RC', off: 1, not: 'Bina kabuğu işveren kapsamındadır; yalnız sözleşmede yükleniciye verilmişse açın.', note: 'The building envelope is in the client’s scope; switch on only if the contract gives it to the contractor.', ad: 'Oluk ve yağmur iniş', en: 'Gutters and downpipes', b: 'm', f: 'Çatı planından metraj', fe: 'Length from the roof plan', x: [XA('m', 'Metraj', 'Length', 'm')], q: (g) => g('x.m'), pb: 'TL' },
   { k: 'RC-05', g: 'RC', ad: 'Aydınlatma', en: 'Lighting', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'TL' },
   { k: 'RC-06', g: 'RC', ad: 'Kapılar', en: 'Doors', b: 'adet', f: 'Adet', fe: 'Quantity', x: [adet], q: (g) => g('x.adet'), pb: 'EUR' },
   { k: 'RC-07', g: 'RC', ad: 'Duman tahliye', en: 'Smoke ventilation', b: 'adet', f: 'Adet', fe: 'Quantity', x: [adet], q: (g) => g('x.adet'), pb: 'EUR' },
@@ -311,7 +310,7 @@ for (const r of KALEMLER) if (r.oran) { const a = tabanMetni(r, false), b = taba
 
 // ------------------------------------------------------------------ Depo tipine göre kapsam
 // kapali: o depo tipinde teklife girmesi beklenmeyen kalemler, acik: eklenmesi gerekenler, kontrol: fiyatı ve adedi yeniden sorulacaklar.
-const KABUK = ['RC-01', 'RC-02', 'RC-03', 'RC-04', 'RC-05', 'RC-06', 'RC-07', 'RC-08', 'EL-06', 'MH-06', 'SA-07'];
+const KABUK = ['RC-01', 'RC-02', 'RC-03', 'RC-04', 'RC-05', 'RC-06', 'RC-07', 'RC-08', 'EL-06', 'MH-06'];
 const RAYLI = ['MK-01', 'MK-02', 'MK-02.1', 'MK-03', 'ST-05.3'];
 export const KAPSAM_PROFIL = {
   rackclad: { kapali: [], acik: [], kontrol: [] },
@@ -595,7 +594,7 @@ export function hesapla(S, X = null) {
       case 'kisi': { const dv = Math.min(libVal('F.devirUst', my), 1 + (libVal('F.devir', my) - 1) * (ay(g) / 12)); v = Math.round(g('d.pikKisi') * Math.max(1, dv)); break; }
       case 'delik': v = isN(P.ayak) && isN(P.ankrajAyak) ? P.ayak * P.ankrajAyak : g(p('koridor')) * 2 * libVal('F.karotHat', my); break;
       case 'arac': { const x = S.satir['LG-01'].x; let bos = false; const val = (k) => (k.startsWith('p.') ? P[k.slice(2)] : x[k.slice(2)] ?? (LIB ? KABUL_MAP[`X.LG-01.${k.slice(2)}`]?.deger : null)); const a = arac((k) => { const n = val(k); if (!isN(n)) { bos = true; my.eksik.push(k === 'x.kap' ? 'x.kap@LG-01' : k); } return n; }, (k) => isN(val(k))); v = bos ? null : a; break; }
-      case 'vinc': { const n = S.satir['VE-01'].x.n; v = isN(n) && n >= 0 ? n : Math.max(1, Math.ceil(g(p('koridor')) / libVal('V.korVinc', my) - 1e-9), Math.ceil(tonaj(g) / libVal('V.tonVinc', my) - 1e-9), Math.ceil(g(p('L')) / libVal('V.erisim', my) - 1e-9)); break; }
+      case 'vinc': { const n = S.satir['VE-01'].x.n; v = isN(n) && n >= 0 ? n : tonaj(g) > libVal('V.vincEsik', my) ? 2 : 1; break; } // raylı ya da yer değiştiren vinç; sayı yalnız tonaja bağlı
       case 'vincAy': { const n = S.satir['VE-01'].x.vay; v = isN(n) ? n : g('d.vinc') * ay(g) * (LIB ? libVal('V.kullanim', my) : 1); break; }
       case 'olcek': {
         const dt = sel('depoTipi'), fm = sel('form');
@@ -662,14 +661,8 @@ export function hesapla(S, X = null) {
       case 'trafoN': v = Math.max(1, Math.ceil(g('d.makine') / libVal('S.trafoMakine', my) - 1e-6)); break;
       case 'yuk': v = isN(P.yuk) && P.yuk > 0 ? P.yuk : libVal(`G.yuk.${AILE[sel('depoTipi')] || 'palet'}`, my); break;
       case 'yukK': v = Math.pow(g('d.yuk') / 1000, libVal('S.konvYukUs', my)); break;
-      case 'temelK': {
-        const q = (g(p('palet')) * g('d.yuk') + tonaj(g) * 1000) / taban(g);
-        v = Math.min(1.6, Math.max(0.75, Math.pow(q / libVal('S.temelQ', my), libVal('S.temelUs', my)))) * (sel('sicaklik') === 'donuk' ? libVal('S.temelDonuk', my) : 1);
-        break;
-      }
       case 'sprKat': v = Math.max(1, Math.ceil((g(p('kat')) * libVal(`G.kat.${AILE[sel('depoTipi')] || 'palet'}`, my)) / libVal('C.sprAra', my) - 1e-9)); break;
       case 'sprIklim': v = sel('sicaklik') === 'donuk' ? libVal('S.sprDonuk', my) : 1; break;
-      case 'yalIklim': v = sel('sicaklik') === 'donuk' ? libVal('S.yalDonuk', my) : sel('sicaklik') === 'soguk' ? libVal('S.yalSoguk', my) : 1; break;
       case 'celIklim': v = sel('sicaklik') === 'donuk' ? libVal('S.celikDonuk', my) : 1; break;
       case 'sureK': v = g(p('projeSure')) / libVal('S.sureRef', my); break;
       case 'lift': {

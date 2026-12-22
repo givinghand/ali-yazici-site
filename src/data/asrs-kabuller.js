@@ -34,7 +34,7 @@ export const KABULLER = [
   ['U.korTonUst', 'Tutarlılık', 'Koridor başına tonaj: üst uyarı sınırı', 'Tonnes per aisle: upper warning bound', 1500, 'ton/koridor', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Bunun üstünde vinç sayısı az, montaj süresi uzun çıkar.'],
   ['U.pikVinc', 'Tutarlılık', 'Kule vinç başına en fazla pik kişi', 'Max peak headcount per tower crane', 45, 'kişi/vinç', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Kalibrasyon setinde 77 kişi ÷ 3 vinç ≈ 26 kişi/vinç. 45 üstü sahada kanca darboğazı ve güvenli çalışma alanı sorunu demektir.'],
   ['U.palTon', 'Tutarlılık', 'Ton başına palet pozisyonu aralığı', 'Pallet positions per tonne range', '4–20', 'palet/ton', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Kalibrasyon seti 10 palet/ton. Aralık dışı değerlerde tonaj ya da palet sayısını kontrol edin.'],
-  ['F.kapasite', 'Montaj verimi', 'Kule vinç başına aylık montaj kapasitesi (çift vardiya)', 'Monthly erection capacity per tower crane (double shift)', 480, 'kişi-gün/vinç-ay', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B16"), 'Modeldeki 1.440 kişi-gün/ay ÷ 3 kule vinç. Montaj süresi = kişi-gün ÷ (vinç × 480 × vardiya profili payı), en az 3 ay. Yalnız gündüz: ÷ (1 + gece payı) ÷ (1 + Pazar payı); gündüz + Pazar: ÷ (1 + gece payı). Vinç kancası darboğazdır.'],
+  ['F.kapasite', 'Montaj verimi', 'Kule vinç başına aylık montaj kapasitesi (çift vardiya)', 'Monthly erection capacity per tower crane (double shift)', 720, 'kişi-gün/vinç-ay', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B16"), 'Modeldeki 1.440 kişi-gün/ay ÷ 2 kule vinç (raylı vinç aks boyunca ilerler). Montaj süresi = kişi-gün ÷ (vinç × 720 × vardiya profili payı), en az 3 ay. Yalnız gündüz: ÷ (1 + gece payı) ÷ (1 + Pazar payı); gündüz + Pazar: ÷ (1 + gece payı). Vinç kancası darboğazdır.'],
   ['F.minSure', 'Montaj verimi', 'En kısa montaj süresi', 'Minimum erection duration', 3, 'ay', null, '2026-12', null, KB, M("Fiyatlandırma!J12"), ''],
   ['F.pazarPay', 'Montaj verimi', 'Pazar fiili çalışma payı', 'Sunday working share', 0.138, 'pay', null, '2026-12', null, D, M("Parametreler (Fiziksel)!B8"), 'Kalibrasyon seti puantajı: 2.388 Pazar kişi-günü ÷ 17.302 = 0,138. Pazar ×1,5 yevmiye.'],
   ['F.ekSaat', 'Montaj verimi', 'İlave saatlik mesai payı', 'Additional overtime share', 0.077, 'pay', null, '2026-12', null, D, M("Parametreler (Fiziksel)!B9"), 'Kalibrasyon seti puantajı: 1.331 eşdeğer gün ÷ 17.302 = 0,077 (gece vardiyalı dönemde, günlerin yarısında 1 saat × 1,5).'],
@@ -77,8 +77,7 @@ export const KABULLER = [
   ['F.elKor', 'İşçilik', 'Elektrik ve istif makinesi ön hazırlık', 'Electrical / crane preparation', 25, 'kişi-gün/makine', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B21"), ''],
 
   // ---------------------------------------------------------------- Vinç (faturalar ve teklifler)
-  ['V.korVinc', 'Vinç', 'Vinç başına koridor', 'Aisles per crane', 2, 'koridor/vinç', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B13"), 'Her 2 koridora 1 kule vinç.'],
-  ['V.tonVinc', 'Vinç', 'Vinç başına montaj tonajı', 'Erection tonnage per crane', 2000, 't/vinç', null, '2026-12', null, KB, 'Kalibrasyon seti: 5.500 t ÷ 3 kule vinç ≈ 1.833 t', 'Vinç = max(⌈koridor ÷ 2⌉, ⌈tonaj ÷ 2.000⌉); az koridorlu geniş depoda (shuttle) vinç tonajla belirlenir.'],
+  ['V.vincEsik', 'Vinç', 'İkinci kule vinç için tonaj eşiği', 'Tonnage threshold for a second tower crane', 3000, 't', null, '2026-12', null, KB, 'Saha uygulaması: vinç raylı ya da yer değiştirerek aks boyunca ilerler', 'Tonaj eşiğin altındaysa 1, üstündeyse 2 kule vinç. Koridor sayısı ve bina boyu vinç sayısını değiştirmez.'],
   ['V.kullanim', 'Vinç', 'Kule vinç kullanım oranı (vinç-ay ÷ vinç × süre)', 'Tower crane utilisation (crane-months ÷ cranes × duration)', 20 / 30, 'pay', null, '2026-12', null, KB, U('H32:H35'), '16 t 10 ay + 14 t 7 ay + 18 t 3 ay = 20 vinç-ay; vinçlerin sahada olduğu 10 ayda 3 vincin tam kapasitesi 30 vinç-ay. Vinçler aşamalı gelip gittiği için oran %67.'],
   ['V.kira', 'Vinç', 'Kule vinç aylık kirası (16 t)', 'Tower crane monthly rent (16 t)', 230000, 'TL/vinç-ay', 'TL', '2026-02', 'GENEL', D, U('I32'), 'Faturadan teyitli; 10 ay.'],
   ['V.kira14', 'Vinç', 'Kule vinç aylık kirası (14 t)', 'Tower crane monthly rent (14 t)', 210000, 'TL/vinç-ay', 'TL', '2026-02', 'GENEL', K, U('I33'), 'Piyasa rayici. Referans; kaleme bağlı değil.'],
@@ -205,17 +204,11 @@ export const KABULLER = [
   ['S.konvHarKor', 'Ölçek kuralları', 'Konveyörün tasarlandığı koridor başı hareket', 'Moves per aisle the conveyor is sized for', 25, 'hareket/saat', null, '2026-12', null, KB, PT, 'Konveyör = koridor × metraj × √(pik hareket ÷ (koridor × değer)), 1,0–1,6 arasında (yüksek harekette tampon ve döngü hatları).'],
   ['S.konvYukUs', 'Ölçek kuralları', 'Konveyör ve P&D fiyatının yük üssü', 'Load exponent of conveyor and P&D price', 0.3, '', null, '2026-12', null, KB, PT, 'Ağır yükte daha güçlü tahrik ve şasi: (yük ÷ 1.000 kg)^üs.'],
   ['S.trafoMakine', 'Ölçek kuralları', 'Trafo başına istif makinesi', 'Stacker cranes per transformer', 8, 'adet', null, '2026-12', null, KB, PT, 'Trafo sayısı = ⌈makine ÷ değer⌉.'],
-  ['S.temelQ', 'Ölçek kuralları', 'Referans zemin yükü', 'Reference floor load', 60500000 / (197.6 * 42.2), 'kg/m²', null, '2026-12', null, KB, PT, '(Palet × yük + tonaj) ÷ taban; referans projede 55.000 t palet + 5.500 t çelik ÷ 8.339 m².'],
-  ['S.temelUs', 'Ölçek kuralları', 'Radye fiyatının zemin yükü üssü', 'Floor-load exponent of raft price', 0.5, '', null, '2026-12', null, KB, PT, 'Radye kalınlığı ve donatı yükle artar: (yük ÷ referans)^üs, 0,75–1,6 arasında.'],
-  ['S.temelDonuk', 'Ölçek kuralları', 'Dondurucu depoda zemin ısıtma çarpanı', 'Under-floor heating factor in freezer stores', 1.25, '×', null, '2026-12', null, KB, PT, 'Donma kabarmasına karşı radye altı ısıtma ve yalıtım.'],
   ['S.sprDonuk', 'Ölçek kuralları', 'Dondurucu depoda sprinkler çarpanı', 'Sprinkler factor in freezer stores', 1.35, '×', null, '2026-12', null, KB, PT, 'Islak sistem donar; kuru borulu ya da ön tepkili sistem.'],
-  ['S.yalSoguk', 'Ölçek kuralları', 'Soğuk depoda yalıtım çarpanı', 'Insulation factor in chilled stores', 2, '×', null, '2026-12', null, KB, PT, 'Daha kalın panel (yaklaşık 100–120 mm).'],
-  ['S.yalDonuk', 'Ölçek kuralları', 'Dondurucu depoda yalıtım çarpanı', 'Insulation factor in freezer stores', 3, '×', null, '2026-12', null, KB, PT, 'PIR panel yaklaşık 150–200 mm.'],
   ['S.celikDonuk', 'Ölçek kuralları', 'Dondurucu depoda çelik kalite çarpanı', 'Steel grade factor in freezer stores', 1.03, '×', null, '2026-12', null, KB, PT, 'Düşük sıcaklık tokluğu (J2 alt sınıfı).'],
   ['S.formKose', 'Ölçek kuralları', 'Köşe minhalı binada çevre çarpanı', 'Perimeter factor, corner cut-out', 1.04, '×', null, '2026-12', null, KB, PT, 'Cephe ve oluk metrajı dikdörtgen çevreye göre.'],
   ['S.formCoklu', 'Ölçek kuralları', 'Çoklu minhalı / L tipi binada çevre çarpanı', 'Perimeter factor, multiple cut-outs / L-shape', 1.12, '×', null, '2026-12', null, KB, PT, ''],
   ['S.sureRef', 'Ölçek kuralları', 'Finansal kalemlerin referans proje süresi', 'Reference project duration for financial items', 18, 'ay', null, '2026-12', null, KB, PT, 'Teminat komisyonu, finansman ve eskalasyon proje süresiyle orantılı.'],
-  ['V.erisim', 'Vinç', 'Kule vinç başına bina boyu', 'Building length per tower crane', 70, 'm', null, '2026-12', null, KB, PT, 'Yaklaşık 35 m kol; vinç sayısı en az ⌈L ÷ değer⌉.'],
 
   // ---------------------------------------------------------------- İstif makinesi fiyatı ve çevrim süresi (FEM 9.851)
   ['C.srmEgim', 'İstif makinesi', 'Kaldırma yüksekliği metresi başına fiyat', 'Price per metre of lift height', 6800, 'EUR/m', 'EUR', '2026-12', null, KB, BD, 'Fiyat = taban + eğim × max(0, kaldırma − 10 m); kaldırma ≈ H − 2 m.'],
@@ -331,7 +324,6 @@ export const REFERANS_EK = [
   RF('SA-05.1', 'Referans fiyatlar', 'Grout malzemesi', 'Grout material', 4, 'EUR/ayak', 'EUR', null),
   RF('SA-05.2', 'Referans fiyatlar', 'Grout işçiliği', 'Grouting labour', 250, 'TL/ayak', 'TL', 'KARMA', 'Referans projede grout MO-04 ekibinde; kalem kapalı.'),
   RF('SA-06', 'Referans fiyatlar', 'Zemin etüdü ve plaka yükleme', 'Soil survey and plate load test', 350000, 'TL/paket', 'TL', 'GENEL'),
-  RF('SA-07', 'Referans fiyatlar', 'Rack-clad radye temel', 'Rack-clad raft foundation', 210 * 55, 'TL/m²', 'TL', '23.63', 'Raf binayı taşıdığı için ağır radye. Kart: 130 / 210 / 380 €/m² (55 ₺/€).'),
   // İşçilik ve ekipman
   RF('MO-06', 'Referans fiyatlar', 'Montaj şefi / formen', 'Erection manager / foreman', 110000, 'TL/kişi-ay', 'TL', 'KARMA'),
   RF('VE-04', 'Referans fiyatlar', 'Mobil vinç (50 t, operatörlü)', 'Mobile crane (50 t, with operator)', 30000, 'TL/gün', 'TL', 'GENEL'),

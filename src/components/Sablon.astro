@@ -1,9 +1,11 @@
 ---
-// Tek şablon sayfası: ekran görüntüsü, formüller, doldurma adımları, örnek, sorular ve indirme
+// Tek şablon sayfası: ekran görüntüleri, sayfa listesi, formüller, doldurma adımları, örnek, sorular ve indirme
 import fs from 'node:fs';
 import Detay from './Detay.astro';
 import { SABLONLAR, SURUM, SURUM_TARIH } from '../data/sablonlar';
 import { SABLON_DETAY } from '../data/sablon-detay';
+import SAYFALAR from '../data/sablon-sayfalar.json';
+import GORSEL from '../data/sablon-gorsel.json';
 import { SABLON_EN, TERIM_EN } from '../data/adresler';
 import { TERMS } from '../data/sozluk';
 import { tools } from '../data/tools';
@@ -16,7 +18,9 @@ const { lang, id } = Astro.props;
 const T = tt(lang), tr = lang === 'tr', k = tr ? 'tr' : 'en';
 const s = SABLONLAR.find((x) => x.file === id + '.xlsx')!, d = SABLON_DETAY[id], m = d[k];
 const kok = tr ? '/sablonlar' : '/en/templates', yol = (x: string) => `${kok}/${tr ? x : SABLON_EN[x]}`;
-const dosya = `/sablonlar/${s.file}`, gor = `/sablonlar/onizleme/${id}.webp`, kb = Math.max(1, Math.round(fs.statSync(`public${dosya}`).size / 1024));
+const dosya = `/sablonlar/${s.file}`, gor = `/sablonlar/onizleme/${id}.webp`, bos = `/sablonlar/${id}-bos.xlsx`, kb = Math.max(1, Math.round(fs.statSync(`public${dosya}`).size / 1024));
+const sayfa = (SAYFALAR as Record<string, { ad: string; tur: string; tr: string; en: string }[]>)[id], gorsel = (GORSEL as unknown as Record<string, { ana: number[]; sayfalar: [string, number, number][] }>)[id].sayfalar;
+const TUR: Record<string, string> = { G: T('Girdi', 'Input'), H: T('Hesap', 'Calculation'), C: T('Çıktı', 'Output') };
 const post = s.post ? await getEntry('yazilar', tr ? s.post : `en/${s.post}`) : null;
 const arac = d.arac ? tools.find((x) => x.slug === d.arac) : null;
 const url = PUBLIC_SITE + yol(id) + '/';
@@ -27,12 +31,19 @@ const ld = [
 ];
 ---
 <Detay lang={lang} variant="tools" title={m.ad} h1={m.h1 || m.ad} description={`${s[k][1]} ${T('Formüller, örnek ve ücretsiz indirme.', 'Formulas, example and free download.')}`} lede={s[k][1]}
-  crumbs={[[T('Şablonlar', 'Templates'), kok], [s[k][0]]]} meta={[[T('Pafta', 'Sheet'), `C-${301 + SABLONLAR.indexOf(s)}`], [T('Tür', 'Type'), 'Excel (.xlsx)'], [T('Sayfalar', 'Sheets'), s.yapi[tr ? 0 : 1]], [T('Sürüm', 'Version'), SURUM], [T('Dil', 'Language'), 'TR / EN']]} faq={m.s} ld={ld}
+  crumbs={[[T('Şablonlar', 'Templates'), kok], [s[k][0]]]} meta={[[T('Pafta', 'Sheet'), `C-${301 + SABLONLAR.indexOf(s)}`], [T('Tür', 'Type'), 'Excel (.xlsx)'], [T('Sayfalar', 'Sheets'), String(sayfa.length)], [T('Sürüm', 'Version'), SURUM], [T('Dil', 'Language'), 'TR / EN']]} faq={m.s} ld={ld}
   yan={[{ ad: T('Hesapla', 'Calculate'), link: arac ? [[arac[k].name, href(`/araclar/${arac.slug}`, lang)]] : [] }, { ad: T('Ayrıntılı yazı', 'Full post'), link: post ? [[post.data.title, tr ? `/yazilar/${s.post}` : `/en/posts/${enSlug(s.post!)}`]] : [] }, { ad: T('Terimler', 'Terms'), link: d.t.map((t) => [TERMS.find((x) => x.id === t)![k][0], tr ? `/sozluk/${t}` : `/en/glossary/${TERIM_EN[t]}`]) }]}
   image={`/og/${tr ? 'sablonlar' : 'en-templates'}.png`}>
   <p>{m.g}</p>
-  <p class="dt-ind"><a class="btn" href={dosya} download>{T('Excel dosyasını indir', 'Download the Excel file')} ↓</a><small class="dt-not">{T(`Ücretsiz, ${kb} KB, sürüm ${SURUM} (${fmtDate(new Date(SURUM_TARIH), lang)})`, `Free, ${kb} KB, version ${SURUM} (${fmtDate(new Date(SURUM_TARIH), lang)})`)}</small></p>
-  <figure class="dt-im"><img src={gor} width={d.boyut[0]} height={d.boyut[1]} decoding="async" alt={T(`${s.tr[0]} ekran görüntüsü, örnek veriyle`, `Screenshot of the ${s.en[0].toLowerCase()} with example data`)} /><figcaption>{T('Turuncu hücreler girdidir, öbürleri hesaplanır.', 'Orange cells are inputs; the rest is calculated.')}</figcaption></figure>
+  <p class="dt-ind"><a class="btn red" href={dosya} download>{T('Örnekli dosyayı indir', 'Download with example')} ↓</a><a class="btn" href={bos} download>{T('Boş dosyayı indir', 'Download blank')} ↓</a><small class="dt-not">{T(`Ücretsiz, ${kb} KB, sürüm ${SURUM} (${fmtDate(new Date(SURUM_TARIH), lang)})`, `Free, ${kb} KB, version ${SURUM} (${fmtDate(new Date(SURUM_TARIH), lang)})`)}</small></p>
+  <h2>{T('Dosyadan görüntüler', 'Inside the file')}</h2>
+  <div class="dt-gal">{gorsel.map(([ad, w, h], i) => <figure class:list={['dt-im', h > w / 1.6 && 'kes']}><a href={`/sablonlar/onizleme/${id}-${i + 1}.webp`} target="_blank" rel="noopener"><img src={`/sablonlar/onizleme/${id}-${i + 1}.webp`} width={w} height={h} loading={i ? 'lazy' : 'eager'} decoding="async" alt={T(`${s.tr[0]}: ${ad} sayfası, örnek veriyle`, `${s.en[0]}: ${ad} sheet with example data`)} /></a><figcaption>{ad}{h > w / 1.6 && T(' (tamamı için görüntüye tıklayın)', ' (click the image for the full page)')}</figcaption></figure>)}</div>
+  <h2>{T(`Dosyadaki ${sayfa.length} sayfa`, `The ${sayfa.length} sheets`)}</h2>
+  <div class="dt-tw"><table>
+    <thead><tr><th>{T('Sayfa', 'Sheet')}</th><th>{T('Ne işe yarar?', 'What it does')}</th><th>{T('Tür', 'Type')}</th></tr></thead>
+    <tbody>{sayfa.map((x) => <tr><th>{x.ad}</th><td>{x[k]}</td><td>{TUR[x.tur]}</td></tr>)}</tbody>
+  </table></div>
+  <p class="dt-not">{T('Turuncu hücreleri siz doldurursunuz, öbürleri hesaplanır. Her dosyada adımları anlatan bir Kullanım sayfası da vardır.', 'Fill in the orange cells; the rest is calculated. Tab names are in Turkish, and headings inside the sheets are in Turkish and English. Every file also has a guide sheet (Kullanım).')}</p>
   <h2>{T('Hangi formüller var?', 'Formulas inside')}</h2>
   <div class="dt-tw"><table>
     <thead><tr><th>{T('Hücre', 'Cell')}</th><th>{T('Hesap', 'Calculation')}</th><th>{T('Ne gösterir?', 'What it shows')}</th></tr></thead>

@@ -65,11 +65,11 @@ Kesinti oranları her sözleşmede farklıdır. Göndermeden önce bakılacak no
 
 ### Hazır şablon
 
-Kümülatif mantığı, önceki hakedişi, kesintileri ve KDV'yi tek sayfada gösteren bir hakediş icmali şablonu hazırladım. Turuncu hücrelere kendi pozlarınızı, birim fiyatlarınızı ve sözleşmenizdeki oranları girin. Dosya, girdiğiniz kesinti ve vergi oranlarına göre örnek net tutarı hesaplar; hangi kesintinin uygulanacağını sözleşmeden siz okursunuz:
+Kapağı, icmali, yeşil defteri, metrajı, ataşmanları, fiyat farkını, ihzaratı ve kesintileri birbirine bağlı bir hakediş dosyası hazırladım. Turuncu hücrelere kendi pozlarınızı, birim fiyatlarınızı ve sözleşmenizdeki oranları girin; ölçüyü metraja yazınca tutar hakediş raporuna kadar taşınır. Hangi kesintinin uygulanacağını sözleşmeden siz okursunuz:
 
 **[Hakediş icmal şablonunu indir (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
 
-Şablondaki örnekte üç poz var: brüt 1.790.000 TL'den teminat, avans ve damga vergisi düşülür, KDV eklenir ve ödenecek net tutar 1.862.530,80 TL çıkar. Sözleşmede fiyat farkı varsa aynı dönemin farkını [fiyat farkı aracında](/araclar/fiyat-farki) hesaplayıp icmale ayrı satır olarak ekleyin.
+Örnekteki üçüncü hakedişte yapılan iş, ihzarat ve fiyat farkından önceki hakedişler düşülür; bu hakedişin tutarı 4.091.334,84 TL olur. KDV eklenip 1.275.255,72 TL kesinti düşülünce ödenecek tutar 3.634.346,09 TL çıkar. Fiyat farkını ayrıca kontrol etmek için aynı dönemi [fiyat farkı aracında](/araclar/fiyat-farki) hesaplayabilirsiniz.
 
 ## Hakediş dosyası
 

@@ -1,0 +1,576 @@
+{
+ "hakedis-icmal-sablonu": [
+  {
+   "ad": "Kapak",
+   "tur": "G",
+   "tr": "Sözleşme bilgileri ve hakediş numarası. Bütün dosyayı bu numara yönetir.",
+   "en": "Contract details and the payment number that drives the whole file."
+  },
+  {
+   "ad": "Dizi pusulası",
+   "tur": "C",
+   "tr": "Dosyaya giren belgelerin sırası ve sayfa sayısı.",
+   "en": "Order and page count of the documents in the file."
+  },
+  {
+   "ad": "Özet",
+   "tur": "C",
+   "tr": "İlerleme, kalan iş, kesilen ve ödenen tutarlar tek sayfada.",
+   "en": "Progress, work remaining, deductions and payments on one page."
+  },
+  {
+   "ad": "Hakediş raporu",
+   "tur": "C",
+   "tr": "A’dan I’ya resmî sıra: yapılan iş, fiyat farkı, önceki hakediş, KDV, kesintiler ve ödenecek tutar.",
+   "en": "The official order A to I: work done, price adjustment, previous payments, VAT, deductions and net payable."
+  },
+  {
+   "ad": "İcmal",
+   "tur": "C",
+   "tr": "İş grubu bazında sözleşme, toplam, önceki ve bu hakediş tutarı.",
+   "en": "Contract, cumulative, previous and current amounts by work group."
+  },
+  {
+   "ad": "Yapılan işler",
+   "tur": "C",
+   "tr": "Yeşil defterdeki miktarı sözleşme fiyatıyla çarpar; miktar aşımını işaretler.",
+   "en": "Multiplies the measured quantity by the contract rate and flags overruns."
+  },
+  {
+   "ad": "Yeşil defter",
+   "tur": "H",
+   "tr": "Her pozun toplam, önceki ve bu hakediş miktarı; dayandığı ataşman yanında.",
+   "en": "Cumulative, previous and current quantity of every item with its supporting record."
+  },
+  {
+   "ad": "Metraj",
+   "tur": "G",
+   "tr": "Ölçüler buraya girilir. Eski satırlar silinmez, yeni hakedişin satırları altına eklenir.",
+   "en": "Enter dimensions here. Keep earlier rows and add the new payment’s rows below them."
+  },
+  {
+   "ad": "Ataşman",
+   "tur": "G",
+   "tr": "Kapanacak imalatların yerinde ölçülen kayıtları; imzasız ataşmana dayanan metraj uyarı verir.",
+   "en": "Site records of work that will be covered; measurement based on an unsigned record is flagged."
+  },
+  {
+   "ad": "Ataşman formu",
+   "tur": "C",
+   "tr": "Numarasını seçtiğiniz ataşmanı krokisi ve ölçüleriyle yazdırılacak forma döker.",
+   "en": "Prints the selected record with its sketch area and dimensions."
+  },
+  {
+   "ad": "Fiyat farkı",
+   "tur": "G",
+   "tr": "F = An × B × (Pn − 1). Katsayılar ve temel endeksler üstte, her hakedişin endeksleri kendi satırında.",
+   "en": "F = An × B × (Pn − 1). Weightings and base indices on top, each payment’s indices on its own row."
+  },
+  {
+   "ad": "İhzarat",
+   "tur": "G",
+   "tr": "Sahaya gelmiş, henüz imalata girmemiş malzeme. Her hakedişte o günkü stok yazılır.",
+   "en": "Material delivered but not yet built in. Enter the stock on the day of each payment."
+  },
+  {
+   "ad": "Kesintiler",
+   "tur": "C",
+   "tr": "Her kesintinin matrahı, oranı, bu hakediş, önceki ve toplam tutarı; avans ve teminat bakiyesi.",
+   "en": "Base, rate, current, previous and cumulative amount of every deduction, with advance and retention balances."
+  },
+  {
+   "ad": "Hakediş takip",
+   "tur": "G",
+   "tr": "Bütün hakedişler tek tabloda. Dönem, ceza ve ödeme bilgileri burada girilir; vergiler ve mahsuplar hesaplanır.",
+   "en": "All payments in one table. Enter periods, penalties and receipts here; taxes and recoveries are calculated."
+  },
+  {
+   "ad": "Sözleşme",
+   "tur": "G",
+   "tr": "İş grupları, pozlar, miktar ve birim fiyatlar ile kesinti oranları. İşin başında bir kez girilir.",
+   "en": "Work groups, items, quantities, rates and deduction percentages. Entered once at the start."
+  }
+ ],
+ "birim-fiyat-analizi-sablonu": [
+  {
+   "ad": "Özet",
+   "tur": "C",
+   "tr": "Bütün analizlerin birim fiyatı, maliyet dağılımı ve teklif tutarı.",
+   "en": "Unit rate, cost breakdown and tender amount of every analysis."
+  },
+  {
+   "ad": "Analiz 1",
+   "tur": "G",
+   "tr": "Seramik duvar kaplaması örneği.",
+   "en": "Example: ceramic wall tiling."
+  },
+  {
+   "ad": "Analiz 2",
+   "tur": "G",
+   "tr": "Plywood kalıp örneği.",
+   "en": "Example: plywood formwork."
+  },
+  {
+   "ad": "Analiz 3",
+   "tur": "G",
+   "tr": "Gazbeton duvar örneği.",
+   "en": "Example: AAC block wall."
+  },
+  {
+   "ad": "Analiz 4",
+   "tur": "G",
+   "tr": "Pompayla beton dökümü örneği.",
+   "en": "Example: pumped concrete."
+  },
+  {
+   "ad": "Analiz 5",
+   "tur": "G",
+   "tr": "Kendi pozunuz için boş analiz.",
+   "en": "Blank analysis for your own item."
+  },
+  {
+   "ad": "Analiz 6",
+   "tur": "G",
+   "tr": "Kendi pozunuz için boş analiz.",
+   "en": "Blank analysis for your own item."
+  },
+  {
+   "ad": "Rayiç",
+   "tur": "G",
+   "tr": "Malzeme, işçilik, makine ve nakliye fiyatları; kaynağı ve tarihiyle. Bütün analizler buradan okur.",
+   "en": "Material, labour, plant and transport prices with source and date. Every analysis reads from here."
+  },
+  {
+   "ad": "İşçilik maliyeti",
+   "tur": "G",
+   "tr": "Brüt ücretten işverene günlük maliyete: SGK, işsizlik, kıdem, yol, yemek ve fiilen çalışılan gün.",
+   "en": "From gross wage to the employer’s cost per day worked."
+  },
+  {
+   "ad": "Makine maliyeti",
+   "tur": "G",
+   "tr": "Amortisman, faiz, bakım, yakıt ve operatörden günlük makine bedeli.",
+   "en": "Daily plant cost from depreciation, interest, maintenance, fuel and operator."
+  },
+  {
+   "ad": "Teklif karşılaştırma",
+   "tur": "G",
+   "tr": "Vade, nakliye ve iskontoyu peşin ve şantiye teslim fiyata indirger.",
+   "en": "Brings payment terms, delivery and discount to a cash price delivered to site."
+  }
+ ],
+ "metraj-cetveli-sablonu": [
+  {
+   "ad": "İcmal",
+   "tur": "C",
+   "tr": "Her pozun cetvellerden gelen miktarı, sipariş miktarı ve keşifle farkı.",
+   "en": "Quantity of each item from every sheet, order quantity and variance from the estimate."
+  },
+  {
+   "ad": "Metraj",
+   "tur": "G",
+   "tr": "Uzunluk, alan ve hacim. Boşluğu eksi satırla düşün; ikinci ölçüm farkı sınırı aşarsa satır işaretlenir.",
+   "en": "Length, area and volume. Deduct openings on minus rows; rows are flagged when the second measurement differs."
+  },
+  {
+   "ad": "Beton ve kalıp",
+   "tur": "G",
+   "tr": "Eleman tipini seçin; beton hacmi ve kalıp alanı aynı satırdan hesaplanır.",
+   "en": "Choose the element type; volume and formwork area come from the same row."
+  },
+  {
+   "ad": "Donatı",
+   "tur": "G",
+   "tr": "Çap, adet ve büküm boylarından ağırlık; çap bazında toplam ve fire.",
+   "en": "Weight from diameter, number and bending lengths, with totals by diameter and waste."
+  },
+  {
+   "ad": "Mahal listesi",
+   "tur": "G",
+   "tr": "Mahal ölçüsünden zemin, duvar, tavan ve süpürgelik. Kapı ve pencereler kendi sayfasından düşülür.",
+   "en": "Floor, wall, ceiling and skirting from room dimensions. Openings are deducted from their own sheet."
+  },
+  {
+   "ad": "Kapı pencere",
+   "tur": "G",
+   "tr": "Mahal bazında boşluklar; alan, kapı genişliği ve söve yüzeyi mahal metrajına gider.",
+   "en": "Openings by room; area, door width and reveals feed the room schedule."
+  },
+  {
+   "ad": "Ölçüm kuralı",
+   "tur": "H",
+   "tr": "Aynı perde, iki kural: boşluk düşülür söve eklenir ya da küçük boşluk düşülmez.",
+   "en": "One wall, two rules: deduct the opening and add reveals, or ignore small openings."
+  },
+  {
+   "ad": "Pafta listesi",
+   "tur": "G",
+   "tr": "Hangi revizyondan ölçüldüğü. Yeni revizyon gelince etkilenen satırlar bulunur.",
+   "en": "Which revision was measured, so affected rows can be found when a new one arrives."
+  },
+  {
+   "ad": "Pozlar",
+   "tur": "G",
+   "tr": "Pozlar, keşif miktarı ve zayiat oranı; ince iş pozlarının eşlemesi.",
+   "en": "Items, estimated quantity and waste; mapping of finishes to items."
+  }
+ ],
+ "ek-is-takip-tablosu": [
+  {
+   "ad": "Özet",
+   "tur": "G",
+   "tr": "Duruma göre tutarlar, yeni sözleşme bedeli, iş artışı sınırı ve revize bitiş tarihi.",
+   "en": "Amounts by status, revised contract price, limit on additions and revised completion date."
+  },
+  {
+   "ad": "Kayıt",
+   "tur": "G",
+   "tr": "Her değişiklik bir satır. Teklif dökümden, hakediş ve tahsilat kendi sayfasından gelir.",
+   "en": "One row per change. The quotation comes from the build-up, payment and receipts from their own sheet."
+  },
+  {
+   "ad": "Fiyat dökümü",
+   "tur": "G",
+   "tr": "Ek işin malzeme, işçilik, makine ve taşeron kalemleri. Toplamı teklif tutarı olur.",
+   "en": "Material, labour, plant and subcontract lines of each variation; their total becomes the quotation."
+  },
+  {
+   "ad": "Teklif formu",
+   "tur": "C",
+   "tr": "Numarasını seçtiğiniz ek işi yazışmaya hazır forma döker.",
+   "en": "Fills a form ready to send for the variation you pick."
+  },
+  {
+   "ad": "Süre etkisi",
+   "tur": "G",
+   "tr": "Etkilenen faaliyet, bolluk ve kritik yola yansıyan gün; istenen ve verilen süre.",
+   "en": "Affected activity, float and days reaching the critical path; time claimed and granted."
+  },
+  {
+   "ad": "Hakediş ve tahsilat",
+   "tur": "G",
+   "tr": "Onaylanan ek işin hangi hakedişe girdiği ve parasının ne zaman geldiği.",
+   "en": "Which payment included the variation and when the money arrived."
+  }
+ ],
+ "gunluk-santiye-raporu-sablonu": [
+  {
+   "ad": "Günlük rapor",
+   "tur": "C",
+   "tr": "Tarihi seçin; listelerdeki kayıtlar bu forma gelir. Yazdırıp aynı gün imzalatın.",
+   "en": "Pick the date; the logged entries appear on this form. Print and sign the same day."
+  },
+  {
+   "ad": "Aylık özet",
+   "tur": "C",
+   "tr": "Gün gün net kişi, adam-saat, dökülen beton ve kayıp saat; yağışlı gün sayısı.",
+   "en": "Net people, person-hours, concrete and lost hours by day, with rain days."
+  },
+  {
+   "ad": "Günler",
+   "tur": "G",
+   "tr": "Her gün bir satır: hava, çalışma saatleri, raporu hazırlayan.",
+   "en": "One row per day: weather, working hours and author."
+  },
+  {
+   "ad": "Personel",
+   "tur": "G",
+   "tr": "Taşeron, meslek ve vardiya bazında kişi. İki vardiyada da çalışanlar bir kez sayılır.",
+   "en": "People by subcontractor, trade and shift. Those working two shifts are counted once."
+  },
+  {
+   "ad": "Makine",
+   "tur": "G",
+   "tr": "Çalışma, bekleme ve arıza saatleri.",
+   "en": "Working, standing and breakdown hours."
+  },
+  {
+   "ad": "İmalat",
+   "tur": "G",
+   "tr": "Yer, poz ve miktar. Hakediş metrajının günlük dayanağı.",
+   "en": "Location, item and quantity: the daily basis of the measurement."
+  },
+  {
+   "ad": "Malzeme",
+   "tur": "G",
+   "tr": "İrsaliye, miktar ve kabul durumu.",
+   "en": "Delivery note, quantity and acceptance."
+  },
+  {
+   "ad": "Bekleme",
+   "tur": "G",
+   "tr": "Neden, etkilenen ekip, saat ve kişi. Süre uzatımı talebinin tarihli dayanağı.",
+   "en": "Cause, crew affected, hours and people: dated evidence for an extension of time."
+  },
+  {
+   "ad": "Olaylar",
+   "tur": "G",
+   "tr": "Gün içindeki talimat, onay, ziyaret ve tutanaklar.",
+   "en": "Instructions, approvals, visits and records of the day."
+  }
+ ],
+ "beton-dokum-onay-formu": [
+  {
+   "ad": "Döküm raporu",
+   "tur": "C",
+   "tr": "Diğer sayfalardan dolan tek sayfalık rapor. Yazdırıp imzalatın.",
+   "en": "One-page report filled from the other sheets, ready to print and sign."
+  },
+  {
+   "ad": "Döküm bilgisi",
+   "tur": "G",
+   "tr": "Eleman, beton sınıfı, kabul sınırları, teorik hacim ve sipariş miktarı.",
+   "en": "Element, grade, acceptance limits, theoretical volume and order quantity."
+  },
+  {
+   "ad": "Kontrol listesi",
+   "tur": "G",
+   "tr": "“Hayır” seçilen madde; düzeltme, sorumlu ve ikinci kontrol yazılmadan kapanmaz.",
+   "en": "A “No” item stays open until correction, owner and second check are recorded."
+  },
+  {
+   "ad": "Onay ve izin",
+   "tur": "C",
+   "tr": "Kalıp, donatı ve tesisat onayları tamamlanmadan izin satırı “hazır” olmaz.",
+   "en": "Permission is not shown as ready until every discipline has signed off."
+  },
+  {
+   "ad": "Mikser takibi",
+   "tur": "G",
+   "tr": "İrsaliye, hacim, saatler, çökme ve sıcaklık. Geciken, sınır dışı kalan ya da arası açılan mikseri işaretler.",
+   "en": "Delivery note, volume, times, slump and temperature. Flags late trucks, readings out of limits and long gaps."
+  },
+  {
+   "ad": "Numune",
+   "tur": "G",
+   "tr": "Kırım günleri, sonuçlar ve TS EN 206 Ek B’ye göre kabul kontrolü.",
+   "en": "Test dates, results and the identity check of EN 206 Annex B."
+  },
+  {
+   "ad": "Kür takibi",
+   "tur": "G",
+   "tr": "Günlük kür kaydı, sıcaklıklar ve kalıp alma kararı için erken dayanım.",
+   "en": "Daily curing record, temperatures and early strength for the striking decision."
+  }
+ ],
+ "uc-haftalik-detay-plan-sablonu": [
+  {
+   "ad": "Plan",
+   "tur": "G",
+   "tr": "Çalışılacak günlere x yazın. Açık engeli olan iş “hazır değil” görünür.",
+   "en": "Mark working days with x. An activity with an open constraint shows as not ready."
+  },
+  {
+   "ad": "Ekip kapasitesi",
+   "tur": "H",
+   "tr": "Ekip başına günlük yük. Kapasiteyi aşan gün kırmızı görünür.",
+   "en": "Daily load per crew. Days over capacity turn red."
+  },
+  {
+   "ad": "Engel listesi",
+   "tur": "G",
+   "tr": "İşin başlaması için eksik olan her şey: proje, onay, malzeme, ekip, alan.",
+   "en": "Everything the work still needs: design, approval, material, crew, space."
+  },
+  {
+   "ad": "Haftalık taahhüt",
+   "tur": "G",
+   "tr": "O hafta bitirme sözü verilen işler. Hafta sonunda bitti mi, bitmediyse neden, yazılır.",
+   "en": "Work promised for the week. At week end record whether it was finished, and if not why."
+  },
+  {
+   "ad": "PPC",
+   "tur": "C",
+   "tr": "Haftalık PPC, dört haftalık ortalama ve bitmeyen işlerin nedenleri.",
+   "en": "Weekly PPC, four-week average and reasons for missed work."
+  },
+  {
+   "ad": "Haftalık form",
+   "tur": "C",
+   "tr": "Seçilen haftanın sözleri; toplantıda imzalanıp ekiplere verilir.",
+   "en": "Promises for the chosen week, signed at the meeting and handed to crews."
+  }
+ ],
+ "nakit-akisi-s-egrisi-sablonu": [
+  {
+   "ad": "Özet",
+   "tur": "C",
+   "tr": "En yüksek nakit açığı, ayı, finansman gideri ve grafikler.",
+   "en": "Peak cash need, its month, financing cost and charts."
+  },
+  {
+   "ad": "Varsayımlar",
+   "tur": "G",
+   "tr": "Sözleşme, avans, kesinti, vade, KDV ve kredi koşulları. Hesabın tamamı buradan beslenir.",
+   "en": "Contract, advance, deductions, payment terms, VAT and credit. Everything is driven from here."
+  },
+  {
+   "ad": "Aylık plan",
+   "tur": "G",
+   "tr": "Planlanan maliyet ve hakediş; gerçekleşen girilince hesap onu kullanır.",
+   "en": "Planned cost and billing; once actuals are entered the model uses them."
+  },
+  {
+   "ad": "Tahsilat",
+   "tur": "H",
+   "tr": "Avans mahsubu, teminat, vergi kesintileri ve KDV tevkifatından sonra paranın geldiği ay.",
+   "en": "The month the money arrives, after advance recovery, retention, taxes and VAT withholding."
+  },
+  {
+   "ad": "Ödemeler",
+   "tur": "H",
+   "tr": "Maliyet, gider türüne göre bölünür ve kendi vadesinde KDV’siyle ödenir.",
+   "en": "Cost is split by type and paid with VAT on its own terms."
+  },
+  {
+   "ad": "Nakit akışı",
+   "tur": "H",
+   "tr": "Açılıştan kapanışa: giriş, çıkış, KDV, faiz ve kredi limiti.",
+   "en": "Opening to closing: cash in, cash out, VAT, interest and credit limit."
+  },
+  {
+   "ad": "S-eğrisi",
+   "tur": "H",
+   "tr": "Birikimli plan, gerçekleşen, tahsilat ve ödeme.",
+   "en": "Cumulative plan, actual, receipts and payments."
+  },
+  {
+   "ad": "Vade",
+   "tur": "G",
+   "tr": "Aynı harcama, iki tahsilat gecikmesi: vadenin finansman ihtiyacına etkisi.",
+   "en": "Same spend, two payment delays: what the terms do to the financing need."
+  }
+ ],
+ "kazanilmis-deger-evm-sablonu": [
+  {
+   "ad": "Özet",
+   "tur": "C",
+   "tr": "Rapor ayının göstergeleri, iş sonu tahmini ve grafikler.",
+   "en": "Indices for the report month, forecast at completion and charts."
+  },
+  {
+   "ad": "WBS ve bütçe",
+   "tur": "G",
+   "tr": "Her iş paketinin bütçesi, sorumlusu ve ilerlemenin nasıl ölçüleceği.",
+   "en": "Budget, owner and progress method for each work package."
+  },
+  {
+   "ad": "Plan %",
+   "tur": "G",
+   "tr": "Ay sonu birikimli yüzde. Boş ay, önceki aydaki değeri korur.",
+   "en": "Cumulative percent at month end. A blank month keeps the previous value."
+  },
+  {
+   "ad": "İlerleme %",
+   "tur": "G",
+   "tr": "Sahada ölçülen birikimli yüzde. Harcanan paraya göre değil, yapılan işe göre yazılır.",
+   "en": "Cumulative percent measured on site: work done, not money spent."
+  },
+  {
+   "ad": "Maliyet",
+   "tur": "G",
+   "tr": "O ayın maliyeti, iş paketine göre. Fatura tarihine değil, işin yapıldığı aya yazın.",
+   "en": "Cost of the month by package, dated by when the work was done, not by invoice."
+  },
+  {
+   "ad": "EVM",
+   "tur": "H",
+   "tr": "Birikimli PV, EV, AC; sapmalar, göstergeler, tahminler ve kazanılmış süre.",
+   "en": "Cumulative PV, EV and AC; variances, indices, forecasts and earned schedule."
+  },
+  {
+   "ad": "WBS durumu",
+   "tur": "H",
+   "tr": "Rapor ayında hangi iş paketi bütçeyi ya da programı zorluyor?",
+   "en": "Which package is straining budget or programme in the report month?"
+  }
+ ],
+ "rfi-ve-dokuman-kayit-listesi": [
+  {
+   "ad": "Özet",
+   "tur": "C",
+   "tr": "Geciken cevaplar, kimde beklediği, onay süreleri ve eksik kayıtlar.",
+   "en": "Overdue replies, who holds them, approval times and gaps in the record."
+  },
+  {
+   "ad": "RFI kaydı",
+   "tur": "G",
+   "tr": "Her soru bir satır. Cevap gelmediyse gecikme rapor tarihine kadar işler.",
+   "en": "One row per question. Without a reply, delay runs to the report date."
+  },
+  {
+   "ad": "RFI formu",
+   "tur": "C",
+   "tr": "Numarayı seçin; kayıttaki soru ve cevap forma gelir.",
+   "en": "Pick the number; the question and reply fill the form."
+  },
+  {
+   "ad": "Doküman listesi",
+   "tur": "G",
+   "tr": "Her revizyon ayrı satır. Yeni revizyon girilince eskisinin geri çekilmesi beklenir.",
+   "en": "One row per revision. When a new one is logged, the old one must be withdrawn."
+  },
+  {
+   "ad": "Güncel revizyonlar",
+   "tur": "C",
+   "tr": "Sahada kullanılacak son revizyonlar. Listeden kendiliğinden çıkar, panoya asılır.",
+   "en": "Latest revisions for use on site, built from the log and ready to post."
+  },
+  {
+   "ad": "Dağıtım kaydı",
+   "tur": "G",
+   "tr": "Hangi doküman, hangi revizyonla, kime, ne amaçla gitti; alındı onayı geldi mi?",
+   "en": "Which document and revision went to whom, for what, and was receipt confirmed."
+  },
+  {
+   "ad": "Dağıtım formu",
+   "tur": "C",
+   "tr": "Numarasını seçtiğiniz dağıtımın teslim formu.",
+   "en": "Delivery form for the transmittal you pick."
+  },
+  {
+   "ad": "Onay takibi",
+   "tur": "G",
+   "tr": "Malzeme ve çizim onayları; sahada gereken tarihten geriye doğru son gönderim günü.",
+   "en": "Material and drawing approvals, with the last day to submit counted back from the date on site."
+  }
+ ],
+ "eksik-kusur-listesi": [
+  {
+   "ad": "Özet",
+   "tur": "C",
+   "tr": "Duruma, sorumluya, kategoriye ve bloğa göre sayılar; geciken maddeler.",
+   "en": "Counts by status, owner, category and block, with overdue items."
+  },
+  {
+   "ad": "Eksik listesi",
+   "tur": "G",
+   "tr": "Giderilen madde, doğrulayan onaylayana kadar kapanmaz.",
+   "en": "A fixed item stays open until someone verifies it."
+  },
+  {
+   "ad": "Mahal matrisi",
+   "tur": "G",
+   "tr": "Hangi mahalde kaç açık madde var, hangisi teslime hazır?",
+   "en": "Open items per room and which rooms are ready to hand over."
+  },
+  {
+   "ad": "Taşeron formu",
+   "tur": "C",
+   "tr": "Seçilen sorumlunun açık maddeleri; imzalatıp verin.",
+   "en": "Open items of the chosen owner, to be signed for."
+  },
+  {
+   "ad": "Kabul durumu",
+   "tur": "C",
+   "tr": "Eksik bedelinin sözleşme bedeline oranı, engelleyen maddeler ve günlük ceza.",
+   "en": "Value of defects against the contract price, blocking items and the daily penalty."
+  },
+  {
+   "ad": "Kabul eki",
+   "tur": "C",
+   "tr": "Kabul tutanağına eklenecek liste: madde, bedel, verilen süre ve imzalar.",
+   "en": "List attached to the acceptance certificate: item, value, time allowed and signatures."
+  }
+ ]
+}

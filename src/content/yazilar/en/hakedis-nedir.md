@@ -65,11 +65,11 @@ Rates differ per contract. What to check before submitting is in [7 mistakes whe
 
 ### Ready-made template
 
-I prepared a payment summary template that shows the cumulative logic, the previous payment, deductions and VAT on one sheet. Enter your own items, rates and contract percentages in the orange cells. The file calculates an example net amount from the deduction and tax rates you enter; which deductions apply is something you read from the contract:
+I prepared a payment file in which the cover, bill summary, measurement book, take-off, site records, price adjustment, materials on site and deductions are linked. Enter your own items, rates and contract percentages in the orange cells; once a dimension is in the take-off, the amount carries through to the payment certificate. Which deductions apply is something you read from the contract:
 
 **[Download the progress payment summary template (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
 
-The example in the template has three items: retention, advance recovery and stamp duty are deducted from a gross TRY 1,790,000, VAT is added and the net payable comes to TRY 1,862,530.80. If the contract has an escalation clause, calculate the same period in the [price escalation tool](/en/tools/price-escalation) and add it to the summary as a separate line.
+In the example, previous payments are taken off the work done, materials on site and price adjustment to give TRY 4,091,334.84 for payment no. 3. With VAT added and deductions of TRY 1,275,255.72 taken off, the net payable is TRY 3,634,346.09. To check the price adjustment separately, calculate the same period in the [price escalation tool](/en/tools/price-escalation).
 
 ## What is in a payment file?
 

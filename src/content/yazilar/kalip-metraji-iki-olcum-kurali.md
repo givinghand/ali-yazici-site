@@ -77,7 +77,7 @@ Dördüncü soru en pahalısıdır. İşverenden 27,22 m² alıp taşerona 30,00
 
 ## Şablona nasıl girilir?
 
-[Metraj cetveli şablonunda](/sablonlar/metraj-cetveli-sablonu) bu perde iki örnek sayfada hazırdır: “Perde kural 1” ve “Perde kural 2”. Boşluk satırında E sütunundan eksi işaretini seçin; adedi ve ölçüleri artı yazın. Söveyi ayrı satıra, açıklamasında “dönüş yüzeyi” yazarak ekleyin. Kural 2 geçerliyse boşluk satırını silmek yerine adedi 0 yapın; kontrol eden kişi boşluğun unutulmadığını, bilerek düşülmediğini görür.
+[Metraj cetveli şablonunda](/sablonlar/metraj-cetveli-sablonu) “Ölçüm kuralı” sayfası bu perdeyi iki kuralla yan yana hesaplar. Perdenin ve kapının ölçülerini, düşülmeyen en büyük boşluğu yazın; iki sonuç ve aralarındaki fark görünür. Kendi elemanlarınızı “Metraj” sayfasına girerken boşluğu ayrı satıra yazıp F sütunundan eksi işaretini, söveyi de artı işaretini seçin. Boşluk düşülmüyorsa satırı silmek yerine adedi 0 yapın; kontrol eden kişi boşluğun unutulmadığını, bilerek düşülmediğini görür.
 
 Metrajı ikinci kez kontrol etmek için [metraj çıkarırken doğruluk](/yazilar/metraj-cikarirken-dogruluk) yazısındaki sırayı kullanabilirsiniz.
 

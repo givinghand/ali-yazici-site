@@ -4,7 +4,7 @@
 .dt > * { min-width: 0 }
 .dt-m { border-radius: 26px; padding: clamp(20px, 3.6vw, 48px) }
 .dt-m > * { max-width: 74ch }
-.dt-m > :is(.dt-tw, .dt-kart, .dt-im, .dt-iki, .dt-ay, .dt-lnk) { max-width: none }
+.dt-m > :is(.dt-tw, .dt-kart, .dt-im, .dt-gal, .dt-iki, .dt-ay, .dt-lnk) { max-width: none }
 .dt-m > :first-child { margin-top: 0 }
 .dt-m p { line-height: 1.7; margin: 0 0 14px }
 .dt-m h2 { font-size: clamp(22px, 2.6vw, 30px); margin: 40px 0 12px; scroll-margin-top: 96px }
@@ -34,6 +34,8 @@
 .dt-not { font-size: 14px; color: var(--ink-2) }
 .dt-im img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 12px; background: #fff }
 .dt-im { margin: 0 0 18px } .dt-im figcaption { font-size: 13.5px; color: var(--ink-2); margin-top: 8px }
+.dt-gal { display: grid; gap: 18px } .dt-gal .dt-im { margin: 0 }
+.dt-gal .kes img { aspect-ratio: 8 / 5; height: auto; object-fit: cover; object-position: top }
 .dt-iki { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 4px 32px }
 .dt-iki h3 { margin-top: 8px }
 .dt-lnk { list-style: none; margin: 0 0 14px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 10px }

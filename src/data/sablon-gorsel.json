@@ -1,0 +1,255 @@
+{
+ "hakedis-icmal-sablonu": {
+  "ana": [
+   1400,
+   868
+  ],
+  "sayfalar": [
+   [
+    "Hakediş raporu",
+    1400,
+    1540
+   ],
+   [
+    "Yeşil defter",
+    2000,
+    1079
+   ],
+   [
+    "Kesintiler",
+    2000,
+    918
+   ]
+  ]
+ },
+ "gunluk-santiye-raporu-sablonu": {
+  "ana": [
+   1400,
+   868
+  ],
+  "sayfalar": [
+   [
+    "Günlük rapor",
+    1400,
+    2230
+   ],
+   [
+    "Aylık özet",
+    1400,
+    1555
+   ],
+   [
+    "Bekleme",
+    2000,
+    544
+   ]
+  ]
+ },
+ "nakit-akisi-s-egrisi-sablonu": {
+  "ana": [
+   1400,
+   868
+  ],
+  "sayfalar": [
+   [
+    "Özet",
+    1400,
+    1629
+   ],
+   [
+    "Nakit akışı",
+    2000,
+    856
+   ],
+   [
+    "Vade",
+    2000,
+    1082
+   ]
+  ]
+ },
+ "birim-fiyat-analizi-sablonu": {
+  "ana": [
+   1400,
+   868
+  ],
+  "sayfalar": [
+   [
+    "Analiz 1",
+    1400,
+    1737
+   ],
+   [
+    "Özet",
+    2000,
+    971
+   ],
+   [
+    "Teklif karşılaştırma",
+    2000,
+    647
+   ]
+  ]
+ },
+ "metraj-cetveli-sablonu": {
+  "ana": [
+   1400,
+   522
+  ],
+  "sayfalar": [
+   [
+    "Metraj",
+    2000,
+    745
+   ],
+   [
+    "Beton ve kalıp",
+    2000,
+    754
+   ],
+   [
+    "İcmal",
+    2000,
+    750
+   ]
+  ]
+ },
+ "beton-dokum-onay-formu": {
+  "ana": [
+   1400,
+   868
+  ],
+  "sayfalar": [
+   [
+    "Döküm raporu",
+    1400,
+    1746
+   ],
+   [
+    "Onay ve izin",
+    1400,
+    954
+   ],
+   [
+    "Numune",
+    1400,
+    955
+   ]
+  ]
+ },
+ "uc-haftalik-detay-plan-sablonu": {
+  "ana": [
+   1400,
+   326
+  ],
+  "sayfalar": [
+   [
+    "Plan",
+    2000,
+    466
+   ],
+   [
+    "Ekip kapasitesi",
+    2000,
+    455
+   ],
+   [
+    "PPC",
+    1400,
+    2416
+   ]
+  ]
+ },
+ "kazanilmis-deger-evm-sablonu": {
+  "ana": [
+   1400,
+   868
+  ],
+  "sayfalar": [
+   [
+    "Özet",
+    1400,
+    1943
+   ],
+   [
+    "WBS durumu",
+    2000,
+    454
+   ],
+   [
+    "EVM",
+    2000,
+    481
+   ]
+  ]
+ },
+ "ek-is-takip-tablosu": {
+  "ana": [
+   1400,
+   868
+  ],
+  "sayfalar": [
+   [
+    "Özet",
+    1400,
+    1540
+   ],
+   [
+    "Teklif formu",
+    1400,
+    1592
+   ],
+   [
+    "Kayıt",
+    2000,
+    378
+   ]
+  ]
+ },
+ "rfi-ve-dokuman-kayit-listesi": {
+  "ana": [
+   1400,
+   868
+  ],
+  "sayfalar": [
+   [
+    "Özet",
+    1400,
+    1580
+   ],
+   [
+    "RFI formu",
+    1400,
+    2007
+   ],
+   [
+    "Güncel revizyonlar",
+    2000,
+    874
+   ]
+  ]
+ },
+ "eksik-kusur-listesi": {
+  "ana": [
+   1400,
+   868
+  ],
+  "sayfalar": [
+   [
+    "Özet",
+    1400,
+    1956
+   ],
+   [
+    "Mahal matrisi",
+    2000,
+    604
+   ],
+   [
+    "Kabul durumu",
+    1400,
+    1640
+   ]
+  ]
+ }
+}

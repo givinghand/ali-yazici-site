@@ -35,7 +35,7 @@ The gap between the cumulative income curve and the cumulative cost curve shows 
 
 ### One month or two?
 
-In the template example total spend is TRY 9,350,000. Receipts are represented as 90% of the previous period's spending; if you have the payment amounts, enter them in the separate column. Spending stays the same and only the collection delay goes from one month to two. The table works by month, not by calendar day:
+On the “Vade” (terms) sheet of the template total spend is TRY 9,350,000. Receipts are represented as 90% of the previous period's spending; if you have the payment amounts, enter them in the separate column. Spending stays the same and only the collection delay goes from one month to two. The table works by month, not by calendar day:
 
 | Month | Cumulative spend | Gap, received after 1 month | Gap, received after 2 months |
 |---|---:|---:|---:|
@@ -46,7 +46,7 @@ In the template example total spend is TRY 9,350,000. Receipts are represented a
 | 7 | 6,950,000 | 1,865,000 | 3,215,000 |
 | 8 | 7,950,000 | 1,695,000 | 2,865,000 |
 
-The largest cumulative gap falls in **month 6** in both cases. When receipts come after two months, the money to be found rises from TRY 1,915,000 to TRY 3,265,000: **TRY 1,350,000** or 70% more working capital for the same job. Before negotiating payment terms, work out the financing cost of that amount and enter it in the bid as a separate line. On the "Vade" (terms) sheet of the template you can change the delay and the share received and see your own figure.
+The largest cumulative gap falls in **month 6** in both cases. When receipts come after two months, the money to be found rises from TRY 1,915,000 to TRY 3,265,000: **TRY 1,350,000** or 70% more working capital for the same job. Before negotiating payment terms, work out the financing cost of that amount and enter it in the bid as a separate line. On the same sheet you can change the delay and the share received and see your own figure.
 
 ## 5. Planned versus actual
 

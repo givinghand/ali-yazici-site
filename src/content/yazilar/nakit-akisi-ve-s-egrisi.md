@@ -35,7 +35,7 @@ Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projen
 
 ### Bir ay mı, iki ay mı?
 
-Şablondaki örnekte toplam harcama 9.350.000 TL. Vade örneğinde tahsilat, önceki dönemin harcama tutarının %90'ı alınarak temsil ediliyor; elinizde hakediş tutarları varsa ayrı sütuna onları yazın. Harcama hiç değişmeden yalnızca tahsilat gecikmesi bir aydan iki aya çıkıyor. Tablo ay bazında çalışır, gün gün takvim hesabı yapmaz:
+Şablonun “Vade” sayfasındaki örnekte toplam harcama 9.350.000 TL. Bu sayfada tahsilat, önceki dönemin harcama tutarının %90'ı alınarak temsil ediliyor; elinizde hakediş tutarları varsa ayrı sütuna onları yazın. Harcama hiç değişmeden yalnızca tahsilat gecikmesi bir aydan iki aya çıkıyor. Tablo ay bazında çalışır, gün gün takvim hesabı yapmaz:
 
 | Ay | Birikimli harcama | Açık, tahsilat 1 ay sonra | Açık, tahsilat 2 ay sonra |
 |---|---:|---:|---:|
@@ -46,7 +46,7 @@ Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projen
 | 7 | 6.950.000 | 1.865.000 | 3.215.000 |
 | 8 | 7.950.000 | 1.695.000 | 2.865.000 |
 
-En yüksek birikimli nakit açığı iki durumda da **6. ayda**. Tahsilat iki ay sonra yapılırsa bulunması gereken para 1.915.000 TL'den 3.265.000 TL'ye çıkar: aynı iş için **1.350.000 TL**, yani %70 daha fazla işletme sermayesi. Vade görüşmesinden önce bu tutarın finansman giderini hesaplayıp teklife ayrı satır olarak yazın. Şablonun "Vade" sayfasında gecikme ayını ve tahsil edilen oranı değiştirip kendi rakamınızı görebilirsiniz.
+En yüksek birikimli nakit açığı iki durumda da **6. ayda**. Tahsilat iki ay sonra yapılırsa bulunması gereken para 1.915.000 TL'den 3.265.000 TL'ye çıkar: aynı iş için **1.350.000 TL**, yani %70 daha fazla işletme sermayesi. Vade görüşmesinden önce bu tutarın finansman giderini hesaplayıp teklife ayrı satır olarak yazın. Aynı sayfada gecikme ayını ve tahsil edilen oranı değiştirip kendi rakamınızı görebilirsiniz.
 
 ## 5. Planlanan ve gerçekleşen
 

@@ -55,7 +55,7 @@ The figures are example values chosen to show the method; replace them with your
 | Overheads and profit | 25% | 231.98 |
 | **Unit rate (excl. VAT)** | | **1,159.92** |
 
-Now change one assumption: if the crew lays **12 m²** a day instead of 16, unit labour rises to TRY 475 and the unit rate becomes **TRY 1,312.81**. The unit rate rises by about **13%**. In the template these two results sit in cells F19 (16 m²/day) and F22 (12 m²/day), and the difference of **TRY 152.89/m²** in F23.
+Now change one assumption: if the crew lays **12 m²** a day instead of 16, unit labour rises to TRY 475 and the unit rate becomes **TRY 1,312.81**. The unit rate rises by about **13%**. On the “Analiz 1” sheet of the template these two results sit in cells H41 (16 m²/day) and G45 (12 m²/day), and the difference of **TRY 152.89/m²** in H45.
 
 So the first question about a subcontractor's quote should be: "How many m² a day did you assume, and on which job did you measure it?"
 
@@ -69,7 +69,7 @@ The 25% in the table is a single line applied to the **direct cost** of TRY 927.
 
 ### Ready-made template
 
-I built this analysis in Excel with its formulas. Orange cells are inputs; change productivity, rates or the overhead percentage and the unit rate and sensitivity line update by themselves:
+I built this analysis in Excel with three more items, a price list, labour and plant costs and a comparison of supplier offers. Orange cells are inputs; change productivity, prices or the overhead percentage and the unit rate and sensitivity table update:
 
 **[Download the unit rate analysis template (.xlsx)](/sablonlar/birim-fiyat-analizi-sablonu.xlsx)**
 

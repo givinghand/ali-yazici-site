@@ -49,6 +49,7 @@ npm run cv           # ATS uyumlu CV PDF'leri (public/cv/), og.png ve sayfa bazl
 - **Proje dosyaları:** `/projeler/<firma>` ve `/en/projects/<firma>` her deneyimden otomatik üretilir. Bir deneyime `"case": { "challenge": "…", "approach": "…", "result": "…", "lesson": "…" }` eklenirse ayrı bölümler olarak görünür.
 - **Paylaşım görselleri:** Liste `src/data/og.ts`. Yeni yazı ya da sayfa ekledikten sonra `npm run cv` çalıştırıp `public/og/` klasörünü commit edin.
 - **Görsel künyeleri:** Görsellere başlık, açıklama, anahtar kelime ve hak sahibi bilgisi (XMP) `scripts/img-meta.py` ile gömülür (`npm run img-meta`; `npm run cv` sonunda kendiliğinden çalışır). Yazı fotoğrafları `src/data/post-images.json`'daki alt metinden açıklayıcı dosya adıyla (`<alt-metin>.webp`) kaydedilir. Görseller `/sitemap-images.xml` görsel site haritasında listelenir.
+- **Excel şablonları:** `python3 scripts/sablonlar.py [modül …]` `scripts/sablon/` altındaki 11 modülden örnekli ve boş dosyaları üretir, sayfa listesini `src/data/sablon-sayfalar.json`'a yazar (openpyxl ve LibreOffice gerekir). Ekran görüntüleri: `python3 scripts/sablon-gorsel.py`. Kabul testleri: `python3 tests/sablonlar_test.py`.
 - **Excel şablonlarının belge özellikleri:** `scripts/xlsx-meta.py` (yazar, başlık, anahtar kelimeler); `scripts/sablonlar.py` sonunda kendiliğinden çalışır.
 - **Fontlar:** `src/assets/fonts/` altında yerel kopya; Google'a istek gitmez.
 

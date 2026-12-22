@@ -12,8 +12,8 @@ const T = tt(lang);
 const acik = tools.filter((x) => x.status !== 'planned').length;
 // Hazırlanan araçlar yayınlanana kadar aynı işi gören şablon
 const ARA: Record<string, { f: string; b: [number, number]; tr: string; en: string }> = {
-  'nakit-akisi': { f: 'nakit-akisi-s-egrisi-sablonu', b: [1400, 338], tr: 'Araç hazırlanırken aynı hesabı Excel’de yapabilirsiniz: aylık harcama, tahsilat ve nakit açığının en yüksek olduğu ay ve tutar.', en: 'While the tool is being prepared, do the same in Excel: monthly spending, receipts, and the month and amount of the largest cash shortfall.' },
-  'ihale-teklif': { f: 'birim-fiyat-analizi-sablonu', b: [1400, 511], tr: 'Araç hazırlanırken taşeron tekliflerini kendi birim fiyatınızla karşılaştırın.', en: 'While the tool is being prepared, compare subcontract bids with your own unit rate.' },
+  'nakit-akisi': { f: 'nakit-akisi-s-egrisi-sablonu', b: [1400, 868], tr: 'Araç hazırlanırken aynı hesabı Excel’de yapabilirsiniz: aylık harcama, tahsilat ve nakit açığının en yüksek olduğu ay ve tutar.', en: 'While the tool is being prepared, do the same in Excel: monthly spending, receipts, and the month and amount of the largest cash shortfall.' },
+  'ihale-teklif': { f: 'birim-fiyat-analizi-sablonu', b: [1400, 868], tr: 'Araç hazırlanırken taşeron tekliflerini kendi birim fiyatınızla karşılaştırın.', en: 'While the tool is being prepared, compare subcontract bids with your own unit rate.' },
 };
 ---
 <Base lang={lang} title={T('İnşaat hesap araçları: fiyat farkı, yapı maliyeti, ASRS', 'Construction calculators: escalation, building cost, ASRS')} description={T('Otomatik depo, fiyat farkı, kaba yapı, yapı denetimi ve yapı yaklaşık maliyeti için beş araç. Örnek girdileri ve sonuçları karşılaştırın.', 'Five calculators for automated warehouses, price escalation, structural frames, inspection fees and building unit costs. Compare inputs and results.')} darkTop>

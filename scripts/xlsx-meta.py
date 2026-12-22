@@ -14,15 +14,15 @@ OLD_SITES = ['givinghand.github.io/ali-yazici-site']
 
 # sablonlar.ts ile aynı sıra ve adlar
 META = {
-    'hakedis-icmal-sablonu.xlsx': ('Hakediş icmal şablonu / Progress payment summary', 'hakediş, hakediş icmali, kümülatif hakediş, progress payment, interim payment'),
+    'hakedis-icmal-sablonu.xlsx': ('Hakediş dosyası şablonu / Progress payment file', 'hakediş, hakediş icmali, yeşil defter, ataşman, arka kapak, kümülatif hakediş, progress payment, interim payment'),
     'birim-fiyat-analizi-sablonu.xlsx': ('Birim fiyat analizi şablonu / Unit rate analysis', 'birim fiyat analizi, poz, rayiç, unit rate analysis, estimating'),
     'metraj-cetveli-sablonu.xlsx': ('Metraj cetveli şablonu / Quantity take-off sheet', 'metraj, metraj cetveli, minha, quantity take-off, measurement sheet'),
     'gunluk-santiye-raporu-sablonu.xlsx': ('Günlük şantiye raporu şablonu / Daily site report', 'günlük şantiye raporu, şantiye defteri, daily site report, site diary'),
-    'beton-dokum-onay-formu.xlsx': ('Beton döküm kontrol formu / Pre-pour check form', 'beton döküm kontrol listesi, döküm onayı, concrete pour checklist, pre-pour inspection'),
+    'beton-dokum-onay-formu.xlsx': ('Beton döküm dosyası / Concrete pour file', 'beton döküm kontrol listesi, döküm onayı, concrete pour checklist, pre-pour inspection'),
     'uc-haftalik-detay-plan-sablonu.xlsx': ('Üç haftalık detay plan / Three-week look-ahead', 'iş programı, detay plan, look-ahead schedule, short-term planning'),
     'nakit-akisi-s-egrisi-sablonu.xlsx': ('Nakit akışı ve S-eğrisi şablonu / Cash flow and S-curve', 'nakit akışı, S-eğrisi, finansman ihtiyacı, cash flow, S-curve'),
     'kazanilmis-deger-evm-sablonu.xlsx': ('Kazanılmış değer (EVM) şablonu / Earned value analysis', 'kazanılmış değer, EVM, CPI, SPI, EAC, earned value management'),
-    'ek-is-takip-tablosu.xlsx': ('Ek iş takip tablosu / Variation log', 'ek iş, yeni birim fiyat, değişiklik, variation log, change order'),
+    'ek-is-takip-tablosu.xlsx': ('Ek iş ve değişiklik dosyası / Variation file', 'ek iş, yeni birim fiyat, değişiklik, variation log, change order'),
     'rfi-ve-dokuman-kayit-listesi.xlsx': ('RFI ve doküman kayıt listesi / RFI log and document register', 'RFI, doküman kontrolü, revizyon, document register, document control'),
     'eksik-kusur-listesi.xlsx': ('Eksik–kusur listesi / Snag list', 'eksik kusur listesi, geçici kabul, snag list, punch list'),
 }
@@ -57,7 +57,9 @@ APP_XML = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
 
 def fix(path):
     name = os.path.basename(path)
-    title, keywords = META.get(name, (name.rsplit('.', 1)[0].replace('-', ' ').capitalize(), 'inşaat, şablon'))
+    bos = name.endswith('-bos.xlsx')
+    title, keywords = META.get(name.replace('-bos', ''), (name.rsplit('.', 1)[0].replace('-', ' ').capitalize(), 'inşaat, şablon'))
+    if bos: tr, en = title.split(' / '); title = f'{tr}, boş sürüm / {en}, blank'
     with zipfile.ZipFile(path) as z:
         items = [(i, z.read(i.filename)) for i in z.infolist()]
     old = dict((i.filename, b) for i, b in items).get('docProps/core.xml', b'').decode('utf8')

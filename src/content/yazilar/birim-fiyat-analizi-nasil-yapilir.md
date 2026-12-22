@@ -55,7 +55,7 @@ Rakamlar yöntemi göstermek için seçilmiş örnek değerlerdir; kendi rayiçl
 | Genel gider ve kâr | %25 | 231,98 |
 | **Birim fiyat (KDV hariç)** | | **1.159,92** |
 
-Şimdi tek bir varsayımı değiştirelim: günlük üretim 16 m²’den **12 m²**’ye düşerse birim işçilik 475 TL'ye çıkar ve birim fiyat **1.312,81 TL** olur. Birim fiyattaki artış yaklaşık **%13**. Şablonda bu iki sonuç F19 (16 m²/gün) ve F22 (12 m²/gün) hücrelerinde, aradaki **152,89 TL/m²** fark F23 hücresinde durur.
+Şimdi tek bir varsayımı değiştirelim: günlük üretim 16 m²’den **12 m²**’ye düşerse birim işçilik 475 TL'ye çıkar ve birim fiyat **1.312,81 TL** olur. Birim fiyattaki artış yaklaşık **%13**. Şablonun “Analiz 1” sayfasında bu iki sonuç H41 (16 m²/gün) ve G45 (12 m²/gün) hücrelerinde, aradaki **152,89 TL/m²** fark H45 hücresinde durur.
 
 Taşeron teklifini görüşürken ilk soru şu olmalı: "Günlük üretimi kaç m² aldınız ve bunu hangi işte ölçtünüz?"
 
@@ -69,7 +69,7 @@ Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulan�
 
 ### Hazır şablon
 
-Bu analizi formülleriyle birlikte Excel'de hazırladım. Turuncu hücreler girdi; verimi, rayiçleri ve genel gider oranını değiştirdiğinizde birim fiyat ve duyarlılık satırı kendiliğinden güncellenir:
+Bu analizi üç örnek pozla daha Excel'de hazırladım; rayiç listesi, işçilik ve makine maliyeti ile teklif karşılaştırması da dosyada. Turuncu hücreler girdidir; verimi, rayici ya da genel gider oranını değiştirince birim fiyat ve duyarlılık tablosu güncellenir:
 
 **[Birim fiyat analizi şablonunu indir (.xlsx)](/sablonlar/birim-fiyat-analizi-sablonu.xlsx)**
 

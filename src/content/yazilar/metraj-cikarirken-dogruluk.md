@@ -37,7 +37,7 @@ Aynı duvarı iki kişi ölçsün. Duvar 6,00 m boyunda ve 2,80 m yüksekliğind
 
 Fark 0,06 m², yani %0,4. Kabul sınırı %1 ise satır geçer; geçmeseydi paftaya dönülür, ortalama alınmazdı.
 
-**[Metraj cetveli şablonunu indir (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: bu duvar örnek satır olarak yüklüdür; minha satırı eksi işaretle girilir, ikinci ölçüm sütunu farkı kabul sınırıyla karşılaştırır. Her boşluk düşülmez; hangi büyüklükten sonra düşüleceğini sözleşmedeki ölçü kuralı söyler. Aynı perdenin iki kuralla ölçümü [kalıp metrajı örneğinde](/yazilar/kalip-metraji-iki-olcum-kurali).
+**[Metraj cetveli şablonunu indir (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: bu duvar “Metraj” sayfasının ilk iki satırındadır; minha satırı eksi işaretle girilir, ikinci ölçüm sütunu farkı kabul sınırıyla karşılaştırır. Her boşluk düşülmez; hangi büyüklükten sonra düşüleceğini sözleşmedeki ölçü kuralı söyler. Aynı perdenin iki kuralla ölçümü [kalıp metrajı örneğinde](/yazilar/kalip-metraji-iki-olcum-kurali).
 
 ## 4. Çapraz kontrol
 

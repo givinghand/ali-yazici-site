@@ -20,7 +20,7 @@ const UEN: Record<string, string> = { 'sefer/makine': 'trips/machine', 'gün/mak
 const U = (u: string) => (en ? UEN[u] ?? u : u);
 
 // İlk fiyat için yeterli girdiler; kalanlar "Ayrıntılı girdiler" altında
-const TEMEL = [...ZORUNLU, 'sicaklik'];
+const TEMEL = ['depoTipi', 'palet', 'H', 'koridor', 'derinlik', 'kat', 'L', 'W', 'tonaj', 'ayak', 'sicaklik'];
 const nav: [string, string, string][] = [
   ['proje', '01', T('Proje', 'Project')],
   ['lok', '02', T('Lokasyon', 'Location')],
@@ -1202,7 +1202,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         const dr = YR.aile === 'shuttle' ? Tr('shuttle kanalı', 'shuttle lanes') : YR.d === 2 ? Tr('çift derin', 'double-deep') : Tr('tek derin', 'single-deep');
         const hk = YR.hareketKap ? ` · ${Tr('makine kapasitesi', 'machine capacity')} ${fmt(YR.hareketKap)} ${Tr('hareket/saat', 'moves/h')}` : '';
         const kp = isN(YR.kapasite) ? ` · ${Tr('bu girdilerle sığan', 'fits with these inputs')} ${fmt(YR.kapasite)} ${Tr('konum', 'positions')}${isN(YR.Wgerek) ? ` · ${Tr('gereken en', 'required width')} ${fmt(YR.Wgerek, 1)} m` : ''}` : '';
-        yo.textContent = `${Tr('Kontrol', 'Check')}: ${fmt(YR.A)} ${Tr('koridor', YR.A === 1 ? 'aisle' : 'aisles')} × ${dr} × ${fmt(YR.kat)} ${Tr('kat', 'levels')} × ${fmt(YR.gozN)} ${Tr('göz', 'bays')}${kp}${hk}`;
+        yo.textContent = `${Tr('Kontrol', 'Check')}: ${fmt(YR.A)} ${Tr('koridor', YR.A === 1 ? 'aisle' : 'aisles')} × ${dr} × ${fmt(YR.kat)} ${Tr('kat', 'levels')}${isN(TP.kat) ? Tr(' (saçaktan)', ' (from eaves)') : ''} × ${fmt(YR.gozN)} ${Tr('göz', 'bays')}${kp}${hk}`;
         yo.classList.toggle('bad', !!YR.sigmadi);
       }
       // 3B depo şeması: girilen boy, en, yükseklik, koridor ve kat ile ölçekli izometrik çizim

@@ -40,6 +40,8 @@ Selektif rafın iki palet derinliğinde olanıdır. Arkadaki palete ulaşmak iç
 - **Eksisi:** Erişim %50'ye düşer.
 - **Kime uygun:** Her üründen en az iki palet olan depolar.
 
+<div data-gorsel="raf"></div>
+
 ## 3. Drive-in raf
 
 Forkliftin rafın **içine girdiği** sistemdir. Paletler raylar üzerinde arka arkaya dizilir. Drive-in'de tek taraftan girilir (LIFO), drive-through'da iki taraftan da girilebilir (FIFO).

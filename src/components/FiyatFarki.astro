@@ -4,6 +4,7 @@
 // Daha eski ilanlarda motorin (AY) terimi yoktur: b3 yakıt, b4 ağaç, b5 diğer malzemeler.
 // Endeks kaynakları: İşçilik → TÜFE genel; Ç → Yİ-ÜFE 23.x; D → 24.x; Y → 19.x; K → 16.x; G → sözleşmedeki sayı (varsayılan Yİ-ÜFE genel); M → 28.x
 import Base from '../layouts/Base.astro';
+import '../styles/hesap.css';
 import Crumbs from './Crumbs.astro';
 import PageStage from './PageStage.astro';
 import { tt, href, type Lang } from '../i18n';
@@ -32,7 +33,7 @@ import ToolInfo from './ToolInfo.astro';
   </header>
   </PageStage>
 
-  <section class="wrap calc" style="padding-bottom:clamp(64px,8vw,120px)">
+  <section class="wrap calc hs" data-arac="fiyat-farki" style="padding-bottom:clamp(64px,8vw,120px)">
     <form id="ff" class="inputs" autocomplete="off">
       <fieldset>
         <legend>{T('Yöntem', 'Method')}</legend>
@@ -61,6 +62,7 @@ import ToolInfo from './ToolInfo.astro';
       <fieldset id="wset">
         <legend>{T('Katsayılar ve endeksler', 'Coefficients and indices')}</legend>
         <p class="note">{T('Katsayılar ve her kalemin endeks kodu ihale dokümanında yazar; toplam 1,00 olmalıdır. Seçtiğiniz aylara ait endeksler yüklenir. Kodları ihale dokümanıyla karşılaştırın.', 'The coefficients and each item’s index code are given in the tender documents; they must total 1.00. The indices for the selected months are loaded. Check each index code against the tender documents before using the result.')}</p>
+        <p class="w-dur" id="w-dur" role="status"></p>
         <div class="wt" role="table" aria-label={T('Katsayı ve endeks tablosu', 'Coefficient and index table')}>
           <div class="wh" role="row"><span role="columnheader">{T('Kalem', 'Item')}</span><span role="columnheader">{T('Katsayı', 'Coef.')}</span><span role="columnheader">{T('Temel (o)', 'Base (o)')}</span><span role="columnheader">{T('Güncel (n)', 'Current (n)')}</span></div>
           {rows.map((r) => (
@@ -84,13 +86,13 @@ import ToolInfo from './ToolInfo.astro';
       <button class="btn" type="button" id="reset">{T('Varsayılanlara dön', 'Reset to defaults')}</button>
     </form>
 
-    <div class="out" aria-live="polite">
+    <div class="out">
       <div class="total bp">
         <span id="o-lbl">{T('Fiyat farkı (F)', 'Price escalation (F)')}</span>
-        <strong id="o-f">—</strong>
+        <strong id="o-f" aria-live="polite">—</strong>
         <div class="sub2"><div><small>Pn</small><b id="o-pn">—</b></div><div><small>{T('Değişim', 'Change')}</small><b id="o-pct">—</b></div><div><small id="o-abl">An × B</small><b id="o-ab">—</b></div></div>
       </div>
-      <p id="o-msg" class="msg"></p>
+      <p id="o-msg" class="msg" aria-live="polite"></p>
       <h3>{T('Pn bileşenleri', 'Pn components')} <small class="muted">{T('katsayı × endeks oranı', 'coefficient × index ratio')}</small></h3>
       <div id="bars" class="bars"></div>
       <h3>{T('Endeks değişimi', 'Index change')} <small class="muted">{T('temel aydan uygulama ayına', 'from base to application month')}</small></h3>
@@ -137,7 +139,7 @@ import ToolInfo from './ToolInfo.astro';
 </Base>
 
 <style>
-  .calc { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: start }
+  .calc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr); gap: clamp(24px, 3vw, 48px); align-items: start }
   @media (max-width: 1000px) { .calc { grid-template-columns: 1fr } }
   .out { position: sticky; top: 92px }
   @media (max-width: 1000px) { .out { position: static } }
@@ -145,13 +147,9 @@ import ToolInfo from './ToolInfo.astro';
   legend { font: 800 18px/1 var(--display); padding: 0 12px 0 0 }
   label, .lbl { display: grid; grid-template-columns: minmax(0, 1fr) min(210px, 48%); gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 15px }
   @media (max-width: 460px) { label { grid-template-columns: 1fr } }
-  .in { display: flex; align-items: center; min-width: 0; border: 1px solid var(--rule); background: var(--paper-2); border-radius: 4px; transition: border-color .2s }
-  .in:focus-within { border-color: var(--acc) }
   .in input, .in select { flex: 1 1 auto; width: 0; min-height: 44px; border: 0; background: none; color: var(--num); font: 500 15.5px var(--mono); padding: 0 10px; text-align: right; outline: none }
   .in select { text-align: left; color: inherit; cursor: pointer }
   .in select option { background: var(--paper); color: var(--ink) }
-  .in em { flex: none; font: 500 12.5px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px }
-  .in.bad { border-color: var(--bad) }
   .seg { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 6px }
   .seg button { min-height: 44px; padding: 0 14px; border: 1px solid var(--rule); background: none; color: inherit; border-radius: 999px; font: 500 14.5px var(--body); cursor: pointer }
   .seg button[aria-pressed=true] { background: var(--ink); color: var(--paper); border-color: var(--ink) }
@@ -166,13 +164,16 @@ import ToolInfo from './ToolInfo.astro';
   .wr .in input { font-size: 14.5px; padding: 0 8px }
   .wr[data-auto] .io, .wr[data-auto] .inn { color: var(--acc-ink) }
   .wh, .wr { grid-template-columns: minmax(0, 1fr) 76px 96px 96px }
-  .wl select { display: block; width: 100%; margin-top: 6px; min-height: 36px; border: 1px solid var(--rule); background: var(--paper-2); color: inherit; border-radius: 4px; font: 500 12.5px var(--mono); padding: 0 6px; cursor: pointer }
+  .wl select { display: block; width: 100%; margin-top: 6px; min-height: 40px; border: 1px solid var(--alan-s); background: var(--alan); color: inherit; border-radius: 6px; font: 500 13px var(--mono); padding: 0 6px; cursor: pointer }
   .ix { display: block; text-align: right; font: 500 14px var(--mono); color: var(--acc-ink); padding: 0 4px; overflow-wrap: anywhere }
   .ix.bad { color: var(--bad) }
   .wr[hidden], label[hidden] { display: none }
   label.chk { grid-template-columns: 22px minmax(0, 1fr); cursor: pointer } .chk input { width: 20px; height: 20px; accent-color: var(--acc) }
   .ayc input { width: 100%; min-width: 0 }
   .fixed { font: 500 15.5px var(--mono); color: var(--num); text-align: right; padding: 0 10px }
+  .w-dur { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 10px; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--rule); background: var(--paper-2); font-size: 15px; font-weight: 600; line-height: 1.45; font-variant-numeric: tabular-nums }
+  .w-dur.bad { border: 2px solid var(--bad); color: var(--bad); background: var(--paper) }
+  .w-dur:not(.bad)::before { content: '✓'; color: var(--acc-ink); font-weight: 800 }
   .wsum { display: flex; justify-content: space-between; padding: 12px 0; font-weight: 600 }
   .wsum b { font: 600 16px var(--mono); color: var(--num) }
   .wsum b.bad { color: var(--bad) }
@@ -185,15 +186,6 @@ import ToolInfo from './ToolInfo.astro';
     .wr .in:nth-child(2)::before { content: attr(data-l) } .wr .ix::before { content: attr(data-l) }
   }
   #wset[hidden] { display: none }
-  .total { padding: 28px; border-radius: 2px }
-  .total > span { color: #a9bed3; font-size: 15px }
-  .total strong { display: block; font: 800 clamp(36px, 5vw, 64px)/1.05 var(--display); font-stretch: 115%; margin: 8px 0 22px; letter-spacing: -.02em; word-break: break-word; color: var(--num-bp) }
-  .total strong.neg { color: #ff8a8a }
-  .sub2 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 16px }
-  .sub2 small { display: block; color: #a9bed3; font-size: 13px }
-  .sub2 b { font: 600 16px var(--mono); word-break: break-word }
-  @media (max-width: 520px) { .sub2 { grid-template-columns: 1fr } }
-  .err { grid-column: 1 / -1; color: var(--bad); font-size: 13.5px }
   .lnk { border: 0; background: none; padding: 0; min-height: 32px; color: var(--acc-ink); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer }
   .in input.txt { text-align: left; color: inherit; font: 500 14.5px var(--body) }
   .xls { margin-top: 20px; display: grid; gap: 12px } .xls label { border: 0; padding: 0 } .xb { display: flex; flex-wrap: wrap; gap: 10px }
@@ -202,19 +194,7 @@ import ToolInfo from './ToolInfo.astro';
   .msg.warn { color: var(--num); font-size: 14px }
   .out h3 { font-size: 20px; margin: 30px 0 12px }
   .out h3 small { font: 400 14px var(--body); margin-left: 6px }
-  .qty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--rule) }
-  .qty div { container-type: inline-size; padding: 16px; border-right: 1px solid var(--rule) }
-  .qty div:last-child { border-right: 0 }
-  .qty b { display: block; font: 800 clamp(16px, 17cqi, 30px)/1.1 var(--display); font-stretch: 112%; color: var(--num) }
-  .qty span { color: var(--ink-2); font-size: 14px }
   .src { font-size: 13px; margin-top: 12px }
-  :global(.bars) { display: grid; gap: 10px }
-  :global(.bars .r) { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 2fr) 120px; gap: 14px; align-items: center; font-size: 15px }
-  :global(.bars .t) { height: 14px; background: var(--paper-2); position: relative; overflow: hidden }
-  :global(.bars .t i) { position: absolute; inset: 0 auto 0 0; background: var(--acc); transition: width .6s var(--ease) }
-  :global(.bars .r > span:first-child) { min-width: 0; overflow-wrap: anywhere }
-  :global(.bars .v) { font: 500 14px var(--mono); text-align: right; white-space: nowrap; color: var(--num) }
-  @media (max-width: 560px) { :global(.bars .r) { grid-template-columns: 1fr auto } :global(.bars .t) { grid-column: 1 / -1; grid-row: 2 } }
   .how { margin-top: 28px; border-top: 1px solid var(--rule); padding-top: 14px }
   .how summary { cursor: pointer; font-weight: 600 }
   .how ul { margin: 12px 0 0; padding-left: 18px; display: grid; gap: 8px; font-size: 14.5px; color: var(--ink-2) }
@@ -225,6 +205,7 @@ import ToolInfo from './ToolInfo.astro';
   import { sayiOku } from '../lib/sayi.js';
   import { agirlikliPn, fiyatFarki, anEsas, dusukPn } from '../lib/fiyat-farki.js';
   import { olay } from '../scripts/olay';
+  import { tutar } from '../scripts/tutar';
   const KEY = 'fiyat-farki:v3', ESKI = 'fiyat-farki:v2';
   const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   const EN = document.documentElement.lang === 'en';
@@ -267,6 +248,7 @@ import ToolInfo from './ToolInfo.astro';
     $('an').setAttribute('aria-invalid', String(!anOk));
     hata($('e-an'), anOk ? '' : !anTxt.trim() ? Tr('Hakediş tutarını girin.', 'Enter the payment amount.') : an <= 0 ? Tr('Sıfırdan büyük bir tutar girin.', 'Enter an amount above zero.') : Tr('Tutar okunamadı. Örnek yazım: 1.000.000,50', 'The amount could not be read. Example: 1,000,000.50'));
     let pn = NaN, parts: [string, number][] = [], msg = '', bad = !anOk;
+    let katsayiHatasi = false;
     type Satirlar = { id: string; ad: string; kod: string; w: number; io: number; inn: number }[];
     let satirlar: Satirlar = [];
     const alan = (id: string, m: string) => { const e = $(id), kutu = e.closest('.in')!; kutu.classList.toggle('bad', !!m); e.setAttribute('aria-invalid', String(!!m)); const er = document.getElementById(`e-${id}`); if (er) hata(er, m); if (m) bad = true; };
@@ -314,6 +296,13 @@ import ToolInfo from './ToolInfo.astro';
         hata(r.querySelector<HTMLElement>('.err')!, h === 'negatif' ? Tr('Katsayı eksi olamaz. Kalem yoksa 0 yazın.', 'A coefficient cannot be negative. Enter 0 if the item does not apply.') : h ? Tr('Katsayı okunamadı. Örnek: 0,25', 'The coefficient could not be read. Example: 0.25') : '');
       }
       const sEl = $('wsum'); sEl.textContent = fx(R.toplam, 2); sEl.classList.toggle('bad', !R.toplamOk);
+      // Toplam ve gereken fark katsayıların yanında durur; ekran okuyucuya tek ileti bu satırdan gider
+      const dur = $('w-dur'), sapma = Math.abs(R.toplam - 1), basamak = Math.abs(Math.round(sapma * 100) / 100 - sapma) > 1e-9 ? 4 : 2;
+      const isaretli = Object.keys(R.hata).length > 0;
+      const durum = isaretli ? Tr('İşaretli katsayıları düzeltin.', 'Correct the marked coefficients.') : R.toplamOk ? Tr('Toplam 1,00. Katsayılar geçerli.', 'Total 1.00. The coefficients are valid.') : Tr(`Toplam ${fx(R.toplam, basamak)}. Katsayıları toplam ${fx(sapma, basamak)} ${R.toplam > 1 ? 'azaltın' : 'artırın'}.`, `Total ${fx(R.toplam, basamak)}. ${R.toplam > 1 ? 'Reduce' : 'Increase'} the coefficients by ${fx(sapma, basamak)} in total.`);
+      if (dur.textContent !== durum) dur.textContent = durum;
+      dur.classList.toggle('bad', isaretli || !R.toplamOk);
+      katsayiHatasi = isaretli || !R.toplamOk;
       const ayEksik = satirlar.some((x) => x.kod === 'AY' && R.eksik.includes(x.id));
       if (ayEksik) msg = Tr('b3 için motorin fiyatlarını (AYo ve AYn) TL/litre olarak yazın; terim sözleşmenizde yoksa katsayıyı 0 yapın.', 'Enter the diesel prices (AYo and AYn) in TRY/litre for b3, or set the coefficient to 0 if the term is not in your contract.');
       else if (R.eksik.length) msg = Tr(`Seçilen aylar için yayımlanmış endeks yok: ${R.eksik.join(', ')}. Daha yeni bir ay ya da üst endeks kodunu seçin.`, `No published index for the selected months: ${R.eksik.join(', ')}. Choose a later month or the parent index code.`);
@@ -329,15 +318,16 @@ import ToolInfo from './ToolInfo.astro';
     if (okAll) sonGirdi = new Date();
     // Geçersiz girdide Pn, yüzde, tutar, çubuklar ve dosya birlikte durur
     const fEl = $('o-f');
-    fEl.textContent = okAll ? tl(f) : '—';
+    tutar(fEl, okAll ? tl(f).replace(/-/, '−') : '—');
     fEl.classList.toggle('neg', okAll && f < 0);
     $('o-lbl').textContent = okAll && f < 0 ? Tr('Negatif fiyat farkı (hakedişten kesilir)', 'Negative escalation (deducted from the payment)') : Tr('Fiyat farkı (F)', 'Price escalation (F)');
-    $('o-pn').textContent = okAll ? fx(pn, 9) : '—';
-    $('o-pct').textContent = okAll ? pc((pn - 1) * 100, 2) : '—';
-    $('o-ab').textContent = okAll ? tl(anEsas(an, pn, av) * bk) : '—';
+    tutar($('o-pn'), okAll ? fx(pn, 9) : '—');
+    tutar($('o-pct'), okAll ? pc((pn - 1) * 100, 2) : '—');
+    tutar($('o-ab'), okAll ? tl(anEsas(an, pn, av) * bk) : '—');
     $('o-abl').textContent = okAll && av > 0 && pn >= 1 ? Tr('(An − avans) × B', '(An − advance) × B') : 'An × B';
     ['xlsx', 'xlsxf'].forEach((b) => ($<HTMLButtonElement>(b).disabled = !okAll));
     const m = $('o-msg');
+    m.setAttribute('aria-live', katsayiHatasi ? 'off' : 'polite');
     m.textContent = msg || (okAll ? (f >= 0 ? Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında yükleniciye ödenecek tutar.`, `Amount payable to the contractor for ${ayAd(mo)} → ${ayAd(mn)}.`) : Tr(`${ayAd(mo)} → ${ayAd(mn)} arasında hakedişten kesilecek tutar.`, `Amount deducted from the payment for ${ayAd(mo)} → ${ayAd(mn)}.`)) : Tr('Hesaplanamadı. İşaretli alanı düzeltin.', 'Not calculated. Correct the marked field.'));
     if (okAll && !msg) {
       if (gec) m.textContent += ' ' + (ay2 === mf ? Tr(`Fiilî ayın (${ayAd(mf)}) Pn’i daha düşük olduğu için o ay uygulandı.`, `The actual month (${ayAd(mf)}) has the lower Pn, so it applies.`) : Tr(`Programdaki ayın (${ayAd(mn)}) Pn’i daha düşük olduğu için o ay uygulandı.`, `The scheduled month (${ayAd(mn)}) has the lower Pn, so it applies.`));

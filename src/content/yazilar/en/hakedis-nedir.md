@@ -49,6 +49,14 @@ Now read the first two periods of the same item cell by cell. Blue is the total 
 
 If a 50 m² error from February is found in March, the cumulative quantity is corrected and the difference is reflected in this month's amount.
 
+March in three lines:
+
+| March payment | Quantity | Amount |
+|---|---:|---:|
+| Previous period | 2,000 m² | 2,000,000 TL |
+| This month | 1,100 m² | 1,100,000 TL |
+| **Total** | **3,100 m²** | **3,100,000 TL** |
+
 This is the **gross** amount. Deductions are made to reach the **net** amount paid.
 
 ## Deductions: gross to net
@@ -70,6 +78,8 @@ I prepared a payment file in which the cover, bill summary, measurement book, ta
 **[Download the progress payment summary template (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
 
 In the example, previous payments are taken off the work done, materials on site and price adjustment to give TRY 4,091,334.84 for payment no. 3. With VAT added and deductions of TRY 1,275,255.72 taken off, the net payable is TRY 3,634,346.09. To check the price adjustment separately, calculate the same period in the [price escalation tool](/en/tools/price-escalation).
+
+<table class="net"><thead><tr><th>Line on the cover</th><th>Amount</th></tr></thead><tbody><tr><td>Amount of this payment</td><td>TRY 4,091,334.84</td></tr><tr><td>VAT</td><td>+TRY 818,266.97</td></tr><tr><td>Deductions</td><td>−TRY 1,275,255.72</td></tr><tr class="son"><td>Net payable</td><td>TRY 3,634,346.09</td></tr></tbody></table>
 
 ## What is in a payment file?
 

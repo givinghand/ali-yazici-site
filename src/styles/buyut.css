@@ -1,0 +1,65 @@
+/* ==========================================================================
+   Büyütme penceresi (scripts/buyut.ts) ile onu açan şema, tablo ve önizlemeler
+   ========================================================================== */
+html.byt-acik { overflow: hidden }
+.byt { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--paper); color: var(--ink); overflow: hidden }
+.byt[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto }
+.byt::backdrop { background: rgba(10, 16, 22, .7) }
+.byt-ust { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; padding: calc(8px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) 8px calc(14px + env(safe-area-inset-left)); border-bottom: 1px solid var(--rule) }
+.byt-ad { flex: 1 1 240px; min-width: 0; font: 600 15px/1.35 var(--body); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
+.byt-dgm { display: flex; align-items: center; gap: 6px }
+.byt-dgm button { min-width: 44px; min-height: 44px; padding: 0 12px; border: 1px solid color-mix(in srgb, var(--ink) 45%, transparent); border-radius: 10px; background: var(--paper); color: var(--ink); font: 600 14px/1 var(--body); cursor: pointer }
+.byt-dgm [data-k='+'], .byt-dgm [data-k='-'] { font-size: 20px }
+.byt-dgm .byt-kapat { background: var(--ink); color: var(--paper); border-color: var(--ink) }
+.byt-dgm output { min-width: 3.4em; text-align: center; font: 500 13px/1 var(--mono); font-variant-numeric: tabular-nums }
+.byt :is(button, .byt-alan):focus-visible { outline: 3px solid var(--acc); outline-offset: 2px }
+.byt .byt-alan:focus-visible { outline-offset: -3px }
+.byt-alan { overflow: auto; overscroll-behavior: contain; display: grid; padding: 12px; touch-action: pan-x pan-y; background: var(--paper-2) }
+.byt:not(.byt-tb) .byt-alan { cursor: grab } .byt .byt-alan.tut { cursor: grabbing }
+.byt-ic { position: relative; margin: auto }
+.byt-ic > img { position: absolute; left: 50%; top: 50%; max-width: none; background: #fff; user-select: none }
+.byt-not { margin: 0; padding: 10px 16px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--rule); font-size: 15px; line-height: 1.5 }
+.byt-tb .byt-alan { padding: 0; display: block; background: var(--paper) }
+.byt-tb .byt-ic { margin: 0 }
+.byt-tb table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 46em; font-size: 1em; line-height: 1.45; font-variant-numeric: tabular-nums }
+.byt-tb :is(th, td) { padding: .6em .8em; text-align: start; vertical-align: top; border-bottom: 1px solid var(--rule); background: var(--paper) }
+.byt-tb thead th { position: sticky; top: 0; z-index: 2; background: var(--paper-2) }
+.byt-tb :is(thead, tbody) tr:not(.grp) > :first-child { position: sticky; left: 0; z-index: 1; box-shadow: 1px 0 0 var(--rule); min-width: 8em; max-width: 14em }
+.byt-tb thead tr > :first-child { z-index: 3 }
+.byt-tb tr.grp { display: none }
+@media (max-width: 560px) { .byt-dgm { width: 100%; justify-content: space-between; gap: 4px } .byt-dgm button { padding: 0 9px } .byt-ad { flex-basis: 100% } .byt-dgm output { min-width: 2.8em } }
+@media print { .byt { display: none !important } }
+
+/* Şemalar */
+.sema { margin: 2em 0 }
+.sema-a { position: relative; display: block; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; background: #fff; cursor: zoom-in }
+.sema-a img { display: block; width: 100%; height: auto; border-radius: 0 }
+.sema-a:focus-visible, a[data-buyut]:focus-visible { outline: 3px solid var(--acc); outline-offset: 3px }
+.byt-et { position: absolute; right: 8px; bottom: 8px; display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 12px; border-radius: 999px; background: #10232e; color: #fff; font: 600 13px/1 var(--body) }
+.byt-et::before { content: ''; width: 11px; height: 11px; background: linear-gradient(currentColor, currentColor) center / 100% 1.6px no-repeat, linear-gradient(currentColor, currentColor) center / 1.6px 100% no-repeat }
+.sema figcaption { margin-top: 10px; padding-left: 12px; border-left: 3px solid var(--acc); font-size: 16px; line-height: 1.5; color: var(--ink) }
+
+/* Geniş tablolar: iş adı sabit kalır, kalan sütunlar onun arkasından geçer */
+.tbx { overflow-x: auto; overscroll-behavior-x: contain; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2) }
+.prose .tbx table { display: table; width: 100%; border: 0; border-radius: 0; border-collapse: separate; border-spacing: 0; background: none; overflow: visible }
+.prose .tbx tr:last-child > * { border-bottom: 0 }
+.tbx.wide:focus-visible, .dt-tw:focus-visible, .ym-scroll:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px }
+:is(.tbx, .dt-tw).wide tr:not(.grp) > :first-child { position: sticky; left: 0; z-index: 1; min-width: 6.5em; max-width: 9.5em; background: var(--paper-2); background-clip: padding-box; box-shadow: 1px 0 0 color-mix(in srgb, var(--ink) 30%, transparent), 10px 0 12px -10px rgba(0, 0, 0, .35); overflow-wrap: break-word; hyphens: auto }
+:is(.tbx, .dt-tw).wide thead tr > :first-child { z-index: 2; background: color-mix(in srgb, var(--ink) 6%, var(--paper-2)) }
+:is(.tbx, .dt-tw).wide tbody tr:hover > :first-child { background: color-mix(in srgb, var(--acc) 10%, var(--paper-2)) }
+.tbx tr.grp { display: none }
+.tb-ust { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 1.1em }
+.prose > .tb-ust + .tbx { margin-top: 6px }
+.tb-ust span { font: 500 13px/1.3 var(--mono); color: var(--ink-2) }
+.tb-ust button { min-height: 36px; padding: 0 12px; border: 1px solid color-mix(in srgb, var(--ink) 40%, transparent); border-radius: 999px; background: var(--paper); color: var(--ink); font: 600 13px/1 var(--body); cursor: pointer; white-space: nowrap }
+.tb-ust button:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px }
+@media (hover: hover) { .tb-ust button:hover { border-color: var(--acc-ink); color: var(--acc-ink) } }
+@media print { .tb-ust { display: none } .tbx { overflow: visible } .byt-et { display: none } }
+
+/* Grup sütunlu tablolar dar ekranda grup başlığıyla okunur; baskıda ve geniş ekranda eski düzeni korur */
+@media screen and (max-width: 640px) {
+  .tbx tr.grp { display: table-row }
+  .tbx tr.grp th { text-align: left; font-weight: 700; padding-top: 14px; background: color-mix(in srgb, var(--ink) 5%, var(--paper-2)) }
+  .tbx .gruplu thead tr > :first-child, .tbx .gruplu tbody tr:not(.grp) > :first-child { display: none }
+  .tbx .gruplu tr:not(.grp) > :is(:nth-child(2), :last-child) { white-space: nowrap }
+}

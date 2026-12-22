@@ -30,6 +30,8 @@ The frame is about **32%** of the official figure. The share is not constant: it
 
 ## What is in, what is out?
 
+<div data-gorsel="kapsam"></div>
+
 | Item | Frame estimate | Official building cost |
 |---|---|---|
 | Concrete, rebar, formwork | Included | Included |

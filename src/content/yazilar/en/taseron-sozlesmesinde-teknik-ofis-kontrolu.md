@@ -13,6 +13,20 @@ Take an item priced per m³ in the main contract and per m² in the subcontracto
 
 The eight checks below bring out differences in measurement and scope that could cause a dispute.
 
+| Check | Example clause | Risk | Record to ask for |
+|---|---|---|---|
+| 1. Scope | Distribution within the floor is by the subcontractor | Work is paid twice or left to nobody | Scope and responsibility matrix |
+| 2. Unit rates | The rate includes scaffolding and cleaning | “That was not in my price” | Rate schedule with item descriptions |
+| 3. Measurement | Openings are deducted by the main contract rule | More is paid out than is received | Measurement rule annex |
+| 4a. Deductions | Meals and power are deducted monthly from meters and timesheets | Undocumented deductions are disputed | Meter readings and timesheets |
+| 4b. Retention | Retention is released after final acceptance | The release date stays open | Retention account and release condition |
+| 5. Payment terms | Payment falls on a set day after approval | Cash gap | Approval and payment dates |
+| 6. Price changes | Index, base month and formula are stated | A price claim in mid-period | Index table |
+| 7. Programme | Interim dates are tied to the main programme | Nobody owns the delay | Daily report and timesheets |
+| 8. Quality | No covering up before the check form is signed | The cost of removal is disputed | Signed check form |
+
+A deduction is a cost of that month and does not come back. Retention is the subcontractor’s money and is released when the condition is met. Show them on separate lines in the payment.
+
 ## 1. Scope and boundaries
 
 What the subcontractor will **not** do should be written as clearly as what it will do. Who provides scaffolding, who handles material transport and distribution to floors, who handles waste and cleaning? List the points where two subcontractors meet (for example, between the frame and finishes) as separate rows in the scope and responsibility matrix.

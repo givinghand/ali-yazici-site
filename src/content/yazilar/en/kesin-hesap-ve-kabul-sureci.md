@@ -31,7 +31,7 @@ Two sample records, one closed and one awaiting sign-off:
 | Description | Cracked wall tile | Sill sealant missing |
 | Owner | Tiling subcontractor | Joinery subcontractor |
 | Target date | 2 Oct 2026 | 5 Oct 2026 |
-| Photo | F-1182 (before), F-1207 (after) | F-1183 (before), F-1215 (after) |
+| Closing evidence | F-1182 (before), F-1207 (after) | F-1183 (before), F-1215 (after) |
 | Verified by | Supervising engineer | – |
 | Closed on | 1 Oct 2026 | – |
 | Status | **Signed off** | **Fixed, awaiting sign-off** |
@@ -55,7 +55,7 @@ A typical final account file contains:
 
 Give the number of the relevant approval letter for each item in the file.
 
-## 5. Final acceptance and bonds
+## 5. Final acceptance
 
 In Turkish public works, a **guarantee (maintenance) period** starts after provisional acceptance; final acceptance follows at the end of this period. The rest of the bond is not paid back by itself; check the acceptance record, the social security and tax documents and the other release conditions in the contract together. Remedying defects that appear during this period is the contractor's responsibility. Keeping maintenance and defect records throughout the guarantee period speeds up final acceptance.
 

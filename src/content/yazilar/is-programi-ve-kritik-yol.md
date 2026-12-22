@@ -42,6 +42,8 @@ Bir katın kaba işini altı faaliyete bölelim. Süreler iş günüdür; faaliy
 | E Döşeme donatısı ve kılıf montajı | C, D | 4 | 10 | 14 | 10 | 14 | **0** |
 | F Döşeme betonu | E | 1 | 14 | 15 | 14 | 15 | **0** |
 
+<div data-gorsel="ag"></div>
+
 **İleri hesap:** ES, öncüllerin EF değerlerinin en büyüğüdür; EF = ES + süre. E faaliyeti C'yi (10) ve D'yi (6) bekler, bu yüzden 10. günde başlar. **Geri hesap:** LF, ardılların LS değerlerinin en küçüğüdür; LS = LF − süre. **Toplam bolluk** = en geç başlama (LS) − en erken başlama (ES); bitiş tarihini değiştirmeden kullanılabilecek süredir. **Serbest bolluk** ise ardıl işin en erken başlamasını etkilemeyen gecikmedir: D için 10 − 6 = 4 gün. İki saatlik bir duruşun bolluğa göre üç farklı sonucunu [vinç beklemesi örneğinde](/yazilar/vinc-beklemesi-ve-ekip) görebilirsiniz.
 
 Kritik yol **A–B–C–E–F** ve kat süresi 15 gün. Tesisat kılıfları dört güne kadar gecikirse kat gecikmez; beşinci gün gecikirse kritik yol D'den geçer. Kalıpta iki günlük gecikme ise bitişi 17. güne taşır.
@@ -51,6 +53,13 @@ A–B–C–E–F dizisindeki işleri **[üç haftalık plana](/sablonlar/uc-haf
 ## 5. Kaynak dengeleme
 
 Bağımlılıklara göre doğru görünen bir program, aynı hafta üç kalıp ekibi gerektiriyorsa uygulanamaz. Ekip ve vinç gibi kısıtlı kaynakları programa yüklemek, gerçekçi süreyi ortaya çıkarır. Kule vinç kullanımı, yüksek yapılarda çoğu zaman asıl kısıttır.
+
+Aynı altı faaliyetle iki örnek. İlkinde tesisat ekibi 5. güne kadar başka katta, ikincisinde kalıp ekibi iki gün geç geliyor:
+
+| Dengeleme | Önce | Sonra | Kat bitişi |
+|---|---|---|---|
+| D işi 2 gün kayar | 3.–6. gün | 5.–8. gün | 15. günde kalır, bolluk 4 günden 2’ye iner |
+| C işi 2 gün kayar | 5.–10. gün | 7.–12. gün | 15. günden **17. güne** kayar |
 
 ## 6. Temel plan ve güncelleme
 

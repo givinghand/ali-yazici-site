@@ -11,6 +11,8 @@ import '../styles/paper.css';
 import '../styles/read.css';
 import '../styles/detay.css';
 import '../styles/listen.css';
+import '../styles/buyut.css';
+import '../styles/gorsel.css';
 import '../styles/profile.css';
 import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
 import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
@@ -88,7 +90,7 @@ const ogAuto = `/og/${ogKey(path)}.png`;
 const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
 ---
 <!DOCTYPE html>
-<html lang={lang} dir={info.dir} data-alt={altJson} data-kok={path === '/' ? '' : undefined} data-ui={JSON.stringify({ toc: T('İçindekiler', 'Contents'), on: T('Bu sayfada', 'On this page'), res: T('Sonuç', 'Result') })}>
+<html lang={lang} dir={info.dir} data-alt={altJson} data-kok={path === '/' ? '' : undefined} data-ui={JSON.stringify({ toc: T('İçindekiler', 'Contents'), on: T('Bu sayfada', 'On this page'), res: T('Sonuç', 'Result'), top: T('Başa dön', 'Back to top') })}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -168,34 +170,35 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
   <header class="nav" class:list={{ 'on-bp': darkTop }}>
     <div class="wrap">
       <a class="brand" href={hm} aria-label={`Ali K. Yazıcı — ${T('ana sayfa', 'home')}`}><b>AKY</b><span class="bt">Ali K. Yazıcı</span></a>
-      <button class="menu-btn" aria-label={T('Menüyü aç', 'Open the menu')} data-ac={T('Menüyü aç', 'Open the menu')} data-kapat={T('Menüyü kapat', 'Close the menu')} aria-expanded="false"><i></i></button>
-      <ul>
+      <button class="menu-btn" type="button" aria-controls="ana-menu" aria-label={T('Menüyü aç', 'Open the menu')} data-ac={T('Menüyü aç', 'Open the menu')} data-kapat={T('Menüyü kapat', 'Close the menu')} aria-expanded="false"><i></i></button>
+      <ul id="ana-menu">
         {links.map(([h, l, k, dd], i) => (
           <li style={`--i:${i}`} class:list={[dd && 'has-dd']}>
             <a href={h} aria-current={cur(k) ? 'page' : undefined}><small>{String(i + 1).padStart(2, '0')}</small>{l}{dd && <svg class="dd-car" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>}</a>
+            {dd && <button class="dd-t" type="button" aria-expanded="false" aria-controls={`alt-${dd}`} aria-label={`${l}: ${T('alt başlıkları göster', 'show sub-items')}`}><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg></button>}
             {dd === 'tools' && (
-              <div class="dd">
+              <div class="dd" id="alt-tools">
                 <p class="dd-k">{T('Hesap araçları', 'Calculators')}</p>
                 <div class="dd-l">{ddTools.map((x) => <a href={x.h}><span>{x.n}</span><small>{x.g}</small></a>)}</div>
                 <p class="dd-f"><a href={h}>{T('Tüm araçlar', 'All tools')} →</a><a href={href('/yapi-maliyeti', lang)}>{T('Örnek yapı hesapları', 'Worked building examples')} →</a><a href={href('/insaat-maliyet-endeksi', lang)}>{T('Aylık maliyetler', 'Monthly costs')} →</a></p>
               </div>
             )}
             {dd === 'sablon' && (
-              <div class="dd">
+              <div class="dd" id="alt-sablon">
                 <p class="dd-k">{T('Excel şablonları', 'Excel templates')}</p>
                 <div class="dd-l">{ddSablon.map((x) => <a href={x.h}><span dir="auto">{x.n}</span><small>.xlsx</small></a>)}</div>
                 <p class="dd-f"><a href={h}>{T('Tüm şablonlar', 'All templates')} →</a></p>
               </div>
             )}
             {dd === 'sozluk' && (
-              <div class="dd">
+              <div class="dd" id="alt-sozluk">
                 <p class="dd-k">{T('Sözlük', 'Glossary')}</p>
                 <div class="dd-l">{ddSozluk.map((x) => <a href={x.h}><span dir="auto">{x.n}</span><small>{x.g}</small></a>)}</div>
                 <p class="dd-f"><a href={h}>{T('Tüm terimler', 'All terms')} →</a></p>
               </div>
             )}
             {dd === 'posts' && (
-              <div class="dd">
+              <div class="dd" id="alt-posts">
                 <p class="dd-k">{T('Son yazılar', 'Latest posts')}</p>
                 <div class="dd-l">{ddPosts.map((x) => <a href={x.h}><span dir="auto">{x.n}</span><small>{dfmt.format(x.d)}</small></a>)}</div>
                 <p class="dd-f"><a href={h}>{T('Tüm yazılar', 'All posts')} →</a><a href={href('/rehber', lang)}>{T('Rehber', 'Guide')} →</a></p>
@@ -205,18 +208,20 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
         ))}
         <li class="m-foot" style={`--i:${links.length}`}><a href={`mailto:${EMAIL}`}>{EMAIL}</a><a href={cvPdf(lang)} download>{T('Öz geçmişi indir (PDF)', 'Download CV (PDF)')} ↓</a></li>
       </ul>
-      <button class="theme" type="button" role="switch" aria-checked="false" aria-label={T('Koyu tema', 'Dark theme')} title={T('Açık / koyu tema', 'Light / dark theme')} data-l-light={T('Açık temaya geç', 'Switch to light theme')} data-l-dark={T('Koyu temaya geç', 'Switch to dark theme')}>
-        <span class="knob" aria-hidden="true"></span>
-        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" /></svg>
-        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" /></svg>
+      <button class="theme" type="button" role="switch" aria-checked="false" aria-label={T('Koyu tema', 'Dark theme')} title={T('Açık / koyu tema', 'Light / dark theme')} data-l-light={T('Açık temaya geç', 'Switch to light theme')} data-l-dark={T('Koyu temaya geç', 'Switch to dark theme')} data-b-light={T('Aydınlık tema açık', 'Light theme on')} data-b-dark={T('Koyu tema açık', 'Dark theme on')}>
+        <span class="knob" aria-hidden="true">
+          <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" /></svg>
+          <svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" /></svg>
+        </span>
+        <span class="t-l" aria-hidden="true">{T('Açık', 'Light')}</span><span class="t-d" aria-hidden="true">{T('Koyu', 'Dark')}</span>
       </button>
       <div class="langsw">
-        <button type="button" aria-haspopup="true" aria-expanded="false" aria-label={`${T('Dil', 'Language')}: ${info.name}`}>
+        <button type="button" aria-haspopup="menu" aria-expanded="false" aria-label={`${T('Dil', 'Language')}: ${info.name}`}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" /></svg>
           <span>{lang.toUpperCase()}</span>
           <svg class="car" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
         </button>
-        <ul class="lsm" role="menu">
+        <ul class="lsm" role="menu" inert>
           {LANGS.filter((x) => alts[x.code]).map((x) => <li role="none"><a role="menuitem" href={alts[x.code]} hreflang={x.code} aria-current={lang === x.code ? 'true' : undefined}><b>{x.code.toUpperCase()}</b><span lang={x.code} dir={x.dir}>{x.name}</span></a></li>)}
           {LANGS.some((x) => !alts[x.code]) && <li role="none" class="lsm-y">{T('Bu dilde sayfa yok, ana sayfa açılır', 'Not available in these languages; opens the home page')}</li>}
           {LANGS.filter((x) => !alts[x.code]).map((x) => <li role="none" class="lsm-n"><a role="menuitem" href={home(x.code)} hreflang={x.code}><b>{x.code.toUpperCase()}</b><span lang={x.code} dir={x.dir}>{x.name}</span></a></li>)}

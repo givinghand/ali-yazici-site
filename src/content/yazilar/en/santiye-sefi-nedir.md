@@ -34,18 +34,26 @@ When I worked in New Zealand, most of what I did under the site manager title wa
 
 ## 8 core duties
 
-1. **Planning and assigning work.** Turns the master programme into weekly and daily tasks: which crew works where, with which materials. For programme logic, see [the critical path in a programme](/en/posts/construction-schedule-and-critical-path).
-2. **Subcontractor and crew coordination.** Making sure crews in the same area neither wait for nor damage each other's work. This includes enforcing the subcontract on site; a full model is in the [site subcontractor management procedure](/en/posts/construction-subcontractor-management-procedure).
-3. **Quality control.** Checks work against drawings and specifications and approves critical stages such as concrete pours. A sample list is in the [pre-pour concrete checklist](/en/posts/concrete-pour-checklist).
-4. **Materials and equipment.** Placing orders on time, checking deliveries and planning cranes, pumps and other plant.
-5. **Document control.** Ensuring only current drawings are used on site and passing technical questions (RFIs) to the designer. The rules are in [document control and revisions](/en/posts/construction-document-control-and-revisions).
-6. **Records and reporting.** Recording weather, crew numbers, deliveries and issues every day. How to write it is in [how to write a daily site report](/en/posts/daily-site-report-guide).
-7. **Working with the technical office.** Providing site measurements, measurement sheets and variation records for quantities and payments on time. The technical office's job is explained in [what does a technical office do](/en/posts/what-is-a-construction-technical-office).
-8. **Client and supervisor relations.** Planning inspections with the supervising engineer or building control, following up minutes and closing out defects.
+<nav class="dz" aria-label="Eight duties"><a href="#duty-1">1. Planning</a><a href="#duty-2">2. Subcontractors and crews</a><a href="#duty-3">3. Quality control</a><a href="#duty-4">4. Materials and equipment</a><a href="#duty-5">5. Document control</a><a href="#duty-6">6. Records and reports</a><a href="#duty-7">7. Technical office</a><a href="#duty-8">8. Client and inspection</a></nav>
+
+1. <span id="duty-1"></span>**Planning and assigning work.** Turns the master programme into weekly and daily tasks: which crew works where, with which materials. For programme logic, see [the critical path in a programme](/en/posts/construction-schedule-and-critical-path).
+2. <span id="duty-2"></span>**Subcontractor and crew coordination.** Making sure crews in the same area neither wait for nor damage each other's work. This includes enforcing the subcontract on site; a full model is in the [site subcontractor management procedure](/en/posts/construction-subcontractor-management-procedure).
+3. <span id="duty-3"></span>**Quality control.** Checks work against drawings and specifications and approves critical stages such as concrete pours. A sample list is in the [pre-pour concrete checklist](/en/posts/concrete-pour-checklist).
+4. <span id="duty-4"></span>**Materials and equipment.** Placing orders on time, checking deliveries and planning cranes, pumps and other plant.
+5. <span id="duty-5"></span>**Document control.** Ensuring only current drawings are used on site and passing technical questions (RFIs) to the designer. The rules are in [document control and revisions](/en/posts/construction-document-control-and-revisions).
+6. <span id="duty-6"></span>**Records and reporting.** Recording weather, crew numbers, deliveries and issues every day. How to write it is in [how to write a daily site report](/en/posts/daily-site-report-guide).
+7. <span id="duty-7"></span>**Working with the technical office.** Providing site measurements, measurement sheets and variation records for quantities and payments on time. The technical office's job is explained in [what does a technical office do](/en/posts/what-is-a-construction-technical-office).
+8. <span id="duty-8"></span>**Client and supervisor relations.** Planning inspections with the supervising engineer or building control, following up minutes and closing out defects.
 
 ## Site duty, legal duty
 
-The eight points above are the daily side of the job and come from the company's job description. **Legal responsibility** is separate: in Türkiye the duties of the site manager named on the building permit are set by regulation and cannot be passed on through an internal organisation chart.
+### Site duty
+
+The eight points above are the daily side of the job and come from the company's job description.
+
+### Legal duty
+
+**Legal responsibility** is separate: in Türkiye the duties of the site manager named on the building permit are set by regulation and cannot be passed on through an internal organisation chart.
 
 | | Site duty | Legal duty in Türkiye |
 |---|---|---|

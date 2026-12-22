@@ -58,6 +58,13 @@ Bazı sözleşmelerde ağırlıklı formül yerine **genel endeks** yöntemi ön
 | **Tam hassasiyetle fiyat farkı** | **2.519.722,47 TL** | **3.102.698,82 TL** |
 | Araçta aç | [genel endeks örneği](/araclar/fiyat-farki/?ornek=genel) | [ağırlıklı örnek](/araclar/fiyat-farki/?ornek=1) |
 
+| Formülde | Bu örnekte (genel endeks) |
+|---|---|
+| An, hakediş tutarı | 10.000.000 TL |
+| B, sabit katsayı | 0,90 |
+| Pn − 1, artış oranı | 1,279969 − 1 = 0,279969 |
+| **F = An × B × (Pn − 1)** | **10.000.000 × 0,90 × 0,279969 ≈ 2.519.721 TL** |
+
 Tablodaki Pn altı haneye yuvarlandığı için elle yapılan çarpma birkaç lira farklı çıkar; araç yuvarlanmamış katsayıyı kullanır. Resmî hesapta kaç hane kullanılacağını ihale dokümanınızdan kontrol edin.
 
 Ağırlıklı sütunda örnek katsayılar kullanıldı: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (motorin) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Aradaki 582.976,35 TL, bu ağırlıklarla oluşan sepetin genel endeksten hızlı artmasından gelir; başka katsayılarla sonuç ters dönebilir. Geçerli yöntemi sonucun büyüklüğüne bakarak değil, sözleşmeden okuyun.
@@ -67,6 +74,13 @@ Fiyat farkını her ay ayrı ayrı hesaplayıp birikimli toplamını izleyin; ay
 ## Negatif fiyat farkı
 
 Pn 1'in altına düşerse (endeks gerilerse) fiyat farkı **negatif** olur ve hakedişten kesilir. Bu durumda An'dan avans düşülmez. Pn 1'in üzerindeyken ise o hakedişten mahsup edilen avans önce An'dan çıkarılır. Endekslerin düştüğü dönemler nadir olsa da özellikle demir-çelik gibi oynak kalemlerde ağırlıklı formül negatif sonuç verebilir.
+
+| Pn | Hesap | Fiyat farkı | Anlamı |
+|---|---|---:|---|
+| 1,03 | 10.000.000 × 0,90 × 0,03 | **+270.000 TL** | Hakedişe eklenir |
+| 0,97 | 10.000.000 × 0,90 × (−0,03) | **−270.000 TL** | Hakedişten kesilir |
+
+Eksi işareti hesap hatası değildir; endeksin ihale ayına göre %3 gerilediğini gösterir.
 
 ## Sık yapılan hatalar
 

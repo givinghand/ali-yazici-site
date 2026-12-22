@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import '../styles/hesap.css';
 import Crumbs from './Crumbs.astro';
 import PageStage from './PageStage.astro';
 import ToolInfo from './ToolInfo.astro';
@@ -95,7 +96,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     </div>
   </section>
 
-  <div class="wrap engine">
+  <div class="wrap engine hs" data-arac="asrs-anahtar-teslim">
     <nav class="snav" aria-label={T("Bölümler", "Sections")}>
       {nav.map(([id, no, t]) => <a href={`#s-${id}`} data-spy={id}><b>{no}</b>{t}</a>)}
     </nav>
@@ -137,17 +138,18 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       <fieldset id="s-lok" class="sec">
         <legend><b>02</b>{T("Proje lokasyonu", "Project location")}</legend>
         <p class="hint">{T("Haritada şantiyenin yaklaşık yerine tıklayın ya da ili listeden seçin. Seçilen il, işçilik ücretlerini SGK'nın il bazında ücret verisine göre ayarlar; harita tonu ilin ücret düzeyini gösterir (koyu = pahalı). Malzeme, ekipman ve döviz kalemleri lokasyondan etkilenmez.", "Click the approximate site location on the map or pick the province from the list. The province adjusts labour rates using the official provincial wage data of the Turkish Social Security Institution (SGK); the map shade shows each province's wage level (darker = more expensive). Materials, equipment and foreign-currency items are not affected by location.")}</p>
+        <label class="row"><span>{T("İl", "Province")}</span>
+            <span class="selw"><select name="lok:il"><option value="">{T("seçilmedi", "not selected")}</option>{ilSirali.map(([ad]) => <option value={ad}>{ad}</option>)}</select></span>
+          </label>
+        <p class="lokout sec-il" id="lok-out" aria-live="polite">{T("Konum seçilmedi.", "No location selected.")}</p>
         <div class="map" id="map">
           <svg viewBox={`0 0 ${PROJ.w} ${PROJ.h}`} role="img" aria-label={T("Türkiye il haritası", "Map of Turkish provinces")}>
             <g class="iller">{ILLER.map(([ad, d]) => <path d={d} data-il={ad}><title>{ad}</title></path>)}</g>
-            <g id="pin" class="pin" hidden><circle r="9" class="halo" /><circle r="4" /></g>
+            <g id="pin" class="pin" hidden><circle r="16" class="halo" /><path d="M0 0C-9 -13 -15 -20 -15 -29a15 15 0 1 1 30 0c0 9 -6 16 -15 29Z" /><circle cy="-29" r="5.5" class="ic" /></g>
           </svg>
+          <div class="olcek" id="olcek" hidden><span data-u="az"></span><i aria-hidden="true"></i><span data-u="cok"></span></div>
         </div>
         <div class="lokbar">
-          <label class="row"><span>{T("İl", "Province")}</span>
-            <span class="selw"><select name="lok:il"><option value="">{T("seçilmedi", "not selected")}</option>{ilSirali.map(([ad]) => <option value={ad}>{ad}</option>)}</select></span>
-          </label>
-          <p class="lokout" id="lok-out">{T("Konum seçilmedi.", "No location selected.")}</p>
           <label class="row"><span>{T("Bölgesel ücret endeksi", "Regional wage index")}<small class="dim"> · SGK {BOLGE_KAYNAK.yil}</small></span>
             <span class="selw"><select name="bolge:tip">{BOLGE_TIP.map(([v, a, e]) => <option value={v}>{en ? e : a}</option>)}</select></span>
           </label>
@@ -178,7 +180,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       </fieldset>
 
       <div class="legend-k">
-        <p><b>{T("Kalem satırı nasıl okunur?", "How to read an item row")}</b> {T("Miktar kutusunda formülün sonucu gri yazıyla görünür; üzerine yazarsanız elle girilen miktar kullanılır. Birim fiyatı kendi para biriminde yazın, sonra “Kaynak ve tarih” altında kaynağını ve tarihini girin. Kaynak ve tarih olmadan fiyat toplama katılmaz.", "The quantity box shows the formula result in grey; type over it to use a manual quantity. Enter the unit price in its own currency, then add its source and date under “Source and date”. Without a source and date the price is not added to the total.")}</p>
+        <p><b>{T("Kalem satırı nasıl okunur?", "How to read an item row")}</b> {T("Kalemin adına basınca ayrıntısı açılır. Miktar kutusunda formülün sonucu gri yazıyla görünür; üzerine yazarsanız elle girilen miktar kullanılır. Birim fiyatı kendi para biriminde yazın, sonra “Kaynak, tarih ve kalibrasyon” altında kaynağını ve tarihini girin. Kaynak ve tarih olmadan fiyat toplama katılmaz.", "Select an item name to open its details. The quantity box shows the formula result in grey; type over it to use a manual quantity. Enter the unit price in its own currency, then add its source and date under “Source, date and calibration”. Without a source and date the price is not added to the total.")}</p>
         <p><span class="chip ok">{T("DOĞRULANMIŞ", "VERIFIED")}</span> {T("proje verisi, fatura veya teklif", "project data, invoice or quote")} · <span class="chip warn">{T("KAYNAKLI", "SOURCED")}</span> {T("katalog, tedarikçi listesi, resmî endeks", "catalogue, supplier list, official index")} · <span class="chip kb">{T("VARSAYIM", "ASSUMED")}</span> {T("mühendislik varsayımı, referans projeden", "engineering assumption, from the reference project")} · <span class="chip bad">{T("EKSİK VERİ", "MISSING DATA")}</span> {T("henüz yok", "not available yet")} · <span class="chip new">{T("YENİ", "NEW")}</span> {T("standart listeye ek kalem", "item added to the standard list")}</p>
       </div>
 
@@ -190,12 +192,14 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
             const st = (B0.satir as any)[r.k];
             return (
               <div class={`kl${r.off ? ' off' : ''}`} data-kod={r.k} id={`k-${r.k}`}>
-                <label class="sw mini" title={T('Kapsamda', 'In scope')}><input type="checkbox" name={`${r.k}:on`} checked={!r.off} /><i class="switch" aria-hidden="true"></i></label>
-                <div class="kl-n">
-                  <span class="kl-h"><code>{r.k}</code>{r.yeni ? <span class="chip new">{T('YENİ', 'NEW')}</span> : null}</span>
-                  <b>{en ? r.en : r.ad}</b>
-                  <small class="kf">{en ? r.fe : r.f}</small>
-                  {(r.not) ? <small class="kf">{en ? r.note : r.not}</small> : null}
+                <label class="sw mini" title={T('Kapsamda', 'In scope')}><input type="checkbox" name={`${r.k}:on`} checked={!r.off} aria-label={`${r.k} ${en ? r.en : r.ad}: ${T('kapsamda', 'in scope')}`} /><i class="switch" aria-hidden="true"></i></label>
+                <button class="kl-ac" type="button" aria-expanded="false" aria-controls={`kb-${r.k}`}><code>{r.k}</code><b>{en ? r.en : r.ad}{r.yeni ? <span class="chip new">{T('YENİ', 'NEW')}</span> : null}</b></button>
+                <div class="kl-t"><b data-o="t">—</b><span class="chip bad" data-o="chip">{T('EKSİK VERİ', 'MISSING DATA')}</span></div>
+                <small class="miss" data-o="miss"></small>
+                <div class="kl-b" id={`kb-${r.k}`} hidden>
+                  <div class="kl-n">
+                    <small class="kf">{en ? r.fe : r.f}</small>
+                    {(r.not) ? <small class="kf">{en ? r.note : r.not}</small> : null}
                   {r.x ? (
                     <span class="xs">
                       {r.x.map((x: any) => x[4] === 'sel' ? (
@@ -205,9 +209,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
                       ))}
                     </span>
                   ) : null}
-                  <small class="miss" data-o="miss"></small>
-                  <small class="libn" data-o="lib"></small>
-                </div>
+                  </div>
                 <div class="kl-q">
                   <small class="lab">{T('Miktar', 'Quantity')}</small>
                   {r.oran
@@ -221,9 +223,9 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
                     ? <span class="in"><input name={`${r.k}:bf`} type="text" inputmode="decimal" placeholder="—" /><em>%</em></span>
                     : <span class="pr"><span class="in"><input name={`${r.k}:bf`} type="text" inputmode="decimal" placeholder="—" /></span><span class="selw sm"><select name={`${r.k}:pb`}>{PB.map((c) => <option value={c} selected={c === st.pb}>{c}</option>)}</select></span></span>}
                 </div>
-                <div class="kl-t"><b data-o="t">—</b><span class="chip bad" data-o="chip">{T('EKSİK VERİ', 'MISSING DATA')}</span></div>
+                  <small class="libn" data-o="lib"></small>
                 <details class="kl-d">
-                  <summary>{T('Kaynak ve tarih', 'Source and date')}<i class="dot" aria-hidden="true"></i></summary>
+                  <summary>{T('Kaynak, tarih ve kalibrasyon', 'Source, date and calibration')}<i class="dot" aria-hidden="true"></i></summary>
                   <div class="kl-dg">
                     <label><span>{T('Durum', 'Status')}</span><span class="selw sm"><select name={`${r.k}:dr`}><option value="KAYNAKLI">{T('KAYNAKLI: katalog, liste, endeks', 'SOURCED: catalogue, list, index')}</option><option value="DOĞRULANMIŞ">{T('DOĞRULANMIŞ: proje, fatura, teklif', 'VERIFIED: project, invoice, quote')}</option></select></span></label>
                     <label><span>{T('Kaynak', 'Source')}</span><span class="in sm"><input name={`${r.k}:kay`} type="text" class="txt" placeholder={T('ör. tedarikçi teklifi no', 'e.g. supplier quote no.')} /></span></label>
@@ -232,6 +234,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
                     <label><span>{T('Gerçekleşen tutar (kalibrasyon)', 'Actual amount (calibration)')}</span><span class="in sm"><input name={`${r.k}:gr`} type="text" inputmode="decimal" placeholder="—" /><em>€</em></span></label>
                   </div>
                 </details>
+                  <button class="kl-kap" type="button">{T('Ayrıntıyı kapat', 'Close details')}</button>
+                </div>
               </div>
             );
           })}
@@ -246,10 +250,11 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       </section>
     </form>
 
-    <aside class="out" id="ozet" aria-live="polite">
-      <div class="total bp">
+    <aside class="out" id="ozet" tabindex="0" aria-label={T('Hesap özeti', 'Calculation summary')}>
+      <nav class="oz-nav" aria-label={T('Özet bölümleri', 'Summary sections')}><a href="#oz-toplam">{T('Toplam', 'Total')}</a><a href="#oz-dagilim">{T('Dağılım', 'Breakdown')}</a><a href="#oz-aktar">{T('Dışa aktar', 'Export')}</a></nav>
+      <div class="total bp" id="oz-toplam">
         <div class="total-top"><span data-o="mbas">{T("Toplam maliyet · KDV hariç", "Total cost · excl. VAT")}</span><span class="pill" id="o-pill">—</span></div>
-        <strong data-o="maliyet">—</strong>
+        <strong data-o="maliyet" aria-live="polite">—</strong>
         <p class="cur"><span data-o="maliyetTL">—</span> · <span data-o="maliyetUSD">—</span></p>
         <dl class="tsum">
           <div><dt>{T("Kâr", "Margin")}</dt><dd data-o="kar">—</dd></div>
@@ -260,9 +265,10 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       </div>
 
       <div class="cov">
-        <div class="covbar"><i id="cov-i"></i></div>
-        <p id="cov-txt">—</p>
-        <p id="cov-st" class="covst"></p>
+        <p id="cov-txt" class="cov-n">—</p>
+        <p class="cov-b" id="cov-b">{T('Tutarın dayanağı', 'What the amount rests on')} <small>{T('yüzdeler toplam maliyetin payıdır', 'percentages are shares of the total cost')}</small></p>
+        <div class="covbar" aria-hidden="true"><i data-pay="d"></i><i data-pay="k"></i><i data-pay="kb"></i></div>
+        <ul class="cov-l" aria-labelledby="cov-b"><li class="ok"><span>{T('Doğrulanmış', 'Verified')}</span><b data-pay="d">—</b></li><li class="warn"><span>{T('Kaynaklı', 'Sourced')}</span><b data-pay="k">—</b></li><li class="kb"><span>{T('Varsayım', 'Assumed')}</span><b data-pay="kb">—</b></li></ul>
         <div id="teyit" class="teyit" hidden><b>{T('Tutarı en çok etkileyen üç varsayım. Önce bunlar için teklif alın.', 'The three assumptions with the largest amounts. Get quotes for these first.')}</b><ol></ol></div>
         <ul id="uy" class="uy" hidden></ul>
         <details class="covd"><summary>{T("Eksik kalemler", "Missing items")}</summary><p id="cov-list">—</p></details>
@@ -285,18 +291,19 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       </div>
       <p class="dim kpi-n"><small>{T('Palet yeri sayısı toplam tutarı değiştirmez, yalnız palet başına maliyeti değiştirir.', 'The number of pallet positions does not change the total; it only changes the cost per position.')}</small></p>
 
-      <h3>{T("Gruplara göre dağılım", "Cost by group")} <small class="muted">{T("verili kalemler", "priced items")}</small></h3>
+      <h3 id="oz-dagilim">{T("Gruplara göre dağılım", "Cost by group")} <small class="muted">{T("verili kalemler", "priced items")}</small></h3>
       <div class="cats" id="cats">
         {GRUPLAR.map(([k, ad, e]) => (
           <div class="cat" data-c={k}><span class="cn"><code>{k}</code> {en ? e : ad}</span><span class="t"><i></i></span><span class="cv"><b>—</b><small>—</small></span></div>
         ))}
       </div>
-      <div class="toolbar">
+      <div class="toolbar" id="oz-aktar">
         <button class="btn red" type="button" data-act="xlsx">{T("Excel olarak indir", "Download as Excel")}</button>
         <span class="dim" id="io-msg">{T("Belge numaralı, korumalı hesap özeti (.xlsx)", "Numbered, protected calculation summary (.xlsx)")}</span>
         <button class="btn ghost" type="button" data-act="xlsxf">{T('Formüllü sürüm', 'Version with formulas')}</button>
         <label class="xek"><input type="checkbox" id="xl-ek" /> <span>{T('Notları, gerçekleşen tutarları ve sapmaları da ekle', 'Include notes, actual amounts and variances')}</span></label>
       </div>
+      <span class="oz-dev" aria-hidden="true">{T('Devamı aşağıda', 'More below')} ↓</span>
     </aside>
   </div>
 
@@ -444,7 +451,15 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .snav a:hover { color: var(--ink); border-color: var(--ink) }
   .snav a.on { background: var(--ink); color: var(--paper); border-color: var(--ink) }
   .snav a.on b { color: var(--acc) }
-  .out { position: sticky; top: 140px; max-height: calc(100vh - 150px); overflow-y: auto; scrollbar-width: thin; padding-bottom: 10px }
+  .out { position: sticky; top: 140px; max-height: calc(100vh - 156px); overflow-y: auto; scrollbar-width: thin; padding-bottom: 0; container: none }
+  .out:focus-visible { outline: 3px solid var(--acc-ink); outline-offset: 4px; border-radius: 6px }
+  .oz-nav { position: sticky; top: 0; z-index: 3; display: flex; gap: 6px; padding: 0 0 8px; background: var(--paper) }
+  .oz-nav a { flex: 1; display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 8px; border: 1px solid var(--alan-s); border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap }
+  @media (hover: hover) { .oz-nav a:hover { border-color: var(--ink); background: var(--paper-2) } }
+  .oz-dev { position: sticky; bottom: 0; z-index: 3; display: none; justify-content: center; margin-top: 14px; padding: 18px 0 8px; font-size: 14px; font-weight: 600; color: var(--acc-ink); background: linear-gradient(transparent, var(--paper) 45%); pointer-events: none }
+  .out.devam .oz-dev { display: flex }
+  /* Alçak pencerede özet sabit kalmaz, sayfayla birlikte kayar */
+  @media (max-height: 768px) and (min-width: 901px) { .out { position: static; max-height: none; overflow: visible } .oz-nav { position: static; background: none } }
   @media (max-width: 1100px) { .engine { grid-template-columns: minmax(0, 1fr) minmax(0, 340px) } }
   @media (max-width: 900px) {
     .engine { grid-template-columns: 1fr }
@@ -459,17 +474,15 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .sec { border: 0; margin: 0 0 34px; padding: 0; scroll-margin-top: 130px; min-width: 0 }
   .sec legend, .sech { display: flex; align-items: baseline; gap: 12px; width: 100%; font: 800 22px/1.1 var(--display); font-stretch: 112%; padding: 0 0 12px; border-bottom: 1.5px solid var(--ink); margin-bottom: 4px }
   .sec legend b, .sech b { font: 600 12px var(--mono); color: var(--acc-ink); flex: none }
-  .sec legend .gs { margin-left: auto; font: 500 13px var(--mono); color: var(--ink-2); white-space: nowrap }
+  .sec.grp legend { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px }
+  .sec.grp legend .gt { min-width: 0; overflow-wrap: anywhere }
+  .sec.grp legend .gs { grid-column: 2; font: 500 14px/1.45 var(--mono); color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: normal }
   .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 260px); gap: 12px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--rule); font-size: 15px; position: relative }
   .row::after { content: ''; position: absolute; left: 0; bottom: -1px; height: 1px; width: 0; background: var(--acc); transition: width .5s var(--ease) }
   .row:focus-within::after { width: 100% }
-  .in, .selw { display: flex; align-items: center; border: 1px solid var(--rule); background: var(--paper-2); border-radius: 4px; transition: border-color .2s, box-shadow .2s; position: relative; min-width: 0 }
-  .in:focus-within, .selw:focus-within { border-color: var(--acc); box-shadow: 0 0 0 3px color-mix(in srgb, var(--acc) 18%, transparent) }
   .in input { flex: 1 1 auto; width: 0; min-width: 0; min-height: 42px; border: 0; background: none; color: inherit; font: 500 15px var(--mono); padding: 0 10px; text-align: right; outline: none }
   .in input.txt, .in input[type=date] { text-align: left; font-family: var(--body) }
   .in input::placeholder { color: var(--ink-2); opacity: .75; font-size: 13.5px }
-  .in em { flex: none; font: 500 12px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px; white-space: nowrap }
-  .in.is-empty { border-style: dashed; border-color: color-mix(in srgb, var(--bad) 55%, var(--rule)) }
   .in.is-empty input::placeholder { color: var(--bad) }
   .in.sm input { min-height: 34px; font-size: 13.5px }
   .selw::after { content: ''; position: absolute; right: 12px; top: 50%; width: 7px; height: 7px; border: solid var(--ink-2); border-width: 0 1.5px 1.5px 0; transform: translateY(-70%) rotate(45deg); pointer-events: none }
@@ -484,7 +497,11 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .sw input:checked + .switch::after { transform: translateX(22px) }
   .sw input:focus-visible + .switch { outline: 2px solid var(--acc); outline-offset: 3px }
   .sw.mini .switch { width: 40px; height: 24px } .sw.mini .switch::after { width: 18px; height: 18px } .sw.mini input:checked + .switch::after { transform: translateX(16px) }
-  @media (max-width: 560px) { .row { grid-template-columns: 1fr; gap: 6px } }
+  /* Etki satırı girdinin altında bütün satırı kullanır */
+  .row:has(:global(.fx)) > span:first-child { display: contents }
+  .row > :global(.fx), .row :global(.fx) { grid-column: 1 / -1; grid-row: 2 }
+  .row:has(:global(.fx)) > :is(.in, .selw) { grid-row: 1; grid-column: 2 }
+  @media (max-width: 560px) { .row { grid-template-columns: minmax(0, 1fr); gap: 6px } .row :global(.fx) { grid-row: 3 } .row:has(:global(.fx)) > :is(.in, .selw) { grid-row: 2; grid-column: 1 } }
   .hint { font-size: 14px; color: var(--ink-2); margin: 12px 0 }
   .dim { color: var(--ink-2); font-size: 13.5px }
 
@@ -494,7 +511,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .adv > summary::before, .gd > summary::before { content: '+'; font: 700 18px var(--mono); width: 14px }
   .adv[open] > summary::before, .gd[open] > summary::before { content: '−' }
   .adv > summary small { font-weight: 400; font-size: 13px; color: var(--ink-2) }
-  .teyit { margin-top: 12px; font-size: 13px; border-top: 1px solid var(--rule); padding-top: 10px } .teyit ol { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 3px }
+  .teyit { margin-top: 12px; font-size: 14px; line-height: 1.45; border-top: 1px solid var(--rule); padding-top: 10px } .teyit ol { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 3px }
   .teyit :global(a) { color: inherit; text-underline-offset: 3px }
   .xek { display: flex; gap: 8px; align-items: center; font-size: 14px; min-height: 40px; cursor: pointer } .xek input { width: 18px; height: 18px; accent-color: var(--acc) }
   .kps { width: min(680px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; border: 1px solid var(--rule); border-radius: 10px; background: var(--paper); color: var(--ink); padding: clamp(18px, 4vw, 30px) }
@@ -511,9 +528,16 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .map svg { display: block; width: 100%; height: auto; cursor: crosshair }
   .map path { fill: var(--paper); stroke: var(--ink-2); stroke-width: .6; stroke-linejoin: round; transition: fill .2s }
   .map path:hover { fill: color-mix(in srgb, var(--acc) 22%, var(--paper)) }
-  .map path.on { fill: color-mix(in srgb, var(--acc) 45%, var(--paper)); stroke: var(--ink) }
+  .map path.on { fill: color-mix(in srgb, var(--acc) 45%, var(--paper)); stroke: var(--ink); stroke-width: 3 }
   .pin[hidden] { display: none }
-  .pin circle { fill: var(--bad); pointer-events: none }
+  .pin { pointer-events: none }
+  .map .pin path { fill: var(--bad); stroke: var(--paper); stroke-width: 2.5 }
+  .pin .ic { fill: var(--paper) }
+  .sec-il { margin: 10px 0 0; font: 600 16px/1.45 var(--body) }
+  .olcek { display: flex; align-items: center; gap: 10px; margin-top: 8px; font: 500 13px/1.35 var(--body); color: var(--ink-2) }
+  .olcek[hidden] { display: none }
+  .olcek i { flex: 1; height: 10px; border-radius: 3px; border: 1px solid var(--rule); background: linear-gradient(90deg, color-mix(in srgb, var(--acc) 8%, var(--paper)), color-mix(in srgb, var(--acc) 70%, var(--paper))) }
+  .olcek span:last-child { text-align: right }
   .pin .halo { fill: var(--bad); opacity: .25; transform-box: fill-box; transform-origin: center; animation: ping 1.8s infinite }
   @keyframes ping { 0% { transform: scale(.6); opacity: .5 } 100% { transform: scale(1.8); opacity: 0 } }
   .lokbar { display: grid; gap: 4px; margin-top: 6px }
@@ -521,7 +545,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .lokout.dim { font: 400 13px var(--body) }
   .map.ton path { fill: color-mix(in srgb, var(--acc) var(--t, 0%), var(--paper)) }
   .map.ton path:hover { stroke: var(--ink); stroke-width: 1.2 }
-  .map.ton path.on { fill: color-mix(in srgb, var(--bad) 55%, var(--paper)); stroke: var(--ink); stroke-width: 1.2 }
+  .map.ton path.on { fill: color-mix(in srgb, var(--bad) 55%, var(--paper)); stroke: var(--ink); stroke-width: 3 }
   .row small.dim { display: block; font: 400 12.5px var(--body) }
   .bfx { display: flex; flex-wrap: wrap; gap: 3px 10px; font: 500 11.5px/1.35 var(--mono); color: var(--ink-2) }
   .bfx > span { color: var(--acc); font-weight: 700 }
@@ -534,60 +558,66 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   /* --- kalem satırı --- */
   .legend-k { border: 1px solid var(--rule); background: var(--paper-2); padding: 14px 16px; border-radius: 6px; margin: 0 0 30px; font-size: 14px }
   .legend-k p { margin: 0 0 6px } .legend-k p:last-child { margin: 0; line-height: 2 }
-  .kl { display: grid; grid-template-columns: 44px minmax(0, 1fr) minmax(0, 1fr) 150px; gap: 8px 14px; align-items: start; padding: 14px 0; border-bottom: 1px solid var(--rule); font-size: 14px; transition: opacity .3s, background .4s }
-  .kl > .sw { grid-row: 1 }
-  .kl-n { grid-column: 2 / 4 } .kl-t { grid-column: 4; grid-row: 1 }
-  .kl-q { grid-column: 2 } .kl-p { grid-column: 3 }
-  .kl.off { opacity: .45 }
-  .kl.off .kl-q, .kl.off .kl-p, .kl.off .kl-d, .kl.off .xs { pointer-events: none }
-  .kl .sw { padding-top: 4px }
-  .kl-n { display: flex; flex-direction: column; gap: 2px; min-width: 0 }
-  .kl-h { display: flex; gap: 8px; align-items: center }
-  .kl-n code { font: 600 11.5px var(--mono); color: var(--acc-ink) }
-  .kl-n b { font-weight: 600; line-height: 1.3 }
-  .kf { color: var(--ink-2); font-size: 12.5px; line-height: 1.4 }
-  .miss { color: var(--bad); font-size: 12.5px; line-height: 1.4 }
-  .miss:empty { display: none }
-  .xs { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 6px }
-  .xs label { display: grid; gap: 2px; font-size: 12px; color: var(--ink-2); width: 150px }
-  .kl-q, .kl-p { display: grid; gap: 2px }
-  .lab { font-size: 11.5px; color: var(--ink-2); font-family: var(--mono); text-transform: uppercase; letter-spacing: .04em }
-  .pr { display: grid; grid-template-columns: minmax(0, 1fr) 76px; gap: 4px }
-  .in.ro { background: transparent }
-  .elle { font-size: 11.5px; color: var(--acc-ink) } .elle:empty { display: none }
-  .kl-t { display: grid; justify-items: end; gap: 6px; padding-top: 2px; text-align: right }
+  /* Kapalıyken tek özet satırı: anahtar, kod, ad, tutar, durum. Ayrıntı seçilen kalemin altında açılır */
+  .kl { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--rule); font-size: 15px; scroll-margin-top: 150px }
+  .kl > .sw { min-height: 44px; display: flex; align-items: center }
+  .kl-ac { display: grid; grid-template-columns: 62px minmax(0, 1fr) 16px; gap: 10px; align-items: center; min-height: 44px; padding: 6px 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer }
+  .kl-ac code { font: 600 13px var(--mono); color: var(--acc-ink) }
+  .kl-ac b { font-weight: 600; line-height: 1.35; overflow-wrap: anywhere }
+  .kl-ac::after { content: ''; width: 9px; height: 9px; border: solid var(--ink-2); border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); transition: transform .18s }
+  .kl-ac[aria-expanded=true]::after { transform: translateY(3px) rotate(225deg) }
+  .kl-ac:focus-visible { outline: 3px solid var(--acc-ink); outline-offset: 2px; border-radius: 4px }
+  .kl-ac .chip { margin-left: 8px }
+  .kl-t { display: grid; grid-template-columns: minmax(104px, auto) 132px; gap: 12px; align-items: center; justify-items: end; text-align: right }
   .kl-t b { font: 700 15px var(--mono); font-variant-numeric: tabular-nums; color: var(--num); white-space: nowrap }
-  .kl-d { grid-column: 2 / -1; font-size: 13px }
-  .kl-d summary { cursor: pointer; color: var(--ink-2); display: inline-flex; gap: 6px; align-items: center; list-style: none }
+  .miss { grid-column: 2 / -1; color: var(--bad); font-size: 14px; line-height: 1.45 }
+  .miss:empty { display: none }
+  .kl.off .kl-ac, .kl.off .kl-t { opacity: .62 }
+  .kl.off .kl-q, .kl.off .kl-p, .kl.off .kl-d, .kl.off .xs { pointer-events: none; opacity: .55 }
+  .kl-b { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; margin: 4px 0 12px; padding: 14px; border: 1px solid var(--rule); border-left: 4px solid var(--acc-ink); border-radius: 4px 10px 10px 4px; background: var(--paper) }
+  .kl-b[hidden] { display: none }
+  .kl-n, .libn, .kl-d { grid-column: 1 / -1 }
+  .kl-n { display: grid; gap: 4px; min-width: 0 }
+  .kf { color: var(--ink-2); font-size: 14px; line-height: 1.5 }
+  .xs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px 12px; margin-top: 6px }
+  .xs label { display: grid; align-content: end; gap: 3px; font-size: 13px; line-height: 1.35; color: var(--ink-2) }
+  .kl-q, .kl-p { display: grid; gap: 4px; align-content: start }
+  .lab { font-size: 13px; color: var(--ink-2) }
+  .pr { display: grid; grid-template-columns: minmax(0, 1fr) 82px; gap: 6px }
+  .elle { font-size: 13px; color: var(--acc-ink) } .elle:empty { display: none }
+  .kl-d { border-top: 1px dashed var(--rule); font-size: 14px }
+  .kl-d summary { cursor: pointer; min-height: 44px; color: var(--ink); font-weight: 600; display: flex; gap: 8px; align-items: center; list-style: none }
   .kl-d summary::-webkit-details-marker { display: none }
-  .kl-d summary::before { content: '+'; font: 500 14px var(--mono) }
+  .kl-d summary::before { content: '+'; font: 600 16px var(--mono) }
   .kl-d[open] summary::before { content: '−' }
-  .kl-d .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--bad); display: none }
+  .kl-d .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--bad); display: none }
   .kl.need-src .kl-d .dot { display: inline-block }
-  .kl-dg { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px 12px; padding: 10px 0 4px }
-  .kl-dg label { display: grid; gap: 2px; font-size: 12px; color: var(--ink-2) }
+  .kl-dg { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px 12px; padding: 4px 0 }
+  .kl-dg label { display: grid; gap: 3px; font-size: 13px; color: var(--ink-2) }
+  .kl-kap { grid-column: 1 / -1; justify-self: start; min-height: 44px; padding: 0 16px; border: 1px solid var(--alan-s); border-radius: 999px; background: none; color: inherit; font: 600 14px var(--body); cursor: pointer }
   .kl.chg { background: color-mix(in srgb, var(--acc) 9%, transparent) }
-  @media (max-width: 1180px) and (min-width: 901px), (max-width: 640px) {
-    .kl { grid-template-columns: 44px minmax(0, 1fr) minmax(0, 1fr) }
-    .kl-n { grid-column: 2 / -1 }
-    .kl-t { grid-column: 2 / -1; grid-row: auto; grid-auto-flow: column; justify-content: space-between; align-items: center; padding-top: 0 }
+  @media (max-width: 1180px) and (min-width: 901px), (max-width: 700px) {
+    .kl { grid-template-columns: 44px minmax(0, 1fr); padding: 6px 0 12px }
+    .kl-ac { grid-template-columns: 56px minmax(0, 1fr) 16px; gap: 8px }
+    .kl-t { grid-column: 2; grid-template-columns: minmax(0, 1fr) auto; justify-items: start }
   }
-  @media (max-width: 460px) { .kl { grid-template-columns: 1fr 1fr; gap: 8px 10px } .kl > .sw { grid-column: 1 / -1; padding: 0 } .kl-n, .kl-t, .kl-d { grid-column: 1 / -1 } .kl-q { grid-column: 1 } .kl-p { grid-column: 2 } .xs label { width: calc(50% - 5px) } .pr { grid-template-columns: 1fr } }
-  :global(.chip) { display: inline-block; font: 600 10.5px/1.3 var(--mono); padding: 3px 8px; border-radius: 999px; border: 1px solid var(--rule); white-space: nowrap; letter-spacing: .02em }
-  :global(.chip.bad) { background: var(--bad); border-color: var(--bad); color: #fff }
-  :global(.chip.ok) { background: #2c9b62; border-color: #2c9b62; color: #fff }
+  @media (max-width: 430px) { .kl-b { grid-template-columns: minmax(0, 1fr); padding: 12px 10px } }
+  :global(.chip) { display: inline-block; font: 600 13px/1.3 var(--body); padding: 3px 9px; border-radius: 999px; border: 1px solid var(--rule); white-space: nowrap }
+  /* Durum yalnız renkle anlatılmaz: her durumun kendi işareti ve adı var */
+  :global(.chip.ok::before) { content: '✓ ' } :global(.chip.warn::before) { content: '§ ' } :global(.chip.kb::before) { content: '≈ ' } :global(.chip.bad::before) { content: '! ' } :global(.chip.off::before) { content: '– ' }
+  :global(.chip.bad) { background: #a12835; border-color: #a12835; color: #fff }
+  :global(.chip.ok) { background: #146642; border-color: #146642; color: #fff }
   :global(.chip.warn) { background: #e2b100; border-color: #e2b100; color: #1d1d1d }
   :global(.chip.off) { opacity: .7 }
-  :global(.chip.kb) { background: #5b6b8c; border-color: #5b6b8c; color: #fff }
-  .ref-st { font: 600 11px/1 var(--mono); text-transform: uppercase; letter-spacing: .05em; padding: 3px 7px; border-radius: 999px; background: color-mix(in srgb, var(--acc) 18%, transparent); color: var(--acc-ink); margin-left: 6px; vertical-align: 2px }
+  :global(.chip.kb) { background: #4b5b7c; border-color: #4b5b7c; color: #fff }
+  .ref-st { font: 600 11px/1 var(--mono); text-transform: uppercase; letter-spacing: .05em; padding: 3px 7px; border-radius: 999px; background: color-mix(in srgb, var(--acc) 14%, transparent); color: var(--acc-ink); margin-left: 6px; vertical-align: 2px }
   .ref-st.off { background: color-mix(in srgb, var(--bad) 14%, transparent); color: var(--bad) }
   .libsw small { display: block; font-size: 12px; color: var(--ink-2); font-weight: 400 }
-  .libn { display: block; font: 12px/1.45 var(--mono); color: var(--ink-2); margin-top: 4px }
+  .libn { display: block; font: 13px/1.5 var(--body); color: var(--ink-2); overflow-wrap: anywhere }
   .libn:empty { display: none }
   .libn a { color: inherit; text-decoration: underline dotted }
   .uy { margin: 10px 0 0; padding: 8px 10px 8px 26px; border-left: 3px solid #e2b100; background: color-mix(in srgb, #e2b100 12%, transparent); font-size: 12.5px; line-height: 1.45 }
   .uy li + li { margin-top: 4px }
-  .covst { font-size: 12.5px; color: var(--ink-2); margin: 4px 0 0 }
   .tur { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--rule); border: 1px solid var(--rule); margin: 14px 0 }
   .tur div { background: var(--paper); padding: 8px 10px }
   .tur dt { font: 600 11px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--ink-2) }
@@ -625,7 +655,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     .kab table.kt thead { display: none }
     .kab table.kt tr { display: grid; grid-template-columns: auto 1fr auto; gap: 2px 10px; padding: 10px 0; border-bottom: 1px solid var(--rule) }
     .kab table.kt td { border: 0; padding: 0; max-width: none; min-width: 0 }
-    .kab table.kt td:nth-child(n+3) { grid-column: 1 / -1; text-align: left }
+    .kab table.kt td:nth-child(n+2) { grid-column: 1 / -1; text-align: left }
     .kab table.kt td:nth-child(6) { grid-column: 3; grid-row: 1 }
     .kab table.kt td:nth-child(3)::before { content: attr(data-l) ': '; font-size: 11px; color: var(--ink-2) }
     .kab table.kt td:nth-child(5)::before, .kab table.kt td:nth-child(8)::before { content: attr(data-l) ': '; font-size: 11px; color: var(--ink-2) }
@@ -635,8 +665,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .ref .refg { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 10px 0 }
   .ref table { min-width: 0 }
   .ref dl div { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px solid var(--rule); padding: 5px 0; font-size: 13px }
-  .ref dd { margin: 0; font-variant-numeric: tabular-nums }
-  :global(.chip.new) { border-color: var(--acc); color: var(--acc-ink); font-size: 9.5px; padding: 1px 6px }
+  .ref dd { margin: 0; min-width: max-content; font-variant-numeric: tabular-nums } .ref dl div:last-child dd { min-width: 0 }
+  :global(.chip.new) { border-color: var(--acc); color: var(--acc-ink); font-size: 12px; padding: 1px 7px }
 
   /* --- kalibrasyon --- */
   .ktab :global(table) { width: 100%; border-collapse: collapse; font-size: 13.5px }
@@ -645,21 +675,28 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .ktab :global(th) { font: 600 11.5px var(--mono); text-transform: uppercase; color: var(--ink-2) }
 
   /* --- özet --- */
-  .total { padding: 22px; position: relative; overflow: hidden }
-  .total::after { content: ''; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, .08) 50%, transparent 60%); transform: translateX(-100%); pointer-events: none }
-  .total.flash::after { animation: shine 1s var(--ease) }
-  @keyframes shine { to { transform: translateX(100%) } }
   .total-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 10px; align-items: center; color: #a9bed3; font-size: 13.5px }
-  .total strong { display: block; font: 800 clamp(32px, 3.6vw, 50px)/1.05 var(--display); font-stretch: 112%; margin: 10px 0 2px; letter-spacing: -.02em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; color: var(--num-bp) }
   .total .cur { display: block; font: 500 14px var(--mono); color: #cfe0f1; margin: 0 0 14px }
-  .tsum { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; margin: 0; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 14px }
-  .tsum dt { font-size: 12.5px; color: #a9bed3 } .tsum dd { margin: 0; font: 600 14.5px var(--mono); font-variant-numeric: tabular-nums }
-  .pill { font: 600 11.5px var(--mono); padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, .1); white-space: nowrap; letter-spacing: .02em }
-  .pill.ok { background: #2c9b62; color: #fff } .pill.bad { background: var(--bad); color: #fff }
+  .total .cur span { white-space: nowrap }
+  .tsum { margin: 0; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 6px }
+  .tsum > div { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 14px; padding: 6px 0 }
+  .tsum dt { font-size: 14px; color: #b9cbde } .tsum dd { margin: 0 0 0 auto; text-align: right; white-space: nowrap; font: 600 15px var(--mono); font-variant-numeric: tabular-nums }
+  .pill { font: 600 13px var(--body); padding: 4px 10px; border-radius: 999px; border: 1px solid rgba(190, 215, 240, .5); background: rgba(255, 255, 255, .08); color: #eaf2fb; white-space: nowrap; letter-spacing: .02em }
+  .pill[hidden] { display: none }
+  .pill.bad { background: #a12835; border-color: #a12835 } .pill.bad::before { content: '! ' }
   .cov { border: 1px solid var(--rule); border-top: 0; padding: 14px 16px; font-size: 14px }
-  .covbar { height: 8px; background: var(--paper-2); position: relative; overflow: hidden; border-radius: 4px }
-  .covbar i { position: absolute; inset: 0 auto 0 0; width: 0; background: #2c9b62; transition: width .8s var(--ease) }
-  .cov p { margin: 10px 0 0 }
+  .cov p { margin: 0 }
+  .cov .cov-n { font-size: 16px; font-weight: 700 }
+  .cov .cov-b { margin-top: 14px; font-weight: 700 } .cov-b small { display: block; font-size: 13px; font-weight: 400; color: var(--ink-2) }
+  .covbar { display: flex; gap: 2px; height: 16px; margin: 8px 0 10px }
+  .covbar i { flex: 0 0 auto; width: 0; min-width: 0 }
+  .covbar i[data-pay=d], .cov-l .ok::before { background: #146642 }
+  .covbar i[data-pay=k], .cov-l .warn::before { background: #e2b100 }
+  .covbar i[data-pay=kb], .cov-l .kb::before { background: repeating-linear-gradient(135deg, #4b5b7c 0 5px, #7688ad 5px 8px) }
+  .cov-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px }
+  .cov-l li { display: grid; grid-template-columns: 14px minmax(0, 1fr) auto; gap: 8px; align-items: center; font-size: 14.5px }
+  .cov-l li::before { content: ''; width: 14px; height: 14px; border-radius: 3px }
+  .cov-l b { font: 600 14px var(--mono); font-variant-numeric: tabular-nums; text-align: right }
   .covd summary { cursor: pointer; color: var(--ink-2); font-size: 13px; margin-top: 8px }
   .covd p { font: 500 12.5px/1.6 var(--mono); color: var(--bad) }
   .kpi { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--rule); border-top: 0 }
@@ -684,13 +721,16 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .disclaimer p { font-size: 12px; line-height: 1.55; color: var(--ink-2); max-width: 80ch; border-top: 1px solid var(--rule); padding-top: 18px }
 
   /* --- mobil alt bar --- */
-  .dock { position: fixed; left: 10px; right: 10px; bottom: max(10px, env(safe-area-inset-bottom)); z-index: 40; display: none; align-items: center; gap: 10px; padding: 10px 10px 10px 16px; background: var(--bp); color: var(--bp-ink); border-radius: 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, .35); transform: translateY(140%); transition: transform .5s var(--ease) }
+  .dock { position: fixed; left: max(10px, env(safe-area-inset-left)); right: max(10px, env(safe-area-inset-right)); bottom: calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 40; display: none; align-items: center; gap: 10px; padding: 10px 10px 10px 16px; background: var(--bp); color: var(--bp-ink); border-radius: 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, .35); transform: translateY(140%); transition: transform .5s var(--ease) }
   .dock.show { transform: none }
+  /* Ekran klavyesi açıkken şerit çekilir; yazılan alan ve klavye üst üste gelmez */
+  .dock.yazi { transform: translateY(140%) }
   .dock > div { flex: 1; min-width: 0 }
-  .dock small { display: block; font-size: 11.5px; color: #a9bed3 }
+  .dock small { display: block; font-size: 13px; color: #a9bed3 }
   .dock b { font: 800 20px/1.1 var(--display); font-stretch: 110%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; font-variant-numeric: tabular-nums; color: var(--num-bp) }
   .dock .btn.sm { min-height: 40px; padding: 0 16px }
-  @media (max-width: 900px) { .dock { display: flex } .disclaimer { padding-bottom: 120px } }
+  @media (max-width: 900px) { .dock { display: flex } :global(body:has(#dock)) { padding-bottom: calc(86px + env(safe-area-inset-bottom, 0px)) } .engine :is(input, select, button) { scroll-margin-bottom: 110px } .oz-nav { position: static; background: none } }
+  @media (max-width: 560px) { .dock .pill { display: none } }
   @media print {
     .snav, .ticker, .dock, .toolbar, .map, .legend-k, .kl.off, :global(.nav), :global(footer) { display: none !important }
     .engine { grid-template-columns: 1fr }
@@ -704,6 +744,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   import { hesapla, bosDurum, PROJE, PROJE_SEC, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, endeksKes, kabulDeger, bolgeEndeks, kapsamFarki, SURUM, BOLGE_KAYNAK } from '../lib/asrs-motor.js';
   import { geriOdeme } from '../lib/geri-odeme.js';
   import { olay } from '../scripts/olay';
+  import { tutar } from '../scripts/tutar';
   import { KABULLER, ENDEKS_AD } from '../data/asrs-kabuller.js';
   const KABUL_REF: Record<string, any> = Object.fromEntries((KABULLER as any[]).filter((r) => /^[PX]\./.test(r[0])).map((r) => [r[0], r[4]]));
   const KABUL_BAZ: Record<string, string> = Object.fromEntries((KABULLER as any[]).filter((r) => r[12]).map((r) => [r[0], r[12]]));
@@ -741,8 +782,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   const UEN: Record<string, string> = { adet: 'pcs', ton: 't', 'kişi-gün': 'person-days', sefer: 'trips', 'araç-km': 'vehicle-km', aks: 'grid lines', delik: 'holes', ayak: 'uprights', paket: 'lump sum', 'kişi-ay': 'person-months', 'vinç-ay': 'crane-months', 'vinç': 'cranes', 'gün': 'days', 'adet-ay': 'unit-months', ay: 'months', koridor: 'aisles', 'kişi': 'people', kontrol: 'inspections', 'yıl': 'years', 'araç-ay': 'vehicle-months' };
   const U = (u: string) => (EN ? UEN[u] ?? u : u);
 
-  // Değer hemen son hâline yazılır; sayma efekti (pagefx → liveOut) yalnız görüntüdür ve yeni girdide iptal olur
-  function tween(el: Element | undefined, to: any, f: (v: any) => string) { if (el) { const t = f(to); if (el.textContent !== t) el.textContent = t; } }
+  // Değer tek seferde son hâline yazılır
+  const tween = (el: Element | undefined, to: any, f: (v: any) => string) => tutar((el as HTMLElement) || null, f(to));
 
   async function getJSON(name: string): Promise<any> {
     try {
@@ -838,7 +879,14 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       if (!p) { pinG.setAttribute('hidden', ''); $('#lok-out').textContent = Tr('Konum seçilmedi.', 'No location selected.'); return; }
       const [x, y] = toXY(p.lat, p.lon);
       pinG.removeAttribute('hidden'); pinG.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
-      $('#lok-out').textContent = `${p.il} · ${fmt(p.lat, 4)}° ${Tr('K', 'N')} · ${fmt(p.lon, 4)}° ${Tr('D', 'E')}`;
+      ilSatiri();
+    }
+    // Seçili il, ücret endeksi ve koordinat haritanın hemen üstünde tek satırda
+    function ilSatiri() {
+      const p = lok?.proje; if (!p) return;
+      const tip = el('bolge:tip')!.value, x = tip !== 'yok' ? (bolgeEndeks(tip) as any)[p.il] : null;
+      const t = `${p.il}${isN(x) ? ` · ${Tr('ücret endeksi', 'wage index')} ${fmt(x, 1)} (${Tr('Türkiye', 'Türkiye')} = 100)` : ''} · ${fmt(p.lat, 2)}° ${Tr('K', 'N')}, ${fmt(p.lon, 2)}° ${Tr('D', 'E')}`;
+      const o = $('#lok-out'); if (o.textContent !== t) o.textContent = t;
     }
     svg.addEventListener('click', (ev) => {
       const t = (ev.target as Element).closest('path') as SVGPathElement | null;
@@ -866,8 +914,12 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       if (B.tip !== tonTip) {
         tonTip = B.tip;
         map.classList.toggle('ton', B.tip !== 'yok');
+        ilSatiri();
+        $('#olcek').hidden = B.tip === 'yok';
         if (B.tip !== 'yok') {
           const E: any = bolgeEndeks(B.tip); const v = Object.values(E) as number[]; const lo = Math.min(...v), hi = Math.max(...v);
+          const ilAdi = (n: number) => Object.keys(E).find((k) => E[k] === n) || '';
+          $('#olcek [data-u="az"]').textContent = `${Tr('en düşük', 'lowest')} ${fmt(lo, 1)} ${ilAdi(lo)}`; $('#olcek [data-u="cok"]').textContent = `${Tr('en yüksek', 'highest')} ${fmt(hi, 1)} ${ilAdi(hi)}`;
           $$('.iller path', svg as any).forEach((p) => { const x = E[p.dataset.il!]; p.style.setProperty('--t', `${Math.round(8 + (62 * (x - lo)) / (hi - lo))}%`); (p.querySelector('title') as any).textContent = `${p.dataset.il} · ${fmt(x, 1)}`; });
         } else $$('.iller path', svg as any).forEach((p) => { p.style.removeProperty('--t'); (p.querySelector('title') as any).textContent = p.dataset.il!; });
       }
@@ -965,10 +1017,9 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       if (C.verili) sonGirdi = new Date();
       outs('mbas')[0].textContent = !C.toplam ? Tr('Kapsam seçilmedi', 'No scope selected') : tam ? Tr('Toplam maliyet · KDV hariç', 'Total cost · excl. VAT') : kontrolGerek && C.verili === C.toplam ? Tr('Kapsamı kontrol edilecek maliyet · KDV hariç', 'Cost with scope to confirm · excl. VAT') : Tr('Kısmi maliyet · eksik veri var · KDV hariç', 'Partial cost · data missing · excl. VAT');
       const pillTxt = tam ? Tr(`${C.toplam} KALEM FİYATLANDI`, `${C.toplam} ITEMS PRICED`) : !C.toplam ? Tr('KAPSAM YOK', 'NO SCOPE') : kontrolGerek && C.verili === C.toplam ? Tr('KAPSAM KONTROLÜ', 'CHECK SCOPE') : `${C.verili}/${C.toplam} ${Tr('VERİLİ', 'PRICED')}`;
-      [$('#o-pill'), ...outs('dockPill')].forEach((p) => { p.textContent = pillTxt; p.className = `pill ${tam ? 'ok' : 'bad'}`; });
-      ($('#cov-i') as HTMLElement).style.width = `${C.oran * 100}%`;
+      [$('#o-pill'), ...outs('dockPill')].forEach((p) => { p.textContent = pillTxt; p.className = `pill ${tam ? 'ok' : 'bad'}`; p.hidden = tam; });
       $('#cov-txt').textContent = !C.toplam ? Tr('Hiçbir kalem kapsamda değil. Hesap için en az bir kalemi açın.', 'No item is in scope. Switch on at least one item.')
-        : Tr(`${C.verili === C.toplam ? `${C.toplam} kalem fiyatlandı` : `${C.toplam} kalemden ${C.verili} tanesi fiyatlandı`}. ${top0 > 0 ? `Tutarın ${pc((C.tutarKB / top0) * 100, 0)}’i mühendislik varsayımlarına dayanıyor.` : ''}`, `${C.verili === C.toplam ? `${C.toplam} items priced` : `${C.verili} of ${C.toplam} items priced`}. ${top0 > 0 ? `${pc((C.tutarKB / top0) * 100, 0)} of the amount rests on engineering assumptions.` : ''}`);
+        : Tr(`Fiyat girilen kalem ${C.verili}/${C.toplam}`, `Items with a price ${C.verili}/${C.toplam}`);
       const ty = $('#teyit');
       ty.hidden = !R.teyit.length;
       $('ol', ty).innerHTML = R.teyit.map((x: any) => `<li><a href="#k-${x.kod}">${x.kod} ${EN ? x.r.en : x.r.ad}</a> · ${eur(x.tutar)}</li>`).join('');
@@ -976,8 +1027,12 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       uy.hidden = !R.uyarilar.length;
       uy.innerHTML = R.uyarilar.map((x: any) => `<li>${EN ? x.en : x.tr}</li>`).join('');
       $('#cov-list').textContent = C.eksik.length ? C.eksik.join(', ') : Tr('Eksik kalem yok.', 'No missing items.');
-      const sp = (n: number, t: number, a: string) => `${a}: ${n} ${Tr('kalem', 'items')}, ${Tr('tutarın', '')} ${top0 > 0 ? pc((t / top0) * 100, 0) : '—'}${Tr('’i', ' of the amount')}`.replace('  ', ' ');
-      $('#cov-st').textContent = C.verili ? `${sp(C.d, C.tutarD, DUR[DOG])} · ${sp(C.k, C.tutarK, DUR[KAY])} · ${sp(C.kb, C.tutarKB, DUR[KAB])}` : '';
+      // Fiyatın girilmiş olması ile doğrulanmış olması ayrı ölçülerdir: çubuk tutarın payını gösterir
+      ([['d', C.d, C.tutarD], ['k', C.k, C.tutarK], ['kb', C.kb, C.tutarKB]] as [string, number, number][]).forEach(([k, n, t]) => {
+        const pay = top0 > 0 ? Math.max(0, t / top0) * 100 : 0;
+        ($(`.covbar [data-pay="${k}"]`) as HTMLElement).style.width = `calc(${pay}% - 1.4px)`;
+        $(`.cov-l [data-pay="${k}"]`).textContent = C.verili ? `${pc(pay, pay > 0 && pay < 1 ? 1 : 0)} · ${n} ${Tr('kalem', 'items')}` : '—';
+      });
 
       // Basit geri dönüş
       const GO = geriOdeme({ yatirim: T.teklif.eur, alternatif: S.geri.alt, tasarruf: S.geri.tas, gider: S.geri.gid });
@@ -1069,7 +1124,6 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       for (const [k] of PROJE) (el(`p:${k}`)!.parentElement as HTMLElement).classList.toggle('is-empty', el(`p:${k}`)!.value.trim() === '' && S.kutuphane === false);
       ['k:eurTl', 'k:usdTl', 'k:kaynak'].forEach((n) => (el(n)!.parentElement as HTMLElement).classList.toggle('is-empty', el(n)!.value.trim() === ''));
       (el('k:tarih')!.parentElement as HTMLElement).classList.toggle('is-empty', !el('k:tarih')!.value);
-      if (flash) { const t = $('.total'); t.classList.remove('flash'); void t.offsetWidth; t.classList.add('flash'); }
     }
     // ------------------------------------------------ depo tipi ve kapsam
     // Tip değişince hangi kalemlerin kapanacağı gösterilir; kullanıcı onaylamadan kapsam değişmez, bedel de tamam sayılmaz.
@@ -1230,8 +1284,44 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     let basladi = false;
     form.addEventListener('input', (e) => { if (!basladi && e.isTrusted) { basladi = true; olay('tool_start', 'asrs'); } schedule(); });
     form.addEventListener('change', (e) => { schedule(); if (e.isTrusted) setTimeout(() => { const C = last?.R.kapsam; if (C) olay(!C.verili ? 'calc_error' : C.verili === C.toplam ? 'calc_valid' : 'calc_partial', 'asrs'); }, 50); });
-    // Kapalı bölümdeki bir kaleme bağlantı verilince bölüm açılır
-    const ac = (h: string) => { const t = h.length > 1 ? document.getElementById(decodeURIComponent(h.slice(1))) : null; if (!t) return; (t.closest('details.gd') as HTMLDetailsElement | null)?.setAttribute('open', ''); t.querySelector(':scope > details.gd')?.setAttribute('open', ''); };
+    // Kalem ayrıntısı: grupta tek kalem açık kalır; girilen değerler kapanınca da formda durur
+    const kalemAc = (r: HTMLElement, acik: boolean) => {
+      const b = $('.kl-ac', r), g = $('.kl-b', r);
+      if (acik) $$('.kl', r.parentElement!).forEach((o) => { if (o !== r && !$('.kl-b', o).hidden) kalemAc(o, false); });
+      b.setAttribute('aria-expanded', String(acik)); g.hidden = !acik;
+    };
+    form.addEventListener('click', (ev) => {
+      const t = ev.target as HTMLElement, ac = t.closest('.kl-ac'), kap = t.closest('.kl-kap');
+      if (!ac && !kap) return;
+      const r = t.closest<HTMLElement>('.kl')!, b = $('.kl-ac', r), y0 = b.getBoundingClientRect().top;
+      kalemAc(r, !!ac && b.getAttribute('aria-expanded') !== 'true');
+      // Üstteki kalem kapanınca satır yerinden oynamasın; kapatınca odak aynı satıra döner
+      if (ac) scrollBy({ top: b.getBoundingClientRect().top - y0, behavior: 'instant' });
+      else { b.focus({ preventScroll: true }); b.scrollIntoView({ block: 'nearest', behavior: 'instant' }); }
+    });
+    form.addEventListener('keydown', (ev) => {
+      const r = ev.key === 'Escape' ? (ev.target as HTMLElement).closest<HTMLElement>('.kl') : null;
+      if (!r || $('.kl-b', r).hidden) return;
+      kalemAc(r, false); $('.kl-ac', r).focus();
+    });
+    // Bağlantı kapalı gruptaki bir kaleme gidiyorsa grup ve kalem açılır
+    const ac = (h: string) => { const t = h.length > 1 ? document.getElementById(decodeURIComponent(h.slice(1))) : null; if (!t) return; (t.closest('details.gd') as HTMLDetailsElement | null)?.setAttribute('open', ''); t.querySelector(':scope > details.gd')?.setAttribute('open', ''); if (t.classList.contains('kl')) kalemAc(t, true); };
+    // Özet paneli: üstteki kısayollar panelin kendi kaydırmasını kullanır, altta devamı olduğu yazar
+    const oz = $('#ozet');
+    const devam = () => oz.classList.toggle('devam', oz.scrollHeight - oz.clientHeight > 40 && oz.scrollTop + oz.clientHeight < oz.scrollHeight - 24);
+    oz.addEventListener('scroll', devam, { passive: true });
+    new ResizeObserver(devam).observe($('#cats'));
+    addEventListener('resize', devam);
+    $('.oz-nav', oz).addEventListener('click', (ev) => {
+      const a = (ev.target as HTMLElement).closest('a'); if (!a) return;
+      ev.preventDefault();
+      const h = document.getElementById(a.hash.slice(1))!, yumusak: ScrollBehavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+      if (oz.scrollHeight > oz.clientHeight + 4 && getComputedStyle(oz).overflowY === 'auto') oz.scrollTo({ top: oz.scrollTop + h.getBoundingClientRect().top - oz.getBoundingClientRect().top - 56, behavior: yumusak });
+      else scrollTo({ top: scrollY + h.getBoundingClientRect().top - 150, behavior: yumusak });
+    });
+    const dockEl = document.getElementById('dock');
+    const yaziyor = () => { const a = document.activeElement as HTMLInputElement | null; dockEl?.classList.toggle('yazi', matchMedia('(pointer: coarse)').matches && !!a && form.contains(a) && a.matches('input:not([type=checkbox]):not([type=date])')); };
+    form.addEventListener('focusin', yaziyor); form.addEventListener('focusout', () => setTimeout(yaziyor, 0));
     document.addEventListener('click', (ev) => { const a = (ev.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#k-"], a[href^="#s-g-"]'); if (a && document.body.contains(form)) ac(a.hash); });
     ac(location.hash);
 

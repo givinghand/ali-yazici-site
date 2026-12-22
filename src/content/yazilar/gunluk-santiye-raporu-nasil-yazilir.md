@@ -46,6 +46,12 @@ Bugünkü vardiya, imalat ve bekleme kayıtları üç ay sonra bir hakediş ya d
 | Gecikme | Yağış 1,50 saat, beton ekibi 6 kişi (F-0412) · Vinç beklemesi 0,75 saat, kalıp ekibi 18 kişi (F-0416) |
 | Fotoğraf | F-0412 … F-0420 |
 
+Yağış gecikmesi raporda tek satırda okunur:
+
+| Saat | Neden | Etkilenen iş | Kanıt |
+|---|---|---|---|
+| 10:15–11:45 (1,50 saat) | Yağış | B blok 4. kat dökümü 12:30’a kaydı, beton ekibi 6 kişi bekledi | F-0412, döküm kontrol formu |
+
 51 kişi şöyle bulunur: kalıpta 18 + 10 − 4 = 24, diğer ekiplerde 12 + 6 + 4 + 5 = 27. Bu ekipler arasında iki listede birden adı geçen kimse yoktur; varsa o da bir kez düşülür.
 
 Bekleme saatini kişi sayısıyla çarpın: yağış 6 × 1,50 = 9,0, vinç 18 × 0,75 = 13,5 kişi-saat. O gün toplam **22,5 kişi-saat** bekleme var. Kayda "yağmur nedeniyle iş aksadı" yerine saati, ekibi ve kişi sayısını yazın. Ekibin bir bölümü başka işe geçerse hesap değişir: [vinç iki saat bekledi, peki ekip?](/yazilar/vinc-beklemesi-ve-ekip)

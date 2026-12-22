@@ -1,7 +1,7 @@
-"""Şablon ekran görüntüleri: public/sablonlar/onizleme/<ad>.webp (liste), <ad>-1…3.webp (ayrıntı sayfası).
+"""Şablon ekran görüntüleri: public/sablonlar/onizleme/<ad>.webp (liste), <ad>-1…3.webp (ayrıntı sayfası), <ad>-yakin.webp (listede başlık ve örnek satırlar).
 
 Dosyalar soffice ile PDF'e çevrilir, seçilen sayfalar kırpılıp webp yazılır; ölçüler src/data/sablon-gorsel.json'a işlenir.
-Kullanım: python3 scripts/sablon-gorsel.py [ad …]
+Kullanım: python3 scripts/sablon-gorsel.py [ad …]   ·   yalnız yakın önizlemeler: python3 scripts/sablon-gorsel.py --yakin
 """
 import json, os, re, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -24,6 +24,14 @@ SEC = {
     'eksik-kusur-listesi': [('Özet', 1), ('Mahal matrisi', .45), ('Kabul durumu', 1)],
 }
 
+# Listedeki yakın önizleme: sütun başlıkları ile ilk örnek satırlar. ad → (kaçıncı ekran görüntüsü, üst kenar, yükseklik)
+YAKIN = {
+    'hakedis-icmal-sablonu': (2, 150, 262), 'gunluk-santiye-raporu-sablonu': (1, 290, 250), 'nakit-akisi-s-egrisi-sablonu': (2, 118, 236),
+    'birim-fiyat-analizi-sablonu': (1, 310, 292), 'metraj-cetveli-sablonu': (2, 142, 290), 'beton-dokum-onay-formu': (2, 113, 272),
+    'uc-haftalik-detay-plan-sablonu': (2, 148, 268), 'kazanilmis-deger-evm-sablonu': (2, 148, 250), 'ek-is-takip-tablosu': (2, 468, 340),
+    'rfi-ve-dokuman-kayit-listesi': (3, 157, 226), 'eksik-kusur-listesi': (1, 397, 300),
+}
+
 # Sayılar ve tarihler Türkçe Excel'deki gibi görünsün
 YEREL = '''<?xml version="1.0" encoding="UTF-8"?>
 <oor:items xmlns:oor="http://openoffice.org/2001/registry" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
@@ -38,6 +46,10 @@ def kirp(im):
 def yaz(im, ad, gen=1400):
     if im.width != gen: im = im.resize((gen, round(im.height * gen / im.width)), Image.LANCZOS)
     im.save(os.path.join(ON, ad + '.webp'), 'WEBP', quality=82, method=6); return [im.width, im.height]
+
+def yakin(ad):
+    n, y, h = YAKIN[ad]; im = Image.open(os.path.join(ON, f'{ad}-{n}.webp')).convert('RGB').crop((0, y, 1240, y + h))
+    im.save(os.path.join(ON, ad + '-yakin.webp'), 'WEBP', quality=84, method=6); return [n, im.width, im.height]
 
 def isle(ad):
     with tempfile.TemporaryDirectory() as d:
@@ -56,6 +68,8 @@ def isle(ad):
 
 if __name__ == '__main__':
     secim = [a for a in sys.argv[1:] if a in SEC] or list(SEC); v = json.load(open(JS, encoding='utf8')) if os.path.exists(JS) else {}
-    with ThreadPoolExecutor(3) as h:
-        for ad, x in h.map(isle, secim): v[ad] = x; print(ad, x['ana'])
+    if '--yakin' not in sys.argv:
+        with ThreadPoolExecutor(3) as h:
+            for ad, x in h.map(isle, secim): v[ad] = x; print(ad, x['ana'])
+    for ad in secim: v[ad]['yakin'] = yakin(ad)
     json.dump({a: v[a] for a in SEC if a in v}, open(JS, 'w', encoding='utf8'), ensure_ascii=False, indent=1)

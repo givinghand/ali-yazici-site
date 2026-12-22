@@ -45,6 +45,8 @@ Overheads, profit, contingencies and VAT are added last. If the scope is unclear
 
 To see the effect of the number of aisles, we hold pallet positions and steel tonnage constant: both columns have 5,500 t of steel, 55,000 pallets, a 12,000 m² footprint and the same scope. This example assigns one stacker crane to each aisle, so the number of machines rises from 6 to 8 with the aisles.
 
+<div data-gorsel="koridor"></div>
+
 | Item | 6 aisles, 6 cranes | 8 aisles, 8 cranes | Difference |
 |---|---:|---:|---:|
 | Mechanical (cranes, rail, conveyors, stations) | €3,422,000 | €4,506,000 | +€1,084,000 |

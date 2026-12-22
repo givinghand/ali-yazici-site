@@ -2,6 +2,7 @@
 // Yapı yaklaşık birim maliyeti hesaplayıcı (TR/EN). Değerler Bakanlık tebliğinden (src/data/yapi-maliyet.ts);
 // EUR karşılığı için TCMB kuru public/data/piyasa.json'dan okunur. Hesap tarayıcıda yapılır.
 import Base from '../layouts/Base.astro';
+import '../styles/hesap.css';
 import Crumbs from './Crumbs.astro';
 import PageStage from './PageStage.astro';
 import MaliyetLinks from './MaliyetLinks.astro';
@@ -38,7 +39,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
   </header>
   </PageStage>
 
-  <section class="wrap calc" style="padding-bottom:clamp(48px,6vw,88px)">
+  <section class="wrap calc hs" data-arac="yapi-yaklasik-maliyet" style="padding-bottom:clamp(48px,6vw,88px)">
     <form id="ym" class="inputs" autocomplete="off">
       <fieldset>
         <legend>{T('Yapı', 'Building')}</legend>
@@ -55,10 +56,10 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
         <dl class="snr">{SINIRLAR.map((x) => <div><dt>{x[tr ? 'tr' : 'en'][0]}</dt><dd>{x[tr ? 'tr' : 'en'][1]} <span class="snb">{x.g.map((g) => <button type="button" data-g={g}>{g}</button>)}</span></dd></div>)}</dl>
       </fieldset>
     </form>
-    <div class="out" aria-live="polite">
+    <div class="out">
       <div class="total bp">
         <span>{T('Yaklaşık yapı maliyeti', 'Approximate building cost')} <span id="o-yil">{YIL}</span> <span id="o-kdvl"></span></span>
-        <strong id="o-total">—</strong>
+        <strong id="o-total" aria-live="polite">—</strong>
         <div class="sub2"><div><small>{T('KDV hariç', 'Excl. VAT')}</small><b id="o-net">—</b></div><div><small>{T('Birim maliyet (TL/m², KDV hariç)', 'Unit cost (TRY/m², excl. VAT)')}</small><b id="o-m2">—</b></div><div><small>{T('EUR karşılığı', 'EUR equivalent')}</small><b id="o-eur">—</b></div></div>
       </div>
       <p class="note" id="o-kars"></p>
@@ -79,10 +80,10 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
   <section class="wrap ym-tab" style="padding-bottom:clamp(64px,8vw,120px)">
     <h2>{T(`${YIL} yapı yaklaşık birim maliyetleri tablosu`, `${YIL} approximate building unit costs table`)}</h2>
     <p class="note">{T(`Değerler TL/m², KDV hariç; ${RG.gecerli} tarihinden geçerli. Örnek yapılar kısaltılmıştır, tam liste: `, `Values in TRY/m², excluding VAT, valid from ${RG.gecerli}. Example buildings are shortened; full list: `)}<a class="link" href={RG.url} target="_blank" rel="noopener">{T(`${YIL} yapı yaklaşık birim maliyetleri · ${RG.uzun} · ${RG.sayi}`, `${YIL} approximate building unit costs · ${RG.en} · no. ${RG.sayi}`)}</a>. {T('Gruba dokununca hesaba taşınır.', 'Tap a group to use it in the calculation.')}</p>
-    <div class="ym-scroll">
-      <table>
-        <thead><tr><th>{T('Sınıf', 'Class')}</th><th>{T('Grup', 'Group')}</th><th class="r">{YIL} TL/m²</th><th class="r">{ONCEKI.yil} TL/m²</th><th>{T('Örnek yapılar', 'Example buildings')}</th></tr></thead>
-        <tbody>{GRUPLAR.map((g) => <tr id={`g-${g.id}`}><td>{SINIF_AD[sinif(g.id)][tr ? 0 : 1]}</td><td><a class="gl" href={`?g=${g.id}`} data-g={g.id}>{g.id}</a></td><td class="r num">{fmt(g.tl)}</td><td class="r">{fmt(ONCEKI.tl[g.id])}</td><td>{tr ? g.tr : g.en}</td></tr>)}</tbody>
+    <div class="ym-scroll ym-sinif">
+      <table role="table">
+        <thead role="rowgroup"><tr role="row"><th role="columnheader">{T('Sınıf', 'Class')}</th><th role="columnheader">{T('Grup', 'Group')}</th><th role="columnheader" class="r">{YIL} TL/m²</th><th role="columnheader" class="r">{ONCEKI.yil} TL/m²</th><th role="columnheader">{T('Örnek yapılar', 'Example buildings')}</th></tr></thead>
+        <tbody role="rowgroup">{GRUPLAR.map((g) => <tr role="row" id={`g-${g.id}`}><td role="cell" class="c-s">{SINIF_AD[sinif(g.id)][tr ? 0 : 1]}</td><td role="cell" class="c-g"><a class="gl" href={`?g=${g.id}`} data-g={g.id}>{g.id}</a><b class="secili" hidden>{T('Seçili', 'Selected')}</b></td><td role="cell" class="r num c-y" data-y={YIL} data-b="TL/m²">{fmt(g.tl)}</td><td role="cell" class="r c-e" data-y={ONCEKI.yil} data-b="TL/m²">{fmt(ONCEKI.tl[g.id])}</td><td role="cell" class="c-o">{tr ? g.tr : g.en}</td></tr>)}</tbody>
       </table>
     </div>
     <h2 style="margin-top:56px">{T('Örnek hesaplar', 'Example calculations')}</h2>
@@ -100,27 +101,15 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
   legend { font: 800 18px/1 var(--display); padding: 0 12px 0 0 }
   label { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 15px }
   @media (max-width: 420px) { label { grid-template-columns: 1fr } }
-  .in { display: flex; align-items: center; border: 1px solid var(--rule); background: var(--paper-2); border-radius: 4px }
-  .in:focus-within { border-color: var(--acc) }
   .in select, .in input { flex: 1 1 auto; width: 0; min-height: 44px; border: 0; background: none; color: inherit; font: 500 15px var(--mono); padding: 0 10px; outline: none }
   .in input { text-align: right }
   .in select option { background: var(--paper); color: var(--ink) }
-  .in em { flex: none; font: 500 12.5px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px }
-  .err { grid-column: 1 / -1; color: var(--bad); font-size: 13.5px }
-  .in.bad { border-color: var(--bad) }
   .snr { margin: 0; font-size: 14.5px } .snr div { padding: 8px 0; border-bottom: 1px solid var(--rule) } .snr dt { font-weight: 700 } .snr dd { margin: 2px 0 0; color: var(--ink-2) }
   .snb { display: inline-flex; gap: 6px; flex-wrap: wrap; vertical-align: middle }
   .snb button { min-height: 32px; padding: 0 10px; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--acc-ink); font: 600 13px var(--mono); cursor: pointer }
   .kps { border: 1px solid var(--rule); background: var(--paper-2); padding: 12px 16px; margin: 14px 0 } .kps summary { cursor: pointer; font-weight: 700; min-height: 28px } .kps ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14.5px }
   .gl { font: 700 15px var(--mono); color: var(--acc-ink); text-underline-offset: 3px; display: inline-block; padding: 6px 0 }
   .note { font-size: 14px; color: var(--ink-2); margin: 8px 0 16px }
-  .total { padding: 28px; border-radius: 2px }
-  .total > span { color: #a9bed3; font-size: 15px }
-  .total strong { display: block; font: 800 clamp(36px, 5vw, 64px)/1.05 var(--display); font-stretch: 115%; margin: 8px 0 22px; letter-spacing: -.02em; word-break: break-word; color: var(--num-bp) }
-  .sub2 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 16px }
-  .sub2 small { display: block; color: #a9bed3; font-size: 13px }
-  .sub2 b { font: 600 16px var(--mono) }
-  @media (max-width: 520px) { .sub2 { grid-template-columns: 1fr } }
   .ym-tab h2 { font-size: clamp(26px, 3vw, 38px); margin-bottom: 8px }
   .ym-scroll { overflow-x: auto; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2) }
   table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 620px }
@@ -129,7 +118,35 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
   td.r, th.r { text-align: right; white-space: nowrap }
   td.num { font: 600 15px var(--mono); color: var(--num) }
   tbody tr:last-child td { border-bottom: 0 }
-  tbody tr.on { background: color-mix(in srgb, var(--acc) 12%, transparent) }
+  /* Seçili grup: sol işaret, "Seçili" yazısı ve bu zemine göre koyulaştırılmış renk çifti */
+  tbody tr.on { background: light-dark(#cedcd6, #14342f) }
+  tbody tr.on > td:first-child { box-shadow: inset 6px 0 0 light-dark(#075950, #6fe3d8) }
+  tbody tr.on .gl { color: light-dark(#075950, #6fe3d8) }
+  tbody tr.on .num { color: light-dark(#8c310c, #ffb491) }
+  .secili { display: inline-block; margin-left: 10px; padding: 3px 9px; border-radius: 999px; background: light-dark(#075950, #6fe3d8); color: light-dark(#ffffff, #0b1f1c); font: 700 12.5px/1.3 var(--body); white-space: nowrap }
+  .secili[hidden] { display: none }
+  .gl:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px }
+  /* Telefonda her grup kendi bloğunda: grup solda, iki yıl ve birim sağda, örnek yapılar altta */
+  @media (max-width: 700px) {
+    .ym-sinif { overflow: visible; border-radius: 12px }
+    .ym-sinif table { display: block; min-width: 0; position: relative }
+    .ym-sinif thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+    .ym-sinif tbody { display: block }
+    .ym-sinif tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 4px 16px; padding: 14px; border-bottom: 1px solid var(--rule); scroll-margin-top: 150px }
+    .ym-sinif tbody tr:last-child { border-bottom: 0 }
+    .ym-sinif td { padding: 0; border: 0 }
+    .ym-sinif .c-s { grid-area: 1 / 1; font-size: 13.5px; color: var(--ink-2) }
+    .ym-sinif .c-g { grid-area: 2 / 1; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 0 }
+    .ym-sinif .gl { font-size: 19px }
+    .ym-sinif .c-y { grid-area: 1 / 2 / span 2 } .ym-sinif .c-e { grid-area: 1 / 3 / span 2 }
+    .ym-sinif .c-y, .ym-sinif .c-e { font: 600 16px/1.35 var(--mono); font-variant-numeric: tabular-nums }
+    .ym-sinif .c-e { font-weight: 500 }
+    .ym-sinif :is(.c-y, .c-e)::before { content: attr(data-y); display: block; font: 600 13px/1.4 var(--body); color: var(--ink-2) }
+    .ym-sinif :is(.c-y, .c-e)::after { content: attr(data-b); display: block; font: 500 13px/1.4 var(--body); color: var(--ink-2) }
+    .ym-sinif .c-o { grid-column: 1 / -1; font-size: 15px; line-height: 1.5 }
+    .ym-sinif tbody tr.on { box-shadow: inset 6px 0 0 light-dark(#075950, #6fe3d8) } .ym-sinif tbody tr.on > td:first-child { box-shadow: none }
+    .ym-sinif tbody tr.on :is(.c-s, .c-y::before, .c-e::before) { color: var(--ink) }
+  }
   .ym-faq dt { font: 800 19px/1.3 var(--display); margin-top: 22px }
   .ym-faq dd { margin: 6px 0 0; max-width: 72ch; color: var(--ink-2) }
 </style>
@@ -138,6 +155,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
   import { GRUPLAR, ONCEKI, YIL, RG } from '../data/yapi-maliyet';
   import { sayiOku } from '../lib/sayi.js';
   import { olay } from '../scripts/olay';
+  import { tutar } from '../scripts/tutar';
   const EN = document.documentElement.lang === 'en';
   const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   const n0 = (n: number, d = 0) => n.toLocaleString(EN ? 'en-GB' : 'tr-TR', { maximumFractionDigits: d, minimumFractionDigits: d });
@@ -168,19 +186,19 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
       $('y-not').textContent = eski ? (EN ? `${ONCEKI.yil} values, for comparison only. The ${YIL} communiqué has applied since ${RG.gecerli}.` : `${ONCEKI.yil} bedelleri, yalnız karşılaştırma için. ${RG.gecerli} tarihinden beri ${YIL} tebliği geçerli.`) : (EN ? `Valid from ${RG.gecerli} until the ${YIL + 1} communiqué is published.` : `${RG.gecerli} tarihinden, ${YIL + 1} tebliği yayımlanana kadar geçerli.`);
       const e = $('e-a'); e.hidden = ok; e.textContent = ok ? '' : (EN ? 'Enter an area above zero, e.g. 1500.' : 'Sıfırdan büyük bir alan girin, ör. 1500.');
       a.closest('.in')!.classList.toggle('bad', !ok); a.setAttribute('aria-invalid', String(!ok));
-      $('o-total').textContent = ok ? tl(tot) : '—';
+      tutar($('o-total'), ok ? tl(tot) : '—');
       $('o-kdvl').textContent = kdv ? (EN ? `(incl. ${kdv}% VAT)` : `(KDV %${kdv} dahil)`) : (EN ? '(excl. VAT)' : '(KDV hariç)');
       $('o-yil').textContent = String(eski ? ONCEKI.yil : YIL);
       const kay = eski ? ONCEKI.rg : RG, teb = $('o-teb') as HTMLAnchorElement;
       teb.href = kay.url;
       teb.textContent = EN ? `${eski ? ONCEKI.yil : YIL} approximate building unit costs · ${kay.en} · no. ${kay.sayi} (Turkish)` : `${eski ? ONCEKI.yil : YIL} yapı yaklaşık birim maliyetleri · ${kay.uzun} · ${kay.sayi}`;
-      $('o-net').textContent = ok ? tl(net) : '—';
-      $('o-m2').textContent = tl(bf);
+      tutar($('o-net'), ok ? tl(net) : '—');
+      tutar($('o-m2'), tl(bf));
       const bas = eski ? gr.tl : ONCEKI.tl[gr.id], art = (gr.tl / ONCEKI.tl[gr.id] - 1) * 100;
       $('o-kars').textContent = ok ? (EN ? `The same building at ${eski ? YIL : ONCEKI.yil} values: ${tl(area * bas * (1 + kdv / 100))}. Group ${gr.id} rose ${n0(art, 1)}% from ${ONCEKI.yil} to ${YIL}.` : `Aynı yapı ${eski ? YIL : ONCEKI.yil} bedeliyle ${tl(area * bas * (1 + kdv / 100))}. ${gr.id} grubu ${ONCEKI.yil}’ten ${YIL}’ya %${n0(art, 1)} arttı.`) : '';
-      $('o-eur').textContent = eur && ok ? `€${n0(tot / eur)}` : '—';
+      tutar($('o-eur'), eur && ok ? `€${n0(tot / eur)}` : '—');
       $('o-kur').textContent = eur ? (EN ? `EUR at the CBRT selling rate of ${kurTarih}, ${n0(eur, 4)}${eski ? `; not the ${ONCEKI.yil} rate` : ''}.` : `EUR karşılığı ${kurTarih} tarihli TCMB döviz satış kuruyla: ${n0(eur, 4)}${eski ? `; ${ONCEKI.yil} kuru değildir` : ''}.`) : '';
-      document.querySelectorAll('.ym-tab tbody tr').forEach((tr, i) => tr.classList.toggle('on', GRUPLAR[i]?.id === gr.id));
+      document.querySelectorAll<HTMLElement>('.ym-sinif tbody tr').forEach((r, i) => { const on = GRUPLAR[i]?.id === gr.id; r.classList.toggle('on', on); r.querySelector<HTMLElement>('.secili')!.hidden = !on; const l = r.querySelector('.gl')!; if (on) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current'); });
       ($('ln-ky') as HTMLAnchorElement).search = ok ? `?a=${area}` : '';
       ($('ln-yd') as HTMLAnchorElement).search = ok ? `?a=${area}&s=${gr.id.split('.')[0]}` : '';
       try { localStorage.setItem(KEY, JSON.stringify({ g: g.value, a: a.value, k: k.value, y: y.value })); } catch {}

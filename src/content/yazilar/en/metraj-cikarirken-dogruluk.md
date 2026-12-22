@@ -29,11 +29,11 @@ In a good take-off sheet every row should be traceable: **drawing no., grid/floo
 
 Let two people measure the same wall. It is 6.00 m long and 2.80 m high with a 1.00 × 2.20 m door. The second person finds a wall face of 16.74 m².
 
-| Line | Calculation | First measurement | Second measurement |
-|---|---|---:|---:|
-| Gross wall | 6.00 × 2.80 | 16.80 m² | 16.74 m² |
-| Deduction (door) | 1.00 × 2.20 | −2.20 m² | −2.20 m² |
-| **Net wall** | gross − deduction | **14.60 m²** | **14.54 m²** |
+| Item | Calculation | Unit | First measurement | Second measurement | Difference |
+|---|---|---|---:|---:|---:|
+| Gross wall | 6.00 × 2.80 | m² | 16.80 | 16.74 | −0.06 |
+| Deduction (door) | 1.00 × 2.20 | m² | −2.20 | −2.20 | 0.00 |
+| **Net wall** | gross − deduction | m² | **14.60** | **14.54** | **−0.06** |
 
 The difference is 0.06 m², or 0.4%. If the acceptance limit is 1%, the line passes; if it did not, you would go back to the drawing instead of taking the average.
 

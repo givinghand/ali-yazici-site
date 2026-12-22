@@ -1,5 +1,5 @@
 ---
-// Sesli dinleme çubuğu: yazı ve makale sayfalarının başında, okurken üstte sabit kalır.
+// Sesli dinleme çubuğu: yazı ve makale sayfalarının başında içerik akışında durur; dinlerken üstte tek satıra iner.
 // Ses tarayıcının konuşma sentezinden gelir (scripts/listen.ts); desteklenmeyen tarayıcıda gizli kalır.
 // read: okunacak öğelerin seçicileri, sırasıyla (başlık, özet, gövde…).
 import { tt, type Lang } from '../i18n';
@@ -17,12 +17,12 @@ const T = tt(lang);
       <span class="ls-track" aria-hidden="true"><i></i></span>
     </div>
     <div class="ls-ctl">
+      <button type="button" class="ls-tbl" aria-pressed="false" aria-label={T('Tabloları satır satır oku', 'Read tables row by row')} hidden>{T('Tablolar', 'Tables')}</button>
       <button type="button" class="ls-step ls-back" aria-label={T('Önceki paragraf', 'Previous paragraph')} disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 5.5v13L9 12z"/></svg></button>
       <button type="button" class="ls-step ls-fwd" aria-label={T('Sonraki paragraf', 'Next paragraph')} disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 5.5v13L15 12z"/></svg></button>
       <button type="button" class="ls-rate" aria-label={T('Okuma hızı', 'Playback speed')}>1×</button>
       <button type="button" class="ls-stop" aria-label={T('Durdur', 'Stop')} hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5h11v11h-11z"/></svg></button>
     </div>
   </div>
-  <button type="button" class="ls-tbl" aria-pressed="false" hidden>{T('Tabloları satır satır oku', 'Read tables row by row')}</button>
   <p class="ls-note" hidden data-l-noengine={T('Tarayıcı sesli okumayı başlatamadı. Başka bir tarayıcıda (Chrome, Edge, Safari) deneyebilirsiniz.', 'The browser could not start reading aloud. Try another browser (Chrome, Edge, Safari).')} data-l-novoice={T('Bu cihazda Türkçe ses bulunamadı; tarayıcı varsayılan sesle okuyor.', 'No English voice was found on this device; the browser default voice is used.')}></p>
 </div>

@@ -29,11 +29,11 @@ Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi ku
 
 Aynı duvarı iki kişi ölçsün. Duvar 6,00 m boyunda ve 2,80 m yüksekliğinde, içinde 1,00 × 2,20 m bir kapı var. İkinci ölçümde duvar yüzeyi 16,74 m² bulunuyor.
 
-| Satır | Hesap | Birinci ölçüm | İkinci ölçüm |
-|---|---|---:|---:|
-| Brüt duvar | 6,00 × 2,80 | 16,80 m² | 16,74 m² |
-| Düşülecek kapı boşluğu (minha) | 1,00 × 2,20 | −2,20 m² | −2,20 m² |
-| **Net duvar** | brüt − minha | **14,60 m²** | **14,54 m²** |
+| Poz | İşlem | Birim | Birinci ölçüm | İkinci ölçüm | Fark |
+|---|---|---|---:|---:|---:|
+| Brüt duvar | 6,00 × 2,80 | m² | 16,80 | 16,74 | −0,06 |
+| Kapı boşluğu (minha) | 1,00 × 2,20 | m² | −2,20 | −2,20 | 0,00 |
+| **Net duvar** | brüt − minha | m² | **14,60** | **14,54** | **−0,06** |
 
 Fark 0,06 m², yani %0,4. Kabul sınırı %1 ise satır geçer; geçmeseydi paftaya dönülür, ortalama alınmazdı.
 

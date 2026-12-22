@@ -47,6 +47,12 @@ A daily site report should show who was on site, what they completed and why any
 | Delays | Rain 1.50 h, concrete crew of 6 (F-0412) · Crane waiting 0.75 h, formwork crew of 18 (F-0416) |
 | Photos | F-0412 … F-0420 |
 
+The rain delay reads as one line of the report:
+
+| Time | Cause | Work affected | Evidence |
+|---|---|---|---|
+| 10:15–11:45 (1.50 h) | Rain | Block B level 4 pour moved to 12:30, concrete crew of 6 waited | F-0412, pre-pour check form |
+
 The 51 people are found like this: formwork 18 + 10 − 4 = 24, other crews 12 + 6 + 4 + 5 = 27. Nobody in these crews appears on two lists; if someone did, they would also be subtracted once.
 
 Multiply the waiting time by the number of people: rain 6 × 1.50 = 9.0, crane 18 × 0.75 = 13.5 person-hours. Waiting that day came to **22.5 person-hours**. Instead of "work was disrupted by rain", write the time, the crew and the number of people. The sum changes if part of the crew moves to other work: [the crane waited two hours, what about the crew?](/en/posts/crane-waiting-time-and-crew)

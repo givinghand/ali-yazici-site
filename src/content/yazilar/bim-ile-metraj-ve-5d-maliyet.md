@@ -29,6 +29,8 @@ BIM (Yapı Bilgi Modellemesi), üç boyutlu yapı modelini miktar, malzeme ve ko
 
 Örnek döşeme 12,00 × 8,00 m. A revizyonunda kalınlık 15 cm. B revizyonunda kalınlık 18 cm'ye çıkıyor ve 2,00 × 1,50 m'lik bir şaft açılıyor. Şaft mimari modelde var, ama statik modeldeki döşemeye boşluk olarak işlenmemiş.
 
+<div data-gorsel="doseme"></div>
+
 | Kalem | A: model | A: elle | B: model | B: elle | B farkı |
 |---|---:|---:|---:|---:|---:|
 | Döşeme alanı (m²) | 96,00 | 96,00 | 96,00 | 93,00 | +3,00 |

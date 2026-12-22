@@ -50,6 +50,13 @@ Follow the whole chain on the stair reinforcement drawing *PRJ-STR-DWG-B1-0102*:
 | 6 September | **All 3 copies of revision A withdrawn** | Line A "superseded", withdrawal noted |
 | 7 September | The crew signs for the copy of B | RFI-001 tracking entry **closed** |
 
+At the end of the chain the register holds two separate facts:
+
+| Revision | Document status | Distribution status |
+|---|---|---|
+| A | **SUPERSEDED**, replaced by B | 3 of 3 copies withdrawn |
+| B | For construction | Received on 7 September, list signed |
+
 In this example the tracking entry stays open until distribution is complete: if one of the three copies of A is still on site, the entry does not close. If your contract closes an RFI with the reply, use two status columns, "Answered" and "Applied on site". The two sheets of the template make this link: the number in the RFI log goes into the "Related RFI" column of the document register.
 
 ## 7. Common data environment

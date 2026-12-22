@@ -45,6 +45,8 @@ Genel gider, kâr, beklenmeyen giderler ve KDV en sona eklenir. Kapsam belirsizs
 
 Koridor sayısının etkisini görmek için palet yeri sayısını ve çelik tonajını sabit tutuyoruz: iki sütunda da çelik 5.500 t, kapasite 55.000 palet, taban 12.000 m² ve kapsam aynıdır. Bu örnekte her koridora bir istif makinesi ayrıldığı için koridorla birlikte makine sayısı da 6'dan 8'e çıkar.
 
+<div data-gorsel="koridor"></div>
+
 | Kalem | 6 koridor, 6 makine | 8 koridor, 8 makine | Fark |
 |---|---:|---:|---:|
 | Mekanik (istif makinesi, ray, konveyör, istasyon) | 3.422.000 € | 4.506.000 € | +1.084.000 € |

@@ -12,6 +12,8 @@ const mon = (ym: string) => { const [y, m] = ym.split('-').map(Number); return y
 const years = Array.from({ length: Y1 - Y0 }, (_, i) => Y0 + i);
 const keys = loc(lang, { site: 'Saha', tender: 'İhale', office: 'Teknik ofis', quality: 'Kalite', today: 'Bugün' }, { site: 'Site', tender: 'Tender', office: 'Technical office', quality: 'Quality', today: 'Today' });
 const mo = T('ay', 'mo');
+const ayYil = (ym: string, month: 'short' | 'long') => new Intl.DateTimeFormat(lang === 'ar' ? 'ar-u-nu-latn' : lang, { month, year: 'numeric', timeZone: 'UTC' }).format(new Date(`${ym}-01T00:00:00Z`));
+const cift = (e: any, ay: 'short' | 'long' = 'short') => `${ayYil(e.start, ay)} – ${e.end ? ayYil(e.end, ay) : T('sürüyor', 'ongoing')}`;
 const rows = ex.map((e: any, k: number) => ({ e, k })).reverse();
 const yy = (s: string | null) => (s ? `’${s.slice(2, 4)}` : T('bugün', 'now'));
 ---
@@ -21,8 +23,8 @@ const yy = (s: string | null) => (s ? `’${s.slice(2, 4)}` : T('bugün', 'now')
     const l = pos(e.start), r = pos(e.end || NOW) + 100 / 72;
     const n = mon(e.end || NOW) - mon(e.start) + 1;
     return (
-      <a class:list={['g-row', e.fn]} href={`#p-${k}`} style={`--i:${i}`}>
-        <div class="g-lab"><b>{e.org}</b><small>{e.role}</small></div>
+      <a class:list={['g-row', e.fn]} href={`#p-${k}`} aria-label={`${e.org}, ${e.role}, ${cift(e, 'long')}, ${n} ${mo}`} style={`--i:${i}`}>
+        <div class="g-lab"><b>{e.org}</b><small dir="auto">{e.role}</small><small class="g-when" dir="auto">{cift(e)} · {n} {mo}</small></div>
         <div class="g-track">
           <span class:list={['g-bar', e.fn, { now: !e.end }]} data-s style={`--l:${l}%;--w:${r - l}%;--s:0;--d:${i * 0.12}s`}>
             <em>{r - l > 14 && `${yy(e.start)}–${yy(e.end)} · `}{n} {mo}</em>

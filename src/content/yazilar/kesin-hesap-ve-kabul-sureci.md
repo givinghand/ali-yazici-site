@@ -13,7 +13,7 @@ Taşeron düzeltmeyi tamamlayabilir. Kontrol ekibi henüz incelemediyse kaydı �
 
 Son imalattan sonra saha ekibi eksikleri giderirken teknik ofis kesin miktarları mutabakata hazırlar. İki iş aynı haftalarda yürür.
 
-## 1. Geçici kabule hazırlık
+## 1. Geçici kabul
 
 İş tamamlanmadan haftalar önce bir **ön kontrol** yapılmalı: proje ve şartnameye göre eksik kalan, kusurlu ya da belgesi tamamlanmamış imalatlar listelenir. Bu listeyi kabul heyetinden önce yüklenici kendisi çıkarmalıdır.
 
@@ -31,7 +31,7 @@ Biri kapanmış, biri onay bekleyen iki örnek kayıt:
 | Tanım | Duvar seramiğinde çatlak karo | Pencere denizliği silikonu eksik |
 | Sorumlu | Seramik taşeronu | Doğrama taşeronu |
 | Hedef tarih | 02.10.2026 | 05.10.2026 |
-| Fotoğraf | F-1182 (önce), F-1207 (sonra) | F-1183 (önce), F-1215 (sonra) |
+| Kapanış kanıtı | F-1182 (önce), F-1207 (sonra) | F-1183 (önce), F-1215 (sonra) |
 | Doğrulayan | Kontrol mühendisi | – |
 | Kapanış tarihi | 01.10.2026 | – |
 | Durum | **Onaylandı** | **Giderildi, onay bekliyor** |
@@ -55,7 +55,7 @@ Tipik bir kesin hesap dosyası şunları içerir:
 
 Dosyanın her kaleminde ilgili onay yazısının numarasını verin.
 
-## 5. Kesin kabul ve teminat
+## 5. Kesin kabul
 
 Kamu işlerinde geçici kabulden sonra bir **garanti (bakım) süresi** başlar; bu süre sonunda kesin kabul yapılır. Teminatın kalanı kendiliğinden ödenmez; kabul kaydını, SGK ve vergi belgelerini ve sözleşmedeki diğer iade koşullarını birlikte kontrol edin. Bu dönemde ortaya çıkan kusurların giderilmesi yüklenicinin sorumluluğundadır. Garanti süresi boyunca bakım ve kusur kayıtlarını tutmak, kesin kabulü hızlandırır.
 

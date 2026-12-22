@@ -31,13 +31,14 @@ const ilgili = (t: any) => { const d = sade(t[k][1]); return TERMS.filter((o) =>
   </header>
   </PageStage>
   <section class="wrap gl" style="padding-bottom:clamp(64px,8vw,120px)">
-    <label class="psearch"><span class="sr">{T('Sözlükte ara', 'Search the glossary')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#terms" placeholder={T('Terim ara: hakediş, RFI, WBS…', 'Search terms: payment, RFI, WBS…')} autocomplete="off" /></label>
-    <div class="psearch-none" role="status" hidden>
+    <label class="psearch gl-ara"><span class="sr">{T('Sözlükte ara', 'Search the glossary')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#terms" placeholder={T('Terim ara: hakediş, RFI, WBS…', 'Search terms: payment, RFI, WBS…')} autocomplete="off" /></label>
+    <div class="ara-durum" data-for="#terms" data-birim={T('terim', 'terms')} data-birim1="term"><b role="status">{T(`Toplam ${TERMS.length} terim`, `All ${TERMS.length} terms`)}</b><button type="button" data-is="konu" hidden>{T('Tüm konularda ara', 'Search all topics')}</button><button type="button" data-is="sil" hidden>{T('Aramayı temizle', 'Clear search')}</button></div>
+    <div class="psearch-none" hidden>
       <p>{T('Bu yazımla kayıt bulamadık. Kısaltmayı veya kelimenin yalnız bir bölümünü deneyin.', 'We found no entry for this spelling. Try the abbreviation or just part of the word.')}</p>
       <ul><li><a class="link" href={href('/yazilar', lang)}>{T('Yazılar', 'Posts')}</a></li><li><a class="link" href={href('/rehber', lang)}>{T('Rehber', 'Guide')}</a></li><li><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a></li></ul>
     </div>
-    <nav class="gl-nav" aria-label={T('Bölümler', 'Sections')}>{GROUPS.map((g) => <a href={`#${g.id}`}>{g[k]}</a>)}</nav>
-    <div id="terms">
+    <nav class="gl-nav" aria-label={T('Bölümler', 'Sections')}>{GROUPS.map((g) => <a href={`#${g.id}`} data-g={g.id}>{g[k]} <small>{sorted(g.id).length}</small></a>)}</nav>
+    <div id="terms" data-liste data-toplam={TERMS.length}>
       {GROUPS.map((g) => (
         <section class="gl-g" aria-labelledby={g.id}>
           <h2 id={g.id}>{g[k]}</h2>

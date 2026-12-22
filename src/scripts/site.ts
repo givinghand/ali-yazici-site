@@ -5,17 +5,32 @@ import { stage } from './stage';
 import { flyStage } from './flystage';
 import { edu, certs } from './edu';
 import { autoReveal, sectionGates, subnav, filterInk, liveOut, wideTables, postImages } from './pagefx';
-import { prose, readMeter, calcFx, overlay, settle } from './readfx';
+import { prose, readMeter, sonBolum, calcFx, toast } from './readfx';
+import { buyut } from './buyut';
+import { kontrol } from './kontrol';
 import { listen } from './listen';
 import { approach, tlFollow } from './homefx';
 import { landing } from './landing';
-import { kayit, puan } from '../lib/ara';
+import { kayit, puan, sira, yerler } from '../lib/ara';
 import { olay } from './olay';
 import { kaydirinca, simdi, degisken } from './kare';
 import { uyku } from './uyku';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Hızlı kaydırmada ve içindekilerden atlamada giriş geçişleri beklemez; metin hemen görünür (stil: global.css .hizli)
+let bas = 0, basT = 0, onceki = 0, hizliId = 0;
+addEventListener('scroll', () => {
+  const t = performance.now(), y = scrollY;
+  if (t - basT > 220) { bas = onceki; basT = t; }
+  onceki = y;
+  if (Math.abs(y - bas) < innerHeight * 0.6) return;
+  bas = y; basT = t;
+  document.documentElement.classList.add('hizli');
+  clearTimeout(hizliId);
+  hizliId = window.setTimeout(() => document.documentElement.classList.remove('hizli'), 600);
+}, { passive: true });
 
 function reveal() {
   const els = [...document.querySelectorAll<HTMLElement>('.rv')];
@@ -49,15 +64,8 @@ function count(el: HTMLElement) {
   el.dataset.done = '1';
   const to = +(el.dataset.to || 0), dec = +(el.dataset.dec || 0);
   const fmt = (v: number) => (dec ? v.toFixed(dec).replace('.', /^(tr|de|fr|es|ru)$/.test(document.documentElement.lang) ? ',' : '.') : String(Math.round(v)));
-  // Metin her zaman gerçek değerdir; sayma yalnız görüntüde akar (readfx.ts → overlay)
+  // Sayı ilk anda son değerindedir; ara değer gösterilmez
   el.textContent = fmt(to);
-  if (reduce()) return;
-  const t0 = performance.now(), d = 1600;
-  const step = (now: number) => {
-    const k = Math.min(1, (now - t0) / d), e = 1 - Math.pow(1 - k, 4);
-    if (k < 1) { overlay(el, fmt(to * e)); requestAnimationFrame(step); } else settle(el);
-  };
-  requestAnimationFrame(step);
 }
 
 function typer() {
@@ -81,15 +89,32 @@ function typer() {
 function nav() {
   const n = document.querySelector<HTMLElement>('.nav');
   if (!n) return;
-  const btn = n.querySelector<HTMLElement>('.menu-btn');
-  btn?.addEventListener('click', () => {
-    const o = n.classList.toggle('open');
+  const btn = n.querySelector<HTMLElement>('.menu-btn')!, ul = n.querySelector<HTMLElement>('#ana-menu')!;
+  const dar = matchMedia('(max-width: 900px)');
+  // Dar ekranda kapalı liste odak ve okuyucu sırasından çıkar (inert); açılınca odak ilk bağlantıya gider
+  const set = (o: boolean, odak = false) => {
+    n.classList.toggle('open', o);
     document.documentElement.classList.toggle('open-menu', o);
+    ul.toggleAttribute('inert', dar.matches && !o);
     btn.setAttribute('aria-expanded', String(o));
     btn.setAttribute('aria-label', (o ? btn.dataset.kapat : btn.dataset.ac) || '');
-  });
-  n.querySelectorAll('ul a').forEach((a) => a.addEventListener('click', () => { n.classList.remove('open'); document.documentElement.classList.remove('open-menu'); btn?.setAttribute('aria-expanded', 'false'); btn?.setAttribute('aria-label', btn.dataset.ac || ''); }));
-  document.documentElement.classList.remove('open-menu');
+    if (o) ul.querySelector<HTMLElement>('a')?.focus({ preventScroll: true });
+    else if (odak) btn.focus();
+  };
+  set(false);
+  btn.onclick = () => set(!n.classList.contains('open'));
+  const uyum = () => set(false);
+  const esc = (e: KeyboardEvent) => { if (e.key === 'Escape' && n.classList.contains('open')) set(false, true); };
+  dar.addEventListener('change', uyum);
+  document.addEventListener('keydown', esc);
+  cleanups.push(() => { dar.removeEventListener('change', uyum); document.removeEventListener('keydown', esc); });
+  n.querySelectorAll('#ana-menu a').forEach((a) => a.addEventListener('click', () => set(false)));
+  // Telefon menüsünde alt başlıklar satırın yanındaki düğmeyle açılır; bağlantının kendisi sayfaya gider
+  n.querySelectorAll<HTMLElement>('.dd-t').forEach((b) => b.addEventListener('click', () => {
+    const li = b.closest('li')!, o = !li.classList.contains('acik');
+    ul.querySelectorAll('li.acik').forEach((x) => { x.classList.remove('acik'); x.querySelector('.dd-t')?.setAttribute('aria-expanded', 'false'); });
+    li.classList.toggle('acik', o); b.setAttribute('aria-expanded', String(o));
+  }));
   const dark = [...document.querySelectorAll<HTMLElement>('[data-nav-dark]')];
   const check = () => {
     const y = 34, ust = dark.some((d) => { const r = d.getBoundingClientRect(); return r.top <= y && r.bottom >= y; });
@@ -135,60 +160,174 @@ function spy() {
   cleanups.push(() => io.disconnect());
 }
 
-function filters() {
-  // kategori düğmeleri + arama kutusu birlikte süzer
-  const apply = (target: Element) => {
-    const bar = document.querySelector<HTMLElement>(`.filters[data-for="#${target.id}"]`);
-    const cat = bar?.querySelector<HTMLElement>('[aria-pressed="true"]')?.dataset.f || '';
-    const inp = document.querySelector<HTMLInputElement>(`[data-search="#${target.id}"]`);
-    const q = (inp?.value || '').trim();
-    let n = 0;
-    const items = [...target.querySelectorAll<HTMLElement>('[data-cat]')];
-    const puanlar = items.map((it) => (cat && it.dataset.cat !== cat ? 0 : puan((it as any).ara ??= kayit(it.dataset.q || it.textContent || '', it.dataset.ad || ''), q)));
-    // Türkçe harfiyle birebir eşleşen kayıt varsa yalnız onlar gösterilir (kür yazınca döviz kuru gelmez)
-    const tam = /[çğıöşüâî]/i.test(q) && puanlar.some((p) => p > 1);
-    items.forEach((it, i) => {
-      const p = puanlar[i], ok = p > (tam ? 1 : 0);
-      it.hidden = !ok; it.style.order = q && p === 3 ? '-1' : '';
-      if (ok) { n++; it.classList.add('in'); }
-    });
-    target.querySelectorAll<HTMLElement>('.gl-g').forEach((g) => {
-      const acik = [...g.querySelectorAll<HTMLElement>('[data-cat]:not([hidden])')];
-      g.hidden = !acik.length; g.style.order = acik.some((x) => x.style.order === '-1') ? '-1' : '';
-    });
-    const none = document.querySelector<HTMLElement>('.psearch-none');
-    if (none) none.hidden = n > 0;
-  };
-  document.querySelectorAll<HTMLElement>('.filters').forEach((bar) => {
-    const target = document.querySelector(bar.dataset.for!)!;
-    bar.addEventListener('click', (e) => {
-      const b = (e.target as HTMLElement).closest('button');
-      if (!b) return;
-      bar.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-      apply(target);
-    });
-  });
-  document.querySelectorAll<HTMLInputElement>('[data-search]').forEach((inp) => {
-    const target = document.querySelector(inp.dataset.search!)!;
-    inp.addEventListener('input', () => apply(target));
+// Eşleşen sözcükleri <mark> ile gösterir; sorgu değişince eski işaretler sökülür
+function vurgula(el: HTMLElement, q: string) {
+  el.querySelectorAll('mark').forEach((m) => { const p = m.parentNode!; m.replaceWith(...m.childNodes); p.normalize(); });
+  if (!q) return;
+  const gez = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), ds: Text[] = [];
+  while (gez.nextNode()) if (!(gez.currentNode.parentElement as Element).closest('svg, .sr')) ds.push(gez.currentNode as Text);
+  ds.forEach((d) => {
+    const t = d.data, y = yerler(t, q);
+    if (!y.length) return;
+    const f = document.createDocumentFragment();
+    let son = 0;
+    y.forEach(([a, b]) => { const m = document.createElement('mark'); m.textContent = t.slice(a, b); f.append(t.slice(son, a), m); son = b; });
+    f.append(t.slice(son));
+    d.replaceWith(f);
   });
 }
 
-// Özet metni kaydırdıkça kelime kelime aydınlanır; zaman çizgisi kaydırdıkça dolar
+// Yazı arşivi, sözlük ve yayın listesi: konu seçimi ile arama kutusu birlikte süzer.
+// Sorgu, konu ve sonuç sayısı tek satırda yazılır (.ara-durum). Yazıdan geri dönünce süzme ve konum korunur.
+function filters() {
+  const root = document.documentElement, tr = root.lang === 'tr';
+  const yol = location.pathname, yaziMi = /\/(yazilar|posts|sozluk|glossary)\/./.test(yol);
+  const KEY = 'ay-arsiv';
+  const listeler = [...document.querySelectorAll<HTMLElement>('[data-liste]')];
+  try { if (!yaziMi && !listeler.length) sessionStorage.removeItem(KEY); } catch {}
+  const kur = (target: HTMLElement, sakla: boolean) => {
+    const bar = document.querySelector<HTMLElement>(`.filters[data-for="#${target.id}"]`);
+    const sec = document.querySelector<HTMLSelectElement>(`select[data-konu="#${target.id}"]`);
+    const inp = document.querySelector<HTMLInputElement>(`[data-search="#${target.id}"]`);
+    const durum = document.querySelector<HTMLElement>(`.ara-durum[data-for="#${target.id}"]`);
+    const dizin = [...document.querySelectorAll<HTMLElement>(`[data-dizin="#${target.id}"] > li`)];
+    const items = [...target.querySelectorAll<HTMLElement>('[data-cat]')];
+    const gruplar = [...target.querySelectorAll<HTMLElement>('.gl-g')];
+    const kayitlar = items.map((it) => kayit(it.dataset.q || it.textContent || '', it.dataset.ad || ''));
+    const none = document.querySelector<HTMLElement>('.psearch-none');
+    const cat = () => (sec ? sec.value : bar?.querySelector<HTMLElement>('[aria-pressed="true"]')?.dataset.f || '');
+    const apply = () => {
+      const c = cat(), q = (inp?.value || '').trim();
+      const puanlar = items.map((it, i) => (c && it.dataset.cat !== c ? 0 : puan(kayitlar[i], q)));
+      // Türkçe harfiyle birebir eşleşen kayıt varsa yalnız onlar gösterilir (kür yazınca döviz kuru gelmez)
+      const tam = /[çğıöşüâî]/i.test(q) && puanlar.some((p) => p > 1);
+      let n = 0;
+      items.forEach((it, i) => {
+        const ok = puanlar[i] > (tam ? 1 : 0);
+        it.hidden = !ok;
+        if (ok) { n++; it.classList.add('in'); }
+        const d = dizin.find((x) => x.dataset.i === String(i)); if (d) d.hidden = !ok;
+        vurgula(it, ok ? q : '');
+      });
+      if (gruplar.length) {
+        // Tam terim önce, sonra başlıkta geçenler, en son yalnız açıklamada geçenler; sorgu silinince eski sıra döner
+        const s = new Map(items.map((it, i) => [it, q ? sira(it.dataset.ad || '', q) * 1000 + i : i]));
+        const enIyi = (g: HTMLElement) => Math.min(9e9, ...[...g.querySelectorAll<HTMLElement>('[data-cat]:not([hidden])')].map((x) => s.get(x)!));
+        const g2 = [...gruplar].sort((a, b) => (q ? enIyi(a) - enIyi(b) : 0));
+        g2.forEach((g) => {
+          target.append(g);
+          const kap = g.querySelector('dl')!;
+          [...kap.children].sort((a, b) => s.get(a as HTMLElement)! - s.get(b as HTMLElement)!).forEach((x) => kap.append(x));
+          const say = g.querySelectorAll('[data-cat]:not([hidden])').length;
+          g.hidden = !say;
+          const a = document.querySelector<HTMLAnchorElement>(`.gl-nav a[data-g="${g.getAttribute('aria-labelledby')}"]`);
+          if (a) {
+            a.querySelector('small')!.textContent = String(say);
+            if (say) { a.href = `#${a.dataset.g}`; a.removeAttribute('aria-disabled'); } else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); }
+          }
+        });
+      }
+      const ad = c ? (sec ? sec.selectedOptions[0].dataset.ad || c : c) : '';
+      if (durum) {
+        const say = `${n} ${tr ? durum.dataset.birim : n === 1 ? durum.dataset.birim1 : durum.dataset.birim}`;
+        const parca = [q && `“${q}”`, ad, q || c ? say : `${tr ? 'Toplam' : 'All'} ${say}`].filter(Boolean).join(' · ');
+        durum.querySelector('b')!.textContent = parca + (q && !c && target.dataset.toplam ? (tr ? ` (toplam ${target.dataset.toplam} içinde)` : ` (out of ${target.dataset.toplam})`) : '');
+        durum.querySelector<HTMLElement>('[data-is=konu]')!.hidden = !c || !(q || !n);
+        durum.querySelector<HTMLElement>('[data-is=sil]')!.hidden = !q;
+      }
+      if (none) none.hidden = n > 0;
+      if (sakla) {
+        const u = new URLSearchParams(); if (q) u.set('q', q); if (c) u.set('konu', c);
+        const son = u.toString();
+        if (location.search.slice(1) !== son) history.replaceState(history.state, '', yol + (son ? `?${son}` : '') + location.hash);
+        try { sessionStorage.setItem(KEY, JSON.stringify({ yol, q, c })); } catch {}
+      }
+    };
+    bar?.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest('button');
+      if (!b) return;
+      bar.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      apply();
+    });
+    sec?.addEventListener('change', apply);
+    inp?.addEventListener('input', apply);
+    durum?.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-is]');
+      if (!b) return;
+      if (b.dataset.is === 'konu') { if (sec) sec.value = ''; } else if (inp) inp.value = '';
+      apply(); inp?.focus({ preventScroll: true });
+    });
+    if (sakla) {
+      // Önce adres, yoksa bu sekmede bir yazıdan dönülmüşse son süzme
+      const u = new URLSearchParams(location.search);
+      let q = u.get('q') || '', c = u.get('konu') || '', y = 0;
+      try { const o = JSON.parse(sessionStorage.getItem(KEY) || 'null'); if (o?.yol === yol) { y = o.y || 0; if (!q && !c) { q = o.q || ''; c = o.c || ''; } } } catch {}
+      if (inp && q) inp.value = q;
+      if (sec && c) { sec.value = c; if (sec.selectedIndex < 0) sec.value = ''; }
+      apply();
+      if (y && !location.hash) requestAnimationFrame(() => scrollTo({ top: y, behavior: 'instant' }));
+      target.closest('section')!.addEventListener('click', (e) => {
+        if (!(e.target as HTMLElement).closest('a[href]')) return;
+        try { const o = JSON.parse(sessionStorage.getItem(KEY) || '{}'); o.y = Math.round(scrollY); sessionStorage.setItem(KEY, JSON.stringify(o)); } catch {}
+      }, true);
+    }
+  };
+  const hedef = new Set<HTMLElement>();
+  document.querySelectorAll<HTMLElement>('.filters').forEach((b) => { const t = document.querySelector<HTMLElement>(b.dataset.for!); if (t) hedef.add(t); });
+  listeler.forEach((l) => hedef.add(l));
+  hedef.forEach((t) => kur(t, t.hasAttribute('data-liste')));
+}
+
+// Rehber: yapışkan aşama dizini, son açılan kaynak ve son ziyaret edilen aşama
+function rehber() {
+  const dizin = document.querySelector<HTMLDetailsElement>('.gd-dizin');
+  if (!dizin) return;
+  const KEY = 'ay-rehber', tr = document.documentElement.lang === 'tr';
+  const oku = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
+  const yaz = (o: object) => { try { localStorage.setItem(KEY, JSON.stringify({ ...oku(), ...o })); } catch {} };
+  const bolum = [...document.querySelectorAll<HTMLElement>('.gd-s')];
+  const ad = (s: HTMLElement) => s.querySelector('h2')!;
+  const bag = [...dizin.querySelectorAll<HTMLAnchorElement>('a')];
+  const su = dizin.querySelector<HTMLElement>('summary b')!;
+  const eski = oku();
+  const isaret = (el: Element, t: string) => { const m = document.createElement('small'); m.className = 'gd-son-i'; m.textContent = t; el.append(m); };
+  // Dil değişince adres değişir ama aşama aynıdır; kaynak yalnız kendi dilinde işaretlenir
+  const kaynak = eski.url ? document.querySelector<HTMLAnchorElement>(`.gd-s a[href="${CSS.escape(eski.url).replace(/\\\//g, '/')}"]`) : null;
+  if (kaynak) { kaynak.classList.add('son'); isaret(kaynak, tr ? 'Son açtığınız' : 'Last opened'); }
+  if (eski.asama) { const a = bag.find((x) => x.hash === `#${eski.asama}`); if (a) { a.classList.add('son'); isaret(a, tr ? 'Son ziyaret' : 'Last visited'); } }
+  const don = document.querySelector<HTMLElement>('.gd-don');
+  const sonAsama = bolum.find((s) => ad(s).id === eski.asama);
+  if (don && sonAsama) { const a = don.querySelector('a')!; a.href = `#${eski.asama}`; a.textContent = `${sonAsama.dataset.no} · ${ad(sonAsama).textContent}`; don.hidden = false; }
+  let cur = -1;
+  const f = () => {
+    const cizgi = dizin.getBoundingClientRect().bottom + 60;
+    let c = 0; bolum.forEach((s, i) => { if (s.getBoundingClientRect().top < cizgi) c = i; });
+    const icerde = bolum[0].getBoundingClientRect().top < cizgi;
+    return () => {
+      if (c !== cur) {
+        cur = c;
+        su.textContent = `${bolum[c].dataset.no} · ${ad(bolum[c]).textContent}`;
+        bag.forEach((a, i) => { if (i === c) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      }
+      if (icerde && eski.gor !== ad(bolum[c]).id) { eski.gor = ad(bolum[c]).id; yaz({ asama: eski.gor }); }
+    };
+  };
+  simdi(f);
+  const off = kaydirinca(f, false);
+  const kapat = (e: Event) => { if (dizin.open && !dizin.contains(e.target as Node)) dizin.open = false; };
+  const esc = (e: KeyboardEvent) => { if (e.key === 'Escape' && dizin.open) { dizin.open = false; dizin.querySelector('summary')!.focus(); } };
+  bag.forEach((a) => a.addEventListener('click', () => { dizin.open = false; }));
+  document.querySelector('.gd')!.addEventListener('click', (e) => {
+    const a = (e.target as Element).closest<HTMLAnchorElement>('.gd-s .gd-p a, .gd-s .gd-kisa a');
+    if (a) yaz({ url: a.getAttribute('href'), asama: ad(a.closest<HTMLElement>('.gd-s')!).id });
+  });
+  document.addEventListener('click', kapat); document.addEventListener('keydown', esc);
+  cleanups.push(() => { off(); document.removeEventListener('click', kapat); document.removeEventListener('keydown', esc); });
+}
+
+// Özet metni baştan nettir, yalnız yanındaki çizgi kaydırmayı izler; zaman çizgisi kaydırdıkça dolar
 function scrollStory() {
   const scrubs = [...document.querySelectorAll<HTMLElement>('[data-scrub]')];
-  scrubs.forEach((el) => {
-    if (el.dataset.split) return;
-    el.dataset.split = '1';
-    const words = (el.textContent || '').trim().split(/\s+/);
-    el.textContent = '';
-    words.forEach((w, i) => {
-      const s = document.createElement('span');
-      s.className = 'w' + (/\d|USD|LEED|İTÜ|ITU|ÜÇGE/.test(w) ? ' hot' : '');
-      s.textContent = w;
-      el.append(s, i < words.length - 1 ? ' ' : '');
-    });
-  });
   const tls = [...document.querySelectorAll<HTMLElement>('[data-tl]')];
   const stages = [...document.querySelectorAll<HTMLElement>('[data-stage]')];
   if (!scrubs.length && !tls.length && !stages.length) return;
@@ -198,9 +337,8 @@ function scrollStory() {
     if (!still) scrubs.forEach((el) => {
       const r = el.getBoundingClientRect();
       const p = Math.min(1, Math.max(0, (vh * 0.88 - r.top) / (r.height + vh * 0.3)));
-      const ws = el.querySelectorAll('.w'), n = Math.round(p * ws.length);
       // İlerleme yalnız onu kullanan çizgiye yazılır (üst öğeye yazılınca bütün kelimelerin stili yenileniyordu)
-      yaz.push(() => { ws.forEach((w, i) => w.classList.toggle('lit', i < n)); el.parentElement?.querySelectorAll<HTMLElement>('.ozx-rule i').forEach((i) => degisken(i, '--sp', p.toFixed(3))); });
+      yaz.push(() => { el.parentElement?.querySelectorAll<HTMLElement>('.ozx-rule i').forEach((i) => degisken(i, '--sp', p.toFixed(3))); });
     });
     tls.forEach((tl) => {
       const r = tl.getBoundingClientRect(), k = String(Math.min(1, Math.max(0, (vh * 0.55 - r.top) / r.height)));
@@ -216,9 +354,25 @@ function scrollStory() {
     });
     return () => yaz.forEach((y) => y());
   };
-  if (still) { stages.forEach((st) => st.style.setProperty('--p', '1')); scrubs.forEach((el) => el.querySelectorAll('.w').forEach((w) => w.classList.add('lit'))); }
+  if (still) { stages.forEach((st) => st.style.setProperty('--p', '1')); }
   simdi(f);
   cleanups.push(kaydirinca(f));
+}
+
+// Kısaca: sayılar durgun panoda okunur; sahneli geçiş yalnız düğmeyle kurulur ve aynı düğmeyle kapanır
+function sahne() {
+  const b = document.querySelector<HTMLButtonElement>('[data-sahne-ac]'), kap = document.querySelector<HTMLElement>('[data-sahne]');
+  if (!b || !kap) return () => {};
+  let kapat: (() => void) | null = null;
+  const ac = () => {
+    const a = kap.hidden;
+    if (!a) b.scrollIntoView({ block: 'center', behavior: 'auto' });
+    kap.hidden = !a;
+    b.setAttribute('aria-expanded', String(a));
+    if (a) { kapat ??= flyStage(); kap.scrollIntoView({ block: 'start', behavior: reduce() ? 'auto' : 'smooth' }); }
+  };
+  b.addEventListener('click', ac);
+  return () => { b.removeEventListener('click', ac); kapat?.(); };
 }
 
 // Kahraman sahnesi: masaüstünde sabitlenmiş bölümde kaydırma ilerlemesi (--hp), dört rakamın sırayla gelişi,
@@ -271,6 +425,8 @@ function heroScroll() {
 function extras() {
   const onClick = (e: Event) => { if ((e.target as HTMLElement).closest('[data-print]')) window.print(); };
   document.addEventListener('click', onClick);
+  // Hesap ve yazı sayfalarında kayan düğme yok: tutar, uyarı ve tablo hücrelerinin üstüne gelirdi, yolu bölüm şeridindeki okta (pagefx.ts → subnav)
+  if (document.querySelector('main .calc, main .engine, main .prose')) document.querySelector('.totop')?.remove();
   const top = document.querySelector<HTMLElement>('.totop');
   const onScroll = () => { const g = scrollY > innerHeight * 1.2; return () => { top?.classList.toggle('show', g); }; };
   simdi(onScroll);
@@ -303,13 +459,14 @@ function applyTheme(doc: Document = document) {
 document.addEventListener('astro:after-swap', () => applyTheme());
 function themeBtn() {
   document.querySelectorAll<HTMLButtonElement>('.nav .theme').forEach((b) => {
-    const sync = () => { const d = curTheme() === 'dark'; b.setAttribute('aria-checked', String(d)); b.setAttribute('aria-label', (d ? b.dataset.lLight : b.dataset.lDark) || ''); };
+    const sync = () => { const d = curTheme() === 'dark'; b.setAttribute('aria-checked', String(d)); };
     sync();
     b.onclick = () => {
       const next = curTheme() === 'dark' ? 'light' : 'dark';
       const go = () => { document.documentElement.dataset.theme = next; try { localStorage.setItem(themeKey, next); } catch {} sync(); };
       const d = document as any;
-      if (d.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.startViewTransition(go); else go();
+      const bildir = () => toast((next === 'dark' ? b.dataset.bDark : b.dataset.bLight) || '');
+      if (d.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.startViewTransition(go).finished.then(bildir, bildir); else { go(); bildir(); }
     };
   });
 }
@@ -317,11 +474,11 @@ function themeBtn() {
 // Dil seçici: mevcut dil görünür, tıklayınca diğer dil seçenekleri açılır
 function langMenu() {
   document.querySelectorAll<HTMLElement>('.langsw').forEach((w) => {
-    const b = w.querySelector('button')!;
-    const set = (o: boolean) => { w.classList.toggle('open', o); b.setAttribute('aria-expanded', String(o)); };
-    b.onclick = (e) => { e.stopPropagation(); set(!w.classList.contains('open')); };
+    const b = w.querySelector('button')!, ul = w.querySelector<HTMLElement>('.lsm')!;
+    const set = (o: boolean) => { w.classList.toggle('open', o); ul.toggleAttribute('inert', !o); b.setAttribute('aria-expanded', String(o)); };
+    b.onclick = () => { const o = !w.classList.contains('open'); set(o); if (o) ul.querySelector<HTMLElement>('a')?.focus({ preventScroll: true }); };
     const out = (e: Event) => { if (!w.contains(e.target as Node)) set(false); };
-    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') set(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape' && w.classList.contains('open')) { set(false); b.focus(); } };
     document.addEventListener('click', out); document.addEventListener('keydown', esc);
     cleanups.push(() => { document.removeEventListener('click', out); document.removeEventListener('keydown', esc); });
   });
@@ -336,6 +493,13 @@ function langSuggest() {
   if (!a) return;
   a.hidden = false; w.hidden = false;
   w.querySelector('button')!.onclick = () => { w.hidden = true; try { localStorage.setItem('ay-oner', '0'); } catch {} };
+}
+
+// Açılan hesap aracı tarayıcıda saklanır; ana sayfada son kullanılanlar öne geçer (landing.ts)
+function sonArac() {
+  const s = document.querySelector<HTMLElement>('[data-arac]')?.dataset.arac;
+  if (!s) return;
+  try { const l: string[] = JSON.parse(localStorage.getItem('ay-son-arac') || '[]'); localStorage.setItem('ay-son-arac', JSON.stringify([s, ...l.filter((x) => x !== s)].slice(0, 3))); } catch {}
 }
 
 // İçeriğe geç: odak ana alana taşınır
@@ -368,15 +532,15 @@ async function init() {
     () => { const cv = document.getElementById('hero-cv') as HTMLCanvasElement | null; if (cv) cleanups.push(hero(cv)); },
     () => cleanups.push(landing()),
     intro, cursor, ambient, autoReveal, () => cleanups.push(sectionGates()),
-    () => cleanups.push(stage(), flyStage()),
+    () => cleanups.push(stage(), sahne()),
     () => cleanups.push(edu(), certs(), split(), marquee()),
     () => cleanups.push(tilt(), spotlight()), () => cleanups.push(rails(), scrollFx()),
     () => cleanups.push(ripple(), approach(), tlFollow()),
-    () => { themeBtn(); langMenu(); langSuggest(); skipLink(); nav(); }, reveal, typer, progress,
-    () => { magnetic(); spy(); filters(); cleanups.push(extras()); },
+    () => { themeBtn(); langMenu(); langSuggest(); skipLink(); nav(); sonArac(); }, reveal, typer, progress,
+    () => { magnetic(); spy(); filters(); rehber(); cleanups.push(extras()); },
     scrollStory, heroScroll,
     () => cleanups.push(interact()), () => cleanups.push(subnav(), filterInk(), liveOut()),
-    () => cleanups.push(wideTables(), postImages(), prose(), readMeter(), calcFx(), listen()),
+    () => cleanups.push(wideTables(), postImages(), buyut(), kontrol(), prose(), readMeter(), sonBolum(), calcFx(), listen()),
     () => cleanups.push(uyku()),
   ];
   for (let i = 0; i < steps.length; i++) {

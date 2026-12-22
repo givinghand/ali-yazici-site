@@ -49,6 +49,14 @@ Aynı pozun ilk iki dönemini hücre hücre okuyalım. Mavi hücre başlangıçt
 
 Mart hakedişinde, Şubat'ta yanlış ölçülmüş 50 m² fark çıktıysa, toplam metraj düzeltilir ve fark bu ayın tutarına yansır.
 
+Mart ayını üç satırda okuyalım:
+
+| Mart hakedişi | Miktar | Tutar |
+|---|---:|---:|
+| Önceki dönem | 2.000 m² | 2.000.000 TL |
+| Bu ay | 1.100 m² | 1.100.000 TL |
+| **Toplam** | **3.100 m²** | **3.100.000 TL** |
+
 Bu tutar **brüt** tutardır. Yükleniciye ödenecek **net** tutara ulaşmak için kesintiler yapılır.
 
 ## Kesintiler: brütten nete
@@ -70,6 +78,8 @@ Kapağı, icmali, yeşil defteri, metrajı, ataşmanları, fiyat farkını, ihza
 **[Hakediş icmal şablonunu indir (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
 
 Örnekteki üçüncü hakedişte yapılan iş, ihzarat ve fiyat farkından önceki hakedişler düşülür; bu hakedişin tutarı 4.091.334,84 TL olur. KDV eklenip 1.275.255,72 TL kesinti düşülünce ödenecek tutar 3.634.346,09 TL çıkar. Fiyat farkını ayrıca kontrol etmek için aynı dönemi [fiyat farkı aracında](/araclar/fiyat-farki) hesaplayabilirsiniz.
+
+<table class="net"><thead><tr><th>Kapaktaki satır</th><th>Tutar</th></tr></thead><tbody><tr><td>Bu hakedişin tutarı</td><td>4.091.334,84 TL</td></tr><tr><td>KDV</td><td>+818.266,97 TL</td></tr><tr><td>Kesintiler</td><td>−1.275.255,72 TL</td></tr><tr class="son"><td>Ödenecek net tutar</td><td>3.634.346,09 TL</td></tr></tbody></table>
 
 ## Hakediş dosyası
 

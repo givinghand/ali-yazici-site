@@ -64,13 +64,7 @@ Building [new unit rates](/en/posts/variations-and-new-unit-rates) for work outs
 
 The best exercise for a newcomer to the technical office is a small but complete package. It can be built around one wall item in five days:
 
-| Day | Task | File delivered |
-|---|---|---|
-| 1 | Measure the walls of one floor, deduct door openings | [Take-off sheet](/sablonlar/metraj-cetveli-sablonu.xlsx) |
-| 2 | Ask about a dimension that differs between drawings | [RFI and document register](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx) |
-| 3 | Build the wall's unit rate from its inputs | [Unit rate analysis](/sablonlar/birim-fiyat-analizi-sablonu.xlsx) |
-| 4 | Measure on site, compare with the measurement sheet | Second-measurement column of the take-off sheet |
-| 5 | Fill in the cumulative payment, explain the net amount | [Payment summary](/sablonlar/hakedis-icmal-sablonu.xlsx) |
+<div data-gorsel="paket"></div>
 
 If there is a job at feasibility stage, add a sixth line: choose the building's class and group in the [building unit cost tool](/en/tools/building-unit-cost) and justify it in one sentence. When you review the package, look for the drawing or price behind every figure.
 

@@ -9,7 +9,9 @@ import Contact from './Contact.astro';
 import ProjMedia from './ProjMedia.astro';
 import { cv, fmtMonth, months, slugify } from '../data/site';
 import { firmLogo, logoWidth } from '../data/logos';
-import { ORNEK } from '../data/ornek-is';
+import { ORNEK, ORNEK_GORSEL } from '../data/ornek-is';
+import { gorselHtml } from '../lib/gorsel';
+import { hece } from '../lib/hece';
 import { durum } from '../data/durum';
 import { tt, loc, href, home, about, projRoot, cvPdf, type Lang } from '../i18n';
 interface Props { lang: Lang; index: number }
@@ -64,6 +66,7 @@ const ex = o && {
   rows: o.en.tr.map((r, i) => r.map((b, j) => num(ox(o.tr.tr[i][j], b)).replace(/(\d) (?=[€$]|m²|м²|م²)/g, '$1\u00a0'))),
   links: o.en.l.map(([b, u], i) => [T(o.tr.l[i][0], b), u.endsWith('.xlsx') ? B + u : href(u, lang)]),
 };
+const cizim = ORNEK_GORSEL[s] && gorselHtml(ORNEK_GORSEL[s], ([a, b]) => num(ox(a, b)).replace(/(\d) (?=[€$]|m²|м²|م²)/g, '$1\u00a0'));
 const title = `${e.project || e.org}`;
 const st = durum(e, lang);
 // Arama sonucunda ~65 karakterden sonrası kesilir: uzun proje adlarında " — " sonrası açıklama başlıktan düşer
@@ -77,13 +80,13 @@ const pageTitle = [`${head}: ${e.role} · ${e.org}`, `${head}: ${e.role}`, `${e.
     <header class="phead wrap cs-head">
       <Crumbs lang={lang} items={[[T('Hakkımda', 'About'), about(lang)], [T('Projeler', 'Projects'), `${about(lang)}#${tr ? 'projeler' : 'projects'}`], [e.org]]} />
       <p class="kicker">{L.kicker} · {String(index + 1).padStart(2, '0')}/{String(list.length).padStart(2, '0')}</p>
-      <h1 class="cs-h1">{(e.h || title).replace(/(\d) (?=\d{3})/g, '$1\u00a0')}</h1>
+      <h1 class="cs-h1">{hece((e.h || title).replace(/(\d) (?=\d{3})/g, '$1\u00a0'), lang)}</h1>
       <div class="cs-meta">
         {lg && <span class="cs-logo"><img src={lg.src} alt={`${e.org}`} style={`width:${logoWidth(lg.r, 190 * 34, 230, 52)}px;aspect-ratio:${lg.r.toFixed(3)}`} /></span>}
         <dl>
           <div class="cs-pr"><dt>{T('Proje', 'Project')}</dt><dd>{title}</dd></div>
           <div><dt>{T('Firma', 'Company')}</dt><dd>{e.org}</dd></div>
-          <div><dt>{T('Rol', 'Role')}</dt><dd>{e.role}</dd></div>
+          <div><dt>{T('Rol', 'Role')}</dt><dd>{hece(e.role, lang)}</dd></div>
           <div><dt>{T('Konum', 'Location')}</dt><dd>{e.place}</dd></div>
           <div><dt>{T('Süre', 'Period')}</dt><dd><span class="num">{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</span> · {months(e.start, e.end)} {L.mo}{!e.end && <em class="cs-now">{st || L.now}</em>}</dd></div>
         </dl>
@@ -112,15 +115,16 @@ const pageTitle = [`${head}: ${e.role} · ${e.org}`, `${head}: ${e.role}`, `${e.
         {c.challenge && <><h2>{L.ch}</h2><p>{c.challenge}</p></>}
         <h2>{c.approach ? L.ap : L.resp}</h2>
         {c.approach && <p>{c.approach}</p>}
-        <ol class="cs-steps">{e.details.map((d: string, i: number) => <li class="rv" style={`--rd:${i * 0.05}s`}><span class="num">{String(i + 1).padStart(2, '0')}</span><p>{d}</p></li>)}</ol>
+        <ol class="cs-steps">{e.details.map((d: string, i: number) => <li class="rv" style={`--rd:${i * 0.05}s`}><span class="num">{String(i + 1).padStart(2, '0')}</span><p>{hece(d, lang)}</p></li>)}</ol>
         {c.result && <><h2>{L.rs}</h2><p>{c.result}</p></>}
         {c.lesson && <><h2>{L.ls}</h2><p>{c.lesson}</p></>}
         {ex && (
           <div class="cs-ex">
             <p class="kicker">{T('Örnek iş', 'Worked example')}</p>
-            <h2>{ex.h}</h2>
+            <h2>{hece(ex.h, lang)}</h2>
             <p>{ex.p}</p>
-            <div class="cs-tw" tabindex="0" role="region" aria-label={ex.h}><table><thead><tr>{ex.th.map((h) => <th scope="col">{h}</th>)}</tr></thead><tbody>{ex.rows.map((r) => <tr>{r.map((x, j) => (j ? <td data-l={ex.th[j]}>{x}</td> : <th scope="row">{x}</th>))}</tr>)}</tbody></table></div>
+            {cizim && <Fragment set:html={cizim} />}
+            <div class="cs-tw" tabindex="0" role="region" aria-label={ex.h}><table><thead><tr>{ex.th.map((h) => <th scope="col">{h}</th>)}</tr></thead><tbody>{ex.rows.map((r) => <tr>{r.map((x, j) => (j ? <td data-l={ex.th[j]}>{hece(x, lang)}</td> : <th scope="row">{hece(x, lang)}</th>))}</tr>)}</tbody></table></div>
             <p>{ex.s}</p>
             <ul>{ex.links.map(([n, u]) => <li><a class="link" href={u} {...(u.endsWith('.xlsx') ? { download: true } : {})}>{n}</a></li>)}</ul>
             <p class="fine">{T('Rakamlar yöntemi göstermek için seçildi; proje kaydı değildir.', 'The figures were chosen to show the method; they are not project records.')}</p>
@@ -141,9 +145,9 @@ const pageTitle = [`${head}: ${e.role} · ${e.org}`, `${head}: ${e.role}`, `${e.
       </div>
     </div>
     <nav class="cs-nav" aria-label={T('Proje gezinme', 'Project navigation')}>
-      {prev ? <a href={`${root}/${slugify(prev.org)}`}><small>← {L.prev}</small>{prev.project || prev.org}</a> : <span></span>}
+      {prev ? <a href={`${root}/${slugify(prev.org)}`}><small>← {L.prev}</small>{hece(prev.project || prev.org, lang)}</a> : <span></span>}
       <a class="cs-all" href={`${about(lang)}#${tr ? 'projeler' : 'projects'}`}>{L.back}</a>
-      {next ? <a class="nx" href={`${root}/${slugify(next.org)}`}><small>{L.next} →</small>{next.project || next.org}</a> : <span></span>}
+      {next ? <a class="nx" href={`${root}/${slugify(next.org)}`}><small>{L.next} →</small>{hece(next.project || next.org, lang)}</a> : <span></span>}
     </nav>
   </section>
   <Contact lang={lang} />

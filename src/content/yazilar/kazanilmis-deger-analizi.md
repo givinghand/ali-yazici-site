@@ -38,6 +38,16 @@ Bütçesi (BAC) 10.000.000 TL olan bir işin kümülatif değerleri; aynı rakam
 | 4 | 4.200.000 | 3.700.000 | 4.100.000 | 0,90 | 0,88 | 11.081.081 |
 | 5 | 5.800.000 | 5.100.000 | 5.650.000 | 0,90 | 0,88 | 11.078.431 |
 
+İlk ayın üç sayısı ve iki endeksi, açık adlarıyla:
+
+| Kısaltma | Açık adı | 1. ay |
+|---|---|---:|
+| PV | Planlanan değer | 500.000 TL |
+| EV | Kazanılmış değer | 450.000 TL |
+| AC | Gerçekleşen maliyet | 480.000 TL |
+| **CPI** | Maliyet endeksi, EV ÷ AC | **0,94** |
+| **SPI** | Süre endeksi, EV ÷ PV | **0,90** |
+
 **İlk ay:** CPI = 450.000 ÷ 480.000 = 0,9375. Harcanan her 1 TL, 0,94 TL'lik iş üretmiş. SPI = 450.000 ÷ 500.000 = 0,90; iş planın %10 gerisinde. Mevcut maliyet performansı sürerse EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
 
 **Beşinci ay:** Tahmin bütçeyi **1.078.431 TL**, yani %10,8 aşıyor. İlk ayda bu fark 666.667 TL idi; ikinci aydan sonra CPI 0,90 çevresinde sabitlendi. Sapma ilk aya özgü kalmamış, dört ay boyunca aynı düzeyde sürmüştür. Kalan 4.900.000 TL'lik iş bütçeye sığacaksa bundan sonraki CPI'nin 4.900.000 ÷ 4.350.000 = 1,13 olması gerekir. Bugüne kadarki değer 0,90 olduğuna göre bu hedef için neyin değişeceğini kalem kalem yazın; yazılamıyorsa bütçe revizyonunu bu ay görüşün.

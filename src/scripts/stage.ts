@@ -41,6 +41,8 @@ function run(cv: HTMLCanvasElement): Clean {
     const r = sec.getBoundingClientRect();
     const dpr = Math.min(2, devicePixelRatio || 1);
     W = r.width; H = r.height;
+    // Düzen oturmadan ölçü sıfır gelir: çizim ertelenir, ResizeObserver ölçü değişince yeniden çağırır
+    if (W < 2 || H < 2) return;
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     const n = Math.round(clamp((W * H) / 15000, 24, 96));
@@ -122,7 +124,7 @@ function run(cv: HTMLCanvasElement): Clean {
       }
       ctx.restore();
       // Okuma ilerlemesi yayı
-      stroke(0.95, ACC, 3); ctx.beginPath(); ctx.arc(0, 0, r - 10, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.max(0.02, read) * ease(k)); ctx.stroke();
+      stroke(0.95, ACC, 3); ctx.beginPath(); ctx.arc(0, 0, Math.max(0, r - 10), -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.max(0.02, read) * ease(k)); ctx.stroke();
       // Dönen yarıçap kolu
       const an = T * 0.45 - Math.PI / 2, ex = Math.cos(an) * r, ey = Math.sin(an) * r;
       stroke(0.8 * k, NUM, 1.4); line(0, 0, ex, ey, ease(k * 1.3 - 0.3));
@@ -197,6 +199,8 @@ function run(cv: HTMLCanvasElement): Clean {
 
   // ---------------------------------------------------------------- kare
   function frame(now: number) {
+    if (W < 2 || H < 2) return;
+    if (!cv.classList.contains('cizili')) cv.classList.add('cizili'); // durağan alt çizim (pages.css) yerini canlı çizime bırakır
     const T = (now - t0) / 1000;
     const k = still ? 1 : ease(T / 1.9);
     ctx!.clearRect(0, 0, W, H);

@@ -29,6 +29,8 @@ BIM (Building Information Modelling) keeps a three-dimensional model together wi
 
 The example slab is 12.00 × 8.00 m. In revision A it is 15 cm thick. In revision B it becomes 18 cm and a 2.00 × 1.50 m shaft is opened. The shaft is in the architectural model but has not been cut out of the slab in the structural model.
 
+<div data-gorsel="doseme"></div>
+
 | Item | A: model | A: manual | B: model | B: manual | B difference |
 |---|---:|---:|---:|---:|---:|
 | Slab area (m²) | 96.00 | 96.00 | 96.00 | 93.00 | +3.00 |

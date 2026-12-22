@@ -94,7 +94,7 @@ body.paper .cur-dot:not(.lq-dot), body.paper .lq-dot::after { background: var(--
 
 /* Tablolar: üç çizgili (booktabs) */
 .pp-body .tbl-cap { margin-top: 1.6em; font-size: 16.5px; text-align: center; font-variant: small-caps; letter-spacing: .03em }
-.pp-body .tbl-cap + table { margin-top: .5em }
+.pp-body .tbl-cap + :is(table, .tbx, .tb-ust) { margin-top: .5em }
 .pp-body table { border-radius: 0; border-left: 0; border-right: 0; background: none; width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.4; text-align: left; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); font-variant-numeric: tabular-nums; display: table }
 .pp-body th, .pp-body td { font-family: var(--serif); border-bottom: 0; background: none }
 .pp-body thead th { border-bottom: 1px solid var(--ink); font-weight: 700; font-size: 16px; padding: 7px 10px }
@@ -103,7 +103,14 @@ body.paper .cur-dot:not(.lq-dot), body.paper .lq-dot::after { background: var(--
 .pp-body tbody tr:has(strong) td { border-top: 1px solid var(--ink) }
 .pp-body tbody tr { transition: background .2s }
 .pp-body tbody tr:hover { background: var(--paper-2) }
-@media (max-width: 640px) { .pp-body table { display: block; overflow-x: auto } .pp-body .eq { font-size: 17px; justify-content: flex-start } }
+body.paper .tbx { border: 0; border-block: 2px solid var(--ink); border-radius: 0; background: var(--paper) }
+body.paper .tbx table { border: 0 }
+body.paper .tbx.wide tr:not(.grp) > :first-child { background: var(--paper) }
+body.paper .tb-ust button { border-radius: 0; font-family: var(--serif); font-size: 15px }
+body.paper .tb-ust + .tbx { margin-top: 6px }
+@media screen and (max-width: 640px) { .pp-body .tbl-cap { text-align: left } .pp-body .eq { font-size: 17px; justify-content: flex-start; flex-wrap: wrap; gap: 4px 16px } .pp-body .eq .eqn { position: static; margin-left: auto } }
+/* Dar ekranda iki yana yaslama kelime aralarını açar: metin başlangıç kenarına hizalanır. Baskıda akademik düzen kalır. */
+@media screen and (max-width: 760px) { .pp-abs, .pp-body, .pp-list .pp-x { text-align: left; hyphens: manual } .pp-abs { font-size: 17.5px; line-height: 1.55 } .pp-body { font-size: 18px; line-height: 1.55 } .pp-abs h2 { text-align: left } }
 
 /* Atıf */
 .pp-sum { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 22px 0 0; padding: 14px 0; border-block: 1px solid var(--ink); font-size: 16px }
@@ -126,14 +133,18 @@ body.paper .filters .f-ink { display: none }
 .pp-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink) }
 .pp-list li { border-bottom: 1px solid var(--ink) }
 .pp-list li[hidden] { display: none }
-.pp-list a { display: grid; grid-template-columns: 3em 1fr; gap: 8px; padding: 22px 0; text-decoration: none; transition: padding .4s var(--ease), background .3s }
-.pp-list a:hover { background: var(--paper-2); padding-inline: 14px }
+.pp-item { display: grid; grid-template-columns: 3em minmax(0, 1fr); gap: 8px; padding: 22px 0 }
+.pp-list a { color: var(--ink) }
+.pp-list cite a { text-decoration: none }
+.pp-list cite a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px }
+.pp-kunye { display: block; margin-top: 8px; font-size: 16px; font-variant-numeric: lining-nums tabular-nums }
+.pp-ac { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-top: 14px }
+.pp-ac .pp-oku { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: var(--ink); color: var(--paper); font-size: 18px; font-weight: 700; text-decoration: none }
+.pp-ac .pp-pdf { display: inline-flex; align-items: center; min-height: 48px; padding: 0 6px; font-size: 17px; text-underline-offset: 4px }
+.pp-ac a:hover { text-decoration: underline; text-underline-offset: 4px }
+.pp-list a:focus-visible, .pp a:focus-visible, .pp button:focus-visible, body.paper .nav :is(a, button):focus-visible { outline: 3px solid var(--ink); outline-offset: 4px }
 .pp-list cite { font-style: italic; font-weight: 700; font-size: 20px; line-height: 1.35 }
-.pp-list a:hover cite { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px }
 .pp-a, .pp-v { font-size: 17px }
-.pp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; font-size: 14px; font-variant: small-caps; letter-spacing: .06em }
-.pp-tags span { border: 1px solid var(--ink); padding: 1px 8px }
-.pp-tags .pp-wipt { background: var(--ink); color: var(--paper) }
 .pp-x { display: block; margin-top: 8px; font-size: 16px; color: var(--ink-2); text-align: justify; hyphens: auto }
 .pp-empty { text-align: center; font-style: italic; padding: 48px 0; border-top: 1px solid var(--ink) }
 
@@ -156,7 +167,7 @@ body.paper .tocdock { font-family: var(--serif) }
   .pp-act, .pp-noprint, .pp-back, .listen, .crumb, .tocdock { display: none !important }
   body.paper { font-size: 11pt; background: #fff; color: #000 }
   .pp-stamp { animation: none }
-  .pp-list a:hover { background: none; padding-inline: 0 }
+  .pp-ac { display: none }
 }
 .pp-body tbody tr:hover td:first-child { box-shadow: none }
 
@@ -166,3 +177,8 @@ body.paper .tocdock { font-family: var(--serif) }
 .pp-prep .pp-lede { text-align: center; margin-bottom: 20px }
 .pp-plan .pp-row { display: grid; grid-template-columns: 3em 1fr; gap: 8px; padding: 18px 0; color: var(--ink-2) }
 .pp-plan cite { font-size: 18px; font-weight: 400 }
+/* Hazırlanan çalışmanın durumu düz yazıdır: çerçeve ya da dolgu olmadığı için düğmeye benzemez */
+.pp-durum { display: block; margin-top: 4px; font-size: 16px; color: var(--ink-2) }
+/* Küçük menü işaretleri: iki zeminde de belirgin çerçeve ve kalın çizgi */
+body.paper .nav button:not(.menu) { border: 1.5px solid var(--ink); color: var(--ink) }
+body.paper .nav button svg { stroke-width: 2.2 }

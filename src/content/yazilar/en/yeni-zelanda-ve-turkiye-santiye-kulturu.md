@@ -9,9 +9,15 @@ category: Kariyer
 tags: [new-zealand, construction-site, cost, career, abroad]
 ---
 
-On a housing project in Auckland, our team ran an internal check the day before each municipal inspection. I had seen that one defect at the pre-line inspection could stop us until the next appointment.
+<div class="kn"><b>Personal note</b>On a housing project in Auckland, our team ran an internal check the day before each municipal inspection. I had seen that one defect at the pre-line inspection could stop us until the next appointment.</div>
 
 I only describe what I saw on the sites where I worked.
+
+| Topic | New Zealand | Türkiye |
+|---|---|---|
+| Permits | Council inspections at set stages after building consent; no next stage without approval | Building permit and building inspection; inspectors are told at least one day before the work |
+| Orders | Quantities matched to the BIM take-off, deliveries follow the work sequence | The large projects I worked on had similar controls |
+| Records | RFIs, changes, inspections and photos in one system | Site diary, measurement sheets and minutes; verbal decisions should be written up the same day |
 
 ## Consent and inspection
 
@@ -40,6 +46,6 @@ Teams were small and roles were clear; most of the tradespeople I worked with we
 
 ## My teams in Türkiye
 
-What stood out in the teams I worked with in Türkiye was how quickly they found another solution to an unexpected problem. If those solutions are put in writing the same day, the supporting record is ready at payment time.
+<div class="kn"><b>Personal note</b>What stood out in the teams I worked with in Türkiye was how quickly they found another solution to an unexpected problem. If those solutions are put in writing the same day, the supporting record is ready at payment time.</div>
 
 Details of the Auckland project are in the [project file](/en/projects/hfc-group).

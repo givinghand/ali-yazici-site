@@ -59,7 +59,8 @@ main .disc .dn { position: absolute; top: clamp(22px, 2.4vw, 30px); inset-inline
 a.g-row { color: inherit; text-decoration: none; transition: background .3s }
 .g-lab { min-width: 0; padding-right: 16px }
 .g-lab b { transition: color .3s }
-.g-lab small { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.g-lab small { display: block; line-height: 1.35 }
+.g-lab .g-when { margin-top: 2px; color: #dbe7f3; font-weight: 600 }
 .g-row { min-height: 60px }
 .g-track { height: 22px }
 .g-bar { border-radius: 4px; box-shadow: 0 0 0 0 transparent; transition: transform 1.2s var(--ease) var(--d, 0s), box-shadow .35s, filter .35s }
@@ -79,7 +80,15 @@ a.g-row { color: inherit; text-decoration: none; transition: background .3s }
   .gantt:has(a.g-row:hover) a.g-row:hover .g-bar { filter: brightness(1.1) }
 }
 @media (max-width: 900px) { .g-bar em { font-size: 10.5px; padding: 0 6px } }
-@media (max-width: 700px) { .g-bar em { display: none } .g-row { min-height: 50px } .g-track { height: 16px } }
+/* Telefon: firma, görev ve tarih tam genişlikte; çubuk altında, yıl ekseni ortak */
+@media (max-width: 700px) {
+  .g-bar em { display: none }
+  .gantt.gantt { --gl: 0px }
+  .g-row { grid-template-columns: minmax(0, 1fr); gap: 8px; min-height: 0; padding: 14px 0 16px }
+  .g-lab { padding: 0 }
+  .g-track { height: 14px; background: repeating-linear-gradient(90deg, var(--bp-line) 0 1px, transparent 1px calc(100% / 6)) }
+  .g-axis span { bottom: auto; height: 22px }
+}
 
 /* ---------- Araçlar ---------- */
 main .tool h3 { margin-top: 2px }
@@ -173,9 +182,7 @@ main .disc > article > b { font-size: min(34px, 100cqi / var(--len, 6) * 1.45); 
 .ozx-rule { position: absolute; inset-inline-start: 0; top: .4em; bottom: 0; width: 2px; background: var(--rule); border-radius: 2px; overflow: hidden }
 .ozx-rule i { position: absolute; inset: 0; background: linear-gradient(var(--acc), var(--num)); transform-origin: top; transform: scaleY(var(--sp, 0)); transition: transform .3s linear }
 #ozet .ozx-p, #summary .ozx-p { max-width: 34ch; margin: 0; font: 500 clamp(22px, 2.35vw, 34px)/1.42 var(--body); letter-spacing: -.012em; color: var(--ink); text-wrap: pretty }
-.ozx-p .w { display: inline-block; transform: translateY(.18em); filter: blur(2px); transition: opacity .6s var(--ease), transform .7s var(--ease), filter .6s var(--ease), color .6s }
-.ozx-p .w.lit { transform: none; filter: none }
-.ozx-p .w.lit.hot { color: transparent; background: linear-gradient(90deg, var(--acc-ink), var(--num)); -webkit-background-clip: text; background-clip: text; font-weight: 700 }
+#ozet .ozx-p b, #summary .ozx-p b { color: var(--acc-ink); font-weight: 700 }
 .ozx-roles { display: flex; flex-wrap: wrap; gap: 10px; margin: clamp(32px, 4vw, 52px) 0 0; padding: 0; list-style: none }
 .ozx-roles li { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px 10px 12px; border: 1px solid var(--rule); border-radius: 999px; background: color-mix(in srgb, var(--paper-2) 70%, transparent); backdrop-filter: blur(6px); font-size: 14.5px; font-weight: 500; transition: opacity .8s var(--ease), transform .8s var(--ease), border-color .3s, background .3s; transition-delay: calc(var(--i) * 70ms) }
 .ozx-roles li b { font: 600 11.5px var(--mono); color: var(--num) }
@@ -188,13 +195,12 @@ main .disc > article > b { font-size: min(34px, 100cqi / var(--len, 6) * 1.45); 
   .ozx-seal { position: absolute; inset-inline-end: 0; top: 0; width: 116px; margin: 0 }
   .ozx-seal text { font-size: 15px }
   .ozx-seal b { font-size: 18px; padding: 7px 9px }
-  .ozx-h { font-size: clamp(36px, 10vw, 56px) }
+  .ozx-h { font-size: clamp(26px, 8vw, 56px); hyphens: manual }
   #ozet .ozx-p, #summary .ozx-p { font-size: clamp(20px, 5.4vw, 26px) }
   .ozx-roles li { font-size: 13.5px; padding: 8px 13px 8px 10px }
 }
 @media (prefers-reduced-motion: reduce) {
   .ozx-bg i, .ozx-h em, .ozx-seal svg { animation: none }
-  .ozx-p .w { transform: none; filter: none }
 }
 
 /* ==========================================================================
@@ -286,3 +292,36 @@ main .disc > article > b { font-size: min(34px, 100cqi / var(--len, 6) * 1.45); 
 .tl-item:not(.seen) .tl-years b { transform: translateY(8px) }
 @media (prefers-reduced-motion: reduce) { .tl-puck { display: none } .tl-rail i { height: 100% } }
 .ozx-by { margin: 14px 0 0; font: 500 13px/1.4 var(--mono); letter-spacing: .04em; color: var(--ink-2) }
+
+/* ==========================================================================
+   Kısaca: üç kesin sayı tek panoda; hareket yalnız üstteki ince çizgide
+   ========================================================================== */
+.kp { padding: clamp(40px, 6vw, 80px) 0; background: #030912 }
+.kp-top { display: flex; justify-content: space-between; align-items: center; gap: 16px }
+.kp .kicker { margin: 0 }
+.kp-pro { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; color: var(--acc-bp) }
+.kp-cz { display: block; height: 2px; margin: 14px 0 0; background: rgba(180, 210, 240, .18) }
+.kp-cz i { display: block; height: 100%; background: linear-gradient(90deg, var(--acc-bp), var(--num-bp)); transform-origin: 0 50%; animation: kpcz 1.2s var(--ease) both }
+[dir=rtl] .kp-cz i { transform-origin: 100% 50% }
+@keyframes kpcz { from { transform: scaleX(0) } }
+.kp dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 }
+.kp dl > div { padding: 24px 24px 20px 0; min-width: 0 }
+.kp dl > div + div { padding-inline-start: 24px; border-inline-start: 1px solid rgba(180, 210, 240, .18) }
+.kp dt { font-size: 15px; font-weight: 600; color: #bfd0e2 }
+.kp dd { margin: 8px 0 0; display: grid; gap: 10px; justify-items: start }
+.kp dd strong { font: 800 clamp(28px, 3.1vw, 48px)/1.08 var(--display); color: #f2f7fc }
+.kp dl > div:nth-child(2) strong { color: var(--num-bp) }
+.kp dd a { padding: 6px 0; font-size: 15px; line-height: 1.4; color: var(--acc-bp); text-decoration: underline; text-underline-offset: 3px }
+.kp dd a span { display: block; font-size: 13px; color: #bfd0e2 }
+.kp-ac { margin-top: 18px; min-height: 44px; padding: 10px 18px; border: 1px solid rgba(180, 210, 240, .4); border-radius: 999px; background: none; color: #eaf2fb; font: 600 15px/1.2 var(--body); cursor: pointer }
+.kp-ac[aria-expanded=true] span { display: inline-block; transform: rotate(180deg) }
+@media (max-width: 700px) {
+  .kp dl { grid-template-columns: 1fr }
+  .kp dl > div, .kp dl > div + div { padding: 16px 0 12px; border-inline-start: 0 }
+  .kp dl > div + div { border-top: 1px solid rgba(180, 210, 240, .18) }
+  .kp dd { margin-top: 4px; gap: 4px }
+  .kp dd strong { font-size: 32px }
+}
+@media (prefers-reduced-motion: reduce) { .kp-cz i { animation: none } }
+@media print { .kp-ac, [data-sahne] { display: none } }
+@media (max-width: 340px) { main .disc.apx > article > b { font-size: min(26px, 9vw) } }

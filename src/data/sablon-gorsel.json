@@ -20,6 +20,11 @@
     2000,
     918
    ]
+  ],
+  "yakin": [
+   2,
+   1240,
+   262
   ]
  },
  "gunluk-santiye-raporu-sablonu": {
@@ -43,6 +48,11 @@
     2000,
     544
    ]
+  ],
+  "yakin": [
+   1,
+   1240,
+   250
   ]
  },
  "nakit-akisi-s-egrisi-sablonu": {
@@ -66,6 +76,11 @@
     2000,
     1082
    ]
+  ],
+  "yakin": [
+   2,
+   1240,
+   236
   ]
  },
  "birim-fiyat-analizi-sablonu": {
@@ -89,6 +104,11 @@
     2000,
     647
    ]
+  ],
+  "yakin": [
+   1,
+   1240,
+   292
   ]
  },
  "metraj-cetveli-sablonu": {
@@ -112,6 +132,11 @@
     2000,
     750
    ]
+  ],
+  "yakin": [
+   2,
+   1240,
+   290
   ]
  },
  "beton-dokum-onay-formu": {
@@ -135,6 +160,11 @@
     1400,
     955
    ]
+  ],
+  "yakin": [
+   2,
+   1240,
+   272
   ]
  },
  "uc-haftalik-detay-plan-sablonu": {
@@ -158,6 +188,11 @@
     1400,
     2416
    ]
+  ],
+  "yakin": [
+   2,
+   1240,
+   268
   ]
  },
  "kazanilmis-deger-evm-sablonu": {
@@ -181,6 +216,11 @@
     2000,
     481
    ]
+  ],
+  "yakin": [
+   2,
+   1240,
+   250
   ]
  },
  "ek-is-takip-tablosu": {
@@ -204,6 +244,11 @@
     2000,
     378
    ]
+  ],
+  "yakin": [
+   2,
+   1240,
+   340
   ]
  },
  "rfi-ve-dokuman-kayit-listesi": {
@@ -227,6 +272,11 @@
     2000,
     874
    ]
+  ],
+  "yakin": [
+   3,
+   1240,
+   226
   ]
  },
  "eksik-kusur-listesi": {
@@ -250,6 +300,11 @@
     1400,
     1640
    ]
+  ],
+  "yakin": [
+   1,
+   1240,
+   300
   ]
  }
 }

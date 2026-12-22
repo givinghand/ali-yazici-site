@@ -50,6 +50,13 @@ Merdiven donatısı paftası *PRJ-STR-DWG-B1-0102* üzerinden bütün zinciri iz
 | 6 Eylül | A revizyonunun **3 kopyası da geri alınır** | A satırı "geçersiz", geri çekme notu işlendi |
 | 7 Eylül | Ekip, B revizyonunu teslim alıp dağıtım listesini imzalar | RFI-001 takip kaydı **kapandı** |
 
+Zincirin sonunda kayıt listesinde iki ayrı bilgi durur:
+
+| Revizyon | Doküman durumu | Dağıtım durumu |
+|---|---|---|
+| A | **GEÇERSİZ**, yerine B geçti | 3 kopyanın 3’ü geri alındı |
+| B | İmalata uygun | 7 Eylül’de teslim alındı, liste imzalı |
+
 Bu örnekte dağıtım tamamlanana kadar takip kaydı açık tutuluyor: A'nın üç kopyasından biri sahada kaldıysa kayıt kapanmaz. Sözleşmenizde RFI yanıtla kapanıyorsa "Yanıtlandı" ve "Sahada uygulandı" için iki ayrı durum sütunu kullanın. Şablondaki iki sayfa bu bağı kurar: RFI listesindeki numara, doküman listesinde "İlgili RFI" sütununa yazılır.
 
 ## 7. Dijital ortak veri ortamı

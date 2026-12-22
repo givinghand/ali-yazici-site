@@ -75,6 +75,8 @@ How cycles and the number of machines are calculated is explained in [What is AS
 | Both together | €648,000 | €384,000 | €264,000 | **32.2 years** |
 | Single shift, cheap land, few errors | €300,000 | €384,000 | −€84,000 | **No payback** |
 
+<div data-gorsel="senaryo"></div>
+
 In the last row the net saving is negative; under those assumptions the extra investment does not pay back and no period is written. With an equipment life of 20–25 years the 32.2-year row leads to the same decision.
 
 In this example the **cost of space** changes the period most. AS/RS pulls ahead where land is expensive or expansion is impossible.

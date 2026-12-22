@@ -13,6 +13,20 @@ Ana sözleşmede m³, taşeron teklifinde m² üzerinden fiyatlanan bir iş dü�
 
 Aşağıdaki sekiz kontrol, uyuşmazlık yaratabilecek ölçü ve kapsam farklarını görünür kılar.
 
+| Kontrol | Örnek madde | Risk | İstenecek kayıt |
+|---|---|---|---|
+| 1. Kapsam | Kat içi malzeme dağıtımı taşerona aittir | Aynı iş iki kez ödenir ya da ortada kalır | Kapsam ve sorumluluk matrisi |
+| 2. Birim fiyat | Fiyata iskele ve temizlik dahildir | “Bu fiyatın içinde değildi” itirazı | Poz tanımlı fiyat listesi |
+| 3. Ölçüm | Boşluklar ana sözleşmedeki kurala göre düşülür | Taşerona ödenen miktar tahsil edilenden büyük çıkar | Ölçü kuralı eki |
+| 4a. Kesinti | Yemek ve enerji her ay sayaç ve puantajla kesilir | Belgesiz kesintiye itiraz | Sayaç ve puantaj tutanağı |
+| 4b. Teminat | Kesilen teminat kesin kabulden sonra iade edilir | İade tarihi belirsiz kalır | Teminat hesabı ve iade koşulu |
+| 5. Vade | Ödeme, onaydan sonraki belirli günde yapılır | Nakit açığı | Onay ve ödeme tarihleri |
+| 6. Fiyat değişimi | Endeks, temel ay ve formül yazılıdır | Dönem ortasında fiyat talebi | Endeks tablosu |
+| 7. Program | Ara teslim tarihleri ana programa bağlıdır | Gecikmenin sahibi bulunamaz | Günlük rapor ve puantaj |
+| 8. Kalite | Kontrol formu imzalanmadan üstü kapatılmaz | Söküm bedeli tartışılır | İmzalı kontrol formu |
+
+Kesinti o ayın gideridir ve geri dönmez. Teminat ise taşeronun parasıdır; koşul sağlanınca iade edilir. İkisini hakedişte ayrı satırda gösterin.
+
 ## 1. Kapsam ve sınırlar
 
 Taşeronun yapacağı iş kadar, **yapmayacağı** iş de yazılmalı. İskele kimde, malzeme nakli ve kat dağıtımı kimde, atık ve temizlik kimde? İki taşeronun kesiştiği yerleri (örneğin kaba inşaat ile ince işler arası) iş kapsamı ve sorumluluk matrisinde ayrı satır olarak yazın.

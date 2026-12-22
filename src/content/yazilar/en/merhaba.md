@@ -25,12 +25,13 @@ On projects in Istanbul, Doha, Auckland and İzmir, I kept returning to the same
 
 | Date | What is new |
 |---|---|
-| 22 Dec 2026 | Building inspection fee tool, payback against the price of an alternative warehouse in the automated warehouse tool, approval and verification statuses in the templates, text revision in all posts |
+| **22 Dec 2026** | Tables and drawings open full screen, search with topic selection, comparison drawings in the posts. See the [guide](/en/guide), [posts](/en/posts) and [templates](/en/templates) |
+| 22 Dec 2026 | [Building inspection fee tool](/en/tools/building-inspection-fee), payback against an alternative warehouse in the [automated warehouse tool](/en/tools/asrs-turnkey), approval and verification statuses in the templates |
 | 21 Dec 2026 | 11 Excel templates with worked examples, take-off sheet, scope by warehouse type in the automated warehouse tool, unit price entry in the frame tool |
 | 18 Dec 2026 | First working paper on the automated warehouse cost model |
 | 27 Feb 2026 | 2026 approximate building unit costs |
 | 9 Jan 2026 | First post on the site |
 
-## Next steps
+## Planned work
 
 A tool that produces cash flow and an S-curve from the work programme is in development; until then you can use the [Excel template](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx). To hear about new posts, follow the [RSS feed](/rss.xml) or get in touch directly by [email](mailto:akyaz0261@gmail.com).

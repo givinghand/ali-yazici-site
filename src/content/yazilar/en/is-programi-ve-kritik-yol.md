@@ -42,6 +42,8 @@ Split the structural work of one floor into six activities. Durations are workin
 | E Slab rebar and sleeve fixing | C, D | 4 | 10 | 14 | 10 | 14 | **0** |
 | F Slab concrete | E | 1 | 14 | 15 | 14 | 15 | **0** |
 
+<div data-gorsel="ag"></div>
+
 **Forward pass:** ES is the largest EF of the predecessors; EF = ES + duration. E waits for C (10) and D (6), so it starts on day 10. **Backward pass:** LF is the smallest LS of the successors; LS = LF − duration. **Total float** = latest start (LS) − earliest start (ES); it is the time that can be used without changing the finish date. **Free float** is the delay that does not affect the earliest start of the next activity: for D it is 10 − 6 = 4 days. The [crane waiting example](/en/posts/crane-waiting-time-and-crew) shows three outcomes of a two-hour stop, depending on float.
 
 The critical path is **A–B–C–E–F** and the floor takes 15 days. If the sleeves are four days late the floor is not delayed; on the fifth day the critical path runs through D. A two-day delay in formwork moves the finish to day 17.
@@ -51,6 +53,13 @@ Enter the activities on A–B–C–E–F with headcounts in the **[three-week l
 ## 5. Resource levelling
 
 A programme that looks right by its dependencies cannot be executed if it needs three formwork crews in the same week. Loading limited resources such as crews and cranes into the programme reveals the realistic duration. On high-rise buildings, tower crane use is often the real constraint.
+
+Two examples with the same six activities. In the first the services crew is on another floor until day 5; in the second the formwork crew arrives two days late:
+
+| Levelling | Before | After | Floor finish |
+|---|---|---|---|
+| D moves 2 days | Days 3–6 | Days 5–8 | Stays on day 15, float falls from 4 days to 2 |
+| C moves 2 days | Days 5–10 | Days 7–12 | Moves from day 15 to **day 17** |
 
 ## 6. Baseline and updates
 

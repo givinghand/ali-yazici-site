@@ -13,6 +13,13 @@ When the client asks for new work, open the item description in the contract fir
 
 A design revision, a new request from the client or unexpected ground conditions may change the scope of work. Below is the path such work takes from identification to payment.
 
+| Step | Document needed | Effect on time |
+|---|---|---|
+| 1. Identification | Contract item description, affected drawing | Mark the affected activity |
+| 2. Recording | Written instruction, dated photo and measurement | The notice period may start on this date |
+| 3. Rate | Take-off, unit rate analysis, price sources | Days on a separate line from cost |
+| 4. Approval | Approved rate letter | Extension of time decided in a separate letter |
+
 ## 1. Identification
 
 The first step is to check whether the work is covered by one of the existing items. If the item description covers the work, it is only a quantity increase. If it does not, or the work requires a different method, material or condition, a new unit rate is needed.

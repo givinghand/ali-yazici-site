@@ -1,6 +1,7 @@
 ---
 // Kaba inşaat maliyeti aracı (TR/EN). Birim fiyatlar baz aydan TÜİK Yİ-ÜFE alt endeksleri ve TÜFE ile güncellenir; kullanıcı kendi fiyatını yazabilir.
 import Base from '../layouts/Base.astro';
+import '../styles/hesap.css';
 import Crumbs from './Crumbs.astro';
 import PageStage from './PageStage.astro';
 import { KDV_SECENEK, BETON, BAZ, FIYAT } from '../lib/kaba-yapi.js';
@@ -40,7 +41,7 @@ import ToolInfo from './ToolInfo.astro';
   </header>
   </PageStage>
 
-  <section class="wrap calc" style="padding-bottom:clamp(64px,8vw,120px)">
+  <section class="wrap calc hs" data-arac="kaba-yapi-maliyet" style="padding-bottom:clamp(64px,8vw,120px)">
     <form id="calc" class="inputs" autocomplete="off">
       <fieldset>
         <legend>{T('Yapı tipi', 'Building type')}</legend>
@@ -100,19 +101,22 @@ import ToolInfo from './ToolInfo.astro';
       </div>
     </form>
 
-    <div class="out" aria-live="polite">
+    <div class="out">
       <div class="total bp">
         <span>{T('Kaba yapı bedeli, KDV hariç', 'Structural frame cost, excl. VAT')}</span>
-        <strong id="o-net">—</strong>
-        <dl class="kdvd">
-          <div><dt>{T('Hesaplanan KDV', 'VAT')} <small id="o-kdvo"></small></dt><dd id="o-kdv">—</dd></div>
-          <div class="b"><dt>{T('KDV dahil brüt tutar', 'Gross incl. VAT')}</dt><dd id="o-total">—</dd></div>
-          <div data-tev><dt>{T('Tevkifat kesintisi', 'VAT withheld by the client')} <small id="o-tevo"></small></dt><dd id="o-tev">—</dd></div>
-          <div class="b" data-tev><dt>{T('Satıcının net tahsilatı', 'Net received by the contractor')}</dt><dd id="o-tah">—</dd></div>
-        </dl>
-        <div class="sub2"><div><small>{T('m² başına (brüt)', 'Per m² (gross)')}</small><b id="o-m2">—</b></div><div><small>{T('Kat başına (brüt)', 'Per storey (gross)')}</small><b id="o-kat">—</b></div></div>
+        <strong id="o-net" aria-live="polite">—</strong>
+        <div class="sub2">
+          <div><small>{T('Hesaplanan KDV', 'VAT')} <span id="o-kdvo"></span></small><b id="o-kdv">—</b></div>
+          <div class="b"><small>{T('KDV dahil brüt tutar', 'Gross incl. VAT')}</small><b id="o-total">—</b></div>
+          <div data-tev><small>{T('Tevkifat kesintisi', 'VAT withheld by the client')} <span id="o-tevo"></span></small><b id="o-tev">—</b></div>
+          <div class="b" data-tev><small>{T('Satıcının net tahsilatı', 'Net received by the contractor')}</small><b id="o-tah">—</b></div>
+          <div><small>{T('m² başına (brüt)', 'Per m² (gross)')}</small><b id="o-m2">—</b></div>
+          <div><small>{T('Kat başına (brüt)', 'Per storey (gross)')}</small><b id="o-kat">—</b></div>
+        </div>
       </div>
       <p class="msg bad" id="o-msg" role="status" hidden></p>
+      <h3>{T('Net, brüt ve teklif', 'Net, gross and quote')} <small class="muted">{T('aynı ölçekte', 'on the same scale')}</small></h3>
+      <div id="nb" class="bars"></div>
       <h3>{T('Tahmini miktarlar', 'Estimated quantities')}</h3>
       <div class="qty">
         <div><b id="q-b">—</b><span>{T('m³ beton', 'm³ concrete')}</span></div>
@@ -145,62 +149,32 @@ import ToolInfo from './ToolInfo.astro';
 </Base>
 
 <style>
-  .calc { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: start }
+  .calc { display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: start }
   @media (max-width: 900px) { .calc { grid-template-columns: 1fr } }
   .out { position: sticky; top: 92px }
   @media (max-width: 900px) { .out { position: static } }
   fieldset { border: 0; border-top: 1.5px solid var(--ink); margin: 0 0 24px; padding: 14px 0 0 }
   legend { font: 800 18px/1 var(--display); padding: 0 12px 0 0 }
   label { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 15px }
-  .in { display: flex; align-items: center; border: 1px solid var(--rule); background: var(--paper-2); border-radius: 4px; transition: border-color .2s }
-  .in:focus-within { border-color: var(--acc) }
   .in select { flex: 1 1 auto; width: 0; min-height: 44px; border: 0; background: none; color: inherit; font: 500 14px var(--mono); padding: 0 8px; outline: none; cursor: pointer }
   .in select option { background: var(--paper); color: var(--ink) }
-  .pr small { grid-column: 1 / -1; font: 500 11.5px var(--mono); color: var(--ink-2) }
   .in input { flex: 1 1 auto; width: 0; min-height: 44px; border: 0; background: none; color: inherit; font: 500 16px var(--mono); padding: 0 10px; text-align: right; outline: none }
-  .in em { flex: none; font: 500 12.5px var(--mono); font-style: normal; color: var(--ink-2); padding-right: 10px; white-space: nowrap }
   @media (max-width: 420px) { label { grid-template-columns: 1fr } }
   .seg { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 6px }
   .seg button { min-height: 44px; padding: 0 14px; border: 1px solid var(--rule); background: none; color: inherit; border-radius: 999px; font: 500 14.5px var(--body); cursor: pointer }
   .seg button[aria-pressed=true] { background: var(--ink); color: var(--paper); border-color: var(--ink) }
   .ozel { align-self: center; padding: 0 14px; min-height: 44px; display: inline-flex; align-items: center; border: 1px dashed var(--acc); border-radius: 999px; font: 500 14.5px var(--body) } .ozel[hidden] { display: none }
-  .err { grid-column: 1 / -1; color: var(--bad); font-size: 13.5px }
   .in input.txt { text-align: left; font: 500 14.5px var(--body) }
   .in input::placeholder { color: var(--ink-2); opacity: .9 }
-  .in.bad { border-color: var(--bad) }
   .lnk { border: 0; background: none; padding: 0; min-height: 32px; color: var(--acc-ink); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer }
-  .kdvd { margin: 0 0 18px; display: grid; gap: 8px; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 14px }
-  .kdvd div { display: flex; justify-content: space-between; gap: 12px; align-items: baseline }
-  .kdvd div[hidden] { display: none }
-  .kdvd dt { color: #a9bed3; font-size: 14.5px } .kdvd dd { margin: 0; font: 500 15px var(--mono); white-space: nowrap; font-variant-numeric: tabular-nums }
-  .kdvd .b dt { color: inherit } .kdvd .b dd { font-weight: 700; font-size: 16.5px }
   .msg.bad { color: var(--bad); margin: 14px 0 0 }
   .xls { margin-top: 20px; display: grid; gap: 12px } .xls label { border: 0; padding: 0 } .xb { display: flex; flex-wrap: wrap; gap: 10px }
   .next ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; font-size: 15px } .next a { color: var(--ink); font-weight: 600; text-underline-offset: 3px }
   .note { font-size: 14px; color: var(--ink-2); margin: 8px 0 20px }
-  .total { padding: 28px; border-radius: 2px }
-  .total > span { color: #a9bed3; font-size: 15px }
-  .total strong { display: block; font: 800 clamp(40px, 5.5vw, 68px)/1.05 var(--display); font-stretch: 115%; margin: 8px 0 22px; letter-spacing: -.02em; word-break: break-word }
-  .sub2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; border-top: 1px solid rgba(180, 210, 240, .25); padding-top: 16px }
-  .sub2 small { display: block; color: #a9bed3; font-size: 13px }
-  .sub2 b { font: 600 17px var(--mono) }
   .out h3 { font-size: 20px; margin: 32px 0 12px }
   .out h3 small { font: 400 14px var(--body); margin-left: 6px }
-  .qty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--rule) }
-  .qty div { container-type: inline-size; padding: 16px; border-right: 1px solid var(--rule) }
-  .qty div:last-child { border-right: 0 }
-  .qty b { display: block; font: 800 clamp(16px, 17cqi, 30px)/1.1 var(--display); font-stretch: 112% }
-  .qty span { color: var(--ink-2); font-size: 14px }
-  :global(.bars) { display: grid; gap: 10px }
-  :global(.bars .r) { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr) minmax(max-content, auto); gap: 14px; align-items: center; font-size: 15px }
-  :global(.bars .t) { height: 14px; background: var(--paper-2); position: relative; overflow: hidden }
-  :global(.bars .t i) { position: absolute; inset: 0 auto 0 0; background: var(--ink); transition: width .6s var(--ease) }
-  :global(.bars .r:first-child .t i) { background: var(--acc) }
-  :global(.bars .v) { font: 500 14px var(--mono); text-align: right; white-space: nowrap }
-  :global(.sens .t i) { background: var(--acc) !important; opacity: .75 }
-  @media (max-width: 560px) { :global(.bars .r) { grid-template-columns: 1fr auto } :global(.bars .t) { grid-column: 1 / -1; grid-row: 2 } }
-  .total strong, .qty b { color: var(--num) }
-  .total strong { color: var(--num-bp) }
+  .bars { --vw: 21ch }
+  .sens, #nb { --vw: 15ch }
 </style>
 
 <script>
@@ -208,6 +182,7 @@ import ToolInfo from './ToolInfo.astro';
   import { sayiOku } from '../lib/sayi.js';
   import { kabaYapi, endeksCarpani, TIPLER as PRESETS, TEMEL, BETON, BAZ, ORNEK_100 } from '../lib/kaba-yapi.js';
   import { olay } from '../scripts/olay';
+  import { tutar } from '../scripts/tutar';
   const EN = document.documentElement.lang === 'en';
   const Tr = (tr: string, en: string) => (EN ? en : tr);
   const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
@@ -298,12 +273,12 @@ import ToolInfo from './ToolInfo.astro';
       $('ozel').hidden = !!tip;
       R = ok ? x : null;
       if (ok) sonGirdi = new Date();
-      const yaz = (id: string, t: string) => ($(id).textContent = ok ? t : '—');
+      const yaz = (id: string, t: string) => tutar($(id), ok ? t : '—');
       yaz('o-net', money(x.haric)); yaz('o-kdv', money(x.kdvTutar)); yaz('o-total', money(x.brut)); yaz('o-tev', `− ${money(x.kesinti)}`); yaz('o-tah', money(x.net));
       $('o-kdvo').textContent = `(${pct0(kdv)})`; $('o-tevo').textContent = tev ? `(${tev}/10)` : '';
       form.closest('section')!.querySelectorAll<HTMLElement>('[data-tev]:not(option)').forEach((d) => (d.hidden = !tev));
       yaz('o-m2', x.m2 ? (EN ? `TRY ${tl(x.m2)}` : `${tl(x.m2)} TL`) : '—');
-      $('o-kat').textContent = ok && x.katBasi ? short(x.katBasi) : '—';
+      tutar($('o-kat'), ok && x.katBasi ? money(x.katBasi) : '—');
       const msg = $('o-msg'); msg.hidden = ok; msg.textContent = ok ? '' : girdiOk ? Tr('Hesaplanamadı. Miktar oranlarının ya da fiyatların hepsi sıfır.', 'Not calculated. All ratios or prices are zero.') : Tr('Hesaplanamadı. İşaretli alanları düzeltin.', 'Not calculated. Correct the marked fields.');
       ['xlsx', 'xlsxf'].forEach((b) => (($(b) as HTMLButtonElement).disabled = !ok));
       yaz('q-b', tl(x.beton)); yaz('q-d', tl(x.donati, x.donati < 100 ? 2 : 1)); yaz('q-k', tl(x.kalip));
@@ -317,6 +292,10 @@ import ToolInfo from './ToolInfo.astro';
       hata('tk', bos('tk') || tk > 0 ? '' : Tr('Teklif tutarını sıfırdan büyük bir sayı olarak yazın.', 'Enter the quote as a number above zero.'));
       if (!to.dataset.ilk) to.dataset.ilk = to.textContent || '';
       to.textContent = ok && tk > 0 ? Tr(`Teklif, bu hesabın ${tk >= x.haric ? 'üzerinde' : 'altında'}: ${tk >= x.haric ? '+' : '−'}${money(Math.abs(tk - x.haric))} (${tk >= x.haric ? '+' : '−'}${pct(Math.abs(tk / x.haric - 1) * 100)}), ${tl(tk / A)} TL/m² KDV hariç.`, `The quote is ${tk >= x.haric ? 'above' : 'below'} this calculation: ${tk >= x.haric ? '+' : '−'}${money(Math.abs(tk - x.haric))} (${pct(Math.abs(tk / x.haric - 1) * 100)}), TRY ${tl(tk / A)}/m² excl. VAT.`) : to.dataset.ilk;
+      // Net, brüt ve varsa teklif aynı eksende
+      const nb: [string, number][] = [[Tr('KDV hariç', 'Excl. VAT'), x.haric], [Tr('KDV dahil', 'Incl. VAT'), x.brut], ...(tk > 0 ? [[Tr('Aldığınız teklif, KDV hariç', 'Your quote, excl. VAT'), tk] as [string, number]] : [])];
+      const nm = Math.max(...nb.map((r) => r[1])) || 1;
+      $('nb').innerHTML = ok ? nb.map(([n, v]) => `<div class="r"><span>${n}</span><span class="t"><i style="width:${(v / nm) * 100}%"></i></span><span class="v">${money(v).replace(/ /g, '\u00a0')}</span></div>`).join('') : '';
       const ly = $('ln-ym') as HTMLAnchorElement; ly.search = alanOk ? `?a=${A}` : '';
       try {
         const s: Record<string, string> = {};

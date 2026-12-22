@@ -4,7 +4,7 @@
    Hesapla / Öğren / Uygula kelimeleri sırayla öne çıkar, altında o aşamanın bağlantıları açılır.
    Hareket azaltıldığında sabitleme yok; bütün aşamalar alt alta görünür.
    ========================================================================== */
-.lx { --lp: 0; position: relative; height: 340vh; height: 340svh; margin-top: -69px; background: #030912; color: var(--bp-ink) }
+.lx { --lp: 0; position: relative; height: 260vh; height: 260svh; margin-top: -69px; background: #030912; color: var(--bp-ink) }
 .lx-stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; isolation: isolate }
 .lx-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: radial-gradient(110% 80% at 70% 110%, #123c66 0%, #08203a 42%, #030a15 80%) }
 .lx-bg i { position: absolute; width: 60vmax; aspect-ratio: 1; border-radius: 50%; mix-blend-mode: screen }
@@ -23,24 +23,24 @@
 /* giriş sorusu ile üç aşama kelimesi aynı kutuyu paylaşır; soru yalnız girişte görünür */
 .lx-hs { display: grid; align-items: end }
 .lx-hs > * { grid-area: 1 / 1 }
-.lx-q { margin: 0; max-width: 17ch; font: 800 clamp(34px, min(4.3vw, 7.4vh), 68px)/1.06 var(--display); font-stretch: 112%; letter-spacing: -.028em; text-wrap: balance; color: #f2f7fd; transition: opacity .5s var(--ease), transform .6s var(--ease) }
-.lx-hs .lx-h { transition: opacity .5s var(--ease) }
-.js .lx[data-ph="0"] .lx-h { opacity: 0 }
-.js .lx:is([data-ph="1"], [data-ph="2"], [data-ph="3"]) .lx-q { opacity: 0; transform: translateY(-14px) }
-.lx[data-ph="all"] .lx-hs, html:not(.js) .lx-hs { display: block }
+.lx-q { margin: 0; max-width: 17ch; font: 800 clamp(34px, min(4.3vw, 7.4vh), 68px)/1.06 var(--display); font-stretch: 112%; letter-spacing: -.028em; text-wrap: balance; color: #f2f7fd; transition: opacity .2s var(--ease) }
+.lx-hs .lx-h { transition: opacity .2s var(--ease) }
+.lx[data-ph="0"] .lx-h { opacity: 0 }
+.lx:is([data-ph="1"], [data-ph="2"], [data-ph="3"]) .lx-q { opacity: 0 }
+.lx[data-ph="all"] .lx-hs { display: block }
 .lx-w { display: inline-block; overflow: hidden; padding-bottom: .1em }
-.lx-w > span { display: inline-block; background: linear-gradient(180deg, #fff 0%, #eef5fc 45%, #9ab3cd 100%); -webkit-background-clip: text; background-clip: text; color: transparent; animation: lxup .9s calc(var(--i) * .08s) cubic-bezier(.16, .84, .12, 1) both; transition: opacity .6s var(--ease), filter .6s var(--ease), transform .7s var(--ease) }
+.lx-w > span { display: inline-block; background: linear-gradient(180deg, #fff 0%, #eef5fc 45%, #9ab3cd 100%); -webkit-background-clip: text; background-clip: text; color: transparent; animation: lxup .9s calc(var(--i) * .08s) cubic-bezier(.16, .84, .12, 1) both; transition: opacity .22s var(--ease) }
 .lx-w:nth-child(2) > span { background-image: linear-gradient(90deg, var(--acc-bp), #8fb6ff) }
 .lx-w:nth-child(3) > span { background-image: linear-gradient(90deg, var(--num-bp), #ffd166) }
 @keyframes lxup { from { transform: translateY(.16em) } }
 /* etkin aşamanın kelimesi parlak, diğerleri sönük */
-.lx:is([data-ph="1"], [data-ph="2"], [data-ph="3"]) .lx-w > span { opacity: .22; filter: blur(1.5px) }
-.lx[data-ph="1"] .lx-w:nth-child(1) > span, .lx[data-ph="2"] .lx-w:nth-child(2) > span, .lx[data-ph="3"] .lx-w:nth-child(3) > span { opacity: 1; filter: none; transform: translateY(-2px) }
+.lx:is([data-ph="1"], [data-ph="2"], [data-ph="3"]) .lx-w > span { opacity: .42 }
+.lx[data-ph="1"] .lx-w:nth-child(1) > span, .lx[data-ph="2"] .lx-w:nth-child(2) > span, .lx[data-ph="3"] .lx-w:nth-child(3) > span { opacity: 1 }
 
 .lx-panes { display: grid; margin-top: clamp(18px, 3.4vh, 36px) }
-.lx-pane { grid-area: 1 / 1; align-self: start; transition: opacity .55s var(--ease), transform .7s var(--ease), filter .55s var(--ease), visibility 0s .7s; max-width: 560px }
-.js .lx:not([data-ph="all"]) .lx-pane { opacity: 0; transform: translateY(26px); filter: blur(8px); visibility: hidden; pointer-events: none }
-.js .lx[data-ph="0"] .p0, .js .lx[data-ph="1"] .p1, .js .lx[data-ph="2"] .p2, .js .lx[data-ph="3"] .p3 { opacity: 1; transform: none; filter: none; visibility: visible; pointer-events: auto; transition-delay: .12s, .12s, .12s, 0s }
+.lx-pane { grid-area: 1 / 1; align-self: start; transition: opacity .2s var(--ease), visibility 0s .2s; max-width: 560px }
+.lx:not([data-ph="all"]) .lx-pane { opacity: 0; visibility: hidden; pointer-events: none }
+.lx[data-ph="0"] .p0, .lx[data-ph="1"] .p1, .lx[data-ph="2"] .p2, .lx[data-ph="3"] .p3 { opacity: 1; visibility: visible; pointer-events: auto; transition-delay: .06s, 0s }
 .lx-lede { margin: 0; font-size: clamp(16px, 1.3vw, 19px); line-height: 1.55; color: #b6c9de; animation: slip .8s 0.07s var(--ease) both; max-width: 46ch }
 .lx-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: clamp(20px, 3vh, 32px); animation: slip .8s 0.10s var(--ease) both }
 .lx-cta .btn { box-shadow: 0 14px 44px -12px rgba(95, 224, 211, .55) }
@@ -51,11 +51,9 @@
 .p3 .lx-pn b { color: var(--num-bp) }
 .lx-pd { margin: 0 0 14px; font-size: clamp(15.5px, 1.2vw, 18px); line-height: 1.5; color: #c9d8e7; max-width: 48ch }
 .lx-pl { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px }
-.lx-pl li { transition: opacity .5s var(--ease), transform .6s var(--ease); transition-delay: calc(.18s + var(--k) * 70ms) }
-.js .lx:not([data-ph="all"]) .lx-pane:not([inert]) .lx-pl li { opacity: 1 }
-.js .lx-pane[inert] .lx-pl li { opacity: 0; transform: translateX(-16px); transition-delay: 0s }
 .lx-pl a { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 11px 14px; border-radius: 12px; background: rgba(255, 255, 255, .05); border: 1px solid rgba(180, 210, 240, .14); color: #eaf2fb; text-decoration: none; font-weight: 600; font-size: 15px; line-height: 1.3; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); transition: background .25s, border-color .25s, transform .35s var(--ease) }
 .lx-pl a:hover { background: rgba(95, 224, 211, .1); border-color: rgba(95, 224, 211, .5); transform: translateX(4px) }
+.lx-pl a.cift { padding-block: 7px }
 .lx-pl small { flex: none; font: 500 11.5px var(--mono); color: #8fb0cc; letter-spacing: .03em }
 .lx-pgo { margin-top: 10px }
 
@@ -65,35 +63,39 @@
 .lx-facts b { font: 600 14px/1 var(--mono); color: #eaf2fb }
 .lx-facts a:hover { border-color: rgba(95, 224, 211, .5); color: #eaf2fb; background: rgba(95, 224, 211, .08) }
 
-/* --- aşama göstergesi: etiketli üç çubuk --- */
+/* --- aşama seçici: üç düğme; kaydırma ikinci yoldur --- */
 .lx-stage { display: none }
-.lx-hud { position: absolute; inset-inline-start: max(var(--gut), calc((100% - var(--max)) / 2)); bottom: clamp(22px, 4.5vh, 44px); display: flex; gap: 10px; width: min(420px, 50%); margin: 0; padding: 0; list-style: none }
-.lx-hud li { flex: 1; display: grid; gap: 8px }
-.lx-hud span { font: 500 11.5px/1 var(--mono); letter-spacing: .06em; color: #6f88a1; transition: color .4s var(--ease); white-space: nowrap }
-.lx-hud b { font-weight: 500; color: #4f6782; margin-inline-end: 4px; transition: color .4s var(--ease) }
-.lx-hud li.on span { color: #eaf2fb }
+.lx .ks { display: none }
+.lx-alt { position: absolute; inset-inline: max(var(--gut), calc((100% - var(--max)) / 2)); bottom: clamp(18px, 3.6vh, 36px); display: flex; align-items: flex-end; justify-content: space-between; gap: 14px 28px }
+.lx-hud { display: flex; gap: 10px; flex: 0 1 480px; margin: 0; padding: 0; list-style: none }
+.lx-hud li { flex: 1 }
+.lx-hud button { display: grid; align-content: end; gap: 9px; width: 100%; min-height: 44px; padding: 8px 0 6px; border: 0; background: none; color: inherit; text-align: start; cursor: pointer }
+.lx-hud span { font: 600 13px/1 var(--mono); letter-spacing: .03em; color: #a9bfd4; transition: color .18s; white-space: nowrap }
+.lx-hud b { font-weight: 500; color: #7f9bb8; margin-inline-end: 4px; transition: color .18s }
+.lx-hud button:hover span, .lx-hud li.on span { color: #fff }
 .lx-hud li.on b { color: var(--acc-bp) }
 .lx-hud li:nth-child(3).on b { color: var(--num-bp) }
-.lx-hud i { height: 3px; border-radius: 3px; background: rgba(180, 210, 240, .16); overflow: hidden }
+.lx-hud i { height: 3px; border-radius: 3px; background: rgba(180, 210, 240, .24); overflow: hidden }
 .lx-hud u { display: block; height: 100%; background: var(--acc-bp); transform-origin: 0 50%; transform: scaleX(0) }
 .lx-hud li:nth-child(3) u { background: var(--num-bp) }
-.lx-cue { position: absolute; right: max(var(--gut), calc((100% - var(--max)) / 2)); bottom: 26px; display: flex; align-items: center; gap: 12px; color: #9fb6cc; font: 500 12px var(--mono); text-decoration: none; opacity: clamp(0, calc(1 - var(--lp) * 10), 1) }
-.lx-cue i { width: 1px; height: 38px; background: linear-gradient(var(--acc-bp), transparent); animation: cue 2.2s ease-in-out infinite }
+.lx-hud button:focus-visible, .lx-cue:focus-visible { outline: 2px solid var(--acc-bp); outline-offset: 4px }
+.lx-cue { flex: none; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: #cfe0f0; font: 600 14px/1.2 var(--body); text-decoration: none }
+.lx-cue:hover { color: #fff }
+.lx-cue i { width: 1px; height: 34px; background: linear-gradient(var(--acc-bp), transparent); animation: cue 2.2s ease-in-out infinite }
 @keyframes cue { 0% { transform: scaleY(0); transform-origin: top } 50% { transform: scaleY(1); transform-origin: top } 51% { transform-origin: bottom } 100% { transform: scaleY(0); transform-origin: bottom } }
 
 /* mobil: sabitleme sürer. Dikey düzen: başlık, yapı alanı (stage), aşama içeriği, gösterge. Hiçbir katman üst üste binmez;
    canvas yapıyı yalnızca .lx-stage kutusunun içine sığdırır. */
 @media (max-width: 900px) {
-  .lx { height: 360vh; height: 360svh }
-  .lx-stick { height: 100vh; height: 100dvh }
-  .lx-copy { position: absolute; inset: 69px 0 calc(max(18px, env(safe-area-inset-bottom)) + 26px + clamp(22px, 3.8vh, 34px)); width: auto; padding: clamp(14px, 3.2vh, 28px) var(--gut) 0; display: flex; flex-direction: column }
+  .lx-stick { height: 100vh; height: 100dvh; display: flex; flex-direction: column; padding-top: 69px }
+  .lx-copy { position: relative; inset: auto; flex: 1 1 auto; min-height: 0; width: auto; padding: clamp(10px, 2.6vh, 28px) var(--gut) 0; display: flex; flex-direction: column }
+  .lx .uz { display: none } .lx .ks { display: inline }
   .lx-hs { flex: none }
   .lx-h { font-size: clamp(30px, 9.4vw, 54px); gap: 0 .24em }
   .lx-q { font-size: clamp(25px, 7.4vw, 42px); max-width: 20ch }
-  .lx-stage { display: block; flex: 1 1 auto; min-height: 90px }
+  .lx-stage { display: block; flex: 1 1 0; min-height: 0 }
   .lx-panes { flex: none; margin: 0 }
   .lx-pane { max-width: none }
-  .js .lx:not([data-ph="all"]) .lx-pane { transform: translateY(14px) }
   .lx-pn { display: none }
   .lx-lede { font-size: 15.5px; line-height: 1.5; color: #c4d5e6 }
   .lx-cta { margin-top: 16px; gap: 10px 22px }
@@ -103,62 +105,115 @@
   .lx-pl a { padding: 11px 2px; border: 0; border-bottom: 1px solid rgba(180, 210, 240, .14); border-radius: 0; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; font-size: 14.5px }
   .lx-pl a::after { content: '→'; color: var(--acc-bp); font-weight: 500 }
   [dir=rtl] .lx-pl a::after { content: '←' }
-  .lx-pl small { display: none }
+  html:is([lang=tr], [lang=en]) .lx-pl small { display: none }
+  .lx-pl a > span { flex: 1 }
   .lx-pl li:nth-child(n+4) { display: none }
-  .lx-pl span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0 }
   .lx-pane.p0 { align-self: end }
   .lx-facts { margin-top: 16px; gap: 6px }
   .lx-facts a { padding: 6px 10px; font-size: 12.5px }
   .lx-pgo { margin-top: 4px; padding: 10px 0 0; font-size: 15px }
-  .lx-hud { inset-inline: var(--gut); width: auto; bottom: max(18px, env(safe-area-inset-bottom)) }
-  .lx-hud span { font-size: 11px }
-  .lx-cue { display: none }
+  .lx-alt { position: static; flex: none; flex-direction: column; align-items: stretch; gap: 0; padding: 10px var(--gut) max(6px, env(safe-area-inset-bottom)) }
+  .lx-hud { flex: none }
+  .lx-hud span { font-size: 12px }
+  .lx-cue { justify-content: center; font-size: 14px }
+  .lx-cue i { display: none }
 }
-@media (max-width: 900px) and (max-height: 720px) { .lx-facts { display: none } .lx-pl li:nth-child(n+3) { display: none } .lx-pd { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden } }
-@media (max-width: 900px) and (max-height: 600px) { .lx-pd { display: none } .lx-lede { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden } }
-@media (min-width: 901px) and (max-height: 820px) { .lx-cue { display: none } .lx-pl a { padding: 8px 12px } .lx-pl li:nth-child(n+4) { display: none } .lx-copy { top: calc(69px + clamp(20px, 6vh, 60px)) } }
+@media (max-width: 900px) and (max-height: 720px) { .lx-facts { display: none } .lx-pl li:nth-child(n+3) { display: none } }
+@media (max-width: 900px) and (max-height: 600px) { .lx-pd { display: none } }
+@media (min-width: 901px) and (max-height: 820px) { .lx-facts { display: none } .lx-pl a { padding: 8px 12px } .lx-pl li:nth-child(n+4) { display: none } .lx-copy { top: calc(69px + clamp(20px, 6vh, 60px)) } }
+/* Doğal akış: hareket azaltıldığında, alçak yatay ekranda ve metin sabit sahneye sığmadığında (landing.ts → .akis)
+   sabitleme kalkar; giriş ve üç aşama alt alta okunur. Alçak ekranda çizim kaldırılır. */
 @media (prefers-reduced-motion: reduce) {
   .lx { height: auto }
-  .lx-stick { position: relative; height: auto; min-height: 100svh; padding: calc(69px + 40px) var(--gut) 48px }
-  .lx-copy { position: relative; left: auto; top: auto; bottom: auto; width: auto; max-width: 660px }
-  .lx-panes { display: grid; gap: 28px }
-  .lx-pane { grid-area: auto }
-  .lx-hud, .lx-cue { display: none }
-  .lx canvas { opacity: .35 }
+  .lx .lx-stick { position: relative; display: block; height: auto; min-height: 0; padding: calc(69px + clamp(12px, 4vh, 40px)) 0 28px }
+  .lx .lx-copy { position: relative; display: block; inset: auto; width: auto; max-width: 760px; margin-inline: max(var(--gut), calc((100% - var(--max)) / 2)); padding: 0 }
+  .lx .lx-hs { display: block }
+  .lx .lx-q { max-width: none; font-size: clamp(22px, min(6.4vh, 7.2vw), 44px) }
+  .lx .lx-h, .lx .lx-stage, .lx .lx-hud { display: none }
+  .lx .lx-panes { display: grid; gap: 28px; margin-top: 10px }
+  .lx .lx-pane { grid-area: auto; opacity: 1 !important; visibility: visible !important; pointer-events: auto !important; max-width: none }
+  .lx .lx-pn { display: block }
+  .lx .lx-pl li { display: block }
+  .lx .lx-alt { position: static; margin-top: 20px; padding: 0 max(var(--gut), calc((100% - var(--max)) / 2)); align-items: flex-start }
+  .lx canvas { opacity: .16 }
 }
+@media (orientation: landscape) and (max-height: 520px) {
+  .lx { height: auto }
+  .lx .lx-stick { position: relative; display: block; height: auto; min-height: 0; padding: calc(69px + clamp(12px, 4vh, 40px)) 0 28px }
+  .lx .lx-copy { position: relative; display: block; inset: auto; width: auto; max-width: 760px; margin-inline: max(var(--gut), calc((100% - var(--max)) / 2)); padding: 0 }
+  .lx .lx-hs { display: block }
+  .lx .lx-q { max-width: none; font-size: clamp(22px, min(6.4vh, 7.2vw), 44px) }
+  .lx .lx-h, .lx .lx-stage, .lx .lx-hud { display: none }
+  .lx .lx-panes { display: grid; gap: 28px; margin-top: 10px }
+  .lx .lx-pane { grid-area: auto; opacity: 1 !important; visibility: visible !important; pointer-events: auto !important; max-width: none }
+  .lx .lx-pn { display: block }
+  .lx .lx-pl li { display: block }
+  .lx .lx-alt { position: static; margin-top: 20px; padding: 0 max(var(--gut), calc((100% - var(--max)) / 2)); align-items: flex-start }
+  .lx canvas { display: none }
+  .lx .lx-topic { margin-bottom: 4px }
+  .lx .lx-cta { margin-top: 12px }
+}
+.lx.akis { height: auto }
+.lx.akis .lx-stick { position: relative; display: block; height: auto; min-height: 0; padding: calc(69px + clamp(12px, 4vh, 40px)) 0 28px }
+.lx.akis .lx-copy { position: relative; display: block; inset: auto; width: auto; max-width: 760px; margin-inline: max(var(--gut), calc((100% - var(--max)) / 2)); padding: 0 }
+.lx.akis .lx-hs { display: block }
+.lx.akis .lx-q { max-width: none; font-size: clamp(22px, min(6.4vh, 7.2vw), 44px) }
+.lx.akis .lx-h, .lx.akis .lx-stage, .lx.akis .lx-hud { display: none }
+.lx.akis .lx-panes { display: grid; gap: 28px; margin-top: 10px }
+.lx.akis .lx-pane { grid-area: auto; opacity: 1 !important; visibility: visible !important; pointer-events: auto !important; max-width: none }
+.lx.akis .lx-pn { display: block }
+.lx.akis .lx-pl li { display: block }
+.lx.akis .lx-alt { position: static; margin-top: 20px; padding: 0 max(var(--gut), calc((100% - var(--max)) / 2)); align-items: flex-start }
+.lx.akis canvas { display: none }
 
-/* --- keşfet: altı kapı --- */
+/* --- keşfet: üç ihtiyaç (doğrudan bağlantılar) ve tek satırlık bölüm dizini --- */
 .lx-sec .head h2 br { display: inline }
-.lx-doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px }
-.lx-door { --dc: var(--acc); position: relative; display: flex; flex-direction: column; gap: 12px; min-height: 320px; padding: clamp(24px, 2.4vw, 34px); border: 1px solid var(--card-line, var(--rule)); border-radius: 24px; background: var(--card, var(--paper-2)); box-shadow: var(--card-sh); color: var(--ink); text-decoration: none; overflow: hidden; isolation: isolate; transition: opacity 1s var(--ease), transform .6s var(--ease), box-shadow .4s, border-color .3s; transition-delay: var(--rd, 0s) }
-.lx-door.d0 { background: var(--bp); color: var(--bp-ink); border-color: transparent; --dc: var(--acc-bp) }
-.lx-door.d0::before { content: ''; position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(var(--bp-line) 1px, transparent 1px), linear-gradient(90deg, var(--bp-line) 1px, transparent 1px); background-size: 32px 32px; mask: radial-gradient(120% 90% at 100% 0%, #000, transparent 70%); -webkit-mask: radial-gradient(120% 90% at 100% 0%, #000, transparent 70%) }
-.lx-door.d3, .lx-door.d4 { --dc: var(--num) }
-.lx-door::after { content: ''; position: absolute; width: 380px; aspect-ratio: 1; right: -140px; top: -160px; z-index: -1; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--dc) 22%, transparent), transparent 65%); transition: transform .8s var(--ease) }
-.lx-door:hover::after { transform: translate(-30px, 30px) scale(1.15) }
-.lx-door:hover { transform: translateY(-4px); box-shadow: var(--card-sh-h, 0 30px 60px -36px rgba(0, 0, 0, .5)); border-color: color-mix(in srgb, var(--acc) 50%, transparent) }
-.lx-dn { position: absolute; right: clamp(22px, 2.4vw, 34px); top: clamp(18px, 2vw, 28px); font: 800 clamp(48px, 5vw, 80px)/1 var(--display); font-stretch: 120%; color: transparent; -webkit-text-stroke: 1px color-mix(in srgb, currentColor 28%, transparent) }
-.lx-door .ic { width: 52px; height: 52px; stroke: currentColor; fill: none; stroke-width: 1.5; color: color-mix(in srgb, currentColor 80%, transparent) }
-.lx-door .ic .r { stroke: var(--dc) }
-.lx-dk { margin: 6px 0 0; font: 500 12.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--dc) }
-.lx-door h3 { font-size: clamp(26px, 2.6vw, 38px); font-stretch: 115% }
-.lx-dt { margin: 0; max-width: 46ch; color: color-mix(in srgb, currentColor 78%, transparent); line-height: 1.55 }
-.lx-door dl { display: flex; flex-wrap: wrap; gap: 14px 34px; margin: auto 0 0; padding-top: 14px }
-.lx-door dl div { display: grid; gap: 2px }
-.lx-door dt { font: 800 clamp(24px, 2.4vw, 34px)/1 var(--display); font-stretch: 115%; color: var(--num) }
-.lx-door.d0 dt { color: var(--num-bp) }
-.lx-door dd { margin: 0; font: 500 12px var(--mono); color: color-mix(in srgb, currentColor 70%, transparent) }
-.lx-go { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; font-weight: 600; color: var(--dc) }
-.lx-go .ar { transition: transform .35s var(--ease) }
-a:hover .lx-go .ar { transform: translateX(5px) }
-@media (max-width: 1000px) { .lx-doors { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
-@media (max-width: 640px) { .lx-doors { grid-template-columns: 1fr } .lx-door { min-height: 0 } }
+.lx-iht { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px }
+.lx-ih { display: flex; flex-direction: column; padding: clamp(20px, 2vw, 28px); border: 1px solid var(--card-line, var(--rule)); border-radius: 22px; background: var(--card, var(--paper-2)); box-shadow: var(--card-sh) }
+.lx-ih h3 { font-size: clamp(20px, 1.8vw, 26px); font-stretch: 110% }
+.lx-ih > p { margin: 6px 0 12px; font-size: 14.5px; color: var(--ink-2) }
+.lx-ih ol { margin: 0 0 8px; padding: 0; list-style: none; border-top: 1px solid var(--rule) }
+.lx-ih li { border-bottom: 1px solid var(--rule) }
+.lx-ih li a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 46px; padding: 9px 2px; font-weight: 600; font-size: 15.5px; line-height: 1.3; color: var(--ink); text-decoration: none }
+.lx-ih li a:hover { color: var(--acc-ink) }
+.lx-ih li small { flex: none; font: 500 12px var(--mono); color: var(--ink-2) }
+.lx-ih li .lx-son { color: var(--acc-ink) }
+.lx-ih .lx-go { margin-top: auto; padding-top: 10px; color: var(--acc-ink); text-decoration: none }
+/* İşin sırası numarayla görünür */
+[data-ih=rehber] ol { counter-reset: ih }
+[data-ih=rehber] li { counter-increment: ih }
+[data-ih=rehber] li a { justify-content: flex-start; min-height: 40px; padding-block: 6px }
+[data-ih=rehber] li a::before { content: counter(ih); flex: none; width: 1.6em; font: 600 13px var(--mono); color: var(--num) }
+.lx-ao { display: block; margin-top: 2px; font-size: 13px; font-weight: 500; opacity: .75; text-align: start }
+[dir=rtl] .lx-ao { text-align: right }
+.lx-go { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; font-weight: 600; color: var(--acc-ink) }
+.lx-go .ar { transition: transform .18s var(--ease) }
+.lx-dizin { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin-top: 22px; border-block: 1.5px solid var(--ink) }
+.lx-dizin a { display: grid; gap: 2px; padding: 14px 16px; color: var(--ink); text-decoration: none }
+.lx-dizin a + a { border-inline-start: 1px solid var(--rule) }
+.lx-dizin b { font-size: 16px; overflow-wrap: anywhere }
+@media (max-width: 380px) { .lx-dizin b { font-size: 15px } }
+.lx-dizin span { font: 500 12.5px var(--mono); color: var(--ink-2) }
+.lx-dizin a:hover b { color: var(--acc-ink) }
+:is(.lx-ih, .lx-dizin) a[data-en]::after { margin-inline-start: 0 }
+.lx-dizin a[data-en]::after { justify-self: start }
+@media (max-width: 1000px) { .lx-iht { grid-template-columns: 1fr 1fr } .lx-ih:last-child { grid-column: 1 / -1 } .lx-dizin { grid-template-columns: repeat(3, minmax(0, 1fr)) } .lx-dizin a:nth-child(4) { border-inline-start: 0 } .lx-dizin a:nth-child(n+4) { border-top: 1px solid var(--rule) } }
+@media (max-width: 700px) {
+  .lx-iht { grid-template-columns: 1fr; gap: 14px }
+  .lx-dizin { grid-template-columns: 1fr }
+  .lx-dizin a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 46px; padding: 8px 4px }
+  .lx-dizin a + a { border-inline-start: 0; border-top: 1px solid var(--rule) }
+  .lx-dizin a[data-en]::after { order: 3 } .lx-dizin a[data-en] span { margin-inline-start: auto }
+}
+.lx-son-bant { padding-block: clamp(40px, 6vw, 80px) }
+.lx-son-bant .lx-end { margin-top: 0 }
 
 /* --- araç vitrini: koyu bant, masaüstünde sabitlenip yana akar --- */
 .lx-tools { --ltp: 0; position: relative; background: #061424; color: var(--bp-ink) }
 .lx-tools.pin { height: calc(100vh + var(--lt-h, 0px)) }
 .lt-stick { padding-block: clamp(56px, 8vw, 110px); overflow: hidden }
 .lx-tools.pin .lt-stick { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: 60px 40px }
+.lx-tools .wrap { width: 100% }
 .lt-head { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: end; gap: 24px; margin-bottom: clamp(28px, 4vw, 48px); padding-bottom: 20px; border-bottom: 1.5px solid rgba(180, 210, 240, .3) }
 .lt-head h2 { font-size: clamp(32px, 5vw, 56px) }
 .lt-head > p { justify-self: end; max-width: 44ch; color: #b6c9de; margin: 0 }
@@ -172,23 +227,31 @@ a.lt-card:hover { border-color: rgba(95, 224, 211, .55); background: rgba(255, 2
 .lt-n { position: absolute; top: 14px; right: 16px; margin: 0 !important; font: 500 12px var(--mono); color: #9fb6cc; background: rgba(3, 10, 21, .6); padding: 4px 8px; border-radius: 6px }
 .lt-card .st { align-self: flex-start; font: 500 12px var(--mono); padding: 4px 10px; border-radius: 999px; border: 1px solid rgba(95, 224, 211, .5); color: var(--acc-bp) }
 .lt-card h3 { font-size: clamp(20px, 1.7vw, 24px); line-height: 1.15 }
-.lt-card p { margin: 0; color: #b6c9de; font-size: 15px; line-height: 1.55 }
+.lt-card p { margin: 0; hyphens: auto; overflow-wrap: anywhere; color: #b6c9de; font-size: 15px; line-height: 1.55 }
 .lt-go { margin-top: auto !important; display: inline-flex; gap: 8px; font-weight: 600; color: var(--acc-bp) }
-.lt-more, .lt-next { padding-top: 56px }
+.lt-more { padding-top: 56px }
 .lt-more { background: linear-gradient(160deg, rgba(95, 224, 211, .16), rgba(255, 255, 255, .04)) }
 .lt-card ul { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; font: 500 13px/1.4 var(--mono); color: #cfe0f0 }
 .lt-card ul li::before { content: '— '; color: var(--acc-bp) }
-.lt-next { border-style: dashed; background: none }
-.lt-next .lt-n { position: static; align-self: flex-start; color: var(--num-bp) }
+.lt-haz { margin: 22px 0 0; font-size: 14.5px; line-height: 1.5; color: #9fb6cc }
+.lt-haz b { margin-inline-end: 10px; padding: 3px 9px; border: 1px dashed rgba(180, 210, 240, .4); border-radius: 6px; font: 500 12px var(--mono); color: #cfe0f0 }
+.lt-nav { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin-bottom: 18px }
+.lt-nav button { display: grid; place-items: center; width: 46px; height: 46px; padding: 0; border: 1px solid rgba(180, 210, 240, .4); border-radius: 50%; background: none; color: inherit; cursor: pointer; transition: background .15s, border-color .15s, opacity .15s }
+.lt-nav button:hover { background: rgba(95, 224, 211, .14); border-color: var(--acc-bp) }
+.lt-nav button:disabled { opacity: .35; cursor: default; background: none; border-color: rgba(180, 210, 240, .4) }
+.lt-nav svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+[dir=rtl] .lt-nav svg { transform: scaleX(-1) }
+.lt-say { min-width: 5.2em; text-align: center; font: 600 14px/1 var(--mono); font-variant-numeric: tabular-nums; color: #cfe0f0 }
 .lt-bar { margin-top: 28px; height: 2px; background: rgba(180, 210, 240, .16); position: relative; overflow: hidden; display: none }
 .lx-tools.pin .lt-bar { display: block }
 .lt-bar { margin-inline: 0 }
 .lt-bar i { position: absolute; inset: 0; background: var(--acc-bp); transform-origin: 0 50%; transform: scaleX(var(--ltp)) }
 @media (max-width: 900px) {
-  .lt-head { grid-template-columns: 1fr } .lt-head > p { justify-self: start }
-  .lt-track { overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; scrollbar-width: none }
+  .lt-head { grid-template-columns: 1fr; margin-bottom: 18px } .lt-head > p { justify-self: start }
+  .lt-nav { justify-content: space-between }
+  .lt-track { overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gut); padding-bottom: 8px; scrollbar-width: none }
   .lt-track::-webkit-scrollbar { display: none }
-  .lt-card { flex-basis: 82%; scroll-snap-align: center }
+  .lt-card { flex-basis: 82%; scroll-snap-align: start }
 }
 
 /* --- güncel: öne çıkan yazı + liste --- */
@@ -234,17 +297,11 @@ a.lt-card:hover { border-color: rgba(95, 224, 211, .55); background: rgba(255, 2
 .lx-orn small { display: block; font-size: 13px }
 .lx-orn b { font: 600 19px/1.4 var(--mono); color: #fff }
 .lx-orn a:hover b { text-decoration: underline; text-underline-offset: 4px }
-.lx-secim { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin: 0 0 28px; padding: 0; list-style: none; border-block: 1.5px solid var(--ink) }
-.lx-secim li + li { border-inline-start: 1px solid var(--rule) }
-.lx-secim a { display: grid; gap: 4px; height: 100%; padding: 18px 20px; color: var(--ink); text-decoration: none }
-.lx-secim b { font-size: 18px }
-.lx-secim span { font-size: 14.5px; color: var(--ink-2) }
-.lx-secim a:hover b { color: var(--acc-ink) }
-@media (max-width: 760px) { .lx-secim { grid-template-columns: 1fr } .lx-secim li + li { border-inline-start: 0; border-top: 1px solid var(--rule) } .lx-secim a { padding: 14px 4px } }
 @media (max-width: 900px) { .lx-facts { display: none } .lx-orn b { font-size: 17px } }
 @media (max-width: 900px) and (max-height: 620px) { .lx-orn { display: none } }
 .lx-orn a { border-bottom: 0; box-shadow: none; background: none }
 :is(.lx-orn, .lx-facts) a[data-en]::after { display: none }
+@media (min-width: 901px) { .lx-pl a[data-en]::after { display: none } }
 @media (max-width: 900px) {
   .lx-cta { flex-wrap: nowrap; gap: 14px }
   .lx-cta .btn { padding: 13px 16px; font-size: 14.5px; white-space: nowrap }
@@ -254,4 +311,11 @@ a.lt-card:hover { border-color: rgba(95, 224, 211, .55); background: rgba(255, 2
 @media (max-width: 900px) and (max-height: 760px) { html:not([lang=tr], [lang=en]) .lx-orn { display: none } }
 @media (max-width: 380px) { .lx-cta { gap: 12px } .lx-cta .btn { flex: none; padding: 13px 15px; font-size: 14px } .lx-cta .ar { display: none } }
 @media (max-width: 900px) { html:not([lang=tr], [lang=en]) .lx-cta { flex-wrap: wrap; gap: 6px 18px } html:not([lang=tr], [lang=en]) .lx-cta .btn { flex: none } }
-:is(.lx-orn, .lx-secim) a { background: none !important; box-shadow: none !important }
+:is(.lx-orn, .lx-ih, .lx-dizin) a { background: none !important; box-shadow: none !important }
+
+/* Aydınlık temada kahraman koyu kalır; arkadaki ışık açılır, örnek sonuç açık yüzeye geçer */
+.lx-bg { background: radial-gradient(110% 80% at 70% 110%, light-dark(#2a6a9f, #123c66) 0%, light-dark(#123e66, #08203a) 42%, light-dark(#0a2440, #030a15) 80%) }
+.lx-tools { background: light-dark(#0c2743, #061424) }
+.lx-orn a { padding: 10px 16px 10px 14px; border-radius: 0 12px 12px 0; background: light-dark(#f4f7fa, rgba(255, 255, 255, .06)) !important; color: light-dark(#34424f, #c4d5e6) }
+[dir=rtl] .lx-orn a { border-radius: 12px 0 0 12px }
+.lx-orn b { color: light-dark(#0e2c4a, #fff) }

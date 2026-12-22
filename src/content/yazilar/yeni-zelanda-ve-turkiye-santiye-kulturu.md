@@ -9,9 +9,15 @@ category: Kariyer
 tags: [yeni-zelanda, şantiye, maliyet, kariyer, yurtdışı]
 ---
 
-Auckland’daki konut projesinde kapatma öncesi denetimi beklerken bir eksiğin bizi yeni bir randevuya kadar durdurabileceğini gördüm. Bunun için aynı kontrol listesini bir gün önce kendi ekibimizle gözden geçiriyorduk.
+<div class="kn"><b>Kişisel not</b>Auckland’daki konut projesinde kapatma öncesi denetimi beklerken bir eksiğin bizi yeni bir randevuya kadar durdurabileceğini gördüm. Bunun için aynı kontrol listesini bir gün önce kendi ekibimizle gözden geçiriyorduk.</div>
 
 Burada yalnızca çalıştığım şantiyelerde gördüklerimi anlatıyorum.
+
+| Konu | Yeni Zelanda | Türkiye |
+|---|---|---|
+| İzin | Yapı ruhsatından sonra belediyenin aşama denetimleri; onaysız sonraki aşamaya geçilmez | Yapı ruhsatı ve yapı denetimi; imalattan en az bir gün önce denetime haber verilir |
+| Sipariş | Miktar BIM metrajıyla eşleştirilir, malzeme imalat sırasına göre gelir | Çalıştığım büyük projelerde benzer kontrol vardı |
+| Belgeler | RFI, değişiklik, denetim ve fotoğraf aynı sistemde | Şantiye defteri, ataşman ve tutanaklar; sözlü karar aynı gün yazıya geçirilmeli |
 
 ## İzin ve denetim
 
@@ -40,6 +46,6 @@ Ekipler küçük, roller netti; birlikte çalıştığım ustaların çoğu kend
 
 ## Türkiye'deki ekiplerim
 
-Türkiye’de çalıştığım ekiplerde öne çıkan özellik, beklenmedik bir sorunda hızla başka bir çözüm bulabilmeleriydi. Bu çözümler aynı gün yazılı kayda geçirilirse hakediş döneminde dayanağı da hazır olur.
+<div class="kn"><b>Kişisel not</b>Türkiye’de çalıştığım ekiplerde öne çıkan özellik, beklenmedik bir sorunda hızla başka bir çözüm bulabilmeleriydi. Bu çözümler aynı gün yazılı kayda geçirilirse hakediş döneminde dayanağı da hazır olur.</div>
 
 Auckland'daki projeye ait ayrıntılar [proje dosyasında](/projeler/hfc-group).

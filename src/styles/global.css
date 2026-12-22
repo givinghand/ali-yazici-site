@@ -99,14 +99,16 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 .nav ul:not(.lsm) a { display: block; padding: 10px 14px; text-decoration: none; font-weight: 500; font-size: 15px; border-radius: 999px; position: relative; transition: background .2s }
 .nav ul:not(.lsm) a:hover { background: color-mix(in srgb, currentColor 9%, transparent) }
 .nav ul:not(.lsm) a[aria-current=page]::after { content: ''; position: absolute; left: 14px; right: 14px; bottom: 4px; height: 2px; background: var(--acc) }
-.nav .theme { position: relative; display: flex; align-items: center; justify-content: space-between; width: 62px; height: 32px; padding: 0 7px; flex: none; border: 1px solid currentColor; border-radius: 999px; background: none; color: inherit; cursor: pointer; opacity: .9; transition: opacity .2s }
+.nav .theme { position: relative; display: flex; align-items: center; height: 32px; padding: 0 11px 0 3px; gap: 7px; flex: none; border: 1px solid currentColor; border-radius: 999px; background: none; color: inherit; cursor: pointer; opacity: .95; font: 600 12px/1 var(--body); transition: opacity .2s }
 .nav .theme:hover { opacity: 1 }
-.nav .theme svg { position: relative; z-index: 1; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; transition: color .3s, transform .6s var(--ease) }
-.nav .theme .knob { position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: var(--acc); transition: transform .45s var(--ease) }
-.nav .theme .sun { color: #fff; animation: sunspin 12s linear infinite }
-.nav .theme[aria-checked=true] .knob { transform: translateX(30px) }
-.nav .theme[aria-checked=true] .sun { color: inherit; animation: none }
-.nav .theme[aria-checked=true] .moon { color: #fff; animation: moonrock 4s ease-in-out infinite }
+.nav .theme .knob { display: grid; place-items: center; width: 24px; height: 24px; flex: none; border-radius: 50%; background: var(--acc); color: #fff }
+.nav .theme svg { grid-area: 1 / 1; width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round }
+.nav .theme .sun { animation: sunspin 12s linear infinite }
+.nav .theme .moon, .nav .theme .t-d { display: none }
+.nav .theme[aria-checked=true] { flex-direction: row-reverse; padding: 0 3px 0 11px }
+.nav .theme[aria-checked=true] :is(.sun, .t-l) { display: none }
+.nav .theme[aria-checked=true] .moon { display: block; animation: moonrock 4s ease-in-out infinite }
+.nav .theme[aria-checked=true] .t-d { display: inline }
 @keyframes sunspin { to { transform: rotate(360deg) } }
 @keyframes moonrock { 0%, 100% { transform: rotate(-12deg) } 50% { transform: rotate(10deg) } }
 .langsw { position: relative; flex: none }
@@ -130,7 +132,7 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 .menu-btn i, .menu-btn i::before, .menu-btn i::after { display: block; width: 22px; height: 2px; background: currentColor; margin: auto; position: relative; transition: transform .3s var(--ease) }
 .menu-btn i::before, .menu-btn i::after { content: ''; position: absolute; left: 0 }
 .menu-btn i::before { top: -7px } .menu-btn i::after { top: 7px }
-@media (max-width: 820px) {
+@media (max-width: 900px) {
   .menu-btn { display: block }
   .langsw { order: 3 }
   .nav .theme { order: 2 }
@@ -237,7 +239,7 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 .g-axis { position: absolute; inset: 0 0 0 var(--gl); pointer-events: none }
 .g-axis span { position: absolute; top: 0; bottom: 0; border-left: 1px dashed var(--bp-line); font: 500 12.5px var(--mono); color: #7f9bb8; padding-left: 6px }
 .g-row { display: grid; grid-template-columns: var(--gl) minmax(0, 1fr); align-items: center; min-height: 52px; border-bottom: 1px solid var(--bp-line); position: relative }
-.gantt { --gl: 260px }
+.gantt { --gl: 320px }
 .g-row b { font-weight: 600; font-size: 15px; display: block }
 .g-row small { color: #bfd0e2; font-size: 13px }
 .g-track { position: relative; height: 18px }
@@ -248,7 +250,6 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 .g-today span { position: absolute; top: -26px; left: 6px; font: 500 12px var(--mono); color: var(--num-bp); white-space: nowrap; transform: translateX(-100%) translateX(-12px) }
 .g-key { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 24px; font-size: 14px; color: #bfd0e2 }
 .g-key i { display: inline-block; width: 18px; height: 8px; margin-right: 8px; vertical-align: middle }
-@media (max-width: 700px) { .gantt { --gl: 130px } .g-row small { display: none } .g-row b { font-size: 13.5px; padding-right: 8px } .g-axis span:nth-child(even) { color: transparent } }
 
 /* ---------- Cards: posts / tools ---------- */
 .grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px) }
@@ -384,7 +385,7 @@ h3.sub { font-size: 20px; margin: 36px 0 8px }
 /* ---------- Article ---------- */
 .article { max-width: 760px; margin-inline: auto }
 .article .meta { display: flex; flex-wrap: wrap; gap: 8px 20px; font: 500 13.5px var(--mono); color: var(--ink-2); margin-top: 28px }
-.prose { font-size: 18px; line-height: 1.75 }
+.prose { font-size: 18px; line-height: 1.62 }
 .prose > * + * { margin-top: 1.1em }
 .prose h2 { font-size: 32px; margin-top: 1.8em }
 .prose h3 { font-size: 24px; margin-top: 1.6em }
@@ -415,6 +416,7 @@ h3.sub { font-size: 20px; margin: 36px 0 8px }
 /* ---------- Reveal animations ---------- */
 .js .rv { transition: opacity 1s var(--ease), transform 1s var(--ease); transition-delay: var(--rd, 0s) }
 .js .rv.pre { opacity: 0; transform: translateY(36px) }
+.js.hizli main :is(.rv, .rv *, .skx-c li, .rfx-c > *, .csx-c, .edx-txt > *, .g-row, .lx-pane, .tl-card, .tl-card *) { transition-duration: .01s !important; transition-delay: 0s !important }
 .js .draw path, .js .draw line { transition: stroke-dashoffset 2s var(--ease) }
 
 @keyframes rise { from { transform: translateY(105%) } }
@@ -449,6 +451,10 @@ h3.sub { font-size: 20px; margin: 36px 0 8px }
 .intro i:nth-child(even) { top: 0; bottom: 0; width: 1.5px; animation: introy .7s .35s var(--ease) both }
 .intro i:nth-child(1) { top: 0; transform-origin: left } .intro i:nth-child(2) { right: 0; transform-origin: top }
 .intro i:nth-child(3) { bottom: 0; transform-origin: right } .intro i:nth-child(4) { left: 0; transform-origin: bottom }
+.intro svg { position: absolute; right: 12px; bottom: 12px; width: 62px; height: 27px; fill: none; stroke: var(--acc-bp); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round }
+.intro path { stroke-dasharray: 1; animation: introimza .5s var(--ease) both } .intro path:nth-child(2) { animation-delay: .15s } .intro path:nth-child(3) { animation-delay: .3s }
+@media (max-width: 700px) { .intro svg { width: 42px; height: 18px } }
+@keyframes introimza { from { stroke-dashoffset: 1 } }
 @keyframes introx { from { transform: scaleX(0) } }
 @keyframes introy { from { transform: scaleY(0) } }
 @keyframes introut { to { opacity: 0 } }
@@ -458,8 +464,8 @@ h3.sub { font-size: 20px; margin: 36px 0 8px }
 .sbar { position: fixed; top: 0; left: 0; right: 0; height: 2px; background: var(--acc); transform-origin: left; transform: scaleX(0); z-index: 61; pointer-events: none }
 
 /* --- kelime kelime başlıklar --- */
-.sx .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .1em; margin-bottom: -.1em }
-.sx .w > span { display: inline-block; transform: translateY(105%) rotate(4deg); transform-origin: left bottom; transition: transform 1s var(--ease); transition-delay: calc(var(--i, 0) * 45ms + 60ms) }
+.sx .w { display: inline-block; max-width: 100%; overflow: hidden; vertical-align: top; padding-bottom: .1em; margin-bottom: -.1em }
+.sx .w > span { display: inline-block; max-width: 100%; hyphens: manual; overflow-wrap: break-word; transform: translateY(105%) rotate(4deg); transform-origin: left bottom; transition: transform 1s var(--ease); transition-delay: calc(var(--i, 0) * 45ms + 60ms) }
 .sx.sx-on .w > span { transform: none }
 /* ilk ekrandaki başlık: metin hiç gizlenmez, kelimeler yerine hafifçe oturur */
 .sx.sx-now .w > span { transition: none; animation: sxnow .7s calc(var(--i, 0) * 30ms) var(--ease) both }
@@ -602,7 +608,7 @@ main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background
   .nav ul:not(.lsm) li { overflow: hidden; border-bottom: 1px solid rgba(180, 210, 240, .18) }
   .nav ul:not(.lsm) li > a { display: flex; align-items: baseline; gap: 16px; font: 800 clamp(24px, min(8.4vw, 5.2vh), 46px)/1.1 var(--display); font-stretch: 118%; padding: clamp(9px, 1.6vh, 14px) 0; transform: translateY(110%); transition: transform .7s var(--ease), color .2s; transition-delay: 0s }
   .nav.open ul:not(.lsm) li > a { transform: none; transition-delay: calc(.12s + var(--i) * .06s) }
-  .nav ul:not(.lsm) small { display: inline; font: 500 12px var(--mono); color: var(--acc); letter-spacing: .06em }
+  .nav ul:not(.lsm) small { display: inline; font: 500 12px var(--mono); color: var(--acc-bp); letter-spacing: .06em }
   .nav ul:not(.lsm) a:hover { background: none; color: #fff }
   .nav ul:not(.lsm) a[aria-current=page] { color: var(--acc-bp) }
   .nav ul:not(.lsm) a[aria-current=page]::after { display: none }
@@ -702,9 +708,12 @@ main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background
 .cs-meta dt { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--acc-bp) }
 .cs-meta dd { margin: 4px 0 0; font-weight: 600; color: #eaf2fb }
 .cs-meta .num { color: var(--num-bp) }
+@media (max-width: 600px) { .cs-stage .cs-meta { margin-top: 24px; gap: 14px } .cs-meta dl { grid-template-columns: 1fr; gap: 10px; flex-basis: 100% } .cs-meta dl > div { display: grid; grid-template-columns: 86px minmax(0, 1fr); gap: 10px; align-items: baseline } .cs-meta dd { margin: 0; line-height: 1.4 } .cs-meta dt { overflow-wrap: anywhere } .cs-logo { height: 56px } }
 .cs-now { display: inline-block; font-style: normal; margin-inline-start: 8px; line-height: 1.4; padding: 2px 8px; border-radius: 999px; background: var(--acc); color: #fff; font-size: 12px }
 .cs-kpi { padding-top: clamp(36px, 5vw, 64px) }
-.kpis.big b { font-size: clamp(26px, 3vw, 38px); color: var(--num); white-space: nowrap }
+.kpis.big { grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)) }
+.kpis.big > div { container-type: inline-size; border-bottom: 1px solid var(--rule); margin-bottom: -1px; min-width: 0 }
+.kpis.big b { font-size: clamp(22px, 14cqi, 38px); color: var(--num); overflow-wrap: break-word }
 .cs-grid { display: grid; grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px) }
 .cs-side { position: sticky; top: 96px; align-self: start }
 .cs-side .chips { margin-top: 12px }
@@ -716,7 +725,8 @@ main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background
 .cs-steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; border-top: 1px solid var(--rule) }
 .cs-steps li { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--rule) }
 .cs-steps .num { font: 800 22px/1.2 var(--display); color: var(--num) }
-.cs-steps p { margin: 0; max-width: 68ch }
+.cs-steps p { margin: 0; max-width: 68ch; hyphens: auto; overflow-wrap: break-word }
+.cs-meta dd { overflow-wrap: break-word; hyphens: auto }
 .cs-ref { margin-top: 40px; padding: 22px 24px; border-left: 3px solid var(--acc); background: var(--paper-2); border-radius: 0 12px 12px 0 }
 .cs-ref .kicker { margin-bottom: 8px }
 .cs-ref p { margin: 0 }
@@ -752,7 +762,7 @@ footer.article .more::after { display: inline-block; margin-left: 8px }
 .profile-one .cv-sec { padding-top: clamp(40px, 5vw, 72px) }
 /* Üst menü: dar ekranlarda sığdır, hiçbir öğe üst üste binmesin */
 .brand { white-space: nowrap; min-width: 0 }
-@media (max-width: 820px) {
+@media (max-width: 900px) {
   .nav .wrap { gap: 10px }
   .menu-btn { margin-left: 0; order: 4 }
   .nav .theme { margin-left: auto }
@@ -762,10 +772,10 @@ footer.article .more::after { display: inline-block; margin-left: 8px }
   .brand b { min-width: 30px; height: 30px; font-size: 12.5px; padding: 0 5px }
   .langsw .car { display: none }
   .langsw > button { padding: 0 8px; gap: 5px }
-  .nav .theme { width: 56px; padding: 0 5px }
-  .nav .theme[aria-checked=true] .knob { transform: translateX(24px) }
+  .nav .theme { font-size: 11.5px }
 }
-@media (max-width: 360px) { .brand span.bt { display: none } }
+@media (max-width: 385px) { .brand span.bt { display: none } }
+@media (max-width: 440px) { :lang(ru) .brand span.bt { display: none } }
 
 /* ── Hareketli ikonlar (döngü) ─────────────────────────────── */
 .ic * { transform-box: fill-box; transform-origin: center }
@@ -827,6 +837,7 @@ main:focus { outline: none }
 .rel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-top: 14px }
 .rel-grid .post h3 { font-size: 18px }
 .totop { position: fixed; right: 18px; bottom: 18px; z-index: 60; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--acc); color: #fff; box-shadow: 0 8px 24px rgba(0, 0, 0, .18); opacity: 0; transform: translateY(16px); pointer-events: none; transition: opacity .3s, transform .3s }
+html.csx-gor .totop { opacity: 0 !important; pointer-events: none }
 .totop.show { opacity: 1; transform: none; pointer-events: auto }
 .totop svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; animation: ic-up 2s ease-in-out infinite }
 @keyframes ic-up { 0%, 100% { transform: translateY(1px) } 50% { transform: translateY(-3px) } }
@@ -950,7 +961,24 @@ html[dir=rtl] .sn-rail { direction: ltr }
 .nav .has-dd { position: relative }
 .nav .has-dd > a { display: flex !important; align-items: center; gap: 6px }
 .nav .dd-car { width: 10px; height: 10px; fill: none; stroke: currentColor; stroke-width: 1.8; opacity: .7; transition: transform .3s var(--ease) }
-.nav .dd, .nav .dd-car { display: none }
+.nav .dd, .nav .dd-car, .nav .dd-t { display: none }
+/* Telefon menüsü: satırın yanındaki düğme alt başlıkları açar, satırın kendisi sayfaya gider */
+@media (max-width: 900px) {
+  .nav #ana-menu { overscroll-behavior: contain; padding-bottom: calc(28px + env(safe-area-inset-bottom)) }
+  .nav #ana-menu > li { flex: none }
+  .nav #ana-menu > .has-dd { display: grid; grid-template-columns: minmax(0, 1fr) 52px; align-items: center }
+  .nav .dd-t { display: grid; place-items: center; width: 44px; height: 44px; margin-inline-start: 8px; padding: 0; border: 1px solid rgba(180, 210, 240, .3); border-radius: 50%; background: none; color: inherit; cursor: pointer }
+  .nav .dd-t svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; transition: transform .2s var(--ease) }
+  .nav .acik .dd-t { background: var(--acc); border-color: var(--acc); color: #fff }
+  .nav .acik .dd-t svg { transform: rotate(180deg) }
+  .nav .acik .dd { display: block; grid-column: 1 / -1; padding: 2px 0 14px }
+  .nav .dd-k { display: none }
+  .nav .dd-l { display: grid }
+  .nav #ana-menu .dd a { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; min-height: 44px; padding: 11px 4px 11px 14px; border-inline-start: 2px solid rgba(95, 224, 211, .4); font: 600 16px/1.35 var(--body); color: #dce8f4; text-decoration: none }
+  .nav #ana-menu .dd a small { flex: none; max-width: 38%; text-align: end; font: 500 11.5px/1.3 var(--mono); letter-spacing: 0; color: #9fb8d0 }
+  .nav #ana-menu .dd-f { margin: 6px 0 0; display: grid }
+  .nav #ana-menu .dd-f a { justify-content: flex-start; color: var(--acc-bp) }
+}
 @media (min-width: 901px) {
   .nav .dd-car { display: block }
   .nav .dd { display: block; position: absolute; top: calc(100% + 10px); left: 50%; width: 360px; margin-left: -180px; padding: 16px 14px 12px; background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 16px; box-shadow: 0 30px 60px -24px rgba(0, 0, 0, .45); opacity: 0; transform: translateY(-8px); pointer-events: none; visibility: hidden; transition: opacity .2s, transform .3s var(--ease), visibility 0s .3s; z-index: 60 }
@@ -965,4 +993,18 @@ html[dir=rtl] .sn-rail { direction: ltr }
   html .nav .has-dd .dd a::before, html .nav .has-dd .dd a::after { display: none }
   .nav .dd-f { display: flex; justify-content: space-between; gap: 8px; margin: 8px 0 0; padding: 10px 2px 0; border-top: 1px solid var(--rule) }
   .nav .has-dd .dd .dd-f a { display: inline-flex; flex-direction: row; padding: 6px 8px; font: 600 13px/1 var(--body); color: var(--acc-ink) }
+}
+
+/* Tarayıcı yazı boyutu büyütüldüğünde (em ölçülü sorgu bu ayarı izler) üst çubuk sığar */
+@media (max-width: 23em) { .nav .brand span.bt { display: none } }
+@media (max-width: 15em) { .nav .theme :is(.t-l, .t-d) { display: none } h1, h2 { overflow-wrap: anywhere } }
+@media (max-width: 15em) {
+  body :is(h1, #_):not(.hx h1) { font-size: 9vw !important; line-height: 1.1 }
+  .nav .brand b { padding: 0 4px } .nav .theme { padding-inline: 2px } .nav .langsw > button { padding: 0 5px }
+  .nav .langsw > button svg { display: none }
+  html .lx .lx-cta { flex-wrap: wrap } html .lx .lx-cta .btn { white-space: normal; line-height: 1.2; height: auto }
+  html .lx .lx-q { font-size: 8vw } .ls-ctl { flex: 1 1 100% }
+  .prose figure.hk { overflow-x: auto } .cs-now { white-space: normal !important; margin-inline: 0 !important }
+  .listen, .ls-ctl { flex-wrap: wrap !important } .listen > * { flex-wrap: wrap !important; border-radius: 24px !important }
+  .cs-meta dl, .cs-meta dl > div { grid-template-columns: minmax(0, 1fr) !important }
 }

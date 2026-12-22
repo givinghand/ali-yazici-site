@@ -1,0 +1,77 @@
+/* ==========================================================================
+   Hesap araçlarının ortak parçaları: girdi alanları, sonuç kartı, tutar satırları, çubuklar.
+   Dört araç (fiyat farkı, kaba yapı, yapı yaklaşık maliyeti, yapı denetimi) aynı kuralları kullanır.
+   ========================================================================== */
+:root {
+  --alan: light-dark(#ffffff, #253443);     /* değiştirilebilir alanın yüzeyi */
+  --alan-s: light-dark(#7c858c, #7d93a8);   /* alan sınırı: komşu zeminle en az 3:1 */
+}
+
+/* ── Girdiler ──────────────────────────────────────────── */
+.hs .in { display: flex; align-items: center; min-width: 0; border: 1px solid var(--alan-s); background: var(--alan); border-radius: 6px; transition: border-color .15s, box-shadow .15s }
+.hs .in:hover { border-color: var(--ink-2) }
+.hs .in:focus-within { border-color: var(--acc-ink); box-shadow: 0 0 0 2px var(--acc-ink) !important; transform: none !important }
+.hs .in em { align-self: stretch; display: flex; align-items: center; flex: none; margin: 0; padding: 0 10px 0 8px; font: 500 13px var(--mono); font-style: normal; color: var(--ink-2); white-space: nowrap }
+.hs .in :is(input, select):disabled { color: var(--ink-2); cursor: not-allowed; opacity: 1 }
+.hs .in:has(> :is(input, select):disabled) { border-style: dashed; background: transparent }
+.hs select:disabled { border-style: dashed; background: transparent; cursor: not-allowed }
+.hs .in.bad { border: 2px solid var(--bad); box-shadow: inset 5px 0 0 var(--bad) }
+.hs .in.bad:focus-within { box-shadow: inset 5px 0 0 var(--bad), 0 0 0 2px var(--bad) !important }
+.hs .err:not([hidden]) { display: flex; gap: 8px; align-items: flex-start; grid-column: 1 / -1; color: var(--bad); font-size: 14.5px; line-height: 1.45 }
+.hs .err:not([hidden])::before, .hs .msg.bad::before, .hs .w-dur.bad::before { content: '!'; flex: none; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--bad); color: var(--paper); font: 800 13px/1 var(--body) }
+.hs .msg.bad:not([hidden]) { display: flex; gap: 10px; align-items: flex-start }
+.hs .note { font-size: 14px; line-height: 1.5 }
+.hs label > small:not(.err) { grid-column: 1 / -1; font: 500 13px/1.45 var(--body); color: var(--ink-2) }
+
+/* AS/RS motorunun seçim kutuları, salt okunur ve boş kalmış alanları */
+.hs .selw { position: relative; display: flex; align-items: center; min-width: 0; border: 1px solid var(--alan-s); background: var(--alan); border-radius: 6px }
+.hs .selw:hover { border-color: var(--ink-2) }
+.hs .selw:focus-within { border-color: var(--acc-ink); box-shadow: 0 0 0 2px var(--acc-ink) !important; transform: none !important }
+.hs .in.ro { border-style: dashed; background: transparent }
+.hs .in.is-empty { border: 2px solid var(--bad); box-shadow: inset 5px 0 0 var(--bad) }
+
+/* ── Sonuç kartı ───────────────────────────────────────── */
+.hs .out { min-width: 0; container: sonuc / inline-size }
+.hs .total { container-type: inline-size; padding: 26px 28px; border-radius: 18px }
+.hs .total > span { color: #b9cbde; font-size: 15px }
+/* Tutar her genişlikte tek satır: yazı önce karta, uzun sayıda karakter sayısına (--n, tutar.ts) göre küçülür */
+.hs .total strong { display: block; margin: 8px 0 18px; font: 800 44px/1.1 var(--display); font-size: min(clamp(18px, 8.8cqi, 44px), calc(100cqi / (var(--n, 14) * .66))); font-stretch: 112%; letter-spacing: -.015em; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--num-bp) }
+.hs .total strong.neg { color: #ff9c9c }
+/* Alt değerler: etiket solda, rakam sağda, her biri kendi satırında */
+.hs .sub2 { display: grid; gap: 0; margin: 0; border-top: 1px solid rgba(180, 210, 240, .28); padding-top: 6px }
+.hs .sub2 > div { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px; padding: 7px 0; border-bottom: 1px solid rgba(180, 210, 240, .14) }
+.hs .sub2 > div:last-child { border-bottom: 0; padding-bottom: 0 }
+.hs .sub2 > div[hidden] { display: none }
+.hs .sub2 small { flex: 0 1 auto; color: #b9cbde; font-size: 14px; line-height: 1.4 }
+.hs .sub2 b { margin-left: auto; font: 600 16px/1.4 var(--mono); font-size: min(16px, calc(100cqi / (var(--n, 14) * .62))); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap }
+.hs .sub2 .b small { color: inherit; font-weight: 600 } .hs .sub2 .b b { font-weight: 700 }
+@media (max-width: 560px) { .hs .total { padding: 20px 16px } }
+
+/* Yeni sonuçta yalnız kartın ince kenarı kısa süre belirir; rakamın kendisi oynamaz */
+main .out .total.yeni::after { animation: none; background: var(--num-bp); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0) }
+
+/* ── Çubuklar ──────────────────────────────────────────── */
+/* Ad sütunu yüzdeyle sabit: uzun ad çubuğun genişliğini değiştirmez, bütün çubuklar aynı sıfır çizgisinden başlar */
+.bars { display: grid; gap: 12px; container-type: inline-size }
+.bars .r { display: grid; grid-template-columns: 36% minmax(0, 1fr) var(--vw, 9ch); gap: 14px; align-items: center; font-size: 15px; line-height: 1.35 }
+.bars .r > span:first-child { min-width: 0; overflow-wrap: anywhere; hyphens: auto }
+.bars .t { height: 14px; background: var(--paper-2); position: relative; overflow: hidden; border-radius: 2px }
+.bars .t i { position: absolute; inset: 0 auto 0 0; background: var(--acc) }
+.bars .v { font: 500 14px var(--mono); text-align: right; white-space: nowrap; color: var(--num); font-variant-numeric: tabular-nums }
+@container (max-width: 520px) {
+  .bars .r { grid-template-columns: minmax(0, 1fr) auto; gap: 5px 14px }
+  .bars .t { grid-column: 1 / -1; grid-row: 2 }
+}
+.hs .qty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--rule); border-radius: 10px }
+.hs .qty > div { container-type: inline-size; padding: 16px; border-right: 1px solid var(--rule) }
+.hs .qty > div:last-child { border-right: 0 }
+.hs .qty b { display: block; font: 800 clamp(16px, 15cqi, 28px)/1.1 var(--display); font-stretch: 112%; color: var(--num) }
+.hs .qty span { color: var(--ink-2); font-size: 14px }
+/* Dar kartta üç miktar da tutarlar gibi satır satır dizilir */
+@container sonuc (max-width: 460px) {
+  .hs .qty { grid-template-columns: minmax(0, 1fr) }
+  .hs .qty > div { container-type: normal; display: flex; flex-direction: row-reverse; justify-content: space-between; align-items: baseline; gap: 14px; padding: 11px 14px; border-right: 0; border-bottom: 1px solid var(--rule) }
+  .hs .qty > div:last-child { border-bottom: 0 }
+  .hs .qty b { font-size: 20px }
+}
+.hs .qty b { white-space: nowrap; font-variant-numeric: tabular-nums }

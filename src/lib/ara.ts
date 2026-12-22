@@ -33,3 +33,24 @@ export const puan = (k: Kayit, q: string) => {
   if (/[çğıöşüâî]/.test(ham) && !ham.split(/\s+/).every((x) => k.tr.includes(x))) return 1;
   return bas ? 3 : 2;
 };
+
+// Aranan sözcüğün metindeki yerleri: [başlangıç, bitiş]. Harfler tek tek sadeleştirilir, konumlar kaymaz.
+export const yerler = (metin: string, q: string): [number, number][] => {
+  const duz = [...metin].length === metin.length ? Array.from(metin, (c) => sade(c)[0] || ' ').join('') : sade(metin);
+  if (duz.length !== metin.length) return [];
+  const out: [number, number][] = [];
+  sozcukler(q).forEach((w) => {
+    const es = w[0] === '~' && ES.find(([k]) => k === w.slice(1));
+    if (es) { for (const m of duz.matchAll(new RegExp(es[1].source, 'g'))) out.push([m.index!, m.index! + m[0].length]); return; }
+    if (w.length < 2) return;
+    for (let i = duz.indexOf(w); i >= 0; i = duz.indexOf(w, i + w.length)) out.push([i, i + w.length]);
+  });
+  out.sort((a, b) => a[0] - b[0]);
+  return out.filter((a, i) => !i || a[0] >= out[i - 1][1]);
+};
+// Başlık sırası: 0 tam terim ya da kısaltma, 1 başlıkla başlar, 2 başlıkta geçer, 3 yalnız açıklamada
+export const sira = (baslik: string, q: string) => {
+  const b = sade(baslik), w = sade(q.trim());
+  const adlar = b.split(/[()/,]/).map((x) => x.trim());
+  return adlar.includes(w) ? 0 : b.startsWith(w) ? 1 : b.includes(w) ? 2 : 3;
+};

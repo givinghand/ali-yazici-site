@@ -28,9 +28,9 @@
 .dt-tw tr.top > * { font-weight: 700; border-top: 1.5px solid var(--ink) }
 .dt-tw tr.on { background: color-mix(in srgb, var(--acc) 12%, transparent) }
 .dt-kart { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 12px }
-.dt-kart li { padding: 16px 18px; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2) }
+.dt-kart li { padding: 16px 14px; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2) }
 .dt-kart small { display: block; font-size: 13.5px; line-height: 1.4; color: var(--ink-2) }
-.dt-kart b { display: block; font: 800 clamp(18px, 1.9vw, 23px)/1.2 var(--display); white-space: nowrap; margin: 6px 0 4px; font-variant-numeric: tabular-nums }
+.dt-kart b { display: block; font: 800 clamp(17px, 1.4vw, 19px)/1.2 var(--display); white-space: nowrap; margin: 6px 0 4px; font-variant-numeric: tabular-nums }
 .dt-not { font-size: 14px; color: var(--ink-2) }
 .dt-im img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 12px; background: #fff }
 .dt-im { margin: 0 0 18px } .dt-im figcaption { font-size: 13.5px; color: var(--ink-2); margin-top: 8px }
@@ -56,7 +56,6 @@
 .dt-nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; margin-top: 40px; padding-top: 18px; border-top: 1.5px solid var(--ink) }
 @media (max-width: 960px) { .dt { grid-template-columns: minmax(0, 1fr) } .dt-s { position: static; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)) } }
 @media (max-width: 700px) { .dt-m { border-radius: 20px; margin-inline: calc(-1 * var(--gut) + 8px) } .dt-tw table { font-size: 14px } .dt-tw :is(th, td) { padding: 9px 10px } .dt-ay li { grid-template-columns: 82px minmax(0, 1fr) auto; font-size: 13.5px; gap: 8px } }
-.tpl .tpl-post { display: flex; flex-wrap: wrap; gap: 2px 20px }
 .dt-ind { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; margin: 18px 0 }
 .gd-t { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px } .gd-t .btn { font-size: 14.5px }
 .prose a.trm { color: inherit; text-decoration: underline dotted; text-underline-offset: 4px; text-decoration-color: var(--acc) } .prose a.trm:hover { color: var(--acc-ink) }

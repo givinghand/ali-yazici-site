@@ -1,5 +1,6 @@
 // Proje sayfalarındaki "Örnek iş": yöntemi gösteren, rakamları temsilî kısa çözümler (anahtar = firma slug'ı).
 // Projenin gerçek ölçü, fiyat ya da kayıtları buraya yazılmaz. TR/EN dışındaki diller İngilizce sayfaya bağlantı verir.
+import type { Gorsel } from '../lib/gorsel';
 type O = { h: string; p: string; th: string[]; tr: string[][]; s: string; l: [string, string][] };
 export const ORNEK: Record<string, { tr: O; en: O }> = {
   'ucge-drs': {
@@ -13,11 +14,11 @@ export const ORNEK: Record<string, { tr: O; en: O }> = {
       l: [['Which modules do eight missing parts stop?', '/yazilar/eksik-parca-ve-raf-modulu'], ['AS/RS standards: tolerance and acceptance record', '/yazilar/asrs-standartlari-fem-en-rehberi'], ['AS/RS payback period', '/yazilar/asrs-yatirimi-geri-donus-suresi']] } },
   'metag-holding': {
     tr: { h: 'Üç teklifi aynı zemine getirmek', p: 'Aynı ekipman için üç teklif var; para birimi, teslim şekli ve kapsam farklı. Hepsi avroya, şantiye teslimine (DAP) ve süpervizör dahil kapsama çevriliyor. Örnek kur 1 € = 1,10 $.',
-      th: ['Teklif', 'Gelen fiyat', 'Eklenen', 'Eşitlenmiş fiyat'], tr: [['A: FOB, süpervizör dahil', '4.100.000 $', 'Navlun ve sigorta 210.000 €', '3.937.273 €'], ['B: DAP, süpervizör dahil', '4.050.000 €', '–', '4.050.000 €'], ['C: EXW, süpervizör hariç', '3.700.000 €', 'Taşıma 290.000 €, süpervizör 120.000 €', '4.110.000 €']],
+      th: ['Teklif', 'Gelen fiyat', 'Kur düzeltmesi', 'Kapsam düzeltmesi', 'Eşitlenmiş fiyat'], tr: [['A: FOB, süpervizör dahil', '4.100.000 $', '÷ 1,10 = 3.727.273 €', 'Navlun ve sigorta 210.000 €', '3.937.273 €'], ['B: DAP, süpervizör dahil', '4.050.000 €', '–', '–', '4.050.000 €'], ['C: EXW, süpervizör hariç', '3.700.000 €', '–', 'Taşıma 290.000 €, süpervizör 120.000 €', '4.110.000 €']],
       s: 'En ucuz görünen C, eşitlemeden sonra en pahalı teklif olur; sıralama A, B, C diye değişir. Tabloya kurun tarihi ve her ekin kaynağı yazılmadan karar verilmez.',
       l: [['İki montaj teklifini eş kapsama getirmek', '/yazilar/montaj-teklifi-karsilastirma'], ['Birim fiyat analizi nasıl yapılır?', '/yazilar/birim-fiyat-analizi-nasil-yapilir'], ['Taşeron sözleşmesinde 8 kontrol', '/yazilar/taseron-sozlesmesinde-teknik-ofis-kontrolu']] },
     en: { h: 'Bringing three bids to one basis', p: 'Three bids for the same equipment differ in currency, delivery term and scope. All are converted to euros, delivery to site (DAP) and a scope that includes the supervisor. Example rate €1 = $1.10.',
-      th: ['Bid', 'Price received', 'Added', 'Levelled price'], tr: [['A: FOB, supervisor included', '$4,100,000', 'Freight and insurance €210,000', '€3,937,273'], ['B: DAP, supervisor included', '€4,050,000', '–', '€4,050,000'], ['C: EXW, supervisor excluded', '€3,700,000', 'Transport €290,000, supervisor €120,000', '€4,110,000']],
+      th: ['Bid', 'Price received', 'Currency adjustment', 'Scope adjustment', 'Levelled price'], tr: [['A: FOB, supervisor included', '$4,100,000', '÷ 1.10 = €3,727,273', 'Freight and insurance €210,000', '€3,937,273'], ['B: DAP, supervisor included', '€4,050,000', '–', '–', '€4,050,000'], ['C: EXW, supervisor excluded', '€3,700,000', '–', 'Transport €290,000, supervisor €120,000', '€4,110,000']],
       s: 'C looks cheapest and becomes the most expensive after levelling; the order changes to A, B, C. No decision is made until the table shows the date of the rate and the source of every addition.',
       l: [['Bringing two erection quotes to equal scope', '/yazilar/montaj-teklifi-karsilastirma'], ['Unit rate analysis', '/yazilar/birim-fiyat-analizi-nasil-yapilir'], ['8 checks in a subcontract', '/yazilar/taseron-sozlesmesinde-teknik-ofis-kontrolu']] } },
   'folkart': {
@@ -65,4 +66,58 @@ export const ORNEK: Record<string, { tr: O; en: O }> = {
       th: ['Work', 'Requested (hours/day)', 'After the decision, daytime'], tr: [['Formwork lifts', '5.0', '5.0'], ['Rebar lifts', '3.5', '0 (evening shift)'], ['Façade panels', '2.5', '2.5'], ['Concrete skip', '2.0', '2.0'], ['Total', '13.0', '9.5']],
       s: 'Decision: rebar goes up in the evening shift, leaving the daytime crane to formwork and façade. The 3-hour gap closes without hiring a second crane. The decision enters the three-week plan as a crane-hours line, and crews are allocated accordingly.',
       l: [['Three-week look-ahead template (.xlsx)', '/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx'], ['Construction schedule and critical path', '/yazilar/is-programi-ve-kritik-yol']] } },
+};
+
+// Örnek işin çizimi: değerler tablodakiyle aynıdır, aynı ölçekte karşılaştırılır
+export const ORNEK_GORSEL: Record<string, Gorsel> = {
+  'ucge-drs': {
+    baslik: ['Dur ya da devam et: iki yolun karşılaştırması', 'Stop or carry on: the two ways compared'],
+    satir: [['Örnek ölçüm 14 mm', 'Example reading 14 mm'], ['proje sınırı 10 mm', 'project limit 10 mm']],
+    cubuk: [{ ad: ['Ek işçilik', 'Extra labour'], son: 90, sat: [
+      { ad: ['Devam et, sonda düzelt', 'Carry on, correct at the end'], p: [{ v: 90, t: 'b' }], txt: ['90 kişi-gün', '90 person-days'] },
+      { ad: ['Bir gün dur, her modülde ölç', 'Stop for a day, measure every module'], p: [{ v: 44 }], txt: ['44 kişi-gün', '44 person-days'] }] }],
+    fark: ['Fark: 46 kişi-gün', 'Difference: 46 person-days'],
+    olcek: { son: 16, birim: 'mm', im: [{ v: 14, ad: ['İlk ölçüm', 'First reading'], t: 'b' }, { v: 10, ad: ['Örnek sınır', 'Example limit'], t: 'g' }, { v: 6, ad: ['Düzeltme sonrası', 'After correction'], t: 'a' }] },
+    not: ['Örnek senaryo. 10 mm bu örneğin varsayımıdır; sınırı her projenin şartnamesi belirler.', 'Example scenario. 10 mm is an assumption for this example; each project specification sets its own limit.'] },
+  'metag-holding': {
+    baslik: ['Üç teklif aynı bazda: avro, şantiye teslimi, süpervizör dahil', 'Three bids on one basis: euros, delivered to site, supervisor included'],
+    cubuk: [{ son: 4110000, sat: [
+      { ad: ['A teklifi', 'Bid A'], p: [{ v: 3727273 }, { v: 210000, t: 'c' }], txt: ['3.937.273 €', '€3,937,273'], not: ['Kurla çevrilen 3.727.273 € + kapsam 210.000 €', 'Converted €3,727,273 + scope €210,000'] },
+      { ad: ['B teklifi', 'Bid B'], p: [{ v: 4050000 }], txt: ['4.050.000 €', '€4,050,000'], not: ['Düzeltme yok', 'No adjustment'] },
+      { ad: ['C teklifi', 'Bid C'], p: [{ v: 3700000 }, { v: 410000, t: 'c' }], txt: ['4.110.000 €', '€4,110,000'], not: ['Gelen 3.700.000 € + kapsam 410.000 €', 'Received €3,700,000 + scope €410,000'] }] }],
+    fark: ['A ile C arasındaki fark: 172.727 €', 'Difference between A and C: €172,727'],
+    not: ['Taralı bölüm kapsam düzeltmesidir. Örnek kur 1 € = 1,10 $.', 'The hatched part is the scope adjustment. Example rate €1 = $1.10.'] },
+  folkart: {
+    baslik: ['24 dairede toplam değişim', 'Total change across 24 flats'],
+    satir: [['Sıva −105,12 m²', 'Plaster −105.12 m²'], ['kaplama −30,24 m²', 'floor −30.24 m²'], ['süpürgelik −14,40 m', 'skirting −14.40 m']],
+    not: ['Oda farkı × 24 daire. Örnek metraj; proje kaydı değildir.', 'Room difference × 24 flats. Example quantities, not a project record.'] },
+  'hfc-group': {
+    baslik: ['Aynı kat için iki sipariş', 'Two orders for the same floor'],
+    cubuk: [{ son: 45, sat: [
+      { ad: ['Göz kararı', 'By eye'], p: [{ v: 33, t: 'b' }, { v: 12, t: 'c' }], txt: ['45 levha', '45 sheets'], not: ['12 levha artar', '12 sheets left over'] },
+      { ad: ['Model + %10 fire', 'Model + 10% waste'], p: [{ v: 33 }, { v: 4, t: 'c' }], txt: ['37 levha', '37 sheets'], not: ['4 levha artar', '4 sheets left over'] }] }],
+    fark: ['Fark: 8 levha', 'Difference: 8 sheets'],
+    bag: { a: ['Tesisat kapatma denetimi', 'Pre-line inspection'], ad: ['geçince', 'once passed'], b: ['Levha teslimi', 'Sheet delivery'] },
+    not: ['Denetim randevusu kayarsa teslim tarihi de aynı gün kayar.', 'If the inspection slot moves, the delivery date moves the same day.'] },
+  'dag-holding': {
+    baslik: ['Bu dönem: talep ve bloklardan gelen toplam', 'This period: the claim and the total from the blocks'],
+    cubuk: [{ son: 5300, sat: [
+      { ad: ['Taşeronun talebi', 'Subcontractor’s claim'], p: [{ v: 4800, t: 'b' }, { v: 500, t: 'c' }], txt: ['5.300 m²', '5,300 m²'] },
+      { ad: ['Blokların toplamı', 'Total from the blocks'], p: [{ v: 4800 }], txt: ['4.800 m²', '4,800 m²'] }] }],
+    fark: ['Dönem sonucu 4.800 m², talepten 500 m² az', 'Period result 4,800 m², 500 m² below the claim'] },
+  'tekfen-construction': {
+    baslik: ['Plan ve gerçekleşen, her iş kendi biriminde', 'Plan and actual, each work in its own unit'],
+    cubuk: [
+      { ad: ['Kazı, m³ (yerinde)', 'Excavation, m³ (in place)'], son: 1200, sat: [{ ad: ['Plan', 'Plan'], p: [{ v: 1200, t: 'g' }], txt: ['1.200 m³', '1,200 m³'] }, { ad: ['Gerçekleşen', 'Actual'], p: [{ v: 1080, t: 'b' }], txt: ['1.080 m³ (%90)', '1,080 m³ (90%)'] }] },
+      { ad: ['Dolgu, m³ (sıkışmış)', 'Fill, m³ (compacted)'], son: 900, sat: [{ ad: ['Plan', 'Plan'], p: [{ v: 900, t: 'g' }], txt: ['900 m³', '900 m³'] }, { ad: ['Gerçekleşen', 'Actual'], p: [{ v: 900 }], txt: ['900 m³ (%100)', '900 m³ (100%)'] }] },
+      { ad: ['Drenaj borusu, m', 'Drainage pipe, m'], son: 120, sat: [{ ad: ['Plan', 'Plan'], p: [{ v: 120, t: 'g' }], txt: ['120 m', '120 m'] }, { ad: ['Gerçekleşen', 'Actual'], p: [{ v: 96, t: 'b' }], txt: ['96 m (%80)', '96 m (80%)'] }] },
+      { ad: ['Asfalt, t', 'Asphalt, t'], son: 656, sat: [{ ad: ['Plan', 'Plan'], p: [{ v: 640, t: 'g' }], txt: ['640 t', '640 t'] }, { ad: ['Gerçekleşen', 'Actual'], p: [{ v: 656 }], txt: ['656 t (%102,5)', '656 t (102.5%)'] }] }],
+    not: ['Kazı m³, drenaj metre ile ölçülür; iki satır toplanmaz.', 'Excavation is measured in m³ and drainage in metres; the two lines are never added.'] },
+  'kalyon-insaat': {
+    baslik: ['Bir günün vinç saati', 'Crane hours in one day'],
+    cubuk: [{ son: 13, cizgi: { v: 10, ad: ['Gündüz kapasitesi: 10 saat', 'Daytime capacity: 10 hours'] }, sat: [
+      { ad: ['İstenen', 'Requested'], p: [{ v: 9.5 }, { v: 3.5, t: 'b' }], txt: ['13,0 saat', '13.0 hours'] },
+      { ad: ['Gündüz, karardan sonra', 'Daytime, after the decision'], p: [{ v: 9.5 }], txt: ['9,5 saat', '9.5 hours'] },
+      { ad: ['Akşama alınan donatı', 'Rebar moved to the evening'], p: [{ v: 3.5, t: 'b' }], txt: ['3,5 saat', '3.5 hours'] }] }],
+    fark: ['Gündüzde 0,5 saat boşluk kalır', 'Leaves 0.5 hours spare in the day'] },
 };

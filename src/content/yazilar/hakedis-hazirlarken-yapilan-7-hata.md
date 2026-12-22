@@ -13,33 +13,49 @@ tags: [hakediş, teknik-ofis, taşeron, metraj]
 
 Aşağıdaki yedi hata bu sıranın bir adımı atlandığında ortaya çıkıyor.
 
+<nav class="dz" aria-label="Doğrudan geçiş"><a href="#2-ataşmanı-geciktirmek">Ataşmana geç</a><a href="#4-ezbere-kesinti">Kesintiye geç</a></nav>
+
 ## 1. Sahada doğrulamamak
 
 Projeden çıkan metraj ile sahada yapılan iş her zaman aynı değildir. Revizyonlar, saha değişiklikleri ve yapılmayan kalemler fark yaratır. Hakediş metrajı, imzalı **ataşmanlara** ve saha ölçümlerine dayanmalı; proje metrajı yalnızca kontrol aracıdır.
+
+<dl class="bk"><div><dt>Belirti</dt><dd>Hakediş miktarı ataşmandaki toplamdan büyük.</dd></div><div><dt>Kontrol</dt><dd>Bir satırı seçip sahada yeniden ölçün.</dd></div></dl>
 
 ## 2. Ataşmanı geciktirmek
 
 Üstü kapanan imalat ay sonunda ölçülemez. Ataşmanı imalat sürerken, kontrol mühendisiyle birlikte hazırlayın.
 
+<dl class="bk"><div><dt>Belirti</dt><dd>Ataşman tarihi, imalatın kapandığı günden sonra.</dd></div><div><dt>Kontrol</dt><dd>Kapatmadan önce ölçü, kroki ve fotoğraf alındı mı?</dd></div></dl>
+
 ## 3. Aylık düşünmek
 
 Hakediş **kümülatif** ilerler: bu ayın tutarı, toplam yapılan işten önceki hakedişlerin düşülmesiyle bulunur. Aylık hesaplayıp toplamak, yuvarlama ve kalem farklarını biriktirir. Her hakediş, sözleşme toplamına göre ilerleme yüzdesiyle de kontrol edilmeli.
+
+<dl class="bk"><div><dt>Belirti</dt><dd>Aylık tutarların toplamı kümülatif toplamı vermiyor.</dd></div><div><dt>Kontrol</dt><dd>Önceki hakediş hücresi son onaylı toplama eşit mi?</dd></div></dl>
 
 ## 4. Ezbere kesinti
 
 Teminat, avans mahsubu, vergi ve SGK kesintileri, malzeme ve hizmet bedelleri sözleşmeye göre değişir. Bir taşeronun kesinti tablosunu diğerine kopyalamayın. Her sözleşme için kesinti tablosu bir kez hazırlanıp onaylanmalı.
 
+<dl class="bk"><div><dt>Belirti</dt><dd>Kesinti oranı başka bir taşeronun dosyasındakiyle aynı.</dd></div><div><dt>Kontrol</dt><dd>Her oranın yanında sözleşme maddesi yazıyor mu?</dd></div></dl>
+
 ## 5. Ek işi ertelemek
 
 Yazılı onayı olmayan ek iş, yapılmış olsa da hakedişe giremeyebilir. İş başlamadan tutanağı, fiyat analizini ve onayı dosyaya koyun.
+
+<dl class="bk"><div><dt>Belirti</dt><dd>Sahada yapılan iş, sözleşme pozlarında yok.</dd></div><div><dt>Kontrol</dt><dd>Yazılı talimat ve onaylı fiyat dosyada mı?</dd></div></dl>
 
 ## 6. Fiyat farkını unutmak
 
 Kamu işlerinde fiyat farkı hakedişin doğal parçasıdır ve endeks ayı **iş programına** bağlıdır. Hakediş ile fiyat farkı ayrı ellerde ve ayrı takvimde yürütülürse, ay ve endeks uyuşmazlıkları çıkar. [Fiyat farkı hesaplayıcısı](/araclar/fiyat-farki) ile hakediş ayına göre kontrol hesabı yapılabilir; konunun ayrıntısını [bu yazıda](/yazilar/fiyat-farki-nasil-hesaplanir) anlattım.
 
+<dl class="bk"><div><dt>Belirti</dt><dd>Kapakta fiyat farkı satırı boş ya da yok.</dd></div><div><dt>Kontrol</dt><dd>Endeks ayı onaylı iş programındaki ay mı?</dd></div></dl>
+
 ## 7. ERP'yi geciktirmek
 
 Onayı bekleyen tutarlar ayrı izlenmezse maliyet raporu, yapılmış işin bir bölümünü göstermez. Onay bekleyen hakedişi tahakkuk olarak ayrı satırda tutun; hakediş, satın alma ve maliyet kodları aynı kırılımı kullansın.
+
+<dl class="bk"><div><dt>Belirti</dt><dd>Maliyet raporu, onay bekleyen tutarı göstermiyor.</dd></div><div><dt>Kontrol</dt><dd>Tahakkuk kaydı onay günüyle aynı mı?</dd></div></dl>
 
 ## Hata, belge, düzeltme
 

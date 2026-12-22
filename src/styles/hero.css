@@ -64,6 +64,7 @@
 .hx-s:is(.s1, .s3) small { justify-content: flex-end; flex-direction: row-reverse }
 .hx-s strong { display: flex; align-items: baseline; gap: 4px; margin-top: 12px; white-space: nowrap; font: 800 clamp(46px, 5.4vw, 96px)/1 var(--display); font-stretch: 120%; letter-spacing: -.03em; background: linear-gradient(180deg, #fff 10%, #a9bfd6 100%); -webkit-background-clip: text; background-clip: text; color: transparent }
 .hx-s:is(.s1, .s3) strong { justify-content: flex-end }
+@media (min-width: 761px) and (max-width: 1000px) { .hx-s strong { font-size: 40px; flex-wrap: wrap } }
 .hx-s.s0 strong { background-image: linear-gradient(180deg, #ffe1cc 0%, #ff9a66 70%, #ff7a45 100%); filter: drop-shadow(0 0 30px rgba(255, 140, 90, .28)) }
 .hx-s strong em { font-style: normal; font-size: .3em; padding-left: .2em; letter-spacing: 0; font-weight: 700; color: var(--acc-bp); -webkit-text-fill-color: var(--acc-bp) }
 .hx-s > span { display: block; margin-top: 10px; font-size: 14.5px; line-height: 1.45; color: #8ea6c0 }

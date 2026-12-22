@@ -23,18 +23,23 @@ const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${enSlug(id)}`);
   </header>
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
-    <label class="psearch"><span class="sr">{T('Yazılarda ara', 'Search posts')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#posts" placeholder={T('Yazılarda ara: hakediş, metraj, BIM…', 'Search posts: payment, take-off, BIM…')} autocomplete="off" /></label>
-    <div class="psearch-none" role="status" hidden>
-      <p>{T('Bu ifadeyle eşleşen yazı bulamadık. Daha kısa bir terim deneyin veya bunlara bakın:', 'We found no posts for this search. Try a shorter term, or start here:')}</p>
+    <div class="ara-bar">
+      <label class="ara-konu"><span class="sr">{T('Konu seç', 'Choose a topic')}</span><select data-konu="#posts">
+        <option value="">{T('Konu seç', 'Choose a topic')}</option>
+        {cats.map((c) => <option value={c} data-ad={catName(c, lang)}>{catName(c, lang)} ({posts.filter((p) => p.data.category === c).length})</option>)}
+      </select></label>
+      <label class="psearch"><span class="sr">{T('Yazılarda ara', 'Search posts')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#posts" placeholder={T('Yazı ara', 'Search posts')} autocomplete="off" /></label>
+    </div>
+    <div class="ara-durum" data-for="#posts" data-birim={T('sonuç', 'results')} data-birim1="result"><b role="status">{T(`Toplam ${posts.length} sonuç`, `All ${posts.length} results`)}</b><button type="button" data-is="konu" hidden>{T('Tüm konularda ara', 'Search all topics')}</button><button type="button" data-is="sil" hidden>{T('Aramayı temizle', 'Clear search')}</button></div>
+    <div class="psearch-none" hidden>
+      <p>{T('Daha kısa bir terim deneyebilir veya bu sayfalardan başlayabilirsiniz:', 'Try a shorter term, or start with one of these pages:')}</p>
       <ul>{[['/yazilar/hakedis-nedir', T('Hakediş nedir?', 'What is a progress payment?')], ['/yazilar/metraj-cikarirken-dogruluk', T('Metraj nasıl kontrol edilir?', 'Checking a take-off')], ['/araclar/kaba-yapi-maliyet', T('Kaba yapı maliyeti aracı', 'Structural frame cost tool')], ['/araclar/fiyat-farki', T('Fiyat farkı aracı', 'Price escalation tool')], ['/sablonlar', T('Excel şablonları', 'Excel templates')], ['/sozluk', T('Sözlük', 'Glossary')]].map(([h, n]) => <li><a class="link" href={href(h, lang)}>{n}</a></li>)}</ul>
     </div>
-    {cats.length > 1 && (
-      <div class="filters" data-for="#posts" role="group" aria-label={T('Kategori', 'Category')}>
-        <button aria-pressed="true" data-f="">{T('Tümü', 'All')}</button>
-        {cats.map((c) => <button aria-pressed="false" data-f={c}>{catName(c, lang)}</button>)}
-      </div>
-    )}
-    <div class="grid3" id="posts">
+    <details class="ara-dizin">
+      <summary>{T('Bütün başlıklar, yeniden eskiye', 'All titles, newest first')}</summary>
+      <ol data-dizin="#posts" tabindex="-1">{posts.map((p, i) => <li data-i={i}><a href={url(p.id)}><span>{p.data.title}</span><small>{fmtDate(p.data.date, lang)} · {catName(p.data.category, lang)}</small></a></li>)}</ol>
+    </details>
+    <div class="grid3" id="posts" data-liste>
       {posts.map((p, i) => (
         <a class="post rv" data-cat={p.data.category} data-ad={p.data.title} data-q={[p.data.title, p.data.description, ...p.data.tags, catName(p.data.category, lang)].join(' ')} style={`--rd:${(i % 3) * 0.08}s`} href={url(p.id)} aria-label={`${p.data.title}. ${catName(p.data.category, lang)}, ${readMins(p.body)} ${T('dk', 'min')}`}>
           <PostCover slug={p.id} cat={p.data.category} no={String(i + 1).padStart(2, '0')} />

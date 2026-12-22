@@ -40,6 +40,8 @@ Selective racking two pallets deep. To reach the back pallet you must remove the
 - **Cons:** access drops to 50%.
 - **Best for:** warehouses with at least two pallets of each product.
 
+<div data-gorsel="raf"></div>
+
 ## 3. Drive-in racking
 
 The forklift **drives into** the racking. Pallets sit one behind another on rails. Drive-in has one entry side (LIFO); drive-through can be entered from both sides (FIFO).

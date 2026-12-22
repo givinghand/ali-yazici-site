@@ -31,6 +31,7 @@ export function hero(cv: HTMLCanvasElement) {
     const r = cv.getBoundingClientRect();
     dpr = Math.min(devicePixelRatio || 1, 2);
     w = r.width; h = r.height;
+    if (w < 2 || h < 2) return; // düzen oturmadı: ölçü gelince ResizeObserver yeniden çağırır
     cv.width = w * dpr; cv.height = h * dpr;
     bl.forEach((b, i) => { b.width = Math.max(1, Math.round(cv.width / (2 << i))); b.height = Math.max(1, Math.round(cv.height / (2 << i))); });
     const wide = w > 900;
@@ -43,11 +44,11 @@ export function hero(cv: HTMLCanvasElement) {
         cy0 = h - 28 - 2.8 * s0;
         s1 = Math.min(h * 0.068, w * 0.044);
         cy1 = h * 0.55 + 1.72 * s1;
-      } else { s0 = s1 = Math.min(w * 0.075, h / 11.5, 54); cy0 = cy1 = h - 2.6 * s0 - 26; }
+      } else { s0 = s1 = Math.max(4, Math.min(w * 0.075, h / 11.5, 54)); cy0 = cy1 = h - 2.6 * s0 - 26; }
       cx = w * 0.5; s = s0; cy = cy0;
       return;
     }
-    s = Math.min(wide ? w * 0.043 : w * 0.074, (h - 190) / 8.6, 62);
+    s = Math.max(6, Math.min(wide ? w * 0.043 : w * 0.074, (h - 190) / 8.6, 62));
     cx = wide ? w * 0.68 : w * 0.5;
     cy = wide ? h - Math.max(210, h * 0.28) : h - 215;
   };
@@ -55,6 +56,7 @@ export function hero(cv: HTMLCanvasElement) {
   const bl = [0, 1, 2].map(() => document.createElement('canvas'));
   const bx = bl.map((b) => b.getContext('2d')!);
   const bloom = () => {
+    if (cv.width < 1 || cv.height < 1) return;
     bx[0].clearRect(0, 0, bl[0].width, bl[0].height); bx[0].drawImage(cv, 0, 0, bl[0].width, bl[0].height);
     for (let i = 1; i < bl.length; i++) { bx[i].clearRect(0, 0, bl[i].width, bl[i].height); bx[i].drawImage(bl[i - 1], 0, 0, bl[i].width, bl[i].height); }
     ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalCompositeOperation = 'lighter'; ctx.imageSmoothingEnabled = true;
@@ -124,6 +126,7 @@ export function hero(cv: HTMLCanvasElement) {
   });
 
   function frame(now: number) {
+    if (w < 2 || h < 2) { if (visible && !reduce) raf = requestAnimationFrame(frame); return; }
     if (center) {
       const k = io3(((cv as any).hz || 0) / 0.6);
       s = s0 + (s1 - s0) * k; cy = cy0 + (cy1 - cy0) * k;

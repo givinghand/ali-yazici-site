@@ -45,6 +45,8 @@ Genel gider, kâr, beklenmeyen giderler ve KDV en sona eklenir. Kapsam belirsizs
 
 Koridor sayısının etkisini görmek için palet hedefini (55.000), yüksekliği (40 m) ve kapsamı sabit tutup yalnız koridor sayısını değiştiriyoruz. Araç yerleşimi her seferinde yeniden çözer: 6 koridorda bina 197,6 × 42,2 m, 8 koridorda 150 × 55,6 m olur. Taban alanı ikisinde de yaklaşık 8.340 m², çelik 5.500 t ve 5.473 t çıkar. Her koridora bir istif makinesi ayrıldığı için makine sayısı da 6'dan 8'e çıkar.
 
+<div data-gorsel="koridor"></div>
+
 | Kalem | 6 koridor, 6 makine | 8 koridor, 8 makine | Fark |
 |---|---:|---:|---:|
 | Mekanik (istif makinesi, ray, konveyör, istasyon) | 3.761.756 € | 4.852.400 € | +1.090.644 € |

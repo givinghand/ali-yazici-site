@@ -2,6 +2,7 @@
 // Yayın arşivi: makale sayfalarıyla aynı akademik tema (Times New Roman, siyah-beyaz).
 // Liste, bir derginin içindekiler sayfası gibi kaynakça biçiminde dizilir.
 import Base from '../layouts/Base.astro';
+import fs from 'node:fs';
 import { getCollection } from 'astro:content';
 import { fmtDate } from '../data/site';
 import { tt, type Lang } from '../i18n';
@@ -17,6 +18,7 @@ const pubs = all
   .filter((p) => p.data.lang === lang || (!tr && p.data.lang === 'tr' && !all.some((q) => q.data.lang === 'en' && slug(q) === slug(p))))
   .sort((a, b) => +b.data.date - +a.data.date);
 const link = (p: any) => (p.data.lang === 'en' ? `/en/publications/${slug(p)}` : `/yayinlar/${slug(p)}`);
+const pdf = (p: any) => { const y = `/yayinlar/pdf/${slug(p)}-${p.data.lang}.pdf`; return p.data.pdf || (fs.existsSync(`public${y}`) ? y : ''); };
 const types = [...new Set(pubs.map((p) => p.data.type))];
 // Taslaklar (draft: true) sayfası olmadan "hazırlanıyor" olarak listelenir; özet ve hedef yayın gösterilmez
 const drafts = (await getCollection('yayinlar', (p) => p.data.draft && !p.id.includes('_SABLON'))).sort((a, b) => +a.data.date - +b.data.date);
@@ -44,19 +46,20 @@ const rev = new Date().toISOString().slice(0, 7).replace('-', '.');
           <ol id="pubs" class="pp-list">
             {pubs.map((p, i) => (
               <li data-cat={p.data.type}>
-                <a href={link(p)}>
+                <div class="pp-item">
                   <span class="pp-n">[{pubs.length - i}]</span>
-                  <span class="pp-e">
+                  <div class="pp-e">
                     <span class="pp-a">{p.data.authors.join(', ')} ({p.data.date.getUTCFullYear()}).</span>{' '}
-                    <cite>{p.data.title}.</cite>{' '}
+                    <cite><a href={link(p)}>{p.data.title}.</a></cite>{' '}
                     <span class="pp-v">{p.data.venue}{p.data.series && `, ${p.data.series}`}.</span>
-                    <span class="pp-tags">{p.data.wip ? <span class="pp-wipt">{T('Çalışma metni', 'Working paper')}</span> : <span>{typ(p.data.type)}</span>}{p.data.lang !== lang && <span>{T('İngilizce', 'In Turkish')}</span>}</span>
+                    <span class="pp-kunye">{[p.data.wip ? T('Çalışma metni', 'Working paper') : typ(p.data.type), p.data.version && `${T('Sürüm', 'Version')} ${p.data.version}`, p.data.lang === 'tr' ? T('Türkçe', 'In Turkish') : T('İngilizce', 'English'), fmtDate(p.data.updated || p.data.date, lang)].filter(Boolean).join(' · ')}</span>
+                    <p class="pp-ac"><a class="pp-oku" href={link(p)}>{T('Tam metni oku', 'Read the full text')} →</a>{pdf(p) && <a class="pp-pdf" href={pdf(p)} download>{T('PDF indir', 'Download PDF')}</a>}</p>
                     {p.data.finding && <span class="pp-x"><b>{T('Bulgu', 'Finding')}:</b> {p.data.finding}</span>}
                     {p.data.scope && <span class="pp-x"><b>{T('Kapsam', 'Scope')}:</b> {p.data.scope}</span>}
-                    {p.data.next && <span class="pp-x"><b>{T('Sürüm', 'Version')} {p.data.version}{p.data.updated && ` · ${fmtDate(p.data.updated, lang)}`}:</b> {p.data.next}</span>}
+                    {p.data.next && <span class="pp-x"><b>{T('Sonraki sürüm', 'Next version')}:</b> {p.data.next}</span>}
                     {!p.data.finding && <span class="pp-x">{p.data.abstract.length > 260 ? p.data.abstract.slice(0, p.data.abstract.lastIndexOf(' ', 260)) + ' …' : p.data.abstract}</span>}
-                  </span>
-                </a>
+                  </div>
+                </div>
               </li>
             ))}
           </ol>
@@ -73,7 +76,7 @@ const rev = new Date().toISOString().slice(0, 7).replace('-', '.');
                   <span class="pp-n">—</span>
                   <span class="pp-e">
                     <cite>{p.data.title}</cite>
-                    <span class="pp-tags"><span>{typ(p.data.type)}</span><span class="pp-wipt">{T('Hazırlanıyor', 'In preparation')} · {p.data.date.getUTCFullYear()}</span>{p.data.lang !== lang && <span>{T('İngilizce', 'In Turkish')}</span>}</span>
+                    <span class="pp-durum">{T('Hazırlanıyor', 'In preparation')} · {typ(p.data.type)} · {p.data.date.getUTCFullYear()}{p.data.lang !== lang && ` · ${T('İngilizce', 'In Turkish')}`}</span>
                   </span>
                 </span>
               </li>

@@ -89,6 +89,7 @@ function field(cv: HTMLCanvasElement, tags: string[], small: boolean) {
   const size = () => {
     dpr = Math.min(2, devicePixelRatio || 1);
     w = cv.clientWidth; h = cv.clientHeight;
+    if (w < 2 || h < 2) return;
     cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   };
@@ -132,6 +133,7 @@ function field(cv: HTMLCanvasElement, tags: string[], small: boolean) {
     speed += (target - speed) * Math.min(1, dt * 4);
     target += (0.18 - target) * Math.min(1, dt * 1.6);
     pmx += (mx - pmx) * 0.06; pmy += (my - pmy) * 0.06;
+    if (w < 2 || h < 2) return;
     ctx.clearRect(0, 0, w, h);
     const cx = w / 2 - pmx * 40, cy = h / 2 - pmy * 30, f = Math.min(w, h) * 0.55;
     const warp = clamp(Math.abs(speed) / 2.2);
@@ -156,7 +158,7 @@ function field(cv: HTMLCanvasElement, tags: string[], small: boolean) {
       const g = rings[i]; g.life -= dt * 0.9; g.r += dt * Math.max(w, h) * 0.9;
       if (g.life <= 0) { rings.splice(i, 1); continue; }
       ctx.strokeStyle = `rgba(${COL[g.hue]},${g.life * 0.7})`; ctx.lineWidth = 1 + g.life * 5;
-      ctx.beginPath(); ctx.arc(g.x, g.y, g.r, 0, 6.283); ctx.stroke();
+      ctx.beginPath(); ctx.arc(g.x, g.y, Math.max(0, g.r), 0, 6.283); ctx.stroke();
     }
     for (let i = sparks.length - 1; i >= 0; i--) {
       const p = sparks[i]; p.life -= dt * 0.8;

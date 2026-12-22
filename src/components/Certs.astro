@@ -58,9 +58,10 @@ const pad = (n: number) => String(n).padStart(2, '0');
     })}
   </ul>
   <div class="csx-ui">
-    <span class="csx-n" aria-hidden="true"><b data-csx-i>01</b> / {pad(items.length)}</span>
+    <button type="button" class="csx-btn" data-csx-prev aria-label={T('Önceki', 'Previous')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+    <span class="csx-n" role="status"><b data-csx-i>01</b> / {pad(items.length)}</span>
     <span class="csx-bar" aria-hidden="true"><i></i></span>
-    <button type="button" class="csx-btn" data-csx-prev aria-label={T('Önceki', 'Previous')} disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
     <button type="button" class="csx-btn" data-csx-next aria-label={T('Sonraki', 'Next')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
+    <button type="button" class="csx-all" data-csx-all aria-pressed="false" data-kart={T('Kart görünümü', 'Card view')}>{T('Tümünü listele', 'List all')}</button>
   </div>
 </div>

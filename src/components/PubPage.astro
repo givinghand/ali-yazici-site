@@ -4,6 +4,7 @@
 // tablo başlıkları, kaynakça. wip: true olan metinlerde tek durum satırı çıkar (Çalışma metni · Sürüm · tarih).
 import Base from '../layouts/Base.astro';
 import { render } from 'astro:content';
+import { govde } from '../lib/govde';
 import Listen from './Listen.astro';
 import Author from './Author.astro';
 import { readMins } from '../data/site';
@@ -66,7 +67,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', head
           {d.next && <><dt>{T('Sonraki sürüm', 'Next version')}</dt><dd>{d.next}</dd></>}
         </dl>
       )}
-      <div class="prose pp-body"><Content /></div>
+      {pub.rendered?.html ? <div class="prose pp-body" set:html={govde(pub.rendered.html, !tr)} /> : <div class="prose pp-body"><Content /></div>}
       <footer class="pp-foot">
         {d.changelog.length > 0 && <><h2>{T('Sürüm notları', 'Version notes')}</h2><ul class="pp-log">{d.changelog.map((c: string) => <li>{c}</li>)}</ul></>}
         <h2 id="atif">{T('Atıf için', 'How to cite')}</h2>

@@ -62,13 +62,7 @@ Sözleşmede olmayan işler için [yeni birim fiyat analizi](/yazilar/ek-is-ve-y
 
 Teknik ofiste yeni başlayan biri için en iyi alıştırma, küçük ama tamamlanmış bir paket teslim etmektir. Tek bir duvar poziyle beş günde kurulabilir:
 
-| Gün | İş | Teslim edilen dosya |
-|---|---|---|
-| 1 | Bir katın duvarlarını ölç, kapı boşluklarını düş | [Metraj cetveli](/sablonlar/metraj-cetveli-sablonu.xlsx) |
-| 2 | Paftalar arasında uyuşmayan bir ölçüyü sor | [RFI ve doküman listesi](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx) |
-| 3 | Duvarın birim fiyatını girdilerinden kur | [Birim fiyat analizi](/sablonlar/birim-fiyat-analizi-sablonu.xlsx) |
-| 4 | Sahada ölç, ataşmanla karşılaştır | Metraj cetvelinde ikinci ölçüm sütunu |
-| 5 | Kümülatif hakedişi doldur, neti açıkla | [Hakediş icmali](/sablonlar/hakedis-icmal-sablonu.xlsx) |
+<div data-gorsel="paket"></div>
 
 Fizibilite aşamasında bir iş varsa pakete altıncı bir satır eklenir: yapının sınıf ve grubunu [yapı yaklaşık maliyeti aracında](/araclar/yapi-yaklasik-maliyet) seçip gerekçesini bir cümleyle yazmak. Paketi kontrol ederken her rakamın hangi paftadan ya da hangi fiyattan geldiğini arayın.
 

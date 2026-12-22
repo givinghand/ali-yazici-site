@@ -2,11 +2,10 @@
 // - tween(): bir metindeki sayıları eski değerden yenisine akıtarak sayar (biçimi bozmadan).
 //   Sayfadaki metin her an son değerdir; ara değerler yalnız görüntüde (::after) akar. Böylece hesap
 //   yarıda okunsa, kopyalansa ya da ekran okuyucuyla dinlense de doğru sonuç alınır.
-// - prose(): yazı ve makale gövdesinde kalın ifadelerin vurgusu, liste maddelerinin sırayla
-//   gelmesi, tablo satırları ve sayısal hücrelerin sayması, başlıklarda bağlantı kopyalama.
-// - readMeter(): sol altta kalan okuma süresi ve bölüm halkası.
-// - calcFx(): hesap araçlarında çubukların eski genişlikten yenisine akması, değişim rozeti,
-//   girdi satırında kısa iz. Hepsi "prefers-reduced-motion" tercihine uyar.
+// - prose(): başlıklarda bağlantı kopyalama. Gövde metni, listeler ve tablo değerleri ilk karede son
+//   hâliyle durur; gecikmeli belirme ve sayma yoktur.
+// - readMeter(): bölüm şeridinde kalan okuma süresi. sonBolum(): uzun yazıda kalınan bölüme dönüş.
+// - calcFx(): hesap araçlarında girdi satırında kısa iz. Hepsi "prefers-reduced-motion" tercihine uyar.
 
 import { kaydirinca, simdi } from './kare';
 
@@ -65,7 +64,6 @@ export const values = (txt: string) => plan(txt)?.t.map((k) => k.v) || null;
 const runs = new WeakMap<Element, number>();
 // Ekranda o an görünen ara değer: yeni hesap gelirse sayma buradan sürer
 const shown = new WeakMap<Element, string>();
-export const showing = (el: Element) => shown.get(el);
 // Metne dokunmadan ara değeri gösterir (read.css → .tw::after)
 export function overlay(el: HTMLElement, s: string) {
   if (!el.classList.contains('tw')) {
@@ -113,51 +111,10 @@ export function tween(el: HTMLElement, to: string, from: string | null, dur = 90
 }
 
 // ------------------------------------------------------------------ yazı ve makale gövdesi
-const UNITS = new Set(['tl', 'm', 'mn', 'mlr', 'milyon', 'milyar', 'bin', 'k', 'm²', 'm2', 'm³', 'm3', 'kg', 't', 'ton', 'gün', 'ay', 'yıl', 'hafta', 'dk', 'sa', 'saat', 'adet', 'kişi', 'eur', 'usd', 'try', 'qar', 'days', 'months', 'years', 'weeks', 'min', 'bn', 'x', 'kat']);
 export function prose(): Clean {
   const body = document.querySelector<HTMLElement>('main .prose');
   if (!body) return () => {};
   const offs: Clean[] = [];
-  const still = reduce();
-  const blocks = [...body.children] as HTMLElement[];
-  // Liste maddeleri ve tablo satırları için sıra numarası (CSS gecikmesi)
-  body.querySelectorAll<HTMLElement>(':scope > ul, :scope > ol').forEach((l) => [...l.children].forEach((li, i) => (li as HTMLElement).style.setProperty('--li', String(Math.min(i, 12)))));
-  body.querySelectorAll<HTMLElement>('table').forEach((t) => t.querySelectorAll<HTMLElement>('tbody tr').forEach((r, i) => r.style.setProperty('--li', String(Math.min(i, 14)))));
-  // Kalın ifadeler: sırayla vurgulanır
-  body.querySelectorAll<HTMLElement>('strong').forEach((s, i) => s.style.setProperty('--si', String(i % 4)));
-  // Sayı adayları: tablodaki sayısal hücreler ve yalnızca sayıdan oluşan kalın ifadeler
-  // Hücre metni etkileşim sarmalayıcısına (span) alınmış olabilir: tek çocuklu en içteki öğe
-  const leaf = (el: HTMLElement): HTMLElement => (el.children.length === 1 && el.firstElementChild!.textContent === el.textContent ? leaf(el.firstElementChild as HTMLElement) : el);
-  const numeric = (el: HTMLElement) => {
-    if (el.children.length) return false;
-    const t = (el.textContent || '').trim();
-    if (!t || t.length > 26 || !/\d/.test(t)) return false;
-    // Sayı dışında yalnızca birim kalabilir (EN 15512, FEM 9.851 gibi kodlar sayılmaz)
-    const rest = t.replace(NUM, ' ').toLocaleLowerCase('tr').replace(/[%‰€$£₺+−\-–×~≈/().,:]/g, ' ').trim().split(/\s+/).filter(Boolean);
-    if (!rest.every((w) => UNITS.has(w))) return false;
-    if (/^(19|20)\d{2}(\s*[–-]\s*(19|20)?\d{2})?$/.test(t)) return false; // yıllar sayılmaz
-    return !!plan(t);
-  };
-  const nums = [...new Set([...body.querySelectorAll<HTMLElement>('td, strong')].map(leaf))].filter(numeric);
-  const lit = (b: HTMLElement) => {
-    b.classList.add('lit');
-    if (still) return;
-    nums.filter((n) => b.contains(n) && !n.dataset.counted).forEach((n, i) => {
-      n.dataset.counted = '1';
-      const to = (n.textContent || '').trim();
-      const w = n.getBoundingClientRect().width;
-      n.style.minWidth = `${w}px`; n.style.display = n.tagName === 'TD' ? '' : 'inline-block'; n.style.textAlign = getComputedStyle(n.closest('td') || n).textAlign;
-      setTimeout(() => tween(n, to, null, 1100, () => { n.style.minWidth = ''; n.style.display = ''; n.style.textAlign = ''; }), 120 + i * 40);
-    });
-  };
-  const io = new IntersectionObserver((es) => es.forEach((e) => {
-    if (!e.isIntersecting) return;
-    io.unobserve(e.target);
-    lit(e.target as HTMLElement);
-  }), { rootMargin: '0px 0px -14% 0px' });
-  blocks.forEach((b) => io.observe(b));
-  offs.push(() => io.disconnect());
-
   // Başlıklarda bağlantı kopyalama: üzerine gelince küçük işaret, tıklayınca adres panoya
   const tr = TR();
   body.querySelectorAll<HTMLElement>('h2[id], h3[id]').forEach((h) => {
@@ -185,7 +142,7 @@ export function prose(): Clean {
 }
 
 let toastT = 0;
-function toast(msg: string) {
+export function toast(msg: string) {
   let t = document.querySelector<HTMLElement>('.rtoast');
   if (!t) { t = document.createElement('div'); t.className = 'rtoast'; t.setAttribute('role', 'status'); document.body.append(t); }
   t.textContent = msg;
@@ -195,82 +152,57 @@ function toast(msg: string) {
 }
 
 // ------------------------------------------------------------------ kalan okuma süresi
+// Süre bölüm şeridinde durur (pagefx.ts → subnav); metnin üstünde ayrı bir gösterge yoktur.
 export function readMeter(): Clean {
   const body = document.querySelector<HTMLElement>('main .prose');
-  if (!body) return () => {};
+  const el = document.querySelector<HTMLElement>('.sn-r');
+  if (!body || !el) return () => {};
   const tr = TR();
-  const words = (body.textContent || '').trim().split(/\s+/).length;
-  if (words < 250) return () => {};
-  const mins = Math.max(1, Math.round(words / 200));
-  const hs = [...body.querySelectorAll<HTMLElement>(':scope > h2')];
-  const el = document.createElement('div');
-  el.className = 'rmeter';
-  el.setAttribute('aria-hidden', 'true');
-  const C = 2 * Math.PI * 15;
-  el.innerHTML = `<svg viewBox="0 0 36 36"><circle class="rm-bg" cx="18" cy="18" r="15"/><circle class="rm-fg" cx="18" cy="18" r="15" stroke-dasharray="${C.toFixed(2)}" stroke-dashoffset="${C.toFixed(2)}"/><path class="rm-ok" d="M11.5 18.5l4.5 4.5 8.5-9"/></svg><span class="rm-t"><b class="rm-n">${mins}</b><small class="rm-s"></small></span>`;
-  document.body.append(el);
-  const fg = el.querySelector<SVGCircleElement>('.rm-fg')!;
-  const n = el.querySelector<HTMLElement>('.rm-n')!;
-  const s = el.querySelector<HTMLElement>('.rm-s')!;
-  let lastTxt = '', lastSec = -1, shown = false, done = false;
+  const mins = Math.max(1, Math.round((body.textContent || '').trim().split(/\s+/).length / 200));
+  let son = '';
   const f = () => {
     const r = body.getBoundingClientRect();
     const p = Math.min(1, Math.max(0, (innerHeight * 0.55 - r.top) / r.height));
-    const show = r.top < innerHeight * 0.4 && r.bottom > innerHeight * 0.2;
-    let sec = 0;
-    hs.forEach((h, i) => { if (h.getBoundingClientRect().top < innerHeight * 0.45) sec = i + 1; });
-    return () => {
-    if (show !== shown) { shown = show; el.classList.toggle('show', show); }
-    fg.style.strokeDashoffset = (C * (1 - p)).toFixed(2);
-    const fin = p > 0.97;
-    if (fin !== done) { done = fin; el.classList.toggle('fin', fin); }
-    const left = Math.max(1, Math.ceil(mins * (1 - p)));
-    const txt = fin ? (tr ? 'Okundu' : 'Done') : `${left} ${tr ? 'dk' : 'min'}`;
-    if (txt !== lastTxt) {
-      lastTxt = txt;
-      n.textContent = txt;
-      n.classList.remove('flip'); void n.offsetWidth; n.classList.add('flip');
-    }
-    if (sec !== lastSec) {
-      lastSec = sec;
-      s.textContent = fin ? '' : hs.length ? `${tr ? 'bölüm' : 'section'} ${Math.max(1, sec)}/${hs.length}` : (tr ? 'kaldı' : 'left');
-    }
-    };
+    const txt = p > 0.97 ? (tr ? 'Bitti' : 'Done') : `${Math.max(1, Math.ceil(mins * (1 - p)))} ${tr ? 'dk' : 'min'}`;
+    return () => { if (txt !== son) { son = txt; el.textContent = txt; } };
   };
-  el.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce() ? 'auto' : 'smooth' }));
   simdi(f);
-  const off = kaydirinca(f);
-  return () => { off(); el.remove(); };
+  return kaydirinca(f);
+}
+
+// ------------------------------------------------------------------ kalınan bölüm
+// Uzun yazıda okunan son bölüm bu tarayıcıda saklanır; geri gelince içindekilerin üstünde tek bağlantı çıkar.
+export function sonBolum(): Clean {
+  const body = document.querySelector<HTMLElement>('main .prose');
+  const hs = body ? [...body.querySelectorAll<HTMLElement>(':scope > h2[id]')] : [];
+  if (!body || hs.length < 5) return () => {};
+  const tr = TR(), ad = `ay-bolum:${location.pathname}`;
+  const oku = () => { try { return localStorage.getItem(ad) || ''; } catch { return ''; } };
+  const eski = document.getElementById(oku());
+  const baslik = (h: HTMLElement) => { const c = h.cloneNode(true) as HTMLElement; c.querySelectorAll('.hlink').forEach((x) => x.remove()); return (c.textContent || '').trim(); };
+  let kutu: HTMLElement | null = null;
+  if (eski && hs.indexOf(eski) > 0 && scrollY < innerHeight && !location.hash) {
+    kutu = document.createElement('p');
+    kutu.className = 'article devam-et';
+    const a = document.createElement('a');
+    a.href = `#${eski.id}`; a.textContent = baslik(eski);
+    kutu.append(tr ? 'Kaldığınız bölüm: ' : 'Where you left off: ', a);
+    (document.querySelector('main .ptoc') || body).before(kutu);
+  }
+  let son = eski?.id || '';
+  const f = () => {
+    let s = '';
+    if (scrollY > innerHeight * 0.8) for (const h of hs) { if (h.getBoundingClientRect().top < innerHeight * 0.45) s = h.id; else break; }
+    return () => { if (s && s !== son) { son = s; try { localStorage.setItem(ad, s); } catch {} } };
+  };
+  const off = kaydirinca(f, false);
+  return () => { off(); kutu?.remove(); };
 }
 
 // ------------------------------------------------------------------ hesap araçları
-// Çubuk grafikler her hesapta yeniden yazılır; satır adına göre eski genişlikten yenisine akar.
 export function calcFx(): Clean {
   const offs: Clean[] = [];
   const still = reduce();
-  document.querySelectorAll<HTMLElement>('main .bars').forEach((bars) => {
-    const key = (r: Element) => (r.firstElementChild?.textContent || '').trim();
-    let prev = new Map<string, { w: string; v: string }>();
-    const snap = () => {
-      const m = new Map<string, { w: string; v: string }>();
-      bars.querySelectorAll('.r').forEach((r) => m.set(key(r), { w: (r.querySelector('.t i') as HTMLElement | null)?.style.width || '0%', v: r.querySelector('.v')?.textContent || '' }));
-      return m;
-    };
-    prev = snap();
-    const mo = new MutationObserver((ms) => {
-      if (!ms.some((m) => m.type === 'childList' && m.target === bars)) return;
-      if (!still) bars.querySelectorAll('.r').forEach((r, n) => {
-        const old = prev.get(key(r));
-        const i = r.querySelector<HTMLElement>('.t i'), v = r.querySelector<HTMLElement>('.v');
-        if (!old) { r.animate([{ opacity: 0, transform: 'translateX(-10px)' }, { opacity: 1, transform: 'none' }], { duration: 500, delay: n * 40, easing: 'cubic-bezier(.2,.7,.1,1)', fill: 'backwards' }); return; }
-        if (i && old.w !== i.style.width) i.animate([{ width: old.w }, { width: i.style.width }], { duration: 700, easing: 'cubic-bezier(.2,.7,.1,1)' });
-        if (v && old.v && old.v !== v.textContent) tween(v, v.textContent || '', old.v, 700);
-      });
-      prev = snap();
-    });
-    mo.observe(bars, { childList: true });
-    offs.push(() => mo.disconnect());
-  });
   // Girdi satırında kısa iz: değeri değişen alanın etiketi bir an parlar
   const inputs = document.querySelector<HTMLElement>('main .inputs, main .calc');
   if (inputs && !still) {
@@ -284,28 +216,4 @@ export function calcFx(): Clean {
     offs.push(() => { inputs.removeEventListener('input', tick); inputs.removeEventListener('change', tick); });
   }
   return () => offs.forEach((o) => o());
-}
-
-// Sonuç kutusundaki ana değerin değişim rozeti: "+%3,2" yukarı süzülerek kaybolur.
-export function deltaChip(el: HTMLElement, from: number, to: number) {
-  if (reduce() || !from || from === to || !isFinite(from) || !isFinite(to)) return;
-  const box = el.closest<HTMLElement>('.total');
-  if (!box) return;
-  const pct = ((to - from) / Math.abs(from)) * 100;
-  if (Math.abs(pct) < 0.05) return;
-  const tr = TR();
-  const v = new Intl.NumberFormat(loc(), { maximumFractionDigits: Math.abs(pct) < 10 ? 1 : 0 }).format(Math.abs(pct));
-  const c = document.createElement('span');
-  c.className = `dchip ${pct > 0 ? 'up' : 'dn'}`;
-  c.setAttribute('aria-hidden', 'true');
-  c.textContent = `${pct > 0 ? '▲' : '▼'} ${tr ? `%${v}` : `${v}%`}`;
-  box.querySelectorAll('.dchip').forEach((o) => o.remove());
-  box.append(c);
-  // Rozet ana rakamın sağ üstüne oturur (kutunun köşesindeki başka etiketlerle çakışmasın)
-  const rg = document.createRange(); rg.selectNodeContents(el);
-  const tr2 = rg.getBoundingClientRect(), br = box.getBoundingClientRect();
-  const x = Math.min(tr2.right - br.left + 8, br.width - c.offsetWidth - 12);
-  c.style.left = `${Math.max(12, x)}px`; c.style.right = 'auto';
-  c.style.top = `${Math.max(8, tr2.top - br.top - c.offsetHeight * 0.8)}px`;
-  c.addEventListener('animationend', () => c.remove());
 }

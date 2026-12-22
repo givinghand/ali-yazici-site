@@ -58,6 +58,13 @@ Suppose the tender took place in November 2025 and the work programme foresees T
 | **Adjustment at full precision** | **TRY 2,519,722.47** | **TRY 3,102,698.82** |
 | Open in the tool | [general index example](/en/tools/price-escalation/?ornek=genel) | [weighted example](/en/tools/price-escalation/?ornek=1) |
 
+| In the formula | In this example (general index) |
+|---|---|
+| An, payment amount | TRY 10,000,000 |
+| B, fixed coefficient | 0.90 |
+| Pn − 1, rate of increase | 1.279969 − 1 = 0.279969 |
+| **F = An × B × (Pn − 1)** | **10,000,000 × 0.90 × 0.279969 ≈ TRY 2,519,721** |
+
 Pn is rounded to six decimals in the table, so a manual multiplication differs by a few lira; the tool uses the unrounded coefficient. Check in your tender documents how many decimals the official calculation uses.
 
 The weighted column uses example weights: a = 0.30, b1 = 0.20, b2 = 0.20, b3 (diesel) = 0, b4 = 0.10, b5 = 0.05, b6 = 0.05, c = 0.10. The difference of TRY 582,976.35 arises because the basket formed by these weights rose faster than the general index; other weights can reverse the result. Read the applicable method from the contract, not from the size of the result.
@@ -67,6 +74,13 @@ Calculate the adjustment for each month and track the running total; the same li
 ## Negative escalation
 
 If Pn falls below 1 (the index declines), escalation is **negative** and is deducted from the payment. In this case the advance is not deducted from An. When Pn is above 1, the advance recovered in that payment comes off An first. Periods of falling indices are rare, but the weighted formula can give a negative result, especially for volatile items such as iron and steel.
+
+| Pn | Calculation | Adjustment | Meaning |
+|---|---|---:|---|
+| 1.03 | 10,000,000 × 0.90 × 0.03 | **+TRY 270,000** | Added to the payment |
+| 0.97 | 10,000,000 × 0.90 × (−0.03) | **−TRY 270,000** | Deducted from the payment |
+
+The minus sign is not an error; it shows the index has fallen 3% since the tender month.
 
 ## Common mistakes
 

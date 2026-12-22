@@ -45,6 +45,8 @@ Overheads, profit, contingencies and VAT are added last. If the scope is unclear
 
 To see the effect of the number of aisles, we hold the pallet target (55,000), the height (40 m) and the scope constant and change only the number of aisles. The tool solves the layout again each time: with 6 aisles the building is 197.6 × 42.2 m, with 8 aisles 150 × 55.6 m. The footprint is about 8,340 m² in both, and the steel comes to 5,500 t and 5,473 t. One stacker crane is assigned to each aisle, so the number of machines rises from 6 to 8.
 
+<div data-gorsel="koridor"></div>
+
 | Item | 6 aisles, 6 cranes | 8 aisles, 8 cranes | Difference |
 |---|---:|---:|---:|
 | Mechanical (cranes, rail, conveyors, stations) | €3,761,756 | €4,852,400 | +€1,090,644 |

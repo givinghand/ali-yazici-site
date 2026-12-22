@@ -57,6 +57,18 @@ Rakamlar yöntemi göstermek için seçilmiş örnek değerlerdir; kendi rayiçl
 
 Şimdi tek bir varsayımı değiştirelim: günlük üretim 16 m²’den **12 m²**’ye düşerse birim işçilik 475 TL'ye çıkar ve birim fiyat **1.312,81 TL** olur. Birim fiyattaki artış yaklaşık **%13**. Şablonun “Analiz 1” sayfasında bu iki sonuç H41 (16 m²/gün) ve G45 (12 m²/gün) hücrelerinde, aradaki **152,89 TL/m²** fark H45 hücresinde durur.
 
+### Fiyat adım adım
+
+| Adım | Eklenen | Ara toplam |
+|---|---:|---:|
+| Karo, firesiz: 1,00 m² × 450 | 450,00 TL/m² | 450,00 TL/m² |
+| **Fire:** 0,08 m² × 450 | +36,00 TL/m² | 486,00 TL/m² |
+| Yapıştırıcı ve derz dolgu | +75,00 TL/m² | 561,00 TL/m² |
+| İşçilik, günde 16 m² | +356,25 TL/m² | 917,25 TL/m² |
+| Ekipman payı | +10,69 TL/m² | 927,94 TL/m² |
+| **Genel gider ve kâr:** %25 | +231,98 TL/m² | 1.159,92 TL/m² |
+| **Verim** 12 m²/gün’e düşerse | +152,89 TL/m² | **1.312,81 TL/m²** |
+
 Taşeron teklifini görüşürken ilk soru şu olmalı: "Günlük üretimi kaç m² aldınız ve bunu hangi işte ölçtünüz?"
 
 ### Farkın programa etkisi

@@ -1,9 +1,8 @@
 // İç sayfa efektleri: içerik blokları kaydırdıkça sırayla gelir, yazılarda yan içindekiler
-// rayı, filtrelerde kayan seçim hapı, hesap araçlarında değişen sonuçların parlaması ve
-// çubukların büyüyerek gelmesi. Hepsi "prefers-reduced-motion" tercihine uyar.
+// rayı, filtrelerde kayan seçim hapı, hesap araçlarında yeni sonucu belirten kenar. Hepsi "prefers-reduced-motion" tercihine uyar.
 
 import { kaydirinca, simdi, iste, degisken } from './kare';
-import { tween, showing, settle, values, deltaChip } from './readfx';
+import { buyutAc } from './buyut';
 
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -17,8 +16,8 @@ export function autoReveal() {
     h.classList.add('rv');
     if (d) h.style.setProperty('--rd', `${d}s`);
   };
-  document.querySelectorAll('.prose > *').forEach((el) => add(el));
-  document.querySelectorAll('main .inputs > fieldset, main .inputs > .sec, main .ticker, main .snav, main .out > :not(.total), main .ptoc, main .related, main .empty, main .filters, main .psearch, main .cs-ref, main .cs-steps, main footer.article > *, main .boq, main .crew, main .how').forEach((el) => add(el));
+  // Yazı gövdesi, formlar ve sonuçlar baştan görünür: okunan metin kaydırmanın gerisinde kalmaz
+  document.querySelectorAll('main .related, main .cs-ref').forEach((el) => add(el));
   document.querySelectorAll('main .cs-rel li, main .rel-grid > *').forEach((el, i) => add(el, (i % 4) * 0.07));
   // Düğmeler mıknatıs gibi imlece yaklaşır (site.ts → magnetic)
   document.querySelectorAll('main .btn, main .nf-links a, main .cs-nav a').forEach((b) => b.classList.add('mag'));
@@ -51,13 +50,9 @@ function sections(): Item[] {
   if (cs.length > 1) return fromEls(cs, (h) => (h.classList.contains('cs-kpi') ? txt(h.querySelector('.kicker')) : txt(h)));
   const fs = [...document.querySelectorAll<HTMLElement>('main .inputs > fieldset, main .inputs > .sec')];
   if (fs.length) {
-    const U = JSON.parse(document.documentElement.dataset.ui || '{}');
-    const items = fromEls(fs, (f) => txt(f.querySelector('legend')).replace(/^\d{2}\s*/, ''));
-    const out = document.querySelector<HTMLElement>('main .out');
-    if (out) items.splice(1, 0, { el: out, label: U.res || 'Result', id: ensure(out, 'sonuc', 99) });
-    return items;
+    return fromEls(fs, (f) => txt(f.querySelector('legend')).replace(/^\d{2}\s*/, ''));
   }
-  const cards = [...document.querySelectorAll<HTMLElement>('main #posts > .post, main .grid3 > .tool, main #pubs > .pub')];
+  const cards = [...document.querySelectorAll<HTMLElement>('main .grid3 > .tool, main #pubs > .pub')];
   if (cards.length) return fromEls(cards, (c) => txt(c.querySelector('h3')));
   return [];
 }
@@ -106,6 +101,12 @@ export function sectionGates(): Clean {
 export function subnav(): Clean {
   const items = sections();
   if (items.length < 2) return () => {};
+  // Numara, bölümün ekrandaki sırasını izler (form tek sütuna indiğinde de ileri doğru artar)
+  items.sort((a, b) => (a.el.compareDocumentPosition(b.el) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1));
+  // Hesap araçlarında sonuç numaralı sıraya girmez, ayrı kısayoldur; yanında başa dön bağlantısı durur
+  const sonuc = document.querySelector<HTMLElement>('main .calc .out, main .engine .out');
+  if (sonuc && !sonuc.id) sonuc.id = 'sonuc';
+  const yazi = document.querySelector<HTMLElement>('main .prose');
   const root = document.documentElement;
   const U = JSON.parse(root.dataset.ui || '{}');
   const nav = document.querySelector<HTMLElement>('.nav');
@@ -113,7 +114,7 @@ export function subnav(): Clean {
   bar.className = 'subnav';
   bar.setAttribute('aria-label', U.on || 'On this page');
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${U.toc || 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small><span class="sn-t">${esc(it.label.replace(/^\d+\.\s+/, ''))}</span></a></li>`).join('')}</ol></div></div><span class="sn-prog" aria-hidden="true"></span>`;
+  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${U.toc || 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small><span class="sn-t">${esc(it.label.replace(/^\d+\.\s+/, ''))}</span></a></li>`).join('')}</ol></div>${sonuc || yazi ? `<span class="sn-x">${sonuc ? `<a class="sn-res" href="#${sonuc.id}">${U.res || 'Result'}</a>` : '<span class="sn-r" aria-hidden="true"></span>'}<a class="sn-up" href="#main" aria-label="${U.top || 'Back to top'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a></span>` : ''}</div><span class="sn-prog" aria-hidden="true"></span>`;
   document.body.append(bar);
   root.classList.add('has-sub');
   const rail = bar.querySelector<HTMLElement>('.sn-rail')!;
@@ -146,15 +147,17 @@ export function subnav(): Clean {
     // Sayfa sonundaysa son bölüm
     if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) c = items.length - 1;
     if (Date.now() < lock) c = cur;
+    const sonucta = !!res && getComputedStyle(sonuc!).position !== 'sticky' && sonuc!.getBoundingClientRect().top <= line + 60 && sonuc!.getBoundingClientRect().bottom > line;
     const h = document.documentElement.scrollHeight - innerHeight, p = (h > 0 ? scrollY / h : 0).toFixed(4);
     return () => {
     const ust = `${t - 1}px`;
     if (bar.style.top !== ust) bar.style.top = ust;
     if (show !== shown) { shown = show; bar.classList.toggle('show', show); root.classList.toggle('sub-on', show); if (show) { requestAnimationFrame(place); setTimeout(place, 700); } }
+    res?.classList.toggle('on', sonucta);
     if (c !== cur) {
       cur = c;
       links.forEach((a, i) => { a.classList.toggle('on', i === c); if (i === c) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
-      ptoc.forEach((a) => a.classList.toggle('on', a.hash === `#${items[c].id}`));
+      ptoc.forEach((a) => { const on = a.hash === `#${items[c].id}`; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
       num.textContent = `${String(c + 1).padStart(2, '0')}/${String(items.length).padStart(2, '0')}`;
       num.classList.remove('flip'); void num.offsetWidth; num.classList.add('flip');
       place();
@@ -163,14 +166,34 @@ export function subnav(): Clean {
     degisken(prog, '--p', p);
     };
   };
+  const res = bar.querySelector<HTMLAnchorElement>('.sn-res');
+  // Üstte duran çubukların toplam yüksekliği: menü, bu şerit ve oynuyorsa dinleme satırı.
+  // Başlıkların scroll-margin-top değeri de aynı sayıdan gelir (pages.css → --ust).
+  const ustler = () => (nav?.offsetHeight || 68) + bar.offsetHeight + (document.querySelector<HTMLElement>('.listen.on')?.offsetHeight || 0);
+  const ustYaz = () => root.style.setProperty('--ust', `${ustler()}px`);
+  ustYaz();
+  const git = (el: HTMLElement) => {
+    // Giriş animasyonunun kaydırmasını (transform) hesaba katmadan gerçek konum
+    let y = -ustler() - 18;
+    for (let n: HTMLElement | null = el; n; n = n.offsetParent as HTMLElement | null) y += n.offsetTop;
+    return y;
+  };
   const click = (e: Event) => {
+    const x = (e.target as Element).closest<HTMLAnchorElement>('.sn-x a');
+    if (x) {
+      e.preventDefault();
+      const yukari = x.classList.contains('sn-up');
+      // Yapışkan sonuç sütununun kendi konumu kaydırmayla değişir; bölümün başı esas alınır
+      const yapisik = sonuc && getComputedStyle(sonuc).position === 'sticky';
+      scrollTo({ top: yukari ? 0 : git(yapisik ? sonuc!.parentElement! : sonuc!), behavior: reduce() ? 'auto' : 'smooth' });
+      if (!yukari) { sonuc!.tabIndex = -1; sonuc!.focus({ preventScroll: true }); }
+      return;
+    }
     const a = (e.target as Element).closest<HTMLAnchorElement>('ol a');
     if (!a) return;
     e.preventDefault();
     const i = links.indexOf(a), el = items[i].el;
-    // Giriş animasyonunun kaydırmasını (transform) hesaba katmadan gerçek konum
-    let y = -top() - bar.offsetHeight - 18;
-    for (let n: HTMLElement | null = el; n; n = n.offsetParent as HTMLElement | null) y += n.offsetTop;
+    const y = git(el);
     cur = i; lock = Date.now() + 900;
     links.forEach((l, j) => l.classList.toggle('on', j === i));
     num.textContent = `${String(i + 1).padStart(2, '0')}/${String(items.length).padStart(2, '0')}`;
@@ -181,9 +204,10 @@ export function subnav(): Clean {
   bar.addEventListener('click', click);
   simdi(f);
   const off = kaydirinca(f, false);
-  const rs = () => { iste(f); place(); };
+  const rs = () => { iste(f); place(); ustYaz(); };
   addEventListener('resize', rs);
-  return () => { off(); removeEventListener('resize', rs); bar.remove(); root.classList.remove('has-sub', 'sub-on'); };
+  document.addEventListener('dinleme', ustYaz);
+  return () => { off(); removeEventListener('resize', rs); document.removeEventListener('dinleme', ustYaz); bar.remove(); root.classList.remove('has-sub', 'sub-on'); root.style.removeProperty('--ust'); };
 }
 
 // ------------------------------------------------------------------ filtrelerde kayan seçim hapı
@@ -232,68 +256,29 @@ export function filterInk(): Clean {
   return () => offs.forEach((o) => o());
 }
 
-// ------------------------------------------------------------------ hesap araçları: sonuç parlaması ve çubuklar
+// ------------------------------------------------------------------ hesap araçları: yeni sonuç
+// Tutar, katsayı ve yüzde tek seferde yazılır; sayma ya da ara değer yoktur. Sonuç değişince
+// yalnız kartın ince kenarı kısa süre belirir.
 export function liveOut(): Clean {
-  const outs = [...document.querySelectorAll<HTMLElement>('main .out, main .ticker')];
-  if (!outs.length) return () => {};
   const offs: Clean[] = [];
-  const still = reduce();
-  // Değeri değişen sayı eski değerden yenisine akarak sayar (readfx.ts → tween), oturunca
-  // kısa bir parlama alır; sonuç kutusundaki ana değerin yanında değişim rozeti çıkar.
-  const last = new WeakMap<Element, string>();
-  const SEL = 'strong, b, dd, [data-o], .v, .pv';
-  const bump = (el: HTMLElement) => { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); };
-  const lead = (el: HTMLElement) => { const t = el.closest('.total'); return !!t && t.querySelector(SEL) === el; };
-  const flow = (el: HTMLElement, txt: string, from: string | null) => {
-    if (el.children.length) { bump(el); return; }
-    if (lead(el) && from) { const a = values(from), b = values(txt); if (a?.length && b?.length) deltaChip(el, a[0], b[0]); }
-    if (!tween(el, txt, from, 850, () => bump(el))) bump(el);
-  };
-  const mo = new MutationObserver((ms) => {
-    if (still) return;
-    const seen = new Set<HTMLElement>();
-    ms.forEach((m) => {
-      const el = (m.type === 'characterData' ? m.target.parentElement : m.target) as HTMLElement | null;
-      if (!el || !el.matches?.(SEL) || el.closest('.bars')) return;
-      if (seen.has(el)) return;
-      const txt = el.textContent || '';
-      const prev = showing(el) ?? last.get(el);
-      if (last.get(el) === txt) return;
-      last.set(el, txt);
-      settle(el); // süren sayma durur; yeni değer (ya da "—") hemen geçerlidir
-      if (txt === '—' || prev === txt) return;
-      seen.add(el);
-      flow(el, txt, prev && prev !== '—' ? prev : null);
-    });
-  });
-  // İlk görünüşte sonuç kutusundaki değerler sıfırdan sayar
-  const first = new IntersectionObserver((es) => es.forEach((e) => {
-    if (!e.isIntersecting || still) return;
-    first.unobserve(e.target);
-    e.target.querySelectorAll<HTMLElement>(SEL).forEach((el, i) => {
-      if (last.has(el) || el.children.length || el.closest('.bars')) return;
-      const txt = el.textContent || '';
-      if (!txt || txt === '—') return;
-      last.set(el, txt);
-      setTimeout(() => tween(el, txt, null, 1200, () => bump(el)), i * 60);
-    });
-  }), { threshold: 0.25 });
-  outs.forEach((o) => first.observe(o));
-  offs.push(() => first.disconnect());
-  outs.forEach((o) => mo.observe(o, { subtree: true, childList: true, characterData: true }));
-  offs.push(() => mo.disconnect());
-  // Çubuk grafikler ekrana ilk girişte sıfırdan büyür
-  const io = new IntersectionObserver((es) => es.forEach((e) => {
-    if (!e.isIntersecting || still) return;
-    io.unobserve(e.target);
-    e.target.querySelectorAll<HTMLElement>('.t i, .bar i').forEach((i, n) => {
-      i.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: 1100, delay: n * 70, easing: 'cubic-bezier(.2,.7,.1,1)', fill: 'backwards' });
-    });
-  }), { rootMargin: '0px 0px -10% 0px' });
-  document.querySelectorAll('main .bars').forEach((b) => io.observe(b));
-  offs.push(() => io.disconnect());
-  // Sonuç kutusunda imleci izleyen ışık
   document.querySelectorAll<HTMLElement>('main .out .total').forEach((t) => {
+    const el = t.querySelector('strong');
+    let son = el?.textContent || '', z = 0;
+    if (el) {
+      const mo = new MutationObserver(() => {
+        const y = el.textContent || '';
+        if (y === son) return;
+        const ilk = !son || son === '—';
+        son = y;
+        if (ilk || y === '—') return;
+        t.classList.add('yeni');
+        clearTimeout(z);
+        z = window.setTimeout(() => t.classList.remove('yeni'), 700);
+      });
+      mo.observe(el, { childList: true, characterData: true, subtree: true });
+      offs.push(() => { mo.disconnect(); clearTimeout(z); });
+    }
+    // Sonuç kutusunda imleci izleyen ışık
     const mv = (e: PointerEvent) => { const r = t.getBoundingClientRect(); t.style.setProperty('--gx', `${e.clientX - r.left}px`); t.style.setProperty('--gy', `${e.clientY - r.top}px`); };
     t.addEventListener('pointermove', mv);
     offs.push(() => t.removeEventListener('pointermove', mv));
@@ -302,28 +287,44 @@ export function liveOut(): Clean {
 }
 
 // ------------------------------------------------------------------ geniş tablolar
-// Ekrana sığmayan yazı tablolarına kaydırma ipucu eklenir; kenara gelince ipucu söner.
+// Ekrana sığmayan tablo, adı okunan ve klavyeyle gezilen bir kaydırma bölgesi olur: ilk sütun yerinde
+// kalır (buyut.css), üstüne kısa ipucu ile tabloyu tam ekranda açan düğme gelir.
 export function wideTables(): Clean {
   const offs: Clean[] = [];
-  const en = document.documentElement.lang === 'en';
-  document.querySelectorAll<HTMLElement>('.prose table').forEach((tb) => {
+  const en = document.documentElement.lang !== 'tr';
+  document.querySelectorAll<HTMLElement>('.tbx, .dt-tw, .ym-scroll').forEach((kutu) => {
+    const tb = kutu.querySelector('table');
+    if (!tb) return;
+    let ust: HTMLElement | null = null;
+    const ad = kutu.dataset.ad || (tb.caption?.textContent || '').trim() || (() => { let n: Element | null = kutu; while (n && !(n = n.previousElementSibling)?.matches('h2, h3, :has(h2, h3)') && n); return `${en ? 'Table' : 'Tablo'}: ${(n?.textContent || document.title).trim().slice(0, 90)}`; })();
     const check = () => {
-      const wide = tb.scrollWidth > tb.clientWidth + 2;
-      tb.classList.toggle('wide', wide);
-      tb.classList.toggle('at-end', tb.scrollLeft + tb.clientWidth >= tb.scrollWidth - 2);
-      let hint = tb.previousElementSibling as HTMLElement | null;
-      if (wide && !hint?.classList.contains('tb-hint')) {
-        hint = document.createElement('p');
-        hint.className = 'tb-hint';
-        hint.setAttribute('aria-hidden', 'true');
-        hint.textContent = en ? 'Swipe the table sideways →' : 'Tabloyu yana kaydırın →';
-        tb.before(hint);
-      } else if (!wide && hint?.classList.contains('tb-hint')) hint.remove();
+      const wide = kutu.scrollWidth > kutu.clientWidth + 2;
+      return () => {
+        kutu.classList.toggle('wide', wide);
+        if (wide) { kutu.tabIndex = 0; kutu.setAttribute('role', 'region'); kutu.setAttribute('aria-label', ad); }
+        else { kutu.removeAttribute('tabindex'); kutu.removeAttribute('role'); kutu.removeAttribute('aria-label'); }
+        if (wide && !ust && kutu.matches('.tbx, .dt-tw')) {
+          ust = document.createElement('div');
+          ust.className = 'tb-ust';
+          ust.innerHTML = `<span aria-hidden="true">${en ? 'Scroll sideways →' : 'Yana kaydırın →'}</span><button type="button" aria-haspopup="dialog">${en ? 'Open table' : 'Tabloyu aç'}</button>`;
+          const d = ust.querySelector('button')!;
+          d.addEventListener('click', () => buyutAc({ tablo: tb, ad }, d));
+          kutu.before(ust);
+        } else if (!wide && ust) { ust.remove(); ust = null; }
+      };
     };
-    check();
-    tb.addEventListener('scroll', check, { passive: true });
-    addEventListener('resize', check);
-    offs.push(() => { tb.removeEventListener('scroll', check); removeEventListener('resize', check); });
+    check()();
+    // Ok tuşları tabloyu kaydırır, Home ve End uçlara götürür
+    const tus = (e: KeyboardEvent) => {
+      if (e.target !== kutu) return;
+      const x = { ArrowRight: 120, ArrowLeft: -120, Home: -1e5, End: 1e5 }[e.key];
+      if (x === undefined) return;
+      e.preventDefault(); kutu.scrollBy({ left: x, behavior: 'instant' });
+    };
+    const ro = new ResizeObserver(() => check()());
+    ro.observe(kutu); ro.observe(tb);
+    kutu.addEventListener('keydown', tus);
+    offs.push(() => { ro.disconnect(); kutu.removeEventListener('keydown', tus); ust?.remove(); });
   });
   return () => offs.forEach((f) => f());
 }

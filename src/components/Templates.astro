@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
 import Crumbs from './Crumbs.astro';
 import { SABLONLAR, SURUM, SURUM_TARIH } from '../data/sablonlar';
+import fs from 'node:fs';
 import SAYFALAR from '../data/sablon-sayfalar.json';
 import GORSEL from '../data/sablon-gorsel.json';
 import { SABLON_EN } from '../data/adresler';
@@ -15,7 +16,8 @@ const T = tt(lang), tr = lang === 'tr', k = tr ? 'tr' : 'en';
 const page = PUBLIC_SITE + (tr ? '/sablonlar/' : '/en/templates/');
 const sayfaYolu = (f: string) => { const a = f.replace('.xlsx', ''); return tr ? `/sablonlar/${a}` : `/en/templates/${SABLON_EN[a]}`; };
 const sayfaAd = (f: string) => (SAYFALAR as Record<string, { ad: string }[]>)[f.replace('.xlsx', '')].map((x) => x.ad);
-const olcu = (f: string) => (GORSEL as unknown as Record<string, { ana: [number, number] }>)[f.replace('.xlsx', '')].ana;
+const G = GORSEL as unknown as Record<string, { sayfalar: [string, number, number][]; yakin: [number, number, number] }>;
+const kb = (f: string) => `${Math.max(1, Math.round(fs.statSync(`public/sablonlar/${f}`).size / 1024))} KB`;
 const postUrl = (s: string) => (tr ? `/yazilar/${s}` : `/en/posts/${enSlug(s)}`);
 const title = T(`${SABLONLAR.length} Ücretsiz İnşaat Excel Şablonu – Hakediş ve Şantiye`, `${SABLONLAR.length} Free Construction Excel Templates – Payments and Site`);
 const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': page, url: page, name: title, inLanguage: tr ? 'tr-TR' : 'en-GB', author: { '@id': PERSON_ID },
@@ -26,16 +28,23 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
   <header class="phead wrap">
     <Crumbs lang={lang} items={[[T('Şablonlar', 'Templates')]]} />
     <h1>{T(`Şantiye ve teknik ofis için ${SABLONLAR.length} Excel dosyası`, 'Excel templates for site records and cost control')}</h1>
-    <p class="lede">{T('Her dosyada birbirine bağlı sayfalar var: veriyi bir kez girersiniz, özet ve formlar kendiliğinden dolar. Örnekli dosyayla nasıl çalıştığını görün, kendi işinize boş dosyayla başlayın. Sütun başlıkları Türkçe ve İngilizcedir.', 'The sheets in each file are linked: enter data once and the summaries and forms fill themselves. See how it works in the example, then start your own job with the blank file. Column headings are in Turkish and English.')}</p>
+    <p class="lede">{T('Her dosyada birbirine bağlı sayfalar var: veriyi bir kez girersiniz, özet ve formlar kendiliğinden dolar. Görsele dokununca yalnız önizleme büyür. Excel indir düğmesi örnekli dosyayı verir; kendi işinize boş dosyayla başlayın. Sütun başlıkları Türkçe ve İngilizcedir.', 'The sheets in each file are linked: enter data once and the summaries and forms fill themselves. Tapping the image only enlarges the preview. Download Excel gives you the filled example; start your own job with the blank file. Column headings are in Turkish and English.')}</p>
   </header>
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
-    <ol class="gd-p tpl">
-      {SABLONLAR.map((s) => (
-        <li class:list={[s.one && 'tpl-g']}><a href={sayfaYolu(s.file)}><b>{s[k][0]}</b><span>{s[k][1]}</span><small class="tpl-s">{T(`${sayfaAd(s.file).length} sayfa: `, `${sayfaAd(s.file).length} sheets: `)}{sayfaAd(s.file).join(', ')}</small>
-          {s.one && <><img src={`/sablonlar/onizleme/${s.file.replace('.xlsx', '.webp')}`} width={olcu(s.file)[0]} height={olcu(s.file)[1]} loading="lazy" decoding="async" alt={T(`${s.tr[0]} ekran görüntüsü`, `Screenshot of the ${s.en[0].toLowerCase()}`)} /><small class="tpl-s">{T('Sürüm', 'Version')} {SURUM}, {fmtDate(new Date(SURUM_TARIH), lang)}</small></>}</a>
-        <p class="tpl-post"><a class="link" href={`/sablonlar/${s.file}`} download aria-label={T(`${s.tr[0]} indir`, `Download ${s.en[0]}`)}>{T('Örnekli dosya', 'With example')} ↓</a><a class="link" href={`/sablonlar/${s.file.replace('.xlsx', '-bos.xlsx')}`} download aria-label={T(`${s.tr[0]}, boş sürümü indir`, `Download ${s.en[0]}, blank`)}>{T('Boş dosya', 'Blank')} ↓</a><a class="link" href={sayfaYolu(s.file)}>{T('Ayrıntılar', 'Details')} →</a>{s.post && <a class="link" href={postUrl(s.post)}>{T('İlgili yazı', 'Related post')} →</a>}</p></li>
-      ))}
+    <ol class="tpl">
+      {SABLONLAR.map((s) => { const a = s.file.replace('.xlsx', ''), [n, w, h] = G[a].yakin, [ad, gw, gh] = G[a].sayfalar[n - 1]; return (
+        <li>
+          <h2><a href={sayfaYolu(s.file)}>{s[k][0]}</a></h2>
+          <p>{s[k][1]}</p>
+          <a class="tpl-on" href={`/sablonlar/onizleme/${a}-${n}.webp`} data-buyut data-w={gw} data-h={gh} data-ad={`${s[k][0]}: ${ad}`} aria-haspopup="dialog" aria-label={T(`${s.tr[0]}: ${ad} sayfasının önizlemesini büyüt`, `Enlarge the preview of ${s.en[0]}: ${ad} sheet`)}><img src={`/sablonlar/onizleme/${a}-yakin.webp`} width={w} height={h} loading="lazy" decoding="async" alt="" /><span class="byt-et">{T('Büyüt', 'Enlarge')}</span></a>
+          <p class="tpl-ind">
+            <a class="btn red" href={`/sablonlar/${s.file}`} download aria-label={T(`${s.tr[0]}: örnekli Excel dosyasını indir, ${kb(s.file)}`, `Download ${s.en[0]}: Excel file with example, ${kb(s.file)}`)}>{T('Excel indir', 'Download Excel')} ↓ <small>{kb(s.file)}</small></a>
+            <a class="btn" href={`/sablonlar/${a}-bos.xlsx`} download aria-label={T(`${s.tr[0]}: boş Excel dosyasını indir, ${kb(a + '-bos.xlsx')}`, `Download ${s.en[0]}: blank Excel file, ${kb(a + '-bos.xlsx')}`)}>{T('Boş dosya', 'Blank file')} ↓ <small>{kb(a + '-bos.xlsx')}</small></a>
+          </p>
+          <p class="tpl-bag"><a class="link" href={sayfaYolu(s.file)}>{T(`Ayrıntılar ve ${sayfaAd(s.file).length} sayfanın listesi`, `Details and the list of ${sayfaAd(s.file).length} sheets`)}</a>{s.post && <a class="link" href={postUrl(s.post)}>{T('İlgili yazı', 'Related post')}</a>}</p>
+        </li>
+      ); })}
     </ol>
     <p class="gd-end"><a class="more" href={href('/rehber', lang)}>{T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide')}</a></p>
   </section>

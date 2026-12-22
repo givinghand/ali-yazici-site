@@ -1,0 +1,29 @@
+---
+// Kısaca: üç kesin sayı tek panoda, her sayının yanında dayandığı proje. İsteyen sahneli geçişi kendisi başlatır (Stage).
+import Stage from './Stage.astro';
+import { href, tt, type Lang } from '../i18n';
+interface Props { lang: Lang; proje: string; olcu: { ad: string; deger: string; not?: string; ornek: string; url: string }[]; lines: string[] }
+const { lang, proje, olcu, lines } = Astro.props;
+const T = tt(lang);
+---
+<section class="kp bp" data-nav-dark aria-label={T('Kariyer özeti', 'Career at a glance')}>
+  <div class="wrap">
+    <div class="kp-top">
+      <p class="kicker">{T('Kısaca', 'In short')}</p>
+      <a class="kp-pro" href={`#${proje}`}>{T('Projeler', 'Projects')} <span aria-hidden="true">↓</span></a>
+    </div>
+    <span class="kp-cz" aria-hidden="true"><i data-s></i></span>
+    <dl>
+      {olcu.map((o) => (
+        <div>
+          <dt>{o.ad}</dt>
+          <dd><strong>{o.deger}</strong>{o.not && <small>{o.not}</small>}<a href={href(o.url, lang)}><span>{T('Örnek proje', 'Example project')}</span> {o.ornek}</a></dd>
+        </div>
+      ))}
+    </dl>
+    <button type="button" class="kp-ac" data-sahne-ac aria-expanded="false" aria-controls="sahne">{T('Sahneli geçişi başlat', 'Play the scene')} <span aria-hidden="true">▾</span></button>
+  </div>
+</section>
+<div id="sahne" data-sahne hidden>
+  <Stage dark fly tags="TR QA NZ" label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={lines} />
+</div>

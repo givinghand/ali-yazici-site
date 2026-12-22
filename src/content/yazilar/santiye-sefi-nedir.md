@@ -34,18 +34,26 @@ Yurt dışında aynı rol *site manager* ya da *construction manager* olarak ge�
 
 ## 8 temel görev
 
-1. **İşi planlamak ve dağıtmak.** Ana iş programını haftalık ve günlük işlere çevirir: hangi ekip, hangi bölgede, hangi malzemeyle çalışacak. Programın mantığı için [iş programında kritik yol](/yazilar/is-programi-ve-kritik-yol) yazısına bakabilirsiniz.
-2. **Taşeron ve ekip koordinasyonu.** Aynı alanda çalışan ekiplerin birbirini beklememesi ve birbirinin işini bozmaması şefin işidir. Taşeron sözleşmesinin sahada uygulanması da buna dahildir; ayrıntılı model [şantiye taşeron yönetim prosedürü](/yazilar/santiye-taseron-yonetim-proseduru) yazısında.
-3. **Kalite kontrol.** İmalatın projeye ve şartnameye uygunluğunu kontrol eder, beton dökümü gibi kritik aşamalarda onay verir. Örnek bir liste [beton dökümü öncesi kontrol listesi](/yazilar/beton-dokumu-oncesi-kontrol-listesi) yazısında.
-4. **Malzeme ve ekipman yönetimi.** Siparişlerin zamanında verilmesi, sahaya gelen malzemenin kontrolü, vinç ve pompa gibi ekipmanların planlanması.
-5. **Doküman takibi.** Sahada yalnızca güncel revizyonlu paftaların kullanılmasını sağlar, teknik soruları (RFI) tasarımcıya iletir. Kurallar [doküman kontrolü](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) yazısında.
-6. **Kayıt ve raporlama.** Günlük şantiye raporu, hava durumu, ekip sayıları, gelen malzeme ve yaşanan sorunları kayda geçirir. Nasıl yazılacağını [günlük şantiye raporu](/yazilar/gunluk-santiye-raporu-nasil-yazilir) yazısında anlattım.
-7. **Teknik ofisle çalışmak.** Metraj ve hakediş için saha ölçülerini, ataşmanları ve ek iş kayıtlarını teknik ofise zamanında verir. Teknik ofisin işleri [teknik ofis nedir](/yazilar/teknik-ofis-nedir) yazısında.
-8. **İşveren ve denetimle ilişki.** Kontrol mühendisi ya da yapı denetimiyle saha denetimlerini planlar, tutanakları takip eder, eksikleri kapatır.
+<nav class="dz" aria-label="Sekiz görev"><a href="#gorev-1">1. Plan ve dağıtım</a><a href="#gorev-2">2. Taşeron ve ekip</a><a href="#gorev-3">3. Kalite kontrol</a><a href="#gorev-4">4. Malzeme ve ekipman</a><a href="#gorev-5">5. Doküman takibi</a><a href="#gorev-6">6. Kayıt ve rapor</a><a href="#gorev-7">7. Teknik ofis</a><a href="#gorev-8">8. İşveren ve denetim</a></nav>
+
+1. <span id="gorev-1"></span>**İşi planlamak ve dağıtmak.** Ana iş programını haftalık ve günlük işlere çevirir: hangi ekip, hangi bölgede, hangi malzemeyle çalışacak. Programın mantığı için [iş programında kritik yol](/yazilar/is-programi-ve-kritik-yol) yazısına bakabilirsiniz.
+2. <span id="gorev-2"></span>**Taşeron ve ekip koordinasyonu.** Aynı alanda çalışan ekiplerin birbirini beklememesi ve birbirinin işini bozmaması şefin işidir. Taşeron sözleşmesinin sahada uygulanması da buna dahildir; ayrıntılı model [şantiye taşeron yönetim prosedürü](/yazilar/santiye-taseron-yonetim-proseduru) yazısında.
+3. <span id="gorev-3"></span>**Kalite kontrol.** İmalatın projeye ve şartnameye uygunluğunu kontrol eder, beton dökümü gibi kritik aşamalarda onay verir. Örnek bir liste [beton dökümü öncesi kontrol listesi](/yazilar/beton-dokumu-oncesi-kontrol-listesi) yazısında.
+4. <span id="gorev-4"></span>**Malzeme ve ekipman yönetimi.** Siparişlerin zamanında verilmesi, sahaya gelen malzemenin kontrolü, vinç ve pompa gibi ekipmanların planlanması.
+5. <span id="gorev-5"></span>**Doküman takibi.** Sahada yalnızca güncel revizyonlu paftaların kullanılmasını sağlar, teknik soruları (RFI) tasarımcıya iletir. Kurallar [doküman kontrolü](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) yazısında.
+6. <span id="gorev-6"></span>**Kayıt ve raporlama.** Günlük şantiye raporu, hava durumu, ekip sayıları, gelen malzeme ve yaşanan sorunları kayda geçirir. Nasıl yazılacağını [günlük şantiye raporu](/yazilar/gunluk-santiye-raporu-nasil-yazilir) yazısında anlattım.
+7. <span id="gorev-7"></span>**Teknik ofisle çalışmak.** Metraj ve hakediş için saha ölçülerini, ataşmanları ve ek iş kayıtlarını teknik ofise zamanında verir. Teknik ofisin işleri [teknik ofis nedir](/yazilar/teknik-ofis-nedir) yazısında.
+8. <span id="gorev-8"></span>**İşveren ve denetimle ilişki.** Kontrol mühendisi ya da yapı denetimiyle saha denetimlerini planlar, tutanakları takip eder, eksikleri kapatır.
 
 ## Saha görevi, resmî sorumluluk
 
-Yukarıdaki sekiz madde işin günlük tarafıdır ve firmanın görev tanımından gelir. **Resmî sorumluluk** ise ayrıdır: yapı ruhsatına adı yazılan şantiye şefinin yükümlülükleri mevzuatla belirlenir ve firma içi bir görev dağılımıyla devredilemez.
+### Saha görevi
+
+Yukarıdaki sekiz madde işin günlük tarafıdır ve firmanın görev tanımından gelir.
+
+### Resmî sorumluluk
+
+**Resmî sorumluluk** ise ayrıdır: yapı ruhsatına adı yazılan şantiye şefinin yükümlülükleri mevzuatla belirlenir ve firma içi bir görev dağılımıyla devredilemez.
 
 | | Saha görevi | Resmî sorumluluk |
 |---|---|---|

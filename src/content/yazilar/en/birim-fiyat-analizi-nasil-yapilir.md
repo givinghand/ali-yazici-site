@@ -59,6 +59,18 @@ Now change one assumption: if the crew lays **12 m²** a day instead of 16, unit
 
 So the first question about a subcontractor's quote should be: "How many m² a day did you assume, and on which job did you measure it?"
 
+### The rate step by step
+
+| Step | Added | Running total |
+|---|---:|---:|
+| Tiles without waste: 1.00 m² × 450 | TRY 450.00/m² | TRY 450.00/m² |
+| **Waste:** 0.08 m² × 450 | +TRY 36.00/m² | TRY 486.00/m² |
+| Adhesive and grout | +TRY 75.00/m² | TRY 561.00/m² |
+| Labour at 16 m² a day | +TRY 356.25/m² | TRY 917.25/m² |
+| Equipment allowance | +TRY 10.69/m² | TRY 927.94/m² |
+| **Overheads and profit:** 25% | +TRY 231.98/m² | TRY 1,159.92/m² |
+| **Output** falls to 12 m² a day | +TRY 152.89/m² | **TRY 1,312.81/m²** |
+
 ### Effect on the programme
 
 For 2,000 m² of tiling, 152.89 × 2,000 means **TRY 305,780** of extra cost. Duration changes too: 2,000 ÷ 16 = 125 crew-days at 16 m²/day, and 2,000 ÷ 12 = 166.7, rounded up to 167 crew-days, at 12 m²/day. With five crews that is 125 ÷ 5 = 25 days against 167 ÷ 5 = 33.4, so 34 working days. If there is no float in the [programme](/en/posts/construction-schedule-and-critical-path), the nine days push the finish date, and the TRY 305,780 is added to that month's spend in the [cash flow](/en/posts/cash-flow-and-s-curve).

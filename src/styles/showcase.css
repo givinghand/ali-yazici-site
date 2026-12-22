@@ -99,7 +99,7 @@
 .tl-more ul { list-style: none; padding: 0; margin: 0 0 10px; display: grid; gap: 12px }
 .tl-more li { position: relative; padding-left: 28px; color: var(--ink-2); line-height: 1.55; animation: tl-in .55s var(--ease) both; animation-delay: calc(var(--k) * .06s) }
 .tl-more li::before { content: ''; position: absolute; left: 0; top: .42em; width: 12px; height: 12px; border-radius: 4px; border: 1.6px solid var(--acc); background: color-mix(in srgb, var(--acc) 15%, transparent) }
-@keyframes tl-in { from { opacity: 0; transform: translateX(-12px) } }
+@keyframes tl-in { from { transform: translateX(-12px) } }
 .tl-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-top: 18px }
 .tl-foot .chips { margin: 0 }
 @media (max-width: 760px) {
@@ -159,9 +159,6 @@
 @keyframes ref-spin { to { --ang: 360deg } }
 
 /* ── Özet: kaydırdıkça kelime kelime aydınlanır ────────── */
-.scrub .w { opacity: .2; transition: opacity .35s ease, color .35s }
-.scrub .w.lit { opacity: 1 }
-.scrub .w.lit.hot { color: var(--acc-ink) }
 
 /* ── Araç kartı: ikon başlığın üstüne binmez ───────────── */
 .tool h3 { margin-top: 4px }
@@ -170,7 +167,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .sx-head h2 { animation: none }
-  .scrub .w { opacity: 1 }
   .tl-more li { animation: none }
 }
 @media print { .tl-rail, .tl-dot, .tl-years { display: none } .tl-card { margin: 0 } .tl-more ul { display: grid } }

@@ -7,6 +7,7 @@ import '../styles/hero.css';
 import Gantt from './Gantt.astro';
 import Jobs from './Jobs.astro';
 import Stage from './Stage.astro';
+import Kisaca from './Kisaca.astro';
 import Contact from './Contact.astro';
 import Logos from './Logos.astro';
 import Profile from './Profile.astro';
@@ -51,6 +52,13 @@ const toc: [string, string][] = [
   [id.more, T('Üyelik, gönüllülük ve ödüller', 'Memberships, volunteering & honors')], [id.ref, T('Referanslar', 'References')], [id.tools, T('Araçlar', 'Tools')], [id.posts, T('Yazılar ve yayınlar', 'Posts and publications')], [id.contact, T('İletişim', 'Contact')],
 ];
 const cvPdf = pdfOf(lang);
+// Özet metni ilk anda tam okunur; sayılar ve kurum adları renkle ayrılır, sayı birimiyle aynı satırda kalır
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const ozet = esc(t.about).replace(/(\d[\d.,+]*) (?=\S)/g, '$1\u00a0').split(' ').map((w) => (/\d|USD|LEED|İTÜ|ITU|ÜÇGE/.test(w) ? `<b>${w}</b>` : w)).join(' ');
+// Kısaca panosu: her ölçünün yanında dayandığı projelerden biri
+const is = (org: string) => t.experience.find((e: any) => e.org.startsWith(org));
+const kisa = (e: any) => String(e.project).split(' — ')[0];
+const khor = is('Tekfen'), mona = is('Folkart'), hfc = is('HFC');
 // Özet başlığı: ikinci yarısı renk geçişli; kelime sınırında, karakter sayısına göre ortadan bölünür (her dilde)
 const ozW = T('Sahadaki ölçü, hakedişteki tutar.', 'What is measured, what is paid.').split(' ');
 const ozCut = ozW.reduce((b, _, i) => (Math.abs(ozW.slice(0, i).join(' ').length * 2 - ozW.join(' ').length) < Math.abs(ozW.slice(0, b).join(' ').length * 2 - ozW.join(' ').length) ? i : b), 1);
@@ -115,13 +123,19 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
       </div>
       <div class="ozx-body">
         <span class="ozx-rule" aria-hidden="true"><i></i></span>
-        <p class="summary scrub ozx-p" data-scrub>{t.about}</p>
+        <p class="summary ozx-p" data-scrub set:html={ozet} />
         <ol class="ozx-roles rv">{t.roles.map((r: string, i: number) => <li style={`--i:${i}`}><b>{String(i + 1).padStart(2, '0')}</b>{r}</li>)}</ol>
       </div>
     </div>
   </section>
 
-  <Stage dark fly tags="TR QA NZ" label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T('Toplamı {n} milyar euroyu aşan projeler.', 'Projects worth €{n}B+ in total.').replace('{n}', scaleTxt), T('Üç ülke, yedi görev.', 'Three countries, seven roles.'), T('Toplam tasarruf {n} milyon euro.', '€{n}M in total savings.').replace('{n}', savTxt)]} />
+  <Kisaca lang={lang} proje={id.pro}
+    olcu={[
+      { ad: T('Projelerin toplam büyüklüğü', 'Combined size of the projects'), deger: T('{n}+ mlr €', '€{n}B+').replace('{n}', scaleTxt), ornek: `${kisa(khor)} · ${khor.kpis[0][0]}`, url: '/projeler/tekfen-construction' },
+      { ad: T('Toplam tasarruf', 'Total savings'), deger: big[0], ornek: `${kisa(mona)} · ${mona.kpis[2][0]}`, url: '/projeler/folkart' },
+      { ad: T('Ülke ve görev', 'Countries and roles'), deger: T('3 ülke, 7 görev', '3 countries, 7 roles').replace(/(\d) /g, '$1\u00a0'), ornek: kisa(hfc), url: '/projeler/hfc-group' },
+    ]}
+    lines={[T('Toplamı {n} milyar euroyu aşan projeler.', 'Projects worth €{n}B+ in total.').replace('{n}', scaleTxt), T('Üç ülke, yedi görev.', 'Three countries, seven roles.'), T('Toplam tasarruf {n} milyon euro.', '€{n}M in total savings.').replace('{n}', savTxt)]} />
 
   <!-- Yaklaşım -->
   <section id={id.yak} class="band wrap anchor">

@@ -10,21 +10,21 @@ const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = () => matchMedia('(hover: hover) and (pointer: fine)').matches;
 
 // ------------------------------------------------------------------ açılış: pafta çerçevesi
-// İlk ziyarette ekranın kenarına pafta çerçevesi çizilir. İçeriği örtmez, tıklamayı ve kaydırmayı engellemez.
+// İlk ziyarette ekranın kenarına pafta çerçevesi, sağ alt köşeye kısa bir AKY imzası çizilir. İçeriği örtmez, tıklamayı ve kaydırmayı engellemez.
 export function intro() {
   let ilk = false;
   try { ilk = !sessionStorage.getItem('ay-intro'); sessionStorage.setItem('ay-intro', '1'); } catch {}
   if (!ilk || reduce()) return;
   const el = document.createElement('div');
   el.className = 'intro'; el.setAttribute('aria-hidden', 'true');
-  el.innerHTML = '<i></i><i></i><i></i><i></i>';
+  el.innerHTML = '<i></i><i></i><i></i><i></i><svg viewBox="0 0 92 40"><path pathLength="1" d="M4 34 16 6l12 28M9 24h14"/><path pathLength="1" d="M36 6v28M54 6 36 22M42 17l13 17"/><path pathLength="1" d="M62 6l12 15L86 6M74 21v13"/></svg>';
   document.body.append(el);
   setTimeout(() => el.remove(), 2200);
 }
 
 // ------------------------------------------------------------------ kelime kelime başlıklar
 export function split(): Clean {
-  const hs = [...document.querySelectorAll<HTMLElement>('main h1:not([data-nosplit]), main .head h2, main .split, main .phead h1, main .prose h2, main .cs-main h2')]
+  const hs = [...document.querySelectorAll<HTMLElement>('main h1:not([data-nosplit]), main .head h2, main .split, main .phead h1')]
     .filter((h) => !h.closest('.hero') && !h.dataset.sx);
   let i = 0;
   hs.forEach((h) => {

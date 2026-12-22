@@ -13,33 +13,49 @@ While reviewing payment applications from 84 subcontractors, I learned to check 
 
 The seven mistakes below appear when one step of that order is skipped.
 
+<nav class="dz" aria-label="Jump to"><a href="#2-late-measurement-sheets">Go to measurement sheets</a><a href="#4-deductions-by-habit">Go to deductions</a></nav>
+
 ## 1. Unverified quantities
 
 Quantities taken from the drawings and the work done on site are not always the same. Revisions, site changes and items not built make a difference. Payment quantities must rest on signed **measurement sheets** and site measurements; drawing quantities are only a control tool.
+
+<dl class="bk"><div><dt>Symptom</dt><dd>The claimed quantity is higher than the total on the measurement sheets.</dd></div><div><dt>Check</dt><dd>Pick one line and measure it again on site.</dd></div></dl>
 
 ## 2. Late measurement sheets
 
 Work that has been covered cannot be measured at month end. Prepare the measurement sheet while the work is going on, together with the supervising engineer.
 
+<dl class="bk"><div><dt>Symptom</dt><dd>The sheet is dated after the work was covered.</dd></div><div><dt>Check</dt><dd>Were the measurement, sketch and photo taken before covering?</dd></div></dl>
+
 ## 3. Thinking monthly
 
 A progress payment moves **cumulatively**: this month's amount is found by deducting previous payments from the total work done. Calculating monthly and adding up accumulates rounding and item differences. Each payment should also be checked against the percentage of progress relative to the contract total.
+
+<dl class="bk"><div><dt>Symptom</dt><dd>The monthly amounts do not add up to the cumulative total.</dd></div><div><dt>Check</dt><dd>Does the previous-payment cell equal the last approved total?</dd></div></dl>
 
 ## 4. Deductions by habit
 
 Retention, advance recovery, tax and social security deductions, material and service charges vary by contract. Do not copy one subcontractor's deduction table to another. A deduction table should be prepared and approved once for each contract.
 
+<dl class="bk"><div><dt>Symptom</dt><dd>The deduction rate matches another subcontractor’s file.</dd></div><div><dt>Check</dt><dd>Is the contract clause written next to each rate?</dd></div></dl>
+
 ## 5. Deferring variations
 
 A variation without written approval may not enter the payment even if the work is done. Put the record, the rate analysis and the approval in the file before work starts.
+
+<dl class="bk"><div><dt>Symptom</dt><dd>Work done on site is missing from the contract items.</dd></div><div><dt>Check</dt><dd>Are the written instruction and the approved rate on file?</dd></div></dl>
 
 ## 6. Forgotten escalation
 
 In public works, price escalation is a natural part of the payment, and the index month is tied to **the work programme**. If payment and escalation are run by different people on different calendars, month and index mismatches appear. A check calculation by payment month can be made with the [price escalation calculator](/en/tools/price-escalation); I explained the subject in detail in [this post](/en/posts/price-escalation-calculation-turkish-public-works).
 
+<dl class="bk"><div><dt>Symptom</dt><dd>The escalation line on the cover is empty or missing.</dd></div><div><dt>Check</dt><dd>Is the index month the month in the approved programme?</dd></div></dl>
+
 ## 7. Late ERP entry
 
 If amounts awaiting approval are not tracked separately, the cost report misses part of the work already done. Keep payments awaiting approval on a separate accrual line, and use the same breakdown for payments, purchasing and cost codes.
+
+<dl class="bk"><div><dt>Symptom</dt><dd>The cost report does not show the amount awaiting approval.</dd></div><div><dt>Check</dt><dd>Is the accrual dated on the approval date?</dd></div></dl>
 
 ## Mistake, record, fix
 

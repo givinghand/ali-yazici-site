@@ -17,6 +17,8 @@ Beton döküldükten sonra fark edilen bir uygunsuzluğun nasıl giderileceğine
 
 Döküm günü pompa gelmiş, mikserler yola çıkmıştır; bir madde kolayca atlanır. Yazılı liste, kontrolü kimin yaptığından bağımsız olarak aynı sırayla yürütür ve döküm onayına dayanak olur.
 
+<div data-gorsel="kontrol-ac"></div>
+
 ## 1. Kalıp
 
 - Ölçüler, kotlar ve akslar projeye uygun mu?
@@ -79,6 +81,8 @@ Döküm günü pompa gelmiş, mikserler yola çıkmıştır; bir madde kolayca a
 - Numune kalıpları ve etiketleri hazır mı?
 - Döküm kontrol formu ilgili taraflarca imzalandı, döküm izni kaydedildi mi?
 - Döküm saati, bölge, miktar ve irsaliyeler günlük rapora işlenecek mi? Raporun düzeni [günlük şantiye raporu](/yazilar/gunluk-santiye-raporu-nasil-yazilir) yazısında.
+
+<div data-gorsel="kontrol-kapa"></div>
 
 ## Döküm kontrol formu
 

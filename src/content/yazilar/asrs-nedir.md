@@ -38,6 +38,8 @@ Aynı arsaya daha fazla palet sığar, manuel taşıma ihtiyacı azalır ve her 
 
 ## Bir paletin yolculuğu
 
+<div data-gorsel="palet"></div>
+
 <figure class="rota"><svg viewBox="0 0 360 236" role="img" aria-label="Bir paletin mal kabulden rafa, raftan sevkiyata izlediği yol"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M150 26h200v52H150zM150 150h200v52H150z"/><path d="M175 26v52M200 26v52M225 26v52M250 26v52M275 26v52M300 26v52M325 26v52M175 150v52M200 150v52M225 150v52M250 150v52M275 150v52M300 150v52M325 150v52"/><path d="M150 114h200" stroke-width="3"/><path d="M8 88h112v16H8zM8 124h112v16H8z"/><path d="M120 84h20v60h-20z"/></g><path class="rin" d="M16 96H130V108H288V64"/><path class="rout" d="M262 64V120H130V132H16"/><path class="rin" d="M283 70l5-8 5 8"/><path class="rout" d="M22 127l-8 5 8 5"/><rect class="rcr" x="196" y="100" width="26" height="28"/><g class="rn"><g><circle cx="24" cy="74" r="10"/><text x="24" y="78">1</text></g><g><circle cx="72" cy="74" r="10"/><text x="72" y="78">2</text></g><g><circle cx="130" cy="70" r="10"/><text x="130" y="74">3</text></g><g><circle cx="209" cy="114" r="10"/><text x="209" y="118">4</text></g><g><circle cx="288" cy="50" r="10"/><text x="288" y="54">5</text></g><g><circle cx="130" cy="160" r="10"/><text x="130" y="164">6</text></g><g><circle cx="24" cy="156" r="10"/><text x="24" y="160">7</text></g></g><g class="rl"><text x="250" y="17">Raf</text><text x="250" y="220">Raf</text><text x="310" y="106">Koridor</text><text x="64" y="55">Giriş</text><text x="64" y="184">Çıkış</text></g></svg><figcaption>Üstten görünüş: mavi çizgi girişi, turuncu çizgi çıkışı gösterir.</figcaption></figure>
 
 1. **Mal kabul:** Palet forkliftle giriş konveyörüne bırakılır, barkodu okunur.

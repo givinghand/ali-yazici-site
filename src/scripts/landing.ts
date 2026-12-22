@@ -26,6 +26,8 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
     wide = w > 900;
     const sr = stage?.getBoundingClientRect();
     fit = !wide && !!sr && sr.height > 40;
+    // Yapıya yer kalmayan ekranda çizim gizlenir, metin öne geçer
+    cv.style.visibility = !wide && !!sr && sr.height > 0 && sr.height <= 40 ? 'hidden' : '';
     if (sr) st = { x: sr.left - r.left, y: sr.top - r.top, w: sr.width, h: sr.height };
     if (wide) { s0 = Math.min(h / 12, w * 0.032); s1 = Math.min(h / 10.5, w * 0.037); const rtl = document.documentElement.dir === 'rtl'; cx0 = w * (rtl ? 0.28 : 0.72); cx1 = w * (rtl ? 0.3 : 0.7); cy0 = h * 0.86; cy1 = h * 0.9; }
     else { s0 = s1 = Math.min(w / 11, h / 23); cx0 = cx1 = w * 0.47; cy0 = cy1 = h * 0.6; }
@@ -76,9 +78,11 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
     s = sv; cx = xv; cy = yv;
     return { x0, x1, y0, y1 };
   };
-  let fs = 0, fx = 0, fy = 0, topS = 0;
+  let fs = 0, topS = 0;
 
   function frame(now: number) {
+    // Yerleşim henüz oturmadıysa (0 ölçü) çizim bir sonraki kareye kalır; size() ResizeObserver ile yenilenir
+    if (!(w > 0 && h > 0)) { if (visible && !reduce) raf = requestAnimationFrame(frame); return; }
     const hz = (cv as any).hz || 0;
     if (!fit) { const k = io3(hz / 0.7); s = s0 + (s1 - s0) * k; cx = cx0 + (cx1 - cx0) * k; cy = cy0 + (cy1 - cy0) * k; }
     // kurulum: açılışta ilk dört kat kendiliğinden, sonrası kaydırmayla (yumuşatılarak)
@@ -92,12 +96,10 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
       const fl = Math.max(7, Math.min(NF, (T - F0) / FD + 1));
       topS = fl * FH;
       const b = bbox(topS, topS + 1.6);
-      const ts = Math.min((st.w * 0.96) / (b.x1 - b.x0), (st.h * 0.94) / (b.y1 - b.y0));
-      const tx = st.x + st.w / 2 - ts * (b.x0 + b.x1) / 2, ty = st.y + st.h - ts * b.y1;
-      if (!fs) { fs = ts; fx = tx; fy = ty; }
-      const q = reduce ? 1 : 0.08;
-      fs += (ts - fs) * q; fx += (tx - fx) * q; fy += (ty - fy) * q;
-      s = fs; cx = fx; cy = fy;
+      // üstte başlıkla, altta açıklamayla arada en az 16 px boşluk kalır; ölçek büyürken yumuşar, küçülmesi gerekince beklemez
+      const ts = Math.max(1, Math.min((st.w * 0.96) / (b.x1 - b.x0), (st.h - 32) / (b.y1 - b.y0)));
+      fs = !fs || reduce || fs > ts ? ts : fs + (ts - fs) * 0.08;
+      s = fs; cx = st.x + st.w / 2 - s * (b.x0 + b.x1) / 2; cy = st.y + st.h - 16 - s * b.y1;
     }
     const fade = 1;
     yaw += ((-0.55 + mX + Math.sin(now / 9000) * 0.06) - yaw) * 0.04;
@@ -209,67 +211,167 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
 }
 
 // Sabitli kahraman: kaydırma ilerlemesi --lp (0 → 1) ve etkin aşama data-ph (0: giriş, 1–3: Hesapla, Öğren, Uygula)
+// Aşama düğmeleri doğrudan ilgili konuma götürür; ekran dönünce kalınan aşama korunur.
+const SINIR = [0, 0.12, 0.42, 0.72], HEDEF = [0, 0.26, 0.56, 0.98];
 function heroPin(hx: HTMLElement) {
   const cv = hx.querySelector<HTMLCanvasElement>('canvas');
   const stick = hx.querySelector<HTMLElement>('.lx-stick');
+  const copy = hx.querySelector<HTMLElement>('.lx-copy');
   const panes = [...hx.querySelectorAll<HTMLElement>('.lx-pane')];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const pinned = () => !!stick && getComputedStyle(stick).position === 'sticky';
-  let ph = -1;
+  // Metin (yazı büyütme, kısa ekran) sabit sahneye sığmıyorsa doğal akışa geçilir
+  const sigar = () => {
+    hx.classList.remove('akis');
+    if (!pinned() || !copy) return;
+    const alt = copy.getBoundingClientRect().bottom + 1;
+    const wide = innerWidth > 900;
+    const tasar = panes.some((el) => el.getBoundingClientRect().bottom > (wide ? (hx.querySelector('.lx-alt')?.getBoundingClientRect().top ?? alt) : alt));
+    if (tasar) hx.classList.add('akis');
+  };
+  let ph = -1, mod: boolean | null = null, sonGen = innerWidth, sonBoy = innerHeight;
   // --lp ve imleç konumu yalnız kullanan öğelere yazılır: bütün kahramanın stili her karede yenilenmez
-  const lpEls = [...hx.querySelectorAll<HTMLElement>('.lx-a1, .lx-a2, .lx-cue')];
+  const lpEls = [...hx.querySelectorAll<HTMLElement>('.lx-a1, .lx-a2')];
   const spot = hx.querySelector<HTMLElement>('.lx-spot');
-  const hud = [...hx.querySelectorAll<HTMLElement>('.lx-hud li')].map((li) => ({ li, u: li.querySelector<HTMLElement>('u')! }));
+  const hud = [...hx.querySelectorAll<HTMLElement>('.lx-hud li')].map((li) => ({ li, b: li.querySelector('button')!, u: li.querySelector<HTMLElement>('u')! }));
   const setPh = (n: number) => {
     if (n === ph) return;
     ph = n; hx.dataset.ph = String(n);
     panes.forEach((el, i) => { const on = i === n; el.toggleAttribute('inert', !on); el.querySelectorAll('a').forEach((a) => a.removeAttribute('tabindex')); });
   };
+  const git = (n: number, yumusak: boolean) => {
+    const r = hx.getBoundingClientRect(), ust = scrollY + r.top;
+    if (pinned()) scrollTo({ top: ust + (r.height - innerHeight) * HEDEF[n], behavior: yumusak ? 'smooth' : 'auto' });
+    else if (n) scrollTo({ top: scrollY + panes[n].getBoundingClientRect().top - 90, behavior: 'auto' });
+  };
   const f = () => {
-    if (!pinned()) return () => { lpEls.forEach((el) => degisken(el, '--lp', '1')); if (cv) (cv as any).hz = 1; hx.dataset.ph = 'all'; panes.forEach((el) => el.removeAttribute('inert')); };
+    const pin = pinned();
+    if (!pin) return () => {
+      lpEls.forEach((el) => degisken(el, '--lp', '1')); if (cv) (cv as any).hz = 1; hx.dataset.ph = 'all'; mod = false;
+      panes.forEach((el) => { el.removeAttribute('inert'); el.querySelectorAll('a').forEach((a) => a.removeAttribute('tabindex')); });
+      const orta = innerHeight * 0.5; let n = 0;
+      panes.forEach((el, i) => { if (el.getBoundingClientRect().top < orta) n = i; });
+      ph = hx.getBoundingClientRect().bottom > 0 ? n : -1;
+      document.documentElement.classList.remove('in-lx');
+    };
     const r = hx.getBoundingClientRect();
-    const p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
+    const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
     return () => {
+    if (mod === false) ph = -1;
+    mod = true;
     lpEls.forEach((el) => degisken(el, '--lp', p.toFixed(4)));
     if (cv) (cv as any).hz = p;
     document.documentElement.classList.toggle('in-lx', r.bottom > innerHeight + 2);
-    setPh(p < 0.1 ? 0 : p < 0.4 ? 1 : p < 0.7 ? 2 : 3);
-    hud.forEach(({ li, u }, i) => {
-      const k = Math.min(1, Math.max(0, (p - 0.1 - i * 0.3) / 0.3));
+    setPh(p < SINIR[1] ? 0 : p < SINIR[2] ? 1 : p < SINIR[3] ? 2 : 3);
+    hud.forEach(({ li, b, u }, i) => {
+      const k = Math.min(1, Math.max(0, (p - SINIR[i + 1]) / ((SINIR[i + 2] ?? 1) - SINIR[i + 1])));
       const t = `scaleX(${k.toFixed(3)})`;
       if (u.style.transform !== t) u.style.transform = t;
-      li.classList.toggle('on', ph === i + 1);
+      const on = ph === i + 1;
+      li.classList.toggle('on', on);
+      if (b.getAttribute('aria-pressed') !== String(on)) b.setAttribute('aria-pressed', String(on));
     });
     };
   };
+  const sec = (e: Event) => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-asama]'); if (b) git(+b.dataset.asama!, !reduce.matches); };
+  // Döndürme ve boyut değişimi: yerleşim yeniden seçilir, kahramanın içindeysek aynı aşamaya dönülür.
+  // Yalnız adres çubuğunun oynattığı küçük yükseklik değişimleri konumu değiştirmez.
+  const boyut = () => {
+    const buyuk = innerWidth !== sonGen || Math.abs(innerHeight - sonBoy) > 160;
+    if (!buyuk) return simdi(f);
+    const eski = ph, icinde = hx.getBoundingClientRect().bottom > sonBoy * 0.4;
+    sonGen = innerWidth; sonBoy = innerHeight;
+    sigar();
+    if (icinde && eski > 0) git(eski, false);
+    simdi(f);
+  };
   const mv = (e: PointerEvent) => { const r = hx.getBoundingClientRect(); spot?.style.setProperty('--mx', `${e.clientX - r.left}px`); spot?.style.setProperty('--my', `${e.clientY - r.top}px`); };
+  sigar();
+  document.fonts?.ready.then(() => { if (hx.isConnected) { sigar(); simdi(f); } });
   simdi(f);
-  const off = kaydirinca(f);
+  const off = kaydirinca(f, false);
+  addEventListener('resize', boyut);
+  hx.addEventListener('click', sec);
   hx.addEventListener('pointermove', mv, { passive: true });
-  return () => { off(); hx.removeEventListener('pointermove', mv); document.documentElement.classList.remove('in-lx'); };
+  return () => { off(); removeEventListener('resize', boyut); hx.removeEventListener('click', sec); hx.removeEventListener('pointermove', mv); document.documentElement.classList.remove('in-lx'); };
 }
 
-// Araç vitrini: masaüstünde bölüm sabitlenir, kartlar dikey kaydırmayla yana akar
+// Araç vitrini: masaüstünde bölüm sabitlenir, kartlar dikey kaydırmayla yana akar. Düğmeler her ekranda
+// kart kart ilerletir; sayaçta görünen kartlar yazar ("1–3 / 6").
 function toolTrack(sec: HTMLElement) {
   const track = sec.querySelector<HTMLElement>('.lt-track');
   const cizgi = sec.querySelector<HTMLElement>('.lt-bar i');
   if (!track) return () => {};
+  const kart = [...track.querySelectorAll<HTMLElement>('.lt-card')];
+  const say = sec.querySelector<HTMLElement>('.lt-say');
+  const dug = [...sec.querySelectorAll<HTMLButtonElement>('[data-lt-g]')];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const rtl = () => document.documentElement.dir === 'rtl';
+  const mesafe = (i: number) => Math.abs((rtl() ? kart[i].offsetLeft + kart[i].offsetWidth : kart[i].offsetLeft) - (rtl() ? kart[0].offsetLeft + kart[0].offsetWidth : kart[0].offsetLeft));
+  let ilk = 0, bas = true, sonda = false;
+  const olc = () => {
+    const g = sec.getBoundingClientRect();
+    const gor = kart.map((k) => { const r = k.getBoundingClientRect(); return Math.min(r.right, g.right) - Math.max(r.left, g.left) > r.width * 0.9; });
+    let a = gor.indexOf(true), z = gor.lastIndexOf(true);
+    if (a < 0) { a = z = kart.reduce((en, k, i) => (Math.abs(k.getBoundingClientRect().left - g.left) < Math.abs(kart[en].getBoundingClientRect().left - g.left) ? i : en), 0); }
+    return () => {
+      ilk = a; bas = a === 0; sonda = z === kart.length - 1;
+      const t = `${a === z ? a + 1 : `${a + 1}–${z + 1}`} / ${kart.length}`;
+      if (say && say.textContent !== t) say.textContent = t;
+      dug.forEach((d) => { const k = d.dataset.ltG === '-1' ? bas : sonda; if (d.disabled !== k) d.disabled = k; });
+    };
+  };
   const f = () => {
-    const wide = matchMedia('(min-width: 901px)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const wide = matchMedia('(min-width: 901px) and (min-height: 600px)').matches && !reduce.matches;
     const over = Math.max(0, track.scrollWidth - track.clientWidth);
-    if (!wide || !over) return () => { sec.style.removeProperty('--lt-h'); track.style.transform = ''; sec.classList.remove('pin'); };
+    if (!wide || !over) { const y = olc(); return () => { sec.style.removeProperty('--lt-h'); track.style.transform = ''; sec.classList.remove('pin'); y(); }; }
     // İlk sabitlemede yükseklik değişir: önce yazılır, konum yeni yüksekliğe göre ölçülür
     if (!sec.classList.contains('pin')) sec.classList.add('pin');
     degisken(sec, '--lt-h', `${over}px`);
     const r = sec.getBoundingClientRect();
     const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
     return () => {
-      const t = `translate3d(${(document.documentElement.dir === 'rtl' ? 1 : -1) * p * over}px,0,0)`;
+      const t = `translate3d(${(rtl() ? 1 : -1) * p * over}px,0,0)`;
       if (track.style.transform !== t) track.style.transform = t;
       degisken(cizgi, '--ltp', p.toFixed(3));
+      olc()();
     };
   };
+  const tik = (e: Event) => {
+    const d = (e.target as HTMLElement).closest<HTMLElement>('[data-lt-g]');
+    if (!d) return;
+    const i = Math.min(kart.length - 1, Math.max(0, ilk + +d.dataset.ltG!)), behavior = reduce.matches ? 'auto' as const : 'smooth' as const;
+    if (sec.classList.contains('pin')) {
+      const r = sec.getBoundingClientRect(), over = r.height - innerHeight;
+      scrollTo({ top: scrollY + r.top + Math.min(over, mesafe(i)), behavior });
+    } else track.scrollTo({ left: (rtl() ? -1 : 1) * mesafe(i), behavior });
+  };
+  // Klavyeyle bir karta gelinince sabitli şeritte kart görünür alana taşınır
+  const odak = (e: FocusEvent) => {
+    const i = kart.findIndex((k) => k.contains(e.target as Node));
+    if (i < 0 || !sec.classList.contains('pin') || !(e.target as HTMLElement).matches(':focus-visible')) return;
+    const r = sec.getBoundingClientRect(); track.parentElement!.scrollLeft = 0;
+    scrollTo({ top: scrollY + r.top + Math.min(r.height - innerHeight, mesafe(i)), behavior: 'auto' });
+  };
+  const yan = () => olc()();
+  sec.addEventListener('click', tik); sec.addEventListener('focusin', odak); track.addEventListener('scroll', yan, { passive: true });
   simdi(f);
-  return kaydirinca(f);
+  const off = kaydirinca(f);
+  return () => { off(); sec.removeEventListener('click', tik); sec.removeEventListener('focusin', odak); track.removeEventListener('scroll', yan); };
+}
+
+// "Hesap yapmak istiyorum" listesi: bu tarayıcıda son açılan araçlar öne geçer (site.ts → sonArac)
+function sonAraclar() {
+  const ol = document.querySelector<HTMLElement>('[data-ih=hesap] ol');
+  if (!ol) return;
+  let l: string[] = [];
+  try { l = JSON.parse(localStorage.getItem('ay-son-arac') || '[]'); } catch {}
+  [...l].reverse().forEach((s) => {
+    const li = ol.querySelector<HTMLElement>(`[data-s="${CSS.escape(s)}"]`);
+    if (!li) return;
+    ol.prepend(li);
+    li.querySelectorAll<HTMLElement>('small').forEach((x) => { x.hidden = !x.classList.contains('lx-son'); });
+  });
 }
 
 export function landing(): () => void {
@@ -279,6 +381,7 @@ export function landing(): () => void {
   const cv = hx.querySelector<HTMLCanvasElement>('#lx-cv');
   if (cv) out.push(tower(cv, hx.querySelector<HTMLElement>('.lx-stage')));
   out.push(heroPin(hx));
+  sonAraclar();
   const lt = document.querySelector<HTMLElement>('[data-lt]');
   if (lt) out.push(toolTrack(lt));
   return () => out.forEach((c) => c());

@@ -17,6 +17,8 @@ How to remedy a defect found after the pour is for the authorised technical team
 
 On pour day the pump has arrived and the trucks are on the way; an item is easily skipped. A written list runs the check in the same order whoever carries it out, and supports the pour approval.
 
+<div data-gorsel="kontrol-ac"></div>
+
 ## 1. Formwork
 
 - Do dimensions, levels and grid lines match the drawings?
@@ -79,6 +81,8 @@ On pour day the pump has arrived and the trucks are on the way; an item is easil
 - Are sample moulds and labels ready?
 - Has the pre-pour check form been signed by the relevant parties and permission to pour recorded?
 - Will the pour time, area, quantity and delivery notes go into the daily report? The layout is in [how to write a daily site report](/en/posts/daily-site-report-guide).
+
+<div data-gorsel="kontrol-kapa"></div>
 
 ## The pre-pour check form
 

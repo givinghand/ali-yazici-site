@@ -30,6 +30,8 @@ Karkas, resmî bedelin yaklaşık **%32**'sidir. Bu oran her yapıda aynı deği
 
 ## Neler dahil, neler hariç?
 
+<div data-gorsel="kapsam"></div>
+
 | Kalem | Kaba yapı hesabı | Yapı yaklaşık maliyeti |
 |---|---|---|
 | Beton, donatı, kalıp | Dahil | Dahil |

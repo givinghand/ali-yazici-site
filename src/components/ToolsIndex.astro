@@ -4,17 +4,24 @@ import Icon from './Icon.astro';
 import PostCover from './PostCover.astro';
 import PageStage from './PageStage.astro';
 import { tools, toolStatus } from '../data/tools';
+import { enSlug } from '../data/enslugs';
 import { SABLON_EN } from '../data/adresler';
 import { tt, href, type Lang } from '../i18n';
 interface Props { lang?: 'tr' | 'en' }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
+// Kart başlığının üstündeki satır: aracın istediği belirleyici girdi
+const GIRDI: Record<string, [string, string]> = {
+  'asrs-anahtar-teslim': ['Çelik tonajı, palet ve koridor sayısı', 'Steel tonnage, pallets and aisles'],
+  'fiyat-farki': ['Hakediş tutarı, iki ay ve katsayılar', 'Payment amount, two months and weights'],
+  'yapi-yaklasik-maliyet': ['Yapı sınıfı ve grubu', 'Building class and group'],
+  'yapi-denetim-bedeli': ['Yapı sınıfı, alan ve yapım süresi', 'Building class, area and duration'],
+  'kaba-yapi-maliyet': ['m² başına beton, donatı ve kalıp oranı', 'Concrete, rebar and formwork ratios per m²'],
+};
+const acikAraclar = tools.filter((x) => x.status !== 'planned'), hazirlanan = tools.filter((x) => x.status === 'planned');
 const acik = tools.filter((x) => x.status !== 'planned').length;
 // Hazırlanan araçlar yayınlanana kadar aynı işi gören şablon
-const ARA: Record<string, { f: string; b: [number, number]; tr: string; en: string }> = {
-  'nakit-akisi': { f: 'nakit-akisi-s-egrisi-sablonu', b: [1400, 868], tr: 'Araç hazırlanırken aynı hesabı Excel’de yapabilirsiniz: aylık harcama, tahsilat ve nakit açığının en yüksek olduğu ay ve tutar.', en: 'While the tool is being prepared, do the same in Excel: monthly spending, receipts, and the month and amount of the largest cash shortfall.' },
-  'ihale-teklif': { f: 'birim-fiyat-analizi-sablonu', b: [1400, 868], tr: 'Araç hazırlanırken taşeron tekliflerini kendi birim fiyatınızla karşılaştırın.', en: 'While the tool is being prepared, compare subcontract bids with your own unit rate.' },
-};
+const ARA: Record<string, { f: string }> = { 'nakit-akisi': { f: 'nakit-akisi-s-egrisi-sablonu' }, 'ihale-teklif': { f: 'birim-fiyat-analizi-sablonu' } };
 ---
 <Base lang={lang} title={T('İnşaat hesap araçları: fiyat farkı, yapı maliyeti, ASRS', 'Construction calculators: escalation, building cost, ASRS')} description={T('Otomatik depo, fiyat farkı, kaba yapı, yapı denetimi ve yapı yaklaşık maliyeti için beş araç. Örnek girdileri ve sonuçları karşılaştırın.', 'Five calculators for automated warehouses, price escalation, structural frames, inspection fees and building unit costs. Compare inputs and results.')} darkTop>
   <PageStage lang={lang} variant="tools" meta={[[T('Pafta', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), T(`${acik} araç kullanıma açık · ${tools.length - acik} araç hazırlanıyor`, `${acik} available · ${tools.length - acik} in preparation`)], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
@@ -26,18 +33,30 @@ const ARA: Record<string, { f: string; b: [number, number]; tr: string; en: stri
   </header>
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
+    <div class="ikisec" role="group" aria-labelledby="ikisec-b">
+      <h2 id="ikisec-b">{T('Yapı maliyetinde hangisi gerekiyor?', 'Which building cost do you need?')}</h2>
+      <div class="iki">
+        <a href={href('/araclar/yapi-yaklasik-maliyet', lang)}><b>{T('Ruhsat veya resmî yaklaşık bedel', 'Permit or official cost basis')}</b><span>{T('Yapı sınıfını seçersiniz', 'You choose the building class')}</span></a>
+        <a href={href('/araclar/kaba-yapi-maliyet', lang)}><b>{T('Beton, donatı ve kalıp bütçesi', 'Concrete, rebar and formwork budget')}</b><span>{T('İmalat oranlarını girersiniz', 'You enter the quantity ratios')}</span></a>
+      </div>
+      <p><a class="link" href={lang === 'tr' ? '/yazilar/kaba-insaat-yapi-yaklasik-maliyet-farki' : `/en/posts/${enSlug('kaba-insaat-yapi-yaklasik-maliyet-farki')}`}>{T('İki hesabın farkını örnekle görün', 'See the difference with an example')}</a></p>
+    </div>
     <div class="grid3">
-      {tools.map((x, i) => { const Et = x.status === 'planned' ? 'div' : 'a'; return (
-        <Et class:list={['tool rv', x.status]} style={`--rd:${(i % 3) * 0.08}s`} href={x.status === 'planned' ? undefined : href(`/araclar/${x.slug}`, lang)}>
+      {acikAraclar.map((x, i) => (
+        <a class:list={['tool rv', x.status]} style={`--rd:${(i % 3) * 0.06}s`} href={href(`/araclar/${x.slug}`, lang)}>
           <PostCover slug={`arac-${x.slug}`} cat={x.tr.tags[0]} />
           <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
+          {GIRDI[x.slug] && <p class="t-gir"><span>{T('Gereken girdi', 'Needs')}</span> {GIRDI[x.slug][lang === 'tr' ? 0 : 1]}</p>}
           <h3>{x[lang].name}</h3>
           <p>{x[lang].text}</p>
           {x.is && <dl class="t-is"><div><dt>{T('Ne zaman kullanılır?', 'When to use it')}</dt><dd>{x.is[lang][0]}</dd></div><div><dt>{T('Süre', 'Time')}</dt><dd>{x.is[lang][1]}</dd></div><div><dt>{T('Örnek çıktı', 'Sample output')}</dt><dd>{x.is[lang][2]}</dd></div></dl>}
-          {ARA[x.slug] && <div class="t-ara"><img src={`/sablonlar/onizleme/${ARA[x.slug].f}.webp`} width={ARA[x.slug].b[0]} height={ARA[x.slug].b[1]} loading="lazy" decoding="async" alt="" /><span>{ARA[x.slug][lang]} <a href={lang === 'tr' ? `/sablonlar/${ARA[x.slug].f}` : `/en/templates/${SABLON_EN[ARA[x.slug].f]}`}>{T('Excel şablonunu aç', 'Open the Excel template')} →</a></span></div>}
           <div class="tags">{x[lang].tags.map((g) => <span>#{g}</span>)}</div>
-        </Et>
-      ); })}
+        </a>
+      ))}
+    </div>
+    <div class="hazir">
+      <h2>{T('Hazırlanan iki araç', 'Two tools in preparation')}</h2>
+      <ul>{hazirlanan.map((x) => <li><b>{x[lang].name}</b><span>{x[lang].text}</span>{ARA[x.slug] && <a class="link" href={lang === 'tr' ? `/sablonlar/${ARA[x.slug].f}` : `/en/templates/${SABLON_EN[ARA[x.slug].f]}`}>{T('Şimdilik Excel şablonunu açın', 'Open the Excel template for now')}</a>}</li>)}</ul>
     </div>
     <p class="gd-end" style="max-width:none"><a class="more" href={href('/yapi-maliyeti', lang)}>{T('Örnek hesaplar: 100, 150, 200 ve 300 m² müstakil evler', 'Worked examples: 100, 150, 200 and 300 m² houses')}</a></p>
     <p class="gd-end" style="max-width:none;border:0;margin-top:0"><a class="more" href={href('/insaat-maliyet-endeksi', lang)}>{T('Kaba yapı maliyetinin aylık değişimi', 'Monthly changes in the structural frame cost')}</a></p>
@@ -45,3 +64,21 @@ const ARA: Record<string, { f: string; b: [number, number]; tr: string; en: stri
   </section>
   <p class="fine wrap">{T('Hesaplar tarayıcınızda çalışır. Girdiğiniz bilgiler başka yere gönderilmez, yalnız bu cihazda saklanır.', 'Calculations run in your browser. Your inputs are not sent anywhere and are stored only on this device.')}</p>
 </Base>
+
+<style>
+  .ikisec { margin-bottom: 40px; padding: 22px 24px; border: 1px solid var(--rule); border-radius: 18px; background: var(--paper-2) }
+  .ikisec h2, .hazir h2 { font-size: clamp(20px, 2.2vw, 26px); margin: 0 0 14px }
+  .iki { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px }
+  .iki a { display: grid; align-content: space-between; gap: 8px; padding: 16px; border: 1.5px solid var(--acc-ink); border-radius: 12px; background: var(--paper); text-decoration: none; transition: background .15s }
+  .iki b { font: 800 clamp(16px, 1.9vw, 21px)/1.25 var(--display); overflow-wrap: break-word; hyphens: auto }
+  .iki span { font-size: 14px; line-height: 1.4; color: var(--ink-2) }
+  .iki a:focus-visible { outline: 3px solid var(--acc-ink); outline-offset: 3px }
+  @media (hover: hover) { .iki a:hover { background: color-mix(in srgb, var(--acc) 12%, var(--paper)) } }
+  .ikisec > p { margin: 12px 0 0; font-size: 15px }
+  .t-gir { margin: 14px 0 -4px; font-size: 14px !important; line-height: 1.4; color: var(--ink) !important; font-weight: 600 }
+  .t-gir span { display: block; font-weight: 500; color: var(--ink-2) }
+  .hazir { margin: 44px 0 8px; padding-top: 20px; border-top: 1px dashed var(--rule) }
+  .hazir ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px }
+  .hazir li { display: grid; gap: 4px; justify-items: start; font-size: 15px; line-height: 1.5; color: var(--ink-2) } .hazir b { color: var(--ink); font-size: 16px }
+  @media (max-width: 700px) { .ikisec { padding: 16px 14px } .iki { gap: 8px } .iki a { padding: 12px } .hazir ul { grid-template-columns: 1fr } }
+</style>

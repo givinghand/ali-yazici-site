@@ -158,8 +158,10 @@ export function listen(): Clean {
     const w = chunks.slice(k).reduce((n, c) => n + c.t.split(/\s+/).length, 0);
     return Math.max(1, Math.round(w / (WPM * rate)));
   };
+  let acik = false;
   const ui = () => {
     box.classList.toggle('on', state !== 'idle');
+    if (acik !== (state !== 'idle')) { acik = !acik; document.dispatchEvent(new Event('dinleme')); }
     box.classList.toggle('playing', state === 'play');
     document.documentElement.classList.toggle('listen-on', state !== 'idle');
     const l = state === 'play' ? play.dataset.lPause : state === 'pause' ? play.dataset.lResume : play.dataset.lPlay;
@@ -281,9 +283,9 @@ export function listen(): Clean {
   const onLeave = () => { if (state !== 'idle') { tok++; synth.cancel(); } };
 
   play.addEventListener('click', onPlay);
-  // Sayfa başlığındaki "Sesli dinle" düğmesi: çubuğa kaydırır ve baştan başlatır
+  // Sayfa başlığındaki "Sesli dinle" düğmesi baştan başlatır; okunan blok kendiliğinden görünüme gelir
   const go = document.querySelector<HTMLButtonElement>('[data-listen-go]');
-  const onGo = () => { lastUser = 0; box.scrollIntoView({ block: 'start', behavior: 'smooth' }); if (state !== 'play') start(state === 'pause' ? i : 0); };
+  const onGo = () => { lastUser = 0; if (state !== 'play') start(state === 'pause' ? i : 0); };
   if (go) { go.hidden = false; go.addEventListener('click', onGo); }
   back.addEventListener('click', () => jump(-1));
   fwd.addEventListener('click', () => jump(1));

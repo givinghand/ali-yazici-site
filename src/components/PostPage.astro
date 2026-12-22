@@ -12,6 +12,7 @@ import { fmtDate, readMins } from '../data/site';
 import { tt, catName, href, type Lang } from '../i18n';
 import { withPostImages, postImageList } from '../data/post-images';
 import { terimBag } from '../lib/terim-bag';
+import { govde } from '../lib/govde';
 import { ogKey } from '../data/og';
 import fs from 'node:fs';
 interface Props { lang?: Lang; post: any; next: any; prev: any }
@@ -67,7 +68,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
         <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}><span>{h.text.replace(/^\d+\.\s+/, '')}</span></a></li>)}</ol>
       </nav>
     )}
-    {post.rendered?.html ? <div class="article prose" set:html={withPostImages(terimBag(post.rendered.html, post.id.replace(/^en\//, ''), !tr), post.id, tr ? 'tr' : 'en')} /> : <div class="article prose"><Content /></div>}
+    {post.rendered?.html ? <div class="article prose" set:html={govde(withPostImages(terimBag(post.rendered.html, post.id.replace(/^en\//, ''), !tr), post.id, tr ? 'tr' : 'en'), !tr)} /> : <div class="article prose"><Content /></div>}
     <footer class="article" style="margin-top:56px">
       {d.tags.length > 0 && <ul class="chips">{d.tags.map((g: string) => <li>#{g}</li>)}</ul>}
       <Author lang={lang} />

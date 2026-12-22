@@ -75,6 +75,8 @@ Basit hesap, beşinci yılda gelen avroyu bugünkü avroyla eşit sayar. Yıllı
 | İkisi birden | 648.000 € | 384.000 € | 264.000 € | **32,2 yıl** |
 | Tek vardiya, ucuz arsa, az hata | 300.000 € | 384.000 € | −84.000 € | **Geri ödemez** |
 
+<div data-gorsel="senaryo"></div>
+
 Son satırda net tasarruf negatiftir; bu varsayımlarla ek yatırım kendini geri ödemez ve süre yazılmaz. Ekipman ömrü 20–25 yıl kabul edilirse 32,2 yıllık satır da aynı karara götürür.
 
 Bu örnekte süreyi en çok **alan bedeli** değiştiriyor. Arsanın pahalı olduğu ya da büyümenin mümkün olmadığı yerde AS/RS öne geçer.

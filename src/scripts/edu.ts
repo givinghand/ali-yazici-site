@@ -106,8 +106,6 @@ export function certs(): Clean {
         cards.forEach((c, i) => c.classList.toggle('on', orta[i]));
         const s = String(Math.max(1, first + 1)).padStart(2, '0');
         if (num.textContent !== s) num.textContent = s;
-        prev.disabled = yer < 4;
-        next.disabled = max - yer < 4;
         box.classList.toggle('end', max - yer < 4);
       };
     };
@@ -128,7 +126,7 @@ export function certs(): Clean {
     const onWin = () => { if (pinned) iste(sync); };
     const layout = () => {
       if (!sec || !stick) return;
-      pinned = mq.matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      pinned = !box.classList.contains('liste') && mq.matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
       sec.classList.toggle('pin', pinned);
       sec.style.height = '';
       stick.style.top = '';
@@ -145,7 +143,30 @@ export function certs(): Clean {
     const step = (dir: number) => pinned
       ? scrollBy({ top: dir * (cw()) * K, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
       : tr.scrollBy({ left: dir * (rtl ? -1 : 1) * (cw()), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-    const goPrev = () => step(-1), goNext = () => step(1);
+    // Sıra uçta biterse başa ya da sona döner; onuncudan sonra yine birinci gelir
+    const yumusak = (): ScrollBehavior => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+    const uca = (son: boolean) => {
+      const max = tr.scrollWidth - tr.clientWidth;
+      if (pinned) scrollBy({ top: (son ? max - pos() : -pos()) * K, behavior: yumusak() });
+      else tr.scrollTo({ left: son ? (rtl ? -max : max) : 0, behavior: yumusak() });
+    };
+    const goPrev = () => (pos() < 4 ? uca(true) : step(-1));
+    const goNext = () => (tr.scrollWidth - tr.clientWidth - pos() < 4 ? uca(false) : step(1));
+    // Tümünü listele: kartlar alt alta sade satırlara döner, sabitleme kapanır
+    const hepsi = box.querySelector<HTMLButtonElement>('[data-csx-all]')!;
+    const kart = hepsi.dataset.kart!, liste = hepsi.textContent!;
+    const listele = () => {
+      const a = box.classList.toggle('liste');
+      hepsi.setAttribute('aria-pressed', String(a));
+      hepsi.textContent = a ? kart : liste;
+      layout();
+      tr.scrollLeft = 0;
+      (sec || box).scrollIntoView({ block: 'start', behavior: 'auto' });
+      dispatchEvent(new Event('resize'));
+    };
+    // Bölüm ekrandayken yukarı dönüş düğmesi denetimlerin üstüne binmez
+    const gor = new IntersectionObserver(([e]) => document.documentElement.classList.toggle('csx-gor', e.isIntersecting), { rootMargin: '0px 0px -10% 0px' });
+    gor.observe(box);
     // Fareyle sürükleme (dokunmatik zaten yerel kaydırır)
     let x0 = 0, s0 = 0, moved = false, id = -1;
     const down = (e: PointerEvent) => { if (pinned || e.pointerType !== 'mouse' || e.button) return; id = e.pointerId; x0 = e.clientX; s0 = tr.scrollLeft; moved = false; };
@@ -180,6 +201,7 @@ export function certs(): Clean {
     mq.addEventListener('change', layout);
     prev.addEventListener('click', goPrev);
     next.addEventListener('click', goNext);
+    hepsi.addEventListener('click', listele);
     tr.addEventListener('pointerdown', down);
     tr.addEventListener('pointermove', move);
     tr.addEventListener('pointerup', up);
@@ -197,6 +219,9 @@ export function certs(): Clean {
       if (sec) { sec.classList.remove('pin'); sec.style.height = ''; }
       prev.removeEventListener('click', goPrev);
       next.removeEventListener('click', goNext);
+      hepsi.removeEventListener('click', listele);
+      gor.disconnect();
+      document.documentElement.classList.remove('csx-gor');
       tr.removeEventListener('pointerdown', down);
       tr.removeEventListener('pointermove', move);
       tr.removeEventListener('pointerup', up);

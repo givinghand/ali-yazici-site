@@ -25,12 +25,13 @@ Bir işin miktarını sahada ölçüp hakediş dosyasına taşıyana kadar birka
 
 | Tarih | Yenilik |
 |---|---|
-| 22.12.2026 | Yapı denetim bedeli aracı, otomatik depo aracında alternatif depo bedeliyle geri ödeme hesabı, şablonlarda onay ve doğrulama durumları, yazıların tamamında metin düzenlemesi |
+| **22.12.2026** | Tabloları ve şemaları tam ekran açma, arama ve konu seçimi, yazılarda karşılaştırma çizimleri. Bakın: [rehber](/rehber), [yazılar](/yazilar), [şablonlar](/sablonlar) |
+| 22.12.2026 | [Yapı denetim bedeli aracı](/araclar/yapi-denetim-bedeli), [otomatik depo aracında](/araclar/asrs-anahtar-teslim) alternatif depo bedeliyle geri ödeme hesabı, şablonlarda onay ve doğrulama durumları |
 | 21.12.2026 | 11 Excel şablonu ve kullanım örnekleri, metraj cetveli, otomatik depo aracında depo tipine göre kapsam, kaba yapıda birim fiyat girişi |
 | 18.12.2026 | Otomatik depo maliyet modelinin ilk çalışma metni |
 | 27.02.2026 | 2026 yapı yaklaşık birim maliyetleri |
 | 09.01.2026 | Sitenin ilk yazısı |
 
-## Sıradaki adımlar
+## Planlanan işler
 
 İş programından nakit akışı ve S-eğrisi üreten araç geliştirme aşamasında; o gelene kadar [Excel şablonunu](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx) kullanabilirsiniz. Yeni yazılardan haberdar olmak için [RSS akışını](/rss.xml) takip edebilir ya da doğrudan [e-posta](mailto:akyaz0261@gmail.com) ile ulaşabilirsiniz.

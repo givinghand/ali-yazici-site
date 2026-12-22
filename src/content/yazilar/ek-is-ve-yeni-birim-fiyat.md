@@ -13,6 +13,13 @@ tags: [ek-iş, yeni-birim-fiyat, sözleşme, hakediş, teknik-ofis]
 
 Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni talebi sözleşmede bulunmayan bir işi gündeme getirebilir. Aşağıda böyle bir işin tespitten hakedişe kadar izlediği yol var.
 
+| Adım | Gereken belge | Süre etkisi |
+|---|---|---|
+| 1. Tespit | Sözleşmedeki poz tarifi, etkilenen pafta | Etkilenen faaliyet işaretlenir |
+| 2. Kayıt | Yazılı talimat, tarihli fotoğraf ve ölçü | Bildirim süresi bu tarihte başlayabilir |
+| 3. Fiyat | Metraj, birim fiyat analizi, rayiç kaynakları | Gün sayısı bedelden ayrı satırda |
+| 4. Onay | Onaylı fiyat yazısı | Süre uzatımı kararı ayrı yazıda |
+
 ## 1. Tespit
 
 İlk adım, işin mevcut pozlardan biriyle karşılanıp karşılanmadığını kontrol etmektir. Poz tanımı işi kapsıyorsa, yalnızca miktar artışı söz konusudur. Kapsamıyorsa, ya da iş farklı bir yöntem, malzeme veya koşul gerektiriyorsa, yeni birim fiyat gerekir.

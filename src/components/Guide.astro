@@ -34,22 +34,26 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
   </header>
   </PageStage>
   <section class="wrap gd" style="padding-bottom:clamp(64px,8vw,120px)">
+    <p class="article gd-don" hidden>{T('Son ziyaret ettiğiniz aşama', 'Last stage you visited')}: <a class="link" href="#temeller"></a></p>
     <nav class="article ptoc" aria-label={T('Aşamalar', 'Stages')}>
       <p class="kicker">{T('Aşamalar', 'Stages')}</p>
       <ol>{STAGES.map((s) => <li><a href={`#${s.id}`}><span>{s[k][0]}</span></a></li>)}</ol>
     </nav>
+    <details class="gd-dizin">
+      <summary><span>{T('Aşamalar', 'Stages')}</span><b>{`1 / ${STAGES.length} · ${STAGES[0][k][0]}`}</b></summary>
+      <ol>{STAGES.map((s, i) => <li><a href={`#${s.id}`}><i>{i + 1}</i><span>{s[k][0]}</span></a></li>)}</ol>
+    </details>
     {STAGES.map((s, si) => (
-      <section class="gd-s" aria-labelledby={s.id}>
-        <p class="gd-n" aria-hidden="true">{s.id === 'depo' ? '+' : String(si + 1).padStart(2, '0')}</p>
+      <section class="gd-s" aria-labelledby={s.id} data-no={`${si + 1} / ${STAGES.length}`}>
+        <p class="gd-dur">{T('Aşama', 'Stage')} {si + 1} / {STAGES.length}</p>
         <h2 id={s.id}>{s[k][0]}</h2>
         <p class="gd-i">{s[k][1]}</p>
         {s.tools?.length && <p class="gd-t">{s.tools.map((t) => <a class="btn" href={href(`/araclar/${t}`, lang)}>{tools.find((x) => x.slug === t)?.[k].name} →</a>)}</p>}
         {s.dosya.length > 0 && <p class="gd-d"><b>{T('Bu aşamada teslim edilecek dosya', 'Files to deliver at this stage')}:</b> {s.dosya.map((f, i) => { const x = SABLONLAR.find((y) => y.file === f + '.xlsx'); return <>{i > 0 && ', '}<a class="link" href={tr ? `/sablonlar/${f}` : `/en/templates/${SABLON_EN[f]}`}>{x ? x[k][0] : f}</a></>; })}</p>}
-        <ol class="gd-p">
-          {s.posts.map(post).filter(Boolean).map((p, i) => (
-            <li><a href={postUrl(s.posts.filter(post)[i])}><b>{p!.data.title}</b><span>{p!.data.answer || p!.data.description}</span><small>{readMins(p!.body)} {T('dk okuma', 'min read')}</small></a></li>
-          ))}
-        </ol>
+        {(() => { const ps = s.posts.filter(post), [ana, ...kalan] = ps, p = post(ana)!; return <>
+          <div class="gd-p"><a href={postUrl(ana)}><b>{p.data.title}</b><span>{p.data.answer || p.data.description}</span><small>{T('Bununla başlayın', 'Start here')} · {readMins(p.body)} {T('dk okuma', 'min read')}</small></a></div>
+          {kalan.length > 0 && <ul class="gd-kisa" aria-label={T('Bu aşamanın diğer yazıları', 'Other posts at this stage')}>{kalan.map((x) => <li><a href={postUrl(x)}><span>{post(x)!.data.title}</span><small>{readMins(post(x)!.body)} {T('dk', 'min')}</small></a></li>)}</ul>}
+        </>; })()}
         {s.terms?.length && (
           <p class="gd-x">
             {s.terms?.map((id) => { const t = TERMS.find((x) => x.id === id); return t && <a class="tag-g" href={`${gl}/${tr ? id : TERIM_EN[id]}`}>{t[k][0]}</a>; })}

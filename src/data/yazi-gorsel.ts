@@ -5,10 +5,10 @@ import type { Gorsel, S } from '../lib/gorsel';
 export const YAZI_GORSEL: Record<string, Gorsel> = {
   koridor: {
     baslik: ['İki yerleşimin toplam bütçesi', 'Total budget of the two layouts'],
-    cubuk: [{ son: 24614577, sat: [
+    cubuk: [{ son: 24540800, sat: [
       { ad: ['6 koridor, 6 makine', '6 aisles, 6 cranes'], p: [{ v: 23415542 }], txt: ['23.415.542 €', '€23,415,542'] },
-      { ad: ['8 koridor, 8 makine', '8 aisles, 8 cranes'], p: [{ v: 23415542 }, { v: 1199035, t: 'c' }], txt: ['24.614.577 €', '€24,614,577'] }] }],
-    fark: ['İki koridor ve iki makine: +1.199.035 € (%5,1)', 'Two aisles and two cranes: +€1,199,035 (5.1%)'] },
+      { ad: ['8 koridor, 8 makine', '8 aisles, 8 cranes'], p: [{ v: 23415542 }, { v: 1125258, t: 'c' }], txt: ['24.540.800 €', '€24,540,800'] }] }],
+    fark: ['İki koridor ve iki makine: +1.125.258 € (%4,8)', 'Two aisles and two cranes: +€1,125,258 (4.8%)'] },
   palet: {
     baslik: ['Dört ana adım', 'Four main steps'],
     adim: [

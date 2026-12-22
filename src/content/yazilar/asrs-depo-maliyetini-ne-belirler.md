@@ -2,14 +2,14 @@
 title: "Aynı palet kapasitesinde iki koridor daha kaç avro tutar?"
 seo: "ASRS depo maliyetini ne belirler?"
 description: "55.000 paletlik bir depoda altı koridordan sekize geçmek bütçeyi nasıl etkiler? Makine, ray ve otomasyon maliyetlerini karşılaştırın."
-answer: "55.000 palet hedefi ve yaklaşık 8.340 m² taban sabitken altı koridordan sekize geçmek örnek bütçeyi 1.199.035 € (%5,1) artırır; farkın yaklaşık %91'i istif makinesi, ray ve konveyörden gelir. Genel bütçeyi ise kapasite ve geometri, çelik yapı, makine, yazılım, saha işleri, endeks ve kur ile kapsam belirler."
+answer: "55.000 palet hedefi ve yaklaşık 8.340 m² taban sabitken altı koridordan sekize geçmek örnek bütçeyi 1.125.258 € (%4,8) artırır; farkın yaklaşık %97'si istif makinesi, ray ve konveyörden gelir. Genel bütçeyi ise kapasite ve geometri, çelik yapı, makine, yazılım, saha işleri, endeks ve kur ile kapsam belirler."
 date: 2026-11-27
 updated: 2026-12-22
 category: Maliyet
 tags: [AS/RS, depo, maliyet, raf-sistemleri, teklif]
 ---
 
-55.000 palet hedefi ve aynı taban alanıyla altı koridordan sekize geçince örnek bütçe **1.199.035 avro** artıyor. Farkın hangi kısmı makineden, hangisi ray ve otomasyondan geliyor?
+55.000 palet hedefi ve aynı taban alanıyla altı koridordan sekize geçince örnek bütçe **1.125.258 avro** artıyor. Farkın hangi kısmı makineden, hangisi ray ve otomasyondan geliyor?
 
 Otomatik depolama ve geri alma sistemi (**AS/RS**, aramalarda ASRS), depolama yüksekliğini artırarak aynı arsada daha fazla palet saklar. Önce bütçeyi kuran kalemlere, sonra bu karşılaştırmanın dökümüne bakalım. Kalem yapısı sitedeki [otomatik depo bütçe aracıyla](/araclar/asrs-anahtar-teslim) aynıdır.
 
@@ -50,14 +50,14 @@ Koridor sayısının etkisini görmek için palet hedefini (55.000), yüksekliğ
 | Kalem | 6 koridor, 6 makine | 8 koridor, 8 makine | Fark |
 |---|---:|---:|---:|
 | Mekanik (istif makinesi, ray, konveyör, istasyon) | 3.761.756 € | 4.852.400 € | +1.090.644 € |
-| Çelik, montaj işçiliği ve vinç | 9.621.225 € | 9.762.904 € | +141.679 € |
-| Yazılım, elektrik, test | 1.143.819 € | 1.282.233 € | +138.414 € |
+| Çelik, montaj işçiliği ve vinç | 9.621.225 € | 9.776.817 € | +155.592 € |
+| Yazılım, elektrik, test | 1.143.819 € | 1.284.051 € | +140.232 € |
 | Bina kabuğu (çatı, cephe) | 2.589.681 € | 2.347.008 € | −242.673 € |
-| Diğer kalemler | 6.299.061 € | 6.370.032 € | +70.971 € |
-| **Toplam** | **23.415.542 €** | **24.614.577 €** | **+1.199.035 € (%5,1)** |
-| Palet başına | 426 € | 448 € | +22 € |
+| Diğer kalemler | 6.299.061 € | 6.280.524 € | −18.537 € |
+| **Toplam** | **23.415.542 €** | **24.540.800 €** | **+1.125.258 € (%4,8)** |
+| Palet başına | 426 € | 446 € | +20 € |
 
-Farkın yaklaşık %91’i mekanik kalemlerden, %12’si yazılım, elektrik ve testten gelir. Bina kabuğu ise ucuzlar: 8 koridorlu bina daha kısa ve geniş olduğu için çevresi ve cephe alanı küçülür. Karşılığında montaj süresi 12 aydan 10 aya iner. Saatlik kapasiteyi karşılaştırmak için giriş ve çıkış noktalarındaki bekleme sürelerini de hesaplayın; makine sayısı tek başına sistemin çıkış hızını vermez. Aynı 6 koridora yedek amaçlı yedinci bir makine eklenirse toplam 23.849.136 € olur; ama bu makine başka koridora geçemiyorsa kapasite artmaz.
+Farkın yaklaşık %97’si mekanik kalemlerden, %12’si yazılım, elektrik ve testten gelir. Bina kabuğu ise ucuzlar: 8 koridorlu bina daha kısa ve geniş olduğu için çevresi ve cephe alanı küçülür. Karşılığında montaj süresi 12 aydan 10 aya iner; kısalan süre teminat, finansman ve eskalasyon kalemlerini de bir miktar azaltır. Saatlik kapasiteyi karşılaştırmak için giriş ve çıkış noktalarındaki bekleme sürelerini de hesaplayın; makine sayısı tek başına sistemin çıkış hızını vermez. Aynı 6 koridora yedek amaçlı yedinci bir makine eklenirse toplam 23.908.982 € olur; ama bu makine başka koridora geçemiyorsa kapasite artmaz.
 
 **Fiyat tarihi ve kapsam:** 21.12.2026, 55,00 ₺/€. Raf taşıyıcılı bina, çatı ve cephe, otomasyon, yazılım, yangın, mühendislik ve şantiye giderleri dahil; arsa, radye temel, idari bina, kâr ve KDV hariç. Girdiler gerçek bir projeyi değil, hesap aracındaki referans senaryoyu gösterir.
 

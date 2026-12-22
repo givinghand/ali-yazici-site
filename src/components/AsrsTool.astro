@@ -16,7 +16,7 @@ const T = (tr: string, e: string) => (en ? e : tr);
 const B0 = bosDurum();
 
 // Birim çevirisi
-const UEN: Record<string, string> = { adet: 'pcs', ton: 't', 'kişi-gün': 'person-days', sefer: 'trips', 'araç-km': 'vehicle-km', aks: 'grid lines', delik: 'holes', ayak: 'uprights', paket: 'lump sum', 'kişi-ay': 'person-months', 'vinç-ay': 'crane-months', 'vinç': 'cranes', 'gün': 'days', 'adet-ay': 'unit-months', ay: 'months', koridor: 'aisles', 'kişi': 'people', kontrol: 'inspections', 'yıl': 'years', 'araç-ay': 'vehicle-months', 'ton/gün': 't/day', 'adet/ton': 'pcs/t', 'hareket/saat': 'moves/h', 'm²·kat': 'm²·level', kg: 'kg' };
+const UEN: Record<string, string> = { 'sefer/makine': 'trips/machine', 'gün/makine': 'days/machine', 'adet/makine': 'pcs/machine', 'kişi-gün/makine': 'person-days/machine', 'kişi-gün/koridor': 'person-days/aisle', 'm²/adet': 'm²/pc', 'm/adet': 'm/pc', 'adet/koridor': 'pcs/aisle', 'm/koridor': 'm/aisle', adet: 'pcs', ton: 't', 'kişi-gün': 'person-days', sefer: 'trips', 'araç-km': 'vehicle-km', aks: 'grid lines', delik: 'holes', ayak: 'uprights', paket: 'lump sum', 'kişi-ay': 'person-months', 'vinç-ay': 'crane-months', 'vinç': 'cranes', 'gün': 'days', 'adet-ay': 'unit-months', ay: 'months', koridor: 'aisles', 'kişi': 'people', kontrol: 'inspections', 'yıl': 'years', 'araç-ay': 'vehicle-months', 'ton/gün': 't/day', 'adet/ton': 'pcs/t', 'hareket/saat': 'moves/h', 'm²·kat': 'm²·level', kg: 'kg' };
 const U = (u: string) => (en ? UEN[u] ?? u : u);
 
 // İlk fiyat için yeterli girdiler; kalanlar "Ayrıntılı girdiler" altında
@@ -28,7 +28,7 @@ const nav: [string, string, string][] = [
   ...GRUPLAR.map(([k, ad, e], i) => [`g-${k}`, String(i + 4).padStart(2, '0'), en ? e : ad] as [string, string, string]),
   ['kalib', String(GRUPLAR.length + 4), T('Kalibrasyon', 'Calibration')],
 ];
-const GRP_EN: Record<string, string> = { 'Referans proje': 'Reference project', 'Referans girdiler': 'Reference inputs', 'Referans fiyatlar': 'Reference prices', 'Tutarlılık': 'Consistency checks', 'Montaj verimi': 'Erection productivity', 'Çarpanlar': 'Factors', 'İşçilik': 'Labour', 'Vinç': 'Cranes', Ekipman: 'Equipment', 'KKD ve belgeler': 'PPE and certificates', 'İlave disiplinler': 'Additional trades', Finansal: 'Financial', 'Yerleşim': 'Layout', 'Çelik ağırlığı': 'Steel weight', 'Yükseklik': 'Height', 'İstif makinesi': 'Stacker crane', 'Belirsizlik bandı': 'Uncertainty band' };
+const GRP_EN: Record<string, string> = { 'Referans proje': 'Reference project', 'Referans girdiler': 'Reference inputs', 'Referans fiyatlar': 'Reference prices', 'Tutarlılık': 'Consistency checks', 'Montaj verimi': 'Erection productivity', 'Çarpanlar': 'Factors', 'İşçilik': 'Labour', 'Vinç': 'Cranes', Ekipman: 'Equipment', 'KKD ve belgeler': 'PPE and certificates', 'İlave disiplinler': 'Additional trades', Finansal: 'Financial', 'Yerleşim': 'Layout', 'Çelik ağırlığı': 'Steel weight', 'Yükseklik': 'Height', 'İstif makinesi': 'Stacker crane', 'Belirsizlik bandı': 'Uncertainty band', 'Ölçek kuralları': 'Scaling rules' };
 const kabGruplar = [...new Set(KABULLER.map((r) => r[1]))];
 const DUR_TR: Record<string, string> = { KABUL: 'VARSAYIM' };
 const DUR_EN: Record<string, string> = { 'DOĞRULANMIŞ': 'VERIFIED', 'KAYNAKLI': 'SOURCED', 'KABUL': 'ASSUMED' };
@@ -814,7 +814,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   };
   const numStr = (v: any) => (isN(v) ? (EN ? String(v) : String(v).replace('.', ',')) : '');
   const ayAd = (a: string) => { const [y, m] = a.split('-'); return `${(EN ? ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] : ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'])[+m - 1]} ${y}`; };
-  const UEN: Record<string, string> = { adet: 'pcs', ton: 't', 'kişi-gün': 'person-days', sefer: 'trips', 'araç-km': 'vehicle-km', aks: 'grid lines', delik: 'holes', ayak: 'uprights', paket: 'lump sum', 'kişi-ay': 'person-months', 'vinç-ay': 'crane-months', 'vinç': 'cranes', 'gün': 'days', 'adet-ay': 'unit-months', ay: 'months', koridor: 'aisles', 'kişi': 'people', kontrol: 'inspections', 'yıl': 'years', 'araç-ay': 'vehicle-months', 'hareket/saat': 'moves/h', 'm²·kat': 'm²·level', ton: 't', m: 'm', 'm²': 'm²' };
+  const UEN: Record<string, string> = { 'sefer/makine': 'trips/machine', 'gün/makine': 'days/machine', 'adet/makine': 'pcs/machine', 'kişi-gün/makine': 'person-days/machine', 'kişi-gün/koridor': 'person-days/aisle', 'm²/adet': 'm²/pc', 'm/adet': 'm/pc', 'adet/koridor': 'pcs/aisle', 'm/koridor': 'm/aisle', adet: 'pcs', ton: 't', 'kişi-gün': 'person-days', sefer: 'trips', 'araç-km': 'vehicle-km', aks: 'grid lines', delik: 'holes', ayak: 'uprights', paket: 'lump sum', 'kişi-ay': 'person-months', 'vinç-ay': 'crane-months', 'vinç': 'cranes', 'gün': 'days', 'adet-ay': 'unit-months', ay: 'months', koridor: 'aisles', 'kişi': 'people', kontrol: 'inspections', 'yıl': 'years', 'araç-ay': 'vehicle-months', 'hareket/saat': 'moves/h', 'm²·kat': 'm²·level', ton: 't', m: 'm', 'm²': 'm²' };
   const U = (u: string) => (EN ? UEN[u] ?? u : u);
 
   // Değer tek seferde son hâline yazılır

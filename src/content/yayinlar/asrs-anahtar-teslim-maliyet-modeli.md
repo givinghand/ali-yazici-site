@@ -169,7 +169,7 @@ Aynı senaryo, hesap aracının bugünkü v11 sürümünde örnek olarak açıla
 | Finansal kalemler | %5 genel gider ve risk | 1.122.276 € (sigorta, teminat, finansman, kur riski, beklenmeyen gider) |
 | Saha altyapısı ve şantiye giderleri | pozların içinde | 1.007.983 € ayrı kalem |
 
-Fark tonaj ya da verim varsayımından gelmez; kişi-gün iki hesapta da aynıdır. Araç, metinde tek yüzdeyle geçilen genel gider ve riski, saha altyapısını, şantiye giderlerini ve test kalemlerini ayrı ayrı fiyatlar. Süreyi de vinç sayısı ve vinç başına aylık kapasiteden türettiği için daha uzun bulur. Çelik payının %43'e inmesi aynı nedendendir: çelik ucuzlamamış, yanındaki kalemler görünür hâle gelmiştir. Araçtaki TL kalemleri güncel endeksle yenilendiğinden sonuç zamanla değişir; buradaki rakam 21.12.2026 tarihlidir.
+Fark tonaj ya da verim varsayımından gelmez; kişi-gün iki hesapta da aynıdır. Araç, metinde tek yüzdeyle geçilen genel gider ve riski, saha altyapısını, şantiye giderlerini ve test kalemlerini ayrı ayrı fiyatlar. Süreyi de vinç sayısı ve vinç başına aylık kapasiteden türettiği için daha uzun bulur. Çelik payının %43'e inmesi aynı nedendendir: çelik ucuzlamamış, yanındaki kalemler görünür hâle gelmiştir. Araçtaki TL kalemleri güncel endeksle yenilendiğinden sonuç zamanla değişir; buradaki rakam 21.12.2026 tarihlidir. Aracın 22.12.2026'daki v12 sürümü yerleşimi kapasite ve yükseklikten türettiği, istif makinesi ve bina kalemlerini bağımsız teknik denetimin fiyat kartlarıyla yeniden kurduğu için aynı bağlantı artık 12.553.732 € verir; Tablo 5 v11 değerlerini korur.
 
 ## Duyarlılık analizi
 

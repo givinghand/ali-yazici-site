@@ -11,6 +11,8 @@
 const U = (h) => `Saha maliyet icmali · ${h}`;
 const M = (h) => `Fiyatlandırma modeli · ${h}`;
 const D = 'DOĞRULANMIŞ', K = 'KAYNAKLI', KB = 'KABUL';
+const BD = 'Bağımsız teknik denetim, Ara 2026 (parametrik kural ve fiyat kartı)';
+const PT = 'Piyasa araştırması ve benzer proje teklifleri, Ara 2026 (referans proje tahmini)';
 
 // [id, grup, ad, en, değer, birim, pb, ay, endeks, durum, kaynak, açıklama]
 export const KABULLER = [
@@ -76,6 +78,7 @@ export const KABULLER = [
 
   // ---------------------------------------------------------------- Vinç (faturalar ve teklifler)
   ['V.korVinc', 'Vinç', 'Vinç başına koridor', 'Aisles per crane', 2, 'koridor/vinç', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B13"), 'Her 2 koridora 1 kule vinç.'],
+  ['V.tonVinc', 'Vinç', 'Vinç başına montaj tonajı', 'Erection tonnage per crane', 2000, 't/vinç', null, '2026-12', null, KB, 'Kalibrasyon seti: 5.500 t ÷ 3 kule vinç ≈ 1.833 t', 'Vinç = max(⌈koridor ÷ 2⌉, ⌈tonaj ÷ 2.000⌉); az koridorlu geniş depoda (shuttle) vinç tonajla belirlenir.'],
   ['V.kullanim', 'Vinç', 'Kule vinç kullanım oranı (vinç-ay ÷ vinç × süre)', 'Tower crane utilisation (crane-months ÷ cranes × duration)', 20 / 30, 'pay', null, '2026-12', null, KB, U('H32:H35'), '16 t 10 ay + 14 t 7 ay + 18 t 3 ay = 20 vinç-ay; vinçlerin sahada olduğu 10 ayda 3 vincin tam kapasitesi 30 vinç-ay. Vinçler aşamalı gelip gittiği için oran %67.'],
   ['V.kira', 'Vinç', 'Kule vinç aylık kirası (16 t)', 'Tower crane monthly rent (16 t)', 230000, 'TL/vinç-ay', 'TL', '2026-02', 'GENEL', D, U('I32'), 'Faturadan teyitli; 10 ay.'],
   ['V.kira14', 'Vinç', 'Kule vinç aylık kirası (14 t)', 'Tower crane monthly rent (14 t)', 210000, 'TL/vinç-ay', 'TL', '2026-02', 'GENEL', K, U('I33'), 'Piyasa rayici. Referans; kaleme bağlı değil.'],
@@ -126,10 +129,108 @@ export const KABULLER = [
   ['K.ranza', 'KKD ve belgeler', 'Koğuş demirbaşı: ranza ve yatak', 'Dormitory fixtures: bunk and mattress', 4000, 'TL/pik kişi', 'TL', '2026-12', 'GENEL', K, U('I52'), 'Pik ay günlük ortalama mevcut üzerinden.'],
 
   // ---------------------------------------------------------------- İlave disiplinler
-  ['F.rayKor', 'İlave disiplinler', 'İstif makinesi rayı metrajı (alt + üst)', 'Crane rail length (bottom + top)', 240, 'm/koridor', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B18"), ''],
+  ['F.rayKat', 'İlave disiplinler', 'Koridor hareket boyu metresi başına ray', 'Rail per metre of aisle travel', 2, 'm/m', null, '2026-12', null, KB, BD, 'Alt ray + üst kılavuz. Hareket boyu = bina boyu − ön bölge (G.onBolge).'],
+  ['F.busKat', 'İlave disiplinler', 'Koridor hareket boyu metresi başına busbar', 'Busbar per metre of aisle travel', 1, 'm/m', null, '2026-12', null, KB, BD, ''],
+  ['F.konsolAra', 'İlave disiplinler', 'Üst ray konsol aralığı', 'Top rail bracket spacing', 2.4, 'm', null, '2026-12', null, KB, BD, 'Ray konsolu = hareket boyu ÷ aralık.'],
   ['F.rayMontaj', 'İlave disiplinler', 'Raycı montajı', 'Rail installation', 65, 'EUR/m', 'EUR', '2026-01', null, KB, M("Parametreler (Fiziksel)!F43"), 'Ön kabul; teklif ve saha verisiyle teyit edilmeli.'],
   ['F.karotHat', 'İlave disiplinler', 'Raf hattı başına karot / ankraj', 'Core holes / anchors per rack line', 120, 'delik/hat', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B19"), 'Raf hattı = koridor × 2. Ayak ve ankraj sayısı girilirse o kullanılır.'],
   ['F.karot', 'İlave disiplinler', 'Karot ve kimyasal ankraj işçiliği', 'Core drilling and chemical anchor labour', 1800, 'TL/delik', 'TL', '2026-01', 'GENEL', KB, M("Parametreler (Fiziksel)!F44"), 'Ön kabul; teklif ve saha verisiyle teyit edilmeli.'],
+
+  // ---------------------------------------------------------------- Yerleşim çözücüsü: kapasite ve yükseklikten koridor, boy, en, kat ve tonaj
+  // Aile: palet (palet AS/RS ve rack-clad), konv (konvansiyonel yüksek raf), shuttle, kutu (mini-load ve tepsi).
+  ['G.altUst', 'Yerleşim', 'Raf altı ve üstü boşluk', 'Clearance below and above the racking', 2.5, 'm', null, '2026-12', null, KB, BD, 'Kat sayısı = ⌊(H − boşluk) ÷ kat aralığı⌋.'],
+  ['G.dolu', 'Yerleşim', 'Kullanılabilir konum payı', 'Usable position share', 0.96, 'pay', null, '2026-12', null, KB, BD, 'Yangın boşluğu, kolon ve servis gözleri düşülür.'],
+  ['G.onBolge', 'Yerleşim', 'Ön bölge (P&D, konveyör, bakım)', 'Front zone (P&D, conveyors, maintenance)', 10, 'm', null, '2026-12', null, KB, BD, 'Bina boyu = göz sayısı × göz boyu + ön bölge.'],
+  ['G.yan', 'Yerleşim', 'Yan duvar payı', 'Side wall allowance', 2, 'm', null, '2026-12', null, KB, BD, 'Bina eni = koridor × modül eni + yan pay.'],
+  ['G.Lmin', 'Yerleşim', 'En kısa bina boyu', 'Minimum building length', 25, 'm', null, '2026-12', null, KB, BD, ''],
+  ['G.Lmax', 'Yerleşim', 'En uzun bina boyu', 'Maximum building length', 220, 'm', null, '2026-12', null, KB, BD, 'İstif makinesi hareket boyu ve çevrim süresi sınırı.'],
+  ['G.Wmax', 'Yerleşim', 'En geniş bina eni', 'Maximum building width', 150, 'm', null, '2026-12', null, KB, BD, ''],
+  ['G.Amax', 'Yerleşim', 'En fazla koridor', 'Maximum aisles', 24, 'adet', null, '2026-12', null, KB, BD, ''],
+  ['G.Amax.konv', 'Yerleşim', 'En fazla koridor: konvansiyonel', 'Maximum aisles: conventional', 60, 'adet', null, '2026-12', null, KB, BD, 'Forkliftli depoda makine hareket boyu sınırı yok.'],
+  ['G.Lmax.konv', 'Yerleşim', 'En uzun bina boyu: konvansiyonel', 'Maximum building length: conventional', 150, 'm', null, '2026-12', null, KB, BD, 'Forklift yürüme mesafesi sınırı.'],
+  ['G.Wmax.konv', 'Yerleşim', 'En geniş bina eni: konvansiyonel', 'Maximum building width: conventional', 250, 'm', null, '2026-12', null, KB, BD, ''],
+  ['G.hareketOran', 'Yerleşim', 'Pik saatte hareket / konum', 'Peak-hour moves per position', 150 / 55000, 'hareket/saat/konum', null, '2026-12', null, KB, 'Referans proje: 55.000 konumda 150 hareket/saat', 'Pik hareket girilmezse kapasite × oran; küçük depoya büyük deponun hareketi yüklenmez.'],
+  ['G.amacM2', 'Yerleşim', 'Seçim ölçütü: taban m² maliyeti', 'Selection criterion: cost per m² of footprint', 400, '€/m²', null, '2026-12', null, KB, BD, 'Çözücü koridor × makine maliyeti + alan × bu değer toplamı en küçük olan düzeni seçer.'],
+  ['G.amacCift', 'Yerleşim', 'Seçim ölçütü: çift derin ek maliyeti', 'Selection criterion: double-deep extra cost', 22000, '€/koridor', null, '2026-12', null, KB, BD, 'Teleskopik çatal farkı.'],
+  ['G.onSure', 'Yerleşim', 'Montaj öncesi tasarım ve imalat süresi', 'Design and fabrication time before erection', 6, 'ay', null, '2026-12', null, KB, 'Kalibrasyon seti: 18 ay proje − 12 ay montaj', 'Toplam proje süresi = montaj süresi + bu değer.'],
+  ['G.aksAra', 'Yerleşim', 'Aks aralığı', 'Grid spacing', 5, 'm', null, '2026-12', null, KB, 'Kalibrasyon seti: 200 m boyda 40 aks', 'Aks sayısı = ⌈L ÷ aralık⌉.'],
+  ['G.hacimTon', 'Yerleşim', 'Ton başına sevkiyat hacmi', 'Shipping volume per tonne', 8000 / 5500, 'm³/t', null, '2026-12', null, KB, 'Kalibrasyon seti: 8.000 m³ ÷ 5.500 t', 'Uzun profiller araç hacmini doldurur.'],
+  ...[
+    // aile, kat aralığı m, göz boyu m, gözde konum, koridor eni m, konum derinliği m, koridor başına makine maliyeti €, varsayılan yük kg, en yüksek H m
+    ['palet', 'palet AS/RS', 'pallet AS/RS', 2.0, 2.8, 2, 1.7, 1.25, 400000, 1000, 45],
+    ['konv', 'konvansiyonel', 'conventional', 2.0, 2.8, 2, 1.9, 1.25, 60000, 1000, 14],
+    ['shuttle', 'shuttle', 'shuttle', 1.9, 1.4, 1, 1.6, 1.25, 150000, 1000, 35],
+    ['kutu', 'mini-load ve tepsi', 'mini-load and tray', 0.45, 1.4, 2, 1.0, 0.7, 200000, 50, 25],
+  ].flatMap(([a, tr, e, kat, goz, gozK, kor, derin, amac, yuk, hmax]) => [
+    [`G.kat.${a}`, 'Yerleşim', `Kat aralığı: ${tr}`, `Level pitch: ${e}`, kat, 'm', null, '2026-12', null, KB, BD, ''],
+    [`G.goz.${a}`, 'Yerleşim', `Göz boyu: ${tr}`, `Bay length: ${e}`, goz, 'm', null, '2026-12', null, KB, BD, ''],
+    [`G.gozK.${a}`, 'Yerleşim', `Gözde yan yana konum: ${tr}`, `Positions side by side per bay: ${e}`, gozK, 'adet', null, '2026-12', null, KB, BD, ''],
+    [`G.kor.${a}`, 'Yerleşim', `Koridor eni: ${tr}`, `Aisle width: ${e}`, kor, 'm', null, '2026-12', null, KB, BD, ''],
+    [`G.derin.${a}`, 'Yerleşim', `Konum derinliği: ${tr}`, `Position depth: ${e}`, derin, 'm', null, '2026-12', null, KB, BD, 'Modül eni = koridor + 2 × derinlik × konum derinliği.'],
+    [`G.amac.${a}`, 'Yerleşim', `Seçim ölçütü, koridor başına makine: ${tr}`, `Selection criterion, machinery per aisle: ${e}`, amac, '€/koridor', null, '2026-12', null, KB, BD, ''],
+    [`G.yuk.${a}`, 'Yerleşim', `Varsayılan birim yük: ${tr}`, `Default unit load: ${e}`, yuk, 'kg', null, '2026-12', null, KB, BD, 'Birim yük girilmezse.'],
+    [`G.Hmax.${a}`, 'Yerleşim', `Olağan en yüksek saçak: ${tr}`, `Usual maximum eaves height: ${e}`, hmax, 'm', null, '2026-12', null, KB, BD, 'Üstünde uyarı verilir.'],
+  ]),
+
+  // ---------------------------------------------------------------- Çelik ağırlığı (tonaj girilmezse)
+  ['C.celik.rackclad', 'Çelik ağırlığı', 'Konum başına çelik: rack-clad (40 m, 1.000 kg)', 'Steel per position: rack-clad (40 m, 1,000 kg)', 5500 / 57888, 't/konum', null, '2026-12', null, D, 'Kalibrasyon seti: 5.500 t ÷ 57.888 göz konumu', 'Raf ve bina taşıyıcısı birlikte.'],
+  ['C.celik.palet', 'Çelik ağırlığı', 'Konum başına çelik: bina içi palet rafı (40 m, 1.000 kg)', 'Steel per position: in-building pallet racking (40 m, 1,000 kg)', (5500 / 57888) * 35 / 46, 't/konum', null, '2026-12', null, KB, BD, 'Rack-clad değerinin 35/46 katı (kabuk taşıyıcısı yok).'],
+  ['C.celik.konv', 'Çelik ağırlığı', 'Konum başına çelik: konvansiyonel raf (40 m eşdeğeri)', 'Steel per position: conventional racking (40 m equivalent)', (5500 / 57888) * 35 / 46, 't/konum', null, '2026-12', null, KB, BD, ''],
+  ['C.celik.shuttle', 'Çelik ağırlığı', 'Konum başına çelik: shuttle rafı (40 m eşdeğeri)', 'Steel per position: shuttle racking (40 m equivalent)', (5500 / 57888) * 1.1, 't/konum', null, '2026-12', null, KB, BD, 'Kanal rayları nedeniyle palet rafından ağır.'],
+  ['C.celik.kutu', 'Çelik ağırlığı', 'Konum başına çelik: mini-load / tepsi (40 m, 1.000 kg eşdeğeri)', 'Steel per position: mini-load / tray (40 m, 1,000 kg equivalent)', 0.04, 't/konum', null, '2026-12', null, KB, BD, '50 kg kutuda yük üsteliyle yaklaşık 14 kg/konum.'],
+  ['C.celikHUs', 'Çelik ağırlığı', 'Çelik ağırlığının yükseklik üsteli', 'Height exponent of steel weight', 0.45, '', null, '2026-12', null, KB, BD, 'Konum başına çelik × (H ÷ 40)^üstel.'],
+  ['C.celikYukUs', 'Çelik ağırlığı', 'Çelik ağırlığının yük üsteli', 'Load exponent of steel weight', 0.35, '', null, '2026-12', null, KB, BD, '× (yük ÷ 1.000 kg)^üstel.'],
+  ['C.ssCelik', 'Çelik ağırlığı', 'Deprem rezervi: Ss başına çelik payı', 'Seismic reserve: steel share per Ss', 0.10, '1/g', null, '2026-12', null, KB, BD, 'Tasarım iddiası değil, belirsizlik rezervi: × (1 + pay × (Ss − 0,8)); 0,92–1,15 aralığında.'],
+  ['C.ssRef', 'Çelik ağırlığı', 'Kalibrasyonun Ss değeri', 'Ss of the calibration', 0.8, 'g', null, '2026-12', null, KB, 'Referans proje', ''],
+  ['C.depBag', 'Çelik ağırlığı', 'Ayak başına deprem bağlantısı (Ss = 0,8)', 'Seismic connections per upright (Ss = 0.8)', 1 / 3, 'adet/ayak', null, '2026-12', null, KB, PT, 'Ss ile doğru orantılı, 0,25–2 kat aralığında.'],
+  ['C.dep.bes', 'Çelik ağırlığı', 'Deprem modülü: 5 aksta bir için en düşük Ss', 'Seismic module: lowest Ss for every 5th bay', 0.25, 'g', null, '2026-12', null, KB, BD, 'Modül aralığı seçilmezse Ss\'den: < 0,25 yok · 0,25 beşte bir · 0,5 üçte bir · 1,0 ikide bir · 1,5 her aks.'],
+  ['C.dep.uc', 'Çelik ağırlığı', 'Deprem modülü: 3 aksta bir için en düşük Ss', 'Seismic module: lowest Ss for every 3rd bay', 0.5, 'g', null, '2026-12', null, KB, BD, ''],
+  ['C.dep.iki', 'Çelik ağırlığı', 'Deprem modülü: 2 aksta bir için en düşük Ss', 'Seismic module: lowest Ss for every 2nd bay', 1.0, 'g', null, '2026-12', null, KB, BD, ''],
+  ['C.dep.her', 'Çelik ağırlığı', 'Deprem modülü: her aks için en düşük Ss', 'Seismic module: lowest Ss for every bay', 1.5, 'g', null, '2026-12', null, KB, BD, ''],
+
+  // ---------------------------------------------------------------- Yükseklik etkisi (kalibrasyon 40 m'de; oranlar 40 m'ye göre normalize)
+  ['C.hBaz', 'Yükseklik', 'Yükseklik etkisinin başladığı saçak', 'Eaves height where the height effect starts', 16, 'm', null, '2026-12', null, KB, BD, ''],
+  ['C.hRef', 'Yükseklik', 'Kalibrasyon saçak yüksekliği', 'Calibration eaves height', 40, 'm', null, '2026-12', null, KB, 'Referans proje', 'Montaj verimi ve vinç fiyatları bu yükseklikte ölçüldü.'],
+  ['C.moH', 'Yükseklik', 'Montaj eforu: metre başına artış', 'Erection effort: increase per metre', 0.008, '1/m', null, '2026-12', null, KB, BD, 'Kişi-gün × (1 + 0,008 × max(H − 16, 0)) ÷ 40 m değeri.'],
+  ['C.veH', 'Yükseklik', 'Kule vinç: metre başına fiyat artışı', 'Tower crane: price increase per metre', 0.012, '1/m', null, '2026-12', null, KB, BD, 'Kira, kurulum ve söküm × (1 + 0,012 × max(H − 16, 0)) ÷ 40 m değeri.'],
+  ['C.sprAra', 'Yükseklik', 'Raf içi sprinkler katları arası', 'Spacing of in-rack sprinkler levels', 14, 'm', null, '2026-12', null, KB, BD, 'Sprinkler katı = ⌈H ÷ aralık⌉.'],
+
+  // ---------------------------------------------------------------- İstif makinesi fiyatı ve çevrim süresi (FEM 9.851)
+  ['C.srmEgim', 'İstif makinesi', 'Kaldırma yüksekliği metresi başına fiyat', 'Price per metre of lift height', 6800, 'EUR/m', 'EUR', '2026-12', null, KB, BD, 'Fiyat = taban + eğim × max(0, kaldırma − 10 m); kaldırma ≈ H − 2 m.'],
+  ['C.srmCift', 'İstif makinesi', 'Çift derin teleskopik çatal farkı', 'Double-deep telescopic fork premium', 22000, 'EUR/adet', 'EUR', '2026-12', null, KB, BD, ''],
+  ['C.srmYukUs', 'İstif makinesi', 'Makine fiyatının yük üsteli', 'Load exponent of machine price', 0.25, '', null, '2026-12', null, KB, BD, '× (yük ÷ 1.000 kg)^üstel.'],
+  ['C.srmSoguk', 'İstif makinesi', 'Soğuk depo makine çarpanı', 'Chilled-store machine factor', 1.06, '×', null, '2026-12', null, KB, BD, ''],
+  ['C.srmDonuk', 'İstif makinesi', 'Dondurucu depo makine çarpanı', 'Freezer machine factor', 1.18, '×', null, '2026-12', null, KB, BD, ''],
+  ['C.iklimDonuk', 'İstif makinesi', 'Dondurucu iklimlendirme çarpanı', 'Freezer refrigeration factor', 2, '×', null, '2026-12', null, KB, BD, 'RC-09 birim fiyatına; yalıtım kalınlığı ve kompresör gücü.'],
+  ['C.vx', 'İstif makinesi', 'Yürüme hızı', 'Travel speed', 2.4, 'm/s', null, '2026-12', null, KB, BD, ''],
+  ['C.ax', 'İstif makinesi', 'Yürüme ivmesi', 'Travel acceleration', 0.5, 'm/s²', null, '2026-12', null, KB, BD, ''],
+  ['C.vy', 'İstif makinesi', 'Kaldırma hızı', 'Lift speed', 0.85, 'm/s', null, '2026-12', null, KB, BD, ''],
+  ['C.ay', 'İstif makinesi', 'Kaldırma ivmesi', 'Lift acceleration', 0.4, 'm/s²', null, '2026-12', null, KB, BD, ''],
+  ['C.tf', 'İstif makinesi', 'Çatal alma / bırakma süresi', 'Fork pick / drop time', 8, 's', null, '2026-12', null, KB, BD, 'Çift derinde +C.tfCift.'],
+  ['C.tfCift', 'İstif makinesi', 'Çift derin çatal ek süresi', 'Double-deep fork extra time', 3, 's', null, '2026-12', null, KB, BD, ''],
+  ['C.kullanim', 'İstif makinesi', 'Makine kullanım oranı', 'Machine utilisation', 0.83, 'pay', null, '2026-12', null, KB, BD, 'Saatlik hareket = 2 × 3.600 ÷ çift çevrim süresi × oran.'],
+  ['C.qShuttle', 'İstif makinesi', 'Shuttle aracı saatlik hareketi', 'Shuttle vehicle moves per hour', 20, 'hareket/saat', null, '2026-12', null, KB, BD, 'Araç = max(koridor, ⌈pik hareket ÷ değer⌉).'],
+  ['C.qLift', 'İstif makinesi', 'Shuttle asansörü saatlik hareketi', 'Shuttle lift moves per hour', 60, 'hareket/saat', null, '2026-12', null, KB, BD, 'Asansör = max(koridor, ⌈pik hareket ÷ değer⌉).'],
+
+  // ---------------------------------------------------------------- Teklif kontrolleri
+  ['U.karUst', 'Tutarlılık', 'Kâr oranı üst sınırı', 'Markup upper bound', 50, '%', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Üstü yazım hatası sayılır, hesaba katılmaz.'],
+  ['U.kdvUst', 'Tutarlılık', 'KDV oranı üst sınırı', 'VAT upper bound', 30, '%', null, '2026-12', null, KB, 'Mühendislik kabulü', ''],
+  ['U.kurGun', 'Tutarlılık', 'Kurun eskimiş sayıldığı gün', 'Days after which the rate is stale', 30, 'gün', null, '2026-12', null, KB, 'Mühendislik kabulü', ''],
+  ['U.capraz', 'Tutarlılık', 'Paket çapraz kontrolü sapma sınırı', 'Package cross-check deviation bound', 1, 'pay', null, '2026-12', null, KB, BD, 'Elektrik, yazılım, test ve mühendislik grupları denetimin parametrik formülünden bu kadar saparsa uyarı.'],
+
+  // ---------------------------------------------------------------- Belirsizlik bandı (düşük ve yüksek / baz). Varsayım fiyatlı kalemlere uygulanır;
+  // kaynaklı fiyatta ±%10–15, doğrulanmış fiyatta ±%5 kullanılır. Oranlar denetimin düşük / baz / yüksek fiyat kartlarından.
+  ...[
+    ['ST', 'Çelik malzeme', 0.76, 1.31, '1.100 / 1.450 / 1.900 €/t'], ['LG', 'Nakliye ve lojistik', 0.8, 1.3, ''], ['SA', 'Saha altyapısı', 0.62, 1.81, 'radye 130 / 210 / 380 €/m²'],
+    ['MO', 'Montaj işçiliği', 0.69, 1.54, '45 / 65 / 100 €/kişi-gün'], ['VE', 'Vinç ve ekipman', 0.6, 2, '60 / 100 / 200 €/t'], ['RC', 'Bina kabuğu', 0.6, 1.6, 'çatı 45 / 75 / 120 €/m²'],
+    ['MK', 'Mekanik ve otomasyon', 0.7, 1.45, 'konveyör 1.500 / 2.300 / 3.500 €/m'], ['EL', 'Elektrik', 0.8, 1.4, ''], ['YZ', 'Yazılım', 0.8, 1.5, ''], ['YG', 'Yangın', 0.57, 2, '40 / 70 / 140 €/m²'],
+    ['TD', 'Test ve devreye alma', 0.8, 1.4, ''], ['MH', 'Mühendislik', 0.8, 1.4, ''], ['SG', 'Şantiye giderleri', 0.57, 1.67, '12 / 21 / 35 €/kişi-gün'], ['TS', 'Teslim sonrası', 0.8, 1.5, ''],
+  ].flatMap(([g, ad, alt, ust, kart]) => [
+    [`B.${g}.alt`, 'Belirsizlik bandı', `${ad}: düşük / baz`, `${g}: low / base`, alt, '×', null, '2026-12', null, KB, BD, kart ? `Kart: ${kart}.` : 'Kart yok; genel aralık.'],
+    [`B.${g}.ust`, 'Belirsizlik bandı', `${ad}: yüksek / baz`, `${g}: high / base`, ust, '×', null, '2026-12', null, KB, BD, ''],
+  ]),
+  ['B.D', 'Belirsizlik bandı', 'Doğrulanmış fiyat sapması', 'Verified price deviation', 0.05, '±', null, '2026-12', null, KB, BD, 'Fatura, puantaj ya da sözleşmeli teklif.'],
+  ['B.K', 'Belirsizlik bandı', 'Kaynaklı fiyat sapması', 'Sourced price deviation', 0.12, '±', null, '2026-12', null, KB, BD, 'Piyasa araştırması, katalog, yasal oran.'],
 
   // ---------------------------------------------------------------- Finansal
   ['N.damga', 'Finansal', 'Sözleşme damga vergisi', 'Contract stamp duty', 0.948, '%', null, '2026-12', null, K, '488 sayılı Damga Vergisi Kanunu, (1) sayılı tablo; ' + M("Parametreler (Fiziksel)!F24"), 'Binde 9,48.'],
@@ -140,7 +241,6 @@ export const KABULLER = [
 // ---------------------------------------------------------------- Referans proje: eksik kalan fiyat, oran ve girdiler
 // Referans proje tam bir örnek olsun diye kütüphanede fiyatı olmayan her kaleme piyasa tahmini eklendi (Aralık 2026).
 // Hepsi KABUL durumundadır: kendi teklif veya faturanızla değiştirin. EUR fiyatlar endekslenmez; TL fiyatlar TÜİK endeksiyle güncellenir.
-const PT = 'Piyasa araştırması ve benzer proje teklifleri, Ara 2026 (referans proje tahmini)';
 const RF = (kod, grup, ad, en, deger, birim, pb, endeks, aciklama = '') => [`R.${kod}`, grup, ad, en, deger, birim, pb, '2026-12', endeks, KB, PT, aciklama];
 // baz verilirse değer o proje faktörüyle çarpılır (ör. koridor başına 120 m busbar), böylece proje büyüdükçe girdi de büyür
 const RX = (kod, key, ad, en, deger, birim, aciklama = '', baz = null) => [`X.${kod}.${key}`, 'Referans girdiler', ad, en, deger, birim, null, '2026-12', null, KB, PT, aciklama, baz];
@@ -149,27 +249,17 @@ export const REFERANS_EK = [
   // Referans projenin kendisi (proje faktörleri boşken kullanılır)
   RP('depoTipi', 'Depo tipi', 'Warehouse type', 'rackclad', '', 'Palet AS/RS, rack-clad (raf binayı taşır, 40 m).'),
   RP('form', 'Bina formu', 'Building shape', 'dik', '', 'Dikdörtgen.'),
-  RP('deprem', 'Deprem modül aralığı', 'Seismic module spacing', 'uc', '', '3 aksta bir.'),
   RP('vardiyaProfil', 'Vardiya profili', 'Shift profile', 'cift', '', 'Çift vardiya, Pazar ve ek saat.'),
-  RP('tonaj', 'Toplam çelik tonajı', 'Total steel tonnage', 5500, 'ton'),
-  RP('koridor', 'Koridor sayısı', 'Aisles', 6, 'adet', 'Koridor başına yaklaşık 917 t.'),
-  RP('palet', 'Palet pozisyonu', 'Pallet positions', 55000, 'adet', 'Ton başına 10 palet.'),
-  RP('L', 'Bina dış boyu', 'Building length', 200, 'm'),
-  RP('W', 'Bina dış eni', 'Building width', 60, 'm'),
-  RP('H', 'Saçak yüksekliği', 'Eaves height', 40, 'm'),
-  RP('aks', 'Aks sayısı', 'Grid lines', 40, 'adet', '200 m boyda 5 m aks aralığı.'),
-  RP('ayak', 'Raf ayağı sayısı', 'Uprights', 3000, 'adet'),
+  RP('palet', 'Kapasite', 'Capacity', 55000, 'adet', 'Palet konumu. Koridor, boy, en, kat, tonaj ve ayak sayısı bundan türetilir.'),
+  RP('H', 'Saçak yüksekliği', 'Eaves height', 40, 'm', 'Kat sayısı, çelik ağırlığı, istif makinesi fiyatı, montaj ve vinç eforu bundan türetilir.'),
   RP('ankrajAyak', 'Ayak başına ankraj', 'Anchors per upright', 2, 'adet'),
-  RP('ss', 'Ss spektral ivme', 'Ss spectral acceleration', 0.8, 'g', 'Orta–yüksek deprem bölgesi.'),
-  RP('hacim', 'Sevkiyat hacmi', 'Shipping volume', 8000, 'm³', 'Uzun profiller için.'),
-  RP('projeSure', 'Toplam proje süresi', 'Total project duration', 18, 'ay', 'Tasarım, imalat, montaj ve devreye alma.'),
+  RP('ss', 'Ss spektral ivme', 'Ss spectral acceleration', 0.8, 'g', 'Orta–yüksek deprem bölgesi. Deprem modül aralığı, deprem bağlantısı ve çelik payı bundan türetilir.'),
+  RP('sicaklik', 'Depo sıcaklığı', 'Storage temperature', 'ortam', '', 'Ortam sıcaklığı.'),
 
   // Satır girdileri
   RX('ST-01', 'fire', 'Kesim firesi', 'Cutting scrap', 3, '%'),
   RX('ST-03', 'pay', 'Yüzey işlemi uygulanan pay', 'Share receiving surface treatment', 100, '%', 'Pregalvaniz; tüm tonaj.'),
   RX('ST-04', 'oran', 'Ton başına bağlantı (cıvata seti)', 'Bolt sets per tonne', 70, 'adet/ton'),
-  RX('ST-05.2', 'adet', 'Deprem bağlantısı (ayak başına)', 'Seismic connections (per upright)', 1 / 3, 'adet/ayak', 'Yaklaşık her üç ayağa bir.', 'ayak'),
-  RX('ST-05.3', 'adet', 'Ray konsolu (koridor başına)', 'Rail brackets (per aisle)', 100, 'adet/koridor', 'Üst rayda yaklaşık 2,4 m aralık.', 'koridor'),
   RX('LG-01', 'kap', 'Araç kapasitesi', 'Vehicle capacity', 24, 'ton'),
   RX('LG-01', 'hacim', 'Araç hacmi', 'Vehicle volume', 90, 'm³'),
   RX('LG-05', 'n', 'Ekipman sevkiyatı', 'Equipment shipments', 12, 'sefer', 'İstif makinesi, konveyör ve panolar.'),
@@ -180,15 +270,13 @@ export const REFERANS_EK = [
   RX('RC-06', 'adet', 'Kapı adedi', 'Doors', 6, 'adet'),
   RX('RC-07', 'adet', 'Duman tahliye kapağı', 'Smoke vents', 12, 'adet'),
   RX('RC-08', 'adet', 'Rampa adedi', 'Loading docks', 4, 'adet'),
-  RX('MK-03', 'm', 'Busbar (koridor başına)', 'Busbar (per aisle)', 120, 'm/koridor', '', 'koridor'),
   RX('MK-04', 'm', 'Konveyör (koridor başına)', 'Conveyor (per aisle)', 50, 'm/koridor', '', 'koridor'),
-  RX('MK-05', 'adet', 'Transfer aracı / asansör', 'Transfer cars / lifts', 2, 'adet'),
   RX('MK-06', 'adet', 'P&D istasyonu (koridor başına)', 'P&D stations (per aisle)', 2, 'adet/koridor', 'Giriş ve çıkış.', 'koridor'),
   RX('MK-07', 'adet', 'Kontur kontrol istasyonu', 'Profile check stations', 2, 'adet'),
   RX('EL-01', 'adet', 'OG pano ve trafo', 'MV panel and transformer', 1, 'adet'),
-  RX('EL-02', 'adet', 'AG pano', 'LV panels', 8, 'adet'),
-  RX('EL-03', 'm', 'Kablo tavası (koridor başına)', 'Cable tray (per aisle)', 420, 'm/koridor', '', 'koridor'),
-  RX('EL-04', 'm', 'Saha kablolaması (koridor başına)', 'Field cabling (per aisle)', 2000, 'm/koridor', '', 'koridor'),
+  RX('EL-02', 'adet', 'AG pano (koridor başına)', 'LV panels (per aisle)', 8 / 6, 'adet/koridor', 'Koridor başına bir makine panosu + ortak dağıtım.', 'koridor'),
+  RX('EL-03', 'm', 'Kablo tavası (koridor boyu metresi başına)', 'Cable tray (per metre of aisle)', 2520 / 1128, 'm/m', 'Raf hattı boyunca iki tava + koridor başı; koridor boyuyla büyür.', 'd.korUzun'),
+  RX('EL-04', 'm', 'Saha kablolaması (koridor boyu metresi başına)', 'Field cabling (per metre of aisle)', 12000 / 1128, 'm/m', 'Güç ve kontrol kabloları; koridor boyuyla büyür.', 'd.korUzun'),
   RX('EL-07', 'adet', 'UPS / jeneratör', 'UPS / generator', 1, 'adet'),
   RX('MH-05', 'kisi', 'Süpervizör', 'Supervisors', 1, 'kişi'),
   RX('SG-03', 'n', 'Servis aracı', 'Shuttle vehicles', 3, 'adet'),
@@ -221,27 +309,30 @@ export const REFERANS_EK = [
   RF('SA-05.1', 'Referans fiyatlar', 'Grout malzemesi', 'Grout material', 4, 'EUR/ayak', 'EUR', null),
   RF('SA-05.2', 'Referans fiyatlar', 'Grout işçiliği', 'Grouting labour', 250, 'TL/ayak', 'TL', 'KARMA', 'Referans projede grout MO-04 ekibinde; kalem kapalı.'),
   RF('SA-06', 'Referans fiyatlar', 'Zemin etüdü ve plaka yükleme', 'Soil survey and plate load test', 350000, 'TL/paket', 'TL', 'GENEL'),
-  RF('SA-07', 'Referans fiyatlar', 'Radye / zemin betonu', 'Raft / floor slab', 3500, 'TL/m²', 'TL', '23.63'),
+  RF('SA-07', 'Referans fiyatlar', 'Rack-clad radye temel', 'Rack-clad raft foundation', 210 * 55, 'TL/m²', 'TL', '23.63', 'Raf binayı taşıdığı için ağır radye. Kart: 130 / 210 / 380 €/m² (55 ₺/€).'),
   // İşçilik ve ekipman
   RF('MO-06', 'Referans fiyatlar', 'Montaj şefi / formen', 'Erection manager / foreman', 110000, 'TL/kişi-ay', 'TL', 'KARMA'),
   RF('VE-04', 'Referans fiyatlar', 'Mobil vinç (50 t, operatörlü)', 'Mobile crane (50 t, with operator)', 30000, 'TL/gün', 'TL', 'GENEL'),
   RF('VE-05', 'Referans fiyatlar', 'Manlift kirası', 'Aerial platform rental', 45000, 'TL/adet-ay', 'TL', 'GENEL'),
   // Rack-clad kabuk
-  RF('RC-01', 'Referans fiyatlar', 'Çatı sandviç paneli', 'Roof sandwich panel', 38, 'EUR/m²', 'EUR', null),
-  RF('RC-02', 'Referans fiyatlar', 'Cephe sandviç paneli', 'Wall sandwich panel', 42, 'EUR/m²', 'EUR', null),
+  RF('RC-01', 'Referans fiyatlar', 'Çatı sandviç paneli (montajlı)', 'Roof sandwich panel (installed)', 75, 'EUR/m²', 'EUR', null, 'Kart: 45 / 75 / 120 €/m².'),
+  RF('RC-02', 'Referans fiyatlar', 'Cephe sandviç paneli (montajlı)', 'Wall sandwich panel (installed)', 80, 'EUR/m²', 'EUR', null, 'Kart: 50 / 80 / 130 €/m².'),
   RF('RC-03', 'Referans fiyatlar', 'İlave yalıtım', 'Additional insulation', 8, 'EUR/m²', 'EUR', null),
   RF('RC-04', 'Referans fiyatlar', 'Oluk ve yağmur iniş', 'Gutter and downpipe', 900, 'TL/m', 'TL', 'GENEL'),
   RF('RC-05', 'Referans fiyatlar', 'LED aydınlatma', 'LED lighting', 600, 'TL/m²', 'TL', 'GENEL'),
   RF('RC-06', 'Referans fiyatlar', 'Seksiyonel / yangın kapısı', 'Sectional / fire door', 9000, 'EUR/adet', 'EUR', null),
   RF('RC-07', 'Referans fiyatlar', 'Duman tahliye kapağı', 'Smoke vent', 2500, 'EUR/adet', 'EUR', null),
   RF('RC-08', 'Referans fiyatlar', 'Rampa ve dock ekipmanı', 'Dock leveller and shelter', 6500, 'EUR/adet', 'EUR', null),
-  RF('RC-09', 'Referans fiyatlar', 'İklimlendirme', 'Climate control', 6, 'EUR/m³', 'EUR', null),
+  RF('RC-09', 'Referans fiyatlar', 'İklimlendirme / soğutma', 'Climate control / refrigeration', 12, 'EUR/m³', 'EUR', null, 'Soğuk depo için. Dondurucuda C.iklimDonuk ile çarpılır. Kart: 6 / 12 / 28 €/m³.'),
   // Mekanik ve otomasyon
-  RF('MK-01', 'Referans fiyatlar', 'İstif makinesi (40 m, tek palet)', 'Stacker crane (40 m, single pallet)', 380000, 'EUR/adet', 'EUR', null),
-  RF('MK-02', 'Referans fiyatlar', 'İstif makinesi rayı ve bağlantıları', 'Crane rail and fixings', 45, 'EUR/m', 'EUR', null),
-  RF('MK-03', 'Referans fiyatlar', 'Busbar', 'Busbar', 55, 'EUR/m', 'EUR', null),
-  RF('MK-04', 'Referans fiyatlar', 'Palet konveyörü', 'Pallet conveyor', 1800, 'EUR/m', 'EUR', null),
-  RF('MK-05', 'Referans fiyatlar', 'Transfer aracı / asansör', 'Transfer car / lift', 60000, 'EUR/adet', 'EUR', null),
+  RF('MK-01', 'Referans fiyatlar', 'İstif makinesi, 10 m kaldırma yüksekliğinde taban fiyat', 'Stacker crane, base price at 10 m lift height', 180000, 'EUR/adet', 'EUR', null, 'Yüksekliğe, yüke, raf derinliğine ve sıcaklığa göre C.srm* kabulleriyle büyür: 40 m saçakta yaklaşık 370.000 €. Kart: 150.000 / 180.000 / 240.000 €.'),
+  RF('MK-02', 'Referans fiyatlar', 'İstif makinesi alt ray + üst kılavuz (ortalama)', 'Crane bottom rail + top guide (average)', 95, 'EUR/m', 'EUR', null, 'Alt ray 115 €/m ile üst kılavuz 75 €/m ortalaması; metraj iki ray × koridor hareket boyu.'),
+  RF('MK-03', 'Referans fiyatlar', 'Busbar', 'Busbar', 65, 'EUR/m', 'EUR', null, 'Kart: 40 / 65 / 120 €/m.'),
+  RF('MK-04', 'Referans fiyatlar', 'Palet konveyörü', 'Pallet conveyor', 2300, 'EUR/m', 'EUR', null, 'Kart: 1.500 / 2.300 / 3.500 €/m.'),
+  RF('MK-05', 'Referans fiyatlar', 'Transfer aracı', 'Transfer car', 90000, 'EUR/adet', 'EUR', null, 'Yalnız koridor değiştiren makinede. Kart: 40.000 / 90.000 / 160.000 €.'),
+  RF('MK-05.lift', 'Referans fiyatlar', 'Shuttle asansörü (lift)', 'Shuttle lift', 110000, 'EUR/adet', 'EUR', null, 'Shuttle depoda koridor başına. Kart: 70.000 / 110.000 / 200.000 €.'),
+  RF('MK-09.shuttle', 'Referans fiyatlar', 'Palet shuttle aracı', 'Pallet shuttle vehicle', 35000, 'EUR/adet', 'EUR', null, 'Kart: 20.000 / 35.000 / 60.000 €.'),
+  RF('MK-09.kutu', 'Referans fiyatlar', 'Mini-load / tepsi istif makinesi (yaklaşık 20 m)', 'Mini-load / tray crane (about 20 m)', 140000, 'EUR/adet', 'EUR', null, 'Piyasa tahmini; kesin bedel için tedarikçi teklifi girin.'),
   RF('MK-06', 'Referans fiyatlar', 'P&D istasyonu', 'P&D station', 12000, 'EUR/adet', 'EUR', null),
   RF('MK-07', 'Referans fiyatlar', 'Palet kontur kontrolü', 'Pallet profile check', 25000, 'EUR/adet', 'EUR', null),
   RF('MK-08', 'Referans fiyatlar', 'Bakım alanı, çit, merdiven', 'Maintenance area, fencing, ladders', 15000, 'EUR/koridor', 'EUR', null),
@@ -260,8 +351,8 @@ export const REFERANS_EK = [
   RF('YZ-04', 'Referans fiyatlar', 'ERP entegrasyonu', 'ERP integration', 60000, 'EUR/paket', 'EUR', null),
   RF('YZ-05', 'Referans fiyatlar', 'Sunucu, ağ, el terminali', 'Servers, network, handhelds', 45000, 'EUR/paket', 'EUR', null),
   // Yangın
-  RF('YG-01', 'Referans fiyatlar', 'Yangın algılama', 'Fire detection', 6, 'EUR/m²', 'EUR', null),
-  RF('YG-02', 'Referans fiyatlar', 'Raf içi sprinkler', 'In-rack sprinklers', 45, 'EUR/m²', 'EUR', null),
+  RF('YG-01', 'Referans fiyatlar', 'Yangın algılama', 'Fire detection', 8, 'EUR/m²', 'EUR', null, 'Kart: 4 / 8 / 16 €/m².'),
+  RF('YG-02', 'Referans fiyatlar', 'Raf içi sprinkler (bir sprinkler katı)', 'In-rack sprinklers (one sprinkler level)', 15, 'EUR/m²·kat', 'EUR', null, '40 m saçakta 3 sprinkler katı × 15 = 45 €/m². Kat sayısı ⌈H ÷ C.sprAra⌉.'),
   RF('YG-03', 'Referans fiyatlar', 'Tavan ESFR', 'Ceiling ESFR', 22, 'EUR/m²', 'EUR', null),
   RF('YG-04', 'Referans fiyatlar', 'Oksijen azaltma', 'Oxygen reduction', 4, 'EUR/m³', 'EUR', null),
   RF('YG-05', 'Referans fiyatlar', 'Yangın suyu deposu ve pompa', 'Fire water tank and pumps', 8500000, 'TL/paket', 'TL', 'GENEL'),

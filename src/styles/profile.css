@@ -255,14 +255,14 @@
 @media (hover: hover) { .lgx-c:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--acc) 40%, var(--rule)); box-shadow: 0 28px 54px -40px color-mix(in srgb, var(--acc) 80%, transparent) } .lgx-c:hover .lgx-wm { transform: translateX(-10px) } }
 .lgx-wm { position: absolute; z-index: -1; right: -6px; bottom: -14px; font: 800 clamp(64px, 7vw, 104px)/1 var(--display); font-stretch: 112%; letter-spacing: -.03em; white-space: nowrap; color: color-mix(in srgb, var(--ink) 5%, transparent); transition: transform 1.4s var(--ease), opacity 1s var(--ease); pointer-events: none; user-select: none }
 .lgx-c:not(.big) .lgx-wm { font-size: clamp(52px, 5vw, 76px) }
-.lgx-wm:lang(ar) { font-family: 'Plex Arabic', var(--display); right: auto; left: 12px }
+.lgx-wm:lang(ar) { font-family: 'Plex Arabic Dil', 'Plex Arabic', var(--display); right: auto; left: 12px }
 .js .lgx-c.pre .lgx-wm { transform: translateX(40px); opacity: 0 }
 .lgx-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px }
 .lgx-code { font: 800 13px/1 var(--mono); letter-spacing: .1em; padding: 7px 9px; border-radius: 8px; color: var(--paper); background: var(--ink) }
 .lgx-lv { font: 700 12px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--acc-ink); text-align: end }
 .lgx-c h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.1; font-stretch: 108% }
 .lgx-nat { font: 500 13px var(--mono); color: var(--ink-2); letter-spacing: .02em }
-.lgx-nat:lang(ar) { font-family: 'Plex Arabic', var(--body); font-size: 15px }
+.lgx-nat:lang(ar) { font-family: 'Plex Arabic Dil', 'Plex Arabic', var(--body); font-size: 15px }
 .lgx-m { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 4px; margin-top: auto; padding-top: 22px; max-width: 320px }
 .lgx-m i { height: 6px; border-radius: 3px; background: var(--rule); position: relative; overflow: hidden }
 .lgx-m i.f::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(90deg, var(--acc), color-mix(in srgb, var(--acc) 40%, var(--num))); transform-origin: left; transition: transform .45s var(--ease) calc(var(--rd, 0s) + .3s + var(--k) * .07s) }

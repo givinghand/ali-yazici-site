@@ -4,6 +4,7 @@
 // Mobilde de sahne ekranı kaplar ve sabitlenir; kelimeler kaydırdıkça sırayla akar.
 // "prefers-reduced-motion" açıkken düz metin kalır.
 
+import { kaydirinca, iste, birak, simdi, degisken } from './kare';
 type Clean = () => void;
 const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const ease = (k: number) => 1 - Math.pow(1 - clamp(k), 3);
@@ -206,17 +207,21 @@ function run(sec: HTMLElement): Clean {
   sec.classList.add('fly-on');
   const fx = field(cv, (cv.dataset.tags || '').split(/\s+/).filter(Boolean), mobile());
 
-  let visible = false, raf = 0, lastY = scrollY, curAct = -1, smP = -1;
+  let visible = false, lastY = scrollY, curAct = -1, smP = -1, yazilan = -1, kaydi = false;
   // Kaydırma hedefe doğrudan atlamaz: her karede yumuşakça yaklaşır (pürüzsüz, sarsıntısız)
   const glide = (cur: number, tgt: number) => (cur < 0 || Math.abs(tgt - cur) < 0.0005 ? tgt : cur + (tgt - cur) * 0.12);
   const setNums = (L: Line, k: number) => L.nums.forEach((m) => { const s = fmtNum(m, ease(k)); if (s !== m.last) { m.el.textContent = s; m.last = s; } });
 
   const layout = () => {
-    const vh = innerHeight, R = sec.getBoundingClientRect();
+    const vh = innerHeight, R = sec.getBoundingClientRect(), adim = kaydi ? 2 : 1;
+    kaydi = false;
     // Sahneye girerken ilk satır toplanmaya başlar; sabit kaldığı sürede üç perde
     const lead = vh * 0.15;
-    smP = glide(smP, clamp((lead - R.top) / (R.height - vh + lead)));
+    for (let i = 0; i < adim; i++) smP = glide(smP, clamp((lead - R.top) / (R.height - vh + lead)));
     const P = smP;
+    if (P === yazilan) return;   // ilerleme değişmediyse yazacak bir şey yok
+    yazilan = P;
+    return () => {
     const seg = P * n;
     let act = 0;
     lines.forEach((L, i) => {
@@ -226,39 +231,40 @@ function run(sec: HTMLElement): Clean {
       const v = clamp((u + 0.3) / 0.3) * (1 - x);
       const grow = 0.82 + 0.18 * a + clamp((u - 0.42) / 0.36) * 0.07;
       const sc = grow * (1 + x * 0.28);
-      const s = L.el.style;
-      s.setProperty('--a', a.toFixed(3));
-      s.setProperty('--v', v.toFixed(3));
-      s.setProperty('--sc', sc.toFixed(3));
-      s.setProperty('--bl', (x * 10).toFixed(1) + 'px');
-      s.setProperty('--y', ((1 - a) * 4 - x * 7).toFixed(2) + 'vh');
+      degisken(L.el, '--a', a.toFixed(3));
+      degisken(L.el, '--v', v.toFixed(3));
+      degisken(L.el, '--sc', sc.toFixed(3));
+      degisken(L.el, '--bl', (x * 10).toFixed(1) + 'px');
+      degisken(L.el, '--y', ((1 - a) * 4 - x * 7).toFixed(2) + 'vh');
       L.el.classList.toggle('live', v > 0.02);
       setNums(L, clamp(u / 0.5));
       if (u >= -0.05) act = i;
-      ticks[i]?.style.setProperty('--f', clamp(u).toFixed(3));
+      degisken(ticks[i], '--f', clamp(u).toFixed(3));
     });
     if (act !== curAct) { curAct = act; fx.setAct(act); if (hud) hud.textContent = String(act + 1).padStart(2, '0'); }
+    };
   };
 
-  const loop = (t: number) => { raf = 0; if (!visible) return; layout(); fx.frame(t); raf = requestAnimationFrame(loop); };
+  const loop = (t: number) => { if (!visible) return; const yaz = layout(); iste(loop); return () => { yaz?.(); fx.frame(t); }; };
   const onScroll = () => {
     const dy = scrollY - lastY; lastY = scrollY;
-    if (visible) fx.kick(clamp(dy / 160, -0.5, 0.5));
-    layout();
+    if (!visible) return layout();
+    kaydi = true;   // kaydırılan karede yumuşatma iki adım ilerler
+    fx.kick(clamp(dy / 160, -0.5, 0.5));
   };
   const onMove = (e: PointerEvent) => fx.mouse(e.clientX / innerWidth - 0.5, e.clientY / innerHeight - 0.5);
-  const onResize = () => { fx.size(); layout(); };
+  const onResize = () => { fx.size(); yazilan = -1; simdi(layout); };
   const io = new IntersectionObserver(([e]) => {
     visible = e.isIntersecting;
-    if (visible && !raf) raf = requestAnimationFrame(loop);
+    if (visible) iste(loop);
   });
   io.observe(sec);
-  layout();
-  addEventListener('scroll', onScroll, { passive: true });
+  simdi(layout);
+  const off = kaydirinca(onScroll, false);
   addEventListener('resize', onResize);
   sec.addEventListener('pointermove', onMove);
   return () => {
-    io.disconnect(); cancelAnimationFrame(raf);
-    removeEventListener('scroll', onScroll); removeEventListener('resize', onResize); sec.removeEventListener('pointermove', onMove);
+    io.disconnect(); birak(loop); off();
+    removeEventListener('resize', onResize); sec.removeEventListener('pointermove', onMove);
   };
 }

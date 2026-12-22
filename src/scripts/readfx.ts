@@ -8,6 +8,8 @@
 // - calcFx(): hesap araçlarında çubukların eski genişlikten yenisine akması, değişim rozeti,
 //   girdi satırında kısa iz. Hepsi "prefers-reduced-motion" tercihine uyar.
 
+import { kaydirinca, simdi } from './kare';
+
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const loc = () => (document.documentElement.lang === 'tr' ? 'tr-TR' : 'en-GB');
@@ -210,20 +212,20 @@ export function readMeter(): Clean {
   const fg = el.querySelector<SVGCircleElement>('.rm-fg')!;
   const n = el.querySelector<HTMLElement>('.rm-n')!;
   const s = el.querySelector<HTMLElement>('.rm-s')!;
-  let raf = 0, lastTxt = '', lastSec = -1, shown = false, done = false;
+  let lastTxt = '', lastSec = -1, shown = false, done = false;
   const f = () => {
-    raf = 0;
     const r = body.getBoundingClientRect();
     const p = Math.min(1, Math.max(0, (innerHeight * 0.55 - r.top) / r.height));
     const show = r.top < innerHeight * 0.4 && r.bottom > innerHeight * 0.2;
+    let sec = 0;
+    hs.forEach((h, i) => { if (h.getBoundingClientRect().top < innerHeight * 0.45) sec = i + 1; });
+    return () => {
     if (show !== shown) { shown = show; el.classList.toggle('show', show); }
     fg.style.strokeDashoffset = (C * (1 - p)).toFixed(2);
     const fin = p > 0.97;
     if (fin !== done) { done = fin; el.classList.toggle('fin', fin); }
     const left = Math.max(1, Math.ceil(mins * (1 - p)));
     const txt = fin ? (tr ? 'Okundu' : 'Done') : `${left} ${tr ? 'dk' : 'min'}`;
-    let sec = 0;
-    hs.forEach((h, i) => { if (h.getBoundingClientRect().top < innerHeight * 0.45) sec = i + 1; });
     if (txt !== lastTxt) {
       lastTxt = txt;
       n.textContent = txt;
@@ -233,13 +235,12 @@ export function readMeter(): Clean {
       lastSec = sec;
       s.textContent = fin ? '' : hs.length ? `${tr ? 'bölüm' : 'section'} ${Math.max(1, sec)}/${hs.length}` : (tr ? 'kaldı' : 'left');
     }
+    };
   };
-  const on = () => { if (!raf) raf = requestAnimationFrame(f); };
   el.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce() ? 'auto' : 'smooth' }));
-  f();
-  addEventListener('scroll', on, { passive: true });
-  addEventListener('resize', on);
-  return () => { removeEventListener('scroll', on); removeEventListener('resize', on); el.remove(); };
+  simdi(f);
+  const off = kaydirinca(f);
+  return () => { off(); el.remove(); };
 }
 
 // ------------------------------------------------------------------ hesap araçları

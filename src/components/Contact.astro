@@ -5,6 +5,7 @@ const { lang = 'tr' } = Astro.props as { lang?: Lang };
 const T = tt(lang);
 ---
 <section class="band contact" id="contact">
+  <i class="ct-i ct-1" aria-hidden="true"></i><i class="ct-i ct-2" aria-hidden="true"></i>
   <div class="wrap">
     <p class="kicker">{T('İletişim', 'Contact')}</p>
     <div class="row">

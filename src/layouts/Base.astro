@@ -14,6 +14,8 @@ import '../styles/listen.css';
 import '../styles/profile.css';
 import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
 import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
+import archivoTrUrl from '../assets/fonts/archivo-500-900-tr.woff2?url';
+import interTrUrl from '../assets/fonts/inter-var-tr.woff2?url';
 import { cv, EMAIL, LINKEDIN, PUBLIC_SITE, PERSON_ID, SAME_AS } from '../data/site';
 import { NAME, FULL_NAME, NAME_VARIANTS, NAME_PARTS, PHOTO } from '../data/person';
 import { alternates, home, about, href, cvPdf, langInfo, LANGS, tt, isX, type Lang } from '../i18n';
@@ -137,6 +139,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="preload" href={archivoUrl} as="font" type="font/woff2" crossorigin />
   <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
+  {lang === 'tr' && [archivoTrUrl, interTrUrl].map((u) => <link rel="preload" href={u} as="font" type="font/woff2" crossorigin />)}
   <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebSite', '@id': PUBLIC_SITE + '/#website', url: PUBLIC_SITE + '/', name: NAME, alternateName: [FULL_NAME, 'alikyazici.com'], inLanguage: LANGS.map((x) => x.locale), publisher: { '@id': PERSON_ID }, author: { '@id': PERSON_ID } },
     { '@type': 'Person', '@id': PERSON_ID, name: FULL_NAME, alternateName: NAME_VARIANTS, ...NAME_PARTS, jobTitle: t.title, description: t.tagline, url: PUBLIC_SITE + '/', image: { '@type': 'ImageObject', url: PUBLIC_SITE + PHOTO, width: 800, height: 800, caption: FULL_NAME },

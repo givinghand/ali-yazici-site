@@ -53,7 +53,8 @@ export default defineConfig({
       if (process.env.I18N_REPORT) fs.writeFileSync('i18n-eksik.txt', m.sort().join('\n') + '\n');
     } },
   }, sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)), serialize: (item) => { const k = Object.keys(LASTMOD).find((u) => (u.startsWith('http') ? item.url === u : item.url.endsWith(u))); if (k) item.lastmod = LASTMOD[k]; else item.lastmod = altGuncel(item.url); const l = dilKarsiliklari(item.url); if (l.length > 1) item.links = l; return item; } })],
-  vite: { define: { 'import.meta.env.PUBLIC_GOATCOUNTER': JSON.stringify(GC) } },
+  // Yazı tipleri CSS'e gömülmez: güvenlik politikası (font-src 'self') data: adresli yazı tipini engeller
+  vite: { build: { assetsInlineLimit: (f) => (f.endsWith('.woff2') ? false : undefined) }, define: { 'import.meta.env.PUBLIC_GOATCOUNTER': JSON.stringify(GC) } },
   markdown: { shikiConfig: { theme: 'github-dark-dimmed' } },
   security: {
     // İçerik Güvenlik Politikası: Astro, sayfadaki betik ve stillerin özetlerini (hash) hesaplayıp

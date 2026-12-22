@@ -3,6 +3,7 @@
 // Hepsi "prefers-reduced-motion" tercihine uyar ve sayfa geçişlerinde temizlenir.
 
 import { sivi } from './sivi';
+import { kaydirinca, iste, birak, simdi } from './kare';
 
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -65,7 +66,7 @@ export function split(): Clean {
 export function marquee(): Clean {
   const ms = [...document.querySelectorAll<HTMLElement>('.marquee')];
   if (!ms.length || reduce()) return () => {};
-  let last = scrollY, vel = 0, raf = 0, t0 = performance.now();
+  let last = scrollY, vel = 0, t0 = performance.now();
   const st = ms.map((m) => ({ m, track: m.firstElementChild as HTMLElement, x: 0, dir: m.dataset.dir === 'r' ? 1 : -1, hover: false }));
   st.forEach((s) => {
     s.m.classList.add('jsm');
@@ -73,15 +74,16 @@ export function marquee(): Clean {
     s.m.addEventListener('pointerleave', () => (s.hover = false));
   });
   const vis = new Set<HTMLElement>();
-  const io = new IntersectionObserver((es) => es.forEach((e) => (e.isIntersecting ? vis.add(e.target as HTMLElement) : vis.delete(e.target as HTMLElement))));
+  const io = new IntersectionObserver((es) => { es.forEach((e) => (e.isIntersecting ? vis.add(e.target as HTMLElement) : vis.delete(e.target as HTMLElement))); if (vis.size) iste(loop); });
   ms.forEach((m) => io.observe(m));
   const loop = (t: number) => {
     const dt = Math.min(64, t - t0); t0 = t;
     const dy = scrollY - last; last = scrollY;
     vel += (dy - vel) * 0.12;
-    st.forEach((s) => {
-      if (!vis.has(s.m)) return;
-      const half = s.track.scrollWidth / 2;
+    const acik = st.filter((s) => vis.has(s.m)).map((s) => ({ s, half: s.track.scrollWidth / 2 }));
+    // Ekranda şerit yoksa ve kaydırma durduysa döngü uyur; görününce ya da kaydırınca yeniden başlar
+    if (vis.size || Math.abs(vel) > 0.01) iste(loop);
+    return () => acik.forEach(({ s, half }) => {
       const boost = Math.min(14, Math.abs(vel) * 0.9);
       const sgn = vel < -0.5 ? -1 : 1;
       const speed = s.hover ? 0.15 : (0.6 + boost) * sgn;
@@ -90,10 +92,10 @@ export function marquee(): Clean {
       if (s.x > 0) s.x -= half;
       s.track.style.transform = `translate3d(${s.x}px,0,0) skewX(${Math.max(-8, Math.min(8, -vel * 0.35 * s.dir))}deg)`;
     });
-    raf = requestAnimationFrame(loop);
   };
-  raf = requestAnimationFrame(loop);
-  return () => { cancelAnimationFrame(raf); io.disconnect(); };
+  const off = kaydirinca(loop, false);
+  iste(loop);
+  return () => { off(); birak(loop); io.disconnect(); };
 }
 
 // ------------------------------------------------------------------ imleç halkası (yalnızca fare)
@@ -106,10 +108,11 @@ let ambBuilt = false;
 export function ambient() {
   if (ambBuilt || !fine() || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   ambBuilt = true;
-  let x = innerWidth / 2, y = innerHeight / 2, gx = x, gy = y, lx = x, ly = y, raf = 0, idle = 0;
+  let x = innerWidth / 2, y = innerHeight / 2, gx = x, gy = y, lx = x, ly = y, raf = 0, idle = 0, acik = false, son = -1e4;
   const tick = () => {
     const amb = document.querySelector<HTMLElement>('.amb');
-    if (!amb) { raf = 0; return; }
+    // İmleç sayfada değilken (ve sönme geçişi bitince) ışık ile büyüteç görünmez: boşuna çizilmez
+    if (!amb || (!acik && performance.now() - son > 900)) { raf = 0; return; }
     gx += (x - gx) * 0.06; gy += (y - gy) * 0.06;
     lx += (x - lx) * 0.2; ly += (y - ly) * 0.2;
     const g = amb.querySelector<HTMLElement>('.amb-g'), l = amb.querySelector<HTMLElement>('.amb-l');
@@ -120,7 +123,7 @@ export function ambient() {
   const kick = () => { idle = 0; if (!raf) raf = requestAnimationFrame(tick); };
   addEventListener('pointermove', (e) => {
     if (e.pointerType !== 'mouse') return;
-    x = e.clientX; y = e.clientY;
+    x = e.clientX; y = e.clientY; acik = true;
     const amb = document.querySelector<HTMLElement>('.amb');
     if (amb) {
       amb.classList.add('live');
@@ -130,7 +133,7 @@ export function ambient() {
     kick();
   }, { passive: true });
   addEventListener('scroll', kick, { passive: true });
-  document.documentElement.addEventListener('mouseleave', () => document.querySelector('.amb')?.classList.remove('live'));
+  document.documentElement.addEventListener('mouseleave', () => { acik = false; son = performance.now(); document.querySelector('.amb')?.classList.remove('live'); });
 }
 
 export function cursor() {
@@ -290,19 +293,22 @@ export function rails(): Clean {
     }
     const i = bar.firstElementChild as HTMLElement;
     const f = () => {
-      const max = r.scrollWidth - r.clientWidth;
-      bar!.hidden = max < 4;
-      const vis = r.clientWidth / r.scrollWidth;
-      i.style.width = `${vis * 100}%`;
-      i.style.transform = `translateX(${max > 0 ? (r.scrollLeft / max) * ((1 - vis) / vis) * 100 : 0}%)`;
+      const max = r.scrollWidth - r.clientWidth, vis = r.clientWidth / r.scrollWidth, sl = r.scrollLeft;
       // Ortaya en yakın kartı vurgula
       const mid = r.getBoundingClientRect().left + r.clientWidth / 2;
-      [...r.children].forEach((c) => { const b = c.getBoundingClientRect(); (c as HTMLElement).classList.toggle('focus', b.left < mid && b.right > mid); });
+      const orta = [...r.children].map((c) => { const b = c.getBoundingClientRect(); return b.left < mid && b.right > mid; });
+      return () => {
+        bar!.hidden = max < 4;
+        i.style.width = `${vis * 100}%`;
+        i.style.transform = `translateX(${max > 0 ? (sl / max) * ((1 - vis) / vis) * 100 : 0}%)`;
+        [...r.children].forEach((c, n) => c.classList.toggle('focus', orta[n]));
+      };
     };
-    f();
-    r.addEventListener('scroll', f, { passive: true });
-    addEventListener('resize', f);
-    offs.push(() => { r.removeEventListener('scroll', f); removeEventListener('resize', f); });
+    const on = () => iste(f);
+    simdi(f);
+    r.addEventListener('scroll', on, { passive: true });
+    addEventListener('resize', on);
+    offs.push(() => { r.removeEventListener('scroll', on); removeEventListener('resize', on); birak(f); });
   });
   return () => offs.forEach((o) => o());
 }
@@ -311,21 +317,16 @@ export function rails(): Clean {
 export function scrollFx(): Clean {
   const bar = document.querySelector<HTMLElement>('.sbar');
   const par = [...document.querySelectorAll<HTMLElement>('[data-speed]')];
-  let raf = 0;
   const f = () => {
-    raf = 0;
-    const h = document.documentElement.scrollHeight - innerHeight;
-    if (bar) bar.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
-    if (!reduce()) par.forEach((p) => {
-      const r = p.getBoundingClientRect();
-      const c = r.top + r.height / 2 - innerHeight / 2;
-      p.style.translate = `0 ${(c * +(p.dataset.speed || 0)).toFixed(1)}px`;
-    });
+    const h = document.documentElement.scrollHeight - innerHeight, p = h > 0 ? scrollY / h : 0;
+    const orta = reduce() ? [] : par.map((el) => { const r = el.getBoundingClientRect(); return r.top + r.height / 2 - innerHeight / 2; });
+    return () => {
+      if (bar) bar.style.transform = `scaleX(${p})`;
+      orta.forEach((c, i) => { par[i].style.translate = `0 ${(c * +(par[i].dataset.speed || 0)).toFixed(1)}px`; });
+    };
   };
-  const on = () => { if (!raf) raf = requestAnimationFrame(f); };
-  f();
-  addEventListener('scroll', on, { passive: true });
-  return () => removeEventListener('scroll', on);
+  simdi(f);
+  return kaydirinca(f, false);
 }
 
 // ------------------------------------------------------------------ dokunmatik geri bildirim dalgası

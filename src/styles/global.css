@@ -38,16 +38,22 @@ body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.65 v
 img, svg, canvas { max-width: 100%; display: block }
 /* Zemin: akışkan ışık lekeleri (teal, pafta mavisi, sıcak turuncu) yavaşça döner, şekil değiştirir ve
    imlece doğru hafifçe kayar; imlecin çevresinde pafta ızgarası bir büyüteç gibi belirir (fx.ts → ambient).
-   Yalnız transform canlanır (GPU); lekeler metnin okunurluğunu bozmayacak kadar soluk. */
+   Yalnız transform canlanır (GPU); lekeler metnin okunurluğunu bozmayacak kadar soluk.
+   Bulanıklık hareket eden öğede değil içindeki ::before'dadır: leke bir kez çizilir, sonra hazır katman
+   olarak kayar. filter doğrudan i üzerinde olursa her karede yeniden hesaplanır ve sayfayı yavaşlatır. */
 .amb { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; --px: 0; --py: 0 }
 body.paper .amb { display: none }
-.amb i { position: absolute; display: block; filter: blur(70px); will-change: transform; translate: calc(var(--px) * var(--k, 3) * 1vmax) calc(var(--py) * var(--k, 3) * 1vmax); transition: translate 1.6s cubic-bezier(.2, .7, .1, 1) }
+.amb i { position: absolute; display: block; will-change: transform; translate: calc(var(--px) * var(--k, 3) * 1vmax) calc(var(--py) * var(--k, 3) * 1vmax); transition: translate 1.6s cubic-bezier(.2, .7, .1, 1) }
 .amb .a1 { --k: 4; width: 52vmax; height: 40vmax; left: -14vmax; top: -12vmax; border-radius: 58% 42% 63% 37% / 41% 55% 45% 59%;
-  background: light-dark(rgba(11, 125, 118, .17), rgba(32, 170, 158, .2)); animation: amb-1 38s ease-in-out infinite alternate }
+  animation: amb-1 38s ease-in-out infinite alternate }
 .amb .a2 { --k: -5; width: 46vmax; height: 36vmax; right: -12vmax; top: 22vh; border-radius: 39% 61% 44% 56% / 60% 38% 62% 40%;
-  background: light-dark(rgba(30, 88, 150, .13), rgba(40, 100, 180, .26)); animation: amb-2 46s ease-in-out infinite alternate }
+  animation: amb-2 46s ease-in-out infinite alternate }
 .amb .a3 { --k: 6; width: 38vmax; height: 30vmax; left: 24vw; bottom: -14vmax; border-radius: 47% 53% 36% 64% / 52% 61% 39% 48%;
-  background: light-dark(rgba(200, 90, 30, .1), rgba(255, 128, 72, .1)); animation: amb-3 32s ease-in-out infinite alternate }
+  animation: amb-3 32s ease-in-out infinite alternate }
+.amb i::before { content: ''; position: absolute; inset: 0; border-radius: inherit; filter: blur(70px) }
+.amb .a1::before { background: light-dark(rgba(11, 125, 118, .17), rgba(32, 170, 158, .2)) }
+.amb .a2::before { background: light-dark(rgba(30, 88, 150, .13), rgba(40, 100, 180, .26)) }
+.amb .a3::before { background: light-dark(rgba(200, 90, 30, .1), rgba(255, 128, 72, .1)) }
 /* İmleç ışığı ve ızgara büyüteci: konumu JS yazar (transform), ızgara dünyaya sabit kalır (background-position) */
 .amb .amb-g { position: absolute; left: 0; top: 0; width: 46vmax; height: 46vmax; margin: -23vmax 0 0 -23vmax; border-radius: 50%; opacity: 0; transition: opacity .8s;
   background: radial-gradient(circle, light-dark(rgba(11, 125, 118, .14), rgba(63, 208, 196, .13)), transparent 62%); will-change: transform }
@@ -116,6 +122,7 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 .langsw ul a { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 6px; text-decoration: none; font-size: 15px }
 .langsw ul a:hover { background: var(--paper-2) }
 .langsw ul b { font: 500 12px var(--mono); color: var(--acc-ink); width: 22px }
+.lsm [lang=ar] { font-family: 'Inter', 'Plex Arabic Dil', 'Plex Arabic', system-ui, sans-serif }
 .langsw .lsm-y { padding: 10px 12px 4px; margin-top: 4px; border-top: 1px solid var(--rule); font-size: 12.5px; line-height: 1.35; color: var(--ink-2); max-width: 190px }
 .langsw .lsm-n a { padding-block: 6px; font-size: 14px; color: var(--ink-2) }
 .langsw ul a[aria-current]::after { content: '✓'; margin-inline-start: auto; color: var(--acc-ink) }

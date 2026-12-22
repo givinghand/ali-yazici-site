@@ -11,6 +11,8 @@ import { approach, tlFollow } from './homefx';
 import { landing } from './landing';
 import { kayit, puan } from '../lib/ara';
 import { olay } from './olay';
+import { kaydirinca, simdi, degisken } from './kare';
+import { uyku } from './uyku';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -90,12 +92,11 @@ function nav() {
   document.documentElement.classList.remove('open-menu');
   const dark = [...document.querySelectorAll<HTMLElement>('[data-nav-dark]')];
   const check = () => {
-    const y = 34;
-    n.classList.toggle('on-bp', !n.classList.contains('open') && dark.some((d) => { const r = d.getBoundingClientRect(); return r.top <= y && r.bottom >= y; }));
+    const y = 34, ust = dark.some((d) => { const r = d.getBoundingClientRect(); return r.top <= y && r.bottom >= y; });
+    return () => { n.classList.toggle('on-bp', !n.classList.contains('open') && ust); };
   };
-  check();
-  addEventListener('scroll', check, { passive: true });
-  cleanups.push(() => removeEventListener('scroll', check));
+  simdi(check);
+  cleanups.push(kaydirinca(check, false));
 }
 
 function progress() {
@@ -103,11 +104,11 @@ function progress() {
   const art = document.querySelector<HTMLElement>('.prose');
   if (!p || !art) return;
   const f = () => {
-    const r = art.getBoundingClientRect();
-    p.style.transform = `scaleX(${Math.min(1, Math.max(0, -r.top / (r.height - innerHeight * 0.6)))})`;
+    const r = art.getBoundingClientRect(), k = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight * 0.6)));
+    return () => { p.style.transform = `scaleX(${k})`; };
   };
-  f(); addEventListener('scroll', f, { passive: true });
-  cleanups.push(() => removeEventListener('scroll', f));
+  simdi(f);
+  cleanups.push(kaydirinca(f, false));
 }
 
 function magnetic() {
@@ -192,20 +193,18 @@ function scrollStory() {
   const stages = [...document.querySelectorAll<HTMLElement>('[data-stage]')];
   if (!scrubs.length && !tls.length && !stages.length) return;
   const still = reduce();
-  let raf = 0;
   const f = () => {
-    raf = 0;
-    const vh = innerHeight;
+    const vh = innerHeight, yaz: (() => void)[] = [];
     if (!still) scrubs.forEach((el) => {
       const r = el.getBoundingClientRect();
       const p = Math.min(1, Math.max(0, (vh * 0.88 - r.top) / (r.height + vh * 0.3)));
       const ws = el.querySelectorAll('.w'), n = Math.round(p * ws.length);
-      ws.forEach((w, i) => w.classList.toggle('lit', i < n));
-      el.parentElement?.style.setProperty('--sp', p.toFixed(3));
+      // İlerleme yalnız onu kullanan çizgiye yazılır (üst öğeye yazılınca bütün kelimelerin stili yenileniyordu)
+      yaz.push(() => { ws.forEach((w, i) => w.classList.toggle('lit', i < n)); el.parentElement?.querySelectorAll<HTMLElement>('.ozx-rule i').forEach((i) => degisken(i, '--sp', p.toFixed(3))); });
     });
     tls.forEach((tl) => {
-      const r = tl.getBoundingClientRect();
-      tl.style.setProperty('--tlp', String(Math.min(1, Math.max(0, (vh * 0.55 - r.top) / r.height))));
+      const r = tl.getBoundingClientRect(), k = String(Math.min(1, Math.max(0, (vh * 0.55 - r.top) / r.height)));
+      yaz.push(() => tl.querySelectorAll<HTMLElement>('.tl-rail i').forEach((i) => degisken(i, '--tlp', k)));
       if (still) tl.querySelectorAll<HTMLElement>('.tl-item').forEach((it) => it.classList.toggle('seen', it.getBoundingClientRect().top < vh * 0.6)); // hareketli modda homefx.ts tlFollow yönetir
     });
     // Sahne: bölüm sabitken 0→1 ilerleme; satırlar sırayla belirir
@@ -213,13 +212,13 @@ function scrollStory() {
       const r = st.getBoundingClientRect();
       // Mobilde sahne sabitlenmez (kısa blok): satırlar ekrana girerken açılır
       const p = r.height > vh ? -r.top / (r.height - vh) : (vh * 0.95 - r.top) / (r.height * 0.8);
-      st.style.setProperty('--p', Math.min(1, Math.max(0, p)).toFixed(3));
+      yaz.push(() => degisken(st, '--p', Math.min(1, Math.max(0, p)).toFixed(3)));
     });
+    return () => yaz.forEach((y) => y());
   };
-  const on = () => { if (!raf) raf = requestAnimationFrame(f); };
   if (still) { stages.forEach((st) => st.style.setProperty('--p', '1')); scrubs.forEach((el) => el.querySelectorAll('.w').forEach((w) => w.classList.add('lit'))); }
-  f(); addEventListener('scroll', on, { passive: true }); addEventListener('resize', on);
-  cleanups.push(() => { removeEventListener('scroll', on); removeEventListener('resize', on); cancelAnimationFrame(raf); });
+  simdi(f);
+  cleanups.push(kaydirinca(f));
 }
 
 // Kahraman sahnesi: masaüstünde sabitlenmiş bölümde kaydırma ilerlemesi (--hp), dört rakamın sırayla gelişi,
@@ -234,35 +233,38 @@ function heroScroll() {
     if (on) el.querySelectorAll<HTMLElement>('.count').forEach(count);
   };
   const pinned = () => hx.getBoundingClientRect().height > innerHeight * 1.2;
-  let io: IntersectionObserver | null = null, raf = 0;
+  let io: IntersectionObserver | null = null;
+  // --hp yalnız onu kullanan öğelere yazılır: bütün kahramanın stili her karede yenilenmez
+  const hpEls = [...hx.querySelectorAll<HTMLElement>('.hx-a3, .hx-copy, .hx-cue')];
+  const spot = hx.querySelector<HTMLElement>('.hx-spot');
   const f = () => {
-    raf = 0;
-    if (!pinned()) { hx.style.setProperty('--hp', '0'); if (cv) (cv as any).hz = 0; return; }
     const r = hx.getBoundingClientRect();
+    if (r.height <= innerHeight * 1.2) return () => { hpEls.forEach((el) => degisken(el, '--hp', '0')); if (cv) (cv as any).hz = 0; };
     const p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
-    hx.style.setProperty('--hp', p.toFixed(4));
-    if (cv) (cv as any).hz = p;
-    specs.forEach((el, i) => show(el, p > 0.3 + i * 0.09));
+    return () => {
+      hpEls.forEach((el) => degisken(el, '--hp', p.toFixed(4)));
+      if (cv) (cv as any).hz = p;
+      specs.forEach((el, i) => show(el, p > 0.3 + i * 0.09));
+    };
   };
-  const on = () => { if (!raf) raf = requestAnimationFrame(f); };
   const setup = () => {
     io?.disconnect(); io = null;
-    if (pinned()) { f(); return; }
+    if (pinned()) { simdi(f); return; }
     specs.forEach((el) => el.classList.remove('on'));
     io = new IntersectionObserver((ents) => ents.forEach((e) => { if (e.isIntersecting) { show(e.target as HTMLElement, true); io?.unobserve(e.target); } }), { rootMargin: '0px 0px -6% 0px' });
     specs.forEach((el) => io!.observe(el));
-    f();
+    simdi(f);
   };
   const mv = (e: PointerEvent) => {
     const r = hx.getBoundingClientRect();
-    hx.style.setProperty('--mx', `${e.clientX - r.left}px`);
-    hx.style.setProperty('--my', `${e.clientY - r.top}px`);
+    spot?.style.setProperty('--mx', `${e.clientX - r.left}px`);
+    spot?.style.setProperty('--my', `${e.clientY - r.top}px`);
   };
   setup();
-  addEventListener('scroll', on, { passive: true });
+  const off = kaydirinca(f, false);
   addEventListener('resize', setup);
   hx.addEventListener('pointermove', mv, { passive: true });
-  cleanups.push(() => { removeEventListener('scroll', on); removeEventListener('resize', setup); hx.removeEventListener('pointermove', mv); io?.disconnect(); cancelAnimationFrame(raf); });
+  cleanups.push(() => { off(); removeEventListener('resize', setup); hx.removeEventListener('pointermove', mv); io?.disconnect(); });
 }
 
 // Yazdır düğmeleri, sayfa başına dön, araçlar sayfasında veri tazeliği
@@ -270,8 +272,9 @@ function extras() {
   const onClick = (e: Event) => { if ((e.target as HTMLElement).closest('[data-print]')) window.print(); };
   document.addEventListener('click', onClick);
   const top = document.querySelector<HTMLElement>('.totop');
-  const onScroll = () => top?.classList.toggle('show', scrollY > innerHeight * 1.2);
-  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  const onScroll = () => { const g = scrollY > innerHeight * 1.2; return () => { top?.classList.toggle('show', g); }; };
+  simdi(onScroll);
+  const off = kaydirinca(onScroll, false);
   top?.addEventListener('click', (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
   const fr = document.querySelector<HTMLElement>('[data-fresh]');
   if (fr) {
@@ -288,7 +291,7 @@ function extras() {
       fr.classList.add('ok');
     }).catch(() => { fr.querySelector('[data-f-txt]')!.textContent = en ? 'Current data could not be reached. Check the date of the last record.' : 'Güncel verilere ulaşılamadı. Son kayıt tarihini kontrol edin.'; });
   }
-  return () => { document.removeEventListener('click', onClick); removeEventListener('scroll', onScroll); };
+  return () => { document.removeEventListener('click', onClick); off(); };
 }
 
 // Tema: sistem → elle seçim (localStorage). Sayfa geçişlerinde korunur.
@@ -374,6 +377,7 @@ async function init() {
     scrollStory, heroScroll,
     () => cleanups.push(interact()), () => cleanups.push(subnav(), filterInk(), liveOut()),
     () => cleanups.push(wideTables(), postImages(), prose(), readMeter(), calcFx(), listen()),
+    () => cleanups.push(uyku()),
   ];
   for (let i = 0; i < steps.length; i++) {
     if (i) { await pause(); if (my !== gen) return; }

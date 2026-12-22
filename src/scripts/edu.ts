@@ -1,6 +1,7 @@
 // Eğitim vitrini: geniş ekranda bölüm sabitlenir ve dikey kaydırma okulları yatay kaydırır.
 // Her panel etkin panele uzaklığına göre (--d) parallax, ölçek ve madalyon dönüşü alır.
 // Dar ekranda ya da hareket azaltma tercihinde paneller alt alta durur, görününce canlanır.
+import { kaydirinca, birak, iste, simdi, degisken } from './kare';
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -15,42 +16,44 @@ export function edu(): Clean {
   // Sıra yakından uzağa: çizgi solda bugünden başlar, her okulun başlangıcına doğru sağa dolar
   const stops = [box.querySelector<HTMLElement>('.edx-now'), ...marks].filter(Boolean).map((e) => parseFloat(e!.style.left) || 0);
   const mq = matchMedia('(min-width: 900px) and (min-height: 560px)');
-  let raf = 0, pinned = false;
+  const ipucu = box.querySelector<HTMLElement>('.edx-hint'), dolgu = box.querySelector<HTMLElement>('.edx-fill');
+  let pinned = false;
 
   // Görününce canlanma (her iki düzende de halka, madalyon ve maddeler için)
   const io = new IntersectionObserver((ents) => ents.forEach((e) => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.35 });
   panels.forEach((p) => io.observe(p));
 
   const frame = () => {
-    raf = 0;
     if (!pinned) return;
     const r = box.getBoundingClientRect();
     const span = box.offsetHeight - innerHeight;
     const p = Math.min(1, Math.max(0, -r.top / span));
     const dist = track.scrollWidth - innerWidth;
-    track.style.transform = `translate3d(${(-p * dist).toFixed(1)}px,0,0)`;
-    box.style.setProperty('--p', p.toFixed(4));
     const f = p * (n - 1);
     const act = Math.round(f);
+    return () => {
+    const t = `translate3d(${(-p * dist).toFixed(1)}px,0,0)`;
+    if (track.style.transform !== t) track.style.transform = t;
+    degisken(ipucu, '--p', p.toFixed(4));
     panels.forEach((el, i) => {
-      el.style.setProperty('--d', Math.max(-1, Math.min(1, i - f)).toFixed(3));
+      degisken(el, '--d', Math.max(-1, Math.min(1, i - f)).toFixed(3));
       el.classList.toggle('act', i === act);
       if (Math.abs(i - f) < 0.6) el.classList.add('in');
     });
     marks.forEach((mk, i) => mk.classList.toggle('act', i <= act));
     const g = Math.min(stops.length - 1, f + Math.min(1, p / 0.15)), k = Math.max(0, Math.min(stops.length - 2, Math.floor(g)));
-    box.style.setProperty('--fill', `${(stops[k] + (stops[k + 1] - stops[k]) * (g - k)).toFixed(2)}%`);
+    degisken(dolgu, '--fill', `${(stops[k] + (stops[k + 1] - stops[k]) * (g - k)).toFixed(2)}%`);
+    };
   };
-  const onScroll = () => { if (!raf) raf = requestAnimationFrame(frame); };
 
   const setup = () => {
     pinned = mq.matches && !reduce();
     box.classList.toggle('pin', pinned);
     if (!pinned) { track.style.transform = ''; panels.forEach((el) => el.style.removeProperty('--d')); return; }
-    frame();
+    simdi(frame);
   };
   setup();
-  addEventListener('scroll', onScroll, { passive: true });
+  const off = kaydirinca(frame, false);
   addEventListener('resize', setup);
   mq.addEventListener('change', setup);
 
@@ -65,11 +68,10 @@ export function edu(): Clean {
 
   return () => {
     io.disconnect();
-    removeEventListener('scroll', onScroll);
+    off();
     removeEventListener('resize', setup);
     mq.removeEventListener('change', setup);
     panels.forEach((p) => { p.removeEventListener('pointermove', move); p.removeEventListener('pointerleave', leave); });
-    cancelAnimationFrame(raf);
   };
 }
 
@@ -84,45 +86,46 @@ export function certs(): Clean {
     const prev = box.querySelector<HTMLButtonElement>('[data-csx-prev]')!;
     const next = box.querySelector<HTMLButtonElement>('[data-csx-next]')!;
     const rtl = getComputedStyle(tr).direction === 'rtl';
-    let raf = 0;
     const pos = () => Math.abs(tr.scrollLeft);
     const f = () => {
-      raf = 0;
       const max = tr.scrollWidth - tr.clientWidth;
-      const vis = Math.min(1, tr.clientWidth / tr.scrollWidth), p = max > 0 ? pos() / max : 0;
-      bar.style.setProperty('--w', `${vis * 100}%`);
-      bar.style.setProperty('--x', `${p * ((1 - vis) / vis) * 100}%`);
+      const yer = pos(), vis = Math.min(1, tr.clientWidth / tr.scrollWidth), p = max > 0 ? yer / max : 0;
       const r = tr.getBoundingClientRect(), mid = r.left + r.width / 2;
       const cs = getComputedStyle(tr), start = rtl ? r.right - parseFloat(cs.paddingRight) : r.left + parseFloat(cs.paddingLeft);
       let first = 0, best = Infinity;
-      cards.forEach((c, i) => {
+      const orta = cards.map((c, i) => {
         const b = c.getBoundingClientRect();
-        c.classList.toggle('on', b.left < mid && b.right > mid);
         const d = Math.abs((rtl ? b.right : b.left) - start);
         if (d < best) { best = d; first = i; }
+        return b.left < mid && b.right > mid;
       });
-      if (max - pos() < 4) first = cards.length - 1;
-      num.textContent = String(Math.max(1, first + 1)).padStart(2, '0');
-      prev.disabled = pos() < 4;
-      next.disabled = max - pos() < 4;
-      box.classList.toggle('end', max - pos() < 4);
+      if (max - yer < 4) first = cards.length - 1;
+      return () => {
+        degisken(bar, '--w', `${vis * 100}%`);
+        degisken(bar, '--x', `${p * ((1 - vis) / vis) * 100}%`);
+        cards.forEach((c, i) => c.classList.toggle('on', orta[i]));
+        const s = String(Math.max(1, first + 1)).padStart(2, '0');
+        if (num.textContent !== s) num.textContent = s;
+        prev.disabled = yer < 4;
+        next.disabled = max - yer < 4;
+        box.classList.toggle('end', max - yer < 4);
+      };
     };
-    const on = () => { if (!raf) raf = requestAnimationFrame(f); };
+    const on = () => iste(f);
     const cw = () => cards[0].offsetWidth + (parseFloat(getComputedStyle(tr).columnGap) || 16);
     // Geniş ekranda bölüm eğitim gibi sabitlenir: aşağı kaydırdıkça kartlar yana kayar (K: dikey/yatay oran)
     const sec = box.closest<HTMLElement>('[data-csx-pin]');
     const stick = sec?.querySelector<HTMLElement>('.csx-stick');
     const mq = matchMedia('(min-width: 900px) and (min-height: 560px)');
     const K = 1.25;
-    let pinned = false, top = 0, pad = 0, praf = 0;
+    let pinned = false, top = 0, pad = 0;
     const sync = () => {
-      praf = 0;
       if (!pinned || !sec) return;
       const max = tr.scrollWidth - tr.clientWidth;
       const x = Math.min(max, Math.max(0, (top - sec.getBoundingClientRect().top - pad) / K));
-      tr.scrollLeft = rtl ? -x : x;
+      return () => { tr.scrollLeft = rtl ? -x : x; };
     };
-    const onWin = () => { if (pinned && !praf) praf = requestAnimationFrame(sync); };
+    const onWin = () => { if (pinned) iste(sync); };
     const layout = () => {
       if (!sec || !stick) return;
       pinned = mq.matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -137,7 +140,7 @@ export function certs(): Clean {
       top = Math.max(nav + 24, (innerHeight - h) / 2);
       stick.style.top = `${top}px`;
       sec.style.height = `${Math.ceil(sec.offsetHeight + max * K)}px`;
-      sync();
+      simdi(sync);
     };
     const step = (dir: number) => pinned
       ? scrollBy({ top: dir * (cw()) * K, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
@@ -166,7 +169,7 @@ export function certs(): Clean {
       tr.scrollTo({ left: Math.round(k) * w, behavior: 'smooth' });
     };
     const click = (e: MouseEvent) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } };
-    f();
+    simdi(f);
     layout();
     if (document.readyState !== 'complete') addEventListener('load', layout, { once: true });
     document.fonts?.ready.then(layout);
@@ -183,8 +186,8 @@ export function certs(): Clean {
     tr.addEventListener('pointercancel', up);
     tr.addEventListener('click', click, true);
     offs.push(() => {
-      cancelAnimationFrame(raf);
-      cancelAnimationFrame(praf);
+      birak(f);
+      birak(sync);
       tr.removeEventListener('scroll', on);
       removeEventListener('resize', on);
       removeEventListener('resize', layout);

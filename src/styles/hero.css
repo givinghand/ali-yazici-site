@@ -9,10 +9,14 @@
 
 /* --- arka plan: derin lacivert, yavaş dolaşan ışık bulutları, perspektif zemin, imleç ışığı --- */
 .hx-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: radial-gradient(120% 85% at 50% 112%, #123c66 0%, #08203a 40%, #030a15 78%) }
-.hx-bg i { position: absolute; width: 62vmax; aspect-ratio: 1; border-radius: 50%; filter: blur(90px); mix-blend-mode: screen; will-change: transform }
-.hx-a1 { left: -18vmax; top: -26vmax; background: radial-gradient(circle, rgba(95, 224, 211, .42), transparent 62%); animation: hxo1 22s ease-in-out infinite alternate }
-.hx-a2 { right: -22vmax; top: -10vmax; background: radial-gradient(circle, rgba(76, 132, 255, .38), transparent 62%); animation: hxo2 26s ease-in-out infinite alternate }
-.hx-a3 { left: 22%; bottom: -40vmax; background: radial-gradient(circle, rgba(255, 150, 100, .26), transparent 60%); animation: hxo3 30s ease-in-out infinite alternate; opacity: calc(.6 + var(--hp) * .6) }
+.hx-bg i { position: absolute; width: 62vmax; aspect-ratio: 1; border-radius: 50%; mix-blend-mode: screen; will-change: transform }
+.hx-bg i::before { content: ''; position: absolute; inset: 0; border-radius: inherit; filter: blur(90px) }
+.hx-a1::before { background: radial-gradient(circle, rgba(95, 224, 211, .42), transparent 62%) }
+.hx-a2::before { background: radial-gradient(circle, rgba(76, 132, 255, .38), transparent 62%) }
+.hx-a3::before { background: radial-gradient(circle, rgba(255, 150, 100, .26), transparent 60%) }
+.hx-a1 { left: -18vmax; top: -26vmax; animation: hxo1 22s ease-in-out infinite alternate }
+.hx-a2 { right: -22vmax; top: -10vmax; animation: hxo2 26s ease-in-out infinite alternate }
+.hx-a3 { left: 22%; bottom: -40vmax; animation: hxo3 30s ease-in-out infinite alternate; opacity: calc(.6 + var(--hp) * .6) }
 @keyframes hxo1 { to { transform: translate(16vmax, 12vmax) scale(1.15) } }
 @keyframes hxo2 { to { transform: translate(-14vmax, 18vmax) scale(.9) } }
 @keyframes hxo3 { to { transform: translate(-10vmax, -8vmax) scale(1.2) } }

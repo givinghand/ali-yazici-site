@@ -7,9 +7,12 @@
 .lx { --lp: 0; position: relative; height: 340vh; height: 340svh; margin-top: -69px; background: #030912; color: var(--bp-ink) }
 .lx-stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; isolation: isolate }
 .lx-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: radial-gradient(110% 80% at 70% 110%, #123c66 0%, #08203a 42%, #030a15 80%) }
-.lx-bg i { position: absolute; width: 60vmax; aspect-ratio: 1; border-radius: 50%; filter: blur(90px); mix-blend-mode: screen }
-.lx-a1 { left: -20vmax; top: -24vmax; background: radial-gradient(circle, rgba(95, 224, 211, .36), transparent 62%); animation: hxo1 24s ease-in-out infinite alternate; translate: calc(var(--lp) * 18vmax) calc(var(--lp) * 10vmax) }
-.lx-a2 { right: -16vmax; bottom: -30vmax; background: radial-gradient(circle, rgba(255, 150, 100, .22), transparent 60%); animation: hxo3 30s ease-in-out infinite alternate; opacity: calc(.5 + var(--lp) * .8) }
+.lx-bg i { position: absolute; width: 60vmax; aspect-ratio: 1; border-radius: 50%; mix-blend-mode: screen }
+.lx-bg i::before { content: ''; position: absolute; inset: 0; border-radius: inherit; filter: blur(90px) }
+.lx-a1::before { background: radial-gradient(circle, rgba(95, 224, 211, .36), transparent 62%) }
+.lx-a2::before { background: radial-gradient(circle, rgba(255, 150, 100, .22), transparent 60%) }
+.lx-a1 { left: -20vmax; top: -24vmax; animation: hxo1 24s ease-in-out infinite alternate; translate: calc(var(--lp) * 18vmax) calc(var(--lp) * 10vmax) }
+.lx-a2 { right: -16vmax; bottom: -30vmax; animation: hxo3 30s ease-in-out infinite alternate; opacity: calc(.5 + var(--lp) * .8) }
 .lx-grid { position: absolute; left: -40%; right: -40%; bottom: -2%; height: 55%; background-image: linear-gradient(rgba(150, 200, 255, .11) 1px, transparent 1px), linear-gradient(90deg, rgba(150, 200, 255, .11) 1px, transparent 1px); background-size: 72px 72px; transform: perspective(700px) rotateX(64deg); transform-origin: 50% 100%; mask: linear-gradient(to top, #000, transparent 80%); -webkit-mask: linear-gradient(to top, #000, transparent 80%); animation: hxfloor 6s linear infinite }
 .lx-spot { position: absolute; inset: 0; background: radial-gradient(520px circle at var(--mx, 70%) var(--my, 50%), rgba(130, 200, 255, .12), transparent 70%) }
 .lx canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1 }

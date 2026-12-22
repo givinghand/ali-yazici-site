@@ -2,6 +2,7 @@
 // rayı, filtrelerde kayan seçim hapı, hesap araçlarında değişen sonuçların parlaması ve
 // çubukların büyüyerek gelmesi. Hepsi "prefers-reduced-motion" tercihine uyar.
 
+import { kaydirinca, simdi, iste, degisken } from './kare';
 import { tween, showing, settle, values, deltaChip } from './readfx';
 
 type Clean = () => void;
@@ -121,7 +122,8 @@ export function subnav(): Clean {
   const links = [...bar.querySelectorAll<HTMLAnchorElement>('ol a')];
   const ptoc = [...document.querySelectorAll<HTMLAnchorElement>('.ptoc a, main .snav a')];
   const stage = document.querySelector<HTMLElement>('.ph, .hero, .cs-stage');
-  let cur = -1, raf = 0, shown = false, lock = 0;
+  const prog = bar.querySelector<HTMLElement>('.sn-prog')!;
+  let cur = -1, shown = false, lock = 0;
   const top = () => (nav?.getBoundingClientRect().bottom || 68);
   const place = () => {
     const a = links[cur]; if (!a) return;
@@ -133,13 +135,10 @@ export function subnav(): Clean {
     rail.scrollTo({ left: target, behavior: reduce() ? 'auto' : 'smooth' });
   };
   const f = () => {
-    raf = 0;
     const t = top();
-    bar.style.top = `${t - 1}px`;
     const first = items[0].el.getBoundingClientRect().top;
     const past = stage ? stage.getBoundingClientRect().bottom < t + 10 : first < innerHeight * 0.6;
     const show = past && !root.classList.contains('open-menu');
-    if (show !== shown) { shown = show; bar.classList.toggle('show', show); root.classList.toggle('sub-on', show); if (show) { requestAnimationFrame(place); setTimeout(place, 700); } }
     const line = t + bar.offsetHeight + 24;
     // Çizgiyi geçen en alttaki satır; aynı satırdaki kartlardan ilki
     let c = 0, best = -Infinity;
@@ -147,6 +146,11 @@ export function subnav(): Clean {
     // Sayfa sonundaysa son bölüm
     if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) c = items.length - 1;
     if (Date.now() < lock) c = cur;
+    const h = document.documentElement.scrollHeight - innerHeight, p = (h > 0 ? scrollY / h : 0).toFixed(4);
+    return () => {
+    const ust = `${t - 1}px`;
+    if (bar.style.top !== ust) bar.style.top = ust;
+    if (show !== shown) { shown = show; bar.classList.toggle('show', show); root.classList.toggle('sub-on', show); if (show) { requestAnimationFrame(place); setTimeout(place, 700); } }
     if (c !== cur) {
       cur = c;
       links.forEach((a, i) => { a.classList.toggle('on', i === c); if (i === c) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
@@ -155,10 +159,10 @@ export function subnav(): Clean {
       num.classList.remove('flip'); void num.offsetWidth; num.classList.add('flip');
       place();
     }
-    const h = document.documentElement.scrollHeight - innerHeight;
-    bar.style.setProperty('--p', (h > 0 ? scrollY / h : 0).toFixed(4));
+    // İlerleme yalnız çizgiye yazılır (çubuğa yazılınca bütün bağlantıların stili her karede yenileniyordu)
+    degisken(prog, '--p', p);
+    };
   };
-  const on = () => { if (!raf) raf = requestAnimationFrame(f); };
   const click = (e: Event) => {
     const a = (e.target as Element).closest<HTMLAnchorElement>('ol a');
     if (!a) return;
@@ -175,11 +179,11 @@ export function subnav(): Clean {
     history.replaceState(history.state, '', `#${items[i].id}`);
   };
   bar.addEventListener('click', click);
-  f();
-  addEventListener('scroll', on, { passive: true });
-  const rs = () => { on(); place(); };
+  simdi(f);
+  const off = kaydirinca(f, false);
+  const rs = () => { iste(f); place(); };
   addEventListener('resize', rs);
-  return () => { removeEventListener('scroll', on); removeEventListener('resize', rs); bar.remove(); root.classList.remove('has-sub', 'sub-on'); };
+  return () => { off(); removeEventListener('resize', rs); bar.remove(); root.classList.remove('has-sub', 'sub-on'); };
 }
 
 // ------------------------------------------------------------------ filtrelerde kayan seçim hapı
@@ -343,17 +347,16 @@ export function postImages() {
     if (e.isIntersecting) { vis.add(f); if (e.intersectionRatio > 0.18) f.classList.add('in'); } else vis.delete(f);
   }), { threshold: [0, 0.18, 0.4], rootMargin: '0px 0px -6% 0px' });
   figs.forEach((f) => io.observe(f));
-  let raf = 0;
   const tick = () => {
-    raf = 0;
-    const vh = innerHeight;
+    const vh = innerHeight, yaz: (() => void)[] = [];
     vis.forEach((f) => {
       const r = f.getBoundingClientRect();
       const k = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2); // -1 … 1
-      f.querySelector('img')?.style.setProperty('--py', `${(-k * 6).toFixed(2)}%`);
+      yaz.push(() => degisken(f.querySelector('img'), '--py', `${(-k * 6).toFixed(2)}%`));
     });
+    return () => yaz.forEach((y) => y());
   };
-  const onScroll = () => { if (!raf) raf = requestAnimationFrame(tick); };
-  if (!reduce) { addEventListener('scroll', onScroll, { passive: true }); tick(); }
-  return () => { io.disconnect(); removeEventListener('scroll', onScroll); if (raf) cancelAnimationFrame(raf); };
+  if (!reduce) simdi(tick);
+  const off = reduce ? () => {} : kaydirinca(tick, false);
+  return () => { io.disconnect(); off(); };
 }

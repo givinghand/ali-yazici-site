@@ -2,6 +2,7 @@
 // Bölüm her ekranda sabitlenir; yapının kat sayısı kaydırmaya bağlıdır (aşağı kaydırınca yükselir, yukarıda geri iner).
 // Açılışta ilk katlar kendiliğinden kurulur; vinç her zaman çalışır. Sonda pencereler yanar.
 // Hareket azaltıldığında sabitleme yok, yapı tamamlanmış çizilir ve içerik alt alta akar.
+import { kaydirinca, simdi, degisken } from './kare';
 type V3 = [number, number, number];
 
 function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
@@ -213,56 +214,62 @@ function heroPin(hx: HTMLElement) {
   const stick = hx.querySelector<HTMLElement>('.lx-stick');
   const panes = [...hx.querySelectorAll<HTMLElement>('.lx-pane')];
   const pinned = () => !!stick && getComputedStyle(stick).position === 'sticky';
-  let raf = 0, ph = -1;
+  let ph = -1;
+  // --lp ve imleç konumu yalnız kullanan öğelere yazılır: bütün kahramanın stili her karede yenilenmez
+  const lpEls = [...hx.querySelectorAll<HTMLElement>('.lx-a1, .lx-a2, .lx-cue')];
+  const spot = hx.querySelector<HTMLElement>('.lx-spot');
+  const hud = [...hx.querySelectorAll<HTMLElement>('.lx-hud li')].map((li) => ({ li, u: li.querySelector<HTMLElement>('u')! }));
   const setPh = (n: number) => {
     if (n === ph) return;
     ph = n; hx.dataset.ph = String(n);
     panes.forEach((el, i) => { const on = i === n; el.toggleAttribute('inert', !on); el.querySelectorAll('a').forEach((a) => a.removeAttribute('tabindex')); });
   };
   const f = () => {
-    raf = 0;
-    if (!pinned()) { hx.style.setProperty('--lp', '1'); if (cv) (cv as any).hz = 1; hx.dataset.ph = 'all'; panes.forEach((el) => el.removeAttribute('inert')); return; }
+    if (!pinned()) return () => { lpEls.forEach((el) => degisken(el, '--lp', '1')); if (cv) (cv as any).hz = 1; hx.dataset.ph = 'all'; panes.forEach((el) => el.removeAttribute('inert')); };
     const r = hx.getBoundingClientRect();
     const p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
-    hx.style.setProperty('--lp', p.toFixed(4));
+    return () => {
+    lpEls.forEach((el) => degisken(el, '--lp', p.toFixed(4)));
     if (cv) (cv as any).hz = p;
     document.documentElement.classList.toggle('in-lx', r.bottom > innerHeight + 2);
     setPh(p < 0.1 ? 0 : p < 0.4 ? 1 : p < 0.7 ? 2 : 3);
-    hx.querySelectorAll<HTMLElement>('.lx-hud li').forEach((li, i) => {
+    hud.forEach(({ li, u }, i) => {
       const k = Math.min(1, Math.max(0, (p - 0.1 - i * 0.3) / 0.3));
-      li.querySelector<HTMLElement>('u')!.style.transform = `scaleX(${k.toFixed(3)})`;
+      const t = `scaleX(${k.toFixed(3)})`;
+      if (u.style.transform !== t) u.style.transform = t;
       li.classList.toggle('on', ph === i + 1);
     });
+    };
   };
-  const on = () => { if (!raf) raf = requestAnimationFrame(f); };
-  const mv = (e: PointerEvent) => { const r = hx.getBoundingClientRect(); hx.style.setProperty('--mx', `${e.clientX - r.left}px`); hx.style.setProperty('--my', `${e.clientY - r.top}px`); };
-  f();
-  addEventListener('scroll', on, { passive: true }); addEventListener('resize', on);
+  const mv = (e: PointerEvent) => { const r = hx.getBoundingClientRect(); spot?.style.setProperty('--mx', `${e.clientX - r.left}px`); spot?.style.setProperty('--my', `${e.clientY - r.top}px`); };
+  simdi(f);
+  const off = kaydirinca(f);
   hx.addEventListener('pointermove', mv, { passive: true });
-  return () => { removeEventListener('scroll', on); removeEventListener('resize', on); hx.removeEventListener('pointermove', mv); cancelAnimationFrame(raf); document.documentElement.classList.remove('in-lx'); };
+  return () => { off(); hx.removeEventListener('pointermove', mv); document.documentElement.classList.remove('in-lx'); };
 }
 
 // Araç vitrini: masaüstünde bölüm sabitlenir, kartlar dikey kaydırmayla yana akar
 function toolTrack(sec: HTMLElement) {
   const track = sec.querySelector<HTMLElement>('.lt-track');
+  const cizgi = sec.querySelector<HTMLElement>('.lt-bar i');
   if (!track) return () => {};
-  let raf = 0;
   const f = () => {
-    raf = 0;
     const wide = matchMedia('(min-width: 901px)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
     const over = Math.max(0, track.scrollWidth - track.clientWidth);
-    if (!wide || !over) { sec.style.removeProperty('--lt-h'); track.style.transform = ''; sec.classList.remove('pin'); return; }
-    sec.classList.add('pin');
-    sec.style.setProperty('--lt-h', `${over}px`);
+    if (!wide || !over) return () => { sec.style.removeProperty('--lt-h'); track.style.transform = ''; sec.classList.remove('pin'); };
+    // İlk sabitlemede yükseklik değişir: önce yazılır, konum yeni yüksekliğe göre ölçülür
+    if (!sec.classList.contains('pin')) sec.classList.add('pin');
+    degisken(sec, '--lt-h', `${over}px`);
     const r = sec.getBoundingClientRect();
     const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
-    track.style.transform = `translate3d(${(document.documentElement.dir === 'rtl' ? 1 : -1) * p * over}px,0,0)`;
-    sec.style.setProperty('--ltp', p.toFixed(3));
+    return () => {
+      const t = `translate3d(${(document.documentElement.dir === 'rtl' ? 1 : -1) * p * over}px,0,0)`;
+      if (track.style.transform !== t) track.style.transform = t;
+      degisken(cizgi, '--ltp', p.toFixed(3));
+    };
   };
-  const on = () => { if (!raf) raf = requestAnimationFrame(f); };
-  f();
-  addEventListener('scroll', on, { passive: true }); addEventListener('resize', on);
-  return () => { removeEventListener('scroll', on); removeEventListener('resize', on); cancelAnimationFrame(raf); };
+  simdi(f);
+  return kaydirinca(f);
 }
 
 export function landing(): () => void {

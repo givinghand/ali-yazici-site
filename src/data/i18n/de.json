@@ -486,7 +486,7 @@
   "checked against the payment.": "mit der Abrechnung abgeglichen.",
   "work stages": "Arbeitsphasen",
   "working paper": "Arbeitspapier",
-  "€{n}M in reported savings.": "{n} Mio. € an gemeldeten Einsparungen.",
+  "€{n}M in total savings.": "{n} Mio. € an Einsparungen insgesamt.",
   "Bringing two erection quotes to equal scope": "Zwei Montageangebote auf gleichen Umfang bringen",
   "Career": "Beruf",
   "Which modules do eight missing parts stop?": "Welche Module halten acht fehlende Teile auf?"
@@ -545,12 +545,8 @@
    "Projekte mit öffentlich bekanntem Investitions-, Bau- oder Vertragswert"
   ],
   "metrics.2.label": [
-   "dd354f7d",
-   "Gemeldete Einsparungen"
-  ],
-  "metrics.2.note": [
-   "330a0bb0",
-   "Summe der in sieben Projekten gemeldeten Beträge"
+   "4bb23272",
+   "Einsparungen gesamt"
   ],
   "metrics.3.label": [
    "cd0c92cd",
@@ -565,8 +561,8 @@
    "Budget- und Kostenkontrolle"
   ],
   "highlights.0.text": [
-   "898788cf",
-   "Die in sieben Projekten gemeldeten Einsparungen betragen zusammen über 9,8 Mio. EUR, aus Value-Engineering-Vorschlägen, Mengen- und Abrechnungsprüfungen und Kollisionsprüfungen vor der Ausführung."
+   "5b04e5e1",
+   "Die Einsparungen in sieben Projekten betragen zusammen über 9,8 Mio. EUR, aus Value-Engineering-Vorschlägen, Mengen- und Abrechnungsprüfungen und Kollisionsprüfungen vor der Ausführung."
   ],
   "highlights.1.title": [
    "a90fb390",
@@ -921,8 +917,8 @@
    "Ingenieur für Planung & Abrechnung"
   ],
   "experience.4.text": [
-   "0e8aef53",
-   "Planung und Abrechnung bei Tual Adalar (Kartal), einem Emlak-Konut-Projekt mit 555 Wohnungen in 6 Gebäuden. Schriftverkehr mit Emlak Konut, vergleichende Kostenermittlungen und monatliche Fortschreibung des Terminplans; Vertrags-, Leistungs- und Abrechnungsakten von 84 Nachunternehmern in SAP ERP geprüft und zur Freigabe vorgelegt. Gemeldete Einsparungen von 700.000 EUR durch früh erkannte Kollisionen zwischen Architektur und Tragwerk und Value-Engineering-Vorschläge."
+   "9f7935ea",
+   "Planung und Abrechnung bei Tual Adalar (Kartal), einem Emlak-Konut-Projekt mit 555 Wohnungen in 6 Gebäuden. Schriftverkehr mit Emlak Konut, vergleichende Kostenermittlungen und monatliche Fortschreibung des Terminplans; Vertrags-, Leistungs- und Abrechnungsakten von 84 Nachunternehmern in SAP ERP geprüft und zur Freigabe vorgelegt. Einsparungen von 700.000 EUR durch früh erkannte Kollisionen zwischen Architektur und Tragwerk und Value-Engineering-Vorschläge."
   ],
   "experience.4.tags.0": [
    "4e9a2138",
@@ -973,8 +969,8 @@
    "Leistungsstand, Aufmaßblätter und Abzüge in den Monatsabrechnungen von 84 Nachunternehmern in SAP ERP geprüft; doppelte Zahlungen und Mengenüberschreitungen vor der Freigabe erkannt."
   ],
   "experience.4.details.4": [
-   "277d57d4",
-   "Architektur- und Tragwerkspläne auf Kollisionen vor der Ausführung abgeglichen; gemeldete Einsparungen von 700.000 EUR aus Value-Engineering-Vorschlägen."
+   "a2ebd03b",
+   "Architektur- und Tragwerkspläne auf Kollisionen vor der Ausführung abgeglichen; Einsparungen von 700.000 EUR aus Value-Engineering-Vorschlägen."
   ],
   "experience.4.case.challenge": [
    "662cffa5",
@@ -985,8 +981,8 @@
    "Ich verknüpfte Abrechnungen, Verträge und Einkäufe in SAP ERP mit denselben Kostencodes. In jeder Akte prüfte ich nacheinander Leistungsstand, Aufmaß und Abzüge. Planungsänderungen legte ich dem Auftraggeber mit vergleichenden Kostenermittlungen vor. Ich verglich Architektur- und Tragwerkspläne, markierte Kollisionen vor der Ausführung und erarbeitete, wo sinnvoll, Value-Engineering-Alternativen."
   ],
   "experience.4.case.result": [
-   "b44622a9",
-   "Nach Abschluss der Prüfung legte ich die Akten zur Freigabe vor. Die für das Projekt gemeldeten Einsparungen aus früher Kollisionserkennung und Value-Engineering-Vorschlägen betragen 700.000 EUR. Monatliche Soll-Ist-Berichte gingen mit denselben Kostencodes an die Geschäftsleitung."
+   "88cbc5d0",
+   "Nach Abschluss der Prüfung legte ich die Akten zur Freigabe vor. Die Einsparungen für das Projekt aus früher Kollisionserkennung und Value-Engineering-Vorschlägen betragen 700.000 EUR. Monatliche Soll-Ist-Berichte gingen mit denselben Kostencodes an die Geschäftsleitung."
   ],
   "experience.4.case.lesson": [
    "9b3fce94",
@@ -1045,8 +1041,8 @@
    "Schichtplanung für Großgeräteflotte und Kolonnen; Arbeiten umgetaktet, um Stillstandszeiten der Geräte zu senken."
   ],
   "experience.5.details.2": [
-   "9aa053d2",
-   "Über 5 Mio. EUR gemeldete Einsparungen durch Arbeitsfolge, bessere Geräteauslastung und weniger wiederkehrende Mängel."
+   "e9e3d5e5",
+   "Über 5 Mio. EUR Einsparungen durch Arbeitsfolge, bessere Geräteauslastung und weniger wiederkehrende Mängel."
   ],
   "experience.5.details.3": [
    "8b0bc96d",
@@ -1065,8 +1061,8 @@
    "Ich baute den Geräte- und Personalplan auf den täglichen Leistungsmengen auf. Prüfanträge stellte ich in der Reihenfolge der Arbeiten und nahm Probenahme- und Prüftermine in den Terminplan auf. Ich verfolgte Vertragsanzeigen und die Abnahmekriterien der Projektspezifikation. Bei Abweichungen führte ich eine Ursachenanalyse durch und verfolgte Korrektur- und Vorbeugemaßnahmen bis zum Abschluss."
   ],
   "experience.5.case.result": [
-   "7f410bd8",
-   "Der Terminplan zeigte, auf welche Prüfung der nächste Vorgang wartete. Die insgesamt gemeldeten Einsparungen aus dem verbesserten Geräteplan und weniger wiederkehrenden Mängeln liegen über 5 Mio. EUR."
+   "3d6ed19f",
+   "Der Terminplan zeigte, auf welche Prüfung der nächste Vorgang wartete. Die gesamten Einsparungen aus dem verbesserten Geräteplan und weniger wiederkehrenden Mängeln liegen über 5 Mio. EUR."
   ],
   "experience.5.case.lesson": [
    "c039f689",

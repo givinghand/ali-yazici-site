@@ -486,7 +486,7 @@
   "checked against the payment.": "contrastado con la certificación.",
   "work stages": "fases de trabajo",
   "working paper": "documento de trabajo",
-  "€{n}M in reported savings.": "{n} M€ de ahorro declarado.",
+  "€{n}M in total savings.": "{n} M€ de ahorro total.",
   "Bringing two erection quotes to equal scope": "Igualar el alcance de dos ofertas de montaje",
   "Career": "Profesión",
   "Which modules do eight missing parts stop?": "¿Qué módulos detienen ocho piezas que faltan?"
@@ -545,12 +545,8 @@
    "Proyectos con inversión, coste de obra o contrato públicos"
   ],
   "metrics.2.label": [
-   "dd354f7d",
-   "Ahorro declarado"
-  ],
-  "metrics.2.note": [
-   "330a0bb0",
-   "Suma de los importes declarados en siete proyectos"
+   "4bb23272",
+   "Ahorro total"
   ],
   "metrics.3.label": [
    "cd0c92cd",
@@ -565,8 +561,8 @@
    "Control de presupuesto y costes"
   ],
   "highlights.0.text": [
-   "898788cf",
-   "El ahorro declarado en siete proyectos supera en total los 9,8 millones de euros: propuestas de ingeniería de valor, revisión de mediciones y certificaciones y búsqueda de conflictos antes de ejecutar."
+   "5b04e5e1",
+   "El ahorro en siete proyectos supera en total los 9,8 millones de euros: propuestas de ingeniería de valor, revisión de mediciones y certificaciones y búsqueda de conflictos antes de ejecutar."
   ],
   "highlights.1.title": [
    "a90fb390",
@@ -921,8 +917,8 @@
    "Ingeniero de planificación y certificaciones"
   ],
   "experience.4.text": [
-   "0e8aef53",
-   "Planificación y certificaciones en Tual Adalar (Kartal), un proyecto de Emlak Konut con 555 viviendas en 6 bloques. Correspondencia oficial con Emlak Konut, presupuestos comparativos y actualización mensual del programa; revisión en SAP ERP de los contratos, el avance y las certificaciones de 84 subcontratistas y envío para su aprobación. Ahorro declarado de 700 000 EUR por la detección temprana de conflictos entre arquitectura y estructura y por propuestas de ingeniería de valor."
+   "9f7935ea",
+   "Planificación y certificaciones en Tual Adalar (Kartal), un proyecto de Emlak Konut con 555 viviendas en 6 bloques. Correspondencia oficial con Emlak Konut, presupuestos comparativos y actualización mensual del programa; revisión en SAP ERP de los contratos, el avance y las certificaciones de 84 subcontratistas y envío para su aprobación. Ahorro de 700 000 EUR por la detección temprana de conflictos entre arquitectura y estructura y por propuestas de ingeniería de valor."
   ],
   "experience.4.tags.0": [
    "4e9a2138",
@@ -973,8 +969,8 @@
    "Revisión en SAP ERP del avance, las mediciones y las deducciones de las certificaciones mensuales de 84 subcontratistas; pagos duplicados y excesos de medición detectados antes de la aprobación."
   ],
   "experience.4.details.4": [
-   "277d57d4",
-   "Contraste de planos de arquitectura y estructura para hallar conflictos antes de ejecutar; ahorro declarado de 700 000 EUR con propuestas de ingeniería de valor."
+   "a2ebd03b",
+   "Contraste de planos de arquitectura y estructura para hallar conflictos antes de ejecutar; ahorro de 700 000 EUR con propuestas de ingeniería de valor."
   ],
   "experience.4.case.challenge": [
    "662cffa5",
@@ -985,8 +981,8 @@
    "Vinculé certificaciones, contratos y compras a los mismos códigos de coste en SAP ERP. En cada expediente revisaba por orden el avance, la medición y las deducciones. Presentaba al promotor los cambios de proyecto con presupuestos comparativos. Comparaba los planos de arquitectura y estructura, señalaba los conflictos antes de ejecutar y preparaba alternativas de ingeniería de valor cuando tenían sentido."
   ],
   "experience.4.case.result": [
-   "b44622a9",
-   "Presentaba los expedientes para su aprobación al terminar la revisión. El ahorro declarado del proyecto, por la detección temprana de conflictos y las propuestas de ingeniería de valor, es de 700 000 EUR. Los informes mensuales de presupuesto y gasto real llegaban a la dirección con los mismos códigos de coste."
+   "88cbc5d0",
+   "Presentaba los expedientes para su aprobación al terminar la revisión. El ahorro del proyecto, por la detección temprana de conflictos y las propuestas de ingeniería de valor, es de 700 000 EUR. Los informes mensuales de presupuesto y gasto real llegaban a la dirección con los mismos códigos de coste."
   ],
   "experience.4.case.lesson": [
    "9b3fce94",
@@ -1045,8 +1041,8 @@
    "Planificación por turnos de la flota de maquinaria pesada y las cuadrillas; resecuenciación de trabajos para reducir tiempos muertos de maquinaria."
   ],
   "experience.5.details.2": [
-   "9aa053d2",
-   "Más de 5 millones de euros de ahorro declarado por el orden de los trabajos, un mejor uso de la maquinaria y menos defectos repetidos."
+   "e9e3d5e5",
+   "Más de 5 millones de euros de ahorro por el orden de los trabajos, un mejor uso de la maquinaria y menos defectos repetidos."
   ],
   "experience.5.details.3": [
    "8b0bc96d",
@@ -1065,8 +1061,8 @@
    "Preparé el plan de maquinaria y cuadrillas a partir de las cantidades diarias de producción. Presentaba las solicitudes de inspección en el orden de los trabajos e incluía en el programa las fechas de muestreo y ensayo. Seguía las notificaciones del contrato y los criterios de aceptación del pliego. En las no conformidades analizaba la causa raíz y seguía las acciones correctivas y preventivas hasta su cierre."
   ],
   "experience.5.case.result": [
-   "7f410bd8",
-   "El programa mostraba qué control esperaba la siguiente actividad. El ahorro total declarado por un mejor plan de maquinaria y menos defectos repetidos supera los 5 millones de euros."
+   "3d6ed19f",
+   "El programa mostraba qué control esperaba la siguiente actividad. El ahorro total por un mejor plan de maquinaria y menos defectos repetidos supera los 5 millones de euros."
   ],
   "experience.5.case.lesson": [
    "c039f689",

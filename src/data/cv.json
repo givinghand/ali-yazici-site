@@ -42,8 +42,7 @@
       {
         "value": 0,
         "suffix": "K EUR",
-        "label": "Bildirilen tasarruf",
-        "note": "Yedi projede bildirilen tutarların toplamı",
+        "label": "Toplam tasarruf",
         "auto": "saving"
       },
       {
@@ -57,7 +56,7 @@
     "highlights": [
       {
         "title": "Bütçe ve maliyet kontrolü",
-        "text": "Yedi projede bildirilen tasarrufların toplamı 9,8M+ EUR. Değer mühendisliği önerileri, metraj–hakediş kontrolü ve imalat öncesi çakışma incelemesiyle."
+        "text": "Yedi projede toplam 9,8M+ EUR tasarruf. Değer mühendisliği önerileri, metraj–hakediş kontrolü ve imalat öncesi çakışma incelemesiyle."
       },
       {
         "title": "Proje ölçeği",
@@ -348,7 +347,7 @@
         "role": "Planlama ve Hakediş Mühendisi",
         "start": "2023-04",
         "end": "2024-05",
-        "text": "555 konutlu, 6 bloklu Emlak Konut projesi Tual Adalar'ın (Kartal) planlama ve hakediş süreçleri. Emlak Konut ile resmî yazışmaları, mukayeseli keşifleri ve iş programının aylık güncellemesini yürüttü; 84 taşeronun sözleşme, ilerleme ve hakediş dosyalarını SAP ERP üzerinde kontrol edip onaya sundu. Mimari–statik çakışmaların erken tespiti ve değer mühendisliği önerileriyle proje için bildirilen tasarruf 700.000 EUR.",
+        "text": "555 konutlu, 6 bloklu Emlak Konut projesi Tual Adalar'ın (Kartal) planlama ve hakediş süreçleri. Emlak Konut ile resmî yazışmaları, mukayeseli keşifleri ve iş programının aylık güncellemesini yürüttü; 84 taşeronun sözleşme, ilerleme ve hakediş dosyalarını SAP ERP üzerinde kontrol edip onaya sundu. Mimari–statik çakışmaların erken tespiti ve değer mühendisliği önerileriyle 700.000 EUR tasarruf.",
         "tags": [
           "Teknik ofis",
           "Hakediş",
@@ -393,13 +392,13 @@
           "Mukayeseli keşif: proje değişikliklerinde sözleşme keşfiyle yeni keşfi kalem bazında karşılaştırma; artış–azalış ve yeni birim fiyat hesapları.",
           "İş programının hazırlanması ve aylık güncellenmesi; ilerleme ölçümü ve nakit akışı tahmini.",
           "84 taşeronun aylık hakedişlerinde ilerleme miktarı, ataşman ve kesintileri SAP ERP üzerinde sırayla kontrol etme; mükerrer ödeme ve metraj aşımını onaydan önce ayırma.",
-          "Mimari ve statik paftaları karşılaştırarak çakışmaları imalattan önce tespit etme; değer mühendisliği önerileriyle bildirilen 700.000 EUR tasarruf.",
+          "Mimari ve statik paftaları karşılaştırarak çakışmaları imalattan önce tespit etme; değer mühendisliği önerileriyle 700.000 EUR tasarruf.",
           "SAP ERP'de satın alma talepleri ve maliyet kodlaması; aylık bütçe–gerçekleşen raporlarıyla sapmaları sipariş aşamasında görünür kılma."
         ],
         "case": {
           "challenge": "555 konutlu, 6 bloklu Tual Adalar'da işverenle yazışmalar, proje değişikliklerinin mukayeseli keşifleri ve 84 taşeronun dosyaları birlikte yürüyordu. Her ay hem iş programını güncelliyor hem de hakediş dosyalarını hazırlıyordum. Hatalı bir hakediş hem nakit akışını hem de taşeronla ilişkiyi bozabilirdi.",
           "approach": "Hakediş, sözleşme ve satın alma kayıtlarını SAP ERP üzerinde aynı maliyet kodlarına bağladım. Her dosyada ilerleme miktarını, ataşmanı ve kesintileri sırayla kontrol ettim. Proje değişikliklerini mukayeseli keşifle işverene sundum. Mimari ve statik projeleri karşılaştırıp çakışmaları imalattan önce işaretledim, uygun olanlara değer mühendisliği alternatifi hazırladım.",
-          "result": "Kontrollerini tamamladığım dosyaları onaya sundum. Çakışmaların erken görülmesi ve değer mühendisliği önerileriyle proje için bildirilen tasarruf 700 bin avro. Aylık bütçe–gerçekleşen raporları yönetime aynı maliyet kodlarıyla gitti.",
+          "result": "Kontrollerini tamamladığım dosyaları onaya sundum. Çakışmaların erken görülmesi ve değer mühendisliği önerileriyle projede 700 bin avro tasarruf sağlandı. Aylık bütçe–gerçekleşen raporları yönetime aynı maliyet kodlarıyla gitti.",
           "lesson": "Hakedişte gördüğüm farkların çoğu çarpma hatası değil, kayıtlar arasındaki uyumsuzluktu. Sözleşme, ölçüm ve maliyet kodu aynı satırda durunca eksik olan hemen görünüyor."
         },
         "team": null,
@@ -465,7 +464,7 @@
         "details": [
           "Toprak işleri, alt temel, asfalt kaplama ve sanat yapısı imalatlarını günlük miktar hedefleriyle yürütme; gerçekleşen verimi programla her gün karşılaştırma.",
           "Ağır iş makinesi filosu ve ekiplerin vardiya planlaması; imalat sırasını yeniden düzenleyerek makinelerin boşta bekleme süresini azaltma.",
-          "İmalat sırası ve makine planının iyileştirilmesi, hatalı imalatların tekrarlanmasının azaltılmasıyla bildirilen toplam 5M+ EUR tasarruf.",
+          "İmalat sırası ve makine planının iyileştirilmesi, hatalı imalatların tekrarlanmasının azaltılmasıyla toplam 5M+ EUR tasarruf.",
           "Proje teknik şartnamesine göre muayene ve test planı (ITP); muayene taleplerini imalat sırasına göre iletme, numune ve laboratuvar takibi.",
           "Uygunsuzluklarda kök neden analizi ve DÖF; tekrar eden hataları kalite sistemine ve ekip talimatlarına geri besleme.",
           "Çok uluslu ekiplerle İngilizce saha yönetimi, günlük raporlar ve puantaj."
@@ -473,7 +472,7 @@
         "case": {
           "challenge": "1,95 milyar EUR sözleşme bedelli, 34 km'lik Al Khor Otoyolu projesinde toprak işleri, alt temel, asfalt ve sanat yapıları çok uluslu ekiplerle, Körfez iklim koşullarında yürüyordu. Sözleşmenin bildirim kuralları ile teknik şartnamenin deney ve kabul kriterleri ayrı belgelerdeydi.",
           "approach": "Makine ve ekip planını günlük imalat miktarlarına göre kurdum. Muayene taleplerini imalat sırasına göre ilettim, numune ve test tarihlerini programa ekledim. Sözleşmedeki bildirimleri ve proje teknik şartnamesindeki kabul koşullarını takip ettim. Uygunsuzluklarda kök neden analizi yapıp düzeltici ve önleyici faaliyetleri (DÖF) kapanana kadar izledim.",
-          "result": "Bir sonraki imalatın hangi kontrolü beklediğini programda görebildik. Makine planının iyileştirilmesi ve hatalı imalatların tekrarlanmasının azaltılmasıyla bildirilen toplam tasarruf 5 milyon avronun üzerinde.",
+          "result": "Bir sonraki imalatın hangi kontrolü beklediğini programda görebildik. Makine planının iyileştirilmesi ve hatalı imalatların tekrarlanmasının azaltılmasıyla sağlanan toplam tasarruf 5 milyon avronun üzerinde.",
           "lesson": "Tekrar eden bir hatayı kök nedenine kadar izlemezseniz aynı düzeltmeyi yeniden yapıyorsunuz. Kök neden kaydına bir sonraki kontrol tarihini de yazın."
         },
         "team": 218,
@@ -943,8 +942,7 @@
       {
         "value": 0,
         "suffix": "K EUR",
-        "label": "Reported savings",
-        "note": "Sum of the amounts reported on seven projects",
+        "label": "Total savings",
         "auto": "saving"
       },
       {
@@ -958,7 +956,7 @@
     "highlights": [
       {
         "title": "Budget and cost control",
-        "text": "Savings reported on seven projects total EUR 9.8M+, from value engineering proposals, quantity and payment checks, and clash reviews before construction."
+        "text": "Total savings of EUR 9.8M+ across seven projects, from value engineering proposals, quantity and payment checks, and clash reviews before construction."
       },
       {
         "title": "Project scale",
@@ -1249,7 +1247,7 @@
         "role": "Planning & Progress Payment Engineer",
         "start": "2023-04",
         "end": "2024-05",
-        "text": "Planning and progress payments on Tual Adalar (Kartal), a 555-home, 6-block Emlak Konut development. Handled official correspondence with Emlak Konut, comparative estimates and monthly programme updates; checked the contract, progress and payment files of 84 subcontractors in SAP ERP and submitted them for approval. Reported savings of EUR 700,000 from early detection of architectural–structural clashes and value engineering proposals.",
+        "text": "Planning and progress payments on Tual Adalar (Kartal), a 555-home, 6-block Emlak Konut development. Handled official correspondence with Emlak Konut, comparative estimates and monthly programme updates; checked the contract, progress and payment files of 84 subcontractors in SAP ERP and submitted them for approval. Savings of EUR 700,000 from early detection of architectural–structural clashes and value engineering proposals.",
         "tags": [
           "Technical office",
           "Progress payments",
@@ -1294,13 +1292,13 @@
           "Comparative estimates: compared the contract estimate with revised estimates item by item for design changes; quantity increases and decreases and new unit rates.",
           "Prepared the work programme and updated it monthly; progress measurement and cash-flow forecasting.",
           "Checked progress, measurement sheets and deductions in the monthly payments of 84 subcontractors in SAP ERP; picked out duplicate payments and quantity overruns before approval.",
-          "Cross-checked architectural and structural drawings to find clashes before construction; reported savings of EUR 700,000 from value engineering proposals.",
+          "Cross-checked architectural and structural drawings to find clashes before construction; savings of EUR 700,000 from value engineering proposals.",
           "Purchase requests and cost coding in SAP ERP; monthly budget-vs-actual reports that showed overruns at order stage."
         ],
         "case": {
           "challenge": "On Tual Adalar, a 555-home, 6-block Emlak Konut scheme, employer correspondence, comparative estimates for design changes and the files of 84 subcontractors ran side by side. Every month I both updated the programme and prepared the payment files. One wrong payment could hurt cash flow and the relationship with the subcontractor.",
           "approach": "I tied payments, contracts and purchases to the same cost codes in SAP ERP. In each file I checked the progress quantity, the measurement record and the deductions in that order. I submitted design changes to the employer with comparative estimates. I compared the architectural and structural drawings, marked clashes before construction and prepared value engineering alternatives where they made sense.",
-          "result": "I submitted the files for approval once the checks were complete. The savings reported for the project from early clash detection and value engineering proposals are EUR 700,000. Monthly budget-versus-actual reports went to management under the same cost codes.",
+          "result": "I submitted the files for approval once the checks were complete. Early clash detection and value engineering proposals saved the project EUR 700,000. Monthly budget-versus-actual reports went to management under the same cost codes.",
           "lesson": "Most of the differences I found in payments were not arithmetic errors but mismatches between records. When contract, measurement and cost code sit on one line, the missing piece is easy to see."
         },
         "team": null,
@@ -1366,7 +1364,7 @@
         "details": [
           "Delivered earthworks, sub-base, asphalt paving and structures against daily quantity targets; compared actual productivity with the programme every day.",
           "Shift planning for the heavy-plant fleet and crews; resequenced works to cut idle plant time.",
-          "EUR 5M+ in total reported savings from work sequencing, better plant use and fewer repeated defects.",
+          "EUR 5M+ in total savings from work sequencing, better plant use and fewer repeated defects.",
           "Inspection and test plans (ITP) to the project specification; submitted inspection requests in the order of the works and tracked samples and laboratory tests.",
           "Root-cause analysis and CAPA for non-conformities; fed recurring defects back into the quality system and crew instructions.",
           "Site management in English with multinational crews, daily reports and timesheets."
@@ -1374,7 +1372,7 @@
         "case": {
           "challenge": "On the 34 km Al Khor Expressway, a EUR 1.95B contract, earthworks, sub-base, asphalt and structures ran with multinational crews in Gulf conditions. The contract's notice rules and the specification's test and acceptance criteria sat in separate documents.",
           "approach": "I built the plant and crew plan around daily production quantities. I submitted inspection requests in the order of the works and added sampling and test dates to the programme. I tracked contract notices and the acceptance criteria in the project specification. For non-conformities I ran a root-cause analysis and followed the corrective and preventive actions to closure.",
-          "result": "The programme showed which check the next activity was waiting for. Total reported savings from the improved plant plan and fewer repeated defects are above EUR 5 million.",
+          "result": "The programme showed which check the next activity was waiting for. Total savings from the improved plant plan and fewer repeated defects are above EUR 5 million.",
           "lesson": "If you do not trace a repeated defect to its root cause, you end up making the same repair again. Write the date of the next check into the root-cause record as well."
         },
         "team": 218,

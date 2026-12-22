@@ -86,7 +86,7 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
           <li class={`hx-s s${i}`} style={`--i:${i}`}>
             <small>{m.label}</small>
             <strong><span class="count" data-to={m.value} data-dec={m.dec || undefined}>{metricTxt(m)}</span><em>{m.suffix}</em></strong>
-            <span>{m.note}</span>
+            {m.note && <span>{m.note}</span>}
           </li>
         ))}
       </ul>
@@ -121,7 +121,7 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
     </div>
   </section>
 
-  <Stage dark fly tags="TR QA NZ" label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T('Toplamı {n} milyar euroyu aşan projeler.', 'Projects worth €{n}B+ in total.').replace('{n}', scaleTxt), T('Üç ülke, yedi görev.', 'Three countries, seven roles.'), T('Bildirilen tasarruf {n} milyon euro.', '€{n}M in reported savings.').replace('{n}', savTxt)]} />
+  <Stage dark fly tags="TR QA NZ" label={T('Kariyer özeti', 'Career at a glance')} kicker={T('Kısaca', 'In short')} lines={[T('Toplamı {n} milyar euroyu aşan projeler.', 'Projects worth €{n}B+ in total.').replace('{n}', scaleTxt), T('Üç ülke, yedi görev.', 'Three countries, seven roles.'), T('Toplam tasarruf {n} milyon euro.', '€{n}M in total savings.').replace('{n}', savTxt)]} />
 
   <!-- Yaklaşım -->
   <section id={id.yak} class="band wrap anchor">

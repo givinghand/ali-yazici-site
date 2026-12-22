@@ -486,7 +486,7 @@
   "checked against the payment.": "comparé au paiement.",
   "work stages": "étapes de travail",
   "working paper": "document de travail",
-  "€{n}M in reported savings.": "{n} M€ d’économies déclarées.",
+  "€{n}M in total savings.": "{n} M€ d’économies au total.",
   "Bringing two erection quotes to equal scope": "Ramener deux offres de montage au même périmètre",
   "Career": "Métier",
   "Which modules do eight missing parts stop?": "Quels modules sont bloqués par huit pièces manquantes ?"
@@ -545,12 +545,8 @@
    "Projets dont l’investissement, le coût ou le contrat est public"
   ],
   "metrics.2.label": [
-   "dd354f7d",
-   "Économies déclarées"
-  ],
-  "metrics.2.note": [
-   "330a0bb0",
-   "Somme des montants déclarés sur sept projets"
+   "4bb23272",
+   "Économies totales"
   ],
   "metrics.3.label": [
    "cd0c92cd",
@@ -565,8 +561,8 @@
    "Maîtrise du budget et des coûts"
   ],
   "highlights.0.text": [
-   "898788cf",
-   "Les économies déclarées sur sept projets dépassent 9,8 millions d’euros au total : propositions d’ingénierie de la valeur, contrôles des quantités et des paiements, recherche des conflits avant l’exécution."
+   "5b04e5e1",
+   "Les économies sur sept projets dépassent 9,8 millions d’euros au total : propositions d’ingénierie de la valeur, contrôles des quantités et des paiements, recherche des conflits avant l’exécution."
   ],
   "highlights.1.title": [
    "a90fb390",
@@ -921,8 +917,8 @@
    "Ingénieur planification et situations de travaux"
   ],
   "experience.4.text": [
-   "0e8aef53",
-   "Planification et situations de travaux à Tual Adalar (Kartal), un projet Emlak Konut de 555 logements en 6 bâtiments. Correspondance officielle avec Emlak Konut, estimations comparatives et mise à jour mensuelle du programme ; contrôle dans SAP ERP des contrats, de l’avancement et des dossiers de paiement de 84 sous-traitants, puis soumission à approbation. 700 000 EUR d’économies déclarées grâce à la détection précoce des conflits architecture–structure et aux propositions d’ingénierie de la valeur."
+   "9f7935ea",
+   "Planification et situations de travaux à Tual Adalar (Kartal), un projet Emlak Konut de 555 logements en 6 bâtiments. Correspondance officielle avec Emlak Konut, estimations comparatives et mise à jour mensuelle du programme ; contrôle dans SAP ERP des contrats, de l’avancement et des dossiers de paiement de 84 sous-traitants, puis soumission à approbation. 700 000 EUR d’économies grâce à la détection précoce des conflits architecture–structure et aux propositions d’ingénierie de la valeur."
   ],
   "experience.4.tags.0": [
    "4e9a2138",
@@ -973,8 +969,8 @@
    "Contrôle dans SAP ERP de l’avancement, des attachements et des retenues des situations mensuelles de 84 sous-traitants ; doubles paiements et dépassements de quantités repérés avant approbation."
   ],
   "experience.4.details.4": [
-   "277d57d4",
-   "Comparaison des plans d’architecture et de structure pour trouver les conflits avant l’exécution ; 700 000 EUR d’économies déclarées grâce aux propositions d’ingénierie de la valeur."
+   "a2ebd03b",
+   "Comparaison des plans d’architecture et de structure pour trouver les conflits avant l’exécution ; 700 000 EUR d’économies grâce aux propositions d’ingénierie de la valeur."
   ],
   "experience.4.case.challenge": [
    "662cffa5",
@@ -985,8 +981,8 @@
    "J’ai relié paiements, contrats et achats aux mêmes codes de coût dans SAP ERP. Dans chaque dossier, je contrôlais dans l’ordre l’avancement, l’attachement et les retenues. Je soumettais les modifications de conception au maître d’ouvrage avec des estimations comparatives. Je comparais les plans d’architecture et de structure, je signalais les conflits avant l’exécution et je préparais des variantes d’ingénierie de la valeur lorsqu’elles se justifiaient."
   ],
   "experience.4.case.result": [
-   "b44622a9",
-   "Je soumettais les dossiers à approbation une fois les contrôles terminés. Les économies déclarées pour le projet, issues de la détection précoce des conflits et des propositions d’ingénierie de la valeur, s’élèvent à 700 000 EUR. Les rapports mensuels budget/réalisé étaient remis à la direction avec les mêmes codes de coût."
+   "88cbc5d0",
+   "Je soumettais les dossiers à approbation une fois les contrôles terminés. Les économies pour le projet, issues de la détection précoce des conflits et des propositions d’ingénierie de la valeur, s’élèvent à 700 000 EUR. Les rapports mensuels budget/réalisé étaient remis à la direction avec les mêmes codes de coût."
   ],
   "experience.4.case.lesson": [
    "9b3fce94",
@@ -1045,8 +1041,8 @@
    "Planification par postes de la flotte d’engins lourds et des équipes ; réordonnancement des travaux pour réduire l’immobilisation du matériel."
   ],
   "experience.5.details.2": [
-   "9aa053d2",
-   "Plus de 5 millions d’euros d’économies déclarées grâce à l’ordre des travaux, à un meilleur emploi des engins et à moins de défauts répétés."
+   "e9e3d5e5",
+   "Plus de 5 millions d’euros d’économies grâce à l’ordre des travaux, à un meilleur emploi des engins et à moins de défauts répétés."
   ],
   "experience.5.details.3": [
    "8b0bc96d",
@@ -1065,8 +1061,8 @@
    "J’ai établi le plan des engins et des équipes à partir des quantités de production quotidiennes. Je déposais les demandes d’inspection dans l’ordre des travaux et j’inscrivais au programme les dates de prélèvement et d’essai. Je suivais les notifications contractuelles et les critères d’acceptation du cahier des charges. Pour les non-conformités, j’analysais la cause première et je suivais les actions correctives et préventives jusqu’à leur clôture."
   ],
   "experience.5.case.result": [
-   "7f410bd8",
-   "Le programme montrait quel contrôle attendait l’activité suivante. Les économies totales déclarées grâce à un meilleur plan d’engins et à moins de défauts répétés dépassent 5 millions d’euros."
+   "3d6ed19f",
+   "Le programme montrait quel contrôle attendait l’activité suivante. Les économies totales obtenues grâce à un meilleur plan d’engins et à moins de défauts répétés dépassent 5 millions d’euros."
   ],
   "experience.5.case.lesson": [
    "c039f689",

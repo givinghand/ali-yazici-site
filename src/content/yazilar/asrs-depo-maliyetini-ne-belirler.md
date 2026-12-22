@@ -43,7 +43,7 @@ Genel gider, kâr, beklenmeyen giderler ve KDV en sona eklenir. Kapsam belirsizs
 
 ## 6 ve 8 koridor
 
-Koridor sayısının etkisini görmek için palet hedefini (55.000), yüksekliği (40 m) ve kapsamı sabit tutup yalnız koridor sayısını değiştiriyoruz. Araç yerleşimi her seferinde yeniden çözer: 6 koridorda bina 197,6 × 42,2 m, 8 koridorda 150 × 55,6 m olur. Taban alanı ikisinde de yaklaşık 8.340 m², çelik 5.500 t ve 5.473 t çıkar. Her koridora bir istif makinesi ayrıldığı için makine sayısı da 6'dan 8'e çıkar.
+Koridor sayısının etkisini görmek için palet hedefini (55.000), yüksekliği (40 m), kat sayısını (18), raf derinliğini (çift) ve kapsamı sabit tutuyoruz. İki yerleşim ayrı ayrı çizildi: 6 koridorda bina 197,6 × 42,2 m, 8 koridorda 150 × 55,6 m. Taban alanı ikisinde de yaklaşık 8.340 m², çelik 5.500 t ve 5.473 t, ayak sayısı 2.448'dir. Her koridora bir istif makinesi ayrıldığı için makine sayısı da 6'dan 8'e çıkar.
 
 <div data-gorsel="koridor"></div>
 
@@ -61,7 +61,7 @@ Farkın yaklaşık %91’i mekanik kalemlerden, %12’si yazılım, elektrik ve 
 
 **Fiyat tarihi ve kapsam:** 21.12.2026, 55,00 ₺/€. Raf taşıyıcılı bina, çatı ve cephe, otomasyon, yazılım, yangın, mühendislik ve şantiye giderleri dahil; arsa, radye temel, idari bina, kâr ve KDV hariç. Girdiler gerçek bir projeyi değil, hesap aracındaki referans senaryoyu gösterir.
 
-Aynı karşılaştırmayı araçta açabilirsiniz: [8 koridor](/araclar/asrs-anahtar-teslim/?koridor=8) · [6 koridor, 7 makine](/araclar/asrs-anahtar-teslim/?koridor=6&makine=7).
+Aynı karşılaştırmayı araçta açabilirsiniz: [6 koridor](/araclar/asrs-anahtar-teslim/?ornek=referans) · [8 koridor](/araclar/asrs-anahtar-teslim/?koridor=8&L=150&W=55.6&tonaj=5473) · [6 koridor, 7 makine](/araclar/asrs-anahtar-teslim/?koridor=6&makine=7).
 
 ## Kendi deponuz için
 

@@ -43,7 +43,7 @@ Overheads, profit, contingencies and VAT are added last. If the scope is unclear
 
 ## 6 versus 8 aisles
 
-To see the effect of the number of aisles, we hold the pallet target (55,000), the height (40 m) and the scope constant and change only the number of aisles. The tool solves the layout again each time: with 6 aisles the building is 197.6 × 42.2 m, with 8 aisles 150 × 55.6 m. The footprint is about 8,340 m² in both, and the steel comes to 5,500 t and 5,473 t. One stacker crane is assigned to each aisle, so the number of machines rises from 6 to 8.
+To see the effect of the number of aisles, we hold the pallet target (55,000), the height (40 m), the number of levels (18), the rack depth (double) and the scope constant. Two layouts were drawn separately: with 6 aisles the building is 197.6 × 42.2 m, with 8 aisles 150 × 55.6 m. The footprint is about 8,340 m² in both, the steel is 5,500 t and 5,473 t, and there are 2,448 uprights. One stacker crane is assigned to each aisle, so the number of machines rises from 6 to 8.
 
 <div data-gorsel="koridor"></div>
 
@@ -61,7 +61,7 @@ About 91% of the difference comes from the mechanical items and 12% from softwar
 
 **Price date and scope:** 21 December 2026, ₺55.00/€. Includes the rack-supported building, roof and walls, automation, software, fire protection, engineering and site running costs; excludes land, raft foundation, office building, profit and VAT. The inputs are the reference scenario of the calculation tool, not a real project.
 
-You can open the same comparison in the tool: [8 aisles](/en/tools/asrs-turnkey/?koridor=8) · [6 aisles, 7 cranes](/en/tools/asrs-turnkey/?koridor=6&makine=7).
+You can open the same comparison in the tool: [6 aisles](/en/tools/asrs-turnkey/?ornek=referans) · [8 aisles](/en/tools/asrs-turnkey/?koridor=8&L=150&W=55.6&tonaj=5473) · [6 aisles, 7 cranes](/en/tools/asrs-turnkey/?koridor=6&makine=7).
 
 ## For your own warehouse
 

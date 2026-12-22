@@ -13,7 +13,7 @@ import Profile from './Profile.astro';
 import Icon from './Icon.astro';
 import { getCollection } from 'astro:content';
 import { cv, fmtDate } from '../data/site';
-import { FULL_NAME } from '../data/person';
+import { FULL_NAME, PORTRAIT } from '../data/person';
 import { tools, toolStatus, toolText } from '../data/tools';
 import { tt, ui, href, catName, cvPdf as pdfOf, type Lang } from '../i18n';
 import PostCover from './PostCover.astro';
@@ -108,9 +108,9 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
         <p class="kicker">{T('Özet', 'Summary')}</p>
         <h2 class="ozx-h">{ozH[0]} <em>{ozH[1]}</em></h2>
         <p class="ozx-by">{FULL_NAME} · {t.title}</p>
-        <div class="ozx-seal" aria-hidden="true">
-          <svg viewBox="0 0 200 200"><defs><path id="ozx-c" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0" /></defs><circle cx="100" cy="100" r="94" /><circle cx="100" cy="100" r="58" /><text direction="ltr"><textPath href="#ozx-c" textLength="470" lengthAdjust="spacing">{[T('Saha', 'Site'), T('Teknik ofis', 'Technical office'), T('İhale', 'Tender'), T('Kalite', 'Quality')].join(' · ')} ·</textPath></text></svg>
-          <b>AKY</b>
+        <div class="ozx-seal">
+          <svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="ozx-c" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0" /></defs><circle cx="100" cy="100" r="94" /><circle cx="100" cy="100" r="66" /><text direction="ltr"><textPath href="#ozx-c" textLength="470" lengthAdjust="spacing">{[T('Saha', 'Site'), T('Teknik ofis', 'Technical office'), T('İhale', 'Tender'), T('Kalite', 'Quality')].join(' · ')} ·</textPath></text></svg>
+          <img class="ozx-ph" src={PORTRAIT} alt={FULL_NAME} width="480" height="480" loading="lazy" decoding="async" />
         </div>
       </div>
       <div class="ozx-body">

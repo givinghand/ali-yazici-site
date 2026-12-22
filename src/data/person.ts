@@ -6,4 +6,7 @@ export const NAME_VARIANTS = [
   'Ali K. Yazıcı', 'Ali K Yazıcı', 'Ali Yazıcı', 'A. K. Yazıcı',
   'Ali Kasim Yazici', 'Ali K. Yazici', 'Ali K Yazici', 'Ali Yazici',
 ];
+// Fotoğraf: yapısal veride kişi görseli (kare) ve Hakkımda'daki portre
+export const PHOTO = '/gorseller/kisi/ali-kasim-yazici.jpg';
+export const PORTRAIT = '/gorseller/kisi/ali-kasim-yazici-portre.webp';
 export const NAME_PARTS = { givenName: 'Ali', additionalName: 'Kasım', familyName: 'Yazıcı' };

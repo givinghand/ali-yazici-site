@@ -1006,5 +1006,8 @@ html[dir=rtl] .sn-rail { direction: ltr }
   html .lx .lx-q { font-size: 8vw } .ls-ctl { flex: 1 1 100% }
   .prose figure.hk { overflow-x: auto } .cs-now { white-space: normal !important; margin-inline: 0 !important }
   .listen, .ls-ctl { flex-wrap: wrap !important } .listen > * { flex-wrap: wrap !important; border-radius: 24px !important }
+  body .gr-o li { flex-wrap: wrap } body .cs-ex { padding-inline: 14px } body .gr { padding-inline: 14px }
+  body .gr-o b, body .lx-list a, body .lx-list a * { min-width: 0; white-space: normal; overflow-wrap: anywhere }
+  body .rel-grid { grid-template-columns: minmax(0, 1fr) } body .csx-ui { display: flex; flex-wrap: wrap }
   .cs-meta dl, .cs-meta dl > div { grid-template-columns: minmax(0, 1fr) !important }
 }

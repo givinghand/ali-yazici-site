@@ -2,14 +2,14 @@
 title: "Aynı palet kapasitesinde iki koridor daha kaç avro tutar?"
 seo: "ASRS depo maliyetini ne belirler?"
 description: "55.000 paletlik bir depoda altı koridordan sekize geçmek bütçeyi nasıl etkiler? Makine, ray ve otomasyon maliyetlerini karşılaştırın."
-answer: "55.000 palet hedefi ve yaklaşık 8.340 m² taban sabitken altı koridordan sekize geçmek örnek bütçeyi 1.125.258 € (%4,8) artırır; farkın yaklaşık %97'si istif makinesi, ray ve konveyörden gelir. Genel bütçeyi ise kapasite ve geometri, çelik yapı, makine, yazılım, saha işleri, endeks ve kur ile kapsam belirler."
+answer: "55.000 palet hedefi ve yaklaşık 8.340 m² taban sabitken altı koridordan sekize geçmek örnek bütçeyi 1.678.150 € (%9,0) artırır; farkın yaklaşık üçte ikisi istif makinesi, ray ve konveyörden gelir. Genel bütçeyi ise kapasite ve geometri, çelik yapı, makine, yazılım, saha işleri, endeks ve kur ile kapsam belirler."
 date: 2026-11-27
 updated: 2026-12-22
 category: Maliyet
 tags: [AS/RS, depo, maliyet, raf-sistemleri, teklif]
 ---
 
-55.000 palet hedefi ve aynı taban alanıyla altı koridordan sekize geçince örnek bütçe **1.125.258 avro** artıyor. Farkın hangi kısmı makineden, hangisi ray ve otomasyondan geliyor?
+55.000 palet hedefi ve aynı taban alanıyla altı koridordan sekize geçince örnek bütçe **1.678.150 avro** artıyor. Farkın hangi kısmı makineden, hangisi ray ve otomasyondan geliyor?
 
 Otomatik depolama ve geri alma sistemi (**AS/RS**, aramalarda ASRS), depolama yüksekliğini artırarak aynı arsada daha fazla palet saklar. Önce bütçeyi kuran kalemlere, sonra bu karşılaştırmanın dökümüne bakalım. Kalem yapısı sitedeki [otomatik depo bütçe aracıyla](/araclar/asrs-anahtar-teslim) aynıdır.
 
@@ -50,16 +50,15 @@ Koridor sayısının etkisini görmek için palet hedefini (55.000), yüksekliğ
 | Kalem | 6 koridor, 6 makine | 8 koridor, 8 makine | Fark |
 |---|---:|---:|---:|
 | Mekanik (istif makinesi, ray, konveyör, istasyon) | 3.761.756 € | 4.852.400 € | +1.090.644 € |
-| Çelik, montaj işçiliği ve vinç | 9.621.225 € | 9.776.817 € | +155.592 € |
+| Çelik, montaj işçiliği ve vinç | 9.509.639 € | 9.674.303 € | +164.664 € |
 | Yazılım, elektrik, test | 1.143.819 € | 1.284.051 € | +140.232 € |
-| Bina kabuğu (çatı, cephe) | 2.589.681 € | 2.347.008 € | −242.673 € |
-| Diğer kalemler | 6.299.061 € | 6.280.524 € | −18.537 € |
-| **Toplam** | **23.415.542 €** | **24.540.800 €** | **+1.125.258 € (%4,8)** |
-| Palet başına | 426 € | 446 € | +20 € |
+| Diğer kalemler | 4.296.849 € | 4.579.459 € | +282.610 € |
+| **Toplam** | **18.712.063 €** | **20.390.213 €** | **+1.678.150 € (%9,0)** |
+| Palet başına | 340 € | 371 € | +31 € |
 
-Farkın yaklaşık %97’si mekanik kalemlerden, %12’si yazılım, elektrik ve testten gelir. Bina kabuğu ise ucuzlar: 8 koridorlu bina daha kısa ve geniş olduğu için çevresi ve cephe alanı küçülür. Karşılığında montaj süresi 12 aydan 10 aya iner; kısalan süre teminat, finansman ve eskalasyon kalemlerini de bir miktar azaltır. Saatlik kapasiteyi karşılaştırmak için giriş ve çıkış noktalarındaki bekleme sürelerini de hesaplayın; makine sayısı tek başına sistemin çıkış hızını vermez. Aynı 6 koridora yedek amaçlı yedinci bir makine eklenirse toplam 23.908.982 € olur; ama bu makine başka koridora geçemiyorsa kapasite artmaz.
+Farkın yaklaşık %65’i mekanik kalemlerden, %8’i yazılım, elektrik ve testten gelir. Kule vinç sayısı tonaja bağlı olduğu için iki yerleşimde de 2 raylı vinç çalışır; artan montaj işçiliği bu yüzden süreyi 12 aydan 13 aya uzatır ve şantiye, teminat ve finansman kalemlerini de büyütür. Saatlik kapasiteyi karşılaştırmak için giriş ve çıkış noktalarındaki bekleme sürelerini de hesaplayın; makine sayısı tek başına sistemin çıkış hızını vermez. Aynı 6 koridora yedek amaçlı yedinci bir makine eklenirse toplam 19.205.502 € olur; ama bu makine başka koridora geçemiyorsa kapasite artmaz.
 
-**Fiyat tarihi ve kapsam:** 21.12.2026, 55,00 ₺/€. Raf taşıyıcılı bina, çatı ve cephe, otomasyon, yazılım, yangın, mühendislik ve şantiye giderleri dahil; arsa, radye temel, idari bina, kâr ve KDV hariç. Girdiler gerçek bir projeyi değil, hesap aracındaki referans senaryoyu gösterir.
+**Fiyat tarihi ve kapsam:** 21.12.2026, 55,00 ₺/€. Raf taşıyıcılı çelik yapı, otomasyon, yazılım, yangın, mühendislik ve şantiye giderleri dahil; arsa, radye temel, çatı ve cephe kaplaması (işveren kapsamı), idari bina, kâr ve KDV hariç. Girdiler gerçek bir projeyi değil, hesap aracındaki referans senaryoyu gösterir.
 
 Aynı karşılaştırmayı araçta açabilirsiniz: [6 koridor](/araclar/asrs-anahtar-teslim/?ornek=referans) · [8 koridor](/araclar/asrs-anahtar-teslim/?koridor=8&L=150&W=55.6&tonaj=5473) · [6 koridor, 7 makine](/araclar/asrs-anahtar-teslim/?koridor=6&makine=7).
 

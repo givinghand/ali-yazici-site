@@ -253,6 +253,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
 
     <aside class="out" id="ozet" tabindex="0" aria-label={T('Hesap özeti', 'Calculation summary')}>
       <nav class="oz-nav" aria-label={T('Özet bölümleri', 'Summary sections')}><a href="#oz-toplam">{T('Toplam', 'Total')}</a><a href="#oz-dagilim">{T('Dağılım', 'Breakdown')}</a><a href="#oz-aktar">{T('Dışa aktar', 'Export')}</a></nav>
+      <figure class="iso" id="iso" aria-label={T('Depo şeması', 'Warehouse diagram')}><svg viewBox="0 0 340 230" role="img"></svg><figcaption data-o="isoCap">{T('Ölçüler girilince depo şeması çizilir.', 'The diagram appears once the dimensions are entered.')}</figcaption></figure>
       <div class="total bp" id="oz-toplam">
         <div class="total-top"><span data-o="mbas">{T("Toplam maliyet · KDV hariç", "Total cost · excl. VAT")}</span><span class="pill" id="o-pill">—</span></div>
         <strong data-o="maliyet" aria-live="polite">—</strong>
@@ -749,6 +750,14 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .krl tfoot td { font-weight: 700; border-bottom: 0; border-top: 2px solid var(--ink) } .krl tfoot td:last-child { color: var(--num) }
   .lokout.yer { margin: 10px 0 2px; padding: 9px 12px; background: var(--paper-2); border-left: 3px solid var(--acc); font: 500 12.5px/1.55 var(--mono) }
   .lokout.yer.bad { border-left-color: var(--bad) }
+  .iso { margin: 0 0 14px; padding: 10px 10px 8px; border: 1px solid var(--rule); background: var(--paper-2); color: var(--ink) }
+  .iso svg { display: block; width: 100%; height: auto; overflow: visible }
+  .iso figcaption { font: 500 11px/1.45 var(--mono); color: var(--ink-2); margin-top: 6px; text-align: center; letter-spacing: .01em }
+  .iso :global(.f-top) { fill: color-mix(in srgb, var(--acc) 7%, transparent) } .iso :global(.f-front) { fill: color-mix(in srgb, var(--ink) 4%, transparent) } .iso :global(.f-side) { fill: color-mix(in srgb, var(--ink) 9%, transparent) }
+  .iso :global(.e) { fill: none; stroke: var(--ink); stroke-width: 1.1; stroke-linejoin: round } .iso :global(.e2) { fill: none; stroke: var(--ink); stroke-width: .45; opacity: .22 }
+  .iso :global(.ai) { stroke: var(--acc); stroke-width: .9; stroke-dasharray: 3 2; fill: none } .iso :global(.fl) { fill: none; stroke: var(--ink); stroke-width: .6; stroke-dasharray: 2 3; opacity: .4 }
+  .iso :global(.dm) { stroke: var(--acc-ink, var(--acc)); stroke-width: .7; fill: none } .iso :global(.dt) { font: 600 10px var(--mono); fill: var(--acc-ink, var(--acc)); paint-order: stroke; stroke: var(--paper-2); stroke-width: 3px }
+  .iso :global(.lb) { font: 600 9.5px var(--mono); fill: var(--ink-2); paint-order: stroke; stroke: var(--paper-2); stroke-width: 3px }
   .lbl .req { display: inline; color: var(--bad); font-weight: 700; margin-left: 3px }
   .row.need input, .row.need select { border-color: var(--bad) !important; box-shadow: inset 0 0 0 1px var(--bad) }
   
@@ -986,6 +995,43 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     }
 
     // ------------------------------------------------ hesap ve çıktı
+    function isoCiz(P: any) {
+      const svg = $('#iso svg') as SVGSVGElement, cap = outs('isoCap')[0];
+      const ok = (k: string) => isN(P[k]) && P[k] > 0;
+      if (!ok('L') || !ok('W') || !ok('H')) { svg.innerHTML = ''; cap.textContent = Tr('Boy, en ve yükseklik girilince depo şeması çizilir.', 'The diagram appears once length, width and height are entered.'); return; }
+      const L = P.L, W = P.W, H = P.H, A = ok('koridor') ? Math.round(P.koridor) : 0, K = ok('kat') ? Math.round(P.kat) : 0;
+      const c = Math.cos(Math.PI / 6), sn = 0.5, VW = 340, VH = 230, m = 30;
+      const sc = Math.min((VW - 2 * m) / ((L + W) * c), (VH - 2 * m) / ((L + W) * sn + H));
+      const ox = m + W * c * sc, oy = VH - m + 4;
+      const pt = (x: number, y: number, z: number) => [ox + (x - y) * c * sc, oy - (x + y) * sn * sc - z * sc];
+      const pl = (a: number[][]) => a.map((q) => q.map((v) => v.toFixed(1)).join(',')).join(' ');
+      const P3 = (x: number, y: number, z: number) => pt(x, y, z);
+      const poly = (pts: number[][], cls: string) => `<polygon class="${cls}" points="${pl(pts)}"/>`;
+      const line = (a: number[], b: number[], cls: string) => `<line class="${cls}" x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}"/>`;
+      const txt = (q: number[], t: string, cls = 'dt', anc = 'middle', dy = 0) => `<text class="${cls}" x="${q[0].toFixed(1)}" y="${(q[1] + dy).toFixed(1)}" text-anchor="${anc}">${t}</text>`;
+      let o = '';
+      // yüzler
+      o += poly([P3(0, W, 0), P3(0, W, H), P3(0, 0, H), P3(0, 0, 0)], 'f-side');
+      o += poly([P3(0, 0, 0), P3(L, 0, 0), P3(L, 0, H), P3(0, 0, H)], 'f-front');
+      o += poly([P3(0, 0, H), P3(L, 0, H), P3(L, W, H), P3(0, W, H)], 'f-top');
+      // kat çizgileri ön ve yan yüzde
+      if (K > 1 && K <= 60) for (let i = 1; i < K; i++) { const z = (H * i) / K; o += line(P3(0, 0, z), P3(L, 0, z), 'e2') + line(P3(0, 0, z), P3(0, W, z), 'e2'); }
+      // koridorlar çatıda ve yan yüzde: her koridor bir modülün ortasında
+      if (A > 0 && A <= 60) for (let i = 0; i < A; i++) { const y = ((i + 0.5) * W) / A; o += line(P3(0, y, H), P3(L, y, H), 'ai') + line(P3(0, y, 0), P3(0, y, H), 'ai'); }
+      // dış kenarlar
+      o += poly([P3(0, 0, 0), P3(L, 0, 0), P3(L, 0, H), P3(L, W, H), P3(0, W, H), P3(0, W, 0)], 'e');
+      o += line(P3(0, 0, 0), P3(0, 0, H), 'e') + line(P3(0, 0, H), P3(L, 0, H), 'e') + line(P3(0, 0, H), P3(0, W, H), 'e');
+      // ölçü çizgileri
+      const d = 7 / sc; // ekranda yaklaşık 7 px dışarı
+      const f1 = (v: number) => fmt(v, v % 1 ? 1 : 0);
+      { const a = P3(0, -d * 1.6, 0), b = P3(L, -d * 1.6, 0); o += line(a, b, 'dm') + line(P3(0, -d * 0.6, 0), P3(0, -d * 2.2, 0), 'dm') + line(P3(L, -d * 0.6, 0), P3(L, -d * 2.2, 0), 'dm'); o += txt([(a[0] + b[0]) / 2 + 8, (a[1] + b[1]) / 2], `L ${f1(L)} m`, 'dt', 'start', 14); }
+      { const a = P3(0, 0, 0), b = P3(0, W, 0); const sh = (q: number[]) => [q[0] - 7, q[1] + 4]; o += line(sh(a), sh(b), 'dm') + line(a, sh(a), 'dm') + line(b, sh(b), 'dm'); o += txt([(sh(a)[0] + sh(b)[0]) / 2 - 4, (sh(a)[1] + sh(b)[1]) / 2 + 12], `W ${f1(W)} m`, 'dt', 'end'); }
+      { const a = P3(L, 0, 0), b = P3(L, 0, H); const sh = (q: number[]) => [q[0] + 10, q[1]]; o += line(sh(a), sh(b), 'dm') + line(a, sh(a), 'dm') + line(b, sh(b), 'dm'); o += txt([sh(a)[0] + 4, (a[1] + b[1]) / 2 + 3], `H ${f1(H)} m`, 'dt', 'start'); }
+      if (A > 0) o += txt(P3(L * 0.5, W * 0.5, H), `${A} ${Tr('koridor', 'aisles')}`, 'lb', 'middle', -6);
+      svg.innerHTML = o;
+      const dr = P.derinlik === 'cift' ? Tr('çift derin', 'double-deep') : P.derinlik === 'tek' ? Tr('tek derin', 'single-deep') : '';
+      cap.textContent = [A ? `${A} ${Tr('koridor', 'aisles')}` : '', dr, K ? `${K} ${Tr('kat', 'levels')}` : '', `${fmt(L * W)} m²`, ok('tonaj') ? `${fmt(P.tonaj)} t` : '', ok('palet') ? `${fmt(P.palet)} ${Tr('palet', 'pallets')}` : ''].filter(Boolean).map((x) => x.replace(/ /g, '\u00a0')).join(' · ');
+    }
     function render(flash = true) {
       const anaAd = (k: string) => { const r: any = PROJE.find((x: any) => x[0] === k) || PROJE_SEC.find((x: any) => x[0] === k); return r ? (EN ? r[2] : r[1]) : k; };
       const S = read();
@@ -1159,6 +1205,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         yo.textContent = `${Tr('Kontrol', 'Check')}: ${fmt(YR.A)} ${Tr('koridor', YR.A === 1 ? 'aisle' : 'aisles')} × ${dr} × ${fmt(YR.kat)} ${Tr('kat', 'levels')} × ${fmt(YR.gozN)} ${Tr('göz', 'bays')}${kp}${hk}`;
         yo.classList.toggle('bad', !!YR.sigmadi);
       }
+      // 3B depo şeması: girilen boy, en, yükseklik, koridor ve kat ile ölçekli izometrik çizim
+      isoCiz(S.proje);
       // Satır girdilerinin gri değeri motorun kullandığı değerdir (referans girdi ya da tek girdili kalemde türetilen miktar)
       for (const row of R.satirlar) {
         const xs = (row.r.x || []).filter((x: any) => x[4] !== 'sel');

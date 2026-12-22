@@ -169,7 +169,7 @@ The same scenario opens as an example in the current v11 version of the tool: [o
 | Financial items | 5% overheads and risk | €1,122,276 (insurance, bonds, financing, FX risk, contingency) |
 | Site preparation and site running costs | inside other items | €1,007,983 as separate items |
 
-The difference does not come from tonnage or productivity; person-days are the same in both. The tool prices overheads and risk, site preparation, site running costs and testing separately, where the paper uses a single percentage. It also derives duration from the number of cranes and the monthly capacity per crane, which gives a longer programme. The steel share falls to 43% for the same reason: steel has not become cheaper, the items next to it have become visible. Lira items in the tool follow current indices, so the result changes over time; the figure here is dated 21 December 2026.
+The difference does not come from tonnage or productivity; person-days are the same in both. The tool prices overheads and risk, site preparation, site running costs and testing separately, where the paper uses a single percentage. It also derives duration from the number of cranes and the monthly capacity per crane, which gives a longer programme. The steel share falls to 43% for the same reason: steel has not become cheaper, the items next to it have become visible. Lira items in the tool follow current indices, so the result changes over time; the figure here is dated 21 December 2026. Version v12 of the tool (22 December 2026) derives the layout from capacity and height and rebuilds the stacker crane and building items from the price cards of an independent technical audit, so the same link now gives €12,553,732; Table 5 keeps the v11 values.
 
 ## Sensitivity analysis
 

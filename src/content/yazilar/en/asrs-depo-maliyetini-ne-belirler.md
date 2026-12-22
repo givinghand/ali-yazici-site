@@ -2,14 +2,14 @@
 title: "What two more aisles cost at the same storage capacity"
 seo: "What drives the cost of an ASRS warehouse?"
 description: "How does going from six to eight aisles change the budget of a 55,000-pallet warehouse? Compare crane, rail and automation costs."
-answer: "With 55,000 pallet positions and 5,500 t of steel held constant, going from six to eight aisles raises the example budget by €1,518,955 (7.1%); about 71% of the difference comes from cranes, rail and conveyors. The overall budget is set by capacity and geometry, steel, machinery, software, site works, indices and exchange rates, and scope."
+answer: "With a 55,000-pallet target and a footprint of about 8,340 m² held constant, going from six to eight aisles raises the example budget by €1,199,035 (5.1%); about 91% of the difference comes from cranes, rail and conveyors. The overall budget is set by capacity and geometry, steel, machinery, software, site works, indices and exchange rates, and scope."
 date: 2026-11-27
 updated: 2026-12-22
 category: Maliyet
 tags: [AS/RS, warehouse, cost, racking, tender]
 ---
 
-With 55,000 pallet positions and 5,500 tonnes of steel held constant, the example budget rises by **€1,518,955** when the layout goes from six aisles to eight. How much of that comes from the cranes, and how much from rail and automation?
+With a 55,000-pallet target and the same footprint, the example budget rises by **€1,199,035** when the layout goes from six aisles to eight. How much of that comes from the cranes, and how much from rail and automation?
 
 An automated storage and retrieval system (**AS/RS**, often searched as ASRS) uses height: a taller rack layout can create more pallet locations on the same footprint. We start with the items that make up the budget, then break down this comparison. The item structure is the same as in the [automated warehouse budget tool](/en/tools/asrs-turnkey).
 
@@ -43,18 +43,19 @@ Overheads, profit, contingencies and VAT are added last. If the scope is unclear
 
 ## 6 versus 8 aisles
 
-To see the effect of the number of aisles, we hold pallet positions and steel tonnage constant: both columns have 5,500 t of steel, 55,000 pallets, a 12,000 m² footprint and the same scope. This example assigns one stacker crane to each aisle, so the number of machines rises from 6 to 8 with the aisles.
+To see the effect of the number of aisles, we hold the pallet target (55,000), the height (40 m) and the scope constant and change only the number of aisles. The tool solves the layout again each time: with 6 aisles the building is 197.6 × 42.2 m, with 8 aisles 150 × 55.6 m. The footprint is about 8,340 m² in both, and the steel comes to 5,500 t and 5,473 t. One stacker crane is assigned to each aisle, so the number of machines rises from 6 to 8.
 
 | Item | 6 aisles, 6 cranes | 8 aisles, 8 cranes | Difference |
 |---|---:|---:|---:|
-| Mechanical (cranes, rail, conveyors, stations) | €3,422,000 | €4,506,000 | +€1,084,000 |
-| Steel and erection labour | €9,210,931 | €9,348,153 | +€137,222 |
-| Software, electrical, testing | €1,144,013 | €1,265,168 | +€121,155 |
-| Other items | €7,723,789 | €7,900,367 | +€176,578 |
-| **Total** | **€21,500,733** | **€23,019,688** | **+€1,518,955 (7.1%)** |
-| Per pallet | €391 | €419 | +€28 |
+| Mechanical (cranes, rail, conveyors, stations) | €3,761,756 | €4,852,400 | +€1,090,644 |
+| Steel, erection labour and cranage | €9,621,225 | €9,762,904 | +€141,679 |
+| Software, electrical, testing | €1,143,819 | €1,282,233 | +€138,414 |
+| Building envelope (roof, walls) | €2,589,681 | €2,347,008 | −€242,673 |
+| Other items | €6,299,061 | €6,370,032 | +€70,971 |
+| **Total** | **€23,415,542** | **€24,614,577** | **+€1,199,035 (5.1%)** |
+| Per pallet | €426 | €448 | +€22 |
 
-About 71% of the difference comes from the mechanical items and 8% from software, electrical works and testing. In return the erection period falls from 12 to 10 months. To compare hourly throughput, include the waiting times at the inbound and outbound stations; the number of machines alone does not give the system output. Adding a seventh, spare machine to the same 6 aisles brings the total to €21,920,626; if that machine cannot move between aisles, capacity does not increase.
+About 91% of the difference comes from the mechanical items and 12% from software, electrical works and testing. The building envelope gets cheaper: the 8-aisle building is shorter and wider, so its perimeter and wall area shrink. In return the erection period falls from 12 to 10 months. To compare hourly throughput, include the waiting times at the inbound and outbound stations; the number of machines alone does not give the system output. Adding a seventh, spare machine to the same 6 aisles brings the total to €23,849,136; if that machine cannot move between aisles, capacity does not increase.
 
 **Price date and scope:** 21 December 2026, ₺55.00/€. Includes the rack-supported building, roof and walls, automation, software, fire protection, engineering and site running costs; excludes land, raft foundation, office building, profit and VAT. The inputs are the reference scenario of the calculation tool, not a real project.
 

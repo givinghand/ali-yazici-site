@@ -25,6 +25,9 @@ function grupla(tablo: string) {
   return out.replace('<table', '<table class="gruplu"');
 }
 
+// Tabloda tutar ile para birimi aynı satırda kalır
+const tekParca = (h: string) => h.replace(/(\d) (?=€|₺|TL(?![\p{L}]))/gu, '$1\u00a0');
+
 function tablolar(html: string, en: boolean) {
   let ad = '', fig = 0;
   return html.replace(/<h[2-4][^>]*>[\s\S]*?<\/h[2-4]>|<div class="tbl-cap">[\s\S]*?<\/div>|<\/?figure[^>]*>|<table[\s\S]*?<\/table>/g, (p) => {
@@ -32,7 +35,7 @@ function tablolar(html: string, en: boolean) {
     if (p.startsWith('<figure')) { fig++; return p; }
     if (p.startsWith('</figure')) { fig--; return p; }
     if (fig) return p;
-    return `<div class="tbx" data-ad="${nitelik(`${en ? 'Table' : 'Tablo'}: ${ad.replace(/^(Tablo|Table)\s*/, '')}`)}">${grupla(p)}</div>`;
+    return `<div class="tbx" data-ad="${nitelik(`${en ? 'Table' : 'Tablo'}: ${ad.replace(/^(Tablo|Table)\s*/, '')}`)}">${tekParca(grupla(p))}</div>`;
   });
 }
 

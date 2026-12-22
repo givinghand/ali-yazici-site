@@ -360,22 +360,6 @@ function scrollStory() {
   cleanups.push(kaydirinca(f));
 }
 
-// Kısaca: sayılar durgun panoda okunur; sahneli geçiş yalnız düğmeyle kurulur ve aynı düğmeyle kapanır
-function sahne() {
-  const b = document.querySelector<HTMLButtonElement>('[data-sahne-ac]'), kap = document.querySelector<HTMLElement>('[data-sahne]');
-  if (!b || !kap) return () => {};
-  let kapat: (() => void) | null = null;
-  const ac = () => {
-    const a = kap.hidden;
-    if (!a) b.scrollIntoView({ block: 'center', behavior: 'auto' });
-    kap.hidden = !a;
-    b.setAttribute('aria-expanded', String(a));
-    if (a) { kapat ??= flyStage(); kap.scrollIntoView({ block: 'start', behavior: reduce() ? 'auto' : 'smooth' }); }
-  };
-  b.addEventListener('click', ac);
-  return () => { b.removeEventListener('click', ac); kapat?.(); };
-}
-
 // Kahraman sahnesi: masaüstünde sabitlenmiş bölümde kaydırma ilerlemesi (--hp), dört rakamın sırayla gelişi,
 // imleç ışığı. Mobilde/hareket azaltıldığında rakamlar ekrana girince açılır.
 function heroScroll() {
@@ -533,7 +517,7 @@ async function init() {
     () => { const cv = document.getElementById('hero-cv') as HTMLCanvasElement | null; if (cv) cleanups.push(hero(cv)); },
     () => cleanups.push(landing()),
     intro, cursor, ambient, autoReveal, () => cleanups.push(sectionGates()),
-    () => cleanups.push(stage(), sahne()),
+    () => cleanups.push(stage(), flyStage()),
     () => cleanups.push(edu(), certs(), split(), marquee()),
     () => cleanups.push(tilt(), spotlight()), () => cleanups.push(rails(), scrollFx()),
     () => cleanups.push(ripple(), approach(), tlFollow()),

@@ -492,7 +492,6 @@
   "Which modules do eight missing parts stop?": "Какие модули остановят восемь недостающих деталей?",
   "12 sheets left over": "остаётся 12 листов",
   "13.0 hours": "13.0 часов",
-  "3 countries, 7 roles": "3 страны, 7 должностей",
   "3.5 hours": "3.5 часа",
   "37 sheets": "37 листов",
   "4 sheets left over": "остаётся 4 листа",
@@ -508,11 +507,9 @@
   "Bid and cost": "Тендер и стоимость",
   "Card view": "Карточками",
   "Close-out": "Завершение",
-  "Combined size of the projects": "Общий объём проектов",
   "Compare the tools": "Сравнить инструменты",
   "Contract and subcontractors": "Договор и субподрядчики",
   "Converted €3,727,273 + scope €210,000": "После пересчёта €3,727,273 + состав €210,000",
-  "Countries and roles": "Страны и должности",
   "Crane hours in one day": "Часы крана за один день",
   "Currency adjustment": "Пересчёт валюты",
   "Dark": "Тёмная",
@@ -526,7 +523,6 @@
   "Estimate a cost": "Оценить стоимость",
   "Estimate construction costs and check payments. Find guides and Excel templates.": "Оценивайте стоимость строительства и проверяйте оплату работ. Руководства и шаблоны Excel.",
   "Example limit": "Предел в примере",
-  "Example project": "Пример проекта",
   "Example reading 14 mm": "Измерено в примере 14 мм",
   "Example scenario. 10 mm is an assumption for this example; each project specification sets its own limit.": "Условный пример. 10 мм принято только для этого примера; предел задаёт спецификация каждого проекта.",
   "Excavation is measured in m³ and drainage in metres; the two lines are never added.": "Выемка измеряется в м³, дренаж в метрах; эти строки не складываются.",
@@ -550,7 +546,6 @@
   "Plan and actual, each work in its own unit": "План и факт, каждая работа в своей единице",
   "Planning and control": "Планирование и контроль",
   "Plaster −105.12 m²": "Штукатурка −105.12 м²",
-  "Play the scene": "Запустить сцену",
   "Pre-line inspection": "Проверка перед закрытием",
   "Previous post": "Предыдущая статья",
   "Previous tool": "Предыдущий инструмент",
@@ -574,7 +569,6 @@
   "Three bids on one basis: euros, delivered to site, supervisor included": "Три предложения на одной основе: евро, доставка на площадку, с шеф-монтажом",
   "Total change across 24 flats": "Общее изменение на 24 квартиры",
   "Total from the blocks": "Сумма по блокам",
-  "Total savings": "Общая экономия",
   "Two orders for the same floor": "Два заказа для одного этажа",
   "Your most recent tools come first": "Сначала недавно открытые инструменты",
   "floor −30.24 m²": "пол −30.24 м²",
@@ -584,8 +578,7 @@
   "open with example": "открыть с примером",
   "project limit 10 mm": "предел проекта 10 мм",
   "show sub-items": "показать подпункты",
-  "skirting −14.40 m": "плинтус −14.40 м",
-  "€{n}B+": "{n}+ млрд €"
+  "skirting −14.40 m": "плинтус −14.40 м"
  },
  "cv": {
   "title": [

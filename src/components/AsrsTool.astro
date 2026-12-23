@@ -161,12 +161,9 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
 
       <fieldset id="s-kur" class="sec">
         <legend><b>03</b>{T("Kur ve teklif", "FX and bid")}</legend>
-        <p class="hint">{T("Her birim fiyat kendi para biriminde girilir. Kur tarihi ve kaynağıyla tek bir girdidir; tarih ya da kaynak boşsa TL ve USD fiyatlı kalemler EKSİK VERİ olur. TCMB kuru her iş günü kendiliğinden güncellenir; kendi kurunuzu girerseniz sabit kalır.", "Each unit price is entered in its own currency. The FX rate is a single input with its date and source; if either is blank, TRY and USD items become MISSING DATA. The CBRT rate updates by itself every business day; a rate you enter yourself stays fixed.")}</p>
-        <label class="row"><span>EUR / TL<Fx fx={fxVeri('kur')} en={en} /></span><span class="in"><input name="k:eurTl" type="text" inputmode="decimal" placeholder={T("girilmedi", "not entered")} /><em>₺/€</em></span></label>
-        <label class="row"><span>USD / TL</span><span class="in"><input name="k:usdTl" type="text" inputmode="decimal" placeholder={T("girilmedi", "not entered")} /><em>₺/$</em></span></label>
-        <label class="row"><span>{T("Kur tarihi", "Rate date")}</span><span class="in"><input name="k:tarih" type="date" /></span></label>
-        <label class="row"><span>{T("Kur kaynağı", "Rate source")}</span><span class="in"><input name="k:kaynak" type="text" class="txt" placeholder={T("girilmedi", "not entered")} /></span></label>
-        <div class="toolbar tight"><button class="btn ghost" type="button" data-act="tcmb" disabled>{T("TCMB kurunu doldur", "Fill in the CBRT rate")}</button><span class="dim" id="tcmb-not"></span></div>
+        <p class="hint">{T("Her birim fiyat kendi para biriminde girilir. TL ve USD fiyatlar, TCMB'nin her iş günü yayımladığı döviz satış kuruyla avroya çevrilir; kur kendiliğinden güncellenir, elle girilmez.", "Each unit price is entered in its own currency. TL and USD prices are converted to euros at the CBRT selling rate published every business day; the rate updates itself and is not entered by hand.")}</p>
+        <div class="row kur-oto"><span>{T("Kur (TCMB)", "FX rate (CBRT)")}<Fx fx={fxVeri('kur')} en={en} /></span><span class="kur-v" id="kur-bilgi">{T("yükleniyor…", "loading…")}</span></div>
+        <input name="k:eurTl" type="hidden" /><input name="k:usdTl" type="hidden" /><input name="k:tarih" type="hidden" /><input name="k:kaynak" type="hidden" />
         <label class="row"><span>{T("Kâr oranı", "Margin")}</span><span class="in"><input name="kar" type="text" inputmode="decimal" placeholder={T("girilmedi", "not entered")} /><em>%</em></span></label>
         <label class="row"><span>{T("KDV oranı", "VAT rate")}</span><span class="in"><input name="kdv" type="text" inputmode="decimal" placeholder={T("girilmedi", "not entered")} /><em>%</em></span></label>
       </fieldset>
@@ -750,6 +747,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .krl tfoot td { font-weight: 700; border-bottom: 0; border-top: 2px solid var(--ink) } .krl tfoot td:last-child { color: var(--num) }
   .lokout.yer { margin: 10px 0 2px; padding: 9px 12px; background: var(--paper-2); border-left: 3px solid var(--acc); font: 500 12.5px/1.55 var(--mono) }
   .lokout.yer.bad { border-left-color: var(--bad) }
+  .kur-v { font: 600 13px/1.4 var(--mono); color: var(--ink); align-self: center } .kur-v.bad { color: var(--bad) }
   .iso { margin: 0 0 14px; padding: 10px 10px 8px; border: 1px solid var(--rule); background: var(--paper-2); color: var(--ink) }
   .iso svg { display: block; width: 100%; height: auto; overflow: visible }
   .iso figcaption { font: 500 11px/1.45 var(--mono); color: var(--ink-2); margin-top: 6px; text-align: center; letter-spacing: .01em }
@@ -858,7 +856,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     const el = (n: string) => form.elements.namedItem(n) as (HTMLInputElement & HTMLSelectElement) | null;
     const outs = (k: string) => $$(`[data-o="${k}"]`);
     const rowEl: Record<string, HTMLElement> = Object.fromEntries($$('.kl', form).map((r) => [r.dataset.kod!, r]));
-    let market: any = null;
+    let market: any = undefined;
     let X: any = null, XB: any = null; // XB güncel endeks paketi; X tarihli örnekte örneğin ayında kesilir
     let last: any = null;
     let lok: any = { proje: null };
@@ -1096,7 +1094,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       // etiketler: ilk koridor, ilk makine
       if (A) { const yc = koridorlar[0], q = pt(0, yc, Hr + 0.4); o += ln(q, [q[0] + 3, q[1] - 13], 'lk') + txt([q[0] + 1, q[1] - 17], Tr('koridor, ray, istif makinesi', 'aisle, rail, stacker crane'), 'lb', 'start'); }
       svg.innerHTML = o;
-      const dr = aile === 'shuttle' ? Tr('shuttle', 'shuttle') : P.derinlik === 'cift' ? Tr('çift derin', 'double-deep') : P.derinlik === 'tek' ? Tr('tek derin', 'single-deep') : '';
+      const dr = aile === 'shuttle' ? Tr('shuttle', 'shuttle') : P.derinlik === 'cift' ? Tr('çift derinlikli', 'double-deep') : P.derinlik === 'tek' ? Tr('tek derinlikli', 'single-deep') : '';
       const mk = A ? `${A} ${aile === 'shuttle' ? Tr('asansör', 'lifts') : Tr('istif makinesi', 'stacker cranes')}` : '';
       cap.textContent = [A ? `${A} ${Tr('koridor', 'aisles')}` : '', dr, `${K} ${Tr('kat', 'levels')}${ok('kat') ? '' : Tr(' (saçaktan)', ' (from eaves)')}`, mk, `${fmt(L * W)} m²`, ok('palet') ? `${fmt(P.palet)} ${Tr('palet', 'pallets')}` : ''].filter(Boolean).join(' · ');
     }
@@ -1267,7 +1265,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       if (R.anaEksik?.length) yo.textContent = `${Tr('Hesap yapılmadı. Eksik ana parametreler', 'Not calculated. Missing main parameters')}: ${R.anaEksik.map(anaAd).join(', ')}.`;
       else if (!YR) yo.textContent = refOn ? '' : Tr('Referans proje kapalı: girdiler birbirine karşı kontrol edilmiyor.', 'Reference project off: inputs are not cross-checked.');
       else {
-        const dr = YR.aile === 'shuttle' ? Tr('shuttle kanalı', 'shuttle lanes') : YR.d === 2 ? Tr('çift derin', 'double-deep') : Tr('tek derin', 'single-deep');
+        const dr = YR.aile === 'shuttle' ? Tr('shuttle kanalı', 'shuttle lanes') : YR.d === 2 ? Tr('çift derinlikli', 'double-deep') : Tr('tek derinlikli', 'single-deep');
         const hk = YR.hareketKap ? ` · ${Tr('makine kapasitesi', 'machine capacity')} ${fmt(YR.hareketKap)} ${Tr('hareket/saat', 'moves/h')}` : '';
         const kp = isN(YR.kapasite) ? ` · ${Tr('bu girdilerle sığan', 'fits with these inputs')} ${fmt(YR.kapasite)} ${Tr('konum', 'positions')}${isN(YR.Wgerek) ? ` · ${Tr('gereken en', 'required width')} ${fmt(YR.Wgerek, 1)} m` : ''}` : '';
         yo.textContent = `${Tr('Kontrol', 'Check')}: ${fmt(YR.A)} ${Tr('koridor', YR.A === 1 ? 'aisle' : 'aisles')} × ${dr} × ${fmt(YR.kat)} ${Tr('kat', 'levels')}${isN(TP.kat) ? Tr(' (saçaktan)', ' (from eaves)') : ''} × ${fmt(YR.gozN)} ${Tr('göz', 'bays')}${kp}${hk}`;
@@ -1320,8 +1318,9 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
 
       // Boş proje girdilerini işaretle
       for (const [k] of PROJE) (el(`p:${k}`)!.parentElement as HTMLElement).classList.toggle('is-empty', el(`p:${k}`)!.value.trim() === '' && S.kutuphane === false);
-      ['k:eurTl', 'k:usdTl', 'k:kaynak'].forEach((n) => (el(n)!.parentElement as HTMLElement).classList.toggle('is-empty', el(n)!.value.trim() === ''));
-      (el('k:tarih')!.parentElement as HTMLElement).classList.toggle('is-empty', !el('k:tarih')!.value);
+      { const kb = $('#kur-bilgi'), e2 = parse(el('k:eurTl')!.value), u2 = parse(el('k:usdTl')!.value), t2 = el('k:tarih')!.value;
+        kb.textContent = isN(e2) ? `${fmt(e2, 4)} ₺/€ · ${isN(u2) ? fmt(u2, 4) + ' ₺/$ · ' : ''}${el('k:kaynak')!.value || 'TCMB'}, ${t2 ? t2.split('-').reverse().join('.') : '—'}` : market === undefined ? Tr('yükleniyor…', 'loading…') : Tr('Kur alınamadı; TL ve USD fiyatlı kalemler hesaplanamıyor.', 'Rate unavailable; TL and USD items cannot be calculated.');
+        kb.classList.toggle('bad', !isN(e2) && market !== undefined); }
     }
     // ------------------------------------------------ depo tipi ve kapsam
     // Tip değişince hangi kalemlerin kapanacağı gösterilir; kullanıcı onaylamadan kapsam değişmez, bedel de tamam sayılmaz.
@@ -1383,7 +1382,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       geriBtn.hidden = false;
       render();
     }
-    // Referans proje: 55.000 palet, 40 m, 6 koridor çift derin, 18 kat, 197,6 × 42,2 m, 5.500 t, 2.448 ayak
+    // Referans proje: 55.000 palet, 40 m, 6 koridor çift derinlikli, 18 kat, 197,6 × 42,2 m, 5.500 t, 2.448 ayak
     const REF_ANA = { depoTipi: 'rackclad', derinlik: 'cift', palet: 55000, H: 40, koridor: 6, kat: 18, L: 197.6, W: 42.2, tonaj: 5500, ayak: 2448 };
     const referans = (ek: Record<string, number> = {}, not?: string) => ornekYukle((S) => { Object.assign(S.proje, { ad: Tr('Referans proje', 'Reference project') }, REF_ANA, ek); },
       not || Tr('Referans proje yüklü: 55.000 palet, 6 koridor, 197,6 × 42,2 m, 5.500 t. Kur 21.12.2026, endeksler Kasım 2026; tutarlar siz yenilemeden değişmez.', 'Reference project loaded: 55,000 pallets, 6 aisles, 197.6 × 42.2 m, 5,500 t. Exchange rate of 21 Dec 2026, November 2026 indices; the amounts stay fixed until you update them.'));
@@ -1397,8 +1396,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     // ------------------------------------------------ canlı şerit ve TCMB kuru
     function ticker() {
       const tk = $('#ticker');
-      const btn = $('[data-act="tcmb"]') as HTMLButtonElement;
-      if (!market) { tk.dataset.state = 'stale'; $('#tk-src').textContent = Tr('Canlı veri alınamadı. Kuru elle girin.', 'Live data unavailable. Enter the rate manually.'); return; }
+      if (!market) { tk.dataset.state = 'stale'; $('#tk-src').textContent = Tr('Canlı veri alınamadı.', 'Live data unavailable.'); return; }
       const k = market.kur;
       $('#tk-eur').textContent = k?.EUR ? `${fmt(k.EUR.satis, 4)} ₺` : '—';
       $('#tk-usd').textContent = k?.USD ? `${fmt(k.USD.satis, 4)} ₺` : '—';
@@ -1424,7 +1422,6 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       tk.dataset.state = yas > 5 ? 'stale' : 'ok';
       const tarih = k?.tarih ? new Date(k.tarih).toLocaleDateString(EN ? 'en-GB' : 'tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
       $('#tk-src').textContent = EN ? `CBRT · rate bulletin ${tarih}. Updated every business day.` : `TCMB · kur bülteni ${tarih}. Her iş günü güncellenir.`;
-      if (k?.EUR?.satis && k?.tarih) { btn.disabled = false; $('#tcmb-not').textContent = `${fmt(k.EUR.satis, 4)} ₺/€ · ${tarih}`; }
     }
     function kabulGuncel() {
       let son = '';
@@ -1472,17 +1469,15 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       }
     };
     loadMarket().then(([m, ex]) => {
-      market = m;
+      market = m ?? null;
       if (m || ex) XB = endeksSeti(ex, m);
       let donem = ['', '']; try { donem = JSON.parse(localStorage.getItem(DONEM) || '["",""]'); } catch {}
       donemKur(donem[0], donem[1]);
       ticker();
       // Kur boşsa TCMB kuru tarihi ve kaynağıyla doldurulur; kullanıcı değiştirebilir
       // TCMB'den otomatik dolmuş kur, yeni bülten gelince kendiliğinden güncellenir; elle girilen kur (başka kaynak) korunur
-      const tcmbAd = ['TCMB gösterge niteliğindeki döviz satış kuru', 'CBRT indicative selling rate'];
-      const kurBos = !el('k:eurTl')!.value && !el('k:usdTl')!.value;
-      const kurOto = tcmbAd.includes(el('k:kaynak')!.value.trim()) && el('k:tarih')!.value < String(market?.kur?.tarih || '').slice(0, 10);
-      if (market && (kurBos || kurOto)) tcmbDoldur();
+      // Kur elle girilmez: her açılışta TCMB'nin son yayımlanan kuru kullanılır (tarayıcıda kayıtlı eski kur yok sayılır)
+      if (market) tcmbDoldur(); else ['k:eurTl', 'k:usdTl', 'k:tarih', 'k:kaynak'].forEach((n) => (el(n)!.value = ''));
       render();
       qOrnek();
     });
@@ -1538,7 +1533,6 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       const b = (ev.target as HTMLElement).closest<HTMLElement>('[data-act]');
       if (!b || !document.body.contains(form)) return;
       const act = b.dataset.act;
-      if (act === 'tcmb') { tcmbDoldur(); render(); }
       if (act === 'temizle') { donemKur('', Tr('Girdileriniz bu tarayıcıda kendiliğinden saklanır.', 'Your inputs are kept in this browser automatically.')); write(bosDurum()); tcmbDoldur(); render(); }
       if (act === 'makale') makale();
       if (act === 'referans') referans();

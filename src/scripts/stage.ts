@@ -2,6 +2,7 @@
 // sayfa türüne göre kendini çizen ana figür. İmleç ağı aydınlatır ve figürü paralaksla
 // oynatır; sahne ekrandan çıkınca çizim durur. "prefers-reduced-motion" açıkken tek kare çizilir.
 
+import { cizim } from './kare';
 type Clean = () => void;
 type Pt = { x: number; y: number; vx: number; vy: number; s: number };
 
@@ -34,7 +35,6 @@ function run(cv: HTMLCanvasElement): Clean {
   const bars = Array.from({ length: 9 }, (_, i) => 0.25 + 0.6 * (i / 8) + R() * 0.18);
   let W = 0, H = 0, pts: Pt[] = [];
   let mx = -1e4, my = -1e4, pmx = 0.5, pmy = 0.5, tmx = 0.5, tmy = 0.5;
-  let raf = 0, vis = true;
   const t0 = performance.now();
 
   const size = () => {
@@ -238,14 +238,14 @@ function run(cv: HTMLCanvasElement): Clean {
     ctx!.restore();
   }
 
-  const loop = (now: number) => { raf = 0; if (!vis) return; frame(now); raf = requestAnimationFrame(loop); };
+  const dongu = cizim(frame);
   const ro = new ResizeObserver(size); ro.observe(sec);
   size();
-  const io = new IntersectionObserver(([e]) => { vis = e.isIntersecting; if (vis && !still && !raf) raf = requestAnimationFrame(loop); });
+  const io = new IntersectionObserver(([e]) => { if (e.isIntersecting && !still) dongu.basla(); else dongu.dur(); });
   io.observe(sec);
   const mv = (e: PointerEvent) => { const r = sec.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; tmx = mx / r.width; tmy = my / r.height; };
   const out = () => { mx = my = -1e4; tmx = tmy = 0.5; };
   sec.addEventListener('pointermove', mv, { passive: true }); sec.addEventListener('pointerleave', out);
-  if (!still) raf = requestAnimationFrame(loop);
-  return () => { cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); sec.removeEventListener('pointermove', mv); sec.removeEventListener('pointerleave', out); vis = false; };
+  if (!still) dongu.basla();
+  return () => { dongu.dur(); ro.disconnect(); io.disconnect(); sec.removeEventListener('pointermove', mv); sec.removeEventListener('pointerleave', out); };
 }

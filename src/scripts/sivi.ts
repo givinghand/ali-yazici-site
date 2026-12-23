@@ -159,7 +159,7 @@ void main() {
 async function painter() {
   const cv = document.createElement('canvas');
   cv.className = 'lq-cv'; cv.setAttribute('aria-hidden', 'true');
-  const gl = cv.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false, depth: false, powerPreference: 'low-power' });
+  const gl = cv.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false, depth: false, powerPreference: 'low-power', failIfMajorPerformanceCaveat: true });
   if (!gl) return null;
   const sh = (t: number, s: string) => { const o = gl.createShader(t)!; gl.shaderSource(o, s); gl.compileShader(o); return o; };
   const pr = gl.createProgram()!;

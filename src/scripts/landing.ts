@@ -2,7 +2,7 @@
 // Bölüm her ekranda sabitlenir; yapının kat sayısı kaydırmaya bağlıdır (aşağı kaydırınca yükselir, yukarıda geri iner).
 // Açılışta ilk katlar kendiliğinden kurulur; vinç her zaman çalışır. Sonda pencereler yanar.
 // Hareket azaltıldığında sabitleme yok, yapı tamamlanmış çizilir ve içerik alt alta akar.
-import { kaydirinca, simdi, degisken } from './kare';
+import { kaydirinca, simdi, degisken, cizim } from './kare';
 type V3 = [number, number, number];
 
 function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
@@ -15,7 +15,7 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
   const F0 = 0.8, FD = 0.42;
   const DONE = F0 + NF * FD + 1.2;
   let w = 0, h = 0, dpr = 1, s = 30, cx = 0, cy = 0, s0 = 30, s1 = 40, cx0 = 0, cx1 = 0, cy0 = 0, cy1 = 0;
-  let yaw = -0.55, t0 = performance.now(), raf = 0, visible = true, mX = 0, bk = 0;
+  let yaw = -0.55, t0 = performance.now(), mX = 0, bk = 0;
   // dar ekranda yapı yalnızca başlık ile panel arasındaki boş alana (stage) çizilir; kamera yapı yükseldikçe geri çekilir
   let wide = true, st = { x: 0, y: 0, w: 0, h: 0 }, fit = false;
   const size = () => {
@@ -82,7 +82,7 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
 
   function frame(now: number) {
     // Yerleşim henüz oturmadıysa (0 ölçü) çizim bir sonraki kareye kalır; size() ResizeObserver ile yenilenir
-    if (!(w > 0 && h > 0)) { if (visible && !reduce) raf = requestAnimationFrame(frame); return; }
+    if (!(w > 0 && h > 0)) return;
     const hz = (cv as any).hz || 0;
     if (!fit) { const k = io3(hz / 0.7); s = s0 + (s1 - s0) * k; cx = cx0 + (cx1 - cx0) * k; cy = cy0 + (cy1 - cy0) * k; }
     // kurulum: açılışta ilk dört kat kendiliğinden, sonrası kaydırmayla (yumuşatılarak)
@@ -198,16 +198,16 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
       }
     }
     ctx.globalAlpha = 1;
-    if (visible && !reduce) raf = requestAnimationFrame(frame);
   }
   void DIM; const onMove = (e: PointerEvent) => { mX = (e.clientX / innerWidth - 0.5) * 0.18; };
   const ro = new ResizeObserver(() => { size(); if (reduce) frame(performance.now()); });
   ro.observe(cv); if (stage) ro.observe(stage);
-  const ob = new IntersectionObserver(([e]) => { visible = e.isIntersecting; cancelAnimationFrame(raf); if (visible) raf = requestAnimationFrame(frame); });
+  const dongu = cizim(frame);
+  const ob = new IntersectionObserver(([e]) => { if (e.isIntersecting && !reduce) dongu.basla(); else dongu.dur(); });
   ob.observe(cv);
   addEventListener('pointermove', onMove, { passive: true });
   size(); frame(performance.now());
-  return () => { cancelAnimationFrame(raf); ro.disconnect(); ob.disconnect(); removeEventListener('pointermove', onMove); };
+  return () => { dongu.dur(); ro.disconnect(); ob.disconnect(); removeEventListener('pointermove', onMove); };
 }
 
 // Sabitli kahraman: kaydırma ilerlemesi --lp (0 → 1) ve etkin aşama data-ph (0: giriş, 1–3: Hesapla, Öğren, Uygula)

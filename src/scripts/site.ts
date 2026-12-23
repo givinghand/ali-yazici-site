@@ -13,7 +13,7 @@ import { approach, tlFollow } from './homefx';
 import { landing } from './landing';
 import { kayit, puan, sira, yerler } from '../lib/ara';
 import { olay } from './olay';
-import { kaydirinca, simdi, degisken } from './kare';
+import { kaydirinca, simdi, degisken, boyandi } from './kare';
 import { uyku } from './uyku';
 import { isikKur } from './isik';
 
@@ -528,6 +528,8 @@ async function init() {
     () => cleanups.push(wideTables(), postImages(), buyut(), kontrol(), prose(), readMeter(), sonBolum(), calcFx(), listen()),
     () => cleanups.push(uyku()),
   ];
+  // İlk açılışta önce içerik ekrana gelir, etkileşim ve çizimler ardından kurulur
+  if (my === 1) { await boyandi(); if (my !== gen) return; }
   for (let i = 0; i < steps.length; i++) {
     if (i) { await pause(); if (my !== gen) return; }
     steps[i]();

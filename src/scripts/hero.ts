@@ -2,6 +2,7 @@
 // İmalat sırası: zemin → çelik dikmeler → kirişler → raf ayırıcılar (çerçeve çaprazları, palet destekleri)
 // → raylar → stacker crane'ler → çatı → elektrik (kablo tavası, aydınlatma, pano) → konveyörler → çalışma.
 // Döngü: çalışma bittikten sonra kurulum hızla geri sarılır ve aynı noktadan yeniden başlar (kesintisiz).
+import { cizim } from './kare';
 type V3 = [number, number, number];
 
 export function hero(cv: HTMLCanvasElement) {
@@ -21,7 +22,7 @@ export function hero(cv: HTMLCanvasElement) {
   const CYCLE = 50, REW = 3.4, JOB = 2.1;
 
   let w = 0, h = 0, dpr = 1, s = 40, cx = 0, cy = 0;
-  let yaw = -0.92, tYaw = -0.92, mY = 0, t0 = performance.now(), raf = 0, visible = true;
+  let yaw = -0.92, tYaw = -0.92, mY = 0, t0 = performance.now();
 
   // Yerleşim: "center" (ana sayfa lansman sahnesi) ya da eski sağa yaslı pafta. Merkez modda sabitli
   // sahnede kaydırma ilerlemesi (cv.hz, site.ts) depoyu metnin altından ekran ortasına büyüterek taşır.
@@ -126,7 +127,7 @@ export function hero(cv: HTMLCanvasElement) {
   });
 
   function frame(now: number) {
-    if (w < 2 || h < 2) { if (visible && !reduce) raf = requestAnimationFrame(frame); return; }
+    if (w < 2 || h < 2) return;
     if (center) {
       const k = io3(((cv as any).hz || 0) / 0.6);
       s = s0 + (s1 - s0) * k; cy = cy0 + (cy1 - cy0) * k;
@@ -360,19 +361,17 @@ export function hero(cv: HTMLCanvasElement) {
 
     ctx.globalAlpha = 1;
     if (center) bloom();
-    if (visible && !reduce) raf = requestAnimationFrame(frame);
   }
 
   const onMove = (e: PointerEvent) => { mY = (e.clientX / innerWidth - 0.5) * 0.3; };
   const ro = new ResizeObserver(() => { size(); if (reduce) frame(performance.now()); });
   ro.observe(cv);
+  const dongu = cizim(frame);
   const ob = new IntersectionObserver(([e]) => {
-    visible = e.isIntersecting;
-    cancelAnimationFrame(raf);
-    if (visible) raf = requestAnimationFrame(frame);
+    if (e.isIntersecting && !reduce) dongu.basla(); else dongu.dur();
   });
   ob.observe(cv);
   addEventListener('pointermove', onMove, { passive: true });
   size(); frame(performance.now());
-  return () => { cancelAnimationFrame(raf); ro.disconnect(); ob.disconnect(); removeEventListener('pointermove', onMove); };
+  return () => { dongu.dur(); ro.disconnect(); ob.disconnect(); removeEventListener('pointermove', onMove); };
 }

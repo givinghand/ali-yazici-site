@@ -3,7 +3,7 @@
 // Hepsi "prefers-reduced-motion" tercihine uyar ve sayfa geçişlerinde temizlenir.
 
 import { sivi } from './sivi';
-import { kaydirinca, iste, birak, simdi } from './kare';
+import { kaydirinca, iste, birak, simdi, sakin } from './kare';
 
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -142,7 +142,8 @@ export function cursor() {
   // Sıvı cam imleç; WebGL yoksa ya da hareket azaltma açıksa nokta + halka kullanılır. Kurulum, sayfa
   // açılıp tarayıcı boşa çıkınca başlar: açılış animasyonlarıyla aynı anda çalışıp onları takmasın.
   if (reduce()) { halka(); return; }
-  const kur = () => { sivi().then((ok) => { if (!ok) halka(); }, halka); };
+  // Sayfa hâlâ zorlanıyorsa bekler; 6 saniyede toparlanmayan bilgisayarda hafif imleç (nokta + halka) kalır.
+  const kur = () => { sakin(6000).then((iyi) => iyi && sivi()).then((ok) => { if (!ok) halka(); }, halka); };
   const bosta = () => ('requestIdleCallback' in window ? requestIdleCallback(kur, { timeout: 1500 }) : setTimeout(kur, 300));
   if (document.readyState === 'complete') bosta(); else addEventListener('load', bosta, { once: true });
 }

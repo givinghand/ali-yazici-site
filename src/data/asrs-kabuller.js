@@ -137,10 +137,13 @@ export const KABULLER = [
 
   // ---------------------------------------------------------------- Yerleşim çözücüsü: kapasite ve yükseklikten koridor, boy, en, kat ve tonaj
   // Aile: palet (palet AS/RS ve rack-clad), konv (konvansiyonel yüksek raf), shuttle, kutu (mini-load ve tepsi).
-  ['G.altUst', 'Yerleşim', 'Raf altı ve üstü boşluk', 'Clearance below and above the racking', 2.5, 'm', null, '2026-12', null, KB, BD, 'Kat sayısı = ⌊(H − boşluk) ÷ kat aralığı⌋.'],
+  ['G.altUst', 'Yerleşim', 'Raf altı ve üstü boşluk', 'Clearance below and above the racking', 1.5, 'm', null, '2026-12', null, KB, BD, 'Kat sayısı = ⌊(H − boşluk) ÷ kat aralığı⌋.'],
   ['G.dolu', 'Yerleşim', 'Kullanılabilir konum payı', 'Usable position share', 0.96, 'pay', null, '2026-12', null, KB, BD, 'Yangın boşluğu, kolon ve servis gözleri düşülür.'],
   ['G.onBolge', 'Yerleşim', 'Ön bölge (P&D, konveyör, bakım)', 'Front zone (P&D, conveyors, maintenance)', 10, 'm', null, '2026-12', null, KB, BD, 'Bina boyu = göz sayısı × göz boyu + ön bölge.'],
   ['G.yan', 'Yerleşim', 'Yan duvar payı', 'Side wall allowance', 2, 'm', null, '2026-12', null, KB, BD, 'Bina eni = koridor × modül eni + yan pay.'],
+  ['G.cep.std', 'Yerleşim', 'Raf boyunca palet aralığı: standart palet (1000 × 1200)', 'Pallet pitch along the rack: standard pallet (1000 × 1200)', 1.2, 'm/palet', null, '2026-12', null, KB, 'FEM 10.2.02 / FEM 9.831 açıklıkları', 'Gözde 2 palet: 2 × 1.000 mm + 3 × 100 mm açıklık + dikme.'],
+  ['G.cep.eur', 'Yerleşim', 'Raf boyunca palet aralığı: Euro palet (800 × 1200)', 'Pallet pitch along the rack: Euro pallet (800 × 1200)', 0.95, 'm/palet', null, '2026-12', null, KB, 'FEM 10.2.02 / FEM 9.831 açıklıkları', 'Gözde 3 palet: 3 × 800 mm + 4 × 100 mm açıklık + dikme.'],
+  ['G.boyPay', 'Yerleşim', 'Palet aralığı hesabında boyca toplam pay', 'Total length allowance in the pallet-range estimate', 1, 'm', null, '2026-12', null, KB, 'Kullanıcı kararı, 23 Ara 2026', 'Raf başta ve sonda bina duvarına kadar uzanır; yalnız toplam 1 m düşülür.'],
   ['G.Lmin', 'Yerleşim', 'En kısa bina boyu', 'Minimum building length', 25, 'm', null, '2026-12', null, KB, BD, ''],
   ['G.Lmax', 'Yerleşim', 'En uzun bina boyu', 'Maximum building length', 220, 'm', null, '2026-12', null, KB, BD, 'İstif makinesi hareket boyu ve çevrim süresi sınırı.'],
   ['G.Wmax', 'Yerleşim', 'En geniş bina eni', 'Maximum building width', 150, 'm', null, '2026-12', null, KB, BD, ''],
@@ -156,7 +159,7 @@ export const KABULLER = [
   ['G.hacimTon', 'Yerleşim', 'Ton başına sevkiyat hacmi', 'Shipping volume per tonne', 8000 / 5500, 'm³/t', null, '2026-12', null, KB, 'Kalibrasyon seti: 8.000 m³ ÷ 5.500 t', 'Uzun profiller araç hacmini doldurur.'],
   ...[
     // aile, kat aralığı m, göz boyu m, gözde konum, koridor eni m, konum derinliği m, koridor başına makine maliyeti €, varsayılan yük kg, en yüksek H m
-    ['palet', 'palet AS/RS', 'pallet AS/RS', 2.0, 2.8, 2, 1.7, 1.25, 400000, 1000, 45],
+    ['palet', 'palet AS/RS', 'pallet AS/RS', 1.85, 2.85, 3, 1.7, 1.25, 400000, 1000, 45],
     ['konv', 'konvansiyonel', 'conventional', 2.0, 2.8, 2, 1.9, 1.25, 60000, 1000, 14],
     ['shuttle', 'shuttle', 'shuttle', 1.9, 1.4, 1, 1.6, 1.25, 150000, 1000, 35],
     ['kutu', 'mini-load ve tepsi', 'mini-load and tray', 0.45, 1.4, 2, 1.0, 0.7, 200000, 50, 25],
@@ -172,12 +175,12 @@ export const KABULLER = [
   ]),
 
   // ---------------------------------------------------------------- Çelik ağırlığı (tonaj girilmezse)
-  ['C.celik.rackclad', 'Çelik ağırlığı', 'Konum başına çelik: rack-clad (40 m, 1.000 kg)', 'Steel per position: rack-clad (40 m, 1,000 kg)', 5500 / 57888, 't/konum', null, '2026-12', null, D, 'Kalibrasyon seti: 5.500 t ÷ 57.888 göz konumu', 'Raf ve bina taşıyıcısı birlikte.'],
-  ['C.celik.palet', 'Çelik ağırlığı', 'Konum başına çelik: bina içi palet rafı (40 m, 1.000 kg)', 'Steel per position: in-building pallet racking (40 m, 1,000 kg)', (5500 / 57888) * 35 / 46, 't/konum', null, '2026-12', null, KB, BD, 'Rack-clad değerinin 35/46 katı (kabuk taşıyıcısı yok).'],
-  ['C.celik.konv', 'Çelik ağırlığı', 'Konum başına çelik: konvansiyonel raf (40 m eşdeğeri)', 'Steel per position: conventional racking (40 m equivalent)', (5500 / 57888) * 35 / 46, 't/konum', null, '2026-12', null, KB, BD, ''],
-  ['C.celik.shuttle', 'Çelik ağırlığı', 'Konum başına çelik: shuttle rafı (40 m eşdeğeri)', 'Steel per position: shuttle racking (40 m equivalent)', (5500 / 57888) * 1.1, 't/konum', null, '2026-12', null, KB, BD, 'Kanal rayları nedeniyle palet rafından ağır.'],
-  ['C.celik.kutu', 'Çelik ağırlığı', 'Konum başına çelik: mini-load / tepsi (40 m, 1.000 kg eşdeğeri)', 'Steel per position: mini-load / tray (40 m, 1,000 kg equivalent)', 0.04, 't/konum', null, '2026-12', null, KB, BD, '50 kg kutuda yük üsteliyle yaklaşık 14 kg/konum.'],
-  ['C.celikHUs', 'Çelik ağırlığı', 'Çelik ağırlığının yükseklik üsteli', 'Height exponent of steel weight', 0.45, '', null, '2026-12', null, KB, BD, 'Konum başına çelik × (H ÷ 40)^üstel.'],
+  ['C.celik.rackclad', 'Çelik ağırlığı', 'Konum başına çelik: rack-clad (30 m, 1.000 kg)', 'Steel per position: rack-clad (30 m, 1,000 kg)', 5500 / 61560, 't/konum', null, '2026-12', null, D, 'Referans proje: 5.500 t ÷ 61.560 göz konumu (165 × 45 m, 15 kat, Euro palet)', 'Raf ve bina taşıyıcısı birlikte.'],
+  ['C.celik.palet', 'Çelik ağırlığı', 'Konum başına çelik: bina içi palet rafı (30 m, 1.000 kg)', 'Steel per position: in-building pallet racking (30 m, 1,000 kg)', (5500 / 61560) * 35 / 46, 't/konum', null, '2026-12', null, KB, BD, 'Rack-clad değerinin 35/46 katı (kabuk taşıyıcısı yok).'],
+  ['C.celik.konv', 'Çelik ağırlığı', 'Konum başına çelik: konvansiyonel raf (30 m eşdeğeri)', 'Steel per position: conventional racking (30 m equivalent)', (5500 / 61560) * 35 / 46, 't/konum', null, '2026-12', null, KB, BD, ''],
+  ['C.celik.shuttle', 'Çelik ağırlığı', 'Konum başına çelik: shuttle rafı (30 m eşdeğeri)', 'Steel per position: shuttle racking (30 m equivalent)', (5500 / 61560) * 1.1, 't/konum', null, '2026-12', null, KB, BD, 'Kanal rayları nedeniyle palet rafından ağır.'],
+  ['C.celik.kutu', 'Çelik ağırlığı', 'Konum başına çelik: mini-load / tepsi (30 m, 1.000 kg eşdeğeri)', 'Steel per position: mini-load / tray (30 m, 1,000 kg equivalent)', 0.04, 't/konum', null, '2026-12', null, KB, BD, '50 kg kutuda yük üsteliyle yaklaşık 14 kg/konum.'],
+  ['C.celikHUs', 'Çelik ağırlığı', 'Çelik ağırlığının yükseklik üsteli', 'Height exponent of steel weight', 0.45, '', null, '2026-12', null, KB, BD, 'Konum başına çelik × (H ÷ C.hRef)^üstel.'],
   ['C.celikYukUs', 'Çelik ağırlığı', 'Çelik ağırlığının yük üsteli', 'Load exponent of steel weight', 0.35, '', null, '2026-12', null, KB, BD, '× (yük ÷ 1.000 kg)^üstel.'],
   ['C.ssCelik', 'Çelik ağırlığı', 'Deprem rezervi: Ss başına çelik payı', 'Seismic reserve: steel share per Ss', 0.10, '1/g', null, '2026-12', null, KB, BD, 'Tasarım iddiası değil, belirsizlik rezervi: × (1 + pay × (Ss − 0,8)); 0,92–1,15 aralığında.'],
   ['C.ssRef', 'Çelik ağırlığı', 'Kalibrasyonun Ss değeri', 'Ss of the calibration', 0.8, 'g', null, '2026-12', null, KB, 'Referans proje', ''],
@@ -189,7 +192,7 @@ export const KABULLER = [
 
   // ---------------------------------------------------------------- Yükseklik etkisi (kalibrasyon 40 m'de; oranlar 40 m'ye göre normalize)
   ['C.hBaz', 'Yükseklik', 'Yükseklik etkisinin başladığı saçak', 'Eaves height where the height effect starts', 16, 'm', null, '2026-12', null, KB, BD, ''],
-  ['C.hRef', 'Yükseklik', 'Kalibrasyon saçak yüksekliği', 'Calibration eaves height', 40, 'm', null, '2026-12', null, KB, 'Referans proje', 'Montaj verimi ve vinç fiyatları bu yükseklikte ölçüldü.'],
+  ['C.hRef', 'Yükseklik', 'Kalibrasyon saçak yüksekliği', 'Calibration eaves height', 30, 'm', null, '2026-12', null, KB, 'Referans proje', 'Montaj verimi ve vinç fiyatları bu yükseklikte ölçüldü.'],
   ['C.moH', 'Yükseklik', 'Montaj eforu: metre başına artış', 'Erection effort: increase per metre', 0.008, '1/m', null, '2026-12', null, KB, BD, 'Kişi-gün × (1 + 0,008 × max(H − 16, 0)) ÷ 40 m değeri.'],
   ['C.veH', 'Yükseklik', 'Kule vinç: metre başına fiyat artışı', 'Tower crane: price increase per metre', 0.012, '1/m', null, '2026-12', null, KB, BD, 'Kira, kurulum ve söküm × (1 + 0,012 × max(H − 16, 0)) ÷ 40 m değeri.'],
   ['C.sprAra', 'Yükseklik', 'Raf içi sprinkler katları arası', 'Spacing of in-rack sprinkler levels', 14, 'm', null, '2026-12', null, KB, BD, 'Sprinkler katı = ⌈raf üst kotu ÷ aralık⌉; raf üst kotu = kat sayısı × kat aralığı.'],
@@ -262,11 +265,11 @@ const RX = (kod, key, ad, en, deger, birim, aciklama = '', baz = null) => [`X.${
 const RP = (key, ad, en, deger, birim, aciklama = '') => [`P.${key}`, 'Referans proje', ad, en, deger, birim, null, '2026-12', null, KB, 'Referans proje tanımı', aciklama];
 export const REFERANS_EK = [
   // Referans projenin kendisi (proje faktörleri boşken kullanılır)
-  RP('depoTipi', 'Depo tipi', 'Warehouse type', 'rackclad', '', 'Palet AS/RS, rack-clad (raf binayı taşır, 40 m).'),
+  RP('depoTipi', 'Depo tipi', 'Warehouse type', 'rackclad', '', 'Palet AS/RS, rack-clad (raf binayı taşır, 30 m, 15 kat, Euro palet).'),
   RP('form', 'Bina formu', 'Building shape', 'dik', '', 'Dikdörtgen.'),
   RP('vardiyaProfil', 'Vardiya profili', 'Shift profile', 'cift', '', 'Çift vardiya, Pazar ve ek saat.'),
   RP('palet', 'Kapasite', 'Capacity', 55000, 'adet', 'Palet konumu. Ana parametre: her projede kullanıcı girer.'),
-  RP('H', 'Saçak yüksekliği', 'Eaves height', 40, 'm', 'Ana parametre: her projede kullanıcı girer. İstif makinesi fiyatı, cephe, montaj ve vinç eforu buna bağlıdır.'),
+  RP('H', 'Saçak yüksekliği', 'Eaves height', 30, 'm', 'Ana parametre: her projede kullanıcı girer. İstif makinesi fiyatı, cephe, montaj ve vinç eforu buna bağlıdır.'),
   RP('ankrajAyak', 'Ayak başına ankraj', 'Anchors per upright', 2, 'adet'),
   RP('ss', 'Ss spektral ivme', 'Ss spectral acceleration', 0.8, 'g', 'Orta–yüksek deprem bölgesi. Deprem modül aralığı, deprem bağlantısı ve çelik payı bundan türetilir.'),
   RP('sicaklik', 'Depo sıcaklığı', 'Storage temperature', 'ortam', '', 'Ortam sıcaklığı.'),

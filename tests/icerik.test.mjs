@@ -56,7 +56,7 @@ test('100 m² örneği: temel dahil 102 m³, üst yapıda 42 m³', () => {
 test('Tarihli AS/RS örneği sonraki ayın endeksiyle değişmez', () => {
   const V = JSON.parse(oku('./veri/fiyat-paketi-2026-12-21.json')), X = endeksSeti(V.endeks, V.piyasa);
   const S = bosDurum(); S.kur = { eurTl: 54.9999, usdTl: 51.4406, tarih: '2026-12-21', kaynak: 'TCMB' };
-  Object.assign(S.proje, { depoTipi: 'rackclad', derinlik: 'cift', palet: 55000, H: 40, koridor: 6, kat: 18, L: 197.6, W: 42.2, tonaj: 5500, ayak: 2448 });
+  Object.assign(S.proje, { depoTipi: 'rackclad', derinlik: 'cift', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448 });
   const yeni = { ...X, seri: Object.fromEntries(Object.entries(X.seri).map(([k, s]) => [k, { ...s, '2027-01': Object.values(s).at(-1) * 1.1 }])) };
   const t = (x) => hesapla(S, x).toplam.maliyet.eur, sabit = endeksKes(X, '2026-11');
   assert.equal(t(endeksKes(yeni, '2026-11')), t(sabit)); assert.notEqual(t(yeni), t(sabit));

@@ -483,6 +483,8 @@ export function yerlesim(P) {
   const gozN = Math.max(0, Math.floor((L - on) / goz)), Lraf = gozN * goz;
   const konum = d ? A * 2 * d * kat * gozK * gozN : null, kapasite = d ? Math.floor(konum * dolu) : null;
   const Wgerek = d ? A * (kor + 2 * d * der) + yan : null;
+  // Palet tipine göre sığan konum aralığı (bilgi): koridorlar düşülür, boyca yalnız toplam G.boyPay
+  const aralik = d && (a === 'palet' || a === 'konv') ? Object.fromEntries(['std', 'eur'].map((t) => { const n = Math.floor((L - k('G.boyPay')) / k(`G.cep.${t}`)); return [t, Math.floor(A * 2 * d * kat * n * dolu)]; })) : null;
   const q = a === 'palet' && Lraf > 0 ? srmKapasite(Lraf, kat * katAra, d, k).hareket : null;
   const hareket = a === 'palet' ? (ok('hareket') ? P.hareket : ok('palet') ? P.palet * k('G.hareketOran') : null) : null;
   const ss = typeof P.ss === 'number' && P.ss >= 0 ? P.ss : k('C.ssRef');
@@ -490,10 +492,10 @@ export function yerlesim(P) {
   const tKon = k(tip === 'rackclad' ? 'C.celik.rackclad' : `C.celik.${a}`) * Math.pow(H / k('C.hRef'), k('C.celikHUs')) * Math.pow(yuk / 1000, k('C.celikYukUs')) * ssF;
   const nKon = d ? konum : ok('palet') ? P.palet / dolu : null;
   return {
-    tip, aile: a, A, d, kat, katMax, katAra, gozN, L, W, Lraf, Wgerek, konum, kapasite, yuk,
+    tip, aile: a, A, d, kat, katMax, katAra, gozN, L, W, Lraf, Wgerek, konum, kapasite, aralik, yuk,
     tonajBek: nKon ? Math.round(nKon * tKon) : null, ayakBek: d ? A * 2 * (gozN + 1) * (d + 1) : null,
     q, hareketKap: q ? A * q : null, hareket, Hmax: k(`G.Hmax.${a}`),
-    sigmadi: (d && ok('palet') && P.palet > kapasite) || (Wgerek && W < Wgerek) || kat > katMax, kabul: [...kab],
+    sigmadi: (d && ok('palet') && P.palet > (aralik ? aralik.eur : kapasite)) || (Wgerek && W < Wgerek) || kat > katMax, kabul: [...kab],
   };
 }
 
@@ -798,8 +800,15 @@ export function hesapla(S, X = null) {
     if (KR.tarih && Date.parse(KR.tarih) > Date.now() + 864e5) ek('kur', `Kur tarihi (${KR.tarih}) ileri bir tarih; yayımlanmış bir kur girin.`, `The FX date (${KR.tarih}) is in the future; enter a published rate.`);
     if (!LIB) return u;
     if (Y) {
-      if (Y.d && P.palet > Y.kapasite) ek('yerlesim', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)}. Kapasiteyi ya da yerleşimi kontrol edin.`, `${fe(Y.A)} aisles × ${Y.d === 2 ? 'double' : 'single'}-deep × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered is ${fe(P.palet)}. Check the capacity or the layout.`);
-      else if (Y.d && P.palet < Y.kapasite * 0.9) ek('yerlesimAz', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)} bundan %${f((1 - P.palet / Y.kapasite) * 100)} az. Kapasiteyi, kat sayısını ya da boyu kontrol edin.`, `${fe(Y.A)} aisles × ${Y.d === 2 ? 'double' : 'single'}-deep × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered, ${fe(P.palet)}, is ${fe((1 - P.palet / Y.kapasite) * 100)}% lower. Check the capacity, the level count or the length.`);
+      if (Y.aralik) {
+        const ar = `${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.aralik.std)} standart (1000×1200) ile ${f(Y.aralik.eur)} Euro (800×1200) palet sığar`;
+        const are = `${fe(Y.A)} aisles × ${Y.d === 2 ? 'double' : 'single'}-deep × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length hold about ${fe(Y.aralik.std)} standard (1000×1200) to ${fe(Y.aralik.eur)} Euro (800×1200) pallets`;
+        if (P.palet > Y.aralik.eur) ek('yerlesim', `${ar}; girilen kapasite ${f(P.palet)} Euro paletle bile sığmaz. Kapasiteyi ya da yerleşimi kontrol edin.`, `${are}; the capacity entered, ${fe(P.palet)}, does not fit even with Euro pallets. Check the capacity or the layout.`);
+        else if (P.palet < Y.aralik.std * 0.9) ek('yerlesimAz', `${ar}; girilen kapasite ${f(P.palet)} standart paletle bile %${f((1 - P.palet / Y.aralik.std) * 100)} az. Kapasiteyi, kat sayısını ya da boyu kontrol edin.`, `${are}; the capacity entered, ${fe(P.palet)}, is ${fe((1 - P.palet / Y.aralik.std) * 100)}% lower even with standard pallets. Check the capacity, the level count or the length.`);
+      } else {
+        if (Y.d && P.palet > Y.kapasite) ek('yerlesim', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)}. Kapasiteyi ya da yerleşimi kontrol edin.`, `${fe(Y.A)} aisles × ${Y.d === 2 ? 'double' : 'single'}-deep × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered is ${fe(P.palet)}. Check the capacity or the layout.`);
+        else if (Y.d && P.palet < Y.kapasite * 0.9) ek('yerlesimAz', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)} bundan %${f((1 - P.palet / Y.kapasite) * 100)} az. Kapasiteyi, kat sayısını ya da boyu kontrol edin.`, `${fe(Y.A)} aisles × ${Y.d === 2 ? 'double' : 'single'}-deep × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered, ${fe(P.palet)}, is ${fe((1 - P.palet / Y.kapasite) * 100)}% lower. Check the capacity, the level count or the length.`);
+      }
       if (Y.Wgerek && Y.W < Y.Wgerek) ek('en', `${f(Y.A)} koridor ${Y.d === 2 ? 'çift' : 'tek'} derinlikli raf için en az ${f(Y.Wgerek, 1)} m en gerekir; girilen en ${f(Y.W, 1)} m.`, `${fe(Y.A)} aisles of ${Y.d === 2 ? 'double' : 'single'}-deep racking need at least ${fe(Y.Wgerek, 1)} m width; the width entered is ${fe(Y.W, 1)} m.`);
       if (Y.kat > Y.katMax) ek('kat', `${f(Y.kat)} kat ${f(P.H)} m saçağa sığmaz; bu depo tipinde kat aralığı yaklaşık ${f(Y.katAra, 2)} m, en çok ${f(Y.katMax)} kat.`, `${fe(Y.kat)} levels do not fit a ${fe(P.H)} m eaves height; with about ${fe(Y.katAra, 2)} m per level this type allows at most ${fe(Y.katMax)}.`);
       if (Y.tonajBek && Math.abs(P.tonaj / Y.tonajBek - 1) > 0.35) ek('tonajKontrol', `Girilen tonaj (${f(P.tonaj)} t) bu konum sayısı ve yükseklik için olağan değerden (yaklaşık ${f(Y.tonajBek)} t) %${f(Math.abs(P.tonaj / Y.tonajBek - 1) * 100)} ${P.tonaj > Y.tonajBek ? 'yüksek' : 'düşük'}. Statik hesabı kontrol edin.`, `The tonnage entered (${fe(P.tonaj)} t) is ${fe(Math.abs(P.tonaj / Y.tonajBek - 1) * 100)}% ${P.tonaj > Y.tonajBek ? 'above' : 'below'} the usual value for these positions and height (about ${fe(Y.tonajBek)} t). Check the structural design.`);

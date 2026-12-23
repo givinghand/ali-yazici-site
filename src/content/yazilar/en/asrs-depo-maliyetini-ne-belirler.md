@@ -2,14 +2,14 @@
 title: "What two more aisles cost at the same storage capacity"
 seo: "What drives the cost of an ASRS warehouse?"
 description: "How does going from six to eight aisles change the budget of a 55,000-pallet warehouse? Compare crane, rail and automation costs."
-answer: "With a 55,000-pallet target and a footprint of about 8,340 m² held constant, going from six to eight aisles raises the example budget by €1,678,150 (9.0%); about two thirds of the difference comes from cranes, rail and conveyors. The overall budget is set by capacity and geometry, steel, machinery, software, site works, indices and exchange rates, and scope."
+answer: "With a 55,000-pallet target and a footprint of about 7,425 m² held constant, going from six to eight aisles raises the example budget by €1,597,215 (8.9%); about 60% of the difference comes from cranes, rail and conveyors. The overall budget is set by capacity and geometry, steel, machinery, software, site works, indices and exchange rates, and scope."
 date: 2026-11-27
 updated: 2026-12-22
 category: Maliyet
 tags: [AS/RS, warehouse, cost, racking, tender]
 ---
 
-With a 55,000-pallet target and the same footprint, the example budget rises by **€1,678,150** when the layout goes from six aisles to eight. How much of that comes from the cranes, and how much from rail and automation?
+With a 55,000-pallet target and the same footprint, the example budget rises by **€1,597,215** when the layout goes from six aisles to eight. How much of that comes from the cranes, and how much from rail and automation?
 
 An automated storage and retrieval system (**AS/RS**, often searched as ASRS) uses height: a taller rack layout can create more pallet locations on the same footprint. We start with the items that make up the budget, then break down this comparison. The item structure is the same as in the [automated warehouse budget tool](/en/tools/asrs-turnkey).
 
@@ -43,24 +43,24 @@ Overheads, profit, contingencies and VAT are added last. If the scope is unclear
 
 ## 6 versus 8 aisles
 
-To see the effect of the number of aisles, we hold the pallet target (55,000), the height (40 m), the number of levels (18), the rack depth (double) and the scope constant. Two layouts were drawn separately: with 6 aisles the building is 197.6 × 42.2 m, with 8 aisles 150 × 55.6 m. The footprint is about 8,340 m² in both, the steel is 5,500 t and 5,473 t, and there are 2,448 uprights. One stacker crane is assigned to each aisle, so the number of machines rises from 6 to 8.
+To see the effect of the number of aisles, we hold the pallet target (55,000), the height (30 m), the number of levels (15), the rack depth (double-deep) and the scope constant. Two layouts were drawn separately: with 6 aisles the building is 165 × 45 m, with 8 aisles 133.5 × 55.6 m. The footprint is about 7,425 m² in both, the steel is 5,500 t and there are 2,448 uprights. With Euro pallets (800 × 1200) both layouts hold 55,000 pallets. One stacker crane is assigned to each aisle, so the number of machines rises from 6 to 8.
 
 <div data-gorsel="koridor"></div>
 
 | Item | 6 aisles, 6 cranes | 8 aisles, 8 cranes | Difference |
 |---|---:|---:|---:|
-| Mechanical (cranes, rail, conveyors, stations) | €3,761,756 | €4,852,400 | +€1,090,644 |
-| Steel, erection labour and cranage | €9,509,639 | €9,674,303 | +€164,664 |
-| Software, electrical, testing | €1,143,819 | €1,284,051 | +€140,232 |
-| Other items | €4,296,849 | €4,579,459 | +€282,610 |
-| **Total** | **€18,712,063** | **€20,390,213** | **+€1,678,150 (9.0%)** |
-| Per pallet | €340 | €371 | +€31 |
+| Mechanical (cranes, rail, conveyors, stations) | €3,278,450 | €4,257,580 | +€979,130 |
+| Steel, erection labour and cranage | €9,507,172 | €9,714,058 | +€206,886 |
+| Software, electrical, testing | €1,128,062 | €1,273,417 | +€145,355 |
+| Other items | €4,025,845 | €4,291,688 | +€265,843 |
+| **Total** | **€17,939,529** | **€19,536,744** | **+€1,597,215 (8.9%)** |
+| Per pallet | €326 | €355 | +€29 |
 
-About 65% of the difference comes from the mechanical items and 8% from software, electrical works and testing. The number of tower cranes depends on tonnage, so both layouts use 2 rail-mounted cranes; the extra erection labour therefore lengthens the programme from 12 to 13 months and also raises the site, guarantee and financing items. To compare hourly throughput, include the waiting times at the inbound and outbound stations; the number of machines alone does not give the system output. Adding a seventh, spare machine to the same 6 aisles brings the total to €19,205,502; if that machine cannot move between aisles, capacity does not increase.
+About 61% of the difference comes from the mechanical items and 9% from software, electrical works and testing. The number of tower cranes depends on tonnage, so both layouts use 2 rail-mounted cranes; the extra erection labour therefore lengthens the programme from 12 to 13 months and also raises the site, guarantee and financing items. To compare hourly throughput, include the waiting times at the inbound and outbound stations; the number of machines alone does not give the system output. Adding a seventh, spare machine to the same 6 aisles brings the total to €18,357,830; if that machine cannot move between aisles, capacity does not increase.
 
 **Price date and scope:** 21 December 2026, ₺55.00/€. Includes the rack-supported steel structure, automation, software, fire protection, engineering and site running costs; excludes land, raft foundation, roof and wall cladding (client scope), office building, profit and VAT. The inputs are the reference scenario of the calculation tool, not a real project.
 
-You can open the same comparison in the tool: [6 aisles](/en/tools/asrs-turnkey/?ornek=referans) · [8 aisles](/en/tools/asrs-turnkey/?koridor=8&L=150&W=55.6&tonaj=5473) · [6 aisles, 7 cranes](/en/tools/asrs-turnkey/?koridor=6&makine=7).
+You can open the same comparison in the tool: [6 aisles](/en/tools/asrs-turnkey/?ornek=referans) · [8 aisles](/en/tools/asrs-turnkey/?koridor=8&L=133.5&W=55.6) · [6 aisles, 7 cranes](/en/tools/asrs-turnkey/?koridor=6&makine=7).
 
 ## For your own warehouse
 

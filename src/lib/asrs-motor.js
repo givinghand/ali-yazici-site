@@ -392,7 +392,7 @@ export function etkiHaritasi() {
   const taban = (satirDolu) => {
     const S0 = bosDurum();
     // Ana parametreler referans projenin değerleriyle dolu; ikinciller boş kalır ki türetme zinciri görünsün
-    Object.assign(S0.proje, { depoTipi: 'rackclad', derinlik: 'cift', sicaklik: 'ortam', form: 'dik', vardiyaProfil: 'cift', palet: 55000, H: 40, koridor: 6, kat: 18, L: 197.6, W: 42.2, tonaj: 5500, ayak: 2448, yuk: 1000, hareket: 150, ankrajAyak: 2, ss: 0.8 });
+    Object.assign(S0.proje, { depoTipi: 'rackclad', derinlik: 'cift', sicaklik: 'ortam', form: 'dik', vardiyaProfil: 'cift', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448, yuk: 1000, hareket: 150, ankrajAyak: 2, ss: 0.8 });
     Object.assign(S0.kur, { eurTl: 50, usdTl: 45, tarih: '2026-12-01', kaynak: 'etki' });
     if (satirDolu) for (const r of KALEMLER) for (const x of r.x || []) if (x[4] !== 'sel' && !['n', 'vay', 'm', 'kisi', 'verim'].includes(x[0])) S0.satir[r.k].x[x[0]] = 10;
     return S0;
@@ -479,8 +479,8 @@ export function yerlesim(P) {
   const yuk = ok('yuk') ? P.yuk : k(`G.yuk.${a}`);
   const katAra = k(`G.kat.${a}`), katMax = Math.max(1, Math.floor((H - k('G.altUst')) / katAra));
   const goz = k(`G.goz.${a}`), gozK = k(`G.gozK.${a}`), kor = k(`G.kor.${a}`), der = k(`G.derin.${a}`);
-  const dolu = k('G.dolu'), on = k('G.onBolge'), yan = k('G.yan');
-  const gozN = Math.max(0, Math.floor((L - on) / goz)), Lraf = gozN * goz;
+  const dolu = k('G.dolu'), yan = k('G.yan');
+  const gozN = Math.max(0, Math.floor((L - k('G.boyPay')) / goz)), Lraf = gozN * goz;
   const konum = d ? A * 2 * d * kat * gozK * gozN : null, kapasite = d ? Math.floor(konum * dolu) : null;
   const Wgerek = d ? A * (kor + 2 * d * der) + yan : null;
   // Palet tipine göre sığan konum aralığı (bilgi): koridorlar düşülür, boyca yalnız toplam G.boyPay

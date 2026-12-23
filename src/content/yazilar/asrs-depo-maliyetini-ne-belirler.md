@@ -2,14 +2,14 @@
 title: "Aynı palet kapasitesinde iki koridor daha kaç avro tutar?"
 seo: "ASRS depo maliyetini ne belirler?"
 description: "55.000 paletlik bir depoda altı koridordan sekize geçmek bütçeyi nasıl etkiler? Makine, ray ve otomasyon maliyetlerini karşılaştırın."
-answer: "55.000 palet hedefi ve yaklaşık 8.340 m² taban sabitken altı koridordan sekize geçmek örnek bütçeyi 1.678.150 € (%9,0) artırır; farkın yaklaşık üçte ikisi istif makinesi, ray ve konveyörden gelir. Genel bütçeyi ise kapasite ve geometri, çelik yapı, makine, yazılım, saha işleri, endeks ve kur ile kapsam belirler."
+answer: "55.000 palet hedefi ve yaklaşık 7.425 m² taban sabitken altı koridordan sekize geçmek örnek bütçeyi 1.597.215 € (%8,9) artırır; farkın yaklaşık %60'ı istif makinesi, ray ve konveyörden gelir. Genel bütçeyi ise kapasite ve geometri, çelik yapı, makine, yazılım, saha işleri, endeks ve kur ile kapsam belirler."
 date: 2026-11-27
 updated: 2026-12-22
 category: Maliyet
 tags: [AS/RS, depo, maliyet, raf-sistemleri, teklif]
 ---
 
-55.000 palet hedefi ve aynı taban alanıyla altı koridordan sekize geçince örnek bütçe **1.678.150 avro** artıyor. Farkın hangi kısmı makineden, hangisi ray ve otomasyondan geliyor?
+55.000 palet hedefi ve aynı taban alanıyla altı koridordan sekize geçince örnek bütçe **1.597.215 avro** artıyor. Farkın hangi kısmı makineden, hangisi ray ve otomasyondan geliyor?
 
 Otomatik depolama ve geri alma sistemi (**AS/RS**, aramalarda ASRS), depolama yüksekliğini artırarak aynı arsada daha fazla palet saklar. Önce bütçeyi kuran kalemlere, sonra bu karşılaştırmanın dökümüne bakalım. Kalem yapısı sitedeki [otomatik depo bütçe aracıyla](/araclar/asrs-anahtar-teslim) aynıdır.
 
@@ -43,24 +43,24 @@ Genel gider, kâr, beklenmeyen giderler ve KDV en sona eklenir. Kapsam belirsizs
 
 ## 6 ve 8 koridor
 
-Koridor sayısının etkisini görmek için palet hedefini (55.000), yüksekliği (40 m), kat sayısını (18), raf derinliğini (çift) ve kapsamı sabit tutuyoruz. İki yerleşim ayrı ayrı çizildi: 6 koridorda bina 197,6 × 42,2 m, 8 koridorda 150 × 55,6 m. Taban alanı ikisinde de yaklaşık 8.340 m², çelik 5.500 t ve 5.473 t, ayak sayısı 2.448'dir. Her koridora bir istif makinesi ayrıldığı için makine sayısı da 6'dan 8'e çıkar.
+Koridor sayısının etkisini görmek için palet hedefini (55.000), yüksekliği (30 m), kat sayısını (15), raf derinliğini (çift derinlikli) ve kapsamı sabit tutuyoruz. İki yerleşim ayrı ayrı çizildi: 6 koridorda bina 165 × 45 m, 8 koridorda 133,5 × 55,6 m. Taban alanı ikisinde de yaklaşık 7.425 m², çelik 5.500 t, ayak sayısı 2.448'dir. Euro palet (800 × 1200) ile iki yerleşime de 55.000 palet sığar. Her koridora bir istif makinesi ayrıldığı için makine sayısı da 6'dan 8'e çıkar.
 
 <div data-gorsel="koridor"></div>
 
 | Kalem | 6 koridor, 6 makine | 8 koridor, 8 makine | Fark |
 |---|---:|---:|---:|
-| Mekanik (istif makinesi, ray, konveyör, istasyon) | 3.761.756 € | 4.852.400 € | +1.090.644 € |
-| Çelik, montaj işçiliği ve vinç | 9.509.639 € | 9.674.303 € | +164.664 € |
-| Yazılım, elektrik, test | 1.143.819 € | 1.284.051 € | +140.232 € |
-| Diğer kalemler | 4.296.849 € | 4.579.459 € | +282.610 € |
-| **Toplam** | **18.712.063 €** | **20.390.213 €** | **+1.678.150 € (%9,0)** |
-| Palet başına | 340 € | 371 € | +31 € |
+| Mekanik (istif makinesi, ray, konveyör, istasyon) | 3.278.450 € | 4.257.580 € | +979.130 € |
+| Çelik, montaj işçiliği ve vinç | 9.507.172 € | 9.714.058 € | +206.886 € |
+| Yazılım, elektrik, test | 1.128.062 € | 1.273.417 € | +145.355 € |
+| Diğer kalemler | 4.025.845 € | 4.291.688 € | +265.843 € |
+| **Toplam** | **17.939.529 €** | **19.536.744 €** | **+1.597.215 € (%8,9)** |
+| Palet başına | 326 € | 355 € | +29 € |
 
-Farkın yaklaşık %65’i mekanik kalemlerden, %8’i yazılım, elektrik ve testten gelir. Kule vinç sayısı tonaja bağlı olduğu için iki yerleşimde de 2 raylı vinç çalışır; artan montaj işçiliği bu yüzden süreyi 12 aydan 13 aya uzatır ve şantiye, teminat ve finansman kalemlerini de büyütür. Saatlik kapasiteyi karşılaştırmak için giriş ve çıkış noktalarındaki bekleme sürelerini de hesaplayın; makine sayısı tek başına sistemin çıkış hızını vermez. Aynı 6 koridora yedek amaçlı yedinci bir makine eklenirse toplam 19.205.502 € olur; ama bu makine başka koridora geçemiyorsa kapasite artmaz.
+Farkın yaklaşık %61’i mekanik kalemlerden, %9’u yazılım, elektrik ve testten gelir. Kule vinç sayısı tonaja bağlı olduğu için iki yerleşimde de 2 raylı vinç çalışır; artan montaj işçiliği bu yüzden süreyi 12 aydan 13 aya uzatır ve şantiye, teminat ve finansman kalemlerini de büyütür. Saatlik kapasiteyi karşılaştırmak için giriş ve çıkış noktalarındaki bekleme sürelerini de hesaplayın; makine sayısı tek başına sistemin çıkış hızını vermez. Aynı 6 koridora yedek amaçlı yedinci bir makine eklenirse toplam 18.357.830 € olur; ama bu makine başka koridora geçemiyorsa kapasite artmaz.
 
 **Fiyat tarihi ve kapsam:** 21.12.2026, 55,00 ₺/€. Raf taşıyıcılı çelik yapı, otomasyon, yazılım, yangın, mühendislik ve şantiye giderleri dahil; arsa, radye temel, çatı ve cephe kaplaması (işveren kapsamı), idari bina, kâr ve KDV hariç. Girdiler gerçek bir projeyi değil, hesap aracındaki referans senaryoyu gösterir.
 
-Aynı karşılaştırmayı araçta açabilirsiniz: [6 koridor](/araclar/asrs-anahtar-teslim/?ornek=referans) · [8 koridor](/araclar/asrs-anahtar-teslim/?koridor=8&L=150&W=55.6&tonaj=5473) · [6 koridor, 7 makine](/araclar/asrs-anahtar-teslim/?koridor=6&makine=7).
+Aynı karşılaştırmayı araçta açabilirsiniz: [6 koridor](/araclar/asrs-anahtar-teslim/?ornek=referans) · [8 koridor](/araclar/asrs-anahtar-teslim/?koridor=8&L=133.5&W=55.6) · [6 koridor, 7 makine](/araclar/asrs-anahtar-teslim/?koridor=6&makine=7).
 
 ## Kendi deponuz için
 

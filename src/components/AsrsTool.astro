@@ -1012,8 +1012,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       if (!ok('L') || !ok('W') || !ok('H')) { svg.innerHTML = ''; cap.textContent = Tr('Boy, en ve yükseklik girilince depo şeması çizilir.', 'The diagram appears once length, width and height are entered.'); return; }
       const L = P.L, W = P.W, H = P.H, A = ok('koridor') ? Math.min(40, Math.round(P.koridor)) : 0;
       const aile = (AILE as any)[P.depoTipi] || 'palet';
-      const katH = aile === 'kutu' ? 0.45 : aile === 'shuttle' ? 1.9 : 2.0;
-      const K = ok('kat') ? Math.round(P.kat) : Math.max(1, Math.floor((H - 2.5) / katH));
+      const katH = aile === 'kutu' ? 0.45 : aile === 'shuttle' ? 1.9 : aile === 'konv' ? 2.0 : 1.85;
+      const K = ok('kat') ? Math.round(P.kat) : Math.max(1, Math.floor((H - 1.5) / katH));
       const d = aile === 'shuttle' ? 3 : P.derinlik === 'cift' ? 2 : 1;
       const kor = GEO[`G.kor.${aile}`] ?? 1.7, der = GEO[`G.derin.${aile}`] ?? 1.25, goz = GEO[`G.goz.${aile}`] ?? 2.8;
       const Hr = Math.max(1, H - 1.2), zr = (z: number) => z; // raf üstü ile çatı arasında boşluk
@@ -1268,7 +1268,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         const dr = YR.aile === 'shuttle' ? Tr('shuttle kanalı', 'shuttle lanes') : YR.d === 2 ? Tr('çift derinlikli', 'double-deep') : Tr('tek derinlikli', 'single-deep');
         const hk = YR.hareketKap ? ` · ${Tr('makine kapasitesi', 'machine capacity')} ${fmt(YR.hareketKap)} ${Tr('hareket/saat', 'moves/h')}` : '';
         const ar = YR.aralik ? ` · ${Tr('palet tipine göre sığan', 'fits by pallet type')} ≈ ${fmt(YR.aralik.std)} ${Tr('standart (1000×1200)', 'standard (1000×1200)')} – ${fmt(YR.aralik.eur)} Euro (800×1200)` : '';
-        const kp = isN(YR.kapasite) ? ` · ${Tr('bu girdilerle sığan', 'fits with these inputs')} ${fmt(YR.kapasite)} ${Tr('konum', 'positions')}${isN(YR.Wgerek) ? ` · ${Tr('gereken en', 'required width')} ${fmt(YR.Wgerek, 1)} m` : ''}` : '';
+        const kp = isN(YR.kapasite) ? `${YR.aralik ? '' : ` · ${Tr('bu girdilerle sığan', 'fits with these inputs')} ${fmt(YR.kapasite)} ${Tr('konum', 'positions')}`}${isN(YR.Wgerek) ? ` · ${Tr('gereken en', 'required width')} ${fmt(YR.Wgerek, 1)} m` : ''}` : '';
         yo.textContent = `${Tr('Kontrol', 'Check')}: ${fmt(YR.A)} ${Tr('koridor', YR.A === 1 ? 'aisle' : 'aisles')} × ${dr} × ${fmt(YR.kat)} ${Tr('kat', 'levels')}${isN(TP.kat) ? Tr(' (saçaktan)', ' (from eaves)') : ''} × ${fmt(YR.gozN)} ${Tr('göz', 'bays')}${kp}${ar}${hk}`;
         yo.classList.toggle('bad', !!YR.sigmadi);
       }
@@ -1383,10 +1383,10 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       geriBtn.hidden = false;
       render();
     }
-    // Referans proje: 55.000 palet, 40 m, 6 koridor çift derinlikli, 18 kat, 197,6 × 42,2 m, 5.500 t, 2.448 ayak
-    const REF_ANA = { depoTipi: 'rackclad', derinlik: 'cift', palet: 55000, H: 40, koridor: 6, kat: 18, L: 197.6, W: 42.2, tonaj: 5500, ayak: 2448 };
+    // Referans proje: 55.000 Euro palet, 30 m, 6 koridor çift derinlikli, 15 kat, 165 × 45 m, 5.500 t, 2.448 ayak
+    const REF_ANA = { depoTipi: 'rackclad', derinlik: 'cift', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448 };
     const referans = (ek: Record<string, number> = {}, not?: string) => ornekYukle((S) => { Object.assign(S.proje, { ad: Tr('Referans proje', 'Reference project') }, REF_ANA, ek); },
-      not || Tr('Referans proje yüklü: 55.000 palet, 6 koridor, 197,6 × 42,2 m, 5.500 t. Kur 21.12.2026, endeksler Kasım 2026; tutarlar siz yenilemeden değişmez.', 'Reference project loaded: 55,000 pallets, 6 aisles, 197.6 × 42.2 m, 5,500 t. Exchange rate of 21 Dec 2026, November 2026 indices; the amounts stay fixed until you update them.'));
+      not || Tr('Referans proje yüklü: 55.000 palet, 6 koridor, 165 × 45 m, 30 m, 15 kat, 5.500 t. Kur 21.12.2026, endeksler Kasım 2026; tutarlar siz yenilemeden değişmez.', 'Reference project loaded: 55,000 pallets, 6 aisles, 165 × 45 m, 30 m, 15 levels, 5,500 t. Exchange rate of 21 Dec 2026, November 2026 indices; the amounts stay fixed until you update them.'));
     const makale = () => ornekYukle((S) => {
       Object.assign(S.proje, { ad: Tr('Çalışma metni örneği, 3.000 t', 'Paper example, 3,000 t'), depoTipi: 'rackclad', derinlik: 'tek', tonaj: 3000, koridor: 4, kat: 14, palet: 22000, L: 140, W: 40, H: 32, ayak: 1400, ankrajAyak: 4 });
       Object.assign(S.kur, { eurTl: 55, usdTl: 51.4406, tarih: '2026-12-18', kaynak: Tr('Çalışma metninde sabitlenen kur', 'Rate fixed in the paper') });

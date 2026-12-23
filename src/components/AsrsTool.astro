@@ -250,7 +250,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
 
     <aside class="out" id="ozet" tabindex="0" aria-label={T('Hesap özeti', 'Calculation summary')}>
       <nav class="oz-nav" aria-label={T('Özet bölümleri', 'Summary sections')}><a href="#oz-toplam">{T('Toplam', 'Total')}</a><a href="#oz-dagilim">{T('Dağılım', 'Breakdown')}</a><a href="#oz-aktar">{T('Dışa aktar', 'Export')}</a></nav>
-      <figure class="iso" id="iso" aria-label={T('Depo şeması', 'Warehouse diagram')}><svg viewBox="0 0 360 250" role="img"></svg><figcaption data-o="isoCap">{T('Ölçüler girilince depo şeması çizilir.', 'The diagram appears once the dimensions are entered.')}</figcaption></figure>
+      <figure class="iso" id="iso" aria-label={T('Depo şeması', 'Warehouse diagram')}><canvas class="iso-cv" role="img" aria-label={T("Depo şeması: raf blokları, koridorlar, istif makineleri ve konveyör", "Warehouse diagram: rack blocks, aisles, stacker cranes and conveyor")}></canvas><figcaption data-o="isoCap">{T('Ölçüler girilince depo şeması çizilir.', 'The diagram appears once the dimensions are entered.')}</figcaption></figure>
       <div class="total bp" id="oz-toplam">
         <div class="total-top"><span data-o="mbas">{T("Toplam maliyet · KDV hariç", "Total cost · excl. VAT")}</span><span class="pill" id="o-pill">—</span></div>
         <strong data-o="maliyet" aria-live="polite">—</strong>
@@ -749,7 +749,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .lokout.yer.bad { border-left-color: var(--bad) }
   .kur-v { font: 600 13px/1.4 var(--mono); color: var(--ink); align-self: center } .kur-v.bad { color: var(--bad) }
   .iso { margin: 0 0 14px; padding: 10px 10px 8px; border: 1px solid var(--rule); background: var(--paper-2); color: var(--ink) }
-  .iso svg { display: block; width: 100%; height: auto; overflow: visible }
+  .iso .iso-cv { display: block; width: 100%; aspect-ratio: 360 / 260; height: auto }
   .iso figcaption { font: 500 11px/1.45 var(--mono); color: var(--ink-2); margin-top: 6px; text-align: center; letter-spacing: .01em }
   .iso :global(.g-zem) { fill: color-mix(in srgb, var(--ink) 5%, transparent); stroke: var(--ink); stroke-width: .5; stroke-opacity: .35 }
   .iso :global(.g-duv) { fill: color-mix(in srgb, var(--ink) 3%, transparent); stroke: var(--ink); stroke-width: .5; stroke-opacity: .3 }
@@ -797,6 +797,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   import { hesapla, bosDurum, PROJE, PROJE_SEC, ZORUNLU, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, endeksKes, kabulDeger, bolgeEndeks, kapsamFarki, SURUM, BOLGE_KAYNAK, AILE } from '../lib/asrs-motor.js';
   import { geriOdeme } from '../lib/geri-odeme.js';
   import { olay } from '../scripts/olay';
+  import { depo3b } from '../scripts/depo3b';
   import { tutar } from '../scripts/tutar';
   import { KABULLER, ENDEKS_AD } from '../data/asrs-kabuller.js';
   const KABUL_REF: Record<string, any> = Object.fromEntries((KABULLER as any[]).filter((r) => /^[PX]\./.test(r[0])).map((r) => [r[0], r[4]]));
@@ -1005,95 +1006,27 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     // ------------------------------------------------ hesap ve çıktı
     // Depo şeması: eğik izdüşüm (boy derinliğe gider). Ön yüzde raf blokları, katlar ve paletler; aralarda koridor,
     // tavan kılavuz rayı ve koridor ağzında istif makinesi; önde giriş-çıkış konveyörü. Ölçüler girilen değerlerden.
+    const D3 = depo3b(document.querySelector('#iso .iso-cv') as HTMLCanvasElement);
     const GEO: Record<string, number[]> = Object.fromEntries((KABULLER as any[]).filter((r) => /^G\.(kor|derin|goz)\./.test(r[0])).map((r) => [r[0], r[4]]));
     function isoCiz(P: any) {
-      const svg = $('#iso svg') as SVGSVGElement, cap = outs('isoCap')[0];
+      const cap = outs('isoCap')[0];
       const ok = (k: string) => isN(P[k]) && P[k] > 0;
-      if (!ok('L') || !ok('W') || !ok('H')) { svg.innerHTML = ''; cap.textContent = Tr('Boy, en ve yükseklik girilince depo şeması çizilir.', 'The diagram appears once length, width and height are entered.'); return; }
+      if (!ok('L') || !ok('W') || !ok('H')) { D3.guncelle(null); cap.textContent = Tr('Boy, en ve yükseklik girilince depo şeması çizilir.', 'The diagram appears once length, width and height are entered.'); return; }
       const L = P.L, W = P.W, H = P.H, A = ok('koridor') ? Math.min(40, Math.round(P.koridor)) : 0;
       const aile = (AILE as any)[P.depoTipi] || 'palet';
       const katH = aile === 'kutu' ? 0.45 : aile === 'shuttle' ? 1.9 : aile === 'konv' ? 2.0 : 1.85;
       const K = ok('kat') ? Math.round(P.kat) : Math.max(1, aile === 'palet' || aile === 'konv' ? Math.floor(H / 2) : Math.floor((H - 1.5) / katH));
       const d = aile === 'shuttle' ? 3 : P.derinlik === 'cift' ? 2 : 1;
       const kor = GEO[`G.kor.${aile}`] ?? 1.7, der = GEO[`G.derin.${aile}`] ?? 1.25, goz = GEO[`G.goz.${aile}`] ?? 2.8;
-      const Hr = Math.max(1, H - 1.2), zr = (z: number) => z; // raf üstü ile çatı arasında boşluk
+      const Hr = Math.max(1, H - 1.2); // raf üstü ile çatı arasında boşluk
       // en yönünde yerleşim: yan pay + her koridor için [raf | koridor | raf]
       const yan = Math.min(2, W * 0.04), gerek = A * (kor + 2 * d * der), f = A ? Math.min(1.25, (W - yan) / gerek) : 1; // koridor okunaklı olsun diye ekranda en az modülün %26'sı
       const mod = A ? (W - yan) / A : 0, a = A ? Math.min(mod * 0.42, Math.max(kor * f, mod * 0.26)) : 0, r = A ? Math.min(d * der * f, (mod - a) / 2) : 0, y0 = A ? (W - A * (a + 2 * r)) / 2 : 0;
       const bloklar: number[][] = []; // [yBaş, ySon]
       const koridorlar: number[] = []; // koridor ekseni
       for (let i = 0; i < A; i++) { const b = y0 + i * (a + 2 * r); bloklar.push([b, b + r]); koridorlar.push(b + r + a / 2); bloklar.push([b + r + a, b + 2 * r + a]); }
-      // izdüşüm: y sağa, z yukarı, x sağ-yukarı 30°, ölçek 0,5
-      const kx = 0.5 * Math.cos(Math.PI / 6), ky = 0.5 * Math.sin(Math.PI / 6), xOn = -Math.min(8, L * 0.06);
-      const raw = (x: number, y: number, z: number) => [y + x * kx, -(z + x * ky)];
-      const VW = 360, VH = 250, mL = 34, mR = 40, mT = 14, mB = 30;
-      const cs = [[xOn, 0, 0], [L, W, H], [L, 0, 0], [xOn, W, 0], [L, W, 0], [xOn, 0, H]].map((q) => raw(q[0], q[1], q[2]));
-      const minX = Math.min(...cs.map((q) => q[0])), maxX = Math.max(...cs.map((q) => q[0])), minY = Math.min(...cs.map((q) => q[1])), maxY = Math.max(...cs.map((q) => q[1]));
-      const sc = Math.min((VW - mL - mR) / (maxX - minX), (VH - mT - mB) / (maxY - minY));
-      const ox = mL + ((VW - mL - mR) - (maxX - minX) * sc) / 2 - minX * sc, oy = mT + ((VH - mT - mB) - (maxY - minY) * sc) / 2 - minY * sc;
-      const pt = (x: number, y: number, z: number) => { const q = raw(x, y, z); return [ox + q[0] * sc, oy + q[1] * sc]; };
-      const F = (v: number) => v.toFixed(1);
-      const pl = (a2: number[][]) => a2.map((q) => `${F(q[0])},${F(q[1])}`).join(' ');
-      const poly = (pts: number[][], cls: string) => `<polygon class="${cls}" points="${pl(pts)}"/>`;
-      const ln = (p1: number[], p2: number[], cls: string) => `<line class="${cls}" x1="${F(p1[0])}" y1="${F(p1[1])}" x2="${F(p2[0])}" y2="${F(p2[1])}"/>`;
-      const txt = (q: number[], t: string, cls = 'dt', anc = 'middle', dy = 0) => `<text class="${cls}" x="${F(q[0])}" y="${F(q[1] + dy)}" text-anchor="${anc}">${t}</text>`;
-      const kutu = (x0: number, x1: number, ya: number, yb: number, z0: number, z1: number, c: string) =>
-        poly([pt(x0, yb, z0), pt(x1, yb, z0), pt(x1, yb, z1), pt(x0, yb, z1)], `${c} s`) + poly([pt(x0, ya, z1), pt(x0, yb, z1), pt(x1, yb, z1), pt(x1, ya, z1)], `${c} t`) + poly([pt(x0, ya, z0), pt(x0, yb, z0), pt(x0, yb, z1), pt(x0, ya, z1)], `${c} f`);
-      let o = '';
-      // zemin, arka ve sol duvar (yarı saydam), çatı çizgisi kesik
-      o += poly([pt(xOn, 0, 0), pt(xOn, W, 0), pt(L, W, 0), pt(L, 0, 0)], 'g-zem');
-      o += poly([pt(L, 0, 0), pt(L, W, 0), pt(L, W, H), pt(L, 0, H)], 'g-duv');
-      o += poly([pt(0, 0, 0), pt(L, 0, 0), pt(L, 0, H), pt(0, 0, H)], 'g-duv');
-      // ızgara aksı zeminde (her ~10 m)
-      const akAra = Math.max(goz, Math.ceil(10 / goz) * goz);
-      for (let x = akAra; x < L; x += akAra) o += ln(pt(x, 0, 0), pt(x, W, 0), 'g-ax');
-      const pxKat = (Hr / K) * sc, kAdim = pxKat >= 2.2 ? 1 : Math.ceil(2.2 / pxKat);
-      const pxGoz = goz * kx * sc, gAdim = Math.max(1, Math.ceil(4 / Math.max(pxGoz, 0.01)));
-      const doluMu = (bi: number, j: number, k: number) => ((bi * 7 + j * 13 + k * 29) % 23) > 2; // yaklaşık %87 dolu, sabit desen
-      bloklar.forEach(([ya, yb], bi) => {
-        o += kutu(0, L, ya, yb, 0, Hr, 'rk');
-        // üst yüzde göz çizgileri, sağ yan yüzde kat ve göz çizgileri
-        for (let x = goz * gAdim; x < L; x += goz * gAdim) o += ln(pt(x, ya, Hr), pt(x, yb, Hr), 'rk-l');
-        for (let k = kAdim; k < K; k += kAdim) { const z = (Hr * k) / K; o += ln(pt(0, yb, z), pt(L, yb, z), 'rk-l'); }
-        if (bi === bloklar.length - 1) for (let x = goz * gAdim; x < L; x += goz * gAdim) o += ln(pt(x, yb, 0), pt(x, yb, Hr), 'rk-l');
-        // ön yüz: dikmeler, kat kirişleri, paletler
-        const cw = (yb - ya) / d;
-        for (let j = 0; j < d; j++) for (let k = 0; k < K; k += kAdim) {
-          const z0 = (Hr * k) / K, z1 = (Hr * Math.min(K, k + kAdim)) / K;
-          if (pxKat * kAdim >= 3.5 && doluMu(bi, j, k)) { const ia = ya + j * cw + cw * 0.12, ib = ya + (j + 1) * cw - cw * 0.12, zz = z0 + (z1 - z0) * 0.12, zt = z0 + (z1 - z0) * 0.72; o += poly([pt(0, ia, zz), pt(0, ib, zz), pt(0, ib, zt), pt(0, ia, zt)], 'pl'); }
-          if (k) o += ln(pt(0, ya, z0), pt(0, yb, z0), 'rk-b');
-        }
-        for (let j = 0; j <= d; j++) o += ln(pt(0, ya + j * cw, 0), pt(0, ya + j * cw, Hr), j === 0 || j === d ? 'rk-u' : 'rk-b');
-        // bloğun sağındaki koridor: zeminde ray, tavanda kılavuz ray, ağızda istif makinesi
-        if (bi % 2 === 0) {
-          const yc = koridorlar[bi / 2], xs = Math.min(a * 0.35, 1.2);
-          o += ln(pt(0, yc, 0.05), pt(L, yc, 0.05), 'ry') + ln(pt(0, yc, Hr + 0.2), pt(L, yc, Hr + 0.2), 'ry');
-          const mw = a * 0.3, zc = Hr * (0.28 + ((bi / 2) % 4) * 0.14), cz = Math.min(1.4, Hr * 0.05);
-          o += kutu(xs - 0.5, xs + 0.5, yc - a * 0.38, yc + a * 0.38, 0, Math.max(0.6, Hr * 0.025), 'sr'); // alt araba
-          o += kutu(xs - 0.15, xs + 0.15, yc - mw / 2, yc + mw / 2, 0.6, Hr, 'sr'); // direk
-          o += kutu(xs - 0.4, xs + 0.4, yc - a * 0.44, yc + a * 0.44, zc, zc + cz, 'sc'); // kaldırma arabası
-          if (doluMu(bi, 5, 1)) o += kutu(xs - 0.35, xs + 0.35, yc - a * 0.36, yc + a * 0.36, zc + cz, zc + cz + Math.min(1.2, Hr / K * 0.7), 'pk'); // çatal üstünde yük
-          o += kutu(xs - 0.45, xs + 0.45, yc - a * 0.3, yc + a * 0.3, Hr, Hr + Math.max(0.35, Hr * 0.015), 'sr'); // üst kılavuz
-        }
-      });
-      // önde giriş-çıkış: koridor ağzında P&D konveyörleri ve enine toplama hattı
-      if (A) {
-        const zc = Math.min(1, H * 0.04);
-        o += kutu(xOn, xOn + Math.abs(xOn) * 0.35, y0, W - y0, 0, zc, 'cv');
-        koridorlar.forEach((yc) => { o += kutu(xOn + Math.abs(xOn) * 0.35, 0, yc - a * 0.32, yc + a * 0.32, 0, zc, 'cv'); });
-      }
-      // bina çatısı ve ön kenarları kesik çizgiyle (kesit görünümü)
-      o += poly([pt(0, 0, H), pt(0, W, H), pt(L, W, H), pt(L, 0, H)], 'g-cat');
-      o += ln(pt(0, W, 0), pt(0, W, H), 'g-kn') + ln(pt(0, 0, 0), pt(0, 0, H), 'g-kn') + ln(pt(0, 0, 0), pt(0, W, 0), 'g-kn');
-      // ölçüler
       const f1 = (v: number) => fmt(v, v % 1 ? 1 : 0);
-      { const a1 = pt(xOn, 0, 0), b1 = pt(xOn, W, 0), dy = 13; o += ln([a1[0], a1[1] + dy], [b1[0], b1[1] + dy], 'dm') + ln([a1[0], a1[1] + 4], [a1[0], a1[1] + dy + 3], 'dm') + ln([b1[0], b1[1] + 4], [b1[0], b1[1] + dy + 3], 'dm') + txt([(a1[0] + b1[0]) / 2, a1[1] + dy + 11], `W ${f1(W)} m`); }
-      { const a1 = pt(0, 0, 0), b1 = pt(0, 0, H), dx = -12; o += ln([a1[0] + dx, a1[1]], [b1[0] + dx, b1[1]], 'dm') + ln([a1[0] - 3, a1[1]], [a1[0] + dx - 3, a1[1]], 'dm') + ln([b1[0] - 3, b1[1]], [b1[0] + dx - 3, b1[1]], 'dm') + `<text class="dt" transform="translate(${F(a1[0] + dx - 5)},${F((a1[1] + b1[1]) / 2)}) rotate(-90)" text-anchor="middle">H ${f1(H)} m</text>`; }
-      { const a1 = pt(0, W, 0), b1 = pt(L, W, 0), s2 = (q: number[]) => [q[0] + 9, q[1] + 5]; o += ln(s2(a1), s2(b1), 'dm') + ln([a1[0] + 2, a1[1] + 1], [s2(a1)[0] + 2, s2(a1)[1] + 1], 'dm') + ln([b1[0] + 2, b1[1] + 1], [s2(b1)[0] + 2, s2(b1)[1] + 1], 'dm');
-        const m2 = [(s2(a1)[0] + s2(b1)[0]) / 2 + 6, (s2(a1)[1] + s2(b1)[1]) / 2 + 9]; o += txt(m2, `L ${f1(L)} m`, 'dt', 'start'); }
-      // etiketler: ilk koridor, ilk makine
-      if (A) { const yc = koridorlar[0], q = pt(0, yc, Hr + 0.4); o += ln(q, [q[0] + 3, q[1] - 13], 'lk') + txt([q[0] + 1, q[1] - 17], Tr('koridor, ray, istif makinesi', 'aisle, rail, stacker crane'), 'lb', 'start'); }
-      svg.innerHTML = o;
+      D3.guncelle({ L, W, H, Hr, K, d, goz, bloklar, koridorlar, a, y0, etiket: { L: `L ${f1(L)} m`, W: `W ${f1(W)} m`, H: `H ${f1(H)} m` } });
       const dr = aile === 'shuttle' ? Tr('shuttle', 'shuttle') : P.derinlik === 'cift' ? Tr('çift derinlikli', 'double-deep') : P.derinlik === 'tek' ? Tr('tek derinlikli', 'single-deep') : '';
       const mk = A ? `${A} ${aile === 'shuttle' ? Tr('asansör', 'lifts') : Tr('istif makinesi', 'stacker cranes')}` : '';
       cap.textContent = [A ? `${A} ${Tr('koridor', 'aisles')}` : '', dr, `${K} ${Tr('kat', 'levels')}${ok('kat') ? '' : Tr(' (saçaktan)', ' (from eaves)')}`, mk, `${fmt(L * W)} m²`, ok('palet') ? `${fmt(P.palet)} ${Tr('palet', 'pallets')}` : ''].filter(Boolean).join(' · ');

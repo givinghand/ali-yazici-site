@@ -517,8 +517,9 @@ export function hesapla(S, X = null) {
   const turP = {};
   if (anaDolu('kat')) { P.kat = PU.kat; refP.delete('kat'); }
   else if (anaDolu('depoTipi') && anaDolu('H') && AILE[PU.depoTipi]) {
-    const ka = KABUL_MAP[`G.kat.${AILE[PU.depoTipi]}`].deger;
-    P.kat = Math.max(1, Math.floor((PU.H - KABUL_MAP['G.altUst'].deger) / ka + 1e-9)); turP.kat = P.kat; refP.delete('kat');
+    // Palet raflarında kat = ⌊yükseklik ÷ 2⌋ (kullanıcı kuralı); kutu ve shuttle'da kendi kat aralığıyla
+    const ai = AILE[PU.depoTipi], ka = KABUL_MAP[`G.kat.${ai}`].deger;
+    P.kat = Math.max(1, ai === 'palet' || ai === 'konv' ? Math.floor(PU.H / KABUL_MAP['G.katOto'].deger + 1e-9) : Math.floor((PU.H - KABUL_MAP['G.altUst'].deger) / ka + 1e-9)); turP.kat = P.kat; refP.delete('kat');
   }
   // İkincil değerler yalnız girilen ana parametrelerden hesaplanır: aks = boy ÷ aks aralığı, sevkiyat hacmi = tonaj × oran
   if (LIB && !anaEksik.length) {

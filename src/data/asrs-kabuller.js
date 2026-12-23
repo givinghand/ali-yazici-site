@@ -137,6 +137,7 @@ export const KABULLER = [
 
   // ---------------------------------------------------------------- Yerleşim çözücüsü: kapasite ve yükseklikten koridor, boy, en, kat ve tonaj
   // Aile: palet (palet AS/RS ve rack-clad), konv (konvansiyonel yüksek raf), shuttle, kutu (mini-load ve tepsi).
+  ['G.katOto', 'Yerleşim', 'Kat sayısı girilmezse: palet rafında kat başına yükseklik', 'If levels are not entered: height per level in pallet racking', 2, 'm', null, '2026-12', null, KB, 'Kullanıcı kuralı, 23 Ara 2026', 'Kat = ⌊saçak yüksekliği ÷ 2⌋.'],
   ['G.altUst', 'Yerleşim', 'Raf altı ve üstü boşluk', 'Clearance below and above the racking', 1.5, 'm', null, '2026-12', null, KB, BD, 'Kat sayısı = ⌊(H − boşluk) ÷ kat aralığı⌋.'],
   ['G.dolu', 'Yerleşim', 'Kullanılabilir konum payı', 'Usable position share', 0.96, 'pay', null, '2026-12', null, KB, BD, 'Yangın boşluğu, kolon ve servis gözleri düşülür.'],
   ['G.onBolge', 'Yerleşim', 'Ön bölge (P&D, konveyör, bakım)', 'Front zone (P&D, conveyors, maintenance)', 10, 'm', null, '2026-12', null, KB, BD, 'Bina boyu = göz sayısı × göz boyu + ön bölge.'],

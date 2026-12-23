@@ -103,11 +103,9 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
 
     <form id="asrs" class="inputs" autocomplete="off">
       <div class="toolbar">
-        <button class="btn ghost" type="button" data-act="temizle">{T("Formu temizle", "Clear form")}</button>
+        <button class="btn ghost sil" type="button" data-act="temizle" title={T('Tüm girdileri sıfırla', 'Reset all inputs')} aria-label={T('Tüm girdileri sıfırla', 'Reset all inputs')}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15.2 4.3a2 2 0 0 1 2.8 0l2.7 2.7a2 2 0 0 1 0 2.8L12 18.5H7.5l-3.2-3.2a2 2 0 0 1 0-2.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.6 8.9l6.5 6.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 18.5h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
         <button class="btn ghost" type="button" data-act="referans">{T('Referans proje örneğini yükle', 'Load the reference project example')}</button>
-        <button class="btn ghost" type="button" data-act="makale">{T('3.000 t örneğini yükle', 'Load the 3,000 t example')}</button>
         <button class="btn ghost" type="button" data-act="geri" hidden>{T('Kendi girdilerime dön', 'Back to my inputs')}</button>
-        <button class="btn ghost" type="button" data-act="bugun" hidden>{T('Bugünün verileriyle yenile', 'Update with today’s data')}</button>
         <span class="dim" id="ornek-not">{T("Girdileriniz bu tarayıcıda kendiliğinden saklanır.", "Your inputs are kept in this browser automatically.")}</span>
       </div>
 
@@ -473,6 +471,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   /* --- form --- */
   .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 28px }
   .toolbar .btn[hidden] { display: none }
+  .toolbar .sil { display: inline-grid; place-items: center; width: 40px; padding: 0; transition: transform .2s ease, color .2s ease } .toolbar .sil:hover { color: var(--acc); transform: rotate(-12deg) } .toolbar .sil svg { display: block }
   .toolbar.tight { margin: 12px 0 }
   .sec { border: 0; margin: 0 0 34px; padding: 0; scroll-margin-top: 130px; min-width: 0 }
   .sec legend, .sech { display: flex; align-items: baseline; gap: 12px; width: 100%; font: 800 22px/1.1 var(--display); font-stretch: 112%; padding: 0 0 12px; border-bottom: 1.5px solid var(--ink); margin-bottom: 4px }
@@ -794,7 +793,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
 
 <script>
   import { xlsx, belgeNo, indir, ST as XS } from '../scripts/xlsx';
-  import { hesapla, bosDurum, PROJE, PROJE_SEC, ZORUNLU, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, endeksKes, kabulDeger, bolgeEndeks, kapsamFarki, SURUM, BOLGE_KAYNAK, AILE } from '../lib/asrs-motor.js';
+  import { hesapla, bosDurum, PROJE, PROJE_SEC, ZORUNLU, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, kabulDeger, bolgeEndeks, kapsamFarki, SURUM, BOLGE_KAYNAK, AILE } from '../lib/asrs-motor.js';
   import { geriOdeme } from '../lib/geri-odeme.js';
   import { olay } from '../scripts/olay';
   import { depo3b } from '../scripts/depo3b';
@@ -1297,35 +1296,22 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     });
     tipSel.addEventListener('change', () => { tipDegisti(); });
 
-    // Örnek senaryolar: makaledeki 3.000 t depo ve yazılardaki koridor karşılaştırması. Kendi girdileriniz ayrıca saklanır.
+    // Referans proje örneği ve yazılardaki koridor karşılaştırması. Kendi girdileriniz ayrıca saklanır.
+    // Örnekler de her zaman güncel kur ve endeksle hesaplanır.
     const YEDEK = `${KEY}:yedek`;
     const geriBtn = $('[data-act="geri"]');
-    const DONEM = `${KEY}:donem`, bugunBtn = $('[data-act="bugun"]');
-    // Tarihli örnek açıkken endeksler Kasım 2026'da durur; kullanıcı yenilemeden eski tutar değişmez
-    const donemKur = (ay: string, not = '') => {
-      try { if (ay) localStorage.setItem(DONEM, JSON.stringify([ay, not])); else localStorage.removeItem(DONEM); } catch {}
-      X = ay ? endeksKes(XB, ay) : XB; bugunBtn.hidden = !ay;
-      if (not) $('#ornek-not').textContent = not;
-      kabulGuncel();
-    };
-    const ORNEK_KUR = { eurTl: 54.9999, usdTl: 51.4406, tarih: '2026-12-21', kaynak: Tr('Tarihli örnekte sabit kur', 'Fixed rate of the dated example') };
+    try { localStorage.removeItem(`${KEY}:donem`); } catch {}
     function ornekYukle(ayar: (S: any) => void, not: string) {
       try { if (!localStorage.getItem(YEDEK)) localStorage.setItem(YEDEK, JSON.stringify(read())); } catch {}
-      const S: any = bosDurum(); Object.assign(S.kur, ORNEK_KUR); ayar(S);
-      write(S); donemKur('2026-11', not);
+      const S: any = bosDurum(); ayar(S);
+      write(S); tcmbDoldur(); $('#ornek-not').textContent = not;
       geriBtn.hidden = false;
       render();
     }
     // Referans proje: 55.000 Euro palet, 30 m, 6 koridor çift derinlikli, 15 kat, 165 × 45 m, 5.500 t, 2.448 ayak
     const REF_ANA = { depoTipi: 'rackclad', derinlik: 'cift', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448 };
     const referans = (ek: Record<string, number> = {}, not?: string) => ornekYukle((S) => { Object.assign(S.proje, { ad: Tr('Referans proje', 'Reference project') }, REF_ANA, ek); },
-      not || Tr('Referans proje yüklü: 55.000 palet, 6 koridor, 165 × 45 m, 30 m, 15 kat, 5.500 t. Kur 21.12.2026, endeksler Kasım 2026; tutarlar siz yenilemeden değişmez.', 'Reference project loaded: 55,000 pallets, 6 aisles, 165 × 45 m, 30 m, 15 levels, 5,500 t. Exchange rate of 21 Dec 2026, November 2026 indices; the amounts stay fixed until you update them.'));
-    const makale = () => ornekYukle((S) => {
-      Object.assign(S.proje, { ad: Tr('Çalışma metni örneği, 3.000 t', 'Paper example, 3,000 t'), depoTipi: 'rackclad', derinlik: 'tek', tonaj: 3000, koridor: 4, kat: 14, palet: 22000, L: 140, W: 40, H: 32, ayak: 1400, ankrajAyak: 4 });
-      Object.assign(S.kur, { eurTl: 55, usdTl: 51.4406, tarih: '2026-12-18', kaynak: Tr('Çalışma metninde sabitlenen kur', 'Rate fixed in the paper') });
-      S.satir['MK-04'].x.m = 350; S.satir['MK-02'].x.m = 560; S.satir['MK-03'].x.m = 560;
-      for (const r of KALEMLER as any[]) if (r.g === 'RC' || r.g === 'MH') S.satir[r.k].on = false;
-    }, Tr('Çalışma metnindeki örnek yüklü: çatı, cephe ve mühendislik kapsam dışı, kur 55 ₺/€, endeksler Kasım 2026. Tutarlar siz yenilemeden değişmez. Araçta fiyat kalemi daha ayrıntılı olduğu için sonuç metindeki 10,3 M€ ile aynı değildir.', 'Paper example loaded: roof, façade and engineering out of scope, 55 ₺/€, November 2026 indices. The amounts stay fixed until you update them. The tool prices more items, so the result differs from the paper’s €10.3 m.'));
+      not || Tr('Referans proje yüklü: 165 × 45 m, 30 m, 15 kat, 6 koridor, 55.000 Euro palet, 5.500 t. Kur ve endeksler güncel.', 'Reference project loaded: 165 × 45 m, 30 m, 15 levels, 6 aisles, 55,000 Euro pallets, 5,500 t. Current exchange rate and indices.'));
 
     // ------------------------------------------------ canlı şerit ve TCMB kuru
     function ticker() {
@@ -1390,23 +1376,21 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     try { saved = JSON.parse(localStorage.getItem(KEY) || localStorage.getItem(KEY_ESKI) || 'null'); } catch {}
     if (saved?.surum) { try { write(saved); } catch { write(bosDurum()); } }
     render(false);
-    // Yazılardan gelen örnekler: ?ornek=makale · ?koridor=8 · ?koridor=6&makine=7
+    // Yazılardan gelen örnekler: ?ornek=referans · ?koridor=8 · ?koridor=6&makine=7
     const q = new URLSearchParams(location.search);
     const qOrnek = () => {
-      if (q.get('ornek') === 'makale') makale();
-      else if (q.get('ornek') === 'referans' || Number(q.get('koridor')) > 0) {
+      if (q.get('ornek') === 'referans' || q.get('ornek') === 'makale' || Number(q.get('koridor')) > 0) {
         const ek: Record<string, number> = {};
         for (const k of ['koridor', 'kat', 'L', 'W', 'tonaj', 'ayak', 'palet', 'H']) if (Number(q.get(k)) > 0) ek[k] = Number(q.get(k));
         if (Number(q.get('makine')) > 0) ek.crane = Number(q.get('makine'));
         const ne = Object.entries(ek).map(([k, v]) => `${k} ${fmt(v, v % 1 ? 1 : 0)}`).join(', ');
-        referans(ek, ne ? Tr(`Referans proje şu değişikliklerle yüklü: ${ne}. Kur 21.12.2026, endeksler Kasım 2026; tutarlar siz yenilemeden değişmez.`, `Reference project loaded with these changes: ${ne}. Exchange rate of 21 Dec 2026, November 2026 indices; the amounts stay fixed until you update them.`) : undefined);
+        referans(ek, ne ? Tr(`Referans proje şu değişikliklerle yüklü: ${ne}. Kur ve endeksler güncel.`, `Reference project loaded with these changes: ${ne}. Current exchange rate and indices.`) : undefined);
       }
     };
     loadMarket().then(([m, ex]) => {
       market = m ?? null;
       if (m || ex) XB = endeksSeti(ex, m);
-      let donem = ['', '']; try { donem = JSON.parse(localStorage.getItem(DONEM) || '["",""]'); } catch {}
-      donemKur(donem[0], donem[1]);
+      X = XB; kabulGuncel();
       ticker();
       // Kur boşsa TCMB kuru tarihi ve kaynağıyla doldurulur; kullanıcı değiştirebilir
       // TCMB'den otomatik dolmuş kur, yeni bülten gelince kendiliğinden güncellenir; elle girilen kur (başka kaynak) korunur
@@ -1467,11 +1451,9 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       const b = (ev.target as HTMLElement).closest<HTMLElement>('[data-act]');
       if (!b || !document.body.contains(form)) return;
       const act = b.dataset.act;
-      if (act === 'temizle') { donemKur('', Tr('Girdileriniz bu tarayıcıda kendiliğinden saklanır.', 'Your inputs are kept in this browser automatically.')); write(bosDurum()); tcmbDoldur(); render(); }
-      if (act === 'makale') makale();
+      if (act === 'temizle') { $('#ornek-not').textContent = Tr('Tüm girdiler sıfırlandı.', 'All inputs have been reset.'); try { localStorage.removeItem(KEY); localStorage.removeItem(YEDEK); } catch {} geriBtn.hidden = true; write(bosDurum()); tcmbDoldur(); render(); }
       if (act === 'referans') referans();
-      if (act === 'bugun') { donemKur('', Tr('Örneğin ölçüleri korundu; kur ve endeksler güncel verilerle yenilendi.', 'The example keeps its dimensions; the rate and indices now use current data.')); tcmbDoldur(); render(); }
-      if (act === 'geri') { try { write(JSON.parse(localStorage.getItem(YEDEK)!)); localStorage.removeItem(YEDEK); } catch {} donemKur(''); geriBtn.hidden = true; $('#ornek-not').textContent = Tr('Kendi girdileriniz geri yüklendi.', 'Your own inputs are back.'); history.replaceState(history.state, '', location.pathname); render(); }
+      if (act === 'geri') { try { write(JSON.parse(localStorage.getItem(YEDEK)!)); localStorage.removeItem(YEDEK); } catch {} geriBtn.hidden = true; $('#ornek-not').textContent = Tr('Kendi girdileriniz geri yüklendi.', 'Your own inputs are back.'); history.replaceState(history.state, '', location.pathname); render(); }
       if ((act === 'xlsx' || act === 'xlsxf') && last) excel(act === 'xlsxf').catch((e) => { console.error(e); $('#io-msg').textContent = Tr('Excel oluşturulamadı.', 'Could not create the Excel file.'); });
     });
     async function excel(formullu: boolean) {

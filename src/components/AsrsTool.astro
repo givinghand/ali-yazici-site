@@ -1013,7 +1013,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       const L = P.L, W = P.W, H = P.H, A = ok('koridor') ? Math.min(40, Math.round(P.koridor)) : 0;
       const aile = (AILE as any)[P.depoTipi] || 'palet';
       const katH = aile === 'kutu' ? 0.45 : aile === 'shuttle' ? 1.9 : aile === 'konv' ? 2.0 : 1.85;
-      const K = ok('kat') ? Math.round(P.kat) : Math.max(1, Math.floor((H - 1.5) / katH));
+      const K = ok('kat') ? Math.round(P.kat) : Math.max(1, aile === 'palet' || aile === 'konv' ? Math.floor(H / 2) : Math.floor((H - 1.5) / katH));
       const d = aile === 'shuttle' ? 3 : P.derinlik === 'cift' ? 2 : 1;
       const kor = GEO[`G.kor.${aile}`] ?? 1.7, der = GEO[`G.derin.${aile}`] ?? 1.25, goz = GEO[`G.goz.${aile}`] ?? 2.8;
       const Hr = Math.max(1, H - 1.2), zr = (z: number) => z; // raf üstü ile çatı arasında boşluk

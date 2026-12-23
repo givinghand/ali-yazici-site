@@ -54,7 +54,7 @@ Aşağıdaki tablo, otomatik depolama ve geri alma sistemi (**AS/RS**) şartname
 
 ### EN 15620 — Toleranslar, deformasyonlar ve boşluklar
 
-**Ne işe yarar:** Rafın ne kadar eğri kurulabileceğini, yük altında ne kadar sehim yapabileceğini ve palet ile raf arasında ne kadar boşluk bırakılacağını tanımlar. İstif makinesiyle çalışan tek ve çift derin raflar kapsamdadır. Güncel sürüm **EN 15620:2021**.
+**Ne işe yarar:** Rafın ne kadar eğri kurulabileceğini, yük altında ne kadar sehim yapabileceğini ve palet ile raf arasında ne kadar boşluk bırakılacağını tanımlar. İstif makinesiyle çalışan tek ve çift derinlikli raflar kapsamdadır. Güncel sürüm **EN 15620:2021**.
 
 **Önemli ayrıntı:** Standart, istif makinesinin ve zeminin kendi toleranslarını kapsamaz. Zemin ve oturma kriterleri için projede belirtilen ölçüm esaslarını ve geçerli belgeyi şartnameye ayrıca yazın.
 

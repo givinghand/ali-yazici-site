@@ -84,7 +84,7 @@ Bir AS/RS üç işi birleştirir: çelik yapı (raf ve çoğu zaman bina), makin
 ## Altı temel terim
 
 - **Çevrim (cycle):** Makinenin bir paleti alıp yerine koyup geri dönmesi. "Saatte 40 çevrim" kapasiteyi anlatır.
-- **Tek derin / çift derin:** Rafta arka arkaya bir palet mi yoksa iki palet mi saklandığı.
+- **Tek derinlikli / çift derinlikli:** Rafta arka arkaya bir palet mi yoksa iki palet mi saklandığı.
 - **Ön bölge (pre-zone):** Konveyörlerin, kontrol istasyonlarının ve paletlerin içeri girmeden kontrol edildiği alan.
 - **Kontur kontrolü:** Paletin taşıp taşmadığını ölçen ışık kapısı; taşan palet rafa giremez.
 - **Sistem kullanılabilirliği (availability):** Planlanan çalışma süresinin yüzde kaçında sistemin iş yapabilir durumda olduğu. Ölçüm süresi ve hangi duruşların sayılacağı sözleşmede yazılır; rafta tek tek palete ulaşabilme anlamındaki erişimle karıştırılmamalıdır.

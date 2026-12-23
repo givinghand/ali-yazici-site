@@ -45,14 +45,14 @@ export const YAZI_SVG: Record<string, (t: T) => string> = {
     const s = svg(340, 190, ad, (plan(8, t(['Revizyon A', 'Revision A']), t(['kalınlık 15 cm', '15 cm thick']), false) + plan(188, t(['Revizyon B', 'Revision B']), t(['kalınlık 18 cm', '18 cm thick']), true)).replace(/12,00 × 8,00/g, t(['12,00 × 8,00', '12.00 × 8.00'])));
     return sar(ad, s, `<p class="gr-uc"><span><small>${t(['A: beton', 'A: concrete'])}</small><b>${t(['14,40 m³', '14.40 m³'])}</b></span><span class="d"><small>${t(['değişim', 'change'])}</small><b>${t(['+2,34 m³', '+2.34 m³'])}</b></span><span><small>${t(['B: beton', 'B: concrete'])}</small><b>${t(['16,74 m³', '16.74 m³'])}</b></span></p>` + not(t(['Elle ölçülen değerler. B’de 2,00 × 1,50 m şaft düşülür, kalınlık 3 cm artar.', 'Manual quantities. Revision B deducts a 2.00 × 1.50 m shaft and adds 3 cm of thickness.'])));
   },
-  // Selektif ve çift derin raf, üstten, aynı palet ölçeği (palet 26 × 22)
+  // Selektif ve çift derinlikli raf, üstten, aynı palet ölçeği (palet 26 × 22)
   raf: (t) => {
     const p = (x: number, y: number, c: string) => `<rect x="${x}" y="${y}" width="26" height="22" class="${c}"/>`;
     const sira = (x: number, y: number, c: string) => [0, 1, 2, 3].map((i) => p(x + i * 30, y, c)).join('');
-    const ad = t(['Selektif ve çift derin raf, üstten, aynı palet ölçeğinde', 'Selective and double-deep racking from above, same pallet scale']);
+    const ad = t(['Selektif ve çift derinlikli raf, üstten, aynı palet ölçeğinde', 'Selective and double-deep racking from above, same pallet scale']);
     const kor = t(['koridor', 'aisle']);
     const sol = `<text x="67" y="16" text-anchor="middle" class="b">${t(['Selektif', 'Selective'])}</text>${sira(9, 28, 'f')}<rect x="5" y="54" width="126" height="46" class="kor"/><text x="67" y="96" text-anchor="middle">${kor}</text>${ok(22, 80, 22, 54)}${ok(112, 74, 112, 100)}${sira(9, 104, 'f')}<text x="138" y="43">1</text>`;
-    const sag = `<g transform="translate(180 0)"><text x="67" y="16" text-anchor="middle" class="b">${t(['Çift derin', 'Double-deep'])}</text>${sira(9, 28, 'g')}${sira(9, 54, 'f')}<rect x="5" y="80" width="126" height="46" class="kor"/><text x="67" y="122" text-anchor="middle">${kor}</text>${ok(22, 106, 22, 80)}${ok(112, 100, 112, 126)}${sira(9, 130, 'f')}${sira(9, 156, 'g')}<text x="138" y="43">2</text><text x="138" y="69">1</text></g>`;
+    const sag = `<g transform="translate(180 0)"><text x="67" y="16" text-anchor="middle" class="b">${t(['Çift derinlikli', 'Double-deep'])}</text>${sira(9, 28, 'g')}${sira(9, 54, 'f')}<rect x="5" y="80" width="126" height="46" class="kor"/><text x="67" y="122" text-anchor="middle">${kor}</text>${ok(22, 106, 22, 80)}${ok(112, 100, 112, 126)}${sira(9, 130, 'f')}${sira(9, 156, 'g')}<text x="138" y="43">2</text><text x="138" y="69">1</text></g>`;
     return sar(ad, svg(340, 186, ad, sol + sag), `<ul class="gr-lj"><li><i class="f"></i>${t(['Koridordan doğrudan alınan palet', 'Pallet reached directly from the aisle'])}</li><li><i class="g"></i>${t(['Arkadaki palet: önce öndeki alınır', 'Rear pallet: the front one is moved first'])}</li><li><i class="o"></i>${t(['Ok: erişim yönü', 'Arrow: access direction'])}</li><li><b>1, 2</b> ${t(['Derinlik: koridordan kaçıncı palet', 'Depth: position of the pallet from the aisle'])}</li></ul>`);
   },
   // Altı faaliyetli ağ

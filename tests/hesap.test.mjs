@@ -112,7 +112,7 @@ test('D15 kule vinç yalnız tonaj eşiğine bağlı: koridor ve bina boyu deği
   const sp = (kat) => { const S = durum(); S.proje.kat = kat; const R = hesapla(S, X); return sat(R, 'YG-02').miktar / R.gosterge.tabanM2; };
   assert.equal(sp(13), 2); assert.equal(sp(19), 3); // raf üst kotu = kat × 2 m; sprinkler katı her 14 m
   assert.ok(sat(b, 'MO-01').miktar > sat(a, 'MO-01').miktar);
-  yakin(sat(b, 'MK-01').bf * sat(b, 'MK-01').cf, 392400, 0.01); // 180.000 + 6.800 × 28 + çift derin 22.000
+  yakin(sat(b, 'MK-01').bf * sat(b, 'MK-01').cf, 392400, 0.01); // 180.000 + 6.800 × 28 + çift derinlikli 22.000
   const S3 = durum(); S3.proje.H = 30; assert.ok(hesapla(S3, X).uyarilar.some((u) => u.kod === 'kat'));
 });test('D03 bina boyu +20 m (koridor sabit): ray, busbar ve konsol hareket boyuyla büyür', () => {
   const S1 = durum(); Object.assign(S1.proje, { koridor: 6, L: 200, W: 45 }); const S2 = durum(); Object.assign(S2.proje, { koridor: 6, L: 220, W: 45 });

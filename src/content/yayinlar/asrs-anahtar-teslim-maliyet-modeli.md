@@ -106,7 +106,7 @@ Ekiplere ek olarak vinç operatörleri, harita ve forklift destek kadrosu, kule 
 
 ### Otomasyon kalemleri
 
-İstif makinesi birim fiyatı, tek derinlikli palet makinesi için 380.000 € baz alınarak makine tipi (çift derinlik ×1,18, yüksek hızlı çift mast ×1,32) ve depo tipi katsayısıyla çarpılır. Bu modelde her koridor için bir istif makinesi varsayılmıştır. Makinelerin çevrim süresi ve hesap esasları FEM 9.851 [5] ve FEM 9.831 [6] dokümanlarında tanımlıdır; bu sürüm çevrim süresini bir girdi olarak almamakta, kapasite hedefinin koridor sayısıyla karşılandığını varsaymaktadır. Konveyör birim fiyatı 1.650 €/m baz değerin konveyör tipi ve transfer yoğunluğu katsayılarıyla çarpılmasıyla bulunur.
+İstif makinesi birim fiyatı, tek derinlikli palet makinesi için 380.000 € baz alınarak makine tipi (çift derinlikli ×1,18, yüksek hızlı çift mast ×1,32) ve depo tipi katsayısıyla çarpılır. Bu modelde her koridor için bir istif makinesi varsayılmıştır. Makinelerin çevrim süresi ve hesap esasları FEM 9.851 [5] ve FEM 9.831 [6] dokümanlarında tanımlıdır; bu sürüm çevrim süresini bir girdi olarak almamakta, kapasite hedefinin koridor sayısıyla karşılandığını varsaymaktadır. Konveyör birim fiyatı 1.650 €/m baz değerin konveyör tipi ve transfer yoğunluğu katsayılarıyla çarpılmasıyla bulunur.
 
 ### Endeks ve kur güncellemesi
 
@@ -133,7 +133,7 @@ Model, Tablo 3'teki örnek senaryo ile çalıştırılmıştır. Senaryo varsay�
 | Taban ölçüleri, yükseklik | 140 m × 40 m, 32 m |
 | Palet yeri / raf ayağı | 22.000 / 1.400 (ayak başı 4 ankraj) |
 | Konveyör / zemin rayı | 350 m palet konveyörü / 560 m |
-| İstif makinesi / yazılım / yangın | Tek derinlik / WCS + ERP / tavan + raf içi |
+| İstif makinesi / yazılım / yangın | Tek derinlikli / WCS + ERP / tavan + raf içi |
 | Vardiya | Çift vardiya, Pazar ve ek mesai |
 | Fiyat tarihi / kur | 18.12.2026 / 55,00 ₺/€ |
 | Kapsam dışı | Çatı ve cephe, mühendislik, radye temel, arsa, idari bina, kâr, KDV |
@@ -169,7 +169,7 @@ Aynı senaryo, hesap aracının bugünkü v11 sürümünde örnek olarak açıla
 | Finansal kalemler | %5 genel gider ve risk | 1.122.276 € (sigorta, teminat, finansman, kur riski, beklenmeyen gider) |
 | Saha altyapısı ve şantiye giderleri | pozların içinde | 1.007.983 € ayrı kalem |
 
-Fark tonaj ya da verim varsayımından gelmez; kişi-gün iki hesapta da aynıdır. Araç, metinde tek yüzdeyle geçilen genel gider ve riski, saha altyapısını, şantiye giderlerini ve test kalemlerini ayrı ayrı fiyatlar. Süreyi de vinç sayısı ve vinç başına aylık kapasiteden türettiği için daha uzun bulur. Çelik payının %43'e inmesi aynı nedendendir: çelik ucuzlamamış, yanındaki kalemler görünür hâle gelmiştir. Araçtaki TL kalemleri güncel endeksle yenilendiğinden sonuç zamanla değişir; buradaki rakam 21.12.2026 tarihlidir. Aracın 22.12.2026'daki v13 sürümü istif makinesi ve bina kalemlerini bağımsız teknik denetimin fiyat kartlarıyla yeniden kurduğu, radye temeli kapsamdan çıkardığı, kapı, rampa, duman kapağı ve ekipman nakliyesini proje büyüklüğüne bağladığı için aynı bağlantı (tek derin, 14 kat) artık 11.054.619 € verir; Tablo 5 v11 değerlerini korur. Araç bu örnekte girilen kapasitenin ve tonajın geometriyle uyuşmadığını da uyarır; bu, aşağıdaki ikinci sınırlılığın sayısal karşılığıdır.
+Fark tonaj ya da verim varsayımından gelmez; kişi-gün iki hesapta da aynıdır. Araç, metinde tek yüzdeyle geçilen genel gider ve riski, saha altyapısını, şantiye giderlerini ve test kalemlerini ayrı ayrı fiyatlar. Süreyi de vinç sayısı ve vinç başına aylık kapasiteden türettiği için daha uzun bulur. Çelik payının %43'e inmesi aynı nedendendir: çelik ucuzlamamış, yanındaki kalemler görünür hâle gelmiştir. Araçtaki TL kalemleri güncel endeksle yenilendiğinden sonuç zamanla değişir; buradaki rakam 21.12.2026 tarihlidir. Aracın 22.12.2026'daki v13 sürümü istif makinesi ve bina kalemlerini bağımsız teknik denetimin fiyat kartlarıyla yeniden kurduğu, radye temeli kapsamdan çıkardığı, kapı, rampa, duman kapağı ve ekipman nakliyesini proje büyüklüğüne bağladığı için aynı bağlantı (tek derinlikli, 14 kat) artık 11.054.619 € verir; Tablo 5 v11 değerlerini korur. Araç bu örnekte girilen kapasitenin ve tonajın geometriyle uyuşmadığını da uyarır; bu, aşağıdaki ikinci sınırlılığın sayısal karşılığıdır.
 
 ## Duyarlılık analizi
 
@@ -184,7 +184,7 @@ Her girdi tek tek değiştirilerek toplam maliyetteki değişim incelenmiştir (
 | Çelik tonajı 3.000 → 2.500 t | 9.228.137 | −%10,4 |
 | Kaplama: sıcak daldırma galvaniz | 10.928.226 | +%6,1 |
 | TÜFE +%25 | 10.618.998 | +%3,1 |
-| İstif makinesi: çift derinlik | 10.585.506 | +%2,8 |
+| İstif makinesi: çift derinlikli | 10.585.506 | +%2,8 |
 | Deprem bağlantısı her aksta | 10.452.857 | +%1,5 |
 | Kur 55 → 50 ₺/€ | 10.427.741 | +%1,3 |
 | Vardiya: yalnız gündüz | 10.159.139 | −%1,3 |

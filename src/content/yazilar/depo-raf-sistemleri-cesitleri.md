@@ -2,7 +2,7 @@
 title: "Raf seçerken hangi palete ne zaman erişmek gerekir?"
 seo: "Depo raf sistemleri çeşitleri"
 description: "Palet erişimi, stok çıkış sırası ve alan ihtiyacına göre selektif, çift derinlikli ve mekikli rafları karşılaştırın."
-answer: "Başlıca palet raf sistemleri selektif, çift derin, drive-in, push-back, dinamik (palet akışlı), mobil, mekikli (shuttle), konsol ve otomatik (AS/RS) raflardır. Her palete doğrudan erişim gerekiyorsa selektif raf, aynı üründen çok palet varsa drive-in ya da mekikli raf öne çıkar. AS/RS'de erişim, seçilen yerleşime ve depolama derinliğine bağlıdır."
+answer: "Başlıca palet raf sistemleri selektif, çift derinlikli, drive-in, push-back, dinamik (palet akışlı), mobil, mekikli (shuttle), konsol ve otomatik (AS/RS) raflardır. Her palete doğrudan erişim gerekiyorsa selektif raf, aynı üründen çok palet varsa drive-in ya da mekikli raf öne çıkar. AS/RS'de erişim, seçilen yerleşime ve depolama derinliğine bağlıdır."
 date: 2026-10-30
 updated: 2026-12-22
 category: Maliyet
@@ -32,7 +32,7 @@ Her palet koridora bakar; forklift istediği palete doğrudan ulaşır.
 - **Eksisi:** Koridorlar çok yer kaplar; alan verimi düşüktür.
 - **Kime uygun:** Ürün çeşidi fazla, her üründen az palet olan depolar.
 
-## 2. Çift derin raf
+## 2. Çift derinlikli raf
 
 Selektif rafın iki palet derinliğinde olanıdır. Arkadaki palete ulaşmak için öndekini almak gerekir. Özel uzun çatallı forklift (reach truck) ister.
 
@@ -84,14 +84,14 @@ Rafın içindeki raylarda akülü bir palet mekiği çalışır. Forklift mekiğ
 
 ## 9. Otomatik raf (AS/RS)
 
-Forklift yerine istif makinesi (stacker crane) veya mekiklerin çalıştığı, 30–40 metreye çıkabilen sistemlerdir. İlk yatırımı diğer seçeneklerden yüksektir. Tek derin yerleşimde her palete doğrudan ulaşılır; çift derin ya da kanallı yerleşimde öndeki paleti taşımak gerekebilir. Bir paletin izlediği yol [AS/RS nedir?](/yazilar/asrs-nedir) yazısında.
+Forklift yerine istif makinesi (stacker crane) veya mekiklerin çalıştığı, 30–40 metreye çıkabilen sistemlerdir. İlk yatırımı diğer seçeneklerden yüksektir. Tek derinlikli yerleşimde her palete doğrudan ulaşılır; çift derinlikli ya da kanallı yerleşimde öndeki paleti taşımak gerekebilir. Bir paletin izlediği yol [AS/RS nedir?](/yazilar/asrs-nedir) yazısında.
 
 ## Hızlı karşılaştırma
 
 | Raf tipi | Erişim | Yoğunluk | Stok sırası | Göreli maliyet |
 |---|---|---|---|---|
 | Selektif | Çok yüksek | Düşük | Serbest | Düşük |
-| Çift derin | Orta | Orta | Serbest / kısmi | Düşük–orta |
+| Çift derinlikli | Orta | Orta | Serbest / kısmi | Düşük–orta |
 | Drive-in | Düşük | Yüksek | LIFO | Orta |
 | Drive-through | Düşük | Yüksek | FIFO | Orta |
 | Push-back | Orta | Orta–yüksek | LIFO | Orta |
@@ -109,12 +109,12 @@ Raf tiplerini karşılaştırmanın doğru yolu hepsine aynı ihtiyacı vermekti
 | Raf tipi | Bu ihtiyaca uyumu | Neden |
 |---|---|---|
 | Selektif | Uygun | Her palete doğrudan ulaşılır, giriş sırasına göre çıkış planlanabilir. Bedeli geniş koridor ve büyük bina alanıdır. |
-| Çift derin | Sınırda | Ürün başına 5 palet olunca bir göz yarı boş kalır; arkadaki palet için ek hareket gerekir. |
+| Çift derinlikli | Sınırda | Ürün başına 5 palet olunca bir göz yarı boş kalır; arkadaki palet için ek hareket gerekir. |
 | Drive-in | Uygun değil | 6 derin, 4 katlı bir kanal 24 palet alır ve tek ürüne ayrılır. 1.000 ürün için 24.000 palet yeri gerekir. |
 | Shuttle | Uygun değil | Kanal mantığı aynıdır; ürün başına 20 palet ve üzerinde anlamlı hâle gelir. |
-| AS/RS (tek derin) | Uygun | Her palete erişir, dar koridorla az alan kaplar. Arsa pahalıysa ya da depo iki vardiyadan fazla çalışıyorsa öne geçer. |
+| AS/RS (tek derinlikli) | Uygun | Her palete erişir, dar koridorla az alan kaplar. Arsa pahalıysa ya da depo iki vardiyadan fazla çalışıyorsa öne geçer. |
 
-Bu örnekte karar iki seçeneğe iner: **selektif** ve **tek derin AS/RS**. Ürün başına palet 5 değil 50 olsaydı drive-in ve shuttle öne geçerdi. Otomasyon tarafında kalırsanız 5.000 paletlik bir senaryoyu [otomatik depo bütçe aracına](/araclar/asrs-anahtar-teslim) kendi ölçülerinizle girebilir, yatırımın geri dönüşünü [ayrı yazıda](/yazilar/asrs-yatirimi-geri-donus-suresi) hesaplayabilirsiniz.
+Bu örnekte karar iki seçeneğe iner: **selektif** ve **tek derinlikli AS/RS**. Ürün başına palet 5 değil 50 olsaydı drive-in ve shuttle öne geçerdi. Otomasyon tarafında kalırsanız 5.000 paletlik bir senaryoyu [otomatik depo bütçe aracına](/araclar/asrs-anahtar-teslim) kendi ölçülerinizle girebilir, yatırımın geri dönüşünü [ayrı yazıda](/yazilar/asrs-yatirimi-geri-donus-suresi) hesaplayabilirsiniz.
 
 ## Seçerken sorulacak 5 soru
 

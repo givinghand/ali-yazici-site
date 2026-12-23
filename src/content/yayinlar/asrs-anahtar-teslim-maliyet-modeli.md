@@ -156,7 +156,7 @@ Sonuçlar Tablo 4'te grup bazında özetlenmiştir. Kâr ve KDV hariç toplam ma
 
 ## v11 ile karşılaştırma
 
-Aynı senaryo, hesap aracının bugünkü v11 sürümünde örnek olarak açılabilir: [3.000 t örneğini araçta aç](/araclar/asrs-anahtar-teslim/?ornek=makale). Tonaj, koridor, taban, palet, ayak, ray ve konveyör girdileri ile 55,00 ₺/€ kuru aynıdır; çatı-cephe ve mühendislik kalemleri kapalıdır. Araç bu girdilerle 11.878.847 € verir, yani metindeki sonuçtan 1.580.621 € (%15,3) yüksektir.
+Aynı senaryo hesap aracının v11 sürümünde de hesaplandı. Tonaj, koridor, taban, palet, ayak, ray ve konveyör girdileri ile 55,00 ₺/€ kuru aynıdır; çatı-cephe ve mühendislik kalemleri kapalıdır. Araç bu girdilerle 11.878.847 € verir, yani metindeki sonuçtan 1.580.621 € (%15,3) yüksektir.
 
 <div class="tbl-cap">Tablo 5. Aynı senaryoda iki sürüm (kâr ve KDV hariç)</div>
 
@@ -169,7 +169,7 @@ Aynı senaryo, hesap aracının bugünkü v11 sürümünde örnek olarak açıla
 | Finansal kalemler | %5 genel gider ve risk | 1.122.276 € (sigorta, teminat, finansman, kur riski, beklenmeyen gider) |
 | Saha altyapısı ve şantiye giderleri | pozların içinde | 1.007.983 € ayrı kalem |
 
-Fark tonaj ya da verim varsayımından gelmez; kişi-gün iki hesapta da aynıdır. Araç, metinde tek yüzdeyle geçilen genel gider ve riski, saha altyapısını, şantiye giderlerini ve test kalemlerini ayrı ayrı fiyatlar. Süreyi de vinç sayısı ve vinç başına aylık kapasiteden türettiği için daha uzun bulur. Çelik payının %43'e inmesi aynı nedendendir: çelik ucuzlamamış, yanındaki kalemler görünür hâle gelmiştir. Araçtaki TL kalemleri güncel endeksle yenilendiğinden sonuç zamanla değişir; buradaki rakam 21.12.2026 tarihlidir. Aracın 22.12.2026'daki v13 sürümü istif makinesi ve bina kalemlerini bağımsız teknik denetimin fiyat kartlarıyla yeniden kurduğu, radye temeli kapsamdan çıkardığı, kapı, rampa, duman kapağı ve ekipman nakliyesini proje büyüklüğüne bağladığı için aynı bağlantı (tek derinlikli, 14 kat) artık 11.214.593 € verir (referans proje 30 m saçağa göre kalibre); Tablo 5 v11 değerlerini korur. Araç bu örnekte girilen kapasitenin ve tonajın geometriyle uyuşmadığını da uyarır; bu, aşağıdaki ikinci sınırlılığın sayısal karşılığıdır.
+Fark tonaj ya da verim varsayımından gelmez; kişi-gün iki hesapta da aynıdır. Araç, metinde tek yüzdeyle geçilen genel gider ve riski, saha altyapısını, şantiye giderlerini ve test kalemlerini ayrı ayrı fiyatlar. Süreyi de vinç sayısı ve vinç başına aylık kapasiteden türettiği için daha uzun bulur. Çelik payının %43'e inmesi aynı nedendendir: çelik ucuzlamamış, yanındaki kalemler görünür hâle gelmiştir. Araçtaki TL kalemleri güncel endeksle yenilendiğinden sonuç zamanla değişir; buradaki rakam 21.12.2026 tarihlidir. Aracın 22.12.2026'daki v13 sürümü istif makinesi ve bina kalemlerini bağımsız teknik denetimin fiyat kartlarıyla yeniden kurduğu, radye temeli kapsamdan çıkardığı, kapı, rampa, duman kapağı ve ekipman nakliyesini proje büyüklüğüne bağladığı için aynı girdiler (tek derinlikli, 14 kat) 23.12.2026'da 11.214.593 € verdi (referans proje 30 m saçağa göre kalibre); Tablo 5 v11 değerlerini korur. Araç bu girdilerde girilen kapasitenin ve tonajın geometriyle uyuşmadığını da uyarır; bu, aşağıdaki ikinci sınırlılığın sayısal karşılığıdır.
 
 ## Duyarlılık analizi
 

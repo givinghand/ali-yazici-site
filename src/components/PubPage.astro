@@ -11,6 +11,7 @@ import { readMins } from '../data/site';
 import { fmtDate, EMAIL, PUBLIC_SITE, PERSON_ID } from '../data/site';
 import fs from 'node:fs';
 import { tt, href, type Lang } from '../i18n';
+import { semaTarih } from '../lib/tarih';
 interface Props { lang?: Lang; pub: any }
 const { lang = 'tr', pub } = Astro.props;
 const T = tt(lang), tr = lang === 'tr';
@@ -31,7 +32,7 @@ const pdfKb = !d.pdf && pdf ? Math.round(fs.statSync(`public${pdf}`).size / 1024
 const anahtar = `yazici${year}${slug.split('-')[0]}`;
 const bib = [`@${/tez/i.test(d.type) ? 'phdthesis' : /makale|dergi/i.test(d.type) && !d.wip ? 'article' : 'techreport'}{${anahtar},`, `  author = {${d.authors.map((a: string) => { const p = a.split(' '); return `${p.pop()}, ${p.join(' ')}`; }).join(' and ')}},`, `  title = {${d.title}},`, `  year = {${year}},`, d.wip ? `  institution = {alikyazici.com},` : `  journal = {${d.venue}},`, d.series && `  number = {${d.series}},`, (d.version || d.wip) && `  note = {${[d.version && `${T('Sürüm', 'Version')} ${d.version}`, status].filter(Boolean).join(', ')}},`, d.doi && `  doi = {${d.doi}},`, `  url = {${url}}`, '}'].filter(Boolean).join('\n');
 const ris = ['TY  - ' + (d.wip ? 'RPRT' : 'JOUR'), ...d.authors.map((a: string) => { const p = a.split(' '); return `AU  - ${p.pop()}, ${p.join(' ')}`; }), `TI  - ${d.title}`, `PY  - ${year}`, d.series && `M1  - ${d.series}`, ...d.keywords.map((k: string) => `KW  - ${k}`), d.doi && `DO  - ${d.doi}`, `UR  - ${url}`, 'ER  - '].filter(Boolean).join('\r\n');
-const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: d.date.toISOString().slice(0, 10), dateModified: (d.updated || d.date).toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.keywords.join(', '), author: d.authors.map((name: string) => (/Yazıcı/.test(name) ? { '@type': 'Person', '@id': PERSON_ID, name, url: PUBLIC_SITE + (tr ? '/hakkimda/' : '/en/about/') } : { '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url, ...(d.series ? { identifier: d.series } : {}), ...(pdf ? { encoding: { '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: new URL(pdf, PUBLIC_SITE).href } } : {}) };
+const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: semaTarih(d.date), dateModified: semaTarih(d.updated || d.date), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.keywords.join(', '), author: d.authors.map((name: string) => (/Yazıcı/.test(name) ? { '@type': 'Person', '@id': PERSON_ID, name, url: PUBLIC_SITE + (tr ? '/hakkimda/' : '/en/about/') } : { '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url, ...(d.series ? { identifier: d.series } : {}), ...(pdf ? { encoding: { '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: new URL(pdf, PUBLIC_SITE).href } } : {}) };
 ---
 <Base lang={lang} title={d.title} description={d.description || d.abstract} type="article" bodyClass="paper">
   <div class="prog" aria-hidden="true"></div>

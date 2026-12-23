@@ -27,6 +27,7 @@ import { enSlug } from '../data/enslugs';
 import { SABLONLAR } from '../data/sablonlar';
 import { GROUPS, TERMS } from '../data/sozluk';
 import { SABLON_EN } from '../data/adresler';
+import { semaTarih } from '../lib/tarih';
 
 interface Props { title?: string; description?: string; lang?: Lang; image?: string; type?: string; darkTop?: boolean; alt?: string; bodyClass?: string }
 const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false, alt, bodyClass } = Astro.props;
@@ -155,7 +156,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
     hasCredential: t.certifications.filter((c: any) => !/aday|candidate/i.test(c.name)).map((c: any) => ({ '@type': 'EducationalOccupationalCredential', name: c.name, recognizedBy: c.issuer ? { '@type': 'Organization', name: c.issuer } : undefined })),
   },
     // Ana sayfa bir profil sayfasıdır: Google "ProfilePage" ile kişiyi ve sayfayı eşleştirir
-    ...(isProfile ? [{ '@type': 'ProfilePage', '@id': canonical.href + '#profile', url: canonical.href, name: fullTitle, inLanguage: info.locale, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, mainEntity: { '@id': PERSON_ID }, dateModified: new Date().toISOString().slice(0, 10) }] : []),
+    ...(isProfile ? [{ '@type': 'ProfilePage', '@id': canonical.href + '#profile', url: canonical.href, name: fullTitle, inLanguage: info.locale, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, mainEntity: { '@id': PERSON_ID }, dateModified: semaTarih(new Date()) }] : []),
   ] })} />
   <script is:inline>try{var th=localStorage.getItem('ay-theme');if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
   <ClientRouter />

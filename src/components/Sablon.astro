@@ -13,6 +13,7 @@ import { enSlug } from '../data/enslugs';
 import { PUBLIC_SITE, PERSON_ID, fmtDate } from '../data/site';
 import { getEntry } from 'astro:content';
 import { tt, href } from '../i18n';
+import { semaTarih } from '../lib/tarih';
 interface Props { lang: 'tr' | 'en'; id: string }
 const { lang, id } = Astro.props;
 const T = tt(lang), tr = lang === 'tr', k = tr ? 'tr' : 'en';
@@ -26,7 +27,7 @@ const arac = d.arac ? tools.find((x) => x.slug === d.arac) : null;
 const url = PUBLIC_SITE + yol(id) + '/';
 const benzer = SABLONLAR.filter((x) => x !== s && SABLON_DETAY[x.file.slice(0, -5)].t.some((t) => d.t.includes(t))).concat(SABLONLAR.filter((x) => x !== s)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 4);
 const ld = [
-  { '@type': 'DigitalDocument', '@id': url + '#dosya', name: m.ad, description: s[k][1], url, encodingFormat: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', encoding: { '@type': 'MediaObject', contentUrl: PUBLIC_SITE + dosya, contentSize: `${kb} KB` }, version: SURUM, dateModified: SURUM_TARIH, inLanguage: ['tr-TR', 'en-GB'], isAccessibleForFree: true, author: { '@id': PERSON_ID }, image: PUBLIC_SITE + gor },
+  { '@type': 'DigitalDocument', '@id': url + '#dosya', name: m.ad, description: s[k][1], url, encodingFormat: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', encoding: { '@type': 'MediaObject', contentUrl: PUBLIC_SITE + dosya, contentSize: `${kb} KB` }, version: SURUM, dateModified: semaTarih(SURUM_TARIH), inLanguage: ['tr-TR', 'en-GB'], isAccessibleForFree: true, author: { '@id': PERSON_ID }, image: PUBLIC_SITE + gor },
   { '@type': 'HowTo', name: T(`${m.ad} nasıl doldurulur?`, `How to fill in the ${m.ad}`), step: m.n.map((x, i) => ({ '@type': 'HowToStep', position: i + 1, text: x })) },
 ];
 ---

@@ -39,6 +39,7 @@ for (const [yol, s] of S) {
     else if (!Object.values(o.alt).includes(s.canonical)) hata(`hreflang ${dil} karşılıksız: ${u}`);
   }
   if (!harita.has(yol)) hata('site haritasında yok');
+  for (const m of s.h.matchAll(/"(date(?:Modified|Published|Created))":"([^"]*)"/g)) if (!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:Z|[+-]\d\d:\d\d)$/.test(m[2])) hata(`${m[1]} saat dilimli tarih değil: ${m[2]}`);
 }
 for (const p of harita) if (!S.has(p) || S.get(p).noindex || S.get(p).yonlen) hatalar.push(`site haritasında geçersiz adres: ${p}`);
 if (hatalar.length) { console.error(`denetim: ${hatalar.length} hata\n` + hatalar.slice(0, 60).join('\n')); process.exit(1); }

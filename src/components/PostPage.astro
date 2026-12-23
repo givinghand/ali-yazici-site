@@ -15,6 +15,7 @@ import { terimBag } from '../lib/terim-bag';
 import { govde } from '../lib/govde';
 import { ogKey } from '../data/og';
 import fs from 'node:fs';
+import { semaTarih } from '../lib/tarih';
 interface Props { lang?: Lang; post: any; next: any; prev: any }
 const { lang = 'tr', post, next, prev } = Astro.props;
 const T = tt(lang), tr = lang === 'tr';
@@ -36,7 +37,7 @@ const ldImages = [
   ...postImageList(post.id, lang).map((im) => ({ '@type': 'ImageObject', url: PUBLIC_SITE + im.url, contentUrl: PUBLIC_SITE + im.url, width: im.w, height: im.h, caption: im.alt, description: `${im.alt} · ${d.title}`, inLanguage: tr ? 'tr-TR' : 'en-GB', representativeOfPage: false })),
 ];
 const ld = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'BlogPosting', headline: d.title, description: d.description, ...(d.answer ? { abstract: d.answer } : {}), datePublished: d.date.toISOString().slice(0, 10), dateModified: (d.updated || d.date).toISOString().slice(0, 10), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.tags.join(', '), author: { '@type': 'Person', '@id': PERSON_ID, name: 'Ali K. Yazıcı', url: PUBLIC_SITE + (tr ? '/hakkimda/' : '/en/about/') }, publisher: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, image: ldImages, thumbnailUrl: ldImages[0].url, wordCount: post.body.split(/\s+/).length, articleSection: catName(d.category, lang), mainEntityOfPage: pageUrl },
+  { '@type': 'BlogPosting', headline: d.title, description: d.description, ...(d.answer ? { abstract: d.answer } : {}), datePublished: semaTarih(d.date), dateModified: semaTarih(d.updated || d.date), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.tags.join(', '), author: { '@type': 'Person', '@id': PERSON_ID, name: 'Ali K. Yazıcı', url: PUBLIC_SITE + (tr ? '/hakkimda/' : '/en/about/') }, publisher: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, image: ldImages, thumbnailUrl: ldImages[0].url, wordCount: post.body.split(/\s+/).length, articleSection: catName(d.category, lang), mainEntityOfPage: pageUrl },
   ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
   { '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: tr ? 'Ana sayfa' : 'Home', item: PUBLIC_SITE + (tr ? '/' : '/en/') },

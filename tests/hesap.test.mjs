@@ -36,9 +36,9 @@ test('A00 ana parametrelerden biri eksikse hesap yapılmaz', () => {
   }
   const B = hesapla(bosDurum(), X); assert.equal(B.anaEksik.length, ZORUNLU.length); assert.equal(B.toplam.maliyet.eur, 0);
 });test('A02 koridor 6 → 8 → 6 ve elle 7 makine', () => {
-  const S = durum(); S.proje.koridor = 8; yakin(tutar(S), 18357428.32, 1); assert.equal(hesapla(S, X).turetilen.crane, 8);
+  const S = durum(); S.proje.koridor = 8; yakin(tutar(S), 18355365.62, 1); assert.equal(hesapla(S, X).turetilen.crane, 8);
   assert.ok(hesapla(S, X).uyarilar.some((u) => u.kod === 'en')); // aynı ende 8 koridor sığmaz
-  Object.assign(S.proje, { L: 133.5, W: 55.6 }); yakin(tutar(S), 18236121.75, 1); assert.equal(hesapla(S, X).uyarilar.length, 0);
+  Object.assign(S.proje, { L: 133.5, W: 55.6 }); yakin(tutar(S), 18228692.57, 1); assert.equal(hesapla(S, X).uyarilar.length, 0);
   const S6 = durum(); assert.equal(hesapla(S6, X).turetilen.crane, 6); yakin(tutar(S6), REF);
   S6.proje.crane = 7; yakin(tutar(S6), 17091508.43, 1); assert.ok(hesapla(S6, X).uyarilar.some((u) => u.kod === 'crane'));
 });test('A03 kapsam yok ile eksik veri ayrı', () => {
@@ -264,4 +264,13 @@ test('A07 finansal: para birimi payı, TL enflasyonu, kur ve senaryolar', () => 
   const s = Object.fromEntries(F.senaryo.map((x) => [x.id, x.toplam]));
   assert.ok(s['reel+'] > s.ppp && s['reel-'] < s.ppp && s['enf+'] > F.baz.toplam && s.sok < F.baz.toplam);
   assert.equal(yillikTufe(V.piyasa).ay.length, 7); assert.equal(finansal({ hesaplanmadi: true }), null);
+});
+test('A08 deprem hattı: kenar sıraları kendi hattında, sırt sırta çift ortak hatta', () => {
+  const R = hesapla(durum(), X); assert.equal(R.turetilen.depHat, 7); assert.equal(R.turetilen.depModul, 77); assert.equal(sat(R, 'ST-05.2').miktar, 816);
+  const k = (o) => hesapla(durum(o), X), mo = (R) => sat(R, 'MO-02').miktar / sat(R, 'MO-01').miktar;
+  const r1 = k({ koridor: 1, W: 9, palet: 9000, ayak: 410 }); assert.equal(r1.turetilen.depHat, 2); // 1 koridor: iki kenar sırası, ortak hat yok
+  assert.ok(mo(r1) > mo(R)); // raf sırası başına daha çok hat: ara örme işçiliği artar
+  assert.ok(mo(k({ koridor: 10, W: 75 })) < mo(R));
+  assert.equal(k({ deprem: 'yok' }).satirlar.find((x) => x.kod === 'ST-05.2').miktar, 0);
+  assert.equal(k({ deprem: 'her' }).turetilen.depModul, 7 * 33);
 });

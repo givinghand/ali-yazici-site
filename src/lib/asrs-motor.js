@@ -38,7 +38,7 @@ export const PROJE = [
   ['ankrajAyak', 'Ayak başına ankraj', 'Anchors per upright', 'adet'],
   ['ss', 'Deprem: kısa periyot spektral ivme (Ss)', 'Seismic: short-period spectral acceleration (Ss)', 'g'],
   ['hacim', 'Sevkiyat hacmi (uzun profiller için)', 'Shipping volume (for long sections)', 'm³'],
-  ['sure', 'Montaj süresi (iş programından)', 'Erection duration (from the schedule)', 'ay'],
+  ['sure', 'Çelik montaj süresi (iş programından)', 'Steel erection duration (from the schedule)', 'ay'],
   ['projeSure', 'Toplam proje süresi (iş programından)', 'Total project duration (from the schedule)', 'ay'],
   ['vardiya', 'Vardiya ve fazla mesai çarpanı', 'Shift and overtime factor', '×'],
 ];
@@ -46,7 +46,7 @@ export const PROJE = [
 export const PROJE_SEC = [
   ['depoTipi', 'Depo tipi', 'Warehouse type', [['palet', 'Palet AS/RS (bina içinde)', 'Pallet AS/RS (inside a building)'], ['rackclad', 'Palet AS/RS, rack-clad', 'Pallet AS/RS, rack-clad'], ['miniload', 'Mini-load AS/RS', 'Mini-load AS/RS'], ['tepsi', 'Tepsi / kutu AS/RS', 'Tray / tote AS/RS'], ['shuttle', 'Shuttle / mekikli depo', 'Shuttle warehouse'], ['konvansiyonel', 'Konvansiyonel yüksek raf', 'Conventional high-bay racking']]],
   ['sicaklik', 'Depo sıcaklığı', 'Storage temperature', [['ortam', 'Ortam sıcaklığı', 'Ambient'], ['soguk', 'Soğuk (+2…+8 °C)', 'Chilled (+2…+8 °C)'], ['donuk', 'Dondurucu (−18 °C ve altı)', 'Frozen (−18 °C and below)']]],
-  ['derinlik', 'Raf derinliği', 'Rack depth', [['tek', 'Tek derinlikli', 'Single-deep'], ['cift', 'Çift derinlikli', 'Double-deep']]],
+  ['derinlik', 'Raf derinliği (koridorun her iki yanında)', 'Rack depth (on both sides of each aisle)', [['tek', 'Tek derinlikli: her yanda 1 palet', 'Single-deep: 1 pallet on each side'], ['cift', 'Çift derinlikli: her yanda arka arkaya 2 palet', 'Double-deep: 2 pallets one behind the other on each side']]],
   ['form', 'Bina formu', 'Building shape', [['dik', 'Dikdörtgen', 'Rectangular'], ['kose', 'Köşe minhalı', 'Corner cut-out'], ['coklu', 'Çoklu minha / L tipi', 'Multiple cut-outs / L-shape'], ['mega', 'Dikdörtgen, 10.000 m² üstü', 'Rectangular, over 10,000 m²']]],
   ['deprem', 'Deprem modül aralığı', 'Seismic module spacing', [['her', 'Her aksta', 'Every bay'], ['iki', '2 aksta bir', 'Every 2nd bay'], ['uc', '3 aksta bir', 'Every 3rd bay'], ['bes', '5 aksta bir', 'Every 5th bay'], ['yok', 'Deprem modülü yok', 'No seismic module']]],
   ['vardiyaProfil', 'Vardiya profili', 'Shift profile', [['gunduz', 'Yalnız gündüz, Pazar hariç', 'Day shift only, no Sundays'], ['pazar', 'Gündüz + Pazar mesaisi (×1,5)', 'Day + Sunday overtime (×1.5)'], ['cift', 'Çift vardiya + Pazar + ek saat', 'Double shift + Sunday + overtime']]],
@@ -61,7 +61,7 @@ export const GRUPLAR = [
   ['ST', 'Çelik malzeme', 'Steel material'],
   ['LG', 'Nakliye ve lojistik', 'Freight and logistics'],
   ['SA', 'Saha altyapı işleri', 'Site preparation works'],
-  ['MO', 'Montaj işçiliği', 'Erection labour'],
+  ['MO', 'Çelik montaj işçiliği', 'Steel erection labour'],
   ['VE', 'Vinç ve ekipman', 'Cranes and equipment'],
   ['RC', 'Rack-clad yapı kabuğu', 'Rack-clad building envelope'],
   ['MK', 'Mekanik ve otomasyon', 'Mechanical and automation'],
@@ -135,7 +135,7 @@ export const KALEMLER = [
   { k: 'ST-03', g: 'ST', ad: 'Yüzey işlemi', en: 'Surface treatment', b: 'ton', f: 'Seçilen işlemin uygulandığı tonaj', fe: 'Tonnage receiving the selected treatment', x: [['islem', 'İşlem', 'Treatment', '', 'sel', [['pregalv', 'Pregalvaniz', 'Pre-galvanised'], ['hdg', 'Sıcak daldırma galvaniz (HDG)', 'Hot-dip galvanised (HDG)'], ['boya', 'Boya / toz boya', 'Paint / powder coat']]], XA('pay', 'İşlem gören tonaj payı', 'Share of tonnage treated', '%')], q: (g) => tonaj(g) * g('x.pay') / 100, pb: 'EUR' },
   { k: 'ST-04', g: 'ST', ad: 'Cıvata, somun, rondela', en: 'Bolts, nuts, washers', b: 'adet', f: 'Bağlantı adedi; adet yoksa tonaj × ton başına bağlantı (kaynaklı oran)', fe: 'Connection count; without it, tonnage × connections per tonne (sourced ratio)', x: [XA('adet', 'Bağlantı adedi', 'Connection count', 'adet'), XA('oran', 'Ton başına bağlantı', 'Connections per tonne', 'adet/ton')], q: (g, h) => (h('x.adet') ? g('x.adet') : h('x.oran') ? tonaj(g) * g('x.oran') : g('x.adet') * g('x.oran')), pb: 'EUR' },
   { k: 'ST-05.1', g: 'ST', ad: 'Ayak plakaları', en: 'Base plates', b: 'adet', f: 'Raf ayağı sayısı', fe: 'Number of uprights', q: (g) => g(p('ayak')), pb: 'EUR' },
-  { k: 'ST-05.2', g: 'ST', ad: 'Deprem bağlantıları', en: 'Seismic connections', b: 'adet', f: 'Statik projeden adet; yoksa ayak × ayak başına bağlantı × Ss oranı', fe: 'Count from the structural design; otherwise uprights × connections per upright × Ss ratio', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => Math.round(g(p('ayak')) * g('k.C.depBag') * Math.min(2, Math.max(0.25, g(p('ss')) / g('k.C.ssRef'))))), pb: 'EUR' },
+  { k: 'ST-05.2', g: 'ST', ad: 'Deprem bağlantıları', en: 'Seismic connections', b: 'adet', f: 'Statik projeden adet; yoksa deprem modülü × modül başına bağlantı. Deprem hattı = koridor + 1: iki kenar sırası duvar tarafında kendi hattına, ortadaki sırt sırta iki sıra tek ortak hatta bağlanır; modül = hat × ⌈aks ÷ modül aralığı⌉', fe: 'Count from the structural design; otherwise seismic modules × connections per module. Seismic lines = aisles + 1: the two edge rows each tie to their own line at the wall, each back-to-back pair in the middle shares one line; modules = lines × ⌈grid lines ÷ module spacing⌉', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => Math.round(g('d.depModul') * g('k.C.depModBag'))), pb: 'EUR' },
   { k: 'ST-05.3', g: 'ST', ad: 'Ray konsolları', en: 'Rail brackets', b: 'adet', f: 'İmalat çiziminden adet; yoksa koridor hareket boyu ÷ konsol aralığı', fe: 'Count from shop drawings; otherwise aisle travel length ÷ bracket spacing', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => Math.ceil(g('d.korUzun') / g('k.F.konsolAra') - 1e-9)), pb: 'EUR' },
   { k: 'ST-06', g: 'ST', ad: 'Yedek malzeme (montaj yedeği)', en: 'Spare material (erection spares)', b: '€', f: 'Kesim firesi ST-01’de', fe: 'Cutting scrap is in ST-01', oran: ['ST'], pb: '%' },
   { k: 'ST-07', g: 'ST', yeni: 1, ad: 'Raf aksesuarları (ayak koruyucu, palet dayama, etiket)', en: 'Rack accessories (upright guards, pallet stops, labels)', b: 'koridor', f: 'Koridor sayısı (koridor başı ve raf hattı aksesuarları)', fe: 'Number of aisles (aisle-end and rack-line accessories)', q: (g) => g(p('koridor')), pb: 'EUR' },
@@ -159,25 +159,25 @@ export const KALEMLER = [
   { k: 'SA-07', g: 'SA', yeni: 1, ad: 'Radye temel (beton ve donatı)', en: 'Raft foundation (concrete and reinforcement)', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'TL', endeks: '23.63' },
   { k: 'SA-06', g: 'SA', yeni: 1, ad: 'Zemin etüdü ve plaka yükleme deneyi', en: 'Ground investigation and plate load test', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
 
-  // 4.4 Montaj işçiliği: ekip kişi-günü = kişi × (tonaj ÷ ekip verimi); verim girilmezse tonaj × kişi-gün/ton × ekip payı × ölçek (× deprem çarpanı)
+  // 4.4 Çelik montaj işçiliği: ekip kişi-günü = kişi × (tonaj ÷ ekip verimi); verim girilmezse tonaj × kişi-gün/ton × ekip payı × ölçek (× deprem çarpanı)
   ...EKIPLER.map(([k, ad, en, tip]) => ({
     k, g: 'MO', ad, en, b: 'kişi-gün', ekip: 1, tork: tip === 'tork', lib: 'L.yevmiye', pb: 'TL',
-    f: `Kişi × (tonaj ÷ ekip verimi); verim yoksa tonaj × montaj verimi × ekip payı × ölçek × yükseklik${tip === 'deprem' ? ' × deprem çarpanı' : ''}; tutar × vardiya çarpanı`,
-    fe: `Crew × (tonnage ÷ crew output); without output, tonnage × productivity × crew share × scale × height${tip === 'deprem' ? ' × seismic factor' : ''}; amount × shift factor`,
+    f: `Kişi × (tonaj ÷ ekip verimi); verim yoksa tonaj × çelik montaj verimi × ekip payı × ölçek × yükseklik${tip === 'deprem' ? ' × deprem modül aralığı çarpanı × deprem hattı çarpanı (kenar ve orta sıralar)' : ''}; tutar × vardiya çarpanı`,
+    fe: `Crew × (tonnage ÷ crew output); without output, tonnage × productivity × crew share × scale × height${tip === 'deprem' ? ' × seismic spacing factor × seismic line factor (edge and middle rows)' : ''}; amount × shift factor`,
     x: [XA('kisi', 'Ekip kişi sayısı', 'Crew size', 'kişi'), XA('verim', 'Ekip verimi', 'Crew output', 'ton/gün')],
-    q: (g, h) => (h('x.kisi') || h('x.verim') ? g('x.kisi') * (tonaj(g) / g('x.verim')) : tonaj(g) * g('k.F.agTon') * g(`k.F.pay.${k}`) * g('d.olcek') * g('d.hMo') * (tip === 'deprem' ? g('d.deprem') : 1)),
+    q: (g, h) => (h('x.kisi') || h('x.verim') ? g('x.kisi') * (tonaj(g) / g('x.verim')) : tonaj(g) * g('k.F.agTon') * g(`k.F.pay.${k}`) * g('d.olcek') * g('d.hMo') * (tip === 'deprem' ? g('d.deprem') * g('d.depHatK') : 1)),
     cf: (g) => g(p('vardiya')),
     not: 'Birim fiyat net yevmiyedir. SGK, vergi, yemek ve konaklama ayrı kalemlerde.', note: 'Unit price is the net day rate. Social security, tax, meals and lodging are separate items.',
   })),
-  { k: 'MO-06', g: 'MO', yeni: 1, ad: 'Montaj şefi ve formenler', en: 'Erection manager and foremen', b: 'kişi-ay', f: 'Kişi × montaj süresi', fe: 'People × erection duration', x: [XA('kisi', 'Kişi', 'People', 'kişi')], q: (g) => g('x.kisi') * ay(g), pb: 'TL' },
+  { k: 'MO-06', g: 'MO', yeni: 1, ad: 'Çelik montaj şefi ve formenler', en: 'Erection manager and foremen', b: 'kişi-ay', f: 'Kişi × çelik montaj süresi', fe: 'People × steel erection duration', x: [XA('kisi', 'Kişi', 'People', 'kişi')], q: (g) => g('x.kisi') * ay(g), pb: 'TL' },
   { k: 'MO-07', g: 'MO', yeni: 1, ad: 'Saha kaynak işleri ve sarf malzemesi', en: 'Site welding and consumables', b: 'ton', f: 'Tonaj', fe: 'Tonnage', q: tonaj, lib: 'E.kaynakTon', pb: 'TL' },
-  { k: 'MO-08', g: 'MO', yeni: 1, ad: 'Haritacı / ölçüm mühendisi', en: 'Surveyor / survey engineer', b: 'kişi-ay', f: 'Kişi × montaj süresi', fe: 'People × erection duration', x: [XA('kisi', 'Kişi', 'People', 'kişi')], q: (g, h) => xOr(g, h, 'x.kisi', () => 1) * ay(g), lib: 'L.harita', pb: 'TL' },
-  { k: 'MO-09', g: 'MO', yeni: 1, ad: 'SGK ve işsizlik primi', en: 'Social security and unemployment premium', b: 'kişi-gün', f: 'Montaj ekipleri + destek kadrosu fiili kişi-günü', fe: 'Actual person-days of erection crews + support staff', q: (g) => g('d.adamGun') + g('d.destekAG'), lib: 'L.sgk', pb: 'TL' },
-  { k: 'MO-10', g: 'MO', yeni: 1, ad: 'Gelir vergisi ve muhtasar yükü', en: 'Income tax and withholding', b: 'kişi-gün', f: 'Montaj ekipleri + destek kadrosu fiili kişi-günü', fe: 'Actual person-days of erection crews + support staff', q: (g) => g('d.adamGun') + g('d.destekAG'), lib: 'L.gv', pb: 'TL' },
+  { k: 'MO-08', g: 'MO', yeni: 1, ad: 'Haritacı / ölçüm mühendisi', en: 'Surveyor / survey engineer', b: 'kişi-ay', f: 'Kişi × çelik montaj süresi', fe: 'People × steel erection duration', x: [XA('kisi', 'Kişi', 'People', 'kişi')], q: (g, h) => xOr(g, h, 'x.kisi', () => 1) * ay(g), lib: 'L.harita', pb: 'TL' },
+  { k: 'MO-09', g: 'MO', yeni: 1, ad: 'SGK ve işsizlik primi', en: 'Social security and unemployment premium', b: 'kişi-gün', f: 'Çelik montaj ekipleri + destek kadrosu fiili kişi-günü', fe: 'Actual person-days of steel erection crews + support staff', q: (g) => g('d.adamGun') + g('d.destekAG'), lib: 'L.sgk', pb: 'TL' },
+  { k: 'MO-10', g: 'MO', yeni: 1, ad: 'Gelir vergisi ve muhtasar yükü', en: 'Income tax and withholding', b: 'kişi-gün', f: 'Çelik montaj ekipleri + destek kadrosu fiili kişi-günü', fe: 'Actual person-days of steel erection crews + support staff', q: (g) => g('d.adamGun') + g('d.destekAG'), lib: 'L.gv', pb: 'TL' },
   { k: 'MO-11', g: 'MO', yeni: 1, off: 1, ad: 'Kıdem ve ihbar tazminatları', en: 'Severance and notice pay', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL', not: 'Çoğu taşeron sözleşmesinde ayrı ödenmez; gerekirse açın.', note: 'Usually not paid separately under subcontracts; switch on if needed.' },
 
   // 4.5 Vinç ve ekipman
-  { k: 'VE-01', g: 'VE', cfLib: (g) => g('d.hVe'), ad: 'Kule vinç kirası', en: 'Tower crane rental', b: 'vinç-ay', f: 'Toplam vinç-ay; girilmezse vinç adedi × montaj süresi × vinç kullanım oranı (vinçler aşamalı gelip gider); adet girilmezse ⌈koridor ÷ vinç başına koridor⌉', fe: 'Total crane-months; otherwise cranes × erection duration × crane utilisation (cranes arrive and leave in phases); without a count, ⌈aisles ÷ aisles per crane⌉', x: [XA('n', 'Vinç adedi', 'Cranes', 'adet'), XA('vay', 'Toplam vinç-ay (biliniyorsa)', 'Total crane-months (if known)', 'vinç-ay')], q: (g) => g('d.vincAy'), lib: 'V.kira', pb: 'TL' },
+  { k: 'VE-01', g: 'VE', cfLib: (g) => g('d.hVe'), ad: 'Kule vinç kirası', en: 'Tower crane rental', b: 'vinç-ay', f: 'Toplam vinç-ay; girilmezse vinç adedi × çelik montaj süresi × vinç kullanım oranı (vinçler aşamalı gelip gider); adet girilmezse ⌈koridor ÷ vinç başına koridor⌉', fe: 'Total crane-months; otherwise cranes × steel erection duration × crane utilisation (cranes arrive and leave in phases); without a count, ⌈aisles ÷ aisles per crane⌉', x: [XA('n', 'Vinç adedi', 'Cranes', 'adet'), XA('vay', 'Toplam vinç-ay (biliniyorsa)', 'Total crane-months (if known)', 'vinç-ay')], q: (g) => g('d.vincAy'), lib: 'V.kira', pb: 'TL' },
   { k: 'VE-02', g: 'VE', cfLib: (g) => g('d.hVe'), ad: 'Kule vinç kurulum bedeli', en: 'Tower crane erection fee', b: 'vinç', f: 'Vinç adedi', fe: 'Crane count', q: (g) => g('d.vinc'), lib: 'V.kurulum', pb: 'TL' },
   { k: 'VE-02.1', g: 'VE', yeni: 1, cfLib: (g) => g('d.hVe'), ad: 'Kule vinç söküm bedeli', en: 'Tower crane dismantling fee', b: 'vinç', f: 'Vinç adedi', fe: 'Crane count', q: (g) => g('d.vinc'), lib: 'V.sokum', pb: 'TL' },
   { k: 'VE-02.2', g: 'VE', yeni: 1, ad: 'Kule vinç nakliyesi (gidiş-dönüş)', en: 'Tower crane haulage (both ways)', b: 'tır', f: 'Vinç adedi × vinç başına tır × 2', fe: 'Cranes × trucks per crane × 2', q: (g) => g('d.vinc') * g('k.V.tirVinc') * 2, lib: 'V.tir', pb: 'TL' },
@@ -188,8 +188,8 @@ export const KALEMLER = [
   { k: 'VE-02.7', g: 'VE', yeni: 1, off: 1, ad: 'Kule vinç saha içi yer değiştirme (deplasman)', en: 'Tower crane relocation on site', b: 'adet', f: 'Yer değiştirme sayısı', fe: 'Number of relocations', x: [adet], q: (g) => g('x.adet'), lib: 'V.deplasman', pb: 'TL' },
   { k: 'VE-03', g: 'VE', ad: 'Kule vinç operatörleri', en: 'Tower crane operators', b: 'kişi-gün', f: 'Vinç × süre × operatör kişi-gün/vinç/ay × (gündüzde payı) × (1 + gece ek mesai payı)', fe: 'Cranes × duration × operator person-days/crane/month × (day share) × (1 + night overtime share)', q: (g) => g('d.opAG') * (g('d.gece') ? 1 + g('k.V.opMesai') : 1), lib: 'L.op', pb: 'TL' },
   { k: 'VE-04', g: 'VE', ad: 'Mobil vinç (montaj için, operatörlü)', en: 'Mobile crane (for erection, with operator)', b: 'gün', f: 'İş programından mobil vinç günü', fe: 'Mobile crane days from the schedule', x: [XA('gun', 'Vinç-gün', 'Crane-days', 'gün')], q: (g) => g('x.gun'), pb: 'TL' },
-  { k: 'VE-05', g: 'VE', ad: 'Manlift / makaslı platform', en: 'Boom lift / scissor lift', b: 'adet-ay', f: 'Adet × montaj süresi', fe: 'Units × erection duration', x: [adet], q: (g) => g('x.adet') * ay(g), pb: 'TL' },
-  { k: 'VE-06', g: 'VE', ad: 'Forklift kirası ve yakıt', en: 'Forklift rental and fuel', b: 'forklift-ay', f: 'Forklift-ay; girilmezse MAX(2, montaj süresi × oran)', fe: 'Forklift-months; otherwise MAX(2, duration × ratio)', x: [XA('n', 'Forklift-ay', 'Forklift-months', 'forklift-ay')], q: (g) => g('d.forkliftAy'), lib: 'E.forklift', pb: 'TL' },
+  { k: 'VE-05', g: 'VE', ad: 'Manlift / makaslı platform', en: 'Boom lift / scissor lift', b: 'adet-ay', f: 'Adet × çelik montaj süresi', fe: 'Units × steel erection duration', x: [adet], q: (g) => g('x.adet') * ay(g), pb: 'TL' },
+  { k: 'VE-06', g: 'VE', ad: 'Forklift kirası ve yakıt', en: 'Forklift rental and fuel', b: 'forklift-ay', f: 'Forklift-ay; girilmezse MAX(2, çelik montaj süresi × oran)', fe: 'Forklift-months; otherwise MAX(2, duration × ratio)', x: [XA('n', 'Forklift-ay', 'Forklift-months', 'forklift-ay')], q: (g) => g('d.forkliftAy'), lib: 'E.forklift', pb: 'TL' },
   { k: 'VE-06.1', g: 'VE', yeni: 1, ad: 'Forklift operatörü', en: 'Forklift operator', b: 'kişi-ay', f: 'VE-06 forklift-ay', fe: 'VE-06 forklift-months', q: (g) => g('d.forkliftAy'), lib: 'L.forkOp', pb: 'TL' },
   { k: 'VE-07', g: 'VE', ad: 'Tork cihazları', en: 'Torque tools', b: 'adet', f: 'Adet; girilmezse ⌈tork ekipleri pik kişisi × oran⌉', fe: 'Quantity; otherwise ⌈peak crew of torque crews × ratio⌉', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => Math.ceil(g('d.pikTork') * g('k.E.torkOran') - 1e-9)), lib: 'E.tork', pb: 'TL' },
   { k: 'VE-08', g: 'VE', ad: 'Spiral, kesme/taşlama diskleri ve el aletleri', en: 'Angle grinders, discs and hand tools', b: 'ton', f: 'Tonaj', fe: 'Tonnage', q: tonaj, lib: 'E.spiralTon', pb: 'TL' },
@@ -258,28 +258,28 @@ export const KALEMLER = [
   { k: 'MH-02', g: 'MH', ad: 'İmalat çizimleri', en: 'Shop drawings', b: 'ton', f: 'Tonaj', fe: 'Tonnage', q: tonaj, pb: 'EUR' },
   { k: 'MH-03', g: 'MH', ad: 'Onay süreçleri', en: 'Approval process', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
   { k: 'MH-04', g: 'MH', ad: 'Proje yönetimi', en: 'Project management', b: 'ay', f: 'Toplam proje süresi', fe: 'Total project duration', q: (g) => g(p('projeSure')), pb: 'EUR' },
-  { k: 'MH-05', g: 'MH', ad: 'Süpervizörlük', en: 'Supervision', b: 'kişi-ay', f: 'Süpervizör × montaj süresi', fe: 'Supervisors × erection duration', x: [XA('kisi', 'Süpervizör', 'Supervisors', 'kişi')], q: (g) => g('x.kisi') * ay(g), pb: 'EUR' },
+  { k: 'MH-05', g: 'MH', ad: 'Süpervizörlük', en: 'Supervision', b: 'kişi-ay', f: 'Süpervizör × çelik montaj süresi', fe: 'Supervisors × steel erection duration', x: [XA('kisi', 'Süpervizör', 'Supervisors', 'kişi')], q: (g) => g('x.kisi') * ay(g), pb: 'EUR' },
   { k: 'MH-06', g: 'MH', yeni: 1, ad: 'Yapı ruhsatı, yapı denetim ve harçlar (rack-clad)', en: 'Building permit, inspection and fees (rack-clad)', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
 
   // 4.6 Şantiye giderleri
   { k: 'SG-01', g: 'SG', ad: 'Koğuş ve konaklama', en: 'Dormitory and lodging', b: 'kişi-gün', f: 'Çelikçi + vinç ve forklift operatörü fiili kişi-günü', fe: 'Actual person-days of erectors + crane and forklift operators', q: (g) => g('d.adamGun') + g('d.opAG') + g('d.forkOpAG'), lib: 'L.konak', pb: 'TL' },
-  { k: 'SG-02', g: 'SG', ad: 'Personel yemeği', en: 'Staff meals', b: 'kişi-gün', f: 'Montaj ekipleri + destek kadrosu fiili kişi-günü (mesai çarpanı hariç)', fe: 'Actual person-days of crews + support staff (no overtime factor)', q: (g) => g('d.adamGun') + g('d.destekAG'), lib: 'L.yemek', pb: 'TL' },
-  { k: 'SG-03', g: 'SG', ad: 'Ulaşım (personel servisi)', en: 'Transport (crew shuttle)', b: 'araç-ay', f: 'Servis aracı × montaj süresi', fe: 'Shuttle vehicles × erection duration', x: [XA('n', 'Servis aracı', 'Shuttle vehicles', 'adet')], q: (g) => g('x.n') * ay(g), pb: 'TL' },
+  { k: 'SG-02', g: 'SG', ad: 'Personel yemeği', en: 'Staff meals', b: 'kişi-gün', f: 'Çelik montaj ekipleri + destek kadrosu fiili kişi-günü (mesai çarpanı hariç)', fe: 'Actual person-days of crews + support staff (no overtime factor)', q: (g) => g('d.adamGun') + g('d.destekAG'), lib: 'L.yemek', pb: 'TL' },
+  { k: 'SG-03', g: 'SG', ad: 'Ulaşım (personel servisi)', en: 'Transport (crew shuttle)', b: 'araç-ay', f: 'Servis aracı × çelik montaj süresi', fe: 'Shuttle vehicles × steel erection duration', x: [XA('n', 'Servis aracı', 'Shuttle vehicles', 'adet')], q: (g) => g('x.n') * ay(g), pb: 'TL' },
   { k: 'SG-04', g: 'SG', ad: 'Temel KKD seti, çarşaf ve battaniye', en: 'Basic PPE set, sheets and blankets', b: 'kişi', f: 'Projeye giren kişi = pik kişi × devir çarpanı', fe: 'People joining = peak headcount × turnover factor', q: (g) => g('d.kisi'), lib: 'K.kkd', pb: 'TL' },
   { k: 'SG-04.1', g: 'SG', yeni: 1, ad: 'İşe giriş sağlık raporu', en: 'Pre-employment medical report', b: 'kişi', f: 'Projeye giren kişi', fe: 'People joining', q: (g) => g('d.kisi'), lib: 'K.saglik', pb: 'TL' },
   { k: 'SG-04.2', g: 'SG', yeni: 1, ad: 'MYK mesleki yeterlilik belgesi', en: 'Vocational qualification certificate', b: 'kişi', f: 'Projeye giren kişi × belge gereken pay', fe: 'People joining × share needing it', q: (g) => Math.round(g('d.kisi') * g('k.K.mykOran')), lib: 'K.myk', pb: 'TL' },
   { k: 'SG-04.3', g: 'SG', yeni: 1, ad: 'Emniyet kemeri, lanyard ve şok emici', en: 'Harness, lanyard and shock absorber', b: 'takım', f: 'Pik kişi × kişi başına takım', fe: 'Peak headcount × sets per person', q: (g) => Math.ceil(g('d.pikKisi') * g('k.K.kemerOran') - 1e-9), lib: 'K.kemer', pb: 'TL' },
   { k: 'SG-04.4', g: 'SG', yeni: 1, ad: 'IRATA ve yüksekte çalışma sertifikası', en: 'IRATA and work-at-height certificate', b: 'kişi', f: 'Projeye giren kişi × sertifika gereken pay', fe: 'People joining × share needing it', q: (g) => Math.round(g('d.kisi') * g('k.K.irataOran')), lib: 'K.irata', pb: 'TL' },
   { k: 'SG-04.5', g: 'SG', yeni: 1, ad: 'Koğuş demirbaşı: ranza ve yatak', en: 'Dormitory fixtures: bunks and mattresses', b: 'kişi', f: 'Pik kişi', fe: 'Peak headcount', q: (g) => g('d.pikKisi'), lib: 'K.ranza', pb: 'TL' },
-  { k: 'SG-05', g: 'SG', ad: 'C sınıfı İSG uzmanı (gündüz)', en: 'Class C HSE specialist (day)', b: 'ay', f: 'Montaj süresi', fe: 'Erection duration', q: ay, lib: 'L.isgC', pb: 'TL' },
-  { k: 'SG-05.1', g: 'SG', yeni: 1, ad: 'A sınıfı İSG uzmanı (gece vardiyası)', en: 'Class A HSE specialist (night shift)', b: 'ay', f: 'Çift vardiyada montaj süresi × gece vardiyalı ay payı', fe: 'With double shifts, duration × night-shift month share', q: (g) => (g('d.gece') ? Math.round(ay(g) * g('k.F.gecePay')) : 0), lib: 'L.isgA', pb: 'TL' },
-  { k: 'SG-05.2', g: 'SG', yeni: 1, ad: 'İşyeri hekimi', en: 'Workplace physician', b: 'ay', f: 'Montaj süresi', fe: 'Erection duration', q: ay, pb: 'TL' },
-  { k: 'SG-06', g: 'SG', ad: 'Şantiye ofisi ve konteynerler', en: 'Site office and containers', b: 'ay', f: 'Montaj süresi', fe: 'Erection duration', q: ay, pb: 'TL' },
-  { k: 'SG-07', g: 'SG', ad: 'Şantiye elektrik ve su tüketimi', en: 'Site power and water', b: 'ay', f: 'Montaj süresi', fe: 'Erection duration', q: ay, pb: 'TL' },
-  { k: 'SG-08', g: 'SG', ad: 'Güvenlik', en: 'Security', b: 'ay', f: 'Montaj süresi', fe: 'Erection duration', q: ay, pb: 'TL' },
-  { k: 'SG-09', g: 'SG', ad: 'Haberleşme', en: 'Communications', b: 'ay', f: 'Montaj süresi', fe: 'Erection duration', q: ay, pb: 'TL' },
-  { k: 'SG-10', g: 'SG', ad: 'Şantiye temizliği ve saha düzeni', en: 'Site cleaning and housekeeping', b: 'kişi-gün', f: 'Taban alanı ÷ 1.000 × temizlik verimi × montaj süresi', fe: 'Footprint ÷ 1,000 × cleaning productivity × duration', q: (g) => Math.round((taban(g) / 1000) * g('k.F.temizlikAG') * ay(g)), lib: 'L.temizlik', pb: 'TL' },
-  { k: 'SG-11', g: 'SG', yeni: 1, ad: 'Atık bertarafı', en: 'Waste disposal', b: 'ay', f: 'Montaj süresi', fe: 'Erection duration', q: ay, pb: 'TL' },
+  { k: 'SG-05', g: 'SG', ad: 'C sınıfı İSG uzmanı (gündüz)', en: 'Class C HSE specialist (day)', b: 'ay', f: 'Çelik montaj süresi', fe: 'Steel erection duration', q: ay, lib: 'L.isgC', pb: 'TL' },
+  { k: 'SG-05.1', g: 'SG', yeni: 1, ad: 'A sınıfı İSG uzmanı (gece vardiyası)', en: 'Class A HSE specialist (night shift)', b: 'ay', f: 'Çift vardiyada çelik montaj süresi × gece vardiyalı ay payı', fe: 'With double shifts, duration × night-shift month share', q: (g) => (g('d.gece') ? Math.round(ay(g) * g('k.F.gecePay')) : 0), lib: 'L.isgA', pb: 'TL' },
+  { k: 'SG-05.2', g: 'SG', yeni: 1, ad: 'İşyeri hekimi', en: 'Workplace physician', b: 'ay', f: 'Çelik montaj süresi', fe: 'Steel erection duration', q: ay, pb: 'TL' },
+  { k: 'SG-06', g: 'SG', ad: 'Şantiye ofisi ve konteynerler', en: 'Site office and containers', b: 'ay', f: 'Çelik montaj süresi', fe: 'Steel erection duration', q: ay, pb: 'TL' },
+  { k: 'SG-07', g: 'SG', ad: 'Şantiye elektrik ve su tüketimi', en: 'Site power and water', b: 'ay', f: 'Çelik montaj süresi', fe: 'Steel erection duration', q: ay, pb: 'TL' },
+  { k: 'SG-08', g: 'SG', ad: 'Güvenlik', en: 'Security', b: 'ay', f: 'Çelik montaj süresi', fe: 'Steel erection duration', q: ay, pb: 'TL' },
+  { k: 'SG-09', g: 'SG', ad: 'Haberleşme', en: 'Communications', b: 'ay', f: 'Çelik montaj süresi', fe: 'Steel erection duration', q: ay, pb: 'TL' },
+  { k: 'SG-10', g: 'SG', ad: 'Şantiye temizliği ve saha düzeni', en: 'Site cleaning and housekeeping', b: 'kişi-gün', f: 'Taban alanı ÷ 1.000 × temizlik verimi × çelik montaj süresi', fe: 'Footprint ÷ 1,000 × cleaning productivity × duration', q: (g) => Math.round((taban(g) / 1000) * g('k.F.temizlikAG') * ay(g)), lib: 'L.temizlik', pb: 'TL' },
+  { k: 'SG-11', g: 'SG', yeni: 1, ad: 'Atık bertarafı', en: 'Waste disposal', b: 'ay', f: 'Çelik montaj süresi', fe: 'Steel erection duration', q: ay, pb: 'TL' },
 
   // 4.14 Finansal kalemler
   ...[
@@ -391,7 +391,7 @@ export function endeksKes(X, ay) {
 // ------------------------------------------------------------------ Etki haritası
 // Her proje girdisini tek tek değiştirip hangi kalemlerin miktarı, çarpanı ya da türetilen değerinin değiştiğini bulur.
 // Sayfa derlenirken bir kez çalışır; elle tutulan bir liste yoktur, motorun kendi hesabından çıkar.
-export const ETKI_TURETILEN = [['crane', 'istif makinesi', 'stacker cranes'], ['vinc', 'kule vinç', 'tower cranes'], ['ray', 'ray metrajı', 'rail length'], ['sure', 'montaj süresi', 'erection duration'], ['adamGun', 'montaj kişi-günü', 'erection person-days'], ['pikKisi', 'pik kişi', 'peak headcount'], ['delik', 'ankraj deliği', 'anchor holes'], ['vardiya', 'vardiya çarpanı', 'shift factor']];
+export const ETKI_TURETILEN = [['crane', 'istif makinesi', 'stacker cranes'], ['vinc', 'kule vinç', 'tower cranes'], ['ray', 'ray metrajı', 'rail length'], ['sure', 'çelik montaj süresi', 'steel erection duration'], ['adamGun', 'çelik montaj kişi-günü', 'steel erection person-days'], ['pikKisi', 'pik kişi', 'peak headcount'], ['delik', 'ankraj deliği', 'anchor holes'], ['vardiya', 'vardiya çarpanı', 'shift factor']];
 // Miktara girmeyen ama özet göstergesini ya da tutarlılık uyarısını besleyen girdiler
 export const ETKI_GOSTERGE = { tonaj: [['€ / ton', '€ / t'], ['tonaj kontrolü', 'tonnage check']], palet: [['€ / palet', '€ / pallet'], ['kapasite kontrolü', 'capacity check']], kat: [['kapasite ve yükseklik kontrolü', 'capacity and height check']], hareket: [['koridor kapasitesi kontrolü', 'aisle throughput check']], L: [['€ / m²', '€ / m²']], W: [['€ / m²', '€ / m²']], ss: [['deprem modülü uyarısı', 'seismic module check']], kur: [['TL ve $ toplam', 'TRY and $ totals']] };
 export function etkiHaritasi() {
@@ -446,9 +446,9 @@ const sumOf = (a) => a.reduce((s, v) => s + v, 0);
 
 const D_ETIKET = {
   'd.arac': ['LG-01 araç sayısı', 'LG-01 vehicle count'], 'd.delik': ['ayak × ankraj ya da koridor', 'uprights × anchors or aisles'],
-  'd.adamGun': ['montaj ekipleri (MO-01…05)', 'erection crews (MO-01…05)'], 'd.pikKisi': ['montaj ekiplerinin pik kişisi', 'peak crew'],
+  'd.adamGun': ['çelik montaj ekipleri (MO-01…05)', 'steel erection crews (MO-01…05)'], 'd.pikKisi': ['çelik montaj ekiplerinin pik kişisi', 'peak crew'],
   'd.pikTork': ['tork ekiplerinin pik kişisi', 'peak crew of torque crews'], 'd.vinc': ['vinç adedi (VE-01 ya da koridor)', 'crane count (VE-01 or aisles)'], 'd.vincAy': ['vinç-ay (VE-01 ya da adet × süre × kullanım)', 'crane-months (VE-01 or count × duration × utilisation)'],
-  'd.olcek': ['ölçek çarpanı: depo tipi, bina formu, koridor, tonaj', 'scale factor: warehouse type, shape, aisles, tonnage'], 'd.deprem': ['deprem modül aralığı', 'seismic module spacing'],
+  'd.olcek': ['ölçek çarpanı: depo tipi, bina formu, koridor, tonaj', 'scale factor: warehouse type, shape, aisles, tonnage'], 'd.deprem': ['deprem modül aralığı', 'seismic module spacing'], 'd.depHat': ['deprem hattı (koridor + 1)', 'seismic lines (aisles + 1)'], 'd.depModul': ['deprem modülü adedi', 'seismic modules'], 'd.depHatK': ['deprem hattı işçilik çarpanı', 'seismic line labour factor'],
   'd.gece': ['vardiya profili', 'shift profile'], 'd.opAG': ['vinç operatörü kişi-günü', 'crane operator person-days'], 'd.destekAG': ['destek kadrosu kişi-günü', 'support staff person-days'],
   'd.forkliftAy': ['forklift-ay', 'forklift-months'], 'd.forkOpAG': ['forklift operatörü kişi-günü', 'forklift operator person-days'], 'd.kisi': ['projeye giren kişi', 'people joining'], 'd.ray': ['ray metrajı', 'rail length'],
 };
@@ -632,6 +632,12 @@ export function hesapla(S, X = null) {
         break;
       }
       case 'deprem': { const d = sel('deprem'); v = d ? libVal(`F.dep.${d}`, my) : (my.eksik.push('p.deprem'), NaN); break; }
+      // Robot koridorun iki yanından alır: N koridorda 2N raf sırası, ikisi kenarda, kalan 2(N−1) sıra ortada sırt sırta N−1 çift.
+      // Deprem hattı N + 1: kenar sıraları duvar tarafında birer hat, sırt sırta çift ortak tek hat.
+      case 'depHat': v = Math.round(g(p('koridor'))) + 1; break;
+      case 'depModul': { const d = sel('deprem'); const ar = { her: 1, iki: 2, uc: 3, bes: 5, yok: 0 }[d]; if (!d) { my.eksik.push('p.deprem'); v = NaN; break; } const aks = isN(P.aks) && P.aks > 0 ? P.aks : Math.ceil(g(p('L')) / libVal('G.aksAra', my) - 1e-9); v = ar ? g('d.depHat') * Math.ceil(aks / ar - 1e-9) : 0; break; }
+      // Ara örme işçiliği: raf sırası başına deprem hattı oranı referanstan (6 koridor: 7 ÷ 12) ne kadar saparsa, işin deprem payı kadar oynar
+      case 'depHatK': { const A = Math.round(g(p('koridor'))); v = 1 + libVal('C.depIsPay', my) * (((A + 1) / (2 * A)) / libVal('C.depHatRef', my) - 1); break; }
       case 'gece': v = sel('vardiyaProfil') === 'cift'; break;
       case 'vardiyaT': {
         const pr = sel('vardiyaProfil');
@@ -849,7 +855,7 @@ export function hesapla(S, X = null) {
     const kv = (id) => KABUL_MAP[id]?.deger;
     if (isN(P.tonaj) && P.tonaj > 0 && isN(P.koridor) && P.koridor > 0 && AILE[sel('depoTipi')] === 'palet') {
       const tk = P.tonaj / P.koridor;
-      if (tk > kv('U.korTonUst')) ek('korTon', `Koridor başına ${f(tk)} t çok yüksek: vinç sayısı az, montaj süresi uzun çıkar.`, `${fe(tk)} t per aisle is very high: few cranes and a long erection duration.`);
+      if (tk > kv('U.korTonUst')) ek('korTon', `Koridor başına ${f(tk)} t çok yüksek: vinç sayısı az, çelik montaj süresi uzun çıkar.`, `${fe(tk)} t per aisle is very high: few cranes and a long steel erection duration.`);
     }
     if (isN(P.tonaj) && P.tonaj > 0 && isN(P.palet) && P.palet > 0 && AILE[sel('depoTipi')] === 'palet') {
       const pt = P.palet / P.tonaj;
@@ -869,7 +875,7 @@ export function hesapla(S, X = null) {
         if (P.sure < ger * 0.8) ek('sure', `Girilen ${f(P.sure)} ay, ${f(vinc)} vinçle gereken yaklaşık ${f(ger)} aydan kısa. Vinç kapasitesi yetmez; pik kişi sayısı gerçekçi değil.`, `The ${fe(P.sure)} months entered is shorter than the ~${fe(ger)} months ${fe(vinc)} cranes need. Crane capacity is insufficient; the peak headcount is unrealistic.`);
       }
     }
-    if (isN(sure) && sure > 30) ek('sure', `Montaj süresi ${f(sure)} ay: vinç sayısını artırmayı ya da çift vardiyayı değerlendirin.`, `Erection duration of ${fe(sure)} months: consider more cranes or double shifts.`);
+    if (isN(sure) && sure > 30) ek('sure', `Çelik montaj süresi ${f(sure)} ay: vinç sayısını artırmayı ya da çift vardiyayı değerlendirin.`, `Steel erection duration of ${fe(sure)} months: consider more cranes or double shifts.`);
     if (isN(P.ss) && P.ss >= 0.5 && ['bes', 'yok'].includes(sel('deprem'))) ek('ss', `Ss = ${f(P.ss, 2)} g yüksek deprem bölgesi; seçilen deprem modül aralığı seyrek kalabilir. Statik projeyi kontrol edin.`, `Ss = ${fe(P.ss, 2)} g is a high seismic zone; the selected module spacing may be too sparse. Check the structural design.`);
     if (KR.tarih) { const gun = (Date.now() - Date.parse(KR.tarih)) / 864e5; if (gun > 30) ek('kur', `Kur ${f(gun)} gün önceye ait; güncel kuru girin.`, `The FX rate is ${fe(gun)} days old; enter a current rate.`); }
     return u;
@@ -965,7 +971,7 @@ export function hesapla(S, X = null) {
     teyit: verili.filter((x) => x.durum === KB && x.tutar > 0).sort((a, b) => b.tutar - a.tutar).slice(0, 3).map((x) => ({ kod: x.kod, r: x.r, tutar: x.tutar })),
     kapsam: { toplam: aktif.length, verili: verili.length, eksik: aktif.filter((x) => !isN(x.tutar)).map((x) => x.kod), oran: aktif.length ? verili.length / aktif.length : 0, d: durumSay(D), k: durumSay(K), kb: durumSay(KB), tutarD: durumTutar(D), tutarK: durumTutar(K), tutarKB: durumTutar(KB) },
     gosterge: { eurTon: gst(maliyet, P.tonaj), eurPalet: gst(maliyet, P.palet), eurM2: gst(maliyet, tabanM2), tabanM2 },
-    turetilen: { adamGun: dcache.adamGun?.v ?? turet('adamGun', ctx0), pikKisi: turet('pikKisi', ctx0), sure: pOk('sure') ? P.sure : LIB ? turet('sureT', ctx0) : null, sureTuretildi: !pOk('sure') && LIB, projeSure: pOk('projeSure') ? P.projeSure : LIB ? turet('projeSureT', ctx0) : null, vardiya: pOk('vardiya') ? P.vardiya : LIB ? turet('vardiyaT', ctx0) : null, vinc: turet('vinc', ctx0), crane: pOk('crane') ? P.crane : LIB ? turet('craneT', ctx0) : null, craneTuretildi: !pOk('crane') && LIB, ray: turet('ray', ctx0), vincAy: turet('vincAy', ctx0), arac: turet('arac', ctx0), delik: turet('delik', ctx0), kisi: turet('kisi', ctx0) },
+    turetilen: { depHat: turet('depHat', ctx0), depModul: turet('depModul', ctx0), adamGun: dcache.adamGun?.v ?? turet('adamGun', ctx0), pikKisi: turet('pikKisi', ctx0), sure: pOk('sure') ? P.sure : LIB ? turet('sureT', ctx0) : null, sureTuretildi: !pOk('sure') && LIB, projeSure: pOk('projeSure') ? P.projeSure : LIB ? turet('projeSureT', ctx0) : null, vardiya: pOk('vardiya') ? P.vardiya : LIB ? turet('vardiyaT', ctx0) : null, vinc: turet('vinc', ctx0), crane: pOk('crane') ? P.crane : LIB ? turet('craneT', ctx0) : null, craneTuretildi: !pOk('crane') && LIB, ray: turet('ray', ctx0), vincAy: turet('vincAy', ctx0), arac: turet('arac', ctx0), delik: turet('delik', ctx0), kisi: turet('kisi', ctx0) },
     senaryo: { kule, mobil, fark: isN(kule) && isN(mobil) ? mobil - kule : null },
     kur: { eurTl, usdTl, tamam: kurTamam },
     kalib,

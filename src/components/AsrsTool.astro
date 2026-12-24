@@ -828,9 +828,12 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .lokout.yer { margin: 10px 0 2px; padding: 9px 12px; background: var(--paper-2); border-left: 3px solid var(--acc); font: 500 12.5px/1.55 var(--mono) }
   .lokout.yer.bad { border-left-color: var(--bad) }
   .kur-v { font: 600 13px/1.4 var(--mono); color: var(--ink); align-self: center } .kur-v.bad { color: var(--bad) }
-  .iso { margin: 0 0 14px; padding: 0 0 10px; border-radius: 10px; overflow: hidden; background: linear-gradient(135deg, #070b1d, #0b1d33 55%, #14102e); color: #e0fbff; box-shadow: 0 0 0 1px rgba(103, 232, 249, .25), 0 14px 40px -18px rgba(34, 211, 238, .45) }
+  .iso { margin: 0 0 14px; padding: 0 0 10px; border-radius: 10px; overflow: hidden; background: linear-gradient(135deg, #fff7ea, #eaf6ff 55%, #f4ecff); color: #0f3b45; box-shadow: 0 0 0 1px rgba(15, 118, 110, .2), 0 14px 36px -20px rgba(15, 118, 110, .35) }
+  :global(html[data-theme='dark']) .iso { background: linear-gradient(135deg, #070b1d, #0b1d33 55%, #14102e); color: #e0fbff; box-shadow: 0 0 0 1px rgba(103, 232, 249, .25), 0 14px 40px -18px rgba(34, 211, 238, .45) }
   .iso .iso-cv { display: block; width: 100%; aspect-ratio: 360 / 260; height: auto }
-  .iso figcaption { font: 500 11px/1.45 var(--mono); color: #a5f3fc; margin-top: 6px; padding: 0 10px; text-align: center; letter-spacing: .01em }
+  .iso figcaption { font: 500 11px/1.45 var(--mono); color: #0f766e; margin-top: 6px; padding: 0 10px; text-align: center; letter-spacing: .01em }
+  :global(html[data-theme='dark']) .iso figcaption { color: #a5f3fc }
+  @media (prefers-color-scheme: dark) { :global(html:not([data-theme])) .iso { background: linear-gradient(135deg, #070b1d, #0b1d33 55%, #14102e); color: #e0fbff; box-shadow: 0 0 0 1px rgba(103, 232, 249, .25), 0 14px 40px -18px rgba(34, 211, 238, .45) } :global(html:not([data-theme])) .iso figcaption { color: #a5f3fc } }
   .iso :global(.g-zem) { fill: color-mix(in srgb, var(--ink) 5%, transparent); stroke: var(--ink); stroke-width: .5; stroke-opacity: .35 }
   .iso :global(.g-duv) { fill: color-mix(in srgb, var(--ink) 3%, transparent); stroke: var(--ink); stroke-width: .5; stroke-opacity: .3 }
   .iso :global(.g-cat) { fill: none; stroke: var(--ink); stroke-width: .6; stroke-dasharray: 3 2.5; opacity: .45 } .iso :global(.g-kn) { stroke: var(--ink); stroke-width: .6; stroke-dasharray: 3 2.5; opacity: .45 }

@@ -196,7 +196,8 @@ export const KABULLER = [
   ['C.hRef', 'Yükseklik', 'Kalibrasyon saçak yüksekliği', 'Calibration eaves height', 30, 'm', null, '2026-12', null, KB, 'Referans proje', 'Montaj verimi ve vinç fiyatları bu yükseklikte ölçüldü.'],
   ['C.moH', 'Yükseklik', 'Montaj eforu: metre başına artış', 'Erection effort: increase per metre', 0.008, '1/m', null, '2026-12', null, KB, BD, 'Kişi-gün × (1 + 0,008 × max(H − 16, 0)) ÷ 40 m değeri.'],
   ['C.veH', 'Yükseklik', 'Kule vinç: metre başına fiyat artışı', 'Tower crane: price increase per metre', 0.012, '1/m', null, '2026-12', null, KB, BD, 'Kira, kurulum ve söküm × (1 + 0,012 × max(H − 16, 0)) ÷ 40 m değeri.'],
-  ['C.sprAra', 'Yükseklik', 'Raf içi sprinkler katları arası', 'Spacing of in-rack sprinkler levels', 14, 'm', null, '2026-12', null, KB, BD, 'Sprinkler katı = ⌈raf üst kotu ÷ aralık⌉; raf üst kotu = kat sayısı × kat aralığı.'],
+  ['C.sprAra', 'Yükseklik', 'Raf içi sprinkler hatları arası', 'Spacing of in-rack sprinkler lines', 10, 'm', null, '2026-12', null, KB, 'Kullanıcı kararı', 'Sprinkler hattı = ⌈raf üst kotu ÷ 10 m⌉, en az 2; raf üst kotu = kat sayısı × kat aralığı.'],
+  ['C.sprMin', 'Yükseklik', 'En az raf içi sprinkler hattı', 'Minimum in-rack sprinkler lines', 2, 'hat', null, '2026-12', null, KB, 'Kullanıcı kararı', ''],
 
   // ---------------------------------------------------------------- Ölçek ve koşul kuralları: referans projede 1,00 verir, başka projede miktarı ve fiyatı taşır
   ['S.dumanAlan', 'Ölçek kuralları', 'Duman tahliye kapağı başına çatı alanı', 'Roof area per smoke vent', 695, 'm²/adet', null, '2026-12', null, KB, PT, 'Kapak sayısı = ⌈L × W ÷ alan⌉. Kesin sayı duman tahliye hesabından.'],
@@ -269,7 +270,7 @@ export const REFERANS_EK = [
   RP('depoTipi', 'Depo tipi', 'Warehouse type', 'rackclad', '', 'Palet AS/RS, rack-clad (raf binayı taşır, 30 m, 15 kat, Euro palet).'),
   RP('form', 'Bina formu', 'Building shape', 'dik', '', 'Dikdörtgen.'),
   RP('vardiyaProfil', 'Vardiya profili', 'Shift profile', 'cift', '', 'Çift vardiya, Pazar ve ek saat.'),
-  RP('palet', 'Kapasite', 'Capacity', 55000, 'adet', 'Palet konumu. Ana parametre: her projede kullanıcı girer.'),
+  RP('palet', 'Kapasite', 'Capacity', 55000, 'adet', 'Palet konumu. İsteğe bağlı: girilmezse yerleşimden aralık olarak hesaplanır.'),
   RP('H', 'Saçak yüksekliği', 'Eaves height', 30, 'm', 'Ana parametre: her projede kullanıcı girer. İstif makinesi fiyatı, cephe, montaj ve vinç eforu buna bağlıdır.'),
   RP('ankrajAyak', 'Ayak başına ankraj', 'Anchors per upright', 2, 'adet'),
   RP('ss', 'Ss spektral ivme', 'Ss spectral acceleration', 0.8, 'g', 'Orta–yüksek deprem bölgesi. Deprem modül aralığı, deprem bağlantısı ve çelik payı bundan türetilir.'),
@@ -333,6 +334,7 @@ export const REFERANS_EK = [
   RF('VE-04', 'Referans fiyatlar', 'Mobil vinç (50 t, operatörlü)', 'Mobile crane (50 t, with operator)', 30000, 'TL/gün', 'TL', 'GENEL'),
   RF('VE-05', 'Referans fiyatlar', 'Manlift kirası', 'Aerial platform rental', 45000, 'TL/adet-ay', 'TL', 'GENEL'),
   // Rack-clad kabuk
+  RF('SA-07', 'Referans fiyatlar', 'Rack-clad radye temel (beton ve donatı)', 'Rack-clad raft foundation (concrete and reinforcement)', 210 * 55, 'TL/m²', 'TL', '23.63', 'Raf binayı taşıdığı için ağır radye. Kart: 130 / 210 / 380 €/m² (55 ₺/€).'),
   RF('RC-01', 'Referans fiyatlar', 'Çatı sandviç paneli (montajlı)', 'Roof sandwich panel (installed)', 75, 'EUR/m²', 'EUR', null, 'Kart: 45 / 75 / 120 €/m².'),
   RF('RC-02', 'Referans fiyatlar', 'Cephe sandviç paneli (montajlı)', 'Wall sandwich panel (installed)', 80, 'EUR/m²', 'EUR', null, 'Kart: 50 / 80 / 130 €/m².'),
   RF('RC-03', 'Referans fiyatlar', 'İlave yalıtım', 'Additional insulation', 8, 'EUR/m²', 'EUR', null),
@@ -370,7 +372,7 @@ export const REFERANS_EK = [
   RF('YZ-05', 'Referans fiyatlar', 'Sunucu, ağ, el terminali', 'Servers, network, handhelds', 45000, 'EUR/paket', 'EUR', null),
   // Yangın
   RF('YG-01', 'Referans fiyatlar', 'Yangın algılama', 'Fire detection', 8, 'EUR/m²', 'EUR', null, 'Kart: 4 / 8 / 16 €/m².'),
-  RF('YG-02', 'Referans fiyatlar', 'Raf içi sprinkler (bir sprinkler katı)', 'In-rack sprinklers (one sprinkler level)', 15, 'EUR/m²·kat', 'EUR', null, '40 m saçakta 3 sprinkler katı × 15 = 45 €/m². Kat sayısı ⌈H ÷ C.sprAra⌉.'),
+  RF('YG-02', 'Referans fiyatlar', 'Raf içi sprinkler (bir sprinkler hattı)', 'In-rack sprinklers (one sprinkler line)', 15, 'EUR/m²·hat', 'EUR', null, 'Hat sayısı ⌈raf üst kotu ÷ 10 m⌉, en az 2; 30 m saçakta 3 hat × 15 = 45 €/m².'),
   RF('YG-03', 'Referans fiyatlar', 'Tavan ESFR', 'Ceiling ESFR', 22, 'EUR/m²', 'EUR', null),
   RF('YG-04', 'Referans fiyatlar', 'Oksijen azaltma', 'Oxygen reduction', 4, 'EUR/m³', 'EUR', null),
   RF('YG-05', 'Referans fiyatlar', 'Yangın suyu deposu ve pompa', 'Fire water tank and pumps', 8500000, 'TL/paket', 'TL', 'GENEL'),

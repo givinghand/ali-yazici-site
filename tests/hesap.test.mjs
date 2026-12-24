@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { hesapla, bosDurum, endeksSeti, kapsamFarki, KALEMLER, yerlesim, ZORUNLU } from '../src/lib/asrs-motor.js';
+import { hesapla, bosDurum, endeksSeti, kapsamFarki, KALEMLER, yerlesim, ZORUNLU, KAPSAM_DISI, finansal, yillikTufe } from '../src/lib/asrs-motor.js';
 import { kabaYapi, KDV_SECENEK } from '../src/lib/kaba-yapi.js';
 import { agirlikliPn, fiyatFarki, anEsas, dusukPn } from '../src/lib/fiyat-farki.js';
 import { denetimBedeli, birimMaliyet, oranBul } from '../src/lib/yapi-denetim.js';
@@ -17,11 +17,12 @@ const durum = (o = {}) => { const S = bosDurum(); Object.assign(S.proje, ANA, o)
 const tutar = (S) => hesapla(S, X).toplam.maliyet.eur;
 const satir = (S, k) => hesapla(S, X).satirlar.find((x) => x.kod === k);
 
-const REF = 17939529.19;
-test('A01 referans proje: 118 aktif satır (bina kabuğu işveren kapsamında), ana parametrelerle', () => {
+const REF = 16699727.09;
+test('A01 referans proje: 105 aktif satır (kapsam dışı işler kapalı), ana parametrelerle', () => {
   const R = hesapla(durum(), X);
-  assert.equal(R.kapsam.verili, 118); assert.equal(R.kapsam.toplam, 118); assert.ok(!KALEMLER.some((r) => r.k === 'SA-07'));
-  for (const k of ['RC-01', 'RC-02', 'RC-03', 'RC-04']) assert.equal(R.satirlar.find((x) => x.kod === k).aktif, false); assert.deepEqual(R.anaEksik, []);
+  assert.equal(R.kapsam.verili, 105); assert.equal(R.kapsam.toplam, 105);
+  for (const k of KAPSAM_DISI) assert.equal(KALEMLER.find((r) => r.k === k).g, 'KD', k);
+  for (const k of KAPSAM_DISI) assert.equal(R.satirlar.find((x) => x.kod === k).aktif, false); assert.deepEqual(R.anaEksik, []);
   yakin(R.toplam.maliyet.eur, REF);
   const Y = R.yerlesim; assert.deepEqual([Y.A, Y.d, Y.kat, Y.L, Y.W, Y.tonajBek, Y.ayakBek], [6, 2, 15, 165, 45, 5500, 2088]);
   assert.ok(Y.kapasite >= 55000 && !Y.sigmadi); assert.equal(R.uyarilar.length, 0);
@@ -35,23 +36,23 @@ test('A00 ana parametrelerden biri eksikse hesap yapılmaz', () => {
   }
   const B = hesapla(bosDurum(), X); assert.equal(B.anaEksik.length, ZORUNLU.length); assert.equal(B.toplam.maliyet.eur, 0);
 });test('A02 koridor 6 → 8 → 6 ve elle 7 makine', () => {
-  const S = durum(); S.proje.koridor = 8; yakin(tutar(S), 19680719.86, 1); assert.equal(hesapla(S, X).turetilen.crane, 8);
+  const S = durum(); S.proje.koridor = 8; yakin(tutar(S), 18357428.32, 1); assert.equal(hesapla(S, X).turetilen.crane, 8);
   assert.ok(hesapla(S, X).uyarilar.some((u) => u.kod === 'en')); // aynı ende 8 koridor sığmaz
-  Object.assign(S.proje, { L: 133.5, W: 55.6 }); yakin(tutar(S), 19536743.70, 1); assert.equal(hesapla(S, X).uyarilar.length, 0);
+  Object.assign(S.proje, { L: 133.5, W: 55.6 }); yakin(tutar(S), 18236121.75, 1); assert.equal(hesapla(S, X).uyarilar.length, 0);
   const S6 = durum(); assert.equal(hesapla(S6, X).turetilen.crane, 6); yakin(tutar(S6), REF);
-  S6.proje.crane = 7; yakin(tutar(S6), 18357830.06, 1); assert.ok(hesapla(S6, X).uyarilar.some((u) => u.kod === 'crane'));
+  S6.proje.crane = 7; yakin(tutar(S6), 17091508.43, 1); assert.ok(hesapla(S6, X).uyarilar.some((u) => u.kod === 'crane'));
 });test('A03 kapsam yok ile eksik veri ayrı', () => {
   const S = durum(); for (const r of KALEMLER) S.satir[r.k].on = false;
   const R = hesapla(S, X); assert.equal(R.kapsam.toplam, 0); assert.equal(R.kapsam.eksik.length, 0);
   const S2 = durum(); S2.kur.tarih = ''; const R2 = hesapla(S2, X);
-  assert.equal(R2.kapsam.verili, 53); assert.equal(R2.kapsam.toplam, 118); yakin(R2.toplam.maliyet.eur, 14194324.42, 1);
+  assert.equal(R2.kapsam.verili, 46); assert.equal(R2.kapsam.toplam, 105); yakin(R2.toplam.maliyet.eur, 13313655.36, 1);
   assert.equal(R2.kilit.kesin, false); assert.ok(R2.kilit.neden.includes('kur'));
   assert.equal(R.hesaplanmadi, true); assert.equal(R.kilit.kesin, false);
 });
 test('Matrah: açıklama ile hesap aynı kod listesinden', () => {
   const S = durum(), R = hesapla(S, X), t = Object.fromEntries(R.satirlar.map((x) => [x.kod, x]));
   for (const k of ['ST-06', 'LG-03', 'FN-01', 'FN-08']) yakin(t[k].miktar, t[k].r.taban.reduce((a, c) => a + (t[c].aktif ? t[c].tutar || 0 : 0), 0));
-  yakin(t['ST-06'].miktar, 7319854, 1); yakin(t['LG-03'].miktar, 7319854, 1); yakin(t['FN-01'].miktar, 16125858.93, 0.01);
+  yakin(t['ST-06'].miktar, 7319854, 1); yakin(t['LG-03'].miktar, 7319854, 1); yakin(t['FN-01'].miktar, 15003845.77, 0.01);
   // ST-07 birim fiyatı 100 € artarsa (6 koridor) ST-06 9 € artar; ST-06 ve LG-03, FN matrahına girmez
   const S2 = durum(); Object.assign(S2.satir['ST-07'], { bf: t['ST-07'].bf + 100, pb: 'EUR', kay: 'test', tar: '2026-12-21' });
   yakin(satir(S2, 'ST-06').tutar - t['ST-06'].tutar, 9, 1e-6);
@@ -64,7 +65,7 @@ test('FN-09 kesintisi işaretten bağımsız bir kez düşülür', () => {
 });
 test('Depo tipi: kapsam farkı, elle girilen korunur, geri dönüş', () => {
   const S = durum(); const f = kapsamFarki(S, 'konvansiyonel', '');
-  for (const k of ['MK-01', 'MK-02', 'MK-03', 'RC-05', 'RC-07']) assert.ok(f.kapat.includes(k), k);
+  for (const k of ['MK-01', 'MK-02', 'MK-03', 'RC-06', 'RC-08']) assert.ok(f.kapat.includes(k), k);
   S.satir['MK-01'].bf = 400000; const f2 = kapsamFarki(S, 'konvansiyonel', '');
   assert.ok(f2.elle.includes('MK-01') && !f2.kapat.includes('MK-01'));
   const S3 = durum(), f3 = kapsamFarki(S3, 'shuttle', ''); f3.kapat.forEach((k) => (S3.satir[k].on = false)); f3.ac.forEach((k) => (S3.satir[k].on = true)); S3.proje.depoTipi = 'shuttle';
@@ -91,7 +92,8 @@ test('D13 ölçek kuralları: referans adetleri korunur, küçük ve büyük pro
   assert.ok(sat(b, 'RC-07').miktar > 30 && sat(b, 'EL-01').miktar === 2 && sat(b, 'TD-02').miktar === 14);
 });
 test('D14 koşullar: yük, dondurucu, makine sayısı, hareket ve proje süresi ilgili kalemleri taşır', () => {
-  const a = hesapla(durum(), X), t = (o, k) => sat(hesapla(durum(o), X), k).tutar;
+  const ac = (S) => { for (const k of KAPSAM_DISI) S.satir[k].on = true; return S; };
+  const a = hesapla(ac(durum()), X), t = (o, k) => sat(hesapla(ac(durum(o)), X), k).tutar;
   assert.ok(t({ yuk: 1500 }, 'MK-01') > sat(a, 'MK-01').tutar && t({ yuk: 1500 }, 'MK-04') > sat(a, 'MK-04').tutar);
   for (const k of ['YG-02', 'YG-03', 'ST-01', 'MK-01']) assert.ok(t({ sicaklik: 'donuk' }, k) > sat(a, k).tutar, k);
   for (const k of ['TD-02', 'EL-02', 'EL-08', 'LG-05', 'VE-04', 'MK-01']) assert.ok(t({ crane: 8 }, k) > sat(a, k).tutar, k);
@@ -110,7 +112,7 @@ test('D15 kule vinç yalnız tonaj eşiğine bağlı: koridor ve bina boyu deği
   const a = hesapla(S1, X), b = hesapla(S2, X);
   assert.ok(sat(b, 'MK-01').tutar / sat(b, 'MK-01').miktar > sat(a, 'MK-01').tutar / sat(a, 'MK-01').miktar);
   const sp = (kat) => { const S = durum(); S.proje.kat = kat; const R = hesapla(S, X); return sat(R, 'YG-02').miktar / R.gosterge.tabanM2; };
-  assert.equal(sp(15), 2); assert.equal(sp(16), 3); assert.equal(sp(23), 4); // raf üst kotu = kat × 1,85 m; sprinkler katı her 14 m
+  assert.equal(sp(5), 2); assert.equal(sp(10), 2); assert.equal(sp(15), 3); assert.equal(sp(23), 5); // raf üst kotu = kat × 1,85 m; her 10 m bir hat, en az 2
   assert.ok(sat(b, 'MO-01').miktar > sat(a, 'MO-01').miktar);
   yakin(sat(b, 'MK-01').bf * sat(b, 'MK-01').cf, 392400, 0.01); // 180.000 + 6.800 × 28 + çift derinlikli 22.000
   const S3 = durum(); S3.proje.H = 25; assert.ok(hesapla(S3, X).uyarilar.some((u) => u.kod === 'kat')); // 15 kat × 1,85 m + 1,5 m > 25 m
@@ -132,7 +134,7 @@ test('D05 eksi miktar, fiyat ve girdi geçersiz; toplam eksiye düşmez', () => 
   assert.ok(R.satirlar.every((x) => x.kod === 'FN-09' || !(x.tutar < 0)));
   assert.ok(R.uyarilar.some((u) => u.kod === 'negatif') && R.uyarilar.some((u) => u.kod === 'girdi'));
   assert.ok(sat(R, 'MK-01').bf > 0); yakin(tutar(S), REF, 1);
-  const S2 = durum(); S2.proje.palet = -1; const R2 = hesapla(S2, X); assert.deepEqual(R2.anaEksik, ['palet']); assert.equal(R2.toplam.maliyet.eur, 0);
+  const S2 = durum(); S2.proje.palet = -1; const R2 = hesapla(S2, X); assert.deepEqual(R2.anaEksik, []); assert.equal(R2.turetilenProje.palet, 53222); // geçersiz kapasite girilmemiş sayılır
 });test('D06 kur değişimi EUR kalemlerini değiştirmez; TL kalemi kurla ters orantılı', () => {
   const a = hesapla(durum(), X), S = durum(); S.kur.eurTl = 60; const b = hesapla(S, X);
   yakin(sat(b, 'MK-01').tutar, sat(a, 'MK-01').tutar); yakin(sat(b, 'SA-03').tutar * 60, sat(a, 'SA-03').tutar * 54.9999, 1e-3);
@@ -238,4 +240,28 @@ test('A04 kat boşsa saçaktan bulunur, kapasite geometriyle iki yönlü karşı
   const K = durum(); K.proje.kat = null; K.kutuphane = false; assert.equal(hesapla(K, X).turetilenProje.kat, 15); assert.ok(!hesapla(K, X).anaEksik.includes('kat'));
   const A = durum({ palet: 40000 }); assert.ok(hesapla(A, X).uyarilar.some((u) => u.kod === 'yerlesimAz'));
   assert.ok(!hesapla(durum(), X).uyarilar.some((u) => u.kod === 'yerlesimAz' || u.kod === 'yerlesim'));
+});
+test('A05 kapasite isteğe bağlı: girilmezse yerleşimden aralık, orta değer hesaba girer', () => {
+  const S = durum(); S.proje.palet = null; const R = hesapla(S, X);
+  assert.deepEqual(R.anaEksik, []); assert.deepEqual(R.paletAralik, { std: 47001, eur: 59443 }); assert.equal(R.turetilenProje.palet, 53222);
+  assert.ok(R.toplam.maliyet.eur > 0); assert.equal(R.uyarilar.length, 0);
+  const K = durum(); K.proje.palet = null; K.kutuphane = false; assert.equal(hesapla(K, X).turetilenProje.palet, 53222);
+  const Sh = tip(durum(), 'shuttle'); Sh.proje.palet = null; assert.deepEqual(hesapla(Sh, X).anaEksik, ['palet']); // shuttle kanalında yerleşimden bulunamaz
+});
+test('A06 kapsam dışı işler varsayılan kapalı, açılınca toplama ve finansal matraha girer', () => {
+  const a = hesapla(durum(), X), S = durum(); S.satir['YG-02'].on = true; S.satir['SA-07'].on = true; const b = hesapla(S, X);
+  const ek = sat(b, 'YG-02').tutar + sat(b, 'SA-07').tutar; assert.ok(ek > 0);
+  assert.ok(b.toplam.maliyet.eur > a.toplam.maliyet.eur + ek); // FN kalemleri de büyür
+  const kr = b.kirilim.filter((k) => k.dis); assert.equal(kr.length, KAPSAM_DISI.length); assert.ok(kr.find((k) => k.id === 'YG-02').aktif && !kr.find((k) => k.id === 'YG-03').aktif);
+  assert.ok(!a.kirilim.some((k) => k.id === 'mekik')); // depo tipinde beklenmeyen satır gösterilmez
+});
+test('A07 finansal: para birimi payı, TL enflasyonu, kur ve senaryolar', () => {
+  const R = hesapla(durum(), X), F = finansal(R, { tufe: 30, ay: 18 });
+  yakin(F.pay.TL + F.pay.EUR + F.pay.USD, R.toplam.maliyet.eur, 1);
+  assert.ok(F.baz.tlEnf > 0 && F.baz.tlKur < 0 && F.baz.eur > 0);
+  yakin(F.kur, (1.3 / 1.02 - 1) * 100, 1e-9); // boşsa kur enflasyon farkı kadar artar
+  const z = finansal(R, { tufe: 0, kur: 0, eurEnf: 0, usdEnf: 0, ay: 18 }); yakin(z.baz.toplam, 0, 1e-6);
+  const s = Object.fromEntries(F.senaryo.map((x) => [x.id, x.toplam]));
+  assert.ok(s['reel+'] > s.ppp && s['reel-'] < s.ppp && s['enf+'] > F.baz.toplam && s.sok < F.baz.toplam);
+  assert.equal(yillikTufe(V.piyasa).ay.length, 7); assert.equal(finansal({ hesaplanmadi: true }), null);
 });

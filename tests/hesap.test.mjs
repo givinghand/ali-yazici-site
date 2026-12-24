@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { hesapla, bosDurum, endeksSeti, kapsamFarki, KALEMLER, yerlesim, ZORUNLU, KAPSAM_DISI, finansal, yillikTufe } from '../src/lib/asrs-motor.js';
+import { hesapla, bosDurum, endeksSeti, kapsamFarki, KALEMLER, yerlesim, ZORUNLU, KAPSAM_DISI, RISK_KOD, butceKat, finansal, yillikTufe } from '../src/lib/asrs-motor.js';
 import { kabaYapi, KDV_SECENEK } from '../src/lib/kaba-yapi.js';
 import { agirlikliPn, fiyatFarki, anEsas, dusukPn } from '../src/lib/fiyat-farki.js';
 import { denetimBedeli, birimMaliyet, oranBul } from '../src/lib/yapi-denetim.js';
@@ -18,9 +18,9 @@ const tutar = (S) => hesapla(S, X).toplam.maliyet.eur;
 const satir = (S, k) => hesapla(S, X).satirlar.find((x) => x.kod === k);
 
 const REF = 16699727.09;
-test('A01 referans proje: 105 aktif satır (kapsam dışı işler kapalı), ana parametrelerle', () => {
+test('A01 referans proje: 109 aktif satır (kapsam dışı işler kapalı), ana parametrelerle', () => {
   const R = hesapla(durum(), X);
-  assert.equal(R.kapsam.verili, 105); assert.equal(R.kapsam.toplam, 105);
+  assert.equal(R.kapsam.verili, 109); assert.equal(R.kapsam.toplam, 109);
   for (const k of KAPSAM_DISI) assert.equal(KALEMLER.find((r) => r.k === k).g, 'KD', k);
   for (const k of KAPSAM_DISI) assert.equal(R.satirlar.find((x) => x.kod === k).aktif, false); assert.deepEqual(R.anaEksik, []);
   yakin(R.toplam.maliyet.eur, REF);
@@ -45,7 +45,7 @@ test('A00 ana parametrelerden biri eksikse hesap yapılmaz', () => {
   const S = durum(); for (const r of KALEMLER) S.satir[r.k].on = false;
   const R = hesapla(S, X); assert.equal(R.kapsam.toplam, 0); assert.equal(R.kapsam.eksik.length, 0);
   const S2 = durum(); S2.kur.tarih = ''; const R2 = hesapla(S2, X);
-  assert.equal(R2.kapsam.verili, 46); assert.equal(R2.kapsam.toplam, 105); yakin(R2.toplam.maliyet.eur, 13313655.36, 1);
+  assert.equal(R2.kapsam.verili, 50); assert.equal(R2.kapsam.toplam, 109); yakin(R2.toplam.maliyet.eur, 13313655.36, 1);
   assert.equal(R2.kilit.kesin, false); assert.ok(R2.kilit.neden.includes('kur'));
   assert.equal(R.hesaplanmadi, true); assert.equal(R.kilit.kesin, false);
 });
@@ -180,6 +180,7 @@ test('D12 10.000 rastgele senaryo: toplam, satır, bant ve kırılım değişmez
     assert.ok(Number.isFinite(T) && T > 0, `#${i} toplam`);
     assert.ok(R.satirlar.every((x) => x.kod === 'FN-09' || !(x.tutar < 0) && !(x.miktar < 0)), `#${i} eksi`);
     assert.ok(Math.abs(R.kirilim.reduce((a, x) => a + (x.tutar || 0), 0) - T) < 1e-6 * T, `#${i} kırılım`);
+    assert.ok(Math.abs(R.butce.kat.reduce((a, x) => a + x.tutar, 0) - T) < 1e-6 * T, `#${i} bütçe`);
     assert.ok(R.bant.dusuk <= T && T <= R.bant.yuksek, `#${i} bant`);
     if (R.yerlesim.d && S.proje.palet > (R.yerlesim.aralik ? R.yerlesim.aralik.eur : R.yerlesim.kapasite)) assert.ok(R.uyarilar.some((u) => u.kod === 'yerlesim'), `#${i} kapasite uyarısı`);
   }
@@ -273,4 +274,20 @@ test('A08 deprem hattı: kenar sıraları kendi hattında, sırt sırta çift or
   assert.ok(mo(k({ koridor: 10, W: 75 })) < mo(R));
   assert.equal(k({ deprem: 'yok' }).satirlar.find((x) => x.kod === 'ST-05.2').miktar, 0);
   assert.equal(k({ deprem: 'her' }).turetilen.depModul, 7 * 33);
+});
+test('B01 bütçe yapısı: kategoriler toplamı = maliyet, yönetim rezervi maliyete ve teklife girmez', () => {
+  const S = durum(); S.kar = 10; const R = hesapla(S, X), B = R.butce;
+  yakin(B.kat.reduce((a, k) => a + k.tutar, 0), REF); yakin(B.ongorulen + B.risk, REF); assert.equal(B.temel, R.toplam.maliyet.eur);
+  assert.equal(B.rezervOran, 5); yakin(B.rezerv, REF * 0.05); yakin(B.butce, REF * 1.05); yakin(R.toplam.teklif.eur, REF * 1.1);
+  S.rezerv = 0; assert.equal(hesapla(S, X).butce.butce, R.toplam.maliyet.eur);
+  S.rezerv = 80; const R2 = hesapla(S, X); assert.equal(R2.butce.rezerv, null); assert.ok(R2.uyarilar.some((u) => u.kod === 'rezerv'));
+  const S3 = durum(); S3.kutuphane = false; assert.equal(hesapla(S3, X).butce.rezerv, null);
+});
+test('B02 beklenmeyen gider payı alt risklere bölünür, toplamı %3 kalır; her kalem tek kategoride', () => {
+  const R = hesapla(durum(), X), k = (c) => R.satirlar.find((x) => x.kod === c);
+  yakin(['FN-06', 'FN-10', 'FN-11', 'FN-12', 'FN-13'].reduce((a, c) => a + k(c).bf, 0), 3, 1e-9);
+  assert.equal(k('MH-07').aktif, false); assert.equal(k('FN-14').aktif, false);
+  assert.deepEqual(R.butce.kat.find((x) => x.id === 'risk').kodlar.sort(), [...RISK_KOD].sort());
+  assert.equal(butceKat(KALEMLER.find((r) => r.k === 'FN-05')), 'kalite');
+  const S = durum(); S.satir['MH-07'].on = true; const R2 = hesapla(S, X); yakin(R2.toplam.maliyet.eur - REF, 15003845.77 * 0.04, 0.01);
 });

@@ -257,6 +257,7 @@ export const KABULLER = [
   // ---------------------------------------------------------------- Finansal
   ['N.damga', 'Finansal', 'Sözleşme damga vergisi', 'Contract stamp duty', 0.948, '%', null, '2026-12', null, K, '488 sayılı Damga Vergisi Kanunu, (1) sayılı tablo; ' + M("Parametreler (Fiziksel)!F24"), 'Binde 9,48.'],
   ['N.durus', 'Finansal', 'Taşeron kaynaklı duruş kesintisi', 'Subcontractor-caused stoppage deduction', -3.7, '%', null, '2026-12', null, KB, M("Parametreler (Fiziksel)!B22"), 'Kalibrasyon seti: taşeron kaynaklı 31 duruş günü = −1.403,5 eşdeğer gün. Opsiyonel.'],
+  ['N.rezerv', 'Finansal', 'Yönetim rezervi', 'Management reserve', 5, '%', null, '2026-12', null, KB, 'Mühendislik kabulü', 'Maliyet temel çizgisinin yüzdesi. Adı konmamış riskler içindir; maliyete ve teklife girmez, yalnız proje bütçesinde gösterilir.'],
 ];
 
 
@@ -407,7 +408,13 @@ export const REFERANS_EK = [
   RF('FN-03', 'Referans fiyatlar', 'Finansman maliyeti', 'Financing cost', 1.5, '%', null, null),
   RF('FN-04', 'Referans fiyatlar', 'Kur riski', 'FX risk', 1, '%', null, null),
   RF('FN-05', 'Referans fiyatlar', 'Garanti karşılığı', 'Warranty provision', 1, '%', null, null),
-  RF('FN-06', 'Referans fiyatlar', 'Beklenmeyen giderler', 'Contingency', 3, '%', null, null),
+  RF('FN-06', 'Referans fiyatlar', 'Diğer beklenmeyen giderler', 'Other contingencies', 0.5, '%', null, null, 'FN-10…13 ile birlikte toplam %3 beklenmeyen gider payı.'),
+  RF('FN-10', 'Referans fiyatlar', 'Tasarım değişikliği ve metraj artışı', 'Design changes and quantity growth', 1, '%', null, null, 'Toplam %3 beklenmeyen gider payının içinden.'),
+  RF('FN-11', 'Referans fiyatlar', 'Hatalı imalat ve yeniden işleme', 'Fabrication defects and rework', 0.5, '%', null, null, 'Toplam %3 beklenmeyen gider payının içinden.'),
+  RF('FN-12', 'Referans fiyatlar', 'Hava, vinç ve bekleme kaynaklı gecikme', 'Delay from weather, cranes and waiting', 0.5, '%', null, null, 'Toplam %3 beklenmeyen gider payının içinden.'),
+  RF('FN-13', 'Referans fiyatlar', 'Tedarik ve sevkiyat gecikmesi', 'Supply and delivery delay', 0.5, '%', null, null, 'Toplam %3 beklenmeyen gider payının içinden.'),
+  RF('FN-14', 'Referans fiyatlar', 'Akreditif ve banka masrafları', 'Letter of credit and bank charges', 0.2, '%', null, null, 'Varsayılan kapalı.'),
+  RF('MH-07', 'Referans fiyatlar', 'Merkez ofis genel gider payı', 'Head office overhead share', 4, '%', null, null, 'Varsayılan kapalı; kâr oranı genel gideri içeriyorsa açılmaz.'),
   RF('FN-08', 'Referans fiyatlar', 'Eskalasyon payı', 'Escalation allowance', 2, '%', null, null),
   // Teslim sonrası (kapalı modül)
   RF('TS-01', 'Referans fiyatlar', 'Periyodik kontrol', 'Periodic inspection', 15000, 'TL/kontrol', 'TL', 'GENEL'),

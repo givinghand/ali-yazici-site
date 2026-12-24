@@ -71,7 +71,7 @@ export const GRUPLAR = [
   ['TD', 'Test, devreye alma, teslim', 'Testing, commissioning, handover'],
   ['MH', 'Mühendislik ve proje yönetimi', 'Engineering and project management'],
   ['SG', 'Şantiye giderleri', 'Site overheads'],
-  ['FN', 'Finansal kalemler', 'Financial items'],
+  ['FN', 'Finansal ve risk kalemleri', 'Financial and risk items'],
   ['TS', 'Teslim sonrası (opsiyonel modül)', 'After handover (optional module)'],
   ['KD', 'Kapsam dışı işler (isteğe bağlı)', 'Out-of-scope works (optional)'],
 ];
@@ -261,6 +261,8 @@ export const KALEMLER = [
   { k: 'MH-05', g: 'MH', ad: 'Süpervizörlük', en: 'Supervision', b: 'kişi-ay', f: 'Süpervizör × çelik montaj süresi', fe: 'Supervisors × steel erection duration', x: [XA('kisi', 'Süpervizör', 'Supervisors', 'kişi')], q: (g) => g('x.kisi') * ay(g), pb: 'EUR' },
   { k: 'MH-06', g: 'MH', yeni: 1, ad: 'Yapı ruhsatı, yapı denetim ve harçlar (rack-clad)', en: 'Building permit, inspection and fees (rack-clad)', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
 
+  { k: 'MH-07', g: 'MH', yeni: 1, off: 1, ad: 'Merkez ofis genel gider payı', en: 'Head office overhead share', b: '€', f: 'Kâr oranınız genel gideri zaten içeriyorsa açmayın', fe: 'Leave off if your margin already covers overhead', oran: FN_TABAN, pb: '%' },
+
   // 4.6 Şantiye giderleri
   { k: 'SG-01', g: 'SG', ad: 'Koğuş ve konaklama', en: 'Dormitory and lodging', b: 'kişi-gün', f: 'Çelikçi + vinç ve forklift operatörü fiili kişi-günü', fe: 'Actual person-days of erectors + crane and forklift operators', q: (g) => g('d.adamGun') + g('d.opAG') + g('d.forkOpAG'), lib: 'L.konak', pb: 'TL' },
   { k: 'SG-02', g: 'SG', ad: 'Personel yemeği', en: 'Staff meals', b: 'kişi-gün', f: 'Çelik montaj ekipleri + destek kadrosu fiili kişi-günü (mesai çarpanı hariç)', fe: 'Actual person-days of crews + support staff (no overtime factor)', q: (g) => g('d.adamGun') + g('d.destekAG'), lib: 'L.yemek', pb: 'TL' },
@@ -286,12 +288,17 @@ export const KALEMLER = [
     ['FN-01', 'Teminat mektupları', 'Bank guarantees'],
     ['FN-02', 'CAR / EAR sigortası', 'CAR / EAR insurance'],
     ['FN-03', 'Finansman maliyeti', 'Financing cost'],
-    ['FN-04', 'Kur riski', 'Currency risk'],
-    ['FN-05', 'Garanti karşılığı', 'Warranty provision'],
-    ['FN-06', 'Beklenmeyen giderler', 'Contingency'],
+    ['FN-14', 'Akreditif ve banka masrafları', 'Letter of credit and bank charges', 1, null, { off: 1, f: 'İthal ekipman akreditifle alınıyorsa açın', fe: 'Switch on if imported equipment is bought under a letter of credit' }],
     ['FN-07', 'Damga vergisi (sözleşme)', 'Stamp duty (contract)', 1, 'N.damga'],
+    ['FN-05', 'Garanti karşılığı', 'Warranty provision'],
+    ['FN-04', 'Kur riski', 'Currency risk'],
     ['FN-08', 'Fiyat artışı (eskalasyon) payı', 'Price escalation allowance', 1],
-  ].map(([k, ad, en, yeni, lib]) => ({ k, g: 'FN', yeni, lib, ad, en, b: '€', f: '', fe: '', oran: FN_TABAN, pb: '%', ...(['FN-01', 'FN-03', 'FN-08'].includes(k) ? { cfLib: (g) => g('d.sureK') } : {}) })),
+    ['FN-10', 'Tasarım değişikliği ve metraj artışı', 'Design changes and quantity growth', 1],
+    ['FN-11', 'Hatalı imalat ve yeniden işleme', 'Fabrication defects and rework', 1],
+    ['FN-12', 'Hava, vinç ve bekleme kaynaklı gecikme', 'Delay from weather, cranes and waiting', 1],
+    ['FN-13', 'Tedarik ve sevkiyat gecikmesi', 'Supply and delivery delay', 1],
+    ['FN-06', 'Diğer beklenmeyen giderler', 'Other contingencies', 0, null, { f: 'Yukarıda adı geçmeyen küçük riskler', fe: 'Minor risks not named above' }],
+  ].map(([k, ad, en, yeni, lib, ek]) => ({ k, g: 'FN', yeni, lib, ad, en, b: '€', f: '', fe: '', oran: FN_TABAN, pb: '%', ...ek, ...(['FN-01', 'FN-03', 'FN-08'].includes(k) ? { cfLib: (g) => g('d.sureK') } : {}) })),
   { k: 'FN-09', g: 'FN', yeni: 1, off: 1, lib: 'N.durus', kesinti: 1, ad: 'Taşeron kaynaklı duruş kesintisi', en: 'Subcontractor-caused stoppage deduction', b: '€', f: 'Oranı artı da eksi de yazsanız bedelden düşülür', fe: 'Always deducted, whether the rate is typed as plus or minus', oran: ['MO', 'VE', 'SG'], pb: '%' },
 
   // 4.15 Teslim sonrası
@@ -302,6 +309,21 @@ export const KALEMLER = [
 // Kapsam dışı işler kendi kodlarını korur (disiplin ve fiyat kartı aynı kalır), en alttaki KD grubunda kapalı başlar
 for (const r of KALEMLER) if (KAPSAM_DISI.includes(r.k)) { r.disGrup = r.g; r.g = 'KD'; r.off = 1; r.dis = 1; if (!r.not) { r.not = DIS_NOT[0]; r.note = DIS_NOT[1]; } }
 const ROW = Object.fromEntries(KALEMLER.map((r) => [r.k, r]));
+
+// ------------------------------------------------------------------ Bütçe yapısı (PMBOK Guide 8. baskı, Finans alanı)
+// Maliyet tahminleri + risk payı (contingency reserve) = maliyet temel çizgisi; temel çizgi + yönetim rezervi = proje bütçesi.
+// Her kalem tek bir kategoridedir; kategoriler toplamı her zaman toplam maliyete eşittir.
+export const BUTCE = [
+  ['dogrudan', 'Doğrudan iş maliyeti', 'Direct works', 'malzeme, işçilik, ekipman, nakliye, otomasyon', 'materials, labour, equipment, freight, automation'],
+  ['surec', 'Süreç ve yönetim maliyeti', 'Process and management', 'mühendislik, proje yönetimi, şantiye giderleri', 'engineering, project management, site overheads'],
+  ['kalite', 'Kalite, teslim ve garanti', 'Quality, handover and warranty', 'testler, devreye alma, eğitim, garanti karşılığı', 'tests, commissioning, training, warranty provision'],
+  ['finansal', 'Finansal maliyet', 'Financial costs', 'teminat, sigorta, finansman, damga vergisi', 'guarantees, insurance, financing, stamp duty'],
+  ['dis', 'Kapsam dışı işler', 'Out-of-scope works', 'açtığınız ek işler', 'extra works you switched on'],
+  ['risk', 'Risk payı', 'Contingency reserve', 'adı konmuş riskler: kur, fiyat artışı, tasarım, imalat, gecikme', 'identified risks: currency, escalation, design, fabrication, delay'],
+];
+export const RISK_KOD = ['FN-04', 'FN-08', 'FN-10', 'FN-11', 'FN-12', 'FN-13', 'FN-06'];
+export const butceKat = (r) => (RISK_KOD.includes(r.k) ? 'risk' : r.k === 'FN-05' ? 'kalite' : r.k === 'FN-09' ? 'dogrudan'
+  : { FN: 'finansal', MH: 'surec', SG: 'surec', TD: 'kalite', TS: 'kalite', KD: 'dis' }[r.g] || 'dogrudan');
 
 // ------------------------------------------------------------------ Yüzde kalemlerinin matrahı
 // Hesap ve ekrandaki açıklama aynı kod listesinden (r.taban) türer. Yüzde kalemleri birbirinin matrahına girmez.
@@ -436,7 +458,7 @@ export const bosDurum = () => ({
   bolge: { tip: 'ozel', baz: '' },
   proje: { ad: '', ...Object.fromEntries(PROJE_SEC.map((r) => [r[0], ''])), ...Object.fromEntries(PROJE.map((r) => [r[0], null])) },
   kur: { eurTl: null, usdTl: null, tarih: '', kaynak: '' },
-  kar: null, kdv: null,
+  kar: null, kdv: null, rezerv: null,
   satir: Object.fromEntries(KALEMLER.map((r) => [r.k, { on: !r.off, bf: null, pb: r.oran ? '%' : r.pb, dr: K, kay: '', tar: '', not: '', mq: null, gr: null, x: Object.fromEntries((r.x || []).map((x) => [x[0], x[4] === 'sel' ? x[5][0][0] : null])) }])),
 });
 
@@ -797,6 +819,18 @@ export function hesapla(S, X = null) {
   const teklif = maliyet + (kar || 0);
   const kdv = kdvOk ? (teklif * S.kdv) / 100 : null;
   const teklifKdv = teklif + (kdv || 0);
+  // Yönetim rezervi maliyete ve teklife girmez; proje bütçesinde ayrı gösterilir
+  const rezOran = isN(S.rezerv) ? S.rezerv : LIB ? KABUL_MAP['N.rezerv'].deger : null;
+  const rezOk = isN(rezOran) && rezOran >= 0 && rezOran <= KAR_UST;
+  function butce() {
+    const kat = BUTCE.map(([id, tr, en, atr, aen]) => {
+      const rs = satirlar.filter((x) => x.aktif && butceKat(x.r) === id);
+      const tutar = sumOf(rs.filter((x) => isN(x.tutar)).map((x) => x.tutar));
+      return { id, tr, en, atr, aen, kodlar: rs.map((x) => x.kod), tutar, pay: maliyet > 0 ? tutar / maliyet : null };
+    });
+    const risk = kat.find((k) => k.id === 'risk').tutar, rezerv = rezOk ? (maliyet * rezOran) / 100 : null;
+    return { kat, ongorulen: maliyet - risk, risk, temel: maliyet, rezervOran: rezOk ? rezOran : null, rezervRef: !isN(S.rezerv) && rezOk, rezerv, butce: maliyet + (rezerv || 0) };
+  }
   const cev = (v) => ({ eur: v, tl: eurTl && isN(v) ? v * eurTl : null, usd: eurTl && usdTl && isN(v) ? (v * eurTl) / usdTl : null });
   const durumSay = (d) => verili.filter((x) => x.durum === d).length;
   const durumTutar = (d) => sumOf(verili.filter((x) => x.durum === d).map((x) => x.tutar));
@@ -819,6 +853,7 @@ export function hesapla(S, X = null) {
     if (isN(S.kdv) && S.kdv < 0) ek('kdv', `KDV oranı eksi olamaz (%${f(S.kdv, 2)}).`, `The VAT rate cannot be negative (${fe(S.kdv, 2)}%).`);
     if (isN(S.kar) && S.kar > KAR_UST) ek('kar', `Kâr oranı %${f(S.kar, 2)} olağan üst sınırın (%${f(KAR_UST)}) üstünde; yazım hatası sayıldı, teklife katılmadı.`, `A ${fe(S.kar, 2)}% markup is above the usual limit (${fe(KAR_UST)}%); treated as a typo and left out of the bid.`);
     if (isN(S.kdv) && S.kdv > KDV_UST) ek('kdv', `KDV oranı %${f(S.kdv, 2)} olağan üst sınırın (%${f(KDV_UST)}) üstünde; teklife katılmadı.`, `A ${fe(S.kdv, 2)}% VAT rate is above the usual limit (${fe(KDV_UST)}%); left out of the bid.`);
+    if (isN(S.rezerv) && !rezOk) ek('rezerv', `Yönetim rezervi oranı %${f(S.rezerv, 2)}, 0 ile ${f(KAR_UST)} arasında olmalı; bütçeye katılmadı.`, `The management reserve rate of ${fe(S.rezerv, 2)}% must be between 0 and ${fe(KAR_UST)}; left out of the budget.`);
     const neg = satirlar.filter((x) => x.negatif).map((x) => x.kod);
     if (neg.length) ek('negatif', `Eksi miktar ya da birim fiyat geçersiz, boş sayıldı: ${neg.join(', ')}. İndirim için FN-09 ya da kâr oranını kullanın.`, `Negative quantities or unit prices are invalid and treated as blank: ${neg.join(', ')}. Use FN-09 or the margin for discounts.`);
     if (KR.tarih && Date.parse(KR.tarih) > Date.now() + 864e5) ek('kur', `Kur tarihi (${KR.tarih}) ileri bir tarih; yayımlanmış bir kur girin.`, `The FX date (${KR.tarih}) is in the future; enter a published rate.`);
@@ -907,7 +942,8 @@ export function hesapla(S, X = null) {
     const sv = (k) => { const v = g(k); return isN(v) && v > 0 ? v : null; };
     const gr = (k) => KALEMLER.filter((r) => r.g === k).map((r) => r.k);
     const rq = (k) => { const x = satirlar.find((y) => y.kod === k); return x?.aktif && isN(x.miktar) ? x.miktar : null; };
-    const fn = satirlar.find((x) => x.kod === 'FN-01');
+    const fnK = (id) => KALEMLER.filter((r) => r.g === 'FN' && butceKat(r) === id).map((r) => r.k);
+    const matrah = sumOf(verili.filter((x) => !x.r.oran && x.grup !== 'TS').map((x) => x.tutar)) || null;
     const L = [
       ['celik', 'Çelik malzeme (raf ve taşıyıcı)', 'Steel material (racking and structure)', gr('ST'), P.tonaj, 'ton'],
       ['montaj', 'Çelik montaj işçiliği (yevmiye, SGK, vergi)', 'Steel erection labour (wages, social security, tax)', gr('MO'), sv('d.adamGun'), 'kişi-gün'],
@@ -922,23 +958,29 @@ export function hesapla(S, X = null) {
       ['elektrik', 'Elektrik ve makine ön hazırlığı', 'Electrical and machine preparation', gr('EL'), P.koridor, 'koridor'],
       ['yazilim', 'Yazılım ve kontrol (WMS, WCS, PLC)', 'Software and controls (WMS, WCS, PLC)', gr('YZ'), P.koridor, 'koridor'],
       ['test', 'Test, devreye alma, teslim', 'Testing, commissioning, handover', gr('TD'), P.koridor, 'koridor'],
-      ['muh', 'Mühendislik ve proje yönetimi', 'Engineering and project management', gr('MH'), sv(p('projeSure')), 'ay'],
+      ['muh', 'Mühendislik ve proje yönetimi', 'Engineering and project management', gr('MH').filter((k) => k !== 'MH-07'), sv(p('projeSure')), 'ay'],
+      ['merkez', ROW['MH-07'].ad, ROW['MH-07'].en, ['MH-07'], matrah, '€'],
       ['santiye', 'Şantiye giderleri', 'Site overheads', gr('SG'), sv(p('sure')), 'ay'],
-      ['finans', 'Finansal kalemler (teminat, sigorta, risk)', 'Financial items (guarantees, insurance, risk)', gr('FN'), fn && isN(fn.miktar) ? fn.miktar : null, '€'],
+      ['finans', 'Teminat, sigorta, finansman, damga vergisi', 'Guarantees, insurance, financing, stamp duty', fnK('finansal'), matrah, '€'],
+      ['garanti', ROW['FN-05'].ad, ROW['FN-05'].en, ['FN-05'], matrah, '€'],
+      ['kesinti', ROW['FN-09'].ad, ROW['FN-09'].en, ['FN-09'], rq('FN-09'), '€'],
+      ...RISK_KOD.map((k) => [k, ROW[k].ad, ROW[k].en, [k], matrah, '€']),
       ['ts', 'Teslim sonrası', 'After handover', gr('TS'), null, ''],
     ];
     // Kapsam dışı işler tek tek, en altta; açılıp kapatılabilsin diye kapalı olanlar da listede kalır
     for (const r of KALEMLER.filter((x) => x.g === 'KD')) L.push([r.k, r.ad, r.en, [r.k], rq(r.k), ROW[r.k].b === 'paket' ? '' : ROW[r.k].b, 1]);
+    // Satırlar bütçe kategorisine göre dizilir; kapsam dışı işler en altta kalır
+    const KSIRA = { dogrudan: 0, surec: 1, kalite: 2, finansal: 3, risk: 4, dis: 5 };
     return L.map(([id, tr, en, kodlar, mk, birim, dis]) => {
       const hepsi = satirlar.filter((x) => kodlar.includes(x.kod));
       if (!hepsi.length) return null;
       const rs = hepsi.filter((x) => x.aktif);
-      if (!rs.length && !dis && id !== 'ts' && !kodlar.some((k) => beklenen(P.depoTipi, k))) return null;
-      if (!rs.length) return { id, tr, en, kodlar: hepsi.map((x) => x.kod), grup: hepsi[0].grup, aktif: false, dis: !!dis, miktar: null, birim, birimFiyat: null, tutar: null, eksik: 0 };
+      if (!rs.length && !dis && id !== 'ts' && id !== 'merkez' && !kodlar.some((k) => beklenen(P.depoTipi, k))) return null;
+      if (!rs.length) return { id, kat: butceKat(hepsi[0].r), tr, en, kodlar: hepsi.map((x) => x.kod), grup: hepsi[0].grup, aktif: false, dis: !!dis, miktar: null, birim, birimFiyat: null, tutar: null, eksik: 0 };
       const v = rs.filter((x) => isN(x.tutar)), t = sumOf(v.map((x) => x.tutar));
       const m = isN(mk) && mk > 0 ? mk : null;
-      return { id, tr, en, kodlar: hepsi.map((x) => x.kod), grup: rs[0].grup, aktif: true, dis: !!dis, miktar: m, birim, birimFiyat: m && v.length ? (birim === '€' ? (t / m) * 100 : t / m) : null, tutar: v.length ? t : null, eksik: rs.length - v.length };
-    }).filter(Boolean);
+      return { id, kat: butceKat(hepsi[0].r), tr, en, kodlar: hepsi.map((x) => x.kod), grup: rs[0].grup, aktif: true, dis: !!dis, miktar: m, birim, birimFiyat: m && v.length ? (birim === '€' ? (t / m) * 100 : t / m) : null, tutar: v.length ? t : null, eksik: rs.length - v.length };
+    }).filter(Boolean).sort((a, b) => KSIRA[a.kat] - KSIRA[b.kat]);
   }
   // Kesin teklif kilidi: eksik kalem, eksik kur ya da depo tipinin kritik paketi fiyatsızsa sonuç kısmi sayılır
   const KRITIK = { palet: ['ST-01', 'MO-01', 'MK-01'], konv: ['ST-01', 'MO-01'], shuttle: ['ST-01', 'MK-09', 'MK-05'], kutu: ['ST-01', 'MK-09'] };
@@ -981,6 +1023,7 @@ export function hesapla(S, X = null) {
     marj: kar !== null && teklif > 0 ? kar / teklif : null,
     bant: bant(),
     kirilim: kirilim(),
+    butce: butce(),
     kilit: kilit(),
     yerlesim: Y,
     turetilenProje: turP,

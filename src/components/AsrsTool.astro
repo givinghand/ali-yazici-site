@@ -5,7 +5,7 @@ import Crumbs from './Crumbs.astro';
 import PageStage from './PageStage.astro';
 import ToolInfo from './ToolInfo.astro';
 import Fx from './AsrsFx.astro';
-import { PROJE, PROJE_SEC, ZORUNLU, GRUPLAR, KALEMLER, PB, SURUM, bosDurum, etkiHaritasi, ETKI_GOSTERGE, BOLGE_TIP, BOLGE_KAYNAK, UCRET, bolgeEndeks } from '../lib/asrs-motor.js';
+import { PROJE, PROJE_SEC, ZORUNLU, GRUPLAR, KALEMLER, PB, SURUM, bosDurum, etkiHaritasi, ETKI_GOSTERGE, BOLGE_TIP, BOLGE_KAYNAK, UCRET, bolgeEndeks, BUTCE, butceKat } from '../lib/asrs-motor.js';
 import { KABULLER, ENDEKS_AD, REFERANS } from '../data/asrs-kabuller.js';
 import { ILLER, PROJ } from '../data/tr-iller.js';
 import { href } from '../i18n';
@@ -66,6 +66,7 @@ const KAYNAKCA: { g: string; ad: string; en: string; url?: string; kul: string; 
   { g: 'std', ad: 'EN 15620: Ayarlanabilir palet rafı, toleranslar, deformasyonlar ve boşluklar', en: 'EN 15620: Adjustable pallet racking, tolerances, deformations and clearances', url: 'https://knowledge.bsigroup.com/', kul: 'Tolerans ölçümü ve yük testi (TD-07), zemin düzlüğü', kule: 'Tolerance survey and load test (TD-07), floor flatness' },
   { g: 'std', ad: 'EN 528: Raylı istif makineleri (SRM), güvenlik', en: 'EN 528: Rail dependent storage and retrieval equipment, safety', url: 'https://knowledge.bsigroup.com/', kul: 'İstif makinesi, ray ve bakım alanı kalemleri', kule: 'Stacker crane, rail and maintenance area items' },
   { g: 'std', ad: 'FEM 9.851: Otomatik depo sistemlerinde performans verileri ve çevrim süreleri', en: 'FEM 9.851: Performance data of S/R machines, cycle times', url: 'https://www.fem-eur.com/', kul: 'Koridor, istif makinesi sayısı ve kapasite kontrolleri', kule: 'Aisle, stacker crane count and capacity checks' },
+  { g: 'std', ad: 'PMI, PMBOK Guide, 8. baskı (2025): Finans performans alanı', en: 'PMI, PMBOK Guide, 8th edition (2025): Finance performance domain', url: 'https://www.pmi.org/standards/pmbok', kul: 'Proje bütçesi: maliyet tahmini, risk payı, maliyet temel çizgisi, yönetim rezervi', kule: 'Project budget: cost estimates, contingency reserve, cost baseline, management reserve' },
   { g: 'std', ad: 'TBDY 2018: Türkiye Bina Deprem Yönetmeliği (AFAD deprem tehlike haritası, Ss)', en: 'TBDY 2018: Turkish Building Earthquake Code (AFAD hazard map, Ss)', url: 'https://tdth.afad.gov.tr/', kul: 'Deprem girdisi (Ss) ve deprem modülü uyarısı', kule: 'Seismic input (Ss) and seismic module check' },
   { g: 'ref', ad: 'Referans proje: saha maliyet icmali ve günlük puantaj derlemesi (U), fiyatlandırma modeli (M), anonim kalibrasyon seti', en: 'Reference project: compiled site cost summary and daily timesheets (U), pricing model (M), anonymised calibration set', kul: 'Verimlilik, ekip payları, oranlar ve referans birim fiyatlar', kule: 'Productivities, crew shares, ratios and reference unit prices' },
   { g: 'ref', ad: 'Piyasa araştırması ve benzer proje teklifleri, Aralık 2026', en: 'Market survey and comparable project quotes, December 2026', kul: 'Durumu VARSAYIM olan referans fiyatlar', kule: 'Reference prices marked ASSUMED' },
@@ -164,6 +165,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         <div class="row kur-oto"><span>{T("Kur (TCMB)", "FX rate (CBRT)")}<Fx fx={fxVeri('kur')} en={en} /></span><span class="kur-v" id="kur-bilgi">{T("yükleniyor…", "loading…")}</span></div>
         <input name="k:eurTl" type="hidden" /><input name="k:usdTl" type="hidden" /><input name="k:tarih" type="hidden" /><input name="k:kaynak" type="hidden" />
         <label class="row"><span>{T("Kâr oranı", "Margin")}</span><span class="in"><input name="kar" type="text" inputmode="decimal" placeholder={T("girilmedi", "not entered")} /><em>%</em></span></label>
+        <label class="row"><span>{T("Yönetim rezervi", "Management reserve")}<small>{T("Adı konmamış riskler için. Yalnız proje bütçesinde görünür; maliyete ve teklife girmez.", "For risks nobody has named yet. Shown only in the project budget; not part of the cost or the bid.")}</small></span><span class="in"><input name="rezerv" type="text" inputmode="decimal" placeholder={T("girilmedi", "not entered")} /><em>%</em></span></label>
         <label class="row"><span>{T("KDV oranı", "VAT rate")}</span><span class="in"><input name="kdv" type="text" inputmode="decimal" placeholder={T("girilmedi", "not entered")} /><em>%</em></span></label>
       </fieldset>
 
@@ -198,7 +200,10 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
           <details class="gd"><summary>{KALEMLER.filter((r) => r.g === gk).length} {T('kalemi göster ve düzenle', 'items: show and edit')}</summary>
           {KALEMLER.filter((r) => r.g === gk).map((r) => {
             const st = (B0.satir as any)[r.k];
-            return (
+            const kat = gk === 'FN' && r.k !== 'FN-09' ? butceKat(r) : '', once = kat && KALEMLER.filter((x) => x.g === gk && butceKat(x) === kat)[0].k === r.k && BUTCE.find((b) => b[0] === kat);
+            return (<Fragment>
+              {r.k === 'FN-09' && <p class="kl-h"><b>{T('Kesinti', 'Deduction')}</b></p>}
+              {once && <p class="kl-h"><b>{en ? once[2] : once[1]}</b> {en ? once[4] : once[3]}</p>}
               <div class={`kl${r.off ? ' off' : ''}`} data-kod={r.k} id={`k-${r.k}`}>
                 <label class="sw mini" title={T('Kapsamda', 'In scope')}><input type="checkbox" name={`${r.k}:on`} checked={!r.off} aria-label={`${r.k} ${en ? r.en : r.ad}: ${T('kapsamda', 'in scope')}`} /><i class="switch" aria-hidden="true"></i></label>
                 <button class="kl-ac" type="button" aria-expanded="false" aria-controls={`kb-${r.k}`}><code>{r.k}</code><b>{en ? r.en : r.ad}{r.yeni ? <span class="chip new">{T('YENİ', 'NEW')}</span> : null}</b></button>
@@ -245,7 +250,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
                   <button class="kl-kap" type="button">{T('Ayrıntıyı kapat', 'Close details')}</button>
                 </div>
               </div>
-            );
+            </Fragment>);
           })}
           </details>
         </fieldset>
@@ -302,7 +307,10 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       </div>
       <p class="dim kpi-n"><small>{T('Tutar yalnız girilen ana parametrelerle hesaplanır; yerleşim satırı bu değerlerin birbirine uyup uymadığını gösterir.', 'The amount uses only the main parameters you enter; the layout line shows whether they are consistent with each other.')}</small></p>
 
-      <h3 id="oz-dagilim">{T("Gruplara göre dağılım", "Cost by group")} <small class="muted">{T("verili kalemler", "priced items")}</small></h3>
+      <h3 id="oz-dagilim">{T("Proje bütçesi", "Project budget")} <small class="muted">{T("PMBOK 8 maliyet yapısıyla", "in the PMBOK 8 cost structure")}</small></h3>
+      <div class="btc" id="btc"></div>
+
+      <h3>{T("Gruplara göre dağılım", "Cost by group")} <small class="muted">{T("verili kalemler", "priced items")}</small></h3>
       <div class="cats" id="cats">
         {GRUPLAR.map(([k, ad, e]) => (
           <div class="cat" data-c={k}><span class="cn"><code>{k}</code> {en ? e : ad}</span><span class="t"><i></i></span><span class="cv"><b>—</b><small>—</small></span></div>
@@ -720,6 +728,22 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .kpi b { font: 800 19px/1.15 var(--display); font-stretch: 110%; font-variant-numeric: tabular-nums; color: var(--num) }
   .kpi b.val-bad { color: var(--bad); font: 600 13px var(--mono) }
   .out h3 { font-size: 18px; margin: 24px 0 12px } .out h3 small { font: 400 13px var(--body); margin-left: 6px }
+  .kl-h { margin: 18px 0 2px; font-size: 14px; color: var(--ink-2) } .kl-h b { color: var(--ink); margin-right: 6px }
+  .btc { border: 1px solid var(--rule); font-size: 14px }
+  .btc :global(.b-bar) { display: flex; gap: 2px; height: 12px; margin: 12px 12px 4px }
+  .btc :global(.b-bar i) { flex: 0 0 auto; min-width: 2px; background: var(--c) }
+  .btc :global(.k-dogrudan) { --c: var(--ink) } .btc :global(.k-surec) { --c: var(--acc) } .btc :global(.k-kalite) { --c: #2c9b62 } .btc :global(.k-finansal) { --c: #7688ad } .btc :global(.k-dis) { --c: var(--ink-2) } .btc :global(.k-risk) { --c: #e2b100 } .btc :global(.k-rezerv) { --c: repeating-linear-gradient(135deg, #e2b100 0 3px, transparent 3px 6px) }
+  .btc .dim, .btc :global(.b-bos) { margin: 12px }
+  .btc :global(.b-r) { display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: 1px 10px; align-items: baseline; padding: 8px 12px; border-bottom: 1px solid var(--rule) }
+  .btc :global(.b-r::before) { content: ''; width: 10px; height: 10px; border-radius: 2px; background: var(--c, transparent) }
+  .btc :global(.b-r small) { grid-column: 2 / -1; font-size: 12.5px; line-height: 1.4; color: var(--ink-2) }
+  .btc :global(.b-r span:last-of-type) { text-align: right; white-space: nowrap; font: 500 13.5px var(--mono); font-variant-numeric: tabular-nums }
+  .btc :global(.b-r em) { font-style: normal; color: var(--ink-2); margin-left: 8px }
+  .btc :global(.b-h) { grid-template-columns: minmax(0, 1fr) auto; background: var(--paper-2); font-weight: 700 }
+  .btc :global(.b-h::before) { content: none } .btc :global(.b-h small) { grid-column: 1 / -1; font-weight: 400 }
+  .btc :global(.b-h span:last-of-type) { font-weight: 700; color: var(--num) }
+  .btc :global(.b-t) { border-top: 2px solid var(--ink) } .btc :global(.b-r:last-child) { border-bottom: 0 }
+  .btc :global(.b-r > *) { min-width: 0 }
   .cats { display: grid; gap: 10px }
   .cat { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 12px; font-size: 13.5px }
   .cat code { font: 600 11px var(--mono); color: var(--acc-ink) }
@@ -764,6 +788,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .krl :global(td:first-child small) { padding-left: 40px }
   .krl :global(tr.off td) { color: var(--ink-2) } .krl :global(tr.off td.t) { color: var(--ink-2); font-weight: 400 } .krl :global(tr.off td:first-child b) { opacity: .7 }
   .krl :global(tr.krl-h) { display: block; background: var(--paper-2); border-top: 2px solid var(--ink) } .krl :global(tr.krl-h td) { display: block; text-align: left; font-family: var(--body); white-space: normal } .krl :global(tr.krl-h small) { padding-left: 0 !important; color: var(--ink-2) !important; font: 400 12.5px var(--body) !important }
+  .krl :global(tr.krl-h b) { display: flex; justify-content: space-between; gap: 12px } .krl :global(tr.krl-h b span) { font: 600 13.5px var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap }
   .krl tfoot tr { border: 0; border-top: 2px solid var(--ink) }
   .fin { margin-top: 14px; display: grid; gap: 10px }
   .fin :global(.fin-pay) { display: flex; gap: 3px; border-radius: 6px; overflow: hidden }
@@ -914,7 +939,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       S.fin = Object.fromEntries(['tufe', 'kur', 'eurEnf', 'usdEnf', 'usdEur'].map((k) => [k, parse(el(`fn:${k}`)!.value)]));
       S.geri = { tas: parse(el('g:tas')!.value), gid: parse(el('g:gid')!.value), alt: parse(el('g:alt')!.value) };
       S.kapsam = kapsam;
-      S.kar = parse(el('kar')!.value); S.kdv = parse(el('kdv')!.value);
+      S.kar = parse(el('kar')!.value); S.kdv = parse(el('kdv')!.value); S.rezerv = parse(el('rezerv')!.value);
       for (const r of KALEMLER as any[]) {
         const s = S.satir[r.k];
         s.on = el(`${r.k}:on`)!.checked;
@@ -931,7 +956,10 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       return S;
     }
     function write(S: any) {
-      const B = bosDurum();
+      const B: any = bosDurum();
+      // Eski kayıt: beklenmeyen gider tek kalemdeyken elle fiyatlandıysa ya da kapatıldıysa yeni alt riskler kapalı gelir, iki kez sayılmaz
+      const e06 = S.satir?.['FN-06'];
+      if (e06 && !S.satir['FN-10'] && (isN(e06.bf) || !e06.on)) for (const k of ['FN-10', 'FN-11', 'FN-12', 'FN-13']) B.satir[k].on = false;
       S = { ...B, ...S, proje: { ...B.proje, ...S.proje }, kur: { ...B.kur, ...S.kur }, satir: { ...B.satir, ...S.satir } };
       lok = S.lok || { proje: null };
       el('bolge:tip')!.value = S.bolge?.tip || 'ozel';
@@ -944,7 +972,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       for (const k of ['tufe', 'kur', 'eurEnf', 'usdEnf', 'usdEur']) el(`fn:${k}`)!.value = numStr(S.fin?.[k]);
       el('g:tas')!.value = numStr(S.geri?.tas); el('g:gid')!.value = numStr(S.geri?.gid); el('g:alt')!.value = numStr(S.geri?.alt);
       kapsam = S.kapsam?.tip === (S.proje.depoTipi || '') ? S.kapsam : { tip: S.proje.depoTipi || '', baz: S.proje.depoTipi || '', karar: '' };
-      el('kar')!.value = numStr(S.kar); el('kdv')!.value = numStr(S.kdv);
+      el('kar')!.value = numStr(S.kar); el('kdv')!.value = numStr(S.kdv); el('rezerv')!.value = numStr(S.rezerv);
       for (const r of KALEMLER as any[]) {
         const s = { ...(B.satir as any)[r.k], ...S.satir[r.k] };
         el(`${r.k}:on`)!.checked = !!s.on;
@@ -1174,9 +1202,33 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       const KR = R.kirilim as any[];
       const BIR: Record<string, string> = { ton: 't', 'kişi-gün': Tr('kişi-gün', 'person-days'), 'vinç-ay': Tr('vinç-ay', 'crane-months'), 'm²': 'm²', adet: Tr('adet', 'pcs'), m: 'm', koridor: Tr('koridor', 'aisles'), ay: Tr('ay', 'months'), '€': '€' };
       const BIR1: Record<string, string> = EN ? { 'kişi-gün': 'person-day', 'vinç-ay': 'crane-month', adet: 'pc', koridor: 'aisle', ay: 'month' } : {};
-      let disBas = false;
+      const BK2 = R.butce;
+      const bPay = (v: number) => (BK2.butce > 0 ? Math.max(0, v / BK2.butce) * 100 : 0);
+      const bSat = (id: string, ad: string, alt: string, v: number) => `<div class="b-r k-${id}"><span>${ad}</span><span>${eur(v)}<em>${pc(BK2.temel ? (v / BK2.temel) * 100 : 0, 1)}</em></span><small>${alt}</small></div>`;
+      const bBas = (ad: string, alt: string, v: number, son = false) => `<div class="b-r b-h${son ? ' b-t' : ''}"><span>${ad}</span><span>${eur(v)}</span>${alt ? `<small>${alt}</small>` : ''}</div>`;
+      const bKat = BK2.kat.filter((k: any) => k.id !== 'dis' || k.tutar > 0);
+      const bRisk = bKat.find((k: any) => k.id === 'risk');
+      $('#btc').innerHTML = R.hesaplanmadi ? `<p class="dim b-bos">${Tr('Hesap yapılınca görünür.', 'Shown once calculated.')}</p>`
+        : `<div class="b-bar" aria-hidden="true">${[...bKat, { id: 'rezerv', tutar: BK2.rezerv || 0 }].filter((k: any) => k.tutar > 0).map((k: any) => `<i class="k-${k.id}" data-w="${bPay(k.tutar).toFixed(3)}"></i>`).join('')}</div>`
+        + bBas(Tr('Öngörülen maliyetler', 'Foreseen costs'), '', BK2.ongorulen)
+        + bKat.filter((k: any) => k.id !== 'risk').map((k: any) => bSat(k.id, EN ? k.en : k.tr, EN ? k.aen : k.atr, k.tutar)).join('')
+        + bBas(Tr('Öngörülemeyen maliyetler', 'Unforeseen costs'), '', BK2.risk + (BK2.rezerv || 0))
+        + bSat('risk', EN ? bRisk.en : bRisk.tr, `${EN ? bRisk.aen : bRisk.atr}. ${Tr('Toplam maliyetin içinde.', 'Included in the total cost.')}`, bRisk.tutar)
+        + (isN(BK2.rezerv) ? bSat('rezerv', Tr('Yönetim rezervi', 'Management reserve'), `${Tr('Adı konmamış riskler. Maliyete ve teklife girmez.', 'Risks nobody has named yet. Not in the cost or the bid.')}${BK2.rezervRef ? Tr(' Oran referans değerdir, “Kur ve teklif” bölümünde değişir.', ' Reference rate; change it under “FX and bid”.') : ''}`, BK2.rezerv) : '')
+        + bBas(Tr('Maliyet temel çizgisi', 'Cost baseline'), Tr('Öngörülen maliyetler + risk payı = toplam maliyet', 'Foreseen costs + contingency reserve = total cost'), BK2.temel, true)
+        + bBas(Tr('Proje bütçesi', 'Project budget'), Tr('Maliyet temel çizgisi + yönetim rezervi', 'Cost baseline + management reserve'), BK2.butce);
+      $$('#btc [data-w]').forEach((i) => { i.style.width = `calc(${i.dataset.w}% - 2px)`; }); // CSP satır içi stile izin vermez
+      const refRez = BK2.rezervRef;
+      el('rezerv')!.placeholder = refRez ? `${fmt(BK2.rezervOran, 1)} (${Tr('referans', 'reference')})` : Tr('girilmedi', 'not entered');
+      let oncekiKat = '';
       $('#krl tbody').innerHTML = KR.map((k) => {
-        const bas = k.dis && !disBas ? (disBas = true, `<tr class="krl-h"><td colspan="3"><b>${Tr('Kapsam dışı işler', 'Out-of-scope works')}</b><small>${Tr('AS/RS işine ait değil, varsayılan kapalı. Açarsanız toplama eklenir.', 'Not part of the AS/RS package, off by default. Switch on to add to the total.')}</small></td></tr>`) : '';
+        let bas = '';
+        if (k.kat !== oncekiKat) {
+          oncekiKat = k.kat;
+          const kt = BK2.kat.find((x: any) => x.id === k.kat);
+          const alt = k.dis ? Tr('AS/RS işine ait değil, varsayılan kapalı. Açarsanız toplama eklenir.', 'Not part of the AS/RS package, off by default. Switch on to add to the total.') : EN ? kt.aen : kt.atr;
+          bas = `<tr class="krl-h"><td colspan="3"><b>${EN ? kt.en : kt.tr}${kt.tutar ? `<span>${eur(kt.tutar)}</span>` : ''}</b><small>${alt}</small></td></tr>`;
+        }
         const sw = `<label class="ks" title="${Tr('Kapsamda', 'In scope')}"><input type="checkbox" data-kodlar="${k.kodlar.join(',')}"${k.aktif ? ' checked' : ''} aria-label="${(EN ? k.en : k.tr).replace(/"/g, '')}: ${Tr('kapsamda', 'in scope')}" /><i aria-hidden="true"></i></label>`;
         if (!k.aktif) return `${bas}<tr class="off"><td>${sw}<b>${EN ? k.en : k.tr}</b><small>${k.kodlar.length > 3 ? `${k.kodlar[0]} … ${k.kodlar.at(-1)}` : k.kodlar.join(' · ')}</small></td><td></td><td class="t">${Tr('kapalı', 'off')}</td></tr>`;
         const u = BIR[k.birim] ?? k.birim, u1 = BIR1[k.birim] ?? u;
@@ -1552,7 +1604,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       const proje = S.proje.ad || Tr('Adsız proje', 'Untitled project');
       const KRS = Tr('Kırılım', 'Breakdown'), GRS = Tr('Girdiler', 'Inputs');
       const tamMi = C.verili === C.toplam && C.toplam > 0;
-      // Girdiler: 1 başlık, 2 EUR/TL, 3 USD/TL, 4 kâr, 5 KDV, sonra proje faktörleri ve kapsam
+      // Girdiler: 1 başlık, 2 EUR/TL, 3 USD/TL, 4 kâr, 5 KDV, 6 yönetim rezervi, sonra proje faktörleri ve kapsam
       const REFP = new Set(R.referans || []);
       const TU = R.turetilen as any;
       const gr: any[][] = [H(EN ? ['Input', 'Value', 'Unit', 'Origin'] : ['Girdi', 'Değer', 'Birim', 'Geldiği yer']),
@@ -1560,7 +1612,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         [L('USD/TL'), { v: num(S.kur.usdTl), s: XS.hass, g: true }, '₺/$', `${S.kur.kaynak || '—'} · ${S.kur.tarih || '—'}`],
         [L(Tr('Kâr oranı', 'Margin')), { v: S.kar ?? 0, s: XS.num, g: true }, '%', isN(S.kar) ? Tr('kullanıcı', 'user') : Tr('girilmedi', 'not entered')],
         [L(Tr('KDV oranı', 'VAT rate')), { v: S.kdv ?? 0, s: XS.num, g: true }, '%', isN(S.kdv) ? Tr('kullanıcı', 'user') : Tr('girilmedi', 'not entered')],
-        [],
+        [L(Tr('Yönetim rezervi', 'Management reserve')), { v: R.butce.rezervOran ?? 0, s: XS.num, g: true }, '%', isN(S.rezerv) ? Tr('kullanıcı', 'user') : R.butce.rezervRef ? Tr('referans proje', 'reference project') : Tr('girilmedi', 'not entered')],
         [L(Tr('Proje adı', 'Project name')), W(proje)],
         [L(Tr('Lokasyon', 'Location')), W(lok?.proje ? `${lok.proje.il} · ${lok.proje.lat}, ${lok.proje.lon}` : '—')],
         [L(Tr('Bölgesel ücret çarpanı', 'Regional wage factor')), hs(B.aktif ? B.k : 1), '×', B.aktif ? `${B.il} ${fmt(B.iIl, 1)} ÷ 100 · SGK ${BOLGE_KAYNAK.yil}` : Tr('kullanılmıyor', 'not used')],
@@ -1617,6 +1669,12 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         [L(Tr('Teklif durumu', 'Bid status')), W(R.kilit.kesin ? Tr('bütün kalemler fiyatlı', 'all items priced') : `${Tr('kesin teklif değil', 'not a firm bid')}: ${R.kilit.neden.join(', ')}`)],
         ...(R.anaEksik?.length ? [[L(Tr('Eksik ana parametreler', 'Missing main parameters')), W(R.anaEksik.join(', '))]] : []),
         ...(R.yerlesim ? [[L(Tr('Yerleşim kontrolü', 'Layout check')), W(`${R.yerlesim.A} ${Tr('koridor', 'aisles')} · ${R.yerlesim.kat} ${Tr('kat', 'levels')} · ${fmt(R.yerlesim.gozN)} ${Tr('göz', 'bays')}${isN(R.yerlesim.kapasite) ? ` · ${Tr('sığan', 'fits')} ${fmt(R.yerlesim.kapasite)} ${Tr('konum', 'positions')}` : ''}${isN(R.yerlesim.Wgerek) ? ` · ${Tr('gereken en', 'required width')} ${fmt(R.yerlesim.Wgerek, 1)} m` : ''}`)]] : []),
+        [],
+        H([Tr('Proje bütçesi (PMBOK 8 yapısı)', 'Project budget (PMBOK 8 structure)'), Tr('Tutar (EUR)', 'Amount (EUR)'), Tr('Maliyete oranı', 'Ratio to cost'), '']),
+        ...R.butce.kat.filter((k: any) => k.kodlar.length).map((k: any) => [L(k.id === 'risk' ? Tr('Öngörülemeyen: risk payı', 'Unforeseen: contingency reserve') : `${Tr('Öngörülen', 'Foreseen')}: ${EN ? k.en : k.tr}`), m(k.tutar, `SUM(${k.kodlar.map((c: string) => satirNo[c]).sort((a: number, b: number) => a - b).reduce((a: number[][], n: number) => { const l = a.at(-1); if (l && l[1] + 1 === n) l[1] = n; else a.push([n, n]); return a; }, []).map(([a, b]: number[]) => `${KRS}!K${a}:K${b}`).join(',')})`), { v: T.maliyet.eur ? k.tutar / T.maliyet.eur : null, s: XS.pct }]),
+        [{ v: Tr('Maliyet temel çizgisi', 'Cost baseline'), s: XS.totL }, m(R.butce.temel, top)],
+        [L(Tr('Öngörülemeyen: yönetim rezervi', 'Unforeseen: management reserve')), m(R.butce.rezerv ?? 0, `${top}*${GRS}!B6/100`), { v: (R.butce.rezervOran ?? 0) / 100, s: XS.pct }],
+        [{ v: Tr('Proje bütçesi', 'Project budget'), s: XS.totL }, m(R.butce.butce, `${top}*(1+${GRS}!B6/100)`)],
         [],
         H([Tr('Birim maliyet ve süre', 'Unit cost and duration'), Tr('Değer', 'Value'), Tr('Birim', 'Unit'), '']),
         [L(Tr('Çelik tonu başına', 'Per tonne of steel')), nm(R.gosterge.eurTon), '€/t'],

@@ -54,7 +54,7 @@ export const PROJE_SEC = [
 export const DEPO_TIPI = PROJE_SEC[0][3];
 // Ana parametreler: hepsi girilmeden hesap yapılmaz
 // Kat sayısı ana parametredir ama boş bırakılırsa saçaktan bulunur: ⌊(H − raf altı/üstü boşluk) ÷ kat aralığı⌋ (referans proje kapalıyken de)
-export const ZORUNLU = ['depoTipi', 'palet', 'H', 'koridor', 'derinlik', 'L', 'W', 'tonaj', 'ayak'];
+export const ZORUNLU = ['depoTipi', 'H', 'koridor', 'derinlik', 'L', 'W', 'tonaj', 'ayak'];
 
 // ------------------------------------------------------------------ Gruplar
 export const GRUPLAR = [
@@ -73,7 +73,10 @@ export const GRUPLAR = [
   ['SG', 'Şantiye giderleri', 'Site overheads'],
   ['FN', 'Finansal kalemler', 'Financial items'],
   ['TS', 'Teslim sonrası (opsiyonel modül)', 'After handover (optional module)'],
+  ['KD', 'Kapsam dışı işler (isteğe bağlı)', 'Out-of-scope works (optional)'],
 ];
+// AS/RS işine ait olmayan, Türkiye'de ayrı yüklenicinin ya da işverenin yaptığı işler: hesapta tutulur ama varsayılan kapalıdır
+export const KAPSAM_DISI = ['SA-07', 'RC-01', 'RC-02', 'RC-03', 'RC-04', 'RC-05', 'RC-07', 'RC-09', 'EL-01', 'EL-02', 'EL-03', 'EL-04', 'EL-05', 'EL-06', 'EL-07', 'YG-01', 'YG-02', 'YG-03', 'YG-04', 'YG-05'];
 // ------------------------------------------------------------------ Bölgesel ücret endeksi
 // Kaynak: SGK İstatistik Yıllığı, Tablo 1.17 (il bazında prime esas ortalama günlük kazanç). Türkiye sigortalı
 // ağırlıklı ortalaması = 100. Yalnız TL ile fiyatlanan ücret kalemlerine (UCRET) uygulanır; malzeme, ekipman,
@@ -101,6 +104,7 @@ export function bolgeCarpan(S) {
 }
 
 const FN_TABAN = GRUPLAR.map((g) => g[0]).filter((g) => g !== 'FN' && g !== 'TS');
+const DIS_NOT = ['AS/RS işine ait değildir; Türkiye’de ayrı yüklenici ya da işveren yapar. Sözleşmede size verilmişse açın.', 'Not part of the AS/RS package; in Türkiye a separate contractor or the client does it. Switch on if the contract gives it to you.'];
 
 // ------------------------------------------------------------------ Kalemler
 // k kod, g grup, ad/en, b birim, f/fe miktar mantığı, q(get, has, x) miktar, x kaleme özel girdiler, pb önerilen para birimi,
@@ -152,6 +156,7 @@ export const KALEMLER = [
   { k: 'SA-04', g: 'SA', ad: 'Kimyasal ankraj ve tij malzemesi', en: 'Chemical anchor and rod material', b: 'delik', f: 'Delik sayısı', fe: 'Number of holes', q: (g) => g('d.delik'), pb: 'EUR' },
   { k: 'SA-05.1', g: 'SA', ad: 'Grout malzemesi', en: 'Grout material', b: 'ayak', f: 'Ayak sayısı', fe: 'Number of uprights', q: (g) => g(p('ayak')), pb: 'EUR', endeks: '23.5' },
   { k: 'SA-05.2', g: 'SA', off: 1, ad: 'Grout işçiliği', en: 'Grouting labour', b: 'ayak', f: 'Ayak sayısı (MO-04 ekibi grout yapıyorsa kapsam dışı bırakın)', fe: 'Number of uprights (set out of scope if crew MO-04 grouts)', q: (g) => g(p('ayak')), pb: 'TL' },
+  { k: 'SA-07', g: 'SA', yeni: 1, ad: 'Radye temel (beton ve donatı)', en: 'Raft foundation (concrete and reinforcement)', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'TL', endeks: '23.63' },
   { k: 'SA-06', g: 'SA', yeni: 1, ad: 'Zemin etüdü ve plaka yükleme deneyi', en: 'Ground investigation and plate load test', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
 
   // 4.4 Montaj işçiliği: ekip kişi-günü = kişi × (tonaj ÷ ekip verimi); verim girilmezse tonaj × kişi-gün/ton × ekip payı × ölçek (× deprem çarpanı)
@@ -234,7 +239,7 @@ export const KALEMLER = [
 
   // 4.11 Yangın
   { k: 'YG-01', g: 'YG', ad: 'Yangın algılama', en: 'Fire detection', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'EUR' },
-  { k: 'YG-02', g: 'YG', cfLib: (g) => g('d.sprIklim'), ad: 'Raf içi sprinkler', en: 'In-rack sprinklers', b: 'm²·kat', f: 'L × W × sprinkler katı (⌈raf kat sayısı × kat aralığı ÷ sprinkler aralığı⌉)', fe: 'L × W × sprinkler levels (⌈rack levels × level pitch ÷ sprinkler spacing⌉)', q: (g) => taban(g) * g('d.sprKat'), pb: 'EUR' },
+  { k: 'YG-02', g: 'YG', cfLib: (g) => g('d.sprIklim'), ad: 'Raf içi sprinkler', en: 'In-rack sprinklers', b: 'm²·hat', f: 'L × W × sprinkler hattı (⌈raf üst kotu ÷ 10 m⌉, en az 2 hat)', fe: 'L × W × sprinkler lines (⌈top of rack ÷ 10 m⌉, at least 2 lines)', q: (g) => taban(g) * g('d.sprKat'), pb: 'EUR' },
   { k: 'YG-03', g: 'YG', cfLib: (g) => g('d.sprIklim'), ad: 'Tavan ESFR', en: 'Ceiling ESFR', b: 'm²', f: 'L × W', fe: 'L × W', q: taban, pb: 'EUR' },
   { k: 'YG-04', g: 'YG', off: 1, ad: 'Oksijen azaltma sistemi', en: 'Oxygen reduction system', b: 'm³', f: 'L × W × H', fe: 'L × W × H', q: (g) => taban(g) * g(p('H')), pb: 'EUR' },
   { k: 'YG-05', g: 'YG', yeni: 1, ad: 'Yangın suyu deposu ve pompa dairesi', en: 'Fire water tank and pump room', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'TL' },
@@ -294,6 +299,8 @@ export const KALEMLER = [
   { k: 'TS-02', g: 'TS', off: 1, ad: 'Yedek parça paketi', en: 'Spare parts package', b: 'paket', f: 'Paket', fe: 'Lump sum', q: paket, pb: 'EUR' },
   { k: 'TS-03', g: 'TS', off: 1, ad: 'Bakım sözleşmesi (yüklenici maliyeti)', en: 'Maintenance contract (contractor cost)', b: 'yıl', f: 'Sözleşme süresi', fe: 'Contract term', x: [XA('yil', 'Süre', 'Term', 'yıl')], q: (g) => g('x.yil'), pb: 'EUR' },
 ];
+// Kapsam dışı işler kendi kodlarını korur (disiplin ve fiyat kartı aynı kalır), en alttaki KD grubunda kapalı başlar
+for (const r of KALEMLER) if (KAPSAM_DISI.includes(r.k)) { r.disGrup = r.g; r.g = 'KD'; r.off = 1; r.dis = 1; if (!r.not) { r.not = DIS_NOT[0]; r.note = DIS_NOT[1]; } }
 const ROW = Object.fromEntries(KALEMLER.map((r) => [r.k, r]));
 
 // ------------------------------------------------------------------ Yüzde kalemlerinin matrahı
@@ -321,7 +328,7 @@ export const KAPSAM_PROFIL = {
   shuttle: { kapali: [...KABUK, ...RAYLI, 'MK-08'], acik: ['MK-09'], kontrol: ['MK-04', 'MK-05', 'MK-06', 'YZ-02', 'YZ-03'] },
   konvansiyonel: { kapali: [...KABUK, ...RAYLI, 'MK-04', 'MK-05', 'MK-06', 'MK-07', 'MK-08', 'LG-04', 'LG-05', 'EL-08', 'YZ-02', 'YZ-03', 'TD-01', 'TD-02'], acik: [], kontrol: ['YZ-01', 'YZ-04', 'YG-02'] },
 };
-const beklenen = (tip, k) => { const p = KAPSAM_PROFIL[tip || 'rackclad'] || KAPSAM_PROFIL.rackclad; return p.kapali.includes(k) ? false : p.acik.includes(k) ? true : !ROW[k].off; };
+export const beklenen = (tip, k) => { const p = KAPSAM_PROFIL[tip || 'rackclad'] || KAPSAM_PROFIL.rackclad; return p.kapali.includes(k) ? false : p.acik.includes(k) ? true : !ROW[k].off; };
 const elleMi = (s, r) => s.bf != null || s.mq != null || Object.entries(s.x || {}).some(([k, v]) => typeof v === 'number' || ((r.x || []).find((x) => x[0] === k)?.[4] === 'sel' && v && v !== r.x.find((x) => x[0] === k)[5][0][0]));
 // Yeni depo tipine geçerken hangi kalem kapanır, hangisi açılır, hangisi elle girildiği için olduğu gibi kalır
 export function kapsamFarki(S, tip, eskiTip) {
@@ -521,6 +528,16 @@ export function hesapla(S, X = null) {
     const ai = AILE[PU.depoTipi], ka = KABUL_MAP[`G.kat.${ai}`].deger;
     P.kat = Math.max(1, ai === 'palet' || ai === 'konv' ? Math.floor(PU.H / KABUL_MAP['G.katOto'].deger + 1e-9) : Math.floor((PU.H - KABUL_MAP['G.altUst'].deger) / ka + 1e-9)); turP.kat = P.kat; refP.delete('kat');
   }
+  // Kapasite isteğe bağlı: girilmezse yerleşimden (koridor × 2 taraf × derinlik × kat × boydaki palet aralığı × doluluk) bulunur.
+  // Palet rafında standart ve Euro palet aralığının ortası hesaba girer, aralığın kendisi ekranda gösterilir.
+  let paletAralik = null;
+  if (anaDolu('palet')) { P.palet = PU.palet; refP.delete('palet'); }
+  else if (!anaEksik.length) {
+    const Y0 = yerlesim({ ...P, palet: undefined });
+    const v = Y0?.aralik ? Math.round((Y0.aralik.std + Y0.aralik.eur) / 2) : Y0?.kapasite;
+    if (isN(v) && v > 0) { P.palet = v; turP.palet = v; paletAralik = Y0.aralik || { std: v, eur: v }; refP.delete('palet'); }
+    else { delete P.palet; refP.delete('palet'); anaEksik.push('palet'); }
+  } else { delete P.palet; refP.delete('palet'); }
   // İkincil değerler yalnız girilen ana parametrelerden hesaplanır: aks = boy ÷ aks aralığı, sevkiyat hacmi = tonaj × oran
   if (LIB && !anaEksik.length) {
     if (!(isN(PU.aks) && PU.aks > 0)) { P.aks = Math.ceil(P.L / KABUL_MAP['G.aksAra'].deger - 1e-9); turP.aks = P.aks; refP.delete('aks'); }
@@ -670,7 +687,7 @@ export function hesapla(S, X = null) {
       case 'trafoN': v = Math.max(1, Math.ceil(g('d.makine') / libVal('S.trafoMakine', my) - 1e-6)); break;
       case 'yuk': v = isN(P.yuk) && P.yuk > 0 ? P.yuk : libVal(`G.yuk.${AILE[sel('depoTipi')] || 'palet'}`, my); break;
       case 'yukK': v = Math.pow(g('d.yuk') / 1000, libVal('S.konvYukUs', my)); break;
-      case 'sprKat': v = Math.max(1, Math.ceil((g(p('kat')) * libVal(`G.kat.${AILE[sel('depoTipi')] || 'palet'}`, my)) / libVal('C.sprAra', my) - 1e-9)); break;
+      case 'sprKat': v = Math.max(libVal('C.sprMin', my), Math.ceil((g(p('kat')) * libVal(`G.kat.${AILE[sel('depoTipi')] || 'palet'}`, my)) / libVal('C.sprAra', my) - 1e-9)); break;
       case 'sprIklim': v = sel('sicaklik') === 'donuk' ? libVal('S.sprDonuk', my) : 1; break;
       case 'celIklim': v = sel('sicaklik') === 'donuk' ? libVal('S.celikDonuk', my) : 1; break;
       case 'sureK': v = g(p('projeSure')) / libVal('S.sureRef', my); break;
@@ -821,7 +838,7 @@ export function hesapla(S, X = null) {
     // Paket çapraz kontrolü: grup toplamı denetimin parametrik formülünden çok saparsa
     if (isN(P.koridor) && isN(tabanM2)) {
       const A = P.koridor, gt = (k) => gruplar.find((x) => x.kod === k);
-      const formul = { EL: 90000 + A * 42000 + tabanM2 * 8, YZ: 180000 + A * 25000, TD: 45000 + 30000 * A, MH: 180000 + 18 * (P.tonaj || 0) + 18000 * A };
+      const formul = { YZ: 180000 + A * 25000, TD: 45000 + 30000 * A, MH: 180000 + 18 * (P.tonaj || 0) + 18000 * A };
       const sap = KABUL_MAP['U.capraz'].deger;
       for (const [k, v] of Object.entries(formul)) {
         const G = gt(k); if (!G || !G.aktif || G.eksik || !(G.tutar > 0)) continue;
@@ -865,7 +882,7 @@ export function hesapla(S, X = null) {
     let lo = 0, hi = 0, baz = 0;
     for (const x of verili) {
       if (x.r.oran) continue;
-      const [a, b] = x.durum === D ? [1 - kv('B.D'), 1 + kv('B.D')] : x.durum === K ? [1 - kv('B.K'), 1 + kv('B.K')] : [kv(`B.${x.grup}.alt`) ?? 0.8, kv(`B.${x.grup}.ust`) ?? 1.3];
+      const [a, b] = x.durum === D ? [1 - kv('B.D'), 1 + kv('B.D')] : x.durum === K ? [1 - kv('B.K'), 1 + kv('B.K')] : [kv(`B.${x.r.disGrup || x.grup}.alt`) ?? 0.8, kv(`B.${x.r.disGrup || x.grup}.ust`) ?? 1.3];
       lo += x.tutar * a; hi += x.tutar * b; baz += x.tutar;
     }
     const oranli = sumOf(verili.filter((x) => x.r.oran).map((x) => x.tutar));
@@ -884,7 +901,6 @@ export function hesapla(S, X = null) {
     const sv = (k) => { const v = g(k); return isN(v) && v > 0 ? v : null; };
     const gr = (k) => KALEMLER.filter((r) => r.g === k).map((r) => r.k);
     const rq = (k) => { const x = satirlar.find((y) => y.kod === k); return x?.aktif && isN(x.miktar) ? x.miktar : null; };
-    const cepheAlan = isN(tabanM2) && isN(P.H) ? tabanM2 + 2 * (P.L + P.W) * P.H : null;
     const fn = satirlar.find((x) => x.kod === 'FN-01');
     const L = [
       ['celik', 'Çelik malzeme (raf ve taşıyıcı)', 'Steel material (racking and structure)', gr('ST'), P.tonaj, 'ton'],
@@ -892,26 +908,30 @@ export function hesapla(S, X = null) {
       ['vinc', 'Kule vinç ve saha ekipmanı', 'Tower cranes and site equipment', gr('VE'), sv('d.vincAy'), 'vinç-ay'],
       ['lojistik', 'Nakliye ve lojistik', 'Freight and logistics', gr('LG'), P.tonaj, 'ton'],
       ['temel', 'Temel ve saha altyapısı', 'Foundation and site works', gr('SA'), tabanM2, 'm²'],
-      ['kabuk', 'Bina kabuğu (çatı, cephe, kapı)', 'Building envelope (roof, walls, doors)', gr('RC'), cepheAlan, 'm²'],
+      ['kabuk', 'Kapı ve yükleme rampaları', 'Doors and loading docks', gr('RC'), null, ''],
       ['srm', 'İstif makinesi (SRM)', 'Stacker cranes (SRM)', ['MK-01'], rq('MK-01'), 'adet'],
       ['mekik', 'Mekik / mini-load makinesi', 'Shuttle / mini-load machines', ['MK-09'], rq('MK-09'), 'adet'],
       ['ray', 'Ray ve busbar', 'Rails and busbar', ['MK-02', 'MK-02.1', 'MK-03'], sv('d.korUzun'), 'm'],
       ['konveyor', 'Konveyör, transfer, P&D, kontur, bakım alanı', 'Conveyors, transfer, P&D, profile check, maintenance area', ['MK-04', 'MK-05', 'MK-06', 'MK-07', 'MK-08'], P.koridor, 'koridor'],
-      ['elektrik', 'Elektrik', 'Electrical', gr('EL'), P.koridor, 'koridor'],
+      ['elektrik', 'Elektrik ve makine ön hazırlığı', 'Electrical and machine preparation', gr('EL'), P.koridor, 'koridor'],
       ['yazilim', 'Yazılım ve kontrol (WMS, WCS, PLC)', 'Software and controls (WMS, WCS, PLC)', gr('YZ'), P.koridor, 'koridor'],
-      ['yangin', 'Yangın algılama ve söndürme', 'Fire detection and suppression', gr('YG'), tabanM2, 'm²'],
       ['test', 'Test, devreye alma, teslim', 'Testing, commissioning, handover', gr('TD'), P.koridor, 'koridor'],
       ['muh', 'Mühendislik ve proje yönetimi', 'Engineering and project management', gr('MH'), sv(p('projeSure')), 'ay'],
       ['santiye', 'Şantiye giderleri', 'Site overheads', gr('SG'), sv(p('sure')), 'ay'],
       ['finans', 'Finansal kalemler (teminat, sigorta, risk)', 'Financial items (guarantees, insurance, risk)', gr('FN'), fn && isN(fn.miktar) ? fn.miktar : null, '€'],
       ['ts', 'Teslim sonrası', 'After handover', gr('TS'), null, ''],
     ];
-    return L.map(([id, tr, en, kodlar, mk, birim]) => {
-      const rs = satirlar.filter((x) => kodlar.includes(x.kod) && x.aktif);
-      if (!rs.length) return null;
+    // Kapsam dışı işler tek tek, en altta; açılıp kapatılabilsin diye kapalı olanlar da listede kalır
+    for (const r of KALEMLER.filter((x) => x.g === 'KD')) L.push([r.k, r.ad, r.en, [r.k], rq(r.k), ROW[r.k].b === 'paket' ? '' : ROW[r.k].b, 1]);
+    return L.map(([id, tr, en, kodlar, mk, birim, dis]) => {
+      const hepsi = satirlar.filter((x) => kodlar.includes(x.kod));
+      if (!hepsi.length) return null;
+      const rs = hepsi.filter((x) => x.aktif);
+      if (!rs.length && !dis && id !== 'ts' && !kodlar.some((k) => beklenen(P.depoTipi, k))) return null;
+      if (!rs.length) return { id, tr, en, kodlar: hepsi.map((x) => x.kod), grup: hepsi[0].grup, aktif: false, dis: !!dis, miktar: null, birim, birimFiyat: null, tutar: null, eksik: 0 };
       const v = rs.filter((x) => isN(x.tutar)), t = sumOf(v.map((x) => x.tutar));
       const m = isN(mk) && mk > 0 ? mk : null;
-      return { id, tr, en, kodlar: rs.map((x) => x.kod), grup: rs[0].grup, miktar: m, birim, birimFiyat: m && v.length ? (birim === '€' ? (t / m) * 100 : t / m) : null, tutar: v.length ? t : null, eksik: rs.length - v.length };
+      return { id, tr, en, kodlar: hepsi.map((x) => x.kod), grup: rs[0].grup, aktif: true, dis: !!dis, miktar: m, birim, birimFiyat: m && v.length ? (birim === '€' ? (t / m) * 100 : t / m) : null, tutar: v.length ? t : null, eksik: rs.length - v.length };
     }).filter(Boolean);
   }
   // Kesin teklif kilidi: eksik kalem, eksik kur ya da depo tipinin kritik paketi fiyatsızsa sonuç kısmi sayılır
@@ -958,7 +978,56 @@ export function hesapla(S, X = null) {
     kilit: kilit(),
     yerlesim: Y,
     turetilenProje: turP,
+    paletAralik,
     referans: [...refP],
     bolge: { ...BK, kalem: satirlar.filter((x) => isN(x.bolge)).map((x) => x.kod), fark: sumOf(satirlar.filter((x) => isN(x.bolge) && isN(x.tutar)).map((x) => x.tutar - x.tutar / x.bolge)) },
   };
+}
+
+// ------------------------------------------------------------------ Finansal görünüm
+// Toplamın para birimine göre dağılımı ve proje süresince fiyatların nasıl kayacağı. Harcama proje süresine eşit yayılır;
+// her ayın tutarı ayın ortasındaki fiyat ve kurla bulunur. TL kalemler TL enflasyonuyla artar, avroya çevrilirken kurun
+// artışı kadar azalır; avro ve dolar kalemleri kendi enflasyonlarıyla, dolar kalemleri ayrıca dolar/avro değişimiyle oynar.
+// o = { tufe, kur, eurEnf, usdEnf, usdEur } yıllık yüzde; ay = proje süresi (ay)
+export function finansal(R, o = {}) {
+  if (!R || R.hesaplanmadi || !R.satirlar) return null;
+  const ay = isN(o.ay) && o.ay > 0 ? Math.round(o.ay) : isN(R.turetilen?.projeSure) ? Math.round(R.turetilen.projeSure) : null;
+  if (!ay) return null;
+  const r = (k, d) => (isN(o[k]) ? o[k] / 100 : d);
+  const tufe = r('tufe', null), eurEnf = r('eurEnf', 0.02), usdEnf = r('usdEnf', 0.025), usdEur = r('usdEur', 0);
+  if (tufe === null) return null;
+  const kur = r('kur', (1 + tufe) / (1 + eurEnf) - 1);
+  const ort = (f) => { let s = 0; for (let m = 1; m <= ay; m++) s += f((m - 0.5) / 12); return s / ay; };
+  const aktif = R.satirlar.filter((x) => x.aktif && isN(x.tutar));
+  const duz = aktif.filter((x) => !x.r.oran), tumu = sumOf(aktif.map((x) => x.tutar)), taban = sumOf(duz.map((x) => x.tutar));
+  if (!(taban > 0)) return null;
+  const olcek = tumu / taban; // yüzde kalemleri matrahlarıyla birlikte oynar
+  const pay = { TL: 0, EUR: 0, USD: 0 };
+  for (const x of duz) pay[x.pb in pay ? x.pb : 'EUR'] += x.tutar * olcek;
+  const hesap = (tf, kr, ef, uf, ue, sok = 0) => {
+    const tlEnf = pay.TL * (ort((t) => (1 + tf) ** t) - 1);
+    const tlKur = pay.TL * (ort((t) => (1 + tf) ** t / ((1 + kr) ** t * (1 + sok))) - ort((t) => (1 + tf) ** t));
+    const eur = pay.EUR * (ort((t) => (1 + ef) ** t) - 1);
+    const usd = pay.USD * (ort((t) => (1 + uf) ** t * (1 + ue) ** t) - 1);
+    return { tlEnf, tlKur, tlNet: tlEnf + tlKur, eur, usd, toplam: tlEnf + tlKur + eur + usd };
+  };
+  const baz = hesap(tufe, kur, eurEnf, usdEnf, usdEur);
+  const ppp = (1 + tufe) / (1 + eurEnf) - 1;
+  const senaryo = [
+    ['ppp', 'Kur, enflasyon farkı kadar artar', 'The rate rises by the inflation gap', hesap(tufe, ppp, eurEnf, usdEnf, usdEur), ppp],
+    ['reel+', 'TL reel değer kazanır: kur artışı 10 puan geride', 'TRY gains in real terms: rate rise 10 points behind', hesap(tufe, Math.max(-0.5, ppp - 0.1), eurEnf, usdEnf, usdEur), Math.max(-0.5, ppp - 0.1)],
+    ['reel-', 'TL reel değer kaybeder: kur artışı 10 puan önde', 'TRY loses in real terms: rate rise 10 points ahead', hesap(tufe, ppp + 0.1, eurEnf, usdEnf, usdEur), ppp + 0.1],
+    ['enf+', 'TL enflasyonu 10 puan yüksek, kur girilen değerde', 'TRY inflation 10 points higher, rate as entered', hesap(tufe + 0.1, kur, eurEnf, usdEnf, usdEur), kur],
+    ['sok', 'Kur bugün %10 sıçrar, sonra girilen hızla artar', 'The rate jumps 10% today, then rises as entered', hesap(tufe, kur, eurEnf, usdEnf, usdEur, 0.1), kur],
+  ].map(([id, tr, en, h, k]) => ({ id, tr, en, kur: k * 100, ...h }));
+  const sat = (k) => R.satirlar.find((x) => x.kod === k);
+  const karsilik = ['FN-04', 'FN-08'].map(sat).filter((x) => x?.aktif && isN(x.tutar)).reduce((a, x) => a + x.tutar, 0);
+  return { ay, tufe: tufe * 100, kur: kur * 100, eurEnf: eurEnf * 100, usdEnf: usdEnf * 100, usdEur: usdEur * 100, ppp: ppp * 100, toplam: tumu, pay, baz, senaryo, karsilik, kalan: karsilik - baz.toplam };
+}
+// TÜFE serisinden son yıllık değişim (TCMB tablosundaki yıllık %); yoksa son 12 ayın zincir endeksinden
+export function yillikTufe(piyasa) {
+  const s = piyasa?.tufe?.seri; if (!Array.isArray(s) || !s.length) return null;
+  const son = s.at(-1);
+  if (isN(son[3])) return { oran: son[3], ay: son[0] };
+  const once = s.at(-13); return once && isN(son[1]) && isN(once[1]) ? { oran: (son[1] / once[1] - 1) * 100, ay: son[0] } : null;
 }

@@ -6,9 +6,9 @@ export const YAZI_GORSEL: Record<string, Gorsel> = {
   koridor: {
     baslik: ['İki yerleşimin toplam bütçesi', 'Total budget of the two layouts'],
     cubuk: [{ son: 19536744, sat: [
-      { ad: ['6 koridor, 6 makine', '6 aisles, 6 cranes'], p: [{ v: 17939529 }], txt: ['17.939.529 €', '€17,939,529'] },
-      { ad: ['8 koridor, 8 makine', '8 aisles, 8 cranes'], p: [{ v: 17939529 }, { v: 1597215, t: 'c' }], txt: ['19.536.744 €', '€19,536,744'] }] }],
-    fark: ['İki koridor ve iki makine: +1.597.215 € (%8,9)', 'Two aisles and two cranes: +€1,597,215 (8.9%)'] },
+      { ad: ['6 koridor, 6 makine', '6 aisles, 6 cranes'], p: [{ v: 16699727 }], txt: ['16.699.727 €', '€16,699,727'] },
+      { ad: ['8 koridor, 8 makine', '8 aisles, 8 cranes'], p: [{ v: 16699727 }, { v: 1536395, t: 'c' }], txt: ['18.236.122 €', '€18,236,122'] }] }],
+    fark: ['İki koridor ve iki makine: +1.536.395 € (%9,2)', 'Two aisles and two cranes: +€1,536,395 (9.2%)'] },
   palet: {
     baslik: ['Dört ana adım', 'Four main steps'],
     adim: [

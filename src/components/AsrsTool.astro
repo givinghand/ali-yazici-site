@@ -25,6 +25,7 @@ const nav: [string, string, string][] = [
   ['proje', '01', T('Proje', 'Project')],
   ['lok', '02', T('Lokasyon', 'Location')],
   ['kur', '03', T('Kur ve teklif', 'FX and bid')],
+  ['fin', '€', T('Finansal', 'Financial')],
   ...GRUPLAR.map(([k, ad, e], i) => [`g-${k}`, String(i + 4).padStart(2, '0'), en ? e : ad] as [string, string, string]),
   ['kalib', String(GRUPLAR.length + 4), T('Kalibrasyon', 'Calibration')],
 ];
@@ -111,7 +112,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
 
       <fieldset id="s-proje" class="sec">
         <legend><b>01</b>{T("Depo ölçüleri ve kapasite", "Warehouse dimensions and capacity")}</legend>
-        <p class="hint">{T('Yıldızlı alanlar ana parametrelerdir: depo tipi, kapasite, saçak yüksekliği, koridor sayısı, raf derinliği, kat sayısı, bina boyu ve eni, çelik tonajı ve ayak sayısı. Hepsi girilmeden hesap yapılmaz; motor bunları tahmin etmez. Girilen değerler birbiriyle kontrol edilir (sığan konum, gereken en, kat yüksekliği, olağan tonaj ve ayak) ve tutarsızlık uyarı olarak gösterilir. Diğer alanlar boşsa referans projeden ya da ana parametrelerden hesaplanır.', 'Starred fields are the main parameters: warehouse type, capacity, eaves height, number of aisles, rack depth, number of levels, building length and width, steel tonnage and uprights. Nothing is calculated until all of them are entered; the engine does not guess them. The values are checked against each other (positions that fit, required width, level height, usual tonnage and uprights) and inconsistencies are shown as warnings. Other fields left blank come from the reference project or from the main parameters.')}</p>
+        <p class="hint">{T('Yıldızlı alanlar ana parametrelerdir: depo tipi, saçak yüksekliği, koridor sayısı, raf derinliği, bina boyu ve eni, çelik tonajı ve ayak sayısı. Hepsi girilmeden hesap yapılmaz; motor bunları tahmin etmez. Kapasite girilmezse yerleşimden standart ve Euro palete göre aralık olarak bulunur; kat sayısı girilmezse yükseklik ÷ 2 alınır. Girilen değerler birbiriyle kontrol edilir (sığan konum, gereken en, kat yüksekliği, olağan tonaj ve ayak) ve tutarsızlık uyarı olarak gösterilir. Diğer alanlar boşsa referans projeden ya da ana parametrelerden hesaplanır.', 'Starred fields are the main parameters: warehouse type, eaves height, number of aisles, rack depth, building length and width, steel tonnage and uprights. Nothing is calculated until all of them are entered; the engine does not guess them. If capacity is left blank it is found from the layout as a range for standard and Euro pallets; if the level count is left blank, height ÷ 2 is used. The values are checked against each other (positions that fit, required width, level height, usual tonnage and uprights) and inconsistencies are shown as warnings. Other fields left blank come from the reference project or from the main parameters.')}</p>
         <label class="row"><span>{T("Proje adı", "Project name")}</span><span class="in"><input name="p:ad" type="text" class="txt" placeholder={T("girilmedi", "not entered")} /></span></label>
         <label class="row libsw"><span>{T("Referans proje", "Reference project")} <b class="ref-st" data-o="refSt">{T("açık", "on")}</b><small>{T("Açıkken boş bıraktığınız fiyatlar ve ikincil değerler referans projeden gelir; gri yazılar onun değerleridir. Ana parametreler her zaman sizden gelir. Kapatınca referans değerleri hesaptan çıkar; elle girdiğiniz bilgiler korunur.", "When on, prices and secondary values you leave blank come from the reference project; grey text shows its values. The main parameters always come from you. Switching it off removes the reference values; information you entered yourself is kept.")}</small></span>
           <span class="sw"><input type="checkbox" name="kutuphane" checked /><i class="switch" aria-hidden="true"></i></span>
@@ -173,6 +174,17 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         <label class="row"><span>{T('Yıllık ek gider (bakım, yazılım, yedek parça)', 'Added annual cost (maintenance, software, spares)')}</span><span class="in"><input name="g:gid" type="text" inputmode="decimal" placeholder={T('girilmedi', 'not entered')} /><em>€/{T('yıl', 'yr')}</em></span></label>
         <label class="row"><span>{T('Alternatif deponun yatırım bedeli (€)', 'Investment cost of the alternative warehouse (€)')}<small>{T('Aynı kapasite ve hizmet düzeyi için diğer teklifin toplam bedelini yazın. Arazi, bina ve vergileri iki seçenekte de aynı kapsamda tutun.', 'Enter the total of the other quote for the same capacity and service level. Keep land, building and taxes in the same scope for both options.')}</small></span><span class="in"><input name="g:alt" type="text" inputmode="decimal" placeholder={T('isteğe bağlı', 'optional')} /><em>€</em></span></label>
         <p class="lokout" id="geri-out">—</p>
+      </fieldset>
+
+      <fieldset id="s-fin" class="sec">
+        <legend><b>€</b>{T('Finansal: enflasyon ve kur', 'Financial: inflation and exchange rate')}</legend>
+        <p class="hint">{T('Toplamın ne kadarının TL, avro ve dolar fiyatlı olduğunu ve proje süresince fiyatların nasıl kayacağını gösterir. Harcama proje süresine eşit yayılır. TL kalemler TL enflasyonuyla artar, avroya çevrilirken kurun artışı kadar azalır; ikisinin farkı reel kur etkisidir. Boş bıraktığınız oranlar: TL enflasyonu TCMB’nin son yıllık TÜFE’si, avro enflasyonu ECB hedefi %2, kur artışı enflasyon farkı kadar.', 'Shows how much of the total is priced in TRY, euros and dollars, and how prices drift over the project. Spending is spread evenly over the project duration. TRY items rise with TRY inflation and shrink by the rate rise when converted to euros; the difference is the real exchange-rate effect. Blank rates default to the latest CBRT annual CPI for TRY inflation, the ECB target of 2% for euro inflation, and the inflation gap for the rate rise.')}</p>
+        <label class="row"><span>{T('TL enflasyonu (yıllık)', 'TRY inflation (annual)')}</span><span class="in"><input name="fn:tufe" type="text" inputmode="decimal" placeholder="—" /><em>%</em></span></label>
+        <label class="row"><span>{T('Avro/TL kurunun yıllık artışı', 'Annual rise in EUR/TRY')}</span><span class="in"><input name="fn:kur" type="text" inputmode="decimal" placeholder="—" /><em>%</em></span></label>
+        <label class="row"><span>{T('Avro enflasyonu (yıllık)', 'Euro inflation (annual)')}</span><span class="in"><input name="fn:eurEnf" type="text" inputmode="decimal" placeholder="2 (ECB)" /><em>%</em></span></label>
+        <label class="row"><span>{T('Dolar enflasyonu (yıllık)', 'Dollar inflation (annual)')}</span><span class="in"><input name="fn:usdEnf" type="text" inputmode="decimal" placeholder="2,5" /><em>%</em></span></label>
+        <label class="row"><span>{T('Doların avroya karşı yıllık değişimi', 'Annual change of USD against EUR')}</span><span class="in"><input name="fn:usdEur" type="text" inputmode="decimal" placeholder="0" /><em>%</em></span></label>
+        <div class="fin" id="fin-out"><p class="dim">{T('Hesap yapılınca görünür.', 'Shown once calculated.')}</p></div>
       </fieldset>
 
       <div class="legend-k">
@@ -742,7 +754,32 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .krl :global(td), .krl :global(td:nth-child(2)) { padding: 0; border: 0; min-width: 0 } .krl :global(td:first-child) { min-width: 0 }
   .krl :global(td:nth-child(2)) { grid-column: 1 / -1; grid-row: 2; text-align: left; white-space: normal; color: var(--ink-2) } .krl :global(td:nth-child(2) small.u) { display: inline; margin-left: .5em }
   .krl :global(td:nth-child(3)) { grid-column: 2; grid-row: 1 }
-  .krl tfoot tr { border: 0; border-top: 2px solid var(--ink) } .krl tfoot td:nth-child(2) { display: none }
+  .krl :global(.ks) { display: inline-flex; vertical-align: -5px; margin-right: 8px; cursor: pointer; position: relative }
+  .krl :global(.ks input) { position: absolute; opacity: 0; width: 1px; height: 1px }
+  .krl :global(.ks i) { display: block; width: 32px; height: 19px; border-radius: 999px; background: var(--rule); position: relative; transition: background .25s }
+  .krl :global(.ks i::after) { content: ''; position: absolute; top: 2.5px; left: 2.5px; width: 14px; height: 14px; border-radius: 50%; background: var(--paper); box-shadow: 0 1px 2px rgba(0, 0, 0, .3); transition: transform .3s cubic-bezier(.5, 1.6, .4, 1) }
+  .krl :global(.ks input:checked + i) { background: var(--acc) }
+  .krl :global(.ks input:checked + i::after) { transform: translateX(13px) }
+  .krl :global(.ks input:focus-visible + i) { outline: 2px solid var(--acc); outline-offset: 2px }
+  .krl :global(td:first-child small) { padding-left: 40px }
+  .krl :global(tr.off td) { color: var(--ink-2) } .krl :global(tr.off td.t) { color: var(--ink-2); font-weight: 400 } .krl :global(tr.off td:first-child b) { opacity: .7 }
+  .krl :global(tr.krl-h) { display: block; background: var(--paper-2); border-top: 2px solid var(--ink) } .krl :global(tr.krl-h td) { display: block; text-align: left; font-family: var(--body); white-space: normal } .krl :global(tr.krl-h small) { padding-left: 0 !important; color: var(--ink-2) !important; font: 400 12.5px var(--body) !important }
+  .krl tfoot tr { border: 0; border-top: 2px solid var(--ink) }
+  .fin { margin-top: 14px; display: grid; gap: 10px }
+  .fin :global(.fin-pay) { display: flex; gap: 3px; border-radius: 6px; overflow: hidden }
+  .fin :global(.fin-pay span) { min-width: 64px; padding: 8px 10px; background: var(--paper-2); display: grid; gap: 2px }
+  .fin :global(.fin-pay .p-TL) { background: color-mix(in srgb, var(--bad) 16%, var(--paper)) } .fin :global(.fin-pay .p-EUR) { background: color-mix(in srgb, var(--acc) 22%, var(--paper)) } .fin :global(.fin-pay .p-USD) { background: color-mix(in srgb, var(--ink) 10%, var(--paper)) }
+  .fin :global(.fin-pay b) { font: 600 14px var(--mono) } .fin :global(.fin-pay small) { font: 12px var(--mono); color: var(--ink-2) }
+  .fin :global(table) { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums }
+  .fin :global(td), .fin :global(th) { padding: 7px 6px; border-bottom: 1px solid var(--rule); text-align: right; font-family: var(--mono); vertical-align: top }
+  .fin :global(th) { font: 600 11.5px var(--mono); text-transform: uppercase; color: var(--ink-2); letter-spacing: .04em }
+  .fin :global(td:first-child), .fin :global(th:first-child) { text-align: left; font-family: var(--body) }
+  .fin :global(td small) { display: block; font: 12.5px var(--body); color: var(--ink-2); margin-top: 2px }
+  .fin :global(td.t small) { font-family: var(--mono) }
+  .fin :global(tfoot td) { border-top: 2px solid var(--ink); font-weight: 600 }
+  .fin :global(td.t) { color: var(--num); font-weight: 600 }
+  .fin :global(.fin-k) { margin: 0; font-size: 14px } .fin :global(.fin-k.bad) { color: var(--bad) }
+  .fin :global(h4) { margin: 6px 0 0; font: 600 13px var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--ink-2) } .krl tfoot td:nth-child(2) { display: none }
   .krl tfoot td { font-weight: 700; border-bottom: 0; border-top: 2px solid var(--ink) } .krl tfoot td:last-child { color: var(--num) }
   .lokout.yer { margin: 10px 0 2px; padding: 9px 12px; background: var(--paper-2); border-left: 3px solid var(--acc); font: 500 12.5px/1.55 var(--mono) }
   .lokout.yer.bad { border-left-color: var(--bad) }
@@ -793,7 +830,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
 
 <script>
   import { xlsx, belgeNo, indir, ST as XS } from '../scripts/xlsx';
-  import { hesapla, bosDurum, PROJE, PROJE_SEC, ZORUNLU, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, kabulDeger, bolgeEndeks, kapsamFarki, SURUM, BOLGE_KAYNAK, AILE } from '../lib/asrs-motor.js';
+  import { hesapla, bosDurum, PROJE, PROJE_SEC, ZORUNLU, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, kabulDeger, bolgeEndeks, kapsamFarki, beklenen, finansal, yillikTufe, SURUM, BOLGE_KAYNAK, AILE } from '../lib/asrs-motor.js';
+  const ROWM = Object.fromEntries((KALEMLER as any[]).map((r) => [r.k, r]));
   import { geriOdeme } from '../lib/geri-odeme.js';
   import { olay } from '../scripts/olay';
   import { depo3b } from '../scripts/depo3b';
@@ -873,6 +911,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       for (const [k] of PROJE_SEC) S.proje[k] = el(`p:${k}`)!.value;
       for (const [k] of PROJE) S.proje[k] = parse(el(`p:${k}`)!.value);
       S.kur = { eurTl: parse(el('k:eurTl')!.value), usdTl: parse(el('k:usdTl')!.value), tarih: el('k:tarih')!.value, kaynak: el('k:kaynak')!.value.trim() };
+      S.fin = Object.fromEntries(['tufe', 'kur', 'eurEnf', 'usdEnf', 'usdEur'].map((k) => [k, parse(el(`fn:${k}`)!.value)]));
       S.geri = { tas: parse(el('g:tas')!.value), gid: parse(el('g:gid')!.value), alt: parse(el('g:alt')!.value) };
       S.kapsam = kapsam;
       S.kar = parse(el('kar')!.value); S.kdv = parse(el('kdv')!.value);
@@ -902,6 +941,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       for (const [k] of PROJE) el(`p:${k}`)!.value = numStr(S.proje[k]);
       el('k:eurTl')!.value = numStr(S.kur.eurTl); el('k:usdTl')!.value = numStr(S.kur.usdTl);
       el('k:tarih')!.value = S.kur.tarih || ''; el('k:kaynak')!.value = S.kur.kaynak || '';
+      for (const k of ['tufe', 'kur', 'eurEnf', 'usdEnf', 'usdEur']) el(`fn:${k}`)!.value = numStr(S.fin?.[k]);
       el('g:tas')!.value = numStr(S.geri?.tas); el('g:gid')!.value = numStr(S.geri?.gid); el('g:alt')!.value = numStr(S.geri?.alt);
       kapsam = S.kapsam?.tip === (S.proje.depoTipi || '') ? S.kapsam : { tip: S.proje.depoTipi || '', baz: S.proje.depoTipi || '', karar: '' };
       el('kar')!.value = numStr(S.kar); el('kdv')!.value = numStr(S.kdv);
@@ -1030,6 +1070,35 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       const mk = A ? `${A} ${aile === 'shuttle' ? Tr('asansör', 'lifts') : Tr('istif makinesi', 'stacker cranes')}` : '';
       cap.textContent = [A ? `${A} ${Tr('koridor', 'aisles')}` : '', dr, `${K} ${Tr('kat', 'levels')}${ok('kat') ? '' : Tr(' (saçaktan)', ' (from eaves)')}`, mk, `${fmt(L * W)} m²`, ok('palet') ? `${fmt(P.palet)} ${Tr('palet', 'pallets')}` : ''].filter(Boolean).join(' · ');
     }
+    // Finansal bölüm: para birimi dağılımı, enflasyon ve kur etkisi, senaryolar
+    function finCiz(R: any, S: any) {
+      const box = $('#fin-out');
+      const tf = yillikTufe(market);
+      el('fn:tufe')!.placeholder = tf ? `${fmt(tf.oran, 2)} (TCMB, ${ayAd(tf.ay)})` : Tr('veri yok', 'no data');
+      const o: any = { ...S.fin }; if (!isN(o.tufe) && tf) o.tufe = tf.oran;
+      const F = finansal(R, o);
+      if (!F) { box.innerHTML = `<p class="dim">${R.hesaplanmadi ? Tr('Hesap yapılınca görünür.', 'Shown once calculated.') : Tr('TL enflasyonu ya da proje süresi yok.', 'TRY inflation or project duration missing.')}</p>`; return; }
+      el('fn:kur')!.placeholder = `${fmt(F.ppp, 1)} (${Tr('enflasyon farkı', 'inflation gap')})`;
+      const sg = (v: number) => (v > 0.5 ? '+' : v < -0.5 ? '−' : '') + eur(Math.abs(v));
+      const yz = (v: number) => (v > 0 ? '+' : v < 0 ? '−' : '') + pc(Math.abs((v / F.toplam) * 100), 2);
+      const pay = (['TL', 'EUR', 'USD'] as const).filter((k) => F.pay[k] > 0);
+      const B = F.baz;
+      const satir = (ad: string, not: string, v: number) => `<tr><td><b>${ad}</b><small>${not}</small></td><td class="t">${sg(v)}</td><td>${yz(v)}</td></tr>`;
+      box.innerHTML = `<div class="fin-pay">${pay.map((k) => `<span style="flex:${F.pay[k]}" class="p-${k}"><b>${k === 'EUR' ? '€' : k === 'USD' ? '$' : '₺'} ${pc((F.pay[k] / F.toplam) * 100, 0)}</b><small>${eur(F.pay[k])}</small></span>`).join('')}</div>
+        <p class="dim">${Tr(`${F.ay} aylık proje boyunca, bugünkü fiyat ve kurla ${eur(F.toplam)} tutan işin beklenen fiyat değişimi:`, `Expected price change over the ${F.ay}-month project for work worth ${eur(F.toplam)} at today’s prices and rate:`)}</p>
+        <table><tbody>
+        ${F.pay.TL > 0 ? satir(Tr('TL enflasyonu kaynaklı artış', 'Rise from TRY inflation'), Tr(`TL kalemler yıllık ${pc(F.tufe, 1)} artar`, `TRY items rise ${pc(F.tufe, 1)} a year`), B.tlEnf) : ''}
+        ${F.pay.TL > 0 ? satir(Tr('Kur kaynaklı azalış', 'Fall from the exchange rate'), Tr(`avro/TL yıllık ${pc(F.kur, 1)} artar, TL kalemlerin avro karşılığı düşer`, `EUR/TRY rises ${pc(F.kur, 1)} a year, so TRY items cost fewer euros`), B.tlKur) : ''}
+        ${F.pay.TL > 0 ? satir(Tr('TL kalemlerde net (reel kur etkisi)', 'Net on TRY items (real exchange rate)'), Tr('enflasyon kurdan hızlıysa artış, yavaşsa azalış', 'a rise if inflation outpaces the rate, a fall if not'), B.tlNet) : ''}
+        ${F.pay.EUR > 0 ? satir(Tr('Avro enflasyonu (döviz tabanlı kalemler)', 'Euro inflation (FX-priced items)'), Tr(`avro kalemler yıllık ${pc(F.eurEnf, 1)} artar: çelik, makine, yazılım`, `euro items rise ${pc(F.eurEnf, 1)} a year: steel, machines, software`), B.eur) : ''}
+        ${F.pay.USD > 0 ? satir(Tr('Dolar kalemler', 'Dollar items'), Tr(`yıllık ${pc(F.usdEnf, 1)} enflasyon, avroya karşı ${pc(F.usdEur, 1)}`, `${pc(F.usdEnf, 1)} inflation a year, ${pc(F.usdEur, 1)} against the euro`), B.usd) : ''}
+        </tbody><tfoot><tr><td>${Tr('Beklenen toplam değişim', 'Expected total change')}</td><td class="t">${sg(B.toplam)}</td><td>${yz(B.toplam)}</td></tr></tfoot></table>
+        <p class="fin-k ${F.kalan < 0 ? 'bad' : ''}">${F.karsilik > 0 ? Tr(`Tahminde kur riski ve eskalasyon payı (FN-04, FN-08) ${eur(F.karsilik)}; beklenen değişimi ${F.kalan >= 0 ? `${eur(F.kalan)} fazlasıyla karşılıyor` : `${eur(-F.kalan)} eksik karşılıyor`}.`, `The estimate carries ${eur(F.karsilik)} for currency risk and escalation (FN-04, FN-08); it ${F.kalan >= 0 ? `covers the expected change with ${eur(F.kalan)} to spare` : `falls ${eur(-F.kalan)} short of the expected change`}.`) : Tr('Kur riski ve eskalasyon payı (FN-04, FN-08) kapalı ya da fiyatsız.', 'Currency risk and escalation (FN-04, FN-08) are off or unpriced.')}</p>
+        <h4>${Tr('Senaryolar', 'Scenarios')}</h4>
+        <table class="fin-s"><thead><tr><th>${Tr('Durum', 'Case')}</th><th>${Tr('Kur artışı', 'Rate rise')}</th><th>${Tr('Değişim', 'Change')}</th></tr></thead><tbody>
+        ${F.senaryo.map((x: any) => `<tr><td>${EN ? x.en : x.tr}</td><td>${pc(x.kur, 1)}</td><td class="t">${sg(x.toplam)}<small>${yz(x.toplam)}</small></td></tr>`).join('')}
+        </tbody></table>`;
+    }
     function render(flash = true) {
       const anaAd = (k: string) => { const r: any = PROJE.find((x: any) => x[0] === k) || PROJE_SEC.find((x: any) => x[0] === k); return r ? (EN ? r[2] : r[1]) : k; };
       const S = read();
@@ -1105,11 +1174,15 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       const KR = R.kirilim as any[];
       const BIR: Record<string, string> = { ton: 't', 'kişi-gün': Tr('kişi-gün', 'person-days'), 'vinç-ay': Tr('vinç-ay', 'crane-months'), 'm²': 'm²', adet: Tr('adet', 'pcs'), m: 'm', koridor: Tr('koridor', 'aisles'), ay: Tr('ay', 'months'), '€': '€' };
       const BIR1: Record<string, string> = EN ? { 'kişi-gün': 'person-day', 'vinç-ay': 'crane-month', adet: 'pc', koridor: 'aisle', ay: 'month' } : {};
+      let disBas = false;
       $('#krl tbody').innerHTML = KR.map((k) => {
+        const bas = k.dis && !disBas ? (disBas = true, `<tr class="krl-h"><td colspan="3"><b>${Tr('Kapsam dışı işler', 'Out-of-scope works')}</b><small>${Tr('AS/RS işine ait değil, varsayılan kapalı. Açarsanız toplama eklenir.', 'Not part of the AS/RS package, off by default. Switch on to add to the total.')}</small></td></tr>`) : '';
+        const sw = `<label class="ks" title="${Tr('Kapsamda', 'In scope')}"><input type="checkbox" data-kodlar="${k.kodlar.join(',')}"${k.aktif ? ' checked' : ''} aria-label="${(EN ? k.en : k.tr).replace(/"/g, '')}: ${Tr('kapsamda', 'in scope')}" /><i aria-hidden="true"></i></label>`;
+        if (!k.aktif) return `${bas}<tr class="off"><td>${sw}<b>${EN ? k.en : k.tr}</b><small>${k.kodlar.length > 3 ? `${k.kodlar[0]} … ${k.kodlar.at(-1)}` : k.kodlar.join(' · ')}</small></td><td></td><td class="t">${Tr('kapalı', 'off')}</td></tr>`;
         const u = BIR[k.birim] ?? k.birim, u1 = BIR1[k.birim] ?? u;
         const m = isN(k.miktar) ? (k.birim === '€' ? eur(k.miktar) : `${fmt(k.miktar, k.miktar < 100 && k.miktar % 1 ? 1 : 0)} ${u}`) : '—';
         const bf = isN(k.birimFiyat) ? (k.birim === '€' ? `× ${pc(k.birimFiyat, 2)}` : `× ${eur(k.birimFiyat)} / ${u1}`) : '';
-        return `<tr class="${k.eksik ? 'miss' : ''}"><td><b>${EN ? k.en : k.tr}</b><small>${k.kodlar.length > 3 ? `${k.kodlar[0]} … ${k.kodlar.at(-1)}` : k.kodlar.join(' · ')}${k.eksik ? ` · ${k.eksik} ${Tr('eksik', 'missing')}` : ''}</small></td><td>${m}<small class="u">${bf}</small></td><td class="t">${isN(k.tutar) ? eur(k.tutar) : '—'}</td></tr>`;
+        return `${bas}<tr class="${k.eksik ? 'miss' : ''}"><td>${sw}<b>${EN ? k.en : k.tr}</b><small>${k.kodlar.length > 3 ? `${k.kodlar[0]} … ${k.kodlar.at(-1)}` : k.kodlar.join(' · ')}${k.eksik ? ` · ${k.eksik} ${Tr('eksik', 'missing')}` : ''}</small></td><td>${m}<small class="u">${bf}</small></td><td class="t">${isN(k.tutar) ? eur(k.tutar) : '—'}</td></tr>`;
       }).join('');
       outs('krlT')[0].textContent = R.hesaplanmadi ? '—' : eur(T.maliyet.eur);
       outs('teklif')[0].textContent = eur(T.teklif.eur);
@@ -1140,6 +1213,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       });
 
       // Basit geri dönüş
+      finCiz(R, S);
       const GO = geriOdeme({ yatirim: T.teklif.eur, alternatif: S.geri.alt, tasarruf: S.geri.tas, gider: S.geri.gid });
       const kisim = tam ? '' : Tr(' Bedel kısmi: eksik fiyatlar var.', ' The cost is partial: some prices are missing.');
       $('#geri-out').textContent = GO.durum === 'bedel-yok' ? '—'
@@ -1180,6 +1254,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         if (k === 'crane') { inp.placeholder = TU.craneTuretildi && isN(TU.crane) ? `${fmt(TU.crane)} (${Tr('= koridor', '= aisles')})` : Tr('girilmedi', 'not entered'); continue; }
         if (k === 'projeSure') { inp.placeholder = isN(TU.projeSure) && !isN(S.proje.projeSure) ? `${fmt(TU.projeSure)} (${Tr('türetildi', 'derived')})` : Tr('girilmedi', 'not entered'); continue; }
         if (ZORUNLU.includes(k)) { inp.placeholder = Tr('zorunlu', 'required'); inp.closest('.row')?.classList.toggle('need', !!R.anaEksik?.includes(k)); continue; }
+        if (k === 'palet' && R.paletAralik) { inp.placeholder = `${fmt(R.paletAralik.std)}–${fmt(R.paletAralik.eur)} (${Tr('yerleşimden', 'from layout')})`; continue; }
         if (isN(TP[k])) { inp.placeholder = `${tv(TP[k])} (${Tr('türetildi', 'derived')})`; continue; }
         const rv = (KABUL_REF as any)[`P.${k}`];
         inp.placeholder = REFP.has(k) && rv != null ? `${fq(rv)} (${Tr('referans', 'reference')})` : Tr('girilmedi', 'not entered');
@@ -1295,6 +1370,14 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       render();
     });
     tipSel.addEventListener('change', () => { tipDegisti(); });
+    // Maliyet kırılımındaki anahtar: satırın bütün kalemlerini kapatır ya da depo tipine göre varsayılan kapsamıyla açar
+    $('#krl').addEventListener('change', (e) => {
+      const c = (e.target as HTMLElement).closest<HTMLInputElement>('input[data-kodlar]'); if (!c) return;
+      const ks = c.dataset.kodlar!.split(',');
+      const ac = c.checked ? ks.filter((k) => (ROWM as any)[k]?.dis || beklenen(tipSel.value || 'rackclad', k)) : [];
+      for (const k of ks) el(`${k}:on`)!.checked = c.checked && (ac.length ? ac.includes(k) : true);
+      form.dispatchEvent(new Event('change'));
+    });
 
     // Referans proje örneği ve yazılardaki koridor karşılaştırması. Kendi girdileriniz ayrıca saklanır.
     // Örnekler de her zaman güncel kur ve endeksle hesaplanır.
@@ -1553,7 +1636,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         ...R.gruplar.filter((g: any) => g.aktif).map((g: any) => [`${g.kod} · ${EN ? g.en : g.ad}`, m(g.tutar, `SUM(${KRS}!K${grupNo[g.kod][0]}:${KRS}!K${grupNo[g.kod][1]})`.replace(`:${KRS}!`, ':')), { v: T.maliyet.eur ? g.tutar / T.maliyet.eur : null, s: XS.pct }, { v: `${g.verili} / ${g.aktif}`, s: XS.mid }]),
         [],
         H([Tr('Maliyet kırılımı', 'Cost breakdown'), Tr('Miktar', 'Quantity'), Tr('Birim fiyat (EUR)', 'Unit price (EUR)'), Tr('Tutar (EUR)', 'Amount (EUR)')]),
-        ...(R.kirilim as any[]).map((k) => [`${EN ? k.en : k.tr} (${k.kodlar.length > 3 ? `${k.kodlar[0]}…${k.kodlar.at(-1)}` : k.kodlar.join(', ')})`, { v: num(k.miktar), s: XS.num }, { v: k.birim === '€' ? null : num(k.birimFiyat), s: XS.num }, m(k.tutar, `SUM(${k.kodlar.map((c: string) => `${KRS}!K${satirNo[c]}`).join(',')})`)]),
+        ...(R.kirilim as any[]).filter((k) => k.aktif).map((k) => [`${EN ? k.en : k.tr} (${k.kodlar.length > 3 ? `${k.kodlar[0]}…${k.kodlar.at(-1)}` : k.kodlar.join(', ')})`, { v: num(k.miktar), s: XS.num }, { v: k.birim === '€' ? null : num(k.birimFiyat), s: XS.num }, m(k.tutar, `SUM(${k.kodlar.map((c: string) => `${KRS}!K${satirNo[c]}`).join(',')})`)]),
         [],
       ];
       const alt: any[][] = [

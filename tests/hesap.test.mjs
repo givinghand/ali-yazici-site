@@ -4,6 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { hesapla, bosDurum, endeksSeti, kapsamFarki, KALEMLER, yerlesim, ZORUNLU, KAPSAM_DISI, RISK_KOD, butceKat, finansal, yillikTufe } from '../src/lib/asrs-motor.js';
+import { sureAnaliz, fazlar, havaAylari, gunKaybi } from '../src/lib/asrs-sure.js';
 import { kabaYapi, KDV_SECENEK } from '../src/lib/kaba-yapi.js';
 import { agirlikliPn, fiyatFarki, anEsas, dusukPn } from '../src/lib/fiyat-farki.js';
 import { denetimBedeli, birimMaliyet, oranBul } from '../src/lib/yapi-denetim.js';
@@ -290,4 +291,35 @@ test('B02 beklenmeyen gider payı alt risklere bölünür, toplamı %3 kalır; h
   assert.deepEqual(R.butce.kat.find((x) => x.id === 'risk').kodlar.sort(), [...RISK_KOD].sort());
   assert.equal(butceKat(KALEMLER.find((r) => r.k === 'FN-05')), 'kalite');
   const S = durum(); S.satir['MH-07'].on = true; const R2 = hesapla(S, X); yakin(R2.toplam.maliyet.eur - REF, 15003845.77 * 0.04, 0.01);
+});
+const hava = (p) => JSON.parse(readFileSync(new URL(`../public/data/hava/${p}.json`, import.meta.url)));
+test('S01 süre kırılımı: alt işler proje süresinin içinde, çelik montaj ana sürenin alt başlığı', () => {
+  for (const [P, M] of [[18, 12], [9, 3], [30, 24], [12, 12]]) {
+    const F = fazlar(P, M, { makine: 6 }), alt = F.liste.flatMap((g) => g.alt);
+    for (const x of [...F.liste, ...alt]) assert.ok(x.bas >= -1e-9 && x.son <= P + 1e-9 && x.ay > 0, `${P}/${M} ${x.k}`);
+    yakin(alt.find((x) => x.k === 'celik').ay, M, 1e-9); yakin(Math.max(...F.liste.map((x) => x.son)), P, 1e-9);
+  }
+});
+test('S02 81 ilin hava arşivi: üç tam yıl, makul yağış ve kayıp', () => {
+  for (let i = 1; i <= 81; i++) {
+    const H = hava(String(i).padStart(2, '0')); assert.equal(H.y.length, 1096); for (const k of 'rau') assert.equal(H[k].length, 1096);
+    const A = havaAylari(H); assert.ok(A.every((m) => m.length === 3)); const yil = (k) => A.flat().reduce((s, x) => s + x[k], 0) / 3;
+    assert.ok(yil('mm') > 200 && yil('mm') < 2600, `${i} ${yil('mm')} mm`); assert.ok(yil('kayip') > 15 && yil('kayip') < 150, `${i} ${yil('kayip')} gün`);
+  }
+  assert.deepEqual(gunKaybi({ y: 12, r: 3, a: 5, u: 9 }), { kayip: 1, neden: 'yagis' });
+  assert.deepEqual(gunKaybi({ y: 0, r: 11, a: 5, u: 9 }), { kayip: 0.5, neden: 'ruzgar' });
+  assert.deepEqual(gunKaybi({ y: null, r: null, a: -9, u: -1 }), { kayip: 1, neden: 'soguk' });
+  assert.deepEqual(gunKaybi({ y: 0, r: 2, a: 5, u: 20 }), { kayip: 0, neden: null });
+});
+test('S03 zamansal sapma: ay, il, kapalı bina ve elle oran sonucu değiştirir, maliyet değişmez', () => {
+  const S = durum(), R = hesapla(S, X), o = { yil: 2027, ay: 5 }, A = sureAnaliz(R, S, o, hava('34'));
+  assert.equal(A.P, 18); assert.equal(A.isGun, 312); assert.equal(A.bitis.plan, '2028-10-31');
+  yakin(A.brut, A.satir.reduce((s, x) => s + x.gun, 0), 1e-9); yakin(A.net, A.brut - A.telafi, 1e-9); assert.ok(A.beklenen > A.P);
+  const gun = (x) => x.satir.find((s) => s.k === 'hava').gun;
+  assert.ok(gun(sureAnaliz(R, S, o, hava('25'))) > gun(A)); assert.equal(gun(sureAnaliz(R, S, o, null)), null);
+  assert.equal(gun(sureAnaliz(R, S, { ...o, alan: 'kapali' }, hava('34'))), 0);
+  assert.equal(sureAnaliz(R, S, { ...o, imalat: 0 }, hava('34')).satir.find((s) => s.k === 'imalat').gun, 0);
+  const S6 = durum({ sure: 5, projeSure: 10 }), R6 = hesapla(S6, X); const s = sureAnaliz(R6, S6, o, hava('25')).secenek.map((x) => x.gun);
+  assert.ok(Math.max(...s) > 2 * Math.min(...s)); // Erzurum'da kısa montajı yaza denk getirmek hava kaybını yarıdan aza indirir
+  assert.equal(sureAnaliz(hesapla(bosDurum(), X), bosDurum(), o, null), null);
 });

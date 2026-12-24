@@ -6,6 +6,8 @@ import PageStage from './PageStage.astro';
 import ToolInfo from './ToolInfo.astro';
 import Fx from './AsrsFx.astro';
 import { PROJE, PROJE_SEC, ZORUNLU, GRUPLAR, KALEMLER, PB, SURUM, bosDurum, etkiHaritasi, ETKI_GOSTERGE, BOLGE_TIP, BOLGE_KAYNAK, UCRET, bolgeEndeks, BUTCE, butceKat } from '../lib/asrs-motor.js';
+import '../styles/asrs-sure.css';
+import { KAYIP } from '../lib/asrs-sure.js';
 import { KABULLER, ENDEKS_AD, REFERANS } from '../data/asrs-kabuller.js';
 import { ILLER, PROJ } from '../data/tr-iller.js';
 import { href } from '../i18n';
@@ -24,12 +26,13 @@ const TEMEL = ['depoTipi', 'palet', 'H', 'koridor', 'derinlik', 'kat', 'L', 'W',
 const nav: [string, string, string][] = [
   ['proje', '01', T('Proje', 'Project')],
   ['lok', '02', T('Lokasyon', 'Location')],
+  ['sure', '', T('Süre ve hava', 'Time and weather')],
   ['kur', '03', T('Kur ve teklif', 'FX and bid')],
   ['fin', '€', T('Finansal', 'Financial')],
   ...GRUPLAR.map(([k, ad, e], i) => [`g-${k}`, String(i + 4).padStart(2, '0'), en ? e : ad] as [string, string, string]),
   ['kalib', String(GRUPLAR.length + 4), T('Kalibrasyon', 'Calibration')],
 ];
-const GRP_EN: Record<string, string> = { 'Referans proje': 'Reference project', 'Referans girdiler': 'Reference inputs', 'Referans fiyatlar': 'Reference prices', 'Tutarlılık': 'Consistency checks', 'Çelik montaj verimi': 'Steel erection productivity', 'Çarpanlar': 'Factors', 'İşçilik': 'Labour', 'Vinç': 'Cranes', Ekipman: 'Equipment', 'KKD ve belgeler': 'PPE and certificates', 'İlave disiplinler': 'Additional trades', Finansal: 'Financial', 'Yerleşim': 'Layout', 'Çelik ağırlığı': 'Steel weight', 'Yükseklik': 'Height', 'İstif makinesi': 'Stacker crane', 'Belirsizlik bandı': 'Uncertainty band', 'Ölçek kuralları': 'Scaling rules' };
+const GRP_EN: Record<string, string> = { 'Referans proje': 'Reference project', 'Referans girdiler': 'Reference inputs', 'Referans fiyatlar': 'Reference prices', 'Tutarlılık': 'Consistency checks', 'Çelik montaj verimi': 'Steel erection productivity', 'Çarpanlar': 'Factors', 'İşçilik': 'Labour', 'Vinç': 'Cranes', Ekipman: 'Equipment', 'KKD ve belgeler': 'PPE and certificates', 'İlave disiplinler': 'Additional trades', Finansal: 'Financial', 'Yerleşim': 'Layout', 'Çelik ağırlığı': 'Steel weight', 'Yükseklik': 'Height', 'İstif makinesi': 'Stacker crane', 'Belirsizlik bandı': 'Uncertainty band', 'Ölçek kuralları': 'Scaling rules', 'Süre ve hava': 'Time and weather' };
 const kabGruplar = [...new Set(KABULLER.map((r) => r[1]))];
 const DUR_TR: Record<string, string> = { KABUL: 'VARSAYIM' };
 const DUR_EN: Record<string, string> = { 'DOĞRULANMIŞ': 'VERIFIED', 'KAYNAKLI': 'SOURCED', 'KABUL': 'ASSUMED' };
@@ -61,6 +64,7 @@ const KAYNAKCA: { g: string; ad: string; en: string; url?: string; kul: string; 
   { g: 'veri', ad: 'TÜİK / TCMB, yurt içi üretici fiyat endeksi (Yİ-ÜFE)', en: 'TurkStat / CBRT domestic producer price index (D-PPI)', url: 'https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Uretici+Fiyatlari', kul: 'Genel üretici fiyatları', kule: 'General producer prices', tarih: 'yiufe' },
   { g: 'veri', ad: 'TÜİK, Yİ-ÜFE alt sektör endeksleri (2003=100): 24.1 ana demir-çelik, 28 makine ve ekipman, 28.22 kaldırma ve taşıma ekipmanı, 23.63 hazır beton, 19.2 rafine petrol ürünleri; brüt asgari ücret', en: 'TurkStat D-PPI sub-sector indices (2003=100): 24.1 basic iron and steel, 28 machinery and equipment, 28.22 lifting and handling equipment, 23.63 ready-mix concrete, 19.2 refined petroleum; gross minimum wage', url: 'https://www.hakedis.org/endeksler/yapim-isleri-fiyat-farki-endeksleri-kasim-2013-sonrasi', kul: 'Çelik, ekipman, beton, akaryakıt ve ücret kalemlerinin baz ayından güncellenmesi', kule: 'Escalation of steel, equipment, concrete, fuel and wage items from their base month', tarih: 'endeks' },
   { g: 'veri', ad: `SGK İstatistik Yıllığı ${BOLGE_KAYNAK.yil}, Tablo 1.17: il bazında prime esas ortalama günlük kazanç`, en: `SGK Statistical Yearbook ${BOLGE_KAYNAK.yil}, Table 1.17: average daily insurable earnings by province`, url: BOLGE_KAYNAK.url, kul: 'Bölgesel ücret endeksi (TL ücret kalemleri)', kule: 'Regional wage index (TRY wage items)' },
+  { g: 'veri', ad: 'NOAA, Global Surface Summary of the Day: meteoroloji istasyonlarının günlük kayıtları, Eylül 2022 – Ağustos 2025 (kamu malı)', en: 'NOAA, Global Surface Summary of the Day: daily weather station records, September 2022 – August 2025 (public domain)', url: 'https://registry.opendata.aws/noaa-gsod/', kul: 'Seçilen ilde yağış, rüzgâr ve don nedeniyle çalışılamayan gün', kule: 'Days lost to rain, wind and frost in the selected province' },
   { g: 'veri', ad: 'Natural Earth 1:10m, idari sınırlar (kamu malı)', en: 'Natural Earth 1:10m admin boundaries (public domain)', url: 'https://www.naturalearthdata.com/', kul: 'İl haritası ve konum', kule: 'Province map and location' },
   { g: 'std', ad: 'EN 15512: Sabit çelik depolama sistemleri, ayarlanabilir palet rafı, yapısal tasarım ilkeleri', en: 'EN 15512: Steel static storage systems, adjustable pallet racking, principles for structural design', url: 'https://knowledge.bsigroup.com/', kul: 'Raf yapısı, deprem bağlantıları', kule: 'Rack structure, seismic connections' },
   { g: 'std', ad: 'EN 15620: Ayarlanabilir palet rafı, toleranslar, deformasyonlar ve boşluklar', en: 'EN 15620: Adjustable pallet racking, tolerances, deformations and clearances', url: 'https://knowledge.bsigroup.com/', kul: 'Tolerans ölçümü ve yük testi (TD-07), zemin düzlüğü', kule: 'Tolerance survey and load test (TD-07), floor flatness' },
@@ -157,6 +161,19 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
           <small class="bfx"><span aria-hidden="true">↳</span> {T("yalnız TL ücret kalemleri:", "TRY wage items only:")} {ucretGr.map(([g, n]) => <a href={`#s-g-${g}`}><code>{g}</code> <b>{n}</b></a>)}<a href="#kab-bolge">{T("endeks tablosu", "index table")}</a></small>
           <p class="lokout" id="bolge-out">—</p>
         </div>
+      </fieldset>
+
+      <fieldset id="s-sure" class="sec">
+        <legend>{T('Süre, hava ve sapma', 'Time, weather and delay')}</legend>
+        <p class="hint">{T('Proje süresini alt işlere ayırır ve bitişin ne kadar kayabileceğini gösterir. Hava kaybı, seçtiğiniz ilin üç yıllık (Eylül 2022 – Ağustos 2025) günlük yağış, rüzgâr ve sıcaklık kaydından, çelik montajın denk geldiği aylar için hesaplanır. Diğer kayıplar referans projenin aksama kaydından gelen yüzdelerdir. Süre ve gecikme maliyet toplamını değiştirmez. Proje ve çelik montaj süresini “Ayrıntılı girdiler” altında elle de girebilirsiniz.', 'Splits the project duration into its parts and shows how far completion may slip. The weather loss comes from three years (September 2022 – August 2025) of daily rain, wind and temperature records for the selected province, for the months in which steel erection falls. The other losses are percentages from the reference project’s lost-day record. The delay does not change the cost total. You can also enter the project and steel erection durations under “Detailed inputs”.')}</p>
+        <label class="row"><span>{T('Projenin başlangıç ayı', 'Project start month')}</span><span class="selw"><select name="sz:ay"><option value="">{T('gelecek ay', 'next month')}</option>{Array.from({ length: 12 }, (_, i) => <option value={i + 1}>{new Date(Date.UTC(2024, i, 1)).toLocaleDateString(en ? 'en-GB' : 'tr-TR', { month: 'long', timeZone: 'UTC' })}</option>)}</select></span></label>
+        <label class="row"><span>{T('Başlangıç yılı', 'Start year')}</span><span class="selw"><select name="sz:yil"><option value="">{T('en yakın tarih', 'nearest date')}</option>{Array.from({ length: 8 }, (_, i) => new Date().getFullYear() + i).map((y) => <option value={y}>{y}</option>)}</select></span></label>
+        <label class="row"><span>{T('Çelik montaj ortamı', 'Steel erection environment')}</span><span class="selw"><select name="sz:alan"><option value="">{T('depo tipine göre (rack-clad açık havada)', 'by warehouse type (rack-clad is outdoors)')}</option><option value="acik">{T('açık havada', 'outdoors')}</option><option value="kapali">{T('kapalı bina içinde', 'inside a closed building')}</option></select></span></label>
+        <details class="adv"><summary>{T('Kayıp oranları', 'Loss rates')} <small>{T('çelik montaj iş gününün yüzdesi; boş olan referans projeden gelir', 'percent of steel erection working days; blanks come from the reference project')}</small></summary>
+          {KAYIP.map(([k, a, e]: any) => <label class="row"><span>{en ? e : a}</span><span class="in"><input name={`sz:${k}`} type="text" inputmode="decimal" placeholder="—" /><em>%</em></span></label>)}
+          <label class="row"><span>{T('Pazar mesaisi ve ek ekiple kapatılan kayıp', 'Losses recovered by Sunday work and extra crews')}</span><span class="in"><input name="sz:telafi" type="text" inputmode="decimal" placeholder="—" /><em>%</em></span></label>
+        </details>
+        <div class="sz" id="sz-out"><p class="dim">{T('Ana parametreler girilince görünür.', 'Shown once the main parameters are entered.')}</p></div>
       </fieldset>
 
       <fieldset id="s-kur" class="sec">
@@ -291,6 +308,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       </div>
 
       <dl class="tur">
+        <div><dt>{T("Proje süresi", "Project duration")}</dt><dd data-o="tProje">—</dd></div>
+        <div><dt>{T("Gecikmeyle beklenen", "Expected with delay")}</dt><dd data-o="tBek">—</dd></div>
         <div><dt>{T("Çelik montaj süresi", "Steel erection duration")}</dt><dd data-o="tSure">—</dd></div>
         <div><dt>{T("Vardiya çarpanı", "Shift factor")}</dt><dd data-o="tVardiya">—</dd></div>
         <div><dt>{T("Kule vinç", "Tower cranes")}</dt><dd data-o="tVinc">—</dd></div>
@@ -855,6 +874,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
 
 <script>
   import { xlsx, belgeNo, indir, ST as XS } from '../scripts/xlsx';
+  import { sureKur } from '../scripts/asrs-sure';
   import { hesapla, bosDurum, PROJE, PROJE_SEC, ZORUNLU, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, kabulDeger, bolgeEndeks, kapsamFarki, beklenen, finansal, yillikTufe, SURUM, BOLGE_KAYNAK, AILE } from '../lib/asrs-motor.js';
   const ROWM = Object.fromEntries((KALEMLER as any[]).map((r) => [r.k, r]));
   import { geriOdeme } from '../lib/geri-odeme.js';
@@ -926,6 +946,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
     let kapsam: any = { tip: '', baz: '', karar: '' }, bekliyor = false, sonGirdi = new Date();
     const prevT: Record<string, number | null> = {};
 
+    const SZ = sureKur({ EN, el, parse, numStr, getJSON, yenile: () => { if (document.body.contains(form)) schedule(); } });
+
     // ------------------------------------------------ form <-> durum
     function read() {
       const S: any = bosDurum();
@@ -938,6 +960,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       S.kur = { eurTl: parse(el('k:eurTl')!.value), usdTl: parse(el('k:usdTl')!.value), tarih: el('k:tarih')!.value, kaynak: el('k:kaynak')!.value.trim() };
       S.fin = Object.fromEntries(['tufe', 'kur', 'eurEnf', 'usdEnf', 'usdEur'].map((k) => [k, parse(el(`fn:${k}`)!.value)]));
       S.geri = { tas: parse(el('g:tas')!.value), gid: parse(el('g:gid')!.value), alt: parse(el('g:alt')!.value) };
+      S.surec = SZ.oku();
       S.kapsam = kapsam;
       S.kar = parse(el('kar')!.value); S.kdv = parse(el('kdv')!.value); S.rezerv = parse(el('rezerv')!.value);
       for (const r of KALEMLER as any[]) {
@@ -971,6 +994,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       el('k:tarih')!.value = S.kur.tarih || ''; el('k:kaynak')!.value = S.kur.kaynak || '';
       for (const k of ['tufe', 'kur', 'eurEnf', 'usdEnf', 'usdEur']) el(`fn:${k}`)!.value = numStr(S.fin?.[k]);
       el('g:tas')!.value = numStr(S.geri?.tas); el('g:gid')!.value = numStr(S.geri?.gid); el('g:alt')!.value = numStr(S.geri?.alt);
+      SZ.yaz(S.surec);
       kapsam = S.kapsam?.tip === (S.proje.depoTipi || '') ? S.kapsam : { tip: S.proje.depoTipi || '', baz: S.proje.depoTipi || '', karar: '' };
       el('kar')!.value = numStr(S.kar); el('kdv')!.value = numStr(S.kdv); el('rezerv')!.value = numStr(S.rezerv);
       for (const r of KALEMLER as any[]) {
@@ -1135,6 +1159,7 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       last = { S, R };
       if (R.bolge.aktif) { try { const S2 = { ...S, bolge: { tip: 'yok', baz: '' } }; R.bolge.toplamFark = R.toplam.maliyet.eur - hesapla(S2, X).toplam.maliyet.eur; } catch {} }
       bolgeGoster(R.bolge);
+      SZ.ciz(R, S);
       try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {}
 
       for (const row of R.satirlar) {
@@ -1718,12 +1743,14 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
         [L(Tr('Kapsam', 'Scope')), W(Tr('Ön fizibilite ve teklif kontrolü içindir; ayrıntılı metrajın yerini tutmaz. Durumu EKSİK VERİ olan kalemler toplama katılmaz. Yüzde kalemlerinin matrahı Kırılım sayfasında yazılıdır.', 'For pre-feasibility and bid checks; it does not replace a detailed take-off. Items with MISSING DATA status are excluded from totals. The base of each percentage item is stated on the Breakdown sheet.'))],
         [L(Tr('Veri kaynakları', 'Data sources')), W(Tr(`Kur: ${S.kur.kaynak || '—'}. Fiyat güncelleme: TÜİK Yİ-ÜFE alt endeksleri, TCMB TÜFE ve asgari ücret. Bölgesel ücret: SGK İstatistik Yıllığı ${BOLGE_KAYNAK.yil}, Tablo 1.17.`, `FX: ${S.kur.kaynak || '—'}. Price escalation: TurkStat D-PPI sub-indices, CBRT CPI and minimum wage. Regional wages: SGK Statistical Yearbook ${BOLGE_KAYNAK.yil}, Table 1.17.`))],
       ];
+      const szT = SZ.tablo().map(([tur, h]) => (tur === 'b' ? H(h) : h.map((v: any, i: number) => (i === 0 ? L(v) : isN(v) ? nm(v) : v))));
       const kod = await belgeNo('ASRS', JSON.stringify([S, T]));
       kn.splice(2, 0, [L(Tr('Belge no', 'Document no')), kod]);
       const blob = xlsx([
         { name: Tr('Özet', 'Summary'), cols: [42, 22, 22, 22], rows: oz, merges: ozM },
         { name: GRS, cols: [50, 24, 12, 44], rows: gr, freeze: 1, merges: grM },
         { name: KRS, cols: [9, 38, 38, 13, 11, 13, 6, 13, 11, 11, 15, 15, 36, 11, ...(ekli ? [30, 14, 14, 10] : [])], rows: kr, freeze: 1, landscape: true },
+        ...(szT.length ? [{ name: Tr('Süre', 'Time'), cols: [52, 20, 18, 18], rows: szT }] : []),
         { name: Tr('Künye', 'Imprint'), cols: [20, 90], rows: kn },
       ], { yazar: 'Ali K. Yazıcı', site: 'alikyazici.com', baslik: `${Tr('AS/RS yatırım bütçesi', 'AS/RS investment budget')} · ${proje}`, arac: Tr('AS/RS maliyet aracı', 'AS/RS cost tool'), kod, en: EN, formullu });
       indir(blob, `ASRS${formullu ? Tr('_formullu', '_formulas') : ''}_${stamp()}_${kod.slice(-8)}.xlsx`);

@@ -83,7 +83,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
     <div class="ym-scroll ym-sinif">
       <table role="table">
         <thead role="rowgroup"><tr role="row"><th role="columnheader">{T('Sınıf', 'Class')}</th><th role="columnheader">{T('Grup', 'Group')}</th><th role="columnheader" class="r">{YIL} TL/m²</th><th role="columnheader" class="r">{ONCEKI.yil} TL/m²</th><th role="columnheader">{T('Örnek yapılar', 'Example buildings')}</th></tr></thead>
-        <tbody role="rowgroup">{GRUPLAR.map((g) => <tr role="row" id={`g-${g.id}`}><td role="cell" class="c-s">{SINIF_AD[sinif(g.id)][tr ? 0 : 1]}</td><td role="cell" class="c-g"><a class="gl" href={`?g=${g.id}`} data-g={g.id}>{g.id}</a><b class="secili" hidden>{T('Seçili', 'Selected')}</b></td><td role="cell" class="r num c-y" data-y={YIL} data-b="TL/m²">{fmt(g.tl)}</td><td role="cell" class="r c-e" data-y={ONCEKI.yil} data-b="TL/m²">{fmt(ONCEKI.tl[g.id])}</td><td role="cell" class="c-o">{tr ? g.tr : g.en}</td></tr>)}</tbody>
+        <tbody role="rowgroup">{GRUPLAR.map((g) => <tr role="row" id={`g-${g.id}`}><td role="cell" class="c-s">{SINIF_AD[sinif(g.id)][tr ? 0 : 1]}</td><td role="cell" class="c-g"><a class="gl" href={`#?g=${g.id}`} data-g={g.id}>{g.id}</a><b class="secili" hidden>{T('Seçili', 'Selected')}</b></td><td role="cell" class="r num c-y" data-y={YIL} data-b="TL/m²">{fmt(g.tl)}</td><td role="cell" class="r c-e" data-y={ONCEKI.yil} data-b="TL/m²">{fmt(ONCEKI.tl[g.id])}</td><td role="cell" class="c-o">{tr ? g.tr : g.en}</td></tr>)}</tbody>
       </table>
     </div>
     <h2 style="margin-top:56px">{T('Örnek hesaplar', 'Example calculations')}</h2>
@@ -169,7 +169,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
     const g = f.querySelector<HTMLSelectElement>('#g')!, a = f.querySelector<HTMLInputElement>('#a')!, k = f.querySelector<HTMLSelectElement>('#k')!, y = f.querySelector<HTMLSelectElement>('#y')!;
     try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s) { g.value = s.g; a.value = s.a; k.value = s.k; if (s.y) y.value = s.y; } } catch {}
 
-    // Yazıdan, tablodan ya da öbür araçtan gelen seçim: ?g=III.B&a=1500
+    // Yazıdan, tablodan ya da öbür araçtan gelen seçim: ?g=III.B&a=1500 (bağlantılarda #?g=…, bkz. Base.astro)
     const q = new URLSearchParams(location.search);
     if (GRUPLAR.some((x) => x.id === q.get('g'))) g.value = q.get('g')!;
     if (Number(q.get('a')) > 0) a.value = Number(q.get('a')).toLocaleString(EN ? 'en-GB' : 'tr-TR', { maximumFractionDigits: 2 });
@@ -199,8 +199,8 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
       tutar($('o-eur'), eur && ok ? `€${n0(tot / eur)}` : '—');
       $('o-kur').textContent = eur ? (EN ? `EUR at the CBRT selling rate of ${kurTarih}, ${n0(eur, 4)}${eski ? `; not the ${ONCEKI.yil} rate` : ''}.` : `EUR karşılığı ${kurTarih} tarihli TCMB döviz satış kuruyla: ${n0(eur, 4)}${eski ? `; ${ONCEKI.yil} kuru değildir` : ''}.`) : '';
       document.querySelectorAll<HTMLElement>('.ym-sinif tbody tr').forEach((r, i) => { const on = GRUPLAR[i]?.id === gr.id; r.classList.toggle('on', on); r.querySelector<HTMLElement>('.secili')!.hidden = !on; const l = r.querySelector('.gl')!; if (on) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current'); });
-      ($('ln-ky') as HTMLAnchorElement).search = ok ? `?a=${area}` : '';
-      ($('ln-yd') as HTMLAnchorElement).search = ok ? `?a=${area}&s=${gr.id.split('.')[0]}` : '';
+      ($('ln-ky') as HTMLAnchorElement).hash = ok ? `?a=${area}` : '';
+      ($('ln-yd') as HTMLAnchorElement).hash = ok ? `?a=${area}&s=${gr.id.split('.')[0]}` : '';
       try { localStorage.setItem(KEY, JSON.stringify({ g: g.value, a: a.value, k: k.value, y: y.value })); } catch {}
     };
     let basladi = false;

@@ -42,24 +42,24 @@ Tap a group code to open the calculator with the same class and group.
 
 | Class | Group | 2026 (TRY/m², excl. VAT) | Example buildings |
 | --- | --- | --- | --- |
-| I | [I.A](/en/tools/building-unit-cost/?g=I.A) | 2,600 | Basic farm structures, pergolas, garden walls up to 3 m |
-| I | [I.B](/en/tools/building-unit-cost/?g=I.B) | 3,900 | Simple pens, glass or rigid-plastic greenhouses |
-| I | [I.C](/en/tools/building-unit-cost/?g=I.C) | 4,200 | Water tanks, barns, EV charging stations, retaining walls |
-| I | [I.D](/en/tools/building-unit-cost/?g=I.D) | 4,800 | Solar power plants |
-| II | [II.A](/en/tools/building-unit-cost/?g=II.A) | 8,100 | Piers, general warehouses, agro-industrial buildings |
-| II | [II.B](/en/tools/building-unit-cost/?g=II.B) | 12,500 | Temporary structures, sports pitches, hangars, covered markets |
-| II | [II.C](/en/tools/building-unit-cost/?g=II.C) | 15,100 | Rural houses under 200 m², produce markets, light industry |
-| III | [III.A](/en/tools/building-unit-cost/?g=III.A) | 19,800 | Fuel stations, garages, housing up to and including three storeys, kindergartens |
-| III | [III.B](/en/tools/building-unit-cost/?g=III.B) | 21,050 | Aparthotels, primary schools, housing above three storeys and up to 21.50 m |
-| III | [III.C](/en/tools/building-unit-cost/?g=III.C) | 23,400 | Police stations, care homes, high schools, dormitories |
-| IV | [IV.A](/en/tools/building-unit-cost/?g=IV.A) | 26,450 | Shopping centres under 25,000 m², faculties, 1–2 star hotels |
-| IV | [IV.B](/en/tools/building-unit-cost/?g=IV.B) | 33,900 | Bank buildings, wedding halls, large schools |
-| IV | [IV.C](/en/tools/building-unit-cost/?g=IV.C) | 40,500 | Courthouses, large shopping centres, hospitals under 200 beds, 3-star hotels |
-| V | [V.A](/en/tools/building-unit-cost/?g=V.A) | 42,350 | Offices over 51.50 m high, mixed-use buildings, stadiums |
-| V | [V.B](/en/tools/building-unit-cost/?g=V.B) | 43,850 | Hospitals with 200–399 beds, 4-star hotels |
-| V | [V.C](/en/tools/building-unit-cost/?g=V.C) | 48,750 | Opera and theatre buildings, hospitals with 400 beds or more, congress centres |
-| V | [V.D](/en/tools/building-unit-cost/?g=V.D) | 53,500 | Airport terminals, metro stations, 5-star hotels |
-| V | [V.E](/en/tools/building-unit-cost/?g=V.E) | 103,500 | Wind power plants |
+| I | [I.A](/en/tools/building-unit-cost/#?g=I.A) | 2,600 | Basic farm structures, pergolas, garden walls up to 3 m |
+| I | [I.B](/en/tools/building-unit-cost/#?g=I.B) | 3,900 | Simple pens, glass or rigid-plastic greenhouses |
+| I | [I.C](/en/tools/building-unit-cost/#?g=I.C) | 4,200 | Water tanks, barns, EV charging stations, retaining walls |
+| I | [I.D](/en/tools/building-unit-cost/#?g=I.D) | 4,800 | Solar power plants |
+| II | [II.A](/en/tools/building-unit-cost/#?g=II.A) | 8,100 | Piers, general warehouses, agro-industrial buildings |
+| II | [II.B](/en/tools/building-unit-cost/#?g=II.B) | 12,500 | Temporary structures, sports pitches, hangars, covered markets |
+| II | [II.C](/en/tools/building-unit-cost/#?g=II.C) | 15,100 | Rural houses under 200 m², produce markets, light industry |
+| III | [III.A](/en/tools/building-unit-cost/#?g=III.A) | 19,800 | Fuel stations, garages, housing up to and including three storeys, kindergartens |
+| III | [III.B](/en/tools/building-unit-cost/#?g=III.B) | 21,050 | Aparthotels, primary schools, housing above three storeys and up to 21.50 m |
+| III | [III.C](/en/tools/building-unit-cost/#?g=III.C) | 23,400 | Police stations, care homes, high schools, dormitories |
+| IV | [IV.A](/en/tools/building-unit-cost/#?g=IV.A) | 26,450 | Shopping centres under 25,000 m², faculties, 1–2 star hotels |
+| IV | [IV.B](/en/tools/building-unit-cost/#?g=IV.B) | 33,900 | Bank buildings, wedding halls, large schools |
+| IV | [IV.C](/en/tools/building-unit-cost/#?g=IV.C) | 40,500 | Courthouses, large shopping centres, hospitals under 200 beds, 3-star hotels |
+| V | [V.A](/en/tools/building-unit-cost/#?g=V.A) | 42,350 | Offices over 51.50 m high, mixed-use buildings, stadiums |
+| V | [V.B](/en/tools/building-unit-cost/#?g=V.B) | 43,850 | Hospitals with 200–399 beds, 4-star hotels |
+| V | [V.C](/en/tools/building-unit-cost/#?g=V.C) | 48,750 | Opera and theatre buildings, hospitals with 400 beds or more, congress centres |
+| V | [V.D](/en/tools/building-unit-cost/#?g=V.D) | 53,500 | Airport terminals, metro stations, 5-star hotels |
+| V | [V.E](/en/tools/building-unit-cost/#?g=V.E) | 103,500 | Wind power plants |
 
 The table shows selected examples from each group; the full list and the definitive classification are in the communiqué.
 
@@ -67,11 +67,11 @@ The table shows selected examples from each group; the full list and the definit
 
 | Group | 2025 (TRY/m²) | 2026 (TRY/m²) | Increase |
 | --- | ---: | ---: | ---: |
-| [II.A](/en/tools/building-unit-cost/?g=II.A) general-purpose warehouse | 6,600 | 8,100 | 22.7% |
-| [III.A](/en/tools/building-unit-cost/?g=III.A) housing up to three storeys | 17,100 | 19,800 | 15.8% |
-| [III.B](/en/tools/building-unit-cost/?g=III.B) housing up to 21.50 m | 18,200 | 21,050 | 15.7% |
-| [III.C](/en/tools/building-unit-cost/?g=III.C) housing up to 30.50 m | 19,150 | 23,400 | 22.2% |
-| [IV.A](/en/tools/building-unit-cost/?g=IV.A) housing up to 51.50 m | 21,500 | 26,450 | 23.0% |
+| [II.A](/en/tools/building-unit-cost/#?g=II.A) general-purpose warehouse | 6,600 | 8,100 | 22.7% |
+| [III.A](/en/tools/building-unit-cost/#?g=III.A) housing up to three storeys | 17,100 | 19,800 | 15.8% |
+| [III.B](/en/tools/building-unit-cost/#?g=III.B) housing up to 21.50 m | 18,200 | 21,050 | 15.7% |
+| [III.C](/en/tools/building-unit-cost/#?g=III.C) housing up to 30.50 m | 19,150 | 23,400 | 22.2% |
+| [IV.A](/en/tools/building-unit-cost/#?g=IV.A) housing up to 51.50 m | 21,500 | 26,450 | 23.0% |
 
 This page belongs to **2026**; the table is not changed, so that you can find the right year when checking an older calculation. When the 2027 communiqué is published, the new year will get its own table and this section will show the change from 2026 to 2027. Until then, ask the authority which table it applies to transactions after 1 January 2027.
 

@@ -296,7 +296,7 @@ import ToolInfo from './ToolInfo.astro';
       const nb: [string, number][] = [[Tr('KDV hariç', 'Excl. VAT'), x.haric], [Tr('KDV dahil', 'Incl. VAT'), x.brut], ...(tk > 0 ? [[Tr('Aldığınız teklif, KDV hariç', 'Your quote, excl. VAT'), tk] as [string, number]] : [])];
       const nm = Math.max(...nb.map((r) => r[1])) || 1;
       $('nb').innerHTML = ok ? nb.map(([n, v]) => `<div class="r"><span>${n}</span><span class="t"><i style="width:${(v / nm) * 100}%"></i></span><span class="v">${money(v).replace(/ /g, '\u00a0')}</span></div>`).join('') : '';
-      const ly = $('ln-ym') as HTMLAnchorElement; ly.search = alanOk ? `?a=${A}` : '';
+      const ly = $('ln-ym') as HTMLAnchorElement; ly.hash = alanOk ? `?a=${A}` : '';
       try {
         const s: Record<string, string> = {};
         inputs.forEach((i) => { if (i.id) s[i.id] = i.value; });

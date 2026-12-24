@@ -29,6 +29,9 @@ for (const [dir, url] of [['./src/content/yazilar/', (s) => `/yazilar/${s}/`], [
     const fm = fs.readFileSync(dir + f, 'utf8').split('---')[1] || '';
     const d = (fm.match(/^updated:\s*(\S+)/m) || fm.match(/^date:\s*(\S+)/m) || [])[1];
     if (d) LASTMOD[url(f.slice(0, -3))] = new Date(d).toISOString();
+    // Yazı listesi en yeni yazının tarihini alır
+    const liste = SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + (dir.endsWith('/en/') ? '/en/posts/' : '/yazilar/');
+    if (d && !(LASTMOD[liste] >= new Date(d).toISOString())) LASTMOD[liste] = new Date(d).toISOString();
   }
 }
 

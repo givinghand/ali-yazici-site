@@ -60,7 +60,7 @@ Farkın yaklaşık %64’ü mekanik kalemlerden, %6’sı yazılım, elektrik ve
 
 **Fiyat tarihi ve kapsam:** 21.12.2026, 55,00 ₺/€. Raf taşıyıcılı çelik yapı, otomasyon, yazılım, yangın, mühendislik ve şantiye giderleri dahil; arsa, radye temel, çatı ve cephe kaplaması (işveren kapsamı), idari bina, kâr ve KDV hariç. Girdiler gerçek bir projeyi değil, hesap aracındaki referans senaryoyu gösterir.
 
-Aynı karşılaştırmayı araçta açabilirsiniz: [6 koridor](/araclar/asrs-anahtar-teslim/?ornek=referans) · [8 koridor](/araclar/asrs-anahtar-teslim/?koridor=8&L=133.5&W=55.6) · [6 koridor, 7 makine](/araclar/asrs-anahtar-teslim/?koridor=6&makine=7).
+Aynı karşılaştırmayı araçta açabilirsiniz: [6 koridor](/araclar/asrs-anahtar-teslim/#?ornek=referans) · [8 koridor](/araclar/asrs-anahtar-teslim/#?koridor=8&L=133.5&W=55.6) · [6 koridor, 7 makine](/araclar/asrs-anahtar-teslim/#?koridor=6&makine=7).
 
 ## Kendi deponuz için
 

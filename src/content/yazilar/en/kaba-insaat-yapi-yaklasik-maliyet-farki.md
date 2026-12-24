@@ -24,7 +24,7 @@ The example is a five-storey apartment block no higher than 21.50 m with a total
 | Per m² before VAT | TRY 6,643 | TRY 21,050 |
 | Amount with 20% VAT | TRY 11,957,293 | TRY 37,890,000 |
 | Price date | November 2026 | 2026 communiqué (3 Feb 2026) |
-| Open in the tool | [1,500 m², 5 storeys](/en/tools/structural-frame-cost/?a=1500&k=5&fiyat=2026-11) | [III.B, 1,500 m²](/en/tools/building-unit-cost/?g=III.B&a=1500) |
+| Open in the tool | [1,500 m², 5 storeys](/en/tools/structural-frame-cost/#?a=1500&k=5&fiyat=2026-11) | [III.B, 1,500 m²](/en/tools/building-unit-cost/#?g=III.B&a=1500) |
 
 The frame is about **32%** of the official figure. The share is not constant: it falls in a hotel with expensive finishes and rises in a plain warehouse.
 

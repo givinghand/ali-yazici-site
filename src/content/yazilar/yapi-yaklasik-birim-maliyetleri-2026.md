@@ -41,24 +41,24 @@ Grup koduna dokunduğunuzda hesaplayıcı aynı sınıf ve grupla açılır.
 
 | Sınıf | Grup | 2026 (TL/m², KDV hariç) | Örnek yapılar |
 | --- | --- | --- | --- |
-| I | [I.A](/araclar/yapi-yaklasik-maliyet/?g=I.A) | 2.600 | Basit tarımsal yapılar, pergola, 3 m'ye kadar bahçe duvarı |
-| I | [I.B](/araclar/yapi-yaklasik-maliyet/?g=I.B) | 3.900 | Basit ağıl, cam veya sert plastik sera |
-| I | [I.C](/araclar/yapi-yaklasik-maliyet/?g=I.C) | 4.200 | Su depoları, ahırlar, şarj istasyonları, istinat duvarları |
-| I | [I.D](/araclar/yapi-yaklasik-maliyet/?g=I.D) | 4.800 | Güneş enerjisi santralleri |
-| II | [II.A](/araclar/yapi-yaklasik-maliyet/?g=II.A) | 8.100 | İskeleler, genel depolar, tarım sanayi yapıları |
-| II | [II.B](/araclar/yapi-yaklasik-maliyet/?g=II.B) | 12.500 | Geçici yapılar, spor sahaları, hangarlar, kapalı pazarlar |
-| II | [II.C](/araclar/yapi-yaklasik-maliyet/?g=II.C) | 15.100 | 200 m² altı kırsal konutlar, hal binaları, hafif sanayi tesisleri |
-| III | [III.A](/araclar/yapi-yaklasik-maliyet/?g=III.A) | 19.800 | Akaryakıt istasyonları, garajlar, üç kata kadar (üç kat dahil) konutlar, anaokulları |
-| III | [III.B](/araclar/yapi-yaklasik-maliyet/?g=III.B) | 21.050 | Apart oteller, ilkokullar, üç katın üzerinde ve 21,50 m'ye kadar konutlar |
-| III | [III.C](/araclar/yapi-yaklasik-maliyet/?g=III.C) | 23.400 | Karakollar, huzurevleri, liseler, yurtlar |
-| IV | [IV.A](/araclar/yapi-yaklasik-maliyet/?g=IV.A) | 26.450 | 25.000 m² altı AVM'ler, fakülteler, 1–2 yıldızlı oteller |
-| IV | [IV.B](/araclar/yapi-yaklasik-maliyet/?g=IV.B) | 33.900 | Banka binaları, düğün salonları, büyük okullar |
-| IV | [IV.C](/araclar/yapi-yaklasik-maliyet/?g=IV.C) | 40.500 | Adliyeler, büyük AVM'ler, 200 yatak altı hastaneler, 3 yıldızlı oteller |
-| V | [V.A](/araclar/yapi-yaklasik-maliyet/?g=V.A) | 42.350 | Yüksekliği 51,50 m'yi aşan ofisler, karma kullanımlı yapılar, stadyumlar |
-| V | [V.B](/araclar/yapi-yaklasik-maliyet/?g=V.B) | 43.850 | 200–399 yataklı hastaneler, 4 yıldızlı oteller |
-| V | [V.C](/araclar/yapi-yaklasik-maliyet/?g=V.C) | 48.750 | Opera ve tiyatro binaları, 400 ve üzeri yataklı hastaneler, kongre merkezleri |
-| V | [V.D](/araclar/yapi-yaklasik-maliyet/?g=V.D) | 53.500 | Havalimanı terminalleri, metro istasyonları, 5 yıldızlı oteller |
-| V | [V.E](/araclar/yapi-yaklasik-maliyet/?g=V.E) | 103.500 | Rüzgâr enerjisi santralleri |
+| I | [I.A](/araclar/yapi-yaklasik-maliyet/#?g=I.A) | 2.600 | Basit tarımsal yapılar, pergola, 3 m'ye kadar bahçe duvarı |
+| I | [I.B](/araclar/yapi-yaklasik-maliyet/#?g=I.B) | 3.900 | Basit ağıl, cam veya sert plastik sera |
+| I | [I.C](/araclar/yapi-yaklasik-maliyet/#?g=I.C) | 4.200 | Su depoları, ahırlar, şarj istasyonları, istinat duvarları |
+| I | [I.D](/araclar/yapi-yaklasik-maliyet/#?g=I.D) | 4.800 | Güneş enerjisi santralleri |
+| II | [II.A](/araclar/yapi-yaklasik-maliyet/#?g=II.A) | 8.100 | İskeleler, genel depolar, tarım sanayi yapıları |
+| II | [II.B](/araclar/yapi-yaklasik-maliyet/#?g=II.B) | 12.500 | Geçici yapılar, spor sahaları, hangarlar, kapalı pazarlar |
+| II | [II.C](/araclar/yapi-yaklasik-maliyet/#?g=II.C) | 15.100 | 200 m² altı kırsal konutlar, hal binaları, hafif sanayi tesisleri |
+| III | [III.A](/araclar/yapi-yaklasik-maliyet/#?g=III.A) | 19.800 | Akaryakıt istasyonları, garajlar, üç kata kadar (üç kat dahil) konutlar, anaokulları |
+| III | [III.B](/araclar/yapi-yaklasik-maliyet/#?g=III.B) | 21.050 | Apart oteller, ilkokullar, üç katın üzerinde ve 21,50 m'ye kadar konutlar |
+| III | [III.C](/araclar/yapi-yaklasik-maliyet/#?g=III.C) | 23.400 | Karakollar, huzurevleri, liseler, yurtlar |
+| IV | [IV.A](/araclar/yapi-yaklasik-maliyet/#?g=IV.A) | 26.450 | 25.000 m² altı AVM'ler, fakülteler, 1–2 yıldızlı oteller |
+| IV | [IV.B](/araclar/yapi-yaklasik-maliyet/#?g=IV.B) | 33.900 | Banka binaları, düğün salonları, büyük okullar |
+| IV | [IV.C](/araclar/yapi-yaklasik-maliyet/#?g=IV.C) | 40.500 | Adliyeler, büyük AVM'ler, 200 yatak altı hastaneler, 3 yıldızlı oteller |
+| V | [V.A](/araclar/yapi-yaklasik-maliyet/#?g=V.A) | 42.350 | Yüksekliği 51,50 m'yi aşan ofisler, karma kullanımlı yapılar, stadyumlar |
+| V | [V.B](/araclar/yapi-yaklasik-maliyet/#?g=V.B) | 43.850 | 200–399 yataklı hastaneler, 4 yıldızlı oteller |
+| V | [V.C](/araclar/yapi-yaklasik-maliyet/#?g=V.C) | 48.750 | Opera ve tiyatro binaları, 400 ve üzeri yataklı hastaneler, kongre merkezleri |
+| V | [V.D](/araclar/yapi-yaklasik-maliyet/#?g=V.D) | 53.500 | Havalimanı terminalleri, metro istasyonları, 5 yıldızlı oteller |
+| V | [V.E](/araclar/yapi-yaklasik-maliyet/#?g=V.E) | 103.500 | Rüzgâr enerjisi santralleri |
 
 Tabloda her gruptan seçilmiş örnekler var; tam liste ve kesin sınıflandırma tebliğin kendisindedir.
 
@@ -66,11 +66,11 @@ Tabloda her gruptan seçilmiş örnekler var; tam liste ve kesin sınıflandırm
 
 | Grup | 2025 (TL/m²) | 2026 (TL/m²) | Artış |
 | --- | ---: | ---: | ---: |
-| [II.A](/araclar/yapi-yaklasik-maliyet/?g=II.A) genel amaçlı depo | 6.600 | 8.100 | %22,7 |
-| [III.A](/araclar/yapi-yaklasik-maliyet/?g=III.A) üç kata kadar konut | 17.100 | 19.800 | %15,8 |
-| [III.B](/araclar/yapi-yaklasik-maliyet/?g=III.B) 21,50 m'ye kadar konut | 18.200 | 21.050 | %15,7 |
-| [III.C](/araclar/yapi-yaklasik-maliyet/?g=III.C) 30,50 m'ye kadar konut | 19.150 | 23.400 | %22,2 |
-| [IV.A](/araclar/yapi-yaklasik-maliyet/?g=IV.A) 51,50 m'ye kadar konut | 21.500 | 26.450 | %23,0 |
+| [II.A](/araclar/yapi-yaklasik-maliyet/#?g=II.A) genel amaçlı depo | 6.600 | 8.100 | %22,7 |
+| [III.A](/araclar/yapi-yaklasik-maliyet/#?g=III.A) üç kata kadar konut | 17.100 | 19.800 | %15,8 |
+| [III.B](/araclar/yapi-yaklasik-maliyet/#?g=III.B) 21,50 m'ye kadar konut | 18.200 | 21.050 | %15,7 |
+| [III.C](/araclar/yapi-yaklasik-maliyet/#?g=III.C) 30,50 m'ye kadar konut | 19.150 | 23.400 | %22,2 |
+| [IV.A](/araclar/yapi-yaklasik-maliyet/#?g=IV.A) 51,50 m'ye kadar konut | 21.500 | 26.450 | %23,0 |
 
 Bu sayfa **2026 yılına aittir**; eski tarihli bir hesabı kontrol ederken doğru yılı bulabilmeniz için tablo değiştirilmez. 2027 tebliği yayımlandığında yeni yıl ayrı bir tabloyla eklenecek ve bu bölümde 2026–2027 değişimi gösterilecek. O zamana kadar 1 Ocak 2027 sonrası işlemler için idarenin hangi tabloyu esas aldığını sorun.
 

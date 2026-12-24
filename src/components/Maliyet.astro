@@ -30,7 +30,7 @@ const den = denetimBedeli({ alan: s.alan, sinif, sure: 1 } as any);
 const diger = ev ? [1, 2, 3].map((kat) => { const h = kaba(s.alan, kat, { temel }); return { ad: T(`${kat} kat`, `${kat} ${kat > 1 ? 'storeys' : 'storey'}`), on: kat === s.kat, a: `${n(s.alan / kat)} m²`, b: `${n(h.beton, 1)} m³`, c: tl(h.brut), f: h.brut }; })
   : [500, 1000, 1500, 3000, 6000, 10000].concat([500, 1000, 1500, 3000, 6000, 10000].includes(s.alan) ? [] : [s.alan]).sort((a, b) => a - b).map((a) => ({ ad: `${n(a)} m²`, on: a === s.alan, a: tl(a * g.tl), b: tl(a * g.tl * 1.2), c: tl(denetimBedeli({ alan: a, sinif } as any).haric) }));
 const komsu = GRUPLAR.slice(Math.max(0, i - 2), i + 3);
-const arac = (slug: string, q: string) => href(`/araclar/${slug}`, lang) + '/' + q;
+const arac = (slug: string, q: string) => href(`/araclar/${slug}`, lang) + '/#' + q;
 const yazi = (p: string) => (tr ? `/yazilar/${p}` : `/en/posts/${enSlug(p)}`);
 const pay = Math.round((k.haric / net) * 100);
 const faq: [string, string][] = [

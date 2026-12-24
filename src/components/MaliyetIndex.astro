@@ -36,6 +36,6 @@ const faq: [string, string][] = [
   <h2>{T('18 grupta 1.000 m² yapı', '1,000 m² in all 18 groups')}</h2>
   <div class="dt-tw"><table>
     <thead><tr><th>{T('Grup', 'Group')}</th><th class="r">TL/m²</th><th class="r">{T('1.000 m², KDV hariç', '1,000 m², excl. VAT')}</th></tr></thead>
-    <tbody>{GRUPLAR.map((g) => <tr><th><a class="link" href={`${href('/araclar/yapi-yaklasik-maliyet', lang)}/?g=${g.id}&a=1000`}>{g.id}</a></th><td class="r">{n(g.tl)}</td><td class="r">{tl(g.tl * 1000)}</td></tr>)}</tbody>
+    <tbody>{GRUPLAR.map((g) => <tr><th><a class="link" href={`${href('/araclar/yapi-yaklasik-maliyet', lang)}/#?g=${g.id}&a=1000`}>{g.id}</a></th><td class="r">{n(g.tl)}</td><td class="r">{tl(g.tl * 1000)}</td></tr>)}</tbody>
   </table></div>
 </Detay>

@@ -56,7 +56,7 @@ Bazı sözleşmelerde ağırlıklı formül yerine **genel endeks** yöntemi ön
 | Pn | 1,279969 | 1,344744 |
 | Görünen katsayıyla | 10.000.000 × 0,90 × 0,279969 ≈ 2.519.721 TL | 10.000.000 × 0,90 × 0,344744 ≈ 3.102.696 TL |
 | **Tam hassasiyetle fiyat farkı** | **2.519.722,47 TL** | **3.102.698,82 TL** |
-| Araçta aç | [genel endeks örneği](/araclar/fiyat-farki/?ornek=genel) | [ağırlıklı örnek](/araclar/fiyat-farki/?ornek=1) |
+| Araçta aç | [genel endeks örneği](/araclar/fiyat-farki/#?ornek=genel) | [ağırlıklı örnek](/araclar/fiyat-farki/#?ornek=1) |
 
 | Formülde | Bu örnekte (genel endeks) |
 |---|---|

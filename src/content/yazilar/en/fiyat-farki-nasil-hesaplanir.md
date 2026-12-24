@@ -56,7 +56,7 @@ Suppose the tender took place in November 2025 and the work programme foresees T
 | Pn | 1.279969 | 1.344744 |
 | With the rounded coefficient | 10,000,000 × 0.90 × 0.279969 ≈ TRY 2,519,721 | 10,000,000 × 0.90 × 0.344744 ≈ TRY 3,102,696 |
 | **Adjustment at full precision** | **TRY 2,519,722.47** | **TRY 3,102,698.82** |
-| Open in the tool | [general index example](/en/tools/price-escalation/?ornek=genel) | [weighted example](/en/tools/price-escalation/?ornek=1) |
+| Open in the tool | [general index example](/en/tools/price-escalation/#?ornek=genel) | [weighted example](/en/tools/price-escalation/#?ornek=1) |
 
 | In the formula | In this example (general index) |
 |---|---|

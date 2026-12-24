@@ -60,7 +60,7 @@ About 64% of the difference comes from the mechanical items and 6% from software
 
 **Price date and scope:** 21 December 2026, ₺55.00/€. Includes the rack-supported steel structure, automation, software, fire protection, engineering and site running costs; excludes land, raft foundation, roof and wall cladding (client scope), office building, profit and VAT. The inputs are the reference scenario of the calculation tool, not a real project.
 
-You can open the same comparison in the tool: [6 aisles](/en/tools/asrs-turnkey/?ornek=referans) · [8 aisles](/en/tools/asrs-turnkey/?koridor=8&L=133.5&W=55.6) · [6 aisles, 7 cranes](/en/tools/asrs-turnkey/?koridor=6&makine=7).
+You can open the same comparison in the tool: [6 aisles](/en/tools/asrs-turnkey/#?ornek=referans) · [8 aisles](/en/tools/asrs-turnkey/#?koridor=8&L=133.5&W=55.6) · [6 aisles, 7 cranes](/en/tools/asrs-turnkey/#?koridor=6&makine=7).
 
 ## For your own warehouse
 

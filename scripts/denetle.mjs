@@ -17,14 +17,15 @@ const harita = new Set(fs.readdirSync(kok).filter((f) => /^sitemap-\d+\.xml$/.te
 const basliklar = new Map();
 for (const [yol, s] of S) {
   const hata = (m) => hatalar.push(`${yol}: ${m}`);
-  if (s.yonlen) continue;
+  if (s.yonlen) { if (s.noindex) hata('yönlendirme sayfasında noindex olmaz'); if (!s.canonical || !S.has(yolu(s.canonical)) || S.get(yolu(s.canonical)).yonlen) hata(`yönlendirme hedefi geçersiz: ${s.canonical}`); continue; }
   const govde = s.h.replace(/<(script|style|template)[\s\S]*?<\/\1>/g, '');
   for (const m of govde.matchAll(/<a\b[^>]*?\shref=(?:"([^"]*)"|([^\s>]+))/g)) {
     const u = (m[1] ?? m[2]).replace(/&amp;/g, '&');
     if (/^(mailto|tel|https?|data|javascript):/.test(u) && !u.startsWith(site.origin)) continue;
     const t = new URL(u, site.origin + taban + yol), p = yolu(t.href);
+    if (t.search) hata(`parametreli bağlantı (tarama israfı, #?… kullanın) ${u}`);
     if (!varMi(p)) hata(`kırık bağlantı ${u}`);
-    else if (t.hash.length > 1) { const x = S.get(p) || S.get(p + '/'); if (x && !x.yonlen && !x.ids.has(decodeURIComponent(t.hash.slice(1)))) hata(`olmayan çapa ${u}`); }
+    else if (t.hash.length > 1 && !t.hash.startsWith('#?')) { const x = S.get(p) || S.get(p + '/'); if (x && !x.yonlen && !x.ids.has(decodeURIComponent(t.hash.slice(1)))) hata(`olmayan çapa ${u}`); }
   }
   if (s.noindex || yol.startsWith('/og/') || yol.startsWith('/cv/') || yol === '/404.html') continue;
   const h1 = (govde.match(/<h1[\s>]/g) || []).length;

@@ -64,7 +64,7 @@ const bolum = [
 // Üç ihtiyaç, üç doğrudan eylem: hesaplar (son açılanlar öne geçer, landing.ts), çok kullanılan dosyalar, iş sırasıyla rehber
 const ihtiyac = [
   { k: 'hesap', b: T('Hesap yapmak istiyorum', 'I want to calculate'), t: T('Önce son açtığınız araçlar', 'Your most recent tools come first'),
-    l: ['fiyat-farki', 'yapi-yaklasik-maliyet', 'kaba-yapi-maliyet', 'yapi-denetim-bedeli', 'asrs-anahtar-teslim'].map((x) => live.find((y) => y.slug === x)!).filter(Boolean).map((x) => ({ s: x.slug, h: rh(`/araclar/${x.slug}`) + (x.slug === 'fiyat-farki' ? '/?ornek=1' : ''), n: toolText(x, lang).name, g: x.slug === 'fiyat-farki' ? T('örnekle aç', 'open with example') : '', o: '' })),
+    l: ['fiyat-farki', 'yapi-yaklasik-maliyet', 'kaba-yapi-maliyet', 'yapi-denetim-bedeli', 'asrs-anahtar-teslim'].map((x) => live.find((y) => y.slug === x)!).filter(Boolean).map((x) => ({ s: x.slug, h: rh(`/araclar/${x.slug}`) + (x.slug === 'fiyat-farki' ? '/#?ornek=1' : ''), n: toolText(x, lang).name, g: x.slug === 'fiyat-farki' ? T('örnekle aç', 'open with example') : '', o: '' })),
     go: [rh('/araclar'), T('Araçları karşılaştır', 'Compare the tools')] },
   { k: 'dosya', b: T('Bir dosyaya ihtiyacım var', 'I need a file'), t: T('En çok kullanılan Excel şablonları', 'The most used Excel templates'),
     l: ['hakedis-icmal-sablonu', 'gunluk-santiye-raporu-sablonu', 'metraj-cetveli-sablonu', 'nakit-akisi-s-egrisi-sablonu'].map((x) => SABLONLAR.find((y) => sabAd(y) === x)!).map((x) => ({ s: '', h: sabHref(x), n: ek ? sabAdi[sabAd(x)] : tr ? x.tr[0] : x.en[0], g: '.xlsx', o: ek ? x.en[0] : '' })),
@@ -94,7 +94,7 @@ const ihtiyac = [
               <a class="btn red mag" href={rh('/araclar')}><span class="uz">{T('Maliyet araçlarını karşılaştır', 'Compare the cost tools')}</span><span class="ks">{T('Maliyet hesapla', 'Estimate a cost')}</span> <span class="ar">→</span></a>
               <a class="lx-link" href={rh('/araclar/fiyat-farki')}><span class="uz">{T('Hakediş fiyat farkı', 'Payment escalation')}</span><span class="ks">{T('Fiyat farkı', 'Escalation')}</span> <span class="ar">→</span></a>
             </div>
-            <p class="lx-orn"><a href={rh('/araclar/fiyat-farki') + '/?ornek=1'}><small>{T('Örnek: 10.000.000 TL hakediş, Kasım 2025 → Kasım 2026, ağırlıklı formül', 'Example: TRY 10,000,000 payment, Nov 2025 → Nov 2026, weighted formula')}</small><b dir="ltr">{tr ? '3.102.698,82 TL' : 'TRY 3,102,698.82'}</b> <span>{T('fiyat farkı', 'escalation')}</span></a></p>
+            <p class="lx-orn"><a href={rh('/araclar/fiyat-farki') + '/#?ornek=1'}><small>{T('Örnek: 10.000.000 TL hakediş, Kasım 2025 → Kasım 2026, ağırlıklı formül', 'Example: TRY 10,000,000 payment, Nov 2025 → Nov 2026, weighted formula')}</small><b dir="ltr">{tr ? '3.102.698,82 TL' : 'TRY 3,102,698.82'}</b> <span>{T('fiyat farkı', 'escalation')}</span></a></p>
             <ul class="lx-facts">{[0, 1, 2, 4].map((i) => <li><a href={bolum[i].h}><b>{bolum[i].stat[0]}</b> {bolum[i].stat[1]}</a></li>)}</ul>
           </div>
           {phases.map((p, i) => (

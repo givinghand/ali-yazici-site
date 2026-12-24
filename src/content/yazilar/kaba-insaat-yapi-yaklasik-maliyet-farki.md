@@ -24,7 +24,7 @@ tags: [kaba-inşaat, yapı-yaklaşık-maliyeti, maliyet, birim-maliyet, teklif]
 | m² başına, KDV hariç | 6.643 TL | 21.050 TL |
 | Bedel, %20 KDV dahil | 11.957.293 TL | 37.890.000 TL |
 | Fiyat tarihi | Kasım 2026 | 2026 tebliği (03.02.2026) |
-| Araçta aç | [1.500 m², 5 kat](/araclar/kaba-yapi-maliyet/?a=1500&k=5&fiyat=2026-11) | [III.B, 1.500 m²](/araclar/yapi-yaklasik-maliyet/?g=III.B&a=1500) |
+| Araçta aç | [1.500 m², 5 kat](/araclar/kaba-yapi-maliyet/#?a=1500&k=5&fiyat=2026-11) | [III.B, 1.500 m²](/araclar/yapi-yaklasik-maliyet/#?g=III.B&a=1500) |
 
 Karkas, resmî bedelin yaklaşık **%32**'sidir. Bu oran her yapıda aynı değildir; ince işi pahalı bir otelde düşer, sade bir depoda yükselir.
 

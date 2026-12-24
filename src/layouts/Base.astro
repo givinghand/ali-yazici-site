@@ -95,10 +95,12 @@ const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Araç bağlantılarındaki seçim #?g=III.B biçiminde taşınır, açılışta ?g=III.B olur: böylece her seçim ayrı bir sayfa adresi sayılmaz. -->
   <!-- Yalnız kök adres (/) ziyaretçinin diline geçer. Doğrudan açılan her sayfa kendi dilinde kalır, dil önerisi altta bir düğmeyle sunulur. -->
-  <script is:inline>(function(){try{var d=document.documentElement,A=JSON.parse(d.getAttribute('data-alt')||'{}'),K='ay-lang',S=['tr','en','de','fr','es','ar','ru'];
+  <script is:inline>(function(){try{var h=function(){if(location.hash.indexOf('#?')===0)history.replaceState(history.state,'',location.pathname+location.hash.slice(1))};h();document.addEventListener('astro:after-swap',h)}catch(_){}
+try{var d=document.documentElement,A=JSON.parse(d.getAttribute('data-alt')||'{}'),K='ay-lang',S=['tr','en','de','fr','es','ar','ru'];
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('.lsm a[hreflang],.oner a[hreflang]');if(a)try{localStorage.setItem(K,a.getAttribute('hreflang'))}catch(_){}},true);
-if(navigator.webdriver||/bot|crawl|spider|slurp|preview|lighthouse|headless/i.test(navigator.userAgent))return;
+if(navigator.webdriver||/bot|google-|googleother|crawl|spider|slurp|preview|lighthouse|headless/i.test(navigator.userAgent))return;
 var r=document.referrer;if(r&&r.indexOf(location.origin)===0)return;
 var p=null;try{p=localStorage.getItem(K)}catch(_){}
 if(S.indexOf(p)<0){var n=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'']).map(function(l){return String(l).toLowerCase().slice(0,2)}),b=null,i,z='';

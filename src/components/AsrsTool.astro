@@ -828,9 +828,9 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
   .lokout.yer { margin: 10px 0 2px; padding: 9px 12px; background: var(--paper-2); border-left: 3px solid var(--acc); font: 500 12.5px/1.55 var(--mono) }
   .lokout.yer.bad { border-left-color: var(--bad) }
   .kur-v { font: 600 13px/1.4 var(--mono); color: var(--ink); align-self: center } .kur-v.bad { color: var(--bad) }
-  .iso { margin: 0 0 14px; padding: 10px 10px 8px; border: 1px solid var(--rule); background: var(--paper-2); color: var(--ink) }
+  .iso { margin: 0 0 14px; padding: 0 0 10px; border-radius: 10px; overflow: hidden; background: linear-gradient(135deg, #070b1d, #0b1d33 55%, #14102e); color: #e0fbff; box-shadow: 0 0 0 1px rgba(103, 232, 249, .25), 0 14px 40px -18px rgba(34, 211, 238, .45) }
   .iso .iso-cv { display: block; width: 100%; aspect-ratio: 360 / 260; height: auto }
-  .iso figcaption { font: 500 11px/1.45 var(--mono); color: var(--ink-2); margin-top: 6px; text-align: center; letter-spacing: .01em }
+  .iso figcaption { font: 500 11px/1.45 var(--mono); color: #a5f3fc; margin-top: 6px; padding: 0 10px; text-align: center; letter-spacing: .01em }
   .iso :global(.g-zem) { fill: color-mix(in srgb, var(--ink) 5%, transparent); stroke: var(--ink); stroke-width: .5; stroke-opacity: .35 }
   .iso :global(.g-duv) { fill: color-mix(in srgb, var(--ink) 3%, transparent); stroke: var(--ink); stroke-width: .5; stroke-opacity: .3 }
   .iso :global(.g-cat) { fill: none; stroke: var(--ink); stroke-width: .6; stroke-dasharray: 3 2.5; opacity: .45 } .iso :global(.g-kn) { stroke: var(--ink); stroke-width: .6; stroke-dasharray: 3 2.5; opacity: .45 }
@@ -1111,8 +1111,8 @@ const nf1 = new Intl.NumberFormat(en ? 'en-GB' : 'tr-TR', { minimumFractionDigit
       const kor = GEO[`G.kor.${aile}`] ?? 1.7, der = GEO[`G.derin.${aile}`] ?? 1.25, goz = GEO[`G.goz.${aile}`] ?? 2.8;
       const Hr = Math.max(1, H - 1.2); // raf üstü ile çatı arasında boşluk
       // en yönünde yerleşim: yan pay + her koridor için [raf | koridor | raf]
-      const yan = Math.min(2, W * 0.04), gerek = A * (kor + 2 * d * der), f = A ? Math.min(1.25, (W - yan) / gerek) : 1; // koridor okunaklı olsun diye ekranda en az modülün %26'sı
-      const mod = A ? (W - yan) / A : 0, a = A ? Math.min(mod * 0.42, Math.max(kor * f, mod * 0.26)) : 0, r = A ? Math.min(d * der * f, (mod - a) / 2) : 0, y0 = A ? (W - A * (a + 2 * r)) / 2 : 0;
+      const yan = Math.min(2, W * 0.04), gerek = A * (kor + 2 * d * der), f = A ? Math.min(1.25, (W - yan) / gerek) : 1; // koridor okunaklı olsun diye ekranda en az modülün %32'si
+      const mod = A ? (W - yan) / A : 0, a = A ? Math.min(mod * 0.42, Math.max(kor * f, mod * 0.32)) : 0, r = A ? Math.min(d * der * f, (mod - a) / 2) : 0, y0 = A ? (W - A * (a + 2 * r)) / 2 : 0;
       const bloklar: number[][] = []; // [yBaş, ySon]
       const koridorlar: number[] = []; // koridor ekseni
       for (let i = 0; i < A; i++) { const b = y0 + i * (a + 2 * r); bloklar.push([b, b + r]); koridorlar.push(b + r + a / 2); bloklar.push([b + r + a, b + 2 * r + a]); }

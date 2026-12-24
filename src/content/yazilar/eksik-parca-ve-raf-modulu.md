@@ -75,7 +75,7 @@ Eksik levhayla bir üst seviyeye çıkılıp çıkılamayacağı ustabaşının 
 | Etkilenen iş | M-08, 3. seviye bağlantıları |
 | Kapanış | Gelen adet, takıldığı tarih, kontrol eden |
 
-Beklenen teslim tarihini [üç haftalık plandaki](/sablonlar/uc-haftalik-detay-plan-sablonu) engel sütununa yazın. Raf sistemlerinin türleri için [depo raf sistemleri](/yazilar/depo-raf-sistemleri-cesitleri) yazısına bakabilirsiniz.
+Beklenen teslim tarihini [üç haftalık plandaki](/sablonlar/uc-haftalik-detay-plan-sablonu) engel sütununa yazın. Bütün ürünlerin fabrikadan montaja kadar izlenmesini [şantiye envanter takibi](/yazilar/santiye-envanter-takibi) yazısında anlattım. Raf sistemlerinin türleri için [depo raf sistemleri](/yazilar/depo-raf-sistemleri-cesitleri) yazısına bakabilirsiniz.
 
 ## Sık sorulan sorular
 

@@ -17,6 +17,17 @@ export const YAZI_GORSEL: Record<string, Gorsel> = {
       { ad: ['Raf', 'Rack'], txt: ['Palet göze bırakılır, stok kaydı işlenir (5)', 'Pallet set down, stock record updated (5)'] },
       { ad: ['Çıkış', 'Exit'], txt: ['Dönüşte çıkış paleti alınır, rampaya iner (6–7)', 'An outbound pallet is picked up on the way back (6–7)'] }],
     not: ['Parantezdeki numaralar aşağıdaki kesitin ve listenin numaralarıdır.', 'Numbers in brackets match the drawing and the list below.'] },
+  envanter: {
+    baslik: ['Sahadaki malzeme kaç modüle yetiyor?', 'How many modules does the material on site cover?'],
+    cubuk: [{ son: 100, sat: [
+      { ad: ['Ayak', 'Uprights'], p: [{ v: 100 }], txt: ['100 modül', '100 modules'] },
+      { ad: ['Palet kirişi', 'Pallet beams'], p: [{ v: 70 }], txt: ['70 modül', '70 modules'] },
+      { ad: ['Deprem kolonu', 'Seismic columns'], p: [{ v: 80 }], txt: ['80 modül', '80 modules'] },
+      { ad: ['Deprem çaprazı', 'Seismic braces'], p: [{ v: 36, t: 'b' }], txt: ['36 modül', '36 modules'] },
+      { ad: ['Sigma profil', 'Sigma profiles'], p: [{ v: 70 }], txt: ['70 modül', '70 modules'] },
+      { ad: ['Cıvata', 'Bolts'], p: [{ v: 100 }], txt: ['100 modül', '100 modules'] },
+      { ad: ['Somun', 'Nuts'], p: [{ v: 80 }], txt: ['80 modül', '80 modules'] }] }],
+    fark: ['Tamamlanabilecek modül: 36', 'Modules that can be completed: 36'] },
   senaryo: {
     baslik: ['Beş senaryoda geri ödeme süresi, aynı ölçekte', 'Payback in the five scenarios, on one scale'],
     cubuk: [{ son: 32.2, sat: [

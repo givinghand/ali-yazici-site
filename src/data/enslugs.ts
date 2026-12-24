@@ -37,6 +37,7 @@ export const EN_SLUG: Record<string, string> = {
   'montaj-teklifi-karsilastirma': 'comparing-erection-quotes',
   'kalip-metraji-iki-olcum-kurali': 'formwork-measurement-two-rules',
   'hakedis-ve-tahsilat-tarihleri': 'approved-payment-to-cash',
+  'santiye-envanter-takibi': 'construction-site-inventory-tracking',
   'hakedis-ingilizce-karsiligi': 'hakedis-in-english',
 };
 const TR_SLUG: Record<string, string> = Object.fromEntries(Object.entries(EN_SLUG).map(([t, e]) => [e, t]));

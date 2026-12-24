@@ -728,5 +728,35 @@
    "tr": "Defter yanında bilgisayarda yazan eller",
    "en": "Hands typing beside a notebook"
   }
+ ],
+ "santiye-envanter-takibi": [
+  {
+   "f": "rafta-istiflenmis-celik-profiller",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Rafta istiflenmiş çelik profiller",
+   "en": "Steel profiles stacked on a storage rack"
+  },
+  {
+   "f": "sayim-formu-dolduran-gorevli",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Sayım formu dolduran görevli",
+   "en": "Person filling in a count form"
+  },
+  {
+   "f": "cesitli-civata-somun-ve-pullar",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Çeşitli cıvata, somun ve pullar",
+   "en": "Assorted bolts, nuts and washers"
+  },
+  {
+   "f": "capraz-bagli-celik-tasiyicilar",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Çapraz bağlı çelik taşıyıcılar",
+   "en": "Braced steel framework"
+  }
  ]
 }

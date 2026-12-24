@@ -6,5 +6,6 @@ export const SEMALAR: Record<string, [string, string]> = {
   'hakedis-akisi': ['Karar: ücret ve SGK belgesi tamamlanmadan 4. adıma, yani kesinti ve onaya geçmeyin.', 'Decision: do not move to step 4, deductions and approval, until the wage and social security records are complete.'],
   'yaptirim-merdiveni': ['Karar: her adıma bir önceki adımın yazılı kaydıyla geçin; atladığınız adımın gerekçesini de yazın.', 'Decision: move up a step only with the written record of the one before, and note the reason for any step you skip.'],
   'test-siniri': ['Karar: testten önce hangi sınırın ölçüleceğini yazın; aynı gün A kuralıyla %90, B kuralıyla %75 çıkıyor.', 'Decision: agree which boundary is measured before the test; the same day gives 90% under rule A and 75% under rule B.'],
+  'envanter-akisi': ['Karar: belgesi olmayan hareketi miktara işlemeyin; her fark, malzemenin kimde olduğunu gösterir.', 'Decision: do not record a movement without its document; each difference shows who holds the material.'],
   'palet-izi': ['Karar: kayıp paleti ararken zincirdeki ilk eksik kayıttan başlayın, son görünen yerden değil.', 'Decision: when a pallet goes missing, start from the first missing record in the chain, not the last place it was seen.'],
 };

@@ -60,3 +60,19 @@ yaz('perde-kalip', (T) => {
   return svg(1060, 490, b, T('Kapı boşluklu perde: ön görünüş ve kesit', 'Wall with a door opening: elevation and section'));
 });
 console.log('tamam');
+
+// 4. Envanter akışı: dört miktar, üç kontrol, malzemenin yeri (yazıdaki KR-27 satırı)
+yaz('envanter-akisi', (T) => {
+  const n = (v) => v.toLocaleString(T('tr-TR', 'en-US'));
+  const k = [[T('Üretilecek', 'Total to'), T('toplam', 'be made'), 18600], [T('Sahaya', 'Received'), T('gelen', 'on site'), 11400], [T('Taşerona', 'Issued to'), T('teslim', 'subcontractor'), 8700], [T('Çelik montajı', 'Steel'), T('yapılan', 'erected'), 7200]];
+  const g = [[T('İrsaliye', 'Delivery note'), T('ve sayım', 'and count'), T('Fabrikada', 'At factory'), T('ya da yolda', 'or in transit')], [T('Talep ve', 'Request and'), T('teslim fişi', 'issue slip'), T('Ana yüklenici', 'In the main'), T('deposunda', 'store')], [T('Haftalık', 'Weekly'), T('ortak sayım', 'joint count'), T('Taşeronun', 'With the'), T('elinde', 'subcontractor')]];
+  const W = 164, x = [36, 311, 586, 860], y = 150;
+  let b = t(36, 52, T('Palet kirişi KR-27, adet', 'Pallet beam KR-27, pieces'), 22, C.ink, 'start', 650);
+  k.forEach(([a, c, v], i) => { b += box(x[i], y, W, 130, C.teal, 'rgba(95,224,211,.10)') + t(x[i] + W / 2, y + 36, [a, c], 20) + t(x[i] + W / 2, y + 108, n(v), 28, C.teal, 'middle', 700); });
+  g.forEach(([a, c, d, e], i) => {
+    const m = (x[i] + W + x[i + 1]) / 2;
+    b += ok(`M${x[i] + W + 6} ${y + 65}H${x[i + 1] - 8}`) + t(m, y - 44, [a, c], 19, C.org, 'middle', 600) + `<path d="M${m} ${y - 10}V${y + 54}" stroke="${C.org}" stroke-width="2" stroke-dasharray="5 5"/>`;
+    b += `<path d="M${m} ${y + 76}V${y + 164}" stroke="${C.line}" stroke-width="2"/>` + box(m - 92, y + 166, 184, 112) + t(m, y + 198, [d, e], 19, C.dim) + t(m, y + 262, n(k[i][2] - k[i + 1][2]), 25, C.ink, 'middle', 700);
+  });
+  return svg(1060, 456, b, T('Envanterdeki dört miktar ve aralarındaki kontroller', 'Four inventory quantities and the checks between them'));
+});

@@ -75,7 +75,7 @@ Whether you can go up a level with a plate missing is not the foreman’s decisi
 | Work affected | M-08, level 3 connections |
 | Close-out | Quantity received, date fitted, checked by |
 
-Enter the expected delivery date in the constraint column of the [three-week look-ahead](/en/templates/three-week-look-ahead). For the types of racking, see [warehouse racking systems](/en/posts/warehouse-racking-system-types).
+Enter the expected delivery date in the constraint column of the [three-week look-ahead](/en/templates/three-week-look-ahead). To follow every product from the factory to erection, see [site inventory tracking](/en/posts/construction-site-inventory-tracking). For the types of racking, see [warehouse racking systems](/en/posts/warehouse-racking-system-types).
 
 ## Frequently asked questions
 

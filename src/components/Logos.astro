@@ -26,7 +26,7 @@ const rows = [firms, [...firms].reverse()];
       <div>
         {[0, 1].map((k) => row.map((f) => (
           <span class:list={['lt', { alt: r }]} aria-hidden={k ? 'true' : undefined} style={`--h:${f.hue}`}>
-            {f.logo ? <span class="lp"><img src={f.logo.src} style={`width:${logoWidth(f.logo.r, 150 * 26, 190, 38)}px;aspect-ratio:${f.logo.r.toFixed(3)}`} alt={k || r ? '' : `${f.name} ${tt(lang)('logosu', 'logo')}`} decoding="async" /></span> : <i>{f.mark}</i>}
+            {f.logo ? <span class="lp"><img src={f.logo.src} style={`width:${logoWidth(f.logo.r, 150 * 26, 190, 38)}px;aspect-ratio:${f.logo.r.toFixed(3)}`} alt={k || r ? '' : `${f.name} ${tt(lang)('logosu', 'logo')}`} loading="lazy" decoding="async" /></span> : <i>{f.mark}</i>}
             <span class="ln"><b>{f.name}</b><small>{r ? f.role : f.place} · {f.years}</small></span>
           </span>
         )))}

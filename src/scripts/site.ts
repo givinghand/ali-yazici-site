@@ -1,6 +1,6 @@
 // Tüm sayfalarda çalışan etkileşimler. View Transitions ile her sayfa geçişinde yeniden kurulur.
 import { hero } from './hero';
-import { intro, split, marquee, cursor, ambient, tilt, spotlight, rails, scrollFx, ripple, interact } from './fx';
+import { intro, split, marquee, ambient, tilt, spotlight, rails, scrollFx, ripple, interact } from './fx';
 import { stage } from './stage';
 import { flyStage } from './flystage';
 import { edu, certs } from './edu';
@@ -16,6 +16,7 @@ import { olay } from './olay';
 import { kaydirinca, simdi, degisken, boyandi } from './kare';
 import { uyku } from './uyku';
 import { isikKur } from './isik';
+import { imlec } from './imlec';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -516,7 +517,7 @@ async function init() {
   const steps: (() => void)[] = [
     () => { const cv = document.getElementById('hero-cv') as HTMLCanvasElement | null; if (cv) cleanups.push(hero(cv)); },
     () => cleanups.push(landing()),
-    intro, cursor, ambient, autoReveal, () => cleanups.push(sectionGates()),
+    intro, ambient, autoReveal, () => cleanups.push(sectionGates()),
     () => cleanups.push(stage(), flyStage()),
     () => cleanups.push(edu(), certs(), split(), marquee()),
     () => cleanups.push(tilt(), spotlight()), () => cleanups.push(rails(), scrollFx()),
@@ -536,5 +537,7 @@ async function init() {
   }
 }
 
+// İmleç sayfanın yüklenmesini, görselleri ya da açılış animasyonlarını beklemez
+imlec();
 isikKur();
 document.addEventListener('astro:page-load', init);

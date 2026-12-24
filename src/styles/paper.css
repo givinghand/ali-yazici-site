@@ -30,7 +30,9 @@ body.paper .foot { background: var(--paper); color: var(--ink); border-top: 1px 
 body.paper .foot a:hover { color: var(--ink-2) }
 body.paper .totop { background: var(--ink); color: var(--paper); border-radius: 0; box-shadow: none }
 body.paper .prog, body.paper .sbar { background: var(--ink) }
-body.paper .cur-dot:not(.lq-dot), body.paper .lq-dot::after { background: var(--ink) }
+@media (hover: hover) and (pointer: fine) {
+  body.paper, body.paper * { cursor: url('../assets/imlec/nokta-siyah.png') 8 8, auto !important; cursor: image-set(url('../assets/imlec/nokta-siyah.png') 1x, url('../assets/imlec/nokta-siyah@2x.png') 2x) 8 8, auto !important }
+}
 
 /* Kâğıt */
 .pp { padding-block: clamp(28px, 5vw, 64px) clamp(64px, 8vw, 120px) }

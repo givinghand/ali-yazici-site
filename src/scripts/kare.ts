@@ -54,15 +54,3 @@ export function cizim(f: (now: number) => void) {
 
 // İçerik ekrana bir kez boyandıktan sonra sürer (arka plandaki sekmede kare gelmez: en çok 400 ms bekler)
 export const boyandi = () => new Promise<void>((r) => { const t = setTimeout(r, 400); requestAnimationFrame(() => setTimeout(() => { clearTimeout(t); r(); }, 0)); });
-
-// Sayfa akıcı mı? Art arda 12 kare ortalama 40 ms altına inince true; sure dolana kadar inmezse false
-export const sakin = (sure: number) => new Promise<boolean>((r) => {
-  const t0 = performance.now(); let son = 0, n = 0, top = 0;
-  const k = (now: number) => {
-    if (son) { top += now - son; n++; }
-    son = now;
-    if (n === 12) { if (top / n < 40) return r(true); n = top = 0; if (now - t0 > sure) return r(false); }
-    requestAnimationFrame(k);
-  };
-  requestAnimationFrame(k);
-});

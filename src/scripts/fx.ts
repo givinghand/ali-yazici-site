@@ -1,9 +1,8 @@
 // Görsel efektler: açılış çerçevesi, kelime kelime başlıklar, hız duyarlı kayan şerit,
-// imleç halkası, 3B kart eğimi, pafta ızgarası ışığı, mobil kaydırmalı kart dizileri.
+// 3B kart eğimi, pafta ızgarası ışığı, mobil kaydırmalı kart dizileri.
 // Hepsi "prefers-reduced-motion" tercihine uyar ve sayfa geçişlerinde temizlenir.
 
-import { sivi } from './sivi';
-import { kaydirinca, iste, birak, simdi, sakin } from './kare';
+import { kaydirinca, iste, birak, simdi } from './kare';
 
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -98,10 +97,7 @@ export function marquee(): Clean {
   return () => { off(); birak(loop); io.disconnect(); };
 }
 
-// ------------------------------------------------------------------ imleç halkası (yalnızca fare)
-// Sistem imleci gizlenir (html.cur-on); yerine nokta + halka çizilir. Halka, altındaki
-// öğeye göre biçim değiştirir: bağlantı/buton (hov), başlık (ttl), metin/görsel (read), giriş (txt).
-let cursorBuilt = false;
+// ------------------------------------------------------------------ imleci izleyen zemin ışığı
 // Zemin: imleç ışığı ve ızgara büyüteci imleci gecikmeli izler; ışık lekeleri imlece doğru hafifçe kayar.
 // Tek dinleyici, sayfa geçişlerinde kalır (.amb transition:persist ile korunur).
 let ambBuilt = false;
@@ -134,63 +130,6 @@ export function ambient() {
   }, { passive: true });
   addEventListener('scroll', kick, { passive: true });
   document.documentElement.addEventListener('mouseleave', () => { acik = false; son = performance.now(); document.querySelector('.amb')?.classList.remove('live'); });
-}
-
-export function cursor() {
-  if (cursorBuilt || !fine()) return;
-  cursorBuilt = true;
-  // Sıvı cam imleç; WebGL yoksa ya da hareket azaltma açıksa nokta + halka kullanılır. Kurulum, sayfa
-  // açılıp tarayıcı boşa çıkınca başlar: açılış animasyonlarıyla aynı anda çalışıp onları takmasın.
-  if (reduce()) { halka(); return; }
-  // Sayfa hâlâ zorlanıyorsa bekler; 6 saniyede toparlanmayan bilgisayarda hafif imleç (nokta + halka) kalır.
-  const kur = () => { sakin(6000).then((iyi) => iyi && sivi()).then((ok) => { if (!ok) halka(); }, halka); };
-  const bosta = () => ('requestIdleCallback' in window ? requestIdleCallback(kur, { timeout: 1500 }) : setTimeout(kur, 300));
-  if (document.readyState === 'complete') bosta(); else addEventListener('load', bosta, { once: true });
-}
-function halka() {
-  const root = document.documentElement;
-  root.classList.add('cur-on');
-  const dot = document.createElement('div'); dot.className = 'cur-dot';
-  const ring = document.createElement('div'); ring.className = 'cur-ring';
-  document.body.append(ring, dot);
-  let x = innerWidth / 2, y = innerHeight / 2, rx = x, ry = y, shown = false;
-  // Sayfa geçişinde (ClientRouter) hem body hem <html> sınıfları yenisiyle değişir:
-  // halka/nokta body'den düşer, cur-on/has-cur silinir ve imleç görünmez olurdu.
-  // Durumu her geçişte ve her harekette yeniden kur.
-  const sync = () => {
-    if (!ring.isConnected || !dot.isConnected) document.body.append(ring, dot);
-    root.classList.add('cur-on');
-    root.classList.toggle('has-cur', shown);
-  };
-  document.addEventListener('astro:after-swap', sync);
-  document.addEventListener('astro:page-load', sync);
-  addEventListener('pointermove', (e) => {
-    if (e.pointerType !== 'mouse') return;
-    x = e.clientX; y = e.clientY;
-    if (!shown) { shown = true; rx = x; ry = y; }
-    if (!root.classList.contains('has-cur') || !ring.isConnected) sync();
-    const t = e.target as Element;
-    const txt = t.closest('input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]), textarea');
-    const hov = !txt && t.closest('a, button, select, summary, label, [role=button], [data-cur], .tilt, .glow, .lt, .ix-c');
-    const ttl = !txt && !hov && t.closest('.ix-h');
-    const read = !txt && !hov && !ttl && t.closest('.ix-t, .ix-i');
-    ring.classList.toggle('hov', !!hov);
-    ring.classList.toggle('ttl', !!ttl);
-    ring.classList.toggle('read', !!read);
-    ring.classList.toggle('txt', !!txt);
-    ring.classList.toggle('dark', !!t.closest('.bp, .foot, .nav.open, .nav.on-bp'));
-  }, { passive: true });
-  addEventListener('pointerdown', () => ring.classList.add('down'));
-  addEventListener('pointerup', () => ring.classList.remove('down'));
-  document.addEventListener('pointerleave', () => { shown = false; root.classList.remove('has-cur'); });
-  const loop = () => {
-    const k = reduce() ? 1 : 0.18;
-    rx += (x - rx) * k; ry += (y - ry) * k;
-    dot.style.transform = `translate3d(${x}px,${y}px,0)`;
-    ring.style.transform = `translate3d(${rx}px,${ry}px,0)`;
-    requestAnimationFrame(loop);
-  };
-  requestAnimationFrame(loop);
 }
 
 // ------------------------------------------------------------------ her öğeye üzerine gelme / dokunma etkisi

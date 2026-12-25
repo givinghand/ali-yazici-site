@@ -4092,7 +4092,11 @@
   "same as the pallet type": "comme le type à palettes",
   "slightly above pallet type": "un peu plus que le type à palettes",
   "tote, carton": "bac, carton",
-  "tray": "plateau"
+  "tray": "plateau",
+  "Calculated band −{0}% / +{1}%, within the AACE 56R-08 (building and general construction) class {2} range (−{3}…{4}% / +{5}…{6}%). The band shows price uncertainty only: assumed prices are moved to their low and high cards, and it narrows as quotes and invoices are entered.": "Fourchette calculée −{0} % / +{1} %, dans la plage de la classe {2} AACE 56R-08 (bâtiment et construction générale ; −{3}…{4} % / +{5}…{6} %). Elle ne traduit que l’incertitude de prix : les prix supposés sont portés à leurs valeurs basse et haute, et elle se resserre à mesure que devis et factures sont saisis.",
+  " The widest contributors are {0}; get quotes for these first.": " Ce qui l’élargit le plus : {0} ; demandez d’abord des devis pour ces postes.",
+  "{0} ({1}% of cost)": "{0} ({1} % du coût)",
+  " and ": " et "
  },
  "cv": {
   "title": [

@@ -4093,7 +4093,11 @@
   "same as the pallet type": "مثل نوع المنصات",
   "slightly above pallet type": "أكبر قليلًا من نوع المنصات",
   "tote, carton": "صندوق، كرتون",
-  "tray": "صينية"
+  "tray": "صينية",
+  "Calculated band −{0}% / +{1}%, within the AACE 56R-08 (building and general construction) class {2} range (−{3}…{4}% / +{5}…{6}%). The band shows price uncertainty only: assumed prices are moved to their low and high cards, and it narrows as quotes and invoices are entered.": "النطاق المحسوب −{0}% / +{1}%، ضمن نطاق الفئة {2} وفق AACE 56R-08 (المباني والإنشاءات العامة؛ −{3}…{4}% / +{5}…{6}%). يعكس النطاق عدم يقين الأسعار فقط: تُحرّك الأسعار المفترضة إلى قيمها الدنيا والعليا، ويضيق كلما أُدخلت العروض والفواتير.",
+  " The widest contributors are {0}; get quotes for these first.": " أكثر ما يوسّعه: {0}؛ اطلب عروض أسعار لهذه البنود أولاً.",
+  "{0} ({1}% of cost)": "{0} ({1}% من الكلفة)",
+  " and ": " و"
  },
  "cv": {
   "title": [

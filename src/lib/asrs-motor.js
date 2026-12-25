@@ -27,8 +27,10 @@ export const PROJE = [
   ['H', 'Saçak yüksekliği (H)', 'Eaves height (H)', 'm'],
   ['koridor', 'Koridor sayısı', 'Number of aisles', 'adet'],
   ['kat', 'Raf kat sayısı', 'Number of rack levels', 'adet'],
+  ['goz', 'Raf boyunca göz sayısı', 'Bays along the rack', 'adet'],
+  ['korEn', 'Koridor eni (raf yüzleri arası)', 'Aisle width (between rack faces)', 'm'],
   ['L', 'Bina dış boyu (L)', 'Building length (L)', 'm'],
-  ['W', 'Bina dış eni (W)', 'Building width (W)', 'm'],
+  ['W', 'Bina dış eni (W), kontrol için', 'Building width (W), for checking', 'm'],
   ['tonaj', 'Toplam çelik tonajı (raf + rack-clad taşıyıcı)', 'Total steel tonnage (racking + rack-clad structure)', 'ton'],
   ['ayak', 'Raf ayağı (dikme) sayısı', 'Number of uprights', 'adet'],
   // İkincil girdiler: boşsa referans projeden ya da ana parametrelerden hesaplanır
@@ -47,15 +49,22 @@ export const PROJE = [
 export const PROJE_SEC = [
   ['depoTipi', 'Depo tipi', 'Warehouse type', [['palet', 'Palet AS/RS (bina içinde)', 'Pallet AS/RS (inside a building)'], ['rackclad', 'Palet AS/RS, rack-clad', 'Pallet AS/RS, rack-clad'], ['miniload', 'Mini-load AS/RS', 'Mini-load AS/RS'], ['tepsi', 'Tepsi / kutu AS/RS', 'Tray / tote AS/RS'], ['shuttle', 'Shuttle / mekikli depo', 'Shuttle warehouse'], ['konvansiyonel', 'Konvansiyonel yüksek raf', 'Conventional high-bay racking']]],
   ['sicaklik', 'Depo sıcaklığı', 'Storage temperature', [['ortam', 'Ortam sıcaklığı', 'Ambient'], ['soguk', 'Soğuk (+2…+8 °C)', 'Chilled (+2…+8 °C)'], ['donuk', 'Dondurucu (−18 °C ve altı)', 'Frozen (−18 °C and below)']]],
+  ['paletTip', 'Palet tipi', 'Pallet type', [['eur', 'Euro palet (800 × 1200)', 'Euro pallet (800 × 1200)'], ['std', 'Standart palet (1000 × 1200)', 'Standard pallet (1000 × 1200)']]],
   ['derinlik', 'Raf derinliği (koridorun her iki yanında)', 'Rack depth (on both sides of each aisle)', [['tek', 'Tek derinlikli: her yanda 1 palet', 'Single-deep: 1 pallet on each side'], ['cift', 'Çift derinlikli: her yanda arka arkaya 2 palet', 'Double-deep: 2 pallets one behind the other on each side']]],
   ['form', 'Bina formu', 'Building shape', [['dik', 'Dikdörtgen', 'Rectangular'], ['kose', 'Köşe minhalı', 'Corner cut-out'], ['coklu', 'Çoklu minha / L tipi', 'Multiple cut-outs / L-shape'], ['mega', 'Dikdörtgen, 10.000 m² üstü', 'Rectangular, over 10,000 m²']]],
-  ['deprem', 'Deprem modül aralığı', 'Seismic module spacing', [['her', 'Her aksta', 'Every bay'], ['iki', '2 aksta bir', 'Every 2nd bay'], ['uc', '3 aksta bir', 'Every 3rd bay'], ['bes', '5 aksta bir', 'Every 5th bay'], ['yok', 'Deprem modülü yok', 'No seismic module']]],
+  ['deprem', 'Deprem modül aralığı', 'Seismic module spacing', [['her', 'Her kolonda', 'Every column'], ['iki', '2 kolonda bir (1 dolu 1 boş)', 'Every 2nd column (1 tied, 1 free)'], ['uc', '3 kolonda bir', 'Every 3rd column'], ['bes', '5 kolonda bir', 'Every 5th column'], ['yok', 'Deprem modülü yok', 'No seismic module']]],
   ['vardiyaProfil', 'Vardiya profili', 'Shift profile', [['gunduz', 'Yalnız gündüz, Pazar hariç', 'Day shift only, no Sundays'], ['pazar', 'Gündüz + Pazar mesaisi (×1,5)', 'Day + Sunday overtime (×1.5)'], ['cift', 'Çift vardiya + Pazar + ek saat', 'Double shift + Sunday + overtime']]],
 ];
 export const DEPO_TIPI = PROJE_SEC[0][3];
+// Onay kutuları: [anahtar, TR, EN]. Boşsa (eski kayıt) işaretli sayılır.
+export const PROJE_ONAY = [
+  ['depKiris', 'Deprem kirişi var', 'Seismic beams present'],
+  ['depCapraz', 'Deprem çaprazı var', 'Seismic braces present'],
+];
 // Ana parametreler: hepsi girilmeden hesap yapılmaz
 // Kat sayısı ana parametredir ama boş bırakılırsa saçaktan bulunur: ⌊(H − raf altı/üstü boşluk) ÷ kat aralığı⌋ (referans proje kapalıyken de)
-export const ZORUNLU = ['depoTipi', 'H', 'koridor', 'derinlik', 'L', 'W', 'tonaj', 'ayak'];
+// Bina eni ana hesapta raf + koridor enlerinden bulunur (girilen en yalnız kontrol); shuttle'da bulunamaz, orada zorunludur.
+export const ZORUNLU = ['depoTipi', 'H', 'koridor', 'derinlik', 'L', 'tonaj', 'ayak'];
 
 // ------------------------------------------------------------------ Gruplar
 export const GRUPLAR = [
@@ -136,7 +145,7 @@ export const KALEMLER = [
   { k: 'ST-03', g: 'ST', ad: 'Yüzey işlemi', en: 'Surface treatment', b: 'ton', f: 'Seçilen işlemin uygulandığı tonaj', fe: 'Tonnage receiving the selected treatment', x: [['islem', 'İşlem', 'Treatment', '', 'sel', [['pregalv', 'Pregalvaniz', 'Pre-galvanised'], ['hdg', 'Sıcak daldırma galvaniz (HDG)', 'Hot-dip galvanised (HDG)'], ['boya', 'Boya / toz boya', 'Paint / powder coat']]], XA('pay', 'İşlem gören tonaj payı', 'Share of tonnage treated', '%')], q: (g) => tonaj(g) * g('x.pay') / 100, pb: 'EUR' },
   { k: 'ST-04', g: 'ST', ad: 'Cıvata, somun, rondela', en: 'Bolts, nuts, washers', b: 'adet', f: 'Bağlantı adedi; adet yoksa tonaj × ton başına bağlantı (kaynaklı oran)', fe: 'Connection count; without it, tonnage × connections per tonne (sourced ratio)', x: [XA('adet', 'Bağlantı adedi', 'Connection count', 'adet'), XA('oran', 'Ton başına bağlantı', 'Connections per tonne', 'adet/ton')], q: (g, h) => (h('x.adet') ? g('x.adet') : h('x.oran') ? tonaj(g) * g('x.oran') : g('x.adet') * g('x.oran')), pb: 'EUR' },
   { k: 'ST-05.1', g: 'ST', ad: 'Ayak plakaları', en: 'Base plates', b: 'adet', f: 'Raf ayağı sayısı', fe: 'Number of uprights', q: (g) => g(p('ayak')), pb: 'EUR' },
-  { k: 'ST-05.2', g: 'ST', ad: 'Deprem bağlantıları', en: 'Seismic connections', b: 'adet', f: 'Statik projeden adet; yoksa deprem modülü × modül başına bağlantı. Deprem hattı = koridor + 1: iki kenar sırası duvar tarafında kendi hattına, ortadaki sırt sırta iki sıra tek ortak hatta bağlanır; modül = hat × ⌈aks ÷ modül aralığı⌉', fe: 'Count from the structural design; otherwise seismic modules × connections per module. Seismic lines = aisles + 1: the two edge rows each tie to their own line at the wall, each back-to-back pair in the middle shares one line; modules = lines × ⌈grid lines ÷ module spacing⌉', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => Math.round(g('d.depModul') * g('k.C.depModBag'))), pb: 'EUR' },
+  { k: 'ST-05.2', g: 'ST', ad: 'Deprem bağlantıları (eşdeğer)', en: 'Seismic connections (equivalent)', b: 'adet', f: 'Statik projeden adet; yoksa deprem modülü × modül başına eşdeğer bağlantı. Deprem hattı = koridor + 1 (iki kenar sırası kendi hattına, sırt sırta çift ortak hatta); modül = hat × ⌈sıradaki kolon ÷ kolon aralığı⌉, sıradaki kolon = ayak ÷ (2 × koridor × (derinlik + 1)). Eşdeğer bağlantı = 1 kolon bağlantısı + 3 × (2n çapraz + n kiriş), n = ⌈H ÷ 5⌉; kiriş ve çapraz yoksa yalnız kolon bağlantısı', fe: 'Count from the structural design; otherwise seismic modules × equivalent connections per module. Seismic lines = aisles + 1 (each edge row its own line, each back-to-back pair a shared line); modules = lines × ⌈columns per row ÷ column spacing⌉, columns per row = uprights ÷ (2 × aisles × (depth + 1)). Equivalent connections = 1 column tie + 3 × (2n braces + n beams), n = ⌈H ÷ 5⌉; without beams and braces only the column tie', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => Math.round(g('d.depModul') * g('d.depU'))), pb: 'EUR' },
   { k: 'ST-05.3', g: 'ST', ad: 'Ray konsolları', en: 'Rail brackets', b: 'adet', f: 'İmalat çiziminden adet; yoksa koridor hareket boyu ÷ konsol aralığı', fe: 'Count from shop drawings; otherwise aisle travel length ÷ bracket spacing', x: [adet], q: (g, h) => xOr(g, h, 'x.adet', () => Math.ceil(g('d.korUzun') / g('k.F.konsolAra') - 1e-9)), pb: 'EUR' },
   { k: 'ST-06', g: 'ST', ad: 'Yedek malzeme (montaj yedeği)', en: 'Spare material (erection spares)', b: '€', f: 'Kesim firesi ST-01’de', fe: 'Cutting scrap is in ST-01', oran: ['ST'], pb: '%' },
   { k: 'ST-07', g: 'ST', yeni: 1, ad: 'Raf aksesuarları (ayak koruyucu, palet dayama, etiket)', en: 'Rack accessories (upright guards, pallet stops, labels)', b: 'koridor', f: 'Koridor sayısı (koridor başı ve raf hattı aksesuarları)', fe: 'Number of aisles (aisle-end and rack-line accessories)', q: (g) => g(p('koridor')), pb: 'EUR' },
@@ -163,10 +172,10 @@ export const KALEMLER = [
   // 4.4 Çelik montaj işçiliği: ekip kişi-günü = kişi × (tonaj ÷ ekip verimi); verim girilmezse tonaj × kişi-gün/ton × ekip payı × ölçek (× deprem çarpanı)
   ...EKIPLER.map(([k, ad, en, tip]) => ({
     k, g: 'MO', ad, en, b: 'kişi-gün', ekip: 1, tork: tip === 'tork', lib: 'L.yevmiye', pb: 'TL',
-    f: `Kişi × (tonaj ÷ ekip verimi); verim yoksa tonaj × çelik montaj verimi × ekip payı × ölçek × yükseklik${tip === 'deprem' ? ' × deprem modül aralığı çarpanı × deprem hattı çarpanı (kenar ve orta sıralar)' : ''}; tutar × vardiya çarpanı`,
-    fe: `Crew × (tonnage ÷ crew output); without output, tonnage × productivity × crew share × scale × height${tip === 'deprem' ? ' × seismic spacing factor × seismic line factor (edge and middle rows)' : ''}; amount × shift factor`,
+    f: `Kişi × (tonaj ÷ ekip verimi); verim yoksa tonaj × çelik montaj verimi × ekip payı × ölçek × yükseklik${tip === 'deprem' ? ' × ((1 − 0,45) + 0,45 × deprem eforu); deprem eforu = kolon aralığı (üstel) × eşdeğer bağlantı oranı × hat oranı (kenar ve orta sıralar)' : ''}; tutar × vardiya çarpanı`,
+    fe: `Crew × (tonnage ÷ crew output); without output, tonnage × productivity × crew share × scale × height${tip === 'deprem' ? ' × ((1 − 0.45) + 0.45 × seismic effort); seismic effort = column spacing (exponential) × equivalent connection ratio × line ratio (edge and middle rows)' : ''}; amount × shift factor`,
     x: [XA('kisi', 'Ekip kişi sayısı', 'Crew size', 'kişi'), XA('verim', 'Ekip verimi', 'Crew output', 'ton/gün')],
-    q: (g, h) => (h('x.kisi') || h('x.verim') ? g('x.kisi') * (tonaj(g) / g('x.verim')) : tonaj(g) * g('k.F.agTon') * g(`k.F.pay.${k}`) * g('d.olcek') * g('d.hMo') * (tip === 'deprem' ? g('d.deprem') * g('d.depHatK') : 1)),
+    q: (g, h) => (h('x.kisi') || h('x.verim') ? g('x.kisi') * (tonaj(g) / g('x.verim')) : tonaj(g) * g('k.F.agTon') * g(`k.F.pay.${k}`) * g('d.olcek') * g('d.hMo') * (tip === 'deprem' ? g('d.depIs') : 1)),
     cf: (g) => g(p('vardiya')),
     not: 'Birim fiyat net yevmiyedir. SGK, vergi, yemek ve konaklama ayrı kalemlerde.', note: 'Unit price is the net day rate. Social security, tax, meals and lodging are separate items.',
   })),
@@ -211,7 +220,7 @@ export const KALEMLER = [
 
   // 4.8 Mekanik ve otomasyon
   { k: 'MK-01', g: 'MK', ad: 'İstif makinesi (SRM)', en: 'Stacker cranes', b: 'adet', f: 'Makine adedi; referans fiyat kaldırma yüksekliği, yük, raf derinliği ve sıcaklıkla büyür', fe: 'Number of cranes; the reference price grows with lift height, load, rack depth and temperature', q: (g) => g(p('crane')), cfLib: (g) => g('d.srmK'), pb: 'EUR', endeks: '28.22' },
-  { k: 'MK-02', g: 'MK', ad: 'İstif makinesi rayı malzemesi', en: 'Crane rail material', b: 'm', f: 'Ray metrajı; girilmezse koridor × hareket boyu × 2 (alt ray + üst kılavuz)', fe: 'Rail length; otherwise aisles × travel length × 2 (bottom rail + top guide)', x: [XA('m', 'Ray metrajı', 'Rail length', 'm')], q: (g) => g('d.ray'), pb: 'EUR', endeks: '24.1' },
+  { k: 'MK-02', g: 'MK', ad: 'İstif makinesi rayı malzemesi', en: 'Crane rail material', b: 'm', f: 'Ray metrajı; girilmezse koridor × (bina boyu − 2 m). Üst kılavuz çelik imalatına ve tonaja dahil', fe: 'Rail length; otherwise aisles × (building length − 2 m). The top guide is part of the steel fabrication and tonnage', x: [XA('m', 'Ray metrajı', 'Rail length', 'm')], q: (g) => g('d.ray'), pb: 'EUR', endeks: '24.1' },
   { k: 'MK-02.1', g: 'MK', yeni: 1, ad: 'İstif makinesi rayı montaj işçiliği', en: 'Crane rail installation labour', b: 'm', f: 'MK-02 ray metrajı', fe: 'MK-02 rail length', q: (g) => g('d.ray'), lib: 'F.rayMontaj', pb: 'EUR' },
   { k: 'MK-03', g: 'MK', ad: 'Busbar / enerji hattı', en: 'Busbar / power rail', b: 'm', f: 'Busbar metrajı; girilmezse koridor × hareket boyu', fe: 'Busbar length; otherwise aisles × travel length', x: [XA('m', 'Busbar metrajı', 'Busbar length', 'm')], q: (g, h) => xOr(g, h, 'x.m', () => g('d.korUzun') * g('k.F.busKat')), pb: 'EUR' },
   { k: 'MK-04', g: 'MK', cfLib: (g) => g('d.yukK'), ad: 'Konveyör hatları', en: 'Conveyor lines', b: 'm', f: 'Konveyör metrajı', fe: 'Conveyor length', x: [XA('m', 'Konveyör metrajı', 'Conveyor length', 'm')], q: (g) => g('x.m'), pb: 'EUR', endeks: '28.22' },
@@ -422,7 +431,7 @@ export function etkiHaritasi() {
   const taban = (satirDolu) => {
     const S0 = bosDurum();
     // Ana parametreler referans projenin değerleriyle dolu; ikinciller boş kalır ki türetme zinciri görünsün
-    Object.assign(S0.proje, { depoTipi: 'rackclad', derinlik: 'cift', sicaklik: 'ortam', form: 'dik', vardiyaProfil: 'cift', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448, yuk: 1000, hareket: 150, ankrajAyak: 2, ss: 0.8 });
+    Object.assign(S0.proje, { depoTipi: 'rackclad', derinlik: 'cift', paletTip: 'eur', sicaklik: 'ortam', form: 'dik', vardiyaProfil: 'cift', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448, yuk: 1000, hareket: 150, ankrajAyak: 4, ss: 0.8 });
     Object.assign(S0.kur, { eurTl: 50, usdTl: 45, tarih: '2026-12-01', kaynak: 'etki' });
     if (satirDolu) for (const r of KALEMLER) for (const x of r.x || []) if (x[4] !== 'sel' && !['n', 'vay', 'm', 'kisi', 'verim'].includes(x[0])) S0.satir[r.k].x[x[0]] = 10;
     return S0;
@@ -457,7 +466,7 @@ export const bosDurum = () => ({
   kutuphane: true,
   lok: { proje: null },
   bolge: { tip: 'ozel', baz: '' },
-  proje: { ad: '', ...Object.fromEntries(PROJE_SEC.map((r) => [r[0], ''])), ...Object.fromEntries(PROJE.map((r) => [r[0], null])) },
+  proje: { ad: '', ...Object.fromEntries(PROJE_SEC.map((r) => [r[0], ''])), ...Object.fromEntries(PROJE_ONAY.map((r) => [r[0], true])), ...Object.fromEntries(PROJE.map((r) => [r[0], null])) },
   kur: { eurTl: null, usdTl: null, tarih: '', kaynak: '' },
   kar: null, kdv: null, rezerv: null,
   satir: Object.fromEntries(KALEMLER.map((r) => [r.k, { on: !r.off, bf: null, pb: r.oran ? '%' : r.pb, dr: K, kay: '', tar: '', not: '', mq: null, gr: null, x: Object.fromEntries((r.x || []).map((x) => [x[0], x[4] === 'sel' ? x[5][0][0] : null])) }])),
@@ -471,7 +480,7 @@ const D_ETIKET = {
   'd.arac': ['LG-01 araç sayısı', 'LG-01 vehicle count'], 'd.delik': ['ayak × ankraj ya da koridor', 'uprights × anchors or aisles'],
   'd.adamGun': ['çelik montaj ekipleri (MO-01…05)', 'steel erection crews (MO-01…05)'], 'd.pikKisi': ['çelik montaj ekiplerinin pik kişisi', 'peak crew'],
   'd.pikTork': ['tork ekiplerinin pik kişisi', 'peak crew of torque crews'], 'd.vinc': ['vinç adedi (VE-01 ya da koridor)', 'crane count (VE-01 or aisles)'], 'd.vincAy': ['vinç-ay (VE-01 ya da adet × süre × kullanım)', 'crane-months (VE-01 or count × duration × utilisation)'],
-  'd.olcek': ['ölçek çarpanı: depo tipi, bina formu, koridor, tonaj', 'scale factor: warehouse type, shape, aisles, tonnage'], 'd.deprem': ['deprem modül aralığı', 'seismic module spacing'], 'd.depHat': ['deprem hattı (koridor + 1)', 'seismic lines (aisles + 1)'], 'd.depModul': ['deprem modülü adedi', 'seismic modules'], 'd.depHatK': ['deprem hattı işçilik çarpanı', 'seismic line labour factor'],
+  'd.olcek': ['ölçek çarpanı: depo tipi, bina formu, koridor, tonaj', 'scale factor: warehouse type, shape, aisles, tonnage'], 'd.depHat': ['deprem hattı (koridor + 1)', 'seismic lines (aisles + 1)'], 'd.depModul': ['deprem modülü adedi', 'seismic modules'], 'd.depAra': ['deprem kolon aralığı', 'seismic column spacing'], 'd.depKolon': ['sıradaki kolon sayısı', 'columns per row'], 'd.depU': ['modül başına eşdeğer bağlantı', 'equivalent connections per module'], 'd.depIs': ['ara örme deprem çarpanı', 'infill seismic factor'],
   'd.gece': ['vardiya profili', 'shift profile'], 'd.opAG': ['vinç operatörü kişi-günü', 'crane operator person-days'], 'd.destekAG': ['destek kadrosu kişi-günü', 'support staff person-days'],
   'd.forkliftAy': ['forklift-ay', 'forklift-months'], 'd.forkOpAG': ['forklift operatörü kişi-günü', 'forklift operator person-days'], 'd.kisi': ['projeye giren kişi', 'people joining'], 'd.ray': ['ray metrajı', 'rail length'],
 };
@@ -500,21 +509,36 @@ export function srmKapasite(Lr, Hr, d, k = (id) => KABUL_MAP[id].deger) {
   const td = t(Lr / 5, (2 * Hr) / 3) + t((2 * Lr) / 3 - Lr / 5, (2 * Hr) / 3 - Hr / 5) + t((2 * Lr) / 3, Hr / 5) + 4 * (k('C.tf') + (d > 1 ? k('C.tfCift') : 0));
   return { cevrim: td, hareket: ((2 * 3600) / td) * k('C.kullanim') };
 }
+// Koridor eni: girilen; yoksa palet rafında palet tipine göre (seçilmezse Euro ve standart ortası), diğer tiplerde aile kabulü
+export function koridorEni(P, k = (id) => KABUL_MAP[id].deger) {
+  const a = AILE[P.depoTipi]; if (!a) return null;
+  if (typeof P.korEn === 'number' && P.korEn > 0) return P.korEn;
+  if (a !== 'palet') return k(`G.kor.${a}`);
+  return P.paletTip === 'eur' || P.paletTip === 'std' ? k(`G.kor.${P.paletTip}`) : (k('G.kor.eur') + k('G.kor.std')) / 2;
+}
+// Ana hesapta bina eni = koridor × (koridor eni + 2 × derinlik × konum derinliği) + yan pay; shuttle'da bulunamaz
+export function enHesap(P, k = (id) => KABUL_MAP[id].deger) {
+  const a = AILE[P.depoTipi], A = Math.round(P.koridor);
+  if (!a || a === 'shuttle' || !(A > 0) || !P.derinlik) return null;
+  const d = P.derinlik === 'cift' ? 2 : 1;
+  return Math.round((A * (koridorEni(P, k) + 2 * d * k(`G.derin.${a}`)) + k('G.yan')) * 100) / 100;
+}
 export function yerlesim(P) {
   const tip = P.depoTipi, H = P.H, ok = (x) => typeof P[x] === 'number' && Number.isFinite(P[x]) && P[x] > 0;
-  if (!tip || !AILE[tip] || !['H', 'koridor', 'kat', 'L', 'W'].every(ok) || !P.derinlik) return null;
+  if (!tip || !AILE[tip] || !['H', 'koridor', 'kat', 'L'].every(ok) || !P.derinlik) return null;
   const kab = new Set(), k = (id) => { kab.add(id); return KABUL_MAP[id].deger; };
   const a = AILE[tip], A = Math.round(P.koridor), kat = Math.round(P.kat), L = P.L, W = P.W;
   const d = a === 'shuttle' ? null : P.derinlik === 'cift' ? 2 : 1;
   const yuk = ok('yuk') ? P.yuk : k(`G.yuk.${a}`);
   const katAra = k(`G.kat.${a}`), katMax = Math.max(1, Math.floor((H - k('G.altUst')) / katAra));
-  const goz = k(`G.goz.${a}`), gozK = k(`G.gozK.${a}`), kor = k(`G.kor.${a}`), der = k(`G.derin.${a}`);
+  const goz = k(`G.goz.${a}`), gozK = k(`G.gozK.${a}`), kor = koridorEni(P, k), der = k(`G.derin.${a}`);
   const dolu = k('G.dolu'), yan = k('G.yan');
-  const gozN = Math.max(0, Math.floor((L - k('G.boyPay')) / goz)), Lraf = gozN * goz;
+  const gozGir = ok('goz') ? Math.round(P.goz) : null;
+  const gozN = gozGir ?? Math.max(0, Math.floor((L - k('G.boyPay')) / goz)), Lraf = gozGir ? Math.min(L, gozN * goz) : gozN * goz;
   const konum = d ? A * 2 * d * kat * gozK * gozN : null, kapasite = d ? Math.floor(konum * dolu) : null;
-  const Wgerek = d ? A * (kor + 2 * d * der) + yan : null;
+  const Wgerek = d ? A * (kor + 2 * d * der) + yan : null, Wgir = ok('Wgir') ? P.Wgir : null;
   // Palet tipine göre sığan konum aralığı (bilgi): koridorlar düşülür, boyca yalnız toplam G.boyPay
-  const aralik = d && (a === 'palet' || a === 'konv') ? Object.fromEntries(['std', 'eur'].map((t) => { const n = Math.floor((L - k('G.boyPay')) / k(`G.cep.${t}`)); return [t, Math.floor(A * 2 * d * kat * n * dolu)]; })) : null;
+  const aralik = d && (a === 'palet' || a === 'konv') ? Object.fromEntries(['std', 'eur'].map((t) => { const n = gozGir ? gozGir * k(`G.gozK.${t}`) : Math.floor((L - k('G.boyPay')) / k(`G.cep.${t}`)); return [t, Math.floor(A * 2 * d * kat * n * dolu)]; })) : null;
   const q = a === 'palet' && Lraf > 0 ? srmKapasite(Lraf, kat * katAra, d, k).hareket : null;
   const hareket = a === 'palet' ? (ok('hareket') ? P.hareket : ok('palet') ? P.palet * k('G.hareketOran') : null) : null;
   const ss = typeof P.ss === 'number' && P.ss >= 0 ? P.ss : k('C.ssRef');
@@ -522,10 +546,10 @@ export function yerlesim(P) {
   const tKon = k(tip === 'rackclad' ? 'C.celik.rackclad' : `C.celik.${a}`) * Math.pow(H / k('C.hRef'), k('C.celikHUs')) * Math.pow(yuk / 1000, k('C.celikYukUs')) * ssF;
   const nKon = d ? konum : ok('palet') ? P.palet / dolu : null;
   return {
-    tip, aile: a, A, d, kat, katMax, katAra, gozN, L, W, Lraf, Wgerek, konum, kapasite, aralik, yuk,
+    tip, aile: a, A, d, kat, katMax, katAra, gozN, gozGir, kor, L, W, Wgir, Lraf, Wgerek, konum, kapasite, aralik, yuk,
     tonajBek: nKon ? Math.round(nKon * tKon) : null, ayakBek: d ? A * 2 * (gozN + 1) * (d + 1) : null,
     q, hareketKap: q ? A * q : null, hareket, Hmax: k(`G.Hmax.${a}`),
-    sigmadi: (d && ok('palet') && P.palet > (aralik ? aralik.eur : kapasite)) || (Wgerek && W < Wgerek) || kat > katMax, kabul: [...kab],
+    sigmadi: (d && ok('palet') && P.palet > (aralik ? aralik.eur : kapasite)) || (Wgerek && Wgir && Math.abs(Wgir - Wgerek) > k('G.enTol') * Wgerek) || kat > katMax, kabul: [...kab],
   };
 }
 
@@ -551,13 +575,21 @@ export function hesapla(S, X = null) {
     const ai = AILE[PU.depoTipi], ka = KABUL_MAP[`G.kat.${ai}`].deger;
     P.kat = Math.max(1, ai === 'palet' || ai === 'konv' ? Math.floor(PU.H / KABUL_MAP['G.katOto'].deger + 1e-9) : Math.floor((PU.H - KABUL_MAP['G.altUst'].deger) / ka + 1e-9)); turP.kat = P.kat; refP.delete('kat');
   }
+  // Bina eni ana hesapta raf + koridordan; girilen en yalnız kontrol. Shuttle'da en girilmelidir.
+  P.Wgir = isN(PU.W) && PU.W > 0 ? PU.W : null;
+  if (!anaEksik.length) {
+    const Wh = enHesap(P);
+    if (isN(Wh) && Wh > 0) { P.W = Wh; turP.W = Wh; refP.delete('W'); }
+    else if (P.Wgir) P.W = P.Wgir;
+    else { delete P.W; anaEksik.push('W'); }
+  }
   // Kapasite isteğe bağlı: girilmezse yerleşimden (koridor × 2 taraf × derinlik × kat × boydaki palet aralığı × doluluk) bulunur.
   // Palet rafında standart ve Euro palet aralığının ortası hesaba girer, aralığın kendisi ekranda gösterilir.
   let paletAralik = null;
   if (anaDolu('palet')) { P.palet = PU.palet; refP.delete('palet'); }
   else if (!anaEksik.length) {
     const Y0 = yerlesim({ ...P, palet: undefined });
-    const v = Y0?.aralik ? Math.round((Y0.aralik.std + Y0.aralik.eur) / 2) : Y0?.kapasite;
+    const v = Y0?.aralik ? (Y0.aralik[P.paletTip] ?? Math.round((Y0.aralik.std + Y0.aralik.eur) / 2)) : Y0?.kapasite;
     if (isN(v) && v > 0) { P.palet = v; turP.palet = v; paletAralik = Y0.aralik || { std: v, eur: v }; refP.delete('palet'); }
     else { delete P.palet; refP.delete('palet'); anaEksik.push('palet'); }
   } else { delete P.palet; refP.delete('palet'); }
@@ -641,7 +673,7 @@ export function hesapla(S, X = null) {
       case 'pikKisi': v = sumOf(ekipler.map(pik)); break;
       case 'pikTork': v = sumOf(ekipler.filter((r) => r.tork).map(pik)); break;
       case 'kisi': { const dv = Math.min(libVal('F.devirUst', my), 1 + (libVal('F.devir', my) - 1) * (ay(g) / 12)); v = Math.round(g('d.pikKisi') * Math.max(1, dv)); break; }
-      case 'delik': v = isN(P.ayak) && isN(P.ankrajAyak) ? P.ayak * P.ankrajAyak : g(p('koridor')) * 2 * libVal('F.karotHat', my); break;
+      case 'delik': v = isN(P.ayak) && P.ayak > 0 ? P.ayak * (isN(P.ankrajAyak) ? P.ankrajAyak : libVal('F.ankrajAyak', my)) : g(p('koridor')) * 2 * libVal('F.karotHat', my); break;
       case 'arac': { const x = S.satir['LG-01'].x; let bos = false; const val = (k) => (k.startsWith('p.') ? P[k.slice(2)] : x[k.slice(2)] ?? (LIB ? KABUL_MAP[`X.LG-01.${k.slice(2)}`]?.deger : null)); const a = arac((k) => { const n = val(k); if (!isN(n)) { bos = true; my.eksik.push(k === 'x.kap' ? 'x.kap@LG-01' : k); } return n; }, (k) => isN(val(k))); v = bos ? null : a; break; }
       case 'vinc': { const n = S.satir['VE-01'].x.n; v = isN(n) && n >= 0 ? n : tonaj(g) > libVal('V.vincEsik', my) ? 2 : 1; break; } // raylı ya da yer değiştiren vinç; sayı yalnız tonaja bağlı
       case 'vincAy': { const n = S.satir['VE-01'].x.vay; v = isN(n) ? n : g('d.vinc') * ay(g) * (LIB ? libVal('V.kullanim', my) : 1); break; }
@@ -654,13 +686,23 @@ export function hesapla(S, X = null) {
         v = fd * ff * (w + (1 - w) * oran);
         break;
       }
-      case 'deprem': { const d = sel('deprem'); v = d ? libVal(`F.dep.${d}`, my) : (my.eksik.push('p.deprem'), NaN); break; }
       // Robot koridorun iki yanından alır: N koridorda 2N raf sırası, ikisi kenarda, kalan 2(N−1) sıra ortada sırt sırta N−1 çift.
-      // Deprem hattı N + 1: kenar sıraları duvar tarafında birer hat, sırt sırta çift ortak tek hat.
+      // Deprem hattı N + 1: kenar sıraları duvar tarafında birer hat, sırt sırta çift ortak tek hat (2 + N − 1 = N + 1).
       case 'depHat': v = Math.round(g(p('koridor'))) + 1; break;
-      case 'depModul': { const d = sel('deprem'); const ar = { her: 1, iki: 2, uc: 3, bes: 5, yok: 0 }[d]; if (!d) { my.eksik.push('p.deprem'); v = NaN; break; } const aks = isN(P.aks) && P.aks > 0 ? P.aks : Math.ceil(g(p('L')) / libVal('G.aksAra', my) - 1e-9); v = ar ? g('d.depHat') * Math.ceil(aks / ar - 1e-9) : 0; break; }
-      // Ara örme işçiliği: raf sırası başına deprem hattı oranı referanstan (6 koridor: 7 ÷ 12) ne kadar saparsa, işin deprem payı kadar oynar
-      case 'depHatK': { const A = Math.round(g(p('koridor'))); v = 1 + libVal('C.depIsPay', my) * (((A + 1) / (2 * A)) / libVal('C.depHatRef', my) - 1); break; }
+      case 'depAra': { const d = sel('deprem'); if (!d) { my.eksik.push('p.deprem'); v = NaN; break; } v = { her: 1, iki: 2, uc: 3, bes: 5, yok: 0 }[d]; break; }
+      // Sıradaki kolon (çerçeve) sayısı ayaktan: ayak = 2N sıra × kolon × (derinlik + 1)
+      case 'depKolon': { const A = Math.round(g(p('koridor'))), dd = P.derinlik === 'cift' ? 2 : 1; v = isN(P.ayak) && P.ayak > 0 ? Math.max(1, Math.round(P.ayak / (2 * A * (dd + 1)))) : (Y?.gozN ?? NaN) + 1; break; }
+      case 'depModul': { const ar = g('d.depAra'); v = ar ? g('d.depHat') * Math.ceil(g('d.depKolon') / ar - 1e-9) : 0; break; }
+      // Modül başına eşdeğer bağlantı: 1 kolon bağlantısı + ağırlık × (2n çapraz + n kiriş), n = ⌈H ÷ adım⌉
+      case 'depU': { const n = Math.ceil(g(p('H')) / libVal('C.depAdim', my) - 1e-9); v = 1 + libVal('C.depAgir', my) * (2 * n * (P.depCapraz === false ? 0 : 1) + n * (P.depKiris === false ? 0 : 1)); break; }
+      // Ara örmenin deprem payı: kolon aralığı üstel azalır (3 kolonda bir = 1), eşdeğer bağlantı ve hat oranı referansa göre
+      case 'depIs': {
+        const ar = g('d.depAra'), A = Math.round(g(p('koridor'))), pay = libVal('C.depIsPay', my);
+        const fa = ar ? Math.exp(-libVal('C.depUs', my) * (ar - 3)) : 0;
+        const hat = ((A + 1) / (2 * A)) / libVal('C.depHatRef', my);
+        v = 1 - pay + pay * fa * (g('d.depU') / libVal('C.depURef', my)) * hat;
+        break;
+      }
       case 'gece': v = sel('vardiyaProfil') === 'cift'; break;
       case 'vardiyaT': {
         const pr = sel('vardiyaProfil');
@@ -687,8 +729,8 @@ export function hesapla(S, X = null) {
       }
       case 'craneT': v = Math.ceil(g(p('koridor')) * libVal('F.craneKor', my) - 1e-9); break;
       case 'projeSureT': v = ay(g) + libVal('G.onSure', my); break;
-      case 'korUzun': v = g(p('koridor')) * Math.max(0, g(p('L')) - libVal('G.onBolge', my)); break;
-      case 'ray': { const m = S.satir['MK-02'].x.m; v = isN(m) && m >= 0 ? m : g('d.korUzun') * libVal('F.rayKat', my); break; }
+      case 'korUzun': v = g(p('koridor')) * Math.max(0, g(p('L')) - libVal('G.rayPay', my)); break;
+      case 'ray': { const m = S.satir['MK-02'].x.m; v = isN(m) && m >= 0 ? m : g('d.korUzun'); break; } // yalnız alt ray; üst kılavuz çelikte
       case 'hMo': case 'hVe': {
         const k = libVal(key === 'hMo' ? 'C.moH' : 'C.veH', my), hb = libVal('C.hBaz', my);
         v = (1 + k * Math.max(g(p('H')) - hb, 0)) / (1 + k * Math.max(libVal('C.hRef', my) - hb, 0));
@@ -869,7 +911,7 @@ export function hesapla(S, X = null) {
         if (Y.d && P.palet > Y.kapasite) ek('yerlesim', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)}. Kapasiteyi ya da yerleşimi kontrol edin.`, Ce`${fe(Y.A)} aisles × ${Y.d === 2 ? 'double-deep' : 'single-deep'} × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered is ${fe(P.palet)}. Check the capacity or the layout.`);
         else if (Y.d && P.palet < Y.kapasite * 0.9) ek('yerlesimAz', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)} bundan %${f((1 - P.palet / Y.kapasite) * 100)} az. Kapasiteyi, kat sayısını ya da boyu kontrol edin.`, Ce`${fe(Y.A)} aisles × ${Y.d === 2 ? 'double-deep' : 'single-deep'} × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered, ${fe(P.palet)}, is ${fe((1 - P.palet / Y.kapasite) * 100)}% lower. Check the capacity, the level count or the length.`);
       }
-      if (Y.Wgerek && Y.W < Y.Wgerek) ek('en', `${f(Y.A)} koridor ${Y.d === 2 ? 'çift' : 'tek'} derinlikli raf için en az ${f(Y.Wgerek, 1)} m en gerekir; girilen en ${f(Y.W, 1)} m.`, Ce`${fe(Y.A)} aisles of ${Y.d === 2 ? 'double-deep' : 'single-deep'} racking need at least ${fe(Y.Wgerek, 1)} m width; the width entered is ${fe(Y.W, 1)} m.`);
+      if (Y.Wgerek && Y.Wgir && Math.abs(Y.Wgir - Y.Wgerek) > KABUL_MAP['G.enTol'].deger * Y.Wgerek) ek('en', `Raf ve koridor enlerinden bina eni ${f(Y.Wgerek, 1)} m (${f(Y.A)} koridor × ${f(Y.kor, 2)} m + ${Y.d === 2 ? 'çift' : 'tek'} derinlikli raflar); girilen en ${f(Y.Wgir, 1)} m. Hesapta ${f(Y.Wgerek, 1)} m kullanıldı.`, Ce`From rack and aisle widths the building is ${fe(Y.Wgerek, 1)} m wide (${fe(Y.A)} aisles × ${fe(Y.kor, 2)} m + ${Y.d === 2 ? 'double-deep' : 'single-deep'} racks); the width entered is ${fe(Y.Wgir, 1)} m. The calculation uses ${fe(Y.Wgerek, 1)} m.`);
       if (Y.kat > Y.katMax) ek('kat', `${f(Y.kat)} kat ${f(P.H)} m saçağa sığmaz; bu depo tipinde kat aralığı yaklaşık ${f(Y.katAra, 2)} m, en çok ${f(Y.katMax)} kat.`, Ce`${fe(Y.kat)} levels do not fit a ${fe(P.H)} m eaves height; with about ${fe(Y.katAra, 2)} m per level this type allows at most ${fe(Y.katMax)}.`);
       if (Y.tonajBek && Math.abs(P.tonaj / Y.tonajBek - 1) > 0.35) ek('tonajKontrol', `Girilen tonaj (${f(P.tonaj)} t) bu konum sayısı ve yükseklik için olağan değerden (yaklaşık ${f(Y.tonajBek)} t) %${f(Math.abs(P.tonaj / Y.tonajBek - 1) * 100)} ${P.tonaj > Y.tonajBek ? 'yüksek' : 'düşük'}. Statik hesabı kontrol edin.`, Ce`The tonnage entered (${fe(P.tonaj)} t) is ${fe(Math.abs(P.tonaj / Y.tonajBek - 1) * 100)}% ${P.tonaj > Y.tonajBek ? 'above' : 'below'} the usual value for these positions and height (about ${fe(Y.tonajBek)} t). Check the structural design.`);
       if (Y.ayakBek && Math.abs(P.ayak / Y.ayakBek - 1) > 0.35) ek('ayakKontrol', `Girilen ayak sayısı (${f(P.ayak)}) koridor, derinlik ve boydan beklenen değerden (yaklaşık ${f(Y.ayakBek)}) çok farklı.`, Ce`The number of uprights entered (${fe(P.ayak)}) differs a lot from the value expected from aisles, depth and length (about ${fe(Y.ayakBek)}).`);

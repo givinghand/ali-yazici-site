@@ -4105,7 +4105,8 @@
   "Counted once for each back-to-back pair in the middle.": "Se cuenta una vez por cada par espalda con espalda central.",
   "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "Esfuerzo sísmico ∝ e^(−exponente × (separación − 2)): cada columna 1,73, cada 2 1 (proyecto de referencia), cada 3 0,58, cada 5 0,19. Cae más que proporcionalmente al abrirse la separación.",
   "Gap between back-to-back racks": "Hueco entre estanterías espalda con espalda",
-  "Counted once for each pair in the middle": "Se cuenta una vez por cada pareja central"
+  "Counted once for each pair in the middle": "Se cuenta una vez por cada pareja central",
+  "Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.": "Abierto con el proyecto de referencia. Cambie los valores para calcular su propio proyecto; la goma borra todas las entradas."
  },
  "cv": {
   "title": [

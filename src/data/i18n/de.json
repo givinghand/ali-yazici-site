@@ -4105,7 +4105,8 @@
   "Counted once for each back-to-back pair in the middle.": "Für jedes Rücken-an-Rücken-Paar in der Mitte einmal gezählt.",
   "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "Erdbebenaufwand ∝ e^(−Exponent × (Abstand − 2)): jede Stütze 1,73, jede 2. 1 (Referenzprojekt), jede 3. 0,58, jede 5. 0,19. Mit wachsendem Abstand fällt er überproportional.",
   "Gap between back-to-back racks": "Abstand zwischen Regalen Rücken an Rücken",
-  "Counted once for each pair in the middle": "Einmal je Paar in der Mitte gezählt"
+  "Counted once for each pair in the middle": "Einmal je Paar in der Mitte gezählt",
+  "Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.": "Mit dem Referenzprojekt geöffnet. Ändern Sie die Werte, um Ihr eigenes Projekt zu kalkulieren; der Radierer leert alle Eingaben."
  },
  "cv": {
   "title": [

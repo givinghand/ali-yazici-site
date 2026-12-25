@@ -758,5 +758,85 @@
    "tr": "Çapraz bağlı çelik taşıyıcılar",
    "en": "Braced steel framework"
   }
+ ],
+ "asrs-palet-istif-makineli": [
+  {
+   "f": "koridorlu-palet-raflari-ve-yuksek-tavan",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Koridorlu palet rafları ve yüksek tavan",
+   "en": "Pallet racking with aisles under a high ceiling"
+  },
+  {
+   "f": "koridorun-iki-yaninda-paletli-yuksek-raflar",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Koridorun iki yanında paletli yüksek raflar",
+   "en": "High pallet racks on both sides of an aisle"
+  }
+ ],
+ "asrs-raf-tasiyicili-depo": [
+  {
+   "f": "celik-cati-altinda-paletli-raf",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Çelik çatı altında paletli raf",
+   "en": "Pallet racking under a steel roof"
+  },
+  {
+   "f": "raf-dikmesi-caprazi-ve-paletler",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Raf dikmesi, çaprazı ve paletler",
+   "en": "Rack upright, bracing and pallets"
+  }
+ ],
+ "asrs-mini-load": [
+  {
+   "f": "kasa-raflari-arasinda-koridor",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kasa rafları arasında koridor",
+   "en": "Aisle between racks of storage bins"
+  },
+  {
+   "f": "koli-dizili-yuksek-raf",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Koli dizili yüksek raf",
+   "en": "High racking filled with cartons"
+  }
+ ],
+ "asrs-tepsili-depo": [
+  {
+   "f": "raflarda-karisik-boyda-koliler",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Raflarda karışık boyda koliler",
+   "en": "Cartons of mixed sizes on racks"
+  },
+  {
+   "f": "farkli-boyda-kolilerin-durdugu-raf",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Farklı boyda kolilerin durduğu raf",
+   "en": "Rack holding cartons of different sizes"
+  }
+ ],
+ "asrs-mekikli-depo": [
+  {
+   "f": "derin-kanalli-beyaz-palet-rafi",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Derin kanallı beyaz palet rafı",
+   "en": "White deep-lane pallet racking"
+  },
+  {
+   "f": "raf-bloklari-arasindan-gecen-koridor",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Raf blokları arasından geçen koridor",
+   "en": "Passage running through rack blocks"
+  }
  ]
 }

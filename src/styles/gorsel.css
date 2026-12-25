@@ -109,3 +109,20 @@ table.net .son td { background: color-mix(in srgb, var(--acc) 16%, transparent) 
   .gr .gr-iki h4 { min-height: 2.6em }
 }
 .kl li > a { align-items: flex-start; min-height: 40px; padding-bottom: 12px }
+/* AS/RS tipi yazılarının 3B çizimleri: numaralı noktalar görselin üstünde, adları altında (src/data/asrs-tip.ts) */
+.a3 { margin: 26px 0 }
+.a3-g { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid light-dark(#d5dfe6, #22384a); background: radial-gradient(90% 80% at 50% 28%, light-dark(#fff, #1d3d52), light-dark(#e4edf2, #0b1a26) 78%) }
+.a3-g img { display: block; width: 100%; height: auto; margin: 0; border: 0; border-radius: 0; background: none; box-shadow: none }
+.a3 i { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: light-dark(#0b3b52, #ffd9a0); color: light-dark(#fff, #10202c); font: 700 13px/1 var(--mono, monospace); font-style: normal }
+.a3-g i { position: absolute; transform: translate(-50%, -50%); box-shadow: 0 0 0 3px light-dark(rgb(255 255 255 / .85), rgb(8 20 30 / .7)), 0 4px 12px rgb(0 0 0 / .25) }
+.a3 figcaption { margin-top: 12px }
+.a3 figcaption ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px 18px; margin: 0; padding: 0; list-style: none }
+.a3 figcaption li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: center; margin: 0; padding: 0; font-size: 15px; line-height: 1.4; color: var(--ink); transform: none }
+.a3 figcaption li::before, .a3 figcaption li::marker { content: none !important }
+.a3 figcaption b { white-space: nowrap }
+.a3-h dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr)); gap: 14px 18px; margin: 12px 0 0 }
+.a3-h dl > div { display: flex; flex-direction: column; justify-content: space-between; margin: 0 }
+.a3-h dt { font-size: 14px; hyphens: auto; line-height: 1.35; color: var(--ink-2) }
+.a3-h dd { margin: 2px 0 0; font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums }
+.a3-h .gr-n { font-size: 14px; color: var(--ink-2) }
+@media (max-width: 560px) { .a3-g i { width: 20px; height: 20px; font-size: 11px; box-shadow: 0 0 0 2px light-dark(rgb(255 255 255 / .85), rgb(8 20 30 / .7)) } .a3-g { border-radius: 14px } }

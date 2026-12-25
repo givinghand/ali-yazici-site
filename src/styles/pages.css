@@ -67,7 +67,7 @@
 .prose h3:hover::before { transform: rotate(45deg) scale(1) }
 .prose ul { list-style: none; padding-left: 1.5em }
 .prose ul > li { position: relative; transition: transform .4s var(--ease) }
-.prose ul > li::before { content: ''; position: absolute; left: -1.2em; top: .68em; width: 7px; height: 7px; border: 1.5px solid var(--acc-ink); transform: rotate(45deg); transition: transform .5s var(--ease), background .3s }
+.prose ul > li::before { content: ''; position: absolute; inset-inline-start: -1.2em; top: .68em; width: 7px; height: 7px; border: 1.5px solid var(--acc-ink); transform: rotate(45deg); transition: transform .5s var(--ease), background .3s }
 .prose ol > li::marker { color: var(--num); font: 600 .92em var(--mono) }
 .prose li:hover { transform: translateX(4px) }
 .prose ul > li:hover::before { transform: rotate(225deg) scale(1.25); background: var(--acc) }

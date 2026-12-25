@@ -2,6 +2,7 @@
 // Sayılar yazının kendi örneğinden gelir; yazıdaki sayı değişirse burası da değişir.
 import type { Gorsel, S } from '../lib/gorsel';
 import { href, type Lang } from '../i18n';
+import { ASRS_SVG } from './asrs-tip';
 
 export const YAZI_GORSEL: Record<string, Gorsel> = {
   koridor: {
@@ -50,6 +51,7 @@ const ok = (x1: number, y1: number, x2: number, y2: number, c = 'ok') => {
 };
 
 export const YAZI_SVG: Record<string, (t: T, lang: Lang) => string> = {
+  ...ASRS_SVG,
   // Aynı döşeme, iki revizyon: planlar 1 m = 12 birim
   doseme: (t) => {
     const plan = (x: number, ad: string, kal: string, saft: boolean) => `<g transform="translate(${x} 30)"><text x="72" y="-12" text-anchor="middle" class="b">${ad}</text><rect width="144" height="96" class="f"/>${saft ? '<rect x="102" y="18" width="24" height="18" class="bos"/><path class="cb" d="M102 18l24 18M126 18l-24 18"/>' : ''}<text x="60" y="60" text-anchor="middle">12,00 × 8,00 m</text><rect y="112" width="144" height="${saft ? 18 : 15}" class="f"/><text x="72" y="150" text-anchor="middle" class="b">${kal}</text></g>`;

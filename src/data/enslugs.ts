@@ -38,6 +38,11 @@ export const EN_SLUG: Record<string, string> = {
   'kalip-metraji-iki-olcum-kurali': 'formwork-measurement-two-rules',
   'hakedis-ve-tahsilat-tarihleri': 'approved-payment-to-cash',
   'santiye-envanter-takibi': 'construction-site-inventory-tracking',
+  'asrs-palet-istif-makineli': 'pallet-stacker-crane-asrs',
+  'asrs-raf-tasiyicili-depo': 'rack-supported-asrs-warehouse',
+  'asrs-mini-load': 'mini-load-asrs',
+  'asrs-tepsili-depo': 'tray-asrs-mixed-parts',
+  'asrs-mekikli-depo': 'pallet-shuttle-asrs',
   'hakedis-ingilizce-karsiligi': 'hakedis-in-english',
 };
 const TR_SLUG: Record<string, string> = Object.fromEntries(Object.entries(EN_SLUG).map(([t, e]) => [e, t]));

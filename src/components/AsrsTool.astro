@@ -7,7 +7,7 @@ import Sozcuk from './Sozcuk.astro';
 import PageStage from './PageStage.astro';
 import ToolInfo from './ToolInfo.astro';
 import Fx from './AsrsFx.astro';
-import { PROJE, PROJE_SEC, ZORUNLU, GRUPLAR, KALEMLER, PB, SURUM, bosDurum, etkiHaritasi, ETKI_GOSTERGE, BOLGE_TIP, BOLGE_KAYNAK, UCRET, bolgeEndeks, BUTCE, butceKat } from '../lib/asrs-motor.js';
+import { PROJE, PROJE_SEC, PROJE_ONAY, ZORUNLU, GRUPLAR, KALEMLER, PB, SURUM, bosDurum, etkiHaritasi, ETKI_GOSTERGE, BOLGE_TIP, BOLGE_KAYNAK, UCRET, bolgeEndeks, BUTCE, butceKat } from '../lib/asrs-motor.js';
 import '../styles/asrs-sure.css';
 import { KAYIP } from '../lib/asrs-sure.js';
 import { KABULLER, ENDEKS_AD, REFERANS, kaynakEn } from '../data/asrs-kabuller.js';
@@ -28,7 +28,7 @@ const PAYDA: Record<string, string> = { ton: 't', koridor: 'aisle', 'vinç': 'cr
 const birimU = (b: string) => (lang === 'tr' || !b ? b : String(b).split(/ ?\/ ?/).map((x, i) => (i ? T(x, PAYDA[x] ?? UEN[x] ?? x) : T(x, PAY[x] ?? UEN[x] ?? x))).join('/'));
 
 // İlk fiyat için yeterli girdiler; kalanlar "Ayrıntılı girdiler" altında
-const TEMEL = ['depoTipi', 'palet', 'H', 'koridor', 'derinlik', 'kat', 'L', 'W', 'tonaj', 'ayak', 'sicaklik'];
+const TEMEL = ['depoTipi', 'paletTip', 'palet', 'H', 'koridor', 'derinlik', 'kat', 'goz', 'korEn', 'L', 'W', 'tonaj', 'ayak', 'sicaklik'];
 const nav: [string, string, string][] = [
   ['proje', '01', T('Proje', 'Project')],
   ['lok', '02', T('Lokasyon', 'Location')],
@@ -124,7 +124,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
 
       <fieldset id="s-proje" class="sec">
         <legend><b>01</b>{T("Depo ölçüleri ve kapasite", "Warehouse dimensions and capacity")}</legend>
-        <p class="hint">{T('Yıldızlı alanlar ana parametrelerdir: depo tipi, saçak yüksekliği, koridor sayısı, raf derinliği, bina boyu ve eni, çelik tonajı ve ayak sayısı. Hepsi girilmeden hesap yapılmaz; motor bunları tahmin etmez. Kapasite girilmezse yerleşimden standart ve Euro palete göre aralık olarak bulunur; kat sayısı girilmezse yükseklik ÷ 2 alınır. Girilen değerler birbiriyle kontrol edilir (sığan konum, gereken en, kat yüksekliği, olağan tonaj ve ayak) ve tutarsızlık uyarı olarak gösterilir. Diğer alanlar boşsa referans projeden ya da ana parametrelerden hesaplanır.', 'Starred fields are the main parameters: warehouse type, eaves height, number of aisles, rack depth, building length and width, steel tonnage and uprights. Nothing is calculated until all of them are entered; the engine does not guess them. If capacity is left blank it is found from the layout as a range for standard and Euro pallets; if the level count is left blank, height ÷ 2 is used. The values are checked against each other (positions that fit, required width, level height, usual tonnage and uprights) and inconsistencies are shown as warnings. Other fields left blank come from the reference project or from the main parameters.')}</p>
+        <p class="hint">{T('Yıldızlı alanlar ana parametrelerdir: depo tipi, saçak yüksekliği, koridor sayısı, raf derinliği, bina boyu, çelik tonajı ve ayak sayısı. Hepsi girilmeden hesap yapılmaz; motor bunları tahmin etmez. Bina eni raf ve koridor enlerinden hesaplanır (koridor × koridor eni + raflar + yan pay); girdiğiniz en yalnız kontrol içindir. Kat sayısı, göz sayısı, koridor eni ve palet tipi projeye göre değişir, girmeniz önerilir: boş kalırsa depo tipine göre kabul kullanılır (kat = yükseklik ÷ 2; koridor eni Euro palette 1,65 m, standartta 1,85 m). Kapasite girilmezse yerleşimden bulunur; palet tipi seçilmemişse standart ve Euro palete göre aralık gösterilir. Girilen değerler birbiriyle kontrol edilir ve tutarsızlık uyarı olarak gösterilir.', 'Starred fields are the main parameters: warehouse type, eaves height, number of aisles, rack depth, building length, steel tonnage and uprights. Nothing is calculated until all of them are entered; the engine does not guess them. The building width is calculated from rack and aisle widths (aisles × aisle width + racks + side allowance); the width you enter is only a check. Levels, bays, aisle width and pallet type vary by project and are best entered: left blank, a warehouse-type assumption is used (levels = height ÷ 2; aisle width 1.65 m for Euro pallets, 1.85 m for standard). If capacity is left blank it is found from the layout; without a pallet type it is shown as a range for standard and Euro pallets. The values are checked against each other and inconsistencies are shown as warnings.')}</p>
         <label class="row"><span>{T("Proje adı", "Project name")}</span><span class="in"><input name="p:ad" type="text" class="txt" placeholder={T("girilmedi", "not entered")} /></span></label>
         <label class="row libsw"><span>{T("Referans proje", "Reference project")} <b class="ref-st" data-o="refSt">{T("açık", "on")}</b><small>{T("Açıkken boş bıraktığınız fiyatlar ve ikincil değerler referans projeden gelir; gri yazılar onun değerleridir. Ana parametreler her zaman sizden gelir. Kapatınca referans değerleri hesaptan çıkar; elle girdiğiniz bilgiler korunur.", "When on, prices and secondary values you leave blank come from the reference project; grey text shows its values. The main parameters always come from you. Switching it off removes the reference values; information you entered yourself is kept.")}</small></span>
           <span class="sw"><input type="checkbox" name="kutuphane" checked /><i class="switch" aria-hidden="true"></i></span>
@@ -137,13 +137,18 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
                 <span class="selw"><select name={`p:${k}`} required={ZORUNLU.includes(k)}><option value="">{ZORUNLU.includes(k) ? T("seçin (zorunlu)", "select (required)") : T("seçilmedi", "not selected")}</option>{ops.map(([v, otr, oe]: any) => <option value={v}>{T(otr, oe)}</option>)}</select></span>
               </label>
             ))}
+            {ayr && PROJE_ONAY.map(([k, tr, e]: any) => (
+              <label class="row libsw"><span>{T(tr, e)}<small>{T('İşaretsizse deprem modülünde yalnız kolonlar birbirine bağlanır; işçilik çok azalır. İşaretliyse modül başına ⌈H ÷ 5⌉ kiriş ve bunun iki katı çapraz sayılır, her biri kolon bağlantısının 3 katı iş.', 'Unchecked, a seismic module only ties the columns together, with far less labour. Checked, each module counts ⌈H ÷ 5⌉ beams and twice as many braces, each three times the work of a column tie.')}</small></span>
+                <span class="sw"><input type="checkbox" name={`p:${k}`} checked /><i class="switch" aria-hidden="true"></i></span>
+              </label>
+            ))}
             {gir.map(([k, tr, e, b]: any) => (
               <label class="row" data-p={k}><span>{ZORUNLU.includes(k) ? <span class="lbl">{T(tr, e)}<b class="req" title={T('zorunlu', 'required')}>*</b></span> : (T(tr, e))}<Fx fx={fxVeri(k)} lang={lang} /></span>
                 <span class="in"><input name={`p:${k}`} type="text" inputmode="decimal" required={ZORUNLU.includes(k)} placeholder={ZORUNLU.includes(k) ? T("zorunlu", "required") : T("girilmedi", "not entered")} /><em>{U(b)}</em></span>
               </label>
             ))}
           </Fragment>);
-          return ayr ? <details class="adv"><summary>{T('Ayrıntılı girdiler', 'Detailed inputs')} <small>{sec.length + gir.length} {T('alan: yük, saatlik hareket, makine adedi, deprem, süre, vardiya. Boş olan referans projeden ya da ana parametrelerden gelir.', 'fields: load, hourly moves, number of machines, seismic, duration, shifts. Blanks come from the reference project or the main parameters.')}</small></summary>{govde}</details> : <Fragment>{govde}<p class="lokout yer" id="yer-out">—</p></Fragment>;
+          return ayr ? <details class="adv"><summary>{T('Ayrıntılı girdiler', 'Detailed inputs')} <small>{sec.length + gir.length + (ayr ? PROJE_ONAY.length : 0)} {T('alan: yük, saatlik hareket, makine adedi, deprem, süre, vardiya. Boş olan referans projeden ya da ana parametrelerden gelir.', 'fields: load, hourly moves, number of machines, seismic, duration, shifts. Blanks come from the reference project or the main parameters.')}</small></summary>{govde}</details> : <Fragment>{govde}<p class="lokout yer" id="yer-out">—</p></Fragment>;
         })}
       </fieldset>
 
@@ -886,7 +891,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   import { E, Tr, virgul, yerel } from '../scripts/dil';
   import { xlsx, belgeNo, indir, ST as XS } from '../scripts/xlsx';
   import { sureKur } from '../scripts/asrs-sure';
-  import { hesapla, bosDurum, PROJE, PROJE_SEC, ZORUNLU, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, kabulDeger, bolgeEndeks, kapsamFarki, beklenen, finansal, yillikTufe, SURUM, BOLGE_KAYNAK, AILE } from '../lib/asrs-motor.js';
+  import { hesapla, bosDurum, PROJE, PROJE_SEC, PROJE_ONAY, ZORUNLU, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, kabulDeger, bolgeEndeks, kapsamFarki, beklenen, finansal, yillikTufe, SURUM, BOLGE_KAYNAK, AILE } from '../lib/asrs-motor.js';
   const ROWM = Object.fromEntries((KALEMLER as any[]).map((r) => [r.k, r]));
   import { geriOdeme } from '../lib/geri-odeme.js';
   import { olay } from '../scripts/olay';
@@ -966,6 +971,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
       S.proje.ad = el('p:ad')!.value.trim();
       S.kutuphane = el('kutuphane')!.checked;
       for (const [k] of PROJE_SEC) S.proje[k] = el(`p:${k}`)!.value;
+      for (const [k] of PROJE_ONAY) S.proje[k] = el(`p:${k}`)!.checked;
       for (const [k] of PROJE) S.proje[k] = parse(el(`p:${k}`)!.value);
       S.kur = { eurTl: parse(el('k:eurTl')!.value), usdTl: parse(el('k:usdTl')!.value), tarih: el('k:tarih')!.value, kaynak: el('k:kaynak')!.value.trim() };
       S.fin = Object.fromEntries(['tufe', 'kur', 'eurEnf', 'usdEnf', 'usdEur'].map((k) => [k, parse(el(`fn:${k}`)!.value)]));
@@ -999,6 +1005,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
       el('p:ad')!.value = S.proje.ad || '';
       el('kutuphane')!.checked = S.kutuphane !== false;
       for (const [k] of PROJE_SEC) el(`p:${k}`)!.value = S.proje[k] || '';
+      for (const [k] of PROJE_ONAY) el(`p:${k}`)!.checked = S.proje[k] !== false;
       for (const [k] of PROJE) el(`p:${k}`)!.value = numStr(S.proje[k]);
       el('k:eurTl')!.value = numStr(S.kur.eurTl); el('k:usdTl')!.value = numStr(S.kur.usdTl);
       el('k:tarih')!.value = S.kur.tarih || ''; el('k:kaynak')!.value = S.kur.kaynak || '';
@@ -1479,7 +1486,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
       render();
     }
     // Referans proje: 55.000 Euro palet, 30 m, 6 koridor çift derinlikli, 15 kat, 165 × 45 m, 5.500 t, 2.448 ayak
-    const REF_ANA = { depoTipi: 'rackclad', derinlik: 'cift', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448 };
+    const REF_ANA = { depoTipi: 'rackclad', derinlik: 'cift', paletTip: 'eur', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448 };
     const referans = (ek: Record<string, number> = {}, not?: string) => ornekYukle((S) => { Object.assign(S.proje, { ad: Tr('Referans proje', 'Reference project') }, REF_ANA, ek); },
       not || Tr('Referans proje yüklü: 165 × 45 m, 30 m, 15 kat, 6 koridor, 55.000 Euro palet, 5.500 t. Kur ve endeksler güncel.', 'Reference project loaded: 165 × 45 m, 30 m, 15 levels, 6 aisles, 55,000 Euro pallets, 5,500 t. Current exchange rate and indices.'));
 

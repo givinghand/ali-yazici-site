@@ -56,6 +56,9 @@ export const PROJE_SEC = [
   ['vardiyaProfil', 'Vardiya profili', 'Shift profile', [['gunduz', 'Yalnız gündüz, Pazar hariç', 'Day shift only, no Sundays'], ['pazar', 'Gündüz + Pazar mesaisi (×1,5)', 'Day + Sunday overtime (×1.5)'], ['cift', 'Çift vardiya + Pazar + ek saat', 'Double shift + Sunday + overtime']]],
 ];
 export const DEPO_TIPI = PROJE_SEC[0][3];
+// REFERANS PROJE (kullanıcı tanımı, 25 Ara 2026): 165 × 45 × 30 m, 6 koridor ve 6 istif makinesi, 5.500 t çelik, palet AS/RS (rack-clad),
+// Euro palet 55.000 kapasite, deprem modülü 2 kolonda bir, deprem kirişi ve çaprazı var. Araç örneği, testler ve yazılar bunu kullanır; değiştirme.
+export const REFERANS_PROJE = Object.freeze({ depoTipi: 'rackclad', derinlik: 'cift', paletTip: 'eur', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448, deprem: 'iki', depKiris: true, depCapraz: true });
 // Onay kutuları: [anahtar, TR, EN]. Boşsa (eski kayıt) işaretli sayılır.
 export const PROJE_ONAY = [
   ['depKiris', 'Deprem kirişi var', 'Seismic beams present'],
@@ -431,7 +434,7 @@ export function etkiHaritasi() {
   const taban = (satirDolu) => {
     const S0 = bosDurum();
     // Ana parametreler referans projenin değerleriyle dolu; ikinciller boş kalır ki türetme zinciri görünsün
-    Object.assign(S0.proje, { depoTipi: 'rackclad', derinlik: 'cift', paletTip: 'eur', sicaklik: 'ortam', form: 'dik', vardiyaProfil: 'cift', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448, yuk: 1000, hareket: 150, ankrajAyak: 4, ss: 0.8 });
+    Object.assign(S0.proje, REFERANS_PROJE, { sicaklik: 'ortam', form: 'dik', vardiyaProfil: 'cift', yuk: 1000, hareket: 150, ankrajAyak: 4, ss: 0.8 });
     Object.assign(S0.kur, { eurTl: 50, usdTl: 45, tarih: '2026-12-01', kaynak: 'etki' });
     if (satirDolu) for (const r of KALEMLER) for (const x of r.x || []) if (x[4] !== 'sel' && !['n', 'vay', 'm', 'kisi', 'verim'].includes(x[0])) S0.satir[r.k].x[x[0]] = 10;
     return S0;
@@ -521,7 +524,7 @@ export function enHesap(P, k = (id) => KABUL_MAP[id].deger) {
   const a = AILE[P.depoTipi], A = Math.round(P.koridor);
   if (!a || a === 'shuttle' || !(A > 0) || !P.derinlik) return null;
   const d = P.derinlik === 'cift' ? 2 : 1;
-  return Math.round((A * (koridorEni(P, k) + 2 * d * k(`G.derin.${a}`)) + k('G.yan')) * 100) / 100;
+  return Math.round((A * (koridorEni(P, k) + 2 * d * k(`G.derin.${a}`)) + (A - 1) * k('G.sirt') + k('G.yan')) * 100) / 100;
 }
 export function yerlesim(P) {
   const tip = P.depoTipi, H = P.H, ok = (x) => typeof P[x] === 'number' && Number.isFinite(P[x]) && P[x] > 0;
@@ -536,7 +539,7 @@ export function yerlesim(P) {
   const gozGir = ok('goz') ? Math.round(P.goz) : null;
   const gozN = gozGir ?? Math.max(0, Math.floor((L - k('G.boyPay')) / goz)), Lraf = gozGir ? Math.min(L, gozN * goz) : gozN * goz;
   const konum = d ? A * 2 * d * kat * gozK * gozN : null, kapasite = d ? Math.floor(konum * dolu) : null;
-  const Wgerek = d ? A * (kor + 2 * d * der) + yan : null, Wgir = ok('Wgir') ? P.Wgir : null;
+  const Wgerek = d ? Math.round((A * (kor + 2 * d * der) + (A - 1) * k('G.sirt') + yan) * 100) / 100 : null, Wgir = ok('Wgir') ? P.Wgir : null;
   // Palet tipine göre sığan konum aralığı (bilgi): koridorlar düşülür, boyca yalnız toplam G.boyPay
   const aralik = d && (a === 'palet' || a === 'konv') ? Object.fromEntries(['std', 'eur'].map((t) => { const n = gozGir ? gozGir * k(`G.gozK.${t}`) : Math.floor((L - k('G.boyPay')) / k(`G.cep.${t}`)); return [t, Math.floor(A * 2 * d * kat * n * dolu)]; })) : null;
   const q = a === 'palet' && Lraf > 0 ? srmKapasite(Lraf, kat * katAra, d, k).hareket : null;
@@ -698,7 +701,7 @@ export function hesapla(S, X = null) {
       // Ara örmenin deprem payı: kolon aralığı üstel azalır (3 kolonda bir = 1), eşdeğer bağlantı ve hat oranı referansa göre
       case 'depIs': {
         const ar = g('d.depAra'), A = Math.round(g(p('koridor'))), pay = libVal('C.depIsPay', my);
-        const fa = ar ? Math.exp(-libVal('C.depUs', my) * (ar - 3)) : 0;
+        const fa = ar ? Math.exp(-libVal('C.depUs', my) * (ar - 2)) : 0; // referans proje 2 kolonda bir
         const hat = ((A + 1) / (2 * A)) / libVal('C.depHatRef', my);
         v = 1 - pay + pay * fa * (g('d.depU') / libVal('C.depURef', my)) * hat;
         break;

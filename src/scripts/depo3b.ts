@@ -336,17 +336,8 @@ export function depo3b(cv: HTMLCanvasElement) {
       ctx.globalCompositeOperation = 'source-over';
     }
 
-    // koridor numaraları (cephe kapanırken gizli) ve ölçüler
+    // ölçüler
     ctx.font = '700 10px ui-monospace, SFMono-Regular, Menlo, monospace'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    const numA = (1 - ara(tc, 21, 22)) + (isliyor ? ara(tc, 29, 30) : 0);
-    if (numA > 0.02) {
-      ctx.globalAlpha = Math.min(1, numA) * gA; let onceki: number[] | null = null;
-      s.koridorlar.forEach((yc, i) => {
-        const p = pr([-Lf * 0.15, yc, 0]); if (onceki && Math.hypot(p[0] - onceki[0], p[1] - onceki[1]) < 15 && i < s.koridorlar.length - 1) return; onceki = p;
-        ctx.fillStyle = T.yaziK; ctx.beginPath(); ctx.arc(p[0], p[1], 7, 0, 7); ctx.fill(); ctx.strokeStyle = `rgb(${T.hat})`; ctx.lineWidth = 1; ctx.stroke(); ctx.fillStyle = T.yazi; ctx.fillText(String(i + 1), p[0], p[1] + 0.5);
-      });
-      ctx.globalAlpha = 1;
-    }
     const yazi = (p0: number[], m: string) => { const hw = ctx.measureText(m).width / 2 + 4, p = [Math.min(W - hw, Math.max(hw, p0[0])), Math.min(Hc - 8, Math.max(8, p0[1]))]; ctx.lineWidth = 3; ctx.strokeStyle = T.yaziK; ctx.strokeText(m, p[0], p[1]); ctx.fillStyle = T.yazi; ctx.fillText(m, p[0], p[1]); };
     const yN = cam[1] > 0 ? s.W : 0, xN = cam[0] > 0 ? s.L : xb0, dy = cam[1] > 0 ? 3 : -3, dx = cam[0] > 0 ? 3 : -3;
     yazi(pr([(s.L + xb0) / 2, yN + dy, 0]), s.etiket.L);

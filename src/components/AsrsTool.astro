@@ -958,6 +958,9 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
     let X: any = null, XB: any = null; // XB güncel endeks paketi; X tarihli örnekte örneğin ayında kesilir
     let last: any = null;
     let lok: any = { proje: null };
+    // Referans projenin imzası: tanım değişirse tarayıcıda kalan eski referans kaydı yerine güncel referans açılır
+    const REF_IMZA = JSON.stringify(REFERANS_PROJE);
+    let refImza = '';
     let kapsam: any = { tip: '', baz: '', karar: '' }, bekliyor = false, sonGirdi = new Date();
     const prevT: Record<string, number | null> = {};
 
@@ -967,6 +970,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
     function read() {
       const S: any = bosDurum();
       S.lok = lok;
+      S.refImza = refImza;
       S.bolge = { tip: el('bolge:tip')!.value, baz: '' };
       S.proje.ad = el('p:ad')!.value.trim();
       S.kutuphane = el('kutuphane')!.checked;
@@ -1001,6 +1005,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
       if (e06 && !S.satir['FN-10'] && (isN(e06.bf) || !e06.on)) for (const k of ['FN-10', 'FN-11', 'FN-12', 'FN-13']) B.satir[k].on = false;
       S = { ...B, ...S, proje: { ...B.proje, ...S.proje }, kur: { ...B.kur, ...S.kur }, satir: { ...B.satir, ...S.satir } };
       lok = S.lok || { proje: null };
+      refImza = S.refImza || '';
       el('bolge:tip')!.value = S.bolge?.tip || 'ozel';
       el('p:ad')!.value = S.proje.ad || '';
       el('kutuphane')!.checked = S.kutuphane !== false;
@@ -1484,7 +1489,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
     try { localStorage.removeItem(`${KEY}:donem`); } catch {}
     function ornekYukle(ayar: (S: any) => void, not: string) {
       try { if (!localStorage.getItem(YEDEK)) localStorage.setItem(YEDEK, JSON.stringify(read())); } catch {}
-      const S: any = bosDurum(); ayar(S);
+      const S: any = bosDurum(); ayar(S); S.refImza = REF_IMZA;
       write(S); tcmbDoldur(); $('#ornek-not').textContent = not;
       geriBtn.hidden = false;
       render();
@@ -1555,7 +1560,12 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
     let saved: any = null;
     try { geriBtn.hidden = !localStorage.getItem(YEDEK); } catch {}
     try { saved = JSON.parse(localStorage.getItem(KEY) || localStorage.getItem(KEY_ESKI) || 'null'); } catch {}
-    if (saved?.surum) { try { write(saved); } catch { write(bosDurum()); } }
+    // Sayfa referans projeyle açılır. Kendi girdileriniz kayıtlıysa onlar gelir; ana ölçüleri boş ya da eski referans tanımıyla kalmış kayıt referansın önüne geçmez.
+    const refDurum = () => { const S: any = bosDurum(); Object.assign(S.proje, { ad: Tr('Referans proje', 'Reference project') }, REFERANS_PROJE); S.refImza = REF_IMZA; return S; };
+    const anaBos = (x: any) => !x?.proje || ['H', 'koridor', 'L', 'tonaj', 'ayak'].every((k) => !(Number(x.proje[k]) > 0));
+    const eskiRef = (x: any) => x?.refImza !== REF_IMZA && ['L', 'W', 'H', 'koridor', 'tonaj', 'ayak'].every((k) => Number(x?.proje?.[k]) === (REFERANS_PROJE as any)[k]);
+    if (saved?.surum && !anaBos(saved) && !eskiRef(saved)) { try { write(saved); } catch { write(refDurum()); } }
+    else { write(refDurum()); $('#ornek-not').textContent = Tr('Referans projeyle açıldı. Değerleri değiştirerek kendi projenizi hesaplayabilirsiniz; silgi tüm girdileri boşaltır.', 'Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.'); }
     render(false);
     // Yazılardan gelen örnekler: ?ornek=referans · ?koridor=8 · ?koridor=6&makine=7
     const q = new URLSearchParams(location.search);

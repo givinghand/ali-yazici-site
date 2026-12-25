@@ -4106,7 +4106,8 @@
   "Counted once for each back-to-back pair in the middle.": "Учитывается один раз для каждой средней пары спина к спине.",
   "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "Сейсмические трудозатраты ∝ e^(−показатель × (шаг − 2)): каждая стойка 1,73, каждая 2-я 1 (эталонный проект), каждая 3-я 0,58, каждая 5-я 0,19. С ростом шага падают быстрее пропорции.",
   "Gap between back-to-back racks": "Зазор между стеллажами спина к спине",
-  "Counted once for each pair in the middle": "Считают один раз на каждую среднюю пару"
+  "Counted once for each pair in the middle": "Считают один раз на каждую среднюю пару",
+  "Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.": "Открыто с эталонным проектом. Измените значения, чтобы рассчитать свой проект; ластик очищает все поля."
  },
  "cv": {
   "title": [

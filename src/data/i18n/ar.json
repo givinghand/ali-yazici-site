@@ -4106,7 +4106,8 @@
   "Counted once for each back-to-back pair in the middle.": "يُحسب مرة لكل زوج متظاهر في الوسط.",
   "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "جهد الزلازل ∝ e^(−الأُسّ × (التباعد − 2)): كل عمود 1.73، كل ثانٍ 1 (المشروع المرجعي)، كل ثالث 0.58، كل خامس 0.19. ينخفض أسرع من التناسب كلما اتسع التباعد.",
   "Gap between back-to-back racks": "الفراغ بين الأرفف ظهرًا لظهر",
-  "Counted once for each pair in the middle": "يُحسب مرة واحدة لكل زوج في الوسط"
+  "Counted once for each pair in the middle": "يُحسب مرة واحدة لكل زوج في الوسط",
+  "Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.": "فُتح بالمشروع المرجعي. غيّر القيم لحساب كلفة مشروعك؛ الممحاة تمسح كل المدخلات."
  },
  "cv": {
   "title": [

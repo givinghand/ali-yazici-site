@@ -33,7 +33,7 @@ Le nombre de niveaux, la longueur de travée et le type de palette viennent du p
 
 <div data-gorsel="asrs-kabul-palet"></div>
 
-La largeur du bâtiment n’est pas une donnée à part, c’est un résultat : on additionne les profondeurs de rayonnage et les allées. Si vous avez déjà un terrain ou une largeur imposée, cette valeur sert seulement de contrôle. Si la largeur calculée est plus grande, il faut changer le nombre d’allées ou la profondeur.
+La largeur du bâtiment n’est pas une donnée à part, c’est un résultat : on additionne les profondeurs de rayonnage, les allées, les espaces entre rayonnages dos à dos et la marge latérale. Si vous avez déjà un terrain ou une largeur imposée, cette valeur sert seulement de contrôle. Si la largeur calculée est plus grande, il faut changer le nombre d’allées ou la profondeur.
 
 Tant que le type de palette n’est pas fixé, un seul chiffre de capacité est trompeur. On donne alors deux résultats côte à côte : tant de palettes standard, tant de palettes Europe.
 

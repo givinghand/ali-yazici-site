@@ -33,7 +33,7 @@ El número de niveles, la longitud del módulo y el tipo de palé vienen del pro
 
 <div data-gorsel="asrs-kabul-palet"></div>
 
-El ancho del edificio no es un dato aparte, sino un resultado: se suman las profundidades de estantería y los pasillos. Si ya tiene un terreno o un ancho de edificio, ese valor solo sirve de control. Si el ancho calculado es mayor, hay que cambiar el número de pasillos o la profundidad.
+El ancho del edificio no es un dato aparte, sino un resultado: se suman las profundidades de estantería, los pasillos, los huecos entre estanterías espalda con espalda y el margen lateral. Si ya tiene un terreno o un ancho de edificio, ese valor solo sirve de control. Si el ancho calculado es mayor, hay que cambiar el número de pasillos o la profundidad.
 
 Si el tipo de palé no está decidido, una sola cifra de capacidad engaña. En ese caso se dan dos resultados juntos: tantos palés estándar, tantos europalés.
 

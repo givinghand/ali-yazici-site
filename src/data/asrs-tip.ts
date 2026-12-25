@@ -42,14 +42,14 @@ const ornek = (bas: S, sat: [S, S][], not: S) => (t: T) => `<figure class="gr a3
 const kat = (H: number, ara: number) => Math.floor((H - k('G.altUst')) / ara);
 const PAL = (() => {
   const A = 6, d = 2, L = 100, H = 20, n = Math.floor(H / k('G.katOto'));
-  const en = (tip: string) => A * (k(`G.kor.${tip}`) + 2 * d * k('G.derin.palet')) + k('G.yan');
+  const en = (tip: string) => A * (k(`G.kor.${tip}`) + 2 * d * k('G.derin.palet')) + (A - 1) * k('G.sirt') + k('G.yan');
   const kap = (tip: string) => Math.floor(A * 2 * d * n * Math.floor((L - k('G.boyPay')) / k(`G.cep.${tip}`)) * k('G.dolu'));
   return { A, L, H, n, en, kap, ray: A * (L - k('G.rayPay')) };
 })();
 const KUTU = (() => {
   const A = 4, L = 40, H = 12, g = Math.floor((L - k('G.boyPay')) / k('G.goz.kutu')), sik = 0.3;
   const konum = (ara: number) => A * 2 * kat(H, ara) * k('G.gozK.kutu') * g;
-  return { A, L, H, g, sik, konum, n: kat(H, k('G.kat.kutu')), nSik: kat(H, sik), en: A * (k('G.kor.kutu') + 2 * k('G.derin.kutu')) + k('G.yan') };
+  return { A, L, H, g, sik, konum, n: kat(H, k('G.kat.kutu')), nSik: kat(H, sik), en: A * (k('G.kor.kutu') + 2 * k('G.derin.kutu')) + (A - 1) * k('G.sirt') + k('G.yan') };
 })();
 const TEPSI = (() => {
   const A = 2, L = 30, H = 10, goz = 2.6, ara = 0.55, boy = 2.4, der = 0.8, g = Math.floor((L - k('G.boyPay')) / goz), n = kat(H, ara), adet = A * 2 * n * g;
@@ -58,6 +58,7 @@ const TEPSI = (() => {
 const MEKIK = (() => { const h = 150, n = 5; return { h, n, arac: Math.ceil(h / k('C.qShuttle')), lift: Math.ceil(h / k('C.qLift')) }; })();
 const aralik = (a: number, b: number, birim: string, h = 1): S => { const x = sy(a, h), y = sy(b, h); return [`${x[0]}–${y[0]} ${birim}`, `${x[1]}–${y[1]} ${birim}`]; };
 const YAN: [S, S, S] = [['Yan duvar payı', 'Side wall allowance'], bir(k('G.yan'), 'm'), ['Binanın iki yanı için toplam', 'Total for both sides of the building']];
+const SIRT: [S, S, S] = [['Sırt sırta raflar arası boşluk', 'Gap between back-to-back racks'], bir(k('G.sirt'), 'm'), ['Ortadaki her çiftte bir kez sayılır', 'Counted once for each pair in the middle']];
 const ANKRAJ: [S, S, S] = [['Ayak başına ankraj', 'Anchors per upright'], sy(k('F.ankrajAyak')), ['Ankraj sayısı = ayak × 4', 'Number of anchors = uprights × 4']];
 const HAT: [S, S, S] = [['Deprem hattı', 'Seismic lines'], ['koridor + 1', 'aisles + 1'], ['2 kenar hattı, ortada sırt sırta çiftlere birer hat', '2 edge lines plus one for each back-to-back pair']];
 const dolu: [S, S, S] = [['Doluluk payı', 'Usable share'], [`%${sy(k('G.dolu') * 100)[0]}`, `${sy(k('G.dolu') * 100)[1]}%`], ['Konumların bir bölümü bakım ve aktarma için boş kalır', 'Some locations stay empty for maintenance and transfers']];
@@ -144,7 +145,7 @@ export const ASRS_SVG: Record<string, (t: T, lang: Lang) => string> = {
     [['Koridor eni, Euro palet', 'Aisle width, Euro pallet'], bir(k('G.kor.eur'), 'm'), ['1,5–1,8 m aralığının ortası', 'Middle of the 1.5–1.8 m range']],
     [['Koridor eni, standart palet', 'Aisle width, standard pallet'], bir(k('G.kor.std'), 'm'), ['1,7–2,0 m aralığının ortası', 'Middle of the 1.7–2.0 m range']],
     [['Konum derinliği', 'Location depth'], bir(k('G.derin.palet'), 'm'), ['Çift derinlikli rafta her yanda iki kez sayılır', 'Counted twice on each side in a double-deep rack']],
-    YAN, dolu,
+    SIRT, YAN, dolu,
     [['Ray boyu', 'Rail length'], [`raf boyu − ${k('G.rayPay')} m`, `rack length − ${k('G.rayPay')} m`], ['Yalnız alt ray; üst kılavuz çelik tonajındadır', 'Bottom rail only; the top guide is in the steel tonnage']],
     ANKRAJ]),
   'asrs-kabul-kabuk': kabul([
@@ -162,14 +163,14 @@ export const ASRS_SVG: Record<string, (t: T, lang: Lang) => string> = {
     [['Koridor eni', 'Aisle width'], bir(k('G.kor.kutu'), 'm'), ['Kasa boyuna ve makineye göre', 'Depends on tote length and machine']],
     [['Konum derinliği', 'Location depth'], bir(k('G.derin.kutu'), 'm'), ['600 mm kasa ve çalışma payı', '600 mm tote plus working clearance']],
     [['Konum başına yük', 'Load per location'], bir(k('G.yuk.kutu'), 'kg'), ['Kasa dahil', 'Including the tote']],
-    ust, YAN, dolu, ANKRAJ]),
+    ust, SIRT, YAN, dolu, ANKRAJ]),
   'asrs-kabul-tepsi': kabul([
     [['Kat aralığı', 'Level pitch'], bir(k('G.kat.kutu'), 'm'), ['Tepsideki en yüksek ürüne göre girilir', 'Enter it from the tallest item on the tray']],
     [['Göz boyu', 'Bay length'], bir(k('G.goz.kutu'), 'm'), ['Büyük tepside tepsi boyu ve pay girilir', 'For large trays enter tray length plus clearance']],
     [['Gözdeki konum', 'Locations per bay'], sy(k('G.gozK.kutu')), ['Büyük tepside 1 olur', 'Becomes 1 for large trays']],
     [['Koridor eni', 'Aisle width'], bir(k('G.kor.kutu'), 'm'), ['80 cm derin tepside genişletilir', 'Widen it for trays 80 cm deep']],
     [['Konum derinliği', 'Location depth'], bir(k('G.derin.kutu'), 'm'), ['Tepsi derinliğine göre değişir', 'Changes with tray depth']],
-    ust, YAN, ANKRAJ]),
+    ust, SIRT, YAN, ANKRAJ]),
   'asrs-kabul-mekik': kabul([
     [['Kat aralığı', 'Level pitch'], bir(k('G.kat.shuttle'), 'm'), ['Mekik ve ray yüksekliği dahil', 'Includes shuttle and rail height']],
     [['Kanal eni', 'Lane width'], bir(k('G.goz.shuttle'), 'm'), ['Her kanalda bir palet eni', 'One pallet width in each lane']],
@@ -186,7 +187,7 @@ export const ASRS_SVG: Record<string, (t: T, lang: Lang) => string> = {
     [['Kapasite, Euro palet', 'Capacity, Euro pallet'], sy(PAL.kap('eur'))],
     [['Kapasite, standart palet', 'Capacity, standard pallet'], sy(PAL.kap('std'))],
     [['Ray', 'Rail'], bir(PAL.ray, 'm')]],
-    ['Bina eni = koridor × (koridor eni + 4 × konum derinliği) + yan pay.', 'Building width = aisles × (aisle width + 4 × location depth) + side allowance.']),
+    ['Bina eni = koridor × (koridor eni + 4 × konum derinliği) + (koridor − 1) × sırt sırta boşluk + yan pay.', 'Building width = aisles × (aisle width + 4 × location depth) + (aisles − 1) × back-to-back gap + side allowance.']),
   'asrs-ornek-kutu': ornek([`${KUTU.A} koridor, tek derinlikli, ${KUTU.L} m boy, ${KUTU.H} m yükseklik`, `${KUTU.A} aisles, single-deep, ${KUTU.L} m long, ${KUTU.H} m high`], [
     [['Bina eni', 'Building width'], bir(KUTU.en, 'm', 1)],
     [['Bir sıradaki göz', 'Bays in a row'], sy(KUTU.g)],

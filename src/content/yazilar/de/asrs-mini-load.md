@@ -38,7 +38,7 @@ Die Zahl der Ebenen aus dem Projekt einzutragen ist bei diesem Typ am wichtigste
 
 <div data-gorsel="asrs-kabul-kutu"></div>
 
-Auch hier ist die Gebäudebreite ein Ergebnis: Regaltiefe auf beiden Seiten plus Gasse, mal Zahl der Gassen. Vier Anker je Stütze und Gassen plus eine Erdbebenlinie gelten ebenso; mehr dazu im [Beitrag zur Silobauweise](/de/posts/rack-supported-asrs-warehouse).
+Auch hier ist die Gebäudebreite ein Ergebnis: Regaltiefe auf beiden Seiten plus Gasse, mal Zahl der Gassen, dazu die Abstände zwischen Regalen Rücken an Rücken und der Randzuschlag. Vier Anker je Stütze und Gassen plus eine Erdbebenlinie gelten ebenso; mehr dazu im [Beitrag zur Silobauweise](/de/posts/rack-supported-asrs-warehouse).
 
 ## Rechenbeispiel
 

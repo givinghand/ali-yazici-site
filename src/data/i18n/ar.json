@@ -3951,7 +3951,7 @@
   "Becomes 1 for large trays": "يصبح 1 للصواني الكبيرة",
   "Bottom rail only; the top guide is in the steel tonnage": "السكة السفلية فقط؛ الدليل العلوي ضمن وزن الفولاذ",
   "Building width": "عرض المبنى",
-  "Building width = aisles × (aisle width + 4 × location depth) + side allowance.": "عرض المبنى = الممرات × (عرض الممر + 4 × عمق الموقع) + الهامش الجانبي.",
+  "Building width = aisles × (aisle width + 4 × location depth) + (aisles − 1) × back-to-back gap + side allowance.": "عرض المبنى = الممرات × (عرض الممر + 4 × عمق الموقع) + (الممرات − 1) × الفراغ بين الأرفف + الهامش الجانبي.",
   "Building width, Euro pallet": "عرض المبنى، منصة يورو",
   "Building width, standard pallet": "عرض المبنى، منصة قياسية",
   "Can be 0.30 m for low totes": "قد يكون 0.30 م للصناديق المنخفضة",
@@ -4104,7 +4104,9 @@
   "Side wall allowance (both sides)": "الهامش الجانبي (الجانبان)",
   "Building width = aisles × aisle width + 2 × aisles × depth × position depth + (aisles − 1) × back-to-back gap + side allowance. For the reference project 6 × 1.65 + 30 + 5 × 0.3 + 3.6 = 45 m. This is the main calculation; an entered building width is only a check.": "عرض المبنى = الممرات × عرض الممر + 2 × الممرات × العمق × عمق الموضع + (الممرات − 1) × فراغ التظاهر + الهامش الجانبي. في المشروع المرجعي 6 × 1.65 + 30 + 5 × 0.3 + 3.6 = 45 م. هذا هو الحساب الأساسي؛ والعرض المُدخل للتحقق فقط.",
   "Counted once for each back-to-back pair in the middle.": "يُحسب مرة لكل زوج متظاهر في الوسط.",
-  "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "جهد الزلازل ∝ e^(−الأُسّ × (التباعد − 2)): كل عمود 1.73، كل ثانٍ 1 (المشروع المرجعي)، كل ثالث 0.58، كل خامس 0.19. ينخفض أسرع من التناسب كلما اتسع التباعد."
+  "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "جهد الزلازل ∝ e^(−الأُسّ × (التباعد − 2)): كل عمود 1.73، كل ثانٍ 1 (المشروع المرجعي)، كل ثالث 0.58، كل خامس 0.19. ينخفض أسرع من التناسب كلما اتسع التباعد.",
+  "Gap between back-to-back racks": "الفراغ بين الأرفف ظهرًا لظهر",
+  "Counted once for each pair in the middle": "يُحسب مرة واحدة لكل زوج في الوسط"
  },
  "cv": {
   "title": [

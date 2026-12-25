@@ -38,7 +38,7 @@ En este tipo es donde más importa introducir el número de niveles del proyecto
 
 <div data-gorsel="asrs-kabul-kutu"></div>
 
-El ancho del edificio vuelve a ser un resultado: la profundidad de estantería a ambos lados más el pasillo, por el número de pasillos. Los cuatro anclajes por puntal y una línea sísmica más que pasillos valen también aquí; el detalle está en el [artículo sobre el almacén autoportante](/es/posts/rack-supported-asrs-warehouse).
+El ancho del edificio vuelve a ser un resultado: la profundidad de estantería a ambos lados más el pasillo, por el número de pasillos, más los huecos entre estanterías espalda con espalda y el margen lateral. Los cuatro anclajes por puntal y una línea sísmica más que pasillos valen también aquí; el detalle está en el [artículo sobre el almacén autoportante](/es/posts/rack-supported-asrs-warehouse).
 
 ## Ejemplo de cálculo
 

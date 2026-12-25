@@ -33,7 +33,7 @@ Zahl der Ebenen, Feldlänge und Palettentyp kommen aus dem Projekt, denn sie sin
 
 <div data-gorsel="asrs-kabul-palet"></div>
 
-Die Gebäudebreite ist keine eigene Eingabe, sondern ein Ergebnis: Regaltiefen und Gassen werden addiert. Ist ein Grundstück oder eine Gebäudebreite vorgegeben, dient dieser Wert nur zur Kontrolle. Ist die errechnete Breite größer, müssen Gassenzahl oder Regaltiefe geändert werden.
+Die Gebäudebreite ist keine eigene Eingabe, sondern ein Ergebnis: Regaltiefen, Gassen, die Abstände zwischen Regalen Rücken an Rücken und der Randzuschlag werden addiert. Ist ein Grundstück oder eine Gebäudebreite vorgegeben, dient dieser Wert nur zur Kontrolle. Ist die errechnete Breite größer, müssen Gassenzahl oder Regaltiefe geändert werden.
 
 Steht der Palettentyp noch nicht fest, führt eine einzige Kapazitätszahl in die Irre. Dann stehen zwei Ergebnisse nebeneinander: so viele Standardpaletten, so viele Europaletten.
 

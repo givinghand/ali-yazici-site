@@ -33,7 +33,7 @@ The number of levels, the bay length and the pallet type come from the project, 
 
 <div data-gorsel="asrs-kabul-palet"></div>
 
-Building width is not a separate input but a result: rack depths and aisles are added up. If you already have a plot or building width, it only serves as a check. If the calculated width is larger, change the number of aisles or the rack depth.
+Building width is not a separate input but a result: rack depths, aisles, the gaps between back-to-back racks and the side allowance are added up. If you already have a plot or building width, it only serves as a check. If the calculated width is larger, change the number of aisles or the rack depth.
 
 If the pallet type is not settled, a single capacity figure is misleading. In that case two results stand side by side: so many standard pallets, so many Euro pallets.
 

@@ -3950,7 +3950,7 @@
   "Becomes 1 for large trays": "Bei großen Tablaren 1",
   "Bottom rail only; the top guide is in the steel tonnage": "Nur die Bodenschiene; die obere Führung zählt zur Stahltonnage",
   "Building width": "Gebäudebreite",
-  "Building width = aisles × (aisle width + 4 × location depth) + side allowance.": "Gebäudebreite = Gassen × (Gassenbreite + 4 × Stellplatztiefe) + Randzuschlag.",
+  "Building width = aisles × (aisle width + 4 × location depth) + (aisles − 1) × back-to-back gap + side allowance.": "Gebäudebreite = Gassen × (Gassenbreite + 4 × Stellplatztiefe) + (Gassen − 1) × Abstand Rücken an Rücken + Randzuschlag.",
   "Building width, Euro pallet": "Gebäudebreite, Europalette",
   "Building width, standard pallet": "Gebäudebreite, Standardpalette",
   "Can be 0.30 m for low totes": "Bei flachen Behältern 0,30 m möglich",
@@ -4103,7 +4103,9 @@
   "Side wall allowance (both sides)": "Seitenzuschlag (beide Seiten)",
   "Building width = aisles × aisle width + 2 × aisles × depth × position depth + (aisles − 1) × back-to-back gap + side allowance. For the reference project 6 × 1.65 + 30 + 5 × 0.3 + 3.6 = 45 m. This is the main calculation; an entered building width is only a check.": "Gebäudebreite = Gänge × Gangbreite + 2 × Gänge × Tiefe × Platztiefe + (Gänge − 1) × Rücken-an-Rücken-Abstand + Seitenzuschlag. Im Referenzprojekt 6 × 1,65 + 30 + 5 × 0,3 + 3,6 = 45 m. Das ist die Hauptrechnung; eine eingegebene Breite ist nur eine Kontrolle.",
   "Counted once for each back-to-back pair in the middle.": "Für jedes Rücken-an-Rücken-Paar in der Mitte einmal gezählt.",
-  "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "Erdbebenaufwand ∝ e^(−Exponent × (Abstand − 2)): jede Stütze 1,73, jede 2. 1 (Referenzprojekt), jede 3. 0,58, jede 5. 0,19. Mit wachsendem Abstand fällt er überproportional."
+  "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "Erdbebenaufwand ∝ e^(−Exponent × (Abstand − 2)): jede Stütze 1,73, jede 2. 1 (Referenzprojekt), jede 3. 0,58, jede 5. 0,19. Mit wachsendem Abstand fällt er überproportional.",
+  "Gap between back-to-back racks": "Abstand zwischen Regalen Rücken an Rücken",
+  "Counted once for each pair in the middle": "Einmal je Paar in der Mitte gezählt"
  },
  "cv": {
   "title": [

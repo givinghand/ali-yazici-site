@@ -3950,7 +3950,7 @@
   "Becomes 1 for large trays": "Devient 1 pour les grands plateaux",
   "Bottom rail only; the top guide is in the steel tonnage": "Rail bas seulement ; le guide haut est compté dans l’acier",
   "Building width": "Largeur du bâtiment",
-  "Building width = aisles × (aisle width + 4 × location depth) + side allowance.": "Largeur du bâtiment = allées × (largeur d’allée + 4 × profondeur d’emplacement) + marge latérale.",
+  "Building width = aisles × (aisle width + 4 × location depth) + (aisles − 1) × back-to-back gap + side allowance.": "Largeur du bâtiment = allées × (largeur d’allée + 4 × profondeur d’emplacement) + (allées − 1) × espace dos à dos + marge latérale.",
   "Building width, Euro pallet": "Largeur du bâtiment, palette Europe",
   "Building width, standard pallet": "Largeur du bâtiment, palette standard",
   "Can be 0.30 m for low totes": "Peut descendre à 0,30 m pour des bacs bas",
@@ -4103,7 +4103,9 @@
   "Side wall allowance (both sides)": "Marge latérale (deux côtés)",
   "Building width = aisles × aisle width + 2 × aisles × depth × position depth + (aisles − 1) × back-to-back gap + side allowance. For the reference project 6 × 1.65 + 30 + 5 × 0.3 + 3.6 = 45 m. This is the main calculation; an entered building width is only a check.": "Largeur du bâtiment = allées × largeur d’allée + 2 × allées × profondeur × profondeur d’emplacement + (allées − 1) × espace dos à dos + marge latérale. Projet de référence : 6 × 1,65 + 30 + 5 × 0,3 + 3,6 = 45 m. C’est le calcul principal ; une largeur saisie n’est qu’un contrôle.",
   "Counted once for each back-to-back pair in the middle.": "Compté une fois pour chaque paire dos à dos centrale.",
-  "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "Effort sismique ∝ e^(−exposant × (espacement − 2)) : chaque poteau 1,73, 1 sur 2 1 (projet de référence), 1 sur 3 0,58, 1 sur 5 0,19. Il baisse plus que proportionnellement quand l’espacement s’élargit."
+  "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "Effort sismique ∝ e^(−exposant × (espacement − 2)) : chaque poteau 1,73, 1 sur 2 1 (projet de référence), 1 sur 3 0,58, 1 sur 5 0,19. Il baisse plus que proportionnellement quand l’espacement s’élargit.",
+  "Gap between back-to-back racks": "Espace entre rayonnages dos à dos",
+  "Counted once for each pair in the middle": "Compté une fois par paire centrale"
  },
  "cv": {
   "title": [

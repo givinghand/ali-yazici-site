@@ -38,7 +38,7 @@ C’est dans ce type qu’il est le plus important de saisir le nombre de niveau
 
 <div data-gorsel="asrs-kabul-kutu"></div>
 
-La largeur du bâtiment est encore un résultat : profondeur de rayonnage des deux côtés plus allée, multipliée par le nombre d’allées. Quatre ancrages par pied et une ligne sismique de plus que d’allées valent aussi ici ; le détail est dans l’[article sur l’entrepôt autoportant](/fr/posts/rack-supported-asrs-warehouse).
+La largeur du bâtiment est encore un résultat : profondeur de rayonnage des deux côtés plus allée, multipliée par le nombre d’allées, puis on ajoute les espaces entre rayonnages dos à dos et la marge latérale. Quatre ancrages par pied et une ligne sismique de plus que d’allées valent aussi ici ; le détail est dans l’[article sur l’entrepôt autoportant](/fr/posts/rack-supported-asrs-warehouse).
 
 ## Exemple de calcul
 

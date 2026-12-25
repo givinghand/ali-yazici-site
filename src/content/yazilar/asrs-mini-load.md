@@ -38,7 +38,7 @@ Kat sayısını projeden girmek en çok bu tipte önemlidir, çünkü kasa yüks
 
 <div data-gorsel="asrs-kabul-kutu"></div>
 
-Bina eni yine sonuçtur: iki yandaki raf derinliği ile koridor toplanır, koridor sayısıyla çarpılır. Ayak başına dört ankraj ve koridor sayısı artı bir deprem hattı bu tipte de geçerlidir; ayrıntısı [raf taşıyıcılı depo yazısında](/yazilar/asrs-raf-tasiyicili-depo).
+Bina eni yine sonuçtur: iki yandaki raf derinliği ile koridor toplanır, koridor sayısıyla çarpılır; sırt sırta raflar arasındaki boşluklar ve yan pay eklenir. Ayak başına dört ankraj ve koridor sayısı artı bir deprem hattı bu tipte de geçerlidir; ayrıntısı [raf taşıyıcılı depo yazısında](/yazilar/asrs-raf-tasiyicili-depo).
 
 ## Örnek hesap
 

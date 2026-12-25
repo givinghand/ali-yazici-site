@@ -33,7 +33,7 @@ Kat sayısı, göz boyu ve palet tipi projeden gelir, çünkü her projede farkl
 
 <div data-gorsel="asrs-kabul-palet"></div>
 
-Bina eni ayrı bir girdi değildir, hesabın sonucudur: raf derinlikleri ile koridorlar toplanır. Elinizde bir arsa ya da bina eni varsa o değer yalnız kontrol için kullanılır. Hesaplanan en bundan büyükse koridor sayısını ya da raf derinliğini değiştirmek gerekir.
+Bina eni ayrı bir girdi değildir, hesabın sonucudur: raf derinlikleri, koridorlar, sırt sırta raflar arasındaki boşluklar ve yan pay toplanır. Elinizde bir arsa ya da bina eni varsa o değer yalnız kontrol için kullanılır. Hesaplanan en bundan büyükse koridor sayısını ya da raf derinliğini değiştirmek gerekir.
 
 Palet tipi belli değilse tek bir kapasite yazmak yanıltır. Bu durumda iki sonuç yan yana verilir: şu kadar standart, şu kadar Euro palet.
 

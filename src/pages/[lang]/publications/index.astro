@@ -1,0 +1,6 @@
+---
+import PubList from '../../../components/PubList.astro';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('yayinlar')).map((lang) => ({ params: { lang } }));
+---
+<PubList lang={Astro.params.lang as XLang} />

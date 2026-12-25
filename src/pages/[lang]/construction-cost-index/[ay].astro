@@ -1,0 +1,7 @@
+---
+import Endeks from '../../../components/Endeks.astro';
+import { ENDEKS_AYLAR } from '../../../lib/veri';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('insaat-maliyet-endeksi')).flatMap((lang) => ENDEKS_AYLAR.map((ay) => ({ params: { lang, ay }, props: { ay } })));
+---
+<Endeks lang={Astro.params.lang as XLang} ay={Astro.props.ay} />

@@ -1,32 +1,33 @@
 ---
+import { E } from '../lib/cumle';
 import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
-import { getCollection } from 'astro:content';
-import { STAGES } from '../data/rehber';
-import { SABLONLAR } from '../data/sablonlar';
-import { TERMS } from '../data/sozluk';
-import { tools } from '../data/tools';
+import { STAGES as ASAMA } from '../data/rehber';
+import { SABLONLAR, sablonText } from '../data/sablonlar';
+import { tools, toolText } from '../data/tools';
+import { terimDil } from '../data/terim/dil';
+import { yaziListe, adi } from '../lib/yazi';
 import { TERIM_EN, SABLON_EN } from '../data/adresler';
-import { enSlug } from '../data/enslugs';
 import { PUBLIC_SITE, PERSON_ID, readMins } from '../data/site';
-import { tt, href, type Lang } from '../i18n';
+import { locale, tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
-const T = tt(lang), tr = lang === 'tr', k = tr ? 'tr' : 'en';
-const all = await getCollection('yazilar', (p) => !p.data.draft);
-const post = (s: string) => all.find((p) => p.id === (tr ? s : `en/${s}`));
-const postUrl = (s: string) => (tr ? `/yazilar/${s}` : `/en/posts/${enSlug(s)}`);
-const gl = tr ? '/sozluk' : '/en/glossary';
-const page = PUBLIC_SITE + (tr ? '/rehber/' : '/en/guide/');
+const T = tt(lang), tr = lang === 'tr';
+const STAGES = ASAMA.map((s) => ({ ...s, ad: T(s.tr[0], s.en[0]), giris: T(s.tr[1], s.en[1]), kontrol: T(s.soru.tr, s.soru.en) }));
+const all = await yaziListe(lang), terimler = terimDil(lang);
+const post = (s: string) => all.find((p) => adi(p.id) === s);
+const postUrl = (s: string) => (href(`/yazilar/${s}`, lang));
+const gl = href('/sozluk', lang);
+const page = PUBLIC_SITE + (href('/rehber/', lang));
 const items = STAGES.flatMap((s) => s.posts).map((s) => post(s)).filter(Boolean);
 const mins = items.reduce((n, p) => n + readMins(p!.body), 0);
 const asama = STAGES.filter((s) => s.id !== 'depo').length;
 const title = T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide');
-const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': page, url: page, name: title, inLanguage: tr ? 'tr-TR' : 'en-GB', author: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' },
+const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': page, url: page, name: title, inLanguage: locale(lang), author: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' },
   mainEntity: { '@type': 'ItemList', numberOfItems: items.length, itemListElement: STAGES.flatMap((s) => s.posts).filter(post).map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: PUBLIC_SITE + postUrl(s) + '/', name: post(s)!.data.title })) } };
 ---
 <Base lang={lang} title={title} description={T('İhaleden kesin hesaba her aşamada gereken belgeyi bulun. Otomatik depo projeleri için ayrı bir okuma listesi de var.', 'Find the document you need at each stage from tender to final account, with a separate reading list for automated warehouse projects.')} darkTop>
-  <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'A-000'], [T('Tür', 'Type'), T('Rehber', 'Guide')], [T('Kapsam', 'Contents'), T(`${asama} iş aşaması ve bir otomatik depo bölümü`, `${asama} work stages and an automated warehouse section`)], [T('Yazı', 'Posts'), T(`Rehberdeki ${items.length} yazı`, `${items.length} posts in the guide`)], [T('Toplam okuma', 'Total reading'), `${mins} ${T('dk', 'min')}`]]}>
+  <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'A-000'], [T('Tür', 'Type'), T('Rehber', 'Guide')], [T('Kapsam', 'Contents'), T(`${asama} iş aşaması ve bir otomatik depo bölümü`, E`${asama} work stages and an automated warehouse section`)], [T('Yazı', 'Posts'), T(`Rehberdeki ${items.length} yazı`, E`${items.length} posts in the guide`)], [T('Toplam okuma', 'Total reading'), `${mins} ${T('dk', 'min')}`]]}>
   <header class="phead wrap">
     <p class="kicker">{T('Rehber', 'Guide')}</p>
     <h1>{T('İhaleden kesin hesaba şantiye rehberi', 'A practical guide from tender to final account')}</h1>
@@ -37,33 +38,33 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
     <p class="article gd-don" hidden>{T('Son ziyaret ettiğiniz aşama', 'Last stage you visited')}: <a class="link" href="#temeller"></a></p>
     <nav class="article ptoc" aria-label={T('Aşamalar', 'Stages')}>
       <p class="kicker">{T('Aşamalar', 'Stages')}</p>
-      <ol>{STAGES.map((s) => <li><a href={`#${s.id}`}><span>{s[k][0]}</span></a></li>)}</ol>
+      <ol>{STAGES.map((s) => <li><a href={`#${s.id}`}><span>{s.ad}</span></a></li>)}</ol>
     </nav>
     <details class="gd-dizin">
-      <summary><span>{T('Aşamalar', 'Stages')}</span><b>{`1 / ${STAGES.length} · ${STAGES[0][k][0]}`}</b></summary>
-      <ol>{STAGES.map((s, i) => <li><a href={`#${s.id}`}><i>{i + 1}</i><span>{s[k][0]}</span></a></li>)}</ol>
+      <summary><span>{T('Aşamalar', 'Stages')}</span><b>{`1 / ${STAGES.length} · ${STAGES[0].ad}`}</b></summary>
+      <ol>{STAGES.map((s, i) => <li><a href={`#${s.id}`}><i>{i + 1}</i><span>{s.ad}</span></a></li>)}</ol>
     </details>
     {STAGES.map((s, si) => (
       <section class="gd-s" aria-labelledby={s.id} data-no={`${si + 1} / ${STAGES.length}`}>
         <p class="gd-dur">{T('Aşama', 'Stage')} {si + 1} / {STAGES.length}</p>
-        <h2 id={s.id}>{s[k][0]}</h2>
-        <p class="gd-i">{s[k][1]}</p>
-        {s.tools?.length && <p class="gd-t">{s.tools.map((t) => <a class="btn" href={href(`/araclar/${t}`, lang)}>{tools.find((x) => x.slug === t)?.[k].name} →</a>)}</p>}
-        {s.dosya.length > 0 && <p class="gd-d"><b>{T('Bu aşamada teslim edilecek dosya', 'Files to deliver at this stage')}:</b> {s.dosya.map((f, i) => { const x = SABLONLAR.find((y) => y.file === f + '.xlsx'); return <>{i > 0 && ', '}<a class="link" href={tr ? `/sablonlar/${f}` : `/en/templates/${SABLON_EN[f]}`}>{x ? x[k][0] : f}</a></>; })}</p>}
+        <h2 id={s.id}>{s.ad}</h2>
+        <p class="gd-i">{s.giris}</p>
+        {s.tools?.length && <p class="gd-t">{s.tools.map((t) => <a class="btn" href={href(`/araclar/${t}`, lang)}>{toolText(tools.find((x) => x.slug === t)!, lang).name} {lang === 'ar' ? '←' : '→'}</a>)}</p>}
+        {s.dosya.length > 0 && <p class="gd-d"><b>{T('Bu aşamada teslim edilecek dosya', 'Files to deliver at this stage')}:</b> {s.dosya.map((f, i) => { const x = SABLONLAR.find((y) => y.file === f + '.xlsx'); return <>{i > 0 && ', '}<a class="link" href={href(`/sablonlar/${f}`, lang)}>{x ? sablonText(x, lang)[0] : f}</a></>; })}</p>}
         {(() => { const ps = s.posts.filter(post), [ana, ...kalan] = ps, p = post(ana)!; return <>
           <div class="gd-p"><a href={postUrl(ana)}><b>{p.data.title}</b><span>{p.data.answer || p.data.description}</span><small>{T('Bununla başlayın', 'Start here')} · {readMins(p.body)} {T('dk okuma', 'min read')}</small></a></div>
           {kalan.length > 0 && <ul class="gd-kisa" aria-label={T('Bu aşamanın diğer yazıları', 'Other posts at this stage')}>{kalan.map((x) => <li><a href={postUrl(x)}><span>{post(x)!.data.title}</span><small>{readMins(post(x)!.body)} {T('dk', 'min')}</small></a></li>)}</ul>}
         </>; })()}
         {s.terms?.length && (
           <p class="gd-x">
-            {s.terms?.map((id) => { const t = TERMS.find((x) => x.id === id); return t && <a class="tag-g" href={`${gl}/${tr ? id : TERIM_EN[id]}`}>{t[k][0]}</a>; })}
+            {s.terms?.map((id) => { const t = terimler.find((x) => x.id === id); return t && <a class="tag-g" href={`${gl}/${tr ? id : TERIM_EN[id]}`}>{t.ad}</a>; })}
           </p>
         )}
-        <div class="gd-son"><p><b>{T('Bir sonraki işe geçmeden önce kontrol edin:', 'Check this before moving on:')}</b> {s.soru[k]}</p>
-        {STAGES[si + 1] ? <a class="more" href={`#${STAGES[si + 1].id}`}>{STAGES[si + 1].id === 'depo' ? T('Ayrı bölüm', 'Separate section') : T('Sonraki aşama', 'Next stage')}: {STAGES[si + 1][k][0]}</a> : <a class="more" href={href('/araclar/asrs-anahtar-teslim', lang)}>{T('Otomatik deponun ön bütçesini hesaplayın', 'Estimate the budget for an automated warehouse')}</a>}</div>
+        <div class="gd-son"><p><b>{T('Bir sonraki işe geçmeden önce kontrol edin:', 'Check this before moving on:')}</b> {s.kontrol}</p>
+        {STAGES[si + 1] ? <a class="more" href={`#${STAGES[si + 1].id}`}>{STAGES[si + 1].id === 'depo' ? T('Ayrı bölüm', 'Separate section') : T('Sonraki aşama', 'Next stage')}: {STAGES[si + 1].ad}</a> : <a class="more" href={href('/araclar/asrs-anahtar-teslim', lang)}>{T('Otomatik deponun ön bütçesini hesaplayın', 'Estimate the budget for an automated warehouse')}</a>}</div>
       </section>
     ))}
-    <p class="gd-end"><a class="more" href={tr ? '/sablonlar' : '/en/templates'}>{T('Ücretsiz Excel şablonları', 'Free Excel templates')}</a></p>
+    <p class="gd-end"><a class="more" href={href('/sablonlar', lang)}>{T('Ücretsiz Excel şablonları', 'Free Excel templates')}</a></p>
     <p class="gd-end" style="border:0;margin-top:0"><a class="more" href={gl}>{T('Tüm terimler: inşaat sözlüğü', 'All terms: construction management glossary')}</a></p>
   </section>
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />

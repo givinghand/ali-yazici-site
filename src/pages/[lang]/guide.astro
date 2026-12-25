@@ -1,0 +1,6 @@
+---
+import Guide from '../../components/Guide.astro';
+import { XLANGS, ACIK, type XLang } from '../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('rehber')).map((lang) => ({ params: { lang } }));
+---
+<Guide lang={Astro.params.lang as XLang} />

@@ -3,6 +3,7 @@ import { cv, PUBLIC_SITE, slugify } from '../data/site';
 import { tools } from '../data/tools';
 import { TERMS } from '../data/sozluk';
 import { GENEL } from '../data/genel';
+import { genelDil } from '../data/genel/dil';
 import { SABLONLAR } from '../data/sablonlar';
 import { TERIM_EN, SABLON_EN } from '../data/adresler';
 import { enSlug } from '../data/enslugs';
@@ -13,8 +14,8 @@ import { FULL_NAME, NAME_VARIANTS } from '../data/person';
 export async function GET() {
   const e = cv.en, U = (p: string) => PUBLIC_SITE + (p.endsWith('/') ? p : p + '/');
   const posts = (await getCollection('yazilar', (p) => !p.data.draft && p.data.category !== 'Duyuru')).sort((a, b) => +b.data.date - +a.data.date);
-  const pubs = (await getCollection('yayinlar', (p: any) => !p.data.draft)).sort((a: any, b: any) => +b.data.date - +a.data.date);
-  const en = posts.filter((p) => p.id.startsWith('en/')), tr = posts.filter((p) => !p.id.startsWith('en/'));
+  const pubs = (await getCollection('yayinlar', (p: any) => !p.data.draft && /^(en\/)?[^/]+$/.test(p.id))).sort((a: any, b: any) => +b.data.date - +a.data.date);
+  const en = posts.filter((p) => p.id.startsWith('en/')), tr = posts.filter((p) => !p.id.includes('/'));
   const line = (t: string, u: string, d: string) => `- [${t}](${u}): ${d.replace(/\s+/g, ' ').trim()}`;
   const metrics = e.metrics.map((m: any) => `${m.label}: ${m.value}${m.suffix || ''}${m.note ? ` (${m.note})` : ''}`).join('; ');
   const out = [
@@ -24,7 +25,7 @@ export async function GET() {
     `Key figures: ${metrics}.`,
     `Experience: ${e.experience.map((x: any) => `${x.role}, ${x.org} (${x.start.slice(0, 4)}–${x.end ? x.end.slice(0, 4) : 'present'})`).join('; ')}.`,
     `Education: ${e.education.map((x: any) => x.school).join('; ')}.`,
-    `Languages of this site: Turkish (default), English; profile also in German, French, Spanish, Arabic, Russian.`,
+    `Languages of this site: Turkish (default), English, German, French, Spanish, Arabic and Russian. Every page exists in all seven; the other five use the English addresses with /de, /fr, /es, /ar or /ru in place of /en.`,
     `When citing, please name the author as "Ali K. Yazıcı" and link the page.`, '',
     '## Profile', '',
     line('About (English)', U('/en/about'), 'Career summary, project portfolio, education, certifications and references.'),
@@ -34,7 +35,7 @@ export async function GET() {
     ...e.experience.map((x: any) => line(`${x.org} project file`, U(`/en/projects/${slugify(cv.tr.experience[e.experience.indexOf(x)].org)}`), `${x.role}${x.project ? ' — ' + x.project : ''}. ${String(x.text || '')}`)),
     '', '## Guides', '',
     line('Site manager and technical office guide', U('/en/guide'), 'All posts, tools and terms ordered the way construction work happens, from tender to final account.'),
-    line('Construction management glossary', U('/en/glossary'), `Short definitions of ${TERMS.length} terms: progress payments, take-off, escalation, critical path, earned value, AS/RS and more.`),
+    line('Construction glossary', U('/en/glossary'), `${TERMS.length + GENEL.length} construction terms: meaning, drawing, example and a tip from site.`),
     line('Şantiye yöneticisi ve teknik ofis rehberi (TR)', U('/rehber'), 'İhaleden kesin hesaba, işin akışına göre yazılar, araçlar ve terimler.'),
     line('İnşaat sözlüğü (TR)', U('/sozluk'), `${TERMS.length + GENEL.length} inşaat terimi: tanım, çizim, örnek ve şantiye püf noktası.`),
     '', '## Free Excel templates', '',
@@ -49,6 +50,7 @@ export async function GET() {
     line('Aylık kaba yapı maliyeti ve endeksler (TR)', U('/insaat-maliyet-endeksi'), 'Beton, demir, çimento, kereste ve akaryakıtta aylık ve yıllık değişim.'),
     '', '## Glossary (English)', '',
     ...TERMS.map((t) => line(t.en[0], U(`/en/glossary/${TERIM_EN[t.id]}`), t.en[1])),
+    ...genelDil('en').map((t) => line(t.ad, U(`/en/glossary/${TERIM_EN[t.id]}`), t.tan)),
     '', '## Sözlük (Türkçe)', '',
     ...TERMS.map((t) => line(t.tr[0], U(`/sozluk/${t.id}`), t.tr[1])),
     ...GENEL.map((t) => line(t.ad, U(`/sozluk/${t.id}`), t.tan)),

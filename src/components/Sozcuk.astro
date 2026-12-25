@@ -1,0 +1,9 @@
+---
+// Aracın tarayıcıda yazdığı metinlerin sayfa dilindeki karşılığı (src/scripts/dil.ts Tr okur). Liste: scripts/sozcuk.mjs
+import LISTE from '../data/i18n/istemci.json';
+import { PACKS, isX, type Lang } from '../i18n';
+interface Props { lang: Lang; slug: string }
+const { lang, slug } = Astro.props;
+const s = isX(lang) ? Object.fromEntries(((LISTE as any)[slug] as string[]).filter((k) => PACKS[lang].ui[k] !== undefined).map((k) => [k, PACKS[lang].ui[k]])) : null;
+---
+{s && <script type="application/json" id="sozcuk" set:html={JSON.stringify(s).replace(/</g, '\\u003c')} />}

@@ -1,11 +1,13 @@
 import { getCollection } from 'astro:content';
 import { PUBLIC_SITE } from '../data/site';
-import { enSlug } from '../data/enslugs';
+import { adi } from '../lib/yazi';
 import { postImageList } from '../data/post-images';
 import { ogKey } from '../data/og';
 import { SABLONLAR } from '../data/sablonlar';
 import { SABLON_EN } from '../data/adresler';
 import CIZIM from '../data/sozluk-cizim.json';
+import { cizimVar, cizimYol } from '../lib/cizim';
+import { alternates, href, type Lang } from '../i18n';
 import media from '../data/media.json';
 import fs from 'node:fs';
 
@@ -17,9 +19,9 @@ export async function GET() {
   const pages: [string, string[]][] = [];
   const posts = await getCollection('yazilar', (p) => !p.data.draft);
   for (const p of posts) {
-    const en = p.id.startsWith('en/'), slug = p.id.replace(/^en\//, '');
-    const path = en ? `/en/posts/${enSlug(slug)}` : `/yazilar/${slug}`;
-    pages.push([path, [...og(path), ...postImageList(p.id, en ? 'en' : 'tr').map((i) => i.url)]]);
+    const slug = adi(p.id), dil = (p.id === slug ? 'tr' : p.id.slice(0, 2)) as Lang;
+    const path = href(`/yazilar/${slug}`, dil);
+    pages.push([path, [...og(path), ...postImageList(p.id, dil).map((i) => i.url)]]);
   }
   for (const key of Object.keys(media)) {
     const img = `/gorseller/projeler/${key}-1600.webp`;
@@ -34,7 +36,7 @@ export async function GET() {
     const ad = t.file.replace('.xlsx', ''), img = `/sablonlar/onizleme/${ad}.webp`;
     if (fs.existsSync(`public${img}`)) for (const path of [`/sablonlar/${ad}`, `/en/templates/${SABLON_EN[ad]}`]) pages.push([path, [img]]);
   }
-  for (const id of Object.keys(CIZIM)) pages.push([`/sozluk/${id}`, [`/sozluk/${id}.png`]]);
+  for (const id of Object.keys(CIZIM)) for (const [d, yol] of Object.entries(alternates(`/sozluk/${id}`, 'tr'))) if (cizimVar(id, d as Lang)) pages.push([yol, [`${cizimYol(id, d as Lang)}.png`]]);
   const loc = (p: string) => PUBLIC_SITE + (p === '/' ? '/' : p.replace(/\/?$/, '/'));
   const xml = ['<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',

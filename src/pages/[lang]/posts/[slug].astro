@@ -1,0 +1,15 @@
+---
+import PostPage from '../../../components/PostPage.astro';
+import { yaziListe } from '../../../lib/yazi';
+import { enSlug } from '../../../data/enslugs';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export async function getStaticPaths() {
+  const diller = XLANGS.filter((l) => ACIK[l].includes('yazilar'));
+  return (await Promise.all(diller.map(async (lang) => {
+    const posts = await yaziListe(lang);
+    return posts.map((post, i) => ({ params: { lang, slug: enSlug(post.id) }, props: { post, next: posts[i + 1] || null, prev: posts[i - 1] || null } }));
+  }))).flat();
+}
+const { post, next, prev } = Astro.props;
+---
+<PostPage lang={Astro.params.lang as XLang} post={post} next={next} prev={prev} />

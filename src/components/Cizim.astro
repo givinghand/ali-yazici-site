@@ -1,8 +1,9 @@
 ---
-// Sözlük çizimi: public/sozluk/<terim>.svg, dokununca büyür (scripts/sozluk/uret.mjs üretir)
-import CIZIM from '../data/sozluk-cizim.json';
-interface Props { id: string }
-const { id } = Astro.props;
-const alt = (CIZIM as Record<string, string>)[id];
+// Sözlük çizimi: public/sozluk/<terim>.svg, dokununca büyür (scripts/sozluk/uret.mjs üretir); öbür dillerde public/sozluk/<dil>/
+import { cizimAlt, cizimYol } from '../lib/cizim';
+import { tt, type Lang } from '../i18n';
+interface Props { id: string; lang?: Lang }
+const { id, lang = 'tr' } = Astro.props;
+const T = tt(lang), alt = cizimAlt(id, lang), yol = cizimYol(id, lang) + '.svg';
 ---
-<figure class="sema dt-ciz"><a class="sema-a" href={`/sozluk/${id}.svg`} data-buyut data-w="800" data-h="500" aria-haspopup="dialog"><img src={`/sozluk/${id}.svg`} width="800" height="500" alt={alt} decoding="async" /><span class="byt-et">Büyüt</span></a></figure>
+<figure class="sema dt-ciz"><a class="sema-a" href={yol} data-buyut data-w="800" data-h="500" aria-haspopup="dialog"><img src={yol} width="800" height="500" alt={alt} decoding="async" /><span class="byt-et">{T('Büyüt', 'Enlarge')}</span></a></figure>

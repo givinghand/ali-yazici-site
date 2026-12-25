@@ -1,17 +1,18 @@
 // İşaretlenebilir kontrol listeleri (.kl): işaretler bu tarayıcıda sayfa başına saklanır, "Temizle" ile silinir.
+import { m } from './dil';
 export function kontrol(): () => void {
   const kutu = [...document.querySelectorAll<HTMLInputElement>('.kl input')], bar = document.querySelector<HTMLElement>('[data-kl-bar]');
   if (!kutu.length || !bar) return () => {};
-  const en = document.documentElement.lang !== 'tr', ad = 'ay-kl:' + location.pathname;
+  const ad = 'ay-kl:' + location.pathname;
   const say = document.createElement('span'), sil = document.createElement('button');
   say.setAttribute('role', 'status');
   sil.type = 'button';
-  sil.textContent = en ? 'Clear' : 'Temizle';
+  sil.textContent = m('Temizle', 'Clear');
   bar.replaceChildren(say, sil);
   try { const d: number[] = JSON.parse(localStorage.getItem(ad) || '[]'); d.forEach((i) => { if (kutu[i]) kutu[i].checked = true; }); } catch { /* saklama kapalı */ }
   const yaz = () => {
     const d = kutu.flatMap((k, i) => (k.checked ? [i] : []));
-    say.textContent = en ? `${d.length} of ${kutu.length} checked` : `${kutu.length} maddeden ${d.length} işaretli`;
+    say.textContent = m('{b} maddeden {a} işaretli', '{a} of {b} checked', d.length, kutu.length);
     sil.disabled = !d.length;
     try { if (d.length) localStorage.setItem(ad, JSON.stringify(d)); else localStorage.removeItem(ad); } catch { /* saklama kapalı */ }
   };

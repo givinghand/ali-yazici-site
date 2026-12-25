@@ -1,6 +1,7 @@
 // İç sayfa efektleri: içerik blokları kaydırdıkça sırayla gelir, yazılarda yan içindekiler
 // rayı, filtrelerde kayan seçim hapı, hesap araçlarında yeni sonucu belirten kenar. Hepsi "prefers-reduced-motion" tercihine uyar.
 
+import { m } from './dil';
 import { kaydirinca, simdi, iste, degisken } from './kare';
 import { buyutAc } from './buyut';
 
@@ -229,8 +230,7 @@ export function filterInk(): Clean {
     const count = () => {
       const all = target0?.querySelectorAll('[data-cat]').length || 0;
       const n = target0?.querySelectorAll('[data-cat]:not([hidden])').length || 0;
-      const en = document.documentElement.lang === 'en';
-      cnt!.textContent = n === all ? (en ? `${all} items` : `${all} kayıt`) : (en ? `${n} / ${all} shown` : `${n} / ${all} gösteriliyor`);
+      cnt!.textContent = n === all ? m('{a} kayıt', '{a} items', all) : m('{a} / {b} gösteriliyor', '{a} / {b} shown', n, all);
       cnt!.classList.remove('flip'); void cnt!.offsetWidth; cnt!.classList.add('flip');
     };
     count();
@@ -291,12 +291,11 @@ export function liveOut(): Clean {
 // kalır (buyut.css), üstüne kısa ipucu ile tabloyu tam ekranda açan düğme gelir.
 export function wideTables(): Clean {
   const offs: Clean[] = [];
-  const en = document.documentElement.lang !== 'tr';
   document.querySelectorAll<HTMLElement>('.tbx, .dt-tw, .ym-scroll').forEach((kutu) => {
     const tb = kutu.querySelector('table');
     if (!tb) return;
     let ust: HTMLElement | null = null;
-    const ad = kutu.dataset.ad || (tb.caption?.textContent || '').trim() || (() => { let n: Element | null = kutu; while (n && !(n = n.previousElementSibling)?.matches('h2, h3, :has(h2, h3)') && n); return `${en ? 'Table' : 'Tablo'}: ${(n?.textContent || document.title).trim().slice(0, 90)}`; })();
+    const ad = kutu.dataset.ad || (tb.caption?.textContent || '').trim() || (() => { let n: Element | null = kutu; while (n && !(n = n.previousElementSibling)?.matches('h2, h3, :has(h2, h3)') && n); return `${m('Tablo', 'Table')}: ${(n?.textContent || document.title).trim().slice(0, 90)}`; })();
     const check = () => {
       const wide = kutu.scrollWidth > kutu.clientWidth + 2;
       return () => {
@@ -306,7 +305,7 @@ export function wideTables(): Clean {
         if (wide && !ust && kutu.matches('.tbx, .dt-tw')) {
           ust = document.createElement('div');
           ust.className = 'tb-ust';
-          ust.innerHTML = `<span aria-hidden="true">${en ? 'Scroll sideways →' : 'Yana kaydırın →'}</span><button type="button" aria-haspopup="dialog">${en ? 'Open table' : 'Tabloyu aç'}</button>`;
+          ust.innerHTML = `<span aria-hidden="true">${m('Yana kaydırın →', 'Scroll sideways →')}</span><button type="button" aria-haspopup="dialog">${m('Tabloyu aç', 'Open table')}</button>`;
           const d = ust.querySelector('button')!;
           d.addEventListener('click', () => buyutAc({ tablo: tb, ad }, d));
           kutu.before(ust);

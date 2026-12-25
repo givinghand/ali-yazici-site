@@ -7,12 +7,12 @@
 // - readMeter(): bölüm şeridinde kalan okuma süresi. sonBolum(): uzun yazıda kalınan bölüme dönüş.
 // - calcFx(): hesap araçlarında girdi satırında kısa iz. Hepsi "prefers-reduced-motion" tercihine uyar.
 
+import { m, virgul } from './dil';
 import { kaydirinca, simdi } from './kare';
 
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-const loc = () => (document.documentElement.lang === 'tr' ? 'tr-TR' : 'en-GB');
-const TR = () => document.documentElement.lang === 'tr';
+const loc = () => (virgul() ? 'tr-TR' : 'en-GB');
 
 // ------------------------------------------------------------------ sayı akıtma
 // Metindeki sayı parçaları sayfa diline göre okunur, ara değerler aynı biçimle yazılır.
@@ -116,12 +116,11 @@ export function prose(): Clean {
   if (!body) return () => {};
   const offs: Clean[] = [];
   // Başlıklarda bağlantı kopyalama: üzerine gelince küçük işaret, tıklayınca adres panoya
-  const tr = TR();
   body.querySelectorAll<HTMLElement>('h2[id], h3[id]').forEach((h) => {
     if (h.querySelector('.hlink')) return;
     const a = document.createElement('a');
     a.className = 'hlink'; a.href = `#${h.id}`;
-    a.setAttribute('aria-label', tr ? 'Bu bölümün bağlantısını kopyala' : 'Copy link to this section');
+    a.setAttribute('aria-label', m('Bu bölümün bağlantısını kopyala', 'Copy link to this section'));
     a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>';
     h.append(a);
   });
@@ -133,7 +132,7 @@ export function prose(): Clean {
     history.replaceState(history.state, '', a.hash);
     let ok = true;
     try { await navigator.clipboard.writeText(url); } catch { ok = false; }
-    toast(ok ? (tr ? 'Bağlantı kopyalandı' : 'Link copied') : (tr ? 'Adres çubuğuna eklendi' : 'Added to the address bar'));
+    toast(ok ? m('Bağlantı kopyalandı', 'Link copied') : m('Adres çubuğuna eklendi', 'Added to the address bar'));
     a.classList.remove('done'); void a.offsetWidth; a.classList.add('done');
   };
   body.addEventListener('click', click);
@@ -157,13 +156,12 @@ export function readMeter(): Clean {
   const body = document.querySelector<HTMLElement>('main .prose');
   const el = document.querySelector<HTMLElement>('.sn-r');
   if (!body || !el) return () => {};
-  const tr = TR();
   const mins = Math.max(1, Math.round((body.textContent || '').trim().split(/\s+/).length / 200));
   let son = '';
   const f = () => {
     const r = body.getBoundingClientRect();
     const p = Math.min(1, Math.max(0, (innerHeight * 0.55 - r.top) / r.height));
-    const txt = p > 0.97 ? (tr ? 'Bitti' : 'Done') : `${Math.max(1, Math.ceil(mins * (1 - p)))} ${tr ? 'dk' : 'min'}`;
+    const txt = p > 0.97 ? m('Bitti', 'Done') : `${Math.max(1, Math.ceil(mins * (1 - p)))} ${m('dk', 'min')}`;
     return () => { if (txt !== son) { son = txt; el.textContent = txt; } };
   };
   simdi(f);
@@ -176,7 +174,7 @@ export function sonBolum(): Clean {
   const body = document.querySelector<HTMLElement>('main .prose');
   const hs = body ? [...body.querySelectorAll<HTMLElement>(':scope > h2[id]')] : [];
   if (!body || hs.length < 5) return () => {};
-  const tr = TR(), ad = `ay-bolum:${location.pathname}`;
+  const ad = `ay-bolum:${location.pathname}`;
   const oku = () => { try { return localStorage.getItem(ad) || ''; } catch { return ''; } };
   const eski = document.getElementById(oku());
   const baslik = (h: HTMLElement) => { const c = h.cloneNode(true) as HTMLElement; c.querySelectorAll('.hlink').forEach((x) => x.remove()); return (c.textContent || '').trim(); };
@@ -186,7 +184,7 @@ export function sonBolum(): Clean {
     kutu.className = 'article devam-et';
     const a = document.createElement('a');
     a.href = `#${eski.id}`; a.textContent = baslik(eski);
-    kutu.append(tr ? 'Kaldığınız bölüm: ' : 'Where you left off: ', a);
+    kutu.append(m('Kaldığınız bölüm: ', 'Where you left off: '), a);
     (document.querySelector('main .ptoc') || body).before(kutu);
   }
   let son = eski?.id || '';

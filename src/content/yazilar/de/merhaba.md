@@ -1,0 +1,37 @@
+---
+title: "Warum ich diese Werkzeuge für Bauingenieure gebaut habe"
+seo: "Worum geht es auf dieser Website?"
+description: "Warum ich die Berechnungen und Musterdateien teile, die ich auf der Baustelle benutze, mit Tools und einem Leitfaden für den ersten Besuch."
+date: 2026-01-09
+updated: 2026-12-22
+category: Duyuru
+tags: [Ankündigung, Ausblick]
+---
+
+Bis eine auf der Baustelle gemessene Menge in der Abrechnung steht, öffnen wir mehrere Tabellen. Mit dieser Website wollte ich zeigen, wie die Berechnungen aufgebaut sind, die ich benutze, und Kollegen ihre eigenen Zahlen ausprobieren lassen.
+
+Bei Projekten in Istanbul, Doha, Auckland und Izmir stand ich immer wieder vor derselben Frage: Wie wirken sich Entscheidungen auf der Baustelle auf Kosten und Zeit aus? Die Dateien hier entstanden, weil ich drei Dinge nebeneinander geführt habe: die gemessene Menge, das ausgegebene Geld und das Datum im Bauzeitenplan. Dieser Beitrag erschien zuerst am 9. Januar 2026; die Listen unten werden mit der Website aktualisiert.
+
+**Zum ersten Mal hier?** Am schnellsten geht es über den [Leitfaden](/de/guide): Er führt in sieben Arbeitsphasen von der Ausschreibung bis zur Schlussrechnung und nennt zu jeder die passende Datei und das passende Tool. Für automatische Lager gibt es einen eigenen Abschnitt.
+
+## Was Sie hier finden
+
+- **Beiträge:** Rechenbeispiele und Baustellennotizen zu Planung, Abrechnung, Vergabe und Qualität.
+- **Tools:** Fünf Berechnungen, die im Browser laufen: [Rohbau](/de/tools/structural-frame-cost), [amtliche Baukosten](/de/tools/building-unit-cost), [Bauüberwachungsgebühr](/de/tools/building-inspection-fee), [Preisanpassung](/de/tools/price-escalation) und [Budget für automatische Lager](/de/tools/asrs-turnkey).
+- **Vorlagen:** Elf [Excel-Dateien](/de/templates) mit Rechenbeispielen.
+- **Publikationen:** Technische Arbeitspapiere; das erste behandelt die Investitionskosten automatischer Lager.
+
+## Änderungen
+
+| Datum | Was ist neu |
+|---|---|
+| **22.12.2026** | Tabellen und Zeichnungen im Vollbild, Suche mit Themenauswahl, Vergleichszeichnungen in den Beiträgen. Siehe [Leitfaden](/de/guide), [Beiträge](/de/posts) und [Vorlagen](/de/templates) |
+| 22.12.2026 | [Tool für die Bauüberwachungsgebühr](/de/tools/building-inspection-fee), Amortisation gegenüber einem anderen Lager im [Tool für automatische Lager](/de/tools/asrs-turnkey), Freigabe- und Prüfstatus in den Vorlagen |
+| 21.12.2026 | 11 Excel-Vorlagen mit Rechenbeispielen, Aufmaßblatt, Umfang nach Lagertyp im Tool für automatische Lager, Eingabe von Einheitspreisen im Rohbau-Tool |
+| 18.12.2026 | Erstes Arbeitspapier zum Kostenmodell für automatische Lager |
+| 27.02.2026 | Amtliche Baukostenkennwerte 2026 |
+| 09.01.2026 | Erster Beitrag der Website |
+
+## In Arbeit
+
+Ein Tool, das aus dem Bauzeitenplan Cashflow und S-Kurve erzeugt, ist in Arbeit; bis dahin können Sie die [Excel-Vorlage](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx) benutzen. Neue Beiträge erhalten Sie über den [RSS-Feed](/de/rss.xml), oder Sie schreiben mir direkt per [E-Mail](mailto:akyaz0261@gmail.com).

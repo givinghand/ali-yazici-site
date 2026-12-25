@@ -2,18 +2,17 @@
 // Araç sayfası altı: nasıl kullanılır, sık sorulan sorular ve WebApplication + FAQPage yapısal verisi
 import Author from './Author.astro';
 import { TOOL_INFO } from '../data/tool-info';
-import { tools } from '../data/tools';
-import { enSlug } from '../data/enslugs';
+import { tools, toolText } from '../data/tools';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
-import { tt, href, type Lang } from '../i18n';
+import { altOf, locale, tt, href, type Lang } from '../i18n';
 interface Props { lang?: Lang; slug: string }
 const { lang = 'tr', slug } = Astro.props;
-const T = tt(lang), k = lang === 'tr' ? 'tr' : 'en';
-const info = TOOL_INFO[slug], tool = tools.find((x) => x.slug === slug)!;
-const d = info[k];
+const T = tt(lang), tr = lang === 'tr';
+const info = TOOL_INFO[slug], tool = toolText(tools.find((x) => x.slug === slug)!, lang);
+const d = T(info.tr, info.en);
 const url = PUBLIC_SITE + href(`/araclar/${slug}`, lang) + '/';
 const ld = { '@context': 'https://schema.org', '@graph': [
-  { '@type': ['SoftwareApplication', 'WebApplication'], '@id': url + '#app', name: tool[k].name, description: tool[k].text, url, applicationCategory: 'BusinessApplication', operatingSystem: 'Web', inLanguage: k === 'tr' ? 'tr-TR' : 'en-GB', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, author: { '@id': PERSON_ID } },
+  { '@type': ['SoftwareApplication', 'WebApplication'], '@id': url + '#app', name: tool.name, description: tool.text, url, applicationCategory: 'BusinessApplication', operatingSystem: 'Web', inLanguage: locale(lang), isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, author: { '@id': PERSON_ID } },
   { '@type': 'FAQPage', mainEntity: d.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } ] };
 ---
 <section class="wrap tinfo">
@@ -22,8 +21,8 @@ const ld = { '@context': 'https://schema.org', '@graph': [
     <ol>{d.how.map((s) => <li>{s}</li>)}</ol>
     <h2>{T('Sık sorulan sorular', 'Frequently asked questions')}</h2>
     <dl>{d.faq.map(([q, a]) => <><dt>{q}</dt><dd>{a}</dd></>)}</dl>
-    {info.post && <p><a class="more" href={k === 'tr' ? `/yazilar/${info.post}` : `/en/posts/${enSlug(info.post)}`}>{T('Konunun ayrıntılı anlatımı', 'Read the full explanation')}</a></p>}
-    {info.rel && <ul class="tinfo-rel">{info.rel.map(([a, u, b, v]) => { const [t, h] = k === 'tr' ? [a, u] : [b, v]; return <li><a class="link" href={h} {...(h.startsWith('http') ? { rel: 'noopener' } : {})}>{t}</a></li>; })}</ul>}
+    {info.post && <p><a class="more" href={href(`/yazilar/${info.post}`, lang)}>{T('Konunun ayrıntılı anlatımı', 'Read the full explanation')}</a></p>}
+    {info.rel && <ul class="tinfo-rel">{info.rel.map(([a, u, b, v]) => { const [t, h] = [T(a, b), tr ? u : v.startsWith('/en/') ? href(altOf(v, 'en'), lang) : v]; return <li><a class="link" href={h} {...(h.startsWith('http') ? { rel: 'noopener' } : {})}>{t}</a></li>; })}</ul>}
     <Author lang={lang} />
   </div>
 </section>

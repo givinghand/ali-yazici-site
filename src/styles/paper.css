@@ -90,7 +90,7 @@ body.paper .prog, body.paper .sbar { background: var(--ink) }
 .pp-body h2:last-of-type ~ ol > li::before { content: '[' counter(ref) ']'; position: absolute; left: 0; top: 0 }
 
 /* Denklemler */
-.pp-body .eq { display: flex; align-items: baseline; justify-content: center; gap: 24px; position: relative; margin-block: 1.1em; font-size: 20px; text-align: center }
+.pp-body .eq { direction: ltr; display: flex; align-items: baseline; justify-content: center; gap: 24px; position: relative; margin-block: 1.1em; font-size: 20px; text-align: center }
 .pp-body .eq .eqn { position: absolute; right: 0 }
 .pp-body .eq sub { font-size: .7em }
 

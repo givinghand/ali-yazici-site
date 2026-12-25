@@ -1,7 +1,10 @@
 // Ücretsiz Excel şablonları (/sablonlar, /en/templates). Dosyalar public/sablonlar/ altında; tamamını scripts/sablonlar.py üretir (<ad>.xlsx örnekli, <ad>-bos.xlsx boş).
 // post: ilgili yazının Türkçe adı.
 // Sayfa listesi sablon-sayfalar.json (sablonlar.py yazar), ekran görüntüleri sablon-gorsel.json (sablon-gorsel.py yazar), ayrıntı metinleri sablon-detay.ts
+import { ui, type Lang } from '../i18n';
 export type Sablon = { file: string; post?: string; tr: [string, string]; en: [string, string] };
+// Şablonun seçili dildeki adı ve açıklaması (ek dillerde İngilizce kayıt çevrilir)
+export const sablonText = (x: Sablon, lang: Lang): [string, string] => (lang === 'tr' ? x.tr : [ui(lang, x.en[0]), ui(lang, x.en[1])]);
 export const SURUM = '3.0', SURUM_TARIH = '2026-12-22';
 export const SABLONLAR: Sablon[] = [
   { file: 'hakedis-icmal-sablonu.xlsx', post: 'hakedis-nedir', tr: ['Hakediş icmal şablonu', 'Kapak, icmal, yeşil defter, metraj, ataşman, fiyat farkı, ihzarat ve kesintiler tek dosyada bağlı. Hakediş numarasını seçince bütün sayfalar o hakedişe döner.'], en: ['Progress payment file', 'Cover, summary, measurement book, take-off, site records, price adjustment and deductions linked in one file. Choose the payment number and every sheet follows.'] },

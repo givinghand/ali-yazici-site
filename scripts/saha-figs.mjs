@@ -1,6 +1,7 @@
-// Saha ve kabul yazılarının şekilleri (TR/EN), sitenin pafta renkleriyle SVG.
+// Saha ve kabul yazılarının şekilleri (7 dil), sitenin pafta renkleriyle SVG.
 // Çalıştırma: node scripts/saha-figs.mjs  →  public/yazilar/saha/*.svg
 import fs from 'node:fs';
+import { DILLER, sahaT } from './figur-dil.mjs';
 
 const OUT = new URL('../public/yazilar/saha/', import.meta.url).pathname;
 fs.mkdirSync(OUT, { recursive: true });
@@ -14,11 +15,11 @@ const svg = (w, h, body, title) => `<svg xmlns="http://www.w3.org/2000/svg" view
 <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="${C.grid}"/></pattern>
 <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="${C.line}"/></marker></defs>
 <rect width="${w}" height="${h}" rx="14" fill="${C.bg}"/><rect width="${w}" height="${h}" rx="14" fill="url(#g)"/>${body}</svg>\n`;
-const yaz = (ad, f) => { for (const l of ['tr', 'en']) fs.writeFileSync(`${OUT}${ad}-${l}.svg`, f(l === 'tr' ? (a) => a : (_, b) => b)); };
+const yaz = (ad, f) => { for (const l of ['tr', 'en', ...DILLER]) fs.writeFileSync(`${OUT}${ad}-${l}.svg`, f(sahaT(l))); };
 
 // 1. Ölçüm sınırı: aynı duruş, iki sınır
 yaz('test-siniri', (T) => {
-  const n = [[T('Giriş', 'Infeed'), T('konveyörü', 'conveyor')], [T('Boyut', 'Size'), T('kontrolü', 'check')], [T('İstif', 'Stacker'), T('makinesi', 'crane')], [T('Çıkış', 'Outfeed'), T('konveyörü', 'conveyor')]];
+  const n = [[T('Giriş', 'Infeed'), T('konveyörü', 'conveyor')], [T('Boyut', 'Size'), T('kontrolü', 'check')], [T('İstif', 'Stacker'), T('makinesi', 'crane')], [T('Çıkış', 'Outfeed'), T('konveyörü', 'conveyor', '|conveyor')]];
   const x = [70, 300, 560, 820], w = 170;
   let b = box(36, 84, 988, 300, C.teal, 'rgba(95,224,211,.06)', '10 7') + t(56, 62, T('Kural B sınırı: deponun tamamı', 'Rule B boundary: whole warehouse'), 21, C.teal, 'start', 650);
   b += box(532, 140, 226, 176, C.org, 'rgba(255,168,119,.10)', '10 7') + t(645, 124, T('Kural A sınırı', 'Rule A boundary'), 20, C.org, 'middle', 650);
@@ -65,7 +66,7 @@ console.log('tamam');
 yaz('envanter-akisi', (T) => {
   const n = (v) => v.toLocaleString(T('tr-TR', 'en-US'));
   const k = [[T('Üretilecek', 'Total to'), T('toplam', 'be made'), 18600], [T('Sahaya', 'Received'), T('gelen', 'on site'), 11400], [T('Taşerona', 'Issued to'), T('teslim', 'subcontractor'), 8700], [T('Çelik montajı', 'Steel'), T('yapılan', 'erected'), 7200]];
-  const g = [[T('İrsaliye', 'Delivery note'), T('ve sayım', 'and count'), T('Fabrikada', 'At factory'), T('ya da yolda', 'or in transit')], [T('Talep ve', 'Request and'), T('teslim fişi', 'issue slip'), T('Ana yüklenici', 'In the main'), T('deposunda', 'store')], [T('Haftalık', 'Weekly'), T('ortak sayım', 'joint count'), T('Taşeronun', 'With the'), T('elinde', 'subcontractor')]];
+  const g = [[T('İrsaliye', 'Delivery note'), T('ve sayım', 'and count'), T('Fabrikada', 'At factory'), T('ya da yolda', 'or in transit')], [T('Talep ve', 'Request and'), T('teslim fişi', 'issue slip'), T('Ana yüklenici', 'In the main'), T('deposunda', 'store')], [T('Haftalık', 'Weekly'), T('ortak sayım', 'joint count'), T('Taşeronun', 'With the'), T('elinde', 'subcontractor', '|subcontractor')]];
   const W = 164, x = [36, 311, 586, 860], y = 150;
   let b = t(36, 52, T('Palet kirişi KR-27, adet', 'Pallet beam KR-27, pieces'), 22, C.ink, 'start', 650);
   k.forEach(([a, c, v], i) => { b += box(x[i], y, W, 130, C.teal, 'rgba(95,224,211,.10)') + t(x[i] + W / 2, y + 36, [a, c], 20) + t(x[i] + W / 2, y + 108, n(v), 28, C.teal, 'middle', 700); });

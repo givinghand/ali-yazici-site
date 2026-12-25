@@ -19,7 +19,7 @@ export async function ogCards(): Promise<OgCard[]> {
     { key: 'rehber', kicker: 'Rehber', title: 'Şantiye yöneticisi ve teknik ofis rehberi.', sub: 'İhaleden kesin hesaba, işin akışına göre yazılar, araçlar ve terimler', lang: 'tr' },
     { key: 'en-guide', kicker: 'Guide', title: 'Site manager and technical office guide.', sub: 'From tender to final account: posts, tools and terms in the order the work happens', lang: 'en' },
     { key: 'sozluk', kicker: 'Sözlük', title: 'İnşaat sözlüğü.', sub: 'Temelden iskâna 241 terim: tanım, çizim, örnek ve şantiyeden püf noktası', lang: 'tr' },
-    { key: 'en-glossary', kicker: 'Glossary', title: 'Construction management glossary.', sub: 'Payments, take-off, escalation, critical path, EVM, AS/RS and more', lang: 'en' },
+    { key: 'en-glossary', kicker: 'Glossary', title: 'Construction glossary.', sub: '241 terms from foundation to occupancy permit: meaning, drawing, example and site tip', lang: 'en' },
     { key: 'sablonlar', kicker: 'Şablonlar', title: 'Ücretsiz inşaat Excel şablonları.', sub: 'Hakediş, günlük rapor, döküm kontrolü, nakit akışı, EVM, ek iş, RFI', lang: 'tr' },
     { key: 'en-templates', kicker: 'Templates', title: 'Free construction Excel templates.', sub: 'Payments, daily report, pre-pour checks, cash flow, EVM, variations, RFIs', lang: 'en' },
     { key: 'yapi-maliyeti', kicker: 'Yapı maliyeti', title: 'Ev ve bina yapmak kaça mal olur?', sub: '100, 150, 200, 300 m² ev, apartman ve villa için resmî birim maliyetle hesap', lang: 'tr' },
@@ -32,7 +32,7 @@ export async function ogCards(): Promise<OgCard[]> {
     c.push({ key: `araclar-${t.slug}`, kicker: `Araç · ${t.tr.tags.join(' · ')}`, title: t.tr.name, sub: t.tr.text.split(/[.:;]/)[0], lang: 'tr' });
     c.push({ key: `en-tools-${toolPath[t.slug]}`, kicker: `Tool · ${t.en.tags.join(' · ')}`, title: t.en.name, sub: t.en.text.split(/[.:;]/)[0], lang: 'en' });
   }
-  for (const p of await getCollection('yazilar', (p) => !p.data.draft)) {
+  for (const p of await getCollection('yazilar', (p) => !p.data.draft && (!p.id.includes('/') || p.id.startsWith('en/')))) {
     const en = p.id.startsWith('en/');
     c.push({ key: en ? `en-posts-${enSlug(p.id)}` : `yazilar-${p.id}`, kicker: `${en ? 'Post' : 'Yazı'} · ${catName(p.data.category, en ? 'en' : 'tr')}`, title: p.data.title, sub: p.data.description, lang: en ? 'en' : 'tr' });
   }

@@ -548,6 +548,11 @@ a[data-en]::after { content: 'EN'; display: inline-block; margin-inline-start: .
   .article h2, .doc h2 { font-size: min(26px, 7.2vw) }
 }
 @media (max-width: 420px) { :is(html[lang=ru], html[lang=de], html[lang=fr], html[lang=es]) :is(.ph .phead h1:not(.x), .cs-h1.cs-h1) { font-size: 7.5vw !important } }
+/* Uzun kelimeli dillerde masaüstü başlığı: kelime ortadan bölünmesin, sağdaki çizime taşmasın */
+@media (min-width: 601px) { :is(html[lang=ru], html[lang=de], html[lang=fr], html[lang=es]) .ph .phead h1:not(.x) { font-size: clamp(34px, 4.3vw, 60px) !important; line-height: 1.02; max-width: 20ch } }
+/* Arapça harflerin nokta ve kuyrukları komşu satıra değmesin */
+html[lang=ar] :is(h1, h2, h3), html[lang=ar] .ph .phead h1:not(.x) { line-height: 1.32 }
+.ph-foot .tblock b { overflow-wrap: anywhere; hyphens: auto }
 html:not([lang=tr], [lang=en]) h3 { overflow-wrap: anywhere; hyphens: auto }
 [dir=rtl] .cs-rel a { padding: 18px 18px 18px 44px } [dir=rtl] .cs-rel .ar { right: auto; left: 18px; scale: -1 1 }
 /* Sözlükte çizimli terimler */

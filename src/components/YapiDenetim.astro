@@ -1,24 +1,28 @@
 ---
+import { hece } from '../lib/hece';
+import { E } from '../lib/cumle';
 // Yapı denetim hizmet bedeli: alan × hizmete esas birim maliyet × oran (src/lib/yapi-denetim.js)
 import Base from '../layouts/Base.astro';
 import '../styles/hesap.css';
 import PageStage from './PageStage.astro';
 import Crumbs from './Crumbs.astro';
+import Sozcuk from './Sozcuk.astro';
 import ToolInfo from './ToolInfo.astro';
 import { tt, href, type Lang } from '../i18n';
 import { birimMaliyet, GRUP, ORAN, INDIRIM, TAKSIT, YIL_DENETIM as YIL } from '../lib/yapi-denetim.js';
 import { yazim } from '../lib/yazim';
-interface Props { lang?: 'tr' | 'en' }
+interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
-const T = tt(lang as Lang), tr = lang === 'tr', { n } = yazim(tr);
+const T = tt(lang), tr = lang === 'tr', { n } = yazim(lang);
 const SINIF = Object.keys(GRUP) as (keyof typeof GRUP)[];
-const asama = tr ? ['Ruhsat alınınca (proje inceleme)', 'Kazı ve temel üst kotu', 'Taşıyıcı sistem', 'Çatı, duvar, kapı kasası, tesisat altyapısı', 'Mekanik, elektrik ve kalan yapı kısımları', 'İş bitirme tutanağı onaylanınca'] : ['Permit issued (design review)', 'Excavation and foundation', 'Structural frame', 'Roof, walls, door frames, services rough-in', 'Mechanical, electrical and remaining work', 'Completion record approved'];
+const asama = [T('Ruhsat alınınca (proje inceleme)', 'Permit issued (design review)'), T('Kazı ve temel üst kotu', 'Excavation and foundation'), T('Taşıyıcı sistem', 'Structural frame'), T('Çatı, duvar, kapı kasası, tesisat altyapısı', 'Roof, walls, door frames, services rough-in'), T('Mekanik, elektrik ve kalan yapı kısımları', 'Mechanical, electrical and remaining work'), T('İş bitirme tutanağı onaylanınca', 'Completion record approved')];
 ---
-<Base lang={lang} title={T(`Yapı Denetim Bedeli Hesaplama ${YIL}`, `Building Inspection Fee ${YIL} (Türkiye)`)} description={T('Yapı sınıfı, alan ve süreye göre denetim hizmet bedelini hesaplayın. Uygulanan oranı ve altı taksiti ayrı görün.', 'Calculate the building inspection fee in Türkiye from class, area and duration. See the rate applied and the six instalments separately.')} darkTop>
+<Base lang={lang} title={T(`Yapı Denetim Bedeli Hesaplama ${YIL}`, E`Building Inspection Fee ${YIL} (Türkiye)`)} description={T('Yapı sınıfı, alan ve süreye göre denetim hizmet bedelini hesaplayın. Uygulanan oranı ve altı taksiti ayrı görün.', 'Calculate the building inspection fee in Türkiye from class, area and duration. See the rate applied and the six instalments separately.')} darkTop>
+  <Sozcuk lang={lang} slug="yapi-denetim-bedeli" />
   <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-205'], [T('Tür', 'Type'), T('Yayında', 'Live')], [T('Veri', 'Data'), 'RG 32924'], ['Rev.', `${YIL}.01`]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('Yapı denetim bedeli', 'Building inspection fee')]]} />
-    <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Yapı denetim hizmet bedeli ve taksitler', 'Estimate building inspection fees and instalments in Türkiye')}</h1>
+    <h1 style="font-size:clamp(40px,6.5vw,88px)">{hece(T('Yapı denetim hizmet bedeli ve taksitler', 'Estimate building inspection fees and instalments in Türkiye'), lang)}</h1>
     <p class="lede">{T('İnşaat alanını, sınıfı ve yapım süresini seçin. Sonuçta esas alınan birim maliyeti, hizmet oranını ve varsa bölge indirimini ayrı ayrı görebilirsiniz.', 'Select the floor area, class and construction period. The result shows the unit cost, the service rate and any zone discount separately.')}</p>
   </header>
   </PageStage>
@@ -27,8 +31,8 @@ const asama = tr ? ['Ruhsat alınınca (proje inceleme)', 'Kazı ve temel üst k
       <fieldset>
         <legend>{T('Yapı', 'Building')}</legend>
         <label for="yd-a"><span>{T('Toplam inşaat alanı', 'Total floor area')}</span><span class="in"><input id="yd-a" type="text" inputmode="decimal" value={T('1.500', '1,500')} aria-describedby="yd-ea" /><em>m²</em></span><small class="err" id="yd-ea" hidden></small></label>
-        <label for="yd-s"><span>{T('Yapı sınıfı', 'Building class')}</span><span class="in"><select id="yd-s">{SINIF.map((s) => <option value={s} selected={s === 'III'}>{T(`${s}. sınıf`, `Class ${s}`)} · {n(birimMaliyet(GRUP[s]))} TL/m²</option>)}</select></span></label>
-        <label for="yd-y"><span>{T('Yapım süresi', 'Construction period')}</span><span class="in"><select id="yd-y">{Object.keys(ORAN).map((y) => <option value={y}>{y === '1' ? T('1 yıla kadar', 'Up to 1 year') : T(`${y} yıl`, `${y} years`)}</option>)}</select></span></label>
+        <label for="yd-s"><span>{T('Yapı sınıfı', 'Building class')}</span><span class="in"><select id="yd-s">{SINIF.map((s) => <option value={s} selected={s === 'III'}>{T(`${s}. sınıf`, E`Class ${s}`)} · {n(birimMaliyet(GRUP[s]))} TL/m²</option>)}</select></span></label>
+        <label for="yd-y"><span>{T('Yapım süresi', 'Construction period')}</span><span class="in"><select id="yd-y">{Object.keys(ORAN).map((y) => <option value={y}>{y === '1' ? T('1 yıla kadar', 'Up to 1 year') : T(`${y} yıl`, E`${y} years`)}</option>)}</select></span></label>
         <label for="yd-i"><span>{T('Bulunduğu yer', 'Location')}</span><span class="in"><select id="yd-i"><option value="yok">{T('İndirim yok', 'No discount')}</option><option value="osb">{T('OSB, TGB, serbest bölge (−%35)', 'Organised zone, technopark, free zone (−35%)')}</option><option value="endustri">{T('Endüstri bölgesi (−%20)', 'Industrial region (−20%)')}</option></select></span></label>
       </fieldset>
       <fieldset>
@@ -51,7 +55,7 @@ const asama = tr ? ['Ruhsat alınınca (proje inceleme)', 'Kazı ve temel üst k
       <h2 class="h2k">{T('Taksitler', 'Instalments')}</h2>
       <div class="ym-scroll"><table>
         <thead><tr><th>{T('Aşama', 'Stage')}</th><th class="r">{T('Pay', 'Share')}</th><th class="r">{T('Tutar, KDV hariç', 'Amount, excl. VAT')}</th></tr></thead>
-        <tbody>{TAKSIT.map((p, i) => <tr><td>{asama[i]}</td><td class="r">{T(`%${p}`, `${p}%`)}</td><td class="r" data-tak>—</td></tr>)}</tbody>
+        <tbody>{TAKSIT.map((p, i) => <tr><td>{asama[i]}</td><td class="r">{T(`%${p}`, E`${p}%`)}</td><td class="r" data-tak>—</td></tr>)}</tbody>
       </table></div>
       <p class="note" id="yd-p"></p>
     </div>
@@ -61,7 +65,7 @@ const asama = tr ? ['Ruhsat alınınca (proje inceleme)', 'Kazı ve temel üst k
     <p class="note">{T('Oran, toplam inşaat alanına ve yapım süresine göre seçilir ve alanın tamamına uygulanır. 500 m² ve altında sözleşmeyle %3,5’e kadar artırılabilir.', 'The rate depends on total floor area and construction period and applies to the whole area. Up to 500 m² it can be raised by contract to 3.5%.')}</p>
     <div class="ym-scroll"><table id="yd-tab">
       <thead><tr><th>{T('Süre', 'Period')}</th><th class="r">{T('1.000 m² ve altı', 'Up to and incl. 1,000 m²')}</th><th class="r">{T('1.000 m² üzeri – 50.000 m² dahil', 'Over 1,000 up to and incl. 50,000 m²')}</th><th class="r">{T('50.000 m² üzeri', 'Over 50,000 m²')}</th></tr></thead>
-      <tbody>{Object.entries(ORAN).map(([y, o]) => <tr data-y={y}><td>{y === '1' ? T('1 yıla kadar', 'Up to 1 year') : T(`${y} yıl`, `${y} years`)}</td>{o.map((x) => <td class="r">{T(`%${n(x, 2)}`, `${n(x, 2)}%`)}</td>)}</tr>)}</tbody>
+      <tbody>{Object.entries(ORAN).map(([y, o]) => <tr data-y={y}><td>{y === '1' ? T('1 yıla kadar', 'Up to 1 year') : T(`${y} yıl`, E`${y} years`)}</td>{o.map((x) => <td class="r">{T(`%${n(x, 2)}`, E`${n(x, 2)}%`)}</td>)}</tr>)}</tbody>
     </table></div>
     <h2 style="margin-top:48px">{T('Hizmete esas birim maliyetler', 'Unit costs used for the fee')}</h2>
     <p class="note">{T('Haziran 2025’teki yönetmelik değişikliğinden beri bedel, yapı yaklaşık birim maliyeti tablosundan alınmıyor. Yapı denetimi için kullanılan üç gruptan size uygun olanın birim bedeli üzerinden hesaplanıyor. Değerler her 1 Ocak’ta önceki yılın TÜFE ve Yİ-ÜFE artışlarının ortalamasıyla yenilenir.', 'Since the June 2025 amendment the fee no longer uses the approximate building cost table. It uses the unit cost of whichever of the three inspection groups applies to your building. They are updated every 1 January by the average of the previous year’s CPI and D-PPI increases.')}</p>
@@ -106,14 +110,15 @@ const asama = tr ? ['Ruhsat alınınca (proje inceleme)', 'Kazı ve temel üst k
 </style>
 
 <script>
+  import { E, Tr, virgul, yerel } from '../scripts/dil';
   import { denetimBedeli, AZAMI_KUCUK, INDIRIM, GRUP } from '../lib/yapi-denetim.js';
   import { sayiOku } from '../lib/sayi.js';
   import { olay } from '../scripts/olay';
   import { tutar } from '../scripts/tutar';
-  const EN = document.documentElement.lang === 'en';
-  const n0 = (x: number, d = 0) => x.toLocaleString(EN ? 'en-GB' : 'tr-TR', { maximumFractionDigits: d, minimumFractionDigits: d });
-  const tl = (x: number) => (EN ? `TRY ${n0(x)}` : `${n0(x)} TL`);
-  const yz = (x: number, d = 2) => (EN ? `${n0(x, d)}%` : `%${n0(x, d)}`);
+  const EN = !virgul();
+  const n0 = (x: number, d = 0) => x.toLocaleString(yerel(), { maximumFractionDigits: d, minimumFractionDigits: d });
+  const tl = (x: number) => (Tr(`${n0(x)} TL`, E`TRY ${n0(x)}`));
+  const yz = (x: number, d = 2) => (Tr(`%${n0(x, d)}`, E`${n0(x, d)}%`));
   const KEY = 'yapi-denetim:v1';
   function init() {
     const f = document.getElementById('yd') as HTMLFormElement | null;
@@ -121,29 +126,29 @@ const asama = tr ? ['Ruhsat alınınca (proje inceleme)', 'Kazı ve temel üst k
     f.dataset.on = '1';
     const $ = (id: string) => document.getElementById('yd-' + id)!;
     const a = $('a') as HTMLInputElement, s = $('s') as HTMLSelectElement, y = $('y') as HTMLSelectElement, i = $('i') as HTMLSelectElement, o = $('o') as HTMLInputElement, m = $('m') as HTMLInputElement;
-    const sifirla = () => { a.value = EN ? '1,500' : '1.500'; s.value = 'III'; y.value = '1'; i.value = 'yok'; o.value = ''; m.checked = false; };
+    const sifirla = () => { a.value = Tr('1.500', '1,500'); s.value = 'III'; y.value = '1'; i.value = 'yok'; o.value = ''; m.checked = false; };
     const q = new URLSearchParams(location.search), qa = Number(q.get('a')), qs = q.get('s') || '';
-    if (qa > 0 || qs in GRUP) { if (qa > 0) a.value = qa.toLocaleString(EN ? 'en-GB' : 'tr-TR', { maximumFractionDigits: 2 }); if (qs in GRUP) s.value = qs; }
+    if (qa > 0 || qs in GRUP) { if (qa > 0) a.value = qa.toLocaleString(yerel(), { maximumFractionDigits: 2 }); if (qs in GRUP) s.value = qs; }
     else try { const k = JSON.parse(localStorage.getItem(KEY) || 'null'); if (k) { a.value = k.a; s.value = k.s; y.value = k.y; i.value = k.i; o.value = k.o; m.checked = !!k.m; } } catch {}
     const hata = (el: HTMLInputElement, id: string, msg: string) => { const e = $(id); e.hidden = !msg; e.textContent = msg; el.closest('.in')!.classList.toggle('bad', !!msg); el.setAttribute('aria-invalid', String(!!msg)); };
     const run = () => {
       const alan = sayiOku(a.value, EN) ?? NaN, oran = sayiOku(o.value, EN), kucuk = alan <= 500;
       const aOk = alan > 0, oOk = oran === null || (oran > 0 && oran <= (kucuk ? AZAMI_KUCUK : 100));
-      hata(a, 'ea', aOk ? '' : EN ? 'Enter an area above zero, e.g. 1500.' : 'Sıfırdan büyük bir alan girin, ör. 1500.');
+      hata(a, 'ea', aOk ? '' : Tr('Sıfırdan büyük bir alan girin, ör. 1500.', 'Enter an area above zero, e.g. 1500.'));
       const d = aOk ? denetimBedeli({ alan, sinif: s.value, sure: +y.value, indirim: i.value, oran: oOk ? oran : null } as any) : null;
-      hata(o, 'eo', oOk ? '' : EN ? `Enter a rate above 0${kucuk ? `, at most ${AZAMI_KUCUK}` : ''}.` : `0’dan büyük${kucuk ? `, en çok ${n0(AZAMI_KUCUK, 1)}` : ''} bir oran girin.`);
+      hata(o, 'eo', oOk ? '' : Tr(`0’dan büyük${kucuk ? `, en çok ${n0(AZAMI_KUCUK, 1)}` : ''} bir oran girin.`, E`Enter a rate above 0${kucuk ? `, at most ${AZAMI_KUCUK}` : ''}.`));
       o.placeholder = d ? n0(d.tablo, 2) : '';
       const v = d && oOk ? d : null;
       tutar($('t'), v ? tl(v.haric) : '—');
       tutar($('k'), v ? tl(v.toplam) : '—');
       tutar($('or'), v ? yz(v.oran) : '—');
-      tutar($('m2'), v ? (EN ? `TRY ${n0(v.haric / alan, 2)}` : `${n0(v.haric / alan, 2)} TL`) : '—');
+      tutar($('m2'), v ? (Tr(`${n0(v.haric / alan, 2)} TL`, E`TRY ${n0(v.haric / alan, 2)}`)) : '—');
       const ind = (INDIRIM as any)[i.value];
-      $('f').textContent = v ? `${n0(alan, alan % 1 ? 2 : 0)} m² × ${n0(v.bm)} TL × ${yz(v.oran)}${ind ? ` × (1 − ${yz(ind, 0)})` : ''} = ${tl(v.haric)}.${v.ust ? (EN ? ` Up to 500 m² the fee can reach ${tl(v.ust)} at 3.5%.` : ` 500 m² ve altında bedel, %3,5 oranla en çok ${tl(v.ust)} olabilir.`) : ''}` : '';
-      const uy = $('uy'), msg = m.checked && aOk ? (alan <= 200 ? (EN ? 'This house is outside Law 4708, so building inspection is not mandatory. The figure is for information.' : 'Bu ev 4708 sayılı Kanun kapsamı dışındadır, yapı denetim zorunlu değildir. Tutar bilgi içindir.') : (EN ? 'Over 200 m² a detached house needs building inspection, whatever its number of storeys.' : '200 m²’yi geçen müstakil ev, kat sayısı ne olursa olsun yapı denetimine tabidir.')) : '';
+      $('f').textContent = v ? `${n0(alan, alan % 1 ? 2 : 0)} m² × ${n0(v.bm)} TL × ${yz(v.oran)}${ind ? ` × (1 − ${yz(ind, 0)})` : ''} = ${tl(v.haric)}.${v.ust ? (Tr(` 500 m² ve altında bedel, %3,5 oranla en çok ${tl(v.ust)} olabilir.`, E` Up to 500 m² the fee can reach ${tl(v.ust)} at 3.5%.`)) : ''}` : '';
+      const uy = $('uy'), msg = m.checked && aOk ? (alan <= 200 ? (Tr('Bu ev 4708 sayılı Kanun kapsamı dışındadır, yapı denetim zorunlu değildir. Tutar bilgi içindir.', 'This house is outside Law 4708, so building inspection is not mandatory. The figure is for information.')) : (Tr('200 m²’yi geçen müstakil ev, kat sayısı ne olursa olsun yapı denetimine tabidir.', 'Over 200 m² a detached house needs building inspection, whatever its number of storeys.'))) : '';
       uy.hidden = !msg; uy.textContent = msg;
       document.querySelectorAll('[data-tak]').forEach((td, j) => { td.textContent = v ? tl(v.taksit[j]) : '—'; });
-      $('p').textContent = v ? (v.taksitli ? (EN ? 'Each instalment is deposited before its stage starts.' : 'Her taksit, aşaması başlamadan önce yatırılır.') : (EN ? 'Up to 3,000 m² the fee is paid in full in advance; the shares show what is released to the firm at each stage.' : '3.000 m² ve altında bedel peşin yatırılır; paylar, her aşamada firmaya aktarılan tutarı gösterir.')) : '';
+      $('p').textContent = v ? (v.taksitli ? (Tr('Her taksit, aşaması başlamadan önce yatırılır.', 'Each instalment is deposited before its stage starts.')) : (Tr('3.000 m² ve altında bedel peşin yatırılır; paylar, her aşamada firmaya aktarılan tutarı gösterir.', 'Up to 3,000 m² the fee is paid in full in advance; the shares show what is released to the firm at each stage.'))) : '';
       const sut = aOk ? (alan <= 1000 ? 1 : alan <= 50000 ? 2 : 3) : 0;
       document.querySelectorAll<HTMLElement>('#yd-tab tbody tr').forEach((r) => [...r.children].forEach((c, j) => c.classList.toggle('sec', r.dataset.y === y.value && j === sut && oran === null)));
       try { localStorage.setItem(KEY, JSON.stringify({ a: a.value, s: s.value, y: y.value, i: i.value, o: o.value, m: m.checked })); } catch {}

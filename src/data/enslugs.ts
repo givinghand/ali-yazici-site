@@ -42,6 +42,6 @@ export const EN_SLUG: Record<string, string> = {
 };
 const TR_SLUG: Record<string, string> = Object.fromEntries(Object.entries(EN_SLUG).map(([t, e]) => [e, t]));
 // İçerik kimliği (en/<tr-ad>) ya da Türkçe ad → İngilizce adres parçası
-export const enSlug = (idOrTr: string) => { const t = idOrTr.replace(/^en\//, ''); return EN_SLUG[t] || t; };
+export const enSlug = (idOrTr: string) => { const t = idOrTr.replace(/^[a-z]{2}\//, ''); return EN_SLUG[t] || t; };
 // İngilizce adres parçası → Türkçe ad
 export const trSlug = (en: string) => TR_SLUG[en] || en;

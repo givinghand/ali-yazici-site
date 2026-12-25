@@ -1,13 +1,12 @@
 ---
+import { E } from '../lib/cumle';
 import Base from '../layouts/Base.astro';
 import Icon from './Icon.astro';
 import PostCover from './PostCover.astro';
 import PageStage from './PageStage.astro';
-import { tools, toolStatus } from '../data/tools';
-import { enSlug } from '../data/enslugs';
-import { SABLON_EN } from '../data/adresler';
+import { tools, toolStatus, toolText } from '../data/tools';
 import { tt, href, type Lang } from '../i18n';
-interface Props { lang?: 'tr' | 'en' }
+interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
 // Kart başlığının üstündeki satır: aracın istediği belirleyici girdi
@@ -24,7 +23,7 @@ const acik = tools.filter((x) => x.status !== 'planned').length;
 const ARA: Record<string, { f: string }> = { 'nakit-akisi': { f: 'nakit-akisi-s-egrisi-sablonu' }, 'ihale-teklif': { f: 'birim-fiyat-analizi-sablonu' } };
 ---
 <Base lang={lang} title={T('İnşaat hesap araçları: fiyat farkı, yapı maliyeti, ASRS', 'Construction calculators: escalation, building cost, ASRS')} description={T('Otomatik depo, fiyat farkı, kaba yapı, yapı denetimi ve yapı yaklaşık maliyeti için beş araç. Örnek girdileri ve sonuçları karşılaştırın.', 'Five calculators for automated warehouses, price escalation, structural frames, inspection fees and building unit costs. Compare inputs and results.')} darkTop>
-  <PageStage lang={lang} variant="tools" meta={[[T('Pafta', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), T(`${acik} araç kullanıma açık · ${tools.length - acik} araç hazırlanıyor`, `${acik} available · ${tools.length - acik} in preparation`)], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
+  <PageStage lang={lang} variant="tools" meta={[[T('Pafta', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), T(`${acik} araç kullanıma açık · ${tools.length - acik} araç hazırlanıyor`, E`${acik} available · ${tools.length - acik} in preparation`)], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap">
     <p class="kicker">{T('İnşaat maliyeti hesaplama araçları', 'Construction cost calculators')}</p>
     <h1>{T('Hangi hesabı yapmak istiyorsunuz?', 'Choose a calculator by the decision you need to make')}</h1>
@@ -39,28 +38,28 @@ const ARA: Record<string, { f: string }> = { 'nakit-akisi': { f: 'nakit-akisi-s-
         <a href={href('/araclar/yapi-yaklasik-maliyet', lang)}><b>{T('Ruhsat veya resmî yaklaşık bedel', 'Permit or official cost basis')}</b><span>{T('Yapı sınıfını seçersiniz', 'You choose the building class')}</span></a>
         <a href={href('/araclar/kaba-yapi-maliyet', lang)}><b>{T('Beton, donatı ve kalıp bütçesi', 'Concrete, rebar and formwork budget')}</b><span>{T('İmalat oranlarını girersiniz', 'You enter the quantity ratios')}</span></a>
       </div>
-      <p><a class="link" href={lang === 'tr' ? '/yazilar/kaba-insaat-yapi-yaklasik-maliyet-farki' : `/en/posts/${enSlug('kaba-insaat-yapi-yaklasik-maliyet-farki')}`}>{T('İki hesabın farkını örnekle görün', 'See the difference with an example')}</a></p>
+      <p><a class="link" href={href('/yazilar/kaba-insaat-yapi-yaklasik-maliyet-farki', lang)}>{T('İki hesabın farkını örnekle görün', 'See the difference with an example')}</a></p>
     </div>
     <div class="grid3">
       {acikAraclar.map((x, i) => (
         <a class:list={['tool rv', x.status]} style={`--rd:${(i % 3) * 0.06}s`} href={href(`/araclar/${x.slug}`, lang)}>
           <PostCover slug={`arac-${x.slug}`} cat={x.tr.tags[0]} />
           <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
-          {GIRDI[x.slug] && <p class="t-gir"><span>{T('Gereken girdi', 'Needs')}</span> {GIRDI[x.slug][lang === 'tr' ? 0 : 1]}</p>}
-          <h3>{x[lang].name}</h3>
-          <p>{x[lang].text}</p>
-          {x.is && <dl class="t-is"><div><dt>{T('Ne zaman kullanılır?', 'When to use it')}</dt><dd>{x.is[lang][0]}</dd></div><div><dt>{T('Süre', 'Time')}</dt><dd>{x.is[lang][1]}</dd></div><div><dt>{T('Örnek çıktı', 'Sample output')}</dt><dd>{x.is[lang][2]}</dd></div></dl>}
-          <div class="tags">{x[lang].tags.map((g) => <span>#{g}</span>)}</div>
+          {GIRDI[x.slug] && <p class="t-gir"><span>{T('Gereken girdi', 'Needs')}</span> {T(...GIRDI[x.slug])}</p>}
+          <h3>{toolText(x, lang).name}</h3>
+          <p>{toolText(x, lang).text}</p>
+          {x.is && <dl class="t-is"><div><dt>{T('Ne zaman kullanılır?', 'When to use it')}</dt><dd>{T(x.is.tr[0], x.is.en[0])}</dd></div><div><dt>{T('Süre', 'Time')}</dt><dd>{T(x.is.tr[1], x.is.en[1])}</dd></div><div><dt>{T('Örnek çıktı', 'Sample output')}</dt><dd>{T(x.is.tr[2], x.is.en[2])}</dd></div></dl>}
+          <div class="tags">{toolText(x, lang).tags.map((g) => <span>#{g}</span>)}</div>
         </a>
       ))}
     </div>
     <div class="hazir">
       <h2>{T('Hazırlanan iki araç', 'Two tools in preparation')}</h2>
-      <ul>{hazirlanan.map((x) => <li><b>{x[lang].name}</b><span>{x[lang].text}</span>{ARA[x.slug] && <a class="link" href={lang === 'tr' ? `/sablonlar/${ARA[x.slug].f}` : `/en/templates/${SABLON_EN[ARA[x.slug].f]}`}>{T('Şimdilik Excel şablonunu açın', 'Open the Excel template for now')}</a>}</li>)}</ul>
+      <ul>{hazirlanan.map((x) => <li><b>{toolText(x, lang).name}</b><span>{toolText(x, lang).text}</span>{ARA[x.slug] && <a class="link" href={href(`/sablonlar/${ARA[x.slug].f}`, lang)}>{T('Şimdilik Excel şablonunu açın', 'Open the Excel template for now')}</a>}</li>)}</ul>
     </div>
     <p class="gd-end" style="max-width:none"><a class="more" href={href('/yapi-maliyeti', lang)}>{T('Örnek hesaplar: 100, 150, 200 ve 300 m² müstakil evler', 'Worked examples: 100, 150, 200 and 300 m² houses')}</a></p>
     <p class="gd-end" style="max-width:none;border:0;margin-top:0"><a class="more" href={href('/insaat-maliyet-endeksi', lang)}>{T('Kaba yapı maliyetinin aylık değişimi', 'Monthly changes in the structural frame cost')}</a></p>
-    <p class="gd-end" style="max-width:none;border:0;margin-top:0"><a class="more" href={lang === 'tr' ? '/sablonlar' : '/en/templates'}>{T('Ücretsiz Excel şablonları: hakediş, metraj, günlük rapor, nakit akışı, EVM', 'Free Excel templates: payments, take-off, daily report, cash flow, EVM')}</a></p>
+    <p class="gd-end" style="max-width:none;border:0;margin-top:0"><a class="more" href={href('/sablonlar', lang)}>{T('Ücretsiz Excel şablonları: hakediş, metraj, günlük rapor, nakit akışı, EVM', 'Free Excel templates: payments, take-off, daily report, cash flow, EVM')}</a></p>
   </section>
   <p class="fine wrap">{T('Hesaplar tarayıcınızda çalışır. Girdiğiniz bilgiler başka yere gönderilmez, yalnız bu cihazda saklanır.', 'Calculations run in your browser. Your inputs are not sent anywhere and are stored only on this device.')}</p>
 </Base>

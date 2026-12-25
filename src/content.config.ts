@@ -33,7 +33,8 @@ const yayinlar = defineCollection({
     url: z.string().url().optional(),
     pdf: z.string().optional(),   // public/yayinlar/dosya.pdf -> "/yayinlar/dosya.pdf"
     tags: z.array(z.string()).default([]),
-    lang: z.enum(['tr', 'en']).default('tr'),
+    lang: z.enum(['tr', 'en', 'de', 'fr', 'es', 'ar', 'ru']).default('tr'),
+    en: z.string().optional(),
     keywords: z.array(z.string()).default([]),   // makale başındaki "Anahtar kelimeler"
     wip: z.boolean().default(false),              // true: "Çalışma metni" durum satırı ve uyarı kutusu
     version: z.string().optional(),               // çalışma metni sürümü, ör. "0.3"

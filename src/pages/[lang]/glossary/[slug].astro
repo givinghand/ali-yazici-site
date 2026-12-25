@@ -1,0 +1,8 @@
+---
+import SozlukSayfa from '../../../components/SozlukSayfa.astro';
+import { TUM } from '../../../data/genel';
+import { TERIM_EN } from '../../../data/adresler';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('sozluk')).flatMap((lang) => TUM.map((id) => ({ params: { lang, slug: TERIM_EN[id] }, props: { id } })));
+---
+<SozlukSayfa lang={Astro.params.lang as XLang} id={Astro.props.id} />

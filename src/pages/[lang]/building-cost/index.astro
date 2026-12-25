@@ -1,0 +1,6 @@
+---
+import MaliyetIndex from '../../../components/MaliyetIndex.astro';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('yapi-maliyeti')).map((lang) => ({ params: { lang } }));
+---
+<MaliyetIndex lang={Astro.params.lang as XLang} />

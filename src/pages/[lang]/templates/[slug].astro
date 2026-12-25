@@ -1,0 +1,8 @@
+---
+import Sablon from '../../../components/Sablon.astro';
+import { SABLON_DETAY } from '../../../data/sablon-detay';
+import { SABLON_EN } from '../../../data/adresler';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('sablonlar')).flatMap((lang) => Object.keys(SABLON_DETAY).map((id) => ({ params: { lang, slug: SABLON_EN[id] }, props: { id } })));
+---
+<Sablon lang={Astro.params.lang as XLang} id={Astro.props.id} />

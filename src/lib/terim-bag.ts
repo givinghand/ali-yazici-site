@@ -1,6 +1,7 @@
 // Yazılarda geçen sözlük terimlerinin ilk geçişini terim sayfasına bağlar (PostPage.astro).
 // Bir yazıda en çok 10 terim; başlık, bağlantı, tablo, kod ve kaynakça içindeki geçişler atlanır.
-import { TERIM_EN } from '../data/adresler';
+import { terimDil } from '../data/terim/dil';
+import { href, type Lang } from '../i18n';
 // Aranan yazımlar. TR'de sona ek gelebilir (metraj → metrajı); tam: true ise yalnız bu yazım ya da kesmeli ek
 const TR_AD = {
   'yaklasik-maliyet': 'yaklaşık maliyet', kesif: 'keşif özeti', 'mukayeseli-kesif': 'mukayeseli keşif', boq: '=BOQ', 'birim-fiyat-sozlesme': 'birim fiyatlı sözleşme', 'goturu-bedel': 'götürü bedel', fidic: '=FIDIC', jv: 'iş ortaklığı', teminat: 'kesin teminat', 'ara-yuz': 'sorumluluk matris', 'is-artisi': 'iş artış', 'sure-uzatimi': 'süre uzatım',
@@ -23,13 +24,19 @@ const kur = (m: Record<string, string>, en: boolean) => Object.entries(m).map(([
   const desen = [...a].map((c) => { const k = c.toLocaleLowerCase(en ? 'en' : 'tr'), b = c.toLocaleUpperCase(en ? 'en' : 'tr'); return k === b ? kac(c) : tam && c === b && a.length < 9 ? kac(c) : `[${k}${b}]`; }).join('');
   return { id, re: new RegExp(`(?<![\\p{L}\\d-])${desen}${en ? '(?:s)?' : tam ? "(?:[’']\\p{L}+)?" : "\\p{L}{0,7}(?:[’']\\p{L}+)?"}(?![\\p{L}\\d-])`, 'u') };
 }).sort((x, y) => y.re.source.length - x.re.source.length);
-const LISTE = { tr: kur(TR_AD, false), en: kur(EN_AD, true) };
+// Öbür dillerde aranan yazım terimin sözlükteki adıdır; çekim eki alabilir (Rusçada sözcük sonu da değişir)
+const kurX = (lang: Lang) => terimDil(lang).map((t) => {
+  const ad = t.ad.split(/\s*[(:,/]/)[0].trim(), dar = /^[A-Z0-9 .-]+$/.test(ad);
+  const govde = ad.split(' ').map((s) => (lang === 'ru' && s.length > 4 ? kac(s.slice(0, s.length > 6 ? -2 : -1)) + '\\p{L}{0,3}' : kac(s))).join('[\\s\\u00a0]');
+  return { id: t.id, uz: ad.length, re: new RegExp(`(?<![\\p{L}\\d-])${lang === 'ar' && !dar ? '(?:ال)?' : ''}${govde}${dar ? '' : lang === 'de' ? '(?:e?[ns]|es)?' : lang === 'fr' || lang === 'es' ? 's?' : ''}(?![\\p{L}\\d-])`, dar ? 'u' : 'iu') };
+}).filter((t) => t.uz > 3).sort((x, y) => y.uz - x.uz);
+const LISTE: Partial<Record<Lang, { id: string; re: RegExp }[]>> = { tr: kur(TR_AD, false), en: kur(EN_AD, true) };
 // Çok anlamlı terimler yalnız ilgili yazılarda bağlanır (CPI tüketici fiyat endeksi, bolluk genel söz olabilir)
 const DAR: Record<string, RegExp> = { 'cpi-spi': /kazanilmis/, bolluk: /is-programi/ };
 const ATLA = new Set(['a', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'code', 'pre', 'table', 'button', 'figure', 'script', 'style']);
-export function terimBag(html: string, slug: string, en: boolean) {
-  const kalan = LISTE[en ? 'en' : 'tr'].filter((t) => !slug.startsWith(t.id) && (!DAR[t.id] || DAR[t.id].test(slug)));
-  const son = html.search(/<h2[^>]*>\s*(Kaynak|Source|Reference)/);
+export function terimBag(html: string, slug: string, lang: Lang) {
+  const kalan = (LISTE[lang] ||= kurX(lang)).filter((t) => !slug.startsWith(t.id) && (!DAR[t.id] || DAR[t.id].test(slug)));
+  const son = html.search(/<h2[^>]*>\s*(Kaynak|Source|Reference|Quelle|Référence|Fuente|Referencia|المصادر|المراجع|Источник)/);
   let sayi = 0, atla = 0, konum = 0;
   return html.replace(/<(\/?)([a-z0-9]+)[^>]*>|[^<]+/gi, (parca, kapa, etiket) => {
     const yer = konum; konum += parca.length;
@@ -41,7 +48,7 @@ export function terimBag(html: string, slug: string, en: boolean) {
       for (const t of kalan) { const m = t.re.exec(kuyruk); if (m && (!ilk || m.index < ilk.m.index)) ilk = { t, m }; }
       if (!ilk) break;
       const { t, m } = ilk;
-      cikti += `${kuyruk.slice(0, m.index)}<a class="trm" href="${en ? `/en/glossary/${TERIM_EN[t.id]}` : `/sozluk/${t.id}`}">${m[0]}</a>`;
+      cikti += `${kuyruk.slice(0, m.index)}<a class="trm" href="${href(`/sozluk/${t.id}`, lang)}">${m[0]}</a>`;
       kuyruk = kuyruk.slice(m.index + m[0].length);
       kalan.splice(kalan.indexOf(t), 1); sayi++;
     }

@@ -1,0 +1,181 @@
+asmolen-doseme: Füllkörper ; Betonrippe ; Aufbeton ; Schalung ; Füllkörperdecke
+otopark-olculeri: Barrierefrei 3,50 m ; Fahrgasse: zweispurig 6,00 m ; Maße von Stellplätzen
+arsa-cesitleri: Wohngrundstück ; Industriegrundstück ; Gewerbegrundstück ; Acker (ohne Plan) ; Grundstücksarten
+akli-meleke-raporu: Ärztliches Attest ; Krankenhaus ; Untersuchung ; Grundbuchamt / Notar ; Termintag ; Alter allein ist kein Grund für ein Attest ; Attest zur Geschäftsfähigkeit
+yapi-nizami: Frei stehend ; auf vier Seiten offen ; Geschlossen ; berührt den Nachbarn ; Blockbauweise ; eine Baumasse, freie Enden ; Bauweisen
+alci: Ziegelwand ; Grundputz 1–2 cm ; Glättputz 1–2 mm ; Grundierung und Farbe ; Kelle ; Mörtelkübel ; Aufbau des Gipsputzes
+temel: Einzelfundament ; Streifenfundament ; Bodenplatte ; Fundamentarten
+surekli-temel: Stütze ; Fundamentbalken ; Sohle ; Streifenfundament
+somel: Untere Bewehrung ; Sauberkeitsschicht ; Fundamentbreite ; Einzelfundament
+radye-temel: Stützen ; Durchgehende Platte
+kazik-temel: Kopfplatte ; Schwacher Boden ; Feste Schicht ; Mantel-|reibung ; Spitzendruck ; Pfahlgründung
+evin-temeli: Bodengutachten ; Bodenklasse ; Absteckung ; Eckpflöcke ; Aushub ; auf Plankote ; Abdichtung ; als Wanne ; Bewehrung ; und Anschlusseisen ; Beton ; in einem Guss ; Nachbehandlung ; mindestens 7 Tage ; Hausfundament der Reihe nach
+blokaj: Bodenplatte ; Abdichtung ; Schotter 15–20 cm ; Verdichteter Boden ; Schotterpackung
+grobeton: Sauberkeitsschicht 10 cm ; Fundamentbewehrung ; Abstandhalter
+barbakan: Entwässerungsöffnung ; Kiesfilter ; Geotextil ; Hinterfüllung ; Ablaufendes Wasser
+kohezyon: Sand: c ≈ 0 ; Ton: c > 0 ; Rutscht zur Böschung ; Kann senkrecht stehen ; Kohäsion
+konsolidasyon: Tag der Belastung ; Monate, Jahre später ; Setzung ; Wasser entweicht ; Konsolidierung
+zemin-etudu: Bohrgerät ; Grundwasser ; Ton ; Fels, dichter Kies ; Probe
+istinat-duvari: Erddruck ; Wandstiel ; Sporn ; Hinterfüllte Seite ; Stützwand
+iksa: Verbaupfahl ; Anker ; Verpressstrecke ; Baugrube ; Baugrubenverbau
+jet-grout: Drehendes Gestänge ; Einpressen|300–500 bar ; Boden-Zement-|Säule ; Gruppe unter dem Fundament ; Düsenstrahlverfahren
+zemin-tasima-gucu: Gebäudelast ; Bodenreaktion ; Bruchfläche ; Hebung ; Tragfähigkeit des Bodens
+sivilasma: Vor dem Beben ; Während des Bebens ; Wasserdruck ; Bodenverflüssigung
+kompaksiyon: Verdichtete Lage ; Lockere Lage ; Bodenverdichtung
+hafriyat: Aushubtiefe ; Böschung ; Baugrubensohle ; Im Gelände 100 m³|auf Lkw ≈ 125 m³ ; Erdaushub
+drenaj: Dränrohr ; Keller ; Fundamentdränage
+reglaj: Vor dem Planum ; Plankote ± 2–3 cm ; Graderschild ; Feinplanum
+bohcalama: Schutzschicht ; Trockener Keller ; Bodenplatte ; Wannenabdichtung
+beton: Kies 39 % ; Sand 31 % ; Zement 11 % ; Wasser 17 % ; Luft 2 % ; Ungefähre Volumenanteile ; Woraus besteht Beton?
+beton-kusurlari: Kiesnest ; Schwindriss ; Arbeitsfuge ; Freiliegender Stahl ; Vor der Reparatur die Ursache klären ; Betonschäden an der Oberfläche
+segregasyon: Gleichmäßiger Beton ; Entmischter Beton ; Mörtel, Wasser ; Grobe Körnung ; Entmischung
+beton-katki-maddesi: Fließmittel ; fließfähig mit wenig Wasser ; Verzögerer ; Hitze, lange Fahrt ; Beschleuniger ; Kälte, frühes Ausschalen ; Luftporenbildner ; Frost und Tauwetter ; Dichtungsmittel ; Keller, Behälter, Becken ; Betonzusatzmittel
+beton-dokumu: höchstens 1,5 m ; Pumpenschlauch ; Rüttler ; Lage 30–50 cm ; Betonieren
+beton-sinifi: Klasse ; Zylinder (MPa) ; Würfel (MPa) ; Mindestklasse der türkischen Erdbebennorm: C25 ; Betonklassen
+slump: Setzmaß ; Trichter ; Frischbeton ; Setzversuch (Slump-Test)
+vibrator: 10 cm in die untere Lage ; Wirkradius ; Neue Lage ; Untere Lage ; Verdichten mit dem Rüttler
+karot: Dem Stahl ausweichen ; Kernbohrgerät ; Durchmesser 10 cm ; Druckprüfung ; Bohrkern
+hazir-beton: LIEFERSCHEIN ; C30/37 · S4 · Dmax 22|Kein Wasser zugeben ; Drehende Trommel ; Beladen → Einbau: etwa 2 Stunden ; Transportbeton
+cimento: Zement ; erhärtet mit Wasser ; Kalk ; erhärtet an der Luft ; Gips ; wird schnell fest ; Flugasche, Hüttensand ; wirken mit Zement ; Zement und Bindemittel
+portland-cimento: Kalkstein + Ton ; Steinbruch ; Drehofen ; Klinker ; + 3–5 % Gips ; Mühle ; Drehofen: geneigt, dreht langsam ; Herstellung von Portlandzement
+hidratasyon-isisi: Viel CEM I ; Mischzement, wenig Wärme ; Lufttemperatur ; Tag 1–3 ; Tag 14 ; Temperatur ; Hydratationswärme
+durabilite: Chlorid, Salz ; Kohlendioxid ; Sulfathaltiges Wasser ; Frost, Tauen ; Abrieb ; Erster Schutz: dichter Beton und Betondeckung ; Dauerhaftigkeit
+kalip-sokme-suresi: Seiten von Stütze, Wand ; 1–3 Tage ; Balkenseiten ; 2–3 Tage ; Deckenunterseite ; 8–10 Tage ; Balkenunterseite ; 10–14 Tage ; Hilfsstützen ; 21–28 Tage ; Richtwerte für 15–20 °C und normalen Zement|Entscheidend: Betonfestigkeit und Planer ; Ausschalfristen
+tunel-kalip: Decke ; Wand ; Tunnelform aus Stahl ; Tunnelschalung
+donati: Untere Eisen: Zug ; Obere Eisen ; Bügel: Querkraft
+insaat-demiri: S220 glatt ; Rippen: halten im Beton ; Zahl = Streckgrenze (MPa), C = hohe Duktilität ; Betonstahl
+bindirme-boyu: Übergreifungslänge l₀ ; Etwa 35–50 × Durchmesser bei C30, B420C|56–80 cm bei Ø16 ; Stab 1 ; Stab 2 ; Engere Bügel ; Übergreifungslänge
+etriye: Haken 135° ; Eng ; Mittelbereich ; Bügel
+ciroz: S-Haken ; Längseisen ; Abstand a ≤ 25 × Bügeldurchmesser
+pilye: Biegung 45° ; Oben am Auflager ; Unten im Feld ; Gerader unterer Stab ; Aufgebogener Stab
+sapo: Obere Zulage ; Montageeisen ; ~1/4 der Spannweite ; Momentenlinie ; Zusätzliche Stützbewehrung
+filiz: Übergreifungslänge ; Anschlusseisen ; Abgewinkelter Fuß ; Fundament ; Anschlusseisen der Stütze
+celik-hasir: Schweißpunkt ; Masche 15 × 15 cm ; Betonstahlmatte
+demir-agirlik-tablosu: Durchmesser ; kg/m = Durchmesser² (mm) ÷ 162 ; Gewichtstabelle Betonstahl
+demir-hesabi: Anzahl ; 4 Stäbe ; Länge ; Summe ; Balken 6,00 m ; Stahlmenge berechnen
+ardgerme-ongerme: Spannbett: erst Litze spannen, dann betonieren ; Nachträglich: Beton erhärtet, Litze im Hüllrohr spannen ; Hüllrohr ; Spannbett und nachträgliche Vorspannung
+akma-dayanimi: Streckgrenze: 420 oder 500 MPa ; Zugfestigkeit ; Bruch ; Elastisch ; Dehnung ; Spannung ; Streckgrenze von Stahl
+cekme-dayanimi: Zugfestigkeit (höchste Spannung) ; Streckgrenze
+tesviye-betonu: Laserhöhe ; Belag ; Ausgleich 4–5 cm ; Betondecke ; Ausgleichsbeton
+sap: Estrich 5–6 cm ; Wärme- und Schalldämmung ; Randstreifen ; Abziehlatte ; Estrich
+ankraj: Einbetonierter Bolzen ; Mechanischer Dübel ; Klebeanker ; Epoxid ; Arten der Verankerung
+dilatasyon: Metallabdeckung ; Fuge: leer oder weiche Füllung ; Dehnfuge
+aks: Stütze C–2 ; Achslinie
+kolon: Stütze: mindestens 30 × 30 cm ; Last
+kolon-yerlesimi: Im Raster, Rahmen läuft durch ; Außerhalb, Balken unterbrochen ; Die Stütze muss oben an derselben Stelle weiterlaufen ; Stützenraster im Grundriss
+kiris: Balken: mindestens 25 × 30 cm ; Last aus der Decke ; Balken
+saplama-kiris: Nebenträger ; Hauptträger ; Hier Aufhängebügel
+perde-beton: Wand: Länge ≥ 6 × Dicke ; Erdbebenkraft ; Wandscheibe
+doseme: Einachsig: lang/kurz > 2 ; Zweiachsig: lang/kurz ≤ 2 ; Geschossdecke
+kaset-doseme: Rippen in beide Richtungen ; Kassette ; Große Spannweite, wenig Stützen ; Kassettendecke
+mantar-doseme: Stützenkopf ; Durchstanzen ; Ebene Untersicht, keine Balken ; Flachdecke
+doseme-maliyet-farki: Beton m³/m² ; Stahl kg/m² ; Schalung ; Balkendecke ; Viel ; Wenig ; Kassetten ; Speziell ; Flachdecke ; Am wenigsten ; Erster Vergleich im Wohnbau, mittlere Spannweiten|Mit den eigenen Mengen entscheiden ; Materialbedarf nach Deckentyp
+hatil: Waagerechtes Band ; Ringbalken
+lento: Sturz ; Auflager ≥ 20 cm ; Wandlast ; Tür
+karkas-yapi: Decke, Balken ; Ausfachung ; Skelettbau
+kargir-yapi: Tragende Wand ; Last von Dach, Decke ; Mauerwerksbau
+celik-yapi: Stahlstütze ; Verband ; Fußplatte ; Dachbinder ; Stahlbau
+prefabrik-yapi: Fertigteilträger ; Fertigteilstütze ; Köcherfundament ; Kran ; Fertigteilbau
+konsol: Haupteisen oben ; Kraglänge ; Durchbiegung ; Kragträger
+yapi-elemanlari: Wand ; Treppe ; Dach ; Bauteile eines Gebäudes
+statik: Lasten (q) ; Auflager A ; Auflager B ; ΣF = 0   ΣM = 0 ; Statik
+struktur: Rahmen ; Mauerwerk ; Hängend ; Schale ; Tragwerksarten
+mukavemet: Zug ; Druck ; Biegung ; Schub ; Spannung = Kraft ÷ Fläche ; Festigkeit
+elastisite-modulu: Stahl ≈ 200.000 MPa ; Holz ≈ 11.000 MPa ; E = Steigung ; Dehnung ; Steigungen schematisch ; Elastizitätsmodul
+suneklik: Spröde: bricht plötzlich ; Duktil: warnt vor dem Bruch ; Energieaufnahme ; Verschiebung ; Duktilität
+periyot: Kurze Periode ; Lange Periode ; Periode: Zeit einer vollen Schwingung ; Eigenperiode eines Gebäudes
+modal-analiz: Mode 1 ; Mode 2 ; Mode 3 ; Das Gesamtverhalten setzt sich aus den Moden zusammen ; Modalanalyse
+lineer-nonlineer-analiz: Linear: die Linie knickt nie ; Nichtlinear: ein Bauteil fließt, Last wandert ; Erstes Fließen ; Horizontallast ; Lineare und nichtlineare Berechnung
+esdeger-deprem-yuku: Fußschubkraft Vt ; W: Gebäude-|gewicht ; Statische Ersatzlast
+rijit-diyafram: Starr: bewegt sich als ein Stück ; Nachgiebig: Mitte biegt sich ; Bei großen Öffnungen gilt die starre Annahme nicht ; Starre und nachgiebige Deckenscheibe
+zayif-kat: Geschoss mit wenig|Schubfläche ; Geschosse mit Wänden ; Erdbeben ; ηc = A unten ÷ A oben < 0,80 ; Schwaches Geschoss
+yumusak-kat: Hohes Geschoss ; Verschiebung ; Stützen|brechen hier ; Weiches Geschoss
+kisa-kolon: Kurze Höhe ; Stützenhöhe im Plan ; Halbe Wand ; Schubriss ; Kurze Stütze
+burulma-duzensizligi: Steifigkeitsmittelpunkt ; Massenmittelpunkt ; Ferne Ecke|bewegt sich am meisten ; Torsionsunregelmäßigkeit
+deprem-izolatoru: Isolator ; Boden ; Das Gebäude darüber bewegt sich fast als Ganzes ; Erdbebenisolator
+guclendirme: Stützenummantelung ; Neue Wandscheibe ; Carbonfaser ; Wege der Gebäudeverstärkung
+tugla-ve-gazbeton: Ziegel 19 × 19 × 13,5 ; ≈ 3–4 kg, ≈ 25 je m² ; Porenbeton 60 × 25 × 20 ; ≈ 14–18 kg, ≈ 6,7 je m² ; Ziegel und Porenbeton
+tugla-mi-gazbeton-mi: Kriterium ; Ziegel ; Porenbeton ; Wärmedämmung ; Mittel ; Besser ; Wandgewicht ; Schwerer ; Leichter ; Maurertempo ; Schneller ; Schallschutz ; Gut mit Putz ; Braucht Dicke ; Dübel, Stöße ; Robuster ; Spezialdübel ; Schneiden, Schlitzen ; Mühsam ; Leicht ; Nach Kosten je m² fertiger Wand entscheiden, nicht nach Stückpreis ; Ziegel oder Porenbeton?
+siva: Spritzbewurf ; Unterputz 2 cm ; Oberputz 5–8 mm ; Putzlehre ; Putz
+alcipan: Mineralwolle ; Platte 12,5 mm ; C-Ständer ; Gipskartonwand
+asma-tavan: Lüftungskanal ; Abhänger ; Deckenplatte ; Hohlraum 20–60 cm ; Leuchte ; Abgehängte Decke
+cati: Satteldach ; Walmdach ; Pultdach ; Flachdach ; Beispiel: 33 % = 33 cm Anstieg je Meter ; Dachformen
+parapet: Abdeckung ; Attika ; 20 cm hochführen ; Terrassendecke
+sacak: Überstand ; Rinne ; Fallrohr ; Dachdeckung ; Dachüberstand
+denizlik: Tropfnut ; 2–5 % Gefälle nach außen ; Fenster ; Innen ; Fensterbank
+harpusta: Überstand 3–5 cm
+sove: Seitliche Fasche ; Obere Fasche ; Unten, Fensterbank ; Fensterfasche
+karolaj: Gleiche Zuschnitte an beiden Rändern ; Schmaler Streifen an einem Rand ; Regel: kein Zuschnitt kleiner als eine halbe Fliese ; Fliesenplan
+riht: Steigung: 16–18 cm ; Auftritt ≥ 27 cm ; 2 × Steigung + Auftritt|= 60–64 cm ; Setzstufe
+merdiven-hesabi: Geschoss 306 cm ; 306 ÷ 17 = 18 Steigungen|2 × 17 + 29 = 63 cm ; Länge des Laufs ; Treppenberechnung
+subasman: Sockel ; Höhe Erdgeschoss ; Natürliches Gelände
+saft: Schacht ; Abwasser ; Trinkwasser ; Strom
+tefris: Durchgang ≥ 80 cm ; Sofa ; Esstisch ; TV-Möbel ; Eine öffnende Tür darf nirgends anstoßen ; Möblierungsplan
+oda-olculeri: Wohnzimmer ; ≥ 12 m², Breite mind. 3,00 ; Schlafzimmer ; ≥ 9 m², mind. 2,50 ; Küche ; Bad ; WC ; Mindestwerte|Nettomaß ; Bequem: Wohnzimmer 20 m², Schlafzimmer über 12 m² ; Übliche Raummaße
+ideal-daire-m2: 1+1: 1–2 Personen ; 2+1: 2–3 Personen ; 3+1: 4 Personen ; 4+1: 5+ Personen ; Nettofläche. Brutto ist meist 15–30 % größer ; Ideale Wohnungsgröße in m²
+kalorifer-yeri: Heizkörper unter dem Fenster ; Kaltes Glas ; Warme Luft steigt ; Wohin mit dem Heizkörper
+giydirme-cephe: Glaselement ; Deckenrand ; Trägt sich selbst, nicht das Gebäude ; Vorhangfassade
+tretuvar: Gehweg ; Bordstein ; Straße ; 2 % Gefälle vom Gebäude zur Straße
+menfez: Rahmendurchlass ; Wasserlauf ; Fahrbahn ; Durchlass
+foseptik: Schlamm ; Absetzkammer ; Klar-|wasser ; Revisionsdeckel ; Klärgrube
+surme-izolasyon: 1. Lage ; 2. Lage:|quer dazu ; Hohlkehle, Gewebe ; Flüssigabdichtung
+su-yalitimi: Bad, Balkon ; Kellerwand ; Unter dem Fundament
+mantolama: Kleber ; Dämmplatte ; Gewebe und Putz ; Oberputz ; Dübel ; Au-|ßen ; Aufbau der Außendämmung
+rutubet: Aufsteigende Feuchte ; Regen ; Raumfeuchte ; Schimmel ; Ursachen der Feuchte
+terleme: Warme, feuchte Luft ; Kondenswasser ; 20 °C, 60 % Feuchte → Flächen unter 12 °C beschlagen ; Dampf ; Kondenswasser im Gebäude
+ada-pafta-parsel: STRASSE ; Kartenblatt ; Block ; Parzelle ; Block 124|Parzelle 7 ; Block, Kartenblatt, Parzelle
+imarli-imarsiz-arsa: Mit Bebauungsplan ; Straße, Anschlüsse, Baurecht ; Ohne Bebauungsplan ; begrenztes Baurecht ; Grundstück mit und ohne Bebauungsplan
+imar-durumu: BAURECHTSAUSKUNFT ; Block / Parzelle: 124 / 7 ; Nutzung: Wohnen ; Bauweise: frei stehend ; TAKS: 0,30 ; KAKS (Geschossfl.): 1,20 ; Max. Höhe: 12,50 m ; Abstand vorne: 5 m ; Abstand seitlich: 3 m ; Bebaubare Fläche ; Straßenseite ; Baurechtsauskunft
+emsal: Grundfläche: 300 m² ; 4 Geschosse: 1.200 m² ; Grundstück: 1.000 m² ; TAKS = 0,30|KAKS = 1,20 ; Geschoss- und Grundflächenzahl
+cekme-mesafesi: Vorne 5 m ; Seite 3 m ; Hinten 3 m ; Gebäude ; Über 4 Geschossen|seitlich und hinten|+0,50 m je Geschoss ; Bauabstand
+gabari: Größte Höhe (Yençok) ; Zulässige Gebäudehöhe
+ifraz-tevhid: İfraz: teilen ; Tevhid: vereinigen ; Teilung und Vereinigung
+arsa-duzenlemesi: Katasterparzellen ; Baugrundstücke ; Park ; Öffentlicher Anteil (DOP) max. 45 % ; Umlegung (Artikel 18)
+irtifak-intifa-oturma: Dienstbarkeit ; Wegerecht,|Rohr, Kabel ; Nießbrauch ; Nutzt selbst,|kassiert Miete ; Wohnrecht ; Darf nur|dort wohnen ; Alle drei sind eingetragen; vor dem Kauf prüfen ; Dienstbarkeit, Nießbrauch, Wohnrecht
+roperli-kroki: Trafo ; Mast ; Parzelle 7 ; Rote Maße: Abstand zum Festpunkt (m) ; Einmessskizze
+aplikasyon: Eckpflock ; Tachymeter ; Die eingetragene Grenze wird im Gelände markiert
+lihkab: Antrag ; Urkunde, Ausweis ; Gebühr ; Jahrestarif ; Vor Ort ; Messung ; Prüfung ; Kataster ; Zum LİHKAB ; Absteckung|Artänderung|Vereinigung, Dienstbarkeit|Wohnung nachweisen ; Zum Grundbuchamt ; Verkauf, Schenkung|Hypothek|Eintragung der Einheit ; LİHKAB
+muvafakatname: ZUSTIMMUNGSERKLÄRUNG ; Wer stimmt zu? ; Wem? ; Block, Parzelle, Einheit ; Für welche Arbeit? ; Dauer, Grenzen ; Datum, Unterschrift ; Notar ; Eigentümer ; stimmt zu ; Bauherr ; erhält sie ; Umfang eng|halten ; Zustimmungserklärung
+kat-irtifaki: GRUNDBUCHURKUNDE ; Art: Grundstück ; Kat irtifakı ; Bodenanteil: 120/1200 ; Einheit Nr.: 5 ; Gebäude nicht fertig ; Urkunde vor der Nutzungsfreigabe ; Vorläufiges Wohnungseigentum
+kat-mulkiyeti: Art: Wohnung ; Kat mülkiyeti ; Fertig, Freigabe erteilt ; Urkunde nach der Nutzungsfreigabe ; Wohnungseigentum
+kat-karsiligi: Eigentümer ; gibt das Grundstück ; Unternehmer ; baut ; Beispielteilung: 50 % – 50 % ; Geschoss, Lage und Übergabetermin stehen im Vertrag ; Bauen gegen Wohnungen
+hisseli-tapu: Ein Anteil, kein Platz ; Die Urkunde sagt nicht,|wem welcher Teil gehört ; Wird ein Anteil verkauft, ; haben andere ein|Vorkaufsrecht ; Ein Grundstück, drei Miteigentümer ; Miteigentum am Grundstück
+yapi-ruhsati: Auskunft ; Baurecht ; Boden ; und Pläne ; Prüfung ; Vertrag ; Gebühren ; und Freigabe ; Genehmigung ; zum Bauen ; Jahr 2: spätester Beginn ; Jahr 5: Fertigstellung ; Verlängerung vor Ablauf beantragen ; Baugenehmigung
+iskan: Vorher ; Bau nach Plan|Aufzug registriert|Energieausweis|Sozialvers., Steuer|Prüfbericht ; Danach ; Strom, Wasser, Gas|Verträge|Wohnungseigentum|Kredit, Verkauf|Legale Nutzung ; Nutzungsfreigabe (İskan)
+iskan-sorgulama: Suche ; Provinz, Bezirk ; Viertel, Straße ; Hausnummer ; Dokument zeigen ; e-Devlet / Gemeinde ; nach Adresse suchen ; Gemeindearchiv ; Genehmigungsakte ; Grundbuchamt ; Wohnungseigentum oder vorläufig? ; Nutzungsfreigabe prüfen
+yapi-denetim: Prüffirma ; unabhängig ; Eigentümer ; zahlt die Gebühr ; Gemeinde ; Genehmigung ; Baustelle ; Unternehmer, Bauleiter ; Prüft Schalung,|Stahl, Beton ; Firma wird|elektronisch zugeteilt ; Betonprobe|ins Labor
+denetci-belgesi: Kammer ; Architekt, Ingenieur ; 5 Jahre ; echte Praxis ; Direktion ; Zertifikat ; 5 Jahre gültig ; Planung und Ausführung ; 3 der Jahre müssen|Planung sein ; Ausführung ; Prüfung|auf der Baustelle ; Prüferzertifikat
+sim-belgesi: SİM-ZERTIFIKAT ; Freiberuflich ; Bauingenieur ; Kammernr. ; Gültigkeit ; İMO ; Antrag|Prüfung ; Berechtigung ; eigene Statik-|Planung ; Für angestellte Bauleiter nicht nötig ; SİM-Zertifikat
+muteahhitlik-belgesi: Erlaubte Auftragsgröße steigt ; Berechtigungsnummer bei jedem Gebäude prüfen ; Gruppen der Unternehmerlizenz
+kentsel-donusum: Prüfung ; des Risikos ; Einspruch ; 15 Tage ; Beschluss ; 50 % + 1 Anteil ; Auszug ; max. 90 Tage ; Abriss ; mit Genehmigung ; Neubau ; und Freigabe ; Gezählt werden Bodenanteile, nicht Personen ; Schritte der Stadterneuerung
+mimari-tadilat-projesi: Bestand ; Umbauplan ; Rot: Abbruch   Grün: neue Wand ; Umbauplan (Architektur)
+tadilat-izni: Ohne Genehmigung ; Mit Genehmigung ; Anstrich ; Putz, Beläge ; Neue Fenster ; Rohrreparatur ; Fliesen erneuern ; Stütze, Balken, Wandscheibe ; Balkon schließen ; Wohnungen verbinden ; Raum im Dach ; Nutzung ändern ; Am Gemeinschaftseigentum ist auch ein Eigentümerbeschluss nötig ; Wann braucht ein Umbau eine Genehmigung?
+ev-tadilati: Abbruch ; Schutt ; Leitungen ; Wasser, Strom ; Putz ; Wand, Decke ; Trockenzeit ; Fliesen ; Nassräume ; Anstrich ; erste zwei Lagen ; Parkett, Türen ; zuletzt ; Schlussanstrich ; und Reinigung ; Nasse Gewerke enden, trockene beginnen ; Reihenfolge der Renovierung
+brut-net-metrekare: Netto ; Brutto: außen bis außen ; Wände ; Balkon ; Netto 100 m²|Brutto ≈ 118 m² ; Brutto- und Nettofläche
+toplam-insaat-alani: Erdgeschoss ; 2. Obergeschoss ; 1. Obergeschoss ; Dachgeschoss ; Summe 1.390 m² ; Gesamte Baufläche
+vaziyet-plani: Parkplatz ; Grundstücksgrenze ; Maßstab 1:200 ; Lageplan
+uygulama-ve-kesin-proje: Vorentwurf ; Idee und Flächen ; Entwurf ; Entscheidungen zur Genehmigung ; Ausführung ; Maße für die Baustelle ; Vorentwurf, Entwurf und Ausführungsplanung
+olcek: Fassade in Wirklichkeit 10 m lang ; Maßstab
+metretul: Sockelleiste: nur die Länge zählt ; lfm: Länge ; Leiste, Bank, Geländer ; m²: Länge × Breite ; Fliesen, Putz, Farbe ; Laufmeter
+metrekup-hesabi: Länge 10,00 m ; Breite 6,00 m ; Dicke|0,15 m ; Kubikmeter berechnen
+insaat-m2-hesabi: Luftraum: abziehen ; A 105,60 + B 29,68 − Luftraum 4,00 = 131,28 m² ; Gebäudefläche berechnen
+insaat-yuzdesi: Gewerk ; Anteil ; Fertig ; Beitrag ; Rohbau ; Wände, Putz ; Ausbau ; Fertig 59,4 % ; Beispielanteile; die Werte aus dem Vertrag nehmen ; Baufortschritt in Prozent
+minha: Brutto 16,80|− 1,44|− 2,20 ; Netto 13,16 m² ; Ob kleine Öffnungen abgezogen werden, steht in der Position ; Abzug von Öffnungen
+kot-farki: +3,00 Eingang ; ±0,00 Straßenhöhe ; Böschung oder Stützwand ; Höhenunterschied
+nivo: Rückblick 1,85 ; Vorblick 0,95 ; Nivelliergerät ; Bekannte Höhe ; Gesuchte Höhe ; Höhe mit dem Nivelliergerät messen
+nivelman: BM 1 ; Neuer Punkt ; Zurück zum Anfang, um den Schlussfehler zu finden ; Messrichtung ; Nivellement
+total-station: Prisma ; Strecke ; Höhenwinkel ; Winkel + Strecke = Koordinaten X, Y, Z
+adam-saat: Mannstunden ; 5 Personen ; 8 Stunden ; Wurden an dem Tag 80 m² Wand gebaut ; 40 ÷ 80 = 0,50 Mannstunden / m² ; Mannstunden berechnen
+eskalasyon: Monat 0 ; Monat 3 ; Monat 6 ; Monat 9 ; Monat 12 ; Monat 15 ; Orange: Preisgleitung|Grau: Vertragspreis ; Der Index beginnt bei 100, der Anstieg wird zur Preisanpassung ; Preisgleitung
+ilk-insaat: 9600 v. Chr. ; Göbeklitepe ; Steinpfeiler ; 7000 v. Chr. ; Çatalhöyük ; Lehmziegelhäuser ; 2600 v. Chr. ; Ägypten ; Steinpyramide ; 126 n. Chr. ; Rom ; Betonkuppel ; nach 1880 ; Bis heute ; Beton, Stahl ; Ungefähre Jahreszahlen ; Von den ersten Bauwerken bis heute
+insaat-oncesi: Baurecht, Absteckung ; Architektur, Statik, Technik ; Aufmaß, Budget ; Angebote Nachunternehmer ; Baustelleneinrichtung ; Beispiel mit 12 Wochen ; Vor Baubeginn
+insaat-mevsimi: Fundament im Frühjahr, Dach vor dem Regen ; Beispielablauf für ein kleines Haus ; Wann mit dem Bauen beginnen?
+insaat-programlari: Aufgabe ; Übliche Software ; Zeichnen ; AutoCAD, ZWCAD ; Modell, BIM ; Revit, ArchiCAD ; Stahlbeton ; ideCAD, Sta4CAD, ProtaStructure ; Allgemeine Berechnung ; SAP2000, ETABS ; Stahl ; Tekla Structures ; Terminplan ; Primavera P6, MS Project ; Aufmaß, Abrechnung ; Excel, Oska, AMP ; Software am Bau
+iskele: Ständer ; Belag ; Wandanker ; Fußplatte ; Gerüst
+kule-vinc: Radius 30 m ; Gegengewicht ; Ausleger ; Turm ; Weniger Tragkraft|an der Spitze ; Turmdrehkran
+metraj: Wohnzimmer 24,00 m² ; Position ; Menge ; Parkett ; Sockelleiste ; 19,00 m ; Umfang 20,00 − Tür 1,00 = 19,00 m|Wand 20 × 2,80 − Tür und Fenster 4,20 = 51,80 m² ; Aufmaß
+pursantaj: Technik ; Wände, Putz 14 % × 50 % fertig = 7 % ; 5.600.000 TL bei einem Auftrag von 80.000.000 ; Gewichtung in Prozent
+yesil-defter: Position ; Bisher ; Diese Periode ; Beton C30 ; Diese Periode kommt vom Aufmaßblatt, die Summe geht in die Abrechnung ; Aufmaßbuch
+atasman: AUFMASSBLATT Nr. 14 ; Block B, 2. Geschoss|Achse: C / 3–4|16,80 − 2,20|= 14,60 m² ; Unternehmer ; Aufmaßblatt
+taseron: Auftraggeber ; Bauherr ; Hauptunternehmer ; Unternehmer ; Schalung, Stahl ; Nachunternehmer ; Hauptvertrag ; Nachunternehmervertrag ; Dem Auftraggeber haftet der Hauptunternehmer ; Nachunternehmer
+imalat-projesi: IPE 300 ; Naht a = 6 ; Werkstattzeichnung ; Ohne freigegebene Werkstattzeichnung nicht fertigen ; Werkstattzeichnung

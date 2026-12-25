@@ -1,25 +1,25 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
-import { getCollection } from 'astro:content';
+import { yaziListe } from '../lib/yazi';
 import { fmtDate, readMins } from '../data/site';
 import { tt, catName, href, type Lang } from '../i18n';
+import { E } from '../lib/cumle';
 import PostCover from './PostCover.astro';
-import { enSlug } from '../data/enslugs';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang), tr = lang === 'tr';
-const posts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/')))).sort((a, b) => +b.data.date - +a.data.date);
+const posts = await yaziListe(lang);
 const cats = [...new Set(posts.map((p) => p.data.category))];
 const REV = new Date().toISOString().slice(0, 7).replace('-', '.');
-const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${enSlug(id)}`);
+const url = (id: string) => (href(`/yazilar/${id}`, lang));
 ---
 <Base lang={lang} title={T('İnşaat yönetimi yazıları: hakediş, metraj, maliyet, planlama', 'Construction management articles: payments, take-off, cost, planning')} description={T('Hakediş, maliyet, iş programı ve şantiye yönetimi üzerine saha notları, örnek hesaplar ve uygulama yazıları.', 'Site notes, worked examples and practical guides on progress payments, cost, work programmes and site management.')} darkTop>
   <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'B-100'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Kategori', 'Categories'), String(cats.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`], ['Rev.', REV]]}>
   <header class="phead wrap">
     <p class="kicker">{T('Yazılar', 'Posts')}</p>
     <h1 style="font-size:clamp(36px,5.6vw,76px)">{T('Şantiyeden notlar ve örnek hesaplar', 'Site notes, worked examples and construction guides')}</h1>
-    <p class="lede">{T('Bir konu seçin veya kullandığınız belgeyi arayın. Hakediş yazılarında örnek hesapları, saha notlarında ise teknik ofiste ve kalite kontrollerinde karşılaştığım sorunları bulabilirsiniz. Yeni yazıları takip etmek için ', 'Field notes and worked examples cover construction planning, cost control and payment applications. Pick a topic or search for the document you are working on. To follow new posts, subscribe to the ')}<a class="link" href={tr ? '/rss.xml' : '/en/rss.xml'}>{T('RSS akışına', 'RSS feed')}</a>{T(' abone olun.', '.')}</p>
+    <p class="lede">{T('Bir konu seçin veya kullandığınız belgeyi arayın. Hakediş yazılarında örnek hesapları, saha notlarında ise teknik ofiste ve kalite kontrollerinde karşılaştığım sorunları bulabilirsiniz. Yeni yazıları takip etmek için ', 'Field notes and worked examples cover construction planning, cost control and payment applications. Pick a topic or search for the document you are working on. To follow new posts, subscribe to the ')}<a class="link" href={href('/rss.xml', lang)}>{T('RSS akışına', 'RSS feed')}</a>{T(' abone olun.', '.')}</p>
   </header>
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
@@ -30,7 +30,7 @@ const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${enSlug(id)}`);
       </select></label>
       <label class="psearch"><span class="sr">{T('Yazılarda ara', 'Search posts')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#posts" placeholder={T('Yazı ara', 'Search posts')} autocomplete="off" /></label>
     </div>
-    <div class="ara-durum" data-for="#posts" data-birim={T('sonuç', 'results')} data-birim1="result"><b role="status">{T(`Toplam ${posts.length} sonuç`, `All ${posts.length} results`)}</b><button type="button" data-is="konu" hidden>{T('Tüm konularda ara', 'Search all topics')}</button><button type="button" data-is="sil" hidden>{T('Aramayı temizle', 'Clear search')}</button></div>
+    <div class="ara-durum" data-for="#posts" data-birim={T('sonuç', 'results')} data-birim1={T('sonuç', 'result')}><b role="status">{T(`Toplam ${posts.length} sonuç`, E`All ${posts.length} results`)}</b><button type="button" data-is="konu" hidden>{T('Tüm konularda ara', 'Search all topics')}</button><button type="button" data-is="sil" hidden>{T('Aramayı temizle', 'Clear search')}</button></div>
     <div class="psearch-none" hidden>
       <p>{T('Daha kısa bir terim deneyebilir veya bu sayfalardan başlayabilirsiniz:', 'Try a shorter term, or start with one of these pages:')}</p>
       <ul>{[['/yazilar/hakedis-nedir', T('Hakediş nedir?', 'What is a progress payment?')], ['/yazilar/metraj-cikarirken-dogruluk', T('Metraj nasıl kontrol edilir?', 'Checking a take-off')], ['/araclar/kaba-yapi-maliyet', T('Kaba yapı maliyeti aracı', 'Structural frame cost tool')], ['/araclar/fiyat-farki', T('Fiyat farkı aracı', 'Price escalation tool')], ['/sablonlar', T('Excel şablonları', 'Excel templates')], ['/sozluk', T('Sözlük', 'Glossary')]].map(([h, n]) => <li><a class="link" href={href(h, lang)}>{n}</a></li>)}</ul>

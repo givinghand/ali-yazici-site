@@ -1,0 +1,6 @@
+---
+import Endeks from '../../../components/Endeks.astro';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('insaat-maliyet-endeksi')).map((lang) => ({ params: { lang } }));
+---
+<Endeks lang={Astro.params.lang as XLang} />

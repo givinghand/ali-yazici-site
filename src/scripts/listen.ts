@@ -8,6 +8,7 @@
 // - Tablo tek cümleyle özetlenir; satır satır okuma dinleyicinin seçimine bağlıdır.
 // - Dinleme açıkken bir paragrafa tıklamak oradan devam ettirir.
 
+import { m, virgul, yerel } from './dil';
 import { seslendir, tabloOzet } from '../lib/seslendir.js';
 
 type Clean = () => void;
@@ -95,7 +96,6 @@ export function listen(): Clean {
   if (!box || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return () => {};
   const synth = window.speechSynthesis;
   const lang = document.documentElement.lang || 'tr';
-  const tr = lang.startsWith('tr');
 
   // Okunacak bloklar, sayfa sırasıyla
   const blocks: HTMLElement[] = [];
@@ -144,7 +144,7 @@ export function listen(): Clean {
   const rateB = $<HTMLButtonElement>('.ls-rate'), stopB = $<HTMLButtonElement>('.ls-stop');
   const lbl = $('.ls-lbl'), time = $('.ls-time'), bar = $('.ls-track i'), note = $<HTMLElement>('.ls-note');
   const WPM = 155;
-  const unit = tr ? 'dk' : 'min';
+  const unit = m('dk', 'min');
   const idleLbl = lbl.textContent || '';
 
   let rate = Number(localStorage.getItem('ay-rate')) || 1;
@@ -153,7 +153,7 @@ export function listen(): Clean {
   let i = 0, tok = 0, fails = 0, cur: HTMLElement | null = null, lastUser = 0, voice: SpeechSynthesisVoice | null = null, voiceDone = false;
   const keep = new Set<SpeechSynthesisUtterance>(); // Safari/Chrome: referansı tutulmayan ifade "end" vermeden kaybolabiliyor
 
-  const fmtRate = (r: number) => `${String(r).replace('.', tr ? ',' : '.')}×`;
+  const fmtRate = (r: number) => `${String(r).replace('.', virgul() ? ',' : '.')}×`;
   const left = (k: number) => {
     const w = chunks.slice(k).reduce((n, c) => n + c.t.split(/\s+/).length, 0);
     return Math.max(1, Math.round(w / (WPM * rate)));
@@ -171,7 +171,8 @@ export function listen(): Clean {
     back.disabled = fwd.disabled = state === 'idle';
     rateB.textContent = fmtRate(rate);
     lbl.textContent = state === 'idle' ? idleLbl : sec[chunks[i].b] || idleLbl;
-    time.textContent = `${left(state === 'idle' ? 0 : i)} ${unit}${state === 'idle' ? '' : tr ? ' kaldı' : ' left'}`;
+    const sure = `${left(state === 'idle' ? 0 : i)} ${unit}`;
+    time.textContent = state === 'idle' ? sure : m('{a} kaldı', '{a} left', sure);
     bar.style.transform = `scaleX(${state === 'idle' ? 0 : (chunks[i].c / chars).toFixed(4)})`;
   };
   const mark = (el: HTMLElement | null) => {
@@ -189,7 +190,7 @@ export function listen(): Clean {
     i = Math.max(0, Math.min(k, chunks.length - 1));
     const ch = chunks[i];
     const u = new SpeechSynthesisUtterance(ch.t);
-    u.lang = voice?.lang || (tr ? 'tr-TR' : 'en-GB');
+    u.lang = voice?.lang || (lang.slice(0, 2) === 'ar' ? 'ar-SA' : yerel());
     if (voice) u.voice = voice;
     u.rate = rate;
     u.onstart = () => { fails = 0; if (my === tok) { mark(live[ch.b]); ui(); } };

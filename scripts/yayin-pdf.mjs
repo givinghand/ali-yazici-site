@@ -19,7 +19,7 @@ await new Promise((r) => server.listen(4398, r));
 fs.mkdirSync('public/yayinlar/pdf', { recursive: true });
 const browser = await chromium.launch();
 const page = await browser.newPage({ reducedMotion: 'reduce' });
-for (const [dil, dir] of [['tr', 'yayinlar'], ['en', 'en/publications']]) {
+for (const [dil, dir] of [['tr', 'yayinlar'], ...['en', 'de', 'fr', 'es', 'ar', 'ru'].map((d) => [d, `${d}/publications`])]) {
   for (const ad of fs.readdirSync(path.join(root, dir)).filter((d) => fs.existsSync(path.join(root, dir, d, 'index.html')))) {
     await page.goto(`http://localhost:4398/${dir}/${ad}/`, { waitUntil: 'networkidle' });
     const meta = await page.evaluate(() => {

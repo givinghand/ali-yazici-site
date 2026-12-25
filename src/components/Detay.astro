@@ -1,17 +1,18 @@
 ---
+import { hece } from '../lib/hece';
 // Terim, şablon, maliyet ve endeks sayfalarının ortak iskeleti: üst sahne, içerik panosu, yan bağlantılar, SSS ve yapısal veri
 import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
 import Crumbs from './Crumbs.astro';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
-import { tt, type Lang } from '../i18n';
+import { tt, locale, type Lang } from '../i18n';
 type Link = [string, string];
-interface Props { lang: 'tr' | 'en'; title: string; description: string; h1: string; lede: string; crumbs: [string, string?][]; meta: [string, string][]; variant?: 'posts' | 'post' | 'tools' | 'tool' | 'pubs' | 'pub'; faq?: [string, string][]; ld?: object[]; yan?: { ad: string; link: Link[] }[]; image?: string }
+interface Props { lang: Lang; title: string; description: string; h1: string; lede: string; crumbs: [string, string?][]; meta: [string, string][]; variant?: 'posts' | 'post' | 'tools' | 'tool' | 'pubs' | 'pub'; faq?: [string, string][]; ld?: object[]; yan?: { ad: string; link: Link[] }[]; image?: string }
 const { lang, title, description, h1, lede, crumbs, meta, variant = 'post', faq = [], ld = [], yan = [], image } = Astro.props;
-const T = tt(lang as Lang);
+const T = tt(lang);
 const url = PUBLIC_SITE + Astro.url.pathname.replace(/\/?$/, '/');
 const graph = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'WebPage', '@id': url + '#page', url, name: title, description, inLanguage: lang === 'tr' ? 'tr-TR' : 'en-GB', isPartOf: { '@id': PUBLIC_SITE + '/#website' }, author: { '@id': PERSON_ID } },
+  { '@type': 'WebPage', '@id': url + '#page', url, name: title, description, inLanguage: locale(lang), isPartOf: { '@id': PUBLIC_SITE + '/#website' }, author: { '@id': PERSON_ID } },
   ...ld,
   ...(faq.length ? [{ '@type': 'FAQPage', '@id': url + '#sss', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
 ] };
@@ -22,7 +23,7 @@ const yanVar = yanlar.length > 0 || Astro.slots.has('yan');
   <PageStage lang={lang} variant={variant} meta={meta}>
   <header class="phead wrap">
     <Crumbs lang={lang} items={crumbs} />
-    <h1 style="font-size:clamp(34px,5.4vw,72px)">{h1}</h1>
+    <h1 style="font-size:clamp(34px,5.4vw,72px)">{hece(h1, lang)}</h1>
     <p class="lede">{lede}</p>
     <slot name="ust" />
   </header>

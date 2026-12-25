@@ -2,7 +2,7 @@
 // ATS uyumlu tek tip özgeçmiş. `npm run cv` bunu PDF'e çevirir (public/cv/*.pdf).
 // Kurallar: tek sütun, standart başlıklar, gerçek metin, görsel/ikon/tablo yok, ligatür yok.
 import { cv, EMAIL, LINKEDIN, PUBLIC_SITE, slugify } from '../../data/site';
-import { getCollection } from 'astro:content';
+import { yaziListe } from '../../lib/yazi';
 import { tools, toolText } from '../../data/tools';
 import { LANGS, loc as locL, tt, langInfo, href, projRoot, locale, type Lang } from '../../i18n';
 import plexAr from '../../assets/fonts/plex-arabic-400.woff2?url';
@@ -25,7 +25,7 @@ const loc = `${cv.location.city}, ${(cv.countries as any).TR?.[lang] || cv.locat
 const bullets = (s: string) => s.split(/(?<=[.;])(?<!(?<!\p{L})(?:Mio|Mrd|Tsd|ca|inkl|bzw|тыс|млн|млрд)\.)\s+(?=[A-ZÇĞİÖŞÜ0-9А-ЯЁ\u0600-\u06FF])/u).map((x) => x.replace(/[.;]$/, '')).filter(Boolean);
 const caseUrl = (org: string) => `${siteUrl}${projRoot(lang)}/${slugify(org)}`;
 const live = tools.filter((x) => x.status !== 'planned');
-const nPosts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/')))).length;
+const nPosts = (await yaziListe(lang)).length;
 const toolsUrl = `${siteUrl}${href('/araclar', lang)}`, postsUrl = `${siteUrl}${href('/yazilar', lang)}`;
 // PDF bilgileri ve alt bilgi (make-pdf.mjs okur)
 const kws = [...new Set([...t.skills.flatMap((g: any) => g.items), ...t.experience.flatMap((e: any) => e.tags)])];

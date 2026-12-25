@@ -1,0 +1,181 @@
+asmolen-doseme: Bovedilla ; Nervio de hormigón ; Capa de compresión ; Encofrado ; Forjado de nervios con bovedillas
+otopark-olculeri: Accesible 3,50 m ; Pasillo: dos sentidos 6,00 m ; Medidas de aparcamiento
+arsa-cesitleri: Solar residencial ; Solar industrial ; Solar comercial ; Campo (sin plan) ; Tipos de solar
+akli-meleke-raporu: Informe médico ; Hospital ; examen médico ; Registro / notario ; día del trámite ; La edad sola no es motivo para pedirlo ; Informe de capacidad mental
+yapi-nizami: Aislada ; abierta por cuatro lados ; Entre medianeras ; toca al vecino ; En bloque ; un volumen, lados libres ; Tipologías de edificación
+alci: Muro de ladrillo ; Yeso de base 1–2 cm ; Yeso fino 1–2 mm ; Imprimación y pintura ; Llana ; Cubo de yeso ; Capas del yeso
+temel: Zapata aislada ; Zapata corrida ; Losa ; Tipos de cimentación
+surekli-temel: Pilar ; Viga de cimentación ; Zapata ; Zapata corrida
+somel: Parrilla inferior ; Hormigón de limpieza ; Ancho de zapata ; Zapata aislada
+radye-temel: Pilares ; Losa única
+kazik-temel: Encepado ; Suelo blando ; Estrato firme ; Rozamiento|del fuste ; Resistencia en punta ; Cimentación por pilotes
+evin-temeli: Estudio geotécnico ; clase de suelo ; Replanteo ; estacas de esquina ; Excavación ; cota de proyecto ; Impermeabilización ; envolvente ; Armadura ; y esperas ; Hormigón ; de una vez ; Curado ; al menos 7 días ; Cimentación de una casa por pasos
+blokaj: Solera de hormigón ; Impermeabilización ; Encachado 15–20 cm ; Suelo compactado ; Encachado
+grobeton: Hormigón de limpieza 10 cm ; Armadura de cimentación ; Separador
+barbakan: Mechinal ; Filtro de grava ; Geotextil ; Relleno ; Agua que sale
+kohezyon: Arena: c ≈ 0 ; Arcilla: c > 0 ; Se desmorona en talud ; Aguanta vertical ; Cohesión
+konsolidasyon: Día de la carga ; Meses o años después ; Asiento ; El agua sale ; Consolidación
+zemin-etudu: Máquina de sondeo ; Nivel freático ; Arcilla ; Roca, grava densa ; Muestra
+istinat-duvari: Empuje de tierras ; Alzado del muro ; Tacón ; Lado del relleno ; Muro de contención
+iksa: Pilote de pantalla ; Anclaje ; Bulbo ; Excavación ; Entibación
+jet-grout: Varilla giratoria ; Inyección|300–500 bar ; Columna de|suelo-cemento ; Grupo bajo zapata ; Jet grouting
+zemin-tasima-gucu: Carga del edificio ; Reacción del suelo ; Superficie de rotura ; Levantamiento ; Capacidad portante del suelo
+sivilasma: Antes del sismo ; Durante el sismo ; Presión de agua ; Licuefacción del suelo
+kompaksiyon: Capa compactada ; Capa suelta ; Compactación
+hafriyat: Profundidad ; Talud ; Fondo ; En banco 100 m³|en camión ≈ 125 m³ ; Excavación
+drenaj: Tubo de drenaje ; Sótano ; Drenaje de cimentación
+reglaj: Antes de nivelar ; Cota de rasante ± 2–3 cm ; Cuchilla de la niveladora ; Refino
+bohcalama: Protección ; Sótano seco ; Losa ; Impermeabilización envolvente
+beton: Grava 39 % ; Arena 31 % ; Cemento 11 % ; Agua 17 % ; Aire 2 % ; Proporciones aproximadas en volumen ; ¿De qué está hecho el hormigón?
+beton-kusurlari: Coquera ; Fisura de retracción ; Junta fría ; Armadura vista ; Busque la causa antes de reparar ; Defectos del hormigón
+segregasyon: Hormigón uniforme ; Hormigón segregado ; Mortero, agua ; Árido grueso ; Segregación
+beton-katki-maddesi: Plastificante ; fluido con poca agua ; Retardante ; calor, trayecto largo ; Acelerante ; frío, desencofrado temprano ; Aireante ; hielo y deshielo ; Hidrófugo ; sótano, depósito, piscina ; Aditivos del hormigón
+beton-dokumu: 1,5 m como máximo ; Manguera de bomba ; Vibrador ; Capa 30–50 cm ; Vertido del hormigón
+beton-sinifi: Clase ; Cilindro (MPa) ; Cubo (MPa) ; Mínimo en la norma sísmica turca: C25 ; Clases de hormigón
+slump: Asiento ; Cono ; Hormigón fresco ; Ensayo de asiento
+vibrator: 10 cm en la capa inferior ; Radio de acción ; Capa nueva ; Capa inferior ; Vibrado del hormigón
+karot: Evite la armadura ; Máquina de testigos ; Diámetro 10 cm ; Ensayo a compresión ; Testigo de hormigón
+hazir-beton: ALBARÁN ; C30/37 · S4 · Dmax 22|No añadir agua ; Tambor giratorio ; Carga → vertido: unas 2 horas ; Hormigón preparado
+cimento: Cemento ; fragua con agua ; Cal ; endurece al aire ; Yeso ; fragua rápido ; Ceniza volante, escoria ; trabajan con el cemento ; Cemento y conglomerantes
+portland-cimento: Caliza + arcilla ; cantera ; Horno rotatorio ; Clínker ; + 3–5 % yeso ; Molino ; Horno rotatorio: inclinado, gira despacio ; Fabricación del cemento Portland
+hidratasyon-isisi: Mucho CEM I ; Bajo calor, con adiciones ; Temperatura del aire ; Día 1–3 ; Día 14 ; Temperatura ; Calor de hidratación
+durabilite: Cloruros, sal ; Dióxido de carbono ; Agua con sulfatos ; Hielo y deshielo ; Abrasión ; Primera defensa: hormigón denso y recubrimiento ; Durabilidad
+kalip-sokme-suresi: Costados de pilar y muro ; 1–3 días ; Costados de viga ; 2–3 días ; Fondo de losa ; 8–10 días ; Fondo de viga ; 10–14 días ; Puntales ; 21–28 días ; Aproximado, a 15–20 °C y cemento común|Deciden la resistencia y el proyectista ; Plazos de desencofrado
+tunel-kalip: Losa ; Muro ; Encofrado túnel de acero ; Encofrado túnel
+donati: Barras inferiores: tracción ; Barras superiores ; Estribo: cortante
+insaat-demiri: S220 liso ; Corrugas: agarran el hormigón ; Número = límite elástico (MPa), C = alta ductilidad ; Acero para hormigón
+bindirme-boyu: Longitud de solape l₀ ; Unos 35–50 × diámetro con C30, B420C|56–80 cm para Ø16 ; Barra 1 ; Barra 2 ; Estribos más juntos ; Longitud de solape
+etriye: Gancho a 135° ; Zona densa ; Zona central ; Estribo
+ciroz: Horquilla ; Barra vertical ; Separación a ≤ 25 × diámetro del estribo
+pilye: Doblado a 45° ; Arriba en el apoyo ; Abajo en el vano ; Barra inferior recta ; Barra levantada
+sapo: Barra superior extra ; Barra de montaje ; ~1/4 del vano ; Diagrama de momentos ; Refuerzo sobre apoyo
+filiz: Longitud de solape ; Espera ; Patilla en ángulo recto ; Cimentación ; Esperas de pilar
+celik-hasir: Nudo soldado ; Malla 15 × 15 cm ; Malla electrosoldada
+demir-agirlik-tablosu: Diámetro ; kg/m = diámetro² (mm) ÷ 162 ; Tabla de peso del acero
+demir-hesabi: Cantidad ; 4 barras ; Longitud ; Total ; Viga 6,00 m ; Cálculo de ferralla
+ardgerme-ongerme: Pretensado: se tensa el cordón y luego se hormigona ; Postesado: endurece el hormigón y se tensa el cordón en la vaina ; Vaina ; Pretensado y postesado
+akma-dayanimi: Límite: 420 o 500 MPa ; Resistencia a tracción ; Rotura ; Elástico ; Deformación ; Tensión ; Límite elástico del acero
+cekme-dayanimi: Resistencia a tracción (tensión máxima) ; Límite elástico
+tesviye-betonu: Nivel láser ; Acabado ; Nivelación 4–5 cm ; Losa de hormigón ; Hormigón de nivelación
+sap: Recrecido 5–6 cm ; Aislamiento térmico y acústico ; Banda perimetral ; Regla ; Recrecido
+ankraj: Perno embebido ; Anclaje mecánico ; Anclaje químico ; Epoxi ; Tipos de anclaje
+dilatasyon: Tapajuntas metálico ; Junta: vacía o relleno compresible ; Junta de dilatación
+aks: Pilar C–2 ; Eje
+kolon: Pilar: al menos 30 × 30 cm ; Carga
+kolon-yerlesimi: En una malla, pórtico continuo ; Fuera de malla, viga quebrada ; El pilar debe seguir en el mismo sitio arriba ; Distribución de pilares en planta
+kiris: Viga: al menos 25 × 30 cm ; Carga del forjado ; Viga
+saplama-kiris: Viga secundaria ; Viga principal ; Aquí estribos de suspensión
+perde-beton: Pantalla: largo ≥ 6 × espesor ; Fuerza sísmica ; Pantalla de hormigón
+doseme: Una dirección: largo/corto > 2 ; Dos direcciones: largo/corto ≤ 2 ; Losa
+kaset-doseme: Nervios en dos direcciones ; Casetón ; Gran vano, pocos pilares ; Forjado reticular
+mantar-doseme: Ábaco ; Punzonamiento ; Techo plano, sin vigas ; Losa plana
+doseme-maliyet-farki: Hormigón m³/m² ; Acero kg/m² ; Encofrado ; Vigas y losa ; Mucho ; Poco ; Reticular ; Especial ; Losa plana ; Mínimo ; Primera comparación en vivienda con vanos medios|Decida con las mediciones del proyecto ; Consumo según el tipo de forjado
+hatil: Zuncho horizontal ; Zuncho de muro
+lento: Dintel ; Apoyo ≥ 20 cm ; Carga del muro ; Puerta
+karkas-yapi: Forjado, viga ; Muro de relleno ; Estructura de pórticos
+kargir-yapi: Muro de carga ; Carga de cubierta y forjado ; Edificio de fábrica
+celik-yapi: Pilar de acero ; Arriostramiento ; Placa base ; Cercha ; Estructura de acero
+prefabrik-yapi: Viga prefabricada ; Pilar prefabricado ; Zapata de cáliz ; Grúa ; Edificio prefabricado
+konsol: Armadura principal arriba ; Longitud del vuelo ; Flecha ; Voladizo
+yapi-elemanlari: Muro ; Escalera ; Cubierta ; Elementos del edificio
+statik: Cargas (q) ; Reacción A ; Reacción B ; ΣF = 0   ΣM = 0 ; Estática
+struktur: Pórtico ; Muros de carga ; Colgante ; Cáscara ; Sistemas estructurales
+mukavemet: Tracción ; Compresión ; Flexión ; Cortante ; Tensión = fuerza ÷ área ; Resistencia de materiales
+elastisite-modulu: Acero ≈ 200.000 MPa ; Madera ≈ 11.000 MPa ; E = pendiente ; Deformación ; Pendientes esquemáticas ; Módulo de elasticidad
+suneklik: Frágil: rompe de golpe ; Dúctil: cede y avisa ; Absorción de energía ; Desplazamiento ; Ductilidad
+periyot: Periodo corto ; Periodo largo ; Periodo: tiempo de una oscilación completa ; Periodo del edificio
+modal-analiz: Modo 1 ; Modo 2 ; Modo 3 ; La respuesta total combina los modos ; Análisis modal
+lineer-nonlineer-analiz: Lineal: la recta no se dobla ; No lineal: un elemento cede, la carga se reparte ; Primera plastificación ; Carga lateral ; Análisis lineal y no lineal
+esdeger-deprem-yuku: Cortante basal Vt ; W: peso del|edificio ; Carga sísmica equivalente
+rijit-diyafram: Rígido: se mueve como una pieza ; Semirrígido: el centro se curva ; Con huecos grandes no vale la hipótesis rígida ; Diafragma rígido y semirrígido
+zayif-kat: Planta con poca|área resistente ; Plantas con muros ; Sismo ; ηc = A inferior ÷ A superior < 0,80 ; Planta débil
+yumusak-kat: Planta alta ; Deriva ; Rotura de|pilares ; Planta blanda
+kisa-kolon: Altura corta ; Altura del pilar en proyecto ; Medio muro ; Grieta de cortante ; Pilar corto
+burulma-duzensizligi: Centro de rigidez ; Centro|de masa ; La esquina lejana|se mueve más ; Irregularidad por torsión
+deprem-izolatoru: Aislador ; Terreno ; El edificio se mueve casi como una pieza ; Aislador sísmico
+guclendirme: Recrecido de pilar ; Pantalla nueva ; Fibra de carbono ; Formas de reforzar un edificio
+tugla-ve-gazbeton: Ladrillo 19 × 19 × 13,5 ; ≈ 3–4 kg, ≈ 25 por m² ; Bloque celular 60 × 25 × 20 ; ≈ 14–18 kg, ≈ 6,7 por m² ; Ladrillo y hormigón celular
+tugla-mi-gazbeton-mi: Criterio ; Ladrillo ; Celular ; Aislamiento térmico ; Medio ; Mejor ; Peso del muro ; Más pesado ; Más ligero ; Rapidez ; Más rápido ; Aislamiento acústico ; Bien con enlucido ; Pide espesor ; Fijaciones, golpes ; Más resistente ; Tacos especiales ; Corte y rozas ; Difícil ; Fácil ; Decida por el coste del m² terminado, no por pieza ; ¿Ladrillo u hormigón celular?
+siva: Capa de agarre ; Base 2 cm ; Acabado 5–8 mm ; Maestra ; Enlucido
+alcipan: Lana mineral ; Placa 12,5 mm ; Montante C ; Tabique de placa de yeso
+asma-tavan: Conducto de aire ; Tirante ; Panel de techo ; Cámara 20–60 cm ; Luminaria ; Falso techo
+cati: Dos aguas ; Cuatro aguas ; Un agua ; Cubierta plana ; Ejemplo: 33 % = 33 cm de subida por metro ; Tipos de cubierta
+parapet: Albardilla ; Peto ; Subida 20 cm ; Losa de terraza
+sacak: Vuelo ; Canalón ; Bajante ; Cobertura ; Alero
+denizlik: Goterón ; Pendiente 2–5 % hacia fuera ; Ventana ; Interior ; Alféizar
+harpusta: Vuelo 3–5 cm
+sove: Recercado lateral ; Recercado superior ; Inferior, alféizar ; Recercado de ventana
+karolaj: Cortes iguales en los dos bordes ; Tira fina en un borde ; Regla: ningún corte menor de media baldosa ; Despiece de baldosas
+riht: Contrahuella: 16–18 cm ; Huella ≥ 27 cm ; 2 × contrahuella + huella|= 60–64 cm ; Contrahuella
+merdiven-hesabi: Planta 306 cm ; 306 ÷ 17 = 18 contrahuellas|2 × 17 + 29 = 63 cm ; Longitud del tramo ; Cálculo de escalera
+subasman: Zócalo ; Nivel de planta baja ; Terreno natural
+saft: Patinillo ; Desagüe ; Agua limpia ; Electricidad
+tefris: Paso ≥ 80 cm ; Sofá ; Mesa de comedor ; Mueble de TV ; La puerta al abrir no debe chocar con nada ; Plano de amueblamiento
+oda-olculeri: Salón ; ≥ 12 m², ancho mín. 3,00 ; Dormitorio ; ≥ 9 m², mín. 2,50 ; Cocina ; Baño ; Aseo ; Mínimos|medida neta ; Con comodidad: salón 20 m², dormitorio más de 12 m² ; Medidas de habitaciones
+ideal-daire-m2: 1+1: 1–2 personas ; 2+1: 2–3 personas ; 3+1: 4 personas ; 4+1: 5 o más ; Superficie útil. La construida suele ser un 15–30 % mayor ; Superficie ideal del piso en m²
+kalorifer-yeri: Radiador bajo la ventana ; Vidrio frío ; El aire caliente sube ; Posición del radiador
+giydirme-cephe: Panel de vidrio ; Canto del forjado ; Lleva su propio peso, no el del edificio ; Muro cortina
+tretuvar: Acera ; Bordillo ; Calzada ; Pendiente del 2 % del edificio a la calle
+menfez: Alcantarilla de cajón ; Paso del agua ; Calzada ; Alcantarilla
+foseptik: Lodo ; Cámara de decantación ; Agua|clara ; Tapa de registro ; Fosa séptica
+surme-izolasyon: Capa 1 ; Capa 2:|cruzada ; Media caña y malla ; Impermeabilización líquida
+su-yalitimi: Baño, balcón ; Muro de sótano ; Bajo la cimentación
+mantolama: Adhesivo ; Panel aislante ; Malla y mortero ; Acabado ; Fijación ; Exte-|rior ; Capas del aislamiento exterior
+rutubet: Humedad del suelo ; Lluvia ; Vapor interior ; Moho ; Origen de la humedad
+terleme: Aire caliente y húmedo ; Agua condensada ; 20 °C y 60 % de humedad → condensa bajo 12 °C ; Vapor ; Condensación en edificios
+ada-pafta-parsel: CALLE ; Hoja ; Manzana ; Parcela ; Manzana 124|parcela 7 ; Manzana, hoja, parcela
+imarli-imarsiz-arsa: Solar con plan ; calle, servicios, derecho a construir ; Suelo sin plan ; derecho limitado ; Suelo con plan y sin plan
+imar-durumu: SITUACIÓN URBANÍSTICA ; Manzana / parcela: 124 / 7 ; Uso: vivienda ; Tipo: aislada ; TAKS: 0,30 ; KAKS (índice): 1,20 ; Altura máx.: 12,50 m ; Frente: 5 m ; Lateral: 3 m ; Área edificable ; Frente a calle ; Certificado de situación urbanística
+emsal: Huella: 300 m² ; 4 plantas: 1.200 m² ; Solar: 1.000 m² ; TAKS = 0,30|KAKS = 1,20 ; Edificabilidad y ocupación
+cekme-mesafesi: Frente 5 m ; Lateral 3 m ; Fondo 3 m ; Edificio ; Más de 4 plantas:|lateral y fondo|+0,50 m por planta ; Retranqueo
+gabari: Altura límite (Yençok) ; Altura máxima del edificio
+ifraz-tevhid: İfraz: dividir ; Tevhid: unir ; División y agrupación
+arsa-duzenlemesi: Parcelas catastrales ; Solares ; Parque ; Cesión pública (DOP) máx. 45 % ; Reparcelación (artículo 18)
+irtifak-intifa-oturma: Servidumbre ; Paso, tubos,|cables ; Usufructo ; Lo usa y|cobra renta ; Habitación ; Solo puede|vivir allí ; Los tres se inscriben; mírelo antes de comprar ; Servidumbre, usufructo, habitación
+roperli-kroki: Transformador ; Poste ; Parcela 7 ; Cotas rojas: distancia a la referencia (m) ; Croquis de referencia
+aplikasyon: Estaca de esquina ; Estación total ; El linde registrado se marca en el terreno
+lihkab: Solicitud ; escritura, identidad ; Tasa ; tarifa anual ; Terreno ; medición ; Revisión ; catastro ; Vaya a un LİHKAB ; Replanteo|Cambio de tipo|Unión, servidumbre|Localizar una unidad ; Vaya al registro ; Venta, donación|Hipoteca|Alta de unidades ; LİHKAB
+muvafakatname: CARTA DE CONSENTIMIENTO ; ¿Quién consiente? ; ¿A quién? ; Manzana, parcela, unidad ; ¿Para qué trabajo? ; Plazo, límites ; Fecha, firma ; Notario ; Propietario ; da su consentimiento ; Constructor ; lo recibe ; Alcance|limitado ; Carta de consentimiento
+kat-irtifaki: ESCRITURA ; Tipo: solar ; Kat irtifakı ; Cuota de suelo: 120/1200 ; Unidad n.º: 5 ; Edificio sin terminar ; Escritura antes de la ocupación ; Derecho en construcción
+kat-mulkiyeti: Tipo: vivienda ; Kat mülkiyeti ; Terminado y con licencia ; Escritura tras la ocupación ; Propiedad horizontal
+kat-karsiligi: Dueño del suelo ; aporta el solar ; Constructor ; edifica ; Reparto de ejemplo: 50 % – 50 % ; Planta, orientación y entrega van en el contrato ; Permuta de solar por pisos
+hisseli-tapu: Es una cuota, no un lugar ; La escritura no dice|qué parte es de quién ; Al vender una cuota ; los demás tienen|preferencia ; Una parcela, tres dueños ; Escritura compartida
+yapi-ruhsati: Situación ; urbanística ; Suelo ; y proyectos ; Control ; contrato ; Tasas ; y aprobación ; Licencia ; obra ; Año 2: inicio límite ; Año 5: fin ; Pida la renovación antes de que caduque ; Licencia de obra
+iskan: Antes ; Según el|proyecto|Ascensor registrado|Certificado energético|Seg. social, tasas|Informe de|control ; Después ; Contratos de luz,|agua y gas|Prop. horizontal|Crédito, venta|Uso legal ; Licencia de ocupación (iskân)
+iskan-sorgulama: Buscar ; Provincia, distrito ; Barrio, calle ; Número ; Ver documento ; e-Devlet / ayuntamiento ; buscar por dirección ; Archivo municipal ; expediente de licencia ; Registro ; ¿kat mülkiyeti o irtifakı? ; Consulta de la licencia de ocupación
+yapi-denetim: Control técnico ; empresa ; Propietario ; paga el servicio ; Ayuntamiento ; licencia, aprobación ; Obra ; constructor, jefe ; Revisa encofrado,|acero y hormigón ; La empresa se asigna|electrónicamente ; Muestra de hormigón|al laboratorio
+denetci-belgesi: Colegio ; arquitecto, ingeniero ; 5 años ; trabajo real ; dirección ; Certificado ; vale 5 años ; Proyecto y ejecución ; 3 de los años deben|ser de proyecto ; Ejecución ; control|en obra ; Certificado de inspector
+sim-belgesi: CERTIFICADO SİM ; Autónomo ; Ingeniero civil ; N.º de colegiado ; Validez ; İMO ; solicitud|revisión ; Autoriza ; proyectos propios|de estructura ; No hace falta para un ingeniero de obra asalariado ; Certificado SİM
+muteahhitlik-belgesi: Crece el tamaño de obra permitido ; Compruebe el número de autorización en cada obra ; Grupos de la licencia de constructor
+kentsel-donusum: Evaluación ; del riesgo ; Recurso ; 15 días ; Decisión ; 50 % + 1 cuota ; Desalojo ; máx. 90 días ; Demolición ; con licencia ; Edificio nuevo ; y ocupación ; Cuentan las cuotas de suelo, no las personas ; Pasos de la renovación urbana
+mimari-tadilat-projesi: Estado actual ; Proyecto de reforma ; Rojo: demolido   Verde: muro nuevo ; Proyecto de reforma (arquitectura)
+tadilat-izni: Sin permiso ; Con permiso ; Pintura ; Enlucido, acabados ; Ventanas nuevas ; Reparar tubos ; Cambiar baldosas ; Pilar, viga, pantalla ; Cerrar un balcón ; Unir pisos ; Habitación en cubierta ; Cambio de uso ; En zonas comunes hace falta también el acuerdo de los dueños ; ¿Cuándo hace falta permiso?
+ev-tadilati: Demolición ; escombro ; Instalaciones ; agua, luz ; Enlucido ; pared, techo ; tiempo de secado ; Baldosas ; zonas húmedas ; Pintura ; dos primeras manos ; Parqué, puertas ; al final ; Última mano ; y limpieza ; Acaba lo húmedo, empieza lo seco ; Orden de una reforma
+brut-net-metrekare: Útil ; Construida: de fuera a fuera ; Muros ; Balcón ; Útil 100 m²|Construida ≈ 118 m² ; Superficie construida y útil
+toplam-insaat-alani: Planta baja ; Planta 2 ; Planta 1 ; Ático ; Total 1.390 m² ; Superficie total construida
+vaziyet-plani: Aparcamiento ; Linde del solar ; Escala 1:200 ; Plano de situación
+uygulama-ve-kesin-proje: Anteproyecto ; idea y superficies ; Proyecto básico ; decisiones de licencia ; Ejecución ; medidas de obra ; Anteproyecto, básico y ejecución
+olcek: Fachada real de 10 m ; Escala
+metretul: Rodapié: solo cuenta el largo ; ml: longitud ; rodapié, alféizar, barandilla ; m²: largo × ancho ; baldosa, enlucido, pintura ; Metro lineal
+metrekup-hesabi: Largo 10,00 m ; Ancho 6,00 m ; Espesor|0,15 m ; Cálculo de metros cúbicos
+insaat-m2-hesabi: Hueco: se resta ; A 105,60 + B 29,68 − hueco 4,00 = 131,28 m² ; Superficie de un edificio
+insaat-yuzdesi: Grupo ; Peso ; Hecho ; Suma ; Estructura ; Muros, enlucido ; Acabados ; Terminado 59,4 % ; Pesos de ejemplo; use los del contrato ; Porcentaje de avance de obra
+minha: Bruto 16,80|− 1,44|− 2,20 ; Neto 13,16 m² ; La partida dice si se descuentan los huecos pequeños ; Descuento de huecos
+kot-farki: +3,00 entrada ; ±0,00 calle ; Talud o muro de contención ; Diferencia de cota
+nivo: Espalda 1,85 ; Frente 0,95 ; Nivel ; Cota conocida ; Cota buscada ; Medir alturas con nivel
+nivelman: BM 1 ; Punto nuevo ; Vuelve al inicio para hallar el error de cierre ; Sentido del recorrido ; Nivelación
+total-station: Prisma ; Distancia ; Ángulo vertical ; Ángulo + distancia = coordenadas X, Y, Z
+adam-saat: horas-hombre ; 5 personas ; 8 horas ; Si ese día se hicieron 80 m² de muro ; 40 ÷ 80 = 0,50 horas-hombre / m² ; Cálculo de horas-hombre
+eskalasyon: Mes 0 ; Mes 3 ; Mes 6 ; Mes 9 ; Mes 12 ; Mes 15 ; Naranja: revisión|Gris: precio del contrato ; El índice empieza en 100; la subida es la revisión ; Revisión de precios
+ilk-insaat: 9600 a. C. ; Göbeklitepe ; pilares de piedra ; 7000 a. C. ; Çatalhöyük ; casas de adobe ; 2600 a. C. ; Egipto ; pirámide de piedra ; 126 d. C. ; Roma ; cúpula de hormigón ; desde 1880 ; Hasta hoy ; hormigón, acero ; Fechas aproximadas ; De los primeros edificios a hoy
+insaat-oncesi: Urbanismo, replanteo ; Arquitectura, estructura, instalaciones ; Mediciones, presupuesto ; Ofertas de subcontratas ; Implantación ; Ejemplo de 12 semanas ; Antes de empezar la obra
+insaat-mevsimi: Cimentación en primavera, cubierta antes de la lluvia ; Orden de ejemplo para una casa pequeña ; ¿En qué época empezar?
+insaat-programlari: Tarea ; Programas habituales ; Dibujo ; AutoCAD, ZWCAD ; Modelo, BIM ; Revit, ArchiCAD ; Cálculo de hormigón ; ideCAD, Sta4CAD, ProtaStructure ; Análisis general ; SAP2000, ETABS ; Acero ; Tekla Structures ; Planificación ; Primavera P6, MS Project ; Mediciones, certificaciones ; Excel, Oska, AMP ; Programas usados en construcción
+iskele: Montante ; Plataforma ; Anclaje a muro ; Placa base ; Andamio
+kule-vinc: Radio 30 m ; Contrapeso ; Pluma ; Torre ; Menos capacidad|en la punta ; Grúa torre
+metraj: Salón 24,00 m² ; Partida ; Cantidad ; Parqué ; Rodapié ; 19,00 m ; Perímetro 20,00 − puerta 1,00 = 19,00 m|Muro 20 × 2,80 − puerta y ventana 4,20 = 51,80 m² ; Medición de obra
+pursantaj: Mecánica ; Muros y enlucido 14 % × 50 % hecho = 7 % ; 5.600.000 TL en un contrato de 80.000.000 ; Pesos de pago
+yesil-defter: Partida ; Anterior ; Periodo ; Hormigón C30 ; El periodo viene del acta de medición; el total va a la certificación ; Libro de mediciones
+atasman: ACTA n.º 14 ; Bloque B, planta 2|Eje: C / 3–4|16,80 − 2,20|= 14,60 m² ; Contratista ; Acta de medición
+taseron: Propiedad ; cliente ; Contratista principal ; contratista ; Encofrado, acero ; subcontratista ; Contrato principal ; Subcontrato ; Ante la propiedad responde el contratista principal ; Subcontratista
+imalat-projesi: IPE 300 ; Soldadura a = 6 ; Plano de taller ; No fabrique sin un plano de taller aprobado ; Planos de taller

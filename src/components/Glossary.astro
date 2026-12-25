@@ -2,60 +2,61 @@
 import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
 import { TERMS, GROUPS, ORNEK } from '../data/sozluk';
-import { tools } from '../data/tools';
-import { TERIM_EN } from '../data/adresler';
-import { enSlug } from '../data/enslugs';
+import { terimDil, bolumAd } from '../data/terim/dil';
+import { GENEL_GRUP } from '../data/genel';
+import { genelDil, grupAd } from '../data/genel/dil';
+import { tools, toolText } from '../data/tools';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
-import { tt, href, type Lang } from '../i18n';
+import { tt, href, locale, type Lang } from '../i18n';
+import { cizimYol } from '../lib/cizim';
 import { sade } from '../lib/ara';
-import { GENEL, GENEL_GRUP } from '../data/genel';
+import { hece } from '../lib/hece';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
-const T = tt(lang), tr = lang === 'tr', k = tr ? 'tr' : 'en';
-const page = PUBLIC_SITE + (tr ? '/sozluk/' : '/en/glossary/');
-const postUrl = (s: string) => (tr ? `/yazilar/${s}` : `/en/posts/${enSlug(s)}`);
-const toolName = (s: string) => tools.find((x) => x.slug === s)?.[k].name || s;
-const sorted = (g: string) => TERMS.filter((t) => t.g === g).sort((a, b) => a[k][0].localeCompare(b[k][0], tr ? 'tr' : 'en'));
-const yol = (id: string) => (tr ? `/sozluk/${id}` : `/en/glossary/${TERIM_EN[id]}`);
-// Türkçe sözlük genel inşaat terimlerini de taşır
-const gen = tr ? GENEL : [], gg = tr ? GENEL_GRUP : [];
-const toplam = TERMS.length + gen.length;
-const gruplar = [...gg.map((g) => ({ id: g.id, ad: g.tr, n: gen.filter((x) => x.g === g.id).length })), ...GROUPS.map((g) => ({ id: g.id, ad: g[k], n: sorted(g.id).length }))];
-const gAd = (id: string) => gen.find((x) => x.id === id)?.ad || TERMS.find((x) => x.id === id)!.tr[0].split(' (')[0];
-const AD = T('İnşaat sözlüğü', 'Construction management glossary');
-const ld = { '@context': 'https://schema.org', '@type': 'DefinedTermSet', '@id': page + '#set', name: AD, url: page, inLanguage: tr ? 'tr-TR' : 'en-GB', author: { '@id': PERSON_ID },
-  hasDefinedTerm: TERMS.map((t) => ({ '@type': 'DefinedTerm', '@id': page + '#' + t.id, name: t[k][0], description: t[k][1], url: PUBLIC_SITE + yol(t.id) + '/', inDefinedTermSet: page + '#set' })).concat(gen.map((t) => ({ '@type': 'DefinedTerm', '@id': page + '#' + t.id, name: t.ad, description: t.tan, url: PUBLIC_SITE + yol(t.id) + '/', inDefinedTermSet: page + '#set' }))) };
+const T = tt(lang), tr = lang === 'tr', kok = href('/sozluk', lang), page = PUBLIC_SITE + kok + '/';
+const yol = (id: string) => href(`/sozluk/${id}`, lang);
+const terim = terimDil(lang), gen = genelDil(lang), toplam = terim.length + gen.length;
+const sirala = <T extends { g: string; ad: string }>(l: T[], g: string) => l.filter((t) => t.g === g).sort((a, b) => a.ad.localeCompare(b.ad, lang));
+const gruplar = [...GENEL_GRUP.map((g) => ({ id: g.id, ad: grupAd(g.id, lang), n: gen.filter((x) => x.g === g.id).length })), ...GROUPS.map((g) => ({ id: g.id, ad: bolumAd(g.id, lang), n: terim.filter((x) => x.g === g.id).length }))];
+const gAd = (id: string) => (gen.find((x) => x.id === id) || terim.find((x) => x.id === id)!).ad.split(' (')[0];
+// Arama, terimin Türkçe ve İngilizce adını da tanır
+const adlar = (id: string) => { const t = TERMS.find((x) => x.id === id)!; return `${t.tr[0]} ${t.en[0]}`; };
+const trAd = new Map(genelDil('tr').map((x) => [x.id, x.ad]));
+const AD = T('İnşaat sözlüğü', 'Construction glossary');
+const ld = { '@context': 'https://schema.org', '@type': 'DefinedTermSet', '@id': page + '#set', name: AD, url: page, inLanguage: locale(lang), author: { '@id': PERSON_ID },
+  hasDefinedTerm: [...terim, ...gen].map((t) => ({ '@type': 'DefinedTerm', '@id': page + '#' + t.id, name: t.ad, description: t.tan, url: PUBLIC_SITE + yol(t.id) + '/', inDefinedTermSet: page + '#set' })) };
 // Tanımda adı geçen diğer terimler (en çok üç): adın parantezden önceki kısmı aranır
-const ad = (t: any) => sade(t[k][0].split(' (')[0]);
-const ilgili = (t: any) => { const d = sade(t[k][1]); return TERMS.filter((o) => o.id !== t.id && ad(o).length > 3 && !ad(t).includes(ad(o)) && new RegExp('(^|[^a-z0-9])' + ad(o).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(d)).slice(0, 3); };
+const ad = (t: { ad: string }) => sade(t.ad.split(' (')[0]);
+const ilgili = (t: (typeof terim)[number]) => { const d = sade(t.tan); return terim.filter((o) => o.id !== t.id && ad(o).length > 3 && !ad(t).includes(ad(o)) && new RegExp('(^|[^\\p{L}\\d])' + ad(o).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'u').test(d)).slice(0, 3); };
+const toolAd = (s: string) => toolText(tools.find((x) => x.slug === s)!, lang).name;
 ---
-<Base lang={lang} title={tr ? 'İnşaat sözlüğü: çizimli terimler ve püf noktaları' : AD} description={T(`Temelden iskâna ${toplam} inşaat terimi: anlamı, çizimi, hesap örneği ve şantiyeden püf noktası.`, `Find the meaning of ${TERMS.length} construction terms, their Turkish equivalents and an example of how each is used on site.`)} darkTop>
+<Base lang={lang} title={T('İnşaat sözlüğü: çizimli terimler ve püf noktaları', 'Construction glossary with drawings and site tips')} description={T(`Temelden iskâna ${toplam} inşaat terimi: anlamı, çizimi, hesap örneği ve şantiyeden püf noktası.`, 'Construction terms from foundation to occupancy permit: meaning, drawing, worked example and a tip from site.')} darkTop>
   <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'D-100'], [T('Tür', 'Type'), T('Sözlük', 'Glossary')], [T('Terim', 'Terms'), String(toplam)], [T('Bölüm', 'Sections'), String(gruplar.length)]]}>
   <header class="phead wrap">
     <p class="kicker">{T('Sözlük', 'Glossary')}</p>
-    <h1>{T('İnşaat sözlüğü', 'Construction terms in Turkish and English')}</h1>
-    <p class="lede">{T('Aradığınız terimi yazın. Her sayfada anlamını, örneğini, sık yapılan hatayı ve şantiyede işinize yarayacak bir püf noktasını bulursunuz.', 'Look up a construction term, its Turkish equivalent and an example of how it is used on site.')} <a class="link" href={href('/rehber', lang)}>{T('Rehbere dön', 'Back to the guide')}</a></p>
+    <h1 style="font-size:clamp(34px,5.4vw,72px)">{AD}</h1>
+    <p class="lede">{T('Aradığınız terimi yazın. Her sayfada anlamını, örneğini, sık yapılan hatayı ve şantiyede işinize yarayacak bir püf noktasını bulursunuz.', 'Type the term you are looking for. Each page gives its meaning, an example, a common mistake and a tip you can use on site.')} <a class="link" href={href('/rehber', lang)}>{T('Rehbere dön', 'Back to the guide')}</a></p>
   </header>
   </PageStage>
   <section class="wrap gl" style="padding-bottom:clamp(64px,8vw,120px)">
-    <label class="psearch gl-ara"><span class="sr">{T('Sözlükte ara', 'Search the glossary')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#terms" placeholder={T('Terim ara: radye, emsal, hakediş…', 'Search terms: payment, RFI, WBS…')} autocomplete="off" /></label>
-    <div class="ara-durum" data-for="#terms" data-birim={T('terim', 'terms')} data-birim1="term"><b role="status">{T(`Toplam ${toplam} terim`, `All ${TERMS.length} terms`)}</b><button type="button" data-is="konu" hidden>{T('Tüm konularda ara', 'Search all topics')}</button><button type="button" data-is="sil" hidden>{T('Aramayı temizle', 'Clear search')}</button></div>
+    <label class="psearch gl-ara"><span class="sr">{T('Sözlükte ara', 'Search the glossary')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#terms" placeholder={T('Terim ara: radye, emsal, hakediş…', 'Search terms: raft, beam, RFI…')} autocomplete="off" /></label>
+    <div class="ara-durum" data-for="#terms" data-birim={T('terim', 'terms')} data-birim1={T('terim', 'term')}><b role="status">{T(`Toplam ${toplam} terim`, `All ${toplam} terms`)}</b><button type="button" data-is="konu" hidden>{T('Tüm konularda ara', 'Search all topics')}</button><button type="button" data-is="sil" hidden>{T('Aramayı temizle', 'Clear search')}</button></div>
     <div class="psearch-none" hidden>
       <p>{T('Bu yazımla kayıt bulamadık. Kısaltmayı veya kelimenin yalnız bir bölümünü deneyin.', 'We found no entry for this spelling. Try the abbreviation or just part of the word.')}</p>
       <ul><li><a class="link" href={href('/yazilar', lang)}>{T('Yazılar', 'Posts')}</a></li><li><a class="link" href={href('/rehber', lang)}>{T('Rehber', 'Guide')}</a></li><li><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a></li></ul>
     </div>
     <nav class="gl-nav" aria-label={T('Bölümler', 'Sections')}>{gruplar.map((g) => <a href={`#${g.id}`} data-g={g.id}>{g.ad} <small>{g.n}</small></a>)}</nav>
     <div id="terms" data-liste data-toplam={toplam}>
-      {gg.map((g) => (
+      {GENEL_GRUP.map((g) => (
         <section class="gl-g gl-ck" aria-labelledby={g.id}>
-          <h2 id={g.id}>{g.tr}</h2>
+          <h2 id={g.id}>{grupAd(g.id, lang)}</h2>
           <dl>
-            {gen.filter((x) => x.g === g.id).sort((a, b) => a.ad.localeCompare(b.ad, 'tr')).map((t) => (
-              <div class="gl-t" id={t.id} data-cat={t.g} data-ad={t.ad} data-q={`${t.ad} ${t.soru || ''} ${t.tan}`}>
-                <dt><a href={yol(t.id)}><img src={`/sozluk/${t.id}.svg`} width="800" height="500" alt="" loading="lazy" decoding="async" /><span>{t.ad}</span></a></dt>
+            {sirala(gen, g.id).map((t) => (
+              <div class="gl-t" id={t.id} data-cat={t.g} data-ad={tr ? t.ad : `${t.ad} ${trAd.get(t.id)}`} data-q={`${t.ad} ${t.soru} ${t.tan}${tr ? '' : ` ${trAd.get(t.id)}`}`}>
+                <dt><a href={yol(t.id)}><img src={`${cizimYol(t.id, lang)}.svg`} width="800" height="500" alt="" loading="lazy" decoding="async" /><span>{hece(t.ad, lang)}</span></a></dt>
                 <dd>
                   <p>{t.tan}</p>
-                  <p class="gl-rel">İlgili: {t.b.slice(0, 3).map((o, i) => <>{i > 0 && ', '}<a class="link" href={yol(o)}>{gAd(o)}</a></>)}</p>
+                  <p class="gl-rel">{T('İlgili', 'See also')}: {t.b.slice(0, 3).map((o, i) => <>{i > 0 && ', '}<a class="link" href={yol(o)}>{gAd(o)}</a></>)}</p>
                 </dd>
               </div>
             ))}
@@ -64,16 +65,16 @@ const ilgili = (t: any) => { const d = sade(t[k][1]); return TERMS.filter((o) =>
       ))}
       {GROUPS.map((g) => (
         <section class="gl-g" aria-labelledby={g.id}>
-          <h2 id={g.id}>{g[k]}</h2>
+          <h2 id={g.id}>{bolumAd(g.id, lang)}</h2>
           <dl>
-            {sorted(g.id).map((t) => (
-              <div class="gl-t" id={t.id} data-cat={t.g} data-ad={`${t.tr[0]} ${t.en[0]}`} data-q={`${t.tr[0]} ${t.en[0]} ${t[k][1]} ${ORNEK[t.id]?.[k] || ''}`}>
-                <dt><a href={yol(t.id)}>{t[k][0]}</a></dt>
+            {sirala(terim, g.id).map((t) => (
+              <div class="gl-t" id={t.id} data-cat={t.g} data-ad={`${t.ad} ${adlar(t.id)}`} data-q={`${t.ad} ${adlar(t.id)} ${t.tan} ${ORNEK[t.id] ? t.o : ''}`}>
+                <dt><a href={yol(t.id)}>{hece(t.ad, lang)}</a></dt>
                 <dd>
-                  <p>{t[k][1]}</p>
-                  {ORNEK[t.id] && <p class="gl-orn"><b>{T('Örnek', 'Example')}</b> {ORNEK[t.id][k]}</p>}
-                  {ilgili(t).length > 0 && <p class="gl-rel">{T('İlgili', 'See also')}: {ilgili(t).map((o, i) => <>{i > 0 && ', '}<a class="link" href={yol(o.id)}>{o[k][0].split(' (')[0]}</a></>)}</p>}
-                  {<p class="gl-more"><a class="link" href={yol(t.id)}>{T('Ayrıntı ve örnek', 'Details and example')} →</a>{t.post && <a class="link" href={postUrl(t.post)}>{T('İlgili uygulama yazısı', 'Related practical post')} →</a>}{t.tool && <a class="link" href={href(`/araclar/${t.tool}`, lang)}>{toolName(t.tool)} →</a>}</p>}
+                  <p>{t.tan}</p>
+                  {ORNEK[t.id] && <p class="gl-orn"><b>{T('Örnek', 'Example')}</b> {t.o}</p>}
+                  {ilgili(t).length > 0 && <p class="gl-rel">{T('İlgili', 'See also')}: {ilgili(t).map((o, i) => <>{i > 0 && ', '}<a class="link" href={yol(o.id)}>{o.ad.split(' (')[0]}</a></>)}</p>}
+                  {<p class="gl-more"><a class="link" href={yol(t.id)}>{T('Ayrıntı ve örnek', 'Details and example')} →</a>{t.post && <a class="link" href={href(`/yazilar/${t.post}`, lang)}>{T('İlgili uygulama yazısı', 'Related practical post')} →</a>}{t.tool && <a class="link" href={href(`/araclar/${t.tool}`, lang)}>{toolAd(t.tool)} →</a>}</p>}
                 </dd>
               </div>
             ))}

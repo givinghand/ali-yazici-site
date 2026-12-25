@@ -1,6 +1,7 @@
 // Derleme sırasında piyasa ve endeks dosyalarını okur (tarayıcıdaki araçlar aynı dosyaları kendileri çeker).
 // Piyasa verisi iş akışı dosyaları güncelleyince site yeniden derlenir ve bu sayfaların rakamları da yenilenir.
 import fs from 'node:fs';
+import { yerel, type Lang } from '../i18n';
 import { FIYAT, TIPLER, kabaYapi, endeksCarpani } from './kaba-yapi.js';
 const oku = (f: string) => JSON.parse(fs.readFileSync(`public/data/${f}.json`, 'utf8'));
 export const PIYASA = oku('piyasa'), ENDEKS = oku('endeks');
@@ -12,7 +13,7 @@ export const SON_AY = AYLAR.at(-1)!;
 export const EUR = PIYASA.kur.EUR.satis as number, KUR_TARIH = PIYASA.kur.tarih as string;
 export const ayKaydir = (ay: string, n: number) => { const [y, m] = ay.split('-').map(Number), t = y * 12 + m - 1 + n; return `${Math.floor(t / 12)}-${String((t % 12) + 1).padStart(2, '0')}`; };
 export const degisim = (kod: string, ay: string, n: number) => { const s = seri(kod), a = s?.[ay], b = s?.[ayKaydir(ay, -n)]; return a && b ? (a / b - 1) * 100 : null; };
-export const ayAd = (ay: string, tr: boolean) => { const [y, m] = ay.split('-').map(Number); return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString(tr ? 'tr-TR' : 'en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }); };
+export const ayAd = (ay: string, lang: Lang) => { const [y, m] = ay.split('-').map(Number); return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString(yerel(lang), { month: 'long', year: 'numeric', timeZone: 'UTC' }); };
 // Kaba yapı hesabı, verilen ayın endeksleriyle (araçtaki varsayılan oranlar: %15 genel gider ve kâr, %5 beklenmeyen, %20 KDV)
 export function kaba(alan: number, kat: number, { ay = SON_AY, tip = 'konut' as keyof typeof TIPLER, temel = null as any } = {}) {
   const kes = (kod: string) => { const s = seri(kod); return s && Object.fromEntries(Object.entries(s).filter(([k]) => k <= ay)); };

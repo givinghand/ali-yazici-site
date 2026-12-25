@@ -3,29 +3,28 @@
 // - Vektör kaynak olduğu gibi kalır, yalnız genişliği değişir; kaydırma tarayıcının kendi kaydırmasıdır.
 // - Klavye: + ve − yakınlaştırır, 0 sığdırır, R döndürür, ok tuşları gezdirir, Escape kapatır.
 // - Kapanınca odak ve kaydırma konumu açıldığı yere döner.
+import { m, dil } from './dil';
 type Clean = () => void;
-const EN = () => document.documentElement.lang !== 'tr';
 
 let pencere: HTMLDialogElement | null = null;
 
 export function buyutAc(kaynak: { img?: string; w?: number; h?: number; tablo?: HTMLTableElement; ad: string; not?: string }, geri?: HTMLElement | null) {
-  const en = EN();
   pencere?.close();
   const d = document.createElement('dialog');
   pencere = d;
   d.className = 'byt' + (kaynak.tablo ? ' byt-tb' : '');
   d.setAttribute('aria-label', kaynak.ad);
   d.innerHTML = `<div class="byt-ust"><b class="byt-ad"></b><span class="byt-dgm">
-    <button type="button" data-k="-" aria-label="${en ? 'Zoom out' : 'Küçült'}">−</button><output aria-live="polite">%100</output><button type="button" data-k="+" aria-label="${en ? 'Zoom in' : 'Yakınlaştır'}">+</button>
-    <button type="button" data-k="0">${en ? 'Fit' : 'Sığdır'}</button>${kaynak.tablo ? '' : `<button type="button" data-k="r">${en ? 'Rotate' : 'Döndür'}</button>`}
-    <button type="button" data-k="x" class="byt-kapat">${en ? 'Close' : 'Kapat'}</button></span></div>
+    <button type="button" data-k="-" aria-label="${m('Küçült', 'Zoom out')}">−</button><output aria-live="polite">%100</output><button type="button" data-k="+" aria-label="${m('Yakınlaştır', 'Zoom in')}">+</button>
+    <button type="button" data-k="0">${m('Sığdır', 'Fit')}</button>${kaynak.tablo ? '' : `<button type="button" data-k="r">${m('Döndür', 'Rotate')}</button>`}
+    <button type="button" data-k="x" class="byt-kapat">${m('Kapat', 'Close')}</button></span></div>
     <div class="byt-alan" tabindex="0" role="group"><div class="byt-ic"></div></div><p class="byt-not"></p>`;
   const $ = <T extends HTMLElement>(s: string) => d.querySelector<T>(s)!;
   $('.byt-ad').textContent = kaynak.ad;
   $('.byt-not').textContent = kaynak.not || '';
   $('.byt-not').hidden = !kaynak.not;
   const alan = $('.byt-alan'), ic = $('.byt-ic'), cikti = $('output');
-  alan.setAttribute('aria-label', en ? `${kaynak.ad}. Use the arrow keys to move around.` : `${kaynak.ad}. Ok tuşlarıyla gezinin.`);
+  alan.setAttribute('aria-label', m('{a}. Ok tuşlarıyla gezinin.', '{a}. Use the arrow keys to move around.', kaynak.ad));
   let img: HTMLImageElement | null = null, W = kaynak.w || 1000, H = kaynak.h || 600;
   if (kaynak.tablo) { const t = kaynak.tablo.cloneNode(true) as HTMLElement; t.removeAttribute('id'); ic.append(t); }
   else { img = new Image(); img.alt = kaynak.ad; img.src = kaynak.img!; img.draggable = false; ic.append(img); }
@@ -45,7 +44,7 @@ export function buyutAc(kaynak: { img?: string; w?: number; h?: number; tablo?: 
       img.style.cssText = `width:${w}px;height:${h}px;transform:translate(-50%,-50%) rotate(${aci}deg)`;
     } else ic.style.fontSize = `${16 * z}px`;
     alan.scrollLeft = sx * o - x; alan.scrollTop = sy * o - y;
-    cikti.textContent = en ? `${Math.round(z * 100)}%` : `%${Math.round(z * 100)}`;
+    cikti.textContent = dil() !== 'tr' ? `${Math.round(z * 100)}%` : `%${Math.round(z * 100)}`;
   };
   // İlk açılış: masaüstünde tamamı görünür, telefonda yazılar okunacak kadar yakın durur
   const ilk = () => { if (kaynak.tablo) return ayarla(1); const s = sigdir(); ayarla(Math.max(s, Math.min(0.82, (alan.clientHeight - 24) / (aci % 180 ? W : H)))); };

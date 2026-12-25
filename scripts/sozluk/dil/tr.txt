@@ -1,0 +1,181 @@
+asmolen-doseme: Asmolen ; Betonarme diş ; Tabla betonu ; Kalıp ; Asmolen döşeme
+otopark-olculeri: Engelli 3,50 m ; Manevra yolu: iki yön 6,00 m ; Otopark yeri ölçüleri
+arsa-cesitleri: Konut imarlı ; Sanayi imarlı ; Ticari imarlı ; Tarla (imarsız) ; Arsa çeşitleri
+akli-meleke-raporu: Sağlık raporu ; Hastane ; hekim muayenesi ; Tapu / noter ; işlem günü ; Yaş tek başına rapor sebebi değildir ; Akli meleke raporu
+yapi-nizami: Ayrık nizam ; dört yanı boş ; Bitişik nizam ; komşuya yapışık ; Blok nizam ; ortak kütle, iki ucu boş ; Yapı nizamları
+alci: Tuğla duvar ; Kaba alçı 1–2 cm ; Saten alçı 1–2 mm ; Astar ve boya ; Mala ; Harç kabı ; Alçı katmanları
+temel: Tekil temel ; Sürekli temel ; Radye temel ; Temel çeşitleri
+surekli-temel: Kolon ; Temel kirişi ; Ampatman ; Sürekli (mütemadi) temel
+somel: Alt hasır ; Grobeton ; Sömel genişliği ; Sömel (tekil temel)
+radye-temel: Kolonlar ; Tek parça plak
+kazik-temel: Kazık başlığı ; Zayıf zemin ; Sağlam tabaka ; Çevre|sürtünmesi ; Uç direnci ; Kazıklı temel
+evin-temeli: Zemin etüdü ; zemin sınıfı ; Aplikasyon ; köşe kazıkları ; Kazı ; proje kotu ; Yalıtım ; bohçalama ; Donatı ; ve filizler ; Beton ; tek seferde ; Kür ; en az 7 gün ; Ev temeli yapım sırası
+blokaj: Döşeme betonu ; Su yalıtımı ; Blokaj 15–20 cm ; Sıkışmış zemin ; Blokaj
+grobeton: Grobeton 10 cm ; Temel donatısı ; Paspayı takozu
+barbakan: Barbakan ; Çakıl filtre ; Geotekstil ; Dolgu ; Drenaj suyu
+kohezyon: Kum: c ≈ 0 ; Kil: c > 0 ; Şevle yayılır ; Dik durabilir ; Kohezyon
+konsolidasyon: Yükleme günü ; Aylar, yıllar sonra ; Oturma ; Su dışarı çıkar ; Konsolidasyon
+zemin-etudu: Sondaj kulesi ; Yeraltı suyu ; Kil ; Kaya, sıkı çakıl ; Numune
+istinat-duvari: Toprak itkisi ; Perde gövdesi ; Diş ; Doldurulan taraf ; İstinat duvarı
+iksa: İksa kazığı ; Ankraj ; Kök bölgesi ; Kazı çukuru ; İksa
+jet-grout: Dönen tij ; Enjeksiyon|300–500 bar ; Zemin-çimento|kolonu ; Temel altında grup ; Jet grout
+zemin-tasima-gucu: Yapı yükü ; Zemin tepkisi ; Kayma yüzeyi ; Kabarma ; Zemin taşıma gücü
+sivilasma: Depremden önce ; Sarsıntı anında ; Su basıncı ; Zemin sıvılaşması
+kompaksiyon: Sıkışmış tabaka ; Gevşek serim ; Kompaksiyon
+hafriyat: Kazı derinliği ; Şev ; Kazı tabanı ; Yerinde 100 m³|kamyonda ≈ 125 m³ ; Hafriyat
+drenaj: Drenaj borusu ; Bodrum ; Temel drenajı
+reglaj: Reglaj öncesi ; Tesviye kotu ± 2–3 cm ; Greyder bıçağı ; Reglaj
+bohcalama: Koruma ; Bodrum içi kuru ; Radye ; Bohçalama yalıtım
+beton: Çakıl %39 ; Kum %31 ; Çimento %11 ; Su %17 ; Hava %2 ; Yaklaşık hacim payları ; Beton neyden oluşur?
+beton-kusurlari: Peteklenme ; Büzülme çatlağı ; Soğuk derz ; Açıkta donatı ; Onarımdan önce nedenini bulun ; Beton yüzey kusurları
+segregasyon: Homojen beton ; Ayrışmış beton ; Harç, su ; İri agrega ; Segregasyon (ayrışma)
+beton-katki-maddesi: Akışkanlaştırıcı ; az suyla akıcı beton ; Priz geciktirici ; sıcak hava, uzun yol ; Priz hızlandırıcı ; soğuk hava, erken kalıp ; Hava sürükleyici ; donma ve çözülme ; Su geçirimsizlik ; bodrum, depo, havuz ; Beton katkı maddeleri
+beton-dokumu: En çok 1,5 m ; Pompa hortumu ; Vibratör ; Tabaka 30–50 cm ; Beton dökümü
+beton-sinifi: Sınıf ; Silindir (MPa) ; Küp (MPa) ; Deprem yönetmeliğinde alt sınır C25 ; Beton sınıfları
+slump: Çökme ; Koni ; Taze beton ; Slump (çökme) deneyi
+vibrator: Alt tabakaya 10 cm ; Etki alanı ; Yeni tabaka ; Alt tabaka ; Vibratör ile sıkıştırma
+karot: Donatıya değme ; Karot makinesi ; Çap 10 cm ; Basınç testi ; Karot numunesi
+hazir-beton: İRSALİYE ; C30/37 · S4 · Dmax 22|Su eklenmesin ; Döner kazan ; Yükleme → döküm: yaklaşık 2 saat ; Hazır beton
+cimento: Çimento ; suyla sertleşir ; Kireç ; havayla sertleşir ; Alçı ; hızlı donar ; Uçucu kül, cüruf ; çimentoyla çalışır ; Çimento ve bağlayıcılar
+portland-cimento: Kalker + kil ; ocak ; Döner fırın ; Klinker ; + %3–5 alçıtaşı ; Değirmen ; Döner fırın: eğimli ve yavaş döner ; Portland çimentosu üretimi
+hidratasyon-isisi: Yüksek dozlu CEM I ; Düşük ısılı, katkılı ; Hava sıcaklığı ; 1–3. gün ; 14. gün ; Sıcaklık ; Hidratasyon ısısı
+durabilite: Klor, tuz ; Karbondioksit ; Sülfatlı su ; Don, çözülme ; Aşınma ; İlk savunma: geçirimsiz beton ve paspayı ; Durabilite (dayanıklılık)
+kalip-sokme-suresi: Kolon, perde yüzü ; 1–3 gün ; Kiriş yan kalıbı ; 2–3 gün ; Döşeme altı ; 8–10 gün ; Kiriş altı ; 10–14 gün ; Emniyet dikmesi ; 21–28 gün ; 15–20 °C hava ve normal çimento için yaklaşık değer|Son karar: beton dayanımı ve proje müellifi ; Kalıp sökme süreleri
+tunel-kalip: Döşeme ; Perde ; Çelik tünel kalıp ; Tünel kalıp
+donati: Alt donatı: çekme ; Üst donatı ; Etriye: kesme
+insaat-demiri: S220 düz ; Nervür: betona tutunma ; Rakam akma dayanımı (MPa), C sünekliği yüksek çeliktir ; İnşaat demiri
+bindirme-boyu: Bindirme boyu l₀ ; C30, B420C çubuk için kabaca 35–50 × çap|Ø16 için 56–80 cm ; 1. çubuk ; 2. çubuk ; Sık etriye ; Donatı bindirme boyu
+etriye: 135° kanca ; Sık ; Orta bölge ; Etriye
+ciroz: Çiroz ; Düşey donatı ; Aralık a ≤ 25 × etriye çapı
+pilye: Kırılma 45° ; Mesnette üstte ; Açıklıkta altta ; Düz alt donatı ; Pilye
+sapo: Şapo ; Montaj donatısı ; Açıklığın ~1/4’ü ; Moment eğrisi ; Şapo (ilave mesnet donatısı)
+filiz: Bindirme boyu ; Filiz ; Gönye ; Temel ; Kolon filizi
+celik-hasir: Kaynaklı düğüm ; Göz 15 × 15 cm ; Çelik hasır
+demir-agirlik-tablosu: Çap ; kg/m = çap² (mm) ÷ 162 ; İnşaat demiri ağırlık tablosu
+demir-hesabi: Adet ; 4 çubuk ; Boy ; Toplam ; Kiriş 6,00 m ; Demir hesabı
+ardgerme-ongerme: Öngerme: önce halat gerilir, sonra beton dökülür ; Ardgerme: beton sertleşir, halat kılıf içinde gerilir ; Kılıf ; Öngerme ve ardgerme
+akma-dayanimi: Akma: 420 ya da 500 MPa ; Çekme dayanımı ; Kopma ; Elastik ; Uzama ; Gerilme ; Çelik akma dayanımı
+cekme-dayanimi: Çekme dayanımı (en büyük gerilme) ; Akma
+tesviye-betonu: Lazer kot ; Kaplama ; Tesviye 4–5 cm ; Betonarme döşeme ; Tesviye betonu
+sap: Şap 5–6 cm ; Isı, ses yalıtımı ; Kenar bandı ; Mastar ; Şap
+ankraj: Gömülü bulon ; Mekanik dübel ; Kimyasal ankraj ; Epoksi ; Ankraj çeşitleri
+dilatasyon: Metal kapak ; Derz: içi boş ya da sıkışabilir dolgulu ; Dilatasyon derzi
+aks: C–2 kolonu ; Aks
+kolon: Kolon: en az 30 × 30 cm ; Yük
+kolon-yerlesimi: Aynı aksta, çerçeve sürekli ; Aks kaçık, kiriş kırık ; Kolon üst katta da aynı yerde devam etmeli ; Mimari projede kolon yerleşimi
+kiris: Kiriş: en az 25 × 30 cm ; Döşemeden gelen yük ; Kiriş
+saplama-kiris: Saplama kiriş ; Ana kiriş ; Askı donatısı burada
+perde-beton: Perde: uzunluk ≥ 6 × kalınlık ; Deprem kuvveti ; Perde beton
+doseme: Tek yönlü: uzun/kısa > 2 ; Çift yönlü: uzun/kısa ≤ 2 ; Döşeme (plak)
+kaset-doseme: İki yönlü dişler ; Kaset boşluğu ; Geniş açıklık, az kolon ; Kaset döşeme
+mantar-doseme: Kolon başlığı ; Zımbalama ; Düz tavan, kiriş yok ; Mantar (kirişsiz) döşeme
+doseme-maliyet-farki: Beton m³/m² ; Donatı kg/m² ; Kalıp işi ; Kirişli plak ; Çok ; Az ; Kaset ; Özel ; Mantar ; En az ; Orta açıklıklı konut için ön kıyas aralıkları|Karar, projenin kendi metrajıyla verilir ; Döşeme türlerinin malzeme farkı
+hatil: Yatay hatıl ; Hatıl
+lento: Lento ; Oturma ≥ 20 cm ; Duvar yükü ; Kapı
+karkas-yapi: Döşeme, kiriş ; Dolgu duvar ; Karkas yapı
+kargir-yapi: Taşıyıcı duvar ; Çatı, kat yükü ; Kargir (yığma) yapı
+celik-yapi: Çelik kolon ; Çapraz ; Ankraj plakası ; Çatı makası ; Çelik yapı
+prefabrik-yapi: Prefabrik kiriş ; Prefabrik kolon ; Çanak temel ; Vinç ; Prefabrik yapı
+konsol: Ana donatı üstte ; Konsol boyu ; Sehim ; Konsol
+yapi-elemanlari: Duvar ; Merdiven ; Çatı ; Yapı elemanları
+statik: Yükler (q) ; Tepki A ; Tepki B ; ΣF = 0   ΣM = 0 ; Statik
+struktur: Çerçeve ; Yığma ; Asma ; Kabuk ; Strüktür örnekleri
+mukavemet: Çekme ; Basınç ; Eğilme ; Kesme ; Gerilme = kuvvet ÷ alan ; Mukavemet
+elastisite-modulu: Çelik ≈ 200.000 MPa ; Ahşap ≈ 11.000 MPa ; E = eğim ; Birim uzama ; Eğimler şematik ; Elastisite modülü
+suneklik: Gevrek: ani kırılma ; Sünek: haber vererek akar ; Enerji yutma kapasitesi ; Yer değiştirme ; Süneklik
+periyot: Kısa periyot ; Uzun periyot ; Periyot: bir gidiş gelişin süresi ; Bina periyodu
+modal-analiz: 1. mod ; 2. mod ; 3. mod ; Toplam davranış, modların birleşimidir ; Modal analiz
+lineer-nonlineer-analiz: Lineer: çizgi hiç kırılmaz ; Nonlineer: eleman akar, yük dağılır ; İlk akma ; Yatay yük ; Lineer ve nonlineer analiz
+esdeger-deprem-yuku: Taban kesme kuvveti Vt ; W: bina|ağırlığı ; Eşdeğer deprem yükü
+rijit-diyafram: Rijit: tek parça ötelenir ; Yarı rijit: ortası eğilir ; Büyük boşluklu döşemede rijit kabul geçersizleşir ; Rijit ve yarı rijit diyafram
+zayif-kat: Kayma alanı|düşük kat ; Duvarlı katlar ; Deprem ; ηc = A alt ÷ A üst < 0,80 ; Zayıf kat düzensizliği
+yumusak-kat: Yüksek kat ; Öteleme ; Kolonlar|burada kırılır ; Yumuşak kat düzensizliği
+kisa-kolon: Kısa boy ; Hesaptaki kolon boyu ; Yarım duvar ; Kesme çatlağı ; Kısa kolon
+burulma-duzensizligi: Rijitlik merkezi ; Kütle merkezi ; Uzak köşe|çok ötelenir ; Burulma düzensizliği
+deprem-izolatoru: İzolatör ; Zemin ; Üst yapı neredeyse bütün hareket eder ; Deprem izolatörü
+guclendirme: Kolon mantolama ; Yeni perde ; Karbon fiber ; Bina güçlendirme yöntemleri
+tugla-ve-gazbeton: Tuğla 19 × 19 × 13,5 ; ≈ 3–4 kg, m²’de ≈ 25 adet ; Gazbeton 60 × 25 × 20 ; ≈ 14–18 kg, m²’de ≈ 6,7 adet ; Tuğla ve gazbeton
+tugla-mi-gazbeton-mi: Ölçüt ; Tuğla ; Gazbeton ; Isı yalıtımı ; Orta ; Daha iyi ; Duvar ağırlığı ; Daha ağır ; Daha hafif ; Örme hızı ; Daha hızlı ; Ses yalıtımı ; Sıvayla iyi ; Kalınlık ister ; Dübel, darbe ; Daha dayanıklı ; Özel dübel ; Kesim, kanal ; Zor ; Kolay ; Karar: birim fiyat değil, bitmiş duvarın m² maliyeti ; Tuğla mı, gazbeton mu?
+siva: Serpme ; Kaba 2 cm ; İnce 5–8 mm ; Ano ; Sıva
+alcipan: Taşyünü ; Alçı levha 12,5 mm ; C profil ; Alçıpan duvar
+asma-tavan: Hava kanalı ; Askı teli ; Tavan plakası ; Asma boşluğu 20–60 cm ; Aydınlatma ; Asma tavan
+cati: Beşik çatı ; Kırma çatı ; Sundurma ; Teras çatı ; Eğim örneği: %33 = 1 metrede 33 cm yükselme ; Çatı türleri
+parapet: Harpuşta ; Parapet ; Yalıtım 20 cm döner ; Teras döşemesi
+sacak: Saçak payı ; Oluk ; İniş borusu ; Çatı örtüsü ; Saçak
+denizlik: Damlalık ; Dışa %2–5 eğim ; Pencere ; İç mekân ; Denizlik
+harpusta: Taşma 3–5 cm
+sove: Yan söve ; Üst söve ; Alt söve, denizlik ; Söve
+karolaj: İki kenarda eşit kesim ; Tek kenarda ince şerit ; Kural: kesik parça yarım karodan küçük kalmasın ; Karolaj
+riht: Rıht: 16–18 cm ; Basamak ≥ 27 cm ; 2 × rıht + basamak|= 60–64 cm ; Rıht
+merdiven-hesabi: Kat 306 cm ; 306 ÷ 17 = 18 rıht|2 × 17 + 29 = 63 cm ; Merdiven kolu boyu ; Merdiven hesabı
+subasman: Subasman ; Zemin kat kotu ; Tabii zemin
+saft: Şaft boşluğu ; Pis su ; Temiz su ; Elektrik
+tefris: Geçiş ≥ 80 cm ; Koltuk ; Yemek masası ; TV ünitesi ; Kapı açılınca hiçbir eşyaya çarpmasın ; Tefriş
+oda-olculeri: Oturma odası ; ≥ 12 m², dar kenar 3,00 ; Yatak odası ; ≥ 9 m², dar 2,50 ; Mutfak ; Banyo ; WC ; Alt sınırlar|net ölçü ; Rahat kullanım için salon 20 m², yatak odası 12 m² üstü ; Standart oda ölçüleri
+ideal-daire-m2: 1+1: 1–2 kişi ; 2+1: 2–3 kişi ; 3+1: 4 kişi ; 4+1: 5+ kişi ; Net alan. Brüt alan genellikle %15–30 daha büyüktür ; İdeal daire kaç metrekare?
+kalorifer-yeri: Petek: pencere altı ; Soğuk cam ; Sıcak hava yükselir ; Kalorifer peteğinin yeri
+giydirme-cephe: Cam panel ; Döşeme kenarı ; Kendi yükünü taşır, bina yükünü taşımaz ; Giydirme cephe
+tretuvar: Tretuvar ; Bordür ; Yol ; Binadan yola %2 eğim
+menfez: Kutu menfez ; Su akışı ; Yol kaplaması ; Menfez
+foseptik: Çamur ; Çökeltme gözü ; Durulan|su ; Temizlik kapağı ; Foseptik çukuru
+surme-izolasyon: 1. kat ; 2. kat:|ters yönde ; Köşe pahı, file ; Sürme izolasyon
+su-yalitimi: Banyo, balkon ; Bodrum perdesi ; Temel altı
+mantolama: Yapıştırıcı ; Isı yalıtım levhası ; File ve sıva ; Dış kaplama ; Dübel ; Dış|ortam ; Mantolama katmanları
+rutubet: Zeminden yükselen su ; Yağmur ; İç buhar ; Küf ; Rutubet kaynakları
+terleme: Sıcak, nemli hava ; Yoğuşan su ; 20 °C, %60 nem → 12 °C altı yüzey terler ; Buhar ; Binada terleme (yoğuşma)
+ada-pafta-parsel: YOL ; Pafta ; Ada ; Parsel ; 124 ada|7 parsel ; Ada, pafta, parsel
+imarli-imarsiz-arsa: İmarlı arsa ; yol, altyapı, yapı hakkı ; İmarsız arazi ; yapı hakkı sınırlı ; İmarlı ve imarsız arsa
+imar-durumu: İMAR DURUMU ; Ada / parsel: 124 / 7 ; Kullanım: Konut ; Nizam: Ayrık ; TAKS: 0,30 ; KAKS (emsal): 1,20 ; Yençok: 12,50 m ; Ön bahçe: 5 m ; Yan bahçe: 3 m ; Yapı alanı ; Yol cephesi ; İmar durumu belgesi
+emsal: Taban: 300 m² ; 4 kat: 1.200 m² ; Parsel: 1.000 m² ; TAKS = 0,30|KAKS = 1,20 ; Emsal (KAKS) ve TAKS
+cekme-mesafesi: Ön 5 m ; Yan 3 m ; Arka 3 m ; Bina ; 4 kattan sonra|yan ve arkaya|kat başı +0,50 m ; Çekme mesafesi
+gabari: Gabari çizgisi (Yençok) ; Gabari
+ifraz-tevhid: İfraz: ayırma ; Tevhid: birleştirme ; İfraz ve tevhid
+arsa-duzenlemesi: Kadastro parselleri ; İmar parselleri ; Park ; Kamu payı (DOP) en çok %45 ; 18. madde uygulaması (arsa düzenlemesi)
+irtifak-intifa-oturma: İrtifak ; Komşuya geçit,|boru, hat hakkı ; İntifa ; Kullanır,|kirasını alır ; Oturma (sükna) ; Yalnız kendisi|oturur ; Üçü de tapuya tescil edilir; satıştan önce bakın ; İrtifak, intifa ve oturma hakkı
+roperli-kroki: Trafo ; Direk ; Parsel 7 ; Kırmızı ölçüler röper mesafesi (m) ; Röperli kroki
+aplikasyon: Köşe kazığı ; Total station ; Tapudaki sınır araziye taşınır
+lihkab: Başvuru ; tapu, kimlik ; Ücret ; yıllık tarife ; Arazi ; ölçüm ; Kontrol ; kadastro ; LİHKAB’a gidin ; Aplikasyon|Cins değişikliği|Birleştirme, irtifak|Bağımsız bölüm yeri ; Tapu müdürlüğüne gidin ; Satış, bağış|İpotek|Kat irtifakı tescili ; LİHKAB
+muvafakatname: MUVAFAKATNAME ; Kim izin veriyor? ; Kime veriyor? ; Ada, parsel, bölüm ; Hangi iş için? ; Süre ve sınır ; Tarih, imza ; Noter onayı ; Malik ; izin veren ; İşi yapan ; izin alan ; Konu dar|yazılsın ; Muvafakatname
+kat-irtifaki: TAPU SENEDİ ; Niteliği: Arsa ; Kat irtifaklı ; Arsa payı: 120/1200 ; Bölüm no: 5 ; Bina henüz bitmedi ; İskândan önceki tapu ; Kat irtifakı
+kat-mulkiyeti: Niteliği: Mesken ; Kat mülkiyetli ; Bina bitti, iskân alındı ; İskândan sonraki tapu ; Kat mülkiyeti
+kat-karsiligi: Arsa sahibi ; arsayı verir ; Müteahhit ; binayı yapar ; Örnek paylaşım: %50 – %50 ; Kat, cephe ve teslim tarihi sözleşmeye yazılır ; Kat karşılığı inşaat
+hisseli-tapu: Pay var, yer yok ; Kimin parçası neresi|tapuda yazmaz ; Pay satışında ; diğer paydaşların|önalım hakkı doğar ; Tek parsel, üç paydaş ; Hisseli tapu
+yapi-ruhsati: İmar ; durumu ; Etüt ; ve projeler ; Denetim ; sözleşmesi ; Harçlar ; ve onay ; Ruhsat ; inşaat ; 2. yıl: başlama sınırı ; 5. yıl: bitiş ; Süre dolmadan yenileme isteyin ; Yapı ruhsatı
+iskan: Önce ; Projeye uygun|yapı|Asansör tescili|Enerji kimlik|SGK, vergi|Yapı denetim|raporu ; Sonra ; Elektrik, su, gaz|aboneliği|Kat mülkiyeti|Kredi, satış|Yasal kullanım ; İskân (yapı kullanma izni)
+iskan-sorgulama: Sorgula ; İl, ilçe ; Mahalle, sokak ; Dış kapı no ; Belgeyi göster ; e-Devlet / belediye sitesi ; adresle belge arama ; Belediye imar arşivi ; ruhsat ve iskân dosyası ; Tapu kaydı ; kat mülkiyeti mi, irtifakı mı? ; İskân sorgulama
+yapi-denetim: Yapı denetim ; kuruluşu ; Yapı sahibi ; hizmet bedeli ; Belediye ; ruhsat, onay ; Şantiye ; müteahhit ve şef ; Kalıp, demir,|beton kontrolü ; Firma elektronik|ortamda belirlenir ; Beton numunesi|laboratuvara
+denetci-belgesi: Oda kaydı ; mimar, mühendis ; 5 yıl ; fiilî çalışma ; il müdürlüğü ; Belge ; 5 yıl geçerli ; Proje ve uygulama ; deneyimin 3 yılı|proje işinde geçmeli ; Uygulama ; şantiyede|yerinde denetim ; Denetçi belgesi
+sim-belgesi: SİM BELGESİ ; Serbest ; İnşaat Mühendisi ; Oda sicil no ; Geçerlilik ; İMO ; başvuru|inceleme ; Yetki ; kendi adına|statik proje ; Maaşlı çalışan şantiye mühendisi için gerekmez ; SİM belgesi
+muteahhitlik-belgesi: Üstlenebileceği iş büyür ; Her inşaat için ayrıca yetki belge numarası sorgulanır ; Müteahhitlik yetki belgesi grupları
+kentsel-donusum: Riskli yapı ; tespiti ; İtiraz ; 15 gün ; Karar ; %50 + 1 pay ; Tahliye ; en çok 90 gün ; Yıkım ; ruhsatla ; Yeni bina ; ve iskân ; Paylar arsa payına göre sayılır, kişi sayısına göre değil ; Kentsel dönüşüm adımları
+mimari-tadilat-projesi: Mevcut durum ; Tadilat projesi ; Kırmızı: yıkılan   Yeşil: yeni duvar ; Mimari tadilat projesi
+tadilat-izni: Ruhsatsız yapılabilir ; Ruhsat ister ; Boya, badana ; Sıva, kaplama ; Doğrama yenileme ; Tesisat onarımı ; Kiremit aktarma ; Kolon, kiriş, perde ; Balkon kapatma ; Daire birleştirme ; Çatıya oda ekleme ; Kullanım değişikliği ; Ortak yerlere dokunan iş için kat malikleri de karar verir ; Tadilatta izin sınırı
+ev-tadilati: Söküm ; moloz ; Tesisat ; su, elektrik ; Sıva, alçı ; duvar, tavan ; kuruma süresi ; Seramik ; ıslak hacim ; Boya ; ilk iki kat ; Parke, kapı ; en son ; Son kat ; ve temizlik ; Islak iş biter, kuru iş başlar ; Ev tadilatı iş sırası
+brut-net-metrekare: Net ; Brüt: dış duvardan dışına ; Duvarlar ; Balkon ; Net 100 m²|Brüt ≈ 118 m² ; Brüt ve net metrekare
+toplam-insaat-alani: Zemin kat ; 2. kat ; 1. kat ; Çatı arası ; Toplam 1.390 m² ; Toplam inşaat alanı
+vaziyet-plani: Otopark ; Parsel sınırı ; Ölçek 1/200 ; Vaziyet planı
+uygulama-ve-kesin-proje: Ön proje ; fikir ve alanlar ; Kesin proje ; ruhsat kararları ; Uygulama projesi ; şantiye ölçüleri ; Ön, kesin ve uygulama projesi
+olcek: Gerçekte 10 m olan cephe ; Ölçek
+metretul: Süpürgelik: yalnız boy ölçülür ; mt: uzunluk ; süpürgelik, denizlik, korkuluk ; m²: en × boy ; seramik, sıva, boya ; Metretül
+metrekup-hesabi: Boy 10,00 m ; En 6,00 m ; Kalınlık|0,15 m ; Metreküp hesabı
+insaat-m2-hesabi: Galeri: düşülür ; A 105,60 + B 29,68 − boşluk 4,00 = 131,28 m² ; İnşaatın metrekaresi
+insaat-yuzdesi: İş grubu ; Payı ; Biten ; Katkı ; Kaba yapı ; Duvar, sıva ; İnce işler ; Tamamlanan %59,4 ; Örnek paylar; sözleşmedeki pursantaj esas alınır ; İnşaat tamamlanma yüzdesi
+minha: Brüt 16,80|− 1,44|− 2,20 ; Net 13,16 m² ; Küçük boşlukların düşülüp düşülmeyeceğini poz tarifi belirler ; Minha
+kot-farki: +3,00 bina girişi ; ±0,00 yol kotu ; Şev ya da istinat ; Kot farkı
+nivo: Geri okuma 1,85 ; İleri okuma 0,95 ; Nivo ; Bilinen kot ; Aranan kot ; Nivo ile kot ölçümü
+nivelman: RS 1 ; Yeni nokta ; Başladığı noktaya dönüp kapanma hatasını bulur ; Kot taşıma yönü ; Nivelman
+total-station: Prizma ; Mesafe ; Düşey açı ; Açı + mesafe = X, Y, Z koordinatı
+adam-saat: adam saat ; 5 kişi ; 8 saat ; O gün 80 m² duvar örüldüyse ; 40 ÷ 80 = 0,50 adam saat / m² ; Adam saat hesabı
+eskalasyon: 0. ay ; 3. ay ; 6. ay ; 9. ay ; 12. ay ; 15. ay ; Turuncu: eskalasyon|Gri: sözleşme fiyatı ; Endeks 100 ile başlar, artış fiyat farkına döner ; Eskalasyon
+ilk-insaat: MÖ 9600 ; Göbeklitepe ; taş dikme ; MÖ 7000 ; Çatalhöyük ; kerpiç ev ; MÖ 2600 ; Mısır ; taş piramit ; MS 126 ; Roma ; beton kubbe ; 1880 sonrası ; Bugüne ; betonarme, çelik ; Tarihler yaklaşıktır ; İlk yapılardan bugüne
+insaat-oncesi: İmar durumu, aplikasyon ; Mimari, statik, tesisat ; Metraj ve bütçe ; Taşeron teklifleri ; Şantiye kurulumu ; 12 haftalık örnek ; İnşaat öncesi yapılacaklar
+insaat-mevsimi: İlkbaharda temel, yağıştan önce çatı ; Küçük konut için örnek sıra ; İnşaata hangi mevsimde başlanmalı?
+insaat-programlari: İş ; Yaygın programlar ; Çizim ; AutoCAD, ZWCAD ; Mimari model, BIM ; Revit, ArchiCAD ; Betonarme statik ; ideCAD, Sta4CAD, ProtaStructure ; Genel analiz ; SAP2000, ETABS ; Çelik ; Tekla Structures ; İş programı ; Primavera P6, MS Project ; Metraj, hakediş ; Excel, Oska, AMP ; İnşaat projelerinde kullanılan programlar
+iskele: Dikme ; Platform ; Duvar bağlantısı ; Taban plakası ; İskele
+kule-vinc: Yarıçap 30 m ; Karşı ağırlık ; Bom ; Gövde ; Uçta kapasite|düşer ; Kule vinç
+metraj: Salon 24,00 m² ; Kalem ; Miktar ; Parke ; Süpürgelik ; 19,00 mt ; Çevre 20,00 − kapı 1,00 = 19,00 mt|Duvar 20 × 2,80 − kapı ve pencere 4,20 = 51,80 m² ; Metraj
+pursantaj: Mekanik ; Duvar, sıva %14 × %50 tamamlandı = %7 ; 80.000.000 TL işte 5.600.000 TL ; Pursantaj
+yesil-defter: Poz ; Önceki ; Bu dönem ; Beton C30 ; Bu dönemin miktarı ataşmandan gelir, toplam hakedişe gider ; Yeşil defter
+atasman: ATAŞMAN No: 14 ; B blok, 2. kat|Aks: C / 3–4|16,80 − 2,20|= 14,60 m² ; Yüklenici ; Ataşman
+taseron: İşveren ; iş sahibi ; Ana yüklenici ; müteahhit ; Kalıp, demir ; taşeron ; Ana sözleşme ; Taşeron sözleşmesi ; İşverene karşı sorumlu olan ana yüklenicidir ; Taşeron
+imalat-projesi: IPE 300 ; Kaynak a = 6 ; Shop drawing ; Onaysız shop drawing ile imalata başlanmaz ; Shop drawing (imalat projesi)

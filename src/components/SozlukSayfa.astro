@@ -1,0 +1,10 @@
+---
+// Sözlük adresinin sayfası: genel inşaat terimi ya da iş yönetimi terimi
+import Term from './Term.astro';
+import GenelTerim from './GenelTerim.astro';
+import { genel } from '../data/genel';
+import type { Lang } from '../i18n';
+interface Props { lang: Lang; id: string }
+const { lang, id } = Astro.props;
+---
+{genel(id) ? <GenelTerim lang={lang} id={id} /> : <Term lang={lang} id={id} />}

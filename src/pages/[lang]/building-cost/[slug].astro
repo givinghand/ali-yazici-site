@@ -1,0 +1,8 @@
+---
+import Maliyet from '../../../components/Maliyet.astro';
+import { SENARYO } from '../../../data/senaryo';
+import { MALIYET_EN } from '../../../data/adresler';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('yapi-maliyeti')).flatMap((lang) => SENARYO.map((s) => ({ params: { lang, slug: MALIYET_EN[s.id] }, props: { id: s.id } })));
+---
+<Maliyet lang={Astro.params.lang as XLang} id={Astro.props.id} />

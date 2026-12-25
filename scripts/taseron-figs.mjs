@@ -1,6 +1,7 @@
-// "Şantiye taşeron yönetim prosedürü" yazısının şekilleri (TR/EN), sitenin pafta renkleriyle SVG.
+// "Şantiye taşeron yönetim prosedürü" yazısının şekilleri (7 dil), sitenin pafta renkleriyle SVG.
 // Çalıştırma: node scripts/taseron-figs.mjs  →  public/yazilar/taseron/*.svg
 import fs from 'node:fs';
+import { TASERON } from './figur-dil.mjs';
 
 const OUT = new URL('../public/yazilar/taseron/', import.meta.url).pathname;
 fs.mkdirSync(OUT, { recursive: true });
@@ -58,7 +59,7 @@ const T = {
   },
 };
 
-for (const [lang, t] of Object.entries(T)) {
+for (const [lang, t] of Object.entries({ ...T, ...TASERON })) {
   // Şekil 1: güvence eğrisi
   {
     const W = 1000, H = 560, x0 = 90, x1 = 950, y0 = 80, y1 = 420;
@@ -131,4 +132,4 @@ for (const [lang, t] of Object.entries(T)) {
     fs.writeFileSync(OUT + `yaptirim-merdiveni-${lang}.svg`, svg(W, H, s, f.title));
   }
 }
-console.log('taseron-figs: 8 SVG yazıldı →', OUT);
+console.log('taseron-figs: 28 SVG yazıldı →', OUT);

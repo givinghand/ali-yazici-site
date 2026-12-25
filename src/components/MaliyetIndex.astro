@@ -1,4 +1,5 @@
 ---
+import { E } from '../lib/cumle';
 // /yapi-maliyeti: örnek hesapların listesi ve 18 grubun örnek tutarları
 import Detay from './Detay.astro';
 import MaliyetLinks from './MaliyetLinks.astro';
@@ -7,24 +8,24 @@ import { GRUPLAR, RG, YIL } from '../data/yapi-maliyet';
 import { EUR, KUR_TARIH } from '../lib/veri';
 import { yazim } from '../lib/yazim';
 import { fmtDate } from '../data/site';
-import { tt, href } from '../i18n';
-interface Props { lang: 'tr' | 'en' }
+import { tt, href, type Lang } from '../i18n';
+interface Props { lang: Lang }
 const { lang } = Astro.props;
-const T = tt(lang), tr = lang === 'tr', { n, tl, eur } = yazim(tr);
+const T = tt(lang), tr = lang === 'tr', { n, tl, eur } = yazim(lang);
 const ev = [80, 100, 120, 150, 180, 200, 250, 300, 400].map((a) => { const g = GRUPLAR.find((x) => x.id === (a < 200 ? 'III.B' : 'III.C'))!; return { a, g: g.id, b: a * g.tl }; });
 const faq: [string, string][] = [
-  [T(`${YIL} yapı yaklaşık birim maliyeti ne kadar?`, `What are the official unit costs in Türkiye in ${YIL}?`), T('Resmî tabloda müstakil konut 200 m² altında 21.050 TL/m², 200–500 m² arasında 23.400 TL/m²’dir. Üç kata kadar apartman 19.800 TL/m², üç katın üstü 21,50 m’ye kadar 21.050 TL/m². Hepsi KDV hariçtir.', 'In the official table a detached house below 200 m² is TRY 21,050/m² and between 200 and 500 m² TRY 23,400/m². Apartment blocks up to three storeys are TRY 19,800/m², and above that up to 21.50 m TRY 21,050/m². All exclude VAT.')],
+  [T(`${YIL} yapı yaklaşık birim maliyeti ne kadar?`, E`What are the official unit costs in Türkiye in ${YIL}?`), T('Resmî tabloda müstakil konut 200 m² altında 21.050 TL/m², 200–500 m² arasında 23.400 TL/m²’dir. Üç kata kadar apartman 19.800 TL/m², üç katın üstü 21,50 m’ye kadar 21.050 TL/m². Hepsi KDV hariçtir.', 'In the official table a detached house below 200 m² is TRY 21,050/m² and between 200 and 500 m² TRY 23,400/m². Apartment blocks up to three storeys are TRY 19,800/m², and above that up to 21.50 m TRY 21,050/m². All exclude VAT.')],
   [T('Bu rakamlar anahtar teslim fiyat mı?', 'Are these turnkey prices?'), T('Hayır. Bakanlığın resmî hesaplar için yayımladığı ülke geneli bedellerdir. Teklif; zemin, bölge, malzeme ve ödeme koşullarına göre bunun altında ya da üstünde çıkar.', 'No. They are national figures published for official calculations. A quote can be lower or higher depending on ground, region, finishes and payment terms.')],
   [T('Tutarlar ne sıklıkla güncellenir?', 'How often are the figures updated?'), T('Resmî birim bedeller yılda bir tebliğle değişir. Kaba yapı kalemleri her ay açıklanan endekslerle, EUR karşılığı ise iş günlerinde TCMB kuruyla yenilenir.', 'Official unit costs change once a year by communiqué. Frame items follow the monthly indices, and the EUR equivalent follows the CBRT rate on working days.')],
 ];
 ---
-<Detay lang={lang} variant="tools" title={T(`Yapı Yaklaşık Maliyeti Örnekleri ${YIL}: m² ve Gruba Göre`, `Official Building Cost Examples ${YIL}, Türkiye`)} h1={T('Yapı türüne ve alana göre yedi örnek hesap', 'Seven worked examples using Türkiye’s official unit costs')}
-  description={T(`100–300 m² müstakil evler ve üç yapı grubu için ${YIL} yaklaşık maliyet, karkas ve denetim hizmeti örneklerini karşılaştırın.`, `Compare ${YIL} official cost basis, structural frame and inspection fee examples for 100–300 m² detached houses and three building groups in Türkiye.`)}
-  lede={T(`Tablodaki tutarlar, seçilen yapı grubunun ${YIL} birim bedeline örnek olarak %20 KDV eklenerek hesaplandı. Kaba yapı ve denetim hizmeti hesapları her örnekte ayrı gösteriliyor.`, `The amounts apply an example VAT rate of 20% to the ${YIL} official unit cost of the selected group. Each example shows the structural frame and the inspection fee separately.`)}
+<Detay lang={lang} variant="tools" title={T(`Yapı Yaklaşık Maliyeti Örnekleri ${YIL}: m² ve Gruba Göre`, E`Official Building Cost Examples ${YIL}, Türkiye`)} h1={T('Yapı türüne ve alana göre yedi örnek hesap', 'Seven worked examples using Türkiye’s official unit costs')}
+  description={T(`100–300 m² müstakil evler ve üç yapı grubu için ${YIL} yaklaşık maliyet, karkas ve denetim hizmeti örneklerini karşılaştırın.`, E`Compare ${YIL} official cost basis, structural frame and inspection fee examples for 100–300 m² detached houses and three building groups in Türkiye.`)}
+  lede={T(`Tablodaki tutarlar, seçilen yapı grubunun ${YIL} birim bedeline örnek olarak %20 KDV eklenerek hesaplandı. Kaba yapı ve denetim hizmeti hesapları her örnekte ayrı gösteriliyor.`, E`The amounts apply an example VAT rate of 20% to the ${YIL} official unit cost of the selected group. Each example shows the structural frame and the inspection fee separately.`)}
   image={`/og/${T('yapi-maliyeti', 'en-building-cost')}.png`}
   crumbs={[[T('Örnek yapı hesapları', 'Worked building examples')]]} meta={[[T('Pafta', 'Sheet'), 'C-400'], [T('Tür', 'Type'), T('Örnek hesap', 'Worked examples')], [T('Sayfa', 'Pages'), String(SENARYO.length)], [T('Veri', 'Data'), `RG ${RG.sayi}`]]}
-  faq={faq} yan={[{ ad: T('Kendi yapın için hesapla', 'Calculate your own'), link: [[T('Yapı yaklaşık maliyeti', 'Building unit cost'), href('/araclar/yapi-yaklasik-maliyet', lang)], [T('Kaba yapı maliyeti', 'Structural frame cost'), href('/araclar/kaba-yapi-maliyet', lang)], [T('Yapı denetim bedeli', 'Building inspection fee'), href('/araclar/yapi-denetim-bedeli', lang)]] }, { ad: T('Güncel', 'Current'), link: [[T('Aylık kaba yapı maliyeti', 'Monthly frame cost'), tr ? '/insaat-maliyet-endeksi' : '/en/construction-cost-index'], [T('Birim maliyet nedir?', 'What is the unit cost?'), tr ? '/sozluk/yapi-yaklasik-birim-maliyeti' : '/en/glossary/building-unit-cost']] }]}>
-  <h2>{T(`${YIL} yapı yaklaşık maliyeti örnekleri`, `${YIL} official cost basis examples`)}</h2>
+  faq={faq} yan={[{ ad: T('Kendi yapın için hesapla', 'Calculate your own'), link: [[T('Yapı yaklaşık maliyeti', 'Building unit cost'), href('/araclar/yapi-yaklasik-maliyet', lang)], [T('Kaba yapı maliyeti', 'Structural frame cost'), href('/araclar/kaba-yapi-maliyet', lang)], [T('Yapı denetim bedeli', 'Building inspection fee'), href('/araclar/yapi-denetim-bedeli', lang)]] }, { ad: T('Güncel', 'Current'), link: [[T('Aylık kaba yapı maliyeti', 'Monthly frame cost'), href('/insaat-maliyet-endeksi', lang)], [T('Birim maliyet nedir?', 'What is the unit cost?'), href('/sozluk/yapi-yaklasik-birim-maliyeti', lang)]] }]}>
+  <h2>{T(`${YIL} yapı yaklaşık maliyeti örnekleri`, E`${YIL} official cost basis examples`)}</h2>
   <p>{T('Alan, kat sayısı ve yapı grubu birer varsayımdır. Kendi yapınızın grubunu alanına, yüksekliğine ve kullanımına göre seçin.', 'The area, number of storeys and building group are assumptions. Choose the group of your own building by area, height and use.')}</p>
   <MaliyetLinks lang={lang} />
   <h2>{T('Müstakil ev, alana göre', 'Detached house by area')}</h2>
@@ -32,7 +33,7 @@ const faq: [string, string][] = [
     <thead><tr><th>{T('Alan', 'Area')}</th><th>{T('Grup', 'Group')}</th><th class="r">{T('Yaklaşık maliyet, KDV hariç', 'Official cost basis, excluding VAT')}</th><th class="r">{T('Örnek %20 KDV ile', 'With 20% VAT (example)')}</th><th class="r">{T('EUR, KDV dahil', 'EUR, incl. VAT')}</th></tr></thead>
     <tbody>{ev.map((x) => <tr><th>{x.a} m²</th><td>{x.g}</td><td class="r">{tl(x.b)}</td><td class="r">{tl(x.b * 1.2)}</td><td class="r">{eur((x.b * 1.2) / EUR)}</td></tr>)}</tbody>
   </table></div>
-  <p class="dt-not">{T(`200 m²’de grup değiştiği için bedel sıçrar. EUR, ${fmtDate(new Date(KUR_TARIH), lang)} tarihli TCMB satış kuruyla.`, `The cost jumps at 200 m² because the group changes. EUR at the CBRT selling rate of ${fmtDate(new Date(KUR_TARIH), lang)}.`)}</p>
+  <p class="dt-not">{T(`200 m²’de grup değiştiği için bedel sıçrar. EUR, ${fmtDate(new Date(KUR_TARIH), lang)} tarihli TCMB satış kuruyla.`, E`The cost jumps at 200 m² because the group changes. EUR at the CBRT selling rate of ${fmtDate(new Date(KUR_TARIH), lang)}.`)}</p>
   <h2>{T('18 grupta 1.000 m² yapı', '1,000 m² in all 18 groups')}</h2>
   <div class="dt-tw"><table>
     <thead><tr><th>{T('Grup', 'Group')}</th><th class="r">TL/m²</th><th class="r">{T('1.000 m², KDV hariç', '1,000 m², excl. VAT')}</th></tr></thead>

@@ -7,6 +7,7 @@
 //  4. Kapsama oranı gösterilir.  5. Farklı maliyet doğası olan şeyler tek satırda birleştirilmez.
 //  6. Her birim fiyat kendi para biriminde (EUR / TL / USD); kur tarihli ve kaynaklı tek girdi.
 //  7. Kütüphanedeki TL fiyatlar fiyat ayından son yayımlanan aya resmî endekslerle (TÜİK, TCMB) otomatik güncellenir.
+import { E as Ce, Sayi, duz } from './cumle.ts';
 import { KABUL_MAP } from '../data/asrs-kabuller.js';
 import { BOLGE_IL, BOLGE_KAYNAK } from '../data/bolge-endeks.js';
 
@@ -842,38 +843,38 @@ export function hesapla(S, X = null) {
 
   // Tutarlılık uyarıları: hesabı değiştirmez, girdinin gerçekçiliğini sorgular
   function uyarilar() {
-    const u = [], ek = (kod, tr, en) => u.push({ kod, tr, en });
+    const u = [], ek = (kod, tr, c) => u.push({ kod, tr, en: duz(c), c });
     const f = (v, d = 0) => (isN(v) ? v.toLocaleString('tr-TR', { maximumFractionDigits: d }) : '—');
-    const fe = (v, d = 0) => (isN(v) ? v.toLocaleString('en-GB', { maximumFractionDigits: d }) : '—');
-    for (const [k, tr, en] of PROJE) { const v = PU[k]; if (isN(v) && (v < 0 || (v === 0 && !SIFIR_OLUR.has(k)))) ek('girdi', `${tr}: ${f(v, 2)} geçersiz, boş sayıldı.`, `${en}: ${fe(v, 2)} is invalid and treated as blank.`); }
+    const fe = (v, d = 0) => (isN(v) ? new Sayi(v.toLocaleString('en-GB', { maximumFractionDigits: d })) : '—');
+    for (const [k, tr, en] of PROJE) { const v = PU[k]; if (isN(v) && (v < 0 || (v === 0 && !SIFIR_OLUR.has(k)))) ek('girdi', `${tr}: ${f(v, 2)} geçersiz, boş sayıldı.`, Ce`${en}: ${fe(v, 2)} is invalid and treated as blank.`); }
     const uz = kapsamUyumsuz(S);
-    if (uz.length) ek('kapsam', `Seçilen depo tipinde beklenmeyen ${uz.length} kalem hesapta: ${uz.join(', ')}. İşi kimin üstlendiğini doğrulayın.`, `${uz.length} items not expected for this warehouse type are still included: ${uz.join(', ')}. Confirm who is responsible for them.`);
-    if (isN(P.crane) && P.crane > 0 && isN(P.koridor) && P.koridor > 0 && S.satir['MK-01'].on && P.crane !== P.koridor) ek('crane', P.crane > P.koridor ? `${f(P.koridor)} koridora ${f(P.crane)} makine girildi. Her koridorda bir makine çalışıyorsa fazlası yedek ya da yanlış girdidir.` : `${f(P.koridor)} koridora ${f(P.crane)} makine girildi. Koridor değiştiren makine ve transfer aracı (MK-05) gerekir.`, P.crane > P.koridor ? `${fe(P.crane)} machines entered for ${fe(P.koridor)} aisles. With one machine per aisle, the extra one is a spare or an input error.` : `${fe(P.crane)} machines entered for ${fe(P.koridor)} aisles. Aisle-changing machines and transfer cars (MK-05) are needed.`);
-    if (isN(S.kar) && S.kar < 0) ek('kar', `Kâr oranı eksi (%${f(S.kar, 2)}): teklif, maliyetin ${f((maliyet * -S.kar) / 100)} € altında. Bilerek zararına teklif değilse oranı düzeltin.`, `The margin is negative (${fe(S.kar, 2)}%): the bid is €${fe((maliyet * -S.kar) / 100)} below cost. Correct the rate unless you intend to bid at a loss.`);
-    if (isN(S.kdv) && S.kdv < 0) ek('kdv', `KDV oranı eksi olamaz (%${f(S.kdv, 2)}).`, `The VAT rate cannot be negative (${fe(S.kdv, 2)}%).`);
-    if (isN(S.kar) && S.kar > KAR_UST) ek('kar', `Kâr oranı %${f(S.kar, 2)} olağan üst sınırın (%${f(KAR_UST)}) üstünde; yazım hatası sayıldı, teklife katılmadı.`, `A ${fe(S.kar, 2)}% markup is above the usual limit (${fe(KAR_UST)}%); treated as a typo and left out of the bid.`);
-    if (isN(S.kdv) && S.kdv > KDV_UST) ek('kdv', `KDV oranı %${f(S.kdv, 2)} olağan üst sınırın (%${f(KDV_UST)}) üstünde; teklife katılmadı.`, `A ${fe(S.kdv, 2)}% VAT rate is above the usual limit (${fe(KDV_UST)}%); left out of the bid.`);
-    if (isN(S.rezerv) && !rezOk) ek('rezerv', `Yönetim rezervi oranı %${f(S.rezerv, 2)}, 0 ile ${f(KAR_UST)} arasında olmalı; bütçeye katılmadı.`, `The management reserve rate of ${fe(S.rezerv, 2)}% must be between 0 and ${fe(KAR_UST)}; left out of the budget.`);
+    if (uz.length) ek('kapsam', `Seçilen depo tipinde beklenmeyen ${uz.length} kalem hesapta: ${uz.join(', ')}. İşi kimin üstlendiğini doğrulayın.`, Ce`${uz.length} items not expected for this warehouse type are still included: ${uz.join(', ')}. Confirm who is responsible for them.`);
+    if (isN(P.crane) && P.crane > 0 && isN(P.koridor) && P.koridor > 0 && S.satir['MK-01'].on && P.crane !== P.koridor) ek('crane', P.crane > P.koridor ? `${f(P.koridor)} koridora ${f(P.crane)} makine girildi. Her koridorda bir makine çalışıyorsa fazlası yedek ya da yanlış girdidir.` : `${f(P.koridor)} koridora ${f(P.crane)} makine girildi. Koridor değiştiren makine ve transfer aracı (MK-05) gerekir.`, P.crane > P.koridor ? Ce`${fe(P.crane)} machines entered for ${fe(P.koridor)} aisles. With one machine per aisle, the extra one is a spare or an input error.` : Ce`${fe(P.crane)} machines entered for ${fe(P.koridor)} aisles. Aisle-changing machines and transfer cars (MK-05) are needed.`);
+    if (isN(S.kar) && S.kar < 0) ek('kar', `Kâr oranı eksi (%${f(S.kar, 2)}): teklif, maliyetin ${f((maliyet * -S.kar) / 100)} € altında. Bilerek zararına teklif değilse oranı düzeltin.`, Ce`The margin is negative (${fe(S.kar, 2)}%): the bid is €${fe((maliyet * -S.kar) / 100)} below cost. Correct the rate unless you intend to bid at a loss.`);
+    if (isN(S.kdv) && S.kdv < 0) ek('kdv', `KDV oranı eksi olamaz (%${f(S.kdv, 2)}).`, Ce`The VAT rate cannot be negative (${fe(S.kdv, 2)}%).`);
+    if (isN(S.kar) && S.kar > KAR_UST) ek('kar', `Kâr oranı %${f(S.kar, 2)} olağan üst sınırın (%${f(KAR_UST)}) üstünde; yazım hatası sayıldı, teklife katılmadı.`, Ce`A ${fe(S.kar, 2)}% markup is above the usual limit (${fe(KAR_UST)}%); treated as a typo and left out of the bid.`);
+    if (isN(S.kdv) && S.kdv > KDV_UST) ek('kdv', `KDV oranı %${f(S.kdv, 2)} olağan üst sınırın (%${f(KDV_UST)}) üstünde; teklife katılmadı.`, Ce`A ${fe(S.kdv, 2)}% VAT rate is above the usual limit (${fe(KDV_UST)}%); left out of the bid.`);
+    if (isN(S.rezerv) && !rezOk) ek('rezerv', `Yönetim rezervi oranı %${f(S.rezerv, 2)}, 0 ile ${f(KAR_UST)} arasında olmalı; bütçeye katılmadı.`, Ce`The management reserve rate of ${fe(S.rezerv, 2)}% must be between 0 and ${fe(KAR_UST)}; left out of the budget.`);
     const neg = satirlar.filter((x) => x.negatif).map((x) => x.kod);
-    if (neg.length) ek('negatif', `Eksi miktar ya da birim fiyat geçersiz, boş sayıldı: ${neg.join(', ')}. İndirim için FN-09 ya da kâr oranını kullanın.`, `Negative quantities or unit prices are invalid and treated as blank: ${neg.join(', ')}. Use FN-09 or the margin for discounts.`);
-    if (KR.tarih && Date.parse(KR.tarih) > Date.now() + 864e5) ek('kur', `Kur tarihi (${KR.tarih}) ileri bir tarih; yayımlanmış bir kur girin.`, `The FX date (${KR.tarih}) is in the future; enter a published rate.`);
+    if (neg.length) ek('negatif', `Eksi miktar ya da birim fiyat geçersiz, boş sayıldı: ${neg.join(', ')}. İndirim için FN-09 ya da kâr oranını kullanın.`, Ce`Negative quantities or unit prices are invalid and treated as blank: ${neg.join(', ')}. Use FN-09 or the margin for discounts.`);
+    if (KR.tarih && Date.parse(KR.tarih) > Date.now() + 864e5) ek('kur', `Kur tarihi (${KR.tarih}) ileri bir tarih; yayımlanmış bir kur girin.`, Ce`The FX date (${KR.tarih}) is in the future; enter a published rate.`);
     if (!LIB) return u;
     if (Y) {
       if (Y.aralik) {
         const ar = `${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.aralik.std)} standart (1000×1200) ile ${f(Y.aralik.eur)} Euro (800×1200) palet sığar`;
-        const are = `${fe(Y.A)} aisles × ${Y.d === 2 ? 'double' : 'single'}-deep × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length hold about ${fe(Y.aralik.std)} standard (1000×1200) to ${fe(Y.aralik.eur)} Euro (800×1200) pallets`;
-        if (P.palet > Y.aralik.eur) ek('yerlesim', `${ar}; girilen kapasite ${f(P.palet)} Euro paletle bile sığmaz. Kapasiteyi ya da yerleşimi kontrol edin.`, `${are}; the capacity entered, ${fe(P.palet)}, does not fit even with Euro pallets. Check the capacity or the layout.`);
-        else if (P.palet < Y.aralik.std * 0.9) ek('yerlesimAz', `${ar}; girilen kapasite ${f(P.palet)} standart paletle bile %${f((1 - P.palet / Y.aralik.std) * 100)} az. Kapasiteyi, kat sayısını ya da boyu kontrol edin.`, `${are}; the capacity entered, ${fe(P.palet)}, is ${fe((1 - P.palet / Y.aralik.std) * 100)}% lower even with standard pallets. Check the capacity, the level count or the length.`);
+        const are = Ce`${fe(Y.A)} aisles × ${Y.d === 2 ? 'double-deep' : 'single-deep'} × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length hold about ${fe(Y.aralik.std)} standard (1000×1200) to ${fe(Y.aralik.eur)} Euro (800×1200) pallets`;
+        if (P.palet > Y.aralik.eur) ek('yerlesim', `${ar}; girilen kapasite ${f(P.palet)} Euro paletle bile sığmaz. Kapasiteyi ya da yerleşimi kontrol edin.`, Ce`${are}; the capacity entered, ${fe(P.palet)}, does not fit even with Euro pallets. Check the capacity or the layout.`);
+        else if (P.palet < Y.aralik.std * 0.9) ek('yerlesimAz', `${ar}; girilen kapasite ${f(P.palet)} standart paletle bile %${f((1 - P.palet / Y.aralik.std) * 100)} az. Kapasiteyi, kat sayısını ya da boyu kontrol edin.`, Ce`${are}; the capacity entered, ${fe(P.palet)}, is ${fe((1 - P.palet / Y.aralik.std) * 100)}% lower even with standard pallets. Check the capacity, the level count or the length.`);
       } else {
-        if (Y.d && P.palet > Y.kapasite) ek('yerlesim', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)}. Kapasiteyi ya da yerleşimi kontrol edin.`, `${fe(Y.A)} aisles × ${Y.d === 2 ? 'double' : 'single'}-deep × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered is ${fe(P.palet)}. Check the capacity or the layout.`);
-        else if (Y.d && P.palet < Y.kapasite * 0.9) ek('yerlesimAz', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)} bundan %${f((1 - P.palet / Y.kapasite) * 100)} az. Kapasiteyi, kat sayısını ya da boyu kontrol edin.`, `${fe(Y.A)} aisles × ${Y.d === 2 ? 'double' : 'single'}-deep × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered, ${fe(P.palet)}, is ${fe((1 - P.palet / Y.kapasite) * 100)}% lower. Check the capacity, the level count or the length.`);
+        if (Y.d && P.palet > Y.kapasite) ek('yerlesim', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)}. Kapasiteyi ya da yerleşimi kontrol edin.`, Ce`${fe(Y.A)} aisles × ${Y.d === 2 ? 'double-deep' : 'single-deep'} × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered is ${fe(P.palet)}. Check the capacity or the layout.`);
+        else if (Y.d && P.palet < Y.kapasite * 0.9) ek('yerlesimAz', `Girilen ${f(Y.A)} koridor × ${Y.d === 2 ? 'çift' : 'tek'} derinlikli × ${f(Y.kat)} kat ve ${f(Y.L, 1)} m boyla yaklaşık ${f(Y.kapasite)} kullanılabilir konum çıkıyor; girilen kapasite ${f(P.palet)} bundan %${f((1 - P.palet / Y.kapasite) * 100)} az. Kapasiteyi, kat sayısını ya da boyu kontrol edin.`, Ce`${fe(Y.A)} aisles × ${Y.d === 2 ? 'double-deep' : 'single-deep'} × ${fe(Y.kat)} levels at ${fe(Y.L, 1)} m length give about ${fe(Y.kapasite)} usable positions; the capacity entered, ${fe(P.palet)}, is ${fe((1 - P.palet / Y.kapasite) * 100)}% lower. Check the capacity, the level count or the length.`);
       }
-      if (Y.Wgerek && Y.W < Y.Wgerek) ek('en', `${f(Y.A)} koridor ${Y.d === 2 ? 'çift' : 'tek'} derinlikli raf için en az ${f(Y.Wgerek, 1)} m en gerekir; girilen en ${f(Y.W, 1)} m.`, `${fe(Y.A)} aisles of ${Y.d === 2 ? 'double' : 'single'}-deep racking need at least ${fe(Y.Wgerek, 1)} m width; the width entered is ${fe(Y.W, 1)} m.`);
-      if (Y.kat > Y.katMax) ek('kat', `${f(Y.kat)} kat ${f(P.H)} m saçağa sığmaz; bu depo tipinde kat aralığı yaklaşık ${f(Y.katAra, 2)} m, en çok ${f(Y.katMax)} kat.`, `${fe(Y.kat)} levels do not fit a ${fe(P.H)} m eaves height; with about ${fe(Y.katAra, 2)} m per level this type allows at most ${fe(Y.katMax)}.`);
-      if (Y.tonajBek && Math.abs(P.tonaj / Y.tonajBek - 1) > 0.35) ek('tonajKontrol', `Girilen tonaj (${f(P.tonaj)} t) bu konum sayısı ve yükseklik için olağan değerden (yaklaşık ${f(Y.tonajBek)} t) %${f(Math.abs(P.tonaj / Y.tonajBek - 1) * 100)} ${P.tonaj > Y.tonajBek ? 'yüksek' : 'düşük'}. Statik hesabı kontrol edin.`, `The tonnage entered (${fe(P.tonaj)} t) is ${fe(Math.abs(P.tonaj / Y.tonajBek - 1) * 100)}% ${P.tonaj > Y.tonajBek ? 'above' : 'below'} the usual value for these positions and height (about ${fe(Y.tonajBek)} t). Check the structural design.`);
-      if (Y.ayakBek && Math.abs(P.ayak / Y.ayakBek - 1) > 0.35) ek('ayakKontrol', `Girilen ayak sayısı (${f(P.ayak)}) koridor, derinlik ve boydan beklenen değerden (yaklaşık ${f(Y.ayakBek)}) çok farklı.`, `The number of uprights entered (${fe(P.ayak)}) differs a lot from the value expected from aisles, depth and length (about ${fe(Y.ayakBek)}).`);
-      if (P.H > Y.Hmax) ek('yukseklik', `Saçak ${f(P.H)} m bu depo tipinin olağan sınırının (${f(Y.Hmax)} m) üstünde; makine ve raf teklifini üreticiden alın.`, `Eaves of ${fe(P.H)} m exceed the usual limit for this type (${fe(Y.Hmax)} m); get machine and racking quotes from the manufacturer.`);
-      if (Y.hareket && Y.hareketKap && Y.hareketKap < Y.hareket) ek('hareket', `${f(Y.A)} koridorun saatlik kapasitesi yaklaşık ${f(Y.hareketKap)} hareket; istenen ${f(Y.hareket)} hareket için en az ${f(Math.ceil(Y.hareket / Y.q))} koridor gerekir.`, `${fe(Y.A)} aisles handle about ${fe(Y.hareketKap)} moves/h; ${fe(Y.hareket)} moves/h need at least ${fe(Math.ceil(Y.hareket / Y.q))} aisles.`);
+      if (Y.Wgerek && Y.W < Y.Wgerek) ek('en', `${f(Y.A)} koridor ${Y.d === 2 ? 'çift' : 'tek'} derinlikli raf için en az ${f(Y.Wgerek, 1)} m en gerekir; girilen en ${f(Y.W, 1)} m.`, Ce`${fe(Y.A)} aisles of ${Y.d === 2 ? 'double-deep' : 'single-deep'} racking need at least ${fe(Y.Wgerek, 1)} m width; the width entered is ${fe(Y.W, 1)} m.`);
+      if (Y.kat > Y.katMax) ek('kat', `${f(Y.kat)} kat ${f(P.H)} m saçağa sığmaz; bu depo tipinde kat aralığı yaklaşık ${f(Y.katAra, 2)} m, en çok ${f(Y.katMax)} kat.`, Ce`${fe(Y.kat)} levels do not fit a ${fe(P.H)} m eaves height; with about ${fe(Y.katAra, 2)} m per level this type allows at most ${fe(Y.katMax)}.`);
+      if (Y.tonajBek && Math.abs(P.tonaj / Y.tonajBek - 1) > 0.35) ek('tonajKontrol', `Girilen tonaj (${f(P.tonaj)} t) bu konum sayısı ve yükseklik için olağan değerden (yaklaşık ${f(Y.tonajBek)} t) %${f(Math.abs(P.tonaj / Y.tonajBek - 1) * 100)} ${P.tonaj > Y.tonajBek ? 'yüksek' : 'düşük'}. Statik hesabı kontrol edin.`, Ce`The tonnage entered (${fe(P.tonaj)} t) is ${fe(Math.abs(P.tonaj / Y.tonajBek - 1) * 100)}% ${P.tonaj > Y.tonajBek ? 'above' : 'below'} the usual value for these positions and height (about ${fe(Y.tonajBek)} t). Check the structural design.`);
+      if (Y.ayakBek && Math.abs(P.ayak / Y.ayakBek - 1) > 0.35) ek('ayakKontrol', `Girilen ayak sayısı (${f(P.ayak)}) koridor, derinlik ve boydan beklenen değerden (yaklaşık ${f(Y.ayakBek)}) çok farklı.`, Ce`The number of uprights entered (${fe(P.ayak)}) differs a lot from the value expected from aisles, depth and length (about ${fe(Y.ayakBek)}).`);
+      if (P.H > Y.Hmax) ek('yukseklik', `Saçak ${f(P.H)} m bu depo tipinin olağan sınırının (${f(Y.Hmax)} m) üstünde; makine ve raf teklifini üreticiden alın.`, Ce`Eaves of ${fe(P.H)} m exceed the usual limit for this type (${fe(Y.Hmax)} m); get machine and racking quotes from the manufacturer.`);
+      if (Y.hareket && Y.hareketKap && Y.hareketKap < Y.hareket) ek('hareket', `${f(Y.A)} koridorun saatlik kapasitesi yaklaşık ${f(Y.hareketKap)} hareket; istenen ${f(Y.hareket)} hareket için en az ${f(Math.ceil(Y.hareket / Y.q))} koridor gerekir.`, Ce`${fe(Y.A)} aisles handle about ${fe(Y.hareketKap)} moves/h; ${fe(Y.hareket)} moves/h need at least ${fe(Math.ceil(Y.hareket / Y.q))} aisles.`);
     }
     if (sel('sicaklik') && sel('sicaklik') !== 'ortam' && !S.satir['RC-09'].on) ek('sicaklik', 'Soğuk ya da dondurucu depo seçildi ama iklimlendirme (RC-09) kapsam dışı. Soğutmayı kimin yaptığını doğrulayın.', 'A chilled or frozen store is selected but climate control (RC-09) is out of scope. Confirm who provides refrigeration.');
     // Paket çapraz kontrolü: grup toplamı denetimin parametrik formülünden çok saparsa
@@ -884,22 +885,22 @@ export function hesapla(S, X = null) {
       for (const [k, v] of Object.entries(formul)) {
         const G = gt(k); if (!G || !G.aktif || G.eksik || !(G.tutar > 0)) continue;
         const o = G.tutar / v - 1;
-        if (Math.abs(o) > sap) ek('capraz', `${k} grubu (${f(G.tutar)} €) parametrik kontrol değerinden (${f(v)} €) %${f(Math.abs(o) * 100)} ${o > 0 ? 'yüksek' : 'düşük'}. Kapsamı ve adetleri kontrol edin.`, `Group ${k} (€${fe(G.tutar)}) is ${fe(Math.abs(o) * 100)}% ${o > 0 ? 'above' : 'below'} the parametric check value (€${fe(v)}). Check scope and quantities.`);
+        if (Math.abs(o) > sap) ek('capraz', `${k} grubu (${f(G.tutar)} €) parametrik kontrol değerinden (${f(v)} €) %${f(Math.abs(o) * 100)} ${o > 0 ? 'yüksek' : 'düşük'}. Kapsamı ve adetleri kontrol edin.`, Ce`Group ${k} (€${fe(G.tutar)}) is ${fe(Math.abs(o) * 100)}% ${o > 0 ? 'above' : 'below'} the parametric check value (€${fe(v)}). Check scope and quantities.`);
       }
     }
     const kv = (id) => KABUL_MAP[id]?.deger;
     if (isN(P.tonaj) && P.tonaj > 0 && isN(P.koridor) && P.koridor > 0 && AILE[sel('depoTipi')] === 'palet') {
       const tk = P.tonaj / P.koridor;
-      if (tk > kv('U.korTonUst')) ek('korTon', `Koridor başına ${f(tk)} t çok yüksek: vinç sayısı az, çelik montaj süresi uzun çıkar.`, `${fe(tk)} t per aisle is very high: few cranes and a long steel erection duration.`);
+      if (tk > kv('U.korTonUst')) ek('korTon', `Koridor başına ${f(tk)} t çok yüksek: vinç sayısı az, çelik montaj süresi uzun çıkar.`, Ce`${fe(tk)} t per aisle is very high: few cranes and a long steel erection duration.`);
     }
     if (isN(P.tonaj) && P.tonaj > 0 && isN(P.palet) && P.palet > 0 && AILE[sel('depoTipi')] === 'palet') {
       const pt = P.palet / P.tonaj;
-      if (pt < 4 || pt > 20) ek('palTon', `Ton başına ${f(pt, 1)} palet pozisyonu olağan aralığın (4–20) dışında; tonaj ya da palet sayısını kontrol edin.`, `${fe(pt, 1)} pallet positions per tonne is outside the usual range (4–20); check tonnage or pallet count.`);
+      if (pt < 4 || pt > 20) ek('palTon', `Ton başına ${f(pt, 1)} palet pozisyonu olağan aralığın (4–20) dışında; tonaj ya da palet sayısını kontrol edin.`, Ce`${fe(pt, 1)} pallet positions per tonne is outside the usual range (4–20); check tonnage or pallet count.`);
     }
     const ctx = { eksik: [], kabul: new Set(), turetilen: new Set() };
     const [g] = resolver(ctx, null);
     const vinc = g('d.vinc'), pik = g('d.pikKisi'), sure = g(p('sure'));
-    if (isN(pik) && isN(vinc) && vinc > 0 && pik / vinc > kv('U.pikVinc')) ek('pikVinc', `Vinç başına ${f(pik / vinc)} kişi: ${f(vinc)} kule vinç bu ekibi taşıyamaz. Süreyi uzatın ya da vinç sayısını artırın.`, `${fe(pik / vinc)} people per crane: ${fe(vinc)} tower cranes cannot serve this crew. Extend the duration or add cranes.`);
+    if (isN(pik) && isN(vinc) && vinc > 0 && pik / vinc > kv('U.pikVinc')) ek('pikVinc', `Vinç başına ${f(pik / vinc)} kişi: ${f(vinc)} kule vinç bu ekibi taşıyamaz. Süreyi uzatın ya da vinç sayısını artırın.`, Ce`${fe(pik / vinc)} people per crane: ${fe(vinc)} tower cranes cannot serve this crew. Extend the duration or add cranes.`);
     if (isN(P.sure) && P.sure > 0) {
       const pr = sel('vardiyaProfil');
       const ag = g('d.adamGun');
@@ -907,12 +908,12 @@ export function hesapla(S, X = null) {
         const gp = 1 + kv('F.gecePay'), pp = 1 + kv('F.pazarPay');
         const pay = pr === 'cift' ? 1 : pr === 'pazar' ? 1 / gp : 1 / (gp * pp);
         const ger = ag / (vinc * kv('F.kapasite') * pay);
-        if (P.sure < ger * 0.8) ek('sure', `Girilen ${f(P.sure)} ay, ${f(vinc)} vinçle gereken yaklaşık ${f(ger)} aydan kısa. Vinç kapasitesi yetmez; pik kişi sayısı gerçekçi değil.`, `The ${fe(P.sure)} months entered is shorter than the ~${fe(ger)} months ${fe(vinc)} cranes need. Crane capacity is insufficient; the peak headcount is unrealistic.`);
+        if (P.sure < ger * 0.8) ek('sure', `Girilen ${f(P.sure)} ay, ${f(vinc)} vinçle gereken yaklaşık ${f(ger)} aydan kısa. Vinç kapasitesi yetmez; pik kişi sayısı gerçekçi değil.`, Ce`The ${fe(P.sure)} months entered is shorter than the ~${fe(ger)} months ${fe(vinc)} cranes need. Crane capacity is insufficient; the peak headcount is unrealistic.`);
       }
     }
-    if (isN(sure) && sure > 30) ek('sure', `Çelik montaj süresi ${f(sure)} ay: vinç sayısını artırmayı ya da çift vardiyayı değerlendirin.`, `Steel erection duration of ${fe(sure)} months: consider more cranes or double shifts.`);
-    if (isN(P.ss) && P.ss >= 0.5 && ['bes', 'yok'].includes(sel('deprem'))) ek('ss', `Ss = ${f(P.ss, 2)} g yüksek deprem bölgesi; seçilen deprem modül aralığı seyrek kalabilir. Statik projeyi kontrol edin.`, `Ss = ${fe(P.ss, 2)} g is a high seismic zone; the selected module spacing may be too sparse. Check the structural design.`);
-    if (KR.tarih) { const gun = (Date.now() - Date.parse(KR.tarih)) / 864e5; if (gun > 30) ek('kur', `Kur ${f(gun)} gün önceye ait; güncel kuru girin.`, `The FX rate is ${fe(gun)} days old; enter a current rate.`); }
+    if (isN(sure) && sure > 30) ek('sure', `Çelik montaj süresi ${f(sure)} ay: vinç sayısını artırmayı ya da çift vardiyayı değerlendirin.`, Ce`Steel erection duration of ${fe(sure)} months: consider more cranes or double shifts.`);
+    if (isN(P.ss) && P.ss >= 0.5 && ['bes', 'yok'].includes(sel('deprem'))) ek('ss', `Ss = ${f(P.ss, 2)} g yüksek deprem bölgesi; seçilen deprem modül aralığı seyrek kalabilir. Statik projeyi kontrol edin.`, Ce`Ss = ${fe(P.ss, 2)} g is a high seismic zone; the selected module spacing may be too sparse. Check the structural design.`);
+    if (KR.tarih) { const gun = (Date.now() - Date.parse(KR.tarih)) / 864e5; if (gun > 30) ek('kur', `Kur ${f(gun)} gün önceye ait; güncel kuru girin.`, Ce`The FX rate is ${fe(gun)} days old; enter a current rate.`); }
     return u;
   }
 

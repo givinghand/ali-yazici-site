@@ -1,5 +1,5 @@
 // Proje sayfalarındaki "Örnek iş": yöntemi gösteren, rakamları temsilî kısa çözümler (anahtar = firma slug'ı).
-// Projenin gerçek ölçü, fiyat ya da kayıtları buraya yazılmaz. TR/EN dışındaki diller İngilizce sayfaya bağlantı verir.
+// Projenin gerçek ölçü, fiyat ya da kayıtları buraya yazılmaz.
 import type { Gorsel } from '../lib/gorsel';
 type O = { h: string; p: string; th: string[]; tr: string[][]; s: string; l: [string, string][] };
 export const ORNEK: Record<string, { tr: O; en: O }> = {

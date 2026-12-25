@@ -1,10 +1,11 @@
-// Diller. TR ve EN sitenin tamamını taşır; DE/FR/ES/AR/RU ana sayfa, Hakkımda, proje dosyaları ve CV'yi taşır.
-// Yeni dillerin metinleri src/data/i18n/<dil>.json içindedir:
+// Diller. Her sayfa yedi dilde vardır; yeni sayfa eklenince yedi dilde yazılır.
+// DE/FR/ES/AR/RU metinleri src/data/i18n/<dil>.json içindedir:
 //   ui: İngilizce arayüz metni → çeviri (bileşenlerdeki T('Türkçe', 'English') çağrıları buradan okunur)
 //   cv: cv.json'daki İngilizce alanın yolu → [İngilizce metnin özeti, çeviri]; İngilizce metin değişirse
 //       özet tutmaz ve o alan çeviri güncellenene kadar İngilizce gösterilir (derlemede uyarı verilir).
 import { enSlug, trSlug } from './data/enslugs';
 import { TERIM_EN, SABLON_EN, MALIYET_EN } from './data/adresler';
+import { cevir, duz, sayiBicim, type Cumle } from './lib/cumle';
 import de from './data/i18n/de.json';
 import fr from './data/i18n/fr.json';
 import es from './data/i18n/es.json';
@@ -31,17 +32,28 @@ export const PACKS: Record<XLang, Pack> = { de, fr, es, ar, ru } as any;
 
 // Eksik çeviriler derleme sonunda raporlanır (astro.config.mjs)
 const miss: Set<string> = ((globalThis as any).__i18nMiss ||= new Set<string>());
-export const ui = (lang: Lang, en: string) => {
-  if (!isX(lang)) return en;
-  const v = PACKS[lang].ui[en];
-  if (v === undefined) miss.add(`${lang} ui: ${en}`);
-  return v ?? en;
+const YAZ: Record<string, (s: string) => string> = {};
+export const ui = (lang: Lang, en: string | Cumle): string => {
+  if (!isX(lang)) return duz(en);
+  return cevir(en, (k) => PACKS[lang].ui[k], (YAZ[lang] ||= sayiBicim(yerel(lang))), (k) => miss.add(`${lang} ui: ${k}`));
 };
-export const tt = (lang: Lang) => (tr: string, en: string) => (lang === 'tr' ? tr : ui(lang, en));
+type Ceviri = { (tr: string, en: string | Cumle): string; <V>(tr: V, en: V): V };
+export const tt = (lang: Lang) => ((tr: any, en: any) => (lang === 'tr' ? tr : typeof en === 'string' || (en && en.k !== undefined && Array.isArray(en.a)) ? ui(lang, en) : kopya(lang, tr, en))) as Ceviri;
+// {tr, en} kaydının sayfa dilindeki kopyası; İngilizce taraftaki bütün metinler çevrilir
+export const kopya = <V>(lang: Lang, tr: V, en: V): V => {
+  if (lang === 'tr') return tr;
+  if (lang === 'en') return en;
+  const c = (v: any): any => (typeof v === 'string' ? (/^(https?:|\/)/.test(v) ? v : ui(lang, v)) : Array.isArray(v) ? v.map(c) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, c(x)])) : v);
+  return c(en);
+};
 // Nesne biçimli etiket listeleri için: loc(lang, {..tr..}, {..en..})
 export const loc = <T extends Record<string, string>>(lang: Lang, tr: T, en: T): T =>
   (lang === 'tr' ? tr : Object.fromEntries(Object.entries(en).map(([k, v]) => [k, ui(lang, v)])) as T);
 export const locale = (l: Lang) => langInfo(l).locale;
+// Sayı ve tarih yazımı: Arapçada da batı rakamları kullanılır
+export const yerel = (l: Lang) => (l === 'ar' ? 'ar-u-nu-latn' : locale(l));
+// Ondalık virgül kullanan diller
+export const virgul = (l: Lang) => l !== 'en' && l !== 'ar';
 
 const PAIRS: [string, string][] = [
   ['/', '/en'],
@@ -56,6 +68,7 @@ const PAIRS: [string, string][] = [
   ['/insaat-maliyet-endeksi', '/en/construction-cost-index'],
   ['/yazilar', '/en/posts'],
   ['/yayinlar', '/en/publications'],
+  ['/rss.xml', '/en/rss.xml'],
   ['/rehber', '/en/guide'],
   ['/sozluk', '/en/glossary'],
   ['/sablonlar', '/en/templates'],
@@ -83,19 +96,21 @@ export function altOf(path: string, lang: Lang): string {
 // Herhangi bir dildeki yolun Türkçe karşılığı
 function toTr(p: string): string {
   const m = p.match(/^\/(de|fr|es|ar|ru)(\/.*)?$/);
-  if (m) { const r = m[2] || ''; return r.startsWith('/projects/') ? '/projeler/' + r.slice(10) : r === '/about' ? '/hakkimda' : '/'; }
+  if (m) return m[2] ? altOf('/en' + m[2], 'en') : '/';
   if (p === '/en' || p.startsWith('/en/')) return altOf(p, 'en');
   return p;
 }
-// Bir sayfanın tüm dillerdeki karşılıkları. Yeni diller yalnızca ana sayfa, Hakkımda ve proje dosyalarını taşır.
+// Ek dillerde sayfası hazır bölümler (Türkçe adresin ilk parçası). Ek diller İngilizce adresin son parçasını kullanır: /de/glossary/column
+const HEP = ['', 'hakkimda', 'projeler'];
+const HEPSI = [...HEP, 'sozluk', 'araclar', 'yazilar', 'yayinlar', 'sablonlar', 'rehber', 'yapi-maliyeti', 'insaat-maliyet-endeksi', 'rss.xml'];
+export const ACIK: Record<XLang, string[]> = { de: HEPSI, fr: HEPSI, es: HEPSI, ar: HEPSI, ru: HEPSI };
+// Bir sayfanın tüm dillerdeki karşılıkları
 export function alternates(path: string, lang: Lang): Partial<Record<Lang, string>> {
   const p = path.replace(/\/+$/, '') || '/';
   const trp = lang === 'tr' ? p : toTr(p);
-  // Genel inşaat terimlerinin yalnız Türkçe sayfası vardır
-  if (trp.startsWith('/sozluk/') && !TERIM_EN[trp.slice(8)]) return { tr: trp };
   const out: Partial<Record<Lang, string>> = { tr: trp, en: altOf(trp, 'tr') };
-  const proj = trp.startsWith('/projeler/') ? trp.slice(10) : null;
-  if (trp === '/' || trp === '/hakkimda' || proj) for (const x of XLANGS) out[x] = proj ? `/${x}/projects/${proj}` : trp === '/' ? `/${x}` : `/${x}/about`;
+  const kok = trp.split('/')[1];
+  for (const x of XLANGS) if (ACIK[x].includes(kok)) out[x] = `/${x}` + out.en!.slice(3);
   return out;
 }
 // Dile göre yol: href('/araclar/fiyat-farki', 'en') → '/en/tools/price-escalation'.

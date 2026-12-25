@@ -1,0 +1,6 @@
+---
+import Glossary from '../../../components/Glossary.astro';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('sozluk')).map((lang) => ({ params: { lang } }));
+---
+<Glossary lang={Astro.params.lang as XLang} />

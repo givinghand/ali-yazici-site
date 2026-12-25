@@ -1,0 +1,6 @@
+---
+import ToolsIndex from '../../../components/ToolsIndex.astro';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('araclar')).map((lang) => ({ params: { lang } }));
+---
+<ToolsIndex lang={Astro.params.lang as XLang} />

@@ -1,11 +1,12 @@
 ---
 // Bir girdinin etkilediği türetilen değerler (canlı) ve kalem grupları. Veri AsrsTool'da etkiHaritasi()'ndan gelir.
 import { GRUPLAR, ETKI_TURETILEN } from '../lib/asrs-motor.js';
-interface Props { en: boolean; fx: { tur: string[]; turAll: string[]; n: number; kodlar: string[]; gr: [string, number][]; gost: string[]; liste: [string, [string, string, string][]][] } }
-const { fx, en } = Astro.props;
-const T = (tr: string, e: string) => (en ? e : tr);
-const GR = Object.fromEntries(GRUPLAR.map(([k, ad, e]) => [k, en ? e : ad]));
-const TA = Object.fromEntries(ETKI_TURETILEN.map(([k, tr, e]) => [k, en ? e : tr]));
+import { tt, type Lang } from '../i18n';
+interface Props { lang: Lang; fx: { tur: string[]; turAll: string[]; n: number; kodlar: string[]; gr: [string, number][]; gost: string[]; liste: [string, [string, string, string][]][] } }
+const { fx, lang } = Astro.props;
+const T = tt(lang);
+const GR = Object.fromEntries(GRUPLAR.map(([k, ad, e]) => [k, T(ad, e)]));
+const TA = Object.fromEntries(ETKI_TURETILEN.map(([k, tr, e]) => [k, T(tr, e)]));
 const bos = !fx.tur.length && !fx.n && !fx.gost.length;
 // Etki türü: q miktar, c çarpan (vardiya, bölge), t tutar (birim fiyat, kur ya da yüzde kaleminin tabanı)
 const TIP: Record<string, [string, string]> = { q: [T('miktar', 'quantity'), T('Kalemin miktarı değişir', 'The item quantity changes')], c: [T('çarpan', 'factor'), T('Tutar çarpanı değişir (vardiya, bölge)', 'The amount factor changes (shift, region)')], t: [T('tutar', 'amount'), T('Miktar aynı; birim fiyat, kur ya da yüzde tabanı üzerinden tutar değişir', 'Same quantity; the amount changes through unit price, FX or a percentage base')] };

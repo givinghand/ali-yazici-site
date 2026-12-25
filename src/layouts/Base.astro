@@ -21,13 +21,14 @@ import interTrUrl from '../assets/fonts/inter-var-tr.woff2?url';
 import { cv, EMAIL, LINKEDIN, PUBLIC_SITE, PERSON_ID, SAME_AS } from '../data/site';
 import { NAME, FULL_NAME, NAME_VARIANTS, NAME_PARTS, PHOTO } from '../data/person';
 import { alternates, home, about, href, cvPdf, langInfo, LANGS, tt, isX, type Lang } from '../i18n';
-import { getCollection } from 'astro:content';
+import { yaziListe } from '../lib/yazi';
 import { tools, toolText } from '../data/tools';
 import { enSlug } from '../data/enslugs';
-import { SABLONLAR } from '../data/sablonlar';
+import { SABLONLAR, sablonText } from '../data/sablonlar';
 import { GROUPS, TERMS } from '../data/sozluk';
 import { GENEL, GENEL_GRUP } from '../data/genel';
-import { SABLON_EN } from '../data/adresler';
+import { grupAd } from '../data/genel/dil';
+import { bolumAd } from '../data/terim/dil';
 import { semaTarih } from '../lib/tarih';
 
 interface Props { title?: string; description?: string; lang?: Lang; image?: string; type?: string; darkTop?: boolean; alt?: string; bodyClass?: string }
@@ -71,13 +72,10 @@ const links: [string, string, string, string?][] = [
   [href('/yayinlar', lang), T('Yayınlar', 'Publications'), href('/yayinlar', lang)],
 ];
 const ddTools = tools.filter((x) => x.status !== 'planned').map((x) => ({ h: href(`/araclar/${x.slug}`, lang), n: toolText(x, lang).name, g: toolText(x, lang).tags[0] }));
-const ddPosts = (await getCollection('yazilar', (p) => !p.data.draft && (lang === 'tr' ? !p.id.startsWith('en/') : p.id.startsWith('en/'))))
-  .sort((a, b) => +b.data.date - +a.data.date).slice(0, 3)
-  .map((p) => ({ h: lang === 'tr' ? `/yazilar/${p.id}` : `/en/posts/${enSlug(p.id.replace(/^en\//, ''))}`, n: p.data.title, d: p.data.date }));
-// Şablon ve sözlük sayfaları TR ve EN'dir; öbür dillerin menüsünde İngilizce adlar görünür
-const kd = lang === 'tr' ? 'tr' : 'en';
-const ddSablon = SABLONLAR.slice(0, 6).map((x) => { const a = x.file.replace('.xlsx', ''); return { h: lang === 'tr' ? `/sablonlar/${a}` : `/en/templates/${SABLON_EN[a]}`, n: x[kd][0] }; });
-const ddSozluk = [...(lang === 'tr' ? GENEL_GRUP.map((g) => ({ h: `/sozluk#${g.id}`, n: g.tr, g: String(GENEL.filter((t) => t.g === g.id).length) })) : []), ...GROUPS.map((g) => ({ h: `${href('/sozluk', lang)}#${g.id}`, n: g[kd], g: String(TERMS.filter((t) => t.g === g.id).length) }))];
+const ddPosts = (await yaziListe(lang)).slice(0, 3)
+  .map((p) => ({ h: href(`/yazilar/${p.id}`, lang), n: p.data.title, d: p.data.date }));
+const ddSablon = SABLONLAR.slice(0, 6).map((x) => { const a = x.file.replace('.xlsx', ''); return { h: href(`/sablonlar/${a}`, lang), n: sablonText(x, lang)[0] }; });
+const ddSozluk = [...GENEL_GRUP.map((g) => ({ h: `${href('/sozluk', lang)}#${g.id}`, n: grupAd(g.id, lang), g: String(GENEL.filter((t) => t.g === g.id).length) })), ...GROUPS.map((g) => ({ h: `${href('/sozluk', lang)}#${g.id}`, n: bolumAd(g.id, lang), g: String(TERMS.filter((t) => t.g === g.id).length) }))];
 const dfmt = new Intl.DateTimeFormat(info.locale, { day: 'numeric', month: 'short', year: 'numeric' });
 const cur = (k: string) => (k === hm ? path === k : path === k || path.startsWith(k + '/'));
 // Sayfanın dil karşılıkları (alt verilmişse TR/EN eşi odur)
@@ -87,9 +85,10 @@ if (path === '/404') Object.assign(alts, { tr: '/', en: '/en' }); else alts[lang
 const altJson = JSON.stringify(Object.fromEntries(Object.entries(alts).map(([k, v]) => [k, B + (v === '/' ? '/' : v + '/')])));
 const ONERI: Record<Lang, string> = { tr: 'Bu sayfayı Türkçe aç', en: 'Open this page in English', de: 'Diese Seite auf Deutsch öffnen', fr: 'Ouvrir cette page en français', es: 'Abrir esta página en español', ar: 'افتح هذه الصفحة بالعربية', ru: 'Открыть эту страницу на русском' };
 const year = new Date().getFullYear();
-// Sayfaya özel paylaşım görseli varsa onu, yoksa genel görseli kullan
+// Sayfaya özel paylaşım görseli varsa onu, yoksa İngilizce eşini, o da yoksa genel görseli kullan
 const ogAuto = `/og/${ogKey(path)}.png`;
-const image = img || (fs.existsSync(`public${ogAuto}`) ? ogAuto : '/og.png');
+const ogEn = `/og/${ogKey(path.replace(/^\/(de|fr|es|ar|ru)(?=\/)/, '/en'))}.png`;
+const image = img || [ogAuto, ogEn].find((f) => fs.existsSync(`public${f}`)) || '/og.png';
 ---
 <!DOCTYPE html>
 <html lang={lang} dir={info.dir} data-alt={altJson} data-kok={path === '/' ? '' : undefined} data-ui={JSON.stringify({ toc: T('İçindekiler', 'Contents'), on: T('Bu sayfada', 'On this page'), res: T('Sonuç', 'Result'), top: T('Başa dön', 'Back to top') })}>
@@ -121,7 +120,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
   <link rel="canonical" href={canonical} />
   {LANGS.filter((x) => alts[x.code]).map((x) => <link rel="alternate" hreflang={x.code} href={absPage(alts[x.code]!)} />)}
   <link rel="alternate" hreflang="x-default" href={absPage(alts.tr!)} />
-  <link rel="alternate" type="application/rss+xml" title={lang === 'tr' ? 'Ali K. Yazıcı — Yazılar' : 'Ali K. Yazıcı — Posts'} href={lang === 'tr' ? '/rss.xml' : '/en/rss.xml'} />
+  <link rel="alternate" type="application/rss+xml" title={`Ali K. Yazıcı — ${T('Yazılar', 'Posts')}`} href={href('/rss.xml', lang)} />
   <link rel="sitemap" href="/sitemap-index.xml" />
   <meta property="og:type" content={type} />
   <meta property="og:title" content={fullTitle} />
@@ -226,9 +225,9 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
           <svg class="car" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
         </button>
         <ul class="lsm" role="menu" inert>
-          {LANGS.filter((x) => alts[x.code]).map((x) => <li role="none"><a role="menuitem" href={alts[x.code]} hreflang={x.code} aria-current={lang === x.code ? 'true' : undefined}><b>{x.code.toUpperCase()}</b><span lang={x.code} dir={x.dir}>{x.name}</span></a></li>)}
+          {LANGS.filter((x) => alts[x.code]).map((x) => <li role="none"><a role="menuitem" href={alts[x.code]} hreflang={x.code} data-astro-reload aria-current={lang === x.code ? 'true' : undefined}><b>{x.code.toUpperCase()}</b><span lang={x.code} dir={x.dir}>{x.name}</span></a></li>)}
           {LANGS.some((x) => !alts[x.code]) && <li role="none" class="lsm-y">{T('Bu dilde sayfa yok, ana sayfa açılır', 'Not available in these languages; opens the home page')}</li>}
-          {LANGS.filter((x) => !alts[x.code]).map((x) => <li role="none" class="lsm-n"><a role="menuitem" href={home(x.code)} hreflang={x.code}><b>{x.code.toUpperCase()}</b><span lang={x.code} dir={x.dir}>{x.name}</span></a></li>)}
+          {LANGS.filter((x) => !alts[x.code]).map((x) => <li role="none" class="lsm-n"><a role="menuitem" href={home(x.code)} hreflang={x.code} data-astro-reload><b>{x.code.toUpperCase()}</b><span lang={x.code} dir={x.dir}>{x.name}</span></a></li>)}
         </ul>
       </div>
     </div>
@@ -236,7 +235,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
   <main id="main" tabindex="-1"><slot /></main>
   <a class="totop" href="#main" aria-label={T('Sayfa başına dön', 'Back to top')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg></a>
   <div class="oner" hidden role="region" aria-label="Language">
-    {LANGS.filter((x) => x.code !== lang && alts[x.code]).map((x) => <a href={alts[x.code]} hreflang={x.code} lang={x.code} dir={x.dir} hidden>{ONERI[x.code]}</a>)}
+    {LANGS.filter((x) => x.code !== lang && alts[x.code]).map((x) => <a href={alts[x.code]} hreflang={x.code} data-astro-reload lang={x.code} dir={x.dir} hidden>{ONERI[x.code]}</a>)}
     <button type="button" aria-label={T('Dil seçimini kapat', 'Close the language suggestion')}>×</button>
   </div>
   <footer class="foot">
@@ -244,8 +243,8 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
       <span>© {year} {FULL_NAME}</span>
       <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
       {LINKEDIN && <a href={LINKEDIN} rel="me noopener">LinkedIn</a>}
-      <a href={lang === 'tr' ? '/sozluk' : '/en/glossary'}>{T('Sözlük', 'Glossary')}</a>
-      <a href={lang === 'tr' ? '/sablonlar' : '/en/templates'}>{T('Şablonlar', 'Templates')}</a>
+      <a href={href('/sozluk', lang)}>{T('Sözlük', 'Glossary')}</a>
+      <a href={href('/sablonlar', lang)}>{T('Şablonlar', 'Templates')}</a>
       <span class="sp"></span>
       <a class="cvdl" href={cvPdf(lang)} download>{T('Öz geçmişi indir (PDF)', 'Download CV (PDF)')} ↓</a>
     </div>

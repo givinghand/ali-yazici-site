@@ -8,6 +8,8 @@
 //   TUFE = TCMB/TÜİK TÜFE; ASGARI = brüt asgari ücret; GENEL = Yİ-ÜFE genel; 24.1 = ana demir-çelik; 28 = makine ve ekipman;
 //   28.22 = kaldırma ve taşıma ekipmanları; 19.2 = rafine petrol ürünleri. Endeksi olmayan kayıt (null) güncellenmez.
 
+import { E } from '../lib/cumle.ts';
+
 const U = (h) => `Saha maliyet icmali · ${h}`;
 const M = (h) => `Fiyatlandırma modeli · ${h}`;
 const D = 'DOĞRULANMIŞ', K = 'KAYNAKLI', KB = 'KABUL';
@@ -463,4 +465,26 @@ export const REFERANS = {
   esdegerKirilim: [['Çelik normal mesai', 14914], ['Çelik Pazar (×1,5)', 3582], ['Çelik ilave saat', 1331], ['Vinç operatörü normal (×1,5)', 1311], ['Vinç operatörü mesai (×2)', 568.5], ['İSG uzmanları', 416], ['Haritacı', 312], ['Forklift operatörü', 182]],
   aksama: { toplam: 140, taseron: 31, harici: 109, nedenler: [['Hava', 56], ['Malzeme / imalat', 34], ['Vinç kurulum', 14], ['Bayram / tatil', 12], ['Vinç arıza', 7], ['Taşeron bıraktı', 9], ['Diğer harici', 7], ['Operatör evrakı', 1]] },
   duraklamaKesinti: { gun: 31, esdegerAG: -1403.5, tl: -4318461.54 },
+};
+
+// Kaynak metninin İngilizcesi: Türkçe kaynak adı → çeviri anahtarı
+const KAYNAK_EN = {
+  'Araç varsayımı': 'Tool assumption', 'Mühendislik kabulü': 'Engineering assumption',
+  'Saha uygulaması: vinç raylı ya da yer değiştirerek aks boyunca ilerler': 'Site practice: the crane advances along the grid lines on rails or by relocation',
+  'Kullanıcı kuralı, 23 Ara 2026': 'Project rule, 23 Dec 2026', 'Kullanıcı kararı, 23 Ara 2026': 'Project decision, 23 Dec 2026', 'Kullanıcı kararı': 'Project decision',
+  'FEM 10.2.02 / FEM 9.831 açıklıkları': 'FEM 10.2.02 / FEM 9.831 clearances',
+  'Referans proje: 55.000 konumda 150 hareket/saat': 'Reference project: 150 moves/h for 55,000 positions',
+  'Kalibrasyon seti: 18 ay proje − 12 ay çelik montaj': 'Calibration set: 18-month project − 12 months of steel erection',
+  'Referans proje aksama kaydı (140 gün)': 'Reference project lost-day record (140 days)', 'Referans proje puantajı': 'Reference project timesheet',
+  'Kalibrasyon seti: 200 m boyda 40 aks': 'Calibration set: 40 grid lines over 200 m', 'Kalibrasyon seti: 8.000 m³ ÷ 5.500 t': 'Calibration set: 8,000 m³ ÷ 5,500 t',
+  'Referans proje: 5.500 t ÷ 61.560 göz konumu (165 × 45 m, 15 kat, Euro palet)': 'Reference project: 5,500 t ÷ 61,560 rack positions (165 × 45 m, 15 levels, Euro pallets)',
+  'Referans proje': 'Reference project', 'Referans proje tanımı': 'Reference project definition',
+  '488 sayılı Damga Vergisi Kanunu, (1) sayılı tablo; Fiyatlandırma modeli · Parametreler (Fiziksel)!F24': 'Turkish Stamp Duty Law no. 488, table 1; Pricing model · Parameters!F24',
+  [BD]: 'Independent technical review, Dec 2026 (parametric rule and price card)',
+  [PT]: 'Market survey and comparable project quotes, Dec 2026 (reference project estimate)',
+};
+const hucreEn = (h) => h.replace('Parametreler (Fiziksel)', 'Parameters').replace('Fiyatlandırma!', 'Pricing!').replace('Destek & İlave Ekipler', 'Support crews').replace('puantaj', 'timesheet');
+export const kaynakEn = (k) => {
+  const [ad, h] = String(k).split(' · ');
+  return KAYNAK_EN[k] ?? (ad === 'Saha maliyet icmali' ? E`Site cost summary · ${hucreEn(h)}` : ad === 'Fiyatlandırma modeli' ? E`Pricing model · ${hucreEn(h)}` : k);
 };

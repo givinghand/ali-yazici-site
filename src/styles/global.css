@@ -584,6 +584,9 @@ main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background
 /* --- mobil tam ekran menü --- */
 .nav ul:not(.lsm) small, .nav .m-foot { display: none }
 @media (min-width: 901px) and (max-width: 1240px) { .nav ul:not(.lsm) { gap: 0 } .nav ul:not(.lsm) li > a { padding-inline: clamp(5px, .8vw, 10px); font-size: 14px } }
+/* Rusça menü sözcükleri uzun; Türkçe ve Arapça menü en dar masaüstünde sıkışır */
+@media (min-width: 901px) { html[lang=ru] .nav .wrap { gap: 12px } html[lang=ru] .nav ul:not(.lsm) { gap: 0 } html[lang=ru] .nav ul:not(.lsm) li > a { padding-inline: clamp(4px, .6vw, 8px); font-size: clamp(12.5px, 1.05vw, 13.5px); letter-spacing: -.01em } }
+@media (min-width: 901px) and (max-width: 1100px) { .nav .wrap { gap: 12px } html[lang=tr] .nav ul:not(.lsm) li > a { font-size: 13px } }
 @media (min-width: 901px) { .nav ul:not(.lsm) li > a { white-space: nowrap } .nav .brand { flex: none } }
 @media (min-width: 901px) and (max-width: 1100px) { html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) .nav .bt { display: none } }
 @media (max-width: 900px) {

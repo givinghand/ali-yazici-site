@@ -1,16 +1,27 @@
 // Sözlük çizimlerini üretir: public/sozluk/<terim>.svg (sayfa) ve .png (1200×630, paylaşım görseli).
-// Çalıştırma: node scripts/sozluk/uret.mjs [terim …]
+// Çalıştırma: node scripts/sozluk/uret.mjs [terim …]   Tek dil: DIL=de node scripts/sozluk/uret.mjs [terim …]
+// Öbür diller scripts/sozluk/dil/<dil>.txt içindedir: tr.txt ile aynı satır ve sıra, etiketler " ; " ile ayrılır. Çıktı public/sozluk/<dil>/.
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { cizim, t } from './kit.mjs';
-const kok = new URL('../../', import.meta.url).pathname, OUT = kok + 'public/sozluk/', AD = kok + 'src/data/sozluk-cizim.json';
+import { cizim, t, dilSec, eksik } from './kit.mjs';
+const kok = new URL('../../', import.meta.url).pathname, DIL = process.env.DIL || 'tr', OUT = kok + 'public/sozluk/' + (DIL === 'tr' ? '' : DIL + '/'), AD = kok + 'src/data/sozluk-cizim.json';
 fs.mkdirSync(OUT, { recursive: true });
 const D = {}; for (const f of fs.readdirSync(new URL('.', import.meta.url)).filter((x) => /^[a-j]\.mjs$/.test(x)).sort()) Object.assign(D, Object.values(await import("./" + f))[0]);
 const sec = process.argv.slice(2), ids = Object.keys(D).filter((x) => !sec.length || sec.includes(x));
 const alt = {}; const isler = [];
+if (DIL !== 'tr') {
+  const oku = (l) => Object.fromEntries(fs.readFileSync(new URL(`dil/${l}.txt`, import.meta.url), 'utf8').trim().split('\n').map((x) => [x.slice(0, x.indexOf(':')), x.slice(x.indexOf(':') + 1).trim().split(' ; ')]));
+  const a = oku('tr'), b = oku(DIL), S = {};
+  for (const id in a) { if (a[id].length !== b[id]?.length) throw new Error(`${DIL}.txt ${id}: ${a[id].length} etiket yerine ${b[id]?.length}`); a[id].forEach((x, i) => { S[x] = b[id][i]; }); }
+  dilSec(DIL, S);
+  // Alternatif metin: başlık ve etiketler
+  const A = {}; for (const id in b) { const e = b[id].map((x) => x.replaceAll('|', ' ')); A[id] = `${e.at(-1)}${e.length > 1 ? `: ${e.slice(0, -1).slice(0, 8).join(', ')}` : ''}`; }
+  fs.mkdirSync(kok + 'src/data/cizim-alt', { recursive: true }); fs.writeFileSync(`${kok}src/data/cizim-alt/${DIL}.json`, JSON.stringify(A, null, 1) + '\n');
+}
 for (const id of Object.keys(D)) { const [ad, a, g] = D[id](); alt[id] = a; if (!ids.includes(id)) continue; fs.writeFileSync(`${OUT}${id}.svg`, cizim(ad, g)); isler.push([id, cizim(ad, g + t(852, 40, 'alikyazici.com', 'dim', 'e', 18, 600), 952.4, 500, -76.2, 0)]); }
-fs.writeFileSync(AD, JSON.stringify(alt, null, 1) + '\n');
+if (eksik.size) console.log('eksik:', [...eksik].join(' ; '));
+if (DIL === 'tr') fs.writeFileSync(AD, JSON.stringify(alt, null, 1) + '\n');
 if (!process.env.PNGSIZ) {
   const { chromium } = createRequire(import.meta.url)('playwright');
   const b = await chromium.launch(), s = await b.newPage({ viewport: { width: 1200, height: 630 } });

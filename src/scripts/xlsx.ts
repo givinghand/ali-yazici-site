@@ -4,11 +4,12 @@
 // İki sürüm: hesap özeti (sabit değerler, kilitli) ve formüllü sürüm (girdi hücreleri açık, sonuçlar formülle yeniden hesaplanır).
 // Not: Excel koruması şifreleme değildir; amaç imzanın sıradan düzenlemeyle kaldırılamamasıdır.
 
+import { E, Tr, yerel } from './dil';
 export type Cell = string | number | null | undefined | { v: string | number | null | undefined; s?: number; f?: string; g?: boolean };
 // f: formüllü sürümde yazılacak formül. Satır numaraları sayfanın kendi satırlarına göredir (imza bandı sonradan eklenir).
 // g: formüllü sürümde düzenlenebilen girdi hücresi.
 export interface Sheet { name: string; cols: number[]; rows: Cell[][]; merges?: string[]; freeze?: number; landscape?: boolean }
-export interface Imza { yazar: string; site: string; baslik: string; arac: string; kod: string; en: boolean; formullu?: boolean }
+export interface Imza { yazar: string; site: string; baslik: string; arac: string; kod: string; formullu?: boolean }
 
 // Stil kimlikleri (cellXfs sırası)
 export const ST = { def: 0, title: 1, meta: 2, head: 3, text: 4, num: 5, money: 6, factor: 7, totL: 8, totM: 9, band: 10, bandS: 11, grp: 12, cell: 13, pct: 14, label: 15, wrap: 16, mid: 17, inNum: 18, inTxt: 19, hass: 20, inHass: 21 } as const;
@@ -75,7 +76,7 @@ function sheetXml(sh: Sheet, im: Imza, tarih: string) {
   const n = sh.cols.length, son = colL(n - 1);
   const band: Cell[][] = [
     [{ v: `${im.yazar} · ${im.site}`, s: ST.band }, ...Array(n - 1).fill({ v: null, s: ST.band })],
-    [{ v: `${im.kod} · ${tarih} · ${im.en ? 'generated with the original tool and design of ' : ''}${im.site}${im.en ? (im.formullu ? '; recalculable version, yellow cells are editable' : '; protected calculation summary') : ` özgün aracı ve tasarımıyla üretilmiştir; ${im.formullu ? 'formüllü sürüm, sarı hücreler düzenlenebilir' : 'korumalı hesap özeti'}`}`, s: ST.bandS }, ...Array(n - 1).fill({ v: null, s: ST.bandS })],
+    [{ v: `${im.kod} · ${tarih} · ${im.formullu ? Tr(`${im.site} özgün aracı ve tasarımıyla üretilmiştir; formüllü sürüm, sarı hücreler düzenlenebilir`, E`generated with the original tool and design of ${im.site}; recalculable version, yellow cells are editable`) : Tr(`${im.site} özgün aracı ve tasarımıyla üretilmiştir; korumalı hesap özeti`, E`generated with the original tool and design of ${im.site}; protected calculation summary`)}`, s: ST.bandS }, ...Array(n - 1).fill({ v: null, s: ST.bandS })],
     [{ v: im.baslik, s: ST.title }],
     [{ v: `${im.arac} · ${sh.name}`, s: ST.meta }],
     [],
@@ -142,9 +143,9 @@ function zip(files: [string, string][]) {
 
 export function xlsx(sheets: Sheet[], im: Imza) {
   const now = new Date(); const iso = now.toISOString().replace(/\.\d+Z$/, 'Z');
-  const tarih = now.toLocaleString(im.en ? 'en-GB' : 'tr-TR', { dateStyle: 'medium', timeStyle: 'short' });
+  const tarih = now.toLocaleString(yerel(), { dateStyle: 'medium', timeStyle: 'short' });
   const names = sheets.map((s) => s.name.replace(/[\\/?*[\]:]/g, ' ').slice(0, 31));
-  const custom = [['_MarkAsFinal', 'bool', im.formullu ? 'false' : 'true'], [im.en ? 'Author' : 'Hazırlayan', 'lpwstr', im.yazar], [im.en ? 'Source' : 'Kaynak', 'lpwstr', im.site], [im.en ? 'Document no' : 'Belge no', 'lpwstr', im.kod]];
+  const custom = [['_MarkAsFinal', 'bool', im.formullu ? 'false' : 'true'], [Tr('Hazırlayan', 'Author'), 'lpwstr', im.yazar], [Tr('Kaynak', 'Source'), 'lpwstr', im.site], [Tr('Belge no', 'Document no'), 'lpwstr', im.kod]];
   const files: [string, string][] = [
     ['[Content_Types].xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((_, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}<Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/><Override PartName="/docProps/app.xml" ContentType="application/vnd.openxmlformats-officedocument.extended-properties+xml"/><Override PartName="/docProps/custom.xml" ContentType="application/vnd.openxmlformats-officedocument.custom-properties+xml"/></Types>`],
@@ -181,43 +182,42 @@ export function indir(blob: Blob, name: string) {
 // Basit araçlar için: sayılar ayrı hücrede, birimi yanında; altında sürüm, fiyat tarihi, hariçler ve son giriş zamanı.
 export interface Satir { ad: string; v: string | number | null; birim?: string; not?: string; s?: number; f?: string; g?: boolean; toplam?: boolean }
 export interface OzetGirdi {
-  baslik: string; arac: string; etiket: string; proje: string; en: boolean; dosya: string; formullu?: boolean;
+  baslik: string; arac: string; etiket: string; proje: string; dosya: string; formullu?: boolean;
   ozet: Satir[]; girdiler: Satir[]; hesap?: Sheet;
   surum: string; fiyatTarihi: string; haric: string; yontem?: string; sonGirdi: Date;
 }
 export async function ozetExcel(o: OzetGirdi) {
   const L = (v: string, s: number = ST.label) => ({ v, s });
-  const t = (tr: string, en: string) => (o.en ? en : tr);
   const satir = (x: Satir): Cell[] => [L(x.ad, x.toplam ? ST.totL : ST.label), { v: x.v, s: x.s ?? (typeof x.v === 'number' ? (x.toplam ? ST.totM : ST.num) : ST.wrap), f: x.f, g: x.g }, { v: x.birim || null, s: x.toplam ? ST.totL : ST.cell }, { v: x.not || null, s: x.toplam ? ST.totL : ST.text }];
   const kod = await belgeNo(o.etiket, JSON.stringify([o.proje, o.ozet.map((x) => [x.ad, x.v]), o.girdiler.map((x) => [x.ad, x.v])]));
-  const zaman = o.sonGirdi.toLocaleString(o.en ? 'en-GB' : 'tr-TR', { dateStyle: 'medium', timeStyle: 'short' });
-  const proje = o.proje || t('Adsız proje', 'Untitled project');
+  const zaman = o.sonGirdi.toLocaleString(yerel(), { dateStyle: 'medium', timeStyle: 'short' });
+  const proje = o.proje || Tr('Adsız proje', 'Untitled project');
   const bas = (...a: string[]) => a.map((v) => ({ v, s: ST.head }));
   const W = (v: string) => ({ v, s: ST.wrap });
   const alt: Cell[][] = [
     [],
-    [L(t('Proje', 'Project')), W(proje)],
-    [L(t('Sürüm', 'Version')), W(o.surum)],
-    [L(t('Fiyat ve veri tarihi', 'Price and data date')), W(o.fiyatTarihi)],
-    [L(t('Hariç tutulanlar', 'Exclusions')), W(o.haric)],
-    ...(o.yontem ? [[L(t('Yöntem', 'Method')), W(o.yontem)]] : []),
-    [L(t('Son geçerli giriş', 'Last valid input')), W(zaman)],
+    [L(Tr('Proje', 'Project')), W(proje)],
+    [L(Tr('Sürüm', 'Version')), W(o.surum)],
+    [L(Tr('Fiyat ve veri tarihi', 'Price and data date')), W(o.fiyatTarihi)],
+    [L(Tr('Hariç tutulanlar', 'Exclusions')), W(o.haric)],
+    ...(o.yontem ? [[L(Tr('Yöntem', 'Method')), W(o.yontem)]] : []),
+    [L(Tr('Son geçerli giriş', 'Last valid input')), W(zaman)],
   ];
-  const oz = [bas(t('Gösterge', 'Measure'), t('Değer', 'Value'), t('Birim', 'Unit'), t('Açıklama', 'Note')), ...o.ozet.map(satir), ...alt];
+  const oz = [bas(Tr('Gösterge', 'Measure'), Tr('Değer', 'Value'), Tr('Birim', 'Unit'), Tr('Açıklama', 'Note')), ...o.ozet.map(satir), ...alt];
   const merge = alt.map((r, i) => (r.length ? `B${1 + o.ozet.length + i + 1}:D${1 + o.ozet.length + i + 1}` : '')).filter(Boolean);
   const yil = new Date().getFullYear();
   const kn = [
-    [L(t('Hazırlayan', 'Prepared by')), 'Ali K. Yazıcı'],
-    [L(t('Kaynak', 'Source')), `https://alikyazici.com${location.pathname}`],
-    [L(t('Belge no', 'Document no')), kod],
-    [L(t('Hak', 'Rights')), { v: t(`© ${yil} Ali K. Yazıcı. Bu belge alikyazici.com ${o.arac} aracının özgün yöntemi ve tasarımıyla üretilmiştir. Hazırlayan, belge numarası ve kaynak bilgisi belgenin ayrılmaz parçasıdır; kaldırılarak ya da kaynak gösterilmeden çoğaltılamaz, dağıtılamaz.`, `© ${yil} Ali K. Yazıcı. Produced with the original method and design of the alikyazici.com ${o.arac}. The author, document number and source are an integral part of this document; it may not be reproduced or distributed with them removed or without attribution.`), s: ST.wrap }],
+    [L(Tr('Hazırlayan', 'Prepared by')), 'Ali K. Yazıcı'],
+    [L(Tr('Kaynak', 'Source')), `https://alikyazici.com${location.pathname}`],
+    [L(Tr('Belge no', 'Document no')), kod],
+    [L(Tr('Hak', 'Rights')), { v: Tr(`© ${yil} Ali K. Yazıcı. Bu belge alikyazici.com ${o.arac} aracının özgün yöntemi ve tasarımıyla üretilmiştir. Hazırlayan, belge numarası ve kaynak bilgisi belgenin ayrılmaz parçasıdır; kaldırılarak ya da kaynak gösterilmeden çoğaltılamaz, dağıtılamaz.`, E`© ${yil} Ali K. Yazıcı. Produced with the original method and design of the alikyazici.com ${o.arac}. The author, document number and source are an integral part of this document; it may not be reproduced or distributed with them removed or without attribution.`), s: ST.wrap }],
   ];
   const blob = xlsx([
-    { name: t('Özet', 'Summary'), cols: [40, 24, 12, 48], rows: oz, merges: merge },
-    { name: t('Girdiler', 'Inputs'), cols: [46, 24, 12, 48], rows: [bas(t('Girdi', 'Input'), t('Değer', 'Value'), t('Birim', 'Unit'), t('Açıklama', 'Note')), ...o.girdiler.map(satir)], freeze: 1 },
+    { name: Tr('Özet', 'Result summary'), cols: [40, 24, 12, 48], rows: oz, merges: merge },
+    { name: Tr('Girdiler', 'Inputs'), cols: [46, 24, 12, 48], rows: [bas(Tr('Girdi', 'Input'), Tr('Değer', 'Value'), Tr('Birim', 'Unit'), Tr('Açıklama', 'Note')), ...o.girdiler.map(satir)], freeze: 1 },
     ...(o.hesap ? [o.hesap] : []),
-    { name: t('Künye', 'Imprint'), cols: [20, 90], rows: kn },
-  ], { yazar: 'Ali K. Yazıcı', site: 'alikyazici.com', baslik: `${o.baslik} · ${proje}`, arac: o.arac, kod, en: o.en, formullu: o.formullu });
-  indir(blob, `${o.dosya}${o.formullu ? t('_formullu', '_formulas') : ''}_${new Date().toISOString().slice(0, 10)}_${kod.slice(-8)}.xlsx`);
+    { name: Tr('Künye', 'Imprint'), cols: [20, 90], rows: kn },
+  ], { yazar: 'Ali K. Yazıcı', site: 'alikyazici.com', baslik: `${o.baslik} · ${proje}`, arac: o.arac, kod, formullu: o.formullu });
+  indir(blob, `${o.dosya}${o.formullu ? Tr('_formullu', '_formulas') : ''}_${new Date().toISOString().slice(0, 10)}_${kod.slice(-8)}.xlsx`);
   return kod;
 }

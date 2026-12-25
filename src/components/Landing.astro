@@ -5,54 +5,46 @@ import Base from '../layouts/Base.astro';
 import '../styles/hero.css';
 import '../styles/landing.css';
 import PostCover from './PostCover.astro';
-import { getCollection } from 'astro:content';
+import { yaziListe, yayinListe, adi } from '../lib/yazi';
 import { fmtDate } from '../data/site';
 import { tools, toolStatus, toolText } from '../data/tools';
 import { TERMS } from '../data/sozluk';
 import { GENEL } from '../data/genel';
-import { SABLONLAR } from '../data/sablonlar';
+import { SABLONLAR, sablonText } from '../data/sablonlar';
 import { STAGES } from '../data/rehber';
-import { enSlug } from '../data/enslugs';
-import { SABLON_EN } from '../data/adresler';
-import { tt, ui, href, catName, isX, type Lang } from '../i18n';
+import { tt, href, catName, type Lang } from '../i18n';
+import { yazim } from '../lib/yazim';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
 const tr = lang === 'tr';
+const { tl } = yazim(lang);
 
-// Yazılar: bu dildeki en yeniler (ek dillerde İngilizce)
-const posts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/'))))
-  .sort((a, b) => +b.data.date - +a.data.date);
-const postHref = (p: any) => (tr ? `/yazilar/${p.id}` : `/en/posts/${enSlug(p.id.replace(/^en\//, ''))}`);
+// Yazılar: bu dildeki en yeniler
+const posts = await yaziListe(lang);
+const postHref = (p: any) => (href(`/yazilar/${adi(p.id)}`, lang));
 const latest = posts.slice(0, 5);
-const pubAll = (await getCollection('yayinlar', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
-const pubs = pubAll.filter((p) => p.data.lang === (tr ? 'tr' : 'en'));
-const pub = pubs[0] || pubAll[0];
-const pubHref = pub ? (pub.data.lang === 'en' ? `/en/publications/${pub.id.replace(/^en\//, '')}` : `/yayinlar/${pub.id}`) : '';
+const pubs = await yayinListe(lang);
+const pub = pubs[0];
+const pubHref = pub ? href(`/yayinlar/${adi(pub.id)}`, lang) : '';
 const live = tools.filter((x) => x.status !== 'planned');
 const next = tools.filter((x) => x.status === 'planned');
 
 const id = tr ? { exp: 'kesfet', tools: 'araclar', news: 'guncel' } : { exp: 'explore', tools: 'tools', news: 'latest' };
 const rh = (x: string) => href(x, lang);
 const sabAd = (x: (typeof SABLONLAR)[number]) => x.file.replace('.xlsx', '');
-const sabHref = (x: (typeof SABLONLAR)[number]) => (tr ? `/sablonlar/${sabAd(x)}` : `/en/templates/${SABLON_EN[sabAd(x)]}`);
-// Ek dillerde bağlantının amacı sayfa dilinde, açılacak İngilizce içeriğin özgün adı ikinci satırda durur (o)
-const ek = isX(lang);
-const sabAdi: Record<string, string> = {
-  'hakedis-icmal-sablonu': T('Hakediş icmali', 'Progress payment summary'), 'gunluk-santiye-raporu-sablonu': T('Günlük şantiye raporu', 'Daily site report'),
-  'nakit-akisi-s-egrisi-sablonu': T('Nakit akışı ve S-eğrisi', 'Cash flow and S-curve'), 'metraj-cetveli-sablonu': T('Metraj cetveli', 'Quantity take-off sheet'),
-};
-const sab = SABLONLAR.slice(0, 3).map((s) => ({ h: sabHref(s), n: ek ? sabAdi[sabAd(s)] : tr ? s.tr[0] : s.en[0], o: ek ? s.en[0] : '', g: '.xlsx' }));
-const terimSay = TERMS.length + (tr ? GENEL.length : 0);
+const sabHref = (x: (typeof SABLONLAR)[number]) => (href(`/sablonlar/${sabAd(x)}`, lang));
+const sab = SABLONLAR.slice(0, 3).map((s) => ({ h: sabHref(s), n: sablonText(s, lang)[0], g: '.xlsx' }));
+const terimSay = TERMS.length + GENEL.length;
 // Kahraman: üç aşama (Hesapla, Öğren, Uygula); her aşamada sitenin ilgili bölümüne bağlantılar
 const phases = [
   { w: T('Hesapla', 'Calculate'), d: T('Yapacağınız işe uygun aracı seçin. Hesapta kullanılan fiyatın kaynağını ve tarihini görebilirsiniz.', 'Choose the tool that fits the job. You can see the source and date of each price used.'),
     links: live.map((x) => ({ h: rh(`/araclar/${x.slug}`), n: toolText(x, lang).name, g: toolText(x, lang).tags[0] })), go: [rh('/araclar'), T('Tüm araçlar', 'All tools')] },
   { w: T('Öğren', 'Learn'), d: T('İhaleden kesin hesaba her aşamada hangi belgeye bakacağınızı rehberden, terimlerin anlamını sözlükten bulun.', 'Use the guide to find the document you need at each stage, and the glossary to look up a term.'),
     links: [{ h: rh('/rehber'), n: T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide'), g: T('Rehber', 'Guide') }, { h: rh('/sozluk'), n: T('İnşaat sözlüğü', 'Construction management glossary'), g: `${terimSay} ${T('terim', 'terms')}` },
-      ...latest.slice(0, 2).map((p, i) => ({ h: postHref(p), n: ek ? (i ? T('Önceki yazı', 'Previous post') : T('En yeni yazı', 'Newest post')) : p.data.title, o: ek ? p.data.title : '', g: catName(p.data.category, lang) }))], go: [rh('/yazilar'), T('Tüm yazılar', 'All posts')] },
+      ...latest.slice(0, 2).map((p) => ({ h: postHref(p), n: p.data.title, g: catName(p.data.category, lang) }))], go: [rh('/yazilar'), T('Tüm yazılar', 'All posts')] },
   { w: T('Uygula', 'Apply'), d: T('Önce dosyanın örneğini inceleyin, sonra bir kopyasına kendi projenizin miktarlarını girin.', 'Look at the worked example first, then enter your own project data in a copy.'),
-    links: [...sab, ...(pub ? [{ h: pubHref, n: ek ? T('Teknik makale', 'Technical paper') : pub.data.title, o: ek ? pub.data.title : '', g: T('Makale', 'Paper') }] : [])], go: [rh('/sablonlar'), T('Tüm şablonlar', 'All templates')] },
+    links: [...sab, ...(pub ? [{ h: pubHref, n: pub.data.title, g: T('Makale', 'Paper') }] : [])], go: [rh('/sablonlar'), T('Tüm şablonlar', 'All templates')] },
 ];
 // Bölüm dizini: tek satır, ad ve adet
 const bolum = [
@@ -61,18 +53,18 @@ const bolum = [
   { h: rh('/sablonlar'), k: T('Şablonlar', 'Templates'), stat: [String(SABLONLAR.length), T('şablon', 'templates')] },
   { h: rh('/rehber'), k: T('Rehber', 'Guide'), stat: [String(STAGES.filter((s) => s.id !== 'depo').length), T('iş aşaması', 'work stages')] },
   { h: rh('/sozluk'), k: T('Sözlük', 'Glossary'), stat: [String(terimSay), T('terim', 'terms')] },
-  { h: rh('/yayinlar'), k: T('Yayınlar', 'Publications'), stat: [String(pubAll.filter((p) => p.data.lang === 'tr').length), T('çalışma metni', 'working paper')] },
+  { h: rh('/yayinlar'), k: T('Yayınlar', 'Publications'), stat: [String(pubs.length), T('çalışma metni', 'working paper')] },
 ];
 // Üç ihtiyaç, üç doğrudan eylem: hesaplar (son açılanlar öne geçer, landing.ts), çok kullanılan dosyalar, iş sırasıyla rehber
 const ihtiyac = [
   { k: 'hesap', b: T('Hesap yapmak istiyorum', 'I want to calculate'), t: T('Önce son açtığınız araçlar', 'Your most recent tools come first'),
-    l: ['fiyat-farki', 'yapi-yaklasik-maliyet', 'kaba-yapi-maliyet', 'yapi-denetim-bedeli', 'asrs-anahtar-teslim'].map((x) => live.find((y) => y.slug === x)!).filter(Boolean).map((x) => ({ s: x.slug, h: rh(`/araclar/${x.slug}`) + (x.slug === 'fiyat-farki' ? '/#?ornek=1' : ''), n: toolText(x, lang).name, g: x.slug === 'fiyat-farki' ? T('örnekle aç', 'open with example') : '', o: '' })),
+    l: ['fiyat-farki', 'yapi-yaklasik-maliyet', 'kaba-yapi-maliyet', 'yapi-denetim-bedeli', 'asrs-anahtar-teslim'].map((x) => live.find((y) => y.slug === x)!).filter(Boolean).map((x) => ({ s: x.slug, h: rh(`/araclar/${x.slug}`) + (x.slug === 'fiyat-farki' ? '/#?ornek=1' : ''), n: toolText(x, lang).name, g: x.slug === 'fiyat-farki' ? T('örnekle aç', 'open with example') : '' })),
     go: [rh('/araclar'), T('Araçları karşılaştır', 'Compare the tools')] },
   { k: 'dosya', b: T('Bir dosyaya ihtiyacım var', 'I need a file'), t: T('En çok kullanılan Excel şablonları', 'The most used Excel templates'),
-    l: ['hakedis-icmal-sablonu', 'gunluk-santiye-raporu-sablonu', 'metraj-cetveli-sablonu', 'nakit-akisi-s-egrisi-sablonu'].map((x) => SABLONLAR.find((y) => sabAd(y) === x)!).map((x) => ({ s: '', h: sabHref(x), n: ek ? sabAdi[sabAd(x)] : tr ? x.tr[0] : x.en[0], g: '.xlsx', o: ek ? x.en[0] : '' })),
+    l: ['hakedis-icmal-sablonu', 'gunluk-santiye-raporu-sablonu', 'metraj-cetveli-sablonu', 'nakit-akisi-s-egrisi-sablonu'].map((x) => SABLONLAR.find((y) => sabAd(y) === x)!).map((x) => ({ s: '', h: sabHref(x), n: sablonText(x, lang)[0], g: '.xlsx' })),
     go: [rh('/sablonlar'), T('Tüm şablonlar', 'All templates')] },
   { k: 'rehber', b: T('Nasıl yapılır?', 'How is it done?'), t: T('İşin sırasına göre rehber', 'A guide in the order the work happens'),
-    l: STAGES.filter((x) => x.id !== 'depo').map((x) => ({ s: '', h: `${rh('/rehber')}#${x.id}`, n: tr ? x.tr[0] : ui(lang, x.en[0]), g: '', o: '' })),
+    l: STAGES.filter((x) => x.id !== 'depo').map((x) => ({ s: '', h: `${rh('/rehber')}#${x.id}`, n: T(x.tr[0], x.en[0]), g: '' })),
     go: [rh('/rehber'), T('Rehberi aç', 'Open the guide')] },
 ];
 ---
@@ -96,14 +88,14 @@ const ihtiyac = [
               <a class="btn red mag" href={rh('/araclar')}><span class="uz">{T('Maliyet araçlarını karşılaştır', 'Compare the cost tools')}</span><span class="ks">{T('Maliyet hesapla', 'Estimate a cost')}</span> <span class="ar">→</span></a>
               <a class="lx-link" href={rh('/araclar/fiyat-farki')}><span class="uz">{T('Hakediş fiyat farkı', 'Payment escalation')}</span><span class="ks">{T('Fiyat farkı', 'Escalation')}</span> <span class="ar">→</span></a>
             </div>
-            <p class="lx-orn"><a href={rh('/araclar/fiyat-farki') + '/#?ornek=1'}><small>{T('Örnek: 10.000.000 TL hakediş, Kasım 2025 → Kasım 2026, ağırlıklı formül', 'Example: TRY 10,000,000 payment, Nov 2025 → Nov 2026, weighted formula')}</small><b dir="ltr">{tr ? '3.102.698,82 TL' : 'TRY 3,102,698.82'}</b> <span>{T('fiyat farkı', 'escalation')}</span></a></p>
+            <p class="lx-orn"><a href={rh('/araclar/fiyat-farki') + '/#?ornek=1'}><small>{T('Örnek: 10.000.000 TL hakediş, Kasım 2025 → Kasım 2026, ağırlıklı formül', 'Example: TRY 10,000,000 payment, Nov 2025 → Nov 2026, weighted formula')}</small><b>{tl(3102698.82, 2)}</b> <span>{T('fiyat farkı', 'escalation')}</span></a></p>
             <ul class="lx-facts">{[0, 1, 2, 4].map((i) => <li><a href={bolum[i].h}><b>{bolum[i].stat[0]}</b> {bolum[i].stat[1]}</a></li>)}</ul>
           </div>
           {phases.map((p, i) => (
             <div class={`lx-pane p${i + 1}`}>
               <p class="lx-pn"><b>{String(i + 1).padStart(2, '0')}</b> / 03</p>
               <p class="lx-pd">{p.d}</p>
-              <ul class="lx-pl">{p.links.slice(0, 4).map((l, k) => <li style={`--k:${k}`}><a href={l.h} tabindex="-1" class:list={['lx-sa', (l as any).o && 'cift']}><span><span class="lx-an" dir="auto">{l.n}</span>{(l as any).o && <bdi class="lx-ao" lang="en" dir="ltr">{(l as any).o}</bdi>}</span><small dir={ek ? 'ltr' : undefined}>{ek ? `EN${l.g[0] === '.' ? ' · ' + l.g : ''}` : l.g}</small></a></li>)}</ul>
+              <ul class="lx-pl">{p.links.slice(0, 4).map((l, k) => <li style={`--k:${k}`}><a href={l.h} tabindex="-1" class="lx-sa"><span><span class="lx-an" dir="auto">{l.n}</span></span><small dir={l.g[0] === '.' ? 'ltr' : undefined}>{l.g}</small></a></li>)}</ul>
               <a class="lx-pgo" href={p.go[0]} tabindex="-1">{p.go[1]} <span class="ar">→</span></a>
             </div>
           ))}
@@ -120,14 +112,14 @@ const ihtiyac = [
   <section id={id.exp} class="band wrap lx-sec anchor">
     <div class="head rv">
       <div><p class="kicker">{T('Bu sitede', 'On this site')}</p><h2>{T('Ne arıyorsanız,', 'Whatever you need,')} <br />{T('buradan başlayın.', 'start here.')}</h2></div>
-      <p>{T('Hesap için bir araç açın, dosya için şablonlara bakın. İşin sırasını bilmiyorsanız rehberle başlayın.', 'Open a tool to calculate, or pick a template if you need a file. If you are unsure of the order of work, start with the guide.')}{isX(lang) && <><br />{T('', 'Home, profile and project files are in this language; pages marked EN open in English.')}</>}</p>
+      <p>{T('Hesap için bir araç açın, dosya için şablonlara bakın. İşin sırasını bilmiyorsanız rehberle başlayın.', 'Open a tool to calculate, or pick a template if you need a file. If you are unsure of the order of work, start with the guide.')}</p>
     </div>
     <div class="lx-iht">
       {ihtiyac.map((x) => (
         <section class="lx-ih rv" data-ih={x.k}>
           <h3>{x.b}</h3>
           <p>{x.t}</p>
-          <ol>{x.l.map((l) => <li data-s={l.s || undefined}><a class="lx-sa" href={l.h}><span><span class="lx-an" dir="auto">{l.n}</span>{l.o && <bdi class="lx-ao" lang="en" dir="ltr">{l.o}</bdi>}</span>{l.g && <small dir={l.g[0] === '.' ? 'ltr' : undefined}>{l.g}</small>}{l.s && <small class="lx-son" hidden>{T('son açtığınız', 'last opened')}</small>}</a></li>)}</ol>
+          <ol>{x.l.map((l) => <li data-s={l.s || undefined}><a class="lx-sa" href={l.h}><span><span class="lx-an" dir="auto">{l.n}</span></span>{l.g && <small dir={l.g[0] === '.' ? 'ltr' : undefined}>{l.g}</small>}{l.s && <small class="lx-son" hidden>{T('son açtığınız', 'last opened')}</small>}</a></li>)}</ol>
           <a class="lx-go" href={x.go[0]}>{x.go[1]} <span class="ar">→</span></a>
         </section>
       ))}
@@ -205,7 +197,7 @@ const ihtiyac = [
           <span class="lt-n">{String(live.length + 1).padStart(2, '0')}</span>
           <h3>{T('Excel şablonları', 'Excel templates')}</h3>
           <p>{T('Hakediş, günlük rapor, nakit akışı ve kazanılmış değer için ücretsiz dosyalar.', 'Free files for payments, daily reports, cash flow and earned value.')}</p>
-          <ul>{SABLONLAR.slice(0, 5).map((s) => <li>{tr ? s.tr[0] : s.en[0]}</li>)}</ul>
+          <ul>{SABLONLAR.slice(0, 5).map((s) => <li>{sablonText(s, lang)[0]}</li>)}</ul>
           <span class="lt-go">{T('Şablonlara git', 'Open templates')} <span class="ar">→</span></span>
         </a>
       </div>

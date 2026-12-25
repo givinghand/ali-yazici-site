@@ -1,7 +1,7 @@
 ---
-import Term from '../../../components/Term.astro';
-import { TERMS } from '../../../data/sozluk';
+import SozlukSayfa from '../../../components/SozlukSayfa.astro';
+import { TUM } from '../../../data/genel';
 import { TERIM_EN } from '../../../data/adresler';
-export const getStaticPaths = () => TERMS.map((t) => ({ params: { slug: TERIM_EN[t.id] }, props: { id: t.id } }));
+export const getStaticPaths = () => TUM.map((id) => ({ params: { slug: TERIM_EN[id] }, props: { id } }));
 ---
-<Term lang="en" id={Astro.props.id} />
+<SozlukSayfa lang="en" id={Astro.props.id} />

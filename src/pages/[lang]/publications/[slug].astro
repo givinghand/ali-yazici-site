@@ -1,0 +1,10 @@
+---
+import PubPage from '../../../components/PubPage.astro';
+import { yayinListe, adi } from '../../../lib/yazi';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export async function getStaticPaths() {
+  const diller = XLANGS.filter((l) => ACIK[l].includes('yayinlar'));
+  return (await Promise.all(diller.map(async (lang) => (await yayinListe(lang)).map((pub) => ({ params: { lang, slug: adi(pub.id) }, props: { pub } }))))).flat();
+}
+---
+<PubPage lang={Astro.params.lang as XLang} pub={Astro.props.pub} />

@@ -1,0 +1,181 @@
+asmolen-doseme: Filler block ; Concrete rib ; Topping ; Formwork ; Hollow block slab
+otopark-olculeri: Disabled 3.50 m ; Aisle: two-way 6.00 m ; Parking space dimensions
+arsa-cesitleri: Housing plot ; Industrial plot ; Commercial plot ; Field (unzoned) ; Types of building plot
+akli-meleke-raporu: Medical report ; Hospital ; medical examination ; Registry / notary ; transaction day ; Age alone is no reason for a report ; Mental capacity report
+yapi-nizami: Detached ; open on four sides ; Attached ; touches the neighbour ; Block layout ; one mass, free ends ; Building layout types
+alci: Brick wall ; Base plaster 1–2 cm ; Finishing 1–2 mm ; Primer and paint ; Trowel ; Mortar bucket ; Plaster layers
+temel: Pad footing ; Strip footing ; Raft ; Foundation types
+surekli-temel: Column ; Foundation beam ; Footing ; Strip foundation
+somel: Bottom mesh ; Blinding ; Footing width ; Pad footing
+radye-temel: Columns ; Single slab
+kazik-temel: Pile cap ; Weak soil ; Firm layer ; Shaft|friction ; End bearing ; Pile foundation
+evin-temeli: Soil report ; site class ; Setting out ; corner pegs ; Excavation ; design level ; Waterproofing ; tanking ; Rebar ; and starters ; Concrete ; in one pour ; Curing ; at least 7 days ; House foundation in order
+blokaj: Slab concrete ; Waterproofing ; Hardcore 15–20 cm ; Compacted soil ; Hardcore
+grobeton: Blinding 10 cm ; Foundation rebar ; Cover spacer
+barbakan: Weep hole ; Gravel filter ; Geotextile ; Backfill ; Drained water
+kohezyon: Sand: c ≈ 0 ; Clay: c > 0 ; Slumps to a slope ; Can stand upright ; Cohesion
+konsolidasyon: Loading day ; Months, years later ; Settlement ; Water drains out ; Consolidation
+zemin-etudu: Drilling rig ; Groundwater ; Clay ; Rock, dense gravel ; Sample
+istinat-duvari: Earth pressure ; Wall stem ; Key ; Filled side ; Retaining wall
+iksa: Shoring pile ; Anchor ; Bond zone ; Excavation pit ; Shoring
+jet-grout: Rotating rod ; Injection|300–500 bar ; Soil-cement|column ; Group under footing ; Jet grouting
+zemin-tasima-gucu: Building load ; Soil reaction ; Failure surface ; Heave ; Soil bearing capacity
+sivilasma: Before the quake ; During shaking ; Water pressure ; Soil liquefaction
+kompaksiyon: Compacted layer ; Loose layer ; Compaction
+hafriyat: Digging depth ; Slope ; Pit bottom ; In place 100 m³|on trucks ≈ 125 m³ ; Excavation
+drenaj: Drain pipe ; Basement ; Foundation drainage
+reglaj: Before grading ; Grade level ± 2–3 cm ; Grader blade ; Fine grading
+bohcalama: Protection ; Dry basement ; Raft ; Tanking
+beton: Gravel 39% ; Sand 31% ; Cement 11% ; Water 17% ; Air 2% ; Approximate shares by volume ; What is concrete made of?
+beton-kusurlari: Honeycombing ; Shrinkage crack ; Cold joint ; Exposed rebar ; Find the cause before repairing ; Concrete surface defects
+segregasyon: Uniform concrete ; Segregated concrete ; Mortar, water ; Coarse aggregate ; Segregation
+beton-katki-maddesi: Plasticiser ; fluid with little water ; Retarder ; hot weather, long haul ; Accelerator ; cold weather, early strike ; Air entrainer ; freezing and thawing ; Waterproofer ; basement, tank, pool ; Concrete admixtures
+beton-dokumu: 1.5 m at most ; Pump hose ; Vibrator ; Layer 30–50 cm ; Placing concrete
+beton-sinifi: Class ; Cylinder (MPa) ; Cube (MPa) ; Minimum in the Turkish seismic code: C25 ; Concrete classes
+slump: Slump ; Cone ; Fresh concrete ; Slump test
+vibrator: 10 cm into layer below ; Effective radius ; New layer ; Lower layer ; Compacting with a vibrator
+karot: Avoid the rebar ; Coring machine ; Diameter 10 cm ; Compression test ; Concrete core
+hazir-beton: DELIVERY NOTE ; C30/37 · S4 · Dmax 22|Do not add water ; Rotating drum ; Loading → pour: about 2 hours ; Ready-mixed concrete
+cimento: Cement ; sets with water ; Lime ; hardens in air ; Gypsum ; sets fast ; Fly ash, slag ; work with cement ; Cement and binders
+portland-cimento: Limestone + clay ; quarry ; Rotary kiln ; Clinker ; + 3–5% gypsum ; Mill ; Rotary kiln: sloping, turns slowly ; Making Portland cement
+hidratasyon-isisi: High CEM I content ; Low-heat, blended ; Air temperature ; Day 1–3 ; Day 14 ; Temperature ; Heat of hydration
+durabilite: Chloride, salt ; Carbon dioxide ; Sulphate water ; Frost, thaw ; Abrasion ; First defence: dense concrete and cover ; Durability
+kalip-sokme-suresi: Column, wall sides ; 1–3 days ; Beam sides ; 2–3 days ; Slab soffit ; 8–10 days ; Beam soffit ; 10–14 days ; Back props ; 21–28 days ; Approximate, for 15–20 °C and ordinary cement|Final say: concrete strength and the designer ; Formwork striking times
+tunel-kalip: Slab ; Wall ; Steel tunnel form ; Tunnel formwork
+donati: Bottom bars: tension ; Top bars ; Stirrup: shear
+insaat-demiri: S220 plain ; Ribs: grip the concrete ; Number = yield strength (MPa), C = high ductility ; Reinforcing steel
+bindirme-boyu: Lap length l₀ ; Roughly 35–50 × diameter for C30, B420C|56–80 cm for Ø16 ; Bar 1 ; Bar 2 ; Closer stirrups ; Rebar lap length
+etriye: 135° hook ; Close ; Middle zone ; Stirrup
+ciroz: Crosstie ; Vertical bar ; Spacing a ≤ 25 × stirrup diameter
+pilye: Bend 45° ; Top at support ; Bottom in span ; Straight bottom bar ; Bent-up bar
+sapo: Extra top bar ; Hanger bar ; ~1/4 of the span ; Moment curve ; Additional support reinforcement
+filiz: Lap length ; Starter bar ; Right-angle leg ; Foundation ; Column starter bars
+celik-hasir: Welded joint ; Mesh 15 × 15 cm ; Welded mesh
+demir-agirlik-tablosu: Diameter ; kg/m = diameter² (mm) ÷ 162 ; Rebar weight chart
+demir-hesabi: Number ; 4 bars ; Length ; Total ; Beam 6.00 m ; Rebar calculation
+ardgerme-ongerme: Pre-tensioning: strand is stressed, then concrete is cast ; Post-tensioning: concrete hardens, strand is stressed in a duct ; Duct ; Pre- and post-tensioning
+akma-dayanimi: Yield: 420 or 500 MPa ; Tensile strength ; Fracture ; Elastic ; Strain ; Stress ; Yield strength of steel
+cekme-dayanimi: Tensile strength (highest stress) ; Yield
+tesviye-betonu: Laser level ; Finish ; Levelling 4–5 cm ; Concrete slab ; Levelling concrete
+sap: Screed 5–6 cm ; Heat, sound insulation ; Edge strip ; Straightedge ; Screed
+ankraj: Cast-in bolt ; Mechanical anchor ; Chemical anchor ; Epoxy ; Types of anchor
+dilatasyon: Metal cover ; Joint: empty or compressible filler ; Expansion joint
+aks: Column C–2 ; Grid line
+kolon: Column: at least 30 × 30 cm ; Load
+kolon-yerlesimi: On one grid, frame runs through ; Off grid, broken beam ; The column must continue in the same place above ; Column layout in the plan
+kiris: Beam: at least 25 × 30 cm ; Load from the slab ; Beam
+saplama-kiris: Secondary beam ; Main beam ; Hanger stirrups here
+perde-beton: Wall: length ≥ 6 × thickness ; Earthquake force ; Shear wall
+doseme: One-way: long/short > 2 ; Two-way: long/short ≤ 2 ; Slab
+kaset-doseme: Ribs both ways ; Coffer ; Long span, few columns ; Waffle slab
+mantar-doseme: Drop panel ; Punching ; Flat ceiling, no beams ; Flat slab
+doseme-maliyet-farki: Concrete m³/m² ; Rebar kg/m² ; Formwork ; Beam and slab ; A lot ; Little ; Waffle ; Special ; Flat slab ; Least ; First comparison for housing with medium spans|Decide with the project’s own quantities ; Material use by slab type
+hatil: Horizontal band ; Bond beam
+lento: Lintel ; Bearing ≥ 20 cm ; Wall load ; Door
+karkas-yapi: Slab, beam ; Infill wall ; Framed structure
+kargir-yapi: Load-bearing wall ; Roof, floor load ; Masonry building
+celik-yapi: Steel column ; Bracing ; Base plate ; Roof truss ; Steel structure
+prefabrik-yapi: Precast beam ; Precast column ; Socket footing ; Crane ; Prefabricated building
+konsol: Main bars on top ; Cantilever length ; Deflection ; Cantilever
+yapi-elemanlari: Wall ; Stairs ; Roof ; Building elements
+statik: Loads (q) ; Reaction A ; Reaction B ; ΣF = 0   ΣM = 0 ; Statics
+struktur: Frame ; Masonry ; Suspended ; Shell ; Structural systems
+mukavemet: Tension ; Compression ; Bending ; Shear ; Stress = force ÷ area ; Strength
+elastisite-modulu: Steel ≈ 200,000 MPa ; Timber ≈ 11,000 MPa ; E = slope ; Strain ; Slopes are schematic ; Modulus of elasticity
+suneklik: Brittle: breaks suddenly ; Ductile: yields with warning ; Energy absorption ; Displacement ; Ductility
+periyot: Short period ; Long period ; Period: time of one full sway ; Period of a building
+modal-analiz: Mode 1 ; Mode 2 ; Mode 3 ; Total behaviour combines the modes ; Modal analysis
+lineer-nonlineer-analiz: Linear: the line never bends ; Nonlinear: a member yields, load shifts ; First yield ; Lateral load ; Linear and nonlinear analysis
+esdeger-deprem-yuku: Base shear Vt ; W: building|weight ; Equivalent static load
+rijit-diyafram: Rigid: moves as one piece ; Semi-rigid: middle bends ; With large openings the rigid assumption fails ; Rigid and semi-rigid diaphragm
+zayif-kat: Storey with low|shear area ; Storeys with walls ; Earthquake ; ηc = A lower ÷ A upper < 0.80 ; Weak storey irregularity
+yumusak-kat: Tall storey ; Drift ; Columns|break here ; Soft storey irregularity
+kisa-kolon: Short height ; Column height in the design ; Half wall ; Shear crack ; Short column
+burulma-duzensizligi: Centre of stiffness ; Centre of mass ; Far corner|moves most ; Torsional irregularity
+deprem-izolatoru: Isolator ; Ground ; The building above moves almost as one ; Seismic isolator
+guclendirme: Column jacketing ; New shear wall ; Carbon fibre ; Ways to strengthen a building
+tugla-ve-gazbeton: Brick 19 × 19 × 13.5 ; ≈ 3–4 kg, ≈ 25 per m² ; Aerated block 60 × 25 × 20 ; ≈ 14–18 kg, ≈ 6.7 per m² ; Brick and aerated concrete
+tugla-mi-gazbeton-mi: Criterion ; Brick ; Aerated ; Heat insulation ; Medium ; Better ; Wall weight ; Heavier ; Lighter ; Laying speed ; Faster ; Sound insulation ; Good with plaster ; Needs thickness ; Fixings, impact ; Tougher ; Special plugs ; Cutting, chasing ; Hard ; Easy ; Decide by cost per m² of finished wall, not unit price ; Brick or aerated concrete?
+siva: Spatter coat ; Base 2 cm ; Finish 5–8 mm ; Screed strip ; Plaster
+alcipan: Mineral wool ; Board 12.5 mm ; C stud ; Plasterboard wall
+asma-tavan: Air duct ; Hanger wire ; Ceiling panel ; Void 20–60 cm ; Lighting ; Suspended ceiling
+cati: Gable roof ; Hip roof ; Mono-pitch ; Flat roof ; Slope example: 33% = 33 cm rise per metre ; Roof types
+parapet: Coping ; Parapet ; Turn up 20 cm ; Terrace slab
+sacak: Overhang ; Gutter ; Downpipe ; Roof covering ; Eaves
+denizlik: Drip groove ; 2–5% slope outwards ; Window ; Inside ; Window sill
+harpusta: Overhang 3–5 cm
+sove: Side surround ; Top surround ; Bottom, sill ; Window surround
+karolaj: Equal cuts on both edges ; Thin strip on one edge ; Rule: no cut piece smaller than half a tile ; Tile layout
+riht: Riser: 16–18 cm ; Tread ≥ 27 cm ; 2 × riser + tread|= 60–64 cm ; Riser
+merdiven-hesabi: Storey 306 cm ; 306 ÷ 17 = 18 risers|2 × 17 + 29 = 63 cm ; Length of the flight ; Stair calculation
+subasman: Plinth ; Ground floor level ; Natural ground
+saft: Shaft ; Waste water ; Clean water ; Electricity
+tefris: Passage ≥ 80 cm ; Sofa ; Dining table ; TV unit ; An opening door should not hit anything ; Furniture layout
+oda-olculeri: Living room ; ≥ 12 m², min. width 3.00 ; Bedroom ; ≥ 9 m², min. 2.50 ; Kitchen ; Bathroom ; WC ; Minimums|net size ; For comfort: living room 20 m², bedroom over 12 m² ; Standard room sizes
+ideal-daire-m2: 1+1: 1–2 people ; 2+1: 2–3 people ; 3+1: 4 people ; 4+1: 5+ people ; Net area. Gross is usually 15–30% larger ; Ideal flat size in m²
+kalorifer-yeri: Radiator under window ; Cold glass ; Warm air rises ; Where to put the radiator
+giydirme-cephe: Glass panel ; Slab edge ; Carries its own weight, not the building’s ; Curtain wall
+tretuvar: Pavement ; Kerb ; Road ; 2% fall from building to road
+menfez: Box culvert ; Water flow ; Road surface ; Culvert
+foseptik: Sludge ; Settling chamber ; Clear|water ; Access cover ; Septic tank
+surme-izolasyon: Coat 1 ; Coat 2:|crosswise ; Corner fillet, mesh ; Liquid waterproofing
+su-yalitimi: Bathroom, balcony ; Basement wall ; Under foundation
+mantolama: Adhesive ; Insulation board ; Mesh and render ; Finish coat ; Anchor ; Out-|side ; External insulation layers
+rutubet: Rising damp ; Rain ; Indoor vapour ; Mould ; Sources of damp
+terleme: Warm, moist air ; Condensed water ; 20 °C, 60% humidity → a surface below 12 °C sweats ; Vapour ; Condensation in buildings
+ada-pafta-parsel: ROAD ; Map sheet ; Block ; Parcel ; Block 124|parcel 7 ; Block, sheet, parcel
+imarli-imarsiz-arsa: Zoned plot ; road, utilities, right to build ; Unzoned land ; limited right to build ; Zoned and unzoned land
+imar-durumu: ZONING STATUS ; Block / parcel: 124 / 7 ; Use: Housing ; Layout: Detached ; TAKS: 0.30 ; KAKS (ratio): 1.20 ; Max. height: 12.50 m ; Front yard: 5 m ; Side yard: 3 m ; Buildable area ; Road front ; Zoning status certificate
+emsal: Footprint: 300 m² ; 4 floors: 1,200 m² ; Plot: 1,000 m² ; TAKS = 0.30|KAKS = 1.20 ; Plot ratio and footprint ratio
+cekme-mesafesi: Front 5 m ; Side 3 m ; Rear 3 m ; Building ; Above 4 storeys|side and rear|+0.50 m per storey ; Setback distance
+gabari: Height limit (Yençok) ; Building height limit
+ifraz-tevhid: İfraz: dividing ; Tevhid: merging ; Subdivision and merging
+arsa-duzenlemesi: Cadastral parcels ; Building plots ; Park ; Public share (DOP) max. 45% ; Land readjustment (Article 18)
+irtifak-intifa-oturma: Easement ; Right of way,|pipes, cables ; Usufruct ; Uses it,|collects rent ; Residence ; May only|live there ; All three are registered; check before buying ; Easement, usufruct, residence
+roperli-kroki: Substation ; Pole ; Parcel 7 ; Red dimensions: distance to reference (m) ; Reference sketch
+aplikasyon: Corner peg ; Total station ; The registered boundary is marked on the ground
+lihkab: Application ; deed, ID ; Fee ; yearly tariff ; Field ; survey ; Check ; cadastre ; Go to a LİHKAB ; Setting out|Change of type|Merging, easement|Locating a unit ; Go to the land registry ; Sale, gift|Mortgage|Unit registration ; LİHKAB
+muvafakatname: LETTER OF CONSENT ; Who consents? ; To whom? ; Block, parcel, unit ; For what work? ; Duration, limits ; Date, signature ; Notary ; Owner ; gives consent ; Builder ; receives it ; Keep the scope|narrow ; Letter of consent
+kat-irtifaki: TITLE DEED ; Type: Land ; Kat irtifakı ; Land share: 120/1200 ; Unit no: 5 ; Building not finished ; Deed before occupancy permit ; Construction servitude
+kat-mulkiyeti: Type: Residence ; Kat mülkiyeti ; Finished, permit obtained ; Deed after occupancy permit ; Condominium ownership
+kat-karsiligi: Landowner ; gives the plot ; Contractor ; builds ; Example split: 50% – 50% ; Floor, side and handover date go into the contract ; Build-for-flats agreement
+hisseli-tapu: A share, not a place ; The deed does not say|whose part is where ; When a share is sold ; other co-owners get|first refusal ; One parcel, three co-owners ; Shared title deed
+yapi-ruhsati: Zoning ; status ; Soil ; and designs ; Inspection ; contract ; Fees ; and approval ; Permit ; building ; Year 2: latest start ; Year 5: finish ; Ask for renewal before it expires ; Building permit
+iskan: Before ; Built to|design|Lift registered|Energy certificate|Social sec., tax|Inspection|report ; After ; Power, water, gas|contracts|Condominium title|Loan, sale|Legal use ; Occupancy permit (iskân)
+iskan-sorgulama: Search ; Province, district ; Quarter, street ; Building no. ; Show document ; e-Devlet / municipality ; search by address ; Municipal archive ; permit file ; Land registry ; condominium or servitude? ; Checking an occupancy permit
+yapi-denetim: Inspection ; firm ; Owner ; pays the fee ; Municipality ; permit, approval ; Site ; contractor, manager ; Formwork, rebar,|concrete checks ; Firm is assigned|electronically ; Concrete sample|to the laboratory
+denetci-belgesi: Chamber ; architect, engineer ; 5 years ; actual work ; directorate ; Certificate ; valid for 5 years ; Design and execution ; 3 of the years must be|in design ; Execution ; inspection|on site ; Inspector certificate
+sim-belgesi: SİM CERTIFICATE ; Freelance ; Civil Engineer ; Chamber no. ; Validity ; İMO ; application|review ; Authority ; own structural|designs ; Not needed for a salaried site engineer ; SİM certificate
+muteahhitlik-belgesi: Size of job allowed grows ; Check the authorisation number for every building ; Contractor licence groups
+kentsel-donusum: Risk ; assessment ; Objection ; 15 days ; Decision ; 50% + 1 share ; Evacuation ; max. 90 days ; Demolition ; with permit ; New building ; and occupancy ; Land shares are counted, not people ; Urban transformation steps
+mimari-tadilat-projesi: Existing state ; Alteration design ; Red: demolished   Green: new wall ; Alteration design (architecture)
+tadilat-izni: No permit needed ; Permit needed ; Paint ; Plaster, finishes ; New windows ; Pipe repairs ; Re-laying tiles ; Column, beam, wall ; Enclosing a balcony ; Joining flats ; Room in the roof ; Change of use ; Work on common parts also needs the co-owners’ decision ; When does a renovation need a permit?
+ev-tadilati: Demolition ; rubble ; Services ; water, power ; Plaster ; wall, ceiling ; drying time ; Tiles ; wet rooms ; Paint ; first two coats ; Parquet, doors ; last ; Final coat ; and cleaning ; Wet trades end, dry trades begin ; Order of a home renovation
+brut-net-metrekare: Net ; Gross: outside to outside ; Walls ; Balcony ; Net 100 m²|Gross ≈ 118 m² ; Gross and net floor area
+toplam-insaat-alani: Ground floor ; 2nd floor ; 1st floor ; Attic ; Total 1,390 m² ; Total construction area
+vaziyet-plani: Parking ; Plot boundary ; Scale 1:200 ; Site plan
+uygulama-ve-kesin-proje: Preliminary ; idea and areas ; Final design ; permit decisions ; Construction ; site dimensions ; Preliminary, final and construction design
+olcek: Façade 10 m long in reality ; Scale
+metretul: Skirting: only the length counts ; rm: length ; skirting, sill, railing ; m²: length × width ; tiles, plaster, paint ; Running metre
+metrekup-hesabi: Length 10.00 m ; Width 6.00 m ; Thickness|0.15 m ; Cubic metre calculation
+insaat-m2-hesabi: Void: deducted ; A 105.60 + B 29.68 − void 4.00 = 131.28 m² ; Floor area of a building
+insaat-yuzdesi: Work group ; Weight ; Done ; Adds ; Structure ; Walls, plaster ; Finishes ; Complete 59.4% ; Example weights; use the ones in the contract ; Construction progress percentage
+minha: Gross 16.80|− 1.44|− 2.20 ; Net 13.16 m² ; The item description says if small openings are deducted ; Deduction for openings
+kot-farki: +3.00 entrance ; ±0.00 road level ; Slope or retaining wall ; Level difference
+nivo: Back sight 1.85 ; Fore sight 0.95 ; Level ; Known level ; Wanted level ; Measuring height with a level
+nivelman: BM 1 ; New point ; Returns to the start to find the closing error ; Direction of transfer ; Levelling survey
+total-station: Prism ; Distance ; Vertical angle ; Angle + distance = X, Y, Z coordinates
+adam-saat: man-hours ; 5 people ; 8 hours ; If 80 m² of wall was built that day ; 40 ÷ 80 = 0.50 man-hours / m² ; Man-hour calculation
+eskalasyon: Month 0 ; Month 3 ; Month 6 ; Month 9 ; Month 12 ; Month 15 ; Orange: escalation|Grey: contract price ; The index starts at 100, the rise becomes a price adjustment ; Escalation
+ilk-insaat: 9600 BC ; Göbeklitepe ; stone pillars ; 7000 BC ; Çatalhöyük ; mud-brick houses ; 2600 BC ; Egypt ; stone pyramid ; AD 126 ; Rome ; concrete dome ; after 1880 ; To today ; concrete, steel ; Dates are approximate ; From the first buildings to today
+insaat-oncesi: Zoning, setting out ; Architecture, structure, MEP ; Quantities, budget ; Subcontractor quotes ; Site set-up ; 12-week example ; Before construction starts
+insaat-mevsimi: Foundation in spring, roof before the rain ; Example order for a small house ; Which season to start building?
+insaat-programlari: Task ; Common software ; Drawing ; AutoCAD, ZWCAD ; Model, BIM ; Revit, ArchiCAD ; Concrete design ; ideCAD, Sta4CAD, ProtaStructure ; General analysis ; SAP2000, ETABS ; Steel ; Tekla Structures ; Scheduling ; Primavera P6, MS Project ; Quantities, payments ; Excel, Oska, AMP ; Software used in construction
+iskele: Standard ; Platform ; Wall tie ; Base plate ; Scaffolding
+kule-vinc: Radius 30 m ; Counterweight ; Jib ; Mast ; Less capacity|at the tip ; Tower crane
+metraj: Living room 24.00 m² ; Item ; Quantity ; Parquet ; Skirting ; 19.00 m ; Perimeter 20.00 − door 1.00 = 19.00 m|Wall 20 × 2.80 − door and window 4.20 = 51.80 m² ; Quantity take-off
+pursantaj: Mechanical ; Walls, plaster 14% × 50% complete = 7% ; TRY 5,600,000 on an 80,000,000 job ; Percentage weights
+yesil-defter: Item ; Previous ; This period ; Concrete C30 ; This period comes from the measurement sheet, the total goes to the payment ; Measurement book
+atasman: MEASUREMENT No: 14 ; Block B, 2nd floor|Grid: C / 3–4|16.80 − 2.20|= 14.60 m² ; Contractor ; Measurement sheet
+taseron: Employer ; client ; Main contractor ; contractor ; Formwork, rebar ; subcontractor ; Main contract ; Subcontract ; The main contractor answers to the employer ; Subcontractor
+imalat-projesi: IPE 300 ; Weld a = 6 ; Shop drawing ; Do not start fabrication without an approved shop drawing ; Shop drawing

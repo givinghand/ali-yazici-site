@@ -10,7 +10,8 @@ import Author from './Author.astro';
 import { readMins } from '../data/site';
 import { fmtDate, EMAIL, PUBLIC_SITE, PERSON_ID } from '../data/site';
 import fs from 'node:fs';
-import { tt, href, type Lang } from '../i18n';
+import { tt, href, locale, type Lang } from '../i18n';
+import { adi } from '../lib/yazi';
 import { semaTarih } from '../lib/tarih';
 interface Props { lang?: Lang; pub: any }
 const { lang = 'tr', pub } = Astro.props;
@@ -18,10 +19,10 @@ const T = tt(lang), tr = lang === 'tr';
 const { Content } = await render(pub);
 const d = pub.data;
 const TYPE_EN: Record<string, string> = { Makale: 'Article', 'Dergi yazısı': 'Magazine article', Bildiri: 'Conference paper', Tez: 'Thesis', 'Teknik rapor': 'Technical report' };
-const typ = tr ? d.type : TYPE_EN[d.type] || d.type;
+const typ = T(d.type, TYPE_EN[d.type] || d.type);
 const year = d.date.getUTCFullYear();
-const slug = pub.id.replace(/^en\//, '');
-const url = PUBLIC_SITE + (tr ? `/yayinlar/${slug}/` : `/en/publications/${slug}/`);
+const slug = adi(pub.id);
+const url = PUBLIC_SITE + (href(`/yayinlar/${slug}/`, lang));
 const status = d.wip ? T('Çalışma metni', 'Working paper') : '';
 const durum = [status, d.version && `${T('Sürüm', 'Version')} ${d.version}`, fmtDate(d.updated || d.date, lang)].filter(Boolean).join(' · ');
 const cite = `${d.authors.join(', ')} (${year}). ${d.title}. ${d.venue}${d.series ? `, ${d.series}` : ''}${d.version ? `, ${T('sürüm', 'version')} ${d.version}` : ''}. ${d.doi ? `https://doi.org/${d.doi}` : url}`;
@@ -32,7 +33,7 @@ const pdfKb = !d.pdf && pdf ? Math.round(fs.statSync(`public${pdf}`).size / 1024
 const anahtar = `yazici${year}${slug.split('-')[0]}`;
 const bib = [`@${/tez/i.test(d.type) ? 'phdthesis' : /makale|dergi/i.test(d.type) && !d.wip ? 'article' : 'techreport'}{${anahtar},`, `  author = {${d.authors.map((a: string) => { const p = a.split(' '); return `${p.pop()}, ${p.join(' ')}`; }).join(' and ')}},`, `  title = {${d.title}},`, `  year = {${year}},`, d.wip ? `  institution = {alikyazici.com},` : `  journal = {${d.venue}},`, d.series && `  number = {${d.series}},`, (d.version || d.wip) && `  note = {${[d.version && `${T('Sürüm', 'Version')} ${d.version}`, status].filter(Boolean).join(', ')}},`, d.doi && `  doi = {${d.doi}},`, `  url = {${url}}`, '}'].filter(Boolean).join('\n');
 const ris = ['TY  - ' + (d.wip ? 'RPRT' : 'JOUR'), ...d.authors.map((a: string) => { const p = a.split(' '); return `AU  - ${p.pop()}, ${p.join(' ')}`; }), `TI  - ${d.title}`, `PY  - ${year}`, d.series && `M1  - ${d.series}`, ...d.keywords.map((k: string) => `KW  - ${k}`), d.doi && `DO  - ${d.doi}`, `UR  - ${url}`, 'ER  - '].filter(Boolean).join('\r\n');
-const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: semaTarih(d.date), dateModified: semaTarih(d.updated || d.date), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.keywords.join(', '), author: d.authors.map((name: string) => (/Yazıcı/.test(name) ? { '@type': 'Person', '@id': PERSON_ID, name, url: PUBLIC_SITE + (tr ? '/hakkimda/' : '/en/about/') } : { '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url, ...(d.series ? { identifier: d.series } : {}), ...(pdf ? { encoding: { '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: new URL(pdf, PUBLIC_SITE).href } } : {}) };
+const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: d.title, abstract: d.abstract, datePublished: semaTarih(d.date), dateModified: semaTarih(d.updated || d.date), inLanguage: locale(lang), keywords: d.keywords.join(', '), author: d.authors.map((name: string) => (/Yazıcı/.test(name) ? { '@type': 'Person', '@id': PERSON_ID, name, url: PUBLIC_SITE + (href('/hakkimda/', lang)) } : { '@type': 'Person', name })), creativeWorkStatus: d.wip ? 'Draft' : 'Published', version: d.version, url, ...(d.series ? { identifier: d.series } : {}), ...(pdf ? { encoding: { '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: new URL(pdf, PUBLIC_SITE).href } } : {}) };
 ---
 <Base lang={lang} title={d.title} description={d.description || d.abstract} type="article" bodyClass="paper">
   <div class="prog" aria-hidden="true"></div>
@@ -44,7 +45,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', head
       </div>
       {d.wip && (
         <aside class="pp-wip" role="note">
-          <p><b>{durum}.</b> {T('Yöntem, katsayılar ve sonuçlar sonraki sürümlerde değişebilir. Gerçekleşen proje maliyetleriyle karşılaştırma henüz tamamlanmadı. Atıf yaparken sürüm numarasını yazın.', 'The method, coefficients and results may change in later versions. The comparison with actual project costs is not yet complete. Quote the version number when citing.')}</p>
+          <p><b>{durum.replace(/\.$/, '')}.</b> {T('Yöntem, katsayılar ve sonuçlar sonraki sürümlerde değişebilir. Gerçekleşen proje maliyetleriyle karşılaştırma henüz tamamlanmadı. Atıf yaparken sürüm numarasını yazın.', 'The method, coefficients and results may change in later versions. The comparison with actual project costs is not yet complete. Quote the version number when citing.')}</p>
         </aside>
       )}
       <header class="pp-head">
@@ -68,7 +69,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', head
           {d.next && <><dt>{T('Sonraki sürüm', 'Next version')}</dt><dd>{d.next}</dd></>}
         </dl>
       )}
-      {pub.rendered?.html ? <div class="prose pp-body" set:html={govde(pub.rendered.html, !tr)} /> : <div class="prose pp-body"><Content /></div>}
+      {pub.rendered?.html ? <div class="prose pp-body" set:html={govde(pub.rendered.html, lang)} /> : <div class="prose pp-body"><Content /></div>}
       <footer class="pp-foot">
         {d.changelog.length > 0 && <><h2>{T('Sürüm notları', 'Version notes')}</h2><ul class="pp-log">{d.changelog.map((c: string) => <li>{c}</li>)}</ul></>}
         <h2 id="atif">{T('Atıf için', 'How to cite')}</h2>
@@ -90,5 +91,5 @@ const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', head
     });
   </script>
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
-  <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[T('Ana sayfa', 'Home'), PUBLIC_SITE + (tr ? '/' : '/en/')], [T('Yayınlar', 'Publications'), PUBLIC_SITE + (tr ? '/yayinlar/' : '/en/publications/')], [d.title]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(item ? { item } : {}) })) })} />
+  <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[T('Ana sayfa', 'Home'), PUBLIC_SITE + (href('/', lang))], [T('Yayınlar', 'Publications'), PUBLIC_SITE + (href('/yayinlar/', lang))], [d.title]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(item ? { item } : {}) })) })} />
 </Base>

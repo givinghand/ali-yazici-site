@@ -1,0 +1,181 @@
+asmolen-doseme: Hourdis ; Nervure en béton ; Table de compression ; Coffrage ; Plancher à hourdis
+otopark-olculeri: Handicapés 3,50 m ; Allée : double sens 6,00 m ; Dimensions des places de parking
+arsa-cesitleri: Terrain à logements ; Terrain industriel ; Terrain commercial ; Champ (sans plan) ; Types de terrains
+akli-meleke-raporu: Rapport médical ; Hôpital ; examen médical ; Registre / notaire ; jour de l’acte ; L’âge seul ne justifie pas un rapport ; Rapport de capacité mentale
+yapi-nizami: Isolé ; ouvert sur quatre côtés ; Contigu ; touche le voisin ; En bloc ; un volume, bouts libres ; Types d’implantation
+alci: Mur en brique ; Plâtre de base 1–2 cm ; Finition 1–2 mm ; Primaire et peinture ; Truelle ; Seau à mortier ; Couches de plâtre
+temel: Semelle isolée ; Semelle filante ; Radier ; Types de fondations
+surekli-temel: Poteau ; Poutre de fondation ; Semelle ; Fondation filante
+somel: Nappe inférieure ; Béton de propreté ; Largeur de semelle ; Semelle isolée
+radye-temel: Poteaux ; Dalle unique
+kazik-temel: Tête de pieu ; Sol faible ; Couche ferme ; Frottement|latéral ; Appui en pointe ; Fondation sur pieux
+evin-temeli: Étude de sol ; classe de site ; Implantation ; piquets d’angle ; Terrassement ; niveau du plan ; Étanchéité ; cuvelage ; Armatures ; et attentes ; Béton ; d’un seul trait ; Cure ; au moins 7 jours ; Étapes de la fondation d’une maison
+blokaj: Béton de dalle ; Étanchéité ; Hérisson 15–20 cm ; Sol compacté ; Hérisson
+grobeton: Propreté 10 cm ; Armature de fondation ; Cale d’enrobage
+barbakan: Barbacane ; Filtre de gravier ; Géotextile ; Remblai ; Eau évacuée
+kohezyon: Sable : c ≈ 0 ; Argile : c > 0 ; S’étale en talus ; Peut tenir vertical ; Cohésion
+konsolidasyon: Jour du chargement ; Des mois, des années après ; Tassement ; L’eau s’évacue ; Consolidation
+zemin-etudu: Foreuse ; Nappe ; Argile ; Roche, gravier dense ; Échantillon
+istinat-duvari: Poussée des terres ; Voile du mur ; Bêche ; Côté remblai ; Mur de soutènement
+iksa: Pieu de soutènement ; Tirant ; Zone de scellement ; Fouille ; Soutènement
+jet-grout: Tige rotative ; Injection|300–500 bar ; Colonne|sol-ciment ; Groupe sous semelle ; Jet grouting
+zemin-tasima-gucu: Charge du bâtiment ; Réaction du sol ; Surface de rupture ; Soulèvement ; Portance du sol
+sivilasma: Avant le séisme ; Pendant le séisme ; Pression de l’eau ; Liquéfaction du sol
+kompaksiyon: Couche compactée ; Couche meuble ; Compactage
+hafriyat: Profondeur ; Talus ; Fond de fouille ; En place 100 m³|en camion ≈ 125 m³ ; Terrassement
+drenaj: Tuyau de drainage ; Sous-sol ; Drainage des fondations
+reglaj: Avant réglage ; Niveau ± 2–3 cm ; Lame de niveleuse ; Réglage de plateforme
+bohcalama: Protection ; Sous-sol sec ; Radier ; Cuvelage
+beton: Gravier 39 % ; Sable 31 % ; Ciment 11 % ; Eau 17 % ; Air 2 % ; Parts approximatives en volume ; De quoi est fait le béton ?
+beton-kusurlari: Nid de gravier ; Fissure de retrait ; Reprise froide ; Armature apparente ; Trouver la cause avant de réparer ; Défauts de surface du béton
+segregasyon: Béton homogène ; Béton ségrégé ; Mortier, eau ; Gros granulats ; Ségrégation
+beton-katki-maddesi: Plastifiant ; fluide avec peu d’eau ; Retardateur ; chaleur, long trajet ; Accélérateur ; froid, décoffrage rapide ; Entraîneur d’air ; gel et dégel ; Hydrofuge ; sous-sol, cuve, piscine ; Adjuvants du béton
+beton-dokumu: 1,5 m au plus ; Tuyau de pompe ; Vibreur ; Couche 30–50 cm ; Coulage du béton
+beton-sinifi: Classe ; Cylindre (MPa) ; Cube (MPa) ; Minimum de la norme sismique turque : C25 ; Classes de béton
+slump: Affaissement ; Cône ; Béton frais ; Essai d’affaissement
+vibrator: 10 cm dans la couche du dessous ; Rayon d’action ; Nouvelle couche ; Couche inférieure ; Vibration du béton
+karot: Éviter les armatures ; Carotteuse ; Diamètre 10 cm ; Essai de compression ; Carotte de béton
+hazir-beton: BON DE LIVRAISON ; C30/37 · S4 · Dmax 22|Ne pas ajouter d’eau ; Tambour rotatif ; Chargement → coulage : environ 2 h ; Béton prêt à l’emploi
+cimento: Ciment ; prend avec l’eau ; Chaux ; durcit à l’air ; Plâtre ; prend vite ; Cendres, laitier ; agissent avec le ciment ; Ciment et liants
+portland-cimento: Calcaire + argile ; carrière ; Four rotatif ; Clinker ; + 3–5 % de gypse ; Broyeur ; Four rotatif : incliné, tourne lentement ; Fabrication du ciment Portland
+hidratasyon-isisi: Beaucoup de CEM I ; Faible chaleur, composé ; Température de l’air ; Jours 1–3 ; Jour 14 ; Température ; Chaleur d’hydratation
+durabilite: Chlorures, sel ; Dioxyde de carbone ; Eau sulfatée ; Gel, dégel ; Abrasion ; Première défense : béton dense et enrobage ; Durabilité
+kalip-sokme-suresi: Faces de poteaux, voiles ; 1–3 jours ; Joues de poutres ; 2–3 jours ; Sous-face de dalle ; 8–10 jours ; Fond de poutre ; 10–14 jours ; Étais de séchage ; 21–28 jours ; Approximatif, à 15–20 °C avec ciment ordinaire|Décision finale : résistance du béton et bureau d’études ; Délais de décoffrage
+tunel-kalip: Dalle ; Voile ; Coffrage tunnel en acier ; Coffrage tunnel
+donati: Barres basses : traction ; Barres hautes ; Cadre : cisaillement
+insaat-demiri: S220 lisse ; Nervures : adhérence au béton ; Nombre = limite d’élasticité (MPa), C = haute ductilité ; Acier à béton
+bindirme-boyu: Recouvrement l₀ ; Environ 35–50 × diamètre pour C30, B420C|56–80 cm pour Ø16 ; Barre 1 ; Barre 2 ; Cadres resserrés ; Longueur de recouvrement
+etriye: Crochet 135° ; Serré ; Zone médiane ; Cadre
+ciroz: Épingle ; Barre verticale ; Espacement a ≤ 25 × diamètre du cadre
+pilye: Pli 45° ; En haut sur appui ; En bas en travée ; Barre droite basse ; Barre relevée
+sapo: Chapeau ; Barre de montage ; ~1/4 de la portée ; Courbe des moments ; Chapeaux sur appuis
+filiz: Recouvrement ; Barre en attente ; Retour d’équerre ; Fondation ; Attentes de poteau
+celik-hasir: Nœud soudé ; Maille 15 × 15 cm ; Treillis soudé
+demir-agirlik-tablosu: Diamètre ; kg/m = diamètre² (mm) ÷ 162 ; Poids des aciers à béton
+demir-hesabi: Nombre ; 4 barres ; Longueur ; Total ; Poutre 6,00 m ; Calcul des aciers
+ardgerme-ongerme: Pré-tension : le toron est tendu, puis on coule ; Post-tension : le béton durcit, puis on tend le toron dans la gaine ; Gaine ; Pré-tension et post-tension
+akma-dayanimi: Élasticité : 420 ou 500 MPa ; Résistance à la traction ; Rupture ; Élastique ; Déformation ; Contrainte ; Limite d’élasticité de l’acier
+cekme-dayanimi: Résistance à la traction (contrainte maximale) ; Limite d’élasticité
+tesviye-betonu: Niveau laser ; Revêtement ; Forme 4–5 cm ; Dalle en béton ; Forme en béton
+sap: Chape 5–6 cm ; Isolant thermique, acoustique ; Bande périphérique ; Règle ; Chape
+ankraj: Tige noyée ; Cheville mécanique ; Scellement chimique ; Résine ; Types d’ancrages
+dilatasyon: Couvre-joint ; Joint : vide ou garniture compressible ; Joint de dilatation
+aks: Poteau C–2 ; Axe de trame
+kolon: Poteau : au moins 30 × 30 cm ; Charge
+kolon-yerlesimi: Sur une trame, l’ossature est continue ; Hors trame, poutre brisée ; Le poteau doit continuer au même endroit à l’étage ; Implantation des poteaux
+kiris: Poutre : au moins 25 × 30 cm ; Charge de la dalle ; Poutre
+saplama-kiris: Poutre secondaire ; Poutre principale ; Cadres de suspension ici
+perde-beton: Voile : longueur ≥ 6 × épaisseur ; Force sismique ; Voile de contreventement
+doseme: Un sens : long/court > 2 ; Deux sens : long/court ≤ 2 ; Dalle
+kaset-doseme: Nervures dans les deux sens ; Caisson ; Grande portée, peu de poteaux ; Dalle à caissons
+mantar-doseme: Tête élargie ; Poinçonnement ; Plafond plat ; Dalle-champignon
+doseme-maliyet-farki: Béton m³/m² ; Acier kg/m² ; Coffrage ; Dalle sur poutres ; Beaucoup ; Peu ; Caissons ; Spécial ; Dalle-champignon ; Minimum ; Première comparaison en logement, portées moyennes|Décidez avec les quantités du projet ; Consommation par type de plancher
+hatil: Bande horizontale ; Chaînage
+lento: Linteau ; Appui ≥ 20 cm ; Charge du mur ; Porte
+karkas-yapi: Dalle, poutre ; Mur de remplissage ; Ossature
+kargir-yapi: Mur porteur ; Charge de toit et plancher ; Bâtiment en maçonnerie
+celik-yapi: Poteau métallique ; Contreventement ; Platine ; Ferme de toiture ; Construction métallique
+prefabrik-yapi: Poutre préfabriquée ; Poteau préfabriqué ; Semelle à encuvement ; Grue ; Bâtiment préfabriqué
+konsol: Barres principales en haut ; Longueur du porte-à-faux ; Flèche ; Porte-à-faux
+yapi-elemanlari: Mur ; Escalier ; Toiture ; Éléments d’un bâtiment
+statik: Charges (q) ; Réaction A ; Réaction B ; ΣF = 0   ΣM = 0 ; Statique
+struktur: Ossature ; Maçonnerie ; Suspendu ; Coque ; Systèmes porteurs
+mukavemet: Traction ; Compression ; Flexion ; Cisaillement ; Contrainte = force ÷ surface ; Résistance
+elastisite-modulu: Acier ≈ 200 000 MPa ; Bois ≈ 11 000 MPa ; E = pente ; Déformation ; Les pentes sont schématiques ; Module d’élasticité
+suneklik: Fragile : rompt d’un coup ; Ductile : cède en prévenant ; Énergie absorbée ; Déplacement ; Ductilité
+periyot: Période courte ; Période longue ; Période : durée d’une oscillation complète ; Période d’un bâtiment
+modal-analiz: Mode 1 ; Mode 2 ; Mode 3 ; Le comportement total combine les modes ; Analyse modale
+lineer-nonlineer-analiz: Linéaire : la droite ne plie jamais ; Non linéaire : un élément cède, la charge se reporte ; Première plastification ; Charge latérale ; Analyse linéaire et non linéaire
+esdeger-deprem-yuku: Effort à la base Vt ; W : poids du|bâtiment ; Charge statique équivalente
+rijit-diyafram: Rigide : bouge d’un bloc ; Semi-rigide : le milieu plie ; Avec de grands vides, l’hypothèse rigide ne tient plus ; Diaphragme rigide et semi-rigide
+zayif-kat: Étage à faible|section de cisaillement ; Étages avec murs ; Séisme ; ηc = A bas ÷ A haut < 0,80 ; Irrégularité d’étage faible
+yumusak-kat: Étage haut ; Déplacement ; Les poteaux|rompent ici ; Irrégularité d’étage souple
+kisa-kolon: Hauteur courte ; Hauteur du poteau au projet ; Demi-mur ; Fissure de cisaillement ; Poteau court
+burulma-duzensizligi: Centre de raideur ; Centre|de masse ; L’angle éloigné|bouge le plus ; Irrégularité de torsion
+deprem-izolatoru: Isolateur ; Sol ; Le bâtiment bouge presque d’un seul bloc ; Isolateur sismique
+guclendirme: Chemisage de poteau ; Nouveau voile ; Fibre de carbone ; Moyens de renforcer un bâtiment
+tugla-ve-gazbeton: Brique 19 × 19 × 13,5 ; ≈ 3–4 kg, ≈ 25 par m² ; Béton cellulaire 60 × 25 × 20 ; ≈ 14–18 kg, ≈ 6,7 par m² ; Brique et béton cellulaire
+tugla-mi-gazbeton-mi: Critère ; Brique ; Cellulaire ; Isolation thermique ; Moyenne ; Meilleure ; Poids du mur ; Plus lourd ; Plus léger ; Vitesse de pose ; Plus rapide ; Isolation acoustique ; Bonne avec enduit ; Demande de l’épaisseur ; Fixations, chocs ; Plus solide ; Chevilles spéciales ; Découpe, saignées ; Dure ; Facile ; Décidez sur le coût au m² de mur fini, pas sur le prix unitaire ; Brique ou béton cellulaire ?
+siva: Gobetis ; Base 2 cm ; Finition 5–8 mm ; Guide d’enduit ; Enduit
+alcipan: Laine minérale ; Plaque 12,5 mm ; Montant C ; Cloison en plaques de plâtre
+asma-tavan: Gaine d’air ; Suspente ; Panneau de plafond ; Vide 20–60 cm ; Éclairage ; Faux plafond
+cati: Deux pans ; Quatre pans ; Un pan ; Toit plat ; Exemple de pente : 33 % = 33 cm de montée par mètre ; Types de toitures
+parapet: Couvertine ; Acrotère ; Relevé 20 cm ; Dalle de terrasse
+sacak: Débord ; Gouttière ; Descente ; Couverture ; Avant-toit
+denizlik: Goutte d’eau ; Pente 2–5 % vers l’extérieur ; Fenêtre ; Intérieur ; Appui de fenêtre
+harpusta: Débord 3–5 cm
+sove: Montant latéral ; Haut ; Bas, appui ; Encadrement de fenêtre
+karolaj: Coupes égales aux deux bords ; Bande étroite sur un bord ; Règle : aucune coupe sous un demi-carreau ; Calepinage
+riht: Contremarche : 16–18 cm ; Giron ≥ 27 cm ; 2 × hauteur + giron|= 60–64 cm ; Contremarche
+merdiven-hesabi: Étage 306 cm ; 306 ÷ 17 = 18 contremarches|2 × 17 + 29 = 63 cm ; Longueur de la volée ; Calcul d’escalier
+subasman: Soubassement ; Niveau du rez-de-chaussée ; Terrain naturel
+saft: Gaine technique ; Eaux usées ; Eau potable ; Électricité
+tefris: Passage ≥ 80 cm ; Canapé ; Table à manger ; Meuble TV ; Une porte qui s’ouvre ne doit rien heurter ; Plan d’aménagement
+oda-olculeri: Séjour ; ≥ 12 m², largeur min. 3,00 ; Chambre ; ≥ 9 m², min. 2,50 ; Cuisine ; Salle de bains ; WC ; Minimums|cotes nettes ; Confort : séjour 20 m², chambre plus de 12 m² ; Dimensions courantes des pièces
+ideal-daire-m2: 1+1 : 1–2 personnes ; 2+1 : 2–3 personnes ; 3+1 : 4 personnes ; 4+1 : 5 personnes et plus ; Surface nette. La brute dépasse en général de 15–30 % ; Surface idéale en m²
+kalorifer-yeri: Radiateur sous fenêtre ; Vitrage froid ; L’air chaud monte ; Où placer le radiateur
+giydirme-cephe: Panneau de verre ; Nez de dalle ; Porte son propre poids, pas celui du bâtiment ; Mur-rideau
+tretuvar: Trottoir ; Bordure ; Chaussée ; Pente 2 % du bâtiment vers la rue
+menfez: Dalot ; Écoulement ; Surface de la route ; Ponceau
+foseptik: Boues ; Décantation ; Eau|claire ; Regard ; Fosse septique
+surme-izolasyon: Couche 1 ; Couche 2 :|croisée ; Chanfrein, trame ; Étanchéité liquide
+su-yalitimi: Salle de bains, balcon ; Mur de sous-sol ; Sous la fondation
+mantolama: Colle ; Panneau isolant ; Trame et enduit ; Finition ; Cheville ; Exté-|rieur ; Couches de l’isolation extérieure
+rutubet: Remontée capillaire ; Pluie ; Vapeur intérieure ; Moisissure ; Sources d’humidité
+terleme: Air chaud et humide ; Eau condensée ; 20 °C, 60 % d’humidité → une surface sous 12 °C condense ; Vapeur ; Condensation dans le bâtiment
+ada-pafta-parsel: ROUTE ; Feuille ; Îlot ; Parcelle ; Îlot 124|parcelle 7 ; Îlot, feuille, parcelle
+imarli-imarsiz-arsa: Terrain avec plan ; voie, réseaux, droit de bâtir ; Terrain sans plan ; droit de bâtir limité ; Terrain avec ou sans plan
+imar-durumu: CERTIFICAT D’URBANISME ; Îlot / parcelle : 124 / 7 ; Usage : logement ; Implantation : isolé ; TAKS : 0,30 ; KAKS (coef.) : 1,20 ; Hauteur max. : 12,50 m ; Recul avant : 5 m ; Recul latéral : 3 m ; Zone constructible ; Façade sur rue ; Certificat d’urbanisme turc
+emsal: Emprise : 300 m² ; 4 étages : 1 200 m² ; Terrain : 1 000 m² ; TAKS = 0,30|KAKS = 1,20 ; Coefficients d’emprise et de plancher
+cekme-mesafesi: Avant 5 m ; Côté 3 m ; Arrière 3 m ; Bâtiment ; Au-delà de 4 étages|côté et arrière|+0,50 m par étage ; Distance de recul
+gabari: Hauteur limite (Yençok) ; Gabarit de hauteur
+ifraz-tevhid: İfraz : division ; Tevhid : réunion ; Division et réunion de parcelles
+arsa-duzenlemesi: Parcelles cadastrales ; Terrains à bâtir ; Parc ; Part publique (DOP) max. 45 % ; Remembrement urbain (article 18)
+irtifak-intifa-oturma: Servitude ; Passage,|tuyaux, câbles ; Usufruit ; L’utilise,|perçoit le loyer ; Habitation ; Peut seulement|y vivre ; Les trois sont inscrits : vérifiez avant l’achat ; Servitude, usufruit, habitation
+roperli-kroki: Transformateur ; Poteau électrique ; Parcelle 7 ; Cotes rouges : distance au repère (m) ; Croquis de repérage
+aplikasyon: Borne d’angle ; Station totale ; La limite enregistrée est marquée sur le terrain
+lihkab: Demande ; titre, identité ; Frais ; tarif annuel ; Terrain ; relevé ; Contrôle ; cadastre ; S’adresser à un LİHKAB ; Implantation|Changement de nature|Réunion, servitude|Localisation d’un lot ; S’adresser au registre foncier ; Vente, don|Hypothèque|Inscription des lots ; LİHKAB
+muvafakatname: LETTRE DE CONSENTEMENT ; Qui consent ? ; À qui ? ; Îlot, parcelle, lot ; Pour quels travaux ? ; Durée, limites ; Date, signature ; Notaire ; Propriétaire ; donne l’accord ; Constructeur ; le reçoit ; Limitez bien|l’étendue ; Lettre de consentement
+kat-irtifaki: TITRE DE PROPRIÉTÉ ; Nature : terrain ; Kat irtifakı ; Part : 120/1200 ; Lot n° : 5 ; Immeuble non terminé ; Titre avant le permis d’occuper ; Servitude d’étage
+kat-mulkiyeti: Nature : logement ; Kat mülkiyeti ; Terminé, permis obtenu ; Titre après le permis d’occuper ; Copropriété
+kat-karsiligi: Propriétaire du terrain ; apporte le terrain ; Entrepreneur ; construit ; Exemple de partage : 50 % – 50 % ; Étage, orientation et date de livraison vont au contrat ; Terrain contre logements
+hisseli-tapu: Une part, pas un endroit ; Le titre ne dit pas|où est la part de chacun ; Quand une part est vendue ; les autres ont un droit|de préemption ; Une parcelle, trois indivisaires ; Titre en indivision
+yapi-ruhsati: Urbanisme ; certificat ; Sol ; et projets ; Contrôle ; contrat ; Taxes ; et accord ; Permis ; construction ; An 2 : début au plus tard ; An 5 : fin ; Demandez le renouvellement avant l’échéance ; Permis de construire
+iskan: Avant ; Conforme|au projet|Ascenseur enregistré|Certificat énergie|Séc. sociale, impôt|Rapport|de contrôle ; Après ; Contrats eau,|gaz, électricité|Copropriété|Prêt, vente|Usage légal ; Permis d’occuper (iskân)
+iskan-sorgulama: Rechercher ; Province, district ; Quartier, rue ; N° de bâtiment ; Afficher le document ; e-Devlet / municipalité ; recherche par adresse ; Archives municipales ; dossier de permis ; Registre foncier ; copropriété ou servitude ? ; Vérifier un permis d’occuper
+yapi-denetim: Contrôle ; bureau ; Propriétaire ; paie les honoraires ; Municipalité ; permis, accord ; Chantier ; entrepreneur, chef ; Contrôle coffrage,|acier, béton ; Bureau attribué|électroniquement ; Éprouvette|au laboratoire
+denetci-belgesi: Chambre ; architecte, ingénieur ; 5 ans ; travail effectif ; direction ; Certificat ; valable 5 ans ; Projet et exécution ; 3 des années doivent être|en projet ; Exécution ; contrôle|sur chantier ; Certificat de contrôleur
+sim-belgesi: CERTIFICAT SİM ; Indépendant ; Ingénieur civil ; N° de chambre ; Validité ; İMO ; demande|examen ; Droit ; ses propres|projets de structure ; Inutile pour un ingénieur de chantier salarié ; Certificat SİM
+muteahhitlik-belgesi: La taille de chantier permise augmente ; Vérifiez le numéro d’autorisation pour chaque bâtiment ; Groupes de licence d’entrepreneur
+kentsel-donusum: Risque ; évaluation ; Contestation ; 15 jours ; Décision ; 50 % + 1 part ; Départ ; max. 90 jours ; Démolition ; avec permis ; Nouveau bâtiment ; et permis d’occuper ; On compte les parts de terrain, pas les personnes ; Étapes de la rénovation urbaine
+mimari-tadilat-projesi: État existant ; Projet de modification ; Rouge : démoli   Vert : mur neuf ; Projet de modification (architecture)
+tadilat-izni: Sans permis ; Avec permis ; Peinture ; Enduit, revêtements ; Fenêtres neuves ; Réparation de tuyaux ; Reprise de carrelage ; Poteau, poutre, voile ; Fermer un balcon ; Réunir des logements ; Pièce sous le toit ; Changement d’usage ; Les parties communes demandent aussi l’accord des copropriétaires ; Quand faut-il un permis pour rénover ?
+ev-tadilati: Démolition ; gravats ; Réseaux ; eau, électricité ; Enduit ; mur, plafond ; séchage ; Carrelage ; pièces d’eau ; Peinture ; premières couches ; Parquet, portes ; en dernier ; Dernière couche ; et nettoyage ; Fin des travaux humides, début des travaux secs ; Ordre d’une rénovation
+brut-net-metrekare: Nette ; Brute : de l’extérieur à l’extérieur ; Murs ; Balcon ; Nette 100 m²|Brute ≈ 118 m² ; Surface brute et nette
+toplam-insaat-alani: Rez-de-chaussée ; 2e étage ; 1er étage ; Combles ; Total 1 390 m² ; Surface totale construite
+vaziyet-plani: Parking ; Limite du terrain ; Échelle 1/200 ; Plan de masse
+uygulama-ve-kesin-proje: Avant-projet ; idée et surfaces ; Projet définitif ; décisions du permis ; Exécution ; cotes de chantier ; Avant-projet, projet définitif et exécution
+olcek: Façade de 10 m en réalité ; Échelle
+metretul: Plinthe : seule la longueur compte ; ml : longueur ; plinthe, appui, garde-corps ; m² : longueur × largeur ; carrelage, enduit, peinture ; Mètre linéaire
+metrekup-hesabi: Longueur 10,00 m ; Largeur 6,00 m ; Épaisseur|0,15 m ; Calcul en mètres cubes
+insaat-m2-hesabi: Vide : déduit ; A 105,60 + B 29,68 − vide 4,00 = 131,28 m² ; Surface d’un bâtiment
+insaat-yuzdesi: Groupe de travaux ; Poids ; Fait ; Apport ; Gros œuvre ; Murs, enduit ; Finitions ; Fait à 59,4 % ; Poids d’exemple, prenez ceux du contrat ; Taux d’avancement
+minha: Brut 16,80|− 1,44|− 2,20 ; Net 13,16 m² ; Le descriptif dit si l’on déduit les petites ouvertures ; Déduction des ouvertures
+kot-farki: +3,00 entrée ; ±0,00 route ; Talus ou soutènement ; Différence de niveau
+nivo: Visée arrière 1,85 ; Visée avant 0,95 ; Niveau ; Niveau connu ; Niveau cherché ; Mesurer une hauteur au niveau
+nivelman: RN 1 ; Nouveau point ; Retour au départ pour trouver l’écart de fermeture ; Sens du report ; Nivellement
+total-station: Prisme ; Distance ; Angle vertical ; Angle + distance = coordonnées X, Y, Z
+adam-saat: heures-hommes ; 5 personnes ; 8 heures ; Si 80 m² de mur ont été montés ce jour-là ; 40 ÷ 80 = 0,50 heure-homme / m² ; Calcul des heures-hommes
+eskalasyon: Mois 0 ; Mois 3 ; Mois 6 ; Mois 9 ; Mois 12 ; Mois 15 ; Orange : révision|Gris : prix du contrat ; L’indice part de 100, la hausse devient un ajustement de prix ; Révision des prix
+ilk-insaat: 9600 av. J.-C. ; Göbeklitepe ; piliers de pierre ; 7000 av. J.-C. ; Çatalhöyük ; maisons de brique crue ; 2600 av. J.-C. ; Égypte ; pyramide de pierre ; 126 ; Rome ; coupole en béton ; après 1880 ; Aujourd’hui ; béton, acier ; Dates approximatives ; Des premiers bâtiments à aujourd’hui
+insaat-oncesi: Urbanisme, implantation ; Architecture, structure, fluides ; Quantités, budget ; Offres des sous-traitants ; Installation du chantier ; Exemple sur 12 semaines ; Avant le début du chantier
+insaat-mevsimi: Fondation au printemps, toit avant la pluie ; Exemple d’ordre pour une petite maison ; En quelle saison construire ?
+insaat-programlari: Tâche ; Logiciels courants ; Dessin ; AutoCAD, ZWCAD ; Maquette, BIM ; Revit, ArchiCAD ; Calcul béton ; ideCAD, Sta4CAD, ProtaStructure ; Analyse générale ; SAP2000, ETABS ; Acier ; Tekla Structures ; Planification ; Primavera P6, MS Project ; Métré, situations ; Excel, Oska, AMP ; Logiciels de construction
+iskele: Montant ; Plateforme ; Amarrage ; Platine ; Échafaudage
+kule-vinc: Portée 30 m ; Contrepoids ; Flèche de grue ; Mât ; Moins de capacité|au bout ; Grue à tour
+metraj: Séjour 24,00 m² ; Poste ; Quantité ; Parquet ; Plinthe ; 19,00 m ; Périmètre 20,00 − porte 1,00 = 19,00 m|Mur 20 × 2,80 − porte et fenêtre 4,20 = 51,80 m² ; Métré
+pursantaj: Fluides ; Murs, enduit 14 % × fait à 50 % = 7 % ; 5 600 000 TL sur un marché de 80 000 000 ; Pondération des travaux
+yesil-defter: Poste ; Précédent ; Cette période ; Béton C30 ; La période vient de l’attachement, le total va à la situation ; Registre des quantités
+atasman: ATTACHEMENT N° : 14 ; Bloc B, 2e étage|Axe : C / 3–4|16,80 − 2,20|= 14,60 m² ; Entrepreneur ; Attachement
+taseron: Maître d’ouvrage ; client ; Entreprise générale ; entrepreneur ; Coffrage, acier ; sous-traitant ; Contrat principal ; Sous-traité ; L’entreprise générale répond devant le maître d’ouvrage ; Sous-traitant
+imalat-projesi: IPE 300 ; Soudure a = 6 ; Plan d’atelier ; Pas de fabrication sans plan d’atelier approuvé ; Plan d’atelier

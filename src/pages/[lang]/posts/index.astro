@@ -1,0 +1,6 @@
+---
+import PostList from '../../../components/PostList.astro';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('yazilar')).map((lang) => ({ params: { lang } }));
+---
+<PostList lang={Astro.params.lang as XLang} />

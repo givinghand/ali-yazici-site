@@ -11,27 +11,24 @@ import Contact from './Contact.astro';
 import Logos from './Logos.astro';
 import Profile from './Profile.astro';
 import Icon from './Icon.astro';
-import { getCollection } from 'astro:content';
+import { yaziListe, yayinListe, adi } from '../lib/yazi';
 import { cv, fmtDate } from '../data/site';
 import { FULL_NAME, PORTRAIT } from '../data/person';
 import { tools, toolStatus, toolText } from '../data/tools';
 import { tt, ui, href, catName, cvPdf as pdfOf, type Lang } from '../i18n';
 import PostCover from './PostCover.astro';
-import { enSlug } from '../data/enslugs';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
 const t = cv[lang];
 const tr = lang === 'tr';
 // En yeni üç yazı, her biri farklı kategoriden (aynı konuda üç kart üst üste gelmesin)
-const allPosts = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/'))))
-  .sort((a, b) => +b.data.date - +a.data.date);
+const allPosts = await yaziListe(lang);
 const cats = new Set<string>();
 const posts = allPosts.filter((p) => !cats.has(p.data.category) && cats.add(p.data.category)).slice(0, 3);
-// Yayınlar: bu dildeki en yeni çalışma (yoksa Türkçesi)
-const pubAll = (await getCollection('yayinlar', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
-const pub = pubAll.find((p) => p.data.lang === (tr ? 'tr' : 'en')) || pubAll[0];
-const pubHref = pub ? (pub.data.lang === 'en' ? `/en/publications/${pub.id.replace(/^en\//, '')}` : `/yayinlar/${pub.id}`) : '';
+// Yayınlar: bu dildeki en yeni çalışma
+const pub = (await yayinListe(lang))[0];
+const pubHref = pub ? href(`/yayinlar/${adi(pub.id)}`, lang) : '';
 const icons = ['cost', 'portfolio', 'doc', 'users'];
 const scale = t.metrics.find((m: any) => m.auto === 'budget');
 const scaleTxt = /^(tr|de|fr|es|ru)$/.test(lang) ? String(scale.value).replace('.', ',') : String(scale.value);
@@ -208,8 +205,8 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
     {posts.length > 0 && (
       <div class="grid3 rail">
         {posts.map((p, i) => (
-          <a class="post rv" style={`--rd:${i * 0.08}s`} href={tr ? `/yazilar/${p.id}` : `/en/posts/${enSlug(p.id)}`} aria-label={p.data.title}>
-            <PostCover slug={p.id} cat={p.data.category} no={String(i + 1).padStart(2, '0')} />
+          <a class="post rv" style={`--rd:${i * 0.08}s`} href={href(`/yazilar/${adi(p.id)}`, lang)} aria-label={p.data.title}>
+            <PostCover slug={adi(p.id)} cat={p.data.category} no={String(i + 1).padStart(2, '0')} />
             <span class="meta"><b>{catName(p.data.category, lang)}</b><span>{fmtDate(p.data.date, lang)}</span></span>
             <h3 dir="auto">{p.data.title}</h3>
             <p dir="auto">{p.data.description}</p>
@@ -227,11 +224,11 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
           {Array.from({ length: 12 }, (_, k) => <i style={`--k:${k};--w:${[92, 86, 95, 70, 90, 84, 93, 60, 88, 94, 81, 56][k]}%`}></i>)}
           {pub.data.wip && <em>{T('Çalışma aşamasında', 'Work in progress')}</em>}
         </div>
-        <div class="pubx-t" dir={lang === 'ar' ? 'ltr' : undefined}>
+        <div class="pubx-t">
           <p class="pubx-k"><span>{T('Yayın', 'Publication')}</span>{pub.data.series && <span>{pub.data.series}</span>}{pub.data.version && <span>v{pub.data.version}</span>}</p>
           <h3>{pub.data.title}</h3>
           <p class="pubx-a">{pub.data.authors.join(', ')} · {fmtDate(pub.data.date, lang)}</p>
-          <p class="pubx-ab">{pub.data.abstract.split(/(?<=\.)\s/).slice(0, 2).join(' ')}</p>
+          <p class="pubx-ab">{pub.data.abstract.split(/(?<=\.)\s(?=\p{Lu}|\p{Script=Arabic})/u).slice(0, 2).join(' ')}</p>
           {pub.data.keywords.length > 0 && <p class="pubx-kw">{pub.data.keywords.slice(0, 5).map((k: string) => <span>{k}</span>)}</p>}
           <span class="pubx-go">{T('Makaleyi oku', 'Read the paper')} <span class="ar">→</span></span>
         </div>

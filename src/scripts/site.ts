@@ -1,4 +1,5 @@
 // Tüm sayfalarda çalışan etkileşimler. View Transitions ile her sayfa geçişinde yeniden kurulur.
+import { m, yerel } from './dil';
 import { hero } from './hero';
 import { intro, split, marquee, ambient, tilt, spotlight, rails, scrollFx, ripple, interact } from './fx';
 import { stage } from './stage';
@@ -182,7 +183,7 @@ function vurgula(el: HTMLElement, q: string) {
 // Yazı arşivi, sözlük ve yayın listesi: konu seçimi ile arama kutusu birlikte süzer.
 // Sorgu, konu ve sonuç sayısı tek satırda yazılır (.ara-durum). Yazıdan geri dönünce süzme ve konum korunur.
 function filters() {
-  const root = document.documentElement, tr = root.lang === 'tr';
+  const root = document.documentElement;
   const yol = location.pathname, yaziMi = /\/(yazilar|posts|sozluk|glossary)\/./.test(yol);
   const KEY = 'ay-arsiv';
   const listeler = [...document.querySelectorAll<HTMLElement>('[data-liste]')];
@@ -231,9 +232,9 @@ function filters() {
       }
       const ad = c ? (sec ? sec.selectedOptions[0].dataset.ad || c : c) : '';
       if (durum) {
-        const say = `${n} ${tr ? durum.dataset.birim : n === 1 ? durum.dataset.birim1 : durum.dataset.birim}`;
-        const parca = [q && `“${q}”`, ad, q || c ? say : `${tr ? 'Toplam' : 'All'} ${say}`].filter(Boolean).join(' · ');
-        durum.querySelector('b')!.textContent = parca + (q && !c && target.dataset.toplam ? (tr ? ` (toplam ${target.dataset.toplam} içinde)` : ` (out of ${target.dataset.toplam})`) : '');
+        const say = `${n} ${n === 1 ? durum.dataset.birim1 : durum.dataset.birim}`;
+        const parca = [q && `“${q}”`, ad, q || c ? say : m('Toplam {a}', 'All {a}', say)].filter(Boolean).join(' · ');
+        durum.querySelector('b')!.textContent = parca + (q && !c && target.dataset.toplam ? m(' (toplam {a} içinde)', ' (out of {a})', target.dataset.toplam) : '');
         durum.querySelector<HTMLElement>('[data-is=konu]')!.hidden = !c || !(q || !n);
         durum.querySelector<HTMLElement>('[data-is=sil]')!.hidden = !q;
       }
@@ -284,7 +285,7 @@ function filters() {
 function rehber() {
   const dizin = document.querySelector<HTMLDetailsElement>('.gd-dizin');
   if (!dizin) return;
-  const KEY = 'ay-rehber', tr = document.documentElement.lang === 'tr';
+  const KEY = 'ay-rehber';
   const oku = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
   const yaz = (o: object) => { try { localStorage.setItem(KEY, JSON.stringify({ ...oku(), ...o })); } catch {} };
   const bolum = [...document.querySelectorAll<HTMLElement>('.gd-s')];
@@ -292,11 +293,11 @@ function rehber() {
   const bag = [...dizin.querySelectorAll<HTMLAnchorElement>('a')];
   const su = dizin.querySelector<HTMLElement>('summary b')!;
   const eski = oku();
-  const isaret = (el: Element, t: string) => { const m = document.createElement('small'); m.className = 'gd-son-i'; m.textContent = t; el.append(m); };
+  const isaret = (el: Element, t: string) => { const k = document.createElement('small'); k.className = 'gd-son-i'; k.textContent = t; el.append(k); };
   // Dil değişince adres değişir ama aşama aynıdır; kaynak yalnız kendi dilinde işaretlenir
   const kaynak = eski.url ? document.querySelector<HTMLAnchorElement>(`.gd-s a[href="${CSS.escape(eski.url).replace(/\\\//g, '/')}"]`) : null;
-  if (kaynak) { kaynak.classList.add('son'); isaret(kaynak, tr ? 'Son açtığınız' : 'Last opened'); }
-  if (eski.asama) { const a = bag.find((x) => x.hash === `#${eski.asama}`); if (a) { a.classList.add('son'); isaret(a, tr ? 'Son ziyaret' : 'Last visited'); } }
+  if (kaynak) { kaynak.classList.add('son'); isaret(kaynak, m('Son açtığınız', 'Last opened')); }
+  if (eski.asama) { const a = bag.find((x) => x.hash === `#${eski.asama}`); if (a) { a.classList.add('son'); isaret(a, m('Son ziyaret', 'Last visited')); } }
   const don = document.querySelector<HTMLElement>('.gd-don');
   const sonAsama = bolum.find((s) => ad(s).id === eski.asama);
   if (don && sonAsama) { const a = don.querySelector('a')!; a.href = `#${eski.asama}`; a.textContent = `${sonAsama.dataset.no} · ${ad(sonAsama).textContent}`; don.hidden = false; }
@@ -420,18 +421,16 @@ function extras() {
   top?.addEventListener('click', (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
   const fr = document.querySelector<HTMLElement>('[data-fresh]');
   if (fr) {
-    const en = fr.dataset.lang === 'en', B = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-    const ay = (ym: string) => new Intl.DateTimeFormat(en ? 'en-GB' : 'tr-TR', { month: 'long', year: 'numeric' }).format(new Date(ym + '-15'));
-    const gun = (d: string) => new Intl.DateTimeFormat(en ? 'en-GB' : 'tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(d));
+    const B = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+    const ay = (ym: string) => new Intl.DateTimeFormat(yerel(), { month: 'long', year: 'numeric' }).format(new Date(ym + '-15'));
+    const gun = (d: string) => new Intl.DateTimeFormat(yerel(), { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(d));
     Promise.all([fetch(`${B}data/piyasa.json`, { cache: 'no-cache' }).then((r) => r.json()), fetch(`${B}data/endeks.json`, { cache: 'no-cache' }).then((r) => r.json())]).then(([p, e]) => {
       const last = (o: any) => Object.keys(o || {}).sort().pop() || '';
       const tufe = Array.isArray(p.tufe?.seri) ? p.tufe.seri[p.tufe.seri.length - 1]?.[0] : last(p.tufe?.seri);
       const yi = last(e.kodlar?.GENEL?.seri);
-      fr.querySelector('[data-f-txt]')!.textContent = en
-        ? `CBRT rate: ${gun(p.kur.tarih)} · CPI: ${ay(tufe)} · D-PPI sub-indices: ${ay(yi)}`
-        : `TCMB kuru: ${gun(p.kur.tarih)} · TÜFE: ${ay(tufe)} · Yİ-ÜFE alt endeksleri: ${ay(yi)}`;
+      fr.querySelector('[data-f-txt]')!.textContent = [m('TCMB kuru: {a}', 'CBRT rate: {a}', gun(p.kur.tarih)), m('TÜFE: {a}', 'CPI: {a}', ay(tufe)), m('Yİ-ÜFE alt endeksleri: {a}', 'D-PPI sub-indices: {a}', ay(yi))].join(' · ');
       fr.classList.add('ok');
-    }).catch(() => { fr.querySelector('[data-f-txt]')!.textContent = en ? 'Current data could not be reached. Check the date of the last record.' : 'Güncel verilere ulaşılamadı. Son kayıt tarihini kontrol edin.'; });
+    }).catch(() => { fr.querySelector('[data-f-txt]')!.textContent = m('Güncel verilere ulaşılamadı. Son kayıt tarihini kontrol edin.', 'Current data could not be reached. Check the date of the last record.'); });
   }
   return () => { document.removeEventListener('click', onClick); off(); };
 }

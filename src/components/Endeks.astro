@@ -1,4 +1,5 @@
 ---
+import { E } from '../lib/cumle';
 // Aylık inşaat maliyet özeti. ay verilmezse seri sayfası (son ay + tüm aylar) üretilir.
 import Detay from './Detay.astro';
 import { degisim, seri, kaba, ornekPn, ayAd, ayKaydir, ENDEKS_AYLAR, SON_AY } from '../lib/veri';
@@ -6,21 +7,20 @@ import { B } from '../lib/fiyat-farki.js';
 import { yazim } from '../lib/yazim';
 import { ENDEKS_NOT } from '../data/endeks-not';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
-import { enSlug } from '../data/enslugs';
-import { tt, href } from '../i18n';
-interface Props { lang: 'tr' | 'en'; ay?: string }
+import { locale, tt, href, type Lang } from '../i18n';
+interface Props { lang: Lang; ay?: string }
 const { lang, ay: secili } = Astro.props;
-const T = tt(lang), tr = lang === 'tr', { n, tl, yuzde } = yazim(tr);
+const T = tt(lang), { n, tl, yuzde } = yazim(lang);
 const ana = !secili, ay = secili || SON_AY;
-const kok = tr ? '/insaat-maliyet-endeksi' : '/en/construction-cost-index';
-const ad = ayAd(ay, tr), once = ayKaydir(ay, -12);
+const kok = href('/insaat-maliyet-endeksi', lang);
+const ad = ayAd(ay, lang), once = ayKaydir(ay, -12);
 const KALEM: [string, string, string][] = [
   ['23.63', 'Hazır beton', 'Ready-mix concrete'], ['23.51', 'Çimento', 'Cement'], ['24.1', 'Demir-çelik', 'Iron and steel'], ['24.2', 'Çelik boru ve profil', 'Steel pipes and sections'], ['23.32', 'Tuğla ve kiremit', 'Bricks and roof tiles'], ['16.1', 'Kereste', 'Sawn timber'], ['24.42', 'Alüminyum', 'Aluminium'], ['24.44', 'Bakır', 'Copper'], ['19.2', 'Akaryakıt', 'Fuel'], ['28.92', 'İnşaat makineleri', 'Construction machinery'],
 ];
-const satir = KALEM.map(([k, a, b]) => ({ k, ad: tr ? a : b, d1: degisim(k, ay, 1), d3: degisim(k, ay, 3), d12: degisim(k, ay, 12) })).filter((x) => x.d1 !== null && x.d12 !== null) as { k: string; ad: string; d1: number; d3: number | null; d12: number }[];
+const satir = KALEM.map(([k, a, b]) => ({ k, ad: T(a, b), d1: degisim(k, ay, 1), d3: degisim(k, ay, 3), d12: degisim(k, ay, 12) })).filter((x) => x.d1 !== null && x.d12 !== null) as { k: string; ad: string; d1: number; d3: number | null; d12: number }[];
 satir.sort((a, b) => b.d12 - a.d12);
 const GEN: [string, string, string][] = [['TUFE', 'İşçilik tahmininde kullanılan gösterge · TÜFE', 'Indicator used for the labour estimate · CPI'], ['GENEL', 'Yİ-ÜFE genel', 'D-PPI, general']];
-const genel = GEN.map(([k, a, b]) => ({ k, ad: tr ? a : b, d1: degisim(k, ay, 1), d3: degisim(k, ay, 3), d12: degisim(k, ay, 12) }));
+const genel = GEN.map(([k, a, b]) => ({ k, ad: T(a, b), d1: degisim(k, ay, 1), d3: degisim(k, ay, 3), d12: degisim(k, ay, 12) }));
 // m² kaba yapı: 1.000 m², 5 kat konut (kat sayısı m² bedelini değiştirmez); KDV hariç
 const m2 = (a: string) => kaba(1000, 5, { ay: a }).haric / 1000;
 const kb = m2(ay), kb1 = (kb / m2(ayKaydir(ay, -1)) - 1) * 100, kb12 = (kb / m2(once) - 1) * 100;
@@ -29,39 +29,42 @@ const seriAy = Array.from({ length: 13 }, (_, i) => ayKaydir(ay, i - 12)).map((a
 const enCok = Math.max(...seriAy.map((x) => x.v));
 const pn = ornekPn(once, ay), fark = 1e7 * B * (pn - 1), pnG = seri('GENEL')[ay] / seri('GENEL')[once], farkG = 1e7 * B * (pnG - 1);
 const aylar = [...ENDEKS_AYLAR].reverse(), i = aylar.indexOf(ay), yeni = aylar[i - 1], eski = aylar[i + 1];
-const yon = (x: number) => (Math.abs(x) < 0.05 ? T('değişmedi', 'was unchanged') : x > 0 ? T(`${yuzde(x, 1, false)} arttı`, `rose ${yuzde(x, 1, false)}`) : T(`${yuzde(-x, 1, false)} geriledi`, `fell ${yuzde(-x, 1, false)}`));
-const notu = ENDEKS_NOT[ay]?.[lang]?.((k, a = 1) => (k.startsWith('tl:') ? n(1e6 * (1 + degisim(k.slice(3), ay, 1)! / 100)) : yuzde(degisim(k, ay, a))));
-const title = ana ? T('Kaba Yapı Maliyeti ve İnşaat Fiyat Endeksleri: Aylık', 'Structural Frame Cost and Construction Price Indices, Türkiye') : T(`${ad} Kaba Yapı Maliyeti ve İnşaat Endeksleri`, `Frame Cost and Construction Indices, Türkiye, ${ad}`);
-const aylik = Number(kb1.toFixed(1)) === 0 ? T('değişmeyerek', 'was unchanged at') : kb1 > 0 ? T(`${yuzde(kb1, 1, false)} artarak`, `rose ${yuzde(kb1, 1, false)} to`) : T(`${yuzde(-kb1, 1, false)} gerileyerek`, `fell ${yuzde(-kb1, 1, false)} to`);
-const giris = T(`Örnek konutun karkas maliyeti bir önceki aya göre ${aylik} ${tl(kb)}/m² oldu. Tutar KDV hariçtir.`, `The frame cost of the example housing block ${aylik} ${tl(kb)}/m² on the month, excluding VAT.`);
+const yon = (x: number) => (Math.abs(x) < 0.05 ? T('değişmedi', 'was unchanged') : x > 0 ? T(`${yuzde(x, 1, false)} arttı`, E`rose ${yuzde(x, 1, false)}`) : T(`${yuzde(-x, 1, false)} geriledi`, E`fell ${yuzde(-x, 1, false)}`));
+const deg = (k: string, a = 1) => (k.startsWith('tl:') ? n(1e6 * (1 + degisim(k.slice(3), ay, 1)! / 100)) : yuzde(degisim(k, ay, a)));
+const notHam = ENDEKS_NOT[ay], notu = notHam && T(notHam.tr(deg), notHam.en(deg));
+// Cümle içinde geçen kalem adı: Almancada adlar büyük harfle kalır
+const kucuk = (x: string) => (lang === 'de' ? x : x.toLowerCase());
+const title = ana ? T('Kaba Yapı Maliyeti ve İnşaat Fiyat Endeksleri: Aylık', 'Structural Frame Cost and Construction Price Indices, Türkiye') : T(`${ad} Kaba Yapı Maliyeti ve İnşaat Endeksleri`, E`Frame Cost and Construction Indices, Türkiye, ${ad}`);
+const aylik = Number(kb1.toFixed(1)) === 0 ? T('değişmeyerek', 'was unchanged at') : kb1 > 0 ? T(`${yuzde(kb1, 1, false)} artarak`, E`rose ${yuzde(kb1, 1, false)} to`) : T(`${yuzde(-kb1, 1, false)} gerileyerek`, E`fell ${yuzde(-kb1, 1, false)} to`);
+const giris = T(`Örnek konutun karkas maliyeti bir önceki aya göre ${aylik} ${tl(kb)}/m² oldu. Tutar KDV hariçtir.`, E`The frame cost of the example housing block ${aylik} ${tl(kb)}/m² on the month, excluding VAT.`);
 // Bulunma eki: Kasım 2026’da, Ocak 2025’te
 const da = `${ad}’${/[345]$/.test(ad) ? 'te' : /[069]$/.test(ad) ? 'da' : 'de'}`;
 // Seri sayfası kaynak ve yöntemi, ay sayfası o ayın değişimini anlatır: aynı metin iki adreste tekrarlanmaz
 const faq: [string, string][] = ([
-  [T(`Kaba yapı maliyeti ${da} ne kadar değişti?`, `How much did the frame cost change in ${ad}?`), T(`Kaba yapı m² maliyeti bir önceki aya göre ${yon(kb1)}, yıllık bazda ${yon(kb12)}. Aynı dönemde Yİ-ÜFE genel endeksi yıllık ${yon(genel[1].d12!)}.`, `The structural frame cost per m² ${yon(kb1)} on the month and ${yon(kb12)} on the year. The general D-PPI ${yon(genel[1].d12!)} over the same year.`)],
+  [T(`Kaba yapı maliyeti ${da} ne kadar değişti?`, E`How much did the frame cost change in ${ad}?`), T(`Kaba yapı m² maliyeti bir önceki aya göre ${yon(kb1)}, yıllık bazda ${yon(kb12)}. Aynı dönemde Yİ-ÜFE genel endeksi yıllık ${yon(genel[1].d12!)}.`, E`The structural frame cost per m² ${yon(kb1)} on the month and ${yon(kb12)} on the year. The general D-PPI ${yon(genel[1].d12!)} over the same year.`)],
   [T('Bu veriler nereden geliyor?', 'Where does the data come from?'), T('Endeksler TÜİK’ten, karkas hesabı site modelinden. Beton, demir, işçilik ve kalıp, sabit imalat oranlarıyla kendi endeksine göre güncellenir. Karkas tutarı resmî bir veri değildir.', 'The indices come from TurkStat and the frame cost from the model on this site. Concrete, steel, labour and formwork follow their own indices at fixed quantity ratios. The frame cost is not an official statistic.')],
   [T('TÜİK inşaat maliyet endeksinden farkı nedir?', 'How does it differ from TurkStat’s construction cost index?'), T('TÜİK, İnşaat Maliyet Endeksi’ni ayrı bir resmî seri olarak yayımlar. Bu sayfa o endeksi vermez. Burada bir örnek konutun yalnız betonarme karkası için model sonucu ve seçilmiş üretici fiyat endeksleri var.', 'TurkStat publishes its Construction Cost Index as a separate official series. This page does not report that index. It shows a model result for the concrete frame of one example building, together with selected producer price indices.')],
 ] as [string, string][]).filter((_, j) => ana === (j > 0));
-const ld = [{ '@type': 'Dataset', name: title, description: T(`${ad} için inşaat malzemesi endekslerindeki aylık ve yıllık değişim ile kaba yapı m² maliyeti.`, `Monthly and annual change in construction material indices and frame cost per m² for ${ad}.`), url: PUBLIC_SITE + (ana ? kok : `${kok}/${ay}`) + '/', temporalCoverage: ana ? `${ENDEKS_AYLAR[0]}/${SON_AY}` : ay, spatialCoverage: 'Türkiye', inLanguage: tr ? 'tr-TR' : 'en-GB', isAccessibleForFree: true, creator: { '@id': PERSON_ID }, license: 'https://creativecommons.org/licenses/by/4.0/', isBasedOn: 'https://data.tuik.gov.tr', variableMeasured: [...satir.map((x) => x.ad), T('Kaba yapı m² maliyeti', 'Frame cost per m²')] }];
+const ld = [{ '@type': 'Dataset', name: title, description: T(`${ad} için inşaat malzemesi endekslerindeki aylık ve yıllık değişim ile kaba yapı m² maliyeti.`, E`Monthly and annual change in construction material indices and frame cost per m² for ${ad}.`), url: PUBLIC_SITE + (ana ? kok : `${kok}/${ay}`) + '/', temporalCoverage: ana ? `${ENDEKS_AYLAR[0]}/${SON_AY}` : ay, spatialCoverage: 'Türkiye', inLanguage: locale(lang), isAccessibleForFree: true, creator: { '@id': PERSON_ID }, license: 'https://creativecommons.org/licenses/by/4.0/', isBasedOn: 'https://data.tuik.gov.tr', variableMeasured: [...satir.map((x) => x.ad), T('Kaba yapı m² maliyeti', 'Frame cost per m²')] }];
 ---
-<Detay lang={lang} variant="tool" title={title} h1={ana ? T('Kaba yapı maliyeti ay ay nasıl değişti?', 'Monthly changes in a modelled structural frame cost') : T(`${ad}: kaba yapı maliyeti ve endeksler`, `${ad}: frame cost and price indices`)}
-  description={ana ? T('Kaba yapı maliyetini aylara göre karşılaştırın. Beton, çelik ve kalıp fiyatlarının hangi endekslerle güncellendiğini inceleyin.', 'Compare the structural frame cost by month and see which indices update the concrete, steel and formwork prices.') : T(`${ad}: kaba yapı ${tl(kb)}/m² (KDV hariç), aylık ${yuzde(kb1)}, yıllık ${yuzde(kb12)}. Beton, demir, çimento, kereste ve akaryakıt endekslerindeki değişim tek tabloda.`, `${ad}: frame cost ${tl(kb)}/m² excl. VAT, ${yuzde(kb1)} on the month, ${yuzde(kb12)} on the year. Changes in concrete, steel, cement, timber and fuel in one table.`)}
-  lede={ana ? T(`${da} örnek konutun KDV hariç karkas maliyeti ${tl(kb)}/m² oldu. Bu tahmin, sabit imalat oranlarıyla güncellenen fiyatlara dayanıyor. Resmî veri serileri aşağıda ayrı satırlarda yer alıyor.`, `In ${ad} the frame cost of the example housing block was ${tl(kb)}/m², excluding VAT. The estimate applies updated prices to fixed quantity ratios. The official series are listed separately below.`) : giris}
+<Detay lang={lang} variant="tool" title={title} h1={ana ? T('Kaba yapı maliyeti ay ay nasıl değişti?', 'Monthly changes in a modelled structural frame cost') : T(`${ad}: kaba yapı maliyeti ve endeksler`, E`${ad}: frame cost and price indices`)}
+  description={ana ? T('Kaba yapı maliyetini aylara göre karşılaştırın. Beton, çelik ve kalıp fiyatlarının hangi endekslerle güncellendiğini inceleyin.', 'Compare the structural frame cost by month and see which indices update the concrete, steel and formwork prices.') : T(`${ad}: kaba yapı ${tl(kb)}/m² (KDV hariç), aylık ${yuzde(kb1)}, yıllık ${yuzde(kb12)}. Beton, demir, çimento, kereste ve akaryakıt endekslerindeki değişim tek tabloda.`, E`${ad}: frame cost ${tl(kb)}/m² excl. VAT, ${yuzde(kb1)} on the month, ${yuzde(kb12)} on the year. Changes in concrete, steel, cement, timber and fuel in one table.`)}
+  lede={ana ? T(`${da} örnek konutun KDV hariç karkas maliyeti ${tl(kb)}/m² oldu. Bu tahmin, sabit imalat oranlarıyla güncellenen fiyatlara dayanıyor. Resmî veri serileri aşağıda ayrı satırlarda yer alıyor.`, E`In ${ad} the frame cost of the example housing block was ${tl(kb)}/m², excluding VAT. The estimate applies updated prices to fixed quantity ratios. The official series are listed separately below.`) : giris}
   image={`/og/${T('insaat-maliyet-endeksi', 'en-construction-cost-index')}.png`}
   crumbs={ana ? [[T('Aylık maliyetler', 'Monthly costs')]] : [[T('Aylık maliyetler', 'Monthly costs'), kok], [ad]]}
   meta={[[T('Pafta', 'Sheet'), 'C-500'], [T('Dönem', 'Period'), ad], [T('Endeksler', 'Indices'), T('TÜİK', 'TurkStat')], [T('Karkas', 'Frame'), T('Site modeli', 'Site model')], [T('Yenileme', 'Update'), T('Her ay', 'Monthly')]]}
   faq={faq} ld={ld}
-  yan={[{ ad: T('Hesapla', 'Calculate'), link: [[T('Fiyat farkı', 'Price escalation'), href('/araclar/fiyat-farki', lang)], [T('Kaba yapı maliyeti', 'Structural frame cost'), href('/araclar/kaba-yapi-maliyet', lang)], [T('Örnek yapı hesapları', 'Worked building examples'), tr ? '/yapi-maliyeti' : '/en/building-cost']] },
-    { ad: T('Aylar', 'Months'), link: aylar.slice(0, 12).filter((a) => ana || a !== ay).map((a) => [ayAd(a, tr), `${kok}/${a}`]) },
-    { ad: T('Oku', 'Read'), link: [[T('Fiyat farkı nasıl hesaplanır?', 'How is a price adjustment calculated?'), tr ? '/yazilar/fiyat-farki-nasil-hesaplanir' : `/en/posts/${enSlug('fiyat-farki-nasil-hesaplanir')}`], [T('Yİ-ÜFE nedir?', 'What is the D-PPI?'), tr ? '/sozluk/yi-ufe' : '/en/glossary/domestic-ppi']] }]}>
+  yan={[{ ad: T('Hesapla', 'Calculate'), link: [[T('Fiyat farkı', 'Price escalation'), href('/araclar/fiyat-farki', lang)], [T('Kaba yapı maliyeti', 'Structural frame cost'), href('/araclar/kaba-yapi-maliyet', lang)], [T('Örnek yapı hesapları', 'Worked building examples'), href('/yapi-maliyeti', lang)]] },
+    { ad: T('Aylar', 'Months'), link: aylar.slice(0, 12).filter((a) => ana || a !== ay).map((a) => [ayAd(a, lang), `${kok}/${a}`]) },
+    { ad: T('Oku', 'Read'), link: [[T('Fiyat farkı nasıl hesaplanır?', 'How is a price adjustment calculated?'), href('/yazilar/fiyat-farki-nasil-hesaplanir', lang)], [T('Yİ-ÜFE nedir?', 'What is the D-PPI?'), href('/sozluk/yi-ufe', lang)]] }]}>
   <ul class="dt-kart">
     <li><small>{T('Kaba yapı, m² başına, KDV hariç', 'Frame per m², excl. VAT')}</small><b>{tl(kb)}</b><small>{T('konut, C30/37, varsayılan oranlar', 'housing, C30/37, default ratios')}</small></li>
-    <li><small>{T('Bir önceki aya göre', 'On the month')}</small><b>{yuzde(kb1)}</b><small>{T(`Yİ-ÜFE genel: ${yuzde(genel[1].d1)}`, `D-PPI, general: ${yuzde(genel[1].d1)}`)}</small></li>
-    <li><small>{T('Bir önceki yıla göre', 'On the year')}</small><b>{yuzde(kb12)}</b><small>{T(`Yİ-ÜFE genel: ${yuzde(genel[1].d12)}`, `D-PPI, general: ${yuzde(genel[1].d12)}`)}</small></li>
+    <li><small>{T('Bir önceki aya göre', 'On the month')}</small><b>{yuzde(kb1)}</b><small>{T(`Yİ-ÜFE genel: ${yuzde(genel[1].d1)}`, E`D-PPI, general: ${yuzde(genel[1].d1)}`)}</small></li>
+    <li><small>{T('Bir önceki yıla göre', 'On the year')}</small><b>{yuzde(kb12)}</b><small>{T(`Yİ-ÜFE genel: ${yuzde(genel[1].d12)}`, E`D-PPI, general: ${yuzde(genel[1].d12)}`)}</small></li>
   </ul>
   {ana && <h2>{T('Kaba yapı maliyeti ve seçilmiş fiyat endeksleri', 'Frame cost and selected price indices')}</h2>}
-  <p>{T(`${ana ? "İzlenen" : "Bu tabloda izlenen"} seriler arasında ay içinde en çok ${artan.ad.toLocaleLowerCase('tr')} (${yuzde(artan.d1)}) yükseldi; ${azalan.d1 < 0 ? 'en çok düşen' : 'en az artan'} kalem ${azalan.ad.toLocaleLowerCase('tr')} (${yuzde(azalan.d1)}) oldu. Yıllık değişimde ilk sırada ${satir[0].ad.toLocaleLowerCase('tr')} (${yuzde(satir[0].d12)}) var.`, `Among the series followed here, ${artan.ad.toLowerCase()} rose most over the month (${yuzde(artan.d1)}); ${azalan.ad.toLowerCase()} ${azalan.d1 < 0 ? 'fell most' : 'rose least'} (${yuzde(azalan.d1)}). Over the year ${satir[0].ad.toLowerCase()} leads (${yuzde(satir[0].d12)}).`)}</p>
-  {ana && <p><a class="link" href={`${kok}/${ay}`}>{T(`${ad} için kalem kalem değişim ve hakedişe etkisi`, `Change by item and effect on a payment, ${ad}`)} →</a></p>}
+  <p>{T(`${ana ? "İzlenen" : "Bu tabloda izlenen"} seriler arasında ay içinde en çok ${artan.ad.toLocaleLowerCase('tr')} (${yuzde(artan.d1)}) yükseldi; ${azalan.d1 < 0 ? 'en çok düşen' : 'en az artan'} kalem ${azalan.ad.toLocaleLowerCase('tr')} (${yuzde(azalan.d1)}) oldu. Yıllık değişimde ilk sırada ${satir[0].ad.toLocaleLowerCase('tr')} (${yuzde(satir[0].d12)}) var.`, E`Among the series followed here, ${kucuk(artan.ad)} rose most over the month (${yuzde(artan.d1)}); ${kucuk(azalan.ad)} ${azalan.d1 < 0 ? 'fell most' : 'rose least'} (${yuzde(azalan.d1)}). Over the year ${kucuk(satir[0].ad)} leads (${yuzde(satir[0].d12)}).`)}</p>
+  {ana && <p><a class="link" href={`${kok}/${ay}`}>{T(`${ad} için kalem kalem değişim ve hakedişe etkisi`, E`Change by item and effect on a payment, ${ad}`)} →</a></p>}
   {!ana && <>
   {notu && <p>{notu}</p>}
   <h2>{T('Kalem kalem değişim', 'Change by item')}</h2>
@@ -75,24 +78,24 @@ const ld = [{ '@type': 'Dataset', name: title, description: T(`${ad} için inşa
   <p class="dt-not">{T('Parantezdeki sayı Yİ-ÜFE alt sektör kodudur. Tablo yıllık değişime göre sıralıdır. TÜFE, işçilik ücretinin kendisini değil genel tüketici fiyatlarını ölçer.', 'The number in brackets is the D-PPI sub-sector code. The table is sorted by annual change. CPI measures consumer prices in general, not wages actually paid.')}</p>
   </>}
   <h2>{T('Kaba yapı m² maliyeti, son 13 ay', 'Frame cost per m², last 13 months')}</h2>
-  <ul class="dt-ay">{seriAy.map((x) => <li><span>{ayAd(x.a, tr)}</span><i style={`--w:${((x.v / enCok) * 100).toFixed(1)}`}></i><b>{tl(x.v)}</b></li>)}</ul>
+  <ul class="dt-ay">{seriAy.map((x) => <li><span>{ayAd(x.a, lang)}</span><i style={`--w:${((x.v / enCok) * 100).toFixed(1)}`}></i><b>{tl(x.v)}</b></li>)}</ul>
   <p class="dt-not">{T('Beton, pompa, donatı, demir işçiliği ve kalıp; %15 genel gider ve kâr ile %5 beklenmeyen dahil, KDV hariç.', 'Concrete, pumping, rebar, rebar labour and formwork, with 15% overheads and profit and 5% contingency, excluding VAT.')}</p>
   {!ana && <>
   <h2>{T('Hakedişe etkisi', 'Effect on a payment')}</h2>
-  <p>{T(`Temel ayı ${ayAd(once, tr)} olan bir kamu işinde, bu ayın programındaki 10.000.000 TL’lik hakedişin fiyat farkı ağırlıklı formül ve örnek katsayılarla ${tl(fark)} (Pn ${n(pn, 4)}), genel endeksle ${tl(farkG)} (Pn ${n(pnG, 4)}) çıkar. Kendi katsayılarınız için `, `For a Turkish public contract with ${ayAd(once, tr)} as base month, a TRY 10,000,000 payment scheduled for this month earns a price adjustment of ${tl(fark)} with the weighted formula and example weights (Pn ${n(pn, 4)}) or ${tl(farkG)} with the general index (Pn ${n(pnG, 4)}). For your own weights use the `)}<a class="link" href={href('/araclar/fiyat-farki', lang)}>{T('fiyat farkı aracını', 'price adjustment tool')}</a>{T(' kullanın.', '.')}</p>
+  <p>{T(`Temel ayı ${ayAd(once, lang)} olan bir kamu işinde, bu ayın programındaki 10.000.000 TL’lik hakedişin fiyat farkı ağırlıklı formül ve örnek katsayılarla ${tl(fark)} (Pn ${n(pn, 4)}), genel endeksle ${tl(farkG)} (Pn ${n(pnG, 4)}) çıkar. Kendi katsayılarınız için `, E`For a Turkish public contract with ${ayAd(once, lang)} as base month, a TRY 10,000,000 payment scheduled for this month earns a price adjustment of ${tl(fark)} with the weighted formula and example weights (Pn ${n(pn, 4)}) or ${tl(farkG)} with the general index (Pn ${n(pnG, 4)}). For your own weights use the `)}<a class="link" href={href('/araclar/fiyat-farki', lang)}>{T('fiyat farkı aracını', 'price adjustment tool')}</a>{T(' kullanın.', '.')}</p>
   </>}
   {ana && <>
     <h2>{T('Aylara göre', 'By month')}</h2>
     <div class="dt-tw"><table>
       <thead><tr><th>{T('Ay', 'Month')}</th><th class="r">{T('Kaba yapı m²', 'Frame per m²')}</th><th class="r">{T('Beton, yıllık', 'Concrete, year')}</th><th class="r">{T('Demir, yıllık', 'Steel, year')}</th><th class="r">{T('Yİ-ÜFE, yıllık', 'D-PPI, year')}</th></tr></thead>
-      <tbody>{aylar.map((a) => <tr><th><a class="link" href={`${kok}/${a}`}>{ayAd(a, tr)}</a></th><td class="r">{tl(m2(a))}</td><td class="r">{yuzde(degisim('23.63', a, 12))}</td><td class="r">{yuzde(degisim('24.1', a, 12))}</td><td class="r">{yuzde(degisim('GENEL', a, 12))}</td></tr>)}</tbody>
+      <tbody>{aylar.map((a) => <tr><th><a class="link" href={`${kok}/${a}`}>{ayAd(a, lang)}</a></th><td class="r">{tl(m2(a))}</td><td class="r">{yuzde(degisim('23.63', a, 12))}</td><td class="r">{yuzde(degisim('24.1', a, 12))}</td><td class="r">{yuzde(degisim('GENEL', a, 12))}</td></tr>)}</tbody>
     </table></div>
   </>}
   <Fragment slot="son">
-    <p class="dt-not" style="margin-top:28px">{T('Endeksler TÜİK’ten, karkas hesabı site modelinden: ', 'Indices from TurkStat, frame cost from the site model: ')}<a class="link" href="https://data.tuik.gov.tr" rel="noopener">{T('TÜİK Yİ-ÜFE ve TÜFE', 'TurkStat D-PPI and CPI')}</a>. {T(`Son veri: ${ayAd(SON_AY, tr)}. Yeni endeks açıklanınca sayfa yenilenir.`, `Latest data: ${ayAd(SON_AY, tr)}. The page updates when a new index is released.`)}</p>
+    <p class="dt-not" style="margin-top:28px">{T('Endeksler TÜİK’ten, karkas hesabı site modelinden: ', 'Indices from TurkStat, frame cost from the site model: ')}<a class="link" href="https://data.tuik.gov.tr" rel="noopener">{T('TÜİK Yİ-ÜFE ve TÜFE', 'TurkStat D-PPI and CPI')}</a>. {T(`Son veri: ${ayAd(SON_AY, lang)}. Yeni endeks açıklanınca sayfa yenilenir.`, E`Latest data: ${ayAd(SON_AY, lang)}. The page updates when a new index is released.`)}</p>
     {!ana && <nav class="dt-nav" aria-label={T('Aylar', 'Months')}>
-      {eski ? <a class="link" href={`${kok}/${eski}`} rel="prev">← {ayAd(eski, tr)}</a> : <a class="link" href={kok}>← {T('Tüm aylar', 'All months')}</a>}
-      {yeni ? <a class="link" href={`${kok}/${yeni}`} rel="next">{ayAd(yeni, tr)} →</a> : <a class="link" href={kok}>{T('Tüm aylar', 'All months')} →</a>}
+      {eski ? <a class="link" href={`${kok}/${eski}`} rel="prev">← {ayAd(eski, lang)}</a> : <a class="link" href={kok}>← {T('Tüm aylar', 'All months')}</a>}
+      {yeni ? <a class="link" href={`${kok}/${yeni}`} rel="next">{ayAd(yeni, lang)} →</a> : <a class="link" href={kok}>{T('Tüm aylar', 'All months')} →</a>}
     </nav>}
   </Fragment>
 </Detay>

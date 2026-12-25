@@ -1,5 +1,5 @@
 import { tt, ui, type Lang } from '../i18n';
-// Araçlar kataloğu (TR/EN aynı içerik). Yeni bir araç eklemek için:
+// Araçlar kataloğu (bütün dillerde aynı içerik). Yeni bir araç eklemek için:
 // 1) src/components/<Ad>.astro bileşenini ve TR/EN sayfalarını oluşturun (bkz. src/i18n.ts sayfa eşleri)
 // 2) Buraya bir kayıt ekleyin, status: 'live' yapın.
 export type Tool = { slug: string; status: 'live' | 'beta' | 'planned'; tr: { name: string; text: string; tags: string[] }; en: { name: string; text: string; tags: string[] }; is?: { tr: [string, string, string]; en: [string, string, string] } };

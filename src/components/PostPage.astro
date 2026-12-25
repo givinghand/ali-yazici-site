@@ -1,15 +1,16 @@
 ---
+import { hece } from '../lib/hece';
 import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
 import Crumbs from './Crumbs.astro';
 import Author from './Author.astro';
 import Listen from './Listen.astro';
-import { render, getCollection } from 'astro:content';
+import { render } from 'astro:content';
+import { yaziListe, adi } from '../lib/yazi';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { faqOf } from '../data/faq';
-import { enSlug } from '../data/enslugs';
 import { fmtDate, readMins } from '../data/site';
-import { tt, catName, href, type Lang } from '../i18n';
+import { tt, catName, href, locale, type Lang } from '../i18n';
 import { withPostImages, postImageList } from '../data/post-images';
 import { terimBag } from '../lib/terim-bag';
 import { govde } from '../lib/govde';
@@ -21,27 +22,28 @@ const { lang = 'tr', post, next, prev } = Astro.props;
 const T = tt(lang), tr = lang === 'tr';
 const { Content, headings } = await render(post);
 const toc = headings.filter((h: any) => h.depth === 2);
-const pool = await getCollection('yazilar', (p) => !p.data.draft && p.id !== post.id && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/')));
+const liste = await yaziListe(lang);
+const pool = liste.filter((p) => p.id !== post.id);
 const score = (p: any) => p.data.tags.filter((g: string) => post.data.tags.includes(g)).length * 2 + (p.data.category === post.data.category ? 1 : 0);
 const related = pool.map((p) => [score(p), p] as const).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0] || +b[1].data.date - +a[1].data.date).slice(0, 3).map(([, p]) => p);
 const d = post.data;
-const all = (await getCollection('yazilar', (p) => !p.data.draft && (tr ? !p.id.startsWith('en/') : p.id.startsWith('en/')))).sort((a, b) => +a.data.date - +b.data.date);
+const all = [...liste].reverse();
 const sheetNo = all.findIndex((p) => p.id === post.id);
-const url = (id: string) => (tr ? `/yazilar/${id}` : `/en/posts/${enSlug(id)}`);
+const url = (id: string) => (href(`/yazilar/${id}`, lang));
 const faq = faqOf(post.body);
 const pageUrl = PUBLIC_SITE + url(post.id) + '/';
 const ogPath = `/og/${ogKey(url(post.id))}.png`;
-const imgObj = (u: string, w: number, h: number, cap: string) => ({ '@type': 'ImageObject', url: PUBLIC_SITE + u, contentUrl: PUBLIC_SITE + u, width: w, height: h, caption: cap, inLanguage: tr ? 'tr-TR' : 'en-GB', creditText: 'Ali K. Yazıcı', creator: { '@id': PERSON_ID }, copyrightNotice: '© Ali K. Yazıcı' });
+const imgObj = (u: string, w: number, h: number, cap: string) => ({ '@type': 'ImageObject', url: PUBLIC_SITE + u, contentUrl: PUBLIC_SITE + u, width: w, height: h, caption: cap, inLanguage: locale(lang), creditText: 'Ali K. Yazıcı', creator: { '@id': PERSON_ID }, copyrightNotice: '© Ali K. Yazıcı' });
 const ldImages = [
   imgObj(fs.existsSync(`public${ogPath}`) ? ogPath : '/og.png', 1200, 630, d.title),
-  ...postImageList(post.id, lang).map((im) => ({ '@type': 'ImageObject', url: PUBLIC_SITE + im.url, contentUrl: PUBLIC_SITE + im.url, width: im.w, height: im.h, caption: im.alt, description: `${im.alt} · ${d.title}`, inLanguage: tr ? 'tr-TR' : 'en-GB', representativeOfPage: false })),
+  ...postImageList(post.id, lang).map((im) => ({ '@type': 'ImageObject', url: PUBLIC_SITE + im.url, contentUrl: PUBLIC_SITE + im.url, width: im.w, height: im.h, caption: im.alt, description: `${im.alt} · ${d.title}`, inLanguage: locale(lang), representativeOfPage: false })),
 ];
 const ld = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'BlogPosting', headline: d.title, description: d.description, ...(d.answer ? { abstract: d.answer } : {}), datePublished: semaTarih(d.date), dateModified: semaTarih(d.updated || d.date), inLanguage: tr ? 'tr-TR' : 'en-GB', keywords: d.tags.join(', '), author: { '@type': 'Person', '@id': PERSON_ID, name: 'Ali K. Yazıcı', url: PUBLIC_SITE + (tr ? '/hakkimda/' : '/en/about/') }, publisher: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, image: ldImages, thumbnailUrl: ldImages[0].url, wordCount: post.body.split(/\s+/).length, articleSection: catName(d.category, lang), mainEntityOfPage: pageUrl },
+  { '@type': 'BlogPosting', headline: d.title, description: d.description, ...(d.answer ? { abstract: d.answer } : {}), datePublished: semaTarih(d.date), dateModified: semaTarih(d.updated || d.date), inLanguage: locale(lang), keywords: d.tags.join(', '), author: { '@type': 'Person', '@id': PERSON_ID, name: 'Ali K. Yazıcı', url: PUBLIC_SITE + (href('/hakkimda/', lang)) }, publisher: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, image: ldImages, thumbnailUrl: ldImages[0].url, wordCount: post.body.split(/\s+/).length, articleSection: catName(d.category, lang), mainEntityOfPage: pageUrl },
   ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
   { '@type': 'BreadcrumbList', itemListElement: [
-    { '@type': 'ListItem', position: 1, name: tr ? 'Ana sayfa' : 'Home', item: PUBLIC_SITE + (tr ? '/' : '/en/') },
-    { '@type': 'ListItem', position: 2, name: tr ? 'Yazılar' : 'Posts', item: PUBLIC_SITE + (tr ? '/yazilar/' : '/en/posts/') },
+    { '@type': 'ListItem', position: 1, name: T('Ana sayfa', 'Home'), item: PUBLIC_SITE + (href('/', lang)) },
+    { '@type': 'ListItem', position: 2, name: T('Yazılar', 'Posts'), item: PUBLIC_SITE + (href('/yazilar/', lang)) },
     { '@type': 'ListItem', position: 3, name: d.title } ] } ] };
 ---
 <Base lang={lang} title={d.seo || d.title} description={d.description} type="article" darkTop>
@@ -49,7 +51,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
   <PageStage lang={lang} variant="post" meta={[[T('Pafta', 'Sheet'), `B-${String(101 + (sheetNo < 0 ? 0 : sheetNo)).padStart(3, '0')}`], [T('Kategori', 'Category'), catName(d.category, lang)], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Yazar', 'Author'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
   <header class="phead wrap ph-art"><div class="article">
       <Crumbs lang={lang} ld={false} items={[[T('Yazılar', 'Posts'), href('/yazilar', lang)], [catName(d.category, lang)]]} />
-      <h1 style="font-size:clamp(34px,6vw,72px);text-wrap:balance">{d.title}</h1>
+      <h1 style="font-size:clamp(34px,6vw,72px);text-wrap:balance">{hece(d.title, lang)}</h1>
       <p class="lede">{d.description}</p>
       <div class="meta"><span>{fmtDate(d.date, lang)}</span><span>{readMins(post.body)} {T('dk okuma', 'min read')}</span>{d.updated && <span>{T('Güncelleme', 'Updated')}: {fmtDate(d.updated, lang)}</span>}<button type="button" class="ls-go" data-listen-go hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>{T('Sesli dinle', 'Listen')}</button></div>
       <div class="dimline" style="margin-top:32px"><span><a href={href('/hakkimda', lang)} rel="author">Ali K. Yazıcı</a> · {T('İnşaat Mühendisi', 'Civil Engineer')}</span></div>
@@ -69,11 +71,11 @@ const ld = { '@context': 'https://schema.org', '@graph': [
         <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}><span>{h.text.replace(/^\d+\.\s+/, '')}</span></a></li>)}</ol>
       </nav>
     )}
-    {post.rendered?.html ? <div class="article prose" set:html={govde(withPostImages(terimBag(post.rendered.html, post.id.replace(/^en\//, ''), !tr), post.id, tr ? 'tr' : 'en'), !tr)} /> : <div class="article prose"><Content /></div>}
+    {post.rendered?.html ? <div class="article prose" set:html={govde(withPostImages(terimBag(post.rendered.html, adi(post.id), lang), post.id, lang), lang)} /> : <div class="article prose"><Content /></div>}
     <footer class="article" style="margin-top:56px">
       {d.tags.length > 0 && <ul class="chips">{d.tags.map((g: string) => <li>#{g}</li>)}</ul>}
       <Author lang={lang} />
-      <p class="pguide"><a class="link" href={tr ? '/rehber' : '/en/guide'}>{T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide')}</a> · <a class="link" href={tr ? '/sozluk' : '/en/glossary'}>{T('İnşaat sözlüğü', 'Construction management glossary')}</a></p>
+      <p class="pguide"><a class="link" href={href('/rehber', lang)}>{T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide')}</a> · <a class="link" href={href('/sozluk', lang)}>{T('İnşaat sözlüğü', 'Construction management glossary')}</a></p>
       {related.length > 0 && (
         <section class="related">
           <p class="kicker">{T('İlgili yazılar', 'Related posts')}</p>

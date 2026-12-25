@@ -1,0 +1,6 @@
+---
+import YapiDenetim from '../../../components/YapiDenetim.astro';
+import { XLANGS, ACIK, type XLang } from '../../../i18n';
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('araclar')).map((lang) => ({ params: { lang } }));
+---
+<YapiDenetim lang={Astro.params.lang as XLang} />

@@ -1,6 +1,7 @@
 // Yazılardaki karşılaştırma çizimleri. Yazıda <div data-gorsel="ad"></div> ile yerleştirilir (lib/govde.ts).
 // Sayılar yazının kendi örneğinden gelir; yazıdaki sayı değişirse burası da değişir.
 import type { Gorsel, S } from '../lib/gorsel';
+import { href, type Lang } from '../i18n';
 
 export const YAZI_GORSEL: Record<string, Gorsel> = {
   koridor: {
@@ -48,7 +49,7 @@ const ok = (x1: number, y1: number, x2: number, y2: number, c = 'ok') => {
   return `<path class="${c}" d="M${x1} ${y1}L${x2} ${y2}M${k(0.5)}L${x2} ${y2}L${k(-0.5)}"/>`;
 };
 
-export const YAZI_SVG: Record<string, (t: T) => string> = {
+export const YAZI_SVG: Record<string, (t: T, lang: Lang) => string> = {
   // Aynı döşeme, iki revizyon: planlar 1 m = 12 birim
   doseme: (t) => {
     const plan = (x: number, ad: string, kal: string, saft: boolean) => `<g transform="translate(${x} 30)"><text x="72" y="-12" text-anchor="middle" class="b">${ad}</text><rect width="144" height="96" class="f"/>${saft ? '<rect x="102" y="18" width="24" height="18" class="bos"/><path class="cb" d="M102 18l24 18M126 18l-24 18"/>' : ''}<text x="60" y="60" text-anchor="middle">12,00 × 8,00 m</text><rect y="112" width="144" height="${saft ? 18 : 15}" class="f"/><text x="72" y="150" text-anchor="middle" class="b">${kal}</text></g>`;
@@ -69,7 +70,7 @@ export const YAZI_SVG: Record<string, (t: T) => string> = {
   // Altı faaliyetli ağ
   ag: (t) => {
     const kutu = (x: number, y: number, h: string, g: string, k: boolean) => `<g transform="translate(${x} ${y})"><rect width="42" height="38" rx="6" class="${k ? 'kr' : 'nr'}"/><text x="21" y="17" text-anchor="middle" class="b">${h}</text><text x="21" y="32" text-anchor="middle">${g}</text></g>`;
-    const gun = (n: number) => t([`${n} g`, `${n} d`]);
+    const gun = (n: number) => `${n} ${t(['g', 'd'])}`;
     const ad = t(['Bağımlılık ağı: kritik yol A–B–C–E–F', 'Dependency network: critical path A–B–C–E–F']);
     const s = svg(340, 142, ad, ok(48, 39, 76, 39, 'krc') + ok(118, 39, 146, 39, 'krc') + ok(188, 39, 220, 39, 'krc') + ok(262, 39, 292, 39, 'krc') + ok(27, 58, 76, 108, 'nrc') + ok(118, 108, 238, 58, 'nrc')
       + kutu(6, 20, 'A', gun(3), true) + kutu(76, 20, 'B', gun(2), true) + kutu(146, 20, 'C', gun(5), true) + kutu(220, 20, 'E', gun(4), true) + kutu(292, 20, 'F', gun(1), true) + kutu(76, 90, 'D', gun(3), false)
@@ -87,11 +88,10 @@ export const YAZI_SVG: Record<string, (t: T) => string> = {
     return sar(ad, s, `<ul class="gr-lj"><li><i class="s1"></i>${t(['Planlanan harcama', 'Planned spend'])}</li><li><i class="s2"></i>${t(['Gerçekleşen harcama, 6. aya kadar örnek', 'Actual spend, example up to month 6'])}</li><li><i class="s3"></i>${t(['Tahsil edilen, bir ay sonra', 'Received, one month later'])}</li></ul>`);
   },
   // Aynı bina, iki kapsam: her sütunun altında kendi aracı
-  kapsam: (t) => {
-    const en = t(['', 'en']) === 'en';
+  kapsam: (t, lang) => {
     const li = (a: [S, boolean][]) => `<ul>${a.map(([s, v]) => `<li class="${v ? 'v' : 'y'}"><b>${v ? t(['Dahil', 'In']) : t(['Hariç', 'Out'])}</b> ${t(s)}</li>`).join('')}</ul>`;
     const k: S[] = [['Beton, donatı, kalıp', 'Concrete, rebar, formwork'], ['Duvar, sıva, ince işler', 'Walls, plaster, finishes'], ['Elektrik ve mekanik', 'Electrical and mechanical'], ['Çatı ve cephe', 'Roof and façade'], ['Arsa, proje, ruhsat', 'Land, design, permits']];
-    return `<figure class="gr"><p class="gr-h">${t(['Aynı bina, iki kapsam: 1.500 m²', 'One building, two scopes: 1,500 m²'])}</p><div class="gr-iki"><div><h4>${t(['Kaba yapı hesabı', 'Frame estimate'])}</h4><p class="bd">${t(['9.964.411 TL', 'TRY 9,964,411'])}</p>${li(k.map((s, i) => [s, i === 0]))}<a class="btn" href="${en ? '/en/tools/structural-frame-cost' : '/araclar/kaba-yapi-maliyet'}/#?a=1500&amp;k=5&amp;fiyat=2026-11">${t(['Kaba yapı aracını aç', 'Open the frame tool'])}</a></div><div><h4>${t(['Yapı yaklaşık maliyeti', 'Official building cost'])}</h4><p class="bd">${t(['31.575.000 TL', 'TRY 31,575,000'])}</p>${li(k.map((s, i) => [s, i < 4]))}<a class="btn" href="${en ? '/en/tools/building-unit-cost' : '/araclar/yapi-yaklasik-maliyet'}/#?g=III.B&amp;a=1500">${t(['Yapı maliyeti aracını aç', 'Open the building cost tool'])}</a></div></div><p class="gr-n">${t(['Tutarlar KDV hariçtir.', 'Amounts exclude VAT.'])}</p></figure>`;
+    return `<figure class="gr"><p class="gr-h">${t(['Aynı bina, iki kapsam: 1.500 m²', 'One building, two scopes: 1,500 m²'])}</p><div class="gr-iki"><div><h4>${t(['Kaba yapı hesabı', 'Frame estimate'])}</h4><p class="bd">${t(['9.964.411 TL', 'TRY 9,964,411'])}</p>${li(k.map((s, i) => [s, i === 0]))}<a class="btn" href="${href('/araclar/kaba-yapi-maliyet', lang)}/#?a=1500&amp;k=5&amp;fiyat=2026-11">${t(['Kaba yapı aracını aç', 'Open the frame tool'])}</a></div><div><h4>${t(['Yapı yaklaşık maliyeti', 'Official building cost'])}</h4><p class="bd">${t(['31.575.000 TL', 'TRY 31,575,000'])}</p>${li(k.map((s, i) => [s, i < 4]))}<a class="btn" href="${href('/araclar/yapi-yaklasik-maliyet', lang)}/#?g=III.B&amp;a=1500">${t(['Yapı maliyeti aracını aç', 'Open the building cost tool'])}</a></div></div><p class="gr-n">${t(['Tutarlar KDV hariçtir.', 'Amounts exclude VAT.'])}</p></figure>`;
   },
   // İlk hafta paketi: tek kontrol listesi
   paket: (t) => {
@@ -101,6 +101,6 @@ export const YAZI_SVG: Record<string, (t: T) => string> = {
       [['Duvarın birim fiyatını girdilerinden kur', "Build the wall's unit rate from its inputs"], ['Keşif ve maliyet', 'Estimating'], ['Birim fiyat analizi', 'Unit rate analysis'], 'birim-fiyat-analizi-sablonu'],
       [['Sahada ölç, ataşmanla karşılaştır', 'Measure on site, compare with the measurement sheet'], ['Metraj ve hakediş', 'Take-off and payment'], ['Metraj cetveli, ikinci ölçüm sütunu', 'Take-off sheet, second-measurement column'], 'metraj-cetveli-sablonu'],
       [['Kümülatif hakedişi doldur, neti açıkla', 'Fill in the cumulative payment, explain the net amount'], ['Hakediş', 'Payment'], ['Hakediş icmali', 'Payment summary'], 'hakedis-icmal-sablonu']];
-    return `<div data-kl-bar></div><ul class="kl">${d.map(([is, gorev, dosya, f], i) => `<li><label><input type="checkbox"><span><b>${t([`${i + 1}. gün`, `Day ${i + 1}`])}</b> ${t(is)}<small>${t(['Görev', 'Job'])}: ${t(gorev)}</small></span></label><a href="/sablonlar/${f}.xlsx">${t(dosya)} (.xlsx)</a></li>`).join('')}</ul>`;
+    return `<div data-kl-bar></div><ul class="kl">${d.map(([is, gorev, dosya, f], i) => `<li><label><input type="checkbox"><span><b>${t(['%. gün', 'Day %']).replace('%', String(i + 1))}</b> ${t(is)}<small>${t(['Görev', 'Job'])}: ${t(gorev)}</small></span></label><a href="/sablonlar/${f}.xlsx">${t(dosya)} (.xlsx)</a></li>`).join('')}</ul>`;
   },
 };

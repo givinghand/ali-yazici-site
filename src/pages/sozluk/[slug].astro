@@ -1,9 +1,6 @@
 ---
-import Term from '../../components/Term.astro';
-import GenelTerim from '../../components/GenelTerim.astro';
-import { TERMS } from '../../data/sozluk';
-import { GENEL } from '../../data/genel';
-export const getStaticPaths = () => [...TERMS.map((t) => ({ params: { slug: t.id }, props: { id: t.id, genel: false } })), ...GENEL.map((t) => ({ params: { slug: t.id }, props: { id: t.id, genel: true } }))];
-const { id, genel } = Astro.props;
+import SozlukSayfa from '../../components/SozlukSayfa.astro';
+import { TUM } from '../../data/genel';
+export const getStaticPaths = () => TUM.map((id) => ({ params: { slug: id } }));
 ---
-{genel ? <GenelTerim id={id} /> : <Term lang="tr" id={id} />}
+<SozlukSayfa lang="tr" id={Astro.params.slug!} />

@@ -2,14 +2,14 @@
 title: "Ce que coûtent deux allées de plus à capacité égale"
 seo: "De quoi dépend le coût d’un entrepôt AS/RS ?"
 description: "Comment le passage de six à huit allées change-t-il le budget d’un entrepôt de 55 000 palettes ? Transstockeurs, rails et automatisme comparés."
-answer: "Avec un objectif de 55 000 palettes et une emprise d’environ 7 425 m² inchangés, passer de six à huit allées augmente le budget de l’exemple de 1 528 965 € (9,2 %) ; environ 64 % de l’écart vient des transstockeurs, des rails et des convoyeurs. Le budget total dépend de la capacité et de la géométrie, de l’acier, des machines, du logiciel, des travaux, des indices, des taux de change et du périmètre."
+answer: "Avec un objectif de 55 000 palettes et une emprise d’environ 7 425 m² inchangés, passer de six à huit allées augmente le budget de l’exemple de 1 503 248 € (8,9 %) ; environ 64 % de l’écart vient des transstockeurs, des rails et des convoyeurs. Le budget total dépend de la capacité et de la géométrie, de l’acier, des machines, du logiciel, des travaux, des indices, des taux de change et du périmètre."
 date: 2026-11-27
 updated: 2026-12-22
 category: Maliyet
 tags: [AS/RS, entrepôt, coût, rayonnage, appel d’offres]
 ---
 
-Avec un objectif de 55 000 palettes et la même emprise, le budget de l’exemple augmente de **1 528 965 €** quand on passe de six allées à huit. Quelle part vient des transstockeurs, et quelle part des rails et de l’automatisme ?
+Avec un objectif de 55 000 palettes et la même emprise, le budget de l’exemple augmente de **1 503 248 €** quand on passe de six allées à huit. Quelle part vient des transstockeurs, et quelle part des rails et de l’automatisme ?
 
 Un système automatisé de stockage et de déstockage (**AS/RS**) utilise la hauteur : des rayonnages plus hauts peuvent créer plus d’emplacements sur la même emprise. Nous commençons par les postes du budget, puis nous détaillons cette comparaison. La structure est celle de l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey).
 
@@ -43,24 +43,24 @@ Frais généraux, marge, aléas et TVA s’ajoutent en dernier. Si le périmètr
 
 ## 6 ou 8 allées
 
-Pour voir l’effet du nombre d’allées, nous gardons constants l’objectif (55 000 palettes), la hauteur (30 m), le nombre de niveaux (15), la profondeur (double) et le périmètre. Deux implantations ont été dessinées à part : avec 6 allées, le bâtiment fait 165 × 45 m, avec 8 allées 133,5 × 55,6 m. L’emprise est d’environ 7 425 m² dans les deux cas, l’acier de 5 500 t, et il y a 2 448 montants. Avec des palettes Europe (800 × 1200), les deux contiennent 55 000 palettes. Chaque allée a son transstockeur ; le nombre de machines passe donc de 6 à 8.
+Pour voir l’effet du nombre d’allées, nous gardons constants l’objectif (55 000 palettes), la hauteur (30 m), le nombre de niveaux (15), la profondeur (double) et le périmètre. Deux implantations ont été dessinées à part : avec 6 allées, le bâtiment fait 165 × 45 m, avec 8 allées 126 × 58,9 m. L’emprise est d’environ 7 425 m² dans les deux cas, l’acier de 5 500 t, et il y a 2 448 montants. Avec des palettes Europe (800 × 1200), les deux contiennent 55 000 palettes. Chaque allée a son transstockeur ; le nombre de machines passe donc de 6 à 8.
 
 <div data-gorsel="koridor"></div>
 
 | Poste | 6 allées, 6 transstockeurs | 8 allées, 8 transstockeurs | Écart |
 |---|---:|---:|---:|
-| Mécanique (transstockeurs, rails, convoyeurs, postes) | 3 278 450 € | 4 257 580 € | +979 130 € |
-| Acier, main-d’œuvre de montage et grutage | 9 507 172 € | 9 708 628 € | +201 456 € |
+| Mécanique (transstockeurs, rails, convoyeurs, postes) | 3 140 450 € | 4 100 400 € | +959 950 € |
+| Acier, main-d’œuvre de montage et grutage | 9 507 802 € | 9 705 439 € | +197 637 € |
 | Logiciel, électricité, essais | 714 594 € | 807 277 € | +92 683 € |
-| Autres postes | 3 199 511 € | 3 455 208 € | +255 697 € |
-| **Total** | **16 699 727 €** | **18 228 693 €** | **+1 528 965 € (9,2 %)** |
-| Par palette | 304 € | 331 € | +27 € |
+| Autres postes | 3 436 656 € | 3 689 634 € | +252 978 € |
+| **Total** | **16 799 502 €** | **18 302 750 €** | **+1 503 248 € (8,9 %)** |
+| Par palette | 305 € | 333 € | +28 € |
 
-Environ 64 % de l’écart viennent de la mécanique et 6 % du logiciel, de l’électricité et des essais. Le nombre de grues à tour dépend du tonnage, les deux implantations en utilisent donc 2 sur rails ; la main-d’œuvre supplémentaire allonge alors le planning de 12 à 13 mois et augmente aussi les frais de chantier, de caution et de financement. Pour comparer le débit horaire, comptez l’attente aux postes d’entrée et de sortie ; le nombre de machines seul ne donne pas le débit du système. Ajouter une septième machine de réserve aux mêmes 6 allées porte le total à 17 091 508 € ; si elle ne peut pas changer d’allée, la capacité n’augmente pas.
+Environ 64 % de l’écart viennent de la mécanique et 6 % du logiciel, de l’électricité et des essais. Le nombre de grues à tour dépend du tonnage, les deux implantations en utilisent donc 2 sur rails ; la main-d’œuvre supplémentaire allonge alors le planning de 12 à 13 mois et augmente aussi les frais de chantier, de caution et de financement. Pour comparer le débit horaire, comptez l’attente aux postes d’entrée et de sortie ; le nombre de machines seul ne donne pas le débit du système. Ajouter une septième machine de réserve aux mêmes 6 allées porte le total à 17 191 283 € ; si elle ne peut pas changer d’allée, la capacité n’augmente pas.
 
 **Date des prix et périmètre :** 21 décembre 2026, 55,00 ₺/€. Compris : charpente autoportante, automatisme, logiciel, protection incendie, études et frais de chantier ; non compris : terrain, radier, toiture et bardage (à la charge du client), bâtiment de bureaux, marge et TVA. Les données sont le scénario de référence de l’outil, pas un projet réel.
 
-Vous pouvez ouvrir la même comparaison dans l’outil : [6 allées](/fr/tools/asrs-turnkey/#?ornek=referans) · [8 allées](/fr/tools/asrs-turnkey/#?koridor=8&L=133.5&W=55.6) · [6 allées, 7 transstockeurs](/fr/tools/asrs-turnkey/#?koridor=6&makine=7).
+Vous pouvez ouvrir la même comparaison dans l’outil : [6 allées](/fr/tools/asrs-turnkey/#?ornek=referans) · [8 allées](/fr/tools/asrs-turnkey/#?koridor=8&L=126&W=58.9) · [6 allées, 7 transstockeurs](/fr/tools/asrs-turnkey/#?koridor=6&makine=7).
 
 ## Pour votre entrepôt
 

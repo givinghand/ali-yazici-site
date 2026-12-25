@@ -217,5 +217,8 @@
  "Deprem eforu ∝ e^(−üstel × (aralık − 3)): her kolonda 3, 2 kolonda bir 1,73, 3 kolonda bir 1, 5 kolonda bir 0,33. Aralık açıldıkça ağırlıklı düşer.": "Seismic effort ∝ e^(−exponent × (spacing − 3)): every column 3, every 2nd column 1.73, every 3rd column 1, every 5th column 0.33. It falls more than proportionally as the spacing widens.",
  "n = ⌈H ÷ adım⌉; modül başına 2n çapraz, n kiriş.": "n = ⌈H ÷ step⌉; 2n braces and n beams per module.",
  "Eşdeğer bağlantı = 1 kolon bağlantısı + ağırlık × (çapraz + kiriş).": "Equivalent connections = 1 column tie + weight × (braces + beams).",
- "Referans proje (30 m, kiriş ve çapraz var): 1 + 3 × (12 + 6) = 55.": "Reference project (30 m, with beams and braces): 1 + 3 × (12 + 6) = 55."
+ "Referans proje (30 m, kiriş ve çapraz var): 1 + 3 × (12 + 6) = 55.": "Reference project (30 m, with beams and braces): 1 + 3 × (12 + 6) = 55.",
+ "Bina eni = koridor × koridor eni + 2 × koridor × derinlik × konum derinliği + (koridor − 1) × sırt sırta boşluk + yan pay. Referans projede 6 × 1,65 + 30 + 5 × 0,3 + 3,6 = 45 m. Ana hesap budur; girilen bina eni yalnız kontrol içindir.": "Building width = aisles × aisle width + 2 × aisles × depth × position depth + (aisles − 1) × back-to-back gap + side allowance. For the reference project 6 × 1.65 + 30 + 5 × 0.3 + 3.6 = 45 m. This is the main calculation; an entered building width is only a check.",
+ "Ortadaki her sırt sırta çiftte bir kez sayılır.": "Counted once for each back-to-back pair in the middle.",
+ "Deprem eforu ∝ e^(−üstel × (aralık − 2)): her kolonda 1,73, 2 kolonda bir 1 (referans proje), 3 kolonda bir 0,58, 5 kolonda bir 0,19. Aralık açıldıkça ağırlıklı düşer.": "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens."
 }

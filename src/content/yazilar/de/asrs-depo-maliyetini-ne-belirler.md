@@ -2,14 +2,14 @@
 title: "Was zwei Gassen mehr bei gleicher Kapazität kosten"
 seo: "Was bestimmt die Kosten eines AS/RS-Lagers?"
 description: "Wie ändert der Schritt von sechs auf acht Gassen das Budget eines Lagers für 55.000 Paletten? Kosten für Geräte, Schienen und Automatisierung im Vergleich."
-answer: "Bei gleichem Ziel von 55.000 Paletten und gleicher Grundfläche von rund 7.425 m² steigt das Beispielbudget von sechs auf acht Gassen um 1.528.965 € (9,2 %); etwa 64 % davon entfallen auf Regalbediengeräte, Schienen und Fördertechnik. Das Gesamtbudget bestimmen Kapazität und Geometrie, Stahl, Maschinen, Software, Bauarbeiten, Indizes und Wechselkurse sowie der Leistungsumfang."
+answer: "Bei gleichem Ziel von 55.000 Paletten und gleicher Grundfläche von rund 7.425 m² steigt das Beispielbudget von sechs auf acht Gassen um 1.503.248 € (8,9 %); etwa 64 % davon entfallen auf Regalbediengeräte, Schienen und Fördertechnik. Das Gesamtbudget bestimmen Kapazität und Geometrie, Stahl, Maschinen, Software, Bauarbeiten, Indizes und Wechselkurse sowie der Leistungsumfang."
 date: 2026-11-27
 updated: 2026-12-22
 category: Maliyet
 tags: [AS/RS, Lager, Kosten, Regale, Ausschreibung]
 ---
 
-Bei einem Ziel von 55.000 Paletten und gleicher Grundfläche steigt das Beispielbudget um **1.528.965 €**, wenn statt sechs acht Gassen geplant werden. Wie viel kommt von den Geräten, wie viel von Schienen und Automatisierung?
+Bei einem Ziel von 55.000 Paletten und gleicher Grundfläche steigt das Beispielbudget um **1.503.248 €**, wenn statt sechs acht Gassen geplant werden. Wie viel kommt von den Geräten, wie viel von Schienen und Automatisierung?
 
 Ein automatisches Lager- und Bereitstellungssystem (**AS/RS**) nutzt die Höhe: Höhere Regale können auf derselben Grundfläche mehr Palettenplätze schaffen. Wir beginnen mit den Posten des Budgets und zerlegen dann diesen Vergleich. Die Gliederung entspricht dem [Budgetwerkzeug für automatische Lager](/de/tools/asrs-turnkey).
 
@@ -43,24 +43,24 @@ Gemeinkosten, Gewinn, Risikozuschlag und Mehrwertsteuer kommen zuletzt. Ist der 
 
 ## 6 oder 8 Gassen
 
-Um die Wirkung der Gassenzahl zu sehen, halten wir Palettenziel (55.000), Höhe (30 m), Ebenen (15), Regaltiefe (doppelt tief) und Umfang gleich. Zwei Layouts wurden getrennt gezeichnet: mit 6 Gassen misst das Gebäude 165 × 45 m, mit 8 Gassen 133,5 × 55,6 m. Die Grundfläche beträgt in beiden Fällen rund 7.425 m², der Stahl 5.500 t, und es gibt 2.448 Ständer. Mit Europaletten (800 × 1200) fassen beide 55.000 Paletten. Jeder Gasse ist ein Regalbediengerät zugeordnet, die Zahl der Geräte steigt also von 6 auf 8.
+Um die Wirkung der Gassenzahl zu sehen, halten wir Palettenziel (55.000), Höhe (30 m), Ebenen (15), Regaltiefe (doppelt tief) und Umfang gleich. Zwei Layouts wurden getrennt gezeichnet: mit 6 Gassen misst das Gebäude 165 × 45 m, mit 8 Gassen 126 × 58,9 m. Die Grundfläche beträgt in beiden Fällen rund 7.425 m², der Stahl 5.500 t, und es gibt 2.448 Ständer. Mit Europaletten (800 × 1200) fassen beide 55.000 Paletten. Jeder Gasse ist ein Regalbediengerät zugeordnet, die Zahl der Geräte steigt also von 6 auf 8.
 
 <div data-gorsel="koridor"></div>
 
 | Posten | 6 Gassen, 6 Geräte | 8 Gassen, 8 Geräte | Unterschied |
 |---|---:|---:|---:|
-| Mechanik (Geräte, Schienen, Förderer, Stationen) | 3.278.450 € | 4.257.580 € | +979.130 € |
-| Stahl, Montagelohn und Kranarbeit | 9.507.172 € | 9.708.628 € | +201.456 € |
+| Mechanik (Geräte, Schienen, Förderer, Stationen) | 3.140.450 € | 4.100.400 € | +959.950 € |
+| Stahl, Montagelohn und Kranarbeit | 9.507.802 € | 9.705.439 € | +197.637 € |
 | Software, Elektrik, Tests | 714.594 € | 807.277 € | +92.683 € |
-| Übrige Posten | 3.199.511 € | 3.455.208 € | +255.697 € |
-| **Summe** | **16.699.727 €** | **18.228.693 €** | **+1.528.965 € (9,2 %)** |
-| Je Palette | 304 € | 331 € | +27 € |
+| Übrige Posten | 3.436.656 € | 3.689.634 € | +252.978 € |
+| **Summe** | **16.799.502 €** | **18.302.750 €** | **+1.503.248 € (8,9 %)** |
+| Je Palette | 305 € | 333 € | +28 € |
 
-Etwa 64 % des Unterschieds stammen aus der Mechanik und 6 % aus Software, Elektrik und Tests. Die Zahl der Turmdrehkrane hängt von der Tonnage ab, beide Layouts nutzen daher 2 schienengebundene Krane; der zusätzliche Montagelohn verlängert die Bauzeit deshalb von 12 auf 13 Monate und erhöht auch die Posten für Baustelle, Bürgschaft und Finanzierung. Wer den Durchsatz je Stunde vergleicht, muss die Wartezeiten an den Ein- und Auslagerstationen einrechnen; die Zahl der Geräte allein sagt nichts über die Leistung der Anlage. Ein siebtes Reservegerät in denselben 6 Gassen bringt die Summe auf 17.091.508 €; kann dieses Gerät die Gasse nicht wechseln, steigt die Kapazität nicht.
+Etwa 64 % des Unterschieds stammen aus der Mechanik und 6 % aus Software, Elektrik und Tests. Die Zahl der Turmdrehkrane hängt von der Tonnage ab, beide Layouts nutzen daher 2 schienengebundene Krane; der zusätzliche Montagelohn verlängert die Bauzeit deshalb von 12 auf 13 Monate und erhöht auch die Posten für Baustelle, Bürgschaft und Finanzierung. Wer den Durchsatz je Stunde vergleicht, muss die Wartezeiten an den Ein- und Auslagerstationen einrechnen; die Zahl der Geräte allein sagt nichts über die Leistung der Anlage. Ein siebtes Reservegerät in denselben 6 Gassen bringt die Summe auf 17.191.283 €; kann dieses Gerät die Gasse nicht wechseln, steigt die Kapazität nicht.
 
 **Preisstand und Umfang:** 21. Dezember 2026, 55,00 ₺/€. Enthalten sind der Stahlbau als Silo, Automatisierung, Software, Brandschutz, Planung und Baustellenkosten; nicht enthalten sind Grundstück, Bodenplatte, Dach und Wandverkleidung (Umfang des Auftraggebers), Bürogebäude, Gewinn und Mehrwertsteuer. Die Eingaben sind das Referenzszenario des Werkzeugs, kein echtes Projekt.
 
-Denselben Vergleich können Sie im Werkzeug öffnen: [6 Gassen](/de/tools/asrs-turnkey/#?ornek=referans) · [8 Gassen](/de/tools/asrs-turnkey/#?koridor=8&L=133.5&W=55.6) · [6 Gassen, 7 Geräte](/de/tools/asrs-turnkey/#?koridor=6&makine=7).
+Denselben Vergleich können Sie im Werkzeug öffnen: [6 Gassen](/de/tools/asrs-turnkey/#?ornek=referans) · [8 Gassen](/de/tools/asrs-turnkey/#?koridor=8&L=126&W=58.9) · [6 Gassen, 7 Geräte](/de/tools/asrs-turnkey/#?koridor=6&makine=7).
 
 ## Für Ihr eigenes Lager
 

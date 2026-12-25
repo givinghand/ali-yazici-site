@@ -1293,7 +1293,6 @@
   "Official building unit cost for the same area": "Coste oficial para la misma superficie",
   "On-site laydown area and handling": "Zona de acopio y manipulación en obra",
   "On-site storage and handling": "Acopio y manipulación en obra",
-  "One stacker crane per aisle is assumed. The reference project (165 × 45 m, 30 m, 15 levels) costs €16,699,727 with 6 aisles; at the same pallet target and footprint, an 8-aisle layout of 133.5 × 55.6 m costs €18,228,693. Machines, rail, conveyors and control software rise together. You can also enter the number of machines by hand.": "Se supone un transelevador por pasillo. El proyecto de referencia (165 × 45 m, 30 m, 15 niveles) cuesta 16.699.727 € con 6 pasillos; con los mismos palés y la misma huella, una distribución de 8 pasillos de 133,5 × 55,6 m cuesta 18.228.693 €. Máquinas, carril, transportadores y software de control suben a la vez. También puede escribir el número de máquinas a mano.",
   "Open prisons, shopping centres under 25,000 m², research labs, faculties, exhibition centres, 1–2 star hotels, housing over 30.50 m and up to 51.50 m": "Cárceles abiertas, centros comerciales de menos de 25.000 m², laboratorios de investigación, facultades, recintos feriales, hoteles de 1 y 2 estrellas, viviendas de más de 30,50 m y hasta 51,50 m inclusive",
   "Open the Excel template for now": "Abrir de momento la plantilla Excel",
   "Opera and theatre buildings, hospitals with 400 beds or more, congress centres, museums": "Óperas y teatros, hospitales de 400 camas o más, palacios de congresos, museos",
@@ -2802,7 +2801,6 @@
   "Tower crane in Istanbul": "Grúa torre en Estambul",
   "Transport": "Transporte",
   "Try a shorter term, or start with one of these pages:": "Pruebe con un término más corto o empiece por una de estas páginas:",
-  "Two aisles and two cranes: +€1,528,965 (9.2%)": "Dos pasillos y dos máquinas: +1.528.965 € (9,2 %)",
   "Two engineers checking paperwork on site": "Dos ingenieros revisando papeles en obra",
   "Two excavators digging": "Dos excavadoras trabajando",
   "Two people reviewing a contract": "Dos personas revisando un contrato",
@@ -4096,7 +4094,16 @@
   "Calculated band −{0}% / +{1}%, within the AACE 56R-08 (building and general construction) class {2} range (−{3}…{4}% / +{5}…{6}%). The band shows price uncertainty only: assumed prices are moved to their low and high cards, and it narrows as quotes and invoices are entered.": "Rango calculado −{0} % / +{1} %, dentro de la clase {2} de AACE 56R-08 (edificación y construcción general; −{3}…{4} % / +{5}…{6} %). Solo refleja la incertidumbre de precios: los precios supuestos se llevan a sus valores bajo y alto, y se estrecha al introducir ofertas y facturas.",
   " The widest contributors are {0}; get quotes for these first.": " Lo que más lo amplía: {0}; pida ofertas primero para estas partidas.",
   "{0} ({1}% of cost)": "{0} ({1} % del coste)",
-  " and ": " y "
+  " and ": " y ",
+  "One stacker crane per aisle is assumed. The reference project (165 × 45 m, 30 m, 15 levels) costs €16,799,502 with 6 aisles; at the same pallet target and footprint, an 8-aisle layout of 126 × 58.9 m costs €18,302,750. Machines, rail, conveyors and control software rise together. You can also enter the number of machines by hand.": "Se supone un transelevador por pasillo. El proyecto de referencia (165 × 45 m, 30 m, 15 niveles) cuesta 16.799.502 € con 6 pasillos; con los mismos palés y la misma huella, una distribución de 8 pasillos de 126 × 58,9 m cuesta 18.302.750 €. Máquinas, carril, transportadores y software de control suben a la vez. También puede escribir el número de máquinas a mano.",
+  "Two aisles and two cranes: +€1,503,248 (8.9%)": "Dos pasillos y dos máquinas: +1.503.248 € (8,9 %)",
+  "Reference project: 165 × 45 m, 6 aisles, double-deep, Euro pallets": "Proyecto de referencia: 165 × 45 m, 6 pasillos, doble profundidad, palé europeo",
+  "FEM 10.2.08 (flue space)": "FEM 10.2.08 (chimenea longitudinal)",
+  "Gap between back-to-back rack rows": "Separación entre filas espalda con espalda",
+  "Side wall allowance (both sides)": "Holgura lateral (ambos lados)",
+  "Building width = aisles × aisle width + 2 × aisles × depth × position depth + (aisles − 1) × back-to-back gap + side allowance. For the reference project 6 × 1.65 + 30 + 5 × 0.3 + 3.6 = 45 m. This is the main calculation; an entered building width is only a check.": "Ancho del edificio = pasillos × ancho de pasillo + 2 × pasillos × profundidad × fondo de posición + (pasillos − 1) × separación espalda con espalda + holgura lateral. En el proyecto de referencia 6 × 1,65 + 30 + 5 × 0,3 + 3,6 = 45 m. Es el cálculo principal; el ancho introducido es solo un control.",
+  "Counted once for each back-to-back pair in the middle.": "Se cuenta una vez por cada par espalda con espalda central.",
+  "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "Esfuerzo sísmico ∝ e^(−exponente × (separación − 2)): cada columna 1,73, cada 2 1 (proyecto de referencia), cada 3 0,58, cada 5 0,19. Cae más que proporcionalmente al abrirse la separación."
  },
  "cv": {
   "title": [

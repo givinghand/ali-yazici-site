@@ -891,7 +891,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   import { E, Tr, virgul, yerel } from '../scripts/dil';
   import { xlsx, belgeNo, indir, ST as XS } from '../scripts/xlsx';
   import { sureKur } from '../scripts/asrs-sure';
-  import { hesapla, bosDurum, PROJE, PROJE_SEC, PROJE_ONAY, ZORUNLU, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, kabulDeger, bolgeEndeks, kapsamFarki, beklenen, finansal, yillikTufe, SURUM, BOLGE_KAYNAK, AILE } from '../lib/asrs-motor.js';
+  import { hesapla, bosDurum, REFERANS_PROJE, PROJE, PROJE_SEC, PROJE_ONAY, ZORUNLU, KALEMLER, GRUPLAR, D as DOG, K as KAY, KB as KAB, E as EKS, KD, etiket, endeksSeti, kabulDeger, bolgeEndeks, kapsamFarki, beklenen, finansal, yillikTufe, SURUM, BOLGE_KAYNAK, AILE } from '../lib/asrs-motor.js';
   const ROWM = Object.fromEntries((KALEMLER as any[]).map((r) => [r.k, r]));
   import { geriOdeme } from '../lib/geri-odeme.js';
   import { olay } from '../scripts/olay';
@@ -1490,7 +1490,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
       render();
     }
     // Referans proje: 55.000 Euro palet, 30 m, 6 koridor çift derinlikli, 15 kat, 165 × 45 m, 5.500 t, 2.448 ayak
-    const REF_ANA = { depoTipi: 'rackclad', derinlik: 'cift', paletTip: 'eur', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448 };
+    const REF_ANA = REFERANS_PROJE;
     const referans = (ek: Record<string, number> = {}, not?: string) => ornekYukle((S) => { Object.assign(S.proje, { ad: Tr('Referans proje', 'Reference project') }, REF_ANA, ek); },
       not || Tr('Referans proje yüklü: 165 × 45 m, 30 m, 15 kat, 6 koridor, 55.000 Euro palet, 5.500 t. Kur ve endeksler güncel.', 'Reference project loaded: 165 × 45 m, 30 m, 15 levels, 6 aisles, 55,000 Euro pallets, 5,500 t. Current exchange rate and indices.'));
 

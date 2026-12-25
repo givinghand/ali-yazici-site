@@ -1293,7 +1293,6 @@
   "Official building unit cost for the same area": "Официальная стоимость для той же площади",
   "On-site laydown area and handling": "Площадка хранения и перемещение на стройке",
   "On-site storage and handling": "Хранение и перемещение на стройке",
-  "One stacker crane per aisle is assumed. The reference project (165 × 45 m, 30 m, 15 levels) costs €16,699,727 with 6 aisles; at the same pallet target and footprint, an 8-aisle layout of 133.5 × 55.6 m costs €18,228,693. Machines, rail, conveyors and control software rise together. You can also enter the number of machines by hand.": "Принят один штабелёр на проход. Референсный проект (165 × 45 м, 30 м, 15 ярусов) с 6 проходами стоит 16 699 727 €; при тех же паллетах и площади застройки вариант с 8 проходами 133,5 × 55,6 м стоит 18 228 693 €. Машины, рельсы, конвейеры и управляющее ПО растут вместе. Число машин можно ввести и вручную.",
   "Open prisons, shopping centres under 25,000 m², research labs, faculties, exhibition centres, 1–2 star hotels, housing over 30.50 m and up to 51.50 m": "Колонии-поселения, торговые центры до 25 000 м², исследовательские лаборатории, факультеты, выставочные центры, отели 1–2 звезды, жильё выше 30,50 м и до 51,50 м включительно",
   "Open the Excel template for now": "Пока открыть шаблон Excel",
   "Opera and theatre buildings, hospitals with 400 beds or more, congress centres, museums": "Оперы и театры, больницы от 400 коек, конгресс-центры, музеи",
@@ -2803,7 +2802,6 @@
   "Tower crane in Istanbul": "Башенный кран в Стамбуле",
   "Transport": "Перевозка",
   "Try a shorter term, or start with one of these pages:": "Попробуйте слово короче или начните с одной из страниц:",
-  "Two aisles and two cranes: +€1,528,965 (9.2%)": "Два прохода и две машины: +1 528 965 € (9,2 %)",
   "Two engineers checking paperwork on site": "Два инженера проверяют бумаги на площадке",
   "Two excavators digging": "Два экскаватора за работой",
   "Two people reviewing a contract": "Два человека читают договор",
@@ -4097,7 +4095,16 @@
   "Calculated band −{0}% / +{1}%, within the AACE 56R-08 (building and general construction) class {2} range (−{3}…{4}% / +{5}…{6}%). The band shows price uncertainty only: assumed prices are moved to their low and high cards, and it narrows as quotes and invoices are entered.": "Расчётный диапазон −{0} % / +{1} %, в пределах класса {2} по AACE 56R-08 (здания и общее строительство; −{3}…{4} % / +{5}…{6} %). Диапазон отражает только ценовую неопределённость: принятые цены сдвигаются к низким и высоким значениям; он сужается по мере ввода предложений и счетов.",
   " The widest contributors are {0}; get quotes for these first.": " Сильнее всего его расширяют {0}; сначала запросите предложения по ним.",
   "{0} ({1}% of cost)": "{0} ({1} % затрат)",
-  " and ": " и "
+  " and ": " и ",
+  "One stacker crane per aisle is assumed. The reference project (165 × 45 m, 30 m, 15 levels) costs €16,799,502 with 6 aisles; at the same pallet target and footprint, an 8-aisle layout of 126 × 58.9 m costs €18,302,750. Machines, rail, conveyors and control software rise together. You can also enter the number of machines by hand.": "Принят один штабелёр на проход. Референсный проект (165 × 45 м, 30 м, 15 ярусов) с 6 проходами стоит 16 799 502 €; при тех же паллетах и площади застройки вариант с 8 проходами 126 × 58,9 м стоит 18 302 750 €. Машины, рельсы, конвейеры и управляющее ПО растут вместе. Число машин можно ввести и вручную.",
+  "Two aisles and two cranes: +€1,503,248 (8.9%)": "Два прохода и две машины: +1 503 248 € (8,9 %)",
+  "Reference project: 165 × 45 m, 6 aisles, double-deep, Euro pallets": "Эталонный проект: 165 × 45 м, 6 проходов, двойная глубина, европаллеты",
+  "FEM 10.2.08 (flue space)": "FEM 10.2.08 (продольный зазор)",
+  "Gap between back-to-back rack rows": "Зазор между рядами спина к спине",
+  "Side wall allowance (both sides)": "Боковой запас (обе стороны)",
+  "Building width = aisles × aisle width + 2 × aisles × depth × position depth + (aisles − 1) × back-to-back gap + side allowance. For the reference project 6 × 1.65 + 30 + 5 × 0.3 + 3.6 = 45 m. This is the main calculation; an entered building width is only a check.": "Ширина здания = проходы × ширина прохода + 2 × проходы × глубина × глубина места + (проходы − 1) × зазор спина к спине + боковой запас. В эталонном проекте 6 × 1,65 + 30 + 5 × 0,3 + 3,6 = 45 м. Это основной расчёт; введённая ширина — только проверка.",
+  "Counted once for each back-to-back pair in the middle.": "Учитывается один раз для каждой средней пары спина к спине.",
+  "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "Сейсмические трудозатраты ∝ e^(−показатель × (шаг − 2)): каждая стойка 1,73, каждая 2-я 1 (эталонный проект), каждая 3-я 0,58, каждая 5-я 0,19. С ростом шага падают быстрее пропорции."
  },
  "cv": {
   "title": [

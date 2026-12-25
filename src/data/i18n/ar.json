@@ -1293,7 +1293,6 @@
   "Official building unit cost for the same area": "تكلفة وحدة البناء الرسمية للمساحة نفسها",
   "On-site laydown area and handling": "ساحة التشوين والمناولة في الورشة",
   "On-site storage and handling": "التخزين والمناولة في الورشة",
-  "One stacker crane per aisle is assumed. The reference project (165 × 45 m, 30 m, 15 levels) costs €16,699,727 with 6 aisles; at the same pallet target and footprint, an 8-aisle layout of 133.5 × 55.6 m costs €18,228,693. Machines, rail, conveyors and control software rise together. You can also enter the number of machines by hand.": "يُفترض رافعة تخزين واحدة لكل ممر. تكلفة المشروع المرجعي (165 × 45 م، 30 م، 15 مستوى) مع 6 ممرات 16,699,727 يورو؛ وبالعدد المستهدف نفسه من الباليت والبصمة نفسها يكلف توزيع من 8 ممرات بأبعاد 133.5 × 55.6 م 18,228,693 يورو. ترتفع الآلات والسكك والناقلات وبرمجيات التحكم معًا. ويمكنك إدخال عدد الآلات يدويًا.",
   "Open prisons, shopping centres under 25,000 m², research labs, faculties, exhibition centres, 1–2 star hotels, housing over 30.50 m and up to 51.50 m": "السجون المفتوحة، مراكز التسوق دون 25,000 م²، مختبرات الأبحاث، الكليات، مراكز المعارض، فنادق نجمة ونجمتين، المساكن فوق 30.50 م وحتى 51.50 م",
   "Open the Excel template for now": "افتح قالب Excel حاليًا",
   "Opera and theatre buildings, hospitals with 400 beds or more, congress centres, museums": "دور الأوبرا والمسارح، المستشفيات من 400 سرير فأكثر، مراكز المؤتمرات، المتاحف",
@@ -2803,7 +2802,6 @@
   "Tower crane in Istanbul": "رافعة برجية في إسطنبول",
   "Transport": "النقل",
   "Try a shorter term, or start with one of these pages:": "جرّب كلمة أقصر أو ابدأ بإحدى هذه الصفحات:",
-  "Two aisles and two cranes: +€1,528,965 (9.2%)": "ممران وآلتان: ⁦+€1,528,965⁩ (9.2%)",
   "Two engineers checking paperwork on site": "مهندسان يراجعان أوراقًا في الموقع",
   "Two excavators digging": "حفارتان تعملان",
   "Two people reviewing a contract": "شخصان يراجعان عقدًا",
@@ -4097,7 +4095,16 @@
   "Calculated band −{0}% / +{1}%, within the AACE 56R-08 (building and general construction) class {2} range (−{3}…{4}% / +{5}…{6}%). The band shows price uncertainty only: assumed prices are moved to their low and high cards, and it narrows as quotes and invoices are entered.": "النطاق المحسوب −{0}% / +{1}%، ضمن نطاق الفئة {2} وفق AACE 56R-08 (المباني والإنشاءات العامة؛ −{3}…{4}% / +{5}…{6}%). يعكس النطاق عدم يقين الأسعار فقط: تُحرّك الأسعار المفترضة إلى قيمها الدنيا والعليا، ويضيق كلما أُدخلت العروض والفواتير.",
   " The widest contributors are {0}; get quotes for these first.": " أكثر ما يوسّعه: {0}؛ اطلب عروض أسعار لهذه البنود أولاً.",
   "{0} ({1}% of cost)": "{0} ({1}% من الكلفة)",
-  " and ": " و"
+  " and ": " و",
+  "One stacker crane per aisle is assumed. The reference project (165 × 45 m, 30 m, 15 levels) costs €16,799,502 with 6 aisles; at the same pallet target and footprint, an 8-aisle layout of 126 × 58.9 m costs €18,302,750. Machines, rail, conveyors and control software rise together. You can also enter the number of machines by hand.": "يُفترض رافعة تخزين واحدة لكل ممر. تكلفة المشروع المرجعي (165 × 45 م، 30 م، 15 مستوى) مع 6 ممرات 16,799,502 يورو؛ وبالعدد المستهدف نفسه من الباليت والبصمة نفسها يكلف توزيع من 8 ممرات بأبعاد 126 × 58.9 م 18,302,750 يورو. ترتفع الآلات والسكك والناقلات وبرمجيات التحكم معًا. ويمكنك إدخال عدد الآلات يدويًا.",
+  "Two aisles and two cranes: +€1,503,248 (8.9%)": "ممران وآلتان: ⁦+€1,503,248⁩ (8.9%)",
+  "Reference project: 165 × 45 m, 6 aisles, double-deep, Euro pallets": "المشروع المرجعي: 165 × 45 م، 6 ممرات، عمق مزدوج، منصات يورو",
+  "FEM 10.2.08 (flue space)": "FEM 10.2.08 (فراغ المدخنة)",
+  "Gap between back-to-back rack rows": "الفراغ بين صفوف الرفوف المتظاهرة",
+  "Side wall allowance (both sides)": "الهامش الجانبي (الجانبان)",
+  "Building width = aisles × aisle width + 2 × aisles × depth × position depth + (aisles − 1) × back-to-back gap + side allowance. For the reference project 6 × 1.65 + 30 + 5 × 0.3 + 3.6 = 45 m. This is the main calculation; an entered building width is only a check.": "عرض المبنى = الممرات × عرض الممر + 2 × الممرات × العمق × عمق الموضع + (الممرات − 1) × فراغ التظاهر + الهامش الجانبي. في المشروع المرجعي 6 × 1.65 + 30 + 5 × 0.3 + 3.6 = 45 م. هذا هو الحساب الأساسي؛ والعرض المُدخل للتحقق فقط.",
+  "Counted once for each back-to-back pair in the middle.": "يُحسب مرة لكل زوج متظاهر في الوسط.",
+  "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "جهد الزلازل ∝ e^(−الأُسّ × (التباعد − 2)): كل عمود 1.73، كل ثانٍ 1 (المشروع المرجعي)، كل ثالث 0.58، كل خامس 0.19. ينخفض أسرع من التناسب كلما اتسع التباعد."
  },
  "cv": {
   "title": [

@@ -91,6 +91,8 @@ function toTr(p: string): string {
 export function alternates(path: string, lang: Lang): Partial<Record<Lang, string>> {
   const p = path.replace(/\/+$/, '') || '/';
   const trp = lang === 'tr' ? p : toTr(p);
+  // Genel inşaat terimlerinin yalnız Türkçe sayfası vardır
+  if (trp.startsWith('/sozluk/') && !TERIM_EN[trp.slice(8)]) return { tr: trp };
   const out: Partial<Record<Lang, string>> = { tr: trp, en: altOf(trp, 'tr') };
   const proj = trp.startsWith('/projeler/') ? trp.slice(10) : null;
   if (trp === '/' || trp === '/hakkimda' || proj) for (const x of XLANGS) out[x] = proj ? `/${x}/projects/${proj}` : trp === '/' ? `/${x}` : `/${x}/about`;

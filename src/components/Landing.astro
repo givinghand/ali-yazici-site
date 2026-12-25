@@ -9,6 +9,7 @@ import { getCollection } from 'astro:content';
 import { fmtDate } from '../data/site';
 import { tools, toolStatus, toolText } from '../data/tools';
 import { TERMS } from '../data/sozluk';
+import { GENEL } from '../data/genel';
 import { SABLONLAR } from '../data/sablonlar';
 import { STAGES } from '../data/rehber';
 import { enSlug } from '../data/enslugs';
@@ -42,12 +43,13 @@ const sabAdi: Record<string, string> = {
   'nakit-akisi-s-egrisi-sablonu': T('Nakit akışı ve S-eğrisi', 'Cash flow and S-curve'), 'metraj-cetveli-sablonu': T('Metraj cetveli', 'Quantity take-off sheet'),
 };
 const sab = SABLONLAR.slice(0, 3).map((s) => ({ h: sabHref(s), n: ek ? sabAdi[sabAd(s)] : tr ? s.tr[0] : s.en[0], o: ek ? s.en[0] : '', g: '.xlsx' }));
+const terimSay = TERMS.length + (tr ? GENEL.length : 0);
 // Kahraman: üç aşama (Hesapla, Öğren, Uygula); her aşamada sitenin ilgili bölümüne bağlantılar
 const phases = [
   { w: T('Hesapla', 'Calculate'), d: T('Yapacağınız işe uygun aracı seçin. Hesapta kullanılan fiyatın kaynağını ve tarihini görebilirsiniz.', 'Choose the tool that fits the job. You can see the source and date of each price used.'),
     links: live.map((x) => ({ h: rh(`/araclar/${x.slug}`), n: toolText(x, lang).name, g: toolText(x, lang).tags[0] })), go: [rh('/araclar'), T('Tüm araçlar', 'All tools')] },
   { w: T('Öğren', 'Learn'), d: T('İhaleden kesin hesaba her aşamada hangi belgeye bakacağınızı rehberden, terimlerin anlamını sözlükten bulun.', 'Use the guide to find the document you need at each stage, and the glossary to look up a term.'),
-    links: [{ h: rh('/rehber'), n: T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide'), g: T('Rehber', 'Guide') }, { h: rh('/sozluk'), n: T('İnşaat yönetimi sözlüğü', 'Construction management glossary'), g: `${TERMS.length} ${T('terim', 'terms')}` },
+    links: [{ h: rh('/rehber'), n: T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide'), g: T('Rehber', 'Guide') }, { h: rh('/sozluk'), n: T('İnşaat sözlüğü', 'Construction management glossary'), g: `${terimSay} ${T('terim', 'terms')}` },
       ...latest.slice(0, 2).map((p, i) => ({ h: postHref(p), n: ek ? (i ? T('Önceki yazı', 'Previous post') : T('En yeni yazı', 'Newest post')) : p.data.title, o: ek ? p.data.title : '', g: catName(p.data.category, lang) }))], go: [rh('/yazilar'), T('Tüm yazılar', 'All posts')] },
   { w: T('Uygula', 'Apply'), d: T('Önce dosyanın örneğini inceleyin, sonra bir kopyasına kendi projenizin miktarlarını girin.', 'Look at the worked example first, then enter your own project data in a copy.'),
     links: [...sab, ...(pub ? [{ h: pubHref, n: ek ? T('Teknik makale', 'Technical paper') : pub.data.title, o: ek ? pub.data.title : '', g: T('Makale', 'Paper') }] : [])], go: [rh('/sablonlar'), T('Tüm şablonlar', 'All templates')] },
@@ -58,7 +60,7 @@ const bolum = [
   { h: rh('/yazilar'), k: T('Yazılar', 'Posts'), stat: [String(posts.length), T('yazı', 'posts')] },
   { h: rh('/sablonlar'), k: T('Şablonlar', 'Templates'), stat: [String(SABLONLAR.length), T('şablon', 'templates')] },
   { h: rh('/rehber'), k: T('Rehber', 'Guide'), stat: [String(STAGES.filter((s) => s.id !== 'depo').length), T('iş aşaması', 'work stages')] },
-  { h: rh('/sozluk'), k: T('Sözlük', 'Glossary'), stat: [String(TERMS.length), T('terim', 'terms')] },
+  { h: rh('/sozluk'), k: T('Sözlük', 'Glossary'), stat: [String(terimSay), T('terim', 'terms')] },
   { h: rh('/yayinlar'), k: T('Yayınlar', 'Publications'), stat: [String(pubAll.filter((p) => p.data.lang === 'tr').length), T('çalışma metni', 'working paper')] },
 ];
 // Üç ihtiyaç, üç doğrudan eylem: hesaplar (son açılanlar öne geçer, landing.ts), çok kullanılan dosyalar, iş sırasıyla rehber

@@ -18,7 +18,7 @@ export async function ogCards(): Promise<OgCard[]> {
     { key: 'en', kicker: 'alikyazici.com', title: 'Calculate. Learn. Apply.', sub: 'Free calculators, a step-by-step guide, Excel templates and technical papers on construction cost and site management', lang: 'en' },
     { key: 'rehber', kicker: 'Rehber', title: 'Şantiye yöneticisi ve teknik ofis rehberi.', sub: 'İhaleden kesin hesaba, işin akışına göre yazılar, araçlar ve terimler', lang: 'tr' },
     { key: 'en-guide', kicker: 'Guide', title: 'Site manager and technical office guide.', sub: 'From tender to final account: posts, tools and terms in the order the work happens', lang: 'en' },
-    { key: 'sozluk', kicker: 'Sözlük', title: 'İnşaat yönetimi sözlüğü.', sub: 'Hakediş, metraj, fiyat farkı, kritik yol, EVM, AS/RS ve daha fazlası', lang: 'tr' },
+    { key: 'sozluk', kicker: 'Sözlük', title: 'İnşaat sözlüğü.', sub: 'Temelden iskâna 241 terim: tanım, çizim, örnek ve şantiyeden püf noktası', lang: 'tr' },
     { key: 'en-glossary', kicker: 'Glossary', title: 'Construction management glossary.', sub: 'Payments, take-off, escalation, critical path, EVM, AS/RS and more', lang: 'en' },
     { key: 'sablonlar', kicker: 'Şablonlar', title: 'Ücretsiz inşaat Excel şablonları.', sub: 'Hakediş, günlük rapor, döküm kontrolü, nakit akışı, EVM, ek iş, RFI', lang: 'tr' },
     { key: 'en-templates', kicker: 'Templates', title: 'Free construction Excel templates.', sub: 'Payments, daily report, pre-pour checks, cash flow, EVM, variations, RFIs', lang: 'en' },

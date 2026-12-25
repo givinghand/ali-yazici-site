@@ -1,6 +1,9 @@
 ---
 // Tek terim sayfası: tanım, açıklama, örnek, uygulama adımları, sık hata, sorular ve ilgili yazı/araç/şablon
 import Detay from './Detay.astro';
+import Cizim from './Cizim.astro';
+import { cizimVar, cizimLd } from '../lib/cizim';
+import { PUF } from '../data/puf';
 import { TERMS, GROUPS, ORNEK, EK_YAZI } from '../data/sozluk';
 import { DETAY } from '../data/terim';
 import { SABLONLAR } from '../data/sablonlar';
@@ -35,7 +38,7 @@ const liste = TERMS.filter((x) => x.g === t.g).sort((a, b) => a[k][0].localeComp
 const i = liste.findIndex((x) => x.id === id), once = liste[i - 1], sonra = liste[i + 1];
 const orn = ORNEK[id]?.[k] || d.o;
 const sayfa = PUBLIC_SITE + kok + '/';
-const ld = [{ '@type': 'DefinedTerm', '@id': PUBLIC_SITE + yol(id) + '/#terim', name: ad, description: t[k][1], url: PUBLIC_SITE + yol(id) + '/', inDefinedTermSet: sayfa + '#set', inLanguage: tr ? 'tr-TR' : 'en-GB' }];
+const ld = [{ '@type': 'DefinedTerm', '@id': PUBLIC_SITE + yol(id) + '/#terim', name: ad, description: t[k][1], url: PUBLIC_SITE + yol(id) + '/', inDefinedTermSet: sayfa + '#set', inLanguage: tr ? 'tr-TR' : 'en-GB' }, ...(tr && cizimVar(id) ? [cizimLd(id)] : [])];
 const yan = [
   { ad: T('Hesapla', 'Calculate'), link: tool ? [[tool[k].name, href(`/araclar/${tool.slug}`, lang)]] : [] },
   { ad: T('Excel şablonu', 'Excel template'), link: sab ? [[sab[k][0], tr ? `/sablonlar/${dt.s}` : `/en/templates/${SABLON_EN[dt.s!]}`]] : [] },
@@ -46,13 +49,15 @@ const yan = [
 <Detay lang={lang} title={title} description={t[k][1]} h1={h1} lede={t[k][1]}
   crumbs={[[T('Sözlük', 'Glossary'), kok], [g[k], `${kok}#${g.id}`], [kisa]]}
   meta={[[T('Pafta', 'Sheet'), `D-${101 + TERMS.indexOf(t)}`], [T('Tür', 'Type'), T('Terim', 'Term')], [T('Bölüm', 'Section'), g[k]], [tr ? 'İngilizcesi' : 'In Turkish', t[tr ? 'en' : 'tr'][0].replace(/ \([^)]*\)$/, '')]]}
-  faq={d.f} ld={ld} yan={yan} image={`/og/${tr ? 'sozluk' : 'en-glossary'}.png`}>
+  faq={d.f} ld={ld} yan={yan} image={tr && cizimVar(id) ? `/sozluk/${id}.png` : `/og/${tr ? 'sozluk' : 'en-glossary'}.png`}>
+  {tr && cizimVar(id) && <Cizim id={id} />}
   <h2>{T('Ne işe yarar?', 'What it is for')}</h2>
   <p>{d.u}</p>
   {orn && <p class="dt-orn"><b>{T('Örnek', 'Example')}</b>{orn}</p>}
   {ORNEK[id] && d.o && d.o !== orn && <p class="dt-orn"><b>{T('İkinci örnek', 'Second example')}</b>{d.o}</p>}
   <h2>{T('Uygulamada', 'In practice')}</h2>
   <ol>{d.n.map((x) => <li>{x}</li>)}</ol>
+  <p class="dt-puf"><b>{T('Şantiyeden püf noktası', 'Tip from site')}</b>{PUF[id][tr ? 0 : 1]}</p>
   <p class="dt-hata"><b>{T('Sık yapılan hata', 'Common mistake')}</b>{d.h}</p>
   {post && <p>{T('İlgili uygulama yazısı: ', 'Related practical post: ')}<a class="link" href={postYol}>{post.data.title}</a>.</p>}
   <nav class="dt-nav" slot="son" aria-label={T('Bölümdeki terimler', 'Terms in this section')}>

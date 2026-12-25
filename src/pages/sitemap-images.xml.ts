@@ -5,6 +5,7 @@ import { postImageList } from '../data/post-images';
 import { ogKey } from '../data/og';
 import { SABLONLAR } from '../data/sablonlar';
 import { SABLON_EN } from '../data/adresler';
+import CIZIM from '../data/sozluk-cizim.json';
 import media from '../data/media.json';
 import fs from 'node:fs';
 
@@ -33,6 +34,7 @@ export async function GET() {
     const ad = t.file.replace('.xlsx', ''), img = `/sablonlar/onizleme/${ad}.webp`;
     if (fs.existsSync(`public${img}`)) for (const path of [`/sablonlar/${ad}`, `/en/templates/${SABLON_EN[ad]}`]) pages.push([path, [img]]);
   }
+  for (const id of Object.keys(CIZIM)) pages.push([`/sozluk/${id}`, [`/sozluk/${id}.png`]]);
   const loc = (p: string) => PUBLIC_SITE + (p === '/' ? '/' : p.replace(/\/?$/, '/'));
   const xml = ['<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',

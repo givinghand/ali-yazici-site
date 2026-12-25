@@ -7,7 +7,7 @@ const EK: Record<string, string> = {
   es: 'Responsabili|dades multinacio|nales especifica|ciones especializa|ción resecuen|ciación Homogenei|zación automatiza|ción subcontra|tistas certifica|ciones',
   ru: 'Автоматизиро|ванный Непредска|зуемо автоматизиро|ванного Освидетель|ствование последова|тельности последова|тельность многонацио|нальными многонацио|нальных Вертикаль|ность строитель|ства',
   en: 'reconcilia|tion subcon|tractors qualifica|tions specifica|tions',
-  tr: 'değişiklik|lerinde tekrarlan|masının uygunsuz|lukları karşılaştır|ma',
+  tr: 'değişiklik|lerinde tekrarlan|masının uygunsuz|lukları karşılaştır|ma Muvafakat|name',
 };
 const cift = Object.fromEntries(Object.entries(EK).map(([l, s]) => [l, s.split(' ').map((w) => [w.replaceAll('|', ''), w.replaceAll('|', S)] as const)]));
 export const hece = (s: string, lang: string) => (cift[lang] || []).reduce((a, [w, b]) => a.replaceAll(w, b), String(s ?? ''));

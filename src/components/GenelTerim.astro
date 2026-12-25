@@ -1,0 +1,58 @@
+---
+// Genel inşaat terimi sayfası (yalnız Türkçe): çizim, açıklama, örnek, tablo, adımlar, şantiye püf noktası, sık hata, sorular
+import Detay from './Detay.astro';
+import Cizim from './Cizim.astro';
+import { TERMS } from '../data/sozluk';
+import { GENEL, GENEL_GRUP, genel } from '../data/genel';
+import { SABLONLAR } from '../data/sablonlar';
+import { tools } from '../data/tools';
+import { PUBLIC_SITE } from '../data/site';
+import { getEntry } from 'astro:content';
+import { hece } from '../lib/hece';
+import { cizimLd } from '../lib/cizim';
+interface Props { id: string }
+const { id } = Astro.props;
+const t = genel(id)!, g = GENEL_GRUP.find((x) => x.id === t.g)!;
+const yol = (x: string) => `/sozluk/${x}`;
+const adi = (x: string) => genel(x)?.ad || TERMS.find((y) => y.id === x)!.tr[0].replace(/ \([^)]*\)$/, '');
+const post = t.post ? await getEntry('yazilar', t.post) : null;
+const tool = t.tool ? tools.find((x) => x.slug === t.tool) : null;
+const sab = t.s ? SABLONLAR.find((x) => x.file === t.s + '.xlsx') : null;
+const h1 = t.soru || `${t.ad.replace(/ \([^)]*\)/g, '')} nedir?`;
+const uzun = h1 + ' Çizimli anlatım';
+const title = uzun.length > 62 ? h1 : uzun;
+const liste = GENEL.filter((x) => x.g === t.g).sort((a, b) => a.ad.localeCompare(b.ad, 'tr'));
+const i = liste.findIndex((x) => x.id === id), once = liste[i - 1], sonra = liste[i + 1];
+const ld = [{ '@type': 'DefinedTerm', '@id': `${PUBLIC_SITE}${yol(id)}/#terim`, name: t.ad, description: t.tan, url: `${PUBLIC_SITE}${yol(id)}/`, inDefinedTermSet: `${PUBLIC_SITE}/sozluk/#set`, inLanguage: 'tr-TR' }, cizimLd(id)];
+const NOT: Record<string, string> = {
+  zemin: 'Buradaki ölçüler ön bilgi içindir. Uygulamada zemin etüdü raporu ve onaylı proje esas alınır.',
+  beton: 'Buradaki ölçüler ön bilgi içindir. Uygulamada onaylı proje ve şartname esas alınır.',
+  statik: 'Buradaki ölçüler ön bilgi içindir. Taşıyıcı sistemle ilgili karar statik proje ve inşaat mühendisiyle verilir.',
+  imar: 'Süre, oran ve belge koşulları mevzuatla değişebilir. İşlemden önce ilgili belediye ya da kurumdan güncel bilgiyi alın.',
+};
+const yan = [
+  { ad: 'Hesapla', link: tool ? [[tool.tr.name, `/araclar/${tool.slug}`]] : [] },
+  { ad: 'Excel şablonu', link: sab ? [[sab.tr[0], `/sablonlar/${t.s}`]] : [] },
+  { ad: 'İlgili yazı', link: post ? [[post.data.title, `/yazilar/${t.post}`]] : [] },
+  { ad: 'Birlikte okunanlar', link: t.b.map((x) => [adi(x), yol(x)]) },
+] as { ad: string; link: [string, string][] }[];
+---
+<Detay lang="tr" title={title} description={t.tan} h1={hece(h1, 'tr')} lede={t.tan}
+  crumbs={[['Sözlük', '/sozluk'], [g.tr, `/sozluk#${g.id}`], [t.ad]]}
+  meta={[['Pafta', `G-${101 + GENEL.indexOf(t)}`], ['Tür', 'Terim'], ['Bölüm', g.tr], ['Ölçek', 'Ölçeksiz']]}
+  faq={t.f} ld={ld} yan={yan} image={`/sozluk/${id}.png`}>
+  <Cizim id={id} />
+  <h2>Bilmeniz gerekenler</h2>
+  <p>{t.u}</p>
+  {t.o && <p class="dt-orn"><b>Örnek</b>{t.o}</p>}
+  {t.tab && <><h2>{t.tab.ad}</h2><div class="dt-tw"><table><thead><tr>{t.tab.bas.map((x) => <th scope="col">{x}</th>)}</tr></thead><tbody>{t.tab.sat.map(([a, ...r]) => <tr><th scope="row">{a}</th>{r.map((x) => <td>{x}</td>)}</tr>)}</tbody></table></div></>}
+  <h2>Adım adım</h2>
+  <ol>{t.n.map((x) => <li>{x}</li>)}</ol>
+  <p class="dt-puf"><b>Şantiyeden püf noktası</b>{t.p}</p>
+  <p class="dt-hata"><b>Sık yapılan hata</b>{t.h}</p>
+  {NOT[t.g] && <p class="dt-not">{NOT[t.g]}</p>}
+  <nav class="dt-nav" slot="son" aria-label="Bölümdeki terimler">
+    {once ? <a class="link" href={yol(once.id)} rel="prev">← {once.ad}</a> : <a class="link" href={`/sozluk#${g.id}`}>← {g.tr}</a>}
+    {sonra ? <a class="link" href={yol(sonra.id)} rel="next">{sonra.ad} →</a> : <a class="link" href="/sozluk">Tüm terimler →</a>}
+  </nav>
+</Detay>

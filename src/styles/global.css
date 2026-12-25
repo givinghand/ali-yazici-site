@@ -966,6 +966,8 @@ html[dir=rtl] .sn-rail { direction: ltr }
 @media (min-width: 901px) {
   .nav .dd-car { display: block }
   .nav .dd { display: block; position: absolute; top: calc(100% + 10px); left: 50%; width: 360px; margin-left: -180px; padding: 16px 14px 12px; background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 16px; box-shadow: 0 30px 60px -24px rgba(0, 0, 0, .45); opacity: 0; transform: translateY(-8px); pointer-events: none; visibility: hidden; transition: opacity .2s, transform .3s var(--ease), visibility 0s .3s; z-index: 60 }
+  .nav .dd.genis { width: 540px; margin-left: -300px }
+  .nav .dd.genis .dd-l { grid-template-columns: 1fr 1fr }
   .nav .dd::before { content: ''; position: absolute; inset: -12px 0 auto; height: 12px }
   .nav .has-dd:is(:hover, :focus-within) .dd { opacity: 1; transform: none; pointer-events: auto; visibility: visible; transition: opacity .2s, transform .3s var(--ease), visibility 0s }
   .nav .has-dd:is(:hover, :focus-within) .dd-car { transform: rotate(180deg) }

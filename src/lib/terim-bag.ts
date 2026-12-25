@@ -1,5 +1,5 @@
 // Yazılarda geçen sözlük terimlerinin ilk geçişini terim sayfasına bağlar (PostPage.astro).
-// Bir yazıda en çok 8 terim; başlık, bağlantı, tablo, kod ve kaynakça içindeki geçişler atlanır.
+// Bir yazıda en çok 10 terim; başlık, bağlantı, tablo, kod ve kaynakça içindeki geçişler atlanır.
 import { TERIM_EN } from '../data/adresler';
 // Aranan yazımlar. TR'de sona ek gelebilir (metraj → metrajı); tam: true ise yalnız bu yazım ya da kesmeli ek
 const TR_AD = {
@@ -9,6 +9,7 @@ const TR_AD = {
   'is-programi': 'iş program', wbs: '=WBS', 'kritik-yol': 'kritik yol', 's-egrisi': '=S-eğrisi', 'nakit-akisi': 'nakit akış', evm: 'kazanılmış değer', 'cpi-spi': '=CPI', 'look-ahead': 'detay plan', bolluk: '=bolluk',
   'teknik-ofis': 'teknik ofis', rfi: '=RFI', cde: 'ortak veri ortam', mobilizasyon: 'mobilizasyon', 'santiye-sefi': 'şantiye şefi', 'gunluk-rapor': 'günlük rapor', paspayi: 'paspay', 'dokum-onayi': 'döküm onay', 'soguk-derz': 'soğuk derz', 'as-built': '=as-built', 'imalat-projesi': 'imalat proje',
   'stacker-crane': 'istif makine', 'raf-tasiyicili': 'raf taşıyıcılı', 'selektif-raf': 'selektif', 'en-15512': '=EN 15512', 'fem-9851': '=FEM 9.851',
+  'beton-dokumu': 'beton dökümü', 'yapi-ruhsati': 'yapı ruhsat', 'yapi-denetim': 'yapı denetim', 'zemin-etudu': 'zemin etüd', 'kule-vinc': 'kule vinç', etriye: 'etriye', minha: '=minha', 'adam-saat': 'adam-saat', eskalasyon: 'eskalasyon', 'hazir-beton': 'hazır beton', 'perde-beton': 'perde beton', 'radye-temel': 'radye temel', 'kalip-sokme-suresi': 'kalıp sökme', vibrator: 'vibratör', hafriyat: 'hafriyat', mantolama: 'mantolama', 'uygulama-ve-kesin-proje': 'uygulama projesi', 'celik-hasir': 'çelik hasır', 'bindirme-boyu': 'bindirme boyu', 'beton-sinifi': 'beton sınıf',
 };
 const EN_AD = {
   boq: 'bill of quantities', 'birim-fiyat-sozlesme': 'unit price contract', 'goturu-bedel': 'lump sum', fidic: 'FIDIC', jv: 'joint venture', teminat: 'performance security', 'ara-yuz': 'interface matrix', 'sure-uzatimi': 'extension of time', metraj: 'take-off', 'birim-fiyat-analizi': 'unit rate analysis', 'deger-muhendisligi': 'value engineering', 'ek-is': 'variation', '5d-bim': '5D BIM',
@@ -35,7 +36,7 @@ export function terimBag(html: string, slug: string, en: boolean) {
     if (etiket) { if (ATLA.has(etiket.toLowerCase())) atla += kapa ? -1 : 1; return parca; }
     if (atla || (son >= 0 && yer > son)) return parca;
     let cikti = '', kuyruk = parca;
-    while (sayi < 8) {
+    while (sayi < 10) {
       let ilk: { t: (typeof kalan)[number]; m: RegExpExecArray } | null = null;
       for (const t of kalan) { const m = t.re.exec(kuyruk); if (m && (!ilk || m.index < ilk.m.index)) ilk = { t, m }; }
       if (!ilk) break;

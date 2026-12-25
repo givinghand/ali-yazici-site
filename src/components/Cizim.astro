@@ -1,0 +1,8 @@
+---
+// Sözlük çizimi: public/sozluk/<terim>.svg, dokununca büyür (scripts/sozluk/uret.mjs üretir)
+import CIZIM from '../data/sozluk-cizim.json';
+interface Props { id: string }
+const { id } = Astro.props;
+const alt = (CIZIM as Record<string, string>)[id];
+---
+<figure class="sema dt-ciz"><a class="sema-a" href={`/sozluk/${id}.svg`} data-buyut data-w="800" data-h="500" aria-haspopup="dialog"><img src={`/sozluk/${id}.svg`} width="800" height="500" alt={alt} decoding="async" /><span class="byt-et">Büyüt</span></a></figure>

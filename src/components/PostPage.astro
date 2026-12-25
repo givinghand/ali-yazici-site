@@ -73,7 +73,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
     <footer class="article" style="margin-top:56px">
       {d.tags.length > 0 && <ul class="chips">{d.tags.map((g: string) => <li>#{g}</li>)}</ul>}
       <Author lang={lang} />
-      <p class="pguide"><a class="link" href={tr ? '/rehber' : '/en/guide'}>{T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide')}</a> · <a class="link" href={tr ? '/sozluk' : '/en/glossary'}>{T('İnşaat yönetimi sözlüğü', 'Construction management glossary')}</a></p>
+      <p class="pguide"><a class="link" href={tr ? '/rehber' : '/en/guide'}>{T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide')}</a> · <a class="link" href={tr ? '/sozluk' : '/en/glossary'}>{T('İnşaat sözlüğü', 'Construction management glossary')}</a></p>
       {related.length > 0 && (
         <section class="related">
           <p class="kicker">{T('İlgili yazılar', 'Related posts')}</p>

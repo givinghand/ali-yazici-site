@@ -2,6 +2,7 @@ import { getCollection } from 'astro:content';
 import { cv, PUBLIC_SITE, slugify } from '../data/site';
 import { tools } from '../data/tools';
 import { TERMS } from '../data/sozluk';
+import { GENEL } from '../data/genel';
 import { SABLONLAR } from '../data/sablonlar';
 import { TERIM_EN, SABLON_EN } from '../data/adresler';
 import { enSlug } from '../data/enslugs';
@@ -35,7 +36,7 @@ export async function GET() {
     line('Site manager and technical office guide', U('/en/guide'), 'All posts, tools and terms ordered the way construction work happens, from tender to final account.'),
     line('Construction management glossary', U('/en/glossary'), `Short definitions of ${TERMS.length} terms: progress payments, take-off, escalation, critical path, earned value, AS/RS and more.`),
     line('Şantiye yöneticisi ve teknik ofis rehberi (TR)', U('/rehber'), 'İhaleden kesin hesaba, işin akışına göre yazılar, araçlar ve terimler.'),
-    line('İnşaat yönetimi sözlüğü (TR)', U('/sozluk'), `${TERMS.length} terimin kısa tanımı.`),
+    line('İnşaat sözlüğü (TR)', U('/sozluk'), `${TERMS.length + GENEL.length} inşaat terimi: tanım, çizim, örnek ve şantiye püf noktası.`),
     '', '## Free Excel templates', '',
     ...SABLONLAR.map((t) => line(t.en[0] + ' (.xlsx)', U(`/en/templates/${SABLON_EN[t.file.replace('.xlsx', '')]}`), t.en[1])),
     line('All templates', U('/en/templates'), 'Free bilingual (Turkish/English) Excel templates with formulas.'),
@@ -50,6 +51,7 @@ export async function GET() {
     ...TERMS.map((t) => line(t.en[0], U(`/en/glossary/${TERIM_EN[t.id]}`), t.en[1])),
     '', '## Sözlük (Türkçe)', '',
     ...TERMS.map((t) => line(t.tr[0], U(`/sozluk/${t.id}`), t.tr[1])),
+    ...GENEL.map((t) => line(t.ad, U(`/sozluk/${t.id}`), t.tan)),
     '', '## Posts (English)', '',
     ...en.map((p) => line(p.data.title, U(`/en/posts/${enSlug(p.id.slice(3))}`), p.data.answer || p.data.description)),
     '', '## Yazılar (Türkçe)', '',

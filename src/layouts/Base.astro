@@ -26,6 +26,7 @@ import { tools, toolText } from '../data/tools';
 import { enSlug } from '../data/enslugs';
 import { SABLONLAR } from '../data/sablonlar';
 import { GROUPS, TERMS } from '../data/sozluk';
+import { GENEL, GENEL_GRUP } from '../data/genel';
 import { SABLON_EN } from '../data/adresler';
 import { semaTarih } from '../lib/tarih';
 
@@ -76,7 +77,7 @@ const ddPosts = (await getCollection('yazilar', (p) => !p.data.draft && (lang ==
 // Şablon ve sözlük sayfaları TR ve EN'dir; öbür dillerin menüsünde İngilizce adlar görünür
 const kd = lang === 'tr' ? 'tr' : 'en';
 const ddSablon = SABLONLAR.slice(0, 6).map((x) => { const a = x.file.replace('.xlsx', ''); return { h: lang === 'tr' ? `/sablonlar/${a}` : `/en/templates/${SABLON_EN[a]}`, n: x[kd][0] }; });
-const ddSozluk = GROUPS.map((g) => ({ h: `${href('/sozluk', lang)}#${g.id}`, n: g[kd], g: String(TERMS.filter((t) => t.g === g.id).length) }));
+const ddSozluk = [...(lang === 'tr' ? GENEL_GRUP.map((g) => ({ h: `/sozluk#${g.id}`, n: g.tr, g: String(GENEL.filter((t) => t.g === g.id).length) })) : []), ...GROUPS.map((g) => ({ h: `${href('/sozluk', lang)}#${g.id}`, n: g[kd], g: String(TERMS.filter((t) => t.g === g.id).length) }))];
 const dfmt = new Intl.DateTimeFormat(info.locale, { day: 'numeric', month: 'short', year: 'numeric' });
 const cur = (k: string) => (k === hm ? path === k : path === k || path.startsWith(k + '/'));
 // Sayfanın dil karşılıkları (alt verilmişse TR/EN eşi odur)
@@ -194,7 +195,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
               </div>
             )}
             {dd === 'sozluk' && (
-              <div class="dd" id="alt-sozluk">
+              <div class:list={['dd', ddSozluk.length > 8 && 'genis']} id="alt-sozluk">
                 <p class="dd-k">{T('Sözlük', 'Glossary')}</p>
                 <div class="dd-l">{ddSozluk.map((x) => <a href={x.h}><span dir="auto">{x.n}</span><small>{x.g}</small></a>)}</div>
                 <p class="dd-f"><a href={h}>{T('Tüm terimler', 'All terms')} →</a></p>

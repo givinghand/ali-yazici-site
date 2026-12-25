@@ -1233,7 +1233,11 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
       if (BT) {
         outs('bLo')[0].textContent = shortE(BT.dusuk); outs('bHi')[0].textContent = shortE(BT.yuksek);
         const a = BT.aralik;
-        outs('bSin')[0].textContent = Tr(`AACE ${BT.sinif}. sınıf tahmin (beklenen aralık %${-a[1]}…${-a[0]} aşağı, %${a[2]}…${a[3]} yukarı). Bant, varsayım fiyatlarının düşük ve yüksek kartlarıyla hesaplanır; teklif aldıkça daralır.`, E`AACE class ${BT.sinif} estimate (expected range −${-a[1]}…${-a[0]}% / +${a[2]}…${a[3]}%). The band uses the low and high cards of assumed prices and narrows as quotes come in.`);
+        const gAd = (g: string) => { const r: any = (GRUPLAR as any[]).find((x) => x[0] === g); const l = document.documentElement.lang || 'tr', t = Tr(r?.[1] ?? g, r?.[2] ?? g); return ['tr', 'en'].includes(l) ? t.toLocaleLowerCase(l) : t; };
+        const yz = (v: number) => Math.round(Math.abs(v));
+        const et = (BT.etken || []).filter((x: any) => x.pay >= 0.05);
+        const etTr = et.map((x: any) => Tr(`${gAd(x.g)} (maliyetteki payı %${yz(x.pay * 100)})`, E`${gAd(x.g)} (${yz(x.pay * 100)}% of cost)`)).join(Tr(' ve ', ' and ')), etEn = etTr;
+        outs('bSin')[0].textContent = Tr(`Hesaplanan bant −%${yz(BT.alt)} / +%${yz(BT.ust)}; bu, AACE 56R-08 (bina ve genel inşaat) sınıf ${BT.sinif} aralığına denk gelir (−%${-a[1]}…${-a[0]} / +%${a[2]}…${a[3]}). Bant yalnız fiyat belirsizliğini gösterir: varsayım fiyatları düşük ve yüksek kartlarıyla oynatılır, teklif ve fatura girildikçe daralır.`, E`Calculated band −${yz(BT.alt)}% / +${yz(BT.ust)}%, within the AACE 56R-08 (building and general construction) class ${BT.sinif} range (−${-a[1]}…${-a[0]}% / +${a[2]}…${a[3]}%). The band shows price uncertainty only: assumed prices are moved to their low and high cards, and it narrows as quotes and invoices are entered.`) + (et.length ? Tr(` Bandı en çok ${etTr} genişletiyor; önce bunlar için teklif alın.`, E` The widest contributors are ${etEn}; get quotes for these first.`) : '');
       }
       const KL = R.kilit, kel = $('#kilit');
       kel.hidden = R.hesaplanmadi && !R.anaEksik?.length;

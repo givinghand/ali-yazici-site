@@ -959,24 +959,30 @@ export function hesapla(S, X = null) {
     return u;
   }
 
-  // Düşük / baz / yüksek bant: varsayım fiyatlı kalem grup kartıyla, kaynaklı ±%12, doğrulanmış ±%5; yüzde kalemleri matrahıyla birlikte oynar
+  // Düşük / baz / yüksek bant: varsayım fiyatlı kalem grup kartıyla, kaynaklı ±%12, doğrulanmış ±%5; yüzde kalemleri matrahıyla birlikte oynar.
+  // Sınıf, hesaplanan bandın AACE 56R-08 (bina ve genel inşaat) aralıklarından hangisine sığdığına göre verilir.
   function bant() {
     if (!verili.length) return null;
     const kv = (id) => KABUL_MAP[id]?.deger;
     let lo = 0, hi = 0, baz = 0;
+    const gk = {}; // grup başına bant genişliği ve tutar (yalnız varsayım fiyatlı kalemler)
     for (const x of verili) {
       if (x.r.oran) continue;
-      const [a, b] = x.durum === D ? [1 - kv('B.D'), 1 + kv('B.D')] : x.durum === K ? [1 - kv('B.K'), 1 + kv('B.K')] : [kv(`B.${x.r.disGrup || x.grup}.alt`) ?? 0.8, kv(`B.${x.r.disGrup || x.grup}.ust`) ?? 1.3];
+      const g = x.r.disGrup || x.grup;
+      const [a, b] = x.durum === D ? [1 - kv('B.D'), 1 + kv('B.D')] : x.durum === K ? [1 - kv('B.K'), 1 + kv('B.K')] : [kv(`B.${g}.alt`) ?? 0.8, kv(`B.${g}.ust`) ?? 1.3];
       lo += x.tutar * a; hi += x.tutar * b; baz += x.tutar;
+      if (x.durum === KB) { const o = (gk[g] ||= { g, tutar: 0, gen: 0 }); o.tutar += x.tutar; o.gen += x.tutar * (b - a); }
     }
     const oranli = sumOf(verili.filter((x) => x.r.oran).map((x) => x.tutar));
     const k = baz ? [lo / baz, hi / baz] : [1, 1];
     const dusuk = lo + oranli * k[0], yuksek = hi + oranli * k[1];
-    // AACE 18R-97 sınıfı: yerleşim türetildiyse ve varsayım payı yüksekse sınıf 5
     const kb = sumOf(verili.filter((x) => x.durum === KB).map((x) => x.tutar)) / (maliyet || 1);
-    const turetildi = ['koridor', 'L', 'W', 'tonaj'].some((k2) => k2 in turP);
-    const sinif = turetildi || kb > 0.5 ? 5 : kb > 0.2 ? 4 : 3;
-    return { dusuk, yuksek, sinif, varsayimPay: kb, aralik: { 5: [-30, -20, 30, 50], 4: [-20, -10, 20, 30], 3: [-15, -5, 10, 20] }[sinif] };
+    const ARALIK = { 5: [-30, -20, 30, 50], 4: [-20, -10, 20, 30], 3: [-15, -5, 10, 20], 2: [-10, -5, 5, 15] };
+    const alt = maliyet ? (dusuk / maliyet - 1) * 100 : 0, ust = maliyet ? (yuksek / maliyet - 1) * 100 : 0;
+    const sinif = [2, 3, 4].find((c) => alt >= ARALIK[c][0] - 1e-9 && ust <= ARALIK[c][3] + 1e-9) ?? 5;
+    // Bandı en çok genişleten varsayım fiyatlı gruplar: teklif önce bunlara alınmalı
+    const etken = Object.values(gk).sort((a2, b2) => b2.gen - a2.gen).slice(0, 2).map((o) => ({ g: o.g, pay: o.tutar / (maliyet || 1) }));
+    return { dusuk, yuksek, alt, ust, sinif, varsayimPay: kb, aralik: ARALIK[sinif], etken };
   }
   // Sağ paneldeki maliyet kırılımı: her satır kalem kodlarının toplamı, miktar sürücüsü ve ortalama birim fiyatla
   function kirilim() {

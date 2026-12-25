@@ -161,6 +161,9 @@ test('D09 tonaj ve ayak kontrolü: olağandan çok sapan girdi uyarılır, yerin
 });test('D10 bant ve kırılım: düşük ≤ baz ≤ yüksek, kırılım toplamı = toplam', () => {
   const R = hesapla(durum(), X);
   assert.ok(R.bant.dusuk < R.toplam.maliyet.eur && R.toplam.maliyet.eur < R.bant.yuksek); assert.equal(R.bant.sinif, 5);
+  assert.deepEqual(R.bant.etken.map((x) => x.g), ['ST', 'MK']); // bandı en çok çelik ve istif makinesi fiyatı genişletir
+  const Q = durum(); for (const x of R.satirlar) if (['ST', 'MK'].includes(x.grup) && x.aktif && !x.r.oran && x.durum === 'KABUL') Object.assign(Q.satir[x.kod], { bf: x.bf, pb: x.pb, kay: 'Tedarikçi teklifi', tar: '2026-12-21' });
+  const RQ = hesapla(Q, X); assert.equal(RQ.bant.sinif, 3); assert.ok(RQ.bant.alt >= -15 && RQ.bant.ust <= 20); // iki teklifle ±%15–20
   yakin(R.kirilim.reduce((a, x) => a + (x.tutar || 0), 0), R.toplam.maliyet.eur, 1e-6);
   const srm = R.kirilim.find((x) => x.id === 'srm'); yakin(srm.miktar * srm.birimFiyat, srm.tutar, 1e-6);
 });

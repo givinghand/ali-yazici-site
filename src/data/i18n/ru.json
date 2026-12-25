@@ -4093,7 +4093,11 @@
   "same as the pallet type": "как у паллетного типа",
   "slightly above pallet type": "чуть больше, чем у паллетного",
   "tote, carton": "лоток, коробка",
-  "tray": "поддон"
+  "tray": "поддон",
+  "Calculated band −{0}% / +{1}%, within the AACE 56R-08 (building and general construction) class {2} range (−{3}…{4}% / +{5}…{6}%). The band shows price uncertainty only: assumed prices are moved to their low and high cards, and it narrows as quotes and invoices are entered.": "Расчётный диапазон −{0} % / +{1} %, в пределах класса {2} по AACE 56R-08 (здания и общее строительство; −{3}…{4} % / +{5}…{6} %). Диапазон отражает только ценовую неопределённость: принятые цены сдвигаются к низким и высоким значениям; он сужается по мере ввода предложений и счетов.",
+  " The widest contributors are {0}; get quotes for these first.": " Сильнее всего его расширяют {0}; сначала запросите предложения по ним.",
+  "{0} ({1}% of cost)": "{0} ({1} % затрат)",
+  " and ": " и "
  },
  "cv": {
   "title": [

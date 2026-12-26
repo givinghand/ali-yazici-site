@@ -4,13 +4,14 @@ seo: "FAT y SAT: ¿qué pruebas hay que repetir?"
 description: "Decida cuándo sigue valiendo en obra un resultado de fábrica según número de serie, versión de software, carga e interfaz."
 answer: "Un punto que superó la prueba de aceptación en fábrica (FAT) sigue cerrado si la condición probada no ha cambiado en obra. Si cambió el número de serie, la versión de software, la carga o la interfaz, en la prueba en obra (SAT) solo se repite la parte afectada. Los puntos que no se pudieron probar en fábrica están en la lista SAT desde el principio."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, FAT, SAT, prueba de aceptación, almacén automático, transelevador, versión de software]
 ---
 
 Un control de gálibo de palés se superó en fábrica. Después se cambió en obra el transportador de entrada. ¿Qué parte de la prueba sigue valiendo?
 
-No toda, pero tampoco ninguna. Vaya fila por fila: ¿qué se probó en fábrica y qué ha cambiado en obra? Los equipos, versiones y medidas de abajo son un ejemplo.
+No toda, pero tampoco ninguna. Vaya fila por fila: ¿qué se probó en fábrica y qué ha cambiado en obra? Los equipos, versiones y medidas de abajo son un ejemplo. Probó el coche en el concesionario y luego cambió los neumáticos. No hace falta volver a probar el motor, pero el freno sí conviene.
 
 ## Qué miden FAT y SAT
 
@@ -22,7 +23,7 @@ No toda, pero tampoco ninguna. Vaya fila por fila: ¿qué se probó en fábrica 
 | Software | La versión de ese día | La versión instalada en obra |
 | Resultado | Autorización de envío | Prueba para el expediente de recepción |
 
-Un acta FAT acorta el SAT; no lo sustituye. Para acortarlo debe decir qué se probó y en qué condiciones. Un formulario que solo pone «apto» no ayuda en obra.
+Un acta FAT acorta el SAT; no lo sustituye. Para acortarlo debe decir qué se probó y en qué condiciones. Un formulario que solo pone «apto» no ayuda en obra. Una hoja que solo dice «superado» es como un informe médico que solo dice «bien». Bien, pero ¿qué?
 
 ## 4 preguntas de cambio
 
@@ -33,7 +34,7 @@ Para cada punto cerrado en fábrica, pregunte en obra:
 3. **¿La misma carga?** ¿Coinciden tipo de palé, altura de carga y peso con la prueba de fábrica?
 4. **¿La misma interfaz?** ¿Ha cambiado el equipo anterior o posterior, el nivel, la velocidad o la lista de señales?
 
-Si las 4 respuestas son «igual», el punto sigue cerrado. Si una es «ha cambiado», anote a qué medición afecta.
+Si las 4 respuestas son «igual», el punto sigue cerrado. Si una es «ha cambiado», anote a qué medición afecta. Si cambia un ingrediente no se reinventa la receta: se prueba la parte a la que afecta.
 
 ## Ejemplo: control de gálibo
 
@@ -77,7 +78,7 @@ Este expediente forma parte de las pruebas para la recepción provisional. La co
 No. Busque en la nota de versión las funciones que cambiaron y repita las pruebas que las usan. Si no hay nota, pídala al fabricante; no se puede acotar el alcance de una versión cuyos cambios se desconocen.
 
 **¿Basta un SAT si no se hizo FAT?**
-Puede bastar, pero tarda más y los defectos se corrigen en obra. Una pieza que en fábrica se cambia en un día puede convertirse en una espera de envío. Prevea ese tiempo en el plan SAT.
+Puede bastar, pero tarda más y los defectos se corrigen en obra. Una pieza que en fábrica se cambia en un día puede convertirse en una espera de envío. Prevea ese tiempo en el plan SAT. Es el traje de boda que se prueba por primera vez el día de la boda: si aprieta, el sastre está cerrado.
 
 **¿Quién cierra un punto que falló en obra?**
 La empresa que reparó lo comunica como «corregido»; lo firma la persona autorizada que presenció la repetición. Mantenga los 2 pasos separados en la lista.

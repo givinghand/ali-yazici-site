@@ -4,7 +4,7 @@ seo: "Hakediş nedir, nasıl hesaplanır?"
 description: "Birikimli ölçülerden aylık brüt imalat tutarını bulun. Kesintiler ve vergilerle net hakediş hesabını örnek tabloda izleyin."
 answer: "Hakediş, belirli bir tarihe kadar yapılan işin miktarını ve karşılığını gösteren hesaptır. Birikimli hazırlanır: işin başından bugüne kadarki tutardan önceki dönemlerin toplam tutarı düşülür, kalan bu dönemin brüt tutarıdır. Teminat, avans ve vergi gibi kesintilerle ödenecek net tutara geçilir. Teknik ofis hazırlar, kontrol mühendisi inceler, işveren onaylar."
 date: 2026-01-23
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [hakediş, teknik-ofis, metraj, temel-bilgi, taşeron]
 ---
@@ -15,7 +15,7 @@ Geçen ay sonuna kadar 80 m³, bu ay sonuna kadar 110 m³ beton ölçüldüyse a
 
 ## Hakediş neden var?
 
-Bir bina yapmak aylar, bazen yıllar sürer. Yüklenici (müteahhit) bedeli en sonda alsaydı işçi, malzeme ve makine giderini bu süre boyunca kendisi finanse ederdi. Bu yüzden iş **parça parça ölçülür ve parça parça ödenir.** Genellikle her ay, o güne kadar yapılan iş ölçülür ve karşılığı ödenir. Bu ödeme belgesine hakediş denir.
+Bir bina yapmak aylar, bazen yıllar sürer. Yüklenici (müteahhit) bedeli en sonda alsaydı işçi, malzeme ve makine giderini bu süre boyunca kendisi finanse ederdi. Bu yüzden iş **parça parça ölçülür ve parça parça ödenir.** Genellikle her ay, o güne kadar yapılan iş ölçülür ve karşılığı ödenir. Bu ödeme belgesine hakediş denir. Berbere aylık değil, tıraş oldukça ödersiniz ya; hakediş de odur, yalnız önce kaç tel kesildiğini 2 taraf birlikte sayar.
 
 ## Kim hazırlar, kim onaylar?
 
@@ -31,7 +31,7 @@ Yabancı ortaklı işlerde başvuru, onay ve ödeme ayrı sözcüklerle anlatıl
 
 Her dönem, işin başından o güne kadar yapılan toplam miktar ölçülür ve birim fiyatla çarpılır. Bu birikimli (kümülatif) tutardan önceki dönemlerin toplam tutarı düşülür; kalan, bu dönemin hakedişidir.
 
-Böylece önceki aylarda hesaplanan imalatı 2. kez eklemeyiz ve eski bir ölçü hatası, toplam düzeltildiğinde kapanır.
+Böylece önceki aylarda hesaplanan imalatı 2. kez eklemeyiz ve eski bir ölçü hatası, toplam düzeltildiğinde kapanır. Elektrik sayacı da böyle çalışır: görevli bu ay ne yaktığınızı sormaz, son endeksten öncekini çıkarır. Geçen ay yanlış okuduysa bu ay kendiliğinden düzelir.
 
 ## Basit bir örnek
 
@@ -57,7 +57,7 @@ Mart ayını 3 satırda okuyalım:
 | Bu ay | 1.100 m² | 1.100.000 TL |
 | **Toplam** | **3.100 m²** | **3.100.000 TL** |
 
-Bu tutar **brüt** tutardır. Yükleniciye ödenecek **net** tutara ulaşmak için kesintiler yapılır.
+Bu tutar **brüt** tutardır. Yükleniciye ödenecek **net** tutara ulaşmak için kesintiler yapılır. Maaş bordrosuna benzer: üstte yazan rakamla sevinir, altta yazanla yaşarsınız.
 
 ## Kesintiler: brütten nete
 
@@ -95,6 +95,8 @@ Hakedişin nasıl ölçüleceğini sözleşme türü belirler:
 
 - **Birim fiyat sözleşmesi:** Her kalemin birim fiyatı bellidir (m² duvar, m³ beton). Ne kadar yapılırsa o kadar ödenir. Yukarıdaki örnek budur.
 - **Götürü bedel (anahtar teslim) sözleşmesi:** Toplam fiyat bellidir. Hakediş, iş programındaki **yüzdelere** göre yapılır: "Kaba inşaat %40 tamamlandı" gibi.
+
+Birim fiyat taksimetredir, ne kadar yol giderseniz o kadar ödersiniz. Götürü bedel ise baştan konuşulmuş transfer ücretidir; trafik sıkışırsa bu kez şoför düşünür.
 
 Sözleşmede olmayan bir iş çıkarsa ne olur? O zaman yeni birim fiyat yapılması gerekir; bunu [ek iş ve yeni birim fiyat](/yazilar/ek-is-ve-yeni-birim-fiyat) yazısında anlattım.
 

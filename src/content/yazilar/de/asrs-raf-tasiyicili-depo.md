@@ -4,11 +4,12 @@ seo: "Was ist ein AS/RS-Lager in Silobauweise (rack-clad)?"
 description: "Bei der Silobauweise ruhen Dach und Fassade auf dem Regal. Erdbebenlinien, Verbände, Riegel und Anker in 3D, im Vergleich mit den anderen AS/RS-Typen."
 answer: "Bei der Silobauweise (rack-clad) trägt das Regal sowohl die Paletten als auch das Gebäude: Dachbinder und Fassade sind direkt an den Regalstützen befestigt. Ein eigenes Hallentragwerk entfällt, dafür nimmt das Regal auch Schnee, Wind und Erdbeben auf. Stahltonnage, Erdbebenverbindungen und Anker werden damit zu den wichtigsten Eingaben des Budgets."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, Silobauweise, Stahlbau, Erdbeben, Lager]
 ---
 
-Beim üblichen Lager kommt zuerst das Gebäude, dann das Regal. Hier ist es umgekehrt: Das Regal wächst in die Höhe, Dach und Fassade werden daran befestigt. Aus 2 Tragwerken wird eines. Dieser Beitrag zeigt, was dieses Tragwerk trägt und wie man es im Vorentwurf zählt.
+Beim üblichen Lager kommt zuerst das Gebäude, dann das Regal. Hier ist es umgekehrt: Das Regal wächst in die Höhe, Dach und Fassade werden daran befestigt. Aus 2 Tragwerken wird eines. Dieser Beitrag zeigt, was dieses Tragwerk trägt und wie man es im Vorentwurf zählt. Als würden Sie nicht das Bücherregal ins Zimmer stellen, sondern das Zimmer um das Bücherregal bauen.
 
 ## Was trägt das Regal?
 
@@ -30,7 +31,7 @@ Die Anordnung der Paletten ist dieselbe wie im [Lager mit Regalbediengerät](/de
 4. Fassadenriegel und Dachbinder werden am Regal befestigt.
 5. Zuerst wird die Fassade verkleidet, dann das Dach.
 
-Bis die Verkleidung fertig ist, steht das Regal im Freien. Der Wind wirkt dann anders als am fertigen Gebäude; die Statik muss die Bauverbände vorgeben.
+Bis die Verkleidung fertig ist, steht das Regal im Freien. Der Wind wirkt dann anders als am fertigen Gebäude; die Statik muss die Bauverbände vorgeben. Wie ein halb geöffneter Schirm im Wind: Ganz zu oder ganz offen weiß man, was passiert. Heikel ist der Zustand dazwischen.
 
 ## Erdbebenlinien
 
@@ -38,7 +39,7 @@ Bis die Verkleidung fertig ist, steht das Regal im Freien. Der Wind wirkt dann a
 
 Weil das Gerät beide Seiten der Gasse bedient, gehören zu N Gassen 2N Regalreihen. Die beiden Randreihen stehen allein und sind auf der Wandseite an eine eigene Linie angeschlossen. Die Reihen dazwischen bilden Paare Rücken an Rücken, und jedes Paar teilt sich eine Linie. Das ergibt 2 + (N − 1), also **N + 1** Linien.
 
-Wie oft eine Linie ausgesteift wird, legt die Statik fest: an jeder Stütze oder an jeder zweiten, dritten oder fünften. Je größer der Abstand, desto weniger Verbindungen und Arbeit.
+Wie oft eine Linie ausgesteift wird, legt die Statik fest: an jeder Stütze oder an jeder zweiten, dritten oder fünften. Je größer der Abstand, desto weniger Verbindungen und Arbeit. In einer Menschenkette macht es einen Unterschied, ob jeder jedem die Hand gibt oder nur jeder Dritte, beim Aufwand und beim Halt. Dieses Maß legt die Statik fest, nicht das Augenmaß.
 
 ## Riegel und Verbände
 
@@ -53,7 +54,7 @@ Bei 30 m Höhe sind das 30 ÷ 5 = 6 Abschnitte: 12 Diagonalen und 6 Riegel in ei
 
 <div data-gorsel="asrs-ankraj"></div>
 
-Je Stütze werden **4 Anker** gezählt. Bohren, Verbundanker, Drehmomentprüfung und Vergussmörtel unter der Fußplatte sind getrennte Arbeiten, doch jede Menge beginnt bei der Zahl der Stützen. Ein Lager mit 2.448 Stützen braucht 9.792 Anker.
+Je Stütze werden **4 Anker** gezählt. Bohren, Verbundanker, Drehmomentprüfung und Vergussmörtel unter der Fußplatte sind getrennte Arbeiten, doch jede Menge beginnt bei der Zahl der Stützen. Ein Lager mit 2.448 Stützen braucht 9.792 Anker. Was an einem Fuß nach nichts aussieht, wird mal 2.448 zu Wochen.
 
 ## Unsere Annahmen
 
@@ -67,7 +68,7 @@ Diese Werte gelten für den Vorentwurf, solange Projektdaten fehlen. Liegen Stah
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Bringen Sie beide Budgets auf denselben Umfang. Fehlt beim Regal in der Halle das eigene Hallentragwerk, wirkt die Silobauweise teurer, als sie ist. Dach- und Fassadenverkleidung gibt es in beiden Fällen.
+Bringen Sie beide Budgets auf denselben Umfang. Fehlt beim Regal in der Halle das eigene Hallentragwerk, wirkt die Silobauweise teurer, als sie ist. Dach- und Fassadenverkleidung gibt es in beiden Fällen. Das wäre, als vergliche man die Miete einer möblierten mit der einer leeren Wohnung.
 
 ## Wann passt dieser Typ?
 

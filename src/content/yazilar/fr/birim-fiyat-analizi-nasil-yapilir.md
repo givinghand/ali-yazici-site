@@ -4,14 +4,14 @@ seo: "Faire une analyse de prix unitaire"
 description: "Que deviennent la main-d’œuvre et le prix unitaire quand le rendement passe de 16 m² à 12 m² par jour ? Le calcul pas à pas dans Excel."
 answer: "Une analyse de prix unitaire montre sur des lignes séparées la part des matériaux, de la main-d’œuvre et du matériel, puis ajoute frais généraux et marge. Dans l’exemple du carrelage, quand le rendement passe de 16 m² à 12 m² par jour, la main-d’œuvre passe de 356,25 TL à 475 TL et le prix unitaire de 1 159,92 TL à 1 312,81 TL."
 date: 2026-03-20
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [prix unitaire, analyse, appel d’offres, coût, bureau technique]
 ---
 
 Un prix unitaire dit ce que coûte une unité de travail mesurée. Le détail explique la part des matériaux, de la main-d’œuvre et du matériel. Si la même équipe fait moins de surface, la main-d’œuvre par unité augmente : dans l’exemple, le rendement baisse d’un quart et, à prix de matériaux égaux, le prix unitaire passe de 1 159,92 TL à **1 312,81 TL**.
 
-Dans les offres, les travaux supplémentaires et les négociations avec les sous-traitants, c’est cette **analyse de prix unitaire** qui soutient le prix.
+Dans les offres, les travaux supplémentaires et les négociations avec les sous-traitants, c’est cette **analyse de prix unitaire** qui soutient le prix. La carte ne montre que le prix. Le sous-détail vous fait entrer en cuisine : combien pour la viande, le cuisinier, le loyer, et ce qui reste au patron.
 
 ## Structure de l’analyse
 
@@ -25,11 +25,11 @@ Une analyse de prix unitaire comprend 3 groupes :
 
 ## Rendement et prix
 
-Comment le rendement d’une équipe agit-il sur le prix ? Les quantités de matériaux se mesurent sur les plans ; la main-d’œuvre repose sur un **rendement** supposé. Le nombre de mètres carrés de coffrage posés par jour change avec la hauteur d’étage, les répétitions, la météo et le matériel. Ajustez l’hypothèse avec les relevés journaliers du chantier.
+Comment le rendement d’une équipe agit-il sur le prix ? Les quantités de matériaux se mesurent sur les plans ; la main-d’œuvre repose sur un **rendement** supposé. Le nombre de mètres carrés de coffrage posés par jour change avec la hauteur d’étage, les répétitions, la météo et le matériel. Ajustez l’hypothèse avec les relevés journaliers du chantier. C’est aussi le chiffre le plus facile à arranger dans une offre. Le matériau, tout le monde l’achète au même endroit ; « mon équipe en fait 20 par jour » ne se vérifie que sur place, montre en main.
 
 ## Pertes et chutes
 
-Les pertes ont une cause différente pour chaque poste : pompe et coffrage pour le béton prêt à l’emploi, chutes et recouvrements pour l’acier, coupe et casse pour le carrelage. Au lieu d’un pourcentage général, écrivez pour chaque poste un taux et sa raison.
+Les pertes ont une cause différente pour chaque poste : pompe et coffrage pour le béton prêt à l’emploi, chutes et recouvrements pour l’acier, coupe et casse pour le carrelage. Au lieu d’un pourcentage général, écrivez pour chaque poste un taux et sa raison. On perd la peau en épluchant une pomme de terre, les bords du tissu en taillant une chemise. Les deux sont des pertes, mais pas au même pourcentage.
 
 ## Frais généraux et marge
 
@@ -57,7 +57,7 @@ Les chiffres sont des valeurs d’exemple pour montrer la méthode ; remplacez-
 
 Changez maintenant une hypothèse : si l’équipe pose **12 m²** par jour au lieu de 16, la main-d’œuvre monte à 475 TL et le prix unitaire à **1 312,81 TL**, soit environ **13 %** de plus. Dans la feuille « Analiz 1 » du modèle, ces 2 résultats sont en H41 (16 m²/jour) et G45 (12 m²/jour), et l’écart de **152,89 TL/m²** en H45.
 
-La première question sur l’offre d’un sous-traitant devrait donc être : « Combien de m² par jour avez-vous comptés, et sur quel chantier l’avez-vous mesuré ? »
+La première question sur l’offre d’un sous-traitant devrait donc être : « Combien de m² par jour avez-vous comptés, et sur quel chantier l’avez-vous mesuré ? » Si la réponse est un chiffre et un nom de chantier, votre interlocuteur connaît son métier. Si c’est « ne vous inquiétez pas, on y arrivera », le prix a été fait de la même façon.
 
 ### Le prix étape par étape
 
@@ -77,7 +77,7 @@ Pour 2 000 m² de carrelage, 152,89 × 2 000 représente **305 780 TL** de
 
 ### Marge sur quelle base ?
 
-Les 25 % du tableau sont une seule ligne appliquée au **coût direct** de 927,94 TL. Séparez-la en 2 et la base change : d’abord 15 % de frais généraux (139,19 TL), puis la marge par-dessus. La marge restante de 92,79 TL vaut environ 8,70 % de 1 067,13 TL, et le total est de nouveau 1 159,92 TL. Si vous arrondissez à 8,7 % et recalculez, vous obtenez 92,84 TL ; travaillez donc à partir du montant. On confond souvent ces 25 % avec une marge sur le prix de vente ; 231,98 TL représentent 20 % du prix de vente. Écrivez la base à côté du pourcentage dans votre offre.
+Les 25 % du tableau sont une seule ligne appliquée au **coût direct** de 927,94 TL. Séparez-la en 2 et la base change : d’abord 15 % de frais généraux (139,19 TL), puis la marge par-dessus. La marge restante de 92,79 TL vaut environ 8,70 % de 1 067,13 TL, et le total est de nouveau 1 159,92 TL. Si vous arrondissez à 8,7 % et recalculez, vous obtenez 92,84 TL ; travaillez donc à partir du montant. On confond souvent ces 25 % avec une marge sur le prix de vente ; 231,98 TL représentent 20 % du prix de vente. Écrivez la base à côté du pourcentage dans votre offre. Ajouter 25 % au-dessus et prendre 25 % dans le prix, ce n’est pas pareil, tout comme une hausse de 20 % n’efface pas une remise de 20 %.
 
 ### Modèle prêt à l’emploi
 

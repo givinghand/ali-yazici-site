@@ -4,13 +4,14 @@ seo: "Hakediş en anglais : application, certificate, payment"
 description: "Le mot turc hakediş couvre 3 étapes que l’anglais sépare : payment application, payment certificate et payment. Avec des modèles de messages."
 answer: "Non. Le dossier que le sous-traitant dépose est une payment application, le document qui fixe le montant à payer après vérification est un payment certificate, et l’argent qui arrive sur le compte est le payment. En turc, hakediş peut désigner les 3 ; décidez donc de quelle étape vous parlez avant de traduire, et employez le terme défini dans le contrat."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kariyer
 tags: [hakediş, anglais de chantier, payment application, payment certificate, RFI, e-mail, glossaire]
 ---
 
 Le sous-traitant a envoyé le dossier, la maîtrise d’œuvre a approuvé le montant et le client a payé. Le mot anglais est-il le même pour les 3 ?
 
-En turc, les 3 peuvent s’appeler « hakediş » : le hakediş a été remis, approuvé, payé. La correspondance anglaise a un nom pour chaque étape. Un mauvais mot peut faire passer pour approuvé un montant qui ne l’est pas. Les messages ci-dessous sont des exemples.
+En turc, les 3 peuvent s’appeler « hakediş » : le hakediş a été remis, approuvé, payé. La correspondance anglaise a un nom pour chaque étape. Un mauvais mot peut faire passer pour approuvé un montant qui ne l’est pas. Les messages ci-dessous sont des exemples. Pensez à un colis : « expédié », « en agence » et « entre mes mains » parlent de la même boîte, mais un seul des 3 permet de l’ouvrir.
 
 ## 3 étapes, 3 mots
 
@@ -24,7 +25,7 @@ En turc, les 3 peuvent s’appeler « hakediş » : le hakediş a été remis
 
 ## D’abord le contrat
 
-Le même document ne porte pas le même nom dans tous les contrats. Dans certains, la demande de l’entreprise est un « statement » ; dans d’autres, une « application for payment » ou une « invoice ». L’approbation peut être un « interim payment certificate » (IPC). Ouvrez la clause des définitions, reprenez tel quel le terme à majuscules et ne passez pas à un synonyme dans les e-mails.
+Le même document ne porte pas le même nom dans tous les contrats. Dans certains, la demande de l’entreprise est un « statement » ; dans d’autres, une « application for payment » ou une « invoice ». L’approbation peut être un « interim payment certificate » (IPC). Ouvrez la clause des définitions, reprenez tel quel le terme à majuscules et ne passez pas à un synonyme dans les e-mails. Chez vous, appelez cet ustensile comme vous voulez ; si le contrat dit « Opener », c’est désormais un Opener.
 
 ## E-mail 1 : la demande
 
@@ -48,7 +49,7 @@ Le même document ne porte pas le même nom dans tous les contrats. Dans certain
 >
 > Bonjour, nous avons vérifié la situation n° 5. Le montant approuvé est de 940 000 TL. 60 000 TL d’enduit au plâtre restent en attente jusqu’à réception de l’attachement signé. Le certificat est joint.
 
-Citez ensemble le numéro du certificat et celui de la demande. « On hold » signifie que le montant n’est pas refusé et attend un document ; pour un poste refusé, écrivez « not certified » et donnez la raison.
+Citez ensemble le numéro du certificat et celui de la demande. « On hold » signifie que le montant n’est pas refusé et attend un document ; pour un poste refusé, écrivez « not certified » et donnez la raison. L’un veut dire « pas encore », l’autre « non » ; pour un paiement, la différence compte autant que pour une demande en mariage.
 
 ## E-mail 3 : le paiement
 
@@ -60,7 +61,7 @@ Citez ensemble le numéro du certificat et celui de la demande. « On hold » 
 >
 > Bonjour, nous avons reçu aujourd’hui 600 000 TL sur les 940 000 TL du certificat n° 5. Pouvez-vous nous indiquer la date de paiement des 340 000 TL restants ?
 
-« Against » montre à quel document se rapporte le paiement. Sans lui, « we received the payment » après un versement partiel peut se lire comme un paiement complet. Pour suivre les dates, voyez [de l’approbation à l’encaissement](/fr/posts/approved-payment-to-cash).
+« Against » montre à quel document se rapporte le paiement. Sans lui, « we received the payment » après un versement partiel peut se lire comme un paiement complet. Pour suivre les dates, voyez [de l’approbation à l’encaissement](/fr/posts/approved-payment-to-cash). C’est la même histoire quand un ami vous rend 600 sur les 1 000 qu’il vous doit et que vous répondez « c’est bon, bien reçu ».
 
 ## Même distinction pour les plans
 

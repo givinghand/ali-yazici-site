@@ -4,7 +4,7 @@ seo: "Was ist eine Abschlagsrechnung (hakediş)?"
 description: "Bestimmen Sie den Bruttowert des Monats aus kumulierten Mengen und folgen Sie Abzügen und Steuern bis zur Nettozahlung im Beispiel."
 answer: "Eine Abschlagsrechnung (türkisch hakediş) zeigt Menge und Wert der bis zu einem Tag erledigten Arbeit. Sie ist kumuliert: Vom Wert bis heute wird die Summe der früheren Zeiträume abgezogen, der Rest ist der Bruttobetrag dieses Zeitraums. Sicherheitseinbehalt, Verrechnung der Vorauszahlung und Steuern führen zur Nettozahlung. Das technische Büro erstellt sie, die Bauüberwachung prüft sie, der Auftraggeber gibt sie frei."
 date: 2026-01-23
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [Abschlagsrechnung, technisches Büro, Mengen, Grundlagen, Nachunternehmer]
 ---
@@ -15,7 +15,7 @@ Das türkische Wort ist **hakediş**. Je nach Stufe kann hakediş den Antrag auf
 
 ## Wozu Abschlagsrechnungen?
 
-Ein Bau dauert Monate, manchmal Jahre. Würde der Auftragnehmer erst am Ende bezahlt, müsste er Lohn, Material und Gerät die ganze Zeit vorfinanzieren. Deshalb wird die Arbeit **in Teilen gemessen und in Teilen bezahlt**, meist monatlich: Die bis heute erledigte Arbeit wird gemessen und bezahlt. Dieses Zahlungsdokument ist der hakediş.
+Ein Bau dauert Monate, manchmal Jahre. Würde der Auftragnehmer erst am Ende bezahlt, müsste er Lohn, Material und Gerät die ganze Zeit vorfinanzieren. Deshalb wird die Arbeit **in Teilen gemessen und in Teilen bezahlt**, meist monatlich: Die bis heute erledigte Arbeit wird gemessen und bezahlt. Dieses Zahlungsdokument ist der hakediş. Beim Friseur zahlt man nach jedem Schnitt und nicht erst am Jahresende. So ist es auch hier, nur zählen vorher beide Seiten gemeinsam die Haare.
 
 ## Wer erstellt, wer gibt frei?
 
@@ -31,7 +31,7 @@ Türkisch hat ein Wort für Antrag, Bescheinigung und Zahlung; [hakediş auf Eng
 
 In jedem Zeitraum wird die gesamte Menge seit Beginn gemessen und mit dem Einheitspreis multipliziert. Von diesem kumulierten Wert wird die Summe der früheren Zeiträume abgezogen; der Rest ist die Zahlung dieses Zeitraums.
 
-So wird bereits bewertete Arbeit nicht doppelt gezählt, und ein alter Messfehler schließt sich, sobald die Summe stimmt.
+So wird bereits bewertete Arbeit nicht doppelt gezählt, und ein alter Messfehler schließt sich, sobald die Summe stimmt. Der Stromzähler arbeitet genauso: Niemand fragt, was Sie diesen Monat verbraucht haben, man zieht den alten Stand vom neuen ab. Wurde letzten Monat falsch abgelesen, gleicht sich das jetzt aus.
 
 ## Ein einfaches Beispiel
 
@@ -57,7 +57,7 @@ Der März in 3 Zeilen:
 | Dieser Monat | 1.100 m² | 1.100.000 TL |
 | **Summe** | **3.100 m²** | **3.100.000 TL** |
 
-Das ist der **Bruttobetrag**. Abzüge führen zum gezahlten **Nettobetrag**.
+Das ist der **Bruttobetrag**. Abzüge führen zum gezahlten **Nettobetrag**. Wie auf der Gehaltsabrechnung: Über die Zahl oben freut man sich, von der unten lebt man.
 
 ## Abzüge: brutto zu netto
 
@@ -95,6 +95,8 @@ Die Vertragsart bestimmt, wie Zahlungen gemessen werden:
 
 - **Einheitspreisvertrag:** Jede Position hat einen Preis (m² Wand, m³ Beton); bezahlt wird, was gebaut ist. Das Beispiel oben gehört dazu.
 - **Pauschalvertrag (schlüsselfertig):** Der Gesamtpreis steht fest; Zahlungen folgen **Prozentsätzen** im Plan, etwa „Rohbau 40 % fertig“.
+
+Der Einheitspreis ist das Taxi mit laufendem Taxameter: Sie zahlen die gefahrene Strecke. Die Pauschale ist der Flughafentransfer zum Festpreis; steht man im Stau, ärgert sich der Fahrer.
 
 Und Arbeit außerhalb des Vertrags? Dann braucht es einen neuen Preis; siehe [Nachträge und neue Einheitspreise](/de/posts/variations-and-new-unit-rates).
 

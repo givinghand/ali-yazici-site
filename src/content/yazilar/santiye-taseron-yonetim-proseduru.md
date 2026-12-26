@@ -4,10 +4,12 @@ seo: "Şantiye taşeron yönetim prosedürü"
 description: "Taşeronun iş kapsamını belirleyin. İlerleme takibini, ödeme belgelerini ve işçi ücretlerine ilişkin kontrolleri ayrı yürütün."
 answer: "Taşeron takibi, tarafların işe başlamadan sorumlulukları ve kayıt düzenini belirlemesine dayanır: hangi imalatı kimin yapacağı, miktarın nasıl ölçüleceği ve hangi belgelerin teslim edileceği yazılır. İlerleme sorunu, ticari uyuşmazlık ve işçi ücretleri ayrı yollardan izlenir. Kapanışta kesin hesap, borç belgeleri ve teminat iadesi birlikte kontrol edilir."
 date: 2026-12-19
-updated: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [taşeron, sözleşme, hakediş, teminat, saha-yönetimi]
 ---
+
+Taşeron yönetimi, aslında elinizde doğru zamanda oynayacağınız birkaç koz tutmaktır. Kozlar daha imza atılmadan toplanır; iş ortasında elinize bakıp boş olduğunu görürseniz oyunu artık taşeron kurar.
 
 İş başlamadan hangi imalatı kimin yapacağını, miktarın nasıl ölçüleceğini ve hangi belgelerin teslim edileceğini yazılı hale getirin. İlerleme sorunu, ticari uyuşmazlık ve işçi ücretleri için ayrı takip yolları kurun.
 
@@ -32,11 +34,11 @@ Karar ve ödeme adımlarının her biri sözleşmede bir maddeye dayanmalıdır;
 
 Gecikme, kapsam farkı, işin durması ya da ücret ödenmemesi halinde ne yapılacağı sözleşmede ve eklerinde önceden yazılıysa taraflar aynı usulü izler.
 
-İş ilerledikçe kalan bölümün başka bir ekiple tamamlanması güçleşir. Bu yüzden teminat, hakediş kesintisi, belge listesi ve işin üçüncü kişiye tamamlatılması gibi hükümler sözleşme imzalanmadan görüşülür ve oranları kalan iş maliyetine göre belirlenir.
+İş ilerledikçe kalan bölümün başka bir ekiple tamamlanması güçleşir. Bu yüzden teminat, hakediş kesintisi, belge listesi ve işin üçüncü kişiye tamamlatılması gibi hükümler sözleşme imzalanmadan görüşülür ve oranları kalan iş maliyetine göre belirlenir. Evinizi boyatırken paranın tamamını ilk gün verirseniz son odanın ne zaman biteceğini ancak boyacı bilir. Şantiyede de durum farklı değildir.
 
 ![Yazılı güvenceler kurulduğunda ve kurulmadığında sözleşme güvencesinin iş ilerledikçe değişimi](/yazilar/taseron/guvence-egrisi-tr.svg)
 
-Aynı düzen taşeronu da korur: tamamlanan işin, onaylı ek işin ve varsa fiyat farkının hangi belgeyle ve ne zaman ödeneceği baştan bellidir.
+Aynı düzen taşeronu da korur: tamamlanan işin, onaylı ek işin ve varsa fiyat farkının hangi belgeyle ve ne zaman ödeneceği baştan bellidir. Oyunun kuralı 2 taraf için de aynı olunca kimse kimsenin gözünün içine bakmak zorunda kalmaz.
 
 ## 2. Tanımlar
 
@@ -65,7 +67,7 @@ Aşağıdaki 3 vaka bu prosedürün çıkış noktasıdır. 3’ünde de sorun o
 
 ## 4. Taşeron seçimi
 
-En ucuz teklif değil, işi **bitirebilecek** teklif seçilir. Taşeronun finansal gücü, işçisine maaş ödeyebilme kapasitesidir; bu kapasite seçim aşamasında ölçülür.
+En ucuz teklif değil, işi **bitirebilecek** teklif seçilir. Taşeronun finansal gücü, işçisine maaş ödeyebilme kapasitesidir; bu kapasite seçim aşamasında ölçülür. İşçisinin maaşını sizin hakedişinizle ödeyen taşeron, benzini bitmek üzere olan arabayla yola çıkmış demektir; yolda kalırsa siz de onunla kalırsınız.
 
 | Kontrol | İstenecek belge / yöntem | Kırmızı bayrak |
 |---|---|---|
@@ -83,7 +85,7 @@ Fiyatın nasıl analiz edileceğini [birim fiyat analizi yazısında](/yazilar/b
 
 ## 5. Sözleşme maddeleri
 
-Kapsamı yazarken işin tamamlanması için gereken yan işleri de ekleyin, hariç tutulanları tek tek sayın.
+Kapsamı yazarken işin tamamlanması için gereken yan işleri de ekleyin, hariç tutulanları tek tek sayın. “Bu benim işim değildi” cümlesi, yazılmamış satırların arasından çıkar.
 
 | # | Madde | Hangi soruyu cevaplar? |
 |---|---|---|
@@ -124,7 +126,7 @@ Uygulamada saha giriş kartı yalnızca Firma listesine kayıtlı ve SGK girişi
 
 > **Örnek madde:** Alt yüklenici, sözleşme bedelinin %… oranında kesin ve süresiz banka teminat mektubu verir. Ayrıca her hakedişten %… oranında nakit kesinti yapılır. Teminat ve kesintilerin %…'i geçici kabulde, kalanı kesin kabulde ve alt yükleniciye ait tüm işçilik, SGK ve vergi yükümlülüklerinin yerine getirildiği belgelendikten sonra iade edilir. Alt yüklenicinin sözleşmeye aykırılığı halinde Firma, uğradığı zarar, ceza ve ikame masraflarını teminat ve kesintilerden mahsup etmeye yetkilidir.
 
-Tasarım kuralı: elde tutulan teminat ve kesinti toplamı, işin son bölümünü başka bir ekibe yaptırmanın maliyetinden az olmamalıdır. Oranlar, iş paketinin kalan iş maliyeti analiz edilerek belirlenir.
+Tasarım kuralı: elde tutulan teminat ve kesinti toplamı, işin son bölümünü başka bir ekibe yaptırmanın maliyetinden az olmamalıdır. Oranlar, iş paketinin kalan iş maliyeti analiz edilerek belirlenir. Daha açık söyleyeyim: taşeronun içeride kalan parası, işi bırakıp gitmenin ona maliyetinden küçükse kapıyı çekip çıkması kolaylaşır. İçerideki para yeterliyse masaya geri döner.
 
 ### 5.5 Asgari kaynak taahhüdü
 
@@ -150,7 +152,7 @@ TBK m.473/2'ye göre eserin yüklenicinin kusuruyla ayıplı ya da sözleşmeye 
 
 ### 5.8 Değişiklik ve ek iş prosedürü
 
-Yazılı değişiklik formu 2 tarafı da korur. Kural: **yazılı değişiklik talep formu olmadan ek iş ne yaptırılır ne ödenir.** Form; işin tanımını, ölçüsünü, uygulanacak birim fiyatı (sözleşme birim fiyat listesinden veya yeni fiyat analizinden) ve süreye etkisini içerir, 2 tarafça imzalanır. Yeni fiyatın nasıl belirleneceğini [ek iş yazısında](/yazilar/ek-is-ve-yeni-birim-fiyat) anlattım.
+Yazılı değişiklik formu 2 tarafı da korur. Kural: **yazılı değişiklik talep formu olmadan ek iş ne yaptırılır ne ödenir.** Form; işin tanımını, ölçüsünü, uygulanacak birim fiyatı (sözleşme birim fiyat listesinden veya yeni fiyat analizinden) ve süreye etkisini içerir, 2 tarafça imzalanır. Yeni fiyatın nasıl belirleneceğini [ek iş yazısında](/yazilar/ek-is-ve-yeni-birim-fiyat) anlattım. “Sen yap, sonra hallederiz” şantiyenin en pahalı cümlesidir. Sonra geldiğinde 2 taraf da başka bir rakam hatırlar.
 
 ### 5.9 Uyuşmazlık sırasında işin sürmesi
 
@@ -164,7 +166,7 @@ Haklı fesih halleri tek tek sayılır: işin ihtara rağmen durdurulması, hist
 
 ## 6. Mobilizasyon
 
-Taşeron sahaya girmeden önce bir başlangıç toplantısı yapılır; tutanağı sözleşmenin eki sayılır.
+Taşeron sahaya girmeden önce bir başlangıç toplantısı yapılır; tutanağı sözleşmenin eki sayılır. Kiraladığınız evi teslim alırken duvardaki çiziği fotoğraflamak neyse, bu toplantı da odur.
 
 1. Kapsam matrisi okunur, her satır taşeron yetkilisine imzalatılır.
 2. İşçi listesi, SGK giriş bildirgeleri, İSG eğitim ve sağlık belgeleri teslim alınır; giriş kartları yalnızca bu listeye göre basılır.
@@ -217,7 +219,7 @@ Hakediş incelemesinde işçi ücreti ve SGK belgelerini her ay kontrol edin; b�
 
 ## 8. Erken uyarı
 
-Haftalık değerlendirmede aşağıdaki göstergeler puanlanır; 2 veya daha fazla kırmızı gösterge çıkan taşeron için proje müdürü düzeyinde toplantı yapılır.
+Haftalık değerlendirmede aşağıdaki göstergeler puanlanır; 2 veya daha fazla kırmızı gösterge çıkan taşeron için proje müdürü düzeyinde toplantı yapılır. Araba da motoru yakmadan önce ışık yakar. Taşeronun ışığı genellikle sabah sayımında eksilen 2–3 kişidir.
 
 | Gösterge | Yeşil | Sarı | Kırmızı |
 |---|---|---|---|
@@ -230,7 +232,7 @@ Haftalık değerlendirmede aşağıdaki göstergeler puanlanır; 2 veya daha faz
 | Ustabaşı / yetkili | Stabil | Değişim oldu | Telefon açılmıyor, yetkili sahaya gelmiyor |
 | Açık NCR sayısı | Az, kapanıyor | Birikiyor | Kapanmıyor, ihtara dönüşüyor |
 
-Kırmızı göstergelerde B planı devreye alınır: yedek taşeron havuzundan ilgili iş paketi için güncel teklif ve müsaitlik teyidi alınır. Kritik iş paketlerinde mümkünse 2 ayrı taşeronla çalışarak tek kaynağa bağımlılığı azaltın.
+Kırmızı göstergelerde B planı devreye alınır: yedek taşeron havuzundan ilgili iş paketi için güncel teklif ve müsaitlik teyidi alınır. Kritik iş paketlerinde mümkünse 2 ayrı taşeronla çalışarak tek kaynağa bağımlılığı azaltın. Yedek lastik gibi: çoğu zaman bagajda durur, ama lastik patladığında aramaya başlamak için geçtir.
 
 ## 9. Bildirim adımları
 

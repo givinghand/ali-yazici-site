@@ -4,13 +4,14 @@ seo: "Seguimiento de piezas faltantes por módulo de estantería"
 description: "Compare la lista de entrega con el recuento en obra y el código de módulo. Vea qué módulos detienen de verdad 8 piezas faltantes, dañadas o mal codificadas."
 answer: "El total de piezas que faltan no lo dice; hay que asignar las piezas a los códigos de módulo. En cada módulo, reste las piezas utilizables de la cantidad necesaria. En el ejemplo, 8 piezas pendientes se reparten en 3 módulos: 3 en M-08, 2 en M-09 y 3 en M-10. M-07 está completo, así que allí el montaje sigue."
 date: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [montaje de estanterías, entrega, piezas faltantes, almacén automático, orden de montaje, registros de obra]
 ---
 
 Parece que al camión le faltan 8 piezas, pero no se puede saber el efecto hasta averiguar a qué módulos pertenecen.
 
-«Faltan 8 piezas» no le dice al capataz a qué eje ir. Necesita una lista que muestre, módulo a módulo, qué está completo. La lista de entrega de abajo es un ejemplo; ningún código ni cantidad procede de un proyecto real.
+«Faltan 8 piezas» no le dice al capataz a qué eje ir. Necesita una lista que muestre, módulo a módulo, qué está completo. La lista de entrega de abajo es un ejemplo; ningún código ni cantidad procede de un proyecto real. Piense en un mueble por montar al que le falta un tornillo. Importa menos cuántos hay en la bolsa que qué puerta no se puede colocar.
 
 ## 3 clases de faltas
 
@@ -20,7 +21,7 @@ No toda pieza pendiente se quedó sin cargar:
 - **Dañada:** llegó, pero no se puede montar. Haga una foto; una persona autorizada decide si se puede reparar.
 - **Mal codificada:** llegó, pero es de otro módulo o revisión. La correcta suele estar en otro paquete.
 
-Cada una tiene un responsable y una espera distintos. Si todas van a la columna «falta», acabará esperando la fabricación de 2 piezas que solo estaban mal etiquetadas.
+Cada una tiene un responsable y una espera distintos. Si todas van a la columna «falta», acabará esperando la fabricación de 2 piezas que solo estaban mal etiquetadas. No salió, llegó roto o lo dejaron al vecino: en los 3 casos no tiene el paquete, pero no llama a la misma persona.
 
 ## Lista de entrega y recuento
 
@@ -56,7 +57,7 @@ Parece posible pasar 3 de las 37 placas de M-10 a M-08. M-08 quedaría completo 
 3. ¿Estará el lote nuevo en obra antes de que toque M-10?
 4. ¿Se anotó el cambio con la fecha y el nombre de quien lo aprobó?
 
-Si alguna de las 4 respuestas es no, deje las piezas donde están. Un cambio sin anotar vuelve 2 semanas después en forma de 6 placas que faltan en M-10 y que nadie sabe explicar.
+Si alguna de las 4 respuestas es no, deje las piezas donde están. Un cambio sin anotar vuelve 2 semanas después en forma de 6 placas que faltan en M-10 y que nadie sabe explicar. Es la manta corta: si se tapa los hombros, se destapa los pies.
 
 ## ¿Puede seguir el montaje?
 

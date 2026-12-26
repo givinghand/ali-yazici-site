@@ -4,14 +4,14 @@ seo: "ASRS payback period"
 description: "Work out how the extra cost of an automated warehouse over a conventional one is recovered in 5.2 years, with example savings and costs."
 answer: "The simple payback period of an AS/RS is the extra cost over a conventional warehouse divided by the net annual saving. The net saving is the annual saving in labour, space and handling errors minus maintenance, energy, software and insurance. In the example, an extra €8.5 million and a net saving of €1,632,000 give 5.2 years. If the net saving is zero or negative, the extra investment does not pay back under those assumptions."
 date: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, automated-warehouse, payback, investment, cost]
 ---
 
 How long will the savings take to cover the extra cost of automation compared with a conventional warehouse? If the conventional option costs €13 million and the automated one €21.5 million, the figure that matters is the **€8.5 million** between them. With a net annual saving of €1,632,000 it is recovered in about **5.2 years**.
 
-Divide the full price of the automated warehouse by the same saving and you get 13.2 years. The 2 numbers answer 2 questions: one measures the difference paid for automation, the other the total investment. When you read a quote or a presentation, ask which one was used.
+Divide the full price of the automated warehouse by the same saving and you get 13.2 years. The 2 numbers answer 2 questions: one measures the difference paid for automation, the other the total investment. When you read a quote or a presentation, ask which one was used. We think the same way when buying a hybrid instead of a petrol car: you divide the fuel savings into the price difference, not into the whole car.
 
 All amounts here are **example values** chosen to show the method; they do not belong to a particular project.
 
@@ -52,16 +52,18 @@ The AS/RS figure is the reference scenario of the [cost tool](/en/tools/asrs-tur
 | Extra insurance | quote | €43,000 |
 | **Total cost** | | **€384,000** |
 
-The net annual saving is 2,016,000 − 384,000 = **€1,632,000**. Payback is 8,500,000 ÷ 1,632,000 = **5.2 years**. Without deducting the new costs it would be 4.2 years; if a presentation shows a short period, look for this line first. Enter the price of the alternative warehouse in the [tool](/en/tools/asrs-turnkey) and you will see the same result.
+The net annual saving is 2,016,000 − 384,000 = **€1,632,000**. Payback is 8,500,000 ÷ 1,632,000 = **5.2 years**. Without deducting the new costs it would be 4.2 years; if a presentation shows a short period, look for this line first. Enter the price of the alternative warehouse in the [tool](/en/tools/asrs-turnkey) and you will see the same result. It is like leaving the dessert out of your diet diary: the diary looks great, the scales say otherwise.
 
 ## Time value of money
 
-The simple calculation treats a euro arriving in year 5 as equal to a euro today. At a discount rate of 8% a year the same difference is recovered in **7.0 years**. Report the 2 periods on separate, labelled lines.
+The simple calculation treats a euro arriving in year 5 as equal to a euro today. At a discount rate of 8% a year the same difference is recovered in **7.0 years**. Report the 2 periods on separate, labelled lines. Ask anyone whether they want €100 today or in 5 years and nobody picks later; discounting is just that preference written as a number.
 
 ## If demand changes
 
 - **If demand falls:** the labour saving shrinks with pallet movements. If the warehouse runs at half the expected volume, the saving of 34 people falls to 17 while maintenance and software hardly change.
 - **If capacity is reached:** the saving stops growing. With 6 machines, 50 movements per machine per hour and 85% utilisation the limit is 255 movements per hour. Even if the sales forecast shows twice that, the saving stops at 255; anything beyond needs another aisle or a second shift.
+
+Run a 40-seat bus with 10 passengers and the diesel costs the same. A warehouse is no different: working half empty does not halve its bills.
 
 How cycles and the number of machines are calculated is explained in [What is AS/RS?](/en/posts/what-is-asrs-automated-warehouse).
 

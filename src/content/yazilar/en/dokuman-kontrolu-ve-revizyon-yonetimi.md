@@ -4,22 +4,22 @@ seo: "Document control and revisions"
 description: "Track RFI replies, revisions and the distribution list through an example that withdraws 3 copies of one drawing."
 answer: "When a new revision is issued, 2 things happen together: the new drawing goes to everyone on the distribution list, and each old copy is collected and marked superseded. The register tracks the reply date, distribution and withdrawal in separate columns. The numbering system and the revision and status codes are written at the start of the project."
 date: 2026-09-04
-updated: 2026-12-22
+updated: 2026-12-26
 category: Dijital inşaat
 tags: [document-control, revision, RFI, technical-office, quality]
 ---
 
 3 copies of revision A went to site. 2 came back and the third is with the formwork crew. Revision B may be approved, but the old drawing can still be used. Track the reply date, the distribution and the withdrawal separately.
 
-Work started from a superseded drawing can lead to rework. Track every copy when issuing the new revision, including the old file on a tablet.
+Work started from a superseded drawing can lead to rework. Track every copy when issuing the new revision, including the old file on a tablet. Move house without telling anyone and the postman keeps going to the old address. You can hardly blame the postman.
 
 ## 1. One numbering system
 
-Each document's number should contain the project, discipline, document type, zone and sequence number. For example *PRJ-STR-DWG-B1-0102*. The numbering should be set by a written procedure at the start of the project, and all designers and subcontractors should use the same system.
+Each document's number should contain the project, discipline, document type, zone and sequence number. For example *PRJ-STR-DWG-B1-0102*. The numbering should be set by a written procedure at the start of the project, and all designers and subcontractors should use the same system. Everyone has seen a folder with a file called “final_final_really_final”. A numbering system is the cure for that folder.
 
 ## 2. Revision and status codes
 
-The revision number (A, B, C or 00, 01, 02) and the document's **status** are different things. Status codes such as "for information", "for approval" and "for construction" should be clear. Only *for construction* drawings should go to site.
+The revision number (A, B, C or 00, 01, 02) and the document's **status** are different things. Status codes such as "for information", "for approval" and "for construction" should be clear. Only *for construction* drawings should go to site. The revision tells you which batch the bread came from, the status tells you whether it is ready to eat. The latest batch can still be raw dough.
 
 ## 3. Document register
 
@@ -35,7 +35,7 @@ Revision clouds and the short description in the revision table should show at f
 
 ## 6. RFIs and technical queries
 
-Questions from site (RFIs) should be logged with a number, a date and a set response time. If the answer requires a design change, it should be linked to the revision process. The list of unanswered RFIs should be a standing item on the weekly meeting agenda.
+Questions from site (RFIs) should be logged with a number, a date and a set response time. If the answer requires a design change, it should be linked to the revision process. The list of unanswered RFIs should be a standing item on the weekly meeting agenda. “But we asked you about that” leaves no trace. A numbered RFI does.
 
 ### One drawing from A to B
 
@@ -89,4 +89,3 @@ It depends on the distribution and withdrawal records. If the current drawing wa
 For how to keep daily records on site, see [how to write a daily site report](/en/posts/daily-site-report-guide).
 
 **[Download the RFI log and document register (.xlsx)](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx)** · [All templates](/en/templates)
-

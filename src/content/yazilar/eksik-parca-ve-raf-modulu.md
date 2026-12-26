@@ -4,13 +4,14 @@ seo: "Raf montajında eksik parça ve modül takibi"
 description: "Sevk listesini teslim sayımı ve modül koduyla eşleştirin. Eksik, hasarlı ve yanlış kodlu 8 parçanın hangi modülleri durdurduğunu bulun."
 answer: "Toplam eksik sayısı bunu söylemez; parçalar modül koduyla eşleştirilmelidir. Her modül için gereken miktardan kullanılabilir parça düşülür. Örnekte 8 açık parça 3 modüle dağılmıştır: M-08’de 3, M-09’da 2, M-10’da 3. M-07 tamdır ve montaj oradan sürer."
 date: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [raf-montajı, sevkiyat, eksik-parça, otomatik-depo, montaj-sırası, saha-kaydı]
 ---
 
 Kamyonda eksik görünen 8 parçanın etkisi, hangi modüllere ait olduklarını bilmeden hesaplanamıyor.
 
-“8 parça eksik” cümlesi ustabaşına hangi aksa gideceğini söylemez. Ona modül modül neyin tam olduğunu gösteren bir liste gerekir. Aşağıdaki sevk listesi temsilîdir; kodlar ve sayılar gerçek bir projeden alınmadı.
+“8 parça eksik” cümlesi ustabaşına hangi aksa gideceğini söylemez. Ona modül modül neyin tam olduğunu gösteren bir liste gerekir. Aşağıdaki sevk listesi temsilîdir; kodlar ve sayılar gerçek bir projeden alınmadı. Mobilya kurarken bir vidanın eksik olduğunu düşünün. Kutudaki vida sayısı değil, hangi dolabın kapağının takılamadığı önemlidir.
 
 ## 3 ayrı eksik
 
@@ -20,7 +21,7 @@ Açık görünen parçaların hepsi kamyondan inmemiş değildir:
 - **Hasarlı:** Geldi ama takılamaz. Fotoğrafı çekilir, düzeltilip düzeltilemeyeceğine yetkili karar verir.
 - **Yanlış kodlu:** Geldi ama başka modüle ya da revizyona ait. Çoğu zaman doğrusu başka bir pakettedir.
 
-3’ünün sorumlusu ve bekleme süresi farklıdır. Hepsini “eksik” sütununa yazarsanız yanlış kodlu 2 parça için gereksiz yere yeni imalat beklersiniz.
+3’ünün sorumlusu ve bekleme süresi farklıdır. Hepsini “eksik” sütununa yazarsanız yanlış kodlu 2 parça için gereksiz yere yeni imalat beklersiniz. Kapıda bekleyen kargo da, kırık gelen de, komşuya bırakılan da “elimde yok” demektir; ama 3’ü için aradığınız kişi aynı değildir.
 
 ## Sevk listesi ve sayım
 
@@ -56,7 +57,7 @@ M-10’daki 37 levhadan 3’ünü M-08’e vermek mümkün görünür. M-08 tama
 3. M-10’a sıra gelmeden yeni parti sahada olacak mı?
 4. Kaydırma, tarih ve onaylayan adıyla listeye işlendi mi?
 
-4 sorunun da cevabı “evet” değilse parçayı yerinde bırakın. Kayda geçmeyen bir kaydırma, 2 hafta sonra M-10’da kimsenin açıklayamadığı 6 eksik olarak döner.
+4 sorunun da cevabı “evet” değilse parçayı yerinde bırakın. Kayda geçmeyen bir kaydırma, 2 hafta sonra M-10’da kimsenin açıklayamadığı 6 eksik olarak döner. Buna şantiyede yorganı baştan çekip ayağa örtmek denir; bir yer ısınır, öteki açıkta kalır.
 
 ## Montaj sürebilir mi?
 

@@ -4,11 +4,12 @@ seo: "¿Qué es un AS/RS mini-load? Cajas y cubetas"
 description: "El mini-load es un almacén automático de cajas y cubetas, no de palés. Paso entre niveles de hasta 30 cm, pasillos estrechos y diferencias con el AS/RS de palés en 3D."
 answer: "El mini-load es un AS/RS pequeño para cubetas de plástico y cajas de cartón. Un transelevador ligero saca la cubeta de la estantería y la lleva al puesto de preparación. Como la carga es pequeña, el paso entre niveles baja hasta 30 cm, el pasillo se reduce a cerca de 1 m y caben muchísimas ubicaciones pequeñas."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, mini-load, almacén, preparación de pedidos, estanterías]
 ---
 
-Para una caja de tornillos no hace falta bajar un palé entero. Las piezas pequeñas se guardan en cubetas y, cuando llega un pedido, solo esa cubeta va al operario. Eso hace el mini-load: la máquina, la estantería y el pasillo del almacén de palés se reducen, y el movimiento se acelera.
+Para una caja de tornillos no hace falta bajar un palé entero. Las piezas pequeñas se guardan en cubetas y, cuando llega un pedido, solo esa cubeta va al operario. Eso hace el mini-load: la máquina, la estantería y el pasillo del almacén de palés se reducen, y el movimiento se acelera. El farmacéutico no vacía todo el armario sobre el mostrador para su receta: abre un cajón. Aquí el cajón lo abre la máquina.
 
 ## Cómo funciona
 
@@ -19,7 +20,7 @@ Para una caja de tornillos no hace falta bajar un palé entero. Las piezas peque
 3. La cubeta llega al puesto y el operario coge la cantidad necesaria.
 4. La cubeta vuelve a la estantería con lo que queda.
 
-El operario no camina entre estanterías. Un almacén de palés se mide en movimientos de palés por hora; aquí se cuentan las cubetas que llegan al puesto cada hora.
+El operario no camina entre estanterías. Un almacén de palés se mide en movimientos de palés por hora; aquí se cuentan las cubetas que llegan al puesto cada hora. Es la diferencia entre un camarero que va y viene de la cocina y un plato que le llega en una cinta.
 
 ## Medidas del módulo
 
@@ -44,7 +45,7 @@ El ancho del edificio vuelve a ser un resultado: la profundidad de estantería a
 
 <div data-gorsel="asrs-ornek-kutu"></div>
 
-No compare directamente las ubicaciones con las de un almacén de palés. En un palé caben entre 20 y 25 cubetas, más o menos. Decida primero qué va en cubeta y qué va en palé, y después cuente.
+No compare directamente las ubicaciones con las de un almacén de palés. En un palé caben entre 20 y 25 cubetas, más o menos. Decida primero qué va en cubeta y qué va en palé, y después cuente. Si no, estará comparando maletas con cajones de calcetines a base de contarlos.
 
 ## Frente a otros tipos
 
@@ -61,7 +62,7 @@ Su pariente más cercano es el [almacén de bandejas](/es/posts/tray-asrs-mixed-
 - Preparación con mucho tiempo de marcha.
 - Artículos pequeños: recambios, medicamentos, electrónica, comercio electrónico.
 
-No sirve para productos voluminosos o pesados. Cada cubeta no suele pasar de 50 kg.
+No sirve para productos voluminosos o pesados. Cada cubeta no suele pasar de 50 kg. Esta máquina es una moto de reparto; no le pida que lleve una nevera.
 
 ## Preguntas frecuentes
 

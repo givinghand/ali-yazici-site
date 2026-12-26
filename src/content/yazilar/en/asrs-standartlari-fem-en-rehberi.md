@@ -4,12 +4,12 @@ seo: "ASRS standards guide: FEM, EN and VDI"
 description: "See which documents to check for rack tolerances, machine safety and cycle time in an AS/RS specification, with links to the official sources."
 answer: "In AS/RS projects, EN 15512 is used for racking design, EN 15620 for rack tolerances, EN 16681 for seismic design, EN 528 for stacker crane safety, FEM 9.851 for cycle time and FEM 9.222 for acceptance testing and system availability. EN are European standards, FEM documents are industry guidelines and VDI are guidelines of the Association of German Engineers; the reference in the contract decides whether they bind the parties."
 date: 2026-12-11
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, FEM, EN 15512, EN 528, standards, racking, stacker-crane, automated-warehouse]
 ---
 
-An AS/RS specification should identify which standards apply to rack design, machinery and acceptance testing. A standard number next to an offer is not enough: for each clause write the edition, the quantity to be measured, the acceptance limit and who signs the result. Record the rack survey and the system performance test separately.
+An AS/RS specification should identify which standards apply to rack design, machinery and acceptance testing. A standard number next to an offer is not enough: for each clause write the edition, the quantity to be measured, the acceptance limit and who signs the result. Record the rack survey and the system performance test separately. Asking for “good quality” is like ordering a suit without giving the tailor your measurements: the suit arrives, and there is nothing to check the fit against.
 
 The table below sorts the documents found in automated storage and retrieval system (**AS/RS**) specifications by job; the scope and source of each document follow.
 
@@ -21,6 +21,8 @@ The table below sorts the documents found in automated storage and retrieval sys
 - **FEM:** technical rules of the European Materials Handling Federation (Fédération Européenne de la Manutention). Not an official standard but an **industry guideline**; it becomes part of the contract when the specification refers to it. Some EN standards were developed from FEM documents.
 - **VDI:** guidelines of the Association of German Engineers, used for performance and reliability measurement.
 - **Eurocodes (EN 1990–1999):** general structural design standards that racking standards refer to where they do not cover something themselves.
+
+In everyday terms, EN is the highway code and FEM is the handbook good drivers wrote for each other. The handbook binds nobody until you put it in the contract.
 
 ## Standards at a glance
 
@@ -54,7 +56,7 @@ The table below sorts the documents found in automated storage and retrieval sys
 
 ### EN 15620 — Tolerances, deformations and clearances
 
-**What it does:** defines how out-of-plumb racking may be erected, how much it may deflect under load and what clearance must remain between pallet and rack. Single- and double-deep racking served by stacker cranes is in scope. Current edition **EN 15620:2021**.
+**What it does:** defines how out-of-plumb racking may be erected, how much it may deflect under load and what clearance must remain between pallet and rack. Single- and double-deep racking served by stacker cranes is in scope. Current edition **EN 15620:2021**. Think of a door and its frame: both can be perfectly made, but if nobody left a gap the door will not close.
 
 **Key detail:** the standard does not cover tolerances of the stacker crane or the floor; write the project's measuring basis and the applicable document for floor and settlement criteria separately in the specification.
 
@@ -137,7 +139,7 @@ An AS/RS is **machinery** and must carry a CE mark. The [Machinery Directive 200
 - **FM data sheets (especially DS 8-9):** insurer FM's in-rack sprinkler rules; [free access](https://www.fm.com/resources/fm-data-sheets)
 - **NFPA 13:** the US sprinkler standard; [NFPA 13 page](https://www.nfpa.org/codes-and-standards/nfpa-13-standard-development/13)
 
-Which rule applies is often decided by the **insurer**; that choice changes rack layout and in-rack sprinkler cost directly, so settle it at tender stage. I covered the cost effect in the [aisle comparison](/en/posts/what-drives-asrs-warehouse-cost).
+Which rule applies is often decided by the **insurer**; that choice changes rack layout and in-rack sprinkler cost directly, so settle it at tender stage. I covered the cost effect in the [aisle comparison](/en/posts/what-drives-asrs-warehouse-cost). Leave this decision to the end and you are the homeowner who calls the plumber after painting the walls.
 
 ## 5 specification tips
 

@@ -4,12 +4,12 @@ seo: "Normes AS/RS : guide FEM, EN et VDI"
 description: "Quels documents vérifier pour les tolérances de rayonnage, la sécurité machine et le temps de cycle d’un AS/RS, avec les sources officielles."
 answer: "Dans les projets AS/RS, on utilise EN 15512 pour le calcul du rayonnage, EN 15620 pour ses tolérances, EN 16681 pour le séisme, EN 528 pour la sécurité du transstockeur, FEM 9.851 pour le temps de cycle et FEM 9.222 pour la réception et la disponibilité. Les EN sont des normes européennes, les documents FEM des guides de la profession et les VDI des directives de l’association des ingénieurs allemands ; c’est la référence dans le contrat qui les rend obligatoires."
 date: 2026-12-11
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, FEM, EN 15512, EN 528, normes, rayonnage, transstockeur, entrepôt automatisé]
 ---
 
-Un cahier des charges AS/RS doit dire quelles normes valent pour le rayonnage, la machine et la réception. Un numéro de norme à côté de l’offre ne suffit pas : pour chaque point, écrivez l’édition, la grandeur à mesurer, la limite de réception et qui signe le résultat. Tenez à part le relevé du rayonnage et l’essai de performance.
+Un cahier des charges AS/RS doit dire quelles normes valent pour le rayonnage, la machine et la réception. Un numéro de norme à côté de l’offre ne suffit pas : pour chaque point, écrivez l’édition, la grandeur à mesurer, la limite de réception et qui signe le résultat. Tenez à part le relevé du rayonnage et l’essai de performance. Demander « du bon travail », c’est commander un costume sans donner ses mesures au tailleur : le costume arrive, et on n’a rien pour vérifier qu’il va.
 
 Le tableau classe par tâche les documents que l’on trouve dans les cahiers des charges d’**AS/RS** ; la portée et la source de chacun suivent.
 
@@ -21,6 +21,8 @@ Le tableau classe par tâche les documents que l’on trouve dans les cahiers de
 - **FEM :** règles techniques de la Fédération Européenne de la Manutention. Pas une norme officielle mais un **guide de la profession** ; il entre dans le contrat quand le cahier des charges y renvoie. Certaines normes EN viennent de documents FEM.
 - **VDI :** directives de l’association des ingénieurs allemands, utilisées pour mesurer performance et fiabilité.
 - **Eurocodes (EN 1990–1999) :** normes générales de calcul auxquelles renvoient les normes de rayonnage quand elles ne traitent pas un sujet.
+
+En langage courant, l’EN est le code de la route et la FEM le manuel que de bons conducteurs ont écrit entre eux. Ce manuel n’engage personne tant que vous ne l’avez pas mis au contrat.
 
 ## Les normes en un tableau
 
@@ -54,7 +56,7 @@ Le tableau classe par tâche les documents que l’on trouve dans les cahiers de
 
 ### EN 15620 — Tolérances, déformations et jeux
 
-**Ce qu’elle fait :** elle fixe le faux aplomb admis au montage, la flèche sous charge et le jeu à garder entre palette et rayonnage. Simple et double profondeur desservies par transstockeur en font partie. Édition en vigueur **EN 15620:2021**.
+**Ce qu’elle fait :** elle fixe le faux aplomb admis au montage, la flèche sous charge et le jeu à garder entre palette et rayonnage. Simple et double profondeur desservies par transstockeur en font partie. Édition en vigueur **EN 15620:2021**. Pensez à une porte et à son cadre : les deux peuvent être parfaits, mais si l’on a oublié le jeu, la porte ne ferme pas.
 
 **À retenir :** la norme ne traite pas les tolérances de la machine ni du sol ; écrivez à part la base de mesure et le document pour le sol et les tassements.
 
@@ -137,7 +139,7 @@ Un AS/RS est une **machine** et doit porter le marquage CE. La [directive Machin
 - **Fiches FM (surtout DS 8-9) :** règles de l’assureur FM pour les sprinklers dans le rayonnage ; [accès gratuit](https://www.fm.com/resources/fm-data-sheets)
 - **NFPA 13 :** la norme américaine ; [page de la NFPA 13](https://www.nfpa.org/codes-and-standards/nfpa-13-standard-development/13)
 
-C’est souvent l’**assureur** qui décide de la règle ; ce choix change directement l’implantation et le coût des sprinklers, donc réglez-le dès l’appel d’offres. L’effet sur le coût est dans la [comparaison des allées](/fr/posts/what-drives-asrs-warehouse-cost).
+C’est souvent l’**assureur** qui décide de la règle ; ce choix change directement l’implantation et le coût des sprinklers, donc réglez-le dès l’appel d’offres. L’effet sur le coût est dans la [comparaison des allées](/fr/posts/what-drives-asrs-warehouse-cost). Laisser cette décision pour la fin, c’est appeler le plombier une fois les murs peints.
 
 ## 5 conseils de rédaction
 

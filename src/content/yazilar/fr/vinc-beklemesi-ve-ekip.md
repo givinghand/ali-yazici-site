@@ -4,6 +4,7 @@ seo: "Attente de grue, heures de travail et effet sur le planning"
 description: "Séparez heures de grue, heures de travail et effet sur le planning pour un arrêt de 2 heures. Dans l’exemple, l’équipe a attendu 11,5 heures de travail, pas 16."
 answer: "L’attente de la grue, celle de l’équipe et le retard du projet sont 3 chiffres différents. Dans l’exemple, la grue est restée arrêtée 2 heures ; 3 des 8 ouvriers sont passés à un autre travail au bout d’une demi-heure, l’équipe a donc attendu 11,5 heures de travail et non 16. Savoir si le projet est en retard dépend de la marge du travail inachevé et ne se sait qu’en fin de poste."
 date: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [temps d’attente, heures de travail, rapport journalier, chemin critique, grue, montage, prolongation de délai]
 ---
@@ -14,7 +15,7 @@ Les horaires, l’effectif et le planning de cet exemple sont fictifs. Aucun rel
 
 ## Le travail s’arrête à 10:00
 
-À 12:00, la grue repart. Il est facile d’écrire « 2 heures perdues » dans le rapport et de passer à la suite. Mais comment la personne qui contrôle les pointages en fin de mois saura-t-elle qui a fait quoi pendant ces 2 heures ?
+À 12:00, la grue repart. Il est facile d’écrire « 2 heures perdues » dans le rapport et de passer à la suite. Mais comment la personne qui contrôle les pointages en fin de mois saura-t-elle qui a fait quoi pendant ces 2 heures ? Si votre table est prête avec 1 heure de retard, la perte n’est pas seulement 1 heure : elle grandit avec le nombre de personnes qui attendent.
 
 ## 3 personnes sont parties ailleurs
 
@@ -40,11 +41,13 @@ Ce matin-là, entre 11:15 et 11:45, le vent a aussi dépassé la limite de levag
 | Limite de vent | 11:15–11:45 | 0,5 h | 0 (recouvre la panne) | 0 (recouvre la panne) |
 | **Inscrit au rapport** | 10:00–12:00 | | **2 h** | **11,5 heures de travail** |
 
+C’est comme un arbre qui tombe sur une route déjà fermée. Il y a 2 raisons, mais une seule durée de fermeture.
+
 Gardez quand même la ligne du vent. Même avec une grue en état de marche, il n’y aurait eu aucun levage pendant une demi-heure, et celui qui examine la demande posera la question.
 
 ## La date de fin a-t-elle bougé ?
 
-Pour le savoir, regardez combien de levages étaient faits en fin de poste et quand la tâche suivante a pu commencer. Ouvrez le planning en vigueur. Le travail avait-il de la marge ? Le reste a-t-il été fait au poste suivant ? Sans ces éléments, n’inscrivez pas 2 heures comme retard du projet.
+Pour le savoir, regardez combien de levages étaient faits en fin de poste et quand la tâche suivante a pu commencer. Ouvrez le planning en vigueur. Le travail avait-il de la marge ? Le reste a-t-il été fait au poste suivant ? Sans ces éléments, n’inscrivez pas 2 heures comme retard du projet. Celui qui part pour l’aéroport avec 2 heures d’avance ne sent pas un bouchon de 40 minutes ; celui qui part au dernier moment rate l’avion. Le bouchon est le même.
 
 Les mêmes 2 heures peuvent avoir 3 suites. Disons que 24 levages étaient prévus et que 20 étaient faits en fin de poste :
 

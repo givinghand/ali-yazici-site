@@ -4,14 +4,14 @@ seo: "8 checks in a subcontract"
 description: "8 checks on units, scope, price changes and notice periods before a subcontract is signed."
 answer: "Check 8 clauses before signing: scope and boundaries, the unit rate schedule, the measurement rule, deductions and retention, payment terms, price changes, programme and notice periods, and quality. When the scope, unit and supporting document of every item are written side by side, differences that could cause a dispute show up before signing."
 date: 2026-07-31
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [subcontractor, contract, technical-office, progress-payment, procurement]
 ---
 
 Take an item priced per m³ in the main contract and per m² in the subcontractor's quote. If the thickness changes, who bears the cost? Before signing, ask the site team to check scope boundaries, quantities and measurement rules, and write the scope, the measurement rule and the supporting document of every item side by side.
 
-The 8 checks below bring out differences in measurement and scope that could cause a dispute.
+The 8 checks below bring out differences in measurement and scope that could cause a dispute. In short, bargain at the table. Bargain on site and the unfinished work is yours while the time is theirs; you will not come out ahead.
 
 | Check | Example clause | Risk | Record to ask for |
 |---|---|---|---|
@@ -29,7 +29,7 @@ A deduction is a cost of that month and does not come back. Retention is the sub
 
 ## 1. Scope and boundaries
 
-What the subcontractor will **not** do should be written as clearly as what it will do. Who provides scaffolding, who handles material transport and distribution to floors, who handles waste and cleaning? List the points where 2 subcontractors meet (for example, between the frame and finishes) as separate rows in the scope and responsibility matrix.
+What the subcontractor will **not** do should be written as clearly as what it will do. Who provides scaffolding, who handles material transport and distribution to floors, who handles waste and cleaning? List the points where 2 subcontractors meet (for example, between the frame and finishes) as separate rows in the scope and responsibility matrix. Book a removal with “move the furniture” and never mention who carries the fridge up to the 4th floor, and you will spend the evening on the pavement with a fridge.
 
 For the 3 shared resources that cause most arguments, this matrix can be attached to the contract. The example shows the line between a formwork subcontractor and the main contractor:
 
@@ -49,15 +49,15 @@ With more than one quote, level the scope before comparing prices; the [comparis
 
 ## 3. Measurement rule
 
-Which rule will the quantities follow? Are opening deductions, waste and units of measurement (m², m³, tonnes, pieces) the same as in the main contract? If work is paid per m³ in the main contract and per m² to the subcontractor and no conversion rule is written, costs are hard to compare. Write the thickness and the accepted tolerance on the same line.
+Which rule will the quantities follow? Are opening deductions, waste and units of measurement (m², m³, tonnes, pieces) the same as in the main contract? If work is paid per m³ in the main contract and per m² to the subcontractor and no conversion rule is written, costs are hard to compare. Write the thickness and the accepted tolerance on the same line. Buy cloth by the metre and sell shirts by the piece, and until you know how much cloth goes into a shirt you cannot say whether you are making money.
 
 ## 4. Deductions and retention
 
-The retention rate, its release conditions, the advance and recovery method, shared cost deductions (electricity, water, meals, accommodation) and tax and social security deductions should be listed clearly. Entering this table into the payment template once, when the contract is signed, prevents the same error from repeating every month.
+The retention rate, its release conditions, the advance and recovery method, shared cost deductions (electricity, water, meals, accommodation) and tax and social security deductions should be listed clearly. Entering this table into the payment template once, when the contract is signed, prevents the same error from repeating every month. Retention is the deposit on a rented flat: leave it tidy and you get it back, break a window and that is where the new glass comes from.
 
 ## 5. Payment terms
 
-The subcontractor's payment term should be considered together with the collection term of payments under the main contract. Paying the subcontractor before the employer pays creates a gap in the [cash flow](/en/posts/cash-flow-and-s-curve).
+The subcontractor's payment term should be considered together with the collection term of payments under the main contract. Paying the subcontractor before the employer pays creates a gap in the [cash flow](/en/posts/cash-flow-and-s-curve). If your salary lands on the 15th and the rent goes out on the 1st, your income is not the problem; the 14 days in between are.
 
 ## 6. Price changes
 
@@ -67,7 +67,7 @@ The 2 types of formula are side by side in the [price adjustment post](/en/posts
 
 ## 7. Work programme and delay
 
-The subcontractor's programme should be consistent with the main programme; interim delivery dates and delay penalties should be stated clearly. Recording obligations (daily report, timesheets) should be defined to separate whether a delay comes from the subcontractor or the main contractor. Add the period and the address for delay and variation notices to the same clause.
+The subcontractor's programme should be consistent with the main programme; interim delivery dates and delay penalties should be stated clearly. Recording obligations (daily report, timesheets) should be defined to separate whether a delay comes from the subcontractor or the main contractor. Add the period and the address for delay and variation notices to the same clause. This is less about blame than memory: 3 months later nobody can say for sure who was waiting for whom.
 
 ## 8. Quality
 

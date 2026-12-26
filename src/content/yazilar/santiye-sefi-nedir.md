@@ -4,12 +4,12 @@ seo: "Şantiye şefi nedir, ne iş yapar?"
 description: "Şantiye şefinin günlük işlerini, kullandığı belgeleri ve Türkiye’deki resmî görevlerini ayrı başlıklarda inceleyin."
 answer: "Şantiye şefi, bir yapının sahada projesine, sözleşmesine ve programına uygun yapılmasını yöneten teknik kişidir: günlük işleri dağıtır, ekipleri koordine eder, imalatı kontrol eder ve ilerlemeyi kaydeder. Türkiye’de ruhsata kayıtlı şantiye şefinin ayrıca yönetmelikle belirlenmiş resmî yükümlülükleri vardır; firmadaki unvan tek başına bu atamanın kanıtı değildir."
 date: 2026-06-29
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kariyer
 tags: [şantiye-yönetimi, kariyer, taşeron, planlama, temel-bilgi]
 ---
 
-Sabah ilk iş, o gün hangi imalatların başlayabileceğini kontrol etmek. Güncel pafta var mı, ekip hazır mı, gerekli kontrol yapılmış mı? Bu iş dağılımı firmaya göre değişir. Resmî şantiye şefliği sorumluluklarını ayrı ele alıyorum.
+Sabah ilk iş, o gün hangi imalatların başlayabileceğini kontrol etmek. Güncel pafta var mı, ekip hazır mı, gerekli kontrol yapılmış mı? Bu iş dağılımı firmaya göre değişir. Resmî şantiye şefliği sorumluluklarını ayrı ele alıyorum. Bir orkestra şefi hiçbir enstrümanı çalmaz ama kemancı geç kalınca salondaki herkes ona bakar. Şantiye şefliği de biraz böyledir.
 
 Günlük görevleri bir döküm günü üzerinden anlatacağım; saat saat plan yazının ortasında.
 
@@ -33,6 +33,8 @@ Unvanlar firmadan firmaya değişir, ama sorumluluk dağılımı genellikle şö
 Yurt dışında aynı rol *site manager* ya da *construction manager* olarak geçer. Yeni Zelanda'da çalışırken bu unvanla yaptığım işin büyük kısmı, Türkiye'deki şantiye şefliğiyle aynıydı.
 
 ## 8 temel görev
+
+Aşağıdaki 8 maddenin hiçbiri tek başına zor değildir. Zor olan, 8’inin de aynı sabah kapınızı çalmasıdır.
 
 <nav class="dz" aria-label="8 görev"><a href="#gorev-1">1. Plan ve dağıtım</a><a href="#gorev-2">2. Taşeron ve ekip</a><a href="#gorev-3">3. Kalite kontrol</a><a href="#gorev-4">4. Malzeme ve ekipman</a><a href="#gorev-5">5. Doküman takibi</a><a href="#gorev-6">6. Kayıt ve rapor</a><a href="#gorev-7">7. Teknik ofis</a><a href="#gorev-8">8. İşveren ve denetim</a></nav>
 
@@ -79,6 +81,8 @@ Bir konut şantiyesinden örnek; saatler ve sıra işe göre değişir:
 - **Gün sonunda:** Günlük raporun yazılması, yarın kritik olan işlerin listelenmesi.
 - **Haftalık:** Haftalık koordinasyon toplantısı, program güncellemesi ve önümüzdeki 2–3 haftanın detaylı planı (look-ahead).
 
+Akşam raporu yazarken yarını da düşünen şef, sabah sahaya 1–0 önde girer.
+
 ### Döküm gününün planı
 
 | Saat | İş | Çıktı |
@@ -112,7 +116,7 @@ Bir konut şantiyesinden örnek; saatler ve sıra işe göre değişir:
 
 ## Kariyer yolu
 
-Tipik bir yol: **saha mühendisi → blok / disiplin şefi → şantiye şefi → proje müdürü.** Teknik ofiste birkaç yıl geçirmiş bir şantiye şefi, sahadaki kararların maliyetini daha iyi okur; 2 tarafta da çalışmak bu yüzden yararlıdır.
+Tipik bir yol: **saha mühendisi → blok / disiplin şefi → şantiye şefi → proje müdürü.** Teknik ofiste birkaç yıl geçirmiş bir şantiye şefi, sahadaki kararların maliyetini daha iyi okur; 2 tarafta da çalışmak bu yüzden yararlıdır. Mutfakta çalışmamış lokanta müdürü, yemeğin neden pahalı olduğunu anlamakta zorlanır; tersi de geçerlidir.
 
 ## Günlük saha kontrolü
 
@@ -140,4 +144,3 @@ Genellikle hayır; hakedişi teknik ofis hazırlar. Ama şantiye şefi saha öl�
 Küçük projelerde olabilir, ama çoğu firmada önce saha mühendisi olarak birkaç yıl deneyim beklenir. İmalat sırasını ve taşeron yönetimini sahada öğrenmek, bu rolün temelidir.
 
 **[3 haftalık detay plan şablonunu indir (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [Tüm şablonlar](/sablonlar)
-

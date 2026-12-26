@@ -4,14 +4,14 @@ seo: "Flujo de caja y curva S en obra"
 description: "¿Cuánto crece el déficit de caja si el dinero llega un mes más tarde? Compare 2 escenarios de cobro con el mismo gasto."
 answer: "En el ejemplo el mayor déficit acumulado, al final del mes 6, es de 1.915.000 TL; si se cobra un mes después sube a 3.265.000 TL. Una tabla de flujo de caja separa gastos y cobros de cada mes, y el mes con mayor déficit acumulado muestra el capital circulante necesario. La curva del gasto acumulado se llama curva S."
 date: 2026-06-05
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [flujo de caja, curva S, financiación, programa de obra, certificación de obra]
 ---
 
 En el ejemplo el déficit al final del mes 6 es de 1.915.000 TL. Si los pagos llegan un mes más tarde, la misma obra necesita 3.265.000 TL. Los **1.350.000 TL** entre los 2 escenarios deben estar en cualquier conversación sobre plazos de pago.
 
-Relacione cada actividad con su fecha de pago y compare las salidas de dinero con los cobros previstos. El resultado es la **tabla de flujo de caja**, y su gráfica acumulada, la **curva S**.
+Relacione cada actividad con su fecha de pago y compare las salidas de dinero con los cobros previstos. El resultado es la **tabla de flujo de caja**, y su gráfica acumulada, la **curva S**. Una obra rentable sobre el papel puede pararse por falta de caja, como quien tiene una casa pero no lleva suelto para el autobús.
 
 ## 1. Cargar el programa con costes
 
@@ -19,7 +19,7 @@ A cada actividad se le asigna su importe del presupuesto. Se fija cómo se repar
 
 ## 2. ¿Por qué una «S»?
 
-Al principio el gasto sube despacio por la preparación y la movilización; en medio se acelera porque se trabaja en paralelo; al final vuelve a frenarse con los acabados y la entrega. Por eso la curva del gasto acumulado tiene forma de «S». Una forma inesperada (por ejemplo, muy empinada al principio) puede señalar un problema en el programa o en el reparto del presupuesto.
+Al principio el gasto sube despacio por la preparación y la movilización; en medio se acelera porque se trabaja en paralelo; al final vuelve a frenarse con los acabados y la entrega. Por eso la curva del gasto acumulado tiene forma de «S». Una forma inesperada (por ejemplo, muy empinada al principio) puede señalar un problema en el programa o en el reparto del presupuesto. Es como volver a casa en coche: primera al salir del aparcamiento, luego autopista y, cerca de casa, otra vez calles pequeñas.
 
 ## 3. ¿Cuándo se cobra?
 
@@ -31,7 +31,7 @@ Al principio el gasto sube despacio por la preparación y la movilización; en m
 
 ## 4. Necesidad de financiación
 
-La distancia entre ingresos y costes acumulados muestra la **necesidad de financiación** de la obra. El mes en que es mayor sirve de base para el capital circulante o la línea de crédito. Los plazos de pago a subcontratistas y las condiciones de suministro influyen directamente.
+La distancia entre ingresos y costes acumulados muestra la **necesidad de financiación** de la obra. El mes en que es mayor sirve de base para el capital circulante o la línea de crédito. Los plazos de pago a subcontratistas y las condiciones de suministro influyen directamente. Imagine una bañera con el grifo y el desagüe abiertos. El nivel más bajo dice cuánta agua hacía falta al principio.
 
 ### ¿Un mes o 2?
 
@@ -48,7 +48,7 @@ En la hoja «Vade» (plazo) de la plantilla el gasto total es de 9.350.000 TL. L
 
 <div data-gorsel="segri"></div>
 
-El mayor déficit cae en el **mes 6** en ambos casos. Si se cobra a los 2 meses, el dinero que hay que buscar sube de 1.915.000 TL a 3.265.000 TL: **1.350.000 TL**, un 70 % más de capital circulante para la misma obra. Antes de negociar plazos, calcule el coste financiero de esa suma e inclúyalo en la oferta en una línea aparte. En la misma hoja puede cambiar el retraso y la parte cobrada y ver su propia cifra.
+El mayor déficit cae en el **mes 6** en ambos casos. Si se cobra a los 2 meses, el dinero que hay que buscar sube de 1.915.000 TL a 3.265.000 TL: **1.350.000 TL**, un 70 % más de capital circulante para la misma obra. Antes de negociar plazos, calcule el coste financiero de esa suma e inclúyalo en la oferta en una línea aparte. En la misma hoja puede cambiar el retraso y la parte cobrada y ver su propia cifra. Cuando le dicen «pagamos un mes más tarde, qué más da», está prestando 1.350.000 TL, y sin intereses.
 
 ## 5. Previsto y real
 

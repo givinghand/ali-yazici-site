@@ -4,7 +4,7 @@ seo: "What does a technical office do?"
 description: "Follow one item of work through the technical office, from drawing to take-off, rate analysis and payment, with sample tasks."
 answer: "The technical office keeps the quantity, price and programme records of a construction project. It follows an item in 4 steps: take the quantity off the drawing, match it with the tender rate, check the finished work with the site team and carry it into the payment. The programme, contracts and subcontractor checks, document control, price adjustment and final account are also among its tasks."
 date: 2026-02-13
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kariyer
 tags: [technical-office, career, progress-payment, quantities, basics]
 ---
@@ -13,7 +13,7 @@ The project controls team links site measurements to the programme, budget and p
 
 The Turkish *teknik ofis* combines roles that in English-speaking markets are often split between the quantity surveyor, cost engineer, planner and document controller.
 
-Site and technical office teams follow the same work in different records.
+Site and technical office teams follow the same work in different records. The site does the cooking; the technical office keeps the shopping list, the recipe and the bill. Without one, the other goes hungry or loses money.
 
 ## 4 records of one wall
 
@@ -50,11 +50,11 @@ Planning the sequence and timing of the work and tracking delays. Basics in [wor
 
 ### 6. Cost control and reporting
 
-Comparing money spent with work done, forecasting cash flow and reporting monthly. [Cash flow and the S-curve](/en/posts/cash-flow-and-s-curve) and [earned value analysis](/en/posts/earned-value-analysis-evm) are the tools.
+Comparing money spent with work done, forecasting cash flow and reporting monthly. [Cash flow and the S-curve](/en/posts/cash-flow-and-s-curve) and [earned value analysis](/en/posts/earned-value-analysis-evm) are the tools. Think of checking your card in the middle of the month instead of opening the statement at the end and asking “where did it all go?”
 
 ### 7. Document control
 
-Keeping drawings, revisions, correspondence and minutes in order, so nobody builds from an old revision. See [document control and revision management](/en/posts/construction-document-control-and-revisions).
+Keeping drawings, revisions, correspondence and minutes in order, so nobody builds from an old revision. See [document control and revision management](/en/posts/construction-document-control-and-revisions). A cook working from an old edition of the recipe is not a bad cook, but the dish still comes out wrong.
 
 ### 8. Variations, escalation and final account
 
@@ -65,6 +65,8 @@ Building [new unit rates](/en/posts/variations-and-new-unit-rates) for work outs
 The best exercise for a newcomer to the technical office is a small but complete package. It can be built around one wall item in 5 days:
 
 <div data-gorsel="paket"></div>
+
+You cannot learn to swim from a book, and you do not start in the middle of the sea either. This package is the shallow end of the pool.
 
 If there is a job at feasibility stage, add a sixth line: choose the building's class and group in the [building unit cost tool](/en/tools/building-unit-cost) and justify it in one sentence. When you review the package, look for the drawing or price behind every figure.
 

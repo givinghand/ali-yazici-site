@@ -4,12 +4,12 @@ seo: "İş programında kritik yol"
 description: "15 günlük kat programında bolluğu hesaplayın. Kalıp ve tesisat gecikmelerinin bitiş tarihini nasıl etkilediğini karşılaştırın."
 answer: "Gecikme işin bolluğundan azsa ve diğer koşullar aynı kalırsa hayır. Örnek katta tesisat kılıflarının 4 gün bolluğu vardır; 2 günlük gecikme 15 günlük bitişi değiştirmez. Kalıp ise kritik yoldadır, 2 günlük gecikme bitişi 17. güne taşır. Kritik yol, toplam bolluğu sıfır olan işler zinciridir."
 date: 2026-05-15
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 ---
 
-Örnekte katın tamamlanması 15 gün sürüyor. Tesisat kılıflarında 4 gün bolluk var. Diğer koşullar aynı kalırsa bu işteki 2 günlük gecikme teslim tarihini değiştirmiyor. Aynı gecikmeyi kritik bir işe uygulayalım: kalıp 2 gün gecikirse kat 17. günde biter.
+Örnekte katın tamamlanması 15 gün sürüyor. Tesisat kılıflarında 4 gün bolluk var. Diğer koşullar aynı kalırsa bu işteki 2 günlük gecikme teslim tarihini değiştirmiyor. Aynı gecikmeyi kritik bir işe uygulayalım: kalıp 2 gün gecikirse kat 17. günde biter. Sabah işe çıkarken de aynı hesabı yaparsınız: çay 5 dakika geç demlenirse yolda içersiniz, ama servisi 5 dakika kaçırırsanız gün kayar.
 
 İş programı, bağımlılıklar ve takvimler doğru girildiğinde [gecikmenin etkisini gösterir](https://www.gao.gov/assets/d1689G.pdf). İlerleme bilgisiyle güncellenmeyen bir Gantt şemasından bu cevap okunamaz.
 
@@ -19,7 +19,7 @@ tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 
 ## 2. Bağımlılıklar
 
-Her aktivitenin öncülü ve ardılı tanımlanır. Çoğu ilişki "bitiş–başlangıç"tır (kalıp bitmeden beton dökülmez), ama "başlangıç–başlangıç" ve gecikmeli ilişkiler de gerçekçi bir program için gereklidir: bir kattaki kaba inşaat ilerlerken alt katta duvar başlayabilir. Öncülü veya ardılı olmayan aktivite (programın başı ve sonu hariç) bir uyarı işaretidir.
+Her aktivitenin öncülü ve ardılı tanımlanır. Çoğu ilişki "bitiş–başlangıç"tır (kalıp bitmeden beton dökülmez), ama "başlangıç–başlangıç" ve gecikmeli ilişkiler de gerçekçi bir program için gereklidir: bir kattaki kaba inşaat ilerlerken alt katta duvar başlayabilir. Öncülü veya ardılı olmayan aktivite (programın başı ve sonu hariç) bir uyarı işaretidir. Önce çorap, sonra ayakkabı. Kravatı ise ikisinden önce de sonra da takabilirsiniz; programcı bu farkı yazan kişidir.
 
 ## 3. Süre tahmini
 
@@ -27,7 +27,7 @@ Süre = miktar ÷ (ekip sayısı × ekip verimi). Metraj ve [birim fiyat analizi
 
 ## 4. Kritik yol
 
-Kritik yol, başlangıçtan bitişe **toplam bolluğu (float) sıfır olan** aktiviteler zinciridir. Tarih kısıtı ve farklı çalışma takvimi yoksa bu zincirdeki bir günlük gecikme bitişi bir gün öteler. Pratikte yalnızca kritik yolu değil, bolluğu birkaç gün olan "kritiğe yakın" aktiviteleri de izlemek gerekir; küçük bir aksama onları kritik yapar.
+Kritik yol, başlangıçtan bitişe **toplam bolluğu (float) sıfır olan** aktiviteler zinciridir. Tarih kısıtı ve farklı çalışma takvimi yoksa bu zincirdeki bir günlük gecikme bitişi bir gün öteler. Pratikte yalnızca kritik yolu değil, bolluğu birkaç gün olan "kritiğe yakın" aktiviteleri de izlemek gerekir; küçük bir aksama onları kritik yapar. Yemekte pilavı beklersiniz ama salata kimseyi bekletmez. Kritik yol, sofranın kurulmasını belirleyen o pilavdır.
 
 ### 6 faaliyetli örnek
 
@@ -52,7 +52,7 @@ A–B–C–E–F dizisindeki işleri **[3 haftalık plana](/sablonlar/uc-haftal
 
 ## 5. Kaynak dengeleme
 
-Bağımlılıklara göre doğru görünen bir program, aynı hafta 3 kalıp ekibi gerektiriyorsa uygulanamaz. Ekip ve vinç gibi kısıtlı kaynakları programa yüklemek, gerçekçi süreyi ortaya çıkarır. Kule vinç kullanımı, yüksek yapılarda çoğu zaman asıl kısıttır.
+Bağımlılıklara göre doğru görünen bir program, aynı hafta 3 kalıp ekibi gerektiriyorsa uygulanamaz. Ekip ve vinç gibi kısıtlı kaynakları programa yüklemek, gerçekçi süreyi ortaya çıkarır. Kule vinç kullanımı, yüksek yapılarda çoğu zaman asıl kısıttır. 4 gözlü ocakta 6 tencere aynı anda kaynamaz; tarif defteri ne derse desin.
 
 Aynı 6 faaliyetle 2 örnek. İlkinde tesisat ekibi 5. güne kadar başka katta, ikincisinde kalıp ekibi 2 gün geç geliyor:
 
@@ -63,7 +63,7 @@ Aynı 6 faaliyetle 2 örnek. İlkinde tesisat ekibi 5. güne kadar başka katta,
 
 ## 6. Temel plan ve güncelleme
 
-Onaylanan program **temel plan** (baseline) olarak dondurulur. Sonra her hafta ya da ay, gerçekleşen başlangıç–bitiş tarihleri ve kalan süreler girilir. Temel plan ile güncel programın karşılaştırması, gecikmenin nerede başladığını gösterir ve süre uzatımı talebine eklenir.
+Onaylanan program **temel plan** (baseline) olarak dondurulur. Sonra her hafta ya da ay, gerçekleşen başlangıç–bitiş tarihleri ve kalan süreler girilir. Temel plan ile güncel programın karşılaştırması, gecikmenin nerede başladığını gösterir ve süre uzatımı talebine eklenir. Kilo vermeye başlarken tartıldığınız günkü rakamı bir kenara yazmazsanız, 2 ay sonra ne kadar verdiğinizi bilemezsiniz.
 
 ## Sık yapılan hatalar
 

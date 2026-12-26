@@ -4,7 +4,7 @@ seo: "2026 yapı yaklaşık birim maliyetleri"
 description: "2026 yapı yaklaşık birim maliyetleri tablosunda yapı grubunu bulun. Alan ve KDV etkisini apartman örneğiyle hesaplayın."
 answer: "Yapınızı tarif eden satırı 3 Şubat 2026 tarihli ve 33157 sayılı Resmî Gazete’deki tebliğde bulun, o satırdaki KDV hariç TL/m² bedelini toplam inşaat alanıyla çarpın. Örnek: 3 katın üzerinde, 21,50 m’ye kadar bir konut III.B grubundadır; 1.500 × 21.050 = 31.575.000 TL. Bu tutar mimarlık ve mühendislik hizmet bedellerinde kullanılır, yapım bütçesi değildir."
 date: 2026-02-27
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [yapı-yaklaşık-maliyeti, birim-maliyet, maliyet, ruhsat, temel-bilgi]
 ---
@@ -23,7 +23,7 @@ Bakanlığın, yapıları karmaşıklığına ve kullanımına göre 5 sınıfa 
 - **KDV hariçtir,**
 - arsa bedeli, proje, ruhsat ve harç giderlerini içermez.
 
-Bu bedel piyasa fiyatı ya da teklif değildir; resmî hesaplarda kullanılır.
+Bu bedel piyasa fiyatı ya da teklif değildir; resmî hesaplarda kullanılır. Kasko değer listesi gibi düşünün: arabanızı o fiyata satamazsınız, ama resmî hesap o listeden yürür.
 
 ## Nerede kullanılır?
 
@@ -82,6 +82,8 @@ Bu sayfa **2026 yılına aittir**; eski tarihli bir hesabı kontrol ederken doğ
 - **Konutta yüksekliğe bakın:** 3 kata kadar, 3 kat dahil, konut III.A; 3 katın üzerinde ve yüksekliği 21,50 m'ye kadar (dahil) konut III.B grubundadır. Daha yüksek konutlar ve karma yapılar üst gruplara çıkar.
 - **Karma yapılarda baskın kullanımı değil, tebliğdeki tanımı esas alın:** Tebliğ bazı karma kullanımları ayrıca tanımlar. Emin değilseniz belediyenin imar müdürlüğüne sorun.
 
+Kargoda 1 gram fazla gelen paketin bir üst tarifeye geçmesi gibi; bir kat ya da birkaç santimetre bütün hesabı değiştirir.
+
 ## Adım adım örnek hesap
 
 Diyelim ki 5 katlı, yüksekliği 21,50 m'yi aşmayan ve toplam inşaat alanı **1.500 m²** olan bir apartman yapılacak.
@@ -102,7 +104,7 @@ Bu rakam, örneğin proje hizmet bedellerinin hesaplanacağı tabandır. Gerçek
 
 ## Teknik ofis için kısa not
 
-Fizibilite aşamasında kendi maliyet tahmininizi bu tabloyla karşılaştırmak iyi bir alışkanlıktır. Kendi rakamınız belirgin biçimde altındaysa tesisat, dış saha ve genel giderin hesaba girip girmediğini kontrol edin. Ardından [birim fiyat analizi](/yazilar/birim-fiyat-analizi-nasil-yapilir) ve sözleşme süresince enflasyon etkisi için [fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir) yazılarına bakabilirsiniz.
+Fizibilite aşamasında kendi maliyet tahmininizi bu tabloyla karşılaştırmak iyi bir alışkanlıktır. Kendi rakamınız belirgin biçimde altındaysa tesisat, dış saha ve genel giderin hesaba girip girmediğini kontrol edin. Ardından [birim fiyat analizi](/yazilar/birim-fiyat-analizi-nasil-yapilir) ve sözleşme süresince enflasyon etkisi için [fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir) yazılarına bakabilirsiniz. Kendi hesabınız çok ucuz çıktıysa sevinmeden önce listede neyi unuttuğunuza bakın; market arabası hafifse çoğu zaman bir şey rafta kalmıştır.
 
 ## Kaynak
 

@@ -4,7 +4,7 @@ seo: "Was bestimmt die Kosten eines AS/RS-Lagers?"
 description: "Wie ändert der Schritt von 6 auf 8 Gassen das Budget eines Lagers für 55.000 Paletten? Kosten für Geräte, Schienen und Automatisierung im Vergleich."
 answer: "Bei gleichem Ziel von 55.000 Paletten und gleicher Grundfläche von rund 7.425 m² steigt das Beispielbudget von 6 auf 8 Gassen um 1.503.248 € (8,9 %); etwa 64 % davon entfallen auf Regalbediengeräte, Schienen und Fördertechnik. Das Gesamtbudget bestimmen Kapazität und Geometrie, Stahl, Maschinen, Software, Bauarbeiten, Indizes und Wechselkurse sowie der Leistungsumfang."
 date: 2026-11-27
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, Lager, Kosten, Regale, Ausschreibung]
 ---
@@ -15,7 +15,7 @@ Ein automatisches Lager- und Bereitstellungssystem (**AS/RS**) nutzt die Höhe: 
 
 ## 1. Kapazität und Geometrie
 
-Palettenzahl, Palettenmaß und -gewicht, Gebäudehöhe und Gassenzahl bestimmen den Rest der Anlage. Mit der Höhe wächst die Kapazität je Quadratmeter, aber der Stahlbau wird schwerer und das Regalbediengerät teurer. Vergleichen Sie bei der Wahl der Höhe die gesparte Fläche mit dem zusätzlichen Stahl und den Maschinen.
+Palettenzahl, Palettenmaß und -gewicht, Gebäudehöhe und Gassenzahl bestimmen den Rest der Anlage. Mit der Höhe wächst die Kapazität je Quadratmeter, aber der Stahlbau wird schwerer und das Regalbediengerät teurer. Vergleichen Sie bei der Wahl der Höhe die gesparte Fläche mit dem zusätzlichen Stahl und den Maschinen. Das ist wie ein Haus aufzustocken: Das Grundstück kostet nichts extra, aber jede neue Etage lastet auf den Stützen darunter.
 
 ## 2. Regal und Stahlbau
 
@@ -23,7 +23,7 @@ Das Regal gehört zu den größten Posten und hängt vor allem von der **Stahlto
 
 ## 3. Geräte und Förderer
 
-Die Zahl der Regalbediengeräte ergibt sich aus der Gassenzahl und dem geforderten Ein- und Auslagerdurchsatz. Förderer, Heber und Verschiebewagen in der Vorzone gehören ebenfalls dazu. Diese Posten werden meist **in Euro bepreist** und tragen deshalb ein Währungsrisiko.
+Die Zahl der Regalbediengeräte ergibt sich aus der Gassenzahl und dem geforderten Ein- und Auslagerdurchsatz. Förderer, Heber und Verschiebewagen in der Vorzone gehören ebenfalls dazu. Diese Posten werden meist **in Euro bepreist** und tragen deshalb ein Währungsrisiko. Eine Maschine kommt nie allein: Schiene, Förderer und ihren Platz in der Software bringt sie gleich mit.
 
 ## 4. Software und Steuerung
 
@@ -31,15 +31,15 @@ Lagerverwaltung (WMS), Materialflusssteuerung (WCS/MFC), SPS und Inbetriebnahme 
 
 ## 5. Bauarbeiten
 
-Baugrunduntersuchung, Gründung und Bodenplatte, Ebenheitstoleranzen, Brandschutz (vor allem Sprinkler), Fassade und Dach, Elektroinfrastruktur. Bei einem AS/RS ist die Ebenheitstoleranz des Bodens viel enger als in einer gewöhnlichen Halle und wirkt auf die Betonkosten. Auch Bühnen und Zugangsgeräte für die Montage kommen als eigene Zeile ins Budget.
+Baugrunduntersuchung, Gründung und Bodenplatte, Ebenheitstoleranzen, Brandschutz (vor allem Sprinkler), Fassade und Dach, Elektroinfrastruktur. Bei einem AS/RS ist die Ebenheitstoleranz des Bodens viel enger als in einer gewöhnlichen Halle und wirkt auf die Betonkosten. Auch Bühnen und Zugangsgeräte für die Montage kommen als eigene Zeile ins Budget. Zu Hause schieben Sie eine gefaltete Serviette unter das kurze Tischbein. Bei einem 30 m hohen Regal geht das nicht: Aus ein paar Millimetern am Boden werden oben Zentimeter.
 
 ## 6. Indizes und Währung
 
-In den Monaten zwischen Angebot, Vertrag und Übergabe ändern sich Wechselkurse und Preisindizes. In der Türkei verfolgt man für örtliche Posten TÜFE und Yİ-ÜFE und für importierte Anlagen den Eurokurs; Bindefrist und Preisanpassungsklausel sollten zu diesem Risiko passen. Deshalb liest das Werkzeug den Kurs der türkischen Zentralbank und die Indizes aus aktuellen Daten.
+In den Monaten zwischen Angebot, Vertrag und Übergabe ändern sich Wechselkurse und Preisindizes. In der Türkei verfolgt man für örtliche Posten TÜFE und Yİ-ÜFE und für importierte Anlagen den Eurokurs; Bindefrist und Preisanpassungsklausel sollten zu diesem Risiko passen. Deshalb liest das Werkzeug den Kurs der türkischen Zentralbank und die Indizes aus aktuellen Daten. Wer heute ein Angebot einholt und erst in 6 Monaten unterschreibt, will beim Gemüsehändler Tomaten zum Preis vom letzten Winter.
 
 ## 7. Gewinn, Risiko, Steuer
 
-Gemeinkosten, Gewinn, Risikozuschlag und Mehrwertsteuer kommen zuletzt. Ist der Umfang unklar (etwa ob das Gebäude enthalten ist oder wer den Brandschutz stellt), wächst der Risikozuschlag. Listen Sie vor der Anfrage in einer Tabelle auf, was enthalten ist und was nicht.
+Gemeinkosten, Gewinn, Risikozuschlag und Mehrwertsteuer kommen zuletzt. Ist der Umfang unklar (etwa ob das Gebäude enthalten ist oder wer den Brandschutz stellt), wächst der Risikozuschlag. Listen Sie vor der Anfrage in einer Tabelle auf, was enthalten ist und was nicht. Ein Angebot ohne festgelegten Umfang ist wie ein Abendessen, bei dem niemand gesagt hat, wer zahlt. Bis die Rechnung kommt, sind alle bester Laune.
 
 ## 6 oder 8 Gassen
 

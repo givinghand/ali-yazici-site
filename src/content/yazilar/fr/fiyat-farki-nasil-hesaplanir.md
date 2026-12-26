@@ -4,14 +4,14 @@ seo: "Comment se calcule la révision de prix ?"
 description: "Pourquoi l’indice général et l’indice pondéré diffèrent-ils sur un paiement de 10 millions de TL ? L’effet des mois, des poids et des arrondis."
 answer: "Dans les travaux publics turcs, la révision de prix est F = An × B × (Pn − 1). An est le montant révisable, B un coefficient fixe (0,90) et Pn le rapport d’indices. Dans la méthode générale, Pn vient d’un seul indice ; dans la méthode pondérée, de 8 termes avec les poids du dossier d’appel d’offres. Dans l’exemple de 10 millions de TL, l’écart est de 582 976,35 TL. Le contrat et le dossier disent quelle méthode s’applique."
 date: 2026-04-24
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [révision de prix, situation de travaux, Yİ-ÜFE, TÜFE, marché public]
 ---
 
 Dans l’exemple de 10 millions de TL, l’indice général et le calcul pondéré s’écartent de **582 976,35 TL**. Pour un marché public de travaux turc, la méthode dépend du dossier d’appel d’offres et du contrat. Pour comprendre l’écart, comparez les codes d’indices et les mois.
 
-Si l’on choisit un indice du mauvais mois ou de la mauvaise série, la formule est juste et le résultat reste faux. Le [calculateur de révision](/fr/tools/price-escalation) charge les indices des mois choisis ; comparez les codes avec votre dossier.
+Si l’on choisit un indice du mauvais mois ou de la mauvaise série, la formule est juste et le résultat reste faux. Le [calculateur de révision](/fr/tools/price-escalation) charge les indices des mois choisis ; comparez les codes avec votre dossier. L’idée est simple : si le pain valait 10 le jour où vous avez obtenu le marché et 15 le jour des travaux, la formule dit qui paie les 5 de différence.
 
 ## La formule
 
@@ -20,6 +20,8 @@ Si l’on choisit un indice du mauvais mois ou de la mauvaise série, la formule
 - **An :** le montant révisable. La valeur, aux prix du contrat, du travail prévu ce mois-là au planning approuvé.
 - **B :** un coefficient fixe, **0,90**. La révision se calcule sur 90 % du paiement ; les 10 % restants sont considérés comme le bénéfice de l’entreprise et n’en reçoivent pas.
 - **Pn :** le coefficient de révision. Il montre, en valeur pondérée, de combien les éléments ont augmenté du mois de l’appel d’offres au mois d’exécution.
+
+Lisez Pn comme la hausse de votre panier de courses. Si Pn vaut 1,20, le même panier coûte 20 % de plus que le jour de l’appel d’offres.
 
 ## Comment se construit Pn ?
 
@@ -67,7 +69,7 @@ Supposons un appel d’offres en novembre 2025 et un planning qui prévoit 10 
 
 Pn est arrondi à 6 décimales dans le tableau, donc un calcul à la main diffère de quelques lires ; l’outil utilise le coefficient non arrondi. Vérifiez dans votre dossier combien de décimales prend le calcul officiel.
 
-La colonne pondérée utilise des poids d’exemple : a = 0,30, b1 = 0,20, b2 = 0,20, b3 (gazole) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. L’écart de 582 976,35 TL vient du panier formé par ces poids, qui a monté plus vite que l’indice général ; d’autres poids peuvent inverser le résultat. Lisez la méthode dans le contrat, pas dans la taille du résultat.
+La colonne pondérée utilise des poids d’exemple : a = 0,30, b1 = 0,20, b2 = 0,20, b3 (gazole) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. L’écart de 582 976,35 TL vient du panier formé par ces poids, qui a monté plus vite que l’indice général ; d’autres poids peuvent inverser le résultat. Lisez la méthode dans le contrat, pas dans la taille du résultat. L’indice général est la cuisine moyenne du pays, la formule pondérée est la vôtre. Si vous cuisinez beaucoup de viande, sa hausse vous touche bien avant la moyenne.
 
 Calculez la révision chaque mois et suivez le cumul ; la même ligne entre dans le plan de trésorerie.
 
@@ -80,7 +82,7 @@ Si Pn passe sous 1 (l’indice baisse), la révision est **négative** et se dé
 | 1,03 | 10 000 000 × 0,90 × 0,03 | **+270 000 TL** | S’ajoute au paiement |
 | 0,97 | 10 000 000 × 0,90 × (−0,03) | **−270 000 TL** | Se déduit du paiement |
 
-Le signe moins n’est pas une erreur ; il montre que l’indice a baissé de 3 % depuis le mois de l’appel d’offres.
+Le signe moins n’est pas une erreur ; il montre que l’indice a baissé de 3 % depuis le mois de l’appel d’offres. La balance penche dans les deux sens ; quand les prix baissent, la différence revient au maître d’ouvrage.
 
 ## Erreurs courantes
 

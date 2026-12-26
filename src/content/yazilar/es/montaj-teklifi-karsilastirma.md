@@ -4,13 +4,14 @@ seo: "Comparar ofertas de montaje más allá del precio por tonelada"
 description: "Lleve 2 ofertas de montaje de las mismas 1.000 toneladas al mismo alcance: grúa, gruista, descarga, plus de turno y medida de la tonelada."
 answer: "Los precios por tonelada solo se pueden comparar con el mismo alcance. Grúa, gruista, descarga, plus de turno, movilización, esperas y la forma de medir la tonelada varían de una oferta a otra. En el ejemplo, una oferta que parece un 12 % más cara resulta 2.000 € más barata al sumar lo que falta; si las toneladas se pesan en báscula, el orden vuelve a cambiar."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [oferta, montaje, subcontratista, estructura metálica, comparación de ofertas, precio unitario, contrato]
 ---
 
 2 ofertas para el mismo tonelaje se separan un 12 %. La primera incluye la grúa; la segunda cobra aparte hasta el gruista.
 
-El precio por tonelada es una cifra corta, así que se lee primero. Pero la diferencia suele venir de lo que incluye el precio y no de la cuadrilla. Las 2 ofertas y todos los importes de abajo son ejemplos.
+El precio por tonelada es una cifra corta, así que se lee primero. Pero la diferencia suele venir de lo que incluye el precio y no de la cuadrilla. Las 2 ofertas y todos los importes de abajo son ejemplos. Ya conoce el vuelo barato: billete 30 €, maleta 40 €, asiento 15 €. Al final sale mejor la compañía que parecía cara.
 
 ## 2 ofertas a primera vista
 
@@ -24,7 +25,7 @@ A parece 24.000 €, es decir un 12 %, más cara que B. Mientras no se abran la
 
 ## Igualar el alcance
 
-Busque cada partida en las 2 ofertas y márquela como «incluida», «no incluida» o «no indicada». Lo no indicado trátelo como no incluido y pregunte al ofertante.
+Busque cada partida en las 2 ofertas y márquela como «incluida», «no incluida» o «no indicada». Lo no indicado trátelo como no incluido y pregunte al ofertante. A quien más le gusta el «no lo pone» es a quien luego pasará la factura de extras.
 
 | Partida | A | B | Suma a A | Suma a B |
 |---|---|---|---:|---:|
@@ -49,7 +50,7 @@ El tonelaje también forma parte del alcance. El pago puede basarse en 3 pesos:
 - **Según la lista de fabricación:** con placas de unión, tornillos y un aumento por soldadura,
 - **Según báscula:** pesado con pintura, recubrimiento y embalaje.
 
-Supongamos que la báscula da un 3 % más que el peso calculado de la misma estructura. Si la oferta A se paga por báscula, pasa a 1.000 × 1,03 × 224 = 230.720 €, es decir 6.720 € más. Su total con igual alcance sube a 238.720 € y ahora A es 4.720 € **más cara**. Una sola definición ha invertido el orden por segunda vez.
+Supongamos que la báscula da un 3 % más que el peso calculado de la misma estructura. Si la oferta A se paga por báscula, pasa a 1.000 × 1,03 × 224 = 230.720 €, es decir 6.720 € más. Su total con igual alcance sube a 238.720 € y ahora A es 4.720 € **más cara**. Una sola definición ha invertido el orden por segunda vez. En la carnicería se pregunta si el peso es con hueso o sin hueso. Con el acero la pregunta es la misma.
 
 Por eso, al pedir ofertas, indique la definición de tonelada además del tonelaje.
 
@@ -63,7 +64,7 @@ Algunas condiciones no entran en el total, pero cambian la oferta:
 | Montaje por día | 14 t | 11 t | La grúa y la cuadrilla detrás de la cifra |
 | Duración del montaje | 72 días laborables | 91 días laborables | Fecha final y fechas intermedias |
 
-A monta 1.000 toneladas en 72 días laborables, B en 91. Con 6 días por semana, las 12 semanas de grúa de la tabla alcanzan para A, pero no para B. Con una grúa a 1.750 € por semana, 19 días laborables más suman unos 5.500 €.
+A monta 1.000 toneladas en 72 días laborables, B en 91. Con 6 días por semana, las 12 semanas de grúa de la tabla alcanzan para A, pero no para B. Con una grúa a 1.750 € por semana, 19 días laborables más suman unos 5.500 €. El mecánico con la hora barata que tarda 2 días sale más caro que el caro que acaba antes de comer.
 
 ## Fijar la fecha de los precios
 

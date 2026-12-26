@@ -4,7 +4,7 @@ seo: "Site culture: New Zealand vs Türkiye"
 description: "How we prepared for council inspections on a housing project in Auckland, and which site habits could also work in Türkiye."
 answer: "The day before each council inspection we went through the same checklist with our own team; a single defect found before closing up could stop the work until a new appointment. We matched order quantities to the take-off from the model and kept information requests, inspection records and photos in one system."
 date: 2026-08-21
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kariyer
 tags: [new-zealand, construction-site, cost, career, abroad]
 ---
@@ -21,9 +21,9 @@ I only describe what I saw on the sites where I worked.
 
 ## Consent and inspection
 
-In New Zealand, once the **building consent** is granted, the work progresses through **inspections** carried out by council inspectors who visit the site at set stages. At stages such as foundations, reinforcement, framing and services before they are closed in, you do not move to the next stage without approval. Inspection appointments were therefore activities in the weekly programme.
+In New Zealand, once the **building consent** is granted, the work progresses through **inspections** carried out by council inspectors who visit the site at set stages. At stages such as foundations, reinforcement, framing and services before they are closed in, you do not move to the next stage without approval. Inspection appointments were therefore activities in the weekly programme. Think of a vehicle inspection, except that it comes at every stage of the job: no stamp, no driving on.
 
-A simple example shows the effect on the calendar: if the pre-line inspection finds a single defect, the wall cannot be closed and a new appointment is needed. If that is 3 working days away and a 4-person plasterboard crew is waiting behind it, the loss is 3 days × 4 people = **12 person-days**, while the repair itself may take half an hour. The figures are chosen to illustrate the effect and do not belong to a particular project. The **internal inspection** with the same list one day earlier was meant to reduce that waiting risk.
+A simple example shows the effect on the calendar: if the pre-line inspection finds a single defect, the wall cannot be closed and a new appointment is needed. If that is 3 working days away and a 4-person plasterboard crew is waiting behind it, the loss is 3 days × 4 people = **12 person-days**, while the repair itself may take half an hour. The figures are chosen to illustrate the effect and do not belong to a particular project. The **internal inspection** with the same list one day earlier was meant to reduce that waiting risk. When half an hour of work can cost 12 person-days, you learn to clean your room before your mother checks it.
 
 ## Quantity and ordering discipline
 
@@ -31,7 +31,7 @@ Order quantities were matched to take-off from the BIM model, and over-ordering 
 
 ## Records
 
-We kept RFIs, changes, inspection records and photos in one system. A question solved verbally on site was also recorded that day. The date of the decision and the related photo could be found in the same record.
+We kept RFIs, changes, inspection records and photos in one system. A question solved verbally on site was also recorded that day. The date of the decision and the related photo could be found in the same record. A verbal decision is written in chalk; it is gone with the first rain.
 
 ## Team structure
 

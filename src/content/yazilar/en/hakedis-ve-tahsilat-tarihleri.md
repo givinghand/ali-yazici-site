@@ -4,13 +4,14 @@ seo: "From Approved Payment to Cash: 6 Dates to Track"
 description: "Track measurement, application, approval, invoice, due date and receipt on one line. Includes an example with part payment and advance recovery."
 answer: "Approval shows that the client accepts the amount, not that the money has arrived. If May work is approved in June and paid in July, it appears under May in the production report, June in the receivables list and July in the cash table. With advance recovery and retention, the amount payable is also lower than the value approved."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [progress-payment, receipts, cash-flow, advance-payment, retention, receivables, technical-office]
 ---
 
 May’s work was approved in June. If the money comes in July, which month should each report show?
 
-All 3 months are right, because 3 reports describe 3 different events. The confusion starts when all of them are called “the May payment”. The contracts, dates and amounts below are illustrative, and the amounts exclude VAT.
+All 3 months are right, because 3 reports describe 3 different events. The confusion starts when all of them are called “the May payment”. The contracts, dates and amounts below are illustrative, and the amounts exclude VAT. An engagement, a wedding and a honeymoon each have their own date; if someone asks “when was it?”, you first ask which one they mean.
 
 ## 6 dates on one line
 
@@ -21,7 +22,7 @@ Contract A has no advance payment and no deductions. Progress payment no. 5 move
 | 31 May | 3 June | 12 June | 15 June | 15 July | 17 July |
 | TRY 1,000,000 | TRY 1,000,000 | TRY 1,000,000 | TRY 1,000,000 | TRY 1,000,000 | TRY 1,000,000 |
 
-It took 47 days from measurement to money: 12 days for measurement, application and approval, 3 for the invoice, 30 for the payment term and 2 of delay. To shorten it, first see which part is long. The payment term is in the contract; the first 12 days are largely in your own hands.
+It took 47 days from measurement to money: 12 days for measurement, application and approval, 3 for the invoice, 30 for the payment term and 2 of delay. To shorten it, first see which part is long. The payment term is in the contract; the first 12 days are largely in your own hands. Before you complain that the food is late, check what time you placed the order.
 
 ## Which report, which month?
 
@@ -53,7 +54,7 @@ The TRY 300,000 still outstanding is not the same as money that will never come:
 - **TRY 60,000 of retention** is owed to you, but depends on the acceptance conditions. Track it on its own line.
 - **TRY 300,000 of balance** is an overdue receivable. This is the amount to chase.
 
-Add the 3 up as “TRY 600,000 unpaid” and you will send the client an incorrect letter.
+Add the 3 up as “TRY 600,000 unpaid” and you will send the client an incorrect letter. You would be chasing someone for a debt they have paid and a deposit they have left, and the TRY 300,000 you are rightly owed gets lost in the noise.
 
 ## Monthly cash table
 
@@ -69,7 +70,7 @@ Both contracts together, in TRY, excluding retention:
 
 Receivable at month end = previous receivable + net approved − received. For July: 1,000,000 + 900,000 − 1,000,000 = TRY 900,000. Total receipts are TRY 1,900,000 and total work TRY 2,200,000; the TRY 300,000 between them is advance recovery and retention.
 
-The “received” column goes into the [cash flow and S-curve](/en/posts/cash-flow-and-s-curve) calculation. Put the “work done” column there instead and in June you will start spending money you do not have.
+The “received” column goes into the [cash flow and S-curve](/en/posts/cash-flow-and-s-curve) calculation. Put the “work done” column there instead and in June you will start spending money you do not have. An approved payment is not cash in your wallet; you cannot hand an approval letter to the cashier.
 
 ## Variations awaiting approval
 

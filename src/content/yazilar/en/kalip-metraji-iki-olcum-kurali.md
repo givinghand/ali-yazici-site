@@ -4,13 +4,14 @@ seo: "Formwork Take-off: Door Openings and Reveals"
 description: "Measure one wall under 2 measurement rules. Handle the door opening and reveals without double counting and see why you get 27.22 or 30.00 m²."
 answer: "The gap usually comes from the measurement rule, not from a measuring error. One rule deducts the door opening and adds the reveals; another leaves small openings in and does not pay reveals separately. The example wall gives 27.22 m² under the first and 30.00 m² under the second. Mixing them, leaving the opening in and adding the reveals as well, over-measures at 31.62 m²."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [take-off, formwork, openings, reveals, measurement-rule, progress-payment]
 ---
 
 2 crews measured the same wall. One deducted the door opening. The other left it in and listed the reveals separately.
 
-Before you get the tape out again, read the measurement clause in the contract. Both crews may have taken the same dimensions and applied different rules. The wall and the 2 rules below are illustrative; on your own job, follow the unit price description or the contract.
+Before you get the tape out again, read the measurement clause in the contract. Both crews may have taken the same dimensions and applied different rules. The wall and the 2 rules below are illustrative; on your own job, follow the unit price description or the contract. Ask how big a flat is and the agent quotes gross while you quote net. Both of you are right, and it takes a while to realise you mean the same flat.
 
 ## One drawing
 
@@ -49,7 +50,7 @@ The rule says that openings up to 4.00 m² on one face are not deducted and that
 
 ## When the rules get mixed
 
-The second crew’s sheet leaves the opening in and lists the reveals: 30.00 + 1.62 = **31.62 m²**. That result fits neither rule. The reason for not deducting the opening is to cover the work on the reveals; adding them again pays for the same work twice.
+The second crew’s sheet leaves the opening in and lists the reveals: 30.00 + 1.62 = **31.62 m²**. That result fits neither rule. The reason for not deducting the opening is to cover the work on the reveals; adding them again pays for the same work twice. It is like paying for “haircut, wash included” and then being charged for the wash.
 
 It happens the other way round too. A crew that deducts the opening and forgets the reveals gets 25.60 m² and never measures 1.62 m² of formwork it actually built.
 
@@ -73,7 +74,7 @@ Before measuring, find these 4 answers in the contract and write them at the top
 3. Are return faces such as reveals, upstands and edges measured separately?
 4. Does the same rule apply in the main contract and in the subcontract?
 
-The fourth question is the expensive one. If the client pays you for 27.22 m² and you pay the subcontractor for 30.00 m², the difference comes out of your pocket on every floor.
+The fourth question is the expensive one. If the client pays you for 27.22 m² and you pay the subcontractor for 30.00 m², the difference comes out of your pocket on every floor. Buy tangerines by the kilo and sell them by the piece, and you cannot claim a profit without looking at their size.
 
 ## Entering it in the template
 

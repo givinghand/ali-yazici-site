@@ -4,14 +4,14 @@ seo: "How to write a daily site report"
 description: "Count people who work both shifts once. Follow waiting time, daily output and deliveries in a sample site report."
 answer: "Subtract people who work both shifts once from the shift totals: with 18 on days, 10 in the evening and 4 on both, there are 24 different formwork workers on site. A daily report records weather, crews and plant, work by area, deliveries, instructions, inspections, delays and photos on the same day. Work completed and work accepted are written separately."
 date: 2026-08-10
-updated: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [site-management, reporting, documents, payments, basics]
 ---
 
 18 formwork workers were on the day shift and 10 on the evening shift. 4 people worked both. The daily report shows **24 different formwork workers**; to find the total hours you need each person's start and finish time.
 
-A daily site report should show who was on site, what they completed and why any work stopped. 3 months later the same record is opened again for a payment or a time claim.
+A daily site report should show who was on site, what they completed and why any work stopped. 3 months later the same record is opened again for a payment or a time claim. Do you remember what you had for lunch last Tuesday? Nobody remembers how many people were on site on a Tuesday 3 months ago either.
 
 ## Why the daily report matters
 
@@ -19,6 +19,8 @@ A daily site report should show who was on site, what they completed and why any
 - **Evidence:** Variations, delays and extension-of-time claims rely on the record written that day.
 - **Control:** The gap between the crew size a subcontractor claims and the number counted on site only shows up in daily records.
 - **Planning:** Actual productivity is the most reliable input for estimating the duration of later work.
+
+The report is the dashcam of the site. Most days it seems to record for nothing, and on the day of the crash it is the first thing you reach for.
 
 ## What the report should include
 
@@ -57,7 +59,7 @@ The 51 people are found like this: formwork 18 + 10 − 4 = 24, other crews 12 +
 
 Multiply the waiting time by the number of people: rain 6 × 1.50 = 9.0, crane 18 × 0.75 = 13.5 person-hours. Waiting that day came to **22.5 person-hours**. Instead of "work was disrupted by rain", write the time, the crew and the number of people. The sum changes if part of the crew moves to other work: [the crane waited 2 hours, what about the crew?](/en/posts/crane-waiting-time-and-crew)
 
-"Completed" and "accepted" are 2 stages. If the work is done but not inspected, add "awaiting inspection" to the line.
+"Completed" and "accepted" are 2 stages. If the work is done but not inspected, add "awaiting inspection" to the line. The glasses may be washed, but the job is not over until someone holds one up to the light.
 
 ## Tracing one delay
 
@@ -81,7 +83,7 @@ The time, area and photo number must be the same in all 5 documents; if they dif
 
 ## How the report links to payments and claims
 
-The daily report is not a payment document on its own, but it underpins many others. It shows on which day, under which instruction and with how many people a variation was carried out; the process is in [variations and new unit rates](/en/posts/variations-and-new-unit-rates). It records the cause and duration of delays, the first step in showing their effect on the programme. Together with measurement sheets it shortens [progress payment](/en/posts/what-is-a-progress-payment-hakedis) disputes.
+The daily report is not a payment document on its own, but it underpins many others. It shows on which day, under which instruction and with how many people a variation was carried out; the process is in [variations and new unit rates](/en/posts/variations-and-new-unit-rates). It records the cause and duration of delays, the first step in showing their effect on the programme. Together with measurement sheets it shortens [progress payment](/en/posts/what-is-a-progress-payment-hakedis) disputes. With good reports the argument is short: open the file, find the page, everyone goes back to work.
 
 ## Paper or digital?
 
@@ -113,4 +115,3 @@ Not always mandatory, but a strong habit. Work that will be covered up (services
 At least until the final account and final acceptance are complete, and usually longer in case of disputes. The close-out steps are in [final account and acceptance](/en/posts/final-account-and-acceptance).
 
 **[Download the daily site report template (.xlsx)](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx)** · [All templates](/en/templates)
-

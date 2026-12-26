@@ -4,7 +4,7 @@ seo: "Tipos de estanterías de almacén"
 description: "Compare la estantería convencional, la de doble fondo y la de shuttle por acceso al palé, rotación y superficie."
 answer: "Los principales sistemas de estantería para palés son convencional, doble fondo, compacta (drive-in), push-back, dinámica, móvil, con shuttle, cantilever y almacén automático (AS/RS). La convencional sirve cuando hay que llegar a cada palé; la compacta y la de shuttle, para muchos palés del mismo producto. En un AS/RS el acceso depende de la distribución y del fondo."
 date: 2026-10-30
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [estantería, almacén, estantería para palés, AS/RS, conceptos básicos]
 ---
@@ -16,7 +16,7 @@ tags: [estantería, almacén, estantería para palés, AS/RS, conceptos básicos
 - **Acceso:** ¿se puede llegar a cada palé sin mover otro?
 - **Densidad:** ¿cuántos palés caben en la misma superficie?
 
-En la mayoría de las estanterías, cuanto mayor es la densidad, más difícil es llegar a un palé concreto.
+En la mayoría de las estanterías, cuanto mayor es la densidad, más difícil es llegar a un palé concreto. Como en un patio pequeño con los coches uno detrás de otro: caben muchos, pero cuando quiere salir el del fondo todos buscan las llaves.
 
 La tercera idea es la rotación:
 
@@ -26,7 +26,7 @@ La tercera idea es la rotación:
 
 ## 1. Estantería convencional
 
-Cada palé da a un pasillo y la carretilla llega directamente.
+Cada palé da a un pasillo y la carretilla llega directamente. Como en una biblioteca: sea cual sea el libro, el lomo mira hacia usted.
 
 - **Ventajas:** acceso directo a cada palé, bajo coste inicial, montaje sencillo.
 - **Inconvenientes:** los pasillos ocupan mucho; poco aprovechamiento del suelo.
@@ -52,7 +52,7 @@ La carretilla **entra en** la estantería. Los palés van uno tras otro sobre ca
 
 ## 4. Push-back
 
-Los palés van sobre carriles o carros algo inclinados. Uno nuevo empuja hacia atrás el de delante; al retirar el de delante, avanza el siguiente. Funciona en LIFO.
+Los palés van sobre carriles o carros algo inclinados. Uno nuevo empuja hacia atrás el de delante; al retirar el de delante, avanza el siguiente. Funciona en LIFO. Piense en un expositor de bebidas con muelle: se empuja una botella y, al coger la de delante, avanza la siguiente.
 
 - **Para:** almacenes de densidad media que quieren un acceso más rápido que en la compacta.
 
@@ -64,7 +64,7 @@ Los palés bajan por gravedad sobre rodillos inclinados de un extremo al otro. S
 
 ## 6. Estantería móvil
 
-Las estanterías van sobre bases que se mueven por carriles en el suelo. Solo hay un pasillo abierto; se desplazan para abrir el que se necesita.
+Las estanterías van sobre bases que se mueven por carriles en el suelo. Solo hay un pasillo abierto; se desplazan para abrir el que se necesita. Es el hermano mayor de los armarios con manivela de los archivos de hospital: están todos pegados y se abre el pasillo donde hace falta.
 
 - **Ventajas:** acceso parecido a la convencional con muchos menos pasillos.
 - **Inconvenientes:** hay que esperar a que se abra el pasillo; poco movimiento por hora.
@@ -114,7 +114,7 @@ La forma correcta de comparar es dar a todas la misma necesidad. Ejemplo: **1.00
 | Shuttle | No | La lógica del canal es la misma; empieza a tener sentido a partir de 20 palés por producto. |
 | AS/RS (un fondo) | Sí | Llega a cada palé y ocupa poco con pasillos estrechos. Se adelanta cuando el suelo es caro o el almacén trabaja a más de 2 turnos. |
 
-Aquí la decisión queda entre 2: **convencional** y **AS/RS de un fondo**. Con 50 palés por producto en vez de 5, irían delante la compacta y el shuttle. Si se queda con la automatización, ponga sus medidas para un escenario de 5.000 palés en la [herramienta de coste AS/RS](/es/tools/asrs-turnkey) y calcule el retorno con el [artículo sobre recuperación](/es/posts/asrs-payback-period).
+Aquí la decisión queda entre 2: **convencional** y **AS/RS de un fondo**. Con 50 palés por producto en vez de 5, irían delante la compacta y el shuttle. Si se queda con la automatización, ponga sus medidas para un escenario de 5.000 palés en la [herramienta de coste AS/RS](/es/tools/asrs-turnkey) y calcule el retorno con el [artículo sobre recuperación](/es/posts/asrs-payback-period). Así que «¿qué estantería es mejor?» no es la primera pregunta. Es como comprar zapatos: primero se mide el pie, luego se miran los modelos.
 
 ## 5 preguntas previas
 

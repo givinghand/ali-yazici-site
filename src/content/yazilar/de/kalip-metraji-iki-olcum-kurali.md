@@ -4,13 +4,14 @@ seo: "Schalung aufmessen: Türöffnung und Leibungen"
 description: "Eine Wand nach 2 Aufmaßregeln messen: Türöffnung und Leibungen ohne Doppelzählung, und warum 27,22 oder 30,00 m² herauskommen."
 answer: "Der Unterschied kommt meist von der Aufmaßregel, nicht von einem Messfehler. Eine Regel zieht die Türöffnung ab und rechnet die Leibungen hinzu; eine andere übermisst kleine Öffnungen und vergütet Leibungen nicht gesondert. Die Beispielwand ergibt nach der ersten 27,22 m² und nach der zweiten 30,00 m². Wer beides mischt, also die Öffnung übermisst und die Leibungen trotzdem addiert, kommt auf zu hohe 31,62 m²."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [Aufmaß, Schalung, Öffnungen, Leibungen, Aufmaßregel, Abschlagsrechnung]
 ---
 
 2 Trupps haben dieselbe Wand gemessen. Einer zog die Türöffnung ab. Der andere ließ sie stehen und führte die Leibungen gesondert auf.
 
-Lesen Sie die Aufmaßklausel im Vertrag, bevor Sie das Maßband noch einmal holen. Vielleicht haben beide Trupps dieselben Maße genommen und verschiedene Regeln angewandt. Die Wand und die 2 Regeln unten sind Beispiele; auf Ihrer Baustelle gilt die Leistungsbeschreibung oder der Vertrag.
+Lesen Sie die Aufmaßklausel im Vertrag, bevor Sie das Maßband noch einmal holen. Vielleicht haben beide Trupps dieselben Maße genommen und verschiedene Regeln angewandt. Die Wand und die 2 Regeln unten sind Beispiele; auf Ihrer Baustelle gilt die Leistungsbeschreibung oder der Vertrag. Fragt man nach der Wohnungsgröße, nennt der Makler brutto und Sie netto. Beide haben recht, und es dauert, bis klar ist, dass es dieselbe Wohnung ist.
 
 ## Eine Zeichnung
 
@@ -49,7 +50,7 @@ Die Regel sagt, dass Öffnungen bis 4,00 m² je Seite nicht abgezogen werden und
 
 ## Wenn die Regeln vermischt werden
 
-Das Blatt des zweiten Trupps lässt die Öffnung stehen und führt die Leibungen auf: 30,00 + 1,62 = **31,62 m²**. Das passt zu keiner Regel. Die Öffnung wird ja gerade deshalb nicht abgezogen, um die Arbeit an den Leibungen abzudecken; sie noch einmal zu addieren, bezahlt dieselbe Arbeit doppelt.
+Das Blatt des zweiten Trupps lässt die Öffnung stehen und führt die Leibungen auf: 30,00 + 1,62 = **31,62 m²**. Das passt zu keiner Regel. Die Öffnung wird ja gerade deshalb nicht abgezogen, um die Arbeit an den Leibungen abzudecken; sie noch einmal zu addieren, bezahlt dieselbe Arbeit doppelt. Wie beim Friseur: „Schnitt inklusive Waschen“ bezahlen und das Waschen danach noch einmal.
 
 Umgekehrt kommt es auch vor. Wer die Öffnung abzieht und die Leibungen vergisst, erhält 25,60 m² und misst 1,62 m² tatsächlich gestellte Schalung nie auf.
 
@@ -73,7 +74,7 @@ Suchen Sie vor dem Messen diese 4 Antworten im Vertrag und schreiben Sie sie obe
 3. Werden Nebenflächen wie Leibungen, Aufkantungen und Ränder gesondert gemessen?
 4. Gilt im Hauptvertrag und im Nachunternehmervertrag dieselbe Regel?
 
-Die vierte Frage ist die teure. Zahlt Ihnen der Auftraggeber 27,22 m² und Sie dem Nachunternehmer 30,00 m², tragen Sie den Unterschied in jedem Geschoss selbst.
+Die vierte Frage ist die teure. Zahlt Ihnen der Auftraggeber 27,22 m² und Sie dem Nachunternehmer 30,00 m², tragen Sie den Unterschied in jedem Geschoss selbst. Wer Mandarinen kiloweise kauft und stückweise verkauft, kann ohne Blick auf ihre Größe nicht sagen, ob er verdient.
 
 ## Eintrag in die Vorlage
 

@@ -4,13 +4,14 @@ seo: "Hakediş in English: Application, Certificate or Payment?"
 description: "The Turkish word hakediş covers 3 stages that English keeps apart: payment application, payment certificate and payment. With bilingual sample e-mails."
 answer: "No. The file the subcontractor submits is a payment application, the document showing the amount to be paid after review is a payment certificate, and the money reaching the account is the payment. Turkish can use hakediş for all 3, so decide which stage you mean before translating, and use the term defined in the contract."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kariyer
 tags: [hakediş, site-english, payment-application, payment-certificate, RFI, e-mail, glossary]
 ---
 
 The subcontractor sent the file, the supervision team approved the amount and the client paid. Is the English word the same for all 3?
 
-In Turkish all 3 can be called “hakediş”: the hakediş was submitted, the hakediş was approved, the hakediş was paid. English correspondence has a separate name for each stage. The wrong word can make an amount look approved when it is not. The messages below are illustrative.
+In Turkish all 3 can be called “hakediş”: the hakediş was submitted, the hakediş was approved, the hakediş was paid. English correspondence has a separate name for each stage. The wrong word can make an amount look approved when it is not. The messages below are illustrative. Think of a parcel: “shipped”, “at the depot” and “in my hands” all describe the same box, but only one of them lets you open it.
 
 ## 3 stages, 3 words
 
@@ -24,7 +25,7 @@ In Turkish all 3 can be called “hakediş”: the hakediş was submitted, the h
 
 ## The contract definition first
 
-The same document does not have the same name in every contract. In some, the contractor’s request is a “statement”; in others it is an “application for payment” or an “invoice”. The approval may be an “interim payment certificate” (IPC). Open the definitions clause, use the capitalised term exactly as written and do not switch to a synonym in e-mails.
+The same document does not have the same name in every contract. In some, the contractor’s request is a “statement”; in others it is an “application for payment” or an “invoice”. The approval may be an “interim payment certificate” (IPC). Open the definitions clause, use the capitalised term exactly as written and do not switch to a synonym in e-mails. Call it a tin opener, a can opener or a gadget at home; if the contract says “Opener”, then Opener it is.
 
 ## E-mail 1: application
 
@@ -48,7 +49,7 @@ The same document does not have the same name in every contract. In some, the co
 >
 > Merhaba, 5 No’lu hakedişi inceledik. Onaylanan tutar 940.000 TL’dir. 60.000 TL’lik alçı sıva miktarı, imzalı ataşman gelene kadar beklemede kalacaktır. Onay belgesi ektedir.
 
-Quote the certificate number and the application number together. “On hold” means the amount has not been rejected and is waiting for a document; for a rejected item, write “not certified” and give the reason.
+Quote the certificate number and the application number together. “On hold” means the amount has not been rejected and is waiting for a document; for a rejected item, write “not certified” and give the reason. One means “not yet”, the other means “no”; the difference matters in payments as much as it does in a marriage proposal.
 
 ## E-mail 3: payment
 
@@ -60,7 +61,7 @@ Quote the certificate number and the application number together. “On hold” 
 >
 > Merhaba, 5 No’lu onay belgesindeki 940.000 TL’nin 600.000 TL’si bugün hesabımıza geçti. Kalan 340.000 TL’nin ödeme tarihini paylaşabilir misiniz?
 
-“Against” shows which document the payment relates to. Without it, “we received the payment” after a part payment can be read as payment in full. For tracking the dates, see [from approval to cash](/en/posts/approved-payment-to-cash).
+“Against” shows which document the payment relates to. Without it, “we received the payment” after a part payment can be read as payment in full. For tracking the dates, see [from approval to cash](/en/posts/approved-payment-to-cash). Say “got it, thanks” when a friend brings 600 of the 1,000 they owe you, and you have the same problem.
 
 ## The same split for drawings
 

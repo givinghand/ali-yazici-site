@@ -4,18 +4,18 @@ seo: "Kesin hesap ve kabul süreci"
 description: "Geçici kabulde eksik ve kusurları kaydedin. Düzeltme, doğrulama, kesin metraj ve hesap belgelerini ayrı izleyin."
 answer: "Kusur, düzeltme yapıldığında değil kontrol ekibi doğruladığında kapanır; arada kayıt “Giderildi, onay bekliyor” durumunda kalır. Kabul sırası şöyledir: yüklenici kendi eksik listesini çıkarır, kabul heyetinin kaydettiği eksikler giderilir ve doğrulanır, kesin metraj ve kesin hesap dosyası hazırlanır, kesin kabul yapılır. Teminat iadesi için kabul kaydını ve sözleşmedeki diğer iade koşullarını kontrol edin."
 date: 2026-10-09
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [kesin-hesap, geçici-kabul, kesin-kabul, teminat, teknik-ofis]
 ---
 
-Taşeron düzeltmeyi tamamlayabilir. Kontrol ekibi henüz incelemediyse kaydı “Giderildi, onay bekliyor” olarak tutun. Kabul dosyasına doğrulayan kişiyi, kontrol tarihini ve varsa fotoğrafı ekleyin.
+Taşeron düzeltmeyi tamamlayabilir. Kontrol ekibi henüz incelemediyse kaydı “Giderildi, onay bekliyor” olarak tutun. Kabul dosyasına doğrulayan kişiyi, kontrol tarihini ve varsa fotoğrafı ekleyin. Musluğu tamir eden usta gittikten sonra suyu bir de siz açarsınız. Damlamadığını gördüğünüz an iş kapanmıştır.
 
 Son imalattan sonra saha ekibi eksikleri giderirken teknik ofis kesin miktarları mutabakata hazırlar. 2 iş aynı haftalarda yürür.
 
 ## 1. Geçici kabul
 
-İş tamamlanmadan haftalar önce bir **ön kontrol** yapılmalı: proje ve şartnameye göre eksik kalan, kusurlu ya da belgesi tamamlanmamış imalatlar listelenir. Bu listeyi kabul heyetinden önce yüklenici kendisi çıkarmalıdır.
+İş tamamlanmadan haftalar önce bir **ön kontrol** yapılmalı: proje ve şartnameye göre eksik kalan, kusurlu ya da belgesi tamamlanmamış imalatlar listelenir. Bu listeyi kabul heyetinden önce yüklenici kendisi çıkarmalıdır. Misafir gelmeden önce salona bir de kapıdan bakmak gibi; tozu ev sahibi görürse 5 dakikada alınır, misafir görürse konuşulur.
 
 Fabrikada test edilip gelen ekipman varsa hangi maddenin sahada yeniden deneneceğini kabulden önce belirleyin; [FAT ve SAT örneği](/yazilar/fat-ve-sat-tekrar-test) bunun için 4 soru verir.
 
@@ -40,7 +40,7 @@ Madde, **doğrulayan kişi ve kontrol tarihi** yazılınca kapanır. Şablon aç
 
 ## 3. Kesin metraj
 
-Kesin hesap, yapılan tüm işlerin **kesin metrajına** dayanır. İş süresince ataşmanlar düzenli hazırlandıysa, kesin metraj büyük ölçüde onların toplamıdır. Hazırlanmadıysa üstü kapanmış imalatları ölçmek için açmak gerekebilir. Her dönem ataşman kontrolünü nasıl yapacağınızı [hakediş kontrolleri yazısında](/yazilar/hakedis-hazirlarken-yapilan-7-hata) bulabilirsiniz.
+Kesin hesap, yapılan tüm işlerin **kesin metrajına** dayanır. İş süresince ataşmanlar düzenli hazırlandıysa, kesin metraj büyük ölçüde onların toplamıdır. Hazırlanmadıysa üstü kapanmış imalatları ölçmek için açmak gerekebilir. Her dönem ataşman kontrolünü nasıl yapacağınızı [hakediş kontrolleri yazısında](/yazilar/hakedis-hazirlarken-yapilan-7-hata) bulabilirsiniz. Vergi zamanı fişleri kutuda duran ile ceplerinde arayan arasındaki fark burada da geçerlidir.
 
 ## 4. Kesin hesap dosyası
 
@@ -57,7 +57,7 @@ Dosyanın her kaleminde ilgili onay yazısının numarasını verin.
 
 ## 5. Kesin kabul
 
-Kamu işlerinde geçici kabulden sonra bir **garanti (bakım) süresi** başlar; bu süre sonunda kesin kabul yapılır. Teminatın kalanı kendiliğinden ödenmez; kabul kaydını, SGK ve vergi belgelerini ve sözleşmedeki diğer iade koşullarını birlikte kontrol edin. Bu dönemde ortaya çıkan kusurların giderilmesi yüklenicinin sorumluluğundadır. Garanti süresi boyunca bakım ve kusur kayıtlarını tutmak, kesin kabulü hızlandırır.
+Kamu işlerinde geçici kabulden sonra bir **garanti (bakım) süresi** başlar; bu süre sonunda kesin kabul yapılır. Teminatın kalanı kendiliğinden ödenmez; kabul kaydını, SGK ve vergi belgelerini ve sözleşmedeki diğer iade koşullarını birlikte kontrol edin. Bu dönemde ortaya çıkan kusurların giderilmesi yüklenicinin sorumluluğundadır. Garanti süresi boyunca bakım ve kusur kayıtlarını tutmak, kesin kabulü hızlandırır. Kapanmayan küçük bir madde yüzünden bekleyen teminat, tek düğmesi eksik diye giyilmeyen ceket gibidir: ceket sizindir, ama dolapta durur.
 
 ## 6. Kapanış raporu
 

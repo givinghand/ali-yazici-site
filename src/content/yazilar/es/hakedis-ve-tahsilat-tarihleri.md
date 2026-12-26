@@ -4,13 +4,14 @@ seo: "De la certificación aprobada al cobro: 6 fechas"
 description: "Medición, solicitud, aprobación, factura, vencimiento y cobro en una línea. Con un ejemplo de pago parcial y descuento del anticipo."
 answer: "La aprobación muestra que el cliente acepta el importe, no que el dinero haya llegado. Si el trabajo de mayo se aprueba en junio y se paga en julio, figura en mayo en el informe de producción, en junio en la lista de cobros pendientes y en julio en la tabla de tesorería. Con el descuento del anticipo y la retención, el importe a pagar es además menor que el valor aprobado."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [certificación de obra, cobros, flujo de caja, anticipo, retención, cuentas por cobrar, oficina técnica]
 ---
 
 El trabajo de mayo se aprobó en junio. Si el dinero llega en julio, ¿qué mes debe mostrar cada informe?
 
-Los 3 meses son correctos, porque 3 informes describen 3 hechos distintos. La confusión empieza cuando a todos se los llama «el pago de mayo». Los contratos, fechas e importes de abajo son ejemplos, sin IVA.
+Los 3 meses son correctos, porque 3 informes describen 3 hechos distintos. La confusión empieza cuando a todos se los llama «el pago de mayo». Los contratos, fechas e importes de abajo son ejemplos, sin IVA. El compromiso, la boda y la luna de miel tienen cada uno su fecha; si alguien pregunta «¿cuándo fue?», primero hay que saber a cuál se refiere.
 
 ## 6 fechas en una línea
 
@@ -21,7 +22,7 @@ El contrato A no tiene anticipo ni descuentos. La certificación n.º 5 avanza a
 | 31 de mayo | 3 de junio | 12 de junio | 15 de junio | 15 de julio | 17 de julio |
 | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL |
 
-De la medición al dinero pasaron 47 días: 12 para medición, solicitud y aprobación, 3 para la factura, 30 de plazo de pago y 2 de retraso. Para acortarlo, mire primero qué parte es larga. El plazo de pago está en el contrato; los primeros 12 días dependen en gran parte de usted.
+De la medición al dinero pasaron 47 días: 12 para medición, solicitud y aprobación, 3 para la factura, 30 de plazo de pago y 2 de retraso. Para acortarlo, mire primero qué parte es larga. El plazo de pago está en el contrato; los primeros 12 días dependen en gran parte de usted. Antes de quejarse de que la comida tarda, mire a qué hora la pidió.
 
 ## ¿Qué informe, qué mes?
 
@@ -53,7 +54,7 @@ Los 300.000 TL pendientes no son lo mismo que dinero que nunca llegará:
 - **60.000 TL de retención** son suyos, pero dependen de las condiciones de recepción. Sígalos en su propia línea.
 - **300.000 TL de resto** son un cobro vencido. Este es el importe que hay que reclamar.
 
-Si suma todo como «600.000 TL sin pagar», enviará al cliente una carta equivocada.
+Si suma todo como «600.000 TL sin pagar», enviará al cliente una carta equivocada. Estaría reclamando una deuda ya pagada y una fianza ya entregada, y los 300.000 TL que sí le deben se perderían en el ruido.
 
 ## Tabla mensual de tesorería
 
@@ -69,7 +70,7 @@ Los 2 contratos juntos, en TL, sin la retención:
 
 Pendiente a fin de mes = pendiente anterior + neto aprobado − cobrado. En julio: 1.000.000 + 900.000 − 1.000.000 = 900.000 TL. Lo cobrado suma 1.900.000 TL y el trabajo 2.200.000 TL; los 300.000 TL de diferencia son el descuento del anticipo y la retención.
 
-La columna «cobrado» va al cálculo del [flujo de caja y curva S](/es/posts/cash-flow-and-s-curve). Si pone ahí «trabajo hecho», en junio empezará a gastar dinero que no tiene.
+La columna «cobrado» va al cálculo del [flujo de caja y curva S](/es/posts/cash-flow-and-s-curve). Si pone ahí «trabajo hecho», en junio empezará a gastar dinero que no tiene. Una certificación aprobada no es dinero en la cartera; en la caja no aceptan una carta de aprobación.
 
 ## Modificados pendientes de aprobar
 

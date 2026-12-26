@@ -4,14 +4,14 @@ seo: "¿Cómo se calcula la revisión de precios?"
 description: "¿Por qué difieren el índice general y el ponderado en un pago de 10 millones de TL? El efecto de meses, pesos y redondeo."
 answer: "En la obra pública turca la revisión de precios es F = An × B × (Pn − 1). An es el importe revisable, B un coeficiente fijo (0,90) y Pn la relación de índices. En el método general Pn sale de un índice; en el ponderado, de 8 términos con los pesos del pliego. En el ejemplo de 10 millones de TL la diferencia es de 582.976,35 TL. Qué método se aplica lo deciden el contrato y el pliego."
 date: 2026-04-24
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [revisión de precios, certificación de obra, Yİ-ÜFE, TÜFE, licitación pública]
 ---
 
 En el ejemplo de 10 millones de TL, el índice general y el cálculo ponderado se separan **582.976,35 TL**. En un contrato turco de obra pública, el método depende del pliego y del contrato. Para entender la diferencia, compare los códigos de índice y los meses.
 
-Si se toma un índice de otro mes o de otra serie, la fórmula está bien y el resultado sigue mal. La [calculadora de revisión](/es/tools/price-escalation) carga los índices de los meses que elija; compare los códigos con su pliego.
+Si se toma un índice de otro mes o de otra serie, la fórmula está bien y el resultado sigue mal. La [calculadora de revisión](/es/tools/price-escalation) carga los índices de los meses que elija; compare los códigos con su pliego. La idea es sencilla: si el pan costaba 10 cuando ganó la obra y 15 cuando la ejecutó, la fórmula dice quién paga los 5 de diferencia.
 
 ## La fórmula
 
@@ -20,6 +20,8 @@ Si se toma un índice de otro mes o de otra serie, la fórmula está bien y el r
 - **An:** el importe revisable. El valor, a precios de contrato, del trabajo que toca ese mes según el programa aprobado.
 - **B:** un coeficiente fijo, **0,90**. La revisión se calcula sobre el 90 % del pago; el 10 % restante se considera beneficio del contratista y no se revisa.
 - **Pn:** el coeficiente de revisión. Muestra, como valor ponderado, cuánto se han encarecido los conceptos desde el mes de la licitación hasta el de ejecución.
+
+Lea Pn como la subida de su cesta de la compra. Si Pn es 1,20, la misma cesta cuesta un 20 % más que el día de la licitación.
 
 ## ¿Cómo se forma Pn?
 
@@ -67,7 +69,7 @@ Suponga una licitación en noviembre de 2025 y un programa que prevé 10.000.000
 
 Pn está redondeado a 6 decimales en la tabla, por eso el cálculo a mano difiere en unas liras; la herramienta usa el coeficiente sin redondear. Compruebe en su pliego cuántos decimales usa el cálculo oficial.
 
-La columna ponderada usa pesos de ejemplo: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (gasóleo) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. La diferencia de 582.976,35 TL aparece porque la cesta de esos pesos subió más deprisa que el índice general; otros pesos pueden invertir el resultado. Lea el método en el contrato, no en el tamaño del resultado.
+La columna ponderada usa pesos de ejemplo: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (gasóleo) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. La diferencia de 582.976,35 TL aparece porque la cesta de esos pesos subió más deprisa que el índice general; otros pesos pueden invertir el resultado. Lea el método en el contrato, no en el tamaño del resultado. El índice general es la cocina media del país; la fórmula ponderada es la suya. Si en casa se come mucha carne, su subida le duele antes que a la media.
 
 Calcule la revisión de cada mes y lleve la suma acumulada; la misma línea va al plan de caja.
 
@@ -80,7 +82,7 @@ Si Pn baja de 1 (el índice cae), la revisión es **negativa** y se resta del pa
 | 1,03 | 10.000.000 × 0,90 × 0,03 | **+270.000 TL** | Se suma al pago |
 | 0,97 | 10.000.000 × 0,90 × (−0,03) | **−270.000 TL** | Se resta del pago |
 
-El signo menos no es un error; indica que el índice ha bajado un 3 % desde el mes de la licitación.
+El signo menos no es un error; indica que el índice ha bajado un 3 % desde el mes de la licitación. La balanza se inclina hacia los dos lados: si los precios bajan, la diferencia va al cliente.
 
 ## Errores habituales
 

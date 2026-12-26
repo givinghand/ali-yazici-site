@@ -4,11 +4,12 @@ seo: "Mini-load ASRS nedir? Koli ve kasa deposu"
 description: "Mini-load, palet yerine koli ve kasa taşıyan otomatik depodur. 30 cm'ye inen kat aralığını, dar koridoru ve paletli AS/RS'den farkını 3B çizimlerle görün."
 answer: "Mini-load, plastik kasa ve kolileri saklayan küçük ölçekli AS/RS'dir. Hafif bir istif makinesi kasayı raftan alıp toplama istasyonuna getirir. Yük küçük olduğu için kat aralığı 30 cm'ye kadar iner, koridor 1 m civarına daralır ve bir binaya çok sayıda küçük konum sığar."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, mini-load, depo, sipariş-toplama, raf-sistemleri]
 ---
 
-Bir vida kutusu için paletin tamamını indirmek gerekmez. Küçük parçalar kasada saklanır, sipariş gelince yalnız o kasa operatörün önüne gelir. Mini-load bu işi yapar: palet deposunun makinesi, rafı ve koridoru küçülür, hareketi hızlanır.
+Bir vida kutusu için paletin tamamını indirmek gerekmez. Küçük parçalar kasada saklanır, sipariş gelince yalnız o kasa operatörün önüne gelir. Mini-load bu işi yapar: palet deposunun makinesi, rafı ve koridoru küçülür, hareketi hızlanır. Eczacı reçetenizi alınca dolabın tamamını tezgâha yığmaz, ilgili çekmeceyi çeker. Burada çekmeceyi çeken makinedir.
 
 ## Sistem nasıl çalışır?
 
@@ -19,7 +20,7 @@ Bir vida kutusu için paletin tamamını indirmek gerekmez. Küçük parçalar k
 3. Kasa toplama istasyonuna gelir, operatör gereken adedi alır.
 4. Kalan ürünle kasa rafa döner.
 
-Operatör rafların arasında yürümez. Paletli depoda ölçü saatlik palet hareketiyken burada saatte kaç kasanın istasyona geldiğidir.
+Operatör rafların arasında yürümez. Paletli depoda ölçü saatlik palet hareketiyken burada saatte kaç kasanın istasyona geldiğidir. Lokantada garsonun mutfağa gidip gelmesiyle, tabağın bant üzerinde önünüze gelmesi arasındaki fark budur.
 
 ## Modülün ölçüleri
 
@@ -44,7 +45,7 @@ Bina eni yine sonuçtur: 2 yandaki raf derinliği ile koridor toplanır, koridor
 
 <div data-gorsel="asrs-ornek-kutu"></div>
 
-Konum sayısı palet deposuyla doğrudan karşılaştırılmaz. Bir palete kabaca 20 ile 25 kasa sığar. Önce ürünlerin kasada mı palette mi duracağına karar verin, sonra konum sayın.
+Konum sayısı palet deposuyla doğrudan karşılaştırılmaz. Bir palete kabaca 20 ile 25 kasa sığar. Önce ürünlerin kasada mı palette mi duracağına karar verin, sonra konum sayın. Yoksa bavulla çorap çekmecesini sayıca karşılaştırmış olursunuz.
 
 ## Öbür tiplerle farkı
 
@@ -61,7 +62,7 @@ En yakın akrabası [tepsili depodur](/yazilar/asrs-tepsili-depo). Fark taşına
 - Toplama işinde yürüme süresi uzunsa,
 - Yedek parça, ilaç, elektronik ve e-ticaret gibi küçük ürünlerde.
 
-Ürünler hacimli ya da ağırsa uygun değildir. Kasa başına yük genelde 50 kg'ı geçmez.
+Ürünler hacimli ya da ağırsa uygun değildir. Kasa başına yük genelde 50 kg'ı geçmez. Bu makine kurye motosikletidir; ona buzdolabı taşıtmaya kalkmayın.
 
 ## Sık sorulan sorular
 

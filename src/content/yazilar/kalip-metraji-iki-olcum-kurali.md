@@ -4,13 +4,14 @@ seo: "Kalıp metrajı: kapı boşluğu ve söve hesabı"
 description: "Aynı perdeyi 2 ölçüm kuralıyla hesaplayın. Kapı boşluğunu ve söveleri mükerrer saymadan 27,22 m² ve 30,00 m² sonuçlarına ulaşın."
 answer: "Farkın nedeni çoğu zaman ölçü hatası değil, ölçüm kuralıdır. Bir kural kapı boşluğunu düşüp söve yüzeylerini ekler, öteki küçük boşluğu düşmez ve söveyi ayrıca ödemez. Örnek perdede ilk kural 27,22 m², ikincisi 30,00 m² verir. 2 kuralı karıştırıp hem boşluğu bırakmak hem söveyi eklemek ise 31,62 m² ile fazla ölçümdür."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [metraj, kalıp, boşluk, minha, söve, ölçüm-kuralı, hakediş]
 ---
 
 Aynı perdeyi ölçen ekiplerden biri kapı boşluğunu düşmüş. Diğerinin cetvelinde boşluk duruyor, söveler ayrı yazılmış.
 
-Şerit metreyi yeniden açmadan önce sözleşmedeki ölçüm maddesini okuyun. 2 ekip aynı ölçüleri almış, fakat farklı kural uygulamış olabilir. Aşağıdaki perde ve 2 kural temsilîdir; kendi işinizde birim fiyat tarifini ya da sözleşmeyi esas alın.
+Şerit metreyi yeniden açmadan önce sözleşmedeki ölçüm maddesini okuyun. 2 ekip aynı ölçüleri almış, fakat farklı kural uygulamış olabilir. Aşağıdaki perde ve 2 kural temsilîdir; kendi işinizde birim fiyat tarifini ya da sözleşmeyi esas alın. Evin alanını sorunca emlakçı brüt, siz net söylersiniz ya; ikiniz de haklısınızdır, ama aynı evden bahsettiğinizi anlamak biraz sürer.
 
 ## Tek pafta
 
@@ -49,7 +50,7 @@ Kural, bir yüzdeki alanı 4,00 m²’yi geçmeyen boşlukların düşülmeyece�
 
 ## Kurallar karışırsa
 
-Diğer ekibin cetvelinde boşluk duruyor ve söveler ayrı yazılmış: 30,00 + 1,62 = **31,62 m²**. Bu sonuç 2 kuralın da dışındadır. Boşluğu düşmemenin gerekçesi söve işçiliğini karşılamaktır; söveyi bir daha eklemek aynı işi 2 kez ödetir.
+Diğer ekibin cetvelinde boşluk duruyor ve söveler ayrı yazılmış: 30,00 + 1,62 = **31,62 m²**. Bu sonuç 2 kuralın da dışındadır. Boşluğu düşmemenin gerekçesi söve işçiliğini karşılamaktır; söveyi bir daha eklemek aynı işi 2 kez ödetir. Kuaförde “saç kesimi, yıkama dahil” fiyatını ödeyip bir de yıkama ücreti vermek gibi.
 
 Tersi de olur. Boşluğu düşüp söveyi unutan ekip 25,60 m² bulur ve yaptığı 1,62 m² kalıbı hiç ölçmemiş olur.
 
@@ -73,7 +74,7 @@ Aynı perdeden her katta 4 tane, binada 12 kat olsun. 2 kural arasındaki 2,78 m
 3. Söve, parapet ve alın gibi dönüş yüzeyleri ayrıca ölçülüyor mu?
 4. Aynı kural ana sözleşmede ve taşeron sözleşmesinde de geçerli mi?
 
-En pahalısı 4. sorudur. İşverenden 27,22 m² alıp taşerona 30,00 m² öderseniz fark her katta sizden çıkar.
+En pahalısı 4. sorudur. İşverenden 27,22 m² alıp taşerona 30,00 m² öderseniz fark her katta sizden çıkar. Mandalinayı kiloyla alıp taneyle satan, tanelerin iriliğine bakmadan kâr ettiğini söyleyemez.
 
 ## Şablona nasıl girilir?
 

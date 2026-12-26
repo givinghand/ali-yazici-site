@@ -4,12 +4,12 @@ seo: "BIM take-off and 5D cost"
 description: "Compare the concrete volume from the model with the drawing and the contract's measurement rule. Link item codes to 5D cost."
 answer: "Model quantities usually need adjusting before they go into a payment. The measurement rule defined in the model may differ from the contract; beam–slab intersections, opening deductions and waste are checked separately. Linking the programme to the model gives 4D, linking cost gives 5D. Compare model and drawing quantities on one floor first; move on once the difference is explained."
 date: 2026-09-25
-updated: 2026-12-22
+updated: 2026-12-26
 category: Dijital inşaat
 tags: [BIM, 5D, quantity-takeoff, cost, digital-construction]
 ---
 
-Before using model quantities for payment, check the measurement rules in the contract. The same concrete can be measured twice where a beam meets a slab. Pick one floor first and compare the model volume with the drawing. Once you can explain the difference, apply the calculation to the other floors.
+Before using model quantities for payment, check the measurement rules in the contract. The same concrete can be measured twice where a beam meets a slab. Pick one floor first and compare the model volume with the drawing. Once you can explain the difference, apply the calculation to the other floors. Think of the wedding guest who is on both the bride’s list and the groom’s: one person turns up, and you have paid for 2 plates.
 
 BIM (Building Information Modelling) keeps a 3-dimensional model together with quantity, material and location data. Linking the programme gives **4D**; linking cost gives **5D**.
 
@@ -25,6 +25,8 @@ BIM (Building Information Modelling) keeps a 3-dimensional model together with q
 2. **The level of development may be insufficient.** The design model may not contain reinforcement, anchors or small details. Which item will be measured from the model and which by the traditional method should be decided at the start.
 3. **Modelling errors pass into the quantities.** Overlapping elements, wrong material assignments or walls modelled twice change the total quantity. Clash detection is also part of the quantity check.
 
+A model is a trainee who does exactly what you say and never asks questions. Draw something wrong and it measures that just as seriously.
+
 ## One slab, 2 revisions
 
 The example slab is 12.00 × 8.00 m. In revision A it is 15 cm thick. In revision B it becomes 18 cm and a 2.00 × 1.50 m shaft is opened. The shaft is in the architectural model but has not been cut out of the slab in the structural model.
@@ -38,11 +40,11 @@ The example slab is 12.00 × 8.00 m. In revision A it is 15 cm thick. In revisio
 | Soffit formwork (m²) | 96.00 | 96.00 | 96.00 | 93.00 | +3.00 |
 | Shaft edge formwork (m²) | 0.00 | 0.00 | 0.00 | 1.26 | −1.26 |
 
-In revision A the model and the manual measurement agree; the error only shows in B. Concrete is 3% too high and the edge formwork is missing entirely. If the floor repeats 12 times the difference is 6.48 m³ of concrete. The comparison should therefore be made **item by item and at every revision**, not on the total. Use the [take-off sheet](/sablonlar/metraj-cetveli-sablonu.xlsx) for the manual measurement and the [structural frame tool](/en/tools/structural-frame-cost) to see whether concrete and formwork ratios are reasonable.
+In revision A the model and the manual measurement agree; the error only shows in B. Concrete is 3% too high and the edge formwork is missing entirely. If the floor repeats 12 times the difference is 6.48 m³ of concrete. The comparison should therefore be made **item by item and at every revision**, not on the total. Use the [take-off sheet](/sablonlar/metraj-cetveli-sablonu.xlsx) for the manual measurement and the [structural frame tool](/en/tools/structural-frame-cost) to see whether concrete and formwork ratios are reasonable. Errors hide behind each other in the total; one over, one under, and the sum looks innocent.
 
 ## Classification
 
-To link model elements to the item list, a common **classification** is needed. If each element is assigned an item code or cost code, the quantity from the model can be multiplied by the [unit rate](/en/posts/how-to-do-unit-rate-analysis) of that item. Compare the units on both sides first: if the item is priced per m² and the model works in m³, the result is meaningless.
+To link model elements to the item list, a common **classification** is needed. If each element is assigned an item code or cost code, the quantity from the model can be multiplied by the [unit rate](/en/posts/how-to-do-unit-rate-analysis) of that item. Compare the units on both sides first: if the item is priced per m² and the model works in m³, the result is meaningless. The code does what a barcode does in a shop; get it wrong and the till rings up a television instead of tomatoes.
 
 ## 4D and 5D
 

@@ -4,14 +4,14 @@ seo: "8 comprobaciones del subcontrato"
 description: "8 comprobaciones sobre unidades, alcance, cambio de precios y plazos de aviso antes de firmar un subcontrato."
 answer: "Compruebe 8 cláusulas antes de firmar: alcance y límites, cuadro de precios unitarios, regla de medición, descuentos y retención, condiciones de pago, cambio de precios, programa y plazos de aviso, y calidad. Cuando alcance, unidad y documento de cada partida están uno al lado del otro, las diferencias que acabarían en disputa salen antes de la firma."
 date: 2026-07-31
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [subcontratista, contrato, oficina técnica, certificación de obra, compras]
 ---
 
 Tome una partida que en el contrato principal va por m³ y en la oferta del subcontratista por m². Si cambia el espesor, ¿quién paga? Antes de firmar pida al equipo de obra que revise límites, cantidades y reglas de medición, y escriba juntos el alcance, la regla de medición y el documento de cada partida.
 
-Las 8 comprobaciones siguientes sacan a la luz diferencias de medición y alcance que podrían acabar en disputa.
+Las 8 comprobaciones siguientes sacan a la luz diferencias de medición y alcance que podrían acabar en disputa. En resumen, se negocia en la mesa. En la obra, el trabajo a medias es suyo y el tiempo es de él; así no se gana.
 
 | Comprobación | Cláusula de ejemplo | Riesgo | Documento a pedir |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Un descuento es un coste de ese mes y no vuelve. La retención es dinero del sub
 
 ## 1. Alcance y límites
 
-Lo que el subcontratista **no** hará debe estar tan claro como lo que hará. ¿Quién pone el andamio, quién transporta y reparte material a las plantas, quién se ocupa de residuos y limpieza? Ponga en líneas propias de la matriz los puntos donde se encuentran 2 subcontratistas (por ejemplo, estructura y acabados).
+Lo que el subcontratista **no** hará debe estar tan claro como lo que hará. ¿Quién pone el andamio, quién transporta y reparte material a las plantas, quién se ocupa de residuos y limpieza? Ponga en líneas propias de la matriz los puntos donde se encuentran 2 subcontratistas (por ejemplo, estructura y acabados). Si contrata una mudanza sin aclarar quién sube la nevera al 4.º piso, pasará la tarde en la acera con la nevera.
 
 Para los 3 recursos compartidos que más discusiones causan, esa matriz puede ir como anexo del contrato. El ejemplo muestra el límite entre un subcontratista de encofrado y el contratista principal:
 
@@ -49,15 +49,15 @@ Con más de una oferta, iguale primero el alcance y compare después los precios
 
 ## 3. Regla de medición
 
-¿Qué regla siguen las cantidades? ¿Los descuentos de huecos, la merma y las unidades (m², m³, toneladas, piezas) son los del contrato principal? Si el contrato principal paga por m³ y al subcontratista se le paga por m² sin regla de conversión, los costes son difíciles de comparar. Escriba el espesor y la tolerancia aceptada en la misma línea.
+¿Qué regla siguen las cantidades? ¿Los descuentos de huecos, la merma y las unidades (m², m³, toneladas, piezas) son los del contrato principal? Si el contrato principal paga por m³ y al subcontratista se le paga por m² sin regla de conversión, los costes son difíciles de comparar. Escriba el espesor y la tolerancia aceptada en la misma línea. Si compra tela por metros y vende camisas por unidades, sin saber cuánta tela lleva una camisa no sabe si gana o pierde.
 
 ## 4. Descuentos y retención
 
-El porcentaje de retención y sus condiciones de devolución, el anticipo y cómo se recupera, los descuentos de costes comunes (luz, agua, comidas, alojamiento) y los fiscales y sociales deben figurar con claridad. Pasar esta tabla una vez a la plantilla de pagos, al firmar, evita repetir el mismo error cada mes.
+El porcentaje de retención y sus condiciones de devolución, el anticipo y cómo se recupera, los descuentos de costes comunes (luz, agua, comidas, alojamiento) y los fiscales y sociales deben figurar con claridad. Pasar esta tabla una vez a la plantilla de pagos, al firmar, evita repetir el mismo error cada mes. La retención es la fianza de un piso: se devuelve si se entrega bien; si hay un cristal roto, sale de ahí.
 
 ## 5. Condiciones de pago
 
-El plazo de pago del subcontratista se mira junto con el plazo de cobro del contrato principal. Pagarle antes de que pague el cliente crea un hueco en el [flujo de caja](/es/posts/cash-flow-and-s-curve).
+El plazo de pago del subcontratista se mira junto con el plazo de cobro del contrato principal. Pagarle antes de que pague el cliente crea un hueco en el [flujo de caja](/es/posts/cash-flow-and-s-curve). Si la nómina entra el día 15 y el alquiler sale el día 1, el problema no son sus ingresos, son los 14 días de en medio.
 
 ## 6. Cambio de precios
 
@@ -67,7 +67,7 @@ Los 2 tipos de fórmula están juntos en el [artículo sobre revisión de precio
 
 ## 7. Programa y retraso
 
-El programa del subcontratista debe encajar con el principal; las entregas intermedias y las penalizaciones por retraso deben estar claras. Defina las obligaciones de registro (parte diario, partes de horas) para separar si un retraso viene del subcontratista o del contratista principal. Añada a la misma cláusula el plazo y la dirección para avisar de retrasos y adicionales.
+El programa del subcontratista debe encajar con el principal; las entregas intermedias y las penalizaciones por retraso deben estar claras. Defina las obligaciones de registro (parte diario, partes de horas) para separar si un retraso viene del subcontratista o del contratista principal. Añada a la misma cláusula el plazo y la dirección para avisar de retrasos y adicionales. Se trata menos de culpas que de memoria: 3 meses después nadie recuerda con seguridad quién esperaba a quién.
 
 ## 8. Calidad
 

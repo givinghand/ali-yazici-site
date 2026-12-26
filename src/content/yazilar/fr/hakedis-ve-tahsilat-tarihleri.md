@@ -4,13 +4,14 @@ seo: "De l’approbation à l’encaissement : 6 dates à suivre"
 description: "Métré, demande, approbation, facture, échéance et encaissement sur une ligne. Avec un exemple de paiement partiel et de reprise d’avance."
 answer: "L’approbation montre que le client accepte le montant, pas que l’argent est arrivé. Si les travaux de mai sont approuvés en juin et payés en juillet, ils figurent en mai dans le rapport de production, en juin dans la liste des créances et en juillet dans le tableau de trésorerie. Avec la reprise d’avance et la retenue de garantie, le montant à payer est en outre inférieur à la valeur approuvée."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [situation de travaux, encaissement, trésorerie, avance, retenue de garantie, créances, bureau technique]
 ---
 
 Les travaux de mai ont été approuvés en juin. Si l’argent arrive en juillet, quel mois chaque rapport doit-il montrer ?
 
-Les 3 mois sont justes, car 3 rapports décrivent 3 événements différents. La confusion commence quand on les appelle tous « le paiement de mai ». Les contrats, dates et montants ci-dessous sont des exemples, hors TVA.
+Les 3 mois sont justes, car 3 rapports décrivent 3 événements différents. La confusion commence quand on les appelle tous « le paiement de mai ». Les contrats, dates et montants ci-dessous sont des exemples, hors TVA. Les fiançailles, le mariage et le voyage de noces ont chacun leur date ; à qui demande « c’était quand ? », il faut d’abord demander de quoi il parle.
 
 ## 6 dates sur une ligne
 
@@ -21,7 +22,7 @@ Le contrat A n’a ni avance ni retenue. La situation n° 5 avance ainsi :
 | 31 mai | 3 juin | 12 juin | 15 juin | 15 juillet | 17 juillet |
 | 1 000 000 TL | 1 000 000 TL | 1 000 000 TL | 1 000 000 TL | 1 000 000 TL | 1 000 000 TL |
 
-Il a fallu 47 jours du métré à l’argent : 12 jours pour le métré, la demande et l’approbation, 3 pour la facture, 30 de délai de paiement et 2 de retard. Pour raccourcir, voyez d’abord quelle partie est longue. Le délai de paiement est dans le contrat ; les 12 premiers jours dépendent surtout de vous.
+Il a fallu 47 jours du métré à l’argent : 12 jours pour le métré, la demande et l’approbation, 3 pour la facture, 30 de délai de paiement et 2 de retard. Pour raccourcir, voyez d’abord quelle partie est longue. Le délai de paiement est dans le contrat ; les 12 premiers jours dépendent surtout de vous. Avant de râler parce que le plat tarde, regardez à quelle heure vous avez commandé.
 
 ## Quel rapport, quel mois ?
 
@@ -53,7 +54,7 @@ Les 300 000 TL encore dus ne sont pas de l’argent perdu :
 - **60 000 TL de retenue** vous reviennent, mais dépendent des conditions de réception. Suivez-les sur leur propre ligne.
 - **300 000 TL de solde** sont une créance échue. C’est ce montant qu’il faut relancer.
 
-Si vous additionnez le tout en « 600 000 TL impayés », vous enverrez au client une lettre fausse.
+Si vous additionnez le tout en « 600 000 TL impayés », vous enverrez au client une lettre fausse. Vous réclameriez une dette déjà payée et une caution déjà déposée, et les 300 000 TL qui vous sont vraiment dues se perdraient dans le bruit.
 
 ## Tableau de trésorerie mensuel
 
@@ -69,7 +70,7 @@ Les 2 contrats ensemble, en TL, hors retenue de garantie :
 
 Créance en fin de mois = créance précédente + net approuvé − encaissé. Pour juillet : 1 000 000 + 900 000 − 1 000 000 = 900 000 TL. Le total encaissé est de 1 900 000 TL et le total des travaux de 2 200 000 TL ; les 300 000 TL d’écart sont la reprise d’avance et la retenue de garantie.
 
-La colonne « encaissé » alimente le calcul de la [trésorerie et courbe en S](/fr/posts/cash-flow-and-s-curve). Si vous y mettez « travaux faits », vous commencerez en juin à dépenser un argent que vous n’avez pas.
+La colonne « encaissé » alimente le calcul de la [trésorerie et courbe en S](/fr/posts/cash-flow-and-s-curve). Si vous y mettez « travaux faits », vous commencerez en juin à dépenser un argent que vous n’avez pas. Une situation approuvée n’est pas de l’argent dans le portefeuille ; à la caisse, on ne paie pas avec une lettre d’approbation.
 
 ## Avenants en attente d’approbation
 

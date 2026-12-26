@@ -4,14 +4,14 @@ seo: "Travaux supplémentaires et nouveaux prix unitaires"
 description: "Notez le périmètre, la quantité et l’effet sur le délai d’une demande de travaux supplémentaires, puis préparez le nouveau prix avec ses pièces."
 answer: "Vérifiez d’abord si la demande relève d’un poste existant du contrat. Sinon, gardez l’ordre écrit, les mesures, les photos et les plans touchés, et proposez un nouveau prix unitaire selon la méthode du contrat ou de la réglementation. Suivez séparément le coût et l’effet sur le délai ; le montant n’entre dans un paiement qu’après approbation du prix."
 date: 2026-07-10
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [travaux supplémentaires, nouveau prix unitaire, contrat, situation de travaux, bureau technique]
 ---
 
 Quand le client demande un nouveau travail, ouvrez d’abord la description du poste au contrat. Notez si la demande relève d’un poste existant, la date de l’ordre et la quantité. Suivez à part le coût et l’effet sur le délai.
 
-Une révision de plan, une nouvelle demande du client ou un sol imprévu peuvent changer le périmètre. Voici le chemin d’un tel travail, de son identification à son paiement.
+Une révision de plan, une nouvelle demande du client ou un sol imprévu peuvent changer le périmètre. Voici le chemin d’un tel travail, de son identification à son paiement. C’est comme commander un plat qui n’est pas à la carte : le chef le fera, mais demandez le prix avant qu’il arrive à table.
 
 | Étape | Document nécessaire | Effet sur le délai |
 |---|---|---|
@@ -26,7 +26,7 @@ Il faut d’abord vérifier si un poste existant couvre le travail. Si oui, c’
 
 ## 2. Consigner
 
-Un travail hors contrat doit commencer sur ordre du maître d’ouvrage et **par écrit**. On note la date et le périmètre de l’ordre, les plans touchés et les photos. Sans ordre écrit, il faudra prouver plus tard le périmètre et le prix.
+Un travail hors contrat doit commencer sur ordre du maître d’ouvrage et **par écrit**. On note la date et le périmètre de l’ordre, les plans touchés et les photos. Sans ordre écrit, il faudra prouver plus tard le périmètre et le prix. Un « allez-y, commencez » au téléphone ne laisse rien ; 6 mois plus tard, vous serez seul à vous souvenir de l’appel.
 
 ## 3. Établir le prix
 
@@ -60,6 +60,8 @@ Le montant est de 120 × 850 = **102 000 TL**. Ensuite viennent 2 approbations
 - **Accord pour commencer :** l’ordre écrit du client. Il donne la date, le tracé et la quantité ; il ne fixe pas le prix.
 - **Accord sur le prix :** l’acceptation écrite de 850 TL/m. Tant qu’elle n’est pas là, le montant n’entre pas dans une situation, même si le travail est fait.
 
+L’une dit « oui, faites-le », l’autre « oui, à ce prix ». Le premier oui ne met pas le second dans votre poche.
+
 Dans le registre, les 102 000 TL restent sur la ligne « en attente » jusqu’à l’approbation du prix, passent à « approuvé, pas encore facturé », puis à la dernière ligne une fois payés. Si le paiement est à plusieurs mois, faites dire dans la lettre d’approbation si la clause de [révision de prix](/fr/posts/price-escalation-calculation-turkish-public-works) s’applique au nouveau prix : s’il a été bâti avec les prix d’aujourd’hui, le mois de base change. L’[outil de révision de prix](/fr/tools/price-escalation) sert à vérifier.
 
 ## 5. Effet sur le délai
@@ -68,7 +70,7 @@ Quelle tâche est touchée, et de combien de jours ? Montrez-le sur le [plannin
 
 ## 6. Registre de suivi
 
-Le bureau technique tient une ligne par travail supplémentaire : date de l’ordre, état (en préparation, déposé, approuvé, refusé), montant, effet sur le délai et mois de facturation. La même table entre à la fin dans le dossier du [décompte final](/fr/posts/final-account-and-acceptance).
+Le bureau technique tient une ligne par travail supplémentaire : date de l’ordre, état (en préparation, déposé, approuvé, refusé), montant, effet sur le délai et mois de facturation. La même table entre à la fin dans le dossier du [décompte final](/fr/posts/final-account-and-acceptance). On sourit devant le vieux carnet d’ardoises de l’épicier, mais l’épicier sait toujours qui lui doit quoi.
 
 Pour savoir quand un montant approuvé arrive à la banque, utilisez le tableau de [l’approbation à l’encaissement](/fr/posts/approved-payment-to-cash).
 

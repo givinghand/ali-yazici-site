@@ -4,14 +4,14 @@ seo: "Plazo de recuperación de un AS/RS"
 description: "Cómo se recupera en 5,2 años el sobrecoste de un almacén automático frente a uno convencional, con ahorros y costes de ejemplo."
 answer: "El plazo de recuperación simple de un AS/RS es el sobrecoste frente a un almacén convencional dividido entre el ahorro neto anual. Ese ahorro es lo que se gana en personal, superficie y errores menos mantenimiento, energía, software y seguro. En el ejemplo, 8,5 millones de euros de más y un ahorro neto de 1.632.000 € dan 5,2 años. Si el ahorro neto es cero o negativo, la inversión extra no se recupera con esos supuestos."
 date: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, almacén automático, recuperación, inversión, coste]
 ---
 
 ¿Cuánto tardan los ahorros en cubrir el sobrecoste de automatizar frente a un almacén convencional? Si la opción convencional cuesta 13 millones de euros y la automática 21,5, la cifra que importa es la diferencia de **8,5 millones de euros**. Con un ahorro neto anual de 1.632.000 € se recupera en unos **5,2 años**.
 
-Divida el precio completo del almacén automático entre el mismo ahorro y saldrán 13,2 años. Las 2 cifras responden a 2 preguntas: una mide la diferencia que se paga por automatizar y la otra la inversión total. Ante una oferta o una presentación, pregunte cuál se ha usado.
+Divida el precio completo del almacén automático entre el mismo ahorro y saldrán 13,2 años. Las 2 cifras responden a 2 preguntas: una mide la diferencia que se paga por automatizar y la otra la inversión total. Ante una oferta o una presentación, pregunte cuál se ha usado. Pensamos igual al comprar un híbrido en vez de uno de gasolina: el ahorro en combustible se compara con la diferencia de precio, no con el coche entero.
 
 Todos los importes son **valores de ejemplo** elegidos para mostrar el método; no pertenecen a un proyecto concreto.
 
@@ -52,16 +52,18 @@ La cifra del AS/RS es el escenario de referencia de la [herramienta de coste](/e
 | Seguro adicional | oferta | 43.000 € |
 | **Coste total** | | **384.000 €** |
 
-El ahorro neto anual es 2.016.000 − 384.000 = **1.632.000 €**. La recuperación es 8.500.000 ÷ 1.632.000 = **5,2 años**. Sin restar los costes nuevos serían 4,2 años; si una presentación muestra un plazo corto, busque primero esta línea. Escriba el precio del almacén alternativo en la [herramienta](/es/tools/asrs-turnkey) y verá el mismo resultado.
+El ahorro neto anual es 2.016.000 − 384.000 = **1.632.000 €**. La recuperación es 8.500.000 ÷ 1.632.000 = **5,2 años**. Sin restar los costes nuevos serían 4,2 años; si una presentación muestra un plazo corto, busque primero esta línea. Escriba el precio del almacén alternativo en la [herramienta](/es/tools/asrs-turnkey) y verá el mismo resultado. Es como no apuntar el postre en el diario de la dieta: el diario queda bonito, la báscula dice otra cosa.
 
 ## Valor del dinero en el tiempo
 
-El cálculo simple trata un euro del quinto año como un euro de hoy. Con una tasa de descuento del 8 % anual, la misma diferencia se recupera en **7,0 años**. Presente los 2 plazos en líneas separadas y con su nombre.
+El cálculo simple trata un euro del quinto año como un euro de hoy. Con una tasa de descuento del 8 % anual, la misma diferencia se recupera en **7,0 años**. Presente los 2 plazos en líneas separadas y con su nombre. Pregunte a cualquiera si quiere 100 € hoy o dentro de 5 años: nadie elige después. El descuento es esa preferencia puesta en cifras.
 
 ## Si cambia la demanda
 
 - **Si baja:** el ahorro de personal cae con los movimientos de palés. Si el almacén trabaja a la mitad del volumen previsto, el ahorro de 34 personas baja a 17, mientras que mantenimiento y software casi no cambian.
 - **Si se llega a la capacidad:** el ahorro deja de crecer. Con 6 máquinas, 50 movimientos por máquina y hora y un 85 % de uso, el límite es de 255 movimientos por hora. Aunque la previsión de ventas muestre el doble, el ahorro se detiene en 255; más allá hace falta otro pasillo o un segundo turno.
+
+Un autobús de 40 plazas con 10 pasajeros gasta el mismo gasóleo. El almacén igual: medio vacío no cuesta la mitad.
 
 Cómo se calculan los ciclos y el número de máquinas está en [¿Qué es un AS/RS?](/es/posts/what-is-asrs-automated-warehouse).
 

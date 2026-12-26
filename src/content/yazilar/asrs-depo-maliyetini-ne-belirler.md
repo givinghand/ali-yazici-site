@@ -4,7 +4,7 @@ seo: "ASRS depo maliyetini ne belirler?"
 description: "55.000 paletlik bir depoda 6 koridordan 8’e geçmek bütçeyi nasıl etkiler? Makine, ray ve otomasyon maliyetlerini karşılaştırın."
 answer: "55.000 palet hedefi ve yaklaşık 7.425 m² taban sabitken 6 koridordan 8’e geçmek örnek bütçeyi 1.503.248 € (%8,9) artırır; farkın yaklaşık %64'ü istif makinesi, ray ve konveyörden gelir. Genel bütçeyi ise kapasite ve geometri, çelik yapı, makine, yazılım, saha işleri, endeks ve kur ile kapsam belirler."
 date: 2026-11-27
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, depo, maliyet, raf-sistemleri, teklif]
 ---
@@ -15,7 +15,7 @@ Otomatik depolama ve geri alma sistemi (**AS/RS**, aramalarda ASRS), depolama y�
 
 ## 1. Kapasite ve geometri
 
-Palet sayısı, palet ölçüsü ve ağırlığı, bina yüksekliği ve koridor sayısı, sistemin geri kalanını belirler. Yükseklik arttıkça metrekare başına kapasite artar, ama çelik yapı ağırlaşır ve istif makinesi (stacker crane, SRM) pahalanır. Yüksekliği seçerken kazanılan arsa bedelini, eklenen çelik ve makine bedeliyle karşılaştırın.
+Palet sayısı, palet ölçüsü ve ağırlığı, bina yüksekliği ve koridor sayısı, sistemin geri kalanını belirler. Yükseklik arttıkça metrekare başına kapasite artar, ama çelik yapı ağırlaşır ve istif makinesi (stacker crane, SRM) pahalanır. Yüksekliği seçerken kazanılan arsa bedelini, eklenen çelik ve makine bedeliyle karşılaştırın. Evin üstüne kat çıkmak gibi düşünün: arsaya para vermiyorsunuz, ama her yeni kat alttaki kolonun sırtına biniyor.
 
 ## 2. Raf ve çelik yapı
 
@@ -23,7 +23,7 @@ Raf sistemi, toplam bedelin en büyük kalemlerinden biridir ve büyük ölçüd
 
 ## 3. Makine ve konveyör
 
-İstif makinesi sayısını koridor sayısı ve istenen saatlik giriş-çıkış kapasitesi belirler. Ön bölgedeki konveyörler, asansörler ve transfer arabaları da bu grupta yer alır. Bu kalemler çoğunlukla **avro bazlı** fiyatlandığı için kur riski taşır.
+İstif makinesi sayısını koridor sayısı ve istenen saatlik giriş-çıkış kapasitesi belirler. Ön bölgedeki konveyörler, asansörler ve transfer arabaları da bu grupta yer alır. Bu kalemler çoğunlukla **avro bazlı** fiyatlandığı için kur riski taşır. Makine tek başına gelmez; rayını, konveyörünü ve yazılımdaki yerini de yanında getirir.
 
 ## 4. Yazılım ve kontrol
 
@@ -31,15 +31,15 @@ Depo yönetim yazılımı (WMS), malzeme akış kontrolü (WCS/MFC), PLC ve devr
 
 ## 5. Saha işleri
 
-Zemin etüdü, temel ve radye, zemin düzlemsellik toleransları, yangın sistemleri (özellikle sprinkler), cephe ve çatı, elektrik altyapısı. AS/RS'de zemin düzlemsellik toleransı sıradan depolara göre çok daha sıkıdır ve beton maliyetini etkiler. Montaj sırasında platform ve erişim ekipmanı ihtiyacı da bütçeye ayrı kalem olarak girer.
+Zemin etüdü, temel ve radye, zemin düzlemsellik toleransları, yangın sistemleri (özellikle sprinkler), cephe ve çatı, elektrik altyapısı. AS/RS'de zemin düzlemsellik toleransı sıradan depolara göre çok daha sıkıdır ve beton maliyetini etkiler. Montaj sırasında platform ve erişim ekipmanı ihtiyacı da bütçeye ayrı kalem olarak girer. Evde masanın ayağı kısa kalınca altına katlanmış peçete koyarsınız. 30 m’lik rafta böyle bir kolaylık yok; zemindeki birkaç milimetre, tepede santimetre olur.
 
 ## 6. Endeks ve kur
 
-Teklif ile sözleşme ve teslim arasındaki aylarda kur ve fiyat endeksleri değişir. Yerli kalemler için TÜFE ve Yİ-ÜFE, ithal ekipman için avro kuru izlenmeli; teklif geçerlilik süresi ve fiyat güncelleme maddesi bu riske göre yazılmalıdır. Hesap aracı bu yüzden TCMB kurunu ve endeksleri güncel veriden alır.
+Teklif ile sözleşme ve teslim arasındaki aylarda kur ve fiyat endeksleri değişir. Yerli kalemler için TÜFE ve Yİ-ÜFE, ithal ekipman için avro kuru izlenmeli; teklif geçerlilik süresi ve fiyat güncelleme maddesi bu riske göre yazılmalıdır. Hesap aracı bu yüzden TCMB kurunu ve endeksleri güncel veriden alır. Fiyatı bugün alıp 6 ay sonra imzalarsanız, manavdan geçen kışın etiketiyle domates istemiş olursunuz.
 
 ## 7. Kâr, risk ve KDV
 
-Genel gider, kâr, beklenmeyen giderler ve KDV en sona eklenir. Kapsam belirsizse (örneğin bina dahil mi, yangın sistemi kimde) risk payı büyür. Teklif istemeden önce dahil ve hariç işleri tek tabloda yazın.
+Genel gider, kâr, beklenmeyen giderler ve KDV en sona eklenir. Kapsam belirsizse (örneğin bina dahil mi, yangın sistemi kimde) risk payı büyür. Teklif istemeden önce dahil ve hariç işleri tek tabloda yazın. Kapsamı yazılmamış teklif, hesabı kimin ödeyeceği konuşulmamış yemeğe benzer. Garson hesabı getirene kadar herkesin keyfi yerindedir.
 
 ## 6 ve 8 koridor
 

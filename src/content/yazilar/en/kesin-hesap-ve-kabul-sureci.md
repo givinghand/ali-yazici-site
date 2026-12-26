@@ -4,18 +4,18 @@ seo: "Final account and acceptance"
 description: "Record defects at provisional acceptance. Track repair, verification, final quantities and account documents separately."
 answer: "A defect closes when the inspection team verifies the repair, not when the repair is done; in between the entry stays at \"Fixed, awaiting sign-off\". The order of acceptance: the contractor lists its own snags, the committee's items are repaired and verified, final quantities and the final account file are prepared, then final acceptance follows. For release of the bond, check the acceptance record and the other release conditions in the contract."
 date: 2026-10-09
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [final-account, provisional-acceptance, final-acceptance, bond, technical-office]
 ---
 
-A subcontractor may have finished the repair. If the inspection team has not checked it yet, keep the entry at "Fixed, awaiting sign-off". Add the name of the person who verified it, the inspection date and any photo to the acceptance file.
+A subcontractor may have finished the repair. If the inspection team has not checked it yet, keep the entry at "Fixed, awaiting sign-off". Add the name of the person who verified it, the inspection date and any photo to the acceptance file. After the plumber leaves, you turn the tap on yourself. The job is closed the moment you see it no longer drips.
 
 Once construction is complete, the site team verifies repairs while the commercial team prepares the final account.
 
 ## 1. Provisional acceptance
 
-Weeks before the work is complete, a **pre-inspection** should be made: work that is missing, defective or lacking documents according to the design and specification is listed. The contractor should produce this list before the acceptance committee does.
+Weeks before the work is complete, a **pre-inspection** should be made: work that is missing, defective or lacking documents according to the design and specification is listed. The contractor should produce this list before the acceptance committee does. Before guests arrive you look at the living room from the doorway. Dust you spot yourself takes 5 minutes; dust the guests spot becomes a topic.
 
 If equipment was tested at the factory, decide before acceptance which items need testing again on site; the [FAT and SAT example](/en/posts/fat-sat-retest-decision) gives 4 questions for that.
 
@@ -40,7 +40,7 @@ An item closes when **the verifier's name and the inspection date** are entered.
 
 ## 3. Final quantities
 
-The final account rests on the **final quantities** of all work done. If measurement sheets were prepared regularly during the job, the final quantities are largely their sum. If not, covered work may have to be opened up to be measured. How to check the sheets every period is in the [payment application checks](/en/posts/progress-payment-7-common-mistakes).
+The final account rests on the **final quantities** of all work done. If measurement sheets were prepared regularly during the job, the final quantities are largely their sum. If not, covered work may have to be opened up to be measured. How to check the sheets every period is in the [payment application checks](/en/posts/progress-payment-7-common-mistakes). It is the difference between keeping receipts in a box all year and searching your coat pockets at tax time.
 
 ## 4. The final account file
 
@@ -57,7 +57,7 @@ Give the number of the relevant approval letter for each item in the file.
 
 ## 5. Final acceptance
 
-In Turkish public works, a **guarantee (maintenance) period** starts after provisional acceptance; final acceptance follows at the end of this period. The rest of the bond is not paid back by itself; check the acceptance record, the social security and tax documents and the other release conditions in the contract together. Remedying defects that appear during this period is the contractor's responsibility. Keeping maintenance and defect records throughout the guarantee period speeds up final acceptance.
+In Turkish public works, a **guarantee (maintenance) period** starts after provisional acceptance; final acceptance follows at the end of this period. The rest of the bond is not paid back by itself; check the acceptance record, the social security and tax documents and the other release conditions in the contract together. Remedying defects that appear during this period is the contractor's responsibility. Keeping maintenance and defect records throughout the guarantee period speeds up final acceptance. A bond held up by one small open item is like a jacket you cannot wear for want of a button: it is yours, and it stays in the wardrobe.
 
 ## 6. Close-out report
 

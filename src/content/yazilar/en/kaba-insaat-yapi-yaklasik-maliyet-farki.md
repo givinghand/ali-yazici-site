@@ -4,14 +4,14 @@ seo: "Structural frame vs official building cost"
 description: "See why a concrete frame estimate and the official building cost differ for the same 1,500 m² apartment block in Türkiye."
 answer: "For a 5-storey, 1,500 m² residential block the concrete frame estimate is TRY 9,964,411 before VAT, and the official cost at the 2026 rate for group III.B is TRY 31,575,000. The 2 rest on different scopes and assumptions: the first covers concrete, rebar and formwork, the second is the fee basis for a finished building. The difference is not a budget for finishes."
 date: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [structural-frame, building-unit-cost, cost, unit-cost, tender]
 ---
 
 One figure estimates the structural frame. The other is the official cost basis for design fees, found with the 2026 rate for group III.B. Both are before VAT, and the difference between them cannot be read as a budget for finishes.
 
-The 2 calculations rest on different scopes and assumptions. Check the scope table before comparing the results.
+The 2 calculations rest on different scopes and assumptions. Check the scope table before comparing the results. One is like the price of a car’s chassis, the other the list price of the finished car. You cannot subtract them and say “so that is what the seats cost”.
 
 ## One building, 2 results
 
@@ -26,7 +26,7 @@ The example is a 5-storey apartment block no higher than 21.50 m with a total fl
 | Price date | November 2026 | 2026 communiqué (3 Feb 2026) |
 | Open in the tool | [1,500 m², 5 storeys](/en/tools/structural-frame-cost/#?a=1500&k=5&fiyat=2026-11) | [III.B, 1,500 m²](/en/tools/building-unit-cost/#?g=III.B&a=1500) |
 
-The frame is about **32%** of the official figure. The share is not constant: it falls in a hotel with expensive finishes and rises in a plain warehouse.
+The frame is about **32%** of the official figure. The share is not constant: it falls in a hotel with expensive finishes and rises in a plain warehouse. The sponge costs about the same every time; what you put on top sets the price of the cake.
 
 ## What is in, what is out?
 
@@ -90,7 +90,7 @@ This calculation uses the total floor area instead of separate quantities: 1,500
 No. It is a reference used in official procedures. The real cost ends up above or below it depending on material quality, ground and market conditions.
 
 **What share of the total is the structural frame?**
-About 32% of the official figure in this example. Typical ranges are often quoted for housing, but putting the 2 calculations side by side for your own project is safer.
+About 32% of the official figure in this example. Typical ranges are often quoted for housing, but putting the 2 calculations side by side for your own project is safer. Many people want a one-line answer, but it is about as fixed as “what share of a wedding is the food?”
 
 **Do walls belong to the structural frame?**
 It depends on the contract. The tool on this site leaves them out; if a quote includes walls, separate that line before comparing.

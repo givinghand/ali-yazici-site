@@ -4,12 +4,12 @@ seo: "¿Qué hace un jefe de obra?"
 description: "El trabajo diario y los documentos de un jefe de obra; las obligaciones legales en Turquía van en apartados propios."
 answer: "El jefe de obra es el responsable técnico que lleva el trabajo en obra según planos, contrato y programa: reparte las tareas del día, coordina cuadrillas, comprueba el trabajo y anota el avance. En Turquía, el que figura en la licencia de obra tiene además obligaciones legales fijadas por la normativa; un cargo en la empresa no prueba ese nombramiento."
 date: 2026-06-29
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kariyer
 tags: [dirección de obra, profesión, subcontratistas, planificación, conceptos básicos]
 ---
 
-El día del hormigonado el **jefe de obra** (en turco, *şantiye şefi*) comprueba que planos, cuadrillas e inspecciones están listos. La primera tarea de cada mañana es ver qué trabajo puede empezar. El reparto de tareas cambia con la empresa; las obligaciones legales se tratan aparte.
+El día del hormigonado el **jefe de obra** (en turco, *şantiye şefi*) comprueba que planos, cuadrillas e inspecciones están listos. La primera tarea de cada mañana es ver qué trabajo puede empezar. El reparto de tareas cambia con la empresa; las obligaciones legales se tratan aparte. El director de orquesta no toca ningún instrumento, pero si el violinista llega tarde toda la sala lo mira a él. Llevar una obra se parece a eso.
 
 Describo el trabajo diario con un día de hormigonado; el plan por horas está a mitad de la página.
 
@@ -33,6 +33,8 @@ Los cargos cambian de una empresa a otra, pero las responsabilidades suelen repa
 Cuando trabajé en Nueva Zelanda, casi todo lo que hacía con el título de site manager era lo mismo que la jefatura de obra en Turquía.
 
 ## 8 tareas principales
+
+Ninguno de los 8 puntos siguientes es difícil por sí solo. Lo difícil es que los 8 llamen a la puerta la misma mañana.
 
 <nav class="dz" aria-label="8 tareas"><a href="#duty-1">1. Planificación</a><a href="#duty-2">2. Subcontratistas y cuadrillas</a><a href="#duty-3">3. Calidad</a><a href="#duty-4">4. Materiales y equipos</a><a href="#duty-5">5. Documentos</a><a href="#duty-6">6. Registros y partes</a><a href="#duty-7">7. Oficina técnica</a><a href="#duty-8">8. Cliente e inspección</a></nav>
 
@@ -79,6 +81,8 @@ Ejemplo de una obra de viviendas; las horas y el orden cambian:
 - **Al final del día:** escribir el parte y apuntar las tareas críticas de mañana.
 - **Cada semana:** reunión de coordinación, actualización del programa y un programa detallado a 2 o 3 semanas.
 
+Quien piensa en mañana mientras escribe el parte de hoy empieza la mañana ganando 1 a 0.
+
 ### Plan de un día de hormigonado
 
 | Hora | Tarea | Resultado |
@@ -112,7 +116,7 @@ Ejemplo de una obra de viviendas; las horas y el orden cambian:
 
 ## Trayectoria
 
-Un camino típico: **ingeniero de obra → jefe de bloque o especialidad → jefe de obra → director de proyecto.** Quien ha pasado unos años en la oficina técnica lee mejor el coste de las decisiones; por eso conviene trabajar en los 2 lados.
+Un camino típico: **ingeniero de obra → jefe de bloque o especialidad → jefe de obra → director de proyecto.** Quien ha pasado unos años en la oficina técnica lee mejor el coste de las decisiones; por eso conviene trabajar en los 2 lados. A un gerente de restaurante que nunca ha pisado la cocina le cuesta entender por qué la comida cuesta lo que cuesta; al revés pasa igual.
 
 ## Control diario de la obra
 

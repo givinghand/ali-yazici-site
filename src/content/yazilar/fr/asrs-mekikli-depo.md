@@ -4,11 +4,12 @@ seo: "Qu’est-ce qu’un AS/RS à navettes pour palettes ?"
 description: "Dans un AS/RS à navettes, un véhicule roule à chaque niveau et les palettes se suivent dans le canal. Profondeur, élévateur et hypothèses en 3D, face aux autres types."
 answer: "Un AS/RS à navettes pour palettes n’a pas de transstockeur. À chaque niveau, un véhicule sur rail amène la palette à l’entrée du canal, une petite navette la porte à l’intérieur et un élévateur relie les niveaux. Comme les palettes se suivent, il faut moins d’allées et la densité augmente ; en contrepartie, toutes les palettes ne sont pas directement accessibles."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, navette, rayonnage à navettes, entrepôt, rayonnage]
 ---
 
-Dans un entrepôt à transstockeurs, une seule machine travaille par allée ; si elle est occupée, la palette suivante attend. L’entrepôt à navettes répartit ce travail entre les niveaux. 5 véhicules peuvent rouler en même temps sur 5 niveaux. C’est alors l’élévateur qui fixe la limite.
+Dans un entrepôt à transstockeurs, une seule machine travaille par allée ; si elle est occupée, la palette suivante attend. L’entrepôt à navettes répartit ce travail entre les niveaux. 5 véhicules peuvent rouler en même temps sur 5 niveaux. C’est alors l’élévateur qui fixe la limite. Comme dans un immeuble avec un seul ascenseur : même avec un gardien à chaque étage, tout le monde attend devant la même porte.
 
 ## Comment ça marche ?
 
@@ -32,7 +33,7 @@ Certains systèmes n’ont pas de chariot porteur ; une navette 4 directions cir
 
 ## Choisir la profondeur
 
-Un canal reçoit un seul produit. Si un produit compte 6 palettes, 14 places restent vides dans un canal de 20. La règle est simple : **le canal ne doit pas être plus profond que le nombre de palettes d’un même produit dans le même lot.**
+Un canal reçoit un seul produit. Si un produit compte 6 palettes, 14 places restent vides dans un canal de 20. La règle est simple : **le canal ne doit pas être plus profond que le nombre de palettes d’un même produit dans le même lot.** Pensez au passager assis tout au fond d’un minibus plein : s’il descend au premier arrêt, tous ceux de devant doivent se lever.
 
 | Palettes par produit | Canal de 5 | Canal de 10 | Canal de 20 |
 |---:|---:|---:|---:|
@@ -40,7 +41,7 @@ Un canal reçoit un seul produit. Si un produit compte 6 palettes, 14 places res
 | 10 | 100 % plein | 100 % plein | 50 % plein |
 | 20 | 100 % plein | 100 % plein | 100 % plein |
 
-Dans un canal desservi d’un seul côté, la dernière palette entrée sort la première. Pour que la première entrée sorte la première, il faut une allée à chaque bout. Pour des produits à date de péremption, décidez-le dès le départ.
+Dans un canal desservi d’un seul côté, la dernière palette entrée sort la première. Pour que la première entrée sorte la première, il faut une allée à chaque bout. Pour des produits à date de péremption, décidez-le dès le départ. Rangez le yaourt neuf devant dans le frigo, et celui du fond se périme. Ici c’est pareil, avec des palettes.
 
 ## Nos hypothèses
 
@@ -52,7 +53,7 @@ Pour ce type, je ne tire pas la capacité du seul nombre d’allées, car la pro
 
 <div data-gorsel="asrs-ornek-mekik"></div>
 
-Ajouter un véhicule est facile, ajouter un élévateur plus tard est difficile. Si les mouvements doivent croître, prévoyez la gaine de l’élévateur dès le premier projet.
+Ajouter un véhicule est facile, ajouter un élévateur plus tard est difficile. Si les mouvements doivent croître, prévoyez la gaine de l’élévateur dès le premier projet. Tous ceux qui ont voulu ajouter un ascenseur dans un immeuble terminé savent ce que cela veut dire.
 
 ## Face aux autres types
 

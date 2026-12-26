@@ -4,7 +4,7 @@ seo: "¿Qué es una certificación (hakediş)?"
 description: "Obtenga el importe bruto del mes con mediciones a origen y siga descuentos e impuestos hasta el líquido en una tabla de ejemplo."
 answer: "Una certificación de obra (hakediş en turco) muestra la cantidad y el valor de lo ejecutado hasta una fecha. Va a origen: al valor hasta hoy se le resta el total de los periodos anteriores y lo que queda es el bruto del periodo. Retención, devolución del anticipo e impuestos llevan al líquido. La prepara la oficina técnica, la revisa la dirección de obra y la aprueba el cliente."
 date: 2026-01-23
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [certificación de obra, oficina técnica, cantidades, conceptos básicos, subcontratista]
 ---
@@ -15,7 +15,7 @@ La palabra turca es **hakediş**. Según la etapa puede ser la solicitud de pago
 
 ## Por qué existen
 
-Un edificio tarda meses, a veces años. Si el contratista cobrara solo al final, tendría que financiar mano de obra, materiales y máquinas todo ese tiempo. Por eso la obra se **mide y se paga por partes**, normalmente cada mes: se mide lo hecho hasta hoy y se paga. Ese documento es el hakediş.
+Un edificio tarda meses, a veces años. Si el contratista cobrara solo al final, tendría que financiar mano de obra, materiales y máquinas todo ese tiempo. Por eso la obra se **mide y se paga por partes**, normalmente cada mes: se mide lo hecho hasta hoy y se paga. Ese documento es el hakediş. Al peluquero se le paga después de cada corte, no a final de año. La certificación es lo mismo, solo que antes las 2 partes cuentan juntas los pelos.
 
 ## ¿Quién la prepara y quién aprueba?
 
@@ -31,7 +31,7 @@ El turco usa una sola palabra para solicitud, certificado y pago; [hakediş en i
 
 En cada periodo se mide la cantidad total desde el inicio y se multiplica por el precio unitario. De ese valor se resta el total de los periodos anteriores; lo que queda es el pago de este periodo.
 
-Así lo ya valorado no se suma 2 veces y un error antiguo de medición se cierra al corregir el total.
+Así lo ya valorado no se suma 2 veces y un error antiguo de medición se cierra al corregir el total. El contador de la luz funciona igual: nadie pregunta cuánto gastó este mes, se resta la lectura anterior de la nueva. Si el mes pasado se leyó mal, este mes se corrige solo.
 
 ## Un ejemplo sencillo
 
@@ -57,7 +57,7 @@ Marzo en 3 líneas:
 | Este mes | 1.100 m² | 1.100.000 TL |
 | **Total** | **3.100 m²** | **3.100.000 TL** |
 
-Este es el importe **bruto**. Con los descuentos se llega al importe **líquido** que se paga.
+Este es el importe **bruto**. Con los descuentos se llega al importe **líquido** que se paga. Es como una nómina: la cifra de arriba alegra, con la de abajo se vive.
 
 ## Descuentos: de bruto a líquido
 
@@ -95,6 +95,8 @@ El tipo de contrato decide cómo se miden los pagos:
 
 - **Contrato a precios unitarios:** cada partida tiene su precio (m² de muro, m³ de hormigón) y se paga lo construido. El ejemplo de arriba es de este tipo.
 - **Contrato a precio cerrado (llave en mano):** el total es fijo; los pagos siguen **porcentajes** del programa, como «estructura al 40 %».
+
+El precio unitario es el taxi con taxímetro: se paga lo recorrido. El precio cerrado es el traslado al aeropuerto con tarifa fija; si hay atasco, quien se preocupa es el conductor.
 
 ¿Y si aparece trabajo fuera de contrato? Hace falta un precio nuevo; vea [trabajos adicionales y precios nuevos](/es/posts/variations-and-new-unit-rates).
 

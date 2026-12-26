@@ -4,22 +4,22 @@ seo: "Dokumentenlenkung und Planrevisionen"
 description: "Antworten auf Rückfragen, Revisionen und Verteilerliste verfolgen, am Beispiel von 3 zurückgeholten Kopien einer Zeichnung."
 answer: "Mit einer neuen Revision geschieht zweierlei zugleich: Die neue Zeichnung geht an alle auf der Verteilerliste, und jede alte Kopie wird eingesammelt und als ungültig gekennzeichnet. Das Verzeichnis führt Antwortdatum, Verteilung und Rückholung in getrennten Spalten. Nummernsystem sowie Revisions- und Statuscodes werden zu Projektbeginn aufgeschrieben."
 date: 2026-09-04
-updated: 2026-12-22
+updated: 2026-12-26
 category: Dijital inşaat
 tags: [Dokumentenlenkung, Revision, RFI, technisches Büro, Qualität]
 ---
 
 3 Kopien der Revision A gingen auf die Baustelle. 2 kamen zurück, die dritte liegt beim Schalungstrupp. Revision B ist vielleicht freigegeben, aber die alte Zeichnung kann noch benutzt werden. Verfolgen Sie Antwortdatum, Verteilung und Rückholung getrennt.
 
-Arbeit nach einer überholten Zeichnung kann Nacharbeit bedeuten. Verfolgen Sie beim Ausgeben der neuen Revision jede Kopie, auch die alte Datei auf dem Tablet.
+Arbeit nach einer überholten Zeichnung kann Nacharbeit bedeuten. Verfolgen Sie beim Ausgeben der neuen Revision jede Kopie, auch die alte Datei auf dem Tablet. Wer umzieht und niemandem Bescheid sagt, dessen Post geht weiter an die alte Adresse. Dem Briefträger kann man das kaum vorwerfen.
 
 ## 1. Ein Nummernsystem
 
-Die Dokumentnummer sollte Projekt, Fachgebiet, Dokumentart, Bereich und laufende Nummer enthalten, zum Beispiel *PRJ-STR-DWG-B1-0102*. Legen Sie die Nummerierung zu Projektbeginn schriftlich fest; alle Planer und Nachunternehmer nutzen dasselbe System.
+Die Dokumentnummer sollte Projekt, Fachgebiet, Dokumentart, Bereich und laufende Nummer enthalten, zum Beispiel *PRJ-STR-DWG-B1-0102*. Legen Sie die Nummerierung zu Projektbeginn schriftlich fest; alle Planer und Nachunternehmer nutzen dasselbe System. Jeder kennt den Ordner mit der Datei „final_final_wirklich_final“. Ein Nummernsystem ist das Gegenmittel.
 
 ## 2. Revision und Status
 
-Die Revisionsnummer (A, B, C oder 00, 01, 02) und der **Status** eines Dokuments sind zweierlei. Codes wie „zur Information“, „zur Freigabe“ und „zur Ausführung“ müssen eindeutig sein. Auf die Baustelle gehören nur Zeichnungen *zur Ausführung*.
+Die Revisionsnummer (A, B, C oder 00, 01, 02) und der **Status** eines Dokuments sind zweierlei. Codes wie „zur Information“, „zur Freigabe“ und „zur Ausführung“ müssen eindeutig sein. Auf die Baustelle gehören nur Zeichnungen *zur Ausführung*. Die Revision sagt, aus welchem Ofengang das Brot kommt, der Status, ob man es essen kann. Auch der neueste Gang kann noch Teig sein.
 
 ## 3. Verzeichnis der Dokumente
 
@@ -35,7 +35,7 @@ Revisionswolken und die kurze Beschreibung in der Revisionstabelle sollten auf e
 
 ## 6. Rückfragen
 
-Fragen von der Baustelle (RFI) werden mit Nummer, Datum und fester Antwortfrist erfasst. Erfordert die Antwort eine Planänderung, wird sie mit der Revision verknüpft. Die Liste offener Rückfragen gehört fest auf die Tagesordnung der Wochenbesprechung.
+Fragen von der Baustelle (RFI) werden mit Nummer, Datum und fester Antwortfrist erfasst. Erfordert die Antwort eine Planänderung, wird sie mit der Revision verknüpft. Die Liste offener Rückfragen gehört fest auf die Tagesordnung der Wochenbesprechung. „Aber wir haben euch doch gefragt“ hinterlässt keine Spur. Eine nummerierte RFI schon.
 
 ### Eine Zeichnung von A nach B
 

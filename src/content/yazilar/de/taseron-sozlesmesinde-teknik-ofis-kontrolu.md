@@ -4,14 +4,14 @@ seo: "8 Prüfungen im Nachunternehmervertrag"
 description: "8 Prüfungen zu Einheiten, Umfang, Preisänderung und Anzeigefristen, bevor ein Nachunternehmervertrag unterschrieben wird."
 answer: "Prüfen Sie vor der Unterschrift 8 Klauseln: Umfang und Schnittstellen, Einheitspreisliste, Aufmaßregel, Abzüge und Sicherheitseinbehalt, Zahlungsbedingungen, Preisänderung, Bauzeitenplan und Anzeigefristen sowie Qualität. Stehen Umfang, Einheit und Beleg jeder Position nebeneinander, zeigen sich strittige Unterschiede vor der Unterschrift."
 date: 2026-07-31
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [Nachunternehmer, Vertrag, technisches Büro, Abschlagsrechnung, Einkauf]
 ---
 
 Nehmen Sie eine Position, die im Hauptvertrag je m³ und im Angebot des Nachunternehmers je m² bepreist ist. Ändert sich die Dicke, wer trägt die Kosten? Lassen Sie vor der Unterschrift das Baustellenteam Schnittstellen, Mengen und Aufmaßregeln prüfen und schreiben Sie Umfang, Aufmaßregel und Beleg jeder Position nebeneinander.
 
-Die 8 Prüfungen unten bringen Unterschiede bei Aufmaß und Umfang ans Licht, über die man sonst streitet.
+Die 8 Prüfungen unten bringen Unterschiede bei Aufmaß und Umfang ans Licht, über die man sonst streitet. Kurz: Verhandelt wird am Tisch. Auf der Baustelle gehört Ihnen die offene Arbeit und dem anderen die Zeit; da gewinnen Sie nicht.
 
 | Prüfung | Beispielklausel | Risiko | Nötiger Beleg |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Ein Abzug ist ein Kostenanteil dieses Monats und kommt nicht zurück. Der Einbeh
 
 ## 1. Umfang und Schnittstellen
 
-Was der Nachunternehmer **nicht** macht, gehört so klar hinein wie das, was er macht. Wer stellt das Gerüst, wer transportiert Material und verteilt es in die Geschosse, wer kümmert sich um Abfall und Reinigung? Führen Sie Punkte, an denen sich 2 Nachunternehmer treffen (etwa Rohbau und Ausbau), als eigene Zeilen in der Matrix.
+Was der Nachunternehmer **nicht** macht, gehört so klar hinein wie das, was er macht. Wer stellt das Gerüst, wer transportiert Material und verteilt es in die Geschosse, wer kümmert sich um Abfall und Reinigung? Führen Sie Punkte, an denen sich 2 Nachunternehmer treffen (etwa Rohbau und Ausbau), als eigene Zeilen in der Matrix. Wer beim Umzug nur „Möbel transportieren“ vereinbart und nicht klärt, wer den Kühlschrank in den 4. Stock trägt, steht abends mit dem Kühlschrank auf dem Gehweg.
 
 Für die 3 gemeinsamen Mittel, die den meisten Streit bringen, kann diese Matrix Vertragsanlage werden. Das Beispiel zeigt die Grenze zwischen einem Nachunternehmer für Schalung und dem Hauptunternehmer:
 
@@ -49,15 +49,15 @@ Bei mehr als einem Angebot gleichen Sie zuerst den Umfang an und vergleichen dan
 
 ## 3. Aufmaßregel
 
-Nach welcher Regel werden Mengen ermittelt? Sind Abzug von Öffnungen, Verschnitt und Einheiten (m², m³, Tonnen, Stück) wie im Hauptvertrag? Wird im Hauptvertrag je m³ und beim Nachunternehmer je m² bezahlt und fehlt eine Umrechnungsregel, lassen sich Kosten kaum vergleichen. Schreiben Sie Dicke und zulässige Toleranz in dieselbe Zeile.
+Nach welcher Regel werden Mengen ermittelt? Sind Abzug von Öffnungen, Verschnitt und Einheiten (m², m³, Tonnen, Stück) wie im Hauptvertrag? Wird im Hauptvertrag je m³ und beim Nachunternehmer je m² bezahlt und fehlt eine Umrechnungsregel, lassen sich Kosten kaum vergleichen. Schreiben Sie Dicke und zulässige Toleranz in dieselbe Zeile. Wer Stoff nach Metern kauft und Hemden nach Stück verkauft, weiß ohne den Stoffverbrauch je Hemd nicht, ob er verdient oder draufzahlt.
 
 ## 4. Abzüge und Einbehalt
 
-Satz des Einbehalts und Bedingungen der Auszahlung, Vorauszahlung und ihre Verrechnung, Abzüge für gemeinsame Kosten (Strom, Wasser, Essen, Unterkunft) sowie Steuer- und Sozialabzüge gehören in eine klare Liste. Wird diese Tabelle bei Vertragsschluss einmal in die Abrechnungsvorlage übernommen, wiederholt sich derselbe Fehler nicht jeden Monat.
+Satz des Einbehalts und Bedingungen der Auszahlung, Vorauszahlung und ihre Verrechnung, Abzüge für gemeinsame Kosten (Strom, Wasser, Essen, Unterkunft) sowie Steuer- und Sozialabzüge gehören in eine klare Liste. Wird diese Tabelle bei Vertragsschluss einmal in die Abrechnungsvorlage übernommen, wiederholt sich derselbe Fehler nicht jeden Monat. Der Einbehalt ist die Mietkaution: Wer die Wohnung ordentlich verlässt, bekommt sie zurück; wer ein Fenster zerschlägt, bezahlt damit die Scheibe.
 
 ## 5. Zahlungsbedingungen
 
-Die Zahlungsfrist des Nachunternehmers gehört zusammen mit der Frist betrachtet, in der Geld aus dem Hauptvertrag eingeht. Zahlt man den Nachunternehmer, bevor der Auftraggeber zahlt, entsteht eine Lücke im [Cashflow](/de/posts/cash-flow-and-s-curve).
+Die Zahlungsfrist des Nachunternehmers gehört zusammen mit der Frist betrachtet, in der Geld aus dem Hauptvertrag eingeht. Zahlt man den Nachunternehmer, bevor der Auftraggeber zahlt, entsteht eine Lücke im [Cashflow](/de/posts/cash-flow-and-s-curve). Kommt das Gehalt am 15. und geht die Miete am 1. ab, liegt das Problem nicht am Einkommen, sondern an den 14 Tagen dazwischen.
 
 ## 6. Preisänderung
 
@@ -67,7 +67,7 @@ Beide Formelarten stehen im [Beitrag zur Preisgleitung](/de/posts/price-escalati
 
 ## 7. Bauzeitenplan und Verzug
 
-Der Plan des Nachunternehmers muss zum Hauptplan passen; Zwischentermine und Vertragsstrafen stehen klar im Vertrag. Regeln Sie die Pflicht zu Aufzeichnungen (Bautagesbericht, Stundenzettel), damit klar wird, ob ein Verzug vom Nachunternehmer oder vom Hauptunternehmer kommt. Ergänzen Sie in derselben Klausel Frist und Adresse für Anzeigen von Verzug und Nachträgen.
+Der Plan des Nachunternehmers muss zum Hauptplan passen; Zwischentermine und Vertragsstrafen stehen klar im Vertrag. Regeln Sie die Pflicht zu Aufzeichnungen (Bautagesbericht, Stundenzettel), damit klar wird, ob ein Verzug vom Nachunternehmer oder vom Hauptunternehmer kommt. Ergänzen Sie in derselben Klausel Frist und Adresse für Anzeigen von Verzug und Nachträgen. Es geht weniger um Schuld als ums Gedächtnis: Nach 3 Monaten weiß keiner mehr sicher, wer auf wen gewartet hat.
 
 ## 8. Qualität
 

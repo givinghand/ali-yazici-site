@@ -4,14 +4,14 @@ seo: "Kaba inşaat ve yapı yaklaşık maliyeti farkı"
 description: "1.500 m² apartman örneğinde betonarme karkas tahminiyle resmî yaklaşık maliyetin neden farklı çıktığını görün."
 answer: "1.500 m²'lik 5 katlı bir konutta betonarme karkas için tahmin KDV hariç 9.964.411 TL, III.B grubunun 2026 birim bedeliyle bulunan yapı yaklaşık maliyeti 31.575.000 TL'dir. 2 hesap farklı kapsam ve varsayımlara dayanır: ilki yalnızca beton, donatı ve kalıbı, ikincisi bitmiş yapıyı kapsayan hizmet hesabı tabanıdır. Aradaki farktan doğrudan ince iş bütçesi çıkarılamaz."
 date: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [kaba-inşaat, yapı-yaklaşık-maliyeti, maliyet, birim-maliyet, teklif]
 ---
 
 1.500 m² örneğinde ilk tutar betonarme karkas için bir tahmin. İkincisi III.B grubunun 2026 birim bedeliyle bulunan hizmet hesabı tabanı. İkisi de KDV hariç. Aradaki farktan doğrudan ince iş bütçesi çıkarılamaz.
 
-2 hesap farklı kapsam ve varsayımlara dayanıyor. Sonuçları karşılaştırmadan önce kapsam tablosuna bakın.
+2 hesap farklı kapsam ve varsayımlara dayanıyor. Sonuçları karşılaştırmadan önce kapsam tablosuna bakın. Biri arabanın şasisinin fiyatı, öteki anahtar teslim arabanın listedeki bedeli gibi. Farkına bakıp “demek ki koltuklar bu kadar” diyemezsiniz.
 
 ## Aynı bina, 2 sonuç
 
@@ -26,7 +26,7 @@ tags: [kaba-inşaat, yapı-yaklaşık-maliyeti, maliyet, birim-maliyet, teklif]
 | Fiyat tarihi | Kasım 2026 | 2026 tebliği (03.02.2026) |
 | Araçta aç | [1.500 m², 5 kat](/araclar/kaba-yapi-maliyet/#?a=1500&k=5&fiyat=2026-11) | [III.B, 1.500 m²](/araclar/yapi-yaklasik-maliyet/#?g=III.B&a=1500) |
 
-Karkas, resmî bedelin yaklaşık **%32**'sidir. Bu oran her yapıda aynı değildir; ince işi pahalı bir otelde düşer, sade bir depoda yükselir.
+Karkas, resmî bedelin yaklaşık **%32**'sidir. Bu oran her yapıda aynı değildir; ince işi pahalı bir otelde düşer, sade bir depoda yükselir. Kekin hamuru hep aynı paraya gelir; pastanın fiyatını üstüne ne koyduğunuz belirler.
 
 ## Neler dahil, neler hariç?
 
@@ -90,7 +90,7 @@ Bu hesapta ayrı imalat miktarları yerine toplam inşaat alanı kullanılır: 1
 Hayır. Resmî işlemlerde kullanılan bir referanstır. Gerçek maliyet; malzeme kalitesi, zemin ve piyasa koşullarıyla bunun altında ya da üstünde çıkar.
 
 **Kaba inşaat toplam maliyetin yüzde kaçıdır?**
-Bu örnekte resmî bedelin yaklaşık %32'si. Konutlarda sık anılan aralıklar vardır ama kendi projenizin oranını 2 hesabı yan yana koyarak bulmak daha güvenlidir.
+Bu örnekte resmî bedelin yaklaşık %32'si. Konutlarda sık anılan aralıklar vardır ama kendi projenizin oranını 2 hesabı yan yana koyarak bulmak daha güvenlidir. Tek cümlelik cevap arayan çok olur, ama “bir düğünün yüzde kaçı yemektir?” sorusu ne kadar netse bu da o kadar nettir.
 
 **Duvarlar kaba inşaata girer mi?**
 Uygulamada sözleşmeye göre değişir. Sitedeki araç duvarı dahil etmez; taşeron teklifinde duvar varsa o satırı ayırıp kıyaslayın.

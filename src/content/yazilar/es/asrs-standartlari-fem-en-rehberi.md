@@ -4,12 +4,12 @@ seo: "Normas AS/RS: guía de FEM, EN y VDI"
 description: "Qué documentos revisar para tolerancias de estantería, seguridad de máquinas y tiempo de ciclo en un AS/RS, con enlaces a las fuentes oficiales."
 answer: "En proyectos AS/RS se usa EN 15512 para el cálculo de la estantería, EN 15620 para sus tolerancias, EN 16681 para el sismo, EN 528 para la seguridad del transelevador, FEM 9.851 para el tiempo de ciclo y FEM 9.222 para la recepción y la disponibilidad. Las EN son normas europeas, los documentos FEM guías del sector y las VDI directrices de la asociación alemana de ingenieros; si obligan a las partes lo decide la referencia del contrato."
 date: 2026-12-11
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, FEM, EN 15512, EN 528, normas, estanterías, transelevador, almacén automático]
 ---
 
-Un pliego de AS/RS debe decir qué normas valen para la estantería, la máquina y la recepción. Un número de norma junto a la oferta no basta: en cada punto escriba la edición, la magnitud a medir, el límite de recepción y quién firma el resultado. Lleve aparte la medición de la estantería y la prueba de rendimiento.
+Un pliego de AS/RS debe decir qué normas valen para la estantería, la máquina y la recepción. Un número de norma junto a la oferta no basta: en cada punto escriba la edición, la magnitud a medir, el límite de recepción y quién firma el resultado. Lleve aparte la medición de la estantería y la prueba de rendimiento. Pedir «buena calidad» es encargar un traje sin dar las medidas al sastre: el traje llega y no hay con qué comprobar si queda bien.
 
 La tabla ordena por tarea los documentos que aparecen en los pliegos de **AS/RS**; después vienen el alcance y la fuente de cada uno.
 
@@ -21,6 +21,8 @@ La tabla ordena por tarea los documentos que aparecen en los pliegos de **AS/RS*
 - **FEM:** reglas técnicas de la federación europea de manutención (Fédération Européenne de la Manutention). No es una norma oficial sino una **guía del sector**; entra en el contrato cuando el pliego la cita. Algunas EN nacieron de documentos FEM.
 - **VDI:** directrices de la asociación alemana de ingenieros, usadas para medir rendimiento y fiabilidad.
 - **Eurocódigos (EN 1990–1999):** normas generales de cálculo a las que remiten las de estanterías cuando no tratan algo.
+
+En lenguaje de calle, la EN es el código de circulación y la FEM el manual que han escrito entre sí los buenos conductores. El manual no obliga a nadie hasta que usted lo pone en el contrato.
 
 ## Las normas en una tabla
 
@@ -54,7 +56,7 @@ La tabla ordena por tarea los documentos que aparecen en los pliegos de **AS/RS*
 
 ### EN 15620 — Tolerancias, deformaciones y holguras
 
-**Qué hace:** define el desplome admitido al montar, cuánto puede flectar con carga y qué holgura debe quedar entre palé y estantería. Entran las de un fondo y doble fondo con transelevador. Edición vigente **EN 15620:2021**.
+**Qué hace:** define el desplome admitido al montar, cuánto puede flectar con carga y qué holgura debe quedar entre palé y estantería. Entran las de un fondo y doble fondo con transelevador. Edición vigente **EN 15620:2021**. Piense en una puerta y su marco: los dos pueden estar perfectos, pero si nadie dejó holgura la puerta no cierra.
 
 **Detalle clave:** la norma no trata las tolerancias de la máquina ni del suelo; escriba aparte en el pliego la base de medida y el documento para suelo y asientos.
 
@@ -137,7 +139,7 @@ En rociadores de gran altura son habituales 3 fuentes:
 - **Fichas FM (sobre todo DS 8-9):** reglas de la aseguradora FM para rociadores en estantería; [acceso gratuito](https://www.fm.com/resources/fm-data-sheets)
 - **NFPA 13:** la norma de EE. UU.; [página de NFPA 13](https://www.nfpa.org/codes-and-standards/nfpa-13-standard-development/13)
 
-Muchas veces decide la **aseguradora**; esa elección cambia directamente la distribución y el coste de los rociadores, así que ciérrela en la fase de oferta. El efecto en el coste está en la [comparación de pasillos](/es/posts/what-drives-asrs-warehouse-cost).
+Muchas veces decide la **aseguradora**; esa elección cambia directamente la distribución y el coste de los rociadores, así que ciérrela en la fase de oferta. El efecto en el coste está en la [comparación de pasillos](/es/posts/what-drives-asrs-warehouse-cost). Dejar esta decisión para el final es llamar al fontanero cuando ya están pintadas las paredes.
 
 ## 5 consejos para el pliego
 

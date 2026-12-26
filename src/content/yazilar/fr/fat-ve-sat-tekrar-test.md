@@ -4,13 +4,14 @@ seo: "FAT et SAT : quels essais faut-il refaire ?"
 description: "Numéro de série, version logicielle, charge et interface : décidez quand un résultat d’essai en usine reste valable sur site."
 answer: "Un point validé à la réception en usine (FAT) reste clos si la condition essayée n’a pas changé sur site. Si le numéro de série, la version logicielle, la charge ou l’interface ont changé, seule la partie touchée est essayée de nouveau à la réception sur site (SAT). Les points impossibles à essayer en usine figurent dès le départ sur la liste SAT."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, FAT, SAT, essai de réception, entrepôt automatisé, transstockeur, version logicielle]
 ---
 
 Un contrôle de gabarit de palette a été validé en usine. Puis le convoyeur d’entrée a été remplacé sur site. Quelle partie de l’essai reste valable ?
 
-Pas tout, mais pas rien non plus. Avancez ligne par ligne : qu’a-t-on essayé en usine, et qu’est-ce qui a changé sur site ? Les équipements, versions et dimensions ci-dessous sont un exemple.
+Pas tout, mais pas rien non plus. Avancez ligne par ligne : qu’a-t-on essayé en usine, et qu’est-ce qui a changé sur site ? Les équipements, versions et dimensions ci-dessous sont un exemple. Vous avez essayé la voiture chez le concessionnaire, puis changé les pneus. Inutile de retester le moteur, mais un coup de frein s’impose.
 
 ## Ce que mesurent FAT et SAT
 
@@ -22,7 +23,7 @@ Pas tout, mais pas rien non plus. Avancez ligne par ligne : qu’a-t-on essayé
 | Logiciel | La version du jour | La version installée sur site |
 | Résultat | Autorisation d’expédier | Preuve pour le dossier de réception |
 
-Un procès-verbal FAT raccourcit le SAT ; il ne le remplace pas. Pour cela, il doit dire ce qui a été essayé et dans quelles conditions. Un formulaire qui porte seulement « conforme » ne sert à rien sur site.
+Un procès-verbal FAT raccourcit le SAT ; il ne le remplace pas. Pour cela, il doit dire ce qui a été essayé et dans quelles conditions. Un formulaire qui porte seulement « conforme » ne sert à rien sur site. Une feuille où il est juste écrit « conforme » ressemble à un bilan médical qui dirait seulement « bien ». Bien, mais quoi ?
 
 ## 4 questions de changement
 
@@ -33,7 +34,7 @@ Pour chaque point clos en usine, demandez sur site :
 3. **Même charge ?** Le type de palette, la hauteur de charge et le poids correspondent-ils à l’essai en usine ?
 4. **Même interface ?** L’équipement en amont ou en aval, le niveau, la vitesse ou la liste des signaux ont-ils changé ?
 
-Si les 4 réponses sont « identique », le point reste clos. Si l’une est « changé », notez quelle mesure est touchée.
+Si les 4 réponses sont « identique », le point reste clos. Si l’une est « changé », notez quelle mesure est touchée. Si un seul ingrédient change, on ne réinvente pas la recette : on goûte là où il est entré.
 
 ## Exemple : contrôle de gabarit
 
@@ -77,7 +78,7 @@ Ce dossier fait partie des preuves demandées pour la réception provisoire. Pou
 Non. Cherchez dans la note de version les fonctions modifiées et refaites les essais qui les utilisent. S’il n’y a pas de note, demandez-la au fabricant ; on ne peut pas réduire le périmètre d’une version dont on ignore les changements.
 
 **Un SAT suffit-il sans FAT ?**
-Cela peut suffire, mais c’est plus long et les défauts se corrigent sur site. Une pièce remplacée en un jour à l’usine peut devenir une attente de livraison. Prévoyez ce temps dans le plan SAT.
+Cela peut suffire, mais c’est plus long et les défauts se corrigent sur site. Une pièce remplacée en un jour à l’usine peut devenir une attente de livraison. Prévoyez ce temps dans le plan SAT. C’est le costume de mariage essayé pour la première fois le jour du mariage : s’il serre, le tailleur est fermé.
 
 **Qui clôt un point refusé sur site ?**
 L’entreprise qui a réparé le déclare « corrigé » ; la personne habilitée qui a assisté au nouvel essai le signe. Gardez les 2 étapes séparées dans la liste.

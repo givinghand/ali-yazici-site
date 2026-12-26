@@ -4,20 +4,22 @@ seo: "Günlük şantiye raporu nasıl yazılır?"
 description: "2 vardiyaya katılan personeli bir kez sayın. Beklemeleri, günlük imalatı ve teslimatları örnek saha raporunda izleyin."
 answer: "Vardiya toplamlarından 2 vardiyada da çalışanlar bir kez düşülür: gündüz 18, akşam 10 ve ortak 4 kişi varsa sahada 24 farklı kalıpçı vardır. Günlük rapor; hava durumu, ekip ve ekipman sayısı, bölge bölge imalat, gelen malzeme, talimat, kontrol, bekleme ve fotoğrafları aynı gün kaydeder. Tamamlanan iş ile kabul edilen iş ayrı yazılır."
 date: 2026-08-10
-updated: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [şantiye-yönetimi, raporlama, doküman, hakediş, temel-bilgi]
 ---
 
 Gündüz 18, akşam 10 kalıpçı çalıştı. 4 kişi her 2 vardiyada da çalıştı. Günlük raporda **24 ayrı kalıpçı** var. Çalışılan toplam saati bulmak içinse her birinin giriş ve çıkışına bakmak gerekir.
 
-Bugünkü vardiya, imalat ve bekleme kayıtları 3 ay sonra bir hakediş ya da süre talebinde yeniden açılır: O gün sahada kaç kişi vardı, beton neden gecikti, revizyon paftası ne zaman geldi?
+Bugünkü vardiya, imalat ve bekleme kayıtları 3 ay sonra bir hakediş ya da süre talebinde yeniden açılır: O gün sahada kaç kişi vardı, beton neden gecikti, revizyon paftası ne zaman geldi? Geçen salı öğle yemeğinde ne yediğinizi hatırlıyor musunuz? 3 ay önceki bir salı günü sahada kaç kişi olduğunu da kimse hatırlamaz.
 
 ## Günlük rapor neden önemli?
 
 - **Dayanak:** Ek iş, gecikme ve süre uzatımı taleplerinde o gün yazılmış kayıt kullanılır.
 - **Kontrol:** Taşeronun beyan ettiği ekip sayısı ile sahada sayılan arasındaki fark, ancak günlük kayıtla görünür.
 - **Planlama:** Gerçekleşen verimler, sonraki işlerin süre tahmininde en güvenilir veridir.
+
+Rapor, şantiyenin araç kamerasıdır. Her gün boşuna kaydediyor gibi durur, ama kaza günü ilk ona bakarsınız.
 
 ## Raporda olması gerekenler
 
@@ -56,7 +58,7 @@ Yağış gecikmesi raporda tek satırda okunur:
 
 Bekleme saatini kişi sayısıyla çarpın: yağış 6 × 1,50 = 9,0, vinç 18 × 0,75 = 13,5 kişi-saat. O gün toplam **22,5 kişi-saat** bekleme var. Kayda "yağmur nedeniyle iş aksadı" yerine saati, ekibi ve kişi sayısını yazın. Ekibin bir bölümü başka işe geçerse hesap değişir: [vinç 2 saat bekledi, peki ekip?](/yazilar/vinc-beklemesi-ve-ekip)
 
-"Tamamlandı" ile "kabul edildi" 2 ayrı aşamadır. İmalat bittiyse ama kontrolü yapılmadıysa satıra "kontrolü bekliyor" ekleyin.
+"Tamamlandı" ile "kabul edildi" 2 ayrı aşamadır. İmalat bittiyse ama kontrolü yapılmadıysa satıra "kontrolü bekliyor" ekleyin. Bulaşık yıkanmış olabilir; ev sahibi bardağı ışığa tutup bakana kadar iş bitmiş sayılmaz.
 
 ## Bir gecikmenin izi
 
@@ -80,7 +82,7 @@ Bekleme saatini kişi sayısıyla çarpın: yağış 6 × 1,50 = 9,0, vinç 18 �
 
 ## Raporun hakediş ve taleplerle bağı
 
-Günlük rapor tek başına bir hakediş belgesi değildir, ama birçok belgenin dayanağıdır. Ek işin hangi gün, hangi talimatla ve kaç kişiyle yapıldığını gösterir; süreç [ek iş ve yeni birim fiyat](/yazilar/ek-is-ve-yeni-birim-fiyat) yazısında. Gecikmenin nedenini ve süresini kayda geçirir; bu da iş programındaki etkisini göstermenin ilk adımıdır. Ataşman ve ölçülerle birlikte [hakediş](/yazilar/hakedis-nedir) tartışmalarını kısaltır.
+Günlük rapor tek başına bir hakediş belgesi değildir, ama birçok belgenin dayanağıdır. Ek işin hangi gün, hangi talimatla ve kaç kişiyle yapıldığını gösterir; süreç [ek iş ve yeni birim fiyat](/yazilar/ek-is-ve-yeni-birim-fiyat) yazısında. Gecikmenin nedenini ve süresini kayda geçirir; bu da iş programındaki etkisini göstermenin ilk adımıdır. Ataşman ve ölçülerle birlikte [hakediş](/yazilar/hakedis-nedir) tartışmalarını kısaltır. Raporu iyi tutulmuş bir işte tartışma kısa sürer: dosya açılır, sayfa bulunur, herkes işine döner.
 
 ## Kâğıt mı, dijital mi?
 
@@ -112,4 +114,3 @@ Zorunlu olmasa da güçlü bir alışkanlıktır. Özellikle kapanacak imalatlar
 En az kesin hesap ve kesin kabul tamamlanana kadar; uyuşmazlık ihtimaline karşı genellikle daha uzun. Kapanış sürecinin adımları [kesin hesap ve kabul](/yazilar/kesin-hesap-ve-kabul-sureci) yazısında.
 
 **[Günlük şantiye raporu şablonunu indir (.xlsx)](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx)** · [Tüm şablonlar](/sablonlar)
-

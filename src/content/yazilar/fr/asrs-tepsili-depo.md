@@ -4,11 +4,12 @@ seo: "AS/RS à plateaux : stocker des pièces variées"
 description: "Des pièces de tailles différentes sur des plateaux de même dimension, et le plateau vient à l’opérateur. Cotes, hypothèses et différences d’un AS/RS à plateaux en 3D."
 answer: "Dans un AS/RS à plateaux, l’unité de charge est un plateau métallique qui reçoit des pièces, des boîtes ou des moules de tailles différentes. Le transstockeur déplace le plateau entier et l’amène au poste de travail. Comme la dimension du plateau est fixe, le rayonnage et la machine restent standard, tandis que les produits posés dessus peuvent changer."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, stockage sur plateaux, entrepôt, pièces détachées, rayonnage]
 ---
 
-Un profilé de 2 m, un petit moteur à côté, puis une boîte de vis ouverte. Rien de tout cela ne va bien sur une palette ni dans un bac. Le stockage sur plateaux règle le problème en standardisant la surface sous la charge, et non la charge.
+Un profilé de 2 m, un petit moteur à côté, puis une boîte de vis ouverte. Rien de tout cela ne va bien sur une palette ni dans un bac. Le stockage sur plateaux règle le problème en standardisant la surface sous la charge, et non la charge. Le boulanger fait pareil : petits pains, croissants et biscuits ont chacun leur forme, mais ils entrent au four sur la même plaque.
 
 ## Comment ça marche ?
 
@@ -16,7 +17,7 @@ Un profilé de 2 m, un petit moteur à côté, puis une boîte de vis ouverte. R
 
 Le plateau repose sur ses bords. La machine le tire sur elle et le dépose au poste en bout d’allée. L’opérateur prend la pièce et le plateau repart. Avec 2 postes, la machine prépare le plateau suivant pendant que l’opérateur travaille à l’autre.
 
-Le logiciel peut enregistrer le plateau où se trouve la pièce, mais aussi sa place sur le plateau. Quand un plateau porte plusieurs produits, cette information est indispensable.
+Le logiciel peut enregistrer le plateau où se trouve la pièce, mais aussi sa place sur le plateau. Quand un plateau porte plusieurs produits, cette information est indispensable. « Les ciseaux sont dans la cuisine » et « les ciseaux sont à gauche dans le tiroir du haut » : quand on est pressé, la différence se sent.
 
 ## Dimensions du module
 
@@ -26,6 +27,8 @@ Le logiciel peut enregistrer le plateau où se trouve la pièce, mais aussi sa p
 - **Pas vertical :** il suit le produit le plus haut posé sur le plateau. Régler tous les niveaux sur le plus haut fait perdre de la place ; mieux vaut répartir les produits en 2 ou 3 groupes de hauteur et régler les niveaux en conséquence.
 - **Largeur d’allée :** profondeur du plateau plus le jeu de la machine.
 - **Charge admissible :** plateau, produits et répartition inégale compris. Une charge mal centrée fatigue la machine.
+
+Régler tous les niveaux sur la pièce la plus haute, c’est faire une armoire où chaque case a la hauteur d’un manteau. Les pulls prennent alors autant de place que les manteaux.
 
 ## Nos hypothèses
 
@@ -39,7 +42,7 @@ La travée retenue vaut pour un petit plateau ou 2 boîtes côte à côte. Pour 
 
 <div data-gorsel="asrs-ornek-tepsi"></div>
 
-Comparez la **surface utile de plateau** plutôt que le nombre d’emplacements. Un grand plateau à moitié vide stocke moins qu’un petit bac plein.
+Comparez la **surface utile de plateau** plutôt que le nombre d’emplacements. Un grand plateau à moitié vide stocke moins qu’un petit bac plein. C’est comme transporter une seule chemise au fond d’une énorme valise : on compte la valise, pas la chemise.
 
 ## Face aux autres types
 

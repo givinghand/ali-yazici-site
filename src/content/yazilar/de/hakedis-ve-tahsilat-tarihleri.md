@@ -4,13 +4,14 @@ seo: "Von der Freigabe zum Geld: 6 Termine verfolgen"
 description: "Aufmaß, Antrag, Freigabe, Rechnung, Fälligkeit und Zahlungseingang in einer Zeile. Mit Beispiel für Teilzahlung und Vorauszahlungsabzug."
 answer: "Die Freigabe zeigt, dass der Auftraggeber den Betrag anerkennt, nicht dass das Geld da ist. Wird die Mai-Leistung im Juni freigegeben und im Juli bezahlt, steht sie im Leistungsbericht unter Mai, in der Forderungsliste unter Juni und in der Liquiditätstabelle unter Juli. Durch Abzug der Vorauszahlung und Sicherheitseinbehalt ist der auszuzahlende Betrag außerdem kleiner als der freigegebene Wert."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [Abschlagsrechnung, Zahlungseingang, Cashflow, Vorauszahlung, Sicherheitseinbehalt, Forderungen, technisches Büro]
 ---
 
 Die Leistung vom Mai wurde im Juni freigegeben. Wenn das Geld im Juli kommt, welchen Monat soll dann jeder Bericht zeigen?
 
-Alle 3 Monate stimmen, denn 3 Berichte beschreiben 3 verschiedene Ereignisse. Verwirrend wird es, wenn alle „die Mai-Zahlung“ heißen. Verträge, Termine und Beträge unten sind Beispiele, die Beträge verstehen sich ohne Mehrwertsteuer.
+Alle 3 Monate stimmen, denn 3 Berichte beschreiben 3 verschiedene Ereignisse. Verwirrend wird es, wenn alle „die Mai-Zahlung“ heißen. Verträge, Termine und Beträge unten sind Beispiele, die Beträge verstehen sich ohne Mehrwertsteuer. Verlobung, Hochzeit und Flitterwochen haben jeweils ihr eigenes Datum. Fragt jemand „Wann war das?“, müssen Sie erst wissen, was gemeint ist.
 
 ## 6 Termine in einer Zeile
 
@@ -21,7 +22,7 @@ Vertrag A hat keine Vorauszahlung und keine Abzüge. Abschlagsrechnung Nr. 5 lä
 | 31. Mai | 3. Juni | 12. Juni | 15. Juni | 15. Juli | 17. Juli |
 | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL |
 
-Vom Aufmaß bis zum Geld vergingen 47 Tage: 12 Tage für Aufmaß, Antrag und Freigabe, 3 für die Rechnung, 30 Zahlungsfrist und 2 Tage Verzug. Wer das verkürzen will, sieht zuerst nach, welcher Teil lang ist. Die Zahlungsfrist steht im Vertrag; die ersten 12 Tage liegen weitgehend in Ihrer Hand.
+Vom Aufmaß bis zum Geld vergingen 47 Tage: 12 Tage für Aufmaß, Antrag und Freigabe, 3 für die Rechnung, 30 Zahlungsfrist und 2 Tage Verzug. Wer das verkürzen will, sieht zuerst nach, welcher Teil lang ist. Die Zahlungsfrist steht im Vertrag; die ersten 12 Tage liegen weitgehend in Ihrer Hand. Bevor man sich über das späte Essen beschwert, schaut man besser nach, wann man bestellt hat.
 
 ## Welcher Bericht, welcher Monat?
 
@@ -53,7 +54,7 @@ Die noch offenen 300.000 TL sind etwas anderes als Geld, das nie kommt:
 - **60.000 TL Sicherheitseinbehalt** stehen Ihnen zu, hängen aber von den Abnahmebedingungen ab. Führen Sie sie in einer eigenen Zeile.
 - **300.000 TL Rest** sind eine überfällige Forderung. Diesem Betrag gehen Sie nach.
 
-Wer alles zu „600.000 TL nicht bezahlt“ addiert, schickt dem Auftraggeber ein falsches Schreiben.
+Wer alles zu „600.000 TL nicht bezahlt“ addiert, schickt dem Auftraggeber ein falsches Schreiben. Sie würden jemanden an eine bezahlte Schuld und eine hinterlegte Kaution erinnern, und die 300.000 TL, die Ihnen wirklich zustehen, gehen im Lärm unter.
 
 ## Monatliche Liquiditätstabelle
 
@@ -69,7 +70,7 @@ Beide Verträge zusammen, in TL, ohne Sicherheitseinbehalt:
 
 Forderung am Monatsende = vorige Forderung + netto freigegeben − eingegangen. Für Juli: 1.000.000 + 900.000 − 1.000.000 = 900.000 TL. Eingegangen sind insgesamt 1.900.000 TL, geleistet 2.200.000 TL; die 300.000 TL dazwischen sind Vorauszahlungsabzug und Sicherheitseinbehalt.
 
-Die Spalte „Eingegangen“ geht in die Rechnung für [Cashflow und S-Kurve](/de/posts/cash-flow-and-s-curve). Setzen Sie dort stattdessen „Geleistet“ ein, geben Sie im Juni Geld aus, das Sie nicht haben.
+Die Spalte „Eingegangen“ geht in die Rechnung für [Cashflow und S-Kurve](/de/posts/cash-flow-and-s-curve). Setzen Sie dort stattdessen „Geleistet“ ein, geben Sie im Juni Geld aus, das Sie nicht haben. Eine genehmigte Rechnung ist kein Geld im Portemonnaie. An der Kasse nimmt niemand ein Genehmigungsschreiben.
 
 ## Nachträge ohne Freigabe
 

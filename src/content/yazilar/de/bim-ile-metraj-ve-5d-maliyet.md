@@ -4,12 +4,12 @@ seo: "Aufmaß mit BIM und 5D-Kosten"
 description: "Vergleichen Sie das Betonvolumen aus dem Modell mit Zeichnung und Aufmaßregel des Vertrags und verknüpfen Sie Positionscodes mit 5D-Kosten."
 answer: "Modellmengen müssen meist angepasst werden, bevor sie in eine Abschlagsrechnung gehen. Die im Modell hinterlegte Aufmaßregel kann vom Vertrag abweichen; Kreuzungen von Balken und Decke, Öffnungsabzug und Verschnitt werden gesondert geprüft. Der Bauzeitenplan am Modell ergibt 4D, die Kosten ergeben 5D. Vergleichen Sie Modell- und Zeichnungsmengen zuerst an einem Geschoss; gehen Sie weiter, sobald der Unterschied erklärt ist."
 date: 2026-09-25
-updated: 2026-12-22
+updated: 2026-12-26
 category: Dijital inşaat
 tags: [BIM, 5D, Aufmaß, Kosten, digitales Bauen]
 ---
 
-Bevor Sie nach Modellmengen abrechnen, prüfen Sie die Aufmaßregeln im Vertrag. Wo ein Balken auf eine Decke trifft, kann derselbe Beton 2-mal gemessen werden. Nehmen Sie zuerst ein Geschoss und vergleichen Sie das Modellvolumen mit der Zeichnung. Können Sie den Unterschied erklären, übertragen Sie die Rechnung auf die übrigen Geschosse.
+Bevor Sie nach Modellmengen abrechnen, prüfen Sie die Aufmaßregeln im Vertrag. Wo ein Balken auf eine Decke trifft, kann derselbe Beton 2-mal gemessen werden. Nehmen Sie zuerst ein Geschoss und vergleichen Sie das Modellvolumen mit der Zeichnung. Können Sie den Unterschied erklären, übertragen Sie die Rechnung auf die übrigen Geschosse. Denken Sie an den Hochzeitsgast, der auf der Liste der Braut und auf der des Bräutigams steht: Es kommt eine Person, bezahlt sind 2 Teller.
 
 BIM (Building Information Modelling) hält ein dreidimensionales Modell zusammen mit Mengen-, Material- und Ortsdaten. Mit dem Bauzeitenplan entsteht **4D**, mit den Kosten **5D**.
 
@@ -25,6 +25,8 @@ BIM (Building Information Modelling) hält ein dreidimensionales Modell zusammen
 2. **Der Detaillierungsgrad reicht vielleicht nicht.** Im Entwurfsmodell fehlen oft Bewehrung, Anker oder kleine Details. Welche Position aus dem Modell und welche klassisch gemessen wird, gehört an den Anfang.
 3. **Modellierfehler landen in den Mengen.** Überlappende Bauteile, falsche Materialien oder doppelt modellierte Wände ändern die Summe. Die Kollisionsprüfung gehört auch zur Mengenkontrolle.
 
+Das Modell ist ein Praktikant, der alles tut und nie nachfragt. Zeichnen Sie etwas falsch, misst er es mit demselben Ernst.
+
 ## Eine Decke, 2 Revisionen
 
 Die Beispieldecke misst 12,00 × 8,00 m. In Revision A ist sie 15 cm dick. In Revision B werden es 18 cm, und ein Schacht von 2,00 × 1,50 m kommt dazu. Der Schacht steht im Architekturmodell, ist im Tragwerksmodell aber nicht aus der Decke geschnitten.
@@ -38,11 +40,11 @@ Die Beispieldecke misst 12,00 × 8,00 m. In Revision A ist sie 15 cm dick. In Re
 | Schalung unten (m²) | 96,00 | 96,00 | 96,00 | 93,00 | +3,00 |
 | Randschalung Schacht (m²) | 0,00 | 0,00 | 0,00 | 1,26 | −1,26 |
 
-In Revision A stimmen Modell und Handaufmaß überein; der Fehler zeigt sich erst in B. Der Beton liegt 3 % zu hoch, und die Randschalung fehlt ganz. Wiederholt sich das Geschoss 12-mal, sind es 6,48 m³ Beton Unterschied. Verglichen wird deshalb **Position für Position und bei jeder Revision**, nicht an der Summe. Für das Handaufmaß dient das [Aufmaßblatt](/sablonlar/metraj-cetveli-sablonu.xlsx), und das [Rohbauwerkzeug](/de/tools/structural-frame-cost) zeigt, ob die Verhältnisse von Beton und Schalung stimmen.
+In Revision A stimmen Modell und Handaufmaß überein; der Fehler zeigt sich erst in B. Der Beton liegt 3 % zu hoch, und die Randschalung fehlt ganz. Wiederholt sich das Geschoss 12-mal, sind es 6,48 m³ Beton Unterschied. Verglichen wird deshalb **Position für Position und bei jeder Revision**, nicht an der Summe. Für das Handaufmaß dient das [Aufmaßblatt](/sablonlar/metraj-cetveli-sablonu.xlsx), und das [Rohbauwerkzeug](/de/tools/structural-frame-cost) zeigt, ob die Verhältnisse von Beton und Schalung stimmen. In der Summe verstecken sich Fehler hintereinander: einer zu viel, einer zu wenig, und das Ergebnis wirkt unschuldig.
 
 ## Klassifikation
 
-Um Modellbauteile mit der Positionsliste zu verbinden, braucht es eine gemeinsame **Klassifikation**. Trägt jedes Bauteil einen Positions- oder Kostencode, lässt sich die Modellmenge mit dem [Einheitspreis](/de/posts/how-to-do-unit-rate-analysis) der Position multiplizieren. Vergleichen Sie zuerst die Einheiten: Ist die Position je m² bepreist und das Modell rechnet in m³, ist das Ergebnis sinnlos.
+Um Modellbauteile mit der Positionsliste zu verbinden, braucht es eine gemeinsame **Klassifikation**. Trägt jedes Bauteil einen Positions- oder Kostencode, lässt sich die Modellmenge mit dem [Einheitspreis](/de/posts/how-to-do-unit-rate-analysis) der Position multiplizieren. Vergleichen Sie zuerst die Einheiten: Ist die Position je m² bepreist und das Modell rechnet in m³, ist das Ergebnis sinnlos. Der Code ist der Strichcode im Supermarkt: Ist er falsch, erscheint an der Kasse ein Fernseher statt Tomaten.
 
 ## 4D und 5D
 

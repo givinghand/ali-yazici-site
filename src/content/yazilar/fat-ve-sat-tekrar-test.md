@@ -4,13 +4,14 @@ seo: "FAT ve SAT farkı: hangi test tekrarlanır?"
 description: "Fabrikada geçen bir testin sahada ne zaman geçerli kaldığını seri numarası, yazılım sürümü, yük ve arayüz değişikliğine bakarak belirleyin."
 answer: "Fabrika kabul testinde (FAT) geçen bir madde, test edilen koşul sahada aynı kaldıysa kapalı kalır. Seri numarası, yazılım sürümü, yük ya da saha arayüzü değiştiyse yalnızca bu değişiklikten etkilenen bölüm saha kabul testinde (SAT) yeniden denenir. Fabrikada denenemeyen maddeler ise baştan SAT listesine yazılır."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, FAT, SAT, kabul-testi, otomatik-depo, istif-makinesi, yazılım-sürümü]
 ---
 
 Bir paletin boyut kontrolü fabrikada geçti. Sahadaki giriş konveyörü değişince aynı testin hangi kısmı hâlâ geçerli?
 
-Cevap “hepsi” de değil, “hiçbiri” de. Fabrikada neyin denendiğine ve sahada neyin değiştiğine satır satır bakmak gerekir. Aşağıdaki ekipman, sürüm ve ölçüler temsilîdir.
+Cevap “hepsi” de değil, “hiçbiri” de. Fabrikada neyin denendiğine ve sahada neyin değiştiğine satır satır bakmak gerekir. Aşağıdaki ekipman, sürüm ve ölçüler temsilîdir. Arabayı galeride deneyip beğendiniz, sonra lastiklerini değiştirdiniz. Motoru yeniden denemeye gerek yok, ama frene bir kez daha basmanız iyi olur.
 
 ## FAT neyi, SAT neyi ölçer?
 
@@ -22,7 +23,7 @@ Cevap “hepsi” de değil, “hiçbiri” de. Fabrikada neyin denendiğine ve 
 | Yazılım | O günkü sürüm | Sahada kurulu sürüm |
 | Bitince | Sevkiyata izin | Kabul dosyasına kanıt |
 
-FAT kaydı SAT’ı kısaltır, onun yerine geçmez. Kısaltabilmesi için kaydın neyin hangi koşulda denendiğini söylemesi gerekir. Üzerinde yalnız “geçti” yazan bir form sahada işe yaramaz.
+FAT kaydı SAT’ı kısaltır, onun yerine geçmez. Kısaltabilmesi için kaydın neyin hangi koşulda denendiğini söylemesi gerekir. Üzerinde yalnız “geçti” yazan bir form sahada işe yaramaz. “Geçti” kâğıdı, üzerinde yalnız “iyi” yazan doktor raporu gibidir. İyi de, neresi iyi?
 
 ## 4 değişiklik sorusu
 
@@ -33,7 +34,7 @@ Fabrikada kapanan her madde için sahada şunları sorun:
 3. **Yük aynı mı?** Palet tipi, yük yüksekliği ve ağırlık fabrikadakiyle eşleşiyor mu?
 4. **Arayüz aynı mı?** Önündeki ve arkasındaki ekipman, kot, hız ve sinyal listesi değişti mi?
 
-4’üne de “aynı” diyebiliyorsanız madde kapalı kalır. Birinin cevabı “değişti” ise değişikliğin hangi ölçümü etkilediğini yazın.
+4’üne de “aynı” diyebiliyorsanız madde kapalı kalır. Birinin cevabı “değişti” ise değişikliğin hangi ölçümü etkilediğini yazın. Tarifte tek malzeme değiştiyse yemeği baştan icat etmezsiniz, o malzemenin değdiği yerin tadına bakarsınız.
 
 ## Örnek: boyut kontrolü
 
@@ -77,7 +78,7 @@ Bu dosya geçici kabulde istenen kanıtların bir bölümüdür. Kabul heyeti, t
 Hayır. Güncelleme notunda hangi işlevin değiştiğine bakılır ve o işlevi kullanan testler tekrarlanır. Not yoksa üreticiden isteyin; değişikliği bilinmeyen bir sürümde kapsam daraltılamaz.
 
 **FAT yapılmadıysa SAT yeterli olur mu?**
-Olabilir, ama süre uzar ve kusurlar sahada giderilir. Fabrikada bir günde değişen parça sahada sevkiyat beklemesine dönüşebilir. SAT planına bu süreyi ekleyin.
+Olabilir, ama süre uzar ve kusurlar sahada giderilir. Fabrikada bir günde değişen parça sahada sevkiyat beklemesine dönüşebilir. SAT planına bu süreyi ekleyin. Provayı atlayıp düğün günü ilk kez giyilen damatlık gibi; bir yeri sıkarsa terzi o saatte dükkânda olmaz.
 
 **Sahada geçemeyen maddeyi kim kapatır?**
 Düzeltmeyi yapan firma “giderildi” der; kapatma onayını testi yeniden izleyen yetkili verir. Bu 2 adımı listede ayrı tutun.

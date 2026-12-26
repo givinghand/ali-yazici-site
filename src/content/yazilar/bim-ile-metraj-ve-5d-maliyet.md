@@ -4,12 +4,12 @@ seo: "BIM ile metraj ve 5D maliyet"
 description: "Modelden alınan beton hacmini pafta ve sözleşmenin ölçüm kuralıyla karşılaştırın. Poz kodlarıyla 5D maliyet ilişkisini kurun."
 answer: "Çoğu zaman düzeltilmeden geçmez. Modelde tanımlı ölçüm kuralı sözleşmedekiyle uyuşmayabilir; kiriş–döşeme birleşimi, boşluk düşümü ve fire ayrıca kontrol edilir. Modele iş programı bağlanınca 4D, maliyet bağlanınca 5D elde edilir. Önce bir katta model ve pafta miktarını karşılaştırın, fark açıklanınca diğer katlara geçin."
 date: 2026-09-25
-updated: 2026-12-22
+updated: 2026-12-26
 category: Dijital inşaat
 tags: [BIM, 5D, metraj, maliyet, dijital-inşaat]
 ---
 
-Kiriş ve döşeme birleşiminde aynı beton 2 kez ölçülebilir. Önce bir katı seçin. Modelden aldığınız hacmi paftayla ve sözleşmedeki ölçüm kuralıyla karşılaştırın. Farkı açıklayabildiğinizde hesabı diğer katlara uygulayın.
+Kiriş ve döşeme birleşiminde aynı beton 2 kez ölçülebilir. Önce bir katı seçin. Modelden aldığınız hacmi paftayla ve sözleşmedeki ölçüm kuralıyla karşılaştırın. Farkı açıklayabildiğinizde hesabı diğer katlara uygulayın. Akrabaları sayarken hem annenizin hem babanızın listesine yazdığınız kuzeni düşünün; düğüne bir kişi gelir, siz 2 tabak ayırırsınız.
 
 BIM (Yapı Bilgi Modellemesi), 3 boyutlu yapı modelini miktar, malzeme ve konum bilgisiyle birlikte tutar. Modele iş programı bağlanınca **4D**, maliyet bağlanınca **5D** denir.
 
@@ -25,6 +25,8 @@ BIM (Yapı Bilgi Modellemesi), 3 boyutlu yapı modelini miktar, malzeme ve konum
 2. **Modelleme seviyesi yetersiz olabilir.** Tasarım modelinde donatı, ankraj ya da küçük detaylar bulunmayabilir. Hangi kalemin modelden, hangisinin geleneksel yöntemle ölçüleceği baştan belirlenmeli.
 3. **Modelleme hataları metraja geçer.** Üst üste binen elemanlar, yanlış malzeme atamaları ya da çift modellenmiş duvarlar toplam miktarı değiştirir. Çakışma kontrolü metraj kontrolünün de parçasıdır.
 
+Model söz dinleyen ama soru sormayan bir stajyerdir. Yanlış çizdiğinizi de aynı ciddiyetle ölçer.
+
 ## Aynı döşeme, 2 revizyon
 
 Örnek döşeme 12,00 × 8,00 m. A revizyonunda kalınlık 15 cm. B revizyonunda kalınlık 18 cm'ye çıkıyor ve 2,00 × 1,50 m'lik bir şaft açılıyor. Şaft mimari modelde var, ama statik modeldeki döşemeye boşluk olarak işlenmemiş.
@@ -38,11 +40,11 @@ BIM (Yapı Bilgi Modellemesi), 3 boyutlu yapı modelini miktar, malzeme ve konum
 | Alt kalıp (m²) | 96,00 | 96,00 | 96,00 | 93,00 | +3,00 |
 | Şaft kenar kalıbı (m²) | 0,00 | 0,00 | 0,00 | 1,26 | −1,26 |
 
-A revizyonunda model ile elle ölçüm aynıdır; hata ancak B'de ortaya çıkar. Betonda %3 fazla, kenar kalıbında ise tamamı eksik. Aynı kat 12 kez tekrarlanıyorsa fark 6,48 m³ beton eder. Bu yüzden karşılaştırma toplamda değil, **kalem kalem ve her revizyonda** yapılmalı. Elle ölçüm için [metraj cetveli](/sablonlar/metraj-cetveli-sablonu.xlsx), beton ve kalıp oranlarının makul olup olmadığını görmek için [kaba yapı aracı](/araclar/kaba-yapi-maliyet) kullanılabilir.
+A revizyonunda model ile elle ölçüm aynıdır; hata ancak B'de ortaya çıkar. Betonda %3 fazla, kenar kalıbında ise tamamı eksik. Aynı kat 12 kez tekrarlanıyorsa fark 6,48 m³ beton eder. Bu yüzden karşılaştırma toplamda değil, **kalem kalem ve her revizyonda** yapılmalı. Elle ölçüm için [metraj cetveli](/sablonlar/metraj-cetveli-sablonu.xlsx), beton ve kalıp oranlarının makul olup olmadığını görmek için [kaba yapı aracı](/araclar/kaba-yapi-maliyet) kullanılabilir. Hatalar toplamda birbirinin arkasına saklanır; biri fazla, biri eksik çıkınca sonuç masum görünür.
 
 ## Sınıflandırma
 
-Model elemanlarının poz listesine bağlanması için ortak bir **sınıflandırma** gerekir. Her elemana poz kodu ya da maliyet kodu atanırsa, modelden çıkan miktar ilgili pozun [birim fiyatıyla](/yazilar/birim-fiyat-analizi-nasil-yapilir) çarpılabilir. Çarpmadan önce 2 tarafın ölçü birimini karşılaştırın: poz m² ile, model m³ ile çalışıyorsa sonuç anlamsız olur.
+Model elemanlarının poz listesine bağlanması için ortak bir **sınıflandırma** gerekir. Her elemana poz kodu ya da maliyet kodu atanırsa, modelden çıkan miktar ilgili pozun [birim fiyatıyla](/yazilar/birim-fiyat-analizi-nasil-yapilir) çarpılabilir. Çarpmadan önce 2 tarafın ölçü birimini karşılaştırın: poz m² ile, model m³ ile çalışıyorsa sonuç anlamsız olur. Marketteki barkod neyse poz kodu da odur; kod yanlışsa kasada domates yerine televizyon okunur.
 
 ## 4D ve 5D
 

@@ -4,7 +4,7 @@ seo: "¿Qué es un AS/RS? Explicado fácil"
 description: "Siga un palé desde la entrada hasta su ubicación y vea qué hacen el WMS, el WCS, los transportadores y el transelevador."
 answer: "Un AS/RS (ASRS) es un sistema automático de almacenamiento y recuperación: transelevadores o shuttles sobre carril, y no carretillas, guardan las cargas en ubicaciones asignadas y las sacan cuando se piden. Sus partes principales son la estantería de gran altura, las máquinas, los transportadores y el software. Los pasillos estrechos dan más palés en la misma parcela y menos manipulación; averías, mantenimiento y esperas afectan a la disponibilidad."
 date: 2026-11-13
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, almacén automático, transelevador, almacén, conceptos básicos]
 ---
@@ -15,7 +15,7 @@ El conjunto se llama **sistema automático de almacenamiento y recuperación (AS
 
 ## Primero, un almacén corriente
 
-Un almacén clásico tiene estanterías con pasillos. Un carretillero coge un palé, entra en el pasillo, sube las horquillas y lo deja. Cuando se necesita el producto, vuelve a por él.
+Un almacén clásico tiene estanterías con pasillos. Un carretillero coge un palé, entra en el pasillo, sube las horquillas y lo deja. Cuando se necesita el producto, vuelve a por él. La tienda del barrio funciona igual: quien sabe dónde está lo que busca no es la estantería, es el tendero. Si ese día está enfermo, le toca esperar.
 
 Así hay 3 límites:
 
@@ -25,7 +25,7 @@ Así hay 3 límites:
 
 ## Qué resuelve un AS/RS
 
-En un AS/RS la estantería puede subir a **30–40 metros**. En lugar de carretillas, una máquina larga sobre carril recorre cada pasillo. Solo va y viene, sube y baja; como nunca gira, el pasillo puede ser muy estrecho. El ordenador sabe dónde está cada palé y le dice «pasillo 3, columna 47, nivel 18». La máquina va, lo coge y lo trae.
+En un AS/RS la estantería puede subir a **30–40 metros**. En lugar de carretillas, una máquina larga sobre carril recorre cada pasillo. Solo va y viene, sube y baja; como nunca gira, el pasillo puede ser muy estrecho. El ordenador sabe dónde está cada palé y le dice «pasillo 3, columna 47, nivel 18». La máquina va, lo coge y lo trae. En pocas palabras: le da al almacén unas coordenadas y un cartero que no se cansa.
 
 Caben más palés en la misma parcela, hay menos manipulación y la dirección de cada palé está registrada. Averías, mantenimiento y esperas afectan a la disponibilidad.
 
@@ -52,7 +52,7 @@ Caben más palés en la misma parcela, hay menos manipulación y la dirección d
 
 ## ¿Cuántas máquinas?
 
-La estantería decide cuántos palés se guardan; el tiempo de ciclo, cuántos se mueven por hora. Ejemplo: entran 75 palés y salen 75 por hora, 150 movimientos. Si una máquina hace 25 ciclos dobles por hora, mueve 50 palés. Suponiendo que trabaja útil el 85 % del tiempo: 150 ÷ (50 × 0,85) = 3,5, es decir, al menos **4 máquinas**.
+La estantería decide cuántos palés se guardan; el tiempo de ciclo, cuántos se mueven por hora. Ejemplo: entran 75 palés y salen 75 por hora, 150 movimientos. Si una máquina hace 25 ciclos dobles por hora, mueve 50 palés. Suponiendo que trabaja útil el 85 % del tiempo: 150 ÷ (50 × 0,85) = 3,5, es decir, al menos **4 máquinas**. Imagine el almacén como una botella y la máquina como el cuello. Por grande que sea la botella, la rapidez con que sale el agua la decide el cuello.
 
 Si el mismo almacén necesita 6 pasillos para 55.000 palés, esta distribución pide 6 máquinas para 6 pasillos. Compruebe luego la hora punta: 6 × 50 × 0,85 = 255 movimientos, por encima de los 150 pedidos. En el caso contrario, pocos palés y muchos movimientos, se añaden pasillos por velocidad. El efecto de cada pasillo en el presupuesto está en la [comparación de 6 y 8 pasillos](/es/posts/what-drives-asrs-warehouse-cost#6-u-8-pasillos).
 
@@ -75,11 +75,11 @@ Compare un AS/RS con un almacén convencional si responde «sí» a varias de es
 - ¿Se necesita un ambiente controlado (frío, farmacia, alimentación)?
 - ¿Salen caros los errores de envío?
 
-Para un almacén que mueve pocos palés de vez en cuando suelen ser más económicas la estantería convencional y las carretillas.
+Para un almacén que mueve pocos palés de vez en cuando suelen ser más económicas la estantería convencional y las carretillas. Nadie monta la cafetera de un bar en una casa donde se hacen 3 cafés al día.
 
 ## ¿Qué marca el presupuesto?
 
-Un AS/RS une 3 trabajos: estructura de acero (estantería y a menudo edificio), maquinaria (transelevadores, transportadores) y software. Se suman el suelo, la cimentación, el fuego y el sismo de un edificio alto. Desglosé estas partidas en [cuánto cuestan 2 pasillos más](/es/posts/what-drives-asrs-warehouse-cost). Para un presupuesto aproximado de su proyecto, use la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey).
+Un AS/RS une 3 trabajos: estructura de acero (estantería y a menudo edificio), maquinaria (transelevadores, transportadores) y software. Se suman el suelo, la cimentación, el fuego y el sismo de un edificio alto. Desglosé estas partidas en [cuánto cuestan 2 pasillos más](/es/posts/what-drives-asrs-warehouse-cost). Para un presupuesto aproximado de su proyecto, use la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey). Cuando un presupuesto se dispara, casi siempre se olvidaron el suelo, la cimentación y los incendios: todos hablan del precio de la máquina y nadie pregunta por el hormigón de debajo.
 
 ## 6 términos
 

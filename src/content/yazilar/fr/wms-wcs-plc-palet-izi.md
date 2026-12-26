@@ -4,13 +4,14 @@ seo: "Suivre une palette dans le WMS, le WCS et l’automate"
 description: "Commande ouverte, convoyeur vide, transstockeur prêt : suivez une palette dans ses enregistrements de commande, de tâche, de transfert et de stock."
 answer: "Prenez un seul numéro de palette et suivez ses enregistrements dans l’ordre : commande (WMS), tâche de transport (WCS), ordre au transstockeur et signal du capteur (automate), confirmation du transfert et mise à jour du stock. Le premier enregistrement manquant dit où chercher. Dans l’exemple, le transstockeur a posé la palette, mais le capteur à l’entrée du convoyeur n’a jamais signalé le transfert."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, WMS, WCS, automate, transstockeur, entrepôt automatisé, mise en service]
 ---
 
 La commande est ouverte dans le WMS, le convoyeur est vide et le transstockeur est prêt. Quel enregistrement manque, d’après ces 3 faits ?
 
-Ensemble, ils ne prouvent pas que la palette a quitté le rayonnage. Ils montrent seulement que la commande n’est pas close. Limitez la recherche à un numéro de palette et lisez ses enregistrements dans l’ordre. La palette, les heures et l’architecture ci-dessous sont un exemple.
+Ensemble, ils ne prouvent pas que la palette a quitté le rayonnage. Ils montrent seulement que la commande n’est pas close. Limitez la recherche à un numéro de palette et lisez ses enregistrements dans l’ordre. La palette, les heures et l’architecture ci-dessous sont un exemple. Que faites-vous quand un colis n’arrive pas ? Vous n’appelez pas toute l’entreprise : vous tapez le numéro de suivi et regardez où il a été scanné en dernier.
 
 ## 3 systèmes, 3 rôles
 
@@ -19,6 +20,8 @@ Ensemble, ils ne prouvent pas que la palette a quitté le rayonnage. Ils montren
 - **WMS (gestion d’entrepôt) :** sait quelle palette va à quelle commande et où le stock est affiché.
 - **WCS (pilotage d’entrepôt) :** découpe la commande en tâches de transport et ordonne transstockeur et convoyeur.
 - **PLC (automate programmable) :** commande le moteur, lit le capteur et renvoie « terminé » ou « défaut ».
+
+Au restaurant, le WMS serait la caisse qui prend la commande, le WCS le chef qui annonce « d’abord la soupe de la table 4 », et le PLC la main qui allume le feu.
 
 Ce partage n’est pas le même partout. Dans certaines installations, le logiciel du fournisseur du transstockeur reprend une partie du WCS ; dans d’autres, le WMS écrit directement les tâches au transstockeur. Ouvrez la liste des messages de votre projet avant de décider des responsabilités avec ce schéma.
 
@@ -37,7 +40,7 @@ Les enregistrements de la palette P-000418, côte à côte :
 | 09:15:33 | WCS | 30 secondes écoulées, pas de confirmation du transfert | Présent |
 | – | WMS | Stock mis à jour « en zone d’expédition » | **Manquant** |
 
-La première ligne manquante est 09:15:03. Celle du WMS manque aussi, mais c’est une conséquence : le stock n’est mis à jour qu’après confirmation du transfert. La recherche commence au capteur B12.
+La première ligne manquante est 09:15:03. Celle du WMS manque aussi, mais c’est une conséquence : le stock n’est mis à jour qu’après confirmation du transfert. La recherche commence au capteur B12. Comme lors d’une coupure à la maison : on regarde d’abord le disjoncteur, on ne change pas l’ampoule de chaque pièce sombre.
 
 ## Ce qu’indique le premier trou
 
@@ -61,6 +64,8 @@ Nommez un responsable pour chaque message avant le début des essais. En cas de 
 | Ordre au transstockeur | WCS | PLC | 5 s | Responsable WCS |
 | Signal de transfert | PLC | WCS | 30 s | Équipe automatisme |
 | Confirmation du stock | WCS | WMS | 10 s | Responsable WCS |
+
+Dans une cuisine partagée sans tour de vaisselle, tout le monde est innocent quand l’évier déborde.
 
 Les délais sont des exemples ; prenez les vôtres dans la liste des interfaces. Inscrivez aussi l’entreprise de chaque ligne dans la [matrice de périmètre et de responsabilités](/fr/glossary/interface-matrix).
 

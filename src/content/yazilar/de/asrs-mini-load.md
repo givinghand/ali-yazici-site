@@ -4,11 +4,12 @@ seo: "Was ist ein Mini-Load-AS/RS? Lager für Behälter und Kartons"
 description: "Ein Mini-Load ist ein automatisches Lager für Kartons und Behälter statt Paletten. Ebenenabstände bis 30 cm, schmale Gassen und der Unterschied zum Paletten-AS/RS in 3D."
 answer: "Ein Mini-Load ist ein kleines AS/RS für Kunststoffbehälter und Kartons. Ein leichtes Regalbediengerät holt den Behälter aus dem Regal und bringt ihn zum Kommissionierplatz. Weil die Ladung klein ist, sinkt der Ebenenabstand bis auf 30 cm, die Gasse wird etwa 1 m schmal, und das Gebäude fasst sehr viele kleine Stellplätze."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, Mini-Load, Lager, Kommissionierung, Regal]
 ---
 
-Für eine Schachtel Schrauben muss keine ganze Palette herunter. Kleinteile liegen in Behältern, und bei einem Auftrag kommt nur dieser Behälter zum Bediener. Genau das leistet ein Mini-Load: Gerät, Regal und Gasse des Palettenlagers werden kleiner, die Bewegung wird schneller.
+Für eine Schachtel Schrauben muss keine ganze Palette herunter. Kleinteile liegen in Behältern, und bei einem Auftrag kommt nur dieser Behälter zum Bediener. Genau das leistet ein Mini-Load: Gerät, Regal und Gasse des Palettenlagers werden kleiner, die Bewegung wird schneller. Der Apotheker räumt für Ihr Rezept nicht den ganzen Schrank auf die Theke, er zieht eine Schublade. Hier zieht die Maschine die Schublade.
 
 ## So arbeitet das System
 
@@ -19,7 +20,7 @@ Für eine Schachtel Schrauben muss keine ganze Palette herunter. Kleinteile lieg
 3. Der Behälter kommt zum Kommissionierplatz, der Bediener entnimmt die Menge.
 4. Mit dem Rest geht der Behälter ins Regal zurück.
 
-Der Bediener läuft nicht zwischen den Regalen. Ein Palettenlager misst man an Palettenbewegungen je Stunde, hier zählt, wie viele Behälter je Stunde am Platz ankommen.
+Der Bediener läuft nicht zwischen den Regalen. Ein Palettenlager misst man an Palettenbewegungen je Stunde, hier zählt, wie viele Behälter je Stunde am Platz ankommen. Es ist der Unterschied zwischen einem Kellner, der ständig in die Küche läuft, und einem Teller, der auf dem Band zu Ihnen kommt.
 
 ## Maße des Moduls
 
@@ -44,7 +45,7 @@ Auch hier ist die Gebäudebreite ein Ergebnis: Regaltiefe auf beiden Seiten plus
 
 <div data-gorsel="asrs-ornek-kutu"></div>
 
-Die Zahl der Stellplätze lässt sich nicht direkt mit einem Palettenlager vergleichen. Auf eine Palette passen grob 20 bis 25 Behälter. Entscheiden Sie zuerst, was in den Behälter und was auf die Palette gehört, und zählen Sie dann.
+Die Zahl der Stellplätze lässt sich nicht direkt mit einem Palettenlager vergleichen. Auf eine Palette passen grob 20 bis 25 Behälter. Entscheiden Sie zuerst, was in den Behälter und was auf die Palette gehört, und zählen Sie dann. Sonst zählen Sie Koffer gegen Sockenschubladen auf.
 
 ## Vergleich der Typen
 
@@ -61,7 +62,7 @@ Am nächsten verwandt ist das [Tablarlager](/de/posts/tray-asrs-mixed-parts). De
 - Kommissionierung mit langen Laufwegen.
 - Kleine Ware wie Ersatzteile, Arznei, Elektronik und Onlinehandel.
 
-Für sperrige oder schwere Ware eignet er sich nicht. Ein Behälter wiegt meist höchstens 50 kg.
+Für sperrige oder schwere Ware eignet er sich nicht. Ein Behälter wiegt meist höchstens 50 kg. Diese Maschine ist ein Kurierroller; einen Kühlschrank sollte man ihr nicht aufladen.
 
 ## Häufige Fragen
 

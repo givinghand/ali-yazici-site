@@ -4,14 +4,14 @@ seo: "Gros œuvre et coût officiel : d’où vient l’écart ?"
 description: "Pourquoi l’estimation du gros œuvre et le coût officiel de construction diffèrent pour le même immeuble de 1 500 m² en Turquie."
 answer: "Pour un immeuble de logements de 5 niveaux et 1 500 m², l’estimation du gros œuvre donne 9 964 411 TL hors TVA, et le coût officiel au taux 2026 du groupe III.B 31 575 000 TL. Les 2 n’ont ni le même périmètre ni les mêmes hypothèses : la première couvre béton, armatures et coffrage, le second est la base d’honoraires d’un bâtiment fini. L’écart n’est pas un budget de finitions."
 date: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [gros œuvre, coût au m², coût, coût unitaire, appel d’offres]
 ---
 
 Un chiffre estime le gros œuvre. L’autre est la base officielle des honoraires de conception, au taux 2026 du groupe III.B. Les deux sont hors TVA, et leur différence ne se lit pas comme un budget de finitions.
 
-Les 2 calculs n’ont pas le même périmètre ni les mêmes hypothèses. Regardez le tableau du périmètre avant de comparer les résultats.
+Les 2 calculs n’ont pas le même périmètre ni les mêmes hypothèses. Regardez le tableau du périmètre avant de comparer les résultats. L’un ressemble au prix du châssis, l’autre au prix catalogue de la voiture finie. On ne peut pas soustraire et dire « voilà donc le prix des sièges ».
 
 ## Un immeuble, 2 chiffres
 
@@ -26,7 +26,7 @@ L’exemple est un immeuble de 5 niveaux, haut de 21,50 m au plus, d’une surfa
 | Date des prix | Novembre 2026 | Communiqué 2026 (3 févr. 2026) |
 | Ouvrir dans l’outil | [1 500 m², 5 niveaux](/fr/tools/structural-frame-cost/#?a=1500&k=5&fiyat=2026-11) | [III.B, 1 500 m²](/fr/tools/building-unit-cost/#?g=III.B&a=1500) |
 
-Le gros œuvre représente environ **32 %** du chiffre officiel. La part n’est pas fixe : elle baisse dans un hôtel aux finitions coûteuses et monte dans un simple entrepôt.
+Le gros œuvre représente environ **32 %** du chiffre officiel. La part n’est pas fixe : elle baisse dans un hôtel aux finitions coûteuses et monte dans un simple entrepôt. La génoise coûte toujours à peu près pareil ; c’est ce qu’on met dessus qui fait le prix du gâteau.
 
 ## Qu’est-ce qui est compris ?
 
@@ -90,7 +90,7 @@ Ce calcul part de la surface totale au lieu de quantités séparées : 1 500 
 Non. C’est une référence pour les démarches officielles. Le coût réel est au-dessus ou en dessous selon les matériaux, le sol et le marché.
 
 **Quelle part du total représente le gros œuvre ?**
-Environ 32 % du chiffre officiel dans cet exemple. On cite souvent des fourchettes pour le logement, mais mettre les 2 calculs côte à côte pour votre projet est plus sûr.
+Environ 32 % du chiffre officiel dans cet exemple. On cite souvent des fourchettes pour le logement, mais mettre les 2 calculs côte à côte pour votre projet est plus sûr. Beaucoup voudraient une réponse en une ligne, mais elle est aussi fixe que pour « quelle part d’un mariage représente le repas ? »
 
 **Les murs font-ils partie du gros œuvre ?**
 Cela dépend du contrat. L’outil de ce site les laisse de côté ; si un devis comprend des murs, isolez cette ligne avant de comparer.

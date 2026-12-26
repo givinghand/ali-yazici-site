@@ -4,18 +4,18 @@ seo: "Beton dökümü öncesi kontrol listesi"
 description: "Kalıp, donatı, tesisat geçişleri ve beton sevkiyatını döküm öncesi kontrol edin. Açık maddeleri ve onayları formda izleyin."
 answer: "Dökümden önce kalıbın ölçü, kot ve sağlamlığı; donatının çap, adet, aralık ve bindirmeleri; paspayı; gömülü tesisat ve ankrajlar; temizlik; beton sınıfı, miktarı ve sevkiyatı; pompa, vibratör ve ekip; hava durumu ve kür planı kontrol edilir. Her kontrol bölge, geçerli pafta ve varsa uygunsuzluğun nasıl kapatıldığı ile kaydedilir. Dökümü başlatma kararını projede yetkilendirilen kişi verir; formdaki durum hücresi onay yerine geçmez."
 date: 2026-03-31
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [kalite, beton, betonarme, kontrol-listesi, şantiye-yönetimi]
 ---
 
 Pompa sahaya geldiğinde tesisat geçişlerinden biri hâlâ açıksa döküm kararı kime ait? Formda yalnız işaret kutusu bulunması yetmez. Kontrol edilen bölgeyi, geçerli paftayı ve uygunsuzluğun nasıl kapatıldığını kaydedin.
 
-Beton döküldükten sonra fark edilen bir uygunsuzluğun nasıl giderileceğine yetkili teknik ekip karar verir; aşağıdaki sıra, o karara gerek kalmadan eksikleri görmek içindir.
+Beton döküldükten sonra fark edilen bir uygunsuzluğun nasıl giderileceğine yetkili teknik ekip karar verir; aşağıdaki sıra, o karara gerek kalmadan eksikleri görmek içindir. Beton affetmez ve beklemez. Döküldükten sonra “bir dakika, şurayı düzeltelim” diyebileceğiniz bir tuşu yoktur.
 
 ## Neden bir liste?
 
-Döküm günü pompa gelmiş, mikserler yola çıkmıştır; bir madde kolayca atlanır. Yazılı liste, kontrolü kimin yaptığından bağımsız olarak aynı sırayla yürütür ve döküm onayına dayanak olur.
+Döküm günü pompa gelmiş, mikserler yola çıkmıştır; bir madde kolayca atlanır. Yazılı liste, kontrolü kimin yaptığından bağımsız olarak aynı sırayla yürütür ve döküm onayına dayanak olur. Pilotlar da kalkışı ezbere bilir, yine de her seferinde listeyi okur. Mesele bilgi değil, telaştır.
 
 <div data-gorsel="kontrol-ac"></div>
 
@@ -42,6 +42,8 @@ Döküm günü pompa gelmiş, mikserler yola çıkmıştır; bir madde kolayca a
 - Paspayı elemanları (mesafe takozları) projede istenen kalınlığa uygun mu?
 - Yeterli sıklıkta yerleştirilmiş mi, özellikle döşeme alt donatısında?
 - Üst donatı sehpalarla doğru yükseklikte tutuluyor mu?
+
+Paspayı donatının montudur. İnce kalırsa demir üşümez ama paslanır, pas da betonu içeriden çatlatır.
 
 ## 4. Gömülü elemanlar
 
@@ -74,6 +76,8 @@ Döküm günü pompa gelmiş, mikserler yola çıkmıştır; bir madde kolayca a
 - Döküm saatinde yağış, aşırı sıcak, soğuk ya da kuvvetli rüzgâr bekleniyor mu?
 - Sıcak havada nemli kür, soğuk havada koruma örtüsü ve ısıtma planı hazır mı?
 - Kür süresi ve sorumlusu belli mi?
+
+Taze betonu yeni doğmuş bebek gibi düşünün: ilk günlerdeki bakım, sonraki yılların sağlığını belirler. Kür dediğimiz şey de betonu susuz bırakmamaktır.
 
 ## 9. Numune ve kayıt
 
@@ -130,4 +134,3 @@ Elemanın türüne, açıklığa, betonun sınıfına ve hava sıcaklığına ba
 Sahaya gelen betonun istenen dayanımda olduğunu kanıtlamak için. Numuneler belirli günlerde (genellikle 7 ve 28 gün) kırılarak dayanım ölçülür; sonuçlar hakediş ve kabul aşamasında da istenir.
 
 **[Beton döküm kontrol formunu indir (.xlsx)](/sablonlar/beton-dokum-onay-formu.xlsx)** · [Tüm şablonlar](/sablonlar)
-

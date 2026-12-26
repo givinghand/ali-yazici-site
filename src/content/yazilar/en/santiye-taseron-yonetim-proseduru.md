@@ -4,10 +4,12 @@ seo: "Site subcontractor management procedure"
 description: "Set out the subcontractor's scope. Track progress, payment documents and checks on workers' wages separately."
 answer: "Subcontractor management starts with both sides agreeing responsibilities and record-keeping before work begins: who builds what, how quantities are measured and which documents are handed over. Progress problems, commercial disputes and workers' wages are tracked separately. At close-out the final account, clearance documents and release of the bond are checked together."
 date: 2026-12-19
-updated: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [subcontractor, contract, progress-payment, retention, site-management]
 ---
+
+Managing a subcontractor comes down to holding a few good cards and playing them at the right moment. You collect those cards before anyone signs; if you look at your hand halfway through the job and it is empty, the subcontractor is running the game.
 
 Agree on scope, measurement and payment procedures before work starts. Track wage obligations separately, and keep separate routes for progress problems and commercial disputes.
 
@@ -34,11 +36,11 @@ Each decision and payment step should rest on a contract clause; the clauses are
 
 If the contract and its annexes already state what happens when work is late, the scope is disputed, work stops or wages go unpaid, both sides follow the same procedure.
 
-As the job progresses it becomes harder to finish the rest with another crew. Provisions such as the bond, retention, document list and completion by a third party are therefore agreed before signing, with rates based on the cost of the remaining work.
+As the job progresses it becomes harder to finish the rest with another crew. Provisions such as the bond, retention, document list and completion by a third party are therefore agreed before signing, with rates based on the cost of the remaining work. Pay your house painter in full on day one, and only the painter knows when the last room will be done. A construction site is no different.
 
 ![Contract security as the work progresses, with and without written provisions](/yazilar/taseron/guvence-egrisi-en.svg)
 
-The same arrangement protects the subcontractor: it is clear from the start which document releases payment for completed work, approved variations and any price adjustment, and when.
+The same arrangement protects the subcontractor: it is clear from the start which document releases payment for completed work, approved variations and any price adjustment, and when. When the rules are the same for both sides, nobody has to guess what the other one is thinking.
 
 ## 2. Definitions
 
@@ -67,7 +69,7 @@ The 3 cases below are where this procedure comes from. In all 3, there was **no 
 
 ## 4. Selection
 
-Pick the bid that can **finish** the job, not the cheapest one. A subcontractor's financial strength is its capacity to pay its workers, and that capacity is measured at selection.
+Pick the bid that can **finish** the job, not the cheapest one. A subcontractor's financial strength is its capacity to pay its workers, and that capacity is measured at selection. A subcontractor who can only pay wages out of your next payment has set off with the fuel light on; if they get stranded, you are in the passenger seat.
 
 | Check | Document / method | Red flag |
 |---|---|---|
@@ -85,7 +87,7 @@ I explain how to check the price in the post on [unit rate analysis](/en/posts/h
 
 ## 5. Contract clauses
 
-When you write the scope, include the side tasks needed to complete the work and list the exclusions one by one.
+When you write the scope, include the side tasks needed to complete the work and list the exclusions one by one. “That was never my job” always comes from the lines nobody wrote down.
 
 | # | Clause | Which question does it answer? |
 |---|---|---|
@@ -126,7 +128,7 @@ In practice, site access cards are issued only to workers on the Company list wh
 
 > **Sample clause:** The subcontractor provides an unconditional, open-ended bank guarantee for …% of the contract price. In addition, …% is retained in cash from every payment. …% of the bond and retention is released at provisional acceptance and the rest at final acceptance, once it is documented that all of the subcontractor's labour, social security and tax obligations have been met. If the subcontractor breaches the contract, the Company may offset its losses, penalties and step-in costs against the bond and retention.
 
-Design rule: the bond and retention held together must be no less than the cost of having the last part of the work done by another crew. The rates are set by analysing the remaining cost of the package.
+Design rule: the bond and retention held together must be no less than the cost of having the last part of the work done by another crew. The rates are set by analysing the remaining cost of the package. To put it plainly: if the money you are holding is small, walking off the job costs the subcontractor very little. If it is large enough, they come back to the table.
 
 ### 5.5 Minimum resource commitment
 
@@ -152,7 +154,7 @@ Under the Turkish Code of Obligations (art. 473/2), if it is clear that the work
 
 ### 5.8 Variation procedure
 
-A written variation form protects both sides. The rule: **no variation is ordered or paid without a written variation request form.** The form states the description, quantity, applicable unit rate (from the contract rate schedule or a new rate analysis) and time impact, and is signed by both sides. I cover how new rates are set in the post on [variations and new unit rates](/en/posts/variations-and-new-unit-rates).
+A written variation form protects both sides. The rule: **no variation is ordered or paid without a written variation request form.** The form states the description, quantity, applicable unit rate (from the contract rate schedule or a new rate analysis) and time impact, and is signed by both sides. I cover how new rates are set in the post on [variations and new unit rates](/en/posts/variations-and-new-unit-rates). “Just do it, we’ll sort it out later” is the most expensive sentence on a site. When later comes, each side remembers a different number.
 
 ### 5.9 Work during a dispute
 
@@ -166,7 +168,7 @@ Grounds for termination are listed one by one: stopping work despite notice, sta
 
 ## 6. Mobilisation
 
-Before the subcontractor enters site, a kick-off meeting is held; its minutes form part of the contract.
+Before the subcontractor enters site, a kick-off meeting is held; its minutes form part of the contract. It does the same job as photographing the scratches on the wall the day you move into a rented flat.
 
 1. The scope matrix is read and every row is signed by the subcontractor's representative.
 2. The worker list, social security registrations, HSE training and health records are collected; access cards are printed only from this list.
@@ -219,7 +221,7 @@ Check workers' wage and social security records in every monthly payment review,
 
 ## 8. Early warning
 
-The indicators below are scored in the weekly review; a subcontractor with 2 or more red indicators gets a meeting at project manager level.
+The indicators below are scored in the weekly review; a subcontractor with 2 or more red indicators gets a meeting at project manager level. A car lights up the dashboard before it cooks the engine. With a subcontractor, the light is usually the 2 or 3 people missing from the morning headcount.
 
 | Indicator | Green | Amber | Red |
 |---|---|---|---|
@@ -232,7 +234,7 @@ The indicators below are scored in the weekly review; a subcontractor with 2 or 
 | Foreman / representative | Stable | Changed | Phone not answered, representative not on site |
 | Open NCRs | Few, closing | Building up | Not closing, turning into notices |
 
-On red indicators, plan B starts: get an updated quote and availability from the back-up subcontractor pool for that package. On critical packages, working with 2 subcontractors where possible reduces dependence on a single source.
+On red indicators, plan B starts: get an updated quote and availability from the back-up subcontractor pool for that package. On critical packages, working with 2 subcontractors where possible reduces dependence on a single source. It is a spare tyre: most of the time it sits in the boot, but the moment of the puncture is too late to go shopping for one.
 
 ## 9. Notice steps
 

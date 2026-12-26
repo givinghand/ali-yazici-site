@@ -4,18 +4,18 @@ seo: "Lista de comprobación antes de hormigonar"
 description: "Compruebe encofrado, armadura, pasatubos y suministro antes de hormigonar. Siga puntos abiertos y aprobaciones en la ficha."
 answer: "Antes de hormigonar compruebe medidas, niveles y estabilidad del encofrado; diámetros, número, separación y solapes de las barras; recubrimiento; instalaciones y anclajes embebidos; limpieza; tipo, cantidad y entrega del hormigón; bomba, vibradores y cuadrilla; clima y curado. Anote en cada control la zona, el plano vigente y cómo se cerró cada defecto. Quien está autorizado en el proyecto decide empezar; la celda de estado de la ficha no es una aprobación."
 date: 2026-03-31
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [calidad, hormigón, hormigón armado, lista de comprobación, dirección de obra]
 ---
 
 Revise la armadura y los elementos embebidos mientras aún se ven, antes de hormigonar. La bomba ha llegado y queda un pasatubos abierto: ¿quién decide? Una marca no basta: anote la zona revisada, el plano vigente y cómo se cerró el defecto.
 
-Cómo corregir un defecto encontrado después lo decide el equipo técnico autorizado; el orden siguiente sirve para encontrarlo antes.
+Cómo corregir un defecto encontrado después lo decide el equipo técnico autorizado; el orden siguiente sirve para encontrarlo antes. El hormigón no espera ni perdona. Una vez vertido no hay botón de «un momento, que arreglo esto».
 
 ## ¿Para qué una lista?
 
-El día del hormigonado la bomba está en obra y los camiones en camino; es fácil saltarse un punto. Una lista escrita hace el control en el mismo orden, lo haga quien lo haga, y apoya la aprobación.
+El día del hormigonado la bomba está en obra y los camiones en camino; es fácil saltarse un punto. Una lista escrita hace el control en el mismo orden, lo haga quien lo haga, y apoya la aprobación. Los pilotos se saben el despegue de memoria y aun así leen la lista cada vez. No es falta de conocimiento, son las prisas.
 
 <div data-gorsel="kontrol-ac"></div>
 
@@ -42,6 +42,8 @@ El día del hormigonado la bomba está en obra y los camiones en camino; es fác
 - ¿Los separadores dan el recubrimiento que piden los planos?
 - ¿Están lo bastante juntos, sobre todo bajo la armadura inferior del forjado?
 - ¿La armadura superior queda a su altura sobre los pies de pato?
+
+El recubrimiento es el impermeable de la armadura. Si queda fino, el acero se oxida y el óxido agrieta el hormigón desde dentro.
 
 ## 4. Elementos embebidos
 
@@ -74,6 +76,8 @@ El día del hormigonado la bomba está en obra y los camiones en camino; es fác
 - ¿Se espera lluvia, calor extremo, frío o viento fuerte?
 - ¿Está preparado el curado húmedo con calor, y las lonas y la calefacción con frío?
 - ¿Están fijados el tiempo de curado y quién responde?
+
+El hormigón fresco es como un recién nacido: los cuidados de los primeros días marcan su salud durante años. Curarlo es, sencillamente, no dejar que pase sed.
 
 ## 9. Probetas y registros
 

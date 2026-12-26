@@ -4,7 +4,7 @@ seo: "What is an ASRS? Automated storage, simply"
 description: "Follow a pallet from goods-in to its rack location. See what the WMS, WCS, conveyors and stacker crane each do in an automated warehouse."
 answer: "An AS/RS (ASRS) is an automated storage and retrieval system: rail-guided stacker cranes or shuttles, rather than forklifts, store loads in assigned locations and retrieve them on request. Its main parts are high-bay racking, the cranes, conveyors and warehouse software. Narrow aisles fit more pallets on the same plot and reduce manual handling; breakdowns, maintenance and waiting affect the availability of the system."
 date: 2026-11-13
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, automated-warehouse, stacker-crane, warehouse, basics]
 ---
@@ -15,7 +15,7 @@ The arrangement is called an **automated storage and retrieval system (AS/RS)**,
 
 ## An ordinary warehouse first
 
-A classic warehouse has racks with aisles between them. A forklift driver picks up a pallet, drives into the aisle, raises the forks and puts the pallet on the rack. When a product is needed, the forklift fetches the pallet again.
+A classic warehouse has racks with aisles between them. A forklift driver picks up a pallet, drives into the aisle, raises the forks and puts the pallet on the rack. When a product is needed, the forklift fetches the pallet again. The corner shop works the same way: it is not the shelf that knows where your item is, it is the shopkeeper. If they are off sick that day, you wait.
 
 This setup has 3 limits:
 
@@ -25,7 +25,7 @@ This setup has 3 limits:
 
 ## What an AS/RS solves
 
-In an AS/RS the racking can rise to **30–40 metres**. Instead of forklifts, a long rail-guided machine runs in each aisle. It only travels back and forth and lifts up and down; since it never needs to turn, the aisle can be very narrow. The computer knows where every pallet is and tells the machine "aisle 3, column 47, level 18". The machine goes, picks, and brings it back.
+In an AS/RS the racking can rise to **30–40 metres**. Instead of forklifts, a long rail-guided machine runs in each aisle. It only travels back and forth and lifts up and down; since it never needs to turn, the aisle can be very narrow. The computer knows where every pallet is and tells the machine "aisle 3, column 47, level 18". The machine goes, picks, and brings it back. In short, you give the warehouse a set of coordinates and a postman who never gets tired.
 
 More pallets fit on the same plot, there is less manual handling, and the address of every pallet is on record. Breakdowns, maintenance and waiting affect the availability of the system.
 
@@ -52,7 +52,7 @@ More pallets fit on the same plot, there is less manual handling, and the addres
 
 ## How many machines?
 
-The racking decides how many pallets you store; the cycle time decides how many you move per hour. Example: 75 pallets come in and 75 go out per hour, 150 movements in total. If one machine makes 25 double cycles per hour it moves 50 pallets. Assume it is productively used 85% of the time: 150 ÷ (50 × 0.85) = 3.5, so at least **4 machines**.
+The racking decides how many pallets you store; the cycle time decides how many you move per hour. Example: 75 pallets come in and 75 go out per hour, 150 movements in total. If one machine makes 25 double cycles per hour it moves 50 pallets. Assume it is productively used 85% of the time: 150 ÷ (50 × 0.85) = 3.5, so at least **4 machines**. Think of the warehouse as a bottle and the machine as its neck. However big the bottle is, the neck decides how fast the water comes out.
 
 If the same warehouse needs 6 aisles to store 55,000 pallets, this layout needs 6 machines for 6 aisles. Then check the peak hour: 6 × 50 × 0.85 = 255 movements, which is above the 150 required. In the opposite case, few pallets and many movements, aisles are added for speed. The budget effect of each extra aisle is in the [comparison of 6 and 8 aisles](/en/posts/what-drives-asrs-warehouse-cost#6-versus-8-aisles).
 
@@ -75,11 +75,11 @@ Compare an AS/RS with a conventional warehouse if you answer "yes" to several of
 - Is a controlled environment needed (cold store, pharma, food)?
 - Are shipping errors costly?
 
-For a warehouse that moves few pallets occasionally, conventional racking and forklifts are usually more economical.
+For a warehouse that moves few pallets occasionally, conventional racking and forklifts are usually more economical. You do not install a café espresso bar in a home that makes 3 cups a day.
 
 ## What drives the budget?
 
-An AS/RS combines 3 jobs: steel structure (racking and often the building), machinery (stacker cranes, conveyors) and software. On top come the floor, foundation, fire and seismic demands of a tall building. I broke these items down in [what 2 more aisles cost](/en/posts/what-drives-asrs-warehouse-cost). For a rough budget of your own project, use the [automated warehouse budget tool](/en/tools/asrs-turnkey).
+An AS/RS combines 3 jobs: steel structure (racking and often the building), machinery (stacker cranes, conveyors) and software. On top come the floor, foundation, fire and seismic demands of a tall building. I broke these items down in [what 2 more aisles cost](/en/posts/what-drives-asrs-warehouse-cost). For a rough budget of your own project, use the [automated warehouse budget tool](/en/tools/asrs-turnkey). When a budget slips, it is usually the floor, foundation and fire items that were forgotten: everyone talks about the price of the machine, nobody asks about the concrete under it.
 
 ## 6 key terms
 

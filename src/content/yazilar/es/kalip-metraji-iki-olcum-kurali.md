@@ -4,13 +4,14 @@ seo: "Medición de encofrado: huecos de puerta y jambas"
 description: "Mida un muro con 2 reglas de medición: hueco y jambas sin contar 2 veces, y por qué salen 27,22 o 30,00 m²."
 answer: "La diferencia suele venir de la regla de medición, no de un error al medir. Una regla descuenta el hueco de la puerta y suma las jambas; otra deja los huecos pequeños y no paga las jambas aparte. El muro del ejemplo da 27,22 m² con la primera y 30,00 m² con la segunda. Mezclarlas, dejar el hueco y sumar además las jambas, mide de más: 31,62 m²."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [medición, encofrado, huecos, jambas, regla de medición, certificación de obra]
 ---
 
 2 cuadrillas midieron el mismo muro. Una descontó el hueco de la puerta. La otra lo dejó y anotó las jambas aparte.
 
-Antes de volver a sacar la cinta, lea la cláusula de medición del contrato. Puede que ambas tomaran las mismas medidas y aplicaran reglas distintas. El muro y las 2 reglas de abajo son ejemplos; en su obra siga la descripción de la partida o el contrato.
+Antes de volver a sacar la cinta, lea la cláusula de medición del contrato. Puede que ambas tomaran las mismas medidas y aplicaran reglas distintas. El muro y las 2 reglas de abajo son ejemplos; en su obra siga la descripción de la partida o el contrato. Pregunte cuánto mide un piso: la inmobiliaria responde construidos y usted útiles. Los 2 tienen razón y cuesta un rato ver que es el mismo piso.
 
 ## Un solo dibujo
 
@@ -49,7 +50,7 @@ La regla dice que los huecos de hasta 4,00 m² por cara no se descuentan y que e
 
 ## Cuando se mezclan las reglas
 
-La hoja de la segunda cuadrilla deja el hueco y anota las jambas: 30,00 + 1,62 = **31,62 m²**. Ese resultado no corresponde a ninguna regla. El hueco no se descuenta precisamente para cubrir el trabajo de las jambas; sumarlas otra vez paga 2 veces lo mismo.
+La hoja de la segunda cuadrilla deja el hueco y anota las jambas: 30,00 + 1,62 = **31,62 m²**. Ese resultado no corresponde a ninguna regla. El hueco no se descuenta precisamente para cubrir el trabajo de las jambas; sumarlas otra vez paga 2 veces lo mismo. Es como pagar «corte con lavado incluido» y que luego le cobren el lavado.
 
 También pasa al revés. Quien descuenta el hueco y olvida las jambas obtiene 25,60 m² y nunca mide 1,62 m² de encofrado que sí hizo.
 
@@ -73,7 +74,7 @@ Antes de medir, busque estas 4 respuestas en el contrato y escríbalas en la cab
 3. ¿Se miden aparte las caras de retorno, como jambas, petos y bordes?
 4. ¿Rige la misma regla en el contrato principal y en el subcontrato?
 
-La cuarta es la cara. Si el cliente le paga 27,22 m² y usted paga 30,00 m² al subcontratista, la diferencia sale de su bolsillo en cada planta.
+La cuarta es la cara. Si el cliente le paga 27,22 m² y usted paga 30,00 m² al subcontratista, la diferencia sale de su bolsillo en cada planta. Quien compra mandarinas por kilos y las vende por piezas no puede hablar de beneficio sin mirar el tamaño.
 
 ## Cómo introducirlo en la plantilla
 

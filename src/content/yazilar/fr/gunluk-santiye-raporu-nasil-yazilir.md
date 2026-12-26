@@ -4,14 +4,14 @@ seo: "Rédiger un rapport journalier de chantier"
 description: "Comptez une seule fois ceux qui font 2 postes. Attente, production du jour et livraisons dans un exemple de rapport de chantier."
 answer: "Retirez une fois du total des postes ceux qui travaillent aux deux : avec 18 le jour, 10 le soir et 4 aux deux, il y a 24 coffreurs différents sur le chantier. Le rapport journalier note le même jour météo, équipes et engins, travail par zone, livraisons, instructions, contrôles, retards et photos. Travail terminé et travail accepté s’écrivent séparément."
 date: 2026-08-10
-updated: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [conduite de travaux, rapports, documents, paiements, bases]
 ---
 
 18 coffreurs travaillaient le jour et 10 le soir. 4 ont fait les 2 postes. Le rapport indique **24 coffreurs différents** ; pour le total d’heures, il faut l’heure de début et de fin de chacun.
 
-Un rapport journalier doit montrer qui était sur le chantier, ce qui a été terminé et pourquoi un travail s’est arrêté. 3 mois plus tard, on rouvre le même document pour un paiement ou une demande de délai.
+Un rapport journalier doit montrer qui était sur le chantier, ce qui a été terminé et pourquoi un travail s’est arrêté. 3 mois plus tard, on rouvre le même document pour un paiement ou une demande de délai. Vous souvenez-vous de votre déjeuner de mardi dernier ? Personne ne se souvient non plus de l’effectif d’un mardi d’il y a 3 mois.
 
 ## Pourquoi il compte
 
@@ -19,6 +19,8 @@ Un rapport journalier doit montrer qui était sur le chantier, ce qui a été te
 - **Preuve :** travaux supplémentaires, retards et demandes de prolongation s’appuient sur ce qui a été écrit le jour même.
 - **Contrôle :** l’écart entre l’effectif annoncé par un sous-traitant et celui compté sur place ne se voit que dans les relevés du jour.
 - **Planification :** la productivité réelle est la donnée la plus sûre pour estimer la suite.
+
+Le rapport est la caméra embarquée du chantier. La plupart du temps, elle semble filmer pour rien ; le jour de l’accident, c’est elle qu’on regarde en premier.
 
 ## Contenu du rapport
 
@@ -57,7 +59,7 @@ Les 51 personnes se trouvent ainsi : coffrage 18 + 10 − 4 = 24, autres équip
 
 Multipliez l’attente par le nombre de personnes : pluie 6 × 1,50 = 9,0, grue 18 × 0,75 = 13,5 heures-personnes. L’attente de ce jour vaut **22,5 heures-personnes**. Au lieu de « la pluie a gêné le travail », écrivez l’heure, l’équipe et l’effectif. Le calcul change si une partie de l’équipe passe à un autre travail : [la grue a attendu 2 heures, et l’équipe ?](/fr/posts/crane-waiting-time-and-crew)
 
-« Terminé » et « accepté » sont 2 étapes. Si le travail est fait mais pas contrôlé, ajoutez « en attente de contrôle ».
+« Terminé » et « accepté » sont 2 étapes. Si le travail est fait mais pas contrôlé, ajoutez « en attente de contrôle ». Les verres sont peut-être lavés, mais ce n’est fini que lorsque quelqu’un en a regardé un à la lumière.
 
 ## Suivre un retard
 
@@ -81,7 +83,7 @@ Heure, zone et numéro de photo doivent être identiques dans les 5 documents ;
 
 ## Rapport, paiement, demandes
 
-Le rapport n’est pas en soi une pièce de paiement, mais il en soutient beaucoup d’autres. Il montre quel jour, sur quelle instruction et avec combien de personnes un travail supplémentaire a été fait ; la démarche est dans [travaux supplémentaires et nouveaux prix](/fr/posts/variations-and-new-unit-rates). Il note la cause et la durée des retards, premier pas pour montrer leur effet sur le planning. Avec les attachements, il raccourcit les discussions sur la [situation de travaux](/fr/posts/what-is-a-progress-payment-hakedis).
+Le rapport n’est pas en soi une pièce de paiement, mais il en soutient beaucoup d’autres. Il montre quel jour, sur quelle instruction et avec combien de personnes un travail supplémentaire a été fait ; la démarche est dans [travaux supplémentaires et nouveaux prix](/fr/posts/variations-and-new-unit-rates). Il note la cause et la durée des retards, premier pas pour montrer leur effet sur le planning. Avec les attachements, il raccourcit les discussions sur la [situation de travaux](/fr/posts/what-is-a-progress-payment-hakedis). Avec de bons rapports, la discussion est brève : on ouvre le dossier, on trouve la page, chacun retourne au travail.
 
 ## Papier ou numérique ?
 

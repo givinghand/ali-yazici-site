@@ -3,12 +3,12 @@ title: "Bu siteyi neden kurdum?"
 seo: "Bu sitede neler olacak?"
 description: "Şantiyede kullandığım hesapları ve örnek dosyaları neden paylaşıyorum? İlk kez gelenler için araçlar ve rehber."
 date: 2026-01-09
-updated: 2026-12-22
+updated: 2026-12-26
 category: Duyuru
 tags: [duyuru, yol-haritası]
 ---
 
-Bir işin miktarını sahada ölçüp hakediş dosyasına taşıyana kadar birkaç farklı tablo açıyoruz. Bu sitede, kullandığım hesapların nasıl kurulduğunu göstermek ve aynı işi yapanların kendi sayılarını deneyebilmesini sağlamak istedim.
+Bir işin miktarını sahada ölçüp hakediş dosyasına taşıyana kadar birkaç farklı tablo açıyoruz. Bu sitede, kullandığım hesapların nasıl kurulduğunu göstermek ve aynı işi yapanların kendi sayılarını deneyebilmesini sağlamak istedim. Bir hesabı gerçekten bilip bilmediğinizi, onu başkasına anlatmaya kalkınca anlarsınız.
 
 İstanbul, Doha, Auckland ve İzmir’deki projelerde çalışırken aynı 3 kaydı yan yana tutmam gerekti: sahada ölçülen miktar, harcanan para ve programdaki tarih. Buradaki dosyalar o ihtiyaçtan çıktı. Bu yazı ilk kez 9 Ocak 2026’da yayımlandı; aşağıdaki listeler siteyle birlikte güncelleniyor.
 
@@ -20,6 +20,8 @@ Bir işin miktarını sahada ölçüp hakediş dosyasına taşıyana kadar birka
 - **Araçlar:** Tarayıcıda çalışan 5 hesap: [kaba yapı](/araclar/kaba-yapi-maliyet), [yapı yaklaşık maliyeti](/araclar/yapi-yaklasik-maliyet), [yapı denetim bedeli](/araclar/yapi-denetim-bedeli), [fiyat farkı](/araclar/fiyat-farki) ve [otomatik depo bütçesi](/araclar/asrs-anahtar-teslim).
 - **Şablonlar:** 11 [Excel dosyası](/sablonlar) ve kullanım örnekleri.
 - **Yayınlar:** Teknik çalışma metinleri; ilki otomatik depo yatırım maliyeti üzerine.
+
+Yazılarda hesabı elimden geldiğince günlük hayattan örneklerle anlatıyorum. Kısaltmayı ezberlemek kolay; asıl iş, o sayı kötü çıktığında başınıza ne geleceğini bilmek.
 
 ## Sürüm kaydı
 

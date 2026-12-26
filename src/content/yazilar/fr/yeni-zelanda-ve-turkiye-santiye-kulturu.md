@@ -4,7 +4,7 @@ seo: "Culture de chantier : Nouvelle-Zélande et Turquie"
 description: "Comment nous préparions les contrôles de la municipalité sur un projet de logements à Auckland, et quelles habitudes pourraient aussi servir en Turquie."
 answer: "La veille de chaque contrôle municipal, nous passions la même liste avec notre propre équipe ; un seul défaut trouvé avant fermeture pouvait arrêter le travail jusqu’au rendez-vous suivant. Nous rapprochions les commandes du métré tiré de la maquette et gardions demandes d’information, relevés de contrôle et photos dans un seul système."
 date: 2026-08-21
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kariyer
 tags: [Nouvelle-Zélande, chantier, coût, métier, étranger]
 ---
@@ -21,9 +21,9 @@ Je décris seulement ce que j’ai vu sur les chantiers où j’ai travaillé.
 
 ## Permis et contrôle
 
-En Nouvelle-Zélande, une fois le **building consent** accordé, le travail avance par des **contrôles** : des inspecteurs de la municipalité visitent le chantier à des étapes fixes. Pour les fondations, les armatures, l’ossature et les réseaux avant fermeture, on ne passe pas à l’étape suivante sans accord. Les rendez-vous de contrôle étaient donc des tâches du programme de la semaine.
+En Nouvelle-Zélande, une fois le **building consent** accordé, le travail avance par des **contrôles** : des inspecteurs de la municipalité visitent le chantier à des étapes fixes. Pour les fondations, les armatures, l’ossature et les réseaux avant fermeture, on ne passe pas à l’étape suivante sans accord. Les rendez-vous de contrôle étaient donc des tâches du programme de la semaine. Pensez au contrôle technique d’une voiture, mais à chaque étape du chantier : sans tampon, on ne roule pas.
 
-Un exemple simple montre l’effet sur le calendrier : si le contrôle avant pose des plaques trouve un seul défaut, la cloison ne peut pas être fermée et il faut un nouveau rendez-vous. S’il est à 3 jours ouvrés et que 4 plaquistes attendent derrière, la perte est de 3 jours × 4 personnes = **12 jours-personne**, alors que la réparation prend peut-être une demi-heure. Ces chiffres illustrent l’effet et ne viennent pas d’un projet précis. Le **contrôle interne** fait un jour plus tôt avec la même liste devait réduire ce risque d’attente.
+Un exemple simple montre l’effet sur le calendrier : si le contrôle avant pose des plaques trouve un seul défaut, la cloison ne peut pas être fermée et il faut un nouveau rendez-vous. S’il est à 3 jours ouvrés et que 4 plaquistes attendent derrière, la perte est de 3 jours × 4 personnes = **12 jours-personne**, alors que la réparation prend peut-être une demi-heure. Ces chiffres illustrent l’effet et ne viennent pas d’un projet précis. Le **contrôle interne** fait un jour plus tôt avec la même liste devait réduire ce risque d’attente. Quand une demi-heure de travail peut coûter 12 jours-homme, on apprend à ranger sa chambre avant que sa mère passe.
 
 ## Quantités et commandes
 
@@ -31,7 +31,7 @@ Les quantités commandées étaient rapprochées du métré de la maquette BIM 
 
 ## Les relevés
 
-Demandes d’information, modifications, relevés de contrôle et photos étaient dans un seul système. Une question réglée oralement sur le chantier était inscrite le jour même. La date de la décision et la photo correspondante se trouvaient dans la même fiche.
+Demandes d’information, modifications, relevés de contrôle et photos étaient dans un seul système. Une question réglée oralement sur le chantier était inscrite le jour même. La date de la décision et la photo correspondante se trouvaient dans la même fiche. Une décision orale est écrite à la craie : elle part à la première pluie.
 
 ## Organisation de l’équipe
 

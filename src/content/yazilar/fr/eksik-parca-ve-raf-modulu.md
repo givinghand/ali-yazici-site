@@ -4,13 +4,14 @@ seo: "Suivi des pièces manquantes par module de rayonnage"
 description: "Rapprochez la liste de livraison du comptage sur chantier et du code de module. Trouvez quels modules sont vraiment arrêtés par 8 pièces manquantes, abîmées ou mal codées."
 answer: "Le nombre total de pièces manquantes ne le dit pas ; il faut rattacher les pièces aux codes de module. Pour chaque module, retirez les pièces utilisables de la quantité nécessaire. Dans l’exemple, 8 pièces ouvertes se répartissent sur 3 modules : 3 dans M-08, 2 dans M-09 et 3 dans M-10. M-07 est complet, le montage y continue."
 date: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [montage de rayonnages, livraison, pièces manquantes, entrepôt automatisé, ordre de montage, relevés de chantier]
 ---
 
 Il semble manquer 8 pièces au camion, mais on ne peut pas en mesurer l’effet tant qu’on ne sait pas à quels modules elles appartiennent.
 
-« Il manque 8 pièces » ne dit pas au chef d’équipe vers quel axe aller. Il lui faut une liste qui montre, module par module, ce qui est complet. La liste de livraison ci-dessous est un exemple ; aucun code ni aucune quantité ne vient d’un projet réel.
+« Il manque 8 pièces » ne dit pas au chef d’équipe vers quel axe aller. Il lui faut une liste qui montre, module par module, ce qui est complet. La liste de livraison ci-dessous est un exemple ; aucun code ni aucune quantité ne vient d’un projet réel. Pensez à un meuble en kit auquel il manque une vis. Peu importe le nombre de vis dans le sachet : quelle porte ne peut pas être montée ?
 
 ## 3 sortes de manques
 
@@ -20,7 +21,7 @@ Une pièce ouverte n’a pas toujours été oubliée au chargement :
 - **Abîmée :** arrivée mais impossible à monter. Photographiez-la ; une personne habilitée décide si elle est réparable.
 - **Mal codée :** arrivée mais destinée à un autre module ou à une autre révision. La bonne pièce est souvent dans un autre colis.
 
-Chacune a un responsable et un délai d’attente différents. Si tout va dans la colonne « manquante », vous finirez par attendre la refabrication de 2 pièces qui sont seulement mal étiquetées.
+Chacune a un responsable et un délai d’attente différents. Si tout va dans la colonne « manquante », vous finirez par attendre la refabrication de 2 pièces qui sont seulement mal étiquetées. Jamais parti, arrivé cassé ou laissé chez le voisin : dans les 3 cas vous n’avez pas votre colis, mais vous n’appelez pas la même personne.
 
 ## Liste de livraison et comptage
 
@@ -56,7 +57,7 @@ Il paraît possible de donner 3 des 37 plaques de M-10 à M-08. M-08 serait comp
 3. Le nouveau lot sera-t-il sur chantier avant le tour de M-10 ?
 4. Le déplacement est-il noté avec la date et le nom de la personne qui l’a approuvé ?
 
-Si l’une des 4 réponses est non, laissez les pièces où elles sont. Un déplacement non noté revient 2 semaines plus tard sous la forme de 6 plaques manquantes dans M-10 que personne ne sait expliquer.
+Si l’une des 4 réponses est non, laissez les pièces où elles sont. Un déplacement non noté revient 2 semaines plus tard sous la forme de 6 plaques manquantes dans M-10 que personne ne sait expliquer. C’est la couverture trop courte : on la tire sur les épaules, et les pieds dépassent.
 
 ## Le montage peut-il continuer ?
 

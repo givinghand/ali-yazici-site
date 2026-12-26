@@ -4,13 +4,14 @@ seo: "FAT vs SAT: Which Tests Need Repeating?"
 description: "Decide when a factory test result still holds on site by checking the serial number, software version, load and interface changes."
 answer: "An item that passed the factory acceptance test (FAT) stays closed if the tested condition is unchanged on site. If the serial number, software version, load or site interface has changed, only the part affected by that change is tested again in the site acceptance test (SAT). Items that could not be tested at the factory go on the SAT list from the start."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, FAT, SAT, acceptance-test, automated-warehouse, stacker-crane, software-version]
 ---
 
 A pallet size check passed at the factory. Then the infeed conveyor on site was replaced. Which part of that test still holds?
 
-Not all of it, and not none of it. Go row by row: what was tested at the factory, and what has changed on site? The equipment, versions and dimensions below are illustrative.
+Not all of it, and not none of it. Go row by row: what was tested at the factory, and what has changed on site? The equipment, versions and dimensions below are illustrative. You test-drove the car at the dealer and liked it, then you changed the tyres. No need to test the engine again, but you would be wise to try the brakes once more.
 
 ## What FAT and SAT measure
 
@@ -22,7 +23,7 @@ Not all of it, and not none of it. Go row by row: what was tested at the factory
 | Software | The version of that day | The version installed on site |
 | Outcome | Release for shipment | Evidence for the acceptance file |
 
-A FAT record shortens the SAT; it does not replace it. To shorten it, the record must say what was tested and under which conditions. A form that only says “passed” is no help on site.
+A FAT record shortens the SAT; it does not replace it. To shorten it, the record must say what was tested and under which conditions. A form that only says “passed” is no help on site. A sheet that only says “passed” is like a medical report that only says “fine”. Fine, but which part?
 
 ## 4 change questions
 
@@ -33,7 +34,7 @@ For every item closed at the factory, ask on site:
 3. **Same load?** Do pallet type, load height and weight match the factory test?
 4. **Same interface?** Has the equipment before or after it, or the level, speed or signal list, changed?
 
-If all 4 answers are “same”, the item stays closed. If one is “changed”, write down which measurement the change affects.
+If all 4 answers are “same”, the item stays closed. If one is “changed”, write down which measurement the change affects. Change one ingredient and you do not reinvent the recipe; you taste the part it touched.
 
 ## Example: size check
 
@@ -77,7 +78,7 @@ This file is part of the evidence required for provisional acceptance. For the c
 No. Check the release note for the functions that changed and repeat the tests that use them. If there is no note, ask the manufacturer for one; the scope cannot be narrowed for a version whose changes are unknown.
 
 **Is an SAT enough if no FAT was done?**
-It can be, but it takes longer and defects are corrected on site. A part replaced in a day at the factory can turn into a wait for shipment. Allow for that time in the SAT plan.
+It can be, but it takes longer and defects are corrected on site. A part replaced in a day at the factory can turn into a wait for shipment. Allow for that time in the SAT plan. It is the wedding suit tried on for the first time on the wedding day: if it pinches, the tailor’s shop is closed.
 
 **Who closes an item that failed on site?**
 The company that made the repair reports it as “rectified”; the authorised person who watched the retest signs it off. Keep the 2 steps separate in the list.

@@ -4,14 +4,14 @@ seo: "Birim fiyat analizi nasıl yapılır?"
 description: "Günlük üretim 16 m²’den 12 m²’ye düştüğünde işçilik ve toplam birim fiyat nasıl değişir? Hesabı Excel’de izleyin."
 answer: "Birim fiyat analizi; malzeme, işçilik ve makinenin birim fiyattaki payını ayrı satırlarda gösterir, toplama genel gider ve kârı ekler. Örnekteki seramik işinde günlük üretim 16 m²’den 12 m²’ye düşünce birim işçilik 356,25 TL’den 475 TL’ye, birim fiyat 1.159,92 TL’den 1.312,81 TL’ye çıkar."
 date: 2026-03-20
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [birim-fiyat, analiz, teklif, maliyet, teknik-ofis]
 ---
 
 Aynı ekip daha az alan tamamladığında birim işçilik maliyeti yükselir. Örnekte günlük üretim 1/4 azalıyor. Malzeme fiyatları sabitken toplam birim fiyat 1.159,92 TL’den **1.312,81 TL**’ye çıkıyor.
 
-**Birim fiyat analizi**; malzeme, işçilik ve makinenin birim fiyattaki payını satır satır gösterir. Teklifte, ek işte ve taşeron görüşmesinde fiyatın dayanağı bu tablodur.
+**Birim fiyat analizi**; malzeme, işçilik ve makinenin birim fiyattaki payını satır satır gösterir. Teklifte, ek işte ve taşeron görüşmesinde fiyatın dayanağı bu tablodur. Lokantada menüye bakınca yalnız fiyatı görürsünüz. Analiz sizi mutfağa sokar: et ne kadar, aşçı ne kadar, kira ne kadar, patrona ne kalıyor.
 
 ## Analizin yapısı
 
@@ -25,11 +25,11 @@ Bu 3’ünün toplamına **genel gider ve kâr** eklenir. Kamu işlerinde rayiç
 
 ## Günlük üretim ve fiyat
 
-Bir ekibin günlük üretimi fiyatı nasıl etkiler? Malzeme miktarları paftadan ölçülür; işçilik ise **verim** varsayımına dayanır. Bir ekibin günde kaç metrekare kalıp kurduğu; kat yüksekliği, tekrar sayısı, hava koşulları ve ekipmana göre değişir. Verim varsayımını sahadaki günlük kayıtlarla güncelleyin.
+Bir ekibin günlük üretimi fiyatı nasıl etkiler? Malzeme miktarları paftadan ölçülür; işçilik ise **verim** varsayımına dayanır. Bir ekibin günde kaç metrekare kalıp kurduğu; kat yüksekliği, tekrar sayısı, hava koşulları ve ekipmana göre değişir. Verim varsayımını sahadaki günlük kayıtlarla güncelleyin. Teklifte en kolay oynanan sayı da budur. Malzemeyi herkes aynı yerden alır; “benim ekip günde 20 yapar” sözünü ise ancak sahada, kronometreyle doğrularsınız.
 
 ## Fire ve zayiat
 
-Fire her kalemde farklı nedenle oluşur: hazır betonda pompa ve kalıp kaybı, donatıda kesim artığı ve bindirme, seramikte kesim ve kırılma. Tek bir genel oran yerine her kalemin fire oranını ve gerekçesini ayrı yazın.
+Fire her kalemde farklı nedenle oluşur: hazır betonda pompa ve kalıp kaybı, donatıda kesim artığı ve bindirme, seramikte kesim ve kırılma. Tek bir genel oran yerine her kalemin fire oranını ve gerekçesini ayrı yazın. Patates soyarken kabuğu, gömlek dikerken kumaşın kenarı gider; ikisinin de adı firedir ama oranı aynı değildir.
 
 ## Genel gider ve kâr
 
@@ -69,7 +69,7 @@ Rakamlar yöntemi göstermek için seçilmiş örnek değerlerdir; kendi rayiçl
 | **Genel gider ve kâr:** %25 | +231,98 TL/m² | 1.159,92 TL/m² |
 | **Verim** 12 m²/gün’e düşerse | +152,89 TL/m² | **1.312,81 TL/m²** |
 
-Taşeron teklifini görüşürken ilk soru şu olmalı: "Günlük üretimi kaç m² aldınız ve bunu hangi işte ölçtünüz?"
+Taşeron teklifini görüşürken ilk soru şu olmalı: "Günlük üretimi kaç m² aldınız ve bunu hangi işte ölçtünüz?" Cevap bir sayı ve bir şantiye adıysa karşınızdaki işini biliyordur. “Yaparız abi” ise fiyat da o rahatlıkla verilmiştir.
 
 ### Farkın programa etkisi
 
@@ -77,7 +77,7 @@ Taşeron teklifini görüşürken ilk soru şu olmalı: "Günlük üretimi kaç 
 
 ### Kâr hangi tutar üzerinden?
 
-Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulanır. 2 satıra ayırırsanız matrah değişir: önce %15 genel gider (139,19 TL) eklenir, kâr bunun üzerinden hesaplanır. Geriye kalan 92,79 TL kârın 1.067,13 TL’ye oranı yaklaşık %8,70’tir ve toplam yine 1.159,92 TL olur. Oranı %8,7 diye yuvarlayıp geri çarparsanız 92,84 TL bulursunuz; bu yüzden tutarı esas alın. Aynı %25'i satış fiyatı üzerinden kâr marjı sanmak yaygın bir hatadır; 231,98 TL, satış fiyatının %20'sidir. Teklifte oranın yanına matrahını da yazın.
+Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulanır. 2 satıra ayırırsanız matrah değişir: önce %15 genel gider (139,19 TL) eklenir, kâr bunun üzerinden hesaplanır. Geriye kalan 92,79 TL kârın 1.067,13 TL’ye oranı yaklaşık %8,70’tir ve toplam yine 1.159,92 TL olur. Oranı %8,7 diye yuvarlayıp geri çarparsanız 92,84 TL bulursunuz; bu yüzden tutarı esas alın. Aynı %25'i satış fiyatı üzerinden kâr marjı sanmak yaygın bir hatadır; 231,98 TL, satış fiyatının %20'sidir. Teklifte oranın yanına matrahını da yazın. Fiyatın üstüne %25 koymak ile fiyatın içinden %25 almak ayrı şeylerdir. %20 indirimi %20 zamla geri alamadığınız gibi.
 
 ### Hazır şablon
 
@@ -107,4 +107,3 @@ Girdi fiyatlarının hızlı değiştiği dönemlerde en az ayda bir. Endekse ba
 
 **Ek işte yeni birim fiyat nasıl belirlenir?**
 Önce sözleşmedeki benzer pozlardan türetilir; benzer poz yoksa bu yazıdaki yapıyla analiz yapılır ve işverenin onayına sunulur. Süreç [ek iş ve yeni birim fiyat](/yazilar/ek-is-ve-yeni-birim-fiyat) yazısında.
-

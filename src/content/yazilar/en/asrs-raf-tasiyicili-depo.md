@@ -4,11 +4,12 @@ seo: "What is a rack-supported (rack-clad) AS/RS warehouse?"
 description: "In a rack-supported warehouse the roof and façade rest on the racking. See seismic lines, bracing, beams and anchors in 3D, compared with the other AS/RS types."
 answer: "In a rack-supported (rack-clad) warehouse the racking carries both the pallets and the building: roof trusses and cladding are fixed directly to the uprights. No separate building frame is needed, but the racking now also takes snow, wind and earthquake loads. Steel tonnage, seismic connections and anchors therefore become the main budget inputs."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, rack-supported, steel-structure, earthquake, warehouse]
 ---
 
-In an ordinary warehouse the building comes first and the racking second. Here the order is reversed: the racking goes up, and the roof and façade are fixed to it. There is one structure instead of 2. This post shows what that structure carries and how it is counted in a preliminary estimate.
+In an ordinary warehouse the building comes first and the racking second. Here the order is reversed: the racking goes up, and the roof and façade are fixed to it. There is one structure instead of 2. This post shows what that structure carries and how it is counted in a preliminary estimate. It is like dressing the room around the bookcase instead of putting a bookcase in the room.
 
 ## What the racking carries
 
@@ -30,7 +31,7 @@ The pallet layout inside is the same as in a [stacker crane warehouse](/en/posts
 4. Façade rails and roof trusses are fixed to the racking.
 5. The façade is clad, then the roof.
 
-Until the cladding is finished the racking stands in the open. Wind acts on it differently from the finished building, so the structural design must specify the temporary bracing.
+Until the cladding is finished the racking stands in the open. Wind acts on it differently from the finished building, so the structural design must specify the temporary bracing. Think of holding a half-open umbrella in the wind: fully closed or fully open it behaves as expected, the tricky part is in between.
 
 ## Seismic lines
 
@@ -38,7 +39,7 @@ Until the cladding is finished the racking stands in the open. Wind acts on it d
 
 Since the machine picks from both sides of the aisle, N aisles have 2N rack rows. The 2 edge rows stand alone, each tied to its own line on the wall side. The rows between them form back-to-back pairs, and each pair shares one line. That makes 2 + (N − 1), or **N + 1** lines.
 
-The structural design decides how often a line is braced: at every column, or at every second, third or fifth. The wider the spacing, the fewer the connections and the less the labour.
+The structural design decides how often a line is braced: at every column, or at every second, third or fifth. The wider the spacing, the fewer the connections and the less the labour. In a line of people, everyone holding hands and every third person holding hands are not the same effort, nor the same strength. That balance comes from the calculation, not from a foreman’s eye.
 
 ## Counting beams and braces
 
@@ -53,7 +54,7 @@ At 30 m, 30 ÷ 5 = 6 sections: 12 braces and 6 beams in one module. Placing and 
 
 <div data-gorsel="asrs-ankraj"></div>
 
-Count **4 anchors** per upright. Drilling, chemical anchors, torque checks and the grout under the base plate are separate jobs, but the quantity of each starts from the number of uprights. A warehouse with 2,448 uprights needs 9,792 anchors.
+Count **4 anchors** per upright. Drilling, chemical anchors, torque checks and the grout under the base plate are separate jobs, but the quantity of each starts from the number of uprights. A warehouse with 2,448 uprights needs 9,792 anchors. What looks like nothing at one foot turns into weeks once you multiply it by 2,448.
 
 ## Design assumptions
 
@@ -67,7 +68,7 @@ These are preliminary values for when there is no project data. Once steel tonna
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Bring both budgets to the same scope. If you leave out the separate building frame next to the indoor racking, the rack-supported option looks more expensive than it is. Roof and façade cladding are needed in both.
+Bring both budgets to the same scope. If you leave out the separate building frame next to the indoor racking, the rack-supported option looks more expensive than it is. Roof and façade cladding are needed in both. It would be like comparing the rent of a furnished flat with an empty one.
 
 ## When to choose it
 

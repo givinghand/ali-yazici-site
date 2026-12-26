@@ -4,14 +4,14 @@ seo: "Taşeron sözleşmesinde 8 kontrol"
 description: "Taşeron sözleşmesinde imzadan önce ölçü birimi, kapsam, fiyat değişimi ve bildirim süreleri için 8 kontrol."
 answer: "İmzadan önce 8 maddeye bakılır: kapsam ve sorumluluk sınırları, birim fiyat listesi, ölçüm kuralı, kesintiler ve teminat, ödeme vadesi, fiyat değişimi, iş programı ve bildirim süreleri, kalite. Her kalemin kapsamı, ölçü birimi ve dayanak belgesi yan yana yazılırsa uyuşmazlık yaratabilecek farklar imzadan önce görülür."
 date: 2026-07-31
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [taşeron, sözleşme, teknik-ofis, hakediş, satın-alma]
 ---
 
 Ana sözleşmede m³, taşeron teklifinde m² üzerinden fiyatlanan bir iş düşünün. Kalınlık değişirse maliyeti kim üstlenecek? İmzadan önce her kalemin kapsamını, ölçü kuralını ve dayanak belgesini yan yana yazın.
 
-Aşağıdaki 8 kontrol, uyuşmazlık yaratabilecek ölçü ve kapsam farklarını görünür kılar.
+Aşağıdaki 8 kontrol, uyuşmazlık yaratabilecek ölçü ve kapsam farklarını görünür kılar. Kısacası taşeronla pazarlığı masada yaparsınız. Sahada yapılan pazarlıkta iş sizin, vakit onundur; oradan kârlı çıkamazsınız.
 
 | Kontrol | Örnek madde | Risk | İstenecek kayıt |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Kesinti o ayın gideridir ve geri dönmez. Teminat ise taşeronun parasıdır; k
 
 ## 1. Kapsam ve sınırlar
 
-Taşeronun yapacağı iş kadar, **yapmayacağı** iş de yazılmalı. İskele kimde, malzeme nakli ve kat dağıtımı kimde, atık ve temizlik kimde? 2 taşeronun kesiştiği yerleri (örneğin kaba inşaat ile ince işler arası) iş kapsamı ve sorumluluk matrisinde ayrı satır olarak yazın.
+Taşeronun yapacağı iş kadar, **yapmayacağı** iş de yazılmalı. İskele kimde, malzeme nakli ve kat dağıtımı kimde, atık ve temizlik kimde? 2 taşeronun kesiştiği yerleri (örneğin kaba inşaat ile ince işler arası) iş kapsamı ve sorumluluk matrisinde ayrı satır olarak yazın. Ev taşırken “eşyalar taşınacak” deyip buzdolabını 4. kata kimin çıkaracağını konuşmazsanız, akşam kapının önünde buzdolabıyla baş başa kalırsınız.
 
 En çok tartışılan 3 ortak kaynak için sözleşmenin ekine şu matris konabilir. Örnek, kalıp taşeronu ile ana yüklenici arasındaki sınırı gösterir:
 
@@ -49,15 +49,15 @@ Birden fazla teklif varsa fiyatlardan önce kapsamı eşitleyin; [2 montaj tekli
 
 ## 3. Ölçüm kuralı
 
-Metraj hangi kurala göre yapılacak? Boşluk düşümü, fire, ölçü birimi (m², m³, ton, adet) ana sözleşmeyle aynı mı? Ana sözleşmede m³, taşeronda m² ödenen bir iş için dönüşüm kuralı yazılmamışsa maliyet karşılaştırması güçleşir. Kalınlığı ve kabul edilen toleransı aynı satıra yazın.
+Metraj hangi kurala göre yapılacak? Boşluk düşümü, fire, ölçü birimi (m², m³, ton, adet) ana sözleşmeyle aynı mı? Ana sözleşmede m³, taşeronda m² ödenen bir iş için dönüşüm kuralı yazılmamışsa maliyet karşılaştırması güçleşir. Kalınlığı ve kabul edilen toleransı aynı satıra yazın. Kumaşı metreyle alıp gömleği adetle satıyorsanız, bir gömleğe kaç metre gittiğini bilmeden kâr mı zarar mı ettiğinizi söyleyemezsiniz.
 
 ## 4. Kesintiler ve teminat
 
-Teminat oranı, iade koşulu, avans ve mahsup yöntemi, ortak gider kesintileri (elektrik, su, yemek, barınma) ve vergi–SGK kesintileri açıkça listelenmeli. Bu tabloyu sözleşme imzalanırken hakediş şablonuna bir kez işlemek, her ay aynı hatayı tekrarlamayı önler.
+Teminat oranı, iade koşulu, avans ve mahsup yöntemi, ortak gider kesintileri (elektrik, su, yemek, barınma) ve vergi–SGK kesintileri açıkça listelenmeli. Bu tabloyu sözleşme imzalanırken hakediş şablonuna bir kez işlemek, her ay aynı hatayı tekrarlamayı önler. Teminat, kiraya verdiğiniz evin depozitosudur: kiracı düzgün çıkarsa geri alır, camı kırıp çıkarsa cam oradan takılır.
 
 ## 5. Ödeme vadesi
 
-Taşeron ödeme vadesi, ana sözleşmedeki hakediş tahsilat vadesiyle birlikte düşünülmeli. Taşerona ana işverenden önce ödeme yapılması, [nakit akışında](/yazilar/nakit-akisi-ve-s-egrisi) açık yaratır.
+Taşeron ödeme vadesi, ana sözleşmedeki hakediş tahsilat vadesiyle birlikte düşünülmeli. Taşerona ana işverenden önce ödeme yapılması, [nakit akışında](/yazilar/nakit-akisi-ve-s-egrisi) açık yaratır. Maaşınız ayın 15’inde yatıyor, kiranız ayın 1’inde çekiliyorsa sorun gelirinizde değil, 2 tarih arasındaki 14 gündedir.
 
 ## 6. Fiyat değişimi
 
@@ -65,7 +65,7 @@ Uzun süreli işlerde fiyat değişimlerinin nasıl ele alınacağını taraflar
 
 ## 7. İş programı ve gecikme
 
-Taşeronun iş programı ana programla uyumlu olmalı; ara teslim tarihleri ve gecikme cezaları açıkça belirtilmeli. Gecikmenin taşerondan mı, ana yükleniciden mi kaynaklandığını ayırmak için kayıt yükümlülükleri (günlük rapor, puantaj) tanımlanmalı. Gecikme ve değişiklik bildirimleri için süre ve bildirim adresini de bu maddeye ekleyin.
+Taşeronun iş programı ana programla uyumlu olmalı; ara teslim tarihleri ve gecikme cezaları açıkça belirtilmeli. Gecikmenin taşerondan mı, ana yükleniciden mi kaynaklandığını ayırmak için kayıt yükümlülükleri (günlük rapor, puantaj) tanımlanmalı. Gecikme ve değişiklik bildirimleri için süre ve bildirim adresini de bu maddeye ekleyin. Mesele suçlu aramak değil; 3 ay sonra kimin kimi beklediğini kimse net hatırlamaz.
 
 ## 8. Kalite
 

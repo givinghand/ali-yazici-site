@@ -4,10 +4,12 @@ seo: "Earned value analysis (EVM)"
 description: "Measure cost and schedule performance with PV, EV and AC. Interpret CPI and SPI at the same reporting date."
 answer: "The share of the budget spent does not show physical progress. Earned value analysis (EVM) compares the budgeted value of completed work (EV) with the actual cost (AC) and the planned value (PV) at the same date: CPI = EV ÷ AC and SPI = EV ÷ PV. Even on a late job EV and PV meet at completion, so check the finish date separately."
 date: 2026-06-19
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [earned-value, EVM, cost-control, planning, reporting]
 ---
+
+You are cooking a big pot of stew and 60% of the grocery money is gone. The onions are chopped and the pot is still empty. Spending most of the money does not mean most of the meal is cooked.
 
 Spending 60% of the budget tells us little about how much of the work is complete. Find the budgeted value of the completed work first. Compared with the actual cost at the same date it gives cost performance; compared with the planned value it gives progress against the programme.
 
@@ -19,12 +21,16 @@ This is the **earned value method** (Earned Value Management, [EVM](https://www.
 - **EV (Earned Value):** The budget value of the work **actually done** to date. Quantity done × budget unit rate.
 - **AC (Actual Cost):** The amount actually spent on the work done.
 
+In kitchen terms: PV is your promise that half the pot will be cooked by 6 o’clock, EV is what is really cooked at 6, and AC is what you left at the supermarket.
+
 ## Variances and indices
 
 - **Cost variance** CV = EV − AC. If negative, the work is costing more than the budget.
 - **Schedule variance** SV = EV − PV. If negative, we are behind the programme.
 - **CPI** = EV ÷ AC. Below 1 means every lira spent produces less than one lira of work.
 - **SPI** = EV ÷ PV. Below 1 means progress is slower than planned.
+
+Once CPI drops below 1, the job is eating you: a lira leaves your pocket and less than a lira of work shows up on site. Above 1, relax and carry on. SPI is your watch; below 1, you are running after the bus.
 
 ## An example
 
@@ -50,7 +56,7 @@ The 3 figures and 2 indices of month 1, with their full names:
 
 **Month 1:** CPI = 450,000 ÷ 480,000 = 0.9375. Every TRY 1 spent produced TRY 0.94 of work. SPI = 450,000 ÷ 500,000 = 0.90; the work is 10% behind plan. If the current cost performance continues, EAC = 10,000,000 ÷ 0.9375 = TRY 10,666,666.67.
 
-**Month 5:** the forecast exceeds the budget by **TRY 1,078,431**, or 10.8%. In month 1 the gap was TRY 666,667; from month 2 the CPI settled around 0.90. The deviation was not limited to month 1; it stayed at the same level for 4 months. To finish the remaining TRY 4,900,000 of work within budget, the CPI from now on would have to be 4,900,000 ÷ 4,350,000 = 1.13. The value so far is 0.90, so write down item by item what will change to reach that target; if you cannot, discuss the budget revision this month.
+**Month 5:** the forecast exceeds the budget by **TRY 1,078,431**, or 10.8%. In month 1 the gap was TRY 666,667; from month 2 the CPI settled around 0.90. The deviation was not limited to month 1; it stayed at the same level for 4 months. To finish the remaining TRY 4,900,000 of work within budget, the CPI from now on would have to be 4,900,000 ÷ 4,350,000 = 1.13. The value so far is 0.90, so write down item by item what will change to reach that target; if you cannot, discuss the budget revision this month. That is the gap between one bad week and a 4-month habit. You can make up for the first; the second needs a different diet.
 
 ## Practical use
 
@@ -61,7 +67,7 @@ The 3 figures and 2 indices of month 1, with their full names:
 
 ## What EVM does not say
 
-EVM shows that a problem exists and how big it is; it does not show **why**. If CPI is low, did productivity drop, did waste increase, did unit prices rise? The answer lies in item-by-item analysis.
+EVM shows that a problem exists and how big it is; it does not show **why**. If CPI is low, did productivity drop, did waste increase, did unit prices rise? The answer lies in item-by-item analysis. A reading of 39 °C tells you that you are ill, not why. The thermometer has done its job; the rest is for the doctor.
 
 ## EVM set-up checklist
 
@@ -86,4 +92,3 @@ If the current cost performance continues, EAC = BAC ÷ CPI. BAC is the total bu
 In a simplified form, yes. Tracking monthly PV, EV and AC for a few main items is enough to show problems early. The [S-curve](/en/posts/cash-flow-and-s-curve) can serve as the planned value.
 
 **[Download the earned value (EVM) template (.xlsx)](/sablonlar/kazanilmis-deger-evm-sablonu.xlsx)** · [All templates](/en/templates)
-

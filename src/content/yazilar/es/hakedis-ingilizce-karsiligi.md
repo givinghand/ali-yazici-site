@@ -4,13 +4,14 @@ seo: "Hakediş en inglés: application, certificate, payment"
 description: "La palabra turca hakediş abarca 3 etapas que el inglés separa: payment application, payment certificate y payment. Con correos de ejemplo."
 answer: "No. El expediente que presenta el subcontratista es una payment application, el documento con el importe a pagar tras la revisión es un payment certificate y el dinero que llega a la cuenta es el payment. En turco hakediş puede servir para los 3, así que decida a qué etapa se refiere antes de traducir y use el término definido en el contrato."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kariyer
 tags: [hakediş, inglés de obra, payment application, payment certificate, RFI, correo, glosario]
 ---
 
 El subcontratista envió el expediente, la dirección de obra aprobó el importe y el cliente pagó. ¿Es la misma palabra en inglés para los 3?
 
-En turco los 3 pueden llamarse «hakediş»: se presentó, se aprobó y se pagó el hakediş. La correspondencia en inglés tiene un nombre para cada etapa. Una palabra equivocada puede hacer que un importe parezca aprobado cuando no lo está. Los mensajes de abajo son ejemplos.
+En turco los 3 pueden llamarse «hakediş»: se presentó, se aprobó y se pagó el hakediş. La correspondencia en inglés tiene un nombre para cada etapa. Una palabra equivocada puede hacer que un importe parezca aprobado cuando no lo está. Los mensajes de abajo son ejemplos. Piense en un paquete: «enviado», «en la oficina» y «en mis manos» hablan de la misma caja, pero solo en un caso puede abrirla.
 
 ## 3 etapas, 3 palabras
 
@@ -24,7 +25,7 @@ En turco los 3 pueden llamarse «hakediş»: se presentó, se aprobó y se pagó
 
 ## Primero, el contrato
 
-El mismo documento no se llama igual en todos los contratos. En unos la solicitud del contratista es un «statement»; en otros, una «application for payment» o una «invoice». La aprobación puede ser un «interim payment certificate» (IPC). Abra la cláusula de definiciones, use el término con mayúscula tal como está y no cambie a un sinónimo en los correos.
+El mismo documento no se llama igual en todos los contratos. En unos la solicitud del contratista es un «statement»; en otros, una «application for payment» o una «invoice». La aprobación puede ser un «interim payment certificate» (IPC). Abra la cláusula de definiciones, use el término con mayúscula tal como está y no cambie a un sinónimo en los correos. En casa llame al abrelatas como quiera; si el contrato dice «Opener», a partir de ahí es Opener.
 
 ## Correo 1: solicitud
 
@@ -48,7 +49,7 @@ El mismo documento no se llama igual en todos los contratos. En unos la solicitu
 >
 > Hola, hemos revisado la certificación n.º 5. El importe aprobado es de 940.000 TL. Los 60.000 TL de enlucido de yeso quedan en espera hasta recibir la medición firmada. Se adjunta la aprobación.
 
-Cite juntos el número del certificado y el de la solicitud. «On hold» significa que el importe no se ha rechazado y espera un documento; para una partida rechazada escriba «not certified» y dé el motivo.
+Cite juntos el número del certificado y el de la solicitud. «On hold» significa que el importe no se ha rechazado y espera un documento; para una partida rechazada escriba «not certified» y dé el motivo. Lo uno significa «todavía no» y lo otro «no»; en los pagos la diferencia importa tanto como en una petición de mano.
 
 ## Correo 3: pago
 
@@ -60,7 +61,7 @@ Cite juntos el número del certificado y el de la solicitud. «On hold» signifi
 >
 > Hola, hoy hemos recibido 600.000 TL de los 940.000 TL de la aprobación n.º 5. ¿Podrían indicarnos cuándo se pagarán los 340.000 TL restantes?
 
-«Against» muestra a qué documento corresponde el pago. Sin esa palabra, «we received the payment» tras un pago parcial puede leerse como pago completo. Para seguir las fechas, vea [de la aprobación al cobro](/es/posts/approved-payment-to-cash).
+«Against» muestra a qué documento corresponde el pago. Sin esa palabra, «we received the payment» tras un pago parcial puede leerse como pago completo. Para seguir las fechas, vea [de la aprobación al cobro](/es/posts/approved-payment-to-cash). Es lo mismo que decir «vale, recibido» cuando un amigo le devuelve 600 de los 1.000 que le debe.
 
 ## Lo mismo con los planos
 

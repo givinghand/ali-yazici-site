@@ -4,6 +4,7 @@ seo: "Vinç beklemesi, kişi-saat ve program etkisi"
 description: "2 saatlik vinç duruşunda makine-saati, kişi-saati ve iş programı etkisini ayrı hesaplayın. Örnekte bekleme 16 değil 11,5 kişi-saat."
 answer: "Vinç beklemesi, ekip beklemesi ve program gecikmesi 3 ayrı sayıdır. Örnekte vinç 2 saat durdu; 8 kişiden 3’ü yarım saat sonra başka işe geçtiği için ekip 16 değil 11,5 kişi-saat bekledi. Projenin gecikip gecikmediği ise eksik kalan işin bolluğuna bakılarak vardiya sonunda anlaşılır."
 date: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [bekleme, kişi-saat, günlük-rapor, kritik-yol, vinç, montaj, süre-uzatımı]
 ---
@@ -14,7 +15,7 @@ Bu yazı için kurulan örnekteki saatler, ekip büyüklüğü ve iş programı 
 
 ## Saat 10.00’da iş durdu
 
-Saat 12.00’de vinç yeniden çalışmaya başladı. Günlük rapora “2 saat kayıp” yazıp geçmek kolay. Fakat ay sonunda ekip puantajını kontrol eden kişi, o 2 saatte kimin ne yaptığını nereden bilecek?
+Saat 12.00’de vinç yeniden çalışmaya başladı. Günlük rapora “2 saat kayıp” yazıp geçmek kolay. Fakat ay sonunda ekip puantajını kontrol eden kişi, o 2 saatte kimin ne yaptığını nereden bilecek? Restoranda masanız 1 saat geç hazırlandıysa kaybınız saatle değil, masada kaç kişi beklediğinizle büyür.
 
 ## 3 kişi başka işe geçti
 
@@ -40,11 +41,13 @@ Aynı sabah 11.15–11.45 arasında rüzgâr da kaldırma sınırının üzerine
 | Rüzgâr sınırı | 11.15–11.45 | 0,5 saat | 0 (arızayla çakışıyor) | 0 (arızayla çakışıyor) |
 | **Rapora giren** | 10.00–12.00 | | **2 saat** | **11,5 kişi-saat** |
 
+Zaten kapalı olan yola bir de ağaç devrilmesi gibi. Yolun neden kapalı olduğu 2 satırdır, kaç saat kapalı kaldığı tek.
+
 Rüzgâr satırını yine de tutun. Vinç o sırada çalışır durumda olsaydı bile yarım saat kaldırma yapılamayacaktı; süre talebini inceleyen taraf bunu soracaktır.
 
 ## Teslim tarihi değişti mi?
 
-Bunu öğrenmek için vardiya sonunda kaç kaldırma yapıldığına ve ertesi işin ne zaman başlayabildiğine bakın. Güncel programı açın. İşin kullanılabilir bolluğu var mıydı? Eksik kalan imalat sonraki vardiyada tamamlandı mı? Bu kayıtlar olmadan 2 saati proje gecikmesi diye yazmayın.
+Bunu öğrenmek için vardiya sonunda kaç kaldırma yapıldığına ve ertesi işin ne zaman başlayabildiğine bakın. Güncel programı açın. İşin kullanılabilir bolluğu var mıydı? Eksik kalan imalat sonraki vardiyada tamamlandı mı? Bu kayıtlar olmadan 2 saati proje gecikmesi diye yazmayın. Uçağa 2 saat erken gelen yolcu 40 dakikalık trafiği hissetmez; son dakikada gelen ise uçağı kaçırır. Trafik aynı trafiktir.
 
 Aynı 2 saatin 3 farklı sonucu olabilir. Planlanan kaldırma 24, vardiya sonunda yapılan 20 olsun:
 

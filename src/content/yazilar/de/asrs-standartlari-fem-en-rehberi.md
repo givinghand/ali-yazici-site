@@ -4,12 +4,12 @@ seo: "AS/RS-Normen: Leitfaden zu FEM, EN und VDI"
 description: "Welche Dokumente Sie für Regaltoleranzen, Maschinensicherheit und Spielzeit in einer AS/RS-Ausschreibung prüfen, mit amtlichen Quellen."
 answer: "Bei AS/RS-Projekten gelten EN 15512 für die Regalstatik, EN 15620 für Regaltoleranzen, EN 16681 für Erdbeben, EN 528 für die Sicherheit des Regalbediengeräts, FEM 9.851 für die Spielzeit und FEM 9.222 für Abnahme und Verfügbarkeit. EN sind europäische Normen, FEM-Dokumente Richtlinien der Branche und VDI Richtlinien des Vereins Deutscher Ingenieure; ob sie die Parteien binden, entscheidet der Verweis im Vertrag."
 date: 2026-12-11
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, FEM, EN 15512, EN 528, Normen, Regale, Regalbediengerät, Automatiklager]
 ---
 
-Eine AS/RS-Leistungsbeschreibung sollte sagen, welche Normen für Regal, Maschine und Abnahme gelten. Eine Normnummer neben dem Angebot reicht nicht: Schreiben Sie zu jedem Punkt Ausgabe, Messgröße, Grenzwert der Abnahme und wer das Ergebnis unterschreibt. Führen Sie Regalvermessung und Leistungstest getrennt.
+Eine AS/RS-Leistungsbeschreibung sollte sagen, welche Normen für Regal, Maschine und Abnahme gelten. Eine Normnummer neben dem Angebot reicht nicht: Schreiben Sie zu jedem Punkt Ausgabe, Messgröße, Grenzwert der Abnahme und wer das Ergebnis unterschreibt. Führen Sie Regalvermessung und Leistungstest getrennt. Wer nur „gute Qualität“ verlangt, bestellt einen Anzug, ohne dem Schneider Maße zu geben: Der Anzug kommt, aber woran misst man, ob er passt?
 
 Die Tabelle ordnet die Dokumente aus Leistungsbeschreibungen für automatische Lagersysteme (**AS/RS**) nach Aufgabe; danach folgen Umfang und Quelle jedes Dokuments.
 
@@ -21,6 +21,8 @@ Die Tabelle ordnet die Dokumente aus Leistungsbeschreibungen für automatische L
 - **FEM:** technische Regeln des europäischen Verbands der Fördertechnik (Fédération Européenne de la Manutention). Keine amtliche Norm, sondern eine **Richtlinie der Branche**; sie wird Vertragsteil, wenn die Leistungsbeschreibung darauf verweist. Einige EN-Normen entstanden aus FEM-Dokumenten.
 - **VDI:** Richtlinien des Vereins Deutscher Ingenieure, genutzt für Leistung und Zuverlässigkeit.
 - **Eurocodes (EN 1990–1999):** allgemeine Bemessungsnormen, auf die Regalnormen verweisen, wo sie selbst nichts regeln.
+
+Im Alltag gesprochen: EN ist die Straßenverkehrsordnung, FEM das Handbuch, das gute Fahrer füreinander geschrieben haben. Das Handbuch bindet niemanden, bis Sie es in den Vertrag schreiben.
 
 ## Normen im Überblick
 
@@ -54,7 +56,7 @@ Die Tabelle ordnet die Dokumente aus Leistungsbeschreibungen für automatische L
 
 ### EN 15620 — Toleranzen und Freimaße
 
-**Was sie regelt:** wie schief ein Regal montiert sein darf, wie weit es sich unter Last verformen darf und welches Freimaß zwischen Palette und Regal bleiben muss. Einfach- und doppelttiefe Regale mit Regalbediengerät gehören dazu. Aktuelle Ausgabe **EN 15620:2021**.
+**Was sie regelt:** wie schief ein Regal montiert sein darf, wie weit es sich unter Last verformen darf und welches Freimaß zwischen Palette und Regal bleiben muss. Einfach- und doppelttiefe Regale mit Regalbediengerät gehören dazu. Aktuelle Ausgabe **EN 15620:2021**. Denken Sie an Tür und Zarge: Beide können tadellos sein, aber ohne Spalt dazwischen geht die Tür nicht zu.
 
 **Wichtig:** Die Norm regelt keine Toleranzen des Geräts oder des Bodens; schreiben Sie Messgrundlage und geltendes Dokument für Boden und Setzung getrennt in die Leistungsbeschreibung.
 
@@ -137,7 +139,7 @@ Bei Sprinklern für Hochregallager sind 3 Quellen üblich:
 - **FM-Datenblätter (vor allem DS 8-9):** Regeln des Versicherers FM für Sprinkler im Regal; [frei zugänglich](https://www.fm.com/resources/fm-data-sheets)
 - **NFPA 13:** die US-Norm für Sprinkler; [Seite der NFPA 13](https://www.nfpa.org/codes-and-standards/nfpa-13-standard-development/13)
 
-Welche Regel gilt, entscheidet oft der **Versicherer**; die Wahl verändert Regalanordnung und Kosten der Regalsprinkler direkt, klären Sie sie also in der Angebotsphase. Die Wirkung auf die Kosten steht im [Vergleich der Gassen](/de/posts/what-drives-asrs-warehouse-cost).
+Welche Regel gilt, entscheidet oft der **Versicherer**; die Wahl verändert Regalanordnung und Kosten der Regalsprinkler direkt, klären Sie sie also in der Angebotsphase. Die Wirkung auf die Kosten steht im [Vergleich der Gassen](/de/posts/what-drives-asrs-warehouse-cost). Wer diese Entscheidung ans Ende schiebt, ruft den Klempner, nachdem die Wände gestrichen sind.
 
 ## 5 Tipps zur Ausschreibung
 

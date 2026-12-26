@@ -4,11 +4,12 @@ seo: "What is a pallet shuttle AS/RS?"
 description: "In a shuttle AS/RS a vehicle works on every level and pallets stand one behind the other in lanes. See lane depth, lifts and assumptions in 3D, compared with other types."
 answer: "A pallet shuttle AS/RS has no stacker crane. A rail vehicle on each level takes the pallet to the mouth of the lane, a small shuttle carries it into the lane and a lift links the levels. Because pallets stand one behind the other, fewer aisles are needed and density rises; in return, not every pallet can be reached directly."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, shuttle, shuttle-racking, warehouse, racking]
 ---
 
-In a stacker crane warehouse one machine works in an aisle; if it is busy, the next pallet waits. A shuttle warehouse splits this work across the levels. 5 vehicles can work at once on 5 levels. This time the limit is the lift.
+In a stacker crane warehouse one machine works in an aisle; if it is busy, the next pallet waits. A shuttle warehouse splits this work across the levels. 5 vehicles can work at once on 5 levels. This time the limit is the lift. It is like a block of flats with one lift: put a porter on every floor and people still queue at the same door.
 
 ## How it works
 
@@ -32,7 +33,7 @@ Some systems have no carrier; a 4-way shuttle runs in both the aisle and the lan
 
 ## Choosing the lane depth
 
-A lane holds one product. If a product has 6 pallets, 14 places stay empty in a 20-pallet lane. The rule is simple: **the lane should not be deeper than the number of pallets of one product in the same batch.**
+A lane holds one product. If a product has 6 pallets, 14 places stay empty in a 20-pallet lane. The rule is simple: **the lane should not be deeper than the number of pallets of one product in the same batch.** Picture the passenger in the back row of a packed minibus: if they get off at the first stop, everyone in front has to stand up.
 
 | Pallets per product | Lane 5 deep | Lane 10 deep | Lane 20 deep |
 |---:|---:|---:|---:|
@@ -40,7 +41,7 @@ A lane holds one product. If a product has 6 pallets, 14 places stay empty in a 
 | 10 | 100% full | 100% full | 50% full |
 | 20 | 100% full | 100% full | 100% full |
 
-In a lane served from one side, the last pallet in is the first out. If the first in must be the first out, the lane needs an aisle at both ends. For products with an expiry date, settle this at the very start.
+In a lane served from one side, the last pallet in is the first out. If the first in must be the first out, the lane needs an aisle at both ends. For products with an expiry date, settle this at the very start. Put the new yoghurt at the front of the fridge and the one behind it goes off. The same thing happens here, only with pallets.
 
 ## Design assumptions
 
@@ -52,7 +53,7 @@ I do not derive the capacity of this type from the number of aisles alone, becau
 
 <div data-gorsel="asrs-ornek-mekik"></div>
 
-Vehicles are easy to add, but a lift is hard to add later. If movements will grow, leave the lift shaft in the first design.
+Vehicles are easy to add, but a lift is hard to add later. If movements will grow, leave the lift shaft in the first design. Anyone who has tried to fit a lift into a finished building knows exactly what that means.
 
 ## Against the other types
 

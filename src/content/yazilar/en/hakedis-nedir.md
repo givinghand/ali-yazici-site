@@ -4,7 +4,7 @@ seo: "What is a progress payment (hakediş)?"
 description: "Find the gross value of the month from cumulative measurements. Follow deductions and taxes to the net payment in an example table."
 answer: "A progress payment (hakediş in Turkish) shows the quantity and value of work done up to a given date. It is cumulative: the total of earlier periods is subtracted from the value to date, and the rest is the gross amount of this period. Retention, advance recovery and taxes lead to the net payment. The technical office prepares it, the supervising engineer reviews it and the client approves it."
 date: 2026-01-23
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [progress-payment, technical-office, quantities, basics, subcontractor]
 ---
@@ -15,7 +15,7 @@ The Turkish word is **hakediş**. Depending on the stage, hakediş can refer to 
 
 ## Why progress payments exist
 
-A building takes months, sometimes years. If the contractor were paid only at the end, they would have to finance labour, materials and plant for the whole period. So the work is **measured in parts and paid in parts**, usually monthly: the work done to date is measured and paid for. That payment document is the hakediş.
+A building takes months, sometimes years. If the contractor were paid only at the end, they would have to finance labour, materials and plant for the whole period. So the work is **measured in parts and paid in parts**, usually monthly: the work done to date is measured and paid for. That payment document is the hakediş. You pay the barber after each haircut, not once the whole year is over. A progress payment works the same way, except both sides count the hairs first.
 
 ## Who prepares and approves?
 
@@ -31,7 +31,7 @@ Turkish uses one word for the application, the certificate and the payment; [hak
 
 Each period, the total quantity done since the start is measured and multiplied by the unit rate. The total of earlier periods is subtracted from this cumulative value; the remainder is this period's payment.
 
-This way work valued in earlier months is not added twice, and an old measurement error closes once the total is corrected.
+This way work valued in earlier months is not added twice, and an old measurement error closes once the total is corrected. An electricity meter does the same: nobody asks what you used this month, they subtract the last reading from the new one. If last month was misread, this month puts it right.
 
 ## A simple example
 
@@ -57,7 +57,7 @@ March in 3 lines:
 | This month | 1,100 m² | 1,100,000 TL |
 | **Total** | **3,100 m²** | **3,100,000 TL** |
 
-This is the **gross** amount. Deductions are made to reach the **net** amount paid.
+This is the **gross** amount. Deductions are made to reach the **net** amount paid. It is just like a payslip: the figure at the top makes you happy, the one at the bottom is what you live on.
 
 ## Deductions: gross to net
 
@@ -95,6 +95,8 @@ The contract type decides how payments are measured:
 
 - **Unit rate contract:** each item has a rate (m² of wall, m³ of concrete); you are paid for what you build. The example above is this type.
 - **Lump sum (turnkey) contract:** the total price is fixed; payments follow **percentages** in the programme, such as "frame 40% complete".
+
+A unit price contract is a taxi with the meter running: you pay for the distance you travel. A lump sum is an airport transfer at a fixed fare; if there is traffic, it is the driver who worries.
 
 What if work outside the contract comes up? Then a new rate is needed; see [variations and new unit rates](/en/posts/variations-and-new-unit-rates).
 

@@ -4,10 +4,12 @@ seo: "Procedimiento de gestión de subcontratistas"
 description: "Fije el alcance del subcontratista y lleve por separado el avance, los documentos de pago y el control de salarios."
 answer: "La gestión de subcontratistas empieza cuando ambas partes acuerdan antes de empezar responsabilidades y registros: quién construye qué, cómo se mide y qué documentos se entregan. Los problemas de avance, las disputas comerciales y los salarios se siguen por separado. Al cerrar se revisan juntos la liquidación final, los finiquitos y la devolución de la garantía."
 date: 2026-12-19
-updated: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [subcontratista, contrato, certificación de obra, retención, dirección de obra]
 ---
+
+Gestionar a un subcontratista es, en el fondo, tener unas cuantas cartas buenas y jugarlas en su momento. Esas cartas se reúnen antes de firmar; si a mitad de obra mira su mano y está vacía, la partida la lleva el subcontratista.
 
 Acuerde alcance, medición y pago antes de empezar. Lleve aparte las obligaciones salariales y mantenga vías distintas para problemas de avance y disputas comerciales.
 
@@ -34,11 +36,11 @@ Cada decisión y cada pago debe apoyarse en una cláusula; están en la [secció
 
 Si el contrato y sus anexos ya dicen qué pasa con un retraso, una disputa de alcance, un paro o salarios impagados, las 2 partes siguen el mismo procedimiento.
 
-Cuanto más avanza la obra, más difícil es acabar el resto con otra cuadrilla. Por eso aval, retención, lista de documentos y terminación por un tercero se acuerdan antes de firmar, con porcentajes según el coste del trabajo restante.
+Cuanto más avanza la obra, más difícil es acabar el resto con otra cuadrilla. Por eso aval, retención, lista de documentos y terminación por un tercero se acuerdan antes de firmar, con porcentajes según el coste del trabajo restante. Pague al pintor todo el primer día y solo él sabrá cuándo acaba la última habitación. En la obra pasa lo mismo.
 
 ![Seguridad del contrato según avanza la obra, con y sin disposiciones escritas](/yazilar/taseron/guvence-egrisi-es.svg)
 
-El mismo orden protege al subcontratista: desde el principio se sabe qué documento libera, y cuándo, el pago del trabajo hecho, de los adicionales aprobados y de la revisión de precios.
+El mismo orden protege al subcontratista: desde el principio se sabe qué documento libera, y cuándo, el pago del trabajo hecho, de los adicionales aprobados y de la revisión de precios. Cuando las reglas son iguales para las 2 partes, nadie tiene que adivinar qué piensa la otra.
 
 ## 2. Definiciones
 
@@ -67,7 +69,7 @@ De los 3 casos siguientes nació este procedimiento. En los 3 **no había un pro
 
 ## 4. Selección
 
-Elija la oferta que puede **terminar** la obra, no la más barata. La fuerza financiera de un subcontratista es su capacidad de pagar a su gente, y se mide al elegir.
+Elija la oferta que puede **terminar** la obra, no la más barata. La fuerza financiera de un subcontratista es su capacidad de pagar a su gente, y se mide al elegir. Un subcontratista que solo puede pagar a su gente con su próxima certificación ha salido con la reserva encendida; si se queda tirado, usted va de copiloto.
 
 | Control | Documento / método | Señal de alarma |
 |---|---|---|
@@ -85,7 +87,7 @@ Cómo comprobar el precio está en el artículo sobre [análisis de precio unita
 
 ## 5. Cláusulas
 
-Al escribir el alcance, incluya las tareas auxiliares necesarias para acabar y enumere las exclusiones una a una.
+Al escribir el alcance, incluya las tareas auxiliares necesarias para acabar y enumere las exclusiones una a una. La frase «eso no me tocaba a mí» sale de las líneas que nadie escribió.
 
 | N.º | Cláusula | ¿Qué pregunta responde? |
 |---|---|---|
@@ -126,7 +128,7 @@ En la práctica solo reciben tarjeta los trabajadores de la lista de la Empresa 
 
 > **Cláusula de ejemplo:** El Subcontratista entrega un aval bancario incondicional y sin vencimiento del …% del precio del contrato. Además se retiene en efectivo el …% de cada pago. El …% de aval y retención se libera en la recepción provisional y el resto en la definitiva, cuando esté acreditado que cumplió todas sus obligaciones salariales, sociales y fiscales. Si incumple el contrato, la Empresa puede compensar pérdidas, penalizaciones y costes de ejecución sustitutoria con el aval y la retención.
 
-Regla de cálculo: aval y retención juntos no deben ser menores que el coste de que otra cuadrilla haga la última parte. Los porcentajes salen de analizar el coste restante del paquete.
+Regla de cálculo: aval y retención juntos no deben ser menores que el coste de que otra cuadrilla haga la última parte. Los porcentajes salen de analizar el coste restante del paquete. Dicho claramente: si lo que tiene retenido es poco, marcharse le sale barato al subcontratista. Si es suficiente, vuelve a la mesa.
 
 ### 5.5 Cuadrilla mínima
 
@@ -152,7 +154,7 @@ Según el Código de Obligaciones turco (art. 473/2), si está claro que la obra
 
 ### 5.8 Procedimiento de adicionales
 
-Un formulario escrito protege a las 2 partes. La regla: **sin formulario escrito no se encarga ni se paga ningún adicional.** Lleva descripción, cantidad, precio unitario (del cuadro de precios o de un nuevo análisis) y efecto en el plazo, y lo firman ambos. Cómo se fijan precios nuevos está en [trabajos adicionales y precios nuevos](/es/posts/variations-and-new-unit-rates).
+Un formulario escrito protege a las 2 partes. La regla: **sin formulario escrito no se encarga ni se paga ningún adicional.** Lleva descripción, cantidad, precio unitario (del cuadro de precios o de un nuevo análisis) y efecto en el plazo, y lo firman ambos. Cómo se fijan precios nuevos está en [trabajos adicionales y precios nuevos](/es/posts/variations-and-new-unit-rates). «Tú hazlo, luego lo arreglamos» es la frase más cara de la obra. Cuando llega ese luego, cada parte recuerda una cifra distinta.
 
 ### 5.9 Trabajo durante una disputa
 
@@ -166,7 +168,7 @@ Las causas se enumeran una a una: parar pese al aviso, estar de forma continua b
 
 ## 6. Movilización
 
-Antes de que el subcontratista entre en obra hay una reunión de inicio; su acta forma parte del contrato.
+Antes de que el subcontratista entre en obra hay una reunión de inicio; su acta forma parte del contrato. Es lo mismo que fotografiar los arañazos de la pared el día que entra en un piso alquilado.
 
 1. Se lee la matriz y el representante del subcontratista firma cada fila.
 2. Se recogen lista de personal, altas sociales, formación HSE y salud; las tarjetas se imprimen solo con esa lista.
@@ -219,7 +221,7 @@ Revise salarios y seguridad social en cada revisión mensual y un impago se ver�
 
 ## 8. Alerta temprana
 
-Las señales se puntúan en la revisión semanal; con 2 o más en rojo hay reunión a nivel de dirección de proyecto.
+Las señales se puntúan en la revisión semanal; con 2 o más en rojo hay reunión a nivel de dirección de proyecto. Un coche enciende un testigo antes de romper el motor. En un subcontratista, el testigo suelen ser las 2 o 3 personas que faltan en el recuento de la mañana.
 
 | Señal | Verde | Ámbar | Rojo |
 |---|---|---|---|
@@ -232,7 +234,7 @@ Las señales se puntúan en la revisión semanal; con 2 o más en rojo hay reuni
 | Encargado / representante | Estable | Cambió | No contesta, no está en obra |
 | NCR abiertas | Pocas, se cierran | Se acumulan | No se cierran, pasan a notificaciones |
 
-En rojo empieza el plan B: oferta y disponibilidad al día de los subcontratistas de reserva de ese paquete. En paquetes críticos, trabajar con 2 subcontratistas si se puede reduce la dependencia.
+En rojo empieza el plan B: oferta y disponibilidad al día de los subcontratistas de reserva de ese paquete. En paquetes críticos, trabajar con 2 subcontratistas si se puede reduce la dependencia. Es la rueda de repuesto: casi siempre está en el maletero, pero con el pinchazo ya es tarde para buscarla.
 
 ## 9. Escalones de aviso
 

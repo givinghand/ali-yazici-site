@@ -4,22 +4,22 @@ seo: "Control documental y revisiones de planos"
 description: "Siga respuestas a consultas, revisiones y lista de distribución con un ejemplo que retira 3 copias de un plano."
 answer: "Cuando se emite una revisión nueva pasan 2 cosas a la vez: el plano nuevo va a todos los de la lista de distribución y cada copia antigua se recoge y se marca como anulada. El registro sigue en columnas separadas la fecha de respuesta, la distribución y la retirada. La numeración y los códigos de revisión y estado se escriben al empezar la obra."
 date: 2026-09-04
-updated: 2026-12-22
+updated: 2026-12-26
 category: Dijital inşaat
 tags: [control documental, revisión, RFI, oficina técnica, calidad]
 ---
 
 3 copias de la revisión A fueron a la obra. 2 volvieron y la tercera la tiene la cuadrilla de encofrado. Puede que la revisión B esté aprobada, pero el plano antiguo aún se puede usar. Siga por separado la fecha de respuesta, la distribución y la retirada.
 
-Trabajar con un plano anulado puede obligar a rehacer. Al emitir la revisión nueva, siga cada copia, incluido el archivo antiguo de una tableta.
+Trabajar con un plano anulado puede obligar a rehacer. Al emitir la revisión nueva, siga cada copia, incluido el archivo antiguo de una tableta. Si se muda sin avisar, el cartero seguirá yendo a la dirección antigua. No es culpa del cartero.
 
 ## 1. Una numeración
 
-El número de cada documento debe incluir proyecto, disciplina, tipo, zona y número de orden, por ejemplo *PRJ-STR-DWG-B1-0102*. Fije la numeración por escrito al empezar; todos los proyectistas y subcontratistas usan el mismo sistema.
+El número de cada documento debe incluir proyecto, disciplina, tipo, zona y número de orden, por ejemplo *PRJ-STR-DWG-B1-0102*. Fije la numeración por escrito al empezar; todos los proyectistas y subcontratistas usan el mismo sistema. Todos hemos visto una carpeta con un archivo «final_final_definitivo». Un sistema de numeración es el remedio.
 
 ## 2. Revisión y estado
 
-El número de revisión (A, B, C o 00, 01, 02) y el **estado** del documento son cosas distintas. Códigos como «para información», «para aprobación» y «para construcción» deben ser claros. A la obra solo van planos *para construcción*.
+El número de revisión (A, B, C o 00, 01, 02) y el **estado** del documento son cosas distintas. Códigos como «para información», «para aprobación» y «para construcción» deben ser claros. A la obra solo van planos *para construcción*. La revisión dice de qué hornada es el pan; el estado, si ya se puede comer. La última hornada puede ser todavía masa cruda.
 
 ## 3. Registro de documentos
 
@@ -35,7 +35,7 @@ Las nubes de revisión y la descripción breve de la tabla deben mostrar de un v
 
 ## 6. Consultas técnicas
 
-Las consultas de obra (RFI) se registran con número, fecha y plazo de respuesta. Si la respuesta cambia el proyecto, debe vincularse a la revisión. La lista de consultas sin responder debe estar siempre en la reunión semanal.
+Las consultas de obra (RFI) se registran con número, fecha y plazo de respuesta. Si la respuesta cambia el proyecto, debe vincularse a la revisión. La lista de consultas sin responder debe estar siempre en la reunión semanal. «Pero si ya se lo preguntamos» no deja rastro. Una RFI numerada, sí.
 
 ### Un plano de A a B
 

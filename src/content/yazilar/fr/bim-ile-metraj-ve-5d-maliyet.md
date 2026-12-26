@@ -4,12 +4,12 @@ seo: "Métré BIM et coût 5D"
 description: "Comparez le volume de béton de la maquette au plan et à la règle de métré du contrat. Reliez les codes de poste au coût 5D."
 answer: "Les quantités de la maquette demandent en général un ajustement avant d’entrer dans une situation de travaux. La règle de métré définie dans la maquette peut différer du contrat ; croisements poutre-dalle, déductions d’ouvertures et chutes se vérifient à part. Relier le planning à la maquette donne la 4D, relier le coût donne la 5D. Comparez d’abord maquette et plan sur un étage ; avancez une fois l’écart expliqué."
 date: 2026-09-25
-updated: 2026-12-22
+updated: 2026-12-26
 category: Dijital inşaat
 tags: [BIM, 5D, métré, coût, construction numérique]
 ---
 
-Avant de payer sur des quantités de maquette, vérifiez les règles de métré du contrat. Là où une poutre rencontre une dalle, le même béton peut être compté 2 fois. Prenez d’abord un étage et comparez le volume de la maquette au plan. Quand vous savez expliquer l’écart, appliquez le calcul aux autres étages.
+Avant de payer sur des quantités de maquette, vérifiez les règles de métré du contrat. Là où une poutre rencontre une dalle, le même béton peut être compté 2 fois. Prenez d’abord un étage et comparez le volume de la maquette au plan. Quand vous savez expliquer l’écart, appliquez le calcul aux autres étages. Pensez à l’invité de mariage inscrit sur la liste de la mariée et sur celle du marié : une personne vient, vous avez payé 2 assiettes.
 
 Le BIM (Building Information Modelling) réunit une maquette en 3 dimensions et des données de quantité, de matériau et d’emplacement. Relier le planning donne la **4D** ; relier le coût donne la **5D**.
 
@@ -25,6 +25,8 @@ Le BIM (Building Information Modelling) réunit une maquette en 3 dimensions et 
 2. **Le niveau de détail peut être insuffisant.** La maquette de projet ne contient pas toujours armatures, ancrages ou petits détails. Décidez au départ quel poste se mesure dans la maquette et lequel de façon classique.
 3. **Les erreurs de modélisation passent dans les quantités.** Éléments superposés, mauvais matériaux ou murs modélisés 2 fois changent le total. La détection de conflits fait aussi partie du contrôle des quantités.
 
+La maquette est un stagiaire obéissant qui ne pose jamais de questions. Dessinez une erreur, elle la mesurera avec le même sérieux.
+
 ## Une dalle, 2 révisions
 
 La dalle de l’exemple mesure 12,00 × 8,00 m. En révision A, elle fait 15 cm d’épaisseur. En révision B, elle passe à 18 cm et une trémie de 2,00 × 1,50 m est ouverte. La trémie figure dans la maquette d’architecture mais n’a pas été découpée dans la dalle de la maquette structure.
@@ -38,11 +40,11 @@ La dalle de l’exemple mesure 12,00 × 8,00 m. En révision A, elle fait 15 cm 
 | Coffrage sous-face (m²) | 96,00 | 96,00 | 96,00 | 93,00 | +3,00 |
 | Coffrage des bords de trémie (m²) | 0,00 | 0,00 | 0,00 | 1,26 | −1,26 |
 
-En révision A, maquette et mesure manuelle concordent ; l’erreur n’apparaît qu’en B. Le béton est surévalué de 3 % et le coffrage des bords manque entièrement. Si l’étage se répète 12 fois, l’écart est de 6,48 m³ de béton. La comparaison se fait donc **poste par poste et à chaque révision**, pas sur le total. Utilisez la [feuille de métré](/sablonlar/metraj-cetveli-sablonu.xlsx) pour la mesure manuelle et l’[outil de gros œuvre](/fr/tools/structural-frame-cost) pour voir si les ratios béton et coffrage sont raisonnables.
+En révision A, maquette et mesure manuelle concordent ; l’erreur n’apparaît qu’en B. Le béton est surévalué de 3 % et le coffrage des bords manque entièrement. Si l’étage se répète 12 fois, l’écart est de 6,48 m³ de béton. La comparaison se fait donc **poste par poste et à chaque révision**, pas sur le total. Utilisez la [feuille de métré](/sablonlar/metraj-cetveli-sablonu.xlsx) pour la mesure manuelle et l’[outil de gros œuvre](/fr/tools/structural-frame-cost) pour voir si les ratios béton et coffrage sont raisonnables. Dans un total, les erreurs se cachent l’une derrière l’autre : une en trop, une en moins, et la somme a l’air innocente.
 
 ## Classification
 
-Pour relier les éléments de la maquette à la liste des postes, il faut une **classification** commune. Si chaque élément porte un code de poste ou de coût, la quantité de la maquette se multiplie par le [prix unitaire](/fr/posts/how-to-do-unit-rate-analysis) du poste. Comparez d’abord les unités : si le poste est au m² et que la maquette compte en m³, le résultat n’a pas de sens.
+Pour relier les éléments de la maquette à la liste des postes, il faut une **classification** commune. Si chaque élément porte un code de poste ou de coût, la quantité de la maquette se multiplie par le [prix unitaire](/fr/posts/how-to-do-unit-rate-analysis) du poste. Comparez d’abord les unités : si le poste est au m² et que la maquette compte en m³, le résultat n’a pas de sens. Ce code joue le rôle du code-barres au magasin : s’il est faux, la caisse affiche un téléviseur au lieu de tomates.
 
 ## 4D et 5D
 

@@ -4,11 +4,12 @@ seo: "¿Qué es un AS/RS de bandejas? Piezas variadas"
 description: "Piezas de distinto tamaño en bandejas de una sola medida, y la bandeja va al operario. Medidas, supuestos y diferencias de un AS/RS de bandejas en 3D."
 answer: "En un AS/RS de bandejas la unidad de carga es una bandeja metálica con piezas, cajas o moldes de distinto tamaño. El transelevador mueve la bandeja entera y la lleva al puesto de trabajo. Como la medida de la bandeja es fija, la estantería y la máquina siguen siendo estándar aunque cambien los productos que lleva encima."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, almacén de bandejas, almacén, recambios, estanterías]
 ---
 
-Un perfil de 2 m, un motor pequeño al lado y una caja de tornillos abierta. Nada de eso va bien en un palé ni en una cubeta. El almacén de bandejas lo resuelve normalizando la superficie que hay debajo de la carga, no la carga.
+Un perfil de 2 m, un motor pequeño al lado y una caja de tornillos abierta. Nada de eso va bien en un palé ni en una cubeta. El almacén de bandejas lo resuelve normalizando la superficie que hay debajo de la carga, no la carga. El panadero hace lo mismo: bollos, cruasanes y galletas tienen cada uno su forma, pero entran al horno en la misma bandeja.
 
 ## Cómo funciona
 
@@ -16,7 +17,7 @@ Un perfil de 2 m, un motor pequeño al lado y una caja de tornillos abierta. Nad
 
 La bandeja se apoya en sus bordes. La máquina tira de ella, la carga y la deja en el puesto de cabecera. El operario coge la pieza y la bandeja vuelve. Con 2 puestos, la máquina prepara la bandeja siguiente mientras el operario trabaja en el otro.
 
-El software puede guardar en qué bandeja está la pieza y también en qué parte de la bandeja. Si una bandeja lleva varios productos, ese dato es imprescindible.
+El software puede guardar en qué bandeja está la pieza y también en qué parte de la bandeja. Si una bandeja lleva varios productos, ese dato es imprescindible. «Las tijeras están en la cocina» y «las tijeras están a la izquierda en el cajón de arriba»: con prisa, la diferencia se nota.
 
 ## Medidas del módulo
 
@@ -26,6 +27,8 @@ El software puede guardar en qué bandeja está la pieza y también en qué part
 - **Paso entre niveles:** depende del producto más alto de la bandeja. Ajustar todos los niveles al más alto desperdicia espacio; es mejor separar los productos en 2 o 3 grupos de altura y ajustar los niveles a ellos.
 - **Ancho de pasillo:** fondo de la bandeja más la holgura de la máquina.
 - **Capacidad de carga:** suma de bandeja, productos y posible reparto desigual. Una carga descentrada fuerza la máquina.
+
+Abrir todos los niveles para la pieza más alta es hacer un armario con todos los huecos a la altura de un abrigo. Los jerséis acaban ocupando lo mismo que los abrigos.
 
 ## Nuestros supuestos
 
@@ -39,7 +42,7 @@ El módulo supuesto vale para una bandeja pequeña o 2 cajas juntas. Con una ban
 
 <div data-gorsel="asrs-ornek-tepsi"></div>
 
-Compare la **superficie útil de bandeja** en vez del número de ubicaciones. Una bandeja grande medio vacía guarda menos que una cubeta pequeña llena.
+Compare la **superficie útil de bandeja** en vez del número de ubicaciones. Una bandeja grande medio vacía guarda menos que una cubeta pequeña llena. Es como llevar una sola camisa en el fondo de una maleta enorme: se cuenta la maleta, no la camisa.
 
 ## Frente a otros tipos
 

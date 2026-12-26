@@ -4,12 +4,12 @@ seo: "Der kritische Weg im Bauzeitenplan"
 description: "Berechnen Sie den Puffer in einem Geschossplan von 15 Tagen und sehen Sie, wie Verzug bei Schalung und Technik den Endtermin verschiebt."
 answer: "Ein Verzug, der kürzer ist als der Puffer eines Vorgangs, verschiebt den Endtermin nicht, solange alles andere gleich bleibt. Im Beispiel hat das Vorbereiten der Durchführungen 4 Tage Puffer; 2 Tage Verzug lassen das Ende bei Tag 15. Die Schalung liegt auf dem kritischen Weg, derselbe Verzug schiebt das Ende auf Tag 17. Der kritische Weg ist die Kette der Vorgänge mit Gesamtpuffer null."
 date: 2026-05-15
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [Bauzeitenplan, kritischer Weg, CPM, Primavera, Terminplanung]
 ---
 
-Im Beispiel dauert das Geschoss 15 Tage, und die Durchführungen der Haustechnik haben 4 Tage Puffer. Bleibt alles andere gleich, ändern 2 Tage Verzug dort nichts am Endtermin. Trifft derselbe Verzug einen kritischen Vorgang, sieht es anders aus: Ist die Schalung 2 Tage zu spät, endet das Geschoss an Tag 17.
+Im Beispiel dauert das Geschoss 15 Tage, und die Durchführungen der Haustechnik haben 4 Tage Puffer. Bleibt alles andere gleich, ändern 2 Tage Verzug dort nichts am Endtermin. Trifft derselbe Verzug einen kritischen Vorgang, sieht es anders aus: Ist die Schalung 2 Tage zu spät, endet das Geschoss an Tag 17. Dieselbe Rechnung machen Sie jeden Morgen: Dauert der Kaffee 5 Minuten länger, trinken Sie ihn unterwegs. Verpassen Sie den Bus um 5 Minuten, verschiebt sich der Tag.
 
 Der Plan zeigt, welche Vorgänge sich verschieben dürfen, ohne die Fertigstellung zu verzögern, sofern [Logik und Kalender aktuell sind](https://www.gao.gov/assets/d1689G.pdf).
 
@@ -19,7 +19,7 @@ Zuerst wird die Arbeit in handhabbare Teile gegliedert: Block → Geschoss → G
 
 ## 2. Abhängigkeiten
 
-Für jeden Vorgang werden Vorgänger und Nachfolger festgelegt. Die meisten Beziehungen sind „Ende-Anfang“ (kein Beton vor fertiger Schalung), aber für einen realistischen Plan braucht es auch „Anfang-Anfang“ und Zeitabstände: Während der Rohbau oben wächst, können darunter die Wände beginnen. Ein Vorgang ohne Vorgänger oder Nachfolger (außer Anfang und Ende des Plans) ist ein Warnzeichen.
+Für jeden Vorgang werden Vorgänger und Nachfolger festgelegt. Die meisten Beziehungen sind „Ende-Anfang“ (kein Beton vor fertiger Schalung), aber für einen realistischen Plan braucht es auch „Anfang-Anfang“ und Zeitabstände: Während der Rohbau oben wächst, können darunter die Wände beginnen. Ein Vorgang ohne Vorgänger oder Nachfolger (außer Anfang und Ende des Plans) ist ein Warnzeichen. Erst die Socken, dann die Schuhe. Die Krawatte geht davor oder danach; der Planer ist derjenige, der diesen Unterschied aufschreibt.
 
 ## 3. Dauer schätzen
 
@@ -27,7 +27,7 @@ Dauer = Menge ÷ (Zahl der Kolonnen × Leistung der Kolonne). Hier kommen die Le
 
 ## 4. Der kritische Weg
 
-Der kritische Weg ist die Kette der Vorgänge vom Anfang bis zum Ende **mit Gesamtpuffer null**. Ohne feste Termine oder abweichende Kalender schiebt jeder Tag Verzug auf dieser Kette das Ende um einen Tag. In der Praxis beobachtet man auch „fast kritische“ Vorgänge mit wenigen Tagen Puffer; eine kleine Störung macht sie kritisch.
+Der kritische Weg ist die Kette der Vorgänge vom Anfang bis zum Ende **mit Gesamtpuffer null**. Ohne feste Termine oder abweichende Kalender schiebt jeder Tag Verzug auf dieser Kette das Ende um einen Tag. In der Praxis beobachtet man auch „fast kritische“ Vorgänge mit wenigen Tagen Puffer; eine kleine Störung macht sie kritisch. Beim Abendessen warten alle auf den Braten, auf den Salat wartet niemand. Der kritische Weg ist der Braten.
 
 ### Beispiel mit 6 Vorgängen
 
@@ -52,7 +52,7 @@ Tragen Sie die Vorgänge auf A–B–C–E–F mit Personalzahlen in die **[Vorl
 
 ## 5. Ressourcenausgleich
 
-Ein Plan, der nach seinen Abhängigkeiten stimmt, lässt sich nicht ausführen, wenn er in derselben Woche 3 Schalungskolonnen verlangt. Erst mit begrenzten Ressourcen wie Kolonnen und Kranen zeigt sich die realistische Dauer. Bei Hochhäusern ist der Turmdrehkran oft der eigentliche Engpass.
+Ein Plan, der nach seinen Abhängigkeiten stimmt, lässt sich nicht ausführen, wenn er in derselben Woche 3 Schalungskolonnen verlangt. Erst mit begrenzten Ressourcen wie Kolonnen und Kranen zeigt sich die realistische Dauer. Bei Hochhäusern ist der Turmdrehkran oft der eigentliche Engpass. Auf 4 Herdplatten kochen keine 6 Töpfe gleichzeitig, egal was im Kochbuch steht.
 
 2 Beispiele mit denselben 6 Vorgängen. Im ersten ist die Technikkolonne bis Tag 5 in einem anderen Geschoss, im zweiten kommt die Schalungskolonne 2 Tage später:
 
@@ -63,7 +63,7 @@ Ein Plan, der nach seinen Abhängigkeiten stimmt, lässt sich nicht ausführen, 
 
 ## 6. Basisplan und Fortschreibung
 
-Der freigegebene Plan wird als **Basisplan** eingefroren. Danach trägt man jede Woche oder jeden Monat tatsächliche Anfangs- und Endtermine und Restdauern ein. Der Vergleich von Basisplan und aktuellem Plan zeigt, wo der Verzug begann, und wird Anträgen auf Bauzeitverlängerung beigelegt.
+Der freigegebene Plan wird als **Basisplan** eingefroren. Danach trägt man jede Woche oder jeden Monat tatsächliche Anfangs- und Endtermine und Restdauern ein. Der Vergleich von Basisplan und aktuellem Plan zeigt, wo der Verzug begann, und wird Anträgen auf Bauzeitverlängerung beigelegt. Wer sein Gewicht am ersten Diättag nicht notiert, weiß nach 2 Monaten nicht, wie viel er abgenommen hat.
 
 ## Häufige Fehler
 

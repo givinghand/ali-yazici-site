@@ -4,13 +4,14 @@ seo: "Şantiye envanter takibi: çelik ve AS/RS malzemesi"
 description: "Üretilecek, sahaya gelen ve taşerona teslim edilen miktarı aynı kod listesinde izleyin. Kontrol noktaları, sözleşme maddeleri ve sevkiyat hesabı."
 answer: "Her ürün kodu için 3 miktar izlenir: üretilecek toplam, sahaya gelen ve çelik montaj ekibine teslim edilen. Aradaki farklar malzemenin fabrikada, depoda ya da taşeronda olduğunu gösterir. Taşeronun envanter sorumlusu her gün ana yükleniciye rapor verir, haftalık ortak sayım kaydı doğrular. Yeni sevkiyatın tarihi, sahadaki malzemenin kaç gün yeteceğinden hesaplanır."
 date: 2026-12-24
+updated: 2026-12-26
 category: Saha notları
 tags: [envanter, malzeme-takibi, sevkiyat, taşeron, çelik-montaj, otomatik-depo]
 ---
 
 Sahada 11.400 kiriş var, ekip yine de duruyor. Çünkü beklediği parça kiriş değil, deprem çaprazı.
 
-Çelik işlerinde ürün çeşidi çoktur: 15 çeşit cıvata, somun, kiriş, ayak, deprem kolonu, çapraz, sigma profil. Toplam tonaja bakarak hangisinin biteceğini göremezsiniz. Aşağıdaki düzen her ürünü kod bazında, fabrikadan montajın bittiği yere kadar izler. Örnekteki kodlar ve sayılar temsilîdir.
+Çelik işlerinde ürün çeşidi çoktur: 15 çeşit cıvata, somun, kiriş, ayak, deprem kolonu, çapraz, sigma profil. Toplam tonaja bakarak hangisinin biteceğini göremezsiniz. Aşağıdaki düzen her ürünü kod bazında, fabrikadan montajın bittiği yere kadar izler. Örnekteki kodlar ve sayılar temsilîdir. Mutfakta 5 kilo un, 30 yumurta olması kek yapabileceğiniz anlamına gelmez; kabartma tozu yoksa fırını yakmanın faydası yok.
 
 ## 3 miktar, 3 fark
 
@@ -56,7 +57,7 @@ Aynı tablonun farkları malzemenin nerede olduğunu verir:
 | CV-16 | 29.790 | 21.000 | 9.000 |
 | SM-16 | 35.790 | 15.000 | 9.000 |
 
-Bu sayılar kayıttan çıkar. Depoda gerçekten 2.700 kiriş olup olmadığını yalnızca sayım gösterir.
+Bu sayılar kayıttan çıkar. Depoda gerçekten 2.700 kiriş olup olmadığını yalnızca sayım gösterir. Buzdolabı listesinde süt yazıyor olabilir. Sütün olup olmadığını kapağı açınca öğrenirsiniz.
 
 ## Ürün kod listesi
 
@@ -108,7 +109,7 @@ Aşağıdaki durumlardan biri görünürse kayıt aynı gün düzeltilir:
 
 Planda yalnızca 4. sayıyı kullanın. Kaplamadan dönmemiş parça gelecek hafta sahada olmayabilir. Kritik ürünlerde fabrikaya gidip hazır paketleri sayın ve paket etiketlerini listeyle karşılaştırın.
 
-Sevkiyatı tonaja göre değil **modül sırasına göre** isteyin. Üreticinin işine tek çeşit ürünle dolu bir kamyon gelir, sahanın işine ise bir bölgeyi tamamlayan karışık yük. Paketleme listesinde her kolinin modül ya da bölge kodu yazmalıdır.
+Sevkiyatı tonaja göre değil **modül sırasına göre** isteyin. Üreticinin işine tek çeşit ürünle dolu bir kamyon gelir, sahanın işine ise bir bölgeyi tamamlayan karışık yük. Paketleme listesinde her kolinin modül ya da bölge kodu yazmalıdır. Kargocu kutuları boyuna göre dizer, siz odasına göre açmak istersiniz; kimin rahat edeceğini sipariş verirken siz söylersiniz.
 
 ## Envanter sorumlusu şartı
 
@@ -123,7 +124,7 @@ Taşeron, sözleşmeyle bir envanter sorumlusu görevlendirmeyi kabul etmelidir.
 
 **Her hafta:** Ortak sayıma katılır ve önümüzdeki 2 haftanın malzeme talebini hazırlar.
 
-Bu kişi taşeronun çalışanıdır, bu yüzden tek kontrol o olamaz. Depo kaydını ana yüklenici kendisi tutar, 2 kayıt her hafta karşılaştırılır. Ücret, izin ve çalışma talimatı da taşeronda kalır. Ana yüklenici rapor ister, personeli yönetmez; bu sınırı sözleşmede hukuk birimiyle birlikte yazın.
+Bu kişi taşeronun çalışanıdır, bu yüzden tek kontrol o olamaz. Depo kaydını ana yüklenici kendisi tutar, 2 kayıt her hafta karşılaştırılır. Ücret, izin ve çalışma talimatı da taşeronda kalır. Ana yüklenici rapor ister, personeli yönetmez; bu sınırı sözleşmede hukuk birimiyle birlikte yazın. Kasayı da tutan, kasayı da sayan aynı kişi olmasın; bu, kimseye güvenmemek değil, 2 tarafı da şüpheden korumaktır.
 
 ## Sözleşme maddeleri
 
@@ -195,7 +196,7 @@ Sahadaki malzemenin kaç modüle yettiğini bulmak için montajı yapılmamış 
 
 <div data-gorsel="envanter"></div>
 
-Sahada 100 modüllük ayak ve cıvata var, ama yalnızca **36 modül** tamamlanabilir. Sınırı en az bulunan ürün koyar. Haftalık toplantıda tonaj yerine bu sayıyı konuşun.
+Sahada 100 modüllük ayak ve cıvata var, ama yalnızca **36 modül** tamamlanabilir. Sınırı en az bulunan ürün koyar. Haftalık toplantıda tonaj yerine bu sayıyı konuşun. 10 kişilik sofrada 10 tabak, 10 bardak ve 4 çatal varsa o sofrada 4 kişi yemek yer.
 
 ## Sevkiyat çağrısı
 
@@ -211,7 +212,7 @@ Ekip günde 4 modülün çelik montajını yapıyor. Yettiği modül sayısını
 | SM-16 | 20 | 5 + 2 | 13 | İzleyin |
 | CV-16 | 25 | 5 + 2 | 18 | İzleyin |
 
-Çaprazda malzeme 9 gün yetiyor, yenisi 10 günde geliyor. Bugün çağrılsa bile ekip bir gün bekler. Bir günlük iş 20 çaprazdır; bu kadarlık küçük bir partiyi öne almak, vinci ve ekibi bekletmekten çoğu zaman ucuzdur. Beklemenin tutarını [vinç beklemesi ve ekip](/yazilar/vinc-beklemesi-ve-ekip) yazısındaki gibi hesaplayabilirsiniz.
+Çaprazda malzeme 9 gün yetiyor, yenisi 10 günde geliyor. Bugün çağrılsa bile ekip bir gün bekler. Bir günlük iş 20 çaprazdır; bu kadarlık küçük bir partiyi öne almak, vinci ve ekibi bekletmekten çoğu zaman ucuzdur. Beklemenin tutarını [vinç beklemesi ve ekip](/yazilar/vinc-beklemesi-ve-ekip) yazısındaki gibi hesaplayabilirsiniz. Tüp bittikten sonra sipariş verirseniz yemek yarım kalır; tüpün hafiflediğini fark ettiğiniz gün aramanız gerekir.
 
 Günlük hızı son 2 haftanın gerçekleşen ortalamasından alın. Hız artarsa bütün tarihler öne gelir.
 

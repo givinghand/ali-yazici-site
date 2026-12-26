@@ -4,18 +4,18 @@ seo: "Checkliste vor dem Betonieren"
 description: "Prüfen Sie Schalung, Bewehrung, Durchführungen und Betonlieferung vor dem Betonieren. Offene Punkte und Freigaben stehen im Formular."
 answer: "Prüfen Sie vor dem Betonieren Maße, Höhen und Standfestigkeit der Schalung, Durchmesser, Anzahl, Abstand und Übergreifung der Bewehrung, Betondeckung, Einbauteile und Anker, Sauberkeit, Betongüte, Menge und Lieferung, Pumpe, Rüttler und Kolonne, Wetter und Nachbehandlung. Halten Sie zu jeder Prüfung Bereich, aktuelle Zeichnung und Behebung von Mängeln fest. Über den Beginn entscheidet die im Projekt befugte Person; die Statuszelle im Formular ist keine Freigabe."
 date: 2026-03-31
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [Qualität, Beton, Stahlbeton, Checkliste, Bauleitung]
 ---
 
 Prüfen Sie Bewehrung und Einbauteile, solange sie vor dem Betonieren noch sichtbar sind. Die Pumpe ist da, eine Durchführung ist noch offen: Wer entscheidet? Ein Häkchen reicht nicht: Halten Sie den geprüften Bereich, die aktuelle Zeichnung und die Behebung des Mangels fest.
 
-Wie ein nach dem Betonieren gefundener Mangel behoben wird, entscheidet das befugte Fachteam; die Reihenfolge unten soll ihn vorher finden.
+Wie ein nach dem Betonieren gefundener Mangel behoben wird, entscheidet das befugte Fachteam; die Reihenfolge unten soll ihn vorher finden. Beton wartet nicht und verzeiht nichts. Ist er eingebaut, gibt es keine Taste für „Moment, das ändern wir noch schnell“.
 
 ## Wozu eine Liste?
 
-Am Betoniertag ist die Pumpe da, die Fahrmischer sind unterwegs; schnell fehlt ein Punkt. Eine schriftliche Liste führt die Prüfung immer in derselben Reihenfolge durch, egal wer sie macht, und stützt die Freigabe.
+Am Betoniertag ist die Pumpe da, die Fahrmischer sind unterwegs; schnell fehlt ein Punkt. Eine schriftliche Liste führt die Prüfung immer in derselben Reihenfolge durch, egal wer sie macht, und stützt die Freigabe. Auch Piloten können den Start auswendig und lesen trotzdem jedes Mal die Liste. Es fehlt nicht am Wissen, es ist die Hektik.
 
 <div data-gorsel="kontrol-ac"></div>
 
@@ -42,6 +42,8 @@ Am Betoniertag ist die Pumpe da, die Fahrmischer sind unterwegs; schnell fehlt e
 - Passen die Abstandhalter zur geforderten Deckung?
 - Liegen sie dicht genug, besonders unter der unteren Deckenbewehrung?
 - Hält die obere Bewehrung auf Unterstützungen ihre Höhe?
+
+Die Betondeckung ist der Regenmantel der Bewehrung. Ist sie zu dünn, rostet der Stahl, und der Rost sprengt den Beton von innen.
 
 ## 4. Einbauteile
 
@@ -74,6 +76,8 @@ Am Betoniertag ist die Pumpe da, die Fahrmischer sind unterwegs; schnell fehlt e
 - Ist zur Betonierzeit Regen, große Hitze, Kälte oder starker Wind zu erwarten?
 - Ist bei Hitze das Feuchthalten, bei Kälte Abdecken und Heizen vorbereitet?
 - Sind Dauer der Nachbehandlung und zuständige Person festgelegt?
+
+Frischer Beton ist wie ein Neugeborenes: Die Pflege der ersten Tage entscheidet über die Gesundheit der nächsten Jahre. Nachbehandeln heißt schlicht, ihn nicht austrocknen zu lassen.
 
 ## 9. Proben und Aufzeichnung
 

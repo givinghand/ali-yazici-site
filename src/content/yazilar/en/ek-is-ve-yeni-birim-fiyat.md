@@ -4,14 +4,14 @@ seo: "Variations and new unit rates"
 description: "Record the scope, quantity and time impact of a variation request. Prepare the new unit rate proposal with its supporting documents."
 answer: "First check whether the request falls under an existing contract item. If not, record the written instruction, measurements, photos and affected drawings, and propose a new unit rate by the method set in the contract or the applicable legislation. Track cost and time impact separately; the amount enters a payment after the rate is approved."
 date: 2026-07-10
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [additional-work, new-unit-rate, contract, progress-payment, technical-office]
 ---
 
 When the client asks for new work, open the item description in the contract first. Record whether the request falls under an existing item, the date of the instruction and the quantity. Track the cost and time impact separately.
 
-A design revision, a new request from the client or unexpected ground conditions may change the scope of work. Below is the path such work takes from identification to payment.
+A design revision, a new request from the client or unexpected ground conditions may change the scope of work. Below is the path such work takes from identification to payment. It is like ordering something that is not on the menu: the cook will make it, but ask the price before it reaches the table.
 
 | Step | Document needed | Effect on time |
 |---|---|---|
@@ -26,7 +26,7 @@ The first step is to check whether the work is covered by one of the existing it
 
 ## 2. Recording
 
-Work outside the contract should start on the instruction of the authority or employer and **in writing**. The date of the instruction, its scope, the affected drawings and photographs should be recorded. Without a written instruction, the scope and price have to be proved afterwards.
+Work outside the contract should start on the instruction of the authority or employer and **in writing**. The date of the instruction, its scope, the affected drawings and photographs should be recorded. Without a written instruction, the scope and price have to be proved afterwards. “Go ahead and start” said over the phone leaves no record; 6 months later you will be the only one who remembers the call.
 
 ## 3. Setting the rate
 
@@ -60,6 +60,8 @@ The amount is 120 × 850 = **TRY 102,000**. From here there are 2 separate appro
 - **Approval to start:** the client's written instruction. It states the date, route and quantity; it does not fix the price.
 - **Approval of the rate:** written acceptance of TRY 850/m. Until it arrives the amount does not enter a payment, even if the work is done.
 
+One says “yes, do it”; the other says “yes, do it for this price”. Getting the first yes does not put the second in your pocket.
+
 In the variation log the TRY 102,000 stays on the "pending" line until the rate is approved, then moves to "approved, not yet in payment" and finally to the last line once paid. If payment is months away, have the approval letter say whether the [price escalation](/en/posts/price-escalation-calculation-turkish-public-works) clause applies to the new rate: if the rate was built with today's prices, the base month changes. The [escalation tool](/en/tools/price-escalation) can be used for a check.
 
 ## 5. Effect on time
@@ -68,7 +70,7 @@ Which activity does the variation affect, and by how many days? Show it on the c
 
 ## 6. Tracking table
 
-The technical office should keep a one-line tracking table for each additional work item: instruction date, status (in preparation, submitted, approved, rejected), amount, effect on time and the month it entered the payment. The same table goes into the [final account](/en/posts/final-account-and-acceptance) file at the end of the project.
+The technical office should keep a one-line tracking table for each additional work item: instruction date, status (in preparation, submitted, approved, rejected), amount, effect on time and the month it entered the payment. The same table goes into the [final account](/en/posts/final-account-and-acceptance) file at the end of the project. People smile at the shopkeeper’s old tab book, yet the shopkeeper always knows who owes what.
 
 To track when an approved amount reaches the bank, use the table in [from approved payment to cash](/en/posts/approved-payment-to-cash).
 

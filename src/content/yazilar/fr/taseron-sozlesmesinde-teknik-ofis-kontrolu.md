@@ -4,14 +4,14 @@ seo: "8 contrôles du contrat de sous-traitance"
 description: "8 contrôles sur les unités, le périmètre, l’évolution des prix et les délais de notification avant de signer un contrat de sous-traitance."
 answer: "Vérifiez 8 clauses avant de signer : périmètre et limites, bordereau de prix, règle de métré, retenues et retenue de garantie, conditions de paiement, évolution des prix, planning et délais de notification, qualité. Quand le périmètre, l’unité et la pièce de chaque poste sont écrits côte à côte, les écarts litigieux apparaissent avant la signature."
 date: 2026-07-31
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [sous-traitant, contrat, bureau technique, situation de travaux, achats]
 ---
 
 Prenez un poste au m³ dans le contrat principal et au m² dans l’offre du sous-traitant. Si l’épaisseur change, qui paie ? Avant de signer, faites vérifier par l’équipe de chantier les limites, les quantités et les règles de métré, et écrivez côte à côte le périmètre, la règle de métré et la pièce justificative de chaque poste.
 
-Les 8 contrôles ci-dessous font ressortir les écarts de métré et de périmètre qui finiraient en litige.
+Les 8 contrôles ci-dessous font ressortir les écarts de métré et de périmètre qui finiraient en litige. Bref, la négociation se fait à la table. Sur le chantier, le travail inachevé est à vous et le temps est à lui : vous n’en sortirez pas gagnant.
 
 | Contrôle | Clause type | Risque | Pièce à demander |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Une déduction est un coût du mois et ne revient pas. La retenue de garantie es
 
 ## 1. Périmètre et limites
 
-Ce que le sous-traitant **ne** fera **pas** doit être écrit aussi clairement que ce qu’il fera. Qui fournit l’échafaudage, qui transporte et distribue les matériaux aux étages, qui s’occupe des déchets et du nettoyage ? Listez les points où 2 sous-traitants se rencontrent (par exemple gros œuvre et second œuvre) sur des lignes propres de la matrice.
+Ce que le sous-traitant **ne** fera **pas** doit être écrit aussi clairement que ce qu’il fera. Qui fournit l’échafaudage, qui transporte et distribue les matériaux aux étages, qui s’occupe des déchets et du nettoyage ? Listez les points où 2 sous-traitants se rencontrent (par exemple gros œuvre et second œuvre) sur des lignes propres de la matrice. Si vous commandez un déménagement sans préciser qui monte le réfrigérateur au 4e étage, vous passerez la soirée sur le trottoir avec le réfrigérateur.
 
 Pour les 3 moyens partagés qui causent le plus de discussions, cette matrice peut être annexée au contrat. L’exemple montre la limite entre un sous-traitant de coffrage et l’entreprise générale :
 
@@ -49,15 +49,15 @@ Avec plusieurs offres, alignez d’abord le périmètre avant de comparer les pr
 
 ## 3. Règle de métré
 
-Quelle règle suivent les quantités ? Les déductions d’ouvertures, les pertes et les unités (m², m³, tonnes, pièces) sont-elles celles du contrat principal ? Si le contrat principal paie au m³ et le sous-traitant est payé au m² sans règle de conversion, les coûts se comparent mal. Écrivez l’épaisseur et la tolérance acceptée sur la même ligne.
+Quelle règle suivent les quantités ? Les déductions d’ouvertures, les pertes et les unités (m², m³, tonnes, pièces) sont-elles celles du contrat principal ? Si le contrat principal paie au m³ et le sous-traitant est payé au m² sans règle de conversion, les coûts se comparent mal. Écrivez l’épaisseur et la tolérance acceptée sur la même ligne. Si vous achetez le tissu au mètre et vendez des chemises à la pièce, sans savoir combien il en faut par chemise vous ignorez si vous gagnez ou perdez.
 
 ## 4. Déductions et retenue
 
-Taux de retenue et conditions de libération, avance et mode de remboursement, déductions de frais partagés (électricité, eau, repas, logement), retenues fiscales et sociales doivent figurer clairement. Saisir ce tableau une fois dans le modèle de paiement à la signature évite de répéter la même erreur chaque mois.
+Taux de retenue et conditions de libération, avance et mode de remboursement, déductions de frais partagés (électricité, eau, repas, logement), retenues fiscales et sociales doivent figurer clairement. Saisir ce tableau une fois dans le modèle de paiement à la signature évite de répéter la même erreur chaque mois. La retenue de garantie, c’est la caution d’un logement : on la récupère si on le rend en bon état ; une vitre cassée est payée dessus.
 
 ## 5. Conditions de paiement
 
-Le délai de paiement du sous-traitant se regarde avec le délai d’encaissement du contrat principal. Payer le sous-traitant avant d’être payé crée un trou dans la [trésorerie](/fr/posts/cash-flow-and-s-curve).
+Le délai de paiement du sous-traitant se regarde avec le délai d’encaissement du contrat principal. Payer le sous-traitant avant d’être payé crée un trou dans la [trésorerie](/fr/posts/cash-flow-and-s-curve). Si votre salaire tombe le 15 et le loyer part le 1er, le souci n’est pas votre revenu, ce sont les 14 jours entre les deux.
 
 ## 6. Évolution des prix
 
@@ -67,7 +67,7 @@ Les 2 types de formule sont côte à côte dans [l’article sur la révision de
 
 ## 7. Planning et retard
 
-Le planning du sous-traitant doit suivre le planning principal ; dates intermédiaires et pénalités de retard doivent être écrites clairement. Définissez les obligations de relevé (rapport journalier, feuilles d’heures) pour savoir si un retard vient du sous-traitant ou de l’entreprise générale. Ajoutez à la même clause le délai et l’adresse des notifications de retard et de travaux supplémentaires.
+Le planning du sous-traitant doit suivre le planning principal ; dates intermédiaires et pénalités de retard doivent être écrites clairement. Définissez les obligations de relevé (rapport journalier, feuilles d’heures) pour savoir si un retard vient du sous-traitant ou de l’entreprise générale. Ajoutez à la même clause le délai et l’adresse des notifications de retard et de travaux supplémentaires. C’est moins une question de faute que de mémoire : 3 mois plus tard, personne ne sait plus vraiment qui attendait qui.
 
 ## 8. Qualité
 

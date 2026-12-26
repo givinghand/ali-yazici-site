@@ -3,12 +3,12 @@ title: "Why I built these tools for site engineers"
 seo: "What will this site be about?"
 description: "Why I share the calculations and sample files I use on site, with tools and a guide for first-time visitors."
 date: 2026-01-09
-updated: 2026-12-22
+updated: 2026-12-26
 category: Duyuru
 tags: [announcement, roadmap]
 ---
 
-Between measuring a quantity on site and entering it in a payment file we open several different tables. With this site I wanted to show how the calculations I use are built, and let people who do the same job try their own numbers.
+Between measuring a quantity on site and entering it in a payment file we open several different tables. With this site I wanted to show how the calculations I use are built, and let people who do the same job try their own numbers. You find out whether you really know a calculation the moment you try to explain it to someone else.
 
 On projects in Istanbul, Doha, Auckland and İzmir, I kept returning to the same question. How do site decisions affect cost and time? The files here came out of keeping 3 records side by side: the quantity measured, the money spent and the date in the programme. This post was first published on 9 January 2026; the lists below are updated with the site.
 
@@ -20,6 +20,8 @@ On projects in Istanbul, Doha, Auckland and İzmir, I kept returning to the same
 - **Tools:** 5 calculations that run in the browser: [structural frame](/en/tools/structural-frame-cost), [building unit cost](/en/tools/building-unit-cost), [building inspection fee](/en/tools/building-inspection-fee), [price adjustment](/en/tools/price-escalation) and the [automated warehouse budget](/en/tools/asrs-turnkey).
 - **Templates:** 11 [Excel files](/en/templates) with worked examples.
 - **Publications:** Technical working papers; the first is on the investment cost of automated warehouses.
+
+In the posts I explain the numbers with everyday examples wherever I can. Memorising an abbreviation is easy; what counts is knowing what happens to you when that number turns bad.
 
 ## Release log
 

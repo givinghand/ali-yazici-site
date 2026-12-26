@@ -4,14 +4,14 @@ seo: "How to build a unit rate analysis"
 description: "How do labour and the total unit rate change when daily output falls from 16 m² to 12 m²? Follow the calculation in Excel."
 answer: "A unit rate analysis shows the share of materials, labour and plant in the rate on separate lines, then adds overheads and profit. In the tiling example, when daily output falls from 16 m² to 12 m², unit labour rises from TRY 356.25 to TRY 475 and the unit rate from TRY 1,159.92 to TRY 1,312.81."
 date: 2026-03-20
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [unit-rate, analysis, tender, cost, technical-office]
 ---
 
 A unit rate shows what one measured unit of work costs. The breakdown explains how materials, labour and plant contribute. When the same crew completes less area, unit labour cost goes up: in the example daily output falls by a quarter and, with material prices unchanged, the unit rate rises from TRY 1,159.92 to **TRY 1,312.81**.
 
-In tenders, variations and subcontractor negotiations this **unit rate analysis** is what supports the price.
+In tenders, variations and subcontractor negotiations this **unit rate analysis** is what supports the price. A menu shows you only the price. The analysis takes you into the kitchen: how much is the meat, the cook, the rent, and what is left for the owner.
 
 ## Structure of the analysis
 
@@ -25,11 +25,11 @@ A unit rate analysis consists of 3 input groups:
 
 ## Daily output and price
 
-How does a crew's daily output affect the price? Material quantities are measured from the drawings; labour rests on an assumed **output**. How many square metres of formwork a crew erects per day changes with storey height, number of repetitions, weather and equipment. Update the assumption with the daily records from site.
+How does a crew's daily output affect the price? Material quantities are measured from the drawings; labour rests on an assumed **output**. How many square metres of formwork a crew erects per day changes with storey height, number of repetitions, weather and equipment. Update the assumption with the daily records from site. It is also the easiest number to play with in a quote. Everyone buys the tiles from the same place; “my crew does 20 a day” can only be checked on site with a watch.
 
 ## Waste and losses
 
-Waste has a different cause in each item: pump and formwork losses in ready-mix concrete, cutting offcuts and laps in reinforcement, cutting and breakage in tiles. Instead of one general percentage, write a waste rate and its reason for each item.
+Waste has a different cause in each item: pump and formwork losses in ready-mix concrete, cutting offcuts and laps in reinforcement, cutting and breakage in tiles. Instead of one general percentage, write a waste rate and its reason for each item. Peel a potato and you lose the skin, cut a shirt and you lose the edges of the cloth. Both are waste, and the percentages are nothing alike.
 
 ## Overheads and profit
 
@@ -57,7 +57,7 @@ The figures are example values chosen to show the method; replace them with your
 
 Now change one assumption: if the crew lays **12 m²** a day instead of 16, unit labour rises to TRY 475 and the unit rate becomes **TRY 1,312.81**. The unit rate rises by about **13%**. On the “Analiz 1” sheet of the template these 2 results sit in cells H41 (16 m²/day) and G45 (12 m²/day), and the difference of **TRY 152.89/m²** in H45.
 
-So the first question about a subcontractor's quote should be: "How many m² a day did you assume, and on which job did you measure it?"
+So the first question about a subcontractor's quote should be: "How many m² a day did you assume, and on which job did you measure it?" If the answer is a number and the name of a site, they know their trade. If it is “don’t worry, we’ll manage”, the price was put together the same way.
 
 ### The rate step by step
 
@@ -77,7 +77,7 @@ For 2,000 m² of tiling, 152.89 × 2,000 means **TRY 305,780** of extra cost. Du
 
 ### Profit on which base?
 
-The 25% in the table is a single line applied to the **direct cost** of TRY 927.94. Split it into 2 lines and the base changes: overheads of 15% (TRY 139.19) come first and profit is calculated on top. The remaining profit of TRY 92.79 is about 8.70% of TRY 1,067.13, and the total is again TRY 1,159.92. Round the rate to 8.7% and multiply back and you get TRY 92.84, so work from the amount. Mistaking the same 25% for a margin on the selling price is common; TRY 231.98 is 20% of the selling price. Write the base next to the percentage in your bid.
+The 25% in the table is a single line applied to the **direct cost** of TRY 927.94. Split it into 2 lines and the base changes: overheads of 15% (TRY 139.19) come first and profit is calculated on top. The remaining profit of TRY 92.79 is about 8.70% of TRY 1,067.13, and the total is again TRY 1,159.92. Round the rate to 8.7% and multiply back and you get TRY 92.84, so work from the amount. Mistaking the same 25% for a margin on the selling price is common; TRY 231.98 is 20% of the selling price. Write the base next to the percentage in your bid. Adding 25% on top and taking 25% out of the price are different things, just as a 20% rise does not undo a 20% discount.
 
 ### Ready-made template
 
@@ -107,4 +107,3 @@ At least monthly when input prices move quickly. For index-based updates, the lo
 
 **How is a new rate set for a variation?**
 First derive it from similar items in the contract; if there are none, build an analysis with the structure in this post and submit it for the client's approval. The process is in [variations and new unit rates](/en/posts/variations-and-new-unit-rates).
-

@@ -4,14 +4,14 @@ seo: "Ek iş ve yeni birim fiyat süreci"
 description: "Bir ek iş talebinin kapsamını, miktarını ve süre etkisini kaydedin. Yeni birim fiyat önerisini dayanaklarıyla hazırlayın."
 answer: "Önce talebin sözleşmedeki bir poza girip girmediğine bakılır. Girmiyorsa yazılı talimat, ölçü, fotoğraf ve etkilenen paftalar kaydedilir; yeni birim fiyat, sözleşmede ya da uygulanacak mevzuatta yazan yönteme göre analizle önerilir. Bedel ve süre etkisi ayrı izlenir; tutar hakedişe fiyat onayından sonra girer."
 date: 2026-07-10
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [ek-iş, yeni-birim-fiyat, sözleşme, hakediş, teknik-ofis]
 ---
 
 İşveren yeni bir imalat istediğinde önce sözleşmedeki iş tarifini açın. Talebin mevcut poza girip girmediğini, talimat tarihini ve miktarı kaydedin. Bedel ve süre etkisini ayrı izleyin.
 
-Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni talebi sözleşmede bulunmayan bir işi gündeme getirebilir. Aşağıda böyle bir işin tespitten hakedişe kadar izlediği yol var.
+Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni talebi sözleşmede bulunmayan bir işi gündeme getirebilir. Aşağıda böyle bir işin tespitten hakedişe kadar izlediği yol var. Lokantada menüde olmayan bir yemek istemek gibi: aşçı yapar, ama fiyatını sofraya gelmeden sormazsanız hesapta sürprizle karşılaşırsınız.
 
 | Adım | Gereken belge | Süre etkisi |
 |---|---|---|
@@ -26,7 +26,7 @@ Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni
 
 ## 2. Kayıt
 
-Sözleşme dışı iş, idare veya işveren talimatıyla ve **yazılı olarak** başlamalıdır. Talimatın tarihi, kapsamı, etkilenen paftalar ve fotoğraflar kayda geçmelidir. Talimat yazılı değilse işin kapsamı ve bedeli sonradan ispatlanmak zorunda kalır.
+Sözleşme dışı iş, idare veya işveren talimatıyla ve **yazılı olarak** başlamalıdır. Talimatın tarihi, kapsamı, etkilenen paftalar ve fotoğraflar kayda geçmelidir. Talimat yazılı değilse işin kapsamı ve bedeli sonradan ispatlanmak zorunda kalır. Telefonda söylenen “başlayın siz” sözünün tutanağı yoktur; o konuşmayı 6 ay sonra yalnız siz hatırlarsınız.
 
 ## 3. Fiyat belirleme
 
@@ -60,6 +60,8 @@ Tutar 120 × 850 = **102.000 TL**. Buradan sonra 2 ayrı onay vardır ve karış
 - **İşe başlama onayı:** İşverenin yazılı talimatı. Tarih, güzergâh ve miktar içerir; fiyatı bağlamaz.
 - **Fiyat onayı:** 850 TL/m'nin yazılı kabulü. Bu gelene kadar iş yapılmış olsa da tutar hakedişe girmez.
 
+Biri “evet, yap” demektir, öteki “evet, bu paraya yap”. İlk evet geldi diye 2. evet cebinizde sayılmaz.
+
 Takip tablosunda 102.000 TL, fiyat onayına kadar "bekleyen" satırında durur; onaylanınca "onaylı, henüz ödenmemiş" satırına, hakedişe girince son satıra geçer. İş aylar sonra ödenecekse sözleşmedeki [fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir) hükmünün yeni birim fiyata uygulanıp uygulanmadığını da onay yazısına ekletin: yeni fiyat bugünün rayiciyle kurulduysa temel ay değişir. Kontrol için [fiyat farkı aracı](/araclar/fiyat-farki) kullanılabilir.
 
 ## 5. Süreye etkisi
@@ -68,7 +70,7 @@ Ek iş hangi faaliyeti kaç gün etkiliyor? Bunu güncel [iş programı](/yazila
 
 ## 6. Takip tablosu
 
-Teknik ofiste her ek iş için tek satırlık bir takip tablosu tutulmalı: talimat tarihi, durum (hazırlanıyor, sunuldu, onaylandı, reddedildi), tutar, süre etkisi ve hakedişe girdiği ay. Aynı tablo proje sonunda [kesin hesap](/yazilar/kesin-hesap-ve-kabul-sureci) dosyasına girer.
+Teknik ofiste her ek iş için tek satırlık bir takip tablosu tutulmalı: talimat tarihi, durum (hazırlanıyor, sunuldu, onaylandı, reddedildi), tutar, süre etkisi ve hakedişe girdiği ay. Aynı tablo proje sonunda [kesin hesap](/yazilar/kesin-hesap-ve-kabul-sureci) dosyasına girer. Bakkal defteri küçümsenir, ama bakkal kimin ne kadar borcu olduğunu her zaman bilir.
 
 Onaylanan tutarın bankaya ne zaman geçtiğini izlemek için [hakediş ve tahsilat tarihleri](/yazilar/hakedis-ve-tahsilat-tarihleri) örneğindeki tabloyu kullanabilirsiniz.
 

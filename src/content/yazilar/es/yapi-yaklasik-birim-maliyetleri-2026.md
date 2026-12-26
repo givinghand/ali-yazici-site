@@ -4,7 +4,7 @@ seo: "Costes de edificación en Turquía en 2026"
 description: "Encuentre el grupo del edificio en la tabla turca de costes aproximados de 2026 y vea el efecto de la superficie y el IVA en un bloque."
 answer: "Busque en el comunicado del Boletín Oficial turco n.º 33157, del 3 de febrero de 2026, la línea que describe su edificio y multiplique su valor en TL/m² sin IVA por la superficie construida total. Ejemplo: vivienda de más de 3 plantas y hasta 21,50 m es grupo III.B; 1.500 × 21.050 = 31.575.000 TL. El importe se usa para honorarios de arquitectura e ingeniería y no es un presupuesto de obra."
 date: 2026-02-27
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [coste de edificación, coste por m², coste, licencia, conceptos básicos]
 ---
@@ -23,7 +23,7 @@ Es el **coste aproximado por metro cuadrado** que el Ministerio fija para cada g
 - son **sin IVA**,
 - no incluyen suelo, proyecto, licencia ni tasas.
 
-No es un precio de mercado ni una oferta; se usa en cálculos oficiales.
+No es un precio de mercado ni una oferta; se usa en cálculos oficiales. Piense en las tablas oficiales de valor de los coches: no venderá el suyo a ese precio, pero los trámites se calculan con ellas.
 
 ## ¿Dónde se usa?
 
@@ -83,6 +83,8 @@ Entre grupos vecinos puede haber miles de liras por metro cuadrado. Fíjese en 3
 - **En vivienda, la altura:** hasta 3 plantas inclusive es III.A; por encima y hasta 21,50 m (inclusive) es III.B. La vivienda más alta y los edificios mixtos suben.
 - **En uso mixto, la definición del comunicado:** algunos usos mixtos se definen aparte. Si duda, pregunte en urbanismo del ayuntamiento.
 
+Es como un paquete que se pasa 1 gramo y salta a la tarifa siguiente: una planta o unos centímetros cambian toda la cuenta.
+
 ## Ejemplo resuelto
 
 Se proyecta un edificio de viviendas de 5 plantas, no más alto de 21,50 m, con **1.500 m²** de superficie total.
@@ -103,7 +105,7 @@ Esta cifra es la base, por ejemplo, de los honorarios de proyecto. El coste real
 
 ## Nota de la oficina técnica
 
-En fase de viabilidad conviene comparar la estimación propia con esta tabla. Si su cifra es claramente menor, compruebe que incluye instalaciones, exteriores y gastos generales. Vea después los artículos sobre [análisis de precio unitario](/es/posts/how-to-do-unit-rate-analysis) y, para la inflación durante el contrato, [revisión de precios](/es/posts/price-escalation-calculation-turkish-public-works).
+En fase de viabilidad conviene comparar la estimación propia con esta tabla. Si su cifra es claramente menor, compruebe que incluye instalaciones, exteriores y gastos generales. Vea después los artículos sobre [análisis de precio unitario](/es/posts/how-to-do-unit-rate-analysis) y, para la inflación durante el contrato, [revisión de precios](/es/posts/price-escalation-calculation-turkish-public-works). Si su cifra sale estupendamente baja, antes de celebrarlo mire qué ha olvidado; un carro ligero suele significar que algo se quedó en la estantería.
 
 ## Fuentes
 

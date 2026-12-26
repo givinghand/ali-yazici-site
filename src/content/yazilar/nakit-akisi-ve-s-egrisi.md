@@ -4,14 +4,14 @@ seo: "Nakit akışı ve S-eğrisi"
 description: "Tahsilat bir ay geciktiğinde nakit açığı ne kadar büyür? Aynı harcamayla 2 ödeme senaryosunu karşılaştırın."
 answer: "Örnekte 6. ayın sonundaki en yüksek birikimli nakit açığı 1.915.000 TL’dir; tahsilat bir ay daha gecikince 3.265.000 TL’ye çıkar. Nakit akışı tablosu her ay için harcamayı ve tahsilatı ayrı yazar, birikimli farkın en büyük olduğu ay gereken işletme sermayesini gösterir. Birikimli harcama grafiğine S-eğrisi denir."
 date: 2026-06-05
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [nakit-akışı, S-eğrisi, finansman, iş-programı, hakediş]
 ---
 
 Örnekte 6. ayın sonundaki nakit açığı 1.915.000 TL. Ödemeler bir ay daha geciktiğinde aynı iş için 3.265.000 TL gerekiyor. 2 senaryo arasındaki **1.350.000 TL** fark, vade görüşmesinde hesaba katılmalı.
 
-Bu sayıları bulmak için önce her işin maliyetini ödeme yapılacak aylara dağıtın. Ortaya çıkan tabloya **nakit akışı tablosu**, birikimli grafiğine **S-eğrisi** denir.
+Bu sayıları bulmak için önce her işin maliyetini ödeme yapılacak aylara dağıtın. Ortaya çıkan tabloya **nakit akışı tablosu**, birikimli grafiğine **S-eğrisi** denir. Kâğıt üstünde kârlı bir iş de nakitsizlikten durabilir. Cebinde tapu olan adamın otobüse binecek bozuğu olmaması gibi.
 
 ## 1. Programa maliyet yükle
 
@@ -19,7 +19,7 @@ Her aktiviteye bütçedeki tutarı atanır. Aktivite süresince harcamanın nas�
 
 ## 2. Neden "S"?
 
-Projenin başında hazırlık ve mobilizasyon nedeniyle harcama yavaş artar, ortada imalatlar paralel yürüdüğü için hızlanır, sonda ince işler ve kabul süreçleriyle yine yavaşlar. Kümülatif harcamanın zamana göre grafiği bu yüzden "S" biçimindedir. Eğrinin beklenmedik bir şekli (örneğin başta çok dik), programda ya da bütçe dağılımında bir sorun olduğunu gösterebilir.
+Projenin başında hazırlık ve mobilizasyon nedeniyle harcama yavaş artar, ortada imalatlar paralel yürüdüğü için hızlanır, sonda ince işler ve kabul süreçleriyle yine yavaşlar. Kümülatif harcamanın zamana göre grafiği bu yüzden "S" biçimindedir. Eğrinin beklenmedik bir şekli (örneğin başta çok dik), programda ya da bütçe dağılımında bir sorun olduğunu gösterebilir. Araba kullanmak gibi: önce 1. vites, sonra otoyol, eve yaklaşınca yine ara sokaklar.
 
 ## 3. Tahsilat hangi ayda?
 
@@ -31,7 +31,7 @@ Hakediş hangi ayda tahsil edilir? Harcama yapıldığı ay çıkar; hakediş is
 
 ## 4. Finansman ihtiyacı
 
-Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projenin **finansman ihtiyacını** gösterir. Bu farkın en büyük olduğu ay, işletme sermayesi ya da kredi limiti planlamasında esas alınır. Taşeron ödeme vadeleri ve malzeme tedarik koşulları bu açığı doğrudan etkiler.
+Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projenin **finansman ihtiyacını** gösterir. Bu farkın en büyük olduğu ay, işletme sermayesi ya da kredi limiti planlamasında esas alınır. Taşeron ödeme vadeleri ve malzeme tedarik koşulları bu açığı doğrudan etkiler. Küvetin musluğu ile gideri aynı anda açık. Suyun en alçaldığı an, küveti ne kadar dolu başlatmanız gerektiğini söyler.
 
 ### 1 ay mı, 2 ay mı?
 
@@ -48,7 +48,7 @@ Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projen
 
 <div data-gorsel="segri"></div>
 
-En yüksek birikimli nakit açığı 2 durumda da **6. ayda**. Tahsilat 2 ay sonra yapılırsa bulunması gereken para 1.915.000 TL'den 3.265.000 TL'ye çıkar: aynı iş için **1.350.000 TL**, yani %70 daha fazla işletme sermayesi. Vade görüşmesinden önce bu tutarın finansman giderini hesaplayıp teklife ayrı satır olarak yazın. Aynı sayfada gecikme ayını ve tahsil edilen oranı değiştirip kendi rakamınızı görebilirsiniz.
+En yüksek birikimli nakit açığı 2 durumda da **6. ayda**. Tahsilat 2 ay sonra yapılırsa bulunması gereken para 1.915.000 TL'den 3.265.000 TL'ye çıkar: aynı iş için **1.350.000 TL**, yani %70 daha fazla işletme sermayesi. Vade görüşmesinden önce bu tutarın finansman giderini hesaplayıp teklife ayrı satır olarak yazın. Aynı sayfada gecikme ayını ve tahsil edilen oranı değiştirip kendi rakamınızı görebilirsiniz. “Bir ay sonra öderiz, ne olacak” diyen kişiye 1.350.000 TL borç vermiş oluyorsunuz; hem de faizsiz.
 
 ## 5. Planlanan ve gerçekleşen
 
@@ -84,4 +84,3 @@ Her ay kümülatif harcamadan kümülatif tahsilat çıkarılır. Bu farkın en 
 Ayda bir, iş programı ve hakediş güncellemesiyle birlikte. Yüksek enflasyon dönemlerinde fiyat farkı tahmini de her ay yenilenmelidir.
 
 **[Nakit akışı ve S-eğrisi şablonunu indir (.xlsx)](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx)** · [Tüm şablonlar](/sablonlar)
-

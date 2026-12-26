@@ -4,14 +4,14 @@ seo: "ASRS yatırımının geri dönüşü"
 description: "Otomatik depo ile klasik depo arasındaki ek yatırımın 5,2 yılda nasıl geri kazanıldığını örnek gelir ve giderlerle hesaplayın."
 answer: "AS/RS için ek yatırımın basit geri ödeme süresi, klasik depoya göre ödenen farkın net yıllık tasarrufa bölünmesiyle bulunur. Net tasarruf; işçilik, alan kullanımı ve hatalı işlemlerde sağlanan yıllık tasarruftan bakım, enerji, yazılım ve sigorta gideri düşülerek hesaplanır. Örnekte 8,5 milyon € fark ve 1.632.000 € net tasarrufla süre 5,2 yıldır. Net tasarruf sıfır ya da negatifse bu varsayımlarla ek yatırım kendini geri ödemez."
 date: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, otomatik-depo, geri-dönüş, yatırım, maliyet]
 ---
 
 Klasik depo 13 milyon, otomatik depo 21,5 milyon avroya kurulabiliyorsa karar için aradaki **8,5 milyon avroya** bakarım. Yıllık net tasarruf 1.632.000 avro olduğunda bu fark yaklaşık **5,2 yılda** geri kazanılır.
 
-Aynı tasarrufu otomatik deponun bütün bedeline bölerseniz 13,2 yıl çıkar. 2 sayı 2 ayrı sorunun cevabıdır: biri otomasyon için ödenen farkı, öteki toplam yatırımı ölçer. Teklif ya da sunum okurken önce hangisinin kullanıldığını sorun.
+Aynı tasarrufu otomatik deponun bütün bedeline bölerseniz 13,2 yıl çıkar. 2 sayı 2 ayrı sorunun cevabıdır: biri otomasyon için ödenen farkı, öteki toplam yatırımı ölçer. Teklif ya da sunum okurken önce hangisinin kullanıldığını sorun. Benzinli araba yerine hibrit alırken de böyle düşünürüz: yakıttan kazandığınızı arabanın tamamına değil, ödediğiniz farka bölersiniz.
 
 Buradaki bütün tutarlar yöntemi anlatmak için seçilmiş **örnek değerlerdir**; belirli bir projeye ait değildir.
 
@@ -52,16 +52,18 @@ AS/RS tarafındaki rakam [hesap aracının](/araclar/asrs-anahtar-teslim) refera
 | Sigorta farkı | teklif | 43.000 € |
 | **Toplam gider** | | **384.000 €** |
 
-Net yıllık tasarruf 2.016.000 − 384.000 = **1.632.000 €**. Geri ödeme 8.500.000 ÷ 1.632.000 = **5,2 yıl**. Yeni giderler düşülmeseydi sonuç 4,2 yıl çıkardı; bir sunumda süre kısa görünüyorsa önce bu satırı arayın. [Hesap aracında](/araclar/asrs-anahtar-teslim) alternatif deponun bedelini girdiğinizde aynı sonucu görürsünüz.
+Net yıllık tasarruf 2.016.000 − 384.000 = **1.632.000 €**. Geri ödeme 8.500.000 ÷ 1.632.000 = **5,2 yıl**. Yeni giderler düşülmeseydi sonuç 4,2 yıl çıkardı; bir sunumda süre kısa görünüyorsa önce bu satırı arayın. [Hesap aracında](/araclar/asrs-anahtar-teslim) alternatif deponun bedelini girdiğinizde aynı sonucu görürsünüz. Diyet yaparken yediğiniz tatlıyı günlüğe yazmamak gibi: liste güzel görünür, tartı başka konuşur.
 
 ## Paranın zaman değeri
 
-Basit hesap, 5. yılda gelen avroyu bugünkü avroyla eşit sayar. Yıllık %8 iskonto oranıyla aynı fark **7,0 yılda** geri kazanılır. Raporda 2 süreyi ayrı satırlarda ve adlarıyla verin.
+Basit hesap, 5. yılda gelen avroyu bugünkü avroyla eşit sayar. Yıllık %8 iskonto oranıyla aynı fark **7,0 yılda** geri kazanılır. Raporda 2 süreyi ayrı satırlarda ve adlarıyla verin. Kimse “100 avroyu bugün mü istersin, 5 yıl sonra mı?” sorusuna 5 yıl sonra demez; iskonto bu tercihin rakama dökülmüş halidir.
 
 ## Talep değişirse
 
 - **Talep düşerse:** Düşük hareket hacminde işçilik tasarrufu da küçülür. Depo beklenen hareketin yarısında çalışırsa 34 kişilik tasarruf 17 kişiye iner, bakım ve yazılım gideri ise neredeyse hiç değişmez.
 - **Kapasiteye ulaşılırsa:** Tasarruf artmayı bırakır. 6 makine, makine başına saatte 50 hareket ve %85 kullanımla sınır saatte 255 harekettir. Satış tahmini bunun 2 katını gösterse de tasarruf 255 harekette durur; fazlası için yeni koridor ya da 2. vardiya gerekir.
+
+40 kişilik otobüse 10 yolcuyla sefere çıkarsanız mazot yine aynı mazottur. Depo da böyle; yarı boş çalışırken gideri yarıya inmez.
 
 Çevrim ve makine sayısının nasıl hesaplandığı [AS/RS nedir?](/yazilar/asrs-nedir) yazısında.
 

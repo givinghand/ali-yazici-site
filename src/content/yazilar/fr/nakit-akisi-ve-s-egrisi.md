@@ -4,14 +4,14 @@ seo: "Trésorerie de chantier et courbe en S"
 description: "De combien grandit le trou de trésorerie si l’argent arrive un mois plus tard ? 2 scénarios de paiement avec les mêmes dépenses."
 answer: "Dans l’exemple, le plus grand découvert cumulé, à la fin du mois 6, est de 1 915 000 TL ; si l’argent arrive un mois plus tard, il monte à 3 265 000 TL. Un tableau de trésorerie sépare dépenses et encaissements pour chaque mois, et le mois au plus grand découvert cumulé montre le fonds de roulement nécessaire. La courbe des dépenses cumulées s’appelle la courbe en S."
 date: 2026-06-05
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [trésorerie, courbe en S, financement, planning de chantier, situation de travaux]
 ---
 
 Dans l’exemple, le découvert à la fin du mois 6 est de 1 915 000 TL. Si les paiements arrivent un mois plus tard, le même chantier a besoin de 3 265 000 TL. Les **1 350 000 TL** entre les 2 scénarios ont leur place dans toute discussion sur les délais de paiement.
 
-Reliez chaque tâche à sa date de paiement, puis comparez les sorties d’argent aux encaissements attendus. Le résultat est le **tableau de trésorerie**, et sa courbe cumulée la **courbe en S**.
+Reliez chaque tâche à sa date de paiement, puis comparez les sorties d’argent aux encaissements attendus. Le résultat est le **tableau de trésorerie**, et sa courbe cumulée la **courbe en S**. Un chantier rentable sur le papier peut s’arrêter faute de liquidités, comme quelqu’un qui possède une maison mais n’a pas de monnaie pour le bus.
 
 ## 1. Charger le planning en coûts
 
@@ -19,7 +19,7 @@ Chaque tâche reçoit son montant du budget. On fixe aussi la répartition de la
 
 ## 2. Pourquoi un « S » ?
 
-Au début, la dépense monte lentement à cause de la préparation et de l’installation ; au milieu, elle accélère car les travaux se font en parallèle ; à la fin, elle ralentit avec les finitions et la livraison. La courbe de dépense cumulée a donc la forme d’un « S ». Une forme inattendue (par exemple très raide au début) peut signaler un problème dans le planning ou dans la répartition du budget.
+Au début, la dépense monte lentement à cause de la préparation et de l’installation ; au milieu, elle accélère car les travaux se font en parallèle ; à la fin, elle ralentit avec les finitions et la livraison. La courbe de dépense cumulée a donc la forme d’un « S ». Une forme inattendue (par exemple très raide au début) peut signaler un problème dans le planning ou dans la répartition du budget. C’est comme un retour en voiture : la première en sortant du parking, puis l’autoroute, puis de nouveau les petites rues près de la maison.
 
 ## 3. Quand l’argent arrive-t-il ?
 
@@ -31,7 +31,7 @@ Quel mois le paiement est-il encaissé ? La dépense sort le mois où elle est 
 
 ## 4. Besoin de financement
 
-L’écart entre recettes cumulées et coûts cumulés montre le **besoin de financement** du projet. Le mois où cet écart est le plus grand sert de base au fonds de roulement ou à la ligne de crédit. Les délais de paiement des sous-traitants et les conditions de fourniture agissent directement dessus.
+L’écart entre recettes cumulées et coûts cumulés montre le **besoin de financement** du projet. Le mois où cet écart est le plus grand sert de base au fonds de roulement ou à la ligne de crédit. Les délais de paiement des sous-traitants et les conditions de fourniture agissent directement dessus. Imaginez une baignoire, robinet et bonde ouverts. Le niveau le plus bas vous dit combien d’eau il fallait au départ.
 
 ### Un mois ou 2 ?
 
@@ -48,7 +48,7 @@ Sur la feuille « Vade » (délai) du modèle, la dépense totale est de 9 3
 
 <div data-gorsel="segri"></div>
 
-Le plus grand découvert tombe au **mois 6** dans les 2 cas. Avec 2 mois de délai, l’argent à trouver passe de 1 915 000 TL à 3 265 000 TL : **1 350 000 TL**, soit 70 % de fonds de roulement en plus pour le même chantier. Avant de négocier les délais, calculez le coût de financement de cette somme et inscrivez-le sur une ligne à part de l’offre. Sur la même feuille, vous pouvez changer le délai et la part encaissée et voir votre propre chiffre.
+Le plus grand découvert tombe au **mois 6** dans les 2 cas. Avec 2 mois de délai, l’argent à trouver passe de 1 915 000 TL à 3 265 000 TL : **1 350 000 TL**, soit 70 % de fonds de roulement en plus pour le même chantier. Avant de négocier les délais, calculez le coût de financement de cette somme et inscrivez-le sur une ligne à part de l’offre. Sur la même feuille, vous pouvez changer le délai et la part encaissée et voir votre propre chiffre. Quand on vous dit « on paiera un mois plus tard, ce n’est pas grave », vous prêtez 1 350 000 TL, et sans intérêts.
 
 ## 5. Prévu et réel
 

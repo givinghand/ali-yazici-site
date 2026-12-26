@@ -4,13 +4,14 @@ seo: "Hakediş onayı ile tahsilat arasındaki tarihler"
 description: "Bir hakedişin ölçüm, başvuru, onay, fatura, vade ve tahsilat tarihlerini tek satırda izleyin. Kısmi ödeme ve avans mahsubunu örnekle görün."
 answer: "Onay, paranın geldiğini değil alacağın kabul edildiğini gösterir. Mayıs imalatı haziranda onaylanıp temmuzda ödeniyorsa üretim raporunda mayıs, alacak listesinde haziran, nakit tablosunda temmuz ayında görünür. Avans mahsubu ve teminat kesintisi varsa ödenecek tutar da onaylanan imalattan düşüktür."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [hakediş, tahsilat, nakit-akışı, avans, teminat, alacak-takibi, teknik-ofis]
 ---
 
 Mayıs imalatı haziranda onaylandı. Tahsilat temmuzdaysa hangi raporda hangi ayı görmeliyiz?
 
-3 ay da doğrudur, çünkü 3 rapor 3 ayrı olayı anlatır. Karışıklık, hepsi “mayıs hakedişi” diye anıldığında başlar. Aşağıdaki sözleşmeler, tarihler ve tutarlar temsilîdir; tutarlar KDV hariçtir.
+3 ay da doğrudur, çünkü 3 rapor 3 ayrı olayı anlatır. Karışıklık, hepsi “mayıs hakedişi” diye anıldığında başlar. Aşağıdaki sözleşmeler, tarihler ve tutarlar temsilîdir; tutarlar KDV hariçtir. Düğünün, nikâhın ve balayının tarihi ayrıdır; “ne zaman evlendiniz?” diye sorana hangisini söylediğinizi belirtmeniz gerekir.
 
 ## Tek satırda 6 tarih
 
@@ -21,7 +22,7 @@ A sözleşmesinde avans ve kesinti yok. 5 numaralı hakediş şöyle ilerliyor:
 | 31 Mayıs | 3 Haziran | 12 Haziran | 15 Haziran | 15 Temmuz | 17 Temmuz |
 | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL |
 
-Ölçümden paraya 47 gün geçti. Bunun 12 günü ölçüm, başvuru ve onayda, 3 günü faturada, 30 günü vadede, 2 günü gecikmede harcandı. Süreyi kısaltmak istiyorsanız önce hangi parçanın uzun olduğuna bakın: vade sözleşmede yazar, ilk 12 gün ise büyük ölçüde sizin elinizdedir.
+Ölçümden paraya 47 gün geçti. Bunun 12 günü ölçüm, başvuru ve onayda, 3 günü faturada, 30 günü vadede, 2 günü gecikmede harcandı. Süreyi kısaltmak istiyorsanız önce hangi parçanın uzun olduğuna bakın: vade sözleşmede yazar, ilk 12 gün ise büyük ölçüde sizin elinizdedir. Yemeğin geç gelmesine kızmadan önce siparişi kaçta verdiğinize bakmak gibi.
 
 ## Hangi raporda hangi ay?
 
@@ -53,7 +54,7 @@ Eksik 300.000 TL ile hiç gelmeyecek para aynı şey değildir:
 - **60.000 TL teminat** alacaktır, ama kabul koşullarına bağlıdır. Ayrı satırda izlenir.
 - **300.000 TL kalan** vadesi geçmiş alacaktır. Aranacak tutar budur.
 
-3’ünü “ödenmeyen 600.000 TL” diye toplarsanız işverene yanlış bir yazı gönderirsiniz.
+3’ünü “ödenmeyen 600.000 TL” diye toplarsanız işverene yanlış bir yazı gönderirsiniz. Birine hem ödediği borcu hem bıraktığı depozitoyu yeniden sormuş olursunuz; haklı olduğunuz 300.000 TL de o gürültüde kaynar.
 
 ## Aylık nakit tablosu
 
@@ -69,7 +70,7 @@ Eksik 300.000 TL ile hiç gelmeyecek para aynı şey değildir:
 
 Ay sonu alacak = önceki ay alacağı + onaylanan net − tahsil edilen. Temmuzda 1.000.000 + 900.000 − 1.000.000 = 900.000 TL. Tahsilat toplamı 1.900.000 TL, imalat toplamı 2.200.000 TL’dir; aradaki 300.000 TL avans mahsubu ile teminattır.
 
-Bu tablodaki tahsilat sütunu [nakit akışı ve S eğrisi](/yazilar/nakit-akisi-ve-s-egrisi) hesabına girer. İmalat sütununu oraya yazarsanız haziranda elinizde olmayan bir parayı harcamaya başlarsınız.
+Bu tablodaki tahsilat sütunu [nakit akışı ve S eğrisi](/yazilar/nakit-akisi-ve-s-egrisi) hesabına girer. İmalat sütununu oraya yazarsanız haziranda elinizde olmayan bir parayı harcamaya başlarsınız. Onaylanmış hakediş cüzdandaki para değildir; markette kasaya onay yazısı uzatamazsınız.
 
 ## Onay bekleyen ek iş
 

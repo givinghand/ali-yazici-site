@@ -4,13 +4,14 @@ seo: "Çelik montaj teklifi karşılaştırma ve ton fiyatı"
 description: "Aynı 1.000 ton için gelen 2 montaj teklifini vinç, operatör, boşaltma, vardiya ve ton tanımına göre eş kapsama getirin."
 answer: "Ton fiyatı ancak kapsam aynıysa karşılaştırılır. Vinç, operatör, boşaltma, vardiya eki, mobilizasyon, bekleme ve tonun nasıl ölçüldüğü tekliften teklife değişir. Örnekte %12 pahalı görünen teklif, eksik kalemler eklenince 2.000 € daha ucuz çıkar; ton kantarda ölçülürse sıralama yeniden değişir."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [teklif, montaj, taşeron, çelik, teklif-karşılaştırma, birim-fiyat, sözleşme]
 ---
 
 Aynı tonaj için 2 teklif arasında %12 fark var. İlkinde vinç dahil, ikincisinde operatör bile ayrı kalem.
 
-Ton fiyatı kısa bir sayıdır ve bu yüzden önce o okunur. Oysa farkın nedeni çoğu zaman ekipte değil, fiyatın içinde ne olduğundadır. Aşağıdaki 2 teklif ve bütün tutarlar temsilîdir.
+Ton fiyatı kısa bir sayıdır ve bu yüzden önce o okunur. Oysa farkın nedeni çoğu zaman ekipte değil, fiyatın içinde ne olduğundadır. Aşağıdaki 2 teklif ve bütün tutarlar temsilîdir. Ucuz uçak biletini bilirsiniz: bilet 30 €, bavul 40 €, koltuk 15 €. Sonunda pahalı sandığınız firma daha ucuza gelir.
 
 ## 2 teklif, ilk bakış
 
@@ -24,7 +25,7 @@ A, B’den 24.000 € yani %12 pahalı görünüyor. Kapsam listelerini açmadan
 
 ## Kapsamı eşitleyin
 
-Her kalemi 2 teklifte de arayın. “Dahil”, “hariç” ya da “yazmıyor” deyin. Yazmayan kalemi hariç sayıp teklif sahibine sorun.
+Her kalemi 2 teklifte de arayın. “Dahil”, “hariç” ya da “yazmıyor” deyin. Yazmayan kalemi hariç sayıp teklif sahibine sorun. “Yazmıyor” cevabını en çok seveni ek iş faturasını kesecek olandır.
 
 | Kalem | A | B | A’ya eklenen | B’ye eklenen |
 |---|---|---|---:|---:|
@@ -49,7 +50,7 @@ Tonaj da bir kapsam maddesidir. Ödeme şu 3 ağırlıktan birine göre yapılab
 - **İmalat listesinden:** Bağlantı levhası, cıvata ve kaynak payı eklenmiş,
 - **Kantardan:** Boya, kaplama ve ambalajla birlikte tartılmış.
 
-Aynı yapı için kantar ağırlığı projeden hesaplanan ağırlığın %3 üzerinde olsun. A teklifi kantara göre ödeniyorsa 1.000 × 1,03 × 224 = 230.720 € olur; 6.720 € fazladır. Eş kapsamlı toplam 238.720 €’ya çıkar ve A bu kez 4.720 € **pahalı** kalır. Tek bir tanım, sıralamayı 2. kez değiştirdi.
+Aynı yapı için kantar ağırlığı projeden hesaplanan ağırlığın %3 üzerinde olsun. A teklifi kantara göre ödeniyorsa 1.000 × 1,03 × 224 = 230.720 € olur; 6.720 € fazladır. Eş kapsamlı toplam 238.720 €’ya çıkar ve A bu kez 4.720 € **pahalı** kalır. Tek bir tanım, sıralamayı 2. kez değiştirdi. Kasap da eti kemiğiyle mi tartıyor kemiksiz mi diye sorarız; çelikte de sorulacak soru aynıdır.
 
 Bu yüzden teklif isterken tonajı değil, ton tanımını da siz yazın.
 
@@ -63,7 +64,7 @@ Bazı kalemler toplam tutara girmez ama teklifi değiştirir:
 | Günlük montaj verimi | 14 t | 11 t | Verimin dayandığı vinç ve ekip |
 | Montaj süresi | 72 iş günü | 91 iş günü | Bitiş tarihi ve ara tarihler |
 
-1.000 ton A’nın verimiyle 72, B’ninkiyle 91 iş gününde biter. Haftada 6 gün çalışılırsa tablodaki 12 haftalık vinç kirası A’ya yeter, B’ye yetmez. Haftalığı 1.750 € olan vinçte 19 iş günü yaklaşık 5.500 € daha ekler.
+1.000 ton A’nın verimiyle 72, B’ninkiyle 91 iş gününde biter. Haftada 6 gün çalışılırsa tablodaki 12 haftalık vinç kirası A’ya yeter, B’ye yetmez. Haftalığı 1.750 € olan vinçte 19 iş günü yaklaşık 5.500 € daha ekler. Saati ucuz ama işi 2 günde bitiren tamirci, saati pahalı ama öğlene kalmadan çıkandan pahalıdır.
 
 ## Fiyat tarihini sabitleyin
 

@@ -4,14 +4,14 @@ seo: "Cómo hacer un análisis de precio unitario"
 description: "¿Qué pasa con la mano de obra y el precio unitario si el rendimiento baja de 16 m² a 12 m² al día? Siga el cálculo en Excel."
 answer: "Un análisis de precio unitario muestra en líneas separadas la parte de materiales, mano de obra y maquinaria, y luego suma gastos generales y beneficio. En el ejemplo del alicatado, al bajar el rendimiento de 16 m² a 12 m² al día, la mano de obra sube de 356,25 TL a 475 TL y el precio unitario de 1.159,92 TL a 1.312,81 TL."
 date: 2026-03-20
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [precio unitario, análisis, oferta, coste, oficina técnica]
 ---
 
 Un precio unitario dice cuánto cuesta una unidad de trabajo medida. El desglose explica qué aportan materiales, mano de obra y maquinaria. Si la misma cuadrilla hace menos superficie, sube la mano de obra por unidad: en el ejemplo el rendimiento baja una cuarta parte y, con los mismos precios de material, el precio unitario pasa de 1.159,92 TL a **1.312,81 TL**.
 
-En ofertas, trabajos adicionales y negociaciones con subcontratistas, lo que sostiene el precio es este **análisis de precio unitario**.
+En ofertas, trabajos adicionales y negociaciones con subcontratistas, lo que sostiene el precio es este **análisis de precio unitario**. La carta solo enseña el precio. El análisis le mete en la cocina: cuánto cuesta la carne, el cocinero, el alquiler y qué le queda al dueño.
 
 ## Estructura del análisis
 
@@ -25,11 +25,11 @@ A la suma de los 3 se añaden **gastos generales y beneficio**. En obra pública
 
 ## Rendimiento y precio
 
-¿Cómo influye en el precio lo que hace una cuadrilla al día? Las cantidades de material se miden en los planos; la mano de obra se apoya en un **rendimiento** supuesto. Los metros cuadrados de encofrado que se montan al día cambian con la altura de planta, las repeticiones, el clima y los medios. Ajuste el supuesto con los registros diarios de la obra.
+¿Cómo influye en el precio lo que hace una cuadrilla al día? Las cantidades de material se miden en los planos; la mano de obra se apoya en un **rendimiento** supuesto. Los metros cuadrados de encofrado que se montan al día cambian con la altura de planta, las repeticiones, el clima y los medios. Ajuste el supuesto con los registros diarios de la obra. También es la cifra más fácil de maquillar en una oferta. El material lo compran todos en el mismo sitio; «mi cuadrilla hace 20 al día» solo se comprueba en obra y con reloj.
 
 ## Mermas y pérdidas
 
-La merma tiene una causa distinta en cada partida: bomba y encofrado en el hormigón preparado, recortes y solapes en el acero, cortes y roturas en el azulejo. En lugar de un porcentaje general, escriba en cada partida un valor y su motivo.
+La merma tiene una causa distinta en cada partida: bomba y encofrado en el hormigón preparado, recortes y solapes en el acero, cortes y roturas en el azulejo. En lugar de un porcentaje general, escriba en cada partida un valor y su motivo. Al pelar patatas se pierde la piel; al cortar una camisa, los bordes de la tela. Las dos cosas son merma, pero no con el mismo porcentaje.
 
 ## Gastos y beneficio
 
@@ -57,7 +57,7 @@ Las cifras son valores de ejemplo para mostrar el método; cámbielas por sus pr
 
 Cambie ahora un supuesto: si la cuadrilla coloca **12 m²** al día en vez de 16, la mano de obra sube a 475 TL y el precio unitario a **1.312,81 TL**, cerca de un **13 %** más. En la hoja «Analiz 1» de la plantilla esos 2 resultados están en las celdas H41 (16 m²/día) y G45 (12 m²/día), y la diferencia de **152,89 TL/m²** en H45.
 
-Por eso la primera pregunta sobre la oferta de un subcontratista debería ser: «¿Cuántos m² al día ha supuesto y en qué obra lo midió?»
+Por eso la primera pregunta sobre la oferta de un subcontratista debería ser: «¿Cuántos m² al día ha supuesto y en qué obra lo midió?» Si le responden con una cifra y el nombre de una obra, saben lo que hacen. Si dicen «tranquilo, ya lo sacamos», el precio se hizo igual.
 
 ### El precio paso a paso
 
@@ -77,7 +77,7 @@ En 2.000 m² de alicatado, 152,89 × 2.000 son **305.780 TL** más. También cam
 
 ### ¿Beneficio sobre qué base?
 
-El 25 % de la tabla es una sola línea sobre el **coste directo** de 927,94 TL. Si se separa en 2, cambia la base: primero un 15 % de gastos generales (139,19 TL) y encima el beneficio. El beneficio que queda, 92,79 TL, es cerca del 8,70 % de 1.067,13 TL, y el total vuelve a ser 1.159,92 TL. Si redondea a 8,7 % y vuelve a multiplicar obtiene 92,84 TL, así que trabaje con el importe. Es frecuente confundir ese 25 % con un margen sobre el precio de venta; 231,98 TL son el 20 % del precio de venta. En su oferta escriba la base junto al porcentaje.
+El 25 % de la tabla es una sola línea sobre el **coste directo** de 927,94 TL. Si se separa en 2, cambia la base: primero un 15 % de gastos generales (139,19 TL) y encima el beneficio. El beneficio que queda, 92,79 TL, es cerca del 8,70 % de 1.067,13 TL, y el total vuelve a ser 1.159,92 TL. Si redondea a 8,7 % y vuelve a multiplicar obtiene 92,84 TL, así que trabaje con el importe. Es frecuente confundir ese 25 % con un margen sobre el precio de venta; 231,98 TL son el 20 % del precio de venta. En su oferta escriba la base junto al porcentaje. Sumar un 25 % encima y sacar un 25 % del precio son cosas distintas, igual que subir un 20 % no deshace un descuento del 20 %.
 
 ### Plantilla lista
 

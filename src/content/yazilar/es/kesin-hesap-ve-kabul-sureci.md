@@ -4,18 +4,18 @@ seo: "Liquidación final y recepción de obra"
 description: "Anote los defectos en la recepción provisional. Siga por separado reparación, verificación, mediciones finales y documentos de la liquidación."
 answer: "Un defecto se cierra cuando el equipo de inspección verifica la reparación, no cuando esta se termina; entretanto el registro sigue en «Corregido, pendiente de visto bueno». El orden de la recepción: el contratista lista sus propios repasos, se reparan y verifican los puntos de la comisión, se preparan las mediciones finales y la liquidación, y después viene la recepción definitiva. Para liberar la garantía, revise el acta y las demás condiciones del contrato."
 date: 2026-10-09
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [liquidación final, recepción provisional, recepción definitiva, garantía, oficina técnica]
 ---
 
-Puede que un subcontratista haya terminado la reparación. Si el equipo de inspección aún no la ha visto, deje el registro en «Corregido, pendiente de visto bueno». Añada al expediente el nombre de quien verificó, la fecha de la inspección y las fotos.
+Puede que un subcontratista haya terminado la reparación. Si el equipo de inspección aún no la ha visto, deje el registro en «Corregido, pendiente de visto bueno». Añada al expediente el nombre de quien verificó, la fecha de la inspección y las fotos. Cuando se va el fontanero, abre usted mismo el grifo. El asunto se cierra cuando ve que ya no gotea.
 
 Terminada la obra, el equipo de obra verifica las reparaciones mientras el equipo comercial prepara la liquidación final.
 
 ## 1. Recepción provisional
 
-Semanas antes de terminar conviene hacer una **inspección previa**: se lista lo que falta, está defectuoso o no tiene documentos según el proyecto y el pliego. El contratista debe preparar esta lista antes que la comisión de recepción.
+Semanas antes de terminar conviene hacer una **inspección previa**: se lista lo que falta, está defectuoso o no tiene documentos según el proyecto y el pliego. El contratista debe preparar esta lista antes que la comisión de recepción. Antes de que lleguen los invitados se mira el salón desde la puerta. El polvo que ve usted se quita en 5 minutos; del que ven ellos se habla.
 
 Si algún equipo se probó en fábrica, decida antes de la recepción qué puntos hay que volver a probar en obra; el [ejemplo de FAT y SAT](/es/posts/fat-sat-retest-decision) da 4 preguntas para ello.
 
@@ -40,7 +40,7 @@ Un punto se cierra al anotar **el nombre de quien verifica y la fecha de la insp
 
 ## 3. Mediciones finales
 
-La liquidación se apoya en las **mediciones finales** de todo lo ejecutado. Si las hojas de medición se llevaron con regularidad, las finales son en gran parte su suma. Si no, quizá haya que abrir trabajos ocultos para medirlos. Cómo revisar las hojas cada periodo se explica en las [comprobaciones de la certificación](/es/posts/progress-payment-7-common-mistakes).
+La liquidación se apoya en las **mediciones finales** de todo lo ejecutado. Si las hojas de medición se llevaron con regularidad, las finales son en gran parte su suma. Si no, quizá haya que abrir trabajos ocultos para medirlos. Cómo revisar las hojas cada periodo se explica en las [comprobaciones de la certificación](/es/posts/progress-payment-7-common-mistakes). Es la diferencia entre guardar los recibos en una caja todo el año y rebuscar en los bolsillos al hacer la renta.
 
 ## 4. El expediente de liquidación
 
@@ -57,7 +57,7 @@ Indique para cada documento el número del escrito de aprobación.
 
 ## 5. Recepción definitiva
 
-En la obra pública turca, tras la recepción provisional empieza un **periodo de garantía**; al terminar viene la recepción definitiva. El resto de la garantía no se devuelve solo; revise juntos el acta, los documentos de seguridad social e impuestos y las demás condiciones del contrato. Los defectos que aparezcan en ese periodo los repara el contratista. Llevar un registro de mantenimiento y defectos durante toda la garantía acelera la recepción definitiva.
+En la obra pública turca, tras la recepción provisional empieza un **periodo de garantía**; al terminar viene la recepción definitiva. El resto de la garantía no se devuelve solo; revise juntos el acta, los documentos de seguridad social e impuestos y las demás condiciones del contrato. Los defectos que aparezcan en ese periodo los repara el contratista. Llevar un registro de mantenimiento y defectos durante toda la garantía acelera la recepción definitiva. Una garantía parada por un pequeño punto abierto es como una chaqueta sin un botón: es suya, pero se queda en el armario.
 
 ## 6. Informe de cierre
 

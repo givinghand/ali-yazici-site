@@ -4,13 +4,14 @@ seo: "Bestandsverfolgung auf der Baustelle: Stahlbau und AS/RS"
 description: "Gesamtmenge, gelieferte und an den Nachunternehmer ausgegebene Menge in einer Codeliste, mit Prüfungen, Vertragsklauseln und Lieferterminen."
 answer: "Zu jedem Produktcode werden 3 Mengen verfolgt: die Gesamtmenge, die auf der Baustelle angekommene und die an die Stahlmontage ausgegebene. Die Differenzen zeigen, ob das Material im Werk, im Lager oder beim Nachunternehmer ist. Der Bestandsverantwortliche des Nachunternehmers berichtet dem Hauptunternehmer täglich, eine gemeinsame Zählung prüft die Aufzeichnung wöchentlich. Der nächste Liefertermin ergibt sich daraus, wie viele Tage das Material vor Ort reicht."
 date: 2026-12-24
+updated: 2026-12-26
 category: Saha notları
 tags: [Bestand, Materialverfolgung, Lieferungen, Nachunternehmer, Stahlmontage, Automatiklager]
 ---
 
 Auf der Baustelle liegen 11.400 Träger, und die Kolonne steht trotzdem. Sie wartet nicht auf einen Träger, sondern auf eine Erdbebenstrebe.
 
-Zum Stahlbau gehören viele Produkte: 15 Schraubentypen, Muttern, Träger, Stützen, Erdbebenstützen, Streben, Sigma-Profile. Die Gesamttonnage sagt nicht, welches zuerst ausgeht. Das folgende System verfolgt jedes Produkt nach Code, vom Werk bis zum Einbauort. Codes und Mengen im Beispiel sind angenommen.
+Zum Stahlbau gehören viele Produkte: 15 Schraubentypen, Muttern, Träger, Stützen, Erdbebenstützen, Streben, Sigma-Profile. Die Gesamttonnage sagt nicht, welches zuerst ausgeht. Das folgende System verfolgt jedes Produkt nach Code, vom Werk bis zum Einbauort. Codes und Mengen im Beispiel sind angenommen. 5 Kilo Mehl und 30 Eier machen noch keinen Kuchen. Fehlt das Backpulver, braucht man den Ofen nicht anzuheizen.
 
 ## 3 Mengen
 
@@ -56,7 +57,7 @@ Die Differenzen derselben Tabelle zeigen, wo das Material ist:
 | CV-16 | 29.790 | 21.000 | 9.000 |
 | SM-16 | 35.790 | 15.000 | 9.000 |
 
-Diese Zahlen stammen aus der Aufzeichnung. Ob wirklich 2.700 Träger im Lager liegen, zeigt nur eine Zählung.
+Diese Zahlen stammen aus der Aufzeichnung. Ob wirklich 2.700 Träger im Lager liegen, zeigt nur eine Zählung. Auf dem Zettel am Kühlschrank steht vielleicht Milch. Ob welche da ist, weiß man erst, wenn man die Tür aufmacht.
 
 ## Die Codeliste
 
@@ -108,7 +109,7 @@ Mit „die Fertigung steht bei 70 %“ lässt sich keine Lieferung planen. Verl
 
 Planen Sie nur mit der vierten Zahl. Ein Teil, das nicht von der Beschichtung zurück ist, ist nächste Woche vielleicht nicht da. Bei kritischen Produkten fahren Sie ins Werk, zählen die Bunde und vergleichen die Etiketten mit der Liste.
 
-Rufen Sie Lieferungen **in der Reihenfolge der Module** ab, nicht nach Tonnage. Ein Lkw voll mit einem Produkt passt dem Hersteller; eine gemischte Ladung, die einen Bereich fertig macht, passt der Baustelle. Die Packliste muss zu jedem Karton Modul oder Bereich nennen.
+Rufen Sie Lieferungen **in der Reihenfolge der Module** ab, nicht nach Tonnage. Ein Lkw voll mit einem Produkt passt dem Hersteller; eine gemischte Ladung, die einen Bereich fertig macht, passt der Baustelle. Die Packliste muss zu jedem Karton Modul oder Bereich nennen. Der Umzugswagen wird nach Kistengröße beladen, ausgepackt wird nach Zimmern. Wie es läuft, entscheidet, wer es vorher sagt.
 
 ## Wer führt den Bestand?
 
@@ -123,7 +124,7 @@ Der Nachunternehmervertrag sollte einen Bestandsverantwortlichen verlangen. Mach
 
 **Wöchentlich:** nimmt an der gemeinsamen Zählung teil und bereitet die Anforderung für die nächsten 2 Wochen vor.
 
-Diese Person arbeitet für den Nachunternehmer und kann nicht die einzige Kontrolle sein. Der Hauptunternehmer führt den Lagerbestand selbst; beide Aufzeichnungen werden jede Woche verglichen. Lohn, Urlaub und Arbeitsanweisung bleiben beim Nachunternehmer. Der Hauptunternehmer verlangt Berichte und führt den Mitarbeiter nicht; schreiben Sie diese Grenze mit Ihrer Rechtsabteilung in den Vertrag.
+Diese Person arbeitet für den Nachunternehmer und kann nicht die einzige Kontrolle sein. Der Hauptunternehmer führt den Lagerbestand selbst; beide Aufzeichnungen werden jede Woche verglichen. Lohn, Urlaub und Arbeitsanweisung bleiben beim Nachunternehmer. Der Hauptunternehmer verlangt Berichte und führt den Mitarbeiter nicht; schreiben Sie diese Grenze mit Ihrer Rechtsabteilung in den Vertrag. Wer die Kasse führt, sollte sie nicht allein zählen. Das ist kein Misstrauen, es schützt beide Seiten vor Verdacht.
 
 ## Vertragsklauseln
 
@@ -195,7 +196,7 @@ Teilen Sie die noch nicht montierte Menge durch die Menge je Modul, und Sie wiss
 
 <div data-gorsel="envanter"></div>
 
-Stützen und Schrauben reichen für 100 Module, fertig werden aber nur **36 Module**. Das knappste Produkt setzt die Grenze. Sprechen Sie in der Wochenbesprechung über diese Zahl statt über Tonnage.
+Stützen und Schrauben reichen für 100 Module, fertig werden aber nur **36 Module**. Das knappste Produkt setzt die Grenze. Sprechen Sie in der Wochenbesprechung über diese Zahl statt über Tonnage. Ein Tisch mit 10 Tellern, 10 Gläsern und 4 Gabeln ist ein Tisch für 4 Personen.
 
 ## Lieferungen abrufen
 
@@ -211,7 +212,7 @@ Die Kolonne montiert den Stahl für 4 Module am Tag. Teilen Sie die gedeckten Mo
 | SM-16 | 20 | 5 + 2 | 13 | Beobachten |
 | CV-16 | 25 | 5 + 2 | 18 | Beobachten |
 
-Die Streben reichen 9 Tage, neue brauchen 10. Selbst bei Abruf heute wartet die Kolonne einen Tag. Für einen Tag sind 20 Streben nötig; eine kleine Lieferung dieser Größe vorzuziehen ist meist billiger, als Kran und Kolonne warten zu lassen. Die Kosten des Wartens rechnen Sie wie unter [Kranwartezeit und Kolonne](/de/posts/crane-waiting-time-and-crew).
+Die Streben reichen 9 Tage, neue brauchen 10. Selbst bei Abruf heute wartet die Kolonne einen Tag. Für einen Tag sind 20 Streben nötig; eine kleine Lieferung dieser Größe vorzuziehen ist meist billiger, als Kran und Kolonne warten zu lassen. Die Kosten des Wartens rechnen Sie wie unter [Kranwartezeit und Kolonne](/de/posts/crane-waiting-time-and-crew). Bestellt man die Gasflasche erst, wenn die Flamme ausgeht, bleibt das Essen halb roh. Anrufen muss man, sobald sie sich leicht anfühlt.
 
 Nehmen Sie als Tagesleistung den tatsächlichen Schnitt der letzten 2 Wochen. Steigt sie, rückt jeder Termin nach vorn.
 

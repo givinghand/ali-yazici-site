@@ -4,11 +4,12 @@ seo: "Was ist ein Paletten-Shuttle-AS/RS?"
 description: "Im Shuttle-AS/RS fährt auf jeder Ebene ein Fahrzeug, die Paletten stehen im Kanal hintereinander. Kanaltiefe, Lift und Annahmen in 3D, im Vergleich mit anderen Typen."
 answer: "Ein Paletten-Shuttle-AS/RS kommt ohne Regalbediengerät aus. Auf jeder Ebene bringt ein Schienenfahrzeug die Palette zum Kanal, ein kleines Shuttle trägt sie hinein, und ein Lift verbindet die Ebenen. Weil die Paletten hintereinander stehen, braucht es weniger Gassen, und die Dichte steigt; dafür ist nicht jede Palette direkt erreichbar."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, Shuttle, Shuttle-Regal, Lager, Regal]
 ---
 
-Im Lager mit Regalbediengerät arbeitet ein Gerät je Gasse; ist es belegt, wartet die nächste Palette. Das Shuttle-Lager verteilt diese Arbeit auf die Ebenen. Auf 5 Ebenen können 5 Fahrzeuge gleichzeitig fahren. Die Grenze setzt dann der Lift.
+Im Lager mit Regalbediengerät arbeitet ein Gerät je Gasse; ist es belegt, wartet die nächste Palette. Das Shuttle-Lager verteilt diese Arbeit auf die Ebenen. Auf 5 Ebenen können 5 Fahrzeuge gleichzeitig fahren. Die Grenze setzt dann der Lift. Wie in einem Wohnhaus mit nur einem Aufzug: Auch wenn auf jeder Etage ein Helfer steht, warten alle vor derselben Tür.
 
 ## So arbeitet das System
 
@@ -32,7 +33,7 @@ Manche Systeme haben kein Trägerfahrzeug; ein 4-Wege-Shuttle fährt in Gasse un
 
 ## Die richtige Kanaltiefe
 
-In einen Kanal kommt ein Artikel. Hat ein Artikel 6 Paletten, bleiben in einem Kanal für 20 Paletten 14 Plätze leer. Die Regel ist einfach: **Der Kanal sollte nicht tiefer sein als die Zahl der Paletten eines Artikels in derselben Charge.**
+In einen Kanal kommt ein Artikel. Hat ein Artikel 6 Paletten, bleiben in einem Kanal für 20 Paletten 14 Plätze leer. Die Regel ist einfach: **Der Kanal sollte nicht tiefer sein als die Zahl der Paletten eines Artikels in derselben Charge.** Denken Sie an den Fahrgast ganz hinten im vollen Kleinbus: Will er an der ersten Haltestelle raus, müssen alle vor ihm aufstehen.
 
 | Paletten je Artikel | Kanal 5 tief | Kanal 10 tief | Kanal 20 tief |
 |---:|---:|---:|---:|
@@ -40,7 +41,7 @@ In einen Kanal kommt ein Artikel. Hat ein Artikel 6 Paletten, bleiben in einem K
 | 10 | 100 % voll | 100 % voll | 50 % voll |
 | 20 | 100 % voll | 100 % voll | 100 % voll |
 
-Wird der Kanal nur von einer Seite bedient, geht die letzte Palette zuerst hinaus. Soll die erste zuerst hinaus, braucht der Kanal an beiden Enden eine Gasse. Bei Ware mit Ablaufdatum gehört diese Entscheidung ganz an den Anfang.
+Wird der Kanal nur von einer Seite bedient, geht die letzte Palette zuerst hinaus. Soll die erste zuerst hinaus, braucht der Kanal an beiden Enden eine Gasse. Bei Ware mit Ablaufdatum gehört diese Entscheidung ganz an den Anfang. Stellen Sie den neuen Joghurt im Kühlschrank nach vorn, läuft der hintere ab. Hier passiert dasselbe, nur mit Paletten.
 
 ## Unsere Annahmen
 
@@ -52,7 +53,7 @@ Die Kapazität leite ich bei diesem Typ nicht allein aus der Zahl der Gassen ab,
 
 <div data-gorsel="asrs-ornek-mekik"></div>
 
-Fahrzeuge lassen sich leicht ergänzen, ein Lift später nur schwer. Wird der Umschlag wachsen, sehen Sie den Liftschacht schon im ersten Entwurf vor.
+Fahrzeuge lassen sich leicht ergänzen, ein Lift später nur schwer. Wird der Umschlag wachsen, sehen Sie den Liftschacht schon im ersten Entwurf vor. Wer je versucht hat, in ein fertiges Haus nachträglich einen Aufzug einzubauen, weiß, was das heißt.
 
 ## Vergleich der Typen
 

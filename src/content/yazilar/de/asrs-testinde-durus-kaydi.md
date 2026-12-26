@@ -4,6 +4,7 @@ seo: "Stillstände im AS/RS-Test erfassen und Verfügbarkeit berechnen"
 description: "Trennen Sie im einstündigen Abnahmetest eine RBG-Störung vom Warten auf Paletten und sehen Sie, warum dieselben Stillstände nach einer Regel 90 % und nach der anderen 75 % ergeben."
 answer: "Die Antwort steht in der Vertragsklausel, die die Testgrenze festlegt. Gehört nur das Regalbediengerät dazu, ist das Warten auf Paletten am Einlauf extern und wird von der Messzeit abgezogen; gehört das ganze Lager dazu, zählt dieselbe Wartezeit als Stillstand der Anlage. Einigen Sie sich für jeden Stillstand auf Beginn, Ende, Ursache und Zuständigkeit, bevor jemand einen Prozentsatz ausrechnet."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, Abnahmetest, Verfügbarkeit, automatisches Lager, Regalbediengerät, Protokoll]
 ---
@@ -14,7 +15,7 @@ Schreiben Sie 2 Dinge auf, bevor Sie einen Prozentsatz berechnen: wo der Test be
 
 ## Die Testgrenze
 
-Dieselben 10 Minuten werden zu externer Wartezeit oder zu Anlagenstillstand, je nachdem, wo Sie die Grenze ziehen.
+Dieselben 10 Minuten werden zu externer Wartezeit oder zu Anlagenstillstand, je nachdem, wo Sie die Grenze ziehen. Kommt das Essen zu spät, ist dann der Koch schuld oder der Kellner? Bewerten Sie den Koch, zählt der Service nicht; bewerten Sie das Restaurant, saß der Gast trotzdem hungrig da.
 
 ![Messgrenze im AS/RS-Test: nur das Regalbediengerät oder das ganze Lager](/yazilar/saha/test-siniri-de.svg)
 
@@ -31,7 +32,7 @@ Der Test läuft von 10:00 bis 11:00 Uhr. Bediener, Fördertechnik-Team und Softw
 | D2 | 10:20–10:30 | 10 min | Keine Palette am Einlauf, RBG bereit und wartend | Bediener |
 | D3 | 10:22–10:26 | 4 min | Kein neuer Auftrag erhalten | Software |
 
-Wer die 3 Zeilen addiert, kommt auf 19 Minuten. D3 liegt aber innerhalb von D2: Weil keine Palette kam, hatte die Software keinen Auftrag zu vergeben. Dieselben Minuten zählen nicht 2-mal, der Stillstand beträgt also insgesamt **15 Minuten**. Lassen Sie die Zeile D3 stehen und vermerken Sie daneben: „überschneidet sich mit D2, nicht addiert“.
+Wer die 3 Zeilen addiert, kommt auf 19 Minuten. D3 liegt aber innerhalb von D2: Weil keine Palette kam, hatte die Software keinen Auftrag zu vergeben. Dieselben Minuten zählen nicht 2-mal, der Stillstand beträgt also insgesamt **15 Minuten**. Lassen Sie die Zeile D3 stehen und vermerken Sie daneben: „überschneidet sich mit D2, nicht addiert“. Klingeln Telefon und Haustür gleichzeitig, haben Sie nicht 2-mal 5 Minuten verloren, sondern einmal.
 
 ## Ein Protokoll, 2 Ergebnisse
 
@@ -48,7 +49,7 @@ Beide Ergebnisse sind richtig gerechnet, beantworten aber verschiedene Fragen. S
 
 ## Den Nenner prüfen
 
-Der häufigste Fehler nimmt den Zähler aus der einen und den Nenner aus der anderen Regel. Wer nur D1 abzieht und durch 60 Minuten teilt, erhält (60 − 5) ÷ 60 = 91,7 %. Diese Zahl passt zu keiner Regel: Das Warten auf die Palette wurde weder als Stillstand gezählt noch aus der Zeit herausgenommen.
+Der häufigste Fehler nimmt den Zähler aus der einen und den Nenner aus der anderen Regel. Wer nur D1 abzieht und durch 60 Minuten teilt, erhält (60 − 5) ÷ 60 = 91,7 %. Diese Zahl passt zu keiner Regel: Das Warten auf die Palette wurde weder als Stillstand gezählt noch aus der Zeit herausgenommen. Das ist, als würde man einen Schüler als abwesend führen und ihm trotzdem eine Null in den Schnitt rechnen. Eines von beiden geht, nicht beides.
 
 Prüfen Sie so: **Laufzeit + gezählter Stillstand + ausgenommene Zeit = Beobachtungszeit.** Regel A ergibt 45 + 5 + 10 = 60, Regel B 45 + 15 + 0 = 60. Stimmt die Summe nicht, hören Sie vor dem Prozentsatz auf.
 
@@ -61,6 +62,8 @@ Lassen Sie nach dem Test zuerst die Zeiten und erst danach die Quote unterschrei
 3. Lassen Sie die Vertreter beider Seiten Ursache und Zuständigkeit jedes Stillstands bestätigen. Eine strittige Zeile bleibt als „strittig“ markiert.
 4. Ist eine Zeile strittig, rechnen Sie die Quote auf beide Arten und nehmen beide in den Bericht auf.
 5. Nennen Sie die Vertragsklausel mit Testdauer, Zahl der Proben und Zielquote.
+
+Wer sich vor dem Spiel nicht einigt, wer die Zeit nimmt, wird sich danach auch über das Ergebnis streiten.
 
 Ein einstündiger Probelauf prüft das Protokoll selbst. Für die Abnahmequote gilt die Dauer aus dem Vertrag oder dem gewählten Verfahren. Wie sich FEM 9.222 und VDI 4486 unterscheiden, steht im Beitrag über [AS/RS-Normen](/de/posts/asrs-standards-guide-fem-en-vdi). Warum die Palette zu spät kam, ist eine eigene Aufgabe; siehe das [Beispiel zur Palettenspur](/de/posts/wms-wcs-plc-pallet-trace).
 

@@ -4,13 +4,14 @@ seo: "Seguir un palé por los registros de WMS, WCS y PLC"
 description: "Pedido abierto, transportador vacío y transelevador listo: siga un palé por sus registros de pedido, tarea, entrega y stock."
 answer: "Tome un solo número de palé y siga sus registros en orden: pedido (WMS), tarea de transporte (WCS), orden al transelevador y señal del sensor (PLC), confirmación de entrega y actualización del stock. El primer registro que falta le dice dónde mirar. En el ejemplo el transelevador ha dejado el palé, pero el sensor de entrada del transportador nunca comunicó la entrega."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, WMS, WCS, PLC, transelevador, almacén automático, puesta en marcha]
 ---
 
 El pedido está abierto en el WMS, el transportador está vacío y el transelevador está listo. ¿Qué registro falta según estos 3 datos?
 
-Juntos no demuestran si el palé salió de la estantería. Solo muestran que el pedido no se ha cerrado. Reduzca la búsqueda a un número de palé y lea sus registros en orden. El palé, las horas y la arquitectura de abajo son un ejemplo.
+Juntos no demuestran si el palé salió de la estantería. Solo muestran que el pedido no se ha cerrado. Reduzca la búsqueda a un número de palé y lea sus registros en orden. El palé, las horas y la arquitectura de abajo son un ejemplo. ¿Qué hace cuando no llega un paquete? No llama a toda la empresa: pone el número de seguimiento y mira dónde lo escanearon por última vez.
 
 ## 3 sistemas, 3 tareas
 
@@ -19,6 +20,8 @@ Juntos no demuestran si el palé salió de la estantería. Solo muestran que el 
 - **WMS (gestión del almacén):** sabe qué palé va a qué pedido y dónde figura el stock.
 - **WCS (control del almacén):** divide el pedido en tareas de transporte y ordena transelevador y transportador.
 - **PLC (autómata programable):** mueve el motor, lee el sensor e informa «terminado» o «fallo».
+
+En un restaurante, el WMS sería la caja que toma el pedido, el WCS el jefe de cocina que dice «primero la sopa de la mesa 4» y el PLC la mano que enciende el fuego.
 
 Este reparto no es igual en todos los proyectos. En algunas instalaciones el software del proveedor del transelevador asume parte del WCS; en otras el WMS escribe las tareas directamente al transelevador. Abra la lista de mensajes de su proyecto antes de decidir responsabilidades con este esquema.
 
@@ -37,7 +40,7 @@ Los registros del palé P-000418, uno junto a otro:
 | 09:15:33 | WCS | Pasaron 30 segundos sin confirmación de entrega | Existe |
 | – | WMS | Stock actualizado a «en zona de expedición» | **Falta** |
 
-La primera fila que falta es la de 09:15:03. La del WMS también falta, pero es una consecuencia: el stock no se actualiza hasta confirmar la entrega. La búsqueda empieza en el sensor B12.
+La primera fila que falta es la de 09:15:03. La del WMS también falta, pero es una consecuencia: el stock no se actualiza hasta confirmar la entrega. La búsqueda empieza en el sensor B12. Como cuando se va la luz en casa: primero se mira el cuadro eléctrico, no se cambia la bombilla de cada habitación.
 
 ## Qué indica el primer hueco
 
@@ -61,6 +64,8 @@ Nombre un responsable de cada mensaje antes de empezar las pruebas. Durante un f
 | Orden al transelevador | WCS | PLC | 5 s | Responsable del WCS |
 | Señal de entrega | PLC | WCS | 30 s | Equipo de control |
 | Confirmación de stock | WCS | WMS | 10 s | Responsable del WCS |
+
+En una cocina compartida sin turnos de fregar, cuando el fregadero está lleno todos son inocentes.
 
 Los tiempos son ejemplos; tome los suyos de la lista de interfaces. Anote también la empresa de cada fila en la [matriz de alcance y responsabilidades](/es/glossary/interface-matrix).
 

@@ -4,13 +4,14 @@ seo: "Eine Palette durch WMS, WCS und SPS verfolgen"
 description: "Auftrag offen, Förderer leer, Regalbediengerät bereit: Verfolgen Sie eine Palette durch Auftrag, Fahrbefehl, Übergabe und Bestand."
 answer: "Nehmen Sie eine einzige Palettennummer und verfolgen Sie die Datensätze der Reihe nach: Auftrag (WMS), Transportauftrag (WCS), Fahrbefehl und Sensorsignal (SPS), Übergabebestätigung und Bestandsbuchung. Der erste fehlende Datensatz zeigt, wo Sie suchen müssen. Im Beispiel hat das Gerät die Palette abgesetzt, aber der Sensor am Förderereinlauf hat die Übergabe nie gemeldet."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, WMS, WCS, SPS, Regalbediengerät, automatisches Lager, Inbetriebnahme]
 ---
 
 Der Auftrag ist im WMS offen, der Förderer ist leer und das Regalbediengerät bereit. Welcher Datensatz fehlt, wenn man nur diese 3 Tatsachen kennt?
 
-Zusammen beweisen sie nicht, ob die Palette das Regal verlassen hat. Sie zeigen nur, dass der Auftrag nicht abgeschlossen ist. Grenzen Sie die Suche auf eine Palettennummer ein und lesen Sie ihre Datensätze der Reihe nach. Palette, Uhrzeiten und Anlagenaufbau unten sind ein Beispiel.
+Zusammen beweisen sie nicht, ob die Palette das Regal verlassen hat. Sie zeigen nur, dass der Auftrag nicht abgeschlossen ist. Grenzen Sie die Suche auf eine Palettennummer ein und lesen Sie ihre Datensätze der Reihe nach. Palette, Uhrzeiten und Anlagenaufbau unten sind ein Beispiel. Was tun Sie, wenn ein Paket nicht ankommt? Sie rufen nicht die ganze Firma an, Sie geben die Sendungsnummer ein und sehen nach, wo es zuletzt gescannt wurde.
 
 ## 3 Systeme, 3 Aufgaben
 
@@ -19,6 +20,8 @@ Zusammen beweisen sie nicht, ob die Palette das Regal verlassen hat. Sie zeigen 
 - **WMS (Lagerverwaltung):** weiß, welche Palette zu welchem Auftrag gehört und wo der Bestand steht.
 - **WCS (Lagersteuerung):** zerlegt den Auftrag in Transportaufträge und reiht Regalbediengerät und Förderer.
 - **SPS (Maschinensteuerung):** treibt den Motor an, liest den Sensor und meldet „fertig“ oder „Störung“.
+
+In der Sprache des Restaurants: WMS ist die Kasse, die bestellt, WCS der Küchenchef, der „zuerst die Suppe für Tisch 4“ ruft, und PLC die Hand, die den Herd anmacht.
 
 Diese Aufteilung ist nicht in jedem Projekt gleich. In manchen Anlagen übernimmt die Software des Kranlieferanten einen Teil des WCS, in anderen schreibt das WMS die Aufträge direkt an das Gerät. Öffnen Sie die Telegrammliste Ihres Projekts, bevor Sie anhand dieses Schemas über Zuständigkeiten entscheiden.
 
@@ -37,7 +40,7 @@ Die Datensätze der Palette P-000418 nebeneinander:
 | 09:15:33 | WCS | 30 Sekunden vorbei, keine Übergabebestätigung | Vorhanden |
 | – | WMS | Bestand auf „im Versandbereich“ gebucht | **Fehlt** |
 
-Die erste fehlende Zeile ist 09:15:03. Die WMS-Zeile fehlt auch, aber als Folge: Der Bestand wird erst gebucht, wenn die Übergabe bestätigt ist. Die Suche beginnt am Sensor B12.
+Die erste fehlende Zeile ist 09:15:03. Die WMS-Zeile fehlt auch, aber als Folge: Der Bestand wird erst gebucht, wenn die Übergabe bestätigt ist. Die Suche beginnt am Sensor B12. Wie beim Stromausfall zu Hause: Sie sehen zuerst nach der Sicherung und tauschen nicht in jedem dunklen Zimmer die Birne.
 
 ## Worauf die erste Lücke deutet
 
@@ -61,6 +64,8 @@ Benennen Sie vor Testbeginn für jedes Telegramm einen Verantwortlichen. Bei ein
 | Fahrbefehl | WCS | SPS | 5 s | WCS-Verantwortliche |
 | Übergabesignal | SPS | WCS | 30 s | Steuerungsteam |
 | Bestandsbestätigung | WCS | WMS | 10 s | WCS-Verantwortliche |
+
+In einer WG-Küche ohne Spülplan ist jeder unschuldig, wenn das Becken voll ist.
 
 Die Zeitgrenzen sind Beispiele; nehmen Sie Ihre aus der Schnittstellenliste. Tragen Sie die Firma hinter jeder Zeile auch in die [Matrix für Leistungsumfang und Zuständigkeiten](/de/glossary/interface-matrix) ein.
 

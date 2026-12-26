@@ -4,14 +4,14 @@ seo: "Fiyat farkı nasıl hesaplanır?"
 description: "10 milyon TL’lik hakedişte genel ve ağırlıklı endeks sonuçları neden ayrışıyor? Ay, katsayı ve yuvarlama etkisini inceleyin."
 answer: "Kamu yapım işlerinde fiyat farkı F = An × B × (Pn − 1) formülüyle hesaplanır. An fiyat farkına esas tutar, B sabit katsayı (0,90), Pn endeks oranıdır. Genel yöntemde Pn tek endeksten, ağırlıklı yöntemde ihale dokümanındaki katsayılarla 8 terimden gelir; 10 milyon TL’lik örnekte 2 sonuç arasında 582.976,35 TL fark vardır. Hangi yöntemin geçerli olduğunu sözleşme ve ihale dokümanı belirler."
 date: 2026-04-24
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [fiyat-farkı, hakediş, Yİ-ÜFE, TÜFE, kamu-ihale]
 ---
 
 10 milyon liralık örnekte genel endeksle ağırlıklı hesabın arasında **582.976,35 TL** var. Yöntemi sözleşme ve ihale dokümanı belirliyor. 2 hesap arasındaki farkı anlamak için endeks kodlarını ve ayları karşılaştıralım.
 
-Yanlış aya veya seriye ait endeks seçilirse formül doğru olsa da sonuç yanlış çıkar. [Fiyat farkı aracı](/araclar/fiyat-farki) seçtiğiniz aylara ait endeksleri yükler; kodları ihale dokümanınızla karşılaştırın.
+Yanlış aya veya seriye ait endeks seçilirse formül doğru olsa da sonuç yanlış çıkar. [Fiyat farkı aracı](/araclar/fiyat-farki) seçtiğiniz aylara ait endeksleri yükler; kodları ihale dokümanınızla karşılaştırın. Mantığı aslında basit: işi aldığınız gün simit 10 lira, yaptığınız gün 15 lira ise aradaki 5 lirayı kimin ödeyeceğini bu formül söyler.
 
 ## Formül
 
@@ -20,6 +20,8 @@ Yanlış aya veya seriye ait endeks seçilirse formül doğru olsa da sonuç yan
 - **An:** Fiyat farkına esas hakediş tutarı. Onaylı iş programında o ay yapılması gereken işin sözleşme fiyatlarıyla tutarı.
 - **B:** Sabit katsayı, **0,90**. Hakedişin %90'ı için fiyat farkı hesaplanır; kalan %10, yüklenici kârı kabul edildiğinden fiyat farkı almaz.
 - **Pn:** Fiyat farkı katsayısı. Girdilerin ihale ayından uygulama ayına ne kadar pahalandığını ağırlıklı olarak gösterir.
+
+Pn’i alışveriş sepetinizin zammı gibi okuyun. Pn 1,20 çıktıysa aynı sepet ihale gününe göre %20 pahalanmış demektir.
 
 ## Pn nasıl kurulur?
 
@@ -67,7 +69,7 @@ Bazı sözleşmelerde ağırlıklı formül yerine **genel endeks** yöntemi ön
 
 Tablodaki Pn 6 haneye yuvarlandığı için elle yapılan çarpma birkaç lira farklı çıkar; araç yuvarlanmamış katsayıyı kullanır. Resmî hesapta kaç hane kullanılacağını ihale dokümanınızdan kontrol edin.
 
-Ağırlıklı sütunda örnek katsayılar kullanıldı: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (motorin) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Aradaki 582.976,35 TL, bu ağırlıklarla oluşan sepetin genel endeksten hızlı artmasından gelir; başka katsayılarla sonuç ters dönebilir. Geçerli yöntemi sonucun büyüklüğüne bakarak değil, sözleşmeden okuyun.
+Ağırlıklı sütunda örnek katsayılar kullanıldı: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (motorin) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Aradaki 582.976,35 TL, bu ağırlıklarla oluşan sepetin genel endeksten hızlı artmasından gelir; başka katsayılarla sonuç ters dönebilir. Geçerli yöntemi sonucun büyüklüğüne bakarak değil, sözleşmeden okuyun. Genel endeks ülkenin ortalama mutfağıdır, ağırlıklı formül sizin mutfağınız. Evde çok et pişiyorsa ete gelen zam ortalamadan önce sizi yakar.
 
 Fiyat farkını her ay ayrı ayrı hesaplayıp birikimli toplamını izleyin; aynı satır nakit akışı planına da girer.
 
@@ -80,7 +82,7 @@ Pn 1'in altına düşerse (endeks gerilerse) fiyat farkı **negatif** olur ve ha
 | 1,03 | 10.000.000 × 0,90 × 0,03 | **+270.000 TL** | Hakedişe eklenir |
 | 0,97 | 10.000.000 × 0,90 × (−0,03) | **−270.000 TL** | Hakedişten kesilir |
 
-Eksi işareti hesap hatası değildir; endeksin ihale ayına göre %3 gerilediğini gösterir.
+Eksi işareti hesap hatası değildir; endeksin ihale ayına göre %3 gerilediğini gösterir. Terazi 2 yöne de tartar; fiyat düştüğünde fark bu kez idareye gider.
 
 ## Sık yapılan hatalar
 

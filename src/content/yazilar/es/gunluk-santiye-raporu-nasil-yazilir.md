@@ -4,14 +4,14 @@ seo: "Cómo escribir un parte diario de obra"
 description: "Cuente una sola vez a quien trabaja en los 2 turnos. Esperas, producción del día y entregas en un parte de ejemplo."
 answer: "Reste una vez del total de los turnos a quien trabaja en los dos: con 18 de día, 10 de tarde y 4 en ambos hay 24 encofradores distintos en obra. El parte diario anota el mismo día clima, cuadrillas y máquinas, trabajo por zona, entregas, órdenes, inspecciones, retrasos y fotos. Lo terminado y lo aceptado se escriben aparte."
 date: 2026-08-10
-updated: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [dirección de obra, informes, documentos, pagos, conceptos básicos]
 ---
 
 18 encofradores estaban en el turno de día y 10 en el de tarde. 4 hicieron los dos. El parte muestra **24 encofradores distintos**; para el total de horas hace falta la hora de entrada y salida de cada uno.
 
-Un parte diario debe mostrar quién estaba en obra, qué se terminó y por qué se paró un trabajo. 3 meses después se vuelve a abrir para un pago o una petición de plazo.
+Un parte diario debe mostrar quién estaba en obra, qué se terminó y por qué se paró un trabajo. 3 meses después se vuelve a abrir para un pago o una petición de plazo. ¿Recuerda qué comió el martes pasado? Tampoco nadie recuerda cuánta gente había en obra un martes de hace 3 meses.
 
 ## Por qué importa
 
@@ -19,6 +19,8 @@ Un parte diario debe mostrar quién estaba en obra, qué se terminó y por qué 
 - **Prueba:** adicionales, retrasos y peticiones de ampliación se apoyan en lo escrito ese día.
 - **Control:** la diferencia entre el personal que declara un subcontratista y el contado en obra solo se ve en los registros diarios.
 - **Planificación:** el rendimiento real es el dato más fiable para estimar lo que viene.
+
+El parte es la cámara del coche en la obra. Casi siempre parece grabar para nada, y el día del choque es lo primero que se mira.
 
 ## Qué debe incluir
 
@@ -57,7 +59,7 @@ Las 51 personas salen así: encofrado 18 + 10 − 4 = 24, otras cuadrillas 12 + 
 
 Multiplique la espera por el número de personas: lluvia 6 × 1,50 = 9,0, grúa 18 × 0,75 = 13,5 horas-persona. Ese día se esperaron **22,5 horas-persona**. En lugar de «la lluvia afectó al trabajo», escriba la hora, la cuadrilla y cuántos eran. La cuenta cambia si parte de la cuadrilla pasa a otro trabajo: [la grúa esperó 2 horas, ¿y la cuadrilla?](/es/posts/crane-waiting-time-and-crew)
 
-«Terminado» y «aceptado» son 2 etapas. Si el trabajo está hecho pero no inspeccionado, añada «pendiente de inspección».
+«Terminado» y «aceptado» son 2 etapas. Si el trabajo está hecho pero no inspeccionado, añada «pendiente de inspección». Los vasos pueden estar lavados, pero no se ha terminado hasta que alguien mira uno a contraluz.
 
 ## Seguir un retraso
 
@@ -81,7 +83,7 @@ Hora, zona y número de foto deben ser iguales en los 5 documentos; si difieren,
 
 ## Parte, pagos y reclamaciones
 
-El parte diario no es por sí solo un documento de pago, pero sostiene muchos otros. Muestra qué día, con qué orden y con cuántas personas se hizo un trabajo adicional; el proceso está en [trabajos adicionales y precios nuevos](/es/posts/variations-and-new-unit-rates). Anota la causa y la duración de los retrasos, el primer paso para mostrar su efecto en el programa. Junto con las hojas de medición acorta las discusiones de la [certificación](/es/posts/what-is-a-progress-payment-hakedis).
+El parte diario no es por sí solo un documento de pago, pero sostiene muchos otros. Muestra qué día, con qué orden y con cuántas personas se hizo un trabajo adicional; el proceso está en [trabajos adicionales y precios nuevos](/es/posts/variations-and-new-unit-rates). Anota la causa y la duración de los retrasos, el primer paso para mostrar su efecto en el programa. Junto con las hojas de medición acorta las discusiones de la [certificación](/es/posts/what-is-a-progress-payment-hakedis). Con buenos partes la discusión es corta: se abre la carpeta, se encuentra la página y todos vuelven al trabajo.
 
 ## ¿Papel o digital?
 

@@ -4,14 +4,14 @@ seo: "Metrajda doğruluk: yöntem ve kontrol"
 description: "Bir duvarda 2 ölçümün farkını bulun. Kapı boşluğu, pafta revizyonu ve ölçüm kuralını metraj cetvelinde kontrol edin."
 answer: "2 ölçüm arasındaki farkı yorumlamadan önce aynı pafta revizyonuna ve aynı ölçü kuralına dayandıklarını kontrol edin. Örnekte bir duvar 16,80 m² ve 16,74 m² ölçülür; kapı boşluğu düşülünce net miktarlar 14,60 ve 14,54 m² olur, fark %0,4’tür. Güvenilir metraj için poz tanımı ve ölçü kuralı yazılı, cetvel izlenebilir olmalı, sonucu ikinci bir kişi kontrol etmelidir."
 date: 2026-03-06
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [metraj, teknik-ofis, keşif, hakediş]
 ---
 
 Bir duvarı ilk ölçümde 16,80 m², 2. ölçümde 16,74 m² buldunuz. Kapı boşluğunu düşmeden önce pafta revizyonunu ve alınan boyu karşılaştırın. Net miktardaki farkı ancak 2 ölçüm de aynı kurala dayanıyorsa yorumlayabilirsiniz.
 
-Teklif, sipariş ve hakediş miktarları aynı paftaya dayanabilir. Paftadaki bir ölçü hatası düzeltilmezse siparişe ve hakedişe de yansır; bu yüzden aşağıdaki kontroller miktar çıkarılırken yapılır.
+Teklif, sipariş ve hakediş miktarları aynı paftaya dayanabilir. Paftadaki bir ölçü hatası düzeltilmezse siparişe ve hakedişe de yansır; bu yüzden aşağıdaki kontroller miktar çıkarılırken yapılır. Terzi mezurayı bir kere yanlış tutarsa yalnız kol kısa olmaz; kumaş da yanlış alınmış, para da yanlış ödenmiştir.
 
 ## 1. Önce poz listesi
 
@@ -19,11 +19,11 @@ Metraja başlamadan iş kalemleri (pozlar) ve tanımları netleşmeli. Aynı ima
 
 ## 2. Ölçü kuralını yazın
 
-Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi kurallar her projede aynı uygulanmalı. Kural yazılı değilse 2 mühendis aynı paftadan farklı sonuç çıkarır. Kuralları tek sayfada toplayıp metraj cetveline ekleyin.
+Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi kurallar her projede aynı uygulanmalı. Kural yazılı değilse 2 mühendis aynı paftadan farklı sonuç çıkarır. Kuralları tek sayfada toplayıp metraj cetveline ekleyin. Tavla bile oynanmadan önce “kapı kaç sayılıyor?” diye sorulur; kuralı oyunun ortasında konuşanlar oyunu bitiremez.
 
 ## 3. Metraj cetveli düzeni
 
-İyi bir metraj cetvelinde her satır izlenebilir olmalı: **pafta no, aks/kat, açıklama, adet × boyutlar, miktar**. Yalnızca "Toplam 1.240 m³" yazan bir tablo kontrol edilemez. Kat ve blok bazlı ara toplamlar, hem iş programına hem hakedişe doğrudan taşınabilir.
+İyi bir metraj cetvelinde her satır izlenebilir olmalı: **pafta no, aks/kat, açıklama, adet × boyutlar, miktar**. Yalnızca "Toplam 1.240 m³" yazan bir tablo kontrol edilemez. Kat ve blok bazlı ara toplamlar, hem iş programına hem hakedişe doğrudan taşınabilir. Restoran hesabında yalnız toplam yazsaydı öder miydiniz? Önce kaç çorba, kaç kebap yazılmış ona bakarsınız.
 
 ### Kapı boşluklu bir duvar
 
@@ -47,6 +47,8 @@ Her ana kalem için bağımsız bir sağlama yapılmalı:
 - Donatı tonajı / beton hacmi (kg/m³) benzer projelerle uyumlu mu?
 - Duvar alanı ile sıva ve boya alanları birbirini tutuyor mu?
 
+Mantık market poşetindeki gibidir: 3 kişilik akşam yemeği için 12 ekmek aldıysanız hesap makinesine gerek kalmadan bir şeyin ters gittiğini anlarsınız.
+
 Oranlar yaklaşık kontroldür; yanlış birim ya da unutulmuş kat gibi büyük farkları gösterir. Bu oranları [kaba yapı ön maliyet hesabında](/araclar/kaba-yapi-maliyet) da görebilirsiniz. Metraj henüz yokken toplam tutarı sınamak için Bakanlığın m² bedelini kullanan [yapı yaklaşık maliyeti aracı](/araclar/yapi-yaklasik-maliyet) kullanılabilir.
 
 ## 5. Revizyonları işleyin
@@ -55,7 +57,7 @@ Proje revize olduğunda metrajın hangi kısmının etkilendiği kayda geçmeli.
 
 ## 6. 2. göz
 
-Kritik kalemlerde metrajı çıkaran ile kontrol eden farklı kişi olmalı. Kontrol, sonucu tekrar hesaplamak değil, **örnekleme** yaparak birkaç satırı paftadan doğrulamak ve oranlara bakmaktır.
+Kritik kalemlerde metrajı çıkaran ile kontrol eden farklı kişi olmalı. Kontrol, sonucu tekrar hesaplamak değil, **örnekleme** yaparak birkaç satırı paftadan doğrulamak ve oranlara bakmaktır. Kendi yazdığınız mesajdaki harf hatasını siz göremezsiniz, karşınızdaki ilk saniyede görür.
 
 ## Metraj kontrol listesi
 
@@ -79,4 +81,3 @@ Toplam miktarın, benzer yapılardaki tipik oranlarla karşılaştırılmasıdı
 
 **Hakediş metrajı proje metrajından neden farklı çıkar?**
 Hakediş, sahada fiilen yapılan ve ataşmanla ölçülen işe göre ödenir. Saha değişiklikleri, revizyonlar ve yapılmayan kalemler bu farkı yaratır. Bütçe metrajı ile imalat metrajı arasında bu nedenle açıklanabilir farklar olabilir.
-

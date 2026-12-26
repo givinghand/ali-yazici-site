@@ -4,17 +4,18 @@ seo: "Paletten-AS/RS: So wird ein Lager mit RBG geplant"
 description: "Wie Gassenbreite, Feldlänge, Ebenenabstand und Palettentyp die Kapazität eines Lagers mit Regalbediengerät bestimmen. 3D-Zeichnungen, Annahmen und Vergleich mit anderen AS/RS-Typen."
 answer: "Im Paletten-AS/RS mit Regalbediengerät fährt in jeder Gasse eine Maschine auf einer Schiene und bedient die Regale auf beiden Seiten. Für den Vorentwurf rechnet man mit 1,5–1,8 m Gassenbreite für Europaletten und 1,7–2,0 m für Paletten von 1000 × 1200 mm. Die Kapazität ergibt sich aus Gassen, Regaltiefe, Ebenen und Paletten je Feld."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, Regalbediengerät, Lager, Palettenregal, Regal]
 ---
 
-Wie viele Paletten passen in dasselbe Gebäude? Die Antwort steckt in den wenigen Zentimetern zwischen 2 Paletten. Stimmen Feldlänge, Gassenbreite und Ebenenabstand nicht, halten weder Kapazität noch Kosten. Dieser Beitrag beschreibt die Maße eines Palettenlagers mit Regalbediengerät und die Annahmen, mit denen ich im [Kostenrechner für Automatiklager](/de/tools/asrs-turnkey) arbeite.
+Wie viele Paletten passen in dasselbe Gebäude? Die Antwort steckt in den wenigen Zentimetern zwischen 2 Paletten. Stimmen Feldlänge, Gassenbreite und Ebenenabstand nicht, halten weder Kapazität noch Kosten. Dieser Beitrag beschreibt die Maße eines Palettenlagers mit Regalbediengerät und die Annahmen, mit denen ich im [Kostenrechner für Automatiklager](/de/tools/asrs-turnkey) arbeite. Wie auf einem Parkplatz, auf dem die Linien um 10 cm verrutschen: Das letzte Auto der Reihe passt nicht mehr hinein.
 
 ## So arbeitet das System
 
 <div data-gorsel="asrs-palet-sistem"></div>
 
-Das Gerät steht auf einer Bodenschiene und wird oben geführt. Während es durch die Gasse fährt, hebt sich gleichzeitig der Hubwagen. Deshalb bestimmt die längere der beiden Bewegungen die Zeit. Vor dem Feld fahren die Gabeln nach links oder rechts aus: Das Gerät holt und bringt Paletten auf **beiden Seiten** der Gasse.
+Das Gerät steht auf einer Bodenschiene und wird oben geführt. Während es durch die Gasse fährt, hebt sich gleichzeitig der Hubwagen. Deshalb bestimmt die längere der beiden Bewegungen die Zeit. Vor dem Feld fahren die Gabeln nach links oder rechts aus: Das Gerät holt und bringt Paletten auf **beiden Seiten** der Gasse. Stellen Sie sich vor, Sie könnten den Flur entlanglaufen, während der Aufzug noch hochfährt. Genau das macht die Maschine.
 
 Bei diesem Typ steht das Regal frei im Gebäude. Dach und Fassade trägt ein eigenes Tragwerk aus Stahl oder Beton. Trägt das Regal auch das Gebäude, wird daraus ein [Lager in Silobauweise](/de/posts/rack-supported-asrs-warehouse).
 
@@ -35,13 +36,13 @@ Zahl der Ebenen, Feldlänge und Palettentyp kommen aus dem Projekt, denn sie sin
 
 Die Gebäudebreite ist keine eigene Eingabe, sondern ein Ergebnis: Regaltiefen, Gassen, die Abstände zwischen Regalen Rücken an Rücken und der Randzuschlag werden addiert. Ist ein Grundstück oder eine Gebäudebreite vorgegeben, dient dieser Wert nur zur Kontrolle. Ist die errechnete Breite größer, müssen Gassenzahl oder Regaltiefe geändert werden.
 
-Steht der Palettentyp noch nicht fest, führt eine einzige Kapazitätszahl in die Irre. Dann stehen 2 Ergebnisse nebeneinander: so viele Standardpaletten, so viele Europaletten.
+Steht der Palettentyp noch nicht fest, führt eine einzige Kapazitätszahl in die Irre. Dann stehen 2 Ergebnisse nebeneinander: so viele Standardpaletten, so viele Europaletten. Auch die Frage „Wie viele passen in den Kleinbus?“ hängt davon ab, wer einsteigt.
 
 ## Rechenbeispiel
 
 <div data-gorsel="asrs-ornek-palet"></div>
 
-Im selben Gebäude ändert allein der Palettentyp die Kapazität. Schreiben Sie vor der Anfrage auf, für welche Palette die Kapazität gilt. 2 Anbieter können dieselbe Zahl nennen, obwohl einer Europaletten und der andere Standardpaletten gezählt hat.
+Im selben Gebäude ändert allein der Palettentyp die Kapazität. Schreiben Sie vor der Anfrage auf, für welche Palette die Kapazität gilt. 2 Anbieter können dieselbe Zahl nennen, obwohl einer Europaletten und der andere Standardpaletten gezählt hat. Zählt der eine in Mokkatassen und der andere in Wassergläsern, sagt „10 Stück“ bei beiden gar nichts.
 
 ## Vergleich der Typen
 
@@ -58,7 +59,7 @@ Bei einfachtiefer Lagerung ist jede Palette direkt erreichbar. Ein [Shuttle-Lage
 - Ein Gerät je Gasse deckt die Bewegungen je Stunde ab.
 - Die Paletten sind unbeschädigt und haben ein einheitliches Maß.
 
-In jeder Gasse arbeitet ein Gerät. Wächst der Umschlag, braucht es weitere Gassen; was das für das Budget bedeutet, zeigt der [Vergleich von 6 und 8 Gassen](/de/posts/what-drives-asrs-warehouse-cost#6-oder-8-gassen).
+In jeder Gasse arbeitet ein Gerät. Wächst der Umschlag, braucht es weitere Gassen; was das für das Budget bedeutet, zeigt der [Vergleich von 6 und 8 Gassen](/de/posts/what-drives-asrs-warehouse-cost#6-oder-8-gassen). Wächst der Verkehr, passt kein zweites Auto in dieselbe Spur. Sie brauchen eine weitere Spur.
 
 ## Häufige Fragen
 

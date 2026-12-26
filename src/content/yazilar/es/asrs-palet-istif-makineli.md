@@ -4,17 +4,18 @@ seo: "AS/RS de palés: cómo se diseña con transelevadores"
 description: "Ancho de pasillo, longitud de módulo, paso entre niveles y tipo de palé fijan la capacidad de un almacén con transelevadores. Dibujos 3D, supuestos y comparación de tipos de AS/RS."
 answer: "En un AS/RS de palés con transelevadores, una máquina guiada por carril trabaja en cada pasillo y atiende las estanterías de ambos lados. En el diseño previo se toma un pasillo de 1,5–1,8 m para europalés y de 1,7–2,0 m para palés de 1000 × 1200 mm. La capacidad es el producto de pasillos, profundidad, niveles y palés por módulo."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, transelevador, almacén, estantería de palés, estanterías]
 ---
 
-¿Cuántos palés caben en el mismo edificio? La respuesta está en los pocos centímetros que separan 2 palés. Si la longitud del módulo, el ancho de pasillo y el paso entre niveles no son correctos, ni la capacidad ni el coste se sostienen. Este artículo explica las medidas de un almacén de palés con transelevadores y los supuestos que uso en la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey).
+¿Cuántos palés caben en el mismo edificio? La respuesta está en los pocos centímetros que separan 2 palés. Si la longitud del módulo, el ancho de pasillo y el paso entre niveles no son correctos, ni la capacidad ni el coste se sostienen. Este artículo explica las medidas de un almacén de palés con transelevadores y los supuestos que uso en la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey). Como en un aparcamiento donde las líneas se mueven 10 cm: el último coche de la fila ya no cabe.
 
 ## Cómo funciona
 
 <div data-gorsel="asrs-palet-sistem"></div>
 
-La máquina se apoya en un carril en el suelo y una guía la sujeta arriba. Mientras avanza por el pasillo, el carro de elevación sube al mismo tiempo, así que el movimiento más largo marca la duración. Delante del hueco, las horquillas salen a la izquierda o a la derecha: la máquina coge y deja palés a **ambos lados** del pasillo.
+La máquina se apoya en un carril en el suelo y una guía la sujeta arriba. Mientras avanza por el pasillo, el carro de elevación sube al mismo tiempo, así que el movimiento más largo marca la duración. Delante del hueco, las horquillas salen a la izquierda o a la derecha: la máquina coge y deja palés a **ambos lados** del pasillo. Imagine avanzar por el pasillo mientras el ascensor todavía sube: eso es justo lo que hace la máquina.
 
 En este tipo la estantería está suelta dentro de un edificio. Otra estructura, de acero o de hormigón, sostiene la cubierta y la fachada. Si la estantería sostiene también el edificio, el sistema pasa a ser un [almacén autoportante](/es/posts/rack-supported-asrs-warehouse).
 
@@ -35,13 +36,13 @@ El número de niveles, la longitud del módulo y el tipo de palé vienen del pro
 
 El ancho del edificio no es un dato aparte, sino un resultado: se suman las profundidades de estantería, los pasillos, los huecos entre estanterías espalda con espalda y el margen lateral. Si ya tiene un terreno o un ancho de edificio, ese valor solo sirve de control. Si el ancho calculado es mayor, hay que cambiar el número de pasillos o la profundidad.
 
-Si el tipo de palé no está decidido, una sola cifra de capacidad engaña. En ese caso se dan 2 resultados juntos: tantos palés estándar, tantos europalés.
+Si el tipo de palé no está decidido, una sola cifra de capacidad engaña. En ese caso se dan 2 resultados juntos: tantos palés estándar, tantos europalés. «¿Cuánta gente cabe en esta furgoneta?» también depende de quién suba.
 
 ## Ejemplo de cálculo
 
 <div data-gorsel="asrs-ornek-palet"></div>
 
-En el mismo edificio, cambiar solo el tipo de palé cambia la capacidad. Antes de pedir ofertas, escriba a qué palé se refiere. 2 proveedores pueden dar la misma cifra y haber contado uno europalés y el otro palés estándar.
+En el mismo edificio, cambiar solo el tipo de palé cambia la capacidad. Antes de pedir ofertas, escriba a qué palé se refiere. 2 proveedores pueden dar la misma cifra y haber contado uno europalés y el otro palés estándar. Si uno cuenta en tacitas de café y otro en vasos de agua, que los dos digan «10» no significa nada.
 
 ## Frente a otros tipos
 
@@ -58,7 +59,7 @@ En simple profundidad se llega directamente a cada palé. Un [almacén con shutt
 - Una máquina por pasillo cubre los movimientos por hora.
 - Los palés están en buen estado y tienen la misma medida.
 
-En cada pasillo trabaja una máquina. Si crecen los movimientos, hay que añadir pasillos; la [comparación de 6 y 8 pasillos](/es/posts/what-drives-asrs-warehouse-cost#6-u-8-pasillos) muestra su efecto en el presupuesto.
+En cada pasillo trabaja una máquina. Si crecen los movimientos, hay que añadir pasillos; la [comparación de 6 y 8 pasillos](/es/posts/what-drives-asrs-warehouse-cost#6-u-8-pasillos) muestra su efecto en el presupuesto. Cuando crece el tráfico no caben 2 coches en el mismo carril: hay que abrir otro.
 
 ## Preguntas frecuentes
 

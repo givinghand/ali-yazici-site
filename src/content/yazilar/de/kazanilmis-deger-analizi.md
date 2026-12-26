@@ -4,10 +4,12 @@ seo: "Fertigstellungswertanalyse (Earned Value, EVM)"
 description: "Kosten- und Terminleistung mit PV, EV und AC messen und CPI und SPI zum selben Stichtag deuten."
 answer: "Der verbrauchte Anteil des Budgets zeigt nicht den tatsächlichen Fortschritt. Die Fertigstellungswertanalyse (EVM) vergleicht den Budgetwert der erledigten Arbeit (EV) mit den Istkosten (AC) und dem Planwert (PV) zum selben Stichtag: CPI = EV ÷ AC und SPI = EV ÷ PV. Auch bei verspäteter Arbeit treffen sich EV und PV am Ende, prüfen Sie den Endtermin also gesondert."
 date: 2026-06-19
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [Fertigstellungswert, EVM, Kostenkontrolle, Terminplanung, Berichtswesen]
 ---
+
+Sie kochen einen großen Topf Eintopf, 60 % des Einkaufsgelds sind weg. Die Zwiebeln sind geschnitten, der Topf ist noch leer. Viel Geld ausgegeben heißt nicht viel gekocht.
 
 Dass 60 % des Budgets ausgegeben sind, sagt wenig darüber, wie viel fertig ist. Ermitteln Sie zuerst den Budgetwert der erledigten Arbeit. Verglichen mit den Istkosten zum selben Stichtag ergibt er die Kostenleistung, verglichen mit dem Planwert den Fortschritt gegenüber dem Terminplan.
 
@@ -19,12 +21,16 @@ Das ist die **Fertigstellungswertmethode** (Earned Value Management, [EVM](https
 - **EV (Fertigstellungswert):** Budgetwert der bis heute **tatsächlich erledigten** Arbeit. Ausgeführte Menge × Einheitspreis im Budget.
 - **AC (Istkosten):** Der für die erledigte Arbeit tatsächlich ausgegebene Betrag.
 
+In der Küche gesprochen: PV ist Ihr Versprechen, dass um 6 Uhr der halbe Topf fertig ist, EV das, was um 6 wirklich gar ist, und AC das Geld, das Sie im Supermarkt gelassen haben.
+
 ## Abweichungen und Kennzahlen
 
 - **Kostenabweichung** CV = EV − AC. Ist sie negativ, kostet die Arbeit mehr als im Budget.
 - **Terminabweichung** SV = EV − PV. Ist sie negativ, liegen wir hinter dem Plan.
 - **CPI** = EV ÷ AC. Unter 1 bringt jede ausgegebene Lira weniger als eine Lira Leistung.
 - **SPI** = EV ÷ PV. Unter 1 geht es langsamer voran als geplant.
+
+Fällt der CPI unter 1, frisst der Bau Ihr Geld: 1 Lira geht raus, auf der Baustelle kommt weniger an. Über 1 können Sie ruhig so weitermachen. Der SPI ist Ihre Uhr; unter 1 laufen Sie dem Bus hinterher.
 
 ## Ein Beispiel
 
@@ -50,7 +56,7 @@ Die 3 Werte und 2 Kennzahlen des Monats 1 mit vollem Namen:
 
 **Monat 1:** CPI = 450.000 ÷ 480.000 = 0,9375. Jede ausgegebene 1 TL brachte 0,94 TL Leistung. SPI = 450.000 ÷ 500.000 = 0,90; die Arbeit liegt 10 % hinter dem Plan. Bleibt die Kostenleistung so, ergibt sich EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
 
-**Monat 5:** Die Prognose liegt **1.078.431 TL** oder 10,8 % über dem Budget. Im Monat 1 waren es 666.667 TL; ab Monat 2 pendelte sich der CPI um 0,90 ein. Die Abweichung blieb nicht auf Monat 1 beschränkt, sie hielt sich 4 Monate auf demselben Niveau. Um die restlichen 4.900.000 TL Arbeit im Budget zu schaffen, müsste der CPI ab jetzt 4.900.000 ÷ 4.350.000 = 1,13 betragen. Bisher liegt er bei 0,90; schreiben Sie also Position für Position auf, was sich ändern soll. Können Sie das nicht, sprechen Sie noch diesen Monat über eine Budgetanpassung.
+**Monat 5:** Die Prognose liegt **1.078.431 TL** oder 10,8 % über dem Budget. Im Monat 1 waren es 666.667 TL; ab Monat 2 pendelte sich der CPI um 0,90 ein. Die Abweichung blieb nicht auf Monat 1 beschränkt, sie hielt sich 4 Monate auf demselben Niveau. Um die restlichen 4.900.000 TL Arbeit im Budget zu schaffen, müsste der CPI ab jetzt 4.900.000 ÷ 4.350.000 = 1,13 betragen. Bisher liegt er bei 0,90; schreiben Sie also Position für Position auf, was sich ändern soll. Können Sie das nicht, sprechen Sie noch diesen Monat über eine Budgetanpassung. Das ist der Unterschied zwischen einer schlechten Woche und einer Gewohnheit von 4 Monaten. Das eine holt man auf, für das andere muss man die Ernährung umstellen.
 
 ## In der Praxis
 
@@ -61,7 +67,7 @@ Die 3 Werte und 2 Kennzahlen des Monats 1 mit vollem Namen:
 
 ## Was EVM nicht sagt
 
-EVM zeigt, dass ein Problem besteht und wie groß es ist, aber nicht **warum**. Ist der CPI niedrig: Sank die Leistung, stieg der Verschnitt, wurden Einheitspreise teurer? Die Antwort liefert die Analyse der einzelnen Positionen.
+EVM zeigt, dass ein Problem besteht und wie groß es ist, aber nicht **warum**. Ist der CPI niedrig: Sank die Leistung, stieg der Verschnitt, wurden Einheitspreise teurer? Die Antwort liefert die Analyse der einzelnen Positionen. 39 °C Fieber sagen Ihnen, dass Sie krank sind, aber nicht warum. Das Thermometer hat seine Arbeit getan, der Rest ist Sache des Arztes.
 
 ## Checkliste zum Einrichten
 

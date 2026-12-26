@@ -4,7 +4,7 @@ seo: "De quoi dépend le coût d’un entrepôt AS/RS ?"
 description: "Comment le passage de 6 à 8 allées change-t-il le budget d’un entrepôt de 55 000 palettes ? Transstockeurs, rails et automatisme comparés."
 answer: "Avec un objectif de 55 000 palettes et une emprise d’environ 7 425 m² inchangés, passer de 6 à 8 allées augmente le budget de l’exemple de 1 503 248 € (8,9 %) ; environ 64 % de l’écart vient des transstockeurs, des rails et des convoyeurs. Le budget total dépend de la capacité et de la géométrie, de l’acier, des machines, du logiciel, des travaux, des indices, des taux de change et du périmètre."
 date: 2026-11-27
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, entrepôt, coût, rayonnage, appel d’offres]
 ---
@@ -15,7 +15,7 @@ Un système automatisé de stockage et de déstockage (**AS/RS**) utilise la hau
 
 ## 1. Capacité et géométrie
 
-Le nombre de palettes, leur taille et leur poids, la hauteur du bâtiment et le nombre d’allées déterminent le reste. Avec la hauteur, la capacité au mètre carré augmente, mais la charpente s’alourdit et le transstockeur coûte plus cher. Pour choisir la hauteur, comparez le terrain économisé à l’acier et aux machines ajoutés.
+Le nombre de palettes, leur taille et leur poids, la hauteur du bâtiment et le nombre d’allées déterminent le reste. Avec la hauteur, la capacité au mètre carré augmente, mais la charpente s’alourdit et le transstockeur coûte plus cher. Pour choisir la hauteur, comparez le terrain économisé à l’acier et aux machines ajoutés. C’est comme surélever une maison : le terrain ne coûte rien de plus, mais chaque étage pèse sur les poteaux du dessous.
 
 ## 2. Rayonnage et charpente
 
@@ -23,7 +23,7 @@ Le rayonnage est l’un des plus gros postes et dépend surtout du **tonnage d�
 
 ## 3. Transstockeurs et convoyeurs
 
-Le nombre de transstockeurs dépend du nombre d’allées et du débit horaire demandé en entrée et en sortie. Les convoyeurs, élévateurs et navettes de la zone avant font partie du même groupe. Ces postes sont le plus souvent **chiffrés en euros** et portent donc un risque de change.
+Le nombre de transstockeurs dépend du nombre d’allées et du débit horaire demandé en entrée et en sortie. Les convoyeurs, élévateurs et navettes de la zone avant font partie du même groupe. Ces postes sont le plus souvent **chiffrés en euros** et portent donc un risque de change. Une machine n’arrive jamais seule : elle amène son rail, son convoyeur et sa place dans le logiciel.
 
 ## 4. Logiciel et automatisme
 
@@ -31,15 +31,15 @@ Gestion d’entrepôt (WMS), pilotage des flux (WCS/MFC), automates et mise en s
 
 ## 5. Travaux
 
-Étude de sol, fondations et radier, planéité du sol, protection incendie (surtout les sprinklers), façade et toiture, alimentation électrique. Dans un AS/RS, la tolérance de planéité est bien plus serrée que dans un entrepôt ordinaire et pèse sur le coût du béton. Les plateformes et engins d’accès nécessaires au montage vont aussi au budget sur une ligne à part.
+Étude de sol, fondations et radier, planéité du sol, protection incendie (surtout les sprinklers), façade et toiture, alimentation électrique. Dans un AS/RS, la tolérance de planéité est bien plus serrée que dans un entrepôt ordinaire et pèse sur le coût du béton. Les plateformes et engins d’accès nécessaires au montage vont aussi au budget sur une ligne à part. À la maison, on glisse une serviette pliée sous le pied d’une table bancale. Sous un rayonnage de 30 m, impossible : quelques millimètres au sol deviennent des centimètres en haut.
 
 ## 6. Indices et change
 
-Entre l’offre, le contrat et la remise, les taux de change et les indices de prix bougent. En Turquie, on suit TÜFE et Yİ-ÜFE pour les postes locaux et le cours de l’euro pour l’équipement importé ; la durée de validité et la clause de révision doivent être écrites selon ce risque. C’est pourquoi l’outil lit le taux de la banque centrale turque et les indices dans des données à jour.
+Entre l’offre, le contrat et la remise, les taux de change et les indices de prix bougent. En Turquie, on suit TÜFE et Yİ-ÜFE pour les postes locaux et le cours de l’euro pour l’équipement importé ; la durée de validité et la clause de révision doivent être écrites selon ce risque. C’est pourquoi l’outil lit le taux de la banque centrale turque et les indices dans des données à jour. Demander un prix aujourd’hui et signer 6 mois plus tard, c’est vouloir ses tomates au prix de l’hiver dernier.
 
 ## 7. Marge, risque et TVA
 
-Frais généraux, marge, aléas et TVA s’ajoutent en dernier. Si le périmètre est flou (le bâtiment est-il compris, qui fournit la protection incendie ?), la provision pour risque grandit. Avant de consulter, listez dans un tableau ce qui est compris et ce qui ne l’est pas.
+Frais généraux, marge, aléas et TVA s’ajoutent en dernier. Si le périmètre est flou (le bâtiment est-il compris, qui fournit la protection incendie ?), la provision pour risque grandit. Avant de consulter, listez dans un tableau ce qui est compris et ce qui ne l’est pas. Une offre sans périmètre écrit ressemble à un dîner où personne n’a dit qui paie. Tout le monde est content jusqu’à l’addition.
 
 ## 6 ou 8 allées
 

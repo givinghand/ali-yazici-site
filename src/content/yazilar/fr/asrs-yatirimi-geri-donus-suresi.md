@@ -4,14 +4,14 @@ seo: "Délai de retour d’un entrepôt automatisé"
 description: "Comment le surcoût d’un entrepôt automatisé par rapport à un entrepôt classique est récupéré en 5,2 ans, avec un exemple chiffré."
 answer: "Le délai de retour simple d’un AS/RS est le surcoût par rapport à un entrepôt classique, divisé par l’économie nette annuelle. Cette économie est le gain en main-d’œuvre, en surface et en erreurs, moins la maintenance, l’énergie, le logiciel et l’assurance. Dans l’exemple, 8,5 millions d’euros de surcoût et 1 632 000 € d’économie nette donnent 5,2 ans. Si l’économie nette est nulle ou négative, l’investissement n’est pas amorti dans ces hypothèses."
 date: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, entrepôt automatisé, délai de retour, investissement, coût]
 ---
 
 Combien de temps faut-il aux économies pour couvrir le surcoût de l’automatisation par rapport à un entrepôt classique ? Si la solution classique coûte 13 millions d’euros et l’automatisée 21,5 millions, c’est l’écart de **8,5 millions d’euros** qui compte. Avec une économie nette de 1 632 000 € par an, il est récupéré en environ **5,2 ans**.
 
-Divisez le prix complet de l’entrepôt automatisé par la même économie et vous obtenez 13,2 ans. Les 2 chiffres répondent à 2 questions : l’un mesure l’écart payé pour l’automatisation, l’autre l’investissement total. Devant une offre ou une présentation, demandez lequel est utilisé.
+Divisez le prix complet de l’entrepôt automatisé par la même économie et vous obtenez 13,2 ans. Les 2 chiffres répondent à 2 questions : l’un mesure l’écart payé pour l’automatisation, l’autre l’investissement total. Devant une offre ou une présentation, demandez lequel est utilisé. On raisonne pareil en achetant une hybride plutôt qu’une essence : on compare l’économie de carburant au surcoût, pas au prix de la voiture entière.
 
 Tous les montants sont des **valeurs d’exemple** choisies pour montrer la méthode ; ils n’appartiennent à aucun projet précis.
 
@@ -52,16 +52,18 @@ Le chiffre de l’AS/RS est le scénario de référence de l’[outil de coût](
 | Assurance supplémentaire | devis | 43 000 € |
 | **Coût total** | | **384 000 €** |
 
-L’économie nette annuelle est 2 016 000 − 384 000 = **1 632 000 €**. Le délai est 8 500 000 ÷ 1 632 000 = **5,2 ans**. Sans déduire les nouveaux coûts, il serait de 4,2 ans ; si une présentation montre un délai court, cherchez d’abord cette ligne. Entrez le prix de l’entrepôt de comparaison dans l’[outil](/fr/tools/asrs-turnkey) et vous verrez le même résultat.
+L’économie nette annuelle est 2 016 000 − 384 000 = **1 632 000 €**. Le délai est 8 500 000 ÷ 1 632 000 = **5,2 ans**. Sans déduire les nouveaux coûts, il serait de 4,2 ans ; si une présentation montre un délai court, cherchez d’abord cette ligne. Entrez le prix de l’entrepôt de comparaison dans l’[outil](/fr/tools/asrs-turnkey) et vous verrez le même résultat. C’est comme oublier le dessert dans son carnet de régime : le carnet est beau, la balance dit autre chose.
 
 ## Valeur de l’argent dans le temps
 
-Le calcul simple traite un euro reçu en cinquième année comme un euro d’aujourd’hui. Avec un taux d’actualisation de 8 % par an, le même écart est récupéré en **7,0 ans**. Présentez les 2 délais sur des lignes distinctes et nommées.
+Le calcul simple traite un euro reçu en cinquième année comme un euro d’aujourd’hui. Avec un taux d’actualisation de 8 % par an, le même écart est récupéré en **7,0 ans**. Présentez les 2 délais sur des lignes distinctes et nommées. Demandez à quelqu’un s’il préfère 100 € aujourd’hui ou dans 5 ans : personne ne choisit plus tard. L’actualisation, c’est cette préférence mise en chiffres.
 
 ## Si la demande change
 
 - **Si elle baisse :** l’économie de main-d’œuvre diminue avec les mouvements de palettes. À la moitié du volume prévu, l’économie passe de 34 à 17 personnes, alors que maintenance et logiciel bougent à peine.
 - **Si la capacité est atteinte :** l’économie cesse de croître. Avec 6 machines, 50 mouvements par machine et par heure et 85 % d’utilisation, la limite est de 255 mouvements par heure. Même si la prévision de ventes montre le double, l’économie s’arrête à 255 ; au-delà, il faut une allée de plus ou une deuxième équipe.
+
+Un bus de 40 places qui roule avec 10 passagers brûle le même gazole. L’entrepôt aussi : à moitié vide, il ne coûte pas moitié moins.
 
 Le calcul des cycles et du nombre de machines est expliqué dans [Qu’est-ce qu’un AS/RS ?](/fr/posts/what-is-asrs-automated-warehouse).
 

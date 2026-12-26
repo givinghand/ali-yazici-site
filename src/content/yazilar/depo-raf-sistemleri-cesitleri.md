@@ -4,7 +4,7 @@ seo: "Depo raf sistemleri çeşitleri"
 description: "Palet erişimi, stok çıkış sırası ve alan ihtiyacına göre selektif, çift derinlikli ve mekikli rafları karşılaştırın."
 answer: "Başlıca palet raf sistemleri selektif, çift derinlikli, drive-in, push-back, dinamik (palet akışlı), mobil, mekikli (shuttle), konsol ve otomatik (AS/RS) raflardır. Her palete doğrudan erişim gerekiyorsa selektif raf, aynı üründen çok palet varsa drive-in ya da mekikli raf öne çıkar. AS/RS'de erişim, seçilen yerleşime ve depolama derinliğine bağlıdır."
 date: 2026-10-30
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [raf-sistemleri, depo, palet-rafı, AS/RS, temel-bilgi]
 ---
@@ -16,7 +16,7 @@ Bir ürünün 3 partisi aynı kanalda duruyorsa sevk tarihi en yakın paleti ön
 - **Erişim:** Her palete, başka bir paleti yerinden oynatmadan ulaşabiliyor musunuz?
 - **Yoğunluk:** Aynı alana kaç palet sığdırabiliyorsunuz?
 
-Çoğu raf tipinde yoğunluk arttıkça tek tek palete erişim zorlaşır.
+Çoğu raf tipinde yoğunluk arttıkça tek tek palete erişim zorlaşır. Dar bir otoparkta arabaları arka arkaya dizmek gibi: çok araba sığar, ama en dipteki sahibi çıkmak isteyince herkes anahtar arar.
 
 Bakılacak 3. konu stok çıkış sırasıdır:
 
@@ -26,7 +26,7 @@ Bakılacak 3. konu stok çıkış sırasıdır:
 
 ## 1. Selektif palet rafı
 
-Her palet koridora bakar; forklift istediği palete doğrudan ulaşır.
+Her palet koridora bakar; forklift istediği palete doğrudan ulaşır. Kütüphane rafı gibi: hangi kitabı isterseniz sırtı size bakar.
 
 - **Artısı:** Her palete doğrudan erişim, düşük ilk maliyet, kolay kurulum.
 - **Eksisi:** Koridorlar çok yer kaplar; alan verimi düşüktür.
@@ -52,7 +52,7 @@ Forkliftin rafın **içine girdiği** sistemdir. Paletler raylar üzerinde arka 
 
 ## 4. Push-back raf
 
-Paletler hafif eğimli raylar veya arabalar üzerinde durur. Yeni palet koyulduğunda öndeki paleti geriye iter; öndeki alındığında arkadaki kendiliğinden öne kayar. LIFO çalışır.
+Paletler hafif eğimli raylar veya arabalar üzerinde durur. Yeni palet koyulduğunda öndeki paleti geriye iter; öndeki alındığında arkadaki kendiliğinden öne kayar. LIFO çalışır. Marketteki meşrubat dolabını tersinden düşünün: siz şişeyi iterek koyarsınız, öndekini alınca arkadaki gelir.
 
 - **Kime uygun:** Drive-in'e göre daha hızlı erişim isteyen, orta yoğunluklu depolar.
 
@@ -64,7 +64,7 @@ Paletler eğimli makaralar üzerinde, yer çekimiyle bir uçtan diğer uca akar.
 
 ## 6. Mobil raf
 
-Raflar zemindeki raylar üzerinde hareket eden tabanlara oturur. Tek bir koridor açılır; hangi rafa ulaşmak gerekiyorsa raflar kayarak orada koridor açar.
+Raflar zemindeki raylar üzerinde hareket eden tabanlara oturur. Tek bir koridor açılır; hangi rafa ulaşmak gerekiyorsa raflar kayarak orada koridor açar. Hastane arşivlerindeki kollu dolapların büyüğüdür; hepsi bitişik durur, hangisini istiyorsanız arasını açarsınız.
 
 - **Artısı:** Selektif rafa yakın erişim, ama çok daha az koridor.
 - **Eksisi:** Koridor açılırken beklenir; giriş-çıkış hızı düşüktür.
@@ -114,7 +114,7 @@ Raf tiplerini karşılaştırmanın doğru yolu hepsine aynı ihtiyacı vermekti
 | Shuttle | Uygun değil | Kanal mantığı aynıdır; ürün başına 20 palet ve üzerinde anlamlı hâle gelir. |
 | AS/RS (tek derinlikli) | Uygun | Her palete erişir, dar koridorla az alan kaplar. Arsa pahalıysa ya da depo 2 vardiyadan fazla çalışıyorsa öne geçer. |
 
-Bu örnekte karar 2 seçeneğe iner: **selektif** ve **tek derinlikli AS/RS**. Ürün başına palet 5 değil 50 olsaydı drive-in ve shuttle öne geçerdi. Otomasyon tarafında kalırsanız 5.000 paletlik bir senaryoyu [otomatik depo bütçe aracına](/araclar/asrs-anahtar-teslim) kendi ölçülerinizle girebilir, yatırımın geri dönüşünü [ayrı yazıda](/yazilar/asrs-yatirimi-geri-donus-suresi) hesaplayabilirsiniz.
+Bu örnekte karar 2 seçeneğe iner: **selektif** ve **tek derinlikli AS/RS**. Ürün başına palet 5 değil 50 olsaydı drive-in ve shuttle öne geçerdi. Otomasyon tarafında kalırsanız 5.000 paletlik bir senaryoyu [otomatik depo bütçe aracına](/araclar/asrs-anahtar-teslim) kendi ölçülerinizle girebilir, yatırımın geri dönüşünü [ayrı yazıda](/yazilar/asrs-yatirimi-geri-donus-suresi) hesaplayabilirsiniz. Yani soru “hangi raf iyi?” değil. Ayakkabı alır gibi: önce ayağınızı ölçersiniz, sonra modele bakarsınız.
 
 ## Seçerken sorulacak 5 soru
 

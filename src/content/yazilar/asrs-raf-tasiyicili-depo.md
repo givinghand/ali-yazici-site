@@ -4,11 +4,12 @@ seo: "Raf taşıyıcılı (rack-clad) ASRS depo nedir?"
 description: "Raf taşıyıcılı depoda çatı ve cephe doğrudan rafa oturur. Deprem hattı, çapraz, kiriş ve ankraj hesabını 3B çizimlerle ve öbür AS/RS tipleriyle kıyaslayarak görün."
 answer: "Raf taşıyıcılı (rack-clad) depoda raf hem paletleri hem binayı taşır: çatı makasları ve cephe kaplaması doğrudan raf dikmelerine bağlanır. Ayrı bina çeliği gerekmez, ama raf artık kar, rüzgâr ve deprem yükünü de karşılar. Bu yüzden çelik tonajı, deprem bağlantıları ve ankraj sayısı bütçenin ana girdileri olur."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, raf-taşıyıcılı, çelik-yapı, deprem, depo]
 ---
 
-Klasik depoda önce bina yapılır, sonra raf kurulur. Raf taşıyıcılı depoda sıra tersine döner: raf yükselir, çatı ve cephe ona asılır. 2 yapı yerine tek yapı vardır. Bu yazı o tek yapının neyi taşıdığını ve ön hesapta nasıl sayıldığını gösteriyor.
+Klasik depoda önce bina yapılır, sonra raf kurulur. Raf taşıyıcılı depoda sıra tersine döner: raf yükselir, çatı ve cephe ona asılır. 2 yapı yerine tek yapı vardır. Bu yazı o tek yapının neyi taşıdığını ve ön hesapta nasıl sayıldığını gösteriyor. Kitaplığı odaya koymak yerine odayı kitaplığın üstüne giydirmek gibi.
 
 ## Raf neyi taşır?
 
@@ -30,7 +31,7 @@ Raf dikmesi paletin ağırlığını indirir. Bu tipte aynı dikmeye 3 yük daha
 4. Cephe kuşakları ve çatı makasları rafa bağlanır.
 5. Cephe, ardından çatı kaplanır.
 
-Kaplama bitene kadar raf açıkta durur. Bu sürede rüzgâr yükü tamamlanmış binadakinden farklıdır; geçici bağlantıları statik proje vermelidir.
+Kaplama bitene kadar raf açıkta durur. Bu sürede rüzgâr yükü tamamlanmış binadakinden farklıdır; geçici bağlantıları statik proje vermelidir. Şemsiyeyi rüzgârda yarı açık tutmak gibi: tam kapalıyken de tam açıkken de ne olacağı bellidir, asıl zor olan aradaki hâlidir.
 
 ## Deprem hatları
 
@@ -38,7 +39,7 @@ Kaplama bitene kadar raf açıkta durur. Bu sürede rüzgâr yükü tamamlanmı�
 
 Robot koridorun 2 yanından palet aldığı için N koridorda 2N raf sırası vardır. Kenardaki 2 sıra tek başına durur ve duvar tarafında kendi hattına bağlanır. Ortadaki sıralar sırt sırta çift oluşturur ve her çift bir ortak hat kullanır. Hat sayısı böylece 2 + (N − 1), yani **N + 1** olur.
 
-Her hatta bağlantının kaç kolonda bir yapılacağını statik proje belirler. Her kolonda, 2, 3 ya da 5 kolonda bir olabilir. Aralık açıldıkça bağlantı sayısı ve işçilik azalır.
+Her hatta bağlantının kaç kolonda bir yapılacağını statik proje belirler. Her kolonda, 2, 3 ya da 5 kolonda bir olabilir. Aralık açıldıkça bağlantı sayısı ve işçilik azalır. Kolları tek tek tutmakla, 3 kişide bir el ele vermek arasında hem emek hem sağlamlık farkı vardır; bu dengeyi hesap kurar, usta gözü değil.
 
 ## Kiriş ve çapraz sayısı
 
@@ -53,7 +54,7 @@ Her hatta bağlantının kaç kolonda bir yapılacağını statik proje belirler
 
 <div data-gorsel="asrs-ankraj"></div>
 
-Her ayakta **4 ankraj** sayılır. Ankraj deliği, kimyasal dübel, tork kontrolü ve taban plakası altındaki grout ayrı işlerdir; metraj hepsinde ayak sayısından başlar. 2.448 ayaklı bir depoda 9.792 ankraj eder.
+Her ayakta **4 ankraj** sayılır. Ankraj deliği, kimyasal dübel, tork kontrolü ve taban plakası altındaki grout ayrı işlerdir; metraj hepsinde ayak sayısından başlar. 2.448 ayaklı bir depoda 9.792 ankraj eder. Tek ayakta küçük görünen iş, 2.448 ile çarpılınca haftalara döner.
 
 ## Tasarım kabullerimiz
 
@@ -67,7 +68,7 @@ Bu değerler proje verisi yokken kullanılan ön tasarım kabulleridir. Çelik t
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Karşılaştırmada 2 bütçeyi aynı kapsama getirin. Bina içi rafın yanına ayrı binanın taşıyıcı çeliğini de yazmazsanız raf taşıyıcılı çözüm olduğundan pahalı görünür. Çatı ve cephe kaplaması 2 çözümde de vardır.
+Karşılaştırmada 2 bütçeyi aynı kapsama getirin. Bina içi rafın yanına ayrı binanın taşıyıcı çeliğini de yazmazsanız raf taşıyıcılı çözüm olduğundan pahalı görünür. Çatı ve cephe kaplaması 2 çözümde de vardır. Biri eşyalı, öbürü boş 2 evin kirasını kıyaslamak gibi olur.
 
 ## Ne zaman seçilir?
 

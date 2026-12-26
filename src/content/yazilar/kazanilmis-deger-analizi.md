@@ -4,10 +4,12 @@ seo: "Kazanılmış değer analizi (EVM)"
 description: "PV, EV ve AC ile maliyet ve program performansını ölçün. CPI ve SPI değerlerini aynı rapor tarihinde yorumlayın."
 answer: "Harcama oranı tek başına fiziksel ilerlemeyi göstermez. Kazanılmış değer analizinde (EVM) tamamlanan işin bütçedeki karşılığı (EV), aynı tarihteki gerçekleşen maliyetle (AC) ve planlanan değerle (PV) karşılaştırılır: CPI = EV ÷ AC, SPI = EV ÷ PV. İş geç bitse bile tamamlandığında EV ve PV eşitlenebilir; bu yüzden bitiş tarihini ayrıca kontrol edin."
 date: 2026-06-19
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [kazanılmış-değer, EVM, maliyet-kontrol, planlama, raporlama]
 ---
+
+Bir tencere yemek yapacaksınız, malzeme paranızın %60’ı gitti. Soğan doğranmış, tencere hâlâ boş. Paranın çoğunu harcamak, yemeğin çoğunu pişirmek demek değildir.
 
 Önce tamamlanan işin bütçedeki karşılığını bulun. Bu tutarı aynı tarihte gerçekleşen maliyetle karşılaştırırsanız maliyet performansını, planlanan değerle karşılaştırırsanız programa göre ilerlemeyi ölçersiniz.
 
@@ -19,12 +21,16 @@ Bu hesaba **kazanılmış değer yöntemi** (Earned Value Management, [EVM](http
 - **EV (Kazanılmış Değer):** Bugüne kadar **fiilen yapılan** işin bütçe tutarı. Yapılan miktar × bütçe birim fiyatı.
 - **AC (Gerçekleşen Maliyet):** Yapılan iş için fiilen harcanan tutar.
 
+Aynı yemekle söylersek: PV “saat 6’da tencerenin yarısı pişmiş olacak” sözünüz, EV o saatte gerçekten pişen kısım, AC ise markete bıraktığınız paradır.
+
 ## Sapmalar ve endeksler
 
 - **Maliyet sapması** CV = EV − AC. Negatifse iş bütçeden pahalıya yapılıyor.
 - **Süre sapması** SV = EV − PV. Negatifse programın gerisindeyiz.
 - **CPI** = EV ÷ AC. 1'in altı, harcanan her liranın bir liradan az iş ürettiğini gösterir.
 - **SPI** = EV ÷ PV. 1'in altı, planlanandan yavaş ilerlemeyi gösterir.
+
+CPI 1’in altına indiyse iş sizi yiyor demektir: cebinizden 1 lira çıkıyor, sahada karşılığı 1 lira etmiyor. 1’in üstündeyse rahat olun, aynen devam. SPI da saatinizdir; 1’in altındaysa otobüsün arkasından koşuyorsunuz.
 
 ## Bir örnek
 
@@ -50,7 +56,7 @@ Bütçesi (BAC) 10.000.000 TL olan bir işin kümülatif değerleri; aynı rakam
 
 **İlk ay:** CPI = 450.000 ÷ 480.000 = 0,9375. Harcanan her 1 TL, 0,94 TL'lik iş üretmiş. SPI = 450.000 ÷ 500.000 = 0,90; iş planın %10 gerisinde. Mevcut maliyet performansı sürerse EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
 
-**5. ay:** Tahmin bütçeyi **1.078.431 TL**, yani %10,8 aşıyor. İlk ayda bu fark 666.667 TL idi; 2. aydan sonra CPI 0,90 çevresinde sabitlendi. Sapma ilk aya özgü kalmamış, 4 ay boyunca aynı düzeyde sürmüştür. Kalan 4.900.000 TL'lik iş bütçeye sığacaksa bundan sonraki CPI'nin 4.900.000 ÷ 4.350.000 = 1,13 olması gerekir. Bugüne kadarki değer 0,90 olduğuna göre bu hedef için neyin değişeceğini kalem kalem yazın; yazılamıyorsa bütçe revizyonunu bu ay görüşün.
+**5. ay:** Tahmin bütçeyi **1.078.431 TL**, yani %10,8 aşıyor. İlk ayda bu fark 666.667 TL idi; 2. aydan sonra CPI 0,90 çevresinde sabitlendi. Sapma ilk aya özgü kalmamış, 4 ay boyunca aynı düzeyde sürmüştür. Kalan 4.900.000 TL'lik iş bütçeye sığacaksa bundan sonraki CPI'nin 4.900.000 ÷ 4.350.000 = 1,13 olması gerekir. Bugüne kadarki değer 0,90 olduğuna göre bu hedef için neyin değişeceğini kalem kalem yazın; yazılamıyorsa bütçe revizyonunu bu ay görüşün. Bir haftalık kaçamakla 4 aydır süren alışkanlık arasındaki farktır bu. İlki telafi edilir, ikincisi için beslenme düzenini değiştirmek gerekir.
 
 ## Pratik kullanım
 
@@ -61,7 +67,7 @@ Bütçesi (BAC) 10.000.000 TL olan bir işin kümülatif değerleri; aynı rakam
 
 ## EVM ne söylemez?
 
-EVM bir sorunun varlığını ve büyüklüğünü gösterir, **nedenini** göstermez. CPI düşükse; verim mi düştü, fire mi arttı, birim fiyat mı yükseldi? Bunun cevabı kalem bazında analizdedir.
+EVM bir sorunun varlığını ve büyüklüğünü gösterir, **nedenini** göstermez. CPI düşükse; verim mi düştü, fire mi arttı, birim fiyat mı yükseldi? Bunun cevabı kalem bazında analizdedir. Ateşiniz 39 çıktıysa hasta olduğunuzu bilirsiniz, neden hasta olduğunuzu değil. Derece işini yapmıştır, gerisi doktorundur.
 
 ## EVM kurulum kontrol listesi
 
@@ -86,4 +92,3 @@ Mevcut maliyet performansı sürerse EAC = BAC ÷ CPI. BAC toplam bütçedir. He
 Basitleştirilmiş haliyle evet. Birkaç ana iş kalemi için aylık PV, EV ve AC izlemek bile sorunları erken gösterir. Planlanan değer için [S-eğrisi](/yazilar/nakit-akisi-ve-s-egrisi) kullanılabilir.
 
 **[Kazanılmış değer (EVM) şablonunu indir (.xlsx)](/sablonlar/kazanilmis-deger-evm-sablonu.xlsx)** · [Tüm şablonlar](/sablonlar)
-

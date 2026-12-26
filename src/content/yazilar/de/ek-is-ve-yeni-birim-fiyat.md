@@ -4,14 +4,14 @@ seo: "Nachträge und neue Einheitspreise"
 description: "Umfang, Menge und Terminwirkung eines Nachtrags festhalten und den neuen Einheitspreis mit Unterlagen vorbereiten."
 answer: "Prüfen Sie zuerst, ob die Anforderung unter eine bestehende Vertragsposition fällt. Wenn nicht, halten Sie schriftliche Anweisung, Aufmaß, Fotos und betroffene Zeichnungen fest und schlagen einen neuen Einheitspreis nach dem Verfahren im Vertrag oder im geltenden Recht vor. Verfolgen Sie Kosten und Terminwirkung getrennt; der Betrag geht erst nach Freigabe des Preises in die Abrechnung."
 date: 2026-07-10
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [Nachtrag, neuer Einheitspreis, Vertrag, Abschlagsrechnung, technisches Büro]
 ---
 
 Verlangt der Auftraggeber neue Arbeit, schlagen Sie zuerst den Positionstext im Vertrag auf. Notieren Sie, ob die Anforderung unter eine bestehende Position fällt, dazu Datum der Anweisung und Menge. Verfolgen Sie Kosten und Terminwirkung getrennt.
 
-Eine Planänderung, ein neuer Wunsch des Auftraggebers oder unerwarteter Baugrund können den Umfang ändern. Unten steht der Weg solcher Arbeit vom Erkennen bis zur Zahlung.
+Eine Planänderung, ein neuer Wunsch des Auftraggebers oder unerwarteter Baugrund können den Umfang ändern. Unten steht der Weg solcher Arbeit vom Erkennen bis zur Zahlung. Das ist wie ein Gericht, das nicht auf der Karte steht: Der Koch macht es gern, aber nach dem Preis fragt man, bevor es auf dem Tisch steht.
 
 | Schritt | Nötiges Dokument | Wirkung auf den Termin |
 |---|---|---|
@@ -26,7 +26,7 @@ Zuerst wird geprüft, ob eine bestehende Position die Arbeit abdeckt. Deckt der 
 
 ## 2. Festhalten
 
-Arbeit außerhalb des Vertrags sollte auf Anweisung des Auftraggebers und **schriftlich** beginnen. Datum und Umfang der Anweisung, betroffene Zeichnungen und Fotos werden festgehalten. Ohne schriftliche Anweisung müssen Umfang und Preis später bewiesen werden.
+Arbeit außerhalb des Vertrags sollte auf Anweisung des Auftraggebers und **schriftlich** beginnen. Datum und Umfang der Anweisung, betroffene Zeichnungen und Fotos werden festgehalten. Ohne schriftliche Anweisung müssen Umfang und Preis später bewiesen werden. Ein „Fangt schon mal an“ am Telefon steht nirgends. 6 Monate später erinnern sich nur noch Sie an das Gespräch.
 
 ## 3. Preis bilden
 
@@ -60,6 +60,8 @@ Der Betrag ist 120 × 850 = **102.000 TL**. Ab hier gibt es 2 Freigaben, die man
 - **Freigabe zum Beginn:** die schriftliche Anweisung des Auftraggebers. Sie nennt Datum, Verlauf und Menge, legt aber keinen Preis fest.
 - **Freigabe des Preises:** die schriftliche Annahme von 850 TL/m. Bis sie da ist, geht der Betrag nicht in die Abrechnung, auch wenn die Arbeit fertig ist.
 
+Das eine heißt „Ja, macht das“, das andere „Ja, zu diesem Preis“. Mit dem ersten Ja haben Sie das zweite noch nicht in der Tasche.
+
 Im Nachtragsregister bleiben die 102.000 TL bis zur Preisfreigabe in der Zeile „offen“, wechseln dann zu „freigegeben, noch nicht abgerechnet“ und nach der Zahlung in die letzte Zeile. Liegt die Zahlung Monate entfernt, lassen Sie im Freigabeschreiben festhalten, ob die [Preisgleitklausel](/de/posts/price-escalation-calculation-turkish-public-works) für den neuen Preis gilt: Wurde er mit heutigen Preisen gebildet, ändert sich der Basismonat. Zur Kontrolle dient das [Werkzeug für die Preisgleitung](/de/tools/price-escalation).
 
 ## 5. Wirkung auf den Termin
@@ -68,7 +70,7 @@ Welchen Vorgang trifft der Nachtrag, und um wie viele Tage? Zeigen Sie es am akt
 
 ## 6. Register
 
-Das technische Büro führt für jeden Nachtrag eine Zeile: Datum der Anweisung, Status (in Vorbereitung, eingereicht, freigegeben, abgelehnt), Betrag, Terminwirkung und Monat der Abrechnung. Dieselbe Tabelle kommt am Projektende in die Akte zur [Schlussrechnung](/de/posts/final-account-and-acceptance).
+Das technische Büro führt für jeden Nachtrag eine Zeile: Datum der Anweisung, Status (in Vorbereitung, eingereicht, freigegeben, abgelehnt), Betrag, Terminwirkung und Monat der Abrechnung. Dieselbe Tabelle kommt am Projektende in die Akte zur [Schlussrechnung](/de/posts/final-account-and-acceptance). Über das Anschreibeheft im alten Laden lächelt man gern, aber der Krämer wusste immer, wer ihm was schuldet.
 
 Wann ein freigegebener Betrag auf dem Konto ankommt, verfolgen Sie mit der Tabelle unter [von der Freigabe zum Geld](/de/posts/approved-payment-to-cash).
 

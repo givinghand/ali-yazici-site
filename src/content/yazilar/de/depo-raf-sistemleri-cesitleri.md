@@ -4,7 +4,7 @@ seo: "Arten von Palettenregalen im Lager"
 description: "Vergleichen Sie Palettenregale, doppelttiefe Regale und Shuttle-Regale nach Zugriff, Umschlagsfolge und Flächenbedarf."
 answer: "Die wichtigsten Regalsysteme für Paletten sind einfaches Palettenregal, doppelttiefes Regal, Einfahrregal, Einschubregal, Durchlaufregal, Verfahrregal, Shuttle-Regal, Kragarmregal und Automatiklager (AS/RS). Das einfache Palettenregal passt, wenn jede Palette direkt erreichbar sein soll; Einfahr- und Shuttle-Regale passen zu vielen Paletten desselben Artikels. Beim AS/RS hängt der Zugriff von Anordnung und Lagertiefe ab."
 date: 2026-10-30
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [Regal, Lager, Palettenregal, AS/RS, Grundlagen]
 ---
@@ -16,7 +16,7 @@ Wie oft muss eine bestimmte Palette erreichbar sein, und welche muss zuerst hina
 - **Zugriff:** Erreicht man jede Palette, ohne eine andere zu bewegen?
 - **Dichte:** Wie viele Paletten passen auf dieselbe Fläche?
 
-Bei den meisten Regalarten wird der Zugriff auf einzelne Paletten schwerer, je höher die Dichte ist.
+Bei den meisten Regalarten wird der Zugriff auf einzelne Paletten schwerer, je höher die Dichte ist. Wie auf einem engen Hof, auf dem die Autos hintereinander stehen: Es passen viele hinein, aber will das hinterste raus, suchen alle ihre Schlüssel.
 
 Der dritte Begriff ist die Umschlagsfolge:
 
@@ -26,7 +26,7 @@ Der dritte Begriff ist die Umschlagsfolge:
 
 ## 1. Einfaches Palettenregal
 
-Jede Palette liegt an einer Gasse, der Stapler erreicht jede direkt.
+Jede Palette liegt an einer Gasse, der Stapler erreicht jede direkt. Wie im Bücherregal: Welches Buch Sie auch wollen, der Rücken zeigt zu Ihnen.
 
 - **Vorteile:** direkter Zugriff auf jede Palette, geringe Anschaffungskosten, einfache Montage.
 - **Nachteile:** Gassen brauchen viel Platz; schlechte Flächennutzung.
@@ -52,7 +52,7 @@ Der Stapler **fährt in** das Regal hinein. Die Paletten stehen hintereinander a
 
 ## 4. Einschubregal
 
-Paletten stehen auf leicht geneigten Schienen oder Wagen. Eine neue Palette schiebt die vordere nach hinten; wird die vordere entnommen, rollt die hintere nach. Arbeitet nach LIFO.
+Paletten stehen auf leicht geneigten Schienen oder Wagen. Eine neue Palette schiebt die vordere nach hinten; wird die vordere entnommen, rollt die hintere nach. Arbeitet nach LIFO. Denken Sie an ein Getränkefach mit Vorschub im Supermarkt: Sie schieben eine Flasche hinein, und nehmen Sie die vorderste, rutscht die nächste nach.
 
 - **Passt für:** Lager mittlerer Dichte, die schneller zugreifen wollen als im Einfahrregal.
 
@@ -64,7 +64,7 @@ Paletten rollen durch Schwerkraft auf geneigten Rollen von einem Ende zum andere
 
 ## 6. Verfahrregal
 
-Regale stehen auf Unterwagen, die auf Bodenschienen fahren. Nur eine Gasse ist offen; die Regale fahren auseinander, wo sie gebraucht wird.
+Regale stehen auf Unterwagen, die auf Bodenschienen fahren. Nur eine Gasse ist offen; die Regale fahren auseinander, wo sie gebraucht wird. Es ist der große Bruder der Kurbelschränke im Krankenhausarchiv: Alle stehen dicht an dicht, und Sie öffnen den Gang dort, wo Sie hinmüssen.
 
 - **Vorteile:** Zugriff fast wie beim einfachen Palettenregal, mit viel weniger Gassen.
 - **Nachteile:** Man wartet, bis die Gasse offen ist; geringer Durchsatz.
@@ -114,7 +114,7 @@ Richtig vergleicht man Regalarten, wenn alle denselben Bedarf bekommen. Beispiel
 | Shuttle | Ungeeignet | Die Kanallogik ist dieselbe; sinnvoll wird es ab 20 Paletten je Artikel. |
 | AS/RS (einfachtief) | Geeignet | Erreicht jede Palette und braucht mit schmalen Gassen wenig Platz. Liegt vorn, wenn Boden teuer ist oder das Lager in mehr als 2 Schichten läuft. |
 
-Hier bleiben 2 Lösungen übrig: **einfaches Palettenregal** und **einfachtiefes AS/RS**. Mit 50 statt 5 Paletten je Artikel lägen Einfahr- und Shuttle-Regal vorn. Bleiben Sie bei der Automatisierung, geben Sie im [AS/RS-Kostenwerkzeug](/de/tools/asrs-turnkey) Ihre Maße für ein Szenario mit 5.000 Paletten ein und berechnen die Rückzahlung mit dem [Beitrag zur Amortisation](/de/posts/asrs-payback-period).
+Hier bleiben 2 Lösungen übrig: **einfaches Palettenregal** und **einfachtiefes AS/RS**. Mit 50 statt 5 Paletten je Artikel lägen Einfahr- und Shuttle-Regal vorn. Bleiben Sie bei der Automatisierung, geben Sie im [AS/RS-Kostenwerkzeug](/de/tools/asrs-turnkey) Ihre Maße für ein Szenario mit 5.000 Paletten ein und berechnen die Rückzahlung mit dem [Beitrag zur Amortisation](/de/posts/asrs-payback-period). „Welches Regal ist das beste?“ ist also die falsche erste Frage. Es ist wie beim Schuhkauf: erst den Fuß messen, dann die Modelle ansehen.
 
 ## 5 Fragen vorab
 

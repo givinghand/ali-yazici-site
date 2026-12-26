@@ -4,13 +4,14 @@ seo: "Fehlende Teile nach Regalmodul verfolgen"
 description: "Gleichen Sie die Lieferliste mit der Zählung auf der Baustelle und dem Modulcode ab. So finden Sie heraus, welche Module 8 fehlende, beschädigte und falsch codierte Teile wirklich stoppen."
 answer: "Die Gesamtzahl der fehlenden Teile sagt es nicht; die Teile müssen den Modulcodes zugeordnet werden. Ziehen Sie für jedes Modul die brauchbaren Teile vom Bedarf ab. Im Beispiel verteilen sich 8 offene Teile auf 3 Module: 3 in M-08, 2 in M-09 und 3 in M-10. M-07 ist vollständig, dort geht die Montage weiter."
 date: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [Regalmontage, Lieferung, fehlende Teile, automatisches Lager, Montagefolge, Baustellenprotokoll]
 ---
 
 Dem Lkw fehlen offenbar 8 Teile. Was das bedeutet, lässt sich erst sagen, wenn wir wissen, zu welchen Modulen sie gehören.
 
-„Es fehlen 8 Teile“ sagt dem Polier nicht, an welche Achse er gehen soll. Er braucht eine Liste, die Modul für Modul zeigt, was vollständig ist. Die Lieferliste unten ist ein Beispiel; weder Codes noch Mengen stammen aus einem echten Projekt.
+„Es fehlen 8 Teile“ sagt dem Polier nicht, an welche Achse er gehen soll. Er braucht eine Liste, die Modul für Modul zeigt, was vollständig ist. Die Lieferliste unten ist ein Beispiel; weder Codes noch Mengen stammen aus einem echten Projekt. Denken Sie an den Möbelaufbau mit einer fehlenden Schraube. Wichtiger als die Zahl der Schrauben in der Tüte ist, welche Tür nun nicht hängt.
 
 ## 3 Arten von Fehlmengen
 
@@ -20,7 +21,7 @@ Nicht jedes offene Teil wurde beim Verladen vergessen:
 - **Beschädigt:** angekommen, aber nicht einbaubar. Fotografieren Sie das Teil; ob es repariert werden kann, entscheidet eine befugte Person.
 - **Falsch codiert:** angekommen, gehört aber zu einem anderen Modul oder Planstand. Das richtige Teil liegt oft in einem anderen Bündel.
 
-Jede Art hat einen anderen Zuständigen und eine andere Wartezeit. Landet alles in der Spalte „fehlend“, warten Sie am Ende auf die Neufertigung von 2 Teilen, die nur falsch beschriftet sind.
+Jede Art hat einen anderen Zuständigen und eine andere Wartezeit. Landet alles in der Spalte „fehlend“, warten Sie am Ende auf die Neufertigung von 2 Teilen, die nur falsch beschriftet sind. Nie verschickt, kaputt angekommen oder beim Nachbarn abgegeben: Das Paket fehlt in allen 3 Fällen, aber Sie rufen jedes Mal jemand anderen an.
 
 ## Lieferliste und Zählung
 
@@ -56,7 +57,7 @@ Es scheint möglich, 3 der 37 Bleche aus M-10 an M-08 zu geben. M-08 wäre volls
 3. Ist die neue Lieferung auf der Baustelle, bevor M-10 an der Reihe ist?
 4. Wurde das Verschieben mit Datum und Namen der freigebenden Person notiert?
 
-Lautet eine der 4 Antworten nein, lassen Sie die Teile, wo sie sind. Eine nicht notierte Umlagerung kommt 2 Wochen später zurück: 6 fehlende Bleche in M-10, die niemand erklären kann.
+Lautet eine der 4 Antworten nein, lassen Sie die Teile, wo sie sind. Eine nicht notierte Umlagerung kommt 2 Wochen später zurück: 6 fehlende Bleche in M-10, die niemand erklären kann. Es ist wie mit einer zu kurzen Decke: Zieht man sie über die Schultern, schauen die Füße heraus.
 
 ## Kann die Montage weitergehen?
 

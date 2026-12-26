@@ -4,17 +4,18 @@ seo: "Paletli ASRS: istif makineli depo nasıl tasarlanır?"
 description: "Koridor eni, göz boyu, kat aralığı ve palet tipi istif makineli depoda kapasiteyi nasıl belirler? 3B çizimler, kabuller ve öbür AS/RS tipleriyle kıyas."
 answer: "İstif makineli palet AS/RS'de her koridorda raya bağlı bir makine çalışır ve paleti koridorun 2 yanındaki raflara bırakır. Ön tasarımda Euro palet için 1,5–1,8 m, 1000 × 1200 mm palet için 1,7–2,0 m koridor eni alınır. Kapasite, koridor sayısı, raf derinliği, kat sayısı ve göze sığan palet sayısının çarpımından bulunur."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, istif-makinesi, depo, palet-rafı, raf-sistemleri]
 ---
 
-Aynı binaya kaç palet sığar? Cevap 2 palet arasındaki birkaç santimetrede gizlidir. Göz boyunu, koridor enini ve kat aralığını doğru seçmeden kapasite de maliyet de tutmaz. Bu yazı istif makineli palet deposunun ölçülerini ve [otomatik depo bütçe aracında](/araclar/asrs-anahtar-teslim) kullandığım kabulleri anlatıyor.
+Aynı binaya kaç palet sığar? Cevap 2 palet arasındaki birkaç santimetrede gizlidir. Göz boyunu, koridor enini ve kat aralığını doğru seçmeden kapasite de maliyet de tutmaz. Bu yazı istif makineli palet deposunun ölçülerini ve [otomatik depo bütçe aracında](/araclar/asrs-anahtar-teslim) kullandığım kabulleri anlatıyor. Otoparkta çizgiler 10 cm kaydığında sıranın sonundaki arabanın dışarıda kalması gibi.
 
 ## Sistem nasıl çalışır?
 
 <div data-gorsel="asrs-palet-sistem"></div>
 
-Makine alttaki raya oturur, üstte kılavuza tutunur. Koridorda yürürken kaldırma arabası da aynı anda yükselir. Bu yüzden süreyi yatay ve düşey hareketten uzun olanı belirler. Palet gözün önüne gelince çatal sağa ya da sola uzanır: makine koridorun **2 yanından** da palet alır ve bırakır.
+Makine alttaki raya oturur, üstte kılavuza tutunur. Koridorda yürürken kaldırma arabası da aynı anda yükselir. Bu yüzden süreyi yatay ve düşey hareketten uzun olanı belirler. Palet gözün önüne gelince çatal sağa ya da sola uzanır: makine koridorun **2 yanından** da palet alır ve bırakır. Asansörde yukarı çıkarken bir yandan da koridorda yürüyebildiğinizi düşünün; makinenin yaptığı tam olarak bu.
 
 Bu tipte raf bina içinde serbest durur. Çatıyı ve cepheyi ayrı bir çelik ya da betonarme yapı taşır. Raf binayı da taşıyorsa sistem [raf taşıyıcılı depo](/yazilar/asrs-raf-tasiyicili-depo) olur.
 
@@ -35,13 +36,13 @@ Kat sayısı, göz boyu ve palet tipi projeden gelir, çünkü her projede farkl
 
 Bina eni ayrı bir girdi değildir, hesabın sonucudur: raf derinlikleri, koridorlar, sırt sırta raflar arasındaki boşluklar ve yan pay toplanır. Elinizde bir arsa ya da bina eni varsa o değer yalnız kontrol için kullanılır. Hesaplanan en bundan büyükse koridor sayısını ya da raf derinliğini değiştirmek gerekir.
 
-Palet tipi belli değilse tek bir kapasite yazmak yanıltır. Bu durumda 2 sonuç yan yana verilir: şu kadar standart, şu kadar Euro palet.
+Palet tipi belli değilse tek bir kapasite yazmak yanıltır. Bu durumda 2 sonuç yan yana verilir: şu kadar standart, şu kadar Euro palet. “Bu minibüse kaç kişi biner?” sorusunun cevabı da kimin bindiğine bağlıdır.
 
 ## Örnek hesap
 
 <div data-gorsel="asrs-ornek-palet"></div>
 
-Aynı binada yalnız palet tipi değişince kapasite değişiyor. Teklif istemeden önce kapasitenin hangi palete göre verildiğini yazın; 2 firmanın sayısı aynı görünse de biri Euro, öbürü standart palet saymış olabilir.
+Aynı binada yalnız palet tipi değişince kapasite değişiyor. Teklif istemeden önce kapasitenin hangi palete göre verildiğini yazın; 2 firmanın sayısı aynı görünse de biri Euro, öbürü standart palet saymış olabilir. Biri küçük bardakla, öbürü su bardağıyla sayıyorsa ikisinin “10 bardak” demesi hiçbir şey anlatmaz.
 
 ## Öbür tiplerle farkı
 
@@ -58,7 +59,7 @@ Tek derinlikli yerleşimde her palete doğrudan ulaşılır. [Mekikli depo](/yaz
 - Saatlik hareket, koridor sayısı kadar makineyle karşılanıyorsa,
 - Paletler tek ölçüde ve sağlamsa.
 
-Her koridorda bir makine çalışır. Hareket ihtiyacı büyüdükçe koridor eklemek gerekir; bunun bütçeye etkisini [6 ve 8 koridor karşılaştırmasında](/yazilar/asrs-depo-maliyetini-ne-belirler#6-ve-8-koridor) görebilirsiniz.
+Her koridorda bir makine çalışır. Hareket ihtiyacı büyüdükçe koridor eklemek gerekir; bunun bütçeye etkisini [6 ve 8 koridor karşılaştırmasında](/yazilar/asrs-depo-maliyetini-ne-belirler#6-ve-8-koridor) görebilirsiniz. Trafik artınca aynı şeride ikinci bir araç sokamazsınız, yeni şerit açarsınız.
 
 ## Sık sorulan sorular
 

@@ -4,13 +4,14 @@ seo: "Suivi de stock sur chantier : charpente métallique et AS/RS"
 description: "Suivre dans une seule liste de codes la quantité à faire, reçue et remise au sous-traitant, avec contrôles, clauses et dates de livraison."
 answer: "Pour chaque code produit, on suit 3 quantités : le total à faire, la quantité reçue sur le chantier et celle remise à l’équipe de montage acier. Les écarts montrent si le matériel est à l’usine, au magasin ou chez le sous-traitant. Le responsable de stock du sous-traitant rend compte chaque jour à l’entreprise générale, et un comptage commun vérifie le relevé chaque semaine. La prochaine livraison se calcule d’après le nombre de jours que tiendra le matériel sur place."
 date: 2026-12-24
+updated: 2026-12-26
 category: Saha notları
 tags: [stock, suivi des matériaux, livraisons, sous-traitant, montage acier, entrepôt automatisé]
 ---
 
 Il y a 11 400 lisses sur le chantier et l’équipe est quand même à l’arrêt. Elle n’attend pas une lisse mais un contreventement sismique.
 
-La charpente métallique comprend beaucoup de produits : 15 types de boulons, écrous, lisses, montants, poteaux sismiques, contreventements, profils sigma. Le tonnage total ne dit pas lequel manquera d’abord. Le système ci-dessous suit chaque produit par code, de l’usine jusqu’au lieu de pose. Codes et quantités de l’exemple sont fictifs.
+La charpente métallique comprend beaucoup de produits : 15 types de boulons, écrous, lisses, montants, poteaux sismiques, contreventements, profils sigma. Le tonnage total ne dit pas lequel manquera d’abord. Le système ci-dessous suit chaque produit par code, de l’usine jusqu’au lieu de pose. Codes et quantités de l’exemple sont fictifs. Avoir 5 kilos de farine et 30 œufs ne suffit pas pour un gâteau ; sans levure, inutile d’allumer le four.
 
 ## 3 quantités
 
@@ -56,7 +57,7 @@ Les écarts du même tableau montrent où est le matériel :
 | CV-16 | 29 790 | 21 000 | 9 000 |
 | SM-16 | 35 790 | 15 000 | 9 000 |
 
-Ces chiffres viennent du relevé. Seul un comptage dit s’il y a vraiment 2 700 lisses au magasin.
+Ces chiffres viennent du relevé. Seul un comptage dit s’il y a vraiment 2 700 lisses au magasin. La liste sur le frigo dit peut-être qu’il y a du lait. On le sait vraiment en ouvrant la porte.
 
 ## Liste des codes
 
@@ -108,7 +109,7 @@ Si l’un de ces cas apparaît, corrigez le relevé le jour même :
 
 N’utilisez que le quatrième dans le planning. Une pièce qui n’est pas revenue du traitement ne sera peut-être pas là la semaine prochaine. Pour les produits critiques, allez à l’usine, comptez les paquets et comparez les étiquettes à la liste.
 
-Appelez les livraisons **dans l’ordre des modules**, pas au tonnage. Un camion plein d’un seul produit arrange le fabricant ; un chargement mixte qui complète une zone arrange le chantier. La liste de colisage doit indiquer module ou zone pour chaque carton.
+Appelez les livraisons **dans l’ordre des modules**, pas au tonnage. Un camion plein d’un seul produit arrange le fabricant ; un chargement mixte qui complète une zone arrange le chantier. La liste de colisage doit indiquer module ou zone pour chaque carton. Le déménageur range les cartons par taille, vous voulez les ouvrir par pièce ; c’est au moment de la commande qu’il faut le dire.
 
 ## Responsable de stock
 
@@ -123,7 +124,7 @@ Le sous-traité doit exiger un responsable de stock. Si le chef d’équipe le f
 
 **Chaque semaine :** participe au comptage commun et prépare la demande des 2 semaines à venir.
 
-Cette personne travaille pour le sous-traitant et ne peut pas être le seul contrôle. L’entreprise générale tient elle-même le stock du magasin et les 2 relevés se comparent chaque semaine. Paie, congés et consignes restent chez le sous-traitant. L’entreprise générale demande des rapports et ne dirige pas l’employé ; écrivez cette limite au contrat avec votre service juridique.
+Cette personne travaille pour le sous-traitant et ne peut pas être le seul contrôle. L’entreprise générale tient elle-même le stock du magasin et les 2 relevés se comparent chaque semaine. Paie, congés et consignes restent chez le sous-traitant. L’entreprise générale demande des rapports et ne dirige pas l’employé ; écrivez cette limite au contrat avec votre service juridique. Celui qui tient la caisse ne devrait pas être le seul à la compter. Ce n’est pas de la méfiance : cela met les 2 parties à l’abri du soupçon.
 
 ## Clauses du contrat
 
@@ -195,7 +196,7 @@ Pour savoir combien de modules couvre le matériel sur place, divisez la quantit
 
 <div data-gorsel="envanter"></div>
 
-Il y a des montants et des boulons pour 100 modules, mais on ne peut en finir que **36 modules**. Le produit le plus rare fixe la limite. En réunion hebdomadaire, parlez de ce chiffre plutôt que du tonnage.
+Il y a des montants et des boulons pour 100 modules, mais on ne peut en finir que **36 modules**. Le produit le plus rare fixe la limite. En réunion hebdomadaire, parlez de ce chiffre plutôt que du tonnage. Une table avec 10 assiettes, 10 verres et 4 fourchettes est une table pour 4.
 
 ## Appeler les livraisons
 
@@ -211,7 +212,7 @@ L’équipe monte l’acier de 4 modules par jour. Divisez les modules couverts 
 | SM-16 | 20 | 5 + 2 | 13 | Surveiller |
 | CV-16 | 25 | 5 + 2 | 18 | Surveiller |
 
-Les contreventements tiendront 9 jours et les nouveaux en demandent 10. Même appelés aujourd’hui, l’équipe attend un jour. Un jour de travail demande 20 contreventements ; avancer un petit lot de cette taille coûte en général moins que de laisser grue et équipe attendre. Le coût de l’attente se calcule comme dans [attente de grue et équipe](/fr/posts/crane-waiting-time-and-crew).
+Les contreventements tiendront 9 jours et les nouveaux en demandent 10. Même appelés aujourd’hui, l’équipe attend un jour. Un jour de travail demande 20 contreventements ; avancer un petit lot de cette taille coûte en général moins que de laisser grue et équipe attendre. Le coût de l’attente se calcule comme dans [attente de grue et équipe](/fr/posts/crane-waiting-time-and-crew). Commander la bouteille de gaz quand la flamme s’éteint, c’est laisser le dîner à moitié cuit ; il faut appeler dès qu’elle devient légère.
 
 Prenez pour cadence la moyenne réelle des 2 dernières semaines. Si elle monte, toutes les dates s’avancent.
 

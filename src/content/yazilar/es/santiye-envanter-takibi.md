@@ -4,13 +4,14 @@ seo: "Control de inventario en obra: acero y AS/RS"
 description: "Siga en una lista de códigos la cantidad por hacer, la recibida y la entregada al subcontratista, con controles, cláusulas y fechas de entrega."
 answer: "De cada código se siguen 3 cantidades: el total por hacer, lo recibido en obra y lo entregado a la cuadrilla de montaje de acero. Las diferencias muestran si el material está en fábrica, en el almacén o con el subcontratista. El responsable de inventario del subcontratista informa cada día al contratista principal y un recuento conjunto semanal comprueba el registro. La siguiente entrega se calcula según los días que durará el material de obra."
 date: 2026-12-24
+updated: 2026-12-26
 category: Saha notları
 tags: [inventario, control de materiales, entregas, subcontratista, montaje de acero, almacén automático]
 ---
 
 Hay 11.400 largueros en obra y la cuadrilla está parada igualmente. No espera un larguero, sino un arriostramiento sísmico.
 
-El acero lleva muchos productos: 15 tipos de tornillo, tuercas, largueros, puntales, columnas sísmicas, arriostramientos, perfiles sigma. El tonelaje total no dice cuál se acaba primero. El sistema que sigue controla cada producto por código, de la fábrica al punto de montaje. Los códigos y cantidades del ejemplo son ilustrativos.
+El acero lleva muchos productos: 15 tipos de tornillo, tuercas, largueros, puntales, columnas sísmicas, arriostramientos, perfiles sigma. El tonelaje total no dice cuál se acaba primero. El sistema que sigue controla cada producto por código, de la fábrica al punto de montaje. Los códigos y cantidades del ejemplo son ilustrativos. Tener 5 kilos de harina y 30 huevos no significa que pueda hacer un bizcocho; sin levadura no sirve de nada encender el horno.
 
 ## 3 cantidades
 
@@ -56,7 +57,7 @@ Las diferencias de la misma tabla muestran dónde está el material:
 | CV-16 | 29.790 | 21.000 | 9.000 |
 | SM-16 | 35.790 | 15.000 | 9.000 |
 
-Estas cifras salen del registro. Solo un recuento dice si de verdad hay 2.700 largueros en el almacén.
+Estas cifras salen del registro. Solo un recuento dice si de verdad hay 2.700 largueros en el almacén. La lista de la nevera puede decir que hay leche. Se sabe al abrir la puerta.
 
 ## Lista de códigos
 
@@ -108,7 +109,7 @@ Con «la fabricación va al 70 %» no se planifica una entrega. Pida al fabrica
 
 En el programa use solo la cuarta. Una pieza que no ha vuelto del recubrimiento quizá no esté en obra la semana que viene. En productos críticos, vaya a la fábrica, cuente los paquetes y compare las etiquetas con la lista.
 
-Pida las entregas **en el orden de los módulos**, no por tonelaje. Un camión lleno de un solo producto le va bien al fabricante; una carga mixta que completa una zona le va bien a la obra. La lista de bultos debe indicar módulo o zona de cada caja.
+Pida las entregas **en el orden de los módulos**, no por tonelaje. Un camión lleno de un solo producto le va bien al fabricante; una carga mixta que completa una zona le va bien a la obra. La lista de bultos debe indicar módulo o zona de cada caja. El de la mudanza coloca las cajas por tamaño y usted quiere abrirlas por habitación; eso se dice al hacer el pedido.
 
 ## Responsable de inventario
 
@@ -123,7 +124,7 @@ El subcontrato debe exigir un responsable de inventario. Si lo lleva el encargad
 
 **Cada semana:** participa en el recuento conjunto y prepara el pedido de las 2 semanas siguientes.
 
-Esta persona trabaja para el subcontratista y no puede ser el único control. El contratista principal lleva él mismo el registro del almacén y los dos se comparan cada semana. Sueldo, permisos e instrucciones quedan en manos del subcontratista. El contratista principal pide informes y no dirige al empleado; escriba ese límite en el contrato con su equipo legal.
+Esta persona trabaja para el subcontratista y no puede ser el único control. El contratista principal lleva él mismo el registro del almacén y los dos se comparan cada semana. Sueldo, permisos e instrucciones quedan en manos del subcontratista. El contratista principal pide informes y no dirige al empleado; escriba ese límite en el contrato con su equipo legal. Quien lleva la caja no debería ser el único que la cuenta. No es desconfianza: libra de sospechas a las 2 partes.
 
 ## Cláusulas de contrato
 
@@ -195,7 +196,7 @@ Para saber cuántos módulos cubre el material de obra, divida lo que aún no es
 
 <div data-gorsel="envanter"></div>
 
-Hay puntales y tornillos para 100 módulos, pero solo se pueden terminar **36 módulos**. El producto más escaso pone el límite. En la reunión semanal hable de esta cifra y no del tonelaje.
+Hay puntales y tornillos para 100 módulos, pero solo se pueden terminar **36 módulos**. El producto más escaso pone el límite. En la reunión semanal hable de esta cifra y no del tonelaje. Una mesa con 10 platos, 10 vasos y 4 tenedores es una mesa para 4.
 
 ## Pedir las entregas
 
@@ -211,7 +212,7 @@ La cuadrilla monta el acero de 4 módulos al día. Divida los módulos cubiertos
 | SM-16 | 20 | 5 + 2 | 13 | Vigilar |
 | CV-16 | 25 | 5 + 2 | 18 | Vigilar |
 
-Los arriostramientos durarán 9 días y los nuevos tardan 10. Aunque se pidan hoy, la cuadrilla espera un día. Un día de trabajo necesita 20 arriostramientos; adelantar un lote pequeño de ese tamaño suele costar menos que tener grúa y cuadrilla esperando. El coste de la espera se calcula como en [espera de grúa y cuadrilla](/es/posts/crane-waiting-time-and-crew).
+Los arriostramientos durarán 9 días y los nuevos tardan 10. Aunque se pidan hoy, la cuadrilla espera un día. Un día de trabajo necesita 20 arriostramientos; adelantar un lote pequeño de ese tamaño suele costar menos que tener grúa y cuadrilla esperando. El coste de la espera se calcula como en [espera de grúa y cuadrilla](/es/posts/crane-waiting-time-and-crew). Si pide la bombona cuando se apaga la llama, la cena se queda a medias; hay que llamar cuando empieza a pesar poco.
 
 Tome como ritmo diario la media real de las 2 últimas semanas. Si sube, se adelantan todas las fechas.
 

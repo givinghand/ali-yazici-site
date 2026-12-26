@@ -4,7 +4,7 @@ seo: "Cultura de obra: Nueva Zelanda y Turquía"
 description: "Cómo preparábamos las inspecciones municipales en un proyecto de viviendas en Auckland y qué costumbres de obra servirían también en Turquía."
 answer: "El día antes de cada inspección municipal repasábamos la misma lista con nuestro equipo; un solo defecto antes de cerrar podía parar el trabajo hasta la cita siguiente. Cotejábamos los pedidos con la medición del modelo y guardábamos consultas, actas de inspección y fotos en un solo sistema."
 date: 2026-08-21
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kariyer
 tags: [Nueva Zelanda, obra, costes, profesión, extranjero]
 ---
@@ -21,9 +21,9 @@ Solo cuento lo que vi en las obras donde trabajé.
 
 ## Licencia e inspección
 
-En Nueva Zelanda, una vez concedido el **building consent**, el trabajo avanza con **inspecciones**: los inspectores municipales visitan la obra en fases fijas. En cimentación, armado, entramado e instalaciones antes de cerrar, no se pasa a la fase siguiente sin aprobación. Por eso las citas de inspección eran actividades del programa semanal.
+En Nueva Zelanda, una vez concedido el **building consent**, el trabajo avanza con **inspecciones**: los inspectores municipales visitan la obra en fases fijas. En cimentación, armado, entramado e instalaciones antes de cerrar, no se pasa a la fase siguiente sin aprobación. Por eso las citas de inspección eran actividades del programa semanal. Piense en la ITV del coche, pero en cada fase de la obra: sin sello no se sigue.
 
-Un ejemplo sencillo muestra el efecto en el calendario: si la inspección previa a la placa encuentra un solo defecto, el tabique no se puede cerrar y hace falta otra cita. Si es a 3 días laborables y detrás esperan 4 placistas, se pierden 3 días × 4 personas = **12 jornadas**, aunque la reparación dure quizá media hora. Las cifras ilustran el efecto y no son de un proyecto concreto. La **revisión interna** con la misma lista un día antes buscaba reducir ese riesgo de espera.
+Un ejemplo sencillo muestra el efecto en el calendario: si la inspección previa a la placa encuentra un solo defecto, el tabique no se puede cerrar y hace falta otra cita. Si es a 3 días laborables y detrás esperan 4 placistas, se pierden 3 días × 4 personas = **12 jornadas**, aunque la reparación dure quizá media hora. Las cifras ilustran el efecto y no son de un proyecto concreto. La **revisión interna** con la misma lista un día antes buscaba reducir ese riesgo de espera. Cuando media hora de trabajo puede costar 12 jornadas, uno aprende a ordenar el cuarto antes de que pase su madre.
 
 ## Cantidades y pedidos
 
@@ -31,7 +31,7 @@ Las cantidades pedidas se cotejaban con la medición del modelo BIM, y el exceso
 
 ## Registros
 
-Guardábamos consultas, cambios, actas de inspección y fotos en un solo sistema. Una duda resuelta de palabra en la obra también se anotaba ese día. La fecha de la decisión y la foto se encontraban en el mismo registro.
+Guardábamos consultas, cambios, actas de inspección y fotos en un solo sistema. Una duda resuelta de palabra en la obra también se anotaba ese día. La fecha de la decisión y la foto se encontraban en el mismo registro. Una decisión de palabra está escrita con tiza: se borra con la primera lluvia.
 
 ## Estructura del equipo
 

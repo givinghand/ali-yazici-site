@@ -4,7 +4,7 @@ seo: "Qu’est-ce qu’un AS/RS ? En clair"
 description: "Suivez une palette de la réception à son emplacement et voyez ce que font WMS, WCS, convoyeurs et transstockeur."
 answer: "Un AS/RS (ASRS) est un système automatisé de stockage et de déstockage : des transstockeurs ou des navettes sur rail, et non des chariots, rangent les charges à des emplacements attribués et les ressortent à la demande. Ses parties principales sont le rayonnage de grande hauteur, les machines, les convoyeurs et le logiciel. Les allées étroites logent plus de palettes sur le même terrain et réduisent la manutention ; pannes, maintenance et attentes jouent sur la disponibilité."
 date: 2026-11-13
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, entrepôt automatisé, transstockeur, entrepôt, bases]
 ---
@@ -15,7 +15,7 @@ L’ensemble s’appelle **système automatisé de stockage et de déstockage (A
 
 ## D’abord un entrepôt ordinaire
 
-Un entrepôt classique a des rayonnages et des allées. Un cariste prend une palette, entre dans l’allée, lève les fourches et la pose. Quand on a besoin du produit, le chariot revient la chercher.
+Un entrepôt classique a des rayonnages et des allées. Un cariste prend une palette, entre dans l’allée, lève les fourches et la pose. Quand on a besoin du produit, le chariot revient la chercher. L’épicerie du quartier marche pareil : ce n’est pas l’étagère qui sait où est votre article, c’est l’épicier. S’il est malade ce jour-là, vous attendez.
 
 Cette organisation a 3 limites :
 
@@ -25,7 +25,7 @@ Cette organisation a 3 limites :
 
 ## Ce que résout un AS/RS
 
-Dans un AS/RS, le rayonnage peut monter à **30–40 mètres**. À la place des chariots, une longue machine sur rail circule dans chaque allée. Elle ne fait qu’avancer, reculer, monter et descendre ; comme elle ne tourne jamais, l’allée peut être très étroite. L’ordinateur sait où est chaque palette et dit à la machine « allée 3, colonne 47, niveau 18 ». Elle y va, prend et rapporte.
+Dans un AS/RS, le rayonnage peut monter à **30–40 mètres**. À la place des chariots, une longue machine sur rail circule dans chaque allée. Elle ne fait qu’avancer, reculer, monter et descendre ; comme elle ne tourne jamais, l’allée peut être très étroite. L’ordinateur sait où est chaque palette et dit à la machine « allée 3, colonne 47, niveau 18 ». Elle y va, prend et rapporte. En bref, vous donnez à l’entrepôt des coordonnées et un facteur qui ne se fatigue jamais.
 
 On loge plus de palettes sur le même terrain, avec moins de manutention, et l’adresse de chaque palette est enregistrée. Pannes, maintenance et attentes jouent sur la disponibilité.
 
@@ -52,7 +52,7 @@ On loge plus de palettes sur le même terrain, avec moins de manutention, et l�
 
 ## Combien de machines ?
 
-Le rayonnage décide combien de palettes on stocke ; le temps de cycle, combien on en déplace par heure. Exemple : 75 palettes entrent et 75 sortent par heure, soit 150 mouvements. Si une machine fait 25 cycles doubles par heure, elle déplace 50 palettes. En supposant 85 % de temps utile : 150 ÷ (50 × 0,85) = 3,5, donc au moins **4 machines**.
+Le rayonnage décide combien de palettes on stocke ; le temps de cycle, combien on en déplace par heure. Exemple : 75 palettes entrent et 75 sortent par heure, soit 150 mouvements. Si une machine fait 25 cycles doubles par heure, elle déplace 50 palettes. En supposant 85 % de temps utile : 150 ÷ (50 × 0,85) = 3,5, donc au moins **4 machines**. Voyez l’entrepôt comme une bouteille et la machine comme son goulot. La bouteille peut être énorme, c’est le goulot qui fixe le débit.
 
 Si le même entrepôt demande 6 allées pour 55 000 palettes, cette implantation veut 6 machines pour 6 allées. Vérifiez ensuite l’heure de pointe : 6 × 50 × 0,85 = 255 mouvements, au-dessus des 150 demandés. Dans le cas inverse, peu de palettes et beaucoup de mouvements, on ajoute des allées pour la vitesse. L’effet de chaque allée sur le budget est dans la [comparaison de 6 et 8 allées](/fr/posts/what-drives-asrs-warehouse-cost#6-ou-8-allées).
 
@@ -75,11 +75,11 @@ Comparez un AS/RS à un entrepôt classique si vous répondez « oui » à plu
 - Faut-il un milieu contrôlé (froid, pharmacie, aliments) ?
 - Les erreurs d’expédition coûtent-elles cher ?
 
-Pour un entrepôt qui déplace peu de palettes de temps en temps, le rayonnage classique et les chariots sont en général plus économiques.
+Pour un entrepôt qui déplace peu de palettes de temps en temps, le rayonnage classique et les chariots sont en général plus économiques. On n’installe pas un percolateur de bistrot chez quelqu’un qui boit 3 cafés par jour.
 
 ## Qu’est-ce qui fait le budget ?
 
-Un AS/RS réunit 3 métiers : structure en acier (rayonnage et souvent bâtiment), machines (transstockeurs, convoyeurs) et logiciel. S’y ajoutent le sol, la fondation, l’incendie et le séisme d’un bâtiment haut. J’ai détaillé ces postes dans [ce que coûtent 2 allées de plus](/fr/posts/what-drives-asrs-warehouse-cost). Pour un budget approximatif de votre projet, utilisez l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey).
+Un AS/RS réunit 3 métiers : structure en acier (rayonnage et souvent bâtiment), machines (transstockeurs, convoyeurs) et logiciel. S’y ajoutent le sol, la fondation, l’incendie et le séisme d’un bâtiment haut. J’ai détaillé ces postes dans [ce que coûtent 2 allées de plus](/fr/posts/what-drives-asrs-warehouse-cost). Pour un budget approximatif de votre projet, utilisez l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey). Quand un budget dérape, ce sont souvent le sol, les fondations et l’incendie qu’on a oubliés : tout le monde parle du prix de la machine, personne ne demande le béton en dessous.
 
 ## 6 termes clés
 

@@ -4,7 +4,7 @@ seo: "Türkische Gebäudekosten je m² 2026"
 description: "Gebäudegruppe in der türkischen Liste der Näherungskosten 2026 finden, Wirkung von Fläche und Mehrwertsteuer am Beispiel Wohnhaus."
 answer: "Suchen Sie in der Bekanntmachung im türkischen Amtsblatt Nr. 33157 vom 3. Februar 2026 die Zeile, die Ihr Gebäude beschreibt, und multiplizieren Sie ihren Satz in TL/m² ohne Mehrwertsteuer mit der gesamten Baufläche. Beispiel: Wohngebäude mit mehr als 3 Geschossen bis 21,50 m gehören zur Gruppe III.B; 1.500 × 21.050 = 31.575.000 TL. Der Betrag dient Honoraren für Architektur und Ingenieurleistungen und ist kein Baubudget."
 date: 2026-02-27
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [Gebäudekosten, Kosten je m², Kosten, Genehmigung, Grundlagen]
 ---
@@ -23,7 +23,7 @@ Es sind die ungefähren **Kosten je Quadratmeter**, die das Ministerium für jed
 - sind **ohne Mehrwertsteuer**,
 - enthalten kein Grundstück, keine Planung, Genehmigung und Gebühren.
 
-Es ist weder ein Marktpreis noch ein Angebot; der Wert dient amtlichen Berechnungen.
+Es ist weder ein Marktpreis noch ein Angebot; der Wert dient amtlichen Berechnungen. Denken Sie an eine amtliche Wertliste für Autos: Zu diesem Preis verkaufen Sie Ihr Auto nicht, aber gerechnet wird damit.
 
 ## Wo wird er benutzt?
 
@@ -83,6 +83,8 @@ Zwischen benachbarten Gruppen können Tausende Lira je Quadratmeter liegen. Acht
 - **Bei Wohnhäusern die Höhe:** Bis einschließlich 3 Geschosse gilt III.A; darüber bis 21,50 m (einschließlich) III.B. Höhere Wohnhäuser und gemischt genutzte Bauten rücken nach oben.
 - **Bei gemischter Nutzung die Definition der Bekanntmachung:** Manche Mischungen sind eigens definiert. Im Zweifel fragen Sie das Bauamt der Gemeinde.
 
+Wie ein Paket, das 1 Gramm zu schwer ist und in den nächsten Tarif rutscht: Eine Etage oder ein paar Zentimeter ändern die ganze Rechnung.
+
 ## Rechenbeispiel
 
 Geplant ist ein Wohnhaus mit 5 Geschossen, nicht höher als 21,50 m, mit **1.500 m²** gesamter Baufläche.
@@ -103,7 +105,7 @@ Diese Zahl ist etwa Grundlage für Planungshonorare. Die echten Baukosten könne
 
 ## Notiz für das technische Büro
 
-In der Machbarkeitsphase ist es sinnvoll, die eigene Schätzung mit dieser Liste zu vergleichen. Liegt Ihr Wert deutlich darunter, prüfen Sie, ob Haustechnik, Außenanlagen und Gemeinkosten enthalten sind. Danach helfen die Beiträge zur [Einheitspreisanalyse](/de/posts/how-to-do-unit-rate-analysis) und, für die Teuerung während der Vertragszeit, zur [Preisgleitung](/de/posts/price-escalation-calculation-turkish-public-works).
+In der Machbarkeitsphase ist es sinnvoll, die eigene Schätzung mit dieser Liste zu vergleichen. Liegt Ihr Wert deutlich darunter, prüfen Sie, ob Haustechnik, Außenanlagen und Gemeinkosten enthalten sind. Danach helfen die Beiträge zur [Einheitspreisanalyse](/de/posts/how-to-do-unit-rate-analysis) und, für die Teuerung während der Vertragszeit, zur [Preisgleitung](/de/posts/price-escalation-calculation-turkish-public-works). Ist Ihre eigene Zahl erfreulich niedrig, suchen Sie erst, was fehlt. Ein leichter Einkaufswagen heißt meist, dass noch etwas im Regal steht.
 
 ## Quellen
 

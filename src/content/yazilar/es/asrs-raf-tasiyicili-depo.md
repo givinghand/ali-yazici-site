@@ -4,11 +4,12 @@ seo: "¿Qué es un almacén autoportante (rack-clad) AS/RS?"
 description: "En un almacén autoportante la cubierta y la fachada se apoyan en la estantería. Líneas sísmicas, diagonales, vigas y anclajes en 3D, comparados con otros tipos de AS/RS."
 answer: "En un almacén autoportante (rack-clad) la estantería sostiene los palés y también el edificio: las cerchas y el cerramiento se fijan directamente a los puntales. No hace falta otra estructura, pero la estantería recibe además la nieve, el viento y el sismo. Por eso el tonelaje de acero, las uniones sísmicas y los anclajes pasan a ser los datos principales del presupuesto."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, almacén autoportante, estructura de acero, sismo, almacén]
 ---
 
-Lo habitual es construir primero el edificio y después la estantería. Aquí el orden se invierte: sube la estantería y en ella se fijan la cubierta y la fachada. Una sola estructura sustituye a 2. Este artículo muestra qué soporta y cómo se cuenta en el cálculo previo.
+Lo habitual es construir primero el edificio y después la estantería. Aquí el orden se invierte: sube la estantería y en ella se fijan la cubierta y la fachada. Una sola estructura sustituye a 2. Este artículo muestra qué soporta y cómo se cuenta en el cálculo previo. Como si, en vez de meter la librería en la habitación, se construyera la habitación alrededor de la librería.
 
 ## Qué soporta la estantería
 
@@ -30,7 +31,7 @@ La distribución de los palés es la misma que en el [almacén con transelevador
 4. Se fijan a la estantería las correas de fachada y las cerchas.
 5. Se cierra la fachada y después la cubierta.
 
-Hasta terminar el cerramiento, la estantería queda a la intemperie. El viento no actúa igual que en el edificio acabado, así que el cálculo estructural debe definir el arriostramiento provisional.
+Hasta terminar el cerramiento, la estantería queda a la intemperie. El viento no actúa igual que en el edificio acabado, así que el cálculo estructural debe definir el arriostramiento provisional. Es como un paraguas a medio abrir con viento: cerrado o abierto del todo se sabe cómo responde; lo delicado es el punto intermedio.
 
 ## Líneas sísmicas
 
@@ -38,7 +39,7 @@ Hasta terminar el cerramiento, la estantería queda a la intemperie. El viento n
 
 La máquina coge palés de los 2 lados del pasillo, por lo que N pasillos tienen 2N filas. Las 2 filas de borde están solas y cada una se une a su propia línea del lado de la pared. Las filas interiores forman parejas espalda con espalda y cada pareja comparte una línea. Son 2 + (N − 1), es decir, **N + 1** líneas.
 
-El cálculo estructural decide cada cuánto se arriostra: en cada columna o cada 2, 3 o 5. Cuanto mayor es la separación, menos uniones y menos mano de obra.
+El cálculo estructural decide cada cuánto se arriostra: en cada columna o cada 2, 3 o 5. Cuanto mayor es la separación, menos uniones y menos mano de obra. En una cadena humana no es lo mismo que todos se den la mano o que lo haga 1 de cada 3: cambian el esfuerzo y la firmeza. Ese equilibrio lo da el cálculo, no el ojo.
 
 ## Vigas y diagonales
 
@@ -53,7 +54,7 @@ Con 30 m, 30 ÷ 5 = 6 tramos: 12 diagonales y 6 vigas por módulo. Colocar y uni
 
 <div data-gorsel="asrs-ankraj"></div>
 
-Se cuentan **4 anclajes** por puntal. La perforación, el anclaje químico, el control de par y el mortero bajo la placa son trabajos distintos, pero todas las mediciones parten del número de puntales. Un almacén con 2.448 puntales necesita 9.792 anclajes.
+Se cuentan **4 anclajes** por puntal. La perforación, el anclaje químico, el control de par y el mortero bajo la placa son trabajos distintos, pero todas las mediciones parten del número de puntales. Un almacén con 2.448 puntales necesita 9.792 anclajes. Lo que en 1 pie parece poca cosa, multiplicado por 2.448 son semanas.
 
 ## Nuestros supuestos
 
@@ -67,7 +68,7 @@ Son valores de diseño previo para cuando no hay datos del proyecto. Cuando el c
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Lleve los 2 presupuestos al mismo alcance. Si olvida la estructura del edificio que rodea a la estantería interior, el autoportante parece más caro de lo que es. Los paneles de cubierta y fachada existen en los 2 casos.
+Lleve los 2 presupuestos al mismo alcance. Si olvida la estructura del edificio que rodea a la estantería interior, el autoportante parece más caro de lo que es. Los paneles de cubierta y fachada existen en los 2 casos. Sería como comparar el alquiler de un piso amueblado con el de uno vacío.
 
 ## Cuándo elegirlo
 

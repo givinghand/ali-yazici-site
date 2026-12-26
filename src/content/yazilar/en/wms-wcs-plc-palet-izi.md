@@ -4,13 +4,14 @@ seo: "Tracing a Pallet Through WMS, WCS and PLC Records"
 description: "When the order is open, the conveyor empty and the crane ready, follow one pallet through its order, task, handover and stock records."
 answer: "Pick one pallet number and follow its records in order: order (WMS), transport task (WCS), crane command and sensor signal (PLC), handover confirmation and stock update. The first missing record tells you where to look. In the example the crane has put the pallet down, but the sensor at the conveyor entry never reported the handover."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, WMS, WCS, PLC, SRM, automated-warehouse, commissioning, stacker-crane]
 ---
 
 The order is open in the WMS, the conveyor is empty and the crane is ready. Which record do these 3 facts tell us is missing?
 
-Together they do not prove whether the pallet left the rack. They only show that the order has not closed. Narrow the search to one pallet number and read its records in sequence. The pallet, times and system layout below are illustrative.
+Together they do not prove whether the pallet left the rack. They only show that the order has not closed. Narrow the search to one pallet number and read its records in sequence. The pallet, times and system layout below are illustrative. What do you do when a parcel does not turn up? You do not phone the whole courier company; you type in the tracking number and see which depot scanned it last.
 
 ## 3 systems, 3 jobs
 
@@ -19,6 +20,8 @@ Together they do not prove whether the pallet left the rack. They only show that
 - **WMS (warehouse management system):** knows which pallet goes to which order and where stock is shown.
 - **WCS (warehouse control system):** splits the order into transport tasks and sequences crane and conveyor.
 - **PLC (programmable logic controller):** drives the motor, reads the sensor and reports “done” or “fault”.
+
+In restaurant terms: WMS is the till that takes the order, WCS is the head chef calling “table 4’s soup first”, and PLC is the hand that lights the hob.
 
 This split is not the same on every project. In some facilities the crane supplier’s software takes over part of the WCS; in others the WMS writes tasks straight to the crane. Open your own project’s message list before you use this layout to decide who is responsible.
 
@@ -37,7 +40,7 @@ The records for pallet P-000418, side by side:
 | 09:15:33 | WCS | 30 seconds elapsed, no handover confirmation | Present |
 | – | WMS | Stock updated to “in dispatch area” | **Missing** |
 
-The first missing row is 09:15:03. The WMS row is missing too, but that is a consequence: stock is not updated until the handover is confirmed. The search starts at sensor B12.
+The first missing row is 09:15:03. The WMS row is missing too, but that is a consequence: stock is not updated until the handover is confirmed. The search starts at sensor B12. Same as a power cut at home: you check the fuse box first, you do not walk round every dark room changing bulbs.
 
 ## What the first gap points to
 
@@ -61,6 +64,8 @@ Name an owner for every message before testing starts. During a fault, this tabl
 | Crane command | WCS | PLC | 5 s | WCS lead |
 | Handover signal | PLC | WCS | 30 s | Controls team |
 | Stock confirmation | WCS | WMS | 10 s | WCS lead |
+
+In a shared kitchen with no washing-up rota, everybody is innocent when the sink is full.
 
 The timeouts are examples; take your own from the interface list. Enter the company behind each row in the [scope and responsibility matrix](/en/glossary/interface-matrix) as well.
 

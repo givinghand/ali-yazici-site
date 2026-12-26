@@ -4,13 +4,14 @@ seo: "Montageangebote vergleichen: mehr als der Tonnenpreis"
 description: "2 Montageangebote für dieselben 1.000 Tonnen auf gleichen Umfang bringen: Kran, Bediener, Entladen, Schichtzuschlag und Tonnendefinition."
 answer: "Tonnenpreise lassen sich nur bei gleichem Leistungsumfang vergleichen. Kran, Bediener, Entladen, Schichtzuschlag, Baustelleneinrichtung, Wartezeit und die Art, wie eine Tonne gemessen wird, unterscheiden sich von Angebot zu Angebot. Im Beispiel ist ein scheinbar 12 % teureres Angebot nach Ergänzung der fehlenden Posten 2.000 € günstiger; wird nach Fahrzeugwaage abgerechnet, dreht sich die Reihenfolge wieder um."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [Angebot, Montage, Nachunternehmer, Stahlbau, Angebotsvergleich, Einheitspreis, Vertrag]
 ---
 
 2 Angebote für dieselbe Tonnage liegen 12 % auseinander. Das erste enthält den Kran, das zweite berechnet sogar den Bediener extra.
 
-Der Tonnenpreis ist eine kurze Zahl, deshalb wird er zuerst gelesen. Der Abstand kommt aber oft nicht vom Trupp, sondern von dem, was der Preis enthält. Beide Angebote und alle Beträge unten sind Beispiele.
+Der Tonnenpreis ist eine kurze Zahl, deshalb wird er zuerst gelesen. Der Abstand kommt aber oft nicht vom Trupp, sondern von dem, was der Preis enthält. Beide Angebote und alle Beträge unten sind Beispiele. Sie kennen den Billigflug: Ticket 30 €, Koffer 40 €, Sitzplatz 15 €. Am Ende ist die Airline günstiger, die teuer aussah.
 
 ## 2 Angebote auf den ersten Blick
 
@@ -24,7 +25,7 @@ A wirkt 24.000 €, also 12 %, teurer als B. Solange die Leistungslisten nicht 
 
 ## Den Umfang angleichen
 
-Suchen Sie jeden Posten in beiden Angeboten und kennzeichnen Sie ihn mit „enthalten“, „nicht enthalten“ oder „nicht genannt“. Was nicht genannt ist, behandeln Sie als nicht enthalten und fragen beim Bieter nach.
+Suchen Sie jeden Posten in beiden Angeboten und kennzeichnen Sie ihn mit „enthalten“, „nicht enthalten“ oder „nicht genannt“. Was nicht genannt ist, behandeln Sie als nicht enthalten und fragen beim Bieter nach. Am meisten freut sich über „steht nicht drin“, wer später die Nachtragsrechnung schreibt.
 
 | Posten | A | B | Zuschlag A | Zuschlag B |
 |---|---|---|---:|---:|
@@ -49,7 +50,7 @@ Auch die Tonnage gehört zum Leistungsumfang. Bezahlt werden kann nach 3 Gewicht
 - **Nach Fertigungsliste:** mit Anschlussblechen, Schrauben und Schweißzuschlag,
 - **Nach Fahrzeugwaage:** gewogen mit Farbe, Beschichtung und Verpackung.
 
-Angenommen, die Waage zeigt für dasselbe Tragwerk 3 % mehr als das berechnete Gewicht. Wird Angebot A nach Waage bezahlt, ergibt das 1.000 × 1,03 × 224 = 230.720 €, also 6.720 € mehr. Die Summe bei gleichem Umfang steigt auf 238.720 €, und A ist nun 4.720 € **teurer**. Eine einzige Definition hat die Reihenfolge ein zweites Mal gedreht.
+Angenommen, die Waage zeigt für dasselbe Tragwerk 3 % mehr als das berechnete Gewicht. Wird Angebot A nach Waage bezahlt, ergibt das 1.000 × 1,03 × 224 = 230.720 €, also 6.720 € mehr. Die Summe bei gleichem Umfang steigt auf 238.720 €, und A ist nun 4.720 € **teurer**. Eine einzige Definition hat die Reihenfolge ein zweites Mal gedreht. Beim Metzger fragt man, ob mit oder ohne Knochen gewogen wird. Beim Stahl ist es dieselbe Frage.
 
 Nennen Sie deshalb in der Anfrage nicht nur die Tonnage, sondern auch die Definition der Tonne.
 
@@ -63,7 +64,7 @@ Manche Bedingungen stehen nicht in der Summe und verändern das Angebot trotzdem
 | Tägliche Montageleistung | 14 t | 11 t | Kran und Trupp hinter der Zahl |
 | Montagedauer | 72 Arbeitstage | 91 Arbeitstage | Endtermin und Zwischentermine |
 
-A montiert 1.000 Tonnen in 72 Arbeitstagen, B in 91. Bei 6 Tagen pro Woche reichen die 12 Wochen Kranmiete aus der Tabelle für A, aber nicht für B. Bei einem Kran für 1.750 € pro Woche kosten 19 weitere Arbeitstage rund 5.500 €.
+A montiert 1.000 Tonnen in 72 Arbeitstagen, B in 91. Bei 6 Tagen pro Woche reichen die 12 Wochen Kranmiete aus der Tabelle für A, aber nicht für B. Bei einem Kran für 1.750 € pro Woche kosten 19 weitere Arbeitstage rund 5.500 €. Die Werkstatt mit dem niedrigen Stundensatz, die 2 Tage braucht, ist teurer als die teure, die mittags fertig ist.
 
 ## Den Preisstand festlegen
 

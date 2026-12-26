@@ -4,11 +4,12 @@ seo: "Was ist ein Tablar-AS/RS? Lager für gemischte Teile"
 description: "Teile verschiedener Größe liegen auf Tablaren mit einheitlichem Maß, das Tablar kommt zum Bediener. Maße, Annahmen und Unterschiede eines Tablar-AS/RS in 3D."
 answer: "Im Tablar-AS/RS ist die Ladeeinheit ein Tablar aus Metall, auf dem Teile, Schachteln oder Formen verschiedener Größe liegen. Das Regalbediengerät bewegt das ganze Tablar und bringt es zum Arbeitsplatz. Weil das Tablarmaß fest ist, bleiben Regal und Gerät standardisiert, während sich die Ware darauf ändern kann."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, Tablarlager, Lager, Ersatzteile, Regal]
 ---
 
-Ein 2 m langes Profil, daneben ein kleiner Motor und eine offene Schachtel Schrauben. Nichts davon passt gut auf eine Palette oder in einen Behälter. Das Tablarlager löst das, indem es nicht die Ladung, sondern die Fläche darunter vereinheitlicht.
+Ein 2 m langes Profil, daneben ein kleiner Motor und eine offene Schachtel Schrauben. Nichts davon passt gut auf eine Palette oder in einen Behälter. Das Tablarlager löst das, indem es nicht die Ladung, sondern die Fläche darunter vereinheitlicht. Der Bäcker macht es genauso: Brötchen, Hörnchen und Kekse sehen alle anders aus, in den Ofen kommen sie auf demselben Blech.
 
 ## So arbeitet das System
 
@@ -16,7 +17,7 @@ Ein 2 m langes Profil, daneben ein kleiner Motor und eine offene Schachtel Schra
 
 Das Tablar liegt im Regal auf seinen Rändern auf. Das Gerät zieht es auf sich und setzt es am Arbeitsplatz am Gassenanfang ab. Der Bediener nimmt das Teil, das Tablar geht zurück. Bei 2 Plätzen stellt das Gerät schon das nächste Tablar bereit, während am anderen gearbeitet wird.
 
-Die Software kann nicht nur speichern, auf welchem Tablar ein Teil liegt, sondern auch wo auf dem Tablar. Liegen mehrere Artikel auf einem Tablar, ist diese Angabe unverzichtbar.
+Die Software kann nicht nur speichern, auf welchem Tablar ein Teil liegt, sondern auch wo auf dem Tablar. Liegen mehrere Artikel auf einem Tablar, ist diese Angabe unverzichtbar. „Die Schere ist in der Küche“ und „die Schere liegt links in der obersten Schublade“ sind 2 sehr verschiedene Antworten, wenn man es eilig hat.
 
 ## Maße des Moduls
 
@@ -26,6 +27,8 @@ Die Software kann nicht nur speichern, auf welchem Tablar ein Teil liegt, sonder
 - **Ebenenabstand:** richtet sich nach dem höchsten Teil auf dem Tablar. Alle Ebenen auf das höchste Teil auszulegen verschenkt Platz; besser teilt man die Ware in 2 oder 3 Höhengruppen und richtet die Ebenen danach.
 - **Gassenbreite:** Tablartiefe plus Platz für das Gerät.
 - **Tragkraft:** Tablar, Ware und mögliche ungleiche Beladung zusammen. Eine Last, die nicht mittig liegt, beansprucht das Gerät.
+
+Alle Ebenen nach dem höchsten Teil auszulegen ist wie ein Kleiderschrank, in dem jedes Fach Mantelhöhe hat. Dann brauchen auch die Pullover so viel Platz wie Mäntel.
 
 ## Unsere Annahmen
 
@@ -39,7 +42,7 @@ Das angenommene Feld gilt für ein kleines Tablar oder 2 Kästen nebeneinander. 
 
 <div data-gorsel="asrs-ornek-tepsi"></div>
 
-Vergleichen Sie statt der Stellplätze die **nutzbare Tablarfläche**. Ein großes, halb leeres Tablar lagert weniger als ein kleiner, voller Behälter.
+Vergleichen Sie statt der Stellplätze die **nutzbare Tablarfläche**. Ein großes, halb leeres Tablar lagert weniger als ein kleiner, voller Behälter. Wie ein einzelnes Hemd im riesigen Koffer: Gezählt wird der Koffer, nicht das Hemd.
 
 ## Vergleich der Typen
 

@@ -4,7 +4,7 @@ seo: "Types of warehouse racking"
 description: "Compare selective, double-deep and shuttle racking by pallet access, stock rotation and floor space."
 answer: "The main pallet racking systems are selective, double-deep, drive-in, push-back, pallet flow, mobile, shuttle, cantilever and automated (AS/RS). Selective racking suits direct access to every pallet; drive-in and shuttle racking suit many pallets of the same product. In an AS/RS, access depends on the layout and storage depth."
 date: 2026-10-30
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [racking, warehouse, pallet-racking, AS/RS, basics]
 ---
@@ -16,7 +16,7 @@ How often do operators need to reach a particular pallet, and which pallet must 
 - **Accessibility:** can you reach every pallet without moving another one?
 - **Density:** how many pallets fit in the same area?
 
-In most racking types, access to individual pallets gets harder as density goes up.
+In most racking types, access to individual pallets gets harder as density goes up. It is like double-parking in a tight car park: plenty of cars fit, but when the one at the back wants to leave, everybody is looking for their keys.
 
 The third idea is stock rotation:
 
@@ -26,7 +26,7 @@ The third idea is stock rotation:
 
 ## 1. Selective racking
 
-Every pallet faces an aisle, so the forklift reaches any pallet directly.
+Every pallet faces an aisle, so the forklift reaches any pallet directly. Like a library shelf: whichever book you want, its spine is facing you.
 
 - **Pros:** direct access to every pallet, low first cost, easy to install.
 - **Cons:** aisles take a lot of space; low floor efficiency.
@@ -52,7 +52,7 @@ The forklift **drives into** the racking. Pallets sit one behind another on rail
 
 ## 4. Push-back racking
 
-Pallets sit on slightly inclined rails or carts. A new pallet pushes the front one back; when the front one is taken, the one behind rolls forward. Works LIFO.
+Pallets sit on slightly inclined rails or carts. A new pallet pushes the front one back; when the front one is taken, the one behind rolls forward. Works LIFO. Think of a spring-loaded drinks shelf in a shop: you push a bottle in, and when you take the front one the next slides forward.
 
 - **Best for:** medium-density stores wanting faster access than drive-in.
 
@@ -64,7 +64,7 @@ Pallets flow by gravity on inclined rollers from one end to the other. Loaded on
 
 ## 6. Mobile racking
 
-Racks sit on bases that move on floor rails. Only one aisle is open; the racks slide to open an aisle where needed.
+Racks sit on bases that move on floor rails. Only one aisle is open; the racks slide to open an aisle where needed. It is the big brother of the crank-handle cabinets in hospital archives: they all stand shut together and you open a gap where you need one.
 
 - **Pros:** access close to selective racking with far fewer aisles.
 - **Cons:** you wait for the aisle to open; low throughput.
@@ -114,7 +114,7 @@ The right way to compare racking types is to give them all the same requirement.
 | Shuttle | Not suitable | The lane logic is the same; it starts to make sense at 20 or more pallets per product. |
 | AS/RS (single-deep) | Suitable | Reaches every pallet and takes little space with narrow aisles. It pulls ahead when land is expensive or the warehouse runs more than 2 shifts. |
 
-Here the decision comes down to 2 options: **selective** and **single-deep AS/RS**. With 50 pallets per product instead of 5, drive-in and shuttle would lead. If you stay on the automation side, enter your own dimensions for a 5,000-pallet scenario in the [AS/RS cost tool](/en/tools/asrs-turnkey) and calculate the return in the [payback post](/en/posts/asrs-payback-period).
+Here the decision comes down to 2 options: **selective** and **single-deep AS/RS**. With 50 pallets per product instead of 5, drive-in and shuttle would lead. If you stay on the automation side, enter your own dimensions for a 5,000-pallet scenario in the [AS/RS cost tool](/en/tools/asrs-turnkey) and calculate the return in the [payback post](/en/posts/asrs-payback-period). So “which rack is best?” is the wrong first question. It is like buying shoes: you measure your foot, then look at the models.
 
 ## 5 questions to ask
 

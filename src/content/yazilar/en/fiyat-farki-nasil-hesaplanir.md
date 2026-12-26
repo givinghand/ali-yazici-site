@@ -4,14 +4,14 @@ seo: "How is price escalation calculated?"
 description: "Why do the general and weighted index results differ on a TRY 10 million payment? See the effect of months, weights and rounding."
 answer: "In Turkish public works, the price adjustment is F = An × B × (Pn − 1). An is the amount subject to adjustment, B a fixed coefficient (0.90) and Pn the index ratio. In the general method Pn comes from one index; in the weighted method from 8 terms with the weights in the tender documents. In the TRY 10 million example the results differ by TRY 582,976.35. The contract and tender documents decide which method applies."
 date: 2026-04-24
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [price-escalation, progress-payment, Yİ-ÜFE, TÜFE, public-tender]
 ---
 
 In the TRY 10 million example the general index and the weighted calculation are **TRY 582,976.35** apart. For a Turkish public works contract, the applicable adjustment method depends on the tender and contract documents. To understand the difference, compare the index codes and the months.
 
-If an index from the wrong month or series is chosen, the formula is right and the result is still wrong. The [price adjustment calculator](/en/tools/price-escalation) loads the indices for the months you select; compare the codes with your tender documents.
+If an index from the wrong month or series is chosen, the formula is right and the result is still wrong. The [price adjustment calculator](/en/tools/price-escalation) loads the indices for the months you select; compare the codes with your tender documents. The idea behind it is simple: if a loaf cost 10 when you won the job and 15 when you did the work, the formula decides who pays the extra 5.
 
 ## The formula
 
@@ -20,6 +20,8 @@ If an index from the wrong month or series is chosen, the formula is right and t
 - **An:** The payment amount subject to adjustment. The value, at contract prices, of the work due in that month under the approved programme.
 - **B:** A fixed coefficient, **0.90**. Escalation is calculated for 90% of the payment; the remaining 10% is treated as the contractor's profit and receives no escalation.
 - **Pn:** The escalation coefficient. It shows, as a weighted value, how much the inputs have become more expensive from the tender month to the month of execution.
+
+Read Pn as the price rise of your shopping basket. If Pn is 1.20, the same basket costs 20% more than on tender day.
 
 ## How is Pn built?
 
@@ -67,7 +69,7 @@ Suppose the tender took place in November 2025 and the work programme foresees T
 
 Pn is rounded to 6 decimals in the table, so a manual multiplication differs by a few lira; the tool uses the unrounded coefficient. Check in your tender documents how many decimals the official calculation uses.
 
-The weighted column uses example weights: a = 0.30, b1 = 0.20, b2 = 0.20, b3 (diesel) = 0, b4 = 0.10, b5 = 0.05, b6 = 0.05, c = 0.10. The difference of TRY 582,976.35 arises because the basket formed by these weights rose faster than the general index; other weights can reverse the result. Read the applicable method from the contract, not from the size of the result.
+The weighted column uses example weights: a = 0.30, b1 = 0.20, b2 = 0.20, b3 (diesel) = 0, b4 = 0.10, b5 = 0.05, b6 = 0.05, c = 0.10. The difference of TRY 582,976.35 arises because the basket formed by these weights rose faster than the general index; other weights can reverse the result. Read the applicable method from the contract, not from the size of the result. The general index is the average kitchen in the country; the weighted formula is yours. If you cook a lot of meat, a rise in meat prices hits you well before it hits the average.
 
 Calculate the adjustment for each month and track the running total; the same line goes into the cash flow plan.
 
@@ -80,7 +82,7 @@ If Pn falls below 1 (the index declines), escalation is **negative** and is dedu
 | 1.03 | 10,000,000 × 0.90 × 0.03 | **+TRY 270,000** | Added to the payment |
 | 0.97 | 10,000,000 × 0.90 × (−0.03) | **−TRY 270,000** | Deducted from the payment |
 
-The minus sign is not an error; it shows the index has fallen 3% since the tender month.
+The minus sign is not an error; it shows the index has fallen 3% since the tender month. The scale tips both ways; when prices fall, the difference goes to the client.
 
 ## Common mistakes
 

@@ -4,18 +4,18 @@ seo: "Pre-pour concrete checklist"
 description: "Check formwork, reinforcement, service penetrations and concrete delivery before the pour. Track open items and approvals on the form."
 answer: "Before a pour, check the formwork's dimensions, levels and stability; bar sizes, numbers, spacing and laps; cover; cast-in services and anchors; cleanliness; concrete grade, quantity and delivery; pump, vibrators and crew; weather and curing. Record each check with the area, the current drawing and how any defect was closed. The person authorised in the project decides to start the pour; the status cell on the form is not an approval."
 date: 2026-03-31
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [quality, concrete, reinforced-concrete, checklist, site-management]
 ---
 
 Check the reinforcement and embedded items while they are still visible, before the pour. If the pump has arrived and one service penetration is still open, who decides? A tick box is not enough: record the area checked, the current drawing and how the defect was closed.
 
-How to remedy a defect found after the pour is for the authorised technical team to decide; the sequence below is meant to find it before that point.
+How to remedy a defect found after the pour is for the authorised technical team to decide; the sequence below is meant to find it before that point. Concrete does not wait and does not forgive. Once it is poured there is no button for “hang on, let me fix that bit”.
 
 ## Why a list?
 
-On pour day the pump has arrived and the trucks are on the way; an item is easily skipped. A written list runs the check in the same order whoever carries it out, and supports the pour approval.
+On pour day the pump has arrived and the trucks are on the way; an item is easily skipped. A written list runs the check in the same order whoever carries it out, and supports the pour approval. Pilots know take-off by heart and still read the checklist every single time. The issue is not knowledge, it is the rush.
 
 <div data-gorsel="kontrol-ac"></div>
 
@@ -42,6 +42,8 @@ On pour day the pump has arrived and the trucks are on the way; an item is easil
 - Do spacers match the cover required on the drawings?
 - Are they placed often enough, especially under bottom slab bars?
 - Is top reinforcement held at the right height on chairs?
+
+Cover is the raincoat of the rebar. Too thin, and the steel rusts, then the rust cracks the concrete from the inside.
 
 ## 4. Cast-in items
 
@@ -74,6 +76,8 @@ On pour day the pump has arrived and the trucks are on the way; an item is easil
 - Is rain, extreme heat, cold or strong wind expected at pour time?
 - Is a wet-curing plan ready for hot weather, and covers and heating for cold weather?
 - Are the curing period and the person responsible defined?
+
+Think of fresh concrete as a newborn: the care it gets in the first days shapes its health for years. Curing simply means not letting it go thirsty.
 
 ## 9. Samples and records
 
@@ -130,4 +134,3 @@ It depends on the element, span, concrete grade and temperature. Side forms can 
 To prove that the delivered concrete has the required strength. Samples are crushed at set ages (usually 7 and 28 days); the results are also requested at payment and acceptance.
 
 **[Download the pre-pour check form (.xlsx)](/sablonlar/beton-dokum-onay-formu.xlsx)** · [All templates](/en/templates)
-

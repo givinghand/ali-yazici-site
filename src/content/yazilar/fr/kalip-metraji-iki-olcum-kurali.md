@@ -4,13 +4,14 @@ seo: "Métré de coffrage : ouvertures de porte et tableaux"
 description: "Mesurez un voile selon 2 règles de métré : ouverture et tableaux sans double compte, et pourquoi on obtient 27,22 ou 30,00 m²."
 answer: "L’écart vient en général de la règle de métré, pas d’une erreur de mesure. Une règle déduit l’ouverture de la porte et ajoute les tableaux ; une autre garde les petites ouvertures et ne paie pas les tableaux à part. Le voile de l’exemple donne 27,22 m² avec la première et 30,00 m² avec la seconde. Les mélanger, garder l’ouverture et ajouter quand même les tableaux, donne un excès : 31,62 m²."
 date: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [métré, coffrage, ouvertures, tableaux, règle de métré, situation de travaux]
 ---
 
 2 équipes ont mesuré le même voile. L’une a déduit l’ouverture de la porte. L’autre l’a gardée et a inscrit les tableaux à part.
 
-Avant de ressortir le mètre, lisez la clause de métré du contrat. Les 2 équipes ont peut-être relevé les mêmes cotes et appliqué des règles différentes. Le voile et les 2 règles ci-dessous sont des exemples ; sur votre chantier, suivez le descriptif des prix ou le contrat.
+Avant de ressortir le mètre, lisez la clause de métré du contrat. Les 2 équipes ont peut-être relevé les mêmes cotes et appliqué des règles différentes. Le voile et les 2 règles ci-dessous sont des exemples ; sur votre chantier, suivez le descriptif des prix ou le contrat. Demandez la surface d’un appartement : l’agent répond en brut, vous en net. Vous avez raison tous les deux, et il faut un moment pour voir qu’il s’agit du même.
 
 ## Un seul dessin
 
@@ -49,7 +50,7 @@ La règle dit que les ouvertures jusqu’à 4,00 m² par face ne sont pas dédui
 
 ## Quand les règles se mélangent
 
-La feuille de la seconde équipe garde l’ouverture et inscrit les tableaux : 30,00 + 1,62 = **31,62 m²**. Ce résultat ne correspond à aucune règle. Si l’ouverture n’est pas déduite, c’est justement pour couvrir le travail des tableaux ; les ajouter encore paie 2 fois le même travail.
+La feuille de la seconde équipe garde l’ouverture et inscrit les tableaux : 30,00 + 1,62 = **31,62 m²**. Ce résultat ne correspond à aucune règle. Si l’ouverture n’est pas déduite, c’est justement pour couvrir le travail des tableaux ; les ajouter encore paie 2 fois le même travail. C’est payer « coupe, shampooing compris » puis se faire facturer le shampooing.
 
 L’inverse arrive aussi. Une équipe qui déduit l’ouverture et oublie les tableaux trouve 25,60 m² et ne mesure jamais 1,62 m² de coffrage qu’elle a pourtant posé.
 
@@ -73,7 +74,7 @@ Avant de mesurer, cherchez ces 4 réponses dans le contrat et écrivez-les en t�
 3. Les retours comme les tableaux, relevés et rives sont-ils mesurés à part ?
 4. La même règle vaut-elle dans le marché principal et dans le contrat de sous-traitance ?
 
-La quatrième question est celle qui coûte cher. Si le client vous paie 27,22 m² et que vous payez 30,00 m² au sous-traitant, l’écart sort de votre poche à chaque étage.
+La quatrième question est celle qui coûte cher. Si le client vous paie 27,22 m² et que vous payez 30,00 m² au sous-traitant, l’écart sort de votre poche à chaque étage. Qui achète les mandarines au kilo et les vend à la pièce ne peut pas parler de bénéfice sans regarder leur taille.
 
 ## Saisie dans le modèle
 

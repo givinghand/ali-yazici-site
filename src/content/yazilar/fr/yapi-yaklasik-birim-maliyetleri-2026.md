@@ -4,7 +4,7 @@ seo: "Coûts des bâtiments en Turquie en 2026"
 description: "Trouvez le groupe du bâtiment dans le barème turc 2026 des coûts approximatifs et voyez l’effet de la surface et de la TVA sur un immeuble."
 answer: "Cherchez, dans le communiqué du Journal officiel turc n° 33157 du 3 février 2026, la ligne qui décrit votre bâtiment et multipliez son taux en TL/m² hors TVA par la surface totale. Exemple : un logement de plus de 3 niveaux et jusqu’à 21,50 m est du groupe III.B ; 1 500 × 21 050 = 31 575 000 TL. Ce montant sert aux honoraires d’architecture et d’ingénierie ; ce n’est pas un budget de construction."
 date: 2026-02-27
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [coût des bâtiments, coût au m², coût, permis, bases]
 ---
@@ -23,7 +23,7 @@ C’est le **coût approximatif au mètre carré** fixé par le ministère pour 
 - sont **hors TVA**,
 - ne comprennent ni terrain, ni études, ni permis, ni taxes.
 
-Ce n’est ni un prix de marché ni un devis ; il sert aux calculs officiels.
+Ce n’est ni un prix de marché ni un devis ; il sert aux calculs officiels. Pensez à une cote officielle des voitures : vous ne vendrez pas la vôtre à ce prix, mais les calculs administratifs s’en servent.
 
 ## Où l’utilise-t-on ?
 
@@ -83,6 +83,8 @@ Cette page concerne **2026** ; le tableau ne change pas, pour que vous retrouvi
 - **Pour le logement, la hauteur :** jusqu’à 3 niveaux compris, III.A ; au-delà et jusqu’à 21,50 m (inclus), III.B. Les logements plus hauts et les bâtiments mixtes montent.
 - **Pour l’usage mixte, la définition du communiqué :** certains usages mixtes sont définis à part. En cas de doute, demandez au service d’urbanisme de la mairie.
 
+C’est comme un colis qui dépasse de 1 gramme et passe au tarif supérieur : un étage ou quelques centimètres changent tout le calcul.
+
 ## Exemple de calcul
 
 On prévoit un immeuble de 5 niveaux, pas plus haut que 21,50 m, avec **1 500 m²** de surface totale.
@@ -103,7 +105,7 @@ Ce chiffre sert par exemple de base aux honoraires d’étude. Le coût réel de
 
 ## Note du bureau technique
 
-Au stade de la faisabilité, c’est une bonne habitude de comparer sa propre estimation à ce barème. Si votre chiffre est nettement plus bas, vérifiez que réseaux, extérieurs et frais généraux sont compris. Voir ensuite les articles sur l’[analyse de prix unitaire](/fr/posts/how-to-do-unit-rate-analysis) et, pour l’inflation pendant le contrat, la [révision de prix](/fr/posts/price-escalation-calculation-turkish-public-works).
+Au stade de la faisabilité, c’est une bonne habitude de comparer sa propre estimation à ce barème. Si votre chiffre est nettement plus bas, vérifiez que réseaux, extérieurs et frais généraux sont compris. Voir ensuite les articles sur l’[analyse de prix unitaire](/fr/posts/how-to-do-unit-rate-analysis) et, pour l’inflation pendant le contrat, la [révision de prix](/fr/posts/price-escalation-calculation-turkish-public-works). Si votre chiffre est agréablement bas, cherchez d’abord ce que vous avez oublié ; un chariot léger veut souvent dire qu’il reste quelque chose en rayon.
 
 ## Sources
 

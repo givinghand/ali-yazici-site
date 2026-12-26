@@ -4,7 +4,7 @@ seo: "What drives the cost of an ASRS warehouse?"
 description: "How does going from 6 to 8 aisles change the budget of a 55,000-pallet warehouse? Compare crane, rail and automation costs."
 answer: "With a 55,000-pallet target and a footprint of about 7,425 m² held constant, going from 6 to 8 aisles raises the example budget by €1,503,248 (8.9%); about 64% of the difference comes from cranes, rail and conveyors. The overall budget is set by capacity and geometry, steel, machinery, software, site works, indices and exchange rates, and scope."
 date: 2026-11-27
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, warehouse, cost, racking, tender]
 ---
@@ -15,7 +15,7 @@ An automated storage and retrieval system (**AS/RS**, often searched as ASRS) us
 
 ## 1. Capacity and geometry
 
-The number of pallets, pallet size and weight, building height and number of aisles determine the rest of the system. As height increases, capacity per square metre rises, but the steel structure gets heavier and the stacker crane becomes more expensive. When you choose the height, compare the land you save with the steel and machinery you add.
+The number of pallets, pallet size and weight, building height and number of aisles determine the rest of the system. As height increases, capacity per square metre rises, but the steel structure gets heavier and the stacker crane becomes more expensive. When you choose the height, compare the land you save with the steel and machinery you add. Think of adding a storey to a house: you pay nothing extra for land, but every new floor sits on the back of the columns below.
 
 ## 2. Racking and steel structure
 
@@ -23,7 +23,7 @@ The racking system is one of the largest items in the total price and depends la
 
 ## 3. Cranes and conveyors
 
-The number of stacker cranes is set by the number of aisles and the required hourly in/out capacity. Conveyors, lifts and transfer cars in the front zone also belong to this group. These items are mostly **priced in euros**, so they carry currency risk.
+The number of stacker cranes is set by the number of aisles and the required hourly in/out capacity. Conveyors, lifts and transfer cars in the front zone also belong to this group. These items are mostly **priced in euros**, so they carry currency risk. A machine never comes alone; it brings its rail, its conveyor and its place in the software along with it.
 
 ## 4. Software and controls
 
@@ -31,15 +31,15 @@ Warehouse management software (WMS), material flow control (WCS/MFC), PLCs and c
 
 ## 5. Site works
 
-Soil investigation, foundations and raft, floor flatness tolerances, fire systems (especially sprinklers), façade and roof, electrical infrastructure. In an AS/RS the floor flatness tolerance is much tighter than in an ordinary warehouse and affects concrete cost. Platforms and access equipment needed during installation also go into the budget as a separate line.
+Soil investigation, foundations and raft, floor flatness tolerances, fire systems (especially sprinklers), façade and roof, electrical infrastructure. In an AS/RS the floor flatness tolerance is much tighter than in an ordinary warehouse and affects concrete cost. Platforms and access equipment needed during installation also go into the budget as a separate line. At home you fold a napkin under a wobbly table leg. A 30 m rack gives you no such luxury; a few millimetres at the floor turn into centimetres at the top.
 
 ## 6. Indices and currency
 
-In the months between offer, contract and handover, exchange rates and price indices change. TÜFE and Yİ-ÜFE should be tracked for local items and the euro rate for imported equipment; the offer validity period and the price adjustment clause should be written according to this risk. This is why the tool reads the CBRT exchange rate and the indices from current data.
+In the months between offer, contract and handover, exchange rates and price indices change. TÜFE and Yİ-ÜFE should be tracked for local items and the euro rate for imported equipment; the offer validity period and the price adjustment clause should be written according to this risk. This is why the tool reads the CBRT exchange rate and the indices from current data. Get a price today and sign 6 months later, and you are asking the greengrocer for tomatoes at last winter’s price.
 
 ## 7. Profit, risk and VAT
 
-Overheads, profit, contingencies and VAT are added last. If the scope is unclear (for example, whether the building is included or who provides the fire system), the risk allowance grows. Before asking for quotes, list what is included and excluded in one table.
+Overheads, profit, contingencies and VAT are added last. If the scope is unclear (for example, whether the building is included or who provides the fire system), the risk allowance grows. Before asking for quotes, list what is included and excluded in one table. A quote without a written scope is like a dinner where nobody has said who is paying. Everyone is happy until the bill arrives.
 
 ## 6 versus 8 aisles
 

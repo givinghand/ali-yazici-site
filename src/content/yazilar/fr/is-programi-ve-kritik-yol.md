@@ -4,12 +4,12 @@ seo: "Le chemin critique d’un planning"
 description: "Calculez la marge d’un planning d’étage de 15 jours et voyez comment un retard de coffrage ou de réseaux agit sur la date de fin."
 answer: "Un retard plus court que la marge d’une tâche ne déplace pas la date de fin si le reste ne change pas. Dans l’exemple, la préparation des réservations a 4 jours de marge : 2 jours de retard laissent la fin au jour 15. Le coffrage est sur le chemin critique ; le même retard pousse la fin au jour 17. Le chemin critique est la suite des tâches dont la marge totale est nulle."
 date: 2026-05-15
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [planning, chemin critique, CPM, Primavera, planification]
 ---
 
-Dans l’exemple, l’étage prend 15 jours et les réservations des réseaux ont 4 jours de marge. Si rien d’autre ne change, 2 jours de retard sur ce point ne déplacent pas la date de fin. Appliquez le même retard à une tâche critique : si le coffrage a 2 jours de retard, l’étage finit au jour 17.
+Dans l’exemple, l’étage prend 15 jours et les réservations des réseaux ont 4 jours de marge. Si rien d’autre ne change, 2 jours de retard sur ce point ne déplacent pas la date de fin. Appliquez le même retard à une tâche critique : si le coffrage a 2 jours de retard, l’étage finit au jour 17. Vous faites ce calcul chaque matin : si le café prend 5 minutes de plus, vous le buvez en route ; ratez le bus de 5 minutes, et toute la journée glisse.
 
 Le planning montre quelles tâches peuvent glisser sans retarder la fin, à condition que [la logique et les calendriers soient à jour](https://www.gao.gov/assets/d1689G.pdf).
 
@@ -19,7 +19,7 @@ On découpe d’abord le travail en parties gérables : bloc → étage → cor
 
 ## 2. Liens entre tâches
 
-On définit pour chaque tâche son prédécesseur et son successeur. La plupart des liens sont « fin-début » (pas de béton avant la fin du coffrage), mais un planning réaliste demande aussi des liens « début-début » et des décalages : pendant que la structure monte à un étage, les murs peuvent commencer en dessous. Une tâche sans prédécesseur ni successeur (sauf le début et la fin) est un signal d’alerte.
+On définit pour chaque tâche son prédécesseur et son successeur. La plupart des liens sont « fin-début » (pas de béton avant la fin du coffrage), mais un planning réaliste demande aussi des liens « début-début » et des décalages : pendant que la structure monte à un étage, les murs peuvent commencer en dessous. Une tâche sans prédécesseur ni successeur (sauf le début et la fin) est un signal d’alerte. Les chaussettes d’abord, les chaussures ensuite. La cravate, elle, se met avant ou après ; le planificateur est celui qui note cette différence.
 
 ## 3. Estimer les durées
 
@@ -27,7 +27,7 @@ Durée = quantité ÷ (nombre d’équipes × rendement de l’équipe). Les ren
 
 ## 4. Le chemin critique
 
-Le chemin critique est la suite des tâches du début à la fin **dont la marge totale est nulle**. Sans date imposée ni calendriers différents, chaque jour de retard sur cette chaîne repousse la fin d’un jour. En pratique, il faut aussi surveiller les tâches « presque critiques » qui n’ont que quelques jours de marge ; une petite perturbation les rend critiques.
+Le chemin critique est la suite des tâches du début à la fin **dont la marge totale est nulle**. Sans date imposée ni calendriers différents, chaque jour de retard sur cette chaîne repousse la fin d’un jour. En pratique, il faut aussi surveiller les tâches « presque critiques » qui n’ont que quelques jours de marge ; une petite perturbation les rend critiques. Au dîner, tout le monde attend le rôti, personne n’attend la salade. Le chemin critique, c’est le rôti.
 
 ### Exemple à 6 tâches
 
@@ -52,7 +52,7 @@ Inscrivez les tâches de A–B–C–E–F avec les effectifs dans le **[modèle
 
 ## 5. Lissage des ressources
 
-Un planning juste par ses liens ne peut pas être exécuté s’il demande 3 équipes de coffrage la même semaine. Charger au planning les ressources limitées, équipes et grues, révèle la durée réaliste. Dans les immeubles de grande hauteur, la grue à tour est souvent la vraie contrainte.
+Un planning juste par ses liens ne peut pas être exécuté s’il demande 3 équipes de coffrage la même semaine. Charger au planning les ressources limitées, équipes et grues, révèle la durée réaliste. Dans les immeubles de grande hauteur, la grue à tour est souvent la vraie contrainte. On ne fait pas bouillir 6 casseroles à la fois sur 4 feux, quoi qu’en dise le livre de recettes.
 
 2 exemples avec les mêmes 6 tâches. Dans le premier, l’équipe des réseaux est à un autre étage jusqu’au jour 5 ; dans le second, l’équipe de coffrage arrive 2 jours plus tard :
 
@@ -63,7 +63,7 @@ Un planning juste par ses liens ne peut pas être exécuté s’il demande 3 éq
 
 ## 6. Référence et mises à jour
 
-Le planning approuvé est figé comme **planning de référence**. Ensuite, chaque semaine ou chaque mois, on saisit les dates réelles de début et de fin et les durées restantes. Comparer la référence et le planning actuel montre où le retard a commencé ; cette comparaison se joint aux demandes de prolongation.
+Le planning approuvé est figé comme **planning de référence**. Ensuite, chaque semaine ou chaque mois, on saisit les dates réelles de début et de fin et les durées restantes. Comparer la référence et le planning actuel montre où le retard a commencé ; cette comparaison se joint aux demandes de prolongation. Si vous ne notez pas votre poids au premier jour du régime, vous ne saurez pas 2 mois plus tard combien vous avez perdu.
 
 ## Erreurs courantes
 

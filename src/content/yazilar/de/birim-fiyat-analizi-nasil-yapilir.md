@@ -4,14 +4,14 @@ seo: "Einheitspreisanalyse: so geht sie"
 description: "Wie ändern sich Lohn und Einheitspreis, wenn die Tagesleistung von 16 m² auf 12 m² fällt? Die Rechnung Schritt für Schritt in Excel."
 answer: "Eine Einheitspreisanalyse zeigt die Anteile von Material, Lohn und Gerät in eigenen Zeilen und schlägt dann Gemeinkosten und Gewinn auf. Im Fliesenbeispiel steigt der Lohn je Einheit von 356,25 TL auf 475 TL, wenn die Tagesleistung von 16 m² auf 12 m² fällt, und der Einheitspreis von 1.159,92 TL auf 1.312,81 TL."
 date: 2026-03-20
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [Einheitspreis, Analyse, Angebot, Kosten, technisches Büro]
 ---
 
 Ein Einheitspreis sagt, was eine gemessene Einheit Arbeit kostet. Die Aufschlüsselung erklärt, was Material, Lohn und Gerät dazu beitragen. Schafft dieselbe Kolonne weniger Fläche, steigt der Lohn je Einheit: Im Beispiel fällt die Tagesleistung um ein Viertel, und bei gleichen Materialpreisen steigt der Einheitspreis von 1.159,92 TL auf **1.312,81 TL**.
 
-Bei Angeboten, Nachträgen und Verhandlungen mit Nachunternehmern trägt diese **Einheitspreisanalyse** den Preis.
+Bei Angeboten, Nachträgen und Verhandlungen mit Nachunternehmern trägt diese **Einheitspreisanalyse** den Preis. Die Speisekarte zeigt nur den Preis. Die Kalkulation führt Sie in die Küche: Was kosten Fleisch, Koch und Miete, und was bleibt dem Wirt?
 
 ## Aufbau der Analyse
 
@@ -25,11 +25,11 @@ Auf die Summe dieser 3 kommen **Gemeinkosten und Gewinn**. Bei öffentlichen Arb
 
 ## Leistung und Preis
 
-Wie wirkt sich die Tagesleistung einer Kolonne auf den Preis aus? Materialmengen misst man in den Zeichnungen; der Lohn beruht auf einer angenommenen **Leistung**. Wie viele Quadratmeter Schalung eine Kolonne am Tag stellt, hängt von Geschosshöhe, Zahl der Wiederholungen, Wetter und Ausrüstung ab. Passen Sie die Annahme mit den Tagesaufzeichnungen der Baustelle an.
+Wie wirkt sich die Tagesleistung einer Kolonne auf den Preis aus? Materialmengen misst man in den Zeichnungen; der Lohn beruht auf einer angenommenen **Leistung**. Wie viele Quadratmeter Schalung eine Kolonne am Tag stellt, hängt von Geschosshöhe, Zahl der Wiederholungen, Wetter und Ausrüstung ab. Passen Sie die Annahme mit den Tagesaufzeichnungen der Baustelle an. Es ist auch die Zahl, an der sich im Angebot am leichtesten drehen lässt. Das Material kaufen alle am selben Ort; „meine Leute schaffen 20 am Tag“ prüft man nur auf der Baustelle mit der Uhr.
 
 ## Verschnitt und Verluste
 
-Verschnitt hat bei jeder Position eine andere Ursache: Pumpen- und Schalungsverluste beim Transportbeton, Reststücke und Übergreifungen bei der Bewehrung, Schnitt und Bruch bei Fliesen. Schreiben Sie statt eines pauschalen Prozentsatzes für jede Position einen Wert mit Grund.
+Verschnitt hat bei jeder Position eine andere Ursache: Pumpen- und Schalungsverluste beim Transportbeton, Reststücke und Übergreifungen bei der Bewehrung, Schnitt und Bruch bei Fliesen. Schreiben Sie statt eines pauschalen Prozentsatzes für jede Position einen Wert mit Grund. Beim Kartoffelschälen geht die Schale verloren, beim Hemdennähen der Stoffrand. Beides ist Verschnitt, nur eben nicht mit demselben Prozentsatz.
 
 ## Gemeinkosten und Gewinn
 
@@ -57,7 +57,7 @@ Die Zahlen sind Beispielwerte, die den Rechenweg zeigen; setzen Sie Ihre eigenen
 
 Ändern Sie nun eine Annahme: Verlegt die Kolonne statt 16 nur **12 m²** am Tag, steigt der Lohn je Einheit auf 475 TL und der Einheitspreis auf **1.312,81 TL**. Das sind rund **13 %** mehr. Im Blatt „Analiz 1“ der Vorlage stehen die beiden Ergebnisse in den Zellen H41 (16 m²/Tag) und G45 (12 m²/Tag), die Differenz von **152,89 TL/m²** in H45.
 
-Die erste Frage zum Angebot eines Nachunternehmers sollte also lauten: „Mit wie vielen m² am Tag haben Sie gerechnet, und auf welcher Baustelle haben Sie das gemessen?“
+Die erste Frage zum Angebot eines Nachunternehmers sollte also lauten: „Mit wie vielen m² am Tag haben Sie gerechnet, und auf welcher Baustelle haben Sie das gemessen?“ Kommt als Antwort eine Zahl und der Name einer Baustelle, kennt der andere sein Handwerk. Kommt „Das kriegen wir schon hin“, wurde auch der Preis so gemacht.
 
 ### Der Preis Schritt für Schritt
 
@@ -77,7 +77,7 @@ Bei 2.000 m² Fliesen bedeutet 152,89 × 2.000 **305.780 TL** Mehrkosten. Auch d
 
 ### Gewinn auf welche Basis?
 
-Die 25 % in der Tabelle sind eine einzige Zeile auf die **Einzelkosten** von 927,94 TL. Teilt man sie in 2 Zeilen, ändert sich die Basis: Zuerst kommen 15 % Gemeinkosten (139,19 TL), darauf wird der Gewinn gerechnet. Der verbleibende Gewinn von 92,79 TL sind etwa 8,70 % von 1.067,13 TL, die Summe ist wieder 1.159,92 TL. Runden Sie den Satz auf 8,7 % und rechnen zurück, erhalten Sie 92,84 TL; arbeiten Sie deshalb mit dem Betrag. Oft werden dieselben 25 % mit einer Marge auf den Verkaufspreis verwechselt; 231,98 TL sind 20 % des Verkaufspreises. Schreiben Sie im Angebot die Basis neben den Prozentsatz.
+Die 25 % in der Tabelle sind eine einzige Zeile auf die **Einzelkosten** von 927,94 TL. Teilt man sie in 2 Zeilen, ändert sich die Basis: Zuerst kommen 15 % Gemeinkosten (139,19 TL), darauf wird der Gewinn gerechnet. Der verbleibende Gewinn von 92,79 TL sind etwa 8,70 % von 1.067,13 TL, die Summe ist wieder 1.159,92 TL. Runden Sie den Satz auf 8,7 % und rechnen zurück, erhalten Sie 92,84 TL; arbeiten Sie deshalb mit dem Betrag. Oft werden dieselben 25 % mit einer Marge auf den Verkaufspreis verwechselt; 231,98 TL sind 20 % des Verkaufspreises. Schreiben Sie im Angebot die Basis neben den Prozentsatz. 25 % aufschlagen und 25 % aus dem Preis herausnehmen ist nicht dasselbe, so wie 20 % Aufschlag einen Rabatt von 20 % nicht rückgängig machen.
 
 ### Fertige Vorlage
 

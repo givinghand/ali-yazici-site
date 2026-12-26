@@ -4,12 +4,14 @@ seo: "7 mistakes in preparing progress payments"
 description: "7 payment mistakes from quantities to the ERP entry. Check measurement sheets and deductions before sending the file for approval."
 answer: "Check 7 points before sending the file for approval: quantities against site measurements, signed measurement sheets, the cumulative calculation, contract-specific deductions, written approval of variations, the month of the price adjustment and the cost entry. For each item, look at the measurement first, then the signed sheet and the contract line."
 date: 2026-04-10
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [progress-payment, technical-office, subcontractor, quantity-takeoff]
 ---
 
 While reviewing payment applications from 84 subcontractors, I learned to check measurement records before reconciling totals. For each item, look at the measurement first, then the signed sheet and the contract line.
+
+A till receipt can add up perfectly. If it includes something you never put in the basket, the sum is still correct and you still overpay.
 
 The 7 mistakes below appear when one step of that order is skipped.
 
@@ -17,13 +19,13 @@ The 7 mistakes below appear when one step of that order is skipped.
 
 ## 1. Unverified quantities
 
-Quantities taken from the drawings and the work done on site are not always the same. Revisions, site changes and items not built make a difference. Payment quantities must rest on signed **measurement sheets** and site measurements; drawing quantities are only a control tool.
+Quantities taken from the drawings and the work done on site are not always the same. Revisions, site changes and items not built make a difference. Payment quantities must rest on signed **measurement sheets** and site measurements; drawing quantities are only a control tool. You cannot walk through a door that exists only on the drawing; if a wall was built there, you measure the wall.
 
 <dl class="bk"><div><dt>Symptom</dt><dd>The claimed quantity is higher than the total on the measurement sheets.</dd></div><div><dt>Check</dt><dd>Pick one line and measure it again on site.</dd></div></dl>
 
 ## 2. Late measurement sheets
 
-Work that has been covered cannot be measured at month end. Prepare the measurement sheet while the work is going on, together with the supervising engineer.
+Work that has been covered cannot be measured at month end. Prepare the measurement sheet while the work is going on, together with the supervising engineer. Counting the rebar after the pour is like counting the eggs in a cake that has already been baked.
 
 <dl class="bk"><div><dt>Symptom</dt><dd>The sheet is dated after the work was covered.</dd></div><div><dt>Check</dt><dd>Were the measurement, sketch and photo taken before covering?</dd></div></dl>
 
@@ -35,13 +37,13 @@ A progress payment moves **cumulatively**: this month's amount is found by deduc
 
 ## 4. Deductions by habit
 
-Retention, advance recovery, tax and social security deductions, material and service charges vary by contract. Do not copy one subcontractor's deduction table to another. A deduction table should be prepared and approved once for each contract.
+Retention, advance recovery, tax and social security deductions, material and service charges vary by contract. Do not copy one subcontractor's deduction table to another. A deduction table should be prepared and approved once for each contract. It is like taking your neighbour’s medicine: the symptoms look the same, but the prescription is theirs.
 
 <dl class="bk"><div><dt>Symptom</dt><dd>The deduction rate matches another subcontractor’s file.</dd></div><div><dt>Check</dt><dd>Is the contract clause written next to each rate?</dd></div></dl>
 
 ## 5. Deferring variations
 
-A variation without written approval may not enter the payment even if the work is done. Put the record, the rate analysis and the approval in the file before work starts.
+A variation without written approval may not enter the payment even if the work is done. Put the record, the rate analysis and the approval in the file before work starts. Saying “put it on my tab” is easy. The hard part is finding out at the end of the month that nobody kept a tab.
 
 <dl class="bk"><div><dt>Symptom</dt><dd>Work done on site is missing from the contract items.</dd></div><div><dt>Check</dt><dd>Are the written instruction and the approved rate on file?</dd></div></dl>
 
@@ -53,7 +55,7 @@ In public works, price escalation is a natural part of the payment, and the inde
 
 ## 7. Late ERP entry
 
-If amounts awaiting approval are not tracked separately, the cost report misses part of the work already done. Keep payments awaiting approval on a separate accrual line, and use the same breakdown for payments, purchasing and cost codes.
+If amounts awaiting approval are not tracked separately, the cost report misses part of the work already done. Keep payments awaiting approval on a separate accrual line, and use the same breakdown for payments, purchasing and cost codes. You used the credit card this month but the statement comes next month; the money looks as if it is still there, and it is already gone.
 
 <dl class="bk"><div><dt>Symptom</dt><dd>The cost report does not show the amount awaiting approval.</dd></div><div><dt>Check</dt><dd>Is the accrual dated on the approval date?</dd></div></dl>
 

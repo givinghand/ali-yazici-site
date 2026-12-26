@@ -4,11 +4,12 @@ seo: "Entrepôt autoportant (rack-clad) AS/RS : définition"
 description: "Dans un entrepôt autoportant, le toit et la façade reposent sur le rayonnage. Lignes sismiques, contreventements, traverses et ancrages en 3D, comparés aux autres AS/RS."
 answer: "Dans un entrepôt autoportant (rack-clad), le rayonnage porte à la fois les palettes et le bâtiment : les fermes du toit et le bardage sont fixés directement aux montants. Il n’y a plus de charpente séparée, mais le rayonnage reprend aussi la neige, le vent et le séisme. Le tonnage d’acier, les liaisons sismiques et les ancrages deviennent les données principales du budget."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, entrepôt autoportant, charpente métallique, séisme, entrepôt]
 ---
 
-D’habitude, on construit le bâtiment puis on pose le rayonnage. Ici, l’ordre s’inverse : le rayonnage monte, puis on y fixe le toit et la façade. Une seule structure en remplace 2. Cet article montre ce qu’elle porte et comment on la compte en avant-projet.
+D’habitude, on construit le bâtiment puis on pose le rayonnage. Ici, l’ordre s’inverse : le rayonnage monte, puis on y fixe le toit et la façade. Une seule structure en remplace 2. Cet article montre ce qu’elle porte et comment on la compte en avant-projet. Comme si, au lieu de poser la bibliothèque dans la pièce, on construisait la pièce autour de la bibliothèque.
 
 ## Que porte le rayonnage ?
 
@@ -30,7 +31,7 @@ La disposition des palettes est la même que dans l’[entrepôt à transstockeu
 4. On fixe les lisses de façade et les fermes au rayonnage.
 5. On pose le bardage de façade, puis la couverture.
 
-Jusqu’à la fin du bardage, le rayonnage reste à l’air libre. Le vent n’agit pas comme sur le bâtiment fini ; l’étude de structure doit donc fixer les contreventements provisoires.
+Jusqu’à la fin du bardage, le rayonnage reste à l’air libre. Le vent n’agit pas comme sur le bâtiment fini ; l’étude de structure doit donc fixer les contreventements provisoires. C’est comme un parapluie à moitié ouvert dans le vent : fermé ou bien ouvert, on sait à quoi s’attendre ; le plus délicat est entre les deux.
 
 ## Lignes sismiques
 
@@ -38,7 +39,7 @@ Jusqu’à la fin du bardage, le rayonnage reste à l’air libre. Le vent n’a
 
 La machine prend des 2 côtés de l’allée : N allées donnent donc 2N rangées. Les 2 rangées de rive sont seules, chacune reliée à sa propre ligne côté mur. Les rangées du milieu forment des paires dos à dos, et chaque paire partage une ligne. On obtient 2 + (N − 1), soit **N + 1** lignes.
 
-L’étude de structure fixe la fréquence des liaisons : à chaque poteau, ou tous les 2, 3 ou 5 poteaux. Plus l’espacement est grand, moins il y a de liaisons et de main-d’œuvre.
+L’étude de structure fixe la fréquence des liaisons : à chaque poteau, ou tous les 2, 3 ou 5 poteaux. Plus l’espacement est grand, moins il y a de liaisons et de main-d’œuvre. Dans une chaîne humaine, se tenir tous par la main ou seulement 1 sur 3, ce n’est ni le même effort ni la même tenue. Cet équilibre se calcule, il ne s’estime pas à l’œil.
 
 ## Traverses et diagonales
 
@@ -53,7 +54,7 @@ L’avant-projet pose 2 questions : y a-t-il des traverses sismiques, y a-t-il d
 
 <div data-gorsel="asrs-ankraj"></div>
 
-On compte **4 ancrages** par pied. Le perçage, le scellement chimique, le contrôle du couple et le mortier sous la platine sont des travaux distincts, mais chaque quantité part du nombre de pieds. Un entrepôt de 2 448 pieds demande 9 792 ancrages.
+On compte **4 ancrages** par pied. Le perçage, le scellement chimique, le contrôle du couple et le mortier sous la platine sont des travaux distincts, mais chaque quantité part du nombre de pieds. Un entrepôt de 2 448 pieds demande 9 792 ancrages. Ce qui a l’air de rien sur 1 pied devient des semaines une fois multiplié par 2 448.
 
 ## Nos hypothèses
 
@@ -67,7 +68,7 @@ Ces valeurs servent en avant-projet, quand les données manquent. Dès que l’�
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Ramenez les 2 budgets au même périmètre. Si vous oubliez la charpente du bâtiment séparé à côté du rayonnage intérieur, l’autoportant paraît plus cher qu’il ne l’est. La couverture et le bardage existent dans les 2 cas.
+Ramenez les 2 budgets au même périmètre. Si vous oubliez la charpente du bâtiment séparé à côté du rayonnage intérieur, l’autoportant paraît plus cher qu’il ne l’est. La couverture et le bardage existent dans les 2 cas. Ce serait comparer le loyer d’un meublé avec celui d’un appartement vide.
 
 ## Quand le choisir ?
 

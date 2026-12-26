@@ -4,10 +4,12 @@ seo: "Análisis del valor ganado (EVM)"
 description: "Mida el rendimiento de coste y plazo con PV, EV y AC. Interprete CPI y SPI en la misma fecha."
 answer: "La parte gastada del presupuesto no muestra el avance real. El análisis del valor ganado (EVM) compara el valor presupuestado del trabajo hecho (EV) con el coste real (AC) y el valor planificado (PV) en la misma fecha: CPI = EV ÷ AC y SPI = EV ÷ PV. Incluso en una obra con retraso EV y PV coinciden al final, así que revise aparte la fecha de término."
 date: 2026-06-19
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [valor ganado, EVM, control de costes, planificación, informes]
 ---
+
+Va a preparar una olla grande de guiso y ya se ha ido el 60 % del dinero de la compra. La cebolla está picada y la olla sigue vacía. Haber gastado casi todo no significa tener casi hecha la comida.
 
 Haber gastado el 60 % del presupuesto dice poco sobre cuánto está hecho. Busque primero el valor presupuestado del trabajo terminado. Comparado con el coste real en la misma fecha da el rendimiento de coste; comparado con el valor planificado, el avance frente al programa.
 
@@ -19,12 +21,16 @@ Este es el **método del valor ganado** (Earned Value Management, [EVM](https://
 - **EV (valor ganado):** valor presupuestado del trabajo **realmente hecho** hasta hoy. Cantidad ejecutada × precio unitario del presupuesto.
 - **AC (coste real):** lo gastado de verdad en el trabajo hecho.
 
+En la cocina: PV es su promesa de tener media olla hecha a las 6, EV lo que está hecho de verdad a las 6 y AC lo que se dejó en el supermercado.
+
 ## Desviaciones e índices
 
 - **Desviación de coste** CV = EV − AC. Si es negativa, el trabajo cuesta más que el presupuesto.
 - **Desviación de plazo** SV = EV − PV. Si es negativa, vamos por detrás del programa.
 - **CPI** = EV ÷ AC. Por debajo de 1, cada lira gastada produce menos de una lira de trabajo.
 - **SPI** = EV ÷ PV. Por debajo de 1, se avanza más despacio de lo previsto.
+
+En cuanto el CPI baja de 1, la obra se lo está comiendo: sale 1 lira de su bolsillo y en la obra aparece menos. Por encima de 1, tranquilo, siga así. El SPI es su reloj; por debajo de 1, va corriendo detrás del autobús.
 
 ## Un ejemplo
 
@@ -50,7 +56,7 @@ Las 3 cifras y los 2 índices del mes 1, con su nombre completo:
 
 **Mes 1:** CPI = 450.000 ÷ 480.000 = 0,9375. Cada 1 TL gastada produjo 0,94 TL de trabajo. SPI = 450.000 ÷ 500.000 = 0,90; el trabajo va un 10 % por detrás del plan. Si sigue el mismo rendimiento de coste, EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
 
-**Mes 5:** la previsión supera el presupuesto en **1.078.431 TL**, un 10,8 %. En el mes 1 la diferencia era de 666.667 TL; desde el mes 2 el CPI se quedó en torno a 0,90. La desviación no se limitó al mes 1; siguió al mismo nivel 4 meses. Para terminar los 4.900.000 TL de trabajo restantes dentro del presupuesto, el CPI debería ser desde ahora 4.900.000 ÷ 4.350.000 = 1,13. Hasta hoy es 0,90, así que escriba partida por partida qué va a cambiar; si no puede, hable este mismo mes de revisar el presupuesto.
+**Mes 5:** la previsión supera el presupuesto en **1.078.431 TL**, un 10,8 %. En el mes 1 la diferencia era de 666.667 TL; desde el mes 2 el CPI se quedó en torno a 0,90. La desviación no se limitó al mes 1; siguió al mismo nivel 4 meses. Para terminar los 4.900.000 TL de trabajo restantes dentro del presupuesto, el CPI debería ser desde ahora 4.900.000 ÷ 4.350.000 = 1,13. Hasta hoy es 0,90, así que escriba partida por partida qué va a cambiar; si no puede, hable este mismo mes de revisar el presupuesto. Es la diferencia entre una mala semana y un hábito de 4 meses. Lo primero se compensa; para lo segundo hay que cambiar de dieta.
 
 ## En la práctica
 
@@ -61,7 +67,7 @@ Las 3 cifras y los 2 índices del mes 1, con su nombre completo:
 
 ## Lo que el EVM no dice
 
-El EVM muestra que hay un problema y su tamaño, no **por qué**. Si el CPI es bajo, ¿cayó el rendimiento, aumentó la merma, subieron los precios unitarios? La respuesta está en el análisis por partidas.
+El EVM muestra que hay un problema y su tamaño, no **por qué**. Si el CPI es bajo, ¿cayó el rendimiento, aumentó la merma, subieron los precios unitarios? La respuesta está en el análisis por partidas. 39 °C de fiebre dicen que está enfermo, no por qué. El termómetro ha hecho su trabajo; lo demás es cosa del médico.
 
 ## Lista para ponerlo en marcha
 

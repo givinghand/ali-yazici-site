@@ -4,12 +4,12 @@ seo: "Medición con BIM y coste 5D"
 description: "Compare el volumen de hormigón del modelo con el plano y la regla de medición del contrato. Vincule los códigos de partida al coste 5D."
 answer: "Las cantidades del modelo suelen necesitar un ajuste antes de entrar en una certificación. La regla de medición del modelo puede diferir del contrato; los cruces de viga y losa, el descuento de huecos y las mermas se comprueban aparte. Vincular el programa al modelo da 4D y vincular el coste da 5D. Compare primero modelo y plano en una planta; siga cuando la diferencia tenga explicación."
 date: 2026-09-25
-updated: 2026-12-22
+updated: 2026-12-26
 category: Dijital inşaat
 tags: [BIM, 5D, medición, coste, construcción digital]
 ---
 
-Antes de certificar con cantidades del modelo, revise las reglas de medición del contrato. Donde una viga se une a una losa, el mismo hormigón puede medirse 2 veces. Elija primero una planta y compare el volumen del modelo con el plano. Cuando sepa explicar la diferencia, aplique el cálculo a las demás.
+Antes de certificar con cantidades del modelo, revise las reglas de medición del contrato. Donde una viga se une a una losa, el mismo hormigón puede medirse 2 veces. Elija primero una planta y compare el volumen del modelo con el plano. Cuando sepa explicar la diferencia, aplique el cálculo a las demás. Piense en el invitado de boda que está en la lista de la novia y en la del novio: viene una persona y ha pagado 2 cubiertos.
 
 BIM (Building Information Modelling) reúne un modelo en 3 dimensiones con datos de cantidad, material y ubicación. Al vincular el programa se obtiene **4D**; al vincular el coste, **5D**.
 
@@ -25,6 +25,8 @@ BIM (Building Information Modelling) reúne un modelo en 3 dimensiones con datos
 2. **El nivel de detalle puede no bastar.** El modelo de proyecto quizá no tenga armaduras, anclajes ni detalles pequeños. Decida al principio qué partida se mide en el modelo y cuál de forma tradicional.
 3. **Los errores de modelado pasan a las cantidades.** Elementos solapados, materiales mal asignados o muros modelados 2 veces cambian el total. La detección de colisiones también forma parte del control de cantidades.
 
+El modelo es un becario obediente que nunca pregunta. Si dibuja algo mal, lo medirá con la misma seriedad.
+
 ## Una losa, 2 revisiones
 
 La losa del ejemplo mide 12,00 × 8,00 m. En la revisión A tiene 15 cm de espesor. En la B pasa a 18 cm y se abre un hueco de 2,00 × 1,50 m. El hueco está en el modelo de arquitectura, pero no se recortó de la losa en el de estructura.
@@ -38,11 +40,11 @@ La losa del ejemplo mide 12,00 × 8,00 m. En la revisión A tiene 15 cm de espes
 | Encofrado inferior (m²) | 96,00 | 96,00 | 96,00 | 93,00 | +3,00 |
 | Encofrado de bordes del hueco (m²) | 0,00 | 0,00 | 0,00 | 1,26 | −1,26 |
 
-En la revisión A el modelo y la medición a mano coinciden; el error solo aparece en B. El hormigón sale un 3 % alto y falta por completo el encofrado de bordes. Si la planta se repite 12 veces, la diferencia es de 6,48 m³ de hormigón. Por eso se compara **partida por partida y en cada revisión**, no el total. Use la [hoja de medición](/sablonlar/metraj-cetveli-sablonu.xlsx) para medir a mano y la [herramienta de estructura](/es/tools/structural-frame-cost) para ver si las relaciones de hormigón y encofrado son razonables.
+En la revisión A el modelo y la medición a mano coinciden; el error solo aparece en B. El hormigón sale un 3 % alto y falta por completo el encofrado de bordes. Si la planta se repite 12 veces, la diferencia es de 6,48 m³ de hormigón. Por eso se compara **partida por partida y en cada revisión**, no el total. Use la [hoja de medición](/sablonlar/metraj-cetveli-sablonu.xlsx) para medir a mano y la [herramienta de estructura](/es/tools/structural-frame-cost) para ver si las relaciones de hormigón y encofrado son razonables. En el total los errores se esconden unos detrás de otros: uno de más, otro de menos, y la suma parece inocente.
 
 ## Clasificación
 
-Para unir los elementos del modelo con la lista de partidas hace falta una **clasificación** común. Si cada elemento lleva un código de partida o de coste, la cantidad del modelo se multiplica por el [precio unitario](/es/posts/how-to-do-unit-rate-analysis) de esa partida. Compare antes las unidades: si la partida va por m² y el modelo trabaja en m³, el resultado no tiene sentido.
+Para unir los elementos del modelo con la lista de partidas hace falta una **clasificación** común. Si cada elemento lleva un código de partida o de coste, la cantidad del modelo se multiplica por el [precio unitario](/es/posts/how-to-do-unit-rate-analysis) de esa partida. Compare antes las unidades: si la partida va por m² y el modelo trabaja en m³, el resultado no tiene sentido. El código hace de código de barras: si está mal, en la caja sale un televisor en vez de tomates.
 
 ## 4D y 5D
 

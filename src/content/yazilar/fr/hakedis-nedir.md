@@ -4,7 +4,7 @@ seo: "Qu’est-ce qu’une situation (hakediş) ?"
 description: "Trouvez le montant brut du mois à partir des quantités cumulées et suivez retenues et taxes jusqu’au net à payer dans un exemple."
 answer: "Une situation de travaux (hakediş en turc) montre la quantité et la valeur du travail fait jusqu’à une date. Elle est cumulée : on retire de la valeur à ce jour le total des périodes précédentes, et le reste est le brut de la période. Retenue de garantie, remboursement d’avance et taxes mènent au net. Le bureau technique la prépare, le maître d’œuvre la vérifie, le client l’approuve."
 date: 2026-01-23
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [situation de travaux, bureau technique, quantités, bases, sous-traitant]
 ---
@@ -15,7 +15,7 @@ Le mot turc est **hakediş**. Selon l’étape, il désigne la demande de paieme
 
 ## Pourquoi des situations ?
 
-Un bâtiment prend des mois, parfois des années. Si l’entreprise n’était payée qu’à la fin, elle devrait financer main-d’œuvre, matériaux et matériel tout ce temps. Le travail est donc **mesuré et payé par parties**, en général chaque mois : on mesure ce qui est fait à ce jour et on le paie. Ce document est le hakediş.
+Un bâtiment prend des mois, parfois des années. Si l’entreprise n’était payée qu’à la fin, elle devrait financer main-d’œuvre, matériaux et matériel tout ce temps. Le travail est donc **mesuré et payé par parties**, en général chaque mois : on mesure ce qui est fait à ce jour et on le paie. Ce document est le hakediş. Chez le coiffeur, on paie après chaque coupe, pas à la fin de l’année. La situation de travaux, c’est pareil, sauf que les 2 parties comptent d’abord les cheveux ensemble.
 
 ## Qui prépare, qui approuve ?
 
@@ -31,7 +31,7 @@ Le turc a un seul mot pour la demande, le certificat et le paiement ; [hakediş
 
 À chaque période, on mesure la quantité totale depuis le début et on la multiplie par le prix unitaire. On retire de cette valeur cumulée le total des périodes précédentes ; le reste est le paiement de la période.
 
-Ainsi, le travail déjà évalué n’est pas compté 2 fois, et une ancienne erreur de mesure se corrige dès que le total est rectifié.
+Ainsi, le travail déjà évalué n’est pas compté 2 fois, et une ancienne erreur de mesure se corrige dès que le total est rectifié. Le compteur électrique marche pareil : on ne vous demande pas votre consommation du mois, on soustrait l’ancien relevé du nouveau. Une erreur du mois dernier se corrige d’elle-même.
 
 ## Un exemple simple
 
@@ -57,7 +57,7 @@ Mars en 3 lignes :
 | Ce mois | 1 100 m² | 1 100 000 TL |
 | **Total** | **3 100 m²** | **3 100 000 TL** |
 
-C’est le montant **brut**. Les retenues mènent au montant **net** payé.
+C’est le montant **brut**. Les retenues mènent au montant **net** payé. C’est comme une fiche de paie : le chiffre du haut fait plaisir, on vit avec celui du bas.
 
 ## Retenues : du brut au net
 
@@ -95,6 +95,8 @@ Le type de contrat décide de la mesure des paiements :
 
 - **Marché à prix unitaires :** chaque poste a un prix (m² de mur, m³ de béton) ; on paie ce qui est construit. L’exemple ci-dessus est de ce type.
 - **Marché au forfait (clé en main) :** le prix total est fixe ; les paiements suivent des **pourcentages** du planning, comme « gros œuvre à 40 % ».
+
+Le prix unitaire, c’est le taxi au compteur : on paie la distance parcourue. Le forfait, c’est la navette d’aéroport à prix fixe ; s’il y a des bouchons, c’est le chauffeur qui s’inquiète.
 
 Et un travail hors contrat ? Il faut alors un nouveau prix ; voir [travaux supplémentaires et nouveaux prix](/fr/posts/variations-and-new-unit-rates).
 

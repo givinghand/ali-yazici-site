@@ -4,14 +4,14 @@ seo: "Medición exacta: cantidades sin errores"
 description: "Encuentre la diferencia entre 2 mediciones de un muro: revise el hueco de la puerta, la revisión del plano y la regla de medición."
 answer: "Antes de interpretar la diferencia entre 2 mediciones, compruebe que ambas usan la misma revisión del plano y la misma regla. En el ejemplo un muro se mide en 16,80 m² y 16,74 m²; descontada la puerta quedan netos 14,60 y 14,54 m², un 0,4 % de diferencia. Una medición fiable necesita descripciones y reglas escritas, una hoja que se pueda seguir y la revisión de otra persona."
 date: 2026-03-06
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [medición, oficina técnica, presupuesto, certificación de obra]
 ---
 
 La primera medición de un muro dio 16,80 m² y la segunda 16,74 m². Antes de descontar la puerta, compare la revisión del plano y las longitudes tomadas. La diferencia neta solo significa algo si las 2 siguen la misma regla.
 
-Un error de cantidad puede afectar a la oferta, al pedido y a la próxima certificación. Por eso las comprobaciones de abajo se hacen mientras se mide.
+Un error de cantidad puede afectar a la oferta, al pedido y a la próxima certificación. Por eso las comprobaciones de abajo se hacen mientras se mide. Si el sastre coloca mal la cinta una vez, no solo queda corta la manga: también se compró mal la tela y se pagó mal.
 
 ## 1. Primero las partidas
 
@@ -19,11 +19,11 @@ Antes de medir, las partidas y sus descripciones deben estar claras. Si el mismo
 
 ## 2. Escribir la regla
 
-Las reglas de descuento de huecos, solapes, mermas y cruce de viga y losa deben aplicarse igual en todas las obras. Si no están escritas, 2 ingenieros sacarán resultados distintos del mismo plano. Reúna las reglas en una página y adjúntela a la hoja de medición.
+Las reglas de descuento de huecos, solapes, mermas y cruce de viga y losa deben aplicarse igual en todas las obras. Si no están escritas, 2 ingenieros sacarán resultados distintos del mismo plano. Reúna las reglas en una página y adjúntela a la hoja de medición. Hasta en las cartas se pregunta antes: «¿con qué reglas jugamos?» Si se discute a mitad de partida, la partida no se acaba.
 
 ## 3. La hoja de medición
 
-En una buena hoja se puede seguir cada fila: **n.º de plano, eje/planta, descripción, número × medidas, cantidad**. Una tabla que solo dice «total 1.240 m³» no se puede comprobar. Los subtotales por planta y bloque pasan directamente al programa de obra y a la certificación.
+En una buena hoja se puede seguir cada fila: **n.º de plano, eje/planta, descripción, número × medidas, cantidad**. Una tabla que solo dice «total 1.240 m³» no se puede comprobar. Los subtotales por planta y bloque pasan directamente al programa de obra y a la certificación. ¿Pagaría una cuenta de restaurante que solo trae el total? Primero se mira cuántas sopas y cuántos segundos hay.
 
 ### Un muro con hueco de puerta
 
@@ -47,6 +47,8 @@ Cada partida principal necesita una comprobación independiente:
 - ¿Concuerda la cuantía de armadura (kg/m³) con obras parecidas?
 - ¿Coinciden las superficies de muros con las de enlucido y pintura?
 
+Es sentido común de supermercado: 12 barras de pan para una cena de 3 y se ve sin calculadora que algo falla.
+
 Las relaciones son una comprobación aproximada; muestran fallos grandes, como una unidad equivocada o una planta olvidada. Las tiene en la [herramienta de coste de estructura](/es/tools/structural-frame-cost).
 
 Antes de tener medición, la [herramienta de coste por m²](/es/tools/building-unit-cost), con el coste oficial por m², sirve para comprobar rápido el total.
@@ -57,7 +59,7 @@ Cuando cambia el proyecto hay que anotar qué parte de la medición se ve afecta
 
 ## 6. Otro par de ojos
 
-En las partidas importantes, quien mide y quien revisa deben ser personas distintas. Revisar no es recalcular todo; es tomar **una muestra** de filas, compararla con el plano y mirar las relaciones.
+En las partidas importantes, quien mide y quien revisa deben ser personas distintas. Revisar no es recalcular todo; es tomar **una muestra** de filas, compararla con el plano y mirar las relaciones. Uno no ve la errata en su propio mensaje; quien lo recibe la ve en el primer segundo.
 
 ## Lista de comprobación
 

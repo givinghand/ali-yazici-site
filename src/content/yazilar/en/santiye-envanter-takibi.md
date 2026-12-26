@@ -4,13 +4,14 @@ seo: "Construction Site Inventory Tracking: Steel and AS/RS"
 description: "Track the quantity to be made, received on site and issued to the subcontractor in one code list, with checks, contract clauses and delivery dates."
 answer: "3 quantities are tracked for every product code: the total to be made, the quantity received on site and the quantity issued to the steel erection crew. The differences show whether material is at the factory, in the store or with the subcontractor. The subcontractor’s inventory controller reports to the main contractor every day, and a weekly joint count verifies the record. The next delivery date is worked out from how many days the material on site will last."
 date: 2026-12-24
+updated: 2026-12-26
 category: Saha notları
 tags: [inventory, material-tracking, deliveries, subcontractor, steel-erection, automated-warehouse]
 ---
 
 There are 11,400 beams on site and the crew has still stopped. What it is waiting for is not a beam but a seismic brace.
 
-Steel work involves many products: 15 types of bolt, nuts, beams, uprights, seismic columns, braces, sigma profiles. Total tonnage will not tell you which one runs out first. The system below follows every product by code, from the factory to the point where it is erected. The codes and quantities in the example are illustrative.
+Steel work involves many products: 15 types of bolt, nuts, beams, uprights, seismic columns, braces, sigma profiles. Total tonnage will not tell you which one runs out first. The system below follows every product by code, from the factory to the point where it is erected. The codes and quantities in the example are illustrative. Having 5 kilos of flour and 30 eggs does not mean you can bake a cake; without baking powder there is no point lighting the oven.
 
 ## 3 quantities
 
@@ -56,7 +57,7 @@ The differences in the same table show where the material is:
 | CV-16 | 29,790 | 21,000 | 9,000 |
 | SM-16 | 35,790 | 15,000 | 9,000 |
 
-These figures come from the record. Only a count shows whether there really are 2,700 beams in the store.
+These figures come from the record. Only a count shows whether there really are 2,700 beams in the store. The list on the fridge may say there is milk. You find out when you open the door.
 
 ## Product code list
 
@@ -108,7 +109,7 @@ You cannot plan a delivery on “production is at 70%”. Ask the manufacturer f
 
 Use only the fourth figure in the plan. A part that is not back from coating may not be on site next week. For critical products, visit the factory, count the packed bundles and compare their labels with the list.
 
-Call deliveries off **in module order**, not by tonnage. A truck full of one product suits the manufacturer; a mixed load that completes an area suits the site. The packing list must show the module or area code of every box.
+Call deliveries off **in module order**, not by tonnage. A truck full of one product suits the manufacturer; a mixed load that completes an area suits the site. The packing list must show the module or area code of every box. The mover packs boxes by size and you want to unpack them by room; whoever speaks up at the start gets it their way.
 
 ## Inventory controller
 
@@ -123,7 +124,7 @@ The subcontract should require the subcontractor to appoint an inventory control
 
 **Every week:** joins the joint count and prepares the material request for the next 2 weeks.
 
-This person works for the subcontractor and so cannot be the only check. The main contractor keeps the store record itself, and the 2 records are compared every week. Pay, leave and work instructions also stay with the subcontractor. The main contractor asks for reports and does not manage the employee; write that boundary into the contract with your legal team.
+This person works for the subcontractor and so cannot be the only check. The main contractor keeps the store record itself, and the 2 records are compared every week. Pay, leave and work instructions also stay with the subcontractor. The main contractor asks for reports and does not manage the employee; write that boundary into the contract with your legal team. The person who runs the till should not be the only one who counts it. That is no insult to anyone; it keeps both sides clear of suspicion.
 
 ## Contract clauses
 
@@ -195,7 +196,7 @@ To find how many modules the material on site will cover, divide the quantity no
 
 <div data-gorsel="envanter"></div>
 
-There are enough uprights and bolts on site for 100 modules, but only **36 modules** can be completed. The scarcest product sets the limit. Discuss this figure in the weekly meeting instead of tonnage.
+There are enough uprights and bolts on site for 100 modules, but only **36 modules** can be completed. The scarcest product sets the limit. Discuss this figure in the weekly meeting instead of tonnage. A table with 10 plates, 10 glasses and 4 forks seats 4 people.
 
 ## Calling off deliveries
 
@@ -211,7 +212,7 @@ The crew erects the steel for 4 modules a day. Divide the modules covered by 4 t
 | SM-16 | 20 | 5 + 2 | 13 | Monitor |
 | CV-16 | 25 | 5 + 2 | 18 | Monitor |
 
-The braces will last 9 days and new ones take 10. Even if they are called off today, the crew waits one day. One day’s work needs 20 braces; bringing forward a small batch of that size is usually cheaper than keeping the crane and crew waiting. You can work out the cost of the wait as in [crane waiting time and crew](/en/posts/crane-waiting-time-and-crew).
+The braces will last 9 days and new ones take 10. Even if they are called off today, the crew waits one day. One day’s work needs 20 braces; bringing forward a small batch of that size is usually cheaper than keeping the crane and crew waiting. You can work out the cost of the wait as in [crane waiting time and crew](/en/posts/crane-waiting-time-and-crew). Order a new gas bottle after the flame dies and dinner stays half cooked; the time to call is when the bottle starts feeling light.
 
 Take the daily rate from the actual average of the last 2 weeks. If the rate goes up, every date moves forward.
 

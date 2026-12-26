@@ -4,11 +4,12 @@ seo: "What is a tray AS/RS? Storage for mixed parts"
 description: "Parts of different sizes are stored on trays of one size, and the tray comes to the operator. See the dimensions, assumptions and differences of a tray AS/RS in 3D."
 answer: "In a tray AS/RS the load unit is a metal tray that holds parts, boxes or moulds of different sizes. The stacker crane moves the whole tray and brings it to a workstation. Because the tray size is fixed, the racking and machine stay standard while the products on top can change."
 date: 2026-12-25
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, tray-storage, warehouse, spare-parts, racking]
 ---
 
-A 2 m profile on a shelf, a small motor next to it and an open box of screws beside that. None of these fits neatly on a pallet or in a tote. A tray store solves this by standardising the surface under the load, not the load itself.
+A 2 m profile on a shelf, a small motor next to it and an open box of screws beside that. None of these fits neatly on a pallet or in a tote. A tray store solves this by standardising the surface under the load, not the load itself. A baker does the same: buns, bagels and biscuits all have their own shape, yet they go into the oven on the same tray.
 
 ## How it works
 
@@ -16,7 +17,7 @@ A 2 m profile on a shelf, a small motor next to it and an open box of screws bes
 
 The tray rests on its edges in the rack. The machine pulls the tray onto itself and leaves it at the station at the end of the aisle. The operator takes the part and the tray goes back. With 2 stations, the machine prepares the next tray while the operator works at the other.
 
-The software can record not only which tray a part is on but where on the tray it lies. When one tray holds several products, that record is essential.
+The software can record not only which tray a part is on but where on the tray it lies. When one tray holds several products, that record is essential. “The scissors are in the kitchen” and “the scissors are in the left half of the top drawer” are very different answers when you are in a hurry.
 
 ## Module dimensions
 
@@ -26,6 +27,8 @@ The software can record not only which tray a part is on but where on the tray i
 - **Level pitch** follows the tallest product on the tray. Setting every level for the tallest product wastes space; it is better to sort products into 2 or 3 height groups and set the levels to match.
 - **Aisle width** is the tray depth plus the machine clearance.
 - **Load capacity** covers the tray, the products and any uneven stacking. A load that is not centred on the tray strains the machine.
+
+Spacing every level for the tallest item is like building a wardrobe where every compartment is coat height. Your jumpers end up taking as much room as coats.
 
 ## Design assumptions
 
@@ -39,7 +42,7 @@ The assumed bay is for a small tray or 2 boxes side by side. For a large tray li
 
 <div data-gorsel="asrs-ornek-tepsi"></div>
 
-Compare the **usable tray area** rather than the number of positions. A large tray that is half empty stores less than a small tote that is full.
+Compare the **usable tray area** rather than the number of positions. A large tray that is half empty stores less than a small tote that is full. It is like carrying one shirt at the bottom of a huge suitcase: the suitcase gets counted, the shirt does not.
 
 ## Against the other types
 

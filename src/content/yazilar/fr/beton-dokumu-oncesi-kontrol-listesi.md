@@ -4,18 +4,18 @@ seo: "Liste de contrôle avant bétonnage"
 description: "Vérifiez coffrage, ferraillage, réservations et livraison du béton avant de couler. Suivez points ouverts et accords sur la fiche."
 answer: "Avant de couler, vérifiez les dimensions, niveaux et stabilité du coffrage ; diamètres, nombre, espacement et recouvrements des barres ; enrobage ; réseaux et ancrages noyés ; propreté ; classe, quantité et livraison du béton ; pompe, vibreurs et équipe ; météo et cure. Notez pour chaque contrôle la zone, le plan en vigueur et la façon dont le défaut a été levé. La personne habilitée au projet décide du départ ; la case d’état de la fiche n’est pas un accord."
 date: 2026-03-31
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [qualité, béton, béton armé, liste de contrôle, conduite de travaux]
 ---
 
 Contrôlez le ferraillage et les éléments noyés tant qu’ils sont visibles, avant de couler. La pompe est arrivée et une réservation est encore ouverte : qui décide ? Une croix ne suffit pas : notez la zone contrôlée, le plan en vigueur et la façon dont le défaut a été levé.
 
-La réparation d’un défaut trouvé après le coulage relève de l’équipe technique habilitée ; l’ordre ci-dessous sert à le trouver avant.
+La réparation d’un défaut trouvé après le coulage relève de l’équipe technique habilitée ; l’ordre ci-dessous sert à le trouver avant. Le béton n’attend pas et ne pardonne pas. Une fois coulé, il n’y a pas de touche « attendez, on corrige ce coin ».
 
 ## Pourquoi une liste ?
 
-Le jour du coulage, la pompe est là et les toupies arrivent ; un point s’oublie vite. Une liste écrite fait le contrôle dans le même ordre, quelle que soit la personne, et appuie l’accord de bétonnage.
+Le jour du coulage, la pompe est là et les toupies arrivent ; un point s’oublie vite. Une liste écrite fait le contrôle dans le même ordre, quelle que soit la personne, et appuie l’accord de bétonnage. Les pilotes connaissent le décollage par cœur et lisent quand même la liste à chaque fois. Ce n’est pas le savoir qui manque, c’est le calme.
 
 <div data-gorsel="kontrol-ac"></div>
 
@@ -42,6 +42,8 @@ Le jour du coulage, la pompe est là et les toupies arrivent ; un point s’oub
 - Les cales correspondent-elles à l’enrobage demandé ?
 - Sont-elles assez rapprochées, surtout sous la nappe inférieure du plancher ?
 - La nappe supérieure tient-elle à la bonne hauteur sur ses chaises ?
+
+L’enrobage est l’imperméable des aciers. Trop mince, l’acier rouille, et la rouille fissure le béton de l’intérieur.
 
 ## 4. Éléments noyés
 
@@ -74,6 +76,8 @@ Le jour du coulage, la pompe est là et les toupies arrivent ; un point s’oub
 - Pluie, forte chaleur, froid ou vent fort sont-ils attendus à l’heure du coulage ?
 - La cure humide par temps chaud, les bâches et le chauffage par temps froid sont-ils prêts ?
 - La durée de cure et la personne responsable sont-elles fixées ?
+
+Le béton frais est comme un nouveau-né : les soins des premiers jours comptent pour des années. La cure, c’est simplement ne pas le laisser avoir soif.
 
 ## 9. Éprouvettes et relevés
 

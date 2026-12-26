@@ -4,13 +4,14 @@ seo: "WMS, WCS ve PLC arasında palet izi sürme"
 description: "Sipariş açık, konveyör boş, makine hazır görünüyorsa bir paletin kaydını sipariş, görev, teslim ve stok teyidi boyunca izleyin."
 answer: "Tek bir palet numarası seçin ve kaydını sırayla izleyin: sipariş (WMS), taşıma görevi (WCS), makine komutu ve sensör sinyali (PLC), teslim teyidi ve stok güncellemesi. Eksik olan ilk kayıt aramaya nereden başlanacağını gösterir. Örnekte makine paleti bırakmış, fakat konveyör girişindeki sensör teslimi bildirmemiştir."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, WMS, WCS, PLC, SRM, otomatik-depo, devreye-alma, istif-makinesi]
 ---
 
 Sipariş WMS’te açık, konveyör boş, makine hazır. Bu 3 bilgi bize hangi kaydın eksik olduğunu söylüyor?
 
-3’ü birlikte paletin raftan alındığını ya da alınmadığını kanıtlamaz. Yalnızca siparişin kapanmadığını gösterir. Aramayı bir palet numarasıyla daraltın ve kayıtları sırayla okuyun. Aşağıdaki palet, saatler ve mimari temsilîdir.
+3’ü birlikte paletin raftan alındığını ya da alınmadığını kanıtlamaz. Yalnızca siparişin kapanmadığını gösterir. Aramayı bir palet numarasıyla daraltın ve kayıtları sırayla okuyun. Aşağıdaki palet, saatler ve mimari temsilîdir. Kargonuz gelmediğinde ne yaparsınız? Bütün kargo şirketini aramazsınız, takip numarasını yazıp en son hangi şubede göründüğüne bakarsınız.
 
 ## 3 yazılım, 3 iş
 
@@ -19,6 +20,8 @@ Sipariş WMS’te açık, konveyör boş, makine hazır. Bu 3 bilgi bize hangi k
 - **WMS (depo yönetim yazılımı):** Hangi paletin hangi sipariş için çıkacağını ve stokun nerede göründüğünü bilir.
 - **WCS (depo kontrol yazılımı):** Siparişi taşıma görevlerine böler, makine ile konveyörü sıraya koyar.
 - **PLC (programlanabilir kontrol cihazı):** Motoru hareket ettirir, sensörü okur, “bitti” ya da “hata” sinyali verir.
+
+Lokanta diliyle: WMS siparişi alan kasadır, WCS mutfağa “önce 4 numaranın çorbası” diyen şeftir, PLC de ocağı yakan eldir.
 
 Bu ayrım her projede aynı değildir. Bazı tesislerde makine üreticisinin yazılımı WCS’in bir bölümünü üstlenir, bazılarında WMS doğrudan makineye görev yazar. Kendi projenizin mesaj listesini açmadan bu şemaya göre sorumlu aramayın.
 
@@ -37,7 +40,7 @@ P-000418 numaralı palet için kayıtlar yan yana konuyor:
 | 09.15.33 | WCS | 30 saniye doldu, teslim teyidi gelmedi | Var |
 | – | WMS | Stok “sevk alanında” olarak güncellendi | **Yok** |
 
-Eksik olan ilk satır 09.15.03’tür. WMS satırı da eksik, ama o bir sonuçtur: teslim teyidi gelmeden stok güncellenmez. Aramaya B12 sensöründen başlanır.
+Eksik olan ilk satır 09.15.03’tür. WMS satırı da eksik, ama o bir sonuçtur: teslim teyidi gelmeden stok güncellenmez. Aramaya B12 sensöründen başlanır. Elektrik kesilince önce ampulü değil sigortayı kontrol etmek gibi; karanlıkta kalan her odayı tek tek dolaşmanıza gerek yok.
 
 ## İlk eksik kayıt nereyi gösterir?
 
@@ -61,6 +64,8 @@ Testten önce her mesajın sahibini yazın. Bu tablo, arıza anında “bizde so
 | Makine komutu | WCS | PLC | 5 sn | WCS sorumlusu |
 | Teslim sinyali | PLC | WCS | 30 sn | Otomasyon ekibi |
 | Stok teyidi | WCS | WMS | 10 sn | WCS sorumlusu |
+
+Ortak mutfakta bulaşık kimseye yazılmadıysa, lavabo dolduğunda herkes masumdur.
 
 Süreler örnektir; kendi değerlerinizi arayüz listesinden alın. Hangi firmanın hangi satıra baktığını [iş kapsamı ve sorumluluk matrisine](/sozluk/ara-yuz) de işleyin.
 

@@ -4,12 +4,12 @@ seo: "What does a site manager do?"
 description: "A site manager's daily work and documents, with the statutory duties in Türkiye covered under separate headings."
 answer: "The site manager is the technical lead who runs the work on site in line with the drawings, contract and programme: they assign daily tasks, coordinate crews, check the work and record progress. In Türkiye, the site manager named on the building permit also has statutory duties set by regulation; a job title in the company is not proof of that appointment."
 date: 2026-06-29
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kariyer
 tags: [site-management, career, subcontractors, planning, basics]
 ---
 
-On a pour day, the **site manager** (in Turkish, *şantiye şefi*) checks that drawings, crews and inspections are in place. The first job every morning is to see which work can start. How the tasks are split varies by company; the statutory duties of the role are covered separately.
+On a pour day, the **site manager** (in Turkish, *şantiye şefi*) checks that drawings, crews and inspections are in place. The first job every morning is to see which work can start. How the tasks are split varies by company; the statutory duties of the role are covered separately. A conductor plays no instrument, yet when the violinist is late the whole hall looks at the conductor. Running a site is a bit like that.
 
 I describe the daily work through one pour day; the hour-by-hour plan is halfway down the page.
 
@@ -33,6 +33,8 @@ Titles vary from firm to firm, but responsibilities usually split like this:
 When I worked in New Zealand, most of what I did under the site manager title was the same as site management in Türkiye.
 
 ## 8 core duties
+
+None of the 8 items below is hard on its own. The hard part is when all 8 knock on your door the same morning.
 
 <nav class="dz" aria-label="8 duties"><a href="#duty-1">1. Planning</a><a href="#duty-2">2. Subcontractors and crews</a><a href="#duty-3">3. Quality control</a><a href="#duty-4">4. Materials and equipment</a><a href="#duty-5">5. Document control</a><a href="#duty-6">6. Records and reports</a><a href="#duty-7">7. Technical office</a><a href="#duty-8">8. Client and inspection</a></nav>
 
@@ -79,6 +81,8 @@ An example from a housing site; times and order vary by job:
 - **End of day:** Writing the daily report and listing tomorrow's critical tasks.
 - **Weekly:** Coordination meeting, programme update and a detailed 2-to-3-week look-ahead.
 
+A site manager who thinks about tomorrow while writing tonight’s report starts the morning one goal up.
+
 ### Plan for a pour day
 
 | Time | Task | Output |
@@ -112,7 +116,7 @@ An example from a housing site; times and order vary by job:
 
 ## Career path
 
-A typical path: **site engineer → block or discipline lead → site manager → project manager.** A site manager who has spent a few years in the technical office reads the cost of site decisions better, which is why working on both sides is useful.
+A typical path: **site engineer → block or discipline lead → site manager → project manager.** A site manager who has spent a few years in the technical office reads the cost of site decisions better, which is why working on both sides is useful. A restaurant manager who has never worked in the kitchen struggles to see why the food costs what it does, and the reverse is just as true.
 
 ## Daily site check
 
@@ -140,4 +144,3 @@ Usually not; the technical office does. But the site manager provides site measu
 On small projects, yes, but most firms expect a few years as a site engineer first. Learning the construction sequence and subcontractor management on site is the foundation of the role.
 
 **[Download the 3-week look-ahead template (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [All templates](/en/templates)
-

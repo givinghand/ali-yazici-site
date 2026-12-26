@@ -4,6 +4,7 @@ seo: "ASRS Test Downtime Record and Availability"
 description: "Separate a crane fault from waiting for pallets in a one-hour acceptance test, and see why the same stops give 90% under one rule and 75% under another."
 answer: "The answer is in the contract clause that defines the test boundary. If the boundary is the stacker crane alone, waiting for pallets at the infeed is external and comes out of the measured time; if it is the whole warehouse, the same wait counts as system downtime. Agree the start, end, cause and owner of every stop before anyone calculates a percentage."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, acceptance-test, availability, automated-warehouse, stacker-crane, records]
 ---
@@ -14,7 +15,7 @@ Write down 2 things before you work out a percentage: where the test starts and 
 
 ## The test boundary
 
-The same 10 minutes become either an external wait or system downtime, depending on where you draw the line.
+The same 10 minutes become either an external wait or system downtime, depending on where you draw the line. If your meal arrives late, do you blame the cook or the waiter? If you are rating the cook, the service is not their fault; if you are rating the restaurant, the guest still went hungry.
 
 ![Measurement boundary in an AS/RS test: the stacker crane alone and the whole warehouse](/yazilar/saha/test-siniri-en.svg)
 
@@ -31,7 +32,7 @@ The test runs from 10:00 to 11:00. The operator, the conveyor team and the softw
 | D2 | 10:20–10:30 | 10 min | No pallet at infeed, crane ready and waiting | Operator |
 | D3 | 10:22–10:26 | 4 min | No new task received | Software |
 
-Add the 3 rows and you get 19 minutes. But D3 sits inside D2: with no pallet arriving, the software had no task to give. The same minutes are not counted twice, so total downtime is **15 minutes**. Keep the D3 row and note next to it: “overlaps D2, not added”.
+Add the 3 rows and you get 19 minutes. But D3 sits inside D2: with no pallet arriving, the software had no task to give. The same minutes are not counted twice, so total downtime is **15 minutes**. Keep the D3 row and note next to it: “overlaps D2, not added”. If your phone and the doorbell rang at the same moment, you did not lose 5 minutes twice; you lost them once.
 
 ## One record, 2 results
 
@@ -48,7 +49,7 @@ Both results are calculated correctly, but they answer different questions. If t
 
 ## Check the denominator
 
-The most common error takes the numerator from one rule and the denominator from the other. Deduct only D1 and divide by 60 minutes, and you get (60 − 5) ÷ 60 = 91.7%. That figure fits neither rule: the pallet wait has been neither counted as downtime nor removed from the time base.
+The most common error takes the numerator from one rule and the denominator from the other. Deduct only D1 and divide by 60 minutes, and you get (60 − 5) ÷ 60 = 91.7%. That figure fits neither rule: the pallet wait has been neither counted as downtime nor removed from the time base. It is like marking a student absent and also putting a zero in the average; you have to pick one.
 
 Use this check: **running time + downtime counted + time excluded = observation time.** Rule A gives 45 + 5 + 10 = 60 and rule B gives 45 + 15 + 0 = 60. If the total does not match, stop before the percentage.
 
@@ -61,6 +62,8 @@ When the test ends, get the times signed first and the rate second:
 3. Have both parties’ representatives agree the cause and owner of each stop. Leave a disputed row marked “disputed”.
 4. If a row is disputed, calculate the rate both ways and put both in the report.
 5. Quote the contract clause that sets the test duration, number of samples and target rate.
+
+Teams that never agreed who holds the stopwatch will not agree on the score afterwards either.
 
 A one-hour trial is for testing the record itself. For the acceptance rate, use the duration stated in the contract or in the chosen method. The post on [AS/RS standards](/en/posts/asrs-standards-guide-fem-en-vdi) explains how FEM 9.222 and VDI 4486 differ. Finding out why the pallet was late is a separate job; see the [pallet trace example](/en/posts/wms-wcs-plc-pallet-trace).
 

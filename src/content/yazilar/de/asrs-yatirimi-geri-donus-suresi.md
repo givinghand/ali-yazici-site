@@ -4,14 +4,14 @@ seo: "Amortisationszeit eines AS/RS"
 description: "So rechnen Sie nach, wie sich die Mehrkosten eines Automatiklagers gegenüber einem konventionellen in 5,2 Jahren amortisieren."
 answer: "Die einfache Amortisationszeit eines AS/RS sind die Mehrkosten gegenüber einem konventionellen Lager, geteilt durch die jährliche Nettoersparnis. Diese ist die Ersparnis bei Personal, Fläche und Fehlern abzüglich Wartung, Energie, Software und Versicherung. Im Beispiel ergeben 8,5 Millionen € Mehrkosten und 1.632.000 € Nettoersparnis 5,2 Jahre. Ist die Nettoersparnis null oder negativ, zahlt sich die Mehrinvestition unter diesen Annahmen nicht aus."
 date: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [AS/RS, Automatiklager, Amortisation, Investition, Kosten]
 ---
 
 Wie lange braucht die Ersparnis, um die Mehrkosten der Automatisierung gegenüber einem konventionellen Lager zu decken? Kostet die konventionelle Lösung 13 Millionen € und die automatische 21,5 Millionen €, zählt die Differenz von **8,5 Millionen €**. Bei einer jährlichen Nettoersparnis von 1.632.000 € ist sie nach etwa **5,2 Jahren** zurückverdient.
 
-Teilt man den vollen Preis des Automatiklagers durch dieselbe Ersparnis, kommen 13,2 Jahre heraus. Die beiden Zahlen beantworten 2 Fragen: Die eine misst den Aufpreis für die Automatisierung, die andere die gesamte Investition. Fragen Sie bei jedem Angebot und jeder Präsentation, welche gemeint ist.
+Teilt man den vollen Preis des Automatiklagers durch dieselbe Ersparnis, kommen 13,2 Jahre heraus. Die beiden Zahlen beantworten 2 Fragen: Die eine misst den Aufpreis für die Automatisierung, die andere die gesamte Investition. Fragen Sie bei jedem Angebot und jeder Präsentation, welche gemeint ist. So rechnet man auch beim Hybrid statt Benziner: Man teilt den Aufpreis durch die Spritersparnis, nicht den ganzen Autopreis.
 
 Alle Beträge hier sind **Beispielwerte**, die den Rechenweg zeigen; sie gehören zu keinem bestimmten Projekt.
 
@@ -52,16 +52,18 @@ Die Zahl für das AS/RS ist das Referenzszenario des [Kostenwerkzeugs](/de/tools
 | Zusätzliche Versicherung | Angebot | 43.000 € |
 | **Kosten gesamt** | | **384.000 €** |
 
-Die jährliche Nettoersparnis ist 2.016.000 − 384.000 = **1.632.000 €**. Die Amortisation beträgt 8.500.000 ÷ 1.632.000 = **5,2 Jahre**. Ohne Abzug der neuen Kosten wären es 4,2 Jahre; zeigt eine Präsentation eine kurze Zeit, suchen Sie zuerst diese Zeile. Tragen Sie den Preis des Vergleichslagers im [Werkzeug](/de/tools/asrs-turnkey) ein, und Sie sehen dasselbe Ergebnis.
+Die jährliche Nettoersparnis ist 2.016.000 − 384.000 = **1.632.000 €**. Die Amortisation beträgt 8.500.000 ÷ 1.632.000 = **5,2 Jahre**. Ohne Abzug der neuen Kosten wären es 4,2 Jahre; zeigt eine Präsentation eine kurze Zeit, suchen Sie zuerst diese Zeile. Tragen Sie den Preis des Vergleichslagers im [Werkzeug](/de/tools/asrs-turnkey) ein, und Sie sehen dasselbe Ergebnis. Wie das Dessert, das man im Ernährungstagebuch weglässt: Das Tagebuch sieht gut aus, die Waage sagt etwas anderes.
 
 ## Zeitwert des Geldes
 
-Die einfache Rechnung behandelt einen Euro im fünften Jahr wie einen Euro heute. Bei einem Zinssatz von 8 % im Jahr ist dieselbe Differenz nach **7,0 Jahren** zurückverdient. Geben Sie beide Zeiten in getrennten, beschrifteten Zeilen an.
+Die einfache Rechnung behandelt einen Euro im fünften Jahr wie einen Euro heute. Bei einem Zinssatz von 8 % im Jahr ist dieselbe Differenz nach **7,0 Jahren** zurückverdient. Geben Sie beide Zeiten in getrennten, beschrifteten Zeilen an. Fragen Sie jemanden, ob er 100 € heute oder in 5 Jahren möchte, wählt niemand später. Die Abzinsung ist diese Vorliebe in Zahlen.
 
 ## Wenn sich der Bedarf ändert
 
 - **Sinkt der Bedarf:** Die Personalersparnis schrumpft mit den Palettenbewegungen. Läuft das Lager mit der halben erwarteten Menge, fällt die Ersparnis von 34 auf 17 Personen, während Wartung und Software fast gleich bleiben.
 - **Ist die Kapazität erreicht:** Die Ersparnis wächst nicht weiter. Mit 6 Geräten, 50 Bewegungen je Gerät und Stunde und 85 % Auslastung liegt die Grenze bei 255 Bewegungen je Stunde. Auch wenn die Absatzprognose das Doppelte zeigt, endet die Ersparnis bei 255; mehr braucht eine weitere Gasse oder eine zweite Schicht.
+
+Fährt ein Bus mit 40 Plätzen nur 10 Leute, kostet der Diesel dasselbe. Beim Lager ist es nicht anders: Halb leer heißt nicht halbe Kosten.
 
 Wie Spiele und Gerätezahl berechnet werden, erklärt [Was ist ein AS/RS?](/de/posts/what-is-asrs-automated-warehouse).
 

@@ -4,6 +4,7 @@ seo: "Relevé des arrêts et disponibilité dans un essai AS/RS"
 description: "Séparez une panne du transstockeur d’une attente de palettes dans un essai de réception d’une heure, et voyez pourquoi les mêmes arrêts donnent 90 % avec une règle et 75 % avec une autre."
 answer: "La réponse se trouve dans la clause du contrat qui définit la limite de l’essai. Si la limite est le transstockeur seul, l’attente de palettes à l’entrée est externe et sort du temps mesuré ; si c’est tout l’entrepôt, la même attente compte comme arrêt du système. Convenez du début, de la fin, de la cause et du responsable de chaque arrêt avant de calculer un pourcentage."
 date: 2026-12-22
+updated: 2026-12-26
 category: Kalite
 tags: [AS/RS, essai de réception, disponibilité, entrepôt automatisé, transstockeur, relevés]
 ---
@@ -14,7 +15,7 @@ Notez 2 choses avant de calculer un pourcentage : où commence et où finit l�
 
 ## La limite de l’essai
 
-Les mêmes 10 minutes deviennent une attente externe ou un arrêt du système, selon l’endroit où vous tracez la limite.
+Les mêmes 10 minutes deviennent une attente externe ou un arrêt du système, selon l’endroit où vous tracez la limite. Si le plat arrive en retard, est-ce la faute du cuisinier ou du serveur ? Si vous notez le cuisinier, le service ne le regarde pas ; si vous notez le restaurant, le client a eu faim quand même.
 
 ![Limite de mesure dans un essai AS/RS : le transstockeur seul et l’entrepôt entier](/yazilar/saha/test-siniri-fr.svg)
 
@@ -31,7 +32,7 @@ L’essai va de 10:00 à 11:00. L’opérateur, l’équipe des convoyeurs et l�
 | D2 | 10:20–10:30 | 10 min | Pas de palette à l’entrée, transstockeur prêt et en attente | Opérateur |
 | D3 | 10:22–10:26 | 4 min | Aucune nouvelle tâche reçue | Logiciel |
 
-En additionnant les 3 lignes, on obtient 19 minutes. Mais D3 se trouve à l’intérieur de D2 : sans palette, le logiciel n’avait pas de tâche à donner. Les mêmes minutes ne se comptent pas 2 fois, l’arrêt total est donc de **15 minutes**. Gardez la ligne D3 et notez à côté : « recouvre D2, non ajouté ».
+En additionnant les 3 lignes, on obtient 19 minutes. Mais D3 se trouve à l’intérieur de D2 : sans palette, le logiciel n’avait pas de tâche à donner. Les mêmes minutes ne se comptent pas 2 fois, l’arrêt total est donc de **15 minutes**. Gardez la ligne D3 et notez à côté : « recouvre D2, non ajouté ». Si le téléphone et la porte sonnent en même temps, vous n’avez pas perdu 2 fois 5 minutes, mais une seule.
 
 ## Un relevé, 2 résultats
 
@@ -48,7 +49,7 @@ Les 2 résultats sont justes, mais ils répondent à des questions différentes.
 
 ## Vérifier le dénominateur
 
-L’erreur la plus fréquente prend le numérateur d’une règle et le dénominateur de l’autre. Si vous retirez seulement D1 et divisez par 60 minutes, vous obtenez (60 − 5) ÷ 60 = 91,7 %. Ce chiffre ne correspond à aucune règle : l’attente de palette n’a été ni comptée comme arrêt ni retirée du temps de base.
+L’erreur la plus fréquente prend le numérateur d’une règle et le dénominateur de l’autre. Si vous retirez seulement D1 et divisez par 60 minutes, vous obtenez (60 − 5) ÷ 60 = 91,7 %. Ce chiffre ne correspond à aucune règle : l’attente de palette n’a été ni comptée comme arrêt ni retirée du temps de base. C’est noter un élève absent et lui compter en plus un zéro dans la moyenne ; il faut choisir.
 
 Faites ce contrôle : **temps de marche + arrêts comptés + temps exclu = temps d’observation.** La règle A donne 45 + 5 + 10 = 60 et la règle B 45 + 15 + 0 = 60. Si la somme ne tombe pas juste, arrêtez-vous avant le pourcentage.
 
@@ -61,6 +62,8 @@ Faites ce contrôle : **temps de marche + arrêts comptés + temps exclu = temp
 3. Faites valider par les représentants des 2 parties la cause et le responsable de chaque arrêt. Une ligne contestée reste marquée « contestée ».
 4. Si une ligne est contestée, calculez le taux des 2 façons et mettez les deux dans le rapport.
 5. Citez la clause du contrat qui fixe la durée de l’essai, le nombre d’échantillons et le taux visé.
+
+Ceux qui ne se sont pas mis d’accord sur qui tient le chrono ne le seront pas non plus sur le score.
 
 Un essai d’une heure sert à éprouver le relevé lui-même. Pour le taux de réception, prenez la durée prévue au contrat ou par la méthode choisie. L’article sur les [normes AS/RS](/fr/posts/asrs-standards-guide-fem-en-vdi) explique la différence entre FEM 9.222 et VDI 4486. Chercher pourquoi la palette était en retard est un autre travail ; voyez l’[exemple de suivi d’une palette](/fr/posts/wms-wcs-plc-pallet-trace).
 

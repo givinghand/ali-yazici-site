@@ -4,14 +4,14 @@ seo: "Wie wird die Preisgleitung berechnet?"
 description: "Warum weichen allgemeiner und gewichteter Index bei 10 Millionen TL ab? Die Wirkung von Monat, Gewicht und Rundung."
 answer: "Bei öffentlichen Bauaufträgen in der Türkei gilt für die Preisgleitung F = An × B × (Pn − 1). An ist der Betrag, für den sie gilt, B ein fester Beiwert (0,90) und Pn das Indexverhältnis. In der allgemeinen Methode kommt Pn aus einem Index, in der gewichteten aus 8 Gliedern mit den Gewichten der Vergabeunterlagen. Im Beispiel mit 10 Millionen TL unterscheiden sich die Ergebnisse um 582.976,35 TL. Welche Methode gilt, bestimmen Vertrag und Vergabeunterlagen."
 date: 2026-04-24
-updated: 2026-12-22
+updated: 2026-12-26
 category: Maliyet
 tags: [Preisgleitung, Abschlagsrechnung, Yİ-ÜFE, TÜFE, öffentliche Vergabe]
 ---
 
 Im Beispiel mit 10 Millionen TL liegen allgemeiner Index und gewichtete Rechnung **582.976,35 TL** auseinander. Bei einem öffentlichen Bauauftrag in der Türkei hängt die geltende Methode von Vergabe- und Vertragsunterlagen ab. Um den Unterschied zu verstehen, vergleichen Sie Indexcodes und Monate.
 
-Wird ein Index aus dem falschen Monat oder der falschen Reihe gewählt, stimmt die Formel, das Ergebnis trotzdem nicht. Der [Rechner für die Preisgleitung](/de/tools/price-escalation) lädt die Indizes der gewählten Monate; vergleichen Sie die Codes mit Ihren Vergabeunterlagen.
+Wird ein Index aus dem falschen Monat oder der falschen Reihe gewählt, stimmt die Formel, das Ergebnis trotzdem nicht. Der [Rechner für die Preisgleitung](/de/tools/price-escalation) lädt die Indizes der gewählten Monate; vergleichen Sie die Codes mit Ihren Vergabeunterlagen. Die Idee dahinter ist einfach: Kostete das Brot bei der Vergabe 10 und bei der Ausführung 15, sagt die Formel, wer die 5 dazwischen zahlt.
 
 ## Die Formel
 
@@ -20,6 +20,8 @@ Wird ein Index aus dem falschen Monat oder der falschen Reihe gewählt, stimmt d
 - **An:** der Abrechnungsbetrag, für den die Gleitung gilt. Der Wert der Arbeit zu Vertragspreisen, die nach freigegebenem Plan in diesem Monat fällig ist.
 - **B:** ein fester Beiwert, **0,90**. Die Gleitung wird für 90 % der Zahlung berechnet; die übrigen 10 % gelten als Gewinn des Auftragnehmers und erhalten keine.
 - **Pn:** der Gleitbeiwert. Er zeigt als gewichteten Wert, wie viel teurer die Kosten vom Vergabemonat bis zum Ausführungsmonat geworden sind.
+
+Lesen Sie Pn als Teuerung Ihres Einkaufskorbs. Bei Pn = 1,20 kostet derselbe Korb 20 % mehr als am Tag der Ausschreibung.
 
 ## Wie entsteht Pn?
 
@@ -67,7 +69,7 @@ Die Vergabe fand im November 2025 statt, und der Plan sieht für November 2026 A
 
 Pn ist in der Tabelle auf 6 Stellen gerundet, deshalb weicht die Rechnung von Hand um einige Lira ab; das Werkzeug nutzt den ungerundeten Beiwert. Prüfen Sie in den Vergabeunterlagen, wie viele Stellen die amtliche Rechnung verwendet.
 
-Die gewichtete Spalte nutzt Beispielgewichte: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (Diesel) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Der Unterschied von 582.976,35 TL entsteht, weil der Korb aus diesen Gewichten schneller stieg als der allgemeine Index; andere Gewichte können das Ergebnis umkehren. Lesen Sie die geltende Methode im Vertrag, nicht aus der Höhe des Ergebnisses.
+Die gewichtete Spalte nutzt Beispielgewichte: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (Diesel) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Der Unterschied von 582.976,35 TL entsteht, weil der Korb aus diesen Gewichten schneller stieg als der allgemeine Index; andere Gewichte können das Ergebnis umkehren. Lesen Sie die geltende Methode im Vertrag, nicht aus der Höhe des Ergebnisses. Der Gesamtindex ist die Durchschnittsküche des Landes, die gewichtete Formel Ihre eigene. Wer viel Fleisch kocht, spürt teureres Fleisch früher als der Durchschnitt.
 
 Berechnen Sie die Gleitung für jeden Monat und führen Sie die laufende Summe; dieselbe Zeile kommt in den Cashflow-Plan.
 
@@ -80,7 +82,7 @@ Fällt Pn unter 1 (der Index sinkt), ist die Gleitung **negativ** und wird von d
 | 1,03 | 10.000.000 × 0,90 × 0,03 | **+270.000 TL** | Kommt zur Rechnung hinzu |
 | 0,97 | 10.000.000 × 0,90 × (−0,03) | **−270.000 TL** | Wird von der Rechnung abgezogen |
 
-Das Minuszeichen ist kein Fehler; es zeigt, dass der Index seit dem Vergabemonat um 3 % gefallen ist.
+Das Minuszeichen ist kein Fehler; es zeigt, dass der Index seit dem Vergabemonat um 3 % gefallen ist. Die Waage neigt sich in beide Richtungen: Fallen die Preise, geht die Differenz an den Auftraggeber.
 
 ## Häufige Fehler
 

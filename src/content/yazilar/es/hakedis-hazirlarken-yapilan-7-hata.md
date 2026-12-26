@@ -4,12 +4,14 @@ seo: "7 errores al preparar una certificación"
 description: "7 errores, de las mediciones al registro en el ERP. Revise hojas de medición y descuentos antes de enviar el expediente a aprobación."
 answer: "Compruebe 7 puntos antes de enviar el expediente: las cantidades frente a las mediciones de obra, las hojas de medición firmadas, el cálculo a origen, los descuentos de ese contrato, la aprobación escrita de los adicionales, el mes de la revisión de precios y el registro del coste. En cada partida mire primero la medición, luego la hoja firmada y la línea del contrato."
 date: 2026-04-10
-updated: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [certificación de obra, oficina técnica, subcontratista, medición]
 ---
 
 Al revisar las certificaciones de 84 subcontratistas aprendí a comprobar las mediciones antes de cuadrar los totales. En cada partida mire primero la medición, luego la hoja firmada y la línea del contrato.
+
+Un tique de caja puede sumar perfecto. Si incluye algo que nunca puso en la cesta, la suma sigue siendo correcta y usted sigue pagando de más.
 
 Los 7 errores siguientes aparecen cuando se salta un paso de ese orden.
 
@@ -17,13 +19,13 @@ Los 7 errores siguientes aparecen cuando se salta un paso de ese orden.
 
 ## 1. Cantidades sin verificar
 
-Las cantidades de los planos y el trabajo hecho en obra no siempre coinciden. Las revisiones, los cambios en obra y lo que no se construye marcan la diferencia. Lo certificado debe apoyarse en **hojas de medición** firmadas y en medidas de obra; las cantidades de los planos solo sirven de control.
+Las cantidades de los planos y el trabajo hecho en obra no siempre coinciden. Las revisiones, los cambios en obra y lo que no se construye marcan la diferencia. Lo certificado debe apoyarse en **hojas de medición** firmadas y en medidas de obra; las cantidades de los planos solo sirven de control. Nadie pasa por una puerta que solo está en el plano; si allí se levantó un muro, se mide el muro.
 
 <dl class="bk"><div><dt>Síntoma</dt><dd>La cantidad pedida supera el total de las hojas de medición.</dd></div><div><dt>Control</dt><dd>Elija una línea y vuelva a medirla en obra.</dd></div></dl>
 
 ## 2. Medir demasiado tarde
 
-Lo que ya está tapado no se puede medir a fin de mes. Prepare la hoja de medición mientras se trabaja, junto con la dirección de obra.
+Lo que ya está tapado no se puede medir a fin de mes. Prepare la hoja de medición mientras se trabaja, junto con la dirección de obra. Contar el acero después de hormigonar es como contar los huevos de un bizcocho ya horneado.
 
 <dl class="bk"><div><dt>Síntoma</dt><dd>La hoja tiene fecha posterior al tapado.</dd></div><div><dt>Control</dt><dd>¿Se tomaron medida, croquis y foto antes de tapar?</dd></div></dl>
 
@@ -35,13 +37,13 @@ Una certificación avanza **a origen**: el importe del mes sale de restar los pa
 
 ## 4. Descuentos por costumbre
 
-La retención, la devolución del anticipo, los descuentos fiscales y sociales, los cargos de material y servicios cambian con cada contrato. No copie la tabla de un subcontratista a otro. La tabla de descuentos se prepara y aprueba una vez para cada contrato.
+La retención, la devolución del anticipo, los descuentos fiscales y sociales, los cargos de material y servicios cambian con cada contrato. No copie la tabla de un subcontratista a otro. La tabla de descuentos se prepara y aprueba una vez para cada contrato. Es como tomarse la medicina del vecino: los síntomas se parecen, la receta es de otro.
 
 <dl class="bk"><div><dt>Síntoma</dt><dd>El porcentaje coincide con el expediente de otro subcontratista.</dd></div><div><dt>Control</dt><dd>¿Está la cláusula del contrato junto a cada porcentaje?</dd></div></dl>
 
 ## 5. Aplazar adicionales
 
-Un adicional sin aprobación escrita puede quedarse fuera del pago aunque esté hecho. Ponga en el expediente el registro, el análisis de precio y la aprobación antes de empezar.
+Un adicional sin aprobación escrita puede quedarse fuera del pago aunque esté hecho. Ponga en el expediente el registro, el análisis de precio y la aprobación antes de empezar. Decir «apúntamelo» es fácil. Lo difícil es descubrir a fin de mes que nadie apuntó nada.
 
 <dl class="bk"><div><dt>Síntoma</dt><dd>Falta en las partidas un trabajo ya hecho en obra.</dd></div><div><dt>Control</dt><dd>¿Están archivados la orden escrita y el precio aprobado?</dd></div></dl>
 
@@ -53,7 +55,7 @@ En obra pública la revisión de precios forma parte del pago, y el mes del índ
 
 ## 7. ERP con retraso
 
-Si los importes pendientes de aprobar no se siguen aparte, el informe de costes pierde parte del trabajo hecho. Téngalos en una línea de provisión propia y use el mismo desglose para pagos, compras y códigos de coste.
+Si los importes pendientes de aprobar no se siguen aparte, el informe de costes pierde parte del trabajo hecho. Téngalos en una línea de provisión propia y use el mismo desglose para pagos, compras y códigos de coste. Ha pagado con tarjeta este mes y el extracto llega el que viene; el dinero parece seguir ahí, pero ya se fue.
 
 <dl class="bk"><div><dt>Síntoma</dt><dd>El informe de costes no muestra el importe pendiente.</dd></div><div><dt>Control</dt><dd>¿La provisión lleva la fecha de aprobación?</dd></div></dl>
 

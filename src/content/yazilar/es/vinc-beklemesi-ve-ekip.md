@@ -4,6 +4,7 @@ seo: "Espera de grúa, horas de trabajo y efecto en el programa"
 description: "Separe horas de grúa, horas de trabajo y efecto en el programa en una parada de 2 horas. En el ejemplo la cuadrilla esperó 11,5 horas de trabajo, no 16."
 answer: "La espera de la grúa, la de la cuadrilla y el retraso del proyecto son 3 cifras distintas. En el ejemplo la grúa estuvo parada 2 horas; 3 de los 8 trabajadores pasaron a otra tarea a la media hora, así que la cuadrilla esperó 11,5 horas de trabajo y no 16. Si el proyecto va con retraso depende de la holgura del trabajo sin terminar y solo se sabe al final del turno."
 date: 2026-12-22
+updated: 2026-12-26
 category: Planlama
 tags: [tiempo de espera, horas de trabajo, parte diario, camino crítico, grúa, montaje, ampliación de plazo]
 ---
@@ -14,7 +15,7 @@ Las horas, la cuadrilla y el programa de este ejemplo son inventados. No se ha u
 
 ## El trabajo se paró a las 10:00
 
-A las 12:00 la grúa volvió a funcionar. Es fácil escribir «2 horas perdidas» en el parte y seguir. Pero ¿cómo sabrá quien revise los partes de horas a fin de mes quién hizo qué en esas 2 horas?
+A las 12:00 la grúa volvió a funcionar. Es fácil escribir «2 horas perdidas» en el parte y seguir. Pero ¿cómo sabrá quien revise los partes de horas a fin de mes quién hizo qué en esas 2 horas? Si su mesa está lista 1 hora tarde, no se pierde solo 1 hora: la pérdida crece con la gente que espera.
 
 ## 3 personas cambiaron de tarea
 
@@ -40,11 +41,13 @@ Esa mañana, entre las 11:15 y las 11:45, el viento también superó el límite 
 | Límite de viento | 11:15–11:45 | 0,5 h | 0 (coincide con la avería) | 0 (coincide con la avería) |
 | **Anotado en el parte** | 10:00–12:00 | | **2 h** | **11,5 horas de trabajo** |
 
+Es como si cae un árbol en una carretera ya cortada. Hay 2 motivos, pero un solo tiempo de corte.
+
 Conserve de todos modos la fila del viento. Aun con la grúa en marcha no se habría izado nada durante media hora, y quien revise la solicitud lo preguntará.
 
 ## ¿Se movió la fecha final?
 
-Para saberlo, mire cuántos izados se completaron al final del turno y cuándo pudo empezar la actividad siguiente. Abra el programa vigente. ¿Tenía holgura el trabajo? ¿Se terminó lo pendiente en el turno siguiente? Sin esos datos, no anote 2 horas como retraso del proyecto.
+Para saberlo, mire cuántos izados se completaron al final del turno y cuándo pudo empezar la actividad siguiente. Abra el programa vigente. ¿Tenía holgura el trabajo? ¿Se terminó lo pendiente en el turno siguiente? Sin esos datos, no anote 2 horas como retraso del proyecto. Quien sale al aeropuerto con 2 horas de margen ni nota un atasco de 40 minutos; quien sale justo pierde el vuelo. El atasco es el mismo.
 
 Las mismas 2 horas pueden tener 3 resultados. Digamos que había 24 izados previstos y se hicieron 20 al final del turno:
 

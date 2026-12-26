@@ -4,14 +4,14 @@ seo: "Bautagesbericht richtig schreiben"
 description: "Zählen Sie Personen, die in beiden Schichten arbeiten, nur einmal. Wartezeit, Tagesleistung und Lieferungen im Beispielbericht."
 answer: "Ziehen Sie Personen, die in beiden Schichten arbeiten, einmal von der Summe der Schichten ab: Bei 18 am Tag, 10 am Abend und 4 in beiden sind 24 verschiedene Schaler auf der Baustelle. Ein Bautagesbericht hält Wetter, Kolonnen und Geräte, Arbeit je Bereich, Lieferungen, Anweisungen, Prüfungen, Verzug und Fotos am selben Tag fest. Fertige und abgenommene Arbeit stehen getrennt."
 date: 2026-08-10
-updated: 2026-12-22
+updated: 2026-12-26
 category: Saha notları
 tags: [Bauleitung, Berichte, Dokumente, Zahlungen, Grundlagen]
 ---
 
 18 Schaler waren in der Tagschicht, 10 in der Abendschicht. 4 arbeiteten in beiden. Der Tagesbericht nennt **24 verschiedene Schaler**; für die Gesamtstunden braucht man Beginn und Ende jeder Person.
 
-Ein Bautagesbericht soll zeigen, wer auf der Baustelle war, was fertig wurde und warum Arbeit stand. 3 Monate später schlägt man dieselbe Aufzeichnung für eine Zahlung oder einen Zeitanspruch wieder auf.
+Ein Bautagesbericht soll zeigen, wer auf der Baustelle war, was fertig wurde und warum Arbeit stand. 3 Monate später schlägt man dieselbe Aufzeichnung für eine Zahlung oder einen Zeitanspruch wieder auf. Wissen Sie noch, was Sie letzten Dienstag zu Mittag hatten? Genauso wenig weiß jemand, wie viele Leute an einem Dienstag vor 3 Monaten auf der Baustelle waren.
 
 ## Warum er wichtig ist
 
@@ -19,6 +19,8 @@ Ein Bautagesbericht soll zeigen, wer auf der Baustelle war, was fertig wurde und
 - **Nachweis:** Nachträge, Verzug und Anträge auf Bauzeitverlängerung stützen sich auf das, was am selben Tag geschrieben wurde.
 - **Kontrolle:** Der Unterschied zwischen der gemeldeten Kolonnenstärke eines Nachunternehmers und der gezählten zeigt sich nur in Tagesaufzeichnungen.
 - **Planung:** Die tatsächliche Leistung ist die verlässlichste Grundlage, um spätere Dauern zu schätzen.
+
+Der Bericht ist die Dashcam der Baustelle. An den meisten Tagen scheint sie umsonst zu laufen, am Tag des Unfalls schauen Sie zuerst dort nach.
 
 ## Was der Bericht enthält
 
@@ -57,7 +59,7 @@ Die 51 Personen ergeben sich so: Schalung 18 + 10 − 4 = 24, übrige Kolonnen 1
 
 Multiplizieren Sie die Wartezeit mit der Zahl der Personen: Regen 6 × 1,50 = 9,0, Kran 18 × 0,75 = 13,5 Personenstunden. Gewartet wurden an diesem Tag **22,5 Personenstunden**. Schreiben Sie statt „Regen störte die Arbeit“ Uhrzeit, Kolonne und Personenzahl. Die Rechnung ändert sich, wenn ein Teil der Kolonne an andere Arbeit geht: [Der Kran stand 2 Stunden, und die Kolonne?](/de/posts/crane-waiting-time-and-crew)
 
-„Fertig“ und „abgenommen“ sind 2 Stufen. Ist die Arbeit getan, aber nicht geprüft, ergänzen Sie „wartet auf Prüfung“.
+„Fertig“ und „abgenommen“ sind 2 Stufen. Ist die Arbeit getan, aber nicht geprüft, ergänzen Sie „wartet auf Prüfung“. Die Gläser mögen gespült sein, fertig ist man erst, wenn jemand eines gegen das Licht gehalten hat.
 
 ## Einen Verzug verfolgen
 
@@ -81,7 +83,7 @@ Uhrzeit, Bereich und Fotonummer müssen in allen 5 Dokumenten gleich sein; weich
 
 ## Bericht, Zahlung, Anspruch
 
-Der Tagesbericht ist für sich kein Zahlungsdokument, stützt aber viele andere. Er zeigt, an welchem Tag, auf welche Anweisung und mit wie vielen Personen ein Nachtrag ausgeführt wurde; der Ablauf steht unter [Nachträge und neue Einheitspreise](/de/posts/variations-and-new-unit-rates). Er hält Ursache und Dauer von Verzug fest, der erste Schritt, um die Wirkung auf den Bauzeitenplan zu zeigen. Zusammen mit den Aufmaßblättern verkürzt er Streit um die [Abschlagsrechnung](/de/posts/what-is-a-progress-payment-hakedis).
+Der Tagesbericht ist für sich kein Zahlungsdokument, stützt aber viele andere. Er zeigt, an welchem Tag, auf welche Anweisung und mit wie vielen Personen ein Nachtrag ausgeführt wurde; der Ablauf steht unter [Nachträge und neue Einheitspreise](/de/posts/variations-and-new-unit-rates). Er hält Ursache und Dauer von Verzug fest, der erste Schritt, um die Wirkung auf den Bauzeitenplan zu zeigen. Zusammen mit den Aufmaßblättern verkürzt er Streit um die [Abschlagsrechnung](/de/posts/what-is-a-progress-payment-hakedis). Mit guten Berichten ist der Streit kurz: Ordner auf, Seite gefunden, alle gehen wieder an die Arbeit.
 
 ## Papier oder digital?
 

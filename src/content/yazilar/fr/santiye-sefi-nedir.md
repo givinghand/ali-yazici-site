@@ -4,12 +4,12 @@ seo: "Que fait un conducteur de travaux ?"
 description: "Le travail quotidien et les documents d’un conducteur de travaux ; les obligations légales en Turquie sont traitées à part."
 answer: "Le conducteur de travaux est le responsable technique qui mène le travail sur le chantier selon les plans, le contrat et le planning : il répartit les tâches du jour, coordonne les équipes, contrôle le travail et note l’avancement. En Turquie, celui que nomme le permis de construire a aussi des obligations légales fixées par la réglementation ; un intitulé de poste dans l’entreprise ne prouve pas cette désignation."
 date: 2026-06-29
-updated: 2026-12-22
+updated: 2026-12-26
 category: Kariyer
 tags: [conduite de travaux, métier, sous-traitants, planning, bases]
 ---
 
-Un jour de coulage, le **conducteur de travaux** (en turc, *şantiye şefi*) vérifie que plans, équipes et contrôles sont prêts. Chaque matin, la première tâche est de voir quel travail peut commencer. Le partage des tâches varie selon l’entreprise ; les obligations légales sont traitées à part.
+Un jour de coulage, le **conducteur de travaux** (en turc, *şantiye şefi*) vérifie que plans, équipes et contrôles sont prêts. Chaque matin, la première tâche est de voir quel travail peut commencer. Le partage des tâches varie selon l’entreprise ; les obligations légales sont traitées à part. Le chef d’orchestre ne joue d’aucun instrument, mais si le violoniste est en retard, toute la salle le regarde. Diriger un chantier, c’est un peu cela.
 
 Je décris le travail quotidien à travers un jour de coulage ; le plan heure par heure est au milieu de la page.
 
@@ -33,6 +33,8 @@ Les titres varient d’une entreprise à l’autre, mais les responsabilités se
 Quand je travaillais en Nouvelle-Zélande, l’essentiel de ce que je faisais avec le titre de site manager était la même chose que la conduite de travaux en Turquie.
 
 ## 8 missions principales
+
+Aucun des 8 points ci-dessous n’est difficile en soi. Le difficile, c’est quand les 8 frappent à la porte le même matin.
 
 <nav class="dz" aria-label="8 missions"><a href="#duty-1">1. Planification</a><a href="#duty-2">2. Sous-traitants et équipes</a><a href="#duty-3">3. Qualité</a><a href="#duty-4">4. Matériaux et matériel</a><a href="#duty-5">5. Documents</a><a href="#duty-6">6. Relevés et rapports</a><a href="#duty-7">7. Bureau technique</a><a href="#duty-8">8. Client et contrôle</a></nav>
 
@@ -79,6 +81,8 @@ Exemple d’un chantier de logements ; heures et ordre varient :
 - **En fin de journée :** rédiger le rapport journalier et lister les tâches critiques du lendemain.
 - **Chaque semaine :** réunion de coordination, mise à jour du planning et planning détaillé des 2 à 3 semaines à venir.
 
+Le chef qui pense au lendemain en écrivant le rapport du soir commence la matinée en menant 1 à 0.
+
 ### Plan d’un jour de coulage
 
 | Heure | Tâche | Résultat |
@@ -112,7 +116,7 @@ Exemple d’un chantier de logements ; heures et ordre varient :
 
 ## Parcours
 
-Un parcours type : **ingénieur de chantier → responsable de bloc ou de lot → conducteur de travaux → directeur de projet.** Celui qui a passé quelques années au bureau technique lit mieux le coût des décisions ; travailler des 2 côtés est donc utile.
+Un parcours type : **ingénieur de chantier → responsable de bloc ou de lot → conducteur de travaux → directeur de projet.** Celui qui a passé quelques années au bureau technique lit mieux le coût des décisions ; travailler des 2 côtés est donc utile. Un directeur de restaurant qui n’a jamais travaillé en cuisine comprend mal pourquoi les plats coûtent si cher ; l’inverse est vrai aussi.
 
 ## Contrôle quotidien
 

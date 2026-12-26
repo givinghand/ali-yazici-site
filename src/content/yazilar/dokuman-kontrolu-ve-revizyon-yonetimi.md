@@ -4,22 +4,22 @@ seo: "Doküman kontrolü ve revizyon yönetimi"
 description: "Bir paftanın 3 kopyasını geri çekme örneğiyle RFI yanıtlarını, revizyonları ve dağıtım listesini takip edin."
 answer: "Yeni revizyon yayımlandığında 2 iş birlikte yapılır: yeni pafta dağıtım listesindekilere teslim edilir, eski kopyalar tek tek geri alınıp geçersiz olarak işaretlenir. Kayıt listesinde yanıt tarihi, dağıtım ve geri çekme ayrı sütunlarda izlenir. Numaralandırma düzeni, revizyon ve durum kodları proje başında yazılır."
 date: 2026-09-04
-updated: 2026-12-22
+updated: 2026-12-26
 category: Dijital inşaat
 tags: [doküman-kontrol, revizyon, RFI, teknik-ofis, kalite]
 ---
 
 A revizyonunun 3 kopyasını sahaya dağıttınız. İkisi geri geldi, üçüncüsü kalıp ekibinde. B revizyonu onaylanmış olsa da eski çizim hâlâ kullanılabilir. Kayıtta yanıt tarihini, dağıtımı ve geri çekmeyi ayrı izleyin.
 
-Geçerliliğini yitirmiş bir paftayla çalışan ekip eski detayı uygularsa imalatı söküp yeniden yapmak gerekebilir. Aynı risk tabletteki eski dosyada da vardır.
+Geçerliliğini yitirmiş bir paftayla çalışan ekip eski detayı uygularsa imalatı söküp yeniden yapmak gerekebilir. Aynı risk tabletteki eski dosyada da vardır. Taşındığınız evin eski adresini kapıdan sökmezseniz postacı oraya gitmeye devam eder. Suç postacıda değildir.
 
 ## 1. Numaralandırma düzeni
 
-Her dokümanın numarası; proje, disiplin, doküman tipi, bölge ve sıra numarasını içermeli. Örneğin *PRJ-STR-DWG-B1-0102*. Numaralandırma, proje başında yazılı bir prosedürle belirlenmeli ve tüm tasarımcılar ile taşeronlar aynı düzeni kullanmalı.
+Her dokümanın numarası; proje, disiplin, doküman tipi, bölge ve sıra numarasını içermeli. Örneğin *PRJ-STR-DWG-B1-0102*. Numaralandırma, proje başında yazılı bir prosedürle belirlenmeli ve tüm tasarımcılar ile taşeronlar aynı düzeni kullanmalı. Dosya adı “son_son_gerçek_son” diye biten bir klasörü herkes görmüştür. Numara düzeni o klasörün panzehiridir.
 
 ## 2. Revizyon ve durum kodları
 
-Revizyon numarası (A, B, C ya da 00, 01, 02) ile dokümanın **durumu** ayrı şeylerdir. "Bilgi için", "onay için", "uygulamaya esas" gibi durum kodları açık olmalı. Sahaya yalnızca *uygulamaya esas* paftalar gitmeli.
+Revizyon numarası (A, B, C ya da 00, 01, 02) ile dokümanın **durumu** ayrı şeylerdir. "Bilgi için", "onay için", "uygulamaya esas" gibi durum kodları açık olmalı. Sahaya yalnızca *uygulamaya esas* paftalar gitmeli. Revizyon ekmeğin hangi fırından çıktığını, durum ise yenip yenmeyeceğini söyler. Taze ama henüz pişmemiş ekmeği sofraya koymazsınız.
 
 ## 3. Doküman kayıt listesi
 
@@ -35,7 +35,7 @@ Revizyon bulutları ve revizyon tablosundaki kısa açıklama, değişikliğin n
 
 ## 6. RFI ve teknik sorgular
 
-Sahadan gelen sorular (RFI) numaralı, tarihli ve cevap süresi belirli şekilde kaydedilmeli. Cevap bir proje değişikliği gerektiriyorsa, revizyon sürecine bağlanmalı. Yanıtsız kalan RFI'ların listesi, haftalık toplantının sabit gündem maddesi olmalıdır.
+Sahadan gelen sorular (RFI) numaralı, tarihli ve cevap süresi belirli şekilde kaydedilmeli. Cevap bir proje değişikliği gerektiriyorsa, revizyon sürecine bağlanmalı. Yanıtsız kalan RFI'ların listesi, haftalık toplantının sabit gündem maddesi olmalıdır. “Usta sana sorduk ya” cümlesinin belgesi yoktur; numaralı bir RFI’ın vardır.
 
 ### A'dan B'ye bir pafta
 
@@ -89,4 +89,3 @@ Dağıtım ve geri çekme kayıtlarına bağlıdır. Güncel pafta zamanında da
 Sahadaki günlük kayıtların düzeni için [günlük şantiye raporu](/yazilar/gunluk-santiye-raporu-nasil-yazilir) yazısına bakabilirsiniz.
 
 **[RFI ve doküman kayıt listesini indir (.xlsx)](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx)** · [Tüm şablonlar](/sablonlar)
-

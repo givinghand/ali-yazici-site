@@ -214,7 +214,6 @@
   "Live central-bank rates.": "Live-Zentralbankkurse.",
   "Live data": "Live-Daten",
   "Location": "Standort",
-  "M EUR": " Mio. EUR",
   "Measurement method": "Messmethode",
   "Memberships": "Mitgliedschaften",
   "Memberships and Volunteering": "Mitgliedschaften und Ehrenamt",
@@ -4106,7 +4105,10 @@
   "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "Erdbebenaufwand ∝ e^(−Exponent × (Abstand − 2)): jede Stütze 1,73, jede 2. 1 (Referenzprojekt), jede 3. 0,58, jede 5. 0,19. Mit wachsendem Abstand fällt er überproportional.",
   "Gap between back-to-back racks": "Abstand zwischen Regalen Rücken an Rücken",
   "Counted once for each pair in the middle": "Einmal je Paar in der Mitte gezählt",
-  "Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.": "Mit dem Referenzprojekt geöffnet. Ändern Sie die Werte, um Ihr eigenes Projekt zu kalkulieren; der Radierer leert alle Eingaben."
+  "Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.": "Mit dem Referenzprojekt geöffnet. Ändern Sie die Werte, um Ihr eigenes Projekt zu kalkulieren; der Radierer leert alle Eingaben.",
+  "M+ EUR": " Mio. EUR+",
+  "Client": "Auftraggeber",
+  "Parent company": "Muttergesellschaft"
  },
  "cv": {
   "title": [
@@ -4138,8 +4140,8 @@
    "Bauingenieur mit Erfahrung in Bauleitung und Projektsteuerung in der Türkei, in Katar und in Neuseeland seit 2021."
   ],
   "summary": [
-   "3eb40a64",
-   "Bauingenieur, Absolvent der Technischen Universität Istanbul (İTÜ). Seit 2021 in Bauleitung, Qualitätskontrolle, Terminplanung, Abrechnung und Ausschreibung in der Türkei, in Katar und in Neuseeland tätig, in Projekten mit einem Gesamtwert von über 2 Mrd. EUR. Prüft Mengen auf der Baustelle und vergleicht sie mit Abrechnungs- und Kostenunterlagen. Derzeit Bauleiter Betrieb bei ÜÇGE DRS; Masterstudium (M.S.) Construction Management an der University of Maryland. LEED Green Associate."
+   "f392dada",
+   "Bauingenieur, Absolvent der Technischen Universität Istanbul (İTÜ). Seit 2021 in Bauleitung, Qualitätskontrolle, Terminplanung, Abrechnung und Ausschreibung in der Türkei, in Katar und in Neuseeland tätig, in Projekten mit einem Gesamtwert von über 2,8 Mrd. EUR. Prüft Mengen auf der Baustelle und vergleicht sie mit Abrechnungs- und Kostenunterlagen. Derzeit Bauleiter Betrieb bei ÜÇGE DRS; Masterstudium (M.S.) Construction Management an der University of Maryland. LEED Green Associate."
   ],
   "metrics.0.label": [
    "baba4286",
@@ -4158,8 +4160,8 @@
    "Gesamtwert der Projekte"
   ],
   "metrics.1.note": [
-   "1bf82cd5",
-   "Projekte mit öffentlich bekanntem Investitions-, Bau- oder Vertragswert"
+   "4ba361de",
+   "Budget-, Investitions-, Vertrags- und geschätzte Bauwerte von sechs Projekten. Ausschreibungen nicht enthalten"
   ],
   "metrics.2.label": [
    "4bb23272",
@@ -4178,16 +4180,16 @@
    "Budget- und Kostenkontrolle"
   ],
   "highlights.0.text": [
-   "5b04e5e1",
-   "Die Einsparungen in sieben Projekten betragen zusammen über 9,8 Mio. EUR, aus Value-Engineering-Vorschlägen, Mengen- und Abrechnungsprüfungen und Kollisionsprüfungen vor der Ausführung."
+   "7ee4d47c",
+   "Die Einsparungen in sieben Tätigkeiten betragen zusammen über 9,8 Mio. EUR, aus Value-Engineering-Vorschlägen, Mengen- und Abrechnungsprüfungen und Kollisionsprüfungen vor der Ausführung."
   ],
   "highlights.1.title": [
    "a90fb390",
    "Projektgröße"
   ],
   "highlights.1.text": [
-   "f86eb512",
-   "Aufgaben in Projekten mit einem Gesamtwert von über 2 Mrd. EUR, darunter Al Khor Expressway (1,95 Mrd. EUR), Folkart Mona Mavişehir (374 Mio. EUR), Tual Adalar und das automatische Lager Abdi İbrahim ULMP."
+   "4aa44970",
+   "Aufgaben in Projekten mit einem Gesamtwert von über 2,8 Mrd. EUR, darunter Al Khor Expressway (1,95 Mrd. EUR), Folkart Mona Mavişehir (374 Mio. EUR), Tual Adalar und das automatische Lager Abdi İbrahim ULMP."
   ],
   "highlights.2.title": [
    "379498ff",
@@ -4478,8 +4480,8 @@
    "Beach and Cavalli Apartments — East Coast Bays, Auckland"
   ],
   "experience.3.kpis.0.1": [
-   "57040b6b",
-   "Projektkosten"
+   "e4a5e2a7",
+   "geschätzte Baukosten"
   ],
   "experience.3.kpis.1.1": [
    "2ce006e7",
@@ -4714,8 +4716,8 @@
    "Istanbul Finance Center — Zentrale der Ziraat Bank"
   ],
   "experience.6.kpis.0.1": [
-   "2c03d679",
-   "Baukosten"
+   "e4a5e2a7",
+   "geschätzte Baukosten"
   ],
   "experience.6.kpis.1.1": [
    "2ce006e7",

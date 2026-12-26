@@ -214,7 +214,6 @@
   "Live central-bank rates.": "Taux de la banque centrale en direct.",
   "Live data": "Données en direct",
   "Location": "Localisation",
-  "M EUR": " M EUR",
   "Measurement method": "Méthode de mesure",
   "Memberships": "Adhésions",
   "Memberships and Volunteering": "Adhésions et bénévolat",
@@ -4106,7 +4105,10 @@
   "Seismic effort ∝ e^(−exponent × (spacing − 2)): every column 1.73, every 2nd column 1 (reference project), every 3rd column 0.58, every 5th column 0.19. It falls more than proportionally as the spacing widens.": "Effort sismique ∝ e^(−exposant × (espacement − 2)) : chaque poteau 1,73, 1 sur 2 1 (projet de référence), 1 sur 3 0,58, 1 sur 5 0,19. Il baisse plus que proportionnellement quand l’espacement s’élargit.",
   "Gap between back-to-back racks": "Espace entre rayonnages dos à dos",
   "Counted once for each pair in the middle": "Compté une fois par paire centrale",
-  "Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.": "Ouvert avec le projet de référence. Modifiez les valeurs pour chiffrer votre propre projet ; la gomme efface toutes les saisies."
+  "Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.": "Ouvert avec le projet de référence. Modifiez les valeurs pour chiffrer votre propre projet ; la gomme efface toutes les saisies.",
+  "M+ EUR": " M EUR+",
+  "Client": "Maître d’ouvrage",
+  "Parent company": "Société mère"
  },
  "cv": {
   "title": [
@@ -4138,8 +4140,8 @@
    "Ingénieur en génie civil, expérience de la conduite de travaux et du contrôle de projet en Turquie, au Qatar et en Nouvelle-Zélande depuis 2021."
   ],
   "summary": [
-   "3eb40a64",
-   "Ingénieur en génie civil, diplômé de l’Université technique d’Istanbul (İTÜ). Depuis 2021, travaille en conduite de travaux, contrôle qualité, planification, situations de travaux et appels d’offres en Turquie, au Qatar et en Nouvelle-Zélande, sur des projets d’une valeur cumulée de plus de 2 milliards d’euros. Vérifie les quantités sur le chantier et les compare aux dossiers de paiement et de coûts. Actuellement responsable des opérations de chantier chez ÜÇGE DRS ; prépare un M.S. en Construction Management à l’University of Maryland. LEED Green Associate."
+   "f392dada",
+   "Ingénieur en génie civil, diplômé de l’Université technique d’Istanbul (İTÜ). Depuis 2021, travaille en conduite de travaux, contrôle qualité, planification, situations de travaux et appels d’offres en Turquie, au Qatar et en Nouvelle-Zélande, sur des projets d’une valeur cumulée de plus de 2,8 milliards d’euros. Vérifie les quantités sur le chantier et les compare aux dossiers de paiement et de coûts. Actuellement responsable des opérations de chantier chez ÜÇGE DRS ; prépare un M.S. en Construction Management à l’University of Maryland. LEED Green Associate."
   ],
   "metrics.0.label": [
    "baba4286",
@@ -4158,8 +4160,8 @@
    "Valeur cumulée des projets"
   ],
   "metrics.1.note": [
-   "1bf82cd5",
-   "Projets dont l’investissement, le coût ou le contrat est public"
+   "4ba361de",
+   "Budgets, investissements, contrats et coûts de construction estimés de six projets, hors appels d’offres"
   ],
   "metrics.2.label": [
    "4bb23272",
@@ -4178,16 +4180,16 @@
    "Maîtrise du budget et des coûts"
   ],
   "highlights.0.text": [
-   "5b04e5e1",
-   "Les économies sur sept projets dépassent 9,8 millions d’euros au total : propositions d’ingénierie de la valeur, contrôles des quantités et des paiements, recherche des conflits avant l’exécution."
+   "7ee4d47c",
+   "Les économies sur sept missions dépassent 9,8 millions d’euros au total : propositions d’ingénierie de la valeur, contrôles des quantités et des paiements, recherche des conflits avant l’exécution."
   ],
   "highlights.1.title": [
    "a90fb390",
    "Envergure des projets"
   ],
   "highlights.1.text": [
-   "f86eb512",
-   "Fonctions sur des projets d’une valeur totale supérieure à 2 milliards d’euros, dont l’Al Khor Expressway (1,95 milliard), Folkart Mona Mavişehir (374 millions), Tual Adalar et l’entrepôt automatisé Abdi İbrahim ULMP."
+   "4aa44970",
+   "Fonctions sur des projets d’une valeur totale supérieure à 2,8 milliards d’euros, dont l’Al Khor Expressway (1,95 milliard), Folkart Mona Mavişehir (374 millions), Tual Adalar et l’entrepôt automatisé Abdi İbrahim ULMP."
   ],
   "highlights.2.title": [
    "379498ff",
@@ -4478,8 +4480,8 @@
    "Beach and Cavalli Apartments — East Coast Bays, Auckland"
   ],
   "experience.3.kpis.0.1": [
-   "57040b6b",
-   "coût du projet"
+   "e4a5e2a7",
+   "coût de construction estimé"
   ],
   "experience.3.kpis.1.1": [
    "2ce006e7",
@@ -4714,8 +4716,8 @@
    "Istanbul Finance Center — tours du siège de Ziraat Bank"
   ],
   "experience.6.kpis.0.1": [
-   "2c03d679",
-   "coût de construction"
+   "e4a5e2a7",
+   "coût de construction estimé"
   ],
   "experience.6.kpis.1.1": [
    "2ce006e7",

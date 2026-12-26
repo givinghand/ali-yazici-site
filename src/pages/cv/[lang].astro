@@ -1,7 +1,9 @@
 ---
 // ATS uyumlu tek tip özgeçmiş. `npm run cv` bunu PDF'e çevirir (public/cv/*.pdf).
-// Kurallar: tek sütun, standart başlıklar, gerçek metin, görsel/ikon/tablo yok, ligatür yok.
-import { cv, EMAIL, LINKEDIN, PUBLIC_SITE, slugify } from '../../data/site';
+// Kurallar: tek sütun, standart başlıklar, gerçek metin, ikon/tablo yok, ligatür yok. Firma ve işveren logoları
+// yalnız süs olarak satırın sağında durur; adları her zaman metin olarak da yazılır.
+import { cv, clientOf, EMAIL, LINKEDIN, PUBLIC_SITE, slugify } from '../../data/site';
+import { firmLogo, logoWidth } from '../../data/logos';
 import { yaziListe } from '../../lib/yazi';
 import { tools, toolText } from '../../data/tools';
 import { LANGS, loc as locL, tt, langInfo, href, projRoot, locale, type Lang } from '../../i18n';
@@ -30,6 +32,8 @@ const toolsUrl = `${siteUrl}${href('/araclar', lang)}`, postsUrl = `${siteUrl}${
 // PDF bilgileri ve alt bilgi (make-pdf.mjs okur)
 const kws = [...new Set([...t.skills.flatMap((g: any) => g.items), ...t.experience.flatMap((e: any) => e.tags)])];
 const pdfMeta = { title: `${cv.name} — ${t.title} — ${T('Özgeçmiş', 'Resume')}`, subject: t.tagline, keywords: kws.join(', '), lang: info.locale, resume: T('Özgeçmiş', 'Resume'), updated: T('Güncelleme', 'Updated') };
+// Deneyim satırındaki logolar: önce firma, sonra işveren (px, ekran 96 dpi)
+const marks = (e: any) => [slugify(e.org), clientOf(e, lang)?.slug].map((s) => s && firmLogo(s)).filter(Boolean).map((l: any) => ({ src: l.src, w: logoWidth(l.r, 58 * 14, 80, 18), r: l.r }));
 const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` (${T('devam ediyor', 'in progress')})` : ''}`;
 ---
 <!DOCTYPE html>
@@ -63,6 +67,9 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` 
   .jh span { white-space: nowrap }
   .jh span, .sub { font-size: 9.4pt; color: #333 }
   .sub { margin-bottom: .6mm }
+  .org { display: flex; justify-content: space-between; align-items: center; gap: 4mm }
+  .lgs { display: flex; align-items: center; gap: 3.5mm; height: 5mm; padding-inline-end: .3mm }
+  .lgs img { display: block; height: auto; overflow: visible }
   .kw { font-size: 9pt; color: #333; margin-top: .6mm }
   .line { margin: .8mm 0 }
   .line b { font-weight: bold }
@@ -101,7 +108,7 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` 
   {t.experience.map((e: any) => (
     <div class="job">
       <div class="jh"><h3>{e.role}</h3><span>{md(e.start)} – {md(e.end)}</span></div>
-      <p class="sub"><b><a href={caseUrl(e.org)}>{e.org}</a></b> | {e.place}</p>
+      <div class="org"><p class="sub"><b><a href={caseUrl(e.org)}>{e.org}</a></b> | {e.place}{clientOf(e, lang) && <> | {clientOf(e, lang)!.label}: <b>{clientOf(e, lang)!.name}</b></>}</p><span class="lgs" aria-hidden="true">{marks(e).map((m) => <img src={m.src} alt="" style={`width:${m.w}px;aspect-ratio:${m.r.toFixed(3)}`} />)}</span></div>
       <ul>{bullets(e.text).map((b) => <li>{b}</li>)}</ul>
       <p class="kw"><b>{L.kw}:</b> {e.tags.join(', ')}</p>
     </div>

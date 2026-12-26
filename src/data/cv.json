@@ -24,7 +24,7 @@
       "Kalite Kontrol"
     ],
     "tagline": "2021'den bu yana Türkiye, Katar ve Yeni Zelanda'da saha yönetimi, kalite kontrol ve hakediş işlerinde çalışan inşaat mühendisi.",
-    "summary": "İTÜ mezunu inşaat mühendisi. 2021'den bu yana Türkiye, Katar ve Yeni Zelanda'da saha yönetimi, kalite kontrol, planlama, hakediş ve ihale süreçlerinde görev aldı; çalıştığı projelerin toplam büyüklüğü 2 milyar euronun üzerinde. İmalat miktarlarını sahada kontrol edip hakediş ve maliyet kayıtlarıyla karşılaştırıyor. Şu anda ÜÇGE DRS'te saha operasyonları süpervizörü; University of Maryland'de inşaat yönetimi yüksek lisansına devam ediyor. LEED Green Associate.",
+    "summary": "İTÜ mezunu inşaat mühendisi. 2021'den bu yana Türkiye, Katar ve Yeni Zelanda'da saha yönetimi, kalite kontrol, planlama, hakediş ve ihale süreçlerinde görev aldı; çalıştığı projelerin toplam büyüklüğü 2,8 milyar euronun üzerinde. İmalat miktarlarını sahada kontrol edip hakediş ve maliyet kayıtlarıyla karşılaştırıyor. Şu anda ÜÇGE DRS'te saha operasyonları süpervizörü; University of Maryland'de inşaat yönetimi yüksek lisansına devam ediyor. LEED Green Associate.",
     "metrics": [
       {
         "value": 6,
@@ -36,7 +36,7 @@
         "value": 1,
         "suffix": "B+ EUR",
         "label": "Çalışılan projelerin büyüklüğü",
-        "note": "Yatırım, yapım ve sözleşme bedelleri kamuya açık projelerin toplamı",
+        "note": "Altı projenin bütçe, yatırım, sözleşme ve tahmini yapım bedelleri toplamı. Teklif verilen ihaleler hariç",
         "auto": "budget"
       },
       {
@@ -56,11 +56,11 @@
     "highlights": [
       {
         "title": "Bütçe ve maliyet kontrolü",
-        "text": "Yedi projede toplam 9,8M+ EUR tasarruf. Değer mühendisliği önerileri, metraj–hakediş kontrolü ve imalat öncesi çakışma incelemesiyle."
+        "text": "Yedi görevde toplam 9,8M+ EUR tasarruf. Değer mühendisliği önerileri, metraj–hakediş kontrolü ve imalat öncesi çakışma incelemesiyle."
       },
       {
         "title": "Proje ölçeği",
-        "text": "Al Khor Otoyolu (1,95 milyar EUR), Folkart Mona Mavişehir (374 milyon EUR), Tual Adalar ve Abdi İbrahim ULMP otomatik deposu dahil, toplam büyüklüğü 2 milyar euroyu aşan projelerde görev."
+        "text": "Al Khor Otoyolu (1,95 milyar EUR), Folkart Mona Mavişehir (374 milyon EUR), Tual Adalar ve Abdi İbrahim ULMP otomatik deposu dahil, toplam büyüklüğü 2,8 milyar euroyu aşan projelerde görev."
       },
       {
         "title": "Teklif ve ihale",
@@ -74,6 +74,10 @@
     "experience": [
       {
         "org": "ÜÇGE DRS",
+        "client": {
+          "name": "Abdi İbrahim",
+          "rel": "client"
+        },
         "place": "İstanbul, Türkiye",
         "role": "Saha Operasyonları Süpervizörü",
         "start": "2026-05",
@@ -204,6 +208,10 @@
       },
       {
         "org": "Folkart",
+        "client": {
+          "name": "Saya Holding",
+          "rel": "parent"
+        },
         "place": "İzmir, Türkiye",
         "role": "Kaba İnşaat Şefi",
         "start": "2025-04",
@@ -305,8 +313,8 @@
         "desc": "Auckland’da iki konut binasının imalatlarını belediye denetimleri, model kontrolleri ve malzeme siparişleriyle nasıl eşleştirdim?",
         "kpis": [
           [
-            "40M EUR",
-            "proje maliyeti"
+            "19M EUR",
+            "tahmini yapım maliyeti"
           ],
           [
             "157",
@@ -331,7 +339,7 @@
         ],
         "team": 157,
         "sources": [],
-        "budget_eur": null,
+        "budget_eur": 19000000,
         "budget_note": null,
         "case": {
           "challenge": "Beach and Cavalli Apartments'ta imalatlar Yeni Zelanda yapı yönetmeliğine (NZBC) ve belediye denetimlerine bağlı ilerliyordu. İki binanın bodrumu kısmen ortaktı. Yerel ve yabancı ekiplerin aynı alana aynı gün girmesi bekleme, yanlış miktar ise fazla malzeme demekti.",
@@ -343,6 +351,10 @@
       },
       {
         "org": "Dağ Holding",
+        "client": {
+          "name": "Emlak Konut GYO",
+          "rel": "client"
+        },
         "place": "İstanbul, Türkiye",
         "role": "Planlama ve Hakediş Mühendisi",
         "start": "2023-04",
@@ -419,6 +431,10 @@
       },
       {
         "org": "Tekfen Construction",
+        "client": {
+          "name": "Ashghal",
+          "rel": "client"
+        },
         "place": "Doha, Katar",
         "role": "Saha Mühendisi",
         "start": "2022-05",
@@ -488,6 +504,10 @@
       },
       {
         "org": "Kalyon İnşaat",
+        "client": {
+          "name": "Ziraat Bankası",
+          "rel": "client"
+        },
         "place": "İstanbul, Türkiye",
         "role": "Kalite Kontrol Mühendisi",
         "start": "2021-07",
@@ -514,8 +534,8 @@
         "desc": "İstanbul Finans Merkezi’ndeki iki kulede kalıp, donatı, malzeme onayı ve laboratuvar sonuçlarını nasıl takip ettik?",
         "kpis": [
           [
-            "650M EUR",
-            "yapım maliyeti"
+            "374M EUR",
+            "tahmini yapım maliyeti"
           ],
           [
             "18",
@@ -549,7 +569,7 @@
             "https://www.turnerconstruction.com/insights/turner-begins-construction-on-istanbul-s-ziraat-bank-headquarters"
           ]
         ],
-        "budget_eur": null,
+        "budget_eur": 374000000,
         "budget_note": null,
         "case": {
           "challenge": "İstanbul Finans Merkezi'ndeki Ziraat Bankası Genel Müdürlük Kuleleri, toplam 430.986 m² inşaat alanı ve 46 ile 40 katlı iki kulesiyle LEED Platinum hedefli bir proje. Kaba ve ince imalatlar 100'ü aşkın saha çalışanıyla aynı anda yürüyordu. Onaysız bir döküm ya da cephedeki bir ölçü hatası yüksek maliyetli söküm ve düzeltme işlerine dönüşebilirdi.",
@@ -924,7 +944,7 @@
       "Quality Control"
     ],
     "tagline": "Civil engineer with site management and project controls experience in Türkiye, Qatar and New Zealand since 2021.",
-    "summary": "Civil engineer, İTÜ graduate. Since 2021 has worked in site management, quality control, planning, progress payments and tendering in Türkiye, Qatar and New Zealand, on projects with a combined value of more than EUR 2 billion. Checks quantities on site and compares them with payment and cost records. Currently Site Operations Supervisor at ÜÇGE DRS; studying for an M.S. in Construction Management at the University of Maryland. LEED Green Associate.",
+    "summary": "Civil engineer, İTÜ graduate. Since 2021 has worked in site management, quality control, planning, progress payments and tendering in Türkiye, Qatar and New Zealand, on projects with a combined value of more than EUR 2.8 billion. Checks quantities on site and compares them with payment and cost records. Currently Site Operations Supervisor at ÜÇGE DRS; studying for an M.S. in Construction Management at the University of Maryland. LEED Green Associate.",
     "metrics": [
       {
         "value": 6,
@@ -936,7 +956,7 @@
         "value": 1,
         "suffix": "B+ EUR",
         "label": "Combined project value",
-        "note": "Projects with a public investment, construction or contract value",
+        "note": "Budget, investment, contract and estimated construction values of six projects. Tenders bid for are not included",
         "auto": "budget"
       },
       {
@@ -956,11 +976,11 @@
     "highlights": [
       {
         "title": "Budget and cost control",
-        "text": "Total savings of EUR 9.8M+ across seven projects, from value engineering proposals, quantity and payment checks, and clash reviews before construction."
+        "text": "Total savings of EUR 9.8M+ across seven roles, from value engineering proposals, quantity and payment checks, and clash reviews before construction."
       },
       {
         "title": "Project scale",
-        "text": "Roles on projects worth more than EUR 2 billion in total, including the Al Khor Expressway (EUR 1.95B), Folkart Mona Mavişehir (EUR 374M), Tual Adalar and the Abdi İbrahim ULMP automated warehouse."
+        "text": "Roles on projects worth more than EUR 2.8 billion in total, including the Al Khor Expressway (EUR 1.95B), Folkart Mona Mavişehir (EUR 374M), Tual Adalar and the Abdi İbrahim ULMP automated warehouse."
       },
       {
         "title": "Bids and tenders",
@@ -974,6 +994,10 @@
     "experience": [
       {
         "org": "ÜÇGE DRS",
+        "client": {
+          "name": "Abdi İbrahim",
+          "rel": "client"
+        },
         "place": "İstanbul, Türkiye",
         "role": "Site Operations Supervisor",
         "start": "2026-05",
@@ -1104,6 +1128,10 @@
       },
       {
         "org": "Folkart",
+        "client": {
+          "name": "Saya Holding",
+          "rel": "parent"
+        },
         "place": "İzmir, Türkiye",
         "role": "Structural Works Manager",
         "start": "2025-04",
@@ -1205,8 +1233,8 @@
         "desc": "How works on two Auckland apartment buildings were matched to council inspections, model checks and material orders.",
         "kpis": [
           [
-            "EUR 40M",
-            "project cost"
+            "EUR 19M",
+            "estimated construction cost"
           ],
           [
             "157",
@@ -1231,7 +1259,7 @@
         ],
         "team": 157,
         "sources": [],
-        "budget_eur": null,
+        "budget_eur": 19000000,
         "budget_note": null,
         "case": {
           "challenge": "At Beach and Cavalli Apartments, works progressed subject to the New Zealand Building Code (NZBC) and council inspections. The two buildings shared part of a basement. Crews entering the same area on the same day meant waiting, and a wrong quantity meant surplus material.",
@@ -1243,6 +1271,10 @@
       },
       {
         "org": "Dağ Holding",
+        "client": {
+          "name": "Emlak Konut GYO",
+          "rel": "client"
+        },
         "place": "Istanbul, Türkiye",
         "role": "Planning & Progress Payment Engineer",
         "start": "2023-04",
@@ -1319,6 +1351,10 @@
       },
       {
         "org": "Tekfen Construction",
+        "client": {
+          "name": "Ashghal",
+          "rel": "client"
+        },
         "place": "Doha, Qatar",
         "role": "Site Engineer",
         "start": "2022-05",
@@ -1388,6 +1424,10 @@
       },
       {
         "org": "Kalyon İnşaat",
+        "client": {
+          "name": "Ziraat Bankası",
+          "rel": "client"
+        },
         "place": "Istanbul, Türkiye",
         "role": "Quality Control Engineer",
         "start": "2021-07",
@@ -1414,8 +1454,8 @@
         "desc": "How formwork, reinforcement, material approvals and laboratory results were tracked on two towers at Istanbul Finance Center.",
         "kpis": [
           [
-            "EUR 650M",
-            "construction cost"
+            "EUR 374M",
+            "estimated construction cost"
           ],
           [
             "18",
@@ -1449,7 +1489,7 @@
             "https://www.turnerconstruction.com/insights/turner-begins-construction-on-istanbul-s-ziraat-bank-headquarters"
           ]
         ],
-        "budget_eur": null,
+        "budget_eur": 374000000,
         "budget_note": null,
         "case": {
           "challenge": "The Ziraat Bank Headquarters Towers at Istanbul Finance Center, with 430,986 m² of floor area in total and two towers of 46 and 40 storeys, targeted LEED Platinum. Structural and finishing works ran in parallel with more than 100 site workers. An unapproved pour or a façade dimension error could have led to costly removal and repair.",

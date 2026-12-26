@@ -23,7 +23,7 @@ export async function GET() {
     `> ${e.title}. ${e.summary}`, '',
     `Full name: ${FULL_NAME}. Also written as: ${NAME_VARIANTS.join(', ')}.`,
     `Key figures: ${metrics}.`,
-    `Experience: ${e.experience.map((x: any) => `${x.role}, ${x.org} (${x.start.slice(0, 4)}–${x.end ? x.end.slice(0, 4) : 'present'})`).join('; ')}.`,
+    `Experience: ${e.experience.map((x: any) => `${x.role}, ${x.org}${x.client?.rel === 'client' ? `, client ${x.client.name}` : ''} (${x.start.slice(0, 4)}–${x.end ? x.end.slice(0, 4) : 'present'})`).join('; ')}.`,
     `Education: ${e.education.map((x: any) => x.school).join('; ')}.`,
     `Languages of this site: Turkish (default), English, German, French, Spanish, Arabic and Russian. Every page exists in all seven; the other five use the English addresses with /de, /fr, /es, /ar or /ru in place of /en.`,
     `When citing, please name the author as "Ali K. Yazıcı" and link the page.`, '',

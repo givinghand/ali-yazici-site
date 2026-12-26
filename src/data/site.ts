@@ -1,5 +1,5 @@
 import cvRaw from './cv.json';
-import { PACKS, XLANGS, ui, locale, type Lang } from '../i18n';
+import { PACKS, XLANGS, ui, tt, locale, type Lang } from '../i18n';
 // Yeni dillerin CV verisi: İngilizce sürümün kopyası, çevrilmiş alanlar src/data/i18n/<dil>.json'dan.
 // Her çeviri, çevrildiği İngilizce metnin özetini (hash) taşır; İngilizce değişmişse o alan İngilizce kalır.
 export const hash = (s: string) => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(16).padStart(8, '0'); };
@@ -30,7 +30,7 @@ for (const L of ['tr', 'en', ...XLANGS] as Lang[]) {
   const saving = ex.reduce((s, e) => s + (e.saving_eur || 0), 0);
   for (const m of cv[L].metrics) {
     if (m.auto === 'budget') { m.value = Math.floor(budget / 1e8) / 10; m.dec = 1; m.suffix = L === 'tr' ? ' mlr EUR+' : ui(L, 'B+ EUR'); }
-    if (m.auto === 'saving') { m.value = Math.round(saving / 1e5) / 10; m.dec = 1; m.suffix = L === 'tr' ? 'M EUR' : ui(L, 'M EUR'); }
+    if (m.auto === 'saving') { m.value = Math.round(saving / 1e5) / 10; m.dec = 1; m.suffix = L === 'tr' ? 'M+ EUR' : ui(L, 'M+ EUR'); }
     if (m.auto === 'team') { m.value = team; m.suffix = '+'; }
   }
 }
@@ -47,6 +47,9 @@ export const PUBLIC_SITE = SITE_ENV && !/localhost/.test(SITE_ENV) && !SITE_ENV.
 // Kişi varlığının tek kimliği: tüm sayfalardaki yapısal veri yazar olarak buna bağlanır
 export const PERSON_ID = PUBLIC_SITE + '/#person';
 
+// Projenin diğer tarafı (cv.json client): işveren ya da firmanın bağlı olduğu ana şirket. Logosu public/logos/<kısa-ad>.
+export const clientOf = (e: any, lang: Lang): { name: string; label: string; slug: string } | null =>
+  e.client ? { name: e.client.name, label: e.client.rel === 'parent' ? tt(lang)('Ana şirket', 'Parent company') : tt(lang)('İşveren', 'Client'), slug: slugify(e.client.name) } : null;
 export const fmtMonth = (ym: string | null, lang: Lang = 'tr') => {
   if (!ym) return lang === 'tr' ? 'Halen' : ui(lang, 'Present');
   const [y, m] = ym.split('-');

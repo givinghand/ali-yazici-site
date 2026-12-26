@@ -7,7 +7,7 @@ import Base from '../layouts/Base.astro';
 import Crumbs from './Crumbs.astro';
 import Contact from './Contact.astro';
 import ProjMedia from './ProjMedia.astro';
-import { cv, fmtMonth, months, slugify } from '../data/site';
+import { cv, clientOf, fmtMonth, months, slugify } from '../data/site';
 import { firmLogo, logoWidth } from '../data/logos';
 import { ORNEK, ORNEK_GORSEL } from '../data/ornek-is';
 import { gorselHtml } from '../lib/gorsel';
@@ -26,7 +26,8 @@ const root = projRoot(lang);
 const prev = list[index - 1], next = list[index + 1];
 const country = (c: string) => (cv.countries as any)[c][lang];
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
-const lg = firmLogo(s);
+const cl = clientOf(e, lang);
+const marks = [{ name: e.org, lg: firmLogo(s) }, ...(cl ? [{ name: cl.name, lg: firmLogo(cl.slug) }] : [])];
 const ref = (t.references as any[]).find((r) => r.org.split(' ')[0] === e.org.split(' ')[0]);
 const dom = (t.domains as any);
 // Alan ve etiketler tek listede, tekrarsız (ör. "İhale" iki kez görünmesin)
@@ -82,10 +83,11 @@ const pageTitle = [`${head}: ${e.role} · ${e.org}`, `${head}: ${e.role}`, `${e.
       <p class="kicker">{L.kicker} · {String(index + 1).padStart(2, '0')}/{String(list.length).padStart(2, '0')}</p>
       <h1 class="cs-h1">{hece((e.h || title).replace(/(\d) (?=\d{3})/g, '$1\u00a0'), lang)}</h1>
       <div class="cs-meta">
-        {lg && <span class="cs-logo"><img src={lg.src} alt={`${e.org}`} style={`width:${logoWidth(lg.r, 190 * 34, 230, 52)}px;aspect-ratio:${lg.r.toFixed(3)}`} /></span>}
+        <div class="cs-logos">{marks.map(({ name, lg }) => lg && <span class="cs-logo"><img src={lg.src} alt={name} style={`width:${logoWidth(lg.r, 190 * 34, 230, 52)}px;aspect-ratio:${lg.r.toFixed(3)}`} /></span>)}</div>
         <dl>
           <div class="cs-pr"><dt>{T('Proje', 'Project')}</dt><dd>{title}</dd></div>
           <div><dt>{T('Firma', 'Company')}</dt><dd>{e.org}</dd></div>
+          {cl && <div><dt>{cl.label}</dt><dd>{cl.name}</dd></div>}
           <div><dt>{T('Rol', 'Role')}</dt><dd>{hece(e.role, lang)}</dd></div>
           <div><dt>{T('Konum', 'Location')}</dt><dd>{e.place}</dd></div>
           <div><dt>{T('Süre', 'Period')}</dt><dd><span class="num">{fmtMonth(e.start, lang)} — {fmtMonth(e.end, lang)}</span> · {months(e.start, e.end)} {L.mo}{!e.end && <em class="cs-now">{st || L.now}</em>}</dd></div>

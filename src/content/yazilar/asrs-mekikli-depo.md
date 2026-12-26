@@ -8,7 +8,7 @@ category: Maliyet
 tags: [AS/RS, shuttle, mekikli-raf, depo, raf-sistemleri]
 ---
 
-İstif makineli depoda bir koridora tek makine girer; koridor meşgulse sıradaki palet bekler. Mekikli depoda bu iş katlara bölünür. Beş katta beş araç aynı anda çalışabilir. Bu kez sınırı asansör koyar.
+İstif makineli depoda bir koridora tek makine girer; koridor meşgulse sıradaki palet bekler. Mekikli depoda bu iş katlara bölünür. 5 katta 5 araç aynı anda çalışabilir. Bu kez sınırı asansör koyar.
 
 ## Sistem nasıl çalışır?
 
@@ -19,14 +19,14 @@ tags: [AS/RS, shuttle, mekikli-raf, depo, raf-sistemleri]
 3. **Mekik** ana araçtan ayrılır, paletin altında kanala girer ve paleti boş yere bırakır.
 4. Çıkışta sıra tersine işler.
 
-Bazı sistemlerde ana araç yoktur; dört yönlü mekik hem koridorda hem kanalda yürür. Ön hesapta ikisi de katta çalışan araç ve asansör olarak sayılır.
+Bazı sistemlerde ana araç yoktur; 4 yönlü mekik hem koridorda hem kanalda yürür. Ön hesapta ikisi de katta çalışan araç ve asansör olarak sayılır.
 
 ## Modülün ölçüleri
 
 <div data-gorsel="asrs-mekik-modul"></div>
 
 - **Kanal derinliği:** Arka arkaya duran palet sayısıdır. Bu tipin en önemli kararıdır; birkaç paletten 20 palete kadar çıkabilir.
-- **Kanal eni:** Bir palet ve iki yandaki ray payıdır. İstif makineli raftaki gibi göze üç palet dizilmez, her kanalın kendi rayı vardır.
+- **Kanal eni:** Bir palet ve 2 yandaki ray payıdır. İstif makineli raftaki gibi göze 3 palet dizilmez, her kanalın kendi rayı vardır.
 - **Kat aralığı:** Palet ve yük yüksekliğine mekiğin ve rayın yüksekliği eklenir. Bu yüzden aynı palette biraz daha büyüktür.
 - **Koridor eni:** Ana aracın ve paletin genişliğine göre seçilir.
 
@@ -40,7 +40,7 @@ Kanala tek ürün konur. Ürün başına 6 palet varsa 20 paletlik kanalın 14 y
 | 10 | %100 dolu | %100 dolu | %50 dolu |
 | 20 | %100 dolu | %100 dolu | %100 dolu |
 
-Tek taraftan çalışan kanalda son giren palet ilk çıkar. İlk giren ilk çıksın isteniyorsa kanalın iki ucunda da koridor gerekir. Son kullanma tarihi olan ürünlerde bu kararı en başta verin.
+Tek taraftan çalışan kanalda son giren palet ilk çıkar. İlk giren ilk çıksın isteniyorsa kanalın 2 ucunda da koridor gerekir. Son kullanma tarihi olan ürünlerde bu kararı en başta verin.
 
 ## Tasarım kabullerimiz
 

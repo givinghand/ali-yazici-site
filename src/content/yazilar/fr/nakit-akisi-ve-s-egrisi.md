@@ -1,7 +1,7 @@
 ---
 title: "Comment un mois de retard d’encaissement change le besoin"
 seo: "Trésorerie de chantier et courbe en S"
-description: "De combien grandit le trou de trésorerie si l’argent arrive un mois plus tard ? Deux scénarios de paiement avec les mêmes dépenses."
+description: "De combien grandit le trou de trésorerie si l’argent arrive un mois plus tard ? 2 scénarios de paiement avec les mêmes dépenses."
 answer: "Dans l’exemple, le plus grand découvert cumulé, à la fin du mois 6, est de 1 915 000 TL ; si l’argent arrive un mois plus tard, il monte à 3 265 000 TL. Un tableau de trésorerie sépare dépenses et encaissements pour chaque mois, et le mois au plus grand découvert cumulé montre le fonds de roulement nécessaire. La courbe des dépenses cumulées s’appelle la courbe en S."
 date: 2026-06-05
 updated: 2026-12-22
@@ -9,7 +9,7 @@ category: Planlama
 tags: [trésorerie, courbe en S, financement, planning de chantier, situation de travaux]
 ---
 
-Dans l’exemple, le découvert à la fin du mois 6 est de 1 915 000 TL. Si les paiements arrivent un mois plus tard, le même chantier a besoin de 3 265 000 TL. Les **1 350 000 TL** entre les deux scénarios ont leur place dans toute discussion sur les délais de paiement.
+Dans l’exemple, le découvert à la fin du mois 6 est de 1 915 000 TL. Si les paiements arrivent un mois plus tard, le même chantier a besoin de 3 265 000 TL. Les **1 350 000 TL** entre les 2 scénarios ont leur place dans toute discussion sur les délais de paiement.
 
 Reliez chaque tâche à sa date de paiement, puis comparez les sorties d’argent aux encaissements attendus. Le résultat est le **tableau de trésorerie**, et sa courbe cumulée la **courbe en S**.
 
@@ -33,9 +33,9 @@ Quel mois le paiement est-il encaissé ? La dépense sort le mois où elle est 
 
 L’écart entre recettes cumulées et coûts cumulés montre le **besoin de financement** du projet. Le mois où cet écart est le plus grand sert de base au fonds de roulement ou à la ligne de crédit. Les délais de paiement des sous-traitants et les conditions de fourniture agissent directement dessus.
 
-### Un mois ou deux ?
+### Un mois ou 2 ?
 
-Sur la feuille « Vade » (délai) du modèle, la dépense totale est de 9 350 000 TL. Les encaissements sont pris à 90 % de la dépense du mois précédent ; si vous avez les vrais montants, saisissez-les dans la colonne prévue. La dépense reste la même, seul le délai passe d’un mois à deux. Le tableau compte en mois, pas en jours calendaires :
+Sur la feuille « Vade » (délai) du modèle, la dépense totale est de 9 350 000 TL. Les encaissements sont pris à 90 % de la dépense du mois précédent ; si vous avez les vrais montants, saisissez-les dans la colonne prévue. La dépense reste la même, seul le délai passe d’un mois à 2. Le tableau compte en mois, pas en jours calendaires :
 
 | Mois | Dépense cumulée | Découvert, encaissé après 1 mois | Découvert, encaissé après 2 mois |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ Sur la feuille « Vade » (délai) du modèle, la dépense totale est de 9 3
 
 <div data-gorsel="segri"></div>
 
-Le plus grand découvert tombe au **mois 6** dans les deux cas. Avec deux mois de délai, l’argent à trouver passe de 1 915 000 TL à 3 265 000 TL : **1 350 000 TL**, soit 70 % de fonds de roulement en plus pour le même chantier. Avant de négocier les délais, calculez le coût de financement de cette somme et inscrivez-le sur une ligne à part de l’offre. Sur la même feuille, vous pouvez changer le délai et la part encaissée et voir votre propre chiffre.
+Le plus grand découvert tombe au **mois 6** dans les 2 cas. Avec 2 mois de délai, l’argent à trouver passe de 1 915 000 TL à 3 265 000 TL : **1 350 000 TL**, soit 70 % de fonds de roulement en plus pour le même chantier. Avant de négocier les délais, calculez le coût de financement de cette somme et inscrivez-le sur une ligne à part de l’offre. Sur la même feuille, vous pouvez changer le délai et la part encaissée et voir votre propre chiffre.
 
 ## 5. Prévu et réel
 
@@ -58,7 +58,7 @@ Au fil du projet, dépenses et paiements réels se tracent sur le même graphiqu
 
 - Tenez la trésorerie dans le même découpage que le planning, pas dans un fichier Excel à part.
 - En forte inflation, bâtissez le tableau avec une hypothèse d’indice plutôt qu’avec des prix fixes.
-- Mettez-le à jour chaque mois avec les dépenses et encaissements réels. Gardez les [six dates de paiement](/fr/posts/approved-payment-to-cash) sur une ligne pour ne pas confondre approbation et encaissement.
+- Mettez-le à jour chaque mois avec les dépenses et encaissements réels. Gardez les [6 dates de paiement](/fr/posts/approved-payment-to-cash) sur une ligne pour ne pas confondre approbation et encaissement.
 
 ## Liste de contrôle
 

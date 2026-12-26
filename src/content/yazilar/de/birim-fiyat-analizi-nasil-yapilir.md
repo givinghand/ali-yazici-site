@@ -15,13 +15,13 @@ Bei Angeboten, Nachträgen und Verhandlungen mit Nachunternehmern trägt diese *
 
 ## Aufbau der Analyse
 
-Eine Einheitspreisanalyse besteht aus drei Gruppen:
+Eine Einheitspreisanalyse besteht aus 3 Gruppen:
 
 - **Material:** Bedarf für eine Einheit Arbeit × Preis. Verschnitt und Verluste gehören hier offen hinein.
 - **Lohn:** Zusammensetzung der Kolonne (Polier, Facharbeiter, Helfer) und ihre Tagesleistung. Lohn je Einheit = Tageskosten der Kolonne ÷ Tagesleistung.
 - **Gerät:** Stundenkosten der Maschine ÷ Stundenleistung; ob Kraftstoff und Bediener enthalten sind, steht extra.
 
-Auf die Summe dieser drei kommen **Gemeinkosten und Gewinn**. Bei öffentlichen Arbeiten gibt die Logik der amtlichen Preisbücher den Aufbau vor, in der Privatwirtschaft sollten die eigenen Ist-Daten der Firma die Grundlage sein.
+Auf die Summe dieser 3 kommen **Gemeinkosten und Gewinn**. Bei öffentlichen Arbeiten gibt die Logik der amtlichen Preisbücher den Aufbau vor, in der Privatwirtschaft sollten die eigenen Ist-Daten der Firma die Grundlage sein.
 
 ## Leistung und Preis
 
@@ -73,15 +73,15 @@ Die erste Frage zum Angebot eines Nachunternehmers sollte also lauten: „Mit wi
 
 ### Wirkung auf den Termin
 
-Bei 2.000 m² Fliesen bedeutet 152,89 × 2.000 **305.780 TL** Mehrkosten. Auch die Dauer ändert sich: 2.000 ÷ 16 = 125 Kolonnentage bei 16 m²/Tag, und 2.000 ÷ 12 = 166,7, aufgerundet 167 Kolonnentage, bei 12 m²/Tag. Mit fünf Kolonnen sind das 125 ÷ 5 = 25 Tage gegenüber 167 ÷ 5 = 33,4, also 34 Arbeitstage. Fehlt im [Bauzeitenplan](/de/posts/construction-schedule-and-critical-path) der Puffer, schieben die neun Tage den Endtermin, und die 305.780 TL kommen zu den Ausgaben dieses Monats im [Cashflow](/de/posts/cash-flow-and-s-curve).
+Bei 2.000 m² Fliesen bedeutet 152,89 × 2.000 **305.780 TL** Mehrkosten. Auch die Dauer ändert sich: 2.000 ÷ 16 = 125 Kolonnentage bei 16 m²/Tag, und 2.000 ÷ 12 = 166,7, aufgerundet 167 Kolonnentage, bei 12 m²/Tag. Mit 5 Kolonnen sind das 125 ÷ 5 = 25 Tage gegenüber 167 ÷ 5 = 33,4, also 34 Arbeitstage. Fehlt im [Bauzeitenplan](/de/posts/construction-schedule-and-critical-path) der Puffer, schieben die 9 Tage den Endtermin, und die 305.780 TL kommen zu den Ausgaben dieses Monats im [Cashflow](/de/posts/cash-flow-and-s-curve).
 
 ### Gewinn auf welche Basis?
 
-Die 25 % in der Tabelle sind eine einzige Zeile auf die **Einzelkosten** von 927,94 TL. Teilt man sie in zwei Zeilen, ändert sich die Basis: Zuerst kommen 15 % Gemeinkosten (139,19 TL), darauf wird der Gewinn gerechnet. Der verbleibende Gewinn von 92,79 TL sind etwa 8,70 % von 1.067,13 TL, die Summe ist wieder 1.159,92 TL. Runden Sie den Satz auf 8,7 % und rechnen zurück, erhalten Sie 92,84 TL; arbeiten Sie deshalb mit dem Betrag. Oft werden dieselben 25 % mit einer Marge auf den Verkaufspreis verwechselt; 231,98 TL sind 20 % des Verkaufspreises. Schreiben Sie im Angebot die Basis neben den Prozentsatz.
+Die 25 % in der Tabelle sind eine einzige Zeile auf die **Einzelkosten** von 927,94 TL. Teilt man sie in 2 Zeilen, ändert sich die Basis: Zuerst kommen 15 % Gemeinkosten (139,19 TL), darauf wird der Gewinn gerechnet. Der verbleibende Gewinn von 92,79 TL sind etwa 8,70 % von 1.067,13 TL, die Summe ist wieder 1.159,92 TL. Runden Sie den Satz auf 8,7 % und rechnen zurück, erhalten Sie 92,84 TL; arbeiten Sie deshalb mit dem Betrag. Oft werden dieselben 25 % mit einer Marge auf den Verkaufspreis verwechselt; 231,98 TL sind 20 % des Verkaufspreises. Schreiben Sie im Angebot die Basis neben den Prozentsatz.
 
 ### Fertige Vorlage
 
-Ich habe diese Analyse in Excel aufgebaut, mit drei weiteren Positionen, Preisliste, Lohn- und Gerätekosten und Vergleich der Lieferantenangebote. Orange Zellen sind Eingaben; ändern Sie Leistung, Preise oder Gemeinkosten, und Einheitspreis und Empfindlichkeitstabelle rechnen neu:
+Ich habe diese Analyse in Excel aufgebaut, mit 3 weiteren Positionen, Preisliste, Lohn- und Gerätekosten und Vergleich der Lieferantenangebote. Orange Zellen sind Eingaben; ändern Sie Leistung, Preise oder Gemeinkosten, und Einheitspreis und Empfindlichkeitstabelle rechnen neu:
 
 **[Vorlage Einheitspreisanalyse herunterladen (.xlsx)](/sablonlar/birim-fiyat-analizi-sablonu.xlsx)**
 

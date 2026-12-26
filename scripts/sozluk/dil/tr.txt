@@ -1,8 +1,8 @@
 asmolen-doseme: Asmolen ; Betonarme diş ; Tabla betonu ; Kalıp ; Asmolen döşeme
-otopark-olculeri: Engelli 3,50 m ; Manevra yolu: iki yön 6,00 m ; Otopark yeri ölçüleri
+otopark-olculeri: Engelli 3,50 m ; Manevra yolu: 2 yön 6,00 m ; Otopark yeri ölçüleri
 arsa-cesitleri: Konut imarlı ; Sanayi imarlı ; Ticari imarlı ; Tarla (imarsız) ; Arsa çeşitleri
 akli-meleke-raporu: Sağlık raporu ; Hastane ; hekim muayenesi ; Tapu / noter ; işlem günü ; Yaş tek başına rapor sebebi değildir ; Akli meleke raporu
-yapi-nizami: Ayrık nizam ; dört yanı boş ; Bitişik nizam ; komşuya yapışık ; Blok nizam ; ortak kütle, iki ucu boş ; Yapı nizamları
+yapi-nizami: Ayrık nizam ; 4 yanı boş ; Bitişik nizam ; komşuya yapışık ; Blok nizam ; ortak kütle, 2 ucu boş ; Yapı nizamları
 alci: Tuğla duvar ; Kaba alçı 1–2 cm ; Saten alçı 1–2 mm ; Astar ve boya ; Mala ; Harç kabı ; Alçı katmanları
 temel: Tekil temel ; Sürekli temel ; Radye temel ; Temel çeşitleri
 surekli-temel: Kolon ; Temel kirişi ; Ampatman ; Sürekli (mütemadi) temel
@@ -67,7 +67,7 @@ kiris: Kiriş: en az 25 × 30 cm ; Döşemeden gelen yük ; Kiriş
 saplama-kiris: Saplama kiriş ; Ana kiriş ; Askı donatısı burada
 perde-beton: Perde: uzunluk ≥ 6 × kalınlık ; Deprem kuvveti ; Perde beton
 doseme: Tek yönlü: uzun/kısa > 2 ; Çift yönlü: uzun/kısa ≤ 2 ; Döşeme (plak)
-kaset-doseme: İki yönlü dişler ; Kaset boşluğu ; Geniş açıklık, az kolon ; Kaset döşeme
+kaset-doseme: 2 yönlü dişler ; Kaset boşluğu ; Geniş açıklık, az kolon ; Kaset döşeme
 mantar-doseme: Kolon başlığı ; Zımbalama ; Düz tavan, kiriş yok ; Mantar (kirişsiz) döşeme
 doseme-maliyet-farki: Beton m³/m² ; Donatı kg/m² ; Kalıp işi ; Kirişli plak ; Çok ; Az ; Kaset ; Özel ; Mantar ; En az ; Orta açıklıklı konut için ön kıyas aralıkları|Karar, projenin kendi metrajıyla verilir ; Döşeme türlerinin malzeme farkı
 hatil: Yatay hatıl ; Hatıl
@@ -105,7 +105,7 @@ sacak: Saçak payı ; Oluk ; İniş borusu ; Çatı örtüsü ; Saçak
 denizlik: Damlalık ; Dışa %2–5 eğim ; Pencere ; İç mekân ; Denizlik
 harpusta: Taşma 3–5 cm
 sove: Yan söve ; Üst söve ; Alt söve, denizlik ; Söve
-karolaj: İki kenarda eşit kesim ; Tek kenarda ince şerit ; Kural: kesik parça yarım karodan küçük kalmasın ; Karolaj
+karolaj: 2 kenarda eşit kesim ; Tek kenarda ince şerit ; Kural: kesik parça yarım karodan küçük kalmasın ; Karolaj
 riht: Rıht: 16–18 cm ; Basamak ≥ 27 cm ; 2 × rıht + basamak|= 60–64 cm ; Rıht
 merdiven-hesabi: Kat 306 cm ; 306 ÷ 17 = 18 rıht|2 × 17 + 29 = 63 cm ; Merdiven kolu boyu ; Merdiven hesabı
 subasman: Subasman ; Zemin kat kotu ; Tabii zemin
@@ -131,7 +131,7 @@ cekme-mesafesi: Ön 5 m ; Yan 3 m ; Arka 3 m ; Bina ; 4 kattan sonra|yan ve arka
 gabari: Gabari çizgisi (Yençok) ; Gabari
 ifraz-tevhid: İfraz: ayırma ; Tevhid: birleştirme ; İfraz ve tevhid
 arsa-duzenlemesi: Kadastro parselleri ; İmar parselleri ; Park ; Kamu payı (DOP) en çok %45 ; 18. madde uygulaması (arsa düzenlemesi)
-irtifak-intifa-oturma: İrtifak ; Komşuya geçit,|boru, hat hakkı ; İntifa ; Kullanır,|kirasını alır ; Oturma (sükna) ; Yalnız kendisi|oturur ; Üçü de tapuya tescil edilir; satıştan önce bakın ; İrtifak, intifa ve oturma hakkı
+irtifak-intifa-oturma: İrtifak ; Komşuya geçit,|boru, hat hakkı ; İntifa ; Kullanır,|kirasını alır ; Oturma (sükna) ; Yalnız kendisi|oturur ; 3’ü de tapuya tescil edilir; satıştan önce bakın ; İrtifak, intifa ve oturma hakkı
 roperli-kroki: Trafo ; Direk ; Parsel 7 ; Kırmızı ölçüler röper mesafesi (m) ; Röperli kroki
 aplikasyon: Köşe kazığı ; Total station ; Tapudaki sınır araziye taşınır
 lihkab: Başvuru ; tapu, kimlik ; Ücret ; yıllık tarife ; Arazi ; ölçüm ; Kontrol ; kadastro ; LİHKAB’a gidin ; Aplikasyon|Cins değişikliği|Birleştirme, irtifak|Bağımsız bölüm yeri ; Tapu müdürlüğüne gidin ; Satış, bağış|İpotek|Kat irtifakı tescili ; LİHKAB
@@ -139,7 +139,7 @@ muvafakatname: MUVAFAKATNAME ; Kim izin veriyor? ; Kime veriyor? ; Ada, parsel, 
 kat-irtifaki: TAPU SENEDİ ; Niteliği: Arsa ; Kat irtifaklı ; Arsa payı: 120/1200 ; Bölüm no: 5 ; Bina henüz bitmedi ; İskândan önceki tapu ; Kat irtifakı
 kat-mulkiyeti: Niteliği: Mesken ; Kat mülkiyetli ; Bina bitti, iskân alındı ; İskândan sonraki tapu ; Kat mülkiyeti
 kat-karsiligi: Arsa sahibi ; arsayı verir ; Müteahhit ; binayı yapar ; Örnek paylaşım: %50 – %50 ; Kat, cephe ve teslim tarihi sözleşmeye yazılır ; Kat karşılığı inşaat
-hisseli-tapu: Pay var, yer yok ; Kimin parçası neresi|tapuda yazmaz ; Pay satışında ; diğer paydaşların|önalım hakkı doğar ; Tek parsel, üç paydaş ; Hisseli tapu
+hisseli-tapu: Pay var, yer yok ; Kimin parçası neresi|tapuda yazmaz ; Pay satışında ; diğer paydaşların|önalım hakkı doğar ; Tek parsel, 3 paydaş ; Hisseli tapu
 yapi-ruhsati: İmar ; durumu ; Etüt ; ve projeler ; Denetim ; sözleşmesi ; Harçlar ; ve onay ; Ruhsat ; inşaat ; 2. yıl: başlama sınırı ; 5. yıl: bitiş ; Süre dolmadan yenileme isteyin ; Yapı ruhsatı
 iskan: Önce ; Projeye uygun|yapı|Asansör tescili|Enerji kimlik|SGK, vergi|Yapı denetim|raporu ; Sonra ; Elektrik, su, gaz|aboneliği|Kat mülkiyeti|Kredi, satış|Yasal kullanım ; İskân (yapı kullanma izni)
 iskan-sorgulama: Sorgula ; İl, ilçe ; Mahalle, sokak ; Dış kapı no ; Belgeyi göster ; e-Devlet / belediye sitesi ; adresle belge arama ; Belediye imar arşivi ; ruhsat ve iskân dosyası ; Tapu kaydı ; kat mülkiyeti mi, irtifakı mı? ; İskân sorgulama
@@ -150,7 +150,7 @@ muteahhitlik-belgesi: Üstlenebileceği iş büyür ; Her inşaat için ayrıca 
 kentsel-donusum: Riskli yapı ; tespiti ; İtiraz ; 15 gün ; Karar ; %50 + 1 pay ; Tahliye ; en çok 90 gün ; Yıkım ; ruhsatla ; Yeni bina ; ve iskân ; Paylar arsa payına göre sayılır, kişi sayısına göre değil ; Kentsel dönüşüm adımları
 mimari-tadilat-projesi: Mevcut durum ; Tadilat projesi ; Kırmızı: yıkılan   Yeşil: yeni duvar ; Mimari tadilat projesi
 tadilat-izni: Ruhsatsız yapılabilir ; Ruhsat ister ; Boya, badana ; Sıva, kaplama ; Doğrama yenileme ; Tesisat onarımı ; Kiremit aktarma ; Kolon, kiriş, perde ; Balkon kapatma ; Daire birleştirme ; Çatıya oda ekleme ; Kullanım değişikliği ; Ortak yerlere dokunan iş için kat malikleri de karar verir ; Tadilatta izin sınırı
-ev-tadilati: Söküm ; moloz ; Tesisat ; su, elektrik ; Sıva, alçı ; duvar, tavan ; kuruma süresi ; Seramik ; ıslak hacim ; Boya ; ilk iki kat ; Parke, kapı ; en son ; Son kat ; ve temizlik ; Islak iş biter, kuru iş başlar ; Ev tadilatı iş sırası
+ev-tadilati: Söküm ; moloz ; Tesisat ; su, elektrik ; Sıva, alçı ; duvar, tavan ; kuruma süresi ; Seramik ; ıslak hacim ; Boya ; ilk 2 kat ; Parke, kapı ; en son ; Son kat ; ve temizlik ; Islak iş biter, kuru iş başlar ; Ev tadilatı iş sırası
 brut-net-metrekare: Net ; Brüt: dış duvardan dışına ; Duvarlar ; Balkon ; Net 100 m²|Brüt ≈ 118 m² ; Brüt ve net metrekare
 toplam-insaat-alani: Zemin kat ; 2. kat ; 1. kat ; Çatı arası ; Toplam 1.390 m² ; Toplam inşaat alanı
 vaziyet-plani: Otopark ; Parsel sınırı ; Ölçek 1/200 ; Vaziyet planı

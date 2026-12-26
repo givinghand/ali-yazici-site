@@ -34,7 +34,7 @@ When I worked in New Zealand, most of what I did under the site manager title wa
 
 ## 8 core duties
 
-<nav class="dz" aria-label="Eight duties"><a href="#duty-1">1. Planning</a><a href="#duty-2">2. Subcontractors and crews</a><a href="#duty-3">3. Quality control</a><a href="#duty-4">4. Materials and equipment</a><a href="#duty-5">5. Document control</a><a href="#duty-6">6. Records and reports</a><a href="#duty-7">7. Technical office</a><a href="#duty-8">8. Client and inspection</a></nav>
+<nav class="dz" aria-label="8 duties"><a href="#duty-1">1. Planning</a><a href="#duty-2">2. Subcontractors and crews</a><a href="#duty-3">3. Quality control</a><a href="#duty-4">4. Materials and equipment</a><a href="#duty-5">5. Document control</a><a href="#duty-6">6. Records and reports</a><a href="#duty-7">7. Technical office</a><a href="#duty-8">8. Client and inspection</a></nav>
 
 1. <span id="duty-1"></span>**Planning and assigning work.** Turns the master programme into weekly and daily tasks: which crew works where, with which materials. For programme logic, see [the critical path in a programme](/en/posts/construction-schedule-and-critical-path).
 2. <span id="duty-2"></span>**Subcontractor and crew coordination.** Making sure crews in the same area neither wait for nor damage each other's work. This includes enforcing the subcontract on site; a full model is in the [site subcontractor management procedure](/en/posts/construction-subcontractor-management-procedure).
@@ -49,7 +49,7 @@ When I worked in New Zealand, most of what I did under the site manager title wa
 
 ### Site duty
 
-The eight points above are the daily side of the job and come from the company's job description.
+The 8 points above are the daily side of the job and come from the company's job description.
 
 ### Legal duty
 
@@ -77,7 +77,7 @@ An example from a housing site; times and order vary by job:
 - **During the day:** Inspections, solving problems with subcontractors, technical questions, client or supervisor visits.
 - **Afternoon:** Planning the next day, chasing orders and deliveries, exchanging measurements and records with the technical office.
 - **End of day:** Writing the daily report and listing tomorrow's critical tasks.
-- **Weekly:** Coordination meeting, programme update and a detailed two-to-three-week look-ahead.
+- **Weekly:** Coordination meeting, programme update and a detailed 2-to-3-week look-ahead.
 
 ### Plan for a pour day
 
@@ -88,12 +88,12 @@ An example from a housing site; times and order vary by job:
 | 09:00 | Check of the block B level 4 slab | [Pre-pour check form](/sablonlar/beton-dokum-onay-formu.xlsx) |
 | 11:00 | Joint measurement with the technical office | Signed measurement sheet |
 | 13:30 | Pour starts, samples taken | Delivery notes and cube numbers |
-| 15:30 | Materials and crews confirmed for tomorrow | [Three-week look-ahead](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) updated |
+| 15:30 | Materials and crews confirmed for tomorrow | [3-week look-ahead](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) updated |
 | 17:00 | Daily report | [Daily report](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx) signed |
 
 ## Documents they use
 
-- The programme and a weekly or two-week look-ahead
+- The programme and a weekly or 2-week look-ahead
 - The current drawing list and document register
 - Daily site reports and the site diary
 - Inspection forms and pour approvals
@@ -116,7 +116,7 @@ A typical path: **site engineer → block or discipline lead → site manager �
 
 ## Daily site check
 
-- Has this week's and the next two weeks' detailed plan been shared with the crews?
+- Has this week's and the next 2 weeks' detailed plan been shared with the crews?
 - Have critical materials been ordered in line with their lead times?
 - Are drawing sets on site at the current revision?
 - Have today's critical works been inspected and approved?
@@ -139,5 +139,5 @@ Usually not; the technical office does. But the site manager provides site measu
 **Can a new graduate become a site manager?**
 On small projects, yes, but most firms expect a few years as a site engineer first. Learning the construction sequence and subcontractor management on site is the foundation of the role.
 
-**[Download the three-week look-ahead template (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [All templates](/en/templates)
+**[Download the 3-week look-ahead template (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [All templates](/en/templates)
 

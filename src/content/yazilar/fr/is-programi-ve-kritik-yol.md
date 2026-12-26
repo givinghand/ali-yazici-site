@@ -2,14 +2,14 @@
 title: "Comment la marge joue sur un cycle d’étage de 15 jours"
 seo: "Le chemin critique d’un planning"
 description: "Calculez la marge d’un planning d’étage de 15 jours et voyez comment un retard de coffrage ou de réseaux agit sur la date de fin."
-answer: "Un retard plus court que la marge d’une tâche ne déplace pas la date de fin si le reste ne change pas. Dans l’exemple, la préparation des réservations a quatre jours de marge : deux jours de retard laissent la fin au jour 15. Le coffrage est sur le chemin critique ; le même retard pousse la fin au jour 17. Le chemin critique est la suite des tâches dont la marge totale est nulle."
+answer: "Un retard plus court que la marge d’une tâche ne déplace pas la date de fin si le reste ne change pas. Dans l’exemple, la préparation des réservations a 4 jours de marge : 2 jours de retard laissent la fin au jour 15. Le coffrage est sur le chemin critique ; le même retard pousse la fin au jour 17. Le chemin critique est la suite des tâches dont la marge totale est nulle."
 date: 2026-05-15
 updated: 2026-12-22
 category: Planlama
 tags: [planning, chemin critique, CPM, Primavera, planification]
 ---
 
-Dans l’exemple, l’étage prend 15 jours et les réservations des réseaux ont quatre jours de marge. Si rien d’autre ne change, deux jours de retard sur ce point ne déplacent pas la date de fin. Appliquez le même retard à une tâche critique : si le coffrage a deux jours de retard, l’étage finit au jour 17.
+Dans l’exemple, l’étage prend 15 jours et les réservations des réseaux ont 4 jours de marge. Si rien d’autre ne change, 2 jours de retard sur ce point ne déplacent pas la date de fin. Appliquez le même retard à une tâche critique : si le coffrage a 2 jours de retard, l’étage finit au jour 17.
 
 Le planning montre quelles tâches peuvent glisser sans retarder la fin, à condition que [la logique et les calendriers soient à jour](https://www.gao.gov/assets/d1689G.pdf).
 
@@ -29,9 +29,9 @@ Durée = quantité ÷ (nombre d’équipes × rendement de l’équipe). Les ren
 
 Le chemin critique est la suite des tâches du début à la fin **dont la marge totale est nulle**. Sans date imposée ni calendriers différents, chaque jour de retard sur cette chaîne repousse la fin d’un jour. En pratique, il faut aussi surveiller les tâches « presque critiques » qui n’ont que quelques jours de marge ; une petite perturbation les rend critiques.
 
-### Exemple à six tâches
+### Exemple à 6 tâches
 
-Divisez le gros œuvre d’un étage en six tâches. Les durées sont en jours ouvrés et la première commence à la fin du jour 0. DT et FT sont le début et la fin au plus tôt, DP et FP le début et la fin au plus tard.
+Divisez le gros œuvre d’un étage en 6 tâches. Les durées sont en jours ouvrés et la première commence à la fin du jour 0. DT et FT sont le début et la fin au plus tôt, DP et FP le début et la fin au plus tard.
 
 | Tâche | Prédécesseur | Durée | DT | FT | DP | FP | Marge |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -44,17 +44,17 @@ Divisez le gros œuvre d’un étage en six tâches. Les durées sont en jours o
 
 <div data-gorsel="ag"></div>
 
-**Calcul aller :** DT est la plus grande FT des prédécesseurs ; FT = DT + durée. E attend C (10) et D (6), il commence donc au jour 10. **Calcul retour :** FP est le plus petit DP des successeurs ; DP = FP − durée. **Marge totale** = début au plus tard (DP) − début au plus tôt (DT) ; c’est le temps utilisable sans déplacer la fin. **Marge libre** : le retard qui ne touche pas le début au plus tôt de la tâche suivante ; pour D, 10 − 6 = 4 jours. L’[exemple de l’attente de grue](/fr/posts/crane-waiting-time-and-crew) montre trois issues d’un arrêt de deux heures, selon la marge.
+**Calcul aller :** DT est la plus grande FT des prédécesseurs ; FT = DT + durée. E attend C (10) et D (6), il commence donc au jour 10. **Calcul retour :** FP est le plus petit DP des successeurs ; DP = FP − durée. **Marge totale** = début au plus tard (DP) − début au plus tôt (DT) ; c’est le temps utilisable sans déplacer la fin. **Marge libre** : le retard qui ne touche pas le début au plus tôt de la tâche suivante ; pour D, 10 − 6 = 4 jours. L’[exemple de l’attente de grue](/fr/posts/crane-waiting-time-and-crew) montre 3 issues d’un arrêt de 2 heures, selon la marge.
 
-Le chemin critique est **A–B–C–E–F** et l’étage prend 15 jours. Si les réservations ont quatre jours de retard, l’étage n’est pas retardé ; le cinquième jour, le chemin critique passe par D. Deux jours de retard au coffrage poussent la fin au jour 17.
+Le chemin critique est **A–B–C–E–F** et l’étage prend 15 jours. Si les réservations ont 4 jours de retard, l’étage n’est pas retardé ; le cinquième jour, le chemin critique passe par D. 2 jours de retard au coffrage poussent la fin au jour 17.
 
-Inscrivez les tâches de A–B–C–E–F avec les effectifs dans le **[modèle de planning à trois semaines](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, notez heure par heure ce qui s’est passé dans le [rapport journalier](/fr/posts/daily-site-report-guide) et lisez-en la valeur en fin de mois avec la [valeur acquise](/fr/posts/earned-value-analysis-evm).
+Inscrivez les tâches de A–B–C–E–F avec les effectifs dans le **[modèle de planning à 3 semaines](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, notez heure par heure ce qui s’est passé dans le [rapport journalier](/fr/posts/daily-site-report-guide) et lisez-en la valeur en fin de mois avec la [valeur acquise](/fr/posts/earned-value-analysis-evm).
 
 ## 5. Lissage des ressources
 
-Un planning juste par ses liens ne peut pas être exécuté s’il demande trois équipes de coffrage la même semaine. Charger au planning les ressources limitées, équipes et grues, révèle la durée réaliste. Dans les immeubles de grande hauteur, la grue à tour est souvent la vraie contrainte.
+Un planning juste par ses liens ne peut pas être exécuté s’il demande 3 équipes de coffrage la même semaine. Charger au planning les ressources limitées, équipes et grues, révèle la durée réaliste. Dans les immeubles de grande hauteur, la grue à tour est souvent la vraie contrainte.
 
-Deux exemples avec les mêmes six tâches. Dans le premier, l’équipe des réseaux est à un autre étage jusqu’au jour 5 ; dans le second, l’équipe de coffrage arrive deux jours plus tard :
+2 exemples avec les mêmes 6 tâches. Dans le premier, l’équipe des réseaux est à un autre étage jusqu’au jour 5 ; dans le second, l’équipe de coffrage arrive 2 jours plus tard :
 
 | Lissage | Avant | Après | Fin de l’étage |
 |---|---|---|---|
@@ -89,7 +89,7 @@ Le calcul aller donne le début et la fin au plus tôt de chaque tâche, le calc
 Si le contrat n’en dit rien, c’est discuté. En pratique, beaucoup de contrats considèrent que la marge appartient au projet : le premier qui l’utilise en profite. Réglez cette clause avant de signer.
 
 **À quelle fréquence mettre à jour ?**
-En général chaque mois, avec la situation de travaux ; tous les quinze jours si le travail avance vite. À chaque mise à jour on saisit les dates réelles, on réestime les durées restantes et on compare à la référence.
+En général chaque mois, avec la situation de travaux ; tous les 15 jours si le travail avance vite. À chaque mise à jour on saisit les dates réelles, on réestime les durées restantes et on compare à la référence.
 
 **Primavera ou MS Project ?**
 Primavera P6 est courant sur les grands projets à plusieurs acteurs, MS Project sur les projets moyens. Dans les deux, le résultat dépend du découpage, des liens et des mises à jour que vous saisissez.

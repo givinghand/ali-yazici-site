@@ -1,15 +1,15 @@
 ---
 title: "Tahsilat bir ay gecikince ne kadar ek para gerekir?"
 seo: "Nakit akışı ve S-eğrisi"
-description: "Tahsilat bir ay geciktiğinde nakit açığı ne kadar büyür? Aynı harcamayla iki ödeme senaryosunu karşılaştırın."
-answer: "Örnekte altıncı ayın sonundaki en yüksek birikimli nakit açığı 1.915.000 TL’dir; tahsilat bir ay daha gecikince 3.265.000 TL’ye çıkar. Nakit akışı tablosu her ay için harcamayı ve tahsilatı ayrı yazar, birikimli farkın en büyük olduğu ay gereken işletme sermayesini gösterir. Birikimli harcama grafiğine S-eğrisi denir."
+description: "Tahsilat bir ay geciktiğinde nakit açığı ne kadar büyür? Aynı harcamayla 2 ödeme senaryosunu karşılaştırın."
+answer: "Örnekte 6. ayın sonundaki en yüksek birikimli nakit açığı 1.915.000 TL’dir; tahsilat bir ay daha gecikince 3.265.000 TL’ye çıkar. Nakit akışı tablosu her ay için harcamayı ve tahsilatı ayrı yazar, birikimli farkın en büyük olduğu ay gereken işletme sermayesini gösterir. Birikimli harcama grafiğine S-eğrisi denir."
 date: 2026-06-05
 updated: 2026-12-22
 category: Planlama
 tags: [nakit-akışı, S-eğrisi, finansman, iş-programı, hakediş]
 ---
 
-Örnekte altıncı ayın sonundaki nakit açığı 1.915.000 TL. Ödemeler bir ay daha geciktiğinde aynı iş için 3.265.000 TL gerekiyor. İki senaryo arasındaki **1.350.000 TL** fark, vade görüşmesinde hesaba katılmalı.
+Örnekte 6. ayın sonundaki nakit açığı 1.915.000 TL. Ödemeler bir ay daha geciktiğinde aynı iş için 3.265.000 TL gerekiyor. 2 senaryo arasındaki **1.350.000 TL** fark, vade görüşmesinde hesaba katılmalı.
 
 Bu sayıları bulmak için önce her işin maliyetini ödeme yapılacak aylara dağıtın. Ortaya çıkan tabloya **nakit akışı tablosu**, birikimli grafiğine **S-eğrisi** denir.
 
@@ -33,9 +33,9 @@ Hakediş hangi ayda tahsil edilir? Harcama yapıldığı ay çıkar; hakediş is
 
 Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projenin **finansman ihtiyacını** gösterir. Bu farkın en büyük olduğu ay, işletme sermayesi ya da kredi limiti planlamasında esas alınır. Taşeron ödeme vadeleri ve malzeme tedarik koşulları bu açığı doğrudan etkiler.
 
-### Bir ay mı, iki ay mı?
+### 1 ay mı, 2 ay mı?
 
-Şablonun “Vade” sayfasındaki örnekte toplam harcama 9.350.000 TL. Bu sayfada tahsilat, önceki dönemin harcama tutarının %90'ı alınarak temsil ediliyor; elinizde hakediş tutarları varsa ayrı sütuna onları yazın. Harcama hiç değişmeden yalnızca tahsilat gecikmesi bir aydan iki aya çıkıyor. Tablo ay bazında çalışır, gün gün takvim hesabı yapmaz:
+Şablonun “Vade” sayfasındaki örnekte toplam harcama 9.350.000 TL. Bu sayfada tahsilat, önceki dönemin harcama tutarının %90'ı alınarak temsil ediliyor; elinizde hakediş tutarları varsa ayrı sütuna onları yazın. Harcama hiç değişmeden yalnızca tahsilat gecikmesi 1 aydan 2 aya çıkıyor. Tablo ay bazında çalışır, gün gün takvim hesabı yapmaz:
 
 | Ay | Birikimli harcama | Açık, tahsilat 1 ay sonra | Açık, tahsilat 2 ay sonra |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projen
 
 <div data-gorsel="segri"></div>
 
-En yüksek birikimli nakit açığı iki durumda da **6. ayda**. Tahsilat iki ay sonra yapılırsa bulunması gereken para 1.915.000 TL'den 3.265.000 TL'ye çıkar: aynı iş için **1.350.000 TL**, yani %70 daha fazla işletme sermayesi. Vade görüşmesinden önce bu tutarın finansman giderini hesaplayıp teklife ayrı satır olarak yazın. Aynı sayfada gecikme ayını ve tahsil edilen oranı değiştirip kendi rakamınızı görebilirsiniz.
+En yüksek birikimli nakit açığı 2 durumda da **6. ayda**. Tahsilat 2 ay sonra yapılırsa bulunması gereken para 1.915.000 TL'den 3.265.000 TL'ye çıkar: aynı iş için **1.350.000 TL**, yani %70 daha fazla işletme sermayesi. Vade görüşmesinden önce bu tutarın finansman giderini hesaplayıp teklife ayrı satır olarak yazın. Aynı sayfada gecikme ayını ve tahsil edilen oranı değiştirip kendi rakamınızı görebilirsiniz.
 
 ## 5. Planlanan ve gerçekleşen
 
@@ -58,7 +58,7 @@ Proje ilerledikçe gerçekleşen harcama ve hakedişler aynı grafiğe işlenir.
 
 - Nakit akışını iş programından ayrı bir Excel'de değil, programla aynı kırılımda tutun.
 - Enflasyonun yüksek olduğu dönemlerde tabloyu sabit fiyatla değil, endeks varsayımıyla kurun.
-- Her ay gerçekleşen harcama ve tahsilatla güncelleyin. Onay ile tahsilat ayını karıştırmamak için [altı tarihli hakediş satırını](/yazilar/hakedis-ve-tahsilat-tarihleri) tutun.
+- Her ay gerçekleşen harcama ve tahsilatla güncelleyin. Onay ile tahsilat ayını karıştırmamak için [6 tarihli hakediş satırını](/yazilar/hakedis-ve-tahsilat-tarihleri) tutun.
 
 ## Nakit akışı kontrol listesi
 

@@ -1,8 +1,8 @@
 ---
-title: "Sieben Prüfungen, bevor die Abschlagsrechnung hinausgeht"
+title: "7 Prüfungen, bevor die Abschlagsrechnung hinausgeht"
 seo: "7 Fehler bei der Abschlagsrechnung"
-description: "Sieben Fehler vom Aufmaß bis zur ERP-Buchung. Prüfen Sie Aufmaßblätter und Abzüge, bevor die Akte zur Freigabe geht."
-answer: "Prüfen Sie sieben Punkte, bevor die Akte zur Freigabe geht: Mengen gegen das Aufmaß vor Ort, unterschriebene Aufmaßblätter, die kumulierte Rechnung, die Abzüge dieses Vertrags, die schriftliche Freigabe von Nachträgen, den Monat der Preisgleitung und die Kostenbuchung. Sehen Sie bei jeder Position zuerst auf die Messung, dann auf das unterschriebene Blatt und die Vertragszeile."
+description: "7 Fehler vom Aufmaß bis zur ERP-Buchung. Prüfen Sie Aufmaßblätter und Abzüge, bevor die Akte zur Freigabe geht."
+answer: "Prüfen Sie 7 Punkte, bevor die Akte zur Freigabe geht: Mengen gegen das Aufmaß vor Ort, unterschriebene Aufmaßblätter, die kumulierte Rechnung, die Abzüge dieses Vertrags, die schriftliche Freigabe von Nachträgen, den Monat der Preisgleitung und die Kostenbuchung. Sehen Sie bei jeder Position zuerst auf die Messung, dann auf das unterschriebene Blatt und die Vertragszeile."
 date: 2026-04-10
 updated: 2026-12-22
 category: Planlama
@@ -11,7 +11,7 @@ tags: [Abschlagsrechnung, technisches Büro, Nachunternehmer, Aufmaß]
 
 Beim Prüfen der Abschlagsrechnungen von 84 Nachunternehmern habe ich gelernt, vor den Summen das Aufmaß zu prüfen. Sehen Sie bei jeder Position zuerst auf die Messung, dann auf das unterschriebene Blatt und die Vertragszeile.
 
-Die sieben Fehler unten entstehen, wenn ein Schritt dieser Reihenfolge ausfällt.
+Die 7 Fehler unten entstehen, wenn ein Schritt dieser Reihenfolge ausfällt.
 
 <nav class="dz" aria-label="Springen zu"><a href="#2-aufmaß-zu-spät">Zu den Aufmaßblättern</a><a href="#4-abzüge-aus-gewohnheit">Zu den Abzügen</a></nav>
 
@@ -65,13 +65,13 @@ Die Beträge sind ein Beispiel für Mauerwerk zu 1.000 TL/m² und einen Zeitraum
 |---|---:|---|---|
 | 1. Ungeprüfte Mengen | 50 m² nicht gebaute Wand × 1.000 = 50.000 TL zu viel gezahlt | Unterschriebenes Aufmaßblatt | Kumulierte Menge 3.100 m² statt 3.150 |
 | 2. Aufmaß zu spät | 120 m verdecktes Rohr × 400 = 48.000 TL nicht gezahlt | Maß und Foto vor dem Verdecken | Blatt mit Datum derselben Woche |
-| 3. Monatsweise denken | 10 m² Rundung im Monat, drei Monate = 30.000 TL | Kumuliertes Aufmaßblatt | Vorzahlung = letzte freigegebene Summe |
+| 3. Monatsweise denken | 10 m² Rundung im Monat, 3 Monate = 30.000 TL | Kumuliertes Aufmaßblatt | Vorzahlung = letzte freigegebene Summe |
 | 4. Abzüge aus Gewohnheit | Einbehalt 10 % statt 5 %: 89.500 TL zu viel abgezogen | Abzugsklausel des Vertrags | Satz in der Zusammenstellung auf 5 % |
 | 5. Nachträge aufschieben | 120 m Drainage × 850 = 102.000 TL in Wartestellung | Schriftliche Anweisung und freigegebener Preis | Status im Nachtragsregister: Freigegeben |
 | 6. Preisgleitung vergessen | 3.102.698,82 TL nicht gefordert, in einem Zeitraum mit 10 Millionen TL | Indextabelle und Bauzeitenplan | Eigene Zeile Preisgleitung in der Zusammenstellung |
 | 7. ERP-Buchung zu spät | 1.790.000 TL in Freigabe fehlen im Kostenbericht des Monats | Freigegebenes Deckblatt | Abgrenzung zum Datum der Freigabe |
 
-Vier dieser Korrekturen haben in der **[Vorlage zur Abrechnungsübersicht](/sablonlar/hakedis-icmal-sablonu.xlsx)** einen Platz: kumulierte Menge, Vorzahlung, Abzugssatz und Kontrollspalte.
+4 dieser Korrekturen haben in der **[Vorlage zur Abrechnungsübersicht](/sablonlar/hakedis-icmal-sablonu.xlsx)** einen Platz: kumulierte Menge, Vorzahlung, Abzugssatz und Kontrollspalte.
 
 ## Checkliste
 
@@ -83,7 +83,7 @@ Vier dieser Korrekturen haben in der **[Vorlage zur Abrechnungsübersicht](/sabl
 - Passt der Monat der Preisgleitung zum Bauzeitenplan?
 - Sind ERP-Buchung und Kostenstelle eingetragen?
 
-Die Antworten auf diese sieben Prüfungen zeigen fehlende Dokumente, bevor die Akte zur Freigabe geht. Hat ein Punkt in Ihrem Vertrag keine Entsprechung (etwa keine Preisgleitung), schreiben Sie „entfällt“ und den Grund. Meine Erfahrung mit Planung und Abrechnung beschreibt das [Projektblatt](/de/projects/dag-holding) genauer.
+Die Antworten auf diese 7 Prüfungen zeigen fehlende Dokumente, bevor die Akte zur Freigabe geht. Hat ein Punkt in Ihrem Vertrag keine Entsprechung (etwa keine Preisgleitung), schreiben Sie „entfällt“ und den Grund. Meine Erfahrung mit Planung und Abrechnung beschreibt das [Projektblatt](/de/projects/dag-holding) genauer.
 
 ## Häufige Fragen
 

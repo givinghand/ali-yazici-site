@@ -131,7 +131,7 @@ Ein AS/RS ist eine **Maschine** und braucht das CE-Zeichen. Die [Maschinenrichtl
 
 ## 4. Brand und Sprinkler
 
-Bei Sprinklern für Hochregallager sind drei Quellen üblich:
+Bei Sprinklern für Hochregallager sind 3 Quellen üblich:
 
 - **EN 12845:** europäische Norm für Planung, Einbau und Wartung von Sprinklern
 - **FM-Datenblätter (vor allem DS 8-9):** Regeln des Versicherers FM für Sprinkler im Regal; [frei zugänglich](https://www.fm.com/resources/fm-data-sheets)

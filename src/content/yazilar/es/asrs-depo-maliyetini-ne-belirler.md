@@ -1,15 +1,15 @@
 ---
-title: "Lo que cuestan dos pasillos más con la misma capacidad"
+title: "Lo que cuestan 2 pasillos más con la misma capacidad"
 seo: "¿Qué determina el coste de un almacén AS/RS?"
-description: "¿Cómo cambia el presupuesto de un almacén de 55.000 palés al pasar de seis a ocho pasillos? Transelevadores, carriles y automatización comparados."
-answer: "Con un objetivo de 55.000 palés y una huella de unos 7.425 m² sin cambios, pasar de seis a ocho pasillos sube el presupuesto del ejemplo 1.503.248 € (8,9 %); cerca del 64 % de la diferencia viene de transelevadores, carriles y transportadores. El presupuesto total depende de la capacidad y la geometría, el acero, las máquinas, el software, la obra civil, los índices y tipos de cambio y el alcance."
+description: "¿Cómo cambia el presupuesto de un almacén de 55.000 palés al pasar de 6 a 8 pasillos? Transelevadores, carriles y automatización comparados."
+answer: "Con un objetivo de 55.000 palés y una huella de unos 7.425 m² sin cambios, pasar de 6 a 8 pasillos sube el presupuesto del ejemplo 1.503.248 € (8,9 %); cerca del 64 % de la diferencia viene de transelevadores, carriles y transportadores. El presupuesto total depende de la capacidad y la geometría, el acero, las máquinas, el software, la obra civil, los índices y tipos de cambio y el alcance."
 date: 2026-11-27
 updated: 2026-12-22
 category: Maliyet
 tags: [AS/RS, almacén, coste, estanterías, licitación]
 ---
 
-Con un objetivo de 55.000 palés y la misma huella, el presupuesto del ejemplo sube **1.503.248 €** al pasar de seis pasillos a ocho. ¿Cuánto viene de los transelevadores y cuánto de carriles y automatización?
+Con un objetivo de 55.000 palés y la misma huella, el presupuesto del ejemplo sube **1.503.248 €** al pasar de 6 pasillos a 8. ¿Cuánto viene de los transelevadores y cuánto de carriles y automatización?
 
 Un sistema automático de almacenamiento y recuperación (**AS/RS**) aprovecha la altura: unas estanterías más altas pueden dar más ubicaciones en la misma huella. Empezamos por las partidas del presupuesto y luego desglosamos la comparación. La estructura es la de la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey).
 
@@ -43,7 +43,7 @@ Gastos generales, beneficio, imprevistos e IVA se suman al final. Si el alcance 
 
 ## 6 u 8 pasillos
 
-Para ver el efecto de los pasillos mantenemos iguales el objetivo (55.000 palés), la altura (30 m), los niveles (15), la profundidad (doble) y el alcance. Se dibujaron dos distribuciones: con 6 pasillos el edificio mide 165 × 45 m y con 8 pasillos 126 × 58,9 m. La huella es de unos 7.425 m² en ambas, el acero 5.500 t y hay 2.448 montantes. Con palés europeos (800 × 1200) las dos guardan 55.000 palés. A cada pasillo se asigna un transelevador, así que las máquinas pasan de 6 a 8.
+Para ver el efecto de los pasillos mantenemos iguales el objetivo (55.000 palés), la altura (30 m), los niveles (15), la profundidad (doble) y el alcance. Se dibujaron 2 distribuciones: con 6 pasillos el edificio mide 165 × 45 m y con 8 pasillos 126 × 58,9 m. La huella es de unos 7.425 m² en ambas, el acero 5.500 t y hay 2.448 montantes. Con palés europeos (800 × 1200) las 2 guardan 55.000 palés. A cada pasillo se asigna un transelevador, así que las máquinas pasan de 6 a 8.
 
 <div data-gorsel="koridor"></div>
 
@@ -56,7 +56,7 @@ Para ver el efecto de los pasillos mantenemos iguales el objetivo (55.000 palés
 | **Total** | **16.799.502 €** | **18.302.750 €** | **+1.503.248 € (8,9 %)** |
 | Por palé | 305 € | 333 € | +28 € |
 
-Cerca del 64 % de la diferencia viene de la mecánica y el 6 % de software, electricidad y pruebas. El número de grúas torre depende del tonelaje, así que las dos distribuciones usan 2 grúas sobre carril; la mano de obra extra alarga entonces el plazo de 12 a 13 meses y sube también los gastos de obra, aval y financiación. Para comparar la capacidad por hora incluya las esperas en las estaciones de entrada y salida; el número de máquinas por sí solo no da la capacidad del sistema. Añadir una séptima máquina de reserva a los mismos 6 pasillos lleva el total a 17.191.283 €; si no puede cambiar de pasillo, la capacidad no aumenta.
+Cerca del 64 % de la diferencia viene de la mecánica y el 6 % de software, electricidad y pruebas. El número de grúas torre depende del tonelaje, así que las 2 distribuciones usan 2 grúas sobre carril; la mano de obra extra alarga entonces el plazo de 12 a 13 meses y sube también los gastos de obra, aval y financiación. Para comparar la capacidad por hora incluya las esperas en las estaciones de entrada y salida; el número de máquinas por sí solo no da la capacidad del sistema. Añadir una séptima máquina de reserva a los mismos 6 pasillos lleva el total a 17.191.283 €; si no puede cambiar de pasillo, la capacidad no aumenta.
 
 **Fecha de precios y alcance:** 21 de diciembre de 2026, 55,00 ₺/€. Incluye estructura autoportante, automatización, software, protección contra incendios, ingeniería y gastos de obra; no incluye terreno, losa, cubierta y cerramiento (a cargo del cliente), oficinas, beneficio ni IVA. Los datos son el escenario de referencia de la herramienta, no un proyecto real.
 

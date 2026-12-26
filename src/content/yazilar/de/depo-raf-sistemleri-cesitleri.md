@@ -9,9 +9,9 @@ category: Maliyet
 tags: [Regal, Lager, Palettenregal, AS/RS, Grundlagen]
 ---
 
-Wie oft muss eine bestimmte Palette erreichbar sein, und welche muss zuerst hinaus? Angenommen, drei Chargen eines Artikels teilen sich einen Kanal: Lässt sich die mit dem frühesten Versandtermin holen, ohne die davor zu bewegen? Fangen Sie dort an und vergleichen Sie dann Stellplätze und Bewegungen je Stunde.
+Wie oft muss eine bestimmte Palette erreichbar sein, und welche muss zuerst hinaus? Angenommen, 3 Chargen eines Artikels teilen sich einen Kanal: Lässt sich die mit dem frühesten Versandtermin holen, ohne die davor zu bewegen? Fangen Sie dort an und vergleichen Sie dann Stellplätze und Bewegungen je Stunde.
 
-## Zuerst drei Grundbegriffe
+## Zuerst 3 Grundbegriffe
 
 - **Zugriff:** Erreicht man jede Palette, ohne eine andere zu bewegen?
 - **Dichte:** Wie viele Paletten passen auf dieselbe Fläche?
@@ -34,11 +34,11 @@ Jede Palette liegt an einer Gasse, der Stapler erreicht jede direkt.
 
 ## 2. Doppelttiefes Regal
 
-Ein Palettenregal, zwei Paletten tief. Um an die hintere zu kommen, muss die vordere heraus. Nötig ist ein Schubmaststapler mit Teleskopgabeln.
+Ein Palettenregal, 2 Paletten tief. Um an die hintere zu kommen, muss die vordere heraus. Nötig ist ein Schubmaststapler mit Teleskopgabeln.
 
 - **Vorteile:** weniger Gassen, bessere Flächennutzung.
 - **Nachteile:** Zugriff sinkt auf 50 %.
-- **Passt für:** Lager mit mindestens zwei Paletten je Artikel.
+- **Passt für:** Lager mit mindestens 2 Paletten je Artikel.
 
 <div data-gorsel="raf"></div>
 
@@ -102,7 +102,7 @@ Anlagen bis 30–40 Meter Höhe, in denen Regalbediengeräte oder Shuttles den S
 
 Die Spalte der relativen Kosten ist nur ein Anhalt; der echte Preis hängt von Last, Höhe, Erdbebenzone und Umfang ab.
 
-## Ein Lager, fünf Lösungen
+## Ein Lager, 5 Lösungen
 
 Richtig vergleicht man Regalarten, wenn alle denselben Bedarf bekommen. Beispiel: **1.000 Artikel, 5.000 Paletten, Paletten 80 × 120 cm, 1.000 kg Last, 60 Palettenbewegungen je Stunde und FIFO als Pflicht.** Das sind im Schnitt 5 Paletten je Artikel, und diese Zahl entscheidet den größten Teil des Ergebnisses.
 
@@ -112,11 +112,11 @@ Richtig vergleicht man Regalarten, wenn alle denselben Bedarf bekommen. Beispiel
 | Doppelttief | Grenzfall | Bei 5 Paletten je Artikel bleibt ein Kanal halb leer, und die hintere Palette braucht eine zusätzliche Bewegung. |
 | Einfahrregal | Ungeeignet | Ein Kanal, 6 tief und 4 hoch, fasst 24 Paletten eines einzigen Artikels. 1.000 Artikel bräuchten 24.000 Plätze. |
 | Shuttle | Ungeeignet | Die Kanallogik ist dieselbe; sinnvoll wird es ab 20 Paletten je Artikel. |
-| AS/RS (einfachtief) | Geeignet | Erreicht jede Palette und braucht mit schmalen Gassen wenig Platz. Liegt vorn, wenn Boden teuer ist oder das Lager in mehr als zwei Schichten läuft. |
+| AS/RS (einfachtief) | Geeignet | Erreicht jede Palette und braucht mit schmalen Gassen wenig Platz. Liegt vorn, wenn Boden teuer ist oder das Lager in mehr als 2 Schichten läuft. |
 
-Hier bleiben zwei Lösungen übrig: **einfaches Palettenregal** und **einfachtiefes AS/RS**. Mit 50 statt 5 Paletten je Artikel lägen Einfahr- und Shuttle-Regal vorn. Bleiben Sie bei der Automatisierung, geben Sie im [AS/RS-Kostenwerkzeug](/de/tools/asrs-turnkey) Ihre Maße für ein Szenario mit 5.000 Paletten ein und berechnen die Rückzahlung mit dem [Beitrag zur Amortisation](/de/posts/asrs-payback-period).
+Hier bleiben 2 Lösungen übrig: **einfaches Palettenregal** und **einfachtiefes AS/RS**. Mit 50 statt 5 Paletten je Artikel lägen Einfahr- und Shuttle-Regal vorn. Bleiben Sie bei der Automatisierung, geben Sie im [AS/RS-Kostenwerkzeug](/de/tools/asrs-turnkey) Ihre Maße für ein Szenario mit 5.000 Paletten ein und berechnen die Rückzahlung mit dem [Beitrag zur Amortisation](/de/posts/asrs-payback-period).
 
-## Fünf Fragen vorab
+## 5 Fragen vorab
 
 1. Wie viele verschiedene Artikel (SKU) und wie viele Paletten von jedem?
 2. Wie viele Paletten kommen und gehen am Tag?

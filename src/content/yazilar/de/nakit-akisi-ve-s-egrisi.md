@@ -1,7 +1,7 @@
 ---
 title: "Wie ein Monat Zahlungsverzug den Finanzbedarf ändert"
 seo: "Cashflow und S-Kurve im Bauprojekt"
-description: "Wie stark wächst die Liquiditätslücke, wenn das Geld einen Monat später kommt? Zwei Zahlungsszenarien bei gleichen Ausgaben."
+description: "Wie stark wächst die Liquiditätslücke, wenn das Geld einen Monat später kommt? 2 Zahlungsszenarien bei gleichen Ausgaben."
 answer: "Im Beispiel beträgt die größte kumulierte Liquiditätslücke am Ende von Monat 6 1.915.000 TL; kommt das Geld einen Monat später, steigt sie auf 3.265.000 TL. Eine Cashflow-Tabelle führt Ausgaben und Einnahmen für jeden Monat getrennt auf, und der Monat mit der größten kumulierten Lücke zeigt das nötige Betriebskapital. Die Linie der kumulierten Ausgaben heißt S-Kurve."
 date: 2026-06-05
 updated: 2026-12-22
@@ -33,9 +33,9 @@ In welchem Monat geht die Zahlung ein? Ausgaben fallen im Monat an, in dem sie e
 
 Der Abstand zwischen kumulierten Einnahmen und kumulierten Kosten zeigt den **Finanzbedarf** des Projekts. Der Monat mit dem größten Abstand ist die Grundlage für Betriebskapital oder Kreditrahmen. Zahlungsfristen der Nachunternehmer und Lieferbedingungen wirken direkt darauf.
 
-### Ein Monat oder zwei?
+### Ein Monat oder 2?
 
-Im Blatt „Vade“ (Zahlungsfrist) der Vorlage betragen die Ausgaben insgesamt 9.350.000 TL. Die Eingänge sind mit 90 % der Ausgaben des Vormonats angesetzt; haben Sie echte Zahlungsbeträge, tragen Sie diese in die eigene Spalte ein. Die Ausgaben bleiben gleich, nur die Zahlungsverzögerung geht von einem auf zwei Monate. Die Tabelle rechnet in Monaten, nicht in Kalendertagen:
+Im Blatt „Vade“ (Zahlungsfrist) der Vorlage betragen die Ausgaben insgesamt 9.350.000 TL. Die Eingänge sind mit 90 % der Ausgaben des Vormonats angesetzt; haben Sie echte Zahlungsbeträge, tragen Sie diese in die eigene Spalte ein. Die Ausgaben bleiben gleich, nur die Zahlungsverzögerung geht von einem auf 2 Monate. Die Tabelle rechnet in Monaten, nicht in Kalendertagen:
 
 | Monat | Ausgaben kumuliert | Lücke, Eingang nach 1 Monat | Lücke, Eingang nach 2 Monaten |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ Im Blatt „Vade“ (Zahlungsfrist) der Vorlage betragen die Ausgaben insgesamt 
 
 <div data-gorsel="segri"></div>
 
-Die größte Lücke liegt in beiden Fällen in **Monat 6**. Kommt das Geld nach zwei Monaten, steigt der Bedarf von 1.915.000 TL auf 3.265.000 TL: **1.350.000 TL** oder 70 % mehr Betriebskapital für dasselbe Projekt. Berechnen Sie vor der Verhandlung über Zahlungsfristen die Finanzierungskosten dieses Betrags und setzen Sie sie als eigene Zeile ins Angebot. Im selben Blatt können Sie Verzögerung und Zahlungsanteil ändern und Ihren eigenen Wert sehen.
+Die größte Lücke liegt in beiden Fällen in **Monat 6**. Kommt das Geld nach 2 Monaten, steigt der Bedarf von 1.915.000 TL auf 3.265.000 TL: **1.350.000 TL** oder 70 % mehr Betriebskapital für dasselbe Projekt. Berechnen Sie vor der Verhandlung über Zahlungsfristen die Finanzierungskosten dieses Betrags und setzen Sie sie als eigene Zeile ins Angebot. Im selben Blatt können Sie Verzögerung und Zahlungsanteil ändern und Ihren eigenen Wert sehen.
 
 ## 5. Plan und Ist
 
@@ -58,7 +58,7 @@ Während das Projekt läuft, kommen tatsächliche Ausgaben und Zahlungen in dass
 
 - Führen Sie den Cashflow nicht in einer eigenen Excel-Datei, sondern in der Gliederung des Bauzeitenplans.
 - Rechnen Sie bei hoher Inflation mit einer Indexannahme statt mit festen Preisen.
-- Aktualisieren Sie jeden Monat mit den tatsächlichen Ausgaben und Eingängen. Halten Sie die [sechs Zahlungstermine](/de/posts/approved-payment-to-cash) in einer Zeile, damit Freigabe und Eingang nicht verwechselt werden.
+- Aktualisieren Sie jeden Monat mit den tatsächlichen Ausgaben und Eingängen. Halten Sie die [6 Zahlungstermine](/de/posts/approved-payment-to-cash) in einer Zeile, damit Freigabe und Eingang nicht verwechselt werden.
 
 ## Checkliste Cashflow
 

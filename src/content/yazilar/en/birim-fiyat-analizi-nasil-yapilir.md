@@ -15,13 +15,13 @@ In tenders, variations and subcontractor negotiations this **unit rate analysis*
 
 ## Structure of the analysis
 
-A unit rate analysis consists of three input groups:
+A unit rate analysis consists of 3 input groups:
 
 - **Material:** Quantity required for one unit of work × unit price. Waste and losses should be written here explicitly.
 - **Labour:** Crew make-up (foreman, tradesman, labourer) and the crew's daily output. Unit labour = crew daily cost ÷ daily output.
 - **Plant and equipment:** Hourly plant cost ÷ hourly output; whether fuel and operator are included should be stated separately.
 
-**Overheads and profit** are added to the sum of these three. In public works, the logic of the official unit price books guides the structure of rates and analyses; in the private sector, the company's own actual data should be the basis.
+**Overheads and profit** are added to the sum of these 3. In public works, the logic of the official unit price books guides the structure of rates and analyses; in the private sector, the company's own actual data should be the basis.
 
 ## Daily output and price
 
@@ -55,7 +55,7 @@ The figures are example values chosen to show the method; replace them with your
 | Overheads and profit | 25% | 231.98 |
 | **Unit rate (excl. VAT)** | | **1,159.92** |
 
-Now change one assumption: if the crew lays **12 m²** a day instead of 16, unit labour rises to TRY 475 and the unit rate becomes **TRY 1,312.81**. The unit rate rises by about **13%**. On the “Analiz 1” sheet of the template these two results sit in cells H41 (16 m²/day) and G45 (12 m²/day), and the difference of **TRY 152.89/m²** in H45.
+Now change one assumption: if the crew lays **12 m²** a day instead of 16, unit labour rises to TRY 475 and the unit rate becomes **TRY 1,312.81**. The unit rate rises by about **13%**. On the “Analiz 1” sheet of the template these 2 results sit in cells H41 (16 m²/day) and G45 (12 m²/day), and the difference of **TRY 152.89/m²** in H45.
 
 So the first question about a subcontractor's quote should be: "How many m² a day did you assume, and on which job did you measure it?"
 
@@ -73,15 +73,15 @@ So the first question about a subcontractor's quote should be: "How many m² a d
 
 ### Effect on the programme
 
-For 2,000 m² of tiling, 152.89 × 2,000 means **TRY 305,780** of extra cost. Duration changes too: 2,000 ÷ 16 = 125 crew-days at 16 m²/day, and 2,000 ÷ 12 = 166.7, rounded up to 167 crew-days, at 12 m²/day. With five crews that is 125 ÷ 5 = 25 days against 167 ÷ 5 = 33.4, so 34 working days. If there is no float in the [programme](/en/posts/construction-schedule-and-critical-path), the nine days push the finish date, and the TRY 305,780 is added to that month's spend in the [cash flow](/en/posts/cash-flow-and-s-curve).
+For 2,000 m² of tiling, 152.89 × 2,000 means **TRY 305,780** of extra cost. Duration changes too: 2,000 ÷ 16 = 125 crew-days at 16 m²/day, and 2,000 ÷ 12 = 166.7, rounded up to 167 crew-days, at 12 m²/day. With 5 crews that is 125 ÷ 5 = 25 days against 167 ÷ 5 = 33.4, so 34 working days. If there is no float in the [programme](/en/posts/construction-schedule-and-critical-path), the 9 days push the finish date, and the TRY 305,780 is added to that month's spend in the [cash flow](/en/posts/cash-flow-and-s-curve).
 
 ### Profit on which base?
 
-The 25% in the table is a single line applied to the **direct cost** of TRY 927.94. Split it into two lines and the base changes: overheads of 15% (TRY 139.19) come first and profit is calculated on top. The remaining profit of TRY 92.79 is about 8.70% of TRY 1,067.13, and the total is again TRY 1,159.92. Round the rate to 8.7% and multiply back and you get TRY 92.84, so work from the amount. Mistaking the same 25% for a margin on the selling price is common; TRY 231.98 is 20% of the selling price. Write the base next to the percentage in your bid.
+The 25% in the table is a single line applied to the **direct cost** of TRY 927.94. Split it into 2 lines and the base changes: overheads of 15% (TRY 139.19) come first and profit is calculated on top. The remaining profit of TRY 92.79 is about 8.70% of TRY 1,067.13, and the total is again TRY 1,159.92. Round the rate to 8.7% and multiply back and you get TRY 92.84, so work from the amount. Mistaking the same 25% for a margin on the selling price is common; TRY 231.98 is 20% of the selling price. Write the base next to the percentage in your bid.
 
 ### Ready-made template
 
-I built this analysis in Excel with three more items, a price list, labour and plant costs and a comparison of supplier offers. Orange cells are inputs; change productivity, prices or the overhead percentage and the unit rate and sensitivity table update:
+I built this analysis in Excel with 3 more items, a price list, labour and plant costs and a comparison of supplier offers. Orange cells are inputs; change productivity, prices or the overhead percentage and the unit rate and sensitivity table update:
 
 **[Download the unit rate analysis template (.xlsx)](/sablonlar/birim-fiyat-analizi-sablonu.xlsx)**
 

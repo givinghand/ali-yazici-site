@@ -2,7 +2,7 @@
 title: "Şantiye envanter takibi nasıl kurulur?"
 seo: "Şantiye envanter takibi: çelik ve AS/RS malzemesi"
 description: "Üretilecek, sahaya gelen ve taşerona teslim edilen miktarı aynı kod listesinde izleyin. Kontrol noktaları, sözleşme maddeleri ve sevkiyat hesabı."
-answer: "Her ürün kodu için üç miktar izlenir: üretilecek toplam, sahaya gelen ve çelik montaj ekibine teslim edilen. Aradaki farklar malzemenin fabrikada, depoda ya da taşeronda olduğunu gösterir. Taşeronun envanter sorumlusu her gün ana yükleniciye rapor verir, haftalık ortak sayım kaydı doğrular. Yeni sevkiyatın tarihi, sahadaki malzemenin kaç gün yeteceğinden hesaplanır."
+answer: "Her ürün kodu için 3 miktar izlenir: üretilecek toplam, sahaya gelen ve çelik montaj ekibine teslim edilen. Aradaki farklar malzemenin fabrikada, depoda ya da taşeronda olduğunu gösterir. Taşeronun envanter sorumlusu her gün ana yükleniciye rapor verir, haftalık ortak sayım kaydı doğrular. Yeni sevkiyatın tarihi, sahadaki malzemenin kaç gün yeteceğinden hesaplanır."
 date: 2026-12-24
 category: Saha notları
 tags: [envanter, malzeme-takibi, sevkiyat, taşeron, çelik-montaj, otomatik-depo]
@@ -10,11 +10,11 @@ tags: [envanter, malzeme-takibi, sevkiyat, taşeron, çelik-montaj, otomatik-dep
 
 Sahada 11.400 kiriş var, ekip yine de duruyor. Çünkü beklediği parça kiriş değil, deprem çaprazı.
 
-Çelik işlerinde ürün çeşidi çoktur: on beş çeşit cıvata, somun, kiriş, ayak, deprem kolonu, çapraz, sigma profil. Toplam tonaja bakarak hangisinin biteceğini göremezsiniz. Aşağıdaki düzen her ürünü kod bazında, fabrikadan montajın bittiği yere kadar izler. Örnekteki kodlar ve sayılar temsilîdir.
+Çelik işlerinde ürün çeşidi çoktur: 15 çeşit cıvata, somun, kiriş, ayak, deprem kolonu, çapraz, sigma profil. Toplam tonaja bakarak hangisinin biteceğini göremezsiniz. Aşağıdaki düzen her ürünü kod bazında, fabrikadan montajın bittiği yere kadar izler. Örnekteki kodlar ve sayılar temsilîdir.
 
-## Üç miktar, üç fark
+## 3 miktar, 3 fark
 
-Her ürün kodu için üç miktar tutulur:
+Her ürün kodu için 3 miktar tutulur:
 
 1. **Üretilecek toplam:** Onaylı projeye göre o üründen kaç adet gerekiyor?
 2. **Sahaya gelen:** Bugüne kadar kaçı geldi, sayıldı ve sağlam kabul edildi?
@@ -22,7 +22,7 @@ Her ürün kodu için üç miktar tutulur:
 
 Bunların yanına ilerleme raporundan dördüncü bir sayı gelir: **çelik montajı yapılan miktar.** Aralarındaki farklar malzemenin yerini söyler.
 
-![Dört miktar, aralarındaki üç kontrol ve malzemenin bulunduğu yer](/yazilar/saha/envanter-akisi-tr.svg)
+![4 miktar, aralarındaki 3 kontrol ve malzemenin bulunduğu yer](/yazilar/saha/envanter-akisi-tr.svg)
 
 | Fark | Neyi gösterir? | Kime sorulur? |
 |---|---|---|
@@ -60,7 +60,7 @@ Bu sayılar kayıttan çıkar. Depoda gerçekten 2.700 kiriş olup olmadığın�
 
 ## Ürün kod listesi
 
-Takip, herkesin aynı koda bakmasıyla başlar. Üretici, depo ve taşeron aynı ürüne farklı ad verirse üç liste hiçbir zaman tutmaz.
+Takip, herkesin aynı koda bakmasıyla başlar. Üretici, depo ve taşeron aynı ürüne farklı ad verirse 3 liste hiçbir zaman tutmaz.
 
 - **Her farklı ürüne ayrı kod verin.** Boyu, kalınlığı, delik düzeni ya da kaplaması değişen parça ayrı üründür. M16×40 ile M16×50 cıvata aynı satıra yazılmaz.
 - **Modül başına adedi yazın.** Toplam miktar buradan hesaplanır: modül sayısı × modül başına adet, bağlantı elemanlarında ayrıca yedek.
@@ -76,7 +76,7 @@ Takip, herkesin aynı koda bakmasıyla başlar. Üretici, depo ve taşeron aynı
 
 Yapısal cıvatada cıvata, somun ve pul birlikte çalışır. Farklı sistemlerin parçalarını karıştırmayın, koli etiketini son parça kullanılana kadar saklayın.
 
-## Üç kontrol noktası
+## 3 kontrol noktası
 
 Miktar bir aşamadan diğerine yalnızca belgeyle geçer. Belge yoksa sayı değişmez.
 
@@ -84,7 +84,7 @@ Miktar bir aşamadan diğerine yalnızca belgeyle geçer. Belge yoksa sayı değ
 |---|---|---|---|
 | Fabrikadan sahaya | Paketleme listesi, irsaliye | Koli kamyon inerken, parça aynı gün sayılır | Depo sorumlusu ve taşeronun envanter sorumlusu |
 | Depodan taşerona | Modül bazında talep, teslim fişi | Talep, sıradaki modüllerin ihtiyacını aşıyor mu? | Depo sorumlusu ve teslim alan |
-| Taşerondan yapıya | Günlük ilerleme, haftalık sayım | Teslim − montajı yapılan, elde sayılanla tutuyor mu? | İki tarafın sorumlusu |
+| Taşerondan yapıya | Günlük ilerleme, haftalık sayım | Teslim − montajı yapılan, elde sayılanla tutuyor mu? | 2 tarafın sorumlusu |
 
 İrsaliyedeki miktar ile kabul edilen miktar ayrı sütunlara yazılır. Hasarlı ve yanlış kodlu parça gelen miktara eklenmez, ayrı listede kapanana kadar izlenir. Ayrıntısı [eksik parça ve raf modülü](/yazilar/eksik-parca-ve-raf-modulu) yazısında.
 
@@ -95,18 +95,18 @@ Aşağıdaki durumlardan biri görünürse kayıt aynı gün düzeltilir:
 | Gelen, toplamdan fazla | Fazla sevk ya da eski revizyon | Son revizyonla karşılaştırın, sevkiyatı durdurun |
 | Teslim, gelenden fazla | Fişi olmayan kabul ya da yanlış kod | İrsaliyeleri kod kod kontrol edin |
 | Montajı yapılan, teslimden fazla | Fişsiz malzeme ya da şişmiş ilerleme | Sahada modülleri sayın |
-| Taşeronda iki haftalık işten fazlası | Gereğinden fazla talep | Yeni teslimi bekletin, fazlasını depoya alın |
+| Taşeronda 2 haftalık işten fazlası | Gereğinden fazla talep | Yeni teslimi bekletin, fazlasını depoya alın |
 
 ## Üretim tarafının takibi
 
-Üretici “üretim %70” dediğinde bu bilgiyle sevkiyat planlanamaz. Her hafta kod bazında dört sayı isteyin:
+Üretici “üretim %70” dediğinde bu bilgiyle sevkiyat planlanamaz. Her hafta kod bazında 4 sayı isteyin:
 
 1. Kesimi ve deliği biten
 2. Kaynağı biten
 3. Boyası ya da galvanizi biten
 4. Paketlenmiş, etiketlenmiş ve sevke hazır
 
-Planda yalnızca dördüncü sayıyı kullanın. Kaplamadan dönmemiş parça gelecek hafta sahada olmayabilir. Kritik ürünlerde fabrikaya gidip hazır paketleri sayın ve paket etiketlerini listeyle karşılaştırın.
+Planda yalnızca 4. sayıyı kullanın. Kaplamadan dönmemiş parça gelecek hafta sahada olmayabilir. Kritik ürünlerde fabrikaya gidip hazır paketleri sayın ve paket etiketlerini listeyle karşılaştırın.
 
 Sevkiyatı tonaja göre değil **modül sırasına göre** isteyin. Üreticinin işine tek çeşit ürünle dolu bir kamyon gelir, sahanın işine ise bir bölgeyi tamamlayan karışık yük. Paketleme listesinde her kolinin modül ya da bölge kodu yazmalıdır.
 
@@ -121,9 +121,9 @@ Taşeron, sözleşmeyle bir envanter sorumlusu görevlendirmeyi kabul etmelidir.
 - Hangi modülde hangi malzemenin kullanıldığını ustabaşından alıp işler.
 - Mesai bitmeden günlük envanter raporunu gönderir: gelen, teslim alınan, kullanılan, hasarlı, eksik.
 
-**Her hafta:** Ortak sayıma katılır ve önümüzdeki iki haftanın malzeme talebini hazırlar.
+**Her hafta:** Ortak sayıma katılır ve önümüzdeki 2 haftanın malzeme talebini hazırlar.
 
-Bu kişi taşeronun çalışanıdır, bu yüzden tek kontrol o olamaz. Depo kaydını ana yüklenici kendisi tutar, iki kayıt her hafta karşılaştırılır. Ücret, izin ve çalışma talimatı da taşeronda kalır. Ana yüklenici rapor ister, personeli yönetmez; bu sınırı sözleşmede hukuk birimiyle birlikte yazın.
+Bu kişi taşeronun çalışanıdır, bu yüzden tek kontrol o olamaz. Depo kaydını ana yüklenici kendisi tutar, 2 kayıt her hafta karşılaştırılır. Ücret, izin ve çalışma talimatı da taşeronda kalır. Ana yüklenici rapor ister, personeli yönetmez; bu sınırı sözleşmede hukuk birimiyle birlikte yazın.
 
 ## Sözleşme maddeleri
 
@@ -143,7 +143,7 @@ Süre ve oranlar (…) işe göre doldurulur, metin imzadan önce hukuk inceleme
 
 ## Excel düzeni
 
-Başlangıç için altı sayfalık bir Excel dosyası yeter. Her hareket bir satırdır, eski satırlar silinmez.
+Başlangıç için 6 sayfalık bir Excel dosyası yeter. Her hareket bir satırdır, eski satırlar silinmez.
 
 | Sayfa | Sütunlar | Kim doldurur? |
 |---|---|---|
@@ -151,7 +151,7 @@ Başlangıç için altı sayfalık bir Excel dosyası yeter. Her hareket bir sat
 | Üretim | Hafta, kod, kesim, kaynak, kaplama, sevke hazır | Üretici |
 | İrsaliye | Tarih, irsaliye no, kod, irsaliye adedi, sayılan, hasarlı, yanlış kodlu, kabul edilen | Depo sorumlusu |
 | Teslim | Tarih, fiş no, kod, modül, verilen, iade, teslim alan | Depo sorumlusu |
-| Sayım | Tarih, kod, yer, sayılan, kayıttaki, fark, neden | İki taraf |
+| Sayım | Tarih, kod, yer, sayılan, kayıttaki, fark, neden | 2 taraf |
 | Özet | Kod bazında bütün miktarlar ve farklar | Formül, elle yazılmaz |
 
 Özet sayfasındaki formüller basittir. Kod A sütununda olsun:
@@ -166,7 +166,7 @@ Toplam B, montajı yapılan miktar E sütununda durur. E, günlük ilerleme rapo
 
 ## Haftalık sayım
 
-Her hafta her şeyi saymak gerekmez. Montajı durdurabilecek ürünleri her hafta, kalanları ayda bir sayın. Hesap iki örnekte şöyle işler:
+Her hafta her şeyi saymak gerekmez. Montajı durdurabilecek ürünleri her hafta, kalanları ayda bir sayın. Hesap 2 örnekte şöyle işler:
 
 | Taşerondaki malzeme | KR-27 kiriş | CV-16 cıvata |
 |---|---:|---:|
@@ -213,11 +213,11 @@ Ekip günde 4 modülün çelik montajını yapıyor. Yettiği modül sayısını
 
 Çaprazda malzeme 9 gün yetiyor, yenisi 10 günde geliyor. Bugün çağrılsa bile ekip bir gün bekler. Bir günlük iş 20 çaprazdır; bu kadarlık küçük bir partiyi öne almak, vinci ve ekibi bekletmekten çoğu zaman ucuzdur. Beklemenin tutarını [vinç beklemesi ve ekip](/yazilar/vinc-beklemesi-ve-ekip) yazısındaki gibi hesaplayabilirsiniz.
 
-Günlük hızı son iki haftanın gerçekleşen ortalamasından alın. Hız artarsa bütün tarihler öne gelir.
+Günlük hızı son 2 haftanın gerçekleşen ortalamasından alın. Hız artarsa bütün tarihler öne gelir.
 
 ## Genel çelik imalatı
 
-Fabrika, hangar ya da köprü gibi işlerde aynı üç miktar geçerlidir, takip birimi değişir. Raf ürünleri birbirinin aynısıdır; çelik yapıda ise parçaların çoğu tektir ve kendi montaj numarasıyla izlenir.
+Fabrika, hangar ya da köprü gibi işlerde aynı 3 miktar geçerlidir, takip birimi değişir. Raf ürünleri birbirinin aynısıdır; çelik yapıda ise parçaların çoğu tektir ve kendi montaj numarasıyla izlenir.
 
 | Konu | AS/RS rafı | Genel çelik imalatı |
 |---|---|---|
@@ -237,7 +237,7 @@ Fabrika, hangar ya da köprü gibi işlerde aynı üç miktar geçerlidir, takip
 | Aks 7–9 | 126 | 15 | 0 | Erken gelen parçalar |
 | **Toplam** | **420** | **260** | **156** | **%62 geldi** |
 
-Parçaların %62’si sahada, ama malzemesi tam olan tek bölge Aks 1–3. Aks 7–9’un 15 parçası yer kaplarken Aks 3–5 yedi parça bekliyor. Fabrikadan istenecek ilk şey bu yedi parçanın numarasıyla sevk tarihidir.
+Parçaların %62’si sahada, ama malzemesi tam olan tek bölge Aks 1–3. Aks 7–9’un 15 parçası yer kaplarken Aks 3–5 7 parça bekliyor. Fabrikadan istenecek ilk şey bu 7 parçanın numarasıyla sevk tarihidir.
 
 ## Başlangıç kontrolü
 
@@ -251,13 +251,13 @@ Parçaların %62’si sahada, ama malzemesi tam olan tek bölge Aks 1–3. Aks 7
 - Kayıp payı, birim bedeller ve iade usulü sözleşme ekinde.
 - Paketleme listesinde modül ya da bölge kodu yazıyor.
 - İstif alanı bölgelere ayrıldı, cıvata için kapalı ve kilitli yer hazır.
-- Teslim fişi numaralı ve iki imzalı.
+- Teslim fişi numaralı ve 2 imzalı.
 - Haftalık sayımın günü ve katılacak kişiler belli.
 - Her ürünün temin süresi üreticiden yazılı alındı.
 
 <div data-gorsel="kontrol-kapa"></div>
 
-Sevkiyat tarihlerini [üç haftalık plana](/sablonlar/uc-haftalik-detay-plan-sablonu) işlerseniz malzemesi hazır olmayan iş plana girmez.
+Sevkiyat tarihlerini [3 haftalık plana](/sablonlar/uc-haftalik-detay-plan-sablonu) işlerseniz malzemesi hazır olmayan iş plana girmez.
 
 ## Sık sorulan sorular
 
@@ -267,8 +267,8 @@ Taşeron öder ve teklifine baştan ekler. Şart sonradan getirilirse ek bedel t
 **Barkod ya da QR kod gerekli mi?**
 Şart değil. Kod listesi ve teslim fişi oturduktan sonra etiket okutmak hız kazandırır. Kayıt düzeni yoksa yanlış bilgi yalnızca daha hızlı girilir.
 
-**Küçük bir işte de üç miktar ayrı mı tutulmalı?**
-Evet, ama kod sayısı azalır. Yirmi kodluk bir işte aynı dosyayı haftada bir güncellemek çoğu zaman yeterlidir.
+**Küçük bir işte de 3 miktar ayrı mı tutulmalı?**
+Evet, ama kod sayısı azalır. 20 kodluk bir işte aynı dosyayı haftada bir güncellemek çoğu zaman yeterlidir.
 
 **Taşeronun deposu ayrı mı olmalı?**
 Mümkünse evet. Teslim edilen malzeme ana yüklenicinin istifinde kalırsa sayımda kimin elinde olduğu ayrılamaz.

@@ -8,11 +8,11 @@ category: Kalite
 tags: [AS/RS, WMS, WCS, SPS, Regalbediengerät, automatisches Lager, Inbetriebnahme]
 ---
 
-Der Auftrag ist im WMS offen, der Förderer ist leer und das Regalbediengerät bereit. Welcher Datensatz fehlt, wenn man nur diese drei Tatsachen kennt?
+Der Auftrag ist im WMS offen, der Förderer ist leer und das Regalbediengerät bereit. Welcher Datensatz fehlt, wenn man nur diese 3 Tatsachen kennt?
 
 Zusammen beweisen sie nicht, ob die Palette das Regal verlassen hat. Sie zeigen nur, dass der Auftrag nicht abgeschlossen ist. Grenzen Sie die Suche auf eine Palettennummer ein und lesen Sie ihre Datensätze der Reihe nach. Palette, Uhrzeiten und Anlagenaufbau unten sind ein Beispiel.
 
-## Drei Systeme, drei Aufgaben
+## 3 Systeme, 3 Aufgaben
 
 ![Weg eines Palettendatensatzes zwischen WMS, WCS und SPS](/yazilar/saha/palet-izi-de.svg)
 
@@ -77,10 +77,10 @@ Sind Ihnen die Teile der Anlage neu, beginnen Sie mit [Was ist ein AS/RS?](/de/p
 ## Häufige Fragen
 
 **Was, wenn die Systemuhren nicht übereinstimmen?**
-Zuerst synchronisieren und die Abweichung notieren. Schon zwei Sekunden Unterschied zwischen drei Systemen können die Reihenfolge der Ereignisse umkehren.
+Zuerst synchronisieren und die Abweichung notieren. Schon 2 Sekunden Unterschied zwischen 3 Systemen können die Reihenfolge der Ereignisse umkehren.
 
 **Braucht bei derselben Störung jede Palette einen eigenen Eintrag?**
-Ja, wenn auch einen kurzen. Drei an einem Sensor stehende Paletten haben dieselbe Ursache, aber die Zahl der Wiederholungen bestimmt, wie dringend die Behebung ist.
+Ja, wenn auch einen kurzen. 3 an einem Sensor stehende Paletten haben dieselbe Ursache, aber die Zahl der Wiederholungen bestimmt, wie dringend die Behebung ist.
 
 **Ändert sich die Reihenfolge in einem Lager ohne WCS?**
 Ja. Setzen Sie in diese Zeile die Software, die Transportaufträge und Übergaben führt. Die Spur bleibt gleich: Auftrag, Transportauftrag, Bewegung, Übergabe, Bestand.

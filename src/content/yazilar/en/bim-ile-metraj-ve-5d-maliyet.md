@@ -11,7 +11,7 @@ tags: [BIM, 5D, quantity-takeoff, cost, digital-construction]
 
 Before using model quantities for payment, check the measurement rules in the contract. The same concrete can be measured twice where a beam meets a slab. Pick one floor first and compare the model volume with the drawing. Once you can explain the difference, apply the calculation to the other floors.
 
-BIM (Building Information Modelling) keeps a three-dimensional model together with quantity, material and location data. Linking the programme gives **4D**; linking cost gives **5D**.
+BIM (Building Information Modelling) keeps a 3-dimensional model together with quantity, material and location data. Linking the programme gives **4D**; linking cost gives **5D**.
 
 ## Model take-off
 
@@ -25,7 +25,7 @@ BIM (Building Information Modelling) keeps a three-dimensional model together wi
 2. **The level of development may be insufficient.** The design model may not contain reinforcement, anchors or small details. Which item will be measured from the model and which by the traditional method should be decided at the start.
 3. **Modelling errors pass into the quantities.** Overlapping elements, wrong material assignments or walls modelled twice change the total quantity. Clash detection is also part of the quantity check.
 
-## One slab, two revisions
+## One slab, 2 revisions
 
 The example slab is 12.00 × 8.00 m. In revision A it is 15 cm thick. In revision B it becomes 18 cm and a 2.00 × 1.50 m shaft is opened. The shaft is in the architectural model but has not been cut out of the slab in the structural model.
 
@@ -50,7 +50,7 @@ When model elements are linked to activities in the [work programme](/en/posts/c
 
 ## Where to start?
 
-- Measure the concrete volume of one slab in two ways first: from the model and from the drawing.
+- Measure the concrete volume of one slab in 2 ways first: from the model and from the drawing.
 - Write the reason for the difference and the model version on the take-off sheet.
 - Put the modelling and classification rules in writing.
 - Set up a common data environment on the document side; I described the routine in the [document control post](/en/posts/construction-document-control-and-revisions).

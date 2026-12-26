@@ -1,15 +1,15 @@
 ---
-title: "Ce que coûtent deux allées de plus à capacité égale"
+title: "Ce que coûtent 2 allées de plus à capacité égale"
 seo: "De quoi dépend le coût d’un entrepôt AS/RS ?"
-description: "Comment le passage de six à huit allées change-t-il le budget d’un entrepôt de 55 000 palettes ? Transstockeurs, rails et automatisme comparés."
-answer: "Avec un objectif de 55 000 palettes et une emprise d’environ 7 425 m² inchangés, passer de six à huit allées augmente le budget de l’exemple de 1 503 248 € (8,9 %) ; environ 64 % de l’écart vient des transstockeurs, des rails et des convoyeurs. Le budget total dépend de la capacité et de la géométrie, de l’acier, des machines, du logiciel, des travaux, des indices, des taux de change et du périmètre."
+description: "Comment le passage de 6 à 8 allées change-t-il le budget d’un entrepôt de 55 000 palettes ? Transstockeurs, rails et automatisme comparés."
+answer: "Avec un objectif de 55 000 palettes et une emprise d’environ 7 425 m² inchangés, passer de 6 à 8 allées augmente le budget de l’exemple de 1 503 248 € (8,9 %) ; environ 64 % de l’écart vient des transstockeurs, des rails et des convoyeurs. Le budget total dépend de la capacité et de la géométrie, de l’acier, des machines, du logiciel, des travaux, des indices, des taux de change et du périmètre."
 date: 2026-11-27
 updated: 2026-12-22
 category: Maliyet
 tags: [AS/RS, entrepôt, coût, rayonnage, appel d’offres]
 ---
 
-Avec un objectif de 55 000 palettes et la même emprise, le budget de l’exemple augmente de **1 503 248 €** quand on passe de six allées à huit. Quelle part vient des transstockeurs, et quelle part des rails et de l’automatisme ?
+Avec un objectif de 55 000 palettes et la même emprise, le budget de l’exemple augmente de **1 503 248 €** quand on passe de 6 allées à 8. Quelle part vient des transstockeurs, et quelle part des rails et de l’automatisme ?
 
 Un système automatisé de stockage et de déstockage (**AS/RS**) utilise la hauteur : des rayonnages plus hauts peuvent créer plus d’emplacements sur la même emprise. Nous commençons par les postes du budget, puis nous détaillons cette comparaison. La structure est celle de l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey).
 
@@ -43,7 +43,7 @@ Frais généraux, marge, aléas et TVA s’ajoutent en dernier. Si le périmètr
 
 ## 6 ou 8 allées
 
-Pour voir l’effet du nombre d’allées, nous gardons constants l’objectif (55 000 palettes), la hauteur (30 m), le nombre de niveaux (15), la profondeur (double) et le périmètre. Deux implantations ont été dessinées à part : avec 6 allées, le bâtiment fait 165 × 45 m, avec 8 allées 126 × 58,9 m. L’emprise est d’environ 7 425 m² dans les deux cas, l’acier de 5 500 t, et il y a 2 448 montants. Avec des palettes Europe (800 × 1200), les deux contiennent 55 000 palettes. Chaque allée a son transstockeur ; le nombre de machines passe donc de 6 à 8.
+Pour voir l’effet du nombre d’allées, nous gardons constants l’objectif (55 000 palettes), la hauteur (30 m), le nombre de niveaux (15), la profondeur (double) et le périmètre. 2 implantations ont été dessinées à part : avec 6 allées, le bâtiment fait 165 × 45 m, avec 8 allées 126 × 58,9 m. L’emprise est d’environ 7 425 m² dans les 2 cas, l’acier de 5 500 t, et il y a 2 448 montants. Avec des palettes Europe (800 × 1200), les 2 contiennent 55 000 palettes. Chaque allée a son transstockeur ; le nombre de machines passe donc de 6 à 8.
 
 <div data-gorsel="koridor"></div>
 
@@ -56,7 +56,7 @@ Pour voir l’effet du nombre d’allées, nous gardons constants l’objectif (
 | **Total** | **16 799 502 €** | **18 302 750 €** | **+1 503 248 € (8,9 %)** |
 | Par palette | 305 € | 333 € | +28 € |
 
-Environ 64 % de l’écart viennent de la mécanique et 6 % du logiciel, de l’électricité et des essais. Le nombre de grues à tour dépend du tonnage, les deux implantations en utilisent donc 2 sur rails ; la main-d’œuvre supplémentaire allonge alors le planning de 12 à 13 mois et augmente aussi les frais de chantier, de caution et de financement. Pour comparer le débit horaire, comptez l’attente aux postes d’entrée et de sortie ; le nombre de machines seul ne donne pas le débit du système. Ajouter une septième machine de réserve aux mêmes 6 allées porte le total à 17 191 283 € ; si elle ne peut pas changer d’allée, la capacité n’augmente pas.
+Environ 64 % de l’écart viennent de la mécanique et 6 % du logiciel, de l’électricité et des essais. Le nombre de grues à tour dépend du tonnage, les 2 implantations en utilisent donc 2 sur rails ; la main-d’œuvre supplémentaire allonge alors le planning de 12 à 13 mois et augmente aussi les frais de chantier, de caution et de financement. Pour comparer le débit horaire, comptez l’attente aux postes d’entrée et de sortie ; le nombre de machines seul ne donne pas le débit du système. Ajouter une septième machine de réserve aux mêmes 6 allées porte le total à 17 191 283 € ; si elle ne peut pas changer d’allée, la capacité n’augmente pas.
 
 **Date des prix et périmètre :** 21 décembre 2026, 55,00 ₺/€. Compris : charpente autoportante, automatisme, logiciel, protection incendie, études et frais de chantier ; non compris : terrain, radier, toiture et bardage (à la charge du client), bâtiment de bureaux, marge et TVA. Les données sont le scénario de référence de l’outil, pas un projet réel.
 

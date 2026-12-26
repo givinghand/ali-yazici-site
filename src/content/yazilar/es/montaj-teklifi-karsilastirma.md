@@ -1,18 +1,18 @@
 ---
 title: "¿Qué queda fuera del precio por tonelada en una oferta de montaje?"
 seo: "Comparar ofertas de montaje más allá del precio por tonelada"
-description: "Lleve dos ofertas de montaje de las mismas 1.000 toneladas al mismo alcance: grúa, gruista, descarga, plus de turno y medida de la tonelada."
+description: "Lleve 2 ofertas de montaje de las mismas 1.000 toneladas al mismo alcance: grúa, gruista, descarga, plus de turno y medida de la tonelada."
 answer: "Los precios por tonelada solo se pueden comparar con el mismo alcance. Grúa, gruista, descarga, plus de turno, movilización, esperas y la forma de medir la tonelada varían de una oferta a otra. En el ejemplo, una oferta que parece un 12 % más cara resulta 2.000 € más barata al sumar lo que falta; si las toneladas se pesan en báscula, el orden vuelve a cambiar."
 date: 2026-12-22
 category: Maliyet
 tags: [oferta, montaje, subcontratista, estructura metálica, comparación de ofertas, precio unitario, contrato]
 ---
 
-Dos ofertas para el mismo tonelaje se separan un 12 %. La primera incluye la grúa; la segunda cobra aparte hasta el gruista.
+2 ofertas para el mismo tonelaje se separan un 12 %. La primera incluye la grúa; la segunda cobra aparte hasta el gruista.
 
-El precio por tonelada es una cifra corta, así que se lee primero. Pero la diferencia suele venir de lo que incluye el precio y no de la cuadrilla. Las dos ofertas y todos los importes de abajo son ejemplos.
+El precio por tonelada es una cifra corta, así que se lee primero. Pero la diferencia suele venir de lo que incluye el precio y no de la cuadrilla. Las 2 ofertas y todos los importes de abajo son ejemplos.
 
-## Dos ofertas a primera vista
+## 2 ofertas a primera vista
 
 | | Oferta A | Oferta B |
 |---|---:|---:|
@@ -24,7 +24,7 @@ A parece 24.000 €, es decir un 12 %, más cara que B. Mientras no se abran la
 
 ## Igualar el alcance
 
-Busque cada partida en las dos ofertas y márquela como «incluida», «no incluida» o «no indicada». Lo no indicado trátelo como no incluido y pregunte al ofertante.
+Busque cada partida en las 2 ofertas y márquela como «incluida», «no incluida» o «no indicada». Lo no indicado trátelo como no incluido y pregunte al ofertante.
 
 | Partida | A | B | Suma a A | Suma a B |
 |---|---|---|---:|---:|
@@ -43,7 +43,7 @@ Anote la fuente de cada importe sumado: la oferta de un proveedor, una factura d
 
 ## ¿Qué tonelada?
 
-El tonelaje también forma parte del alcance. El pago puede basarse en tres pesos:
+El tonelaje también forma parte del alcance. El pago puede basarse en 3 pesos:
 
 - **Calculado con los planos:** según medidas de perfiles y chapas,
 - **Según la lista de fabricación:** con placas de unión, tornillos y un aumento por soldadura,
@@ -63,11 +63,11 @@ Algunas condiciones no entran en el total, pero cambian la oferta:
 | Montaje por día | 14 t | 11 t | La grúa y la cuadrilla detrás de la cifra |
 | Duración del montaje | 72 días laborables | 91 días laborables | Fecha final y fechas intermedias |
 
-A monta 1.000 toneladas en 72 días laborables, B en 91. Con seis días por semana, las 12 semanas de grúa de la tabla alcanzan para A, pero no para B. Con una grúa a 1.750 € por semana, 19 días laborables más suman unos 5.500 €.
+A monta 1.000 toneladas en 72 días laborables, B en 91. Con 6 días por semana, las 12 semanas de grúa de la tabla alcanzan para A, pero no para B. Con una grúa a 1.750 € por semana, 19 días laborables más suman unos 5.500 €.
 
 ## Fijar la fecha de los precios
 
-Las dos ofertas necesitan la misma fecha, moneda y plazo de validez. Si una usa precios de mayo y la otra de septiembre, llévelas al mismo día antes de comparar. Escriba el tipo de cambio y el mes del índice en la cabecera de la tabla. En ofertas en liras turcas, una con [revisión de precios](/es/posts/price-escalation-calculation-turkish-public-works) y otra sin ella no van en la misma línea.
+Las 2 ofertas necesitan la misma fecha, moneda y plazo de validez. Si una usa precios de mayo y la otra de septiembre, llévelas al mismo día antes de comparar. Escriba el tipo de cambio y el mes del índice en la cabecera de la tabla. En ofertas en liras turcas, una con [revisión de precios](/es/posts/price-escalation-calculation-turkish-public-works) y otra sin ella no van en la misma línea.
 
 ## Antes de decidir
 

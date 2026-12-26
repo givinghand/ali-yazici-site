@@ -9,9 +9,9 @@ category: Dijital inşaat
 tags: [BIM, 5D, medición, coste, construcción digital]
 ---
 
-Antes de certificar con cantidades del modelo, revise las reglas de medición del contrato. Donde una viga se une a una losa, el mismo hormigón puede medirse dos veces. Elija primero una planta y compare el volumen del modelo con el plano. Cuando sepa explicar la diferencia, aplique el cálculo a las demás.
+Antes de certificar con cantidades del modelo, revise las reglas de medición del contrato. Donde una viga se une a una losa, el mismo hormigón puede medirse 2 veces. Elija primero una planta y compare el volumen del modelo con el plano. Cuando sepa explicar la diferencia, aplique el cálculo a las demás.
 
-BIM (Building Information Modelling) reúne un modelo en tres dimensiones con datos de cantidad, material y ubicación. Al vincular el programa se obtiene **4D**; al vincular el coste, **5D**.
+BIM (Building Information Modelling) reúne un modelo en 3 dimensiones con datos de cantidad, material y ubicación. Al vincular el programa se obtiene **4D**; al vincular el coste, **5D**.
 
 ## Medición del modelo
 
@@ -23,9 +23,9 @@ BIM (Building Information Modelling) reúne un modelo en tres dimensiones con da
 
 1. **La regla de medición puede ser otra.** La del modelo quizá no coincida con la del contrato. Cruces de viga y losa, huecos y mermas se aplican aparte. Explico estas reglas en el [artículo de medición](/es/posts/quantity-takeoff-accuracy).
 2. **El nivel de detalle puede no bastar.** El modelo de proyecto quizá no tenga armaduras, anclajes ni detalles pequeños. Decida al principio qué partida se mide en el modelo y cuál de forma tradicional.
-3. **Los errores de modelado pasan a las cantidades.** Elementos solapados, materiales mal asignados o muros modelados dos veces cambian el total. La detección de colisiones también forma parte del control de cantidades.
+3. **Los errores de modelado pasan a las cantidades.** Elementos solapados, materiales mal asignados o muros modelados 2 veces cambian el total. La detección de colisiones también forma parte del control de cantidades.
 
-## Una losa, dos revisiones
+## Una losa, 2 revisiones
 
 La losa del ejemplo mide 12,00 × 8,00 m. En la revisión A tiene 15 cm de espesor. En la B pasa a 18 cm y se abre un hueco de 2,00 × 1,50 m. El hueco está en el modelo de arquitectura, pero no se recortó de la losa en el de estructura.
 
@@ -50,7 +50,7 @@ Cuando los elementos se vinculan a las actividades del [programa de obra](/es/po
 
 ## ¿Por dónde empezar?
 
-- Mida primero el volumen de hormigón de una losa de dos formas: del modelo y del plano.
+- Mida primero el volumen de hormigón de una losa de 2 formas: del modelo y del plano.
 - Escriba el motivo de la diferencia y la versión del modelo en la hoja de medición.
 - Ponga por escrito las reglas de modelado y clasificación.
 - Prepare un entorno común de datos para los documentos; describo la rutina en el [artículo de control documental](/es/posts/construction-document-control-and-revisions).

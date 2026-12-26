@@ -169,7 +169,7 @@
   {
    "ad": "Metraj",
    "tur": "G",
-   "tr": "Uzunluk, alan ve hacim. Boşluğu eksi satırla düşün; ikinci ölçüm farkı sınırı aşarsa satır işaretlenir.",
+   "tr": "Uzunluk, alan ve hacim. Boşluğu eksi satırla düşün; 2. ölçüm farkı sınırı aşarsa satır işaretlenir.",
    "en": "Length, area and volume. Deduct openings on minus rows; rows are flagged when the second measurement differs."
   },
   {
@@ -199,8 +199,8 @@
   {
    "ad": "Ölçüm kuralı",
    "tur": "H",
-   "tr": "Aynı perde, iki kural: boşluk düşülür söve eklenir ya da küçük boşluk düşülmez.",
-   "en": "One wall, two rules: deduct the opening and add reveals, or ignore small openings."
+   "tr": "Aynı perde, 2 kural: boşluk düşülür söve eklenir ya da küçük boşluk düşülmez.",
+   "en": "One wall, 2 rules: deduct the opening and add reveals, or ignore small openings."
   },
   {
    "ad": "Pafta listesi",
@@ -275,8 +275,8 @@
   {
    "ad": "Personel",
    "tur": "G",
-   "tr": "Taşeron, meslek ve vardiya bazında kişi. İki vardiyada da çalışanlar bir kez sayılır.",
-   "en": "People by subcontractor, trade and shift. Those working two shifts are counted once."
+   "tr": "Taşeron, meslek ve vardiya bazında kişi. 2 vardiyada da çalışanlar bir kez sayılır.",
+   "en": "People by subcontractor, trade and shift. Those working 2 shifts are counted once."
   },
   {
    "ad": "Makine",
@@ -325,7 +325,7 @@
   {
    "ad": "Kontrol listesi",
    "tur": "G",
-   "tr": "“Hayır” seçilen madde; düzeltme, sorumlu ve ikinci kontrol yazılmadan kapanmaz.",
+   "tr": "“Hayır” seçilen madde; düzeltme, sorumlu ve 2. kontrol yazılmadan kapanmaz.",
    "en": "A “No” item stays open until correction, owner and second check are recorded."
   },
   {
@@ -381,8 +381,8 @@
   {
    "ad": "PPC",
    "tur": "C",
-   "tr": "Haftalık PPC, dört haftalık ortalama ve bitmeyen işlerin nedenleri.",
-   "en": "Weekly PPC, four-week average and reasons for missed work."
+   "tr": "Haftalık PPC, 4 haftalık ortalama ve bitmeyen işlerin nedenleri.",
+   "en": "Weekly PPC, 4-week average and reasons for missed work."
   },
   {
    "ad": "Haftalık form",
@@ -437,8 +437,8 @@
   {
    "ad": "Vade",
    "tur": "G",
-   "tr": "Aynı harcama, iki tahsilat gecikmesi: vadenin finansman ihtiyacına etkisi.",
-   "en": "Same spend, two payment delays: what the terms do to the financing need."
+   "tr": "Aynı harcama, 2 tahsilat gecikmesi: vadenin finansman ihtiyacına etkisi.",
+   "en": "Same spend, 2 payment delays: what the terms do to the financing need."
   }
  ],
  "kazanilmis-deger-evm-sablonu": [

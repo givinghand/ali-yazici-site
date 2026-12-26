@@ -23,7 +23,7 @@ Je décris seulement ce que j’ai vu sur les chantiers où j’ai travaillé.
 
 En Nouvelle-Zélande, une fois le **building consent** accordé, le travail avance par des **contrôles** : des inspecteurs de la municipalité visitent le chantier à des étapes fixes. Pour les fondations, les armatures, l’ossature et les réseaux avant fermeture, on ne passe pas à l’étape suivante sans accord. Les rendez-vous de contrôle étaient donc des tâches du programme de la semaine.
 
-Un exemple simple montre l’effet sur le calendrier : si le contrôle avant pose des plaques trouve un seul défaut, la cloison ne peut pas être fermée et il faut un nouveau rendez-vous. S’il est à trois jours ouvrés et que quatre plaquistes attendent derrière, la perte est de 3 jours × 4 personnes = **12 jours-personne**, alors que la réparation prend peut-être une demi-heure. Ces chiffres illustrent l’effet et ne viennent pas d’un projet précis. Le **contrôle interne** fait un jour plus tôt avec la même liste devait réduire ce risque d’attente.
+Un exemple simple montre l’effet sur le calendrier : si le contrôle avant pose des plaques trouve un seul défaut, la cloison ne peut pas être fermée et il faut un nouveau rendez-vous. S’il est à 3 jours ouvrés et que 4 plaquistes attendent derrière, la perte est de 3 jours × 4 personnes = **12 jours-personne**, alors que la réparation prend peut-être une demi-heure. Ces chiffres illustrent l’effet et ne viennent pas d’un projet précis. Le **contrôle interne** fait un jour plus tôt avec la même liste devait réduire ce risque d’attente.
 
 ## Quantités et commandes
 

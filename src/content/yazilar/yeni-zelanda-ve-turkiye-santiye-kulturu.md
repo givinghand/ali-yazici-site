@@ -23,7 +23,7 @@ Burada yalnızca çalıştığım şantiyelerde gördüklerimi anlatıyorum.
 
 Yeni Zelanda'da yapı ruhsatı (**building consent**) alındıktan sonra iş, belediyenin aşama denetimlerine (inspection) göre ilerler. Temel, donatı, yapı iskeleti ve kapatılmadan önceki tesisat gibi aşamalarda onay alınmadan sonraki aşamaya geçilmez. Bu yüzden haftalık programda denetim randevuları da birer iş olarak yer alıyordu.
 
-Bunun takvime etkisini gösteren sade bir örnek: kapatma öncesi denetimde tek bir eksik bulunursa duvar kapatılamaz ve yeni bir randevu beklenir. Randevu üç iş günü sonraya veriliyorsa ve arkada dört kişilik alçıpan ekibi varsa kayıp 3 gün × 4 kişi = **12 kişi-gün** eder; eksiğin giderilmesi ise yarım saat sürebilir. Rakamlar etkiyi anlatmak için seçilmiştir, belirli bir projeye ait değildir. Bir gün önce aynı listeyle yaptığımız **iç denetim**, bu bekleme riskini azaltmak içindi.
+Bunun takvime etkisini gösteren sade bir örnek: kapatma öncesi denetimde tek bir eksik bulunursa duvar kapatılamaz ve yeni bir randevu beklenir. Randevu 3 iş günü sonraya veriliyorsa ve arkada 4 kişilik alçıpan ekibi varsa kayıp 3 gün × 4 kişi = **12 kişi-gün** eder; eksiğin giderilmesi ise yarım saat sürebilir. Rakamlar etkiyi anlatmak için seçilmiştir, belirli bir projeye ait değildir. Bir gün önce aynı listeyle yaptığımız **iç denetim**, bu bekleme riskini azaltmak içindi.
 
 ## Metraj ve sipariş disiplini
 

@@ -9,9 +9,9 @@ category: Saha notları
 tags: [site-management, reporting, documents, payments, basics]
 ---
 
-Eighteen formwork workers were on the day shift and ten on the evening shift. Four people worked both. The daily report shows **24 different formwork workers**; to find the total hours you need each person's start and finish time.
+18 formwork workers were on the day shift and 10 on the evening shift. 4 people worked both. The daily report shows **24 different formwork workers**; to find the total hours you need each person's start and finish time.
 
-A daily site report should show who was on site, what they completed and why any work stopped. Three months later the same record is opened again for a payment or a time claim.
+A daily site report should show who was on site, what they completed and why any work stopped. 3 months later the same record is opened again for a payment or a time claim.
 
 ## Why the daily report matters
 
@@ -53,11 +53,11 @@ The rain delay reads as one line of the report:
 |---|---|---|---|
 | 10:15–11:45 (1.50 h) | Rain | Block B level 4 pour moved to 12:30, concrete crew of 6 waited | F-0412, pre-pour check form |
 
-The 51 people are found like this: formwork 18 + 10 − 4 = 24, other crews 12 + 6 + 4 + 5 = 27. Nobody in these crews appears on two lists; if someone did, they would also be subtracted once.
+The 51 people are found like this: formwork 18 + 10 − 4 = 24, other crews 12 + 6 + 4 + 5 = 27. Nobody in these crews appears on 2 lists; if someone did, they would also be subtracted once.
 
-Multiply the waiting time by the number of people: rain 6 × 1.50 = 9.0, crane 18 × 0.75 = 13.5 person-hours. Waiting that day came to **22.5 person-hours**. Instead of "work was disrupted by rain", write the time, the crew and the number of people. The sum changes if part of the crew moves to other work: [the crane waited two hours, what about the crew?](/en/posts/crane-waiting-time-and-crew)
+Multiply the waiting time by the number of people: rain 6 × 1.50 = 9.0, crane 18 × 0.75 = 13.5 person-hours. Waiting that day came to **22.5 person-hours**. Instead of "work was disrupted by rain", write the time, the crew and the number of people. The sum changes if part of the crew moves to other work: [the crane waited 2 hours, what about the crew?](/en/posts/crane-waiting-time-and-crew)
 
-"Completed" and "accepted" are two stages. If the work is done but not inspected, add "awaiting inspection" to the line.
+"Completed" and "accepted" are 2 stages. If the work is done but not inspected, add "awaiting inspection" to the line.
 
 ## Tracing one delay
 
@@ -69,7 +69,7 @@ Multiply the waiting time by the number of people: rain 6 × 1.50 = 9.0, crane 1
 | 14 August | Weekly programme | Float of the block B level 4 pour: 0 days, effect half a day |
 | 31 August | Monthly claim file | Sum of days with the same cause and effect on the critical path |
 
-The time, area and photo number must be the same in all five documents; if they differ, correct that first. The notice period differs by contract; learn it in the first week and write it at the top of the template.
+The time, area and photo number must be the same in all 5 documents; if they differ, correct that first. The notice period differs by contract; learn it in the first week and write it at the top of the template.
 
 ## Common mistakes
 
@@ -104,7 +104,7 @@ Either works; what matters is that it is kept the same day, in the same layout a
 Usually the site manager or a site engineer they assign. On large projects each block or discipline keeps its own record and the site manager combines them. The site manager's other duties are in [what does a site manager do](/en/posts/what-does-a-site-manager-do).
 
 **Is a daily report the same as the site diary?**
-No. The official site diary (in Türkiye, *şantiye defteri*) is defined by regulation or contract and signed by the parties. The daily report is the firm's own internal record and is usually more detailed. The two complement each other.
+No. The official site diary (in Türkiye, *şantiye defteri*) is defined by regulation or contract and signed by the parties. The daily report is the firm's own internal record and is usually more detailed. The 2 complement each other.
 
 **Is it necessary to add photos?**
 Not always mandatory, but a strong habit. Work that will be covered up (services under slabs, rebar, insulation) is hard to measure and prove later if it is not photographed.

@@ -8,11 +8,11 @@ category: Kalite
 tags: [AS/RS, WMS, WCS, PLC, SRM, automated-warehouse, commissioning, stacker-crane]
 ---
 
-The order is open in the WMS, the conveyor is empty and the crane is ready. Which record do these three facts tell us is missing?
+The order is open in the WMS, the conveyor is empty and the crane is ready. Which record do these 3 facts tell us is missing?
 
 Together they do not prove whether the pallet left the rack. They only show that the order has not closed. Narrow the search to one pallet number and read its records in sequence. The pallet, times and system layout below are illustrative.
 
-## Three systems, three jobs
+## 3 systems, 3 jobs
 
 ![Path of a pallet record between WMS, WCS and PLC](/yazilar/saha/palet-izi-en.svg)
 
@@ -77,10 +77,10 @@ If the parts of the system are new to you, start with [What is an AS/RS?](/en/po
 ## Frequently asked questions
 
 **What if the system clocks do not match?**
-Synchronise them first and note the difference. A drift of only two seconds between three systems can reverse the order of events.
+Synchronise them first and note the difference. A drift of only 2 seconds between 3 systems can reverse the order of events.
 
 **If the same fault repeats, does each pallet need its own record?**
-Yes, even a short one. Three pallets stopped at one sensor share a root cause, but the number of repeats sets the priority of the fix.
+Yes, even a short one. 3 pallets stopped at one sensor share a root cause, but the number of repeats sets the priority of the fix.
 
 **Does the sequence change in a warehouse without a WCS?**
 Yes. Put whichever software keeps the task and handover records in that row. The order of the trace stays the same: order, task, movement, handover, stock.

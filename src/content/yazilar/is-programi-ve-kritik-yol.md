@@ -1,15 +1,15 @@
 ---
-title: "Bir iş iki gün gecikirse kat teslimi de gecikir mi?"
+title: "Bir iş 2 gün gecikirse kat teslimi de gecikir mi?"
 seo: "İş programında kritik yol"
 description: "15 günlük kat programında bolluğu hesaplayın. Kalıp ve tesisat gecikmelerinin bitiş tarihini nasıl etkilediğini karşılaştırın."
-answer: "Gecikme işin bolluğundan azsa ve diğer koşullar aynı kalırsa hayır. Örnek katta tesisat kılıflarının dört gün bolluğu vardır; iki günlük gecikme 15 günlük bitişi değiştirmez. Kalıp ise kritik yoldadır, iki günlük gecikme bitişi 17. güne taşır. Kritik yol, toplam bolluğu sıfır olan işler zinciridir."
+answer: "Gecikme işin bolluğundan azsa ve diğer koşullar aynı kalırsa hayır. Örnek katta tesisat kılıflarının 4 gün bolluğu vardır; 2 günlük gecikme 15 günlük bitişi değiştirmez. Kalıp ise kritik yoldadır, 2 günlük gecikme bitişi 17. güne taşır. Kritik yol, toplam bolluğu sıfır olan işler zinciridir."
 date: 2026-05-15
 updated: 2026-12-22
 category: Planlama
 tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 ---
 
-Örnekte katın tamamlanması 15 gün sürüyor. Tesisat kılıflarında dört gün bolluk var. Diğer koşullar aynı kalırsa bu işteki iki günlük gecikme teslim tarihini değiştirmiyor. Aynı gecikmeyi kritik bir işe uygulayalım: kalıp iki gün gecikirse kat 17. günde biter.
+Örnekte katın tamamlanması 15 gün sürüyor. Tesisat kılıflarında 4 gün bolluk var. Diğer koşullar aynı kalırsa bu işteki 2 günlük gecikme teslim tarihini değiştirmiyor. Aynı gecikmeyi kritik bir işe uygulayalım: kalıp 2 gün gecikirse kat 17. günde biter.
 
 İş programı, bağımlılıklar ve takvimler doğru girildiğinde [gecikmenin etkisini gösterir](https://www.gao.gov/assets/d1689G.pdf). İlerleme bilgisiyle güncellenmeyen bir Gantt şemasından bu cevap okunamaz.
 
@@ -29,9 +29,9 @@ Süre = miktar ÷ (ekip sayısı × ekip verimi). Metraj ve [birim fiyat analizi
 
 Kritik yol, başlangıçtan bitişe **toplam bolluğu (float) sıfır olan** aktiviteler zinciridir. Tarih kısıtı ve farklı çalışma takvimi yoksa bu zincirdeki bir günlük gecikme bitişi bir gün öteler. Pratikte yalnızca kritik yolu değil, bolluğu birkaç gün olan "kritiğe yakın" aktiviteleri de izlemek gerekir; küçük bir aksama onları kritik yapar.
 
-### Altı faaliyetli örnek
+### 6 faaliyetli örnek
 
-Bir katın kaba işini altı faaliyete bölelim. Süreler iş günüdür; faaliyet, 0. günün sonunda başlar kabul edilir.
+Bir katın kaba işini 6 faaliyete bölelim. Süreler iş günüdür; faaliyet, 0. günün sonunda başlar kabul edilir.
 
 | Faaliyet | Öncül | Süre | ES | EF | LS | LF | Bolluk |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -44,17 +44,17 @@ Bir katın kaba işini altı faaliyete bölelim. Süreler iş günüdür; faaliy
 
 <div data-gorsel="ag"></div>
 
-**İleri hesap:** ES, öncüllerin EF değerlerinin en büyüğüdür; EF = ES + süre. E faaliyeti C'yi (10) ve D'yi (6) bekler, bu yüzden 10. günde başlar. **Geri hesap:** LF, ardılların LS değerlerinin en küçüğüdür; LS = LF − süre. **Toplam bolluk** = en geç başlama (LS) − en erken başlama (ES); bitiş tarihini değiştirmeden kullanılabilecek süredir. **Serbest bolluk** ise ardıl işin en erken başlamasını etkilemeyen gecikmedir: D için 10 − 6 = 4 gün. İki saatlik bir duruşun bolluğa göre üç farklı sonucunu [vinç beklemesi örneğinde](/yazilar/vinc-beklemesi-ve-ekip) görebilirsiniz.
+**İleri hesap:** ES, öncüllerin EF değerlerinin en büyüğüdür; EF = ES + süre. E faaliyeti C'yi (10) ve D'yi (6) bekler, bu yüzden 10. günde başlar. **Geri hesap:** LF, ardılların LS değerlerinin en küçüğüdür; LS = LF − süre. **Toplam bolluk** = en geç başlama (LS) − en erken başlama (ES); bitiş tarihini değiştirmeden kullanılabilecek süredir. **Serbest bolluk** ise ardıl işin en erken başlamasını etkilemeyen gecikmedir: D için 10 − 6 = 4 gün. 2 saatlik bir duruşun bolluğa göre 3 farklı sonucunu [vinç beklemesi örneğinde](/yazilar/vinc-beklemesi-ve-ekip) görebilirsiniz.
 
-Kritik yol **A–B–C–E–F** ve kat süresi 15 gün. Tesisat kılıfları dört güne kadar gecikirse kat gecikmez; beşinci gün gecikirse kritik yol D'den geçer. Kalıpta iki günlük gecikme ise bitişi 17. güne taşır.
+Kritik yol **A–B–C–E–F** ve kat süresi 15 gün. Tesisat kılıfları 4 güne kadar gecikirse kat gecikmez; 5. gün gecikirse kritik yol D'den geçer. Kalıpta 2 günlük gecikme ise bitişi 17. güne taşır.
 
-A–B–C–E–F dizisindeki işleri **[üç haftalık plana](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** kişi sayısıyla aktarın, gerçekleşeni [günlük raporda](/yazilar/gunluk-santiye-raporu-nasil-yazilir) saatle kaydedin, ay sonunda parasal karşılığını [kazanılmış değerle](/yazilar/kazanilmis-deger-analizi) okuyun.
+A–B–C–E–F dizisindeki işleri **[3 haftalık plana](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** kişi sayısıyla aktarın, gerçekleşeni [günlük raporda](/yazilar/gunluk-santiye-raporu-nasil-yazilir) saatle kaydedin, ay sonunda parasal karşılığını [kazanılmış değerle](/yazilar/kazanilmis-deger-analizi) okuyun.
 
 ## 5. Kaynak dengeleme
 
-Bağımlılıklara göre doğru görünen bir program, aynı hafta üç kalıp ekibi gerektiriyorsa uygulanamaz. Ekip ve vinç gibi kısıtlı kaynakları programa yüklemek, gerçekçi süreyi ortaya çıkarır. Kule vinç kullanımı, yüksek yapılarda çoğu zaman asıl kısıttır.
+Bağımlılıklara göre doğru görünen bir program, aynı hafta 3 kalıp ekibi gerektiriyorsa uygulanamaz. Ekip ve vinç gibi kısıtlı kaynakları programa yüklemek, gerçekçi süreyi ortaya çıkarır. Kule vinç kullanımı, yüksek yapılarda çoğu zaman asıl kısıttır.
 
-Aynı altı faaliyetle iki örnek. İlkinde tesisat ekibi 5. güne kadar başka katta, ikincisinde kalıp ekibi iki gün geç geliyor:
+Aynı 6 faaliyetle 2 örnek. İlkinde tesisat ekibi 5. güne kadar başka katta, ikincisinde kalıp ekibi 2 gün geç geliyor:
 
 | Dengeleme | Önce | Sonra | Kat bitişi |
 |---|---|---|---|
@@ -89,7 +89,7 @@ Onaylanan program **temel plan** (baseline) olarak dondurulur. Sonra her hafta y
 Sözleşmede yazmıyorsa tartışmalıdır. Uygulamada çoğu sözleşme bolluğu projeye ait sayar; yani ilk kullanan taraf yararlanır. Bu madde imzadan önce netleştirilmelidir.
 
 **İş programı ne sıklıkla güncellenmeli?**
-Genellikle ayda bir, hakediş dönemiyle aynı anda; hızlı ilerleyen işlerde iki haftada bir. Güncellemede gerçekleşen tarihler girilir, kalan süreler yeniden tahmin edilir ve temel planla karşılaştırılır.
+Genellikle ayda bir, hakediş dönemiyle aynı anda; hızlı ilerleyen işlerde 2 haftada bir. Güncellemede gerçekleşen tarihler girilir, kalan süreler yeniden tahmin edilir ve temel planla karşılaştırılır.
 
 **Primavera mı, MS Project mi?**
 Büyük ve çok paydaşlı projelerde Primavera P6, orta ölçekli işlerde MS Project yaygındır. İkisinde de sonuç, girilen kırılıma, bağımlılığa ve güncellemeye bağlıdır.

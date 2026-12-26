@@ -24,7 +24,7 @@ Not all of it, and not none of it. Go row by row: what was tested at the factory
 
 A FAT record shortens the SAT; it does not replace it. To shorten it, the record must say what was tested and under which conditions. A form that only says “passed” is no help on site.
 
-## Four change questions
+## 4 change questions
 
 For every item closed at the factory, ask on site:
 
@@ -33,7 +33,7 @@ For every item closed at the factory, ask on site:
 3. **Same load?** Do pallet type, load height and weight match the factory test?
 4. **Same interface?** Has the equipment before or after it, or the level, speed or signal list, changed?
 
-If all four answers are “same”, the item stays closed. If one is “changed”, write down which measurement the change affects.
+If all 4 answers are “same”, the item stays closed. If one is “changed”, write down which measurement the change affects.
 
 ## Example: size check
 
@@ -47,7 +47,7 @@ The size-check gate was tested at the factory with a 1,200 × 800 mm pallet and 
 | Read the barcode | 100 of 100 labels read | Same labels and reader | Not repeated, FAT record stands |
 | Gate frame to drawing dimensions | Dimension report, serial no. BK-07 | Same serial number, no transport damage | Visual check, FAT record stands |
 
-Of five items on one gate, two stood as tested, one was repeated in shortened form, one in full, and one was tried for the first time on site. “The size check was repeated” loses that distinction.
+Of 5 items on one gate, 2 stood as tested, one was repeated in shortened form, one in full, and one was tried for the first time on site. “The size check was repeated” loses that distinction.
 
 ## Deciding on a retest
 
@@ -65,7 +65,7 @@ Do not decide on fewer trials alone. Write down the reason and have the manufact
 
 - The FAT report, with serial number and software version,
 - A list of parts and settings changed after shipment,
-- The four-column table above, one row per requirement,
+- The 4-column table above, one row per requirement,
 - Raw results of the repeated tests, failed trials included,
 - Open items and their numbers in the [snag list](/en/templates/snag-list).
 
@@ -80,4 +80,4 @@ No. Check the release note for the functions that changed and repeat the tests t
 It can be, but it takes longer and defects are corrected on site. A part replaced in a day at the factory can turn into a wait for shipment. Allow for that time in the SAT plan.
 
 **Who closes an item that failed on site?**
-The company that made the repair reports it as “rectified”; the authorised person who watched the retest signs it off. Keep the two steps separate in the list.
+The company that made the repair reports it as “rectified”; the authorised person who watched the retest signs it off. Keep the 2 steps separate in the list.

@@ -2,7 +2,7 @@
 title: "Encontrar el grupo correcto en la tabla turca de 2026"
 seo: "Costes de edificación en Turquía en 2026"
 description: "Encuentre el grupo del edificio en la tabla turca de costes aproximados de 2026 y vea el efecto de la superficie y el IVA en un bloque."
-answer: "Busque en el comunicado del Boletín Oficial turco n.º 33157, del 3 de febrero de 2026, la línea que describe su edificio y multiplique su valor en TL/m² sin IVA por la superficie construida total. Ejemplo: vivienda de más de tres plantas y hasta 21,50 m es grupo III.B; 1.500 × 21.050 = 31.575.000 TL. El importe se usa para honorarios de arquitectura e ingeniería y no es un presupuesto de obra."
+answer: "Busque en el comunicado del Boletín Oficial turco n.º 33157, del 3 de febrero de 2026, la línea que describe su edificio y multiplique su valor en TL/m² sin IVA por la superficie construida total. Ejemplo: vivienda de más de 3 plantas y hasta 21,50 m es grupo III.B; 1.500 × 21.050 = 31.575.000 TL. El importe se usa para honorarios de arquitectura e ingeniería y no es un presupuesto de obra."
 date: 2026-02-27
 updated: 2026-12-22
 category: Maliyet
@@ -17,7 +17,7 @@ Si no quiere calcular a mano, la [calculadora de coste por m²](/es/tools/buildi
 
 ## ¿Qué es este coste?
 
-Es el **coste aproximado por metro cuadrado** que el Ministerio fija para cada grupo, tras dividir los edificios en cinco clases según complejidad y uso. Las cifras:
+Es el **coste aproximado por metro cuadrado** que el Ministerio fija para cada grupo, tras dividir los edificios en 5 clases según complejidad y uso. Las cifras:
 
 - incluyen un **15 % de gastos generales** y un **10 % de beneficio del contratista**,
 - son **sin IVA**,
@@ -49,8 +49,8 @@ Toque un código de grupo para abrir la calculadora con la misma clase y grupo.
 | II | [II.A](/es/tools/building-unit-cost/#?g=II.A) | 8.100 | Embarcaderos, almacenes generales, edificios agroindustriales |
 | II | [II.B](/es/tools/building-unit-cost/#?g=II.B) | 12.500 | Construcciones temporales, pistas deportivas, hangares, mercados cubiertos |
 | II | [II.C](/es/tools/building-unit-cost/#?g=II.C) | 15.100 | Casas rurales de menos de 200 m², lonjas, industria ligera |
-| III | [III.A](/es/tools/building-unit-cost/#?g=III.A) | 19.800 | Gasolineras, garajes, vivienda hasta tres plantas inclusive, guarderías |
-| III | [III.B](/es/tools/building-unit-cost/#?g=III.B) | 21.050 | Apartahoteles, escuelas primarias, vivienda de más de tres plantas hasta 21,50 m |
+| III | [III.A](/es/tools/building-unit-cost/#?g=III.A) | 19.800 | Gasolineras, garajes, vivienda hasta 3 plantas inclusive, guarderías |
+| III | [III.B](/es/tools/building-unit-cost/#?g=III.B) | 21.050 | Apartahoteles, escuelas primarias, vivienda de más de 3 plantas hasta 21,50 m |
 | III | [III.C](/es/tools/building-unit-cost/#?g=III.C) | 23.400 | Comisarías, residencias de mayores, institutos, residencias de estudiantes |
 | IV | [IV.A](/es/tools/building-unit-cost/#?g=IV.A) | 26.450 | Centros comerciales de menos de 25.000 m², facultades, hoteles de 1–2 estrellas |
 | IV | [IV.B](/es/tools/building-unit-cost/#?g=IV.B) | 33.900 | Bancos, salones de bodas, escuelas grandes |
@@ -68,7 +68,7 @@ La tabla muestra ejemplos elegidos de cada grupo; la lista completa y la clasifi
 | Grupo | 2025 (TL/m²) | 2026 (TL/m²) | Subida |
 | --- | ---: | ---: | ---: |
 | [II.A](/es/tools/building-unit-cost/#?g=II.A) almacén general | 6.600 | 8.100 | 22,7 % |
-| [III.A](/es/tools/building-unit-cost/#?g=III.A) vivienda hasta tres plantas | 17.100 | 19.800 | 15,8 % |
+| [III.A](/es/tools/building-unit-cost/#?g=III.A) vivienda hasta 3 plantas | 17.100 | 19.800 | 15,8 % |
 | [III.B](/es/tools/building-unit-cost/#?g=III.B) vivienda hasta 21,50 m | 18.200 | 21.050 | 15,7 % |
 | [III.C](/es/tools/building-unit-cost/#?g=III.C) vivienda hasta 30,50 m | 19.150 | 23.400 | 22,2 % |
 | [IV.A](/es/tools/building-unit-cost/#?g=IV.A) vivienda hasta 51,50 m | 21.500 | 26.450 | 23,0 % |
@@ -77,17 +77,17 @@ Esta página es de **2026**; la tabla no se cambia, para que encuentre el año c
 
 ## ¿Qué grupo corresponde?
 
-Entre grupos vecinos puede haber miles de liras por metro cuadrado. Fíjese en tres puntos:
+Entre grupos vecinos puede haber miles de liras por metro cuadrado. Fíjese en 3 puntos:
 
 - **El uso:** un edificio de viviendas y un hotel de la misma altura están en grupos distintos.
-- **En vivienda, la altura:** hasta tres plantas inclusive es III.A; por encima y hasta 21,50 m (inclusive) es III.B. La vivienda más alta y los edificios mixtos suben.
+- **En vivienda, la altura:** hasta 3 plantas inclusive es III.A; por encima y hasta 21,50 m (inclusive) es III.B. La vivienda más alta y los edificios mixtos suben.
 - **En uso mixto, la definición del comunicado:** algunos usos mixtos se definen aparte. Si duda, pregunte en urbanismo del ayuntamiento.
 
 ## Ejemplo resuelto
 
-Se proyecta un edificio de viviendas de cinco plantas, no más alto de 21,50 m, con **1.500 m²** de superficie total.
+Se proyecta un edificio de viviendas de 5 plantas, no más alto de 21,50 m, con **1.500 m²** de superficie total.
 
-1. **Grupo:** vivienda de más de tres plantas hasta 21,50 m → **III.B**, coste **21.050 TL/m²**.
+1. **Grupo:** vivienda de más de 3 plantas hasta 21,50 m → **III.B**, coste **21.050 TL/m²**.
 2. **Coste aproximado sin IVA:** 1.500 m² × 21.050 TL/m² = **31.575.000 TL**.
 3. **Con IVA:** el tipo depende del edificio. Al 20 %: 31.575.000 × 1,20 = **37.890.000 TL**.
 4. **Por m² (con IVA):** 21.050 × 1,20 = **25.260 TL/m²**.
@@ -96,10 +96,10 @@ Esta cifra es la base, por ejemplo, de los honorarios de proyecto. El coste real
 
 ## Errores habituales
 
-- **Olvidar el IVA o sumarlo dos veces:** la tabla es sin IVA. Al comparar ofertas, use la misma base en los dos lados.
+- **Olvidar el IVA o sumarlo 2 veces:** la tabla es sin IVA. Al comparar ofertas, use la misma base en los 2 lados.
 - **Confundirla con la tabla del impuesto inmobiliario:** el «coste normal de construcción por m²» de ese impuesto es otro comunicado con otro fin. Las cifras no se intercambian.
 - **Usar la tabla del año pasado:** hasta que salga el nuevo comunicado, la tabla aplicable depende del trámite. Mire las fechas.
-- **Tomar la cifra oficial como coste real:** la tabla es una referencia. Para el coste de la estructura por partidas use la [herramienta de estructura](/es/tools/structural-frame-cost); por qué difieren los dos resultados se explica en [coste de estructura y coste oficial](/es/posts/structural-frame-vs-official-building-cost).
+- **Tomar la cifra oficial como coste real:** la tabla es una referencia. Para el coste de la estructura por partidas use la [herramienta de estructura](/es/tools/structural-frame-cost); por qué difieren los 2 resultados se explica en [coste de estructura y coste oficial](/es/posts/structural-frame-vs-official-building-cost).
 
 ## Nota de la oficina técnica
 

@@ -1,8 +1,8 @@
 ---
-title: "Acht technische Prüfungen vor dem Nachunternehmervertrag"
+title: "8 technische Prüfungen vor dem Nachunternehmervertrag"
 seo: "8 Prüfungen im Nachunternehmervertrag"
-description: "Acht Prüfungen zu Einheiten, Umfang, Preisänderung und Anzeigefristen, bevor ein Nachunternehmervertrag unterschrieben wird."
-answer: "Prüfen Sie vor der Unterschrift acht Klauseln: Umfang und Schnittstellen, Einheitspreisliste, Aufmaßregel, Abzüge und Sicherheitseinbehalt, Zahlungsbedingungen, Preisänderung, Bauzeitenplan und Anzeigefristen sowie Qualität. Stehen Umfang, Einheit und Beleg jeder Position nebeneinander, zeigen sich strittige Unterschiede vor der Unterschrift."
+description: "8 Prüfungen zu Einheiten, Umfang, Preisänderung und Anzeigefristen, bevor ein Nachunternehmervertrag unterschrieben wird."
+answer: "Prüfen Sie vor der Unterschrift 8 Klauseln: Umfang und Schnittstellen, Einheitspreisliste, Aufmaßregel, Abzüge und Sicherheitseinbehalt, Zahlungsbedingungen, Preisänderung, Bauzeitenplan und Anzeigefristen sowie Qualität. Stehen Umfang, Einheit und Beleg jeder Position nebeneinander, zeigen sich strittige Unterschiede vor der Unterschrift."
 date: 2026-07-31
 updated: 2026-12-22
 category: Planlama
@@ -11,7 +11,7 @@ tags: [Nachunternehmer, Vertrag, technisches Büro, Abschlagsrechnung, Einkauf]
 
 Nehmen Sie eine Position, die im Hauptvertrag je m³ und im Angebot des Nachunternehmers je m² bepreist ist. Ändert sich die Dicke, wer trägt die Kosten? Lassen Sie vor der Unterschrift das Baustellenteam Schnittstellen, Mengen und Aufmaßregeln prüfen und schreiben Sie Umfang, Aufmaßregel und Beleg jeder Position nebeneinander.
 
-Die acht Prüfungen unten bringen Unterschiede bei Aufmaß und Umfang ans Licht, über die man sonst streitet.
+Die 8 Prüfungen unten bringen Unterschiede bei Aufmaß und Umfang ans Licht, über die man sonst streitet.
 
 | Prüfung | Beispielklausel | Risiko | Nötiger Beleg |
 |---|---|---|---|
@@ -29,9 +29,9 @@ Ein Abzug ist ein Kostenanteil dieses Monats und kommt nicht zurück. Der Einbeh
 
 ## 1. Umfang und Schnittstellen
 
-Was der Nachunternehmer **nicht** macht, gehört so klar hinein wie das, was er macht. Wer stellt das Gerüst, wer transportiert Material und verteilt es in die Geschosse, wer kümmert sich um Abfall und Reinigung? Führen Sie Punkte, an denen sich zwei Nachunternehmer treffen (etwa Rohbau und Ausbau), als eigene Zeilen in der Matrix.
+Was der Nachunternehmer **nicht** macht, gehört so klar hinein wie das, was er macht. Wer stellt das Gerüst, wer transportiert Material und verteilt es in die Geschosse, wer kümmert sich um Abfall und Reinigung? Führen Sie Punkte, an denen sich 2 Nachunternehmer treffen (etwa Rohbau und Ausbau), als eigene Zeilen in der Matrix.
 
-Für die drei gemeinsamen Mittel, die den meisten Streit bringen, kann diese Matrix Vertragsanlage werden. Das Beispiel zeigt die Grenze zwischen einem Nachunternehmer für Schalung und dem Hauptunternehmer:
+Für die 3 gemeinsamen Mittel, die den meisten Streit bringen, kann diese Matrix Vertragsanlage werden. Das Beispiel zeigt die Grenze zwischen einem Nachunternehmer für Schalung und dem Hauptunternehmer:
 
 | Mittel | Hauptunternehmer | Nachunternehmer | Wo liegt die Grenze? |
 |---|---|---|---|
@@ -45,7 +45,7 @@ Lassen Sie die letzte Spalte nicht leer: „Der Kran gehört dem Hauptunternehme
 
 Der Text jeder Position sollte mit dem im Hauptvertrag übereinstimmen. Ist nicht klar, was der Text enthält, beginnt bei der Zahlung der Streit „das war nicht im Preis“. Auch wie ein neuer Preis für nicht aufgeführte Arbeit entsteht, gehört hinein; den Ablauf beschreibt der [Beitrag zu Nachträgen](/de/posts/variations-and-new-unit-rates).
 
-Bei mehr als einem Angebot gleichen Sie zuerst den Umfang an und vergleichen dann Preise; der [Vergleich zweier Montageangebote](/de/posts/comparing-erection-quotes) zeigt, wie sich die Reihenfolge ändern kann.
+Bei mehr als einem Angebot gleichen Sie zuerst den Umfang an und vergleichen dann Preise; der [Vergleich von 2 Montageangeboten](/de/posts/comparing-erection-quotes) zeigt, wie sich die Reihenfolge ändern kann.
 
 ## 3. Aufmaßregel
 
@@ -98,7 +98,7 @@ Zeigen Sie in einer Vertragsanlage, welche Dokumente der Nachunternehmer je Zeit
 ## Häufige Fragen
 
 **Welche Klausel fehlt in Nachunternehmerverträgen am häufigsten?**
-Die Arbeit, an der sich zwei Nachunternehmer treffen. Sagt der Vertrag nicht, wer Gerüst, Hebearbeit, Reinigung und Ausbesserung übernimmt, steht der Preis vielleicht in keinem der beiden Angebote.
+Die Arbeit, an der sich 2 Nachunternehmer treffen. Sagt der Vertrag nicht, wer Gerüst, Hebearbeit, Reinigung und Ausbesserung übernimmt, steht der Preis vielleicht in keinem der beiden Angebote.
 
 **Warum soll der Vertrag zum Hauptvertrag passen?**
 Der Hauptunternehmer muss vom Nachunternehmer dieselben Regeln und Fristen verlangen können, an die er gegenüber dem Auftraggeber gebunden ist. Weichen Aufmaßregel oder Zahlungsbedingungen ab, bleibt das Risiko dazwischen beim Hauptunternehmer.

@@ -1,16 +1,16 @@
 ---
-title: "Warum messen zwei Trupps dieselbe Schalung verschieden?"
+title: "Warum messen 2 Trupps dieselbe Schalung verschieden?"
 seo: "Schalung aufmessen: Türöffnung und Leibungen"
-description: "Eine Wand nach zwei Aufmaßregeln messen: Türöffnung und Leibungen ohne Doppelzählung, und warum 27,22 oder 30,00 m² herauskommen."
+description: "Eine Wand nach 2 Aufmaßregeln messen: Türöffnung und Leibungen ohne Doppelzählung, und warum 27,22 oder 30,00 m² herauskommen."
 answer: "Der Unterschied kommt meist von der Aufmaßregel, nicht von einem Messfehler. Eine Regel zieht die Türöffnung ab und rechnet die Leibungen hinzu; eine andere übermisst kleine Öffnungen und vergütet Leibungen nicht gesondert. Die Beispielwand ergibt nach der ersten 27,22 m² und nach der zweiten 30,00 m². Wer beides mischt, also die Öffnung übermisst und die Leibungen trotzdem addiert, kommt auf zu hohe 31,62 m²."
 date: 2026-12-22
 category: Maliyet
 tags: [Aufmaß, Schalung, Öffnungen, Leibungen, Aufmaßregel, Abschlagsrechnung]
 ---
 
-Zwei Trupps haben dieselbe Wand gemessen. Einer zog die Türöffnung ab. Der andere ließ sie stehen und führte die Leibungen gesondert auf.
+2 Trupps haben dieselbe Wand gemessen. Einer zog die Türöffnung ab. Der andere ließ sie stehen und führte die Leibungen gesondert auf.
 
-Lesen Sie die Aufmaßklausel im Vertrag, bevor Sie das Maßband noch einmal holen. Vielleicht haben beide Trupps dieselben Maße genommen und verschiedene Regeln angewandt. Die Wand und die zwei Regeln unten sind Beispiele; auf Ihrer Baustelle gilt die Leistungsbeschreibung oder der Vertrag.
+Lesen Sie die Aufmaßklausel im Vertrag, bevor Sie das Maßband noch einmal holen. Vielleicht haben beide Trupps dieselben Maße genommen und verschiedene Regeln angewandt. Die Wand und die 2 Regeln unten sind Beispiele; auf Ihrer Baustelle gilt die Leistungsbeschreibung oder der Vertrag.
 
 ## Eine Zeichnung
 
@@ -18,11 +18,11 @@ Die Wand ist 5,00 m lang, 3,00 m hoch und 0,30 m dick und hat eine Türöffnung 
 
 ![Wand mit Türöffnung: Ansicht, Schnitt und Leibungsflächen](/yazilar/saha/perde-kalip-de.svg)
 
-Gemessen werden drei Flächen:
+Gemessen werden 3 Flächen:
 
 - **Bruttoflächen:** 2 Seiten × 5,00 × 3,00 = 30,00 m²
 - **Öffnung:** 2 Seiten × 1,00 × 2,20 = 4,40 m²
-- **Leibungen:** (2,20 + 2,20 + 1,00) × 0,30 = 1,62 m². Zwei Seiten und der Sturz; unten liegt die Decke, daher keine untere Fläche.
+- **Leibungen:** (2,20 + 2,20 + 1,00) × 0,30 = 1,62 m². 2 Seiten und der Sturz; unten liegt die Decke, daher keine untere Fläche.
 
 ## Regel 1: Öffnung abziehen
 
@@ -62,11 +62,11 @@ Umgekehrt kommt es auch vor. Wer die Öffnung abzieht und die Leibungen vergisst
 
 ## Wie groß wird der Unterschied?
 
-Nehmen wir vier solche Wände in jedem von zwölf Geschossen. Aus den 2,78 m² zwischen den Regeln werden bei 48 Wänden 133,44 m². Bei 780 TL/m² Schalung ändert das den Betrag um **104.083 TL**. Niemand hat falsch gemessen; ein Satz im Vertrag wurde nicht gelesen.
+Nehmen wir 4 solche Wände in jedem von 12 Geschossen. Aus den 2,78 m² zwischen den Regeln werden bei 48 Wänden 133,44 m². Bei 780 TL/m² Schalung ändert das den Betrag um **104.083 TL**. Niemand hat falsch gemessen; ein Satz im Vertrag wurde nicht gelesen.
 
 ## Welche Zeile ändert die Klausel?
 
-Suchen Sie vor dem Messen diese vier Antworten im Vertrag und schreiben Sie sie oben auf das Blatt:
+Suchen Sie vor dem Messen diese 4 Antworten im Vertrag und schreiben Sie sie oben auf das Blatt:
 
 1. Werden Öffnungen abgezogen, und ab welcher Größe?
 2. Gilt die Grenze für eine Seite oder für beide zusammen? Im Beispiel liegen 2,20 und 4,40 m² auf verschiedenen Seiten der Grenze.

@@ -8,13 +8,13 @@ category: Maliyet
 tags: [AS/RS, almacén autoportante, estructura de acero, sismo, almacén]
 ---
 
-Lo habitual es construir primero el edificio y después la estantería. Aquí el orden se invierte: sube la estantería y en ella se fijan la cubierta y la fachada. Una sola estructura sustituye a dos. Este artículo muestra qué soporta y cómo se cuenta en el cálculo previo.
+Lo habitual es construir primero el edificio y después la estantería. Aquí el orden se invierte: sube la estantería y en ella se fijan la cubierta y la fachada. Una sola estructura sustituye a 2. Este artículo muestra qué soporta y cómo se cuenta en el cálculo previo.
 
 ## Qué soporta la estantería
 
 <div data-gorsel="asrs-kabuk-sistem"></div>
 
-El puntal lleva el peso de los palés hasta el suelo. En este tipo llegan al mismo puntal tres cargas más:
+El puntal lleva el peso de los palés hasta el suelo. En este tipo llegan al mismo puntal 3 cargas más:
 
 - **de la cubierta:** cerchas, paneles y nieve,
 - **de la fachada:** peso del cerramiento y viento,
@@ -36,24 +36,24 @@ Hasta terminar el cerramiento, la estantería queda a la intemperie. El viento n
 
 <div data-gorsel="asrs-deprem"></div>
 
-La máquina coge palés de los dos lados del pasillo, por lo que N pasillos tienen 2N filas. Las dos filas de borde están solas y cada una se une a su propia línea del lado de la pared. Las filas interiores forman parejas espalda con espalda y cada pareja comparte una línea. Son 2 + (N − 1), es decir, **N + 1** líneas.
+La máquina coge palés de los 2 lados del pasillo, por lo que N pasillos tienen 2N filas. Las 2 filas de borde están solas y cada una se une a su propia línea del lado de la pared. Las filas interiores forman parejas espalda con espalda y cada pareja comparte una línea. Son 2 + (N − 1), es decir, **N + 1** líneas.
 
-El cálculo estructural decide cada cuánto se arriostra: en cada columna o cada dos, tres o cinco. Cuanto mayor es la separación, menos uniones y menos mano de obra.
+El cálculo estructural decide cada cuánto se arriostra: en cada columna o cada 2, 3 o 5. Cuanto mayor es la separación, menos uniones y menos mano de obra.
 
 ## Vigas y diagonales
 
-El cálculo previo hace dos preguntas: ¿hay vigas sísmicas?, ¿hay diagonales sísmicas?
+El cálculo previo hace 2 preguntas: ¿hay vigas sísmicas?, ¿hay diagonales sísmicas?
 
 - **Si no hay ninguna,** solo se unen los puntales entre sí y la mano de obra es baja.
-- **Si hay ambas,** la altura del edificio se divide en tramos de 5 m. En cada tramo se cuentan **dos diagonales** y **una viga**.
+- **Si hay ambas,** la altura del edificio se divide en tramos de 5 m. En cada tramo se cuentan **2 diagonales** y **una viga**.
 
-Con 30 m, 30 ÷ 5 = 6 tramos: 12 diagonales y 6 vigas por módulo. Colocar y unir estas piezas es mucho más difícil que montar los puntales. Contar cada pieza como tres puntales en la mano de obra da un resultado más real.
+Con 30 m, 30 ÷ 5 = 6 tramos: 12 diagonales y 6 vigas por módulo. Colocar y unir estas piezas es mucho más difícil que montar los puntales. Contar cada pieza como 3 puntales en la mano de obra da un resultado más real.
 
 ## Bajo el puntal
 
 <div data-gorsel="asrs-ankraj"></div>
 
-Se cuentan **cuatro anclajes** por puntal. La perforación, el anclaje químico, el control de par y el mortero bajo la placa son trabajos distintos, pero todas las mediciones parten del número de puntales. Un almacén con 2.448 puntales necesita 9.792 anclajes.
+Se cuentan **4 anclajes** por puntal. La perforación, el anclaje químico, el control de par y el mortero bajo la placa son trabajos distintos, pero todas las mediciones parten del número de puntales. Un almacén con 2.448 puntales necesita 9.792 anclajes.
 
 ## Nuestros supuestos
 
@@ -67,7 +67,7 @@ Son valores de diseño previo para cuando no hay datos del proyecto. Cuando el c
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Lleve los dos presupuestos al mismo alcance. Si olvida la estructura del edificio que rodea a la estantería interior, el autoportante parece más caro de lo que es. Los paneles de cubierta y fachada existen en los dos casos.
+Lleve los 2 presupuestos al mismo alcance. Si olvida la estructura del edificio que rodea a la estantería interior, el autoportante parece más caro de lo que es. Los paneles de cubierta y fachada existen en los 2 casos.
 
 ## Cuándo elegirlo
 
@@ -75,7 +75,7 @@ Lleve los dos presupuestos al mismo alcance. Si olvida la estructura del edifici
 - Cuanto mayor es la altura: la estructura aparte cuesta más y la ventaja de esta solución crece.
 - Si la distribución no va a cambiar en mucho tiempo. La estantería es el edificio y no se puede desmontar para reordenarla.
 
-No sirve en un edificio existente. En un almacén bajo, calcule las dos soluciones una junto a otra.
+No sirve en un edificio existente. En un almacén bajo, calcule las 2 soluciones una junto a otra.
 
 ## Preguntas frecuentes
 
@@ -86,4 +86,4 @@ Sí. La estantería es la estructura portante, así que se trata como edificio. 
 Es una cuestión de diseño. El cálculo sísmico de la estantería sigue la EN 16681 y la norma sísmica local; también se comprueba el deslizamiento de los palés sobre los largueros. Las normas están en la [guía de normas AS/RS](/es/posts/asrs-standards-guide-fem-en-vdi).
 
 **¿De verdad son los pasillos más uno?**
-Sí. Seis pasillos tienen 12 filas: 2 de borde y 5 parejas. Dos líneas de borde y cinco compartidas suman 7.
+Sí. 6 pasillos tienen 12 filas: 2 de borde y 5 parejas. 2 líneas de borde y 5 compartidas suman 7.

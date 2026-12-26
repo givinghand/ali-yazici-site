@@ -2,20 +2,20 @@
 title: "Del plano de un muro a la certificación"
 seo: "¿Qué hace la oficina técnica de una obra?"
 description: "Siga una partida por la oficina técnica, del plano a la medición, el análisis de precio y el pago, con tareas de ejemplo."
-answer: "La oficina técnica lleva los registros de cantidades, precios y plazos de una obra. Sigue una partida en cuatro pasos: sacar la cantidad del plano, unirla al precio de la oferta, comprobar el trabajo hecho con el equipo de obra y pasarlo a la certificación. El programa, los contratos y el control de subcontratistas, los documentos, la revisión de precios y la liquidación final también son tareas suyas."
+answer: "La oficina técnica lleva los registros de cantidades, precios y plazos de una obra. Sigue una partida en 4 pasos: sacar la cantidad del plano, unirla al precio de la oferta, comprobar el trabajo hecho con el equipo de obra y pasarlo a la certificación. El programa, los contratos y el control de subcontratistas, los documentos, la revisión de precios y la liquidación final también son tareas suyas."
 date: 2026-02-13
 updated: 2026-12-22
 category: Kariyer
 tags: [oficina técnica, profesión, certificación de obra, cantidades, conceptos básicos]
 ---
 
-El equipo de control une las mediciones de la obra con el programa, el presupuesto y los pagos. En los muros de una planta el trabajo empieza en el plano: la oficina técnica saca la cantidad, la une al precio de la oferta, comprueba lo hecho con el equipo de obra y lo pasa a la certificación. Así cambia una línea a lo largo de esas cuatro etapas.
+El equipo de control une las mediciones de la obra con el programa, el presupuesto y los pagos. En los muros de una planta el trabajo empieza en el plano: la oficina técnica saca la cantidad, la une al precio de la oferta, comprueba lo hecho con el equipo de obra y lo pasa a la certificación. Así cambia una línea a lo largo de esas 4 etapas.
 
 El *teknik ofis* turco reúne papeles que en otros países suelen repartirse entre quien mide, quien controla costes, quien planifica y quien lleva los documentos.
 
 La obra y la oficina técnica siguen el mismo trabajo en registros distintos.
 
-## Un muro, cuatro registros
+## Un muro, 4 registros
 
 | Etapa | Registro | Ejemplo |
 |---|---|---|
@@ -24,9 +24,9 @@ La obra y la oficina técnica siguen el mismo trabajo en registros distintos.
 | 3. Obra | Medición firmada | Neto medido 14,54 m² |
 | 4. Pago | Resumen a origen | 14,54 × 1.000 = 14.540 TL |
 
-La cantidad del plano fija el presupuesto; la medida en obra fija el pago. Las cifras son ejemplos; la medición se explica en [conciliar dos mediciones](/es/posts/quantity-takeoff-accuracy).
+La cantidad del plano fija el presupuesto; la medida en obra fija el pago. Las cifras son ejemplos; la medición se explica en [conciliar 2 mediciones](/es/posts/quantity-takeoff-accuracy).
 
-## Ocho tareas centrales
+## 8 tareas centrales
 
 ### 1. Medición
 
@@ -42,7 +42,7 @@ Pedir el pago al cliente y revisar los de los subcontratistas. Un ejemplo resuel
 
 ### 4. Contratos y subcontratistas
 
-Redactar y revisar las cláusulas técnicas de los subcontratos: alcance, precios, reglas de medición, descuentos. La lista de comprobación: [ocho cláusulas del subcontrato](/es/posts/subcontract-review-technical-office-checklist).
+Redactar y revisar las cláusulas técnicas de los subcontratos: alcance, precios, reglas de medición, descuentos. La lista de comprobación: [8 cláusulas del subcontrato](/es/posts/subcontract-review-technical-office-checklist).
 
 ### 5. Programa de obra
 
@@ -62,7 +62,7 @@ Formar [precios unitarios nuevos](/es/posts/variations-and-new-unit-rates) para 
 
 ## Paquete de la primera semana
 
-El mejor ejercicio para quien llega a la oficina técnica es un paquete pequeño pero completo. Se puede montar en cinco días en torno a una sola partida de muro:
+El mejor ejercicio para quien llega a la oficina técnica es un paquete pequeño pero completo. Se puede montar en 5 días en torno a una sola partida de muro:
 
 <div data-gorsel="paket"></div>
 
@@ -83,7 +83,7 @@ Normalmente **ingenieros civiles**, **arquitectos** y **técnicos de construcci�
 | **BIM (Revit, Navisworks, etc.)** | Cantidades del modelo y coste 5D; vea [BIM para medir](/es/posts/bim-quantity-takeoff-and-5d-cost). |
 | **ERP (SAP y similares)** | Compras, subcontratas y costes. |
 
-Use el programa que use, escriba la fuente de cada línea; una coma mal puesta puede multiplicar por diez el pago de un subcontratista.
+Use el programa que use, escriba la fuente de cada línea; una coma mal puesta puede multiplicar por 10 el pago de un subcontratista.
 
 ## ¿Obra u oficina?
 

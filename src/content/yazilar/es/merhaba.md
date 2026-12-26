@@ -10,15 +10,15 @@ tags: [anuncio, próximos pasos]
 
 Entre medir una cantidad en obra y anotarla en la certificación abrimos varias tablas distintas. Con este sitio quise mostrar cómo están hechos los cálculos que uso y dejar que quienes hacen el mismo trabajo prueben sus propios números.
 
-En proyectos de Estambul, Doha, Auckland y Esmirna volvía siempre a la misma pregunta: ¿cómo afectan las decisiones de obra al coste y al plazo? Los archivos que hay aquí salieron de llevar tres registros a la vez: la cantidad medida, el dinero gastado y la fecha del programa. Este artículo se publicó por primera vez el 9 de enero de 2026; las listas de abajo se actualizan con el sitio.
+En proyectos de Estambul, Doha, Auckland y Esmirna volvía siempre a la misma pregunta: ¿cómo afectan las decisiones de obra al coste y al plazo? Los archivos que hay aquí salieron de llevar 3 registros a la vez: la cantidad medida, el dinero gastado y la fecha del programa. Este artículo se publicó por primera vez el 9 de enero de 2026; las listas de abajo se actualizan con el sitio.
 
-**¿Es su primera visita?** El camino más corto es la [guía](/es/guide): recorre siete fases de trabajo, de la licitación a la liquidación final, con el archivo y la herramienta de cada una. Los almacenes automáticos tienen su propio apartado.
+**¿Es su primera visita?** El camino más corto es la [guía](/es/guide): recorre 7 fases de trabajo, de la licitación a la liquidación final, con el archivo y la herramienta de cada una. Los almacenes automáticos tienen su propio apartado.
 
 ## Qué encontrará aquí
 
 - **Artículos:** ejemplos resueltos y notas de obra sobre planificación, certificaciones, licitación y calidad.
-- **Herramientas:** cinco cálculos que funcionan en el navegador: [estructura](/es/tools/structural-frame-cost), [coste oficial de edificación](/es/tools/building-unit-cost), [tasa de inspección](/es/tools/building-inspection-fee), [revisión de precios](/es/tools/price-escalation) y [presupuesto de almacén automático](/es/tools/asrs-turnkey).
-- **Plantillas:** once [archivos de Excel](/es/templates) con ejemplos resueltos.
+- **Herramientas:** 5 cálculos que funcionan en el navegador: [estructura](/es/tools/structural-frame-cost), [coste oficial de edificación](/es/tools/building-unit-cost), [tasa de inspección](/es/tools/building-inspection-fee), [revisión de precios](/es/tools/price-escalation) y [presupuesto de almacén automático](/es/tools/asrs-turnkey).
+- **Plantillas:** 11 [archivos de Excel](/es/templates) con ejemplos resueltos.
 - **Publicaciones:** documentos técnicos de trabajo; el primero trata del coste de inversión de los almacenes automáticos.
 
 ## Novedades

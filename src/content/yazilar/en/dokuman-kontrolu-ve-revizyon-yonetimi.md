@@ -1,15 +1,15 @@
 ---
 title: "How to withdraw superseded drawings from site"
 seo: "Document control and revisions"
-description: "Track RFI replies, revisions and the distribution list through an example that withdraws three copies of one drawing."
-answer: "When a new revision is issued, two things happen together: the new drawing goes to everyone on the distribution list, and each old copy is collected and marked superseded. The register tracks the reply date, distribution and withdrawal in separate columns. The numbering system and the revision and status codes are written at the start of the project."
+description: "Track RFI replies, revisions and the distribution list through an example that withdraws 3 copies of one drawing."
+answer: "When a new revision is issued, 2 things happen together: the new drawing goes to everyone on the distribution list, and each old copy is collected and marked superseded. The register tracks the reply date, distribution and withdrawal in separate columns. The numbering system and the revision and status codes are written at the start of the project."
 date: 2026-09-04
 updated: 2026-12-22
 category: Dijital inşaat
 tags: [document-control, revision, RFI, technical-office, quality]
 ---
 
-Three copies of revision A went to site. Two came back and the third is with the formwork crew. Revision B may be approved, but the old drawing can still be used. Track the reply date, the distribution and the withdrawal separately.
+3 copies of revision A went to site. 2 came back and the third is with the formwork crew. Revision B may be approved, but the old drawing can still be used. Track the reply date, the distribution and the withdrawal separately.
 
 Work started from a superseded drawing can lead to rework. Track every copy when issuing the new revision, including the old file on a tablet.
 
@@ -27,7 +27,7 @@ The technical office keeps a **register** showing the current revision, status a
 
 ## 4. Distribution and withdrawal
 
-When a new revision is issued, two things are done at the same time: the new drawing is sent to everyone on the distribution list, and **the old drawings are withdrawn**. On printed drawings, old ones should be stamped "superseded" or collected. Distribution should be kept with a record of receipt.
+When a new revision is issued, 2 things are done at the same time: the new drawing is sent to everyone on the distribution list, and **the old drawings are withdrawn**. On printed drawings, old ones should be stamped "superseded" or collected. Distribution should be kept with a record of receipt.
 
 ## 5. Show the change
 
@@ -45,23 +45,23 @@ Follow the whole chain on the stair reinforcement drawing *PRJ-STR-DWG-B1-0102*:
 |---|---|---|
 | 20 August | Revision A issued for construction | 2 copies to site, 1 to the rebar subcontractor |
 | 1 September | The rebar crew asks about the lap length | RFI-001, reply requested by 8 September |
-| 6 September | The structural designer replies; the reply changes the drawing | RFI-001 answered two days early |
+| 6 September | The structural designer replies; the reply changes the drawing | RFI-001 answered 2 days early |
 | 6 September | Revision B issued | Related RFI: RFI-001, status "for construction" |
 | 6 September | **All 3 copies of revision A withdrawn** | Line A "superseded", withdrawal noted |
 | 7 September | The crew signs for the copy of B | RFI-001 tracking entry **closed** |
 
-At the end of the chain the register holds two separate facts:
+At the end of the chain the register holds 2 separate facts:
 
 | Revision | Document status | Distribution status |
 |---|---|---|
 | A | **SUPERSEDED**, replaced by B | 3 of 3 copies withdrawn |
 | B | For construction | Received on 7 September, list signed |
 
-In this example the tracking entry stays open until distribution is complete: if one of the three copies of A is still on site, the entry does not close. If your contract closes an RFI with the reply, use two status columns, "Answered" and "Applied on site". The two sheets of the template make this link: the number in the RFI log goes into the "Related RFI" column of the document register.
+In this example the tracking entry stays open until distribution is complete: if one of the 3 copies of A is still on site, the entry does not close. If your contract closes an RFI with the reply, use 2 status columns, "Answered" and "Applied on site". The 2 sheets of the template make this link: the number in the RFI log goes into the "Related RFI" column of the document register.
 
 ## 7. Common data environment
 
-A cloud-based common data environment (CDE) automates version control and distribution; the tablet on site always shows the current drawing. Numbering and status rules still have to be written first; otherwise the same drawing is uploaded under two names. I covered its relationship with BIM in the [5D post](/en/posts/bim-quantity-takeoff-and-5d-cost).
+A cloud-based common data environment (CDE) automates version control and distribution; the tablet on site always shows the current drawing. Numbering and status rules still have to be written first; otherwise the same drawing is uploaded under 2 names. I covered its relationship with BIM in the [5D post](/en/posts/bim-quantity-takeoff-and-5d-cost).
 
 ## Document control checklist
 

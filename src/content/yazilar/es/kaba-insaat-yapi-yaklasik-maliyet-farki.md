@@ -2,20 +2,20 @@
 title: "Estimación de estructura y coste oficial, comparados"
 seo: "Estructura y coste oficial: ¿de dónde sale la diferencia?"
 description: "Por qué la estimación de la estructura de hormigón y el coste oficial de construcción difieren en el mismo edificio de 1.500 m² en Turquía."
-answer: "Para un edificio de viviendas de cinco plantas y 1.500 m², la estimación de la estructura es de 9.964.411 TL sin IVA y el coste oficial con el módulo 2026 del grupo III.B es de 31.575.000 TL. Parten de alcances y supuestos distintos: la primera cubre hormigón, armadura y encofrado; el segundo es la base de honorarios de un edificio terminado. La diferencia no es un presupuesto de acabados."
+answer: "Para un edificio de viviendas de 5 plantas y 1.500 m², la estimación de la estructura es de 9.964.411 TL sin IVA y el coste oficial con el módulo 2026 del grupo III.B es de 31.575.000 TL. Parten de alcances y supuestos distintos: la primera cubre hormigón, armadura y encofrado; el segundo es la base de honorarios de un edificio terminado. La diferencia no es un presupuesto de acabados."
 date: 2026-12-21
 updated: 2026-12-22
 category: Maliyet
 tags: [estructura, coste por m², coste, coste unitario, licitación]
 ---
 
-Una cifra estima la estructura. La otra es la base oficial de coste para los honorarios de proyecto, con el módulo 2026 del grupo III.B. Las dos van sin IVA, y su diferencia no se puede leer como presupuesto de acabados.
+Una cifra estima la estructura. La otra es la base oficial de coste para los honorarios de proyecto, con el módulo 2026 del grupo III.B. Las 2 van sin IVA, y su diferencia no se puede leer como presupuesto de acabados.
 
-Los dos cálculos tienen alcances y supuestos distintos. Mire la tabla de alcance antes de comparar los resultados.
+Los 2 cálculos tienen alcances y supuestos distintos. Mire la tabla de alcance antes de comparar los resultados.
 
-## Un edificio, dos cifras
+## Un edificio, 2 cifras
 
-El ejemplo es un edificio de viviendas de cinco plantas, de hasta 21,50 m de altura, con **1.500 m²** construidos.
+El ejemplo es un edificio de viviendas de 5 plantas, de hasta 21,50 m de altura, con **1.500 m²** construidos.
 
 | | Herramienta de estructura | Herramienta de coste por m² |
 |---|---:|---:|
@@ -67,7 +67,7 @@ El 15 % se aplica al coste directo y el 5 % a los 9.489.915 TL que ya incluyen
 
 ## La cifra oficial
 
-Este cálculo usa la superficie total en vez de cantidades separadas: 1.500 × 21.050 = 31.575.000 TL. Compruebe primero el uso y luego los límites de plantas y altura del comunicado. Con tres plantas el mismo edificio caería en III.A y la cifra sería de 29.700.000 TL. La tabla completa está en [costes por m² 2026](/es/posts/turkey-building-unit-costs-2026).
+Este cálculo usa la superficie total en vez de cantidades separadas: 1.500 × 21.050 = 31.575.000 TL. Compruebe primero el uso y luego los límites de plantas y altura del comunicado. Con 3 plantas el mismo edificio caería en III.A y la cifra sería de 29.700.000 TL. La tabla completa está en [costes por m² 2026](/es/posts/turkey-building-unit-costs-2026).
 
 ## ¿Cuál se usa dónde?
 
@@ -90,7 +90,7 @@ Este cálculo usa la superficie total en vez de cantidades separadas: 1.500 × 2
 No. Es una referencia para trámites oficiales. El coste real queda por encima o por debajo según materiales, terreno y mercado.
 
 **¿Qué parte del total es la estructura?**
-Cerca del 32 % de la cifra oficial en este ejemplo. Para viviendas se citan a menudo rangos habituales, pero es más seguro poner los dos cálculos juntos para su propio proyecto.
+Cerca del 32 % de la cifra oficial en este ejemplo. Para viviendas se citan a menudo rangos habituales, pero es más seguro poner los 2 cálculos juntos para su propio proyecto.
 
 **¿Los muros son parte de la estructura?**
 Depende del contrato. La herramienta de este sitio los deja fuera; si una oferta incluye muros, separe esa línea antes de comparar.

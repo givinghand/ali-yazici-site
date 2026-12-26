@@ -2,7 +2,7 @@
 title: "Rohbauschätzung und amtliche Baukosten im Vergleich"
 seo: "Rohbau und amtliche Baukosten: Wo liegt der Unterschied?"
 description: "Warum die Schätzung für den Betonrohbau und die amtlichen Baukosten für dasselbe Wohnhaus mit 1.500 m² in der Türkei verschieden sind."
-answer: "Für ein fünfgeschossiges Wohnhaus mit 1.500 m² ergibt die Rohbauschätzung 9.964.411 TL ohne Mehrwertsteuer, die amtlichen Kosten nach dem Satz 2026 für Gruppe III.B betragen 31.575.000 TL. Beide beruhen auf verschiedenem Umfang und verschiedenen Annahmen: Die erste umfasst Beton, Bewehrung und Schalung, die zweite ist die Honorargrundlage für ein fertiges Gebäude. Die Differenz ist kein Budget für den Ausbau."
+answer: "Für ein 5-geschossiges Wohnhaus mit 1.500 m² ergibt die Rohbauschätzung 9.964.411 TL ohne Mehrwertsteuer, die amtlichen Kosten nach dem Satz 2026 für Gruppe III.B betragen 31.575.000 TL. Beide beruhen auf verschiedenem Umfang und verschiedenen Annahmen: Die erste umfasst Beton, Bewehrung und Schalung, die zweite ist die Honorargrundlage für ein fertiges Gebäude. Die Differenz ist kein Budget für den Ausbau."
 date: 2026-12-21
 updated: 2026-12-22
 category: Maliyet
@@ -11,11 +11,11 @@ tags: [Rohbau, Baukosten je m², Kosten, Einheitskosten, Ausschreibung]
 
 Die eine Zahl schätzt den Rohbau. Die andere ist die amtliche Kostengrundlage für Planungshonorare, ermittelt mit dem Satz 2026 für Gruppe III.B. Beide verstehen sich ohne Mehrwertsteuer, und ihre Differenz ist nicht als Ausbaubudget zu lesen.
 
-Die zwei Rechnungen haben verschiedenen Umfang und verschiedene Annahmen. Sehen Sie sich die Tabelle zum Umfang an, bevor Sie die Ergebnisse vergleichen.
+Die 2 Rechnungen haben verschiedenen Umfang und verschiedene Annahmen. Sehen Sie sich die Tabelle zum Umfang an, bevor Sie die Ergebnisse vergleichen.
 
-## Ein Haus, zwei Zahlen
+## Ein Haus, 2 Zahlen
 
-Das Beispiel ist ein fünfgeschossiges Wohnhaus bis 21,50 m Höhe mit einer Geschossfläche von **1.500 m²**.
+Das Beispiel ist ein 5-geschossiges Wohnhaus bis 21,50 m Höhe mit einer Geschossfläche von **1.500 m²**.
 
 | | Werkzeug Rohbaukosten | Werkzeug Baukosten je m² |
 |---|---:|---:|
@@ -67,7 +67,7 @@ Die 15 % werden auf die Einzelkosten gerechnet, die 5 % auf die 9.489.915 TL, 
 
 ## Der amtliche Wert
 
-Hier zählt statt einzelner Mengen die gesamte Geschossfläche: 1.500 × 21.050 = 31.575.000 TL. Prüfen Sie zuerst die Nutzung, dann Geschosszahl und Höhengrenzen in der Bekanntmachung. Mit drei Geschossen fiele dasselbe Haus unter III.A, und der Wert betrüge 29.700.000 TL. Die ganze Tabelle steht unter [Baukosten je m² 2026](/de/posts/turkey-building-unit-costs-2026).
+Hier zählt statt einzelner Mengen die gesamte Geschossfläche: 1.500 × 21.050 = 31.575.000 TL. Prüfen Sie zuerst die Nutzung, dann Geschosszahl und Höhengrenzen in der Bekanntmachung. Mit 3 Geschossen fiele dasselbe Haus unter III.A, und der Wert betrüge 29.700.000 TL. Die ganze Tabelle steht unter [Baukosten je m² 2026](/de/posts/turkey-building-unit-costs-2026).
 
 ## Welche Zahl wofür?
 

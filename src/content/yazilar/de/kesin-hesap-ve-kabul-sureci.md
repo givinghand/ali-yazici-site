@@ -17,13 +17,13 @@ Ist der Bau fertig, prüft das Bauleitungsteam die Reparaturen, während das kau
 
 Wochen vor der Fertigstellung sollte eine **Vorbegehung** stattfinden: Fehlende, mangelhafte oder unbelegte Leistungen nach Plan und Leistungsbeschreibung werden aufgelistet. Diese Liste sollte der Auftragnehmer vor der Abnahmekommission erstellen.
 
-Wurden Geräte im Werk geprüft, klären Sie vor der Abnahme, welche Punkte vor Ort neu geprüft werden müssen; das [Beispiel zu FAT und SAT](/de/posts/fat-sat-retest-decision) gibt dafür vier Fragen.
+Wurden Geräte im Werk geprüft, klären Sie vor der Abnahme, welche Punkte vor Ort neu geprüft werden müssen; das [Beispiel zu FAT und SAT](/de/posts/fat-sat-retest-decision) gibt dafür 4 Fragen.
 
 ## 2. Die Mängelliste
 
 Mängel aus der Abnahme kommen mit Verantwortlichem und Termin in eine Liste. Sie sollte Fotos und Orte enthalten; jeder erledigte Punkt wird genauso belegt. Das ist die [Freigabe je Stufe](/de/posts/new-zealand-vs-turkey-construction-site-culture) aus dem Qualitätsablauf, angewandt am Projektende.
 
-Zwei Beispieleinträge, einer erledigt, einer wartet auf Freigabe:
+2 Beispieleinträge, einer erledigt, einer wartet auf Freigabe:
 
 | Feld | EK-001 | EK-002 |
 |---|---|---|

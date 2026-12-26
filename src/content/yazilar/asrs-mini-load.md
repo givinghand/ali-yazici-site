@@ -25,7 +25,7 @@ Operatör rafların arasında yürümez. Paletli depoda ölçü saatlik palet ha
 
 <div data-gorsel="asrs-kutu-modul"></div>
 
-Çizimdeki Euro palet ölçek içindir. Bir paletin kapladığı yükseklikte üç dört kat kasa durur.
+Çizimdeki Euro palet ölçek içindir. Bir paletin kapladığı yükseklikte 3–4 kat kasa durur.
 
 - **Kat aralığı** kasa yüksekliğine küçük bir pay eklenerek bulunur. Alçak kasalarda 30 cm yeterli olabilir. Kat sayısı bu yüzden palet deposundan çok fazladır ve küçük bir ölçü farkı büyür: 12 m rafta aralık 45 cm yerine 30 cm olursa kat sayısı 26'dan 40'a çıkar.
 - **Koridor eni** kasa boyuna ve hafif makineye göre 1 m civarındadır.
@@ -38,7 +38,7 @@ Kat sayısını projeden girmek en çok bu tipte önemlidir, çünkü kasa yüks
 
 <div data-gorsel="asrs-kabul-kutu"></div>
 
-Bina eni yine sonuçtur: iki yandaki raf derinliği ile koridor toplanır, koridor sayısıyla çarpılır; sırt sırta raflar arasındaki boşluklar ve yan pay eklenir. Ayak başına dört ankraj ve koridor sayısı artı bir deprem hattı bu tipte de geçerlidir; ayrıntısı [raf taşıyıcılı depo yazısında](/yazilar/asrs-raf-tasiyicili-depo).
+Bina eni yine sonuçtur: 2 yandaki raf derinliği ile koridor toplanır, koridor sayısıyla çarpılır; sırt sırta raflar arasındaki boşluklar ve yan pay eklenir. Ayak başına 4 ankraj ve koridor sayısı artı bir deprem hattı bu tipte de geçerlidir; ayrıntısı [raf taşıyıcılı depo yazısında](/yazilar/asrs-raf-tasiyicili-depo).
 
 ## Örnek hesap
 

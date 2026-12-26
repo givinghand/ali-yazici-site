@@ -1,7 +1,7 @@
 ---
 title: "How a month’s delay in receipts changes funding needs"
 seo: "Cash flow and the S-curve"
-description: "How much does the cash gap grow when receipts arrive a month later? Compare two payment scenarios with the same spending."
+description: "How much does the cash gap grow when receipts arrive a month later? Compare 2 payment scenarios with the same spending."
 answer: "In the example the largest cumulative cash gap, at the end of month 6, is TRY 1,915,000; if receipts come a month later it rises to TRY 3,265,000. A cash flow table lists spending and receipts separately for each month, and the month with the largest cumulative gap shows the working capital needed. The cumulative spending chart is called the S-curve."
 date: 2026-06-05
 updated: 2026-12-22
@@ -9,7 +9,7 @@ category: Planlama
 tags: [cash-flow, S-curve, financing, work-programme, progress-payment]
 ---
 
-In the example the cash gap at the end of month 6 is TRY 1,915,000. If payments arrive one month later, the same job needs TRY 3,265,000. The **TRY 1,350,000** between the two scenarios belongs in any discussion of payment terms.
+In the example the cash gap at the end of month 6 is TRY 1,915,000. If payments arrive one month later, the same job needs TRY 3,265,000. The **TRY 1,350,000** between the 2 scenarios belongs in any discussion of payment terms.
 
 Map each activity to its payment date, then compare cash outflows with expected receipts. The result is the **cash flow table**, and its cumulative chart is the **S-curve**.
 
@@ -33,9 +33,9 @@ In which month is the payment received? Spending goes out in the month it is inc
 
 The gap between the cumulative income curve and the cumulative cost curve shows the project's **financing need**. The month in which this gap is largest is the basis for working capital or credit line planning. Subcontractor payment terms and material supply conditions affect this gap directly.
 
-### One month or two?
+### 1 month or 2?
 
-On the “Vade” (terms) sheet of the template total spend is TRY 9,350,000. Receipts are represented as 90% of the previous period's spending; if you have the payment amounts, enter them in the separate column. Spending stays the same and only the collection delay goes from one month to two. The table works by month, not by calendar day:
+On the “Vade” (terms) sheet of the template total spend is TRY 9,350,000. Receipts are represented as 90% of the previous period's spending; if you have the payment amounts, enter them in the separate column. Spending stays the same and only the collection delay goes from 1 month to 2. The table works by month, not by calendar day:
 
 | Month | Cumulative spend | Gap, received after 1 month | Gap, received after 2 months |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ On the “Vade” (terms) sheet of the template total spend is TRY 9,350,000. Re
 
 <div data-gorsel="segri"></div>
 
-The largest cumulative gap falls in **month 6** in both cases. When receipts come after two months, the money to be found rises from TRY 1,915,000 to TRY 3,265,000: **TRY 1,350,000** or 70% more working capital for the same job. Before negotiating payment terms, work out the financing cost of that amount and enter it in the bid as a separate line. On the same sheet you can change the delay and the share received and see your own figure.
+The largest cumulative gap falls in **month 6** in both cases. When receipts come after 2 months, the money to be found rises from TRY 1,915,000 to TRY 3,265,000: **TRY 1,350,000** or 70% more working capital for the same job. Before negotiating payment terms, work out the financing cost of that amount and enter it in the bid as a separate line. On the same sheet you can change the delay and the share received and see your own figure.
 
 ## 5. Planned versus actual
 
@@ -58,7 +58,7 @@ As the project progresses, actual spend and payments are plotted on the same cha
 
 - Keep the cash flow not in a separate Excel file but in the same breakdown as the programme.
 - When inflation is high, build the table with an index assumption rather than fixed prices.
-- Update it every month with actual spending and receipts. Keep the [six payment dates](/en/posts/approved-payment-to-cash) on one line so that approval and receipt are not mixed up.
+- Update it every month with actual spending and receipts. Keep the [6 payment dates](/en/posts/approved-payment-to-cash) on one line so that approval and receipt are not mixed up.
 
 ## Cash flow checklist
 

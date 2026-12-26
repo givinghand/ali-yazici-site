@@ -1,18 +1,18 @@
 ---
 title: "¿Se traduce «hakediş» con una sola palabra en inglés?"
 seo: "Hakediş en inglés: application, certificate, payment"
-description: "La palabra turca hakediş abarca tres etapas que el inglés separa: payment application, payment certificate y payment. Con correos de ejemplo."
-answer: "No. El expediente que presenta el subcontratista es una payment application, el documento con el importe a pagar tras la revisión es un payment certificate y el dinero que llega a la cuenta es el payment. En turco hakediş puede servir para los tres, así que decida a qué etapa se refiere antes de traducir y use el término definido en el contrato."
+description: "La palabra turca hakediş abarca 3 etapas que el inglés separa: payment application, payment certificate y payment. Con correos de ejemplo."
+answer: "No. El expediente que presenta el subcontratista es una payment application, el documento con el importe a pagar tras la revisión es un payment certificate y el dinero que llega a la cuenta es el payment. En turco hakediş puede servir para los 3, así que decida a qué etapa se refiere antes de traducir y use el término definido en el contrato."
 date: 2026-12-22
 category: Kariyer
 tags: [hakediş, inglés de obra, payment application, payment certificate, RFI, correo, glosario]
 ---
 
-El subcontratista envió el expediente, la dirección de obra aprobó el importe y el cliente pagó. ¿Es la misma palabra en inglés para los tres?
+El subcontratista envió el expediente, la dirección de obra aprobó el importe y el cliente pagó. ¿Es la misma palabra en inglés para los 3?
 
-En turco los tres pueden llamarse «hakediş»: se presentó, se aprobó y se pagó el hakediş. La correspondencia en inglés tiene un nombre para cada etapa. Una palabra equivocada puede hacer que un importe parezca aprobado cuando no lo está. Los mensajes de abajo son ejemplos.
+En turco los 3 pueden llamarse «hakediş»: se presentó, se aprobó y se pagó el hakediş. La correspondencia en inglés tiene un nombre para cada etapa. Una palabra equivocada puede hacer que un importe parezca aprobado cuando no lo está. Los mensajes de abajo son ejemplos.
 
-## Tres etapas, tres palabras
+## 3 etapas, 3 palabras
 
 | En turco | Qué pasó | En inglés | Quién lo escribe |
 |---|---|---|---|
@@ -64,7 +64,7 @@ Cite juntos el número del certificado y el de la solicitud. «On hold» signifi
 
 ## Lo mismo con los planos
 
-Hacer una consulta, recibir respuesta y recibir un plano revisado son también tres hechos distintos:
+Hacer una consulta, recibir respuesta y recibir un plano revisado son también 3 hechos distintos:
 
 | En turco | En inglés | ¿Qué cambia en obra? |
 |---|---|---|
@@ -82,7 +82,7 @@ Antes de escribir «RFI closed», asegúrese de que la respuesta se aplicó en o
 | Kusur giderildi | The defect was **rectified** | La cuadrilla que hizo el trabajo |
 | Düzeltme onaylandı | The repair was **verified and closed** | Inspector |
 
-Un defecto marcado como «rectified» no está cerrado; espera la inspección. La [plantilla de lista de repasos](/es/templates/snag-list) también separa estos tres estados.
+Un defecto marcado como «rectified» no está cerrado; espera la inspección. La [plantilla de lista de repasos](/es/templates/snag-list) también separa estos 3 estados.
 
 ## Índice de términos
 
@@ -98,7 +98,7 @@ Cómo se prepara una certificación en Turquía se explica en [¿Qué es una cer
 ## Preguntas frecuentes
 
 **¿«Invoice» significa hakediş?**
-No, «invoice» es la factura (*fatura*). En unos contratos va con la solicitud y en otros se emite tras la aprobación. No use una sola palabra para los dos documentos.
+No, «invoice» es la factura (*fatura*). En unos contratos va con la solicitud y en otros se emite tras la aprobación. No use una sola palabra para los 2 documentos.
 
 **¿Son lo mismo «certified» y «approved»?**
 En el habla corriente se parecen. Si el contrato define un certificate, use «certified amount» en las cartas formales; «approved» puede referirse a otra cosa, como la aprobación de un material.

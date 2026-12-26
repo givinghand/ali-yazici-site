@@ -11,19 +11,19 @@ tags: [kesin-hesap, geçici-kabul, kesin-kabul, teminat, teknik-ofis]
 
 Taşeron düzeltmeyi tamamlayabilir. Kontrol ekibi henüz incelemediyse kaydı “Giderildi, onay bekliyor” olarak tutun. Kabul dosyasına doğrulayan kişiyi, kontrol tarihini ve varsa fotoğrafı ekleyin.
 
-Son imalattan sonra saha ekibi eksikleri giderirken teknik ofis kesin miktarları mutabakata hazırlar. İki iş aynı haftalarda yürür.
+Son imalattan sonra saha ekibi eksikleri giderirken teknik ofis kesin miktarları mutabakata hazırlar. 2 iş aynı haftalarda yürür.
 
 ## 1. Geçici kabul
 
 İş tamamlanmadan haftalar önce bir **ön kontrol** yapılmalı: proje ve şartnameye göre eksik kalan, kusurlu ya da belgesi tamamlanmamış imalatlar listelenir. Bu listeyi kabul heyetinden önce yüklenici kendisi çıkarmalıdır.
 
-Fabrikada test edilip gelen ekipman varsa hangi maddenin sahada yeniden deneneceğini kabulden önce belirleyin; [FAT ve SAT örneği](/yazilar/fat-ve-sat-tekrar-test) bunun için dört soru verir.
+Fabrikada test edilip gelen ekipman varsa hangi maddenin sahada yeniden deneneceğini kabulden önce belirleyin; [FAT ve SAT örneği](/yazilar/fat-ve-sat-tekrar-test) bunun için 4 soru verir.
 
 ## 2. Eksik ve kusur listesi
 
 Kabul sırasında tespit edilen eksik ve kusurlar, sorumlusu ve kapanış tarihiyle bir listeye işlenir. Liste fotoğraflı ve konum bilgili olmalı; kapatılan her madde aynı şekilde belgelendirilmelidir. Bu düzen, kalite sürecindeki [aşama onayı](/yazilar/yeni-zelanda-ve-turkiye-santiye-kulturu) mantığının proje sonundaki karşılığıdır.
 
-Biri kapanmış, biri onay bekleyen iki örnek kayıt:
+Biri kapanmış, biri onay bekleyen 2 örnek kayıt:
 
 | Alan | EK-001 | EK-002 |
 |---|---|---|

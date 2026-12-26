@@ -8,11 +8,11 @@ category: Kalite
 tags: [AS/RS, WMS, WCS, PLC, SRM, otomatik-depo, devreye-alma, istif-makinesi]
 ---
 
-Sipariş WMS’te açık, konveyör boş, makine hazır. Bu üç bilgi bize hangi kaydın eksik olduğunu söylüyor?
+Sipariş WMS’te açık, konveyör boş, makine hazır. Bu 3 bilgi bize hangi kaydın eksik olduğunu söylüyor?
 
-Üçü birlikte paletin raftan alındığını ya da alınmadığını kanıtlamaz. Yalnızca siparişin kapanmadığını gösterir. Aramayı bir palet numarasıyla daraltın ve kayıtları sırayla okuyun. Aşağıdaki palet, saatler ve mimari temsilîdir.
+3’ü birlikte paletin raftan alındığını ya da alınmadığını kanıtlamaz. Yalnızca siparişin kapanmadığını gösterir. Aramayı bir palet numarasıyla daraltın ve kayıtları sırayla okuyun. Aşağıdaki palet, saatler ve mimari temsilîdir.
 
-## Üç yazılım, üç iş
+## 3 yazılım, 3 iş
 
 ![Palet kaydının WMS, WCS ve PLC arasındaki yolu](/yazilar/saha/palet-izi-tr.svg)
 
@@ -77,10 +77,10 @@ Sistemin parçalarını ilk kez okuyorsanız [AS/RS nedir?](/yazilar/asrs-nedir)
 ## Sık sorulan sorular
 
 **Sistem saatleri birbirini tutmuyorsa ne yapılır?**
-Önce saatleri eşitleyin ve farkı kayda yazın. Üç sistem arasında iki saniyelik kayma bile olayların sırasını ters gösterebilir.
+Önce saatleri eşitleyin ve farkı kayda yazın. 3 sistem arasında 2 saniyelik kayma bile olayların sırasını ters gösterebilir.
 
 **Aynı hata tekrar ederse her palet için ayrı kayıt gerekir mi?**
-Evet, kısa da olsa. Aynı sensörde üç palet durduysa tek kök neden vardır, ama tekrar sayısı düzeltmenin önceliğini belirler.
+Evet, kısa da olsa. Aynı sensörde 3 palet durduysa tek kök neden vardır, ama tekrar sayısı düzeltmenin önceliğini belirler.
 
 **WCS olmayan bir depoda bu sıra değişir mi?**
 Evet. Görev ve teslim kayıtlarını hangi yazılım tutuyorsa o satıra onu yazın. İzleme sırası, yani sipariş, görev, hareket, teslim ve stok, aynı kalır.

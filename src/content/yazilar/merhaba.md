@@ -10,15 +10,15 @@ tags: [duyuru, yol-haritası]
 
 Bir işin miktarını sahada ölçüp hakediş dosyasına taşıyana kadar birkaç farklı tablo açıyoruz. Bu sitede, kullandığım hesapların nasıl kurulduğunu göstermek ve aynı işi yapanların kendi sayılarını deneyebilmesini sağlamak istedim.
 
-İstanbul, Doha, Auckland ve İzmir’deki projelerde çalışırken aynı üç kaydı yan yana tutmam gerekti: sahada ölçülen miktar, harcanan para ve programdaki tarih. Buradaki dosyalar o ihtiyaçtan çıktı. Bu yazı ilk kez 9 Ocak 2026’da yayımlandı; aşağıdaki listeler siteyle birlikte güncelleniyor.
+İstanbul, Doha, Auckland ve İzmir’deki projelerde çalışırken aynı 3 kaydı yan yana tutmam gerekti: sahada ölçülen miktar, harcanan para ve programdaki tarih. Buradaki dosyalar o ihtiyaçtan çıktı. Bu yazı ilk kez 9 Ocak 2026’da yayımlandı; aşağıdaki listeler siteyle birlikte güncelleniyor.
 
-**İlk kez mi geldiniz?** En kısa yol [rehber](/rehber): ihaleden kesin hesaba yedi iş aşamasını, her aşamanın dosyasını ve aracını sırayla gösterir. Otomatik depo projeleri için ayrı bir bölüm var.
+**İlk kez mi geldiniz?** En kısa yol [rehber](/rehber): ihaleden kesin hesaba 7 iş aşamasını, her aşamanın dosyasını ve aracını sırayla gösterir. Otomatik depo projeleri için ayrı bir bölüm var.
 
 ## Burada neler bulacaksınız
 
 - **Yazılar:** Planlama, hakediş, ihale ve kalite üzerine örnek hesaplar ve saha notları.
-- **Araçlar:** Tarayıcıda çalışan beş hesap: [kaba yapı](/araclar/kaba-yapi-maliyet), [yapı yaklaşık maliyeti](/araclar/yapi-yaklasik-maliyet), [yapı denetim bedeli](/araclar/yapi-denetim-bedeli), [fiyat farkı](/araclar/fiyat-farki) ve [otomatik depo bütçesi](/araclar/asrs-anahtar-teslim).
-- **Şablonlar:** On bir [Excel dosyası](/sablonlar) ve kullanım örnekleri.
+- **Araçlar:** Tarayıcıda çalışan 5 hesap: [kaba yapı](/araclar/kaba-yapi-maliyet), [yapı yaklaşık maliyeti](/araclar/yapi-yaklasik-maliyet), [yapı denetim bedeli](/araclar/yapi-denetim-bedeli), [fiyat farkı](/araclar/fiyat-farki) ve [otomatik depo bütçesi](/araclar/asrs-anahtar-teslim).
+- **Şablonlar:** 11 [Excel dosyası](/sablonlar) ve kullanım örnekleri.
 - **Yayınlar:** Teknik çalışma metinleri; ilki otomatik depo yatırım maliyeti üzerine.
 
 ## Sürüm kaydı

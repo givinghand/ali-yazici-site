@@ -25,7 +25,7 @@ L’opérateur ne marche pas entre les rayonnages. Un stockage de palettes se me
 
 <div data-gorsel="asrs-kutu-modul"></div>
 
-La palette Europe du dessin donne l’échelle. Dans la hauteur d’une palette, on loge trois ou quatre niveaux de bacs.
+La palette Europe du dessin donne l’échelle. Dans la hauteur d’une palette, on loge 3 ou 4 niveaux de bacs.
 
 - **Pas vertical :** hauteur du bac plus un petit jeu. Pour des bacs bas, 30 cm peuvent suffire. Les niveaux sont bien plus nombreux que pour des palettes, et un petit écart compte : sur 12 m de rayonnage, un pas de 30 cm au lieu de 45 cm fait passer de 26 à 40 niveaux.
 - **Largeur d’allée :** environ 1 m, selon la longueur du bac et la machine légère.
@@ -38,7 +38,7 @@ C’est dans ce type qu’il est le plus important de saisir le nombre de niveau
 
 <div data-gorsel="asrs-kabul-kutu"></div>
 
-La largeur du bâtiment est encore un résultat : profondeur de rayonnage des deux côtés plus allée, multipliée par le nombre d’allées, puis on ajoute les espaces entre rayonnages dos à dos et la marge latérale. Quatre ancrages par pied et une ligne sismique de plus que d’allées valent aussi ici ; le détail est dans l’[article sur l’entrepôt autoportant](/fr/posts/rack-supported-asrs-warehouse).
+La largeur du bâtiment est encore un résultat : profondeur de rayonnage des 2 côtés plus allée, multipliée par le nombre d’allées, puis on ajoute les espaces entre rayonnages dos à dos et la marge latérale. 4 ancrages par pied et une ligne sismique de plus que d’allées valent aussi ici ; le détail est dans l’[article sur l’entrepôt autoportant](/fr/posts/rack-supported-asrs-warehouse).
 
 ## Exemple de calcul
 

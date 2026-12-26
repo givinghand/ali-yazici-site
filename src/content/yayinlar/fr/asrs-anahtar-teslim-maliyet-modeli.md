@@ -1,6 +1,6 @@
 ---
 title: "Un modèle de coût préliminaire pour les entrepôts automatisés autoportants"
-description: "Coût estimé d’un entrepôt automatisé à quatre allées en 17 postes. Examinez les hypothèses du modèle et les travaux laissés hors périmètre."
+description: "Coût estimé d’un entrepôt automatisé à 4 allées en 17 postes. Examinez les hypothèses du modèle et les travaux laissés hors périmètre."
 type: Makale
 venue: "Document de travail, AKY Technical Report Series"
 series: "AKY-TR-2026-01"
@@ -9,12 +9,12 @@ date: 2026-12-18
 updated: 2026-12-21
 finding: "Dans l’exemple à 4 allées et 3 000 tonnes d’acier, 61 % du coût vient de la structure en acier. Dans ce scénario, le coût a surtout réagi au nombre d’allées et au tonnage d’acier."
 scope: "Estimation avant appel d’offres. Hors terrain, radier, bâtiment de bureaux, bardage et couverture, études, bénéfice et TVA."
-next: "La version 0.5 suivra une fois les coefficients comparés aux coûts réels d’au moins trois projets terminés."
+next: "La version 0.5 suivra une fois les coefficients comparés aux coûts réels d’au moins 3 projets terminés."
 changelog:
-  - "0.4 · 21/12/2026 · Le scénario a été refait dans la version v11 de l’outil et les deux résultats comparés ; date des prix et exclusions fixées ; texte sur la retenue de TVA corrigé. Le 22/12/2026, titre, résumé et termes ont été revus ; le calcul et les résultats n’ont pas changé."
+  - "0.4 · 21/12/2026 · Le scénario a été refait dans la version v11 de l’outil et les 2 résultats comparés ; date des prix et exclusions fixées ; texte sur la retenue de TVA corrigé. Le 22/12/2026, titre, résumé et termes ont été revus ; le calcul et les résultats n’ont pas changé."
   - "0.3 · 18/12/2026 · Premier texte publié."
 authors: ["Ali K. Yazıcı"]
-abstract: "Ce document présente un modèle de coût préliminaire, avant appel d’offres, pour les systèmes de stockage automatisé autoportants (AS/RS). Avec 3 000 tonnes d’acier et quatre allées, le modèle donne environ 10,3 millions d’euros pour 17 postes : 1 839 € par m² d’emprise et 468 € par emplacement de palette, dont 61 % pour la structure en acier. Le bénéfice, la TVA et les travaux hors périmètre ne sont pas compris. Le calcul v11, au périmètre plus large, donne environ 11,88 millions d’euros avec les mêmes données. Les postes en livres turques sont actualisés avec l’indice des prix à la consommation, l’indice turc des prix à la production (Yİ-ÜFE) et le cours de l’euro de la banque centrale. Dans ce scénario, le coût a surtout réagi au nombre d’allées et au tonnage : +12,8 % en passant de 4 à 6 allées et +10,4 % de 3 000 à 3 500 t, les autres données restant constantes. La comparaison avec des coûts réels n’est pas terminée."
+abstract: "Ce document présente un modèle de coût préliminaire, avant appel d’offres, pour les systèmes de stockage automatisé autoportants (AS/RS). Avec 3 000 tonnes d’acier et 4 allées, le modèle donne environ 10,3 millions d’euros pour 17 postes : 1 839 € par m² d’emprise et 468 € par emplacement de palette, dont 61 % pour la structure en acier. Le bénéfice, la TVA et les travaux hors périmètre ne sont pas compris. Le calcul v11, au périmètre plus large, donne environ 11,88 millions d’euros avec les mêmes données. Les postes en livres turques sont actualisés avec l’indice des prix à la consommation, l’indice turc des prix à la production (Yİ-ÜFE) et le cours de l’euro de la banque centrale. Dans ce scénario, le coût a surtout réagi au nombre d’allées et au tonnage : +12,8 % en passant de 4 à 6 allées et +10,4 % de 3 000 à 3 500 t, les autres données restant constantes. La comparaison avec des coûts réels n’est pas terminée."
 keywords: ["AS/RS", "entrepôt automatisé", "bâtiment autoportant", "estimation des coûts", "modèle de coût préliminaire", "bordereau quantitatif", "transstockeur", "actualisation des prix"]
 tags: [ASRS, coût, entrepôt]
 lang: fr
@@ -28,7 +28,7 @@ Les systèmes de stockage automatisé (AS/RS) peuvent offrir plus d’emplacemen
 
 Au début d’une décision d’investissement, le client et l’entreprise n’ont en général qu’une capacité visée, une implantation sommaire et un tonnage d’acier estimé. Recueillir les offres des fournisseurs prend des semaines, or l’accord sur le budget demande un chiffre défendable, détaillé par poste. Ce document présente un modèle de coût à peu de données, au détail visible et aux coefficients que l’on peut suivre un à un.
 
-Le modèle est la méthode de la première version de l’[outil de budget pour entrepôt automatisé](/fr/tools/asrs-turnkey) publié sur le site de l’auteur. Ce document en consigne les raisons, les hypothèses et les limites. Depuis, l’outil est passé de 17 à plus de 100 postes ; l’écart entre les deux versions pour le même scénario figure dans [Comparaison avec v11](#comparaison-avec-v11).
+Le modèle est la méthode de la première version de l’[outil de budget pour entrepôt automatisé](/fr/tools/asrs-turnkey) publié sur le site de l’auteur. Ce document en consigne les raisons, les hypothèses et les limites. Depuis, l’outil est passé de 17 à plus de 100 postes ; l’écart entre les 2 versions pour le même scénario figure dans [Comparaison avec v11](#comparaison-avec-v11).
 
 ## Périmètre et définitions
 
@@ -42,7 +42,7 @@ Le modèle est la méthode de la première version de l’[outil de budget pour 
 
 ### Données d’entrée
 
-Le modèle prend trois groupes de données :
+Le modèle prend 3 groupes de données :
 
 1. **Géométrie et capacité :** nombre d’allées *n*, tonnage total d’acier *T*, longueur et largeur de l’emprise (*L*, *W*), hauteur *H*, nombre d’emplacements, nombre de montants et de chevilles par montant, longueur de rail au sol.
 2. **Options techniques :** type d’entrepôt, forme de l’emprise, nuance d’acier (S235–S460), protection contre la corrosion, classe des boulons, fréquence du contreventement sismique, type de transstockeur, type de convoyeur et densité des transferts, périmètre des logiciels, type de sol et de mortier, système incendie, régime d’équipes.
@@ -52,7 +52,7 @@ Quand une donnée manque, le modèle marque le poste « DONNÉE MANQUANTE » a
 
 ### Structure des coûts
 
-Le coût total se répartit en 17 postes et quatre groupes (tableau 1). Le prix unitaire de chaque poste vient d’une table de coefficients, sa quantité se déduit des données. Chaque poste porte aussi une *source* : offre de fournisseur, valeur réelle d’un projet passé, estimation non vérifiée ou non renseigné. On en tire la part du coût total appuyée sur des données vérifiées.
+Le coût total se répartit en 17 postes et 4 groupes (tableau 1). Le prix unitaire de chaque poste vient d’une table de coefficients, sa quantité se déduit des données. Chaque poste porte aussi une *source* : offre de fournisseur, valeur réelle d’un projet passé, estimation non vérifiée ou non renseigné. On en tire la part du coût total appuyée sur des données vérifiées.
 
 <div class="tbl-cap">Tableau 1. Structure du bordereau quantitatif (BOQ)</div>
 
@@ -90,7 +90,7 @@ La main-d’œuvre se calcule en jours-personne (*N*) : tonnage d’acier par r
 
 <div class="eq"><span><i>N</i> = <i>T</i> · <i>e</i> · <i>β</i></span><span class="eqn">(3)</span></div>
 
-où *e* = 3,15 jours-personne/t et *t*<sub>0</sub> = 900 t par allée. Quand le tonnage par allée augmente (grands projets), *β* baisse et la main-d’œuvre par tonne aussi. Les jours-personne se répartissent entre cinq équipes (tableau 2). Pour chacune, le modèle calcule aussi l’effectif de pointe, un facteur de rotation, l’outillage de serrage et les nacelles ; la fréquence du contreventement ne multiplie que l’équipe 2, qui pose les contreventements entre modules.
+où *e* = 3,15 jours-personne/t et *t*<sub>0</sub> = 900 t par allée. Quand le tonnage par allée augmente (grands projets), *β* baisse et la main-d’œuvre par tonne aussi. Les jours-personne se répartissent entre 5 équipes (tableau 2). Pour chacune, le modèle calcule aussi l’effectif de pointe, un facteur de rotation, l’outillage de serrage et les nacelles ; la fréquence du contreventement ne multiplie que l’équipe 2, qui pose les contreventements entre modules.
 
 <div class="tbl-cap">Tableau 2. Équipes de montage et part des jours-personne</div>
 
@@ -102,7 +102,7 @@ où *e* = 3,15 jours-personne/t et *t*<sub>0</sub> = 900 t par allée. Quand le 
 | 4 | Implantation et préparation des montants | 0,10 |
 | 5 | Assemblage au sol des montants | 0,12 |
 
-S’y ajoutent les grutiers, les aides pour la topographie et les chariots, la location de grue à tour ou mobile et le petit outillage. La durée est le total des jours-personne divisé par une capacité mensuelle type de 1 440, avec un minimum de trois mois. On compte une grue pour deux allées.
+S’y ajoutent les grutiers, les aides pour la topographie et les chariots, la location de grue à tour ou mobile et le petit outillage. La durée est le total des jours-personne divisé par une capacité mensuelle type de 1 440, avec un minimum de 3 mois. On compte une grue pour 2 allées.
 
 ### Postes d’automatisation
 
@@ -134,7 +134,7 @@ Le modèle a été lancé avec le scénario du tableau 3. Ce scénario est ficti
 | Emplacements / montants | 22 000 / 1 400 (4 chevilles par montant) |
 | Convoyeur / rail au sol | 350 m de convoyeur à palettes / 560 m |
 | Transstockeur / logiciel / incendie | Simple profondeur / WCS + ERP / plafond + rayonnage |
-| Équipes | Deux postes avec dimanche et heures supplémentaires |
+| Équipes | 2 postes avec dimanche et heures supplémentaires |
 | Date des prix / cours | 18/12/2026 / 55,00 TL/€ |
 | Exclusions | Couverture et bardage, études, radier, terrain, bureaux, bénéfice, TVA |
 
@@ -158,7 +158,7 @@ La part de 61 % de la structure en acier montre que, dans ce scénario, le coû
 
 Le même scénario a aussi été calculé dans la version v11 de l’outil. Tonnage, allées, emprise, palettes, montants, rail, convoyeur et cours de 55,00 TL/€ sont identiques ; l’enveloppe et les études sont désactivées. Avec ces données, l’outil donne 11 878 847 €, soit 1 580 621 € (15,3 %) de plus que ce document.
 
-<div class="tbl-cap">Tableau 5. Deux versions, même scénario (hors bénéfice et TVA)</div>
+<div class="tbl-cap">Tableau 5. 2 versions, même scénario (hors bénéfice et TVA)</div>
 
 | Indicateur | Ce document (17 postes) | Outil v11 (109 postes) |
 |---|---:|---:|
@@ -205,7 +205,7 @@ Enfin, les tolérances de planéité du sol (EN 15620 [8]) et leur effet sur le 
 
 Travaux prévus pour les versions suivantes :
 
-1. Caler les coefficients sur les coûts réels d’au moins trois projets terminés et indiquer la part de données vérifiées.
+1. Caler les coefficients sur les coûts réels d’au moins 3 projets terminés et indiquer la part de données vérifiées.
 2. Ajouter un sous-modèle qui estime le tonnage d’après la taille des palettes, la classe de charge et la hauteur.
 3. Déduire le nombre de machines du débit horaire selon les règles de temps de cycle de FEM 9.851.
 4. Remplacer l’estimation unique par une plage issue d’une simulation de Monte-Carlo.

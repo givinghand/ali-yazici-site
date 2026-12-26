@@ -9,16 +9,16 @@ category: Maliyet
 tags: [raf-sistemleri, depo, palet-rafı, AS/RS, temel-bilgi]
 ---
 
-Bir ürünün üç partisi aynı kanalda duruyorsa sevk tarihi en yakın paleti öndekileri taşımadan alabilir misiniz? Raf seçimini bu soruyla başlatın. Sonra palet yeri sayısını ve saatteki işlem talebini karşılaştırın.
+Bir ürünün 3 partisi aynı kanalda duruyorsa sevk tarihi en yakın paleti öndekileri taşımadan alabilir misiniz? Raf seçimini bu soruyla başlatın. Sonra palet yeri sayısını ve saatteki işlem talebini karşılaştırın.
 
-## Önce üç temel kavram
+## Önce 3 temel kavram
 
 - **Erişim:** Her palete, başka bir paleti yerinden oynatmadan ulaşabiliyor musunuz?
 - **Yoğunluk:** Aynı alana kaç palet sığdırabiliyorsunuz?
 
 Çoğu raf tipinde yoğunluk arttıkça tek tek palete erişim zorlaşır.
 
-Üçüncü konu stok çıkış sırasıdır:
+Bakılacak 3. konu stok çıkış sırasıdır:
 
 - **FIFO (ilk giren ilk çıkar):** Paletler giriş sırasına göre çıkar.
 - **FEFO (son kullanma tarihi en yakın olan önce çıkar):** İlaç ve gıdada son kullanma tarihi belirleyiciyse giriş sırası yetmez; [FEFO ayrıca değerlendirilir](https://emanual.who.int/p17new/s09/Pages/9-3-4-Warehouse-and-Stock-Management.aspx).
@@ -34,17 +34,17 @@ Her palet koridora bakar; forklift istediği palete doğrudan ulaşır.
 
 ## 2. Çift derinlikli raf
 
-Selektif rafın iki palet derinliğinde olanıdır. Arkadaki palete ulaşmak için öndekini almak gerekir. Özel uzun çatallı forklift (reach truck) ister.
+Selektif rafın 2 palet derinliğinde olanıdır. Arkadaki palete ulaşmak için öndekini almak gerekir. Özel uzun çatallı forklift (reach truck) ister.
 
 - **Artısı:** Koridor sayısı azalır, alan verimi artar.
 - **Eksisi:** Erişim %50'ye düşer.
-- **Kime uygun:** Her üründen en az iki palet olan depolar.
+- **Kime uygun:** Her üründen en az 2 palet olan depolar.
 
 <div data-gorsel="raf"></div>
 
 ## 3. Drive-in raf
 
-Forkliftin rafın **içine girdiği** sistemdir. Paletler raylar üzerinde arka arkaya dizilir. Drive-in'de tek taraftan girilir (LIFO), drive-through'da iki taraftan da girilebilir (FIFO).
+Forkliftin rafın **içine girdiği** sistemdir. Paletler raylar üzerinde arka arkaya dizilir. Drive-in'de tek taraftan girilir (LIFO), drive-through'da 2 taraftan da girilebilir (FIFO).
 
 - **Artısı:** Çok yüksek yoğunluk; soğuk hava depolarında enerji tasarrufu.
 - **Eksisi:** Forklift rafın içinde çalıştığı için hasar riski yüksektir; erişim sınırlıdır.
@@ -102,7 +102,7 @@ Forklift yerine istif makinesi (stacker crane) veya mekiklerin çalıştığı, 
 
 Göreli maliyet tablosu fikir vermek içindir; kesin fiyat yük, yükseklik, deprem bölgesi ve kapsamla değişir.
 
-## Aynı depo, beş seçenek
+## Aynı depo, 5 seçenek
 
 Raf tiplerini karşılaştırmanın doğru yolu hepsine aynı ihtiyacı vermektir. Örnek ihtiyaç: **1.000 farklı ürün, 5.000 palet, 80 × 120 cm palet, 1.000 kg yük, saatte 60 palet hareketi ve FIFO zorunluluğu.** Ürün başına ortalama 5 palet düşer; sonucu en çok bu sayı belirler.
 
@@ -112,9 +112,9 @@ Raf tiplerini karşılaştırmanın doğru yolu hepsine aynı ihtiyacı vermekti
 | Çift derinlikli | Sınırda | Ürün başına 5 palet olunca bir göz yarı boş kalır; arkadaki palet için ek hareket gerekir. |
 | Drive-in | Uygun değil | 6 derin, 4 katlı bir kanal 24 palet alır ve tek ürüne ayrılır. 1.000 ürün için 24.000 palet yeri gerekir. |
 | Shuttle | Uygun değil | Kanal mantığı aynıdır; ürün başına 20 palet ve üzerinde anlamlı hâle gelir. |
-| AS/RS (tek derinlikli) | Uygun | Her palete erişir, dar koridorla az alan kaplar. Arsa pahalıysa ya da depo iki vardiyadan fazla çalışıyorsa öne geçer. |
+| AS/RS (tek derinlikli) | Uygun | Her palete erişir, dar koridorla az alan kaplar. Arsa pahalıysa ya da depo 2 vardiyadan fazla çalışıyorsa öne geçer. |
 
-Bu örnekte karar iki seçeneğe iner: **selektif** ve **tek derinlikli AS/RS**. Ürün başına palet 5 değil 50 olsaydı drive-in ve shuttle öne geçerdi. Otomasyon tarafında kalırsanız 5.000 paletlik bir senaryoyu [otomatik depo bütçe aracına](/araclar/asrs-anahtar-teslim) kendi ölçülerinizle girebilir, yatırımın geri dönüşünü [ayrı yazıda](/yazilar/asrs-yatirimi-geri-donus-suresi) hesaplayabilirsiniz.
+Bu örnekte karar 2 seçeneğe iner: **selektif** ve **tek derinlikli AS/RS**. Ürün başına palet 5 değil 50 olsaydı drive-in ve shuttle öne geçerdi. Otomasyon tarafında kalırsanız 5.000 paletlik bir senaryoyu [otomatik depo bütçe aracına](/araclar/asrs-anahtar-teslim) kendi ölçülerinizle girebilir, yatırımın geri dönüşünü [ayrı yazıda](/yazilar/asrs-yatirimi-geri-donus-suresi) hesaplayabilirsiniz.
 
 ## Seçerken sorulacak 5 soru
 

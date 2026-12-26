@@ -18,6 +18,8 @@ export function sayiYazi(n) {
   }
   return p.join(' ');
 }
+const SIRA = { bir: 'birinci', iki: 'ikinci', üç: 'üçüncü', dört: 'dördüncü', beş: 'beşinci', altı: 'altıncı', yedi: 'yedinci', sekiz: 'sekizinci', dokuz: 'dokuzuncu', on: 'onuncu', yirmi: 'yirminci', otuz: 'otuzuncu', kırk: 'kırkıncı', elli: 'ellinci', altmış: 'altmışıncı', yetmiş: 'yetmişinci', seksen: 'sekseninci', doksan: 'doksanıncı' };
+const sirali = (n) => sayiYazi(n).replace(/\p{L}+$/u, (w) => SIRA[w]);
 const TSAYI = String.raw`\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?`;
 const oku = (s) => {
   const [t, o] = s.replace(/\./g, '').split(',');
@@ -57,6 +59,8 @@ function tr(s) {
   const st = (a, b) => `${sayiYazi(Number(a))}${Number(b) ? ` ${Number(b) < 10 ? 'sıfır ' : ''}${sayiYazi(Number(b))}` : ''}`;
   t = t.replace(/(?<![\d.])(\d{2})[.:]([0-5]\d)\s?[–-]\s?(\d{2})[.:]([0-5]\d)(?![\d.]*\d)/g, (_, a, b, c, d) => `${st(a, b)} ile ${st(c, d)} arası`);
   t = t.replace(/(?<![\d.])(\d{2})\.([0-5]\d)(?=[’'])/g, (_, a, b) => st(a, b)).replace(/(saat )(\d{2})[.:]([0-5]\d)(?!\d)/gi, (_, x, a, b) => x + st(a, b));
+  // Sıra sayısı: 2. ölçüm → ikinci ölçüm
+  t = t.replace(/(?<![\p{L}\p{N}.,/])(\d{1,2})\.(?= \p{Ll})/gu, (m, a) => (Number(a) ? sirali(Number(a)) : m));
   // Beton sınıfı: C30/37
   t = t.replace(/\bC(\d{2})\/(\d{2})\b/g, (_, a, b) => `ce ${sayiYazi(+a)} ${sayiYazi(+b)}`);
   // Kısaltmalar
@@ -74,10 +78,13 @@ function tr(s) {
   t = t.replace(new RegExp(`${BAS}(${TSAYI})(\\s?(?:bin|milyon|milyar))?\\s?(${BRE})${SON}([’'](\\p{L}+))?`, 'gu'), (_, n, k, a, __, ek) => `${oku(n)}${k || ''} ${B_TR[a]}${ek ? (/TL|₺/.test(a) ? kalin(ek) : ek) : ''}`);
   t = t.replace(new RegExp(`(?<![\\p{L}\\p{N}])(${SERBEST})${SON}([’'](\\p{L}+))?`, 'gu'), (_, a, __, ek) => `${B_TR[a]}${ek ? (/TL/.test(a) ? kalin(ek) : ek) : ''}`);
   // Formül işaretleri
-  t = t.replace(/(\d)\/10(?!\d)/g, (_, a) => `onda ${sayiYazi(+a)}`);
+  // Kesir: 1/4’ü → dörtte biri
+  t = t.replace(/(?<![\d/.,])(\d)\/(2|3|4|5|10)(?![\d/])(?:[’'](\p{L}+))?/gu, (_, a, b, ek = '') => `${sayiYazi(+b)}${{ 3: 'te', 4: 'te', 5: 'te', 10: 'da' }[b] || 'de'} ${sayiYazi(+a)}${ek ? (+a === 2 ? 's' : '') + (+a < 3 ? ek.replace(/^s/, '').replace(/[ıuü]/g, 'i') : ek) : ''}`);
   t = t.replace(/\s?×\s?/g, ' çarpı ').replace(/\s?÷\s?/g, ' bölü ').replace(/\s?±\s?/g, ' artı eksi ').replace(/\s?≥\s?/g, ' büyük ya da eşit ').replace(/\s?≤\s?/g, ' küçük ya da eşit ').replace(/\s=\s/g, ' eşittir ').replace(/\s\+\s/g, ' artı ').replace(/\s−\s/g, ' eksi ').replace(/−(?=[\p{L}\d])/gu, 'eksi ').replace(/Σ/g, 'toplam ');
   // Kalan binlik ayraçlı ve ondalıklı sayılar; bölüm, tarih ve poz numaralarına dokunulmaz
   t = t.replace(/(?<![\p{L}\p{N}.,])(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+,\d+)(?!\.?\d)([’'](\p{L}+))?/gu, (_, n, __, ek) => oku(n) + (ek || ''));
+  // Ek alan tam sayı: 3’ü → üçü, 4’ü → dördü
+  t = t.replace(/(?<![\p{L}\p{N}.,/–-])(\d{1,4})[’'](\p{L}+)/gu, (_, n, ek) => (/^[eiuüı]/.test(ek) ? oku(n).replace(/dört$/, 'dörd') : oku(n)) + ek);
   return t.replace(/ arası arası/g, ' arası').replace(/(\p{Ll})[’'](?=\p{Ll})/gu, '$1');
 }
 

@@ -25,7 +25,7 @@ Der Bediener läuft nicht zwischen den Regalen. Ein Palettenlager misst man an P
 
 <div data-gorsel="asrs-kutu-modul"></div>
 
-Die Europalette in der Zeichnung dient als Maßstab. In die Höhe einer Palette passen drei bis vier Ebenen Behälter.
+Die Europalette in der Zeichnung dient als Maßstab. In die Höhe einer Palette passen 3 bis 4 Ebenen Behälter.
 
 - **Ebenenabstand:** Behälterhöhe plus ein kleiner Zuschlag. Bei flachen Behältern können 30 cm genügen. Es gibt viel mehr Ebenen als im Palettenlager, kleine Unterschiede summieren sich also: Bei 12 m Regalhöhe steigt die Zahl der Ebenen von 26 auf 40, wenn der Abstand 30 statt 45 cm beträgt.
 - **Gassenbreite:** etwa 1 m, je nach Behälterlänge und Gerät.
@@ -38,7 +38,7 @@ Die Zahl der Ebenen aus dem Projekt einzutragen ist bei diesem Typ am wichtigste
 
 <div data-gorsel="asrs-kabul-kutu"></div>
 
-Auch hier ist die Gebäudebreite ein Ergebnis: Regaltiefe auf beiden Seiten plus Gasse, mal Zahl der Gassen, dazu die Abstände zwischen Regalen Rücken an Rücken und der Randzuschlag. Vier Anker je Stütze und Gassen plus eine Erdbebenlinie gelten ebenso; mehr dazu im [Beitrag zur Silobauweise](/de/posts/rack-supported-asrs-warehouse).
+Auch hier ist die Gebäudebreite ein Ergebnis: Regaltiefe auf beiden Seiten plus Gasse, mal Zahl der Gassen, dazu die Abstände zwischen Regalen Rücken an Rücken und der Randzuschlag. 4 Anker je Stütze und Gassen plus eine Erdbebenlinie gelten ebenso; mehr dazu im [Beitrag zur Silobauweise](/de/posts/rack-supported-asrs-warehouse).
 
 ## Rechenbeispiel
 

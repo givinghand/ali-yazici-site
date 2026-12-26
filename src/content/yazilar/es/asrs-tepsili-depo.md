@@ -14,7 +14,7 @@ Un perfil de 2 m, un motor pequeño al lado y una caja de tornillos abierta. Nad
 
 <div data-gorsel="asrs-tepsi-sistem"></div>
 
-La bandeja se apoya en sus bordes. La máquina tira de ella, la carga y la deja en el puesto de cabecera. El operario coge la pieza y la bandeja vuelve. Con dos puestos, la máquina prepara la bandeja siguiente mientras el operario trabaja en el otro.
+La bandeja se apoya en sus bordes. La máquina tira de ella, la carga y la deja en el puesto de cabecera. El operario coge la pieza y la bandeja vuelve. Con 2 puestos, la máquina prepara la bandeja siguiente mientras el operario trabaja en el otro.
 
 El software puede guardar en qué bandeja está la pieza y también en qué parte de la bandeja. Si una bandeja lleva varios productos, ese dato es imprescindible.
 
@@ -23,7 +23,7 @@ El software puede guardar en qué bandeja está la pieza y también en qué part
 <div data-gorsel="asrs-tepsi-modul"></div>
 
 - **Longitud del módulo:** longitud de la bandeja más el puntal y la holgura. El dibujo muestra bandejas de 2,4 m de largo y 80 cm de fondo.
-- **Paso entre niveles:** depende del producto más alto de la bandeja. Ajustar todos los niveles al más alto desperdicia espacio; es mejor separar los productos en dos o tres grupos de altura y ajustar los niveles a ellos.
+- **Paso entre niveles:** depende del producto más alto de la bandeja. Ajustar todos los niveles al más alto desperdicia espacio; es mejor separar los productos en 2 o 3 grupos de altura y ajustar los niveles a ellos.
 - **Ancho de pasillo:** fondo de la bandeja más la holgura de la máquina.
 - **Capacidad de carga:** suma de bandeja, productos y posible reparto desigual. Una carga descentrada fuerza la máquina.
 
@@ -33,7 +33,7 @@ La medida de la bandeja cambia mucho según el fabricante y el producto. En el c
 
 <div data-gorsel="asrs-kabul-tepsi"></div>
 
-El módulo supuesto vale para una bandeja pequeña o dos cajas juntas. Con una bandeja grande como la del dibujo, introduzca la longitud del módulo, las ubicaciones por módulo y los niveles del proyecto; si no, la capacidad sale demasiado alta.
+El módulo supuesto vale para una bandeja pequeña o 2 cajas juntas. Con una bandeja grande como la del dibujo, introduzca la longitud del módulo, las ubicaciones por módulo y los niveles del proyecto; si no, la capacidad sale demasiado alta.
 
 ## Ejemplo de cálculo
 
@@ -47,7 +47,7 @@ Compare la **superficie útil de bandeja** en vez del número de ubicaciones. Un
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-El [mini-load](/es/posts/mini-load-asrs) es más rápido con una sola cubeta y permite niveles más juntos. La bandeja da libertad en el tamaño del producto. Las cargas largas y pesadas piden un [almacén de palés](/es/posts/pallet-stacker-crane-asrs) o estantería cantilever. Tampoco es un almacén vertical de bandejas: en este, un solo elevador atiende dos columnas, mientras que en un AS/RS la máquina recorre un pasillo largo.
+El [mini-load](/es/posts/mini-load-asrs) es más rápido con una sola cubeta y permite niveles más juntos. La bandeja da libertad en el tamaño del producto. Las cargas largas y pesadas piden un [almacén de palés](/es/posts/pallet-stacker-crane-asrs) o estantería cantilever. Tampoco es un almacén vertical de bandejas: en este, un solo elevador atiende 2 columnas, mientras que en un AS/RS la máquina recorre un pasillo largo.
 
 ## Cuándo elegirlo
 

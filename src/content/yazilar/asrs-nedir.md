@@ -9,7 +9,7 @@ category: Maliyet
 tags: [AS/RS, otomatik-depo, stacker-crane, depo, temel-bilgi]
 ---
 
-Girişte paletin kimliği okunur. Depo yazılımı uygun adresi seçer. Konveyör paleti teslim noktasına taşır ve istif makinesi onu raf gözüne yerleştirir. Bu yazı, raylı bir sistemde bu dört adımı izliyor.
+Girişte paletin kimliği okunur. Depo yazılımı uygun adresi seçer. Konveyör paleti teslim noktasına taşır ve istif makinesi onu raf gözüne yerleştirir. Bu yazı, raylı bir sistemde bu 4 adımı izliyor.
 
 Bu düzenin adı **otomatik depolama ve geri alma sistemi (AS/RS)**; İngilizcesi *Automated Storage and Retrieval System*, aramalarda ASRS olarak da geçer.
 
@@ -17,7 +17,7 @@ Bu düzenin adı **otomatik depolama ve geri alma sistemi (AS/RS)**; İngilizces
 
 Klasik bir depoda raflar vardır, aralarında koridorlar vardır. Forklift operatörü paleti alır, koridora girer, çatalı kaldırır ve paleti rafa koyar. Ürün istendiğinde paleti yine forklift getirir.
 
-Bu düzende üç sınır vardır:
+Bu düzende 3 sınır vardır:
 
 1. **Yükseklik:** Forklift en fazla 10–12 metreye kadar rahat çalışır.
 2. **Koridor genişliği:** Forkliftin dönebilmesi için koridorlar geniş olmalıdır; bu da boşa giden alan demektir.
@@ -54,7 +54,7 @@ Aynı arsaya daha fazla palet sığar, manuel taşıma ihtiyacı azalır ve her 
 
 Raf kaç palet saklayacağınızı, çevrim süresi ise saatte kaç palet hareket ettireceğinizi belirler. Örnek: depoya saatte 75 palet giriyor, 75 palet çıkıyor; toplam 150 hareket. Bir makine saatte 25 çift çevrim yapıyorsa 50 palet taşır. Makinenin zamanının %85'ini verimli kullandığını kabul edelim: 150 ÷ (50 × 0,85) = 3,5, yani en az **4 makine**.
 
-Aynı depoda 55.000 palet için 6 koridor gerekiyorsa bu yerleşimde altı koridor için altı makine gerekir. Sonra yoğun saatteki talebin karşılanıp karşılanmadığı kontrol edilir: 6 × 50 × 0,85 = 255 hareket, 150 hareketlik talebin üzerindedir. Tersi durumda, yani az palet ve çok hareket varsa, hız için koridor eklemek gerekir. Her ek koridorun bütçeye etkisi [6 ve 8 koridor karşılaştırmasında](/yazilar/asrs-depo-maliyetini-ne-belirler#6-ve-8-koridor).
+Aynı depoda 55.000 palet için 6 koridor gerekiyorsa bu yerleşimde 6 koridor için 6 makine gerekir. Sonra yoğun saatteki talebin karşılanıp karşılanmadığı kontrol edilir: 6 × 50 × 0,85 = 255 hareket, 150 hareketlik talebin üzerindedir. Tersi durumda, yani az palet ve çok hareket varsa, hız için koridor eklemek gerekir. Her ek koridorun bütçeye etkisi [6 ve 8 koridor karşılaştırmasında](/yazilar/asrs-depo-maliyetini-ne-belirler#6-ve-8-koridor).
 
 ## AS/RS türleri
 
@@ -79,12 +79,12 @@ Az sayıda paleti ara sıra hareket ettiren bir depo için klasik raf ve forklif
 
 ## Bütçeyi ne büyütür?
 
-Bir AS/RS üç işi birleştirir: çelik yapı (raf ve çoğu zaman bina), makine (istif makinesi, konveyör) ve yazılım. Bunlara yüksek binanın zemin, temel, yangın ve deprem gereksinimleri eklenir. Bu kalemleri tek tek [iki koridorun bütçeye etkisi](/yazilar/asrs-depo-maliyetini-ne-belirler) yazısında anlattım. Kendi projenizin ön bütçesi için [otomatik depo bütçe aracını](/araclar/asrs-anahtar-teslim) kullanabilirsiniz.
+Bir AS/RS 3 işi birleştirir: çelik yapı (raf ve çoğu zaman bina), makine (istif makinesi, konveyör) ve yazılım. Bunlara yüksek binanın zemin, temel, yangın ve deprem gereksinimleri eklenir. Bu kalemleri tek tek [2 koridorun bütçeye etkisi](/yazilar/asrs-depo-maliyetini-ne-belirler) yazısında anlattım. Kendi projenizin ön bütçesi için [otomatik depo bütçe aracını](/araclar/asrs-anahtar-teslim) kullanabilirsiniz.
 
-## Altı temel terim
+## 6 temel terim
 
 - **Çevrim (cycle):** Makinenin bir paleti alıp yerine koyup geri dönmesi. "Saatte 40 çevrim" kapasiteyi anlatır.
-- **Tek derinlikli / çift derinlikli:** Rafta arka arkaya bir palet mi yoksa iki palet mi saklandığı.
+- **Tek derinlikli / çift derinlikli:** Rafta arka arkaya bir palet mi yoksa 2 palet mi saklandığı.
 - **Ön bölge (pre-zone):** Konveyörlerin, kontrol istasyonlarının ve paletlerin içeri girmeden kontrol edildiği alan.
 - **Kontur kontrolü:** Paletin taşıp taşmadığını ölçen ışık kapısı; taşan palet rafa giremez.
 - **Sistem kullanılabilirliği (availability):** Planlanan çalışma süresinin yüzde kaçında sistemin iş yapabilir durumda olduğu. Ölçüm süresi ve hangi duruşların sayılacağı sözleşmede yazılır; rafta tek tek palete ulaşabilme anlamındaki erişimle karıştırılmamalıdır.

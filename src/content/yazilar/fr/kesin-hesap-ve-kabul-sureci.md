@@ -17,13 +17,13 @@ Une fois le chantier terminé, l’équipe de chantier vérifie les réparations
 
 Plusieurs semaines avant la fin, il faut faire une **visite préalable** : on liste ce qui manque, ce qui est défectueux ou sans document par rapport aux plans et au cahier des charges. L’entreprise doit établir cette liste avant la commission de réception.
 
-Si un équipement a été essayé en usine, décidez avant la réception quels points refaire sur site ; l’[exemple FAT et SAT](/fr/posts/fat-sat-retest-decision) donne quatre questions pour cela.
+Si un équipement a été essayé en usine, décidez avant la réception quels points refaire sur site ; l’[exemple FAT et SAT](/fr/posts/fat-sat-retest-decision) donne 4 questions pour cela.
 
 ## 2. La liste des réserves
 
 Les défauts relevés à la réception vont dans une liste avec un responsable et une date. Elle doit contenir photos et emplacements ; chaque point clos est documenté de la même façon. C’est l’[accord par étape](/fr/posts/new-zealand-vs-turkey-construction-site-culture) du contrôle qualité, appliqué en fin de projet.
 
-Deux lignes d’exemple, l’une close, l’autre en attente :
+2 lignes d’exemple, l’une close, l’autre en attente :
 
 | Champ | EK-001 | EK-002 |
 |---|---|---|

@@ -23,7 +23,7 @@ I only describe what I saw on the sites where I worked.
 
 In New Zealand, once the **building consent** is granted, the work progresses through **inspections** carried out by council inspectors who visit the site at set stages. At stages such as foundations, reinforcement, framing and services before they are closed in, you do not move to the next stage without approval. Inspection appointments were therefore activities in the weekly programme.
 
-A simple example shows the effect on the calendar: if the pre-line inspection finds a single defect, the wall cannot be closed and a new appointment is needed. If that is three working days away and a four-person plasterboard crew is waiting behind it, the loss is 3 days × 4 people = **12 person-days**, while the repair itself may take half an hour. The figures are chosen to illustrate the effect and do not belong to a particular project. The **internal inspection** with the same list one day earlier was meant to reduce that waiting risk.
+A simple example shows the effect on the calendar: if the pre-line inspection finds a single defect, the wall cannot be closed and a new appointment is needed. If that is 3 working days away and a 4-person plasterboard crew is waiting behind it, the loss is 3 days × 4 people = **12 person-days**, while the repair itself may take half an hour. The figures are chosen to illustrate the effect and do not belong to a particular project. The **internal inspection** with the same list one day earlier was meant to reduce that waiting risk.
 
 ## Quantity and ordering discipline
 

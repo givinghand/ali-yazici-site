@@ -9,9 +9,9 @@ category: Dijital inşaat
 tags: [BIM, 5D, metraj, maliyet, dijital-inşaat]
 ---
 
-Kiriş ve döşeme birleşiminde aynı beton iki kez ölçülebilir. Önce bir katı seçin. Modelden aldığınız hacmi paftayla ve sözleşmedeki ölçüm kuralıyla karşılaştırın. Farkı açıklayabildiğinizde hesabı diğer katlara uygulayın.
+Kiriş ve döşeme birleşiminde aynı beton 2 kez ölçülebilir. Önce bir katı seçin. Modelden aldığınız hacmi paftayla ve sözleşmedeki ölçüm kuralıyla karşılaştırın. Farkı açıklayabildiğinizde hesabı diğer katlara uygulayın.
 
-BIM (Yapı Bilgi Modellemesi), üç boyutlu yapı modelini miktar, malzeme ve konum bilgisiyle birlikte tutar. Modele iş programı bağlanınca **4D**, maliyet bağlanınca **5D** denir.
+BIM (Yapı Bilgi Modellemesi), 3 boyutlu yapı modelini miktar, malzeme ve konum bilgisiyle birlikte tutar. Modele iş programı bağlanınca **4D**, maliyet bağlanınca **5D** denir.
 
 ## Modelden metraj
 
@@ -25,7 +25,7 @@ BIM (Yapı Bilgi Modellemesi), üç boyutlu yapı modelini miktar, malzeme ve ko
 2. **Modelleme seviyesi yetersiz olabilir.** Tasarım modelinde donatı, ankraj ya da küçük detaylar bulunmayabilir. Hangi kalemin modelden, hangisinin geleneksel yöntemle ölçüleceği baştan belirlenmeli.
 3. **Modelleme hataları metraja geçer.** Üst üste binen elemanlar, yanlış malzeme atamaları ya da çift modellenmiş duvarlar toplam miktarı değiştirir. Çakışma kontrolü metraj kontrolünün de parçasıdır.
 
-## Aynı döşeme, iki revizyon
+## Aynı döşeme, 2 revizyon
 
 Örnek döşeme 12,00 × 8,00 m. A revizyonunda kalınlık 15 cm. B revizyonunda kalınlık 18 cm'ye çıkıyor ve 2,00 × 1,50 m'lik bir şaft açılıyor. Şaft mimari modelde var, ama statik modeldeki döşemeye boşluk olarak işlenmemiş.
 
@@ -42,7 +42,7 @@ A revizyonunda model ile elle ölçüm aynıdır; hata ancak B'de ortaya çıkar
 
 ## Sınıflandırma
 
-Model elemanlarının poz listesine bağlanması için ortak bir **sınıflandırma** gerekir. Her elemana poz kodu ya da maliyet kodu atanırsa, modelden çıkan miktar ilgili pozun [birim fiyatıyla](/yazilar/birim-fiyat-analizi-nasil-yapilir) çarpılabilir. Çarpmadan önce iki tarafın ölçü birimini karşılaştırın: poz m² ile, model m³ ile çalışıyorsa sonuç anlamsız olur.
+Model elemanlarının poz listesine bağlanması için ortak bir **sınıflandırma** gerekir. Her elemana poz kodu ya da maliyet kodu atanırsa, modelden çıkan miktar ilgili pozun [birim fiyatıyla](/yazilar/birim-fiyat-analizi-nasil-yapilir) çarpılabilir. Çarpmadan önce 2 tarafın ölçü birimini karşılaştırın: poz m² ile, model m³ ile çalışıyorsa sonuç anlamsız olur.
 
 ## 4D ve 5D
 
@@ -50,7 +50,7 @@ Model elemanları [iş programındaki](/yazilar/is-programi-ve-kritik-yol) aktiv
 
 ## Nereden başlamalı?
 
-- Önce bir döşemenin beton hacmini iki yöntemle ölçün: modelden ve paftadan.
+- Önce bir döşemenin beton hacmini 2 yöntemle ölçün: modelden ve paftadan.
 - Modelleme ve sınıflandırma kurallarını yazılı hale getirin.
 - Farkın nedenini ve kullandığınız model sürümünü metraj cetveline yazın.
 - Doküman tarafında ortak veri ortamı kurun; düzeni [doküman kontrolü yazısında](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) anlattım.
@@ -78,4 +78,4 @@ Revit, Tekla ve Archicad gibi modelleme araçlarının yanında Navisworks, Soli
 **Teknik ofis BIM'e nereden başlamalı?**
 Tek bir döşemenin beton hacmiyle. Modelden alınan miktar paftadan çıkarılanla karşılaştırılır, fark kurala bağlanır, sonra kat ve blok eklenir. Elle metrajın kuralları [metrajda doğruluk](/yazilar/metraj-cikarirken-dogruluk) yazısında.
 
-**[Metraj cetvelini indir (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: model miktarını birinci, elle ölçümü ikinci ölçüm sütununa yazın; farkı dosya hesaplar.
+**[Metraj cetvelini indir (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: model miktarını 1., elle ölçümü 2. ölçüm sütununa yazın; farkı dosya hesaplar.

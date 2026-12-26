@@ -131,7 +131,7 @@ Un AS/RS est une **machine** et doit porter le marquage CE. La [directive Machin
 
 ## 4. Incendie et sprinklers
 
-Trois sources sont courantes pour les sprinklers de grande hauteur :
+3 sources sont courantes pour les sprinklers de grande hauteur :
 
 - **EN 12845 :** norme européenne de conception, pose et entretien des sprinklers
 - **Fiches FM (surtout DS 8-9) :** règles de l’assureur FM pour les sprinklers dans le rayonnage ; [accès gratuit](https://www.fm.com/resources/fm-data-sheets)

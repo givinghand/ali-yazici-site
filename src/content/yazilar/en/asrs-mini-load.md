@@ -25,7 +25,7 @@ The operator does not walk between the racks. A pallet store is measured in pall
 
 <div data-gorsel="asrs-kutu-modul"></div>
 
-The Euro pallet in the drawing is there for scale. Three or four levels of totes fit in the height of one pallet.
+The Euro pallet in the drawing is there for scale. 3 or 4 levels of totes fit in the height of one pallet.
 
 - **Level pitch** is the tote height plus a small clearance. For low totes 30 cm can be enough. There are many more levels than in a pallet store, so a small difference adds up: in 12 m of racking, a pitch of 30 cm instead of 45 cm raises the levels from 26 to 40.
 - **Aisle width** is about 1 m, depending on tote length and the light machine.
@@ -38,7 +38,7 @@ Entering the number of levels from the project matters most in this type, becaus
 
 <div data-gorsel="asrs-kabul-kutu"></div>
 
-Building width is again a result: add the rack depth on both sides to the aisle and multiply by the number of aisles, then add the gaps between back-to-back racks and the side allowance. Four anchors per upright and seismic lines equal to aisles plus one also apply here; the [rack-supported warehouse post](/en/posts/rack-supported-asrs-warehouse) explains them.
+Building width is again a result: add the rack depth on both sides to the aisle and multiply by the number of aisles, then add the gaps between back-to-back racks and the side allowance. 4 anchors per upright and seismic lines equal to aisles plus one also apply here; the [rack-supported warehouse post](/en/posts/rack-supported-asrs-warehouse) explains them.
 
 ## Worked example
 

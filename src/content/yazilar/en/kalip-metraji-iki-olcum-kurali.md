@@ -1,16 +1,16 @@
 ---
-title: "Why do two crews measure the same formwork differently?"
+title: "Why do 2 crews measure the same formwork differently?"
 seo: "Formwork Take-off: Door Openings and Reveals"
-description: "Measure one wall under two measurement rules. Handle the door opening and reveals without double counting and see why you get 27.22 or 30.00 m²."
+description: "Measure one wall under 2 measurement rules. Handle the door opening and reveals without double counting and see why you get 27.22 or 30.00 m²."
 answer: "The gap usually comes from the measurement rule, not from a measuring error. One rule deducts the door opening and adds the reveals; another leaves small openings in and does not pay reveals separately. The example wall gives 27.22 m² under the first and 30.00 m² under the second. Mixing them, leaving the opening in and adding the reveals as well, over-measures at 31.62 m²."
 date: 2026-12-22
 category: Maliyet
 tags: [take-off, formwork, openings, reveals, measurement-rule, progress-payment]
 ---
 
-Two crews measured the same wall. One deducted the door opening. The other left it in and listed the reveals separately.
+2 crews measured the same wall. One deducted the door opening. The other left it in and listed the reveals separately.
 
-Before you get the tape out again, read the measurement clause in the contract. Both crews may have taken the same dimensions and applied different rules. The wall and the two rules below are illustrative; on your own job, follow the unit price description or the contract.
+Before you get the tape out again, read the measurement clause in the contract. Both crews may have taken the same dimensions and applied different rules. The wall and the 2 rules below are illustrative; on your own job, follow the unit price description or the contract.
 
 ## One drawing
 
@@ -18,11 +18,11 @@ The wall is 5.00 m long, 3.00 m high and 0.30 m thick, with a 1.00 × 2.20 m doo
 
 ![Wall with a door opening: elevation, section and reveal faces](/yazilar/saha/perde-kalip-en.svg)
 
-Three surfaces are measured:
+3 surfaces are measured:
 
 - **Gross faces:** 2 faces × 5.00 × 3.00 = 30.00 m²
 - **Opening:** 2 faces × 1.00 × 2.20 = 4.40 m²
-- **Reveals:** (2.20 + 2.20 + 1.00) × 0.30 = 1.62 m². Two sides and the head; the slab is at the bottom, so there is no lower face.
+- **Reveals:** (2.20 + 2.20 + 1.00) × 0.30 = 1.62 m². 2 sides and the head; the slab is at the bottom, so there is no lower face.
 
 ## Rule 1: deduct the opening
 
@@ -62,11 +62,11 @@ It happens the other way round too. A crew that deducts the opening and forgets 
 
 ## How large does it get?
 
-Say there are four of these walls on each of twelve floors. The 2.78 m² between the two rules becomes 133.44 m² over 48 walls. At TRY 780/m² for formwork, that changes the amount by **TRY 104,083**. Nobody measured wrongly; one sentence in the contract was not read.
+Say there are 4 of these walls on each of 12 floors. The 2.78 m² between the 2 rules becomes 133.44 m² over 48 walls. At TRY 780/m² for formwork, that changes the amount by **TRY 104,083**. Nobody measured wrongly; one sentence in the contract was not read.
 
 ## Which row does the clause change?
 
-Before measuring, find these four answers in the contract and write them at the top of the sheet:
+Before measuring, find these 4 answers in the contract and write them at the top of the sheet:
 
 1. Are openings deducted, and above what area?
 2. Does the threshold apply to one face or to both faces together? In this example 2.20 and 4.40 m² fall on either side of it.

@@ -1,6 +1,6 @@
 ---
 title: "Pourquoi un paiement approuvé n’est-il pas encore à la banque ?"
-seo: "De l’approbation à l’encaissement : six dates à suivre"
+seo: "De l’approbation à l’encaissement : 6 dates à suivre"
 description: "Métré, demande, approbation, facture, échéance et encaissement sur une ligne. Avec un exemple de paiement partiel et de reprise d’avance."
 answer: "L’approbation montre que le client accepte le montant, pas que l’argent est arrivé. Si les travaux de mai sont approuvés en juin et payés en juillet, ils figurent en mai dans le rapport de production, en juin dans la liste des créances et en juillet dans le tableau de trésorerie. Avec la reprise d’avance et la retenue de garantie, le montant à payer est en outre inférieur à la valeur approuvée."
 date: 2026-12-22
@@ -10,9 +10,9 @@ tags: [situation de travaux, encaissement, trésorerie, avance, retenue de garan
 
 Les travaux de mai ont été approuvés en juin. Si l’argent arrive en juillet, quel mois chaque rapport doit-il montrer ?
 
-Les trois mois sont justes, car trois rapports décrivent trois événements différents. La confusion commence quand on les appelle tous « le paiement de mai ». Les contrats, dates et montants ci-dessous sont des exemples, hors TVA.
+Les 3 mois sont justes, car 3 rapports décrivent 3 événements différents. La confusion commence quand on les appelle tous « le paiement de mai ». Les contrats, dates et montants ci-dessous sont des exemples, hors TVA.
 
-## Six dates sur une ligne
+## 6 dates sur une ligne
 
 Le contrat A n’a ni avance ni retenue. La situation n° 5 avance ainsi :
 
@@ -32,7 +32,7 @@ Il a fallu 47 jours du métré à l’argent : 12 jours pour le métré, la dem
 | Trésorerie, réel | Juillet | L’argent est arrivé en juillet |
 | Trésorerie, prévision | Juillet | L’échéance est en juillet |
 
-N’additionnez pas le même montant de 1 000 000 TL dans les trois rapports. D’un rapport à l’autre, c’est l’événement suivi qui change, pas le montant.
+N’additionnez pas le même montant de 1 000 000 TL dans les 3 rapports. D’un rapport à l’autre, c’est l’événement suivi qui change, pas le montant.
 
 ## Paiement partiel et avance
 
@@ -57,7 +57,7 @@ Si vous additionnez le tout en « 600 000 TL impayés », vous enverrez au c
 
 ## Tableau de trésorerie mensuel
 
-Les deux contrats ensemble, en TL, hors retenue de garantie :
+Les 2 contrats ensemble, en TL, hors retenue de garantie :
 
 | Mois | Travaux faits | Net approuvé | Encaissé | Créance en fin de mois |
 |---|---:|---:|---:|---:|
@@ -81,7 +81,7 @@ Ce tableau sert au suivi commercial : qui paiera combien, et quand ? La date d
 
 ## Contrôle mensuel
 
-- Les six dates sont-elles remplies pour chaque situation ? La première case vide montre où elle attend.
+- Les 6 dates sont-elles remplies pour chaque situation ? La première case vide montre où elle attend.
 - À quelle situation appartient le montant échu ?
 - Si un versement partiel est arrivé, sur quelle situation a-t-il été imputé, et l’autre partie l’inscrit-elle de la même façon ?
 - L’avance reprise jusqu’ici dépasse-t-elle l’avance reçue ?
@@ -93,7 +93,7 @@ Ce tableau sert au suivi commercial : qui paiera combien, et quand ? La date d
 Dans un rapport d’avancement, oui ; dans un rapport de trésorerie, non. La comptabilité et l’impôt suivent leurs propres règles, interrogez votre comptable.
 
 **Le client a versé une partie sans dire pour quoi. Que faire ?**
-Demandez par écrit le jour même et notez la réponse. Si vous l’imputez par supposition à la situation la plus ancienne, les soldes des deux parties s’écartent.
+Demandez par écrit le jour même et notez la réponse. Si vous l’imputez par supposition à la situation la plus ancienne, les soldes des 2 parties s’écartent.
 
 **Quand commence le délai de paiement ?**
 À l’événement nommé dans le contrat : approbation, date de facture ou remise de la facture. L’exemple compte 30 jours à partir de la date de facture.

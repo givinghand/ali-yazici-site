@@ -1,8 +1,8 @@
 ---
-title: "Hakediş dosyasını göndermeden önce yedi kontrol"
+title: "Hakediş dosyasını göndermeden önce 7 kontrol"
 seo: "Hakediş hazırlarken yapılan 7 hata"
-description: "Metrajdan ERP kaydına yedi hakediş hatasını inceleyin. Dosyayı onaya göndermeden önce ataşman ve kesintileri kontrol edin."
-answer: "Dosyayı onaya göndermeden önce yedi noktaya bakın: miktarların sahadaki ölçülerle uyumu, imzalı ataşmanlar, birikimli hesap, sözleşmeye özgü kesintiler, ek işlerin yazılı onayı, fiyat farkının ayı ve maliyet kaydı. Bir kalemi kontrol ederken önce ölçüye, sonra imzalı ataşmana ve sözleşme satırına bakılır."
+description: "Metrajdan ERP kaydına 7 hakediş hatasını inceleyin. Dosyayı onaya göndermeden önce ataşman ve kesintileri kontrol edin."
+answer: "Dosyayı onaya göndermeden önce 7 noktaya bakın: miktarların sahadaki ölçülerle uyumu, imzalı ataşmanlar, birikimli hesap, sözleşmeye özgü kesintiler, ek işlerin yazılı onayı, fiyat farkının ayı ve maliyet kaydı. Bir kalemi kontrol ederken önce ölçüye, sonra imzalı ataşmana ve sözleşme satırına bakılır."
 date: 2026-04-10
 updated: 2026-12-22
 category: Planlama
@@ -11,7 +11,7 @@ tags: [hakediş, teknik-ofis, taşeron, metraj]
 
 84 taşeronun hakedişini takip ederken şunu gördüm. Hesabın tutması tek başına yetmiyor. Bir kalemi kontrol ederken önce ölçüye, sonra imzalı ataşmana ve sözleşme satırına bakmak gerekiyor.
 
-Aşağıdaki yedi hata bu sıranın bir adımı atlandığında ortaya çıkıyor.
+Aşağıdaki 7 hata bu sıranın bir adımı atlandığında ortaya çıkıyor.
 
 <nav class="dz" aria-label="Doğrudan geçiş"><a href="#2-ataşmanı-geciktirmek">Ataşmana geç</a><a href="#4-ezbere-kesinti">Kesintiye geç</a></nav>
 
@@ -65,13 +65,13 @@ Tutarlar, birim fiyatı 1.000 TL olan bir duvar işi ve brüt 1.790.000 TL'lik b
 |---|---:|---|---|
 | 1. Sahada doğrulamamak | 50 m² yapılmamış duvar × 1.000 = 50.000 TL fazla ödeme | İmzalı ataşman | Kümülatif miktar 3.150 yerine 3.100 m² |
 | 2. Ataşmanı geciktirmek | Kapanmış 120 m boru × 400 = 48.000 TL ödenmez | Kapatmadan önce alınan ölçü ve fotoğraf | Ataşman tarihi, imalat tarihiyle aynı hafta |
-| 3. Aylık düşünmek | Üç ay, ayda 10 m² yuvarlama = 30.000 TL | Kümülatif metraj cetveli | Önceki hakediş = son onaylı toplam |
+| 3. Aylık düşünmek | 3 ay, ayda 10 m² yuvarlama = 30.000 TL | Kümülatif metraj cetveli | Önceki hakediş = son onaylı toplam |
 | 4. Ezbere kesinti | Teminat %5 yerine %10: 89.500 TL fazla kesinti | Sözleşmenin kesinti maddesi | İcmalde oran hücresi %5 |
 | 5. Ek işi ertelemek | 120 m drenaj × 850 = 102.000 TL beklemede | Yazılı talimat ve onaylı fiyat | Ek iş tablosunda durum: Onaylandı |
 | 6. Fiyat farkını unutmak | 10 milyon TL'lik dönemde 3.102.698,82 TL istenmez | Endeks tablosu ve iş programı | İcmale ayrı fiyat farkı satırı |
 | 7. ERP'yi geciktirmek | Onay bekleyen 1.790.000 TL o ayın maliyet raporunda görünmez | Onaylı hakediş kapağı | Onay günü tahakkuk kaydı |
 
-Düzeltme satırlarının dördü doğrudan **[hakediş icmali şablonunda](/sablonlar/hakedis-icmal-sablonu.xlsx)** karşılık bulur: kümülatif miktar, önceki hakediş, kesinti oranı ve kontrol sütunu.
+Düzeltme satırlarının 4’ü doğrudan **[hakediş icmali şablonunda](/sablonlar/hakedis-icmal-sablonu.xlsx)** karşılık bulur: kümülatif miktar, önceki hakediş, kesinti oranı ve kontrol sütunu.
 
 ## Kontrol listesi
 
@@ -83,7 +83,7 @@ Düzeltme satırlarının dördü doğrudan **[hakediş icmali şablonunda](/sab
 - Fiyat farkı ayı iş programıyla uyumlu mu?
 - ERP kaydı ve maliyet kodu girildi mi?
 
-Bu yedi kontrole verilen cevaplar, eksik belgeleri dosya onaya gitmeden görmenizi sağlar. Sözleşmenizde karşılığı olmayan bir madde varsa (örneğin fiyat farkı yoksa) "uygulanmaz" yazıp gerekçesini not edin. Planlama ve hakediş tarafındaki deneyimimi [proje dosyasında](/projeler/dag-holding) daha ayrıntılı anlattım.
+Bu 7 kontrole verilen cevaplar, eksik belgeleri dosya onaya gitmeden görmenizi sağlar. Sözleşmenizde karşılığı olmayan bir madde varsa (örneğin fiyat farkı yoksa) "uygulanmaz" yazıp gerekçesini not edin. Planlama ve hakediş tarafındaki deneyimimi [proje dosyasında](/projeler/dag-holding) daha ayrıntılı anlattım.
 
 ## Sık sorulan sorular
 

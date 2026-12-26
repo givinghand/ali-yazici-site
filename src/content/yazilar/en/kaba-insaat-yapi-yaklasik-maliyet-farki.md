@@ -2,7 +2,7 @@
 title: "Structural frame estimate and official cost basis compared"
 seo: "Structural frame vs official building cost"
 description: "See why a concrete frame estimate and the official building cost differ for the same 1,500 m² apartment block in Türkiye."
-answer: "For a five-storey, 1,500 m² residential block the concrete frame estimate is TRY 9,964,411 before VAT, and the official cost at the 2026 rate for group III.B is TRY 31,575,000. The two rest on different scopes and assumptions: the first covers concrete, rebar and formwork, the second is the fee basis for a finished building. The difference is not a budget for finishes."
+answer: "For a 5-storey, 1,500 m² residential block the concrete frame estimate is TRY 9,964,411 before VAT, and the official cost at the 2026 rate for group III.B is TRY 31,575,000. The 2 rest on different scopes and assumptions: the first covers concrete, rebar and formwork, the second is the fee basis for a finished building. The difference is not a budget for finishes."
 date: 2026-12-21
 updated: 2026-12-22
 category: Maliyet
@@ -11,11 +11,11 @@ tags: [structural-frame, building-unit-cost, cost, unit-cost, tender]
 
 One figure estimates the structural frame. The other is the official cost basis for design fees, found with the 2026 rate for group III.B. Both are before VAT, and the difference between them cannot be read as a budget for finishes.
 
-The two calculations rest on different scopes and assumptions. Check the scope table before comparing the results.
+The 2 calculations rest on different scopes and assumptions. Check the scope table before comparing the results.
 
-## One building, two results
+## One building, 2 results
 
-The example is a five-storey apartment block no higher than 21.50 m with a total floor area of **1,500 m²**.
+The example is a 5-storey apartment block no higher than 21.50 m with a total floor area of **1,500 m²**.
 
 | | Structural frame tool | Building unit cost tool |
 |---|---:|---:|
@@ -67,7 +67,7 @@ The 15% is taken on the direct cost and the 5% on the TRY 9,489,915 that already
 
 ## The official figure
 
-This calculation uses the total floor area instead of separate quantities: 1,500 × 21,050 = TRY 31,575,000. Check the type of use first, then the storey and height limits in the communiqué. With three storeys the same building would fall into III.A and the figure would be TRY 29,700,000. The full table is in [building unit costs 2026](/en/posts/turkey-building-unit-costs-2026).
+This calculation uses the total floor area instead of separate quantities: 1,500 × 21,050 = TRY 31,575,000. Check the type of use first, then the storey and height limits in the communiqué. With 3 storeys the same building would fall into III.A and the figure would be TRY 29,700,000. The full table is in [building unit costs 2026](/en/posts/turkey-building-unit-costs-2026).
 
 ## Which one, where?
 
@@ -82,7 +82,7 @@ This calculation uses the total floor area instead of separate quantities: 1,500
 1. **Taking the frame cost for the total cost.** In the 1,500 m² example finishes, services, roof and façade are left out of the budget.
 2. **Comparing a figure with VAT to one without.** Write both sides before VAT first.
 3. **Using 32% as a fixed ratio.** It changes with building type, storey height and quality of finishes.
-4. **Forgetting the price date.** The official figure is fixed at the start of the year while market prices move monthly. Towards the end of the year the two seem to converge; that is inflation, not scope.
+4. **Forgetting the price date.** The official figure is fixed at the start of the year while market prices move monthly. Towards the end of the year the 2 seem to converge; that is inflation, not scope.
 
 ## Frequently asked questions
 
@@ -90,7 +90,7 @@ This calculation uses the total floor area instead of separate quantities: 1,500
 No. It is a reference used in official procedures. The real cost ends up above or below it depending on material quality, ground and market conditions.
 
 **What share of the total is the structural frame?**
-About 32% of the official figure in this example. Typical ranges are often quoted for housing, but putting the two calculations side by side for your own project is safer.
+About 32% of the official figure in this example. Typical ranges are often quoted for housing, but putting the 2 calculations side by side for your own project is safer.
 
 **Do walls belong to the structural frame?**
 It depends on the contract. The tool on this site leaves them out; if a quote includes walls, separate that line before comparing.

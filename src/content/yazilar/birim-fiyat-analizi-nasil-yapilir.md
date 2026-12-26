@@ -9,19 +9,19 @@ category: Maliyet
 tags: [birim-fiyat, analiz, teklif, maliyet, teknik-ofis]
 ---
 
-Aynı ekip daha az alan tamamladığında birim işçilik maliyeti yükselir. Örnekte günlük üretim dörtte bir azalıyor. Malzeme fiyatları sabitken toplam birim fiyat 1.159,92 TL’den **1.312,81 TL**’ye çıkıyor.
+Aynı ekip daha az alan tamamladığında birim işçilik maliyeti yükselir. Örnekte günlük üretim 1/4 azalıyor. Malzeme fiyatları sabitken toplam birim fiyat 1.159,92 TL’den **1.312,81 TL**’ye çıkıyor.
 
 **Birim fiyat analizi**; malzeme, işçilik ve makinenin birim fiyattaki payını satır satır gösterir. Teklifte, ek işte ve taşeron görüşmesinde fiyatın dayanağı bu tablodur.
 
 ## Analizin yapısı
 
-Bir birim fiyat analizi üç girdi grubundan oluşur:
+Bir birim fiyat analizi 3 girdi grubundan oluşur:
 
 - **Malzeme:** Birim imalat için gereken miktar × birim fiyat. Fire ve zayiat burada açıkça yazılmalı.
 - **İşçilik:** Ekip yapısı (usta, kalfa, düz işçi) ve ekibin günlük verimi. Birim işçilik = ekip günlük maliyeti ÷ günlük üretim.
 - **Makine ve ekipman:** Saatlik makine maliyeti ÷ saatlik üretim; yakıt ve operatör dahil mi, ayrıca belirtilmeli.
 
-Bu üçünün toplamına **genel gider ve kâr** eklenir. Kamu işlerinde rayiç ve analiz yapısı için resmi birim fiyat kitaplarının mantığı yol göstericidir; özel sektörde ise firmanın kendi gerçekleşen verileri esas alınmalıdır.
+Bu 3’ünün toplamına **genel gider ve kâr** eklenir. Kamu işlerinde rayiç ve analiz yapısı için resmi birim fiyat kitaplarının mantığı yol göstericidir; özel sektörde ise firmanın kendi gerçekleşen verileri esas alınmalıdır.
 
 ## Günlük üretim ve fiyat
 
@@ -55,7 +55,7 @@ Rakamlar yöntemi göstermek için seçilmiş örnek değerlerdir; kendi rayiçl
 | Genel gider ve kâr | %25 | 231,98 |
 | **Birim fiyat (KDV hariç)** | | **1.159,92** |
 
-Şimdi tek bir varsayımı değiştirelim: günlük üretim 16 m²’den **12 m²**’ye düşerse birim işçilik 475 TL'ye çıkar ve birim fiyat **1.312,81 TL** olur. Birim fiyattaki artış yaklaşık **%13**. Şablonun “Analiz 1” sayfasında bu iki sonuç H41 (16 m²/gün) ve G45 (12 m²/gün) hücrelerinde, aradaki **152,89 TL/m²** fark H45 hücresinde durur.
+Şimdi tek bir varsayımı değiştirelim: günlük üretim 16 m²’den **12 m²**’ye düşerse birim işçilik 475 TL'ye çıkar ve birim fiyat **1.312,81 TL** olur. Birim fiyattaki artış yaklaşık **%13**. Şablonun “Analiz 1” sayfasında bu 2 sonuç H41 (16 m²/gün) ve G45 (12 m²/gün) hücrelerinde, aradaki **152,89 TL/m²** fark H45 hücresinde durur.
 
 ### Fiyat adım adım
 
@@ -73,15 +73,15 @@ Taşeron teklifini görüşürken ilk soru şu olmalı: "Günlük üretimi kaç 
 
 ### Farkın programa etkisi
 
-2.000 m² seramikte 152,89 × 2.000 = **305.780 TL** ek maliyet demektir. Süre de değişir: 16 m²/gün verimle 2.000 ÷ 16 = 125 ekip-gün, 12 m²/gün verimle 2.000 ÷ 12 = 166,7, yukarı yuvarlanınca 167 ekip-gün gerekir. Beş ekiple 125 ÷ 5 = 25 gün, 167 ÷ 5 = 33,4, yani 34 iş günü eder. Aradaki dokuz gün [iş programında](/yazilar/is-programi-ve-kritik-yol) bolluk yoksa bitişi öteler, 305.780 TL de [nakit akışında](/yazilar/nakit-akisi-ve-s-egrisi) o ayın harcamasına eklenir.
+2.000 m² seramikte 152,89 × 2.000 = **305.780 TL** ek maliyet demektir. Süre de değişir: 16 m²/gün verimle 2.000 ÷ 16 = 125 ekip-gün, 12 m²/gün verimle 2.000 ÷ 12 = 166,7, yukarı yuvarlanınca 167 ekip-gün gerekir. 5 ekiple 125 ÷ 5 = 25 gün, 167 ÷ 5 = 33,4, yani 34 iş günü eder. Aradaki 9 gün [iş programında](/yazilar/is-programi-ve-kritik-yol) bolluk yoksa bitişi öteler, 305.780 TL de [nakit akışında](/yazilar/nakit-akisi-ve-s-egrisi) o ayın harcamasına eklenir.
 
 ### Kâr hangi tutar üzerinden?
 
-Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulanır. İki satıra ayırırsanız matrah değişir: önce %15 genel gider (139,19 TL) eklenir, kâr bunun üzerinden hesaplanır. Geriye kalan 92,79 TL kârın 1.067,13 TL’ye oranı yaklaşık %8,70’tir ve toplam yine 1.159,92 TL olur. Oranı %8,7 diye yuvarlayıp geri çarparsanız 92,84 TL bulursunuz; bu yüzden tutarı esas alın. Aynı %25'i satış fiyatı üzerinden kâr marjı sanmak yaygın bir hatadır; 231,98 TL, satış fiyatının %20'sidir. Teklifte oranın yanına matrahını da yazın.
+Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulanır. 2 satıra ayırırsanız matrah değişir: önce %15 genel gider (139,19 TL) eklenir, kâr bunun üzerinden hesaplanır. Geriye kalan 92,79 TL kârın 1.067,13 TL’ye oranı yaklaşık %8,70’tir ve toplam yine 1.159,92 TL olur. Oranı %8,7 diye yuvarlayıp geri çarparsanız 92,84 TL bulursunuz; bu yüzden tutarı esas alın. Aynı %25'i satış fiyatı üzerinden kâr marjı sanmak yaygın bir hatadır; 231,98 TL, satış fiyatının %20'sidir. Teklifte oranın yanına matrahını da yazın.
 
 ### Hazır şablon
 
-Bu analizi üç örnek pozla daha Excel'de hazırladım; rayiç listesi, işçilik ve makine maliyeti ile teklif karşılaştırması da dosyada. Turuncu hücreler girdidir; verimi, rayici ya da genel gider oranını değiştirince birim fiyat ve duyarlılık tablosu güncellenir:
+Bu analizi 3 örnek pozla daha Excel'de hazırladım; rayiç listesi, işçilik ve makine maliyeti ile teklif karşılaştırması da dosyada. Turuncu hücreler girdidir; verimi, rayici ya da genel gider oranını değiştirince birim fiyat ve duyarlılık tablosu güncellenir:
 
 **[Birim fiyat analizi şablonunu indir (.xlsx)](/sablonlar/birim-fiyat-analizi-sablonu.xlsx)**
 

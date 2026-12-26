@@ -1,15 +1,15 @@
 ---
-title: "Was zwei Gassen mehr bei gleicher Kapazität kosten"
+title: "Was 2 Gassen mehr bei gleicher Kapazität kosten"
 seo: "Was bestimmt die Kosten eines AS/RS-Lagers?"
-description: "Wie ändert der Schritt von sechs auf acht Gassen das Budget eines Lagers für 55.000 Paletten? Kosten für Geräte, Schienen und Automatisierung im Vergleich."
-answer: "Bei gleichem Ziel von 55.000 Paletten und gleicher Grundfläche von rund 7.425 m² steigt das Beispielbudget von sechs auf acht Gassen um 1.503.248 € (8,9 %); etwa 64 % davon entfallen auf Regalbediengeräte, Schienen und Fördertechnik. Das Gesamtbudget bestimmen Kapazität und Geometrie, Stahl, Maschinen, Software, Bauarbeiten, Indizes und Wechselkurse sowie der Leistungsumfang."
+description: "Wie ändert der Schritt von 6 auf 8 Gassen das Budget eines Lagers für 55.000 Paletten? Kosten für Geräte, Schienen und Automatisierung im Vergleich."
+answer: "Bei gleichem Ziel von 55.000 Paletten und gleicher Grundfläche von rund 7.425 m² steigt das Beispielbudget von 6 auf 8 Gassen um 1.503.248 € (8,9 %); etwa 64 % davon entfallen auf Regalbediengeräte, Schienen und Fördertechnik. Das Gesamtbudget bestimmen Kapazität und Geometrie, Stahl, Maschinen, Software, Bauarbeiten, Indizes und Wechselkurse sowie der Leistungsumfang."
 date: 2026-11-27
 updated: 2026-12-22
 category: Maliyet
 tags: [AS/RS, Lager, Kosten, Regale, Ausschreibung]
 ---
 
-Bei einem Ziel von 55.000 Paletten und gleicher Grundfläche steigt das Beispielbudget um **1.503.248 €**, wenn statt sechs acht Gassen geplant werden. Wie viel kommt von den Geräten, wie viel von Schienen und Automatisierung?
+Bei einem Ziel von 55.000 Paletten und gleicher Grundfläche steigt das Beispielbudget um **1.503.248 €**, wenn 8 statt 6 Gassen geplant werden. Wie viel kommt von den Geräten, wie viel von Schienen und Automatisierung?
 
 Ein automatisches Lager- und Bereitstellungssystem (**AS/RS**) nutzt die Höhe: Höhere Regale können auf derselben Grundfläche mehr Palettenplätze schaffen. Wir beginnen mit den Posten des Budgets und zerlegen dann diesen Vergleich. Die Gliederung entspricht dem [Budgetwerkzeug für automatische Lager](/de/tools/asrs-turnkey).
 
@@ -43,7 +43,7 @@ Gemeinkosten, Gewinn, Risikozuschlag und Mehrwertsteuer kommen zuletzt. Ist der 
 
 ## 6 oder 8 Gassen
 
-Um die Wirkung der Gassenzahl zu sehen, halten wir Palettenziel (55.000), Höhe (30 m), Ebenen (15), Regaltiefe (doppelt tief) und Umfang gleich. Zwei Layouts wurden getrennt gezeichnet: mit 6 Gassen misst das Gebäude 165 × 45 m, mit 8 Gassen 126 × 58,9 m. Die Grundfläche beträgt in beiden Fällen rund 7.425 m², der Stahl 5.500 t, und es gibt 2.448 Ständer. Mit Europaletten (800 × 1200) fassen beide 55.000 Paletten. Jeder Gasse ist ein Regalbediengerät zugeordnet, die Zahl der Geräte steigt also von 6 auf 8.
+Um die Wirkung der Gassenzahl zu sehen, halten wir Palettenziel (55.000), Höhe (30 m), Ebenen (15), Regaltiefe (doppelt tief) und Umfang gleich. 2 Layouts wurden getrennt gezeichnet: mit 6 Gassen misst das Gebäude 165 × 45 m, mit 8 Gassen 126 × 58,9 m. Die Grundfläche beträgt in beiden Fällen rund 7.425 m², der Stahl 5.500 t, und es gibt 2.448 Ständer. Mit Europaletten (800 × 1200) fassen beide 55.000 Paletten. Jeder Gasse ist ein Regalbediengerät zugeordnet, die Zahl der Geräte steigt also von 6 auf 8.
 
 <div data-gorsel="koridor"></div>
 

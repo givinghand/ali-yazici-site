@@ -44,16 +44,16 @@ Aynı düzen taşeronu da korur: tamamlanan işin, onaylı ek işin ve varsa fiy
 |---|---|
 | Ana yüklenici | İşi işverenden üstlenen ve bölümlerini taşeronlara veren firma (bu yazıda "Firma"). |
 | Taşeron / alt yüklenici | Firmadan iş paketi alan ve kendi işçisiyle sahada imalat yapan firma. |
-| Alt-alt taşeron | Taşeronun kendi işinin bir bölümünü verdiği ikinci kademe firma. Firmanın yazılı onayı olmadan sahaya giremez. |
+| Alt-alt taşeron | Taşeronun kendi işinin bir bölümünü verdiği 2. kademe firma. Firmanın yazılı onayı olmadan sahaya giremez. |
 | Hakediş belge kontrolü | Hakediş incelemesinde işçi ücreti ve SGK belgelerinin karşılaştırıldığı adım. |
 | Teminat / kesinti | Sözleşmenin ifasını güvenceye almak için alınan teminat mektubu ve her hakedişten tutulan nakit kesinti. |
 | İkame ifa | Taşeronun yapmadığı işin, ihtar ve süre sonunda üçüncü kişiye yaptırılması ve masrafın taşerondan kesilmesi. |
 | NCR | Uygunsuzluk raporu (Non-Conformance Report): tespit edilen aykırılığın yazılı, fotoğraflı kaydı. |
 | Kapsam matrisi | Sahadaki her yan işin (temizlik, su, atık, iskele, enerji) kimin sorumluluğunda olduğunu gösteren tablo. |
 
-## 3. Sahadan üç vaka
+## 3. Sahadan 3 vaka
 
-Aşağıdaki üç vaka bu prosedürün çıkış noktasıdır. Üçünde de sorun ortaya çıktığında izlenecek **yazılı bir usul yoktu.**
+Aşağıdaki 3 vaka bu prosedürün çıkış noktasıdır. 3’ünde de sorun ortaya çıktığında izlenecek **yazılı bir usul yoktu.**
 
 ![Sahada yaşanan vakalar, kök nedenleri ve karşılık gelen kontroller](/yazilar/taseron/vakalar-tr.svg)
 
@@ -108,7 +108,7 @@ Sözleşme ekinde ayrıca kapsam matrisi (Bölüm 6) yer alır. Karot, kaynak, b
 
 ### 5.2 Ücret güvencesi ve doğrudan ödeme yetkisi
 
-İş Kanunu m.2/6 uyarınca asıl işveren, alt işverenin işçilerine karşı o işyeriyle ilgili yükümlülüklerden alt işverenle birlikte sorumludur; SGK primlerinde de benzer birlikte sorumluluk 5510 sayılı Kanun m.12'de düzenlenmiştir. Bu yasal yükümlülük, iki yüklenici arasındaki ticari hakediş onayından ayrıdır; hakediş uyuşmazlığı sürerken de geçerlidir. Sözleşmede belge ve ödeme usulünü ayrı bir maddeye yazın.
+İş Kanunu m.2/6 uyarınca asıl işveren, alt işverenin işçilerine karşı o işyeriyle ilgili yükümlülüklerden alt işverenle birlikte sorumludur; SGK primlerinde de benzer birlikte sorumluluk 5510 sayılı Kanun m.12'de düzenlenmiştir. Bu yasal yükümlülük, 2 yüklenici arasındaki ticari hakediş onayından ayrıdır; hakediş uyuşmazlığı sürerken de geçerlidir. Sözleşmede belge ve ödeme usulünü ayrı bir maddeye yazın.
 
 > **Örnek madde:** Alt yüklenici, her hakediş başvurusuyla birlikte sahada çalıştırdığı tüm işçilerin (onaylı alt taşeron işçileri dahil) önceki aya ait bordrolarını, ücretlerin işçi banka hesaplarına yatırıldığını gösteren dekontları, puantajları ve SGK bildirge/ödeme belgelerini teslim eder. Belgeler eksiksiz teslim edilmeden hakediş ödemesi yapılmaz. Ücretlerin ödenmediğinin tespiti halinde alt yüklenici, Firmanın ödenmeyen net ücretleri hakedişinden ve/veya teminatından keserek doğrudan işçilerin banka hesaplarına yatırmasına şimdiden gayrikabili rücu muvafakat eder; bu ödemeler alt yükleniciye yapılmış sayılır.
 
@@ -138,7 +138,7 @@ Gecikme için günlük cezai şart ile kapsam ihlali (temizlik yapmama, alan tes
 |---|---|---|
 | Ara/son teslim tarihinin aşılması | Günlük sabit tutar veya sözleşme bedelinin binde …'i | İş programı, şantiye günlüğü |
 | Vardiya sonu alan temizliğinin yapılmaması | Olay başı tutar + temizlik ikame masrafı | Fotoğraflı NCR |
-| Histogram altı kaynak | Eksik kişi/gün başı tutar | Günlük puantaj |
+| Histogram 6 kaynak | Eksik kişi/gün başı tutar | Günlük puantaj |
 | İSG ihlali | Olay başı tutar | İSG tutanağı |
 | Hakediş belgelerinin geç teslimi | Ceza uygulanmaz; eksik kalem ve etkisi kaydedilir | Hakediş kontrol listesi |
 
@@ -150,7 +150,7 @@ TBK m.473/2'ye göre eserin yüklenicinin kusuruyla ayıplı ya da sözleşmeye 
 
 ### 5.8 Değişiklik ve ek iş prosedürü
 
-Yazılı değişiklik formu iki tarafı da korur. Kural: **yazılı değişiklik talep formu olmadan ek iş ne yaptırılır ne ödenir.** Form; işin tanımını, ölçüsünü, uygulanacak birim fiyatı (sözleşme birim fiyat listesinden veya yeni fiyat analizinden) ve süreye etkisini içerir, iki tarafça imzalanır. Yeni fiyatın nasıl belirleneceğini [ek iş yazısında](/yazilar/ek-is-ve-yeni-birim-fiyat) anlattım.
+Yazılı değişiklik formu 2 tarafı da korur. Kural: **yazılı değişiklik talep formu olmadan ek iş ne yaptırılır ne ödenir.** Form; işin tanımını, ölçüsünü, uygulanacak birim fiyatı (sözleşme birim fiyat listesinden veya yeni fiyat analizinden) ve süreye etkisini içerir, 2 tarafça imzalanır. Yeni fiyatın nasıl belirleneceğini [ek iş yazısında](/yazilar/ek-is-ve-yeni-birim-fiyat) anlattım.
 
 ### 5.9 Uyuşmazlık sırasında işin sürmesi
 
@@ -217,7 +217,7 @@ Hakediş incelemesinde işçi ücreti ve SGK belgelerini her ay kontrol edin; b�
 
 ## 8. Erken uyarı
 
-Haftalık değerlendirmede aşağıdaki göstergeler puanlanır; iki veya daha fazla kırmızı gösterge çıkan taşeron için proje müdürü düzeyinde toplantı yapılır.
+Haftalık değerlendirmede aşağıdaki göstergeler puanlanır; 2 veya daha fazla kırmızı gösterge çıkan taşeron için proje müdürü düzeyinde toplantı yapılır.
 
 | Gösterge | Yeşil | Sarı | Kırmızı |
 |---|---|---|---|
@@ -230,7 +230,7 @@ Haftalık değerlendirmede aşağıdaki göstergeler puanlanır; iki veya daha f
 | Ustabaşı / yetkili | Stabil | Değişim oldu | Telefon açılmıyor, yetkili sahaya gelmiyor |
 | Açık NCR sayısı | Az, kapanıyor | Birikiyor | Kapanmıyor, ihtara dönüşüyor |
 
-Kırmızı göstergelerde B planı devreye alınır: yedek taşeron havuzundan ilgili iş paketi için güncel teklif ve müsaitlik teyidi alınır. Kritik iş paketlerinde mümkünse iki ayrı taşeronla çalışarak tek kaynağa bağımlılığı azaltın.
+Kırmızı göstergelerde B planı devreye alınır: yedek taşeron havuzundan ilgili iş paketi için güncel teklif ve müsaitlik teyidi alınır. Kritik iş paketlerinde mümkünse 2 ayrı taşeronla çalışarak tek kaynağa bağımlılığı azaltın.
 
 ## 9. Bildirim adımları
 
@@ -247,7 +247,7 @@ Kırmızı göstergelerde B planı devreye alınır: yedek taşeron havuzundan i
 | 5. İkame ifa | İş akışı veya İSG etkileniyorsa | İşin tamamı veya bölümü üçüncü kişiye; masraf + genel gider kesintisi, tutanak | Proje müdürü |
 | 6. Fesih | Haklı fesih hallerinden biri | Fesih ihtarnamesi, seviye tespiti, teminat irat, rücu | Genel müdür + hukuk |
 
-Dört ortak kural:
+4 ortak kural:
 
 - **Tespit kaydedilir:** tarih, saat, fotoğraf ve imza.
 - **Süre yazılır ve takip edilir:** süre dolunca karar da aynı gün dosyaya girer.
@@ -280,7 +280,7 @@ Genel saha drenajı gibi Firma sorumluluğundaki bir eksik varsa önce o gideril
 5. Kritik yol nedeniyle ödeme kaçınılmazsa ödeme **ihtirazi kayıtla** (itiraz ve geri talep hakkı saklı tutularak) yapılır ve yazılı belgelenir; yeni fiyat protokolü imzalanmadan önce hukuk birimine danışılır.
 6. Teminat ve kesintilerden ikame fark maliyeti ve gecikme zararı mahsup edilir; taşeron, firma değerlendirme listesinde kayda geçer.
 
-> **Fiyat itirazını değerlendirirken:** İtirazın dayanağını kaydedin ve uyuşmazlık usulünü izleyin. Kapsam değişikliği ya da Firmadan kaynaklı bekleme varsa değişiklik formuyla değerlendirip ödeyin. İddiayı, sahadaki tespiti ve kararı üç ayrı satırda tutun.
+> **Fiyat itirazını değerlendirirken:** İtirazın dayanağını kaydedin ve uyuşmazlık usulünü izleyin. Kapsam değişikliği ya da Firmadan kaynaklı bekleme varsa değişiklik formuyla değerlendirip ödeyin. İddiayı, sahadaki tespiti ve kararı 3 ayrı satırda tutun.
 
 ### 10-C. Ödenmeyen ücret ve işçi eylemi
 

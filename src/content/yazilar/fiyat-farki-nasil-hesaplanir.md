@@ -1,15 +1,15 @@
 ---
-title: "Aynı hakedişte iki yöntem neden farklı sonuç verir?"
+title: "Aynı hakedişte 2 yöntem neden farklı sonuç verir?"
 seo: "Fiyat farkı nasıl hesaplanır?"
 description: "10 milyon TL’lik hakedişte genel ve ağırlıklı endeks sonuçları neden ayrışıyor? Ay, katsayı ve yuvarlama etkisini inceleyin."
-answer: "Kamu yapım işlerinde fiyat farkı F = An × B × (Pn − 1) formülüyle hesaplanır. An fiyat farkına esas tutar, B sabit katsayı (0,90), Pn endeks oranıdır. Genel yöntemde Pn tek endeksten, ağırlıklı yöntemde ihale dokümanındaki katsayılarla sekiz terimden gelir; 10 milyon TL’lik örnekte iki sonuç arasında 582.976,35 TL fark vardır. Hangi yöntemin geçerli olduğunu sözleşme ve ihale dokümanı belirler."
+answer: "Kamu yapım işlerinde fiyat farkı F = An × B × (Pn − 1) formülüyle hesaplanır. An fiyat farkına esas tutar, B sabit katsayı (0,90), Pn endeks oranıdır. Genel yöntemde Pn tek endeksten, ağırlıklı yöntemde ihale dokümanındaki katsayılarla 8 terimden gelir; 10 milyon TL’lik örnekte 2 sonuç arasında 582.976,35 TL fark vardır. Hangi yöntemin geçerli olduğunu sözleşme ve ihale dokümanı belirler."
 date: 2026-04-24
 updated: 2026-12-22
 category: Maliyet
 tags: [fiyat-farkı, hakediş, Yİ-ÜFE, TÜFE, kamu-ihale]
 ---
 
-10 milyon liralık örnekte genel endeksle ağırlıklı hesabın arasında **582.976,35 TL** var. Yöntemi sözleşme ve ihale dokümanı belirliyor. İki hesap arasındaki farkı anlamak için endeks kodlarını ve ayları karşılaştıralım.
+10 milyon liralık örnekte genel endeksle ağırlıklı hesabın arasında **582.976,35 TL** var. Yöntemi sözleşme ve ihale dokümanı belirliyor. 2 hesap arasındaki farkı anlamak için endeks kodlarını ve ayları karşılaştıralım.
 
 Yanlış aya veya seriye ait endeks seçilirse formül doğru olsa da sonuç yanlış çıkar. [Fiyat farkı aracı](/araclar/fiyat-farki) seçtiğiniz aylara ait endeksleri yükler; kodları ihale dokümanınızla karşılaştırın.
 
@@ -48,7 +48,7 @@ Bazı sözleşmelerde ağırlıklı formül yerine **genel endeks** yöntemi ön
 
 ## Bir örnek
 
-İhale Kasım 2025'te yapılmış, Kasım 2026 için iş programına göre 10.000.000 TL'lik iş öngörülmüş olsun. Aynı hakediş iki yöntemle iki ayrı sonuç verir:
+İhale Kasım 2025'te yapılmış, Kasım 2026 için iş programına göre 10.000.000 TL'lik iş öngörülmüş olsun. Aynı hakediş 2 yöntemle 2 ayrı sonuç verir:
 
 | | Genel endeks | Ağırlıklı formül |
 |---|---:|---:|
@@ -65,7 +65,7 @@ Bazı sözleşmelerde ağırlıklı formül yerine **genel endeks** yöntemi ön
 | Pn − 1, artış oranı | 1,279969 − 1 = 0,279969 |
 | **F = An × B × (Pn − 1)** | **10.000.000 × 0,90 × 0,279969 ≈ 2.519.721 TL** |
 
-Tablodaki Pn altı haneye yuvarlandığı için elle yapılan çarpma birkaç lira farklı çıkar; araç yuvarlanmamış katsayıyı kullanır. Resmî hesapta kaç hane kullanılacağını ihale dokümanınızdan kontrol edin.
+Tablodaki Pn 6 haneye yuvarlandığı için elle yapılan çarpma birkaç lira farklı çıkar; araç yuvarlanmamış katsayıyı kullanır. Resmî hesapta kaç hane kullanılacağını ihale dokümanınızdan kontrol edin.
 
 Ağırlıklı sütunda örnek katsayılar kullanıldı: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (motorin) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Aradaki 582.976,35 TL, bu ağırlıklarla oluşan sepetin genel endeksten hızlı artmasından gelir; başka katsayılarla sonuç ters dönebilir. Geçerli yöntemi sonucun büyüklüğüne bakarak değil, sözleşmeden okuyun.
 
@@ -86,7 +86,7 @@ Eksi işareti hesap hatası değildir; endeksin ihale ayına göre %3 gerilediğ
 
 1. **Hakediş ayının endeksini kullanmak.** Esas olan iş programındaki aydır. Gecikme yüklenicinin kusurundan kaynaklanıyorsa, programdaki ay ile fiilen yapılan ayın endekslerinden **düşük olanı** uygulanır.
 2. **Örnek katsayıyla hesap yapmak.** Katsayılar sözleşmenin parçasıdır; hesap yalnızca dokümandaki değerlerle yapılır.
-3. **Yanlış endeks satırını okumak.** Alt sektör endekslerinde satır kodu kayması sık rastlanan bir hatadır. Her ay aynı tablo ve aynı satırdan okunduğunu iki kişi kontrol etmeli.
+3. **Yanlış endeks satırını okumak.** Alt sektör endekslerinde satır kodu kayması sık rastlanan bir hatadır. Her ay aynı tablo ve aynı satırdan okunduğunu 2 kişi kontrol etmeli.
 4. **Temel ayı sözleşme ayı sanmak.** Temel ay, ihale (teklif) tarihinin bulunduğu aydır.
 5. **Fiyat farkını nakit akışına eklememek.** Yüksek enflasyonda fiyat farkı, hakedişin önemli bir kısmına ulaşabilir; finansman planına girmezse işletme sermayesi beklenmedik şekilde sıkışır.
 

@@ -36,7 +36,7 @@
         "value": 1,
         "suffix": "B+ EUR",
         "label": "Çalışılan projelerin büyüklüğü",
-        "note": "Altı projenin bütçe, yatırım, sözleşme ve tahmini yapım bedelleri toplamı. Teklif verilen ihaleler hariç",
+        "note": "6 projenin bütçe, yatırım, sözleşme ve tahmini yapım bedelleri toplamı. Teklif verilen ihaleler hariç",
         "auto": "budget"
       },
       {
@@ -50,13 +50,13 @@
         "value": 0,
         "suffix": "+",
         "label": "Ekip büyüklükleri toplamı",
-        "note": "Beş projede, farklı dönemlerde. En büyüğü 218 kişi"
+        "note": "5 projede, farklı dönemlerde. En büyüğü 218 kişi"
       }
     ],
     "highlights": [
       {
         "title": "Bütçe ve maliyet kontrolü",
-        "text": "Yedi görevde toplam 9,8M+ EUR tasarruf. Değer mühendisliği önerileri, metraj–hakediş kontrolü ve imalat öncesi çakışma incelemesiyle."
+        "text": "7 görevde toplam 9,8M+ EUR tasarruf. Değer mühendisliği önerileri, metraj–hakediş kontrolü ve imalat öncesi çakışma incelemesiyle."
       },
       {
         "title": "Proje ölçeği",
@@ -137,7 +137,7 @@
           "challenge": "Abdi İbrahim ULMP otomatik deposunda raf sistemi, çatıyı ve cepheyi de taşıyan yüksek bir çelik yapı. 15,5 milyon EUR bütçeli, 55.000 palet kapasiteli kurulumda montaj, sevkiyat sırasına bağlı ilerliyor. Aks, kot ve ankraj toleranslarındaki küçük bir sapma bile istif makinesinin devreye alınmasını ve kabulü geciktirebiliyor.",
           "approach": "Montaj programını sevkiyat sırasına göre kurdum ve ekiplerin günlük iş emirlerini buna bağladım. Malzemeyi sahada karşılayıp eksik ve hasarlı parçayı montajdan önce ayırıyor, iade ve tamamlamayı tedarikçiyle aynı gün başlatıyorum. Toleransları her bölümde montaj ilerlerken ölçüyoruz. Kontrol listelerini teslimden önce müşteri ekibiyle paylaşıyorum.",
           "result": "Eksik ve hasarlı parçaları montaj başlamadan ayırabiliyoruz; stok mutabakatı sahada güncel tutuluyor. Proje kabul hazırlığında. İlk kabul incelemesinden önce açık maddeleri gidermeyi hedefliyoruz.",
-          "lesson": "Eksik parça ekibi bekletir. Geç fark edilen ölçü hatası ise söküm ve yeniden montaj gerektirebilir. Parçayı montajdan önce, toleransı montaj sırasında kontrol etmek bu iki riski azaltıyor."
+          "lesson": "Eksik parça ekibi bekletir. Geç fark edilen ölçü hatası ise söküm ve yeniden montaj gerektirebilir. Parçayı montajdan önce, toleransı montaj sırasında kontrol etmek bu 2 riski azaltıyor."
         },
         "saving_eur": 230000
       },
@@ -234,9 +234,9 @@
         "scene": "mixed",
         "coord": "38.42°N 27.14°E",
         "project": "Folkart Mona Mavişehir — Karşıyaka, İzmir",
-        "h": "Yedi blokta kaba yapı programı",
-        "lede": "Mavişehir’deki yedi blokta temel, kalıp, donatı ve beton işlerini 93 kişilik ekiple yürüttüm. Her hafta kritik yolu kontrol ederek gecikme riski olan bloklara ekip ve ekipman ayırdım.",
-        "desc": "Mavişehir’de yedi blokta kaba yapı imalatlarını, haftalık iş programını ve taşeron metrajlarını nasıl takip ettim?",
+        "h": "7 blokta kaba yapı programı",
+        "lede": "Mavişehir’deki 7 blokta temel, kalıp, donatı ve beton işlerini 93 kişilik ekiple yürüttüm. Her hafta kritik yolu kontrol ederek gecikme riski olan bloklara ekip ve ekipman ayırdım.",
+        "desc": "Mavişehir’de 7 blokta kaba yapı imalatlarını, haftalık iş programını ve taşeron metrajlarını nasıl takip ettim?",
         "kpis": [
           [
             "374M EUR",
@@ -291,7 +291,7 @@
         "role": "Şantiye Şefi",
         "start": "2024-05",
         "end": "2025-04",
-        "text": "Auckland North Shore'da kısmen ortak bodrumlu iki konut binasının (5 katlı Beach, 4 katlı Cavalli) saha operasyonları. NZBC'ye göre yürütülen imalatlarda 157 kişilik yerel ve yabancı ekibin BIM ve Procore üzerinden teknik koordinasyonu; fazla siparişi önlemek için satın alma miktarlarını modelden alınan metrajla karşılaştırma, bütçe takibini ERP üzerinde yürütme.",
+        "text": "Auckland North Shore'da kısmen ortak bodrumlu 2 konut binasının (5 katlı Beach, 4 katlı Cavalli) saha operasyonları. NZBC'ye göre yürütülen imalatlarda 157 kişilik yerel ve yabancı ekibin BIM ve Procore üzerinden teknik koordinasyonu; fazla siparişi önlemek için satın alma miktarlarını modelden alınan metrajla karşılaştırma, bütçe takibini ERP üzerinde yürütme.",
         "tags": [
           "NZ Building Code",
           "BIM",
@@ -308,9 +308,9 @@
         "scene": "house",
         "coord": "36.85°S 174.76°E",
         "project": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
-        "h": "Auckland’da iki binanın saha koordinasyonu",
+        "h": "Auckland’da 2 binanın saha koordinasyonu",
         "lede": "Beach ve Cavalli binalarının bodrumu kısmen ortaktı. İş sırasını belirlerken ekiplerin aynı alanda çalışacağı tarihleri ve belediyenin denetim randevularını programa işledim.",
-        "desc": "Auckland’da iki konut binasının imalatlarını belediye denetimleri, model kontrolleri ve malzeme siparişleriyle nasıl eşleştirdim?",
+        "desc": "Auckland’da 2 konut binasının imalatlarını belediye denetimleri, model kontrolleri ve malzeme siparişleriyle nasıl eşleştirdim?",
         "kpis": [
           [
             "19M EUR",
@@ -326,7 +326,7 @@
           ],
           [
             "5 + 4",
-            "katlı iki bina, kısmen ortak bodrum"
+            "katlı 2 bina, kısmen ortak bodrum"
           ]
         ],
         "image": "",
@@ -335,14 +335,14 @@
           "BIM modelinde disiplinler arası çakışma kontrolü; çakışmalar için bilgi talebi (RFI) açma ve yanıtları Procore'da izleme.",
           "Çok uluslu ekiplerin ve alt yüklenicilerin günlük iş planlaması; ara yüz işlerini (kaba–ince, tesisat–kaplama) sıralayarak bekleme sürelerini azaltma.",
           "ERP üzerinden metraj, bütçe ve satın alma takibi; sipariş miktarlarını model metrajıyla karşılaştırarak fazla siparişi önleme.",
-          "Kısmen ortak bodrum üzerinde yükselen iki binanın imalat sırasını ve saha lojistiğini birlikte planlama; çatı katı dairelerinin teslim öncesi kontrolü."
+          "Kısmen ortak bodrum üzerinde yükselen 2 binanın imalat sırasını ve saha lojistiğini birlikte planlama; çatı katı dairelerinin teslim öncesi kontrolü."
         ],
         "team": 157,
         "sources": [],
         "budget_eur": 19000000,
         "budget_note": null,
         "case": {
-          "challenge": "Beach and Cavalli Apartments'ta imalatlar Yeni Zelanda yapı yönetmeliğine (NZBC) ve belediye denetimlerine bağlı ilerliyordu. İki binanın bodrumu kısmen ortaktı. Yerel ve yabancı ekiplerin aynı alana aynı gün girmesi bekleme, yanlış miktar ise fazla malzeme demekti.",
+          "challenge": "Beach and Cavalli Apartments'ta imalatlar Yeni Zelanda yapı yönetmeliğine (NZBC) ve belediye denetimlerine bağlı ilerliyordu. 2 binanın bodrumu kısmen ortaktı. Yerel ve yabancı ekiplerin aynı alana aynı gün girmesi bekleme, yanlış miktar ise fazla malzeme demekti.",
           "approach": "Yapı izni (building consent) sürecini ve belediye denetimlerinin tarihlerini iş programına işledim. Disiplinler arası çakışmaları BIM modelinde imalattan önce aradım; bulduklarım için bilgi talebi (RFI) açtım ve yanıtları Procore'da izledim. Fazla siparişi önlemek için satın alma miktarlarını modelden aldığım metrajla karşılaştırdım.",
           "result": "Yanıtı beklenen RFI'lar ve denetim tarihleri aynı programda görünüyordu; ekiplerin sırasını buna göre değiştirebildik. Siparişler model metrajına, bütçe ve satın alma kayıtları ERP'ye bağlıydı.",
           "lesson": "Siparişten önce model metrajına bakmak, sahada artan malzemeyi azaltmanın ucuz bir yolu. Denetim randevusunu programa yazınca bekleme süresi önceden planlanabiliyor."
@@ -512,7 +512,7 @@
         "role": "Kalite Kontrol Mühendisi",
         "start": "2021-07",
         "end": "2022-05",
-        "text": "İstanbul Finans Merkezi Ziraat Bankası Genel Müdürlük Kuleleri'nde (toplam 430.986 m², 46 ve 40 katlı iki kule, LEED Platinum hedefi) kaba ve ince imalatların kalite kontrolü. Uygulama projesine uygunluk denetimi, malzeme onay ve test süreçleri; 18 kişilik kalite ekibini yönetti. 100'ü aşkın saha çalışanının günlük planlamasına destek verdi; metraj cetvellerini, puantajları ve irsaliyeleri hakediş dosyasına göre arşivledi.",
+        "text": "İstanbul Finans Merkezi Ziraat Bankası Genel Müdürlük Kuleleri'nde (toplam 430.986 m², 46 ve 40 katlı 2 kule, LEED Platinum hedefi) kaba ve ince imalatların kalite kontrolü. Uygulama projesine uygunluk denetimi, malzeme onay ve test süreçleri; 18 kişilik kalite ekibini yönetti. 100'ü aşkın saha çalışanının günlük planlamasına destek verdi; metraj cetvellerini, puantajları ve irsaliyeleri hakediş dosyasına göre arşivledi.",
         "tags": [
           "QA/QC",
           "Yüksek yapı",
@@ -530,8 +530,8 @@
         "coord": "41.01°N 29.13°E",
         "project": "İstanbul Finans Merkezi — Ziraat Bankası Genel Müdürlük Kuleleri",
         "h": "İstanbul Finans Merkezi’nde döküm öncesi kontroller",
-        "lede": "46 ve 40 katlı iki kulede 18 kişilik kalite kontrol ekibini yönettim. Döküm öncesinde kalıp ve donatıyı kontrol ettik. Malzeme onaylarını ve laboratuvar sonuçlarını ilgili imalatın kayıtlarıyla eşleştirdik.",
-        "desc": "İstanbul Finans Merkezi’ndeki iki kulede kalıp, donatı, malzeme onayı ve laboratuvar sonuçlarını nasıl takip ettik?",
+        "lede": "46 ve 40 katlı 2 kulede 18 kişilik kalite kontrol ekibini yönettim. Döküm öncesinde kalıp ve donatıyı kontrol ettik. Malzeme onaylarını ve laboratuvar sonuçlarını ilgili imalatın kayıtlarıyla eşleştirdik.",
+        "desc": "İstanbul Finans Merkezi’ndeki 2 kulede kalıp, donatı, malzeme onayı ve laboratuvar sonuçlarını nasıl takip ettik?",
         "kpis": [
           [
             "374M EUR",
@@ -547,7 +547,7 @@
           ],
           [
             "430.986 m²",
-            "46 ve 40 katlı iki kule"
+            "46 ve 40 katlı 2 kule"
           ]
         ],
         "image": "",
@@ -572,7 +572,7 @@
         "budget_eur": 374000000,
         "budget_note": null,
         "case": {
-          "challenge": "İstanbul Finans Merkezi'ndeki Ziraat Bankası Genel Müdürlük Kuleleri, toplam 430.986 m² inşaat alanı ve 46 ile 40 katlı iki kulesiyle LEED Platinum hedefli bir proje. Kaba ve ince imalatlar 100'ü aşkın saha çalışanıyla aynı anda yürüyordu. Onaysız bir döküm ya da cephedeki bir ölçü hatası yüksek maliyetli söküm ve düzeltme işlerine dönüşebilirdi.",
+          "challenge": "İstanbul Finans Merkezi'ndeki Ziraat Bankası Genel Müdürlük Kuleleri, toplam 430.986 m² inşaat alanı ve 46 ile 40 katlı 2 kulesiyle LEED Platinum hedefli bir proje. Kaba ve ince imalatlar 100'ü aşkın saha çalışanıyla aynı anda yürüyordu. Onaysız bir döküm ya da cephedeki bir ölçü hatası yüksek maliyetli söküm ve düzeltme işlerine dönüşebilirdi.",
           "approach": "Kalıp ve donatıda döküm öncesi kontrol formu kullandık; yetkili onayı olmadan döküme geçmedik. İnce işlerde ve 27 cephe sistemli kulelerde birleşim detaylarını uygulama projesine göre denetledik. Malzeme onaylarını ve laboratuvar sonuçlarını ilgili imalatın kaydıyla eşleştirdim. Metraj cetvellerini, puantajları ve irsaliyeleri hakediş dosyasına göre arşivledim.",
           "result": "Her dökümün kontrol formu, onayı ve laboratuvar sonucu aynı kayıtta bulunuyordu; uygunsuzluklar raporlanıp kapatıldı. Hakediş hazırlanırken metraj, puantaj ve irsaliye kayıtları yeniden toplanmadan kullanılabildi.",
           "lesson": "Hatayı beton dökülmeden bulmak, sonradan kırıp düzeltmekten çok daha ucuz. Kayıtları ilk günden hakediş sırasına göre dosyalamak ay sonunda arama işini azaltıyor."
@@ -714,7 +714,7 @@
       },
       {
         "name": "İngilizce",
-        "level": "İkinci ana dil seviyesinde",
+        "level": "2. ana dil seviyesinde",
         "pct": 95
       },
       {
@@ -930,7 +930,7 @@
     "software_lead": "Her gün açık olan araçlar",
     "desc": "İnşaat mühendisi Ali Kasım Yazıcı’nın Türkiye, Katar ve Yeni Zelanda’daki saha, planlama ve otomatik depo projelerini inceleyin.",
     "hero": "Türkiye, Katar ve Yeni Zelanda’da saha yönetimi, kalite kontrol ve hakediş işlerinde çalıştım. Şimdi ÜÇGE DRS’te otomatik depo montajını planlıyorum.",
-    "about": "2021’den bu yana üç ülkede saha yönetimi, kalite kontrol, planlama, hakediş ve ihale işlerinde çalıştım. İmalat miktarlarını sahada kontrol ediyor, hakediş ve maliyet kayıtlarıyla karşılaştırıyorum. Hataları montajdan önce yakalamak için sevkiyat ve ölçüm kayıtlarını birlikte izliyorum. Bu sitede sahadaki bir ölçünün bütçeye, iş programına ve hakedişe nasıl yansıdığını anlatıyorum. İTÜ İnşaat Mühendisliği mezunuyum; University of Maryland’de inşaat yönetimi yüksek lisansına devam ediyorum.",
+    "about": "2021’den bu yana 3 ülkede saha yönetimi, kalite kontrol, planlama, hakediş ve ihale işlerinde çalıştım. İmalat miktarlarını sahada kontrol ediyor, hakediş ve maliyet kayıtlarıyla karşılaştırıyorum. Hataları montajdan önce yakalamak için sevkiyat ve ölçüm kayıtlarını birlikte izliyorum. Bu sitede sahadaki bir ölçünün bütçeye, iş programına ve hakedişe nasıl yansıdığını anlatıyorum. İTÜ İnşaat Mühendisliği mezunuyum; University of Maryland’de inşaat yönetimi yüksek lisansına devam ediyorum.",
     "references_note": "İletişim bilgileri istek üzerine verilir."
   },
   "en": {
@@ -956,7 +956,7 @@
         "value": 1,
         "suffix": "B+ EUR",
         "label": "Combined project value",
-        "note": "Budget, investment, contract and estimated construction values of six projects. Tenders bid for are not included",
+        "note": "Budget, investment, contract and estimated construction values of 6 projects. Tenders bid for are not included",
         "auto": "budget"
       },
       {
@@ -970,13 +970,13 @@
         "value": 0,
         "suffix": "+",
         "label": "Combined team sizes",
-        "note": "Five projects at different times. The largest was 218 people"
+        "note": "5 projects at different times. The largest was 218 people"
       }
     ],
     "highlights": [
       {
         "title": "Budget and cost control",
-        "text": "Total savings of EUR 9.8M+ across seven roles, from value engineering proposals, quantity and payment checks, and clash reviews before construction."
+        "text": "Total savings of EUR 9.8M+ across 7 roles, from value engineering proposals, quantity and payment checks, and clash reviews before construction."
       },
       {
         "title": "Project scale",
@@ -1154,9 +1154,9 @@
         "scene": "mixed",
         "coord": "38.42°N 27.14°E",
         "project": "Folkart Mona Mavişehir — Karşıyaka, İzmir",
-        "h": "Coordinating structural work across seven residential blocks",
-        "lede": "I led the structural works team across seven residential blocks in İzmir. Every week I checked the critical path and moved crews and equipment to the blocks at risk of delay.",
-        "desc": "How structural works, the weekly programme and subcontractor quantities were tracked across seven blocks in Mavişehir, İzmir.",
+        "h": "Coordinating structural work across 7 residential blocks",
+        "lede": "I led the structural works team across 7 residential blocks in İzmir. Every week I checked the critical path and moved crews and equipment to the blocks at risk of delay.",
+        "desc": "How structural works, the weekly programme and subcontractor quantities were tracked across 7 blocks in Mavişehir, İzmir.",
         "kpis": [
           [
             "EUR 374M",
@@ -1211,7 +1211,7 @@
         "role": "Site Manager",
         "start": "2024-05",
         "end": "2025-04",
-        "text": "Site operations for two apartment buildings on Auckland's North Shore with a partly shared basement: the 5-level Beach and the 4-level Cavalli. Technical coordination of 157 local and international crew members via BIM and Procore on works built to the NZBC; compared purchase quantities with the model take-off to prevent over-ordering and tracked the budget in ERP.",
+        "text": "Site operations for 2 apartment buildings on Auckland's North Shore with a partly shared basement: the 5-level Beach and the 4-level Cavalli. Technical coordination of 157 local and international crew members via BIM and Procore on works built to the NZBC; compared purchase quantities with the model take-off to prevent over-ordering and tracked the budget in ERP.",
         "tags": [
           "NZ Building Code",
           "BIM",
@@ -1228,9 +1228,9 @@
         "scene": "house",
         "coord": "36.85°S 174.76°E",
         "project": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
-        "h": "Coordinating inspections and trades across two Auckland buildings",
-        "lede": "The two apartment buildings share part of the basement, so the teams had to coordinate access and inspections. I put the council inspection bookings and the dates when crews would share an area into the programme.",
-        "desc": "How works on two Auckland apartment buildings were matched to council inspections, model checks and material orders.",
+        "h": "Coordinating inspections and trades across 2 Auckland buildings",
+        "lede": "The 2 apartment buildings share part of the basement, so the teams had to coordinate access and inspections. I put the council inspection bookings and the dates when crews would share an area into the programme.",
+        "desc": "How works on 2 Auckland apartment buildings were matched to council inspections, model checks and material orders.",
         "kpis": [
           [
             "EUR 19M",
@@ -1246,7 +1246,7 @@
           ],
           [
             "5 + 4",
-            "levels, two buildings, partly shared basement"
+            "levels, 2 buildings, partly shared basement"
           ]
         ],
         "image": "",
@@ -1255,14 +1255,14 @@
           "Cross-discipline clash checks on the BIM model; raised RFIs for the clashes and tracked the replies in Procore.",
           "Daily planning for multinational crews and subcontractors; sequenced interface works (structure–finishes, services–linings) to cut waiting time.",
           "Quantity, budget and procurement tracking in ERP; compared order quantities with the model take-off to prevent over-ordering.",
-          "Planned the work sequence and site logistics of two buildings over a partly shared basement; pre-handover checks of the penthouse levels."
+          "Planned the work sequence and site logistics of 2 buildings over a partly shared basement; pre-handover checks of the penthouse levels."
         ],
         "team": 157,
         "sources": [],
         "budget_eur": 19000000,
         "budget_note": null,
         "case": {
-          "challenge": "At Beach and Cavalli Apartments, works progressed subject to the New Zealand Building Code (NZBC) and council inspections. The two buildings shared part of a basement. Crews entering the same area on the same day meant waiting, and a wrong quantity meant surplus material.",
+          "challenge": "At Beach and Cavalli Apartments, works progressed subject to the New Zealand Building Code (NZBC) and council inspections. The 2 buildings shared part of a basement. Crews entering the same area on the same day meant waiting, and a wrong quantity meant surplus material.",
           "approach": "I tracked the building consent process and the council inspection dates in the programme. I looked for clashes between disciplines in the BIM model before construction, raised RFIs for the ones I found and tracked the replies in Procore. To prevent over-ordering, I compared purchase quantities with the model take-off.",
           "result": "Open RFIs and inspection dates were visible in the same programme, so we could change the order of the crews around them. Orders were tied to model quantities, and budget and purchase records were kept in the ERP.",
           "lesson": "Checking the model take-off before ordering is a cheap way to reduce leftover material on site. Once the inspection booking is in the programme, waiting time can be planned."
@@ -1432,7 +1432,7 @@
         "role": "Quality Control Engineer",
         "start": "2021-07",
         "end": "2022-05",
-        "text": "Quality control of structural and finishing works on the Ziraat Bank HQ Towers, Istanbul Finance Center (430,986 m² in total, two towers of 46 and 40 floors, LEED Platinum target). Checked works against shop drawings and ran material approvals and tests; led an 18-person quality control team. Supported daily planning for more than 100 site workers and filed quantity sheets, timesheets and delivery notes to match the payment file.",
+        "text": "Quality control of structural and finishing works on the Ziraat Bank HQ Towers, Istanbul Finance Center (430,986 m² in total, 2 towers of 46 and 40 floors, LEED Platinum target). Checked works against shop drawings and ran material approvals and tests; led an 18-person quality control team. Supported daily planning for more than 100 site workers and filed quantity sheets, timesheets and delivery notes to match the payment file.",
         "tags": [
           "QA/QC",
           "High-rise",
@@ -1449,9 +1449,9 @@
         "scene": "towers",
         "coord": "41.01°N 29.13°E",
         "project": "Istanbul Finance Center — Ziraat Bank Headquarters Towers",
-        "h": "Quality control for two high-rise towers in Istanbul",
-        "lede": "I led an 18-person quality control team on the structural works and finishes for two towers. We checked formwork and reinforcement before each pour and matched material approvals and laboratory results to the records of the work.",
-        "desc": "How formwork, reinforcement, material approvals and laboratory results were tracked on two towers at Istanbul Finance Center.",
+        "h": "Quality control for 2 high-rise towers in Istanbul",
+        "lede": "I led an 18-person quality control team on the structural works and finishes for 2 towers. We checked formwork and reinforcement before each pour and matched material approvals and laboratory results to the records of the work.",
+        "desc": "How formwork, reinforcement, material approvals and laboratory results were tracked on 2 towers at Istanbul Finance Center.",
         "kpis": [
           [
             "EUR 374M",
@@ -1467,7 +1467,7 @@
           ],
           [
             "430,986 m²",
-            "two towers, 46 and 40 floors"
+            "2 towers, 46 and 40 floors"
           ]
         ],
         "image": "",
@@ -1492,7 +1492,7 @@
         "budget_eur": 374000000,
         "budget_note": null,
         "case": {
-          "challenge": "The Ziraat Bank Headquarters Towers at Istanbul Finance Center, with 430,986 m² of floor area in total and two towers of 46 and 40 storeys, targeted LEED Platinum. Structural and finishing works ran in parallel with more than 100 site workers. An unapproved pour or a façade dimension error could have led to costly removal and repair.",
+          "challenge": "The Ziraat Bank Headquarters Towers at Istanbul Finance Center, with 430,986 m² of floor area in total and 2 towers of 46 and 40 storeys, targeted LEED Platinum. Structural and finishing works ran in parallel with more than 100 site workers. An unapproved pour or a façade dimension error could have led to costly removal and repair.",
           "approach": "We used pre-pour checklists for formwork and rebar and did not pour without authorised approval. We checked connection details in the finishes and in the towers' 27 façade systems against the construction drawings. I matched material approvals and laboratory results to the record of each piece of work, and filed quantity sheets, timesheets and delivery notes to match the payment file.",
           "result": "The checklist, approval and laboratory result for each pour were kept in one record, and non-conformities were reported and closed. When the payment was prepared, quantity, timesheet and delivery records could be used without compiling them again.",
           "lesson": "Finding an error before the concrete is poured is far cheaper than breaking it out later. Filing records in payment order from day one cuts the searching at month end."
@@ -1850,7 +1850,7 @@
     "software_lead": "The tools open every day",
     "desc": "Site, planning and automated warehouse projects by civil engineer Ali Kasım Yazıcı in Türkiye, Qatar and New Zealand.",
     "hero": "I’m a civil engineer with site management and project controls experience in Türkiye, Qatar and New Zealand. I now plan automated warehouse installation at ÜÇGE DRS.",
-    "about": "Since 2021 I have worked in site management, quality control, planning, progress payments and tendering in three countries. I check quantities on site and compare them with the payment and cost records. To catch errors before installation, I follow delivery and survey records together. On this site I explain how a measurement taken on site affects the budget, the programme and the progress payment. I graduated in civil engineering from İTÜ and am studying for a master’s in construction management at the University of Maryland.",
+    "about": "Since 2021 I have worked in site management, quality control, planning, progress payments and tendering in 3 countries. I check quantities on site and compare them with the payment and cost records. To catch errors before installation, I follow delivery and survey records together. On this site I explain how a measurement taken on site affects the budget, the programme and the progress payment. I graduated in civil engineering from İTÜ and am studying for a master’s in construction management at the University of Maryland.",
     "references_note": "Contact details available on request."
   },
   "countries": {

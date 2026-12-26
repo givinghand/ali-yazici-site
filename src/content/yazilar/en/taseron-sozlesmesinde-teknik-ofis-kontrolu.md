@@ -1,8 +1,8 @@
 ---
-title: "Eight technical checks before signing a subcontract"
+title: "8 technical checks before signing a subcontract"
 seo: "8 checks in a subcontract"
-description: "Eight checks on units, scope, price changes and notice periods before a subcontract is signed."
-answer: "Check eight clauses before signing: scope and boundaries, the unit rate schedule, the measurement rule, deductions and retention, payment terms, price changes, programme and notice periods, and quality. When the scope, unit and supporting document of every item are written side by side, differences that could cause a dispute show up before signing."
+description: "8 checks on units, scope, price changes and notice periods before a subcontract is signed."
+answer: "Check 8 clauses before signing: scope and boundaries, the unit rate schedule, the measurement rule, deductions and retention, payment terms, price changes, programme and notice periods, and quality. When the scope, unit and supporting document of every item are written side by side, differences that could cause a dispute show up before signing."
 date: 2026-07-31
 updated: 2026-12-22
 category: Planlama
@@ -11,7 +11,7 @@ tags: [subcontractor, contract, technical-office, progress-payment, procurement]
 
 Take an item priced per m³ in the main contract and per m² in the subcontractor's quote. If the thickness changes, who bears the cost? Before signing, ask the site team to check scope boundaries, quantities and measurement rules, and write the scope, the measurement rule and the supporting document of every item side by side.
 
-The eight checks below bring out differences in measurement and scope that could cause a dispute.
+The 8 checks below bring out differences in measurement and scope that could cause a dispute.
 
 | Check | Example clause | Risk | Record to ask for |
 |---|---|---|---|
@@ -29,9 +29,9 @@ A deduction is a cost of that month and does not come back. Retention is the sub
 
 ## 1. Scope and boundaries
 
-What the subcontractor will **not** do should be written as clearly as what it will do. Who provides scaffolding, who handles material transport and distribution to floors, who handles waste and cleaning? List the points where two subcontractors meet (for example, between the frame and finishes) as separate rows in the scope and responsibility matrix.
+What the subcontractor will **not** do should be written as clearly as what it will do. Who provides scaffolding, who handles material transport and distribution to floors, who handles waste and cleaning? List the points where 2 subcontractors meet (for example, between the frame and finishes) as separate rows in the scope and responsibility matrix.
 
-For the three shared resources that cause most arguments, this matrix can be attached to the contract. The example shows the line between a formwork subcontractor and the main contractor:
+For the 3 shared resources that cause most arguments, this matrix can be attached to the contract. The example shows the line between a formwork subcontractor and the main contractor:
 
 | Resource | Main contractor | Subcontractor | Where is the line? |
 |---|---|---|---|
@@ -45,7 +45,7 @@ Do not leave the last column empty: "the crane belongs to the main contractor" d
 
 The description of each item should match the item in the main contract. If what is included in the description is not clear, the "this was not in the price" argument starts at payment time. How a new rate will be set for work not in the schedule should also be written; I describe the process in the [additional work post](/en/posts/variations-and-new-unit-rates).
 
-With more than one quote, level the scope before comparing prices; the [comparison of two erection quotes](/en/posts/comparing-erection-quotes) shows how the order can change.
+With more than one quote, level the scope before comparing prices; the [comparison of 2 erection quotes](/en/posts/comparing-erection-quotes) shows how the order can change.
 
 ## 3. Measurement rule
 
@@ -63,7 +63,7 @@ The subcontractor's payment term should be considered together with the collecti
 
 On long-running work the parties should agree in advance how price changes are handled. If an adjustment will be paid, write the index, the base month and the formula; if not, state that clearly too.
 
-The two types of formula are side by side in the [price adjustment post](/en/posts/price-escalation-calculation-turkish-public-works); before signing, calculate the same amount both ways in the [tool](/en/tools/price-escalation) and look at the difference.
+The 2 types of formula are side by side in the [price adjustment post](/en/posts/price-escalation-calculation-turkish-public-works); before signing, calculate the same amount both ways in the [tool](/en/tools/price-escalation) and look at the difference.
 
 ## 7. Work programme and delay
 
@@ -98,7 +98,7 @@ Show in a contract annex which documents the subcontractor brings each period an
 ## Frequently asked questions
 
 **What clause is most often missing from a subcontract?**
-Work where two subcontractors meet. If the contract does not say who does the scaffolding, hoisting, cleaning and touch-ups, neither quote may include their price.
+Work where 2 subcontractors meet. If the contract does not say who does the scaffolding, hoisting, cleaning and touch-ups, neither quote may include their price.
 
 **Why should the subcontract match the main contract?**
 The main contractor should be able to ask of the subcontractor the same rules and periods it is bound by towards the client. If the measurement rule or payment terms differ, the risk in between stays with the main contractor.

@@ -15,13 +15,13 @@ Dans les offres, les travaux supplémentaires et les négociations avec les sous
 
 ## Structure de l’analyse
 
-Une analyse de prix unitaire comprend trois groupes :
+Une analyse de prix unitaire comprend 3 groupes :
 
 - **Matériaux :** quantité nécessaire pour une unité × prix. Les pertes et chutes s’écrivent ici clairement.
 - **Main-d’œuvre :** composition de l’équipe (chef d’équipe, ouvrier qualifié, aide) et rendement journalier. Main-d’œuvre par unité = coût journalier de l’équipe ÷ rendement.
 - **Matériel :** coût horaire ÷ production horaire ; préciser à part si carburant et conducteur sont compris.
 
-À la somme des trois s’ajoutent **frais généraux et marge**. Dans les travaux publics, la logique des bordereaux officiels guide la structure ; dans le privé, il faut partir des données réelles de l’entreprise.
+À la somme des 3 s’ajoutent **frais généraux et marge**. Dans les travaux publics, la logique des bordereaux officiels guide la structure ; dans le privé, il faut partir des données réelles de l’entreprise.
 
 ## Rendement et prix
 
@@ -55,7 +55,7 @@ Les chiffres sont des valeurs d’exemple pour montrer la méthode ; remplacez-
 | Frais généraux et marge | 25 % | 231,98 |
 | **Prix unitaire (hors TVA)** | | **1 159,92** |
 
-Changez maintenant une hypothèse : si l’équipe pose **12 m²** par jour au lieu de 16, la main-d’œuvre monte à 475 TL et le prix unitaire à **1 312,81 TL**, soit environ **13 %** de plus. Dans la feuille « Analiz 1 » du modèle, ces deux résultats sont en H41 (16 m²/jour) et G45 (12 m²/jour), et l’écart de **152,89 TL/m²** en H45.
+Changez maintenant une hypothèse : si l’équipe pose **12 m²** par jour au lieu de 16, la main-d’œuvre monte à 475 TL et le prix unitaire à **1 312,81 TL**, soit environ **13 %** de plus. Dans la feuille « Analiz 1 » du modèle, ces 2 résultats sont en H41 (16 m²/jour) et G45 (12 m²/jour), et l’écart de **152,89 TL/m²** en H45.
 
 La première question sur l’offre d’un sous-traitant devrait donc être : « Combien de m² par jour avez-vous comptés, et sur quel chantier l’avez-vous mesuré ? »
 
@@ -73,15 +73,15 @@ La première question sur l’offre d’un sous-traitant devrait donc être : �
 
 ### Effet sur le planning
 
-Pour 2 000 m² de carrelage, 152,89 × 2 000 représente **305 780 TL** de plus. La durée change aussi : 2 000 ÷ 16 = 125 jours-équipe à 16 m²/jour, et 2 000 ÷ 12 = 166,7, arrondi à 167 jours-équipe, à 12 m²/jour. Avec cinq équipes, cela fait 125 ÷ 5 = 25 jours contre 167 ÷ 5 = 33,4, donc 34 jours ouvrés. Si le [planning](/fr/posts/construction-schedule-and-critical-path) n’a pas de marge, les neuf jours repoussent la date de fin et les 305 780 TL s’ajoutent aux dépenses du mois dans la [trésorerie](/fr/posts/cash-flow-and-s-curve).
+Pour 2 000 m² de carrelage, 152,89 × 2 000 représente **305 780 TL** de plus. La durée change aussi : 2 000 ÷ 16 = 125 jours-équipe à 16 m²/jour, et 2 000 ÷ 12 = 166,7, arrondi à 167 jours-équipe, à 12 m²/jour. Avec 5 équipes, cela fait 125 ÷ 5 = 25 jours contre 167 ÷ 5 = 33,4, donc 34 jours ouvrés. Si le [planning](/fr/posts/construction-schedule-and-critical-path) n’a pas de marge, les 9 jours repoussent la date de fin et les 305 780 TL s’ajoutent aux dépenses du mois dans la [trésorerie](/fr/posts/cash-flow-and-s-curve).
 
 ### Marge sur quelle base ?
 
-Les 25 % du tableau sont une seule ligne appliquée au **coût direct** de 927,94 TL. Séparez-la en deux et la base change : d’abord 15 % de frais généraux (139,19 TL), puis la marge par-dessus. La marge restante de 92,79 TL vaut environ 8,70 % de 1 067,13 TL, et le total est de nouveau 1 159,92 TL. Si vous arrondissez à 8,7 % et recalculez, vous obtenez 92,84 TL ; travaillez donc à partir du montant. On confond souvent ces 25 % avec une marge sur le prix de vente ; 231,98 TL représentent 20 % du prix de vente. Écrivez la base à côté du pourcentage dans votre offre.
+Les 25 % du tableau sont une seule ligne appliquée au **coût direct** de 927,94 TL. Séparez-la en 2 et la base change : d’abord 15 % de frais généraux (139,19 TL), puis la marge par-dessus. La marge restante de 92,79 TL vaut environ 8,70 % de 1 067,13 TL, et le total est de nouveau 1 159,92 TL. Si vous arrondissez à 8,7 % et recalculez, vous obtenez 92,84 TL ; travaillez donc à partir du montant. On confond souvent ces 25 % avec une marge sur le prix de vente ; 231,98 TL représentent 20 % du prix de vente. Écrivez la base à côté du pourcentage dans votre offre.
 
 ### Modèle prêt à l’emploi
 
-J’ai monté cette analyse dans Excel avec trois postes de plus, une liste de prix, les coûts de main-d’œuvre et de matériel et une comparaison des offres de fournisseurs. Les cellules orange sont à saisir ; changez le rendement, les prix ou les frais généraux et le prix unitaire et le tableau de sensibilité suivent :
+J’ai monté cette analyse dans Excel avec 3 postes de plus, une liste de prix, les coûts de main-d’œuvre et de matériel et une comparaison des offres de fournisseurs. Les cellules orange sont à saisir ; changez le rendement, les prix ou les frais généraux et le prix unitaire et le tableau de sensibilité suivent :
 
 **[Télécharger le modèle d’analyse de prix unitaire (.xlsx)](/sablonlar/birim-fiyat-analizi-sablonu.xlsx)**
 

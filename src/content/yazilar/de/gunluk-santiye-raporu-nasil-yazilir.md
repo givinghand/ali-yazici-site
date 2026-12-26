@@ -9,9 +9,9 @@ category: Saha notları
 tags: [Bauleitung, Berichte, Dokumente, Zahlungen, Grundlagen]
 ---
 
-Achtzehn Schaler waren in der Tagschicht, zehn in der Abendschicht. Vier arbeiteten in beiden. Der Tagesbericht nennt **24 verschiedene Schaler**; für die Gesamtstunden braucht man Beginn und Ende jeder Person.
+18 Schaler waren in der Tagschicht, 10 in der Abendschicht. 4 arbeiteten in beiden. Der Tagesbericht nennt **24 verschiedene Schaler**; für die Gesamtstunden braucht man Beginn und Ende jeder Person.
 
-Ein Bautagesbericht soll zeigen, wer auf der Baustelle war, was fertig wurde und warum Arbeit stand. Drei Monate später schlägt man dieselbe Aufzeichnung für eine Zahlung oder einen Zeitanspruch wieder auf.
+Ein Bautagesbericht soll zeigen, wer auf der Baustelle war, was fertig wurde und warum Arbeit stand. 3 Monate später schlägt man dieselbe Aufzeichnung für eine Zahlung oder einen Zeitanspruch wieder auf.
 
 ## Warum er wichtig ist
 
@@ -53,11 +53,11 @@ Der Verzug durch Regen ist im Bericht eine Zeile:
 |---|---|---|---|
 | 10:15–11:45 (1,50 h) | Regen | Betonage Block B, 4. OG, auf 12:30 verschoben, Betonkolonne mit 6 Personen wartete | F-0412, Prüfformular vor dem Betonieren |
 
-Die 51 Personen ergeben sich so: Schalung 18 + 10 − 4 = 24, übrige Kolonnen 12 + 6 + 4 + 5 = 27. Niemand aus diesen Kolonnen steht auf zwei Listen; sonst würde auch er einmal abgezogen.
+Die 51 Personen ergeben sich so: Schalung 18 + 10 − 4 = 24, übrige Kolonnen 12 + 6 + 4 + 5 = 27. Niemand aus diesen Kolonnen steht auf 2 Listen; sonst würde auch er einmal abgezogen.
 
-Multiplizieren Sie die Wartezeit mit der Zahl der Personen: Regen 6 × 1,50 = 9,0, Kran 18 × 0,75 = 13,5 Personenstunden. Gewartet wurden an diesem Tag **22,5 Personenstunden**. Schreiben Sie statt „Regen störte die Arbeit“ Uhrzeit, Kolonne und Personenzahl. Die Rechnung ändert sich, wenn ein Teil der Kolonne an andere Arbeit geht: [Der Kran stand zwei Stunden, und die Kolonne?](/de/posts/crane-waiting-time-and-crew)
+Multiplizieren Sie die Wartezeit mit der Zahl der Personen: Regen 6 × 1,50 = 9,0, Kran 18 × 0,75 = 13,5 Personenstunden. Gewartet wurden an diesem Tag **22,5 Personenstunden**. Schreiben Sie statt „Regen störte die Arbeit“ Uhrzeit, Kolonne und Personenzahl. Die Rechnung ändert sich, wenn ein Teil der Kolonne an andere Arbeit geht: [Der Kran stand 2 Stunden, und die Kolonne?](/de/posts/crane-waiting-time-and-crew)
 
-„Fertig“ und „abgenommen“ sind zwei Stufen. Ist die Arbeit getan, aber nicht geprüft, ergänzen Sie „wartet auf Prüfung“.
+„Fertig“ und „abgenommen“ sind 2 Stufen. Ist die Arbeit getan, aber nicht geprüft, ergänzen Sie „wartet auf Prüfung“.
 
 ## Einen Verzug verfolgen
 
@@ -69,7 +69,7 @@ Multiplizieren Sie die Wartezeit mit der Zahl der Personen: Regen 6 × 1,50 = 9,
 | 14. August | Wochenplan | Puffer der Betonage Block B, 4. OG: 0 Tage, Wirkung ein halber Tag |
 | 31. August | Monatsakte der Ansprüche | Summe der Tage mit gleicher Ursache und Wirkung auf den kritischen Weg |
 
-Uhrzeit, Bereich und Fotonummer müssen in allen fünf Dokumenten gleich sein; weichen sie ab, korrigieren Sie das zuerst. Die Anzeigefrist ist in jedem Vertrag anders; klären Sie sie in der ersten Woche und schreiben Sie sie oben in die Vorlage.
+Uhrzeit, Bereich und Fotonummer müssen in allen 5 Dokumenten gleich sein; weichen sie ab, korrigieren Sie das zuerst. Die Anzeigefrist ist in jedem Vertrag anders; klären Sie sie in der ersten Woche und schreiben Sie sie oben in die Vorlage.
 
 ## Häufige Fehler
 

@@ -1,15 +1,15 @@
 ---
-title: "What two more aisles cost at the same storage capacity"
+title: "What 2 more aisles cost at the same storage capacity"
 seo: "What drives the cost of an ASRS warehouse?"
-description: "How does going from six to eight aisles change the budget of a 55,000-pallet warehouse? Compare crane, rail and automation costs."
-answer: "With a 55,000-pallet target and a footprint of about 7,425 m² held constant, going from six to eight aisles raises the example budget by €1,503,248 (8.9%); about 64% of the difference comes from cranes, rail and conveyors. The overall budget is set by capacity and geometry, steel, machinery, software, site works, indices and exchange rates, and scope."
+description: "How does going from 6 to 8 aisles change the budget of a 55,000-pallet warehouse? Compare crane, rail and automation costs."
+answer: "With a 55,000-pallet target and a footprint of about 7,425 m² held constant, going from 6 to 8 aisles raises the example budget by €1,503,248 (8.9%); about 64% of the difference comes from cranes, rail and conveyors. The overall budget is set by capacity and geometry, steel, machinery, software, site works, indices and exchange rates, and scope."
 date: 2026-11-27
 updated: 2026-12-22
 category: Maliyet
 tags: [AS/RS, warehouse, cost, racking, tender]
 ---
 
-With a 55,000-pallet target and the same footprint, the example budget rises by **€1,503,248** when the layout goes from six aisles to eight. How much of that comes from the cranes, and how much from rail and automation?
+With a 55,000-pallet target and the same footprint, the example budget rises by **€1,503,248** when the layout goes from 6 aisles to 8. How much of that comes from the cranes, and how much from rail and automation?
 
 An automated storage and retrieval system (**AS/RS**, often searched as ASRS) uses height: a taller rack layout can create more pallet locations on the same footprint. We start with the items that make up the budget, then break down this comparison. The item structure is the same as in the [automated warehouse budget tool](/en/tools/asrs-turnkey).
 
@@ -43,7 +43,7 @@ Overheads, profit, contingencies and VAT are added last. If the scope is unclear
 
 ## 6 versus 8 aisles
 
-To see the effect of the number of aisles, we hold the pallet target (55,000), the height (30 m), the number of levels (15), the rack depth (double-deep) and the scope constant. Two layouts were drawn separately: with 6 aisles the building is 165 × 45 m, with 8 aisles 126 × 58.9 m. The footprint is about 7,425 m² in both, the steel is 5,500 t and there are 2,448 uprights. With Euro pallets (800 × 1200) both layouts hold 55,000 pallets. One stacker crane is assigned to each aisle, so the number of machines rises from 6 to 8.
+To see the effect of the number of aisles, we hold the pallet target (55,000), the height (30 m), the number of levels (15), the rack depth (double-deep) and the scope constant. 2 layouts were drawn separately: with 6 aisles the building is 165 × 45 m, with 8 aisles 126 × 58.9 m. The footprint is about 7,425 m² in both, the steel is 5,500 t and there are 2,448 uprights. With Euro pallets (800 × 1200) both layouts hold 55,000 pallets. One stacker crane is assigned to each aisle, so the number of machines rises from 6 to 8.
 
 <div data-gorsel="koridor"></div>
 

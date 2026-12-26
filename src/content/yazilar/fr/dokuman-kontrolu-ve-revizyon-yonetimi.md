@@ -1,15 +1,15 @@
 ---
 title: "Comment retirer du chantier les plans périmés"
 seo: "Contrôle documentaire et révisions"
-description: "Suivez réponses aux demandes d’information, révisions et liste de diffusion à travers le retrait de trois exemplaires d’un plan."
-answer: "Quand une nouvelle révision sort, deux choses se font ensemble : le nouveau plan va à toutes les personnes de la liste de diffusion, et chaque ancien exemplaire est récupéré et marqué périmé. Le registre suit la date de réponse, la diffusion et le retrait dans des colonnes séparées. Le système de numérotation et les codes de révision et de statut s’écrivent au début du projet."
+description: "Suivez réponses aux demandes d’information, révisions et liste de diffusion à travers le retrait de 3 exemplaires d’un plan."
+answer: "Quand une nouvelle révision sort, 2 choses se font ensemble : le nouveau plan va à toutes les personnes de la liste de diffusion, et chaque ancien exemplaire est récupéré et marqué périmé. Le registre suit la date de réponse, la diffusion et le retrait dans des colonnes séparées. Le système de numérotation et les codes de révision et de statut s’écrivent au début du projet."
 date: 2026-09-04
 updated: 2026-12-22
 category: Dijital inşaat
 tags: [contrôle documentaire, révision, RFI, bureau technique, qualité]
 ---
 
-Trois exemplaires de la révision A sont partis sur le chantier. Deux sont revenus, le troisième est chez les coffreurs. La révision B est peut-être approuvée, mais l’ancien plan peut encore servir. Suivez séparément la date de réponse, la diffusion et le retrait.
+3 exemplaires de la révision A sont partis sur le chantier. 2 sont revenus, le troisième est chez les coffreurs. La révision B est peut-être approuvée, mais l’ancien plan peut encore servir. Suivez séparément la date de réponse, la diffusion et le retrait.
 
 Un travail commencé sur un plan périmé peut être à refaire. En diffusant la nouvelle révision, suivez chaque exemplaire, y compris l’ancien fichier sur une tablette.
 
@@ -19,7 +19,7 @@ Le numéro de chaque document doit contenir le projet, la discipline, le type, l
 
 ## 2. Révision et statut
 
-Le numéro de révision (A, B, C ou 00, 01, 02) et le **statut** du document sont deux choses. Des codes comme « pour information », « pour approbation » et « bon pour exécution » doivent être clairs. Seuls les plans *bons pour exécution* vont sur le chantier.
+Le numéro de révision (A, B, C ou 00, 01, 02) et le **statut** du document sont 2 choses. Des codes comme « pour information », « pour approbation » et « bon pour exécution » doivent être clairs. Seuls les plans *bons pour exécution* vont sur le chantier.
 
 ## 3. Registre des documents
 
@@ -27,7 +27,7 @@ Le bureau technique tient un **registre** avec la révision en cours, le statut 
 
 ## 4. Diffuser et retirer
 
-Quand une nouvelle révision sort, on fait deux choses en même temps : le nouveau plan est envoyé à toute la liste de diffusion, et **les anciens plans sont retirés**. Les tirages papier périmés sont tamponnés « périmé » ou ramassés. La diffusion se garde avec un accusé de réception.
+Quand une nouvelle révision sort, on fait 2 choses en même temps : le nouveau plan est envoyé à toute la liste de diffusion, et **les anciens plans sont retirés**. Les tirages papier périmés sont tamponnés « périmé » ou ramassés. La diffusion se garde avec un accusé de réception.
 
 ## 5. Montrer l’écart
 
@@ -45,23 +45,23 @@ Suivez toute la chaîne sur le plan de ferraillage d’escalier *PRJ-STR-DWG-B1-
 |---|---|---|
 | 20 août | Révision A diffusée pour exécution | 2 exemplaires au chantier, 1 au sous-traitant armatures |
 | 1 septembre | Les ferrailleurs demandent la longueur de recouvrement | RFI-001, réponse demandée pour le 8 septembre |
-| 6 septembre | L’ingénieur structure répond ; la réponse change le plan | RFI-001 répondue deux jours plus tôt |
+| 6 septembre | L’ingénieur structure répond ; la réponse change le plan | RFI-001 répondue 2 jours plus tôt |
 | 6 septembre | Révision B diffusée | RFI liée : RFI-001, statut « bon pour exécution » |
 | 6 septembre | **Les 3 exemplaires de la révision A retirés** | Ligne A « périmé », retrait noté |
 | 7 septembre | L’équipe signe pour l’exemplaire de B | Suivi de RFI-001 **clos** |
 
-Au bout de la chaîne, le registre contient deux faits distincts :
+Au bout de la chaîne, le registre contient 2 faits distincts :
 
 | Révision | Statut du document | État de la diffusion |
 |---|---|---|
 | A | **PÉRIMÉ**, remplacé par B | 3 exemplaires sur 3 retirés |
 | B | Bon pour exécution | Reçu le 7 septembre, liste signée |
 
-Dans cet exemple, le suivi reste ouvert jusqu’à la fin de la diffusion : si l’un des trois exemplaires de A est encore sur le chantier, il ne se clôt pas. Si votre contrat clôt une RFI dès la réponse, utilisez deux colonnes de statut, « Répondu » et « Appliqué sur chantier ». Les deux feuilles du modèle font ce lien : le numéro du journal des RFI va dans la colonne « RFI liée » du registre des documents.
+Dans cet exemple, le suivi reste ouvert jusqu’à la fin de la diffusion : si l’un des 3 exemplaires de A est encore sur le chantier, il ne se clôt pas. Si votre contrat clôt une RFI dès la réponse, utilisez 2 colonnes de statut, « Répondu » et « Appliqué sur chantier ». Les 2 feuilles du modèle font ce lien : le numéro du journal des RFI va dans la colonne « RFI liée » du registre des documents.
 
 ## 7. Environnement commun
 
-Un environnement de données commun (CDE) en ligne gère les versions et la diffusion ; la tablette du chantier montre toujours le plan en vigueur. Les règles de numérotation et de statut doivent quand même être écrites d’abord, sinon le même plan est chargé sous deux noms. Le lien avec le BIM est traité dans l’[article sur la 5D](/fr/posts/bim-quantity-takeoff-and-5d-cost).
+Un environnement de données commun (CDE) en ligne gère les versions et la diffusion ; la tablette du chantier montre toujours le plan en vigueur. Les règles de numérotation et de statut doivent quand même être écrites d’abord, sinon le même plan est chargé sous 2 noms. Le lien avec le BIM est traité dans l’[article sur la 5D](/fr/posts/bim-quantity-takeoff-and-5d-cost).
 
 ## Liste de contrôle documentaire
 

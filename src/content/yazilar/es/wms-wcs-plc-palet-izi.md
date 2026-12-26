@@ -8,11 +8,11 @@ category: Kalite
 tags: [AS/RS, WMS, WCS, PLC, transelevador, almacén automático, puesta en marcha]
 ---
 
-El pedido está abierto en el WMS, el transportador está vacío y el transelevador está listo. ¿Qué registro falta según estos tres datos?
+El pedido está abierto en el WMS, el transportador está vacío y el transelevador está listo. ¿Qué registro falta según estos 3 datos?
 
 Juntos no demuestran si el palé salió de la estantería. Solo muestran que el pedido no se ha cerrado. Reduzca la búsqueda a un número de palé y lea sus registros en orden. El palé, las horas y la arquitectura de abajo son un ejemplo.
 
-## Tres sistemas, tres tareas
+## 3 sistemas, 3 tareas
 
 ![Recorrido del registro de un palé entre WMS, WCS y PLC](/yazilar/saha/palet-izi-es.svg)
 
@@ -77,10 +77,10 @@ Si las partes del sistema son nuevas para usted, empiece por [¿Qué es un AS/RS
 ## Preguntas frecuentes
 
 **¿Y si los relojes de los sistemas no coinciden?**
-Sincronícelos primero y anote la diferencia. Un desfase de solo dos segundos entre tres sistemas puede invertir el orden de los hechos.
+Sincronícelos primero y anote la diferencia. Un desfase de solo 2 segundos entre 3 sistemas puede invertir el orden de los hechos.
 
 **Si se repite el mismo fallo, ¿necesita cada palé su registro?**
-Sí, aunque sea breve. Tres palés parados en un sensor comparten la causa, pero el número de repeticiones fija la prioridad del arreglo.
+Sí, aunque sea breve. 3 palés parados en un sensor comparten la causa, pero el número de repeticiones fija la prioridad del arreglo.
 
 **¿Cambia el orden en un almacén sin WCS?**
 Sí. Ponga en esa fila el software que guarda las tareas y las entregas. El orden de la búsqueda es el mismo: pedido, tarea, movimiento, entrega, stock.

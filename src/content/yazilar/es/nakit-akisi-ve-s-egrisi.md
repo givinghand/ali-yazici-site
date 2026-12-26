@@ -1,7 +1,7 @@
 ---
 title: "Cómo un mes de retraso en el cobro cambia la financiación"
 seo: "Flujo de caja y curva S en obra"
-description: "¿Cuánto crece el déficit de caja si el dinero llega un mes más tarde? Compare dos escenarios de cobro con el mismo gasto."
+description: "¿Cuánto crece el déficit de caja si el dinero llega un mes más tarde? Compare 2 escenarios de cobro con el mismo gasto."
 answer: "En el ejemplo el mayor déficit acumulado, al final del mes 6, es de 1.915.000 TL; si se cobra un mes después sube a 3.265.000 TL. Una tabla de flujo de caja separa gastos y cobros de cada mes, y el mes con mayor déficit acumulado muestra el capital circulante necesario. La curva del gasto acumulado se llama curva S."
 date: 2026-06-05
 updated: 2026-12-22
@@ -9,7 +9,7 @@ category: Planlama
 tags: [flujo de caja, curva S, financiación, programa de obra, certificación de obra]
 ---
 
-En el ejemplo el déficit al final del mes 6 es de 1.915.000 TL. Si los pagos llegan un mes más tarde, la misma obra necesita 3.265.000 TL. Los **1.350.000 TL** entre los dos escenarios deben estar en cualquier conversación sobre plazos de pago.
+En el ejemplo el déficit al final del mes 6 es de 1.915.000 TL. Si los pagos llegan un mes más tarde, la misma obra necesita 3.265.000 TL. Los **1.350.000 TL** entre los 2 escenarios deben estar en cualquier conversación sobre plazos de pago.
 
 Relacione cada actividad con su fecha de pago y compare las salidas de dinero con los cobros previstos. El resultado es la **tabla de flujo de caja**, y su gráfica acumulada, la **curva S**.
 
@@ -33,9 +33,9 @@ Al principio el gasto sube despacio por la preparación y la movilización; en m
 
 La distancia entre ingresos y costes acumulados muestra la **necesidad de financiación** de la obra. El mes en que es mayor sirve de base para el capital circulante o la línea de crédito. Los plazos de pago a subcontratistas y las condiciones de suministro influyen directamente.
 
-### ¿Un mes o dos?
+### ¿Un mes o 2?
 
-En la hoja «Vade» (plazo) de la plantilla el gasto total es de 9.350.000 TL. Los cobros se toman como el 90 % del gasto del mes anterior; si tiene los importes reales, póngalos en su columna. El gasto no cambia, solo el retraso del cobro pasa de un mes a dos. La tabla trabaja por meses, no por días naturales:
+En la hoja «Vade» (plazo) de la plantilla el gasto total es de 9.350.000 TL. Los cobros se toman como el 90 % del gasto del mes anterior; si tiene los importes reales, póngalos en su columna. El gasto no cambia, solo el retraso del cobro pasa de un mes a 2. La tabla trabaja por meses, no por días naturales:
 
 | Mes | Gasto acumulado | Déficit, cobro tras 1 mes | Déficit, cobro tras 2 meses |
 |---|---:|---:|---:|
@@ -48,7 +48,7 @@ En la hoja «Vade» (plazo) de la plantilla el gasto total es de 9.350.000 TL. L
 
 <div data-gorsel="segri"></div>
 
-El mayor déficit cae en el **mes 6** en ambos casos. Si se cobra a los dos meses, el dinero que hay que buscar sube de 1.915.000 TL a 3.265.000 TL: **1.350.000 TL**, un 70 % más de capital circulante para la misma obra. Antes de negociar plazos, calcule el coste financiero de esa suma e inclúyalo en la oferta en una línea aparte. En la misma hoja puede cambiar el retraso y la parte cobrada y ver su propia cifra.
+El mayor déficit cae en el **mes 6** en ambos casos. Si se cobra a los 2 meses, el dinero que hay que buscar sube de 1.915.000 TL a 3.265.000 TL: **1.350.000 TL**, un 70 % más de capital circulante para la misma obra. Antes de negociar plazos, calcule el coste financiero de esa suma e inclúyalo en la oferta en una línea aparte. En la misma hoja puede cambiar el retraso y la parte cobrada y ver su propia cifra.
 
 ## 5. Previsto y real
 
@@ -58,7 +58,7 @@ A medida que avanza la obra, los gastos y pagos reales se dibujan en la misma gr
 
 - Lleve el flujo de caja con el mismo desglose que el programa, no en un Excel aparte.
 - Con inflación alta, prepare la tabla con una hipótesis de índice y no con precios fijos.
-- Actualícela cada mes con gastos y cobros reales. Mantenga las [seis fechas de pago](/es/posts/approved-payment-to-cash) en una línea para no mezclar aprobación y cobro.
+- Actualícela cada mes con gastos y cobros reales. Mantenga las [6 fechas de pago](/es/posts/approved-payment-to-cash) en una línea para no mezclar aprobación y cobro.
 
 ## Lista de comprobación
 
@@ -78,7 +78,7 @@ Al principio el gasto sube despacio por la movilización y la preparación, se a
 Reste cada mes los cobros acumulados de los gastos acumulados. El mes con mayor diferencia muestra el máximo de capital circulante que necesita la obra.
 
 **¿Y si se separan la curva prevista y la real?**
-Busque primero la causa: ¿va tarde el trabajo o ha subido el coste? El [análisis del valor ganado](/es/posts/earned-value-analysis-evm) separa las dos cosas en una hoja.
+Busque primero la causa: ¿va tarde el trabajo o ha subido el coste? El [análisis del valor ganado](/es/posts/earned-value-analysis-evm) separa las 2 cosas en una hoja.
 
 **¿Cada cuánto se actualiza el flujo de caja?**
 Cada mes, junto con el programa y las certificaciones. En épocas de inflación alta también hay que renovar cada mes la previsión de revisión de precios.

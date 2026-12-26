@@ -1,8 +1,8 @@
 ---
-title: "Taşeron sözleşmesinde imzadan önce sekiz kontrol"
+title: "Taşeron sözleşmesinde imzadan önce 8 kontrol"
 seo: "Taşeron sözleşmesinde 8 kontrol"
-description: "Taşeron sözleşmesinde imzadan önce ölçü birimi, kapsam, fiyat değişimi ve bildirim süreleri için sekiz kontrol."
-answer: "İmzadan önce sekiz maddeye bakılır: kapsam ve sorumluluk sınırları, birim fiyat listesi, ölçüm kuralı, kesintiler ve teminat, ödeme vadesi, fiyat değişimi, iş programı ve bildirim süreleri, kalite. Her kalemin kapsamı, ölçü birimi ve dayanak belgesi yan yana yazılırsa uyuşmazlık yaratabilecek farklar imzadan önce görülür."
+description: "Taşeron sözleşmesinde imzadan önce ölçü birimi, kapsam, fiyat değişimi ve bildirim süreleri için 8 kontrol."
+answer: "İmzadan önce 8 maddeye bakılır: kapsam ve sorumluluk sınırları, birim fiyat listesi, ölçüm kuralı, kesintiler ve teminat, ödeme vadesi, fiyat değişimi, iş programı ve bildirim süreleri, kalite. Her kalemin kapsamı, ölçü birimi ve dayanak belgesi yan yana yazılırsa uyuşmazlık yaratabilecek farklar imzadan önce görülür."
 date: 2026-07-31
 updated: 2026-12-22
 category: Planlama
@@ -11,11 +11,11 @@ tags: [taşeron, sözleşme, teknik-ofis, hakediş, satın-alma]
 
 Ana sözleşmede m³, taşeron teklifinde m² üzerinden fiyatlanan bir iş düşünün. Kalınlık değişirse maliyeti kim üstlenecek? İmzadan önce her kalemin kapsamını, ölçü kuralını ve dayanak belgesini yan yana yazın.
 
-Aşağıdaki sekiz kontrol, uyuşmazlık yaratabilecek ölçü ve kapsam farklarını görünür kılar.
+Aşağıdaki 8 kontrol, uyuşmazlık yaratabilecek ölçü ve kapsam farklarını görünür kılar.
 
 | Kontrol | Örnek madde | Risk | İstenecek kayıt |
 |---|---|---|---|
-| 1. Kapsam | Kat içi malzeme dağıtımı taşerona aittir | Aynı iş iki kez ödenir ya da ortada kalır | Kapsam ve sorumluluk matrisi |
+| 1. Kapsam | Kat içi malzeme dağıtımı taşerona aittir | Aynı iş 2 kez ödenir ya da ortada kalır | Kapsam ve sorumluluk matrisi |
 | 2. Birim fiyat | Fiyata iskele ve temizlik dahildir | “Bu fiyatın içinde değildi” itirazı | Poz tanımlı fiyat listesi |
 | 3. Ölçüm | Boşluklar ana sözleşmedeki kurala göre düşülür | Taşerona ödenen miktar tahsil edilenden büyük çıkar | Ölçü kuralı eki |
 | 4a. Kesinti | Yemek ve enerji her ay sayaç ve puantajla kesilir | Belgesiz kesintiye itiraz | Sayaç ve puantaj tutanağı |
@@ -29,9 +29,9 @@ Kesinti o ayın gideridir ve geri dönmez. Teminat ise taşeronun parasıdır; k
 
 ## 1. Kapsam ve sınırlar
 
-Taşeronun yapacağı iş kadar, **yapmayacağı** iş de yazılmalı. İskele kimde, malzeme nakli ve kat dağıtımı kimde, atık ve temizlik kimde? İki taşeronun kesiştiği yerleri (örneğin kaba inşaat ile ince işler arası) iş kapsamı ve sorumluluk matrisinde ayrı satır olarak yazın.
+Taşeronun yapacağı iş kadar, **yapmayacağı** iş de yazılmalı. İskele kimde, malzeme nakli ve kat dağıtımı kimde, atık ve temizlik kimde? 2 taşeronun kesiştiği yerleri (örneğin kaba inşaat ile ince işler arası) iş kapsamı ve sorumluluk matrisinde ayrı satır olarak yazın.
 
-En çok tartışılan üç ortak kaynak için sözleşmenin ekine şu matris konabilir. Örnek, kalıp taşeronu ile ana yüklenici arasındaki sınırı gösterir:
+En çok tartışılan 3 ortak kaynak için sözleşmenin ekine şu matris konabilir. Örnek, kalıp taşeronu ile ana yüklenici arasındaki sınırı gösterir:
 
 | Kaynak | Ana yüklenici | Taşeron | Sınır nerede? |
 |---|---|---|---|
@@ -45,7 +45,7 @@ Son sütunu boş bırakmayın: "vinç ana yükleniciye ait" cümlesi, vinci kimi
 
 Her kalemin tanımı ana sözleşmedeki pozla uyumlu olmalı. Tanımda neyin dahil olduğu açık değilse, hakedişte "bu fiyatın içinde değildi" tartışması başlar. Listede bulunmayan işler için yeni fiyatın nasıl belirleneceği de yazılmalı; süreci [ek iş yazısında](/yazilar/ek-is-ve-yeni-birim-fiyat) anlattım.
 
-Birden fazla teklif varsa fiyatlardan önce kapsamı eşitleyin; [iki montaj teklifinin karşılaştırması](/yazilar/montaj-teklifi-karsilastirma) sıralamanın nasıl değiştiğini gösterir.
+Birden fazla teklif varsa fiyatlardan önce kapsamı eşitleyin; [2 montaj teklifinin karşılaştırması](/yazilar/montaj-teklifi-karsilastirma) sıralamanın nasıl değiştiğini gösterir.
 
 ## 3. Ölçüm kuralı
 
@@ -61,7 +61,7 @@ Taşeron ödeme vadesi, ana sözleşmedeki hakediş tahsilat vadesiyle birlikte 
 
 ## 6. Fiyat değişimi
 
-Uzun süreli işlerde fiyat değişimlerinin nasıl ele alınacağını taraflar önceden belirlemeli. Fiyat farkı ödenecekse endeksi, temel ayı ve formülü yazın; ödenmeyecekse bunu da açıkça belirtin. Formülün iki türü [fiyat farkı yazısında](/yazilar/fiyat-farki-nasil-hesaplanir) yan yana; imzadan önce aynı tutarı [araçta](/araclar/fiyat-farki) iki yöntemle hesaplayıp farkı görün.
+Uzun süreli işlerde fiyat değişimlerinin nasıl ele alınacağını taraflar önceden belirlemeli. Fiyat farkı ödenecekse endeksi, temel ayı ve formülü yazın; ödenmeyecekse bunu da açıkça belirtin. Formülün 2 türü [fiyat farkı yazısında](/yazilar/fiyat-farki-nasil-hesaplanir) yan yana; imzadan önce aynı tutarı [araçta](/araclar/fiyat-farki) 2 yöntemle hesaplayıp farkı görün.
 
 ## 7. İş programı ve gecikme
 
@@ -96,7 +96,7 @@ Taşeronun her dönem getireceği belgeleri ve kontrol eden kişiyi sözleşme e
 ## Sık sorulan sorular
 
 **Taşeron sözleşmesinde en sık eksik kalan madde nedir?**
-İki taşeronun kesiştiği işler. İskele, nakliye, temizlik ve rötuşu kimin yapacağı yazılmazsa iki teklifte de fiyatı bulunmayabilir.
+2 taşeronun kesiştiği işler. İskele, nakliye, temizlik ve rötuşu kimin yapacağı yazılmazsa 2 teklifte de fiyatı bulunmayabilir.
 
 **Ana sözleşme ile taşeron sözleşmesi neden uyumlu olmalı?**
 Ana yüklenici işverene karşı hangi kural ve sürelerle bağlıysa, taşerondan da aynısını isteyebilmelidir. Ölçüm kuralı ya da ödeme vadesi farklıysa aradaki risk ana yüklenicinin üstünde kalır.

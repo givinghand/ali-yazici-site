@@ -8,7 +8,7 @@ category: Maliyet
 tags: [AS/RS, shuttle, shuttle-racking, warehouse, racking]
 ---
 
-In a stacker crane warehouse one machine works in an aisle; if it is busy, the next pallet waits. A shuttle warehouse splits this work across the levels. Five vehicles can work at once on five levels. This time the limit is the lift.
+In a stacker crane warehouse one machine works in an aisle; if it is busy, the next pallet waits. A shuttle warehouse splits this work across the levels. 5 vehicles can work at once on 5 levels. This time the limit is the lift.
 
 ## How it works
 
@@ -19,14 +19,14 @@ In a stacker crane warehouse one machine works in an aisle; if it is busy, the n
 3. The **shuttle** leaves the carrier, runs into the lane under the pallet and sets it down in the free place.
 4. Retrieval runs in the opposite order.
 
-Some systems have no carrier; a four-way shuttle runs in both the aisle and the lane. In a preliminary estimate both count as vehicles on a level plus lifts.
+Some systems have no carrier; a 4-way shuttle runs in both the aisle and the lane. In a preliminary estimate both count as vehicles on a level plus lifts.
 
 ## Module dimensions
 
 <div data-gorsel="asrs-mekik-modul"></div>
 
 - **Lane depth:** the number of pallets one behind the other. It is the most important decision in this type and ranges from a few pallets to 20.
-- **Lane width:** one pallet plus the rail allowance on both sides. Three pallets do not share a bay as in stacker crane racking; every lane has its own rails.
+- **Lane width:** one pallet plus the rail allowance on both sides. 3 pallets do not share a bay as in stacker crane racking; every lane has its own rails.
 - **Level pitch:** pallet and load height plus the height of the shuttle and rail. For the same pallet it is therefore slightly larger.
 - **Aisle width:** depends on the width of the carrier and the pallet.
 

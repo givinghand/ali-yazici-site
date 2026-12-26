@@ -55,7 +55,7 @@ Al excavar aparece agua donde el proyecto no la muestra y hace falta una línea 
 | Gastos generales y beneficio | 25 % | 170,00 |
 | **Precio unitario** | | **850,00** |
 
-El importe es 120 × 850 = **102.000 TL**. A partir de aquí hay dos aprobaciones que no se deben confundir:
+El importe es 120 × 850 = **102.000 TL**. A partir de aquí hay 2 aprobaciones que no se deben confundir:
 
 - **Aprobación para empezar:** la orden escrita del cliente. Dice fecha, trazado y cantidad; no fija el precio.
 - **Aprobación del precio:** la aceptación escrita de 850 TL/m. Hasta que llegue, el importe no entra en una certificación aunque el trabajo esté hecho.

@@ -1,17 +1,17 @@
 ---
-title: "İki vardiyada da çalışan işçiyi nasıl sayarsınız?"
+title: "2 vardiyada da çalışan işçiyi nasıl sayarsınız?"
 seo: "Günlük şantiye raporu nasıl yazılır?"
-description: "İki vardiyaya katılan personeli bir kez sayın. Beklemeleri, günlük imalatı ve teslimatları örnek saha raporunda izleyin."
-answer: "Vardiya toplamlarından iki vardiyada da çalışanlar bir kez düşülür: gündüz 18, akşam 10 ve ortak 4 kişi varsa sahada 24 farklı kalıpçı vardır. Günlük rapor; hava durumu, ekip ve ekipman sayısı, bölge bölge imalat, gelen malzeme, talimat, kontrol, bekleme ve fotoğrafları aynı gün kaydeder. Tamamlanan iş ile kabul edilen iş ayrı yazılır."
+description: "2 vardiyaya katılan personeli bir kez sayın. Beklemeleri, günlük imalatı ve teslimatları örnek saha raporunda izleyin."
+answer: "Vardiya toplamlarından 2 vardiyada da çalışanlar bir kez düşülür: gündüz 18, akşam 10 ve ortak 4 kişi varsa sahada 24 farklı kalıpçı vardır. Günlük rapor; hava durumu, ekip ve ekipman sayısı, bölge bölge imalat, gelen malzeme, talimat, kontrol, bekleme ve fotoğrafları aynı gün kaydeder. Tamamlanan iş ile kabul edilen iş ayrı yazılır."
 date: 2026-08-10
 updated: 2026-12-22
 category: Saha notları
 tags: [şantiye-yönetimi, raporlama, doküman, hakediş, temel-bilgi]
 ---
 
-Gündüz 18, akşam 10 kalıpçı çalıştı. Dört kişi her iki vardiyada da çalıştı. Günlük raporda **24 ayrı kalıpçı** var. Çalışılan toplam saati bulmak içinse her birinin giriş ve çıkışına bakmak gerekir.
+Gündüz 18, akşam 10 kalıpçı çalıştı. 4 kişi her 2 vardiyada da çalıştı. Günlük raporda **24 ayrı kalıpçı** var. Çalışılan toplam saati bulmak içinse her birinin giriş ve çıkışına bakmak gerekir.
 
-Bugünkü vardiya, imalat ve bekleme kayıtları üç ay sonra bir hakediş ya da süre talebinde yeniden açılır: O gün sahada kaç kişi vardı, beton neden gecikti, revizyon paftası ne zaman geldi?
+Bugünkü vardiya, imalat ve bekleme kayıtları 3 ay sonra bir hakediş ya da süre talebinde yeniden açılır: O gün sahada kaç kişi vardı, beton neden gecikti, revizyon paftası ne zaman geldi?
 
 ## Günlük rapor neden önemli?
 
@@ -37,7 +37,7 @@ Bugünkü vardiya, imalat ve bekleme kayıtları üç ay sonra bir hakediş ya d
 | Bölüm | Örnek kayıt |
 |---|---|
 | Hava | 24 °C, 10:15–11:45 yağmur |
-| Ekip | Kalıp: gündüz 18, akşam 10 (4 kişi iki vardiyada) · Demir: 12 · Beton: 6 · Elektrik: 4 · Mekanik: 5 · Sahadaki farklı çalışan sayısı 51 |
+| Ekip | Kalıp: gündüz 18, akşam 10 (4 kişi 2 vardiyada) · Demir: 12 · Beton: 6 · Elektrik: 4 · Mekanik: 5 · Sahadaki farklı çalışan sayısı 51 |
 | Ekipman | Kule vinç 1 · 1 beton pompası sahada 4 saat 30 dakika kaldı (12.30–17.00); fiilî pompalama 3 saat 10 dakika |
 | Yapılan iş | B blok 4. kat döşeme betonu 46 m³; A Blok, 2. kat kolon donatısı tamamlandı, kontrolü bekliyor |
 | Malzeme | C30/37 hazır beton 46 m³ (irsaliye no. …); Ø16 donatı 12 ton |
@@ -52,11 +52,11 @@ Yağış gecikmesi raporda tek satırda okunur:
 |---|---|---|---|
 | 10:15–11:45 (1,50 saat) | Yağış | B blok 4. kat dökümü 12:30’a kaydı, beton ekibi 6 kişi bekledi | F-0412, döküm kontrol formu |
 
-51 kişi şöyle bulunur: kalıpta 18 + 10 − 4 = 24, diğer ekiplerde 12 + 6 + 4 + 5 = 27. Bu ekipler arasında iki listede birden adı geçen kimse yoktur; varsa o da bir kez düşülür.
+51 kişi şöyle bulunur: kalıpta 18 + 10 − 4 = 24, diğer ekiplerde 12 + 6 + 4 + 5 = 27. Bu ekipler arasında 2 listede birden adı geçen kimse yoktur; varsa o da bir kez düşülür.
 
-Bekleme saatini kişi sayısıyla çarpın: yağış 6 × 1,50 = 9,0, vinç 18 × 0,75 = 13,5 kişi-saat. O gün toplam **22,5 kişi-saat** bekleme var. Kayda "yağmur nedeniyle iş aksadı" yerine saati, ekibi ve kişi sayısını yazın. Ekibin bir bölümü başka işe geçerse hesap değişir: [vinç iki saat bekledi, peki ekip?](/yazilar/vinc-beklemesi-ve-ekip)
+Bekleme saatini kişi sayısıyla çarpın: yağış 6 × 1,50 = 9,0, vinç 18 × 0,75 = 13,5 kişi-saat. O gün toplam **22,5 kişi-saat** bekleme var. Kayda "yağmur nedeniyle iş aksadı" yerine saati, ekibi ve kişi sayısını yazın. Ekibin bir bölümü başka işe geçerse hesap değişir: [vinç 2 saat bekledi, peki ekip?](/yazilar/vinc-beklemesi-ve-ekip)
 
-"Tamamlandı" ile "kabul edildi" iki ayrı aşamadır. İmalat bittiyse ama kontrolü yapılmadıysa satıra "kontrolü bekliyor" ekleyin.
+"Tamamlandı" ile "kabul edildi" 2 ayrı aşamadır. İmalat bittiyse ama kontrolü yapılmadıysa satıra "kontrolü bekliyor" ekleyin.
 
 ## Bir gecikmenin izi
 
@@ -68,7 +68,7 @@ Bekleme saatini kişi sayısıyla çarpın: yağış 6 × 1,50 = 9,0, vinç 18 �
 | 14 Ağustos | Haftalık program | B blok 4. kat dökümünün bolluğu: 0 gün, etki yarım gün |
 | 31 Ağustos | Aylık talep dosyası | Aynı nedenli günlerin toplamı ve kritik yola etkisi |
 
-Beş belgede de saat, bölge ve fotoğraf numarası aynı olmalıdır; farklıysa önce o düzeltilir. Bildirim süresi sözleşmeden sözleşmeye değişir; ilk hafta öğrenilip şablonun üstüne yazılmalıdır.
+5 belgede de saat, bölge ve fotoğraf numarası aynı olmalıdır; farklıysa önce o düzeltilir. Bildirim süresi sözleşmeden sözleşmeye değişir; ilk hafta öğrenilip şablonun üstüne yazılmalıdır.
 
 ## Sık yapılan hatalar
 

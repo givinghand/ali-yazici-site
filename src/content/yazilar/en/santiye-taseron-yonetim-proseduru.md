@@ -53,16 +53,16 @@ The same arrangement protects the subcontractor: it is clear from the start whic
 | NCR | Non-Conformance Report: a written, photographed record of a breach. |
 | Scope matrix | A table showing who is responsible for each side task on site (cleaning, water, waste, scaffolding, power). |
 
-## 3. Three cases from site
+## 3. Cases from site
 
-The three cases below are where this procedure comes from. In all three, there was **no written procedure** to follow when the problem came up.
+The 3 cases below are where this procedure comes from. In all 3, there was **no written procedure** to follow when the problem came up.
 
 ![Site cases, root causes and the matching controls](/yazilar/taseron/vakalar-en.svg)
 
 | Case | What should have happened? |
 |---|---|
 | A sub-subcontractor's workers went unpaid for months and one of them staged a dangerous protest. | The sub-subcontractor should not have entered site without written approval. Payroll, bank slips and social security returns should have been checked monthly; unpaid wages should have been spotted in the first month, and paid to the workers under the procedure in the contract and the law (Section 7). |
-| Ten days before completion the subcontractor said "this price doesn't work for me", pulled its workers and asked for more money. | Bond and accumulated retention should have been held, a clause on work continuing during disputes should have existed, the price complaint should have been recorded early in the weekly review, and a back-up crew should have been ready (Sections 8 and 10-B). |
+| 10 days before completion the subcontractor said "this price doesn't work for me", pulled its workers and asked for more money. | Bond and accumulated retention should have been held, a clause on work continuing during disputes should have existed, the price complaint should have been recorded early in the weekly review, and a back-up crew should have been ready (Sections 8 and 10-B). |
 | The core driller did not clean up the water from its own work and slowed down, citing the water. | The scope matrix should have assigned "collection of water, slurry and waste from own activity" clearly to the subcontractor; after notice and a deadline the work should have been given to a third party and the cost deducted (Sections 6 and 10-A). |
 
 ## 4. Selection
@@ -110,7 +110,7 @@ The contract also carries a scope matrix (Section 6). For trades that produce by
 
 ### 5.2 Wage security and right of direct payment
 
-Under the Turkish Labour Code (art. 2/6) the principal employer is jointly liable with the subcontractor for the subcontractor's workers in that workplace; a similar joint liability for social security premiums is set by Law 5510, art. 12. This statutory duty is separate from the commercial approval between two contractors and continues during a payment dispute. Write the documents and the payment procedure in a clause of their own.
+Under the Turkish Labour Code (art. 2/6) the principal employer is jointly liable with the subcontractor for the subcontractor's workers in that workplace; a similar joint liability for social security premiums is set by Law 5510, art. 12. This statutory duty is separate from the commercial approval between 2 contractors and continues during a payment dispute. Write the documents and the payment procedure in a clause of their own.
 
 > **Sample clause:** With every payment application the subcontractor submits, for all workers employed on site (including approved sub-subcontractors' workers), the previous month's payrolls, bank slips showing wages paid into workers' accounts, timesheets and social security returns and payment receipts. No progress payment is made until the documents are complete. If wages are found to be unpaid, the subcontractor irrevocably consents in advance to the Company deducting the unpaid net wages from its payment and/or bond and paying them directly into the workers' bank accounts; such payments are deemed made to the subcontractor.
 
@@ -219,7 +219,7 @@ Check workers' wage and social security records in every monthly payment review,
 
 ## 8. Early warning
 
-The indicators below are scored in the weekly review; a subcontractor with two or more red indicators gets a meeting at project manager level.
+The indicators below are scored in the weekly review; a subcontractor with 2 or more red indicators gets a meeting at project manager level.
 
 | Indicator | Green | Amber | Red |
 |---|---|---|---|
@@ -232,7 +232,7 @@ The indicators below are scored in the weekly review; a subcontractor with two o
 | Foreman / representative | Stable | Changed | Phone not answered, representative not on site |
 | Open NCRs | Few, closing | Building up | Not closing, turning into notices |
 
-On red indicators, plan B starts: get an updated quote and availability from the back-up subcontractor pool for that package. On critical packages, working with two subcontractors where possible reduces dependence on a single source.
+On red indicators, plan B starts: get an updated quote and availability from the back-up subcontractor pool for that package. On critical packages, working with 2 subcontractors where possible reduces dependence on a single source.
 
 ## 9. Notice steps
 
@@ -249,7 +249,7 @@ The sequence for late work or scope not delivered is given to the subcontractor 
 | 5. Step-in | Workflow or HSE affected | All or part of the work given to a third party; cost + overhead deducted, record drawn up | Project manager |
 | 6. Termination | Any ground for termination | Termination notice, record of work status, bond called, recovery | General manager + legal |
 
-Four common rules:
+4 common rules:
 
 - **Findings are recorded:** date, time, photo and signature.
 - **Deadlines are written and followed up:** when time runs out, the decision goes on file the same day.
@@ -282,7 +282,7 @@ If there is a gap on the Company's side, such as general site drainage, fix it f
 5. If payment is unavoidable because of the critical path, pay **under protest** (reserving the right to object and reclaim) and document it in writing; consult legal before signing any new price protocol.
 6. Offset the extra step-in cost and delay damages against the bond and retention; record the subcontractor in the vendor evaluation list.
 
-> **Assessing a price claim:** record the basis of the claim and follow the dispute procedure. If there is a scope change or waiting caused by the Company, assess and pay it through the variation form. Keep the claim, the site finding and the decision on three separate lines.
+> **Assessing a price claim:** record the basis of the claim and follow the dispute procedure. If there is a scope change or waiting caused by the Company, assess and pay it through the variation form. Keep the claim, the site finding and the decision on 3 separate lines.
 
 ### 10-C. Unpaid wages and worker protest
 

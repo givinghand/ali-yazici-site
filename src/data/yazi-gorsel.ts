@@ -6,13 +6,13 @@ import { ASRS_SVG } from './asrs-tip';
 
 export const YAZI_GORSEL: Record<string, Gorsel> = {
   koridor: {
-    baslik: ['İki yerleşimin toplam bütçesi', 'Total budget of the two layouts'],
+    baslik: ['2 yerleşimin toplam bütçesi', 'Total budget of the 2 layouts'],
     cubuk: [{ son: 19536744, sat: [
       { ad: ['6 koridor, 6 makine', '6 aisles, 6 cranes'], p: [{ v: 16799502 }], txt: ['16.799.502 €', '€16,799,502'] },
       { ad: ['8 koridor, 8 makine', '8 aisles, 8 cranes'], p: [{ v: 16799502 }, { v: 1503248, t: 'c' }], txt: ['18.302.750 €', '€18,302,750'] }] }],
-    fark: ['İki koridor ve iki makine: +1.503.248 € (%8,9)', 'Two aisles and two cranes: +€1,503,248 (8.9%)'] },
+    fark: ['2 koridor ve 2 makine: +1.503.248 € (%8,9)', '2 aisles and 2 cranes: +€1,503,248 (8.9%)'] },
   palet: {
-    baslik: ['Dört ana adım', 'Four main steps'],
+    baslik: ['4 ana adım', '4 main steps'],
     adim: [
       { ad: ['Giriş', 'Entry'], txt: ['Barkod okunur, ölçü ve ağırlık denetlenir (1–3)', 'Barcode read, size and weight checked (1–3)'] },
       { ad: ['Taşıma', 'Transport'], txt: ['İstif makinesi adrese gider (4)', 'The crane travels to the address (4)'] },
@@ -31,7 +31,7 @@ export const YAZI_GORSEL: Record<string, Gorsel> = {
       { ad: ['Somun', 'Nuts'], p: [{ v: 80 }], txt: ['80 modül', '80 modules'] }] }],
     fark: ['Tamamlanabilecek modül: 36', 'Modules that can be completed: 36'] },
   senaryo: {
-    baslik: ['Beş senaryoda geri ödeme süresi, aynı ölçekte', 'Payback in the five scenarios, on one scale'],
+    baslik: ['5 senaryoda geri ödeme süresi, aynı ölçekte', 'Payback in the 5 scenarios, on one scale'],
     cubuk: [{ son: 32.2, sat: [
       { ad: ['Temel', 'Base case'], p: [{ v: 5.2 }], txt: ['5,2 yıl', '5.2 years'] },
       { ad: ['Hareket yarıya iner', 'Half the movements'], p: [{ v: 7.3 }], txt: ['7,3 yıl', '7.3 years'] },
@@ -93,7 +93,7 @@ export const YAZI_SVG: Record<string, (t: T, lang: Lang) => string> = {
   kapsam: (t, lang) => {
     const li = (a: [S, boolean][]) => `<ul>${a.map(([s, v]) => `<li class="${v ? 'v' : 'y'}"><b>${v ? t(['Dahil', 'In']) : t(['Hariç', 'Out'])}</b> ${t(s)}</li>`).join('')}</ul>`;
     const k: S[] = [['Beton, donatı, kalıp', 'Concrete, rebar, formwork'], ['Duvar, sıva, ince işler', 'Walls, plaster, finishes'], ['Elektrik ve mekanik', 'Electrical and mechanical'], ['Çatı ve cephe', 'Roof and façade'], ['Arsa, proje, ruhsat', 'Land, design, permits']];
-    return `<figure class="gr"><p class="gr-h">${t(['Aynı bina, iki kapsam: 1.500 m²', 'One building, two scopes: 1,500 m²'])}</p><div class="gr-iki"><div><h4>${t(['Kaba yapı hesabı', 'Frame estimate'])}</h4><p class="bd">${t(['9.964.411 TL', 'TRY 9,964,411'])}</p>${li(k.map((s, i) => [s, i === 0]))}<a class="btn" href="${href('/araclar/kaba-yapi-maliyet', lang)}/#?a=1500&amp;k=5&amp;fiyat=2026-11">${t(['Kaba yapı aracını aç', 'Open the frame tool'])}</a></div><div><h4>${t(['Yapı yaklaşık maliyeti', 'Official building cost'])}</h4><p class="bd">${t(['31.575.000 TL', 'TRY 31,575,000'])}</p>${li(k.map((s, i) => [s, i < 4]))}<a class="btn" href="${href('/araclar/yapi-yaklasik-maliyet', lang)}/#?g=III.B&amp;a=1500">${t(['Yapı maliyeti aracını aç', 'Open the building cost tool'])}</a></div></div><p class="gr-n">${t(['Tutarlar KDV hariçtir.', 'Amounts exclude VAT.'])}</p></figure>`;
+    return `<figure class="gr"><p class="gr-h">${t(['Aynı bina, 2 kapsam: 1.500 m²', 'One building, 2 scopes: 1,500 m²'])}</p><div class="gr-iki"><div><h4>${t(['Kaba yapı hesabı', 'Frame estimate'])}</h4><p class="bd">${t(['9.964.411 TL', 'TRY 9,964,411'])}</p>${li(k.map((s, i) => [s, i === 0]))}<a class="btn" href="${href('/araclar/kaba-yapi-maliyet', lang)}/#?a=1500&amp;k=5&amp;fiyat=2026-11">${t(['Kaba yapı aracını aç', 'Open the frame tool'])}</a></div><div><h4>${t(['Yapı yaklaşık maliyeti', 'Official building cost'])}</h4><p class="bd">${t(['31.575.000 TL', 'TRY 31,575,000'])}</p>${li(k.map((s, i) => [s, i < 4]))}<a class="btn" href="${href('/araclar/yapi-yaklasik-maliyet', lang)}/#?g=III.B&amp;a=1500">${t(['Yapı maliyeti aracını aç', 'Open the building cost tool'])}</a></div></div><p class="gr-n">${t(['Tutarlar KDV hariçtir.', 'Amounts exclude VAT.'])}</p></figure>`;
   },
   // İlk hafta paketi: tek kontrol listesi
   paket: (t) => {
@@ -101,7 +101,7 @@ export const YAZI_SVG: Record<string, (t: T, lang: Lang) => string> = {
       [['Bir katın duvarlarını ölç, kapı boşluklarını düş', 'Measure the walls of one floor, deduct door openings'], ['Metraj', 'Take-off'], ['Metraj cetveli', 'Take-off sheet'], 'metraj-cetveli-sablonu'],
       [['Paftalar arasında uyuşmayan bir ölçüyü sor', 'Ask about a dimension that differs between drawings'], ['Doküman kontrolü', 'Document control'], ['RFI ve doküman listesi', 'RFI and document register'], 'rfi-ve-dokuman-kayit-listesi'],
       [['Duvarın birim fiyatını girdilerinden kur', "Build the wall's unit rate from its inputs"], ['Keşif ve maliyet', 'Estimating'], ['Birim fiyat analizi', 'Unit rate analysis'], 'birim-fiyat-analizi-sablonu'],
-      [['Sahada ölç, ataşmanla karşılaştır', 'Measure on site, compare with the measurement sheet'], ['Metraj ve hakediş', 'Take-off and payment'], ['Metraj cetveli, ikinci ölçüm sütunu', 'Take-off sheet, second-measurement column'], 'metraj-cetveli-sablonu'],
+      [['Sahada ölç, ataşmanla karşılaştır', 'Measure on site, compare with the measurement sheet'], ['Metraj ve hakediş', 'Take-off and payment'], ['Metraj cetveli, 2. ölçüm sütunu', 'Take-off sheet, second-measurement column'], 'metraj-cetveli-sablonu'],
       [['Kümülatif hakedişi doldur, neti açıkla', 'Fill in the cumulative payment, explain the net amount'], ['Hakediş', 'Payment'], ['Hakediş icmali', 'Payment summary'], 'hakedis-icmal-sablonu']];
     return `<div data-kl-bar></div><ul class="kl">${d.map(([is, gorev, dosya, f], i) => `<li><label><input type="checkbox"><span><b>${t(['%. gün', 'Day %']).replace('%', String(i + 1))}</b> ${t(is)}<small>${t(['Görev', 'Job'])}: ${t(gorev)}</small></span></label><a href="/sablonlar/${f}.xlsx">${t(dosya)} (.xlsx)</a></li>`).join('')}</ul>`;
   },

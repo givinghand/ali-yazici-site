@@ -32,7 +32,7 @@ Cada decisión y cada pago debe apoyarse en una cláusula; están en la [secció
 
 **Responsabilidades y registros se escriben antes de empezar.**
 
-Si el contrato y sus anexos ya dicen qué pasa con un retraso, una disputa de alcance, un paro o salarios impagados, las dos partes siguen el mismo procedimiento.
+Si el contrato y sus anexos ya dicen qué pasa con un retraso, una disputa de alcance, un paro o salarios impagados, las 2 partes siguen el mismo procedimiento.
 
 Cuanto más avanza la obra, más difícil es acabar el resto con otra cuadrilla. Por eso aval, retención, lista de documentos y terminación por un tercero se acuerdan antes de firmar, con porcentajes según el coste del trabajo restante.
 
@@ -53,16 +53,16 @@ El mismo orden protege al subcontratista: desde el principio se sabe qué docume
 | NCR | Non-Conformance Report: acta escrita y con foto de un incumplimiento. |
 | Matriz de alcance | Tabla que dice quién hace cada tarea auxiliar en obra (limpieza, agua, residuos, andamio, electricidad). |
 
-## 3. Tres casos de obra
+## 3. Casos de obra
 
-De los tres casos siguientes nació este procedimiento. En los tres **no había un procedimiento escrito** cuando apareció el problema.
+De los 3 casos siguientes nació este procedimiento. En los 3 **no había un procedimiento escrito** cuando apareció el problema.
 
 ![Casos de obra, causas y controles que les corresponden](/yazilar/taseron/vakalar-es.svg)
 
 | Caso | ¿Qué debió pasar? |
 |---|---|
 | Los trabajadores de un subcontratista de segundo nivel pasaron meses sin cobrar y uno de ellos protestó en un lugar peligroso. | No debió entrar sin aprobación escrita. Nóminas, transferencias y seguridad social debieron revisarse cada mes; el impago se habría visto el primer mes y se habría pagado a los trabajadores según el contrato y la ley (sección 7). |
-| Diez días antes de acabar, el subcontratista dijo «este precio no me sale», retiró a su gente y pidió más dinero. | Debía haber aval y retención acumulada, y una cláusula para seguir trabajando durante la disputa; la queja de precio debió anotarse pronto en la revisión semanal y tener lista una cuadrilla de reserva (secciones 8 y 10-B). |
+| 10 días antes de acabar, el subcontratista dijo «este precio no me sale», retiró a su gente y pidió más dinero. | Debía haber aval y retención acumulada, y una cláusula para seguir trabajando durante la disputa; la queja de precio debió anotarse pronto en la revisión semanal y tener lista una cuadrilla de reserva (secciones 8 y 10-B). |
 | El perforador no recogió el agua de su propio trabajo y fue más lento alegando el agua. | La matriz debió asignar claramente al subcontratista «recoger agua, lodo y residuos de su propia actividad»; tras aviso y plazo, un tercero lo habría hecho con descuento del coste (secciones 6 y 10-A). |
 
 ## 4. Selección
@@ -110,7 +110,7 @@ El contrato lleva también una matriz (sección 6). En oficios que generan resid
 
 ### 5.2 Garantía salarial y pago directo
 
-Según la Ley laboral turca (art. 2/6) el empleador principal responde solidariamente con el subcontratista por sus trabajadores en ese lugar; una responsabilidad parecida por cuotas sociales la fija la Ley 5510, art. 12. Esta obligación legal es distinta de la aprobación comercial entre dos empresas y sigue durante una disputa de pago. Ponga documentos y procedimiento de pago en una cláusula propia.
+Según la Ley laboral turca (art. 2/6) el empleador principal responde solidariamente con el subcontratista por sus trabajadores en ese lugar; una responsabilidad parecida por cuotas sociales la fija la Ley 5510, art. 12. Esta obligación legal es distinta de la aprobación comercial entre 2 empresas y sigue durante una disputa de pago. Ponga documentos y procedimiento de pago en una cláusula propia.
 
 > **Cláusula de ejemplo:** Con cada solicitud de pago el Subcontratista entrega, de todos los trabajadores en obra (incluidos los del segundo nivel aprobado), las nóminas del mes anterior, las transferencias a sus cuentas, los partes de horas y las declaraciones y recibos de seguridad social. No se paga la certificación hasta completar los documentos. Si hay salarios impagados, el Subcontratista consiente de antemano y de forma irrevocable que la Empresa descuente los netos debidos de su pago y/o aval y los ingrese directamente en las cuentas de los trabajadores; esos pagos se consideran hechos al Subcontratista.
 
@@ -152,7 +152,7 @@ Según el Código de Obligaciones turco (art. 473/2), si está claro que la obra
 
 ### 5.8 Procedimiento de adicionales
 
-Un formulario escrito protege a las dos partes. La regla: **sin formulario escrito no se encarga ni se paga ningún adicional.** Lleva descripción, cantidad, precio unitario (del cuadro de precios o de un nuevo análisis) y efecto en el plazo, y lo firman ambos. Cómo se fijan precios nuevos está en [trabajos adicionales y precios nuevos](/es/posts/variations-and-new-unit-rates).
+Un formulario escrito protege a las 2 partes. La regla: **sin formulario escrito no se encarga ni se paga ningún adicional.** Lleva descripción, cantidad, precio unitario (del cuadro de precios o de un nuevo análisis) y efecto en el plazo, y lo firman ambos. Cómo se fijan precios nuevos está en [trabajos adicionales y precios nuevos](/es/posts/variations-and-new-unit-rates).
 
 ### 5.9 Trabajo durante una disputa
 
@@ -219,7 +219,7 @@ Revise salarios y seguridad social en cada revisión mensual y un impago se ver�
 
 ## 8. Alerta temprana
 
-Las señales se puntúan en la revisión semanal; con dos o más en rojo hay reunión a nivel de dirección de proyecto.
+Las señales se puntúan en la revisión semanal; con 2 o más en rojo hay reunión a nivel de dirección de proyecto.
 
 | Señal | Verde | Ámbar | Rojo |
 |---|---|---|---|
@@ -232,7 +232,7 @@ Las señales se puntúan en la revisión semanal; con dos o más en rojo hay reu
 | Encargado / representante | Estable | Cambió | No contesta, no está en obra |
 | NCR abiertas | Pocas, se cierran | Se acumulan | No se cierran, pasan a notificaciones |
 
-En rojo empieza el plan B: oferta y disponibilidad al día de los subcontratistas de reserva de ese paquete. En paquetes críticos, trabajar con dos subcontratistas si se puede reduce la dependencia.
+En rojo empieza el plan B: oferta y disponibilidad al día de los subcontratistas de reserva de ese paquete. En paquetes críticos, trabajar con 2 subcontratistas si se puede reduce la dependencia.
 
 ## 9. Escalones de aviso
 
@@ -249,7 +249,7 @@ La secuencia ante retraso o alcance no hecho se entrega por escrito en la reuni�
 | 5. Ejecución sustitutoria | Afecta al flujo de trabajo o al HSE | Todo o parte a un tercero; coste + gastos generales descontados, acta | Director de proyecto |
 | 6. Resolución | Cualquier causa de resolución | Aviso de resolución, acta del estado, ejecución del aval, repetición | Dirección general + legal |
 
-Cuatro reglas comunes:
+4 reglas comunes:
 
 - **Lo comprobado se anota:** fecha, hora, foto y firma.
 - **Los plazos se escriben y se siguen:** al vencer, la decisión entra en el expediente el mismo día.
@@ -282,7 +282,7 @@ Si falta algo de la Empresa, como el drenaje general, arréglelo primero; si no,
 5. Si el camino crítico obliga a pagar, pagar **con reserva** (derecho a objetar y reclamar) y documentarlo; consultar a legal antes de firmar un nuevo protocolo de precios.
 6. Compensar el sobrecoste y los daños por retraso con aval y retención; anotar al subcontratista en la evaluación de proveedores.
 
-> **Valorar una reclamación de precio:** anote su base y siga el procedimiento de disputas. Si hubo cambio de alcance o espera causada por la Empresa, valórelo y páguelo con el formulario de adicionales. Lleve reclamación, comprobación y decisión en tres líneas separadas.
+> **Valorar una reclamación de precio:** anote su base y siga el procedimiento de disputas. Si hubo cambio de alcance o espera causada por la Empresa, valórelo y páguelo con el formulario de adicionales. Lleve reclamación, comprobación y decisión en 3 líneas separadas.
 
 ### 10-C. Salarios impagados y protesta
 

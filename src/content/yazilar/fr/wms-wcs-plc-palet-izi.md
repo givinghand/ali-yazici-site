@@ -8,11 +8,11 @@ category: Kalite
 tags: [AS/RS, WMS, WCS, automate, transstockeur, entrepôt automatisé, mise en service]
 ---
 
-La commande est ouverte dans le WMS, le convoyeur est vide et le transstockeur est prêt. Quel enregistrement manque, d’après ces trois faits ?
+La commande est ouverte dans le WMS, le convoyeur est vide et le transstockeur est prêt. Quel enregistrement manque, d’après ces 3 faits ?
 
 Ensemble, ils ne prouvent pas que la palette a quitté le rayonnage. Ils montrent seulement que la commande n’est pas close. Limitez la recherche à un numéro de palette et lisez ses enregistrements dans l’ordre. La palette, les heures et l’architecture ci-dessous sont un exemple.
 
-## Trois systèmes, trois rôles
+## 3 systèmes, 3 rôles
 
 ![Parcours de l’enregistrement d’une palette entre WMS, WCS et automate](/yazilar/saha/palet-izi-fr.svg)
 
@@ -77,10 +77,10 @@ Si vous découvrez les éléments du système, commencez par [Qu’est-ce qu’u
 ## Questions fréquentes
 
 **Et si les horloges des systèmes ne concordent pas ?**
-Synchronisez-les d’abord et notez l’écart. Deux secondes de décalage entre trois systèmes suffisent à inverser l’ordre des événements.
+Synchronisez-les d’abord et notez l’écart. 2 secondes de décalage entre 3 systèmes suffisent à inverser l’ordre des événements.
 
 **Si le même défaut se répète, faut-il un relevé par palette ?**
-Oui, même court. Trois palettes arrêtées au même capteur ont la même cause, mais le nombre de répétitions fixe la priorité de la réparation.
+Oui, même court. 3 palettes arrêtées au même capteur ont la même cause, mais le nombre de répétitions fixe la priorité de la réparation.
 
 **L’ordre change-t-il dans un entrepôt sans WCS ?**
 Oui. Mettez sur cette ligne le logiciel qui tient les tâches et les transferts. L’ordre de la recherche reste le même : commande, tâche, mouvement, transfert, stock.

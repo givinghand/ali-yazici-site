@@ -1,6 +1,6 @@
 ---
 title: "Why is an approved payment not in the bank yet?"
-seo: "From Approved Payment to Cash: Six Dates to Track"
+seo: "From Approved Payment to Cash: 6 Dates to Track"
 description: "Track measurement, application, approval, invoice, due date and receipt on one line. Includes an example with part payment and advance recovery."
 answer: "Approval shows that the client accepts the amount, not that the money has arrived. If May work is approved in June and paid in July, it appears under May in the production report, June in the receivables list and July in the cash table. With advance recovery and retention, the amount payable is also lower than the value approved."
 date: 2026-12-22
@@ -10,9 +10,9 @@ tags: [progress-payment, receipts, cash-flow, advance-payment, retention, receiv
 
 May’s work was approved in June. If the money comes in July, which month should each report show?
 
-All three months are right, because three reports describe three different events. The confusion starts when all of them are called “the May payment”. The contracts, dates and amounts below are illustrative, and the amounts exclude VAT.
+All 3 months are right, because 3 reports describe 3 different events. The confusion starts when all of them are called “the May payment”. The contracts, dates and amounts below are illustrative, and the amounts exclude VAT.
 
-## Six dates on one line
+## 6 dates on one line
 
 Contract A has no advance payment and no deductions. Progress payment no. 5 moves like this:
 
@@ -32,7 +32,7 @@ It took 47 days from measurement to money: 12 days for measurement, application 
 | Cash flow, actual | July | The money arrived in July |
 | Cash flow, forecast | July | It falls due in July |
 
-Do not add the same TRY 1,000,000 across the three reports. Moving from one report to another changes the event you are tracking, not the amount.
+Do not add the same TRY 1,000,000 across the 3 reports. Moving from one report to another changes the event you are tracking, not the amount.
 
 ## Part payment and advance
 
@@ -53,7 +53,7 @@ The TRY 300,000 still outstanding is not the same as money that will never come:
 - **TRY 60,000 of retention** is owed to you, but depends on the acceptance conditions. Track it on its own line.
 - **TRY 300,000 of balance** is an overdue receivable. This is the amount to chase.
 
-Add the three up as “TRY 600,000 unpaid” and you will send the client an incorrect letter.
+Add the 3 up as “TRY 600,000 unpaid” and you will send the client an incorrect letter.
 
 ## Monthly cash table
 
@@ -81,7 +81,7 @@ This table is for commercial tracking: who will pay how much, and when? The timi
 
 ## Monthly check
 
-- Are all six dates filled in for every payment? The first blank date shows where it is waiting.
+- Are all 6 dates filled in for every payment? The first blank date shows where it is waiting.
 - Which payment does the overdue amount belong to?
 - If a part payment arrived, which payment was it set against, and does the other side record it the same way?
 - Does the advance recovered so far exceed the advance received?
@@ -93,7 +93,7 @@ This table is for commercial tracking: who will pay how much, and when? The timi
 In a progress report, yes; in a cash report, no. Accounting and tax records follow their own rules, so ask your accountant.
 
 **The client made a part payment without saying what it was for. What now?**
-Ask in writing the same day and record the answer. If you set it against the oldest payment on assumption, the two sides’ balances drift apart.
+Ask in writing the same day and record the answer. If you set it against the oldest payment on assumption, the 2 sides’ balances drift apart.
 
 **When does the payment term start?**
 From the event named in the contract: approval, invoice date or delivery of the invoice. The example counts 30 days from the invoice date.

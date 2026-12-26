@@ -17,13 +17,13 @@ Once construction is complete, the site team verifies repairs while the commerci
 
 Weeks before the work is complete, a **pre-inspection** should be made: work that is missing, defective or lacking documents according to the design and specification is listed. The contractor should produce this list before the acceptance committee does.
 
-If equipment was tested at the factory, decide before acceptance which items need testing again on site; the [FAT and SAT example](/en/posts/fat-sat-retest-decision) gives four questions for that.
+If equipment was tested at the factory, decide before acceptance which items need testing again on site; the [FAT and SAT example](/en/posts/fat-sat-retest-decision) gives 4 questions for that.
 
 ## 2. The snag list
 
 Defects found during acceptance are entered in a list with the person responsible and a closing date. The list should include photographs and locations; each closed item should be documented the same way. This routine is the end-of-project version of the [stage approval](/en/posts/new-zealand-vs-turkey-construction-site-culture) logic in the quality process.
 
-Two sample records, one closed and one awaiting sign-off:
+2 sample records, one closed and one awaiting sign-off:
 
 | Field | EK-001 | EK-002 |
 |---|---|---|

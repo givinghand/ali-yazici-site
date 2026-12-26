@@ -8,7 +8,7 @@ category: Maliyet
 tags: [AS/RS, navette, rayonnage à navettes, entrepôt, rayonnage]
 ---
 
-Dans un entrepôt à transstockeurs, une seule machine travaille par allée ; si elle est occupée, la palette suivante attend. L’entrepôt à navettes répartit ce travail entre les niveaux. Cinq véhicules peuvent rouler en même temps sur cinq niveaux. C’est alors l’élévateur qui fixe la limite.
+Dans un entrepôt à transstockeurs, une seule machine travaille par allée ; si elle est occupée, la palette suivante attend. L’entrepôt à navettes répartit ce travail entre les niveaux. 5 véhicules peuvent rouler en même temps sur 5 niveaux. C’est alors l’élévateur qui fixe la limite.
 
 ## Comment ça marche ?
 
@@ -19,14 +19,14 @@ Dans un entrepôt à transstockeurs, une seule machine travaille par allée ; si
 3. La **navette** quitte le chariot, entre dans le canal sous la palette et la dépose à la place libre.
 4. La sortie suit l’ordre inverse.
 
-Certains systèmes n’ont pas de chariot porteur ; une navette quatre directions circule dans l’allée et dans le canal. En avant-projet, on compte dans les deux cas des véhicules par niveau et des élévateurs.
+Certains systèmes n’ont pas de chariot porteur ; une navette 4 directions circule dans l’allée et dans le canal. En avant-projet, on compte dans les 2 cas des véhicules par niveau et des élévateurs.
 
 ## Dimensions du module
 
 <div data-gorsel="asrs-mekik-modul"></div>
 
 - **Profondeur du canal :** nombre de palettes à la suite. C’est la décision la plus importante de ce type ; elle va de quelques palettes à 20.
-- **Largeur du canal :** une palette plus le jeu des rails des deux côtés. Trois palettes ne partagent pas une travée comme avec un transstockeur ; chaque canal a ses propres rails.
+- **Largeur du canal :** une palette plus le jeu des rails des 2 côtés. 3 palettes ne partagent pas une travée comme avec un transstockeur ; chaque canal a ses propres rails.
 - **Pas vertical :** hauteur de la palette et de sa charge, plus celle de la navette et du rail. Pour la même palette, il est donc un peu plus grand.
 - **Largeur d’allée :** selon la largeur du chariot porteur et de la palette.
 
@@ -80,4 +80,4 @@ Si un chariot élévateur déplace la navette de canal en canal, le système est
 Non. Dans certains systèmes, le véhicule change de niveau par l’élévateur. Il en faut moins, mais ce temps réduit les mouvements par heure.
 
 **Que se passe-t-il quand la batterie est vide ?**
-La navette se recharge entre deux missions, sur le chariot porteur ou à une borne. Comptez ce temps dans la capacité et prévoyez un véhicule de réserve si l’entrepôt tourne sans pause entre les équipes.
+La navette se recharge entre 2 missions, sur le chariot porteur ou à une borne. Comptez ce temps dans la capacité et prévoyez un véhicule de réserve si l’entrepôt tourne sans pause entre les équipes.

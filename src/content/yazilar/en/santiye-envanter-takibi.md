@@ -2,7 +2,7 @@
 title: "How do you set up site inventory tracking?"
 seo: "Construction Site Inventory Tracking: Steel and AS/RS"
 description: "Track the quantity to be made, received on site and issued to the subcontractor in one code list, with checks, contract clauses and delivery dates."
-answer: "Three quantities are tracked for every product code: the total to be made, the quantity received on site and the quantity issued to the steel erection crew. The differences show whether material is at the factory, in the store or with the subcontractor. The subcontractor’s inventory controller reports to the main contractor every day, and a weekly joint count verifies the record. The next delivery date is worked out from how many days the material on site will last."
+answer: "3 quantities are tracked for every product code: the total to be made, the quantity received on site and the quantity issued to the steel erection crew. The differences show whether material is at the factory, in the store or with the subcontractor. The subcontractor’s inventory controller reports to the main contractor every day, and a weekly joint count verifies the record. The next delivery date is worked out from how many days the material on site will last."
 date: 2026-12-24
 category: Saha notları
 tags: [inventory, material-tracking, deliveries, subcontractor, steel-erection, automated-warehouse]
@@ -10,11 +10,11 @@ tags: [inventory, material-tracking, deliveries, subcontractor, steel-erection, 
 
 There are 11,400 beams on site and the crew has still stopped. What it is waiting for is not a beam but a seismic brace.
 
-Steel work involves many products: fifteen types of bolt, nuts, beams, uprights, seismic columns, braces, sigma profiles. Total tonnage will not tell you which one runs out first. The system below follows every product by code, from the factory to the point where it is erected. The codes and quantities in the example are illustrative.
+Steel work involves many products: 15 types of bolt, nuts, beams, uprights, seismic columns, braces, sigma profiles. Total tonnage will not tell you which one runs out first. The system below follows every product by code, from the factory to the point where it is erected. The codes and quantities in the example are illustrative.
 
-## Three quantities
+## 3 quantities
 
-Keep three quantities for every product code:
+Keep 3 quantities for every product code:
 
 1. **Total to be made:** how many pieces does the approved design need?
 2. **Received on site:** how many have arrived, been counted and been accepted as sound?
@@ -22,7 +22,7 @@ Keep three quantities for every product code:
 
 A fourth figure comes from the progress report: **the quantity erected.** The differences between them tell you where the material is.
 
-![Four quantities, the three checks between them and where the material is](/yazilar/saha/envanter-akisi-en.svg)
+![4 quantities, the 3 checks between them and where the material is](/yazilar/saha/envanter-akisi-en.svg)
 
 | Difference | What does it show? | Who do you ask? |
 |---|---|---|
@@ -60,7 +60,7 @@ These figures come from the record. Only a count shows whether there really are 
 
 ## Product code list
 
-Tracking starts when everyone looks at the same code. If the manufacturer, the store and the subcontractor use different names for one product, the three lists will never agree.
+Tracking starts when everyone looks at the same code. If the manufacturer, the store and the subcontractor use different names for one product, the 3 lists will never agree.
 
 - **Give every different product its own code.** A part with a different length, thickness, hole pattern or coating is a different product. M16×40 and M16×50 bolts do not share a row.
 - **Write down the quantity per module.** The total comes from it: number of modules × quantity per module, plus spares for fasteners.
@@ -76,7 +76,7 @@ Tracking starts when everyone looks at the same code. If the manufacturer, the s
 
 In structural bolting, the bolt, nut and washer work together. Do not mix parts from different systems, and keep the box label until the last piece is used.
 
-## Three checkpoints
+## 3 checkpoints
 
 A quantity moves from one stage to the next only with a document. Without the document, the figure does not change.
 
@@ -95,11 +95,11 @@ If any of the following appears, correct the record the same day:
 | Received exceeds total | Over-delivery or an old revision | Compare with the latest revision, stop deliveries |
 | Issued exceeds received | Unrecorded receipt or wrong code | Check delivery notes code by code |
 | Erected exceeds issued | Material without a slip, or overstated progress | Count the modules on site |
-| Subcontractor holds more than two weeks’ work | Excessive requests | Hold new issues, take the surplus back into store |
+| Subcontractor holds more than 2 weeks’ work | Excessive requests | Hold new issues, take the surplus back into store |
 
 ## Tracking production
 
-You cannot plan a delivery on “production is at 70%”. Ask the manufacturer for four figures per code every week:
+You cannot plan a delivery on “production is at 70%”. Ask the manufacturer for 4 figures per code every week:
 
 1. Cut and drilled
 2. Welded
@@ -121,9 +121,9 @@ The subcontract should require the subcontractor to appoint an inventory control
 - Gets the material used in each module from the foreman and records it.
 - Sends the daily inventory report before the end of the shift: received, issued, used, damaged, missing.
 
-**Every week:** joins the joint count and prepares the material request for the next two weeks.
+**Every week:** joins the joint count and prepares the material request for the next 2 weeks.
 
-This person works for the subcontractor and so cannot be the only check. The main contractor keeps the store record itself, and the two records are compared every week. Pay, leave and work instructions also stay with the subcontractor. The main contractor asks for reports and does not manage the employee; write that boundary into the contract with your legal team.
+This person works for the subcontractor and so cannot be the only check. The main contractor keeps the store record itself, and the 2 records are compared every week. Pay, leave and work instructions also stay with the subcontractor. The main contractor asks for reports and does not manage the employee; write that boundary into the contract with your legal team.
 
 ## Contract clauses
 
@@ -143,7 +143,7 @@ Under Turkish law the return clause also has a statutory basis: where the client
 
 ## Excel layout
 
-An Excel file with six sheets is enough to start. Every movement is one row, and old rows are never deleted.
+An Excel file with 6 sheets is enough to start. Every movement is one row, and old rows are never deleted.
 
 | Sheet | Columns | Who fills it in? |
 |---|---|---|
@@ -166,7 +166,7 @@ The total sits in column B and the quantity erected in column E. E is the number
 
 ## Weekly count
 
-You do not need to count everything every week. Count the products that can stop erection weekly and the rest once a month. Two examples of the calculation:
+You do not need to count everything every week. Count the products that can stop erection weekly and the rest once a month. 2 examples of the calculation:
 
 | Material with subcontractor | KR-27 beam | CV-16 bolt |
 |---|---:|---:|
@@ -213,11 +213,11 @@ The crew erects the steel for 4 modules a day. Divide the modules covered by 4 t
 
 The braces will last 9 days and new ones take 10. Even if they are called off today, the crew waits one day. One day’s work needs 20 braces; bringing forward a small batch of that size is usually cheaper than keeping the crane and crew waiting. You can work out the cost of the wait as in [crane waiting time and crew](/en/posts/crane-waiting-time-and-crew).
 
-Take the daily rate from the actual average of the last two weeks. If the rate goes up, every date moves forward.
+Take the daily rate from the actual average of the last 2 weeks. If the rate goes up, every date moves forward.
 
 ## General steelwork
 
-The same three quantities apply to factories, hangars and bridges, but the tracking unit changes. Rack products are identical to one another; in structural steelwork most pieces are unique and are followed by their own erection mark.
+The same 3 quantities apply to factories, hangars and bridges, but the tracking unit changes. Rack products are identical to one another; in structural steelwork most pieces are unique and are followed by their own erection mark.
 
 | Subject | AS/RS racking | General steelwork |
 |---|---|---|
@@ -237,7 +237,7 @@ Suppose 260 pieces of a 420-piece steel structure have arrived:
 | Grid 7–9 | 126 | 15 | 0 | Pieces that came early |
 | **Total** | **420** | **260** | **156** | **62% received** |
 
-62% of the pieces are on site, but Grid 1–3 is the only area with all its material. The 15 pieces for Grid 7–9 take up space while Grid 3–5 waits for seven. The first thing to ask the factory for is the shipping date of those seven pieces, by mark.
+62% of the pieces are on site, but Grid 1–3 is the only area with all its material. The 15 pieces for Grid 7–9 take up space while Grid 3–5 waits for 7. The first thing to ask the factory for is the shipping date of those 7 pieces, by mark.
 
 ## Start-up checklist
 
@@ -251,13 +251,13 @@ Before the first truck arrives:
 - The loss allowance, unit prices and return procedure are in the contract annex.
 - The packing list shows the module or area code.
 - The laydown area is divided into zones, with a covered, locked store for bolts.
-- The issue slip is numbered and has two signatures.
+- The issue slip is numbered and has 2 signatures.
 - The day of the weekly count and the people attending are fixed.
 - The manufacturer has confirmed the lead time of every product in writing.
 
 <div data-gorsel="kontrol-kapa"></div>
 
-If you enter the delivery dates in the [three-week look-ahead](/en/templates/three-week-look-ahead), work without material does not get onto the plan.
+If you enter the delivery dates in the [3-week look-ahead](/en/templates/three-week-look-ahead), work without material does not get onto the plan.
 
 ## Frequently asked questions
 
@@ -267,8 +267,8 @@ The subcontractor does, and includes the cost in the quote. If the requirement i
 **Do you need barcodes or QR codes?**
 No. Scanning labels saves time once the code list and issue slips work. Without that discipline, wrong data is simply entered faster.
 
-**Should a small job keep the three quantities separately?**
-Yes, but with fewer codes. On a job with twenty codes, updating the same file once a week is usually enough.
+**Should a small job keep the 3 quantities separately?**
+Yes, but with fewer codes. On a job with 20 codes, updating the same file once a week is usually enough.
 
 **Should the subcontractor have a separate store?**
 Preferably, yes. If issued material stays in the main contractor’s stacks, the count cannot tell who holds it.

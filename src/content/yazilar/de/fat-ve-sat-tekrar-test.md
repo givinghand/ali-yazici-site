@@ -24,7 +24,7 @@ Nicht alles, aber auch nicht nichts. Gehen Sie Zeile für Zeile vor: Was wurde i
 
 Ein FAT-Protokoll verkürzt den SAT, ersetzt ihn aber nicht. Dafür muss darin stehen, was unter welchen Bedingungen geprüft wurde. Ein Formular, auf dem nur „bestanden“ steht, hilft vor Ort nicht.
 
-## Vier Fragen zur Änderung
+## 4 Fragen zur Änderung
 
 Fragen Sie vor Ort zu jedem im Werk geschlossenen Punkt:
 
@@ -33,7 +33,7 @@ Fragen Sie vor Ort zu jedem im Werk geschlossenen Punkt:
 3. **Gleiche Last?** Stimmen Palettentyp, Ladehöhe und Gewicht mit der Werksprüfung überein?
 4. **Gleiche Schnittstelle?** Hat sich das Gerät davor oder dahinter, die Höhe, die Geschwindigkeit oder die Signalliste geändert?
 
-Lauten alle vier Antworten „gleich“, bleibt der Punkt geschlossen. Lautet eine „geändert“, schreiben Sie auf, welche Messung davon betroffen ist.
+Lauten alle 4 Antworten „gleich“, bleibt der Punkt geschlossen. Lautet eine „geändert“, schreiben Sie auf, welche Messung davon betroffen ist.
 
 ## Beispiel: Konturenkontrolle
 
@@ -47,7 +47,7 @@ Das Kontrolltor wurde im Werk mit einer Palette 1.200 × 800 mm und 1.800 mm Lad
 | Barcode lesen | 100 von 100 Etiketten gelesen | Gleiche Etiketten und gleicher Leser | Nicht wiederholt, FAT-Protokoll gilt |
 | Torrahmen nach Zeichnungsmaß | Maßprotokoll, Seriennr. BK-07 | Gleiche Seriennummer, kein Transportschaden | Sichtprüfung, FAT-Protokoll gilt |
 
-Von fünf Punkten an einem Tor galten zwei wie geprüft, einer wurde verkürzt wiederholt, einer vollständig, und einer wurde vor Ort zum ersten Mal erprobt. „Die Konturenkontrolle wurde wiederholt“ verwischt diesen Unterschied.
+Von 5 Punkten an einem Tor galten 2 wie geprüft, einer wurde verkürzt wiederholt, einer vollständig, und einer wurde vor Ort zum ersten Mal erprobt. „Die Konturenkontrolle wurde wiederholt“ verwischt diesen Unterschied.
 
 ## Entscheidung über die Wiederholung
 
@@ -65,7 +65,7 @@ Entscheiden Sie nicht allein über weniger Versuche. Schreiben Sie den Grund auf
 
 - der FAT-Bericht mit Seriennummer und Softwarestand,
 - eine Liste der nach dem Versand geänderten Teile und Einstellungen,
-- die vierspaltige Tabelle oben, eine Zeile je Anforderung,
+- die 4-spaltige Tabelle oben, eine Zeile je Anforderung,
 - die Rohergebnisse der wiederholten Prüfungen, auch die Fehlversuche,
 - offene Punkte mit ihren Nummern in der [Mängelliste](/de/templates/snag-list).
 

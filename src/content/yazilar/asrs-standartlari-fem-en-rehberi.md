@@ -133,7 +133,7 @@ AS/RS bir **makine** olarak kabul edilir ve CE işareti taşımak zorundadır. A
 
 ## 4. Yangın ve sprinkler
 
-Yüksek raflı depolarda sprinkler tasarımında üç kaynak sık kullanılır:
+Yüksek raflı depolarda sprinkler tasarımında 3 kaynak sık kullanılır:
 
 - **EN 12845:** Avrupa sprinkler tasarım, montaj ve bakım standardı
 - **FM Global veri sayfaları (özellikle DS 8-9):** Sigortacı FM'in raf içi sprinkler kuralları; [ücretsiz erişim](https://www.fm.com/resources/fm-data-sheets)

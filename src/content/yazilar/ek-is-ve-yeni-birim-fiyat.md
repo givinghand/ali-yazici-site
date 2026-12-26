@@ -55,7 +55,7 @@ Kazı sırasında projede olmayan bir su çıkışı görülüyor ve 120 m drena
 | Genel gider ve kâr | %25 | 170,00 |
 | **Birim fiyat** | | **850,00** |
 
-Tutar 120 × 850 = **102.000 TL**. Buradan sonra iki ayrı onay vardır ve karıştırılmamalıdır:
+Tutar 120 × 850 = **102.000 TL**. Buradan sonra 2 ayrı onay vardır ve karıştırılmamalıdır:
 
 - **İşe başlama onayı:** İşverenin yazılı talimatı. Tarih, güzergâh ve miktar içerir; fiyatı bağlamaz.
 - **Fiyat onayı:** 850 TL/m'nin yazılı kabulü. Bu gelene kadar iş yapılmış olsa da tutar hakedişe girmez.

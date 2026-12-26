@@ -11,7 +11,7 @@ tags: [hakediş, teknik-ofis, metraj, temel-bilgi, taşeron]
 
 Geçen ay sonuna kadar 80 m³, bu ay sonuna kadar 110 m³ beton ölçüldüyse aradaki fark 30 m³’tür. Birim fiyat değişmemişse bu miktarı fiyatla çarparak dönemin brüt imalat tutarını bulursunuz.
 
-**Hakediş**, belirli bir tarihe kadar yapılan işin miktarını ve karşılığını gösteren hesaptır. Üç aşaması vardır: dosya hazırlanır, onaylanan bedel belli olur, ödeme bankaya geçer. Hesabı önce bu beton kaleminin mantığıyla, sonra bir duvar işinin üç aylık tablosuyla izleyelim.
+**Hakediş**, belirli bir tarihe kadar yapılan işin miktarını ve karşılığını gösteren hesaptır. 3 aşaması vardır: dosya hazırlanır, onaylanan bedel belli olur, ödeme bankaya geçer. Hesabı önce bu beton kaleminin mantığıyla, sonra bir duvar işinin 3 aylık tablosuyla izleyelim.
 
 ## Hakediş neden var?
 
@@ -31,7 +31,7 @@ Yabancı ortaklı işlerde başvuru, onay ve ödeme ayrı sözcüklerle anlatıl
 
 Her dönem, işin başından o güne kadar yapılan toplam miktar ölçülür ve birim fiyatla çarpılır. Bu birikimli (kümülatif) tutardan önceki dönemlerin toplam tutarı düşülür; kalan, bu dönemin hakedişidir.
 
-Böylece önceki aylarda hesaplanan imalatı ikinci kez eklemeyiz ve eski bir ölçü hatası, toplam düzeltildiğinde kapanır.
+Böylece önceki aylarda hesaplanan imalatı 2. kez eklemeyiz ve eski bir ölçü hatası, toplam düzeltildiğinde kapanır.
 
 ## Basit bir örnek
 
@@ -43,13 +43,13 @@ Bir duvar işi düşünelim. Sözleşmede **1 m² duvar = 1.000 TL** yazıyor, t
 | 2 nolu (Şubat) | 2.000 m² | 2.000.000 TL | 800.000 TL | 1.200.000 TL |
 | 3 nolu (Mart) | 3.100 m² | 3.100.000 TL | 2.000.000 TL | 1.100.000 TL |
 
-Aynı pozun ilk iki dönemini hücre hücre okuyalım. Mavi hücre başlangıçtan bugüne toplamı, turuncu hücre bir önceki hakedişin toplamını, yeşil hücre ikisinin farkını gösterir:
+Aynı pozun ilk 2 dönemini hücre hücre okuyalım. Mavi hücre başlangıçtan bugüne toplamı, turuncu hücre bir önceki hakedişin toplamını, yeşil hücre ikisinin farkını gösterir:
 
 <figure class="hk"><table><thead><tr><th>Poz Y.01</th><th>Kümülatif</th><th>Önceki</th><th>Bu dönem</th></tr></thead><tbody><tr><th scope="row">1. dönem</th><td class="k">800 m²<br>800.000 TL</td><td class="p">0 m²<br>0 TL</td><td class="b">800 m²<br>800.000 TL</td></tr><tr><th scope="row">2. dönem</th><td class="k">2.000 m²<br>2.000.000 TL</td><td class="p">800 m²<br>800.000 TL</td><td class="b">1.200 m²<br>1.200.000 TL</td></tr></tbody></table><figcaption>1. dönemin mavi hücresi, 2. dönemde turuncu hücreye taşınır. Yeşil hücre hiçbir zaman elle yazılmaz.</figcaption></figure>
 
 Mart hakedişinde, Şubat'ta yanlış ölçülmüş 50 m² fark çıktıysa, toplam metraj düzeltilir ve fark bu ayın tutarına yansır.
 
-Mart ayını üç satırda okuyalım:
+Mart ayını 3 satırda okuyalım:
 
 | Mart hakedişi | Miktar | Tutar |
 |---|---:|---:|
@@ -77,7 +77,7 @@ Kapağı, icmali, yeşil defteri, metrajı, ataşmanları, fiyat farkını, ihza
 
 **[Hakediş icmal şablonunu indir (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
 
-Örnekteki üçüncü hakedişte yapılan iş, ihzarat ve fiyat farkından önceki hakedişler düşülür; bu hakedişin tutarı 4.091.334,84 TL olur. KDV eklenip 1.275.255,72 TL kesinti düşülünce ödenecek tutar 3.634.346,09 TL çıkar. Fiyat farkını ayrıca kontrol etmek için aynı dönemi [fiyat farkı aracında](/araclar/fiyat-farki) hesaplayabilirsiniz.
+Örnekteki 3. hakedişte yapılan iş, ihzarat ve fiyat farkından önceki hakedişler düşülür; bu hakedişin tutarı 4.091.334,84 TL olur. KDV eklenip 1.275.255,72 TL kesinti düşülünce ödenecek tutar 3.634.346,09 TL çıkar. Fiyat farkını ayrıca kontrol etmek için aynı dönemi [fiyat farkı aracında](/araclar/fiyat-farki) hesaplayabilirsiniz.
 
 <table class="net"><thead><tr><th>Kapaktaki satır</th><th>Tutar</th></tr></thead><tbody><tr><td>Bu hakedişin tutarı</td><td>4.091.334,84 TL</td></tr><tr><td>KDV</td><td>+818.266,97 TL</td></tr><tr><td>Kesintiler</td><td>−1.275.255,72 TL</td></tr><tr class="son"><td>Ödenecek net tutar</td><td>3.634.346,09 TL</td></tr></tbody></table>
 

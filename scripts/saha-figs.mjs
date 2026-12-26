@@ -54,7 +54,7 @@ yaz('perde-kalip', (T) => {
   b += `<path d="M${dx} ${Y + H}V${Y + H - dh}H${dx + dw}V${Y + H}" fill="none" stroke="${C.org}" stroke-width="7"/><path d="M${X - 40} ${Y + H}H${X + 5 * s + 30}" stroke="${C.line}" stroke-width="3"/>`;
   b += dimH(X, X + 5 * s, Y - 22, N(5)) + dimV(X - 24, Y, Y + H, N(3)) + dimH(dx + 8, dx + dw - 8, Y + H - 20, N(1)) + dimV(dx + dw - 14, Y + H - dh + 10, Y + H - 50, N(2.2));
   b += t(X + 1.1 * s, Y + 1.4 * s, [T('Perde yüzü', 'Wall face'), `2 × ${N(15)} m²`], 20, C.teal, 'middle', 650) + t(X + 2.5 * s, Y + H + 40, T('Ön görünüş', 'Elevation'), 20);
-  const K = 800, k = 0.3 * s * 2; // kesitte kalınlık iki kat büyütülmüştür
+  const K = 800, k = 0.3 * s * 2; // kesitte kalınlık 2 kat büyütülmüştür
   b += `<rect x="${K}" y="${Y}" width="${k}" height="${H - dh}" fill="rgba(95,224,211,.30)" stroke="${C.teal}" stroke-width="2.5"/><path d="M${K} ${Y + H - dh}H${K + k}" stroke="${C.org}" stroke-width="7"/><path d="M${K} ${Y + H - dh}V${Y + H}M${K + k} ${Y + H - dh}V${Y + H}" stroke="${C.teal}" stroke-width="1.5" stroke-dasharray="6 6"/><path d="M${K - 40} ${Y + H}H${K + k + 40}" stroke="${C.line}" stroke-width="3"/>`;
   b += dimH(K, K + k, Y - 22, N(0.3)) + t(K + k / 2, Y + H + 40, T('Kapıdan kesit', 'Section at door'), 20);
   b += t(K + k + 24, Y + H - dh + 6, [T('Söve (turuncu)', 'Reveals (orange)'), `5${T(',', '.')}40 × ${N(0.3)}`, `= ${N(1.62)} m²`], 19, C.org, 'start', 600);
@@ -75,5 +75,5 @@ yaz('envanter-akisi', (T) => {
     b += ok(`M${x[i] + W + 6} ${y + 65}H${x[i + 1] - 8}`) + t(m, y - 44, [a, c], 19, C.org, 'middle', 600) + `<path d="M${m} ${y - 10}V${y + 54}" stroke="${C.org}" stroke-width="2" stroke-dasharray="5 5"/>`;
     b += `<path d="M${m} ${y + 76}V${y + 164}" stroke="${C.line}" stroke-width="2"/>` + box(m - 92, y + 166, 184, 112) + t(m, y + 198, [d, e], 19, C.dim) + t(m, y + 262, n(k[i][2] - k[i + 1][2]), 25, C.ink, 'middle', 700);
   });
-  return svg(1060, 456, b, T('Envanterdeki dört miktar ve aralarındaki kontroller', 'Four inventory quantities and the checks between them'));
+  return svg(1060, 456, b, T('Envanterdeki 4 miktar ve aralarındaki kontroller', '4 inventory quantities and the checks between them'));
 });

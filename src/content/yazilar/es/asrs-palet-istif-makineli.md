@@ -8,7 +8,7 @@ category: Maliyet
 tags: [AS/RS, transelevador, almacén, estantería de palés, estanterías]
 ---
 
-¿Cuántos palés caben en el mismo edificio? La respuesta está en los pocos centímetros que separan dos palés. Si la longitud del módulo, el ancho de pasillo y el paso entre niveles no son correctos, ni la capacidad ni el coste se sostienen. Este artículo explica las medidas de un almacén de palés con transelevadores y los supuestos que uso en la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey).
+¿Cuántos palés caben en el mismo edificio? La respuesta está en los pocos centímetros que separan 2 palés. Si la longitud del módulo, el ancho de pasillo y el paso entre niveles no son correctos, ni la capacidad ni el coste se sostienen. Este artículo explica las medidas de un almacén de palés con transelevadores y los supuestos que uso en la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey).
 
 ## Cómo funciona
 
@@ -18,14 +18,14 @@ La máquina se apoya en un carril en el suelo y una guía la sujeta arriba. Mien
 
 En este tipo la estantería está suelta dentro de un edificio. Otra estructura, de acero o de hormigón, sostiene la cubierta y la fachada. Si la estantería sostiene también el edificio, el sistema pasa a ser un [almacén autoportante](/es/posts/rack-supported-asrs-warehouse).
 
-## Cuatro medidas básicas
+## 4 medidas básicas
 
 <div data-gorsel="asrs-palet-modul"></div>
 
 - **Ancho de pasillo:** ancho del mástil, ancho del palé y holgura de seguridad a ambos lados. Va de 1.500 a 1.800 mm con europalés y de 1.700 a 2.000 mm con palés de 1000 × 1200 mm.
-- **Longitud del módulo:** distancia entre dos puntales, normalmente de 2 a 3 m. No se puede elegir sin conocer el palé: en el dibujo, el mismo módulo lleva dos palés estándar delante y tres europalés detrás.
+- **Longitud del módulo:** distancia entre 2 puntales, normalmente de 2 a 3 m. No se puede elegir sin conocer el palé: en el dibujo, el mismo módulo lleva 2 palés estándar delante y 3 europalés detrás.
 - **Paso entre niveles:** altura del palé y su carga más la holgura del larguero y de la horquilla. En almacenes de palés va de 1 m a 2,5 m.
-- **Profundidad de la ubicación:** la que ocupa un palé en la estantería. En doble profundidad hay dos palés seguidos a cada lado.
+- **Profundidad de la ubicación:** la que ocupa un palé en la estantería. En doble profundidad hay 2 palés seguidos a cada lado.
 
 ## Nuestros supuestos
 
@@ -35,13 +35,13 @@ El número de niveles, la longitud del módulo y el tipo de palé vienen del pro
 
 El ancho del edificio no es un dato aparte, sino un resultado: se suman las profundidades de estantería, los pasillos, los huecos entre estanterías espalda con espalda y el margen lateral. Si ya tiene un terreno o un ancho de edificio, ese valor solo sirve de control. Si el ancho calculado es mayor, hay que cambiar el número de pasillos o la profundidad.
 
-Si el tipo de palé no está decidido, una sola cifra de capacidad engaña. En ese caso se dan dos resultados juntos: tantos palés estándar, tantos europalés.
+Si el tipo de palé no está decidido, una sola cifra de capacidad engaña. En ese caso se dan 2 resultados juntos: tantos palés estándar, tantos europalés.
 
 ## Ejemplo de cálculo
 
 <div data-gorsel="asrs-ornek-palet"></div>
 
-En el mismo edificio, cambiar solo el tipo de palé cambia la capacidad. Antes de pedir ofertas, escriba a qué palé se refiere. Dos proveedores pueden dar la misma cifra y haber contado uno europalés y el otro palés estándar.
+En el mismo edificio, cambiar solo el tipo de palé cambia la capacidad. Antes de pedir ofertas, escriba a qué palé se refiere. 2 proveedores pueden dar la misma cifra y haber contado uno europalés y el otro palés estándar.
 
 ## Frente a otros tipos
 

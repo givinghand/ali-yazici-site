@@ -1,8 +1,8 @@
 asmolen-doseme: Filler block ; Concrete rib ; Topping ; Formwork ; Hollow block slab
-otopark-olculeri: Disabled 3.50 m ; Aisle: two-way 6.00 m ; Parking space dimensions
+otopark-olculeri: Disabled 3.50 m ; Aisle: 2-way 6.00 m ; Parking space dimensions
 arsa-cesitleri: Housing plot ; Industrial plot ; Commercial plot ; Field (unzoned) ; Types of building plot
 akli-meleke-raporu: Medical report ; Hospital ; medical examination ; Registry / notary ; transaction day ; Age alone is no reason for a report ; Mental capacity report
-yapi-nizami: Detached ; open on four sides ; Attached ; touches the neighbour ; Block layout ; one mass, free ends ; Building layout types
+yapi-nizami: Detached ; open on 4 sides ; Attached ; touches the neighbour ; Block layout ; one mass, free ends ; Building layout types
 alci: Brick wall ; Base plaster 1–2 cm ; Finishing 1–2 mm ; Primer and paint ; Trowel ; Mortar bucket ; Plaster layers
 temel: Pad footing ; Strip footing ; Raft ; Foundation types
 surekli-temel: Column ; Foundation beam ; Footing ; Strip foundation
@@ -66,7 +66,7 @@ kolon-yerlesimi: On one grid, frame runs through ; Off grid, broken beam ; The c
 kiris: Beam: at least 25 × 30 cm ; Load from the slab ; Beam
 saplama-kiris: Secondary beam ; Main beam ; Hanger stirrups here
 perde-beton: Wall: length ≥ 6 × thickness ; Earthquake force ; Shear wall
-doseme: One-way: long/short > 2 ; Two-way: long/short ≤ 2 ; Slab
+doseme: One-way: long/short > 2 ; 2-way: long/short ≤ 2 ; Slab
 kaset-doseme: Ribs both ways ; Coffer ; Long span, few columns ; Waffle slab
 mantar-doseme: Drop panel ; Punching ; Flat ceiling, no beams ; Flat slab
 doseme-maliyet-farki: Concrete m³/m² ; Rebar kg/m² ; Formwork ; Beam and slab ; A lot ; Little ; Waffle ; Special ; Flat slab ; Least ; First comparison for housing with medium spans|Decide with the project’s own quantities ; Material use by slab type
@@ -131,7 +131,7 @@ cekme-mesafesi: Front 5 m ; Side 3 m ; Rear 3 m ; Building ; Above 4 storeys|sid
 gabari: Height limit (Yençok) ; Building height limit
 ifraz-tevhid: İfraz: dividing ; Tevhid: merging ; Subdivision and merging
 arsa-duzenlemesi: Cadastral parcels ; Building plots ; Park ; Public share (DOP) max. 45% ; Land readjustment (Article 18)
-irtifak-intifa-oturma: Easement ; Right of way,|pipes, cables ; Usufruct ; Uses it,|collects rent ; Residence ; May only|live there ; All three are registered; check before buying ; Easement, usufruct, residence
+irtifak-intifa-oturma: Easement ; Right of way,|pipes, cables ; Usufruct ; Uses it,|collects rent ; Residence ; May only|live there ; All 3 are registered; check before buying ; Easement, usufruct, residence
 roperli-kroki: Substation ; Pole ; Parcel 7 ; Red dimensions: distance to reference (m) ; Reference sketch
 aplikasyon: Corner peg ; Total station ; The registered boundary is marked on the ground
 lihkab: Application ; deed, ID ; Fee ; yearly tariff ; Field ; survey ; Check ; cadastre ; Go to a LİHKAB ; Setting out|Change of type|Merging, easement|Locating a unit ; Go to the land registry ; Sale, gift|Mortgage|Unit registration ; LİHKAB
@@ -139,7 +139,7 @@ muvafakatname: LETTER OF CONSENT ; Who consents? ; To whom? ; Block, parcel, uni
 kat-irtifaki: TITLE DEED ; Type: Land ; Kat irtifakı ; Land share: 120/1200 ; Unit no: 5 ; Building not finished ; Deed before occupancy permit ; Construction servitude
 kat-mulkiyeti: Type: Residence ; Kat mülkiyeti ; Finished, permit obtained ; Deed after occupancy permit ; Condominium ownership
 kat-karsiligi: Landowner ; gives the plot ; Contractor ; builds ; Example split: 50% – 50% ; Floor, side and handover date go into the contract ; Build-for-flats agreement
-hisseli-tapu: A share, not a place ; The deed does not say|whose part is where ; When a share is sold ; other co-owners get|first refusal ; One parcel, three co-owners ; Shared title deed
+hisseli-tapu: A share, not a place ; The deed does not say|whose part is where ; When a share is sold ; other co-owners get|first refusal ; One parcel, 3 co-owners ; Shared title deed
 yapi-ruhsati: Zoning ; status ; Soil ; and designs ; Inspection ; contract ; Fees ; and approval ; Permit ; building ; Year 2: latest start ; Year 5: finish ; Ask for renewal before it expires ; Building permit
 iskan: Before ; Built to|design|Lift registered|Energy certificate|Social sec., tax|Inspection|report ; After ; Power, water, gas|contracts|Condominium title|Loan, sale|Legal use ; Occupancy permit (iskân)
 iskan-sorgulama: Search ; Province, district ; Quarter, street ; Building no. ; Show document ; e-Devlet / municipality ; search by address ; Municipal archive ; permit file ; Land registry ; condominium or servitude? ; Checking an occupancy permit
@@ -150,7 +150,7 @@ muteahhitlik-belgesi: Size of job allowed grows ; Check the authorisation number
 kentsel-donusum: Risk ; assessment ; Objection ; 15 days ; Decision ; 50% + 1 share ; Evacuation ; max. 90 days ; Demolition ; with permit ; New building ; and occupancy ; Land shares are counted, not people ; Urban transformation steps
 mimari-tadilat-projesi: Existing state ; Alteration design ; Red: demolished   Green: new wall ; Alteration design (architecture)
 tadilat-izni: No permit needed ; Permit needed ; Paint ; Plaster, finishes ; New windows ; Pipe repairs ; Re-laying tiles ; Column, beam, wall ; Enclosing a balcony ; Joining flats ; Room in the roof ; Change of use ; Work on common parts also needs the co-owners’ decision ; When does a renovation need a permit?
-ev-tadilati: Demolition ; rubble ; Services ; water, power ; Plaster ; wall, ceiling ; drying time ; Tiles ; wet rooms ; Paint ; first two coats ; Parquet, doors ; last ; Final coat ; and cleaning ; Wet trades end, dry trades begin ; Order of a home renovation
+ev-tadilati: Demolition ; rubble ; Services ; water, power ; Plaster ; wall, ceiling ; drying time ; Tiles ; wet rooms ; Paint ; first 2 coats ; Parquet, doors ; last ; Final coat ; and cleaning ; Wet trades end, dry trades begin ; Order of a home renovation
 brut-net-metrekare: Net ; Gross: outside to outside ; Walls ; Balcony ; Net 100 m²|Gross ≈ 118 m² ; Gross and net floor area
 toplam-insaat-alani: Ground floor ; 2nd floor ; 1st floor ; Attic ; Total 1,390 m² ; Total construction area
 vaziyet-plani: Parking ; Plot boundary ; Scale 1:200 ; Site plan

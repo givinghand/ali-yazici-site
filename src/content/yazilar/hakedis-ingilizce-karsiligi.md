@@ -1,18 +1,18 @@
 ---
 title: "Saha İngilizcesinde hakediş tek kelimeyle çevrilir mi?"
 seo: "Hakediş İngilizce karşılığı: application, certificate, payment"
-description: "Hakediş başvurusu, onayı ve ödemesi İngilizcede üç ayrı kelimedir. Payment application, certificate ve payment farkını örnek e-postalarla görün."
-answer: "Hayır. Taşeronun gönderdiği dosya payment application, kontrol sonunda ödenecek tutarı gösteren belge payment certificate, paranın yatması payment’tır. Türkçede üçüne de hakediş denebildiği için çevirmeden önce hangi aşamayı anlattığınızı belirleyin ve sözleşmedeki tanımı kullanın."
+description: "Hakediş başvurusu, onayı ve ödemesi İngilizcede 3 ayrı kelimedir. Payment application, certificate ve payment farkını örnek e-postalarla görün."
+answer: "Hayır. Taşeronun gönderdiği dosya payment application, kontrol sonunda ödenecek tutarı gösteren belge payment certificate, paranın yatması payment’tır. Türkçede 3’üne de hakediş denebildiği için çevirmeden önce hangi aşamayı anlattığınızı belirleyin ve sözleşmedeki tanımı kullanın."
 date: 2026-12-22
 category: Kariyer
 tags: [hakediş, saha-ingilizcesi, payment-application, payment-certificate, RFI, e-posta, sözlük]
 ---
 
-Taşeron dosyasını gönderdi, kontrol ekibi tutarı onayladı, işveren ödemeyi yaptı. Üç olayın İngilizcesi de aynı mı?
+Taşeron dosyasını gönderdi, kontrol ekibi tutarı onayladı, işveren ödemeyi yaptı. 3 olayın İngilizcesi de aynı mı?
 
-Türkçede üçüne de “hakediş” diyebiliriz: hakediş verildi, hakediş onaylandı, hakediş yattı. İngilizce yazışmada her aşamanın ayrı adı vardır. Yanlış kelime, onaylanmamış bir tutarı onaylanmış gösterebilir. Aşağıdaki yazışmalar temsilîdir.
+Türkçede 3’üne de “hakediş” diyebiliriz: hakediş verildi, hakediş onaylandı, hakediş yattı. İngilizce yazışmada her aşamanın ayrı adı vardır. Yanlış kelime, onaylanmamış bir tutarı onaylanmış gösterebilir. Aşağıdaki yazışmalar temsilîdir.
 
-## Üç aşama, üç kelime
+## 3 aşama, 3 kelime
 
 | Türkçede söylenen | Ne oldu? | İngilizcesi | Kim yazar? |
 |---|---|---|---|
@@ -64,7 +64,7 @@ Belge numarası ile başvuru numarasını birlikte yazın. “On hold” tutarı
 
 ## Çizim talebinde aynı ayrım
 
-Bir soru sormak, cevap almak ve revize çizim almak da üç ayrı olaydır:
+Bir soru sormak, cevap almak ve revize çizim almak da 3 ayrı olaydır:
 
 | Türkçesi | İngilizcesi | Sahada ne değişir? |
 |---|---|---|
@@ -82,7 +82,7 @@ Bir soru sormak, cevap almak ve revize çizim almak da üç ayrı olaydır:
 | Kusur giderildi | The defect was **rectified** | İşi yapan ekip |
 | Düzeltme onaylandı | The repair was **verified and closed** | Kontrol eden |
 
-“Rectified” yazan bir kusur kapanmamıştır, kontrol bekliyordur. Bu üç durum [eksik-kusur listesi şablonunda](/sablonlar/eksik-kusur-listesi) da ayrı tutulur.
+“Rectified” yazan bir kusur kapanmamıştır, kontrol bekliyordur. Bu 3 durum [eksik-kusur listesi şablonunda](/sablonlar/eksik-kusur-listesi) da ayrı tutulur.
 
 ## Terim dizini
 
@@ -98,7 +98,7 @@ Hakedişin Türkiye’de nasıl hazırlandığını merak eden yabancı bir mesl
 ## Sık sorulan sorular
 
 **“Invoice” hakediş demek midir?**
-Hayır, faturadır. Bazı sözleşmelerde başvuruyla birlikte gönderilir, bazılarında onaydan sonra kesilir. İki belgeyi tek kelimeyle anlatmayın.
+Hayır, faturadır. Bazı sözleşmelerde başvuruyla birlikte gönderilir, bazılarında onaydan sonra kesilir. 2 belgeyi tek kelimeyle anlatmayın.
 
 **“Certified” ile “approved” aynı mı?**
 Günlük konuşmada yakındır. Sözleşme “certificate” tanımlıyorsa resmî yazıda “certified amount” kullanın; “approved” başka bir onayı, örneğin malzeme onayını anlatabilir.

@@ -2,7 +2,7 @@
 title: "Die richtige Gebäudegruppe in der türkischen Liste 2026"
 seo: "Türkische Gebäudekosten je m² 2026"
 description: "Gebäudegruppe in der türkischen Liste der Näherungskosten 2026 finden, Wirkung von Fläche und Mehrwertsteuer am Beispiel Wohnhaus."
-answer: "Suchen Sie in der Bekanntmachung im türkischen Amtsblatt Nr. 33157 vom 3. Februar 2026 die Zeile, die Ihr Gebäude beschreibt, und multiplizieren Sie ihren Satz in TL/m² ohne Mehrwertsteuer mit der gesamten Baufläche. Beispiel: Wohngebäude mit mehr als drei Geschossen bis 21,50 m gehören zur Gruppe III.B; 1.500 × 21.050 = 31.575.000 TL. Der Betrag dient Honoraren für Architektur und Ingenieurleistungen und ist kein Baubudget."
+answer: "Suchen Sie in der Bekanntmachung im türkischen Amtsblatt Nr. 33157 vom 3. Februar 2026 die Zeile, die Ihr Gebäude beschreibt, und multiplizieren Sie ihren Satz in TL/m² ohne Mehrwertsteuer mit der gesamten Baufläche. Beispiel: Wohngebäude mit mehr als 3 Geschossen bis 21,50 m gehören zur Gruppe III.B; 1.500 × 21.050 = 31.575.000 TL. Der Betrag dient Honoraren für Architektur und Ingenieurleistungen und ist kein Baubudget."
 date: 2026-02-27
 updated: 2026-12-22
 category: Maliyet
@@ -17,7 +17,7 @@ Wer nicht von Hand rechnen will: Der [Rechner für Gebäudekosten je m²](/de/to
 
 ## Was ist dieser Wert?
 
-Es sind die ungefähren **Kosten je Quadratmeter**, die das Ministerium für jede Gruppe festlegt; Gebäude werden dafür nach Schwierigkeit und Nutzung in fünf Klassen geteilt. Die Werte:
+Es sind die ungefähren **Kosten je Quadratmeter**, die das Ministerium für jede Gruppe festlegt; Gebäude werden dafür nach Schwierigkeit und Nutzung in 5 Klassen geteilt. Die Werte:
 
 - enthalten **15 % Gemeinkosten** und **10 % Unternehmergewinn**,
 - sind **ohne Mehrwertsteuer**,
@@ -49,8 +49,8 @@ Tippen Sie auf einen Gruppencode, um den Rechner mit dieser Klasse und Gruppe zu
 | II | [II.A](/de/tools/building-unit-cost/#?g=II.A) | 8.100 | Anleger, allgemeine Lager, Bauten der Agrarindustrie |
 | II | [II.B](/de/tools/building-unit-cost/#?g=II.B) | 12.500 | Temporäre Bauten, Sportplätze, Hangars, überdachte Märkte |
 | II | [II.C](/de/tools/building-unit-cost/#?g=II.C) | 15.100 | Ländliche Wohnhäuser unter 200 m², Großmärkte, leichte Industrie |
-| III | [III.A](/de/tools/building-unit-cost/#?g=III.A) | 19.800 | Tankstellen, Garagen, Wohnhäuser bis einschließlich drei Geschosse, Kindergärten |
-| III | [III.B](/de/tools/building-unit-cost/#?g=III.B) | 21.050 | Aparthotels, Grundschulen, Wohnhäuser über drei Geschosse bis 21,50 m |
+| III | [III.A](/de/tools/building-unit-cost/#?g=III.A) | 19.800 | Tankstellen, Garagen, Wohnhäuser bis einschließlich 3 Geschosse, Kindergärten |
+| III | [III.B](/de/tools/building-unit-cost/#?g=III.B) | 21.050 | Aparthotels, Grundschulen, Wohnhäuser über 3 Geschosse bis 21,50 m |
 | III | [III.C](/de/tools/building-unit-cost/#?g=III.C) | 23.400 | Polizeistationen, Pflegeheime, Oberschulen, Wohnheime |
 | IV | [IV.A](/de/tools/building-unit-cost/#?g=IV.A) | 26.450 | Einkaufszentren unter 25.000 m², Fakultäten, 1–2-Sterne-Hotels |
 | IV | [IV.B](/de/tools/building-unit-cost/#?g=IV.B) | 33.900 | Bankgebäude, Festsäle, große Schulen |
@@ -68,7 +68,7 @@ Die Tabelle zeigt ausgewählte Beispiele je Gruppe; die vollständige Liste und 
 | Gruppe | 2025 (TL/m²) | 2026 (TL/m²) | Anstieg |
 | --- | ---: | ---: | ---: |
 | [II.A](/de/tools/building-unit-cost/#?g=II.A) allgemeines Lager | 6.600 | 8.100 | 22,7 % |
-| [III.A](/de/tools/building-unit-cost/#?g=III.A) Wohnhaus bis drei Geschosse | 17.100 | 19.800 | 15,8 % |
+| [III.A](/de/tools/building-unit-cost/#?g=III.A) Wohnhaus bis 3 Geschosse | 17.100 | 19.800 | 15,8 % |
 | [III.B](/de/tools/building-unit-cost/#?g=III.B) Wohnhaus bis 21,50 m | 18.200 | 21.050 | 15,7 % |
 | [III.C](/de/tools/building-unit-cost/#?g=III.C) Wohnhaus bis 30,50 m | 19.150 | 23.400 | 22,2 % |
 | [IV.A](/de/tools/building-unit-cost/#?g=IV.A) Wohnhaus bis 51,50 m | 21.500 | 26.450 | 23,0 % |
@@ -77,17 +77,17 @@ Diese Seite gehört zu **2026**; die Tabelle bleibt unverändert, damit Sie beim
 
 ## Welche Gruppe gilt?
 
-Zwischen benachbarten Gruppen können Tausende Lira je Quadratmeter liegen. Achten Sie auf drei Punkte:
+Zwischen benachbarten Gruppen können Tausende Lira je Quadratmeter liegen. Achten Sie auf 3 Punkte:
 
 - **Die Nutzung:** Ein Wohnhaus und ein Hotel gleicher Höhe liegen in verschiedenen Gruppen.
-- **Bei Wohnhäusern die Höhe:** Bis einschließlich drei Geschosse gilt III.A; darüber bis 21,50 m (einschließlich) III.B. Höhere Wohnhäuser und gemischt genutzte Bauten rücken nach oben.
+- **Bei Wohnhäusern die Höhe:** Bis einschließlich 3 Geschosse gilt III.A; darüber bis 21,50 m (einschließlich) III.B. Höhere Wohnhäuser und gemischt genutzte Bauten rücken nach oben.
 - **Bei gemischter Nutzung die Definition der Bekanntmachung:** Manche Mischungen sind eigens definiert. Im Zweifel fragen Sie das Bauamt der Gemeinde.
 
 ## Rechenbeispiel
 
-Geplant ist ein Wohnhaus mit fünf Geschossen, nicht höher als 21,50 m, mit **1.500 m²** gesamter Baufläche.
+Geplant ist ein Wohnhaus mit 5 Geschossen, nicht höher als 21,50 m, mit **1.500 m²** gesamter Baufläche.
 
-1. **Gruppe:** Wohnhaus über drei Geschosse bis 21,50 m → **III.B**, Satz **21.050 TL/m²**.
+1. **Gruppe:** Wohnhaus über 3 Geschosse bis 21,50 m → **III.B**, Satz **21.050 TL/m²**.
 2. **Näherungskosten ohne MwSt.:** 1.500 m² × 21.050 TL/m² = **31.575.000 TL**.
 3. **Mit MwSt.:** Der Satz hängt vom Gebäude ab. Bei 20 %: 31.575.000 × 1,20 = **37.890.000 TL**.
 4. **Je m² (mit MwSt.):** 21.050 × 1,20 = **25.260 TL/m²**.

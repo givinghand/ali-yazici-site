@@ -2,14 +2,14 @@
 title: "How float affects a 15-day floor cycle"
 seo: "The critical path in a programme"
 description: "Work out the float in a 15-day floor programme. Compare how formwork and service delays affect the finish date."
-answer: "A delay shorter than an activity's float does not move the finish date if other conditions stay the same. In the example, preparing the service sleeves has four days of float, so a two-day delay leaves the 15-day finish unchanged. Formwork is on the critical path, so the same delay moves the finish to day 17. The critical path is the chain of activities with zero total float."
+answer: "A delay shorter than an activity's float does not move the finish date if other conditions stay the same. In the example, preparing the service sleeves has 4 days of float, so a 2-day delay leaves the 15-day finish unchanged. Formwork is on the critical path, so the same delay moves the finish to day 17. The critical path is the chain of activities with zero total float."
 date: 2026-05-15
 updated: 2026-12-22
 category: Planlama
 tags: [work-programme, critical-path, CPM, Primavera, planning]
 ---
 
-In the example the floor takes 15 days and the service sleeves have four days of float. If other conditions stay the same, a two-day delay there does not change the finish date. Apply the same delay to a critical activity: if the formwork is two days late, the floor finishes on day 17.
+In the example the floor takes 15 days and the service sleeves have 4 days of float. If other conditions stay the same, a 2-day delay there does not change the finish date. Apply the same delay to a critical activity: if the formwork is 2 days late, the floor finishes on day 17.
 
 The programme shows which activities can slip without delaying completion, provided [the logic and calendars are up to date](https://www.gao.gov/assets/d1689G.pdf).
 
@@ -29,9 +29,9 @@ Duration = quantity ÷ (number of crews × crew productivity). The productivitie
 
 The critical path is the chain of activities from start to finish **with zero total float**. Without date constraints or differing calendars, each day of delay on this chain pushes the finish date by one day. In practice you need to watch not only the critical path but also "near-critical" activities with a few days of float; a small disruption makes them critical.
 
-### Example with six activities
+### Example with 6 activities
 
-Split the structural work of one floor into six activities. Durations are working days and the first activity starts at the end of day 0.
+Split the structural work of one floor into 6 activities. Durations are working days and the first activity starts at the end of day 0.
 
 | Activity | Predecessor | Duration | ES | EF | LS | LF | Float |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -44,17 +44,17 @@ Split the structural work of one floor into six activities. Durations are workin
 
 <div data-gorsel="ag"></div>
 
-**Forward pass:** ES is the largest EF of the predecessors; EF = ES + duration. E waits for C (10) and D (6), so it starts on day 10. **Backward pass:** LF is the smallest LS of the successors; LS = LF − duration. **Total float** = latest start (LS) − earliest start (ES); it is the time that can be used without changing the finish date. **Free float** is the delay that does not affect the earliest start of the next activity: for D it is 10 − 6 = 4 days. The [crane waiting example](/en/posts/crane-waiting-time-and-crew) shows three outcomes of a two-hour stop, depending on float.
+**Forward pass:** ES is the largest EF of the predecessors; EF = ES + duration. E waits for C (10) and D (6), so it starts on day 10. **Backward pass:** LF is the smallest LS of the successors; LS = LF − duration. **Total float** = latest start (LS) − earliest start (ES); it is the time that can be used without changing the finish date. **Free float** is the delay that does not affect the earliest start of the next activity: for D it is 10 − 6 = 4 days. The [crane waiting example](/en/posts/crane-waiting-time-and-crew) shows 3 outcomes of a 2-hour stop, depending on float.
 
-The critical path is **A–B–C–E–F** and the floor takes 15 days. If the sleeves are four days late the floor is not delayed; on the fifth day the critical path runs through D. A two-day delay in formwork moves the finish to day 17.
+The critical path is **A–B–C–E–F** and the floor takes 15 days. If the sleeves are 4 days late the floor is not delayed; on the fifth day the critical path runs through D. A 2-day delay in formwork moves the finish to day 17.
 
-Enter the activities on A–B–C–E–F with headcounts in the **[three-week look-ahead template](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, record what happened by the hour in the [daily report](/en/posts/daily-site-report-guide), and read its value at month end with [earned value](/en/posts/earned-value-analysis-evm).
+Enter the activities on A–B–C–E–F with headcounts in the **[3-week look-ahead template](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, record what happened by the hour in the [daily report](/en/posts/daily-site-report-guide), and read its value at month end with [earned value](/en/posts/earned-value-analysis-evm).
 
 ## 5. Resource levelling
 
-A programme that looks right by its dependencies cannot be executed if it needs three formwork crews in the same week. Loading limited resources such as crews and cranes into the programme reveals the realistic duration. On high-rise buildings, tower crane use is often the real constraint.
+A programme that looks right by its dependencies cannot be executed if it needs 3 formwork crews in the same week. Loading limited resources such as crews and cranes into the programme reveals the realistic duration. On high-rise buildings, tower crane use is often the real constraint.
 
-Two examples with the same six activities. In the first the services crew is on another floor until day 5; in the second the formwork crew arrives two days late:
+2 examples with the same 6 activities. In the first the services crew is on another floor until day 5; in the second the formwork crew arrives 2 days late:
 
 | Levelling | Before | After | Floor finish |
 |---|---|---|---|
@@ -89,7 +89,7 @@ A forward pass gives each activity's earliest start and finish, and a backward p
 If the contract is silent, it is disputed. In practice many contracts treat float as belonging to the project, so whoever uses it first benefits. Settle this clause before signing.
 
 **How often should the programme be updated?**
-Usually monthly, alongside the payment cycle; every two weeks on fast-moving work. Each update records actual dates, re-estimates remaining durations and compares against the baseline.
+Usually monthly, alongside the payment cycle; every 2 weeks on fast-moving work. Each update records actual dates, re-estimates remaining durations and compares against the baseline.
 
 **Primavera or MS Project?**
 Primavera P6 is common on large, multi-party projects and MS Project on mid-sized work. In both, the result depends on the breakdown, dependencies and updates you enter.

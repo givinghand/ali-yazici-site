@@ -2,20 +2,20 @@
 title: "Vom Wandplan zur Abschlagsrechnung"
 seo: "Was macht das technische Büro auf der Baustelle?"
 description: "Folgen Sie einer Position durch das technische Büro: von der Zeichnung über Aufmaß und Preisanalyse bis zur Zahlung, mit Beispielaufgaben."
-answer: "Das technische Büro führt die Aufzeichnungen eines Bauprojekts zu Menge, Preis und Termin. Eine Position begleitet es in vier Schritten: Menge aus der Zeichnung ermitteln, mit dem Angebotspreis verknüpfen, die fertige Arbeit mit der Bauleitung prüfen und in die Abrechnung übernehmen. Zu seinen Aufgaben gehören auch Bauzeitenplan, Verträge und Prüfung der Nachunternehmer, Dokumentenlenkung, Preisgleitung und Schlussrechnung."
+answer: "Das technische Büro führt die Aufzeichnungen eines Bauprojekts zu Menge, Preis und Termin. Eine Position begleitet es in 4 Schritten: Menge aus der Zeichnung ermitteln, mit dem Angebotspreis verknüpfen, die fertige Arbeit mit der Bauleitung prüfen und in die Abrechnung übernehmen. Zu seinen Aufgaben gehören auch Bauzeitenplan, Verträge und Prüfung der Nachunternehmer, Dokumentenlenkung, Preisgleitung und Schlussrechnung."
 date: 2026-02-13
 updated: 2026-12-22
 category: Kariyer
 tags: [technisches Büro, Beruf, Abschlagsrechnung, Mengen, Grundlagen]
 ---
 
-Das Team der Projektsteuerung verbindet Messungen auf der Baustelle mit Bauzeitenplan, Budget und Abrechnung. Bei den Wänden eines Geschosses beginnt die Arbeit an der Zeichnung: Das technische Büro ermittelt die Menge, verknüpft sie mit dem Angebotspreis, prüft die fertige Arbeit mit der Bauleitung und übernimmt sie in die Abrechnung. So verändert sich eine Zeile über diese vier Stufen.
+Das Team der Projektsteuerung verbindet Messungen auf der Baustelle mit Bauzeitenplan, Budget und Abrechnung. Bei den Wänden eines Geschosses beginnt die Arbeit an der Zeichnung: Das technische Büro ermittelt die Menge, verknüpft sie mit dem Angebotspreis, prüft die fertige Arbeit mit der Bauleitung und übernimmt sie in die Abrechnung. So verändert sich eine Zeile über diese 4 Stufen.
 
 Das türkische *teknik ofis* vereint Rollen, die anderswo oft auf Kalkulation, Abrechnung, Terminplanung und Dokumentenlenkung verteilt sind.
 
 Baustelle und technisches Büro verfolgen dieselbe Arbeit in verschiedenen Aufzeichnungen.
 
-## Eine Wand, vier Belege
+## Eine Wand, 4 Belege
 
 | Stufe | Beleg | Beispiel |
 |---|---|---|
@@ -24,9 +24,9 @@ Baustelle und technisches Büro verfolgen dieselbe Arbeit in verschiedenen Aufze
 | 3. Baustelle | Unterschriebenes Aufmaß | Netto 14,54 m² gemessen |
 | 4. Abrechnung | Kumulierte Zusammenstellung | 14,54 × 1.000 = 14.540 TL |
 
-Die Menge aus der Zeichnung bestimmt das Budget, die auf der Baustelle gemessene die Zahlung. Die Zahlen sind Beispiele; die Messung erklärt der Beitrag [zwei Aufmaße in Einklang bringen](/de/posts/quantity-takeoff-accuracy).
+Die Menge aus der Zeichnung bestimmt das Budget, die auf der Baustelle gemessene die Zahlung. Die Zahlen sind Beispiele; die Messung erklärt der Beitrag [2 Aufmaße in Einklang bringen](/de/posts/quantity-takeoff-accuracy).
 
-## Acht Kernaufgaben
+## 8 Kernaufgaben
 
 ### 1. Aufmaß
 
@@ -42,7 +42,7 @@ Zahlung beim Auftraggeber fordern und Rechnungen der Nachunternehmer prüfen. Ei
 
 ### 4. Verträge und Nachunternehmer
 
-Technische Klauseln der Nachunternehmerverträge entwerfen und prüfen: Umfang, Preisliste, Aufmaßregeln, Abzüge. Die Checkliste dazu: [acht Klauseln im Nachunternehmervertrag](/de/posts/subcontract-review-technical-office-checklist).
+Technische Klauseln der Nachunternehmerverträge entwerfen und prüfen: Umfang, Preisliste, Aufmaßregeln, Abzüge. Die Checkliste dazu: [8 Klauseln im Nachunternehmervertrag](/de/posts/subcontract-review-technical-office-checklist).
 
 ### 5. Bauzeitenplan
 
@@ -62,7 +62,7 @@ Zeichnungen, Revisionen, Schriftverkehr und Protokolle ordnen, damit niemand nac
 
 ## Paket für Woche eins
 
-Die beste Übung für Einsteiger im technischen Büro ist ein kleines, aber vollständiges Paket. An einer einzigen Wandposition lässt es sich in fünf Tagen aufbauen:
+Die beste Übung für Einsteiger im technischen Büro ist ein kleines, aber vollständiges Paket. An einer einzigen Wandposition lässt es sich in 5 Tagen aufbauen:
 
 <div data-gorsel="paket"></div>
 

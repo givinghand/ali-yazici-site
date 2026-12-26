@@ -55,7 +55,7 @@ Au terrassement, de l’eau apparaît là où le plan n’en montre pas, et il f
 | Frais généraux et marge | 25 % | 170,00 |
 | **Prix unitaire** | | **850,00** |
 
-Le montant est de 120 × 850 = **102 000 TL**. Ensuite viennent deux approbations à ne pas confondre :
+Le montant est de 120 × 850 = **102 000 TL**. Ensuite viennent 2 approbations à ne pas confondre :
 
 - **Accord pour commencer :** l’ordre écrit du client. Il donne la date, le tracé et la quantité ; il ne fixe pas le prix.
 - **Accord sur le prix :** l’acceptation écrite de 850 TL/m. Tant qu’elle n’est pas là, le montant n’entre pas dans une situation, même si le travail est fait.

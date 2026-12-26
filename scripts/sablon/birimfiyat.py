@@ -30,7 +30,7 @@ def kur(ornek):
     IS, MS = "'İşçilik maliyeti'!", "'Makine maliyeti'!"
     bag = {'@usta': f'={IS}$J$14', '@yrd': f'={IS}$J$15', '@vinc': f'={MS}$N$7', '@vib': f'={MS}$N$8'}
     RY = ry.tablo(7, [('kod', 'Kod|Code', 'g', 'c'), ('tur', 'Tür|Type', ('l', TUR), None), ('ad', 'Tanım|Description', 'g', None), ('br', 'Birim|Unit', 'g', 'c'), ('fi', 'Fiyat (TL, KDV hariç)|Price excl. VAT', 'g', PARA), ('kay', 'Kaynak|Source', 'g', None), ('tar', 'Fiyat tarihi|Dated', 'g', TARIH), ('yas', 'Yaşı (gün)|Age (days)', '=IF([tar]="","",$D$5-[tar])', '0'),
-                      ('uy', 'Kontrol|Check', '=IF([kod]="","",IF(COUNTIF([kod:],[kod])>1,"Kod iki kez yazılmış / Duplicate code",IF(N([fi])<=0,"Fiyat yok / No price",IF([tar]="","Tarih yok / No date",IF([yas]>$G$5,"Fiyat eski, güncelleyin / Out of date","")))))', 'u')], 120,
+                      ('uy', 'Kontrol|Check', '=IF([kod]="","",IF(COUNTIF([kod:],[kod])>1,"Kod 2 kez yazılmış / Duplicate code",IF(N([fi])<=0,"Fiyat yok / No price",IF([tar]="","Tarih yok / No date",IF([yas]>$G$5,"Fiyat eski, güncelleyin / Out of date","")))))', 'u')], 120,
                   [(a, TUR[b], c, d, bag.get(e, e), f, T(2026, 11, 20 + i % 8) if i != 5 else T(2026, 8, 14)) for i, (a, b, c, d, e, f) in enumerate(RAYIC)], suz=True)
     k.dondur(ry, 'D8', 7)
 

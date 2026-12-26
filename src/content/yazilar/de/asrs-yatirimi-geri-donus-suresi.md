@@ -11,7 +11,7 @@ tags: [AS/RS, Automatiklager, Amortisation, Investition, Kosten]
 
 Wie lange braucht die Ersparnis, um die Mehrkosten der Automatisierung gegenüber einem konventionellen Lager zu decken? Kostet die konventionelle Lösung 13 Millionen € und die automatische 21,5 Millionen €, zählt die Differenz von **8,5 Millionen €**. Bei einer jährlichen Nettoersparnis von 1.632.000 € ist sie nach etwa **5,2 Jahren** zurückverdient.
 
-Teilt man den vollen Preis des Automatiklagers durch dieselbe Ersparnis, kommen 13,2 Jahre heraus. Die beiden Zahlen beantworten zwei Fragen: Die eine misst den Aufpreis für die Automatisierung, die andere die gesamte Investition. Fragen Sie bei jedem Angebot und jeder Präsentation, welche gemeint ist.
+Teilt man den vollen Preis des Automatiklagers durch dieselbe Ersparnis, kommen 13,2 Jahre heraus. Die beiden Zahlen beantworten 2 Fragen: Die eine misst den Aufpreis für die Automatisierung, die andere die gesamte Investition. Fragen Sie bei jedem Angebot und jeder Präsentation, welche gemeint ist.
 
 Alle Beträge hier sind **Beispielwerte**, die den Rechenweg zeigen; sie gehören zu keinem bestimmten Projekt.
 
@@ -27,7 +27,7 @@ Das Ergebnis ist eine Zeit in Jahren. Verwechseln Sie es nicht mit der Kapitalre
 
 ## Eingaben im Beispiel
 
-Für einen Bedarf von 55.000 Paletten werden zwei Lösungen verglichen: ein AS/RS in Silobauweise und ein konventionelles Lager mit Staplern.
+Für einen Bedarf von 55.000 Paletten werden 2 Lösungen verglichen: ein AS/RS in Silobauweise und ein konventionelles Lager mit Staplern.
 
 | Investition | Betrag |
 |---|---:|
@@ -35,7 +35,7 @@ Für einen Bedarf von 55.000 Paletten werden zwei Lösungen verglichen: ein AS/R
 | Konventionelles Lager gleicher Kapazität, mit Regalen und Staplern | 13.000.000 € |
 | **Mehrinvestition** | **8.500.000 €** |
 
-Die Zahl für das AS/RS ist das Referenzszenario des [Kostenwerkzeugs](/de/tools/asrs-turnkey). Was darin enthalten ist, steht unter [was zwei Gassen mehr kosten](/de/posts/what-drives-asrs-warehouse-cost); den konventionellen Wert ersetzen Sie durch Ihr eigenes Angebot.
+Die Zahl für das AS/RS ist das Referenzszenario des [Kostenwerkzeugs](/de/tools/asrs-turnkey). Was darin enthalten ist, steht unter [was 2 Gassen mehr kosten](/de/posts/what-drives-asrs-warehouse-cost); den konventionellen Wert ersetzen Sie durch Ihr eigenes Angebot.
 
 | Jährliche Ersparnis | Rechnung | Betrag |
 |---|---|---:|
@@ -65,7 +65,7 @@ Die einfache Rechnung behandelt einen Euro im fünften Jahr wie einen Euro heute
 
 Wie Spiele und Gerätezahl berechnet werden, erklärt [Was ist ein AS/RS?](/de/posts/what-is-asrs-automated-warehouse).
 
-## Fünf Szenarien
+## 5 Szenarien
 
 | Szenario | Ersparnis | Kosten | Netto | Amortisation |
 |---|---:|---:|---:|---:|
@@ -84,7 +84,7 @@ In diesem Beispiel verändern die **Flächenkosten** die Zeit am stärksten. Das
 ## Was in den Zahlen fehlt
 
 - **Wirkungen außerhalb der Lagerung:** Energie im Kühllager oder Rückverfolgbarkeit in der Pharmabranche nur ansetzen, wenn sie messbar sind.
-- **Übergangszeit:** Während der Inbetriebnahme laufen zwei Lager parallel; einige Monate doppelte Miete kommen zur Mehrinvestition.
+- **Übergangszeit:** Während der Inbetriebnahme laufen 2 Lager parallel; einige Monate doppelte Miete kommen zur Mehrinvestition.
 - **Ausfallrisiko:** Bei einem Verfügbarkeitsziel von 98 % brauchen die übrigen 2 % einen manuellen Plan und einen Betrag.
 - **Steuern und Förderung:** Eine Investitionsförderung kann die Zeit verkürzen. Lassen Sie sie aus dem Grundfall, bis sie zugesagt ist.
 

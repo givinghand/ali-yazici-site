@@ -9,9 +9,9 @@ category: Maliyet
 tags: [estantería, almacén, estantería para palés, AS/RS, conceptos básicos]
 ---
 
-¿Con qué frecuencia hay que llegar a un palé concreto y cuál debe salir primero? Suponga que tres lotes de un producto comparten un canal: ¿se puede sacar el que sale antes sin mover los de delante? Empiece por ahí y después compare el número de ubicaciones y los movimientos por hora.
+¿Con qué frecuencia hay que llegar a un palé concreto y cuál debe salir primero? Suponga que 3 lotes de un producto comparten un canal: ¿se puede sacar el que sale antes sin mover los de delante? Empiece por ahí y después compare el número de ubicaciones y los movimientos por hora.
 
-## Antes, tres ideas básicas
+## Antes, 3 ideas básicas
 
 - **Acceso:** ¿se puede llegar a cada palé sin mover otro?
 - **Densidad:** ¿cuántos palés caben en la misma superficie?
@@ -34,17 +34,17 @@ Cada palé da a un pasillo y la carretilla llega directamente.
 
 ## 2. Doble fondo
 
-Estantería convencional de dos palés de fondo. Para llegar al de atrás hay que sacar el de delante. Necesita una carretilla retráctil con horquillas telescópicas.
+Estantería convencional de 2 palés de fondo. Para llegar al de atrás hay que sacar el de delante. Necesita una carretilla retráctil con horquillas telescópicas.
 
 - **Ventajas:** menos pasillos, mejor uso de la superficie.
 - **Inconvenientes:** el acceso baja al 50 %.
-- **Para:** almacenes con al menos dos palés de cada producto.
+- **Para:** almacenes con al menos 2 palés de cada producto.
 
 <div data-gorsel="raf"></div>
 
 ## 3. Estantería compacta (drive-in)
 
-La carretilla **entra en** la estantería. Los palés van uno tras otro sobre carriles. Drive-in tiene una sola entrada (LIFO); drive-through se abre por los dos lados (FIFO).
+La carretilla **entra en** la estantería. Los palés van uno tras otro sobre carriles. Drive-in tiene una sola entrada (LIFO); drive-through se abre por los 2 lados (FIFO).
 
 - **Ventajas:** densidad muy alta; ahorro de energía en cámaras frigoríficas.
 - **Inconvenientes:** la carretilla trabaja dentro de la estantería y el riesgo de daños es alto; acceso limitado.
@@ -102,7 +102,7 @@ Sistemas de hasta 30–40 metros de altura en los que transelevadores o shuttles
 
 La columna de coste relativo es solo orientativa; el precio real depende de la carga, la altura, la zona sísmica y el alcance.
 
-## Un almacén, cinco opciones
+## Un almacén, 5 opciones
 
 La forma correcta de comparar es dar a todas la misma necesidad. Ejemplo: **1.000 productos, 5.000 palés, palés de 80 × 120 cm, cargas de 1.000 kg, 60 movimientos por hora y FIFO obligatorio.** Son 5 palés por producto de media, y esa cifra decide casi todo el resultado.
 
@@ -112,11 +112,11 @@ La forma correcta de comparar es dar a todas la misma necesidad. Ejemplo: **1.00
 | Doble fondo | En el límite | Con 5 palés por producto un canal queda medio vacío y el palé de atrás exige un movimiento más. |
 | Drive-in | No | Un canal de 6 de fondo y 4 de altura guarda 24 palés de un solo producto. 1.000 productos necesitarían 24.000 ubicaciones. |
 | Shuttle | No | La lógica del canal es la misma; empieza a tener sentido a partir de 20 palés por producto. |
-| AS/RS (un fondo) | Sí | Llega a cada palé y ocupa poco con pasillos estrechos. Se adelanta cuando el suelo es caro o el almacén trabaja a más de dos turnos. |
+| AS/RS (un fondo) | Sí | Llega a cada palé y ocupa poco con pasillos estrechos. Se adelanta cuando el suelo es caro o el almacén trabaja a más de 2 turnos. |
 
-Aquí la decisión queda entre dos: **convencional** y **AS/RS de un fondo**. Con 50 palés por producto en vez de 5, irían delante la compacta y el shuttle. Si se queda con la automatización, ponga sus medidas para un escenario de 5.000 palés en la [herramienta de coste AS/RS](/es/tools/asrs-turnkey) y calcule el retorno con el [artículo sobre recuperación](/es/posts/asrs-payback-period).
+Aquí la decisión queda entre 2: **convencional** y **AS/RS de un fondo**. Con 50 palés por producto en vez de 5, irían delante la compacta y el shuttle. Si se queda con la automatización, ponga sus medidas para un escenario de 5.000 palés en la [herramienta de coste AS/RS](/es/tools/asrs-turnkey) y calcule el retorno con el [artículo sobre recuperación](/es/posts/asrs-payback-period).
 
-## Cinco preguntas previas
+## 5 preguntas previas
 
 1. ¿Cuántos productos distintos (SKU) y cuántos palés de cada uno?
 2. ¿Cuántos palés entran y salen al día?

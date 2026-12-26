@@ -1,8 +1,8 @@
 ---
-title: "Warum zwei Methoden der Preisgleitung verschiedene Beträge liefern"
+title: "Warum 2 Methoden der Preisgleitung verschiedene Beträge liefern"
 seo: "Wie wird die Preisgleitung berechnet?"
 description: "Warum weichen allgemeiner und gewichteter Index bei 10 Millionen TL ab? Die Wirkung von Monat, Gewicht und Rundung."
-answer: "Bei öffentlichen Bauaufträgen in der Türkei gilt für die Preisgleitung F = An × B × (Pn − 1). An ist der Betrag, für den sie gilt, B ein fester Beiwert (0,90) und Pn das Indexverhältnis. In der allgemeinen Methode kommt Pn aus einem Index, in der gewichteten aus acht Gliedern mit den Gewichten der Vergabeunterlagen. Im Beispiel mit 10 Millionen TL unterscheiden sich die Ergebnisse um 582.976,35 TL. Welche Methode gilt, bestimmen Vertrag und Vergabeunterlagen."
+answer: "Bei öffentlichen Bauaufträgen in der Türkei gilt für die Preisgleitung F = An × B × (Pn − 1). An ist der Betrag, für den sie gilt, B ein fester Beiwert (0,90) und Pn das Indexverhältnis. In der allgemeinen Methode kommt Pn aus einem Index, in der gewichteten aus 8 Gliedern mit den Gewichten der Vergabeunterlagen. Im Beispiel mit 10 Millionen TL unterscheiden sich die Ergebnisse um 582.976,35 TL. Welche Methode gilt, bestimmen Vertrag und Vergabeunterlagen."
 date: 2026-04-24
 updated: 2026-12-22
 category: Maliyet
@@ -48,7 +48,7 @@ Manche Verträge schreiben statt der gewichteten Formel den **allgemeinen Index*
 
 ## Ein Beispiel
 
-Die Vergabe fand im November 2025 statt, und der Plan sieht für November 2026 Arbeit im Wert von 10.000.000 TL vor. Dieselbe Rechnung ergibt mit den zwei Methoden zwei Ergebnisse:
+Die Vergabe fand im November 2025 statt, und der Plan sieht für November 2026 Arbeit im Wert von 10.000.000 TL vor. Dieselbe Rechnung ergibt mit den 2 Methoden 2 Ergebnisse:
 
 | | Allgemeiner Index | Gewichtete Formel |
 |---|---:|---:|
@@ -65,7 +65,7 @@ Die Vergabe fand im November 2025 statt, und der Plan sieht für November 2026 A
 | Pn − 1, Steigerung | 1,279969 − 1 = 0,279969 |
 | **F = An × B × (Pn − 1)** | **10.000.000 × 0,90 × 0,279969 ≈ 2.519.721 TL** |
 
-Pn ist in der Tabelle auf sechs Stellen gerundet, deshalb weicht die Rechnung von Hand um einige Lira ab; das Werkzeug nutzt den ungerundeten Beiwert. Prüfen Sie in den Vergabeunterlagen, wie viele Stellen die amtliche Rechnung verwendet.
+Pn ist in der Tabelle auf 6 Stellen gerundet, deshalb weicht die Rechnung von Hand um einige Lira ab; das Werkzeug nutzt den ungerundeten Beiwert. Prüfen Sie in den Vergabeunterlagen, wie viele Stellen die amtliche Rechnung verwendet.
 
 Die gewichtete Spalte nutzt Beispielgewichte: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (Diesel) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Der Unterschied von 582.976,35 TL entsteht, weil der Korb aus diesen Gewichten schneller stieg als der allgemeine Index; andere Gewichte können das Ergebnis umkehren. Lesen Sie die geltende Methode im Vertrag, nicht aus der Höhe des Ergebnisses.
 
@@ -86,7 +86,7 @@ Das Minuszeichen ist kein Fehler; es zeigt, dass der Index seit dem Vergabemonat
 
 1. **Den Index des Rechnungsmonats nehmen.** Es zählt der Monat im Bauzeitenplan. Liegt der Verzug beim Auftragnehmer, gilt der **niedrigere** Index von Planmonat und tatsächlichem Monat.
 2. **Mit Beispielgewichten rechnen.** Die Beiwerte sind Teil des Vertrags; nur die Werte der Unterlagen zählen.
-3. **Die falsche Indexzeile lesen.** Verrutschte Zeilencodes in den Untergruppen sind ein häufiger Fehler. Zwei Personen sollten prüfen, dass jeden Monat dieselbe Tabelle und Zeile gelesen wird.
+3. **Die falsche Indexzeile lesen.** Verrutschte Zeilencodes in den Untergruppen sind ein häufiger Fehler. 2 Personen sollten prüfen, dass jeden Monat dieselbe Tabelle und Zeile gelesen wird.
 4. **Den Basismonat mit dem Vertragsmonat verwechseln.** Basismonat ist der Monat des Vergabetags (Angebotstags).
 5. **Die Gleitung im Cashflow vergessen.** Bei hoher Teuerung erreicht sie einen spürbaren Teil der Zahlung; fehlt sie im Finanzplan, wird das Betriebskapital unerwartet knapp.
 

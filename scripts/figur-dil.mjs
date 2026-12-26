@@ -29,7 +29,7 @@ const S = {
   'Request and': ['Anforderung,', 'Demande et', 'Pedido y', 'الطلب', 'Заявка,'], 'issue slip': ['Ausgabeschein', 'bon de sortie', 'vale de salida', 'وسند الصرف', 'расх. накладная'], 'In the main': ['Im eigenen', 'Au magasin', 'En el', 'في مخزن', 'На складе'], store: ['Lager', 'du chantier', 'almacén', 'الموقع', 'площадки'],
   Weekly: ['Gemeinsame', 'Comptage de', 'Recuento', 'جرد', 'Пересчёт'], 'joint count': ['Wochenzählung', 'la semaine', 'semanal', 'أسبوعي', 'за неделю'], 'With the': ['Beim Nach-', 'Chez le', 'Con el', 'لدى', 'У'], '|subcontractor': ['unternehmer', 'sous-traitant', 'subcontratista', 'مقاول الباطن', 'субподрядчика'],
   'Pallet beam KR-27, pieces': ['Palettenträger KR-27, Stück', 'Lisse à palettes KR-27, pièces', 'Larguero de palé KR-27, piezas', 'عارضة المنصة KR-27، قطعة', 'Паллетная балка KR-27, шт.'],
-  'Four inventory quantities and the checks between them': ['Vier Bestandsmengen und die Prüfungen dazwischen', 'Quatre quantités du stock et les contrôles entre elles', 'Cuatro cantidades del inventario y los controles entre ellas', 'أربع كميات للمخزون ونقاط الفحص بينها', 'Четыре количества учёта и проверки между ними'],
+  '4 inventory quantities and the checks between them': ['4 Bestandsmengen und die Prüfungen dazwischen', '4 quantités du stock et les contrôles entre elles', '4 cantidades del inventario y los controles entre ellas', '4 كميات للمخزون ونقاط الفحص بينها', '4 количества учёта и проверки между ними'],
 };
 const YEREL = { de: 'de-DE', fr: 'fr-FR', es: 'de-DE', ar: 'en-US', ru: 'ru-RU' };
 // Arapça metin sağdan sola yalıtılır; SVG'deki hizalama değişmez.

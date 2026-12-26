@@ -1,20 +1,20 @@
 ---
 title: "AS/RS testinde 15 dakikalık duruş kimin hesabına yazılır?"
 seo: "ASRS testinde duruş kaydı ve kullanılabilirlik"
-description: "Bir saatlik kabul denemesinde makine arızasını ve palet beklemesini ayırın. Aynı duruşların iki ölçüm kuralıyla neden %90 ve %75 verdiğini görün."
-answer: "Cevap, test sınırını tarif eden sözleşme maddesindedir. Sınır yalnızca istif makinesiyse girişteki palet beklemesi dış bekleme sayılıp süreden çıkarılır; sınır deponun tamamıysa aynı bekleme sistemin duruşudur. Bu yüzden yüzde hesaplanmadan önce duruşların başlangıcı, bitişi, nedeni ve sorumlusu iki tarafça onaylanır."
+description: "Bir saatlik kabul denemesinde makine arızasını ve palet beklemesini ayırın. Aynı duruşların 2 ölçüm kuralıyla neden %90 ve %75 verdiğini görün."
+answer: "Cevap, test sınırını tarif eden sözleşme maddesindedir. Sınır yalnızca istif makinesiyse girişteki palet beklemesi dış bekleme sayılıp süreden çıkarılır; sınır deponun tamamıysa aynı bekleme sistemin duruşudur. Bu yüzden yüzde hesaplanmadan önce duruşların başlangıcı, bitişi, nedeni ve sorumlusu 2 tarafça onaylanır."
 date: 2026-12-22
 category: Kalite
 tags: [AS/RS, kabul-testi, kullanılabilirlik, otomatik-depo, istif-makinesi, kayıt]
 ---
 
-Bir saatlik denemede makine beş dakika arızalıydı. On dakika da girişte palet bekledi. Tutanakta hangi süreyi kullanacağız?
+Bir saatlik denemede makine 5 dakika arızalıydı. 10 dakika da girişte palet bekledi. Tutanakta hangi süreyi kullanacağız?
 
-Yüzdeyi hesaplamadan önce iki şeyi yazın: testin nerede başlayıp nerede bittiğini ve her duruşun kime ait olduğunu. Aşağıdaki saatler ve oranlar temsilîdir; belirli bir tesisin test kaydı değildir.
+Yüzdeyi hesaplamadan önce 2 şeyi yazın: testin nerede başlayıp nerede bittiğini ve her duruşun kime ait olduğunu. Aşağıdaki saatler ve oranlar temsilîdir; belirli bir tesisin test kaydı değildir.
 
 ## Önce test sınırı
 
-Aynı on dakika, sınırı nereye çizdiğinize göre ya dış bekleme ya da sistem duruşu olur.
+Aynı 10 dakika, sınırı nereye çizdiğinize göre ya dış bekleme ya da sistem duruşu olur.
 
 ![AS/RS testinde ölçüm sınırı: istif makinesi ve deponun tamamı](/yazilar/saha/test-siniri-tr.svg)
 
@@ -31,9 +31,9 @@ Test 10.00–11.00 arasında yapılıyor. Operatör, konveyör ekibi ve yazılı
 | D2 | 10.20–10.30 | 10 dk | Girişte palet yok, makine hazır bekliyor | Operatör |
 | D3 | 10.22–10.26 | 4 dk | Yeni görev gelmedi | Yazılım |
 
-Üç satırı toplarsanız 19 dakika çıkar. Oysa D3, D2’nin içindedir: palet gelmediği için yazılım da yeni görev vermemiştir. Aynı dakikalar ikinci kez sayılmaz ve toplam duruş **15 dakikadır**. D3 satırını silmeyin; yanına “D2 ile çakışıyor, süreye eklenmedi” yazın.
+3 satırı toplarsanız 19 dakika çıkar. Oysa D3, D2’nin içindedir: palet gelmediği için yazılım da yeni görev vermemiştir. Aynı dakikalar 2. kez sayılmaz ve toplam duruş **15 dakikadır**. D3 satırını silmeyin; yanına “D2 ile çakışıyor, süreye eklenmedi” yazın.
 
-## Aynı kayıt, iki sonuç
+## Aynı kayıt, 2 sonuç
 
 | | Kural A: yalnız istif makinesi | Kural B: deponun tamamı |
 |---|---|---|
@@ -44,7 +44,7 @@ Test 10.00–11.00 arasında yapılıyor. Operatör, konveyör ekibi ve yazılı
 | Çalışılan süre | 45 dk | 45 dk |
 | **Kullanılabilirlik** | **45 ÷ 50 = %90** | **45 ÷ 60 = %75** |
 
-İki sonuç da doğru hesaplanmıştır, fakat farklı soruları cevaplar. Tutanağa yalnızca “%90” yazılırsa altı ay sonra kimse hangi sınırın kullanıldığını bilemez.
+2 sonuç da doğru hesaplanmıştır, fakat farklı soruları cevaplar. Tutanağa yalnızca “%90” yazılırsa 6 ay sonra kimse hangi sınırın kullanıldığını bilemez.
 
 ## Payda kontrolü
 
@@ -58,8 +58,8 @@ Test bittiğinde önce süreleri, sonra oranı imzalatın:
 
 1. Ham kayıtları (makine günlüğü, yazılım günlüğü, el notu) aynı saat ayarıyla yan yana koyun.
 2. Çakışan satırları işaretleyin, tek süreye indirin.
-3. Her duruşun nedenini ve sorumlusunu iki tarafın temsilcisi onaylasın. Anlaşılmayan satır “itirazlı” kalsın.
-4. İtirazlı satır varsa oranı iki türlü hesaplayıp ikisini de tutanağa yazın.
+3. Her duruşun nedenini ve sorumlusunu 2 tarafın temsilcisi onaylasın. Anlaşılmayan satır “itirazlı” kalsın.
+4. İtirazlı satır varsa oranı 2 türlü hesaplayıp ikisini de tutanağa yazın.
 5. Test süresinin, örnek sayısının ve hedef oranın sözleşmedeki maddesini belirtin.
 
 Bir saatlik deneme kaydı düzenini sınamak içindir. Kabul oranı için sözleşmede ya da seçilen yöntemde yazan süreyi kullanın. Yöntemler (FEM 9.222 ve VDI 4486) arasındaki farkı [AS/RS standartları](/yazilar/asrs-standartlari-fem-en-rehberi) yazısında bulabilirsiniz. Palet beklemesinin kaynağını bulmak ayrı bir iştir; onun için [palet izini sürme](/yazilar/wms-wcs-plc-palet-izi) örneğine bakın.

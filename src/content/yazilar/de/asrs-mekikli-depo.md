@@ -8,7 +8,7 @@ category: Maliyet
 tags: [AS/RS, Shuttle, Shuttle-Regal, Lager, Regal]
 ---
 
-Im Lager mit Regalbediengerät arbeitet ein Gerät je Gasse; ist es belegt, wartet die nächste Palette. Das Shuttle-Lager verteilt diese Arbeit auf die Ebenen. Auf fünf Ebenen können fünf Fahrzeuge gleichzeitig fahren. Die Grenze setzt dann der Lift.
+Im Lager mit Regalbediengerät arbeitet ein Gerät je Gasse; ist es belegt, wartet die nächste Palette. Das Shuttle-Lager verteilt diese Arbeit auf die Ebenen. Auf 5 Ebenen können 5 Fahrzeuge gleichzeitig fahren. Die Grenze setzt dann der Lift.
 
 ## So arbeitet das System
 
@@ -19,14 +19,14 @@ Im Lager mit Regalbediengerät arbeitet ein Gerät je Gasse; ist es belegt, wart
 3. Das **Shuttle** verlässt das Trägerfahrzeug, fährt mit der Palette in den Kanal und setzt sie auf dem freien Platz ab.
 4. Beim Auslagern läuft es umgekehrt.
 
-Manche Systeme haben kein Trägerfahrzeug; ein Vier-Wege-Shuttle fährt in Gasse und Kanal. Im Vorentwurf zählt beides als Fahrzeug je Ebene plus Lift.
+Manche Systeme haben kein Trägerfahrzeug; ein 4-Wege-Shuttle fährt in Gasse und Kanal. Im Vorentwurf zählt beides als Fahrzeug je Ebene plus Lift.
 
 ## Maße des Moduls
 
 <div data-gorsel="asrs-mekik-modul"></div>
 
 - **Kanaltiefe:** Zahl der Paletten hintereinander. Das ist die wichtigste Entscheidung bei diesem Typ, sie reicht von wenigen bis zu 20 Paletten.
-- **Kanalbreite:** eine Palette plus Platz für die Schienen auf beiden Seiten. Anders als im Regal mit Regalbediengerät teilen sich nicht drei Paletten ein Feld, jeder Kanal hat eigene Schienen.
+- **Kanalbreite:** eine Palette plus Platz für die Schienen auf beiden Seiten. Anders als im Regal mit Regalbediengerät teilen sich nicht 3 Paletten ein Feld, jeder Kanal hat eigene Schienen.
 - **Ebenenabstand:** Höhe von Palette und Ladung plus Höhe von Shuttle und Schiene. Bei gleicher Palette ist er deshalb etwas größer.
 - **Gassenbreite:** richtet sich nach Trägerfahrzeug und Palette.
 

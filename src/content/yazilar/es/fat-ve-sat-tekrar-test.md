@@ -24,7 +24,7 @@ No toda, pero tampoco ninguna. Vaya fila por fila: ¿qué se probó en fábrica 
 
 Un acta FAT acorta el SAT; no lo sustituye. Para acortarlo debe decir qué se probó y en qué condiciones. Un formulario que solo pone «apto» no ayuda en obra.
 
-## Cuatro preguntas de cambio
+## 4 preguntas de cambio
 
 Para cada punto cerrado en fábrica, pregunte en obra:
 
@@ -33,7 +33,7 @@ Para cada punto cerrado en fábrica, pregunte en obra:
 3. **¿La misma carga?** ¿Coinciden tipo de palé, altura de carga y peso con la prueba de fábrica?
 4. **¿La misma interfaz?** ¿Ha cambiado el equipo anterior o posterior, el nivel, la velocidad o la lista de señales?
 
-Si las cuatro respuestas son «igual», el punto sigue cerrado. Si una es «ha cambiado», anote a qué medición afecta.
+Si las 4 respuestas son «igual», el punto sigue cerrado. Si una es «ha cambiado», anote a qué medición afecta.
 
 ## Ejemplo: control de gálibo
 
@@ -47,7 +47,7 @@ El pórtico de control se probó en fábrica con un palé de 1.200 × 800 mm y 1
 | Leer el código de barras | 100 de 100 etiquetas leídas | Mismas etiquetas y mismo lector | No se repite, vale el acta FAT |
 | Marco del pórtico según plano | Informe de medidas, n.º de serie BK-07 | Mismo número de serie, sin daños de transporte | Revisión visual, vale el acta FAT |
 
-De cinco puntos de un solo pórtico, dos valieron tal cual, uno se repitió abreviado, otro completo y otro se probó por primera vez en obra. «Se repitió el control de gálibo» borra esa diferencia.
+De 5 puntos de un solo pórtico, 2 valieron tal cual, uno se repitió abreviado, otro completo y otro se probó por primera vez en obra. «Se repitió el control de gálibo» borra esa diferencia.
 
 ## Decidir si se repite
 
@@ -65,7 +65,7 @@ No decida solo que bastan menos ensayos. Escriba el motivo y pida la aprobación
 
 - el informe FAT, con número de serie y versión de software,
 - la lista de piezas y ajustes cambiados tras el envío,
-- la tabla de cuatro columnas de arriba, una fila por requisito,
+- la tabla de 4 columnas de arriba, una fila por requisito,
 - los resultados en bruto de las pruebas repetidas, con los fallos,
 - los puntos abiertos y su número en la [lista de repasos](/es/templates/snag-list).
 
@@ -80,4 +80,4 @@ No. Busque en la nota de versión las funciones que cambiaron y repita las prueb
 Puede bastar, pero tarda más y los defectos se corrigen en obra. Una pieza que en fábrica se cambia en un día puede convertirse en una espera de envío. Prevea ese tiempo en el plan SAT.
 
 **¿Quién cierra un punto que falló en obra?**
-La empresa que reparó lo comunica como «corregido»; lo firma la persona autorizada que presenció la repetición. Mantenga los dos pasos separados en la lista.
+La empresa que reparó lo comunica como «corregido»; lo firma la persona autorizada que presenció la repetición. Mantenga los 2 pasos separados en la lista.

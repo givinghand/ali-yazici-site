@@ -8,13 +8,13 @@ category: Kalite
 tags: [AS/RS, essai de réception, disponibilité, entrepôt automatisé, transstockeur, relevés]
 ---
 
-Pendant un essai d’une heure, le transstockeur s’est arrêté cinq minutes. Il a aussi attendu dix minutes une palette à l’entrée. Quel chiffre faut-il écrire dans le rapport d’essai ?
+Pendant un essai d’une heure, le transstockeur s’est arrêté 5 minutes. Il a aussi attendu 10 minutes une palette à l’entrée. Quel chiffre faut-il écrire dans le rapport d’essai ?
 
-Notez deux choses avant de calculer un pourcentage : où commence et où finit l’essai, et à qui revient chaque arrêt. Les temps et les taux ci-dessous sont des exemples et ne viennent d’aucune installation précise.
+Notez 2 choses avant de calculer un pourcentage : où commence et où finit l’essai, et à qui revient chaque arrêt. Les temps et les taux ci-dessous sont des exemples et ne viennent d’aucune installation précise.
 
 ## La limite de l’essai
 
-Les mêmes dix minutes deviennent une attente externe ou un arrêt du système, selon l’endroit où vous tracez la limite.
+Les mêmes 10 minutes deviennent une attente externe ou un arrêt du système, selon l’endroit où vous tracez la limite.
 
 ![Limite de mesure dans un essai AS/RS : le transstockeur seul et l’entrepôt entier](/yazilar/saha/test-siniri-fr.svg)
 
@@ -31,9 +31,9 @@ L’essai va de 10:00 à 11:00. L’opérateur, l’équipe des convoyeurs et l�
 | D2 | 10:20–10:30 | 10 min | Pas de palette à l’entrée, transstockeur prêt et en attente | Opérateur |
 | D3 | 10:22–10:26 | 4 min | Aucune nouvelle tâche reçue | Logiciel |
 
-En additionnant les trois lignes, on obtient 19 minutes. Mais D3 se trouve à l’intérieur de D2 : sans palette, le logiciel n’avait pas de tâche à donner. Les mêmes minutes ne se comptent pas deux fois, l’arrêt total est donc de **15 minutes**. Gardez la ligne D3 et notez à côté : « recouvre D2, non ajouté ».
+En additionnant les 3 lignes, on obtient 19 minutes. Mais D3 se trouve à l’intérieur de D2 : sans palette, le logiciel n’avait pas de tâche à donner. Les mêmes minutes ne se comptent pas 2 fois, l’arrêt total est donc de **15 minutes**. Gardez la ligne D3 et notez à côté : « recouvre D2, non ajouté ».
 
-## Un relevé, deux résultats
+## Un relevé, 2 résultats
 
 | | Règle A : transstockeur seul | Règle B : entrepôt entier |
 |---|---|---|
@@ -44,7 +44,7 @@ En additionnant les trois lignes, on obtient 19 minutes. Mais D3 se trouve à l�
 | Temps de marche | 45 min | 45 min |
 | **Disponibilité** | **45 ÷ 50 = 90 %** | **45 ÷ 60 = 75 %** |
 
-Les deux résultats sont justes, mais ils répondent à des questions différentes. Si le rapport indique seulement « 90 % », personne ne saura dans six mois quelle limite a été utilisée.
+Les 2 résultats sont justes, mais ils répondent à des questions différentes. Si le rapport indique seulement « 90 % », personne ne saura dans 6 mois quelle limite a été utilisée.
 
 ## Vérifier le dénominateur
 
@@ -58,8 +58,8 @@ Faites ce contrôle : **temps de marche + arrêts comptés + temps exclu = temp
 
 1. Mettez côte à côte les relevés bruts (transstockeur, logiciel, notes manuscrites) sur la même horloge.
 2. Repérez les lignes qui se recouvrent et ramenez-les à une seule durée.
-3. Faites valider par les représentants des deux parties la cause et le responsable de chaque arrêt. Une ligne contestée reste marquée « contestée ».
-4. Si une ligne est contestée, calculez le taux des deux façons et mettez les deux dans le rapport.
+3. Faites valider par les représentants des 2 parties la cause et le responsable de chaque arrêt. Une ligne contestée reste marquée « contestée ».
+4. Si une ligne est contestée, calculez le taux des 2 façons et mettez les deux dans le rapport.
 5. Citez la clause du contrat qui fixe la durée de l’essai, le nombre d’échantillons et le taux visé.
 
 Un essai d’une heure sert à éprouver le relevé lui-même. Pour le taux de réception, prenez la durée prévue au contrat ou par la méthode choisie. L’article sur les [normes AS/RS](/fr/posts/asrs-standards-guide-fem-en-vdi) explique la différence entre FEM 9.222 et VDI 4486. Chercher pourquoi la palette était en retard est un autre travail ; voyez l’[exemple de suivi d’une palette](/fr/posts/wms-wcs-plc-pallet-trace).

@@ -2,7 +2,7 @@
 title: "Comment mettre en place un suivi de stock sur chantier ?"
 seo: "Suivi de stock sur chantier : charpente métallique et AS/RS"
 description: "Suivre dans une seule liste de codes la quantité à faire, reçue et remise au sous-traitant, avec contrôles, clauses et dates de livraison."
-answer: "Pour chaque code produit, on suit trois quantités : le total à faire, la quantité reçue sur le chantier et celle remise à l’équipe de montage acier. Les écarts montrent si le matériel est à l’usine, au magasin ou chez le sous-traitant. Le responsable de stock du sous-traitant rend compte chaque jour à l’entreprise générale, et un comptage commun vérifie le relevé chaque semaine. La prochaine livraison se calcule d’après le nombre de jours que tiendra le matériel sur place."
+answer: "Pour chaque code produit, on suit 3 quantités : le total à faire, la quantité reçue sur le chantier et celle remise à l’équipe de montage acier. Les écarts montrent si le matériel est à l’usine, au magasin ou chez le sous-traitant. Le responsable de stock du sous-traitant rend compte chaque jour à l’entreprise générale, et un comptage commun vérifie le relevé chaque semaine. La prochaine livraison se calcule d’après le nombre de jours que tiendra le matériel sur place."
 date: 2026-12-24
 category: Saha notları
 tags: [stock, suivi des matériaux, livraisons, sous-traitant, montage acier, entrepôt automatisé]
@@ -10,11 +10,11 @@ tags: [stock, suivi des matériaux, livraisons, sous-traitant, montage acier, en
 
 Il y a 11 400 lisses sur le chantier et l’équipe est quand même à l’arrêt. Elle n’attend pas une lisse mais un contreventement sismique.
 
-La charpente métallique comprend beaucoup de produits : quinze types de boulons, écrous, lisses, montants, poteaux sismiques, contreventements, profils sigma. Le tonnage total ne dit pas lequel manquera d’abord. Le système ci-dessous suit chaque produit par code, de l’usine jusqu’au lieu de pose. Codes et quantités de l’exemple sont fictifs.
+La charpente métallique comprend beaucoup de produits : 15 types de boulons, écrous, lisses, montants, poteaux sismiques, contreventements, profils sigma. Le tonnage total ne dit pas lequel manquera d’abord. Le système ci-dessous suit chaque produit par code, de l’usine jusqu’au lieu de pose. Codes et quantités de l’exemple sont fictifs.
 
-## Trois quantités
+## 3 quantités
 
-Gardez trois quantités pour chaque code :
+Gardez 3 quantités pour chaque code :
 
 1. **Total à faire :** combien de pièces demande la conception approuvée ?
 2. **Reçu sur le chantier :** combien sont arrivées, comptées et acceptées en bon état ?
@@ -22,7 +22,7 @@ Gardez trois quantités pour chaque code :
 
 Un quatrième chiffre vient du rapport d’avancement : **la quantité posée.** Les écarts disent où est le matériel.
 
-![Quatre quantités, les trois contrôles entre elles et où se trouve le matériel](/yazilar/saha/envanter-akisi-fr.svg)
+![4 quantités, les 3 contrôles entre elles et où se trouve le matériel](/yazilar/saha/envanter-akisi-fr.svg)
 
 | Écart | Que montre-t-il ? | À qui demander ? |
 |---|---|---|
@@ -60,7 +60,7 @@ Ces chiffres viennent du relevé. Seul un comptage dit s’il y a vraiment 2 7
 
 ## Liste des codes
 
-Le suivi commence quand tout le monde regarde le même code. Si fabricant, magasin et sous-traitant nomment un produit différemment, les trois listes ne concorderont jamais.
+Le suivi commence quand tout le monde regarde le même code. Si fabricant, magasin et sous-traitant nomment un produit différemment, les 3 listes ne concorderont jamais.
 
 - **Un code pour chaque produit différent.** Une pièce d’une autre longueur, épaisseur, perforation ou finition est un autre produit. Les boulons M16×40 et M16×50 ne partagent pas une ligne.
 - **Écrire la quantité par module.** Le total en découle : nombre de modules × quantité par module, plus la réserve pour la boulonnerie.
@@ -76,7 +76,7 @@ Le suivi commence quand tout le monde regarde le même code. Si fabricant, magas
 
 Dans un assemblage porteur, boulon, écrou et rondelle travaillent ensemble. Ne mélangez pas des systèmes différents et gardez l’étiquette du carton jusqu’à la dernière pièce.
 
-## Trois points de contrôle
+## 3 points de contrôle
 
 Une quantité ne passe à l’étape suivante qu’avec un document. Sans document, le chiffre ne change pas.
 
@@ -84,9 +84,9 @@ Une quantité ne passe à l’étape suivante qu’avec un document. Sans docume
 |---|---|---|---|
 | Usine au chantier | Liste de colisage, bon de livraison | Cartons comptés au déchargement, pièces le jour même | Magasinier et responsable de stock du sous-traitant |
 | Magasin au sous-traitant | Demande par module, bon de sortie | La demande dépasse-t-elle le besoin des prochains modules ? | Magasinier et receveur |
-| Sous-traitant à l’ouvrage | Avancement du jour, comptage de la semaine | Remis − posé correspond-il au comptage ? | Les deux responsables |
+| Sous-traitant à l’ouvrage | Avancement du jour, comptage de la semaine | Remis − posé correspond-il au comptage ? | Les 2 responsables |
 
-La quantité du bon et la quantité acceptée vont dans deux colonnes. Pièces abîmées ou mal codées ne s’ajoutent pas au reçu ; elles restent sur leur liste jusqu’à clôture. Détails dans [pièces manquantes et modules de rayonnage](/fr/posts/missing-parts-and-rack-modules).
+La quantité du bon et la quantité acceptée vont dans 2 colonnes. Pièces abîmées ou mal codées ne s’ajoutent pas au reçu ; elles restent sur leur liste jusqu’à clôture. Détails dans [pièces manquantes et modules de rayonnage](/fr/posts/missing-parts-and-rack-modules).
 
 Si l’un de ces cas apparaît, corrigez le relevé le jour même :
 
@@ -95,11 +95,11 @@ Si l’un de ces cas apparaît, corrigez le relevé le jour même :
 | Reçu au-dessus du total | Trop livré ou ancienne révision | Comparer à la dernière révision, arrêter les livraisons |
 | Remis au-dessus du reçu | Réception non notée ou mauvais code | Vérifier les bons code par code |
 | Posé au-dessus du remis | Matériel sans bon ou avancement gonflé | Compter les modules sur place |
-| Le sous-traitant a plus de deux semaines de travail | Demandes excessives | Bloquer les sorties, reprendre l’excédent au magasin |
+| Le sous-traitant a plus de 2 semaines de travail | Demandes excessives | Bloquer les sorties, reprendre l’excédent au magasin |
 
 ## Suivre la fabrication
 
-« La fabrication en est à 70 % » ne permet pas de planifier une livraison. Demandez chaque semaine au fabricant quatre chiffres par code :
+« La fabrication en est à 70 % » ne permet pas de planifier une livraison. Demandez chaque semaine au fabricant 4 chiffres par code :
 
 1. Coupé et percé
 2. Soudé
@@ -121,9 +121,9 @@ Le sous-traité doit exiger un responsable de stock. Si le chef d’équipe le f
 - Demande au chef d’équipe le matériel posé dans chaque module et le note.
 - Envoie avant la fin du poste le rapport de stock : reçu, remis, utilisé, abîmé, manquant.
 
-**Chaque semaine :** participe au comptage commun et prépare la demande des deux semaines à venir.
+**Chaque semaine :** participe au comptage commun et prépare la demande des 2 semaines à venir.
 
-Cette personne travaille pour le sous-traitant et ne peut pas être le seul contrôle. L’entreprise générale tient elle-même le stock du magasin et les deux relevés se comparent chaque semaine. Paie, congés et consignes restent chez le sous-traitant. L’entreprise générale demande des rapports et ne dirige pas l’employé ; écrivez cette limite au contrat avec votre service juridique.
+Cette personne travaille pour le sous-traitant et ne peut pas être le seul contrôle. L’entreprise générale tient elle-même le stock du magasin et les 2 relevés se comparent chaque semaine. Paie, congés et consignes restent chez le sous-traitant. L’entreprise générale demande des rapports et ne dirige pas l’employé ; écrivez cette limite au contrat avec votre service juridique.
 
 ## Clauses du contrat
 
@@ -143,7 +143,7 @@ En droit turc, le retour a aussi une base légale : quand le client fournit le 
 
 ## Tableau Excel
 
-Un fichier Excel à six feuilles suffit pour commencer. Chaque mouvement est une ligne et les anciennes lignes ne s’effacent jamais.
+Un fichier Excel à 6 feuilles suffit pour commencer. Chaque mouvement est une ligne et les anciennes lignes ne s’effacent jamais.
 
 | Feuille | Colonnes | Qui remplit ? |
 |---|---|---|
@@ -151,7 +151,7 @@ Un fichier Excel à six feuilles suffit pour commencer. Chaque mouvement est une
 | Fabrication | Semaine, code, coupé, soudé, traité, prêt à partir | Fabricant |
 | Livraisons | Date, n° de bon, code, quantité du bon, compté, abîmé, mauvais code, accepté | Magasinier |
 | Sorties | Date, n° de bon, code, module, remis, rendu, reçu par | Magasinier |
-| Comptages | Date, code, lieu, compté, au relevé, écart, cause | Les deux parties |
+| Comptages | Date, code, lieu, compté, au relevé, écart, cause | Les 2 parties |
 | Synthèse | Toutes les quantités et écarts par code | Formules, jamais à la main |
 
 Les formules de la synthèse sont simples. Avec le code en colonne A :
@@ -166,7 +166,7 @@ Le total est en colonne B et la quantité posée en colonne E. E est le nombre d
 
 ## Comptage de la semaine
 
-Il n’est pas nécessaire de tout compter chaque semaine. Comptez chaque semaine les produits qui peuvent arrêter le montage et le reste une fois par mois. Deux exemples :
+Il n’est pas nécessaire de tout compter chaque semaine. Comptez chaque semaine les produits qui peuvent arrêter le montage et le reste une fois par mois. 2 exemples :
 
 | Matériel chez le sous-traitant | Lisse KR-27 | Boulon CV-16 |
 |---|---:|---:|
@@ -213,11 +213,11 @@ L’équipe monte l’acier de 4 modules par jour. Divisez les modules couverts 
 
 Les contreventements tiendront 9 jours et les nouveaux en demandent 10. Même appelés aujourd’hui, l’équipe attend un jour. Un jour de travail demande 20 contreventements ; avancer un petit lot de cette taille coûte en général moins que de laisser grue et équipe attendre. Le coût de l’attente se calcule comme dans [attente de grue et équipe](/fr/posts/crane-waiting-time-and-crew).
 
-Prenez pour cadence la moyenne réelle des deux dernières semaines. Si elle monte, toutes les dates s’avancent.
+Prenez pour cadence la moyenne réelle des 2 dernières semaines. Si elle monte, toutes les dates s’avancent.
 
 ## Charpente générale
 
-Les trois mêmes quantités valent pour usines, halls et ponts, mais l’unité de suivi change. Les produits de rayonnage sont identiques entre eux ; en charpente, la plupart des pièces sont uniques et se suivent par leur repère de montage.
+Les 3 mêmes quantités valent pour usines, halls et ponts, mais l’unité de suivi change. Les produits de rayonnage sont identiques entre eux ; en charpente, la plupart des pièces sont uniques et se suivent par leur repère de montage.
 
 | Sujet | Rayonnage AS/RS | Charpente générale |
 |---|---|---|
@@ -237,7 +237,7 @@ Supposons que 260 pièces sur 420 d’une charpente sont arrivées :
 | Trame 7–9 | 126 | 15 | 0 | Pièces venues trop tôt |
 | **Total** | **420** | **260** | **156** | **62 % reçu** |
 
-62 % des pièces sont là, mais seule la trame 1–3 a tout son matériel. Les 15 pièces de la trame 7–9 prennent de la place pendant que la trame 3–5 en attend sept. Demandez d’abord à l’usine la date de départ de ces sept pièces, repère par repère.
+62 % des pièces sont là, mais seule la trame 1–3 a tout son matériel. Les 15 pièces de la trame 7–9 prennent de la place pendant que la trame 3–5 en attend 7. Demandez d’abord à l’usine la date de départ de ces 7 pièces, repère par repère.
 
 ## Liste de démarrage
 
@@ -251,13 +251,13 @@ Avant l’arrivée du premier camion :
 - Perte admise, prix unitaires et retour sont dans l’annexe.
 - La liste de colisage indique module ou zone.
 - L’aire de stockage est divisée en zones, avec un local couvert et fermé pour les boulons.
-- Le bon de sortie est numéroté et porte deux signatures.
+- Le bon de sortie est numéroté et porte 2 signatures.
 - Le jour du comptage et les participants sont fixés.
 - Le fabricant a confirmé par écrit le délai de chaque produit.
 
 <div data-gorsel="kontrol-kapa"></div>
 
-Si vous inscrivez les dates de livraison dans le [planning à trois semaines](/fr/templates/three-week-look-ahead), aucun travail sans matériel n’entre au planning.
+Si vous inscrivez les dates de livraison dans le [planning à 3 semaines](/fr/templates/three-week-look-ahead), aucun travail sans matériel n’entre au planning.
 
 ## Questions fréquentes
 
@@ -267,8 +267,8 @@ Le sous-traitant, qui l’inclut dans son prix. Ajoutée plus tard, l’exigence
 **Faut-il des codes-barres ou QR ?**
 Non. Scanner fait gagner du temps quand la liste des codes et les bons de sortie fonctionnent. Sans cette discipline, on saisit seulement plus vite des données fausses.
 
-**Un petit chantier doit-il séparer les trois quantités ?**
-Oui, avec moins de codes. Avec vingt codes, mettre à jour un même fichier une fois par semaine suffit en général.
+**Un petit chantier doit-il séparer les 3 quantités ?**
+Oui, avec moins de codes. Avec 20 codes, mettre à jour un même fichier une fois par semaine suffit en général.
 
 **Le sous-traitant doit-il avoir son propre magasin ?**
 De préférence, oui. Si le matériel remis reste dans les piles de l’entreprise générale, le comptage ne dit pas qui le détient.

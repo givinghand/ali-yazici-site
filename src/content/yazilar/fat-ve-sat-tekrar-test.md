@@ -24,7 +24,7 @@ Cevap “hepsi” de değil, “hiçbiri” de. Fabrikada neyin denendiğine ve 
 
 FAT kaydı SAT’ı kısaltır, onun yerine geçmez. Kısaltabilmesi için kaydın neyin hangi koşulda denendiğini söylemesi gerekir. Üzerinde yalnız “geçti” yazan bir form sahada işe yaramaz.
 
-## Dört değişiklik sorusu
+## 4 değişiklik sorusu
 
 Fabrikada kapanan her madde için sahada şunları sorun:
 
@@ -33,7 +33,7 @@ Fabrikada kapanan her madde için sahada şunları sorun:
 3. **Yük aynı mı?** Palet tipi, yük yüksekliği ve ağırlık fabrikadakiyle eşleşiyor mu?
 4. **Arayüz aynı mı?** Önündeki ve arkasındaki ekipman, kot, hız ve sinyal listesi değişti mi?
 
-Dördüne de “aynı” diyebiliyorsanız madde kapalı kalır. Birinin cevabı “değişti” ise değişikliğin hangi ölçümü etkilediğini yazın.
+4’üne de “aynı” diyebiliyorsanız madde kapalı kalır. Birinin cevabı “değişti” ise değişikliğin hangi ölçümü etkilediğini yazın.
 
 ## Örnek: boyut kontrolü
 
@@ -47,7 +47,7 @@ Boyut kontrol kapısı fabrikada 1.200 × 800 mm palet ve 1.800 mm yük yüksekl
 | Barkod okunmalı | 100 etiketin 100’ü okundu | Etiket ve okuyucu aynı | Tekrar edilmedi, FAT kaydı geçerli |
 | Kapı gövdesi projedeki ölçüde olmalı | Ölçü tutanağı, seri no BK-07 | Seri no aynı, nakliye hasarı yok | Gözle kontrol, FAT kaydı geçerli |
 
-Aynı kapının beş maddesinden ikisi fabrikadaki haliyle geçerli kaldı, biri kısaltılmış, biri tam tekrarlandı, biri de ilk kez sahada denendi. “Boyut kontrolü yeniden yapıldı” demek bu ayrımı kaybettirir.
+Aynı kapının 5 maddesinden 2’si fabrikadaki haliyle geçerli kaldı, biri kısaltılmış, biri tam tekrarlandı, biri de ilk kez sahada denendi. “Boyut kontrolü yeniden yapıldı” demek bu ayrımı kaybettirir.
 
 ## Tekrar testi kararı
 
@@ -65,7 +65,7 @@ Deneme sayısını azaltma kararını tek başınıza vermeyin. Gerekçesini yaz
 
 - FAT tutanağı, seri numarası ve yazılım sürümüyle,
 - Sevkiyattan sonra değişen parça ve ayarların listesi,
-- Yukarıdaki dört sütunlu tablo, her gereksinim için bir satır,
+- Yukarıdaki 4 sütunlu tablo, her gereksinim için bir satır,
 - Tekrarlanan testlerin ham sonuçları; başarısız denemeler dahil,
 - Açık kalan maddeler ve [eksik-kusur listesindeki](/sablonlar/eksik-kusur-listesi) numaraları.
 
@@ -80,4 +80,4 @@ Hayır. Güncelleme notunda hangi işlevin değiştiğine bakılır ve o işlevi
 Olabilir, ama süre uzar ve kusurlar sahada giderilir. Fabrikada bir günde değişen parça sahada sevkiyat beklemesine dönüşebilir. SAT planına bu süreyi ekleyin.
 
 **Sahada geçemeyen maddeyi kim kapatır?**
-Düzeltmeyi yapan firma “giderildi” der; kapatma onayını testi yeniden izleyen yetkili verir. Bu iki adımı listede ayrı tutun.
+Düzeltmeyi yapan firma “giderildi” der; kapatma onayını testi yeniden izleyen yetkili verir. Bu 2 adımı listede ayrı tutun.

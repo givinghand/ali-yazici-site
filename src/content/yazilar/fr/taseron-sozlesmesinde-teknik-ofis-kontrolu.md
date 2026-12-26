@@ -1,8 +1,8 @@
 ---
-title: "Huit contrôles techniques avant de signer un sous-traité"
+title: "8 contrôles techniques avant de signer un sous-traité"
 seo: "8 contrôles du contrat de sous-traitance"
-description: "Huit contrôles sur les unités, le périmètre, l’évolution des prix et les délais de notification avant de signer un contrat de sous-traitance."
-answer: "Vérifiez huit clauses avant de signer : périmètre et limites, bordereau de prix, règle de métré, retenues et retenue de garantie, conditions de paiement, évolution des prix, planning et délais de notification, qualité. Quand le périmètre, l’unité et la pièce de chaque poste sont écrits côte à côte, les écarts litigieux apparaissent avant la signature."
+description: "8 contrôles sur les unités, le périmètre, l’évolution des prix et les délais de notification avant de signer un contrat de sous-traitance."
+answer: "Vérifiez 8 clauses avant de signer : périmètre et limites, bordereau de prix, règle de métré, retenues et retenue de garantie, conditions de paiement, évolution des prix, planning et délais de notification, qualité. Quand le périmètre, l’unité et la pièce de chaque poste sont écrits côte à côte, les écarts litigieux apparaissent avant la signature."
 date: 2026-07-31
 updated: 2026-12-22
 category: Planlama
@@ -11,11 +11,11 @@ tags: [sous-traitant, contrat, bureau technique, situation de travaux, achats]
 
 Prenez un poste au m³ dans le contrat principal et au m² dans l’offre du sous-traitant. Si l’épaisseur change, qui paie ? Avant de signer, faites vérifier par l’équipe de chantier les limites, les quantités et les règles de métré, et écrivez côte à côte le périmètre, la règle de métré et la pièce justificative de chaque poste.
 
-Les huit contrôles ci-dessous font ressortir les écarts de métré et de périmètre qui finiraient en litige.
+Les 8 contrôles ci-dessous font ressortir les écarts de métré et de périmètre qui finiraient en litige.
 
 | Contrôle | Clause type | Risque | Pièce à demander |
 |---|---|---|---|
-| 1. Périmètre | La distribution dans l’étage est au sous-traitant | Un travail payé deux fois ou laissé à personne | Matrice de périmètre et de responsabilité |
+| 1. Périmètre | La distribution dans l’étage est au sous-traitant | Un travail payé 2 fois ou laissé à personne | Matrice de périmètre et de responsabilité |
 | 2. Prix unitaires | Le prix comprend échafaudage et nettoyage | « Ce n’était pas dans mon prix » | Bordereau avec description des postes |
 | 3. Métré | Les ouvertures se déduisent selon la règle du contrat principal | On paie plus qu’on ne reçoit | Annexe de règle de métré |
 | 4a. Retenues | Repas et électricité déduits chaque mois selon compteurs et feuilles d’heures | Des retenues sans pièce sont contestées | Relevés de compteurs et feuilles d’heures |
@@ -29,9 +29,9 @@ Une déduction est un coût du mois et ne revient pas. La retenue de garantie es
 
 ## 1. Périmètre et limites
 
-Ce que le sous-traitant **ne** fera **pas** doit être écrit aussi clairement que ce qu’il fera. Qui fournit l’échafaudage, qui transporte et distribue les matériaux aux étages, qui s’occupe des déchets et du nettoyage ? Listez les points où deux sous-traitants se rencontrent (par exemple gros œuvre et second œuvre) sur des lignes propres de la matrice.
+Ce que le sous-traitant **ne** fera **pas** doit être écrit aussi clairement que ce qu’il fera. Qui fournit l’échafaudage, qui transporte et distribue les matériaux aux étages, qui s’occupe des déchets et du nettoyage ? Listez les points où 2 sous-traitants se rencontrent (par exemple gros œuvre et second œuvre) sur des lignes propres de la matrice.
 
-Pour les trois moyens partagés qui causent le plus de discussions, cette matrice peut être annexée au contrat. L’exemple montre la limite entre un sous-traitant de coffrage et l’entreprise générale :
+Pour les 3 moyens partagés qui causent le plus de discussions, cette matrice peut être annexée au contrat. L’exemple montre la limite entre un sous-traitant de coffrage et l’entreprise générale :
 
 | Moyen | Entreprise générale | Sous-traitant | Où est la limite ? |
 |---|---|---|---|
@@ -45,7 +45,7 @@ Ne laissez pas la dernière colonne vide : « la grue est à l’entreprise g�
 
 La description de chaque poste doit suivre celle du contrat principal. Si ce qu’elle comprend n’est pas clair, la discussion « ce n’était pas dans le prix » commence au paiement. Écrivez aussi comment se fixe un prix nouveau pour un travail hors bordereau ; je décris la démarche dans [l’article sur les travaux supplémentaires](/fr/posts/variations-and-new-unit-rates).
 
-Avec plusieurs offres, alignez d’abord le périmètre avant de comparer les prix ; la [comparaison de deux offres de montage](/fr/posts/comparing-erection-quotes) montre comment le classement peut changer.
+Avec plusieurs offres, alignez d’abord le périmètre avant de comparer les prix ; la [comparaison de 2 offres de montage](/fr/posts/comparing-erection-quotes) montre comment le classement peut changer.
 
 ## 3. Règle de métré
 
@@ -63,7 +63,7 @@ Le délai de paiement du sous-traitant se regarde avec le délai d’encaissemen
 
 Pour un travail long, les parties doivent convenir d’avance du traitement des changements de prix. Si une révision est payée, écrivez l’indice, le mois de base et la formule ; sinon, écrivez-le aussi clairement.
 
-Les deux types de formule sont côte à côte dans [l’article sur la révision de prix](/fr/posts/price-escalation-calculation-turkish-public-works) ; avant de signer, calculez le même montant des deux façons dans l’[outil](/fr/tools/price-escalation) et regardez l’écart.
+Les 2 types de formule sont côte à côte dans [l’article sur la révision de prix](/fr/posts/price-escalation-calculation-turkish-public-works) ; avant de signer, calculez le même montant des 2 façons dans l’[outil](/fr/tools/price-escalation) et regardez l’écart.
 
 ## 7. Planning et retard
 
@@ -98,10 +98,10 @@ Montrez dans une annexe quels documents le sous-traitant apporte chaque période
 ## Questions fréquentes
 
 **Quelle clause manque le plus souvent ?**
-Le travail où deux sous-traitants se rencontrent. Si le contrat ne dit pas qui fait échafaudage, levage, nettoyage et retouches, aucune des deux offres n’en contient peut-être le prix.
+Le travail où 2 sous-traitants se rencontrent. Si le contrat ne dit pas qui fait échafaudage, levage, nettoyage et retouches, aucune des 2 offres n’en contient peut-être le prix.
 
 **Pourquoi suivre le contrat principal ?**
-L’entreprise générale doit pouvoir demander au sous-traitant les mêmes règles et délais que ceux qui la lient au client. Si la règle de métré ou les conditions de paiement diffèrent, le risque entre les deux reste chez elle.
+L’entreprise générale doit pouvoir demander au sous-traitant les mêmes règles et délais que ceux qui la lient au client. Si la règle de métré ou les conditions de paiement diffèrent, le risque entre les 2 reste chez elle.
 
 **Comment construire des pénalités de retard ?**
 Liez-les non seulement à la date de fin mais aussi aux jalons critiques, en renvoyant au planning. Pour être applicable, le taux doit être raisonnable et mesurable.

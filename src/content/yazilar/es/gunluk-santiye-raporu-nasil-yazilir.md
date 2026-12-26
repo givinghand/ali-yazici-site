@@ -1,7 +1,7 @@
 ---
 title: "Contar al personal cuando los turnos se solapan"
 seo: "Cómo escribir un parte diario de obra"
-description: "Cuente una sola vez a quien trabaja en los dos turnos. Esperas, producción del día y entregas en un parte de ejemplo."
+description: "Cuente una sola vez a quien trabaja en los 2 turnos. Esperas, producción del día y entregas en un parte de ejemplo."
 answer: "Reste una vez del total de los turnos a quien trabaja en los dos: con 18 de día, 10 de tarde y 4 en ambos hay 24 encofradores distintos en obra. El parte diario anota el mismo día clima, cuadrillas y máquinas, trabajo por zona, entregas, órdenes, inspecciones, retrasos y fotos. Lo terminado y lo aceptado se escriben aparte."
 date: 2026-08-10
 updated: 2026-12-22
@@ -9,9 +9,9 @@ category: Saha notları
 tags: [dirección de obra, informes, documentos, pagos, conceptos básicos]
 ---
 
-Dieciocho encofradores estaban en el turno de día y diez en el de tarde. Cuatro hicieron los dos. El parte muestra **24 encofradores distintos**; para el total de horas hace falta la hora de entrada y salida de cada uno.
+18 encofradores estaban en el turno de día y 10 en el de tarde. 4 hicieron los dos. El parte muestra **24 encofradores distintos**; para el total de horas hace falta la hora de entrada y salida de cada uno.
 
-Un parte diario debe mostrar quién estaba en obra, qué se terminó y por qué se paró un trabajo. Tres meses después se vuelve a abrir para un pago o una petición de plazo.
+Un parte diario debe mostrar quién estaba en obra, qué se terminó y por qué se paró un trabajo. 3 meses después se vuelve a abrir para un pago o una petición de plazo.
 
 ## Por qué importa
 
@@ -38,7 +38,7 @@ Un parte diario debe mostrar quién estaba en obra, qué se terminó y por qué 
 | Apartado | Ejemplo |
 |---|---|
 | Clima | 24 °C, lluvia 10:15–11:45 |
-| Personal | Encofrado: día 18, tarde 10 (4 personas en los dos turnos) · Ferralla: 12 · Hormigón: 6 · Electricidad: 4 · Climatización y fontanería: 5 · Personas distintas: 51 |
+| Personal | Encofrado: día 18, tarde 10 (4 personas en los 2 turnos) · Ferralla: 12 · Hormigón: 6 · Electricidad: 4 · Climatización y fontanería: 5 · Personas distintas: 51 |
 | Máquinas | Grúa torre 1 · 1 bomba de hormigón en obra 4 h 30 min (12:30–17:00); bombeo real 3 h 10 min |
 | Trabajo hecho | Bloque B, forjado planta 4, hormigón 46 m³; bloque A, armadura de pilares planta 2 terminada, pendiente de inspección |
 | Entregas | Hormigón C30/37 46 m³ (albarán n.º …); acero Ø16 12 t |
@@ -53,11 +53,11 @@ El retraso por lluvia se lee en una línea:
 |---|---|---|---|
 | 10:15–11:45 (1,50 h) | Lluvia | Hormigonado del bloque B planta 4 pasado a las 12:30, 6 personas de la cuadrilla esperando | F-0412, ficha previa al hormigonado |
 
-Las 51 personas salen así: encofrado 18 + 10 − 4 = 24, otras cuadrillas 12 + 6 + 4 + 5 = 27. Nadie de esas cuadrillas aparece en dos listas; si apareciera, también se restaría una vez.
+Las 51 personas salen así: encofrado 18 + 10 − 4 = 24, otras cuadrillas 12 + 6 + 4 + 5 = 27. Nadie de esas cuadrillas aparece en 2 listas; si apareciera, también se restaría una vez.
 
-Multiplique la espera por el número de personas: lluvia 6 × 1,50 = 9,0, grúa 18 × 0,75 = 13,5 horas-persona. Ese día se esperaron **22,5 horas-persona**. En lugar de «la lluvia afectó al trabajo», escriba la hora, la cuadrilla y cuántos eran. La cuenta cambia si parte de la cuadrilla pasa a otro trabajo: [la grúa esperó dos horas, ¿y la cuadrilla?](/es/posts/crane-waiting-time-and-crew)
+Multiplique la espera por el número de personas: lluvia 6 × 1,50 = 9,0, grúa 18 × 0,75 = 13,5 horas-persona. Ese día se esperaron **22,5 horas-persona**. En lugar de «la lluvia afectó al trabajo», escriba la hora, la cuadrilla y cuántos eran. La cuenta cambia si parte de la cuadrilla pasa a otro trabajo: [la grúa esperó 2 horas, ¿y la cuadrilla?](/es/posts/crane-waiting-time-and-crew)
 
-«Terminado» y «aceptado» son dos etapas. Si el trabajo está hecho pero no inspeccionado, añada «pendiente de inspección».
+«Terminado» y «aceptado» son 2 etapas. Si el trabajo está hecho pero no inspeccionado, añada «pendiente de inspección».
 
 ## Seguir un retraso
 
@@ -69,7 +69,7 @@ Multiplique la espera por el número de personas: lluvia 6 × 1,50 = 9,0, grúa 
 | 14 de agosto | Programa semanal | Holgura del hormigonado del bloque B planta 4: 0 días, efecto de medio día |
 | 31 de agosto | Expediente mensual de reclamaciones | Suma de días con la misma causa y efecto en el camino crítico |
 
-Hora, zona y número de foto deben ser iguales en los cinco documentos; si difieren, corrija eso primero. El plazo de aviso cambia con el contrato; averígüelo la primera semana y escríbalo arriba en la plantilla.
+Hora, zona y número de foto deben ser iguales en los 5 documentos; si difieren, corrija eso primero. El plazo de aviso cambia con el contrato; averígüelo la primera semana y escríbalo arriba en la plantilla.
 
 ## Errores habituales
 

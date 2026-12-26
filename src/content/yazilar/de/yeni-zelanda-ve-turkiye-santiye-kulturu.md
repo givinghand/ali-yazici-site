@@ -23,7 +23,7 @@ Ich beschreibe nur, was ich auf den Baustellen gesehen habe, auf denen ich gearb
 
 In Neuseeland läuft die Arbeit nach Erteilung des **building consent** über **Kontrollen**, bei denen städtische Prüfer die Baustelle zu festen Stufen besuchen. Bei Fundamenten, Bewehrung, Holzrahmen und Leitungen vor dem Schließen geht es ohne Freigabe nicht zur nächsten Stufe. Kontrolltermine standen deshalb als Vorgänge im Wochenplan.
 
-Ein einfaches Beispiel zeigt die Wirkung auf den Kalender: Findet die Kontrolle vor der Beplankung einen einzigen Mangel, darf die Wand nicht geschlossen werden, und es braucht einen neuen Termin. Liegt der drei Arbeitstage später und wartet dahinter ein vierköpfiger Trockenbautrupp, beträgt der Verlust 3 Tage × 4 Personen = **12 Personentage**, während die Reparatur selbst vielleicht eine halbe Stunde dauert. Die Zahlen sollen die Wirkung zeigen und stammen nicht aus einem bestimmten Projekt. Die **interne Kontrolle** mit derselben Liste einen Tag früher sollte dieses Warterisiko senken.
+Ein einfaches Beispiel zeigt die Wirkung auf den Kalender: Findet die Kontrolle vor der Beplankung einen einzigen Mangel, darf die Wand nicht geschlossen werden, und es braucht einen neuen Termin. Liegt der 3 Arbeitstage später und wartet dahinter ein 4-köpfiger Trockenbautrupp, beträgt der Verlust 3 Tage × 4 Personen = **12 Personentage**, während die Reparatur selbst vielleicht eine halbe Stunde dauert. Die Zahlen sollen die Wirkung zeigen und stammen nicht aus einem bestimmten Projekt. Die **interne Kontrolle** mit derselben Liste einen Tag früher sollte dieses Warterisiko senken.
 
 ## Mengen und Bestellungen
 

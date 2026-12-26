@@ -2,30 +2,30 @@
 title: "Stockage de palettes par transstockeur"
 seo: "AS/RS palettes : concevoir un entrepôt à transstockeurs"
 description: "Largeur d’allée, longueur de travée, pas vertical et type de palette fixent la capacité d’un entrepôt à transstockeurs. Dessins 3D, hypothèses et comparaison des types d’AS/RS."
-answer: "Dans un AS/RS à transstockeurs, une machine guidée sur rail travaille dans chaque allée et dessert les rayonnages des deux côtés. En avant-projet, on prend une allée de 1,5–1,8 m pour la palette Europe et de 1,7–2,0 m pour la palette 1000 × 1200 mm. La capacité est le produit des allées, de la profondeur, des niveaux et des palettes par travée."
+answer: "Dans un AS/RS à transstockeurs, une machine guidée sur rail travaille dans chaque allée et dessert les rayonnages des 2 côtés. En avant-projet, on prend une allée de 1,5–1,8 m pour la palette Europe et de 1,7–2,0 m pour la palette 1000 × 1200 mm. La capacité est le produit des allées, de la profondeur, des niveaux et des palettes par travée."
 date: 2026-12-25
 category: Maliyet
 tags: [AS/RS, transstockeur, entrepôt, rayonnage à palettes, rayonnage]
 ---
 
-Combien de palettes tiennent dans le même bâtiment ? La réponse se cache dans les quelques centimètres entre deux palettes. Si la longueur de travée, la largeur d’allée et le pas vertical sont mal choisis, ni la capacité ni le coût ne tiennent. Cet article présente les dimensions d’un stockage de palettes à transstockeurs et les hypothèses que j’utilise dans l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey).
+Combien de palettes tiennent dans le même bâtiment ? La réponse se cache dans les quelques centimètres entre 2 palettes. Si la longueur de travée, la largeur d’allée et le pas vertical sont mal choisis, ni la capacité ni le coût ne tiennent. Cet article présente les dimensions d’un stockage de palettes à transstockeurs et les hypothèses que j’utilise dans l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey).
 
 ## Comment ça marche ?
 
 <div data-gorsel="asrs-palet-sistem"></div>
 
-La machine repose sur un rail au sol et un guide la tient en haut. Pendant qu’elle avance dans l’allée, le chariot de levage monte en même temps : c’est donc le plus long des deux mouvements qui fixe la durée. Devant la travée, les fourches sortent à gauche ou à droite : la machine prend et dépose des palettes des **deux côtés** de l’allée.
+La machine repose sur un rail au sol et un guide la tient en haut. Pendant qu’elle avance dans l’allée, le chariot de levage monte en même temps : c’est donc le plus long des 2 mouvements qui fixe la durée. Devant la travée, les fourches sortent à gauche ou à droite : la machine prend et dépose des palettes des **2 côtés** de l’allée.
 
 Dans ce type, le rayonnage est autoportant à l’intérieur d’un bâtiment. Une structure séparée, en acier ou en béton, porte le toit et la façade. Si le rayonnage porte aussi le bâtiment, le système devient un [entrepôt autoportant](/fr/posts/rack-supported-asrs-warehouse).
 
-## Quatre cotes du module
+## 4 cotes du module
 
 <div data-gorsel="asrs-palet-modul"></div>
 
-- **Largeur d’allée :** largeur du mât, largeur de la palette et jeu de sécurité des deux côtés. Elle va de 1 500 à 1 800 mm pour la palette Europe et de 1 700 à 2 000 mm pour la palette 1000 × 1200 mm.
-- **Longueur de travée :** distance entre deux montants, en général de 2 à 3 m. Elle ne se choisit pas sans le type de palette : sur le dessin, la même travée reçoit deux palettes standard devant et trois palettes Europe derrière.
+- **Largeur d’allée :** largeur du mât, largeur de la palette et jeu de sécurité des 2 côtés. Elle va de 1 500 à 1 800 mm pour la palette Europe et de 1 700 à 2 000 mm pour la palette 1000 × 1200 mm.
+- **Longueur de travée :** distance entre 2 montants, en général de 2 à 3 m. Elle ne se choisit pas sans le type de palette : sur le dessin, la même travée reçoit 2 palettes standard devant et 3 palettes Europe derrière.
 - **Pas vertical :** hauteur de la palette et de sa charge, plus le jeu pour la lisse et la fourche. Dans un stockage de palettes, il va de 1 m à 2,5 m.
-- **Profondeur d’emplacement :** la profondeur que prend une palette dans le rayonnage. En double profondeur, deux palettes se suivent de chaque côté.
+- **Profondeur d’emplacement :** la profondeur que prend une palette dans le rayonnage. En double profondeur, 2 palettes se suivent de chaque côté.
 
 ## Nos hypothèses
 
@@ -35,13 +35,13 @@ Le nombre de niveaux, la longueur de travée et le type de palette viennent du p
 
 La largeur du bâtiment n’est pas une donnée à part, c’est un résultat : on additionne les profondeurs de rayonnage, les allées, les espaces entre rayonnages dos à dos et la marge latérale. Si vous avez déjà un terrain ou une largeur imposée, cette valeur sert seulement de contrôle. Si la largeur calculée est plus grande, il faut changer le nombre d’allées ou la profondeur.
 
-Tant que le type de palette n’est pas fixé, un seul chiffre de capacité est trompeur. On donne alors deux résultats côte à côte : tant de palettes standard, tant de palettes Europe.
+Tant que le type de palette n’est pas fixé, un seul chiffre de capacité est trompeur. On donne alors 2 résultats côte à côte : tant de palettes standard, tant de palettes Europe.
 
 ## Exemple de calcul
 
 <div data-gorsel="asrs-ornek-palet"></div>
 
-Dans le même bâtiment, le seul type de palette change la capacité. Avant de consulter, écrivez à quelle palette la capacité se rapporte. Deux fournisseurs peuvent annoncer le même nombre alors que l’un compte des palettes Europe et l’autre des palettes standard.
+Dans le même bâtiment, le seul type de palette change la capacité. Avant de consulter, écrivez à quelle palette la capacité se rapporte. 2 fournisseurs peuvent annoncer le même nombre alors que l’un compte des palettes Europe et l’autre des palettes standard.
 
 ## Face aux autres types
 

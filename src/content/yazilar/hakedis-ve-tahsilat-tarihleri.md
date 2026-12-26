@@ -10,9 +10,9 @@ tags: [hakediş, tahsilat, nakit-akışı, avans, teminat, alacak-takibi, teknik
 
 Mayıs imalatı haziranda onaylandı. Tahsilat temmuzdaysa hangi raporda hangi ayı görmeliyiz?
 
-Üç ay da doğrudur, çünkü üç rapor üç ayrı olayı anlatır. Karışıklık, hepsi “mayıs hakedişi” diye anıldığında başlar. Aşağıdaki sözleşmeler, tarihler ve tutarlar temsilîdir; tutarlar KDV hariçtir.
+3 ay da doğrudur, çünkü 3 rapor 3 ayrı olayı anlatır. Karışıklık, hepsi “mayıs hakedişi” diye anıldığında başlar. Aşağıdaki sözleşmeler, tarihler ve tutarlar temsilîdir; tutarlar KDV hariçtir.
 
-## Tek satırda altı tarih
+## Tek satırda 6 tarih
 
 A sözleşmesinde avans ve kesinti yok. 5 numaralı hakediş şöyle ilerliyor:
 
@@ -32,7 +32,7 @@ A sözleşmesinde avans ve kesinti yok. 5 numaralı hakediş şöyle ilerliyor:
 | Nakit akışı, gerçekleşen | Temmuz | Para temmuzda geldi |
 | Nakit akışı, tahmin | Temmuz | Vade temmuzda |
 
-Aynı 1.000.000 TL’yi üç raporda toplamayın. Bir raporda ay değiştirdiğinizde tutarı değil, yalnızca hangi olayı izlediğinizi değiştirmiş olursunuz.
+Aynı 1.000.000 TL’yi 3 raporda toplamayın. Bir raporda ay değiştirdiğinizde tutarı değil, yalnızca hangi olayı izlediğinizi değiştirmiş olursunuz.
 
 ## Kısmi ödeme ve avans
 
@@ -53,11 +53,11 @@ Eksik 300.000 TL ile hiç gelmeyecek para aynı şey değildir:
 - **60.000 TL teminat** alacaktır, ama kabul koşullarına bağlıdır. Ayrı satırda izlenir.
 - **300.000 TL kalan** vadesi geçmiş alacaktır. Aranacak tutar budur.
 
-Üçünü “ödenmeyen 600.000 TL” diye toplarsanız işverene yanlış bir yazı gönderirsiniz.
+3’ünü “ödenmeyen 600.000 TL” diye toplarsanız işverene yanlış bir yazı gönderirsiniz.
 
 ## Aylık nakit tablosu
 
-İki sözleşme birlikte, teminat hariç:
+2 sözleşme birlikte, teminat hariç:
 
 | Ay | Yapılan imalat | Onaylanan net | Tahsil edilen | Ay sonu alacak |
 |---|---:|---:|---:|---:|
@@ -81,7 +81,7 @@ Buradaki tablo ticari takip içindir: kim, ne zaman, ne kadar ödeyecek? Faturan
 
 ## Aylık kontrol
 
-- Her hakediş için altı tarih de dolu mu? Boş olan ilk tarih, işin nerede beklediğini gösterir.
+- Her hakediş için 6 tarih de dolu mu? Boş olan ilk tarih, işin nerede beklediğini gösterir.
 - Vadesi geçen tutar hangi hakedişe ait?
 - Kısmi ödeme geldiyse hangi hakedişten düşüldü, karşı taraf da öyle mi kaydetti?
 - Mahsup edilen avans toplamı, alınan avansı aşıyor mu?
@@ -93,7 +93,7 @@ Buradaki tablo ticari takip içindir: kim, ne zaman, ne kadar ödeyecek? Faturan
 İlerleme raporunda evet, nakit raporunda hayır. Muhasebe ve vergi kaydı ayrı kurallara bağlıdır; mali müşavirinize sorun.
 
 **İşveren kısmi ödeme yaptı ama hangi hakediş için olduğunu yazmadı. Ne yapılır?**
-Aynı gün yazıyla sorun ve cevabı kaydedin. Varsayımla en eski hakedişten düşerseniz iki tarafın bakiyesi ayrılır.
+Aynı gün yazıyla sorun ve cevabı kaydedin. Varsayımla en eski hakedişten düşerseniz 2 tarafın bakiyesi ayrılır.
 
 **Vade hangi tarihten başlar?**
 Sözleşmede yazan olaydan: onay, fatura tarihi ya da faturanın teslimi olabilir. Örnekte fatura tarihinden 30 gün sayıldı.

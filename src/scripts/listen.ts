@@ -50,8 +50,8 @@ function greedy(parts: string[], out: string[]) {
   }
   if (cur) out.push(cur);
 }
-function pieces(t: string) {
-  const sent = (t.match(/(?:[^.!?…]|[.!?…](?![.!?…]*(?:\s|$)))+(?:[.!?…]+|$)/g) || [t]).map((x) => x.trim()).filter(Boolean);
+function pieces(t: string) { // "2. ölçüm" gibi sıra sayılarındaki nokta cümle sonu sayılmaz
+  const sent = (t.match(/(?:[^.!?…]|(?<=\d)\.(?=\s\p{Ll})|[.!?…](?![.!?…]*(?:\s|$)))+(?:[.!?…]+|$)/gu) || [t]).map((x) => x.trim()).filter(Boolean);
   const flat: string[] = [];
   for (const x of sent) {
     if (x.length <= MAX) { flat.push(x); continue; }

@@ -1,8 +1,8 @@
 asmolen-doseme: Bovedilla ; Nervio de hormigón ; Capa de compresión ; Encofrado ; Forjado de nervios con bovedillas
-otopark-olculeri: Accesible 3,50 m ; Pasillo: dos sentidos 6,00 m ; Medidas de aparcamiento
+otopark-olculeri: Accesible 3,50 m ; Pasillo: 2 sentidos 6,00 m ; Medidas de aparcamiento
 arsa-cesitleri: Solar residencial ; Solar industrial ; Solar comercial ; Campo (sin plan) ; Tipos de solar
 akli-meleke-raporu: Informe médico ; Hospital ; examen médico ; Registro / notario ; día del trámite ; La edad sola no es motivo para pedirlo ; Informe de capacidad mental
-yapi-nizami: Aislada ; abierta por cuatro lados ; Entre medianeras ; toca al vecino ; En bloque ; un volumen, lados libres ; Tipologías de edificación
+yapi-nizami: Aislada ; abierta por 4 lados ; Entre medianeras ; toca al vecino ; En bloque ; un volumen, lados libres ; Tipologías de edificación
 alci: Muro de ladrillo ; Yeso de base 1–2 cm ; Yeso fino 1–2 mm ; Imprimación y pintura ; Llana ; Cubo de yeso ; Capas del yeso
 temel: Zapata aislada ; Zapata corrida ; Losa ; Tipos de cimentación
 surekli-temel: Pilar ; Viga de cimentación ; Zapata ; Zapata corrida
@@ -66,8 +66,8 @@ kolon-yerlesimi: En una malla, pórtico continuo ; Fuera de malla, viga quebrada
 kiris: Viga: al menos 25 × 30 cm ; Carga del forjado ; Viga
 saplama-kiris: Viga secundaria ; Viga principal ; Aquí estribos de suspensión
 perde-beton: Pantalla: largo ≥ 6 × espesor ; Fuerza sísmica ; Pantalla de hormigón
-doseme: Una dirección: largo/corto > 2 ; Dos direcciones: largo/corto ≤ 2 ; Losa
-kaset-doseme: Nervios en dos direcciones ; Casetón ; Gran vano, pocos pilares ; Forjado reticular
+doseme: Una dirección: largo/corto > 2 ; 2 direcciones: largo/corto ≤ 2 ; Losa
+kaset-doseme: Nervios en 2 direcciones ; Casetón ; Gran vano, pocos pilares ; Forjado reticular
 mantar-doseme: Ábaco ; Punzonamiento ; Techo plano, sin vigas ; Losa plana
 doseme-maliyet-farki: Hormigón m³/m² ; Acero kg/m² ; Encofrado ; Vigas y losa ; Mucho ; Poco ; Reticular ; Especial ; Losa plana ; Mínimo ; Primera comparación en vivienda con vanos medios|Decida con las mediciones del proyecto ; Consumo según el tipo de forjado
 hatil: Zuncho horizontal ; Zuncho de muro
@@ -99,13 +99,13 @@ tugla-mi-gazbeton-mi: Criterio ; Ladrillo ; Celular ; Aislamiento térmico ; Med
 siva: Capa de agarre ; Base 2 cm ; Acabado 5–8 mm ; Maestra ; Enlucido
 alcipan: Lana mineral ; Placa 12,5 mm ; Montante C ; Tabique de placa de yeso
 asma-tavan: Conducto de aire ; Tirante ; Panel de techo ; Cámara 20–60 cm ; Luminaria ; Falso techo
-cati: Dos aguas ; Cuatro aguas ; Un agua ; Cubierta plana ; Ejemplo: 33 % = 33 cm de subida por metro ; Tipos de cubierta
+cati: 2 aguas ; 4 aguas ; Un agua ; Cubierta plana ; Ejemplo: 33 % = 33 cm de subida por metro ; Tipos de cubierta
 parapet: Albardilla ; Peto ; Subida 20 cm ; Losa de terraza
 sacak: Vuelo ; Canalón ; Bajante ; Cobertura ; Alero
 denizlik: Goterón ; Pendiente 2–5 % hacia fuera ; Ventana ; Interior ; Alféizar
 harpusta: Vuelo 3–5 cm
 sove: Recercado lateral ; Recercado superior ; Inferior, alféizar ; Recercado de ventana
-karolaj: Cortes iguales en los dos bordes ; Tira fina en un borde ; Regla: ningún corte menor de media baldosa ; Despiece de baldosas
+karolaj: Cortes iguales en los 2 bordes ; Tira fina en un borde ; Regla: ningún corte menor de media baldosa ; Despiece de baldosas
 riht: Contrahuella: 16–18 cm ; Huella ≥ 27 cm ; 2 × contrahuella + huella|= 60–64 cm ; Contrahuella
 merdiven-hesabi: Planta 306 cm ; 306 ÷ 17 = 18 contrahuellas|2 × 17 + 29 = 63 cm ; Longitud del tramo ; Cálculo de escalera
 subasman: Zócalo ; Nivel de planta baja ; Terreno natural
@@ -131,7 +131,7 @@ cekme-mesafesi: Frente 5 m ; Lateral 3 m ; Fondo 3 m ; Edificio ; Más de 4 plan
 gabari: Altura límite (Yençok) ; Altura máxima del edificio
 ifraz-tevhid: İfraz: dividir ; Tevhid: unir ; División y agrupación
 arsa-duzenlemesi: Parcelas catastrales ; Solares ; Parque ; Cesión pública (DOP) máx. 45 % ; Reparcelación (artículo 18)
-irtifak-intifa-oturma: Servidumbre ; Paso, tubos,|cables ; Usufructo ; Lo usa y|cobra renta ; Habitación ; Solo puede|vivir allí ; Los tres se inscriben; mírelo antes de comprar ; Servidumbre, usufructo, habitación
+irtifak-intifa-oturma: Servidumbre ; Paso, tubos,|cables ; Usufructo ; Lo usa y|cobra renta ; Habitación ; Solo puede|vivir allí ; Los 3 se inscriben; mírelo antes de comprar ; Servidumbre, usufructo, habitación
 roperli-kroki: Transformador ; Poste ; Parcela 7 ; Cotas rojas: distancia a la referencia (m) ; Croquis de referencia
 aplikasyon: Estaca de esquina ; Estación total ; El linde registrado se marca en el terreno
 lihkab: Solicitud ; escritura, identidad ; Tasa ; tarifa anual ; Terreno ; medición ; Revisión ; catastro ; Vaya a un LİHKAB ; Replanteo|Cambio de tipo|Unión, servidumbre|Localizar una unidad ; Vaya al registro ; Venta, donación|Hipoteca|Alta de unidades ; LİHKAB
@@ -139,7 +139,7 @@ muvafakatname: CARTA DE CONSENTIMIENTO ; ¿Quién consiente? ; ¿A quién? ; Man
 kat-irtifaki: ESCRITURA ; Tipo: solar ; Kat irtifakı ; Cuota de suelo: 120/1200 ; Unidad n.º: 5 ; Edificio sin terminar ; Escritura antes de la ocupación ; Derecho en construcción
 kat-mulkiyeti: Tipo: vivienda ; Kat mülkiyeti ; Terminado y con licencia ; Escritura tras la ocupación ; Propiedad horizontal
 kat-karsiligi: Dueño del suelo ; aporta el solar ; Constructor ; edifica ; Reparto de ejemplo: 50 % – 50 % ; Planta, orientación y entrega van en el contrato ; Permuta de solar por pisos
-hisseli-tapu: Es una cuota, no un lugar ; La escritura no dice|qué parte es de quién ; Al vender una cuota ; los demás tienen|preferencia ; Una parcela, tres dueños ; Escritura compartida
+hisseli-tapu: Es una cuota, no un lugar ; La escritura no dice|qué parte es de quién ; Al vender una cuota ; los demás tienen|preferencia ; Una parcela, 3 dueños ; Escritura compartida
 yapi-ruhsati: Situación ; urbanística ; Suelo ; y proyectos ; Control ; contrato ; Tasas ; y aprobación ; Licencia ; obra ; Año 2: inicio límite ; Año 5: fin ; Pida la renovación antes de que caduque ; Licencia de obra
 iskan: Antes ; Según el|proyecto|Ascensor registrado|Certificado energético|Seg. social, tasas|Informe de|control ; Después ; Contratos de luz,|agua y gas|Prop. horizontal|Crédito, venta|Uso legal ; Licencia de ocupación (iskân)
 iskan-sorgulama: Buscar ; Provincia, distrito ; Barrio, calle ; Número ; Ver documento ; e-Devlet / ayuntamiento ; buscar por dirección ; Archivo municipal ; expediente de licencia ; Registro ; ¿kat mülkiyeti o irtifakı? ; Consulta de la licencia de ocupación
@@ -150,7 +150,7 @@ muteahhitlik-belgesi: Crece el tamaño de obra permitido ; Compruebe el número 
 kentsel-donusum: Evaluación ; del riesgo ; Recurso ; 15 días ; Decisión ; 50 % + 1 cuota ; Desalojo ; máx. 90 días ; Demolición ; con licencia ; Edificio nuevo ; y ocupación ; Cuentan las cuotas de suelo, no las personas ; Pasos de la renovación urbana
 mimari-tadilat-projesi: Estado actual ; Proyecto de reforma ; Rojo: demolido   Verde: muro nuevo ; Proyecto de reforma (arquitectura)
 tadilat-izni: Sin permiso ; Con permiso ; Pintura ; Enlucido, acabados ; Ventanas nuevas ; Reparar tubos ; Cambiar baldosas ; Pilar, viga, pantalla ; Cerrar un balcón ; Unir pisos ; Habitación en cubierta ; Cambio de uso ; En zonas comunes hace falta también el acuerdo de los dueños ; ¿Cuándo hace falta permiso?
-ev-tadilati: Demolición ; escombro ; Instalaciones ; agua, luz ; Enlucido ; pared, techo ; tiempo de secado ; Baldosas ; zonas húmedas ; Pintura ; dos primeras manos ; Parqué, puertas ; al final ; Última mano ; y limpieza ; Acaba lo húmedo, empieza lo seco ; Orden de una reforma
+ev-tadilati: Demolición ; escombro ; Instalaciones ; agua, luz ; Enlucido ; pared, techo ; tiempo de secado ; Baldosas ; zonas húmedas ; Pintura ; 2 primeras manos ; Parqué, puertas ; al final ; Última mano ; y limpieza ; Acaba lo húmedo, empieza lo seco ; Orden de una reforma
 brut-net-metrekare: Útil ; Construida: de fuera a fuera ; Muros ; Balcón ; Útil 100 m²|Construida ≈ 118 m² ; Superficie construida y útil
 toplam-insaat-alani: Planta baja ; Planta 2 ; Planta 1 ; Ático ; Total 1.390 m² ; Superficie total construida
 vaziyet-plani: Aparcamiento ; Linde del solar ; Escala 1:200 ; Plano de situación

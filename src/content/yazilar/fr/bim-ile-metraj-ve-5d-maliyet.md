@@ -9,9 +9,9 @@ category: Dijital inşaat
 tags: [BIM, 5D, métré, coût, construction numérique]
 ---
 
-Avant de payer sur des quantités de maquette, vérifiez les règles de métré du contrat. Là où une poutre rencontre une dalle, le même béton peut être compté deux fois. Prenez d’abord un étage et comparez le volume de la maquette au plan. Quand vous savez expliquer l’écart, appliquez le calcul aux autres étages.
+Avant de payer sur des quantités de maquette, vérifiez les règles de métré du contrat. Là où une poutre rencontre une dalle, le même béton peut être compté 2 fois. Prenez d’abord un étage et comparez le volume de la maquette au plan. Quand vous savez expliquer l’écart, appliquez le calcul aux autres étages.
 
-Le BIM (Building Information Modelling) réunit une maquette en trois dimensions et des données de quantité, de matériau et d’emplacement. Relier le planning donne la **4D** ; relier le coût donne la **5D**.
+Le BIM (Building Information Modelling) réunit une maquette en 3 dimensions et des données de quantité, de matériau et d’emplacement. Relier le planning donne la **4D** ; relier le coût donne la **5D**.
 
 ## Métré tiré de la maquette
 
@@ -23,9 +23,9 @@ Le BIM (Building Information Modelling) réunit une maquette en trois dimensions
 
 1. **La règle de métré peut différer.** Celle de la maquette ne correspond pas forcément au contrat. Croisements poutre-dalle, déductions d’ouvertures et chutes s’appliquent à part. J’explique ces règles dans l’[article sur le métré](/fr/posts/quantity-takeoff-accuracy).
 2. **Le niveau de détail peut être insuffisant.** La maquette de projet ne contient pas toujours armatures, ancrages ou petits détails. Décidez au départ quel poste se mesure dans la maquette et lequel de façon classique.
-3. **Les erreurs de modélisation passent dans les quantités.** Éléments superposés, mauvais matériaux ou murs modélisés deux fois changent le total. La détection de conflits fait aussi partie du contrôle des quantités.
+3. **Les erreurs de modélisation passent dans les quantités.** Éléments superposés, mauvais matériaux ou murs modélisés 2 fois changent le total. La détection de conflits fait aussi partie du contrôle des quantités.
 
-## Une dalle, deux révisions
+## Une dalle, 2 révisions
 
 La dalle de l’exemple mesure 12,00 × 8,00 m. En révision A, elle fait 15 cm d’épaisseur. En révision B, elle passe à 18 cm et une trémie de 2,00 × 1,50 m est ouverte. La trémie figure dans la maquette d’architecture mais n’a pas été découpée dans la dalle de la maquette structure.
 
@@ -50,7 +50,7 @@ Quand les éléments sont reliés aux tâches du [planning](/fr/posts/constructi
 
 ## Par où commencer ?
 
-- Mesurez d’abord le volume de béton d’une dalle de deux façons : dans la maquette et sur le plan.
+- Mesurez d’abord le volume de béton d’une dalle de 2 façons : dans la maquette et sur le plan.
 - Écrivez la raison de l’écart et la version de la maquette sur la feuille de métré.
 - Mettez par écrit les règles de modélisation et de classification.
 - Installez un environnement de données commun pour les documents ; je décris la marche à suivre dans l’[article sur le contrôle documentaire](/fr/posts/construction-document-control-and-revisions).

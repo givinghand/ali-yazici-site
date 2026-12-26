@@ -1,8 +1,8 @@
 ---
-title: "Reconciling two quantity take-offs for the same wall"
+title: "Reconciling 2 quantity take-offs for the same wall"
 seo: "Accuracy in quantity take-off"
-description: "Find the difference between two measurements of one wall. Check the door opening, drawing revision and measurement rule on the take-off sheet."
-answer: "Before you interpret the difference between two measurements, check that both use the same drawing revision and the same measurement rule. In the example a wall is measured as 16.80 m² and 16.74 m²; after deducting the door the net quantities are 14.60 and 14.54 m², a difference of 0.4%. A reliable take-off needs written item descriptions and rules, a traceable sheet and a check by a second person."
+description: "Find the difference between 2 measurements of one wall. Check the door opening, drawing revision and measurement rule on the take-off sheet."
+answer: "Before you interpret the difference between 2 measurements, check that both use the same drawing revision and the same measurement rule. In the example a wall is measured as 16.80 m² and 16.74 m²; after deducting the door the net quantities are 14.60 and 14.54 m², a difference of 0.4%. A reliable take-off needs written item descriptions and rules, a traceable sheet and a check by a second person."
 date: 2026-03-06
 updated: 2026-12-22
 category: Maliyet
@@ -15,11 +15,11 @@ A quantity error can affect the tender, the purchase order and the next payment 
 
 ## 1. Item list first
 
-Before the take-off starts, the work items and their descriptions must be clear. If the same work is measured under two different items it is counted twice; an item with a vague description is measured either short or over. The item description should state clearly what is included and what is excluded (for example, whether formwork is included in concrete).
+Before the take-off starts, the work items and their descriptions must be clear. If the same work is measured under 2 different items it is counted twice; an item with a vague description is measured either short or over. The item description should state clearly what is included and what is excluded (for example, whether formwork is included in concrete).
 
 ## 2. Write the rule down
 
-Rules such as opening deductions, lap lengths, waste, and beam–slab intersections must be applied the same way on every project. If the rule is not written down, two engineers will get different results from the same drawing. Collect the rules on one page and attach it to the take-off sheet.
+Rules such as opening deductions, lap lengths, waste, and beam–slab intersections must be applied the same way on every project. If the rule is not written down, 2 engineers will get different results from the same drawing. Collect the rules on one page and attach it to the take-off sheet.
 
 ## 3. Take-off sheet layout
 
@@ -27,7 +27,7 @@ In a good take-off sheet every row should be traceable: **drawing no., grid/floo
 
 ### A wall with a door opening
 
-Let two people measure the same wall. It is 6.00 m long and 2.80 m high with a 1.00 × 2.20 m door. The second person finds a wall face of 16.74 m².
+Let 2 people measure the same wall. It is 6.00 m long and 2.80 m high with a 1.00 × 2.20 m door. The second person finds a wall face of 16.74 m².
 
 | Item | Calculation | Unit | First measurement | Second measurement | Difference |
 |---|---|---|---:|---:|---:|
@@ -37,7 +37,7 @@ Let two people measure the same wall. It is 6.00 m long and 2.80 m high with a 1
 
 The difference is 0.06 m², or 0.4%. If the acceptance limit is 1%, the line passes; if it did not, you would go back to the drawing instead of taking the average.
 
-**[Download the take-off sheet template (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: this wall is on the first two rows of the “Metraj” sheet; the deduction is entered with a minus sign, and the second-measurement column compares the difference with the acceptance limit. Not every opening is deducted; the measurement rule in the contract says from what size. For one wall measured under two rules, see the [formwork example](/en/posts/formwork-measurement-two-rules).
+**[Download the take-off sheet template (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: this wall is on the first 2 rows of the “Metraj” sheet; the deduction is entered with a minus sign, and the second-measurement column compares the difference with the acceptance limit. Not every opening is deducted; the measurement rule in the contract says from what size. For one wall measured under 2 rules, see the [formwork example](/en/posts/formwork-measurement-two-rules).
 
 ## 4. Cross-checks
 

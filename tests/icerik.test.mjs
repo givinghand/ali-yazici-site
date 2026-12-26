@@ -95,6 +95,7 @@ test('Sesli okuma: birim, sayı, kısaltma ve formül', () => {
   t('%88’i', 'yüzde seksen sekizi');
   t('EAC = BAC ÷ CPI', 'i ey si eşittir bi ey si bölü si pi ay');
   t('10.00–10.30 arasında', 'on ile on otuz arasında');
+  t('2. ölçümde 17. kat', 'ikinci ölçümde on yedinci kat'); t('Açıklığın 1/4’ü, dayanımın 1/10’udur.', 'Açıklığın dörtte biri, dayanımın onda biridir.'); t('3’üne 3 gün', 'üçüne üç gün');
   t('0,05 m', 'sıfır virgül sıfır beş metre');
   t('22.12.2026 tarihi, 15.150.1005 poz', '22.12.2026 tarihi, 15.150.1005 poz');
   t('TRY 21,050/m²', '21,050 lira per square metre', 'en');

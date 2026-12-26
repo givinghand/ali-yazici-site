@@ -1,18 +1,18 @@
 ---
 title: "Bir montaj teklifinde ton fiyatının dışında ne var?"
 seo: "Çelik montaj teklifi karşılaştırma ve ton fiyatı"
-description: "Aynı 1.000 ton için gelen iki montaj teklifini vinç, operatör, boşaltma, vardiya ve ton tanımına göre eş kapsama getirin."
+description: "Aynı 1.000 ton için gelen 2 montaj teklifini vinç, operatör, boşaltma, vardiya ve ton tanımına göre eş kapsama getirin."
 answer: "Ton fiyatı ancak kapsam aynıysa karşılaştırılır. Vinç, operatör, boşaltma, vardiya eki, mobilizasyon, bekleme ve tonun nasıl ölçüldüğü tekliften teklife değişir. Örnekte %12 pahalı görünen teklif, eksik kalemler eklenince 2.000 € daha ucuz çıkar; ton kantarda ölçülürse sıralama yeniden değişir."
 date: 2026-12-22
 category: Maliyet
 tags: [teklif, montaj, taşeron, çelik, teklif-karşılaştırma, birim-fiyat, sözleşme]
 ---
 
-Aynı tonaj için iki teklif arasında %12 fark var. İlkinde vinç dahil, ikincisinde operatör bile ayrı kalem.
+Aynı tonaj için 2 teklif arasında %12 fark var. İlkinde vinç dahil, ikincisinde operatör bile ayrı kalem.
 
-Ton fiyatı kısa bir sayıdır ve bu yüzden önce o okunur. Oysa farkın nedeni çoğu zaman ekipte değil, fiyatın içinde ne olduğundadır. Aşağıdaki iki teklif ve bütün tutarlar temsilîdir.
+Ton fiyatı kısa bir sayıdır ve bu yüzden önce o okunur. Oysa farkın nedeni çoğu zaman ekipte değil, fiyatın içinde ne olduğundadır. Aşağıdaki 2 teklif ve bütün tutarlar temsilîdir.
 
-## İki teklif, ilk bakış
+## 2 teklif, ilk bakış
 
 | | Teklif A | Teklif B |
 |---|---:|---:|
@@ -24,7 +24,7 @@ A, B’den 24.000 € yani %12 pahalı görünüyor. Kapsam listelerini açmadan
 
 ## Kapsamı eşitleyin
 
-Her kalemi iki teklifte de arayın. “Dahil”, “hariç” ya da “yazmıyor” deyin. Yazmayan kalemi hariç sayıp teklif sahibine sorun.
+Her kalemi 2 teklifte de arayın. “Dahil”, “hariç” ya da “yazmıyor” deyin. Yazmayan kalemi hariç sayıp teklif sahibine sorun.
 
 | Kalem | A | B | A’ya eklenen | B’ye eklenen |
 |---|---|---|---:|---:|
@@ -32,7 +32,7 @@ Her kalemi iki teklifte de arayın. “Dahil”, “hariç” ya da “yazmıyor
 | Vinç operatörü | Dahil | Hariç | – | 6.000 € |
 | Kamyondan boşaltma | Hariç | Dahil | 5.000 € | – |
 | Gece vardiyası eki | Dahil | Hariç | – | 4.000 € |
-| İkinci mobilizasyon | Hariç | Hariç | 3.000 € | 3.000 € |
+| 2. mobilizasyon | Hariç | Hariç | 3.000 € | 3.000 € |
 | **Eklenen toplam** | | | **8.000 €** | **34.000 €** |
 | Teklif tutarı | | | 224.000 € | 200.000 € |
 | **Eş kapsamlı toplam** | | | **232.000 €** | **234.000 €** |
@@ -43,13 +43,13 @@ Eklenen her tutarın kaynağını tabloya yazın: tedarikçi teklifi, son projed
 
 ## Hangi ton?
 
-Tonaj da bir kapsam maddesidir. Ödeme şu üç ağırlıktan birine göre yapılabilir:
+Tonaj da bir kapsam maddesidir. Ödeme şu 3 ağırlıktan birine göre yapılabilir:
 
 - **Projeden hesaplanan:** Çizimdeki profil ve levha boyutlarından,
 - **İmalat listesinden:** Bağlantı levhası, cıvata ve kaynak payı eklenmiş,
 - **Kantardan:** Boya, kaplama ve ambalajla birlikte tartılmış.
 
-Aynı yapı için kantar ağırlığı projeden hesaplanan ağırlığın %3 üzerinde olsun. A teklifi kantara göre ödeniyorsa 1.000 × 1,03 × 224 = 230.720 € olur; 6.720 € fazladır. Eş kapsamlı toplam 238.720 €’ya çıkar ve A bu kez 4.720 € **pahalı** kalır. Tek bir tanım, sıralamayı ikinci kez değiştirdi.
+Aynı yapı için kantar ağırlığı projeden hesaplanan ağırlığın %3 üzerinde olsun. A teklifi kantara göre ödeniyorsa 1.000 × 1,03 × 224 = 230.720 € olur; 6.720 € fazladır. Eş kapsamlı toplam 238.720 €’ya çıkar ve A bu kez 4.720 € **pahalı** kalır. Tek bir tanım, sıralamayı 2. kez değiştirdi.
 
 Bu yüzden teklif isterken tonajı değil, ton tanımını da siz yazın.
 
@@ -63,15 +63,15 @@ Bazı kalemler toplam tutara girmez ama teklifi değiştirir:
 | Günlük montaj verimi | 14 t | 11 t | Verimin dayandığı vinç ve ekip |
 | Montaj süresi | 72 iş günü | 91 iş günü | Bitiş tarihi ve ara tarihler |
 
-1.000 ton A’nın verimiyle 72, B’ninkiyle 91 iş gününde biter. Haftada altı gün çalışılırsa tablodaki 12 haftalık vinç kirası A’ya yeter, B’ye yetmez. Haftalığı 1.750 € olan vinçte 19 iş günü yaklaşık 5.500 € daha ekler.
+1.000 ton A’nın verimiyle 72, B’ninkiyle 91 iş gününde biter. Haftada 6 gün çalışılırsa tablodaki 12 haftalık vinç kirası A’ya yeter, B’ye yetmez. Haftalığı 1.750 € olan vinçte 19 iş günü yaklaşık 5.500 € daha ekler.
 
 ## Fiyat tarihini sabitleyin
 
-İki teklifin tarihi, para birimi ve geçerlilik süresi aynı olmalı. Biri mayıs, öteki eylül fiyatıysa karşılaştırmadan önce ikisini de aynı güne getirin. Kullandığınız kuru ve endeks ayını tablonun üstüne yazın. Türk lirası tekliflerde [fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir) hükmü olan ile olmayan aynı satırda durmaz.
+2 teklifin tarihi, para birimi ve geçerlilik süresi aynı olmalı. Biri mayıs, öteki eylül fiyatıysa karşılaştırmadan önce ikisini de aynı güne getirin. Kullandığınız kuru ve endeks ayını tablonun üstüne yazın. Türk lirası tekliflerde [fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir) hükmü olan ile olmayan aynı satırda durmaz.
 
 ## Karar öncesi kontrol
 
-- Ton tanımı ve tartım yöntemi iki teklifte de yazılı mı?
+- Ton tanımı ve tartım yöntemi 2 teklifte de yazılı mı?
 - Vinç, operatör, yakıt ve boşaltma için “kim sağlar” sütunu dolu mu?
 - Kaç mobilizasyon var, fazlası ne kadar?
 - Bekleme bedeli hangi dakikadan sonra başlıyor?

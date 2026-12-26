@@ -1,7 +1,7 @@
 ---
 title: "So holen Sie überholte Zeichnungen von der Baustelle"
 seo: "Dokumentenlenkung und Planrevisionen"
-description: "Antworten auf Rückfragen, Revisionen und Verteilerliste verfolgen, am Beispiel von drei zurückgeholten Kopien einer Zeichnung."
+description: "Antworten auf Rückfragen, Revisionen und Verteilerliste verfolgen, am Beispiel von 3 zurückgeholten Kopien einer Zeichnung."
 answer: "Mit einer neuen Revision geschieht zweierlei zugleich: Die neue Zeichnung geht an alle auf der Verteilerliste, und jede alte Kopie wird eingesammelt und als ungültig gekennzeichnet. Das Verzeichnis führt Antwortdatum, Verteilung und Rückholung in getrennten Spalten. Nummernsystem sowie Revisions- und Statuscodes werden zu Projektbeginn aufgeschrieben."
 date: 2026-09-04
 updated: 2026-12-22
@@ -9,7 +9,7 @@ category: Dijital inşaat
 tags: [Dokumentenlenkung, Revision, RFI, technisches Büro, Qualität]
 ---
 
-Drei Kopien der Revision A gingen auf die Baustelle. Zwei kamen zurück, die dritte liegt beim Schalungstrupp. Revision B ist vielleicht freigegeben, aber die alte Zeichnung kann noch benutzt werden. Verfolgen Sie Antwortdatum, Verteilung und Rückholung getrennt.
+3 Kopien der Revision A gingen auf die Baustelle. 2 kamen zurück, die dritte liegt beim Schalungstrupp. Revision B ist vielleicht freigegeben, aber die alte Zeichnung kann noch benutzt werden. Verfolgen Sie Antwortdatum, Verteilung und Rückholung getrennt.
 
 Arbeit nach einer überholten Zeichnung kann Nacharbeit bedeuten. Verfolgen Sie beim Ausgeben der neuen Revision jede Kopie, auch die alte Datei auf dem Tablet.
 
@@ -45,23 +45,23 @@ Die ganze Kette an der Treppenbewehrung *PRJ-STR-DWG-B1-0102*:
 |---|---|---|
 | 20. August | Revision A zur Ausführung ausgegeben | 2 Kopien an die Baustelle, 1 an den Bewehrungs-Nachunternehmer |
 | 1. September | Der Bewehrungstrupp fragt nach der Übergreifungslänge | RFI-001, Antwort bis 8. September erbeten |
-| 6. September | Der Tragwerksplaner antwortet; die Antwort ändert die Zeichnung | RFI-001 zwei Tage früher beantwortet |
+| 6. September | Der Tragwerksplaner antwortet; die Antwort ändert die Zeichnung | RFI-001 2 Tage früher beantwortet |
 | 6. September | Revision B ausgegeben | Zugehörige RFI: RFI-001, Status „zur Ausführung“ |
 | 6. September | **Alle 3 Kopien der Revision A zurückgeholt** | Zeile A „ungültig“, Rückholung vermerkt |
 | 7. September | Der Trupp quittiert die Kopie von B | Eintrag zu RFI-001 **geschlossen** |
 
-Am Ende der Kette enthält das Verzeichnis zwei getrennte Tatsachen:
+Am Ende der Kette enthält das Verzeichnis 2 getrennte Tatsachen:
 
 | Revision | Dokumentstatus | Verteilstatus |
 |---|---|---|
 | A | **UNGÜLTIG**, ersetzt durch B | 3 von 3 Kopien zurückgeholt |
 | B | Zur Ausführung | Am 7. September erhalten, Liste unterschrieben |
 
-In diesem Beispiel bleibt der Eintrag offen, bis die Verteilung abgeschlossen ist: Liegt noch eine der drei Kopien von A auf der Baustelle, wird er nicht geschlossen. Schließt Ihr Vertrag eine RFI schon mit der Antwort, nutzen Sie zwei Statusspalten, „Beantwortet“ und „Vor Ort umgesetzt“. Die zwei Blätter der Vorlage stellen die Verbindung her: Die Nummer aus der RFI-Liste steht in der Spalte „Zugehörige RFI“ des Dokumentenverzeichnisses.
+In diesem Beispiel bleibt der Eintrag offen, bis die Verteilung abgeschlossen ist: Liegt noch eine der 3 Kopien von A auf der Baustelle, wird er nicht geschlossen. Schließt Ihr Vertrag eine RFI schon mit der Antwort, nutzen Sie 2 Statusspalten, „Beantwortet“ und „Vor Ort umgesetzt“. Die 2 Blätter der Vorlage stellen die Verbindung her: Die Nummer aus der RFI-Liste steht in der Spalte „Zugehörige RFI“ des Dokumentenverzeichnisses.
 
 ## 7. Gemeinsame Datenumgebung
 
-Eine cloudbasierte gemeinsame Datenumgebung (CDE) übernimmt Versionskontrolle und Verteilung; das Tablet auf der Baustelle zeigt immer die gültige Zeichnung. Nummern- und Statusregeln müssen trotzdem zuerst stehen, sonst wird dieselbe Zeichnung unter zwei Namen hochgeladen. Den Bezug zu BIM behandelt der [Beitrag zu 5D](/de/posts/bim-quantity-takeoff-and-5d-cost).
+Eine cloudbasierte gemeinsame Datenumgebung (CDE) übernimmt Versionskontrolle und Verteilung; das Tablet auf der Baustelle zeigt immer die gültige Zeichnung. Nummern- und Statusregeln müssen trotzdem zuerst stehen, sonst wird dieselbe Zeichnung unter 2 Namen hochgeladen. Den Bezug zu BIM behandelt der [Beitrag zu 5D](/de/posts/bim-quantity-takeoff-and-5d-cost).
 
 ## Checkliste Dokumentenlenkung
 

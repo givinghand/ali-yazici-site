@@ -8,13 +8,13 @@ category: Kalite
 tags: [AS/RS, prueba de recepción, disponibilidad, almacén automático, transelevador, registros]
 ---
 
-En una prueba de una hora el transelevador estuvo parado cinco minutos. Además esperó diez minutos un palé en la entrada. ¿Qué cifra se pone en el informe?
+En una prueba de una hora el transelevador estuvo parado 5 minutos. Además esperó 10 minutos un palé en la entrada. ¿Qué cifra se pone en el informe?
 
-Anote dos cosas antes de calcular un porcentaje: dónde empieza y termina la prueba, y a quién corresponde cada parada. Los tiempos y porcentajes de abajo son de ejemplo y no proceden de ninguna instalación concreta.
+Anote 2 cosas antes de calcular un porcentaje: dónde empieza y termina la prueba, y a quién corresponde cada parada. Los tiempos y porcentajes de abajo son de ejemplo y no proceden de ninguna instalación concreta.
 
 ## El límite de la prueba
 
-Los mismos diez minutos son espera externa o parada del sistema según dónde trace la línea.
+Los mismos 10 minutos son espera externa o parada del sistema según dónde trace la línea.
 
 ![Límite de medición en una prueba AS/RS: solo el transelevador y todo el almacén](/yazilar/saha/test-siniri-es.svg)
 
@@ -31,9 +31,9 @@ La prueba va de 10:00 a 11:00. El operador, el equipo de transportadores y el in
 | D2 | 10:20–10:30 | 10 min | Sin palé en la entrada, transelevador listo y esperando | Operador |
 | D3 | 10:22–10:26 | 4 min | No se recibió tarea nueva | Software |
 
-Si suma las tres filas salen 19 minutos. Pero D3 está dentro de D2: sin palé, el software no tenía tarea que dar. Los mismos minutos no se cuentan dos veces, así que la parada total es de **15 minutos**. Conserve la fila D3 y anote al lado: «coincide con D2, no se suma».
+Si suma las 3 filas salen 19 minutos. Pero D3 está dentro de D2: sin palé, el software no tenía tarea que dar. Los mismos minutos no se cuentan 2 veces, así que la parada total es de **15 minutos**. Conserve la fila D3 y anote al lado: «coincide con D2, no se suma».
 
-## Un registro, dos resultados
+## Un registro, 2 resultados
 
 | | Regla A: solo el transelevador | Regla B: todo el almacén |
 |---|---|---|
@@ -44,7 +44,7 @@ Si suma las tres filas salen 19 minutos. Pero D3 está dentro de D2: sin palé, 
 | Tiempo en marcha | 45 min | 45 min |
 | **Disponibilidad** | **45 ÷ 50 = 90 %** | **45 ÷ 60 = 75 %** |
 
-Los dos resultados están bien calculados, pero responden a preguntas distintas. Si el informe solo dice «90 %», dentro de seis meses nadie sabrá qué límite se usó.
+Los 2 resultados están bien calculados, pero responden a preguntas distintas. Si el informe solo dice «90 %», dentro de 6 meses nadie sabrá qué límite se usó.
 
 ## Compruebe el denominador
 
@@ -59,7 +59,7 @@ Al terminar la prueba, haga firmar primero los tiempos y después el porcentaje:
 1. Ponga los registros originales (transelevador, software, notas a mano) uno junto a otro con el mismo reloj.
 2. Marque las filas que coinciden y redúzcalas a una sola duración.
 3. Haga que los representantes de ambas partes acuerden la causa y el responsable de cada parada. Deje una fila discutida marcada como «en discusión».
-4. Si una fila está en discusión, calcule el porcentaje de las dos formas e incluya ambas en el informe.
+4. Si una fila está en discusión, calcule el porcentaje de las 2 formas e incluya ambas en el informe.
 5. Cite la cláusula del contrato que fija la duración de la prueba, el número de muestras y el porcentaje exigido.
 
 Una prueba de una hora sirve para probar el propio registro. Para el porcentaje de recepción, use la duración del contrato o del método elegido. El artículo sobre [normas AS/RS](/es/posts/asrs-standards-guide-fem-en-vdi) explica en qué se diferencian FEM 9.222 y VDI 4486. Averiguar por qué llegó tarde el palé es otro trabajo; vea el [ejemplo de seguimiento de un palé](/es/posts/wms-wcs-plc-pallet-trace).

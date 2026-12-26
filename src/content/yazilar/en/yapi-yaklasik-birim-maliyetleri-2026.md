@@ -2,7 +2,7 @@
 title: "Finding the right building group in Türkiye’s 2026 unit cost schedule"
 seo: "Türkiye's 2026 building unit costs"
 description: "Find the building group in Türkiye's 2026 approximate unit cost schedule. Work out the effect of area and VAT with an apartment example."
-answer: "Find the line that describes your building in the communiqué in Official Gazette no. 33157 of 3 February 2026 and multiply its TRY/m² rate before VAT by the total floor area. Example: housing above three storeys and up to 21.50 m is group III.B; 1,500 × 21,050 = TRY 31,575,000. The amount is used for architectural and engineering service fees and is not a construction budget."
+answer: "Find the line that describes your building in the communiqué in Official Gazette no. 33157 of 3 February 2026 and multiply its TRY/m² rate before VAT by the total floor area. Example: housing above 3 storeys and up to 21.50 m is group III.B; 1,500 × 21,050 = TRY 31,575,000. The amount is used for architectural and engineering service fees and is not a construction budget."
 date: 2026-02-27
 updated: 2026-12-22
 category: Maliyet
@@ -17,7 +17,7 @@ If you would rather not calculate by hand, the [building unit cost calculator](/
 
 ## What is the unit cost?
 
-It is the approximate **cost per square metre** the Ministry sets for each group after dividing buildings into five classes by complexity and use. The figures:
+It is the approximate **cost per square metre** the Ministry sets for each group after dividing buildings into 5 classes by complexity and use. The figures:
 
 - include **15% overheads** and **10% contractor profit**,
 - **exclude VAT**,
@@ -49,8 +49,8 @@ Tap a group code to open the calculator with the same class and group.
 | II | [II.A](/en/tools/building-unit-cost/#?g=II.A) | 8,100 | Piers, general warehouses, agro-industrial buildings |
 | II | [II.B](/en/tools/building-unit-cost/#?g=II.B) | 12,500 | Temporary structures, sports pitches, hangars, covered markets |
 | II | [II.C](/en/tools/building-unit-cost/#?g=II.C) | 15,100 | Rural houses under 200 m², produce markets, light industry |
-| III | [III.A](/en/tools/building-unit-cost/#?g=III.A) | 19,800 | Fuel stations, garages, housing up to and including three storeys, kindergartens |
-| III | [III.B](/en/tools/building-unit-cost/#?g=III.B) | 21,050 | Aparthotels, primary schools, housing above three storeys and up to 21.50 m |
+| III | [III.A](/en/tools/building-unit-cost/#?g=III.A) | 19,800 | Fuel stations, garages, housing up to and including 3 storeys, kindergartens |
+| III | [III.B](/en/tools/building-unit-cost/#?g=III.B) | 21,050 | Aparthotels, primary schools, housing above 3 storeys and up to 21.50 m |
 | III | [III.C](/en/tools/building-unit-cost/#?g=III.C) | 23,400 | Police stations, care homes, high schools, dormitories |
 | IV | [IV.A](/en/tools/building-unit-cost/#?g=IV.A) | 26,450 | Shopping centres under 25,000 m², faculties, 1–2 star hotels |
 | IV | [IV.B](/en/tools/building-unit-cost/#?g=IV.B) | 33,900 | Bank buildings, wedding halls, large schools |
@@ -68,7 +68,7 @@ The table shows selected examples from each group; the full list and the definit
 | Group | 2025 (TRY/m²) | 2026 (TRY/m²) | Increase |
 | --- | ---: | ---: | ---: |
 | [II.A](/en/tools/building-unit-cost/#?g=II.A) general-purpose warehouse | 6,600 | 8,100 | 22.7% |
-| [III.A](/en/tools/building-unit-cost/#?g=III.A) housing up to three storeys | 17,100 | 19,800 | 15.8% |
+| [III.A](/en/tools/building-unit-cost/#?g=III.A) housing up to 3 storeys | 17,100 | 19,800 | 15.8% |
 | [III.B](/en/tools/building-unit-cost/#?g=III.B) housing up to 21.50 m | 18,200 | 21,050 | 15.7% |
 | [III.C](/en/tools/building-unit-cost/#?g=III.C) housing up to 30.50 m | 19,150 | 23,400 | 22.2% |
 | [IV.A](/en/tools/building-unit-cost/#?g=IV.A) housing up to 51.50 m | 21,500 | 26,450 | 23.0% |
@@ -77,17 +77,17 @@ This page belongs to **2026**; the table is not changed, so that you can find th
 
 ## Which group applies?
 
-Neighbouring groups can differ by thousands of lira per square metre. Look at three points when choosing:
+Neighbouring groups can differ by thousands of lira per square metre. Look at 3 points when choosing:
 
 - **Look at the use:** A residential building and a hotel of the same height fall into different groups.
-- **For housing, look at the height:** Housing up to and including three storeys is III.A; housing above three storeys and up to 21.50 m (inclusive) is III.B. Taller housing and mixed-use buildings move up.
+- **For housing, look at the height:** Housing up to and including 3 storeys is III.A; housing above 3 storeys and up to 21.50 m (inclusive) is III.B. Taller housing and mixed-use buildings move up.
 - **For mixed use, follow the communiqué's definition:** Some mixed uses are defined separately. If unsure, ask the municipality's zoning department.
 
 ## Worked example
 
-Say a five-storey apartment building no higher than 21.50 m with a total floor area of **1,500 m²** is planned.
+Say a 5-storey apartment building no higher than 21.50 m with a total floor area of **1,500 m²** is planned.
 
-1. **Group:** Housing above three storeys, up to 21.50 m → **III.B**, unit cost **TRY 21,050/m²**.
+1. **Group:** Housing above 3 storeys, up to 21.50 m → **III.B**, unit cost **TRY 21,050/m²**.
 2. **Approximate cost excl. VAT:** 1,500 m² × TRY 21,050/m² = **TRY 31,575,000**.
 3. **Incl. VAT:** The rate depends on the building. At 20% VAT: 31,575,000 × 1.20 = **TRY 37,890,000**.
 4. **Per m² (incl. VAT):** 21,050 × 1.20 = **TRY 25,260/m²**.
@@ -97,9 +97,9 @@ This figure is the base for, for example, design fees. The real construction cos
 ## Common mistakes
 
 - **Forgetting VAT or adding it twice:** The table excludes VAT. When comparing bids, make sure both sides are on the same basis.
-- **Confusing it with the property tax table:** The "normal construction cost per m²" used for property tax is a separate communiqué with a different purpose. The two sets of figures are not interchangeable.
+- **Confusing it with the property tax table:** The "normal construction cost per m²" used for property tax is a separate communiqué with a different purpose. The 2 sets of figures are not interchangeable.
 - **Using last year's table:** Until the new communiqué is published, which table applies depends on the type of work. Watch the dates.
-- **Treating the official figure as the real cost:** This table is a reference. For an item-by-item frame cost, use the [structural frame cost engine](/en/tools/structural-frame-cost); why the two results differ is explained in [frame cost versus official unit cost](/en/posts/structural-frame-vs-official-building-cost).
+- **Treating the official figure as the real cost:** This table is a reference. For an item-by-item frame cost, use the [structural frame cost engine](/en/tools/structural-frame-cost); why the 2 results differ is explained in [frame cost versus official unit cost](/en/posts/structural-frame-vs-official-building-cost).
 
 ## Technical office note
 

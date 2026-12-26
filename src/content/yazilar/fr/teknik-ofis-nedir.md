@@ -2,20 +2,20 @@
 title: "Du plan d’un mur à la situation de travaux"
 seo: "Que fait le bureau technique d’un chantier ?"
 description: "Suivez un poste à travers le bureau technique, du plan au métré, à l’analyse de prix et au paiement, avec des tâches d’exemple."
-answer: "Le bureau technique tient les relevés de quantités, de prix et de délais d’un projet de construction. Il suit un poste en quatre étapes : relever la quantité sur le plan, la relier au prix de l’offre, vérifier le travail fini avec l’équipe de chantier et le reporter dans le paiement. Planning, contrats et contrôle des sous-traitants, documents, révision de prix et décompte final font aussi partie de ses tâches."
+answer: "Le bureau technique tient les relevés de quantités, de prix et de délais d’un projet de construction. Il suit un poste en 4 étapes : relever la quantité sur le plan, la relier au prix de l’offre, vérifier le travail fini avec l’équipe de chantier et le reporter dans le paiement. Planning, contrats et contrôle des sous-traitants, documents, révision de prix et décompte final font aussi partie de ses tâches."
 date: 2026-02-13
 updated: 2026-12-22
 category: Kariyer
 tags: [bureau technique, métier, situation de travaux, quantités, bases]
 ---
 
-L’équipe de contrôle du projet relie les mesures du chantier au planning, au budget et aux paiements. Pour les murs d’un étage, le travail commence sur le plan : le bureau technique relève la quantité, la relie au prix de l’offre, vérifie le travail fini avec le chantier et le reporte dans le paiement. Voici comment une ligne évolue à travers ces quatre étapes.
+L’équipe de contrôle du projet relie les mesures du chantier au planning, au budget et aux paiements. Pour les murs d’un étage, le travail commence sur le plan : le bureau technique relève la quantité, la relie au prix de l’offre, vérifie le travail fini avec le chantier et le reporte dans le paiement. Voici comment une ligne évolue à travers ces 4 étapes.
 
 Le *teknik ofis* turc réunit des rôles souvent séparés ailleurs entre métreur, contrôleur des coûts, planificateur et gestionnaire documentaire.
 
 Le chantier et le bureau technique suivent le même travail dans des relevés différents.
 
-## Un mur, quatre relevés
+## Un mur, 4 relevés
 
 | Étape | Relevé | Exemple |
 |---|---|---|
@@ -24,9 +24,9 @@ Le chantier et le bureau technique suivent le même travail dans des relevés di
 | 3. Chantier | Attachement signé | Net 14,54 m² mesurés |
 | 4. Paiement | Récapitulatif cumulé | 14,54 × 1 000 = 14 540 TL |
 
-La quantité du plan fixe le budget ; la quantité mesurée sur le chantier fixe le paiement. Les chiffres sont des exemples ; la mesure est expliquée dans [rapprocher deux métrés](/fr/posts/quantity-takeoff-accuracy).
+La quantité du plan fixe le budget ; la quantité mesurée sur le chantier fixe le paiement. Les chiffres sont des exemples ; la mesure est expliquée dans [rapprocher 2 métrés](/fr/posts/quantity-takeoff-accuracy).
 
-## Huit missions
+## 8 missions
 
 ### 1. Le métré
 
@@ -42,7 +42,7 @@ Demander le paiement au client et vérifier celles des sous-traitants. Un exempl
 
 ### 4. Contrats et sous-traitants
 
-Rédiger et vérifier les clauses techniques des contrats de sous-traitance : périmètre, prix, règles de métré, retenues. La liste de contrôle : [huit clauses à vérifier](/fr/posts/subcontract-review-technical-office-checklist).
+Rédiger et vérifier les clauses techniques des contrats de sous-traitance : périmètre, prix, règles de métré, retenues. La liste de contrôle : [8 clauses à vérifier](/fr/posts/subcontract-review-technical-office-checklist).
 
 ### 5. Le planning
 
@@ -62,7 +62,7 @@ Bâtir de [nouveaux prix unitaires](/fr/posts/variations-and-new-unit-rates) pou
 
 ## Dossier de première semaine
 
-Le meilleur exercice pour un nouveau venu au bureau technique est un petit dossier complet. On peut le bâtir en cinq jours autour d’un seul poste de mur :
+Le meilleur exercice pour un nouveau venu au bureau technique est un petit dossier complet. On peut le bâtir en 5 jours autour d’un seul poste de mur :
 
 <div data-gorsel="paket"></div>
 
@@ -83,7 +83,7 @@ En général des **ingénieurs en génie civil**, des **architectes** et des **t
 | **BIM (Revit, Navisworks, etc.)** | Quantités de la maquette et coût 5D ; voir [le BIM pour le métré](/fr/posts/bim-quantity-takeoff-and-5d-cost). |
 | **ERP (SAP et autres)** | Achats, sous-traitance et suivi des coûts. |
 
-Quel que soit le logiciel, écrivez la source de chaque ligne ; une virgule mal placée peut multiplier par dix le paiement d’un sous-traitant.
+Quel que soit le logiciel, écrivez la source de chaque ligne ; une virgule mal placée peut multiplier par 10 le paiement d’un sous-traitant.
 
 ## Chantier ou bureau ?
 
@@ -104,7 +104,7 @@ Les années sont indicatives ; la taille des projets compte plus que le calendr
 ## Questions fréquentes
 
 **Un jeune diplômé peut-il commencer au bureau technique ?**
-Oui. C’est l’un des moyens les plus rapides de voir un projet en entier. Excel et la lecture de plans sont les deux compétences les plus demandées.
+Oui. C’est l’un des moyens les plus rapides de voir un projet en entier. Excel et la lecture de plans sont les 2 compétences les plus demandées.
 
 **Bureau technique et planification, est-ce la même chose ?**
 Sur les petits projets, la planification se trouve au bureau technique ; sur les grands, elle peut être une unité à part qui travaille étroitement avec lui.

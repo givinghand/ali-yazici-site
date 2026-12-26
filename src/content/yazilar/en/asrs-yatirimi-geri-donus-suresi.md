@@ -11,7 +11,7 @@ tags: [AS/RS, automated-warehouse, payback, investment, cost]
 
 How long will the savings take to cover the extra cost of automation compared with a conventional warehouse? If the conventional option costs €13 million and the automated one €21.5 million, the figure that matters is the **€8.5 million** between them. With a net annual saving of €1,632,000 it is recovered in about **5.2 years**.
 
-Divide the full price of the automated warehouse by the same saving and you get 13.2 years. The two numbers answer two questions: one measures the difference paid for automation, the other the total investment. When you read a quote or a presentation, ask which one was used.
+Divide the full price of the automated warehouse by the same saving and you get 13.2 years. The 2 numbers answer 2 questions: one measures the difference paid for automation, the other the total investment. When you read a quote or a presentation, ask which one was used.
 
 All amounts here are **example values** chosen to show the method; they do not belong to a particular project.
 
@@ -27,7 +27,7 @@ The result is a period in years. Do not confuse it with return on investment (RO
 
 ## Example inputs
 
-Two options are compared for a requirement of 55,000 pallets: a rack-supported AS/RS and a conventional warehouse with forklifts.
+2 options are compared for a requirement of 55,000 pallets: a rack-supported AS/RS and a conventional warehouse with forklifts.
 
 | Investment | Amount |
 |---|---:|
@@ -35,7 +35,7 @@ Two options are compared for a requirement of 55,000 pallets: a rack-supported A
 | Conventional warehouse of the same capacity, racking and forklifts included | €13,000,000 |
 | **Extra investment** | **€8,500,000** |
 
-The AS/RS figure is the reference scenario of the [cost tool](/en/tools/asrs-turnkey). What it contains is in [what two more aisles cost](/en/posts/what-drives-asrs-warehouse-cost); replace the conventional figure with your own quote.
+The AS/RS figure is the reference scenario of the [cost tool](/en/tools/asrs-turnkey). What it contains is in [what 2 more aisles cost](/en/posts/what-drives-asrs-warehouse-cost); replace the conventional figure with your own quote.
 
 | Annual saving | Calculation | Amount |
 |---|---|---:|
@@ -56,7 +56,7 @@ The net annual saving is 2,016,000 − 384,000 = **€1,632,000**. Payback is 8,
 
 ## Time value of money
 
-The simple calculation treats a euro arriving in year five as equal to a euro today. At a discount rate of 8% a year the same difference is recovered in **7.0 years**. Report the two periods on separate, labelled lines.
+The simple calculation treats a euro arriving in year 5 as equal to a euro today. At a discount rate of 8% a year the same difference is recovered in **7.0 years**. Report the 2 periods on separate, labelled lines.
 
 ## If demand changes
 
@@ -65,7 +65,7 @@ The simple calculation treats a euro arriving in year five as equal to a euro to
 
 How cycles and the number of machines are calculated is explained in [What is AS/RS?](/en/posts/what-is-asrs-automated-warehouse).
 
-## Five scenarios
+## 5 scenarios
 
 | Scenario | Saving | Cost | Net | Payback |
 |---|---:|---:|---:|---:|
@@ -84,7 +84,7 @@ In this example the **cost of space** changes the period most. AS/RS pulls ahead
 ## Left out of the figures
 
 - **Effects outside storage:** energy in cold stores or traceability in pharmaceuticals should be entered only if they can be measured.
-- **Transition period:** two warehouses run side by side during commissioning; a few months of double rent is added to the extra investment.
+- **Transition period:** 2 warehouses run side by side during commissioning; a few months of double rent is added to the extra investment.
 - **Downtime risk:** if the system availability target is 98%, the remaining 2% needs a manual plan and a cost.
 - **Tax and incentives:** an investment incentive can shorten the period. Keep it out of the base case until it is confirmed.
 
@@ -100,7 +100,7 @@ In this example the **cost of space** changes the period most. AS/RS pulls ahead
 ## Frequently asked questions
 
 **How many years until an AS/RS pays for itself?**
-There is no single answer. In this post the period stretches from 5 to 32 years as the inputs change, and in one scenario the extra investment does not pay back at all. The three deciding inputs are land cost, number of shifts and pallet movements.
+There is no single answer. In this post the period stretches from 5 to 32 years as the inputs change, and in one scenario the extra investment does not pay back at all. The 3 deciding inputs are land cost, number of shifts and pallet movements.
 
 **How much should be allowed for maintenance?**
 Ask the supplier for an annual maintenance quote. Starting with a percentage of the automation cost is an assumption and should be labelled as one.

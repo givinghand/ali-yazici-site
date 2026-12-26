@@ -55,7 +55,7 @@ During excavation water appears where the design shows none, and a 120 m drainag
 | Overheads and profit | 25% | 170.00 |
 | **Unit rate** | | **850.00** |
 
-The amount is 120 × 850 = **TRY 102,000**. From here there are two separate approvals that should not be confused:
+The amount is 120 × 850 = **TRY 102,000**. From here there are 2 separate approvals that should not be confused:
 
 - **Approval to start:** the client's written instruction. It states the date, route and quantity; it does not fix the price.
 - **Approval of the rate:** written acceptance of TRY 850/m. Until it arrives the amount does not enter a payment, even if the work is done.

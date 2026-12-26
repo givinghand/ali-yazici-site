@@ -55,7 +55,7 @@ Beim Aushub tritt Wasser auf, wo der Plan keines zeigt, und eine 120 m lange Dra
 | Gemeinkosten und Gewinn | 25 % | 170,00 |
 | **Einheitspreis** | | **850,00** |
 
-Der Betrag ist 120 × 850 = **102.000 TL**. Ab hier gibt es zwei Freigaben, die man nicht verwechseln darf:
+Der Betrag ist 120 × 850 = **102.000 TL**. Ab hier gibt es 2 Freigaben, die man nicht verwechseln darf:
 
 - **Freigabe zum Beginn:** die schriftliche Anweisung des Auftraggebers. Sie nennt Datum, Verlauf und Menge, legt aber keinen Preis fest.
 - **Freigabe des Preises:** die schriftliche Annahme von 850 TL/m. Bis sie da ist, geht der Betrag nicht in die Abrechnung, auch wenn die Arbeit fertig ist.

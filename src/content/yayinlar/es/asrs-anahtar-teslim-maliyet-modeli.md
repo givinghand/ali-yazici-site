@@ -1,6 +1,6 @@
 ---
 title: "Un modelo de costes preliminar para almacenes automáticos autoportantes"
-description: "Coste estimado de un almacén automático de cuatro pasillos en 17 partidas. Revise los supuestos del modelo y los trabajos que quedan fuera."
+description: "Coste estimado de un almacén automático de 4 pasillos en 17 partidas. Revise los supuestos del modelo y los trabajos que quedan fuera."
 type: Makale
 venue: "Documento de trabajo, AKY Technical Report Series"
 series: "AKY-TR-2026-01"
@@ -9,12 +9,12 @@ date: 2026-12-18
 updated: 2026-12-21
 finding: "En el ejemplo de 4 pasillos y 3.000 toneladas de acero, el 61 % del coste viene de la estructura de acero. En este caso el coste reaccionó sobre todo al número de pasillos y a las toneladas de acero."
 scope: "Estimación previa a la licitación. Sin suelo, losa de cimentación, edificio de oficinas, cubierta y fachada, ingeniería, beneficio ni IVA."
-next: "La versión 0.5 llegará cuando los coeficientes se hayan comparado con los costes reales de al menos tres proyectos terminados."
+next: "La versión 0.5 llegará cuando los coeficientes se hayan comparado con los costes reales de al menos 3 proyectos terminados."
 changelog:
-  - "0.4 · 21/12/2026 · El caso se rehízo en la versión v11 de la herramienta y se compararon los dos resultados; se fijaron la fecha de precios y las exclusiones; se corrigió el texto sobre la retención del IVA. El 22/12/2026 se revisaron título, resumen y términos; el cálculo y los resultados no cambiaron."
+  - "0.4 · 21/12/2026 · El caso se rehízo en la versión v11 de la herramienta y se compararon los 2 resultados; se fijaron la fecha de precios y las exclusiones; se corrigió el texto sobre la retención del IVA. El 22/12/2026 se revisaron título, resumen y términos; el cálculo y los resultados no cambiaron."
   - "0.3 · 18/12/2026 · Primer texto publicado."
 authors: ["Ali K. Yazıcı"]
-abstract: "Este trabajo presenta un modelo de costes preliminar, previo a la licitación, para sistemas de almacenamiento automático autoportantes (AS/RS). Con 3.000 toneladas de acero y cuatro pasillos, el modelo da unos 10,3 millones de euros para 17 partidas: 1.839 € por m² de planta y 468 € por posición de palé, con el 61 % del importe en la estructura de acero. No incluye beneficio, IVA ni los trabajos fuera de alcance. El cálculo v11, de alcance más amplio, da unos 11,88 millones de euros con los mismos datos. Las partidas en liras se actualizan con el índice de precios al consumo, el índice turco de precios al productor (Yİ-ÜFE) y el cambio del euro del banco central. En este caso el coste reaccionó sobre todo al número de pasillos y a las toneladas de acero: subió un 12,8 % al pasar de 4 a 6 pasillos y un 10,4 % al pasar de 3.000 a 3.500 t, con los demás datos constantes. La comparación con costes reales aún no ha terminado."
+abstract: "Este trabajo presenta un modelo de costes preliminar, previo a la licitación, para sistemas de almacenamiento automático autoportantes (AS/RS). Con 3.000 toneladas de acero y 4 pasillos, el modelo da unos 10,3 millones de euros para 17 partidas: 1.839 € por m² de planta y 468 € por posición de palé, con el 61 % del importe en la estructura de acero. No incluye beneficio, IVA ni los trabajos fuera de alcance. El cálculo v11, de alcance más amplio, da unos 11,88 millones de euros con los mismos datos. Las partidas en liras se actualizan con el índice de precios al consumo, el índice turco de precios al productor (Yİ-ÜFE) y el cambio del euro del banco central. En este caso el coste reaccionó sobre todo al número de pasillos y a las toneladas de acero: subió un 12,8 % al pasar de 4 a 6 pasillos y un 10,4 % al pasar de 3.000 a 3.500 t, con los demás datos constantes. La comparación con costes reales aún no ha terminado."
 keywords: ["AS/RS", "almacén automático", "edificio autoportante", "estimación de costes", "modelo de costes preliminar", "estado de mediciones", "transelevador", "actualización de precios"]
 tags: [ASRS, coste, almacén]
 lang: es
@@ -28,7 +28,7 @@ Los sistemas de almacenamiento automático (AS/RS) pueden ofrecer más posicione
 
 Al principio de una decisión de inversión, el cliente y el contratista suelen tener solo una capacidad objetivo, una distribución aproximada y unas toneladas de acero estimadas. Reunir ofertas de proveedores lleva semanas, pero la aprobación del presupuesto pide una cifra defendible y desglosada por partidas. Este trabajo presenta un modelo de costes con pocos datos, desglose visible y coeficientes que se pueden seguir uno a uno.
 
-El modelo es el método de la primera versión de la [herramienta de presupuesto para almacenes automáticos](/es/tools/asrs-turnkey) publicada en la web del autor. Este trabajo recoge sus razones, supuestos y límites. Desde entonces la herramienta ha pasado de 17 partidas a más de 100; la diferencia entre las dos versiones para el mismo caso está en [Comparación con v11](#comparación-con-v11).
+El modelo es el método de la primera versión de la [herramienta de presupuesto para almacenes automáticos](/es/tools/asrs-turnkey) publicada en la web del autor. Este trabajo recoge sus razones, supuestos y límites. Desde entonces la herramienta ha pasado de 17 partidas a más de 100; la diferencia entre las 2 versiones para el mismo caso está en [Comparación con v11](#comparación-con-v11).
 
 ## Alcance y definiciones
 
@@ -42,7 +42,7 @@ El modelo es el método de la primera versión de la [herramienta de presupuesto
 
 ### Datos de entrada
 
-El modelo usa tres grupos de datos:
+El modelo usa 3 grupos de datos:
 
 1. **Geometría y capacidad:** número de pasillos *n*, toneladas de acero *T*, largo y ancho de la planta (*L*, *W*), altura *H*, posiciones de palé, número de puntales y anclajes por puntal, longitud de carril de suelo.
 2. **Opciones técnicas:** tipo de almacén, forma de la planta, grado de acero (S235–S460), protección contra la corrosión, clase de tornillo, frecuencia del arriostramiento sísmico, tipo de transelevador, tipo de transportador y densidad de transferencias, alcance del software, tipo de suelo y mortero, sistema contra incendios, régimen de turnos.
@@ -52,7 +52,7 @@ Si falta un dato, el modelo marca la partida como «FALTAN DATOS» en lugar de p
 
 ### Desglose de costes
 
-El coste total se reparte en 17 partidas y cuatro grupos (tabla 1). El precio unitario de cada partida sale de una tabla de coeficientes y su cantidad se deduce de los datos. Cada partida lleva además una *fuente*: oferta de proveedor, valor real de un proyecto anterior, estimación sin verificar o sin rellenar. Con ellas se indica qué parte del coste total se apoya en datos verificados.
+El coste total se reparte en 17 partidas y 4 grupos (tabla 1). El precio unitario de cada partida sale de una tabla de coeficientes y su cantidad se deduce de los datos. Cada partida lleva además una *fuente*: oferta de proveedor, valor real de un proyecto anterior, estimación sin verificar o sin rellenar. Con ellas se indica qué parte del coste total se apoya en datos verificados.
 
 <div class="tbl-cap">Tabla 1. Estructura del estado de mediciones (BOQ)</div>
 
@@ -90,7 +90,7 @@ La mano de obra se calcula en días-persona (*N*): toneladas de acero por rendim
 
 <div class="eq"><span><i>N</i> = <i>T</i> · <i>e</i> · <i>β</i></span><span class="eqn">(3)</span></div>
 
-donde *e* = 3,15 días-persona/t y *t*<sub>0</sub> = 900 t por pasillo. Al crecer las toneladas por pasillo (proyectos grandes), *β* baja y también la mano de obra por tonelada. Los días-persona se reparten entre cinco cuadrillas (tabla 2). Para cada una el modelo calcula también la plantilla punta, un factor de rotación, las herramientas de par y las plataformas; la frecuencia del arriostramiento solo multiplica la cuadrilla 2, que monta los arriostramientos entre módulos.
+donde *e* = 3,15 días-persona/t y *t*<sub>0</sub> = 900 t por pasillo. Al crecer las toneladas por pasillo (proyectos grandes), *β* baja y también la mano de obra por tonelada. Los días-persona se reparten entre 5 cuadrillas (tabla 2). Para cada una el modelo calcula también la plantilla punta, un factor de rotación, las herramientas de par y las plataformas; la frecuencia del arriostramiento solo multiplica la cuadrilla 2, que monta los arriostramientos entre módulos.
 
 <div class="tbl-cap">Tabla 2. Cuadrillas de montaje y reparto de días-persona</div>
 
@@ -102,7 +102,7 @@ donde *e* = 3,15 días-persona/t y *t*<sub>0</sub> = 900 t por pasillo. Al crece
 | 4 | Replanteo y preparación de puntales | 0,10 |
 | 5 | Premontaje de puntales | 0,12 |
 
-Se suman los gruistas, los ayudantes de topografía y carretilla, el alquiler de grúa torre o móvil y la herramienta manual. La duración es el total de días-persona dividido por una capacidad mensual tipo de 1.440, con un mínimo de tres meses. Se supone una grúa por cada dos pasillos.
+Se suman los gruistas, los ayudantes de topografía y carretilla, el alquiler de grúa torre o móvil y la herramienta manual. La duración es el total de días-persona dividido por una capacidad mensual tipo de 1.440, con un mínimo de 3 meses. Se supone una grúa por cada 2 pasillos.
 
 ### Partidas de automatización
 
@@ -158,7 +158,7 @@ El 61 % de la estructura de acero muestra que en este caso el coste depende sob
 
 El mismo caso se calculó también en la versión v11 de la herramienta. Toneladas, pasillos, planta, palés, puntales, carril, transportador y el cambio de 55,00 TL/€ son idénticos; la envolvente y la ingeniería están desactivadas. Con esos datos la herramienta da 11.878.847 €, es decir, 1.580.621 € (15,3 %) más que este trabajo.
 
-<div class="tbl-cap">Tabla 5. Dos versiones, mismo caso (sin beneficio ni IVA)</div>
+<div class="tbl-cap">Tabla 5. 2 versiones, mismo caso (sin beneficio ni IVA)</div>
 
 | Indicador | Este trabajo (17 partidas) | Herramienta v11 (109 partidas) |
 |---|---:|---:|
@@ -205,7 +205,7 @@ Por último, las tolerancias de planitud del suelo (EN 15620 [8]) y su efecto en
 
 Trabajo previsto para versiones posteriores:
 
-1. Ajustar los coeficientes con los costes reales de al menos tres proyectos terminados e indicar la parte de datos verificados.
+1. Ajustar los coeficientes con los costes reales de al menos 3 proyectos terminados e indicar la parte de datos verificados.
 2. Añadir un submodelo que estime las toneladas según tamaño de palé, clase de carga y altura.
 3. Deducir el número de máquinas del rendimiento por hora con las reglas de ciclo de FEM 9.851.
 4. Sustituir la estimación única por un rango obtenido con simulación de Montecarlo.

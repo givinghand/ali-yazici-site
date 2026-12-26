@@ -13,7 +13,7 @@ Avoir dépensé 60 % du budget dit peu de chose sur ce qui est fait. Trouvez d�
 
 C’est la **méthode de la valeur acquise** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
-## Trois grandeurs de base
+## 3 grandeurs de base
 
 - **PV (valeur prévue) :** valeur budgétée du travail qui aurait dû être fait à ce jour selon le planning. C’est la ligne prévue de la [courbe en S](/fr/posts/cash-flow-and-s-curve).
 - **EV (valeur acquise) :** valeur budgétée du travail **réellement fait** à ce jour. Quantité exécutée × prix unitaire du budget.
@@ -38,7 +38,7 @@ Valeurs cumulées d’un chantier au budget (BAC) de 10 000 000 TL ; les m�
 | 4 | 4 200 000 | 3 700 000 | 4 100 000 | 0,90 | 0,88 | 11 081 081 |
 | 5 | 5 800 000 | 5 100 000 | 5 650 000 | 0,90 | 0,88 | 11 078 431 |
 
-Les trois valeurs et les deux indices du mois 1, avec leur nom complet :
+Les 3 valeurs et les 2 indices du mois 1, avec leur nom complet :
 
 | Sigle | Nom | Mois 1 |
 |---|---|---:|
@@ -50,7 +50,7 @@ Les trois valeurs et les deux indices du mois 1, avec leur nom complet :
 
 **Mois 1 :** CPI = 450 000 ÷ 480 000 = 0,9375. Chaque 1 TL dépensée a produit 0,94 TL de travail. SPI = 450 000 ÷ 500 000 = 0,90 ; le travail a 10 % de retard sur le plan. Si la performance des coûts reste la même, EAC = 10 000 000 ÷ 0,9375 = 10 666 666,67 TL.
 
-**Mois 5 :** la prévision dépasse le budget de **1 078 431 TL**, soit 10,8 %. Au mois 1, l’écart était de 666 667 TL ; dès le mois 2, le CPI s’est stabilisé autour de 0,90. L’écart ne s’est pas limité au mois 1, il est resté au même niveau pendant quatre mois. Pour finir les 4 900 000 TL de travail restants dans le budget, le CPI devrait être désormais de 4 900 000 ÷ 4 350 000 = 1,13. Il est de 0,90 jusqu’ici ; écrivez donc poste par poste ce qui va changer. Si vous n’y arrivez pas, discutez de la révision du budget dès ce mois-ci.
+**Mois 5 :** la prévision dépasse le budget de **1 078 431 TL**, soit 10,8 %. Au mois 1, l’écart était de 666 667 TL ; dès le mois 2, le CPI s’est stabilisé autour de 0,90. L’écart ne s’est pas limité au mois 1, il est resté au même niveau pendant 4 mois. Pour finir les 4 900 000 TL de travail restants dans le budget, le CPI devrait être désormais de 4 900 000 ÷ 4 350 000 = 1,13. Il est de 0,90 jusqu’ici ; écrivez donc poste par poste ce qui va changer. Si vous n’y arrivez pas, discutez de la révision du budget dès ce mois-ci.
 
 ## En pratique
 

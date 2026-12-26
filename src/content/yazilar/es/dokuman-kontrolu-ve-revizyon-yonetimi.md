@@ -1,15 +1,15 @@
 ---
 title: "Cómo retirar de la obra los planos anulados"
 seo: "Control documental y revisiones de planos"
-description: "Siga respuestas a consultas, revisiones y lista de distribución con un ejemplo que retira tres copias de un plano."
-answer: "Cuando se emite una revisión nueva pasan dos cosas a la vez: el plano nuevo va a todos los de la lista de distribución y cada copia antigua se recoge y se marca como anulada. El registro sigue en columnas separadas la fecha de respuesta, la distribución y la retirada. La numeración y los códigos de revisión y estado se escriben al empezar la obra."
+description: "Siga respuestas a consultas, revisiones y lista de distribución con un ejemplo que retira 3 copias de un plano."
+answer: "Cuando se emite una revisión nueva pasan 2 cosas a la vez: el plano nuevo va a todos los de la lista de distribución y cada copia antigua se recoge y se marca como anulada. El registro sigue en columnas separadas la fecha de respuesta, la distribución y la retirada. La numeración y los códigos de revisión y estado se escriben al empezar la obra."
 date: 2026-09-04
 updated: 2026-12-22
 category: Dijital inşaat
 tags: [control documental, revisión, RFI, oficina técnica, calidad]
 ---
 
-Tres copias de la revisión A fueron a la obra. Dos volvieron y la tercera la tiene la cuadrilla de encofrado. Puede que la revisión B esté aprobada, pero el plano antiguo aún se puede usar. Siga por separado la fecha de respuesta, la distribución y la retirada.
+3 copias de la revisión A fueron a la obra. 2 volvieron y la tercera la tiene la cuadrilla de encofrado. Puede que la revisión B esté aprobada, pero el plano antiguo aún se puede usar. Siga por separado la fecha de respuesta, la distribución y la retirada.
 
 Trabajar con un plano anulado puede obligar a rehacer. Al emitir la revisión nueva, siga cada copia, incluido el archivo antiguo de una tableta.
 
@@ -27,7 +27,7 @@ La oficina técnica lleva un **registro** con la revisión vigente, el estado y 
 
 ## 4. Distribuir y retirar
 
-Al emitir una revisión se hacen dos cosas a la vez: el plano nuevo se envía a toda la lista de distribución y **los antiguos se retiran**. Los planos impresos antiguos se sellan como «anulado» o se recogen. La distribución se guarda con acuse de recibo.
+Al emitir una revisión se hacen 2 cosas a la vez: el plano nuevo se envía a toda la lista de distribución y **los antiguos se retiran**. Los planos impresos antiguos se sellan como «anulado» o se recogen. La distribución se guarda con acuse de recibo.
 
 ## 5. Mostrar el cambio
 
@@ -45,23 +45,23 @@ Siga toda la cadena en el plano de armado de escalera *PRJ-STR-DWG-B1-0102*:
 |---|---|---|
 | 20 de agosto | Revisión A emitida para construcción | 2 copias a obra, 1 al subcontratista de ferralla |
 | 1 de septiembre | Los ferrallistas preguntan por el solape | RFI-001, respuesta pedida para el 8 de septiembre |
-| 6 de septiembre | El calculista responde; la respuesta cambia el plano | RFI-001 respondida dos días antes |
+| 6 de septiembre | El calculista responde; la respuesta cambia el plano | RFI-001 respondida 2 días antes |
 | 6 de septiembre | Revisión B emitida | RFI relacionada: RFI-001, estado «para construcción» |
 | 6 de septiembre | **Retiradas las 3 copias de la revisión A** | Fila A «anulado», retirada anotada |
 | 7 de septiembre | La cuadrilla firma la copia de B | Seguimiento de RFI-001 **cerrado** |
 
-Al final de la cadena el registro guarda dos hechos distintos:
+Al final de la cadena el registro guarda 2 hechos distintos:
 
 | Revisión | Estado del documento | Estado de la distribución |
 |---|---|---|
 | A | **ANULADO**, sustituido por B | 3 de 3 copias retiradas |
 | B | Para construcción | Recibido el 7 de septiembre, lista firmada |
 
-En este ejemplo el seguimiento sigue abierto hasta completar la distribución: si una de las tres copias de A sigue en obra, no se cierra. Si su contrato cierra la RFI con la respuesta, use dos columnas de estado, «Respondida» y «Aplicada en obra». Las dos hojas de la plantilla hacen este vínculo: el número del registro de RFI va en la columna «RFI relacionada» del registro de documentos.
+En este ejemplo el seguimiento sigue abierto hasta completar la distribución: si una de las 3 copias de A sigue en obra, no se cierra. Si su contrato cierra la RFI con la respuesta, use 2 columnas de estado, «Respondida» y «Aplicada en obra». Las 2 hojas de la plantilla hacen este vínculo: el número del registro de RFI va en la columna «RFI relacionada» del registro de documentos.
 
 ## 7. Entorno común de datos
 
-Un entorno común de datos (CDE) en la nube automatiza versiones y distribución; la tableta de obra muestra siempre el plano vigente. Aun así, las reglas de numeración y estado se escriben antes; si no, el mismo plano se sube con dos nombres. Su relación con BIM está en el [artículo de 5D](/es/posts/bim-quantity-takeoff-and-5d-cost).
+Un entorno común de datos (CDE) en la nube automatiza versiones y distribución; la tableta de obra muestra siempre el plano vigente. Aun así, las reglas de numeración y estado se escriben antes; si no, el mismo plano se sube con 2 nombres. Su relación con BIM está en el [artículo de 5D](/es/posts/bim-quantity-takeoff-and-5d-cost).
 
 ## Lista de control documental
 

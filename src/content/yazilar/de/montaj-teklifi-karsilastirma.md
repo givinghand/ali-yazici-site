@@ -1,18 +1,18 @@
 ---
 title: "Was steht im Montageangebot außerhalb des Tonnenpreises?"
 seo: "Montageangebote vergleichen: mehr als der Tonnenpreis"
-description: "Zwei Montageangebote für dieselben 1.000 Tonnen auf gleichen Umfang bringen: Kran, Bediener, Entladen, Schichtzuschlag und Tonnendefinition."
+description: "2 Montageangebote für dieselben 1.000 Tonnen auf gleichen Umfang bringen: Kran, Bediener, Entladen, Schichtzuschlag und Tonnendefinition."
 answer: "Tonnenpreise lassen sich nur bei gleichem Leistungsumfang vergleichen. Kran, Bediener, Entladen, Schichtzuschlag, Baustelleneinrichtung, Wartezeit und die Art, wie eine Tonne gemessen wird, unterscheiden sich von Angebot zu Angebot. Im Beispiel ist ein scheinbar 12 % teureres Angebot nach Ergänzung der fehlenden Posten 2.000 € günstiger; wird nach Fahrzeugwaage abgerechnet, dreht sich die Reihenfolge wieder um."
 date: 2026-12-22
 category: Maliyet
 tags: [Angebot, Montage, Nachunternehmer, Stahlbau, Angebotsvergleich, Einheitspreis, Vertrag]
 ---
 
-Zwei Angebote für dieselbe Tonnage liegen 12 % auseinander. Das erste enthält den Kran, das zweite berechnet sogar den Bediener extra.
+2 Angebote für dieselbe Tonnage liegen 12 % auseinander. Das erste enthält den Kran, das zweite berechnet sogar den Bediener extra.
 
 Der Tonnenpreis ist eine kurze Zahl, deshalb wird er zuerst gelesen. Der Abstand kommt aber oft nicht vom Trupp, sondern von dem, was der Preis enthält. Beide Angebote und alle Beträge unten sind Beispiele.
 
-## Zwei Angebote auf den ersten Blick
+## 2 Angebote auf den ersten Blick
 
 | | Angebot A | Angebot B |
 |---|---:|---:|
@@ -43,7 +43,7 @@ Vermerken Sie zu jedem Zuschlag die Quelle: Lieferantenangebot, Rechnung aus dem
 
 ## Welche Tonne?
 
-Auch die Tonnage gehört zum Leistungsumfang. Bezahlt werden kann nach drei Gewichten:
+Auch die Tonnage gehört zum Leistungsumfang. Bezahlt werden kann nach 3 Gewichten:
 
 - **Aus den Zeichnungen berechnet:** nach Profil- und Blechmaßen,
 - **Nach Fertigungsliste:** mit Anschlussblechen, Schrauben und Schweißzuschlag,
@@ -63,7 +63,7 @@ Manche Bedingungen stehen nicht in der Summe und verändern das Angebot trotzdem
 | Tägliche Montageleistung | 14 t | 11 t | Kran und Trupp hinter der Zahl |
 | Montagedauer | 72 Arbeitstage | 91 Arbeitstage | Endtermin und Zwischentermine |
 
-A montiert 1.000 Tonnen in 72 Arbeitstagen, B in 91. Bei sechs Tagen pro Woche reichen die 12 Wochen Kranmiete aus der Tabelle für A, aber nicht für B. Bei einem Kran für 1.750 € pro Woche kosten 19 weitere Arbeitstage rund 5.500 €.
+A montiert 1.000 Tonnen in 72 Arbeitstagen, B in 91. Bei 6 Tagen pro Woche reichen die 12 Wochen Kranmiete aus der Tabelle für A, aber nicht für B. Bei einem Kran für 1.750 € pro Woche kosten 19 weitere Arbeitstage rund 5.500 €.
 
 ## Den Preisstand festlegen
 

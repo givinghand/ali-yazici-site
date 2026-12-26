@@ -9,9 +9,9 @@ category: Maliyet
 tags: [rayonnage, entrepôt, palettier, AS/RS, bases]
 ---
 
-À quelle fréquence faut-il atteindre une palette précise, et laquelle doit sortir en premier ? Supposons que trois lots d’un produit partagent un couloir : peut-on prendre celui qui part le plus tôt sans déplacer ceux de devant ? Commencez par là, puis comparez le nombre d’emplacements et les mouvements par heure.
+À quelle fréquence faut-il atteindre une palette précise, et laquelle doit sortir en premier ? Supposons que 3 lots d’un produit partagent un couloir : peut-on prendre celui qui part le plus tôt sans déplacer ceux de devant ? Commencez par là, puis comparez le nombre d’emplacements et les mouvements par heure.
 
-## D’abord trois notions
+## D’abord 3 notions
 
 - **Accès :** peut-on atteindre chaque palette sans en déplacer une autre ?
 - **Densité :** combien de palettes tiennent sur la même surface ?
@@ -34,17 +34,17 @@ Chaque palette donne sur une allée, le chariot l’atteint directement.
 
 ## 2. Double profondeur
 
-Un palettier profond de deux palettes. Pour atteindre celle du fond, il faut sortir celle de devant. Il faut un chariot à mât rétractable avec fourches télescopiques.
+Un palettier profond de 2 palettes. Pour atteindre celle du fond, il faut sortir celle de devant. Il faut un chariot à mât rétractable avec fourches télescopiques.
 
 - **Avantages :** moins d’allées, meilleur usage de la surface.
 - **Inconvénients :** l’accès tombe à 50 %.
-- **Pour :** les entrepôts avec au moins deux palettes par produit.
+- **Pour :** les entrepôts avec au moins 2 palettes par produit.
 
 <div data-gorsel="raf"></div>
 
 ## 3. Rayonnage par accumulation
 
-Le chariot **entre dans** le rayonnage. Les palettes se suivent sur des rails. Le drive-in a un seul côté d’entrée (LIFO) ; le drive-through s’ouvre des deux côtés (FIFO).
+Le chariot **entre dans** le rayonnage. Les palettes se suivent sur des rails. Le drive-in a un seul côté d’entrée (LIFO) ; le drive-through s’ouvre des 2 côtés (FIFO).
 
 - **Avantages :** très haute densité ; économie d’énergie en froid.
 - **Inconvénients :** le chariot travaille dans le rayonnage, le risque de choc est élevé ; accès limité.
@@ -102,7 +102,7 @@ Des systèmes jusqu’à 30–40 mètres de haut où des transstockeurs ou des n
 
 La colonne du coût relatif est indicative ; le prix réel dépend de la charge, de la hauteur, de la zone sismique et du périmètre.
 
-## Un entrepôt, cinq options
+## Un entrepôt, 5 options
 
 Pour bien comparer, il faut donner le même besoin à tous les rayonnages. Exemple : **1 000 produits, 5 000 palettes, palettes de 80 × 120 cm, charges de 1 000 kg, 60 mouvements par heure et FIFO obligatoire.** Cela fait 5 palettes par produit en moyenne, et ce chiffre décide l’essentiel du résultat.
 
@@ -112,11 +112,11 @@ Pour bien comparer, il faut donner le même besoin à tous les rayonnages. Exemp
 | Double profondeur | Limite | Avec 5 palettes par produit, un couloir reste à moitié vide et la palette du fond demande un mouvement de plus. |
 | Drive-in | Non adapté | Un couloir de 6 en profondeur et 4 en hauteur contient 24 palettes d’un seul produit. 1 000 produits demanderaient 24 000 emplacements. |
 | Navette | Non adapté | La logique de couloir est la même ; elle devient intéressante à partir de 20 palettes par produit. |
-| AS/RS (simple profondeur) | Adapté | Atteint chaque palette et prend peu de place avec des allées étroites. Il l’emporte quand le terrain est cher ou que l’entrepôt tourne à plus de deux équipes. |
+| AS/RS (simple profondeur) | Adapté | Atteint chaque palette et prend peu de place avec des allées étroites. Il l’emporte quand le terrain est cher ou que l’entrepôt tourne à plus de 2 équipes. |
 
-Ici, il reste deux options : le **palettier classique** et l’**AS/RS à simple profondeur**. Avec 50 palettes par produit au lieu de 5, l’accumulation et la navette passeraient devant. Si vous restez du côté de l’automatisation, entrez vos dimensions pour un scénario de 5 000 palettes dans l’[outil de coût AS/RS](/fr/tools/asrs-turnkey) et calculez le retour avec [l’article sur le délai de retour](/fr/posts/asrs-payback-period).
+Ici, il reste 2 options : le **palettier classique** et l’**AS/RS à simple profondeur**. Avec 50 palettes par produit au lieu de 5, l’accumulation et la navette passeraient devant. Si vous restez du côté de l’automatisation, entrez vos dimensions pour un scénario de 5 000 palettes dans l’[outil de coût AS/RS](/fr/tools/asrs-turnkey) et calculez le retour avec [l’article sur le délai de retour](/fr/posts/asrs-payback-period).
 
-## Cinq questions à poser
+## 5 questions à poser
 
 1. Combien de produits différents (SKU), et combien de palettes de chacun ?
 2. Combien de palettes entrent et sortent par jour ?

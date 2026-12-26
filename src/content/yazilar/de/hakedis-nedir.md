@@ -11,7 +11,7 @@ tags: [Abschlagsrechnung, technisches Büro, Mengen, Grundlagen, Nachunternehmer
 
 Waren Ende letzten Monats 80 m³ Beton gemessen und Ende dieses Monats 110 m³, beträgt die Differenz 30 m³. Hat sich der Einheitspreis nicht geändert, ergibt diese Menge mal Preis den Bruttowert des Zeitraums.
 
-Das türkische Wort ist **hakediş**. Je nach Stufe kann hakediş den Antrag auf Zahlung, die Bewertung oder den freigegebenen Betrag meinen. Zuerst folgen wir der Logik dieser Betonposition, dann einer Tabelle über drei Monate für Mauerwerk.
+Das türkische Wort ist **hakediş**. Je nach Stufe kann hakediş den Antrag auf Zahlung, die Bewertung oder den freigegebenen Betrag meinen. Zuerst folgen wir der Logik dieser Betonposition, dann einer Tabelle über 3 Monate für Mauerwerk.
 
 ## Wozu Abschlagsrechnungen?
 
@@ -43,13 +43,13 @@ Nehmen Sie ein Paket Mauerwerk. Im Vertrag steht **1 m² Wand = 1.000 TL**, zu b
 | Nr. 2 (Februar) | 2.000 m² | 2.000.000 TL | 800.000 TL | 1.200.000 TL |
 | Nr. 3 (März) | 3.100 m² | 3.100.000 TL | 2.000.000 TL | 1.100.000 TL |
 
-Lesen Sie nun die ersten zwei Zeiträume derselben Position Zelle für Zelle. Blau ist die Summe bis heute, Orange die Summe der vorigen Rechnung, Grün die Differenz:
+Lesen Sie nun die ersten 2 Zeiträume derselben Position Zelle für Zelle. Blau ist die Summe bis heute, Orange die Summe der vorigen Rechnung, Grün die Differenz:
 
 <figure class="hk"><table><thead><tr><th>Position Y.01</th><th>Kumuliert</th><th>Vorher</th><th>Dieser Zeitraum</th></tr></thead><tbody><tr><th scope="row">Zeitraum 1</th><td class="k">800 m²<br>800.000 TL</td><td class="p">0 m²<br>0 TL</td><td class="b">800 m²<br>800.000 TL</td></tr><tr><th scope="row">Zeitraum 2</th><td class="k">2.000 m²<br>2.000.000 TL</td><td class="p">800 m²<br>800.000 TL</td><td class="b">1.200 m²<br>1.200.000 TL</td></tr></tbody></table><figcaption>Die blaue Zelle von Zeitraum 1 wandert in Zeitraum 2 in die orange Zelle. Die grüne Zelle trägt man nie von Hand ein.</figcaption></figure>
 
 Findet man im März einen Fehler von 50 m² aus dem Februar, wird die kumulierte Menge korrigiert, und die Differenz erscheint im Betrag dieses Monats.
 
-Der März in drei Zeilen:
+Der März in 3 Zeilen:
 
 | Rechnung März | Menge | Betrag |
 |---|---:|---:|

@@ -17,13 +17,13 @@ Terminada la obra, el equipo de obra verifica las reparaciones mientras el equip
 
 Semanas antes de terminar conviene hacer una **inspección previa**: se lista lo que falta, está defectuoso o no tiene documentos según el proyecto y el pliego. El contratista debe preparar esta lista antes que la comisión de recepción.
 
-Si algún equipo se probó en fábrica, decida antes de la recepción qué puntos hay que volver a probar en obra; el [ejemplo de FAT y SAT](/es/posts/fat-sat-retest-decision) da cuatro preguntas para ello.
+Si algún equipo se probó en fábrica, decida antes de la recepción qué puntos hay que volver a probar en obra; el [ejemplo de FAT y SAT](/es/posts/fat-sat-retest-decision) da 4 preguntas para ello.
 
 ## 2. La lista de repasos
 
 Los defectos de la recepción se anotan en una lista con responsable y fecha. Debe incluir fotos y ubicaciones; cada punto cerrado se documenta igual. Es la [aprobación por fases](/es/posts/new-zealand-vs-turkey-construction-site-culture) del control de calidad, aplicada al final de la obra.
 
-Dos registros de ejemplo, uno cerrado y otro pendiente:
+2 registros de ejemplo, uno cerrado y otro pendiente:
 
 | Campo | EK-001 | EK-002 |
 |---|---|---|

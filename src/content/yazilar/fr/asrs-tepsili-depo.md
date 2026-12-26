@@ -14,7 +14,7 @@ Un profilé de 2 m, un petit moteur à côté, puis une boîte de vis ouverte. R
 
 <div data-gorsel="asrs-tepsi-sistem"></div>
 
-Le plateau repose sur ses bords. La machine le tire sur elle et le dépose au poste en bout d’allée. L’opérateur prend la pièce et le plateau repart. Avec deux postes, la machine prépare le plateau suivant pendant que l’opérateur travaille à l’autre.
+Le plateau repose sur ses bords. La machine le tire sur elle et le dépose au poste en bout d’allée. L’opérateur prend la pièce et le plateau repart. Avec 2 postes, la machine prépare le plateau suivant pendant que l’opérateur travaille à l’autre.
 
 Le logiciel peut enregistrer le plateau où se trouve la pièce, mais aussi sa place sur le plateau. Quand un plateau porte plusieurs produits, cette information est indispensable.
 
@@ -23,7 +23,7 @@ Le logiciel peut enregistrer le plateau où se trouve la pièce, mais aussi sa p
 <div data-gorsel="asrs-tepsi-modul"></div>
 
 - **Longueur de travée :** longueur du plateau plus le montant et le jeu. Le dessin montre des plateaux de 2,4 m de long et 80 cm de profondeur.
-- **Pas vertical :** il suit le produit le plus haut posé sur le plateau. Régler tous les niveaux sur le plus haut fait perdre de la place ; mieux vaut répartir les produits en deux ou trois groupes de hauteur et régler les niveaux en conséquence.
+- **Pas vertical :** il suit le produit le plus haut posé sur le plateau. Régler tous les niveaux sur le plus haut fait perdre de la place ; mieux vaut répartir les produits en 2 ou 3 groupes de hauteur et régler les niveaux en conséquence.
 - **Largeur d’allée :** profondeur du plateau plus le jeu de la machine.
 - **Charge admissible :** plateau, produits et répartition inégale compris. Une charge mal centrée fatigue la machine.
 
@@ -33,7 +33,7 @@ La dimension du plateau varie beaucoup selon le fabricant et le produit. En avan
 
 <div data-gorsel="asrs-kabul-tepsi"></div>
 
-La travée retenue vaut pour un petit plateau ou deux boîtes côte à côte. Pour un grand plateau comme sur le dessin, saisissez la longueur de travée, le nombre d’emplacements par travée et le nombre de niveaux du projet ; sinon, la capacité sera surestimée.
+La travée retenue vaut pour un petit plateau ou 2 boîtes côte à côte. Pour un grand plateau comme sur le dessin, saisissez la longueur de travée, le nombre d’emplacements par travée et le nombre de niveaux du projet ; sinon, la capacité sera surestimée.
 
 ## Exemple de calcul
 
@@ -47,7 +47,7 @@ Comparez la **surface utile de plateau** plutôt que le nombre d’emplacements.
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Avec un bac unique, le [mini-load](/fr/posts/mini-load-asrs) est plus rapide et permet des niveaux plus serrés. Le plateau laisse plus de liberté sur la taille des produits. Les charges longues et lourdes demandent un [stockage de palettes](/fr/posts/pallet-stacker-crane-asrs) ou un rayonnage cantilever. Ne le confondez pas non plus avec la tour de stockage verticale : là, un seul élévateur dessert deux colonnes de plateaux, alors que dans un AS/RS la machine parcourt une longue allée.
+Avec un bac unique, le [mini-load](/fr/posts/mini-load-asrs) est plus rapide et permet des niveaux plus serrés. Le plateau laisse plus de liberté sur la taille des produits. Les charges longues et lourdes demandent un [stockage de palettes](/fr/posts/pallet-stacker-crane-asrs) ou un rayonnage cantilever. Ne le confondez pas non plus avec la tour de stockage verticale : là, un seul élévateur dessert 2 colonnes de plateaux, alors que dans un AS/RS la machine parcourt une longue allée.
 
 ## Quand le choisir ?
 

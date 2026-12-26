@@ -2,7 +2,7 @@
 title: "Estimation du gros œuvre et coût officiel comparés"
 seo: "Gros œuvre et coût officiel : d’où vient l’écart ?"
 description: "Pourquoi l’estimation du gros œuvre et le coût officiel de construction diffèrent pour le même immeuble de 1 500 m² en Turquie."
-answer: "Pour un immeuble de logements de cinq niveaux et 1 500 m², l’estimation du gros œuvre donne 9 964 411 TL hors TVA, et le coût officiel au taux 2026 du groupe III.B 31 575 000 TL. Les deux n’ont ni le même périmètre ni les mêmes hypothèses : la première couvre béton, armatures et coffrage, le second est la base d’honoraires d’un bâtiment fini. L’écart n’est pas un budget de finitions."
+answer: "Pour un immeuble de logements de 5 niveaux et 1 500 m², l’estimation du gros œuvre donne 9 964 411 TL hors TVA, et le coût officiel au taux 2026 du groupe III.B 31 575 000 TL. Les 2 n’ont ni le même périmètre ni les mêmes hypothèses : la première couvre béton, armatures et coffrage, le second est la base d’honoraires d’un bâtiment fini. L’écart n’est pas un budget de finitions."
 date: 2026-12-21
 updated: 2026-12-22
 category: Maliyet
@@ -11,11 +11,11 @@ tags: [gros œuvre, coût au m², coût, coût unitaire, appel d’offres]
 
 Un chiffre estime le gros œuvre. L’autre est la base officielle des honoraires de conception, au taux 2026 du groupe III.B. Les deux sont hors TVA, et leur différence ne se lit pas comme un budget de finitions.
 
-Les deux calculs n’ont pas le même périmètre ni les mêmes hypothèses. Regardez le tableau du périmètre avant de comparer les résultats.
+Les 2 calculs n’ont pas le même périmètre ni les mêmes hypothèses. Regardez le tableau du périmètre avant de comparer les résultats.
 
-## Un immeuble, deux chiffres
+## Un immeuble, 2 chiffres
 
-L’exemple est un immeuble de cinq niveaux, haut de 21,50 m au plus, d’une surface totale de **1 500 m²**.
+L’exemple est un immeuble de 5 niveaux, haut de 21,50 m au plus, d’une surface totale de **1 500 m²**.
 
 | | Outil gros œuvre | Outil coût au m² |
 |---|---:|---:|
@@ -67,22 +67,22 @@ Les 15 % portent sur le coût direct, les 5 % sur les 9 489 915 TL qui con
 
 ## Le chiffre officiel
 
-Ce calcul part de la surface totale au lieu de quantités séparées : 1 500 × 21 050 = 31 575 000 TL. Vérifiez d’abord l’usage, puis les limites de niveaux et de hauteur dans le communiqué. Avec trois niveaux, le même bâtiment passerait en III.A et le chiffre serait de 29 700 000 TL. Le tableau complet est dans [coûts de construction au m² 2026](/fr/posts/turkey-building-unit-costs-2026).
+Ce calcul part de la surface totale au lieu de quantités séparées : 1 500 × 21 050 = 31 575 000 TL. Vérifiez d’abord l’usage, puis les limites de niveaux et de hauteur dans le communiqué. Avec 3 niveaux, le même bâtiment passerait en III.A et le chiffre serait de 29 700 000 TL. Le tableau complet est dans [coûts de construction au m² 2026](/fr/posts/turkey-building-unit-costs-2026).
 
 ## Quel chiffre pour quel usage ?
 
 - **Vérifier le devis d’un sous-traitant de gros œuvre :** l’estimation du gros œuvre. Le chiffre officiel contient les finitions, on ne peut pas le comparer au devis.
 - **Base des honoraires de conception :** le coût officiel. Le chiffre du gros œuvre ne sert pas ici.
-- **Base de la redevance de contrôle technique :** aucun des deux ; le règlement du contrôle a ses propres coûts unitaires. Le [calculateur de redevance](/fr/tools/building-inspection-fee) les utilise.
+- **Base de la redevance de contrôle technique :** aucun des 2 ; le règlement du contrôle a ses propres coûts unitaires. Le [calculateur de redevance](/fr/tools/building-inspection-fee) les utilise.
 - **Premier budget d’un investisseur :** les deux. Le chiffre officiel est une première comparaison pour le total ; l’estimation du gros œuvre prévoit la dépense des premiers mois. Aucun ne remplace un budget tiré des quantités du projet.
 - **Prêt et trésorerie :** l’estimation du gros œuvre, répartie par mois dans le [tableau de trésorerie](/fr/posts/cash-flow-and-s-curve).
 
 ## Erreurs courantes
 
 1. **Prendre le gros œuvre pour le coût total.** Dans l’exemple de 1 500 m², finitions, lots techniques, toiture et façade sortent du budget.
-2. **Comparer un montant avec TVA à un montant sans.** Écrivez d’abord les deux hors TVA.
+2. **Comparer un montant avec TVA à un montant sans.** Écrivez d’abord les 2 hors TVA.
 3. **Prendre 32 % comme ratio fixe.** Il change avec le type de bâtiment, la hauteur d’étage et la qualité des finitions.
-4. **Oublier la date des prix.** Le chiffre officiel est fixé en début d’année, les prix du marché bougent chaque mois. Vers la fin de l’année, les deux semblent se rapprocher ; c’est l’inflation, pas le périmètre.
+4. **Oublier la date des prix.** Le chiffre officiel est fixé en début d’année, les prix du marché bougent chaque mois. Vers la fin de l’année, les 2 semblent se rapprocher ; c’est l’inflation, pas le périmètre.
 
 ## Questions fréquentes
 
@@ -90,7 +90,7 @@ Ce calcul part de la surface totale au lieu de quantités séparées : 1 500 
 Non. C’est une référence pour les démarches officielles. Le coût réel est au-dessus ou en dessous selon les matériaux, le sol et le marché.
 
 **Quelle part du total représente le gros œuvre ?**
-Environ 32 % du chiffre officiel dans cet exemple. On cite souvent des fourchettes pour le logement, mais mettre les deux calculs côte à côte pour votre projet est plus sûr.
+Environ 32 % du chiffre officiel dans cet exemple. On cite souvent des fourchettes pour le logement, mais mettre les 2 calculs côte à côte pour votre projet est plus sûr.
 
 **Les murs font-ils partie du gros œuvre ?**
 Cela dépend du contrat. L’outil de ce site les laisse de côté ; si un devis comprend des murs, isolez cette ligne avant de comparer.

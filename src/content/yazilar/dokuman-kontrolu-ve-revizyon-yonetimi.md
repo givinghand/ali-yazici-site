@@ -1,15 +1,15 @@
 ---
 title: "Yeni pafta geldiğinde eski kopyalar nasıl toplanır?"
 seo: "Doküman kontrolü ve revizyon yönetimi"
-description: "Bir paftanın üç kopyasını geri çekme örneğiyle RFI yanıtlarını, revizyonları ve dağıtım listesini takip edin."
-answer: "Yeni revizyon yayımlandığında iki iş birlikte yapılır: yeni pafta dağıtım listesindekilere teslim edilir, eski kopyalar tek tek geri alınıp geçersiz olarak işaretlenir. Kayıt listesinde yanıt tarihi, dağıtım ve geri çekme ayrı sütunlarda izlenir. Numaralandırma düzeni, revizyon ve durum kodları proje başında yazılır."
+description: "Bir paftanın 3 kopyasını geri çekme örneğiyle RFI yanıtlarını, revizyonları ve dağıtım listesini takip edin."
+answer: "Yeni revizyon yayımlandığında 2 iş birlikte yapılır: yeni pafta dağıtım listesindekilere teslim edilir, eski kopyalar tek tek geri alınıp geçersiz olarak işaretlenir. Kayıt listesinde yanıt tarihi, dağıtım ve geri çekme ayrı sütunlarda izlenir. Numaralandırma düzeni, revizyon ve durum kodları proje başında yazılır."
 date: 2026-09-04
 updated: 2026-12-22
 category: Dijital inşaat
 tags: [doküman-kontrol, revizyon, RFI, teknik-ofis, kalite]
 ---
 
-A revizyonunun üç kopyasını sahaya dağıttınız. İkisi geri geldi, üçüncüsü kalıp ekibinde. B revizyonu onaylanmış olsa da eski çizim hâlâ kullanılabilir. Kayıtta yanıt tarihini, dağıtımı ve geri çekmeyi ayrı izleyin.
+A revizyonunun 3 kopyasını sahaya dağıttınız. İkisi geri geldi, üçüncüsü kalıp ekibinde. B revizyonu onaylanmış olsa da eski çizim hâlâ kullanılabilir. Kayıtta yanıt tarihini, dağıtımı ve geri çekmeyi ayrı izleyin.
 
 Geçerliliğini yitirmiş bir paftayla çalışan ekip eski detayı uygularsa imalatı söküp yeniden yapmak gerekebilir. Aynı risk tabletteki eski dosyada da vardır.
 
@@ -27,7 +27,7 @@ Teknik ofis, tüm dokümanların güncel revizyonunu, durumunu ve tarihini göst
 
 ## 4. Dağıtım ve geri çekme
 
-Yeni revizyon yayımlandığında iki şey aynı anda yapılır: yeni pafta dağıtım listesindeki herkese iletilir, **eski paftalar geri çekilir**. Basılı paftalarda eskiler "iptal" damgasıyla işaretlenmeli ya da toplanmalı. Dağıtım, alındı kaydıyla tutulmalı.
+Yeni revizyon yayımlandığında 2 şey aynı anda yapılır: yeni pafta dağıtım listesindeki herkese iletilir, **eski paftalar geri çekilir**. Basılı paftalarda eskiler "iptal" damgasıyla işaretlenmeli ya da toplanmalı. Dağıtım, alındı kaydıyla tutulmalı.
 
 ## 5. Değişikliği gösterin
 
@@ -45,23 +45,23 @@ Merdiven donatısı paftası *PRJ-STR-DWG-B1-0102* üzerinden bütün zinciri iz
 |---|---|---|
 | 20 Ağustos | A revizyonu imalata uygun olarak dağıtılır | Sahaya 2, demir taşeronuna 1 kopya |
 | 1 Eylül | Demir ekibi bindirme boyunu sorar | RFI-001, cevap için 8 Eylül istenir |
-| 6 Eylül | Statik proje cevap verir, cevap paftayı değiştirir | RFI-001 iki gün erken cevaplandı |
+| 6 Eylül | Statik proje cevap verir, cevap paftayı değiştirir | RFI-001: 2 gün erken cevaplandı |
 | 6 Eylül | B revizyonu yayımlanır | İlgili RFI: RFI-001, durum "imalata uygun" |
 | 6 Eylül | A revizyonunun **3 kopyası da geri alınır** | A satırı "geçersiz", geri çekme notu işlendi |
 | 7 Eylül | Ekip, B revizyonunu teslim alıp dağıtım listesini imzalar | RFI-001 takip kaydı **kapandı** |
 
-Zincirin sonunda kayıt listesinde iki ayrı bilgi durur:
+Zincirin sonunda kayıt listesinde 2 ayrı bilgi durur:
 
 | Revizyon | Doküman durumu | Dağıtım durumu |
 |---|---|---|
 | A | **GEÇERSİZ**, yerine B geçti | 3 kopyanın 3’ü geri alındı |
 | B | İmalata uygun | 7 Eylül’de teslim alındı, liste imzalı |
 
-Bu örnekte dağıtım tamamlanana kadar takip kaydı açık tutuluyor: A'nın üç kopyasından biri sahada kaldıysa kayıt kapanmaz. Sözleşmenizde RFI yanıtla kapanıyorsa "Yanıtlandı" ve "Sahada uygulandı" için iki ayrı durum sütunu kullanın. Şablondaki iki sayfa bu bağı kurar: RFI listesindeki numara, doküman listesinde "İlgili RFI" sütununa yazılır.
+Bu örnekte dağıtım tamamlanana kadar takip kaydı açık tutuluyor: A'nın 3 kopyasından biri sahada kaldıysa kayıt kapanmaz. Sözleşmenizde RFI yanıtla kapanıyorsa "Yanıtlandı" ve "Sahada uygulandı" için 2 ayrı durum sütunu kullanın. Şablondaki 2 sayfa bu bağı kurar: RFI listesindeki numara, doküman listesinde "İlgili RFI" sütununa yazılır.
 
 ## 7. Dijital ortak veri ortamı
 
-Bulut tabanlı bir ortak veri ortamı (CDE), sürüm kontrolünü ve dağıtımı otomatikleştirir; sahadaki tablet her zaman güncel paftayı gösterir. Numaralandırma ve durum kuralları yine de önceden yazılmalıdır; yoksa aynı pafta iki farklı adla yüklenir. BIM ile ilişkisini [5D yazısında](/yazilar/bim-ile-metraj-ve-5d-maliyet) ele aldım.
+Bulut tabanlı bir ortak veri ortamı (CDE), sürüm kontrolünü ve dağıtımı otomatikleştirir; sahadaki tablet her zaman güncel paftayı gösterir. Numaralandırma ve durum kuralları yine de önceden yazılmalıdır; yoksa aynı pafta 2 farklı adla yüklenir. BIM ile ilişkisini [5D yazısında](/yazilar/bim-ile-metraj-ve-5d-maliyet) ele aldım.
 
 ## Doküman kontrol listesi
 

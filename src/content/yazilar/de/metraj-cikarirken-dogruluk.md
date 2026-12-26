@@ -1,8 +1,8 @@
 ---
-title: "Zwei Aufmaße derselben Wand in Einklang bringen"
+title: "2 Aufmaße derselben Wand in Einklang bringen"
 seo: "Genaues Aufmaß: Mengen richtig ermitteln"
-description: "Finden Sie den Unterschied zwischen zwei Messungen einer Wand: Türöffnung, Planstand und Aufmaßregel auf dem Aufmaßblatt prüfen."
-answer: "Bevor Sie den Unterschied zweier Messungen deuten, prüfen Sie, ob beide denselben Planstand und dieselbe Aufmaßregel verwenden. Im Beispiel wird eine Wand mit 16,80 m² und 16,74 m² gemessen; nach Abzug der Tür bleiben netto 14,60 und 14,54 m², ein Unterschied von 0,4 %. Ein verlässliches Aufmaß braucht schriftliche Positionstexte und Regeln, ein nachvollziehbares Blatt und die Kontrolle durch eine zweite Person."
+description: "Finden Sie den Unterschied zwischen 2 Messungen einer Wand: Türöffnung, Planstand und Aufmaßregel auf dem Aufmaßblatt prüfen."
+answer: "Bevor Sie den Unterschied von 2 Messungen deuten, prüfen Sie, ob beide denselben Planstand und dieselbe Aufmaßregel verwenden. Im Beispiel wird eine Wand mit 16,80 m² und 16,74 m² gemessen; nach Abzug der Tür bleiben netto 14,60 und 14,54 m², ein Unterschied von 0,4 %. Ein verlässliches Aufmaß braucht schriftliche Positionstexte und Regeln, ein nachvollziehbares Blatt und die Kontrolle durch eine zweite Person."
 date: 2026-03-06
 updated: 2026-12-22
 category: Maliyet
@@ -15,11 +15,11 @@ Ein Mengenfehler kann das Angebot, die Bestellung und die nächste Abschlagsrech
 
 ## 1. Zuerst die Positionen
 
-Vor dem Aufmaß müssen Positionen und Beschreibungen klar sein. Wird dieselbe Leistung unter zwei Positionen gemessen, zählt sie doppelt; eine unscharf beschriebene Position wird zu knapp oder zu reichlich gemessen. Der Positionstext sollte sagen, was enthalten ist und was nicht (zum Beispiel, ob die Schalung im Beton steckt).
+Vor dem Aufmaß müssen Positionen und Beschreibungen klar sein. Wird dieselbe Leistung unter 2 Positionen gemessen, zählt sie doppelt; eine unscharf beschriebene Position wird zu knapp oder zu reichlich gemessen. Der Positionstext sollte sagen, was enthalten ist und was nicht (zum Beispiel, ob die Schalung im Beton steckt).
 
 ## 2. Regel aufschreiben
 
-Regeln für Öffnungsabzug, Übergreifungslängen, Verschnitt und die Kreuzung von Balken und Decke müssen in jedem Projekt gleich angewandt werden. Steht die Regel nirgends, kommen zwei Ingenieure bei derselben Zeichnung auf verschiedene Ergebnisse. Sammeln Sie die Regeln auf einer Seite und hängen Sie sie an das Aufmaßblatt.
+Regeln für Öffnungsabzug, Übergreifungslängen, Verschnitt und die Kreuzung von Balken und Decke müssen in jedem Projekt gleich angewandt werden. Steht die Regel nirgends, kommen 2 Ingenieure bei derselben Zeichnung auf verschiedene Ergebnisse. Sammeln Sie die Regeln auf einer Seite und hängen Sie sie an das Aufmaßblatt.
 
 ## 3. Aufbau des Blattes
 
@@ -27,7 +27,7 @@ In einem guten Aufmaßblatt ist jede Zeile nachvollziehbar: **Plannummer, Achse/
 
 ### Eine Wand mit Türöffnung
 
-Zwei Personen messen dieselbe Wand. Sie ist 6,00 m lang und 2,80 m hoch, mit einer Tür von 1,00 × 2,20 m. Die zweite Person kommt auf eine Wandfläche von 16,74 m².
+2 Personen messen dieselbe Wand. Sie ist 6,00 m lang und 2,80 m hoch, mit einer Tür von 1,00 × 2,20 m. Die zweite Person kommt auf eine Wandfläche von 16,74 m².
 
 | Posten | Berechnung | Einheit | Erste Messung | Zweite Messung | Unterschied |
 |---|---|---|---:|---:|---:|
@@ -37,7 +37,7 @@ Zwei Personen messen dieselbe Wand. Sie ist 6,00 m lang und 2,80 m hoch, mit ein
 
 Der Unterschied beträgt 0,06 m² oder 0,4 %. Liegt die Toleranz bei 1 %, ist die Zeile in Ordnung; wenn nicht, geht man zur Zeichnung zurück, statt den Mittelwert zu nehmen.
 
-**[Aufmaßvorlage herunterladen (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: Diese Wand steht in den ersten zwei Zeilen des Blattes „Metraj“; der Abzug wird mit Minuszeichen eingetragen, und die Spalte der zweiten Messung vergleicht den Unterschied mit der Toleranz. Nicht jede Öffnung wird abgezogen; ab welcher Größe, sagt die Aufmaßregel im Vertrag. Eine Wand nach zwei Regeln zeigt das [Schalungsbeispiel](/de/posts/formwork-measurement-two-rules).
+**[Aufmaßvorlage herunterladen (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: Diese Wand steht in den ersten 2 Zeilen des Blattes „Metraj“; der Abzug wird mit Minuszeichen eingetragen, und die Spalte der zweiten Messung vergleicht den Unterschied mit der Toleranz. Nicht jede Öffnung wird abgezogen; ab welcher Größe, sagt die Aufmaßregel im Vertrag. Eine Wand nach 2 Regeln zeigt das [Schalungsbeispiel](/de/posts/formwork-measurement-two-rules).
 
 ## 4. Gegenproben
 

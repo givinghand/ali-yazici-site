@@ -53,16 +53,16 @@ Dieselbe Ordnung schützt auch den Nachunternehmer: Von Anfang an ist klar, welc
 | NCR | Non-Conformance Report: schriftlicher Bericht mit Foto über einen Verstoß. |
 | Leistungsmatrix | Tabelle, wer für welche Nebenarbeit auf der Baustelle zuständig ist (Reinigung, Wasser, Abfall, Gerüst, Strom). |
 
-## 3. Drei Fälle vor Ort
+## 3. Fälle vor Ort
 
-Aus den drei folgenden Fällen entstand dieses Verfahren. In allen dreien gab es **kein schriftliches Verfahren**, als das Problem auftrat.
+Aus den 3 folgenden Fällen entstand dieses Verfahren. In allen 3 Fällen gab es **kein schriftliches Verfahren**, als das Problem auftrat.
 
 ![Fälle von der Baustelle, Ursachen und passende Kontrollen](/yazilar/taseron/vakalar-de.svg)
 
 | Fall | Was hätte geschehen sollen? |
 |---|---|
 | Arbeiter eines Subunternehmers der zweiten Stufe bekamen monatelang keinen Lohn, einer von ihnen protestierte auf gefährliche Weise. | Der Subunternehmer hätte ohne schriftliche Zustimmung nicht auf die Baustelle gedurft. Lohnlisten, Bankbelege und Meldungen zur Sozialversicherung hätten monatlich geprüft werden müssen; der offene Lohn wäre im ersten Monat aufgefallen und nach Vertrag und Gesetz direkt an die Arbeiter gezahlt worden (Abschnitt 7). |
-| Zehn Tage vor der Fertigstellung sagte der Nachunternehmer „der Preis rechnet sich nicht“, zog seine Leute ab und verlangte mehr Geld. | Bürgschaft und angesammelter Einbehalt hätten vorhanden sein müssen, dazu eine Klausel über Weiterarbeit im Streit; die Preisklage hätte früh in die Wochenprüfung gehört, und eine Ersatzkolonne hätte bereitstehen müssen (Abschnitte 8 und 10-B). |
+| 10 Tage vor der Fertigstellung sagte der Nachunternehmer „der Preis rechnet sich nicht“, zog seine Leute ab und verlangte mehr Geld. | Bürgschaft und angesammelter Einbehalt hätten vorhanden sein müssen, dazu eine Klausel über Weiterarbeit im Streit; die Preisklage hätte früh in die Wochenprüfung gehört, und eine Ersatzkolonne hätte bereitstehen müssen (Abschnitte 8 und 10-B). |
 | Der Kernbohrer beseitigte das Wasser der eigenen Arbeit nicht und arbeitete langsamer, mit dem Wasser als Begründung. | Die Leistungsmatrix hätte „Wasser, Schlamm und Abfall aus eigener Tätigkeit sammeln“ klar dem Nachunternehmer zuweisen müssen; nach Mitteilung und Frist hätte ein Dritter die Arbeit übernommen, mit Kostenabzug (Abschnitte 6 und 10-A). |
 
 ## 4. Auswahl
@@ -110,7 +110,7 @@ Zum Vertrag gehört auch eine Leistungsmatrix (Abschnitt 6). Bei Gewerken mit Ne
 
 ### 5.2 Lohnsicherung und Direktzahlung
 
-Nach türkischem Arbeitsgesetz (Art. 2/6) haftet der Hauptarbeitgeber gemeinsam mit dem Nachunternehmer für dessen Arbeiter an diesem Arbeitsplatz; eine ähnliche Mithaftung für Beiträge zur Sozialversicherung regelt Gesetz 5510, Art. 12. Diese gesetzliche Pflicht ist von der kaufmännischen Freigabe zwischen zwei Firmen getrennt und besteht auch im Zahlungsstreit. Schreiben Sie Unterlagen und Zahlungsverfahren in eine eigene Klausel.
+Nach türkischem Arbeitsgesetz (Art. 2/6) haftet der Hauptarbeitgeber gemeinsam mit dem Nachunternehmer für dessen Arbeiter an diesem Arbeitsplatz; eine ähnliche Mithaftung für Beiträge zur Sozialversicherung regelt Gesetz 5510, Art. 12. Diese gesetzliche Pflicht ist von der kaufmännischen Freigabe zwischen 2 Firmen getrennt und besteht auch im Zahlungsstreit. Schreiben Sie Unterlagen und Zahlungsverfahren in eine eigene Klausel.
 
 > **Musterklausel:** Mit jeder Abrechnung legt der Nachunternehmer für alle auf der Baustelle beschäftigten Arbeiter (auch genehmigter Subunternehmer) die Lohnlisten des Vormonats, Bankbelege über die Zahlung auf die Konten der Arbeiter, Stundennachweise sowie Meldungen und Zahlungsbelege der Sozialversicherung vor. Bis die Unterlagen vollständig sind, wird keine Abschlagszahlung geleistet. Stellt sich heraus, dass Löhne offen sind, stimmt der Nachunternehmer vorab unwiderruflich zu, dass das Unternehmen die offenen Nettolöhne von seiner Zahlung und/oder Bürgschaft abzieht und direkt auf die Konten der Arbeiter zahlt; solche Zahlungen gelten als an den Nachunternehmer geleistet.
 
@@ -219,7 +219,7 @@ Prüfen Sie Lohn- und Sozialversicherungsnachweise in jeder monatlichen Rechnung
 
 ## 8. Frühwarnung
 
-Die folgenden Zeichen werden in der Wochenprüfung bewertet; bei zwei oder mehr roten gibt es ein Gespräch auf Ebene der Projektleitung.
+Die folgenden Zeichen werden in der Wochenprüfung bewertet; bei 2 oder mehr roten gibt es ein Gespräch auf Ebene der Projektleitung.
 
 | Zeichen | Grün | Gelb | Rot |
 |---|---|---|---|
@@ -232,7 +232,7 @@ Die folgenden Zeichen werden in der Wochenprüfung bewertet; bei zwei oder mehr 
 | Polier / Vertreter | Beständig | Gewechselt | Telefon nicht erreichbar, Vertreter nicht vor Ort |
 | Offene NCR | Wenige, werden erledigt | Nehmen zu | Bleiben offen, werden zu Mitteilungen |
 
-Bei Rot startet Plan B: aktuelles Angebot und Verfügbarkeit aus dem Kreis der Ersatzfirmen für dieses Paket. Bei kritischen Paketen senken zwei Nachunternehmer, wo möglich, die Abhängigkeit von einer Quelle.
+Bei Rot startet Plan B: aktuelles Angebot und Verfügbarkeit aus dem Kreis der Ersatzfirmen für dieses Paket. Bei kritischen Paketen senken 2 Nachunternehmer, wo möglich, die Abhängigkeit von einer Quelle.
 
 ## 9. Mitteilungsstufen
 
@@ -249,7 +249,7 @@ Die Reihenfolge bei Verzug oder nicht erbrachtem Umfang erhält der Nachunterneh
 | 5. Ersatzvornahme | Arbeitsablauf oder HSE betroffen | Arbeit ganz oder teilweise an Dritte; Kosten + Gemeinkosten abgezogen, Protokoll erstellt | Projektleiter |
 | 6. Kündigung | Ein Kündigungsgrund liegt vor | Kündigung, Protokoll des Arbeitsstands, Bürgschaft gezogen, Rückgriff | Geschäftsführung + Recht |
 
-Vier gemeinsame Regeln:
+4 gemeinsame Regeln:
 
 - **Feststellungen werden notiert:** Datum, Uhrzeit, Foto und Unterschrift.
 - **Fristen stehen schriftlich und werden verfolgt:** Läuft die Zeit ab, kommt die Entscheidung am selben Tag in die Akte.
@@ -282,7 +282,7 @@ Liegt die Lücke beim Unternehmen, etwa bei der allgemeinen Entwässerung, beheb
 5. Ist eine Zahlung wegen des kritischen Wegs unvermeidbar, **unter Vorbehalt** zahlen (Recht auf Einwand und Rückforderung) und schriftlich belegen; vor einer neuen Preisvereinbarung Rechtsberatung einholen.
 6. Mehrkosten der Ersatzvornahme und Verzugsschäden mit Bürgschaft und Einbehalt verrechnen; den Nachunternehmer in der Lieferantenbewertung eintragen.
 
-> **Preisforderung prüfen:** Halten Sie die Begründung fest und folgen Sie dem Streitverfahren. Gab es eine Änderung des Umfangs oder Warten durch das Unternehmen, prüfen und zahlen Sie es über das Nachtragsformular. Führen Sie Forderung, Feststellung und Entscheidung in drei getrennten Zeilen.
+> **Preisforderung prüfen:** Halten Sie die Begründung fest und folgen Sie dem Streitverfahren. Gab es eine Änderung des Umfangs oder Warten durch das Unternehmen, prüfen und zahlen Sie es über das Nachtragsformular. Führen Sie Forderung, Feststellung und Entscheidung in 3 getrennten Zeilen.
 
 ### 10-C. Offene Löhne und Protest
 

@@ -1,18 +1,18 @@
 ---
 title: "Qu’y a-t-il hors du prix à la tonne dans un devis de montage ?"
 seo: "Comparer des devis de montage au-delà du prix à la tonne"
-description: "Ramenez deux devis de montage pour les mêmes 1 000 tonnes au même périmètre : grue, grutier, déchargement, majoration de poste et mesure de la tonne."
+description: "Ramenez 2 devis de montage pour les mêmes 1 000 tonnes au même périmètre : grue, grutier, déchargement, majoration de poste et mesure de la tonne."
 answer: "Les prix à la tonne ne se comparent qu’à périmètre égal. Grue, grutier, déchargement, majoration de poste, installation, attente et manière de mesurer la tonne varient d’un devis à l’autre. Dans l’exemple, un devis qui paraît 12 % plus cher revient 2 000 € moins cher une fois les postes manquants ajoutés ; si la tonne est pesée au pont-bascule, l’ordre s’inverse encore."
 date: 2026-12-22
 category: Maliyet
 tags: [devis, montage, sous-traitant, charpente métallique, comparaison des offres, prix unitaire, contrat]
 ---
 
-Deux devis pour le même tonnage diffèrent de 12 %. Le premier comprend la grue ; le second facture même le grutier à part.
+2 devis pour le même tonnage diffèrent de 12 %. Le premier comprend la grue ; le second facture même le grutier à part.
 
-Le prix à la tonne est un chiffre court, on le lit donc en premier. Pourtant l’écart vient souvent de ce que le prix comprend, pas de l’équipe. Les deux devis et tous les montants ci-dessous sont des exemples.
+Le prix à la tonne est un chiffre court, on le lit donc en premier. Pourtant l’écart vient souvent de ce que le prix comprend, pas de l’équipe. Les 2 devis et tous les montants ci-dessous sont des exemples.
 
-## Deux devis au premier regard
+## 2 devis au premier regard
 
 | | Devis A | Devis B |
 |---|---:|---:|
@@ -24,7 +24,7 @@ A paraît 24 000 €, soit 12 %, plus cher que B. Tant que les listes de pres
 
 ## Mettre les périmètres à niveau
 
-Cherchez chaque poste dans les deux devis et marquez-le « compris », « non compris » ou « non précisé ». Traitez ce qui n’est pas précisé comme non compris et interrogez l’entreprise.
+Cherchez chaque poste dans les 2 devis et marquez-le « compris », « non compris » ou « non précisé ». Traitez ce qui n’est pas précisé comme non compris et interrogez l’entreprise.
 
 | Poste | A | B | Ajout à A | Ajout à B |
 |---|---|---|---:|---:|
@@ -43,7 +43,7 @@ Notez la source de chaque ajout : devis d’un fournisseur, facture du dernier 
 
 ## Quelle tonne ?
 
-Le tonnage fait aussi partie du périmètre. Le paiement peut reposer sur trois poids :
+Le tonnage fait aussi partie du périmètre. Le paiement peut reposer sur 3 poids :
 
 - **Calculé d’après les plans :** à partir des dimensions des profilés et des tôles,
 - **D’après la liste de fabrication :** avec platines, boulons et supplément pour soudures,
@@ -63,15 +63,15 @@ Certaines conditions n’entrent pas dans le total mais changent quand même le 
 | Cadence de montage par jour | 14 t | 11 t | La grue et l’équipe derrière le chiffre |
 | Durée du montage | 72 jours ouvrés | 91 jours ouvrés | Date de fin et dates intermédiaires |
 
-A monte 1 000 tonnes en 72 jours ouvrés, B en 91. À six jours par semaine, les 12 semaines de grue du tableau couvrent A mais pas B. Avec une grue à 1 750 € par semaine, 19 jours ouvrés de plus ajoutent environ 5 500 €.
+A monte 1 000 tonnes en 72 jours ouvrés, B en 91. À 6 jours par semaine, les 12 semaines de grue du tableau couvrent A mais pas B. Avec une grue à 1 750 € par semaine, 19 jours ouvrés de plus ajoutent environ 5 500 €.
 
 ## Fixer la date des prix
 
-Les deux devis doivent avoir la même date, la même monnaie et la même durée de validité. Si l’un est en prix de mai et l’autre en prix de septembre, ramenez-les au même jour avant de comparer. Écrivez le taux de change et le mois de l’indice en tête du tableau. Pour des devis en livres turques, l’un avec [révision de prix](/fr/posts/price-escalation-calculation-turkish-public-works) et l’autre sans, ils n’ont pas leur place sur la même ligne.
+Les 2 devis doivent avoir la même date, la même monnaie et la même durée de validité. Si l’un est en prix de mai et l’autre en prix de septembre, ramenez-les au même jour avant de comparer. Écrivez le taux de change et le mois de l’indice en tête du tableau. Pour des devis en livres turques, l’un avec [révision de prix](/fr/posts/price-escalation-calculation-turkish-public-works) et l’autre sans, ils n’ont pas leur place sur la même ligne.
 
 ## Avant de décider
 
-- La définition de la tonne et la méthode de pesée figurent-elles dans les deux devis ?
+- La définition de la tonne et la méthode de pesée figurent-elles dans les 2 devis ?
 - La colonne « fourni par » est-elle remplie pour la grue, le grutier, le carburant et le déchargement ?
 - Combien de mobilisations sont comprises, et combien coûte une de plus ?
 - Au bout de combien de minutes le tarif d’attente commence-t-il ?

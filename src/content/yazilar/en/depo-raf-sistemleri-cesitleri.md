@@ -9,9 +9,9 @@ category: Maliyet
 tags: [racking, warehouse, pallet-racking, AS/RS, basics]
 ---
 
-How often do operators need to reach a particular pallet, and which pallet must leave first? Suppose three batches of a product share one lane: can you take the one with the earliest dispatch date without moving those in front? Start there, then compare the number of pallet locations and the movements per hour.
+How often do operators need to reach a particular pallet, and which pallet must leave first? Suppose 3 batches of a product share one lane: can you take the one with the earliest dispatch date without moving those in front? Start there, then compare the number of pallet locations and the movements per hour.
 
-## Three basic ideas first
+## 3 basic ideas first
 
 - **Accessibility:** can you reach every pallet without moving another one?
 - **Density:** how many pallets fit in the same area?
@@ -34,11 +34,11 @@ Every pallet faces an aisle, so the forklift reaches any pallet directly.
 
 ## 2. Double-deep racking
 
-Selective racking two pallets deep. To reach the back pallet you must remove the front one. Needs a reach truck with extended forks.
+Selective racking 2 pallets deep. To reach the back pallet you must remove the front one. Needs a reach truck with extended forks.
 
 - **Pros:** fewer aisles, better space use.
 - **Cons:** access drops to 50%.
-- **Best for:** warehouses with at least two pallets of each product.
+- **Best for:** warehouses with at least 2 pallets of each product.
 
 <div data-gorsel="raf"></div>
 
@@ -102,7 +102,7 @@ Systems up to 30–40 metres high where stacker cranes or shuttles replace forkl
 
 The relative cost column is only indicative; actual prices depend on load, height, seismic zone and scope.
 
-## One warehouse, five options
+## One warehouse, 5 options
 
 The right way to compare racking types is to give them all the same requirement. Example: **1,000 products, 5,000 pallets, 80 × 120 cm pallets, 1,000 kg loads, 60 pallet movements per hour and mandatory FIFO.** That is 5 pallets per product on average, and this number decides most of the result.
 
@@ -112,11 +112,11 @@ The right way to compare racking types is to give them all the same requirement.
 | Double-deep | Borderline | With 5 pallets per product one lane stays half empty, and the rear pallet needs an extra move. |
 | Drive-in | Not suitable | A lane 6 deep and 4 high holds 24 pallets of a single product. 1,000 products would need 24,000 positions. |
 | Shuttle | Not suitable | The lane logic is the same; it starts to make sense at 20 or more pallets per product. |
-| AS/RS (single-deep) | Suitable | Reaches every pallet and takes little space with narrow aisles. It pulls ahead when land is expensive or the warehouse runs more than two shifts. |
+| AS/RS (single-deep) | Suitable | Reaches every pallet and takes little space with narrow aisles. It pulls ahead when land is expensive or the warehouse runs more than 2 shifts. |
 
-Here the decision comes down to two options: **selective** and **single-deep AS/RS**. With 50 pallets per product instead of 5, drive-in and shuttle would lead. If you stay on the automation side, enter your own dimensions for a 5,000-pallet scenario in the [AS/RS cost tool](/en/tools/asrs-turnkey) and calculate the return in the [payback post](/en/posts/asrs-payback-period).
+Here the decision comes down to 2 options: **selective** and **single-deep AS/RS**. With 50 pallets per product instead of 5, drive-in and shuttle would lead. If you stay on the automation side, enter your own dimensions for a 5,000-pallet scenario in the [AS/RS cost tool](/en/tools/asrs-turnkey) and calculate the return in the [payback post](/en/posts/asrs-payback-period).
 
-## Five questions to ask
+## 5 questions to ask
 
 1. How many different products (SKUs), and how many pallets of each?
 2. How many pallets come in and go out per day?

@@ -1,8 +1,8 @@
 ---
-title: "Ocho comprobaciones técnicas antes de firmar un subcontrato"
+title: "8 comprobaciones técnicas antes de firmar un subcontrato"
 seo: "8 comprobaciones del subcontrato"
-description: "Ocho comprobaciones sobre unidades, alcance, cambio de precios y plazos de aviso antes de firmar un subcontrato."
-answer: "Compruebe ocho cláusulas antes de firmar: alcance y límites, cuadro de precios unitarios, regla de medición, descuentos y retención, condiciones de pago, cambio de precios, programa y plazos de aviso, y calidad. Cuando alcance, unidad y documento de cada partida están uno al lado del otro, las diferencias que acabarían en disputa salen antes de la firma."
+description: "8 comprobaciones sobre unidades, alcance, cambio de precios y plazos de aviso antes de firmar un subcontrato."
+answer: "Compruebe 8 cláusulas antes de firmar: alcance y límites, cuadro de precios unitarios, regla de medición, descuentos y retención, condiciones de pago, cambio de precios, programa y plazos de aviso, y calidad. Cuando alcance, unidad y documento de cada partida están uno al lado del otro, las diferencias que acabarían en disputa salen antes de la firma."
 date: 2026-07-31
 updated: 2026-12-22
 category: Planlama
@@ -11,11 +11,11 @@ tags: [subcontratista, contrato, oficina técnica, certificación de obra, compr
 
 Tome una partida que en el contrato principal va por m³ y en la oferta del subcontratista por m². Si cambia el espesor, ¿quién paga? Antes de firmar pida al equipo de obra que revise límites, cantidades y reglas de medición, y escriba juntos el alcance, la regla de medición y el documento de cada partida.
 
-Las ocho comprobaciones siguientes sacan a la luz diferencias de medición y alcance que podrían acabar en disputa.
+Las 8 comprobaciones siguientes sacan a la luz diferencias de medición y alcance que podrían acabar en disputa.
 
 | Comprobación | Cláusula de ejemplo | Riesgo | Documento a pedir |
 |---|---|---|---|
-| 1. Alcance | El reparto dentro de la planta es del subcontratista | Un trabajo se paga dos veces o queda sin nadie | Matriz de alcance y responsabilidad |
+| 1. Alcance | El reparto dentro de la planta es del subcontratista | Un trabajo se paga 2 veces o queda sin nadie | Matriz de alcance y responsabilidad |
 | 2. Precios unitarios | El precio incluye andamio y limpieza | «Eso no estaba en mi precio» | Cuadro con descripciones de partidas |
 | 3. Medición | Los huecos se descuentan según el contrato principal | Se paga más de lo que se cobra | Anexo con la regla de medición |
 | 4a. Descuentos | Comida y luz se descuentan cada mes según contador y partes de horas | Los descuentos sin documento se discuten | Lecturas de contador y partes de horas |
@@ -29,9 +29,9 @@ Un descuento es un coste de ese mes y no vuelve. La retención es dinero del sub
 
 ## 1. Alcance y límites
 
-Lo que el subcontratista **no** hará debe estar tan claro como lo que hará. ¿Quién pone el andamio, quién transporta y reparte material a las plantas, quién se ocupa de residuos y limpieza? Ponga en líneas propias de la matriz los puntos donde se encuentran dos subcontratistas (por ejemplo, estructura y acabados).
+Lo que el subcontratista **no** hará debe estar tan claro como lo que hará. ¿Quién pone el andamio, quién transporta y reparte material a las plantas, quién se ocupa de residuos y limpieza? Ponga en líneas propias de la matriz los puntos donde se encuentran 2 subcontratistas (por ejemplo, estructura y acabados).
 
-Para los tres recursos compartidos que más discusiones causan, esa matriz puede ir como anexo del contrato. El ejemplo muestra el límite entre un subcontratista de encofrado y el contratista principal:
+Para los 3 recursos compartidos que más discusiones causan, esa matriz puede ir como anexo del contrato. El ejemplo muestra el límite entre un subcontratista de encofrado y el contratista principal:
 
 | Recurso | Contratista principal | Subcontratista | ¿Dónde está el límite? |
 |---|---|---|---|
@@ -45,7 +45,7 @@ No deje vacía la última columna: «la grúa es del contratista principal» no 
 
 La descripción de cada partida debe coincidir con la del contrato principal. Si no está claro qué incluye, al pagar empieza la discusión «eso no estaba en el precio». Escriba también cómo se fija un precio para trabajo que no está en el cuadro; el proceso está en el [artículo sobre trabajos adicionales](/es/posts/variations-and-new-unit-rates).
 
-Con más de una oferta, iguale primero el alcance y compare después los precios; la [comparación de dos ofertas de montaje](/es/posts/comparing-erection-quotes) muestra cómo puede cambiar el orden.
+Con más de una oferta, iguale primero el alcance y compare después los precios; la [comparación de 2 ofertas de montaje](/es/posts/comparing-erection-quotes) muestra cómo puede cambiar el orden.
 
 ## 3. Regla de medición
 
@@ -63,7 +63,7 @@ El plazo de pago del subcontratista se mira junto con el plazo de cobro del cont
 
 En trabajos largos las partes deben acordar de antemano cómo se tratan los cambios de precio. Si se paga una revisión, escriba el índice, el mes base y la fórmula; si no, dígalo también con claridad.
 
-Los dos tipos de fórmula están juntos en el [artículo sobre revisión de precios](/es/posts/price-escalation-calculation-turkish-public-works); antes de firmar calcule el mismo importe de las dos formas en la [herramienta](/es/tools/price-escalation) y mire la diferencia.
+Los 2 tipos de fórmula están juntos en el [artículo sobre revisión de precios](/es/posts/price-escalation-calculation-turkish-public-works); antes de firmar calcule el mismo importe de las 2 formas en la [herramienta](/es/tools/price-escalation) y mire la diferencia.
 
 ## 7. Programa y retraso
 
@@ -98,7 +98,7 @@ Muestre en un anexo qué documentos trae el subcontratista cada periodo y quién
 ## Preguntas frecuentes
 
 **¿Qué cláusula falta con más frecuencia?**
-El trabajo donde se encuentran dos subcontratistas. Si el contrato no dice quién hace andamio, izado, limpieza y remates, quizá ninguna de las dos ofertas incluya su precio.
+El trabajo donde se encuentran 2 subcontratistas. Si el contrato no dice quién hace andamio, izado, limpieza y remates, quizá ninguna de las 2 ofertas incluya su precio.
 
 **¿Por qué debe seguir el contrato principal?**
 El contratista principal debe poder pedir al subcontratista las mismas reglas y plazos que le obligan ante el cliente. Si difieren la regla de medición o las condiciones de pago, el riesgo intermedio se queda en él.

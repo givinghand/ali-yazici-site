@@ -1,6 +1,6 @@
 ---
 title: "¿Por qué un pago aprobado aún no está en el banco?"
-seo: "De la certificación aprobada al cobro: seis fechas"
+seo: "De la certificación aprobada al cobro: 6 fechas"
 description: "Medición, solicitud, aprobación, factura, vencimiento y cobro en una línea. Con un ejemplo de pago parcial y descuento del anticipo."
 answer: "La aprobación muestra que el cliente acepta el importe, no que el dinero haya llegado. Si el trabajo de mayo se aprueba en junio y se paga en julio, figura en mayo en el informe de producción, en junio en la lista de cobros pendientes y en julio en la tabla de tesorería. Con el descuento del anticipo y la retención, el importe a pagar es además menor que el valor aprobado."
 date: 2026-12-22
@@ -10,9 +10,9 @@ tags: [certificación de obra, cobros, flujo de caja, anticipo, retención, cuen
 
 El trabajo de mayo se aprobó en junio. Si el dinero llega en julio, ¿qué mes debe mostrar cada informe?
 
-Los tres meses son correctos, porque tres informes describen tres hechos distintos. La confusión empieza cuando a todos se los llama «el pago de mayo». Los contratos, fechas e importes de abajo son ejemplos, sin IVA.
+Los 3 meses son correctos, porque 3 informes describen 3 hechos distintos. La confusión empieza cuando a todos se los llama «el pago de mayo». Los contratos, fechas e importes de abajo son ejemplos, sin IVA.
 
-## Seis fechas en una línea
+## 6 fechas en una línea
 
 El contrato A no tiene anticipo ni descuentos. La certificación n.º 5 avanza así:
 
@@ -32,7 +32,7 @@ De la medición al dinero pasaron 47 días: 12 para medición, solicitud y aprob
 | Flujo de caja, real | Julio | El dinero llegó en julio |
 | Flujo de caja, previsto | Julio | Vence en julio |
 
-No sume el mismo 1.000.000 TL en los tres informes. De un informe a otro cambia el hecho que se sigue, no el importe.
+No sume el mismo 1.000.000 TL en los 3 informes. De un informe a otro cambia el hecho que se sigue, no el importe.
 
 ## Pago parcial y anticipo
 
@@ -57,7 +57,7 @@ Si suma todo como «600.000 TL sin pagar», enviará al cliente una carta equivo
 
 ## Tabla mensual de tesorería
 
-Los dos contratos juntos, en TL, sin la retención:
+Los 2 contratos juntos, en TL, sin la retención:
 
 | Mes | Trabajo hecho | Neto aprobado | Cobrado | Pendiente a fin de mes |
 |---|---:|---:|---:|---:|
@@ -81,7 +81,7 @@ Esta tabla es para el seguimiento comercial: ¿quién pagará cuánto y cuándo?
 
 ## Revisión mensual
 
-- ¿Están las seis fechas rellenas en cada certificación? La primera vacía muestra dónde espera.
+- ¿Están las 6 fechas rellenas en cada certificación? La primera vacía muestra dónde espera.
 - ¿A qué certificación pertenece el importe vencido?
 - Si llegó un pago parcial, ¿a qué certificación se aplicó y lo registra igual la otra parte?
 - ¿Lo descontado hasta ahora supera el anticipo recibido?
@@ -93,7 +93,7 @@ Esta tabla es para el seguimiento comercial: ¿quién pagará cuánto y cuándo?
 En un informe de avance, sí; en uno de caja, no. La contabilidad y los impuestos siguen sus propias reglas, pregunte a su contable.
 
 **El cliente hizo un pago parcial sin decir de qué era. ¿Y ahora?**
-Pregunte por escrito el mismo día y guarde la respuesta. Si lo aplica por suposición a la certificación más antigua, los saldos de las dos partes se separan.
+Pregunte por escrito el mismo día y guarde la respuesta. Si lo aplica por suposición a la certificación más antigua, los saldos de las 2 partes se separan.
 
 **¿Cuándo empieza el plazo de pago?**
 Con el hecho que nombra el contrato: aprobación, fecha de factura o entrega de la factura. El ejemplo cuenta 30 días desde la fecha de factura.

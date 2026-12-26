@@ -2,20 +2,20 @@
 title: "From wall drawings to a payment application"
 seo: "What does a technical office do?"
 description: "Follow one item of work through the technical office, from drawing to take-off, rate analysis and payment, with sample tasks."
-answer: "The technical office keeps the quantity, price and programme records of a construction project. It follows an item in four steps: take the quantity off the drawing, match it with the tender rate, check the finished work with the site team and carry it into the payment. The programme, contracts and subcontractor checks, document control, price adjustment and final account are also among its tasks."
+answer: "The technical office keeps the quantity, price and programme records of a construction project. It follows an item in 4 steps: take the quantity off the drawing, match it with the tender rate, check the finished work with the site team and carry it into the payment. The programme, contracts and subcontractor checks, document control, price adjustment and final account are also among its tasks."
 date: 2026-02-13
 updated: 2026-12-22
 category: Kariyer
 tags: [technical-office, career, progress-payment, quantities, basics]
 ---
 
-The project controls team links site measurements to the programme, budget and payment records. For the walls of one floor the work starts on the drawing: the technical office takes off the quantity, matches it with the tender rate, checks the finished work with the site team and carries it into the payment. Here is how one line changes through those four stages.
+The project controls team links site measurements to the programme, budget and payment records. For the walls of one floor the work starts on the drawing: the technical office takes off the quantity, matches it with the tender rate, checks the finished work with the site team and carries it into the payment. Here is how one line changes through those 4 stages.
 
 The Turkish *teknik ofis* combines roles that in English-speaking markets are often split between the quantity surveyor, cost engineer, planner and document controller.
 
 Site and technical office teams follow the same work in different records.
 
-## Four records of one wall
+## 4 records of one wall
 
 | Stage | Record | Example |
 |---|---|---|
@@ -24,9 +24,9 @@ Site and technical office teams follow the same work in different records.
 | 3. Site | Signed measurement sheet | Net 14.54 m² measured |
 | 4. Payment | Cumulative summary | 14.54 × 1,000 = TRY 14,540 |
 
-The drawing quantity sets the budget; the quantity measured on site sets the payment. The figures are examples; the measurement is explained in [reconciling two take-offs](/en/posts/quantity-takeoff-accuracy).
+The drawing quantity sets the budget; the quantity measured on site sets the payment. The figures are examples; the measurement is explained in [reconciling 2 take-offs](/en/posts/quantity-takeoff-accuracy).
 
-## Eight core jobs
+## 8 core jobs
 
 ### 1. Quantity take-off
 
@@ -42,7 +42,7 @@ Claiming payment from the client and checking subcontractor payments. For a work
 
 ### 4. Contracts and subcontractors
 
-Drafting and checking the technical clauses of subcontracts: scope, rate schedule, measurement rules, deductions. [Eight clauses to check in a subcontract](/en/posts/subcontract-review-technical-office-checklist) is the checklist.
+Drafting and checking the technical clauses of subcontracts: scope, rate schedule, measurement rules, deductions. [8 clauses to check in a subcontract](/en/posts/subcontract-review-technical-office-checklist) is the checklist.
 
 ### 5. Programme
 
@@ -62,7 +62,7 @@ Building [new unit rates](/en/posts/variations-and-new-unit-rates) for work outs
 
 ## First-week package
 
-The best exercise for a newcomer to the technical office is a small but complete package. It can be built around one wall item in five days:
+The best exercise for a newcomer to the technical office is a small but complete package. It can be built around one wall item in 5 days:
 
 <div data-gorsel="paket"></div>
 
@@ -104,7 +104,7 @@ The years are indicative; the size of the projects matters more than the calenda
 ## Frequently asked questions
 
 **Can a new graduate start in the technical office?**
-Yes. It is one of the fastest ways to see a project as a whole. Strong Excel and drawing-reading skills are the two most requested abilities.
+Yes. It is one of the fastest ways to see a project as a whole. Strong Excel and drawing-reading skills are the 2 most requested abilities.
 
 **Is the technical office the same as planning?**
 On small projects planning sits inside the technical office; on large ones it may be a separate unit that works closely with it.

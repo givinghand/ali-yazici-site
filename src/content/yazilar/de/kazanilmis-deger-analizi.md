@@ -13,7 +13,7 @@ Dass 60 % des Budgets ausgegeben sind, sagt wenig darüber, wie viel fertig ist
 
 Das ist die **Fertigstellungswertmethode** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
-## Drei Grundgrößen
+## 3 Grundgrößen
 
 - **PV (Planwert):** Budgetwert der Arbeit, die nach Bauzeitenplan bis heute erledigt sein sollte. Er ist die Planlinie der [S-Kurve](/de/posts/cash-flow-and-s-curve).
 - **EV (Fertigstellungswert):** Budgetwert der bis heute **tatsächlich erledigten** Arbeit. Ausgeführte Menge × Einheitspreis im Budget.
@@ -38,7 +38,7 @@ Kumulierte Werte eines Projekts mit einem Budget (BAC) von 10.000.000 TL; diesel
 | 4 | 4.200.000 | 3.700.000 | 4.100.000 | 0,90 | 0,88 | 11.081.081 |
 | 5 | 5.800.000 | 5.100.000 | 5.650.000 | 0,90 | 0,88 | 11.078.431 |
 
-Die drei Werte und zwei Kennzahlen des Monats 1 mit vollem Namen:
+Die 3 Werte und 2 Kennzahlen des Monats 1 mit vollem Namen:
 
 | Kürzel | Name | Monat 1 |
 |---|---|---:|
@@ -50,7 +50,7 @@ Die drei Werte und zwei Kennzahlen des Monats 1 mit vollem Namen:
 
 **Monat 1:** CPI = 450.000 ÷ 480.000 = 0,9375. Jede ausgegebene 1 TL brachte 0,94 TL Leistung. SPI = 450.000 ÷ 500.000 = 0,90; die Arbeit liegt 10 % hinter dem Plan. Bleibt die Kostenleistung so, ergibt sich EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
 
-**Monat 5:** Die Prognose liegt **1.078.431 TL** oder 10,8 % über dem Budget. Im Monat 1 waren es 666.667 TL; ab Monat 2 pendelte sich der CPI um 0,90 ein. Die Abweichung blieb nicht auf Monat 1 beschränkt, sie hielt sich vier Monate auf demselben Niveau. Um die restlichen 4.900.000 TL Arbeit im Budget zu schaffen, müsste der CPI ab jetzt 4.900.000 ÷ 4.350.000 = 1,13 betragen. Bisher liegt er bei 0,90; schreiben Sie also Position für Position auf, was sich ändern soll. Können Sie das nicht, sprechen Sie noch diesen Monat über eine Budgetanpassung.
+**Monat 5:** Die Prognose liegt **1.078.431 TL** oder 10,8 % über dem Budget. Im Monat 1 waren es 666.667 TL; ab Monat 2 pendelte sich der CPI um 0,90 ein. Die Abweichung blieb nicht auf Monat 1 beschränkt, sie hielt sich 4 Monate auf demselben Niveau. Um die restlichen 4.900.000 TL Arbeit im Budget zu schaffen, müsste der CPI ab jetzt 4.900.000 ÷ 4.350.000 = 1,13 betragen. Bisher liegt er bei 0,90; schreiben Sie also Position für Position auf, was sich ändern soll. Können Sie das nicht, sprechen Sie noch diesen Monat über eine Budgetanpassung.
 
 ## In der Praxis
 

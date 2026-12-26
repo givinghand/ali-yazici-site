@@ -1,6 +1,6 @@
 ---
 title: "A preliminary cost model for rack-supported automated warehouses"
-description: "An estimated cost for a four-aisle automated warehouse in 17 work items. Review the assumptions of the model and the work left out of scope."
+description: "An estimated cost for a 4-aisle automated warehouse in 17 work items. Review the assumptions of the model and the work left out of scope."
 type: Makale
 venue: "Working paper, AKY Technical Report Series"
 series: "AKY-TR-2026-01"
@@ -9,12 +9,12 @@ date: 2026-12-18
 updated: 2026-12-21
 finding: "In the 4-aisle example using 3,000 tonnes of steel, 61% of the cost comes from the steel structure. In this scenario the cost was most sensitive to the number of aisles and the steel tonnage."
 scope: "Pre-tender cost estimate. Excludes land, raft foundation, office building, roof and wall cladding, engineering, profit and VAT."
-next: "Version 0.5 will follow once the coefficients have been compared with actual costs from at least three completed projects."
+next: "Version 0.5 will follow once the coefficients have been compared with actual costs from at least 3 completed projects."
 changelog:
-  - "0.4 · 21 Dec 2026 · The example scenario was rebuilt in version v11 of the calculation tool and the two results compared; price date and exclusions fixed; VAT withholding wording corrected. On 22 Dec 2026 the title, abstract and terms were revised; the calculation and results did not change."
+  - "0.4 · 21 Dec 2026 · The example scenario was rebuilt in version v11 of the calculation tool and the 2 results compared; price date and exclusions fixed; VAT withholding wording corrected. On 22 Dec 2026 the title, abstract and terms were revised; the calculation and results did not change."
   - "0.3 · 18 Dec 2026 · First published text."
 authors: ["Ali K. Yazıcı"]
-abstract: "This paper sets out a preliminary cost model for rack-supported automated storage and retrieval systems (AS/RS) before tender. With 3,000 tonnes of steel and four aisles, the model gives about €10.3 million for 17 work items: €1,839 per m² of footprint and €468 per pallet position, with 61% of the amount in the steel structure. Profit, VAT and the work left out of scope are not included. The v11 calculation, which has a wider scope, gives about €11.88 million with the same inputs. Lira-based items are updated with the consumer price index, Türkiye's domestic producer price index (D-PPI) and the CBRT euro rate. In this scenario the cost was most sensitive to the number of aisles and the steel tonnage: it rose 12.8% when the aisles went from 4 to 6 and 10.4% when the tonnage went from 3,000 to 3,500 t, with the other inputs held constant each time. The comparison with actual project costs is not yet complete."
+abstract: "This paper sets out a preliminary cost model for rack-supported automated storage and retrieval systems (AS/RS) before tender. With 3,000 tonnes of steel and 4 aisles, the model gives about €10.3 million for 17 work items: €1,839 per m² of footprint and €468 per pallet position, with 61% of the amount in the steel structure. Profit, VAT and the work left out of scope are not included. The v11 calculation, which has a wider scope, gives about €11.88 million with the same inputs. Lira-based items are updated with the consumer price index, Türkiye's domestic producer price index (D-PPI) and the CBRT euro rate. In this scenario the cost was most sensitive to the number of aisles and the steel tonnage: it rose 12.8% when the aisles went from 4 to 6 and 10.4% when the tonnage went from 3,000 to 3,500 t, with the other inputs held constant each time. The comparison with actual project costs is not yet complete."
 keywords: ["AS/RS", "automated warehouse", "rack-supported building", "cost estimating", "preliminary cost model", "bill of quantities", "stacker crane", "price updating"]
 tags: [asrs, cost, warehouse]
 lang: en
@@ -28,7 +28,7 @@ Automated storage and retrieval systems (AS/RS) can provide more pallet position
 
 At the first stage of an investment decision, the client and the contractor usually have only a capacity target, a rough layout and an estimate of steel tonnage. Collecting supplier quotations takes weeks, yet budget approval needs a defensible figure broken down by item. This paper sets out a cost model with few inputs, a visible breakdown and coefficients that can each be traced.
 
-The proposed model is the method used in the first version of the [automated warehouse investment budget tool](/en/tools/asrs-turnkey) published on the author's site. This paper documents the rationale, assumptions and limitations of the method. Since then the tool has been broken down from 17 items to more than 100; the difference between the two versions for the same scenario is given in [Comparison with v11](#comparison-with-v11).
+The proposed model is the method used in the first version of the [automated warehouse investment budget tool](/en/tools/asrs-turnkey) published on the author's site. This paper documents the rationale, assumptions and limitations of the method. Since then the tool has been broken down from 17 items to more than 100; the difference between the 2 versions for the same scenario is given in [Comparison with v11](#comparison-with-v11).
 
 ## Scope and definitions
 
@@ -42,7 +42,7 @@ The proposed model is the method used in the first version of the [automated war
 
 ### Input set
 
-The model takes three groups of inputs:
+The model takes 3 groups of inputs:
 
 1. **Geometry and capacity:** number of aisles *n*, total steel tonnage *T*, footprint length and width (*L*, *W*), structure height *H*, number of pallet positions, number of rack legs and anchors per leg, floor rail length.
 2. **Technical options:** warehouse type, footprint shape, steel grade (S235–S460), corrosion protection, bolt grade, seismic bracing frequency, stacker crane type, conveyor type and transfer intensity, software scope, floor and grout type, fire system, shift pattern.
@@ -52,7 +52,7 @@ When an input is missing, the model flags the item as "MISSING DATA" rather than
 
 ### Cost breakdown structure
 
-The total cost is split into 17 items under four groups (Table 1). Each item's unit rate comes from a coefficient table and its quantity is derived from the inputs. Each item also carries a *data source* label: supplier quotation, actual value from a previous project, unverified estimate, or not entered. These labels are reported as the share of the total cost that rests on verified data.
+The total cost is split into 17 items under 4 groups (Table 1). Each item's unit rate comes from a coefficient table and its quantity is derived from the inputs. Each item also carries a *data source* label: supplier quotation, actual value from a previous project, unverified estimate, or not entered. These labels are reported as the share of the total cost that rests on verified data.
 
 <div class="tbl-cap">Table 1. Bill of quantities (BOQ) item structure</div>
 
@@ -90,7 +90,7 @@ Erection labour is calculated in person-days (*N*; man-days in earlier versions)
 
 <div class="eq"><span><i>N</i> = <i>T</i> · <i>e</i> · <i>β</i></span><span class="eqn">(3)</span></div>
 
-where *e* = 3.15 person-days/t and *t*<sub>0</sub> = 900 t per aisle. As tonnage per aisle grows (large projects), *β* falls, so labour per tonne decreases. Total person-days are allocated to five sub-crews (Table 2). For each crew the model also computes peak headcount, a turnover multiplier, torque tools and access equipment; seismic bracing frequency multiplies only crew 2, which installs the bracing between modules.
+where *e* = 3.15 person-days/t and *t*<sub>0</sub> = 900 t per aisle. As tonnage per aisle grows (large projects), *β* falls, so labour per tonne decreases. Total person-days are allocated to 5 sub-crews (Table 2). For each crew the model also computes peak headcount, a turnover multiplier, torque tools and access equipment; seismic bracing frequency multiplies only crew 2, which installs the bracing between modules.
 
 <div class="tbl-cap">Table 2. Erection sub-crews and person-day shares</div>
 
@@ -102,7 +102,7 @@ where *e* = 3.15 person-days/t and *t*<sub>0</sub> = 900 t per aisle. As tonnage
 | 4 | Leg survey and preparation | 0.10 |
 | 5 | Leg assembly bench | 0.12 |
 
-Crane operators, survey and forklift support staff, tower or mobile crane hire and hand tools are added on top. Duration is total person-days divided by a standard monthly capacity of 1,440, with a minimum of three months. One crane is assumed for every two aisles.
+Crane operators, survey and forklift support staff, tower or mobile crane hire and hand tools are added on top. Duration is total person-days divided by a standard monthly capacity of 1,440, with a minimum of 3 months. One crane is assumed for every 2 aisles.
 
 ### Automation items
 
@@ -158,7 +158,7 @@ The 61% share of the steel structure shows that in this scenario the cost depend
 
 The same scenario was also calculated in version v11 of the tool. Tonnage, aisles, footprint, pallets, legs, rail and conveyor inputs and the ₺55.00/€ rate are identical; the envelope and engineering items are switched off. With these inputs the tool gives €11,878,847, which is €1,580,621 (15.3%) above the figure in this paper.
 
-<div class="tbl-cap">Table 5. Two versions, same scenario (excluding profit and VAT)</div>
+<div class="tbl-cap">Table 5. 2 versions, same scenario (excluding profit and VAT)</div>
 
 | Indicator | This paper (17 items) | Tool v11 (109 items) |
 |---|---:|---:|
@@ -205,7 +205,7 @@ Finally, floor flatness tolerances (EN 15620 [8]) and their effect on concrete c
 
 Planned work for later versions of this paper:
 
-1. Calibrate the coefficients against actual costs from at least three completed projects and report the verified-data share.
+1. Calibrate the coefficients against actual costs from at least 3 completed projects and report the verified-data share.
 2. Add a sub-model that estimates tonnage from pallet size, load class and height.
 3. Derive crane count from hourly throughput using FEM 9.851 cycle-time principles.
 4. Replace the single-point estimate with a range from Monte Carlo simulation.

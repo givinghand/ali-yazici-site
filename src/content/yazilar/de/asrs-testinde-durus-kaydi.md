@@ -8,13 +8,13 @@ category: Kalite
 tags: [AS/RS, Abnahmetest, Verfügbarkeit, automatisches Lager, Regalbediengerät, Protokoll]
 ---
 
-Im einstündigen Probelauf stand das RBG fünf Minuten. Außerdem wartete es zehn Minuten auf eine Palette am Einlauf. Welche Zahl kommt in den Testbericht?
+Im einstündigen Probelauf stand das RBG 5 Minuten. Außerdem wartete es 10 Minuten auf eine Palette am Einlauf. Welche Zahl kommt in den Testbericht?
 
-Schreiben Sie zwei Dinge auf, bevor Sie einen Prozentsatz berechnen: wo der Test beginnt und endet und wem jeder Stillstand gehört. Die Zeiten und Quoten unten sind Beispiele und stammen aus keiner bestimmten Anlage.
+Schreiben Sie 2 Dinge auf, bevor Sie einen Prozentsatz berechnen: wo der Test beginnt und endet und wem jeder Stillstand gehört. Die Zeiten und Quoten unten sind Beispiele und stammen aus keiner bestimmten Anlage.
 
 ## Die Testgrenze
 
-Dieselben zehn Minuten werden zu externer Wartezeit oder zu Anlagenstillstand, je nachdem, wo Sie die Grenze ziehen.
+Dieselben 10 Minuten werden zu externer Wartezeit oder zu Anlagenstillstand, je nachdem, wo Sie die Grenze ziehen.
 
 ![Messgrenze im AS/RS-Test: nur das Regalbediengerät oder das ganze Lager](/yazilar/saha/test-siniri-de.svg)
 
@@ -31,9 +31,9 @@ Der Test läuft von 10:00 bis 11:00 Uhr. Bediener, Fördertechnik-Team und Softw
 | D2 | 10:20–10:30 | 10 min | Keine Palette am Einlauf, RBG bereit und wartend | Bediener |
 | D3 | 10:22–10:26 | 4 min | Kein neuer Auftrag erhalten | Software |
 
-Wer die drei Zeilen addiert, kommt auf 19 Minuten. D3 liegt aber innerhalb von D2: Weil keine Palette kam, hatte die Software keinen Auftrag zu vergeben. Dieselben Minuten zählen nicht zweimal, der Stillstand beträgt also insgesamt **15 Minuten**. Lassen Sie die Zeile D3 stehen und vermerken Sie daneben: „überschneidet sich mit D2, nicht addiert“.
+Wer die 3 Zeilen addiert, kommt auf 19 Minuten. D3 liegt aber innerhalb von D2: Weil keine Palette kam, hatte die Software keinen Auftrag zu vergeben. Dieselben Minuten zählen nicht 2-mal, der Stillstand beträgt also insgesamt **15 Minuten**. Lassen Sie die Zeile D3 stehen und vermerken Sie daneben: „überschneidet sich mit D2, nicht addiert“.
 
-## Ein Protokoll, zwei Ergebnisse
+## Ein Protokoll, 2 Ergebnisse
 
 | | Regel A: nur Regalbediengerät | Regel B: ganzes Lager |
 |---|---|---|
@@ -44,7 +44,7 @@ Wer die drei Zeilen addiert, kommt auf 19 Minuten. D3 liegt aber innerhalb von D
 | Laufzeit | 45 min | 45 min |
 | **Verfügbarkeit** | **45 ÷ 50 = 90 %** | **45 ÷ 60 = 75 %** |
 
-Beide Ergebnisse sind richtig gerechnet, beantworten aber verschiedene Fragen. Steht im Bericht nur „90 %“, weiß nach sechs Monaten niemand mehr, welche Grenze galt.
+Beide Ergebnisse sind richtig gerechnet, beantworten aber verschiedene Fragen. Steht im Bericht nur „90 %“, weiß nach 6 Monaten niemand mehr, welche Grenze galt.
 
 ## Den Nenner prüfen
 

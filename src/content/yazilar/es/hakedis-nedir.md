@@ -11,7 +11,7 @@ tags: [certificación de obra, oficina técnica, cantidades, conceptos básicos,
 
 Si a final del mes pasado había 80 m³ de hormigón medidos y a final de este 110 m³, la diferencia es de 30 m³. Si el precio unitario no ha cambiado, esa cantidad por el precio da el bruto del periodo.
 
-La palabra turca es **hakediş**. Según la etapa puede ser la solicitud de pago, la valoración o el importe certificado. Seguimos primero la lógica de esa partida de hormigón y luego una tabla de tres meses de fábrica de bloque.
+La palabra turca es **hakediş**. Según la etapa puede ser la solicitud de pago, la valoración o el importe certificado. Seguimos primero la lógica de esa partida de hormigón y luego una tabla de 3 meses de fábrica de bloque.
 
 ## Por qué existen
 
@@ -31,7 +31,7 @@ El turco usa una sola palabra para solicitud, certificado y pago; [hakediş en i
 
 En cada periodo se mide la cantidad total desde el inicio y se multiplica por el precio unitario. De ese valor se resta el total de los periodos anteriores; lo que queda es el pago de este periodo.
 
-Así lo ya valorado no se suma dos veces y un error antiguo de medición se cierra al corregir el total.
+Así lo ya valorado no se suma 2 veces y un error antiguo de medición se cierra al corregir el total.
 
 ## Un ejemplo sencillo
 
@@ -43,13 +43,13 @@ Tome un lote de fábrica de bloque. El contrato dice **1 m² de muro = 1.000 TL*
 | N.º 2 (febrero) | 2.000 m² | 2.000.000 TL | 800.000 TL | 1.200.000 TL |
 | N.º 3 (marzo) | 3.100 m² | 3.100.000 TL | 2.000.000 TL | 1.100.000 TL |
 
-Lea ahora celda a celda los dos primeros periodos de la misma partida. Azul es el total hasta hoy, naranja el total de la certificación anterior y verde la diferencia:
+Lea ahora celda a celda los 2 primeros periodos de la misma partida. Azul es el total hasta hoy, naranja el total de la certificación anterior y verde la diferencia:
 
 <figure class="hk"><table><thead><tr><th>Partida Y.01</th><th>A origen</th><th>Anterior</th><th>Este periodo</th></tr></thead><tbody><tr><th scope="row">Periodo 1</th><td class="k">800 m²<br>800.000 TL</td><td class="p">0 m²<br>0 TL</td><td class="b">800 m²<br>800.000 TL</td></tr><tr><th scope="row">Periodo 2</th><td class="k">2.000 m²<br>2.000.000 TL</td><td class="p">800 m²<br>800.000 TL</td><td class="b">1.200 m²<br>1.200.000 TL</td></tr></tbody></table><figcaption>La celda azul del periodo 1 pasa a la naranja en el periodo 2. La verde nunca se escribe a mano.</figcaption></figure>
 
 Si en marzo se encuentra un error de 50 m² de febrero, se corrige la cantidad a origen y la diferencia se refleja en el importe del mes.
 
-Marzo en tres líneas:
+Marzo en 3 líneas:
 
 | Certificación de marzo | Cantidad | Importe |
 |---|---:|---:|

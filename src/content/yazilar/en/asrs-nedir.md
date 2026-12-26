@@ -9,7 +9,7 @@ category: Maliyet
 tags: [AS/RS, automated-warehouse, stacker-crane, warehouse, basics]
 ---
 
-The pallet is identified at goods-in. The warehouse software picks a suitable address. A conveyor takes the pallet to the handover point and the stacker crane places it in its rack location. This post follows those four steps in a rail-guided system.
+The pallet is identified at goods-in. The warehouse software picks a suitable address. A conveyor takes the pallet to the handover point and the stacker crane places it in its rack location. This post follows those 4 steps in a rail-guided system.
 
 The arrangement is called an **automated storage and retrieval system (AS/RS)**, also searched as ASRS. An AS/RS stores loads in assigned locations and retrieves them on request.
 
@@ -17,7 +17,7 @@ The arrangement is called an **automated storage and retrieval system (AS/RS)**,
 
 A classic warehouse has racks with aisles between them. A forklift driver picks up a pallet, drives into the aisle, raises the forks and puts the pallet on the rack. When a product is needed, the forklift fetches the pallet again.
 
-This setup has three limits:
+This setup has 3 limits:
 
 1. **Height:** forklifts work comfortably up to about 10–12 metres.
 2. **Aisle width:** aisles must be wide enough for the forklift to turn, which means wasted floor space.
@@ -54,7 +54,7 @@ More pallets fit on the same plot, there is less manual handling, and the addres
 
 The racking decides how many pallets you store; the cycle time decides how many you move per hour. Example: 75 pallets come in and 75 go out per hour, 150 movements in total. If one machine makes 25 double cycles per hour it moves 50 pallets. Assume it is productively used 85% of the time: 150 ÷ (50 × 0.85) = 3.5, so at least **4 machines**.
 
-If the same warehouse needs 6 aisles to store 55,000 pallets, this layout needs six machines for six aisles. Then check the peak hour: 6 × 50 × 0.85 = 255 movements, which is above the 150 required. In the opposite case, few pallets and many movements, aisles are added for speed. The budget effect of each extra aisle is in the [comparison of 6 and 8 aisles](/en/posts/what-drives-asrs-warehouse-cost#6-versus-8-aisles).
+If the same warehouse needs 6 aisles to store 55,000 pallets, this layout needs 6 machines for 6 aisles. Then check the peak hour: 6 × 50 × 0.85 = 255 movements, which is above the 150 required. In the opposite case, few pallets and many movements, aisles are added for speed. The budget effect of each extra aisle is in the [comparison of 6 and 8 aisles](/en/posts/what-drives-asrs-warehouse-cost#6-versus-8-aisles).
 
 ## Types of AS/RS
 
@@ -79,12 +79,12 @@ For a warehouse that moves few pallets occasionally, conventional racking and fo
 
 ## What drives the budget?
 
-An AS/RS combines three jobs: steel structure (racking and often the building), machinery (stacker cranes, conveyors) and software. On top come the floor, foundation, fire and seismic demands of a tall building. I broke these items down in [what two more aisles cost](/en/posts/what-drives-asrs-warehouse-cost). For a rough budget of your own project, use the [automated warehouse budget tool](/en/tools/asrs-turnkey).
+An AS/RS combines 3 jobs: steel structure (racking and often the building), machinery (stacker cranes, conveyors) and software. On top come the floor, foundation, fire and seismic demands of a tall building. I broke these items down in [what 2 more aisles cost](/en/posts/what-drives-asrs-warehouse-cost). For a rough budget of your own project, use the [automated warehouse budget tool](/en/tools/asrs-turnkey).
 
-## Six key terms
+## 6 key terms
 
 - **Cycle:** the machine picking a pallet, storing it and returning. "40 cycles per hour" describes capacity.
-- **Single-deep / double-deep:** whether one or two pallets are stored one behind the other.
+- **Single-deep / double-deep:** whether 1 or 2 pallets are stored one behind the other.
 - **Pre-zone:** the area with conveyors and check stations where pallets are inspected before entering.
 - **Contour check:** a light gate that detects overhanging loads; a pallet that fails cannot enter the racking.
 - **System availability:** the share of planned operating time in which the system is able to work. The contract sets the measuring period and which stoppages count; do not confuse it with access to individual pallets in the racking.

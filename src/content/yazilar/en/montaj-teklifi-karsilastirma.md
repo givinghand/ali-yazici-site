@@ -1,18 +1,18 @@
 ---
 title: "What sits outside the tonne rate in an erection quote?"
 seo: "Comparing Steel Erection Quotes Beyond the Tonne Rate"
-description: "Bring two erection quotes for the same 1,000 tonnes to equal scope: crane, operator, unloading, shift premium and how a tonne is measured."
+description: "Bring 2 erection quotes for the same 1,000 tonnes to equal scope: crane, operator, unloading, shift premium and how a tonne is measured."
 answer: "Tonne rates can only be compared when the scope is the same. Crane, operator, unloading, shift premium, mobilisation, waiting and the way a tonne is measured vary between quotes. In the example a quote that looks 12% dearer turns out €2,000 cheaper once the missing items are added; if tonnes are weighed on a weighbridge, the order flips again."
 date: 2026-12-22
 category: Maliyet
 tags: [bid, erection, subcontractor, steel, bid-comparison, unit-price, contract]
 ---
 
-Two quotes for the same tonnage are 12% apart. The first includes the crane; the second charges even the operator separately.
+2 quotes for the same tonnage are 12% apart. The first includes the crane; the second charges even the operator separately.
 
 The tonne rate is one short number, so it gets read first. Yet the gap often comes from what the price includes rather than from the crew. Both quotes and all amounts below are illustrative.
 
-## Two quotes at first glance
+## 2 quotes at first glance
 
 | | Quote A | Quote B |
 |---|---:|---:|
@@ -43,7 +43,7 @@ Enter the source of every added amount: a supplier’s quote, an invoice from th
 
 ## Which tonne?
 
-Tonnage is a scope item too. Payment may be based on any of three weights:
+Tonnage is a scope item too. Payment may be based on any of 3 weights:
 
 - **Calculated from the drawings:** from section and plate dimensions,
 - **From the fabrication list:** with connection plates, bolts and an allowance for welds,
@@ -63,7 +63,7 @@ Some terms do not enter the total but still change the quote:
 | Daily erection output | 14 t | 11 t | The crane and crew behind the figure |
 | Erection time | 72 working days | 91 working days | Finish date and interim dates |
 
-A finishes 1,000 tonnes in 72 working days, B in 91. At six days a week, the 12 weeks of crane hire in the table cover A but not B. With a crane at €1,750 a week, 19 more working days add about €5,500.
+A finishes 1,000 tonnes in 72 working days, B in 91. At 6 days a week, the 12 weeks of crane hire in the table cover A but not B. With a crane at €1,750 a week, 19 more working days add about €5,500.
 
 ## Fix the price date
 

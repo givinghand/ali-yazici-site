@@ -8,7 +8,7 @@ category: Maliyet
 tags: [AS/RS, Regalbediengerät, Lager, Palettenregal, Regal]
 ---
 
-Wie viele Paletten passen in dasselbe Gebäude? Die Antwort steckt in den wenigen Zentimetern zwischen zwei Paletten. Stimmen Feldlänge, Gassenbreite und Ebenenabstand nicht, halten weder Kapazität noch Kosten. Dieser Beitrag beschreibt die Maße eines Palettenlagers mit Regalbediengerät und die Annahmen, mit denen ich im [Kostenrechner für Automatiklager](/de/tools/asrs-turnkey) arbeite.
+Wie viele Paletten passen in dasselbe Gebäude? Die Antwort steckt in den wenigen Zentimetern zwischen 2 Paletten. Stimmen Feldlänge, Gassenbreite und Ebenenabstand nicht, halten weder Kapazität noch Kosten. Dieser Beitrag beschreibt die Maße eines Palettenlagers mit Regalbediengerät und die Annahmen, mit denen ich im [Kostenrechner für Automatiklager](/de/tools/asrs-turnkey) arbeite.
 
 ## So arbeitet das System
 
@@ -18,14 +18,14 @@ Das Gerät steht auf einer Bodenschiene und wird oben geführt. Während es durc
 
 Bei diesem Typ steht das Regal frei im Gebäude. Dach und Fassade trägt ein eigenes Tragwerk aus Stahl oder Beton. Trägt das Regal auch das Gebäude, wird daraus ein [Lager in Silobauweise](/de/posts/rack-supported-asrs-warehouse).
 
-## Vier Maße des Moduls
+## 4 Maße des Moduls
 
 <div data-gorsel="asrs-palet-modul"></div>
 
 - **Gassenbreite:** Mastbreite, Palettenbreite und Sicherheitsabstand auf beiden Seiten. Sie liegt bei Europaletten zwischen 1.500 und 1.800 mm, bei Paletten von 1000 × 1200 mm zwischen 1.700 und 2.000 mm.
-- **Feldlänge:** der Abstand zweier Stützen, meist 2 bis 3 m. Ohne den Palettentyp lässt sie sich nicht festlegen: In der Zeichnung fasst dasselbe Feld vorn zwei Standardpaletten und hinten drei Europaletten.
+- **Feldlänge:** der Abstand von 2 Stützen, meist 2 bis 3 m. Ohne den Palettentyp lässt sie sich nicht festlegen: In der Zeichnung fasst dasselbe Feld vorn 2 Standardpaletten und hinten 3 Europaletten.
 - **Ebenenabstand:** Höhe von Palette und Ladung plus Platz für Traverse und Gabel. Im Palettenlager reicht er von 1 m bis 2,5 m.
-- **Stellplatztiefe:** die Tiefe, die eine Palette im Regal braucht. Im doppelttiefen Regal stehen auf jeder Seite zwei Paletten hintereinander.
+- **Stellplatztiefe:** die Tiefe, die eine Palette im Regal braucht. Im doppelttiefen Regal stehen auf jeder Seite 2 Paletten hintereinander.
 
 ## Unsere Annahmen
 
@@ -35,13 +35,13 @@ Zahl der Ebenen, Feldlänge und Palettentyp kommen aus dem Projekt, denn sie sin
 
 Die Gebäudebreite ist keine eigene Eingabe, sondern ein Ergebnis: Regaltiefen, Gassen, die Abstände zwischen Regalen Rücken an Rücken und der Randzuschlag werden addiert. Ist ein Grundstück oder eine Gebäudebreite vorgegeben, dient dieser Wert nur zur Kontrolle. Ist die errechnete Breite größer, müssen Gassenzahl oder Regaltiefe geändert werden.
 
-Steht der Palettentyp noch nicht fest, führt eine einzige Kapazitätszahl in die Irre. Dann stehen zwei Ergebnisse nebeneinander: so viele Standardpaletten, so viele Europaletten.
+Steht der Palettentyp noch nicht fest, führt eine einzige Kapazitätszahl in die Irre. Dann stehen 2 Ergebnisse nebeneinander: so viele Standardpaletten, so viele Europaletten.
 
 ## Rechenbeispiel
 
 <div data-gorsel="asrs-ornek-palet"></div>
 
-Im selben Gebäude ändert allein der Palettentyp die Kapazität. Schreiben Sie vor der Anfrage auf, für welche Palette die Kapazität gilt. Zwei Anbieter können dieselbe Zahl nennen, obwohl einer Europaletten und der andere Standardpaletten gezählt hat.
+Im selben Gebäude ändert allein der Palettentyp die Kapazität. Schreiben Sie vor der Anfrage auf, für welche Palette die Kapazität gilt. 2 Anbieter können dieselbe Zahl nennen, obwohl einer Europaletten und der andere Standardpaletten gezählt hat.
 
 ## Vergleich der Typen
 

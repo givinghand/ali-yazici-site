@@ -8,13 +8,13 @@ category: Maliyet
 tags: [AS/RS, raf-taşıyıcılı, çelik-yapı, deprem, depo]
 ---
 
-Klasik depoda önce bina yapılır, sonra raf kurulur. Raf taşıyıcılı depoda sıra tersine döner: raf yükselir, çatı ve cephe ona asılır. İki yapı yerine tek yapı vardır. Bu yazı o tek yapının neyi taşıdığını ve ön hesapta nasıl sayıldığını gösteriyor.
+Klasik depoda önce bina yapılır, sonra raf kurulur. Raf taşıyıcılı depoda sıra tersine döner: raf yükselir, çatı ve cephe ona asılır. 2 yapı yerine tek yapı vardır. Bu yazı o tek yapının neyi taşıdığını ve ön hesapta nasıl sayıldığını gösteriyor.
 
 ## Raf neyi taşır?
 
 <div data-gorsel="asrs-kabuk-sistem"></div>
 
-Raf dikmesi paletin ağırlığını indirir. Bu tipte aynı dikmeye üç yük daha gelir:
+Raf dikmesi paletin ağırlığını indirir. Bu tipte aynı dikmeye 3 yük daha gelir:
 
 - **Çatıdan:** makas, kaplama ve kar yükü,
 - **Cepheden:** kaplamanın ağırlığı ve rüzgâr,
@@ -36,24 +36,24 @@ Kaplama bitene kadar raf açıkta durur. Bu sürede rüzgâr yükü tamamlanmı�
 
 <div data-gorsel="asrs-deprem"></div>
 
-Robot koridorun iki yanından palet aldığı için N koridorda 2N raf sırası vardır. Kenardaki iki sıra tek başına durur ve duvar tarafında kendi hattına bağlanır. Ortadaki sıralar sırt sırta çift oluşturur ve her çift bir ortak hat kullanır. Hat sayısı böylece 2 + (N − 1), yani **N + 1** olur.
+Robot koridorun 2 yanından palet aldığı için N koridorda 2N raf sırası vardır. Kenardaki 2 sıra tek başına durur ve duvar tarafında kendi hattına bağlanır. Ortadaki sıralar sırt sırta çift oluşturur ve her çift bir ortak hat kullanır. Hat sayısı böylece 2 + (N − 1), yani **N + 1** olur.
 
-Her hatta bağlantının kaç kolonda bir yapılacağını statik proje belirler. Her kolonda, iki, üç ya da beş kolonda bir olabilir. Aralık açıldıkça bağlantı sayısı ve işçilik azalır.
+Her hatta bağlantının kaç kolonda bir yapılacağını statik proje belirler. Her kolonda, 2, 3 ya da 5 kolonda bir olabilir. Aralık açıldıkça bağlantı sayısı ve işçilik azalır.
 
 ## Kiriş ve çapraz sayısı
 
-Ön hesapta iki soru sorulur: deprem kirişi var mı, deprem çaprazı var mı?
+Ön hesapta 2 soru sorulur: deprem kirişi var mı, deprem çaprazı var mı?
 
 - **İkisi de yoksa** yalnız kolonlar birbirine bağlanır, işçilik düşüktür.
-- **Varsa** bina yüksekliği 5 m'lik bölümlere ayrılır. Her bölümde **iki çapraz** ve **bir kiriş** sayılır.
+- **Varsa** bina yüksekliği 5 m'lik bölümlere ayrılır. Her bölümde **2 çapraz** ve **bir kiriş** sayılır.
 
-30 m yüksekliğinde 30 ÷ 5 = 6 bölüm çıkar: bir modülde 12 çapraz ve 6 kiriş. Bu parçaları yerine getirip bağlamak kolon işine göre çok daha zordur. İşçilikte her parçayı kolonun üç katı saymak bu yüzden gerçeğe daha yakın sonuç verir.
+30 m yüksekliğinde 30 ÷ 5 = 6 bölüm çıkar: bir modülde 12 çapraz ve 6 kiriş. Bu parçaları yerine getirip bağlamak kolon işine göre çok daha zordur. İşçilikte her parçayı kolonun 3 katı saymak bu yüzden gerçeğe daha yakın sonuç verir.
 
 ## Ayak altında ne var?
 
 <div data-gorsel="asrs-ankraj"></div>
 
-Her ayakta **dört ankraj** sayılır. Ankraj deliği, kimyasal dübel, tork kontrolü ve taban plakası altındaki grout ayrı işlerdir; metraj hepsinde ayak sayısından başlar. 2.448 ayaklı bir depoda 9.792 ankraj eder.
+Her ayakta **4 ankraj** sayılır. Ankraj deliği, kimyasal dübel, tork kontrolü ve taban plakası altındaki grout ayrı işlerdir; metraj hepsinde ayak sayısından başlar. 2.448 ayaklı bir depoda 9.792 ankraj eder.
 
 ## Tasarım kabullerimiz
 
@@ -67,7 +67,7 @@ Bu değerler proje verisi yokken kullanılan ön tasarım kabulleridir. Çelik t
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Karşılaştırmada iki bütçeyi aynı kapsama getirin. Bina içi rafın yanına ayrı binanın taşıyıcı çeliğini de yazmazsanız raf taşıyıcılı çözüm olduğundan pahalı görünür. Çatı ve cephe kaplaması iki çözümde de vardır.
+Karşılaştırmada 2 bütçeyi aynı kapsama getirin. Bina içi rafın yanına ayrı binanın taşıyıcı çeliğini de yazmazsanız raf taşıyıcılı çözüm olduğundan pahalı görünür. Çatı ve cephe kaplaması 2 çözümde de vardır.
 
 ## Ne zaman seçilir?
 
@@ -75,7 +75,7 @@ Karşılaştırmada iki bütçeyi aynı kapsama getirin. Bina içi rafın yanın
 - Yükseklik arttıkça: ayrı bina çeliğinin maliyeti büyür, bu çözümün avantajı da büyür,
 - Yerleşim uzun süre değişmeyecekse. Raf aynı zamanda bina olduğu için söküp başka düzene geçemezsiniz.
 
-Mevcut binada kullanılamaz. Alçak depoda ise iki çözümün bütçesini yan yana hesaplamak gerekir.
+Mevcut binada kullanılamaz. Alçak depoda ise 2 çözümün bütçesini yan yana hesaplamak gerekir.
 
 ## Sık sorulan sorular
 
@@ -86,4 +86,4 @@ Evet, raf binanın taşıyıcısı olduğu için yapı olarak değerlendirilir. 
 Bu, tasarımın konusudur. Rafın deprem hesabı EN 16681 ve yerel deprem yönetmeliğine göre yapılır; paletin kiriş üzerinde kayması da ayrıca değerlendirilir. Standartların listesi [AS/RS standartları rehberinde](/yazilar/asrs-standartlari-fem-en-rehberi).
 
 **Hat sayısı gerçekten koridor sayısı artı bir mi?**
-Evet. Altı koridorda 12 raf sırası vardır: 2 kenar sıra ve 5 sırt sırta çift. İki kenar hattı ile beş ortak hat 7 eder.
+Evet. 6 koridorda 12 raf sırası vardır: 2 kenar sıra ve 5 sırt sırta çift. 2 kenar hattı ile 5 ortak hat 7 eder.

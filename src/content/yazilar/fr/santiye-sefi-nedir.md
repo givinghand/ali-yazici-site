@@ -34,7 +34,7 @@ Quand je travaillais en Nouvelle-Zélande, l’essentiel de ce que je faisais av
 
 ## 8 missions principales
 
-<nav class="dz" aria-label="Huit missions"><a href="#duty-1">1. Planification</a><a href="#duty-2">2. Sous-traitants et équipes</a><a href="#duty-3">3. Qualité</a><a href="#duty-4">4. Matériaux et matériel</a><a href="#duty-5">5. Documents</a><a href="#duty-6">6. Relevés et rapports</a><a href="#duty-7">7. Bureau technique</a><a href="#duty-8">8. Client et contrôle</a></nav>
+<nav class="dz" aria-label="8 missions"><a href="#duty-1">1. Planification</a><a href="#duty-2">2. Sous-traitants et équipes</a><a href="#duty-3">3. Qualité</a><a href="#duty-4">4. Matériaux et matériel</a><a href="#duty-5">5. Documents</a><a href="#duty-6">6. Relevés et rapports</a><a href="#duty-7">7. Bureau technique</a><a href="#duty-8">8. Client et contrôle</a></nav>
 
 1. <span id="duty-1"></span>**Planifier et répartir.** Transforme le planning général en tâches de la semaine et du jour : quelle équipe, où, avec quels matériaux. Pour la logique, voir [le chemin critique d’un planning](/fr/posts/construction-schedule-and-critical-path).
 2. <span id="duty-2"></span>**Coordonner sous-traitants et équipes.** Faire que les équipes d’une même zone ne s’attendent pas et n’abîment pas le travail des autres. Cela comprend l’application du sous-traité sur place ; un modèle complet est dans la [procédure de gestion des sous-traitants](/fr/posts/construction-subcontractor-management-procedure).
@@ -49,7 +49,7 @@ Quand je travaillais en Nouvelle-Zélande, l’essentiel de ce que je faisais av
 
 ### Mission de chantier
 
-Les huit points ci-dessus sont le côté quotidien du métier et viennent de la fiche de poste de l’entreprise.
+Les 8 points ci-dessus sont le côté quotidien du métier et viennent de la fiche de poste de l’entreprise.
 
 ### Obligation légale
 
@@ -77,7 +77,7 @@ Exemple d’un chantier de logements ; heures et ordre varient :
 - **Dans la journée :** contrôles, problèmes à régler avec les sous-traitants, questions techniques, visites du client ou du maître d’œuvre.
 - **L’après-midi :** préparer le lendemain, relancer commandes et livraisons, échanger mesures et pièces avec le bureau technique.
 - **En fin de journée :** rédiger le rapport journalier et lister les tâches critiques du lendemain.
-- **Chaque semaine :** réunion de coordination, mise à jour du planning et planning détaillé des deux à trois semaines à venir.
+- **Chaque semaine :** réunion de coordination, mise à jour du planning et planning détaillé des 2 à 3 semaines à venir.
 
 ### Plan d’un jour de coulage
 
@@ -88,12 +88,12 @@ Exemple d’un chantier de logements ; heures et ordre varient :
 | 09:00 | Contrôle du plancher niveau 4 du bloc B | [Fiche avant bétonnage](/sablonlar/beton-dokum-onay-formu.xlsx) |
 | 11:00 | Mesure commune avec le bureau technique | Attachement signé |
 | 13:30 | Début du coulage, éprouvettes prélevées | Bons de livraison et numéros d’éprouvettes |
-| 15:30 | Matériaux et équipes confirmés pour demain | [Planning à trois semaines](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) mis à jour |
+| 15:30 | Matériaux et équipes confirmés pour demain | [Planning à 3 semaines](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) mis à jour |
 | 17:00 | Rapport journalier | [Rapport journalier](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx) signé |
 
 ## Documents utilisés
 
-- Le planning et une vue à une ou deux semaines
+- Le planning et une vue à 1 ou 2 semaines
 - La liste des plans en vigueur et le registre des documents
 - Rapports journaliers et journal de chantier
 - Fiches de contrôle et autorisations de coulage
@@ -112,11 +112,11 @@ Exemple d’un chantier de logements ; heures et ordre varient :
 
 ## Parcours
 
-Un parcours type : **ingénieur de chantier → responsable de bloc ou de lot → conducteur de travaux → directeur de projet.** Celui qui a passé quelques années au bureau technique lit mieux le coût des décisions ; travailler des deux côtés est donc utile.
+Un parcours type : **ingénieur de chantier → responsable de bloc ou de lot → conducteur de travaux → directeur de projet.** Celui qui a passé quelques années au bureau technique lit mieux le coût des décisions ; travailler des 2 côtés est donc utile.
 
 ## Contrôle quotidien
 
-- Les équipes ont-elles le planning détaillé de cette semaine et des deux suivantes ?
+- Les équipes ont-elles le planning détaillé de cette semaine et des 2 suivantes ?
 - Les matériaux critiques sont-ils commandés selon leurs délais ?
 - Les plans du chantier sont-ils à la révision en vigueur ?
 - Les travaux critiques du jour ont-ils été contrôlés et approuvés ?
@@ -139,4 +139,4 @@ En général non, c’est le bureau technique. Mais il fournit les mesures et ac
 **Un jeune diplômé peut-il le devenir ?**
 Sur de petits projets, oui, mais la plupart des entreprises attendent d’abord quelques années comme ingénieur de chantier. Apprendre sur place l’enchaînement des travaux et la gestion des sous-traitants est la base du métier.
 
-**[Télécharger le modèle de planning à trois semaines (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [Tous les modèles](/fr/templates)
+**[Télécharger le modèle de planning à 3 semaines (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [Tous les modèles](/fr/templates)

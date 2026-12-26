@@ -1,6 +1,6 @@
 ---
 title: "Warum ist eine freigegebene Zahlung noch nicht auf dem Konto?"
-seo: "Von der Freigabe zum Geld: sechs Termine verfolgen"
+seo: "Von der Freigabe zum Geld: 6 Termine verfolgen"
 description: "Aufmaß, Antrag, Freigabe, Rechnung, Fälligkeit und Zahlungseingang in einer Zeile. Mit Beispiel für Teilzahlung und Vorauszahlungsabzug."
 answer: "Die Freigabe zeigt, dass der Auftraggeber den Betrag anerkennt, nicht dass das Geld da ist. Wird die Mai-Leistung im Juni freigegeben und im Juli bezahlt, steht sie im Leistungsbericht unter Mai, in der Forderungsliste unter Juni und in der Liquiditätstabelle unter Juli. Durch Abzug der Vorauszahlung und Sicherheitseinbehalt ist der auszuzahlende Betrag außerdem kleiner als der freigegebene Wert."
 date: 2026-12-22
@@ -10,9 +10,9 @@ tags: [Abschlagsrechnung, Zahlungseingang, Cashflow, Vorauszahlung, Sicherheitse
 
 Die Leistung vom Mai wurde im Juni freigegeben. Wenn das Geld im Juli kommt, welchen Monat soll dann jeder Bericht zeigen?
 
-Alle drei Monate stimmen, denn drei Berichte beschreiben drei verschiedene Ereignisse. Verwirrend wird es, wenn alle „die Mai-Zahlung“ heißen. Verträge, Termine und Beträge unten sind Beispiele, die Beträge verstehen sich ohne Mehrwertsteuer.
+Alle 3 Monate stimmen, denn 3 Berichte beschreiben 3 verschiedene Ereignisse. Verwirrend wird es, wenn alle „die Mai-Zahlung“ heißen. Verträge, Termine und Beträge unten sind Beispiele, die Beträge verstehen sich ohne Mehrwertsteuer.
 
-## Sechs Termine in einer Zeile
+## 6 Termine in einer Zeile
 
 Vertrag A hat keine Vorauszahlung und keine Abzüge. Abschlagsrechnung Nr. 5 läuft so:
 
@@ -32,7 +32,7 @@ Vom Aufmaß bis zum Geld vergingen 47 Tage: 12 Tage für Aufmaß, Antrag und Fre
 | Cashflow, Ist | Juli | Das Geld kam im Juli |
 | Cashflow, Prognose | Juli | Im Juli ist es fällig |
 
-Addieren Sie dieselben 1.000.000 TL nicht über die drei Berichte. Von einem Bericht zum anderen wechselt das verfolgte Ereignis, nicht der Betrag.
+Addieren Sie dieselben 1.000.000 TL nicht über die 3 Berichte. Von einem Bericht zum anderen wechselt das verfolgte Ereignis, nicht der Betrag.
 
 ## Teilzahlung und Vorauszahlung
 
@@ -81,7 +81,7 @@ Diese Tabelle dient der kaufmännischen Verfolgung: Wer zahlt wann wie viel? Rec
 
 ## Monatliche Kontrolle
 
-- Sind bei jeder Abschlagsrechnung alle sechs Termine ausgefüllt? Der erste leere zeigt, wo sie liegt.
+- Sind bei jeder Abschlagsrechnung alle 6 Termine ausgefüllt? Der erste leere zeigt, wo sie liegt.
 - Zu welcher Rechnung gehört der überfällige Betrag?
 - Kam eine Teilzahlung: Auf welche Rechnung wurde sie verbucht, und führt die Gegenseite es genauso?
 - Übersteigen die bisherigen Abzüge die erhaltene Vorauszahlung?

@@ -2,14 +2,14 @@
 title: "Wie Puffer einen Geschosstakt von 15 Tagen beeinflusst"
 seo: "Der kritische Weg im Bauzeitenplan"
 description: "Berechnen Sie den Puffer in einem Geschossplan von 15 Tagen und sehen Sie, wie Verzug bei Schalung und Technik den Endtermin verschiebt."
-answer: "Ein Verzug, der kürzer ist als der Puffer eines Vorgangs, verschiebt den Endtermin nicht, solange alles andere gleich bleibt. Im Beispiel hat das Vorbereiten der Durchführungen vier Tage Puffer; zwei Tage Verzug lassen das Ende bei Tag 15. Die Schalung liegt auf dem kritischen Weg, derselbe Verzug schiebt das Ende auf Tag 17. Der kritische Weg ist die Kette der Vorgänge mit Gesamtpuffer null."
+answer: "Ein Verzug, der kürzer ist als der Puffer eines Vorgangs, verschiebt den Endtermin nicht, solange alles andere gleich bleibt. Im Beispiel hat das Vorbereiten der Durchführungen 4 Tage Puffer; 2 Tage Verzug lassen das Ende bei Tag 15. Die Schalung liegt auf dem kritischen Weg, derselbe Verzug schiebt das Ende auf Tag 17. Der kritische Weg ist die Kette der Vorgänge mit Gesamtpuffer null."
 date: 2026-05-15
 updated: 2026-12-22
 category: Planlama
 tags: [Bauzeitenplan, kritischer Weg, CPM, Primavera, Terminplanung]
 ---
 
-Im Beispiel dauert das Geschoss 15 Tage, und die Durchführungen der Haustechnik haben vier Tage Puffer. Bleibt alles andere gleich, ändern zwei Tage Verzug dort nichts am Endtermin. Trifft derselbe Verzug einen kritischen Vorgang, sieht es anders aus: Ist die Schalung zwei Tage zu spät, endet das Geschoss an Tag 17.
+Im Beispiel dauert das Geschoss 15 Tage, und die Durchführungen der Haustechnik haben 4 Tage Puffer. Bleibt alles andere gleich, ändern 2 Tage Verzug dort nichts am Endtermin. Trifft derselbe Verzug einen kritischen Vorgang, sieht es anders aus: Ist die Schalung 2 Tage zu spät, endet das Geschoss an Tag 17.
 
 Der Plan zeigt, welche Vorgänge sich verschieben dürfen, ohne die Fertigstellung zu verzögern, sofern [Logik und Kalender aktuell sind](https://www.gao.gov/assets/d1689G.pdf).
 
@@ -29,9 +29,9 @@ Dauer = Menge ÷ (Zahl der Kolonnen × Leistung der Kolonne). Hier kommen die Le
 
 Der kritische Weg ist die Kette der Vorgänge vom Anfang bis zum Ende **mit Gesamtpuffer null**. Ohne feste Termine oder abweichende Kalender schiebt jeder Tag Verzug auf dieser Kette das Ende um einen Tag. In der Praxis beobachtet man auch „fast kritische“ Vorgänge mit wenigen Tagen Puffer; eine kleine Störung macht sie kritisch.
 
-### Beispiel mit sechs Vorgängen
+### Beispiel mit 6 Vorgängen
 
-Teilen Sie den Rohbau eines Geschosses in sechs Vorgänge. Die Dauern sind Arbeitstage, der erste Vorgang beginnt am Ende von Tag 0. FAZ und FEZ sind frühester Anfang und frühestes Ende, SAZ und SEZ spätester Anfang und spätestes Ende.
+Teilen Sie den Rohbau eines Geschosses in 6 Vorgänge. Die Dauern sind Arbeitstage, der erste Vorgang beginnt am Ende von Tag 0. FAZ und FEZ sind frühester Anfang und frühestes Ende, SAZ und SEZ spätester Anfang und spätestes Ende.
 
 | Vorgang | Vorgänger | Dauer | FAZ | FEZ | SAZ | SEZ | Puffer |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -44,17 +44,17 @@ Teilen Sie den Rohbau eines Geschosses in sechs Vorgänge. Die Dauern sind Arbei
 
 <div data-gorsel="ag"></div>
 
-**Vorwärtsrechnung:** FAZ ist das größte FEZ der Vorgänger; FEZ = FAZ + Dauer. E wartet auf C (10) und D (6) und beginnt deshalb an Tag 10. **Rückwärtsrechnung:** SEZ ist das kleinste SAZ der Nachfolger; SAZ = SEZ − Dauer. **Gesamtpuffer** = spätester Anfang (SAZ) − frühester Anfang (FAZ); so viel Zeit ist verfügbar, ohne das Ende zu verschieben. **Freier Puffer** ist der Verzug, der den frühesten Anfang des nächsten Vorgangs nicht berührt: bei D sind das 10 − 6 = 4 Tage. Das [Beispiel zum Warten auf den Kran](/de/posts/crane-waiting-time-and-crew) zeigt drei Folgen eines zweistündigen Stillstands, je nach Puffer.
+**Vorwärtsrechnung:** FAZ ist das größte FEZ der Vorgänger; FEZ = FAZ + Dauer. E wartet auf C (10) und D (6) und beginnt deshalb an Tag 10. **Rückwärtsrechnung:** SEZ ist das kleinste SAZ der Nachfolger; SAZ = SEZ − Dauer. **Gesamtpuffer** = spätester Anfang (SAZ) − frühester Anfang (FAZ); so viel Zeit ist verfügbar, ohne das Ende zu verschieben. **Freier Puffer** ist der Verzug, der den frühesten Anfang des nächsten Vorgangs nicht berührt: bei D sind das 10 − 6 = 4 Tage. Das [Beispiel zum Warten auf den Kran](/de/posts/crane-waiting-time-and-crew) zeigt 3 Folgen eines 2-stündigen Stillstands, je nach Puffer.
 
-Der kritische Weg ist **A–B–C–E–F**, das Geschoss dauert 15 Tage. Kommen die Durchführungen vier Tage später, verzögert sich das Geschoss nicht; am fünften Tag läuft der kritische Weg über D. Zwei Tage Verzug bei der Schalung schieben das Ende auf Tag 17.
+Der kritische Weg ist **A–B–C–E–F**, das Geschoss dauert 15 Tage. Kommen die Durchführungen 4 Tage später, verzögert sich das Geschoss nicht; am fünften Tag läuft der kritische Weg über D. 2 Tage Verzug bei der Schalung schieben das Ende auf Tag 17.
 
-Tragen Sie die Vorgänge auf A–B–C–E–F mit Personalzahlen in die **[Vorlage der Drei-Wochen-Vorschau](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** ein, halten Sie den Tag stundenweise im [Bautagesbericht](/de/posts/daily-site-report-guide) fest und lesen Sie den Wert am Monatsende mit dem [Fertigstellungswert](/de/posts/earned-value-analysis-evm).
+Tragen Sie die Vorgänge auf A–B–C–E–F mit Personalzahlen in die **[Vorlage der 3-Wochen-Vorschau](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** ein, halten Sie den Tag stundenweise im [Bautagesbericht](/de/posts/daily-site-report-guide) fest und lesen Sie den Wert am Monatsende mit dem [Fertigstellungswert](/de/posts/earned-value-analysis-evm).
 
 ## 5. Ressourcenausgleich
 
-Ein Plan, der nach seinen Abhängigkeiten stimmt, lässt sich nicht ausführen, wenn er in derselben Woche drei Schalungskolonnen verlangt. Erst mit begrenzten Ressourcen wie Kolonnen und Kranen zeigt sich die realistische Dauer. Bei Hochhäusern ist der Turmdrehkran oft der eigentliche Engpass.
+Ein Plan, der nach seinen Abhängigkeiten stimmt, lässt sich nicht ausführen, wenn er in derselben Woche 3 Schalungskolonnen verlangt. Erst mit begrenzten Ressourcen wie Kolonnen und Kranen zeigt sich die realistische Dauer. Bei Hochhäusern ist der Turmdrehkran oft der eigentliche Engpass.
 
-Zwei Beispiele mit denselben sechs Vorgängen. Im ersten ist die Technikkolonne bis Tag 5 in einem anderen Geschoss, im zweiten kommt die Schalungskolonne zwei Tage später:
+2 Beispiele mit denselben 6 Vorgängen. Im ersten ist die Technikkolonne bis Tag 5 in einem anderen Geschoss, im zweiten kommt die Schalungskolonne 2 Tage später:
 
 | Ausgleich | Vorher | Nachher | Ende des Geschosses |
 |---|---|---|---|
@@ -89,7 +89,7 @@ Die Vorwärtsrechnung liefert frühesten Anfang und Ende jedes Vorgangs, die Rü
 Schweigt der Vertrag, ist es strittig. In der Praxis behandeln viele Verträge den Puffer als Eigentum des Projekts, sodass profitiert, wer ihn zuerst nutzt. Klären Sie diese Klausel vor der Unterschrift.
 
 **Wie oft wird der Plan fortgeschrieben?**
-Meist monatlich, zusammen mit der Abrechnung; bei schneller Arbeit alle zwei Wochen. Bei jeder Fortschreibung werden Ist-Termine eingetragen, Restdauern neu geschätzt und mit dem Basisplan verglichen.
+Meist monatlich, zusammen mit der Abrechnung; bei schneller Arbeit alle 2 Wochen. Bei jeder Fortschreibung werden Ist-Termine eingetragen, Restdauern neu geschätzt und mit dem Basisplan verglichen.
 
 **Primavera oder MS Project?**
 Primavera P6 ist bei großen Projekten mit vielen Beteiligten verbreitet, MS Project bei mittleren. In beiden hängt das Ergebnis von Gliederung, Abhängigkeiten und Fortschreibung ab.

@@ -11,7 +11,7 @@ tags: [situation de travaux, bureau technique, quantités, bases, sous-traitant]
 
 Si 80 m³ de béton étaient mesurés à la fin du mois dernier et 110 m³ à la fin de celui-ci, la différence est de 30 m³. Si le prix unitaire n’a pas changé, cette quantité multipliée par le prix donne le brut de la période.
 
-Le mot turc est **hakediş**. Selon l’étape, il désigne la demande de paiement, l’évaluation ou le montant certifié. Suivons d’abord la logique de ce poste de béton, puis un tableau de trois mois pour de la maçonnerie.
+Le mot turc est **hakediş**. Selon l’étape, il désigne la demande de paiement, l’évaluation ou le montant certifié. Suivons d’abord la logique de ce poste de béton, puis un tableau de 3 mois pour de la maçonnerie.
 
 ## Pourquoi des situations ?
 
@@ -31,7 +31,7 @@ Le turc a un seul mot pour la demande, le certificat et le paiement ; [hakediş
 
 À chaque période, on mesure la quantité totale depuis le début et on la multiplie par le prix unitaire. On retire de cette valeur cumulée le total des périodes précédentes ; le reste est le paiement de la période.
 
-Ainsi, le travail déjà évalué n’est pas compté deux fois, et une ancienne erreur de mesure se corrige dès que le total est rectifié.
+Ainsi, le travail déjà évalué n’est pas compté 2 fois, et une ancienne erreur de mesure se corrige dès que le total est rectifié.
 
 ## Un exemple simple
 
@@ -43,13 +43,13 @@ Prenons un lot de maçonnerie. Le contrat dit **1 m² de mur = 1 000 TL**, ave
 | N° 2 (février) | 2 000 m² | 2 000 000 TL | 800 000 TL | 1 200 000 TL |
 | N° 3 (mars) | 3 100 m² | 3 100 000 TL | 2 000 000 TL | 1 100 000 TL |
 
-Lisez maintenant case par case les deux premières périodes du même poste. En bleu le total à ce jour, en orange le total de la situation précédente, en vert la différence :
+Lisez maintenant case par case les 2 premières périodes du même poste. En bleu le total à ce jour, en orange le total de la situation précédente, en vert la différence :
 
 <figure class="hk"><table><thead><tr><th>Poste Y.01</th><th>Cumulé</th><th>Précédent</th><th>Période</th></tr></thead><tbody><tr><th scope="row">Période 1</th><td class="k">800 m²<br>800 000 TL</td><td class="p">0 m²<br>0 TL</td><td class="b">800 m²<br>800 000 TL</td></tr><tr><th scope="row">Période 2</th><td class="k">2 000 m²<br>2 000 000 TL</td><td class="p">800 m²<br>800 000 TL</td><td class="b">1 200 m²<br>1 200 000 TL</td></tr></tbody></table><figcaption>La case bleue de la période 1 passe dans la case orange de la période 2. La case verte ne se saisit jamais à la main.</figcaption></figure>
 
 Si l’on trouve en mars une erreur de 50 m² de février, on corrige la quantité cumulée et la différence apparaît dans le montant du mois.
 
-Mars en trois lignes :
+Mars en 3 lignes :
 
 | Situation de mars | Quantité | Montant |
 |---|---:|---:|

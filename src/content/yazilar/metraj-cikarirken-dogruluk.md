@@ -1,25 +1,25 @@
 ---
-title: "İki metraj arasındaki fark nereden geliyor?"
+title: "2 metraj arasındaki fark nereden geliyor?"
 seo: "Metrajda doğruluk: yöntem ve kontrol"
-description: "Bir duvarda iki ölçümün farkını bulun. Kapı boşluğu, pafta revizyonu ve ölçüm kuralını metraj cetvelinde kontrol edin."
-answer: "İki ölçüm arasındaki farkı yorumlamadan önce aynı pafta revizyonuna ve aynı ölçü kuralına dayandıklarını kontrol edin. Örnekte bir duvar 16,80 m² ve 16,74 m² ölçülür; kapı boşluğu düşülünce net miktarlar 14,60 ve 14,54 m² olur, fark %0,4’tür. Güvenilir metraj için poz tanımı ve ölçü kuralı yazılı, cetvel izlenebilir olmalı, sonucu ikinci bir kişi kontrol etmelidir."
+description: "Bir duvarda 2 ölçümün farkını bulun. Kapı boşluğu, pafta revizyonu ve ölçüm kuralını metraj cetvelinde kontrol edin."
+answer: "2 ölçüm arasındaki farkı yorumlamadan önce aynı pafta revizyonuna ve aynı ölçü kuralına dayandıklarını kontrol edin. Örnekte bir duvar 16,80 m² ve 16,74 m² ölçülür; kapı boşluğu düşülünce net miktarlar 14,60 ve 14,54 m² olur, fark %0,4’tür. Güvenilir metraj için poz tanımı ve ölçü kuralı yazılı, cetvel izlenebilir olmalı, sonucu ikinci bir kişi kontrol etmelidir."
 date: 2026-03-06
 updated: 2026-12-22
 category: Maliyet
 tags: [metraj, teknik-ofis, keşif, hakediş]
 ---
 
-Bir duvarı ilk ölçümde 16,80 m², ikinci ölçümde 16,74 m² buldunuz. Kapı boşluğunu düşmeden önce pafta revizyonunu ve alınan boyu karşılaştırın. Net miktardaki farkı ancak iki ölçüm de aynı kurala dayanıyorsa yorumlayabilirsiniz.
+Bir duvarı ilk ölçümde 16,80 m², 2. ölçümde 16,74 m² buldunuz. Kapı boşluğunu düşmeden önce pafta revizyonunu ve alınan boyu karşılaştırın. Net miktardaki farkı ancak 2 ölçüm de aynı kurala dayanıyorsa yorumlayabilirsiniz.
 
 Teklif, sipariş ve hakediş miktarları aynı paftaya dayanabilir. Paftadaki bir ölçü hatası düzeltilmezse siparişe ve hakedişe de yansır; bu yüzden aşağıdaki kontroller miktar çıkarılırken yapılır.
 
 ## 1. Önce poz listesi
 
-Metraja başlamadan iş kalemleri (pozlar) ve tanımları netleşmeli. Aynı imalat iki farklı pozda ölçülürse çift sayılır; tanımı belirsiz bir kalem ise ya eksik ya fazla ölçülür. Poz tanımı, neyin dahil neyin hariç olduğunu (örneğin kalıbın betona dahil olup olmadığını) açıkça söylemeli.
+Metraja başlamadan iş kalemleri (pozlar) ve tanımları netleşmeli. Aynı imalat 2 farklı pozda ölçülürse çift sayılır; tanımı belirsiz bir kalem ise ya eksik ya fazla ölçülür. Poz tanımı, neyin dahil neyin hariç olduğunu (örneğin kalıbın betona dahil olup olmadığını) açıkça söylemeli.
 
 ## 2. Ölçü kuralını yazın
 
-Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi kurallar her projede aynı uygulanmalı. Kural yazılı değilse iki mühendis aynı paftadan farklı sonuç çıkarır. Kuralları tek sayfada toplayıp metraj cetveline ekleyin.
+Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi kurallar her projede aynı uygulanmalı. Kural yazılı değilse 2 mühendis aynı paftadan farklı sonuç çıkarır. Kuralları tek sayfada toplayıp metraj cetveline ekleyin.
 
 ## 3. Metraj cetveli düzeni
 
@@ -27,9 +27,9 @@ Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi ku
 
 ### Kapı boşluklu bir duvar
 
-Aynı duvarı iki kişi ölçsün. Duvar 6,00 m boyunda ve 2,80 m yüksekliğinde, içinde 1,00 × 2,20 m bir kapı var. İkinci ölçümde duvar yüzeyi 16,74 m² bulunuyor.
+Aynı duvarı 2 kişi ölçsün. Duvar 6,00 m boyunda ve 2,80 m yüksekliğinde, içinde 1,00 × 2,20 m bir kapı var. 2. ölçümde duvar yüzeyi 16,74 m² bulunuyor.
 
-| Poz | İşlem | Birim | Birinci ölçüm | İkinci ölçüm | Fark |
+| Poz | İşlem | Birim | 1. ölçüm | 2. ölçüm | Fark |
 |---|---|---|---:|---:|---:|
 | Brüt duvar | 6,00 × 2,80 | m² | 16,80 | 16,74 | −0,06 |
 | Kapı boşluğu (minha) | 1,00 × 2,20 | m² | −2,20 | −2,20 | 0,00 |
@@ -37,7 +37,7 @@ Aynı duvarı iki kişi ölçsün. Duvar 6,00 m boyunda ve 2,80 m yüksekliğind
 
 Fark 0,06 m², yani %0,4. Kabul sınırı %1 ise satır geçer; geçmeseydi paftaya dönülür, ortalama alınmazdı.
 
-**[Metraj cetveli şablonunu indir (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: bu duvar “Metraj” sayfasının ilk iki satırındadır; minha satırı eksi işaretle girilir, ikinci ölçüm sütunu farkı kabul sınırıyla karşılaştırır. Her boşluk düşülmez; hangi büyüklükten sonra düşüleceğini sözleşmedeki ölçü kuralı söyler. Aynı perdenin iki kuralla ölçümü [kalıp metrajı örneğinde](/yazilar/kalip-metraji-iki-olcum-kurali).
+**[Metraj cetveli şablonunu indir (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: bu duvar “Metraj” sayfasının ilk 2 satırındadır; minha satırı eksi işaretle girilir, 2. ölçüm sütunu farkı kabul sınırıyla karşılaştırır. Her boşluk düşülmez; hangi büyüklükten sonra düşüleceğini sözleşmedeki ölçü kuralı söyler. Aynı perdenin 2 kuralla ölçümü [kalıp metrajı örneğinde](/yazilar/kalip-metraji-iki-olcum-kurali).
 
 ## 4. Çapraz kontrol
 
@@ -53,7 +53,7 @@ Oranlar yaklaşık kontroldür; yanlış birim ya da unutulmuş kat gibi büyük
 
 Proje revize olduğunda metrajın hangi kısmının etkilendiği kayda geçmeli. Revizyon numarası metraj cetvelinde görünmüyorsa, hakedişte hangi paftanın esas alındığı tartışma konusu olur. Doküman tarafındaki düzeni [revizyon yönetimi yazısında](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) anlattım.
 
-## 6. İkinci göz
+## 6. 2. göz
 
 Kritik kalemlerde metrajı çıkaran ile kontrol eden farklı kişi olmalı. Kontrol, sonucu tekrar hesaplamak değil, **örnekleme** yaparak birkaç satırı paftadan doğrulamak ve oranlara bakmaktır.
 

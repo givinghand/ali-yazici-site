@@ -131,7 +131,7 @@ Un AS/RS es una **máquina** y debe llevar marcado CE. La [Directiva de Máquina
 
 ## 4. Fuego y rociadores
 
-En rociadores de gran altura son habituales tres fuentes:
+En rociadores de gran altura son habituales 3 fuentes:
 
 - **EN 12845:** norma europea de diseño, instalación y mantenimiento de rociadores
 - **Fichas FM (sobre todo DS 8-9):** reglas de la aseguradora FM para rociadores en estantería; [acceso gratuito](https://www.fm.com/resources/fm-data-sheets)

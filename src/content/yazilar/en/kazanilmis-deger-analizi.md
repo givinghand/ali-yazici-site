@@ -13,7 +13,7 @@ Spending 60% of the budget tells us little about how much of the work is complet
 
 This is the **earned value method** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
-## Three basic quantities
+## 3 basic quantities
 
 - **PV (Planned Value):** The budget value of the work that should have been done to date according to the work programme. It is the planned line on the [S-curve](/en/posts/cash-flow-and-s-curve).
 - **EV (Earned Value):** The budget value of the work **actually done** to date. Quantity done × budget unit rate.
@@ -38,7 +38,7 @@ Cumulative values of a job with a budget (BAC) of TRY 10,000,000; the same figur
 | 4 | 4,200,000 | 3,700,000 | 4,100,000 | 0.90 | 0.88 | 11,081,081 |
 | 5 | 5,800,000 | 5,100,000 | 5,650,000 | 0.90 | 0.88 | 11,078,431 |
 
-The three figures and two indices of month 1, with their full names:
+The 3 figures and 2 indices of month 1, with their full names:
 
 | Short | Full name | Month 1 |
 |---|---|---:|
@@ -50,7 +50,7 @@ The three figures and two indices of month 1, with their full names:
 
 **Month 1:** CPI = 450,000 ÷ 480,000 = 0.9375. Every TRY 1 spent produced TRY 0.94 of work. SPI = 450,000 ÷ 500,000 = 0.90; the work is 10% behind plan. If the current cost performance continues, EAC = 10,000,000 ÷ 0.9375 = TRY 10,666,666.67.
 
-**Month 5:** the forecast exceeds the budget by **TRY 1,078,431**, or 10.8%. In month 1 the gap was TRY 666,667; from month 2 the CPI settled around 0.90. The deviation was not limited to month 1; it stayed at the same level for four months. To finish the remaining TRY 4,900,000 of work within budget, the CPI from now on would have to be 4,900,000 ÷ 4,350,000 = 1.13. The value so far is 0.90, so write down item by item what will change to reach that target; if you cannot, discuss the budget revision this month.
+**Month 5:** the forecast exceeds the budget by **TRY 1,078,431**, or 10.8%. In month 1 the gap was TRY 666,667; from month 2 the CPI settled around 0.90. The deviation was not limited to month 1; it stayed at the same level for 4 months. To finish the remaining TRY 4,900,000 of work within budget, the CPI from now on would have to be 4,900,000 ÷ 4,350,000 = 1.13. The value so far is 0.90, so write down item by item what will change to reach that target; if you cannot, discuss the budget revision this month.
 
 ## Practical use
 

@@ -24,7 +24,7 @@ const cizim = (ad: string, alt: S, l: Parca[]) => (t: T) => {
 const p = (no: string, tr: string, en: string, v?: S): Parca => ({ no, ad: [tr, en], v });
 const iki = (a: S, b: S): S => [`${a[0]} / ${b[0]}`, `${a[1]} / ${b[1]}`];
 
-const KIYAS = (vurgu: string) => cizim(`kiyas-${vurgu}`, ['Beş AS/RS tipinin aynı ölçekte 3B kıyası', '3D comparison of five AS/RS types at the same scale'], [
+const KIYAS = (vurgu: string) => cizim(`kiyas-${vurgu}`, ['5 AS/RS tipinin aynı ölçekte 3B kıyası', '3D comparison of 5 AS/RS types at the same scale'], [
   p('1', 'İstif makineli palet, bina içinde', 'Pallet crane AS/RS, inside a building'),
   p('2', 'Raf taşıyıcılı', 'Rack-supported'),
   p('3', 'Mini-load', 'Mini-load'),
@@ -57,7 +57,7 @@ const TEPSI = (() => {
 })();
 const MEKIK = (() => { const h = 150, n = 5; return { h, n, arac: Math.ceil(h / k('C.qShuttle')), lift: Math.ceil(h / k('C.qLift')) }; })();
 const aralik = (a: number, b: number, birim: string, h = 1): S => { const x = sy(a, h), y = sy(b, h); return [`${x[0]}–${y[0]} ${birim}`, `${x[1]}–${y[1]} ${birim}`]; };
-const YAN: [S, S, S] = [['Yan duvar payı', 'Side wall allowance'], bir(k('G.yan'), 'm'), ['Binanın iki yanı için toplam', 'Total for both sides of the building']];
+const YAN: [S, S, S] = [['Yan duvar payı', 'Side wall allowance'], bir(k('G.yan'), 'm'), ['Binanın 2 yanı için toplam', 'Total for both sides of the building']];
 const SIRT: [S, S, S] = [['Sırt sırta raflar arası boşluk', 'Gap between back-to-back racks'], bir(k('G.sirt'), 'm'), ['Ortadaki her çiftte bir kez sayılır', 'Counted once for each pair in the middle']];
 const ANKRAJ: [S, S, S] = [['Ayak başına ankraj', 'Anchors per upright'], sy(k('F.ankrajAyak')), ['Ankraj sayısı = ayak × 4', 'Number of anchors = uprights × 4']];
 const HAT: [S, S, S] = [['Deprem hattı', 'Seismic lines'], ['koridor + 1', 'aisles + 1'], ['2 kenar hattı, ortada sırt sırta çiftlere birer hat', '2 edge lines plus one for each back-to-back pair']];
@@ -93,7 +93,7 @@ export const ASRS_SVG: Record<string, (t: T, lang: Lang) => string> = {
     p('4', 'Kenar sırasının kendi hattı', 'Own line of an edge row'),
     p('5', 'Kenardaki tek raf sırası', 'Single rack row at the edge'),
     p('6', 'Ayak ve ankraj', 'Upright foot and anchors')]),
-  'asrs-ankraj': cizim('ankraj', ['Raf ayağı, taban plakası ve dört ankrajın kesiti', 'Cutaway of a rack foot, base plate and four anchors'], [
+  'asrs-ankraj': cizim('ankraj', ['Raf ayağı, taban plakası ve 4 ankrajın kesiti', 'Cutaway of a rack foot, base plate and 4 anchors'], [
     p('1', 'Raf dikmesi', 'Rack upright'),
     p('2', 'Taban plakası', 'Base plate'),
     p('3', 'Ankraj, ayak başına 4 adet', 'Anchors, 4 per upright'),
@@ -117,7 +117,7 @@ export const ASRS_SVG: Record<string, (t: T, lang: Lang) => string> = {
     p('2', 'Tepsi taşıyan makine', 'Machine carrying a tray'),
     p('3', 'İstasyondaki tepsi', 'Tray at the workstation'),
     p('4', 'Operatör ekranı', 'Operator screen'),
-    p('5', 'İkinci istasyon', 'Second workstation')]),
+    p('5', '2. istasyon', 'Second workstation')]),
   'asrs-tepsi-modul': cizim('tepsi-modul', ['Tepsi rafının ölçüleri, yanında ölçek için Euro palet', 'Dimensions of a tray rack, with a Euro pallet for scale'], [
     p('A', 'Koridor eni', 'Aisle width'),
     p('B', 'Göz boyu', 'Bay length'),
@@ -144,7 +144,7 @@ export const ASRS_SVG: Record<string, (t: T, lang: Lang) => string> = {
     [['Göz boyu', 'Bay length'], bir(k('G.goz.palet'), 'm'), ['3 Euro ya da 2 standart palet', '3 Euro or 2 standard pallets']],
     [['Koridor eni, Euro palet', 'Aisle width, Euro pallet'], bir(k('G.kor.eur'), 'm'), ['1,5–1,8 m aralığının ortası', 'Middle of the 1.5–1.8 m range']],
     [['Koridor eni, standart palet', 'Aisle width, standard pallet'], bir(k('G.kor.std'), 'm'), ['1,7–2,0 m aralığının ortası', 'Middle of the 1.7–2.0 m range']],
-    [['Konum derinliği', 'Location depth'], bir(k('G.derin.palet'), 'm'), ['Çift derinlikli rafta her yanda iki kez sayılır', 'Counted twice on each side in a double-deep rack']],
+    [['Konum derinliği', 'Location depth'], bir(k('G.derin.palet'), 'm'), ['Çift derinlikli rafta her yanda 2 kez sayılır', 'Counted twice on each side in a double-deep rack']],
     SIRT, YAN, dolu,
     [['Ray boyu', 'Rail length'], [`raf boyu − ${k('G.rayPay')} m`, `rack length − ${k('G.rayPay')} m`], ['Yalnız alt ray; üst kılavuz çelik tonajındadır', 'Bottom rail only; the top guide is in the steel tonnage']],
     ANKRAJ]),

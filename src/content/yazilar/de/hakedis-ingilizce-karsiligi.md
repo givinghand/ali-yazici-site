@@ -1,18 +1,18 @@
 ---
 title: "Gibt es für „hakediş“ ein einziges englisches Wort?"
 seo: "Hakediş auf Englisch: Application, Certificate, Payment"
-description: "Das türkische Wort hakediş umfasst drei Stufen, die das Englische trennt: payment application, payment certificate und payment. Mit Musterschreiben."
-answer: "Nein. Die Akte, die der Nachunternehmer einreicht, ist eine payment application, das Dokument mit dem nach Prüfung zahlbaren Betrag ein payment certificate, und das Geld auf dem Konto ist das payment. Im Türkischen kann hakediş alle drei bedeuten. Klären Sie also vor dem Übersetzen, welche Stufe gemeint ist, und nutzen Sie den im Vertrag definierten Begriff."
+description: "Das türkische Wort hakediş umfasst 3 Stufen, die das Englische trennt: payment application, payment certificate und payment. Mit Musterschreiben."
+answer: "Nein. Die Akte, die der Nachunternehmer einreicht, ist eine payment application, das Dokument mit dem nach Prüfung zahlbaren Betrag ein payment certificate, und das Geld auf dem Konto ist das payment. Im Türkischen kann hakediş alle 3 bedeuten. Klären Sie also vor dem Übersetzen, welche Stufe gemeint ist, und nutzen Sie den im Vertrag definierten Begriff."
 date: 2026-12-22
 category: Kariyer
 tags: [hakediş, Baustellenenglisch, payment application, payment certificate, RFI, E-Mail, Glossar]
 ---
 
-Der Nachunternehmer hat die Akte geschickt, die Bauüberwachung den Betrag freigegeben und der Auftraggeber gezahlt. Ist das englische Wort für alle drei dasselbe?
+Der Nachunternehmer hat die Akte geschickt, die Bauüberwachung den Betrag freigegeben und der Auftraggeber gezahlt. Ist das englische Wort für alle 3 dasselbe?
 
-Auf Türkisch kann alles drei „hakediş“ heißen: Der hakediş wurde eingereicht, freigegeben, bezahlt. Im englischen Schriftverkehr hat jede Stufe einen eigenen Namen. Ein falsches Wort lässt einen Betrag freigegeben aussehen, der es nicht ist. Die Schreiben unten sind Beispiele.
+Auf Türkisch kann alles 3 „hakediş“ heißen: Der hakediş wurde eingereicht, freigegeben, bezahlt. Im englischen Schriftverkehr hat jede Stufe einen eigenen Namen. Ein falsches Wort lässt einen Betrag freigegeben aussehen, der es nicht ist. Die Schreiben unten sind Beispiele.
 
-## Drei Stufen, drei Wörter
+## 3 Stufen, 3 Wörter
 
 | Auf Türkisch | Was geschah | Auf Englisch | Geschrieben von |
 |---|---|---|---|
@@ -64,7 +64,7 @@ Nennen Sie die Nummer der Freigabe und die des Antrags zusammen. „On hold“ h
 
 ## Dasselbe bei Zeichnungen
 
-Eine Frage stellen, eine Antwort bekommen und eine geänderte Zeichnung erhalten sind ebenfalls drei verschiedene Ereignisse:
+Eine Frage stellen, eine Antwort bekommen und eine geänderte Zeichnung erhalten sind ebenfalls 3 verschiedene Ereignisse:
 
 | Auf Türkisch | Auf Englisch | Was ändert sich auf der Baustelle? |
 |---|---|---|
@@ -82,7 +82,7 @@ Bevor Sie „RFI closed“ schreiben, vergewissern Sie sich, dass die Antwort vo
 | Kusur giderildi | The defect was **rectified** | Der ausführende Trupp |
 | Düzeltme onaylandı | The repair was **verified and closed** | Prüfende Person |
 
-Ein Mangel mit dem Vermerk „rectified“ ist nicht erledigt, er wartet auf die Prüfung. Auch die [Vorlage für die Mängelliste](/de/templates/snag-list) trennt diese drei Zustände.
+Ein Mangel mit dem Vermerk „rectified“ ist nicht erledigt, er wartet auf die Prüfung. Auch die [Vorlage für die Mängelliste](/de/templates/snag-list) trennt diese 3 Zustände.
 
 ## Begriffe
 

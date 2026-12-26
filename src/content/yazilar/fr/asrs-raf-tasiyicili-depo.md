@@ -8,13 +8,13 @@ category: Maliyet
 tags: [AS/RS, entrepôt autoportant, charpente métallique, séisme, entrepôt]
 ---
 
-D’habitude, on construit le bâtiment puis on pose le rayonnage. Ici, l’ordre s’inverse : le rayonnage monte, puis on y fixe le toit et la façade. Une seule structure en remplace deux. Cet article montre ce qu’elle porte et comment on la compte en avant-projet.
+D’habitude, on construit le bâtiment puis on pose le rayonnage. Ici, l’ordre s’inverse : le rayonnage monte, puis on y fixe le toit et la façade. Une seule structure en remplace 2. Cet article montre ce qu’elle porte et comment on la compte en avant-projet.
 
 ## Que porte le rayonnage ?
 
 <div data-gorsel="asrs-kabuk-sistem"></div>
 
-Le montant descend le poids des palettes jusqu’au sol. Dans ce type, trois charges s’ajoutent sur le même montant :
+Le montant descend le poids des palettes jusqu’au sol. Dans ce type, 3 charges s’ajoutent sur le même montant :
 
 - **du toit :** fermes, couverture et neige,
 - **de la façade :** poids du bardage et vent,
@@ -36,24 +36,24 @@ Jusqu’à la fin du bardage, le rayonnage reste à l’air libre. Le vent n’a
 
 <div data-gorsel="asrs-deprem"></div>
 
-La machine prend des deux côtés de l’allée : N allées donnent donc 2N rangées. Les deux rangées de rive sont seules, chacune reliée à sa propre ligne côté mur. Les rangées du milieu forment des paires dos à dos, et chaque paire partage une ligne. On obtient 2 + (N − 1), soit **N + 1** lignes.
+La machine prend des 2 côtés de l’allée : N allées donnent donc 2N rangées. Les 2 rangées de rive sont seules, chacune reliée à sa propre ligne côté mur. Les rangées du milieu forment des paires dos à dos, et chaque paire partage une ligne. On obtient 2 + (N − 1), soit **N + 1** lignes.
 
-L’étude de structure fixe la fréquence des liaisons : à chaque poteau, ou tous les deux, trois ou cinq poteaux. Plus l’espacement est grand, moins il y a de liaisons et de main-d’œuvre.
+L’étude de structure fixe la fréquence des liaisons : à chaque poteau, ou tous les 2, 3 ou 5 poteaux. Plus l’espacement est grand, moins il y a de liaisons et de main-d’œuvre.
 
 ## Traverses et diagonales
 
-L’avant-projet pose deux questions : y a-t-il des traverses sismiques, y a-t-il des diagonales sismiques ?
+L’avant-projet pose 2 questions : y a-t-il des traverses sismiques, y a-t-il des diagonales sismiques ?
 
 - **S’il n’y a ni l’une ni l’autre,** seuls les montants sont reliés entre eux, et la main-d’œuvre reste faible.
-- **S’il y a les deux,** on divise la hauteur du bâtiment en tranches de 5 m. Chaque tranche compte **deux diagonales** et **une traverse**.
+- **S’il y a les deux,** on divise la hauteur du bâtiment en tranches de 5 m. Chaque tranche compte **2 diagonales** et **une traverse**.
 
-À 30 m, 30 ÷ 5 = 6 tranches : 12 diagonales et 6 traverses par module. Mettre ces pièces en place et les fixer est bien plus difficile que de poser les montants. Compter chaque pièce comme trois montants dans la main-d’œuvre donne un résultat plus réaliste.
+À 30 m, 30 ÷ 5 = 6 tranches : 12 diagonales et 6 traverses par module. Mettre ces pièces en place et les fixer est bien plus difficile que de poser les montants. Compter chaque pièce comme 3 montants dans la main-d’œuvre donne un résultat plus réaliste.
 
 ## Sous le pied
 
 <div data-gorsel="asrs-ankraj"></div>
 
-On compte **quatre ancrages** par pied. Le perçage, le scellement chimique, le contrôle du couple et le mortier sous la platine sont des travaux distincts, mais chaque quantité part du nombre de pieds. Un entrepôt de 2 448 pieds demande 9 792 ancrages.
+On compte **4 ancrages** par pied. Le perçage, le scellement chimique, le contrôle du couple et le mortier sous la platine sont des travaux distincts, mais chaque quantité part du nombre de pieds. Un entrepôt de 2 448 pieds demande 9 792 ancrages.
 
 ## Nos hypothèses
 
@@ -67,7 +67,7 @@ Ces valeurs servent en avant-projet, quand les données manquent. Dès que l’�
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Ramenez les deux budgets au même périmètre. Si vous oubliez la charpente du bâtiment séparé à côté du rayonnage intérieur, l’autoportant paraît plus cher qu’il ne l’est. La couverture et le bardage existent dans les deux cas.
+Ramenez les 2 budgets au même périmètre. Si vous oubliez la charpente du bâtiment séparé à côté du rayonnage intérieur, l’autoportant paraît plus cher qu’il ne l’est. La couverture et le bardage existent dans les 2 cas.
 
 ## Quand le choisir ?
 
@@ -75,7 +75,7 @@ Ramenez les deux budgets au même périmètre. Si vous oubliez la charpente du b
 - Quand la hauteur augmente : la charpente séparée coûte plus cher et l’avantage de cette solution grandit.
 - Si la disposition reste la même longtemps. Le rayonnage est le bâtiment : on ne peut pas le démonter pour changer de plan.
 
-Il ne convient pas à un bâtiment existant. Pour un entrepôt bas, chiffrez les deux solutions côte à côte.
+Il ne convient pas à un bâtiment existant. Pour un entrepôt bas, chiffrez les 2 solutions côte à côte.
 
 ## Questions fréquentes
 
@@ -86,4 +86,4 @@ Oui. Le rayonnage est la structure porteuse, il est donc traité comme un bâtim
 C’est une question de conception. Le calcul sismique du rayonnage suit l’EN 16681 et le règlement parasismique local ; le glissement des palettes sur les lisses est aussi vérifié. Les normes sont réunies dans le [guide des normes AS/RS](/fr/posts/asrs-standards-guide-fem-en-vdi).
 
 **Le nombre de lignes est-il vraiment égal aux allées plus une ?**
-Oui. Six allées donnent 12 rangées : 2 rangées de rive et 5 paires dos à dos. Deux lignes de rive et cinq lignes communes font 7.
+Oui. 6 allées donnent 12 rangées : 2 rangées de rive et 5 paires dos à dos. 2 lignes de rive et 5 lignes communes font 7.

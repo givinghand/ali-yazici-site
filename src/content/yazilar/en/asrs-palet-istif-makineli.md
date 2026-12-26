@@ -8,24 +8,24 @@ category: Maliyet
 tags: [AS/RS, stacker-crane, warehouse, pallet-racking, racking]
 ---
 
-How many pallets fit in the same building? The answer hides in the few centimetres between two pallets. Unless bay length, aisle width and level pitch are right, neither the capacity nor the cost will hold. This post covers the dimensions of a stacker crane pallet store and the assumptions I use in the [automated warehouse budget tool](/en/tools/asrs-turnkey).
+How many pallets fit in the same building? The answer hides in the few centimetres between 2 pallets. Unless bay length, aisle width and level pitch are right, neither the capacity nor the cost will hold. This post covers the dimensions of a stacker crane pallet store and the assumptions I use in the [automated warehouse budget tool](/en/tools/asrs-turnkey).
 
 ## How it works
 
 <div data-gorsel="asrs-palet-sistem"></div>
 
-The machine stands on a floor rail and is held by a guide at the top. While it travels along the aisle, the lifting carriage rises at the same time, so the longer of the two movements sets the time. In front of the bay the forks extend left or right: the machine picks and drops pallets on **both sides** of the aisle.
+The machine stands on a floor rail and is held by a guide at the top. While it travels along the aisle, the lifting carriage rises at the same time, so the longer of the 2 movements sets the time. In front of the bay the forks extend left or right: the machine picks and drops pallets on **both sides** of the aisle.
 
 In this type the racking stands free inside a building. A separate steel or concrete structure carries the roof and façade. If the racking also carries the building, the system becomes a [rack-supported warehouse](/en/posts/rack-supported-asrs-warehouse).
 
-## Four module dimensions
+## 4 module dimensions
 
 <div data-gorsel="asrs-palet-modul"></div>
 
 - **Aisle width:** the mast width, the pallet width and the clearance on both sides. It ranges from 1,500 to 1,800 mm for Euro pallets and from 1,700 to 2,000 mm for 1000 × 1200 mm pallets.
-- **Bay length:** the distance between two uprights, usually 2 to 3 m. It cannot be chosen without the pallet type: in the drawing, the same bay holds two standard pallets at the front and three Euro pallets at the back.
+- **Bay length:** the distance between 2 uprights, usually 2 to 3 m. It cannot be chosen without the pallet type: in the drawing, the same bay holds 2 standard pallets at the front and 3 Euro pallets at the back.
 - **Level pitch:** pallet and load height plus the beam and fork clearance. In pallet stores it ranges from 1 m to 2.5 m.
-- **Position depth:** the depth one pallet takes in the rack. In double-deep racking two pallets stand one behind the other on each side.
+- **Position depth:** the depth one pallet takes in the rack. In double-deep racking 2 pallets stand one behind the other on each side.
 
 ## Design assumptions
 
@@ -35,13 +35,13 @@ The number of levels, the bay length and the pallet type come from the project, 
 
 Building width is not a separate input but a result: rack depths, aisles, the gaps between back-to-back racks and the side allowance are added up. If you already have a plot or building width, it only serves as a check. If the calculated width is larger, change the number of aisles or the rack depth.
 
-If the pallet type is not settled, a single capacity figure is misleading. In that case two results stand side by side: so many standard pallets, so many Euro pallets.
+If the pallet type is not settled, a single capacity figure is misleading. In that case 2 results stand side by side: so many standard pallets, so many Euro pallets.
 
 ## Worked example
 
 <div data-gorsel="asrs-ornek-palet"></div>
 
-In the same building, changing only the pallet type changes the capacity. Before you ask for quotes, write down which pallet the capacity refers to. Two suppliers may show the same number while one counts Euro pallets and the other standard ones.
+In the same building, changing only the pallet type changes the capacity. Before you ask for quotes, write down which pallet the capacity refers to. 2 suppliers may show the same number while one counts Euro pallets and the other standard ones.
 
 ## Against the other types
 

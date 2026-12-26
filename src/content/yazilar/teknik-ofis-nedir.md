@@ -2,18 +2,18 @@
 title: "Teknik ofis bir imalatı nasıl takip eder?"
 seo: "Teknik ofis nedir, ne iş yapar?"
 description: "Teknik ofiste bir imalatın paftadan metraja, fiyat analizine ve hakedişe nasıl geçtiğini örnek görevlerle izleyin."
-answer: "Teknik ofis, inşaat projesinin miktar, fiyat ve program kayıtlarını tutan birimdir. Bir imalatı dört adımda izler: paftadan miktarı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. İş programı, sözleşme ve taşeron kontrolü, doküman yönetimi, fiyat farkı ve kesin hesap da görevleri arasındadır."
+answer: "Teknik ofis, inşaat projesinin miktar, fiyat ve program kayıtlarını tutan birimdir. Bir imalatı 4 adımda izler: paftadan miktarı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. İş programı, sözleşme ve taşeron kontrolü, doküman yönetimi, fiyat farkı ve kesin hesap da görevleri arasındadır."
 date: 2026-02-13
 updated: 2026-12-22
 category: Kariyer
 tags: [teknik-ofis, kariyer, hakediş, metraj, temel-bilgi]
 ---
 
-Bir katın duvarları için iş önce paftada başlar. Teknik ofis miktarı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. Bir satırın bu dört aşamada nasıl değiştiğine bakalım.
+Bir katın duvarları için iş önce paftada başlar. Teknik ofis miktarı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. Bir satırın bu 4 aşamada nasıl değiştiğine bakalım.
 
 Saha ve teknik ofis ekipleri aynı imalatı farklı kayıtlarla izler. Örnekte bir duvarın metrajını ve hakedişini birlikte izleyeceğiz.
 
-## Bir duvarın dört kaydı
+## Bir duvarın 4 kaydı
 
 | Aşama | Kayıt | Örnek |
 |---|---|---|
@@ -22,7 +22,7 @@ Saha ve teknik ofis ekipleri aynı imalatı farklı kayıtlarla izler. Örnekte 
 | 3. Saha | İmzalı ataşman | Ölçülen net 14,54 m² |
 | 4. Hakediş | Birikimli icmal | 14,54 × 1.000 = 14.540 TL |
 
-Paftadaki miktar bütçeyi, sahada ölçülen miktar ödemeyi belirler. Rakamlar örnektir; ölçü ayrıntısı [iki metraj arasındaki fark](/yazilar/metraj-cikarirken-dogruluk) yazısında.
+Paftadaki miktar bütçeyi, sahada ölçülen miktar ödemeyi belirler. Rakamlar örnektir; ölçü ayrıntısı [2 metraj arasındaki fark](/yazilar/metraj-cikarirken-dogruluk) yazısında.
 
 ## 8 temel görev
 
@@ -60,7 +60,7 @@ Sözleşmede olmayan işler için [yeni birim fiyat analizi](/yazilar/ek-is-ve-y
 
 ## İlk hafta teslim paketi
 
-Teknik ofiste yeni başlayan biri için en iyi alıştırma, küçük ama tamamlanmış bir paket teslim etmektir. Tek bir duvar poziyle beş günde kurulabilir:
+Teknik ofiste yeni başlayan biri için en iyi alıştırma, küçük ama tamamlanmış bir paket teslim etmektir. Tek bir duvar poziyle 5 günde kurulabilir:
 
 <div data-gorsel="paket"></div>
 
@@ -82,7 +82,7 @@ Genellikle **inşaat mühendisleri**, **mimarlar** ve **inşaat teknikerleri**. 
 | **ERP (SAP, Logo, Netsis vb.)** | Satın alma, taşeron ve maliyet kayıtları. |
 | **Mevzuat bilgisi** | Kamu işlerinde ihale ve hakediş mevzuatı, birim fiyat tarifleri. |
 
-Hangi program kullanılırsa kullanılsın her satırın kaynağını yazmak gerekir; kaymış bir virgül taşeronun ödemesini on kat değiştirebilir.
+Hangi program kullanılırsa kullanılsın her satırın kaynağını yazmak gerekir; kaymış bir virgül taşeronun ödemesini 10 kat değiştirebilir.
 
 ## Saha mı, teknik ofis mi?
 
@@ -98,7 +98,7 @@ Tipik bir yol şöyledir: **teknik ofis mühendisi → kıdemli teknik ofis müh
 Metraj çıkarır, hakediş hazırlar ve kontrol eder, maliyet ve iş programını takip eder, sözleşmelerin teknik tarafını yönetir.
 
 **Yeni mezun teknik ofiste işe başlayabilir mi?**
-Evet. Teknik ofis, yeni mezunlar için projenin bütününü görmenin en hızlı yollarından biridir. Excel ve proje okumaya hâkim olmak başvuruda en çok aranan iki beceridir.
+Evet. Teknik ofis, yeni mezunlar için projenin bütününü görmenin en hızlı yollarından biridir. Excel ve proje okumaya hâkim olmak başvuruda en çok aranan 2 beceridir.
 
 **Teknik ofis ile planlama aynı şey mi?**
 Küçük projelerde planlama teknik ofisin içindedir. Büyük projelerde planlama ayrı bir birim olabilir, ama teknik ofisle sürekli birlikte çalışır.

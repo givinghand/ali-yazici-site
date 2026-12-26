@@ -11,7 +11,7 @@ tags: [AS/RS, entrepôt automatisé, délai de retour, investissement, coût]
 
 Combien de temps faut-il aux économies pour couvrir le surcoût de l’automatisation par rapport à un entrepôt classique ? Si la solution classique coûte 13 millions d’euros et l’automatisée 21,5 millions, c’est l’écart de **8,5 millions d’euros** qui compte. Avec une économie nette de 1 632 000 € par an, il est récupéré en environ **5,2 ans**.
 
-Divisez le prix complet de l’entrepôt automatisé par la même économie et vous obtenez 13,2 ans. Les deux chiffres répondent à deux questions : l’un mesure l’écart payé pour l’automatisation, l’autre l’investissement total. Devant une offre ou une présentation, demandez lequel est utilisé.
+Divisez le prix complet de l’entrepôt automatisé par la même économie et vous obtenez 13,2 ans. Les 2 chiffres répondent à 2 questions : l’un mesure l’écart payé pour l’automatisation, l’autre l’investissement total. Devant une offre ou une présentation, demandez lequel est utilisé.
 
 Tous les montants sont des **valeurs d’exemple** choisies pour montrer la méthode ; ils n’appartiennent à aucun projet précis.
 
@@ -19,7 +19,7 @@ Tous les montants sont des **valeurs d’exemple** choisies pour montrer la mét
 
 **Délai de retour simple = surcoût d’investissement ÷ économie nette annuelle**
 
-- **Surcoût** = prix de l’entrepôt automatisé − prix de l’entrepôt de comparaison. Les deux offres doivent répondre à la même capacité et au même service, avec terrain, bâtiment et taxes traités de la même façon.
+- **Surcoût** = prix de l’entrepôt automatisé − prix de l’entrepôt de comparaison. Les 2 offres doivent répondre à la même capacité et au même service, avec terrain, bâtiment et taxes traités de la même façon.
 - **Économie nette annuelle** = économies annuelles − nouveaux coûts annuels apportés par l’automatisation.
 - Si l’écart est nul ou négatif, l’automatisation ne demande aucun surcoût ; on compare alors seulement les coûts d’exploitation.
 
@@ -27,7 +27,7 @@ Le résultat est une durée en années. Ne la confondez pas avec le retour sur i
 
 ## Données de l’exemple
 
-Deux solutions sont comparées pour un besoin de 55 000 palettes : un AS/RS autoportant et un entrepôt classique avec chariots.
+2 solutions sont comparées pour un besoin de 55 000 palettes : un AS/RS autoportant et un entrepôt classique avec chariots.
 
 | Investissement | Montant |
 |---|---:|
@@ -35,7 +35,7 @@ Deux solutions sont comparées pour un besoin de 55 000 palettes : un AS/RS a
 | Entrepôt classique de même capacité, rayonnages et chariots compris | 13 000 000 € |
 | **Surcoût** | **8 500 000 €** |
 
-Le chiffre de l’AS/RS est le scénario de référence de l’[outil de coût](/fr/tools/asrs-turnkey). Son contenu est dans [ce que coûtent deux allées de plus](/fr/posts/what-drives-asrs-warehouse-cost) ; remplacez le chiffre classique par votre propre devis.
+Le chiffre de l’AS/RS est le scénario de référence de l’[outil de coût](/fr/tools/asrs-turnkey). Son contenu est dans [ce que coûtent 2 allées de plus](/fr/posts/what-drives-asrs-warehouse-cost) ; remplacez le chiffre classique par votre propre devis.
 
 | Économie annuelle | Calcul | Montant |
 |---|---|---:|
@@ -56,7 +56,7 @@ L’économie nette annuelle est 2 016 000 − 384 000 = **1 632 000 �
 
 ## Valeur de l’argent dans le temps
 
-Le calcul simple traite un euro reçu en cinquième année comme un euro d’aujourd’hui. Avec un taux d’actualisation de 8 % par an, le même écart est récupéré en **7,0 ans**. Présentez les deux délais sur des lignes distinctes et nommées.
+Le calcul simple traite un euro reçu en cinquième année comme un euro d’aujourd’hui. Avec un taux d’actualisation de 8 % par an, le même écart est récupéré en **7,0 ans**. Présentez les 2 délais sur des lignes distinctes et nommées.
 
 ## Si la demande change
 
@@ -65,7 +65,7 @@ Le calcul simple traite un euro reçu en cinquième année comme un euro d’auj
 
 Le calcul des cycles et du nombre de machines est expliqué dans [Qu’est-ce qu’un AS/RS ?](/fr/posts/what-is-asrs-automated-warehouse).
 
-## Cinq scénarios
+## 5 scénarios
 
 | Scénario | Économie | Coût | Net | Retour |
 |---|---:|---:|---:|---:|
@@ -84,7 +84,7 @@ Dans cet exemple, c’est le **coût de la surface** qui change le plus le déla
 ## Ce que les chiffres laissent de côté
 
 - **Effets hors stockage :** l’énergie d’un entrepôt frigorifique ou la traçabilité en pharmacie ne s’ajoutent que si l’on peut les mesurer.
-- **Période de transition :** deux entrepôts tournent en parallèle pendant la mise en service ; quelques mois de double loyer s’ajoutent au surcoût.
+- **Période de transition :** 2 entrepôts tournent en parallèle pendant la mise en service ; quelques mois de double loyer s’ajoutent au surcoût.
 - **Risque d’arrêt :** si l’objectif de disponibilité est de 98 %, les 2 % restants demandent un plan manuel et un coût.
 - **Fiscalité et aides :** une aide à l’investissement peut raccourcir le délai. Laissez-la hors du cas de base tant qu’elle n’est pas confirmée.
 
@@ -100,7 +100,7 @@ Dans cet exemple, c’est le **coût de la surface** qui change le plus le déla
 ## Questions fréquentes
 
 **En combien d’années un AS/RS est-il rentabilisé ?**
-Il n’y a pas de réponse unique. Dans cet article, le délai va de 5 à 32 ans selon les données, et dans un scénario le surcoût n’est jamais amorti. Trois données décident : le coût de la surface, le nombre d’équipes et les mouvements de palettes.
+Il n’y a pas de réponse unique. Dans cet article, le délai va de 5 à 32 ans selon les données, et dans un scénario le surcoût n’est jamais amorti. 3 données décident : le coût de la surface, le nombre d’équipes et les mouvements de palettes.
 
 **Combien prévoir pour la maintenance ?**
 Demandez au fournisseur un devis de maintenance annuelle. Partir d’un pourcentage du coût de l’automatisation est une hypothèse, à signaler comme telle.

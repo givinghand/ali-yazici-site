@@ -1,18 +1,18 @@
 ---
 title: "Does “hakediş” translate into one English word?"
 seo: "Hakediş in English: Application, Certificate or Payment?"
-description: "The Turkish word hakediş covers three stages that English keeps apart: payment application, payment certificate and payment. With bilingual sample e-mails."
-answer: "No. The file the subcontractor submits is a payment application, the document showing the amount to be paid after review is a payment certificate, and the money reaching the account is the payment. Turkish can use hakediş for all three, so decide which stage you mean before translating, and use the term defined in the contract."
+description: "The Turkish word hakediş covers 3 stages that English keeps apart: payment application, payment certificate and payment. With bilingual sample e-mails."
+answer: "No. The file the subcontractor submits is a payment application, the document showing the amount to be paid after review is a payment certificate, and the money reaching the account is the payment. Turkish can use hakediş for all 3, so decide which stage you mean before translating, and use the term defined in the contract."
 date: 2026-12-22
 category: Kariyer
 tags: [hakediş, site-english, payment-application, payment-certificate, RFI, e-mail, glossary]
 ---
 
-The subcontractor sent the file, the supervision team approved the amount and the client paid. Is the English word the same for all three?
+The subcontractor sent the file, the supervision team approved the amount and the client paid. Is the English word the same for all 3?
 
-In Turkish all three can be called “hakediş”: the hakediş was submitted, the hakediş was approved, the hakediş was paid. English correspondence has a separate name for each stage. The wrong word can make an amount look approved when it is not. The messages below are illustrative.
+In Turkish all 3 can be called “hakediş”: the hakediş was submitted, the hakediş was approved, the hakediş was paid. English correspondence has a separate name for each stage. The wrong word can make an amount look approved when it is not. The messages below are illustrative.
 
-## Three stages, three words
+## 3 stages, 3 words
 
 | Said in Turkish | What happened | In English | Written by |
 |---|---|---|---|
@@ -64,7 +64,7 @@ Quote the certificate number and the application number together. “On hold” 
 
 ## The same split for drawings
 
-Asking a question, getting an answer and receiving a revised drawing are three separate events as well:
+Asking a question, getting an answer and receiving a revised drawing are 3 separate events as well:
 
 | In Turkish | In English | What changes on site? |
 |---|---|---|
@@ -82,7 +82,7 @@ Before you write “RFI closed”, make sure the answer has been applied on site
 | Kusur giderildi | The defect was **rectified** | The crew that did the work |
 | Düzeltme onaylandı | The repair was **verified and closed** | Inspector |
 
-A defect marked “rectified” is not closed; it is waiting for inspection. The [snag list template](/en/templates/snag-list) keeps these three states apart too.
+A defect marked “rectified” is not closed; it is waiting for inspection. The [snag list template](/en/templates/snag-list) keeps these 3 states apart too.
 
 ## Term index
 
@@ -98,7 +98,7 @@ For how a payment is prepared in Türkiye, see [What is a progress payment?](/en
 ## Frequently asked questions
 
 **Does “invoice” mean hakediş?**
-No, an invoice is *fatura*. In some contracts it goes with the application, in others it is issued after approval. Do not use one word for the two documents.
+No, an invoice is *fatura*. In some contracts it goes with the application, in others it is issued after approval. Do not use one word for the 2 documents.
 
 **Are “certified” and “approved” the same?**
 They are close in everyday speech. If the contract defines a certificate, use “certified amount” in formal letters; “approved” may refer to something else, such as a material approval.

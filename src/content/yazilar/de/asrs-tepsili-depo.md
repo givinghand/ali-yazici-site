@@ -14,7 +14,7 @@ Ein 2 m langes Profil, daneben ein kleiner Motor und eine offene Schachtel Schra
 
 <div data-gorsel="asrs-tepsi-sistem"></div>
 
-Das Tablar liegt im Regal auf seinen Rändern auf. Das Gerät zieht es auf sich und setzt es am Arbeitsplatz am Gassenanfang ab. Der Bediener nimmt das Teil, das Tablar geht zurück. Bei zwei Plätzen stellt das Gerät schon das nächste Tablar bereit, während am anderen gearbeitet wird.
+Das Tablar liegt im Regal auf seinen Rändern auf. Das Gerät zieht es auf sich und setzt es am Arbeitsplatz am Gassenanfang ab. Der Bediener nimmt das Teil, das Tablar geht zurück. Bei 2 Plätzen stellt das Gerät schon das nächste Tablar bereit, während am anderen gearbeitet wird.
 
 Die Software kann nicht nur speichern, auf welchem Tablar ein Teil liegt, sondern auch wo auf dem Tablar. Liegen mehrere Artikel auf einem Tablar, ist diese Angabe unverzichtbar.
 
@@ -23,7 +23,7 @@ Die Software kann nicht nur speichern, auf welchem Tablar ein Teil liegt, sonder
 <div data-gorsel="asrs-tepsi-modul"></div>
 
 - **Feldlänge:** Tablarlänge plus Platz für Stütze und Bewegung. Die Zeichnung zeigt Tablare von 2,4 m Länge und 80 cm Tiefe.
-- **Ebenenabstand:** richtet sich nach dem höchsten Teil auf dem Tablar. Alle Ebenen auf das höchste Teil auszulegen verschenkt Platz; besser teilt man die Ware in zwei oder drei Höhengruppen und richtet die Ebenen danach.
+- **Ebenenabstand:** richtet sich nach dem höchsten Teil auf dem Tablar. Alle Ebenen auf das höchste Teil auszulegen verschenkt Platz; besser teilt man die Ware in 2 oder 3 Höhengruppen und richtet die Ebenen danach.
 - **Gassenbreite:** Tablartiefe plus Platz für das Gerät.
 - **Tragkraft:** Tablar, Ware und mögliche ungleiche Beladung zusammen. Eine Last, die nicht mittig liegt, beansprucht das Gerät.
 
@@ -33,7 +33,7 @@ Das Tablarmaß hängt stark von Hersteller und Ware ab. Im Vorentwurf rechne ich
 
 <div data-gorsel="asrs-kabul-tepsi"></div>
 
-Das angenommene Feld gilt für ein kleines Tablar oder zwei Kästen nebeneinander. Bei einem großen Tablar wie in der Zeichnung tragen Sie Feldlänge, Stellplätze je Feld und Ebenen aus dem Projekt ein, sonst fällt die Kapazität zu hoch aus.
+Das angenommene Feld gilt für ein kleines Tablar oder 2 Kästen nebeneinander. Bei einem großen Tablar wie in der Zeichnung tragen Sie Feldlänge, Stellplätze je Feld und Ebenen aus dem Projekt ein, sonst fällt die Kapazität zu hoch aus.
 
 ## Rechenbeispiel
 
@@ -47,7 +47,7 @@ Vergleichen Sie statt der Stellplätze die **nutzbare Tablarfläche**. Ein groß
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Der [Mini-Load](/de/posts/mini-load-asrs) arbeitet mit einem einheitlichen Behälter schneller und erlaubt engere Ebenen. Das Tablar lässt mehr Freiheit bei der Größe der Ware. Lange und schwere Lasten brauchen ein [Palettenlager](/de/posts/pallet-stacker-crane-asrs) oder ein Kragarmregal. Auch mit dem Lagerlift ist es nicht zu verwechseln: Dort bedient ein Aufzug zwei Säulen mit Tablaren, im AS/RS fährt das Gerät durch eine lange Gasse.
+Der [Mini-Load](/de/posts/mini-load-asrs) arbeitet mit einem einheitlichen Behälter schneller und erlaubt engere Ebenen. Das Tablar lässt mehr Freiheit bei der Größe der Ware. Lange und schwere Lasten brauchen ein [Palettenlager](/de/posts/pallet-stacker-crane-asrs) oder ein Kragarmregal. Auch mit dem Lagerlift ist es nicht zu verwechseln: Dort bedient ein Aufzug 2 Säulen mit Tablaren, im AS/RS fährt das Gerät durch eine lange Gasse.
 
 ## Wann passt dieser Typ?
 

@@ -34,7 +34,7 @@ Cuando trabajé en Nueva Zelanda, casi todo lo que hacía con el título de site
 
 ## 8 tareas principales
 
-<nav class="dz" aria-label="Ocho tareas"><a href="#duty-1">1. Planificación</a><a href="#duty-2">2. Subcontratistas y cuadrillas</a><a href="#duty-3">3. Calidad</a><a href="#duty-4">4. Materiales y equipos</a><a href="#duty-5">5. Documentos</a><a href="#duty-6">6. Registros y partes</a><a href="#duty-7">7. Oficina técnica</a><a href="#duty-8">8. Cliente e inspección</a></nav>
+<nav class="dz" aria-label="8 tareas"><a href="#duty-1">1. Planificación</a><a href="#duty-2">2. Subcontratistas y cuadrillas</a><a href="#duty-3">3. Calidad</a><a href="#duty-4">4. Materiales y equipos</a><a href="#duty-5">5. Documentos</a><a href="#duty-6">6. Registros y partes</a><a href="#duty-7">7. Oficina técnica</a><a href="#duty-8">8. Cliente e inspección</a></nav>
 
 1. <span id="duty-1"></span>**Planificar y repartir.** Convierte el programa general en tareas de la semana y del día: qué cuadrilla, dónde y con qué materiales. Para la lógica del programa, vea [el camino crítico en el programa](/es/posts/construction-schedule-and-critical-path).
 2. <span id="duty-2"></span>**Coordinar subcontratistas y cuadrillas.** Que las cuadrillas de una misma zona no se esperen ni estropeen el trabajo de otras. Incluye hacer cumplir el subcontrato en obra; un modelo completo está en el [procedimiento de gestión de subcontratistas](/es/posts/construction-subcontractor-management-procedure).
@@ -49,7 +49,7 @@ Cuando trabajé en Nueva Zelanda, casi todo lo que hacía con el título de site
 
 ### Tarea en obra
 
-Los ocho puntos anteriores son la parte diaria del trabajo y vienen de la descripción del puesto en la empresa.
+Los 8 puntos anteriores son la parte diaria del trabajo y vienen de la descripción del puesto en la empresa.
 
 ### Obligación legal
 
@@ -77,7 +77,7 @@ Ejemplo de una obra de viviendas; las horas y el orden cambian:
 - **Durante el día:** inspecciones, resolver problemas con subcontratistas, dudas técnicas, visitas del cliente o de la dirección.
 - **Por la tarde:** planificar el día siguiente, seguir pedidos y entregas, intercambiar mediciones y registros con la oficina técnica.
 - **Al final del día:** escribir el parte y apuntar las tareas críticas de mañana.
-- **Cada semana:** reunión de coordinación, actualización del programa y un programa detallado a dos o tres semanas.
+- **Cada semana:** reunión de coordinación, actualización del programa y un programa detallado a 2 o 3 semanas.
 
 ### Plan de un día de hormigonado
 
@@ -88,12 +88,12 @@ Ejemplo de una obra de viviendas; las horas y el orden cambian:
 | 09:00 | Revisión del forjado planta 4 del bloque B | [Ficha previa al hormigonado](/sablonlar/beton-dokum-onay-formu.xlsx) |
 | 11:00 | Medición conjunta con la oficina técnica | Hoja de medición firmada |
 | 13:30 | Empieza el hormigonado, se toman probetas | Albaranes y números de probeta |
-| 15:30 | Materiales y cuadrillas confirmados para mañana | [Programa a tres semanas](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) actualizado |
+| 15:30 | Materiales y cuadrillas confirmados para mañana | [Programa a 3 semanas](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) actualizado |
 | 17:00 | Parte diario | [Parte diario](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx) firmado |
 
 ## Documentos que usa
 
-- El programa y una vista a una o dos semanas
+- El programa y una vista a 1 o 2 semanas
 - La lista de planos vigentes y el registro de documentos
 - Partes diarios y libro de obra
 - Fichas de inspección y permisos de hormigonado
@@ -112,11 +112,11 @@ Ejemplo de una obra de viviendas; las horas y el orden cambian:
 
 ## Trayectoria
 
-Un camino típico: **ingeniero de obra → jefe de bloque o especialidad → jefe de obra → director de proyecto.** Quien ha pasado unos años en la oficina técnica lee mejor el coste de las decisiones; por eso conviene trabajar en los dos lados.
+Un camino típico: **ingeniero de obra → jefe de bloque o especialidad → jefe de obra → director de proyecto.** Quien ha pasado unos años en la oficina técnica lee mejor el coste de las decisiones; por eso conviene trabajar en los 2 lados.
 
 ## Control diario de la obra
 
-- ¿Tienen las cuadrillas el programa detallado de esta semana y las dos siguientes?
+- ¿Tienen las cuadrillas el programa detallado de esta semana y las 2 siguientes?
 - ¿Se han pedido los materiales críticos según sus plazos de entrega?
 - ¿Los planos de la obra son de la revisión vigente?
 - ¿Se han revisado y aprobado los trabajos críticos de hoy?
@@ -139,4 +139,4 @@ Normalmente no; lo hace la oficina técnica. Pero aporta las mediciones y aproba
 **¿Puede serlo un recién titulado?**
 En proyectos pequeños sí, pero la mayoría de las empresas espera antes unos años como ingeniero de obra. Aprender en obra la secuencia y el trato con subcontratistas es la base del oficio.
 
-**[Descargar la plantilla del programa a tres semanas (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [Todas las plantillas](/es/templates)
+**[Descargar la plantilla del programa a 3 semanas (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [Todas las plantillas](/es/templates)

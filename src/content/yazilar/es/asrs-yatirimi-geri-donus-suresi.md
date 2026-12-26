@@ -11,7 +11,7 @@ tags: [AS/RS, almacén automático, recuperación, inversión, coste]
 
 ¿Cuánto tardan los ahorros en cubrir el sobrecoste de automatizar frente a un almacén convencional? Si la opción convencional cuesta 13 millones de euros y la automática 21,5, la cifra que importa es la diferencia de **8,5 millones de euros**. Con un ahorro neto anual de 1.632.000 € se recupera en unos **5,2 años**.
 
-Divida el precio completo del almacén automático entre el mismo ahorro y saldrán 13,2 años. Las dos cifras responden a dos preguntas: una mide la diferencia que se paga por automatizar y la otra la inversión total. Ante una oferta o una presentación, pregunte cuál se ha usado.
+Divida el precio completo del almacén automático entre el mismo ahorro y saldrán 13,2 años. Las 2 cifras responden a 2 preguntas: una mide la diferencia que se paga por automatizar y la otra la inversión total. Ante una oferta o una presentación, pregunte cuál se ha usado.
 
 Todos los importes son **valores de ejemplo** elegidos para mostrar el método; no pertenecen a un proyecto concreto.
 
@@ -19,7 +19,7 @@ Todos los importes son **valores de ejemplo** elegidos para mostrar el método; 
 
 **Plazo de recuperación simple = inversión extra ÷ ahorro neto anual**
 
-- **Inversión extra** = precio del almacén automático − precio del almacén alternativo. Las dos ofertas deben cumplir la misma capacidad y servicio, con suelo, edificio e impuestos tratados igual en ambos lados.
+- **Inversión extra** = precio del almacén automático − precio del almacén alternativo. Las 2 ofertas deben cumplir la misma capacidad y servicio, con suelo, edificio e impuestos tratados igual en ambos lados.
 - **Ahorro neto anual** = ahorros anuales − nuevos costes anuales que trae la automatización.
 - Si la diferencia es cero o negativa, automatizar no exige inversión extra; entonces solo se comparan los costes de explotación.
 
@@ -27,7 +27,7 @@ El resultado es un plazo en años. No lo confunda con el retorno de la inversió
 
 ## Datos del ejemplo
 
-Se comparan dos opciones para una necesidad de 55.000 palés: un AS/RS autoportante y un almacén convencional con carretillas.
+Se comparan 2 opciones para una necesidad de 55.000 palés: un AS/RS autoportante y un almacén convencional con carretillas.
 
 | Inversión | Importe |
 |---|---:|
@@ -35,7 +35,7 @@ Se comparan dos opciones para una necesidad de 55.000 palés: un AS/RS autoporta
 | Almacén convencional de igual capacidad, estanterías y carretillas incluidas | 13.000.000 € |
 | **Inversión extra** | **8.500.000 €** |
 
-La cifra del AS/RS es el escenario de referencia de la [herramienta de coste](/es/tools/asrs-turnkey). Lo que contiene está en [cuánto cuestan dos pasillos más](/es/posts/what-drives-asrs-warehouse-cost); cambie la cifra convencional por su propia oferta.
+La cifra del AS/RS es el escenario de referencia de la [herramienta de coste](/es/tools/asrs-turnkey). Lo que contiene está en [cuánto cuestan 2 pasillos más](/es/posts/what-drives-asrs-warehouse-cost); cambie la cifra convencional por su propia oferta.
 
 | Ahorro anual | Cálculo | Importe |
 |---|---|---:|
@@ -56,7 +56,7 @@ El ahorro neto anual es 2.016.000 − 384.000 = **1.632.000 €**. La recuperaci
 
 ## Valor del dinero en el tiempo
 
-El cálculo simple trata un euro del quinto año como un euro de hoy. Con una tasa de descuento del 8 % anual, la misma diferencia se recupera en **7,0 años**. Presente los dos plazos en líneas separadas y con su nombre.
+El cálculo simple trata un euro del quinto año como un euro de hoy. Con una tasa de descuento del 8 % anual, la misma diferencia se recupera en **7,0 años**. Presente los 2 plazos en líneas separadas y con su nombre.
 
 ## Si cambia la demanda
 
@@ -65,14 +65,14 @@ El cálculo simple trata un euro del quinto año como un euro de hoy. Con una ta
 
 Cómo se calculan los ciclos y el número de máquinas está en [¿Qué es un AS/RS?](/es/posts/what-is-asrs-automated-warehouse).
 
-## Cinco escenarios
+## 5 escenarios
 
 | Escenario | Ahorro | Coste | Neto | Recuperación |
 |---|---:|---:|---:|---:|
 | Caso base | 2.016.000 € | 384.000 € | 1.632.000 € | **5,2 años** |
 | Mitad de movimientos | 1.548.000 € | 384.000 € | 1.164.000 € | **7,3 años** |
 | Suelo barato (10 €/m²) | 1.116.000 € | 384.000 € | 732.000 € | **11,6 años** |
-| Las dos cosas | 648.000 € | 384.000 € | 264.000 € | **32,2 años** |
+| Las 2 cosas | 648.000 € | 384.000 € | 264.000 € | **32,2 años** |
 | Un turno, suelo barato, pocos errores | 300.000 € | 384.000 € | −84.000 € | **No se recupera** |
 
 <div data-gorsel="senaryo"></div>
@@ -84,7 +84,7 @@ En este ejemplo lo que más cambia el plazo es el **coste de la superficie**. El
 ## Lo que queda fuera de las cifras
 
 - **Efectos fuera del almacenaje:** la energía en cámaras frigoríficas o la trazabilidad en farmacia solo se incluyen si se pueden medir.
-- **Periodo de transición:** durante la puesta en marcha funcionan dos almacenes a la vez; unos meses de doble alquiler se suman a la inversión extra.
+- **Periodo de transición:** durante la puesta en marcha funcionan 2 almacenes a la vez; unos meses de doble alquiler se suman a la inversión extra.
 - **Riesgo de parada:** si el objetivo de disponibilidad es del 98 %, el 2 % restante necesita un plan manual y un coste.
 - **Impuestos e incentivos:** un incentivo a la inversión puede acortar el plazo. Déjelo fuera del caso base hasta que esté confirmado.
 
@@ -100,7 +100,7 @@ En este ejemplo lo que más cambia el plazo es el **coste de la superficie**. El
 ## Preguntas frecuentes
 
 **¿En cuántos años se paga un AS/RS?**
-No hay una respuesta única. En este artículo el plazo va de 5 a 32 años según los datos, y en un escenario la inversión extra no se recupera nunca. Los tres datos que deciden son el coste del suelo, el número de turnos y los movimientos de palés.
+No hay una respuesta única. En este artículo el plazo va de 5 a 32 años según los datos, y en un escenario la inversión extra no se recupera nunca. Los 3 datos que deciden son el coste del suelo, el número de turnos y los movimientos de palés.
 
 **¿Cuánto hay que prever para mantenimiento?**
 Pida al proveedor una oferta de mantenimiento anual. Partir de un porcentaje del coste de la automatización es un supuesto y debe indicarse como tal.

@@ -14,7 +14,7 @@ A 2 m profile on a shelf, a small motor next to it and an open box of screws bes
 
 <div data-gorsel="asrs-tepsi-sistem"></div>
 
-The tray rests on its edges in the rack. The machine pulls the tray onto itself and leaves it at the station at the end of the aisle. The operator takes the part and the tray goes back. With two stations, the machine prepares the next tray while the operator works at the other.
+The tray rests on its edges in the rack. The machine pulls the tray onto itself and leaves it at the station at the end of the aisle. The operator takes the part and the tray goes back. With 2 stations, the machine prepares the next tray while the operator works at the other.
 
 The software can record not only which tray a part is on but where on the tray it lies. When one tray holds several products, that record is essential.
 
@@ -23,7 +23,7 @@ The software can record not only which tray a part is on but where on the tray i
 <div data-gorsel="asrs-tepsi-modul"></div>
 
 - **Bay length** is the tray length plus the upright and working clearance. The drawing shows trays 2.4 m long and 80 cm deep.
-- **Level pitch** follows the tallest product on the tray. Setting every level for the tallest product wastes space; it is better to sort products into two or three height groups and set the levels to match.
+- **Level pitch** follows the tallest product on the tray. Setting every level for the tallest product wastes space; it is better to sort products into 2 or 3 height groups and set the levels to match.
 - **Aisle width** is the tray depth plus the machine clearance.
 - **Load capacity** covers the tray, the products and any uneven stacking. A load that is not centred on the tray strains the machine.
 
@@ -33,7 +33,7 @@ Tray size varies a lot by manufacturer and product. In the preliminary estimate 
 
 <div data-gorsel="asrs-kabul-tepsi"></div>
 
-The assumed bay is for a small tray or two boxes side by side. For a large tray like the one in the drawing, enter the bay length, positions per bay and number of levels from the project; otherwise the capacity comes out too high.
+The assumed bay is for a small tray or 2 boxes side by side. For a large tray like the one in the drawing, enter the bay length, positions per bay and number of levels from the project; otherwise the capacity comes out too high.
 
 ## Worked example
 
@@ -47,7 +47,7 @@ Compare the **usable tray area** rather than the number of positions. A large tr
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-A [mini-load](/en/posts/mini-load-asrs) works faster with one type of tote and allows closer levels. A tray gives freedom in product size. Long and heavy loads need a [pallet store](/en/posts/pallet-stacker-crane-asrs) or cantilever racking. Do not confuse it with a vertical lift module either: there a single lift serves two columns of trays, while in an AS/RS the machine travels along a long aisle.
+A [mini-load](/en/posts/mini-load-asrs) works faster with one type of tote and allows closer levels. A tray gives freedom in product size. Long and heavy loads need a [pallet store](/en/posts/pallet-stacker-crane-asrs) or cantilever racking. Do not confuse it with a vertical lift module either: there a single lift serves 2 columns of trays, while in an AS/RS the machine travels along a long aisle.
 
 ## When to choose it
 

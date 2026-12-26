@@ -2,14 +2,14 @@
 title: "Cómo influye la holgura en un ciclo de planta de 15 días"
 seo: "El camino crítico en el programa"
 description: "Calcule la holgura de un programa de planta de 15 días y compare cómo un retraso en encofrado o instalaciones mueve la fecha final."
-answer: "Un retraso menor que la holgura de una actividad no mueve la fecha final si lo demás sigue igual. En el ejemplo, preparar los pasatubos tiene cuatro días de holgura, así que dos días de retraso dejan el final en el día 15. El encofrado está en el camino crítico y el mismo retraso lleva el final al día 17. El camino crítico es la cadena de actividades con holgura total cero."
+answer: "Un retraso menor que la holgura de una actividad no mueve la fecha final si lo demás sigue igual. En el ejemplo, preparar los pasatubos tiene 4 días de holgura, así que 2 días de retraso dejan el final en el día 15. El encofrado está en el camino crítico y el mismo retraso lleva el final al día 17. El camino crítico es la cadena de actividades con holgura total cero."
 date: 2026-05-15
 updated: 2026-12-22
 category: Planlama
 tags: [programa de obra, camino crítico, CPM, Primavera, planificación]
 ---
 
-En el ejemplo la planta dura 15 días y los pasatubos de instalaciones tienen cuatro días de holgura. Si lo demás sigue igual, dos días de retraso ahí no cambian la fecha final. Aplique el mismo retraso a una actividad crítica: si el encofrado llega dos días tarde, la planta termina el día 17.
+En el ejemplo la planta dura 15 días y los pasatubos de instalaciones tienen 4 días de holgura. Si lo demás sigue igual, 2 días de retraso ahí no cambian la fecha final. Aplique el mismo retraso a una actividad crítica: si el encofrado llega 2 días tarde, la planta termina el día 17.
 
 El programa muestra qué actividades se pueden retrasar sin mover el final, siempre que [la lógica y los calendarios estén al día](https://www.gao.gov/assets/d1689G.pdf).
 
@@ -29,9 +29,9 @@ Duración = cantidad ÷ (número de cuadrillas × rendimiento de la cuadrilla). 
 
 El camino crítico es la cadena de actividades de principio a fin **con holgura total cero**. Sin fechas impuestas ni calendarios distintos, cada día de retraso en esa cadena empuja el final un día. En la práctica hay que vigilar también las actividades «casi críticas», con pocos días de holgura; un pequeño contratiempo las vuelve críticas.
 
-### Ejemplo con seis actividades
+### Ejemplo con 6 actividades
 
-Divida la estructura de una planta en seis actividades. Las duraciones son días laborables y la primera empieza al final del día 0. IT y FT son inicio y fin más tempranos; IA y FA, inicio y fin más tardíos.
+Divida la estructura de una planta en 6 actividades. Las duraciones son días laborables y la primera empieza al final del día 0. IT y FT son inicio y fin más tempranos; IA y FA, inicio y fin más tardíos.
 
 | Actividad | Predecesora | Duración | IT | FT | IA | FA | Holgura |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -44,17 +44,17 @@ Divida la estructura de una planta en seis actividades. Las duraciones son días
 
 <div data-gorsel="ag"></div>
 
-**Cálculo hacia delante:** IT es el mayor FT de las predecesoras; FT = IT + duración. E espera a C (10) y a D (6), así que empieza el día 10. **Cálculo hacia atrás:** FA es el menor IA de las sucesoras; IA = FA − duración. **Holgura total** = inicio más tardío (IA) − inicio más temprano (IT); es el tiempo que se puede usar sin cambiar el final. **Holgura libre** es el retraso que no afecta al inicio más temprano de la actividad siguiente: en D son 10 − 6 = 4 días. El [ejemplo de la espera de grúa](/es/posts/crane-waiting-time-and-crew) muestra tres resultados de una parada de dos horas según la holgura.
+**Cálculo hacia delante:** IT es el mayor FT de las predecesoras; FT = IT + duración. E espera a C (10) y a D (6), así que empieza el día 10. **Cálculo hacia atrás:** FA es el menor IA de las sucesoras; IA = FA − duración. **Holgura total** = inicio más tardío (IA) − inicio más temprano (IT); es el tiempo que se puede usar sin cambiar el final. **Holgura libre** es el retraso que no afecta al inicio más temprano de la actividad siguiente: en D son 10 − 6 = 4 días. El [ejemplo de la espera de grúa](/es/posts/crane-waiting-time-and-crew) muestra 3 resultados de una parada de 2 horas según la holgura.
 
-El camino crítico es **A–B–C–E–F** y la planta dura 15 días. Si los pasatubos se retrasan cuatro días, la planta no se retrasa; al quinto día el camino crítico pasa por D. Dos días de retraso en el encofrado llevan el final al día 17.
+El camino crítico es **A–B–C–E–F** y la planta dura 15 días. Si los pasatubos se retrasan 4 días, la planta no se retrasa; al quinto día el camino crítico pasa por D. 2 días de retraso en el encofrado llevan el final al día 17.
 
-Pase las actividades de A–B–C–E–F con su personal a la **[plantilla del programa a tres semanas](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, anote lo ocurrido por horas en el [parte diario](/es/posts/daily-site-report-guide) y lea su valor a fin de mes con el [valor ganado](/es/posts/earned-value-analysis-evm).
+Pase las actividades de A–B–C–E–F con su personal a la **[plantilla del programa a 3 semanas](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, anote lo ocurrido por horas en el [parte diario](/es/posts/daily-site-report-guide) y lea su valor a fin de mes con el [valor ganado](/es/posts/earned-value-analysis-evm).
 
 ## 5. Nivelación de recursos
 
-Un programa correcto en sus dependencias no se puede ejecutar si pide tres cuadrillas de encofrado la misma semana. Al cargar recursos limitados, como cuadrillas y grúas, aparece la duración realista. En edificios altos, la grúa torre suele ser la verdadera limitación.
+Un programa correcto en sus dependencias no se puede ejecutar si pide 3 cuadrillas de encofrado la misma semana. Al cargar recursos limitados, como cuadrillas y grúas, aparece la duración realista. En edificios altos, la grúa torre suele ser la verdadera limitación.
 
-Dos ejemplos con las mismas seis actividades. En el primero la cuadrilla de instalaciones está en otra planta hasta el día 5; en el segundo la de encofrado llega dos días tarde:
+2 ejemplos con las mismas 6 actividades. En el primero la cuadrilla de instalaciones está en otra planta hasta el día 5; en el segundo la de encofrado llega 2 días tarde:
 
 | Nivelación | Antes | Después | Final de la planta |
 |---|---|---|---|
@@ -89,7 +89,7 @@ El cálculo hacia delante da el inicio y el fin más tempranos de cada actividad
 Si el contrato no dice nada, se discute. En la práctica muchos contratos consideran que la holgura es del proyecto, así que la aprovecha quien la usa primero. Aclare esta cláusula antes de firmar.
 
 **¿Cada cuánto se actualiza el programa?**
-Normalmente cada mes, junto con la certificación; cada dos semanas en trabajos rápidos. En cada actualización se anotan fechas reales, se reestiman las duraciones que quedan y se compara con la línea base.
+Normalmente cada mes, junto con la certificación; cada 2 semanas en trabajos rápidos. En cada actualización se anotan fechas reales, se reestiman las duraciones que quedan y se compara con la línea base.
 
 **¿Primavera o MS Project?**
 Primavera P6 es habitual en proyectos grandes con muchas partes y MS Project en los medianos. En los dos, el resultado depende del desglose, las dependencias y las actualizaciones que usted introduce.

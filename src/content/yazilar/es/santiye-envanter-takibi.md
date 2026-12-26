@@ -2,7 +2,7 @@
 title: "¿Cómo se organiza el control de inventario en obra?"
 seo: "Control de inventario en obra: acero y AS/RS"
 description: "Siga en una lista de códigos la cantidad por hacer, la recibida y la entregada al subcontratista, con controles, cláusulas y fechas de entrega."
-answer: "De cada código se siguen tres cantidades: el total por hacer, lo recibido en obra y lo entregado a la cuadrilla de montaje de acero. Las diferencias muestran si el material está en fábrica, en el almacén o con el subcontratista. El responsable de inventario del subcontratista informa cada día al contratista principal y un recuento conjunto semanal comprueba el registro. La siguiente entrega se calcula según los días que durará el material de obra."
+answer: "De cada código se siguen 3 cantidades: el total por hacer, lo recibido en obra y lo entregado a la cuadrilla de montaje de acero. Las diferencias muestran si el material está en fábrica, en el almacén o con el subcontratista. El responsable de inventario del subcontratista informa cada día al contratista principal y un recuento conjunto semanal comprueba el registro. La siguiente entrega se calcula según los días que durará el material de obra."
 date: 2026-12-24
 category: Saha notları
 tags: [inventario, control de materiales, entregas, subcontratista, montaje de acero, almacén automático]
@@ -10,11 +10,11 @@ tags: [inventario, control de materiales, entregas, subcontratista, montaje de a
 
 Hay 11.400 largueros en obra y la cuadrilla está parada igualmente. No espera un larguero, sino un arriostramiento sísmico.
 
-El acero lleva muchos productos: quince tipos de tornillo, tuercas, largueros, puntales, columnas sísmicas, arriostramientos, perfiles sigma. El tonelaje total no dice cuál se acaba primero. El sistema que sigue controla cada producto por código, de la fábrica al punto de montaje. Los códigos y cantidades del ejemplo son ilustrativos.
+El acero lleva muchos productos: 15 tipos de tornillo, tuercas, largueros, puntales, columnas sísmicas, arriostramientos, perfiles sigma. El tonelaje total no dice cuál se acaba primero. El sistema que sigue controla cada producto por código, de la fábrica al punto de montaje. Los códigos y cantidades del ejemplo son ilustrativos.
 
-## Tres cantidades
+## 3 cantidades
 
-Lleve tres cantidades de cada código:
+Lleve 3 cantidades de cada código:
 
 1. **Total por hacer:** ¿cuántas piezas pide el diseño aprobado?
 2. **Recibido en obra:** ¿cuántas han llegado, se han contado y aceptado en buen estado?
@@ -22,7 +22,7 @@ Lleve tres cantidades de cada código:
 
 La cuarta cifra sale del informe de avance: **la cantidad montada.** Las diferencias dicen dónde está el material.
 
-![Cuatro cantidades, los tres controles entre ellas y dónde está el material](/yazilar/saha/envanter-akisi-es.svg)
+![4 cantidades, los 3 controles entre ellas y dónde está el material](/yazilar/saha/envanter-akisi-es.svg)
 
 | Diferencia | ¿Qué muestra? | ¿A quién preguntar? |
 |---|---|---|
@@ -60,7 +60,7 @@ Estas cifras salen del registro. Solo un recuento dice si de verdad hay 2.700 la
 
 ## Lista de códigos
 
-El control empieza cuando todos miran el mismo código. Si fabricante, almacén y subcontratista llaman distinto a un producto, las tres listas nunca coincidirán.
+El control empieza cuando todos miran el mismo código. Si fabricante, almacén y subcontratista llaman distinto a un producto, las 3 listas nunca coincidirán.
 
 - **Un código para cada producto distinto.** Una pieza con otra longitud, espesor, taladro o recubrimiento es otro producto. Los tornillos M16×40 y M16×50 no comparten fila.
 - **Escriba la cantidad por módulo.** De ahí sale el total: número de módulos × cantidad por módulo, más repuesto en la tornillería.
@@ -76,7 +76,7 @@ El control empieza cuando todos miran el mismo código. Si fabricante, almacén 
 
 En uniones estructurales, tornillo, tuerca y arandela trabajan juntos. No mezcle piezas de sistemas distintos y guarde la etiqueta de la caja hasta usar la última pieza.
 
-## Tres puntos de control
+## 3 puntos de control
 
 Una cantidad pasa de una etapa a otra solo con un documento. Sin documento, la cifra no cambia.
 
@@ -84,7 +84,7 @@ Una cantidad pasa de una etapa a otra solo con un documento. Sin documento, la c
 |---|---|---|---|
 | Fábrica a obra | Lista de bultos, albarán | Cajas contadas al descargar, piezas el mismo día | Almacenero y responsable de inventario del subcontratista |
 | Almacén a subcontratista | Pedido por módulo, vale de salida | ¿Se pide más de lo que necesitan los próximos módulos? | Almacenero y receptor |
-| Subcontratista a estructura | Avance diario, recuento semanal | ¿Coincide entregado − montado con el recuento? | Los dos responsables |
+| Subcontratista a estructura | Avance diario, recuento semanal | ¿Coincide entregado − montado con el recuento? | Los 2 responsables |
 
 La cantidad del albarán y la aceptada van en columnas distintas. Las piezas dañadas o mal codificadas no suman a lo recibido; quedan en su lista hasta cerrarse. Los detalles están en [piezas que faltan y módulos de estantería](/es/posts/missing-parts-and-rack-modules).
 
@@ -95,11 +95,11 @@ Si aparece alguno de estos casos, corrija el registro el mismo día:
 | Recibido supera el total | Entrega de más o revisión antigua | Comparar con la última revisión, parar entregas |
 | Entregado supera lo recibido | Entrada sin registrar o código equivocado | Revisar albaranes código a código |
 | Montado supera lo entregado | Material sin vale o avance inflado | Contar los módulos en obra |
-| El subcontratista tiene más de dos semanas de trabajo | Pedidos excesivos | Parar salidas, devolver el excedente al almacén |
+| El subcontratista tiene más de 2 semanas de trabajo | Pedidos excesivos | Parar salidas, devolver el excedente al almacén |
 
 ## Seguir la fabricación
 
-Con «la fabricación va al 70 %» no se planifica una entrega. Pida al fabricante cada semana cuatro cifras por código:
+Con «la fabricación va al 70 %» no se planifica una entrega. Pida al fabricante cada semana 4 cifras por código:
 
 1. Cortado y taladrado
 2. Soldado
@@ -121,7 +121,7 @@ El subcontrato debe exigir un responsable de inventario. Si lo lleva el encargad
 - Pide al encargado el material usado en cada módulo y lo anota.
 - Envía antes del fin de turno el informe diario de inventario: recibido, entregado, usado, dañado, faltante.
 
-**Cada semana:** participa en el recuento conjunto y prepara el pedido de las dos semanas siguientes.
+**Cada semana:** participa en el recuento conjunto y prepara el pedido de las 2 semanas siguientes.
 
 Esta persona trabaja para el subcontratista y no puede ser el único control. El contratista principal lleva él mismo el registro del almacén y los dos se comparan cada semana. Sueldo, permisos e instrucciones quedan en manos del subcontratista. El contratista principal pide informes y no dirige al empleado; escriba ese límite en el contrato con su equipo legal.
 
@@ -143,7 +143,7 @@ En el derecho turco la devolución tiene también base legal: si el cliente apor
 
 ## Hoja de Excel
 
-Para empezar basta un archivo de Excel con seis hojas. Cada movimiento es una fila y las filas antiguas nunca se borran.
+Para empezar basta un archivo de Excel con 6 hojas. Cada movimiento es una fila y las filas antiguas nunca se borran.
 
 | Hoja | Columnas | ¿Quién la rellena? |
 |---|---|---|
@@ -151,7 +151,7 @@ Para empezar basta un archivo de Excel con seis hojas. Cada movimiento es una fi
 | Fabricación | Semana, código, cortado, soldado, recubierto, listo para salir | Fabricante |
 | Entradas | Fecha, n.º de albarán, código, cantidad del albarán, contado, dañado, código erróneo, aceptado | Almacenero |
 | Salidas | Fecha, n.º de vale, código, módulo, entregado, devuelto, recibido por | Almacenero |
-| Recuentos | Fecha, código, lugar, contado, en registro, diferencia, causa | Las dos partes |
+| Recuentos | Fecha, código, lugar, contado, en registro, diferencia, causa | Las 2 partes |
 | Resumen | Todas las cantidades y diferencias por código | Fórmulas, nunca a mano |
 
 Las fórmulas del resumen son sencillas. Con el código en la columna A:
@@ -166,7 +166,7 @@ El total va en la columna B y lo montado en la E. E es el número de módulos de
 
 ## Recuento semanal
 
-No hace falta contar todo cada semana. Cuente cada semana los productos que pueden parar el montaje y el resto una vez al mes. Dos ejemplos:
+No hace falta contar todo cada semana. Cuente cada semana los productos que pueden parar el montaje y el resto una vez al mes. 2 ejemplos:
 
 | Material con el subcontratista | Larguero KR-27 | Tornillo CV-16 |
 |---|---:|---:|
@@ -213,11 +213,11 @@ La cuadrilla monta el acero de 4 módulos al día. Divida los módulos cubiertos
 
 Los arriostramientos durarán 9 días y los nuevos tardan 10. Aunque se pidan hoy, la cuadrilla espera un día. Un día de trabajo necesita 20 arriostramientos; adelantar un lote pequeño de ese tamaño suele costar menos que tener grúa y cuadrilla esperando. El coste de la espera se calcula como en [espera de grúa y cuadrilla](/es/posts/crane-waiting-time-and-crew).
 
-Tome como ritmo diario la media real de las dos últimas semanas. Si sube, se adelantan todas las fechas.
+Tome como ritmo diario la media real de las 2 últimas semanas. Si sube, se adelantan todas las fechas.
 
 ## Estructura metálica
 
-Las mismas tres cantidades valen para fábricas, naves y puentes, pero cambia la unidad de control. Los productos de estantería son iguales entre sí; en estructura metálica la mayoría de las piezas son únicas y se siguen por su marca de montaje.
+Las mismas 3 cantidades valen para fábricas, naves y puentes, pero cambia la unidad de control. Los productos de estantería son iguales entre sí; en estructura metálica la mayoría de las piezas son únicas y se siguen por su marca de montaje.
 
 | Tema | Estantería AS/RS | Estructura metálica general |
 |---|---|---|
@@ -237,7 +237,7 @@ Suponga que han llegado 260 de las 420 piezas de una estructura:
 | Eje 7–9 | 126 | 15 | 0 | Piezas que llegaron antes |
 | **Total** | **420** | **260** | **156** | **62 % recibido** |
 
-El 62 % de las piezas está en obra, pero solo el eje 1–3 tiene todo su material. Las 15 piezas del eje 7–9 ocupan sitio mientras el eje 3–5 espera siete. Lo primero que hay que pedir a la fábrica es la fecha de salida de esas siete piezas, marca por marca.
+El 62 % de las piezas está en obra, pero solo el eje 1–3 tiene todo su material. Las 15 piezas del eje 7–9 ocupan sitio mientras el eje 3–5 espera 7. Lo primero que hay que pedir a la fábrica es la fecha de salida de esas 7 piezas, marca por marca.
 
 ## Lista de arranque
 
@@ -251,13 +251,13 @@ Antes de que llegue el primer camión:
 - Merma, precios unitarios y devolución están en el anexo.
 - La lista de bultos indica módulo o zona.
 - El acopio está dividido en zonas, con un almacén cubierto y cerrado para tornillos.
-- El vale de salida va numerado y con dos firmas.
+- El vale de salida va numerado y con 2 firmas.
 - El día del recuento y los asistentes están fijados.
 - El fabricante ha confirmado por escrito el plazo de cada producto.
 
 <div data-gorsel="kontrol-kapa"></div>
 
-Si anota las fechas de entrega en el [programa a tres semanas](/es/templates/three-week-look-ahead), ningún trabajo sin material entra en el programa.
+Si anota las fechas de entrega en el [programa a 3 semanas](/es/templates/three-week-look-ahead), ningún trabajo sin material entra en el programa.
 
 ## Preguntas frecuentes
 
@@ -267,8 +267,8 @@ El subcontratista, que lo incluye en su oferta. Si se pide después, acaba en un
 **¿Hacen falta códigos de barras o QR?**
 No. Escanear ahorra tiempo cuando la lista de códigos y los vales funcionan. Sin ese orden solo se introducen antes datos erróneos.
 
-**¿Debe una obra pequeña separar las tres cantidades?**
-Sí, con menos códigos. Con veinte códigos suele bastar actualizar el mismo archivo una vez por semana.
+**¿Debe una obra pequeña separar las 3 cantidades?**
+Sí, con menos códigos. Con 20 códigos suele bastar actualizar el mismo archivo una vez por semana.
 
 **¿Debe tener el subcontratista su propio almacén?**
 Mejor que sí. Si el material entregado sigue en los acopios del contratista principal, el recuento no dice quién lo tiene.

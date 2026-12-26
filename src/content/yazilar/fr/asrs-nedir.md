@@ -9,7 +9,7 @@ category: Maliyet
 tags: [AS/RS, entrepôt automatisé, transstockeur, entrepôt, bases]
 ---
 
-La palette est identifiée à la réception. Le logiciel choisit une adresse. Un convoyeur l’amène au point de transfert et le transstockeur la pose à son emplacement. Cet article suit ces quatre étapes dans un système sur rail.
+La palette est identifiée à la réception. Le logiciel choisit une adresse. Un convoyeur l’amène au point de transfert et le transstockeur la pose à son emplacement. Cet article suit ces 4 étapes dans un système sur rail.
 
 L’ensemble s’appelle **système automatisé de stockage et de déstockage (AS/RS)**, souvent cherché comme ASRS. Il range les charges à des emplacements attribués et les ressort à la demande.
 
@@ -17,7 +17,7 @@ L’ensemble s’appelle **système automatisé de stockage et de déstockage (A
 
 Un entrepôt classique a des rayonnages et des allées. Un cariste prend une palette, entre dans l’allée, lève les fourches et la pose. Quand on a besoin du produit, le chariot revient la chercher.
 
-Cette organisation a trois limites :
+Cette organisation a 3 limites :
 
 1. **Hauteur :** les chariots travaillent à l’aise jusqu’à environ 10–12 mètres.
 2. **Largeur d’allée :** l’allée doit permettre au chariot de tourner, donc de la surface perdue.
@@ -54,7 +54,7 @@ On loge plus de palettes sur le même terrain, avec moins de manutention, et l�
 
 Le rayonnage décide combien de palettes on stocke ; le temps de cycle, combien on en déplace par heure. Exemple : 75 palettes entrent et 75 sortent par heure, soit 150 mouvements. Si une machine fait 25 cycles doubles par heure, elle déplace 50 palettes. En supposant 85 % de temps utile : 150 ÷ (50 × 0,85) = 3,5, donc au moins **4 machines**.
 
-Si le même entrepôt demande 6 allées pour 55 000 palettes, cette implantation veut six machines pour six allées. Vérifiez ensuite l’heure de pointe : 6 × 50 × 0,85 = 255 mouvements, au-dessus des 150 demandés. Dans le cas inverse, peu de palettes et beaucoup de mouvements, on ajoute des allées pour la vitesse. L’effet de chaque allée sur le budget est dans la [comparaison de 6 et 8 allées](/fr/posts/what-drives-asrs-warehouse-cost#6-ou-8-allées).
+Si le même entrepôt demande 6 allées pour 55 000 palettes, cette implantation veut 6 machines pour 6 allées. Vérifiez ensuite l’heure de pointe : 6 × 50 × 0,85 = 255 mouvements, au-dessus des 150 demandés. Dans le cas inverse, peu de palettes et beaucoup de mouvements, on ajoute des allées pour la vitesse. L’effet de chaque allée sur le budget est dans la [comparaison de 6 et 8 allées](/fr/posts/what-drives-asrs-warehouse-cost#6-ou-8-allées).
 
 ## Types d’AS/RS
 
@@ -79,12 +79,12 @@ Pour un entrepôt qui déplace peu de palettes de temps en temps, le rayonnage c
 
 ## Qu’est-ce qui fait le budget ?
 
-Un AS/RS réunit trois métiers : structure en acier (rayonnage et souvent bâtiment), machines (transstockeurs, convoyeurs) et logiciel. S’y ajoutent le sol, la fondation, l’incendie et le séisme d’un bâtiment haut. J’ai détaillé ces postes dans [ce que coûtent deux allées de plus](/fr/posts/what-drives-asrs-warehouse-cost). Pour un budget approximatif de votre projet, utilisez l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey).
+Un AS/RS réunit 3 métiers : structure en acier (rayonnage et souvent bâtiment), machines (transstockeurs, convoyeurs) et logiciel. S’y ajoutent le sol, la fondation, l’incendie et le séisme d’un bâtiment haut. J’ai détaillé ces postes dans [ce que coûtent 2 allées de plus](/fr/posts/what-drives-asrs-warehouse-cost). Pour un budget approximatif de votre projet, utilisez l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey).
 
-## Six termes clés
+## 6 termes clés
 
 - **Cycle :** la machine prend une palette, la range et revient. « 40 cycles par heure » décrit la capacité.
-- **Simple / double profondeur :** une ou deux palettes rangées l’une derrière l’autre.
+- **Simple / double profondeur :** 1 ou 2 palettes rangées l’une derrière l’autre.
 - **Zone avant :** la zone de convoyeurs et de contrôles où l’on vérifie les palettes avant l’entrée.
 - **Contrôle de gabarit :** une barrière lumineuse qui détecte une charge qui dépasse ; une palette refusée n’entre pas.
 - **Disponibilité :** la part du temps prévu où le système peut travailler. Le contrat fixe la période de mesure et les arrêts comptés ; à ne pas confondre avec l’accès à une palette.

@@ -15,7 +15,7 @@ def kur(ornek):
     gd = k.sayfa('Ödemeler', 'Gider ödemeleri|Payments', 'Maliyet, gider türüne göre bölünür ve kendi vadesinde KDV’siyle ödenir.|Cost is split by type and paid with VAT on its own terms.', [11, 13] + [16] * 8, 'L', 'H')
     na = k.sayfa('Nakit akışı', 'Aylık nakit akışı|Monthly cash flow', 'Açılıştan kapanışa: giriş, çıkış, KDV, faiz ve kredi limiti.|Opening to closing: cash in, cash out, VAT, interest and credit limit.', [11, 13] + [15] * 11 + [30], 'L', 'H')
     se = k.sayfa('S-eğrisi', 'S-eğrisi|S-curve', 'Birikimli plan, gerçekleşen, tahsilat ve ödeme.|Cumulative plan, actual, receipts and payments.', [11, 13] + [17] * 6, 'P', 'H')
-    vd = k.sayfa('Vade', 'Ödeme vadesinin etkisi|Effect of payment terms', 'Aynı harcama, iki tahsilat gecikmesi: vadenin finansman ihtiyacına etkisi.|Same spend, two payment delays: what the terms do to the financing need.', [11, 18, 18, 18, 18, 18, 22, 32, 14])
+    vd = k.sayfa('Vade', 'Ödeme vadesinin etkisi|Effect of payment terms', 'Aynı harcama, 2 tahsilat gecikmesi: vadenin finansman ihtiyacına etkisi.|Same spend, 2 payment delays: what the terms do to the financing need.', [11, 18, 18, 18, 18, 18, 22, 32, 14])
 
     # Varsayımlar
     vs.bolum(5, 'Sözleşme ve tahsilat|Contract and receipts'); a = {}

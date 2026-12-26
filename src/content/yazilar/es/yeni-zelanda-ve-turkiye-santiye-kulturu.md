@@ -23,7 +23,7 @@ Solo cuento lo que vi en las obras donde trabajé.
 
 En Nueva Zelanda, una vez concedido el **building consent**, el trabajo avanza con **inspecciones**: los inspectores municipales visitan la obra en fases fijas. En cimentación, armado, entramado e instalaciones antes de cerrar, no se pasa a la fase siguiente sin aprobación. Por eso las citas de inspección eran actividades del programa semanal.
 
-Un ejemplo sencillo muestra el efecto en el calendario: si la inspección previa a la placa encuentra un solo defecto, el tabique no se puede cerrar y hace falta otra cita. Si es a tres días laborables y detrás esperan cuatro placistas, se pierden 3 días × 4 personas = **12 jornadas**, aunque la reparación dure quizá media hora. Las cifras ilustran el efecto y no son de un proyecto concreto. La **revisión interna** con la misma lista un día antes buscaba reducir ese riesgo de espera.
+Un ejemplo sencillo muestra el efecto en el calendario: si la inspección previa a la placa encuentra un solo defecto, el tabique no se puede cerrar y hace falta otra cita. Si es a 3 días laborables y detrás esperan 4 placistas, se pierden 3 días × 4 personas = **12 jornadas**, aunque la reparación dure quizá media hora. Las cifras ilustran el efecto y no son de un proyecto concreto. La **revisión interna** con la misma lista un día antes buscaba reducir ese riesgo de espera.
 
 ## Cantidades y pedidos
 

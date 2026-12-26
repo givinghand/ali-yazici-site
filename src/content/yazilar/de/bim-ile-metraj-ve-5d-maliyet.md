@@ -9,7 +9,7 @@ category: Dijital inşaat
 tags: [BIM, 5D, Aufmaß, Kosten, digitales Bauen]
 ---
 
-Bevor Sie nach Modellmengen abrechnen, prüfen Sie die Aufmaßregeln im Vertrag. Wo ein Balken auf eine Decke trifft, kann derselbe Beton zweimal gemessen werden. Nehmen Sie zuerst ein Geschoss und vergleichen Sie das Modellvolumen mit der Zeichnung. Können Sie den Unterschied erklären, übertragen Sie die Rechnung auf die übrigen Geschosse.
+Bevor Sie nach Modellmengen abrechnen, prüfen Sie die Aufmaßregeln im Vertrag. Wo ein Balken auf eine Decke trifft, kann derselbe Beton 2-mal gemessen werden. Nehmen Sie zuerst ein Geschoss und vergleichen Sie das Modellvolumen mit der Zeichnung. Können Sie den Unterschied erklären, übertragen Sie die Rechnung auf die übrigen Geschosse.
 
 BIM (Building Information Modelling) hält ein dreidimensionales Modell zusammen mit Mengen-, Material- und Ortsdaten. Mit dem Bauzeitenplan entsteht **4D**, mit den Kosten **5D**.
 
@@ -25,7 +25,7 @@ BIM (Building Information Modelling) hält ein dreidimensionales Modell zusammen
 2. **Der Detaillierungsgrad reicht vielleicht nicht.** Im Entwurfsmodell fehlen oft Bewehrung, Anker oder kleine Details. Welche Position aus dem Modell und welche klassisch gemessen wird, gehört an den Anfang.
 3. **Modellierfehler landen in den Mengen.** Überlappende Bauteile, falsche Materialien oder doppelt modellierte Wände ändern die Summe. Die Kollisionsprüfung gehört auch zur Mengenkontrolle.
 
-## Eine Decke, zwei Revisionen
+## Eine Decke, 2 Revisionen
 
 Die Beispieldecke misst 12,00 × 8,00 m. In Revision A ist sie 15 cm dick. In Revision B werden es 18 cm, und ein Schacht von 2,00 × 1,50 m kommt dazu. Der Schacht steht im Architekturmodell, ist im Tragwerksmodell aber nicht aus der Decke geschnitten.
 
@@ -50,7 +50,7 @@ Sind Bauteile mit den Vorgängen im [Bauzeitenplan](/de/posts/construction-sched
 
 ## Womit anfangen?
 
-- Messen Sie zuerst das Betonvolumen einer Decke auf zwei Wegen: aus dem Modell und aus der Zeichnung.
+- Messen Sie zuerst das Betonvolumen einer Decke auf 2 Wegen: aus dem Modell und aus der Zeichnung.
 - Schreiben Sie den Grund des Unterschieds und den Modellstand auf das Aufmaßblatt.
 - Halten Sie Modellier- und Klassifikationsregeln schriftlich fest.
 - Richten Sie für die Dokumente eine gemeinsame Datenumgebung ein; den Ablauf beschreibt der [Beitrag zur Dokumentenlenkung](/de/posts/construction-document-control-and-revisions).

@@ -1,18 +1,18 @@
 ---
 title: "« Hakediş » se traduit-il par un seul mot anglais ?"
 seo: "Hakediş en anglais : application, certificate, payment"
-description: "Le mot turc hakediş couvre trois étapes que l’anglais sépare : payment application, payment certificate et payment. Avec des modèles de messages."
-answer: "Non. Le dossier que le sous-traitant dépose est une payment application, le document qui fixe le montant à payer après vérification est un payment certificate, et l’argent qui arrive sur le compte est le payment. En turc, hakediş peut désigner les trois ; décidez donc de quelle étape vous parlez avant de traduire, et employez le terme défini dans le contrat."
+description: "Le mot turc hakediş couvre 3 étapes que l’anglais sépare : payment application, payment certificate et payment. Avec des modèles de messages."
+answer: "Non. Le dossier que le sous-traitant dépose est une payment application, le document qui fixe le montant à payer après vérification est un payment certificate, et l’argent qui arrive sur le compte est le payment. En turc, hakediş peut désigner les 3 ; décidez donc de quelle étape vous parlez avant de traduire, et employez le terme défini dans le contrat."
 date: 2026-12-22
 category: Kariyer
 tags: [hakediş, anglais de chantier, payment application, payment certificate, RFI, e-mail, glossaire]
 ---
 
-Le sous-traitant a envoyé le dossier, la maîtrise d’œuvre a approuvé le montant et le client a payé. Le mot anglais est-il le même pour les trois ?
+Le sous-traitant a envoyé le dossier, la maîtrise d’œuvre a approuvé le montant et le client a payé. Le mot anglais est-il le même pour les 3 ?
 
-En turc, les trois peuvent s’appeler « hakediş » : le hakediş a été remis, approuvé, payé. La correspondance anglaise a un nom pour chaque étape. Un mauvais mot peut faire passer pour approuvé un montant qui ne l’est pas. Les messages ci-dessous sont des exemples.
+En turc, les 3 peuvent s’appeler « hakediş » : le hakediş a été remis, approuvé, payé. La correspondance anglaise a un nom pour chaque étape. Un mauvais mot peut faire passer pour approuvé un montant qui ne l’est pas. Les messages ci-dessous sont des exemples.
 
-## Trois étapes, trois mots
+## 3 étapes, 3 mots
 
 | En turc | Ce qui s’est passé | En anglais | Écrit par |
 |---|---|---|---|
@@ -64,7 +64,7 @@ Citez ensemble le numéro du certificat et celui de la demande. « On hold » 
 
 ## Même distinction pour les plans
 
-Poser une question, recevoir une réponse et recevoir un plan révisé sont aussi trois événements distincts :
+Poser une question, recevoir une réponse et recevoir un plan révisé sont aussi 3 événements distincts :
 
 | En turc | En anglais | Que change-t-il sur le chantier ? |
 |---|---|---|
@@ -82,7 +82,7 @@ Avant d’écrire « RFI closed », assurez-vous que la réponse est appliqué
 | Kusur giderildi | The defect was **rectified** | L’équipe qui a fait le travail |
 | Düzeltme onaylandı | The repair was **verified and closed** | Contrôleur |
 
-Un défaut marqué « rectified » n’est pas clos ; il attend le contrôle. Le [modèle de liste des réserves](/fr/templates/snag-list) sépare aussi ces trois états.
+Un défaut marqué « rectified » n’est pas clos ; il attend le contrôle. Le [modèle de liste des réserves](/fr/templates/snag-list) sépare aussi ces 3 états.
 
 ## Index des termes
 
@@ -98,7 +98,7 @@ Pour la préparation d’une situation en Turquie, voyez [Qu’est-ce qu’une s
 ## Questions fréquentes
 
 **« Invoice » veut-il dire hakediş ?**
-Non, « invoice » est la facture (*fatura*). Dans certains contrats elle accompagne la demande, dans d’autres elle est émise après l’approbation. N’employez pas un seul mot pour les deux documents.
+Non, « invoice » est la facture (*fatura*). Dans certains contrats elle accompagne la demande, dans d’autres elle est émise après l’approbation. N’employez pas un seul mot pour les 2 documents.
 
 **« Certified » et « approved » sont-ils identiques ?**
 Ils sont proches dans la langue courante. Si le contrat définit un certificate, écrivez « certified amount » dans les courriers officiels ; « approved » peut viser autre chose, comme l’agrément d’un matériau.

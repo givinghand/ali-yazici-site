@@ -9,7 +9,7 @@ category: Maliyet
 tags: [AS/RS, Automatiklager, Regalbediengerät, Lager, Grundlagen]
 ---
 
-Die Palette wird am Wareneingang erkannt. Die Lagersoftware wählt einen passenden Platz. Ein Förderer bringt sie zum Übergabepunkt, das Regalbediengerät setzt sie auf ihren Regalplatz. Dieser Beitrag folgt den vier Schritten in einem schienengeführten System.
+Die Palette wird am Wareneingang erkannt. Die Lagersoftware wählt einen passenden Platz. Ein Förderer bringt sie zum Übergabepunkt, das Regalbediengerät setzt sie auf ihren Regalplatz. Dieser Beitrag folgt den 4 Schritten in einem schienengeführten System.
 
 Die Anlage heißt **automatisches Lager- und Bereitstellungssystem (AS/RS)**, oft auch als ASRS gesucht. Ein AS/RS lagert Ladungen auf zugewiesene Plätze ein und holt sie auf Anforderung wieder.
 
@@ -17,7 +17,7 @@ Die Anlage heißt **automatisches Lager- und Bereitstellungssystem (AS/RS)**, of
 
 In einem klassischen Lager stehen Regale mit Gassen dazwischen. Ein Staplerfahrer nimmt eine Palette auf, fährt in die Gasse, hebt die Gabeln und setzt sie ab. Wird die Ware gebraucht, holt der Stapler sie wieder.
 
-Das hat drei Grenzen:
+Das hat 3 Grenzen:
 
 1. **Höhe:** Stapler arbeiten bequem bis etwa 10–12 Meter.
 2. **Gassenbreite:** Gassen müssen breit genug zum Wenden sein, das kostet Fläche.
@@ -54,7 +54,7 @@ Auf dieselbe Fläche passen mehr Paletten, es gibt weniger Handarbeit, und der P
 
 Das Regal bestimmt, wie viele Paletten Sie lagern; die Spielzeit, wie viele Sie je Stunde bewegen. Beispiel: Je Stunde kommen 75 Paletten und gehen 75, zusammen 150 Bewegungen. Macht ein Gerät 25 Doppelspiele je Stunde, bewegt es 50 Paletten. Angenommen, es arbeitet 85 % der Zeit produktiv: 150 ÷ (50 × 0,85) = 3,5, also mindestens **4 Geräte**.
 
-Braucht dasselbe Lager für 55.000 Paletten 6 Gassen, sind es in dieser Anordnung sechs Geräte für sechs Gassen. Prüfen Sie dann die Spitzenstunde: 6 × 50 × 0,85 = 255 Bewegungen, mehr als die nötigen 150. Im umgekehrten Fall, wenige Paletten und viele Bewegungen, kommen Gassen für die Leistung hinzu. Was jede weitere Gasse kostet, zeigt der [Vergleich von 6 und 8 Gassen](/de/posts/what-drives-asrs-warehouse-cost#6-oder-8-gassen).
+Braucht dasselbe Lager für 55.000 Paletten 6 Gassen, sind es in dieser Anordnung 6 Geräte für 6 Gassen. Prüfen Sie dann die Spitzenstunde: 6 × 50 × 0,85 = 255 Bewegungen, mehr als die nötigen 150. Im umgekehrten Fall, wenige Paletten und viele Bewegungen, kommen Gassen für die Leistung hinzu. Was jede weitere Gasse kostet, zeigt der [Vergleich von 6 und 8 Gassen](/de/posts/what-drives-asrs-warehouse-cost#6-oder-8-gassen).
 
 ## Arten von AS/RS
 
@@ -79,12 +79,12 @@ Für ein Lager, das selten wenige Paletten bewegt, sind konventionelle Regale un
 
 ## Was bestimmt das Budget?
 
-Ein AS/RS verbindet drei Arbeiten: Stahlbau (Regal und oft Gebäude), Maschinenbau (Regalbediengeräte, Förderer) und Software. Dazu kommen Boden, Fundament, Brandschutz und Erdbebenanforderungen eines hohen Gebäudes. Diese Posten schlüsselt [was zwei Gassen mehr kosten](/de/posts/what-drives-asrs-warehouse-cost) auf. Für ein grobes Budget des eigenen Projekts nutzen Sie das [Budgetwerkzeug für Automatiklager](/de/tools/asrs-turnkey).
+Ein AS/RS verbindet 3 Arbeiten: Stahlbau (Regal und oft Gebäude), Maschinenbau (Regalbediengeräte, Förderer) und Software. Dazu kommen Boden, Fundament, Brandschutz und Erdbebenanforderungen eines hohen Gebäudes. Diese Posten schlüsselt [was 2 Gassen mehr kosten](/de/posts/what-drives-asrs-warehouse-cost) auf. Für ein grobes Budget des eigenen Projekts nutzen Sie das [Budgetwerkzeug für Automatiklager](/de/tools/asrs-turnkey).
 
-## Sechs Begriffe
+## 6 Begriffe
 
 - **Spiel:** Das Gerät nimmt eine Palette auf, lagert sie ein und kehrt zurück. „40 Spiele je Stunde“ beschreibt die Leistung.
-- **Einfachtief / doppelttief:** ob eine oder zwei Paletten hintereinander stehen.
+- **Einfachtief / doppelttief:** ob 1 oder 2 Paletten hintereinander stehen.
 - **Vorzone:** der Bereich mit Förderern und Prüfstationen, in dem Paletten vor dem Einlagern kontrolliert werden.
 - **Konturenkontrolle:** ein Lichtgitter, das überstehende Ladung erkennt; eine Palette, die durchfällt, kommt nicht ins Regal.
 - **Verfügbarkeit:** der Anteil der geplanten Betriebszeit, in dem die Anlage arbeiten kann. Messzeitraum und zählende Stillstände stehen im Vertrag; nicht mit dem Zugriff auf einzelne Paletten verwechseln.

@@ -13,7 +13,7 @@ Haber gastado el 60 % del presupuesto dice poco sobre cuánto está hecho. Busq
 
 Este es el **método del valor ganado** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
-## Tres magnitudes básicas
+## 3 magnitudes básicas
 
 - **PV (valor planificado):** valor presupuestado del trabajo que debería estar hecho hoy según el programa. Es la línea prevista de la [curva S](/es/posts/cash-flow-and-s-curve).
 - **EV (valor ganado):** valor presupuestado del trabajo **realmente hecho** hasta hoy. Cantidad ejecutada × precio unitario del presupuesto.
@@ -38,7 +38,7 @@ Valores acumulados de una obra con presupuesto (BAC) de 10.000.000 TL; las misma
 | 4 | 4.200.000 | 3.700.000 | 4.100.000 | 0,90 | 0,88 | 11.081.081 |
 | 5 | 5.800.000 | 5.100.000 | 5.650.000 | 0,90 | 0,88 | 11.078.431 |
 
-Las tres cifras y los dos índices del mes 1, con su nombre completo:
+Las 3 cifras y los 2 índices del mes 1, con su nombre completo:
 
 | Sigla | Nombre | Mes 1 |
 |---|---|---:|
@@ -50,7 +50,7 @@ Las tres cifras y los dos índices del mes 1, con su nombre completo:
 
 **Mes 1:** CPI = 450.000 ÷ 480.000 = 0,9375. Cada 1 TL gastada produjo 0,94 TL de trabajo. SPI = 450.000 ÷ 500.000 = 0,90; el trabajo va un 10 % por detrás del plan. Si sigue el mismo rendimiento de coste, EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
 
-**Mes 5:** la previsión supera el presupuesto en **1.078.431 TL**, un 10,8 %. En el mes 1 la diferencia era de 666.667 TL; desde el mes 2 el CPI se quedó en torno a 0,90. La desviación no se limitó al mes 1; siguió al mismo nivel cuatro meses. Para terminar los 4.900.000 TL de trabajo restantes dentro del presupuesto, el CPI debería ser desde ahora 4.900.000 ÷ 4.350.000 = 1,13. Hasta hoy es 0,90, así que escriba partida por partida qué va a cambiar; si no puede, hable este mismo mes de revisar el presupuesto.
+**Mes 5:** la previsión supera el presupuesto en **1.078.431 TL**, un 10,8 %. En el mes 1 la diferencia era de 666.667 TL; desde el mes 2 el CPI se quedó en torno a 0,90. La desviación no se limitó al mes 1; siguió al mismo nivel 4 meses. Para terminar los 4.900.000 TL de trabajo restantes dentro del presupuesto, el CPI debería ser desde ahora 4.900.000 ÷ 4.350.000 = 1,13. Hasta hoy es 0,90, así que escriba partida por partida qué va a cambiar; si no puede, hable este mismo mes de revisar el presupuesto.
 
 ## En la práctica
 

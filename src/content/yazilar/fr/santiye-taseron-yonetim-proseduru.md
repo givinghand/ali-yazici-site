@@ -2,7 +2,7 @@
 title: "Suivre la mission, l’avancement et les paiements des sous-traitants"
 seo: "Procédure de gestion des sous-traitants de chantier"
 description: "Fixez la mission du sous-traitant et suivez séparément l’avancement, les pièces de paiement et le contrôle des salaires."
-answer: "La gestion des sous-traitants commence quand les deux parties fixent, avant les travaux, les responsabilités et les relevés : qui construit quoi, comment on mesure et quelles pièces on remet. Problèmes d’avancement, litiges commerciaux et salaires se suivent séparément. À la clôture, décompte final, quitus et mainlevée de la garantie se vérifient ensemble."
+answer: "La gestion des sous-traitants commence quand les 2 parties fixent, avant les travaux, les responsabilités et les relevés : qui construit quoi, comment on mesure et quelles pièces on remet. Problèmes d’avancement, litiges commerciaux et salaires se suivent séparément. À la clôture, décompte final, quitus et mainlevée de la garantie se vérifient ensemble."
 date: 2026-12-19
 updated: 2026-12-22
 category: Saha notları
@@ -32,7 +32,7 @@ Chaque décision et chaque paiement doit reposer sur une clause ; les clauses s
 
 **Responsabilités et relevés sont écrits avant le début des travaux.**
 
-Si le contrat et ses annexes disent déjà ce qui se passe en cas de retard, de litige sur la mission, d’arrêt ou de salaires impayés, les deux parties suivent la même procédure.
+Si le contrat et ses annexes disent déjà ce qui se passe en cas de retard, de litige sur la mission, d’arrêt ou de salaires impayés, les 2 parties suivent la même procédure.
 
 Plus le chantier avance, plus il est difficile de finir le reste avec une autre équipe. Garantie, retenue, liste des pièces et achèvement par un tiers se conviennent donc avant signature, avec des taux fondés sur le coût du travail restant.
 
@@ -53,16 +53,16 @@ La même organisation protège le sous-traitant : on sait dès le début quelle
 | NCR | Non-Conformance Report : constat écrit et photographié d’un manquement. |
 | Matrice de mission | Tableau qui dit qui fait chaque tâche annexe (nettoyage, eau, déchets, échafaudage, électricité). |
 
-## 3. Trois cas de chantier
+## 3. Cas de chantier
 
-Cette procédure est née des trois cas suivants. Dans les trois, il n’existait **aucune procédure écrite** quand le problème est venu.
+Cette procédure est née des 3 cas suivants. Dans les 3, il n’existait **aucune procédure écrite** quand le problème est venu.
 
 ![Cas de chantier, causes et contrôles correspondants](/yazilar/taseron/vakalar-fr.svg)
 
 | Cas | Qu’aurait-il fallu faire ? |
 |---|---|
 | Les ouvriers d’un sous-traitant de second rang sont restés des mois sans salaire et l’un d’eux a protesté dans un endroit dangereux. | Il n’aurait pas dû entrer sans accord écrit. Fiches de paie, virements et déclarations de cotisations auraient dû être contrôlés chaque mois ; l’impayé se serait vu le premier mois et aurait été versé aux ouvriers selon le contrat et la loi (section 7). |
-| Dix jours avant la fin, le sous-traitant a dit « ce prix ne me va plus », retiré ses ouvriers et demandé plus d’argent. | Garantie et retenue accumulée auraient dû être en place, avec une clause sur la poursuite du travail en cas de litige ; la plainte sur le prix aurait dû être notée tôt en revue hebdomadaire et une équipe de réserve prête (sections 8 et 10-B). |
+| 10 jours avant la fin, le sous-traitant a dit « ce prix ne me va plus », retiré ses ouvriers et demandé plus d’argent. | Garantie et retenue accumulée auraient dû être en place, avec une clause sur la poursuite du travail en cas de litige ; la plainte sur le prix aurait dû être notée tôt en revue hebdomadaire et une équipe de réserve prête (sections 8 et 10-B). |
 | Le carotteur n’a pas enlevé l’eau de son propre travail et a ralenti en invoquant l’eau. | La matrice aurait dû confier clairement au sous-traitant « la collecte de l’eau, des boues et des déchets de sa propre activité » ; après notification et délai, un tiers aurait fait le travail à ses frais (sections 6 et 10-A). |
 
 ## 4. Choix
@@ -110,7 +110,7 @@ Le contrat comprend aussi une matrice (section 6). Pour les métiers qui produis
 
 ### 5.2 Garantie des salaires et paiement direct
 
-Selon le Code du travail turc (art. 2/6), l’employeur principal répond solidairement avec le sous-traitant de ses ouvriers sur ce lieu de travail ; la loi 5510, art. 12, prévoit une solidarité semblable pour les cotisations. Cette obligation légale est distincte de l’accord commercial entre deux entreprises et continue pendant un litige. Écrivez les pièces et la procédure de paiement dans une clause à part.
+Selon le Code du travail turc (art. 2/6), l’employeur principal répond solidairement avec le sous-traitant de ses ouvriers sur ce lieu de travail ; la loi 5510, art. 12, prévoit une solidarité semblable pour les cotisations. Cette obligation légale est distincte de l’accord commercial entre 2 entreprises et continue pendant un litige. Écrivez les pièces et la procédure de paiement dans une clause à part.
 
 > **Clause type :** Avec chaque demande de paiement, le Sous-traitant remet, pour tous les ouvriers employés sur le chantier (second rang agréé compris), la paie du mois précédent, les virements sur les comptes des ouvriers, les pointages, les déclarations de cotisations et leurs reçus. Aucun paiement n’est fait tant que les pièces manquent. Si des salaires sont impayés, le Sous-traitant consent d’avance et irrévocablement à ce que l’Entreprise retienne les salaires nets dus sur son paiement et/ou sa garantie et les verse directement sur les comptes des ouvriers ; ces versements valent paiement au Sous-traitant.
 
@@ -138,7 +138,7 @@ On fixe ensemble une pénalité journalière de retard et une pénalité par fai
 
 | Manquement | Pénalité | Preuve |
 |---|---|---|
-| Date intermédiaire ou finale manquée | Montant fixe par jour ou … pour mille du prix | Planning, journal de chantier |
+| Date intermédiaire ou finale manquée | Montant fixe par jour ou … ‰ du prix | Planning, journal de chantier |
 | Pas de nettoyage en fin de poste | Par fait + coût du nettoyage d’office | NCR avec photos |
 | Effectif sous l’histogramme | Par jour-homme manquant | Pointage du jour |
 | Manquement HSE | Par fait | Rapport HSE |
@@ -152,7 +152,7 @@ Selon le Code des obligations turc (art. 473/2), s’il est clair que l’ouvrag
 
 ### 5.8 Travaux supplémentaires
 
-Un formulaire écrit protège les deux parties. La règle : **aucun travail supplémentaire commandé ni payé sans formulaire écrit.** Il porte description, quantité, prix unitaire (du bordereau ou d’une nouvelle analyse) et effet sur le délai, et les deux parties le signent. La façon de fixer les nouveaux prix est dans l’article sur [les travaux supplémentaires et nouveaux prix](/fr/posts/variations-and-new-unit-rates).
+Un formulaire écrit protège les 2 parties. La règle : **aucun travail supplémentaire commandé ni payé sans formulaire écrit.** Il porte description, quantité, prix unitaire (du bordereau ou d’une nouvelle analyse) et effet sur le délai, et les 2 parties le signent. La façon de fixer les nouveaux prix est dans l’article sur [les travaux supplémentaires et nouveaux prix](/fr/posts/variations-and-new-unit-rates).
 
 ### 5.9 Travail pendant un litige
 
@@ -219,7 +219,7 @@ Contrôlez les relevés de salaire et de cotisations à chaque revue mensuelle, 
 
 ## 8. Alerte précoce
 
-Les signes ci-dessous se notent à la revue hebdomadaire ; avec deux rouges ou plus, le sous-traitant est reçu au niveau de la direction de projet.
+Les signes ci-dessous se notent à la revue hebdomadaire ; avec 2 rouges ou plus, le sous-traitant est reçu au niveau de la direction de projet.
 
 | Signe | Vert | Orange | Rouge |
 |---|---|---|---|
@@ -232,7 +232,7 @@ Les signes ci-dessous se notent à la revue hebdomadaire ; avec deux rouges ou 
 | Chef / représentant | Stable | Changé | Ne répond pas au téléphone, absent du chantier |
 | NCR ouvertes | Peu, se ferment | S’accumulent | Ne se ferment pas, deviennent des notifications |
 
-Au rouge, le plan B démarre : offre et disponibilité à jour des sous-traitants de réserve pour ce lot. Sur les lots critiques, travailler avec deux sous-traitants quand c’est possible réduit la dépendance.
+Au rouge, le plan B démarre : offre et disponibilité à jour des sous-traitants de réserve pour ce lot. Sur les lots critiques, travailler avec 2 sous-traitants quand c’est possible réduit la dépendance.
 
 ## 9. Échelons de notification
 
@@ -249,7 +249,7 @@ La suite en cas de retard ou de mission non faite est remise par écrit au sous-
 | 5. Exécution d’office | Flux de travail ou HSE touché | Tout ou partie confié à un tiers ; coût + frais généraux déduits, relevé dressé | Directeur de projet |
 | 6. Résiliation | Un motif de résiliation existe | Lettre de résiliation, état des travaux, garantie appelée, recours | Direction générale + juridique |
 
-Quatre règles communes :
+4 règles communes :
 
 - **Les constats se notent :** date, heure, photo et signature.
 - **Les délais sont écrits et suivis :** quand le temps est écoulé, la décision entre au dossier le jour même.
@@ -282,7 +282,7 @@ S’il y a un manque du côté de l’Entreprise, comme le drainage général, r
 5. Si le chemin critique rend le paiement inévitable, payer **sous réserve** (droit de contester et de réclamer) et l’écrire ; consulter le juridique avant tout nouveau protocole de prix.
 6. Compenser le surcoût et les dommages de retard avec garantie et retenue ; noter le sous-traitant dans l’évaluation des fournisseurs.
 
-> **Examiner une demande de prix :** notez sa base et suivez la procédure de litige. S’il y a un changement de mission ou une attente due à l’Entreprise, évaluez et payez par le formulaire de travaux supplémentaires. Gardez demande, constat et décision sur trois lignes séparées.
+> **Examiner une demande de prix :** notez sa base et suivez la procédure de litige. S’il y a un changement de mission ou une attente due à l’Entreprise, évaluez et payez par le formulaire de travaux supplémentaires. Gardez demande, constat et décision sur 3 lignes séparées.
 
 ### 10-C. Salaires impayés et protestation
 

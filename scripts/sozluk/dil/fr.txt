@@ -2,7 +2,7 @@ asmolen-doseme: Hourdis ; Nervure en béton ; Table de compression ; Coffrage ; 
 otopark-olculeri: Handicapés 3,50 m ; Allée : double sens 6,00 m ; Dimensions des places de parking
 arsa-cesitleri: Terrain à logements ; Terrain industriel ; Terrain commercial ; Champ (sans plan) ; Types de terrains
 akli-meleke-raporu: Rapport médical ; Hôpital ; examen médical ; Registre / notaire ; jour de l’acte ; L’âge seul ne justifie pas un rapport ; Rapport de capacité mentale
-yapi-nizami: Isolé ; ouvert sur quatre côtés ; Contigu ; touche le voisin ; En bloc ; un volume, bouts libres ; Types d’implantation
+yapi-nizami: Isolé ; ouvert sur 4 côtés ; Contigu ; touche le voisin ; En bloc ; un volume, bouts libres ; Types d’implantation
 alci: Mur en brique ; Plâtre de base 1–2 cm ; Finition 1–2 mm ; Primaire et peinture ; Truelle ; Seau à mortier ; Couches de plâtre
 temel: Semelle isolée ; Semelle filante ; Radier ; Types de fondations
 surekli-temel: Poteau ; Poutre de fondation ; Semelle ; Fondation filante
@@ -66,8 +66,8 @@ kolon-yerlesimi: Sur une trame, l’ossature est continue ; Hors trame, poutre b
 kiris: Poutre : au moins 25 × 30 cm ; Charge de la dalle ; Poutre
 saplama-kiris: Poutre secondaire ; Poutre principale ; Cadres de suspension ici
 perde-beton: Voile : longueur ≥ 6 × épaisseur ; Force sismique ; Voile de contreventement
-doseme: Un sens : long/court > 2 ; Deux sens : long/court ≤ 2 ; Dalle
-kaset-doseme: Nervures dans les deux sens ; Caisson ; Grande portée, peu de poteaux ; Dalle à caissons
+doseme: Un sens : long/court > 2 ; 2 sens : long/court ≤ 2 ; Dalle
+kaset-doseme: Nervures dans les 2 sens ; Caisson ; Grande portée, peu de poteaux ; Dalle à caissons
 mantar-doseme: Tête élargie ; Poinçonnement ; Plafond plat ; Dalle-champignon
 doseme-maliyet-farki: Béton m³/m² ; Acier kg/m² ; Coffrage ; Dalle sur poutres ; Beaucoup ; Peu ; Caissons ; Spécial ; Dalle-champignon ; Minimum ; Première comparaison en logement, portées moyennes|Décidez avec les quantités du projet ; Consommation par type de plancher
 hatil: Bande horizontale ; Chaînage
@@ -99,13 +99,13 @@ tugla-mi-gazbeton-mi: Critère ; Brique ; Cellulaire ; Isolation thermique ; Moy
 siva: Gobetis ; Base 2 cm ; Finition 5–8 mm ; Guide d’enduit ; Enduit
 alcipan: Laine minérale ; Plaque 12,5 mm ; Montant C ; Cloison en plaques de plâtre
 asma-tavan: Gaine d’air ; Suspente ; Panneau de plafond ; Vide 20–60 cm ; Éclairage ; Faux plafond
-cati: Deux pans ; Quatre pans ; Un pan ; Toit plat ; Exemple de pente : 33 % = 33 cm de montée par mètre ; Types de toitures
+cati: 2 pans ; 4 pans ; Un pan ; Toit plat ; Exemple de pente : 33 % = 33 cm de montée par mètre ; Types de toitures
 parapet: Couvertine ; Acrotère ; Relevé 20 cm ; Dalle de terrasse
 sacak: Débord ; Gouttière ; Descente ; Couverture ; Avant-toit
 denizlik: Goutte d’eau ; Pente 2–5 % vers l’extérieur ; Fenêtre ; Intérieur ; Appui de fenêtre
 harpusta: Débord 3–5 cm
 sove: Montant latéral ; Haut ; Bas, appui ; Encadrement de fenêtre
-karolaj: Coupes égales aux deux bords ; Bande étroite sur un bord ; Règle : aucune coupe sous un demi-carreau ; Calepinage
+karolaj: Coupes égales aux 2 bords ; Bande étroite sur un bord ; Règle : aucune coupe sous un demi-carreau ; Calepinage
 riht: Contremarche : 16–18 cm ; Giron ≥ 27 cm ; 2 × hauteur + giron|= 60–64 cm ; Contremarche
 merdiven-hesabi: Étage 306 cm ; 306 ÷ 17 = 18 contremarches|2 × 17 + 29 = 63 cm ; Longueur de la volée ; Calcul d’escalier
 subasman: Soubassement ; Niveau du rez-de-chaussée ; Terrain naturel
@@ -131,7 +131,7 @@ cekme-mesafesi: Avant 5 m ; Côté 3 m ; Arrière 3 m ; Bâtiment ; Au-delà de 
 gabari: Hauteur limite (Yençok) ; Gabarit de hauteur
 ifraz-tevhid: İfraz : division ; Tevhid : réunion ; Division et réunion de parcelles
 arsa-duzenlemesi: Parcelles cadastrales ; Terrains à bâtir ; Parc ; Part publique (DOP) max. 45 % ; Remembrement urbain (article 18)
-irtifak-intifa-oturma: Servitude ; Passage,|tuyaux, câbles ; Usufruit ; L’utilise,|perçoit le loyer ; Habitation ; Peut seulement|y vivre ; Les trois sont inscrits : vérifiez avant l’achat ; Servitude, usufruit, habitation
+irtifak-intifa-oturma: Servitude ; Passage,|tuyaux, câbles ; Usufruit ; L’utilise,|perçoit le loyer ; Habitation ; Peut seulement|y vivre ; Les 3 sont inscrits : vérifiez avant l’achat ; Servitude, usufruit, habitation
 roperli-kroki: Transformateur ; Poteau électrique ; Parcelle 7 ; Cotes rouges : distance au repère (m) ; Croquis de repérage
 aplikasyon: Borne d’angle ; Station totale ; La limite enregistrée est marquée sur le terrain
 lihkab: Demande ; titre, identité ; Frais ; tarif annuel ; Terrain ; relevé ; Contrôle ; cadastre ; S’adresser à un LİHKAB ; Implantation|Changement de nature|Réunion, servitude|Localisation d’un lot ; S’adresser au registre foncier ; Vente, don|Hypothèque|Inscription des lots ; LİHKAB
@@ -139,7 +139,7 @@ muvafakatname: LETTRE DE CONSENTEMENT ; Qui consent ? ; À qui ? ; Îlot, parcel
 kat-irtifaki: TITRE DE PROPRIÉTÉ ; Nature : terrain ; Kat irtifakı ; Part : 120/1200 ; Lot n° : 5 ; Immeuble non terminé ; Titre avant le permis d’occuper ; Servitude d’étage
 kat-mulkiyeti: Nature : logement ; Kat mülkiyeti ; Terminé, permis obtenu ; Titre après le permis d’occuper ; Copropriété
 kat-karsiligi: Propriétaire du terrain ; apporte le terrain ; Entrepreneur ; construit ; Exemple de partage : 50 % – 50 % ; Étage, orientation et date de livraison vont au contrat ; Terrain contre logements
-hisseli-tapu: Une part, pas un endroit ; Le titre ne dit pas|où est la part de chacun ; Quand une part est vendue ; les autres ont un droit|de préemption ; Une parcelle, trois indivisaires ; Titre en indivision
+hisseli-tapu: Une part, pas un endroit ; Le titre ne dit pas|où est la part de chacun ; Quand une part est vendue ; les autres ont un droit|de préemption ; Une parcelle, 3 indivisaires ; Titre en indivision
 yapi-ruhsati: Urbanisme ; certificat ; Sol ; et projets ; Contrôle ; contrat ; Taxes ; et accord ; Permis ; construction ; An 2 : début au plus tard ; An 5 : fin ; Demandez le renouvellement avant l’échéance ; Permis de construire
 iskan: Avant ; Conforme|au projet|Ascenseur enregistré|Certificat énergie|Séc. sociale, impôt|Rapport|de contrôle ; Après ; Contrats eau,|gaz, électricité|Copropriété|Prêt, vente|Usage légal ; Permis d’occuper (iskân)
 iskan-sorgulama: Rechercher ; Province, district ; Quartier, rue ; N° de bâtiment ; Afficher le document ; e-Devlet / municipalité ; recherche par adresse ; Archives municipales ; dossier de permis ; Registre foncier ; copropriété ou servitude ? ; Vérifier un permis d’occuper

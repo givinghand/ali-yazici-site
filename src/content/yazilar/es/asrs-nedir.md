@@ -9,7 +9,7 @@ category: Maliyet
 tags: [AS/RS, almacén automático, transelevador, almacén, conceptos básicos]
 ---
 
-El palé se identifica en la entrada. El software elige una dirección. Un transportador lo lleva al punto de entrega y el transelevador lo coloca en su ubicación. Este artículo sigue esos cuatro pasos en un sistema sobre carril.
+El palé se identifica en la entrada. El software elige una dirección. Un transportador lo lleva al punto de entrega y el transelevador lo coloca en su ubicación. Este artículo sigue esos 4 pasos en un sistema sobre carril.
 
 El conjunto se llama **sistema automático de almacenamiento y recuperación (AS/RS)**, buscado también como ASRS. Guarda las cargas en ubicaciones asignadas y las saca cuando se piden.
 
@@ -17,7 +17,7 @@ El conjunto se llama **sistema automático de almacenamiento y recuperación (AS
 
 Un almacén clásico tiene estanterías con pasillos. Un carretillero coge un palé, entra en el pasillo, sube las horquillas y lo deja. Cuando se necesita el producto, vuelve a por él.
 
-Así hay tres límites:
+Así hay 3 límites:
 
 1. **Altura:** las carretillas trabajan bien hasta unos 10–12 metros.
 2. **Ancho de pasillo:** tiene que permitir el giro de la carretilla, y eso es suelo perdido.
@@ -54,7 +54,7 @@ Caben más palés en la misma parcela, hay menos manipulación y la dirección d
 
 La estantería decide cuántos palés se guardan; el tiempo de ciclo, cuántos se mueven por hora. Ejemplo: entran 75 palés y salen 75 por hora, 150 movimientos. Si una máquina hace 25 ciclos dobles por hora, mueve 50 palés. Suponiendo que trabaja útil el 85 % del tiempo: 150 ÷ (50 × 0,85) = 3,5, es decir, al menos **4 máquinas**.
 
-Si el mismo almacén necesita 6 pasillos para 55.000 palés, esta distribución pide seis máquinas para seis pasillos. Compruebe luego la hora punta: 6 × 50 × 0,85 = 255 movimientos, por encima de los 150 pedidos. En el caso contrario, pocos palés y muchos movimientos, se añaden pasillos por velocidad. El efecto de cada pasillo en el presupuesto está en la [comparación de 6 y 8 pasillos](/es/posts/what-drives-asrs-warehouse-cost#6-u-8-pasillos).
+Si el mismo almacén necesita 6 pasillos para 55.000 palés, esta distribución pide 6 máquinas para 6 pasillos. Compruebe luego la hora punta: 6 × 50 × 0,85 = 255 movimientos, por encima de los 150 pedidos. En el caso contrario, pocos palés y muchos movimientos, se añaden pasillos por velocidad. El efecto de cada pasillo en el presupuesto está en la [comparación de 6 y 8 pasillos](/es/posts/what-drives-asrs-warehouse-cost#6-u-8-pasillos).
 
 ## Tipos de AS/RS
 
@@ -79,12 +79,12 @@ Para un almacén que mueve pocos palés de vez en cuando suelen ser más económ
 
 ## ¿Qué marca el presupuesto?
 
-Un AS/RS une tres trabajos: estructura de acero (estantería y a menudo edificio), maquinaria (transelevadores, transportadores) y software. Se suman el suelo, la cimentación, el fuego y el sismo de un edificio alto. Desglosé estas partidas en [cuánto cuestan dos pasillos más](/es/posts/what-drives-asrs-warehouse-cost). Para un presupuesto aproximado de su proyecto, use la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey).
+Un AS/RS une 3 trabajos: estructura de acero (estantería y a menudo edificio), maquinaria (transelevadores, transportadores) y software. Se suman el suelo, la cimentación, el fuego y el sismo de un edificio alto. Desglosé estas partidas en [cuánto cuestan 2 pasillos más](/es/posts/what-drives-asrs-warehouse-cost). Para un presupuesto aproximado de su proyecto, use la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey).
 
-## Seis términos
+## 6 términos
 
 - **Ciclo:** la máquina coge un palé, lo guarda y vuelve. «40 ciclos por hora» describe la capacidad.
-- **Un fondo / doble fondo:** si se guardan uno o dos palés, uno detrás de otro.
+- **Un fondo / doble fondo:** si se guardan 1 o 2 palés, uno detrás de otro.
 - **Zona previa:** la zona de transportadores y controles donde se revisan los palés antes de entrar.
 - **Control de gálibo:** una barrera de luz que detecta carga que sobresale; el palé que falla no entra en la estantería.
 - **Disponibilidad:** la parte del tiempo previsto en que el sistema puede trabajar. El contrato fija el periodo de medida y qué paradas cuentan; no la confunda con el acceso a un palé.

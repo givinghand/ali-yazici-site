@@ -1,8 +1,8 @@
 ---
-title: "Pourquoi deux méthodes de révision donnent deux montants"
+title: "Pourquoi 2 méthodes de révision donnent 2 montants"
 seo: "Comment se calcule la révision de prix ?"
 description: "Pourquoi l’indice général et l’indice pondéré diffèrent-ils sur un paiement de 10 millions de TL ? L’effet des mois, des poids et des arrondis."
-answer: "Dans les travaux publics turcs, la révision de prix est F = An × B × (Pn − 1). An est le montant révisable, B un coefficient fixe (0,90) et Pn le rapport d’indices. Dans la méthode générale, Pn vient d’un seul indice ; dans la méthode pondérée, de huit termes avec les poids du dossier d’appel d’offres. Dans l’exemple de 10 millions de TL, l’écart est de 582 976,35 TL. Le contrat et le dossier disent quelle méthode s’applique."
+answer: "Dans les travaux publics turcs, la révision de prix est F = An × B × (Pn − 1). An est le montant révisable, B un coefficient fixe (0,90) et Pn le rapport d’indices. Dans la méthode générale, Pn vient d’un seul indice ; dans la méthode pondérée, de 8 termes avec les poids du dossier d’appel d’offres. Dans l’exemple de 10 millions de TL, l’écart est de 582 976,35 TL. Le contrat et le dossier disent quelle méthode s’applique."
 date: 2026-04-24
 updated: 2026-12-22
 category: Maliyet
@@ -38,7 +38,7 @@ Pour les appels d’offres publiés à partir du 28 mars 2022, la formule a un t
 | b6 | Autres matériaux | Prix à la production, général |
 | c | Machines et matériel | Prix à la production 28 |
 
-Le gazole utilise un prix, pas un indice : AYo est le prix au jour de l’appel d’offres et AYn la moyenne du mois d’exécution, tous deux hors TVA. Les travaux publiés avant n’ont pas de terme gazole et l’ordre des poids est autre ; vérifiez le tableau qui vaut pour votre date et votre dossier. Les coefficients sont fixés par **le maître d’ouvrage dans le dossier d’appel d’offres** ; leur somme fait 1 et ils ne changent pas en cours d’exécution.
+Le gazole utilise un prix, pas un indice : AYo est le prix au jour de l’appel d’offres et AYn la moyenne du mois d’exécution, tous 2 hors TVA. Les travaux publiés avant n’ont pas de terme gazole et l’ordre des poids est autre ; vérifiez le tableau qui vaut pour votre date et votre dossier. Les coefficients sont fixés par **le maître d’ouvrage dans le dossier d’appel d’offres** ; leur somme fait 1 et ils ne changent pas en cours d’exécution.
 
 - **Indice de base « o » :** l’indice du mois où tombe la date de l’appel d’offres.
 - **Indice courant « n » :** l’indice du mois où le travail doit se faire selon le planning approuvé. Pas celui où l’on prépare la situation.
@@ -48,7 +48,7 @@ Certains contrats prévoient l’**indice général** au lieu de la formule pond
 
 ## Un exemple
 
-Supposons un appel d’offres en novembre 2025 et un planning qui prévoit 10 000 000 TL de travaux pour novembre 2026. La même situation donne deux résultats selon la méthode :
+Supposons un appel d’offres en novembre 2025 et un planning qui prévoit 10 000 000 TL de travaux pour novembre 2026. La même situation donne 2 résultats selon la méthode :
 
 | | Indice général | Formule pondérée |
 |---|---:|---:|
@@ -65,7 +65,7 @@ Supposons un appel d’offres en novembre 2025 et un planning qui prévoit 10 
 | Pn − 1, taux de hausse | 1,279969 − 1 = 0,279969 |
 | **F = An × B × (Pn − 1)** | **10 000 000 × 0,90 × 0,279969 ≈ 2 519 721 TL** |
 
-Pn est arrondi à six décimales dans le tableau, donc un calcul à la main diffère de quelques lires ; l’outil utilise le coefficient non arrondi. Vérifiez dans votre dossier combien de décimales prend le calcul officiel.
+Pn est arrondi à 6 décimales dans le tableau, donc un calcul à la main diffère de quelques lires ; l’outil utilise le coefficient non arrondi. Vérifiez dans votre dossier combien de décimales prend le calcul officiel.
 
 La colonne pondérée utilise des poids d’exemple : a = 0,30, b1 = 0,20, b2 = 0,20, b3 (gazole) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. L’écart de 582 976,35 TL vient du panier formé par ces poids, qui a monté plus vite que l’indice général ; d’autres poids peuvent inverser le résultat. Lisez la méthode dans le contrat, pas dans la taille du résultat.
 
@@ -86,7 +86,7 @@ Le signe moins n’est pas une erreur ; il montre que l’indice a baissé de 3
 
 1. **Prendre l’indice du mois de paiement.** C’est le mois du planning qui compte. Si le retard vient de l’entreprise, on prend le **plus bas** des indices du mois prévu et du mois réel.
 2. **Calculer avec les poids d’exemple.** Les coefficients font partie du contrat ; seuls les chiffres du dossier comptent.
-3. **Lire la mauvaise ligne.** Un code de ligne décalé dans les sous-secteurs est une erreur courante. Deux personnes vérifient que l’on lit chaque mois le même tableau et la même ligne.
+3. **Lire la mauvaise ligne.** Un code de ligne décalé dans les sous-secteurs est une erreur courante. 2 personnes vérifient que l’on lit chaque mois le même tableau et la même ligne.
 4. **Prendre le mois du contrat comme base.** Le mois de base est celui de l’appel d’offres (date de l’offre).
 5. **Oublier la révision dans la trésorerie.** Avec une forte inflation, elle atteint une part sensible du paiement ; absente du plan de financement, elle serre le fonds de roulement.
 

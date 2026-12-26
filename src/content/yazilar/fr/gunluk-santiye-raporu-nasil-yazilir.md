@@ -1,7 +1,7 @@
 ---
 title: "Compter les ouvriers quand les équipes se chevauchent"
 seo: "Rédiger un rapport journalier de chantier"
-description: "Comptez une seule fois ceux qui font deux postes. Attente, production du jour et livraisons dans un exemple de rapport de chantier."
+description: "Comptez une seule fois ceux qui font 2 postes. Attente, production du jour et livraisons dans un exemple de rapport de chantier."
 answer: "Retirez une fois du total des postes ceux qui travaillent aux deux : avec 18 le jour, 10 le soir et 4 aux deux, il y a 24 coffreurs différents sur le chantier. Le rapport journalier note le même jour météo, équipes et engins, travail par zone, livraisons, instructions, contrôles, retards et photos. Travail terminé et travail accepté s’écrivent séparément."
 date: 2026-08-10
 updated: 2026-12-22
@@ -9,9 +9,9 @@ category: Saha notları
 tags: [conduite de travaux, rapports, documents, paiements, bases]
 ---
 
-Dix-huit coffreurs travaillaient le jour et dix le soir. Quatre ont fait les deux postes. Le rapport indique **24 coffreurs différents** ; pour le total d’heures, il faut l’heure de début et de fin de chacun.
+18 coffreurs travaillaient le jour et 10 le soir. 4 ont fait les 2 postes. Le rapport indique **24 coffreurs différents** ; pour le total d’heures, il faut l’heure de début et de fin de chacun.
 
-Un rapport journalier doit montrer qui était sur le chantier, ce qui a été terminé et pourquoi un travail s’est arrêté. Trois mois plus tard, on rouvre le même document pour un paiement ou une demande de délai.
+Un rapport journalier doit montrer qui était sur le chantier, ce qui a été terminé et pourquoi un travail s’est arrêté. 3 mois plus tard, on rouvre le même document pour un paiement ou une demande de délai.
 
 ## Pourquoi il compte
 
@@ -38,7 +38,7 @@ Un rapport journalier doit montrer qui était sur le chantier, ce qui a été te
 | Rubrique | Exemple |
 |---|---|
 | Météo | 24 °C, pluie 10:15–11:45 |
-| Effectifs | Coffrage : jour 18, soir 10 (4 personnes aux deux postes) · Ferraillage : 12 · Béton : 6 · Électricité : 4 · Fluides : 5 · Personnes différentes : 51 |
+| Effectifs | Coffrage : jour 18, soir 10 (4 personnes aux 2 postes) · Ferraillage : 12 · Béton : 6 · Électricité : 4 · Fluides : 5 · Personnes différentes : 51 |
 | Engins | Grue à tour 1 · 1 pompe à béton sur place 4 h 30 min (12:30–17:00) ; pompage réel 3 h 10 min |
 | Travail fait | Bloc B, plancher niveau 4, béton 46 m³ ; bloc A, ferraillage des poteaux niveau 2 terminé, en attente de contrôle |
 | Livraisons | Béton prêt à l’emploi C30/37 46 m³ (bon n° …) ; acier Ø16 12 t |
@@ -53,11 +53,11 @@ Le retard dû à la pluie se lit en une ligne :
 |---|---|---|---|
 | 10:15–11:45 (1,50 h) | Pluie | Coulage du bloc B niveau 4 repoussé à 12:30, équipe béton de 6 en attente | F-0412, fiche avant bétonnage |
 
-Les 51 personnes se trouvent ainsi : coffrage 18 + 10 − 4 = 24, autres équipes 12 + 6 + 4 + 5 = 27. Personne dans ces équipes ne figure sur deux listes ; sinon on le retirerait aussi une fois.
+Les 51 personnes se trouvent ainsi : coffrage 18 + 10 − 4 = 24, autres équipes 12 + 6 + 4 + 5 = 27. Personne dans ces équipes ne figure sur 2 listes ; sinon on le retirerait aussi une fois.
 
-Multipliez l’attente par le nombre de personnes : pluie 6 × 1,50 = 9,0, grue 18 × 0,75 = 13,5 heures-personnes. L’attente de ce jour vaut **22,5 heures-personnes**. Au lieu de « la pluie a gêné le travail », écrivez l’heure, l’équipe et l’effectif. Le calcul change si une partie de l’équipe passe à un autre travail : [la grue a attendu deux heures, et l’équipe ?](/fr/posts/crane-waiting-time-and-crew)
+Multipliez l’attente par le nombre de personnes : pluie 6 × 1,50 = 9,0, grue 18 × 0,75 = 13,5 heures-personnes. L’attente de ce jour vaut **22,5 heures-personnes**. Au lieu de « la pluie a gêné le travail », écrivez l’heure, l’équipe et l’effectif. Le calcul change si une partie de l’équipe passe à un autre travail : [la grue a attendu 2 heures, et l’équipe ?](/fr/posts/crane-waiting-time-and-crew)
 
-« Terminé » et « accepté » sont deux étapes. Si le travail est fait mais pas contrôlé, ajoutez « en attente de contrôle ».
+« Terminé » et « accepté » sont 2 étapes. Si le travail est fait mais pas contrôlé, ajoutez « en attente de contrôle ».
 
 ## Suivre un retard
 
@@ -69,7 +69,7 @@ Multipliez l’attente par le nombre de personnes : pluie 6 × 1,50 = 9,0, grue
 | 14 août | Planning de la semaine | Marge du coulage du bloc B niveau 4 : 0 jour, effet d’une demi-journée |
 | 31 août | Dossier mensuel des demandes | Total des jours de même cause et effet sur le chemin critique |
 
-Heure, zone et numéro de photo doivent être identiques dans les cinq documents ; sinon, corrigez cela d’abord. Le délai de notification varie selon le contrat ; vérifiez-le la première semaine et écrivez-le en haut du modèle.
+Heure, zone et numéro de photo doivent être identiques dans les 5 documents ; sinon, corrigez cela d’abord. Le délai de notification varie selon le contrat ; vérifiez-le la première semaine et écrivez-le en haut du modèle.
 
 ## Erreurs courantes
 
@@ -85,7 +85,7 @@ Le rapport n’est pas en soi une pièce de paiement, mais il en soutient beauco
 
 ## Papier ou numérique ?
 
-Les deux conviennent ; l’important est de le tenir le jour même, avec la même mise en page et en entier. Les applications (comme Procore) datent les photos, rendent les rapports consultables et mettent les effectifs en tableaux. C’est ainsi que se tenaient les relevés du chantier où j’ai travaillé en Nouvelle-Zélande ; les différences sont dans [culture de chantier : Nouvelle-Zélande et Turquie](/fr/posts/new-zealand-vs-turkey-construction-site-culture).
+Les 2 conviennent ; l’important est de le tenir le jour même, avec la même mise en page et en entier. Les applications (comme Procore) datent les photos, rendent les rapports consultables et mettent les effectifs en tableaux. C’est ainsi que se tenaient les relevés du chantier où j’ai travaillé en Nouvelle-Zélande ; les différences sont dans [culture de chantier : Nouvelle-Zélande et Turquie](/fr/posts/new-zealand-vs-turkey-construction-site-culture).
 
 ## Liste de contrôle
 

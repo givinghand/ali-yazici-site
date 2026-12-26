@@ -1,8 +1,8 @@
 ---
-title: "Why two price adjustment methods give different amounts"
+title: "Why 2 price adjustment methods give different amounts"
 seo: "How is price escalation calculated?"
 description: "Why do the general and weighted index results differ on a TRY 10 million payment? See the effect of months, weights and rounding."
-answer: "In Turkish public works, the price adjustment is F = An × B × (Pn − 1). An is the amount subject to adjustment, B a fixed coefficient (0.90) and Pn the index ratio. In the general method Pn comes from one index; in the weighted method from eight terms with the weights in the tender documents. In the TRY 10 million example the results differ by TRY 582,976.35. The contract and tender documents decide which method applies."
+answer: "In Turkish public works, the price adjustment is F = An × B × (Pn − 1). An is the amount subject to adjustment, B a fixed coefficient (0.90) and Pn the index ratio. In the general method Pn comes from one index; in the weighted method from 8 terms with the weights in the tender documents. In the TRY 10 million example the results differ by TRY 582,976.35. The contract and tender documents decide which method applies."
 date: 2026-04-24
 updated: 2026-12-22
 category: Maliyet
@@ -48,7 +48,7 @@ Some contracts specify the **general index** method instead of the weighted form
 
 ## An example
 
-Suppose the tender took place in November 2025 and the work programme foresees TRY 10,000,000 of work for November 2026. The same payment gives two different results with the two methods:
+Suppose the tender took place in November 2025 and the work programme foresees TRY 10,000,000 of work for November 2026. The same payment gives 2 different results with the 2 methods:
 
 | | General index | Weighted formula |
 |---|---:|---:|
@@ -65,7 +65,7 @@ Suppose the tender took place in November 2025 and the work programme foresees T
 | Pn − 1, rate of increase | 1.279969 − 1 = 0.279969 |
 | **F = An × B × (Pn − 1)** | **10,000,000 × 0.90 × 0.279969 ≈ TRY 2,519,721** |
 
-Pn is rounded to six decimals in the table, so a manual multiplication differs by a few lira; the tool uses the unrounded coefficient. Check in your tender documents how many decimals the official calculation uses.
+Pn is rounded to 6 decimals in the table, so a manual multiplication differs by a few lira; the tool uses the unrounded coefficient. Check in your tender documents how many decimals the official calculation uses.
 
 The weighted column uses example weights: a = 0.30, b1 = 0.20, b2 = 0.20, b3 (diesel) = 0, b4 = 0.10, b5 = 0.05, b6 = 0.05, c = 0.10. The difference of TRY 582,976.35 arises because the basket formed by these weights rose faster than the general index; other weights can reverse the result. Read the applicable method from the contract, not from the size of the result.
 
@@ -86,7 +86,7 @@ The minus sign is not an error; it shows the index has fallen 3% since the tende
 
 1. **Using the index of the payment month.** What counts is the month in the work programme. If the delay is the contractor's fault, the **lower** of the indices of the programmed month and the actual month applies.
 2. **Calculating with example weights.** The coefficients are part of the contract; only the values in the documents count.
-3. **Reading the wrong index row.** Shifting row codes in sub-sector indices is a common error. Two people should check that the same table and the same row are read every month.
+3. **Reading the wrong index row.** Shifting row codes in sub-sector indices is a common error. 2 people should check that the same table and the same row are read every month.
 4. **Taking the base month for the contract month.** The base month is the month of the tender (bid) date.
 5. **Leaving escalation out of the cash flow.** Under high inflation, escalation can reach a significant share of the payment; if it is not in the financing plan, working capital gets squeezed unexpectedly.
 

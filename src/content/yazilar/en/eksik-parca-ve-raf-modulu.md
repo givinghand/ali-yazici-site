@@ -1,18 +1,18 @@
 ---
 title: "Which rack modules does one missing connector stop?"
 seo: "Tracking Missing Parts by Rack Module"
-description: "Match the delivery list to the site count and module code. Find which modules eight missing, damaged and wrongly coded parts actually stop."
-answer: "The total shortage does not tell you; the parts have to be matched to module codes. For each module, deduct usable parts from the quantity needed. In the example eight open parts are spread over three modules: three in M-08, two in M-09 and three in M-10. M-07 is complete, so erection continues there."
+description: "Match the delivery list to the site count and module code. Find which modules 8 missing, damaged and wrongly coded parts actually stop."
+answer: "The total shortage does not tell you; the parts have to be matched to module codes. For each module, deduct usable parts from the quantity needed. In the example 8 open parts are spread over 3 modules: 3 in M-08, 2 in M-09 and 3 in M-10. M-07 is complete, so erection continues there."
 date: 2026-12-22
 category: Saha notları
 tags: [rack-installation, delivery, missing-parts, automated-warehouse, erection-sequence, site-records]
 ---
 
-The truck looks eight parts short, but the effect cannot be worked out until we know which modules they belong to.
+The truck looks 8 parts short, but the effect cannot be worked out until we know which modules they belong to.
 
-“Eight parts are missing” does not tell the foreman which grid line to go to. They need a list that shows what is complete, module by module. The delivery list below is illustrative; no codes or quantities come from a real project.
+“8 parts are missing” does not tell the foreman which grid line to go to. They need a list that shows what is complete, module by module. The delivery list below is illustrative; no codes or quantities come from a real project.
 
-## Three kinds of shortage
+## 3 kinds of shortage
 
 Not every open part was left off the truck:
 
@@ -20,11 +20,11 @@ Not every open part was left off the truck:
 - **Damaged:** arrived but cannot be fitted. Photograph it; an authorised person decides whether it can be repaired.
 - **Wrongly coded:** arrived but belongs to another module or revision. The right one is often in a different bundle.
 
-Each has a different owner and a different waiting time. If all of them go in the “missing” column, you end up waiting for new fabrication of two parts that are only mislabelled.
+Each has a different owner and a different waiting time. If all of them go in the “missing” column, you end up waiting for new fabrication of 2 parts that are only mislabelled.
 
 ## Delivery list and count
 
-Each of four modules needs 40 connector plates, type BL-12. The boxes are opened and counted on delivery:
+Each of 4 modules needs 40 connector plates, type BL-12. The boxes are opened and counted on delivery:
 
 | Module | Delivery list | Counted | Damaged | Wrong code | Usable |
 |---|---:|---:|---:|---:|---:|
@@ -45,18 +45,18 @@ Usable = counted − damaged − wrong code. Against the delivery list, 160 − 
 | M-09 | 40 | 38 | 2 | 2 wrongly coded | Codes being checked |
 | M-10 | 40 | 37 | 3 | 3 missing | Stopped |
 
-The eight parts affect three modules; the fourth is not waiting. The crew starts on M-07. If the two plates for M-09 turn up in the meantime, that module opens without waiting for new fabrication.
+The 8 parts affect 3 modules; the fourth is not waiting. The crew starts on M-07. If the 2 plates for M-09 turn up in the meantime, that module opens without waiting for new fabrication.
 
 ## Can parts be moved?
 
-It looks possible to give three of the 37 plates in M-10 to M-08. M-08 would be complete and the shortage in M-10 would rise from 3 to 6. The total does not change, only its location. Check before deciding:
+It looks possible to give 3 of the 37 plates in M-10 to M-08. M-08 would be complete and the shortage in M-10 would rise from 3 to 6. The total does not change, only its location. Check before deciding:
 
 1. Are the part code and revision the same in both modules?
 2. Does the approved erection sequence allow M-08 to finish first?
 3. Will the new batch be on site before M-10 is due?
 4. Has the move been logged with a date and the name of the person who approved it?
 
-If the answer to any of the four is no, leave the parts where they are. An unrecorded move comes back two weeks later as six missing plates in M-10 that nobody can explain.
+If the answer to any of the 4 is no, leave the parts where they are. An unrecorded move comes back 2 weeks later as 6 missing plates in M-10 that nobody can explain.
 
 ## Can erection continue?
 
@@ -75,7 +75,7 @@ Whether you can go up a level with a plate missing is not the foreman’s decisi
 | Work affected | M-08, level 3 connections |
 | Close-out | Quantity received, date fitted, checked by |
 
-Enter the expected delivery date in the constraint column of the [three-week look-ahead](/en/templates/three-week-look-ahead). To follow every product from the factory to erection, see [site inventory tracking](/en/posts/construction-site-inventory-tracking). For the types of racking, see [warehouse racking systems](/en/posts/warehouse-racking-system-types).
+Enter the expected delivery date in the constraint column of the [3-week look-ahead](/en/templates/three-week-look-ahead). To follow every product from the factory to erection, see [site inventory tracking](/en/posts/construction-site-inventory-tracking). For the types of racking, see [warehouse racking systems](/en/posts/warehouse-racking-system-types).
 
 ## Frequently asked questions
 

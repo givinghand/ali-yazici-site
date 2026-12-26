@@ -1,8 +1,8 @@
 ---
-title: "Sept contrôles avant d’envoyer une situation de travaux"
+title: "7 contrôles avant d’envoyer une situation de travaux"
 seo: "7 erreurs dans une situation de travaux"
-description: "Sept erreurs, des quantités à la saisie dans l’ERP. Vérifiez attachements et retenues avant d’envoyer le dossier à l’approbation."
-answer: "Vérifiez sept points avant d’envoyer le dossier : les quantités face aux mesures du chantier, les attachements signés, le calcul cumulé, les retenues propres au contrat, l’accord écrit sur les travaux supplémentaires, le mois de la révision de prix et la saisie des coûts. Pour chaque poste, regardez d’abord la mesure, puis la feuille signée et la ligne du contrat."
+description: "7 erreurs, des quantités à la saisie dans l’ERP. Vérifiez attachements et retenues avant d’envoyer le dossier à l’approbation."
+answer: "Vérifiez 7 points avant d’envoyer le dossier : les quantités face aux mesures du chantier, les attachements signés, le calcul cumulé, les retenues propres au contrat, l’accord écrit sur les travaux supplémentaires, le mois de la révision de prix et la saisie des coûts. Pour chaque poste, regardez d’abord la mesure, puis la feuille signée et la ligne du contrat."
 date: 2026-04-10
 updated: 2026-12-22
 category: Planlama
@@ -11,7 +11,7 @@ tags: [situation de travaux, bureau technique, sous-traitant, métré]
 
 En vérifiant les situations de 84 sous-traitants, j’ai appris à contrôler les attachements avant de rapprocher les totaux. Pour chaque poste, regardez d’abord la mesure, puis la feuille signée et la ligne du contrat.
 
-Les sept erreurs ci-dessous apparaissent quand on saute une étape de cet ordre.
+Les 7 erreurs ci-dessous apparaissent quand on saute une étape de cet ordre.
 
 <nav class="dz" aria-label="Aller à"><a href="#2-attachements-tardifs">Voir les attachements</a><a href="#4-retenues-par-habitude">Voir les retenues</a></nav>
 
@@ -65,13 +65,13 @@ Les montants sont un exemple pour de la maçonnerie à 1 000 TL/m² et une pé
 |---|---:|---|---|
 | 1. Quantités non vérifiées | 50 m² de mur non construits × 1 000 = 50 000 TL payés en trop | Attachement signé | Quantité cumulée 3 100 m² au lieu de 3 150 |
 | 2. Attachements tardifs | 120 m de tuyau recouvert × 400 = 48 000 TL non payés | Mesure et photo avant de recouvrir | Feuille datée de la même semaine que le travail |
-| 3. Raisonner au mois | Arrondi de 10 m² par mois pendant trois mois = 30 000 TL | Feuille de métré cumulée | Paiement précédent = dernier total approuvé |
+| 3. Raisonner au mois | Arrondi de 10 m² par mois pendant 3 mois = 30 000 TL | Feuille de métré cumulée | Paiement précédent = dernier total approuvé |
 | 4. Retenues par habitude | Retenue de 10 % au lieu de 5 % : 89 500 TL déduits en trop | Clause de retenue du contrat | Taux mis à 5 % dans le récapitulatif |
 | 5. Reporter les avenants | 120 m de drainage × 850 = 102 000 TL en attente | Ordre écrit et prix approuvé | État au registre des avenants : Approuvé |
 | 6. Révision oubliée | 3 102 698,82 TL non demandés sur une période de 10 millions de TL | Tableau d’indices et planning | Ligne de révision à part dans le récapitulatif |
 | 7. Saisie ERP tardive | 1 790 000 TL en attente absents du rapport de coûts du mois | Couverture de la situation approuvée | Provision saisie à la date d’approbation |
 
-Quatre de ces lignes ont leur place dans le **[modèle de récapitulatif de situation](/sablonlar/hakedis-icmal-sablonu.xlsx)** : quantité cumulée, paiement précédent, taux de retenue et colonne de contrôle.
+4 de ces lignes ont leur place dans le **[modèle de récapitulatif de situation](/sablonlar/hakedis-icmal-sablonu.xlsx)** : quantité cumulée, paiement précédent, taux de retenue et colonne de contrôle.
 
 ## Liste de contrôle
 
@@ -83,7 +83,7 @@ Quatre de ces lignes ont leur place dans le **[modèle de récapitulatif de situ
 - Le mois de révision correspond-il au planning ?
 - La saisie ERP et le code de coût sont-ils faits ?
 
-Les réponses à ces sept contrôles montrent les pièces manquantes avant l’approbation. Si un point n’existe pas dans votre contrat (par exemple pas de révision), écrivez « sans objet » et notez la raison. Mon expérience de la planification et des paiements est détaillée dans la [fiche projet](/fr/projects/dag-holding).
+Les réponses à ces 7 contrôles montrent les pièces manquantes avant l’approbation. Si un point n’existe pas dans votre contrat (par exemple pas de révision), écrivez « sans objet » et notez la raison. Mon expérience de la planification et des paiements est détaillée dans la [fiche projet](/fr/projects/dag-holding).
 
 ## Questions fréquentes
 

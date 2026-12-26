@@ -14,7 +14,7 @@ Bir rafta 2 m'lik profil, yanında küçük bir motor, onun yanında açık bir 
 
 <div data-gorsel="asrs-tepsi-sistem"></div>
 
-Tepsi rafta kenarlarından destek alır. Makine tepsiyi çekip üstüne alır, koridor başındaki istasyona bırakır. Operatör gereken parçayı alır, tepsi rafa döner. İki istasyon varsa operatör birinde çalışırken makine öbür tepsiyi hazırlar.
+Tepsi rafta kenarlarından destek alır. Makine tepsiyi çekip üstüne alır, koridor başındaki istasyona bırakır. Operatör gereken parçayı alır, tepsi rafa döner. 2 istasyon varsa operatör birinde çalışırken makine öbür tepsiyi hazırlar.
 
 Yazılım parçanın yalnız hangi tepside değil, tepsinin neresinde olduğunu da tutabilir. Bir tepsiye birden çok ürün konduğunda bu kayıt şarttır.
 
@@ -23,7 +23,7 @@ Yazılım parçanın yalnız hangi tepside değil, tepsinin neresinde olduğunu 
 <div data-gorsel="asrs-tepsi-modul"></div>
 
 - **Göz boyu** tepsi boyuna eşittir, üstüne dikme ve çalışma payı eklenir. Çizimde 2,4 m boyunda, 80 cm derinliğinde tepsi var.
-- **Kat aralığı** tepsinin üstündeki en yüksek ürüne göre seçilir. Bütün katları en yüksek ürüne göre açmak yer kaybettirir; ürünleri boyuna göre iki üç gruba ayırıp katları ona göre dizmek daha verimlidir.
+- **Kat aralığı** tepsinin üstündeki en yüksek ürüne göre seçilir. Bütün katları en yüksek ürüne göre açmak yer kaybettirir; ürünleri boyuna göre 2–3 gruba ayırıp katları ona göre dizmek daha verimlidir.
 - **Koridor eni** tepsinin derinliğine makine payı eklenerek bulunur.
 - **Taşıma kapasitesi** tepsi, ürün ve olası yığılmanın toplamına göre yazılır. Yükün tepside ortalanmaması makineyi zorlar.
 
@@ -33,7 +33,7 @@ Tepsi ölçüsü üreticiye ve ürüne göre çok değişir. Ön hesapta mini-lo
 
 <div data-gorsel="asrs-kabul-tepsi"></div>
 
-Kabuldeki göz, küçük tepsi ya da yan yana iki kutu içindir. Çizimdeki gibi büyük tepside göz boyunu, gözdeki konum sayısını ve kat sayısını projeden girin; yoksa kapasite olduğundan fazla çıkar.
+Kabuldeki göz, küçük tepsi ya da yan yana 2 kutu içindir. Çizimdeki gibi büyük tepside göz boyunu, gözdeki konum sayısını ve kat sayısını projeden girin; yoksa kapasite olduğundan fazla çıkar.
 
 ## Örnek hesap
 
@@ -47,7 +47,7 @@ Karşılaştırmada konum sayısı yerine **kullanılabilir tepsi alanına** bak
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-[Mini-load](/yazilar/asrs-mini-load) tek tip kasayla daha hızlı çalışır ve daha sık kat verir. Tepsi ise ürün ölçüsünde serbestlik sağlar. Uzun ve ağır yükler için [paletli depo](/yazilar/asrs-palet-istif-makineli) ya da konsol raf gerekir. Tepsili dolaplarla da karıştırmayın: dolapta tek bir asansör iki sıra tepsiye hizmet eder, AS/RS'de makine uzun bir koridor boyunca yürür.
+[Mini-load](/yazilar/asrs-mini-load) tek tip kasayla daha hızlı çalışır ve daha sık kat verir. Tepsi ise ürün ölçüsünde serbestlik sağlar. Uzun ve ağır yükler için [paletli depo](/yazilar/asrs-palet-istif-makineli) ya da konsol raf gerekir. Tepsili dolaplarla da karıştırmayın: dolapta tek bir asansör 2 sıra tepsiye hizmet eder, AS/RS'de makine uzun bir koridor boyunca yürür.
 
 ## Ne zaman seçilir?
 

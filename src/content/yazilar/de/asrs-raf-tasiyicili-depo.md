@@ -8,13 +8,13 @@ category: Maliyet
 tags: [AS/RS, Silobauweise, Stahlbau, Erdbeben, Lager]
 ---
 
-Beim üblichen Lager kommt zuerst das Gebäude, dann das Regal. Hier ist es umgekehrt: Das Regal wächst in die Höhe, Dach und Fassade werden daran befestigt. Aus zwei Tragwerken wird eines. Dieser Beitrag zeigt, was dieses Tragwerk trägt und wie man es im Vorentwurf zählt.
+Beim üblichen Lager kommt zuerst das Gebäude, dann das Regal. Hier ist es umgekehrt: Das Regal wächst in die Höhe, Dach und Fassade werden daran befestigt. Aus 2 Tragwerken wird eines. Dieser Beitrag zeigt, was dieses Tragwerk trägt und wie man es im Vorentwurf zählt.
 
 ## Was trägt das Regal?
 
 <div data-gorsel="asrs-kabuk-sistem"></div>
 
-Die Regalstütze leitet das Gewicht der Paletten ab. Bei diesem Typ kommen an derselben Stütze drei Lasten hinzu:
+Die Regalstütze leitet das Gewicht der Paletten ab. Bei diesem Typ kommen an derselben Stütze 3 Lasten hinzu:
 
 - **vom Dach:** Binder, Eindeckung und Schnee,
 - **von der Fassade:** Gewicht der Verkleidung und Wind,
@@ -42,18 +42,18 @@ Wie oft eine Linie ausgesteift wird, legt die Statik fest: an jeder Stütze oder
 
 ## Riegel und Verbände
 
-Der Vorentwurf stellt zwei Fragen: Gibt es Erdbebenriegel, und gibt es Erdbebenverbände?
+Der Vorentwurf stellt 2 Fragen: Gibt es Erdbebenriegel, und gibt es Erdbebenverbände?
 
 - **Fehlt beides,** werden nur die Stützen miteinander verbunden, der Aufwand ist gering.
-- **Ist beides vorhanden,** wird die Gebäudehöhe in Abschnitte von 5 m geteilt. Je Abschnitt zählt man **zwei Diagonalen** und **einen Riegel**.
+- **Ist beides vorhanden,** wird die Gebäudehöhe in Abschnitte von 5 m geteilt. Je Abschnitt zählt man **2 Diagonalen** und **einen Riegel**.
 
-Bei 30 m Höhe sind das 30 ÷ 5 = 6 Abschnitte: 12 Diagonalen und 6 Riegel in einem Modul. Diese Teile einzubauen ist viel schwieriger als das Stellen der Stützen. Zählt man beim Arbeitsaufwand jedes Teil wie drei Stützen, kommt man der Wirklichkeit näher.
+Bei 30 m Höhe sind das 30 ÷ 5 = 6 Abschnitte: 12 Diagonalen und 6 Riegel in einem Modul. Diese Teile einzubauen ist viel schwieriger als das Stellen der Stützen. Zählt man beim Arbeitsaufwand jedes Teil wie 3 Stützen, kommt man der Wirklichkeit näher.
 
 ## Unter der Stütze
 
 <div data-gorsel="asrs-ankraj"></div>
 
-Je Stütze werden **vier Anker** gezählt. Bohren, Verbundanker, Drehmomentprüfung und Vergussmörtel unter der Fußplatte sind getrennte Arbeiten, doch jede Menge beginnt bei der Zahl der Stützen. Ein Lager mit 2.448 Stützen braucht 9.792 Anker.
+Je Stütze werden **4 Anker** gezählt. Bohren, Verbundanker, Drehmomentprüfung und Vergussmörtel unter der Fußplatte sind getrennte Arbeiten, doch jede Menge beginnt bei der Zahl der Stützen. Ein Lager mit 2.448 Stützen braucht 9.792 Anker.
 
 ## Unsere Annahmen
 
@@ -86,4 +86,4 @@ Ja. Das Regal ist das Tragwerk und gilt deshalb als Gebäude. Klären Sie die Un
 Das ist eine Frage der Bemessung. Die Erdbebenbemessung des Regals folgt EN 16681 und der örtlichen Erdbebennorm; auch das Gleiten der Paletten auf den Traversen wird geprüft. Die Normen stehen im [Leitfaden zu AS/RS-Normen](/de/posts/asrs-standards-guide-fem-en-vdi).
 
 **Sind es wirklich Gassen plus eins?**
-Ja. Sechs Gassen haben 12 Regalreihen: 2 Randreihen und 5 Paare. Zwei Randlinien und fünf gemeinsame Linien ergeben 7.
+Ja. 6 Gassen haben 12 Regalreihen: 2 Randreihen und 5 Paare. 2 Randlinien und 5 gemeinsame Linien ergeben 7.

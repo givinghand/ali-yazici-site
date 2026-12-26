@@ -1,6 +1,6 @@
 ---
 title: "Ein Vorkostenmodell für automatische Lager in Silobauweise"
-description: "Geschätzte Kosten eines automatischen Lagers mit vier Gassen in 17 Positionen. Prüfen Sie die Annahmen des Modells und die nicht enthaltenen Arbeiten."
+description: "Geschätzte Kosten eines automatischen Lagers mit 4 Gassen in 17 Positionen. Prüfen Sie die Annahmen des Modells und die nicht enthaltenen Arbeiten."
 type: Makale
 venue: "Arbeitspapier, AKY Technical Report Series"
 series: "AKY-TR-2026-01"
@@ -9,12 +9,12 @@ date: 2026-12-18
 updated: 2026-12-21
 finding: "Im Beispiel mit 4 Gassen und 3.000 Tonnen Stahl entfallen 61 % der Kosten auf die Stahlkonstruktion. In diesem Fall reagierten die Kosten am stärksten auf die Zahl der Gassen und die Stahltonnage."
 scope: "Kostenschätzung vor der Ausschreibung. Ohne Grundstück, Bodenplatte, Bürogebäude, Dach- und Wandverkleidung, Planung, Gewinn und MwSt."
-next: "Version 0.5 folgt, sobald die Beiwerte mit den Istkosten von mindestens drei fertigen Projekten verglichen sind."
+next: "Version 0.5 folgt, sobald die Beiwerte mit den Istkosten von mindestens 3 fertigen Projekten verglichen sind."
 changelog:
   - "0.4 · 21.12.2026 · Das Beispiel wurde in Version v11 des Rechners neu aufgebaut und beide Ergebnisse verglichen; Preisstand und Ausschlüsse festgelegt; Wortlaut zum Steuereinbehalt berichtigt. Am 22.12.2026 wurden Titel, Kurzfassung und Begriffe überarbeitet; Rechnung und Ergebnisse blieben gleich."
   - "0.3 · 18.12.2026 · Erste veröffentlichte Fassung."
 authors: ["Ali K. Yazıcı"]
-abstract: "Diese Arbeit beschreibt ein Vorkostenmodell für automatische Lagersysteme in Silobauweise (AS/RS) vor der Ausschreibung. Mit 3.000 Tonnen Stahl und vier Gassen ergibt das Modell für 17 Positionen rund 10,3 Mio. €: 1.839 € je m² Grundfläche und 468 € je Palettenplatz; 61 % des Betrags entfallen auf die Stahlkonstruktion. Gewinn, MwSt. und die ausgeschlossenen Arbeiten sind nicht enthalten. Die weiter gefasste Rechnung v11 ergibt mit denselben Eingaben rund 11,88 Mio. €. Positionen in Lira werden mit dem Verbraucherpreisindex, dem türkischen Erzeugerpreisindex (Yİ-ÜFE) und dem Eurokurs der türkischen Zentralbank fortgeschrieben. In diesem Fall reagierten die Kosten am stärksten auf die Zahl der Gassen und die Stahltonnage: +12,8 % bei 6 statt 4 Gassen und +10,4 % bei 3.500 statt 3.000 t, jeweils bei sonst gleichen Eingaben. Der Vergleich mit Istkosten ist noch nicht abgeschlossen."
+abstract: "Diese Arbeit beschreibt ein Vorkostenmodell für automatische Lagersysteme in Silobauweise (AS/RS) vor der Ausschreibung. Mit 3.000 Tonnen Stahl und 4 Gassen ergibt das Modell für 17 Positionen rund 10,3 Mio. €: 1.839 € je m² Grundfläche und 468 € je Palettenplatz; 61 % des Betrags entfallen auf die Stahlkonstruktion. Gewinn, MwSt. und die ausgeschlossenen Arbeiten sind nicht enthalten. Die weiter gefasste Rechnung v11 ergibt mit denselben Eingaben rund 11,88 Mio. €. Positionen in Lira werden mit dem Verbraucherpreisindex, dem türkischen Erzeugerpreisindex (Yİ-ÜFE) und dem Eurokurs der türkischen Zentralbank fortgeschrieben. In diesem Fall reagierten die Kosten am stärksten auf die Zahl der Gassen und die Stahltonnage: +12,8 % bei 6 statt 4 Gassen und +10,4 % bei 3.500 statt 3.000 t, jeweils bei sonst gleichen Eingaben. Der Vergleich mit Istkosten ist noch nicht abgeschlossen."
 keywords: ["AS/RS", "automatisches Lager", "Silobauweise", "Kostenschätzung", "Vorkostenmodell", "Leistungsverzeichnis", "Regalbediengerät", "Preisfortschreibung"]
 tags: [ASRS, Kosten, Lager]
 lang: de
@@ -42,7 +42,7 @@ Das Modell ist die Methode der ersten Version des [Budgetrechners für automatis
 
 ### Eingaben
 
-Das Modell verwendet drei Gruppen von Eingaben:
+Das Modell verwendet 3 Gruppen von Eingaben:
 
 1. **Geometrie und Kapazität:** Zahl der Gassen *n*, Stahltonnage *T*, Länge und Breite der Grundfläche (*L*, *W*), Bauhöhe *H*, Zahl der Palettenplätze, Zahl der Regalstützen und Anker je Stütze, Länge der Bodenschiene.
 2. **Technische Optionen:** Lagertyp, Grundrissform, Stahlgüte (S235–S460), Korrosionsschutz, Schraubengüte, Abstand der Erdbebenaussteifung, Typ des Regalbediengeräts, Fördertyp und Übergabedichte, Softwareumfang, Boden- und Vergusstyp, Brandschutz, Schichtmodell.
@@ -52,7 +52,7 @@ Fehlt eine Eingabe, kennzeichnet das Modell die Position mit „DATEN FEHLEN“,
 
 ### Kostengliederung
 
-Die Gesamtkosten sind in 17 Positionen unter vier Gruppen aufgeteilt (Tabelle 1). Der Einheitspreis jeder Position stammt aus einer Beiwerttabelle, die Menge wird aus den Eingaben abgeleitet. Jede Position trägt zudem eine *Datenquelle*: Lieferantenangebot, Istwert aus einem früheren Projekt, ungeprüfte Schätzung oder nicht eingetragen. Daraus ergibt sich der Anteil der Gesamtkosten, der auf geprüften Daten beruht.
+Die Gesamtkosten sind in 17 Positionen unter 4 Gruppen aufgeteilt (Tabelle 1). Der Einheitspreis jeder Position stammt aus einer Beiwerttabelle, die Menge wird aus den Eingaben abgeleitet. Jede Position trägt zudem eine *Datenquelle*: Lieferantenangebot, Istwert aus einem früheren Projekt, ungeprüfte Schätzung oder nicht eingetragen. Daraus ergibt sich der Anteil der Gesamtkosten, der auf geprüften Daten beruht.
 
 <div class="tbl-cap">Tabelle 1. Aufbau des Leistungsverzeichnisses</div>
 
@@ -90,7 +90,7 @@ Der Montagelohn wird in Personentagen (*N*) gerechnet: Stahltonnage mal Aufwands
 
 <div class="eq"><span><i>N</i> = <i>T</i> · <i>e</i> · <i>β</i></span><span class="eqn">(3)</span></div>
 
-mit *e* = 3,15 Personentage/t und *t*<sub>0</sub> = 900 t je Gasse. Steigt die Tonnage je Gasse (große Projekte), sinkt *β* und damit der Aufwand je Tonne. Die Personentage werden auf fünf Teilkolonnen verteilt (Tabelle 2). Für jede Kolonne berechnet das Modell auch die Spitzenbesetzung, einen Faktor für Personalwechsel, Drehmomentwerkzeug und Hebebühnen; der Abstand der Erdbebenaussteifung wirkt nur auf Kolonne 2, die die Verbände zwischen den Modulen einbaut.
+mit *e* = 3,15 Personentage/t und *t*<sub>0</sub> = 900 t je Gasse. Steigt die Tonnage je Gasse (große Projekte), sinkt *β* und damit der Aufwand je Tonne. Die Personentage werden auf 5 Teilkolonnen verteilt (Tabelle 2). Für jede Kolonne berechnet das Modell auch die Spitzenbesetzung, einen Faktor für Personalwechsel, Drehmomentwerkzeug und Hebebühnen; der Abstand der Erdbebenaussteifung wirkt nur auf Kolonne 2, die die Verbände zwischen den Modulen einbaut.
 
 <div class="tbl-cap">Tabelle 2. Montagekolonnen und Anteile an den Personentagen</div>
 
@@ -102,7 +102,7 @@ mit *e* = 3,15 Personentage/t und *t*<sub>0</sub> = 900 t je Gasse. Steigt die T
 | 4 | Einmessen und Vorbereiten der Stützen | 0,10 |
 | 5 | Vormontage der Stützen | 0,12 |
 
-Hinzu kommen Kranführer, Hilfskräfte für Vermessung und Stapler, die Miete von Turmdreh- oder Mobilkran und Handwerkzeug. Die Dauer ergibt sich aus den Personentagen geteilt durch eine übliche Monatskapazität von 1.440, mindestens aber drei Monate. Je zwei Gassen wird ein Kran angenommen.
+Hinzu kommen Kranführer, Hilfskräfte für Vermessung und Stapler, die Miete von Turmdreh- oder Mobilkran und Handwerkzeug. Die Dauer ergibt sich aus den Personentagen geteilt durch eine übliche Monatskapazität von 1.440, mindestens aber 3 Monate. Je 2 Gassen wird ein Kran angenommen.
 
 ### Automation
 
@@ -134,7 +134,7 @@ Das Modell wurde mit dem Beispiel aus Tabelle 3 gerechnet. Der Fall ist angenomm
 | Palettenplätze / Regalstützen | 22.000 / 1.400 (4 Anker je Stütze) |
 | Fördertechnik / Bodenschiene | 350 m Palettenförderer / 560 m |
 | Gerät / Software / Brandschutz | Einfachtief / WCS + ERP / Decke + im Regal |
-| Schichten | Zwei Schichten mit Sonntag und Überstunden |
+| Schichten | 2 Schichten mit Sonntag und Überstunden |
 | Preisstand / Kurs | 18.12.2026 / 55,00 TL/€ |
 | Nicht enthalten | Dach und Wände, Planung, Bodenplatte, Grundstück, Bürogebäude, Gewinn, MwSt. |
 
@@ -158,7 +158,7 @@ Der Anteil von 61 % für die Stahlkonstruktion zeigt, dass die Kosten in diesem
 
 Derselbe Fall wurde auch in Version v11 des Rechners gerechnet. Tonnage, Gassen, Grundfläche, Paletten, Stützen, Schiene, Fördertechnik und der Kurs von 55,00 TL/€ sind gleich; Hülle und Planung sind ausgeschaltet. Mit diesen Eingaben ergibt der Rechner 11.878.847 €, also 1.580.621 € (15,3 %) mehr als diese Arbeit.
 
-<div class="tbl-cap">Tabelle 5. Zwei Versionen, derselbe Fall (ohne Gewinn und MwSt.)</div>
+<div class="tbl-cap">Tabelle 5. 2 Versionen, derselbe Fall (ohne Gewinn und MwSt.)</div>
 
 | Kennzahl | Diese Arbeit (17 Positionen) | Rechner v11 (109 Positionen) |
 |---|---:|---:|
@@ -205,7 +205,7 @@ Schließlich liegen die Ebenheitstoleranzen des Bodens (EN 15620 [8]) und ihre W
 
 Geplante Arbeiten für spätere Versionen:
 
-1. Die Beiwerte an Istkosten von mindestens drei fertigen Projekten abgleichen und den Anteil geprüfter Daten angeben.
+1. Die Beiwerte an Istkosten von mindestens 3 fertigen Projekten abgleichen und den Anteil geprüfter Daten angeben.
 2. Ein Teilmodell ergänzen, das die Tonnage aus Palettenmaß, Lastklasse und Höhe schätzt.
 3. Die Zahl der Geräte aus dem stündlichen Durchsatz nach den Spielzeitregeln der FEM 9.851 ableiten.
 4. Die Einzelschätzung durch eine Spanne aus einer Monte-Carlo-Simulation ersetzen.

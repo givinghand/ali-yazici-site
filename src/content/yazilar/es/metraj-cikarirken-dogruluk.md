@@ -1,25 +1,25 @@
 ---
-title: "Conciliar dos mediciones del mismo muro"
+title: "Conciliar 2 mediciones del mismo muro"
 seo: "Medición exacta: cantidades sin errores"
-description: "Encuentre la diferencia entre dos mediciones de un muro: revise el hueco de la puerta, la revisión del plano y la regla de medición."
-answer: "Antes de interpretar la diferencia entre dos mediciones, compruebe que ambas usan la misma revisión del plano y la misma regla. En el ejemplo un muro se mide en 16,80 m² y 16,74 m²; descontada la puerta quedan netos 14,60 y 14,54 m², un 0,4 % de diferencia. Una medición fiable necesita descripciones y reglas escritas, una hoja que se pueda seguir y la revisión de otra persona."
+description: "Encuentre la diferencia entre 2 mediciones de un muro: revise el hueco de la puerta, la revisión del plano y la regla de medición."
+answer: "Antes de interpretar la diferencia entre 2 mediciones, compruebe que ambas usan la misma revisión del plano y la misma regla. En el ejemplo un muro se mide en 16,80 m² y 16,74 m²; descontada la puerta quedan netos 14,60 y 14,54 m², un 0,4 % de diferencia. Una medición fiable necesita descripciones y reglas escritas, una hoja que se pueda seguir y la revisión de otra persona."
 date: 2026-03-06
 updated: 2026-12-22
 category: Maliyet
 tags: [medición, oficina técnica, presupuesto, certificación de obra]
 ---
 
-La primera medición de un muro dio 16,80 m² y la segunda 16,74 m². Antes de descontar la puerta, compare la revisión del plano y las longitudes tomadas. La diferencia neta solo significa algo si las dos siguen la misma regla.
+La primera medición de un muro dio 16,80 m² y la segunda 16,74 m². Antes de descontar la puerta, compare la revisión del plano y las longitudes tomadas. La diferencia neta solo significa algo si las 2 siguen la misma regla.
 
 Un error de cantidad puede afectar a la oferta, al pedido y a la próxima certificación. Por eso las comprobaciones de abajo se hacen mientras se mide.
 
 ## 1. Primero las partidas
 
-Antes de medir, las partidas y sus descripciones deben estar claras. Si el mismo trabajo se mide en dos partidas, se cuenta dos veces; una partida mal descrita se mide de menos o de más. La descripción debe decir qué incluye y qué no (por ejemplo, si el encofrado va dentro del hormigón).
+Antes de medir, las partidas y sus descripciones deben estar claras. Si el mismo trabajo se mide en 2 partidas, se cuenta 2 veces; una partida mal descrita se mide de menos o de más. La descripción debe decir qué incluye y qué no (por ejemplo, si el encofrado va dentro del hormigón).
 
 ## 2. Escribir la regla
 
-Las reglas de descuento de huecos, solapes, mermas y cruce de viga y losa deben aplicarse igual en todas las obras. Si no están escritas, dos ingenieros sacarán resultados distintos del mismo plano. Reúna las reglas en una página y adjúntela a la hoja de medición.
+Las reglas de descuento de huecos, solapes, mermas y cruce de viga y losa deben aplicarse igual en todas las obras. Si no están escritas, 2 ingenieros sacarán resultados distintos del mismo plano. Reúna las reglas en una página y adjúntela a la hoja de medición.
 
 ## 3. La hoja de medición
 
@@ -27,7 +27,7 @@ En una buena hoja se puede seguir cada fila: **n.º de plano, eje/planta, descri
 
 ### Un muro con hueco de puerta
 
-Dos personas miden el mismo muro. Tiene 6,00 m de largo y 2,80 m de alto, con una puerta de 1,00 × 2,20 m. La segunda obtiene una superficie de 16,74 m².
+2 personas miden el mismo muro. Tiene 6,00 m de largo y 2,80 m de alto, con una puerta de 1,00 × 2,20 m. La segunda obtiene una superficie de 16,74 m².
 
 | Concepto | Cálculo | Unidad | Primera medición | Segunda medición | Diferencia |
 |---|---|---|---:|---:|---:|
@@ -37,7 +37,7 @@ Dos personas miden el mismo muro. Tiene 6,00 m de largo y 2,80 m de alto, con un
 
 La diferencia es de 0,06 m², un 0,4 %. Si el límite aceptado es el 1 %, la fila vale; si no, se vuelve al plano en vez de sacar la media.
 
-**[Descargar la plantilla de medición (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: este muro está en las dos primeras filas de la hoja «Metraj»; el descuento se anota con signo menos y la columna de la segunda medición compara la diferencia con el límite. No todos los huecos se descuentan; la regla del contrato dice desde qué tamaño. Un muro medido con dos reglas está en el [ejemplo del encofrado](/es/posts/formwork-measurement-two-rules).
+**[Descargar la plantilla de medición (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: este muro está en las 2 primeras filas de la hoja «Metraj»; el descuento se anota con signo menos y la columna de la segunda medición compara la diferencia con el límite. No todos los huecos se descuentan; la regla del contrato dice desde qué tamaño. Un muro medido con 2 reglas está en el [ejemplo del encofrado](/es/posts/formwork-measurement-two-rules).
 
 ## 4. Comprobaciones cruzadas
 

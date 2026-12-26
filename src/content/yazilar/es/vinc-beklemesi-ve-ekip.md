@@ -1,8 +1,8 @@
 ---
-title: "La grúa esperó dos horas. ¿Y la cuadrilla?"
+title: "La grúa esperó 2 horas. ¿Y la cuadrilla?"
 seo: "Espera de grúa, horas de trabajo y efecto en el programa"
-description: "Separe horas de grúa, horas de trabajo y efecto en el programa en una parada de dos horas. En el ejemplo la cuadrilla esperó 11,5 horas de trabajo, no 16."
-answer: "La espera de la grúa, la de la cuadrilla y el retraso del proyecto son tres cifras distintas. En el ejemplo la grúa estuvo parada 2 horas; tres de los ocho trabajadores pasaron a otra tarea a la media hora, así que la cuadrilla esperó 11,5 horas de trabajo y no 16. Si el proyecto va con retraso depende de la holgura del trabajo sin terminar y solo se sabe al final del turno."
+description: "Separe horas de grúa, horas de trabajo y efecto en el programa en una parada de 2 horas. En el ejemplo la cuadrilla esperó 11,5 horas de trabajo, no 16."
+answer: "La espera de la grúa, la de la cuadrilla y el retraso del proyecto son 3 cifras distintas. En el ejemplo la grúa estuvo parada 2 horas; 3 de los 8 trabajadores pasaron a otra tarea a la media hora, así que la cuadrilla esperó 11,5 horas de trabajo y no 16. Si el proyecto va con retraso depende de la holgura del trabajo sin terminar y solo se sabe al final del turno."
 date: 2026-12-22
 category: Planlama
 tags: [tiempo de espera, horas de trabajo, parte diario, camino crítico, grúa, montaje, ampliación de plazo]
@@ -14,11 +14,11 @@ Las horas, la cuadrilla y el programa de este ejemplo son inventados. No se ha u
 
 ## El trabajo se paró a las 10:00
 
-A las 12:00 la grúa volvió a funcionar. Es fácil escribir «dos horas perdidas» en el parte y seguir. Pero ¿cómo sabrá quien revise los partes de horas a fin de mes quién hizo qué en esas dos horas?
+A las 12:00 la grúa volvió a funcionar. Es fácil escribir «2 horas perdidas» en el parte y seguir. Pero ¿cómo sabrá quien revise los partes de horas a fin de mes quién hizo qué en esas 2 horas?
 
-## Tres personas cambiaron de tarea
+## 3 personas cambiaron de tarea
 
-La primera media hora esperaron los ocho. A las 10:30 se asignó a tres de ellos otro trabajo previsto para el mismo turno. Los cinco restantes esperaron hasta el mediodía. El gruista no se cuenta en esta cuadrilla de ocho.
+La primera media hora esperaron los 8. A las 10:30 se asignó a 3 de ellos otro trabajo previsto para el mismo turno. Los 5 restantes esperaron hasta el mediodía. El gruista no se cuenta en esta cuadrilla de 8.
 
 | Hora | Esperando | Duración | Espera total |
 |---|---:|---:|---:|
@@ -28,11 +28,11 @@ La primera media hora esperaron los ocho. A las 10:30 se asignó a tres de ellos
 
 ## ¿Y si hubiéramos escrito 16?
 
-Habríamos sumado las 4,5 horas de trabajo que tres personas dedicaron a otra cosa. Por eso «espera de la grúa: 2 horas» y «espera de la cuadrilla: 11,5 horas de trabajo» van en líneas separadas. Tampoco deben contarse dos veces otras paradas del mismo periodo.
+Habríamos sumado las 4,5 horas de trabajo que 3 personas dedicaron a otra cosa. Por eso «espera de la grúa: 2 horas» y «espera de la cuadrilla: 11,5 horas de trabajo» van en líneas separadas. Tampoco deben contarse 2 veces otras paradas del mismo periodo.
 
 ## Paradas que coinciden
 
-Esa mañana, entre las 11:15 y las 11:45, el viento también superó el límite de izado. La grúa ya estaba averiada. Las dos causas van en el parte; el tiempo se cuenta una vez:
+Esa mañana, entre las 11:15 y las 11:45, el viento también superó el límite de izado. La grúa ya estaba averiada. Las 2 causas van en el parte; el tiempo se cuenta una vez:
 
 | Causa | Inicio–fin | Duración | Sumado a la espera de la grúa | Sumado a la espera de la cuadrilla |
 |---|---|---:|---:|---:|
@@ -44,9 +44,9 @@ Conserve de todos modos la fila del viento. Aun con la grúa en marcha no se hab
 
 ## ¿Se movió la fecha final?
 
-Para saberlo, mire cuántos izados se completaron al final del turno y cuándo pudo empezar la actividad siguiente. Abra el programa vigente. ¿Tenía holgura el trabajo? ¿Se terminó lo pendiente en el turno siguiente? Sin esos datos, no anote dos horas como retraso del proyecto.
+Para saberlo, mire cuántos izados se completaron al final del turno y cuándo pudo empezar la actividad siguiente. Abra el programa vigente. ¿Tenía holgura el trabajo? ¿Se terminó lo pendiente en el turno siguiente? Sin esos datos, no anote 2 horas como retraso del proyecto.
 
-Las mismas dos horas pueden tener tres resultados. Digamos que había 24 izados previstos y se hicieron 20 al final del turno:
+Las mismas 2 horas pueden tener 3 resultados. Digamos que había 24 izados previstos y se hicieron 20 al final del turno:
 
 | Situación | ¿Qué pasó al día siguiente? | Efecto en la fecha final |
 |---|---|---|
@@ -58,16 +58,16 @@ La ampliación de plazo se discute en el tercer caso. En el segundo la fecha fin
 
 ## Qué escribir en el parte
 
-> Sin izados entre las 10:00 y las 12:00. Tres personas pasaron a otro trabajo a las 10:30. Grúa en marcha desde las 12:00. Espera de la cuadrilla: 11,5 horas de trabajo. El efecto en el programa se valorará al final del turno.
+> Sin izados entre las 10:00 y las 12:00. 3 personas pasaron a otro trabajo a las 10:30. Grúa en marcha desde las 12:00. Espera de la cuadrilla: 11,5 horas de trabajo. El efecto en el programa se valorará al final del turno.
 
 Junto a esa línea, añada:
 
 - cómo está alquilada la grúa (por horas o por meses) y el número del parte de avería,
-- los nombres de las tres personas que cambiaron y el eje en que trabajaron,
+- los nombres de las 3 personas que cambiaron y el eje en que trabajaron,
 - los izados previstos y hechos al final del turno,
 - quién valorará el efecto en el programa y qué día.
 
-Use la [plantilla de parte diario](/es/templates/daily-site-report) para el registro y el [programa a tres semanas](/es/templates/three-week-look-ahead) para reprogramar los cuatro izados pendientes.
+Use la [plantilla de parte diario](/es/templates/daily-site-report) para el registro y el [programa a 3 semanas](/es/templates/three-week-look-ahead) para reprogramar los 4 izados pendientes.
 
 ## Preguntas frecuentes
 
@@ -75,10 +75,10 @@ Use la [plantilla de parte diario](/es/templates/daily-site-report) para el regi
 Las horas de trabajo son una cantidad, no un coste. La causa de la parada y la cláusula de esperas del contrato deciden si se pagan. Anote la cantidad y tome el precio del contrato.
 
 **¿Por qué no se cuenta el gruista?**
-En este ejemplo va incluido en el alquiler de la grúa. Si el suyo se paga aparte, póngalo en otra línea; sumarlo a la cuadrilla podría suponer pagarlo dos veces.
+En este ejemplo va incluido en el alquiler de la grúa. Si el suyo se paga aparte, póngalo en otra línea; sumarlo a la cuadrilla podría suponer pagarlo 2 veces.
 
 **¿Hay que anotar también las paradas cortas?**
-Sí. Cinco paradas de diez minutos parecen poca cosa una a una, pero juntas son cerca de una décima parte de un turno de ocho horas. Acuerde un mínimo con su equipo y aplique el mismo cada día.
+Sí. 5 paradas de 10 minutos parecen poca cosa una a una, pero juntas son cerca de una décima parte de un turno de 8 horas. Acuerde un mínimo con su equipo y aplique el mismo cada día.
 
 ## Fuentes
 

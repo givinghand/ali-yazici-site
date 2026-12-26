@@ -24,7 +24,7 @@ Pas tout, mais pas rien non plus. Avancez ligne par ligne : qu’a-t-on essayé
 
 Un procès-verbal FAT raccourcit le SAT ; il ne le remplace pas. Pour cela, il doit dire ce qui a été essayé et dans quelles conditions. Un formulaire qui porte seulement « conforme » ne sert à rien sur site.
 
-## Quatre questions de changement
+## 4 questions de changement
 
 Pour chaque point clos en usine, demandez sur site :
 
@@ -33,7 +33,7 @@ Pour chaque point clos en usine, demandez sur site :
 3. **Même charge ?** Le type de palette, la hauteur de charge et le poids correspondent-ils à l’essai en usine ?
 4. **Même interface ?** L’équipement en amont ou en aval, le niveau, la vitesse ou la liste des signaux ont-ils changé ?
 
-Si les quatre réponses sont « identique », le point reste clos. Si l’une est « changé », notez quelle mesure est touchée.
+Si les 4 réponses sont « identique », le point reste clos. Si l’une est « changé », notez quelle mesure est touchée.
 
 ## Exemple : contrôle de gabarit
 
@@ -47,7 +47,7 @@ Le portique de contrôle a été essayé en usine avec une palette de 1 200 ×
 | Lire le code-barres | 100 étiquettes sur 100 lues | Mêmes étiquettes, même lecteur | Non refait, le procès-verbal FAT vaut |
 | Cadre du portique aux cotes du plan | Relevé dimensionnel, n° de série BK-07 | Même numéro de série, pas de dégât de transport | Contrôle visuel, le procès-verbal FAT vaut |
 
-Sur cinq points d’un même portique, deux sont restés tels quels, un a été refait en version courte, un en entier, et un a été essayé pour la première fois sur site. « Le contrôle de gabarit a été refait » efface cette distinction.
+Sur 5 points d’un même portique, 2 sont restés tels quels, un a été refait en version courte, un en entier, et un a été essayé pour la première fois sur site. « Le contrôle de gabarit a été refait » efface cette distinction.
 
 ## Décider d’un nouvel essai
 
@@ -65,7 +65,7 @@ Ne décidez pas seul de réduire le nombre d’essais. Écrivez la raison et fai
 
 - le rapport FAT, avec numéro de série et version logicielle,
 - la liste des pièces et réglages changés après l’expédition,
-- le tableau à quatre colonnes ci-dessus, une ligne par exigence,
+- le tableau à 4 colonnes ci-dessus, une ligne par exigence,
 - les résultats bruts des essais refaits, échecs compris,
 - les points ouverts et leur numéro dans la [liste des réserves](/fr/templates/snag-list).
 
@@ -80,4 +80,4 @@ Non. Cherchez dans la note de version les fonctions modifiées et refaites les e
 Cela peut suffire, mais c’est plus long et les défauts se corrigent sur site. Une pièce remplacée en un jour à l’usine peut devenir une attente de livraison. Prévoyez ce temps dans le plan SAT.
 
 **Qui clôt un point refusé sur site ?**
-L’entreprise qui a réparé le déclare « corrigé » ; la personne habilitée qui a assisté au nouvel essai le signe. Gardez les deux étapes séparées dans la liste.
+L’entreprise qui a réparé le déclare « corrigé » ; la personne habilitée qui a assisté au nouvel essai le signe. Gardez les 2 étapes séparées dans la liste.

@@ -8,7 +8,7 @@ category: Maliyet
 tags: [AS/RS, shuttle, estantería shuttle, almacén, estanterías]
 ---
 
-En un almacén con transelevadores trabaja una máquina por pasillo; si está ocupada, el palé siguiente espera. El almacén con shuttles reparte ese trabajo entre los niveles. En cinco niveles pueden trabajar cinco vehículos a la vez. Entonces el límite lo pone el elevador.
+En un almacén con transelevadores trabaja una máquina por pasillo; si está ocupada, el palé siguiente espera. El almacén con shuttles reparte ese trabajo entre los niveles. En 5 niveles pueden trabajar 5 vehículos a la vez. Entonces el límite lo pone el elevador.
 
 ## Cómo funciona
 
@@ -19,14 +19,14 @@ En un almacén con transelevadores trabaja una máquina por pasillo; si está oc
 3. El **shuttle** sale del carro, entra en el canal bajo el palé y lo deja en el sitio libre.
 4. La salida sigue el orden contrario.
 
-Algunos sistemas no tienen carro; un shuttle de cuatro direcciones circula por el pasillo y por el canal. En el cálculo previo, ambos se cuentan como vehículos por nivel más elevadores.
+Algunos sistemas no tienen carro; un shuttle de 4 direcciones circula por el pasillo y por el canal. En el cálculo previo, ambos se cuentan como vehículos por nivel más elevadores.
 
 ## Medidas del módulo
 
 <div data-gorsel="asrs-mekik-modul"></div>
 
 - **Profundidad del canal:** número de palés seguidos. Es la decisión más importante de este tipo y va de unos pocos palés a 20.
-- **Ancho del canal:** un palé más la holgura de los carriles a ambos lados. No hay tres palés por módulo como con el transelevador; cada canal tiene sus carriles.
+- **Ancho del canal:** un palé más la holgura de los carriles a ambos lados. No hay 3 palés por módulo como con el transelevador; cada canal tiene sus carriles.
 - **Paso entre niveles:** altura del palé y su carga más la del shuttle y el carril. Por eso es algo mayor con el mismo palé.
 - **Ancho de pasillo:** según el ancho del carro y del palé.
 

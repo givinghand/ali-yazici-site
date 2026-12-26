@@ -11,7 +11,7 @@ tags: [progress-payment, technical-office, quantities, basics, subcontractor]
 
 If 80 m³ of concrete had been measured by the end of last month and 110 m³ by the end of this one, the difference is 30 m³. If the unit rate has not changed, multiply that quantity by the rate to get the gross value of the period.
 
-The Turkish word is **hakediş**. Depending on the stage, hakediş can refer to an application for payment, a valuation or the amount certified. We follow the logic of this concrete item first, then a three-month table for a blockwork item.
+The Turkish word is **hakediş**. Depending on the stage, hakediş can refer to an application for payment, a valuation or the amount certified. We follow the logic of this concrete item first, then a 3-month table for a blockwork item.
 
 ## Why progress payments exist
 
@@ -43,13 +43,13 @@ Take a blockwork package. The contract says **1 m² of wall = 1,000 TL**, with 5
 | No. 2 (February) | 2,000 m² | 2,000,000 TL | 800,000 TL | 1,200,000 TL |
 | No. 3 (March) | 3,100 m² | 3,100,000 TL | 2,000,000 TL | 1,100,000 TL |
 
-Now read the first two periods of the same item cell by cell. Blue is the total to date, orange the total of the previous payment, green the difference:
+Now read the first 2 periods of the same item cell by cell. Blue is the total to date, orange the total of the previous payment, green the difference:
 
 <figure class="hk"><table><thead><tr><th>Item Y.01</th><th>Cumulative</th><th>Previous</th><th>This period</th></tr></thead><tbody><tr><th scope="row">Period 1</th><td class="k">800 m²<br>TRY 800,000</td><td class="p">0 m²<br>TRY 0</td><td class="b">800 m²<br>TRY 800,000</td></tr><tr><th scope="row">Period 2</th><td class="k">2,000 m²<br>TRY 2,000,000</td><td class="p">800 m²<br>TRY 800,000</td><td class="b">1,200 m²<br>TRY 1,200,000</td></tr></tbody></table><figcaption>The blue cell of period 1 moves to the orange cell in period 2. The green cell is never typed by hand.</figcaption></figure>
 
 If a 50 m² error from February is found in March, the cumulative quantity is corrected and the difference is reflected in this month's amount.
 
-March in three lines:
+March in 3 lines:
 
 | March payment | Quantity | Amount |
 |---|---:|---:|

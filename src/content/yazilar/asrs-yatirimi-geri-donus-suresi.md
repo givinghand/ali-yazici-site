@@ -11,7 +11,7 @@ tags: [AS/RS, otomatik-depo, geri-dönüş, yatırım, maliyet]
 
 Klasik depo 13 milyon, otomatik depo 21,5 milyon avroya kurulabiliyorsa karar için aradaki **8,5 milyon avroya** bakarım. Yıllık net tasarruf 1.632.000 avro olduğunda bu fark yaklaşık **5,2 yılda** geri kazanılır.
 
-Aynı tasarrufu otomatik deponun bütün bedeline bölerseniz 13,2 yıl çıkar. İki sayı iki ayrı sorunun cevabıdır: biri otomasyon için ödenen farkı, öteki toplam yatırımı ölçer. Teklif ya da sunum okurken önce hangisinin kullanıldığını sorun.
+Aynı tasarrufu otomatik deponun bütün bedeline bölerseniz 13,2 yıl çıkar. 2 sayı 2 ayrı sorunun cevabıdır: biri otomasyon için ödenen farkı, öteki toplam yatırımı ölçer. Teklif ya da sunum okurken önce hangisinin kullanıldığını sorun.
 
 Buradaki bütün tutarlar yöntemi anlatmak için seçilmiş **örnek değerlerdir**; belirli bir projeye ait değildir.
 
@@ -19,7 +19,7 @@ Buradaki bütün tutarlar yöntemi anlatmak için seçilmiş **örnek değerlerd
 
 **Basit geri ödeme süresi = ek yatırım ÷ net yıllık tasarruf**
 
-- **Ek yatırım** = otomatik deponun bedeli − alternatif deponun bedeli. İki teklif aynı kapasiteyi ve hizmet düzeyini karşılamalı; arazi, bina ve vergiler iki tarafta da aynı kapsamda tutulmalıdır.
+- **Ek yatırım** = otomatik deponun bedeli − alternatif deponun bedeli. 2 teklif aynı kapasiteyi ve hizmet düzeyini karşılamalı; arazi, bina ve vergiler 2 tarafta da aynı kapsamda tutulmalıdır.
 - **Net yıllık tasarruf** = yıllık tasarruflar − otomasyonun getirdiği yeni yıllık giderler.
 - Fark sıfır ya da negatifse otomasyon için ek yatırım gerekmiyor demektir; o zaman yalnızca işletme giderleri karşılaştırılır.
 
@@ -27,7 +27,7 @@ Sonuç yıl cinsinden bir süredir. Yüzdeyle ifade edilen yatırım getirisiyle
 
 ## Örnek girdiler
 
-55.000 paletlik bir ihtiyaç için iki seçenek karşılaştırılıyor: raf taşıyıcılı AS/RS ve forkliftli klasik depo.
+55.000 paletlik bir ihtiyaç için 2 seçenek karşılaştırılıyor: raf taşıyıcılı AS/RS ve forkliftli klasik depo.
 
 | Yatırım | Tutar |
 |---|---:|
@@ -56,16 +56,16 @@ Net yıllık tasarruf 2.016.000 − 384.000 = **1.632.000 €**. Geri ödeme 8.5
 
 ## Paranın zaman değeri
 
-Basit hesap, beşinci yılda gelen avroyu bugünkü avroyla eşit sayar. Yıllık %8 iskonto oranıyla aynı fark **7,0 yılda** geri kazanılır. Raporda iki süreyi ayrı satırlarda ve adlarıyla verin.
+Basit hesap, 5. yılda gelen avroyu bugünkü avroyla eşit sayar. Yıllık %8 iskonto oranıyla aynı fark **7,0 yılda** geri kazanılır. Raporda 2 süreyi ayrı satırlarda ve adlarıyla verin.
 
 ## Talep değişirse
 
 - **Talep düşerse:** Düşük hareket hacminde işçilik tasarrufu da küçülür. Depo beklenen hareketin yarısında çalışırsa 34 kişilik tasarruf 17 kişiye iner, bakım ve yazılım gideri ise neredeyse hiç değişmez.
-- **Kapasiteye ulaşılırsa:** Tasarruf artmayı bırakır. 6 makine, makine başına saatte 50 hareket ve %85 kullanımla sınır saatte 255 harekettir. Satış tahmini bunun iki katını gösterse de tasarruf 255 harekette durur; fazlası için yeni koridor ya da ikinci vardiya gerekir.
+- **Kapasiteye ulaşılırsa:** Tasarruf artmayı bırakır. 6 makine, makine başına saatte 50 hareket ve %85 kullanımla sınır saatte 255 harekettir. Satış tahmini bunun 2 katını gösterse de tasarruf 255 harekette durur; fazlası için yeni koridor ya da 2. vardiya gerekir.
 
 Çevrim ve makine sayısının nasıl hesaplandığı [AS/RS nedir?](/yazilar/asrs-nedir) yazısında.
 
-## Beş senaryo
+## 5 senaryo
 
 | Senaryo | Tasarruf | Gider | Net | Geri ödeme |
 |---|---:|---:|---:|---:|
@@ -84,7 +84,7 @@ Bu örnekte süreyi en çok **alan bedeli** değiştiriyor. Arsanın pahalı old
 ## Hesaba girmeyenler
 
 - **Depolama dışındaki etkiler:** Soğuk havada enerji, ilaçta izlenebilirlik gibi kalemler ancak ölçülebiliyorsa yazılmalı.
-- **Geçiş dönemi:** Devreye alma sırasında iki depo birlikte çalışır; birkaç aylık çift kira ek yatırıma eklenir.
+- **Geçiş dönemi:** Devreye alma sırasında 2 depo birlikte çalışır; birkaç aylık çift kira ek yatırıma eklenir.
 - **Duruş riski:** Sistem kullanılabilirliği hedefi %98 ise kalan %2 için elle çalışma planı ve bedeli yazılmalı.
 - **Vergi ve teşvik:** Yatırım teşviki süreyi kısaltabilir. Kesinleşmeden temel senaryoya koymayın.
 
@@ -100,7 +100,7 @@ Bu örnekte süreyi en çok **alan bedeli** değiştiriyor. Arsanın pahalı old
 ## Sık sorulan sorular
 
 **AS/RS kaç yılda kendini öder?**
-Tek bir cevap yok. Bu yazıdaki örnekte girdiler değiştikçe 5 yıldan 32 yıla kadar uzuyor, bir senaryoda ek yatırım kendini hiç geri ödemiyor. Belirleyici üç girdi arsa bedeli, vardiya sayısı ve palet hareketidir.
+Tek bir cevap yok. Bu yazıdaki örnekte girdiler değiştikçe 5 yıldan 32 yıla kadar uzuyor, bir senaryoda ek yatırım kendini hiç geri ödemiyor. Belirleyici 3 girdi arsa bedeli, vardiya sayısı ve palet hareketidir.
 
 **Bakım gideri ne kadar alınmalı?**
 Tedarikçiden yıllık bakım sözleşmesi teklifi isteyin. Teklif yokken otomasyon bedelinin yüzdesiyle başlamak bir varsayımdır ve öyle yazılmalıdır.

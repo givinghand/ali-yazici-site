@@ -1,8 +1,8 @@
 ---
-title: "Seven checks before submitting a payment application"
+title: "7 checks before submitting a payment application"
 seo: "7 mistakes in preparing progress payments"
-description: "Seven payment mistakes from quantities to the ERP entry. Check measurement sheets and deductions before sending the file for approval."
-answer: "Check seven points before sending the file for approval: quantities against site measurements, signed measurement sheets, the cumulative calculation, contract-specific deductions, written approval of variations, the month of the price adjustment and the cost entry. For each item, look at the measurement first, then the signed sheet and the contract line."
+description: "7 payment mistakes from quantities to the ERP entry. Check measurement sheets and deductions before sending the file for approval."
+answer: "Check 7 points before sending the file for approval: quantities against site measurements, signed measurement sheets, the cumulative calculation, contract-specific deductions, written approval of variations, the month of the price adjustment and the cost entry. For each item, look at the measurement first, then the signed sheet and the contract line."
 date: 2026-04-10
 updated: 2026-12-22
 category: Planlama
@@ -11,7 +11,7 @@ tags: [progress-payment, technical-office, subcontractor, quantity-takeoff]
 
 While reviewing payment applications from 84 subcontractors, I learned to check measurement records before reconciling totals. For each item, look at the measurement first, then the signed sheet and the contract line.
 
-The seven mistakes below appear when one step of that order is skipped.
+The 7 mistakes below appear when one step of that order is skipped.
 
 <nav class="dz" aria-label="Jump to"><a href="#2-late-measurement-sheets">Go to measurement sheets</a><a href="#4-deductions-by-habit">Go to deductions</a></nav>
 
@@ -65,13 +65,13 @@ Amounts are a worked example for a blockwork item at TRY 1,000/m² and a period 
 |---|---:|---|---|
 | 1. Unverified quantities | 50 m² of wall not built × 1,000 = TRY 50,000 overpaid | Signed measurement sheet | Cumulative quantity 3,100 m² instead of 3,150 |
 | 2. Late measurement sheets | 120 m of covered pipe × 400 = TRY 48,000 unpaid | Measurement and photo taken before covering | Sheet dated in the same week as the work |
-| 3. Thinking monthly | Rounding of 10 m² a month for three months = TRY 30,000 | Cumulative take-off sheet | Previous payment = last approved total |
+| 3. Thinking monthly | Rounding of 10 m² a month for 3 months = TRY 30,000 | Cumulative take-off sheet | Previous payment = last approved total |
 | 4. Deductions by habit | Retention at 10% instead of 5%: TRY 89,500 over-deducted | Deduction clause of the contract | Rate cell set to 5% in the summary |
 | 5. Deferring variations | 120 m of drainage × 850 = TRY 102,000 on hold | Written instruction and approved rate | Status in the variation log: Approved |
 | 6. Forgotten escalation | TRY 3,102,698.82 not claimed in a TRY 10 million period | Index table and work programme | Separate escalation line in the summary |
 | 7. Late ERP entry | TRY 1,790,000 awaiting approval does not appear in that month's cost report | Approved payment cover | Accrual entered on the approval date |
 
-Four of the correcting lines have a place in the **[payment summary template](/sablonlar/hakedis-icmal-sablonu.xlsx)**: cumulative quantity, previous payment, deduction rate and the check column.
+4 of the correcting lines have a place in the **[payment summary template](/sablonlar/hakedis-icmal-sablonu.xlsx)**: cumulative quantity, previous payment, deduction rate and the check column.
 
 ## Checklist
 
@@ -83,7 +83,7 @@ Four of the correcting lines have a place in the **[payment summary template](/s
 - Is the escalation month consistent with the work programme?
 - Have the ERP record and cost code been entered?
 
-The answers to these seven checks show missing documents before the file goes for approval. If an item has no counterpart in your contract (for example no price adjustment), write "not applicable" and note the reason. My planning and payment experience is described in more detail in the [project file](/en/projects/dag-holding).
+The answers to these 7 checks show missing documents before the file goes for approval. If an item has no counterpart in your contract (for example no price adjustment), write "not applicable" and note the reason. My planning and payment experience is described in more detail in the [project file](/en/projects/dag-holding).
 
 ## Frequently asked questions
 

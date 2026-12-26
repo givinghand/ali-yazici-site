@@ -1,8 +1,8 @@
 ---
-title: "Por qué dos métodos de revisión dan importes distintos"
+title: "Por qué 2 métodos de revisión dan importes distintos"
 seo: "¿Cómo se calcula la revisión de precios?"
 description: "¿Por qué difieren el índice general y el ponderado en un pago de 10 millones de TL? El efecto de meses, pesos y redondeo."
-answer: "En la obra pública turca la revisión de precios es F = An × B × (Pn − 1). An es el importe revisable, B un coeficiente fijo (0,90) y Pn la relación de índices. En el método general Pn sale de un índice; en el ponderado, de ocho términos con los pesos del pliego. En el ejemplo de 10 millones de TL la diferencia es de 582.976,35 TL. Qué método se aplica lo deciden el contrato y el pliego."
+answer: "En la obra pública turca la revisión de precios es F = An × B × (Pn − 1). An es el importe revisable, B un coeficiente fijo (0,90) y Pn la relación de índices. En el método general Pn sale de un índice; en el ponderado, de 8 términos con los pesos del pliego. En el ejemplo de 10 millones de TL la diferencia es de 582.976,35 TL. Qué método se aplica lo deciden el contrato y el pliego."
 date: 2026-04-24
 updated: 2026-12-22
 category: Maliyet
@@ -48,7 +48,7 @@ Algunos contratos fijan el **índice general** en lugar de la fórmula ponderada
 
 ## Un ejemplo
 
-Suponga una licitación en noviembre de 2025 y un programa que prevé 10.000.000 TL de obra para noviembre de 2026. La misma certificación da dos resultados según el método:
+Suponga una licitación en noviembre de 2025 y un programa que prevé 10.000.000 TL de obra para noviembre de 2026. La misma certificación da 2 resultados según el método:
 
 | | Índice general | Fórmula ponderada |
 |---|---:|---:|
@@ -65,7 +65,7 @@ Suponga una licitación en noviembre de 2025 y un programa que prevé 10.000.000
 | Pn − 1, tasa de subida | 1,279969 − 1 = 0,279969 |
 | **F = An × B × (Pn − 1)** | **10.000.000 × 0,90 × 0,279969 ≈ 2.519.721 TL** |
 
-Pn está redondeado a seis decimales en la tabla, por eso el cálculo a mano difiere en unas liras; la herramienta usa el coeficiente sin redondear. Compruebe en su pliego cuántos decimales usa el cálculo oficial.
+Pn está redondeado a 6 decimales en la tabla, por eso el cálculo a mano difiere en unas liras; la herramienta usa el coeficiente sin redondear. Compruebe en su pliego cuántos decimales usa el cálculo oficial.
 
 La columna ponderada usa pesos de ejemplo: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (gasóleo) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. La diferencia de 582.976,35 TL aparece porque la cesta de esos pesos subió más deprisa que el índice general; otros pesos pueden invertir el resultado. Lea el método en el contrato, no en el tamaño del resultado.
 
@@ -86,7 +86,7 @@ El signo menos no es un error; indica que el índice ha bajado un 3 % desde el 
 
 1. **Usar el índice del mes de pago.** Cuenta el mes del programa. Si el retraso es culpa del contratista, se aplica el **menor** de los índices del mes previsto y del real.
 2. **Calcular con pesos de ejemplo.** Los coeficientes son parte del contrato; solo valen los del pliego.
-3. **Leer la fila equivocada.** Un código de fila corrido en los subsectores es un error frecuente. Dos personas deben comprobar que cada mes se lee la misma tabla y la misma fila.
+3. **Leer la fila equivocada.** Un código de fila corrido en los subsectores es un error frecuente. 2 personas deben comprobar que cada mes se lee la misma tabla y la misma fila.
 4. **Tomar el mes del contrato como base.** El mes base es el de la fecha de licitación (oferta).
 5. **Dejar la revisión fuera de la caja.** Con inflación alta puede ser una parte notable del pago; si no está en el plan de financiación, el circulante se ahoga sin aviso.
 

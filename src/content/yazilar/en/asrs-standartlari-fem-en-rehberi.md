@@ -131,7 +131,7 @@ An AS/RS is **machinery** and must carry a CE mark. The [Machinery Directive 200
 
 ## 4. Fire and sprinklers
 
-Three sources are common in sprinkler design for high-bay warehouses:
+3 sources are common in sprinkler design for high-bay warehouses:
 
 - **EN 12845:** European sprinkler design, installation and maintenance standard
 - **FM data sheets (especially DS 8-9):** insurer FM's in-rack sprinkler rules; [free access](https://www.fm.com/resources/fm-data-sheets)

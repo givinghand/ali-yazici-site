@@ -1,8 +1,8 @@
 ---
-title: "La grue a attendu deux heures. Et l’équipe ?"
+title: "La grue a attendu 2 heures. Et l’équipe ?"
 seo: "Attente de grue, heures de travail et effet sur le planning"
-description: "Séparez heures de grue, heures de travail et effet sur le planning pour un arrêt de deux heures. Dans l’exemple, l’équipe a attendu 11,5 heures de travail, pas 16."
-answer: "L’attente de la grue, celle de l’équipe et le retard du projet sont trois chiffres différents. Dans l’exemple, la grue est restée arrêtée 2 heures ; trois des huit ouvriers sont passés à un autre travail au bout d’une demi-heure, l’équipe a donc attendu 11,5 heures de travail et non 16. Savoir si le projet est en retard dépend de la marge du travail inachevé et ne se sait qu’en fin de poste."
+description: "Séparez heures de grue, heures de travail et effet sur le planning pour un arrêt de 2 heures. Dans l’exemple, l’équipe a attendu 11,5 heures de travail, pas 16."
+answer: "L’attente de la grue, celle de l’équipe et le retard du projet sont 3 chiffres différents. Dans l’exemple, la grue est restée arrêtée 2 heures ; 3 des 8 ouvriers sont passés à un autre travail au bout d’une demi-heure, l’équipe a donc attendu 11,5 heures de travail et non 16. Savoir si le projet est en retard dépend de la marge du travail inachevé et ne se sait qu’en fin de poste."
 date: 2026-12-22
 category: Planlama
 tags: [temps d’attente, heures de travail, rapport journalier, chemin critique, grue, montage, prolongation de délai]
@@ -14,11 +14,11 @@ Les horaires, l’effectif et le planning de cet exemple sont fictifs. Aucun rel
 
 ## Le travail s’arrête à 10:00
 
-À 12:00, la grue repart. Il est facile d’écrire « deux heures perdues » dans le rapport et de passer à la suite. Mais comment la personne qui contrôle les pointages en fin de mois saura-t-elle qui a fait quoi pendant ces deux heures ?
+À 12:00, la grue repart. Il est facile d’écrire « 2 heures perdues » dans le rapport et de passer à la suite. Mais comment la personne qui contrôle les pointages en fin de mois saura-t-elle qui a fait quoi pendant ces 2 heures ?
 
-## Trois personnes sont parties ailleurs
+## 3 personnes sont parties ailleurs
 
-Pendant la première demi-heure, les huit ont attendu. À 10:30, trois d’entre elles ont été affectées à un autre travail prévu pour le même poste. Les cinq autres ont attendu jusqu’à midi. Le grutier n’est pas compté dans cette équipe de huit.
+Pendant la première demi-heure, les 8 ont attendu. À 10:30, 3 d’entre elles ont été affectées à un autre travail prévu pour le même poste. Les 5 autres ont attendu jusqu’à midi. Le grutier n’est pas compté dans cette équipe de 8.
 
 | Heure | En attente | Durée | Attente totale |
 |---|---:|---:|---:|
@@ -28,11 +28,11 @@ Pendant la première demi-heure, les huit ont attendu. À 10:30, trois d’entre
 
 ## Et si nous avions écrit 16 ?
 
-Nous aurions ajouté les 4,5 heures de travail que trois personnes ont passées à autre chose. C’est pourquoi « attente de la grue : 2 heures » et « attente de l’équipe : 11,5 heures de travail » vont sur des lignes séparées. Les autres arrêts de la même période ne doivent pas non plus être comptés une seconde fois.
+Nous aurions ajouté les 4,5 heures de travail que 3 personnes ont passées à autre chose. C’est pourquoi « attente de la grue : 2 heures » et « attente de l’équipe : 11,5 heures de travail » vont sur des lignes séparées. Les autres arrêts de la même période ne doivent pas non plus être comptés une seconde fois.
 
 ## Des arrêts qui se recouvrent
 
-Ce matin-là, entre 11:15 et 11:45, le vent a aussi dépassé la limite de levage. La grue était déjà en panne. Les deux causes figurent au rapport ; le temps se compte une seule fois :
+Ce matin-là, entre 11:15 et 11:45, le vent a aussi dépassé la limite de levage. La grue était déjà en panne. Les 2 causes figurent au rapport ; le temps se compte une seule fois :
 
 | Cause | Début–fin | Durée | Ajouté à l’attente de la grue | Ajouté à l’attente de l’équipe |
 |---|---|---:|---:|---:|
@@ -44,9 +44,9 @@ Gardez quand même la ligne du vent. Même avec une grue en état de marche, il 
 
 ## La date de fin a-t-elle bougé ?
 
-Pour le savoir, regardez combien de levages étaient faits en fin de poste et quand la tâche suivante a pu commencer. Ouvrez le planning en vigueur. Le travail avait-il de la marge ? Le reste a-t-il été fait au poste suivant ? Sans ces éléments, n’inscrivez pas deux heures comme retard du projet.
+Pour le savoir, regardez combien de levages étaient faits en fin de poste et quand la tâche suivante a pu commencer. Ouvrez le planning en vigueur. Le travail avait-il de la marge ? Le reste a-t-il été fait au poste suivant ? Sans ces éléments, n’inscrivez pas 2 heures comme retard du projet.
 
-Les mêmes deux heures peuvent avoir trois suites. Disons que 24 levages étaient prévus et que 20 étaient faits en fin de poste :
+Les mêmes 2 heures peuvent avoir 3 suites. Disons que 24 levages étaient prévus et que 20 étaient faits en fin de poste :
 
 | Situation | Que s’est-il passé le lendemain ? | Effet sur la date de fin |
 |---|---|---|
@@ -58,16 +58,16 @@ La prolongation de délai se discute dans le troisième cas. Dans le deuxième, 
 
 ## Que noter dans le rapport
 
-> Aucun levage entre 10:00 et 12:00. Trois personnes affectées à un autre travail à 10:30. Grue en marche à partir de 12:00. Attente de l’équipe : 11,5 heures de travail. Effet sur le planning à évaluer en fin de poste.
+> Aucun levage entre 10:00 et 12:00. 3 personnes affectées à un autre travail à 10:30. Grue en marche à partir de 12:00. Attente de l’équipe : 11,5 heures de travail. Effet sur le planning à évaluer en fin de poste.
 
 À côté de cette ligne, ajoutez :
 
 - le mode de location de la grue (à l’heure ou au mois) et le numéro de la fiche de panne,
-- le nom des trois personnes déplacées et l’axe où elles ont travaillé,
+- le nom des 3 personnes déplacées et l’axe où elles ont travaillé,
 - les levages prévus et réalisés en fin de poste,
 - qui évaluera l’effet sur le planning, et quel jour.
 
-Utilisez le [modèle de rapport journalier](/fr/templates/daily-site-report) pour le relevé et le [planning à trois semaines](/fr/templates/three-week-look-ahead) pour reprogrammer les quatre levages restants.
+Utilisez le [modèle de rapport journalier](/fr/templates/daily-site-report) pour le relevé et le [planning à 3 semaines](/fr/templates/three-week-look-ahead) pour reprogrammer les 4 levages restants.
 
 ## Questions fréquentes
 
@@ -75,10 +75,10 @@ Utilisez le [modèle de rapport journalier](/fr/templates/daily-site-report) pou
 Les heures de travail sont une quantité, pas un coût. La cause de l’arrêt et la clause d’attente du contrat décident si elles sont payées. Notez la quantité et prenez le tarif dans le contrat.
 
 **Pourquoi le grutier est-il à part ?**
-Dans cet exemple, il est compris dans la location de la grue. Si le vôtre est payé séparément, mettez-le sur sa propre ligne ; l’ajouter au total de l’équipe pourrait revenir à payer deux fois.
+Dans cet exemple, il est compris dans la location de la grue. Si le vôtre est payé séparément, mettez-le sur sa propre ligne ; l’ajouter au total de l’équipe pourrait revenir à payer 2 fois.
 
 **Faut-il aussi noter les arrêts courts ?**
-Oui. Cinq arrêts de dix minutes semblent anodins un par un, mais ensemble ils font environ un dixième d’un poste de huit heures. Convenez d’un minimum avec votre équipe et appliquez le même chaque jour.
+Oui. 5 arrêts de 10 minutes semblent anodins un par un, mais ensemble ils font environ un dixième d’un poste de 8 heures. Convenez d’un minimum avec votre équipe et appliquez le même chaque jour.
 
 ## Sources
 

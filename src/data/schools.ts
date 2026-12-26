@@ -8,7 +8,7 @@ export interface School {
   photo: string;            // kampüs fotoğrafı (kök ad, -800/-1280.webp)
   pos?: string;             // fotoğraf odak noktası
   color: string;            // okulun kurumsal rengi
-  color2: string;           // ikinci renk
+  color2: string;           // 2. renk
   founded: number;
   city: { tr: string; en: string };
   place: { tr: string; en: string };   // fotoğraftaki yer

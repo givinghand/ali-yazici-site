@@ -8,13 +8,13 @@ category: Kalite
 tags: [AS/RS, acceptance-test, availability, automated-warehouse, stacker-crane, records]
 ---
 
-In a one-hour trial the crane was down for five minutes. It also waited ten minutes for a pallet at the infeed. Which figure goes in the test report?
+In a one-hour trial the crane was down for 5 minutes. It also waited 10 minutes for a pallet at the infeed. Which figure goes in the test report?
 
-Write down two things before you work out a percentage: where the test starts and ends, and who owns each stop. The times and rates below are illustrative and do not come from any particular facility.
+Write down 2 things before you work out a percentage: where the test starts and ends, and who owns each stop. The times and rates below are illustrative and do not come from any particular facility.
 
 ## The test boundary
 
-The same ten minutes become either an external wait or system downtime, depending on where you draw the line.
+The same 10 minutes become either an external wait or system downtime, depending on where you draw the line.
 
 ![Measurement boundary in an AS/RS test: the stacker crane alone and the whole warehouse](/yazilar/saha/test-siniri-en.svg)
 
@@ -31,9 +31,9 @@ The test runs from 10:00 to 11:00. The operator, the conveyor team and the softw
 | D2 | 10:20–10:30 | 10 min | No pallet at infeed, crane ready and waiting | Operator |
 | D3 | 10:22–10:26 | 4 min | No new task received | Software |
 
-Add the three rows and you get 19 minutes. But D3 sits inside D2: with no pallet arriving, the software had no task to give. The same minutes are not counted twice, so total downtime is **15 minutes**. Keep the D3 row and note next to it: “overlaps D2, not added”.
+Add the 3 rows and you get 19 minutes. But D3 sits inside D2: with no pallet arriving, the software had no task to give. The same minutes are not counted twice, so total downtime is **15 minutes**. Keep the D3 row and note next to it: “overlaps D2, not added”.
 
-## One record, two results
+## One record, 2 results
 
 | | Rule A: stacker crane only | Rule B: whole warehouse |
 |---|---|---|
@@ -44,7 +44,7 @@ Add the three rows and you get 19 minutes. But D3 sits inside D2: with no pallet
 | Running time | 45 min | 45 min |
 | **Availability** | **45 ÷ 50 = 90%** | **45 ÷ 60 = 75%** |
 
-Both results are calculated correctly, but they answer different questions. If the report says only “90%”, nobody will know six months later which boundary was used.
+Both results are calculated correctly, but they answer different questions. If the report says only “90%”, nobody will know 6 months later which boundary was used.
 
 ## Check the denominator
 

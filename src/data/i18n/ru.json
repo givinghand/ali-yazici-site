@@ -168,7 +168,7 @@
   "Free calculators, a step-by-step guide, Excel templates and technical papers on construction cost, progress payments and site management.": "Бесплатные калькуляторы, пошаговое руководство, шаблоны Excel и технические статьи о стоимости строительства, актах и управлении стройплощадкой.",
   "Free, no sign-up; every result comes with its source.": "Бесплатно, без регистрации; каждый результат — с источником.",
   "Freight and insurance €210,000": "Фрахт и страхование €210,000",
-  "From Excel to the browser.": "Из Excel — в браузер.",
+  "Cost and payment calculations.": "Расчёт затрат и актов.",
   "From estimate to final account; every item with its quantity, unit rate and source.": "От сметы до окончательного расчёта; у каждой позиции — объём, расценка и источник.",
   "Glossary": "Глоссарий",
   "Graduated": "Окончил",
@@ -207,7 +207,6 @@
   "Learn": "Учитесь",
   "Left over": "Остаток",
   "Lesson": "Вывод",
-  "Let’s talk about the next project.": "Давайте обсудим следующий проект.",
   "Levelled price": "Сопоставимая цена",
   "Light / dark theme": "Светлая / тёмная тема",
   "Live": "Работает",
@@ -439,7 +438,7 @@
   "Close the menu": "Закрыть меню",
   "Compare the cost tools": "Сравнить калькуляторы стоимости",
   "Construction terms with their Turkish equivalents and an example of how each is used on site.": "Строительные термины с турецким соответствием и примером употребления на площадке.",
-  "Dated central-bank rates.": "Курсы центробанка с датой.",
+  "Rates and indices with their dates.": "Курсы и индексы с датами.",
   "Each bar is a role; blinking ones are ongoing. The Metag consultancy runs alongside the other roles.": "Каждая полоса — одна должность; мигающие продолжаются. Консультирование Metag идёт параллельно с другими работами.",
   "Enter the floor area, building class and construction period to estimate the 2026 inspection fee in Türkiye. The rate, any zone discount and the 6 instalments are shown separately.": "Введите площадь, класс здания и срок строительства, чтобы оценить плату за надзор в Турции на 2026 год. Ставка, возможная зональная скидка и 6 платежей показаны отдельно.",
   "Estimate construction costs or check a progress payment": "Расчёт стоимости строительства и проверка объёмов выполненных работ",
@@ -470,7 +469,7 @@
   "The situation": "Ситуация",
   "Total, cost per m² and VAT effect from Türkiye's official unit costs for the year you select. The euro figure uses the exchange rate for the date shown.": "Сумма, стоимость за м² и влияние НДС по официальным расценкам Турции за выбранный год. Сумма в евро считается по курсу на указанную дату.",
   "Turkish public works, F = An × B × (Pn − 1). The indices for the months you select are loaded. Check each index code against the tender documents.": "Государственные подряды в Турции, F = An × B × (Pn − 1). Загружаются индексы выбранных месяцев. Сверьте каждый код индекса с тендерной документацией.",
-  "TÜİK indices with their codes.": "Индексы TÜİK с кодами.",
+  "Free to use, no sign-up.": "Бесплатно, без регистрации.",
   "Use the guide to find the document you need at each stage, and the glossary to look up a term.": "Руководство подскажет нужный документ для каждого этапа, глоссарий объяснит термин.",
   "What I did": "Что я сделал",
   "What I learned": "Чему я научился",
@@ -480,7 +479,7 @@
   "Will calculate monthly spending, the cumulative S-curve and the financing need from the work programme.": "Рассчитает по графику работ ежемесячные расходы, накопительную S-кривую и потребность в финансировании.",
   "Will compare subcontract bids line by line on the same scope.": "Сравнит предложения субподрядчиков построчно при одинаковом объёме работ.",
   "Worked building examples": "Расчёты по типам зданий",
-  "Write to me about a project": "Написать мне о проекте",
+  "Questions and collaboration": "Вопросы и сотрудничество",
   "and worked examples": "и примеры расчётов",
   "checked against the payment.": "сверено с актом.",
   "work stages": "этапов работ",
@@ -4985,8 +4984,8 @@
    "Контактные данные — по запросу."
   ],
   "ui.contact_text": [
-   "d33c67d0",
-   "Проекты, сотрудничество и технические вопросы."
+   "666284ed",
+   "Если что-то в расчёте, шаблоне или статье осталось непонятным, напишите мне свой вопрос, и я постараюсь помочь. По этому же адресу можно написать о сотрудничестве по проектам, тендерам и техническим работам."
   ],
   "experience.1.kpis.3.0": [
    "f4392d56",
@@ -4997,8 +4996,8 @@
    "Африка, Европа, Азия, Россия"
   ],
   "software_lead": [
-   "55aa5f58",
-   "Инструменты, открытые каждый день"
+   "59a5084f",
+   "Программы, которыми я пользуюсь в работе"
   ],
   "badges.0.group": [
    "530d2996",
@@ -5149,8 +5148,8 @@
    "Качество и стандарты"
   ],
   "badges.3.lead": [
-   "ba868e82",
-   "Без сюрпризов при сдаче"
+   "675fcf7d",
+   "Контроль, документация и сдача"
   ],
   "badges.3.items.0": [
    "6f2244d8",

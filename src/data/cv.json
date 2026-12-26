@@ -781,7 +781,7 @@
       "work_note": "Akademik çalışmalar, teknik yazılar ve proje vaka analizleri burada yayınlanacak.",
       "soon": "Yakında",
       "contact": "İletişim",
-      "contact_text": "Projeler, iş birlikleri ve teknik sorular için.",
+      "contact_text": "Bir hesapta, şablonda ya da yazıda takıldığınız yer olursa sorunuzu yazın, elimden geldiğince yardımcı olurum. Proje, ihale ve teknik çalışmalarda iş birliği için de aynı adresten ulaşabilirsiniz.",
       "download": "PDF CV'yi indir",
       "email_me": "E-posta gönder",
       "sites": "Saha haritası",
@@ -900,7 +900,7 @@
       {
         "icon": "check",
         "group": "Kalite ve standartlar",
-        "lead": "Teslimde sürprize yer yok",
+        "lead": "Kontrol, kayıt ve teslim",
         "items": [
           "QA/QC",
           "ITP ve test planı",
@@ -927,7 +927,7 @@
         ]
       }
     ],
-    "software_lead": "Her gün açık olan araçlar",
+    "software_lead": "Günlük işlerde kullandığım yazılımlar",
     "desc": "İnşaat mühendisi Ali Kasım Yazıcı’nın Türkiye, Katar ve Yeni Zelanda’daki saha, planlama ve otomatik depo projelerini inceleyin.",
     "hero": "Türkiye, Katar ve Yeni Zelanda’da saha yönetimi, kalite kontrol ve hakediş işlerinde çalıştım. Şimdi ÜÇGE DRS’te otomatik depo montajını planlıyorum.",
     "about": "2021’den bu yana 3 ülkede saha yönetimi, kalite kontrol, planlama, hakediş ve ihale işlerinde çalıştım. İmalat miktarlarını sahada kontrol ediyor, hakediş ve maliyet kayıtlarıyla karşılaştırıyorum. Hataları montajdan önce yakalamak için sevkiyat ve ölçüm kayıtlarını birlikte izliyorum. Bu sitede sahadaki bir ölçünün bütçeye, iş programına ve hakedişe nasıl yansıdığını anlatıyorum. İTÜ İnşaat Mühendisliği mezunuyum; University of Maryland’de inşaat yönetimi yüksek lisansına devam ediyorum.",
@@ -1701,7 +1701,7 @@
       "work_note": "Academic work, technical writing and project case studies will be published here.",
       "soon": "Coming soon",
       "contact": "Contact",
-      "contact_text": "Projects, collaborations and technical questions.",
+      "contact_text": "If something in a calculator, template or post is unclear, send me your question and I will help where I can. You can use the same address for collaboration on projects, tenders and technical work.",
       "download": "Download PDF CV",
       "email_me": "Send an email",
       "sites": "Site map",
@@ -1820,7 +1820,7 @@
       {
         "icon": "check",
         "group": "Quality & standards",
-        "lead": "No surprises at handover",
+        "lead": "Inspection, records and handover",
         "items": [
           "QA/QC",
           "ITPs & test plans",
@@ -1847,7 +1847,7 @@
         ]
       }
     ],
-    "software_lead": "The tools open every day",
+    "software_lead": "Software I use in daily work",
     "desc": "Site, planning and automated warehouse projects by civil engineer Ali Kasım Yazıcı in Türkiye, Qatar and New Zealand.",
     "hero": "I’m a civil engineer with site management and project controls experience in Türkiye, Qatar and New Zealand. I now plan automated warehouse installation at ÜÇGE DRS.",
     "about": "Since 2021 I have worked in site management, quality control, planning, progress payments and tendering in 3 countries. I check quantities on site and compare them with the payment and cost records. To catch errors before installation, I follow delivery and survey records together. On this site I explain how a measurement taken on site affects the budget, the programme and the progress payment. I graduated in civil engineering from İTÜ and am studying for a master’s in construction management at the University of Maryland.",

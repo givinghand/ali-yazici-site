@@ -677,7 +677,7 @@ main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background
    Akışkan tipografi düzeltmeleri: metin kutusuna göre ölçeklenir, taşmaz
    ========================================================================== */
 .contact .row > div:first-child { container-type: inline-size }
-.contact h2 { font-size: clamp(38px, 12.5cqi, 112px); max-width: none; overflow-wrap: break-word; hyphens: manual }
+.contact h2 { font-size: clamp(28px, 10.2cqi, 96px); line-height: 1; padding-bottom: .16em; max-width: none; overflow-wrap: break-word; hyphens: manual }
 .metric { container-type: inline-size }
 .metric strong { font-size: clamp(30px, 23cqi, 76px) }
 

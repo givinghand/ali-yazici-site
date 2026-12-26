@@ -168,7 +168,7 @@
   "Free calculators, a step-by-step guide, Excel templates and technical papers on construction cost, progress payments and site management.": "حاسبات مجانية ودليل خطوة بخطوة وقوالب Excel وأوراق تقنية حول تكلفة البناء والمستخلصات وإدارة المواقع.",
   "Free, no sign-up; every result comes with its source.": "مجاني، دون تسجيل؛ كل نتيجة مع مصدرها.",
   "Freight and insurance €210,000": "شحن وتأمين €210,000",
-  "From Excel to the browser.": "من Excel إلى المتصفح.",
+  "Cost and payment calculations.": "حساب التكاليف والمستخلصات.",
   "From estimate to final account; every item with its quantity, unit rate and source.": "من التقدير إلى الحساب الختامي؛ كل بند بكميته وسعر وحدته ومصدره.",
   "Glossary": "المصطلحات",
   "Graduated": "تخرّج",
@@ -207,7 +207,6 @@
   "Learn": "تعلّم",
   "Left over": "المتبقي",
   "Lesson": "الدرس المستفاد",
-  "Let’s talk about the next project.": "لنتحدث عن مشروعك القادم.",
   "Levelled price": "السعر بعد المعادلة",
   "Light / dark theme": "المظهر الفاتح / الداكن",
   "Live": "متاح",
@@ -439,7 +438,7 @@
   "Close the menu": "إغلاق القائمة",
   "Compare the cost tools": "مقارنة حاسبات التكلفة",
   "Construction terms with their Turkish equivalents and an example of how each is used on site.": "مصطلحات البناء مع مقابلها التركي ومثال على استخدامها في الموقع.",
-  "Dated central-bank rates.": "أسعار البنك المركزي مع تاريخها.",
+  "Rates and indices with their dates.": "أسعار الصرف والمؤشرات بتواريخها.",
   "Each bar is a role; blinking ones are ongoing. The Metag consultancy runs alongside the other roles.": "كل شريط يمثل وظيفة، والوامضة منها مستمرة. تسير استشارات Metag بالتوازي مع الوظائف الأخرى.",
   "Enter the floor area, building class and construction period to estimate the 2026 inspection fee in Türkiye. The rate, any zone discount and the 6 instalments are shown separately.": "أدخل المساحة وفئة المبنى ومدة البناء لتقدير رسوم التفتيش لعام 2026 في تركيا. تظهر النسبة وخصم المنطقة المحتمل والأقساط الـ6 منفصلة.",
   "Estimate construction costs or check a progress payment": "حساب تكاليف البناء ومراجعة مستخلصات الأعمال",
@@ -470,7 +469,7 @@
   "The situation": "الوضع",
   "Total, cost per m² and VAT effect from Türkiye's official unit costs for the year you select. The euro figure uses the exchange rate for the date shown.": "الإجمالي والتكلفة لكل م² وأثر ضريبة القيمة المضافة وفق التكاليف الرسمية في تركيا للسنة المختارة. يُحسب مبلغ اليورو بسعر صرف التاريخ المبيّن.",
   "Turkish public works, F = An × B × (Pn − 1). The indices for the months you select are loaded. Check each index code against the tender documents.": "الأشغال العامة في تركيا، F = An × B × (Pn − 1). تُحمَّل مؤشرات الشهور المختارة. طابق كل رمز مؤشر مع وثائق المناقصة.",
-  "TÜİK indices with their codes.": "مؤشرات TÜİK مع رموزها.",
+  "Free to use, no sign-up.": "مجانًا ودون تسجيل.",
   "Use the guide to find the document you need at each stage, and the glossary to look up a term.": "يرشدك الدليل إلى الوثيقة اللازمة في كل مرحلة، ويشرح المسرد المصطلحات.",
   "What I did": "ما قمت به",
   "What I learned": "ما تعلمته",
@@ -480,7 +479,7 @@
   "Will calculate monthly spending, the cumulative S-curve and the financing need from the work programme.": "ستحسب من برنامج العمل الإنفاق الشهري ومنحنى S التراكمي واحتياج التمويل.",
   "Will compare subcontract bids line by line on the same scope.": "ستقارن عروض مقاولي الباطن سطراً بسطر على النطاق نفسه.",
   "Worked building examples": "أمثلة مبانٍ محسوبة",
-  "Write to me about a project": "راسلني بشأن مشروع",
+  "Questions and collaboration": "للأسئلة والتعاون",
   "and worked examples": "وأمثلة محسوبة",
   "checked against the payment.": "وتدقيق مقابل المستخلص.",
   "work stages": "مراحل عمل",
@@ -4985,8 +4984,8 @@
    "بيانات التواصل متاحة عند الطلب."
   ],
   "ui.contact_text": [
-   "d33c67d0",
-   "للمشاريع والتعاون والاستفسارات الفنية."
+   "666284ed",
+   "إذا كان في إحدى الحاسبات أو القوالب أو المقالات ما يحتاج إلى توضيح، فأرسل لي سؤالك وسأساعدك قدر الإمكان. ويمكنك استخدام العنوان نفسه للتعاون في المشاريع والمناقصات والأعمال الفنية."
   ],
   "experience.1.kpis.3.0": [
    "f4392d56",
@@ -4997,8 +4996,8 @@
    "أفريقيا، أوروبا، آسيا، روسيا"
   ],
   "software_lead": [
-   "55aa5f58",
-   "الأدوات المفتوحة كل يوم"
+   "59a5084f",
+   "البرامج التي أستخدمها في العمل اليومي"
   ],
   "badges.0.group": [
    "530d2996",
@@ -5149,8 +5148,8 @@
    "الجودة والمعايير"
   ],
   "badges.3.lead": [
-   "ba868e82",
-   "لا مفاجآت عند التسليم"
+   "675fcf7d",
+   "الفحص والسجلات والتسليم"
   ],
   "badges.3.items.0": [
    "6f2244d8",

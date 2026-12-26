@@ -168,7 +168,7 @@
   "Free calculators, a step-by-step guide, Excel templates and technical papers on construction cost, progress payments and site management.": "Kostenlose Rechner, ein Schritt-für-Schritt-Leitfaden, Excel-Vorlagen und Fachartikel zu Baukosten, Abschlagsrechnungen und Bauleitung.",
   "Free, no sign-up; every result comes with its source.": "Kostenlos, ohne Anmeldung; jedes Ergebnis mit Quelle.",
   "Freight and insurance €210,000": "Fracht und Versicherung €210,000",
-  "From Excel to the browser.": "Von Excel in den Browser.",
+  "Cost and payment calculations.": "Kosten und Abrechnung berechnen.",
   "From estimate to final account; every item with its quantity, unit rate and source.": "Von der Kostenschätzung bis zur Schlussrechnung; jede Position mit Menge, Einheitspreis und Quelle.",
   "Glossary": "Glossar",
   "Graduated": "Abgeschlossen",
@@ -207,7 +207,6 @@
   "Learn": "Lernen",
   "Left over": "Rest",
   "Lesson": "Erkenntnis",
-  "Let’s talk about the next project.": "Lassen Sie uns über das nächste Projekt sprechen.",
   "Levelled price": "Angeglichener Preis",
   "Light / dark theme": "Helles / dunkles Design",
   "Live": "Online",
@@ -439,7 +438,7 @@
   "Close the menu": "Menü schließen",
   "Compare the cost tools": "Kostenrechner vergleichen",
   "Construction terms with their Turkish equivalents and an example of how each is used on site.": "Baubegriffe mit türkischer Entsprechung und einem Beispiel aus der Baustellenpraxis.",
-  "Dated central-bank rates.": "Zentralbankkurse mit Datum.",
+  "Rates and indices with their dates.": "Kurse und Indizes mit Datum.",
   "Each bar is a role; blinking ones are ongoing. The Metag consultancy runs alongside the other roles.": "Jeder Balken ist eine Tätigkeit; blinkende laufen noch. Die Beratung für Metag läuft parallel zu den anderen Aufgaben.",
   "Enter the floor area, building class and construction period to estimate the 2026 inspection fee in Türkiye. The rate, any zone discount and the 6 instalments are shown separately.": "Geben Sie Bauflächen, Bauklasse und Bauzeit ein, um die Prüfgebühr 2026 in der Türkei zu schätzen. Satz, möglicher Zonenabschlag und die 6 Raten werden getrennt angezeigt.",
   "Estimate construction costs or check a progress payment": "Baukosten berechnen und Abschlagszahlungen prüfen",
@@ -470,7 +469,7 @@
   "The situation": "Die Ausgangslage",
   "Total, cost per m² and VAT effect from Türkiye's official unit costs for the year you select. The euro figure uses the exchange rate for the date shown.": "Gesamtbetrag, Kosten je m² und MwSt.-Effekt nach den amtlichen türkischen Baukosten des gewählten Jahres. Der Eurobetrag verwendet den Kurs des angezeigten Datums.",
   "Turkish public works, F = An × B × (Pn − 1). The indices for the months you select are loaded. Check each index code against the tender documents.": "Türkische öffentliche Bauaufträge, F = An × B × (Pn − 1). Die Indizes der gewählten Monate werden geladen. Prüfen Sie jeden Indexcode anhand der Ausschreibungsunterlagen.",
-  "TÜİK indices with their codes.": "TÜİK-Indizes mit ihren Codes.",
+  "Free to use, no sign-up.": "Kostenlos, ohne Anmeldung.",
   "Use the guide to find the document you need at each stage, and the glossary to look up a term.": "Im Leitfaden finden Sie das passende Dokument für jede Phase, im Glossar den gesuchten Begriff.",
   "What I did": "Was ich getan habe",
   "What I learned": "Was ich gelernt habe",
@@ -480,7 +479,7 @@
   "Will calculate monthly spending, the cumulative S-curve and the financing need from the work programme.": "Berechnet künftig monatliche Ausgaben, die kumulierte S-Kurve und den Finanzierungsbedarf aus dem Terminplan.",
   "Will compare subcontract bids line by line on the same scope.": "Vergleicht künftig Angebote von Nachunternehmern Zeile für Zeile bei gleichem Umfang.",
   "Worked building examples": "Berechnete Gebäudebeispiele",
-  "Write to me about a project": "Schreiben Sie mir zu einem Projekt",
+  "Questions and collaboration": "Fragen und Kooperation",
   "and worked examples": "und Rechenbeispiele",
   "checked against the payment.": "mit der Abrechnung abgeglichen.",
   "work stages": "Arbeitsphasen",
@@ -4984,8 +4983,8 @@
    "Kontaktdaten auf Anfrage."
   ],
   "ui.contact_text": [
-   "d33c67d0",
-   "Für Projekte, Kooperationen und technische Fragen."
+   "666284ed",
+   "Wenn in einer Berechnung, einer Vorlage oder einem Beitrag etwas unklar ist, schreiben Sie mir Ihre Frage. Ich helfe gern, soweit ich kann. Unter derselben Adresse erreichen Sie mich auch für eine Zusammenarbeit bei Projekten, Ausschreibungen und technischen Arbeiten."
   ],
   "experience.1.kpis.3.0": [
    "f4392d56",
@@ -4996,8 +4995,8 @@
    "Afrika, Europa, Asien, Russland"
   ],
   "software_lead": [
-   "55aa5f58",
-   "Werkzeuge, die täglich offen sind"
+   "59a5084f",
+   "Software, die ich im Arbeitsalltag nutze"
   ],
   "badges.0.group": [
    "530d2996",
@@ -5148,8 +5147,8 @@
    "Qualität und Normen"
   ],
   "badges.3.lead": [
-   "ba868e82",
-   "Keine Überraschungen bei der Übergabe"
+   "675fcf7d",
+   "Prüfung, Nachweise und Übergabe"
   ],
   "badges.3.items.0": [
    "6f2244d8",

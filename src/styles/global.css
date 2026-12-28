@@ -463,8 +463,8 @@ h3.sub { font-size: 20px; margin: 36px 0 8px }
 .sbar { position: fixed; top: 0; left: 0; right: 0; height: 2px; background: var(--acc); transform-origin: left; transform: scaleX(0); z-index: 61; pointer-events: none }
 
 /* --- kelime kelime başlıklar --- */
-.sx .w { display: inline-block; max-width: 100%; overflow: hidden; vertical-align: top; padding-block: .12em .1em; margin-block: -.12em -.1em }
-.sx .w > span { display: inline-block; max-width: 100%; hyphens: manual; overflow-wrap: break-word; transform: translateY(105%) rotate(4deg); transform-origin: left bottom; transition: transform 1s var(--ease); transition-delay: calc(var(--i, 0) * 45ms + 60ms) }
+.sx .w { display: inline-block; max-width: calc(100% + .16em); overflow: hidden; vertical-align: top; padding: .2em .08em .28em; margin: -.2em -.08em -.28em }
+.sx .w > span { display: inline-block; max-width: 100%; hyphens: manual; overflow-wrap: break-word; transform: translateY(140%) rotate(4deg); transform-origin: left bottom; transition: transform 1s var(--ease); transition-delay: calc(var(--i, 0) * 45ms + 60ms) }
 .sx.sx-on .w > span { transform: none }
 /* ilk ekrandaki başlık: metin hiç gizlenmez, kelimeler yerine hafifçe oturur */
 .sx.sx-now .w > span { transition: none; animation: sxnow .7s calc(var(--i, 0) * 30ms) var(--ease) both }
@@ -675,7 +675,7 @@ main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background
    Akışkan tipografi düzeltmeleri: metin kutusuna göre ölçeklenir, taşmaz
    ========================================================================== */
 .contact .row > div:first-child { container-type: inline-size }
-.contact h2 { font-size: clamp(28px, 10.2cqi, 96px); line-height: 1; padding-bottom: .16em; max-width: none; overflow-wrap: break-word; hyphens: manual }
+.contact h2 { font-size: clamp(28px, 10.2cqi, 96px); line-height: 1; max-width: none; overflow-wrap: break-word; hyphens: manual }
 .metric { container-type: inline-size }
 .metric strong { font-size: clamp(30px, 23cqi, 76px) }
 
@@ -888,7 +888,7 @@ html[dir=rtl] .sn-rail { direction: ltr }
 .sg-r::after { content: ''; position: absolute; right: -4px; bottom: -3px; width: 8px; height: 8px; border: 1.5px solid var(--acc-ink); border-radius: 50%; background: var(--paper) }
 .bp .sg-r::after { border-color: var(--acc-bp); background: var(--bp) }
 .sx-alt .sg-r::after { background: var(--sx-bg) }
-.sg-l { color: var(--ink); font-weight: 700; max-width: 40%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.sg-l { color: var(--ink); font-weight: 700; padding-block: .25em; margin-block: -.25em; max-width: 40%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
 .bp .sg-l { color: var(--bp-ink) }
 .js .sgate:not(.in) .sg-r { transform: scaleX(0) }
 .sgate .sg-n, .sgate .sg-of, .sgate .sg-l { transition: opacity .7s var(--ease), transform .9s var(--ease) }

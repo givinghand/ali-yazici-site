@@ -7,7 +7,7 @@
 
 /* Bölüm başlıkları: büyük, ışıltılı, altında çizilen çizgi */
 .sx-head { margin-bottom: clamp(24px, 3vw, 40px) }
-.sx-head h2 { font-family: var(--display); font-weight: 800; font-size: clamp(30px, 6vw, 72px); line-height: 1.02; letter-spacing: -.02em; font-stretch: 120%; overflow-wrap: break-word; text-wrap: balance;
+.sx-head h2 { padding-block: .16em .24em; margin-block: -.16em -.24em; font-family: var(--display); font-weight: 800; font-size: clamp(30px, 6vw, 72px); line-height: 1.02; letter-spacing: -.02em; font-stretch: 120%; overflow-wrap: break-word; text-wrap: balance;
   background: linear-gradient(100deg, var(--ink) 0%, var(--ink) 40%, var(--acc-ink) 50%, var(--ink) 60%, var(--ink) 100%); background-size: 250% 100%;
   -webkit-background-clip: text; background-clip: text; color: transparent; animation: sx-sheen 7s ease-in-out infinite }
 .sx-head::after { content: ''; display: block; height: 2px; margin-top: 18px; background: linear-gradient(90deg, var(--acc), var(--num) 40%, transparent); transform-origin: left; transition: transform 1.4s var(--ease) .25s }
@@ -183,7 +183,7 @@
 .stage-in { position: sticky; top: 0; height: 100vh; height: 100svh; display: grid; place-content: center; justify-items: center; text-align: center; padding: 0 20px; overflow: hidden; isolation: isolate }
 .stage .kicker { margin-bottom: 26px; opacity: calc(.35 + var(--p)) }
 .stage h2 { display: grid; gap: .1em; font-family: var(--display); font-weight: 800; font-size: clamp(38px, 8vw, 124px); line-height: 1; letter-spacing: -.03em; font-stretch: 118%; text-wrap: balance; max-width: 15ch }
-.stage h2 span { --k: clamp(0, calc(var(--p) * 4 - var(--i) - .3), 1); display: block; padding-bottom: .06em; opacity: calc(.1 + var(--k) * .9); transform: translateY(calc((1 - var(--k)) * 30px)) scale(calc(.94 + var(--k) * .06)); filter: blur(calc((1 - var(--k)) * 6px)); color: var(--ink) }
+.stage h2 span { --k: clamp(0, calc(var(--p) * 4 - var(--i) - .3), 1); display: block; padding: .16em .1em .24em; margin: -.16em -.1em -.18em; opacity: calc(.1 + var(--k) * .9); transform: translateY(calc((1 - var(--k)) * 30px)) scale(calc(.94 + var(--k) * .06)); filter: blur(calc((1 - var(--k)) * 6px)); color: var(--ink) }
 .stage h2 span:last-child { background: linear-gradient(90deg, var(--acc-ink), var(--num)); -webkit-background-clip: text; background-clip: text; color: transparent }
 .stage-orb { position: absolute; left: 50%; top: 50%; width: min(92vw, 920px); aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 26%, transparent), color-mix(in srgb, var(--num) 8%, transparent) 45%, transparent 66%); transform: scale(calc(.35 + var(--p) * .85)); opacity: calc(.15 + var(--p) * .85); pointer-events: none; z-index: -1 }
 /* Mobilde ekran boyu sabit sahne yerine kısa blok: boş ekran kalmasın */
@@ -193,7 +193,7 @@
 .disc { gap: 16px; border-top: 0 }
 .disc > article.rv { padding: clamp(24px, 2.4vw, 32px) !important; border: 1px solid var(--rule) !important; border-radius: 24px; background: linear-gradient(160deg, color-mix(in srgb, var(--acc) 7%, var(--paper-2)), var(--paper-2) 55%); overflow: hidden; transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s; transition-delay: var(--rd, 0s) }
 .disc > article.rv:hover { border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)) !important }
-.disc b { background: linear-gradient(90deg, var(--acc-ink), var(--num)); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .05em }
+.disc b { background: linear-gradient(90deg, var(--acc-ink), var(--num)); -webkit-background-clip: text; background-clip: text; color: transparent; padding-block: .14em .2em; margin-top: calc(22px - .14em); margin-bottom: -.15em }
 .disc svg { margin-bottom: 22px }
 
 /* ── Göstergeler: üst çizgi çizilerek gelir ────────────── */
@@ -217,7 +217,7 @@
 .ct-2 { width: 440px; height: 440px; right: -100px; bottom: -180px; animation-delay: -8s }
 .ct-2 { color: light-dark(color-mix(in srgb, var(--num) 10%, transparent), color-mix(in srgb, var(--num) 20%, transparent)) }
 @keyframes aurora { 0% { transform: translate(0, 0) scale(1) } 50% { transform: translate(80px, 40px) scale(1.15) } 100% { transform: translate(-40px, 70px) scale(.95) } }
-.contact h2 { background: linear-gradient(100deg, var(--ink) 35%, var(--acc-ink) 55%, var(--ink) 75%) 0 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sx-sheen 9s ease-in-out infinite }
+.contact h2 { padding-top: .16em; margin-top: -.16em; padding-bottom: .24em; margin-bottom: -.08em; background: linear-gradient(100deg, var(--ink) 35%, var(--acc-ink) 55%, var(--ink) 75%) 0 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sx-sheen 9s ease-in-out infinite }
 .contact .mail { border-bottom: 0; background: linear-gradient(90deg, var(--acc), var(--num)) 0 100% / 100% 2px no-repeat; transition: background-size .5s var(--ease), color .3s }
 .contact .mail:hover { color: var(--acc-ink); background-size: 0 2px; background-position: 100% 100% }
 .contact li { transition: padding-left .35s var(--ease) }

@@ -30,8 +30,10 @@
 .lx[data-ph="0"] .lx-h { opacity: 0 }
 .lx:is([data-ph="1"], [data-ph="2"], [data-ph="3"]) .lx-q { opacity: 0 }
 .lx[data-ph="all"] .lx-hs { display: block }
-.lx-w { display: inline-block; overflow: hidden; padding-bottom: .1em }
-.lx-w > span { display: inline-block; background: linear-gradient(180deg, #fff 0%, #eef5fc 45%, #9ab3cd 100%); -webkit-background-clip: text; background-clip: text; color: transparent; animation: lxup .9s calc(var(--i) * .08s) cubic-bezier(.16, .84, .12, 1) both; transition: opacity .22s var(--ease) }
+/* Harf kutusu: degrade yazı (background-clip: text) yalnız öğe kutusunun içini boyar, satır yüksekliği dar olunca g/y/ş kuyrukları,
+   İ/Ö noktaları ve son harfin sağı kesilir. Kutu padding ile büyütülür, aynı miktar eksi margin yerleşimi korur. */
+.lx-w { display: inline-block; overflow: hidden; padding: .16em .08em .26em; margin: -.16em -.08em -.16em }
+.lx-w > span { display: inline-block; padding: .16em .08em .26em; margin: -.16em -.08em -.26em; background: linear-gradient(180deg, #fff 0%, #eef5fc 45%, #9ab3cd 100%); -webkit-background-clip: text; background-clip: text; color: transparent; animation: lxup .9s calc(var(--i) * .08s) cubic-bezier(.16, .84, .12, 1) both; transition: opacity .22s var(--ease) }
 .lx-w:nth-child(2) > span { background-image: linear-gradient(90deg, var(--acc-bp), #8fb6ff) }
 .lx-w:nth-child(3) > span { background-image: linear-gradient(90deg, var(--num-bp), #ffd166) }
 @keyframes lxup { from { transform: translateY(.16em) } }

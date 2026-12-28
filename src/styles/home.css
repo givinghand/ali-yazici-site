@@ -168,7 +168,7 @@ main .disc > article > b { font-size: min(34px, 100cqi / var(--len, 6) * 1.45); 
 .ozx-in { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.35fr); gap: clamp(32px, 6vw, 110px); align-items: start }
 .ozx-side { position: sticky; top: 130px }
 .ozx-h { font: 800 clamp(38px, 4.3vw, 70px)/1 var(--display); font-stretch: 112%; overflow-wrap: break-word; letter-spacing: -.035em; text-wrap: balance; margin: 0 }
-.ozx-h em { display: block; font-style: normal; background: linear-gradient(100deg, var(--acc-ink) 0%, color-mix(in srgb, var(--acc-ink) 50%, var(--num)) 45%, var(--num) 70%, var(--acc-ink) 100%) 0 0 / 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: ozsh 9s ease-in-out infinite alternate }
+.ozx-h em { display: block; font-style: normal; padding: .16em .08em .26em; margin: -.16em -.08em -.26em; background: linear-gradient(100deg, var(--acc-ink) 0%, color-mix(in srgb, var(--acc-ink) 50%, var(--num)) 45%, var(--num) 70%, var(--acc-ink) 100%) 0 0 / 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: ozsh 9s ease-in-out infinite alternate }
 @keyframes ozsh { to { background-position: 100% 0 } }
 .ozx-seal { position: relative; width: clamp(170px, 15vw, 224px); aspect-ratio: 1; margin-top: clamp(28px, 4vw, 52px); display: grid; place-items: center }
 .ozx-seal svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; animation: ozrot 36s linear infinite }

@@ -61,7 +61,7 @@ async function uret(lang) {
     if (pageCount(pdf) > SAYFA) continue;
     fs.writeFileSync(file, pdf);
     // Belge bilgileri: başlık, yazar, konu, anahtar kelimeler
-    const r = spawnSync('python3', ['-I', 'scripts/pdf-meta.py', file], { input: JSON.stringify(meta), encoding: 'utf8' });
+    const r = spawnSync('python3', ['scripts/pdf-meta.py', file], { input: JSON.stringify(meta), encoding: 'utf8' });
     if (r.status) throw new Error(`${file}: PDF bilgileri yazılamadı (pypdf kurulu mu?)\n${r.stderr}`);
     console.log(`${file}: ${pageCount(pdf)} sayfa, deneyim başına ${n} madde, ölçek ${scale}${bol ? ', bölünmüş' : ''}`);
     return page.close();

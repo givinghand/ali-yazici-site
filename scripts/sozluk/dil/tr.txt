@@ -179,3 +179,79 @@ yesil-defter: Poz ; Önceki ; Bu dönem ; Beton C30 ; Bu dönemin miktarı ataş
 atasman: ATAŞMAN No: 14 ; B blok, 2. kat|Aks: C / 3–4|16,80 − 2,20|= 14,60 m² ; Yüklenici ; Ataşman
 taseron: İşveren ; iş sahibi ; Ana yüklenici ; müteahhit ; Kalıp, demir ; taşeron ; Ana sözleşme ; Taşeron sözleşmesi ; İşverene karşı sorumlu olan ana yüklenicidir ; Taşeron
 imalat-projesi: IPE 300 ; Kaynak a = 6 ; Shop drawing ; Onaysız shop drawing ile imalata başlanmaz ; Shop drawing (imalat projesi)
+yaklasik-maliyet: Metraj ; ne kadar iş ; Birim fiyat ; piyasa araştırması ; tahmini bedel ; Proje ; İhale ; Sözleşme ; İhaleden önce hesaplanır ; Yaklaşık maliyet
+kesif: İş kalemi ; Miktar ; Birim fiyat ; Tutar ; Beton (m³) ; Kalıp (m²) ; Donatı (t) ; Toplam ; Tutar = miktar × birim fiyat ; Fiyat tarihi keşfin üstünde yazmalıdır ; Keşif özeti
+mukayeseli-kesif: İş kalemi ; İlk ; Güncel ; Fark ; Beton (m³) ; Kalıp (m²) ; Donatı (t) ; Artan ve azalan miktar aynı satırda görülür ; Fiyat etkisi ayrı sütunda gösterilir ; Mukayeseli keşif
+boq: Poz ; Tarif ; Birim ; Miktar ; Fiyat ; Beton C30 ; Kalıp ; Donatı ; İstekli yalnız fiyatı doldurur ; BOQ (miktar cetveli)
+birim-fiyat-sozlesme: Sözleşme ; Yapılan ; Birim fiyat sabit ; Miktar ölçülür ; yapılan kadar ödenir ; Birim fiyatlı sözleşme
+goturu-bedel: Tek toplam bedel ; işin tamamı için ; Miktar az ya da çok çıksa da bedel değişmez ; Kapsam değişirse ek iş konuşulur ; Götürü bedel
+fidic: FIDIC ; Kırmızı kitap ; Tasarım: işveren ; Sarı kitap ; Tasarım: yüklenici ; Gümüş kitap ; Anahtar teslim ; Baskı yılını ve özel şartları mutlaka yazın ; FIDIC sözleşme kitapları
+jv: A firması ; B firması ; İş ortaklığı ; ortak imza ; İşveren ; İş ortaklığı (JV)
+teminat: Sözleşme ; Geçici kabul ; Kesin kabul ; verilir ; iade edilir ; Kesin teminat
+ara-yuz: İş ; İnşaat ; Çelik ; Elektrik ; Ankraj yerleşimi ; Ankraj temini ; Grout ; Topraklama ; Her satırda yalnız 1 sorumlu olur ; Boş satır, sahada sahipsiz iş demektir ; Sorumluluk matrisi
+is-artisi: Sözleşme ; İş artışı ; İş eksilişi ; İş artışı ve iş eksilişi
+sure-uzatimi: İlk program ; Olay ; Yeni program ; +30 gün ; Yalnız kritik yolu etkileyen süre sayılır ; Süre uzatımı
+poz: Tarif ; Düz yüzeyli kalıp ; Birim ; Ölçü ; betona değen yüzey ; Dâhil ; iskele, söküm, temizlik ; Aynı numara, metrajda ve hakedişte aynı işi gösterir ; Poz
+birim-fiyat-analizi: Malzeme ; İşçilik ; Ekipman ; Genel gider ve kâr ; 1 m² duvar ; Örnek paylar; her işte yeniden hesaplanır ; Birim fiyat analizi
+verim: 3 kişi, 8 saat ; günde biten duvar ; 24 ÷ 16 = 1,5 adam saat / m² ; Verim
+fire: kullanılan ; artan ; 100 m net + 8 m fire = 108 m ; Fire oranını kesim listesi düşürür ; Oran net ihtiyaç üzerinden mi, sipariş üzerinden mi: yazın ; Fire
+yapi-yaklasik-birim-maliyeti: III ; IV ; Yapı sınıfı ; Birim maliyet ; her yıl yayımlanır ; Yapı alanı (m²) ; Yaklaşık yapı bedeli ; Hizmet bedeli hesabı içindir, inşaat teklifi değildir ; Yapı yaklaşık birim maliyeti
+5d-bim: model ; süre ; maliyet ; Model değişince metraj ve bütçe birlikte yenilenir ; 5D BIM
+deger-muhendisligi: bakım ve işletme ; ilk yatırım ; İlk yatırımı ucuz olan, toplamda pahalı olabilir ; Değer mühendisliği
+ek-is: Sözleşme kapsamı ; Yazılı talimat ; Fiyat ; Onay ; Uygulama ; Onaydan önce yapılan işin bedelini almak zorlaşır ; Ek iş
+hakedis: Bugüne kadar ; Önceki ; Bu dönem 1.100.000 ; Brüt tutardır; kesintiler sonra düşülür ; Hakediş
+kumulatif: Turuncu: bu dönem ; Gri: önceki toplam ; Hakediş no ; Kümülatif hakediş
+fiyat-farki: Temel ay ; Uygulama ayı ; Fark ; Hakediş ; Endeks düşerse fark eksi de olabilir ; Fiyat farkı
+yi-ufe: Üretici ; İç piyasa ; satış fiyatı ; Fiyat farkında 2 ayın endeksi birbirine bölünür ; Yİ-ÜFE
+kesinti: Brüt ; Avans mahsubu ; Teminat ; Vergi ; Net ; ödenecek tutar ; Her kesintinin matrahı ve oranı ayrı yazılır ; Hakediş kesintileri
+kesin-hesap: Proje miktarı ; Sahada ölçülen ; Hakedişte ödenen ; son miktar × fiyat ; Kalan alacak ödenir ; Fazla ödeme düşülür ; Kesin hesap
+gecici-kabul: İş biter ; Geçici kabul ; Kesin kabul ; Eksik giderme ve bakım süresi ; Geçici kabulde ; eksik listesi çıkar ; Kesin kabulde ; teminat çözülür ; Geçici ve kesin kabul
+avans: Avans ; Kalan avans bakiyesi her hakedişte yazılır ; Avans ve avans mahsubu
+kdv-tevkifati: Alıcı (işveren) ; Bedel +|KDV’nin bir kısmı ; Tevkif edilen|KDV ; Satıcı (taşeron) ; Vergi dairesi ; Oran işin türüne göre değişir; güncel tebliğe bakın ; KDV tevkifatı
+is-programi: Kazı ; Temel ; Kaba yapı ; Duvar ; İnce işler ; Ay ; Çubuk süreyi, sıralama bağımlılığı gösterir ; İş programı
+wbs: Proje ; Temel ; Kaba yapı ; İnce işler ; Kalıp ; Donatı ; Beton ; En alttaki paketin 1 sorumlusu olur ; İş kırılım yapısı (WBS)
+kritik-yol: 3 gün ; 6 gün ; 4 gün ; 5 gün ; 2 gün ; A + B + C + E = 15 gün ; Kırmızıda 1 gün gecikme, teslimi 1 gün geciktirir ; Kritik yol
+bolluk: İş ; en erken ; en geç ; 4 gün ; Bolluk biterse iş kritik olur ; Bolluk
+s-egrisi: Gecikme ; Planlanan ; Gerçekleşen ; Rapor tarihi ; Aynı eksende aynı birim karşılaştırılır ; S-eğrisi
+nakit-akisi: En derin ihtiyaç ; Tahsilat ; Ödeme ; Birikimli ; Nakit akışı
+evm: PV ; planlanan ; EV ; kazanılan ; AC ; harcanan ; Rapor tarihi ; EV, biten işin bütçedeki karşılığıdır ; Kazanılmış değer
+cpi-spi: CPI 0,94 ; bütçeden pahalı ; SPI 0,90 ; programdan yavaş ; 1’in altı kötü, 1’in üstü iyi ; CPI = EV ÷ AC,  SPI = EV ÷ PV ; CPI ve SPI
+teknik-ofis: metraj, program, hakediş ; Proje müellifi ; İşveren ; Şantiye ; Satın alma ; Bilgi buradan geçer, burada kayda girer ; Teknik ofis
+yaptirim-merdiveni: Yazılı bildirim ; Düzeltme süresi ; Yeniden kontrol ; Yetkili kararı ; Basamak atlanmaz, her adım yazılı kalır ; Uygunsuzlukta izlenecek adımlar
+rfi: Soru: hangi çizim geçerli? ; Yazılı cevap ; Şantiye ; Tasarımcı ; RFI no ; Gönderim ; Cevap ; 3 Mart ; 8 Mart ; Cevap gelmeden o iş yapılmaz ; RFI (bilgi talebi)
+revizyon: Geçersiz ; Uygulanacak ; Değişen yer bulutla işaretlenir ; Sahadaki eski pafta toplanır ; Revizyon
+cde: Taslak ; Paylaşılan ; Yayımlanan ; Arşiv ; kontrol ; onay ; Sahada yalnız yayımlanan belge kullanılır ; Tek kaynak, tek geçerli sürüm ; Ortak veri ortamı (CDE)
+mobilizasyon: Yapı alanı ; Ofis ; Depo ; Vinç ; Enerji, su ; Giriş ; Mobilizasyon
+eksik-kusur: No ; Eksik ; Sorumlu ; Durum ; Kapı pervazı çizik ; Marangoz ; Priz kapağı yok ; Elektrik ; Derz dolgusu eksik ; Seramik ; Kapı kapanmıyor ; Fotoğraf, yer ve tarih olmadan madde kapanmaz ; Eksik ve kusur listesi
+santiye-sefi: Program ; bugün ne bitecek ; Ekip ; kim nerede çalışacak ; Kalite ; projeye uygun mu ; Kayıt ; günlük rapor ; Sahadaki işin tek elden yürütülmesi ; Şantiye şefi
+gunluk-rapor: Günlük rapor ; Hava ; Ekip ; Yapılan iş ; Gelen malzeme ; Bekleme ; Aynı gün yazılır, ertesi güne kalmaz ; Günlük şantiye raporu
+as-built: Projedeki hat ; Yapılan hat ; AS-BUILT ; Üstü kapanmadan ölçülür ve çizilir ; Yıllar sonra duvarı delecek kişi bu paftaya bakar ; As-built (yapıldığı hâl)
+look-ahead: 1. hafta ; hazır ; 2. hafta ; malzeme bekliyor ; 3. hafta ; proje bekliyor ; Engeli kalkmayan iş haftalık programa girmez ; 3 haftalık detay plan
+paspayi: Takoz ; Etriye ; Ölçü, en dıştaki donatının yüzünden alınır ; Paspayı
+kur: Nemli örtü, su ; Su kaybı ; İlk 7 gün nemli tutulur, döküm biter bitmez başlar ; Beton kürü
+dokum-onayi: Döküm onay formu ; Kalıp ve kot ; Donatı ve paspayı ; Tesisat geçişleri ; Temizlik ; Beton gelir ; İmza yoksa mikser çağrılmaz ; Döküm onayı
+soguk-derz: Yeni beton ; Prizi başlamış beton ; Sonuç ; su sızar,|zayıf kalır ; Önlem ; yedek pompa ; 2 tabaka arasında bekleme kısa tutulur ; Soğuk derz
+capa: Sorun ; Kök neden ; Düzelt ; Önle ; Neden?|5 kez sor ; Aynı hata tekrar ederse kök neden bulunmamıştır ; Kök neden ve CAPA
+asrs: İstif makinesi ; Raf ; Palet yerini yazılım seçer, forklift koridora girmez ; ASRS (otomatik depo)
+stacker-crane: Yürüyüş ; Kaldırma ; Çatal ; 3 hareket aynı anda yapılabilir ; İstif makinesi (stacker crane)
+raf-tasiyicili: Kar ; Rüzgâr ; Çatı ve cephe yükü raf dikmelerinden temele iner ; Raf taşıyıcılı depo
+selektif-raf: Koridor ; sırt sırta ; Hiçbir palet, başka bir paletin arkasında kalmaz ; Selektif palet rafı
+shuttle: Mekik ; Giriş ; Forklift kanala girmez, yalnız ağzına bırakır ; Mekikli raf (shuttle)
+en-15512: yük ; açıklık ; EN 15512 ; dayanım ve sehim ; EN 15620 ; tolerans ve açıklık ; EN 15512 ve EN 15620
+fem-9851: Giriş ; Çevrim = al, götür, bırak, dön ; Saatte kaç çift çevrim yapılacağı buradan çıkar ; FEM 9.851
+agrega: Kum ; İnce çakıl ; İri çakıl ; Su ; Çimento ; 1 m³ betonun hacimce örnek dağılımı ; Agrega
+grout: Taban plakası ; Ankraj ; Çelik kolon ; Temel ; Grout
+yapi-celigi: IPE ; HEA ; UPN ; Kutu ; Boru ; Sınıf ; Akma dayanımı ; Ağırlık: 7.850 kg/m³ ; Yapı çeliği
+civata: Somun: 10 ; Sınıf ; Çekme ; Akma ; 8.8 ve 10.9 cıvata
+kimyasal-ankraj: Del ; Temizle ; Doldur ; Yerleştir ; Tozlu delikte reçine betona değil toza yapışır ; Kimyasal ankraj
+trapez-sac: Yükseklik ; Dalga aralığı ; Faydalı genişlik ; Çatı ve cephe ; Kompozit döşeme ; Trapez sac
+sandvic-panel: Dış sac ; İç sac ; Yalıtım çekirdeği ; PIR çekirdek ; daha ince, iyi yalıtır ; Taş yünü çekirdek ; yanmaz, daha ağır ; Vida, dalganın tepesinden atılır ; Sandviç panel
+bims: Hafif ; Gözenekli ; ısıyı tutar ; Su emer ; sıvayla korunur ; Volkanik süngertaşından yapılır ; Bims blok
+eps-xps: EPS: taneli ; XPS: düz, sert ; EPS ; XPS ; λ (W/mK) ; Su emme ; daha çok ; çok az ; Yeri ; cephe ; temel, teras ; Küçük λ, daha iyi yalıtım demektir ; EPS ve XPS
+tas-yunu: Yanmaz: A1 ; Ses ; Isı ; Islanırsa yalıtımı düşer, kuru tutulur ; Taş yünü
+bitumlu-membran: Şalümo ; 1. kat ; 2. rulo üste biner ; Astar sürülmüş beton ; Ek yerinden erimiş bitüm taşıyorsa ek tutmuştur ; Bitümlü membran
+seramik: Karo ; Yapıştırıcı ; Şap ; Döşeme ; Duvar seramiği ; su emme %10 üstü ; Porselen ; su emme %0,5 altı ; Dışarıda ve ıslak zeminde porselen seçilir ; Seramik ve porselen
+seramik-yapistirici: Tarak izi hep aynı yönde ; C2TE ; Kod ; Anlamı ; güçlü çimentolu yapıştırıcı ; karo aşağı kaymaz ; çalışma süresi uzun ; Seramik yapıştırıcısı
+boya: Sıva ; Saten alçı ; Astar ; 1. kat boya ; 2. kat boya ; 1 litre, tek katta yaklaşık 10 m² ; Kat arasında kuruma süresi beklenir ; Boya
+kiremit: Kaplama tahtası ; Su yalıtım örtüsü ; Lata ; En az|%33 eğim ; Eğim azsa rüzgâr yağmuru kiremidin altına iter ; Kiremit
+parke: 10 mm boşluk ; Süpürgelik ; Aşınma yüzeyi: AC4 ; Levha 8 mm ; Şilte ; Şap ; Parke nefes alır: yazın genişler, kışın daralır ; Parke

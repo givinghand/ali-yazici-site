@@ -1,0 +1,82 @@
+// Açılır listenin (Acilir.astro) verisi: yazılar kategoriler.ts'ten, terimler sozluk-konu.ts'ten gelir
+import { KONULAR, YAPILAR } from '../data/kategoriler';
+import { SOZLUK, terimYeri, type SozlukAlt, type SozlukKonu } from '../data/sozluk-konu';
+import { TERMS } from '../data/sozluk';
+import { terimDil } from '../data/terim/dil';
+import { genelDil } from '../data/genel/dil';
+import { postImageList } from '../data/post-images';
+import { readMins } from '../data/site';
+import { cizimYol } from './cizim';
+import { HEPSI, anaKonu, dizin, icinde, konuAd, konuYol, metin } from './konu';
+import { adi } from './yazi';
+import { href, tt, type Lang } from '../i18n';
+
+export type KartVeri = { h: string; img: string; set?: string; w: number; hh: number; ad: string; ust?: string; soz: string; id?: string; ara?: string; araAd?: string };
+export type AcilirKonu = { id: string; ad: string; soz?: string; h?: [string, string]; baslik?: string; n: number; alt: { id: string; ad: string; h?: [string, string]; kart: KartVeri[] }[] };
+
+// ── Yazılar ──
+export const kapak = (id: string, lang: Lang) => {
+  const g = postImageList(id, lang)[0];
+  return g && { img: g.url.replace('.webp', '-800.webp'), set: `${g.url.replace('.webp', '-800.webp')} 800w, ${g.url} ${g.w}w`, w: g.w, hh: g.h };
+};
+export function yaziKonulari(posts: any[], lang: Lang): AcilirKonu[] {
+  const T = tt(lang), gorulen = new Set<string>();
+  const kart = (p: any): KartVeri => {
+    const ilk = !gorulen.has(p.id); gorulen.add(p.id);
+    const d = p.data, konular = HEPSI.filter((k) => icinde(p.id, k.id)).map((k) => metin(k, lang).ad);
+    return { h: href(`/yazilar/${adi(p.id)}`, lang), ...kapak(p.id, lang)!, ad: d.title, ust: `${konuAd(p.id, lang)} · ${readMins(p.body)} ${T('dk', 'min')}`, soz: d.description,
+      ...(ilk ? { ara: [d.title, d.description, ...d.tags, ...konular].join(' '), araAd: d.title } : {}) };
+  };
+  const sayfa = T('Konunun sayfası', 'Topic page');
+  const konu = dizin(KONULAR, posts, lang).map((x) => ({
+    id: x.k.id, ad: x.ad, soz: x.soz, h: [x.h, sayfa] as [string, string], n: x.n,
+    alt: x.alt.map((a) => ({ id: a.id, ad: a.ad, kart: posts.filter((p) => icinde(p.id, `${x.k.id}/${a.id}`)).map(kart) })),
+  }));
+  // Yapı türü ikinci yoldur: aynı yazılar ana konularına göre bölünür
+  const yapi = dizin(YAPILAR, posts, lang).map((x, i) => ({
+    id: x.k.id, ad: x.ad, soz: x.soz, h: [x.h, sayfa] as [string, string], n: x.n, baslik: i ? undefined : T('Yapı türüne göre', 'By building type'),
+    alt: KONULAR.map((k) => ({ id: k.id, ad: metin(k, lang).ad, kart: posts.filter((p) => icinde(p.id, x.k.id) && anaKonu(p.id)?.konu === k).map(kart) })).filter((a) => a.kart.length),
+  }));
+  return [...konu, ...yapi];
+}
+
+// ── Sözlük ──
+export const MALZEME_YOL = 'yapi-malzemeleri';
+export const grupYol = (id: string, lang: Lang) => href(`/sozluk/${MALZEME_YOL}/${id}`, lang);
+export const yerAd = (x: SozlukAlt | SozlukKonu, lang: Lang) => tt(lang)(x.tr, x.en);
+// Terimin adı, kısa tanımı ve adresi (genel terimler ve teknik ofis terimleri birlikte)
+const HAVUZ = new Map<Lang, Map<string, { id: string; ad: string; tan: string; soru: string }>>();
+export const terimler = (lang: Lang) => {
+  let m = HAVUZ.get(lang);
+  if (!m) HAVUZ.set(lang, m = new Map([...terimDil(lang).map((t) => [t.id, { id: t.id, ad: t.ad, tan: t.tan, soru: '' }] as const), ...genelDil(lang).map((t) => [t.id, { id: t.id, ad: t.ad, tan: t.tan, soru: t.soru || '' }] as const)]));
+  return m;
+};
+export const terimYol = (id: string, lang: Lang) => href(`/sozluk/${id}`, lang);
+// Bir alt konunun terimleri, sayfa dilinde ada göre sıralı
+export const altTerimler = (a: SozlukAlt, lang: Lang) => a.t.map((id) => { const t = terimler(lang).get(id); if (!t) throw new Error(`Sözlükte "${id}" terimi yok (sozluk-konu.ts)`); return t; }).sort((x, y) => x.ad.localeCompare(y.ad, lang));
+const enAd = new Map(TERMS.map((t) => [t.id, `${t.tr[0]} ${t.en[0]}`]));
+export const terimKart = (id: string, lang: Lang, ara = false): KartVeri => {
+  const t = terimler(lang).get(id)!;
+  // Arama, terimin Türkçe adını da tanır
+  const ek = enAd.get(id) || (lang === 'tr' ? '' : terimler('tr').get(id)!.ad);
+  return { h: terimYol(id, lang), img: `${cizimYol(id, lang)}.svg`, w: 800, hh: 500, ad: t.ad, soz: t.tan, ...(ara ? { id, ara: `${t.ad} ${ek} ${t.soru} ${t.tan}`, araAd: `${t.ad} ${ek}` } : {}) };
+};
+export function sozlukKonulari(lang: Lang): AcilirKonu[] {
+  const T = tt(lang);
+  return SOZLUK.map((k) => ({
+    id: k.id, ad: yerAd(k, lang), n: new Set(k.alt.flatMap((a) => a.t)).size,
+    ...(k.id === 'malzeme' ? { soz: T('Malzemeler kullanıldıkları işe göre gruplandı. Her grubun genel özellikleri kendi sayfasında.', 'Materials are grouped by the job they do. Each group has a page with its general properties.'), h: [href(`/sozluk/${MALZEME_YOL}`, lang), T('Yapı malzemeleri', 'Building materials')] as [string, string] } : {}),
+    alt: k.alt.map((a) => ({
+      id: a.id, ad: yerAd(a, lang), ...(k.id === 'malzeme' ? { h: [grupYol(a.id, lang), T('Genel özellikler', 'General properties')] as [string, string] } : {}),
+      kart: altTerimler(a, lang).map((t) => terimKart(t.id, lang, terimYeri(t.id).alt === a)),
+    })),
+  }));
+}
+// Terim sayfasının sayfa yolu, bölüm adı ve önceki/sonraki terimi
+export function terimKonum(id: string, lang: Lang) {
+  const { konu, alt } = terimYeri(id), kok = href('/sozluk', lang), ad = yerAd(alt, lang);
+  const h = konu.id === 'malzeme' ? grupYol(alt.id, lang) : `${kok}#k-${konu.id}-${alt.id}`;
+  const l = altTerimler(alt, lang), i = l.findIndex((x) => x.id === id);
+  const ust: [string, string] = [yerAd(konu, lang), konu.id === 'malzeme' ? href(`/sozluk/${MALZEME_YOL}`, lang) : `${kok}#k-${konu.id}`];
+  return { konu, ad, h, ust, once: l[i - 1], sonra: l[i + 1] };
+}

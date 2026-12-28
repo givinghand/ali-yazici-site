@@ -2,7 +2,7 @@
 // Çalıştırma: npm test
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { kayit, puan } from '../src/lib/ara.ts';
 import { TERMS } from '../src/data/sozluk.ts';
 import { KONULAR, YAPILAR, YERLER } from '../src/data/kategoriler.ts';
@@ -118,4 +118,26 @@ test('Kategoriler: her yazının yeri var, yerler tanımlı, her konunun İngili
     if (y.length) assert.ok(y[0].includes('/'), `${ad}: ana konu ilk sırada olmalı`);
   }
   assert.deepEqual([...KONULAR, ...YAPILAR].map((k) => k.yol).sort(), Object.keys(KONU_EN).sort());
+});
+
+// ---------------------------------------------------------------- sözlük konuları ve yapı malzemeleri
+test('sözlük: her terimin konusu ve 7 dilde çizimi var; malzeme gruplarının metni her dilde aynı terimleri anlatır', async () => {
+  const { SOZLUK, MALZEME, terimYeri } = await import('../src/data/sozluk-konu.ts');
+  const { GRUP_EN, TERIM_EN } = await import('../src/data/adresler.ts');
+  const DIL = ['tr', 'en', 'de', 'fr', 'es', 'ar', 'ru'];
+  const hepsi = Object.keys(TERIM_EN), konulu = new Set(SOZLUK.flatMap((k) => k.alt.flatMap((a) => a.t)));
+  assert.deepEqual([...konulu].filter((id) => !hepsi.includes(id)), []);
+  for (const id of hepsi) {
+    assert.ok(terimYeri(id).alt, id);
+    for (const d of DIL) for (const u of ['svg', 'png']) assert.ok(existsSync(new URL(`../public/sozluk/${d === 'tr' ? '' : d + '/'}${id}.${u}`, import.meta.url)), `${d} ${id}.${u}`);
+  }
+  assert.deepEqual(MALZEME.alt.map((a) => a.id).sort(), Object.keys(GRUP_EN).sort());
+  const tr = (await import('../src/data/malzeme/tr.ts')).M;
+  for (const d of DIL) {
+    const { M } = await import(`../src/data/malzeme/${d}.ts`);
+    for (const a of MALZEME.alt) {
+      assert.deepEqual(M[a.id][3].map((x) => x[0]), tr[a.id][3].map((x) => x[0]), `${d} ${a.id}`);
+      for (const [id] of M[a.id][3]) assert.ok(hepsi.includes(id), id);
+    }
+  }
 });

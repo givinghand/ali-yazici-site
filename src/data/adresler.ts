@@ -34,6 +34,8 @@ export const TERIM_EN: Record<string, string> = {
   metretul: 'running-metre', 'metrekup-hesabi': 'cubic-metre-calculation', 'insaat-m2-hesabi': 'floor-area-calculation', 'insaat-yuzdesi': 'construction-progress-percentage', minha: 'deduction-for-openings',
   'kot-farki': 'level-difference', nivo: 'optical-level', nivelman: 'levelling-survey', 'total-station': 'total-station', 'adam-saat': 'man-hour', eskalasyon: 'escalation', 'ilk-insaat': 'the-first-buildings',
   'insaat-oncesi': 'before-construction-starts', 'insaat-mevsimi': 'best-season-to-build', 'insaat-programlari': 'construction-software', iskele: 'scaffolding', 'kule-vinc': 'tower-crane',
+  agrega: 'aggregate', grout: 'grout', 'yapi-celigi': 'structural-steel', civata: '8-8-and-10-9-bolts', 'kimyasal-ankraj': 'chemical-anchor', 'trapez-sac': 'trapezoidal-sheet', 'sandvic-panel': 'sandwich-panel', bims: 'pumice-block', 'eps-xps': 'eps-and-xps',
+  'tas-yunu': 'stone-wool', 'bitumlu-membran': 'bituminous-membrane', seramik: 'ceramic-and-porcelain-tile', 'seramik-yapistirici': 'tile-adhesive', boya: 'paint', kiremit: 'roof-tile', parke: 'wood-and-laminate-flooring',
 };
 export const SABLON_EN: Record<string, string> = {
   'hakedis-icmal-sablonu': 'progress-payment-summary', 'gunluk-santiye-raporu-sablonu': 'daily-site-report', 'nakit-akisi-s-egrisi-sablonu': 'cash-flow-s-curve', 'birim-fiyat-analizi-sablonu': 'unit-rate-analysis', 'metraj-cetveli-sablonu': 'quantity-take-off-sheet', 'beton-dokum-onay-formu': 'concrete-pour-approval', 'uc-haftalik-detay-plan-sablonu': 'three-week-look-ahead', 'kazanilmis-deger-evm-sablonu': 'earned-value-evm', 'ek-is-takip-tablosu': 'variation-log', 'rfi-ve-dokuman-kayit-listesi': 'rfi-and-document-log', 'eksik-kusur-listesi': 'snag-list',
@@ -44,4 +46,8 @@ export const MALIYET_EN: Record<string, string> = {
 // Yazı kategorileri (src/data/kategoriler.ts → yol)
 export const KONU_EN: Record<string, string> = {
   'teknik-ofis-proje-yonetimi': 'technical-office-project-management', santiye: 'construction-site', betonarme: 'reinforced-concrete', 'celik-yapi': 'steel-structures', asrs: 'asrs', konut: 'residential', endustriyel: 'industrial',
+};
+// Malzeme grupları (sozluk-konu.ts → malzeme): /sozluk/yapi-malzemeleri/<ad> ↔ /en/glossary/building-materials/<slug>
+export const GRUP_EN: Record<string, string> = {
+  'betonarme-malzemeleri': 'reinforced-concrete-materials', 'harc-ve-dolgu': 'mortars-screeds-grouts', 'celik-ve-baglanti': 'steel-and-fixings', 'duvar-malzemeleri': 'wall-materials', 'siva-ve-boya': 'plaster-and-paint', 'yalitim-malzemeleri': 'insulation-materials', 'kaplama-malzemeleri': 'floor-and-wall-finishes', 'cati-ve-cephe': 'roof-and-facade-materials',
 };

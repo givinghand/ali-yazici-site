@@ -1,0 +1,74 @@
+/* Açılır konu listesi ve yana kayan kapak kartları: yazılar, sözlük (Acilir.astro, acilir.ts) */
+.ac { margin: 0 0 28px; border-bottom: 1.5px solid var(--ink) }
+.ac[hidden], .ac-sonuc[hidden] { display: none }
+.ac-b { margin: 34px 0 10px; font: 500 14px/1.3 var(--mono); color: var(--ink-2) }
+.ac-k { border-top: 1.5px solid var(--ink); scroll-margin-top: 90px }
+.ac summary { display: flex; align-items: center; gap: 12px; list-style: none; cursor: pointer; transition: color .25s }
+.ac summary::-webkit-details-marker { display: none }
+.ac summary:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px; border-radius: 6px }
+.ac summary h2, .ac summary h3 { margin: 0; padding: 0; border: 0; min-width: 0 }
+.ac summary h2::after, .ac summary h3::after { content: none }
+.ac summary small { margin-inline-start: auto; font: 500 13.5px/1.2 var(--mono); color: var(--ink-2); white-space: nowrap }
+.ac summary i { flex: none; width: 10px; height: 10px; margin: -4px 8px 0; border: solid currentColor; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); transition: transform .3s var(--ease) }
+.ac details[open] > summary i { transform: translateY(5px) rotate(225deg) }
+.ac-k > summary { min-height: 76px; padding: 14px 0 }
+.ac-k > summary h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.15 }
+.ac-k[open] > summary { color: var(--acc-ink) }
+.ac-ic { padding: 0 0 26px }
+.ac-s { margin: 0 0 14px; max-width: 720px; color: var(--ink-2) }
+.ac-a { border-top: 1px solid var(--rule) }
+.ac-a > summary { min-height: 56px; padding: 10px 0; padding-inline-start: clamp(0px, 2vw, 24px) }
+.ac-a > summary h3 { font: 600 18px/1.3 var(--body) }
+.ac-a > summary i { width: 8px; height: 8px; border-width: 0 2px 2px 0; margin-inline: 9px }
+.ac-a[open] > summary { color: var(--acc-ink) }
+@media (hover: hover) { .ac summary:hover { color: var(--acc-ink) } }
+
+/* Şerit */
+.ser { padding-bottom: 1px }
+.ser-st { padding: 6px 0 22px }
+.ser.sabit .ser-st { position: sticky }
+.ser-u { display: flex; align-items: center; gap: 10px; margin: 0 0 14px }
+.ser-u p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin: 0; margin-inline-end: auto; min-width: 0 }
+.ser-u p b { font-size: 17px }
+.ser:not(.sabit) .ser-u p b { display: none }
+.ser-n { font: 600 14px var(--mono); color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap }
+.ser-n b { color: var(--ink) }
+.ser-k { min-height: 46px; padding: 0 18px; border: 1px solid var(--rule); border-radius: 999px; background: var(--paper); color: var(--ink); font: 600 15px/1 var(--body); cursor: pointer }
+.ser-k:focus-visible, .ser .csx-btn:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px }
+@media (hover: hover) { .ser-k:hover { background: var(--ink); color: var(--paper); border-color: var(--ink) } }
+.ser.sigar .ser-n, .ser.sigar .csx-btn, .ser.sigar .csx-bar { display: none }
+.ser-t { display: flex; gap: 18px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+  margin-inline: calc(50% - 50vw); padding: 6px calc(50vw - 50%) 18px }
+.ser-t::-webkit-scrollbar { display: none }
+.ser.sabit .ser-t { overflow-x: hidden }
+[dir=rtl] .ser .csx-bar { transform: scaleX(-1) }
+.ser-t .kk { flex: 0 0 clamp(248px, 25vw, 330px); scroll-snap-align: start }
+
+/* Kapaklı kart */
+.kk { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--rule); border-radius: 18px; background: var(--paper-2); color: var(--ink); text-decoration: none; overflow: hidden; transition: border-color .3s, transform .4s var(--ease) }
+.kk-g { display: block; aspect-ratio: 8 / 5; overflow: hidden; background: #0e2c4a }
+.kk-g img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease) }
+.kk-m { display: flex; flex-direction: column; gap: 6px; padding: 14px 18px 18px }
+.kk-m small { font: 500 13px/1.3 var(--mono); color: var(--acc-ink) }
+.kk-m strong { font: 700 19px/1.25 var(--display); text-wrap: balance; overflow-wrap: anywhere; hyphens: auto }
+.kk-m > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font-size: 15px; line-height: 1.5; color: var(--ink-2) }
+.kk:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px }
+.kk.secili { border-color: var(--acc); box-shadow: 0 0 0 2px var(--acc) }
+@media (hover: hover) { .kk:hover { border-color: var(--acc); transform: translateY(-3px) } .kk:hover img { transform: scale(1.03) } }
+.ac-sonuc, .kk-liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 18px; margin: 0 0 28px }
+.dt-m .kk-liste { margin: 16px 0 28px }
+.dt-m a.kk { color: var(--ink); text-decoration: none }
+.kk-liste.yazi { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); margin: 14px 0 0 }
+.gl-dizin ol { columns: 250px auto; column-gap: 32px }
+.gl-dizin li { break-inside: avoid }
+.post .pcf { display: block; width: calc(100% + 56px); max-width: none; height: auto; aspect-ratio: 8 / 5; object-fit: cover; margin: -28px -28px 4px }
+@media (max-width: 760px) {
+  .ac-k > summary { min-height: 66px }
+  .ser-u { gap: 8px }
+  .kk-liste.yazi { grid-template-columns: 1fr; gap: 10px }
+  .kk-liste.yazi .kk { flex-direction: row; align-items: center } .kk-liste.yazi .kk-g { flex: 0 0 38% } .kk-liste.yazi .kk-m { padding: 10px 14px } .kk-liste.yazi .kk-m strong { font-size: 17px } .kk-liste.yazi .kk-m > span { -webkit-line-clamp: 2; font-size: 14px }
+  .ser .csx-btn { display: none }
+  .ser-t { scroll-snap-type: x proximity; scroll-padding-inline: var(--gut) }
+  .ser-t .kk { flex-basis: min(78vw, 320px) }
+}
+@media (prefers-reduced-motion: reduce) { .kk, .kk-g img, .ac summary i { transition: none } }

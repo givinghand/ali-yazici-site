@@ -3,7 +3,7 @@
 import Detay from './Detay.astro';
 import Cizim from './Cizim.astro';
 import { GENEL } from '../data/genel';
-import { genelDil, grupAd } from '../data/genel/dil';
+import { genelDil } from '../data/genel/dil';
 import { terimDil } from '../data/terim/dil';
 import { SABLONLAR, sablonText } from '../data/sablonlar';
 import { tools, toolText } from '../data/tools';
@@ -11,10 +11,11 @@ import { PUBLIC_SITE } from '../data/site';
 import { hece } from '../lib/hece';
 import { cizimLd, cizimYol } from '../lib/cizim';
 import { yaziBag } from '../lib/yazi';
+import { terimKonum } from '../lib/acilir';
 import { tt, href, locale, type Lang } from '../i18n';
 interface Props { lang: Lang; id: string }
 const { lang, id } = Astro.props;
-const T = tt(lang), hepsi = genelDil(lang), t = hepsi.find((x) => x.id === id)!, g = grupAd(t.g, lang), kok = href('/sozluk', lang);
+const T = tt(lang), hepsi = genelDil(lang), t = hepsi.find((x) => x.id === id)!, yer = terimKonum(id, lang), g = yer.ad, kok = href('/sozluk', lang);
 const yol = (x: string) => href(`/sozluk/${x}`, lang);
 const adi = (x: string) => (hepsi.find((y) => y.id === x) || terimDil(lang).find((y) => y.id === x)!).ad.replace(/ \([^)]*\)$/, '');
 const post = t.post ? await yaziBag(t.post, lang) : null;
@@ -23,13 +24,13 @@ const sab = t.s ? SABLONLAR.find((x) => x.file === t.s + '.xlsx') : null;
 const h1 = t.soru!;
 const uzun = h1 + T(' Çizimli anlatım', ' Explained with a drawing');
 const title = uzun.length > 62 || !/[?؟]$/.test(h1) ? h1 : uzun;
-const liste = hepsi.filter((x) => x.g === t.g).sort((a, b) => a.ad.localeCompare(b.ad, lang));
-const i = liste.findIndex((x) => x.id === id), once = liste[i - 1], sonra = liste[i + 1];
+const { once, sonra } = yer;
 const ld = [{ '@type': 'DefinedTerm', '@id': `${PUBLIC_SITE}${yol(id)}/#terim`, name: t.ad, description: t.tan, url: `${PUBLIC_SITE}${yol(id)}/`, inDefinedTermSet: `${PUBLIC_SITE}${kok}/#set`, inLanguage: locale(lang) }, cizimLd(id, lang, yol(id))];
 const NOT: Record<string, string> = {
   zemin: T('Buradaki ölçüler ön bilgi içindir. Uygulamada zemin etüdü raporu ve onaylı proje esas alınır.', 'The figures here are for guidance. On site, follow the soil report and the approved design.'),
   beton: T('Buradaki ölçüler ön bilgi içindir. Uygulamada onaylı proje ve şartname esas alınır.', 'The figures here are for guidance. On site, follow the approved design and the specification.'),
   statik: T('Buradaki ölçüler ön bilgi içindir. Taşıyıcı sistemle ilgili karar statik proje ve inşaat mühendisiyle verilir.', 'The figures here are for guidance. Decisions about the structure belong to the structural design and a civil engineer.'),
+  malzeme: T('Buradaki değerler ön bilgi içindir. Siparişte ürünün teknik föyü ve proje şartnamesi esas alınır.', 'The figures here are for guidance. When ordering, follow the product data sheet and the project specification.'),
   imar: T('Süre, oran ve belge koşulları mevzuatla değişebilir. İşlemden önce ilgili belediye ya da kurumdan güncel bilgiyi alın.', 'This page describes the rules in Türkiye. Periods, ratios and documents may change, so ask the municipality or authority before you act.'),
 };
 const yan = [
@@ -41,7 +42,7 @@ const yan = [
 const trAd = GENEL.find((x) => x.id === id)!.ad.replace(/ \([^)]*\)$/, '');
 ---
 <Detay lang={lang} title={title} description={t.tan} h1={hece(h1, lang)} lede={t.tan}
-  crumbs={[[T('Sözlük', 'Glossary'), kok], [g, `${kok}#${t.g}`], [t.ad]]}
+  crumbs={[[T('Sözlük', 'Glossary'), kok], yer.ust, [g, yer.h], [t.ad]]}
   meta={[[T('Pafta', 'Sheet'), `G-${101 + hepsi.indexOf(t)}`], [T('Tür', 'Type'), T('Terim', 'Term')], [T('Bölüm', 'Section'), g], lang === 'tr' ? ['Ölçek', 'Ölçeksiz'] : [T('', 'In Turkish'), trAd]]}
   faq={t.f} ld={ld} yan={yan} image={`${cizimYol(id, lang)}.png`}>
   <Cizim id={id} lang={lang} />
@@ -55,7 +56,7 @@ const trAd = GENEL.find((x) => x.id === id)!.ad.replace(/ \([^)]*\)$/, '');
   <p class="dt-hata"><b>{T('Sık yapılan hata', 'Common mistake')}</b>{t.h}</p>
   {NOT[t.g] && <p class="dt-not">{NOT[t.g]}</p>}
   <nav class="dt-nav" slot="son" aria-label={T('Bölümdeki terimler', 'Terms in this section')}>
-    {once ? <a class="link" href={yol(once.id)} rel="prev">← {once.ad}</a> : <a class="link" href={`${kok}#${t.g}`}>← {g}</a>}
+    {once ? <a class="link" href={yol(once.id)} rel="prev">← {once.ad}</a> : <a class="link" href={yer.h}>← {g}</a>}
     {sonra ? <a class="link" href={yol(sonra.id)} rel="next">{sonra.ad} →</a> : <a class="link" href={kok}>{T('Tüm terimler', 'All terms')} →</a>}
   </nav>
 </Detay>

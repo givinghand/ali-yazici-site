@@ -179,3 +179,79 @@ yesil-defter: Item ; Previous ; This period ; Concrete C30 ; This period comes f
 atasman: MEASUREMENT No: 14 ; Block B, 2nd floor|Grid: C / 3–4|16.80 − 2.20|= 14.60 m² ; Contractor ; Measurement sheet
 taseron: Employer ; client ; Main contractor ; contractor ; Formwork, rebar ; subcontractor ; Main contract ; Subcontract ; The main contractor answers to the employer ; Subcontractor
 imalat-projesi: IPE 300 ; Weld a = 6 ; Shop drawing ; Do not start fabrication without an approved shop drawing ; Shop drawing
+yaklasik-maliyet: Quantity take-off ; how much work ; Unit rate ; market research ; estimated sum ; Project ; Tender ; Contract ; Calculated before the tender ; Approximate cost
+kesif: Work item ; Quantity ; Unit rate ; Amount ; Concrete (m³) ; Formwork (m²) ; Rebar (t) ; Total ; Amount = quantity × unit rate ; State the price date on the estimate ; Estimate summary
+mukayeseli-kesif: Work item ; Original ; Current ; Difference ; Concrete (m³) ; Formwork (m²) ; Rebar (t) ; Increases and decreases sit on the same line ; Price effect goes in a separate column ; Comparative estimate
+boq: Item ; Description ; Unit ; Quantity ; Price ; Concrete C30 ; Formwork ; Rebar ; The bidder fills in prices only ; BOQ (bill of quantities)
+birim-fiyat-sozlesme: Contract ; Done ; The rate is fixed ; Quantity is measured ; you pay for work done ; Unit price contract
+goturu-bedel: One total price ; for the whole job ; The price stays the same if quantities differ ; If the scope changes, discuss a variation ; Lump sum
+fidic: FIDIC ; Red Book ; Design: employer ; Yellow Book ; Design: contractor ; Silver Book ; Turnkey ; Always state the edition and special conditions ; FIDIC contract books
+jv: Company A ; Company B ; Joint venture ; joint signature ; Employer ; Joint venture (JV)
+teminat: Contract ; Provisional acceptance ; Final acceptance ; given ; returned ; Performance bond
+ara-yuz: Task ; Civil works ; Steel ; Electricity ; Setting anchors ; Supplying anchors ; Grout ; Earthing ; Only 1 party is responsible per line ; An empty line means work nobody owns ; Responsibility matrix
+is-artisi: Contract ; Increase ; Decrease ; Increase and decrease in works
+sure-uzatimi: Original programme ; Event ; New programme ; +30 days ; Only time on the critical path counts ; Extension of time
+poz: Description ; Fair-faced formwork ; Unit ; Measured as ; area touching concrete ; Included ; props, striking, cleaning ; The same number means the same work in take-off and payment ; Item
+birim-fiyat-analizi: Material ; Labour ; Equipment ; Overheads and profit ; 1 m² of wall ; Example shares; recalculate for each job ; Unit rate analysis
+verim: 3 people, 8 hours ; wall done in a day ; 24 ÷ 16 = 1.5 man-hours / m² ; Labour productivity
+fire: used ; offcut ; 100 m net + 8 m waste = 108 m ; A cutting list reduces waste ; State whether the rate is on net need or on the order ; Material waste
+yapi-yaklasik-birim-maliyeti: III ; IV ; Building class ; Unit cost ; published every year ; Building area (m²) ; Approximate building value ; For design fees, not a construction quote ; Official building unit cost
+5d-bim: model ; time ; cost ; Change the model and quantities and budget update together ; 5D BIM
+deger-muhendisligi: maintenance and running ; first cost ; Cheap to buy can be expensive overall ; Value engineering
+ek-is: Contract scope ; Written instruction ; Price ; Approval ; Execution ; Work done before approval is hard to get paid for ; Variation
+hakedis: To date ; Previous ; This period 1,100,000 ; Gross amount; deductions come later ; Progress payment
+kumulatif: Orange: this period ; Grey: previous total ; Payment no. ; Cumulative payment
+fiyat-farki: Base month ; Month of work ; Difference ; Progress payment ; If the index falls, the adjustment can be negative ; Price adjustment
+yi-ufe: Producer ; Domestic market ; selling price ; Price adjustment divides one month’s index by another ; D-PPI (Türkiye)
+kesinti: Gross ; Advance recovery ; Retention ; Tax ; Net ; amount payable ; State the base and rate of each deduction ; Payment deductions
+kesin-hesap: Design quantity ; Measured on site ; Already paid ; final quantity × rate ; The balance is paid ; Overpayment is deducted ; Final account
+gecici-kabul: Work complete ; Provisional acceptance ; Final acceptance ; Snagging and maintenance period ; At provisional ; a snag list is made ; At final ; the bond is released ; Provisional and final acceptance
+avans: Advance ; Show the remaining advance on every payment ; Advance and its recovery
+kdv-tevkifati: Buyer (employer) ; Price +|part of the VAT ; VAT|withheld ; Seller (subcontractor) ; Tax office ; The rate depends on the work; check the current rules ; VAT withholding
+is-programi: Excavation ; Foundation ; Structure ; Wall ; Finishes ; Month ; Bars show duration, order shows dependency ; Scheduling
+wbs: Project ; Foundation ; Structure ; Finishes ; Formwork ; Rebar ; Concrete ; Each lowest-level package has 1 owner ; Work breakdown structure (WBS)
+kritik-yol: 3 days ; 6 days ; 4 days ; 5 days ; 2 days ; A + B + C + E = 15 days ; 1 day late on the red path means 1 day late at handover ; Critical path
+bolluk: Task ; earliest ; latest ; 4 days ; With no float left, the task becomes critical ; Float
+s-egrisi: Delay ; Planned ; Actual ; Report date ; Compare the same unit on the same axis ; S-curve
+nakit-akisi: Deepest funding need ; Receipts ; Payments ; Cumulative ; Cash flow
+evm: PV ; planned ; EV ; earned ; AC ; spent ; Report date ; EV is the budget value of finished work ; Earned value
+cpi-spi: CPI 0.94 ; over budget ; SPI 0.90 ; behind schedule ; Below 1 is bad, above 1 is good ; CPI = EV ÷ AC,  SPI = EV ÷ PV ; CPI and SPI
+teknik-ofis: quantities, programme, payments ; Designer ; Employer ; Site ; Purchasing ; Information passes through here and is recorded here ; Technical office
+yaptirim-merdiveni: Written notice ; Time to correct ; Re-check ; Decision ; No step is skipped, every step is in writing ; Steps after a non-conformity
+rfi: Question: which drawing is valid? ; Written answer ; Site ; Designer ; RFI no. ; Sent ; Answered ; 3 March ; 8 March ; Do not build that part before the answer ; RFI (request for information)
+revizyon: Superseded ; Build to this ; Changes are marked with a cloud ; Old sheets are collected from site ; Revision
+cde: Draft ; Shared ; Published ; Archive ; check ; approval ; Only published documents are used on site ; One source, one valid version ; Common data environment (CDE)
+mobilizasyon: Buildable area ; Office ; Store ; Crane ; Power, water ; Entry ; Mobilisation
+eksik-kusur: No. ; Snag ; By ; Status ; Door frame scratched ; Joiner ; Socket cover missing ; Electricity ; Grout joint missing ; Tiles ; Door does not close ; No item closes without photo, place and date ; Snag list
+santiye-sefi: Programme ; what finishes today ; Crew ; who works where ; Quality ; does it match the design ; Records ; daily report ; One person runs the work on site ; Site manager
+gunluk-rapor: Daily report ; Weather ; Crew ; Work done ; Material in ; Waiting (h) ; Written the same day, never the next ; Daily site report
+as-built: Designed line ; Built line ; AS-BUILT ; Measure and draw it before it is covered ; Whoever drills the wall years later will rely on this sheet ; As-built drawing
+look-ahead: Week 1 ; ready ; Week 2 ; waiting for material ; Week 3 ; waiting for drawings ; A task with an open obstacle stays off the weekly plan ; 3-week look-ahead
+paspayi: Spacer ; Stirrup ; Measure from the face of the outermost bar ; Concrete cover
+kur: Wet cover, water ; Water loss ; Keep it damp for 7 days, starting right after the pour ; Concrete curing
+dokum-onayi: Pour approval form ; Formwork and level ; Rebar and cover ; Service openings ; Cleaning ; Concrete arrives ; No signature, no truck ; Pour approval
+soguk-derz: New concrete ; Concrete already setting ; Result ; leaks,|stays weak ; Prevention ; standby pump ; Keep the wait between 2 layers short ; Cold joint
+capa: Problem ; Root cause ; Correct ; Prevent ; Why?|ask 5 times ; If the error returns, the root cause was not found ; Root cause and CAPA
+asrs: Stacker crane ; Rack ; Software picks the location, forklifts stay out of the aisle ; ASRS (automated warehouse)
+stacker-crane: Travel ; Lift ; Fork ; The 3 movements can overlap ; Stacker crane
+raf-tasiyicili: Snow ; Wind ; Roof and facade loads go down through the uprights ; Rack-supported warehouse
+selektif-raf: Aisle ; back to back ; No pallet is stuck behind another ; Selective pallet racking
+shuttle: Shuttle ; Entry ; The forklift stays out and only loads the entrance ; Shuttle racking
+en-15512: load ; clearance ; EN 15512 ; strength and deflection ; EN 15620 ; tolerances and clearances ; EN 15512 and EN 15620
+fem-9851: Entry ; Cycle = pick, travel, drop, return ; This gives the double cycles per hour ; FEM 9.851
+agrega: Sand ; Fine gravel ; Coarse gravel ; Water ; Cement ; Example split of 1 m³ of concrete by volume ; Aggregate
+grout: Base plate ; Anchor ; Steel column ; Foundation ; Grout
+yapi-celigi: IPE ; HEA ; UPN ; Box ; Pipe ; Class ; Yield strength ; Weight: 7,850 kg/m³ ; Structural steel
+civata: Nut: 10 ; Class ; Tension ; Yield ; 8.8 and 10.9 bolts
+kimyasal-ankraj: Drill ; Clean ; Fill ; Insert ; In a dusty hole the resin sticks to dust, not concrete ; Chemical anchor
+trapez-sac: Height ; Pitch ; Cover width ; Roof and facade ; Composite slab ; Trapezoidal sheet
+sandvic-panel: Outer sheet ; Inner sheet ; Insulating core ; PIR core ; thinner, insulates well ; Stone wool core ; non-combustible, heavier ; Screws go through the top of the rib ; Sandwich panel
+bims: Light ; Porous ; keeps heat in ; Absorbs water ; protect with render ; Made from volcanic pumice ; Pumice block
+eps-xps: EPS: beaded ; XPS: smooth, hard ; EPS ; XPS ; λ (W/mK) ; Water uptake ; more ; very low ; Where ; facade ; foundation, terrace ; A lower λ means better insulation ; EPS and XPS
+tas-yunu: Does not burn: A1 ; Sound ; Heat ; Wet wool insulates poorly, so keep it dry ; Stone wool
+bitumlu-membran: Torch ; Coat 1 ; Roll 2 laps over ; Primed concrete ; A bead of melted bitumen at the lap shows a good joint ; Bituminous membrane
+seramik: Tile ; Adhesive ; Screed ; Slab ; Wall tile ; water uptake over 10% ; Porcelain ; water uptake under 0.5% ; Use porcelain outdoors and on wet floors ; Ceramic and porcelain tile
+seramik-yapistirici: Comb lines all one way ; C2TE ; Code ; Meaning ; improved cement adhesive ; tile does not slip ; longer open time ; Tile adhesive
+boya: Plaster ; Finish plaster ; Primer ; Paint coat 1 ; Paint coat 2 ; 1 litre covers about 10 m² per coat ; Let each coat dry before the next ; Paint
+kiremit: Boarding ; Underlay ; Batten ; Minimum|33% slope ; On a low slope, wind drives rain under the tiles ; Roof tile
+parke: 10 mm gap ; Skirting ; Wear layer: AC4 ; Board 8 mm ; Underlay ; Screed ; The floor moves: wider in summer, narrower in winter ; Parquet

@@ -13,7 +13,9 @@ import { faqOf } from '../data/faq';
 import { fmtDate, readMins } from '../data/site';
 import { tt, href, locale, type Lang } from '../i18n';
 import { withPostImages, postImageList } from '../data/post-images';
-import { terimBag } from '../lib/terim-bag';
+import { terimBag, yaziTerimleri } from '../lib/terim-bag';
+import { terimKart } from '../lib/acilir';
+import Kart from './Kart.astro';
 import { govde } from '../lib/govde';
 import { ogKey } from '../data/og';
 import fs from 'node:fs';
@@ -30,6 +32,8 @@ const konuBag = ana && konuYol(ana.konu, lang);
 // Yakınlık: ortak etiket, aynı alt konu, aynı ana konu
 const score = (p: any) => p.data.tags.filter((g: string) => post.data.tags.includes(g)).length * 2 + yerler(p.id).filter((y) => y.includes('/') && yerler(post.id).includes(y)).length * 2 + (ana && anaKonu(p.id)?.konu === ana.konu ? 1 : 0);
 const related = pool.map((p) => [score(p), p] as const).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0] || +b[1].data.date - +a[1].data.date).slice(0, 3).map(([, p]) => p);
+const trYazi = (tr ? post : (await yaziListe('tr')).find((p) => p.id === adi(post.id)))?.rendered?.html || '';
+const terim = yaziTerimleri(trYazi, adi(post.id));
 const d = post.data;
 const all = [...liste].reverse();
 const sheetNo = all.findIndex((p) => p.id === post.id);
@@ -81,6 +85,12 @@ const ld = { '@context': 'https://schema.org', '@graph': [
       {d.tags.length > 0 && <ul class="chips">{d.tags.map((g: string) => <li>#{g}</li>)}</ul>}
       <Author lang={lang} />
       <p class="pguide">{konuBag && <><a class="link" href={konuBag}>{T('Bu konudaki tüm yazılar', 'All posts on this topic')}</a> · </>}<a class="link" href={href('/sozluk', lang)}>{T('İnşaat sözlüğü', 'Construction management glossary')}</a></p>
+      {terim.length > 0 && (
+        <section class="related">
+          <p class="kicker">{T('Bu yazıyla ilgili sözlük terimleri', 'Glossary terms for this post')}</p>
+          <div class="kk-liste yazi">{terim.map((id) => <Kart {...terimKart(id, lang)} />)}</div>
+        </section>
+      )}
       {related.length > 0 && (
         <section class="related">
           <p class="kicker">{T('İlgili yazılar', 'Related posts')}</p>

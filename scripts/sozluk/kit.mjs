@@ -24,7 +24,7 @@ export const r = (x, y, w, h, f = 'bt', s = '', sw = 2, rx = 0) => `<rect x="${n
 export const p = (d, s = 'ink', w = 3, f = '', da = '') => `<path d="${d}" fill="${F(f)}"${s ? ` stroke="${F(s)}" stroke-width="${w}"` : ''} stroke-linecap="round" stroke-linejoin="round"${da ? ` stroke-dasharray="${da}"` : ''}/>`;
 export const l = (x1, y1, x2, y2, s = 'ink', w = 3, da = '') => p(`M${n(x1)} ${n(y1)}L${n(x2)} ${n(y2)}`, s, w, '', da);
 export const c = (x, y, R, f = 'org', s = '', sw = 2) => `<circle cx="${n(x)}" cy="${n(y)}" r="${n(R)}" fill="${F(f)}"${s ? ` stroke="${F(s)}" stroke-width="${sw}"` : ''}/>`;
-export const t = (x, y, es, col = 'ink', a = 'm', size = 23, w = 600, mx = 0) => { const s = cev(es); size = sig(es, s, size, 1.2, mx); return yaz(x, y, s, col, a, size, w); };
+export const t = (x, y, es, col = 'ink', a = 'm', size = 23, w = 600, mx = 0) => { if (es === '') return ''; const s = cev(es); size = sig(es, s, size, 1.2, mx); return yaz(x, y, s, col, a, size, w); };
 const yaz = (x, y, s, col, a, size, w) => [].concat(s).map((q, i) => `<text x="${n(x)}" y="${n(y + i * size * 1.22)}" font-size="${size}" fill="${F(col)}" text-anchor="${{ m: 'middle', s: 'start', e: 'end' }[a]}" font-weight="${w}">${esc(q)}</text>`).join('');
 const gen = (s, z) => [...String(s)].reduce((a, h) => a + (/[ilıİI.,:’'1 ]/.test(h) ? 0.32 : /[mMWwÖOGÜ%]/.test(h) ? 0.8 : /[A-ZÇŞĞ]/.test(h) ? 0.68 : 0.57), 0) * z;
 // Zemini koyu etiket: okunurluk için arkasına pafta rengi hap konur

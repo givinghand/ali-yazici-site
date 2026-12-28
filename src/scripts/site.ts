@@ -12,7 +12,9 @@ import { kontrol } from './kontrol';
 import { listen } from './listen';
 import { approach, tlFollow } from './homefx';
 import { landing } from './landing';
-import { kayit, puan, sira, yerler } from '../lib/ara';
+import { kayit, puan } from '../lib/ara';
+import { vurgula } from './vurgula';
+import { acilir } from './acilir';
 import { olay } from './olay';
 import { kaydirinca, simdi, degisken, boyandi } from './kare';
 import { uyku } from './uyku';
@@ -163,153 +165,43 @@ function spy() {
   cleanups.push(() => io.disconnect());
 }
 
-// Eşleşen sözcükleri <mark> ile gösterir; sorgu değişince eski işaretler sökülür
-function vurgula(el: HTMLElement, q: string) {
-  el.querySelectorAll('mark').forEach((m) => { const p = m.parentNode!; m.replaceWith(...m.childNodes); p.normalize(); });
-  if (!q) return;
-  const gez = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), ds: Text[] = [];
-  while (gez.nextNode()) if (!(gez.currentNode.parentElement as Element).closest('svg, .sr')) ds.push(gez.currentNode as Text);
-  ds.forEach((d) => {
-    const t = d.data, y = yerler(t, q);
-    if (!y.length) return;
-    const f = document.createDocumentFragment();
-    let son = 0;
-    y.forEach(([a, b]) => { const m = document.createElement('mark'); m.textContent = t.slice(a, b); f.append(t.slice(son, a), m); son = b; });
-    f.append(t.slice(son));
-    d.replaceWith(f);
-  });
-}
-
-// Yazı arşivi, sözlük ve yayın listesi: konu, yapı türü ve arama kutusu birlikte süzer.
-// Yazılarda konu 'asrs' ya da alt konuyla 'asrs/tasarim', yapı türü 'konut' biçimindedir (KonuSec.astro).
-// Sorgu, konu ve sonuç sayısı tek satırda yazılır (.ara-durum). Yazıdan geri dönünce süzme ve konum korunur.
-// Telefonda yana kayan konu satırında seçili düğme ortaya gelir
-const seciliyiGoster = (ks: HTMLElement | null) => ks?.querySelectorAll<HTMLElement>('.ks-s:not([hidden]) > div').forEach((d) => {
-  const a = d.querySelector<HTMLElement>('[aria-current]');
-  if (!a || d.scrollWidth <= d.clientWidth) return;
-  const r = a.getBoundingClientRect(), k = d.getBoundingClientRect();
-  d.scrollLeft += r.left + r.width / 2 - k.left - k.width / 2;
-});
+// Yayın listesi: tür düğmeleri ve arama kutusu birlikte süzer. Yazılar ve sözlük: acilir.ts
 function filters() {
-  const root = document.documentElement;
-  const yol = location.pathname, yaziMi = /\/(yazilar|posts|sozluk|glossary)\/./.test(yol);
-  const KEY = 'ay-arsiv';
-  const listeler = [...document.querySelectorAll<HTMLElement>('[data-liste]')];
-  try { if (!yaziMi && !listeler.length) sessionStorage.removeItem(KEY); } catch {}
-  const kur = (target: HTMLElement, sakla: boolean) => {
-    const bar = document.querySelector<HTMLElement>(`.filters[data-for="#${target.id}"]`);
-    const ks = document.querySelector<HTMLElement>(`[data-ks="#${target.id}"]`);
-    const konuBag = [...(ks?.querySelectorAll<HTMLElement>('[data-k]') || [])], yapiBag = [...(ks?.querySelectorAll<HTMLElement>('[data-y]') || [])];
-    const secim = { k: '', y: '' };
+  document.querySelectorAll<HTMLElement>('.filters').forEach((bar) => {
+    const target = document.querySelector<HTMLElement>(bar.dataset.for!);
+    if (!target) return;
     const inp = document.querySelector<HTMLInputElement>(`[data-search="#${target.id}"]`);
-    const durum = document.querySelector<HTMLElement>(`.ara-durum[data-for="#${target.id}"]`);
-    const dizin = [...document.querySelectorAll<HTMLElement>(`[data-dizin="#${target.id}"] > li`)];
-    const items = [...target.querySelectorAll<HTMLElement>('[data-cat]')];
-    const gruplar = [...target.querySelectorAll<HTMLElement>('.gl-g')];
-    const kayitlar = items.map((it) => kayit(it.dataset.q || it.textContent || '', it.dataset.ad || ''));
     const none = document.querySelector<HTMLElement>('.psearch-none');
-    const uyar = (it: HTMLElement) => {
-      if (ks) { const e = it.dataset.cat!.split(' '); return (!secim.k || e.includes(secim.k)) && (!secim.y || e.includes(secim.y)); }
-      const f = bar?.querySelector<HTMLElement>('[aria-pressed="true"]')?.dataset.f;
-      return !f || it.dataset.cat === f;
-    };
-    const isaretle = () => {
-      const [ust] = secim.k.split('/');
-      konuBag.forEach((a) => { const v = a.dataset.k!, on = a.closest('.ks-alt') ? v === secim.k : v === ust; if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
-      yapiBag.forEach((a) => { if (a.dataset.y === secim.y) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
-      ks?.querySelectorAll<HTMLElement>('.ks-alt').forEach((x) => { x.hidden = x.dataset.ust !== ust; });
-      seciliyiGoster(ks);
-    };
+    const items = [...target.querySelectorAll<HTMLElement>('[data-cat]')];
+    const kayitlar = items.map((it) => kayit(it.dataset.q || it.textContent || '', it.dataset.ad || ''));
     const apply = () => {
-      const c = !!(secim.k || secim.y), q = (inp?.value || '').trim();
-      const puanlar = items.map((it, i) => (uyar(it) ? puan(kayitlar[i], q) : 0));
-      // Türkçe harfiyle birebir eşleşen kayıt varsa yalnız onlar gösterilir (kür yazınca döviz kuru gelmez)
-      const tam = /[çğıöşüâî]/i.test(q) && puanlar.some((p) => p > 1);
-      let n = 0;
+      const q = (inp?.value || '').trim(), f = bar.querySelector<HTMLElement>('[aria-pressed="true"]')?.dataset.f;
+      const puanlar = items.map((it, i) => (!f || it.dataset.cat === f ? puan(kayitlar[i], q) : 0));
+      // Türkçe harfiyle birebir eşleşen kayıt varsa yalnız onlar gösterilir
+      const alt = /[çğıöşüâî]/i.test(q) && puanlar.some((p) => p > 1) ? 1 : 0;
       items.forEach((it, i) => {
-        const ok = puanlar[i] > (tam ? 1 : 0);
+        const ok = puanlar[i] > alt;
         it.hidden = !ok;
-        if (ok) { n++; it.classList.add('in'); }
-        const d = dizin.find((x) => x.dataset.i === String(i)); if (d) d.hidden = !ok;
+        if (ok) it.classList.add('in');
         vurgula(it, ok ? q : '');
       });
-      if (gruplar.length) {
-        // Tam terim önce, sonra başlıkta geçenler, en son yalnız açıklamada geçenler; sorgu silinince eski sıra döner
-        const s = new Map(items.map((it, i) => [it, q ? sira(it.dataset.ad || '', q) * 1000 + i : i]));
-        const enIyi = (g: HTMLElement) => Math.min(9e9, ...[...g.querySelectorAll<HTMLElement>('[data-cat]:not([hidden])')].map((x) => s.get(x)!));
-        const g2 = [...gruplar].sort((a, b) => (q ? enIyi(a) - enIyi(b) : 0));
-        g2.forEach((g) => {
-          target.append(g);
-          const kap = g.querySelector('dl')!;
-          [...kap.children].sort((a, b) => s.get(a as HTMLElement)! - s.get(b as HTMLElement)!).forEach((x) => kap.append(x));
-          const say = g.querySelectorAll('[data-cat]:not([hidden])').length;
-          g.hidden = !say;
-          const a = document.querySelector<HTMLAnchorElement>(`.gl-nav a[data-g="${g.getAttribute('aria-labelledby')}"]`);
-          if (a) {
-            a.querySelector('small')!.textContent = String(say);
-            if (say) { a.href = `#${a.dataset.g}`; a.removeAttribute('aria-disabled'); } else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); }
-          }
-        });
-      }
-      const adi = (l: HTMLElement[], v: string, a: 'k' | 'y') => (v && l.find((x) => x.dataset[a] === v)?.dataset.ad) || '';
-      const ad = [adi(konuBag, secim.k, 'k'), adi(yapiBag, secim.y, 'y')].filter(Boolean).join(' · ');
-      if (durum) {
-        const say = `${n} ${n === 1 ? durum.dataset.birim1 : durum.dataset.birim}`;
-        const parca = [q && `“${q}”`, ad, q || c ? say : m('Toplam {a}', 'All {a}', say)].filter(Boolean).join(' · ');
-        durum.querySelector('b')!.textContent = parca + (q && !c && target.dataset.toplam ? m(' (toplam {a} içinde)', ' (out of {a})', target.dataset.toplam) : '');
-        durum.querySelector<HTMLElement>('[data-is=konu]')!.hidden = !c || !(q || !n);
-        durum.querySelector<HTMLElement>('[data-is=sil]')!.hidden = !q;
-      }
-      if (none) none.hidden = n > 0;
-      if (sakla) {
-        const u = new URLSearchParams(); if (q) u.set('q', q); if (secim.k) u.set('konu', secim.k); if (secim.y) u.set('yapi', secim.y);
-        const son = u.toString().replace(/%2F/g, '/');
-        if (location.search.slice(1) !== son) history.replaceState(history.state, '', yol + (son ? `?${son}` : '') + location.hash);
-        try { sessionStorage.setItem(KEY, JSON.stringify({ yol, q, k: secim.k, yp: secim.y })); } catch {}
-      }
+      if (none) none.hidden = items.some((it) => !it.hidden);
     };
-    bar?.addEventListener('click', (e) => {
+    bar.addEventListener('click', (e) => {
       const b = (e.target as HTMLElement).closest('button');
       if (!b) return;
       bar.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
       apply();
     });
-    ks?.addEventListener('click', (e) => {
-      const a = (e.target as HTMLElement).closest<HTMLElement>('a[data-k], a[data-y]');
-      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
-      e.preventDefault();
-      if (a.dataset.k !== undefined) secim.k = a.dataset.k; else secim.y = a.dataset.y!;
-      isaretle(); apply();
-    });
     inp?.addEventListener('input', apply);
-    durum?.addEventListener('click', (e) => {
-      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-is]');
-      if (!b) return;
-      if (b.dataset.is === 'konu') { secim.k = secim.y = ''; isaretle(); } else if (inp) inp.value = '';
-      apply(); inp?.focus({ preventScroll: true });
-    });
-    if (sakla) {
-      // Önce adres, yoksa bu sekmede bir yazıdan dönülmüşse son süzme
-      const u = new URLSearchParams(location.search);
-      let q = u.get('q') || '', k = u.get('konu') || '', yp = u.get('yapi') || '', y = 0;
-      try { const o = JSON.parse(sessionStorage.getItem(KEY) || 'null'); if (o?.yol === yol) { y = o.y || 0; if (!q && !k && !yp) { q = o.q || ''; k = o.k || ''; yp = o.yp || ''; } } } catch {}
-      if (inp && q) inp.value = q;
-      if (konuBag.some((a) => a.dataset.k === k)) secim.k = k;
-      if (yapiBag.some((a) => a.dataset.y === yp)) secim.y = yp;
-      isaretle();
-      apply();
-      if (y && !location.hash) requestAnimationFrame(() => scrollTo({ top: y, behavior: 'instant' }));
-      target.closest('section')!.addEventListener('click', (e) => {
-        if (!(e.target as HTMLElement).closest('a[href]')) return;
-        try { const o = JSON.parse(sessionStorage.getItem(KEY) || '{}'); o.y = Math.round(scrollY); sessionStorage.setItem(KEY, JSON.stringify(o)); } catch {}
-      }, true);
-    }
-  };
-  const hedef = new Set<HTMLElement>();
-  document.querySelectorAll<HTMLElement>('.filters').forEach((b) => { const t = document.querySelector<HTMLElement>(b.dataset.for!); if (t) hedef.add(t); });
-  listeler.forEach((l) => hedef.add(l));
-  hedef.forEach((t) => kur(t, t.hasAttribute('data-liste')));
-  seciliyiGoster(document.querySelector('.ks:not([data-ks])'));
+  });
+  // Kategori sayfasında, telefonda yana kayan konu satırında seçili düğme ortaya gelir
+  document.querySelectorAll<HTMLElement>('.ks-s > div').forEach((d) => {
+    const a = d.querySelector<HTMLElement>('[aria-current]');
+    if (!a || d.scrollWidth <= d.clientWidth) return;
+    const r = a.getBoundingClientRect(), k = d.getBoundingClientRect();
+    d.scrollLeft += r.left + r.width / 2 - k.left - k.width / 2;
+  });
 }
 
 // Özet metni baştan nettir, yalnız yanındaki çizgi kaydırmayı izler; zaman çizgisi kaydırdıkça dolar
@@ -506,7 +398,7 @@ async function init() {
     () => cleanups.push(tilt(), spotlight()), () => cleanups.push(rails(), scrollFx()),
     () => cleanups.push(ripple(), approach(), tlFollow()),
     () => { themeBtn(); langMenu(); langSuggest(); skipLink(); nav(); sonArac(); }, reveal, typer, progress,
-    () => { magnetic(); spy(); filters(); cleanups.push(extras()); },
+    () => { magnetic(); spy(); filters(); cleanups.push(acilir(), extras()); },
     scrollStory, heroScroll,
     () => cleanups.push(interact()), () => cleanups.push(subnav(), filterInk(), liveOut()),
     () => cleanups.push(wideTables(), postImages(), buyut(), kontrol(), prose(), readMeter(), sonBolum(), calcFx(), listen()),

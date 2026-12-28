@@ -5,6 +5,7 @@ import { cv, slugify } from './site';
 import { tools } from './tools';
 import { HEPSI, konuAd, metin } from '../lib/konu';
 import { KONU_EN } from './adresler';
+import { TUM } from './genel';
 import { enSlug } from './enslugs';
 
 export type OgCard = { key: string; kicker: string; title: string; sub: string; lang: 'tr' | 'en' };
@@ -19,8 +20,8 @@ export async function ogCards(): Promise<OgCard[]> {
     { key: 'en', kicker: 'alikyazici.com', title: 'Calculate. Learn. Apply.', sub: 'Free calculators, practical posts, Excel templates and technical papers on construction cost and site management', lang: 'en' },
     { key: 'danismanlik', kicker: 'Danışmanlık', title: 'İnşaat projelerinde danışmanlık.', sub: 'Teklif, metraj, hakediş, iş programı, taşeron sözleşmesi ve otomatik depo', lang: 'tr' },
     { key: 'en-consulting', kicker: 'Consulting', title: 'Consulting for construction projects.', sub: 'Bids, take-off, progress payments, scheduling, subcontracts and automated warehouses', lang: 'en' },
-    { key: 'sozluk', kicker: 'Sözlük', title: 'İnşaat sözlüğü.', sub: 'Temelden iskâna 241 terim: tanım, çizim, örnek ve şantiyeden püf noktası', lang: 'tr' },
-    { key: 'en-glossary', kicker: 'Glossary', title: 'Construction glossary.', sub: '241 terms from foundation to occupancy permit: meaning, drawing, example and site tip', lang: 'en' },
+    { key: 'sozluk', kicker: 'Sözlük', title: 'İnşaat sözlüğü.', sub: `Temelden iskâna ${TUM.length} terim: tanım, çizim, örnek ve şantiyeden püf noktası`, lang: 'tr' },
+    { key: 'en-glossary', kicker: 'Glossary', title: 'Construction glossary.', sub: `${TUM.length} terms from foundation to occupancy permit: meaning, drawing, example and site tip`, lang: 'en' },
     { key: 'sablonlar', kicker: 'Şablonlar', title: 'Ücretsiz inşaat Excel şablonları.', sub: 'Hakediş, günlük rapor, döküm kontrolü, nakit akışı, EVM, ek iş, RFI', lang: 'tr' },
     { key: 'en-templates', kicker: 'Templates', title: 'Free construction Excel templates.', sub: 'Payments, daily report, pre-pour checks, cash flow, EVM, variations, RFIs', lang: 'en' },
     { key: 'yapi-maliyeti', kicker: 'Yapı maliyeti', title: 'Ev ve bina yapmak kaça mal olur?', sub: '100, 150, 200, 300 m² ev, apartman ve villa için resmî birim maliyetle hesap', lang: 'tr' },

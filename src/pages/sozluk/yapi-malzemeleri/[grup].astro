@@ -1,0 +1,6 @@
+---
+import MalzemeSayfa from '../../../components/MalzemeSayfa.astro';
+import { GRUP_EN } from '../../../data/adresler';
+export const getStaticPaths = () => Object.keys(GRUP_EN).map((grup) => ({ params: { grup } }));
+---
+<MalzemeSayfa lang="tr" grup={Astro.params.grup!} />

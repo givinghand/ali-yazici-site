@@ -14,6 +14,7 @@ import '../styles/listen.css';
 import '../styles/buyut.css';
 import '../styles/gorsel.css';
 import '../styles/profile.css';
+import '../styles/acilir.css';
 import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
 import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
 import archivoTrUrl from '../assets/fonts/archivo-500-900-tr.woff2?url';
@@ -25,10 +26,8 @@ import { yaziListe } from '../lib/yazi';
 import { HEPSI, dizin } from '../lib/konu';
 import { tools, toolText } from '../data/tools';
 import { enSlug } from '../data/enslugs';
-import { GROUPS, TERMS } from '../data/sozluk';
-import { GENEL, GENEL_GRUP } from '../data/genel';
-import { grupAd } from '../data/genel/dil';
-import { bolumAd } from '../data/terim/dil';
+import { SOZLUK } from '../data/sozluk-konu';
+import { MALZEME_YOL, yerAd } from '../lib/acilir';
 import { semaTarih } from '../lib/tarih';
 
 interface Props { title?: string; description?: string; lang?: Lang; image?: string; type?: string; darkTop?: boolean; alt?: string; bodyClass?: string }
@@ -74,7 +73,7 @@ const ddTools = tools.filter((x) => x.status !== 'planned').map((x) => ({ h: hre
 const ddPosts = (await yaziListe(lang)).slice(0, 3)
   .map((p) => ({ h: href(`/yazilar/${p.id}`, lang), n: p.data.title, d: p.data.date }));
 const ddKonu = dizin(HEPSI, await yaziListe(lang), lang);
-const ddSozluk = [...GENEL_GRUP.map((g) => ({ h: `${href('/sozluk', lang)}#${g.id}`, n: grupAd(g.id, lang), g: String(GENEL.filter((t) => t.g === g.id).length) })), ...GROUPS.map((g) => ({ h: `${href('/sozluk', lang)}#${g.id}`, n: bolumAd(g.id, lang), g: String(TERMS.filter((t) => t.g === g.id).length) }))];
+const ddSozluk = SOZLUK.map((k) => ({ h: k.id === 'malzeme' ? href(`/sozluk/${MALZEME_YOL}`, lang) : `${href('/sozluk', lang)}#k-${k.id}`, n: yerAd(k, lang), g: String(new Set(k.alt.flatMap((a) => a.t)).size) }));
 const dfmt = new Intl.DateTimeFormat(info.locale, { day: 'numeric', month: 'short', year: 'numeric' });
 const cur = (k: string) => (k === hm ? path === k : path === k || path.startsWith(k + '/'));
 // Sayfanın dil karşılıkları (alt verilmişse TR/EN eşi odur)

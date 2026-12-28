@@ -1,0 +1,6 @@
+---
+import MalzemeSayfa from '../../../../components/MalzemeSayfa.astro';
+import { GRUP_EN } from '../../../../data/adresler';
+export const getStaticPaths = () => Object.entries(GRUP_EN).map(([id, grup]) => ({ params: { grup }, props: { id } }));
+---
+<MalzemeSayfa lang="en" grup={Astro.props.id} />

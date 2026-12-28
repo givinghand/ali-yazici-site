@@ -179,3 +179,79 @@ yesil-defter: Position ; Bisher ; Diese Periode ; Beton C30 ; Diese Periode komm
 atasman: AUFMASSBLATT Nr. 14 ; Block B, 2. Geschoss|Achse: C / 3–4|16,80 − 2,20|= 14,60 m² ; Unternehmer ; Aufmaßblatt
 taseron: Auftraggeber ; Bauherr ; Hauptunternehmer ; Unternehmer ; Schalung, Stahl ; Nachunternehmer ; Hauptvertrag ; Nachunternehmervertrag ; Dem Auftraggeber haftet der Hauptunternehmer ; Nachunternehmer
 imalat-projesi: IPE 300 ; Naht a = 6 ; Werkstattzeichnung ; Ohne freigegebene Werkstattzeichnung nicht fertigen ; Werkstattzeichnung
+yaklasik-maliyet: Aufmaß ; wie viel Arbeit ; Einheitspreis ; Marktabfrage ; geschätzte Summe ; Projekt ; Vergabe ; Vertrag ; Wird vor der Vergabe berechnet ; Kostenschätzung
+kesif: Position ; Menge ; Einheitspreis ; Betrag ; Beton (m³) ; Schalung (m²) ; Bewehrung (t) ; Summe ; Betrag = Menge × Einheitspreis ; Preisstand gehört auf die Kostenermittlung ; Kostenzusammenstellung
+mukayeseli-kesif: Position ; Ursprünglich ; Aktuell ; Differenz ; Beton (m³) ; Schalung (m²) ; Bewehrung (t) ; Mehr- und Mindermengen stehen in einer Zeile ; Preiswirkung in eigener Spalte ; Vergleichende Kostenermittlung
+boq: Position ; Beschreibung ; Einheit ; Menge ; Preis ; Beton C30 ; Schalung ; Bewehrung ; Der Bieter trägt nur Preise ein ; BOQ (Leistungsverzeichnis)
+birim-fiyat-sozlesme: Vertrag ; Ausgeführt ; Preis ist fest ; Menge wird gemessen ; bezahlt wird das Geleistete ; Einheitspreisvertrag
+goturu-bedel: Ein Gesamtpreis ; für die ganze Leistung ; Der Preis bleibt auch bei anderen Mengen ; Bei geändertem Umfang gilt ein Nachtrag ; Pauschalpreis
+fidic: FIDIC ; Rotes Buch ; Planung: Auftraggeber ; Gelbes Buch ; Planung: Unternehmer ; Silbernes Buch ; Schlüsselfertig ; Ausgabejahr und Sonderbedingungen angeben ; FIDIC-Vertragsmuster
+jv: Firma A ; Firma B ; Arbeitsgemeinschaft ; gemeinsame Unterschrift ; Auftraggeber ; Arbeitsgemeinschaft (JV)
+teminat: Vertrag ; Vorläufige Abnahme ; Endabnahme ; wird gestellt ; wird zurückgegeben ; Vertragserfüllungssicherheit
+ara-yuz: Aufgabe ; Bau ; Stahl ; Strom ; Anker setzen ; Anker liefern ; Verguss ; Erdung ; Je Zeile nur 1 Verantwortlicher ; Leere Zeile heißt: Arbeit ohne Zuständigen ; Verantwortungsmatrix
+is-artisi: Vertrag ; Mehrleistung ; Minderleistung ; Mehr- und Minderleistung
+sure-uzatimi: Ursprünglicher Plan ; Ereignis ; Neuer Plan ; +30 Tage ; Es zählt nur Zeit auf dem kritischen Weg ; Bauzeitverlängerung
+poz: Beschreibung ; Glatte Schalung ; Einheit ; Aufmaß ; Fläche am Beton ; Enthalten ; Gerüst, Ausschalen, Reinigung ; Gleiche Nummer, gleiche Arbeit in Aufmaß und Abrechnung ; Position
+birim-fiyat-analizi: Material ; Lohn ; Geräte ; Gemeinkosten und Gewinn ; 1 m² Wand ; Beispielanteile; je Auftrag neu rechnen ; Einheitspreiskalkulation
+verim: 3 Personen, 8 Stunden ; Wand pro Tag ; 24 ÷ 16 = 1,5 Std. / m² ; Arbeitsleistung
+fire: verwendet ; Rest ; 100 m netto + 8 m Verschnitt = 108 m ; Eine Schnittliste senkt den Verschnitt ; Angeben: Prozentsatz auf Netto- oder Bestellmenge ; Verschnitt
+yapi-yaklasik-birim-maliyeti: III ; IV ; Gebäudeklasse ; Kosten je m² ; jährlich veröffentlicht ; Baufläche (m²) ; Ungefährer Bauwert ; Für Honorare, kein Bauangebot ; Amtliche Baukosten je m²
+5d-bim: Modell ; Zeit ; Kosten ; Mit dem Modell ändern sich Mengen und Budget ; 5D-BIM
+deger-muhendisligi: Wartung und Betrieb ; Erstinvestition ; Billig gekauft kann insgesamt teuer sein ; Value Engineering
+ek-is: Vertragsumfang ; Schriftliche Anordnung ; Preis ; Freigabe ; Ausführung ; Ohne Freigabe ist die Vergütung schwer durchzusetzen ; Nachtrag
+hakedis: Bis heute ; Bisher ; Diese Periode 1.100.000 ; Bruttobetrag; Abzüge folgen danach ; Abschlagsrechnung
+kumulatif: Orange: diese Periode ; Grau: bisherige Summe ; Abschlag Nr. ; Kumulierte Abrechnung
+fiyat-farki: Basismonat ; Ausführungsmonat ; Differenz ; Abschlagsrechnung ; Fällt der Index, kann die Differenz negativ sein ; Preisgleitung
+yi-ufe: Hersteller ; Inlandsmarkt ; Verkaufspreis ; Für die Preisgleitung teilt man 2 Monatsindizes ; Erzeugerpreisindex Inland
+kesinti: Brutto ; Verrechnung der Vorauszahlung ; Sicherheit ; Steuer ; Netto ; zu zahlen ; Basis und Satz jedes Abzugs einzeln angeben ; Abzüge
+kesin-hesap: Planmenge ; Vor Ort gemessen ; Bereits bezahlt ; Endmenge × Preis ; Restbetrag wird gezahlt ; Überzahlung wird abgezogen ; Schlussabrechnung
+gecici-kabul: Arbeit fertig ; Vorläufige Abnahme ; Endabnahme ; Mängelbeseitigung und Gewährleistung ; Vorläufig ; Mängelliste entsteht ; Endgültig ; Sicherheit wird frei ; Vorläufige und endgültige Abnahme
+avans: Vorschuss ; Restvorschuss in jeder Abrechnung angeben ; Vorauszahlung und Verrechnung
+kdv-tevkifati: Käufer (Auftraggeber) ; Preis +|Teil der USt. ; Einbehaltene|USt. ; Verkäufer (Nachunternehmer) ; Finanzamt ; Satz je nach Leistung; aktuelle Regeln prüfen ; Umsatzsteuer-Einbehalt
+is-programi: Aushub ; Fundament ; Rohbau ; Wand ; Ausbau ; Monat ; Balken zeigt Dauer, Folge die Abhängigkeit ; Terminplan
+wbs: Projekt ; Fundament ; Rohbau ; Ausbau ; Schalung ; Bewehrung ; Beton ; Jedes unterste Paket hat 1 Verantwortlichen ; Projektstrukturplan (WBS)
+kritik-yol: 3 Tage ; 6 Tage ; 4 Tage ; 5 Tage ; 2 Tage ; A + B + C + E = 15 Tage ; 1 Tag Verzug auf Rot verschiebt das Ende um 1 Tag ; Kritischer Weg
+bolluk: Aufgabe ; frühestens ; spätestens ; 4 Tage ; Ohne Puffer wird der Vorgang kritisch ; Puffer
+s-egrisi: Verzug ; Geplant ; Ist ; Berichtsdatum ; Auf einer Achse nur gleiche Einheiten vergleichen ; S-Kurve
+nakit-akisi: Größter Finanzbedarf ; Einzahlung ; Auszahlung ; Kumuliert ; Cashflow
+evm: PV ; geplant ; EV ; erarbeitet ; AC ; ausgegeben ; Berichtsdatum ; EV ist der Budgetwert der fertigen Arbeit ; Fertigstellungswert
+cpi-spi: CPI 0,94 ; teurer als geplant ; SPI 0,90 ; langsamer als geplant ; Unter 1 schlecht, über 1 gut ; CPI = EV ÷ AC,  SPI = EV ÷ PV ; CPI und SPI
+teknik-ofis: Mengen, Termine, Abrechnung ; Planer ; Auftraggeber ; Baustelle ; Einkauf ; Informationen laufen hier durch und werden erfasst ; Technisches Büro
+yaptirim-merdiveni: Schriftliche Anzeige ; Frist zur Korrektur ; Nachkontrolle ; Entscheidung ; Keine Stufe überspringen, alles schriftlich ; Schritte bei Abweichungen
+rfi: Frage: Welcher Plan gilt? ; Schriftliche Antwort ; Baustelle ; Planer ; RFI Nr. ; Gesendet ; Antwort ; 3. März ; 8. März ; Vor der Antwort nicht ausführen ; RFI (Informationsanfrage)
+revizyon: Ungültig ; Gültig ; Änderungen werden mit einer Wolke markiert ; Alte Pläne werden eingesammelt ; Planrevision
+cde: Entwurf ; Geteilt ; Freigegeben ; Archiv ; Prüfung ; Freigabe ; Auf der Baustelle gilt nur Freigegebenes ; Eine Quelle, eine gültige Version ; Gemeinsame Datenumgebung (CDE)
+mobilizasyon: Bebaubare Fläche ; Büro ; Lager ; Kran ; Strom, Wasser ; Eingang ; Baustelleneinrichtung
+eksik-kusur: Nr. ; Mangel ; Zuständig ; Stand ; Türzarge zerkratzt ; Schreiner ; Steckdosendeckel fehlt ; Strom ; Fuge fehlt ; Fliesen ; Tür schließt nicht ; Kein Punkt schließt ohne Foto, Ort und Datum ; Mängelliste
+santiye-sefi: Termine ; was heute fertig wird ; Team ; wer wo arbeitet ; Qualität ; passt es zum Plan ; Nachweis ; Tagesbericht ; Einer führt die Arbeit vor Ort ; Bauleiter
+gunluk-rapor: Tagesbericht ; Wetter ; Team ; Geleistet ; Lieferung ; Wartezeit (h) ; Am selben Tag schreiben, nicht am nächsten ; Bautagebuch
+as-built: Geplante Leitung ; Gebaute Leitung ; AS-BUILT ; Vor dem Verdecken messen und zeichnen ; Wer Jahre später bohrt, schaut auf diesen Plan ; Bestandsplan (As-built)
+look-ahead: Woche 1 ; bereit ; Woche 2 ; wartet auf Material ; Woche 3 ; wartet auf Pläne ; Was noch blockiert ist, kommt nicht in den Wochenplan ; 3-Wochen-Vorschau
+paspayi: Abstandhalter ; Bügel ; Gemessen ab der äußersten Bewehrung ; Betondeckung
+kur: Feuchte Abdeckung, Wasser ; Wasserverlust ; 7 Tage feucht halten, sofort nach dem Betonieren ; Nachbehandlung von Beton
+dokum-onayi: Betonierfreigabe ; Schalung und Höhe ; Bewehrung und Deckung ; Durchführungen ; Sauberkeit ; Beton kommt ; Ohne Unterschrift kein Mischer ; Betonierfreigabe
+soguk-derz: Neuer Beton ; Beton im Erstarren ; Folge ; undicht,|schwach ; Vorbeugung ; Ersatzpumpe ; Wartezeit zwischen 2 Lagen kurz halten ; Arbeitsfuge
+capa: Problem ; Ursache ; Beheben ; Vorbeugen ; Warum?|5-mal fragen ; Kehrt der Fehler zurück, war es nicht die Ursache ; Ursachenanalyse und CAPA
+asrs: Regalbediengerät ; Regal ; Software wählt den Platz, kein Stapler im Gang ; ASRS (automatisches Lager)
+stacker-crane: Fahren ; Heben ; Gabel ; Die 3 Bewegungen können sich überlagern ; Regalbediengerät (RBG)
+raf-tasiyicili: Schnee ; Wind ; Dach- und Fassadenlast laufen über die Regalständer ; Silolager
+selektif-raf: Gang ; Rücken an Rücken ; Keine Palette steht hinter einer anderen ; Palettenregal, selektiv
+shuttle: Shuttle ; Eingang ; Der Stapler bleibt draußen und belädt nur den Eingang ; Shuttle-Regal
+en-15512: Last ; Freimaß ; EN 15512 ; Tragfähigkeit und Durchbiegung ; EN 15620 ; Toleranzen und Freimaße ; EN 15512 und EN 15620
+fem-9851: Eingang ; Spiel = holen, fahren, ablegen, zurück ; Daraus folgen die Doppelspiele je Stunde ; FEM 9.851
+agrega: Sand ; Feinkies ; Grobkies ; Wasser ; Zement ; Beispiel: 1 m³ Beton nach Volumen ; Gesteinskörnung
+grout: Fußplatte ; Anker ; Stahlstütze ; Fundament ; Verguss
+yapi-celigi: IPE ; HEA ; UPN ; Hohlprofil ; Rohr ; Klasse ; Streckgrenze ; Gewicht: 7.850 kg/m³ ; Baustahl
+civata: Mutter: 10 ; Klasse ; Zug ; Streckgrenze ; Schrauben 8.8 und 10.9
+kimyasal-ankraj: Bohren ; Reinigen ; Füllen ; Einsetzen ; Im staubigen Loch klebt Harz am Staub, nicht am Beton ; Klebeanker
+trapez-sac: Höhe ; Rippenabstand ; Baubreite ; Dach und Fassade ; Verbunddecke ; Trapezblech
+sandvic-panel: Außenblech ; Innenblech ; Dämmkern ; PIR-Kern ; dünner, dämmt gut ; Steinwollkern ; nicht brennbar, schwerer ; Schrauben sitzen auf der Hochsicke ; Sandwichpaneel
+bims: Leicht ; Porig ; hält Wärme ; Saugt Wasser ; mit Putz schützen ; Aus vulkanischem Bims ; Bimsstein
+eps-xps: EPS: Perlen ; XPS: glatt, hart ; EPS ; XPS ; λ (W/mK) ; Wasseraufnahme ; mehr ; sehr gering ; Einsatz ; Fassade ; Fundament, Terrasse ; Kleineres λ heißt bessere Dämmung ; EPS und XPS
+tas-yunu: Brennt nicht: A1 ; Schall ; Wärme ; Nass dämmt sie schlecht, also trocken halten ; Steinwolle
+bitumlu-membran: Brenner ; 1. Lage ; Rolle 2 überlappt ; Beton mit Voranstrich ; Tritt an der Naht Bitumen aus, ist sie dicht ; Bitumenbahn
+seramik: Fliese ; Kleber ; Estrich ; Decke ; Wandfliese ; Wasseraufnahme über 10 % ; Feinsteinzeug ; Wasseraufnahme unter 0,5 % ; Außen und nass: Feinsteinzeug ; Keramikfliese und Feinsteinzeug
+seramik-yapistirici: Kammspur in eine Richtung ; C2TE ; Code ; Bedeutung ; verbesserter Zementkleber ; Fliese rutscht nicht ; längere offene Zeit ; Fliesenkleber
+boya: Putz ; Glättputz ; Grundierung ; 1. Anstrich ; 2. Anstrich ; 1 Liter reicht für rund 10 m² je Anstrich ; Zwischen den Anstrichen trocknen lassen ; Anstrich
+kiremit: Schalung (Dach) ; Unterdeckbahn ; Dachlatte ; Mindestens|33 % Neigung ; Bei flachem Dach drückt Wind Regen unter die Ziegel ; Dachziegel
+parke: 10 mm Fuge ; Sockelleiste ; Nutzschicht: AC4 ; Platte 8 mm ; Trittschallmatte ; Estrich ; Der Boden arbeitet: im Sommer breiter, im Winter schmaler ; Parkett

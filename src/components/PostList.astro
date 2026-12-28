@@ -4,43 +4,40 @@ import PageStage from './PageStage.astro';
 import { yaziListe } from '../lib/yazi';
 import { fmtDate, readMins } from '../data/site';
 import { tt, href, type Lang } from '../i18n';
-import { KONULAR, YAPILAR } from '../data/kategoriler';
-import { dizin, konuAd } from '../lib/konu';
+import { konuAd } from '../lib/konu';
+import { yaziKonulari } from '../lib/acilir';
 import { E } from '../lib/cumle';
-import PostCard from './PostCard.astro';
-import KonuSec from './KonuSec.astro';
+import Acilir from './Acilir.astro';
+import { KONULAR } from '../data/kategoriler';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
-const T = tt(lang), tr = lang === 'tr';
+const T = tt(lang);
 const posts = await yaziListe(lang);
-const konular = dizin(KONULAR, posts, lang), yapilar = dizin(YAPILAR, posts, lang);
+const konular = yaziKonulari(posts, lang);
 const REV = new Date().toISOString().slice(0, 7).replace('-', '.');
 const url = (id: string) => (href(`/yazilar/${id}`, lang));
 ---
 <Base lang={lang} title={T('İnşaat yönetimi yazıları: hakediş, metraj, maliyet, planlama', 'Construction management articles: payments, take-off, cost, planning')} description={T('Hakediş, maliyet, iş programı ve şantiye yönetimi üzerine saha notları, örnek hesaplar ve uygulama yazıları.', 'Site notes, worked examples and practical guides on progress payments, cost, work programmes and site management.')} darkTop>
-  <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'B-100'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Kategori', 'Categories'), String(konular.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`], ['Rev.', REV]]}>
+  <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'B-100'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Kategori', 'Categories'), String(KONULAR.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`], ['Rev.', REV]]}>
   <header class="phead wrap">
     <p class="kicker">{T('Yazılar', 'Posts')}</p>
     <h1 style="font-size:clamp(36px,5.6vw,76px)">{T('Şantiyeden notlar ve örnek hesaplar', 'Site notes, worked examples and construction guides')}</h1>
-    <p class="lede">{T('Bir konu seçin veya kullandığınız belgeyi arayın. Hakediş yazılarında örnek hesapları, saha notlarında ise teknik ofiste ve kalite kontrollerinde karşılaştığım sorunları bulabilirsiniz. Yeni yazıları takip etmek için ', 'Field notes and worked examples cover construction planning, cost control and payment applications. Pick a topic or search for the document you are working on. To follow new posts, subscribe to the ')}<a class="link" href={href('/rss.xml', lang)}>{T('RSS akışına', 'RSS feed')}</a>{T(' abone olun.', '.')}</p>
+    <p class="lede">{T('Bir konuya dokunun, alt konuyu açın ve yazıları kapaklarıyla görün; isterseniz kullandığınız belgeyi arayın. Hakediş yazılarında örnek hesapları, saha notlarında ise teknik ofiste ve kalite kontrollerinde karşılaştığım sorunları bulabilirsiniz. Yeni yazıları takip etmek için ', 'Field notes and worked examples cover construction planning, cost control and payment applications. Open a topic and a subtopic to see the posts with their covers, or search for the document you are working on. To follow new posts, subscribe to the ')}<a class="link" href={href('/rss.xml', lang)}>{T('RSS akışına', 'RSS feed')}</a>{T(' abone olun.', '.')}</p>
   </header>
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
-    <KonuSec lang={lang} konular={konular} yapilar={yapilar} toplam={posts.length} hedef="#posts" />
     <div class="ara-bar">
       <label class="psearch"><span class="sr">{T('Yazılarda ara', 'Search posts')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#posts" placeholder={T('Yazı ara', 'Search posts')} autocomplete="off" /></label>
     </div>
-    <div class="ara-durum" data-for="#posts" data-birim={T('sonuç', 'results')} data-birim1={T('sonuç', 'result')}><b role="status">{T(`Toplam ${posts.length} sonuç`, E`All ${posts.length} results`)}</b><button type="button" data-is="konu" hidden>{T('Tüm konularda ara', 'Search all topics')}</button><button type="button" data-is="sil" hidden>{T('Aramayı temizle', 'Clear search')}</button></div>
+    <div class="ara-durum" data-for="#posts" data-birim={T('sonuç', 'results')} data-birim1={T('sonuç', 'result')}><b role="status">{T(`Toplam ${posts.length} sonuç`, E`All ${posts.length} results`)}</b><button type="button" data-is="sil" hidden>{T('Aramayı temizle', 'Clear search')}</button></div>
     <div class="psearch-none" hidden>
       <p>{T('Daha kısa bir terim deneyebilir veya bu sayfalardan başlayabilirsiniz:', 'Try a shorter term, or start with one of these pages:')}</p>
       <ul>{[['/yazilar/hakedis-nedir', T('Hakediş nedir?', 'What is a progress payment?')], ['/yazilar/metraj-cikarirken-dogruluk', T('Metraj nasıl kontrol edilir?', 'Checking a take-off')], ['/araclar/kaba-yapi-maliyet', T('Kaba yapı maliyeti aracı', 'Structural frame cost tool')], ['/araclar/fiyat-farki', T('Fiyat farkı aracı', 'Price escalation tool')], ['/sablonlar', T('Excel şablonları', 'Excel templates')], ['/sozluk', T('Sözlük', 'Glossary')]].map(([h, n]) => <li><a class="link" href={href(h, lang)}>{n}</a></li>)}</ul>
     </div>
+    <Acilir lang={lang} id="posts" konular={konular} toplam={posts.length} birim={[T('yazı', 'post'), T('yazı', 'posts')]} />
     <details class="ara-dizin">
       <summary>{T('Bütün başlıklar, yeniden eskiye', 'All titles, newest first')}</summary>
-      <ol data-dizin="#posts" tabindex="-1">{posts.map((p, i) => <li data-i={i}><a href={url(p.id)}><span>{p.data.title}</span><small>{fmtDate(p.data.date, lang)} · {konuAd(p.id, lang)}</small></a></li>)}</ol>
+      <ol>{posts.map((p) => <li><a href={url(p.id)}><span>{p.data.title}</span><small>{fmtDate(p.data.date, lang)} · {konuAd(p.id, lang)}</small></a></li>)}</ol>
     </details>
-    <div class="grid3" id="posts" data-liste>
-      {posts.map((p, i) => <PostCard lang={lang} post={p} i={i} />)}
-    </div>
   </section>
 </Base>

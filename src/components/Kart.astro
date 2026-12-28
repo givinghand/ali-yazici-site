@@ -1,0 +1,13 @@
+---
+// Kapaklı kart: yana kayan şeritlerdeki yazı ve sözlük kartı (Acilir.astro). ara verilirse kart aramada da bulunur.
+interface Props { h: string; img: string; set?: string; w: number; hh: number; ad: string; ust?: string; soz: string; id?: string; ara?: string; araAd?: string }
+const { h, img, set, w, hh, ad, ust, soz, id, ara, araAd } = Astro.props;
+---
+<a class:list={['kk', !set && 'ciz']} href={h} id={id} data-q={ara} data-ad={araAd}>
+  <span class="kk-g"><img src={img} srcset={set} sizes={set && '320px'} width={w} height={hh} alt="" loading="lazy" decoding="async" /></span>
+  <span class="kk-m">
+    {ust && <small>{ust}</small>}
+    <strong>{ad}</strong>
+    <span>{soz}</span>
+  </span>
+</a>

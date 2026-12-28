@@ -179,3 +179,79 @@ yesil-defter: Partida ; Anterior ; Periodo ; Hormigón C30 ; El periodo viene de
 atasman: ACTA n.º 14 ; Bloque B, planta 2|Eje: C / 3–4|16,80 − 2,20|= 14,60 m² ; Contratista ; Acta de medición
 taseron: Propiedad ; cliente ; Contratista principal ; contratista ; Encofrado, acero ; subcontratista ; Contrato principal ; Subcontrato ; Ante la propiedad responde el contratista principal ; Subcontratista
 imalat-projesi: IPE 300 ; Soldadura a = 6 ; Plano de taller ; No fabrique sin un plano de taller aprobado ; Planos de taller
+yaklasik-maliyet: Medición de obra ; cuánto trabajo ; Precio unitario ; estudio de mercado ; importe estimado ; Proyecto ; Licitación ; Contrato ; Se calcula antes de licitar ; Coste estimado
+kesif: Partida ; Cantidad ; Precio unitario ; Importe ; Hormigón (m³) ; Encofrado (m²) ; Armadura (t) ; Total ; Importe = cantidad × precio unitario ; La fecha de precios debe figurar en el presupuesto ; Resumen de presupuesto
+mukayeseli-kesif: Partida ; Inicial ; Actual ; Diferencia ; Hormigón (m³) ; Encofrado (m²) ; Armadura (t) ; Aumentos y bajas en la misma línea ; El efecto del precio va en otra columna ; Presupuesto comparativo
+boq: Partida ; Descripción ; Unidad ; Cantidad ; Precio ; Hormigón C30 ; Encofrado ; Armadura ; El licitador solo rellena precios ; BOQ (estado de mediciones)
+birim-fiyat-sozlesme: Contrato ; Ejecutado ; El precio es fijo ; Se mide la cantidad ; se paga lo ejecutado ; Contrato a precios unitarios
+goturu-bedel: Un único precio total ; por toda la obra ; El precio no cambia si varían las cantidades ; Si cambia el alcance, se trata como adicional ; Precio alzado
+fidic: FIDIC ; Libro rojo ; Diseño: promotor ; Libro amarillo ; Diseño: contratista ; Libro plateado ; Llave en mano ; Indique la edición y las condiciones particulares ; Libros de contrato FIDIC
+jv: Empresa A ; Empresa B ; Unión de empresas ; firma conjunta ; Propiedad ; Unión de empresas (JV)
+teminat: Contrato ; Recepción provisional ; Recepción definitiva ; se entrega ; se devuelve ; Garantía definitiva
+ara-yuz: Tarea ; Obra civil ; Acero ; Electricidad ; Colocación de anclajes ; Suministro de anclajes ; Grout ; Puesta a tierra ; Un solo responsable por línea ; Una línea vacía es un trabajo sin dueño ; Matriz de responsabilidades
+is-artisi: Contrato ; Aumento ; Disminución ; Aumento y disminución de obra
+sure-uzatimi: Programa inicial ; Evento ; Programa nuevo ; +30 días ; Solo cuenta el tiempo en la ruta crítica ; Ampliación de plazo
+poz: Descripción ; Encofrado liso ; Unidad ; Medición ; superficie en contacto ; Incluye ; apeos, desencofrado, limpieza ; El mismo número indica el mismo trabajo en medición y pago ; Partida
+birim-fiyat-analizi: Material ; Mano de obra ; Equipos ; Gastos generales y beneficio ; 1 m² de muro ; Porcentajes de ejemplo; recalcule en cada obra ; Análisis de precio unitario
+verim: 3 personas, 8 horas ; muro hecho al día ; 24 ÷ 16 = 1,5 h / m² ; Rendimiento
+fire: utilizado ; sobrante ; 100 m netos + 8 m de merma = 108 m ; Una lista de corte reduce la merma ; Indique si el porcentaje es sobre neto o pedido ; Merma
+yapi-yaklasik-birim-maliyeti: III ; IV ; Clase de edificio ; Coste unitario ; se publica cada año ; Superficie (m²) ; Valor aproximado ; Para honorarios, no es una oferta de obra ; Coste unitario oficial
+5d-bim: modelo ; plazo ; coste ; Si cambia el modelo, cambian medición y presupuesto ; BIM 5D
+deger-muhendisligi: mantenimiento y uso ; inversión inicial ; Lo barato al comprar puede salir caro en total ; Ingeniería de valor
+ek-is: Alcance del contrato ; Orden escrita ; Precio ; Aprobación ; Ejecución ; Lo hecho sin aprobación es difícil de cobrar ; Obra adicional
+hakedis: Hasta hoy ; Anterior ; Este periodo 1.100.000 ; Importe bruto; las deducciones van después ; Certificación de obra
+kumulatif: Naranja: este periodo ; Gris: total anterior ; Certificación n.º ; Certificación a origen
+fiyat-farki: Mes base ; Mes de ejecución ; Diferencia ; Certificación de obra ; Si baja el índice, la revisión puede ser negativa ; Revisión de precios
+yi-ufe: Productor ; Mercado interior ; precio de venta ; La revisión divide los índices de 2 meses ; Índice de precios de producción
+kesinti: Bruto ; Amortización del anticipo ; Garantía ; Impuestos ; Útil ; importe a pagar ; Indique base y porcentaje de cada deducción ; Deducciones
+kesin-hesap: Cantidad de proyecto ; Medido en obra ; Ya pagado ; cantidad final × precio ; Se paga el saldo ; Se descuenta el exceso ; Liquidación final
+gecici-kabul: Fin de obra ; Recepción provisional ; Recepción definitiva ; Subsanación y mantenimiento ; En la provisional ; se hace la lista de faltas ; En la definitiva ; se libera la garantía ; Recepción provisional y definitiva
+avans: Anticipo ; El saldo del anticipo figura en cada certificación ; Anticipo y amortización
+kdv-tevkifati: Comprador (promotor) ; Precio +|parte del IVA ; IVA|retenido ; Vendedor (subcontratista) ; Hacienda ; El tipo depende del trabajo; consulte la norma vigente ; Retención de IVA
+is-programi: Excavación ; Cimentación ; Estructura ; Muro ; Acabados ; Mes ; La barra es la duración, el orden la dependencia ; Planificación
+wbs: Proyecto ; Cimentación ; Estructura ; Acabados ; Encofrado ; Armadura ; Hormigón ; Cada paquete inferior tiene 1 responsable ; Estructura de desglose (WBS)
+kritik-yol: 3 días ; 6 días ; 4 días ; 5 días ; 2 días ; A + B + C + E = 15 días ; 1 día de retraso en rojo retrasa la entrega 1 día ; Ruta crítica
+bolluk: Tarea ; lo más pronto ; lo más tarde ; 4 días ; Sin holgura, la tarea pasa a ser crítica ; Holgura
+s-egrisi: Retraso ; Previsto ; Real ; Fecha del informe ; En un eje se compara la misma unidad ; Curva S
+nakit-akisi: Mayor necesidad ; Cobros ; Pagos ; Acumulado ; Flujo de caja
+evm: PV ; previsto ; EV ; ganado ; AC ; gastado ; Fecha del informe ; EV es el valor presupuestado de lo terminado ; Valor ganado
+cpi-spi: CPI 0,94 ; por encima del presupuesto ; SPI 0,90 ; por detrás del programa ; Por debajo de 1 mal, por encima bien ; CPI = EV ÷ AC,  SPI = EV ÷ PV ; CPI y SPI
+teknik-ofis: medición, programa, pagos ; Proyectista ; Propiedad ; Obra ; Compras ; La información pasa por aquí y queda registrada ; Oficina técnica
+yaptirim-merdiveni: Aviso escrito ; Plazo de corrección ; Nueva revisión ; Decisión ; No se salta ningún paso, todo por escrito ; Pasos ante una no conformidad
+rfi: Pregunta: ¿qué plano vale? ; Respuesta escrita ; Obra ; Proyectista ; RFI n.º ; Enviado ; Respuesta ; 3 marzo ; 8 marzo ; No se ejecuta antes de la respuesta ; RFI (solicitud de información)
+revizyon: Anulado ; Vigente ; Los cambios se marcan con una nube ; Se retiran los planos antiguos ; Revisión
+cde: Borrador ; Compartido ; Publicado ; Archivo ; revisión ; aprobación ; En obra solo se usa lo publicado ; Una fuente, una versión válida ; Entorno común de datos (CDE)
+mobilizasyon: Área edificable ; Oficina ; Almacén ; Grúa ; Luz, agua ; Entrada ; Implantación de obra
+eksik-kusur: N.º ; Defecto ; Responsable ; Estado ; Marco de puerta rayado ; Carpintero ; Falta tapa de enchufe ; Electricidad ; Falta rejuntado ; Baldosas ; La puerta no cierra ; Nada se cierra sin foto, lugar y fecha ; Lista de defectos
+santiye-sefi: Programa ; qué se termina hoy ; Cuadrilla ; quién trabaja dónde ; Calidad ; ¿cumple el proyecto? ; Registro ; parte diario ; Una persona dirige el trabajo en obra ; Jefe de obra
+gunluk-rapor: Parte diario ; Tiempo ; Cuadrilla ; Trabajo hecho ; Material recibido ; Espera (h) ; Se escribe el mismo día ; Parte diario de obra
+as-built: Trazado previsto ; Trazado ejecutado ; AS-BUILT ; Se mide y dibuja antes de taparlo ; Quien taladre años después mirará este plano ; Plano as-built
+look-ahead: Semana 1 ; listo ; Semana 2 ; espera material ; Semana 3 ; espera planos ; Una tarea bloqueada no entra en el plan semanal ; Plan a 3 semanas
+paspayi: Separador ; Estribo ; Se mide desde la armadura más exterior ; Recubrimiento
+kur: Manta húmeda, agua ; Pérdida de agua ; Húmedo 7 días, desde el fin del vertido ; Curado del hormigón
+dokum-onayi: Ficha de aprobación ; Encofrado y cota ; Armadura y recubrimiento ; Pasos de instalaciones ; Limpieza ; Llega el hormigón ; Sin firma no se llama al camión ; Aprobación de vertido
+soguk-derz: Hormigón nuevo ; Hormigón fraguando ; Resultado ; filtra,|queda débil ; Prevención ; bomba de reserva ; Espera corta entre 2 capas ; Junta fría
+capa: Problema ; Causa raíz ; Corregir ; Prevenir ; ¿Por qué?|5 veces ; Si el error vuelve, no se halló la causa ; Causa raíz y CAPA
+asrs: Transelevador ; Estantería ; El software elige la ubicación, sin carretillas ; ASRS (almacén automático)
+stacker-crane: Traslación ; Elevación ; Horquilla ; Los 3 movimientos pueden solaparse ; Transelevador
+raf-tasiyicili: Nieve ; Viento ; Cubierta y fachada descargan por los puntales ; Almacén autoportante
+selektif-raf: Pasillo ; espalda con espalda ; Ningún palé queda detrás de otro ; Estantería selectiva
+shuttle: Shuttle ; Entrada ; La carretilla no entra, solo carga la entrada ; Estantería con shuttle
+en-15512: carga ; holgura ; EN 15512 ; resistencia y flecha ; EN 15620 ; tolerancias y holguras ; EN 15512 y EN 15620
+fem-9851: Entrada ; Ciclo = tomar, llevar, dejar, volver ; De aquí salen los ciclos dobles por hora ; FEM 9.851
+agrega: Arena ; Gravilla ; Grava ; Agua ; Cemento ; Ejemplo: 1 m³ de hormigón en volumen ; Áridos
+grout: Placa base ; Anclaje ; Pilar de acero ; Cimentación ; Grout
+yapi-celigi: IPE ; HEA ; UPN ; Tubo cuadrado ; Tubo ; Clase ; Límite elástico ; Peso: 7.850 kg/m³ ; Acero estructural
+civata: Tuerca: 10 ; Clase ; Tracción ; Límite elástico ; Pernos 8.8 y 10.9
+kimyasal-ankraj: Taladrar ; Limpiar ; Rellenar ; Insertar ; Con polvo, la resina se pega al polvo, no al hormigón ; Anclaje químico
+trapez-sac: Altura ; Paso de onda ; Ancho útil ; Cubierta y fachada ; Forjado mixto ; Chapa grecada
+sandvic-panel: Chapa exterior ; Chapa interior ; Núcleo aislante ; Núcleo PIR ; más fino, aísla bien ; Núcleo lana de roca ; incombustible, más pesado ; El tornillo va en la cresta ; Panel sándwich
+bims: Ligero ; Poroso ; conserva el calor ; Absorbe agua ; se protege con revoco ; Hecho de piedra pómez volcánica ; Bloque de pómez
+eps-xps: EPS: de perlas ; XPS: liso, duro ; EPS ; XPS ; λ (W/mK) ; Absorción ; más ; muy baja ; Uso ; fachada ; cimiento, terraza ; Un λ menor aísla mejor ; EPS y XPS
+tas-yunu: No arde: A1 ; Sonido ; Calor ; Mojada aísla mal: manténgala seca ; Lana de roca
+bitumlu-membran: Soplete ; Capa 1 ; El rollo 2 solapa ; Hormigón imprimado ; Un cordón de betún en el solape indica buena unión ; Lámina bituminosa
+seramik: Baldosa ; Adhesivo ; Recrecido ; Losa ; Azulejo de pared ; absorción más del 10 % ; Porcelánico ; absorción menos del 0,5 % ; En exterior y zonas húmedas, porcelánico ; Cerámica y porcelánico
+seramik-yapistirici: Surcos en un solo sentido ; C2TE ; Código ; Significado ; adhesivo cementoso mejorado ; la pieza no descuelga ; tiempo abierto ampliado ; Adhesivo para baldosas
+boya: Enlucido ; Yeso fino ; Imprimación ; 1.ª mano ; 2.ª mano ; 1 litro cubre unos 10 m² por mano ; Deje secar entre manos ; Pintura
+kiremit: Entablado ; Lámina impermeable ; Rastrel ; Mínimo|33 % pendiente ; Con poca pendiente el viento mete la lluvia bajo la teja ; Teja
+parke: hueco de 10 mm ; Rodapié ; Capa de uso: AC4 ; Tablero 8 mm ; Base ; Recrecido ; El suelo se mueve: crece en verano, encoge en invierno ; Parqué

@@ -179,3 +179,79 @@ yesil-defter: Poste ; Précédent ; Cette période ; Béton C30 ; La période vi
 atasman: ATTACHEMENT N° : 14 ; Bloc B, 2e étage|Axe : C / 3–4|16,80 − 2,20|= 14,60 m² ; Entrepreneur ; Attachement
 taseron: Maître d’ouvrage ; client ; Entreprise générale ; entrepreneur ; Coffrage, acier ; sous-traitant ; Contrat principal ; Sous-traité ; L’entreprise générale répond devant le maître d’ouvrage ; Sous-traitant
 imalat-projesi: IPE 300 ; Soudure a = 6 ; Plan d’atelier ; Pas de fabrication sans plan d’atelier approuvé ; Plan d’atelier
+yaklasik-maliyet: Métré ; combien de travail ; Prix unitaire ; étude du marché ; montant estimé ; Projet ; Appel d’offres ; Marché ; Calculé avant l’appel d’offres ; Coût estimatif
+kesif: Poste ; Quantité ; Prix unitaire ; Montant ; Béton (m³) ; Coffrage (m²) ; Armatures (t) ; Total ; Montant = quantité × prix unitaire ; La date des prix figure sur l’estimation ; Devis récapitulatif
+mukayeseli-kesif: Poste ; Initial ; Actuel ; Écart ; Béton (m³) ; Coffrage (m²) ; Armatures (t) ; Hausses et baisses sur la même ligne ; L’effet prix a sa propre colonne ; Devis comparatif
+boq: Poste ; Désignation ; Unité ; Quantité ; Prix ; Béton C30 ; Coffrage ; Armatures ; Le candidat ne remplit que les prix ; BOQ (devis quantitatif)
+birim-fiyat-sozlesme: Marché ; Réalisé ; Le prix est fixe ; La quantité est mesurée ; on paie le travail fait ; Marché à prix unitaires
+goturu-bedel: Un seul prix global ; pour tout l’ouvrage ; Le prix ne change pas si les quantités varient ; Si l’objet change, on traite un avenant ; Prix forfaitaire
+fidic: FIDIC ; Livre rouge ; Conception : maître d’ouvrage ; Livre jaune ; Conception : entrepreneur ; Livre argent ; Clé en main ; Précisez l’édition et les conditions particulières ; Livres de contrats FIDIC
+jv: Entreprise A ; Entreprise B ; Groupement ; signature commune ; Maître d’ouvrage ; Groupement (JV)
+teminat: Marché ; Réception provisoire ; Réception définitive ; remise ; restituée ; Garantie de bonne exécution
+ara-yuz: Tâche ; Gros œuvre ; Acier ; Électricité ; Pose des ancrages ; Fourniture des ancrages ; Coulis ; Mise à la terre ; Un seul responsable par ligne ; Une ligne vide, c’est un travail sans responsable ; Matrice des responsabilités
+is-artisi: Marché ; Augmentation ; Diminution ; Augmentation et diminution des travaux
+sure-uzatimi: Planning initial ; Événement ; Nouveau planning ; +30 jours ; Seul compte le temps sur le chemin critique ; Prolongation de délai
+poz: Désignation ; Coffrage lisse ; Unité ; Métré ; surface au contact du béton ; Inclus ; étais, décoffrage, nettoyage ; Le même numéro désigne le même travail partout ; Poste
+birim-fiyat-analizi: Matériaux ; Main-d’œuvre ; Matériel ; Frais généraux et bénéfice ; 1 m² de mur ; Parts d’exemple, à recalculer à chaque chantier ; Sous-détail de prix
+verim: 3 personnes, 8 heures ; mur fait en un jour ; 24 ÷ 16 = 1,5 h / m² ; Rendement
+fire: utilisé ; chute ; 100 m nets + 8 m de chutes = 108 m ; Un plan de coupe réduit les chutes ; Précisez : taux sur le net ou sur la commande ; Chutes et pertes
+yapi-yaklasik-birim-maliyeti: III ; IV ; Classe de bâtiment ; Coût unitaire ; publié chaque année ; Surface bâtie (m²) ; Valeur approchée ; Pour les honoraires, pas un devis de travaux ; Coût unitaire officiel
+5d-bim: maquette ; délai ; coût ; Le modèle change, métré et budget suivent ; BIM 5D
+deger-muhendisligi: entretien et exploitation ; investissement initial ; Moins cher à l’achat, parfois plus cher au total ; Ingénierie de la valeur
+ek-is: Objet du marché ; Ordre écrit ; Prix ; Accord ; Exécution ; Un travail fait sans accord est difficile à faire payer ; Travaux supplémentaires
+hakedis: À ce jour ; Précédent ; Cette période 1 100 000 ; Montant brut ; les retenues viennent après ; Situation de travaux
+kumulatif: Orange : cette période ; Gris : total précédent ; Situation n° ; Situation cumulée
+fiyat-farki: Mois de base ; Mois des travaux ; Écart ; Situation de travaux ; Si l’indice baisse, l’écart peut être négatif ; Révision de prix
+yi-ufe: Producteur ; Marché intérieur ; prix de vente ; La révision divise les indices de 2 mois ; Indice des prix à la production
+kesinti: Brut ; Reprise d’avance ; Garantie ; Impôt ; Nette ; montant à payer ; Indiquez l’assiette et le taux de chaque retenue ; Retenues
+kesin-hesap: Quantité du projet ; Mesuré sur site ; Déjà payé ; quantité finale × prix ; Le solde est payé ; Le trop-perçu est déduit ; Décompte définitif
+gecici-kabul: Fin des travaux ; Réception provisoire ; Réception définitive ; Levée des réserves et entretien ; À la provisoire ; liste des réserves ; À la définitive ; garantie libérée ; Réceptions provisoire et définitive
+avans: Avance ; Le solde d’avance figure sur chaque situation ; Avance et reprise d’avance
+kdv-tevkifati: Acheteur (maître d’ouvrage) ; Prix +|partie de la TVA ; TVA|retenue ; Vendeur (sous-traitant) ; Trésor public ; Le taux dépend des travaux ; vérifiez la règle en vigueur ; Retenue de TVA
+is-programi: Terrassement ; Fondation ; Gros œuvre ; Mur ; Finitions ; Mois ; La barre donne la durée, l’ordre la dépendance ; Planification
+wbs: Projet ; Fondation ; Gros œuvre ; Finitions ; Coffrage ; Armatures ; Béton ; Chaque lot du bas a un seul responsable ; Organigramme des tâches (WBS)
+kritik-yol: 3 jours ; 6 jours ; 4 jours ; 5 jours ; 2 jours ; A + B + C + E = 15 jours ; 1 jour de retard en rouge retarde la livraison d’un jour ; Chemin critique
+bolluk: Tâche ; au plus tôt ; au plus tard ; 4 jours ; Sans marge, la tâche devient critique ; Marge
+s-egrisi: Retard ; Prévu ; Réalisé ; Date du rapport ; Sur un axe, comparez la même unité ; Courbe en S
+nakit-akisi: Besoin maximal ; Encaissement ; Paiement ; Cumulé ; Trésorerie
+evm: PV ; prévu ; EV ; acquis ; AC ; dépensé ; Date du rapport ; EV est la valeur budgétée du travail fait ; Valeur acquise
+cpi-spi: CPI 0,94 ; plus cher que prévu ; SPI 0,90 ; en retard sur le planning ; Sous 1 : mauvais, au-dessus de 1 : bon ; CPI = EV ÷ AC,  SPI = EV ÷ PV ; CPI et SPI
+teknik-ofis: métré, planning, situations ; Concepteur ; Maître d’ouvrage ; Chantier ; Achats ; L’information passe ici et y est enregistrée ; Bureau technique
+yaptirim-merdiveni: Avis écrit ; Délai de correction ; Nouveau contrôle ; Décision ; On ne saute aucune étape, tout est écrit ; Étapes en cas de non-conformité
+rfi: Question : quel plan est valable ? ; Réponse écrite ; Chantier ; Concepteur ; RFI n° ; Envoyé ; Réponse ; 3 mars ; 8 mars ; On n’exécute pas avant la réponse ; RFI (demande d’information)
+revizyon: Périmé ; À exécuter ; Les changements sont entourés d’un nuage ; Les anciens plans sont retirés du chantier ; Révision
+cde: Brouillon ; Partagé ; Publié ; Archive ; contrôle ; accord ; Sur le chantier, seul le document publié compte ; Une source, une version valable ; Environnement commun de données (CDE)
+mobilizasyon: Zone constructible ; Bureaux ; Dépôt ; Grue ; Énergie, eau ; Entrée ; Installation de chantier
+eksik-kusur: N° ; Réserve ; Responsable ; État ; Chambranle rayé ; Menuisier ; Cache-prise manquant ; Électricité ; Joint manquant ; Carrelage ; Porte ne ferme pas ; Aucun point n’est levé sans photo, lieu et date ; Liste des réserves
+santiye-sefi: Planning ; que finir aujourd’hui ; Équipe ; qui travaille où ; Qualité ; conforme au projet ? ; Suivi écrit ; rapport journalier ; Une seule personne dirige le chantier ; Chef de chantier
+gunluk-rapor: Rapport journalier ; Météo ; Équipe ; Travail fait ; Livraison ; Attente (h) ; Rédigé le jour même, pas le lendemain ; Rapport journalier de chantier
+as-built: Tracé prévu ; Tracé réalisé ; AS-BUILT ; On mesure et on dessine avant de recouvrir ; Celui qui percera le mur plus tard lira ce plan ; Plan de récolement (as-built)
+look-ahead: Semaine 1 ; prêt ; Semaine 2 ; attend le matériel ; Semaine 3 ; attend les plans ; Une tâche bloquée n’entre pas au plan hebdomadaire ; Planning glissant de 3 semaines
+paspayi: Cale ; Cadre ; On mesure depuis l’armature la plus extérieure ; Enrobage
+kur: Bâche humide, eau ; Perte d’eau ; Humide pendant 7 jours, dès la fin du coulage ; Cure du béton
+dokum-onayi: Fiche d’accord de coulage ; Coffrage et niveau ; Armatures et enrobage ; Réservations ; Propreté ; Le béton arrive ; Pas de signature, pas de toupie ; Autorisation de coulage
+soguk-derz: Béton neuf ; Béton en prise ; Résultat ; fuit,|reste faible ; Prévention ; pompe de secours ; Attente courte entre 2 couches ; Reprise froide
+capa: Problème ; Cause racine ; Corriger ; Prévenir ; Pourquoi ?|5 fois ; Si l’erreur revient, la cause n’est pas trouvée ; Cause racine et CAPA
+asrs: Transstockeur ; Rayonnage ; Le logiciel choisit la place, pas de chariot en allée ; ASRS (entrepôt automatisé)
+stacker-crane: Translation ; Levage ; Fourche ; Les 3 mouvements peuvent se combiner ; Transstockeur
+raf-tasiyicili: Neige ; Vent ; Toiture et façade s’appuient sur les montants ; Entrepôt autoportant
+selektif-raf: Allée ; dos à dos ; Aucune palette n’est derrière une autre ; Rayonnage sélectif
+shuttle: Navette ; Entrée ; Le chariot reste dehors et charge l’entrée ; Rayonnage à navette
+en-15512: charge ; jeu ; EN 15512 ; résistance et flèche ; EN 15620 ; tolérances et jeux ; EN 15512 et EN 15620
+fem-9851: Entrée ; Cycle = prendre, porter, déposer, revenir ; On en tire les cycles doubles par heure ; FEM 9.851
+agrega: Sable ; Gravillon ; Gravier ; Eau ; Ciment ; Exemple : 1 m³ de béton en volume ; Granulats
+grout: Platine ; Tirant ; Poteau métallique ; Fondation ; Coulis
+yapi-celigi: IPE ; HEA ; UPN ; Tube carré ; Tube rond ; Classe ; Limite d’élasticité ; Poids : 7 850 kg/m³ ; Acier de construction
+civata: Écrou : 10 ; Classe ; Traction ; Limite d’élasticité ; Boulons 8.8 et 10.9
+kimyasal-ankraj: Percer ; Nettoyer ; Remplir ; Insérer ; Dans un trou sale, la résine colle à la poussière ; Scellement chimique
+trapez-sac: Hauteur ; Pas d’onde ; Largeur utile ; Toiture et façade ; Plancher mixte ; Bac acier
+sandvic-panel: Tôle extérieure ; Tôle intérieure ; Âme isolante ; Âme PIR ; plus mince, isole bien ; Âme laine de roche ; incombustible, plus lourd ; Vis en sommet d’onde ; Panneau sandwich
+bims: Léger ; Poreux ; garde la chaleur ; Absorbe l’eau ; à protéger d’enduit ; Fait de pierre ponce volcanique ; Bloc de ponce
+eps-xps: EPS : à billes ; XPS : lisse, dur ; EPS ; XPS ; λ (W/mK) ; Absorption d’eau ; plus ; très faible ; Emploi ; façade ; fondation, terrasse ; Un λ plus faible isole mieux ; EPS et XPS
+tas-yunu: Ne brûle pas : A1 ; Bruit ; Chaleur ; Mouillée, elle isole mal : gardez-la sèche ; Laine de roche
+bitumlu-membran: Chalumeau ; Couche 1 ; Le rouleau 2 recouvre ; Béton primairisé ; Un cordon de bitume au joint montre qu’il est soudé ; Membrane bitumineuse
+seramik: Carreau ; Colle ; Chape ; Dalle ; Faïence murale ; absorption plus de 10 % ; Grès cérame ; absorption moins de 0,5 % ; Dehors et sols humides : grès cérame ; Céramique et grès cérame
+seramik-yapistirici: Sillons dans le même sens ; C2TE ; Code ; Signification ; colle ciment améliorée ; le carreau ne glisse pas ; temps ouvert allongé ; Colle à carrelage
+boya: Enduit ; Enduit de lissage ; Primaire ; 1re couche ; 2e couche ; 1 litre couvre environ 10 m² par couche ; Laissez sécher entre les couches ; Peinture
+kiremit: Voligeage ; Écran de sous-toiture ; Liteau ; Pente|33 % min. ; Pente faible : le vent pousse la pluie sous les tuiles ; Tuile
+parke: jeu de 10 mm ; Plinthe ; Couche d’usure : AC4 ; Panneau 8 mm ; Sous-couche ; Chape ; Le parquet bouge : large l’été, étroit l’hiver ; Parquet

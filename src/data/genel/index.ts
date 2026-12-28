@@ -4,6 +4,7 @@ import { STATIK } from './statik';
 import { MIMARI } from './mimari';
 import { IMAR } from './imar';
 import { HESAP } from './hesap';
+import { MALZEME } from './malzeme';
 import { TERMS } from '../sozluk';
 import type { Genel } from './tip';
 export const GENEL_GRUP = [
@@ -11,10 +12,11 @@ export const GENEL_GRUP = [
   { id: 'beton', tr: 'Beton ve donatı', en: 'Concrete and rebar' },
   { id: 'statik', tr: 'Taşıyıcı sistem ve deprem', en: 'Structure and earthquake' },
   { id: 'mimari', tr: 'Duvar, yalıtım ve ince işler', en: 'Walls, insulation and finishes' },
+  { id: 'malzeme', tr: 'Yapı malzemeleri', en: 'Building materials' },
   { id: 'imar', tr: 'İmar, tapu ve ruhsat', en: 'Zoning, title and permits' },
   { id: 'hesap', tr: 'Ölçü, hesap ve şantiye', en: 'Measuring, calculation and site' },
 ];
-export const GENEL: Genel[] = [...ZEMIN, ...BETON, ...STATIK, ...MIMARI, ...IMAR, ...HESAP];
+export const GENEL: Genel[] = [...ZEMIN, ...BETON, ...STATIK, ...MIMARI, ...IMAR, ...HESAP, ...MALZEME];
 export const genel = (id: string) => GENEL.find((x) => x.id === id);
 
 // Sözlükteki bütün terimlerin kimlikleri

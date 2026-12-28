@@ -69,7 +69,7 @@ const PAIRS: [string, string][] = [
   ['/yazilar', '/en/posts'],
   ['/yayinlar', '/en/publications'],
   ['/rss.xml', '/en/rss.xml'],
-  ['/rehber', '/en/guide'],
+  ['/danismanlik', '/en/consulting'],
   ['/sozluk', '/en/glossary'],
   ['/sablonlar', '/en/templates'],
 ];
@@ -102,7 +102,7 @@ function toTr(p: string): string {
 }
 // Ek dillerde sayfası hazır bölümler (Türkçe adresin ilk parçası). Ek diller İngilizce adresin son parçasını kullanır: /de/glossary/column
 const HEP = ['', 'hakkimda', 'projeler'];
-const HEPSI = [...HEP, 'sozluk', 'araclar', 'yazilar', 'yayinlar', 'sablonlar', 'rehber', 'yapi-maliyeti', 'insaat-maliyet-endeksi', 'rss.xml'];
+const HEPSI = [...HEP, 'sozluk', 'araclar', 'yazilar', 'yayinlar', 'sablonlar', 'danismanlik', 'yapi-maliyeti', 'insaat-maliyet-endeksi', 'rss.xml'];
 export const ACIK: Record<XLang, string[]> = { de: HEPSI, fr: HEPSI, es: HEPSI, ar: HEPSI, ru: HEPSI };
 // Bir sayfanın tüm dillerdeki karşılıkları
 export function alternates(path: string, lang: Lang): Partial<Record<Lang, string>> {

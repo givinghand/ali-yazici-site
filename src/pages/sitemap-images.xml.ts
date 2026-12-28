@@ -28,7 +28,7 @@ export async function GET() {
     if (!fs.existsSync(`public${img}`)) continue;
     for (const path of [`/projeler/${key}`, `/en/projects/${key}`]) pages.push([path, [img, ...og(path)]]);
   }
-  for (const path of ['/', '/en', '/araclar', '/en/tools', '/yazilar', '/en/posts', '/rehber', '/en/guide', '/sozluk', '/en/glossary', '/sablonlar', '/en/templates', '/yapi-maliyeti', '/en/building-cost', '/insaat-maliyet-endeksi', '/en/construction-cost-index']) {
+  for (const path of ['/', '/en', '/araclar', '/en/tools', '/yazilar', '/en/posts', '/danismanlik', '/en/consulting', '/sozluk', '/en/glossary', '/sablonlar', '/en/templates', '/yapi-maliyeti', '/en/building-cost', '/insaat-maliyet-endeksi', '/en/construction-cost-index']) {
     const imgs = path === '/' || path === '/en' ? ['/og.png', ...Object.keys(media).map((k) => `/gorseller/projeler/${k}-1600.webp`)] : og(path);
     if (imgs.length) pages.push([path, imgs]);
   }

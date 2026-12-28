@@ -1,6 +1,8 @@
 ---
-import Guide from '../../components/Guide.astro';
-import { XLANGS, ACIK, type XLang } from '../../i18n';
-export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('rehber')).map((lang) => ({ params: { lang } }));
+// Rehber sayfası kaldırıldı; içeriği konularına göre yazılarda.
+import Redirect from '../../components/Redirect.astro';
+import { XLANGS } from '../../i18n';
+export function getStaticPaths() { return XLANGS.map((lang) => ({ params: { lang } })); }
+const { lang } = Astro.params;
 ---
-<Guide lang={Astro.params.lang as XLang} />
+<Redirect to={`/${lang}/posts`} />

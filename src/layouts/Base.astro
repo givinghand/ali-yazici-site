@@ -25,7 +25,6 @@ import { yaziListe } from '../lib/yazi';
 import { HEPSI, dizin } from '../lib/konu';
 import { tools, toolText } from '../data/tools';
 import { enSlug } from '../data/enslugs';
-import { SABLONLAR, sablonText } from '../data/sablonlar';
 import { GROUPS, TERMS } from '../data/sozluk';
 import { GENEL, GENEL_GRUP } from '../data/genel';
 import { grupAd } from '../data/genel/dil';
@@ -61,14 +60,13 @@ const isHome = path === '/' || LANGS.some((x) => path === home(x.code).replace(/
 const isProfile = isHome || path === '/hakkimda' || LANGS.some((x) => path === home(x.code).replace(/\/$/, '') + '/about');
 // Hakkımda sayfasının başlık eki tam addır ("Hakkımda — Ali Kasım Yazıcı")
 const fullTitle = title ? (title.length > 44 ? title : `${title} — ${isProfile && !isHome ? FULL_NAME : NAME}`) : homeTitle;
-// Üst menü. Masaüstünde Araçlar, Şablonlar, Yazılar ve Sözlük açılır panel taşır.
+// Üst menü. Masaüstünde Araçlar, Yazılar ve Sözlük açılır panel taşır.
 const ab = about(lang);
 const links: [string, string, string, string?][] = [
   [ab, T('Hakkımda', 'About'), ab],
+  [href('/danismanlik', lang), T('Danışmanlık', 'Consulting'), href('/danismanlik', lang)],
   [href('/araclar', lang), T('Araçlar', 'Tools'), href('/araclar', lang), 'tools'],
-  [href('/sablonlar', lang), T('Şablonlar', 'Templates'), href('/sablonlar', lang), 'sablon'],
   [href('/yazilar', lang), T('Yazılar', 'Posts'), href('/yazilar', lang), 'posts'],
-  [href('/rehber', lang), T('Rehber', 'Guide'), href('/rehber', lang)],
   [href('/sozluk', lang), T('Sözlük', 'Glossary'), href('/sozluk', lang), 'sozluk'],
   [href('/yayinlar', lang), T('Yayınlar', 'Publications'), href('/yayinlar', lang)],
 ];
@@ -76,7 +74,6 @@ const ddTools = tools.filter((x) => x.status !== 'planned').map((x) => ({ h: hre
 const ddPosts = (await yaziListe(lang)).slice(0, 3)
   .map((p) => ({ h: href(`/yazilar/${p.id}`, lang), n: p.data.title, d: p.data.date }));
 const ddKonu = dizin(HEPSI, await yaziListe(lang), lang);
-const ddSablon = SABLONLAR.slice(0, 6).map((x) => { const a = x.file.replace('.xlsx', ''); return { h: href(`/sablonlar/${a}`, lang), n: sablonText(x, lang)[0] }; });
 const ddSozluk = [...GENEL_GRUP.map((g) => ({ h: `${href('/sozluk', lang)}#${g.id}`, n: grupAd(g.id, lang), g: String(GENEL.filter((t) => t.g === g.id).length) })), ...GROUPS.map((g) => ({ h: `${href('/sozluk', lang)}#${g.id}`, n: bolumAd(g.id, lang), g: String(TERMS.filter((t) => t.g === g.id).length) }))];
 const dfmt = new Intl.DateTimeFormat(info.locale, { day: 'numeric', month: 'short', year: 'numeric' });
 const cur = (k: string) => (k === hm ? path === k : path === k || path.startsWith(k + '/'));
@@ -185,14 +182,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
               <div class="dd" id="alt-tools">
                 <p class="dd-k">{T('Hesap araçları', 'Calculators')}</p>
                 <div class="dd-l">{ddTools.map((x) => <a href={x.h}><span>{x.n}</span><small>{x.g}</small></a>)}</div>
-                <p class="dd-f"><a href={h}>{T('Tüm araçlar', 'All tools')} →</a><a href={href('/yapi-maliyeti', lang)}>{T('Örnek yapı hesapları', 'Worked building examples')} →</a><a href={href('/insaat-maliyet-endeksi', lang)}>{T('Aylık maliyetler', 'Monthly costs')} →</a></p>
-              </div>
-            )}
-            {dd === 'sablon' && (
-              <div class="dd" id="alt-sablon">
-                <p class="dd-k">{T('Excel şablonları', 'Excel templates')}</p>
-                <div class="dd-l">{ddSablon.map((x) => <a href={x.h}><span dir="auto">{x.n}</span><small>.xlsx</small></a>)}</div>
-                <p class="dd-f"><a href={h}>{T('Tüm şablonlar', 'All templates')} →</a></p>
+                <p class="dd-f"><a href={h}>{T('Tüm araçlar', 'All tools')} →</a><a href={href('/yapi-maliyeti', lang)}>{T('Örnek yapı hesapları', 'Worked building examples')} →</a><a href={href('/insaat-maliyet-endeksi', lang)}>{T('Aylık maliyetler', 'Monthly costs')} →</a><a href={href('/sablonlar', lang)}>{T('Excel şablonları', 'Excel templates')} →</a></p>
               </div>
             )}
             {dd === 'sozluk' && (
@@ -208,13 +198,14 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
                 <div class="dd-l">{ddKonu.map((x) => <a href={x.h}><span>{x.ad}</span><small>{x.n}</small></a>)}</div>
                 <p class="dd-k dd-k2">{T('Son yazılar', 'Latest posts')}</p>
                 <div class="dd-l tek">{ddPosts.map((x) => <a href={x.h}><span dir="auto">{x.n}</span><small>{dfmt.format(x.d)}</small></a>)}</div>
-                <p class="dd-f"><a href={h}>{T('Tüm yazılar', 'All posts')} →</a><a href={href('/rehber', lang)}>{T('Rehber', 'Guide')} →</a></p>
+                <p class="dd-f"><a href={h}>{T('Tüm yazılar', 'All posts')} →</a></p>
               </div>
             )}
           </li>
         ))}
         <li class="m-foot" style={`--i:${links.length}`}><a href={`mailto:${EMAIL}`}>{EMAIL}</a><a href={cvPdf(lang)} download>{T('Öz geçmişi indir (PDF)', 'Download CV (PDF)')} ↓</a></li>
       </ul>
+      <div class="nav-sag">
       <button class="theme" type="button" role="switch" aria-checked="false" aria-label={T('Koyu tema', 'Dark theme')} title={T('Açık / koyu tema', 'Light / dark theme')} data-l-light={T('Açık temaya geç', 'Switch to light theme')} data-l-dark={T('Koyu temaya geç', 'Switch to dark theme')} data-b-light={T('Aydınlık tema açık', 'Light theme on')} data-b-dark={T('Koyu tema açık', 'Dark theme on')}>
         <span class="knob" aria-hidden="true">
           <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" /></svg>
@@ -233,6 +224,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
           {LANGS.some((x) => !alts[x.code]) && <li role="none" class="lsm-y">{T('Bu dilde sayfa yok, ana sayfa açılır', 'Not available in these languages; opens the home page')}</li>}
           {LANGS.filter((x) => !alts[x.code]).map((x) => <li role="none" class="lsm-n"><a role="menuitem" href={home(x.code)} hreflang={x.code} data-astro-reload><b>{x.code.toUpperCase()}</b><span lang={x.code} dir={x.dir}>{x.name}</span></a></li>)}
         </ul>
+      </div>
       </div>
     </div>
   </header>

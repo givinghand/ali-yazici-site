@@ -1,0 +1,6 @@
+---
+import Danismanlik from '../../components/Danismanlik.astro';
+import { XLANGS, type XLang } from '../../i18n';
+export const getStaticPaths = () => XLANGS.map((lang) => ({ params: { lang } }));
+---
+<Danismanlik lang={Astro.params.lang as XLang} />

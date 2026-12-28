@@ -138,7 +138,7 @@
   .lx .lx-alt { position: static; margin-top: 20px; padding: 0 max(var(--gut), calc((100% - var(--max)) / 2)); align-items: flex-start }
   .lx #lx-cv { opacity: .16 }
 }
-@media (orientation: landscape) and (max-height: 520px) {
+@media (max-width: 960px) and (orientation: landscape) and (max-height: 520px) {
   .lx { height: auto }
   .lx .lx-stick { position: relative; display: block; height: auto; min-height: 0; padding: calc(69px + clamp(12px, 4vh, 40px)) 0 28px }
   .lx .lx-copy { position: relative; display: block; inset: auto; width: auto; max-width: 760px; margin-inline: max(var(--gut), calc((100% - var(--max)) / 2)); padding: 0 }
@@ -153,6 +153,22 @@
   .lx #lx-cv { display: none }
   .lx .lx-topic { margin-bottom: 4px }
   .lx .lx-cta { margin-top: 12px }
+}
+/* Masaüstünde metin ekrana sığmıyorsa sahne önce sıkışır (landing.ts → .sik1, .sik2, .sik3); sabitleme ve kaydırma animasyonu sürer */
+@media (min-width: 901px) {
+  .lx:is(.sik1, .sik2, .sik3) .lx-copy { top: calc(69px + clamp(10px, 4vh, 40px)) }
+  .lx:is(.sik1, .sik2, .sik3) .lx-facts { display: none }
+  .lx:is(.sik1, .sik2, .sik3) .lx-panes { margin-top: clamp(10px, 2.4vh, 22px) }
+  .lx:is(.sik1, .sik2, .sik3) .lx-lede .uz { display: none }
+  .lx:is(.sik1, .sik2, .sik3) .lx-lede .ks { display: inline }
+  .lx:is(.sik1, .sik2, .sik3) .lx-pl li:nth-child(n+4) { display: none }
+  .lx:is(.sik2, .sik3) .lx-q { font-size: clamp(28px, min(3.6vw, 6.4vh), 52px); max-width: 22ch }
+  .lx:is(.sik2, .sik3) .lx-h { font-size: clamp(34px, min(5vw, 8.4vh), 76px) }
+  .lx:is(.sik2, .sik3) .lx-pl li:nth-child(n+3) { display: none }
+  .lx:is(.sik2, .sik3) .lx-pl a { padding: 7px 12px }
+  .lx:is(.sik2, .sik3) .lx-cta { margin-top: 14px }
+  .lx.sik3 :is(.lx-orn, .lx-pd) { display: none }
+  .lx.sik3 .lx-alt { bottom: 8px }
 }
 .lx.akis { height: auto }
 .lx.akis .lx-stick { position: relative; display: block; height: auto; min-height: 0; padding: calc(69px + clamp(12px, 4vh, 40px)) 0 28px }
@@ -180,14 +196,9 @@
 .lx-ih li small { flex: none; font: 500 12px var(--mono); color: var(--ink-2) }
 .lx-ih li .lx-son { color: var(--acc-ink) }
 .lx-ih .lx-go { margin-top: auto; padding-top: 10px; color: var(--acc-ink); text-decoration: none }
-/* İşin sırası numarayla görünür */
-[data-ih=rehber] ol { counter-reset: ih }
-[data-ih=rehber] li { counter-increment: ih }
-[data-ih=rehber] li a { justify-content: flex-start; min-height: 40px; padding-block: 6px }
-[data-ih=rehber] li a::before { content: counter(ih); flex: none; width: 1.6em; font: 600 13px var(--mono); color: var(--num) }
 .lx-go { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; font-weight: 600; color: var(--acc-ink) }
 .lx-go .ar { transition: transform .18s var(--ease) }
-.lx-dizin { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin-top: 22px; border-block: 1.5px solid var(--ink) }
+.lx-dizin { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 22px; border-block: 1.5px solid var(--ink) }
 .lx-dizin a { display: grid; gap: 2px; padding: 14px 16px; color: var(--ink); text-decoration: none }
 .lx-dizin a + a { border-inline-start: 1px solid var(--rule) }
 .lx-dizin b { font-size: 16px; overflow-wrap: anywhere }

@@ -1,9 +1,9 @@
 ---
 title: "Por qué hice estas herramientas para ingenieros de obra"
 seo: "¿De qué trata este sitio?"
-description: "Por qué comparto los cálculos y archivos de ejemplo que uso en obra, con herramientas y una guía para la primera visita."
+description: "Por qué comparto los cálculos y archivos de ejemplo que uso en obra, con herramientas y artículos para la primera visita."
 date: 2026-01-09
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [anuncio, próximos pasos]
 ---
 
@@ -11,7 +11,7 @@ Entre medir una cantidad en obra y anotarla en la certificación abrimos varias 
 
 En proyectos de Estambul, Doha, Auckland y Esmirna volvía siempre a la misma pregunta: ¿cómo afectan las decisiones de obra al coste y al plazo? Los archivos que hay aquí salieron de llevar 3 registros a la vez: la cantidad medida, el dinero gastado y la fecha del programa. Este artículo se publicó por primera vez el 9 de enero de 2026; las listas de abajo se actualizan con el sitio.
 
-**¿Es su primera visita?** El camino más corto es la [guía](/es/guide): recorre 7 fases de trabajo, de la licitación a la liquidación final, con el archivo y la herramienta de cada una. Los almacenes automáticos tienen su propio apartado.
+**¿Es su primera visita?** Elija su tema en la página de [artículos](/es/posts): oficina técnica, obra, hormigón armado, acero o almacenes automáticos. El [glosario](/es/glossary) explica los términos que no conozca y las [herramientas](/es/tools) sirven para calcular.
 
 ## Qué encontrará aquí
 
@@ -26,7 +26,7 @@ En los artículos explico los números con ejemplos cotidianos siempre que puedo
 
 | Fecha | Qué hay de nuevo |
 |---|---|
-| **22/12/2026** | Tablas y dibujos a pantalla completa, búsqueda por tema, dibujos comparativos en los artículos. Véanse la [guía](/es/guide), los [artículos](/es/posts) y las [plantillas](/es/templates) |
+| **22/12/2026** | Tablas y dibujos a pantalla completa, búsqueda por tema, dibujos comparativos en los artículos. Véanse los [artículos](/es/posts) y las [plantillas](/es/templates) |
 | 22/12/2026 | [Herramienta de tasa de inspección](/es/tools/building-inspection-fee), recuperación de la inversión frente a otro almacén en la [herramienta de almacén automático](/es/tools/asrs-turnkey), estados de aprobación y verificación en las plantillas |
 | 21/12/2026 | 11 plantillas de Excel con ejemplos, hoja de mediciones, alcance según el tipo de almacén en la herramienta de almacén automático, precios unitarios propios en la herramienta de estructura |
 | 18/12/2026 | Primer documento de trabajo sobre el modelo de costes de almacenes automáticos |

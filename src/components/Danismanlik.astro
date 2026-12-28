@@ -1,0 +1,112 @@
+---
+// Danışmanlık sayfası (tüm dillerde). İçerik src/data/danismanlik.ts içinde.
+import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
+import PostCover from './PostCover.astro';
+import { ADIMLAR, BASLIKLAR, ILK_EPOSTA } from '../data/danismanlik';
+import { SABLONLAR, sablonText } from '../data/sablonlar';
+import { tools, toolText } from '../data/tools';
+import { yaziListe, adi } from '../lib/yazi';
+import { hece } from '../lib/hece';
+import { EMAIL, PUBLIC_SITE, PERSON_ID } from '../data/site';
+import { about, href, locale, tt, type Lang } from '../i18n';
+interface Props { lang?: Lang }
+const { lang = 'tr' } = Astro.props;
+const T = tt(lang);
+const yazilar = await yaziListe(lang);
+const basliklar = BASLIKLAR.map((b) => {
+  const [ad, soz, l] = T(b.tr, b.en);
+  return { id: b.id, kapak: b.kapak, ad, soz, l, kaynak: [
+    ...b.yazi.map((s) => ({ h: href(`/yazilar/${s}`, lang), n: yazilar.find((p) => adi(p.id) === s)!.data.title, t: T('Yazı', 'Post') })),
+    ...(b.arac || []).map((s) => ({ h: href(`/araclar/${s}`, lang), n: toolText(tools.find((x) => x.slug === s)!, lang).name, t: T('Araç', 'Tool') })),
+    ...(b.sablon || []).map((s) => ({ h: href(`/sablonlar/${s}`, lang), n: sablonText(SABLONLAR.find((x) => x.file === `${s}.xlsx`)!, lang)[0], t: T('Şablon', 'Template') })),
+  ] };
+});
+const posta = `mailto:${EMAIL}?subject=${encodeURIComponent(T('Danışmanlık hakkında', 'Consulting enquiry'))}`;
+const projeler = `${about(lang)}#${lang === 'tr' ? 'projeler' : 'projects'}`;
+const title = T('İnşaat proje ve maliyet danışmanlığı', 'Construction project and cost consulting');
+const aciklama = T('Teklif, metraj, hakediş, iş programı, taşeron sözleşmesi ve otomatik depo projelerinde destek verdiğim konular ve çalışmanın nasıl ilerlediği.', 'The topics I support, from bids, take-off and progress payments to scheduling, subcontracts and automated warehouses, and how the work proceeds.');
+const url = PUBLIC_SITE + href('/danismanlik', lang) + '/';
+const ld = { '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#hizmet', url, name: title, description: aciklama, serviceType: title, provider: { '@id': PERSON_ID }, availableLanguage: ['tr', 'en'],
+  hasOfferCatalog: { '@type': 'OfferCatalog', name: title, inLanguage: locale(lang), itemListElement: basliklar.map((b) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: b.ad, description: b.soz } })) } };
+---
+<Base lang={lang} title={title} description={aciklama} darkTop>
+  <PageStage lang={lang} variant="post" meta={[[T('Pafta', 'Sheet'), 'A-200'], [T('Tür', 'Type'), T('Danışmanlık', 'Consulting')], [T('Konu', 'Topics'), String(basliklar.length)], [T('Konum', 'Location'), T('İstanbul, Türkiye', 'İstanbul, Türkiye')]]}>
+  <header class="phead wrap">
+    <p class="kicker">{T('Danışmanlık', 'Consulting')}</p>
+    <h1 style="font-size:clamp(34px,5.4vw,72px)">{hece(T('İnşaat projelerinde danışmanlık', 'Consulting for construction projects'), lang)}</h1>
+    <p class="lede">{T('Teklif hazırlarken, hakediş kontrol ederken veya iş programı gecikince dışarıdan ikinci bir göz işinizi kolaylaştırabilir. Destek verdiğim konuları ve çalışmanın nasıl ilerlediğini aşağıda bulabilirsiniz.', 'A second pair of eyes can help when you prepare a bid, check a payment or see the schedule slipping. Below are the topics I support and how the work proceeds.')}</p>
+    <p class="dn-cta"><a class="btn red" href={posta}>{T('E-posta yazın', 'Send an email')} <span class="ar">→</span></a><a class="more" href={projeler}>{T('Çalıştığım projeler', 'Projects I have worked on')}</a></p>
+  </header>
+  </PageStage>
+
+  <section class="wrap dn" aria-labelledby="konular">
+    <h2 id="konular">{T('Destek verdiğim konular', 'Topics I can help with')}</h2>
+    <div class="dn-k">
+      {basliklar.map((b, i) => (
+        <section class="dn-b rv" style={`--rd:${(i % 3) * 0.06}s`} aria-labelledby={b.id}>
+          <PostCover slug={b.kapak} />
+          <h3 id={b.id}>{hece(b.ad, lang)}</h3>
+          <p>{b.soz}</p>
+          <ul>{b.l.map((x) => <li>{x}</li>)}</ul>
+          <div class="dn-x">
+            <p>{T('Sitedeki kaynaklar', 'Related on this site')}</p>
+            {b.kaynak.map((x) => <a href={x.h}><small>{x.t}</small><span dir="auto">{x.n}</span></a>)}
+          </div>
+        </section>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap dn" aria-labelledby="surec">
+    <h2 id="surec">{T('Çalışma nasıl ilerler?', 'How does the work proceed?')}</h2>
+    <ol class="dn-a">{ADIMLAR.map((a) => { const [ad, soz] = T(a.tr, a.en); return <li class="rv"><h3>{ad}</h3><p>{soz}</p></li>; })}</ol>
+  </section>
+
+  <section class="wrap dn dn-son" aria-labelledby="ilk-eposta">
+    <div class="dn-p">
+      <div>
+        <h2 id="ilk-eposta">{T('İlk e-postada ne yazmalı?', 'What should the first email include?')}</h2>
+        <p>{T('Bu bilgiler konuyu hızlı anlamam için yeterli. Belgeleri hemen göndermeniz gerekmez, listesi yeter; gizli belgelerin nasıl paylaşılacağını sonra konuşuruz.', 'This is enough for me to understand the question quickly. You do not need to send documents yet, a list is fine; we can agree later how to share confidential files.')}</p>
+        <p class="dn-cta"><a class="btn red" href={posta}>{T('E-posta yazın', 'Send an email')} <span class="ar">→</span></a><a class="link" href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+      </div>
+      <ul>{T(ILK_EPOSTA.tr, ILK_EPOSTA.en).map((x) => <li>{x}</li>)}</ul>
+    </div>
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>
+
+<style>
+  .dn { padding-block: clamp(40px, 5vw, 72px) 0 }
+  .dn-son { padding-bottom: clamp(64px, 8vw, 120px) }
+  .dn h2 { margin: 0 0 clamp(20px, 2.4vw, 32px); font-size: clamp(26px, 3.4vw, 42px) }
+  .dn-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin: 28px 0 0 }
+  .dn-k { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px }
+  .dn-b { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--card-line, var(--rule)); border-radius: 22px; background: var(--card, var(--paper-2)); box-shadow: var(--card-sh) }
+  .dn-b > :global(.pcv) { display: block; width: 100%; height: auto; aspect-ratio: 400 / 150 }
+  .dn-b > :not(:global(.pcv)) { margin-inline: 22px }
+  .dn-b h3 { margin-block: 20px 0; font-size: clamp(19px, 1.7vw, 24px); overflow-wrap: break-word }
+  .dn-b > p { margin-block: 10px 0; font-size: 15.5px; line-height: 1.55; color: var(--ink-2) }
+  .dn-b > ul, .dn-p > ul { list-style: none; padding: 0; display: grid; gap: 8px }
+  .dn-b > ul { margin-block: 16px 20px; font-size: 15.5px; line-height: 1.45 }
+  .dn-b > ul li, .dn-p > ul li { position: relative; padding-inline-start: 22px }
+  .dn-b > ul li::before, .dn-p > ul li::before { content: ''; position: absolute; inset-inline-start: 0; top: .5em; width: 9px; height: 9px; border: 2px solid var(--acc); border-radius: 2px }
+  .dn-x { margin-top: auto; padding-block: 14px 18px; border-top: 1px solid var(--rule) }
+  .dn-x p { margin: 0 0 6px; font-size: 13.5px; color: var(--ink-2) }
+  .dn-x a { display: grid; grid-template-columns: 5.6em minmax(0, 1fr); gap: 8px; align-items: baseline; padding: 6px 0; color: var(--ink); font-size: 14.5px; font-weight: 600; line-height: 1.35; text-decoration: none }
+  .dn-x a:hover { color: var(--acc-ink) }
+  .dn-x small { font: 500 12px var(--mono); color: var(--ink-2) }
+  .dn-a { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; counter-reset: dn }
+  .dn-a li { counter-increment: dn; padding-top: 16px; border-top: 3px solid var(--acc) }
+  .dn-a li::before { content: counter(dn); font: 600 15px/1 var(--mono); color: var(--num) }
+  .dn-a h3 { margin: 12px 0 8px; font-size: clamp(18px, 1.5vw, 21px); overflow-wrap: break-word }
+  .dn-a p { margin: 0; font-size: 15.5px; line-height: 1.55; color: var(--ink-2) }
+  .dn-p { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px 56px; align-items: center; padding: clamp(24px, 3.6vw, 48px); border: 1px solid var(--card-line, var(--rule)); border-radius: 24px; background: var(--card, var(--paper-2)); box-shadow: var(--card-sh) }
+  .dn-p h2 { margin-bottom: 14px; font-size: clamp(24px, 2.8vw, 34px) }
+  .dn-p p { margin-block: 0; color: var(--ink-2) }
+  .dn-p .dn-cta { margin-top: 22px }
+  .dn-p > ul { margin: 0; gap: 12px; font-weight: 600; line-height: 1.45 }
+  @media (max-width: 1000px) { .dn-k { grid-template-columns: repeat(2, minmax(0, 1fr)) } .dn-a { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+  @media (max-width: 760px) { .dn-p { grid-template-columns: minmax(0, 1fr) } }
+  @media (max-width: 660px) { .dn-k, .dn-a { grid-template-columns: minmax(0, 1fr) } .dn-a { gap: 22px } }
+</style>

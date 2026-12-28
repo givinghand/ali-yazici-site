@@ -1,9 +1,9 @@
 ---
 title: "Pourquoi j’ai créé ces outils pour les ingénieurs de chantier"
 seo: "De quoi parle ce site ?"
-description: "Pourquoi je partage les calculs et les fichiers types que j’utilise sur chantier, avec des outils et un guide pour une première visite."
+description: "Pourquoi je partage les calculs et les fichiers types que j’utilise sur chantier, avec des outils et des articles pour une première visite."
 date: 2026-01-09
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [annonce, feuille de route]
 ---
 
@@ -11,7 +11,7 @@ Entre la mesure d’une quantité sur chantier et sa saisie dans la situation de
 
 Sur des projets à Istanbul, Doha, Auckland et Izmir, je revenais toujours à la même question : quel effet les décisions de chantier ont-elles sur le coût et le délai ? Les fichiers proposés ici sont nés de 3 suivis tenus côte à côte : la quantité mesurée, l’argent dépensé et la date du planning. Cet article a été publié pour la première fois le 9 janvier 2026 ; les listes ci-dessous évoluent avec le site.
 
-**Première visite ?** Le chemin le plus court est le [guide](/fr/guide) : il parcourt 7 étapes, de l’appel d’offres au décompte définitif, avec le fichier et l’outil utiles à chacune. Les entrepôts automatisés ont leur propre partie.
+**Première visite ?** Choisissez votre thème sur la page des [articles](/fr/posts) : bureau d’études, chantier, béton armé, acier ou entrepôts automatisés. Le [glossaire](/fr/glossary) explique les termes inconnus et les [outils](/fr/tools) servent aux calculs.
 
 ## Ce que vous trouverez ici
 
@@ -26,7 +26,7 @@ Dans les articles, j’explique les chiffres autant que possible avec des exempl
 
 | Date | Nouveautés |
 |---|---|
-| **22/12/2026** | Tableaux et dessins en plein écran, recherche avec choix du thème, dessins comparatifs dans les articles. Voir le [guide](/fr/guide), les [articles](/fr/posts) et les [modèles](/fr/templates) |
+| **22/12/2026** | Tableaux et dessins en plein écran, recherche avec choix du thème, dessins comparatifs dans les articles. Voir les [articles](/fr/posts) et les [modèles](/fr/templates) |
 | 22/12/2026 | [Outil de redevance de contrôle](/fr/tools/building-inspection-fee), retour sur investissement face à un autre entrepôt dans l’[outil d’entrepôt automatisé](/fr/tools/asrs-turnkey), statuts d’approbation et de vérification dans les modèles |
 | 21/12/2026 | 11 modèles Excel avec exemples, feuille de métré, périmètre selon le type d’entrepôt dans l’outil d’entrepôt automatisé, saisie des prix unitaires dans l’outil de gros œuvre |
 | 18/12/2026 | Premier document de travail sur le modèle de coût des entrepôts automatisés |

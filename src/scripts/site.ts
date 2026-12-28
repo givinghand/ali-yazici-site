@@ -312,53 +312,6 @@ function filters() {
   seciliyiGoster(document.querySelector('.ks:not([data-ks])'));
 }
 
-// Rehber: yapışkan aşama dizini, son açılan kaynak ve son ziyaret edilen aşama
-function rehber() {
-  const dizin = document.querySelector<HTMLDetailsElement>('.gd-dizin');
-  if (!dizin) return;
-  const KEY = 'ay-rehber';
-  const oku = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
-  const yaz = (o: object) => { try { localStorage.setItem(KEY, JSON.stringify({ ...oku(), ...o })); } catch {} };
-  const bolum = [...document.querySelectorAll<HTMLElement>('.gd-s')];
-  const ad = (s: HTMLElement) => s.querySelector('h2')!;
-  const bag = [...dizin.querySelectorAll<HTMLAnchorElement>('a')];
-  const su = dizin.querySelector<HTMLElement>('summary b')!;
-  const eski = oku();
-  const isaret = (el: Element, t: string) => { const k = document.createElement('small'); k.className = 'gd-son-i'; k.textContent = t; el.append(k); };
-  // Dil değişince adres değişir ama aşama aynıdır; kaynak yalnız kendi dilinde işaretlenir
-  const kaynak = eski.url ? document.querySelector<HTMLAnchorElement>(`.gd-s a[href="${CSS.escape(eski.url).replace(/\\\//g, '/')}"]`) : null;
-  if (kaynak) { kaynak.classList.add('son'); isaret(kaynak, m('Son açtığınız', 'Last opened')); }
-  if (eski.asama) { const a = bag.find((x) => x.hash === `#${eski.asama}`); if (a) { a.classList.add('son'); isaret(a, m('Son ziyaret', 'Last visited')); } }
-  const don = document.querySelector<HTMLElement>('.gd-don');
-  const sonAsama = bolum.find((s) => ad(s).id === eski.asama);
-  if (don && sonAsama) { const a = don.querySelector('a')!; a.href = `#${eski.asama}`; a.textContent = `${sonAsama.dataset.no} · ${ad(sonAsama).textContent}`; don.hidden = false; }
-  let cur = -1;
-  const f = () => {
-    const cizgi = dizin.getBoundingClientRect().bottom + 60;
-    let c = 0; bolum.forEach((s, i) => { if (s.getBoundingClientRect().top < cizgi) c = i; });
-    const icerde = bolum[0].getBoundingClientRect().top < cizgi;
-    return () => {
-      if (c !== cur) {
-        cur = c;
-        su.textContent = `${bolum[c].dataset.no} · ${ad(bolum[c]).textContent}`;
-        bag.forEach((a, i) => { if (i === c) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
-      }
-      if (icerde && eski.gor !== ad(bolum[c]).id) { eski.gor = ad(bolum[c]).id; yaz({ asama: eski.gor }); }
-    };
-  };
-  simdi(f);
-  const off = kaydirinca(f, false);
-  const kapat = (e: Event) => { if (dizin.open && !dizin.contains(e.target as Node)) dizin.open = false; };
-  const esc = (e: KeyboardEvent) => { if (e.key === 'Escape' && dizin.open) { dizin.open = false; dizin.querySelector('summary')!.focus(); } };
-  bag.forEach((a) => a.addEventListener('click', () => { dizin.open = false; }));
-  document.querySelector('.gd')!.addEventListener('click', (e) => {
-    const a = (e.target as Element).closest<HTMLAnchorElement>('.gd-s .gd-p a, .gd-s .gd-kisa a');
-    if (a) yaz({ url: a.getAttribute('href'), asama: ad(a.closest<HTMLElement>('.gd-s')!).id });
-  });
-  document.addEventListener('click', kapat); document.addEventListener('keydown', esc);
-  cleanups.push(() => { off(); document.removeEventListener('click', kapat); document.removeEventListener('keydown', esc); });
-}
-
 // Özet metni baştan nettir, yalnız yanındaki çizgi kaydırmayı izler; zaman çizgisi kaydırdıkça dolar
 function scrollStory() {
   const scrubs = [...document.querySelectorAll<HTMLElement>('[data-scrub]')];
@@ -553,7 +506,7 @@ async function init() {
     () => cleanups.push(tilt(), spotlight()), () => cleanups.push(rails(), scrollFx()),
     () => cleanups.push(ripple(), approach(), tlFollow()),
     () => { themeBtn(); langMenu(); langSuggest(); skipLink(); nav(); sonArac(); }, reveal, typer, progress,
-    () => { magnetic(); spy(); filters(); rehber(); cleanups.push(extras()); },
+    () => { magnetic(); spy(); filters(); cleanups.push(extras()); },
     scrollStory, heroScroll,
     () => cleanups.push(interact()), () => cleanups.push(subnav(), filterInk(), liveOut()),
     () => cleanups.push(wideTables(), postImages(), buyut(), kontrol(), prose(), readMeter(), sonBolum(), calcFx(), listen()),

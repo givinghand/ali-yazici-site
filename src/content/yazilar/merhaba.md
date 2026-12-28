@@ -1,9 +1,9 @@
 ---
 title: "Bu siteyi neden kurdum?"
 seo: "Bu sitede neler olacak?"
-description: "Şantiyede kullandığım hesapları ve örnek dosyaları neden paylaşıyorum? İlk kez gelenler için araçlar ve rehber."
+description: "Şantiyede kullandığım hesapları ve örnek dosyaları neden paylaşıyorum? İlk kez gelenler için araçlar ve yazılar."
 date: 2026-01-09
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [duyuru, yol-haritası]
 ---
 
@@ -11,7 +11,7 @@ Bir işin miktarını sahada ölçüp hakediş dosyasına taşıyana kadar birka
 
 İstanbul, Doha, Auckland ve İzmir’deki projelerde çalışırken aynı 3 kaydı yan yana tutmam gerekti: sahada ölçülen miktar, harcanan para ve programdaki tarih. Buradaki dosyalar o ihtiyaçtan çıktı. Bu yazı ilk kez 9 Ocak 2026’da yayımlandı; aşağıdaki listeler siteyle birlikte güncelleniyor.
 
-**İlk kez mi geldiniz?** En kısa yol [rehber](/rehber): ihaleden kesin hesaba 7 iş aşamasını, her aşamanın dosyasını ve aracını sırayla gösterir. Otomatik depo projeleri için ayrı bir bölüm var.
+**İlk kez mi geldiniz?** [Yazılar](/yazilar) sayfasında konunuzu seçin: teknik ofis, şantiye, betonarme, çelik ya da otomatik depo. Bilmediğiniz bir terim çıkarsa [sözlüğe](/sozluk) bakın, hesap yapacaksanız [araçları](/araclar) açın.
 
 ## Burada neler bulacaksınız
 
@@ -26,7 +26,7 @@ Yazılarda hesabı elimden geldiğince günlük hayattan örneklerle anlatıyoru
 
 | Tarih | Yenilik |
 |---|---|
-| **22.12.2026** | Tabloları ve şemaları tam ekran açma, arama ve konu seçimi, yazılarda karşılaştırma çizimleri. Bakın: [rehber](/rehber), [yazılar](/yazilar), [şablonlar](/sablonlar) |
+| **22.12.2026** | Tabloları ve şemaları tam ekran açma, arama ve konu seçimi, yazılarda karşılaştırma çizimleri. Bakın: [yazılar](/yazilar), [şablonlar](/sablonlar) |
 | 22.12.2026 | [Yapı denetim bedeli aracı](/araclar/yapi-denetim-bedeli), [otomatik depo aracında](/araclar/asrs-anahtar-teslim) alternatif depo bedeliyle geri ödeme hesabı, şablonlarda onay ve doğrulama durumları |
 | 21.12.2026 | 11 Excel şablonu ve kullanım örnekleri, metraj cetveli, otomatik depo aracında depo tipine göre kapsam, kaba yapıda birim fiyat girişi |
 | 18.12.2026 | Otomatik depo maliyet modelinin ilk çalışma metni |

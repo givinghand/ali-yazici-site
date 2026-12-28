@@ -35,7 +35,7 @@ for (const [dir, url] of [['./src/content/yazilar/', (s) => `/yazilar/${s}/`], [
   }
 }
 
-// Araç, şablon, rehber ve sözlük sayfalarının son güncelleme tarihi (src/data/guncel.json)
+// Araç, şablon, danışmanlık ve sözlük sayfalarının son güncelleme tarihi (src/data/guncel.json)
 const GUNCEL = JSON.parse(fs.readFileSync('./src/data/guncel.json', 'utf8'));
 for (const [u, d] of Object.entries(GUNCEL.araclar)) for (const p of [u, GUNCEL.en[u]]) if (p) LASTMOD[SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + p + '/'] = new Date(d).toISOString();
 

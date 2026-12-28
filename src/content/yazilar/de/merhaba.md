@@ -1,9 +1,9 @@
 ---
 title: "Warum ich diese Werkzeuge für Bauingenieure gebaut habe"
 seo: "Worum geht es auf dieser Website?"
-description: "Warum ich die Berechnungen und Musterdateien teile, die ich auf der Baustelle benutze, mit Tools und einem Leitfaden für den ersten Besuch."
+description: "Warum ich die Berechnungen und Musterdateien teile, die ich auf der Baustelle benutze, mit Tools und Beiträgen für den ersten Besuch."
 date: 2026-01-09
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [Ankündigung, Ausblick]
 ---
 
@@ -11,7 +11,7 @@ Bis eine auf der Baustelle gemessene Menge in der Abrechnung steht, öffnen wir 
 
 Bei Projekten in Istanbul, Doha, Auckland und Izmir stand ich immer wieder vor derselben Frage: Wie wirken sich Entscheidungen auf der Baustelle auf Kosten und Zeit aus? Die Dateien hier entstanden, weil ich 3 Dinge nebeneinander geführt habe: die gemessene Menge, das ausgegebene Geld und das Datum im Bauzeitenplan. Dieser Beitrag erschien zuerst am 9. Januar 2026; die Listen unten werden mit der Website aktualisiert.
 
-**Zum ersten Mal hier?** Am schnellsten geht es über den [Leitfaden](/de/guide): Er führt in 7 Arbeitsphasen von der Ausschreibung bis zur Schlussrechnung und nennt zu jeder die passende Datei und das passende Tool. Für automatische Lager gibt es einen eigenen Abschnitt.
+**Zum ersten Mal hier?** Wählen Sie unter [Beiträge](/de/posts) Ihr Thema: technisches Büro, Baustelle, Stahlbeton, Stahlbau oder automatische Lager. Unbekannte Begriffe erklärt das [Glossar](/de/glossary), zum Rechnen öffnen Sie die [Tools](/de/tools).
 
 ## Was Sie hier finden
 
@@ -26,7 +26,7 @@ In den Beiträgen erkläre ich die Zahlen möglichst mit Beispielen aus dem Allt
 
 | Datum | Was ist neu |
 |---|---|
-| **22.12.2026** | Tabellen und Zeichnungen im Vollbild, Suche mit Themenauswahl, Vergleichszeichnungen in den Beiträgen. Siehe [Leitfaden](/de/guide), [Beiträge](/de/posts) und [Vorlagen](/de/templates) |
+| **22.12.2026** | Tabellen und Zeichnungen im Vollbild, Suche mit Themenauswahl, Vergleichszeichnungen in den Beiträgen. Siehe [Beiträge](/de/posts) und [Vorlagen](/de/templates) |
 | 22.12.2026 | [Tool für die Bauüberwachungsgebühr](/de/tools/building-inspection-fee), Amortisation gegenüber einem anderen Lager im [Tool für automatische Lager](/de/tools/asrs-turnkey), Freigabe- und Prüfstatus in den Vorlagen |
 | 21.12.2026 | 11 Excel-Vorlagen mit Rechenbeispielen, Aufmaßblatt, Umfang nach Lagertyp im Tool für automatische Lager, Eingabe von Einheitspreisen im Rohbau-Tool |
 | 18.12.2026 | Erstes Arbeitspapier zum Kostenmodell für automatische Lager |

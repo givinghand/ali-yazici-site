@@ -1,9 +1,9 @@
 ---
 title: "Why I built these tools for site engineers"
 seo: "What will this site be about?"
-description: "Why I share the calculations and sample files I use on site, with tools and a guide for first-time visitors."
+description: "Why I share the calculations and sample files I use on site, with tools and posts for first-time visitors."
 date: 2026-01-09
-updated: 2026-12-26
+updated: 2026-12-28
 tags: [announcement, roadmap]
 ---
 
@@ -11,7 +11,7 @@ Between measuring a quantity on site and entering it in a payment file we open s
 
 On projects in Istanbul, Doha, Auckland and İzmir, I kept returning to the same question. How do site decisions affect cost and time? The files here came out of keeping 3 records side by side: the quantity measured, the money spent and the date in the programme. This post was first published on 9 January 2026; the lists below are updated with the site.
 
-**First time here?** The shortest route is the [guide](/en/guide): it walks through 7 stages of work from tender to final account, with the file and tool for each. Automated warehouse projects have a separate section.
+**First time here?** Pick your topic on the [posts](/en/posts) page: technical office, site, reinforced concrete, steel or automated warehouses. Look up unfamiliar terms in the [glossary](/en/glossary), and open the [tools](/en/tools) when you need to calculate.
 
 ## What you will find here
 
@@ -26,7 +26,7 @@ In the posts I explain the numbers with everyday examples wherever I can. Memori
 
 | Date | What is new |
 |---|---|
-| **22 Dec 2026** | Tables and drawings open full screen, search with topic selection, comparison drawings in the posts. See the [guide](/en/guide), [posts](/en/posts) and [templates](/en/templates) |
+| **22 Dec 2026** | Tables and drawings open full screen, search with topic selection, comparison drawings in the posts. See the [posts](/en/posts) and [templates](/en/templates) |
 | 22 Dec 2026 | [Building inspection fee tool](/en/tools/building-inspection-fee), payback against an alternative warehouse in the [automated warehouse tool](/en/tools/asrs-turnkey), approval and verification statuses in the templates |
 | 21 Dec 2026 | 11 Excel templates with worked examples, take-off sheet, scope by warehouse type in the automated warehouse tool, unit price entry in the frame tool |
 | 18 Dec 2026 | First working paper on the automated warehouse cost model |

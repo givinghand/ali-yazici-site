@@ -220,14 +220,19 @@ function heroPin(hx: HTMLElement) {
   const panes = [...hx.querySelectorAll<HTMLElement>('.lx-pane')];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const pinned = () => !!stick && getComputedStyle(stick).position === 'sticky';
-  // Metin (yazı büyütme, kısa ekran) sabit sahneye sığmıyorsa doğal akışa geçilir
+  // Metin (yazı büyütme, kısa ekran) sabit sahneye sığmıyorsa sahne adım adım sıkışır; en sıkı düzene de
+  // sığmıyorsa doğal akışa geçilir
   const sigar = () => {
-    hx.classList.remove('akis');
+    hx.classList.remove('akis', 'sik1', 'sik2', 'sik3');
     if (!pinned() || !copy) return;
-    const alt = copy.getBoundingClientRect().bottom + 1;
-    const wide = innerWidth > 900;
-    const tasar = panes.some((el) => el.getBoundingClientRect().bottom > (wide ? (hx.querySelector('.lx-alt')?.getBoundingClientRect().top ?? alt) : alt));
-    if (tasar) hx.classList.add('akis');
+    const wide = innerWidth > 900, son = hx.querySelector('.lx-alt');
+    const tasar = () => { const alt = copy.getBoundingClientRect().bottom + 1, sinir = wide ? (son?.getBoundingClientRect().top ?? alt) : alt; return panes.some((el) => el.getBoundingClientRect().bottom > sinir); };
+    if (!tasar()) return;
+    if (wide) for (const k of ['sik1', 'sik2', 'sik3']) {
+      hx.classList.remove('sik1', 'sik2'); hx.classList.add(k);
+      if (!tasar()) return;
+    }
+    hx.classList.remove('sik3'); hx.classList.add('akis');
   };
   let ph = -1, mod: boolean | null = null, sonGen = innerWidth, sonBoy = innerHeight;
   // --lp ve imleç konumu yalnız kullanan öğelere yazılır: bütün kahramanın stili her karede yenilenmez

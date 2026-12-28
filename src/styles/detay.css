@@ -57,7 +57,6 @@
 @media (max-width: 960px) { .dt { grid-template-columns: minmax(0, 1fr) } .dt-s { position: static; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)) } }
 @media (max-width: 700px) { .dt-m { border-radius: 20px; margin-inline: calc(-1 * var(--gut) + 8px) } .dt-tw table { font-size: 14px } .dt-tw :is(th, td) { padding: 9px 10px } .dt-ay li { grid-template-columns: 82px minmax(0, 1fr) auto; font-size: 13.5px; gap: 8px } }
 .dt-ind { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; margin: 18px 0 }
-.gd-t { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 18px } .gd-t .btn { font-size: 14.5px }
 .prose a.trm { color: inherit; text-decoration: underline dotted; text-underline-offset: 4px; text-decoration-color: var(--acc) } .prose a.trm:hover { color: var(--acc-ink) }
 .t-ara { display: grid; gap: 8px; margin: 0 0 14px; font-size: 14.5px } .t-ara img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 10px; background: #fff } .t-ara a { color: var(--acc-ink) }
 @media (min-width: 701px) { .dt-tw :is(th, td) { padding-inline: 8px } .dt-tw table { font-size: 14.5px } }

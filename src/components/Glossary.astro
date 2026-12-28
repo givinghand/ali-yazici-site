@@ -35,7 +35,7 @@ const toolAd = (s: string) => toolText(tools.find((x) => x.slug === s)!, lang).n
   <header class="phead wrap">
     <p class="kicker">{T('Sözlük', 'Glossary')}</p>
     <h1 style="font-size:clamp(34px,5.4vw,72px)">{AD}</h1>
-    <p class="lede">{T('Aradığınız terimi yazın. Her sayfada anlamını, örneğini, sık yapılan hatayı ve şantiyede işinize yarayacak bir püf noktasını bulursunuz.', 'Type the term you are looking for. Each page gives its meaning, an example, a common mistake and a tip you can use on site.')} <a class="link" href={href('/rehber', lang)}>{T('Rehbere dön', 'Back to the guide')}</a></p>
+    <p class="lede">{T('Aradığınız terimi yazın. Her sayfada anlamını, örneğini, sık yapılan hatayı ve şantiyede işinize yarayacak bir püf noktasını bulursunuz.', 'Type the term you are looking for. Each page gives its meaning, an example, a common mistake and a tip you can use on site.')}</p>
   </header>
   </PageStage>
   <section class="wrap gl" style="padding-bottom:clamp(64px,8vw,120px)">
@@ -43,7 +43,7 @@ const toolAd = (s: string) => toolText(tools.find((x) => x.slug === s)!, lang).n
     <div class="ara-durum" data-for="#terms" data-birim={T('terim', 'terms')} data-birim1={T('terim', 'term')}><b role="status">{T(`Toplam ${toplam} terim`, `All ${toplam} terms`)}</b><button type="button" data-is="konu" hidden>{T('Tüm konularda ara', 'Search all topics')}</button><button type="button" data-is="sil" hidden>{T('Aramayı temizle', 'Clear search')}</button></div>
     <div class="psearch-none" hidden>
       <p>{T('Bu yazımla kayıt bulamadık. Kısaltmayı veya kelimenin yalnız bir bölümünü deneyin.', 'We found no entry for this spelling. Try the abbreviation or just part of the word.')}</p>
-      <ul><li><a class="link" href={href('/yazilar', lang)}>{T('Yazılar', 'Posts')}</a></li><li><a class="link" href={href('/rehber', lang)}>{T('Rehber', 'Guide')}</a></li><li><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a></li></ul>
+      <ul><li><a class="link" href={href('/yazilar', lang)}>{T('Yazılar', 'Posts')}</a></li><li><a class="link" href={href('/araclar', lang)}>{T('Araçlar', 'Tools')}</a></li></ul>
     </div>
     <nav class="gl-nav" aria-label={T('Bölümler', 'Sections')}>{gruplar.map((g) => <a href={`#${g.id}`} data-g={g.id}>{g.ad} <small>{g.n}</small></a>)}</nav>
     <div id="terms" data-liste data-toplam={toplam}>

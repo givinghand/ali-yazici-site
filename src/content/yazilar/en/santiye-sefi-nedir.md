@@ -88,11 +88,11 @@ A site manager who thinks about tomorrow while writing tonight’s report starts
 |---|---|---|
 | 07:30 | Site walk, crane and pump confirmed | Day plan corrected |
 | 08:00 | 15-minute meeting with crew leaders | Who, where, how many |
-| 09:00 | Check of the block B level 4 slab | [Pre-pour check form](/sablonlar/beton-dokum-onay-formu.xlsx) |
+| 09:00 | Check of the block B level 4 slab | [Pre-pour check form](/sablonlar/concrete-pour-approval.xlsx) |
 | 11:00 | Joint measurement with the technical office | Signed measurement sheet |
 | 13:30 | Pour starts, samples taken | Delivery notes and cube numbers |
-| 15:30 | Materials and crews confirmed for tomorrow | [3-week look-ahead](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) updated |
-| 17:00 | Daily report | [Daily report](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx) signed |
+| 15:30 | Materials and crews confirmed for tomorrow | [3-week look-ahead](/sablonlar/three-week-look-ahead.xlsx) updated |
+| 17:00 | Daily report | [Daily report](/sablonlar/daily-site-report.xlsx) signed |
 
 ## Documents they use
 
@@ -142,4 +142,4 @@ Usually not; the technical office does. But the site manager provides site measu
 **Can a new graduate become a site manager?**
 On small projects, yes, but most firms expect a few years as a site engineer first. Learning the construction sequence and subcontractor management on site is the foundation of the role.
 
-**[Download the 3-week look-ahead template (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [All templates](/en/templates)
+**[Download the 3-week look-ahead template (.xlsx)](/sablonlar/three-week-look-ahead.xlsx)** · [All templates](/en/templates)

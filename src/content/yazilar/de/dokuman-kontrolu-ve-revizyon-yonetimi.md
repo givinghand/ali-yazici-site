@@ -87,4 +87,4 @@ Das hängt von den Belegen über Verteilung und Rückholung ab. Wurde die gülti
 
 Wie man auf der Baustelle täglich aufzeichnet, steht unter [Bautagesbericht schreiben](/de/posts/daily-site-report-guide).
 
-**[RFI-Liste und Dokumentenverzeichnis herunterladen (.xlsx)](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx)** · [Alle Vorlagen](/de/templates)
+**[RFI-Liste und Dokumentenverzeichnis herunterladen (.xlsx)](/sablonlar/rfi-and-document-log.xlsx)** · [Alle Vorlagen](/de/templates)

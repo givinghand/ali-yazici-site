@@ -1,13 +1,20 @@
-// Ücretsiz Excel şablonları (/sablonlar, /en/templates). Dosyalar public/sablonlar/ altında; tamamını scripts/sablonlar.py üretir (<ad>.xlsx örnekli, <ad>-bos.xlsx boş).
+// Ücretsiz Excel şablonları (/sablonlar, /en/templates). Dosyalar public/sablonlar/ altında; tamamını scripts/sablonlar.py üretir.
+// Her şablon 2 dilde, örnekli ve boş: Türkçe <ad>.xlsx, <ad>-bos.xlsx; İngilizce <en-ad>.xlsx, <en-ad>-blank.xlsx. Türkçe sayfadan Türkçe, öteki dillerden İngilizce dosya iner.
 // post: ilgili yazının Türkçe adı.
 // Sayfa listesi sablon-sayfalar.json (sablonlar.py yazar), ekran görüntüleri sablon-gorsel.json (sablon-gorsel.py yazar), ayrıntı metinleri sablon-detay.ts
 import { ui, type Lang } from '../i18n';
+import { SABLON_EN } from './adresler';
 export type Sablon = { file: string; post?: string; tr: [string, string]; en: [string, string] };
 // Şablonun seçili dildeki adı ve açıklaması (ek dillerde İngilizce kayıt çevrilir)
 export const sablonText = (x: Sablon, lang: Lang): [string, string] => (lang === 'tr' ? x.tr : [ui(lang, x.en[0]), ui(lang, x.en[1])]);
-export const SURUM = '3.0', SURUM_TARIH = '2026-12-22';
+// Sayfa diline göre indirilecek dosyalar ve önizleme görsellerinin ortak adı
+export const sablonDosya = (x: Sablon, lang: Lang) => {
+  const id = x.file.slice(0, -5), tr = lang === 'tr', ad = tr ? id : SABLON_EN[id];
+  return { ornek: `/sablonlar/${ad}.xlsx`, bos: `/sablonlar/${ad}${tr ? '-bos' : '-blank'}.xlsx`, gorsel: `/sablonlar/onizleme/${ad}` };
+};
+export const SURUM = '4.0', SURUM_TARIH = '2026-12-28';
 export const SABLONLAR: Sablon[] = [
-  { file: 'hakedis-icmal-sablonu.xlsx', post: 'hakedis-nedir', tr: ['Hakediş icmal şablonu', 'Kapak, icmal, yeşil defter, metraj, ataşman, fiyat farkı, ihzarat ve kesintiler tek dosyada bağlı. Hakediş numarasını seçince bütün sayfalar o hakedişe döner.'], en: ['Progress payment file', 'Cover, summary, measurement book, take-off, site records, price adjustment and deductions linked in one file. Choose the payment number and every sheet follows.'] },
+  { file: 'hakedis-icmal-sablonu.xlsx', post: 'hakedis-nedir', tr: ['Hakediş icmal şablonu', 'Ön kapak, arka kapak, icmal, yeşil defter ve kesintiler tek dosyada bağlı. Hakediş numarasını seçince toplam, önceki ve bu hakediş yan yana çıkar.'], en: ['Progress payment file', 'Cover, payment certificate, summary, measurement book and deductions linked in one file. Choose the payment number to see the total, the previous and the current payment side by side.'] },
   { file: 'gunluk-santiye-raporu-sablonu.xlsx', post: 'gunluk-santiye-raporu-nasil-yazilir', tr: ['Günlük şantiye raporu şablonu', 'Personel, makine, imalat, malzeme ve bekleme kayıtlarını tutar. Tarihi seçince o günün imzalık raporu, ay sonunda da adam-saat özeti çıkar.'], en: ['Daily site report', 'Keeps labour, plant, work, deliveries and stoppages. Choose a date for that day’s report to sign, and read person-hours by month.'] },
   { file: 'nakit-akisi-s-egrisi-sablonu.xlsx', post: 'nakit-akisi-ve-s-egrisi', tr: ['Nakit akışı ve S-eğrisi şablonu', 'Tahsilat ve ödeme vadelerini avans, teminat, KDV ve tevkifatla birlikte hesaplar. Hangi ay ne kadar para gerektiğini ve faizini gösterir.'], en: ['Cash flow and S-curve', 'Works out receipts and payments with advance, retention, VAT and withholding. Shows how much cash is needed in which month, and the interest.'] },
   { file: 'birim-fiyat-analizi-sablonu.xlsx', post: 'birim-fiyat-analizi-nasil-yapilir', tr: ['Birim fiyat analizi şablonu', '6 analiz sayfası, ortak rayiç listesi, işçi ve makine maliyeti hesabı. Üretim düşer ya da malzeme artarsa birim fiyatın ne olacağını da verir.'], en: ['Unit rate analysis', '6 analysis sheets, one price list and the daily cost of labour and plant. Also shows the rate if output drops or material goes up.'] },

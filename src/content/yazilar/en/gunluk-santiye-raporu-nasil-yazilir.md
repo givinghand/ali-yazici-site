@@ -113,4 +113,4 @@ Not always mandatory, but a strong habit. Work that will be covered up (services
 **How long should daily reports be kept?**
 At least until the final account and final acceptance are complete, and usually longer in case of disputes. The close-out steps are in [final account and acceptance](/en/posts/final-account-and-acceptance).
 
-**[Download the daily site report template (.xlsx)](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx)** · [All templates](/en/templates)
+**[Download the daily site report template (.xlsx)](/sablonlar/daily-site-report.xlsx)** · [All templates](/en/templates)

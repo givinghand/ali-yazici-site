@@ -88,11 +88,11 @@ Wer beim Abendbericht schon an morgen denkt, geht am nächsten Tag mit 1:0 auf d
 |---|---|---|
 | 07:30 | Rundgang, Kran und Pumpe bestätigt | Tagesplan korrigiert |
 | 08:00 | 15 Minuten mit den Kolonnenführern | Wer, wo, wie viele |
-| 09:00 | Prüfung der Decke Block B, 4. OG | [Prüfformular vor dem Betonieren](/sablonlar/beton-dokum-onay-formu.xlsx) |
+| 09:00 | Prüfung der Decke Block B, 4. OG | [Prüfformular vor dem Betonieren](/sablonlar/concrete-pour-approval.xlsx) |
 | 11:00 | Gemeinsame Messung mit dem technischen Büro | Unterschriebenes Aufmaßblatt |
 | 13:30 | Betonage beginnt, Proben entnommen | Lieferscheine und Probennummern |
-| 15:30 | Material und Kolonnen für morgen bestätigt | [3-Wochen-Vorschau](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) aktualisiert |
-| 17:00 | Bautagesbericht | [Bautagesbericht](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx) unterschrieben |
+| 15:30 | Material und Kolonnen für morgen bestätigt | [3-Wochen-Vorschau](/sablonlar/three-week-look-ahead.xlsx) aktualisiert |
+| 17:00 | Bautagesbericht | [Bautagesbericht](/sablonlar/daily-site-report.xlsx) unterschrieben |
 
 ## Genutzte Dokumente
 
@@ -142,4 +142,4 @@ Meist nicht; das macht das technische Büro. Der Bauleiter liefert aber Messunge
 **Kann man direkt nach dem Studium Bauleiter werden?**
 In kleinen Projekten ja, aber die meisten Firmen erwarten zuerst einige Jahre als Ingenieur vor Ort. Bauablauf und Umgang mit Nachunternehmern auf der Baustelle zu lernen ist die Grundlage.
 
-**[Vorlage der 3-Wochen-Vorschau herunterladen (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [Alle Vorlagen](/de/templates)
+**[Vorlage der 3-Wochen-Vorschau herunterladen (.xlsx)](/sablonlar/three-week-look-ahead.xlsx)** · [Alle Vorlagen](/de/templates)

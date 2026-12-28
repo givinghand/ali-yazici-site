@@ -87,4 +87,4 @@ It depends on the distribution and withdrawal records. If the current drawing wa
 
 For how to keep daily records on site, see [how to write a daily site report](/en/posts/daily-site-report-guide).
 
-**[Download the RFI log and document register (.xlsx)](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx)** · [All templates](/en/templates)
+**[Download the RFI log and document register (.xlsx)](/sablonlar/rfi-and-document-log.xlsx)** · [All templates](/en/templates)

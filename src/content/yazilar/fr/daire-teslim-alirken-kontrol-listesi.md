@@ -89,7 +89,7 @@ Allez-y de jour ; un mur tordu se voit à la lumière rasante. Partez de l’en
 | Salon, fenêtre ouest | L’ouvrant frotte en bas | 7 jours |
 | Cuisine, droite du plan | Prise sans courant | 3 jours |
 
-Il faut la signature des 2 parties, la date et les compteurs. Comme modèle, utilisez la [liste des réserves](/sablonlar/eksik-kusur-listesi.xlsx).
+Il faut la signature des 2 parties, la date et les compteurs. Comme modèle, utilisez la [liste des réserves](/sablonlar/snag-list.xlsx).
 
 ## Défauts cachés
 

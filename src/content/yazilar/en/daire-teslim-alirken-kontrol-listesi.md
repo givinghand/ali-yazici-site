@@ -89,7 +89,7 @@ A record that says “problem in the bathroom” binds nobody. Write the place, 
 | Living room, west window | Sash rubs at the bottom | 7 days |
 | Kitchen, right of worktop | Socket does not work | 3 days |
 
-It should carry the signatures of 2 parties, the date and the meter readings. For a ready layout you can use the [snag list template](/sablonlar/eksik-kusur-listesi.xlsx).
+It should carry the signatures of 2 parties, the date and the meter readings. For a ready layout you can use the [snag list template](/sablonlar/snag-list.xlsx).
 
 ## Hidden defects
 

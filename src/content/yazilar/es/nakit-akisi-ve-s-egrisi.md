@@ -34,7 +34,7 @@ La distancia entre ingresos y costes acumulados muestra la **necesidad de financ
 
 ### ¿Un mes o 2?
 
-En la hoja «Vade» (plazo) de la plantilla el gasto total es de 9.350.000 TL. Los cobros se toman como el 90 % del gasto del mes anterior; si tiene los importes reales, póngalos en su columna. El gasto no cambia, solo el retraso del cobro pasa de un mes a 2. La tabla trabaja por meses, no por días naturales:
+En el ejemplo el gasto total es de 9.350.000 TL. Los cobros se toman como el 90 % del gasto del mes anterior; si tiene los importes reales, use esos. El gasto no cambia, solo el retraso del cobro pasa de un mes a 2. La tabla trabaja por meses, no por días naturales:
 
 | Mes | Gasto acumulado | Déficit, cobro tras 1 mes | Déficit, cobro tras 2 meses |
 |---|---:|---:|---:|
@@ -82,4 +82,4 @@ Busque primero la causa: ¿va tarde el trabajo o ha subido el coste? El [anális
 **¿Cada cuánto se actualiza el flujo de caja?**
 Cada mes, junto con el programa y las certificaciones. En épocas de inflación alta también hay que renovar cada mes la previsión de revisión de precios.
 
-**[Descargar la plantilla de flujo de caja y curva S (.xlsx)](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx)** · [Todas las plantillas](/es/templates)
+**[Descargar la plantilla de flujo de caja y curva S (.xlsx)](/sablonlar/cash-flow-s-curve.xlsx)** · [Todas las plantillas](/es/templates)

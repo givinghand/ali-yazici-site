@@ -34,7 +34,7 @@ Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projen
 
 ### 1 ay mı, 2 ay mı?
 
-Şablonun “Vade” sayfasındaki örnekte toplam harcama 9.350.000 TL. Bu sayfada tahsilat, önceki dönemin harcama tutarının %90'ı alınarak temsil ediliyor; elinizde hakediş tutarları varsa ayrı sütuna onları yazın. Harcama hiç değişmeden yalnızca tahsilat gecikmesi 1 aydan 2 aya çıkıyor. Tablo ay bazında çalışır, gün gün takvim hesabı yapmaz:
+Örnekte toplam harcama 9.350.000 TL. Tahsilat, önceki dönemin harcama tutarının %90'ı alınarak temsil ediliyor; elinizde hakediş tutarları varsa onları kullanın. Harcama hiç değişmeden yalnızca tahsilat gecikmesi 1 aydan 2 aya çıkıyor. Tablo ay bazında çalışır, gün gün takvim hesabı yapmaz:
 
 | Ay | Birikimli harcama | Açık, tahsilat 1 ay sonra | Açık, tahsilat 2 ay sonra |
 |---|---:|---:|---:|

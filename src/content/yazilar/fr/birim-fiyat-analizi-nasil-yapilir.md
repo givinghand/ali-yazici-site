@@ -54,7 +54,7 @@ Les chiffres sont des valeurs d’exemple pour montrer la méthode ; remplacez-
 | Frais généraux et marge | 25 % | 231,98 |
 | **Prix unitaire (hors TVA)** | | **1 159,92** |
 
-Changez maintenant une hypothèse : si l’équipe pose **12 m²** par jour au lieu de 16, la main-d’œuvre monte à 475 TL et le prix unitaire à **1 312,81 TL**, soit environ **13 %** de plus. Dans la feuille « Analiz 1 » du modèle, ces 2 résultats sont en H41 (16 m²/jour) et G45 (12 m²/jour), et l’écart de **152,89 TL/m²** en H45.
+Changez maintenant une hypothèse : si l’équipe pose **12 m²** par jour au lieu de 16, la main-d’œuvre monte à 475 TL et le prix unitaire à **1 312,81 TL**, soit environ **13 %** de plus. Dans la feuille « Analysis 1 » du modèle, ces 2 résultats sont en H41 (16 m²/jour) et G45 (12 m²/jour), et l’écart de **152,89 TL/m²** en H45.
 
 La première question sur l’offre d’un sous-traitant devrait donc être : « Combien de m² par jour avez-vous comptés, et sur quel chantier l’avez-vous mesuré ? » Si la réponse est un chiffre et un nom de chantier, votre interlocuteur connaît son métier. Si c’est « ne vous inquiétez pas, on y arrivera », le prix a été fait de la même façon.
 
@@ -82,7 +82,7 @@ Les 25 % du tableau sont une seule ligne appliquée au **coût direct** de 927,
 
 J’ai monté cette analyse dans Excel avec 3 postes de plus, une liste de prix, les coûts de main-d’œuvre et de matériel et une comparaison des offres de fournisseurs. Les cellules orange sont à saisir ; changez le rendement, les prix ou les frais généraux et le prix unitaire et le tableau de sensibilité suivent :
 
-**[Télécharger le modèle d’analyse de prix unitaire (.xlsx)](/sablonlar/birim-fiyat-analizi-sablonu.xlsx)**
+**[Télécharger le modèle d’analyse de prix unitaire (.xlsx)](/sablonlar/unit-rate-analysis.xlsx)**
 
 ## Liste de contrôle
 

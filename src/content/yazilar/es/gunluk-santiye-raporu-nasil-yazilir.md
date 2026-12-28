@@ -113,4 +113,4 @@ No siempre es obligatorio, pero es una buena costumbre. Lo que va a quedar tapad
 **¿Cuánto tiempo se guardan los partes?**
 Al menos hasta cerrar la liquidación y la recepción definitiva, y normalmente más por si hay disputas. Los pasos de cierre están en [liquidación final y recepción](/es/posts/final-account-and-acceptance).
 
-**[Descargar la plantilla de parte diario (.xlsx)](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx)** · [Todas las plantillas](/es/templates)
+**[Descargar la plantilla de parte diario (.xlsx)](/sablonlar/daily-site-report.xlsx)** · [Todas las plantillas](/es/templates)

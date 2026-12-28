@@ -3,6 +3,7 @@
 import type { Gorsel, S } from '../lib/gorsel';
 import { href, type Lang } from '../i18n';
 import { ASRS_SVG } from './asrs-tip';
+import { SABLON_EN } from './adresler';
 
 export const YAZI_GORSEL: Record<string, Gorsel> = {
   koridor: {
@@ -79,7 +80,7 @@ export const YAZI_SVG: Record<string, (t: T, lang: Lang) => string> = {
       + `<text x="170" y="12" text-anchor="middle" class="b krt">${t(['kritik yol: 15 gün', 'critical path: 15 days'])}</text><text x="128" y="126">${t(['D: 4 gün bolluk', 'D: 4 days of float'])}</text>`);
     return sar(ad, s, `<ul class="gr-lj"><li><i class="s1"></i>${t(['Kritik iş, bolluk 0', 'Critical activity, zero float'])}</li><li><i class="s2"></i>${t(['Bolluğu olan iş', 'Activity with float'])}</li></ul>`);
   },
-  // S eğrisi: plan ve tahsilat yazıdaki Vade örneğinden (tahsilat = önceki ayın birikimli harcamasının %90'ı)
+  // S eğrisi: plan ve tahsilat yazıdaki örnekten (tahsilat = önceki ayın birikimli harcamasının %90'ı)
   segri: (t) => {
     const pl = [0, 200, 650, 1450, 2650, 4150, 5650, 6950, 7950], ge = [0, 180, 600, 1350, 2480, 3900, 5350], ta = [0, 0, ...pl.slice(1, 8).map((v) => v * 0.9)];
     const X = (i: number) => 34 + i * 36, Y = (v: number) => 186 - (v / 8000) * 160;
@@ -96,13 +97,13 @@ export const YAZI_SVG: Record<string, (t: T, lang: Lang) => string> = {
     return `<figure class="gr"><p class="gr-h">${t(['Aynı bina, 2 kapsam: 1.500 m²', 'One building, 2 scopes: 1,500 m²'])}</p><div class="gr-iki"><div><h4>${t(['Kaba yapı hesabı', 'Frame estimate'])}</h4><p class="bd">${t(['9.964.411 TL', 'TRY 9,964,411'])}</p>${li(k.map((s, i) => [s, i === 0]))}<a class="btn" href="${href('/araclar/kaba-yapi-maliyet', lang)}/#?a=1500&amp;k=5&amp;fiyat=2026-11">${t(['Kaba yapı aracını aç', 'Open the frame tool'])}</a></div><div><h4>${t(['Yapı yaklaşık maliyeti', 'Official building cost'])}</h4><p class="bd">${t(['31.575.000 TL', 'TRY 31,575,000'])}</p>${li(k.map((s, i) => [s, i < 4]))}<a class="btn" href="${href('/araclar/yapi-yaklasik-maliyet', lang)}/#?g=III.B&amp;a=1500">${t(['Yapı maliyeti aracını aç', 'Open the building cost tool'])}</a></div></div><p class="gr-n">${t(['Tutarlar KDV hariçtir.', 'Amounts exclude VAT.'])}</p></figure>`;
   },
   // İlk hafta paketi: tek kontrol listesi
-  paket: (t) => {
+  paket: (t, lang) => {
     const d: [S, S, S, string][] = [
       [['Bir katın duvarlarını ölç, kapı boşluklarını düş', 'Measure the walls of one floor, deduct door openings'], ['Metraj', 'Take-off'], ['Metraj cetveli', 'Take-off sheet'], 'metraj-cetveli-sablonu'],
       [['Paftalar arasında uyuşmayan bir ölçüyü sor', 'Ask about a dimension that differs between drawings'], ['Doküman kontrolü', 'Document control'], ['RFI ve doküman listesi', 'RFI and document register'], 'rfi-ve-dokuman-kayit-listesi'],
       [['Duvarın birim fiyatını girdilerinden kur', "Build the wall's unit rate from its inputs"], ['Keşif ve maliyet', 'Estimating'], ['Birim fiyat analizi', 'Unit rate analysis'], 'birim-fiyat-analizi-sablonu'],
       [['Sahada ölç, ataşmanla karşılaştır', 'Measure on site, compare with the measurement sheet'], ['Metraj ve hakediş', 'Take-off and payment'], ['Metraj cetveli, 2. ölçüm sütunu', 'Take-off sheet, second-measurement column'], 'metraj-cetveli-sablonu'],
       [['Kümülatif hakedişi doldur, neti açıkla', 'Fill in the cumulative payment, explain the net amount'], ['Hakediş', 'Payment'], ['Hakediş icmali', 'Payment summary'], 'hakedis-icmal-sablonu']];
-    return `<div data-kl-bar></div><ul class="kl">${d.map(([is, gorev, dosya, f], i) => `<li><label><input type="checkbox"><span><b>${t(['%. gün', 'Day %']).replace('%', String(i + 1))}</b> ${t(is)}<small>${t(['Görev', 'Job'])}: ${t(gorev)}</small></span></label><a href="/sablonlar/${f}.xlsx">${t(dosya)} (.xlsx)</a></li>`).join('')}</ul>`;
+    return `<div data-kl-bar></div><ul class="kl">${d.map(([is, gorev, dosya, f], i) => `<li><label><input type="checkbox"><span><b>${t(['%. gün', 'Day %']).replace('%', String(i + 1))}</b> ${t(is)}<small>${t(['Görev', 'Job'])}: ${t(gorev)}</small></span></label><a href="/sablonlar/${lang === 'tr' ? f : SABLON_EN[f]}.xlsx">${t(dosya)} (.xlsx)</a></li>`).join('')}</ul>`;
   },
 };

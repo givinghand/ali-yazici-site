@@ -90,4 +90,4 @@ Bleibt die Kostenleistung gleich, gilt EAC = BAC ÷ CPI. BAC ist das Gesamtbudge
 **Lohnt sich EVM bei kleinen Projekten?**
 Vereinfacht ja. PV, EV und AC monatlich für einige Hauptpositionen zu verfolgen, reicht, um Probleme früh zu sehen. Als Planwert kann die [S-Kurve](/de/posts/cash-flow-and-s-curve) dienen.
 
-**[Vorlage für den Fertigstellungswert (EVM) herunterladen (.xlsx)](/sablonlar/kazanilmis-deger-evm-sablonu.xlsx)** · [Alle Vorlagen](/de/templates)
+**[Vorlage für den Fertigstellungswert (EVM) herunterladen (.xlsx)](/sablonlar/earned-value-evm.xlsx)** · [Alle Vorlagen](/de/templates)

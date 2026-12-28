@@ -87,4 +87,4 @@ Cela dépend des preuves de diffusion et de retrait. Si le plan en vigueur a ét
 
 Pour tenir les relevés quotidiens du chantier, voyez [rédiger un rapport journalier](/fr/posts/daily-site-report-guide).
 
-**[Télécharger le journal des RFI et le registre des documents (.xlsx)](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx)** · [Tous les modèles](/fr/templates)
+**[Télécharger le journal des RFI et le registre des documents (.xlsx)](/sablonlar/rfi-and-document-log.xlsx)** · [Tous les modèles](/fr/templates)

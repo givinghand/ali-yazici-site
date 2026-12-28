@@ -90,4 +90,4 @@ Si sigue el mismo rendimiento de coste, EAC = BAC ÷ CPI. BAC es el presupuesto 
 **¿Sirve el EVM en obras pequeñas?**
 De forma simplificada, sí. Basta con seguir cada mes PV, EV y AC de unas pocas partidas principales para ver pronto los problemas. La [curva S](/es/posts/cash-flow-and-s-curve) puede servir como valor planificado.
 
-**[Descargar la plantilla de valor ganado (EVM) (.xlsx)](/sablonlar/kazanilmis-deger-evm-sablonu.xlsx)** · [Todas las plantillas](/es/templates)
+**[Descargar la plantilla de valor ganado (EVM) (.xlsx)](/sablonlar/earned-value-evm.xlsx)** · [Todas las plantillas](/es/templates)

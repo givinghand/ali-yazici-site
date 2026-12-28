@@ -65,7 +65,7 @@ const ex = o && {
   h: T(o.tr.h, o.en.h), p: T(o.tr.p, o.en.p), s: T(o.tr.s, o.en.s),
   th: o.en.th.map((b, i) => T(o.tr.th[i], b)),
   rows: o.en.tr.map((r, i) => r.map((b, j) => num(ox(o.tr.tr[i][j], b)).replace(/(\d) (?=[€$]|m²|м²|م²)/g, '$1\u00a0'))),
-  links: o.en.l.map(([b, u], i) => [T(o.tr.l[i][0], b), u.endsWith('.xlsx') ? B + u : href(u, lang)]),
+  links: o.en.l.map(([b, u], i) => [T(o.tr.l[i][0], b), u.endsWith('.xlsx') ? B + (tr ? o.tr.l[i][1] : u) : href(u, lang)]),
 };
 const cizim = ORNEK_GORSEL[s] && gorselHtml(ORNEK_GORSEL[s], ([a, b]) => num(ox(a, b)).replace(/(\d) (?=[€$]|m²|м²|م²)/g, '$1\u00a0'));
 const title = `${e.project || e.org}`;

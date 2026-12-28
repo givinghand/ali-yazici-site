@@ -113,4 +113,4 @@ Nicht immer vorgeschrieben, aber eine gute Gewohnheit. Arbeit, die verdeckt wird
 **Wie lange sollte man die Berichte aufbewahren?**
 Mindestens bis Schlussrechnung und endgültige Abnahme erledigt sind, wegen möglicher Streitfälle meist länger. Die Schritte zum Abschluss stehen unter [Schlussrechnung und Abnahme](/de/posts/final-account-and-acceptance).
 
-**[Vorlage Bautagesbericht herunterladen (.xlsx)](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx)** · [Alle Vorlagen](/de/templates)
+**[Vorlage Bautagesbericht herunterladen (.xlsx)](/sablonlar/daily-site-report.xlsx)** · [Alle Vorlagen](/de/templates)

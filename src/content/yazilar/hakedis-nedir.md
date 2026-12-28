@@ -72,13 +72,13 @@ Kesinti oranları her sözleşmede farklıdır. Göndermeden önce bakılacak no
 
 ### Hazır şablon
 
-Kapağı, icmali, yeşil defteri, metrajı, ataşmanları, fiyat farkını, ihzaratı ve kesintileri birbirine bağlı bir hakediş dosyası hazırladım. Turuncu hücrelere kendi pozlarınızı, birim fiyatlarınızı ve sözleşmenizdeki oranları girin; ölçüyü metraja yazınca tutar hakediş raporuna kadar taşınır. Hangi kesintinin uygulanacağını sözleşmeden siz okursunuz:
+Ön kapağı, arka kapağı, icmali, yeşil defteri ve kesintileri birbirine bağlı bir hakediş dosyası hazırladım. Turuncu hücrelere kendi pozlarınızı, birim fiyatlarınızı ve sözleşmenizdeki oranları girin; ölçüyü metraja yazınca tutar arka kapağa kadar taşınır. Hangi kesintinin uygulanacağını sözleşmeden siz okursunuz:
 
 **[Hakediş icmal şablonunu indir (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
 
-Örnekteki 3. hakedişte yapılan iş, ihzarat ve fiyat farkından önceki hakedişler düşülür; bu hakedişin tutarı 4.091.334,84 TL olur. KDV eklenip 1.275.255,72 TL kesinti düşülünce ödenecek tutar 3.634.346,09 TL çıkar. Fiyat farkını ayrıca kontrol etmek için aynı dönemi [fiyat farkı aracında](/araclar/fiyat-farki) hesaplayabilirsiniz.
+Örnekteki 3. hakedişte bugüne kadarki toplamdan önceki hakedişlerin toplamı düşülür; bu hakedişin tutarı 4.979.824,40 TL olur. KDV eklenip 1.667.640,80 TL kesinti düşülünce ödenecek tutar 4.308.148,48 TL çıkar. Fiyat farkını ayrıca kontrol etmek için aynı dönemi [fiyat farkı aracında](/araclar/fiyat-farki) hesaplayabilirsiniz.
 
-<table class="net"><thead><tr><th>Kapaktaki satır</th><th>Tutar</th></tr></thead><tbody><tr><td>Bu hakedişin tutarı</td><td>4.091.334,84 TL</td></tr><tr><td>KDV</td><td>+818.266,97 TL</td></tr><tr><td>Kesintiler</td><td>−1.275.255,72 TL</td></tr><tr class="son"><td>Ödenecek net tutar</td><td>3.634.346,09 TL</td></tr></tbody></table>
+<table class="net"><thead><tr><th>Arka kapaktaki satır</th><th>Tutar</th></tr></thead><tbody><tr><td>Bu hakedişin tutarı</td><td>4.979.824,40 TL</td></tr><tr><td>KDV</td><td>+995.964,88 TL</td></tr><tr><td>Kesintiler</td><td>−1.667.640,80 TL</td></tr><tr class="son"><td>Ödenecek net tutar</td><td>4.308.148,48 TL</td></tr></tbody></table>
 
 ## Hakediş dosyası
 

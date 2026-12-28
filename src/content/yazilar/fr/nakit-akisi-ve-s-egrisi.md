@@ -34,7 +34,7 @@ L’écart entre recettes cumulées et coûts cumulés montre le **besoin de fin
 
 ### Un mois ou 2 ?
 
-Sur la feuille « Vade » (délai) du modèle, la dépense totale est de 9 350 000 TL. Les encaissements sont pris à 90 % de la dépense du mois précédent ; si vous avez les vrais montants, saisissez-les dans la colonne prévue. La dépense reste la même, seul le délai passe d’un mois à 2. Le tableau compte en mois, pas en jours calendaires :
+Dans l’exemple, la dépense totale est de 9 350 000 TL. Les encaissements sont pris à 90 % de la dépense du mois précédent ; si vous avez les vrais montants, prenez-les. La dépense reste la même, seul le délai passe d’un mois à 2. Le tableau compte en mois, pas en jours calendaires :
 
 | Mois | Dépense cumulée | Découvert, encaissé après 1 mois | Découvert, encaissé après 2 mois |
 |---|---:|---:|---:|
@@ -82,4 +82,4 @@ Cherchez d’abord la cause : le travail est-il en retard, ou le coût a-t-il a
 **À quel rythme mettre la trésorerie à jour ?**
 Chaque mois, avec le planning et les paiements. En période de forte inflation, la prévision de révision de prix doit aussi être refaite chaque mois.
 
-**[Télécharger le modèle de trésorerie et courbe en S (.xlsx)](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx)** · [Tous les modèles](/fr/templates)
+**[Télécharger le modèle de trésorerie et courbe en S (.xlsx)](/sablonlar/cash-flow-s-curve.xlsx)** · [Tous les modèles](/fr/templates)

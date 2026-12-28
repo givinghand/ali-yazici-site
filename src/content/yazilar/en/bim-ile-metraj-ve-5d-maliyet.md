@@ -39,7 +39,7 @@ The example slab is 12.00 × 8.00 m. In revision A it is 15 cm thick. In revisio
 | Soffit formwork (m²) | 96.00 | 96.00 | 96.00 | 93.00 | +3.00 |
 | Shaft edge formwork (m²) | 0.00 | 0.00 | 0.00 | 1.26 | −1.26 |
 
-In revision A the model and the manual measurement agree; the error only shows in B. Concrete is 3% too high and the edge formwork is missing entirely. If the floor repeats 12 times the difference is 6.48 m³ of concrete. The comparison should therefore be made **item by item and at every revision**, not on the total. Use the [take-off sheet](/sablonlar/metraj-cetveli-sablonu.xlsx) for the manual measurement and the [structural frame tool](/en/tools/structural-frame-cost) to see whether concrete and formwork ratios are reasonable. Errors hide behind each other in the total; one over, one under, and the sum looks innocent.
+In revision A the model and the manual measurement agree; the error only shows in B. Concrete is 3% too high and the edge formwork is missing entirely. If the floor repeats 12 times the difference is 6.48 m³ of concrete. The comparison should therefore be made **item by item and at every revision**, not on the total. Use the [take-off sheet](/sablonlar/quantity-take-off-sheet.xlsx) for the manual measurement and the [structural frame tool](/en/tools/structural-frame-cost) to see whether concrete and formwork ratios are reasonable. Errors hide behind each other in the total; one over, one under, and the sum looks innocent.
 
 ## Classification
 
@@ -79,4 +79,4 @@ Besides modelling tools such as Revit, Tekla and Archicad, Navisworks, Solibri o
 **Where should the technical office start with BIM?**
 With the concrete volume of a single slab. Compare the model quantity with the drawing, turn the difference into a rule, then add floors and blocks. The rules of manual take-off are in [accuracy in quantity take-off](/en/posts/quantity-takeoff-accuracy).
 
-**[Download the take-off sheet (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: enter the model quantity as the first measurement and the manual one as the second; the file works out the difference.
+**[Download the take-off sheet (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)**: enter the model quantity as the first measurement and the manual one as the second; the file works out the difference.

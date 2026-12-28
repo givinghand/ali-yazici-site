@@ -1,310 +1,650 @@
 {
  "hakedis-icmal-sablonu": {
-  "ana": [
-   1400,
-   868
-  ],
-  "sayfalar": [
-   [
-    "Hakediş raporu",
+  "tr": {
+   "ana": [
     1400,
-    1540
+    868
    ],
-   [
-    "Yeşil defter",
-    2000,
-    1079
+   "sayfalar": [
+    [
+     "Ön kapak",
+     1400,
+     1989
+    ],
+    [
+     "Arka kapak",
+     1400,
+     2004
+    ],
+    [
+     "İcmal",
+     2000,
+     847
+    ],
+    [
+     "Yeşil defter",
+     2000,
+     838
+    ]
    ],
-   [
-    "Kesintiler",
-    2000,
-    918
+   "yakin": [
+    4,
+    1240,
+    262
    ]
-  ],
-  "yakin": [
-   2,
-   1240,
-   262
-  ]
+  },
+  "en": {
+   "ana": [
+    1400,
+    868
+   ],
+   "sayfalar": [
+    [
+     "Cover",
+     1400,
+     1989
+    ],
+    [
+     "Payment certificate",
+     1400,
+     2004
+    ],
+    [
+     "Summary",
+     2000,
+     847
+    ],
+    [
+     "Measurement book",
+     2000,
+     846
+    ]
+   ],
+   "yakin": [
+    4,
+    1240,
+    262
+   ]
+  }
  },
  "gunluk-santiye-raporu-sablonu": {
-  "ana": [
-   1400,
-   868
-  ],
-  "sayfalar": [
-   [
-    "Günlük rapor",
+  "tr": {
+   "ana": [
     1400,
-    2230
+    868
    ],
-   [
-    "Aylık özet",
-    1400,
-    1555
+   "sayfalar": [
+    [
+     "Günlük rapor",
+     1400,
+     2001
+    ],
+    [
+     "Aylık özet",
+     1400,
+     1957
+    ],
+    [
+     "Bekleme",
+     2000,
+     544
+    ]
    ],
-   [
-    "Bekleme",
-    2000,
-    544
+   "yakin": [
+    1,
+    1240,
+    260
    ]
-  ],
-  "yakin": [
-   1,
-   1240,
-   250
-  ]
+  },
+  "en": {
+   "ana": [
+    1400,
+    868
+   ],
+   "sayfalar": [
+    [
+     "Daily report",
+     1400,
+     1986
+    ],
+    [
+     "Monthly summary",
+     1400,
+     1981
+    ],
+    [
+     "Stoppages",
+     2000,
+     544
+    ]
+   ],
+   "yakin": [
+    1,
+    1240,
+    260
+   ]
+  }
  },
  "nakit-akisi-s-egrisi-sablonu": {
-  "ana": [
-   1400,
-   868
-  ],
-  "sayfalar": [
-   [
-    "Özet",
+  "tr": {
+   "ana": [
     1400,
-    1629
+    868
    ],
-   [
-    "Nakit akışı",
-    2000,
-    856
+   "sayfalar": [
+    [
+     "Özet",
+     1400,
+     2007
+    ],
+    [
+     "Nakit akışı",
+     1400,
+     967
+    ],
+    [
+     "S-eğrisi",
+     1400,
+     2004
+    ]
    ],
-   [
-    "Vade",
-    2000,
-    1082
+   "yakin": [
+    2,
+    1240,
+    236
    ]
-  ],
-  "yakin": [
-   2,
-   1240,
-   236
-  ]
+  },
+  "en": {
+   "ana": [
+    1400,
+    868
+   ],
+   "sayfalar": [
+    [
+     "Summary",
+     1400,
+     2007
+    ],
+    [
+     "Cash flow",
+     1400,
+     967
+    ],
+    [
+     "S-curve",
+     1400,
+     2004
+    ]
+   ],
+   "yakin": [
+    2,
+    1240,
+    236
+   ]
+  }
  },
  "birim-fiyat-analizi-sablonu": {
-  "ana": [
-   1400,
-   868
-  ],
-  "sayfalar": [
-   [
-    "Analiz 1",
+  "tr": {
+   "ana": [
     1400,
-    1737
+    868
    ],
-   [
-    "Özet",
-    2000,
-    971
+   "sayfalar": [
+    [
+     "Analiz 1",
+     1400,
+     1992
+    ],
+    [
+     "Özet",
+     1400,
+     961
+    ],
+    [
+     "Rayiç",
+     2000,
+     815
+    ]
    ],
-   [
-    "Teklif karşılaştırma",
-    2000,
-    647
+   "yakin": [
+    1,
+    1240,
+    250
    ]
-  ],
-  "yakin": [
-   1,
-   1240,
-   292
-  ]
+  },
+  "en": {
+   "ana": [
+    1400,
+    868
+   ],
+   "sayfalar": [
+    [
+     "Analysis 1",
+     1400,
+     1982
+    ],
+    [
+     "Summary",
+     1400,
+     961
+    ],
+    [
+     "Prices",
+     2000,
+     815
+    ]
+   ],
+   "yakin": [
+    1,
+    1240,
+    250
+   ]
+  }
  },
  "metraj-cetveli-sablonu": {
-  "ana": [
-   1400,
-   522
-  ],
-  "sayfalar": [
-   [
-    "Metraj",
-    2000,
-    745
+  "tr": {
+   "ana": [
+    1400,
+    524
    ],
-   [
-    "Beton ve kalıp",
-    2000,
-    754
+   "sayfalar": [
+    [
+     "Metraj",
+     2000,
+     748
+    ],
+    [
+     "Beton ve kalıp",
+     2000,
+     748
+    ],
+    [
+     "İcmal",
+     2000,
+     817
+    ]
    ],
-   [
-    "İcmal",
-    2000,
-    750
+   "yakin": [
+    2,
+    1240,
+    260
    ]
-  ],
-  "yakin": [
-   2,
-   1240,
-   290
-  ]
+  },
+  "en": {
+   "ana": [
+    1400,
+    523
+   ],
+   "sayfalar": [
+    [
+     "Take-off",
+     2000,
+     747
+    ],
+    [
+     "Concrete and formwork",
+     2000,
+     746
+    ],
+    [
+     "Summary",
+     2000,
+     813
+    ]
+   ],
+   "yakin": [
+    2,
+    1240,
+    260
+   ]
+  }
  },
  "beton-dokum-onay-formu": {
-  "ana": [
-   1400,
-   868
-  ],
-  "sayfalar": [
-   [
-    "Döküm raporu",
+  "tr": {
+   "ana": [
     1400,
-    1746
+    868
    ],
-   [
-    "Onay ve izin",
-    1400,
-    954
+   "sayfalar": [
+    [
+     "Döküm raporu",
+     1400,
+     2004
+    ],
+    [
+     "Onay ve izin",
+     1400,
+     951
+    ],
+    [
+     "Numune",
+     1400,
+     949
+    ]
    ],
-   [
-    "Numune",
-    1400,
-    955
+   "yakin": [
+    2,
+    1240,
+    250
    ]
-  ],
-  "yakin": [
-   2,
-   1240,
-   272
-  ]
+  },
+  "en": {
+   "ana": [
+    1400,
+    868
+   ],
+   "sayfalar": [
+    [
+     "Pour report",
+     1400,
+     2004
+    ],
+    [
+     "Sign-off and permit",
+     1400,
+     951
+    ],
+    [
+     "Samples",
+     1400,
+     948
+    ]
+   ],
+   "yakin": [
+    2,
+    1240,
+    250
+   ]
+  }
  },
  "uc-haftalik-detay-plan-sablonu": {
-  "ana": [
-   1400,
-   326
-  ],
-  "sayfalar": [
-   [
-    "Plan",
-    2000,
-    466
-   ],
-   [
-    "Ekip kapasitesi",
-    2000,
-    455
-   ],
-   [
-    "PPC",
+  "tr": {
+   "ana": [
     1400,
-    2416
+    428
+   ],
+   "sayfalar": [
+    [
+     "Plan",
+     2000,
+     611
+    ],
+    [
+     "Ekip kapasitesi",
+     2000,
+     818
+    ],
+    [
+     "PPC",
+     1400,
+     1993
+    ]
+   ],
+   "yakin": [
+    2,
+    1240,
+    268
    ]
-  ],
-  "yakin": [
-   2,
-   1240,
-   268
-  ]
+  },
+  "en": {
+   "ana": [
+    1400,
+    428
+   ],
+   "sayfalar": [
+    [
+     "Plan",
+     2000,
+     611
+    ],
+    [
+     "Crew capacity",
+     2000,
+     818
+    ],
+    [
+     "PPC",
+     1400,
+     1993
+    ]
+   ],
+   "yakin": [
+    2,
+    1240,
+    268
+   ]
+  }
  },
  "kazanilmis-deger-evm-sablonu": {
-  "ana": [
-   1400,
-   868
-  ],
-  "sayfalar": [
-   [
-    "Özet",
+  "tr": {
+   "ana": [
     1400,
-    1943
+    868
    ],
-   [
-    "WBS durumu",
-    2000,
-    454
+   "sayfalar": [
+    [
+     "Özet",
+     1400,
+     2004
+    ],
+    [
+     "WBS durumu",
+     2000,
+     609
+    ],
+    [
+     "EVM",
+     2000,
+     816
+    ]
    ],
-   [
-    "EVM",
-    2000,
-    481
+   "yakin": [
+    2,
+    1240,
+    250
    ]
-  ],
-  "yakin": [
-   2,
-   1240,
-   250
-  ]
+  },
+  "en": {
+   "ana": [
+    1400,
+    868
+   ],
+   "sayfalar": [
+    [
+     "Summary",
+     1400,
+     2004
+    ],
+    [
+     "Package status",
+     2000,
+     609
+    ],
+    [
+     "EVM",
+     2000,
+     819
+    ]
+   ],
+   "yakin": [
+    2,
+    1240,
+    250
+   ]
+  }
  },
  "ek-is-takip-tablosu": {
-  "ana": [
-   1400,
-   868
-  ],
-  "sayfalar": [
-   [
-    "Özet",
+  "tr": {
+   "ana": [
     1400,
-    1540
+    868
    ],
-   [
-    "Teklif formu",
-    1400,
-    1592
+   "sayfalar": [
+    [
+     "Özet",
+     1400,
+     1994
+    ],
+    [
+     "Teklif formu",
+     1400,
+     1989
+    ],
+    [
+     "Kayıt",
+     2000,
+     381
+    ]
    ],
-   [
-    "Kayıt",
-    2000,
-    378
+   "yakin": [
+    2,
+    1240,
+    300
    ]
-  ],
-  "yakin": [
-   2,
-   1240,
-   340
-  ]
+  },
+  "en": {
+   "ana": [
+    1400,
+    868
+   ],
+   "sayfalar": [
+    [
+     "Summary",
+     1400,
+     2006
+    ],
+    [
+     "Quotation",
+     1400,
+     1989
+    ],
+    [
+     "Register",
+     2000,
+     381
+    ]
+   ],
+   "yakin": [
+    2,
+    1240,
+    300
+   ]
+  }
  },
  "rfi-ve-dokuman-kayit-listesi": {
-  "ana": [
-   1400,
-   868
-  ],
-  "sayfalar": [
-   [
-    "Özet",
+  "tr": {
+   "ana": [
     1400,
-    1580
+    868
    ],
-   [
-    "RFI formu",
-    1400,
-    2007
+   "sayfalar": [
+    [
+     "Özet",
+     1400,
+     1990
+    ],
+    [
+     "RFI formu",
+     1400,
+     2004
+    ],
+    [
+     "Güncel revizyonlar",
+     2000,
+     1144
+    ]
    ],
-   [
-    "Güncel revizyonlar",
-    2000,
-    874
+   "yakin": [
+    3,
+    1240,
+    290
    ]
-  ],
-  "yakin": [
-   3,
-   1240,
-   226
-  ]
+  },
+  "en": {
+   "ana": [
+    1400,
+    868
+   ],
+   "sayfalar": [
+    [
+     "Summary",
+     1400,
+     2001
+    ],
+    [
+     "RFI form",
+     1400,
+     1995
+    ],
+    [
+     "Current revisions",
+     2000,
+     1134
+    ]
+   ],
+   "yakin": [
+    3,
+    1240,
+    290
+   ]
+  }
  },
  "eksik-kusur-listesi": {
-  "ana": [
-   1400,
-   868
-  ],
-  "sayfalar": [
-   [
-    "Özet",
+  "tr": {
+   "ana": [
     1400,
-    1956
+    868
    ],
-   [
-    "Mahal matrisi",
-    2000,
-    604
+   "sayfalar": [
+    [
+     "Özet",
+     1400,
+     1987
+    ],
+    [
+     "Mahal matrisi",
+     2000,
+     607
+    ],
+    [
+     "Kabul durumu",
+     1400,
+     1995
+    ]
    ],
-   [
-    "Kabul durumu",
-    1400,
-    1640
+   "yakin": [
+    1,
+    1240,
+    300
    ]
-  ],
-  "yakin": [
-   1,
-   1240,
-   300
-  ]
+  },
+  "en": {
+   "ana": [
+    1400,
+    868
+   ],
+   "sayfalar": [
+    [
+     "Summary",
+     1400,
+     1980
+    ],
+    [
+     "Room matrix",
+     2000,
+     608
+    ],
+    [
+     "Acceptance",
+     1400,
+     2004
+    ]
+   ],
+   "yakin": [
+    1,
+    1240,
+    300
+   ]
+  }
  }
 }

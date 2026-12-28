@@ -39,7 +39,7 @@ La losa del ejemplo mide 12,00 × 8,00 m. En la revisión A tiene 15 cm de espes
 | Encofrado inferior (m²) | 96,00 | 96,00 | 96,00 | 93,00 | +3,00 |
 | Encofrado de bordes del hueco (m²) | 0,00 | 0,00 | 0,00 | 1,26 | −1,26 |
 
-En la revisión A el modelo y la medición a mano coinciden; el error solo aparece en B. El hormigón sale un 3 % alto y falta por completo el encofrado de bordes. Si la planta se repite 12 veces, la diferencia es de 6,48 m³ de hormigón. Por eso se compara **partida por partida y en cada revisión**, no el total. Use la [hoja de medición](/sablonlar/metraj-cetveli-sablonu.xlsx) para medir a mano y la [herramienta de estructura](/es/tools/structural-frame-cost) para ver si las relaciones de hormigón y encofrado son razonables. En el total los errores se esconden unos detrás de otros: uno de más, otro de menos, y la suma parece inocente.
+En la revisión A el modelo y la medición a mano coinciden; el error solo aparece en B. El hormigón sale un 3 % alto y falta por completo el encofrado de bordes. Si la planta se repite 12 veces, la diferencia es de 6,48 m³ de hormigón. Por eso se compara **partida por partida y en cada revisión**, no el total. Use la [hoja de medición](/sablonlar/quantity-take-off-sheet.xlsx) para medir a mano y la [herramienta de estructura](/es/tools/structural-frame-cost) para ver si las relaciones de hormigón y encofrado son razonables. En el total los errores se esconden unos detrás de otros: uno de más, otro de menos, y la suma parece inocente.
 
 ## Clasificación
 
@@ -79,4 +79,4 @@ Además de Revit, Tekla o Archicad se usan Navisworks, Solibri o programas de co
 **¿Por dónde empieza la oficina técnica con BIM?**
 Por el volumen de hormigón de una sola losa. Compare modelo y plano, convierta la diferencia en regla y añada después plantas y bloques. Las reglas de la medición manual están en [una medición exacta](/es/posts/quantity-takeoff-accuracy).
 
-**[Descargar la hoja de medición (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: ponga la cantidad del modelo como primera medición y la manual como segunda; el archivo calcula la diferencia.
+**[Descargar la hoja de medición (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)**: ponga la cantidad del modelo como primera medición y la manual como segunda; el archivo calcula la diferencia.

@@ -85,6 +85,6 @@ Numere cada punto con responsable y fecha, documente la reparación con una foto
 **¿Por qué se devuelve tarde la garantía?**
 Casi siempre por documentos que faltan, repasos abiertos o una liquidación sin terminar. Empezar el expediente de cierre en los últimos meses de obra evita el retraso.
 
-**[Descargar la plantilla de lista de repasos (.xlsx)](/sablonlar/eksik-kusur-listesi.xlsx)** · [Todas las plantillas](/es/templates)
+**[Descargar la plantilla de lista de repasos (.xlsx)](/sablonlar/snag-list.xlsx)** · [Todas las plantillas](/es/templates)
 
 <p class="fine">Solo información general; en plazos y porcentajes prevalecen el contrato y la legislación vigente.</p>

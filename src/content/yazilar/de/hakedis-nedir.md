@@ -72,13 +72,13 @@ Die Sätze sind in jedem Vertrag anders. Was vor dem Einreichen zu prüfen ist, 
 
 ### Fertige Vorlage
 
-Ich habe eine Datei vorbereitet, in der Deckblatt, Positionsübersicht, Aufmaßbuch, Aufmaß, Baustellenaufzeichnungen, Preisgleitung, Material auf der Baustelle und Abzüge verknüpft sind. Tragen Sie in die orangen Zellen Ihre Positionen, Preise und Vertragssätze ein; steht ein Maß im Aufmaß, läuft der Betrag bis zur Zahlungsbescheinigung durch. Welche Abzüge gelten, lesen Sie im Vertrag:
+Ich habe eine Datei vorbereitet, in der Deckblatt, Zahlungsbescheinigung, Zusammenstellung, Aufmaßbuch und Abzüge verknüpft sind. Tragen Sie in die orangen Zellen Ihre Positionen, Preise und Vertragssätze ein; steht ein Maß im Aufmaß, läuft der Betrag bis zur Zahlungsbescheinigung durch. Welche Abzüge gelten, lesen Sie im Vertrag:
 
-**[Vorlage zur Abrechnungsübersicht herunterladen (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
+**[Vorlage zur Abrechnungsübersicht herunterladen (.xlsx)](/sablonlar/progress-payment-summary.xlsx)**
 
-Im Beispiel werden von erledigter Arbeit, Material auf der Baustelle und Preisgleitung die früheren Zahlungen abgezogen; das ergibt für Rechnung Nr. 3 4.091.334,84 TL. Mit Mehrwertsteuer und nach Abzügen von 1.275.255,72 TL sind netto 3.634.346,09 TL zu zahlen. Um die Preisgleitung getrennt zu prüfen, berechnen Sie denselben Zeitraum im [Werkzeug für die Preisgleitung](/de/tools/price-escalation).
+Im Beispiel wird von der Gesamtsumme bis heute die Summe der früheren Zahlungen abgezogen; das ergibt für Rechnung Nr. 3 4.979.824,40 TL. Mit Mehrwertsteuer und nach Abzügen von 1.667.640,80 TL sind netto 4.308.148,48 TL zu zahlen. Um die Preisgleitung getrennt zu prüfen, berechnen Sie denselben Zeitraum im [Werkzeug für die Preisgleitung](/de/tools/price-escalation).
 
-<table class="net"><thead><tr><th>Zeile im Deckblatt</th><th>Betrag</th></tr></thead><tbody><tr><td>Betrag dieser Rechnung</td><td>4.091.334,84 TL</td></tr><tr><td>Mehrwertsteuer</td><td>+818.266,97 TL</td></tr><tr><td>Abzüge</td><td>−1.275.255,72 TL</td></tr><tr class="son"><td>Netto zu zahlen</td><td>3.634.346,09 TL</td></tr></tbody></table>
+<table class="net"><thead><tr><th>Zeile der Bescheinigung</th><th>Betrag</th></tr></thead><tbody><tr><td>Betrag dieser Rechnung</td><td>4.979.824,40 TL</td></tr><tr><td>Mehrwertsteuer</td><td>+995.964,88 TL</td></tr><tr><td>Abzüge</td><td>−1.667.640,80 TL</td></tr><tr class="son"><td>Netto zu zahlen</td><td>4.308.148,48 TL</td></tr></tbody></table>
 
 ## Was gehört in die Akte?
 

@@ -36,7 +36,7 @@ En una buena hoja se puede seguir cada fila: **n.º de plano, eje/planta, descri
 
 La diferencia es de 0,06 m², un 0,4 %. Si el límite aceptado es el 1 %, la fila vale; si no, se vuelve al plano en vez de sacar la media.
 
-**[Descargar la plantilla de medición (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: este muro está en las 2 primeras filas de la hoja «Metraj»; el descuento se anota con signo menos y la columna de la segunda medición compara la diferencia con el límite. No todos los huecos se descuentan; la regla del contrato dice desde qué tamaño. Un muro medido con 2 reglas está en el [ejemplo del encofrado](/es/posts/formwork-measurement-two-rules).
+**[Descargar la plantilla de medición (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)**: este muro está en las 2 primeras filas de la hoja «Take-off»; el descuento se anota con signo menos y la columna de la segunda medición compara la diferencia con el límite. No todos los huecos se descuentan; la regla del contrato dice desde qué tamaño. Un muro medido con 2 reglas está en el [ejemplo del encofrado](/es/posts/formwork-measurement-two-rules).
 
 ## 4. Comprobaciones cruzadas
 

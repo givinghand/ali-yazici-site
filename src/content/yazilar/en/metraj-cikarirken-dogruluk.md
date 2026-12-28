@@ -36,7 +36,7 @@ Let 2 people measure the same wall. It is 6.00 m long and 2.80 m high with a 1.0
 
 The difference is 0.06 m², or 0.4%. If the acceptance limit is 1%, the line passes; if it did not, you would go back to the drawing instead of taking the average.
 
-**[Download the take-off sheet template (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: this wall is on the first 2 rows of the “Metraj” sheet; the deduction is entered with a minus sign, and the second-measurement column compares the difference with the acceptance limit. Not every opening is deducted; the measurement rule in the contract says from what size. For one wall measured under 2 rules, see the [formwork example](/en/posts/formwork-measurement-two-rules).
+**[Download the take-off sheet template (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)**: this wall is on the first 2 rows of the “Take-off” sheet; the deduction is entered with a minus sign, and the second-measurement column compares the difference with the acceptance limit. Not every opening is deducted; the measurement rule in the contract says from what size. For one wall measured under 2 rules, see the [formwork example](/en/posts/formwork-measurement-two-rules).
 
 ## 4. Cross-checks
 

@@ -89,7 +89,7 @@ Gehen Sie am Tag hin; schiefe Wände zeigen sich im Streiflicht. Beginnen Sie am
 | Wohnzimmer, Westfenster | Flügel schleift unten | 7 Tage |
 | Küche, rechts an der Platte | Steckdose ohne Strom | 3 Tage |
 
-Unterschrift von 2 Seiten, Datum und Zählerstände gehören dazu. Als Vorlage können Sie die [Mängelliste](/sablonlar/eksik-kusur-listesi.xlsx) nutzen.
+Unterschrift von 2 Seiten, Datum und Zählerstände gehören dazu. Als Vorlage können Sie die [Mängelliste](/sablonlar/snag-list.xlsx) nutzen.
 
 ## Verdeckte Mängel
 

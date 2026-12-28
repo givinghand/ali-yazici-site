@@ -35,4 +35,4 @@ In den Beiträgen erkläre ich die Zahlen möglichst mit Beispielen aus dem Allt
 
 ## In Arbeit
 
-Ein Tool, das aus dem Bauzeitenplan Cashflow und S-Kurve erzeugt, ist in Arbeit; bis dahin können Sie die [Excel-Vorlage](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx) benutzen. Neue Beiträge erhalten Sie über den [RSS-Feed](/de/rss.xml), oder Sie schreiben mir direkt per [E-Mail](mailto:akyaz0261@gmail.com).
+Ein Tool, das aus dem Bauzeitenplan Cashflow und S-Kurve erzeugt, ist in Arbeit; bis dahin können Sie die [Excel-Vorlage](/sablonlar/cash-flow-s-curve.xlsx) benutzen. Neue Beiträge erhalten Sie über den [RSS-Feed](/de/rss.xml), oder Sie schreiben mir direkt per [E-Mail](mailto:akyaz0261@gmail.com).

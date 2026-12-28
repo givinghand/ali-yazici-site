@@ -3,7 +3,7 @@ import { PUBLIC_SITE } from '../data/site';
 import { adi } from '../lib/yazi';
 import { postImageList } from '../data/post-images';
 import { ogKey } from '../data/og';
-import { SABLONLAR } from '../data/sablonlar';
+import { SABLONLAR, sablonDosya } from '../data/sablonlar';
 import { SABLON_EN } from '../data/adresler';
 import CIZIM from '../data/sozluk-cizim.json';
 import { cizimVar, cizimYol } from '../lib/cizim';
@@ -33,8 +33,8 @@ export async function GET() {
     if (imgs.length) pages.push([path, imgs]);
   }
   for (const t of SABLONLAR) {
-    const ad = t.file.replace('.xlsx', ''), img = `/sablonlar/onizleme/${ad}.webp`;
-    if (fs.existsSync(`public${img}`)) for (const path of [`/sablonlar/${ad}`, `/en/templates/${SABLON_EN[ad]}`]) pages.push([path, [img]]);
+    const ad = t.file.replace('.xlsx', '');
+    for (const [path, dil] of [[`/sablonlar/${ad}`, 'tr'], [`/en/templates/${SABLON_EN[ad]}`, 'en']] as [string, Lang][]) { const img = `${sablonDosya(t, dil).gorsel}.webp`; if (fs.existsSync(`public${img}`)) pages.push([path, [img]]); }
   }
   for (const id of Object.keys(CIZIM)) for (const [d, yol] of Object.entries(alternates(`/sozluk/${id}`, 'tr'))) if (cizimVar(id, d as Lang)) pages.push([yol, [`${cizimYol(id, d as Lang)}.png`]]);
   const loc = (p: string) => PUBLIC_SITE + (p === '/' ? '/' : p.replace(/\/?$/, '/'));

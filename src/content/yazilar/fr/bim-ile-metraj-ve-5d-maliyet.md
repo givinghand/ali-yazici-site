@@ -39,7 +39,7 @@ La dalle de l’exemple mesure 12,00 × 8,00 m. En révision A, elle fait 15 cm 
 | Coffrage sous-face (m²) | 96,00 | 96,00 | 96,00 | 93,00 | +3,00 |
 | Coffrage des bords de trémie (m²) | 0,00 | 0,00 | 0,00 | 1,26 | −1,26 |
 
-En révision A, maquette et mesure manuelle concordent ; l’erreur n’apparaît qu’en B. Le béton est surévalué de 3 % et le coffrage des bords manque entièrement. Si l’étage se répète 12 fois, l’écart est de 6,48 m³ de béton. La comparaison se fait donc **poste par poste et à chaque révision**, pas sur le total. Utilisez la [feuille de métré](/sablonlar/metraj-cetveli-sablonu.xlsx) pour la mesure manuelle et l’[outil de gros œuvre](/fr/tools/structural-frame-cost) pour voir si les ratios béton et coffrage sont raisonnables. Dans un total, les erreurs se cachent l’une derrière l’autre : une en trop, une en moins, et la somme a l’air innocente.
+En révision A, maquette et mesure manuelle concordent ; l’erreur n’apparaît qu’en B. Le béton est surévalué de 3 % et le coffrage des bords manque entièrement. Si l’étage se répète 12 fois, l’écart est de 6,48 m³ de béton. La comparaison se fait donc **poste par poste et à chaque révision**, pas sur le total. Utilisez la [feuille de métré](/sablonlar/quantity-take-off-sheet.xlsx) pour la mesure manuelle et l’[outil de gros œuvre](/fr/tools/structural-frame-cost) pour voir si les ratios béton et coffrage sont raisonnables. Dans un total, les erreurs se cachent l’une derrière l’autre : une en trop, une en moins, et la somme a l’air innocente.
 
 ## Classification
 
@@ -79,4 +79,4 @@ Outre Revit, Tekla ou Archicad, on emploie Navisworks, Solibri ou des logiciels 
 **Par où le bureau technique doit-il commencer ?**
 Par le volume de béton d’une seule dalle. Comparez maquette et plan, faites une règle de l’écart, puis ajoutez étages et blocs. Les règles du métré manuel sont dans [un métré juste](/fr/posts/quantity-takeoff-accuracy).
 
-**[Télécharger la feuille de métré (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)** : saisissez la quantité de la maquette en première mesure et la mesure manuelle en seconde ; le fichier calcule l’écart.
+**[Télécharger la feuille de métré (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)** : saisissez la quantité de la maquette en première mesure et la mesure manuelle en seconde ; le fichier calcule l’écart.

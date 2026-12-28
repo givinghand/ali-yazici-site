@@ -87,4 +87,4 @@ tags: [ضبط الوثائق, المراجعة, RFI, المكتب الفني, ا
 
 ولطريقة التسجيل اليومي في الموقع انظر [كتابة التقرير اليومي](/ar/posts/daily-site-report-guide).
 
-**[تنزيل سجل RFI وسجل الوثائق (.xlsx)](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx)** · [كل القوالب](/ar/templates)
+**[تنزيل سجل RFI وسجل الوثائق (.xlsx)](/sablonlar/rfi-and-document-log.xlsx)** · [كل القوالب](/ar/templates)

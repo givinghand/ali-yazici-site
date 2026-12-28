@@ -47,7 +47,7 @@ Teilen Sie den Rohbau eines Geschosses in 6 Vorgänge. Die Dauern sind Arbeitsta
 
 Der kritische Weg ist **A–B–C–E–F**, das Geschoss dauert 15 Tage. Kommen die Durchführungen 4 Tage später, verzögert sich das Geschoss nicht; am fünften Tag läuft der kritische Weg über D. 2 Tage Verzug bei der Schalung schieben das Ende auf Tag 17.
 
-Tragen Sie die Vorgänge auf A–B–C–E–F mit Personalzahlen in die **[Vorlage der 3-Wochen-Vorschau](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** ein, halten Sie den Tag stundenweise im [Bautagesbericht](/de/posts/daily-site-report-guide) fest und lesen Sie den Wert am Monatsende mit dem [Fertigstellungswert](/de/posts/earned-value-analysis-evm).
+Tragen Sie die Vorgänge auf A–B–C–E–F mit Personalzahlen in die **[Vorlage der 3-Wochen-Vorschau](/sablonlar/three-week-look-ahead.xlsx)** ein, halten Sie den Tag stundenweise im [Bautagesbericht](/de/posts/daily-site-report-guide) fest und lesen Sie den Wert am Monatsende mit dem [Fertigstellungswert](/de/posts/earned-value-analysis-evm).
 
 ## 5. Ressourcenausgleich
 

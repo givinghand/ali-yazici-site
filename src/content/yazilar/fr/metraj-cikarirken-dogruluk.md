@@ -36,7 +36,7 @@ Dans une bonne feuille, chaque ligne est traçable : **n° de plan, axe/étage,
 
 L’écart est de 0,06 m², soit 0,4 %. Si la tolérance est de 1 %, la ligne passe ; sinon, on retourne au plan au lieu de prendre la moyenne.
 
-**[Télécharger le modèle de métré (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)** : ce mur occupe les 2 premières lignes de la feuille « Metraj » ; la déduction se saisit avec le signe moins, et la colonne de seconde mesure compare l’écart à la tolérance. Toutes les ouvertures ne se déduisent pas ; la règle du contrat dit à partir de quelle taille. Pour un voile mesuré selon 2 règles, voyez l’[exemple du coffrage](/fr/posts/formwork-measurement-two-rules).
+**[Télécharger le modèle de métré (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)** : ce mur occupe les 2 premières lignes de la feuille « Take-off » ; la déduction se saisit avec le signe moins, et la colonne de seconde mesure compare l’écart à la tolérance. Toutes les ouvertures ne se déduisent pas ; la règle du contrat dit à partir de quelle taille. Pour un voile mesuré selon 2 règles, voyez l’[exemple du coffrage](/fr/posts/formwork-measurement-two-rules).
 
 ## 4. Recoupements
 

@@ -72,13 +72,13 @@ Rates differ per contract. What to check before submitting is in [7 mistakes whe
 
 ### Ready-made template
 
-I prepared a payment file in which the cover, bill summary, measurement book, take-off, site records, price adjustment, materials on site and deductions are linked. Enter your own items, rates and contract percentages in the orange cells; once a dimension is in the take-off, the amount carries through to the payment certificate. Which deductions apply is something you read from the contract:
+I prepared a payment file in which the cover, payment certificate, summary, measurement book and deductions are linked. Enter your own items, rates and contract percentages in the orange cells; once a dimension is in the take-off, the amount carries through to the payment certificate. Which deductions apply is something you read from the contract:
 
-**[Download the progress payment summary template (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
+**[Download the progress payment summary template (.xlsx)](/sablonlar/progress-payment-summary.xlsx)**
 
-In the example, previous payments are taken off the work done, materials on site and price adjustment to give TRY 4,091,334.84 for payment no. 3. With VAT added and deductions of TRY 1,275,255.72 taken off, the net payable is TRY 3,634,346.09. To check the price adjustment separately, calculate the same period in the [price escalation tool](/en/tools/price-escalation).
+In the example, the total of previous payments is taken off the total to date to give TRY 4,979,824.40 for payment no. 3. With VAT added and deductions of TRY 1,667,640.80 taken off, the net payable is TRY 4,308,148.48. To check the price adjustment separately, calculate the same period in the [price escalation tool](/en/tools/price-escalation).
 
-<table class="net"><thead><tr><th>Line on the cover</th><th>Amount</th></tr></thead><tbody><tr><td>Amount of this payment</td><td>TRY 4,091,334.84</td></tr><tr><td>VAT</td><td>+TRY 818,266.97</td></tr><tr><td>Deductions</td><td>−TRY 1,275,255.72</td></tr><tr class="son"><td>Net payable</td><td>TRY 3,634,346.09</td></tr></tbody></table>
+<table class="net"><thead><tr><th>Line on the certificate</th><th>Amount</th></tr></thead><tbody><tr><td>Amount of this payment</td><td>TRY 4,979,824.40</td></tr><tr><td>VAT</td><td>+TRY 995,964.88</td></tr><tr><td>Deductions</td><td>−TRY 1,667,640.80</td></tr><tr class="son"><td>Net payable</td><td>TRY 4,308,148.48</td></tr></tbody></table>
 
 ## What is in a payment file?
 

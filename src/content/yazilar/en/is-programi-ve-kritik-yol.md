@@ -47,7 +47,7 @@ Split the structural work of one floor into 6 activities. Durations are working 
 
 The critical path is **A–B–C–E–F** and the floor takes 15 days. If the sleeves are 4 days late the floor is not delayed; on the fifth day the critical path runs through D. A 2-day delay in formwork moves the finish to day 17.
 
-Enter the activities on A–B–C–E–F with headcounts in the **[3-week look-ahead template](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, record what happened by the hour in the [daily report](/en/posts/daily-site-report-guide), and read its value at month end with [earned value](/en/posts/earned-value-analysis-evm).
+Enter the activities on A–B–C–E–F with headcounts in the **[3-week look-ahead template](/sablonlar/three-week-look-ahead.xlsx)**, record what happened by the hour in the [daily report](/en/posts/daily-site-report-guide), and read its value at month end with [earned value](/en/posts/earned-value-analysis-evm).
 
 ## 5. Resource levelling
 

@@ -113,4 +113,4 @@ Ce n’est pas toujours obligatoire, mais c’est une bonne habitude. Un travail
 **Combien de temps conserver les rapports ?**
 Au moins jusqu’au décompte final et à la réception définitive, et en général plus longtemps en cas de litige. Les étapes de clôture sont dans [décompte final et réception](/fr/posts/final-account-and-acceptance).
 
-**[Télécharger le modèle de rapport journalier (.xlsx)](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx)** · [Tous les modèles](/fr/templates)
+**[Télécharger le modèle de rapport journalier (.xlsx)](/sablonlar/daily-site-report.xlsx)** · [Tous les modèles](/fr/templates)

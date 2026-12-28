@@ -87,4 +87,4 @@ Depende de los registros de distribución y retirada. Si el plano vigente se rep
 
 Cómo llevar los registros diarios de obra se explica en [cómo escribir un parte diario](/es/posts/daily-site-report-guide).
 
-**[Descargar el registro de RFI y de documentos (.xlsx)](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx)** · [Todas las plantillas](/es/templates)
+**[Descargar el registro de RFI y de documentos (.xlsx)](/sablonlar/rfi-and-document-log.xlsx)** · [Todas las plantillas](/es/templates)

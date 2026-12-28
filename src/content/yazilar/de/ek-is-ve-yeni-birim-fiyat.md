@@ -96,6 +96,6 @@ Nach dem Verfahren im Vertrag oder im geltenden Recht. Lässt sich eine ähnlich
 **Wie fordert man Zeit für einen Nachtrag?**
 Zeigen Sie im Plan, welche Vorgänge der Nachtrag trifft und ob er den kritischen Weg verlängert. Berührt er den kritischen Weg nicht, begründet er meist keine Bauzeitverlängerung.
 
-**[Nachtragsregister herunterladen (.xlsx)](/sablonlar/ek-is-takip-tablosu.xlsx)** · [Alle Vorlagen](/de/templates)
+**[Nachtragsregister herunterladen (.xlsx)](/sablonlar/variation-log.xlsx)** · [Alle Vorlagen](/de/templates)
 
 <p class="fine">Nur allgemeine Information; bei öffentlichen Aufträgen gelten das aktuelle Recht und der Vertrag.</p>

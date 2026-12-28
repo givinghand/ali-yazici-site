@@ -77,7 +77,7 @@ La quatrième question est celle qui coûte cher. Si le client vous paie 27,22 m
 
 ## Saisie dans le modèle
 
-La feuille « Ölçüm kuralı » (règle de métré) du [modèle de métré](/fr/templates/quantity-take-off-sheet) mesure ce voile selon les 2 règles, côte à côte. Saisissez les cotes du voile et de la porte et la plus grande ouverture non déduite ; les 2 résultats et l’écart s’affichent. Pour vos propres ouvrages, utilisez la feuille « Metraj » : l’ouverture sur sa propre ligne avec le signe moins en colonne F, les tableaux sur une autre avec un plus. Si l’ouverture n’est pas déduite, mettez son nombre à 0 au lieu de supprimer la ligne ; la personne qui vérifie voit ainsi qu’elle a été gardée exprès et non oubliée.
+La feuille « Measurement rule » (règle de métré) du [modèle de métré](/fr/templates/quantity-take-off-sheet) mesure ce voile selon les 2 règles, côte à côte. Saisissez les cotes du voile et de la porte et la plus grande ouverture non déduite ; les 2 résultats et l’écart s’affichent. Pour vos propres ouvrages, utilisez la feuille « Take-off » : l’ouverture sur sa propre ligne avec le signe moins en colonne F, les tableaux sur une autre avec un plus. Si l’ouverture n’est pas déduite, mettez son nombre à 0 au lieu de supprimer la ligne ; la personne qui vérifie voit ainsi qu’elle a été gardée exprès et non oubliée.
 
 Pour une seconde vérification des quantités, suivez l’ordre donné dans [un métré juste](/fr/posts/quantity-takeoff-accuracy).
 

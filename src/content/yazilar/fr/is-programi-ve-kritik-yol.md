@@ -47,7 +47,7 @@ Divisez le gros œuvre d’un étage en 6 tâches. Les durées sont en jours ouv
 
 Le chemin critique est **A–B–C–E–F** et l’étage prend 15 jours. Si les réservations ont 4 jours de retard, l’étage n’est pas retardé ; le cinquième jour, le chemin critique passe par D. 2 jours de retard au coffrage poussent la fin au jour 17.
 
-Inscrivez les tâches de A–B–C–E–F avec les effectifs dans le **[modèle de planning à 3 semaines](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, notez heure par heure ce qui s’est passé dans le [rapport journalier](/fr/posts/daily-site-report-guide) et lisez-en la valeur en fin de mois avec la [valeur acquise](/fr/posts/earned-value-analysis-evm).
+Inscrivez les tâches de A–B–C–E–F avec les effectifs dans le **[modèle de planning à 3 semaines](/sablonlar/three-week-look-ahead.xlsx)**, notez heure par heure ce qui s’est passé dans le [rapport journalier](/fr/posts/daily-site-report-guide) et lisez-en la valeur en fin de mois avec la [valeur acquise](/fr/posts/earned-value-analysis-evm).
 
 ## 5. Lissage des ressources
 

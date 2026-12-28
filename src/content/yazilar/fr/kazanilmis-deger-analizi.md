@@ -90,4 +90,4 @@ Si la performance des coûts reste la même, EAC = BAC ÷ CPI. BAC est le budget
 **L’EVM sert-elle sur de petits projets ?**
 Sous une forme simplifiée, oui. Suivre chaque mois PV, EV et AC de quelques postes principaux suffit pour voir tôt les problèmes. La [courbe en S](/fr/posts/cash-flow-and-s-curve) peut servir de valeur prévue.
 
-**[Télécharger le modèle de valeur acquise (EVM) (.xlsx)](/sablonlar/kazanilmis-deger-evm-sablonu.xlsx)** · [Tous les modèles](/fr/templates)
+**[Télécharger le modèle de valeur acquise (EVM) (.xlsx)](/sablonlar/earned-value-evm.xlsx)** · [Tous les modèles](/fr/templates)

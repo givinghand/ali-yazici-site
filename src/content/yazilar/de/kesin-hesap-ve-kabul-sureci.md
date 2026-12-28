@@ -85,6 +85,6 @@ Geben Sie jedem Punkt eine Nummer, einen Zuständigen und einen Termin, belegen 
 **Warum kommt die Sicherheit spät zurück?**
 Meist wegen fehlender Unterlagen, offener Mängel oder einer unfertigen Schlussrechnung. Wer die Abschlussakte in den letzten Monaten des Projekts beginnt, vermeidet die Verzögerung.
 
-**[Vorlage für die Mängelliste herunterladen (.xlsx)](/sablonlar/eksik-kusur-listesi.xlsx)** · [Alle Vorlagen](/de/templates)
+**[Vorlage für die Mängelliste herunterladen (.xlsx)](/sablonlar/snag-list.xlsx)** · [Alle Vorlagen](/de/templates)
 
 <p class="fine">Nur allgemeine Information; für Fristen und Sätze gelten Vertrag und geltendes Recht.</p>

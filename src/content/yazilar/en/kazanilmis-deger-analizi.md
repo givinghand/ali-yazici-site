@@ -90,4 +90,4 @@ If the current cost performance continues, EAC = BAC ÷ CPI. BAC is the total bu
 **Is EVM useful on small projects?**
 In a simplified form, yes. Tracking monthly PV, EV and AC for a few main items is enough to show problems early. The [S-curve](/en/posts/cash-flow-and-s-curve) can serve as the planned value.
 
-**[Download the earned value (EVM) template (.xlsx)](/sablonlar/kazanilmis-deger-evm-sablonu.xlsx)** · [All templates](/en/templates)
+**[Download the earned value (EVM) template (.xlsx)](/sablonlar/earned-value-evm.xlsx)** · [All templates](/en/templates)

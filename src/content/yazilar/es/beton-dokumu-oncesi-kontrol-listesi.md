@@ -132,4 +132,4 @@ Depende del elemento, la luz, el tipo de hormigón y la temperatura. Los costero
 **¿Por qué se toman probetas?**
 Para demostrar que el hormigón entregado tiene la resistencia pedida. Se rompen a edades fijas (normalmente 7 y 28 días); los resultados se piden también en el pago y la recepción.
 
-**[Descargar la ficha previa al hormigonado (.xlsx)](/sablonlar/beton-dokum-onay-formu.xlsx)** · [Todas las plantillas](/es/templates)
+**[Descargar la ficha previa al hormigonado (.xlsx)](/sablonlar/concrete-pour-approval.xlsx)** · [Todas las plantillas](/es/templates)

@@ -90,4 +90,4 @@ tags: [القيمة المكتسبة, EVM, ضبط الكلفة, التخطيط, 
 **هل يفيد EVM في المشاريع الصغيرة؟**
 بشكل مبسط نعم. تكفي متابعة PV وEV وAC شهريًا لبضعة بنود رئيسية لرؤية المشكلات مبكرًا. ويمكن أن يكون [منحنى S](/ar/posts/cash-flow-and-s-curve) هو القيمة المخططة.
 
-**[تنزيل قالب القيمة المكتسبة (EVM) (.xlsx)](/sablonlar/kazanilmis-deger-evm-sablonu.xlsx)** · [كل القوالب](/ar/templates)
+**[تنزيل قالب القيمة المكتسبة (EVM) (.xlsx)](/sablonlar/earned-value-evm.xlsx)** · [كل القوالب](/ar/templates)

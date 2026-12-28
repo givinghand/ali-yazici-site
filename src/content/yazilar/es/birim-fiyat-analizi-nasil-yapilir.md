@@ -54,7 +54,7 @@ Las cifras son valores de ejemplo para mostrar el método; cámbielas por sus pr
 | Gastos generales y beneficio | 25 % | 231,98 |
 | **Precio unitario (sin IVA)** | | **1.159,92** |
 
-Cambie ahora un supuesto: si la cuadrilla coloca **12 m²** al día en vez de 16, la mano de obra sube a 475 TL y el precio unitario a **1.312,81 TL**, cerca de un **13 %** más. En la hoja «Analiz 1» de la plantilla esos 2 resultados están en las celdas H41 (16 m²/día) y G45 (12 m²/día), y la diferencia de **152,89 TL/m²** en H45.
+Cambie ahora un supuesto: si la cuadrilla coloca **12 m²** al día en vez de 16, la mano de obra sube a 475 TL y el precio unitario a **1.312,81 TL**, cerca de un **13 %** más. En la hoja «Analysis 1» de la plantilla esos 2 resultados están en las celdas H41 (16 m²/día) y G45 (12 m²/día), y la diferencia de **152,89 TL/m²** en H45.
 
 Por eso la primera pregunta sobre la oferta de un subcontratista debería ser: «¿Cuántos m² al día ha supuesto y en qué obra lo midió?» Si le responden con una cifra y el nombre de una obra, saben lo que hacen. Si dicen «tranquilo, ya lo sacamos», el precio se hizo igual.
 
@@ -82,7 +82,7 @@ El 25 % de la tabla es una sola línea sobre el **coste directo** de 927,94 TL.
 
 He montado este análisis en Excel con 3 partidas más, lista de precios, costes de mano de obra y maquinaria y comparación de ofertas de proveedores. Las celdas naranjas son datos; cambie rendimiento, precios o gastos generales y se actualizan el precio unitario y la tabla de sensibilidad:
 
-**[Descargar la plantilla de análisis de precio unitario (.xlsx)](/sablonlar/birim-fiyat-analizi-sablonu.xlsx)**
+**[Descargar la plantilla de análisis de precio unitario (.xlsx)](/sablonlar/unit-rate-analysis.xlsx)**
 
 ## Lista de comprobación
 

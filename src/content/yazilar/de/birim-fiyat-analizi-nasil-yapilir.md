@@ -54,7 +54,7 @@ Die Zahlen sind Beispielwerte, die den Rechenweg zeigen; setzen Sie Ihre eigenen
 | Gemeinkosten und Gewinn | 25 % | 231,98 |
 | **Einheitspreis (ohne MwSt.)** | | **1.159,92** |
 
-Ändern Sie nun eine Annahme: Verlegt die Kolonne statt 16 nur **12 m²** am Tag, steigt der Lohn je Einheit auf 475 TL und der Einheitspreis auf **1.312,81 TL**. Das sind rund **13 %** mehr. Im Blatt „Analiz 1“ der Vorlage stehen die beiden Ergebnisse in den Zellen H41 (16 m²/Tag) und G45 (12 m²/Tag), die Differenz von **152,89 TL/m²** in H45.
+Ändern Sie nun eine Annahme: Verlegt die Kolonne statt 16 nur **12 m²** am Tag, steigt der Lohn je Einheit auf 475 TL und der Einheitspreis auf **1.312,81 TL**. Das sind rund **13 %** mehr. Im Blatt „Analysis 1“ der Vorlage stehen die beiden Ergebnisse in den Zellen H41 (16 m²/Tag) und G45 (12 m²/Tag), die Differenz von **152,89 TL/m²** in H45.
 
 Die erste Frage zum Angebot eines Nachunternehmers sollte also lauten: „Mit wie vielen m² am Tag haben Sie gerechnet, und auf welcher Baustelle haben Sie das gemessen?“ Kommt als Antwort eine Zahl und der Name einer Baustelle, kennt der andere sein Handwerk. Kommt „Das kriegen wir schon hin“, wurde auch der Preis so gemacht.
 
@@ -82,7 +82,7 @@ Die 25 % in der Tabelle sind eine einzige Zeile auf die **Einzelkosten** von 92
 
 Ich habe diese Analyse in Excel aufgebaut, mit 3 weiteren Positionen, Preisliste, Lohn- und Gerätekosten und Vergleich der Lieferantenangebote. Orange Zellen sind Eingaben; ändern Sie Leistung, Preise oder Gemeinkosten, und Einheitspreis und Empfindlichkeitstabelle rechnen neu:
 
-**[Vorlage Einheitspreisanalyse herunterladen (.xlsx)](/sablonlar/birim-fiyat-analizi-sablonu.xlsx)**
+**[Vorlage Einheitspreisanalyse herunterladen (.xlsx)](/sablonlar/unit-rate-analysis.xlsx)**
 
 ## Checkliste zur Analyse
 

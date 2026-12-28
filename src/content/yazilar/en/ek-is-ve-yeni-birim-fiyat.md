@@ -96,6 +96,6 @@ By the method set in the contract or the applicable legislation. If a similar it
 **How do you claim time for a variation?**
 Show in the programme which activities the variation affects and whether it extends the critical path. A variation that does not touch the critical path usually does not justify an extension of time.
 
-**[Download the variation log (.xlsx)](/sablonlar/ek-is-takip-tablosu.xlsx)** · [All templates](/en/templates)
+**[Download the variation log (.xlsx)](/sablonlar/variation-log.xlsx)** · [All templates](/en/templates)
 
 <p class="fine">General information only; in public works the current legislation and the contract prevail.</p>

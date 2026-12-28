@@ -96,6 +96,6 @@ Con el método del contrato o de la normativa aplicable. Si sirve una partida si
 **¿Cómo se pide plazo?**
 Muestre en el programa a qué actividades afecta y si alarga el camino crítico. Un trabajo que no toca el camino crítico no suele justificar una ampliación.
 
-**[Descargar el registro de trabajos adicionales (.xlsx)](/sablonlar/ek-is-takip-tablosu.xlsx)** · [Todas las plantillas](/es/templates)
+**[Descargar el registro de trabajos adicionales (.xlsx)](/sablonlar/variation-log.xlsx)** · [Todas las plantillas](/es/templates)
 
 <p class="fine">Solo información general; en obra pública prevalecen la legislación vigente y el contrato.</p>

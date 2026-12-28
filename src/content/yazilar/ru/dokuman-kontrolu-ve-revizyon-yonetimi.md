@@ -87,4 +87,4 @@ RFI (Request for Information) — письменный технический в
 
 Как вести ежедневные записи на площадке, см. [как писать ежедневный отчёт](/ru/posts/daily-site-report-guide).
 
-**[Скачать журнал RFI и реестр документов (.xlsx)](/sablonlar/rfi-ve-dokuman-kayit-listesi.xlsx)** · [Все шаблоны](/ru/templates)
+**[Скачать журнал RFI и реестр документов (.xlsx)](/sablonlar/rfi-and-document-log.xlsx)** · [Все шаблоны](/ru/templates)

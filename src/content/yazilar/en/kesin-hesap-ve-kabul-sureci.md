@@ -85,6 +85,6 @@ Number each item with an owner and target date, document it with a photo once fi
 **Why is the bond returned late?**
 Mostly because of missing documents, open snag items or an unfinished final account. Starting the close-out file in the last months of the job prevents the delay.
 
-**[Download the snag list template (.xlsx)](/sablonlar/eksik-kusur-listesi.xlsx)** · [All templates](/en/templates)
+**[Download the snag list template (.xlsx)](/sablonlar/snag-list.xlsx)** · [All templates](/en/templates)
 
 <p class="fine">General information only; for periods and rates, the contract and current legislation prevail.</p>

@@ -72,7 +72,7 @@ Amounts are a worked example for a blockwork item at TRY 1,000/m² and a period 
 | 6. Forgotten escalation | TRY 3,102,698.82 not claimed in a TRY 10 million period | Index table and work programme | Separate escalation line in the summary |
 | 7. Late ERP entry | TRY 1,790,000 awaiting approval does not appear in that month's cost report | Approved payment cover | Accrual entered on the approval date |
 
-4 of the correcting lines have a place in the **[payment summary template](/sablonlar/hakedis-icmal-sablonu.xlsx)**: cumulative quantity, previous payment, deduction rate and the check column.
+4 of the correcting lines have a place in the **[payment summary template](/sablonlar/progress-payment-summary.xlsx)**: cumulative quantity, previous payment, deduction rate and the check column.
 
 ## Checklist
 

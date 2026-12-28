@@ -96,6 +96,6 @@ Selon la méthode du contrat ou de la réglementation. Si un poste semblable peu
 **Comment demander du délai ?**
 Montrez dans le planning quelles tâches sont touchées et si le chemin critique s’allonge. Un travail qui ne touche pas le chemin critique ne justifie en général pas de prolongation.
 
-**[Télécharger le registre des travaux supplémentaires (.xlsx)](/sablonlar/ek-is-takip-tablosu.xlsx)** · [Tous les modèles](/fr/templates)
+**[Télécharger le registre des travaux supplémentaires (.xlsx)](/sablonlar/variation-log.xlsx)** · [Tous les modèles](/fr/templates)
 
 <p class="fine">Information générale ; dans les marchés publics, la législation en vigueur et le contrat priment.</p>

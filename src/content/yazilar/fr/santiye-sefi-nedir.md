@@ -88,11 +88,11 @@ Le chef qui pense au lendemain en écrivant le rapport du soir commence la matin
 |---|---|---|
 | 07:30 | Tour du chantier, grue et pompe confirmées | Plan du jour corrigé |
 | 08:00 | 15 minutes avec les chefs d’équipe | Qui, où, combien |
-| 09:00 | Contrôle du plancher niveau 4 du bloc B | [Fiche avant bétonnage](/sablonlar/beton-dokum-onay-formu.xlsx) |
+| 09:00 | Contrôle du plancher niveau 4 du bloc B | [Fiche avant bétonnage](/sablonlar/concrete-pour-approval.xlsx) |
 | 11:00 | Mesure commune avec le bureau technique | Attachement signé |
 | 13:30 | Début du coulage, éprouvettes prélevées | Bons de livraison et numéros d’éprouvettes |
-| 15:30 | Matériaux et équipes confirmés pour demain | [Planning à 3 semaines](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) mis à jour |
-| 17:00 | Rapport journalier | [Rapport journalier](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx) signé |
+| 15:30 | Matériaux et équipes confirmés pour demain | [Planning à 3 semaines](/sablonlar/three-week-look-ahead.xlsx) mis à jour |
+| 17:00 | Rapport journalier | [Rapport journalier](/sablonlar/daily-site-report.xlsx) signé |
 
 ## Documents utilisés
 
@@ -142,4 +142,4 @@ En général non, c’est le bureau technique. Mais il fournit les mesures et ac
 **Un jeune diplômé peut-il le devenir ?**
 Sur de petits projets, oui, mais la plupart des entreprises attendent d’abord quelques années comme ingénieur de chantier. Apprendre sur place l’enchaînement des travaux et la gestion des sous-traitants est la base du métier.
 
-**[Télécharger le modèle de planning à 3 semaines (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [Tous les modèles](/fr/templates)
+**[Télécharger le modèle de planning à 3 semaines (.xlsx)](/sablonlar/three-week-look-ahead.xlsx)** · [Tous les modèles](/fr/templates)

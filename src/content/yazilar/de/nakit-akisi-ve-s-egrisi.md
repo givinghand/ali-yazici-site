@@ -34,7 +34,7 @@ Der Abstand zwischen kumulierten Einnahmen und kumulierten Kosten zeigt den **Fi
 
 ### Ein Monat oder 2?
 
-Im Blatt „Vade“ (Zahlungsfrist) der Vorlage betragen die Ausgaben insgesamt 9.350.000 TL. Die Eingänge sind mit 90 % der Ausgaben des Vormonats angesetzt; haben Sie echte Zahlungsbeträge, tragen Sie diese in die eigene Spalte ein. Die Ausgaben bleiben gleich, nur die Zahlungsverzögerung geht von einem auf 2 Monate. Die Tabelle rechnet in Monaten, nicht in Kalendertagen:
+Im Beispiel betragen die Ausgaben insgesamt 9.350.000 TL. Die Eingänge sind mit 90 % der Ausgaben des Vormonats angesetzt; haben Sie echte Zahlungsbeträge, rechnen Sie mit diesen. Die Ausgaben bleiben gleich, nur die Zahlungsverzögerung geht von einem auf 2 Monate. Die Tabelle rechnet in Monaten, nicht in Kalendertagen:
 
 | Monat | Ausgaben kumuliert | Lücke, Eingang nach 1 Monat | Lücke, Eingang nach 2 Monaten |
 |---|---:|---:|---:|
@@ -82,4 +82,4 @@ Suchen Sie zuerst die Ursache: Ist die Arbeit im Verzug, oder sind die Kosten ge
 **Wie oft wird der Cashflow aktualisiert?**
 Monatlich, zusammen mit Bauzeitenplan und Abrechnung. Bei hoher Inflation sollte auch die Prognose der Preisgleitung jeden Monat erneuert werden.
 
-**[Vorlage für Cashflow und S-Kurve herunterladen (.xlsx)](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx)** · [Alle Vorlagen](/de/templates)
+**[Vorlage für Cashflow und S-Kurve herunterladen (.xlsx)](/sablonlar/cash-flow-s-curve.xlsx)** · [Alle Vorlagen](/de/templates)

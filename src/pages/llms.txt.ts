@@ -42,7 +42,7 @@ export async function GET() {
     line('İnşaat sözlüğü (TR)', U('/sozluk'), `${TERMS.length + GENEL.length} inşaat terimi: tanım, çizim, örnek ve şantiye püf noktası.`),
     '', '## Free Excel templates', '',
     ...SABLONLAR.map((t) => line(t.en[0] + ' (.xlsx)', U(`/en/templates/${SABLON_EN[t.file.replace('.xlsx', '')]}`), t.en[1])),
-    line('All templates', U('/en/templates'), 'Free bilingual (Turkish/English) Excel templates with formulas.'),
+    line('All templates', U('/en/templates'), 'Free Excel templates with formulas, in English (Turkish versions on the Turkish page).'),
     '', '## Tools (free online calculators)', '',
     ...tools.filter((t) => t.status !== 'planned').flatMap((t) => [line(t.en.name, U(href(`/araclar/${t.slug}`, 'en')), t.en.text), line(t.tr.name + ' (TR)', U(`/araclar/${t.slug}`), t.tr.text)]),
     '', '## Cost figures (updated with official data)', '',

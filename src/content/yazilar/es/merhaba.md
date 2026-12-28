@@ -35,4 +35,4 @@ En los artículos explico los números con ejemplos cotidianos siempre que puedo
 
 ## En preparación
 
-Está en preparación una herramienta que obtiene el flujo de caja y la curva S a partir del programa de obra; mientras tanto puede usar la [plantilla de Excel](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx). Para enterarse de los artículos nuevos, siga el [canal RSS](/es/rss.xml) o escríbame directamente por [correo](mailto:akyaz0261@gmail.com).
+Está en preparación una herramienta que obtiene el flujo de caja y la curva S a partir del programa de obra; mientras tanto puede usar la [plantilla de Excel](/sablonlar/cash-flow-s-curve.xlsx). Para enterarse de los artículos nuevos, siga el [canal RSS](/es/rss.xml) o escríbame directamente por [correo](mailto:akyaz0261@gmail.com).

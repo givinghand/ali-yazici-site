@@ -72,13 +72,13 @@ Les taux changent selon le contrat. Ce qu’il faut vérifier avant l’envoi es
 
 ### Modèle prêt à l’emploi
 
-J’ai préparé un fichier où couverture, récapitulatif, carnet de mesures, métré, relevés de chantier, révision de prix, matériaux sur site et retenues sont liés. Saisissez vos postes, prix et taux du contrat dans les cellules orange ; dès qu’une cote est dans le métré, le montant remonte jusqu’au certificat. Les retenues applicables se lisent dans le contrat :
+J’ai préparé un fichier où couverture, certificat de paiement, récapitulatif, carnet de mesures et retenues sont liés. Saisissez vos postes, prix et taux du contrat dans les cellules orange ; dès qu’une cote est dans le métré, le montant remonte jusqu’au certificat. Les retenues applicables se lisent dans le contrat :
 
-**[Télécharger le modèle de récapitulatif de situation (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
+**[Télécharger le modèle de récapitulatif de situation (.xlsx)](/sablonlar/progress-payment-summary.xlsx)**
 
-Dans l’exemple, on retire les paiements précédents du travail fait, des matériaux sur site et de la révision : la situation n° 3 vaut 4 091 334,84 TL. Avec la TVA et après 1 275 255,72 TL de retenues, le net à payer est 3 634 346,09 TL. Pour vérifier la révision à part, calculez la même période dans l’[outil de révision de prix](/fr/tools/price-escalation).
+Dans l’exemple, on retire le total des paiements précédents du total à ce jour : la situation n° 3 vaut 4 979 824,40 TL. Avec la TVA et après 1 667 640,80 TL de retenues, le net à payer est 4 308 148,48 TL. Pour vérifier la révision à part, calculez la même période dans l’[outil de révision de prix](/fr/tools/price-escalation).
 
-<table class="net"><thead><tr><th>Ligne de la couverture</th><th>Montant</th></tr></thead><tbody><tr><td>Montant de cette situation</td><td>4 091 334,84 TL</td></tr><tr><td>TVA</td><td>+818 266,97 TL</td></tr><tr><td>Retenues</td><td>−1 275 255,72 TL</td></tr><tr class="son"><td>Net à payer</td><td>3 634 346,09 TL</td></tr></tbody></table>
+<table class="net"><thead><tr><th>Ligne du certificat</th><th>Montant</th></tr></thead><tbody><tr><td>Montant de cette situation</td><td>4 979 824,40 TL</td></tr><tr><td>TVA</td><td>+995 964,88 TL</td></tr><tr><td>Retenues</td><td>−1 667 640,80 TL</td></tr><tr class="son"><td>Net à payer</td><td>4 308 148,48 TL</td></tr></tbody></table>
 
 ## Que contient le dossier ?
 

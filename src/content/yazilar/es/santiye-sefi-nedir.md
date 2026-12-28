@@ -88,11 +88,11 @@ Quien piensa en mañana mientras escribe el parte de hoy empieza la mañana gana
 |---|---|---|
 | 07:30 | Vuelta por la obra, grúa y bomba confirmadas | Plan del día corregido |
 | 08:00 | 15 minutos con los jefes de cuadrilla | Quién, dónde, cuántos |
-| 09:00 | Revisión del forjado planta 4 del bloque B | [Ficha previa al hormigonado](/sablonlar/beton-dokum-onay-formu.xlsx) |
+| 09:00 | Revisión del forjado planta 4 del bloque B | [Ficha previa al hormigonado](/sablonlar/concrete-pour-approval.xlsx) |
 | 11:00 | Medición conjunta con la oficina técnica | Hoja de medición firmada |
 | 13:30 | Empieza el hormigonado, se toman probetas | Albaranes y números de probeta |
-| 15:30 | Materiales y cuadrillas confirmados para mañana | [Programa a 3 semanas](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx) actualizado |
-| 17:00 | Parte diario | [Parte diario](/sablonlar/gunluk-santiye-raporu-sablonu.xlsx) firmado |
+| 15:30 | Materiales y cuadrillas confirmados para mañana | [Programa a 3 semanas](/sablonlar/three-week-look-ahead.xlsx) actualizado |
+| 17:00 | Parte diario | [Parte diario](/sablonlar/daily-site-report.xlsx) firmado |
 
 ## Documentos que usa
 
@@ -142,4 +142,4 @@ Normalmente no; lo hace la oficina técnica. Pero aporta las mediciones y aproba
 **¿Puede serlo un recién titulado?**
 En proyectos pequeños sí, pero la mayoría de las empresas espera antes unos años como ingeniero de obra. Aprender en obra la secuencia y el trato con subcontratistas es la base del oficio.
 
-**[Descargar la plantilla del programa a 3 semanas (.xlsx)](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** · [Todas las plantillas](/es/templates)
+**[Descargar la plantilla del programa a 3 semanas (.xlsx)](/sablonlar/three-week-look-ahead.xlsx)** · [Todas las plantillas](/es/templates)

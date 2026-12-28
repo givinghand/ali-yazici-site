@@ -34,7 +34,7 @@ The gap between the cumulative income curve and the cumulative cost curve shows 
 
 ### 1 month or 2?
 
-On the “Vade” (terms) sheet of the template total spend is TRY 9,350,000. Receipts are represented as 90% of the previous period's spending; if you have the payment amounts, enter them in the separate column. Spending stays the same and only the collection delay goes from 1 month to 2. The table works by month, not by calendar day:
+In the example total spend is TRY 9,350,000. Receipts are represented as 90% of the previous period's spending; if you have the payment amounts, use those. Spending stays the same and only the collection delay goes from 1 month to 2. The table works by month, not by calendar day:
 
 | Month | Cumulative spend | Gap, received after 1 month | Gap, received after 2 months |
 |---|---:|---:|---:|
@@ -82,4 +82,4 @@ First find the cause: is the work late, or has cost increased? [Earned value ana
 **How often should the cash flow be updated?**
 Monthly, together with the programme and payment updates. In high-inflation periods the escalation forecast should be refreshed every month as well.
 
-**[Download the cash flow and S-curve template (.xlsx)](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx)** · [All templates](/en/templates)
+**[Download the cash flow and S-curve template (.xlsx)](/sablonlar/cash-flow-s-curve.xlsx)** · [All templates](/en/templates)

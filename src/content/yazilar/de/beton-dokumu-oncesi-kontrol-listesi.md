@@ -132,4 +132,4 @@ Das hängt von Bauteil, Spannweite, Betongüte und Temperatur ab. Seitliche Scha
 **Warum werden Proben genommen?**
 Um zu belegen, dass der gelieferte Beton die geforderte Festigkeit hat. Die Proben werden in festem Alter gedrückt (meist 7 und 28 Tage); die Ergebnisse verlangt man auch bei Zahlung und Abnahme.
 
-**[Prüfformular vor dem Betonieren herunterladen (.xlsx)](/sablonlar/beton-dokum-onay-formu.xlsx)** · [Alle Vorlagen](/de/templates)
+**[Prüfformular vor dem Betonieren herunterladen (.xlsx)](/sablonlar/concrete-pour-approval.xlsx)** · [Alle Vorlagen](/de/templates)

@@ -85,6 +85,6 @@ Numérotez chaque point avec un responsable et une date, documentez la réparati
 **Pourquoi la garantie revient-elle tard ?**
 Le plus souvent à cause de documents manquants, de réserves ouvertes ou d’un décompte inachevé. Commencer le dossier de clôture dans les derniers mois du chantier évite ce retard.
 
-**[Télécharger le modèle de liste des réserves (.xlsx)](/sablonlar/eksik-kusur-listesi.xlsx)** · [Tous les modèles](/fr/templates)
+**[Télécharger le modèle de liste des réserves (.xlsx)](/sablonlar/snag-list.xlsx)** · [Tous les modèles](/fr/templates)
 
 <p class="fine">Information générale ; pour les délais et les taux, le contrat et la législation en vigueur priment.</p>

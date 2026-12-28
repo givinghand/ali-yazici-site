@@ -132,4 +132,4 @@ It depends on the element, span, concrete grade and temperature. Side forms can 
 **Why are samples taken?**
 To prove that the delivered concrete has the required strength. Samples are crushed at set ages (usually 7 and 28 days); the results are also requested at payment and acceptance.
 
-**[Download the pre-pour check form (.xlsx)](/sablonlar/beton-dokum-onay-formu.xlsx)** · [All templates](/en/templates)
+**[Download the pre-pour check form (.xlsx)](/sablonlar/concrete-pour-approval.xlsx)** · [All templates](/en/templates)

@@ -77,7 +77,7 @@ Die vierte Frage ist die teure. Zahlt Ihnen der Auftraggeber 27,22 m² und Sie d
 
 ## Eintrag in die Vorlage
 
-Das Blatt „Ölçüm kuralı“ (Aufmaßregel) der [Aufmaßvorlage](/de/templates/quantity-take-off-sheet) misst diese Wand nach beiden Regeln nebeneinander. Geben Sie Wand- und Türmaße und die größte nicht abzuziehende Öffnung ein; beide Ergebnisse und die Differenz erscheinen. Für eigene Bauteile nutzen Sie das Blatt „Metraj“: Die Öffnung bekommt eine eigene Zeile mit Minuszeichen in Spalte F, die Leibungen eine weitere mit Plus. Wird die Öffnung nicht abgezogen, setzen Sie ihre Anzahl auf 0, statt die Zeile zu löschen; so sieht die prüfende Person, dass sie bewusst stehen blieb und nicht vergessen wurde.
+Das Blatt „Measurement rule“ (Aufmaßregel) der [Aufmaßvorlage](/de/templates/quantity-take-off-sheet) misst diese Wand nach beiden Regeln nebeneinander. Geben Sie Wand- und Türmaße und die größte nicht abzuziehende Öffnung ein; beide Ergebnisse und die Differenz erscheinen. Für eigene Bauteile nutzen Sie das Blatt „Take-off“: Die Öffnung bekommt eine eigene Zeile mit Minuszeichen in Spalte F, die Leibungen eine weitere mit Plus. Wird die Öffnung nicht abgezogen, setzen Sie ihre Anzahl auf 0, statt die Zeile zu löschen; so sieht die prüfende Person, dass sie bewusst stehen blieb und nicht vergessen wurde.
 
 Für eine zweite Kontrolle der Mengen folgen Sie der Reihenfolge in [Genaues Aufmaß](/de/posts/quantity-takeoff-accuracy).
 

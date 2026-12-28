@@ -35,4 +35,4 @@ In the posts I explain the numbers with everyday examples wherever I can. Memori
 
 ## Planned work
 
-A tool that produces cash flow and an S-curve from the work programme is in development; until then you can use the [Excel template](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx). To hear about new posts, follow the [RSS feed](/rss.xml) or get in touch directly by [email](mailto:akyaz0261@gmail.com).
+A tool that produces cash flow and an S-curve from the work programme is in development; until then you can use the [Excel template](/sablonlar/cash-flow-s-curve.xlsx). To hear about new posts, follow the [RSS feed](/rss.xml) or get in touch directly by [email](mailto:akyaz0261@gmail.com).

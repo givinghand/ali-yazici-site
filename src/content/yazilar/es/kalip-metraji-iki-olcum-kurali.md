@@ -77,7 +77,7 @@ La cuarta es la cara. Si el cliente le paga 27,22 m² y usted paga 30,00 m² al 
 
 ## Cómo introducirlo en la plantilla
 
-La hoja «Ölçüm kuralı» (regla de medición) de la [plantilla de mediciones](/es/templates/quantity-take-off-sheet) mide este muro con las 2 reglas, una al lado de la otra. Introduzca las medidas del muro y de la puerta y el mayor hueco que no se descuenta; aparecen los 2 resultados y la diferencia. Para sus propios elementos use la hoja «Metraj»: el hueco en su fila con el signo menos en la columna F y las jambas en otra con el más. Si el hueco no se descuenta, ponga su número en 0 en vez de borrar la fila; así quien revisa ve que se dejó a propósito y no por olvido.
+La hoja «Measurement rule» (regla de medición) de la [plantilla de mediciones](/es/templates/quantity-take-off-sheet) mide este muro con las 2 reglas, una al lado de la otra. Introduzca las medidas del muro y de la puerta y el mayor hueco que no se descuenta; aparecen los 2 resultados y la diferencia. Para sus propios elementos use la hoja «Take-off»: el hueco en su fila con el signo menos en la columna F y las jambas en otra con el más. Si el hueco no se descuenta, ponga su número en 0 en vez de borrar la fila; así quien revisa ve que se dejó a propósito y no por olvido.
 
 Para una segunda comprobación de las cantidades, siga el orden de [una medición exacta](/es/posts/quantity-takeoff-accuracy).
 

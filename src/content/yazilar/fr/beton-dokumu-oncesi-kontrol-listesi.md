@@ -132,4 +132,4 @@ Cela dépend de l’élément, de la portée, de la classe du béton et de la te
 **Pourquoi prélève-t-on des éprouvettes ?**
 Pour prouver que le béton livré a la résistance demandée. Elles sont écrasées à des âges fixés (en général 7 et 28 jours) ; les résultats sont aussi demandés au paiement et à la réception.
 
-**[Télécharger la fiche de contrôle avant bétonnage (.xlsx)](/sablonlar/beton-dokum-onay-formu.xlsx)** · [Tous les modèles](/fr/templates)
+**[Télécharger la fiche de contrôle avant bétonnage (.xlsx)](/sablonlar/concrete-pour-approval.xlsx)** · [Tous les modèles](/fr/templates)

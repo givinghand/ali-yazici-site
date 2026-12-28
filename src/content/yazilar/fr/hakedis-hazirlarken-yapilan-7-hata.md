@@ -72,7 +72,7 @@ Les montants sont un exemple pour de la maçonnerie à 1 000 TL/m² et une pé
 | 6. Révision oubliée | 3 102 698,82 TL non demandés sur une période de 10 millions de TL | Tableau d’indices et planning | Ligne de révision à part dans le récapitulatif |
 | 7. Saisie ERP tardive | 1 790 000 TL en attente absents du rapport de coûts du mois | Couverture de la situation approuvée | Provision saisie à la date d’approbation |
 
-4 de ces lignes ont leur place dans le **[modèle de récapitulatif de situation](/sablonlar/hakedis-icmal-sablonu.xlsx)** : quantité cumulée, paiement précédent, taux de retenue et colonne de contrôle.
+4 de ces lignes ont leur place dans le **[modèle de récapitulatif de situation](/sablonlar/progress-payment-summary.xlsx)** : quantité cumulée, paiement précédent, taux de retenue et colonne de contrôle.
 
 ## Liste de contrôle
 

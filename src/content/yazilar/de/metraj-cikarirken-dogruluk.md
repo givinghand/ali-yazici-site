@@ -36,7 +36,7 @@ In einem guten Aufmaßblatt ist jede Zeile nachvollziehbar: **Plannummer, Achse/
 
 Der Unterschied beträgt 0,06 m² oder 0,4 %. Liegt die Toleranz bei 1 %, ist die Zeile in Ordnung; wenn nicht, geht man zur Zeichnung zurück, statt den Mittelwert zu nehmen.
 
-**[Aufmaßvorlage herunterladen (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: Diese Wand steht in den ersten 2 Zeilen des Blattes „Metraj“; der Abzug wird mit Minuszeichen eingetragen, und die Spalte der zweiten Messung vergleicht den Unterschied mit der Toleranz. Nicht jede Öffnung wird abgezogen; ab welcher Größe, sagt die Aufmaßregel im Vertrag. Eine Wand nach 2 Regeln zeigt das [Schalungsbeispiel](/de/posts/formwork-measurement-two-rules).
+**[Aufmaßvorlage herunterladen (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)**: Diese Wand steht in den ersten 2 Zeilen des Blattes „Take-off“; der Abzug wird mit Minuszeichen eingetragen, und die Spalte der zweiten Messung vergleicht den Unterschied mit der Toleranz. Nicht jede Öffnung wird abgezogen; ab welcher Größe, sagt die Aufmaßregel im Vertrag. Eine Wand nach 2 Regeln zeigt das [Schalungsbeispiel](/de/posts/formwork-measurement-two-rules).
 
 ## 4. Gegenproben
 

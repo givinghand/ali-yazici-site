@@ -35,4 +35,4 @@ Dans les articles, j’explique les chiffres autant que possible avec des exempl
 
 ## À venir
 
-Un outil qui tire la trésorerie et la courbe en S du planning est en préparation ; en attendant, vous pouvez utiliser le [modèle Excel](/sablonlar/nakit-akisi-s-egrisi-sablonu.xlsx). Pour suivre les nouveaux articles, abonnez-vous au [flux RSS](/fr/rss.xml) ou écrivez-moi directement par [e-mail](mailto:akyaz0261@gmail.com).
+Un outil qui tire la trésorerie et la courbe en S du planning est en préparation ; en attendant, vous pouvez utiliser le [modèle Excel](/sablonlar/cash-flow-s-curve.xlsx). Pour suivre les nouveaux articles, abonnez-vous au [flux RSS](/fr/rss.xml) ou écrivez-moi directement par [e-mail](mailto:akyaz0261@gmail.com).

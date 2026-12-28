@@ -77,7 +77,7 @@ The fourth question is the expensive one. If the client pays you for 27.22 m² a
 
 ## Entering it in the template
 
-The “Ölçüm kuralı” (measurement rule) sheet of the [quantity take-off template](/en/templates/quantity-take-off-sheet) measures this wall under both rules side by side. Enter the wall and door dimensions and the largest opening that is not deducted; both results and the difference appear. For your own elements use the “Metraj” sheet: put the opening on its own row with the minus sign in column F and the reveals on another row with a plus. If the opening is not deducted, set its count to 0 instead of deleting the row; the checker can then see that it was left in on purpose and not forgotten.
+The “Measurement rule” sheet of the [quantity take-off template](/en/templates/quantity-take-off-sheet) measures this wall under both rules side by side. Enter the wall and door dimensions and the largest opening that is not deducted; both results and the difference appear. For your own elements use the “Take-off” sheet: put the opening on its own row with the minus sign in column F and the reveals on another row with a plus. If the opening is not deducted, set its count to 0 instead of deleting the row; the checker can then see that it was left in on purpose and not forgotten.
 
 For a second check of the quantities, follow the order in [accurate quantity take-off](/en/posts/quantity-takeoff-accuracy).
 

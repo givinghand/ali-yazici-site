@@ -1,4 +1,5 @@
-# Ücretsiz Excel şablonlarını üretir: public/sablonlar/<ad>.xlsx (örnek dolu) ve <ad>-bos.xlsx (boş).
+# Ücretsiz Excel şablonlarını iki dilde üretir (public/sablonlar): Türkçe <ad>.xlsx ve <ad>-bos.xlsx, İngilizce <en-ad>.xlsx ve <en-ad>-blank.xlsx.
+# Türkçe sayfalar Türkçe dosyayı, öteki 6 dil İngilizce dosyayı indirir. Dil ortak.dil_sec ile seçilir.
 # Kurgu scripts/sablon/ altında, her şablon ayrı dosyada. Site için sayfa listesi src/data/sablon-sayfalar.json'a yazılır.
 # Kullanım: python3 scripts/sablonlar.py [şablon-adı …]   (openpyxl ve soffice gerekir)
 import importlib, json, os, runpy, sys
@@ -10,9 +11,11 @@ sec = [a for a in sys.argv[1:] if a in MODUL] or MODUL
 yollar, sayfalar = [], {}
 for m in sec:
     mod = importlib.import_module('sablon.' + m)
-    for ornek in (True, False):
-        k = mod.kur(ornek); yollar.append(k.bitir())
-    sayfalar[k.dosya] = [dict(ad=a, tur=t, tr=x.split('|')[0], en=x.split('|')[1]) for a, t, x in k.sayfalar]
+    for dil in ('en', 'tr'):
+        ortak.dil_sec(dil)
+        for ornek in (True, False):
+            k = mod.kur(ornek); yollar.append(k.bitir())
+    sayfalar[k.dosya] = [dict(ad=a.split('|')[0], ad_en=a.split('|')[1], tur=t, tr=x.split('|')[0], en=x.split('|')[1]) for a, t, x in k.sayfalar]
 hesap = deger.hesapla(yollar); hata = []
 for y in yollar:
     h = deger.isle(y, hesap[y]); hata += [(os.path.basename(y), *x) for x in h]; print(os.path.relpath(y), os.path.getsize(y) // 1024, 'KB')

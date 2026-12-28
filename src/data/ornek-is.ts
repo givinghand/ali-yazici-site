@@ -29,7 +29,7 @@ export const ORNEK: Record<string, { tr: O; en: O }> = {
     en: { h: 'Effect of a revision on one room', p: 'The example room is 4.20 × 3.60 m and 2.80 m high. The revision narrows it by 30 cm and adds a 1.80 × 1.50 m window. The door is 0.90 × 2.10 m.',
       th: ['Item', 'Before', 'After', 'Difference', 'In 24 flats'], tr: [['Wall plaster (m²)', '41.79', '37.41', '−4.38', '−105.12'], ['Floor covering (m²)', '15.12', '13.86', '−1.26', '−30.24'], ['Skirting (m)', '14.70', '14.10', '−0.60', '−14.40']],
       s: 'A difference that looks trivial in one room changes the order quantity across repeated flats. The old and new quantities belong side by side on the same line, in the same unit, with the revision number.',
-      l: [['Take-off sheet template (.xlsx)', '/sablonlar/metraj-cetveli-sablonu.xlsx'], ['Quantity take-off accuracy', '/yazilar/metraj-cikarirken-dogruluk']] } },
+      l: [['Take-off sheet template (.xlsx)', '/sablonlar/quantity-take-off-sheet.xlsx'], ['Quantity take-off accuracy', '/yazilar/metraj-cikarirken-dogruluk']] } },
   'hfc-group': {
     tr: { h: 'Denetime bağlı malzeme siparişi', p: 'Bir katta modelden 96 m² alçı levha çıkıyor. Levha 1,20 × 2,40 m, yani 2,88 m². Sipariş, tesisat kapatma denetimi geçtikten sonra teslim edilecek şekilde veriliyor.',
       th: ['Yöntem', 'Hesap', 'Levha', 'Artan'], tr: [['Göz kararı', '“Fazla olsun”', '45', '12 levha, 33,6 m²'], ['Model + %10 fire', '105,6 ÷ 2,88 = 36,7', '37', '4 levha, 10,6 m²']],
@@ -47,7 +47,7 @@ export const ORNEK: Record<string, { tr: O; en: O }> = {
     en: { h: 'Cumulative quantities in repeated blocks', p: 'There are 6 identical blocks with 4,800 m² of internal plaster each. The subcontractor claims 5,300 m² for this period. The check uses the progress percentage of each block.',
       th: ['Block', 'Before', 'Today', 'This period (m²)'], tr: [['A', '100%', '100%', '0'], ['B', '70%', '100%', '1,440'], ['C', '10%', '60%', '2,400'], ['D', '0%', '20%', '960'], ['Total', '8,640 m²', '13,440 m²', '4,800']],
       s: 'The claim is 500 m² above the progress on site. The difference hides in a monthly total and shows at once in a cumulative table by block. Today’s 13,440 m² is 46.7% of the contract quantity of 28,800 m², and this is the figure that goes into the payment summary.',
-      l: [['Payment summary template (.xlsx)', '/sablonlar/hakedis-icmal-sablonu.xlsx'], ['What is a progress payment?', '/yazilar/hakedis-nedir']] } },
+      l: [['Payment summary template (.xlsx)', '/sablonlar/progress-payment-summary.xlsx'], ['What is a progress payment?', '/yazilar/hakedis-nedir']] } },
   'tekfen-construction': {
     tr: { h: 'Günlük üretim tablosu', p: 'Yol işinde bir günün üretimi. Her satırda miktarın yanında birimi ve nasıl ölçüldüğü yazar; ölçü yöntemi olmayan satır ilerlemeye sayılmaz.',
       th: ['İş', 'Plan', 'Gerçekleşen', 'Ölçüm yöntemi'], tr: [['Kazı (m³, yerinde)', '1.200', '1.080', 'Sabah ve akşam topografya, kesit farkı'], ['Dolgu (m³, sıkışmış)', '900', '900', 'Tabaka alanı × kalınlık, sıkışma testi geçen'], ['Drenaj borusu (m)', '120', '96', 'Döşenmiş ve kotu onaylı boy'], ['Asfalt (t)', '640', '656', 'Kantar fişi, kalınlık karotuyla kontrol']],
@@ -65,7 +65,7 @@ export const ORNEK: Record<string, { tr: O; en: O }> = {
     en: { h: 'Vertical logistics on a tower crane', p: 'On a high-rise it is crane hours, not crews, that run out. One crane has 10 hours a day; the plan for the next 3 weeks asks for 13.',
       th: ['Work', 'Requested (hours/day)', 'After the decision, daytime'], tr: [['Formwork lifts', '5.0', '5.0'], ['Rebar lifts', '3.5', '0 (evening shift)'], ['Façade panels', '2.5', '2.5'], ['Concrete skip', '2.0', '2.0'], ['Total', '13.0', '9.5']],
       s: 'Decision: rebar goes up in the evening shift, leaving the daytime crane to formwork and façade. The 3-hour gap closes without hiring a second crane. The decision enters the 3-week plan as a crane-hours line, and crews are allocated accordingly.',
-      l: [['3-week look-ahead template (.xlsx)', '/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx'], ['Construction schedule and critical path', '/yazilar/is-programi-ve-kritik-yol']] } },
+      l: [['3-week look-ahead template (.xlsx)', '/sablonlar/three-week-look-ahead.xlsx'], ['Construction schedule and critical path', '/yazilar/is-programi-ve-kritik-yol']] } },
 };
 
 // Örnek işin çizimi: değerler tablodakiyle aynıdır, aynı ölçekte karşılaştırılır

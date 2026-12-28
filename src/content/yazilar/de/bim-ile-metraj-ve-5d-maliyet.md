@@ -39,7 +39,7 @@ Die Beispieldecke misst 12,00 × 8,00 m. In Revision A ist sie 15 cm dick. In Re
 | Schalung unten (m²) | 96,00 | 96,00 | 96,00 | 93,00 | +3,00 |
 | Randschalung Schacht (m²) | 0,00 | 0,00 | 0,00 | 1,26 | −1,26 |
 
-In Revision A stimmen Modell und Handaufmaß überein; der Fehler zeigt sich erst in B. Der Beton liegt 3 % zu hoch, und die Randschalung fehlt ganz. Wiederholt sich das Geschoss 12-mal, sind es 6,48 m³ Beton Unterschied. Verglichen wird deshalb **Position für Position und bei jeder Revision**, nicht an der Summe. Für das Handaufmaß dient das [Aufmaßblatt](/sablonlar/metraj-cetveli-sablonu.xlsx), und das [Rohbauwerkzeug](/de/tools/structural-frame-cost) zeigt, ob die Verhältnisse von Beton und Schalung stimmen. In der Summe verstecken sich Fehler hintereinander: einer zu viel, einer zu wenig, und das Ergebnis wirkt unschuldig.
+In Revision A stimmen Modell und Handaufmaß überein; der Fehler zeigt sich erst in B. Der Beton liegt 3 % zu hoch, und die Randschalung fehlt ganz. Wiederholt sich das Geschoss 12-mal, sind es 6,48 m³ Beton Unterschied. Verglichen wird deshalb **Position für Position und bei jeder Revision**, nicht an der Summe. Für das Handaufmaß dient das [Aufmaßblatt](/sablonlar/quantity-take-off-sheet.xlsx), und das [Rohbauwerkzeug](/de/tools/structural-frame-cost) zeigt, ob die Verhältnisse von Beton und Schalung stimmen. In der Summe verstecken sich Fehler hintereinander: einer zu viel, einer zu wenig, und das Ergebnis wirkt unschuldig.
 
 ## Klassifikation
 
@@ -79,4 +79,4 @@ Neben Modellierwerkzeugen wie Revit, Tekla und Archicad sind Navisworks, Solibri
 **Womit fängt das technische Büro bei BIM an?**
 Mit dem Betonvolumen einer einzigen Decke. Vergleichen Sie Modell und Zeichnung, machen Sie aus dem Unterschied eine Regel und nehmen Sie dann Geschosse und Blöcke dazu. Die Regeln des Handaufmaßes stehen unter [Genaues Aufmaß](/de/posts/quantity-takeoff-accuracy).
 
-**[Aufmaßblatt herunterladen (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: Tragen Sie die Modellmenge als erste und das Handaufmaß als zweite Messung ein; die Datei berechnet den Unterschied.
+**[Aufmaßblatt herunterladen (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)**: Tragen Sie die Modellmenge als erste und das Handaufmaß als zweite Messung ein; die Datei berechnet den Unterschied.

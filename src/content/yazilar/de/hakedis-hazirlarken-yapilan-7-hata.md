@@ -72,7 +72,7 @@ Die Beträge sind ein Beispiel für Mauerwerk zu 1.000 TL/m² und einen Zeitraum
 | 6. Preisgleitung vergessen | 3.102.698,82 TL nicht gefordert, in einem Zeitraum mit 10 Millionen TL | Indextabelle und Bauzeitenplan | Eigene Zeile Preisgleitung in der Zusammenstellung |
 | 7. ERP-Buchung zu spät | 1.790.000 TL in Freigabe fehlen im Kostenbericht des Monats | Freigegebenes Deckblatt | Abgrenzung zum Datum der Freigabe |
 
-4 dieser Korrekturen haben in der **[Vorlage zur Abrechnungsübersicht](/sablonlar/hakedis-icmal-sablonu.xlsx)** einen Platz: kumulierte Menge, Vorzahlung, Abzugssatz und Kontrollspalte.
+4 dieser Korrekturen haben in der **[Vorlage zur Abrechnungsübersicht](/sablonlar/progress-payment-summary.xlsx)** einen Platz: kumulierte Menge, Vorzahlung, Abzugssatz und Kontrollspalte.
 
 ## Checkliste
 

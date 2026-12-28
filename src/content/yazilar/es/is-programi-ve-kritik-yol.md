@@ -47,7 +47,7 @@ Divida la estructura de una planta en 6 actividades. Las duraciones son días la
 
 El camino crítico es **A–B–C–E–F** y la planta dura 15 días. Si los pasatubos se retrasan 4 días, la planta no se retrasa; al quinto día el camino crítico pasa por D. 2 días de retraso en el encofrado llevan el final al día 17.
 
-Pase las actividades de A–B–C–E–F con su personal a la **[plantilla del programa a 3 semanas](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)**, anote lo ocurrido por horas en el [parte diario](/es/posts/daily-site-report-guide) y lea su valor a fin de mes con el [valor ganado](/es/posts/earned-value-analysis-evm).
+Pase las actividades de A–B–C–E–F con su personal a la **[plantilla del programa a 3 semanas](/sablonlar/three-week-look-ahead.xlsx)**, anote lo ocurrido por horas en el [parte diario](/es/posts/daily-site-report-guide) y lea su valor a fin de mes con el [valor ganado](/es/posts/earned-value-analysis-evm).
 
 ## 5. Nivelación de recursos
 

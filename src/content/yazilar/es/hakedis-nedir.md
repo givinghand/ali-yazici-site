@@ -72,13 +72,13 @@ Los porcentajes difieren en cada contrato. Qué revisar antes de presentar está
 
 ### Plantilla lista
 
-He preparado un archivo en el que están enlazados carátula, resumen, libro de mediciones, medición, registros de obra, revisión de precios, acopios y descuentos. Escriba sus partidas, precios y porcentajes del contrato en las celdas naranjas; al poner una medida, el importe llega solo hasta el certificado. Qué descuentos se aplican se lee en el contrato:
+He preparado un archivo en el que están enlazados carátula, certificado de pago, resumen, libro de mediciones y descuentos. Escriba sus partidas, precios y porcentajes del contrato en las celdas naranjas; al poner una medida, el importe llega solo hasta el certificado. Qué descuentos se aplican se lee en el contrato:
 
-**[Descargar la plantilla de resumen de certificación (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
+**[Descargar la plantilla de resumen de certificación (.xlsx)](/sablonlar/progress-payment-summary.xlsx)**
 
-En el ejemplo, al restar los pagos anteriores de lo ejecutado, los acopios y la revisión, la certificación n.º 3 es de 4.091.334,84 TL. Con el IVA y tras 1.275.255,72 TL de descuentos, el líquido es de 3.634.346,09 TL. Para comprobar la revisión aparte, calcule el mismo periodo en la [herramienta de revisión de precios](/es/tools/price-escalation).
+En el ejemplo, al restar el total de los pagos anteriores del total a la fecha, la certificación n.º 3 es de 4.979.824,40 TL. Con el IVA y tras 1.667.640,80 TL de descuentos, el líquido es de 4.308.148,48 TL. Para comprobar la revisión aparte, calcule el mismo periodo en la [herramienta de revisión de precios](/es/tools/price-escalation).
 
-<table class="net"><thead><tr><th>Línea de la carátula</th><th>Importe</th></tr></thead><tbody><tr><td>Importe de esta certificación</td><td>4.091.334,84 TL</td></tr><tr><td>IVA</td><td>+818.266,97 TL</td></tr><tr><td>Descuentos</td><td>−1.275.255,72 TL</td></tr><tr class="son"><td>Líquido a pagar</td><td>3.634.346,09 TL</td></tr></tbody></table>
+<table class="net"><thead><tr><th>Línea del certificado</th><th>Importe</th></tr></thead><tbody><tr><td>Importe de esta certificación</td><td>4.979.824,40 TL</td></tr><tr><td>IVA</td><td>+995.964,88 TL</td></tr><tr><td>Descuentos</td><td>−1.667.640,80 TL</td></tr><tr class="son"><td>Líquido a pagar</td><td>4.308.148,48 TL</td></tr></tbody></table>
 
 ## ¿Qué lleva el expediente?
 

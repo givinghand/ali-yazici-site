@@ -72,7 +72,7 @@ Los importes son un ejemplo para fábrica de bloque a 1.000 TL/m² y un periodo 
 | 6. Revisión olvidada | 3.102.698,82 TL sin reclamar en un periodo de 10 millones de TL | Tabla de índices y programa | Línea propia de revisión en el resumen |
 | 7. ERP con retraso | 1.790.000 TL pendientes no salen en el informe de costes del mes | Carátula de la certificación aprobada | Provisión con la fecha de aprobación |
 
-4 de estas líneas tienen su sitio en la **[plantilla de resumen de certificación](/sablonlar/hakedis-icmal-sablonu.xlsx)**: cantidad a origen, pago anterior, porcentaje de descuento y columna de control.
+4 de estas líneas tienen su sitio en la **[plantilla de resumen de certificación](/sablonlar/progress-payment-summary.xlsx)**: cantidad a origen, pago anterior, porcentaje de descuento y columna de control.
 
 ## Lista de comprobación
 

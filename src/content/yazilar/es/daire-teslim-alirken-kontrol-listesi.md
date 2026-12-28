@@ -89,7 +89,7 @@ Un acta que dice «problema en el baño» no obliga a nadie. Escriba sitio, defe
 | Salón, ventana oeste | La hoja roza abajo | 7 días |
 | Cocina, derecha de la encimera | No funciona el enchufe | 3 días |
 
-Lleva la firma de las 2 partes, la fecha y las lecturas. Para un formato listo puede usar la [plantilla de lista de defectos](/sablonlar/eksik-kusur-listesi.xlsx).
+Lleva la firma de las 2 partes, la fecha y las lecturas. Para un formato listo puede usar la [plantilla de lista de defectos](/sablonlar/snag-list.xlsx).
 
 ## Defectos ocultos
 

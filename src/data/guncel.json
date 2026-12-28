@@ -1,4 +1,5 @@
 {
+  "terimler": { "tarih": "2026-12-28", "adlar": ["asrs", "s-curve", "concrete-curing", "snag-list", "shop-drawings", "rack-supported-warehouse"], "tr": ["asrs", "s-egrisi", "kur", "eksik-kusur", "imalat-projesi", "raf-tasiyicili"] },
   "araclar": {
     "/araclar/asrs-anahtar-teslim": "2026-12-22",
     "/araclar/fiyat-farki": "2026-12-22",

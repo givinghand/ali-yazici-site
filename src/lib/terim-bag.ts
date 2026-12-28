@@ -29,7 +29,7 @@ const kur = (m: Record<string, string>, en: boolean) => Object.entries(m).map(([
   const tam = ad[0] === '=', a = tam ? ad.slice(1) : ad;
   // Türkçe büyük/küçük harf eşliği (İ/i, I/ı) elle kurulur
   const desen = [...a].map((c) => { const k = c.toLocaleLowerCase(en ? 'en' : 'tr'), b = c.toLocaleUpperCase(en ? 'en' : 'tr'); return k === b ? kac(c) : tam && c === b && a.length < 9 ? kac(c) : `[${k}${b}]`; }).join('');
-  return { id, re: new RegExp(`(?<![\\p{L}\\d-])${desen}${en ? '(?:s)?' : tam ? "(?:[’']\\p{L}+)?" : "\\p{L}{0,7}(?:[’']\\p{L}+)?"}(?![\\p{L}\\d-])`, 'u') };
+  return { id, re: new RegExp(`(?<![\\p{L}\\d-])${id === 'asrs' ? 'AS[/-]?RS' : desen}${en ? '(?:s)?' : tam ? "(?:[’']\\p{L}+)?" : "\\p{L}{0,7}(?:[’']\\p{L}+)?"}(?![\\p{L}\\d-])`, 'u') };
 }).sort((x, y) => y.re.source.length - x.re.source.length);
 // Öbür dillerde aranan yazım terimin sözlükteki adıdır; çekim eki alabilir (Rusçada sözcük sonu da değişir)
 // Genel sözle karışabilen adlar bağlanmaz (Arapça "السقف" hem çatı hem üst sınır, "ada" hem ada hem blok demektir)

@@ -5,7 +5,6 @@ description: "Koridor eni, göz boyu, kat aralığı ve palet tipi istif makinel
 answer: "İstif makineli palet AS/RS'de her koridorda raya bağlı bir makine çalışır ve paleti koridorun 2 yanındaki raflara bırakır. Ön tasarımda Euro palet için 1,5–1,8 m, 1000 × 1200 mm palet için 1,7–2,0 m koridor eni alınır. Kapasite, koridor sayısı, raf derinliği, kat sayısı ve göze sığan palet sayısının çarpımından bulunur."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, istif-makinesi, depo, palet-rafı, raf-sistemleri]
 ---
 

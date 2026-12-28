@@ -5,7 +5,6 @@ description: "Notez le périmètre, la quantité et l’effet sur le délai d’
 answer: "Vérifiez d’abord si la demande relève d’un poste existant du contrat. Sinon, gardez l’ordre écrit, les mesures, les photos et les plans touchés, et proposez un nouveau prix unitaire selon la méthode du contrat ou de la réglementation. Suivez séparément le coût et l’effet sur le délai ; le montant n’entre dans un paiement qu’après approbation du prix."
 date: 2026-07-10
 updated: 2026-12-26
-category: Maliyet
 tags: [travaux supplémentaires, nouveau prix unitaire, contrat, situation de travaux, bureau technique]
 ---
 

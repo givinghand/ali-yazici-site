@@ -5,7 +5,6 @@ description: "Berechnen Sie den Puffer in einem Geschossplan von 15 Tagen und se
 answer: "Ein Verzug, der kürzer ist als der Puffer eines Vorgangs, verschiebt den Endtermin nicht, solange alles andere gleich bleibt. Im Beispiel hat das Vorbereiten der Durchführungen 4 Tage Puffer; 2 Tage Verzug lassen das Ende bei Tag 15. Die Schalung liegt auf dem kritischen Weg, derselbe Verzug schiebt das Ende auf Tag 17. Der kritische Weg ist die Kette der Vorgänge mit Gesamtpuffer null."
 date: 2026-05-15
 updated: 2026-12-26
-category: Planlama
 tags: [Bauzeitenplan, kritischer Weg, CPM, Primavera, Terminplanung]
 ---
 

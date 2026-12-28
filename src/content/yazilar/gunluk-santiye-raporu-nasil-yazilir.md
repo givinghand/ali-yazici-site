@@ -5,7 +5,6 @@ description: "2 vardiyaya katılan personeli bir kez sayın. Beklemeleri, günl�
 answer: "Vardiya toplamlarından 2 vardiyada da çalışanlar bir kez düşülür: gündüz 18, akşam 10 ve ortak 4 kişi varsa sahada 24 farklı kalıpçı vardır. Günlük rapor; hava durumu, ekip ve ekipman sayısı, bölge bölge imalat, gelen malzeme, talimat, kontrol, bekleme ve fotoğrafları aynı gün kaydeder. Tamamlanan iş ile kabul edilen iş ayrı yazılır."
 date: 2026-08-10
 updated: 2026-12-26
-category: Saha notları
 tags: [şantiye-yönetimi, raporlama, doküman, hakediş, temel-bilgi]
 ---
 

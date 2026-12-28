@@ -5,7 +5,6 @@ description: "Lleve 2 ofertas de montaje de las mismas 1.000 toneladas al mismo 
 answer: "Los precios por tonelada solo se pueden comparar con el mismo alcance. Grúa, gruista, descarga, plus de turno, movilización, esperas y la forma de medir la tonelada varían de una oferta a otra. En el ejemplo, una oferta que parece un 12 % más cara resulta 2.000 € más barata al sumar lo que falta; si las toneladas se pesan en báscula, el orden vuelve a cambiar."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [oferta, montaje, subcontratista, estructura metálica, comparación de ofertas, precio unitario, contrato]
 ---
 

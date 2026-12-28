@@ -5,7 +5,6 @@ description: "A mini-load is an automated store for cartons and totes instead of
 answer: "A mini-load is a small-scale AS/RS for plastic totes and cartons. A light stacker crane takes the tote from the rack and brings it to a picking station. Because the load is small, the level pitch goes down to 30 cm, the aisle narrows to about 1 m and a building holds a large number of small positions."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, mini-load, warehouse, order-picking, racking]
 ---
 

@@ -5,7 +5,6 @@ description: "Suivez réponses aux demandes d’information, révisions et liste
 answer: "Quand une nouvelle révision sort, 2 choses se font ensemble : le nouveau plan va à toutes les personnes de la liste de diffusion, et chaque ancien exemplaire est récupéré et marqué périmé. Le registre suit la date de réponse, la diffusion et le retrait dans des colonnes séparées. Le système de numérotation et les codes de révision et de statut s’écrivent au début du projet."
 date: 2026-09-04
 updated: 2026-12-26
-category: Dijital inşaat
 tags: [contrôle documentaire, révision, RFI, bureau technique, qualité]
 ---
 

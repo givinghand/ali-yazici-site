@@ -5,7 +5,6 @@ description: "Decide when a factory test result still holds on site by checking 
 answer: "An item that passed the factory acceptance test (FAT) stays closed if the tested condition is unchanged on site. If the serial number, software version, load or site interface has changed, only the part affected by that change is tested again in the site acceptance test (SAT). Items that could not be tested at the factory go on the SAT list from the start."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, FAT, SAT, acceptance-test, automated-warehouse, stacker-crane, software-version]
 ---
 

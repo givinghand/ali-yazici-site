@@ -5,7 +5,6 @@ description: "Vergleichen Sie das Betonvolumen aus dem Modell mit Zeichnung und 
 answer: "Modellmengen müssen meist angepasst werden, bevor sie in eine Abschlagsrechnung gehen. Die im Modell hinterlegte Aufmaßregel kann vom Vertrag abweichen; Kreuzungen von Balken und Decke, Öffnungsabzug und Verschnitt werden gesondert geprüft. Der Bauzeitenplan am Modell ergibt 4D, die Kosten ergeben 5D. Vergleichen Sie Modell- und Zeichnungsmengen zuerst an einem Geschoss; gehen Sie weiter, sobald der Unterschied erklärt ist."
 date: 2026-09-25
 updated: 2026-12-26
-category: Dijital inşaat
 tags: [BIM, 5D, Aufmaß, Kosten, digitales Bauen]
 ---
 

@@ -4,7 +4,6 @@ seo: "Bu sitede neler olacak?"
 description: "Şantiyede kullandığım hesapları ve örnek dosyaları neden paylaşıyorum? İlk kez gelenler için araçlar ve rehber."
 date: 2026-01-09
 updated: 2026-12-26
-category: Duyuru
 tags: [duyuru, yol-haritası]
 ---
 

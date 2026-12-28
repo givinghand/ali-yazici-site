@@ -5,7 +5,6 @@ description: "Otomatik depo ile klasik depo arasındaki ek yatırımın 5,2 yıl
 answer: "AS/RS için ek yatırımın basit geri ödeme süresi, klasik depoya göre ödenen farkın net yıllık tasarrufa bölünmesiyle bulunur. Net tasarruf; işçilik, alan kullanımı ve hatalı işlemlerde sağlanan yıllık tasarruftan bakım, enerji, yazılım ve sigorta gideri düşülerek hesaplanır. Örnekte 8,5 milyon € fark ve 1.632.000 € net tasarrufla süre 5,2 yıldır. Net tasarruf sıfır ya da negatifse bu varsayımlarla ek yatırım kendini geri ödemez."
 date: 2026-12-21
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, otomatik-depo, geri-dönüş, yatırım, maliyet]
 ---
 

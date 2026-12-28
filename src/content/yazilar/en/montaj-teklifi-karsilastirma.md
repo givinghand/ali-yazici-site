@@ -5,7 +5,6 @@ description: "Bring 2 erection quotes for the same 1,000 tonnes to equal scope: 
 answer: "Tonne rates can only be compared when the scope is the same. Crane, operator, unloading, shift premium, mobilisation, waiting and the way a tonne is measured vary between quotes. In the example a quote that looks 12% dearer turns out €2,000 cheaper once the missing items are added; if tonnes are weighed on a weighbridge, the order flips again."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [bid, erection, subcontractor, steel, bid-comparison, unit-price, contract]
 ---
 

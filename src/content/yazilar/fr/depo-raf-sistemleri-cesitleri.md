@@ -5,7 +5,6 @@ description: "Comparez les rayonnages classiques, à double profondeur et à nav
 answer: "Les principaux rayonnages à palettes sont le palettier classique, la double profondeur, l’accumulation, le push-back, le dynamique, le mobile, la navette, le cantilever et l’entrepôt automatisé (AS/RS). Le palettier classique convient quand chaque palette doit être accessible ; l’accumulation et la navette conviennent à beaucoup de palettes du même produit. Dans un AS/RS, l’accès dépend de l’implantation et de la profondeur."
 date: 2026-10-30
 updated: 2026-12-26
-category: Maliyet
 tags: [rayonnage, entrepôt, palettier, AS/RS, bases]
 ---
 

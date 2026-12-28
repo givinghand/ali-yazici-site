@@ -5,7 +5,6 @@ description: "¿Cómo cambia el presupuesto de un almacén de 55.000 palés al p
 answer: "Con un objetivo de 55.000 palés y una huella de unos 7.425 m² sin cambios, pasar de 6 a 8 pasillos sube el presupuesto del ejemplo 1.503.248 € (8,9 %); cerca del 64 % de la diferencia viene de transelevadores, carriles y transportadores. El presupuesto total depende de la capacidad y la geometría, el acero, las máquinas, el software, la obra civil, los índices y tipos de cambio y el alcance."
 date: 2026-11-27
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, almacén, coste, estanterías, licitación]
 ---
 

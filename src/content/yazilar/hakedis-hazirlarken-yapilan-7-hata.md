@@ -5,7 +5,6 @@ description: "Metrajdan ERP kaydına 7 hakediş hatasını inceleyin. Dosyayı o
 answer: "Dosyayı onaya göndermeden önce 7 noktaya bakın: miktarların sahadaki ölçülerle uyumu, imzalı ataşmanlar, birikimli hesap, sözleşmeye özgü kesintiler, ek işlerin yazılı onayı, fiyat farkının ayı ve maliyet kaydı. Bir kalemi kontrol ederken önce ölçüye, sonra imzalı ataşmana ve sözleşme satırına bakılır."
 date: 2026-04-10
 updated: 2026-12-26
-category: Planlama
 tags: [hakediş, teknik-ofis, taşeron, metraj]
 ---
 

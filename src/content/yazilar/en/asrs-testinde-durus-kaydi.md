@@ -5,7 +5,6 @@ description: "Separate a crane fault from waiting for pallets in a one-hour acce
 answer: "The answer is in the contract clause that defines the test boundary. If the boundary is the stacker crane alone, waiting for pallets at the infeed is external and comes out of the measured time; if it is the whole warehouse, the same wait counts as system downtime. Agree the start, end, cause and owner of every stop before anyone calculates a percentage."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, acceptance-test, availability, automated-warehouse, stacker-crane, records]
 ---
 

@@ -5,7 +5,6 @@ description: "Comment le surcoût d’un entrepôt automatisé par rapport à un
 answer: "Le délai de retour simple d’un AS/RS est le surcoût par rapport à un entrepôt classique, divisé par l’économie nette annuelle. Cette économie est le gain en main-d’œuvre, en surface et en erreurs, moins la maintenance, l’énergie, le logiciel et l’assurance. Dans l’exemple, 8,5 millions d’euros de surcoût et 1 632 000 € d’économie nette donnent 5,2 ans. Si l’économie nette est nulle ou négative, l’investissement n’est pas amorti dans ces hypothèses."
 date: 2026-12-21
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, entrepôt automatisé, délai de retour, investissement, coût]
 ---
 

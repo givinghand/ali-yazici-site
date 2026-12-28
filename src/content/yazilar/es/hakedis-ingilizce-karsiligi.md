@@ -5,7 +5,6 @@ description: "La palabra turca hakediş abarca 3 etapas que el inglés separa: p
 answer: "No. El expediente que presenta el subcontratista es una payment application, el documento con el importe a pagar tras la revisión es un payment certificate y el dinero que llega a la cuenta es el payment. En turco hakediş puede servir para los 3, así que decida a qué etapa se refiere antes de traducir y use el término definido en el contrato."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kariyer
 tags: [hakediş, inglés de obra, payment application, payment certificate, RFI, correo, glosario]
 ---
 

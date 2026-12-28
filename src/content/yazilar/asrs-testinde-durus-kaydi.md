@@ -5,7 +5,6 @@ description: "Bir saatlik kabul denemesinde makine arızasını ve palet bekleme
 answer: "Cevap, test sınırını tarif eden sözleşme maddesindedir. Sınır yalnızca istif makinesiyse girişteki palet beklemesi dış bekleme sayılıp süreden çıkarılır; sınır deponun tamamıysa aynı bekleme sistemin duruşudur. Bu yüzden yüzde hesaplanmadan önce duruşların başlangıcı, bitişi, nedeni ve sorumlusu 2 tarafça onaylanır."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, kabul-testi, kullanılabilirlik, otomatik-depo, istif-makinesi, kayıt]
 ---
 

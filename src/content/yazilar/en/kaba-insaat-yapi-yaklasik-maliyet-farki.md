@@ -5,7 +5,6 @@ description: "See why a concrete frame estimate and the official building cost d
 answer: "For a 5-storey, 1,500 m² residential block the concrete frame estimate is TRY 9,964,411 before VAT, and the official cost at the 2026 rate for group III.B is TRY 31,575,000. The 2 rest on different scopes and assumptions: the first covers concrete, rebar and formwork, the second is the fee basis for a finished building. The difference is not a budget for finishes."
 date: 2026-12-21
 updated: 2026-12-26
-category: Maliyet
 tags: [structural-frame, building-unit-cost, cost, unit-cost, tender]
 ---
 

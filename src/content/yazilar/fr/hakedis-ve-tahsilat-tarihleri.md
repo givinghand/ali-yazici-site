@@ -5,7 +5,6 @@ description: "Métré, demande, approbation, facture, échéance et encaissement
 answer: "L’approbation montre que le client accepte le montant, pas que l’argent est arrivé. Si les travaux de mai sont approuvés en juin et payés en juillet, ils figurent en mai dans le rapport de production, en juin dans la liste des créances et en juillet dans le tableau de trésorerie. Avec la reprise d’avance et la retenue de garantie, le montant à payer est en outre inférieur à la valeur approuvée."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [situation de travaux, encaissement, trésorerie, avance, retenue de garantie, créances, bureau technique]
 ---
 

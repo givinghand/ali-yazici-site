@@ -3,7 +3,8 @@
 import { getCollection } from 'astro:content';
 import { cv, slugify } from './site';
 import { tools } from './tools';
-import { catName } from '../i18n';
+import { HEPSI, konuAd, metin } from '../lib/konu';
+import { KONU_EN } from './adresler';
 import { enSlug } from './enslugs';
 
 export type OgCard = { key: string; kicker: string; title: string; sub: string; lang: 'tr' | 'en' };
@@ -34,8 +35,9 @@ export async function ogCards(): Promise<OgCard[]> {
   }
   for (const p of await getCollection('yazilar', (p) => !p.data.draft && (!p.id.includes('/') || p.id.startsWith('en/')))) {
     const en = p.id.startsWith('en/');
-    c.push({ key: en ? `en-posts-${enSlug(p.id)}` : `yazilar-${p.id}`, kicker: `${en ? 'Post' : 'Yazı'} · ${catName(p.data.category, en ? 'en' : 'tr')}`, title: p.data.title, sub: p.data.description, lang: en ? 'en' : 'tr' });
+    c.push({ key: en ? `en-posts-${enSlug(p.id)}` : `yazilar-${p.id}`, kicker: `${en ? 'Post' : 'Yazı'} · ${konuAd(p.id, en ? 'en' : 'tr')}`, title: p.data.title, sub: p.data.description, lang: en ? 'en' : 'tr' });
   }
+  for (const k of HEPSI) for (const lang of ['tr', 'en'] as const) c.push({ key: lang === 'tr' ? `yazilar-konu-${k.yol}` : `en-posts-topic-${KONU_EN[k.yol]}`, kicker: lang === 'tr' ? 'Yazılar' : 'Posts', title: metin(k, lang).ad, sub: metin(k, lang).soz, lang });
   for (const lang of ['tr', 'en'] as const) for (const e of cv[lang].experience as any[]) {
     c.push({ key: `${lang === 'tr' ? 'projeler' : 'en-projects'}-${slugify(e.org)}`, kicker: `${lang === 'tr' ? 'Proje dosyası' : 'Case file'} · ${e.org}`, title: e.project || e.org, sub: `${e.role} · ${e.place}`, lang });
   }

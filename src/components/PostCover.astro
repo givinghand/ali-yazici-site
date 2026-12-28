@@ -1,10 +1,15 @@
 ---
 // Yazı kapağı: sitenin pafta diliyle, yazının konusuna göre çizilen küçük SVG levha.
-// Görsel dosyası gerekmez; konu yazı kısa adından (slug) ve kategoriden seçilir, ölçüler
+// Görsel dosyası gerekmez; konu yazı kısa adından (slug), yoksa ana kategoriden seçilir, ölçüler
 // kısa addan türetilen tohumla her yazıda biraz farklı çıkar.
-interface Props { slug: string; cat: string; no?: string }
-const { slug, cat, no = '' } = Astro.props;
+import { anaKonu } from '../lib/konu';
+import { adi } from '../lib/yazi';
+import { YERLER } from '../data/kategoriler';
+interface Props { slug: string; no?: string }
+const { slug, no = '' } = Astro.props;
 const s = slug.replace(/^en\//, '');
+// Araç kartlarının kısa adı yazı değildir, kategorisi olmaz
+const konu = adi(slug) in YERLER ? anaKonu(slug)?.konu.id : undefined;
 let seed = [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 const rnd = () => ((seed = (seed * 1103515245 + 12345) >>> 0) % 1000) / 1000;
 const kind =
@@ -13,12 +18,12 @@ const kind =
   /asrs|raf|envanter/.test(s) ? 'rack' :
   /fiyat-farki/.test(s) ? 'index' :
   /nakit|kazanilmis/.test(s) ? 'scurve' :
-  /kritik|is-programi/.test(s) ? 'gantt' :
+  /kritik|is-programi|vinc/.test(s) ? 'gantt' :
   /bim|metraj|kaba/.test(s) ? 'iso' :
-  /hakedis|kesin-hesap|dokuman|taseron|teknik-ofis/.test(s) ? 'docs' :
-  /birim-fiyat|ek-is|ihale|yaklasik/.test(s) ? 'bars' :
-  /zelanda|kariyer/.test(s) || cat === 'Kariyer' ? 'route' :
-  cat === 'Maliyet' ? 'bars' : cat === 'Planlama' ? 'gantt' : cat === 'Kalite' ? 'docs' : 'note';
+  /hakedis|kesin-hesap|dokuman|taseron|teknik-ofis|beton-dokumu|fat-ve|wms/.test(s) ? 'docs' :
+  /birim-fiyat|ek-is|ihale|teklif|yaklasik|denetim-bedeli/.test(s) ? 'bars' :
+  /zelanda|kariyer|santiye-sefi/.test(s) ? 'route' :
+  konu === 'asrs' ? 'rack' : konu === 'betonarme' || konu === 'celik' ? 'iso' : konu === 'teknik-ofis' ? 'docs' : 'note';
 const W = 400, H = 170;
 const bars = Array.from({ length: 7 }, (_, i) => 30 + i * 10 + rnd() * 40);
 const gantt = Array.from({ length: 5 }, (_, i) => { const x = 40 + i * 38 + rnd() * 20; return [x, 50 + rnd() * 70]; });

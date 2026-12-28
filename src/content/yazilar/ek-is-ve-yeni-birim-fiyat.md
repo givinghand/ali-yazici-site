@@ -5,7 +5,6 @@ description: "Bir ek iş talebinin kapsamını, miktarını ve süre etkisini ka
 answer: "Önce talebin sözleşmedeki bir poza girip girmediğine bakılır. Girmiyorsa yazılı talimat, ölçü, fotoğraf ve etkilenen paftalar kaydedilir; yeni birim fiyat, sözleşmede ya da uygulanacak mevzuatta yazan yönteme göre analizle önerilir. Bedel ve süre etkisi ayrı izlenir; tutar hakedişe fiyat onayından sonra girer."
 date: 2026-07-10
 updated: 2026-12-26
-category: Maliyet
 tags: [ek-iş, yeni-birim-fiyat, sözleşme, hakediş, teknik-ofis]
 ---
 

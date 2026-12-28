@@ -5,7 +5,6 @@ description: "Track the quantity to be made, received on site and issued to the 
 answer: "3 quantities are tracked for every product code: the total to be made, the quantity received on site and the quantity issued to the steel erection crew. The differences show whether material is at the factory, in the store or with the subcontractor. The subcontractor’s inventory controller reports to the main contractor every day, and a weekly joint count verifies the record. The next delivery date is worked out from how many days the material on site will last."
 date: 2026-12-24
 updated: 2026-12-26
-category: Saha notları
 tags: [inventory, material-tracking, deliveries, subcontractor, steel-erection, automated-warehouse]
 ---
 

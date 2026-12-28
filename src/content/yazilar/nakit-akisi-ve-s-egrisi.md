@@ -5,7 +5,6 @@ description: "Tahsilat bir ay geciktiğinde nakit açığı ne kadar büyür? Ay
 answer: "Örnekte 6. ayın sonundaki en yüksek birikimli nakit açığı 1.915.000 TL’dir; tahsilat bir ay daha gecikince 3.265.000 TL’ye çıkar. Nakit akışı tablosu her ay için harcamayı ve tahsilatı ayrı yazar, birikimli farkın en büyük olduğu ay gereken işletme sermayesini gösterir. Birikimli harcama grafiğine S-eğrisi denir."
 date: 2026-06-05
 updated: 2026-12-26
-category: Planlama
 tags: [nakit-akışı, S-eğrisi, finansman, iş-programı, hakediş]
 ---
 

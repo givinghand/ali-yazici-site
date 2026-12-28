@@ -5,7 +5,6 @@ description: "Wie ändert der Schritt von 6 auf 8 Gassen das Budget eines Lagers
 answer: "Bei gleichem Ziel von 55.000 Paletten und gleicher Grundfläche von rund 7.425 m² steigt das Beispielbudget von 6 auf 8 Gassen um 1.503.248 € (8,9 %); etwa 64 % davon entfallen auf Regalbediengeräte, Schienen und Fördertechnik. Das Gesamtbudget bestimmen Kapazität und Geometrie, Stahl, Maschinen, Software, Bauarbeiten, Indizes und Wechselkurse sowie der Leistungsumfang."
 date: 2026-11-27
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, Lager, Kosten, Regale, Ausschreibung]
 ---
 

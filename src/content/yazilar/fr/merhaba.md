@@ -4,7 +4,6 @@ seo: "De quoi parle ce site ?"
 description: "Pourquoi je partage les calculs et les fichiers types que j’utilise sur chantier, avec des outils et un guide pour une première visite."
 date: 2026-01-09
 updated: 2026-12-26
-category: Duyuru
 tags: [annonce, feuille de route]
 ---
 

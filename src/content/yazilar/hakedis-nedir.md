@@ -5,7 +5,6 @@ description: "Birikimli ölçülerden aylık brüt imalat tutarını bulun. Kesi
 answer: "Hakediş, belirli bir tarihe kadar yapılan işin miktarını ve karşılığını gösteren hesaptır. Birikimli hazırlanır: işin başından bugüne kadarki tutardan önceki dönemlerin toplam tutarı düşülür, kalan bu dönemin brüt tutarıdır. Teminat, avans ve vergi gibi kesintilerle ödenecek net tutara geçilir. Teknik ofis hazırlar, kontrol mühendisi inceler, işveren onaylar."
 date: 2026-01-23
 updated: 2026-12-26
-category: Planlama
 tags: [hakediş, teknik-ofis, metraj, temel-bilgi, taşeron]
 ---
 

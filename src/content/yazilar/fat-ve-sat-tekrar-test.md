@@ -5,7 +5,6 @@ description: "Fabrikada geçen bir testin sahada ne zaman geçerli kaldığını
 answer: "Fabrika kabul testinde (FAT) geçen bir madde, test edilen koşul sahada aynı kaldıysa kapalı kalır. Seri numarası, yazılım sürümü, yük ya da saha arayüzü değiştiyse yalnızca bu değişiklikten etkilenen bölüm saha kabul testinde (SAT) yeniden denenir. Fabrikada denenemeyen maddeler ise baştan SAT listesine yazılır."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, FAT, SAT, kabul-testi, otomatik-depo, istif-makinesi, yazılım-sürümü]
 ---
 

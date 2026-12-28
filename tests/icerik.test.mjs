@@ -5,6 +5,8 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { kayit, puan } from '../src/lib/ara.ts';
 import { TERMS } from '../src/data/sozluk.ts';
+import { KONULAR, YAPILAR, YERLER } from '../src/data/kategoriler.ts';
+import { KONU_EN } from '../src/data/adresler.ts';
 import { DURUM } from '../src/data/durum.ts';
 import { YIL, RG, ONCEKI, GRUPLAR } from '../src/data/yapi-maliyet.ts';
 import { geriOdeme } from '../src/lib/geri-odeme.js';
@@ -102,4 +104,18 @@ test('Sesli okuma: birim, sayı, kısaltma ve formül', () => {
   t('105 kg/m³', '105 kilograms per cubic metre', 'en');
   assert.equal(sayiYazi(1001000), 'bir milyon bin'); assert.equal(sayiYazi(1100), 'bin yüz');
   assert.equal(tabloOzet(['Zaman', 'Süre'], 3), 'Tabloda 3 satır var ve şu bilgiler karşılaştırılıyor: Zaman ve Süre.');
+});
+
+// ---------------------------------------------------------------- yazı kategorileri
+test('Kategoriler: her yazının yeri var, yerler tanımlı, her konunun İngilizce adresi var', () => {
+  const adlar = readdirSync(new URL('../src/content/yazilar/', import.meta.url)).filter((f) => f.endsWith('.md') && !f.startsWith('_')).map((f) => f.slice(0, -3));
+  assert.deepEqual(Object.keys(YERLER).sort(), adlar.sort());
+  const gecerli = new Set([...KONULAR.flatMap((k) => k.alt.map((a) => `${k.id}/${a[0]}`)), ...YAPILAR.map((k) => k.id)]);
+  for (const [ad, y] of Object.entries(YERLER)) {
+    for (const x of y) assert.ok(gecerli.has(x), `${ad}: ${x}`);
+    const konu = y.filter((x) => x.includes('/')).map((x) => x.split('/')[0]);
+    assert.equal(new Set(konu).size, konu.length, `${ad}: aynı konuda 2 alt konu`);
+    if (y.length) assert.ok(y[0].includes('/'), `${ad}: ana konu ilk sırada olmalı`);
+  }
+  assert.deepEqual([...KONULAR, ...YAPILAR].map((k) => k.yol).sort(), Object.keys(KONU_EN).sort());
 });

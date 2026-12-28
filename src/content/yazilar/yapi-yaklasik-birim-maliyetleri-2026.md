@@ -5,7 +5,6 @@ description: "2026 yapı yaklaşık birim maliyetleri tablosunda yapı grubunu b
 answer: "Yapınızı tarif eden satırı 3 Şubat 2026 tarihli ve 33157 sayılı Resmî Gazete’deki tebliğde bulun, o satırdaki KDV hariç TL/m² bedelini toplam inşaat alanıyla çarpın. Örnek: 3 katın üzerinde, 21,50 m’ye kadar bir konut III.B grubundadır; 1.500 × 21.050 = 31.575.000 TL. Bu tutar mimarlık ve mühendislik hizmet bedellerinde kullanılır, yapım bütçesi değildir."
 date: 2026-02-27
 updated: 2026-12-26
-category: Maliyet
 tags: [yapı-yaklaşık-maliyeti, birim-maliyet, maliyet, ruhsat, temel-bilgi]
 ---
 

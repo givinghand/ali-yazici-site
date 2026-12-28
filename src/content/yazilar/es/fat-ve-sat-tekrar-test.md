@@ -5,7 +5,6 @@ description: "Decida cuándo sigue valiendo en obra un resultado de fábrica seg
 answer: "Un punto que superó la prueba de aceptación en fábrica (FAT) sigue cerrado si la condición probada no ha cambiado en obra. Si cambió el número de serie, la versión de software, la carga o la interfaz, en la prueba en obra (SAT) solo se repite la parte afectada. Los puntos que no se pudieron probar en fábrica están en la lista SAT desde el principio."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, FAT, SAT, prueba de aceptación, almacén automático, transelevador, versión de software]
 ---
 

@@ -180,8 +180,16 @@ function vurgula(el: HTMLElement, q: string) {
   });
 }
 
-// Yazı arşivi, sözlük ve yayın listesi: konu seçimi ile arama kutusu birlikte süzer.
+// Yazı arşivi, sözlük ve yayın listesi: konu, yapı türü ve arama kutusu birlikte süzer.
+// Yazılarda konu 'asrs' ya da alt konuyla 'asrs/tasarim', yapı türü 'konut' biçimindedir (KonuSec.astro).
 // Sorgu, konu ve sonuç sayısı tek satırda yazılır (.ara-durum). Yazıdan geri dönünce süzme ve konum korunur.
+// Telefonda yana kayan konu satırında seçili düğme ortaya gelir
+const seciliyiGoster = (ks: HTMLElement | null) => ks?.querySelectorAll<HTMLElement>('.ks-s:not([hidden]) > div').forEach((d) => {
+  const a = d.querySelector<HTMLElement>('[aria-current]');
+  if (!a || d.scrollWidth <= d.clientWidth) return;
+  const r = a.getBoundingClientRect(), k = d.getBoundingClientRect();
+  d.scrollLeft += r.left + r.width / 2 - k.left - k.width / 2;
+});
 function filters() {
   const root = document.documentElement;
   const yol = location.pathname, yaziMi = /\/(yazilar|posts|sozluk|glossary)\/./.test(yol);
@@ -190,7 +198,9 @@ function filters() {
   try { if (!yaziMi && !listeler.length) sessionStorage.removeItem(KEY); } catch {}
   const kur = (target: HTMLElement, sakla: boolean) => {
     const bar = document.querySelector<HTMLElement>(`.filters[data-for="#${target.id}"]`);
-    const sec = document.querySelector<HTMLSelectElement>(`select[data-konu="#${target.id}"]`);
+    const ks = document.querySelector<HTMLElement>(`[data-ks="#${target.id}"]`);
+    const konuBag = [...(ks?.querySelectorAll<HTMLElement>('[data-k]') || [])], yapiBag = [...(ks?.querySelectorAll<HTMLElement>('[data-y]') || [])];
+    const secim = { k: '', y: '' };
     const inp = document.querySelector<HTMLInputElement>(`[data-search="#${target.id}"]`);
     const durum = document.querySelector<HTMLElement>(`.ara-durum[data-for="#${target.id}"]`);
     const dizin = [...document.querySelectorAll<HTMLElement>(`[data-dizin="#${target.id}"] > li`)];
@@ -198,10 +208,21 @@ function filters() {
     const gruplar = [...target.querySelectorAll<HTMLElement>('.gl-g')];
     const kayitlar = items.map((it) => kayit(it.dataset.q || it.textContent || '', it.dataset.ad || ''));
     const none = document.querySelector<HTMLElement>('.psearch-none');
-    const cat = () => (sec ? sec.value : bar?.querySelector<HTMLElement>('[aria-pressed="true"]')?.dataset.f || '');
+    const uyar = (it: HTMLElement) => {
+      if (ks) { const e = it.dataset.cat!.split(' '); return (!secim.k || e.includes(secim.k)) && (!secim.y || e.includes(secim.y)); }
+      const f = bar?.querySelector<HTMLElement>('[aria-pressed="true"]')?.dataset.f;
+      return !f || it.dataset.cat === f;
+    };
+    const isaretle = () => {
+      const [ust] = secim.k.split('/');
+      konuBag.forEach((a) => { const v = a.dataset.k!, on = a.closest('.ks-alt') ? v === secim.k : v === ust; if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      yapiBag.forEach((a) => { if (a.dataset.y === secim.y) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      ks?.querySelectorAll<HTMLElement>('.ks-alt').forEach((x) => { x.hidden = x.dataset.ust !== ust; });
+      seciliyiGoster(ks);
+    };
     const apply = () => {
-      const c = cat(), q = (inp?.value || '').trim();
-      const puanlar = items.map((it, i) => (c && it.dataset.cat !== c ? 0 : puan(kayitlar[i], q)));
+      const c = !!(secim.k || secim.y), q = (inp?.value || '').trim();
+      const puanlar = items.map((it, i) => (uyar(it) ? puan(kayitlar[i], q) : 0));
       // Türkçe harfiyle birebir eşleşen kayıt varsa yalnız onlar gösterilir (kür yazınca döviz kuru gelmez)
       const tam = /[çğıöşüâî]/i.test(q) && puanlar.some((p) => p > 1);
       let n = 0;
@@ -230,7 +251,8 @@ function filters() {
           }
         });
       }
-      const ad = c ? (sec ? sec.selectedOptions[0].dataset.ad || c : c) : '';
+      const adi = (l: HTMLElement[], v: string, a: 'k' | 'y') => (v && l.find((x) => x.dataset[a] === v)?.dataset.ad) || '';
+      const ad = [adi(konuBag, secim.k, 'k'), adi(yapiBag, secim.y, 'y')].filter(Boolean).join(' · ');
       if (durum) {
         const say = `${n} ${n === 1 ? durum.dataset.birim1 : durum.dataset.birim}`;
         const parca = [q && `“${q}”`, ad, q || c ? say : m('Toplam {a}', 'All {a}', say)].filter(Boolean).join(' · ');
@@ -240,10 +262,10 @@ function filters() {
       }
       if (none) none.hidden = n > 0;
       if (sakla) {
-        const u = new URLSearchParams(); if (q) u.set('q', q); if (c) u.set('konu', c);
-        const son = u.toString();
+        const u = new URLSearchParams(); if (q) u.set('q', q); if (secim.k) u.set('konu', secim.k); if (secim.y) u.set('yapi', secim.y);
+        const son = u.toString().replace(/%2F/g, '/');
         if (location.search.slice(1) !== son) history.replaceState(history.state, '', yol + (son ? `?${son}` : '') + location.hash);
-        try { sessionStorage.setItem(KEY, JSON.stringify({ yol, q, c })); } catch {}
+        try { sessionStorage.setItem(KEY, JSON.stringify({ yol, q, k: secim.k, yp: secim.y })); } catch {}
       }
     };
     bar?.addEventListener('click', (e) => {
@@ -252,21 +274,29 @@ function filters() {
       bar.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
       apply();
     });
-    sec?.addEventListener('change', apply);
+    ks?.addEventListener('click', (e) => {
+      const a = (e.target as HTMLElement).closest<HTMLElement>('a[data-k], a[data-y]');
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      if (a.dataset.k !== undefined) secim.k = a.dataset.k; else secim.y = a.dataset.y!;
+      isaretle(); apply();
+    });
     inp?.addEventListener('input', apply);
     durum?.addEventListener('click', (e) => {
       const b = (e.target as HTMLElement).closest<HTMLElement>('[data-is]');
       if (!b) return;
-      if (b.dataset.is === 'konu') { if (sec) sec.value = ''; } else if (inp) inp.value = '';
+      if (b.dataset.is === 'konu') { secim.k = secim.y = ''; isaretle(); } else if (inp) inp.value = '';
       apply(); inp?.focus({ preventScroll: true });
     });
     if (sakla) {
       // Önce adres, yoksa bu sekmede bir yazıdan dönülmüşse son süzme
       const u = new URLSearchParams(location.search);
-      let q = u.get('q') || '', c = u.get('konu') || '', y = 0;
-      try { const o = JSON.parse(sessionStorage.getItem(KEY) || 'null'); if (o?.yol === yol) { y = o.y || 0; if (!q && !c) { q = o.q || ''; c = o.c || ''; } } } catch {}
+      let q = u.get('q') || '', k = u.get('konu') || '', yp = u.get('yapi') || '', y = 0;
+      try { const o = JSON.parse(sessionStorage.getItem(KEY) || 'null'); if (o?.yol === yol) { y = o.y || 0; if (!q && !k && !yp) { q = o.q || ''; k = o.k || ''; yp = o.yp || ''; } } } catch {}
       if (inp && q) inp.value = q;
-      if (sec && c) { sec.value = c; if (sec.selectedIndex < 0) sec.value = ''; }
+      if (konuBag.some((a) => a.dataset.k === k)) secim.k = k;
+      if (yapiBag.some((a) => a.dataset.y === yp)) secim.y = yp;
+      isaretle();
       apply();
       if (y && !location.hash) requestAnimationFrame(() => scrollTo({ top: y, behavior: 'instant' }));
       target.closest('section')!.addEventListener('click', (e) => {
@@ -279,6 +309,7 @@ function filters() {
   document.querySelectorAll<HTMLElement>('.filters').forEach((b) => { const t = document.querySelector<HTMLElement>(b.dataset.for!); if (t) hedef.add(t); });
   listeler.forEach((l) => hedef.add(l));
   hedef.forEach((t) => kur(t, t.hasAttribute('data-liste')));
+  seciliyiGoster(document.querySelector('.ks:not([data-ks])'));
 }
 
 // Rehber: yapışkan aşama dizini, son açılan kaynak ve son ziyaret edilen aşama

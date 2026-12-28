@@ -5,7 +5,6 @@ description: "Commande ouverte, convoyeur vide, transstockeur prêt : suivez une
 answer: "Prenez un seul numéro de palette et suivez ses enregistrements dans l’ordre : commande (WMS), tâche de transport (WCS), ordre au transstockeur et signal du capteur (automate), confirmation du transfert et mise à jour du stock. Le premier enregistrement manquant dit où chercher. Dans l’exemple, le transstockeur a posé la palette, mais le capteur à l’entrée du convoyeur n’a jamais signalé le transfert."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, WMS, WCS, automate, transstockeur, entrepôt automatisé, mise en service]
 ---
 

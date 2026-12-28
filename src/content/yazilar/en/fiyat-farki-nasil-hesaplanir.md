@@ -5,7 +5,6 @@ description: "Why do the general and weighted index results differ on a TRY 10 m
 answer: "In Turkish public works, the price adjustment is F = An × B × (Pn − 1). An is the amount subject to adjustment, B a fixed coefficient (0.90) and Pn the index ratio. In the general method Pn comes from one index; in the weighted method from 8 terms with the weights in the tender documents. In the TRY 10 million example the results differ by TRY 582,976.35. The contract and tender documents decide which method applies."
 date: 2026-04-24
 updated: 2026-12-26
-category: Maliyet
 tags: [price-escalation, progress-payment, Yİ-ÜFE, TÜFE, public-tender]
 ---
 

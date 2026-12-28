@@ -5,7 +5,6 @@ description: "Fixez la mission du sous-traitant et suivez séparément l’avanc
 answer: "La gestion des sous-traitants commence quand les 2 parties fixent, avant les travaux, les responsabilités et les relevés : qui construit quoi, comment on mesure et quelles pièces on remet. Problèmes d’avancement, litiges commerciaux et salaires se suivent séparément. À la clôture, décompte final, quitus et mainlevée de la garantie se vérifient ensemble."
 date: 2026-12-19
 updated: 2026-12-26
-category: Saha notları
 tags: [sous-traitant, contrat, situation de travaux, retenue, conduite de travaux]
 ---
 

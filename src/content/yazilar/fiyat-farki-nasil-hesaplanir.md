@@ -5,7 +5,6 @@ description: "10 milyon TL’lik hakedişte genel ve ağırlıklı endeks sonuç
 answer: "Kamu yapım işlerinde fiyat farkı F = An × B × (Pn − 1) formülüyle hesaplanır. An fiyat farkına esas tutar, B sabit katsayı (0,90), Pn endeks oranıdır. Genel yöntemde Pn tek endeksten, ağırlıklı yöntemde ihale dokümanındaki katsayılarla 8 terimden gelir; 10 milyon TL’lik örnekte 2 sonuç arasında 582.976,35 TL fark vardır. Hangi yöntemin geçerli olduğunu sözleşme ve ihale dokümanı belirler."
 date: 2026-04-24
 updated: 2026-12-26
-category: Maliyet
 tags: [fiyat-farkı, hakediş, Yİ-ÜFE, TÜFE, kamu-ihale]
 ---
 

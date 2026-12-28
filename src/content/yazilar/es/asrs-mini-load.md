@@ -5,7 +5,6 @@ description: "El mini-load es un almacén automático de cajas y cubetas, no de 
 answer: "El mini-load es un AS/RS pequeño para cubetas de plástico y cajas de cartón. Un transelevador ligero saca la cubeta de la estantería y la lleva al puesto de preparación. Como la carga es pequeña, el paso entre niveles baja hasta 30 cm, el pasillo se reduce a cerca de 1 m y caben muchísimas ubicaciones pequeñas."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, mini-load, almacén, preparación de pedidos, estanterías]
 ---
 

@@ -5,7 +5,6 @@ description: "So rechnen Sie nach, wie sich die Mehrkosten eines Automatiklagers
 answer: "Die einfache Amortisationszeit eines AS/RS sind die Mehrkosten gegenüber einem konventionellen Lager, geteilt durch die jährliche Nettoersparnis. Diese ist die Ersparnis bei Personal, Fläche und Fehlern abzüglich Wartung, Energie, Software und Versicherung. Im Beispiel ergeben 8,5 Millionen € Mehrkosten und 1.632.000 € Nettoersparnis 5,2 Jahre. Ist die Nettoersparnis null oder negativ, zahlt sich die Mehrinvestition unter diesen Annahmen nicht aus."
 date: 2026-12-21
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, Automatiklager, Amortisation, Investition, Kosten]
 ---
 

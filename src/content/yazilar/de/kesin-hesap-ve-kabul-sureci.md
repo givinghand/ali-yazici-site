@@ -5,7 +5,6 @@ description: "Mängel bei der vorläufigen Abnahme erfassen und Behebung, Prüfu
 answer: "Ein Mangel ist erledigt, wenn das Prüfteam die Behebung bestätigt, nicht wenn die Reparatur fertig ist; dazwischen bleibt der Eintrag auf „Behoben, wartet auf Freigabe“. Reihenfolge der Abnahme: Der Auftragnehmer listet seine Mängel selbst, die Punkte der Kommission werden behoben und geprüft, Endmengen und Schlussrechnung werden erstellt, danach folgt die endgültige Abnahme. Für die Rückgabe der Sicherheit prüfen Sie das Abnahmeprotokoll und die übrigen Bedingungen im Vertrag."
 date: 2026-10-09
 updated: 2026-12-26
-category: Kalite
 tags: [Schlussrechnung, vorläufige Abnahme, endgültige Abnahme, Sicherheit, technisches Büro]
 ---
 

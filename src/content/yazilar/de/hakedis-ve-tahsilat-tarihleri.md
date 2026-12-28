@@ -5,7 +5,6 @@ description: "Aufmaß, Antrag, Freigabe, Rechnung, Fälligkeit und Zahlungseinga
 answer: "Die Freigabe zeigt, dass der Auftraggeber den Betrag anerkennt, nicht dass das Geld da ist. Wird die Mai-Leistung im Juni freigegeben und im Juli bezahlt, steht sie im Leistungsbericht unter Mai, in der Forderungsliste unter Juni und in der Liquiditätstabelle unter Juli. Durch Abzug der Vorauszahlung und Sicherheitseinbehalt ist der auszuzahlende Betrag außerdem kleiner als der freigegebene Wert."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [Abschlagsrechnung, Zahlungseingang, Cashflow, Vorauszahlung, Sicherheitseinbehalt, Forderungen, technisches Büro]
 ---
 

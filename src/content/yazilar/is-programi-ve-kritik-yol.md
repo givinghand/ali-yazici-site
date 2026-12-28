@@ -5,7 +5,6 @@ description: "15 günlük kat programında bolluğu hesaplayın. Kalıp ve tesis
 answer: "Gecikme işin bolluğundan azsa ve diğer koşullar aynı kalırsa hayır. Örnek katta tesisat kılıflarının 4 gün bolluğu vardır; 2 günlük gecikme 15 günlük bitişi değiştirmez. Kalıp ise kritik yoldadır, 2 günlük gecikme bitişi 17. güne taşır. Kritik yol, toplam bolluğu sıfır olan işler zinciridir."
 date: 2026-05-15
 updated: 2026-12-26
-category: Planlama
 tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 ---
 

@@ -5,7 +5,6 @@ description: "Count people who work both shifts once. Follow waiting time, daily
 answer: "Subtract people who work both shifts once from the shift totals: with 18 on days, 10 in the evening and 4 on both, there are 24 different formwork workers on site. A daily report records weather, crews and plant, work by area, deliveries, instructions, inspections, delays and photos on the same day. Work completed and work accepted are written separately."
 date: 2026-08-10
 updated: 2026-12-26
-category: Saha notları
 tags: [site-management, reporting, documents, payments, basics]
 ---
 

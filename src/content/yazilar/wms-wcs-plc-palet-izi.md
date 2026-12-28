@@ -5,7 +5,6 @@ description: "Sipariş açık, konveyör boş, makine hazır görünüyorsa bir 
 answer: "Tek bir palet numarası seçin ve kaydını sırayla izleyin: sipariş (WMS), taşıma görevi (WCS), makine komutu ve sensör sinyali (PLC), teslim teyidi ve stok güncellemesi. Eksik olan ilk kayıt aramaya nereden başlanacağını gösterir. Örnekte makine paleti bırakmış, fakat konveyör girişindeki sensör teslimi bildirmemiştir."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, WMS, WCS, PLC, SRM, otomatik-depo, devreye-alma, istif-makinesi]
 ---
 

@@ -5,7 +5,6 @@ description: "Günlük üretim 16 m²’den 12 m²’ye düştüğünde işçili
 answer: "Birim fiyat analizi; malzeme, işçilik ve makinenin birim fiyattaki payını ayrı satırlarda gösterir, toplama genel gider ve kârı ekler. Örnekteki seramik işinde günlük üretim 16 m²’den 12 m²’ye düşünce birim işçilik 356,25 TL’den 475 TL’ye, birim fiyat 1.159,92 TL’den 1.312,81 TL’ye çıkar."
 date: 2026-03-20
 updated: 2026-12-26
-category: Maliyet
 tags: [birim-fiyat, analiz, teklif, maliyet, teknik-ofis]
 ---
 

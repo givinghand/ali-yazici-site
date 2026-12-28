@@ -41,3 +41,7 @@ export const SABLON_EN: Record<string, string> = {
 export const MALIYET_EN: Record<string, string> = {
   '100-m2-ev-maliyeti': '100-m2-house-cost', '150-m2-ev-maliyeti': '150-m2-house-cost', '200-m2-ev-maliyeti': '200-m2-house-cost', '300-m2-ev-maliyeti': '300-m2-house-cost', 'iii-a-sinifi-yapi-maliyeti': 'class-iii-a-building-cost', 'iii-b-sinifi-yapi-maliyeti': 'class-iii-b-building-cost', 'iv-a-sinifi-yapi-maliyeti': 'class-iv-a-building-cost',
 };
+// Yazı kategorileri (src/data/kategoriler.ts → yol)
+export const KONU_EN: Record<string, string> = {
+  'teknik-ofis-proje-yonetimi': 'technical-office-project-management', santiye: 'construction-site', betonarme: 'reinforced-concrete', 'celik-yapi': 'steel-structures', asrs: 'asrs', konut: 'residential', endustriyel: 'industrial',
+};

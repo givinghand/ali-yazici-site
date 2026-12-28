@@ -5,7 +5,6 @@ description: "Parts of different sizes are stored on trays of one size, and the 
 answer: "In a tray AS/RS the load unit is a metal tray that holds parts, boxes or moulds of different sizes. The stacker crane moves the whole tray and brings it to a workstation. Because the tray size is fixed, the racking and machine stay standard while the products on top can change."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, tray-storage, warehouse, spare-parts, racking]
 ---
 

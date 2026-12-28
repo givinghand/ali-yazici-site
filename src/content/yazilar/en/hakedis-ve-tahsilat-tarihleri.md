@@ -5,7 +5,6 @@ description: "Track measurement, application, approval, invoice, due date and re
 answer: "Approval shows that the client accepts the amount, not that the money has arrived. If May work is approved in June and paid in July, it appears under May in the production report, June in the receivables list and July in the cash table. With advance recovery and retention, the amount payable is also lower than the value approved."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [progress-payment, receipts, cash-flow, advance-payment, retention, receivables, technical-office]
 ---
 

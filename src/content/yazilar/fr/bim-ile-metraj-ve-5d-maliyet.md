@@ -5,7 +5,6 @@ description: "Comparez le volume de béton de la maquette au plan et à la règl
 answer: "Les quantités de la maquette demandent en général un ajustement avant d’entrer dans une situation de travaux. La règle de métré définie dans la maquette peut différer du contrat ; croisements poutre-dalle, déductions d’ouvertures et chutes se vérifient à part. Relier le planning à la maquette donne la 4D, relier le coût donne la 5D. Comparez d’abord maquette et plan sur un étage ; avancez une fois l’écart expliqué."
 date: 2026-09-25
 updated: 2026-12-26
-category: Dijital inşaat
 tags: [BIM, 5D, métré, coût, construction numérique]
 ---
 

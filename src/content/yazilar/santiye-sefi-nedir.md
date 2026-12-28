@@ -5,7 +5,6 @@ description: "Şantiye şefinin günlük işlerini, kullandığı belgeleri ve T
 answer: "Şantiye şefi, bir yapının sahada projesine, sözleşmesine ve programına uygun yapılmasını yöneten teknik kişidir: günlük işleri dağıtır, ekipleri koordine eder, imalatı kontrol eder ve ilerlemeyi kaydeder. Türkiye’de ruhsata kayıtlı şantiye şefinin ayrıca yönetmelikle belirlenmiş resmî yükümlülükleri vardır; firmadaki unvan tek başına bu atamanın kanıtı değildir."
 date: 2026-06-29
 updated: 2026-12-26
-category: Kariyer
 tags: [şantiye-yönetimi, kariyer, taşeron, planlama, temel-bilgi]
 ---
 

@@ -5,7 +5,6 @@ description: "Record defects at provisional acceptance. Track repair, verificati
 answer: "A defect closes when the inspection team verifies the repair, not when the repair is done; in between the entry stays at \"Fixed, awaiting sign-off\". The order of acceptance: the contractor lists its own snags, the committee's items are repaired and verified, final quantities and the final account file are prepared, then final acceptance follows. For release of the bond, check the acceptance record and the other release conditions in the contract."
 date: 2026-10-09
 updated: 2026-12-26
-category: Kalite
 tags: [final-account, provisional-acceptance, final-acceptance, bond, technical-office]
 ---
 

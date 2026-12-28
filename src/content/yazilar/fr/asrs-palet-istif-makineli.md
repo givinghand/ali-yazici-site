@@ -5,7 +5,6 @@ description: "Largeur d’allée, longueur de travée, pas vertical et type de p
 answer: "Dans un AS/RS à transstockeurs, une machine guidée sur rail travaille dans chaque allée et dessert les rayonnages des 2 côtés. En avant-projet, on prend une allée de 1,5–1,8 m pour la palette Europe et de 1,7–2,0 m pour la palette 1000 × 1200 mm. La capacité est le produit des allées, de la profondeur, des niveaux et des palettes par travée."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, transstockeur, entrepôt, rayonnage à palettes, rayonnage]
 ---
 

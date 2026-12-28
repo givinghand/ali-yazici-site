@@ -5,7 +5,6 @@ description: "Separate crane hours, labour hours and schedule impact for a 2-hou
 answer: "Crane waiting, crew waiting and project delay are 3 different figures. In the example the crane stood for 2 hours; 3 of the 8 workers moved to other work after half an hour, so the crew waited 11.5 labour hours rather than 16. Whether the project is late depends on the float of the unfinished work and is known only at the end of the shift."
 date: 2026-12-22
 updated: 2026-12-26
-category: Planlama
 tags: [waiting-time, labour-hours, daily-report, critical-path, crane, erection, extension-of-time]
 ---
 

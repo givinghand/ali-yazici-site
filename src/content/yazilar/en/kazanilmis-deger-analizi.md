@@ -5,7 +5,6 @@ description: "Measure cost and schedule performance with PV, EV and AC. Interpre
 answer: "The share of the budget spent does not show physical progress. Earned value analysis (EVM) compares the budgeted value of completed work (EV) with the actual cost (AC) and the planned value (PV) at the same date: CPI = EV ÷ AC and SPI = EV ÷ PV. Even on a late job EV and PV meet at completion, so check the finish date separately."
 date: 2026-06-19
 updated: 2026-12-26
-category: Planlama
 tags: [earned-value, EVM, cost-control, planning, reporting]
 ---
 

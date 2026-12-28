@@ -5,7 +5,6 @@ description: "Taşeronun iş kapsamını belirleyin. İlerleme takibini, ödeme 
 answer: "Taşeron takibi, tarafların işe başlamadan sorumlulukları ve kayıt düzenini belirlemesine dayanır: hangi imalatı kimin yapacağı, miktarın nasıl ölçüleceği ve hangi belgelerin teslim edileceği yazılır. İlerleme sorunu, ticari uyuşmazlık ve işçi ücretleri ayrı yollardan izlenir. Kapanışta kesin hesap, borç belgeleri ve teminat iadesi birlikte kontrol edilir."
 date: 2026-12-19
 updated: 2026-12-26
-category: Saha notları
 tags: [taşeron, sözleşme, hakediş, teminat, saha-yönetimi]
 ---
 

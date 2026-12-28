@@ -5,7 +5,6 @@ description: "Gebäudegruppe in der türkischen Liste der Näherungskosten 2026 
 answer: "Suchen Sie in der Bekanntmachung im türkischen Amtsblatt Nr. 33157 vom 3. Februar 2026 die Zeile, die Ihr Gebäude beschreibt, und multiplizieren Sie ihren Satz in TL/m² ohne Mehrwertsteuer mit der gesamten Baufläche. Beispiel: Wohngebäude mit mehr als 3 Geschossen bis 21,50 m gehören zur Gruppe III.B; 1.500 × 21.050 = 31.575.000 TL. Der Betrag dient Honoraren für Architektur und Ingenieurleistungen und ist kein Baubudget."
 date: 2026-02-27
 updated: 2026-12-26
-category: Maliyet
 tags: [Gebäudekosten, Kosten je m², Kosten, Genehmigung, Grundlagen]
 ---
 

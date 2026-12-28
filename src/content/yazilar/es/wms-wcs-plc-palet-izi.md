@@ -5,7 +5,6 @@ description: "Pedido abierto, transportador vacío y transelevador listo: siga u
 answer: "Tome un solo número de palé y siga sus registros en orden: pedido (WMS), tarea de transporte (WCS), orden al transelevador y señal del sensor (PLC), confirmación de entrega y actualización del stock. El primer registro que falta le dice dónde mirar. En el ejemplo el transelevador ha dejado el palé, pero el sensor de entrada del transportador nunca comunicó la entrega."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, WMS, WCS, PLC, transelevador, almacén automático, puesta en marcha]
 ---
 

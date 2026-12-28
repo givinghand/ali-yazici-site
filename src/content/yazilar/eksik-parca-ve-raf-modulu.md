@@ -5,7 +5,6 @@ description: "Sevk listesini teslim sayımı ve modül koduyla eşleştirin. Eks
 answer: "Toplam eksik sayısı bunu söylemez; parçalar modül koduyla eşleştirilmelidir. Her modül için gereken miktardan kullanılabilir parça düşülür. Örnekte 8 açık parça 3 modüle dağılmıştır: M-08’de 3, M-09’da 2, M-10’da 3. M-07 tamdır ve montaj oradan sürer."
 date: 2026-12-22
 updated: 2026-12-26
-category: Saha notları
 tags: [raf-montajı, sevkiyat, eksik-parça, otomatik-depo, montaj-sırası, saha-kaydı]
 ---
 

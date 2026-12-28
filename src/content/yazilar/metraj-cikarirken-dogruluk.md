@@ -5,7 +5,6 @@ description: "Bir duvarda 2 ölçümün farkını bulun. Kapı boşluğu, pafta 
 answer: "2 ölçüm arasındaki farkı yorumlamadan önce aynı pafta revizyonuna ve aynı ölçü kuralına dayandıklarını kontrol edin. Örnekte bir duvar 16,80 m² ve 16,74 m² ölçülür; kapı boşluğu düşülünce net miktarlar 14,60 ve 14,54 m² olur, fark %0,4’tür. Güvenilir metraj için poz tanımı ve ölçü kuralı yazılı, cetvel izlenebilir olmalı, sonucu ikinci bir kişi kontrol etmelidir."
 date: 2026-03-06
 updated: 2026-12-26
-category: Maliyet
 tags: [metraj, teknik-ofis, keşif, hakediş]
 ---
 

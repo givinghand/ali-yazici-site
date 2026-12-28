@@ -5,7 +5,6 @@ description: "Set out the subcontractor's scope. Track progress, payment documen
 answer: "Subcontractor management starts with both sides agreeing responsibilities and record-keeping before work begins: who builds what, how quantities are measured and which documents are handed over. Progress problems, commercial disputes and workers' wages are tracked separately. At close-out the final account, clearance documents and release of the bond are checked together."
 date: 2026-12-19
 updated: 2026-12-26
-category: Saha notları
 tags: [subcontractor, contract, progress-payment, retention, site-management]
 ---
 

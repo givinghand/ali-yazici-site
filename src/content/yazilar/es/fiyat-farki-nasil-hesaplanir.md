@@ -5,7 +5,6 @@ description: "¿Por qué difieren el índice general y el ponderado en un pago d
 answer: "En la obra pública turca la revisión de precios es F = An × B × (Pn − 1). An es el importe revisable, B un coeficiente fijo (0,90) y Pn la relación de índices. En el método general Pn sale de un índice; en el ponderado, de 8 términos con los pesos del pliego. En el ejemplo de 10 millones de TL la diferencia es de 582.976,35 TL. Qué método se aplica lo deciden el contrato y el pliego."
 date: 2026-04-24
 updated: 2026-12-26
-category: Maliyet
 tags: [revisión de precios, certificación de obra, Yİ-ÜFE, TÜFE, licitación pública]
 ---
 

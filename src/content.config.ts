@@ -13,7 +13,6 @@ const yazilar = defineCollection({
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     tags: z.array(z.string()).default([]),
-    category: z.enum(['Saha notları', 'Maliyet', 'Planlama', 'Kalite', 'İSG', 'Dijital inşaat', 'Kariyer', 'Duyuru']).default('Saha notları'),
     draft: z.boolean().default(false),
   }),
 });

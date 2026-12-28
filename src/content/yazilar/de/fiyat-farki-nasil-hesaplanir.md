@@ -5,7 +5,6 @@ description: "Warum weichen allgemeiner und gewichteter Index bei 10 Millionen T
 answer: "Bei öffentlichen Bauaufträgen in der Türkei gilt für die Preisgleitung F = An × B × (Pn − 1). An ist der Betrag, für den sie gilt, B ein fester Beiwert (0,90) und Pn das Indexverhältnis. In der allgemeinen Methode kommt Pn aus einem Index, in der gewichteten aus 8 Gliedern mit den Gewichten der Vergabeunterlagen. Im Beispiel mit 10 Millionen TL unterscheiden sich die Ergebnisse um 582.976,35 TL. Welche Methode gilt, bestimmen Vertrag und Vergabeunterlagen."
 date: 2026-04-24
 updated: 2026-12-26
-category: Maliyet
 tags: [Preisgleitung, Abschlagsrechnung, Yİ-ÜFE, TÜFE, öffentliche Vergabe]
 ---
 

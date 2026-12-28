@@ -5,7 +5,6 @@ description: "Folgen Sie einer Palette vom Wareneingang bis zum Regalplatz und s
 answer: "Ein AS/RS ist ein automatisches Lager- und Bereitstellungssystem: Schienengeführte Regalbediengeräte oder Shuttles statt Stapler lagern Ladungen auf zugewiesene Plätze ein und holen sie auf Anforderung wieder. Die Hauptteile sind Hochregal, Geräte, Fördertechnik und Lagersoftware. Schmale Gassen bringen mehr Paletten auf dieselbe Fläche und sparen Handarbeit; Störungen, Wartung und Wartezeit beeinflussen die Verfügbarkeit."
 date: 2026-11-13
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, Automatiklager, Regalbediengerät, Lager, Grundlagen]
 ---
 

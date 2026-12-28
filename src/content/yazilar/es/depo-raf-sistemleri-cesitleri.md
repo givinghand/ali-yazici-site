@@ -5,7 +5,6 @@ description: "Compare la estantería convencional, la de doble fondo y la de shu
 answer: "Los principales sistemas de estantería para palés son convencional, doble fondo, compacta (drive-in), push-back, dinámica, móvil, con shuttle, cantilever y almacén automático (AS/RS). La convencional sirve cuando hay que llegar a cada palé; la compacta y la de shuttle, para muchos palés del mismo producto. En un AS/RS el acceso depende de la distribución y del fondo."
 date: 2026-10-30
 updated: 2026-12-26
-category: Maliyet
 tags: [estantería, almacén, estantería para palés, AS/RS, conceptos básicos]
 ---
 

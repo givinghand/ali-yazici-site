@@ -5,7 +5,6 @@ description: "Bir paftanın 3 kopyasını geri çekme örneğiyle RFI yanıtlar�
 answer: "Yeni revizyon yayımlandığında 2 iş birlikte yapılır: yeni pafta dağıtım listesindekilere teslim edilir, eski kopyalar tek tek geri alınıp geçersiz olarak işaretlenir. Kayıt listesinde yanıt tarihi, dağıtım ve geri çekme ayrı sütunlarda izlenir. Numaralandırma düzeni, revizyon ve durum kodları proje başında yazılır."
 date: 2026-09-04
 updated: 2026-12-26
-category: Dijital inşaat
 tags: [doküman-kontrol, revizyon, RFI, teknik-ofis, kalite]
 ---
 

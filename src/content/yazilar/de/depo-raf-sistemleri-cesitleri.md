@@ -5,7 +5,6 @@ description: "Vergleichen Sie Palettenregale, doppelttiefe Regale und Shuttle-Re
 answer: "Die wichtigsten Regalsysteme für Paletten sind einfaches Palettenregal, doppelttiefes Regal, Einfahrregal, Einschubregal, Durchlaufregal, Verfahrregal, Shuttle-Regal, Kragarmregal und Automatiklager (AS/RS). Das einfache Palettenregal passt, wenn jede Palette direkt erreichbar sein soll; Einfahr- und Shuttle-Regale passen zu vielen Paletten desselben Artikels. Beim AS/RS hängt der Zugriff von Anordnung und Lagertiefe ab."
 date: 2026-10-30
 updated: 2026-12-26
-category: Maliyet
 tags: [Regal, Lager, Palettenregal, AS/RS, Grundlagen]
 ---
 

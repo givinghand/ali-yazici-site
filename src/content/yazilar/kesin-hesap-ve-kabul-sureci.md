@@ -5,7 +5,6 @@ description: "Geçici kabulde eksik ve kusurları kaydedin. Düzeltme, doğrulam
 answer: "Kusur, düzeltme yapıldığında değil kontrol ekibi doğruladığında kapanır; arada kayıt “Giderildi, onay bekliyor” durumunda kalır. Kabul sırası şöyledir: yüklenici kendi eksik listesini çıkarır, kabul heyetinin kaydettiği eksikler giderilir ve doğrulanır, kesin metraj ve kesin hesap dosyası hazırlanır, kesin kabul yapılır. Teminat iadesi için kabul kaydını ve sözleşmedeki diğer iade koşullarını kontrol edin."
 date: 2026-10-09
 updated: 2026-12-26
-category: Kalite
 tags: [kesin-hesap, geçici-kabul, kesin-kabul, teminat, teknik-ofis]
 ---
 

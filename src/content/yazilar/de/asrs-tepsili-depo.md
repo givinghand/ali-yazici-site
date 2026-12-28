@@ -5,7 +5,6 @@ description: "Teile verschiedener Größe liegen auf Tablaren mit einheitlichem 
 answer: "Im Tablar-AS/RS ist die Ladeeinheit ein Tablar aus Metall, auf dem Teile, Schachteln oder Formen verschiedener Größe liegen. Das Regalbediengerät bewegt das ganze Tablar und bringt es zum Arbeitsplatz. Weil das Tablarmaß fest ist, bleiben Regal und Gerät standardisiert, während sich die Ware darauf ändern kann."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, Tablarlager, Lager, Ersatzteile, Regal]
 ---
 

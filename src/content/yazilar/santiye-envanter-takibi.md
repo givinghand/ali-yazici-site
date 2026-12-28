@@ -5,7 +5,6 @@ description: "Üretilecek, sahaya gelen ve taşerona teslim edilen miktarı ayn�
 answer: "Her ürün kodu için 3 miktar izlenir: üretilecek toplam, sahaya gelen ve çelik montaj ekibine teslim edilen. Aradaki farklar malzemenin fabrikada, depoda ya da taşeronda olduğunu gösterir. Taşeronun envanter sorumlusu her gün ana yükleniciye rapor verir, haftalık ortak sayım kaydı doğrular. Yeni sevkiyatın tarihi, sahadaki malzemenin kaç gün yeteceğinden hesaplanır."
 date: 2026-12-24
 updated: 2026-12-26
-category: Saha notları
 tags: [envanter, malzeme-takibi, sevkiyat, taşeron, çelik-montaj, otomatik-depo]
 ---
 

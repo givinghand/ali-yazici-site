@@ -5,7 +5,6 @@ description: "2 saatlik vinç duruşunda makine-saati, kişi-saati ve iş progra
 answer: "Vinç beklemesi, ekip beklemesi ve program gecikmesi 3 ayrı sayıdır. Örnekte vinç 2 saat durdu; 8 kişiden 3’ü yarım saat sonra başka işe geçtiği için ekip 16 değil 11,5 kişi-saat bekledi. Projenin gecikip gecikmediği ise eksik kalan işin bolluğuna bakılarak vardiya sonunda anlaşılır."
 date: 2026-12-22
 updated: 2026-12-26
-category: Planlama
 tags: [bekleme, kişi-saat, günlük-rapor, kritik-yol, vinç, montaj, süre-uzatımı]
 ---
 

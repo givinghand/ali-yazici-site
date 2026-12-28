@@ -5,7 +5,6 @@ description: "Trouvez le groupe du bâtiment dans le barème turc 2026 des coût
 answer: "Cherchez, dans le communiqué du Journal officiel turc n° 33157 du 3 février 2026, la ligne qui décrit votre bâtiment et multipliez son taux en TL/m² hors TVA par la surface totale. Exemple : un logement de plus de 3 niveaux et jusqu’à 21,50 m est du groupe III.B ; 1 500 × 21 050 = 31 575 000 TL. Ce montant sert aux honoraires d’architecture et d’ingénierie ; ce n’est pas un budget de construction."
 date: 2026-02-27
 updated: 2026-12-26
-category: Maliyet
 tags: [coût des bâtiments, coût au m², coût, permis, bases]
 ---
 

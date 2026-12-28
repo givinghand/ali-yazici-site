@@ -5,7 +5,6 @@ description: "Hakediş başvurusu, onayı ve ödemesi İngilizcede 3 ayrı kelim
 answer: "Hayır. Taşeronun gönderdiği dosya payment application, kontrol sonunda ödenecek tutarı gösteren belge payment certificate, paranın yatması payment’tır. Türkçede 3’üne de hakediş denebildiği için çevirmeden önce hangi aşamayı anlattığınızı belirleyin ve sözleşmedeki tanımı kullanın."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kariyer
 tags: [hakediş, saha-ingilizcesi, payment-application, payment-certificate, RFI, e-posta, sözlük]
 ---
 

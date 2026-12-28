@@ -5,7 +5,6 @@ description: "Rapprochez la liste de livraison du comptage sur chantier et du co
 answer: "Le nombre total de pièces manquantes ne le dit pas ; il faut rattacher les pièces aux codes de module. Pour chaque module, retirez les pièces utilisables de la quantité nécessaire. Dans l’exemple, 8 pièces ouvertes se répartissent sur 3 modules : 3 dans M-08, 2 dans M-09 et 3 dans M-10. M-07 est complet, le montage y continue."
 date: 2026-12-22
 updated: 2026-12-26
-category: Saha notları
 tags: [montage de rayonnages, livraison, pièces manquantes, entrepôt automatisé, ordre de montage, relevés de chantier]
 ---
 

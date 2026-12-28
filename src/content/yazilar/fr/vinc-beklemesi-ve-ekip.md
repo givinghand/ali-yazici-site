@@ -5,7 +5,6 @@ description: "Séparez heures de grue, heures de travail et effet sur le plannin
 answer: "L’attente de la grue, celle de l’équipe et le retard du projet sont 3 chiffres différents. Dans l’exemple, la grue est restée arrêtée 2 heures ; 3 des 8 ouvriers sont passés à un autre travail au bout d’une demi-heure, l’équipe a donc attendu 11,5 heures de travail et non 16. Savoir si le projet est en retard dépend de la marge du travail inachevé et ne se sait qu’en fin de poste."
 date: 2026-12-22
 updated: 2026-12-26
-category: Planlama
 tags: [temps d’attente, heures de travail, rapport journalier, chemin critique, grue, montage, prolongation de délai]
 ---
 

@@ -5,7 +5,6 @@ description: "Cómo se recupera en 5,2 años el sobrecoste de un almacén autom�
 answer: "El plazo de recuperación simple de un AS/RS es el sobrecoste frente a un almacén convencional dividido entre el ahorro neto anual. Ese ahorro es lo que se gana en personal, superficie y errores menos mantenimiento, energía, software y seguro. En el ejemplo, 8,5 millones de euros de más y un ahorro neto de 1.632.000 € dan 5,2 años. Si el ahorro neto es cero o negativo, la inversión extra no se recupera con esos supuestos."
 date: 2026-12-21
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, almacén automático, recuperación, inversión, coste]
 ---
 

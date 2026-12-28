@@ -5,7 +5,6 @@ description: "Warum die Schätzung für den Betonrohbau und die amtlichen Baukos
 answer: "Für ein 5-geschossiges Wohnhaus mit 1.500 m² ergibt die Rohbauschätzung 9.964.411 TL ohne Mehrwertsteuer, die amtlichen Kosten nach dem Satz 2026 für Gruppe III.B betragen 31.575.000 TL. Beide beruhen auf verschiedenem Umfang und verschiedenen Annahmen: Die erste umfasst Beton, Bewehrung und Schalung, die zweite ist die Honorargrundlage für ein fertiges Gebäude. Die Differenz ist kein Budget für den Ausbau."
 date: 2026-12-21
 updated: 2026-12-26
-category: Maliyet
 tags: [Rohbau, Baukosten je m², Kosten, Einheitskosten, Ausschreibung]
 ---
 

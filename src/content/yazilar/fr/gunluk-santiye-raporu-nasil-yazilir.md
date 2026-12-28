@@ -5,7 +5,6 @@ description: "Comptez une seule fois ceux qui font 2 postes. Attente, production
 answer: "Retirez une fois du total des postes ceux qui travaillent aux deux : avec 18 le jour, 10 le soir et 4 aux deux, il y a 24 coffreurs différents sur le chantier. Le rapport journalier note le même jour météo, équipes et engins, travail par zone, livraisons, instructions, contrôles, retards et photos. Travail terminé et travail accepté s’écrivent séparément."
 date: 2026-08-10
 updated: 2026-12-26
-category: Saha notları
 tags: [conduite de travaux, rapports, documents, paiements, bases]
 ---
 

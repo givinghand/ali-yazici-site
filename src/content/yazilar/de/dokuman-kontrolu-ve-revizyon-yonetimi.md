@@ -5,7 +5,6 @@ description: "Antworten auf Rückfragen, Revisionen und Verteilerliste verfolgen
 answer: "Mit einer neuen Revision geschieht zweierlei zugleich: Die neue Zeichnung geht an alle auf der Verteilerliste, und jede alte Kopie wird eingesammelt und als ungültig gekennzeichnet. Das Verzeichnis führt Antwortdatum, Verteilung und Rückholung in getrennten Spalten. Nummernsystem sowie Revisions- und Statuscodes werden zu Projektbeginn aufgeschrieben."
 date: 2026-09-04
 updated: 2026-12-26
-category: Dijital inşaat
 tags: [Dokumentenlenkung, Revision, RFI, technisches Büro, Qualität]
 ---
 

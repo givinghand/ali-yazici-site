@@ -5,7 +5,6 @@ description: "Follow one item of work through the technical office, from drawing
 answer: "The technical office keeps the quantity, price and programme records of a construction project. It follows an item in 4 steps: take the quantity off the drawing, match it with the tender rate, check the finished work with the site team and carry it into the payment. The programme, contracts and subcontractor checks, document control, price adjustment and final account are also among its tasks."
 date: 2026-02-13
 updated: 2026-12-26
-category: Kariyer
 tags: [technical-office, career, progress-payment, quantities, basics]
 ---
 

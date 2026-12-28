@@ -5,7 +5,6 @@ description: "Mini-load, palet yerine koli ve kasa taşıyan otomatik depodur. 3
 answer: "Mini-load, plastik kasa ve kolileri saklayan küçük ölçekli AS/RS'dir. Hafif bir istif makinesi kasayı raftan alıp toplama istasyonuna getirir. Yük küçük olduğu için kat aralığı 30 cm'ye kadar iner, koridor 1 m civarına daralır ve bir binaya çok sayıda küçük konum sığar."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, mini-load, depo, sipariş-toplama, raf-sistemleri]
 ---
 

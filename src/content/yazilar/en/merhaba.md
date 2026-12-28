@@ -4,7 +4,6 @@ seo: "What will this site be about?"
 description: "Why I share the calculations and sample files I use on site, with tools and a guide for first-time visitors."
 date: 2026-01-09
 updated: 2026-12-26
-category: Duyuru
 tags: [announcement, roadmap]
 ---
 

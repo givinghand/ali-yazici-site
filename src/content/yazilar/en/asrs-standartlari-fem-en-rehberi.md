@@ -5,7 +5,6 @@ description: "See which documents to check for rack tolerances, machine safety a
 answer: "In AS/RS projects, EN 15512 is used for racking design, EN 15620 for rack tolerances, EN 16681 for seismic design, EN 528 for stacker crane safety, FEM 9.851 for cycle time and FEM 9.222 for acceptance testing and system availability. EN are European standards, FEM documents are industry guidelines and VDI are guidelines of the Association of German Engineers; the reference in the contract decides whether they bind the parties."
 date: 2026-12-11
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, FEM, EN 15512, EN 528, standards, racking, stacker-crane, automated-warehouse]
 ---
 

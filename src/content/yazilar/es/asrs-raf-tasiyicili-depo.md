@@ -5,7 +5,6 @@ description: "En un almacén autoportante la cubierta y la fachada se apoyan en 
 answer: "En un almacén autoportante (rack-clad) la estantería sostiene los palés y también el edificio: las cerchas y el cerramiento se fijan directamente a los puntales. No hace falta otra estructura, pero la estantería recibe además la nieve, el viento y el sismo. Por eso el tonelaje de acero, las uniones sísmicas y los anclajes pasan a ser los datos principales del presupuesto."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, almacén autoportante, estructura de acero, sismo, almacén]
 ---
 

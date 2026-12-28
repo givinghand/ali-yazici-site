@@ -5,7 +5,6 @@ description: "Compruebe encofrado, armadura, pasatubos y suministro antes de hor
 answer: "Antes de hormigonar compruebe medidas, niveles y estabilidad del encofrado; diámetros, número, separación y solapes de las barras; recubrimiento; instalaciones y anclajes embebidos; limpieza; tipo, cantidad y entrega del hormigón; bomba, vibradores y cuadrilla; clima y curado. Anote en cada control la zona, el plano vigente y cómo se cerró cada defecto. Quien está autorizado en el proyecto decide empezar; la celda de estado de la ficha no es una aprobación."
 date: 2026-03-31
 updated: 2026-12-26
-category: Kalite
 tags: [calidad, hormigón, hormigón armado, lista de comprobación, dirección de obra]
 ---
 

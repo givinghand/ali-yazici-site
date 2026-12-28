@@ -5,7 +5,6 @@ description: "Wie stark wächst die Liquiditätslücke, wenn das Geld einen Mona
 answer: "Im Beispiel beträgt die größte kumulierte Liquiditätslücke am Ende von Monat 6 1.915.000 TL; kommt das Geld einen Monat später, steigt sie auf 3.265.000 TL. Eine Cashflow-Tabelle führt Ausgaben und Einnahmen für jeden Monat getrennt auf, und der Monat mit der größten kumulierten Lücke zeigt das nötige Betriebskapital. Die Linie der kumulierten Ausgaben heißt S-Kurve."
 date: 2026-06-05
 updated: 2026-12-26
-category: Planlama
 tags: [Cashflow, S-Kurve, Finanzierung, Bauzeitenplan, Abschlagsrechnung]
 ---
 

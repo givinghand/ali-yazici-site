@@ -5,7 +5,6 @@ description: "7 errores, de las mediciones al registro en el ERP. Revise hojas d
 answer: "Compruebe 7 puntos antes de enviar el expediente: las cantidades frente a las mediciones de obra, las hojas de medición firmadas, el cálculo a origen, los descuentos de ese contrato, la aprobación escrita de los adicionales, el mes de la revisión de precios y el registro del coste. En cada partida mire primero la medición, luego la hoja firmada y la línea del contrato."
 date: 2026-04-10
 updated: 2026-12-26
-category: Planlama
 tags: [certificación de obra, oficina técnica, subcontratista, medición]
 ---
 

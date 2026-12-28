@@ -5,7 +5,6 @@ description: "En un AS/RS con shuttles hay un vehículo por nivel y los palés v
 answer: "Un AS/RS con shuttle de palés no tiene transelevador. En cada nivel, un vehículo sobre carriles lleva el palé a la boca del canal, un shuttle pequeño lo mete dentro y un elevador une los niveles. Como los palés van uno tras otro, hacen falta menos pasillos y sube la densidad; a cambio, no se llega directamente a todos los palés."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, shuttle, estantería shuttle, almacén, estanterías]
 ---
 

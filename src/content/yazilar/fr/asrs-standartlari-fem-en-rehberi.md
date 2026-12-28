@@ -5,7 +5,6 @@ description: "Quels documents vérifier pour les tolérances de rayonnage, la s�
 answer: "Dans les projets AS/RS, on utilise EN 15512 pour le calcul du rayonnage, EN 15620 pour ses tolérances, EN 16681 pour le séisme, EN 528 pour la sécurité du transstockeur, FEM 9.851 pour le temps de cycle et FEM 9.222 pour la réception et la disponibilité. Les EN sont des normes européennes, les documents FEM des guides de la profession et les VDI des directives de l’association des ingénieurs allemands ; c’est la référence dans le contrat qui les rend obligatoires."
 date: 2026-12-11
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, FEM, EN 15512, EN 528, normes, rayonnage, transstockeur, entrepôt automatisé]
 ---
 

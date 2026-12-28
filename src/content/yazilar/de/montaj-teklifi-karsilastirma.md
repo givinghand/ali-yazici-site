@@ -5,7 +5,6 @@ description: "2 Montageangebote für dieselben 1.000 Tonnen auf gleichen Umfang 
 answer: "Tonnenpreise lassen sich nur bei gleichem Leistungsumfang vergleichen. Kran, Bediener, Entladen, Schichtzuschlag, Baustelleneinrichtung, Wartezeit und die Art, wie eine Tonne gemessen wird, unterscheiden sich von Angebot zu Angebot. Im Beispiel ist ein scheinbar 12 % teureres Angebot nach Ergänzung der fehlenden Posten 2.000 € günstiger; wird nach Fahrzeugwaage abgerechnet, dreht sich die Reihenfolge wieder um."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [Angebot, Montage, Nachunternehmer, Stahlbau, Angebotsvergleich, Einheitspreis, Vertrag]
 ---
 

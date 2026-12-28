@@ -5,7 +5,6 @@ description: "Find the building group in Türkiye's 2026 approximate unit cost s
 answer: "Find the line that describes your building in the communiqué in Official Gazette no. 33157 of 3 February 2026 and multiply its TRY/m² rate before VAT by the total floor area. Example: housing above 3 storeys and up to 21.50 m is group III.B; 1,500 × 21,050 = TRY 31,575,000. The amount is used for architectural and engineering service fees and is not a construction budget."
 date: 2026-02-27
 updated: 2026-12-26
-category: Maliyet
 tags: [building-unit-cost, unit-cost, cost, permits, basics]
 ---
 

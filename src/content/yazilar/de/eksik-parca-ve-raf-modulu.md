@@ -5,7 +5,6 @@ description: "Gleichen Sie die Lieferliste mit der Zählung auf der Baustelle un
 answer: "Die Gesamtzahl der fehlenden Teile sagt es nicht; die Teile müssen den Modulcodes zugeordnet werden. Ziehen Sie für jedes Modul die brauchbaren Teile vom Bedarf ab. Im Beispiel verteilen sich 8 offene Teile auf 3 Module: 3 in M-08, 2 in M-09 und 3 in M-10. M-07 ist vollständig, dort geht die Montage weiter."
 date: 2026-12-22
 updated: 2026-12-26
-category: Saha notları
 tags: [Regalmontage, Lieferung, fehlende Teile, automatisches Lager, Montagefolge, Baustellenprotokoll]
 ---
 

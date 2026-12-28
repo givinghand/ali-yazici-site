@@ -5,7 +5,6 @@ description: "Work out the float in a 15-day floor programme. Compare how formwo
 answer: "A delay shorter than an activity's float does not move the finish date if other conditions stay the same. In the example, preparing the service sleeves has 4 days of float, so a 2-day delay leaves the 15-day finish unchanged. Formwork is on the critical path, so the same delay moves the finish to day 17. The critical path is the chain of activities with zero total float."
 date: 2026-05-15
 updated: 2026-12-26
-category: Planlama
 tags: [work-programme, critical-path, CPM, Primavera, planning]
 ---
 

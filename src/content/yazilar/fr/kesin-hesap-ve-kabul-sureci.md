@@ -5,7 +5,6 @@ description: "Notez les défauts à la réception provisoire. Suivez séparémen
 answer: "Un défaut est clos quand l’équipe de contrôle vérifie la réparation, pas quand la réparation est faite ; entre les deux, la ligne reste à « Corrigé, en attente de validation ». L’ordre de la réception : l’entreprise liste ses propres défauts, les points de la commission sont réparés et vérifiés, les quantités finales et le décompte final sont préparés, puis vient la réception définitive. Pour libérer la garantie, vérifiez le procès-verbal et les autres conditions du contrat."
 date: 2026-10-09
 updated: 2026-12-26
-category: Kalite
 tags: [décompte final, réception provisoire, réception définitive, garantie, bureau technique]
 ---
 

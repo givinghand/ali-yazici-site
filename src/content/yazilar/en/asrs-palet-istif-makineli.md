@@ -5,7 +5,6 @@ description: "How aisle width, bay length, level pitch and pallet type set the c
 answer: "In a pallet AS/RS with stacker cranes, one rail-guided machine works in each aisle and serves the racks on both sides. For preliminary design, take an aisle width of 1.5–1.8 m for Euro pallets and 1.7–2.0 m for 1000 × 1200 mm pallets. Capacity is the product of aisles, rack depth, levels and pallets per bay."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, stacker-crane, warehouse, pallet-racking, racking]
 ---
 

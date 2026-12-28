@@ -5,7 +5,6 @@ description: "Bir hakedişin ölçüm, başvuru, onay, fatura, vade ve tahsilat 
 answer: "Onay, paranın geldiğini değil alacağın kabul edildiğini gösterir. Mayıs imalatı haziranda onaylanıp temmuzda ödeniyorsa üretim raporunda mayıs, alacak listesinde haziran, nakit tablosunda temmuz ayında görünür. Avans mahsubu ve teminat kesintisi varsa ödenecek tutar da onaylanan imalattan düşüktür."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [hakediş, tahsilat, nakit-akışı, avans, teminat, alacak-takibi, teknik-ofis]
 ---
 

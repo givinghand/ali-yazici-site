@@ -5,7 +5,6 @@ description: "Trouvez l’écart entre 2 mesures d’un mur : vérifiez l’ouve
 answer: "Avant d’interpréter l’écart entre 2 mesures, vérifiez que les 2 utilisent le même indice de plan et la même règle de métré. Dans l’exemple, un mur est mesuré à 16,80 m² puis à 16,74 m² ; porte déduite, il reste net 14,60 et 14,54 m², soit 0,4 % d’écart. Un métré fiable demande des descriptions et des règles écrites, une feuille traçable et le contrôle d’une seconde personne."
 date: 2026-03-06
 updated: 2026-12-26
-category: Maliyet
 tags: [métré, bureau technique, estimation, situation de travaux]
 ---
 

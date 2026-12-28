@@ -11,11 +11,12 @@ import Contact from './Contact.astro';
 import Logos from './Logos.astro';
 import Profile from './Profile.astro';
 import Icon from './Icon.astro';
+import { konuAd } from '../lib/konu';
 import { yaziListe, yayinListe, adi } from '../lib/yazi';
 import { cv, fmtDate } from '../data/site';
 import { FULL_NAME, PORTRAIT } from '../data/person';
 import { tools, toolStatus, toolText } from '../data/tools';
-import { tt, ui, href, catName, cvPdf as pdfOf, type Lang } from '../i18n';
+import { tt, ui, href, cvPdf as pdfOf, type Lang } from '../i18n';
 import PostCover from './PostCover.astro';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
@@ -25,7 +26,7 @@ const tr = lang === 'tr';
 // En yeni üç yazı, her biri farklı kategoriden (aynı konuda üç kart üst üste gelmesin)
 const allPosts = await yaziListe(lang);
 const cats = new Set<string>();
-const posts = allPosts.filter((p) => !cats.has(p.data.category) && cats.add(p.data.category)).slice(0, 3);
+const posts = allPosts.filter((p) => !cats.has(konuAd(p.id, lang)) && cats.add(konuAd(p.id, lang))).slice(0, 3);
 // Yayınlar: bu dildeki en yeni çalışma
 const pub = (await yayinListe(lang))[0];
 const pubHref = pub ? href(`/yayinlar/${adi(pub.id)}`, lang) : '';
@@ -186,7 +187,7 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
     <div class="grid3 rail">
       {tools.slice(0, 3).map((x, i) => (
         <a class:list={['tool rv', x.status]} style={`--rd:${i * 0.08}s`} href={href(`/araclar/${x.slug}`, lang)}>
-          <PostCover slug={`arac-${x.slug}`} cat={x.tr.tags[0]} />
+          <PostCover slug={`arac-${x.slug}`} />
           <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
           <h3>{toolText(x, lang).name}</h3>
           <p>{toolText(x, lang).text}</p>
@@ -206,8 +207,8 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
       <div class="grid3 rail">
         {posts.map((p, i) => (
           <a class="post rv" style={`--rd:${i * 0.08}s`} href={href(`/yazilar/${adi(p.id)}`, lang)} aria-label={p.data.title}>
-            <PostCover slug={adi(p.id)} cat={p.data.category} no={String(i + 1).padStart(2, '0')} />
-            <span class="meta"><b>{catName(p.data.category, lang)}</b><span>{fmtDate(p.data.date, lang)}</span></span>
+            <PostCover slug={adi(p.id)} no={String(i + 1).padStart(2, '0')} />
+            <span class="meta"><b>{konuAd(p.id, lang)}</b><span>{fmtDate(p.data.date, lang)}</span></span>
             <h3 dir="auto">{p.data.title}</h3>
             <p dir="auto">{p.data.description}</p>
             <span class="more">{T('Yazıyı oku', 'Read the post')}</span>

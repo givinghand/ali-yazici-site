@@ -5,7 +5,6 @@ description: "8 checks on units, scope, price changes and notice periods before 
 answer: "Check 8 clauses before signing: scope and boundaries, the unit rate schedule, the measurement rule, deductions and retention, payment terms, price changes, programme and notice periods, and quality. When the scope, unit and supporting document of every item are written side by side, differences that could cause a dispute show up before signing."
 date: 2026-07-31
 updated: 2026-12-26
-category: Planlama
 tags: [subcontractor, contract, technical-office, progress-payment, procurement]
 ---
 

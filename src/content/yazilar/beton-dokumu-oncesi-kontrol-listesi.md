@@ -5,7 +5,6 @@ description: "Kalıp, donatı, tesisat geçişleri ve beton sevkiyatını dökü
 answer: "Dökümden önce kalıbın ölçü, kot ve sağlamlığı; donatının çap, adet, aralık ve bindirmeleri; paspayı; gömülü tesisat ve ankrajlar; temizlik; beton sınıfı, miktarı ve sevkiyatı; pompa, vibratör ve ekip; hava durumu ve kür planı kontrol edilir. Her kontrol bölge, geçerli pafta ve varsa uygunsuzluğun nasıl kapatıldığı ile kaydedilir. Dökümü başlatma kararını projede yetkilendirilen kişi verir; formdaki durum hücresi onay yerine geçmez."
 date: 2026-03-31
 updated: 2026-12-26
-category: Kalite
 tags: [kalite, beton, betonarme, kontrol-listesi, şantiye-yönetimi]
 ---
 

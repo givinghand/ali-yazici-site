@@ -5,6 +5,7 @@ import Base from '../layouts/Base.astro';
 import '../styles/hero.css';
 import '../styles/landing.css';
 import PostCover from './PostCover.astro';
+import { konuAd } from '../lib/konu';
 import { yaziListe, yayinListe, adi } from '../lib/yazi';
 import { fmtDate } from '../data/site';
 import { tools, toolStatus, toolText } from '../data/tools';
@@ -12,7 +13,7 @@ import { TERMS } from '../data/sozluk';
 import { GENEL } from '../data/genel';
 import { SABLONLAR, sablonText } from '../data/sablonlar';
 import { STAGES } from '../data/rehber';
-import { tt, href, catName, type Lang } from '../i18n';
+import { tt, href, type Lang } from '../i18n';
 import { yazim } from '../lib/yazim';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
@@ -42,7 +43,7 @@ const phases = [
     links: live.map((x) => ({ h: rh(`/araclar/${x.slug}`), n: toolText(x, lang).name, g: toolText(x, lang).tags[0] })), go: [rh('/araclar'), T('Tüm araçlar', 'All tools')] },
   { w: T('Öğren', 'Learn'), d: T('İhaleden kesin hesaba her aşamada hangi belgeye bakacağınızı rehberden, terimlerin anlamını sözlükten bulun.', 'Use the guide to find the document you need at each stage, and the glossary to look up a term.'),
     links: [{ h: rh('/rehber'), n: T('Şantiye yöneticisi ve teknik ofis rehberi', 'Site manager and technical office guide'), g: T('Rehber', 'Guide') }, { h: rh('/sozluk'), n: T('İnşaat sözlüğü', 'Construction management glossary'), g: `${terimSay} ${T('terim', 'terms')}` },
-      ...latest.slice(0, 2).map((p) => ({ h: postHref(p), n: p.data.title, g: catName(p.data.category, lang) }))], go: [rh('/yazilar'), T('Tüm yazılar', 'All posts')] },
+      ...latest.slice(0, 2).map((p) => ({ h: postHref(p), n: p.data.title, g: konuAd(p.id, lang) }))], go: [rh('/yazilar'), T('Tüm yazılar', 'All posts')] },
   { w: T('Uygula', 'Apply'), d: T('Önce dosyanın örneğini inceleyin, sonra bir kopyasına kendi projenizin miktarlarını girin.', 'Look at the worked example first, then enter your own project data in a copy.'),
     links: [...sab, ...(pub ? [{ h: pubHref, n: pub.data.title, g: T('Makale', 'Paper') }] : [])], go: [rh('/sablonlar'), T('Tüm şablonlar', 'All templates')] },
 ];
@@ -138,8 +139,8 @@ const ihtiyac = [
     <div class="lx-news">
       {latest[0] && (
         <a class="lx-feat rv" href={postHref(latest[0])}>
-          <PostCover slug={latest[0].id} cat={latest[0].data.category} no="01" />
-          <span class="meta"><b>{catName(latest[0].data.category, lang)}</b><span>{fmtDate(latest[0].data.date, lang)}</span>{latest[0].data.category === 'Duyuru' && <em>{T('Duyuru', 'News')}</em>}</span>
+          <PostCover slug={latest[0].id} no="01" />
+          <span class="meta"><b>{konuAd(latest[0].id, lang)}</b><span>{fmtDate(latest[0].data.date, lang)}</span></span>
           <h3 dir="auto">{latest[0].data.title}</h3>
           <p dir="auto">{latest[0].data.description}</p>
           <span class="lx-go">{T('Yazıyı oku', 'Read the post')} <span class="ar">→</span></span>
@@ -150,7 +151,7 @@ const ihtiyac = [
           <li class="rv" style={`--rd:${i * 0.06}s`}>
             <a href={postHref(p)}>
               <span class="lx-ln">{String(i + 2).padStart(2, '0')}</span>
-              <span class="lx-lm"><b>{catName(p.data.category, lang)}</b> · {fmtDate(p.data.date, lang)}</span>
+              <span class="lx-lm"><b>{konuAd(p.id, lang)}</b> · {fmtDate(p.data.date, lang)}</span>
               <strong dir="auto">{p.data.title}</strong>
               <span class="ar" aria-hidden="true">→</span>
             </a>
@@ -185,7 +186,7 @@ const ihtiyac = [
       <div class="lt-track">
         {live.map((x, i) => (
           <a class:list={['lt-card', x.status]} href={href(`/araclar/${x.slug}`, lang)}>
-            <PostCover slug={`arac-${x.slug}`} cat={x.tr.tags[0]} />
+            <PostCover slug={`arac-${x.slug}`} />
             <span class="lt-n">{String(i + 1).padStart(2, '0')}</span>
             <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
             <h3>{toolText(x, lang).name}</h3>

@@ -5,7 +5,6 @@ description: "The Turkish word hakediş covers 3 stages that English keeps apart
 answer: "No. The file the subcontractor submits is a payment application, the document showing the amount to be paid after review is a payment certificate, and the money reaching the account is the payment. Turkish can use hakediş for all 3, so decide which stage you mean before translating, and use the term defined in the contract."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kariyer
 tags: [hakediş, site-english, payment-application, payment-certificate, RFI, e-mail, glossary]
 ---
 

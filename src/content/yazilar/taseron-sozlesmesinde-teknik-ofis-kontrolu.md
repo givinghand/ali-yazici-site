@@ -5,7 +5,6 @@ description: "Taşeron sözleşmesinde imzadan önce ölçü birimi, kapsam, fiy
 answer: "İmzadan önce 8 maddeye bakılır: kapsam ve sorumluluk sınırları, birim fiyat listesi, ölçüm kuralı, kesintiler ve teminat, ödeme vadesi, fiyat değişimi, iş programı ve bildirim süreleri, kalite. Her kalemin kapsamı, ölçü birimi ve dayanak belgesi yan yana yazılırsa uyuşmazlık yaratabilecek farklar imzadan önce görülür."
 date: 2026-07-31
 updated: 2026-12-26
-category: Planlama
 tags: [taşeron, sözleşme, teknik-ofis, hakediş, satın-alma]
 ---
 

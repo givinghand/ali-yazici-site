@@ -4,7 +4,7 @@
 //   cv: cv.json'daki İngilizce alanın yolu → [İngilizce metnin özeti, çeviri]; İngilizce metin değişirse
 //       özet tutmaz ve o alan çeviri güncellenene kadar İngilizce gösterilir (derlemede uyarı verilir).
 import { enSlug, trSlug } from './data/enslugs';
-import { TERIM_EN, SABLON_EN, MALIYET_EN } from './data/adresler';
+import { TERIM_EN, SABLON_EN, MALIYET_EN, KONU_EN } from './data/adresler';
 import { cevir, duz, sayiBicim, type Cumle } from './lib/cumle';
 import de from './data/i18n/de.json';
 import fr from './data/i18n/fr.json';
@@ -74,22 +74,22 @@ const PAIRS: [string, string][] = [
   ['/sablonlar', '/en/templates'],
 ];
 const PREFIX: [string, string][] = [['/projeler/', '/en/projects/'], ['/yazilar/', '/en/posts/'], ['/yayinlar/', '/en/publications/'], ['/insaat-maliyet-endeksi/', '/en/construction-cost-index/']];
-// Terim, şablon ve maliyet sayfaları: Türkçe adres ↔ İngilizce adres (src/data/adresler.ts)
-const SLUGS: [string, string, Record<string, string>][] = [['/sozluk/', '/en/glossary/', TERIM_EN], ['/sablonlar/', '/en/templates/', SABLON_EN], ['/yapi-maliyeti/', '/en/building-cost/', MALIYET_EN]];
+// Terim, şablon, maliyet ve yazı kategorisi sayfaları: Türkçe adres ↔ İngilizce adres (src/data/adresler.ts)
+const SLUGS: [string, string, Record<string, string>][] = [['/sozluk/', '/en/glossary/', TERIM_EN], ['/sablonlar/', '/en/templates/', SABLON_EN], ['/yapi-maliyeti/', '/en/building-cost/', MALIYET_EN], ['/yazilar/konu/', '/en/posts/topic/', KONU_EN]];
 const ters = (o: Record<string, string>, v: string) => Object.keys(o).find((k) => o[k] === v);
 
 // Verilen yolun öbür dildeki (TR↔EN) karşılığı (bulunamazsa o dilin ana sayfası)
 export function altOf(path: string, lang: Lang): string {
   const p = path.replace(/\/+$/, '') || '/';
   if (isX(lang)) return altOf(toTr(p), 'tr');
-  // Yazılar: Türkçe ad ↔ İngilizce adres
-  if (lang === 'tr' && p.startsWith('/yazilar/')) return '/en/posts/' + enSlug(p.slice(9));
-  if (lang === 'en' && p.startsWith('/en/posts/')) return '/yazilar/' + trSlug(p.slice(10));
-  for (const [a, b] of PAIRS) { if (lang === 'tr' && p === a) return b; if (lang === 'en' && p === b) return a; }
   for (const [a, b, m] of SLUGS) {
     if (lang === 'tr' && p.startsWith(a)) { const v = m[p.slice(a.length)]; if (v) return b + v; }
     if (lang === 'en' && p.startsWith(b)) { const v = ters(m, p.slice(b.length)); if (v) return a + v; }
   }
+  // Yazılar: Türkçe ad ↔ İngilizce adres
+  if (lang === 'tr' && p.startsWith('/yazilar/')) return '/en/posts/' + enSlug(p.slice(9));
+  if (lang === 'en' && p.startsWith('/en/posts/')) return '/yazilar/' + trSlug(p.slice(10));
+  for (const [a, b] of PAIRS) { if (lang === 'tr' && p === a) return b; if (lang === 'en' && p === b) return a; }
   for (const [a, b] of PREFIX) { if (lang === 'tr' && p.startsWith(a)) return b + p.slice(a.length); if (lang === 'en' && p.startsWith(b)) return a + p.slice(b.length); }
   return lang === 'tr' ? '/en' : '/';
 }
@@ -125,7 +125,3 @@ export const home = (l: Lang) => (l === 'tr' ? '/' : `/${l}`);
 export const about = (l: Lang) => (l === 'tr' ? '/hakkimda' : `/${l}/about`);
 export const projRoot = (l: Lang) => (l === 'tr' ? '/projeler' : `/${l}/projects`);
 export const cvPdf = (l: Lang) => `/cv/Ali_Yazici_CV_${l.toUpperCase()}.pdf`;
-
-// Yazı kategorileri (içerik şemasında Türkçe tutulur)
-const CAT_EN: Record<string, string> = { 'Saha notları': 'Site notes', Maliyet: 'Cost', Planlama: 'Planning', Kalite: 'Quality', 'İSG': 'HSE', 'Dijital inşaat': 'Digital construction', Kariyer: 'Career', Duyuru: 'Announcement' };
-export const catName = (c: string, lang: Lang) => (lang === 'tr' ? c : ui(lang, CAT_EN[c] || c));

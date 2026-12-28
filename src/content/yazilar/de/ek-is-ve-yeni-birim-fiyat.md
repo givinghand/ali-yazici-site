@@ -5,7 +5,6 @@ description: "Umfang, Menge und Terminwirkung eines Nachtrags festhalten und den
 answer: "Prüfen Sie zuerst, ob die Anforderung unter eine bestehende Vertragsposition fällt. Wenn nicht, halten Sie schriftliche Anweisung, Aufmaß, Fotos und betroffene Zeichnungen fest und schlagen einen neuen Einheitspreis nach dem Verfahren im Vertrag oder im geltenden Recht vor. Verfolgen Sie Kosten und Terminwirkung getrennt; der Betrag geht erst nach Freigabe des Preises in die Abrechnung."
 date: 2026-07-10
 updated: 2026-12-26
-category: Maliyet
 tags: [Nachtrag, neuer Einheitspreis, Vertrag, Abschlagsrechnung, technisches Büro]
 ---
 

@@ -5,7 +5,6 @@ description: "Entscheiden Sie anhand von Seriennummer, Softwarestand, Last und S
 answer: "Ein Punkt, der die Werksabnahme (FAT) bestanden hat, bleibt geschlossen, solange die geprüfte Bedingung vor Ort unverändert ist. Haben sich Seriennummer, Softwarestand, Last oder Schnittstelle geändert, wird bei der Abnahme vor Ort (SAT) nur der betroffene Teil neu geprüft. Punkte, die im Werk nicht prüfbar waren, stehen von Anfang an auf der SAT-Liste."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, FAT, SAT, Abnahmeprüfung, automatisches Lager, Regalbediengerät, Softwarestand]
 ---
 

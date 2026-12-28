@@ -5,7 +5,6 @@ description: "Im Shuttle-AS/RS fährt auf jeder Ebene ein Fahrzeug, die Paletten
 answer: "Ein Paletten-Shuttle-AS/RS kommt ohne Regalbediengerät aus. Auf jeder Ebene bringt ein Schienenfahrzeug die Palette zum Kanal, ein kleines Shuttle trägt sie hinein, und ein Lift verbindet die Ebenen. Weil die Paletten hintereinander stehen, braucht es weniger Gassen, und die Dichte steigt; dafür ist nicht jede Palette direkt erreichbar."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, Shuttle, Shuttle-Regal, Lager, Regal]
 ---
 

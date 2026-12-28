@@ -5,7 +5,6 @@ description: "Kosten- und Terminleistung mit PV, EV und AC messen und CPI und SP
 answer: "Der verbrauchte Anteil des Budgets zeigt nicht den tatsächlichen Fortschritt. Die Fertigstellungswertanalyse (EVM) vergleicht den Budgetwert der erledigten Arbeit (EV) mit den Istkosten (AC) und dem Planwert (PV) zum selben Stichtag: CPI = EV ÷ AC und SPI = EV ÷ PV. Auch bei verspäteter Arbeit treffen sich EV und PV am Ende, prüfen Sie den Endtermin also gesondert."
 date: 2026-06-19
 updated: 2026-12-26
-category: Planlama
 tags: [Fertigstellungswert, EVM, Kostenkontrolle, Terminplanung, Berichtswesen]
 ---
 

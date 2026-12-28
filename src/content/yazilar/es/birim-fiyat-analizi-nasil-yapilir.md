@@ -5,7 +5,6 @@ description: "¿Qué pasa con la mano de obra y el precio unitario si el rendimi
 answer: "Un análisis de precio unitario muestra en líneas separadas la parte de materiales, mano de obra y maquinaria, y luego suma gastos generales y beneficio. En el ejemplo del alicatado, al bajar el rendimiento de 16 m² a 12 m² al día, la mano de obra sube de 356,25 TL a 475 TL y el precio unitario de 1.159,92 TL a 1.312,81 TL."
 date: 2026-03-20
 updated: 2026-12-26
-category: Maliyet
 tags: [precio unitario, análisis, oferta, coste, oficina técnica]
 ---
 

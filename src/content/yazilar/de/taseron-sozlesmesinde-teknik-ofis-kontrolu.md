@@ -5,7 +5,6 @@ description: "8 Prüfungen zu Einheiten, Umfang, Preisänderung und Anzeigefrist
 answer: "Prüfen Sie vor der Unterschrift 8 Klauseln: Umfang und Schnittstellen, Einheitspreisliste, Aufmaßregel, Abzüge und Sicherheitseinbehalt, Zahlungsbedingungen, Preisänderung, Bauzeitenplan und Anzeigefristen sowie Qualität. Stehen Umfang, Einheit und Beleg jeder Position nebeneinander, zeigen sich strittige Unterschiede vor der Unterschrift."
 date: 2026-07-31
 updated: 2026-12-26
-category: Planlama
 tags: [Nachunternehmer, Vertrag, technisches Büro, Abschlagsrechnung, Einkauf]
 ---
 

@@ -5,7 +5,6 @@ description: "Calculez la marge d’un planning d’étage de 15 jours et voyez 
 answer: "Un retard plus court que la marge d’une tâche ne déplace pas la date de fin si le reste ne change pas. Dans l’exemple, la préparation des réservations a 4 jours de marge : 2 jours de retard laissent la fin au jour 15. Le coffrage est sur le chemin critique ; le même retard pousse la fin au jour 17. Le chemin critique est la suite des tâches dont la marge totale est nulle."
 date: 2026-05-15
 updated: 2026-12-26
-category: Planlama
 tags: [planning, chemin critique, CPM, Primavera, planification]
 ---
 

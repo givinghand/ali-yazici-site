@@ -5,7 +5,6 @@ description: "Farklı boydaki parçalar tek ölçüde tepside saklanır, tepsi o
 answer: "Tepsili AS/RS'de yük metal bir tepsidir; üstüne farklı boyda parça, kutu ya da kalıp konur. İstif makinesi tepsiyi bütün olarak taşır ve çalışma istasyonuna getirir. Tepsi ölçüsü sabit olduğu için raf ve makine standart kalır, üzerindeki ürün değişebilir."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, tepsili-depo, depo, yedek-parça, raf-sistemleri]
 ---
 

@@ -4,7 +4,6 @@ seo: "Worum geht es auf dieser Website?"
 description: "Warum ich die Berechnungen und Musterdateien teile, die ich auf der Baustelle benutze, mit Tools und einem Leitfaden für den ersten Besuch."
 date: 2026-01-09
 updated: 2026-12-26
-category: Duyuru
 tags: [Ankündigung, Ausblick]
 ---
 

@@ -5,7 +5,6 @@ description: "55.000 paletlik bir depoda 6 koridordan 8’e geçmek bütçeyi na
 answer: "55.000 palet hedefi ve yaklaşık 7.425 m² taban sabitken 6 koridordan 8’e geçmek örnek bütçeyi 1.503.248 € (%8,9) artırır; farkın yaklaşık %64'ü istif makinesi, ray ve konveyörden gelir. Genel bütçeyi ise kapasite ve geometri, çelik yapı, makine, yazılım, saha işleri, endeks ve kur ile kapsam belirler."
 date: 2026-11-27
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, depo, maliyet, raf-sistemleri, teklif]
 ---
 

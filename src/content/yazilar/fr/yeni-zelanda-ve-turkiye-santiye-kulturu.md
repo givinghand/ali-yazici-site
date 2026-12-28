@@ -5,7 +5,6 @@ description: "Comment nous préparions les contrôles de la municipalité sur un
 answer: "La veille de chaque contrôle municipal, nous passions la même liste avec notre propre équipe ; un seul défaut trouvé avant fermeture pouvait arrêter le travail jusqu’au rendez-vous suivant. Nous rapprochions les commandes du métré tiré de la maquette et gardions demandes d’information, relevés de contrôle et photos dans un seul système."
 date: 2026-08-21
 updated: 2026-12-26
-category: Kariyer
 tags: [Nouvelle-Zélande, chantier, coût, métier, étranger]
 ---
 

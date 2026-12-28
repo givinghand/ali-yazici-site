@@ -5,7 +5,6 @@ description: "Otomatik depoda bir paletin girişten raf gözüne yolunu izleyin.
 answer: "AS/RS (ASRS), otomatik depolama ve geri alma sistemidir: ürünü rafa koyma ve raftan alma işini forklift yerine raylı istif makineleri ya da mekikler yapar. Temel parçaları yüksek raf, istif makinesi, konveyörler ve depo yazılımıdır. Dar koridorla aynı arsaya daha çok palet sığar ve manuel taşıma ihtiyacı azalır; arıza, bakım ve beklemeler ise sistemin kullanılabilirliğini etkiler."
 date: 2026-11-13
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, otomatik-depo, stacker-crane, depo, temel-bilgi]
 ---
 

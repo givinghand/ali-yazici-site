@@ -5,7 +5,6 @@ description: "7 Fehler vom Aufmaß bis zur ERP-Buchung. Prüfen Sie Aufmaßblät
 answer: "Prüfen Sie 7 Punkte, bevor die Akte zur Freigabe geht: Mengen gegen das Aufmaß vor Ort, unterschriebene Aufmaßblätter, die kumulierte Rechnung, die Abzüge dieses Vertrags, die schriftliche Freigabe von Nachträgen, den Monat der Preisgleitung und die Kostenbuchung. Sehen Sie bei jeder Position zuerst auf die Messung, dann auf das unterschriebene Blatt und die Vertragszeile."
 date: 2026-04-10
 updated: 2026-12-26
-category: Planlama
 tags: [Abschlagsrechnung, technisches Büro, Nachunternehmer, Aufmaß]
 ---
 

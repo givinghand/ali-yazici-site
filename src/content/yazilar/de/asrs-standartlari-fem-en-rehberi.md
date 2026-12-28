@@ -5,7 +5,6 @@ description: "Welche Dokumente Sie für Regaltoleranzen, Maschinensicherheit und
 answer: "Bei AS/RS-Projekten gelten EN 15512 für die Regalstatik, EN 15620 für Regaltoleranzen, EN 16681 für Erdbeben, EN 528 für die Sicherheit des Regalbediengeräts, FEM 9.851 für die Spielzeit und FEM 9.222 für Abnahme und Verfügbarkeit. EN sind europäische Normen, FEM-Dokumente Richtlinien der Branche und VDI Richtlinien des Vereins Deutscher Ingenieure; ob sie die Parteien binden, entscheidet der Verweis im Vertrag."
 date: 2026-12-11
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, FEM, EN 15512, EN 528, Normen, Regale, Regalbediengerät, Automatiklager]
 ---
 

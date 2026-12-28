@@ -5,7 +5,6 @@ description: "Record the scope, quantity and time impact of a variation request.
 answer: "First check whether the request falls under an existing contract item. If not, record the written instruction, measurements, photos and affected drawings, and propose a new unit rate by the method set in the contract or the applicable legislation. Track cost and time impact separately; the amount enters a payment after the rate is approved."
 date: 2026-07-10
 updated: 2026-12-26
-category: Maliyet
 tags: [additional-work, new-unit-rate, contract, progress-payment, technical-office]
 ---
 

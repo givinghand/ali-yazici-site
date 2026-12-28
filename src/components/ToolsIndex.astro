@@ -43,7 +43,7 @@ const ARA: Record<string, { f: string }> = { 'nakit-akisi': { f: 'nakit-akisi-s-
     <div class="grid3">
       {acikAraclar.map((x, i) => (
         <a class:list={['tool rv', x.status]} style={`--rd:${(i % 3) * 0.06}s`} href={href(`/araclar/${x.slug}`, lang)}>
-          <PostCover slug={`arac-${x.slug}`} cat={x.tr.tags[0]} />
+          <PostCover slug={`arac-${x.slug}`} />
           <span class:list={['st', x.status]}>{toolStatus(x.status, lang)}</span>
           {GIRDI[x.slug] && <p class="t-gir"><span>{T('Gereken girdi', 'Needs')}</span> {T(...GIRDI[x.slug])}</p>}
           <h3>{toolText(x, lang).name}</h3>

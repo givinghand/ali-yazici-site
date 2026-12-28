@@ -5,7 +5,6 @@ description: "Encuentre la diferencia entre 2 mediciones de un muro: revise el h
 answer: "Antes de interpretar la diferencia entre 2 mediciones, compruebe que ambas usan la misma revisión del plano y la misma regla. En el ejemplo un muro se mide en 16,80 m² y 16,74 m²; descontada la puerta quedan netos 14,60 y 14,54 m², un 0,4 % de diferencia. Una medición fiable necesita descripciones y reglas escritas, una hoja que se pueda seguir y la revisión de otra persona."
 date: 2026-03-06
 updated: 2026-12-26
-category: Maliyet
 tags: [medición, oficina técnica, presupuesto, certificación de obra]
 ---
 

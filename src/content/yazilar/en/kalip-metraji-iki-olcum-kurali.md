@@ -5,7 +5,6 @@ description: "Measure one wall under 2 measurement rules. Handle the door openin
 answer: "The gap usually comes from the measurement rule, not from a measuring error. One rule deducts the door opening and adds the reveals; another leaves small openings in and does not pay reveals separately. The example wall gives 27.22 m² under the first and 30.00 m² under the second. Mixing them, leaving the opening in and adding the reveals as well, over-measures at 31.62 m²."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [take-off, formwork, openings, reveals, measurement-rule, progress-payment]
 ---
 

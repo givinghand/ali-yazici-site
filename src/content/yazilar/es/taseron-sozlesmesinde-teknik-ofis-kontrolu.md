@@ -5,7 +5,6 @@ description: "8 comprobaciones sobre unidades, alcance, cambio de precios y plaz
 answer: "Compruebe 8 cláusulas antes de firmar: alcance y límites, cuadro de precios unitarios, regla de medición, descuentos y retención, condiciones de pago, cambio de precios, programa y plazos de aviso, y calidad. Cuando alcance, unidad y documento de cada partida están uno al lado del otro, las diferencias que acabarían en disputa salen antes de la firma."
 date: 2026-07-31
 updated: 2026-12-26
-category: Planlama
 tags: [subcontratista, contrato, oficina técnica, certificación de obra, compras]
 ---
 

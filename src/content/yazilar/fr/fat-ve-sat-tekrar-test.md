@@ -5,7 +5,6 @@ description: "Numéro de série, version logicielle, charge et interface : déci
 answer: "Un point validé à la réception en usine (FAT) reste clos si la condition essayée n’a pas changé sur site. Si le numéro de série, la version logicielle, la charge ou l’interface ont changé, seule la partie touchée est essayée de nouveau à la réception sur site (SAT). Les points impossibles à essayer en usine figurent dès le départ sur la liste SAT."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, FAT, SAT, essai de réception, entrepôt automatisé, transstockeur, version logicielle]
 ---
 

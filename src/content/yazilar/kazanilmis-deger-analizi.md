@@ -5,7 +5,6 @@ description: "PV, EV ve AC ile maliyet ve program performansını ölçün. CPI 
 answer: "Harcama oranı tek başına fiziksel ilerlemeyi göstermez. Kazanılmış değer analizinde (EVM) tamamlanan işin bütçedeki karşılığı (EV), aynı tarihteki gerçekleşen maliyetle (AC) ve planlanan değerle (PV) karşılaştırılır: CPI = EV ÷ AC, SPI = EV ÷ PV. İş geç bitse bile tamamlandığında EV ve PV eşitlenebilir; bu yüzden bitiş tarihini ayrıca kontrol edin."
 date: 2026-06-19
 updated: 2026-12-26
-category: Planlama
 tags: [kazanılmış-değer, EVM, maliyet-kontrol, planlama, raporlama]
 ---
 

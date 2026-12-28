@@ -1,0 +1,37 @@
+---
+// Konu ve yapı türü seçimi. Yazılar listesinde (hedef verilince) kartları yerinde süzer (site.ts → filters);
+// kategori sayfasında ve betik kapalıyken her düğme kendi kategori sayfasına gider.
+import { tt, href, type Lang } from '../i18n';
+import type { dizin } from '../lib/konu';
+type D = ReturnType<typeof dizin>;
+interface Props { lang: Lang; konular: D; yapilar: D; toplam: number; hedef?: string; secili?: string }
+const { lang, konular, yapilar, toplam, hedef, secili = '' } = Astro.props;
+const T = tt(lang), hepsi = href('/yazilar', lang);
+const cur = (v: string) => (v === secili ? 'true' : undefined);
+const yapiMi = yapilar.some((y) => y.k.id === secili);
+---
+<div class="ks" data-ks={hedef}>
+  <nav class="ks-s" aria-label={T('Konu', 'Topic')}>
+    <b>{T('Konu', 'Topic')}</b>
+    <div>
+      <a href={hepsi} data-k="" aria-current={cur('')}>{T('Tümü', 'All')} <small>{toplam}</small></a>
+      {konular.map((x) => <a href={x.h} data-k={x.k.id} data-ad={x.ad} aria-current={cur(x.k.id)}>{x.ad} <small>{x.n}</small></a>)}
+    </div>
+  </nav>
+  {hedef && konular.filter((x) => x.alt.length > 1).map((x) => (
+    <nav class="ks-s ks-alt" data-ust={x.k.id} aria-label={x.ad} hidden>
+      <b>{T('Alt konu', 'Subtopic')}</b>
+      <div>
+        <a href={x.h} data-k={x.k.id} data-ad={x.ad}>{T('Tümü', 'All')} <small>{x.n}</small></a>
+        {x.alt.map((a) => <a href={`${x.h}#${a.id}`} data-k={`${x.k.id}/${a.id}`} data-ad={`${x.kisa} · ${a.ad}`}>{a.ad} <small>{a.n}</small></a>)}
+      </div>
+    </nav>
+  ))}
+  <nav class="ks-s" aria-label={T('Yapı türü', 'Building type')}>
+    <b>{T('Yapı türü', 'Building type')}</b>
+    <div>
+      {hedef && <a href={hepsi} data-y="" aria-current="true">{T('Tümü', 'All')}</a>}
+      {yapilar.map((x) => <a href={x.h} data-y={x.k.id} data-ad={x.ad} aria-current={yapiMi ? cur(x.k.id) : undefined}>{x.kisa} <small>{x.n}</small></a>)}
+    </div>
+  </nav>
+</div>

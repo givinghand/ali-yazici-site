@@ -5,7 +5,6 @@ description: "How we prepared for council inspections on a housing project in Au
 answer: "The day before each council inspection we went through the same checklist with our own team; a single defect found before closing up could stop the work until a new appointment. We matched order quantities to the take-off from the model and kept information requests, inspection records and photos in one system."
 date: 2026-08-21
 updated: 2026-12-26
-category: Kariyer
 tags: [new-zealand, construction-site, cost, career, abroad]
 ---
 

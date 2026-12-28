@@ -5,7 +5,6 @@ description: "Турецкое слово hakediş охватывает 3 ста
 answer: "Нет. Пакет, который подаёт субподрядчик, — это payment application, документ с суммой к оплате после проверки — payment certificate, а деньги на счёте — payment. По-турецки hakediş может значить всё это сразу, поэтому до перевода решите, о какой стадии речь, и берите термин из договора."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kariyer
 tags: [hakediş, английский на стройке, payment application, payment certificate, RFI, письма, глоссарий]
 ---
 

@@ -5,7 +5,6 @@ description: "Finden Sie den Unterschied zwischen 2 Messungen einer Wand: Türö
 answer: "Bevor Sie den Unterschied von 2 Messungen deuten, prüfen Sie, ob beide denselben Planstand und dieselbe Aufmaßregel verwenden. Im Beispiel wird eine Wand mit 16,80 m² und 16,74 m² gemessen; nach Abzug der Tür bleiben netto 14,60 und 14,54 m², ein Unterschied von 0,4 %. Ein verlässliches Aufmaß braucht schriftliche Positionstexte und Regeln, ein nachvollziehbares Blatt und die Kontrolle durch eine zweite Person."
 date: 2026-03-06
 updated: 2026-12-26
-category: Maliyet
 tags: [Aufmaß, technisches Büro, Kostenschätzung, Abschlagsrechnung]
 ---
 

@@ -5,7 +5,6 @@ description: "Trouvez le montant brut du mois à partir des quantités cumulées
 answer: "Une situation de travaux (hakediş en turc) montre la quantité et la valeur du travail fait jusqu’à une date. Elle est cumulée : on retire de la valeur à ce jour le total des périodes précédentes, et le reste est le brut de la période. Retenue de garantie, remboursement d’avance et taxes mènent au net. Le bureau technique la prépare, le maître d’œuvre la vérifie, le client l’approuve."
 date: 2026-01-23
 updated: 2026-12-26
-category: Planlama
 tags: [situation de travaux, bureau technique, quantités, bases, sous-traitant]
 ---
 

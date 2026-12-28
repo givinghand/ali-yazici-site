@@ -5,7 +5,6 @@ description: "Wie Gassenbreite, Feldlänge, Ebenenabstand und Palettentyp die Ka
 answer: "Im Paletten-AS/RS mit Regalbediengerät fährt in jeder Gasse eine Maschine auf einer Schiene und bedient die Regale auf beiden Seiten. Für den Vorentwurf rechnet man mit 1,5–1,8 m Gassenbreite für Europaletten und 1,7–2,0 m für Paletten von 1000 × 1200 mm. Die Kapazität ergibt sich aus Gassen, Regaltiefe, Ebenen und Paletten je Feld."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, Regalbediengerät, Lager, Palettenregal, Regal]
 ---
 

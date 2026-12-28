@@ -5,7 +5,6 @@ description: "Find the gross value of the month from cumulative measurements. Fo
 answer: "A progress payment (hakediş in Turkish) shows the quantity and value of work done up to a given date. It is cumulative: the total of earlier periods is subtracted from the value to date, and the rest is the gross amount of this period. Retention, advance recovery and taxes lead to the net payment. The technical office prepares it, the supervising engineer reviews it and the client approves it."
 date: 2026-01-23
 updated: 2026-12-26
-category: Planlama
 tags: [progress-payment, technical-office, quantities, basics, subcontractor]
 ---
 

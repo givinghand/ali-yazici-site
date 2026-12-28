@@ -5,7 +5,6 @@ description: "Raf taşıyıcılı depoda çatı ve cephe doğrudan rafa oturur. 
 answer: "Raf taşıyıcılı (rack-clad) depoda raf hem paletleri hem binayı taşır: çatı makasları ve cephe kaplaması doğrudan raf dikmelerine bağlanır. Ayrı bina çeliği gerekmez, ama raf artık kar, rüzgâr ve deprem yükünü de karşılar. Bu yüzden çelik tonajı, deprem bağlantıları ve ankraj sayısı bütçenin ana girdileri olur."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, raf-taşıyıcılı, çelik-yapı, deprem, depo]
 ---
 

@@ -5,7 +5,6 @@ description: "Bestimmen Sie den Bruttowert des Monats aus kumulierten Mengen und
 answer: "Eine Abschlagsrechnung (türkisch hakediş) zeigt Menge und Wert der bis zu einem Tag erledigten Arbeit. Sie ist kumuliert: Vom Wert bis heute wird die Summe der früheren Zeiträume abgezogen, der Rest ist der Bruttobetrag dieses Zeitraums. Sicherheitseinbehalt, Verrechnung der Vorauszahlung und Steuern führen zur Nettozahlung. Das technische Büro erstellt sie, die Bauüberwachung prüft sie, der Auftraggeber gibt sie frei."
 date: 2026-01-23
 updated: 2026-12-26
-category: Planlama
 tags: [Abschlagsrechnung, technisches Büro, Mengen, Grundlagen, Nachunternehmer]
 ---
 

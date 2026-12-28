@@ -5,7 +5,6 @@ description: "Tagesarbeit und Dokumente eines Bauleiters; die gesetzlichen Pflic
 answer: "Der Bauleiter ist die technische Führung, die die Arbeit auf der Baustelle nach Zeichnungen, Vertrag und Bauzeitenplan leitet: Er verteilt die Tagesaufgaben, koordiniert Kolonnen, prüft die Arbeit und hält den Fortschritt fest. In der Türkei hat der in der Baugenehmigung genannte Bauleiter zusätzlich gesetzliche Pflichten nach Vorschrift; eine Stellenbezeichnung in der Firma belegt diese Bestellung nicht."
 date: 2026-06-29
 updated: 2026-12-26
-category: Kariyer
 tags: [Bauleitung, Beruf, Nachunternehmer, Terminplanung, Grundlagen]
 ---
 

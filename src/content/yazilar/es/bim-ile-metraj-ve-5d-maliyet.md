@@ -5,7 +5,6 @@ description: "Compare el volumen de hormigón del modelo con el plano y la regla
 answer: "Las cantidades del modelo suelen necesitar un ajuste antes de entrar en una certificación. La regla de medición del modelo puede diferir del contrato; los cruces de viga y losa, el descuento de huecos y las mermas se comprueban aparte. Vincular el programa al modelo da 4D y vincular el coste da 5D. Compare primero modelo y plano en una planta; siga cuando la diferencia tenga explicación."
 date: 2026-09-25
 updated: 2026-12-26
-category: Dijital inşaat
 tags: [BIM, 5D, medición, coste, construcción digital]
 ---
 

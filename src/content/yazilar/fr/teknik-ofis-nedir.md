@@ -5,7 +5,6 @@ description: "Suivez un poste à travers le bureau technique, du plan au métré
 answer: "Le bureau technique tient les relevés de quantités, de prix et de délais d’un projet de construction. Il suit un poste en 4 étapes : relever la quantité sur le plan, la relier au prix de l’offre, vérifier le travail fini avec l’équipe de chantier et le reporter dans le paiement. Planning, contrats et contrôle des sous-traitants, documents, révision de prix et décompte final font aussi partie de ses tâches."
 date: 2026-02-13
 updated: 2026-12-26
-category: Kariyer
 tags: [bureau technique, métier, situation de travaux, quantités, bases]
 ---
 

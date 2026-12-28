@@ -5,7 +5,6 @@ description: "Mesurez un voile selon 2 règles de métré : ouverture et tableau
 answer: "L’écart vient en général de la règle de métré, pas d’une erreur de mesure. Une règle déduit l’ouverture de la porte et ajoute les tableaux ; une autre garde les petites ouvertures et ne paie pas les tableaux à part. Le voile de l’exemple donne 27,22 m² avec la première et 30,00 m² avec la seconde. Les mélanger, garder l’ouverture et ajouter quand même les tableaux, donne un excès : 31,62 m²."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [métré, coffrage, ouvertures, tableaux, règle de métré, situation de travaux]
 ---
 

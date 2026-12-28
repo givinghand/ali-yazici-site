@@ -5,7 +5,6 @@ description: "How do labour and the total unit rate change when daily output fal
 answer: "A unit rate analysis shows the share of materials, labour and plant in the rate on separate lines, then adds overheads and profit. In the tiling example, when daily output falls from 16 m² to 12 m², unit labour rises from TRY 356.25 to TRY 475 and the unit rate from TRY 1,159.92 to TRY 1,312.81."
 date: 2026-03-20
 updated: 2026-12-26
-category: Maliyet
 tags: [unit-rate, analysis, tender, cost, technical-office]
 ---
 

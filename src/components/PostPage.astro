@@ -6,11 +6,12 @@ import Crumbs from './Crumbs.astro';
 import Author from './Author.astro';
 import Listen from './Listen.astro';
 import { render } from 'astro:content';
+import { anaKonu, konuAd, konuYol, metin, yerler } from '../lib/konu';
 import { yaziListe, adi } from '../lib/yazi';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { faqOf } from '../data/faq';
 import { fmtDate, readMins } from '../data/site';
-import { tt, catName, href, locale, type Lang } from '../i18n';
+import { tt, href, locale, type Lang } from '../i18n';
 import { withPostImages, postImageList } from '../data/post-images';
 import { terimBag } from '../lib/terim-bag';
 import { govde } from '../lib/govde';
@@ -24,7 +25,10 @@ const { Content, headings } = await render(post);
 const toc = headings.filter((h: any) => h.depth === 2);
 const liste = await yaziListe(lang);
 const pool = liste.filter((p) => p.id !== post.id);
-const score = (p: any) => p.data.tags.filter((g: string) => post.data.tags.includes(g)).length * 2 + (p.data.category === post.data.category ? 1 : 0);
+const ana = anaKonu(post.id), kat = konuAd(post.id, lang);
+const konuBag = ana && konuYol(ana.konu, lang);
+// Yakınlık: ortak etiket, aynı alt konu, aynı ana konu
+const score = (p: any) => p.data.tags.filter((g: string) => post.data.tags.includes(g)).length * 2 + yerler(p.id).filter((y) => y.includes('/') && yerler(post.id).includes(y)).length * 2 + (ana && anaKonu(p.id)?.konu === ana.konu ? 1 : 0);
 const related = pool.map((p) => [score(p), p] as const).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0] || +b[1].data.date - +a[1].data.date).slice(0, 3).map(([, p]) => p);
 const d = post.data;
 const all = [...liste].reverse();
@@ -39,18 +43,19 @@ const ldImages = [
   ...postImageList(post.id, lang).map((im) => ({ '@type': 'ImageObject', url: PUBLIC_SITE + im.url, contentUrl: PUBLIC_SITE + im.url, width: im.w, height: im.h, caption: im.alt, description: `${im.alt} · ${d.title}`, inLanguage: locale(lang), representativeOfPage: false })),
 ];
 const ld = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'BlogPosting', headline: d.title, description: d.description, ...(d.answer ? { abstract: d.answer } : {}), datePublished: semaTarih(d.date), dateModified: semaTarih(d.updated || d.date), inLanguage: locale(lang), keywords: d.tags.join(', '), author: { '@type': 'Person', '@id': PERSON_ID, name: 'Ali K. Yazıcı', url: PUBLIC_SITE + (href('/hakkimda/', lang)) }, publisher: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, image: ldImages, thumbnailUrl: ldImages[0].url, wordCount: post.body.split(/\s+/).length, articleSection: catName(d.category, lang), mainEntityOfPage: pageUrl },
+  { '@type': 'BlogPosting', headline: d.title, description: d.description, ...(d.answer ? { abstract: d.answer } : {}), datePublished: semaTarih(d.date), dateModified: semaTarih(d.updated || d.date), inLanguage: locale(lang), keywords: d.tags.join(', '), author: { '@type': 'Person', '@id': PERSON_ID, name: 'Ali K. Yazıcı', url: PUBLIC_SITE + (href('/hakkimda/', lang)) }, publisher: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, image: ldImages, thumbnailUrl: ldImages[0].url, wordCount: post.body.split(/\s+/).length, articleSection: ana ? metin(ana.konu, lang).ad : kat, mainEntityOfPage: pageUrl },
   ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
   { '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: T('Ana sayfa', 'Home'), item: PUBLIC_SITE + (href('/', lang)) },
     { '@type': 'ListItem', position: 2, name: T('Yazılar', 'Posts'), item: PUBLIC_SITE + (href('/yazilar/', lang)) },
-    { '@type': 'ListItem', position: 3, name: d.title } ] } ] };
+    ...(ana ? [{ '@type': 'ListItem', position: 3, name: metin(ana.konu, lang).ad, item: PUBLIC_SITE + konuBag + '/' }] : []),
+    { '@type': 'ListItem', position: ana ? 4 : 3, name: d.title } ] } ] };
 ---
 <Base lang={lang} title={d.seo || d.title} description={d.description} type="article" darkTop>
   <div class="prog" aria-hidden="true"></div>
-  <PageStage lang={lang} variant="post" meta={[[T('Pafta', 'Sheet'), `B-${String(101 + (sheetNo < 0 ? 0 : sheetNo)).padStart(3, '0')}`], [T('Kategori', 'Category'), catName(d.category, lang)], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Yazar', 'Author'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
+  <PageStage lang={lang} variant="post" meta={[[T('Pafta', 'Sheet'), `B-${String(101 + (sheetNo < 0 ? 0 : sheetNo)).padStart(3, '0')}`], [T('Kategori', 'Category'), kat], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Yazar', 'Author'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
   <header class="phead wrap ph-art"><div class="article">
-      <Crumbs lang={lang} ld={false} items={[[T('Yazılar', 'Posts'), href('/yazilar', lang)], [catName(d.category, lang)]]} />
+      <Crumbs lang={lang} ld={false} items={[[T('Yazılar', 'Posts'), href('/yazilar', lang)], ana ? [metin(ana.konu, lang).ad, konuBag!] : [kat]]} />
       <h1 style="font-size:clamp(34px,6vw,72px);text-wrap:balance">{hece(d.title, lang)}</h1>
       <p class="lede">{d.description}</p>
       <div class="meta"><span>{fmtDate(d.date, lang)}</span><span>{readMins(post.body)} {T('dk okuma', 'min read')}</span>{d.updated && <span>{T('Güncelleme', 'Updated')}: {fmtDate(d.updated, lang)}</span>}<button type="button" class="ls-go" data-listen-go hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>{T('Sesli dinle', 'Listen')}</button></div>
@@ -79,7 +84,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
       {related.length > 0 && (
         <section class="related">
           <p class="kicker">{T('İlgili yazılar', 'Related posts')}</p>
-          <div class="rel-grid">{related.map((p) => <a class="post" href={url(p.id)}><span class="meta"><b>{catName(p.data.category, lang)}</b><span>{readMins(p.body)} {T('dk', 'min')}</span></span><h3>{p.data.title}</h3></a>)}</div>
+          <div class="rel-grid">{related.map((p) => <a class="post" href={url(p.id)}><span class="meta"><b>{konuAd(p.id, lang)}</b><span>{readMins(p.body)} {T('dk', 'min')}</span></span><h3>{p.data.title}</h3></a>)}</div>
         </section>
       )}
       <div style="display:flex;justify-content:space-between;gap:24px;margin-top:40px;padding-top:24px;border-top:1.5px solid var(--ink);flex-wrap:wrap">

@@ -5,7 +5,6 @@ description: "Trennen Sie im einstündigen Abnahmetest eine RBG-Störung vom War
 answer: "Die Antwort steht in der Vertragsklausel, die die Testgrenze festlegt. Gehört nur das Regalbediengerät dazu, ist das Warten auf Paletten am Einlauf extern und wird von der Messzeit abgezogen; gehört das ganze Lager dazu, zählt dieselbe Wartezeit als Stillstand der Anlage. Einigen Sie sich für jeden Stillstand auf Beginn, Ende, Ursache und Zuständigkeit, bevor jemand einen Prozentsatz ausrechnet."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, Abnahmetest, Verfügbarkeit, automatisches Lager, Regalbediengerät, Protokoll]
 ---
 

@@ -5,7 +5,6 @@ description: "Que deviennent la main-d’œuvre et le prix unitaire quand le ren
 answer: "Une analyse de prix unitaire montre sur des lignes séparées la part des matériaux, de la main-d’œuvre et du matériel, puis ajoute frais généraux et marge. Dans l’exemple du carrelage, quand le rendement passe de 16 m² à 12 m² par jour, la main-d’œuvre passe de 356,25 TL à 475 TL et le prix unitaire de 1 159,92 TL à 1 312,81 TL."
 date: 2026-03-20
 updated: 2026-12-26
-category: Maliyet
 tags: [prix unitaire, analyse, appel d’offres, coût, bureau technique]
 ---
 

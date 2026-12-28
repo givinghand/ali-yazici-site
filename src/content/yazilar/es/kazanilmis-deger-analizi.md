@@ -5,7 +5,6 @@ description: "Mida el rendimiento de coste y plazo con PV, EV y AC. Interprete C
 answer: "La parte gastada del presupuesto no muestra el avance real. El análisis del valor ganado (EVM) compara el valor presupuestado del trabajo hecho (EV) con el coste real (AC) y el valor planificado (PV) en la misma fecha: CPI = EV ÷ AC y SPI = EV ÷ PV. Incluso en una obra con retraso EV y PV coinciden al final, así que revise aparte la fecha de término."
 date: 2026-06-19
 updated: 2026-12-26
-category: Planlama
 tags: [valor ganado, EVM, control de costes, planificación, informes]
 ---
 

@@ -4,7 +4,6 @@ seo: "¿De qué trata este sitio?"
 description: "Por qué comparto los cálculos y archivos de ejemplo que uso en obra, con herramientas y una guía para la primera visita."
 date: 2026-01-09
 updated: 2026-12-26
-category: Duyuru
 tags: [anuncio, próximos pasos]
 ---
 

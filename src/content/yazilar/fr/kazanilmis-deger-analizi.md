@@ -5,7 +5,6 @@ description: "Mesurez la performance des coûts et des délais avec PV, EV et AC
 answer: "La part du budget dépensée ne montre pas l’avancement réel. L’analyse de la valeur acquise (EVM) compare la valeur budgétée du travail fait (EV) au coût réel (AC) et à la valeur prévue (PV) à la même date : CPI = EV ÷ AC et SPI = EV ÷ PV. Même sur un chantier en retard, EV et PV se rejoignent à la fin ; vérifiez donc la date de fin à part."
 date: 2026-06-19
 updated: 2026-12-26
-category: Planlama
 tags: [valeur acquise, EVM, contrôle des coûts, planification, reporting]
 ---
 

@@ -5,7 +5,6 @@ description: "Séparez une panne du transstockeur d’une attente de palettes da
 answer: "La réponse se trouve dans la clause du contrat qui définit la limite de l’essai. Si la limite est le transstockeur seul, l’attente de palettes à l’entrée est externe et sort du temps mesuré ; si c’est tout l’entrepôt, la même attente compte comme arrêt du système. Convenez du début, de la fin, de la cause et du responsable de chaque arrêt avant de calculer un pourcentage."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, essai de réception, disponibilité, entrepôt automatisé, transstockeur, relevés]
 ---
 

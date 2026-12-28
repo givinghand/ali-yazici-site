@@ -5,7 +5,6 @@ description: "8 contrôles sur les unités, le périmètre, l’évolution des p
 answer: "Vérifiez 8 clauses avant de signer : périmètre et limites, bordereau de prix, règle de métré, retenues et retenue de garantie, conditions de paiement, évolution des prix, planning et délais de notification, qualité. Quand le périmètre, l’unité et la pièce de chaque poste sont écrits côte à côte, les écarts litigieux apparaissent avant la signature."
 date: 2026-07-31
 updated: 2026-12-26
-category: Planlama
 tags: [sous-traitant, contrat, bureau technique, situation de travaux, achats]
 ---
 

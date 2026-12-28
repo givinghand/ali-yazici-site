@@ -1,0 +1,6 @@
+---
+import KonuPage from '../../../components/KonuPage.astro';
+import { HEPSI } from '../../../lib/konu';
+export const getStaticPaths = () => HEPSI.map((k) => ({ params: { konu: k.yol } }));
+---
+<KonuPage lang="tr" yol={Astro.params.konu!} />

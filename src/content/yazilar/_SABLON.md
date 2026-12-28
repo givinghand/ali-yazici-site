@@ -4,8 +4,7 @@
 title: "Yazının başlığı"
 description: "Listede ve Google'da görünecek 1–2 cümlelik özet."
 date: 2027-01-15
-category: Maliyet   # Saha notları | Maliyet | Planlama | Kalite | İSG | Dijital inşaat | Kariyer | Duyuru
-tags: [hakediş, maliyet]
+tags: [hakediş, maliyet]   # kategori ayrıca src/data/kategoriler.ts → YERLER içine yazılır
 draft: true         # yayınlamak için false yapın veya silin
 ---
 

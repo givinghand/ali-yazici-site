@@ -5,7 +5,6 @@ description: "Vérifiez coffrage, ferraillage, réservations et livraison du bé
 answer: "Avant de couler, vérifiez les dimensions, niveaux et stabilité du coffrage ; diamètres, nombre, espacement et recouvrements des barres ; enrobage ; réseaux et ancrages noyés ; propreté ; classe, quantité et livraison du béton ; pompe, vibreurs et équipe ; météo et cure. Notez pour chaque contrôle la zone, le plan en vigueur et la façon dont le défaut a été levé. La personne habilitée au projet décide du départ ; la case d’état de la fiche n’est pas un accord."
 date: 2026-03-31
 updated: 2026-12-26
-category: Kalite
 tags: [qualité, béton, béton armé, liste de contrôle, conduite de travaux]
 ---
 

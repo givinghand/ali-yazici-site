@@ -5,7 +5,6 @@ description: "Cómo preparábamos las inspecciones municipales en un proyecto de
 answer: "El día antes de cada inspección municipal repasábamos la misma lista con nuestro equipo; un solo defecto antes de cerrar podía parar el trabajo hasta la cita siguiente. Cotejábamos los pedidos con la medición del modelo y guardábamos consultas, actas de inspección y fotos en un solo sistema."
 date: 2026-08-21
 updated: 2026-12-26
-category: Kariyer
 tags: [Nueva Zelanda, obra, costes, profesión, extranjero]
 ---
 

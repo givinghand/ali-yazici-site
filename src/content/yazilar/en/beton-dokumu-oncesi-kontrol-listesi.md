@@ -5,7 +5,6 @@ description: "Check formwork, reinforcement, service penetrations and concrete d
 answer: "Before a pour, check the formwork's dimensions, levels and stability; bar sizes, numbers, spacing and laps; cover; cast-in services and anchors; cleanliness; concrete grade, quantity and delivery; pump, vibrators and crew; weather and curing. Record each check with the area, the current drawing and how any defect was closed. The person authorised in the project decides to start the pour; the status cell on the form is not an approval."
 date: 2026-03-31
 updated: 2026-12-26
-category: Kalite
 tags: [quality, concrete, reinforced-concrete, checklist, site-management]
 ---
 

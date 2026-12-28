@@ -5,7 +5,6 @@ description: "Bei der Silobauweise ruhen Dach und Fassade auf dem Regal. Erdbebe
 answer: "Bei der Silobauweise (rack-clad) trägt das Regal sowohl die Paletten als auch das Gebäude: Dachbinder und Fassade sind direkt an den Regalstützen befestigt. Ein eigenes Hallentragwerk entfällt, dafür nimmt das Regal auch Schnee, Wind und Erdbeben auf. Stahltonnage, Erdbebenverbindungen und Anker werden damit zu den wichtigsten Eingaben des Budgets."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, Silobauweise, Stahlbau, Erdbeben, Lager]
 ---
 

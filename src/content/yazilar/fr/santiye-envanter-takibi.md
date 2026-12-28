@@ -5,7 +5,6 @@ description: "Suivre dans une seule liste de codes la quantité à faire, reçue
 answer: "Pour chaque code produit, on suit 3 quantités : le total à faire, la quantité reçue sur le chantier et celle remise à l’équipe de montage acier. Les écarts montrent si le matériel est à l’usine, au magasin ou chez le sous-traitant. Le responsable de stock du sous-traitant rend compte chaque jour à l’entreprise générale, et un comptage commun vérifie le relevé chaque semaine. La prochaine livraison se calcule d’après le nombre de jours que tiendra le matériel sur place."
 date: 2026-12-24
 updated: 2026-12-26
-category: Saha notları
 tags: [stock, suivi des matériaux, livraisons, sous-traitant, montage acier, entrepôt automatisé]
 ---
 

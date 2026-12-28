@@ -5,7 +5,6 @@ description: "Le mot turc hakediş couvre 3 étapes que l’anglais sépare : pa
 answer: "Non. Le dossier que le sous-traitant dépose est une payment application, le document qui fixe le montant à payer après vérification est un payment certificate, et l’argent qui arrive sur le compte est le payment. En turc, hakediş peut désigner les 3 ; décidez donc de quelle étape vous parlez avant de traduire, et employez le terme défini dans le contrat."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kariyer
 tags: [hakediş, anglais de chantier, payment application, payment certificate, RFI, e-mail, glossaire]
 ---
 

@@ -5,7 +5,6 @@ description: "In a shuttle AS/RS a vehicle works on every level and pallets stan
 answer: "A pallet shuttle AS/RS has no stacker crane. A rail vehicle on each level takes the pallet to the mouth of the lane, a small shuttle carries it into the lane and a lift links the levels. Because pallets stand one behind the other, fewer aisles are needed and density rises; in return, not every pallet can be reached directly."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, shuttle, shuttle-racking, warehouse, racking]
 ---
 

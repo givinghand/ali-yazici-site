@@ -5,7 +5,6 @@ description: "Mida un muro con 2 reglas de medición: hueco y jambas sin contar 
 answer: "La diferencia suele venir de la regla de medición, no de un error al medir. Una regla descuenta el hueco de la puerta y suma las jambas; otra deja los huecos pequeños y no paga las jambas aparte. El muro del ejemplo da 27,22 m² con la primera y 30,00 m² con la segunda. Mezclarlas, dejar el hueco y sumar además las jambas, mide de más: 31,62 m²."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [medición, encofrado, huecos, jambas, regla de medición, certificación de obra]
 ---
 

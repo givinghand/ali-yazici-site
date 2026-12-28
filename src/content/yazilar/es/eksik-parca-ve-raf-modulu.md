@@ -5,7 +5,6 @@ description: "Compare la lista de entrega con el recuento en obra y el código d
 answer: "El total de piezas que faltan no lo dice; hay que asignar las piezas a los códigos de módulo. En cada módulo, reste las piezas utilizables de la cantidad necesaria. En el ejemplo, 8 piezas pendientes se reparten en 3 módulos: 3 en M-08, 2 en M-09 y 3 en M-10. M-07 está completo, así que allí el montaje sigue."
 date: 2026-12-22
 updated: 2026-12-26
-category: Saha notları
 tags: [montaje de estanterías, entrega, piezas faltantes, almacén automático, orden de montaje, registros de obra]
 ---
 

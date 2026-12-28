@@ -5,7 +5,6 @@ description: "How much does the cash gap grow when receipts arrive a month later
 answer: "In the example the largest cumulative cash gap, at the end of month 6, is TRY 1,915,000; if receipts come a month later it rises to TRY 3,265,000. A cash flow table lists spending and receipts separately for each month, and the month with the largest cumulative gap shows the working capital needed. The cumulative spending chart is called the S-curve."
 date: 2026-06-05
 updated: 2026-12-26
-category: Planlama
 tags: [cash-flow, S-curve, financing, work-programme, progress-payment]
 ---
 

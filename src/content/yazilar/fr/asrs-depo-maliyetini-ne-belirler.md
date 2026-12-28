@@ -5,7 +5,6 @@ description: "Comment le passage de 6 à 8 allées change-t-il le budget d’un 
 answer: "Avec un objectif de 55 000 palettes et une emprise d’environ 7 425 m² inchangés, passer de 6 à 8 allées augmente le budget de l’exemple de 1 503 248 € (8,9 %) ; environ 64 % de l’écart vient des transstockeurs, des rails et des convoyeurs. Le budget total dépend de la capacité et de la géométrie, de l’acier, des machines, du logiciel, des travaux, des indices, des taux de change et du périmètre."
 date: 2026-11-27
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, entrepôt, coût, rayonnage, appel d’offres]
 ---
 

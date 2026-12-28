@@ -5,7 +5,6 @@ description: "When the order is open, the conveyor empty and the crane ready, fo
 answer: "Pick one pallet number and follow its records in order: order (WMS), transport task (WCS), crane command and sensor signal (PLC), handover confirmation and stock update. The first missing record tells you where to look. In the example the crane has put the pallet down, but the sensor at the conveyor entry never reported the handover."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, WMS, WCS, PLC, SRM, automated-warehouse, commissioning, stacker-crane]
 ---
 

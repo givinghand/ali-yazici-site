@@ -5,7 +5,6 @@ description: "Separe horas de grúa, horas de trabajo y efecto en el programa en
 answer: "La espera de la grúa, la de la cuadrilla y el retraso del proyecto son 3 cifras distintas. En el ejemplo la grúa estuvo parada 2 horas; 3 de los 8 trabajadores pasaron a otra tarea a la media hora, así que la cuadrilla esperó 11,5 horas de trabajo y no 16. Si el proyecto va con retraso depende de la holgura del trabajo sin terminar y solo se sabe al final del turno."
 date: 2026-12-22
 updated: 2026-12-26
-category: Planlama
 tags: [tiempo de espera, horas de trabajo, parte diario, camino crítico, grúa, montaje, ampliación de plazo]
 ---
 

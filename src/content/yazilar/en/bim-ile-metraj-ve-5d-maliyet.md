@@ -5,7 +5,6 @@ description: "Compare the concrete volume from the model with the drawing and th
 answer: "Model quantities usually need adjusting before they go into a payment. The measurement rule defined in the model may differ from the contract; beam–slab intersections, opening deductions and waste are checked separately. Linking the programme to the model gives 4D, linking cost gives 5D. Compare model and drawing quantities on one floor first; move on once the difference is explained."
 date: 2026-09-25
 updated: 2026-12-26
-category: Dijital inşaat
 tags: [BIM, 5D, quantity-takeoff, cost, digital-construction]
 ---
 

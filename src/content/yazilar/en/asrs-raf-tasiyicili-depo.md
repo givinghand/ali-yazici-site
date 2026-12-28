@@ -5,7 +5,6 @@ description: "In a rack-supported warehouse the roof and façade rest on the rac
 answer: "In a rack-supported (rack-clad) warehouse the racking carries both the pallets and the building: roof trusses and cladding are fixed directly to the uprights. No separate building frame is needed, but the racking now also takes snow, wind and earthquake loads. Steel tonnage, seismic connections and anchors therefore become the main budget inputs."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, rack-supported, steel-structure, earthquake, warehouse]
 ---
 

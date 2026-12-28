@@ -6,7 +6,8 @@ Astro ile üretilen, Türkçe ve İngilizce birebir eş içerikli statik site: t
 
 | Ne yapmak istiyorsunuz | Nereye dokunursunuz |
 |---|---|
-| Blog yazısı eklemek | `src/content/yazilar/_SABLON.md` dosyasını kopyalayın, adını değiştirin, `draft: false` yapın. İngilizcesi aynı dosya adıyla `src/content/yazilar/en/` içine |
+| Blog yazısı eklemek | `src/content/yazilar/_SABLON.md` dosyasını kopyalayın, adını değiştirin, `draft: false` yapın. öbür dillerdekiler aynı dosya adıyla `src/content/yazilar/<dil>/` içine. Kategorisi `src/data/kategoriler.ts` → `YERLER` listesine yazılır |
+| Yazı kategorisi ya da alt konu eklemek | `src/data/kategoriler.ts`; yeni ana konunun İngilizce adresi `src/data/adresler.ts` → `KONU_EN`, öbür dillerdeki adı `src/data/i18n/<dil>.json` |
 | Sayfa çevirisi / dil eşleşmesi | `src/i18n.ts` (TR ↔ EN adres eşlemesi); bileşenlerde metinler `T('Türkçe', 'English')` biçiminde yan yanadır |
 | Makale / dergi yayını eklemek | `src/content/yayinlar/_SABLON.md` ile aynı şekilde; PDF'i `public/yayinlar/` içine koyun |
 | CV bilgisini güncellemek | `src/data/cv.json` (TR ve EN). Hakkımda sayfası, proje dosyaları ve 7 dildeki CV PDF'i aynı dosyadan beslenir; PDF'ler her yayında kendiliğinden yeniden üretilir, ayrıca bir şey yapmak gerekmez |

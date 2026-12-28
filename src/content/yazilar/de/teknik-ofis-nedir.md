@@ -5,7 +5,6 @@ description: "Folgen Sie einer Position durch das technische Büro: von der Zeic
 answer: "Das technische Büro führt die Aufzeichnungen eines Bauprojekts zu Menge, Preis und Termin. Eine Position begleitet es in 4 Schritten: Menge aus der Zeichnung ermitteln, mit dem Angebotspreis verknüpfen, die fertige Arbeit mit der Bauleitung prüfen und in die Abrechnung übernehmen. Zu seinen Aufgaben gehören auch Bauzeitenplan, Verträge und Prüfung der Nachunternehmer, Dokumentenlenkung, Preisgleitung und Schlussrechnung."
 date: 2026-02-13
 updated: 2026-12-26
-category: Kariyer
 tags: [technisches Büro, Beruf, Abschlagsrechnung, Mengen, Grundlagen]
 ---
 

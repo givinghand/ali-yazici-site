@@ -5,7 +5,6 @@ description: "Anote alcance, cantidad y efecto en el plazo de un trabajo adicion
 answer: "Compruebe primero si la petición entra en una partida del contrato. Si no, guarde la orden escrita, las mediciones, las fotos y los planos afectados y proponga un precio unitario nuevo con el método del contrato o de la normativa aplicable. Siga por separado el coste y el efecto en el plazo; el importe entra en una certificación después de aprobarse el precio."
 date: 2026-07-10
 updated: 2026-12-26
-category: Maliyet
 tags: [trabajos adicionales, precio unitario nuevo, contrato, certificación de obra, oficina técnica]
 ---
 

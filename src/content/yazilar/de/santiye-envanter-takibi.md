@@ -5,7 +5,6 @@ description: "Gesamtmenge, gelieferte und an den Nachunternehmer ausgegebene Men
 answer: "Zu jedem Produktcode werden 3 Mengen verfolgt: die Gesamtmenge, die auf der Baustelle angekommene und die an die Stahlmontage ausgegebene. Die Differenzen zeigen, ob das Material im Werk, im Lager oder beim Nachunternehmer ist. Der Bestandsverantwortliche des Nachunternehmers berichtet dem Hauptunternehmer täglich, eine gemeinsame Zählung prüft die Aufzeichnung wöchentlich. Der nächste Liefertermin ergibt sich daraus, wie viele Tage das Material vor Ort reicht."
 date: 2026-12-24
 updated: 2026-12-26
-category: Saha notları
 tags: [Bestand, Materialverfolgung, Lieferungen, Nachunternehmer, Stahlmontage, Automatiklager]
 ---
 

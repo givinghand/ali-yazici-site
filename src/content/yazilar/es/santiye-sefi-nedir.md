@@ -5,7 +5,6 @@ description: "El trabajo diario y los documentos de un jefe de obra; las obligac
 answer: "El jefe de obra es el responsable técnico que lleva el trabajo en obra según planos, contrato y programa: reparte las tareas del día, coordina cuadrillas, comprueba el trabajo y anota el avance. En Turquía, el que figura en la licencia de obra tiene además obligaciones legales fijadas por la normativa; un cargo en la empresa no prueba ese nombramiento."
 date: 2026-06-29
 updated: 2026-12-26
-category: Kariyer
 tags: [dirección de obra, profesión, subcontratistas, planificación, conceptos básicos]
 ---
 

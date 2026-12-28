@@ -5,7 +5,6 @@ description: "7 erreurs, des quantités à la saisie dans l’ERP. Vérifiez att
 answer: "Vérifiez 7 points avant d’envoyer le dossier : les quantités face aux mesures du chantier, les attachements signés, le calcul cumulé, les retenues propres au contrat, l’accord écrit sur les travaux supplémentaires, le mois de la révision de prix et la saisie des coûts. Pour chaque poste, regardez d’abord la mesure, puis la feuille signée et la ligne du contrat."
 date: 2026-04-10
 updated: 2026-12-26
-category: Planlama
 tags: [situation de travaux, bureau technique, sous-traitant, métré]
 ---
 

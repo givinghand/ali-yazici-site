@@ -5,7 +5,6 @@ description: "Legen Sie den Umfang des Nachunternehmers fest und führen Sie For
 answer: "Nachunternehmermanagement beginnt damit, dass beide Seiten vor Arbeitsbeginn Verantwortung und Aufzeichnung vereinbaren: wer was baut, wie gemessen wird und welche Unterlagen übergeben werden. Fortschrittsprobleme, kaufmännische Streitpunkte und Löhne werden getrennt verfolgt. Zum Abschluss werden Schlussrechnung, Entlastungsnachweise und Freigabe der Sicherheit zusammen geprüft."
 date: 2026-12-19
 updated: 2026-12-26
-category: Saha notları
 tags: [Nachunternehmer, Vertrag, Abschlagsrechnung, Einbehalt, Bauleitung]
 ---
 

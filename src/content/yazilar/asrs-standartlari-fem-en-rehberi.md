@@ -5,7 +5,6 @@ description: "AS/RS şartnamesinde raf toleransları, makine güvenliği ve çev
 answer: "AS/RS projelerinde raf hesabı için EN 15512, raf toleransları için EN 15620, deprem tasarımı için EN 16681, istif makinesinin güvenliği için EN 528, çevrim süresi için FEM 9.851, kabul testi ve sistem kullanılabilirliğinin değerlendirilmesi için FEM 9.222 kullanılır. EN Avrupa normu, FEM sektör kılavuzu, VDI ise Alman mühendisler birliğinin yönergesidir; bağlayıcılığı sözleşmedeki atıf belirler."
 date: 2026-12-11
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, FEM, EN 15512, EN 528, standartlar, raf-sistemleri, stacker-crane, otomatik-depo]
 ---
 

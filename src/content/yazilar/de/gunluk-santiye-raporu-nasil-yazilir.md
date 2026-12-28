@@ -5,7 +5,6 @@ description: "Zählen Sie Personen, die in beiden Schichten arbeiten, nur einmal
 answer: "Ziehen Sie Personen, die in beiden Schichten arbeiten, einmal von der Summe der Schichten ab: Bei 18 am Tag, 10 am Abend und 4 in beiden sind 24 verschiedene Schaler auf der Baustelle. Ein Bautagesbericht hält Wetter, Kolonnen und Geräte, Arbeit je Bereich, Lieferungen, Anweisungen, Prüfungen, Verzug und Fotos am selben Tag fest. Fertige und abgenommene Arbeit stehen getrennt."
 date: 2026-08-10
 updated: 2026-12-26
-category: Saha notları
 tags: [Bauleitung, Berichte, Dokumente, Zahlungen, Grundlagen]
 ---
 

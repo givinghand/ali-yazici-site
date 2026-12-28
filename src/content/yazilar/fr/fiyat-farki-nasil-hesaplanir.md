@@ -5,7 +5,6 @@ description: "Pourquoi l’indice général et l’indice pondéré diffèrent-i
 answer: "Dans les travaux publics turcs, la révision de prix est F = An × B × (Pn − 1). An est le montant révisable, B un coefficient fixe (0,90) et Pn le rapport d’indices. Dans la méthode générale, Pn vient d’un seul indice ; dans la méthode pondérée, de 8 termes avec les poids du dossier d’appel d’offres. Dans l’exemple de 10 millions de TL, l’écart est de 582 976,35 TL. Le contrat et le dossier disent quelle méthode s’applique."
 date: 2026-04-24
 updated: 2026-12-26
-category: Maliyet
 tags: [révision de prix, situation de travaux, Yİ-ÜFE, TÜFE, marché public]
 ---
 

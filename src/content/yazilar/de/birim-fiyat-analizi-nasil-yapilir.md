@@ -5,7 +5,6 @@ description: "Wie ändern sich Lohn und Einheitspreis, wenn die Tagesleistung vo
 answer: "Eine Einheitspreisanalyse zeigt die Anteile von Material, Lohn und Gerät in eigenen Zeilen und schlägt dann Gemeinkosten und Gewinn auf. Im Fliesenbeispiel steigt der Lohn je Einheit von 356,25 TL auf 475 TL, wenn die Tagesleistung von 16 m² auf 12 m² fällt, und der Einheitspreis von 1.159,92 TL auf 1.312,81 TL."
 date: 2026-03-20
 updated: 2026-12-26
-category: Maliyet
 tags: [Einheitspreis, Analyse, Angebot, Kosten, technisches Büro]
 ---
 

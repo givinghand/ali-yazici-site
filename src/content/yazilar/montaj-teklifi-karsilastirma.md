@@ -5,7 +5,6 @@ description: "Aynı 1.000 ton için gelen 2 montaj teklifini vinç, operatör, b
 answer: "Ton fiyatı ancak kapsam aynıysa karşılaştırılır. Vinç, operatör, boşaltma, vardiya eki, mobilizasyon, bekleme ve tonun nasıl ölçüldüğü tekliften teklife değişir. Örnekte %12 pahalı görünen teklif, eksik kalemler eklenince 2.000 € daha ucuz çıkar; ton kantarda ölçülürse sıralama yeniden değişir."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [teklif, montaj, taşeron, çelik, teklif-karşılaştırma, birim-fiyat, sözleşme]
 ---
 

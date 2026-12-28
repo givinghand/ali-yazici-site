@@ -5,7 +5,6 @@ description: "Track RFI replies, revisions and the distribution list through an 
 answer: "When a new revision is issued, 2 things happen together: the new drawing goes to everyone on the distribution list, and each old copy is collected and marked superseded. The register tracks the reply date, distribution and withdrawal in separate columns. The numbering system and the revision and status codes are written at the start of the project."
 date: 2026-09-04
 updated: 2026-12-26
-category: Dijital inşaat
 tags: [document-control, revision, RFI, technical-office, quality]
 ---
 

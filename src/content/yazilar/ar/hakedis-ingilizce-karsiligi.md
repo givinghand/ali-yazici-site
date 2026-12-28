@@ -5,7 +5,6 @@ description: "تغطي الكلمة التركية hakediş 3 مراحل تفص�
 answer: "لا. الملف الذي يقدمه مقاول الباطن هو payment application، والوثيقة التي تبيّن المبلغ المستحق بعد المراجعة هي payment certificate، والمال الذي يصل إلى الحساب هو payment. تستخدم التركية hakediş للمراحل الـ3، فحدد أي مرحلة تقصد قبل الترجمة واستخدم المصطلح المعرّف في العقد."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kariyer
 tags: [hakediş, إنجليزية الموقع, payment application, payment certificate, RFI, البريد الإلكتروني, مسرد]
 ---
 

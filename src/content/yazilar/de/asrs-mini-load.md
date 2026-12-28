@@ -5,7 +5,6 @@ description: "Ein Mini-Load ist ein automatisches Lager für Kartons und Behält
 answer: "Ein Mini-Load ist ein kleines AS/RS für Kunststoffbehälter und Kartons. Ein leichtes Regalbediengerät holt den Behälter aus dem Regal und bringt ihn zum Kommissionierplatz. Weil die Ladung klein ist, sinkt der Ebenenabstand bis auf 30 cm, die Gasse wird etwa 1 m schmal, und das Gebäude fasst sehr viele kleine Stellplätze."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, Mini-Load, Lager, Kommissionierung, Regal]
 ---
 

@@ -5,7 +5,6 @@ description: "Qué documentos revisar para tolerancias de estantería, seguridad
 answer: "En proyectos AS/RS se usa EN 15512 para el cálculo de la estantería, EN 15620 para sus tolerancias, EN 16681 para el sismo, EN 528 para la seguridad del transelevador, FEM 9.851 para el tiempo de ciclo y FEM 9.222 para la recepción y la disponibilidad. Las EN son normas europeas, los documentos FEM guías del sector y las VDI directrices de la asociación alemana de ingenieros; si obligan a las partes lo decide la referencia del contrato."
 date: 2026-12-11
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, FEM, EN 15512, EN 528, normas, estanterías, transelevador, almacén automático]
 ---
 

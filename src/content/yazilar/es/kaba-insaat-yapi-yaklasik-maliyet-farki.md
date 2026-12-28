@@ -5,7 +5,6 @@ description: "Por qué la estimación de la estructura de hormigón y el coste o
 answer: "Para un edificio de viviendas de 5 plantas y 1.500 m², la estimación de la estructura es de 9.964.411 TL sin IVA y el coste oficial con el módulo 2026 del grupo III.B es de 31.575.000 TL. Parten de alcances y supuestos distintos: la primera cubre hormigón, armadura y encofrado; el segundo es la base de honorarios de un edificio terminado. La diferencia no es un presupuesto de acabados."
 date: 2026-12-21
 updated: 2026-12-26
-category: Maliyet
 tags: [estructura, coste por m², coste, coste unitario, licitación]
 ---
 

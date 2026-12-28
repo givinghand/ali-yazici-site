@@ -5,7 +5,6 @@ description: "De combien grandit le trou de trésorerie si l’argent arrive un 
 answer: "Dans l’exemple, le plus grand découvert cumulé, à la fin du mois 6, est de 1 915 000 TL ; si l’argent arrive un mois plus tard, il monte à 3 265 000 TL. Un tableau de trésorerie sépare dépenses et encaissements pour chaque mois, et le mois au plus grand découvert cumulé montre le fonds de roulement nécessaire. La courbe des dépenses cumulées s’appelle la courbe en S."
 date: 2026-06-05
 updated: 2026-12-26
-category: Planlama
 tags: [trésorerie, courbe en S, financement, planning de chantier, situation de travaux]
 ---
 

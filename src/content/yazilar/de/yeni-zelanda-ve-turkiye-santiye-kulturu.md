@@ -5,7 +5,6 @@ description: "Wie wir uns bei einem Wohnbauprojekt in Auckland auf die städtisc
 answer: "Am Tag vor jeder städtischen Kontrolle gingen wir mit dem eigenen Team dieselbe Prüfliste durch; ein einziger Mangel vor dem Schließen der Wand konnte die Arbeit bis zum neuen Termin stoppen. Wir glichen Bestellmengen mit dem Aufmaß aus dem Modell ab und führten Rückfragen, Prüfprotokolle und Fotos in einem System."
 date: 2026-08-21
 updated: 2026-12-26
-category: Kariyer
 tags: [Neuseeland, Baustelle, Kosten, Beruf, Ausland]
 ---
 

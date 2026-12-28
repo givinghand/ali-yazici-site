@@ -5,7 +5,6 @@ description: "Match the delivery list to the site count and module code. Find wh
 answer: "The total shortage does not tell you; the parts have to be matched to module codes. For each module, deduct usable parts from the quantity needed. In the example 8 open parts are spread over 3 modules: 3 in M-08, 2 in M-09 and 3 in M-10. M-07 is complete, so erection continues there."
 date: 2026-12-22
 updated: 2026-12-26
-category: Saha notları
 tags: [rack-installation, delivery, missing-parts, automated-warehouse, erection-sequence, site-records]
 ---
 

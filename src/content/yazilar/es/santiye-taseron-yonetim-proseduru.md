@@ -5,7 +5,6 @@ description: "Fije el alcance del subcontratista y lleve por separado el avance,
 answer: "La gestión de subcontratistas empieza cuando ambas partes acuerdan antes de empezar responsabilidades y registros: quién construye qué, cómo se mide y qué documentos se entregan. Los problemas de avance, las disputas comerciales y los salarios se siguen por separado. Al cerrar se revisan juntos la liquidación final, los finiquitos y la devolución de la garantía."
 date: 2026-12-19
 updated: 2026-12-26
-category: Saha notları
 tags: [subcontratista, contrato, certificación de obra, retención, dirección de obra]
 ---
 

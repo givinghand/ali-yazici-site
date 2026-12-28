@@ -5,7 +5,6 @@ description: "Das türkische Wort hakediş umfasst 3 Stufen, die das Englische t
 answer: "Nein. Die Akte, die der Nachunternehmer einreicht, ist eine payment application, das Dokument mit dem nach Prüfung zahlbaren Betrag ein payment certificate, und das Geld auf dem Konto ist das payment. Im Türkischen kann hakediş alle 3 bedeuten. Klären Sie also vor dem Übersetzen, welche Stufe gemeint ist, und nutzen Sie den im Vertrag definierten Begriff."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kariyer
 tags: [hakediş, Baustellenenglisch, payment application, payment certificate, RFI, E-Mail, Glossar]
 ---
 

@@ -5,7 +5,6 @@ description: "Mekikli AS/RS'de her katta bir araç çalışır, paletler kanalda
 answer: "Mekikli palet AS/RS'de istif makinesi yoktur. Her katta raylı bir araç paleti kanalın ağzına götürür, küçük mekik paleti kanalın içine taşır, katlar arasını asansör bağlar. Paletler arka arkaya durduğu için koridor sayısı azalır ve yoğunluk artar; karşılığında kanaldaki her palete doğrudan ulaşılamaz."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, shuttle, mekikli-raf, depo, raf-sistemleri]
 ---
 

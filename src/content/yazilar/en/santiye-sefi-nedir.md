@@ -5,7 +5,6 @@ description: "A site manager's daily work and documents, with the statutory duti
 answer: "The site manager is the technical lead who runs the work on site in line with the drawings, contract and programme: they assign daily tasks, coordinate crews, check the work and record progress. In Türkiye, the site manager named on the building permit also has statutory duties set by regulation; a job title in the company is not proof of that appointment."
 date: 2026-06-29
 updated: 2026-12-26
-category: Kariyer
 tags: [site-management, career, subcontractors, planning, basics]
 ---
 

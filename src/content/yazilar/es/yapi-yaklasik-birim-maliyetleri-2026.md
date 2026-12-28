@@ -5,7 +5,6 @@ description: "Encuentre el grupo del edificio en la tabla turca de costes aproxi
 answer: "Busque en el comunicado del Boletín Oficial turco n.º 33157, del 3 de febrero de 2026, la línea que describe su edificio y multiplique su valor en TL/m² sin IVA por la superficie construida total. Ejemplo: vivienda de más de 3 plantas y hasta 21,50 m es grupo III.B; 1.500 × 21.050 = 31.575.000 TL. El importe se usa para honorarios de arquitectura e ingeniería y no es un presupuesto de obra."
 date: 2026-02-27
 updated: 2026-12-26
-category: Maliyet
 tags: [coste de edificación, coste por m², coste, licencia, conceptos básicos]
 ---
 

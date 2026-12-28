@@ -5,7 +5,6 @@ description: "Le mini-load est un stockage automatique de cartons et de bacs, pa
 answer: "Le mini-load est un petit AS/RS pour bacs en plastique et cartons. Un transstockeur léger prend le bac dans le rayonnage et l’amène au poste de préparation. Comme la charge est petite, le pas vertical descend à 30 cm, l’allée se réduit à environ 1 m et le bâtiment offre un très grand nombre de petits emplacements."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, mini-load, entrepôt, préparation de commandes, rayonnage]
 ---
 

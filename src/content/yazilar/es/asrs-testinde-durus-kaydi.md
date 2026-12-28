@@ -5,7 +5,6 @@ description: "Separe una avería del transelevador de la espera de palés en una
 answer: "La respuesta está en la cláusula del contrato que define el límite de la prueba. Si el límite es solo el transelevador, la espera de palés en la entrada es externa y se resta del tiempo medido; si es todo el almacén, la misma espera cuenta como parada del sistema. Acuerde el inicio, el fin, la causa y el responsable de cada parada antes de que nadie calcule un porcentaje."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, prueba de recepción, disponibilidad, almacén automático, transelevador, registros]
 ---
 

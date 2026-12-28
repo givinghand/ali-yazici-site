@@ -5,7 +5,6 @@ description: "Cuente una sola vez a quien trabaja en los 2 turnos. Esperas, prod
 answer: "Reste una vez del total de los turnos a quien trabaja en los dos: con 18 de día, 10 de tarde y 4 en ambos hay 24 encofradores distintos en obra. El parte diario anota el mismo día clima, cuadrillas y máquinas, trabajo por zona, entregas, órdenes, inspecciones, retrasos y fotos. Lo terminado y lo aceptado se escriben aparte."
 date: 2026-08-10
 updated: 2026-12-26
-category: Saha notları
 tags: [dirección de obra, informes, documentos, pagos, conceptos básicos]
 ---
 

@@ -5,7 +5,6 @@ description: "Compare selective, double-deep and shuttle racking by pallet acces
 answer: "The main pallet racking systems are selective, double-deep, drive-in, push-back, pallet flow, mobile, shuttle, cantilever and automated (AS/RS). Selective racking suits direct access to every pallet; drive-in and shuttle racking suit many pallets of the same product. In an AS/RS, access depends on the layout and storage depth."
 date: 2026-10-30
 updated: 2026-12-26
-category: Maliyet
 tags: [racking, warehouse, pallet-racking, AS/RS, basics]
 ---
 

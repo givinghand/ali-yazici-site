@@ -5,7 +5,6 @@ description: "Medición, solicitud, aprobación, factura, vencimiento y cobro en
 answer: "La aprobación muestra que el cliente acepta el importe, no que el dinero haya llegado. Si el trabajo de mayo se aprueba en junio y se paga en julio, figura en mayo en el informe de producción, en junio en la lista de cobros pendientes y en julio en la tabla de tesorería. Con el descuento del anticipo y la retención, el importe a pagar es además menor que el valor aprobado."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [certificación de obra, cobros, flujo de caja, anticipo, retención, cuentas por cobrar, oficina técnica]
 ---
 

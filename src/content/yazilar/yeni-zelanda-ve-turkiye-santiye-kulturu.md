@@ -5,7 +5,6 @@ description: "Auckland’daki bir konut projesinde belediye denetimine nasıl ha
 answer: "Belediyenin aşama denetiminden bir gün önce aynı kontrol listesini kendi ekibimizle gözden geçiriyorduk; kapatma öncesinde bulunan tek bir eksik, yeni randevuya kadar işi durdurabiliyordu. Sipariş miktarlarını modelden aldığımız metrajla eşleştiriyor, bilgi taleplerini, denetim kayıtlarını ve fotoğrafları aynı sistemde tutuyorduk."
 date: 2026-08-21
 updated: 2026-12-26
-category: Kariyer
 tags: [yeni-zelanda, şantiye, maliyet, kariyer, yurtdışı]
 ---
 

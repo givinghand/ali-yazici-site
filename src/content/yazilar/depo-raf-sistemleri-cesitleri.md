@@ -5,7 +5,6 @@ description: "Palet erişimi, stok çıkış sırası ve alan ihtiyacına göre 
 answer: "Başlıca palet raf sistemleri selektif, çift derinlikli, drive-in, push-back, dinamik (palet akışlı), mobil, mekikli (shuttle), konsol ve otomatik (AS/RS) raflardır. Her palete doğrudan erişim gerekiyorsa selektif raf, aynı üründen çok palet varsa drive-in ya da mekikli raf öne çıkar. AS/RS'de erişim, seçilen yerleşime ve depolama derinliğine bağlıdır."
 date: 2026-10-30
 updated: 2026-12-26
-category: Maliyet
 tags: [raf-sistemleri, depo, palet-rafı, AS/RS, temel-bilgi]
 ---
 

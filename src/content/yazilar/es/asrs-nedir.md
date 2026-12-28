@@ -5,7 +5,6 @@ description: "Siga un palé desde la entrada hasta su ubicación y vea qué hace
 answer: "Un AS/RS (ASRS) es un sistema automático de almacenamiento y recuperación: transelevadores o shuttles sobre carril, y no carretillas, guardan las cargas en ubicaciones asignadas y las sacan cuando se piden. Sus partes principales son la estantería de gran altura, las máquinas, los transportadores y el software. Los pasillos estrechos dan más palés en la misma parcela y menos manipulación; averías, mantenimiento y esperas afectan a la disponibilidad."
 date: 2026-11-13
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, almacén automático, transelevador, almacén, conceptos básicos]
 ---
 

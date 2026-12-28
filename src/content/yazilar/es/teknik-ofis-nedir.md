@@ -5,7 +5,6 @@ description: "Siga una partida por la oficina técnica, del plano a la medición
 answer: "La oficina técnica lleva los registros de cantidades, precios y plazos de una obra. Sigue una partida en 4 pasos: sacar la cantidad del plano, unirla al precio de la oferta, comprobar el trabajo hecho con el equipo de obra y pasarlo a la certificación. El programa, los contratos y el control de subcontratistas, los documentos, la revisión de precios y la liquidación final también son tareas suyas."
 date: 2026-02-13
 updated: 2026-12-26
-category: Kariyer
 tags: [oficina técnica, profesión, certificación de obra, cantidades, conceptos básicos]
 ---
 

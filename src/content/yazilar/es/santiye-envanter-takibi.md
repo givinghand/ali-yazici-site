@@ -5,7 +5,6 @@ description: "Siga en una lista de códigos la cantidad por hacer, la recibida y
 answer: "De cada código se siguen 3 cantidades: el total por hacer, lo recibido en obra y lo entregado a la cuadrilla de montaje de acero. Las diferencias muestran si el material está en fábrica, en el almacén o con el subcontratista. El responsable de inventario del subcontratista informa cada día al contratista principal y un recuento conjunto semanal comprueba el registro. La siguiente entrega se calcula según los días que durará el material de obra."
 date: 2026-12-24
 updated: 2026-12-26
-category: Saha notları
 tags: [inventario, control de materiales, entregas, subcontratista, montaje de acero, almacén automático]
 ---
 

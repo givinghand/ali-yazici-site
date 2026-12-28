@@ -5,7 +5,6 @@ description: "Dans un entrepôt autoportant, le toit et la façade reposent sur 
 answer: "Dans un entrepôt autoportant (rack-clad), le rayonnage porte à la fois les palettes et le bâtiment : les fermes du toit et le bardage sont fixés directement aux montants. Il n’y a plus de charpente séparée, mais le rayonnage reprend aussi la neige, le vent et le séisme. Le tonnage d’acier, les liaisons sismiques et les ancrages deviennent les données principales du budget."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, entrepôt autoportant, charpente métallique, séisme, entrepôt]
 ---
 

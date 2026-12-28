@@ -1,0 +1,59 @@
+---
+// Kategori sayfası: konunun yazıları alt konulara, yapı türünün yazıları ana konulara göre bölümlenir
+import Base from '../layouts/Base.astro';
+import PageStage from './PageStage.astro';
+import Crumbs from './Crumbs.astro';
+import PostCard from './PostCard.astro';
+import KonuSec from './KonuSec.astro';
+import { hece } from '../lib/hece';
+import { yaziListe, adi } from '../lib/yazi';
+import { KONULAR, YAPILAR } from '../data/kategoriler';
+import { HEPSI, altAd, anaKonu, dizin, icinde, konuYol, metin } from '../lib/konu';
+import { tools, toolText } from '../data/tools';
+import { SABLONLAR, sablonText } from '../data/sablonlar';
+import { PUBLIC_SITE, PERSON_ID, readMins } from '../data/site';
+import { E } from '../lib/cumle';
+import { tt, href, locale, type Lang } from '../i18n';
+interface Props { lang?: Lang; yol: string }
+const { lang = 'tr', yol } = Astro.props;
+const T = tt(lang);
+const k = HEPSI.find((x) => x.yol === yol)!, m = metin(k, lang);
+const hepsi = await yaziListe(lang), posts = hepsi.filter((p) => icinde(p.id, k.id));
+const bolumler = (k.alt.length
+  ? k.alt.map((a) => ({ id: a[0], ad: altAd(a, lang), l: posts.filter((p) => icinde(p.id, `${k.id}/${a[0]}`)) }))
+  : KONULAR.map((x) => ({ id: x.id, ad: metin(x, lang).ad, l: posts.filter((p) => anaKonu(p.id)?.konu === x) }))).filter((b) => b.l.length);
+const sira = bolumler.flatMap((b) => b.l);
+const kaynak = [
+  ...k.araclar.map((s) => ({ h: href(`/araclar/${s}`, lang), n: toolText(tools.find((t) => t.slug === s)!, lang).name })),
+  ...k.sablonlar.map((s) => ({ h: href(`/sablonlar/${s}`, lang), n: sablonText(SABLONLAR.find((x) => x.file === `${s}.xlsx`)!, lang)[0] })),
+];
+const url = PUBLIC_SITE + konuYol(k, lang) + '/';
+const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': url + '#sayfa', url, name: m.ad, description: m.soz, inLanguage: locale(lang), isPartOf: { '@id': PUBLIC_SITE + '/#website' }, author: { '@id': PERSON_ID },
+  mainEntity: { '@type': 'ItemList', numberOfItems: sira.length, itemListElement: sira.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: PUBLIC_SITE + href(`/yazilar/${adi(p.id)}`, lang) + '/', name: p.data.title })) } };
+---
+<Base lang={lang} title={T(`${m.ad} yazıları`, E`${m.ad}: articles`)} description={m.soz} darkTop>
+  <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), `B-${100 + (HEPSI.indexOf(k) + 1) * 10}`], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Bölüm', 'Sections'), String(bolumler.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`]]}>
+  <header class="phead wrap">
+    <Crumbs lang={lang} items={[[T('Yazılar', 'Posts'), href('/yazilar', lang)], [m.ad]]} />
+    <h1 style="font-size:clamp(34px,5.4vw,72px)">{hece(m.ad, lang)}</h1>
+    <p class="lede">{m.soz}</p>
+  </header>
+  </PageStage>
+  <section class="wrap ks-sayfa" id="posts">
+    <KonuSec lang={lang} konular={dizin(KONULAR, hepsi, lang)} yapilar={dizin(YAPILAR, hepsi, lang)} toplam={hepsi.length} secili={k.id} />
+    {bolumler.length > 1 && <nav class="gl-nav" aria-label={T('Bölümler', 'Sections')}>{bolumler.map((b) => <a href={`#${b.id}`}>{b.ad} <small>{b.l.length}</small></a>)}</nav>}
+    {bolumler.map((b) => (
+      <section class="ks-b" aria-labelledby={b.id}>
+        <h2 id={b.id}>{b.ad}</h2>
+        <div class="grid3">{b.l.map((p, i) => <PostCard lang={lang} post={p} i={i} />)}</div>
+      </section>
+    ))}
+    {kaynak.length > 0 && (
+      <aside class="ks-kaynak">
+        <h2>{T('Bu konuda kullanabileceğiniz araç ve şablonlar', 'Tools and templates for this topic')}</h2>
+        <ul>{kaynak.map((x) => <li><a class="link" href={x.h}>{x.n}</a></li>)}</ul>
+      </aside>
+    )}
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>

@@ -5,7 +5,6 @@ description: "Dans un AS/RS à navettes, un véhicule roule à chaque niveau et 
 answer: "Un AS/RS à navettes pour palettes n’a pas de transstockeur. À chaque niveau, un véhicule sur rail amène la palette à l’entrée du canal, une petite navette la porte à l’intérieur et un élévateur relie les niveaux. Comme les palettes se suivent, il faut moins d’allées et la densité augmente ; en contrepartie, toutes les palettes ne sont pas directement accessibles."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, navette, rayonnage à navettes, entrepôt, rayonnage]
 ---
 

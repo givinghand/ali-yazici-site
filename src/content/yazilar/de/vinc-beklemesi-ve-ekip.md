@@ -5,7 +5,6 @@ description: "Trennen Sie bei einem 2-stündigen Stillstand Kranstunden, Arbeits
 answer: "Wartezeit des Krans, Wartezeit des Trupps und Projektverzug sind 3 verschiedene Zahlen. Im Beispiel stand der Kran 2 Stunden; 3 der 8 Leute wechselten nach einer halben Stunde zu anderer Arbeit, der Trupp wartete also 11,5 statt 16 Arbeitsstunden. Ob das Projekt in Verzug ist, hängt vom Puffer der unfertigen Arbeit ab und zeigt sich erst am Schichtende."
 date: 2026-12-22
 updated: 2026-12-26
-category: Planlama
 tags: [Wartezeit, Arbeitsstunden, Bautagebuch, kritischer Weg, Kran, Montage, Bauzeitverlängerung]
 ---
 

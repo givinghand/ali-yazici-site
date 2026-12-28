@@ -5,7 +5,6 @@ description: "Work out how the extra cost of an automated warehouse over a conve
 answer: "The simple payback period of an AS/RS is the extra cost over a conventional warehouse divided by the net annual saving. The net saving is the annual saving in labour, space and handling errors minus maintenance, energy, software and insurance. In the example, an extra €8.5 million and a net saving of €1,632,000 give 5.2 years. If the net saving is zero or negative, the extra investment does not pay back under those assumptions."
 date: 2026-12-21
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, automated-warehouse, payback, investment, cost]
 ---
 

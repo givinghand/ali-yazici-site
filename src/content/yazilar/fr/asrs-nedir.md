@@ -5,7 +5,6 @@ description: "Suivez une palette de la réception à son emplacement et voyez ce
 answer: "Un AS/RS (ASRS) est un système automatisé de stockage et de déstockage : des transstockeurs ou des navettes sur rail, et non des chariots, rangent les charges à des emplacements attribués et les ressortent à la demande. Ses parties principales sont le rayonnage de grande hauteur, les machines, les convoyeurs et le logiciel. Les allées étroites logent plus de palettes sur le même terrain et réduisent la manutention ; pannes, maintenance et attentes jouent sur la disponibilité."
 date: 2026-11-13
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, entrepôt automatisé, transstockeur, entrepôt, bases]
 ---
 

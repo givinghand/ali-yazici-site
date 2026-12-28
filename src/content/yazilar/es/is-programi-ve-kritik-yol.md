@@ -5,7 +5,6 @@ description: "Calcule la holgura de un programa de planta de 15 días y compare 
 answer: "Un retraso menor que la holgura de una actividad no mueve la fecha final si lo demás sigue igual. En el ejemplo, preparar los pasatubos tiene 4 días de holgura, así que 2 días de retraso dejan el final en el día 15. El encofrado está en el camino crítico y el mismo retraso lleva el final al día 17. El camino crítico es la cadena de actividades con holgura total cero."
 date: 2026-05-15
 updated: 2026-12-26
-category: Planlama
 tags: [programa de obra, camino crítico, CPM, Primavera, planificación]
 ---
 

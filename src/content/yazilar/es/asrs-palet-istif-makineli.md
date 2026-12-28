@@ -5,7 +5,6 @@ description: "Ancho de pasillo, longitud de módulo, paso entre niveles y tipo d
 answer: "En un AS/RS de palés con transelevadores, una máquina guiada por carril trabaja en cada pasillo y atiende las estanterías de ambos lados. En el diseño previo se toma un pasillo de 1,5–1,8 m para europalés y de 1,7–2,0 m para palés de 1000 × 1200 mm. La capacidad es el producto de pasillos, profundidad, niveles y palés por módulo."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, transelevador, almacén, estantería de palés, estanterías]
 ---
 

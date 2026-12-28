@@ -5,7 +5,6 @@ description: "Prüfen Sie Schalung, Bewehrung, Durchführungen und Betonlieferun
 answer: "Prüfen Sie vor dem Betonieren Maße, Höhen und Standfestigkeit der Schalung, Durchmesser, Anzahl, Abstand und Übergreifung der Bewehrung, Betondeckung, Einbauteile und Anker, Sauberkeit, Betongüte, Menge und Lieferung, Pumpe, Rüttler und Kolonne, Wetter und Nachbehandlung. Halten Sie zu jeder Prüfung Bereich, aktuelle Zeichnung und Behebung von Mängeln fest. Über den Beginn entscheidet die im Projekt befugte Person; die Statuszelle im Formular ist keine Freigabe."
 date: 2026-03-31
 updated: 2026-12-26
-category: Kalite
 tags: [Qualität, Beton, Stahlbeton, Checkliste, Bauleitung]
 ---
 

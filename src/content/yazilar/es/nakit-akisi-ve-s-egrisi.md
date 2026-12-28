@@ -5,7 +5,6 @@ description: "¿Cuánto crece el déficit de caja si el dinero llega un mes más
 answer: "En el ejemplo el mayor déficit acumulado, al final del mes 6, es de 1.915.000 TL; si se cobra un mes después sube a 3.265.000 TL. Una tabla de flujo de caja separa gastos y cobros de cada mes, y el mes con mayor déficit acumulado muestra el capital circulante necesario. La curva del gasto acumulado se llama curva S."
 date: 2026-06-05
 updated: 2026-12-26
-category: Planlama
 tags: [flujo de caja, curva S, financiación, programa de obra, certificación de obra]
 ---
 

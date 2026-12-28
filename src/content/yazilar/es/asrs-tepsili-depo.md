@@ -5,7 +5,6 @@ description: "Piezas de distinto tamaño en bandejas de una sola medida, y la ba
 answer: "En un AS/RS de bandejas la unidad de carga es una bandeja metálica con piezas, cajas o moldes de distinto tamaño. El transelevador mueve la bandeja entera y la lleva al puesto de trabajo. Como la medida de la bandeja es fija, la estantería y la máquina siguen siendo estándar aunque cambien los productos que lleva encima."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, almacén de bandejas, almacén, recambios, estanterías]
 ---
 

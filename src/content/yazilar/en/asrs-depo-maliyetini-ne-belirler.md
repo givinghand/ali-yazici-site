@@ -5,7 +5,6 @@ description: "How does going from 6 to 8 aisles change the budget of a 55,000-pa
 answer: "With a 55,000-pallet target and a footprint of about 7,425 m² held constant, going from 6 to 8 aisles raises the example budget by €1,503,248 (8.9%); about 64% of the difference comes from cranes, rail and conveyors. The overall budget is set by capacity and geometry, steel, machinery, software, site works, indices and exchange rates, and scope."
 date: 2026-11-27
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, warehouse, cost, racking, tender]
 ---
 

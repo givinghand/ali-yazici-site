@@ -5,7 +5,6 @@ description: "Pourquoi l’estimation du gros œuvre et le coût officiel de con
 answer: "Pour un immeuble de logements de 5 niveaux et 1 500 m², l’estimation du gros œuvre donne 9 964 411 TL hors TVA, et le coût officiel au taux 2026 du groupe III.B 31 575 000 TL. Les 2 n’ont ni le même périmètre ni les mêmes hypothèses : la première couvre béton, armatures et coffrage, le second est la base d’honoraires d’un bâtiment fini. L’écart n’est pas un budget de finitions."
 date: 2026-12-21
 updated: 2026-12-26
-category: Maliyet
 tags: [gros œuvre, coût au m², coût, coût unitaire, appel d’offres]
 ---
 

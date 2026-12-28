@@ -5,7 +5,6 @@ description: "Siga respuestas a consultas, revisiones y lista de distribución c
 answer: "Cuando se emite una revisión nueva pasan 2 cosas a la vez: el plano nuevo va a todos los de la lista de distribución y cada copia antigua se recoge y se marca como anulada. El registro sigue en columnas separadas la fecha de respuesta, la distribución y la retirada. La numeración y los códigos de revisión y estado se escriben al empezar la obra."
 date: 2026-09-04
 updated: 2026-12-26
-category: Dijital inşaat
 tags: [control documental, revisión, RFI, oficina técnica, calidad]
 ---
 

@@ -5,7 +5,6 @@ description: "Eine Wand nach 2 Aufmaßregeln messen: Türöffnung und Leibungen 
 answer: "Der Unterschied kommt meist von der Aufmaßregel, nicht von einem Messfehler. Eine Regel zieht die Türöffnung ab und rechnet die Leibungen hinzu; eine andere übermisst kleine Öffnungen und vergütet Leibungen nicht gesondert. Die Beispielwand ergibt nach der ersten 27,22 m² und nach der zweiten 30,00 m². Wer beides mischt, also die Öffnung übermisst und die Leibungen trotzdem addiert, kommt auf zu hohe 31,62 m²."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [Aufmaß, Schalung, Öffnungen, Leibungen, Aufmaßregel, Abschlagsrechnung]
 ---
 

@@ -5,7 +5,6 @@ description: "Des pièces de tailles différentes sur des plateaux de même dime
 answer: "Dans un AS/RS à plateaux, l’unité de charge est un plateau métallique qui reçoit des pièces, des boîtes ou des moules de tailles différentes. Le transstockeur déplace le plateau entier et l’amène au poste de travail. Comme la dimension du plateau est fixe, le rayonnage et la machine restent standard, tandis que les produits posés dessus peuvent changer."
 date: 2026-12-25
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, stockage sur plateaux, entrepôt, pièces détachées, rayonnage]
 ---
 

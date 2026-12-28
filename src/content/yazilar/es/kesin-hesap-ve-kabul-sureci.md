@@ -5,7 +5,6 @@ description: "Anote los defectos en la recepción provisional. Siga por separado
 answer: "Un defecto se cierra cuando el equipo de inspección verifica la reparación, no cuando esta se termina; entretanto el registro sigue en «Corregido, pendiente de visto bueno». El orden de la recepción: el contratista lista sus propios repasos, se reparan y verifican los puntos de la comisión, se preparan las mediciones finales y la liquidación, y después viene la recepción definitiva. Para liberar la garantía, revise el acta y las demás condiciones del contrato."
 date: 2026-10-09
 updated: 2026-12-26
-category: Kalite
 tags: [liquidación final, recepción provisional, recepción definitiva, garantía, oficina técnica]
 ---
 

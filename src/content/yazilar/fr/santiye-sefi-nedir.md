@@ -5,7 +5,6 @@ description: "Le travail quotidien et les documents d’un conducteur de travaux
 answer: "Le conducteur de travaux est le responsable technique qui mène le travail sur le chantier selon les plans, le contrat et le planning : il répartit les tâches du jour, coordonne les équipes, contrôle le travail et note l’avancement. En Turquie, celui que nomme le permis de construire a aussi des obligations légales fixées par la réglementation ; un intitulé de poste dans l’entreprise ne prouve pas cette désignation."
 date: 2026-06-29
 updated: 2026-12-26
-category: Kariyer
 tags: [conduite de travaux, métier, sous-traitants, planning, bases]
 ---
 

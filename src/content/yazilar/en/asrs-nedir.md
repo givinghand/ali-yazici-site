@@ -5,7 +5,6 @@ description: "Follow a pallet from goods-in to its rack location. See what the W
 answer: "An AS/RS (ASRS) is an automated storage and retrieval system: rail-guided stacker cranes or shuttles, rather than forklifts, store loads in assigned locations and retrieve them on request. Its main parts are high-bay racking, the cranes, conveyors and warehouse software. Narrow aisles fit more pallets on the same plot and reduce manual handling; breakdowns, maintenance and waiting affect the availability of the system."
 date: 2026-11-13
 updated: 2026-12-26
-category: Maliyet
 tags: [AS/RS, automated-warehouse, stacker-crane, warehouse, basics]
 ---
 

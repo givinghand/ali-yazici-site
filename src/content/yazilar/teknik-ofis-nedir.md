@@ -5,7 +5,6 @@ description: "Teknik ofiste bir imalatın paftadan metraja, fiyat analizine ve h
 answer: "Teknik ofis, inşaat projesinin miktar, fiyat ve program kayıtlarını tutan birimdir. Bir imalatı 4 adımda izler: paftadan miktarı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. İş programı, sözleşme ve taşeron kontrolü, doküman yönetimi, fiyat farkı ve kesin hesap da görevleri arasındadır."
 date: 2026-02-13
 updated: 2026-12-26
-category: Kariyer
 tags: [teknik-ofis, kariyer, hakediş, metraj, temel-bilgi]
 ---
 

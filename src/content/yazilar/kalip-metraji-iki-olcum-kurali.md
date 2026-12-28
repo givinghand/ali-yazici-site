@@ -5,7 +5,6 @@ description: "Aynı perdeyi 2 ölçüm kuralıyla hesaplayın. Kapı boşluğunu
 answer: "Farkın nedeni çoğu zaman ölçü hatası değil, ölçüm kuralıdır. Bir kural kapı boşluğunu düşüp söve yüzeylerini ekler, öteki küçük boşluğu düşmez ve söveyi ayrıca ödemez. Örnek perdede ilk kural 27,22 m², ikincisi 30,00 m² verir. 2 kuralı karıştırıp hem boşluğu bırakmak hem söveyi eklemek ise 31,62 m² ile fazla ölçümdür."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [metraj, kalıp, boşluk, minha, söve, ölçüm-kuralı, hakediş]
 ---
 

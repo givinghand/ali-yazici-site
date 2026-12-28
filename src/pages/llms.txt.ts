@@ -8,12 +8,13 @@ import { SABLONLAR } from '../data/sablonlar';
 import { TERIM_EN, SABLON_EN } from '../data/adresler';
 import { enSlug } from '../data/enslugs';
 import { href } from '../i18n';
+import { HEPSI, anaKonu, konuYol, metin } from '../lib/konu';
 import { FULL_NAME, NAME_VARIANTS } from '../data/person';
 // llms.txt (llmstxt.org): sitenin kim hakkında olduğunu ve en değerli sayfalarını tek dosyada özetler.
 // İçerik cv.json, araçlar ve yazılardan derlemede üretilir; elle güncelleme gerekmez.
 export async function GET() {
   const e = cv.en, U = (p: string) => PUBLIC_SITE + (p.endsWith('/') ? p : p + '/');
-  const posts = (await getCollection('yazilar', (p) => !p.data.draft && p.data.category !== 'Duyuru')).sort((a, b) => +b.data.date - +a.data.date);
+  const posts = (await getCollection('yazilar', (p) => !p.data.draft && !!anaKonu(p.id))).sort((a, b) => +b.data.date - +a.data.date);
   const pubs = (await getCollection('yayinlar', (p: any) => !p.data.draft && /^(en\/)?[^/]+$/.test(p.id))).sort((a: any, b: any) => +b.data.date - +a.data.date);
   const en = posts.filter((p) => p.id.startsWith('en/')), tr = posts.filter((p) => !p.id.includes('/'));
   const line = (t: string, u: string, d: string) => `- [${t}](${u}): ${d.replace(/\s+/g, ' ').trim()}`;
@@ -54,6 +55,10 @@ export async function GET() {
     '', '## Sözlük (Türkçe)', '',
     ...TERMS.map((t) => line(t.tr[0], U(`/sozluk/${t.id}`), t.tr[1])),
     ...GENEL.map((t) => line(t.ad, U(`/sozluk/${t.id}`), t.tan)),
+    '', '## Post topics (English)', '',
+    ...HEPSI.map((k) => line(metin(k, 'en').ad, U(konuYol(k, 'en')), metin(k, 'en').soz)),
+    '', '## Yazı konuları (Türkçe)', '',
+    ...HEPSI.map((k) => line(metin(k, 'tr').ad, U(konuYol(k, 'tr')), metin(k, 'tr').soz)),
     '', '## Posts (English)', '',
     ...en.map((p) => line(p.data.title, U(`/en/posts/${enSlug(p.id.slice(3))}`), p.data.answer || p.data.description)),
     '', '## Yazılar (Türkçe)', '',

@@ -5,7 +5,6 @@ description: "7 payment mistakes from quantities to the ERP entry. Check measure
 answer: "Check 7 points before sending the file for approval: quantities against site measurements, signed measurement sheets, the cumulative calculation, contract-specific deductions, written approval of variations, the month of the price adjustment and the cost entry. For each item, look at the measurement first, then the signed sheet and the contract line."
 date: 2026-04-10
 updated: 2026-12-26
-category: Planlama
 tags: [progress-payment, technical-office, subcontractor, quantity-takeoff]
 ---
 

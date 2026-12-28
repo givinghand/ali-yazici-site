@@ -5,7 +5,6 @@ description: "Auftrag offen, Förderer leer, Regalbediengerät bereit: Verfolgen
 answer: "Nehmen Sie eine einzige Palettennummer und verfolgen Sie die Datensätze der Reihe nach: Auftrag (WMS), Transportauftrag (WCS), Fahrbefehl und Sensorsignal (SPS), Übergabebestätigung und Bestandsbuchung. Der erste fehlende Datensatz zeigt, wo Sie suchen müssen. Im Beispiel hat das Gerät die Palette abgesetzt, aber der Sensor am Förderereinlauf hat die Übergabe nie gemeldet."
 date: 2026-12-22
 updated: 2026-12-26
-category: Kalite
 tags: [AS/RS, WMS, WCS, SPS, Regalbediengerät, automatisches Lager, Inbetriebnahme]
 ---
 

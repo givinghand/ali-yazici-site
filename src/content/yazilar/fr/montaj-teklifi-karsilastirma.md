@@ -5,7 +5,6 @@ description: "Ramenez 2 devis de montage pour les mêmes 1 000 tonnes au même p
 answer: "Les prix à la tonne ne se comparent qu’à périmètre égal. Grue, grutier, déchargement, majoration de poste, installation, attente et manière de mesurer la tonne varient d’un devis à l’autre. Dans l’exemple, un devis qui paraît 12 % plus cher revient 2 000 € moins cher une fois les postes manquants ajoutés ; si la tonne est pesée au pont-bascule, l’ordre s’inverse encore."
 date: 2026-12-22
 updated: 2026-12-26
-category: Maliyet
 tags: [devis, montage, sous-traitant, charpente métallique, comparaison des offres, prix unitaire, contrat]
 ---
 

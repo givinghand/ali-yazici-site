@@ -5,7 +5,6 @@ description: "Find the difference between 2 measurements of one wall. Check the 
 answer: "Before you interpret the difference between 2 measurements, check that both use the same drawing revision and the same measurement rule. In the example a wall is measured as 16.80 m² and 16.74 m²; after deducting the door the net quantities are 14.60 and 14.54 m², a difference of 0.4%. A reliable take-off needs written item descriptions and rules, a traceable sheet and a check by a second person."
 date: 2026-03-06
 updated: 2026-12-26
-category: Maliyet
 tags: [quantity-takeoff, technical-office, estimate, progress-payment]
 ---
 

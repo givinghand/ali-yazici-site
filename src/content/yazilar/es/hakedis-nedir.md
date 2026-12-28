@@ -5,7 +5,6 @@ description: "Obtenga el importe bruto del mes con mediciones a origen y siga de
 answer: "Una certificación de obra (hakediş en turco) muestra la cantidad y el valor de lo ejecutado hasta una fecha. Va a origen: al valor hasta hoy se le resta el total de los periodos anteriores y lo que queda es el bruto del periodo. Retención, devolución del anticipo e impuestos llevan al líquido. La prepara la oficina técnica, la revisa la dirección de obra y la aprueba el cliente."
 date: 2026-01-23
 updated: 2026-12-26
-category: Planlama
 tags: [certificación de obra, oficina técnica, cantidades, conceptos básicos, subcontratista]
 ---
 

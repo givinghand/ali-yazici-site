@@ -1,5 +1,5 @@
 # PDF'e başlık, yazar, konu, anahtar kelime ve dil bilgisi yazar.
-# Kullanım: make-pdf.mjs içinden; bilgiler CV sayfasındaki <meta name="x-pdf"> alanından JSON olarak stdin'e gelir.
+# Kullanım: cv-pdf.mjs içinden; bilgiler CV sayfasındaki <meta name="x-pdf"> alanından JSON olarak stdin'e gelir.
 import json, sys
 from pypdf import PdfReader, PdfWriter
 from pypdf.generic import NameObject, TextStringObject

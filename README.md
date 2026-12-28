@@ -9,7 +9,7 @@ Astro ile üretilen, Türkçe ve İngilizce birebir eş içerikli statik site: t
 | Blog yazısı eklemek | `src/content/yazilar/_SABLON.md` dosyasını kopyalayın, adını değiştirin, `draft: false` yapın. İngilizcesi aynı dosya adıyla `src/content/yazilar/en/` içine |
 | Sayfa çevirisi / dil eşleşmesi | `src/i18n.ts` (TR ↔ EN adres eşlemesi); bileşenlerde metinler `T('Türkçe', 'English')` biçiminde yan yanadır |
 | Makale / dergi yayını eklemek | `src/content/yayinlar/_SABLON.md` ile aynı şekilde; PDF'i `public/yayinlar/` içine koyun |
-| CV bilgisini güncellemek | `src/data/cv.json` (TR ve EN). Ardından `npm run cv`: PDF (2 sayfa sınırı denetlenir), DOCX ve TXT sürümleri ile paylaşım görselleri yeniden üretilir |
+| CV bilgisini güncellemek | `src/data/cv.json` (TR ve EN). Hakkımda sayfası, proje dosyaları ve 7 dildeki CV PDF'i aynı dosyadan beslenir; PDF'ler her yayında kendiliğinden yeniden üretilir, ayrıca bir şey yapmak gerekmez |
 | Yeni hesap motoru eklemek | `src/pages/araclar/<ad>.astro` oluşturun, `src/data/tools.ts` içine kaydını ekleyin |
 | Firma logosu eklemek | `public/logos/<kisa-ad>.svg` (ör. `tekfen-construction.svg`, `kalyon-insaat.png`); dosya varsa şeritte baş harfler yerine logo görünür |
 | ASRS motorunun katsayıları / listeleri | `src/lib/asrs.js` (Excel'deki "Arka Hesap Kitap" sayfasının karşılığı) |
@@ -40,15 +40,16 @@ npm install          # ilk kurulum
 npm run dev          # http://localhost:4321 adresinde canlı önizleme
 npm run build        # dist/ klasörüne üretim çıktısı
 npm run market       # piyasa verisini (kur, TÜFE, Yİ-ÜFE) yeniden çek
-npm run cv           # ATS uyumlu CV PDF'leri (public/cv/), og.png ve sayfa bazlı paylaşım görsellerini (public/og/) üretir
+npm run cv           # yalnız CV PDF'lerini yeniler (dist/cv/); npm run build içinde kendiliğinden çalışır
+npm run og           # og.png ve sayfa bazlı paylaşım görsellerini (public/og/) üretir
 ```
 
-`npm run cv` için Playwright ve PDF bilgileri için Python `pypdf` gerekir: `npm i -D playwright && npx playwright install chromium`, `pip install pypdf`.
+`npm run build` (CV PDF'leri) ve `npm run og` için tarayıcı ve Python `pypdf` gerekir: `npx playwright-core install chromium`, `pip install pypdf`.
 
-- **CV:** Tek tip, tek sütunlu, ATS uyumlu. Kaynak: `src/pages/cv/[lang].astro`; veriler `cv.json`'dan. PDF'e başlık, yazar ve anahtar kelime bilgisi `scripts/pdf-meta.py` ile yazılır. CV'deki site adresi `src/data/site.ts` → `PUBLIC_SITE`.
+- **CV:** Tek tip, tek sütunlu, ATS uyumlu. `scripts/cv-pdf.mjs` İlk sayfa kapaktır (`src/components/CvKapak.astro`); sonraki 2 sayfaya sığan en çok görev maddesini kendisi seçer. Metinlerdeki `{butce}`, `{butceM}` ve `{tasarruf}` toplamlardan hesaplanır, elle yazılmaz. Kaynak: `src/pages/cv/[lang].astro`; veriler `cv.json`'dan. PDF'e başlık, yazar ve anahtar kelime bilgisi `scripts/pdf-meta.py` ile yazılır. CV'deki site adresi `src/data/site.ts` → `PUBLIC_SITE`.
 - **Proje dosyaları:** `/projeler/<firma>` ve `/en/projects/<firma>` her deneyimden otomatik üretilir. Bir deneyime `"case": { "challenge": "…", "approach": "…", "result": "…", "lesson": "…" }` eklenirse ayrı bölümler olarak görünür.
-- **Paylaşım görselleri:** Liste `src/data/og.ts`. Yeni yazı ya da sayfa ekledikten sonra `npm run cv` çalıştırıp `public/og/` klasörünü commit edin.
-- **Görsel künyeleri:** Görsellere başlık, açıklama, anahtar kelime ve hak sahibi bilgisi (XMP) `scripts/img-meta.py` ile gömülür (`npm run img-meta`; `npm run cv` sonunda kendiliğinden çalışır). Yazı fotoğrafları `src/data/post-images.json`'daki alt metinden açıklayıcı dosya adıyla (`<alt-metin>.webp`) kaydedilir. Görseller `/sitemap-images.xml` görsel site haritasında listelenir.
+- **Paylaşım görselleri:** Liste `src/data/og.ts`. Yeni yazı ya da sayfa ekledikten sonra `npm run og` çalıştırıp `public/og/` klasörünü commit edin.
+- **Görsel künyeleri:** Görsellere başlık, açıklama, anahtar kelime ve hak sahibi bilgisi (XMP) `scripts/img-meta.py` ile gömülür (`npm run img-meta`; `npm run og` sonunda kendiliğinden çalışır). Yazı fotoğrafları `src/data/post-images.json`'daki alt metinden açıklayıcı dosya adıyla (`<alt-metin>.webp`) kaydedilir. Görseller `/sitemap-images.xml` görsel site haritasında listelenir.
 - **Excel şablonları:** `python3 scripts/sablonlar.py [modül …]` `scripts/sablon/` altındaki 11 modülden örnekli ve boş dosyaları üretir, sayfa listesini `src/data/sablon-sayfalar.json`'a yazar (openpyxl ve LibreOffice gerekir). Ekran görüntüleri: `python3 scripts/sablon-gorsel.py`. Kabul testleri: `python3 tests/sablonlar_test.py`.
 - **Excel şablonlarının belge özellikleri:** `scripts/xlsx-meta.py` (yazar, başlık, anahtar kelimeler); `scripts/sablonlar.py` sonunda kendiliğinden çalışır.
 - **Fontlar:** `src/assets/fonts/` altında yerel kopya; Google'a istek gitmez.
@@ -64,7 +65,7 @@ npm run cv           # ATS uyumlu CV PDF'leri (public/cv/), og.png ve sayfa bazl
 1. Hostinger DNS paneli: kök (`@`) için dört `A` kaydı `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; `www` için `CNAME` → `givinghand.github.io`. Hostinger'ın varsayılan `A @` ve `CNAME www` kayıtları silinir.
 2. DNS doğrulandıktan sonra Settings → Pages → **Enforce HTTPS**.
 3. Alan adını hesaba kilitlemek için: GitHub → Settings (profil) → Pages → **Add a verified domain**.
-4. Alan adı değişirse: `astro.config.mjs` (SITE), `src/data/site.ts` (PUBLIC_SITE), `public/CNAME`; ardından `npm run cv` ve `python3 scripts/sablonlar.py`.
+4. Alan adı değişirse: `astro.config.mjs` (SITE), `src/data/site.ts` (PUBLIC_SITE), `public/CNAME`; ardından `npm run og` ve `python3 scripts/sablonlar.py`.
 
 ## Güvenlik
 

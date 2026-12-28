@@ -4107,7 +4107,9 @@
   "Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.": "Mit dem Referenzprojekt geöffnet. Ändern Sie die Werte, um Ihr eigenes Projekt zu kalkulieren; der Radierer leert alle Eingaben.",
   "M+ EUR": " Mio. EUR+",
   "Client": "Auftraggeber",
-  "Parent company": "Muttergesellschaft"
+  "Parent company": "Muttergesellschaft",
+  "Largest team managed (people)": "Größtes geführtes Team (Personen)",
+  "Countries worked in": "Länder mit Berufserfahrung"
  },
  "cv": {
   "title": [
@@ -4139,8 +4141,8 @@
    "Bauingenieur mit Erfahrung in Bauleitung und Projektsteuerung in der Türkei, in Katar und in Neuseeland seit 2021."
   ],
   "summary": [
-   "f392dada",
-   "Bauingenieur, Absolvent der Technischen Universität Istanbul (İTÜ). Seit 2021 in Bauleitung, Qualitätskontrolle, Terminplanung, Abrechnung und Ausschreibung in der Türkei, in Katar und in Neuseeland tätig, in Projekten mit einem Gesamtwert von über 2,8 Mrd. EUR. Prüft Mengen auf der Baustelle und vergleicht sie mit Abrechnungs- und Kostenunterlagen. Derzeit Bauleiter Betrieb bei ÜÇGE DRS; Masterstudium (M.S.) Construction Management an der University of Maryland. LEED Green Associate."
+   "b5b23943",
+   "Bauingenieur mit {yil} Jahren Erfahrung, Absolvent der Technischen Universität Istanbul (İTÜ). In Bauleitung, Qualitätskontrolle, Terminplanung, Abrechnung und Ausschreibung in der Türkei, in Katar und in Neuseeland tätig, in Projekten mit einem Gesamtwert von über {butce} Mrd. EUR. Prüft Mengen auf der Baustelle und vergleicht sie mit Abrechnungs- und Kostenunterlagen. Derzeit Bauleiter Betrieb bei ÜÇGE DRS; Masterstudium (M.S.) Construction Management an der University of Maryland. LEED Green Associate."
   ],
   "metrics.0.label": [
    "baba4286",
@@ -4179,16 +4181,16 @@
    "Budget- und Kostenkontrolle"
   ],
   "highlights.0.text": [
-   "b5bbbf5c",
-   "Die Einsparungen in 7 Tätigkeiten betragen zusammen über 9,8 Mio. EUR, aus Value-Engineering-Vorschlägen, Mengen- und Abrechnungsprüfungen und Kollisionsprüfungen vor der Ausführung."
+   "fcfb4e6f",
+   "Die Einsparungen in 7 Tätigkeiten betragen zusammen über {tasarruf} Mio. EUR, aus Value-Engineering-Vorschlägen, Mengen- und Abrechnungsprüfungen und Kollisionsprüfungen vor der Ausführung."
   ],
   "highlights.1.title": [
    "a90fb390",
    "Projektgröße"
   ],
   "highlights.1.text": [
-   "4aa44970",
-   "Aufgaben in Projekten mit einem Gesamtwert von über 2,8 Mrd. EUR, darunter Al Khor Expressway (1,95 Mrd. EUR), Folkart Mona Mavişehir (374 Mio. EUR), Tual Adalar und das automatische Lager Abdi İbrahim ULMP."
+   "6c53b7a7",
+   "Aufgaben in Projekten mit einem Gesamtwert von über {butce} Mrd. EUR, darunter Al Khor Expressway (1,95 Mrd. EUR), Folkart Mona Mavişehir (374 Mio. EUR), Tual Adalar und das automatische Lager Abdi İbrahim ULMP."
   ],
   "highlights.2.title": [
    "379498ff",

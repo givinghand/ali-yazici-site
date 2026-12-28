@@ -4107,7 +4107,9 @@
   "Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.": "Ouvert avec le projet de référence. Modifiez les valeurs pour chiffrer votre propre projet ; la gomme efface toutes les saisies.",
   "M+ EUR": " M EUR+",
   "Client": "Maître d’ouvrage",
-  "Parent company": "Société mère"
+  "Parent company": "Société mère",
+  "Largest team managed (people)": "Plus grande équipe dirigée (personnes)",
+  "Countries worked in": "Pays d’expérience"
  },
  "cv": {
   "title": [
@@ -4139,8 +4141,8 @@
    "Ingénieur en génie civil, expérience de la conduite de travaux et du contrôle de projet en Turquie, au Qatar et en Nouvelle-Zélande depuis 2021."
   ],
   "summary": [
-   "f392dada",
-   "Ingénieur en génie civil, diplômé de l’Université technique d’Istanbul (İTÜ). Depuis 2021, travaille en conduite de travaux, contrôle qualité, planification, situations de travaux et appels d’offres en Turquie, au Qatar et en Nouvelle-Zélande, sur des projets d’une valeur cumulée de plus de 2,8 milliards d’euros. Vérifie les quantités sur le chantier et les compare aux dossiers de paiement et de coûts. Actuellement responsable des opérations de chantier chez ÜÇGE DRS ; prépare un M.S. en Construction Management à l’University of Maryland. LEED Green Associate."
+   "b5b23943",
+   "Ingénieur en génie civil, {yil} ans d’expérience, diplômé de l’Université technique d’Istanbul (İTÜ). A travaillé en conduite de travaux, contrôle qualité, planification, situations de travaux et appels d’offres en Turquie, au Qatar et en Nouvelle-Zélande, sur des projets d’une valeur cumulée de plus de {butce} milliards d’euros. Vérifie les quantités sur le chantier et les compare aux dossiers de paiement et de coûts. Actuellement responsable des opérations de chantier chez ÜÇGE DRS ; prépare un M.S. en Construction Management à l’University of Maryland. LEED Green Associate."
   ],
   "metrics.0.label": [
    "baba4286",
@@ -4179,16 +4181,16 @@
    "Maîtrise du budget et des coûts"
   ],
   "highlights.0.text": [
-   "b5bbbf5c",
-   "Les économies sur 7 missions dépassent 9,8 millions d’euros au total : propositions d’ingénierie de la valeur, contrôles des quantités et des paiements, recherche des conflits avant l’exécution."
+   "fcfb4e6f",
+   "Les économies sur 7 missions dépassent {tasarruf} millions d’euros au total : propositions d’ingénierie de la valeur, contrôles des quantités et des paiements, recherche des conflits avant l’exécution."
   ],
   "highlights.1.title": [
    "a90fb390",
    "Envergure des projets"
   ],
   "highlights.1.text": [
-   "4aa44970",
-   "Fonctions sur des projets d’une valeur totale supérieure à 2,8 milliards d’euros, dont l’Al Khor Expressway (1,95 milliard), Folkart Mona Mavişehir (374 millions), Tual Adalar et l’entrepôt automatisé Abdi İbrahim ULMP."
+   "6c53b7a7",
+   "Fonctions sur des projets d’une valeur totale supérieure à {butce} milliards d’euros, dont l’Al Khor Expressway (1,95 milliard), Folkart Mona Mavişehir (374 millions), Tual Adalar et l’entrepôt automatisé Abdi İbrahim ULMP."
   ],
   "highlights.2.title": [
    "379498ff",

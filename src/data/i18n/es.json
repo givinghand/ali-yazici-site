@@ -4107,7 +4107,9 @@
   "Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.": "Abierto con el proyecto de referencia. Cambie los valores para calcular su propio proyecto; la goma borra todas las entradas.",
   "M+ EUR": " M EUR+",
   "Client": "Cliente",
-  "Parent company": "Empresa matriz"
+  "Parent company": "Empresa matriz",
+  "Largest team managed (people)": "Mayor equipo dirigido (personas)",
+  "Countries worked in": "Países con experiencia"
  },
  "cv": {
   "title": [
@@ -4139,8 +4141,8 @@
    "Ingeniero civil con experiencia en dirección de obra y control de proyectos en Turquía, Catar y Nueva Zelanda desde 2021."
   ],
   "summary": [
-   "f392dada",
-   "Ingeniero civil, titulado por la Universidad Técnica de Estambul (İTÜ). Desde 2021 trabaja en dirección de obra, control de calidad, planificación, certificaciones y licitaciones en Turquía, Catar y Nueva Zelanda, en proyectos con un valor conjunto de más de 2800 millones de euros. Comprueba las cantidades en obra y las compara con las certificaciones y los registros de coste. Actualmente es supervisor de operaciones de obra en ÜÇGE DRS y cursa un M.S. en Construction Management en la University of Maryland. LEED Green Associate."
+   "b5b23943",
+   "Ingeniero civil con {yil} años de experiencia, titulado por la Universidad Técnica de Estambul (İTÜ). Ha trabajado en dirección de obra, control de calidad, planificación, certificaciones y licitaciones en Turquía, Catar y Nueva Zelanda, en proyectos con un valor conjunto de más de {butceM} millones de euros. Comprueba las cantidades en obra y las compara con las certificaciones y los registros de coste. Actualmente es supervisor de operaciones de obra en ÜÇGE DRS y cursa un M.S. en Construction Management en la University of Maryland. LEED Green Associate."
   ],
   "metrics.0.label": [
    "baba4286",
@@ -4179,16 +4181,16 @@
    "Control de presupuesto y costes"
   ],
   "highlights.0.text": [
-   "b5bbbf5c",
-   "El ahorro en 7 puestos supera en total los 9,8 millones de euros: propuestas de ingeniería de valor, revisión de mediciones y certificaciones y búsqueda de conflictos antes de ejecutar."
+   "fcfb4e6f",
+   "El ahorro en 7 puestos supera en total los {tasarruf} millones de euros: propuestas de ingeniería de valor, revisión de mediciones y certificaciones y búsqueda de conflictos antes de ejecutar."
   ],
   "highlights.1.title": [
    "a90fb390",
    "Escala de los proyectos"
   ],
   "highlights.1.text": [
-   "4aa44970",
-   "Funciones en proyectos con un valor total superior a 2800 millones de euros, entre ellos la Al Khor Expressway (1950 millones), Folkart Mona Mavişehir (374 millones), Tual Adalar y el almacén automatizado Abdi İbrahim ULMP."
+   "6c53b7a7",
+   "Funciones en proyectos con un valor total superior a {butceM} millones de euros, entre ellos la Al Khor Expressway (1950 millones), Folkart Mona Mavişehir (374 millones), Tual Adalar y el almacén automatizado Abdi İbrahim ULMP."
   ],
   "highlights.2.title": [
    "379498ff",

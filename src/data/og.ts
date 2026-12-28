@@ -1,4 +1,4 @@
-// Sayfa bazlı paylaşım görselleri (1200×630). `npm run cv` bu listeyi /og/<ad>/ sayfalarından
+// Sayfa bazlı paylaşım görselleri (1200×630). `npm run og` bu listeyi /og/<ad>/ sayfalarından
 // public/og/<ad>.png olarak üretir; Base.astro dosya varsa kullanır, yoksa /og.png'ye düşer.
 import { getCollection } from 'astro:content';
 import { cv, slugify } from './site';

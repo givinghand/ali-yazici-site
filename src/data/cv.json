@@ -24,7 +24,7 @@
       "Kalite Kontrol"
     ],
     "tagline": "2021'den bu yana Türkiye, Katar ve Yeni Zelanda'da saha yönetimi, kalite kontrol ve hakediş işlerinde çalışan inşaat mühendisi.",
-    "summary": "İTÜ mezunu inşaat mühendisi. 2021'den bu yana Türkiye, Katar ve Yeni Zelanda'da saha yönetimi, kalite kontrol, planlama, hakediş ve ihale süreçlerinde görev aldı; çalıştığı projelerin toplam büyüklüğü 2,8 milyar euronun üzerinde. İmalat miktarlarını sahada kontrol edip hakediş ve maliyet kayıtlarıyla karşılaştırıyor. Şu anda ÜÇGE DRS'te saha operasyonları süpervizörü; University of Maryland'de inşaat yönetimi yüksek lisansına devam ediyor. LEED Green Associate.",
+    "summary": "{yil} yıl deneyimli, İTÜ mezunu inşaat mühendisi. Türkiye, Katar ve Yeni Zelanda'da saha yönetimi, kalite kontrol, planlama, hakediş ve ihale süreçlerinde görev aldı; çalıştığı projelerin toplam büyüklüğü {butce} milyar euronun üzerinde. İmalat miktarlarını sahada kontrol edip hakediş ve maliyet kayıtlarıyla karşılaştırıyor. Şu anda ÜÇGE DRS'te saha operasyonları süpervizörü; University of Maryland'de inşaat yönetimi yüksek lisansına devam ediyor. LEED Green Associate.",
     "metrics": [
       {
         "value": 6,
@@ -56,11 +56,11 @@
     "highlights": [
       {
         "title": "Bütçe ve maliyet kontrolü",
-        "text": "7 görevde toplam 9,8M+ EUR tasarruf. Değer mühendisliği önerileri, metraj–hakediş kontrolü ve imalat öncesi çakışma incelemesiyle."
+        "text": "7 görevde toplam {tasarruf}M+ EUR tasarruf. Değer mühendisliği önerileri, metraj–hakediş kontrolü ve imalat öncesi çakışma incelemesiyle."
       },
       {
         "title": "Proje ölçeği",
-        "text": "Al Khor Otoyolu (1,95 milyar EUR), Folkart Mona Mavişehir (374 milyon EUR), Tual Adalar ve Abdi İbrahim ULMP otomatik deposu dahil, toplam büyüklüğü 2,8 milyar euroyu aşan projelerde görev."
+        "text": "Al Khor Otoyolu (1,95 milyar EUR), Folkart Mona Mavişehir (374 milyon EUR), Tual Adalar ve Abdi İbrahim ULMP otomatik deposu dahil, toplam büyüklüğü {butce} milyar euroyu aşan projelerde görev."
       },
       {
         "title": "Teklif ve ihale",
@@ -944,7 +944,7 @@
       "Quality Control"
     ],
     "tagline": "Civil engineer with site management and project controls experience in Türkiye, Qatar and New Zealand since 2021.",
-    "summary": "Civil engineer, İTÜ graduate. Since 2021 has worked in site management, quality control, planning, progress payments and tendering in Türkiye, Qatar and New Zealand, on projects with a combined value of more than EUR 2.8 billion. Checks quantities on site and compares them with payment and cost records. Currently Site Operations Supervisor at ÜÇGE DRS; studying for an M.S. in Construction Management at the University of Maryland. LEED Green Associate.",
+    "summary": "Civil engineer with {yil} years of experience, İTÜ graduate. Has worked in site management, quality control, planning, progress payments and tendering in Türkiye, Qatar and New Zealand, on projects with a combined value of more than EUR {butce} billion. Checks quantities on site and compares them with payment and cost records. Currently Site Operations Supervisor at ÜÇGE DRS; studying for an M.S. in Construction Management at the University of Maryland. LEED Green Associate.",
     "metrics": [
       {
         "value": 6,
@@ -976,11 +976,11 @@
     "highlights": [
       {
         "title": "Budget and cost control",
-        "text": "Total savings of EUR 9.8M+ across 7 roles, from value engineering proposals, quantity and payment checks, and clash reviews before construction."
+        "text": "Total savings of EUR {tasarruf}M+ across 7 roles, from value engineering proposals, quantity and payment checks, and clash reviews before construction."
       },
       {
         "title": "Project scale",
-        "text": "Roles on projects worth more than EUR 2.8 billion in total, including the Al Khor Expressway (EUR 1.95B), Folkart Mona Mavişehir (EUR 374M), Tual Adalar and the Abdi İbrahim ULMP automated warehouse."
+        "text": "Roles on projects worth more than EUR {butce} billion in total, including the Al Khor Expressway (EUR 1.95B), Folkart Mona Mavişehir (EUR 374M), Tual Adalar and the Abdi İbrahim ULMP automated warehouse."
       },
       {
         "title": "Bids and tenders",

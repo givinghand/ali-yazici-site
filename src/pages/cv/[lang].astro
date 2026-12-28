@@ -1,12 +1,16 @@
 ---
-// ATS uyumlu tek tip özgeçmiş. `npm run cv` bunu PDF'e çevirir (public/cv/*.pdf).
+// ATS uyumlu tek tip özgeçmiş. scripts/cv-pdf.mjs her yayında bunu PDF'e çevirir.
+// İçerik Hakkımda sayfasıyla aynı alanlardan gelir (göstergeler, görev ayrıntıları, yetkinlik rozetleri); ayrı metin tutulmaz.
+// İlk sayfa kapak (CvKapak.astro), sonraki 2 sayfa ayrıntılı CV.
 // Kurallar: tek sütun, standart başlıklar, gerçek metin, ikon/tablo yok, ligatür yok. Firma ve işveren logoları
 // yalnız süs olarak satırın sağında durur; adları her zaman metin olarak da yazılır.
-import { cv, clientOf, EMAIL, LINKEDIN, PUBLIC_SITE, slugify } from '../../data/site';
+import { cv, clientOf, NOW, EMAIL, LINKEDIN, PUBLIC_SITE, slugify } from '../../data/site';
 import { firmLogo, logoWidth } from '../../data/logos';
+import CvKapak from '../../components/CvKapak.astro';
+import { FULL_NAME } from '../../data/person';
 import { yaziListe } from '../../lib/yazi';
 import { tools, toolText } from '../../data/tools';
-import { LANGS, loc as locL, tt, langInfo, href, projRoot, locale, type Lang } from '../../i18n';
+import { LANGS, loc as locL, tt, langInfo, href, about, projRoot, locale, type Lang } from '../../i18n';
 import plexAr from '../../assets/fonts/plex-arabic-400.woff2?url';
 import plexArB from '../../assets/fonts/plex-arabic-700.woff2?url';
 export function getStaticPaths() { return LANGS.map((l) => ({ params: { lang: l.code } })); }
@@ -22,19 +26,35 @@ const siteUrl = PUBLIC_SITE;
 const site = PUBLIC_SITE.replace(/^https:\/\//, '');
 const md = (s: string | null) => (s ? `${s.slice(5, 7)}/${s.slice(0, 4)}` : L.now);
 const loc = `${cv.location.city}, ${(cv.countries as any).TR?.[lang] || cv.location.country}`;
-// Paragraf metnini cümle cümle maddeye böl.
-// Kısaltmalardan sonra bölünmez (Mio. USD, тыс. EUR); Kiril ve Arap harfleriyle başlayan cümleler de bölünür.
-const bullets = (s: string) => s.split(/(?<=[.;])(?<!(?<!\p{L})(?:Mio|Mrd|Tsd|ca|inkl|bzw|тыс|млн|млрд)\.)\s+(?=[A-ZÇĞİÖŞÜ0-9А-ЯЁ\u0600-\u06FF])/u).map((x) => x.replace(/[.;]$/, '')).filter(Boolean);
 const caseUrl = (org: string) => `${siteUrl}${projRoot(lang)}/${slugify(org)}`;
 const live = tools.filter((x) => x.status !== 'planned');
 const nPosts = (await yaziListe(lang)).length;
 const toolsUrl = `${siteUrl}${href('/araclar', lang)}`, postsUrl = `${siteUrl}${href('/yazilar', lang)}`;
-// PDF bilgileri ve alt bilgi (make-pdf.mjs okur)
-const kws = [...new Set([...t.skills.flatMap((g: any) => g.items), ...t.experience.flatMap((e: any) => e.tags)])];
+// PDF bilgileri ve alt bilgi (cv-pdf.mjs okur)
+// Yetkinlikler: sitedeki rozetler ve yazılım listesi, sitedeki sırayla (maliyet önce)
+const skills = [t.badges[1], t.badges[0], ...t.badges.slice(2), t.skills[t.skills.length - 1]];
+const kws = [...new Set([...skills.flatMap((g: any) => g.items), ...t.experience.flatMap((e: any) => e.tags)])];
 const pdfMeta = { title: `${cv.name} — ${t.title} — ${T('Özgeçmiş', 'Resume')}`, subject: t.tagline, keywords: kws.join(', '), lang: info.locale, resume: T('Özgeçmiş', 'Resume'), updated: T('Güncelleme', 'Updated') };
 // Deneyim satırındaki logolar: önce firma, sonra işveren (px, ekran 96 dpi)
 const marks = (e: any) => [slugify(e.org), clientOf(e, lang)?.slug].map((s) => s && firmLogo(s)).filter(Boolean).map((l: any) => ({ src: l.src, w: logoWidth(l.r, 58 * 14, 80, 18), r: l.r }));
-const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` (${T('devam ediyor', 'in progress')})` : ''}`;
+// Kapaktan sonraki gösterge satırı: hepsi deneyimlerden hesaplanır
+const nm = (m: any) => (m.dec ? String(m.value).replace('.', ['en', 'ar'].includes(lang) ? '.' : ',') : String(m.value)) + m.suffix;
+const olc = (a: string) => t.metrics.find((m: any) => m.auto === a);
+const ulke = [...new Set(t.experience.map((e: any) => e.country))].length;
+const stats: [string, string][] = [
+  [nm(t.metrics[0]), t.metrics[0].label],
+  [nm(olc('saving')), olc('saving').label], [nm(olc('budget')), olc('budget').label],
+  [String(Math.max(...t.experience.map((e: any) => e.team || 0))), T('Yönettiği en büyük ekip (kişi)', 'Largest team managed (people)')],
+  [String(ulke), T('Çalıştığı ülke', 'Countries worked in')],
+];
+// Görev maddeleri: içinde ölçülebilir bir rakam geçenler önce (P6, LEED gibi adlardaki rakamlar sayılmaz)
+const sayili = (s: string) => /(?<![\p{L}\d])\d/u.test(s);
+const maddeler = (e: any): string[] => [...e.details.filter(sayili), ...e.details.filter((d: string) => !sayili(d))].map((d) => d.replace(/\.$/, ''));
+// Yetkinliklerde geçmeyen proje etiketleri tek satırda toplanır
+const kucuk = (s: string) => s.toLocaleLowerCase(locale(lang));
+const varOlan = skills.flatMap((g: any) => g.items).map(kucuk);
+const ekKw = [...new Set<string>(t.experience.flatMap((e: any) => e.tags))].filter((g) => !varOlan.some((v) => v.includes(kucuk(g))));
+const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > NOW ? ` (${T('devam ediyor', 'in progress')})` : ''}`;
 ---
 <!DOCTYPE html>
 <html lang={lang} dir={info.dir}>
@@ -47,7 +67,7 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` 
 <meta name="x-pdf" content={JSON.stringify(pdfMeta)} />
 <style is:inline set:html={`@font-face { font-family: 'Plex Arabic'; font-weight: 400; src: url(${plexAr}) format('woff2') } @font-face { font-family: 'Plex Arabic'; font-weight: 700; src: url(${plexArB}) format('woff2') }`}></style>
 <style>
-  @page { size: A4; margin: 12mm 15mm 12mm }
+  @page { size: A4; margin: 12mm 15mm 12mm; @bottom-left { content: var(--alt); font: 7pt Arial, 'Liberation Sans', sans-serif; color: #666 } @bottom-right { content: counter(page) ' / ' counter(pages); font: 7pt Arial, 'Liberation Sans', sans-serif; color: #666 } }
   * { box-sizing: border-box; margin: 0; padding: 0 }
   body { font: 9.6pt/1.24 Arial, 'Liberation Sans', Helvetica, 'Plex Arabic', sans-serif; color: #111; background: #fff; font-variant-ligatures: none; font-kerning: normal }
   h1 { font-size: 21pt; line-height: 1.1; letter-spacing: .2pt }
@@ -57,10 +77,13 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` 
   .contact { font-size: 9pt } .contact a { white-space: nowrap }
   h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: .6pt; color: #0b5f5a; border-bottom: .3mm solid #0b5f5a; padding-bottom: .7mm; margin: 3.2mm 0 1.4mm }
   h2 small { text-transform: none; letter-spacing: 0; font-weight: 400; font-size: 8.5pt; color: #555 }
-  p, li { font-size: 9.5pt }
+  main :is(p, li) { font-size: 9.4pt }
   ul { padding-inline-start: 4.6mm }
   li { margin: .25mm 0 }
   .job { margin-top: 1.9mm; break-inside: avoid-page }
+  :is(h2, .jh, .org, .pr, .kpi) { break-after: avoid-page } li { break-inside: avoid-page }
+  html[data-bol] .job { break-inside: auto }
+  .job li:first-child { break-before: avoid-page }
   .job:first-of-type { margin-top: 0 }
   .jh { display: flex; justify-content: space-between; gap: 4mm; align-items: baseline }
   .jh h3 { font-size: 10.4pt }
@@ -71,23 +94,21 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` 
   .lgs { display: flex; align-items: center; gap: 3.5mm; height: 5mm; padding-inline-end: .3mm }
   .lgs img { display: block; height: auto; overflow: visible }
   .kw { font-size: 9pt; color: #333; margin-top: .6mm }
+  main { zoom: var(--z, 1) }
+  .st { display: flex; gap: 5mm; margin-top: 3mm; padding: 2mm 0; border-block: .2mm solid #c9d6de }
+  .st p { flex: 1 1 0; font-size: 8.4pt; line-height: 1.2; color: #333 }
+  .st b { display: block; font-size: 14pt; line-height: 1.15; color: #0b5f5a; white-space: nowrap }
+  .pr { font-weight: bold; color: #0b5f5a }
+  .kpi { margin: .3mm 0 }
+  li[hidden] { display: none }
   .line { margin: .8mm 0 }
   .line b { font-weight: bold }
-  @media screen { body { max-width: 178mm; margin: 24px auto; padding: 0 10px } }
-  /* Almanca, Fransızca, İspanyolca ve Rusça metinler daha uzun: iki sayfaya sığması için biraz sıkı dizilir */
-  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) body { line-height: 1.24 }
-  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) :is(p, li) { font-size: 9.05pt }
-  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) h2 { margin: 3mm 0 1.3mm }
-  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) li { margin: .2mm 0 }
-  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) .job { margin-top: 1.8mm }
-  /* Almanca, Fransızca, İspanyolca ve Rusça en uzunları: bir kademe daha sıkı */
-  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) body { line-height: 1.21 }
-  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) :is(p, li) { font-size: 8.95pt }
-  html:is([lang=de], [lang=fr], [lang=es], [lang=ru]) .job { margin-top: 1.5mm }
-  html[lang=tr] :is(p, li) { font-size: 9.35pt }
+  @media screen { main { max-width: 178mm; margin: 24px auto; padding: 0 10px } }
 </style>
 </head>
 <body>
+<CvKapak name={FULL_NAME} title={t.title} url={siteUrl + about(lang)} />
+<main>
   <header>
     <h1>{cv.name}</h1>
     <p class="title">{t.title} | {t.roles.slice(0, 3).join(' | ')}</p>
@@ -101,6 +122,8 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` 
   <h2>{L.sum}</h2>
   <p>{t.summary}</p>
 
+  <div class="st">{stats.map(([v, l]) => <p><b dir="auto">{v}</b> {l}</p>)}</div>
+
   <h2>{L.key}</h2>
   <ul>{t.highlights.map((h: any) => <li><b>{h.title}:</b> {h.text}</li>)}</ul>
 
@@ -109,8 +132,9 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` 
     <div class="job">
       <div class="jh"><h3>{e.role}</h3><span>{md(e.start)} – {md(e.end)}</span></div>
       <div class="org"><p class="sub"><b><a href={caseUrl(e.org)}>{e.org}</a></b> | {e.place}{clientOf(e, lang) && <> | {clientOf(e, lang)!.label}: <b>{clientOf(e, lang)!.name}</b></>}</p><span class="lgs" aria-hidden="true">{marks(e).map((m) => <img src={m.src} alt="" style={`width:${m.w}px;aspect-ratio:${m.r.toFixed(3)}`} />)}</span></div>
-      <ul>{bullets(e.text).map((b) => <li>{b}</li>)}</ul>
-      <p class="kw"><b>{L.kw}:</b> {e.tags.join(', ')}</p>
+      {e.project && <p class="pr">{e.project}</p>}
+      {e.kpis?.length > 0 && <p class="kpi">{e.kpis.map(([v, l]: [string, string], i: number) => <>{i > 0 && ' · '}<b dir="auto">{v}</b> {l}</>)}</p>}
+      <ul>{maddeler(e).map((d, i) => <li data-m={i}>{d}</li>)}</ul>
     </div>
   ))}
 
@@ -123,7 +147,8 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` 
   <p>{t.certifications.map((c: any) => `${c.name}${c.score ? ` (${c.score}/${c.max})` : ''}${c.issuer ? ` – ${c.issuer}` : ''}`).join('; ')}</p>
 
   <h2>{L.skills}</h2>
-  {t.skills.map((g: any) => <p class="line"><b>{g.group}:</b> {g.items.join(', ')}</p>)}
+  {skills.map((g: any) => <p class="line"><b>{g.group}:</b> {g.items.join(', ')}</p>)}
+  {ekKw.length > 0 && <p class="line"><b>{L.kw}:</b> {ekKw.join(', ')}</p>}
 
   <h2>{L.dig}</h2>
   <p>{T('Tarayıcıda çalışan, TCMB ve TÜİK verisini otomatik çeken hesap araçları: ', 'Browser-based calculation tools that pull CBRT and TurkStat data automatically: ')}{live.map((x) => toolText(x, lang).name).join(', ')} (<a href={toolsUrl}>{toolsUrl.replace(/^https:\/\//, '')}</a>). {T('Teknik ofis, maliyet ve planlama üzerine {n} yazı', '{n} posts on technical office, cost and planning').replace('{n}', String(nPosts))} (<a href={postsUrl}>{postsUrl.replace(/^https:\/\//, '')}</a>).</p>
@@ -136,5 +161,6 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > '2026-12' ? ` 
 
   <h2>{L.refs} <small class="kw">({t.references_note.replace(/\.$/, '').toLocaleLowerCase(locale(lang))})</small></h2>
   <ul>{t.references.map((r: any) => <li><b>{r.name}</b> | {r.title} | {r.org}</li>)}</ul>
+</main>
 </body>
 </html>

@@ -33,6 +33,12 @@ for (const L of ['tr', 'en', ...XLANGS] as Lang[]) {
     if (m.auto === 'saving') { m.value = Math.round(saving / 1e5) / 10; m.dec = 1; m.suffix = L === 'tr' ? 'M+ EUR' : ui(L, 'M+ EUR'); }
     if (m.auto === 'team') { m.value = team; m.suffix = '+'; }
   }
+  // Metinlerdeki toplamlar da aynı hesaptan gelir: {butce} = 2,8 · {butceM} = 2800 (milyon) · {tasarruf} = 9,8 · {yil} = 6+ (ilk gösterge)
+  const say = (n: number) => (['en', 'ar'].includes(L) ? String(n) : String(n).replace('.', ','));
+  const yer: Record<string, string> = { butce: say(Math.floor(budget / 1e8) / 10), butceM: String(Math.floor(budget / 1e8) * 100), tasarruf: say(Math.round(saving / 1e5) / 10), yil: `${cv[L].metrics[0].value}${cv[L].metrics[0].suffix}` };
+  const doldur = (s: string) => s.replace(/\{(butce|butceM|tasarruf|yil)\}/g, (_, k) => yer[k]);
+  cv[L].summary = doldur(cv[L].summary);
+  for (const h of cv[L].highlights) h.text = doldur(h.text);
 }
 export { cv };
 export const EMAIL = 'akyaz0261@gmail.com';
@@ -55,8 +61,8 @@ export const fmtMonth = (ym: string | null, lang: Lang = 'tr') => {
   const [y, m] = ym.split('-');
   return `${m}/${y}`;
 };
-// CV'deki "şimdi" ayı; süreler buna göre hesaplanır
-export const NOW = '2026-12';
+// Derlemenin yapıldığı ay (İstanbul); süren işlerin süresi ve "bugün" çizgileri buna göre hesaplanır
+export const NOW = new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: '2-digit', timeZone: 'Europe/Istanbul' }).format(new Date()).slice(0, 7);
 export const months = (a: string, b: string | null) => {
   const [y1, m1] = a.split('-').map(Number);
   const [y2, m2] = (b || NOW).split('-').map(Number);

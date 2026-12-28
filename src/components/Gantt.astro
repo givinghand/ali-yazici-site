@@ -6,7 +6,8 @@ import { loc, tt, type Lang } from '../i18n';
 const { lang = 'tr' } = Astro.props as { lang?: Lang };
 const T = tt(lang);
 const ex = cv[lang].experience;
-const Y0 = 2021, Y1 = 2027;
+const Y0 = 2021, Y1 = +NOW.slice(0, 4) + 1;
+const AY = 100 / ((Y1 - Y0) * 12); // bir ayın genişliği (%)
 const pos = (ym: string) => { const [y, m] = ym.split('-').map(Number); return ((y - Y0) * 12 + m - 1) / ((Y1 - Y0) * 12) * 100; };
 const mon = (ym: string) => { const [y, m] = ym.split('-').map(Number); return y * 12 + m - 1; };
 const years = Array.from({ length: Y1 - Y0 }, (_, i) => Y0 + i);
@@ -17,10 +18,10 @@ const cift = (e: any, ay: 'short' | 'long' = 'short') => `${ayYil(e.start, ay)} 
 const rows = ex.map((e: any, k: number) => ({ e, k })).reverse();
 const yy = (s: string | null) => (s ? `’${s.slice(2, 4)}` : T('bugün', 'now'));
 ---
-<div class="gantt rv" dir="ltr">
+<div class="gantt rv" dir="ltr" style={`--yil:${Y1 - Y0}`}>
   <div class="g-axis">{years.map((y) => <span style={`left:${pos(`${y}-01`)}%`}>{y}</span>)}</div>
   {rows.map(({ e, k }: any, i: number) => {
-    const l = pos(e.start), r = pos(e.end || NOW) + 100 / 72;
+    const l = pos(e.start), r = pos(e.end || NOW) + AY;
     const n = mon(e.end || NOW) - mon(e.start) + 1;
     return (
       <a class:list={['g-row', e.fn]} href={`#p-${k}`} aria-label={`${e.org}, ${e.role}, ${cift(e, 'long')}, ${n} ${mo}`} style={`--i:${i}`}>
@@ -33,7 +34,7 @@ const yy = (s: string | null) => (s ? `’${s.slice(2, 4)}` : T('bugün', 'now')
       </a>
     );
   })}
-  <div class="g-today" style={`--t:${pos(NOW) / 100 + 1 / 72}`}><span>{keys.today} · {NOW.replace('-', '.')}</span></div>
+  <div class="g-today" style={`--t:${(pos(NOW) + AY) / 100}`}><span>{keys.today} · {NOW.replace('-', '.')}</span></div>
 </div>
 <div class="g-key" dir="ltr">
   <span><i class="site"></i>{keys.site}</span>

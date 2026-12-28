@@ -255,3 +255,43 @@ seramik-yapistirici: Kammspur in eine Richtung ; C2TE ; Code ; Bedeutung ; verbe
 boya: Putz ; Glättputz ; Grundierung ; 1. Anstrich ; 2. Anstrich ; 1 Liter reicht für rund 10 m² je Anstrich ; Zwischen den Anstrichen trocknen lassen ; Anstrich
 kiremit: Schalung (Dach) ; Unterdeckbahn ; Dachlatte ; Mindestens|33 % Neigung ; Bei flachem Dach drückt Wind Regen unter die Ziegel ; Dachziegel
 parke: 10 mm Fuge ; Sockelleiste ; Nutzschicht: AC4 ; Platte 8 mm ; Trittschallmatte ; Estrich ; Der Boden arbeitet: im Sommer breiter, im Winter schmaler ; Parkett
+aderans: Zugkraft ; Rippe ; Beton hält den Stab ; Verankerungslänge ; Schlammige oder ölige Stäbe haften nicht am Beton ; Verbund von Beton und Stahl
+rotre: Wasser verdunstet ; Länge beim Betonieren ; Riss ; Auf 10 m etwa 3–5 mm kürzer ; Nachbehandlung bremst es, Fugen lenken den Riss ; Schwinden
+plywood: Filmseite ; Kreuzweise|verleimte Furniere ; Kantenlack ; Deckenschalung ; Wand, Stütze ; übliche Platte ; Schalungssperrholz
+kalip-yagi: Dünner Film ; Zu viel Öl ; Vor der Bewehrung ; Ölt den Stahl,|fleckt den Beton ; 1 Liter reicht für etwa 30–50 m² Schalung ; Schalöl
+tie-rod: Ankerstab ; Mutter ; Hüllrohr ; Gurtung ; Schalhaut ; Druck des Frischbetons ; Schalungsanker
+teleskopik-dikme: Steckbolzen ; Stellmutter ; Innenrohr ; Außenrohr ; Fußplatte ; Deckenbeton ; Baustütze aus Stahl
+donati-tahvili: Im Plan 4Ø16 ; Vor Ort 6Ø14 ; 924 ≥ 804: Fläche reicht ; Stababstand und Freigabe des Planers sind auch nötig ; Bewehrung umrechnen
+su-tutucu-bant: Grundwasser ; Fugenband ; Arbeitsfuge ; Wand ; Fundament ; Das Band liegt halb im unteren, halb im oberen Beton ; Fugenband
+sehpa-donatisi: Stehbügel ; Obere Lage ; Untere Lage ; Abstandhalter ; Abstand etwa 1 m ; Stehbügel für die obere Lage
+beton-pompasi: Mast ; Endschlauch ; Stützfuß ; Reichweite waagerecht ; Mastlänge ist mehr als|die Reichweite ; Betonpumpe
+helikopter-perdahi: Rotierende Flügel ; Hartstoff ; Frischbeton ; Beginnen, wenn der Fußabdruck 3–5 mm tief ist ; Flügelglätten
+saha-betonu: Verdichteter Boden ; Schottertragschicht ; Folie ; Platte 15–20 cm ; Schnitt: 1/4 der Dicke ; Ohne Fuge sucht sich der Beton seine Risslinie selbst ; Bodenplatte auf Erdreich
+geotekstil: Boden ; Kies ; Geotextil ; Wasser durch ; Feinteile bleiben ; Geotextil
+drenaj-levhasi: Abdichtung ; Noppenbahn ; Wasser läuft ab ; Dränrohr ; Wand ; Hinterfüllung ; Noppenbahn
+topraklama: Verzinktes Band|30 × 3,5 mm ; Potenzial-|ausgleich ; Verteiler ; Fehlerstrom in die Erde ; Fundamenterder
+temel-vizesi: Abstecken ; Aushub ; Stahl ; Abnahme ; Beton ; Lage auf dem Grundstück ; Höhe und Maße ; Stahl und Anschlüsse ; Erdungsband ; Abdichtung ; Rohröffnungen ; Kein Beton ohne Freigabe ; Fundamentabnahme
+isi-koprusu: Wärme entweicht ; Brücke unterbrochen ; Feuchte,|Schimmel ; Dämmung ; Häufig an Stützen, Balken, Deckenkanten und Balkonen ; Wärmebrücke
+u-degeri: Schicht ; Innen- und Außenübergang ; Putz ; Ziegel ; Dämmung ; Ohne Dämmung: 1,23 ; Mit Dämmung: 0,40 ; Je kleiner U, desto weniger Wärme geht verloren, W/m²K ; U-Wert
+derz-dolgu: Fuge voll ; Fuge halb leer ; Fuge 2–5 mm ; Kleber ; Wasser dringt ein ; In Ecken und am Wandanschluss Silikon verwenden ; Fugenmörtel
+supurgelik: Sockelleiste ; Spalt 10–15 mm ; Parkett ; Unterlage ; An der Wand|befestigt ; Nicht ins Parkett nageln ; Sockelleiste
+kor-kasa: Blindrahmen ; Schraube ; Fensterrahmen ; Nach dem Putz ; Das Fenster bleibt von Baustaub und Stößen verschont ; Blindrahmen
+self-leveling: Stachelwalze ; Grundierter Boden ; Sie glättet die Fläche, gleicht aber keine Höhe aus ; Ausgleichsmasse
+yuzer-sap: Randstreifen ; Estrich ; Folie ; Schall- und Wärmedämmung ; Decke ; Schritte bleiben oben ; Schwimmender Estrich
+cift-cam: Außen ; Wärme kehrt zurück ; Low-E-Schicht ; Argon ; Trockenmittel ; Zweifachverglasung
+korkuluk: Höchstens 10 cm ; Handlauf ; Ankerplatte ; Auf Querstäbe klettern Kinder ; Geländer
+mertek-asik: Sparren ; Mittelpfette ; Firstpfette ; Fußpfette ; Pfosten ; Strebe ; Decke ; Lastweg: Deckung, Sparren, Pfette, Pfosten, Decke ; Sparren und Pfetten
+mahya: First ; Firstziegel ; Neigung ; Traufe ; Der Spalt unter dem First lüftet das Dach ; Dachfirst
+osb: Ausgerichtete Holzspäne ; Klasse ; Wo einsetzen? ; OSB 2 ; Trocken, tragend ; OSB 3 ; Feucht, Dach und Außenwand ; OSB-Platte
+cati-egimi: Waagerecht 6,00 m ; Schräge Länge 6,32 m ; 100 % sind 45 Grad, nicht 90 ; Dachneigung
+yagmur-olugu: Gefälle 3–5 mm je m ; Rinne ; Fallrohr ; Weg von der Wand ; 2-mal im Jahr reinigen: nach dem Laubfall und im Frühling ; Dachrinne
+linye-sorti: Lichtkreis ; Steckdosenkreis ; Punkt ; Verteiler ; Licht: 1,5 mm² · 10 A ; Steckdosen: 2,5 mm² · 16 A ; Stromkreise und Anschlusspunkte
+kacak-akim-rolesi: Hin 5,00 A ; Zurück 4,97 A ; Fehlerstrom 0,03 A ; Gerät ; FI-Schalter ; 30 mA: Personenschutz ; 300 mA: Brandschutz ; FI-Schalter
+kolektor: Vorlauf ; Rücklauf ; Durchfluss ; 1 Kreis je Raum, 1 Etikett je Kreis ; Heizkreisverteiler
+yerden-isitma: Rohrabstand 15 cm ; Fliese ; Estrich ; Dämmung ; Heizrohr ; Fußbodenheizung
+pis-su-egimi: Länge 5,00 m ; Schacht ; Fließrichtung ; 2 Bögen 45° statt 1 mit 90° ; Gefälle von Abwasserrohren
+basinc-testi: 10 bar ; Prüfpumpe ; Manometer ; Stopfen ; Vor dem Verdecken prüfen, Foto aufbewahren ; Druckprobe
+rogar: Deckel ; Zulauf ; Auslauf liegt tiefer ; Gerinne ; 1 je Richtungswechsel ; Kontrollschacht
+enerji-kimlik-belgesi: Sparsamste ; Höchster Verbrauch ; Klasse des Hauses ; Energieausweis
+avan-proje: Vorentwurf ; Entwurf ; Ausführung ; Baukörper, Lage ; Maße, Material ; Details, Bau ; Änderungen sind im Vorentwurf am günstigsten ; Vorentwurf
+is-bitirme-belgesi: FERTIGSTELLUNGSNACHWEIS ; Auftrag ; Unternehmer ; Vertragssumme ; Abnahmedatum ; Privater Auftrag ; Vertrag, Rechnung, Freigabe ; Öffentlicher Auftrag ; nach dem Abnahmeprotokoll ; Wofür? ; Erfahrung im Wettbewerb ; Es zählen die letzten 15 Jahre ; Fertigstellungsnachweis

@@ -255,3 +255,43 @@ seramik-yapistirici: Comb lines all one way ; C2TE ; Code ; Meaning ; improved c
 boya: Plaster ; Finish plaster ; Primer ; Paint coat 1 ; Paint coat 2 ; 1 litre covers about 10 m² per coat ; Let each coat dry before the next ; Paint
 kiremit: Boarding ; Underlay ; Batten ; Minimum|33% slope ; On a low slope, wind drives rain under the tiles ; Roof tile
 parke: 10 mm gap ; Skirting ; Wear layer: AC4 ; Board 8 mm ; Underlay ; Screed ; The floor moves: wider in summer, narrower in winter ; Parquet
+aderans: Pull ; Rib ; Concrete grips the bar ; Anchorage length ; Muddy or oily bars cannot bond to concrete ; Concrete–steel bond
+rotre: Water evaporates ; Length as poured ; Crack ; 10 m shortens by about 3–5 mm ; Curing slows it, joints choose where it cracks ; Shrinkage
+plywood: Film-faced side ; Cross-glued|wood veneers ; Edge paint ; slab forms ; walls, columns ; common board ; Formwork plywood
+kalip-yagi: Thin film ; Too much oil ; Before the rebar ; Gets on the bars,|stains the face ; 1 litre covers about 30–50 m² of forms ; Release agent
+tie-rod: Tie rod ; Nut ; Sleeve ; Waler ; Form face ; Push of fresh concrete ; Formwork tie rod
+teleskopik-dikme: Pin ; Adjusting nut ; Inner tube ; Outer tube ; Base plate ; Slab concrete ; Adjustable steel prop
+donati-tahvili: Design 4Ø16 ; On site 6Ø14 ; 924 ≥ 804: area is enough ; Bar spacing and the designer’s approval are also needed ; Rebar substitution
+su-tutucu-bant: Groundwater ; Waterstop ; Construction joint ; Wall ; Foundation ; Half the strip is in the lower pour, half in the upper ; Waterstop
+sehpa-donatisi: Chair ; Top mat ; Bottom mat ; Cover spacer ; Spacing about 1 m ; Rebar chair
+beton-pompasi: Boom ; End hose ; Outrigger ; Horizontal reach ; Boom length exceeds|horizontal reach ; Concrete pump
+helikopter-perdahi: Rotating blade ; Surface|hardener ; Fresh concrete ; Start when a footprint is 3–5 mm deep ; Power trowelling
+saha-betonu: Compacted soil ; Crushed-stone base ; Plastic sheet ; Slab 15–20 cm ; Saw cut: 1/4 of thickness ; Without joints, concrete picks its own crack line ; Ground slab
+geotekstil: Soil ; Gravel ; Geotextile ; Water passes ; Fines stay ; Geotextile
+drenaj-levhasi: Waterproofing ; Drainage board ; Water runs down ; Drain pipe ; Wall ; Backfill ; Drainage board
+topraklama: Galvanised strip|30 × 3.5 mm ; Equipotential|bar ; Board ; Fault current to earth ; Foundation earthing
+temel-vizesi: Setting out ; Dig ; Rebar ; Inspection ; Pour ; Position on the plot ; Foundation level and size ; Bars and starters ; Earthing strip ; Waterproofing ; Service openings ; No pour before approval ; Foundation inspection
+isi-koprusu: Heat escapes ; Bridge is cut ; Damp,|mould ; Insulation ; Most common at columns, beams, slab edges and balconies ; Thermal bridge
+u-degeri: Layer ; Inner and outer surface ; Plaster ; Brick ; Insulation ; No insulation: 1.23 ; Insulated: 0.40 ; The lower the U, the less heat is lost, W/m²K ; U-value
+derz-dolgu: Joint full ; Joint half full ; Joint 2–5 mm ; Adhesive ; Water gets below ; Use silicone in corners and along walls ; Tile grout
+supurgelik: Skirting ; Gap 10–15 mm ; Flooring ; Underlay ; Fixed|to the wall ; Never nailed to the floor ; Skirting board
+kor-kasa: Subframe ; Fixing screw ; Window frame ; After plastering ; The window stays clear of site dust and knocks ; Window subframe
+self-leveling: Spiked roller ; Primed base ; It smooths a surface, it does not correct levels ; Self-levelling compound
+yuzer-sap: Edge strip ; Screed ; Plastic ; Sound, heat insulation ; Slab ; Footsteps stay upstairs ; Floating screed
+cift-cam: Outside ; Heat turns back ; Low-E coating ; Argon fill ; Desiccant ; Double glazing
+korkuluk: Gap 10 cm at most ; Handrail ; Anchor plate ; Children climb horizontal rails ; Balustrade
+mertek-asik: Rafter ; Mid purlin ; Ridge purlin ; Eaves purlin ; Post ; Tie ; Slab ; Load path: covering, rafter, purlin, post, slab ; Rafters and purlins
+mahya: Ridge ; Ridge tile ; Slope ; Eaves ; The gap under the ridge ventilates the roof ; Roof ridge
+osb: Oriented wood strands ; Class ; Where to use ; OSB 2 ; Dry, load-bearing ; OSB 3 ; Humid, roofs and external walls ; OSB
+cati-egimi: Horizontal 6.00 m ; Sloped length 6.32 m ; 100% pitch is 45 degrees, not 90 ; Roof pitch
+yagmur-olugu: Fall 3–5 mm per m ; Gutter ; Downpipe ; Away from the wall ; Clean it twice a year: after leaf fall and in spring ; Rain gutter
+linye-sorti: Lighting circuit ; Socket circuit ; Point ; Board ; Lighting: 1.5 mm² · 10 A ; Sockets: 2.5 mm² · 16 A ; Circuits and points
+kacak-akim-rolesi: Out 5.00 A ; Back 4.97 A ; Leakage 0.03 A ; Appliance ; RCD ; 30 mA: protects people ; 300 mA: fire protection ; Residual current device
+kolektor: Flow ; Return ; Flow setting ; 1 loop per room, 1 label per loop ; Manifold
+yerden-isitma: Pipe spacing 15 cm ; Tiles ; Screed ; Insulation ; Heating pipe ; Underfloor heating
+pis-su-egimi: Length 5.00 m ; Chamber ; Flow direction ; 2 bends of 45° instead of 1 of 90° ; Drain pipe slope
+basinc-testi: 10 bar ; Test pump ; Gauge ; End plug ; Done before pipes are covered. Keep the photo ; Pipe pressure test
+rogar: Cover ; Inlet ; Outlet is lower ; Flow channel ; 1 at each turn ; Inspection chamber
+enerji-kimlik-belgesi: Uses least ; Uses most ; Building’s class ; Energy performance certificate
+avan-proje: Preliminary ; Final design ; Construction ; Massing, layout ; Sizes, materials ; Details, build ; Changes are cheapest at the preliminary stage ; Preliminary design
+is-bitirme-belgesi: COMPLETION CERTIFICATE ; Name of work ; Contractor ; Contract value ; Acceptance date ; Private sector ; contract, invoice, permit ; Public works ; after the acceptance record ; Where is it used? ; experience in tenders ; Jobs of the last 15 years count ; Work completion certificate

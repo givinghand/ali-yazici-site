@@ -255,3 +255,43 @@ seramik-yapistirici: Tarak izi hep aynı yönde ; C2TE ; Kod ; Anlamı ; güçl�
 boya: Sıva ; Saten alçı ; Astar ; 1. kat boya ; 2. kat boya ; 1 litre, tek katta yaklaşık 10 m² ; Kat arasında kuruma süresi beklenir ; Boya
 kiremit: Kaplama tahtası ; Su yalıtım örtüsü ; Lata ; En az|%33 eğim ; Eğim azsa rüzgâr yağmuru kiremidin altına iter ; Kiremit
 parke: 10 mm boşluk ; Süpürgelik ; Aşınma yüzeyi: AC4 ; Levha 8 mm ; Şilte ; Şap ; Parke nefes alır: yazın genişler, kışın daralır ; Parke
+aderans: Çekme ; Nervür ; Betonun tutması ; Kenetlenme boyu ; Çamurlu ve yağlı demir betona tutunamaz ; Aderans
+rotre: Su buharlaşır ; Dökülen boy ; Çatlak ; 10 m boyda yaklaşık 3–5 mm kısalma ; Kür yavaşlatır, derz çatlağın yerini seçer ; Rötre
+plywood: Film kaplı yüz ; Çapraz yapıştırılmış|ahşap katlar ; Kenar boyası ; döşeme kalıbı ; perde, kolon ; yaygın levha ; Plywood
+kalip-yagi: İnce film ; Fazla yağ ; Donatıdan önce ; Demire bulaşır,|yüzey lekelenir ; 1 litre yağ yaklaşık 30–50 m² kalıba yeter ; Kalıp yağı
+tie-rod: Gergi çubuğu ; Somun ; Boru kılıf ; Kuşak ; Kalıp yüzü ; Taze betonun itkisi ; Tie-rod
+teleskopik-dikme: Pim ; Ayar somunu ; İç boru ; Dış boru ; Taban plakası ; Döşeme betonu ; Teleskopik dikme
+donati-tahvili: Projede 4Ø16 ; Sahada 6Ø14 ; 924 ≥ 804: alan yeterli ; Çubuk aralığı ve proje müellifinin onayı da gerekir ; Donatı tahvili
+su-tutucu-bant: Yeraltı suyu ; Su tutucu bant ; İnşaat derzi ; Perde ; Temel ; Bandın yarısı alt dökümde, yarısı üst dökümde kalır ; Su tutucu bant
+sehpa-donatisi: Sehpa ; Üst hasır ; Alt hasır ; Paspayı takozu ; Aralık yaklaşık 1 m ; Sehpa donatısı
+beton-pompasi: Bom ; Uç hortumu ; Destek ayağı ; Yatay erişim ; Bom boyu, yatay|erişimden fazladır ; Beton pompası
+helikopter-perdahi: Döner bıçak ; Yüzey|sertleştirici ; Taze beton ; Ayak izi 3–5 mm kalınca başlanır ; Helikopter perdahı
+saha-betonu: Sıkıştırılmış zemin ; Kırmataş alt temel ; Naylon örtü ; Zemin betonu 15–20 cm ; Derz kesimi: kalınlığın 1/4’ü ; Derz kesilmezse beton çatlağın yerini kendi seçer ; Saha betonu
+geotekstil: Zemin ; Çakıl ; Geotekstil ; Su geçer ; İnce dane kalır ; Geotekstil
+drenaj-levhasi: Su yalıtımı ; Drenaj levhası ; Su aşağı iner ; Drenaj borusu ; Perde ; Dolgu ; Drenaj levhası
+topraklama: Galvaniz şerit|30 × 3,5 mm ; Eş potansiyel|bara ; Pano ; Kaçak akım toprağa ; Temel topraklaması
+temel-vizesi: Aplikasyon ; Kazı ; Donatı ; Vize ; Beton ; Binanın parseldeki yeri ; Temel kotu ve ölçüleri ; Donatı ve filizler ; Topraklama şeridi ; Su yalıtımı ; Tesisat geçişleri ; Vize alınmadan döküm yapılmaz ; Temel vizesi
+isi-koprusu: Isı dışarı kaçar ; Köprü kesilir ; Terleme,|küf ; Isı yalıtımı ; Kolon, kiriş, döşeme alnı ve balkon en sık görülen yerlerdir ; Isı köprüsü
+u-degeri: Katman ; İç ve dış yüzey ; Sıva ; Tuğla ; Isı yalıtımı ; Yalıtımsız: 1,23 ; Yalıtımlı: 0,40 ; U küçüldükçe duvar daha az ısı kaybeder, W/m²K ; U değeri
+derz-dolgu: Derz dolu ; Derz yarım ; Derz 2–5 mm ; Yapıştırıcı ; Su alta geçer ; Köşede ve duvar dibinde silikon kullanılır ; Derz dolgu
+supurgelik: Süpürgelik ; Boşluk 10–15 mm ; Parke ; Şilte ; Duvara|tutturulur ; Parkeye çakılmaz ; Süpürgelik
+kor-kasa: Kör kasa ; Ankraj vidası ; Pencere kasası ; Sıva bitince ; Doğrama şantiyenin tozundan ve darbesinden korunur ; Kör kasa
+self-leveling: Kirpi rulo ; Astarlanmış zemin ; Kot düzeltmez, yüzey düzeltir ; Self leveling şap
+yuzer-sap: Kenar bandı ; Şap ; Naylon ; Ses, ısı yalıtımı ; Döşeme ; Adım sesi alt kata inmez ; Yüzer şap
+cift-cam: Dış ortam ; Isı geri döner ; Low-E kaplama ; Argon dolgu ; Nem alıcı ; Çift cam
+korkuluk: Boşluk en çok 10 cm ; Küpeşte ; Ankraj plakası ; Yatay kayıta çocuk tırmanır ; Korkuluk
+mertek-asik: Mertek ; Ara aşık ; Mahya aşığı ; Damlalık aşığı ; Dikme ; Kuşaklama ; Döşeme ; Yük sırası: örtü, mertek, aşık, dikme, döşeme ; Mertek ve aşık
+mahya: Mahya ; Mahya kiremidi ; Eğim yönü ; Saçak ; Mahya altındaki boşluk çatıyı havalandırır ; Mahya
+osb: Yönlü ahşap yonga ; Sınıf ; Kullanım yeri ; OSB 2 ; Kuru ortam, taşıyıcı ; OSB 3 ; Nemli ortam, çatı ve dış duvar ; OSB
+cati-egimi: Yatay 6,00 m ; Eğimli boy 6,32 m ; %100 eğim 45 derecedir, 90 değil ; Çatı eğimi
+yagmur-olugu: Eğim 1 m’de 3–5 mm ; Oluk ; İniş borusu ; Binadan uzağa ; Yılda 2 kez temizlenir: yaprak dökümünden sonra ve ilkbaharda ; Yağmur oluğu
+linye-sorti: Aydınlatma linyesi ; Priz linyesi ; Sorti ; Pano ; Aydınlatma: 1,5 mm² · 10 A ; Priz: 2,5 mm² · 16 A ; Linye ve sorti
+kacak-akim-rolesi: Giden 5,00 A ; Dönen 4,97 A ; Kaçak 0,03 A ; Cihaz ; Röle ; 30 mA: insan hayatı ; 300 mA: yangın koruma ; Kaçak akım rölesi
+kolektor: Gidiş ; Dönüş ; Debi ayarı ; Her odaya ayrı devre, her devreye etiket ; Kolektör
+yerden-isitma: Boru aralığı 15 cm ; Seramik ; Şap ; Isı yalıtımı ; Isıtma borusu ; Yerden ısıtma
+pis-su-egimi: Boy 5,00 m ; Rögar ; Akış ; Dönüşte 90° yerine 2 adet 45° dirsek ; Pis su borusu eğimi
+basinc-testi: 10 bar ; Test pompası ; Manometre ; Kör tapa ; Borular kapanmadan önce yapılır, fotoğrafı saklanır ; Basınç testi
+rogar: Kapak ; Giriş ; Çıkış daha alçakta ; Akış kanalı ; Dönüşlerde 1 adet ; Rögar
+enerji-kimlik-belgesi: En az tüketen ; En çok tüketen ; Binanın sınıfı ; Enerji kimlik belgesi
+avan-proje: Avan proje ; Kesin proje ; Uygulama ; Kütle, yerleşim ; Ölçü, malzeme ; Detay, imalat ; Değişiklik en ucuz avan proje aşamasında yapılır ; Avan proje
+is-bitirme-belgesi: İŞ BİTİRME BELGESİ ; İşin adı ; Yüklenici ; Sözleşme bedeli ; Kabul tarihi ; Özel sektörde ; sözleşme, fatura, iskân ; Kamu işinde ; kabul tutanağından sonra ; Nerede kullanılır? ; ihalede iş deneyimi ; Son 15 yılın işleri sayılır ; İş bitirme belgesi

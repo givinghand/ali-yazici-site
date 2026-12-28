@@ -255,3 +255,43 @@ seramik-yapistirici: Surcos en un solo sentido ; C2TE ; Código ; Significado ; 
 boya: Enlucido ; Yeso fino ; Imprimación ; 1.ª mano ; 2.ª mano ; 1 litro cubre unos 10 m² por mano ; Deje secar entre manos ; Pintura
 kiremit: Entablado ; Lámina impermeable ; Rastrel ; Mínimo|33 % pendiente ; Con poca pendiente el viento mete la lluvia bajo la teja ; Teja
 parke: hueco de 10 mm ; Rodapié ; Capa de uso: AC4 ; Tablero 8 mm ; Base ; Recrecido ; El suelo se mueve: crece en verano, encoge en invierno ; Parqué
+aderans: Tracción ; Corruga ; El hormigón sujeta la barra ; Longitud de anclaje ; Una barra con barro o aceite no agarra en el hormigón ; Adherencia acero-hormigón
+rotre: El agua se evapora ; Longitud al verter ; Fisura ; En 10 m se acorta unos 3–5 mm ; El curado la frena, la junta guía la fisura ; Retracción del hormigón
+plywood: Cara filmada ; Láminas cruzadas|y encoladas ; Pintura de canto ; forjado ; muro, pilar ; tablero habitual ; Contrachapado de encofrado
+kalip-yagi: Película fina ; Aceite de más ; Antes de la armadura ; Mancha el acero|y el hormigón ; 1 litro cubre unos 30–50 m² de encofrado ; Desencofrante
+tie-rod: Tirante ; Tuerca ; Tubo ; Perfil ; Cara del encofrado ; Empuje del hormigón fresco ; Tirante de encofrado
+teleskopik-dikme: Pasador ; Tuerca de ajuste ; Tubo interior ; Tubo exterior ; Placa base ; Hormigón del forjado ; Puntal metálico
+donati-tahvili: En proyecto 4Ø16 ; En obra 6Ø14 ; 924 ≥ 804: el área basta ; También hacen falta separación y visto bueno del proyectista ; Equivalencia de armaduras
+su-tutucu-bant: Agua del terreno ; Banda ; Junta de hormigonado ; Muro ; Cimentación ; Media banda en el hormigón de abajo y media en el de arriba ; Banda de estanqueidad
+sehpa-donatisi: Pata ; Malla superior ; Malla inferior ; Separador ; Cada 1 m aprox. ; Pata de apoyo para armadura
+beton-pompasi: Pluma ; Manguera final ; Pata de apoyo ; Alcance horizontal ; La pluma mide más|que el alcance ; Bomba de hormigón
+helikopter-perdahi: Aspas giratorias ; Endurecedor ; Hormigón fresco ; Empiece cuando la huella mida 3–5 mm ; Fratasado mecánico
+saha-betonu: Suelo compactado ; Base de zahorra ; Lámina de plástico ; Losa 15–20 cm ; Corte: 1/4 del espesor ; Sin junta, el hormigón elige solo su fisura ; Solera de hormigón
+geotekstil: Tierra ; Grava ; Geotextil ; Pasa el agua ; Quedan finos ; Geotextil
+drenaj-levhasi: Impermeabilización ; Lámina drenante ; El agua baja ; Tubo de dren ; Muro ; Relleno ; Lámina drenante
+topraklama: Pletina galvanizada|30 × 3,5 mm ; Barra|equipotencial ; Cuadro ; Fallo a tierra ; Toma de tierra en cimentación
+temel-vizesi: Replanteo ; Excavar ; Acero ; Inspección ; Verter ; Posición en la parcela ; Nivel y medidas ; Acero y esperas ; Pletina de tierra ; Impermeabilización ; Pasos de tubos ; No se vierte sin aprobación ; Inspección de cimentación
+isi-koprusu: Escapa calor ; Puente cortado ; Humedad,|moho ; Aislamiento ; Frecuente en pilares, vigas, cantos de forjado y balcones ; Puente térmico
+u-degeri: Capa ; Superficies int. y ext. ; Revoco ; Ladrillo ; Aislamiento ; Sin aislar: 1,23 ; Con aislante: 0,40 ; Cuanto menor es U, menos calor se pierde, W/m²K ; Valor U
+derz-dolgu: Junta llena ; Junta a medias ; Junta 2–5 mm ; Adhesivo ; Entra el agua ; En rincones y pie de pared use silicona ; Mortero de juntas
+supurgelik: Rodapié ; Hueco 10–15 mm ; Tarima ; Base ; Fijado|a la pared ; No se clava a la tarima ; Rodapié
+kor-kasa: Premarco ; Tornillo ; Marco de ventana ; Tras el revoco ; La ventana evita el polvo y los golpes de la obra ; Premarco
+self-leveling: Rodillo de púas ; Suelo imprimado ; Alisa la superficie, no corrige el nivel ; Pasta autonivelante
+yuzer-sap: Banda perimetral ; Recrecido ; Lámina ; Aislante acústico y térmico ; Forjado ; Las pisadas se quedan arriba ; Recrecido flotante
+cift-cam: Exterior ; El calor vuelve ; Capa Low-E ; Argón ; Desecante ; Doble acristalamiento
+korkuluk: Máximo 10 cm ; Pasamanos ; Placa de anclaje ; Un niño trepa por barras horizontales ; Barandilla
+mertek-asik: Cabio ; Correa interm. ; Correa cumbrera ; Correa de alero ; Poste ; Riostra ; Forjado ; Carga: cubierta, cabio, correa, poste, forjado ; Cabios y correas
+mahya: Cumbrera ; Teja de cumbrera ; Pendiente ; Alero ; El hueco bajo la cumbrera ventila el tejado ; Cumbrera
+osb: Virutas orientadas ; Clase ; ¿Dónde se usa? ; OSB 2 ; Seco, portante ; OSB 3 ; Húmedo, tejado y pared exterior ; OSB
+cati-egimi: Horizontal 6,00 m ; Inclinada 6,32 m ; 100 % de pendiente son 45 grados, no 90 ; Pendiente de tejado
+yagmur-olugu: Caída 3–5 mm por m ; Canalón ; Bajante ; Lejos del muro ; Limpie 2 veces al año: tras caer la hoja y en primavera ; Canalón
+linye-sorti: Circuito de luz ; Circuito enchufes ; Punto ; Cuadro ; Luz: 1,5 mm² · 10 A ; Enchufes: 2,5 mm² · 16 A ; Circuito y punto eléctrico
+kacak-akim-rolesi: Ida 5,00 A ; Vuelta 4,97 A ; Fuga 0,03 A ; Aparato ; Diferencial ; 30 mA: personas ; 300 mA: incendio ; Interruptor diferencial
+kolektor: Ida ; Retorno ; Caudal ; 1 circuito por estancia, 1 etiqueta por circuito ; Colector
+yerden-isitma: Tubos cada 15 cm ; Baldosa ; Recrecido ; Aislamiento ; Tubo ; Suelo radiante
+pis-su-egimi: Longitud 5,00 m ; Arqueta ; Sentido del agua ; 2 codos de 45° en vez de 1 de 90° ; Pendiente de desagüe
+basinc-testi: 10 bar ; Bomba de prueba ; Manómetro ; Tapón ; Se hace antes de tapar los tubos, guarde la foto ; Prueba de presión
+rogar: Tapa ; Entrada ; Salida más baja ; Canal ; 1 en cada giro ; Arqueta de registro
+enerji-kimlik-belgesi: Gasta menos ; Gasta más ; Clase del edificio ; Certificado energético
+avan-proje: Anteproyecto ; Definitivo ; Ejecución ; Volumen, planta ; Medidas, material ; Detalles, obra ; Cambiar cuesta menos en el anteproyecto ; Anteproyecto
+is-bitirme-belgesi: CERTIFICADO DE FIN DE OBRA ; Obra ; Contratista ; Importe del contrato ; Fecha de recepción ; Obra privada ; contrato, facturas, licencia ; Obra pública ; tras el acta de recepción ; ¿Para qué sirve? ; experiencia en licitaciones ; Cuentan los últimos 15 años ; Certificado de fin de obra

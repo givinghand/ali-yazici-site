@@ -838,5 +838,314 @@
    "tr": "Raf blokları arasından geçen koridor",
    "en": "Passage running through rack blocks"
   }
+ ],
+ "ev-yapim-asamalari": [
+  {
+   "f": "kalip-dikmeleriyle-yukselen-betonarme-bina",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kalıp dikmeleriyle yükselen betonarme bina",
+   "en": "Reinforced concrete building rising on formwork props"
+  },
+  {
+   "f": "cati-iskeleti-kurulan-ev",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Çatı iskeleti kurulan ev",
+   "en": "House with its roof frame going up"
+  }
+ ],
+ "santiye-kurulumu-nasil-yapilir": [
+  {
+   "f": "kusbakisi-betonarme-santiye",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kuşbakışı betonarme şantiye",
+   "en": "Concrete building site seen from above"
+  },
+  {
+   "f": "islak-zeminde-mikser-ve-ekskavator",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Islak zeminde mikser ve ekskavatör",
+   "en": "Mixer truck and excavator on wet ground"
+  }
+ ],
+ "bodrum-su-yalitimi-ve-drenaj": [
+  {
+   "f": "temel-cukurunu-kazan-ekskavator",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Temel çukurunu kazan ekskavatör",
+   "en": "Excavator digging a foundation pit"
+  },
+  {
+   "f": "toprak-yigini-uzerinde-ekskavator",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Toprak yığını üzerinde ekskavatör",
+   "en": "Excavator on a soil heap"
+  }
+ ],
+ "demir-kontrolu-nasil-yapilir": [
+  {
+   "f": "nervurlu-demir-kangali",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Nervürlü demir kangalı",
+   "en": "Coil of ribbed rebar"
+  },
+  {
+   "f": "icinden-bakilan-kolon-donatisi",
+   "w": 1600,
+   "h": 1040,
+   "tr": "İçinden bakılan kolon donatısı",
+   "en": "Column reinforcement seen from inside"
+  },
+  {
+   "f": "radye-donatisi-uzerinde-yuruyen-saha-gorevlisi",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Radye donatısı üzerinde yürüyen saha görevlisi",
+   "en": "Site worker walking on raft reinforcement"
+  }
+ ],
+ "sicak-ve-soguk-havada-beton": [
+  {
+   "f": "doseme-betonunu-yayan-ekip",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Döşeme betonunu yayan ekip",
+   "en": "Crew spreading slab concrete"
+  },
+  {
+   "f": "temel-uzerinde-beton-pompasi-bomu",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Temel üzerinde beton pompası bomu",
+   "en": "Concrete pump boom over a foundation"
+  }
+ ],
+ "duvar-nasil-orulur": [
+  {
+   "f": "harcla-blok-duvar-orulmesi",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Harçla blok duvar örülmesi",
+   "en": "Laying a block wall with mortar"
+  },
+  {
+   "f": "harc-uzerine-tugla-yerlestiren-el",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Harç üzerine tuğla yerleştiren el",
+   "en": "Hand placing a brick on mortar"
+  }
+ ],
+ "cati-cesitleri-ve-egim-hesabi": [
+  {
+   "f": "egimli-catiya-kiremit-doseyen-ekip",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Eğimli çatıya kiremit döşeyen ekip",
+   "en": "Crew laying tiles on a pitched roof"
+  },
+  {
+   "f": "kiremit-cati-ve-mahya",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Kiremit çatı ve mahya",
+   "en": "Clay tile roof and ridge"
+  },
+  {
+   "f": "ahsap-cati-makaslari",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Ahşap çatı makasları",
+   "en": "Timber roof trusses"
+  }
+ ],
+ "ev-elektrik-ve-su-tesisati": [
+  {
+   "f": "sigorta-panosunda-olcum",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Sigorta panosunda ölçüm",
+   "en": "Testing a distribution board"
+  },
+  {
+   "f": "duvar-icinde-acik-su-borulari",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Duvar içinde açık su boruları",
+   "en": "Exposed water pipes inside a wall"
+  }
+ ],
+ "alci-siva-ve-boya-sirasi": [
+  {
+   "f": "celik-malayla-alci-cekilmesi",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Çelik malayla alçı çekilmesi",
+   "en": "Applying plaster with a steel trowel"
+  },
+  {
+   "f": "sivasi-dokulmus-tugla-duvar",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Sıvası dökülmüş tuğla duvar",
+   "en": "Brick wall with fallen plaster"
+  }
+ ],
+ "sap-kac-cm-kac-gunde-kurur": [
+  {
+   "f": "zemini-tamamlanmis-bos-daire",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Zemini tamamlanmış boş daire",
+   "en": "Empty flat with a finished floor"
+  },
+  {
+   "f": "bos-odada-duvar-dibi-ve-zemin",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Boş odada duvar dibi ve zemin",
+   "en": "Wall base and floor in an empty room"
+  }
+ ],
+ "banyo-su-yalitimi-nasil-yapilir": [
+  {
+   "f": "suzgecli-dus-zemini-ve-cam-bolme",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Süzgeçli duş zemini ve cam bölme",
+   "en": "Shower floor with drain and glass screen"
+  },
+  {
+   "f": "cam-dus-bolmeli-beyaz-banyo",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Cam duş bölmeli beyaz banyo",
+   "en": "White bathroom with a glass shower"
+  }
+ ],
+ "seramik-nasil-dosenir": [
+  {
+   "f": "taraklanmis-yapistiriciya-karo-yerlestiren-el",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Taraklanmış yapıştırıcıya karo yerleştiren el",
+   "en": "Hand setting a tile in combed adhesive"
+  },
+  {
+   "f": "buyuk-karo-kapli-banyo",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Büyük karo kaplı banyo",
+   "en": "Bathroom clad in large tiles"
+  }
+ ],
+ "laminat-mi-lamine-parke-mi": [
+  {
+   "f": "baliksirti-ahsap-parke",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Balıksırtı ahşap parke",
+   "en": "Herringbone wood floor"
+  },
+  {
+   "f": "ahsap-dosemeli-bos-oda",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Ahşap döşemeli boş oda",
+   "en": "Empty room with a wooden floor"
+  }
+ ],
+ "yerden-isitma-mi-petek-mi": [
+  {
+   "f": "pencere-altinda-petek",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Pencere altında petek",
+   "en": "Radiator under a window"
+  },
+  {
+   "f": "duvardaki-dijital-oda-termostati",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Duvardaki dijital oda termostatı",
+   "en": "Digital room thermostat on a wall"
+  }
+ ],
+ "pvc-mi-aluminyum-pencere-mi": [
+  {
+   "f": "sari-cephede-2-beyaz-pencere",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Sarı cephede 2 beyaz pencere",
+   "en": "2 white windows on a yellow facade"
+  },
+  {
+   "f": "manzaraya-bakan-ic-pencere",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Manzaraya bakan iç pencere",
+   "en": "Window with a view, from inside"
+  }
+ ],
+ "mantolama-nasil-yapilir": [
+  {
+   "f": "cephe-iskelesi-kurulmus-bina",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Cephe iskelesi kurulmuş bina",
+   "en": "Building with facade scaffolding"
+  },
+  {
+   "f": "yesil-fileyle-ortulu-cephe-iskelesi",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Yeşil fileyle örtülü cephe iskelesi",
+   "en": "Facade scaffolding under green netting"
+  }
+ ],
+ "endustriyel-zemin-betonu": [
+  {
+   "f": "parlak-beton-zeminli-bos-depo",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Parlak beton zeminli boş depo",
+   "en": "Empty warehouse with a glossy concrete floor"
+  },
+  {
+   "f": "yeni-zemini-inceleyen-saha-ekibi",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Yeni zemini inceleyen saha ekibi",
+   "en": "Site team inspecting a new floor"
+  },
+  {
+   "f": "zemin-kaplamasi-suren-ekip",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Zemin kaplaması süren ekip",
+   "en": "Crew coating a floor"
+  }
+ ],
+ "daire-teslim-alirken-kontrol-listesi": [
+  {
+   "f": "parkesi-bitmis-bos-salon",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Parkesi bitmiş boş salon",
+   "en": "Empty living room with a finished floor"
+  },
+  {
+   "f": "teslime-hazir-daire-koridoru",
+   "w": 1600,
+   "h": 1040,
+   "tr": "Teslime hazır daire koridoru",
+   "en": "Hallway of a flat ready for handover"
+  }
  ]
 }

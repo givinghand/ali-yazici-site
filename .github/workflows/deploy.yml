@@ -39,7 +39,9 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm test
       # Derleme, CV PDF'lerini de sitedeki güncel bilgiden üretir (7 dil, kapak + 2 sayfa; scripts/cv-pdf.mjs)
+      # Kurulamazsa yayın durmaz: CV'nin sitedeki son sürümü korunur
       - run: python3 -m pip install --quiet --user --break-system-packages pypdf==6.21.4
+        continue-on-error: true
       - run: npm run build
         env:
           SITE_URL: ${{ steps.pages.outputs.origin }}

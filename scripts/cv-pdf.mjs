@@ -26,8 +26,7 @@ const server = http.createServer((req, res) => {
 await new Promise((r) => server.listen(0, r));
 const base = `http://localhost:${server.address().port}`;
 
-// Yayın sunucusunda kurulu Chrome, yerelde Playwright'ın Chromium'u kullanılır
-const browser = await chromium.launch(process.env.CI ? { channel: 'chrome' } : {});
+let browser;
 const pageCount = (buf) => (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
 const secenekler = [];
 for (let n = EN_COK; n >= EN_AZ; n--) for (const s of OLCEK) secenekler.push([n, s]);
@@ -69,10 +68,37 @@ async function uret(lang) {
   throw new Error(`${file}: en kısa hâliyle bile ${SAYFA} sayfaya sığmıyor; cv.json metinlerini kısaltın`);
 }
 
+// Yayında bir dilin PDF'i üretilemezse sitedeki son sürümü kullanılır; CV yüzünden sitenin yayını durmaz.
+async function yayindakiniAl(lang, hata) {
+  const ad = `Ali_Yazici_CV_${lang.toUpperCase()}.pdf`;
+  const r = await fetch(`${process.env.SITE_URL || 'https://alikyazici.com'}${(process.env.BASE_PATH || '').replace(/\/$/, '')}/cv/${ad}`, { signal: AbortSignal.timeout(30000) });
+  const pdf = Buffer.from(await r.arrayBuffer());
+  if (!r.ok || pdf.subarray(0, 5).toString() !== '%PDF-') throw new Error(`${ad}: üretilemedi, yayındaki sürüm de alınamadı (HTTP ${r.status})`, { cause: hata });
+  fs.writeFileSync(`dist/cv/${ad}`, pdf);
+  console.log(`::warning title=CV güncellenemedi::${ad}: yayındaki son sürüm korundu. ${String(hata.message).replace(/%/g, '%25').replace(/\s*\n\s*/g, ' | ')}`);
+}
+
 try {
-  const diller = fs.readdirSync('dist/cv').filter((d) => fs.existsSync(`dist/cv/${d}/index.html`));
-  await Promise.all(diller.map(uret));
+  let kalan = fs.readdirSync('dist/cv').filter((d) => fs.existsSync(`dist/cv/${d}/index.html`));
+  const hatalar = {};
+  // Geçici aksaklıklar için ikinci kez denenir
+  for (let deneme = 1; deneme <= 2 && kalan.length; deneme++) {
+    try {
+      // Yayın sunucusunda kurulu Chrome, yerelde Playwright'ın Chromium'u kullanılır
+      browser = await chromium.launch(process.env.CI ? { channel: 'chrome' } : {});
+      const sonuc = await Promise.allSettled(kalan.map(uret));
+      sonuc.forEach((r, i) => { if (r.status === 'rejected') hatalar[kalan[i]] = r.reason; });
+      kalan = kalan.filter((_, i) => sonuc[i].status === 'rejected');
+    } catch (e) {
+      for (const l of kalan) hatalar[l] = e;
+    } finally {
+      await browser?.close();
+      browser = undefined;
+    }
+  }
+  // Yerelde hata gizlenmez; yalnız yayında önceki sürüme düşülür
+  if (kalan.length && !process.env.CI) throw hatalar[kalan[0]];
+  await Promise.all(kalan.map((l) => yayindakiniAl(l, hatalar[l])));
 } finally {
-  await browser.close();
   server.close();
 }

@@ -1,7 +1,7 @@
 /* ==========================================================================
    Ana sayfa: Landing.astro, scripts/landing.ts
    Kahraman her ekranda sabitlenir (--lp: 0 → 1, data-ph: 0–3). Yapı kaydırmayla yükselir; başlıktaki
-   Hesapla / Öğren / Uygula kelimeleri sırayla öne çıkar, altında o aşamanın bağlantıları açılır.
+   Öğren / Hesapla / Uygula kelimeleri sırayla öne çıkar, altında o aşamanın bağlantıları açılır.
    Hareket azaltıldığında sabitleme yok; bütün aşamalar alt alta görünür.
    ========================================================================== */
 .lx { --lp: 0; position: relative; height: 260vh; height: 260svh; margin-top: -69px; background: #030912; color: var(--bp-ink) }

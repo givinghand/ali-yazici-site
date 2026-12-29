@@ -17,7 +17,7 @@ export async function ogCards(): Promise<OgCard[]> {
     { key: 'en-tools', kicker: 'Tools', title: 'Engineering calculations in your browser.', sub: 'Cost, progress payments, price escalation — live CBRT and TurkStat data', lang: 'en' },
     { key: 'yazilar', kicker: 'Yazılar', title: 'Saha notları ve maliyet analizleri.', sub: 'Planlama, hakediş, ihale ve kalite üzerine', lang: 'tr' },
     { key: 'en-posts', kicker: 'Posts', title: 'Site notes and cost analysis.', sub: 'On planning, progress payments, tendering and quality', lang: 'en' },
-    { key: 'en', kicker: 'alikyazici.com', title: 'Calculate. Learn. Apply.', sub: 'Free calculators, practical posts, Excel templates and technical papers on construction cost and site management', lang: 'en' },
+    { key: 'en', kicker: 'alikyazici.com', title: 'Learn. Calculate. Apply.', sub: 'Free calculators, practical posts, Excel templates and technical papers on construction cost and site management', lang: 'en' },
     { key: 'sozluk', kicker: 'Sözlük', title: 'İnşaat sözlüğü.', sub: `Temelden iskâna ${TUM.length} terim: tanım, çizim, örnek ve şantiyeden püf noktası`, lang: 'tr' },
     { key: 'en-glossary', kicker: 'Glossary', title: 'Construction glossary.', sub: `${TUM.length} terms from foundation to occupancy permit: meaning, drawing, example and site tip`, lang: 'en' },
     { key: 'sablonlar', kicker: 'Şablonlar', title: 'Ücretsiz inşaat Excel şablonları.', sub: 'Hakediş, günlük rapor, döküm kontrolü, nakit akışı, EVM, ek iş, RFI', lang: 'tr' },

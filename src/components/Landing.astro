@@ -36,13 +36,13 @@ const sabAd = (x: (typeof SABLONLAR)[number]) => x.file.replace('.xlsx', '');
 const sabHref = (x: (typeof SABLONLAR)[number]) => (href(`/sablonlar/${sabAd(x)}`, lang));
 const sab = SABLONLAR.slice(0, 3).map((s) => ({ h: sabHref(s), n: sablonText(s, lang)[0], g: '.xlsx' }));
 const terimSay = TERMS.length + GENEL.length;
-// Kahraman: üç aşama (Hesapla, Öğren, Uygula); her aşamada sitenin ilgili bölümüne bağlantılar
+// Kahraman: üç aşama (Öğren, Hesapla, Uygula); her aşamada sitenin ilgili bölümüne bağlantılar
 const phases = [
-  { w: T('Hesapla', 'Calculate'), d: T('Yapacağınız işe uygun aracı seçin. Hesapta kullanılan fiyatın kaynağını ve tarihini görebilirsiniz.', 'Choose the tool that fits the job. You can see the source and date of each price used.'),
-    links: live.map((x) => ({ h: rh(`/araclar/${x.slug}`), n: toolText(x, lang).name, g: toolText(x, lang).tags[0] })), go: [rh('/araclar'), T('Tüm araçlar', 'All tools')] },
   { w: T('Öğren', 'Learn'), d: T('Merak ettiğiniz konunun yazılarını açın, bilmediğiniz terimin anlamına sözlükten bakın.', 'Open the posts on your topic and look up unfamiliar terms in the glossary.'),
     links: [{ h: rh('/sozluk'), n: T('İnşaat sözlüğü', 'Construction management glossary'), g: `${terimSay} ${T('terim', 'terms')}` },
       ...latest.slice(0, 3).map((p) => ({ h: postHref(p), n: p.data.title, g: konuAd(p.id, lang) }))], go: [rh('/yazilar'), T('Tüm yazılar', 'All posts')] },
+  { w: T('Hesapla', 'Calculate'), d: T('Yapacağınız işe uygun aracı seçin. Hesapta kullanılan fiyatın kaynağını ve tarihini görebilirsiniz.', 'Choose the tool that fits the job. You can see the source and date of each price used.'),
+    links: live.map((x) => ({ h: rh(`/araclar/${x.slug}`), n: toolText(x, lang).name, g: toolText(x, lang).tags[0] })), go: [rh('/araclar'), T('Tüm araçlar', 'All tools')] },
   { w: T('Uygula', 'Apply'), d: T('Önce dosyanın örneğini inceleyin, sonra bir kopyasına kendi projenizin miktarlarını girin.', 'Look at the worked example first, then enter your own project data in a copy.'),
     links: [...sab, ...(pub ? [{ h: pubHref, n: pub.data.title, g: T('Makale', 'Paper') }] : [])], go: [rh('/sablonlar'), T('Tüm şablonlar', 'All templates')] },
 ];
@@ -68,7 +68,7 @@ const ihtiyac = [
 ];
 ---
 <Base lang={lang} description={T('İnşaat maliyetini hesaplayın, hakedişinizi kontrol edin veya metraj, günlük rapor ve iş programı için Excel şablonu indirin.', 'Estimate construction costs, check a progress payment or download Excel templates for take-off, daily reports and work programmes.')} darkTop>
-  <!-- Kahraman: kaydırdıkça yükselen yapı; Hesapla, Öğren, Uygula aşamaları sırayla açılır -->
+  <!-- Kahraman: kaydırdıkça yükselen yapı; Öğren, Hesapla, Uygula aşamaları sırayla açılır -->
   <section class="lx" data-nav-dark data-lx data-ph="0">
     <div class="lx-stick">
       <div class="lx-bg" aria-hidden="true"><i class="lx-a1"></i><i class="lx-a2"></i><span class="lx-grid"></span><span class="lx-spot"></span></div>

@@ -210,7 +210,7 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
   return () => { dongu.dur(); ro.disconnect(); ob.disconnect(); removeEventListener('pointermove', onMove); };
 }
 
-// Sabitli kahraman: kaydırma ilerlemesi --lp (0 → 1) ve etkin aşama data-ph (0: giriş, 1–3: Hesapla, Öğren, Uygula)
+// Sabitli kahraman: kaydırma ilerlemesi --lp (0 → 1) ve etkin aşama data-ph (0: giriş, 1–3: Öğren, Hesapla, Uygula)
 // Aşama düğmeleri doğrudan ilgili konuma götürür; ekran dönünce kalınan aşama korunur.
 const SINIR = [0, 0.12, 0.42, 0.72], HEDEF = [0, 0.26, 0.56, 0.98];
 function heroPin(hx: HTMLElement) {

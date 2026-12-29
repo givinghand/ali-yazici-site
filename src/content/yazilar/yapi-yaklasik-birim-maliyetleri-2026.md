@@ -4,7 +4,7 @@ seo: "2026 yapı yaklaşık birim maliyetleri"
 description: "2026 yapı yaklaşık birim maliyetleri tablosunda yapı grubunu bulun. Alan ve KDV etkisini apartman örneğiyle hesaplayın."
 answer: "Yapınızı tarif eden satırı 3 Şubat 2026 tarihli ve 33157 sayılı Resmî Gazete’deki tebliğde bulun, o satırdaki KDV hariç TL/m² bedelini toplam inşaat alanıyla çarpın. Örnek: 3 katın üzerinde, 21,50 m’ye kadar bir konut III.B grubundadır; 1.500 × 21.050 = 31.575.000 TL. Bu tutar mimarlık ve mühendislik hizmet bedellerinde kullanılır, yapım bütçesi değildir."
 date: 2026-02-27
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [yapı-yaklaşık-maliyeti, birim-maliyet, maliyet, ruhsat, temel-bilgi]
 ---
 
@@ -14,6 +14,11 @@ Mimarlık ve mühendislik hizmet bedellerinde kullanılan tablo, Çevre, Şehirc
 
 Hesabı elle yapmak istemezseniz [yapı yaklaşık maliyet hesaplayıcısı](/araclar/yapi-yaklasik-maliyet) sınıf ve grubu seçip alanı girdiğinizde toplamı, KDV'yi ve EUR karşılığını anında verir.
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Bir yatırımcı aynı büyüklükteki iki yapı için aynı resmî birim bedeli kullanmak istesin. Kullanım amacı ve yükseklik koşulları farklı grupları gerektiriyorsa alanın eşit olması hesabı eşitlemez. Önce tebliğdeki sınıflandırma gerekçesi yazıldığında çarpımın dayanağı belirlenir; piyasa bütçesi ise kendi kapsamı ve güncel fiyatlarıyla ayrıca hazırlanır.</p>
+</aside>
+
 ## Birim maliyet nedir?
 
 Bakanlığın, yapıları karmaşıklığına ve kullanımına göre 5 sınıfa ve gruplara ayırıp her grup için **metrekare başına** belirlediği yaklaşık maliyettir. Rakamlar:
@@ -22,7 +27,7 @@ Bakanlığın, yapıları karmaşıklığına ve kullanımına göre 5 sınıfa 
 - **KDV hariçtir,**
 - arsa bedeli, proje, ruhsat ve harç giderlerini içermez.
 
-Bu bedel piyasa fiyatı ya da teklif değildir; resmî hesaplarda kullanılır. Kasko değer listesi gibi düşünün: arabanızı o fiyata satamazsınız, ama resmî hesap o listeden yürür.
+Bu bedel, tebliğde tanımlanan hizmet hesaplarında kullanılan resmî bir referanstır. Güncel tedarikçi fiyatları ve proje metrajıyla hazırlanan yapım bütçesinden farklı bir amaca hizmet eder.
 
 ## Nerede kullanılır?
 
@@ -81,7 +86,7 @@ Bu sayfa **2026 yılına aittir**; eski tarihli bir hesabı kontrol ederken doğ
 - **Konutta yüksekliğe bakın:** 3 kata kadar, 3 kat dahil, konut III.A; 3 katın üzerinde ve yüksekliği 21,50 m'ye kadar (dahil) konut III.B grubundadır. Daha yüksek konutlar ve karma yapılar üst gruplara çıkar.
 - **Karma yapılarda baskın kullanımı değil, tebliğdeki tanımı esas alın:** Tebliğ bazı karma kullanımları ayrıca tanımlar. Emin değilseniz belediyenin imar müdürlüğüne sorun.
 
-Kargoda 1 gram fazla gelen paketin bir üst tarifeye geçmesi gibi; bir kat ya da birkaç santimetre bütün hesabı değiştirir.
+Sınıflandırma sınırının aşılması, alan değişmese bile uygulanacak birim bedeli değiştirebilir. Kullanım ve yükseklik koşullarını tebliğdeki tam tanımla karşılaştırın.
 
 ## Adım adım örnek hesap
 
@@ -103,7 +108,7 @@ Bu rakam, örneğin proje hizmet bedellerinin hesaplanacağı tabandır. Gerçek
 
 ## Teknik ofis için kısa not
 
-Fizibilite aşamasında kendi maliyet tahmininizi bu tabloyla karşılaştırmak iyi bir alışkanlıktır. Kendi rakamınız belirgin biçimde altındaysa tesisat, dış saha ve genel giderin hesaba girip girmediğini kontrol edin. Ardından [birim fiyat analizi](/yazilar/birim-fiyat-analizi-nasil-yapilir) ve sözleşme süresince enflasyon etkisi için [fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir) yazılarına bakabilirsiniz. Kendi hesabınız çok ucuz çıktıysa sevinmeden önce listede neyi unuttuğunuza bakın; market arabası hafifse çoğu zaman bir şey rafta kalmıştır.
+Fizibilite aşamasında kendi maliyet tahmininizi bu tabloyla karşılaştırmak iyi bir alışkanlıktır. Kendi rakamınız belirgin biçimde altındaysa tesisat, dış saha ve genel giderin hesaba girip girmediğini kontrol edin. Ardından [birim fiyat analizi](/yazilar/birim-fiyat-analizi-nasil-yapilir) ve sözleşme süresince enflasyon etkisi için [fiyat farkı](/yazilar/fiyat-farki-nasil-hesaplanir) yazılarına bakabilirsiniz. Belirgin farkta önce kapsamı, fiyat tarihini ve miktar kabullerini inceleyin.
 
 ## Kaynak
 

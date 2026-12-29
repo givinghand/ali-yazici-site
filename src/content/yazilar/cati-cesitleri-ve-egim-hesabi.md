@@ -4,10 +4,16 @@ seo: "Çatı çeşitleri, çatı eğimi hesaplama ve kiremit metrajı"
 description: "Beşik, kırma, sundurma ve teras çatı farkı, yüzde ve derece eğim hesabı, örneğiyle çatı alanı ve kiremit sayısı."
 answer: "En yaygın çatı çeşitleri beşik, kırma, sundurma ve teras çatıdır. Eğim, yükselmenin yatay mesafeye bölünüp 100 ile çarpılmasıyla bulunur: 5 metrede 1,65 m yükselen çatının eğimi %33’tür. Çatı alanı, plan alanının eğim katsayısıyla çarpımıdır; %33 eğimde katsayı 1,05’tir. Kiremit için çoğunlukla %30–35 ve üzeri eğim istenir."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [çatı, çatı-eğimi, kiremit, metraj, osb]
 ---
 
 Çatı, binanın şemsiyesidir. Şemsiyeyi biraz eğik tutunca su omzunuza değil yana akar; çok yatırınca birikir, çok dikince rüzgâr alır. Çatı eğimi de aynı dengeyi arar.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Çatı kaplaması için sipariş verirken yalnız binanın plandaki alanı kullanılsın. Eğimli yüzeyin gerçek alanı ve kesim kayıpları hesaba katılmadığında malzeme son sırada eksilebilir. Çatı geometrisi, ürünün uygulama koşulları ve detaylar birlikte çıkarıldığında sipariş de teklif de aynı kapsamı anlatır.</p>
+</aside>
 
 ## Çatı çeşitleri
 

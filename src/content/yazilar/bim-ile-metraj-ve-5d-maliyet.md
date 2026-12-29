@@ -4,13 +4,18 @@ seo: "BIM ile metraj ve 5D maliyet"
 description: "Modelden alınan beton hacmini pafta ve sözleşmenin ölçüm kuralıyla karşılaştırın. Poz kodlarıyla 5D maliyet ilişkisini kurun."
 answer: "Çoğu zaman düzeltilmeden geçmez. Modelde tanımlı ölçüm kuralı sözleşmedekiyle uyuşmayabilir; kiriş–döşeme birleşimi, boşluk düşümü ve fire ayrıca kontrol edilir. Modele iş programı bağlanınca 4D, maliyet bağlanınca 5D elde edilir. Önce bir katta model ve pafta miktarını karşılaştırın, fark açıklanınca diğer katlara geçin."
 date: 2026-09-25
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [BIM, 5D, metraj, maliyet, dijital-inşaat]
 ---
 
 Kiriş ve döşeme birleşiminde aynı beton 2 kez ölçülebilir. Önce bir katı seçin. Modelden aldığınız hacmi paftayla ve sözleşmedeki ölçüm kuralıyla karşılaştırın. Farkı açıklayabildiğinizde hesabı diğer katlara uygulayın. Akrabaları sayarken hem annenizin hem babanızın listesine yazdığınız kuzeni düşünün; düğüne bir kişi gelir, siz 2 tabak ayırırsınız.
 
 BIM (Yapı Bilgi Modellemesi), 3 boyutlu yapı modelini miktar, malzeme ve konum bilgisiyle birlikte tutar. Modele iş programı bağlanınca **4D**, maliyet bağlanınca **5D** denir.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Model güncellendiğinde beton miktarının bir önceki rapora göre arttığını düşünün. Farkı doğrudan bütçeye aktarmak yerine değişen elemanlar incelendiğinde bir döşemenin iki kez sayıldığı görülebilir. Model çıktısını pafta ve ölçüm kuralıyla karşılaştırmak, hızlı hesabın yanında güvenilir bir kontrol izi de sağlar.</p>
+</aside>
 
 ## Modelden metraj
 
@@ -43,7 +48,7 @@ A revizyonunda model ile elle ölçüm aynıdır; hata ancak B'de ortaya çıkar
 
 ## Sınıflandırma
 
-Model elemanlarının poz listesine bağlanması için ortak bir **sınıflandırma** gerekir. Her elemana poz kodu ya da maliyet kodu atanırsa, modelden çıkan miktar ilgili pozun [birim fiyatıyla](/yazilar/birim-fiyat-analizi-nasil-yapilir) çarpılabilir. Çarpmadan önce 2 tarafın ölçü birimini karşılaştırın: poz m² ile, model m³ ile çalışıyorsa sonuç anlamsız olur. Marketteki barkod neyse poz kodu da odur; kod yanlışsa kasada domates yerine televizyon okunur.
+Model elemanlarının poz listesine bağlanması için ortak bir **sınıflandırma** gerekir. Her elemana poz kodu ya da maliyet kodu atanırsa, modelden çıkan miktar ilgili pozun [birim fiyatıyla](/yazilar/birim-fiyat-analizi-nasil-yapilir) çarpılabilir. Çarpmadan önce 2 tarafın ölçü birimini karşılaştırın: poz m² ile, model m³ ile çalışıyorsa sonuç anlamsız olur. Yanlış kod eşleşmesi, doğru miktarın yanlış fiyatla değerlendirilmesine neden olabilir.
 
 ## 4D ve 5D
 

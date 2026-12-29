@@ -4,10 +4,16 @@ seo: "Sıcak ve soğuk havada beton dökümü, kür ve kalıp alma"
 description: "Beton için hava kaç derece olmalı, kaç gün sulanır, kalıp ne zaman alınır? Soğuk ve sıcak hava önlemleri tablo hâlinde."
 answer: "Önlem alınmadan beton dökmek için hava sıcaklığının 5 °C ile 30 °C arasında olması uygundur. 5 °C’nin altında ısıtma, örtü ve uygun çimento; 30 °C’nin üzerinde serin saat, gölge ve hızlı kür gerekir. Kür en az 7 gün sürer. Döşeme kalıbı ılık havada yaklaşık 8, kiriş altı ve geniş açıklık 21 gün bekler; asıl ölçüt gün sayısı değil betonun kazandığı dayanımdır."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [beton, kür, kalıp, soğuk-hava, sıcak-hava]
 ---
 
-Beton kurumaz, sertleşir. İçindeki çimento suyla tepkimeye girer ve bu tepkime sıcaklığa çok duyarlıdır. Maya gibi düşünün: ılıkta kabarır, buz gibi mutfakta uyur, kaynar suda ölür.
+Beton kurumaz, sertleşir. İçindeki çimento suyla tepkimeye girer ve bu tepkime sıcaklığa çok duyarlıdır. Sıcaklık, dayanım gelişimini ve korunma ihtiyacını etkiler.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Döküm saati için uygun görünen hava, gün içinde rüzgâr ve sıcaklıkla değişsin. Beton yerleştirilmiş olsa da yüzeyin korunması ve kür koşullarının sürdürülmesi gerekir. Hava verisi, tedarik ve koruma planı birlikte hazırlandığında ekip döküm bittikten sonra malzeme aramak zorunda kalmaz.</p>
+</aside>
 
 ## Sıcaklık tablosu
 
@@ -30,7 +36,7 @@ Taze beton, donmaya karşı koyacak ilk dayanımını kazanana kadar korunmalıd
 - Döküm bitince yüzeyi naylon ve yalıtım örtüsüyle kapatın. Kenar ve köşeler en önce donar.
 - Isıtıcı kullanıyorsanız sıcak hava doğrudan yüzeye üflemesin, kurutur.
 
-**Antifriz** diye satılan katkı betonu donmaz yapmaz, prizi hızlandırır. Paltosuz çocuğa “koş da ısın” demek gibidir; örtü yine gerekir.
+**Antifriz** diye satılan katkı betonu donmaz yapmaz, prizi hızlandırır. Katkı kullanımı, sıcaklık kontrolü ve gerekli korumanın yerine geçmez.
 
 ## Sıcak havada
 

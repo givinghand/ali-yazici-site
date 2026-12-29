@@ -4,7 +4,7 @@ seo: "Kesin hesap ve kabul süreci"
 description: "Geçici kabulde eksik ve kusurları kaydedin. Düzeltme, doğrulama, kesin metraj ve hesap belgelerini ayrı izleyin."
 answer: "Kusur, düzeltme yapıldığında değil kontrol ekibi doğruladığında kapanır; arada kayıt “Giderildi, onay bekliyor” durumunda kalır. Kabul sırası şöyledir: yüklenici kendi eksik listesini çıkarır, kabul heyetinin kaydettiği eksikler giderilir ve doğrulanır, kesin metraj ve kesin hesap dosyası hazırlanır, kesin kabul yapılır. Teminat iadesi için kabul kaydını ve sözleşmedeki diğer iade koşullarını kontrol edin."
 date: 2026-10-09
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [kesin-hesap, geçici-kabul, kesin-kabul, teminat, teknik-ofis]
 ---
 
@@ -12,9 +12,14 @@ Taşeron düzeltmeyi tamamlayabilir. Kontrol ekibi henüz incelemediyse kaydı �
 
 Son imalattan sonra saha ekibi eksikleri giderirken teknik ofis kesin miktarları mutabakata hazırlar. 2 iş aynı haftalarda yürür.
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>İşin son günlerinde iki yıl önce kapanmış bir tesisatın miktarı sorulsun. İmzalı ölçü ve revizyon kaydı düzenli tutulmuşsa dosya açılarak cevap verilir; tutulmamışsa sökülmüş imalatı fotoğraflardan yeniden kurmaya çalışmak gerekir. Kesin hesabın ilk hakedişten itibaren hazırlanması, teslim dönemindeki iş yükünü bu yüzden azaltır.</p>
+</aside>
+
 ## 1. Geçici kabul
 
-İş tamamlanmadan haftalar önce bir **ön kontrol** yapılmalı: proje ve şartnameye göre eksik kalan, kusurlu ya da belgesi tamamlanmamış imalatlar listelenir. Bu listeyi kabul heyetinden önce yüklenici kendisi çıkarmalıdır. Misafir gelmeden önce salona bir de kapıdan bakmak gibi; tozu ev sahibi görürse 5 dakikada alınır, misafir görürse konuşulur.
+İş tamamlanmadan haftalar önce bir **ön kontrol** yapılmalı: proje ve şartnameye göre eksik kalan, kusurlu ya da belgesi tamamlanmamış imalatlar listelenir. Bu listeyi kabul heyetinden önce yüklenici kendisi çıkarmalıdır. Her eksik için konum, sorumlu ve tamamlanma tarihi belirlemek kabul öncesi takibi kolaylaştırır.
 
 Fabrikada test edilip gelen ekipman varsa hangi maddenin sahada yeniden deneneceğini kabulden önce belirleyin; [FAT ve SAT örneği](/yazilar/fat-ve-sat-tekrar-test) bunun için 4 soru verir.
 
@@ -56,7 +61,7 @@ Dosyanın her kaleminde ilgili onay yazısının numarasını verin.
 
 ## 5. Kesin kabul
 
-Kamu işlerinde geçici kabulden sonra bir **garanti (bakım) süresi** başlar; bu süre sonunda kesin kabul yapılır. Teminatın kalanı kendiliğinden ödenmez; kabul kaydını, SGK ve vergi belgelerini ve sözleşmedeki diğer iade koşullarını birlikte kontrol edin. Bu dönemde ortaya çıkan kusurların giderilmesi yüklenicinin sorumluluğundadır. Garanti süresi boyunca bakım ve kusur kayıtlarını tutmak, kesin kabulü hızlandırır. Kapanmayan küçük bir madde yüzünden bekleyen teminat, tek düğmesi eksik diye giyilmeyen ceket gibidir: ceket sizindir, ama dolapta durur.
+Kamu işlerinde geçici kabulden sonra bir **garanti (bakım) süresi** başlar; bu süre sonunda kesin kabul yapılır. Teminatın kalanı kendiliğinden ödenmez; kabul kaydını, SGK ve vergi belgelerini ve sözleşmedeki diğer iade koşullarını birlikte kontrol edin. Bu dönemde ortaya çıkan kusurların giderilmesi yüklenicinin sorumluluğundadır. Garanti süresi boyunca bakım ve kusur kayıtlarını tutmak, kesin kabulü hızlandırır. İade koşullarının tamamlanması, teknik kapanış kadar belge takibinin de sürdürülmesini gerektirir.
 
 ## 6. Kapanış raporu
 

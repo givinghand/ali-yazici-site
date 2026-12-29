@@ -4,13 +4,18 @@ seo: "Kaba inşaat ve yapı yaklaşık maliyeti farkı"
 description: "1.500 m² apartman örneğinde betonarme karkas tahminiyle resmî yaklaşık maliyetin neden farklı çıktığını görün."
 answer: "1.500 m²'lik 5 katlı bir konutta betonarme karkas için tahmin KDV hariç 9.964.411 TL, III.B grubunun 2026 birim bedeliyle bulunan yapı yaklaşık maliyeti 31.575.000 TL'dir. 2 hesap farklı kapsam ve varsayımlara dayanır: ilki yalnızca beton, donatı ve kalıbı, ikincisi bitmiş yapıyı kapsayan hizmet hesabı tabanıdır. Aradaki farktan doğrudan ince iş bütçesi çıkarılamaz."
 date: 2026-12-21
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [kaba-inşaat, yapı-yaklaşık-maliyeti, maliyet, birim-maliyet, teklif]
 ---
 
 1.500 m² örneğinde ilk tutar betonarme karkas için bir tahmin. İkincisi III.B grubunun 2026 birim bedeliyle bulunan hizmet hesabı tabanı. İkisi de KDV hariç. Aradaki farktan doğrudan ince iş bütçesi çıkarılamaz.
 
-2 hesap farklı kapsam ve varsayımlara dayanıyor. Sonuçları karşılaştırmadan önce kapsam tablosuna bakın. Biri arabanın şasisinin fiyatı, öteki anahtar teslim arabanın listedeki bedeli gibi. Farkına bakıp “demek ki koltuklar bu kadar” diyemezsiniz.
+2 hesap farklı kapsam ve varsayımlara dayanıyor. Sonuçları karşılaştırmadan önce kapsam tablosuna bakın. Kapsamı ve hesap dayanağı farklı iki toplamın farkı, tek başına başka bir iş grubunun maliyetini vermez.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>İki teklifin başlığında da “inşaat maliyeti” yazdığını düşünün. Biri yalnız betonarme karkası, diğeri bitmiş yapıya ilişkin resmî hesap tabanını anlatıyorsa tutarların farklı olması beklenir. Kapsamlar yan yana yazılınca aradaki farkın doğrudan ince iş bedeli sayılamayacağı anlaşılır; önce aynı işin karşılaştırılması gerekir.</p>
+</aside>
 
 ## Aynı bina, 2 sonuç
 

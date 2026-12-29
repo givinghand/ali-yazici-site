@@ -4,12 +4,18 @@ seo: "İnşaatta demir kontrolü: kolon, kiriş ve döşeme donatısı"
 description: "Beton dökülmeden önce kolon, kiriş ve döşeme demirinde neye bakılır? Kontrol listesi, bindirme, etriye ve çap değişikliği hesabı."
 answer: "Demir kontrolünde 6 şeye bakılır: çap ve adet, aralık, bindirme yeri ve boyu, etriye sıklaştırması ile 135° kanca, paspayı, temizlik ve sabitlik. Kontrol, paftadan ölçü okunup sahada şerit metreyle doğrulanarak yapılır ve kalıp kapanmadan önce biter. Projedeki çap bulunmuyorsa değişikliğe saha değil proje müellifi karar verir."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [donatı, demir, betonarme, kalite, kontrol-listesi]
 ---
 
-Beton döküldükten sonra içindeki demiri görmenin yolu röntgen ya da kırımdır. O yüzden demir kontrolü, tek şansı olan bir sınav gibidir: soruları önceden bilirsiniz, ama kâğıdı geri isteyemezsiniz.
+Donatının çapı, adedi ve yerleşimi döküm öncesinde erişilebilir durumdadır. Döküm sonrasında inceleme için tarama veya başka değerlendirme yöntemleri gerekebilir. Bu nedenle kontrolü imalat kapanmadan tamamlayıp kayda alın.
 
 Aşağıdaki sıra, elinde pafta ve şerit metre olan herkesin uygulayabileceği bir kontrol sırasıdır.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Dökümden önce kolon donatısının uzaktan düzenli göründüğünü düşünün. Çap, adet, etriye aralığı ve birleşim detayları paftayla karşılaştırılmadan bu görünüş yeterli bir kontrol sayılmaz. Eksik henüz beton gelmeden görüldüğünde projeye uygun düzeltme yapılabilir; üstü kapandıktan sonra aynı konu ayrıca inceleme ve mühendislik değerlendirmesi gerektirir.</p>
+</aside>
 
 ## Demir gelince
 
@@ -36,7 +42,7 @@ Kirişte açıklık ortasında çekme alttadır, mesnette üsttedir. Bu yüzden 
 
 Döşemede kontrol sırası: kısa yön demiri altta mı, aralıklar tutuyor mu, üst demir sehpanın üstünde mi, boşluk kenarında ek demir var mı? 10 aralığı birden ölçüp 10’a bölmek, tek aralık ölçmekten çok daha doğru sonuç verir.
 
-Konsolda ana demir **üsttedir**. Balkonda demiri alta koymak, askıyı ters takmaya benzer; ceket düşer.
+Konsolda ana demir **üsttedir**. Projedeki üst donatı konumunun döküm sırasında da korunması gerekir.
 
 ## Kontrol listesi
 

@@ -6,11 +6,12 @@ venue: "Çalışma metni, AKY Teknik Rapor Serisi"
 series: "AKY-TR-2026-01"
 version: "0.4"
 date: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-29
 finding: "3.000 ton çelik kullanılan, 4 koridorlu örnekte maliyetin %61'i çelik yapıdan geliyor. Bu senaryoda maliyet en çok koridor sayısına ve çelik tonajına duyarlıydı."
 scope: "Teklif öncesi maliyet tahmini. Arsa, radye temel, idari bina, çatı-cephe kaplaması, mühendislik, kâr ve KDV hariç."
 next: "Katsayılar en az 3 tamamlanmış projenin gerçekleşen tutarlarıyla karşılaştırıldığında 0.5 sürümü yayımlanacak."
 changelog:
+  - "0.4 · 29.12.2026 · Dil ve anlatım düzenlendi; ön bütçe kullanımını açıklayan temsili bir örnek eklendi. Hesap yöntemi ve sayısal sonuçlar değişmedi."
   - "0.4 · 21.12.2026 · Örnek senaryo hesap aracının v11 sürümüyle yeniden kuruldu ve 2 sonuç karşılaştırıldı; fiyat tarihi ve kapsam dışı kalemler sabitlendi; tevkifat açıklaması düzeltildi. 22.12.2026'da başlık, özet ve terimler gözden geçirildi; hesap ve sonuçlar değişmedi."
   - "0.3 · 18.12.2026 · İlk yayımlanan metin."
 authors: ["Ali K. Yazıcı"]
@@ -29,6 +30,10 @@ Otomatik depolama ve geri alma sistemleri (*Automated Storage and Retrieval Syst
 Yatırım kararının ilk aşamasında işveren ve yüklenicinin elinde genellikle yalnızca kapasite hedefi, kaba bir yerleşim ve çelik tonajı tahmini bulunur. Bu aşamada tedarikçi tekliflerinin toplanması haftalar sürer; buna karşılık bütçe onayı için kalem bazında savunulabilir bir rakama ihtiyaç vardır. Bu çalışmada az girdiyle çalışan, kırılımı görünen ve her katsayısı izlenebilen bir maliyet modeli kurdum.
 
 Önerilen model, yazarın sitesinde yayımlanan [otomatik depo yatırım bütçesi aracının](/araclar/asrs-anahtar-teslim) ilk sürümünde kullanılan yöntemdir. Bu metin yöntemin gerekçesini, varsayımlarını ve sınırlılıklarını belgeler. Araç o günden beri 17 pozdan 100'ün üzerinde kaleme ayrıntılandırılmıştır; 2 sürümün aynı senaryodaki farkı [v11 ile karşılaştırma](#v11-ile-karşılaştırma) bölümünde verilir.
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Bir yatırımcı kapasite hedefini belirlemiş, tedarikçi teklifleri ise henüz tamamlanmamış olsun. İlk bütçe görüşmesinde tek bir toplam vermek yerine çelik, makine ve saha işlerinin hangi kabullerle hesaplandığı ayrı gösterilebilir. Böylece yeni teklif geldiğinde bütün hesabı baştan kurmak yerine ilgili kalem güncellenir; kapsam dışında bırakılan işler de toplamın yanında görünür kalır.</p>
+</aside>
 
 ## Kapsam ve tanımlar
 

@@ -3,7 +3,7 @@ title: "Bu siteyi neden kurdum?"
 seo: "Bu sitede neler olacak?"
 description: "Şantiyede kullandığım hesapları ve örnek dosyaları neden paylaşıyorum? İlk kez gelenler için araçlar ve yazılar."
 date: 2026-01-09
-updated: 2026-12-28
+updated: 2026-12-29
 tags: [duyuru, yol-haritası]
 ---
 
@@ -12,6 +12,11 @@ Bir işin miktarını sahada ölçüp hakediş dosyasına taşıyana kadar birka
 İstanbul, Doha, Auckland ve İzmir’deki projelerde çalışırken aynı 3 kaydı yan yana tutmam gerekti: sahada ölçülen miktar, harcanan para ve programdaki tarih. Buradaki dosyalar o ihtiyaçtan çıktı. Bu yazı ilk kez 9 Ocak 2026’da yayımlandı; aşağıdaki listeler siteyle birlikte güncelleniyor.
 
 **İlk kez mi geldiniz?** [Yazılar](/yazilar) sayfasında konunuzu seçin: teknik ofis, şantiye, betonarme, çelik ya da otomatik depo. Bilmediğiniz bir terim çıkarsa [sözlüğe](/sozluk) bakın, hesap yapacaksanız [araçları](/araclar) açın.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Bir duvarın ölçüsünü çıkarırken küçük görünen bir fark, teklif ve hakediş aşamasında yeniden karşımıza çıkar. Paftadaki ölçüyü, sahadaki durumu ve ödeme kuralını birlikte izlediğimizde bu farkın nereden geldiğini anlatabiliriz. Buradaki yazılarda da amacım, teknik bilgiyi böyle tanıdık bir işin içinden geçirerek anlaşılır kılmak.</p>
+</aside>
 
 ## Burada neler bulacaksınız
 

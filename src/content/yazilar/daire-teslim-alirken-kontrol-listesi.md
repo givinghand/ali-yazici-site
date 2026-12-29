@@ -4,12 +4,18 @@ seo: "Daire teslim alırken kontrol listesi: 45 madde"
 description: "Sıfır daire teslim alırken duvar, seramik, pencere, su, elektrik ve belge kontrolü. İşaretlenebilir liste ve tutanağa yazılacaklar."
 answer: "Sıfır daireyi gündüz, su ve elektrik açıkken, en az 2 saat ayırarak teslim alın. Oda oda duvar ve zemini, pencere ve kapıları, su basıncını ve giderleri, bütün prizleri deneyin; ortak alanı ve belgeleri kontrol edin. Gördüğünüz her eksiği yeri, fotoğrafı ve giderilme tarihiyle tutanağa yazdırın. Eksik varken “eksiksiz teslim aldım” yazan belgeyi imzalamayın."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [daire-teslimi, kontrol-listesi, eksik-kusur, konut, kalite]
 ---
 
 Anahtar elinize verildiği an herkes gülümser, fotoğraf çekilir ve kimse klozetin sifonuna basmaz. Oysa o 2 saat, evle ilgili en kârlı 2 saatinizdir.
 
 Yanınıza şunları alın: telefon ve şarj aleti, küçük terazi, metre, el feneri, 1 bilye, renkli bant, su şişesi ve kalem.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Teslim günü yeni dairenin temiz ve aydınlık olduğunu düşünün. İlk bakışta fark edilmeyen bir kapı sürtmesi, su akış sorunu veya çalışmayan priz ancak tek tek denendiğinde görünür. Eksikler konumları ve fotoğraflarıyla tutanağa işlendiğinde sonraki görüşme neyin söylendiğini hatırlamaya değil, hangi işin kapatıldığını doğrulamaya ayrılır.</p>
+</aside>
 
 ## Nasıl gezilir?
 

@@ -1033,3 +1033,41 @@ html[dir=rtl] .sn-rail { direction: ltr }
 
 /* ALKAYA adı sitede nerede geçerse geçsin büyük harfle ve kendi yazı tipiyle yazılır: <span class="alkaya">ALKAYA</span> */
 .alkaya { font-family: 'Alkaya', var(--display); font-weight: 400; font-stretch: 100%; letter-spacing: 0; font-kerning: normal }
+
+/* Yalnız yazara ait açıklayıcı anlatılar; teknik alıntı ve tutanaklardan ayrıdır. */
+.anlati {
+  position: relative;
+  margin-block: clamp(26px, 4vw, 42px);
+  padding: clamp(22px, 3vw, 34px);
+  border-inline-start: 4px solid var(--acc-ink);
+  border-radius: 0 12px 12px 0;
+  background: light-dark(#e6eeea, #142722);
+  color: var(--ink);
+  break-inside: avoid;
+}
+.anlati::before {
+  content: 'Bir örnekle düşünelim';
+  display: block;
+  margin-block-end: 12px;
+  color: var(--acc-ink);
+  font: 600 12px/1.4 var(--body);
+  letter-spacing: .06em;
+}
+.anlati p,
+.prose .anlati p,
+.dt-m .anlati p {
+  margin: 0;
+  font-family: Georgia, 'DejaVu Serif', 'Times New Roman', serif;
+  font-size: clamp(20px, 2.3vw, 24px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.65;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+  hyphens: none;
+}
+@media print {
+  .anlati { background: transparent; color: #000; border-color: #555; padding: 12pt; }
+  .anlati::before { color: #333; }
+  .anlati p, .prose .anlati p, .dt-m .anlati p { font-size: 12pt; }
+}

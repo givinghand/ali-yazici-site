@@ -4,10 +4,16 @@ seo: "Yerden ısıtma mı petek mi? Farkı, maliyeti ve boru hesabı"
 description: "Konfor, yakıt, süre ve tamir açısından yerden ısıtma ile petek karşılaştırması. Boru metrajı ve devre sayısı örneği."
 answer: "Evde sürekli yaşanıyorsa, yalıtım iyiyse ve yoğuşmalı kazan ya da ısı pompası varsa yerden ısıtma daha konforlu ve verimlidir. Yazlık, hafta sonu evi ve günde birkaç saat ısıtılan yer için petek daha uygundur, çünkü 15–30 dakikada ısıtır; yerden ısıtmanın şapı ısıtması saatler alır. İlk yatırım yerden ısıtmada daha yüksektir."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [yerden-ısıtma, petek, kolektör, şap, ısıtma]
 ---
 
-Petek çaydanlık, yerden ısıtma fırındaki güveçtir. Biri çabuk ısınır çabuk soğur, öteki ağır ağır gelir ama saatlerce sıcak kalır. Hangisinin iyi olduğu, evde nasıl yaşadığınıza bağlıdır.
+Radyatörlü sistemler ve yerden ısıtma, tepki süresi ve çalışma sıcaklığı bakımından farklılaşır. Uygun seçim; binanın ısı kaybına, kullanım düzenine ve sistem tasarımına bağlıdır.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Akşam birkaç saat kullanılan bir oda ile gün boyu yaşanan bir evin ısıtma beklentisi aynı değildir. İlkinde hızlı tepki, ikincisinde dengeli sıcaklık daha belirleyici olabilir. Sistem seçimini kullanım saatleri, yalıtım ve ısı kaybıyla birlikte yapmak, yalnız ilk yatırım bedeline bakarak verilemeyecek bir kararı açıklığa kavuşturur.</p>
+</aside>
 
 ## Karşılaştırma
 

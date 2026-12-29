@@ -1,6 +1,8 @@
 ---
 // Genel inşaat terimi sayfası: çizim, açıklama, örnek, tablo, adımlar, şantiye püf noktası, sık hata, sorular
 import Detay from './Detay.astro';
+import Anlati from './Anlati.astro';
+import { ANLATILAR } from '../data/anlatilar';
 import Cizim from './Cizim.astro';
 import { GENEL } from '../data/genel';
 import { genelDil } from '../data/genel/dil';
@@ -48,6 +50,7 @@ const trAd = GENEL.find((x) => x.id === id)!.ad.replace(/ \([^)]*\)$/, '');
   <Cizim id={id} lang={lang} />
   <h2>{T('Bilmeniz gerekenler', 'What you need to know')}</h2>
   <p>{t.u}</p>
+  {lang === 'tr' && <Anlati metin={ANLATILAR[id]} />}
   {t.o && <p class="dt-orn"><b>{T('Örnek', 'Example')}</b>{t.o}</p>}
   {t.tab && <><h2>{t.tab.ad}</h2><div class="dt-tw"><table><thead><tr>{t.tab.bas.map((x) => <th scope="col">{x}</th>)}</tr></thead><tbody>{t.tab.sat.map(([a, ...r]) => <tr><th scope="row">{a}</th>{r.map((x) => <td>{x}</td>)}</tr>)}</tbody></table></div></>}
   <h2>{T('Adım adım', 'Step by step')}</h2>

@@ -4,13 +4,18 @@ seo: "Hakediş İngilizce karşılığı: application, certificate, payment"
 description: "Hakediş başvurusu, onayı ve ödemesi İngilizcede 3 ayrı kelimedir. Payment application, certificate ve payment farkını örnek e-postalarla görün."
 answer: "Hayır. Taşeronun gönderdiği dosya payment application, kontrol sonunda ödenecek tutarı gösteren belge payment certificate, paranın yatması payment’tır. Türkçede 3’üne de hakediş denebildiği için çevirmeden önce hangi aşamayı anlattığınızı belirleyin ve sözleşmedeki tanımı kullanın."
 date: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [hakediş, saha-ingilizcesi, payment-application, payment-certificate, RFI, e-posta, sözlük]
 ---
 
 Taşeron dosyasını gönderdi, kontrol ekibi tutarı onayladı, işveren ödemeyi yaptı. 3 olayın İngilizcesi de aynı mı?
 
 Türkçede 3’üne de “hakediş” diyebiliriz: hakediş verildi, hakediş onaylandı, hakediş yattı. İngilizce yazışmada her aşamanın ayrı adı vardır. Yanlış kelime, onaylanmamış bir tutarı onaylanmış gösterebilir. Aşağıdaki yazışmalar temsilîdir. “Kargo yola çıktı”, “kargo şubede” ve “kargo elimde” demek arasındaki farkı düşünün. 3’ü de aynı kutudur, ama yalnız birinde kutuyu açabilirsiniz.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Yurt dışındaki işverene bir hakediş dosyası gönderdiğinizi düşünün. Dosyanın hazırlanması, onaylanması ve ödenmesi aynı kelimeyle anlatılırsa karşı taraf hangi aşamanın kastedildiğini kaçırabilir. Yazışmada başvuru, sertifika ve ödeme aşamaları açıkça ayrıldığında vade görüşmesi de belgenin durumu da daha net yürür.</p>
+</aside>
 
 ## 3 aşama, 3 kelime
 

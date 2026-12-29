@@ -4,13 +4,13 @@ seo: "Ek iş ve yeni birim fiyat süreci"
 description: "Bir ek iş talebinin kapsamını, miktarını ve süre etkisini kaydedin. Yeni birim fiyat önerisini dayanaklarıyla hazırlayın."
 answer: "Önce talebin sözleşmedeki bir poza girip girmediğine bakılır. Girmiyorsa yazılı talimat, ölçü, fotoğraf ve etkilenen paftalar kaydedilir; yeni birim fiyat, sözleşmede ya da uygulanacak mevzuatta yazan yönteme göre analizle önerilir. Bedel ve süre etkisi ayrı izlenir; tutar hakedişe fiyat onayından sonra girer."
 date: 2026-07-10
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [ek-iş, yeni-birim-fiyat, sözleşme, hakediş, teknik-ofis]
 ---
 
 İşveren yeni bir imalat istediğinde önce sözleşmedeki iş tarifini açın. Talebin mevcut poza girip girmediğini, talimat tarihini ve miktarı kaydedin. Bedel ve süre etkisini ayrı izleyin.
 
-Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni talebi sözleşmede bulunmayan bir işi gündeme getirebilir. Aşağıda böyle bir işin tespitten hakedişe kadar izlediği yol var. Lokantada menüde olmayan bir yemek istemek gibi: aşçı yapar, ama fiyatını sofraya gelmeden sormazsanız hesapta sürprizle karşılaşırsınız.
+Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni talebi sözleşmede bulunmayan bir işi gündeme getirebilir. Aşağıda böyle bir işin tespitten hakedişe kadar izlediği yol var. Talimatın kapsamı ve fiyatlandırma usulü, sözleşmedeki onay süreciyle birlikte kayda alınmalıdır.
 
 | Adım | Gereken belge | Süre etkisi |
 |---|---|---|
@@ -18,6 +18,11 @@ Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni
 | 2. Kayıt | Yazılı talimat, tarihli fotoğraf ve ölçü | Bildirim süresi bu tarihte başlayabilir |
 | 3. Fiyat | Metraj, birim fiyat analizi, rayiç kaynakları | Gün sayısı bedelden ayrı satırda |
 | 4. Onay | Onaylı fiyat yazısı | Süre uzatımı kararı ayrı yazıda |
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>İşveren sahada yeni bir bölme duvar istediğinde ekip hemen başlayabilecek durumda olsun. Kapsam, miktar ve fiyatlandırma usulü kayda alınmazsa imalat bittiğinde talebin neyi içerdiği tartışılabilir. Talimat ve onay süreci sözleşmeye uygun biçimde yürütüldüğünde yapılan işin teknik tarifiyle ödeme dayanağı aynı dosyada buluşur.</p>
+</aside>
 
 ## 1. Tespit
 
@@ -69,7 +74,7 @@ Ek iş hangi faaliyeti kaç gün etkiliyor? Bunu güncel [iş programı](/yazila
 
 ## 6. Takip tablosu
 
-Teknik ofiste her ek iş için tek satırlık bir takip tablosu tutulmalı: talimat tarihi, durum (hazırlanıyor, sunuldu, onaylandı, reddedildi), tutar, süre etkisi ve hakedişe girdiği ay. Aynı tablo proje sonunda [kesin hesap](/yazilar/kesin-hesap-ve-kabul-sureci) dosyasına girer. Bakkal defteri küçümsenir, ama bakkal kimin ne kadar borcu olduğunu her zaman bilir.
+Teknik ofiste her ek iş için tek satırlık bir takip tablosu tutulmalı: talimat tarihi, durum (hazırlanıyor, sunuldu, onaylandı, reddedildi), tutar, süre etkisi ve hakedişe girdiği ay. Aynı tablo proje sonunda [kesin hesap](/yazilar/kesin-hesap-ve-kabul-sureci) dosyasına girer. Tek kayıt üzerinden takip, aynı işin talimat ve ödeme durumunun birbirinden kopmasını önler.
 
 Onaylanan tutarın bankaya ne zaman geçtiğini izlemek için [hakediş ve tahsilat tarihleri](/yazilar/hakedis-ve-tahsilat-tarihleri) örneğindeki tabloyu kullanabilirsiniz.
 

@@ -4,15 +4,20 @@ seo: "ASRS standartları: FEM, EN ve VDI rehberi"
 description: "AS/RS şartnamesinde raf toleransları, makine güvenliği ve çevrim süresi için hangi belgelerin kontrol edileceğini inceleyin."
 answer: "AS/RS projelerinde raf hesabı için EN 15512, raf toleransları için EN 15620, deprem tasarımı için EN 16681, istif makinesinin güvenliği için EN 528, çevrim süresi için FEM 9.851, kabul testi ve sistem kullanılabilirliğinin değerlendirilmesi için FEM 9.222 kullanılır. EN Avrupa normu, FEM sektör kılavuzu, VDI ise Alman mühendisler birliğinin yönergesidir; bağlayıcılığı sözleşmedeki atıf belirler."
 date: 2026-12-11
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [AS/RS, FEM, EN 15512, EN 528, standartlar, raf-sistemleri, stacker-crane, otomatik-depo]
 ---
 
-Bir teklifin yanında standart numarası görmek yetmez. Her madde için uygulanacak baskıyı, ölçülecek büyüklüğü, kabul sınırını ve sonucu imzalayacak tarafı yazın. Raf ölçümüyle sistem performans testini ayrı kaydedin. “Usta işi olsun” demek terziye ölçü vermeden takım elbise ısmarlamaya benzer: elbise gelir, ama üstünüze oturup oturmadığını tartışırken elinizde mezura yoktur.
+Bir teklifin yanında standart numarası görmek yetmez. Her madde için uygulanacak baskıyı, ölçülecek büyüklüğü, kabul sınırını ve sonucu imzalayacak tarafı yazın. Raf ölçümüyle sistem performans testini ayrı kaydedin. Kabul ölçütü yazılmadığında standarda yapılan genel atıf, sahadaki anlaşmazlığı çözmeye yetmeyebilir.
 
 Aşağıdaki tablo, otomatik depolama ve geri alma sistemi (**AS/RS**) şartnamelerinde geçen belgeleri iş kalemine göre ayırır; ardından her belgenin kapsamı ve kaynağı gelir.
 
 > Not: Liste Aralık 2026 itibarıyla resmi yayıncı sayfalarından kontrol edilmiştir. Standartlar revize edilir; sözleşmeye yazmadan önce güncel sürümü yayıncıdan doğrulayın.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Bir kabul toplantısında üretici makinenin tek başına ölçülen hızını sunuyor, işletme ise rampadan çıkan paletleri sayıyor olsun. İki taraf farklı sınırları ölçtüğü için aynı testten farklı sonuç çıkarır. Testin başlangıç ve bitiş noktaları, yük koşulları ve duruşların ele alınışı sözleşmede netleştiğinde standart maddesi sahada uygulanabilir bir ölçüte dönüşür.</p>
+</aside>
 
 ## FEM, EN ve VDI farkı
 
@@ -55,7 +60,7 @@ Günlük dille: EN trafik kuralıdır, FEM ise iyi şoförlerin kendi aralarınd
 
 ### EN 15620 — Toleranslar, deformasyonlar ve boşluklar
 
-**Ne işe yarar:** Rafın ne kadar eğri kurulabileceğini, yük altında ne kadar sehim yapabileceğini ve palet ile raf arasında ne kadar boşluk bırakılacağını tanımlar. İstif makinesiyle çalışan tek ve çift derinlikli raflar kapsamdadır. Güncel sürüm **EN 15620:2021**. Kapı kasası gibi düşünün: kapı da kasa da kendi başına düzgün olabilir, ama aradaki pay unutulduysa kapı kapanmaz.
+**Ne işe yarar:** Rafın ne kadar eğri kurulabileceğini, yük altında ne kadar sehim yapabileceğini ve palet ile raf arasında ne kadar boşluk bırakılacağını tanımlar. İstif makinesiyle çalışan tek ve çift derinlikli raflar kapsamdadır. Güncel sürüm **EN 15620:2021**. Raf ve makine toleransları, aralarındaki gerekli boşluklarla birlikte değerlendirilir.
 
 **Önemli ayrıntı:** Standart, istif makinesinin ve zeminin kendi toleranslarını kapsamaz. Zemin ve oturma kriterleri için projede belirtilen ölçüm esaslarını ve geçerli belgeyi şartnameye ayrıca yazın.
 
@@ -140,7 +145,7 @@ Yüksek raflı depolarda sprinkler tasarımında 3 kaynak sık kullanılır:
 - **FM Global veri sayfaları (özellikle DS 8-9):** Sigortacı FM'in raf içi sprinkler kuralları; [ücretsiz erişim](https://www.fm.com/resources/fm-data-sheets)
 - **NFPA 13:** ABD kaynaklı sprinkler standardı; [NFPA 13 sayfası](https://www.nfpa.org/codes-and-standards/nfpa-13-standard-development/13)
 
-Türkiye'de ayrıca **Binaların Yangından Korunması Hakkında Yönetmelik** uygulanır. Hangi kuralın esas alınacağını çoğu zaman **sigorta şirketi** belirler; bu karar raf yerleşimini ve raf içi sprinkler maliyetini doğrudan değiştirdiği için teklif aşamasında netleşmelidir. Maliyete etkisi [koridor karşılaştırması yazısında](/yazilar/asrs-depo-maliyetini-ne-belirler). Bu kararı sona bırakan, duvarı boyadıktan sonra tesisatçı çağıran ev sahibine benzer.
+Türkiye'de ayrıca **Binaların Yangından Korunması Hakkında Yönetmelik** uygulanır. Hangi kuralın esas alınacağını çoğu zaman **sigorta şirketi** belirler; bu karar raf yerleşimini ve raf içi sprinkler maliyetini doğrudan değiştirdiği için teklif aşamasında netleşmelidir. Maliyete etkisi [koridor karşılaştırması yazısında](/yazilar/asrs-depo-maliyetini-ne-belirler). Geç verilen karar, tamamlanan tasarımın ve teklif kapsamının yeniden düzenlenmesini gerektirebilir.
 
 ## Şartname için 5 öneri
 

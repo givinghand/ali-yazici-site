@@ -4,7 +4,7 @@ seo: "ASRS nedir? Otomatik depo, en basit haliyle"
 description: "Otomatik depoda bir paletin girişten raf gözüne yolunu izleyin. WMS, WCS, konveyör ve istif makinesinin görevlerini öğrenin."
 answer: "AS/RS (ASRS), otomatik depolama ve geri alma sistemidir: ürünü rafa koyma ve raftan alma işini forklift yerine raylı istif makineleri ya da mekikler yapar. Temel parçaları yüksek raf, istif makinesi, konveyörler ve depo yazılımıdır. Dar koridorla aynı arsaya daha çok palet sığar ve manuel taşıma ihtiyacı azalır; arıza, bakım ve beklemeler ise sistemin kullanılabilirliğini etkiler."
 date: 2026-11-13
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [AS/RS, otomatik-depo, stacker-crane, depo, temel-bilgi]
 ---
 
@@ -12,9 +12,14 @@ Girişte paletin kimliği okunur. Depo yazılımı uygun adresi seçer. Konveyö
 
 Bu düzenin adı **otomatik depolama ve geri alma sistemi (AS/RS)**; İngilizcesi *Automated Storage and Retrieval System*, aramalarda ASRS olarak da geçer.
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Sabah sevkiyatında aynı anda çok sayıda sipariş açıldığını düşünün. Raflarda yeterli yer bulunmasına rağmen paletler çıkışta bekliyorsa sorun depolama hacminde olmayabilir. Bir paletin girişten sevkiyata kadar geçtiği noktalar izlendiğinde beklemenin nerede oluştuğu görülür; çözüm de daha büyük depo yerine doğru noktadaki kapasite artışı olabilir.</p>
+</aside>
+
 ## Önce normal bir depo
 
-Klasik bir depoda raflar vardır, aralarında koridorlar vardır. Forklift operatörü paleti alır, koridora girer, çatalı kaldırır ve paleti rafa koyar. Ürün istendiğinde paleti yine forklift getirir. Mahalle bakkalı da böyle çalışır: aradığınız şeyin yerini raf değil, bakkalın kendisi bilir. Bakkal o gün hastaysa işiniz uzar.
+Klasik bir depoda raflar vardır, aralarında koridorlar vardır. Forklift operatörü paleti alır, koridora girer, çatalı kaldırır ve paleti rafa koyar. Ürün istendiğinde paleti yine forklift getirir. Adresleme ve stok takibinin nasıl yürütüldüğü işletmenin kayıt düzenine bağlıdır.
 
 Bu düzende 3 sınır vardır:
 
@@ -24,7 +29,7 @@ Bu düzende 3 sınır vardır:
 
 ## AS/RS neyi çözer?
 
-AS/RS'de raflar **30–40 metreye** kadar yükselebilir. Koridorda forklift yerine raya bağlı bir istif makinesi (stacker crane) çalışır. İleri-geri ve yukarı-aşağı hareket eder; dönmesi gerekmediği için koridor dardır. Bilgisayar hangi paletin nerede olduğunu bilir ve makineye "3. koridor, 47. sütun, 18. kat" der. Makine gider, alır, getirir. Kısacası depoya bir koordinat sistemi ve hiç yorulmayan bir postacı vermiş olursunuz.
+AS/RS'de raflar **30–40 metreye** kadar yükselebilir. Koridorda forklift yerine raya bağlı bir istif makinesi (stacker crane) çalışır. İleri-geri ve yukarı-aşağı hareket eder; dönmesi gerekmediği için koridor dardır. Bilgisayar hangi paletin nerede olduğunu bilir ve makineye "3. koridor, 47. sütun, 18. kat" der. Makine gider, alır, getirir. Böylece fiziksel hareket, kayıtlı bir adres ve görev üzerinden yönetilir.
 
 Aynı arsaya daha fazla palet sığar, manuel taşıma ihtiyacı azalır ve her paletin adresi kayıtlıdır. Arızalar, bakımlar ve beklemeler sistemin kullanılabilirliğini etkiler.
 
@@ -51,7 +56,7 @@ Aynı arsaya daha fazla palet sığar, manuel taşıma ihtiyacı azalır ve her 
 
 ## Kaç makine gerekir?
 
-Raf kaç palet saklayacağınızı, çevrim süresi ise saatte kaç palet hareket ettireceğinizi belirler. Örnek: depoya saatte 75 palet giriyor, 75 palet çıkıyor; toplam 150 hareket. Bir makine saatte 25 çift çevrim yapıyorsa 50 palet taşır. Makinenin zamanının %85'ini verimli kullandığını kabul edelim: 150 ÷ (50 × 0,85) = 3,5, yani en az **4 makine**. Depoyu şişe, makineyi de şişenin ağzı gibi düşünebilirsiniz. Şişe ne kadar büyük olursa olsun, suyun ne hızla akacağını ağzı söyler.
+Raf kaç palet saklayacağınızı, çevrim süresi ise saatte kaç palet hareket ettireceğinizi belirler. Örnek: depoya saatte 75 palet giriyor, 75 palet çıkıyor; toplam 150 hareket. Bir makine saatte 25 çift çevrim yapıyorsa 50 palet taşır. Makinenin zamanının %85'ini verimli kullandığını kabul edelim: 150 ÷ (50 × 0,85) = 3,5, yani en az **4 makine**. Depolama kapasitesiyle saatlik hareket kapasitesi bu nedenle ayrı ayrı kontrol edilmelidir.
 
 Aynı depoda 55.000 palet için 6 koridor gerekiyorsa bu yerleşimde 6 koridor için 6 makine gerekir. Sonra yoğun saatteki talebin karşılanıp karşılanmadığı kontrol edilir: 6 × 50 × 0,85 = 255 hareket, 150 hareketlik talebin üzerindedir. Tersi durumda, yani az palet ve çok hareket varsa, hız için koridor eklemek gerekir. Her ek koridorun bütçeye etkisi [6 ve 8 koridor karşılaştırmasında](/yazilar/asrs-depo-maliyetini-ne-belirler#6-ve-8-koridor).
 
@@ -74,7 +79,7 @@ Aynı depoda 55.000 palet için 6 koridor gerekiyorsa bu yerleşimde 6 koridor i
 - Soğuk hava, ilaç ya da gıda gibi kontrollü ortam gerekiyor mu?
 - Hatalı sevkiyatın maliyeti yüksek mi?
 
-Az sayıda paleti ara sıra hareket ettiren bir depo için klasik raf ve forklift çoğunlukla daha ekonomiktir. Günde 3 kere çay demleyen eve çay ocağı kurulmaz.
+Az sayıda paleti ara sıra hareket ettiren bir depo için klasik raf ve forklift çoğunlukla daha ekonomiktir. Yatırım kararı kapasite ihtiyacı ve işletme maliyetleriyle birlikte değerlendirilmelidir.
 
 ## Bütçeyi ne büyütür?
 

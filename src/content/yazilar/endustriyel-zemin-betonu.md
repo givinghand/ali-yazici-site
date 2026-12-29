@@ -4,10 +4,16 @@ seo: "Endüstriyel zemin betonu: kalınlık, derz ve düzgünlük"
 description: "Depo, fabrika ve otoparkta saha betonu kaç cm olur, derz kaç metrede ve ne zaman kesilir, yüzey sertleştirici ne kadar gider?"
 answer: "Endüstriyel zemin betonunda kalınlık yüke göre hesaplanır; hafif depoda 15, forkliftli ve raflı depoda 18–25 cm yaygındır. Derz aralığı donatısız plakta kalınlığın 24–36 katıdır, derinliği kalınlığın 1/4’ü kadar olur ve döküm sonrası çoğunlukla 4–12 saat içinde kesilir. Raf yüksekliği arttıkça yüzey düzgünlüğü, kalınlık kadar önemli hâle gelir."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [saha-betonu, endüstriyel-zemin, depo, derz, yüzey-sertleştirici]
 ---
 
 Depoda en çok çalışan makine forklift değil, zemindir. Günde yüzlerce geçişi taşır ve arızalandığında üstündeki her şey durur. Buna karşılık çoğu işte bütçenin en son konuşulan kalemidir.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Depo zemini dökülmeden raf ayaklarının ve derzlerin ayrı ekiplerce planlandığını düşünün. Bir derz raf ayağının altına geldiğinde iki çizim kendi içinde doğru olsa da uygulamada sorun oluşabilir. Raf yerleşimi, derz planı ve kullanım yükleri aynı paftada kontrol edildiğinde bu çakışma beton dökülmeden çözülür.</p>
+</aside>
 
 ## Katmanlar
 
@@ -35,7 +41,7 @@ Belirleyici olan toplam yük değil, tek noktaya binen yüktür. Raf ayağında 
 
 ## Derz planı
 
-Beton kururken kısalır. Ya siz düz bir çizgi seçersiniz ya da o kendi yolunu çizer; çikolata tabletindeki kertikler gibi, kırılacağı yer baştan bellidir.
+Betondaki rötre ve kısıtlanma çatlak oluşumuna yol açabilir. Derz yerleri, donatı ve uygulama yöntemi proje koşullarına göre birlikte belirlenmelidir.
 
 - **Aralık:** 15 cm plakta 24–36 × 15 = 3,6–5,4 m
 - **Derinlik:** 15 ÷ 4 = 3,75 cm, yaklaşık 4 cm

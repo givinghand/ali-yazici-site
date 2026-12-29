@@ -4,10 +4,16 @@ seo: "Bodrum su yalıtımı ve temel drenajı nasıl yapılır?"
 description: "Temel yalıtımı, su tutucu bant ve drenaj birlikte nasıl çalışır? Yapım sırası, malzeme seçimi ve su alan bodrumun onarımı."
 answer: "Bodrum genellikle 3 yerden su alır: temel ile perdenin birleştiği derz, boru geçişleri ve kalıp gergi delikleri. Kuru bodrum için temel altı ve perde dışı kesintisiz yalıtılır, derze su tutucu bant konur, temel çevresindeki su drenaj borusuyla uzaklaştırılır. Yalıtım suyu durdurur, drenaj basıncını düşürür; biri ötekinin yerine geçmez."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [su-yalıtımı, drenaj, bodrum, temel, membran]
 ---
 
 Su sabırlıdır. Binanın çevresinde yıllarca bekler ve bıraktığınız tek boşluğu bulur. Bodrumdaki nemin nedeni çoğu zaman yalıtım malzemesinin kötü olması değil, 2 malzemenin birleştiği yerin unutulmasıdır.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Bodrum perdesindeki yalıtım kontrol edilmiş, dolguya geçilecek olsun. Koruma tabakası ve drenajın çıkış noktası gözden kaçarsa tamamlanan yalıtım dolgu sırasında zarar görebilir veya su yapı çevresinde birikebilir. Dolgu öncesindeki ortak kontrol, toprağın altında kalacak ayrıntıları son kez görünür kılar.</p>
+</aside>
 
 ## Su nereden girer?
 
@@ -69,7 +75,7 @@ Bina bitmişse dıştan kazmak zordur, bu yüzden önce kaynak bulunur. Yağmurd
 - Duvar içten kristalize harçla kaplanır.
 - Oluk iniş borularının suyu bina dibine değil uzağa verilir.
 
-Nemli duvarı alçıpanla kapatmak, tenceredeki taşmayı kapağı bastırarak durdurmaya benzer. Görüntü düzelir, su arkada çalışmaya devam eder.
+Nemli duvarı kaplamak kaynağı ortadan kaldırmaz. Önce suyun giriş yolu belirlenmeli, ardından uygun yalıtım veya drenaj çözümü değerlendirilmelidir.
 
 ## Sık yapılan hatalar
 

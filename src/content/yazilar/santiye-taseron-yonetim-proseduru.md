@@ -4,7 +4,7 @@ seo: "Şantiye taşeron yönetim prosedürü"
 description: "Taşeronun iş kapsamını belirleyin. İlerleme takibini, ödeme belgelerini ve işçi ücretlerine ilişkin kontrolleri ayrı yürütün."
 answer: "Taşeron takibi, tarafların işe başlamadan sorumlulukları ve kayıt düzenini belirlemesine dayanır: hangi imalatı kimin yapacağı, miktarın nasıl ölçüleceği ve hangi belgelerin teslim edileceği yazılır. İlerleme sorunu, ticari uyuşmazlık ve işçi ücretleri ayrı yollardan izlenir. Kapanışta kesin hesap, borç belgeleri ve teminat iadesi birlikte kontrol edilir."
 date: 2026-12-19
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [taşeron, sözleşme, hakediş, teminat, saha-yönetimi]
 ---
 
@@ -13,6 +13,11 @@ Taşeron yönetimi, aslında elinizde doğru zamanda oynayacağınız birkaç ko
 İş başlamadan hangi imalatı kimin yapacağını, miktarın nasıl ölçüleceğini ve hangi belgelerin teslim edileceğini yazılı hale getirin. İlerleme sorunu, ticari uyuşmazlık ve işçi ücretleri için ayrı takip yolları kurun.
 
 Aşağıdaki örnek düzen, sözleşme hazırlığından kesin hesap ve teminat iadesine kadar bütün aşamaları ve onaylı alt taşeronları kapsar.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Taşeronun eksik yaptığı bir imalat için sözlü uyarı verildiğini düşünün. Düzeltmenin kapsamı, sorumlusu ve son tarihi kaydedilmezse bir sonraki toplantıda aynı konu yeniden açılır. Sözleşmeye uygun bildirim ve takip düzeni kurulduğunda beklenti herkes için görünür olur; sonraki işlem de belgelenmiş sürece dayanır.</p>
+</aside>
 
 ## Bir sayfalık özet
 
@@ -33,7 +38,7 @@ Karar ve ödeme adımlarının her biri sözleşmede bir maddeye dayanmalıdır;
 
 Gecikme, kapsam farkı, işin durması ya da ücret ödenmemesi halinde ne yapılacağı sözleşmede ve eklerinde önceden yazılıysa taraflar aynı usulü izler.
 
-İş ilerledikçe kalan bölümün başka bir ekiple tamamlanması güçleşir. Bu yüzden teminat, hakediş kesintisi, belge listesi ve işin üçüncü kişiye tamamlatılması gibi hükümler sözleşme imzalanmadan görüşülür ve oranları kalan iş maliyetine göre belirlenir. Evinizi boyatırken paranın tamamını ilk gün verirseniz son odanın ne zaman biteceğini ancak boyacı bilir. Şantiyede de durum farklı değildir.
+İş ilerledikçe kalan bölümün başka bir ekiple tamamlanması güçleşir. Bu yüzden teminat, hakediş kesintisi, belge listesi ve işin üçüncü kişiye tamamlatılması gibi hükümler sözleşme imzalanmadan görüşülür ve oranları kalan iş maliyetine göre belirlenir. Ödeme ve teminat düzeni, tamamlanan işin yanında kalan yükümlülükler de dikkate alınarak kurulmalıdır.
 
 ![Yazılı güvenceler kurulduğunda ve kurulmadığında sözleşme güvencesinin iş ilerledikçe değişimi](/yazilar/taseron/guvence-egrisi-tr.svg)
 
@@ -231,7 +236,7 @@ Haftalık değerlendirmede aşağıdaki göstergeler puanlanır; 2 veya daha faz
 | Ustabaşı / yetkili | Stabil | Değişim oldu | Telefon açılmıyor, yetkili sahaya gelmiyor |
 | Açık NCR sayısı | Az, kapanıyor | Birikiyor | Kapanmıyor, ihtara dönüşüyor |
 
-Kırmızı göstergelerde B planı devreye alınır: yedek taşeron havuzundan ilgili iş paketi için güncel teklif ve müsaitlik teyidi alınır. Kritik iş paketlerinde mümkünse 2 ayrı taşeronla çalışarak tek kaynağa bağımlılığı azaltın. Yedek lastik gibi: çoğu zaman bagajda durur, ama lastik patladığında aramaya başlamak için geçtir.
+Kırmızı göstergelerde B planı devreye alınır: yedek taşeron havuzundan ilgili iş paketi için güncel teklif ve müsaitlik teyidi alınır. Kritik iş paketlerinde mümkünse 2 ayrı taşeronla çalışarak tek kaynağa bağımlılığı azaltın. Alternatif kapasitenin önceden bilinmesi, sorun çıktığında uygulanabilir seçeneklerin hızla değerlendirilmesini sağlar.
 
 ## 9. Bildirim adımları
 

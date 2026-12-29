@@ -8,7 +8,11 @@ tags: [hakediş, maliyet]   # kategori ayrıca src/data/kategoriler.ts → YERLE
 draft: true         # yayınlamak için false yapın veya silin
 ---
 
-Giriş paragrafı.
+Giriş paragrafı. Yayın dili için `docs/yayin-dili.md` dosyasını esas alın.
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Konuya özgü kısa bir durum anlatın: sorun nasıl fark edildi, hangi bilgi kontrol edildi ve bu kontrol verilecek kararı nasıl etkiledi? Temsili bir örneği yaşanmış kişisel deneyim gibi sunmayın.</p>
+</aside>
 
 ## Ara başlık
 

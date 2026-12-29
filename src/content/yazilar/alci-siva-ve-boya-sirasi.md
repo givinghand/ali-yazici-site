@@ -4,10 +4,16 @@ seo: "Alçı sıva hesaplama, kuruma süresi ve boya sırası"
 description: "1 m² alçı sıvaya kaç kg gider, kaç günde kurur, boya kaç kat atılır? Örnek daire hesabı, sıva çatlakları ve çözümleri."
 answer: "Makine alçısında 1 cm kalınlık için m²’ye yaklaşık 10–12 kg malzeme gider. 350 m² duvar ve tavanda, 1,5 cm kalınlıkla 350 × 15 ≈ 5.250 kg, yani 35 kg’lık 150 torba gerekir; %5 fire ile 158 torba. Alçı sıva havalandırılan ortamda 1 cm için yaklaşık 1 haftada kurur. Boya, astar ve en az 2 kat olarak, sıva kuruduktan sonra atılır."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [alçı-sıva, sıva, boya, metraj, ince-işler]
 ---
 
 Duvarın makyajı boya, cildi sıvadır. Cilt nemliyse makyaj akar; alçı kurumadan atılan boyanın başına gelen de budur.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Bir dairede boya ekibi pazartesi işe başlayacak olsun. Duvarın yüzeyi açık renk görünse de ölçümde nemin hâlâ yüksek olduğu anlaşılıyor. Boyayı takvime yetiştirmek için uygulamak yerine kuruma koşulları düzeltilip yeniden ölçüm yapıldığında, birkaç günlük bekleme sonradan bütün duvarı kazıyıp boyama işini önlüyor.</p>
+</aside>
 
 ## Hangi sıva nereye?
 
@@ -49,7 +55,7 @@ Makineye verilen su, hortumun ucundaki kıvamdan anlaşılır. Duvarda kayıyors
 
 Kural olarak 1 cm için yaklaşık 7 gün; soğuk ve kapalı ortamda 2 katına çıkar. 1,5 cm sıva ılık ve havalanan evde 10–14 günde boyaya gelir.
 
-Elle dokunmak yanıltır. Duvara 50 × 50 cm naylonu bantla yapıştırın, ertesi gün içi buğulandıysa bekleyin. Isıtıcıyı duvarın dibine koyup hızlandırmak yüzeyi kurutur, içi ıslak kalır; dışı yanık içi çiğ kek gibi.
+Yüzeyin elle kuru hissedilmesi boya uygulaması için tek başına yeterli değildir. Nem durumunu ürünün uygulama koşullarına uygun yöntemle kontrol edin. Yoğun yerel ısıtma yüzeyi hızla kuruturken iç kısımlardaki nemin sürmesine neden olabilir.
 
 ## Boya sırası
 

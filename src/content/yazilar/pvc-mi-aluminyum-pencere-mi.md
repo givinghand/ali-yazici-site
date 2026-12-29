@@ -4,10 +4,16 @@ seo: "PVC mi alüminyum mu? Pencere seçimi ve montajı"
 description: "PVC ve alüminyum pencerenin ısı, ses, ömür ve ölçü farkı; cam seçimi, ölçü alma ve montajda su alan yerler."
 answer: "Isı yalıtımı ve bütçe öncelikliyse çok odacıklı PVC, büyük açıklık ve ince profil isteniyorsa ısı yalıtımlı alüminyum uygundur. Yalıtımsız alüminyum yalnız ısıtılmayan yerde kullanılır. Pencerenin ısı performansının büyük kısmını cam belirler: 4+16+4 Low-E argonlu cam çoğu konut için yeterlidir. En sık su alma nedeni malzeme değil, denizlik ve kenar birleşimidir."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [pencere, pvc, alüminyum, cam, montaj]
 ---
 
 Pencereciye “en iyisi hangisi” diye sorarsanız, sattığını söyler. Doğru soru şudur: açıklık kaç metre, cephe hangi yöne bakıyor, kenarını kim, neyle kapatacak?
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Aynı pencere boşluğu için gelen iki teklifte yalnız profil adı yazsın. Cam dizilimi, açılım, sızdırmazlık ve montaj kapsamı farklıysa fiyat farkını tek başına malzemeyle açıklamak mümkün olmaz. İhtiyaçlar ortak bir tarifte toplandığında teklif karşılaştırması da teslim kontrolü de aynı ölçüte dayanır.</p>
+</aside>
 
 ## PVC ve alüminyum farkı
 
@@ -38,7 +44,7 @@ Pencereciye “en iyisi hangisi” diye sorarsanız, sattığını söyler. Doğ
 | Cadde | Ses | Farklı kalınlıkta 2 cam, lamine |
 | Zemin kat, yere inen cam | Kırılınca dağılmaması | Lamine ya da temperli |
 
-Ses için camların kalınlığını farklı seçmek işe yarar: 4+16+4 yerine 6+16+4. Aynı kalınlıktaki 2 cam aynı sesi birlikte geçirir; koro gibi, tek ses olurlar.
+Ses performansını yalnız cam kalınlığına bağlamayın. Asimetrik cam dizilimi, lamine katman, doğrama sızdırmazlığı ve montaj birlikte etkilidir; istenen performansı ürünün doğrulanmış verileriyle değerlendirin.
 
 ![Çift camın kesiti ve ısı kontrol kaplaması](/sozluk/cift-cam.svg)
 

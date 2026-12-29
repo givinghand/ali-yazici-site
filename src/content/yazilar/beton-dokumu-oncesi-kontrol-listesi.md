@@ -4,13 +4,18 @@ seo: "Beton dökümü öncesi kontrol listesi"
 description: "Kalıp, donatı, tesisat geçişleri ve beton sevkiyatını döküm öncesi kontrol edin. Açık maddeleri ve onayları formda izleyin."
 answer: "Dökümden önce kalıbın ölçü, kot ve sağlamlığı; donatının çap, adet, aralık ve bindirmeleri; paspayı; gömülü tesisat ve ankrajlar; temizlik; beton sınıfı, miktarı ve sevkiyatı; pompa, vibratör ve ekip; hava durumu ve kür planı kontrol edilir. Her kontrol bölge, geçerli pafta ve varsa uygunsuzluğun nasıl kapatıldığı ile kaydedilir. Dökümü başlatma kararını projede yetkilendirilen kişi verir; formdaki durum hücresi onay yerine geçmez."
 date: 2026-03-31
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [kalite, beton, betonarme, kontrol-listesi, şantiye-yönetimi]
 ---
 
 Pompa sahaya geldiğinde tesisat geçişlerinden biri hâlâ açıksa döküm kararı kime ait? Formda yalnız işaret kutusu bulunması yetmez. Kontrol edilen bölgeyi, geçerli paftayı ve uygunsuzluğun nasıl kapatıldığını kaydedin.
 
 Beton döküldükten sonra fark edilen bir uygunsuzluğun nasıl giderileceğine yetkili teknik ekip karar verir; aşağıdaki sıra, o karara gerek kalmadan eksikleri görmek içindir. Beton affetmez ve beklemez. Döküldükten sonra “bir dakika, şurayı düzeltelim” diyebileceğiniz bir tuşu yoktur.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Pompa sahaya kurulmuş, ilk mikser kapıya yaklaşmış olsun. Bu sırada bir tesisat geçişinin eksik olduğu görülürse ekip hem bekleme baskısıyla hem düzeltme ihtiyacıyla karşılaşır. Kontrol noktaları dökümden önce kapatıldığında aynı eksik daha sakin bir anda çözülür; döküm günü de onay aramakla değil, yerleştirme ve kalite kontrolüyle geçirilir.</p>
+</aside>
 
 ## Neden bir liste?
 
@@ -76,7 +81,7 @@ Paspayı donatının montudur. İnce kalırsa demir üşümez ama paslanır, pas
 - Sıcak havada nemli kür, soğuk havada koruma örtüsü ve ısıtma planı hazır mı?
 - Kür süresi ve sorumlusu belli mi?
 
-Taze betonu yeni doğmuş bebek gibi düşünün: ilk günlerdeki bakım, sonraki yılların sağlığını belirler. Kür dediğimiz şey de betonu susuz bırakmamaktır.
+Kür, betonun gelişimi için gerekli nem ve sıcaklık koşullarının korunmasıdır. Yöntem, süre ve sorumluyu döküm öncesinde belirleyin; kontrolü yerleştirme bittikten sonra da sürdürün.
 
 ## 9. Numune ve kayıt
 

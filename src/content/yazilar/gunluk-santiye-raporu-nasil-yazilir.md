@@ -4,7 +4,7 @@ seo: "Günlük şantiye raporu nasıl yazılır?"
 description: "2 vardiyaya katılan personeli bir kez sayın. Beklemeleri, günlük imalatı ve teslimatları örnek saha raporunda izleyin."
 answer: "Vardiya toplamlarından 2 vardiyada da çalışanlar bir kez düşülür: gündüz 18, akşam 10 ve ortak 4 kişi varsa sahada 24 farklı kalıpçı vardır. Günlük rapor; hava durumu, ekip ve ekipman sayısı, bölge bölge imalat, gelen malzeme, talimat, kontrol, bekleme ve fotoğrafları aynı gün kaydeder. Tamamlanan iş ile kabul edilen iş ayrı yazılır."
 date: 2026-08-10
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [şantiye-yönetimi, raporlama, doküman, hakediş, temel-bilgi]
 ---
 
@@ -12,13 +12,18 @@ Gündüz 18, akşam 10 kalıpçı çalıştı. 4 kişi her 2 vardiyada da çalı
 
 Bugünkü vardiya, imalat ve bekleme kayıtları 3 ay sonra bir hakediş ya da süre talebinde yeniden açılır: O gün sahada kaç kişi vardı, beton neden gecikti, revizyon paftası ne zaman geldi? Geçen salı öğle yemeğinde ne yediğinizi hatırlıyor musunuz? 3 ay önceki bir salı günü sahada kaç kişi olduğunu da kimse hatırlamaz.
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Akşam raporuna yalnız “vinç bekledi” yazıldığını düşünün. Ay sonunda bu kaydı okuyan kişi hangi ekibin, hangi imalatta ve ne kadar süre etkilendiğini anlayamaz. Başlangıç ve bitiş saati, etkilenen ekip ve o sırada yapılan alternatif iş aynı gün kaydedildiğinde rapor daha sonra verim ve süre değerlendirmesine dayanak olur.</p>
+</aside>
+
 ## Günlük rapor neden önemli?
 
 - **Dayanak:** Ek iş, gecikme ve süre uzatımı taleplerinde o gün yazılmış kayıt kullanılır.
 - **Kontrol:** Taşeronun beyan ettiği ekip sayısı ile sahada sayılan arasındaki fark, ancak günlük kayıtla görünür.
 - **Planlama:** Gerçekleşen verimler, sonraki işlerin süre tahmininde en güvenilir veridir.
 
-Rapor, şantiyenin araç kamerasıdır. Her gün boşuna kaydediyor gibi durur, ama kaza günü ilk ona bakarsınız.
+Günlük rapor, imalatın o günkü koşullarını kayıt altına alır. Sonradan incelenen bir gecikme veya miktar farkının değerlendirilmesinde bu tarihli kayıtlar dayanak olur.
 
 ## Raporda olması gerekenler
 

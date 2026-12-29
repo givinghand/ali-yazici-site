@@ -4,12 +4,18 @@ seo: "Ev yapım aşamaları sırasıyla: arsadan iskâna"
 description: "Ev yaptırırken hangi iş hangisinden sonra gelir? İmar durumundan iskâna 12 adım, yaklaşık süreler ve sırayı bozmanın bedeli."
 answer: "Ev yapımı 12 adımda ilerler: imar durumu ve zemin etüdü, proje, ruhsat, şantiye kurulumu, kazı ve temel, kaba yapı, çatı, duvar, tesisat, sıva ve şap, ince işler, son olarak iskân. 2 katlı, 200–250 m² bir ev için proje ve ruhsat 2–5 ay, inşaat 8–14 ay sürer. Yağış, beton dayanımı ve şapın kuruması süreyi en çok uzatan 3 etkendir."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [ev-yapımı, inşaat-aşamaları, ruhsat, iskân, konut]
 ---
 
 Ev yaptırmaya karar verenlerin ilk sorusu genellikle “kaça çıkar” olur. Bütçeyi asıl bozan ise çoğu zaman sıradır. Şapı dökülmüş evde unutulan bir pis su borusu, borunun kendisinden kat kat pahalıya gelir.
 
 Aşağıda işin arsadan anahtara kadar olan sırası, her adımda elinizde olması gereken belge ve yaklaşık süre var. Süreler 2 katlı, 200–250 m² betonarme bir ev içindir; ilçeye, mevsime ve ekibe göre değişir.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Ev yaptırmaya karar veren biri önce ustalarla fiyat görüşmeye başlasın. Proje ve malzeme kapsamı netleşmeden alınan iki teklif, aynı evi tarif etmeyebilir. Hazırlık aşamasında ihtiyaçlar, projeler ve iş kalemleri belirlendiğinde bütçe görüşmesi de daha somut ilerler; yapım sırasında verilecek kararların sayısı azalır.</p>
+</aside>
 
 ## 12 adım, tek tablo
 
@@ -28,7 +34,7 @@ Aşağıda işin arsadan anahtara kadar olan sırası, her adımda elinizde olma
 | 11. İnce işler | Seramik, boya, parke, kapı, mutfak | 6–8 hafta |
 | 12. İskân | Eksik kapatma, belgeler, yapı kullanma izni | 3–8 hafta |
 
-Süreleri alt alta toplamayın. Çatı sürerken alt katta duvar örülebilir, cephe yapılırken içeride sıva devam eder. Yemek yaparken makarna suyunu koyup o kaynarken sosu hazırlamak gibi düşünün: iş aynı, süre kısalır.
+Süreleri alt alta toplamayın. Çatı sürerken alt katta duvar örülebilir, cephe yapılırken içeride sıva devam eder. Paralel yürütülecek işler için erişim, güvenlik ve ekip çakışmaları ayrıca değerlendirilmelidir.
 
 ![İmar durumundan şantiye kurulumuna kadar inşaat öncesi işlerin zaman çizelgesi](/sozluk/insaat-oncesi.svg)
 

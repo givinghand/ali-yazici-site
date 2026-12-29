@@ -4,7 +4,7 @@ seo: "Vinç beklemesi, kişi-saat ve program etkisi"
 description: "2 saatlik vinç duruşunda makine-saati, kişi-saati ve iş programı etkisini ayrı hesaplayın. Örnekte bekleme 16 değil 11,5 kişi-saat."
 answer: "Vinç beklemesi, ekip beklemesi ve program gecikmesi 3 ayrı sayıdır. Örnekte vinç 2 saat durdu; 8 kişiden 3’ü yarım saat sonra başka işe geçtiği için ekip 16 değil 11,5 kişi-saat bekledi. Projenin gecikip gecikmediği ise eksik kalan işin bolluğuna bakılarak vardiya sonunda anlaşılır."
 date: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [bekleme, kişi-saat, günlük-rapor, kritik-yol, vinç, montaj, süre-uzatımı]
 ---
 
@@ -12,9 +12,14 @@ Günlük raporda 120 dakika bekleme var. Ekibin bir kısmı o sırada başka aks
 
 Bu yazı için kurulan örnekteki saatler, ekip büyüklüğü ve iş programı temsilîdir. Belirli bir projeye ait kayıt kullanılmadı.
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Vinç arızalandığında sekiz kişilik ekibin tamamı kısa süre beklesin, ardından üç kişi başka bir işe geçsin. Vinçteki duruş süresi aynı kalırken ekibin toplam bekleme saati değişir. Kimin ne zaman başka işe geçtiği kaydedildiğinde kayıp ve program etkisi ayrı değerlendirilebilir; tek bir “iki saat duruş” satırı bu ayrımı göstermez.</p>
+</aside>
+
 ## Saat 10.00’da iş durdu
 
-Saat 12.00’de vinç yeniden çalışmaya başladı. Günlük rapora “2 saat kayıp” yazıp geçmek kolay. Fakat ay sonunda ekip puantajını kontrol eden kişi, o 2 saatte kimin ne yaptığını nereden bilecek? Restoranda masanız 1 saat geç hazırlandıysa kaybınız saatle değil, masada kaç kişi beklediğinizle büyür.
+Saat 12.00’de vinç yeniden çalışmaya başladı. Günlük rapora “2 saat kayıp” yazıp geçmek kolay. Fakat ay sonunda ekip puantajını kontrol eden kişi, o 2 saatte kimin ne yaptığını nereden bilecek? Beklemenin işçilik karşılığı, etkilenen kişi sayısı ve süre birlikte hesaplandığında anlaşılır.
 
 ## 3 kişi başka işe geçti
 
@@ -40,13 +45,13 @@ Aynı sabah 11.15–11.45 arasında rüzgâr da kaldırma sınırının üzerine
 | Rüzgâr sınırı | 11.15–11.45 | 0,5 saat | 0 (arızayla çakışıyor) | 0 (arızayla çakışıyor) |
 | **Rapora giren** | 10.00–12.00 | | **2 saat** | **11,5 kişi-saat** |
 
-Zaten kapalı olan yola bir de ağaç devrilmesi gibi. Yolun neden kapalı olduğu 2 satırdır, kaç saat kapalı kaldığı tek.
+Aynı zaman aralığındaki iki neden ayrı kaydedilir; ortak duruş süresi toplamda yalnız bir kez sayılır.
 
 Rüzgâr satırını yine de tutun. Vinç o sırada çalışır durumda olsaydı bile yarım saat kaldırma yapılamayacaktı; süre talebini inceleyen taraf bunu soracaktır.
 
 ## Teslim tarihi değişti mi?
 
-Bunu öğrenmek için vardiya sonunda kaç kaldırma yapıldığına ve ertesi işin ne zaman başlayabildiğine bakın. Güncel programı açın. İşin kullanılabilir bolluğu var mıydı? Eksik kalan imalat sonraki vardiyada tamamlandı mı? Bu kayıtlar olmadan 2 saati proje gecikmesi diye yazmayın. Uçağa 2 saat erken gelen yolcu 40 dakikalık trafiği hissetmez; son dakikada gelen ise uçağı kaçırır. Trafik aynı trafiktir.
+Bunu öğrenmek için vardiya sonunda kaç kaldırma yapıldığına ve ertesi işin ne zaman başlayabildiğine bakın. Güncel programı açın. İşin kullanılabilir bolluğu var mıydı? Eksik kalan imalat sonraki vardiyada tamamlandı mı? Bu kayıtlar olmadan 2 saati proje gecikmesi diye yazmayın. Aynı duruş, kullanılabilir bolluğa ve sonraki işin başlama koşullarına göre farklı program etkileri yaratabilir.
 
 Aynı 2 saatin 3 farklı sonucu olabilir. Planlanan kaldırma 24, vardiya sonunda yapılan 20 olsun:
 

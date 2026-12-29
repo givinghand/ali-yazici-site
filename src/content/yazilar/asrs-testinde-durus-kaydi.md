@@ -4,7 +4,7 @@ seo: "ASRS testinde duruş kaydı ve kullanılabilirlik"
 description: "Bir saatlik kabul denemesinde makine arızasını ve palet beklemesini ayırın. Aynı duruşların 2 ölçüm kuralıyla neden %90 ve %75 verdiğini görün."
 answer: "Cevap, test sınırını tarif eden sözleşme maddesindedir. Sınır yalnızca istif makinesiyse girişteki palet beklemesi dış bekleme sayılıp süreden çıkarılır; sınır deponun tamamıysa aynı bekleme sistemin duruşudur. Bu yüzden yüzde hesaplanmadan önce duruşların başlangıcı, bitişi, nedeni ve sorumlusu 2 tarafça onaylanır."
 date: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [AS/RS, kabul-testi, kullanılabilirlik, otomatik-depo, istif-makinesi, kayıt]
 ---
 
@@ -12,9 +12,14 @@ Bir saatlik denemede makine 5 dakika arızalıydı. 10 dakika da girişte palet 
 
 Yüzdeyi hesaplamadan önce 2 şeyi yazın: testin nerede başlayıp nerede bittiğini ve her duruşun kime ait olduğunu. Aşağıdaki saatler ve oranlar temsilîdir; belirli bir tesisin test kaydı değildir.
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Test sonunda toplam duruş süresi üzerinde anlaşan iki ekip düşünün. Biri sensör beklemesini makine arızası sayarken diğeri işletme kaynaklı bekleme olarak ayırmışsa aynı toplamdan farklı kullanılabilirlik oranları çıkar. Olay anında başlangıç, bitiş ve neden birlikte kaydedildiğinde toplantı hatırlananlara değil, ortak kayda dayanır.</p>
+</aside>
+
 ## Önce test sınırı
 
-Aynı 10 dakika, sınırı nereye çizdiğinize göre ya dış bekleme ya da sistem duruşu olur. Lokantada yemek geç geldiyse aşçıya mı kızarsınız, garsona mı? Aşçıyı ölçüyorsanız servis onun suçu değildir; lokantayı ölçüyorsanız müşteri aç kalmıştır.
+Aynı 10 dakika, sınırı nereye çizdiğinize göre ya dış bekleme ya da sistem duruşu olur. Değerlendirme sınırı, hangi ekipmanın veya akışın performansının ölçüldüğünü belirler.
 
 ![AS/RS testinde ölçüm sınırı: istif makinesi ve deponun tamamı](/yazilar/saha/test-siniri-tr.svg)
 
@@ -48,7 +53,7 @@ Test 10.00–11.00 arasında yapılıyor. Operatör, konveyör ekibi ve yazılı
 
 ## Payda kontrolü
 
-En sık görülen hata, payı bir kuraldan, paydayı ötekinden almaktır. Yalnız D1’i düşüp 60 dakikaya bölerseniz (60 − 5) ÷ 60 = %91,7 çıkar. Bu sayı A kuralına da B kuralına da uymaz: palet beklemesini ne duruş saymış ne de süreden çıkarmıştır. Hem sınava girmedi deyip hem ortalamaya sıfır katmaya benzer; ikisinden birini seçmek gerekir.
+En sık görülen hata, payı bir kuraldan, paydayı ötekinden almaktır. Yalnız D1’i düşüp 60 dakikaya bölerseniz (60 − 5) ÷ 60 = %91,7 çıkar. Bu sayı A kuralına da B kuralına da uymaz: palet beklemesini ne duruş saymış ne de süreden çıkarmıştır. Pay ve payda aynı duruş sınıflandırmasına dayanmalıdır.
 
 Kontrol için şu eşitliği kullanın: **çalışılan süre + sayılan duruş + çıkarılan süre = gözlem süresi.** A kuralında 45 + 5 + 10 = 60, B kuralında 45 + 15 + 0 = 60. Toplam tutmuyorsa yüzdeye geçmeyin.
 

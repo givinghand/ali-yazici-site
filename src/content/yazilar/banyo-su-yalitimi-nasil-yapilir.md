@@ -4,10 +4,16 @@ seo: "Banyo su yalıtımı nasıl yapılır, kaç kat sürülür?"
 description: "Seramik altı su yalıtımı adım adım: köşe bandı, süzgeç, 2 kat sürme, 24 saat su testi ve alt kata su sızmasının nedenleri."
 answer: "Banyo su yalıtımı seramiğin altına, şapın üstüne yapılır. Zemin eğimi ve sıvası bitmiş yüzey temizlenir, köşelere ve borulara bant yapıştırılır, çimento esaslı esnek yalıtım birbirine dik 2 kat sürülür. Zeminde tamamı, duvarda en az 15–20 cm, duşta en az 200 cm yükseklik kaplanır. Kuruyunca gider kapatılıp 24 saat su testi yapılır; seramik ancak ondan sonra döşenir."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [su-yalıtımı, banyo, seramik, ıslak-hacim]
 ---
 
 Seramik su geçirmez, ama seramik döşeme geçirir. Su derzden, köşeden, süzgecin kenarından yol bulur ve alt komşunun tavanında çiçek açar. Banyoyu kuru tutan şey gördüğünüz karo değil, altındaki 2 milimetrelik katmandır.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Yeni banyoda seramikler döşendiğinde her şey tamamlanmış görünebilir. Oysa süzgeç çevresindeki küçük bir süreksizlik ilk kullanımda alt katta leke olarak ortaya çıkabilir. Kaplama öncesinde sistemin tarifine uygun kontrol ve sızdırmazlık deneyi yapıldığında kusur henüz erişilebilir durumdayken giderilir; güzel görünen yüzeyin altındaki iş de doğrulanmış olur.</p>
+</aside>
 
 ## Nerelere uygulanır?
 

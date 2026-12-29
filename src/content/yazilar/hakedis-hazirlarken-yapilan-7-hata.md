@@ -4,7 +4,7 @@ seo: "Hakediş hazırlarken yapılan 7 hata"
 description: "Metrajdan ERP kaydına 7 hakediş hatasını inceleyin. Dosyayı onaya göndermeden önce ataşman ve kesintileri kontrol edin."
 answer: "Dosyayı onaya göndermeden önce 7 noktaya bakın: miktarların sahadaki ölçülerle uyumu, imzalı ataşmanlar, birikimli hesap, sözleşmeye özgü kesintiler, ek işlerin yazılı onayı, fiyat farkının ayı ve maliyet kaydı. Bir kalemi kontrol ederken önce ölçüye, sonra imzalı ataşmana ve sözleşme satırına bakılır."
 date: 2026-04-10
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [hakediş, teknik-ofis, taşeron, metraj]
 ---
 
@@ -16,6 +16,11 @@ Aşağıdaki 7 hata bu sıranın bir adımı atlandığında ortaya çıkıyor.
 
 <nav class="dz" aria-label="Doğrudan geçiş"><a href="#2-ataşmanı-geciktirmek">Ataşmana geç</a><a href="#4-ezbere-kesinti">Kesintiye geç</a></nav>
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Kredi kartıyla yapılan bir harcama, ekstre henüz gelmedi diye ortadan kalkmaz. Benzer biçimde sahada tamamlanan taşeron işi de fatura veya hakediş onayı beklerken maliyet takibinde görünür olmalıdır. Yapılan iş ve beklenen belge ayrı izlendiğinde ay sonundaki rapor, yalnız muhasebeye ulaşan evrakı değil mevcut yükümlülüğü de gösterir.</p>
+</aside>
+
 ## 1. Sahada doğrulamamak
 
 Projeden çıkan metraj ile sahada yapılan iş her zaman aynı değildir. Revizyonlar, saha değişiklikleri ve yapılmayan kalemler fark yaratır. Hakediş metrajı, imzalı **ataşmanlara** ve saha ölçümlerine dayanmalı; proje metrajı yalnızca kontrol aracıdır. Projede çizili kapıdan geçilmez; sahada duvar örülmüşse duvar ölçülür.
@@ -24,7 +29,7 @@ Projeden çıkan metraj ile sahada yapılan iş her zaman aynı değildir. Reviz
 
 ## 2. Ataşmanı geciktirmek
 
-Üstü kapanan imalat ay sonunda ölçülemez. Ataşmanı imalat sürerken, kontrol mühendisiyle birlikte hazırlayın. Beton döküldükten sonra içindeki demiri saymaya çalışmak, pişmiş kekin yumurtasını saymaya benzer.
+Üstü kapanan imalat ay sonunda ölçülemez. Ataşmanı imalat sürerken, kontrol mühendisiyle birlikte hazırlayın. İmalat kapandıktan sonra aynı miktarı doğrudan doğrulamak güçleşir.
 
 <dl class="bk"><div><dt>Belirti</dt><dd>Ataşman tarihi, imalatın kapandığı günden sonra.</dd></div><div><dt>Kontrol</dt><dd>Kapatmadan önce ölçü, kroki ve fotoğraf alındı mı?</dd></div></dl>
 
@@ -36,13 +41,13 @@ Hakediş **kümülatif** ilerler: bu ayın tutarı, toplam yapılan işten önce
 
 ## 4. Ezbere kesinti
 
-Teminat, avans mahsubu, vergi ve SGK kesintileri, malzeme ve hizmet bedelleri sözleşmeye göre değişir. Bir taşeronun kesinti tablosunu diğerine kopyalamayın. Her sözleşme için kesinti tablosu bir kez hazırlanıp onaylanmalı. Komşunun ilacını içmek gibi: şikâyet aynı görünür, reçete başkasınındır.
+Teminat, avans mahsubu, vergi ve SGK kesintileri, malzeme ve hizmet bedelleri sözleşmeye göre değişir. Bir taşeronun kesinti tablosunu diğerine kopyalamayın. Her sözleşme için kesinti tablosu bir kez hazırlanıp onaylanmalı. Benzer işlerde bile kesinti oranı ve dayanağı sözleşmeye göre farklılaşabilir.
 
 <dl class="bk"><div><dt>Belirti</dt><dd>Kesinti oranı başka bir taşeronun dosyasındakiyle aynı.</dd></div><div><dt>Kontrol</dt><dd>Her oranın yanında sözleşme maddesi yazıyor mu?</dd></div></dl>
 
 ## 5. Ek işi ertelemek
 
-Yazılı onayı olmayan ek iş, yapılmış olsa da hakedişe giremeyebilir. İş başlamadan tutanağı, fiyat analizini ve onayı dosyaya koyun. Bakkala “deftere yaz” demek kolaydır. Zor olan, ay sonunda defterin sizde olmadığını fark etmektir.
+Yazılı onayı olmayan ek iş, yapılmış olsa da hakedişe giremeyebilir. İş başlamadan tutanağı, fiyat analizini ve onayı dosyaya koyun. Talimat ve onay kaydının ödeme dosyasında izlenebilir olması gerekir.
 
 <dl class="bk"><div><dt>Belirti</dt><dd>Sahada yapılan iş, sözleşme pozlarında yok.</dd></div><div><dt>Kontrol</dt><dd>Yazılı talimat ve onaylı fiyat dosyada mı?</dd></div></dl>
 
@@ -54,7 +59,7 @@ Kamu işlerinde fiyat farkı hakedişin doğal parçasıdır ve endeks ayı **i�
 
 ## 7. ERP'yi geciktirmek
 
-Onayı bekleyen tutarlar ayrı izlenmezse maliyet raporu, yapılmış işin bir bölümünü göstermez. Onay bekleyen hakedişi tahakkuk olarak ayrı satırda tutun; hakediş, satın alma ve maliyet kodları aynı kırılımı kullansın. Kredi kartını bu ay kullandınız ama ekstre gelecek ay geliyor; paranız duruyor gibi görünür, aslında gitmiştir.
+Onayı bekleyen tutarlar ayrı izlenmezse maliyet raporu, yapılmış işin bir bölümünü göstermez. Onay bekleyen hakedişi tahakkuk olarak ayrı satırda tutun; hakediş, satın alma ve maliyet kodları aynı kırılımı kullansın. Yapılan işle ödeme ve belge tarihleri maliyet raporunda ayrı ayrı izlenmelidir.
 
 <dl class="bk"><div><dt>Belirti</dt><dd>Maliyet raporu, onay bekleyen tutarı göstermiyor.</dd></div><div><dt>Kontrol</dt><dd>Tahakkuk kaydı onay günüyle aynı mı?</dd></div></dl>
 

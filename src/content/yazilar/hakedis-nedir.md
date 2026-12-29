@@ -4,13 +4,18 @@ seo: "Hakediş nedir, nasıl hesaplanır?"
 description: "Birikimli ölçülerden aylık brüt imalat tutarını bulun. Kesintiler ve vergilerle net hakediş hesabını örnek tabloda izleyin."
 answer: "Hakediş, belirli bir tarihe kadar yapılan işin miktarını ve karşılığını gösteren hesaptır. Birikimli hazırlanır: işin başından bugüne kadarki tutardan önceki dönemlerin toplam tutarı düşülür, kalan bu dönemin brüt tutarıdır. Teminat, avans ve vergi gibi kesintilerle ödenecek net tutara geçilir. Teknik ofis hazırlar, kontrol mühendisi inceler, işveren onaylar."
 date: 2026-01-23
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [hakediş, teknik-ofis, metraj, temel-bilgi, taşeron]
 ---
 
 Geçen ay sonuna kadar 80 m³, bu ay sonuna kadar 110 m³ beton ölçüldüyse aradaki fark 30 m³’tür. Birim fiyat değişmemişse bu miktarı fiyatla çarparak dönemin brüt imalat tutarını bulursunuz.
 
 **Hakediş**, belirli bir tarihe kadar yapılan işin miktarını ve karşılığını gösteren hesaptır. 3 aşaması vardır: dosya hazırlanır, onaylanan bedel belli olur, ödeme bankaya geçer. Hesabı önce bu beton kaleminin mantığıyla, sonra bir duvar işinin 3 aylık tablosuyla izleyelim.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Bir dairede sıva tamamlanmış, ekip yeni kata geçmiş olsun. Ödeme dosyası hazırlanırken hangi yüzeylerin ölçüldüğü, önceki dönemde ne kadarının ödendiği ve hangi kesintilerin uygulanacağı birlikte kontrol edilir. Böylece hakediş yalnız yapılan işi sayan bir liste olmaktan çıkar; sözleşmeye göre o dönemde ödenebilir tutarı gösterir.</p>
+</aside>
 
 ## Hakediş neden var?
 
@@ -56,7 +61,7 @@ Mart ayını 3 satırda okuyalım:
 | Bu ay | 1.100 m² | 1.100.000 TL |
 | **Toplam** | **3.100 m²** | **3.100.000 TL** |
 
-Bu tutar **brüt** tutardır. Yükleniciye ödenecek **net** tutara ulaşmak için kesintiler yapılır. Maaş bordrosuna benzer: üstte yazan rakamla sevinir, altta yazanla yaşarsınız.
+Bu tutar **brüt** tutardır. Yükleniciye ödenecek **net** tutara ulaşmak için kesintiler yapılır. Brüt imalat tutarıyla hesaba geçecek net ödeme bu nedenle ayrı gösterilir.
 
 ## Kesintiler: brütten nete
 

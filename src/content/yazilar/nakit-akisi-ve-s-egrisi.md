@@ -4,21 +4,26 @@ seo: "Nakit akışı ve S-eğrisi"
 description: "Tahsilat bir ay geciktiğinde nakit açığı ne kadar büyür? Aynı harcamayla 2 ödeme senaryosunu karşılaştırın."
 answer: "Örnekte 6. ayın sonundaki en yüksek birikimli nakit açığı 1.915.000 TL’dir; tahsilat bir ay daha gecikince 3.265.000 TL’ye çıkar. Nakit akışı tablosu her ay için harcamayı ve tahsilatı ayrı yazar, birikimli farkın en büyük olduğu ay gereken işletme sermayesini gösterir. Birikimli harcama grafiğine S-eğrisi denir."
 date: 2026-06-05
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [nakit-akışı, S-eğrisi, finansman, iş-programı, hakediş]
 ---
 
 Örnekte 6. ayın sonundaki nakit açığı 1.915.000 TL. Ödemeler bir ay daha geciktiğinde aynı iş için 3.265.000 TL gerekiyor. 2 senaryo arasındaki **1.350.000 TL** fark, vade görüşmesinde hesaba katılmalı.
 
-Bu sayıları bulmak için önce her işin maliyetini ödeme yapılacak aylara dağıtın. Ortaya çıkan tabloya **nakit akışı tablosu**, birikimli grafiğine **S-eğrisi** denir. Kâğıt üstünde kârlı bir iş de nakitsizlikten durabilir. Cebinde tapu olan adamın otobüse binecek bozuğu olmaması gibi.
+Bu sayıları bulmak için önce her işin maliyetini ödeme yapılacak aylara dağıtın. Ortaya çıkan tabloya **nakit akışı tablosu**, birikimli grafiğine **S-eğrisi** denir. Kâğıt üstünde kârlı bir iş de nakitsizlikten durabilir. Kârlılık ile ödeme gününde kullanılabilir nakit farklı göstergelerdir.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Aylık geliriniz giderlerinizi karşılıyor olsa da kira ayın başında, maaş ayın ortasında yatıyorsa aradaki günler için kaynak ayırmanız gerekir. Şantiyede de malzeme ve personel ödemeleri, hakediş tahsilatını beklemez. Tarihleri aynı tabloda görmek, ay sonunda açığı fark etmek yerine vade ve finansman kararlarını önceden vermenizi sağlar.</p>
+</aside>
 
 ## 1. Programa maliyet yükle
 
-Her aktiviteye bütçedeki tutarı atanır. Aktivite süresince harcamanın nasıl dağıldığı (eşit, başta yoğun, sonda yoğun) belirlenir. Böylece her ay için planlanan **harcama** ortaya çıkar. Aynı işlem sözleşme fiyatlarıyla yapılınca, planlanan **hakediş geliri** de bulunur.
+Her iş kalemine bütçedeki karşılığı atanır. Aktivite süresince harcamanın nasıl dağıldığı (eşit, başta yoğun, sonda yoğun) belirlenir. Böylece her ay için planlanan **harcama** ortaya çıkar. Aynı işlem sözleşme fiyatlarıyla yapılınca, planlanan **hakediş geliri** de bulunur.
 
 ## 2. Neden "S"?
 
-Projenin başında hazırlık ve mobilizasyon nedeniyle harcama yavaş artar, ortada imalatlar paralel yürüdüğü için hızlanır, sonda ince işler ve kabul süreçleriyle yine yavaşlar. Kümülatif harcamanın zamana göre grafiği bu yüzden "S" biçimindedir. Eğrinin beklenmedik bir şekli (örneğin başta çok dik), programda ya da bütçe dağılımında bir sorun olduğunu gösterebilir. Araba kullanmak gibi: önce 1. vites, sonra otoyol, eve yaklaşınca yine ara sokaklar.
+Projenin başında hazırlık ve mobilizasyon nedeniyle harcama yavaş artar, ortada imalatlar paralel yürüdüğü için hızlanır, sonda ince işler ve kabul süreçleriyle yine yavaşlar. Kümülatif harcamanın zamana göre grafiği bu yüzden "S" biçimindedir. Eğrinin beklenmedik bir şekli (örneğin başta çok dik), programda ya da bütçe dağılımında bir sorun olduğunu gösterebilir. Eğrinin biçimini proje türü ve işlerin zamana dağılımı belirler; her proje aynı profili izlemek zorunda değildir.
 
 ## 3. Tahsilat hangi ayda?
 
@@ -30,7 +35,7 @@ Hakediş hangi ayda tahsil edilir? Harcama yapıldığı ay çıkar; hakediş is
 
 ## 4. Finansman ihtiyacı
 
-Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projenin **finansman ihtiyacını** gösterir. Bu farkın en büyük olduğu ay, işletme sermayesi ya da kredi limiti planlamasında esas alınır. Taşeron ödeme vadeleri ve malzeme tedarik koşulları bu açığı doğrudan etkiler. Küvetin musluğu ile gideri aynı anda açık. Suyun en alçaldığı an, küveti ne kadar dolu başlatmanız gerektiğini söyler.
+Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projenin **finansman ihtiyacını** gösterir. Bu farkın en büyük olduğu ay, işletme sermayesi ya da kredi limiti planlamasında esas alınır. Taşeron ödeme vadeleri ve malzeme tedarik koşulları bu açığı doğrudan etkiler. Burada esas olan, tahsilat ve harcamaların kümülatif farkının en yüksek olduğu dönemi önceden görmektir.
 
 ### 1 ay mı, 2 ay mı?
 
@@ -47,7 +52,7 @@ Kümülatif gelir eğrisi ile kümülatif gider eğrisi arasındaki fark, projen
 
 <div data-gorsel="segri"></div>
 
-En yüksek birikimli nakit açığı 2 durumda da **6. ayda**. Tahsilat 2 ay sonra yapılırsa bulunması gereken para 1.915.000 TL'den 3.265.000 TL'ye çıkar: aynı iş için **1.350.000 TL**, yani %70 daha fazla işletme sermayesi. Vade görüşmesinden önce bu tutarın finansman giderini hesaplayıp teklife ayrı satır olarak yazın. Aynı sayfada gecikme ayını ve tahsil edilen oranı değiştirip kendi rakamınızı görebilirsiniz. “Bir ay sonra öderiz, ne olacak” diyen kişiye 1.350.000 TL borç vermiş oluyorsunuz; hem de faizsiz.
+En yüksek birikimli nakit açığı 2 durumda da **6. ayda**. Tahsilat 2 ay sonra yapılırsa bulunması gereken para 1.915.000 TL'den 3.265.000 TL'ye çıkar: aynı iş için **1.350.000 TL**, yani %70 daha fazla işletme sermayesi. Vade görüşmesinden önce bu tutarın finansman giderini hesaplayıp teklife ayrı satır olarak yazın. Aynı sayfada gecikme ayını ve tahsil edilen oranı değiştirip kendi rakamınızı görebilirsiniz. İlave vade, bu örnekte aynı tutarda ek finansman gereksinimi yaratır; maliyeti kullanılan kaynağa ve süresine bağlıdır.
 
 ## 5. Planlanan ve gerçekleşen
 

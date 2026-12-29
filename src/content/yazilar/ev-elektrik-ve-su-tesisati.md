@@ -4,6 +4,7 @@ seo: "Ev elektrik ve su tesisatı: priz sayısı, linye, boru eğimi"
 description: "Oda oda priz sayısı ve yüksekliği, linye ve sigorta düzeni, pis su borusu eğimi, basınç testi. Sıva kapanmadan kontrol listesi."
 answer: "Yaşanan bir evde salonda 6–8, yatak odasında 4–6, mutfakta tezgâh üstünde 4–6 priz rahat kullanım sağlar. Fırın, çamaşır ve bulaşık makinesi, klima ve elektrikli ısıtıcı ayrı linyeden beslenir. Pis su borusu %1–2 eğimle, dönüşlerde 2 adet 45° dirsekle döşenir. Temiz su hattı sıva ve şaptan önce basınç altında denenir."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [elektrik-tesisatı, su-tesisatı, priz, linye, basınç-testi]
 ---
 
@@ -11,9 +12,14 @@ Tesisat bir evin damarlarıdır; dışarıdan görünmez, tıkanınca herkes far
 
 Bu yazı tesisatçının yerini almaz. Onunla konuşurken doğru soruları sormanız içindir; hesap ve proje elektrik ve makine mühendisinin işidir.
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Mutfak dolapları çizilmiş, tesisat noktaları henüz kesinleşmemiş olsun. Priz ve su bağlantıları mobilya yerleşimiyle birlikte kontrol edilmezse bulaşık makinesi geldiğinde bağlantıya erişilemediği anlaşılabilir. Kapatma öncesindeki ortak kontrol ve ölçülü fotoğraflar hem ilk montajı hem ileride yapılacak bakımı kolaylaştırır.</p>
+</aside>
+
 ## Priz planı
 
-Önce mobilyayı çizin, prizi sonra koyun. Yatağın arkasında kalan priz, buzdolabının arkasındaki takvim gibidir: vardır ama kimse kullanamaz.
+Priz ve bağlantı noktalarını mobilya yerleşimiyle birlikte belirleyin. Kullanım ve bakım için gerekli erişimi, tesisat kapanmadan kontrol edin.
 
 | Yer | Priz sayısı | Yükseklik (bitmiş zeminden) |
 |---|---|---|

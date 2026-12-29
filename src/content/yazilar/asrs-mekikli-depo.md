@@ -4,11 +4,16 @@ seo: "Mekikli (shuttle) ASRS palet deposu nedir?"
 description: "Mekikli AS/RS'de her katta bir araç çalışır, paletler kanalda arka arkaya durur. Kanal derinliği, asansör ve kabulleri 3B çizimlerle, öbür tiplerle kıyaslayarak görün."
 answer: "Mekikli palet AS/RS'de istif makinesi yoktur. Her katta raylı bir araç paleti kanalın ağzına götürür, küçük mekik paleti kanalın içine taşır, katlar arasını asansör bağlar. Paletler arka arkaya durduğu için koridor sayısı azalır ve yoğunluk artar; karşılığında kanaldaki her palete doğrudan ulaşılamaz."
 date: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [AS/RS, shuttle, mekikli-raf, depo, raf-sistemleri]
 ---
 
-İstif makineli depoda bir koridora tek makine girer; koridor meşgulse sıradaki palet bekler. Mekikli depoda bu iş katlara bölünür. 5 katta 5 araç aynı anda çalışabilir. Bu kez sınırı asansör koyar. Tek asansörlü bir apartman gibi: her katta kapıcı olsa bile herkes aynı kapının önünde bekler.
+İstif makineli depoda bir koridora tek makine girer; koridor meşgulse sıradaki palet bekler. Mekikli depoda bu iş katlara bölünür. 5 katta 5 araç aynı anda çalışabilir. Bu kez sınırı asansör koyar. Mekik sayısı artırılsa bile ortak asansörün kapasitesi bütün katların akışını sınırlayabilir.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Sevkiyat öncesinde bütün katlardaki mekiklerin hazır olduğunu düşünün. Paletler asansör önünde birikiyorsa yeni mekik eklemek sırayı kısaltmayabilir. Giriş ve çıkış taleplerini aynı zaman diliminde inceleyince yatırımın hangi noktaya yapılması gerektiği anlaşılır; karar araç sayısından önce akışa dayanır.</p>
+</aside>
 
 ## Sistem nasıl çalışır?
 
@@ -32,7 +37,7 @@ Bazı sistemlerde ana araç yoktur; 4 yönlü mekik hem koridorda hem kanalda y�
 
 ## Kanal derinliği seçimi
 
-Kanala tek ürün konur. Ürün başına 6 palet varsa 20 paletlik kanalın 14 yeri boş kalır. Kural basit: **kanal derinliği, bir ürünün aynı partideki palet sayısını geçmesin.** Otobüsün en arkasına oturan yolcuyu düşünün; ilk durakta inecekse önündeki herkes ayağa kalkar.
+Kanala tek ürün konur. Ürün başına 6 palet varsa 20 paletlik kanalın 14 yeri boş kalır. Kural basit: **kanal derinliği, bir ürünün aynı partideki palet sayısını geçmesin.** Kanal doluluğu ve erişim sırası, yerleşimin işletmedeki verimini birlikte belirler.
 
 | Ürün başına palet | 5 derin kanal | 10 derin kanal | 20 derin kanal |
 |---:|---:|---:|---:|
@@ -40,7 +45,7 @@ Kanala tek ürün konur. Ürün başına 6 palet varsa 20 paletlik kanalın 14 y
 | 10 | %100 dolu | %100 dolu | %50 dolu |
 | 20 | %100 dolu | %100 dolu | %100 dolu |
 
-Tek taraftan çalışan kanalda son giren palet ilk çıkar. İlk giren ilk çıksın isteniyorsa kanalın 2 ucunda da koridor gerekir. Son kullanma tarihi olan ürünlerde bu kararı en başta verin. Buzdolabında yeni yoğurdu öne koyarsanız arkadakinin tarihi geçer. Burada da olan budur, yalnız yoğurt yerine palet vardır.
+Tek taraftan çalışan kanalda son giren palet ilk çıkar. İlk giren ilk çıksın isteniyorsa kanalın 2 ucunda da koridor gerekir. Son kullanma tarihi olan ürünlerde bu kararı en başta verin. Stok devir kuralının kanal erişimiyle uyumlu olması gerekir.
 
 ## Tasarım kabullerimiz
 
@@ -52,7 +57,7 @@ Bu tipte kapasiteyi yalnız koridor sayısından bulmuyorum, çünkü kanal deri
 
 <div data-gorsel="asrs-ornek-mekik"></div>
 
-Araç sayısı kolay artar, asansör sonradan zor eklenir. Hareket büyüyecekse asansör boşluğunu ilk projede bırakın. Binaya sonradan asansör yaptırmak isteyen her apartman yöneticisi bu cümlenin ne demek olduğunu bilir.
+Araç sayısı kolay artar, asansör sonradan zor eklenir. Hareket büyüyecekse asansör boşluğunu ilk projede bırakın. Gelecekteki kapasite artışının yapısal ve mekanik hazırlıkları ilk tasarımda değerlendirilmelidir.
 
 ## Öbür tiplerle farkı
 

@@ -4,10 +4,16 @@ seo: "Şap kaç cm olmalı, kaç günde kurur?"
 description: "Şap kalınlığı, m²’ye giden çimento ve kum, kuruma süresi, nem ölçümü ve çatlamanın önlenmesi. Örnek hesap ve tablo."
 answer: "Ev içinde şap çoğunlukla 4–5 cm, ses ya da ısı yalıtımı üstünde en az 5 cm, yerden ısıtmada boru üstünde en az 4,5 cm yapılır. Üstünde 2–3 günde yürünür, ama parke için kuruması haftalar alır: ilk 4 cm’nin her santimi için yaklaşık 1 hafta, sonrası için santim başına 2 hafta sayılır. Parkeden önce nem ölçülür; çimentolu şapta sınır çoğunlukla %2, yerden ısıtmada %1,8 CM’dir."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [şap, çimento, parke, yerden-ısıtma, kür]
 ---
 
 “Üstünde yürünüyor, demek ki kurudu.” Parke kabarmalarının yarısı bu cümleyle başlar. Şapın sertleşmesi başka, içindeki suyu bırakması başkadır. Çamaşır da dokununca kuru gelir, ama katlayıp dolaba koyunca nem kokar.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Parke teslimatı planlanan gün şapın yüzeyi kuru görünsün. Ölçüm, kaplama üreticisinin izin verdiği nem koşulunun henüz sağlanmadığını gösterebilir. Uygulama tarihi yalnız geçen güne göre değil ölçüm ve sistem koşullarına göre belirlendiğinde bitmiş kaplamayı sökme riski azaltılır.</p>
+</aside>
 
 ## Kaç cm olmalı?
 

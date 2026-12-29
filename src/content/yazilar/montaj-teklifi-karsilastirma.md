@@ -4,13 +4,18 @@ seo: "Çelik montaj teklifi karşılaştırma ve ton fiyatı"
 description: "Aynı 1.000 ton için gelen 2 montaj teklifini vinç, operatör, boşaltma, vardiya ve ton tanımına göre eş kapsama getirin."
 answer: "Ton fiyatı ancak kapsam aynıysa karşılaştırılır. Vinç, operatör, boşaltma, vardiya eki, mobilizasyon, bekleme ve tonun nasıl ölçüldüğü tekliften teklife değişir. Örnekte %12 pahalı görünen teklif, eksik kalemler eklenince 2.000 € daha ucuz çıkar; ton kantarda ölçülürse sıralama yeniden değişir."
 date: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [teklif, montaj, taşeron, çelik, teklif-karşılaştırma, birim-fiyat, sözleşme]
 ---
 
 Aynı tonaj için 2 teklif arasında %12 fark var. İlkinde vinç dahil, ikincisinde operatör bile ayrı kalem.
 
-Ton fiyatı kısa bir sayıdır ve bu yüzden önce o okunur. Oysa farkın nedeni çoğu zaman ekipte değil, fiyatın içinde ne olduğundadır. Aşağıdaki 2 teklif ve bütün tutarlar temsilîdir. Ucuz uçak biletini bilirsiniz: bilet 30 €, bavul 40 €, koltuk 15 €. Sonunda pahalı sandığınız firma daha ucuza gelir.
+Ton fiyatı kısa bir sayıdır ve bu yüzden önce o okunur. Oysa farkın nedeni çoğu zaman ekipte değil, fiyatın içinde ne olduğundadır. Aşağıdaki 2 teklif ve bütün tutarlar temsilîdir. Teklif dışında bırakılan gerekli işler eklendiğinde ilk fiyat sıralaması değişebilir.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>İki montaj teklifinden biri ilk bakışta daha ucuz görünsün. Platform, nakliye ve konaklama kapsamları eşitlendiğinde başlangıçtaki sıralama değişebilir. Eksik kalemleri karşılaştırma tablosunda görünür kılmak, pazarlığı yalnız indirime değil hangi bedel karşılığında hangi işin yapılacağına taşır.</p>
+</aside>
 
 ## 2 teklif, ilk bakış
 

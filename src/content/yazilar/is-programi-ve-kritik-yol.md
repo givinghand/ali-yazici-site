@@ -4,7 +4,7 @@ seo: "İş programında kritik yol"
 description: "15 günlük kat programında bolluğu hesaplayın. Kalıp ve tesisat gecikmelerinin bitiş tarihini nasıl etkilediğini karşılaştırın."
 answer: "Gecikme işin bolluğundan azsa ve diğer koşullar aynı kalırsa hayır. Örnek katta tesisat kılıflarının 4 gün bolluğu vardır; 2 günlük gecikme 15 günlük bitişi değiştirmez. Kalıp ise kritik yoldadır, 2 günlük gecikme bitişi 17. güne taşır. Kritik yol, toplam bolluğu sıfır olan işler zinciridir."
 date: 2026-05-15
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 ---
 
@@ -12,13 +12,18 @@ tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 
 İş programı, bağımlılıklar ve takvimler doğru girildiğinde [gecikmenin etkisini gösterir](https://www.gao.gov/assets/d1689G.pdf). İlerleme bilgisiyle güncellenmeyen bir Gantt şemasından bu cevap okunamaz.
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Bir banyoda seramik ekibi hazır, fakat su yalıtımının kontrolü tamamlanmamış olsun. Seramikçiye daha fazla personel vermek, başlayabilmesi için gereken onayı öne çekmez. İşler arasındaki bağımlılık görüldüğünde müdahale doğru noktaya yapılır; programda önemli olan yalnız her işin süresi değil, bir sonrakini ne zaman serbest bıraktığıdır.</p>
+</aside>
+
 ## 1. İş kırılım yapısı (WBS)
 
 Önce iş, yönetilebilir parçalara bölünür: blok → kat → imalat grubu. Kırılım ne çok kaba ne çok ince olmalı. Kural olarak bir aktivite, bir ekip tarafından **birkaç gün ile birkaç hafta** arasında bitirilebilecek büyüklükte olmalı. Aynı kırılımın maliyet kodlarıyla eşleşmesi, ileride ilerleme ve maliyet takibini birleştirmeyi kolaylaştırır.
 
 ## 2. Bağımlılıklar
 
-Her aktivitenin öncülü ve ardılı tanımlanır. Çoğu ilişki "bitiş–başlangıç"tır (kalıp bitmeden beton dökülmez), ama "başlangıç–başlangıç" ve gecikmeli ilişkiler de gerçekçi bir program için gereklidir: bir kattaki kaba inşaat ilerlerken alt katta duvar başlayabilir. Öncülü veya ardılı olmayan aktivite (programın başı ve sonu hariç) bir uyarı işaretidir. Önce çorap, sonra ayakkabı. Kravatı ise ikisinden önce de sonra da takabilirsiniz; programcı bu farkı yazan kişidir.
+Her aktivitenin öncülü ve ardılı tanımlanır. Çoğu ilişki "bitiş–başlangıç"tır (kalıp bitmeden beton dökülmez), ama "başlangıç–başlangıç" ve gecikmeli ilişkiler de gerçekçi bir program için gereklidir: bir kattaki kaba inşaat ilerlerken alt katta duvar başlayabilir. Öncülü veya ardılı olmayan aktivite (programın başı ve sonu hariç) bir uyarı işaretidir. Bağımlılıklar, sahadaki gerçek başlama ve tamamlama koşullarını temsil etmelidir.
 
 ## 3. Süre tahmini
 
@@ -51,7 +56,7 @@ A–B–C–E–F dizisindeki işleri **[3 haftalık plana](/sablonlar/uc-haftal
 
 ## 5. Kaynak dengeleme
 
-Bağımlılıklara göre doğru görünen bir program, aynı hafta 3 kalıp ekibi gerektiriyorsa uygulanamaz. Ekip ve vinç gibi kısıtlı kaynakları programa yüklemek, gerçekçi süreyi ortaya çıkarır. Kule vinç kullanımı, yüksek yapılarda çoğu zaman asıl kısıttır. 4 gözlü ocakta 6 tencere aynı anda kaynamaz; tarif defteri ne derse desin.
+Bağımlılıklara göre doğru görünen bir program, aynı hafta 3 kalıp ekibi gerektiriyorsa uygulanamaz. Ekip ve vinç gibi kısıtlı kaynakları programa yüklemek, gerçekçi süreyi ortaya çıkarır. Kule vinç kullanımı, yüksek yapılarda çoğu zaman asıl kısıttır. Aynı kaynak farklı işlere aynı anda atanmışsa programın kaynak kısıtlarıyla yeniden düzenlenmesi gerekir.
 
 Aynı 6 faaliyetle 2 örnek. İlkinde tesisat ekibi 5. güne kadar başka katta, ikincisinde kalıp ekibi 2 gün geç geliyor:
 

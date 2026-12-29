@@ -4,7 +4,7 @@ seo: "Metrajda doğruluk: yöntem ve kontrol"
 description: "Bir duvarda 2 ölçümün farkını bulun. Kapı boşluğu, pafta revizyonu ve ölçüm kuralını metraj cetvelinde kontrol edin."
 answer: "2 ölçüm arasındaki farkı yorumlamadan önce aynı pafta revizyonuna ve aynı ölçü kuralına dayandıklarını kontrol edin. Örnekte bir duvar 16,80 m² ve 16,74 m² ölçülür; kapı boşluğu düşülünce net miktarlar 14,60 ve 14,54 m² olur, fark %0,4’tür. Güvenilir metraj için poz tanımı ve ölçü kuralı yazılı, cetvel izlenebilir olmalı, sonucu ikinci bir kişi kontrol etmelidir."
 date: 2026-03-06
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [metraj, teknik-ofis, keşif, hakediş]
 ---
 
@@ -12,13 +12,18 @@ Bir duvarı ilk ölçümde 16,80 m², 2. ölçümde 16,74 m² buldunuz. Kapı bo
 
 Teklif, sipariş ve hakediş miktarları aynı paftaya dayanabilir. Paftadaki bir ölçü hatası düzeltilmezse siparişe ve hakedişe de yansır; bu yüzden aşağıdaki kontroller miktar çıkarılırken yapılır. Terzi mezurayı bir kere yanlış tutarsa yalnız kol kısa olmaz; kumaş da yanlış alınmış, para da yanlış ödenmiştir.
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Bir duvarın projedeki uzunluğu ile sahadaki ölçüsü arasında küçük bir fark çıksın. Sonucu değiştirmeden önce pafta revizyonu, ölçüm noktaları ve boşluk düşme kuralı kontrol edilir. Bu kayıtlar aynı satırda bulunduğunda farkın nedeni görülebilir; sonraki revizyonda da hangi miktarın yeniden hesaplanacağı anlaşılır.</p>
+</aside>
+
 ## 1. Önce poz listesi
 
 Metraja başlamadan iş kalemleri (pozlar) ve tanımları netleşmeli. Aynı imalat 2 farklı pozda ölçülürse çift sayılır; tanımı belirsiz bir kalem ise ya eksik ya fazla ölçülür. Poz tanımı, neyin dahil neyin hariç olduğunu (örneğin kalıbın betona dahil olup olmadığını) açıkça söylemeli.
 
 ## 2. Ölçü kuralını yazın
 
-Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi kurallar her projede aynı uygulanmalı. Kural yazılı değilse 2 mühendis aynı paftadan farklı sonuç çıkarır. Kuralları tek sayfada toplayıp metraj cetveline ekleyin. Tavla bile oynanmadan önce “kapı kaç sayılıyor?” diye sorulur; kuralı oyunun ortasında konuşanlar oyunu bitiremez.
+Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi kurallar her projede aynı uygulanmalı. Kural yazılı değilse 2 mühendis aynı paftadan farklı sonuç çıkarır. Kuralları tek sayfada toplayıp metraj cetveline ekleyin. Ölçüm esaslarının işe başlamadan yazılı hâle getirilmesi, sonradan oluşacak yorum farkını azaltır.
 
 ## 3. Metraj cetveli düzeni
 
@@ -46,7 +51,7 @@ Her ana kalem için bağımsız bir sağlama yapılmalı:
 - Donatı tonajı / beton hacmi (kg/m³) benzer projelerle uyumlu mu?
 - Duvar alanı ile sıva ve boya alanları birbirini tutuyor mu?
 
-Mantık market poşetindeki gibidir: 3 kişilik akşam yemeği için 12 ekmek aldıysanız hesap makinesine gerek kalmadan bir şeyin ters gittiğini anlarsınız.
+Yaklaşık oran kontrolü, ayrıntılı hesabın yerine geçmez; beklenmeyen farkın hangi kalemde araştırılacağını gösterir.
 
 Oranlar yaklaşık kontroldür; yanlış birim ya da unutulmuş kat gibi büyük farkları gösterir. Bu oranları [kaba yapı ön maliyet hesabında](/araclar/kaba-yapi-maliyet) da görebilirsiniz. Metraj henüz yokken toplam tutarı sınamak için Bakanlığın m² bedelini kullanan [yapı yaklaşık maliyeti aracı](/araclar/yapi-yaklasik-maliyet) kullanılabilir.
 

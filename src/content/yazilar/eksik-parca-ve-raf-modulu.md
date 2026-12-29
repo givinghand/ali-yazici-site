@@ -4,13 +4,18 @@ seo: "Raf montajında eksik parça ve modül takibi"
 description: "Sevk listesini teslim sayımı ve modül koduyla eşleştirin. Eksik, hasarlı ve yanlış kodlu 8 parçanın hangi modülleri durdurduğunu bulun."
 answer: "Toplam eksik sayısı bunu söylemez; parçalar modül koduyla eşleştirilmelidir. Her modül için gereken miktardan kullanılabilir parça düşülür. Örnekte 8 açık parça 3 modüle dağılmıştır: M-08’de 3, M-09’da 2, M-10’da 3. M-07 tamdır ve montaj oradan sürer."
 date: 2026-12-22
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [raf-montajı, sevkiyat, eksik-parça, otomatik-depo, montaj-sırası, saha-kaydı]
 ---
 
 Kamyonda eksik görünen 8 parçanın etkisi, hangi modüllere ait olduklarını bilmeden hesaplanamıyor.
 
 “8 parça eksik” cümlesi ustabaşına hangi aksa gideceğini söylemez. Ona modül modül neyin tam olduğunu gösteren bir liste gerekir. Aşağıdaki sevk listesi temsilîdir; kodlar ve sayılar gerçek bir projeden alınmadı. Mobilya kurarken bir vidanın eksik olduğunu düşünün. Kutudaki vida sayısı değil, hangi dolabın kapağının takılamadığı önemlidir.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Raf montajında tek bir bağlantı parçası eksik olsun. Eksik parça bedel olarak küçük görünse de ilgili modül tamamlanamadığı için ardından gelecek ölçüm ve montaj işleri bekleyebilir. Eksik listesinde parça kodunun yanına etkilenen modül ve ihtiyaç tarihi yazıldığında satın alma önceliği yalnız tutara göre belirlenmez.</p>
+</aside>
 
 ## 3 ayrı eksik
 

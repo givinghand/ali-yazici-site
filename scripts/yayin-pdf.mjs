@@ -1,10 +1,11 @@
 // Yayın sayfalarını A4 PDF olarak public/yayinlar/pdf/<ad>-<dil>.pdf dosyalarına basar.
-// Kullanım: npm run build && npm run yayin-pdf (metin değişince yeniden çalıştırın, ardından tekrar build alın)
+// Kullanım: npm run build && npm run yayin-pdf (yalnız Türkçe için: npm run yayin-pdf -- tr).
+// Metin değişince yeniden çalıştırın, ardından tekrar build alın.
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { chromium } from 'playwright';
+import { chromium } from 'playwright-core';
 
 const root = path.resolve('dist');
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2' };
@@ -19,7 +20,9 @@ await new Promise((r) => server.listen(4398, r));
 fs.mkdirSync('public/yayinlar/pdf', { recursive: true });
 const browser = await chromium.launch();
 const page = await browser.newPage({ reducedMotion: 'reduce' });
+const secilenDiller = new Set(process.argv.slice(2));
 for (const [dil, dir] of [['tr', 'yayinlar'], ...['en', 'de', 'fr', 'es', 'ar', 'ru'].map((d) => [d, `${d}/publications`])]) {
+  if (secilenDiller.size && !secilenDiller.has(dil)) continue;
   for (const ad of fs.readdirSync(path.join(root, dir)).filter((d) => fs.existsSync(path.join(root, dir, d, 'index.html')))) {
     await page.goto(`http://localhost:4398/${dir}/${ad}/`, { waitUntil: 'networkidle' });
     const meta = await page.evaluate(() => {

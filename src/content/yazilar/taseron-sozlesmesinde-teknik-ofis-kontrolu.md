@@ -4,7 +4,7 @@ seo: "Taşeron sözleşmesinde 8 kontrol"
 description: "Taşeron sözleşmesinde imzadan önce ölçü birimi, kapsam, fiyat değişimi ve bildirim süreleri için 8 kontrol."
 answer: "İmzadan önce 8 maddeye bakılır: kapsam ve sorumluluk sınırları, birim fiyat listesi, ölçüm kuralı, kesintiler ve teminat, ödeme vadesi, fiyat değişimi, iş programı ve bildirim süreleri, kalite. Her kalemin kapsamı, ölçü birimi ve dayanak belgesi yan yana yazılırsa uyuşmazlık yaratabilecek farklar imzadan önce görülür."
 date: 2026-07-31
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [taşeron, sözleşme, teknik-ofis, hakediş, satın-alma]
 ---
 
@@ -25,6 +25,11 @@ Aşağıdaki 8 kontrol, uyuşmazlık yaratabilecek ölçü ve kapsam farkların�
 | 8. Kalite | Kontrol formu imzalanmadan üstü kapatılmaz | Söküm bedeli tartışılır | İmzalı kontrol formu |
 
 Kesinti o ayın gideridir ve geri dönmez. Teminat ise taşeronun parasıdır; koşul sağlanınca iade edilir. İkisini hakedişte ayrı satırda gösterin.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Tesisat ekibi geçiş deliğini açmış, betonarme ekibi ise kendi işini tamamlamış sayılsın. Deliğin kapatılması sözleşmelerde açıkça bir tarafa verilmemişse iki ekip de bu işin bedel dışında olduğunu söyleyebilir. Kapsam ve sorumluluk matrisi imzadan önce hazırlandığında bu birleşim noktası sahada beklemeye dönüşmeden çözülür.</p>
+</aside>
 
 ## 1. Kapsam ve sınırlar
 
@@ -52,7 +57,7 @@ Metraj hangi kurala göre yapılacak? Boşluk düşümü, fire, ölçü birimi (
 
 ## 4. Kesintiler ve teminat
 
-Teminat oranı, iade koşulu, avans ve mahsup yöntemi, ortak gider kesintileri (elektrik, su, yemek, barınma) ve vergi–SGK kesintileri açıkça listelenmeli. Bu tabloyu sözleşme imzalanırken hakediş şablonuna bir kez işlemek, her ay aynı hatayı tekrarlamayı önler. Teminat, kiraya verdiğiniz evin depozitosudur: kiracı düzgün çıkarsa geri alır, camı kırıp çıkarsa cam oradan takılır.
+Teminat oranı, iade koşulu, avans ve mahsup yöntemi, ortak gider kesintileri (elektrik, su, yemek, barınma) ve vergi–SGK kesintileri açıkça listelenmeli. Bu tabloyu sözleşme imzalanırken hakediş şablonuna bir kez işlemek, her ay aynı hatayı tekrarlamayı önler. Teminatın kullanılması ve iadesi, sözleşmedeki koşullara ve ilgili mevzuata göre yürütülür.
 
 ## 5. Ödeme vadesi
 

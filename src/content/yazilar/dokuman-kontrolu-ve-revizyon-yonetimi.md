@@ -4,7 +4,7 @@ seo: "Doküman kontrolü ve revizyon yönetimi"
 description: "Bir paftanın 3 kopyasını geri çekme örneğiyle RFI yanıtlarını, revizyonları ve dağıtım listesini takip edin."
 answer: "Yeni revizyon yayımlandığında 2 iş birlikte yapılır: yeni pafta dağıtım listesindekilere teslim edilir, eski kopyalar tek tek geri alınıp geçersiz olarak işaretlenir. Kayıt listesinde yanıt tarihi, dağıtım ve geri çekme ayrı sütunlarda izlenir. Numaralandırma düzeni, revizyon ve durum kodları proje başında yazılır."
 date: 2026-09-04
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [doküman-kontrol, revizyon, RFI, teknik-ofis, kalite]
 ---
 
@@ -12,13 +12,18 @@ A revizyonunun 3 kopyasını sahaya dağıttınız. İkisi geri geldi, üçünc�
 
 Geçerliliğini yitirmiş bir paftayla çalışan ekip eski detayı uygularsa imalatı söküp yeniden yapmak gerekebilir. Aynı risk tabletteki eski dosyada da vardır. Taşındığınız evin eski adresini kapıdan sökmezseniz postacı oraya gitmeye devam eder. Suç postacıda değildir.
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Teknik ofiste yeni pafta yayımlanmış, sahada ise bir önceki çıktı kullanılıyor olsun. İki ekip de kendi elindeki belgeye göre doğru çalıştığını düşünürken aynı duvar farklı ölçülerle tarif edilir. Revizyonun dağıtımı, eski kopyaların geri çekilmesi ve teslim kaydı birlikte yürütüldüğünde doğru dosya yalnız sistemde bulunmaz, uygulayan kişinin eline de ulaşır.</p>
+</aside>
+
 ## 1. Numaralandırma düzeni
 
 Her dokümanın numarası; proje, disiplin, doküman tipi, bölge ve sıra numarasını içermeli. Örneğin *PRJ-STR-DWG-B1-0102*. Numaralandırma, proje başında yazılı bir prosedürle belirlenmeli ve tüm tasarımcılar ile taşeronlar aynı düzeni kullanmalı. Dosya adı “son_son_gerçek_son” diye biten bir klasörü herkes görmüştür. Numara düzeni o klasörün panzehiridir.
 
 ## 2. Revizyon ve durum kodları
 
-Revizyon numarası (A, B, C ya da 00, 01, 02) ile dokümanın **durumu** ayrı şeylerdir. "Bilgi için", "onay için", "uygulamaya esas" gibi durum kodları açık olmalı. Sahaya yalnızca *uygulamaya esas* paftalar gitmeli. Revizyon ekmeğin hangi fırından çıktığını, durum ise yenip yenmeyeceğini söyler. Taze ama henüz pişmemiş ekmeği sofraya koymazsınız.
+Revizyon numarası (A, B, C ya da 00, 01, 02) ile dokümanın **durumu** ayrı şeylerdir. "Bilgi için", "onay için", "uygulamaya esas" gibi durum kodları açık olmalı. Sahaya yalnızca *uygulamaya esas* paftalar gitmeli. Daha yeni tarihli bir dosya, uygulama için onaylanmış olmayabilir; iki bilgi ayrı kontrol edilmelidir.
 
 ## 3. Doküman kayıt listesi
 

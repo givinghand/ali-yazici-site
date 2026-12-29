@@ -4,12 +4,18 @@ seo: "Şantiye kurulumu: yerleşim planı ve ihtiyaç listesi"
 description: "Şantiye kurarken çit, ofis, depo, vinç ve yol nereye konur? Yerleşim planı, ihtiyaç listesi ve elektrik–su hesabı örneğiyle."
 answer: "Şantiye kurulumunda sıra şudur: parsel sınırı ve giriş, malzeme yolu, vinç ya da pompa yeri, stok alanları, ofis ve depo, son olarak elektrik ve su. Önce kamyonun nereden girip nereden çıkacağını çizin, kalan her şeyi ona göre yerleştirin. Orta ölçekli bir konut şantiyesi 1–2 haftada kurulur."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [şantiye-kurulumu, mobilizasyon, şantiye-yönetimi, yerleşim-planı]
 ---
 
-Şantiye, işin yapıldığı atölyedir. Mutfağında buzdolabı bir odada, ocak öteki odada olan aşçı yemeği yine yapar, ama gününün yarısını yürüyerek geçirir. Demir sahası vincin ulaşamadığı köşede kalan şantiye de aynı durumdadır.
+Şantiye yerleşimi, ekiplerin ve malzemenin günlük hareketini belirler. Demir sahası, depo, erişim yolları ve vinç çalışma alanları birlikte planlanmadığında gereksiz taşıma ve beklemeler oluşabilir.
 
 İyi bir yerleşim ilk hafta 1 gün daha düşünmeyi gerektirir, sonraki 12 ay boyunca her gün zaman kazandırır.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Konteynerler sahaya gelmiş, geçici elektrik başvurusu ise henüz sonuçlanmamış olsun. Ofisin fiziksel olarak hazır olması çalışmaya başlayabildiği anlamına gelmez. Abonelikler, ulaşım, depolama ve vinç erişimi aynı hazırlık programında takip edildiğinde mobilizasyonun gerçek tamamlanma koşulları görülür.</p>
+</aside>
 
 ## Önce yolu çizin
 

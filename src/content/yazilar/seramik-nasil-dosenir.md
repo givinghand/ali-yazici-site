@@ -4,10 +4,16 @@ seo: "Seramik nasıl döşenir? Yapıştırıcı seçimi ve metraj"
 description: "C1, C2, S1 ne demek, m²’ye kaç kg yapıştırıcı gider, seramik neden kabarır? Karo seçimi, döşeme sırası ve fire hesabı."
 answer: "Seramik döşemede sıra şudur: zemini düzelt, planı kur, uygun yapıştırıcıyı seç, karoyu tam dolu yapıştır, derz boşluğu bırak, 24 saat sonra derz dolgusunu yap. İç mekânda küçük karo için C1, büyük karo, porselen, dış mekân ve yerden ısıtma için C2 S1 yapıştırıcı kullanılır. Düz döşemede %5–8, çapraz döşemede %12–15 fire eklenir."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [seramik, yapıştırıcı, derz, metraj, ince-işler]
 ---
 
-Seramik gürültüyle kabarır. Kışın bir gece odada patlama gibi bir ses gelir, sabah 4 karo çadır olmuştur. Neden çoğunlukla aynıdır: altı boş, kenarı sıkışık döşeme.
+Seramikte kabarma ve ayrılma; altlık, yapışma, nem ve hareket derzi koşullarıyla ilişkili olabilir. Uygulama öncesinde yüzeyi ve sistem detaylarını birlikte kontrol etmek, sorunu yalnız kaplama malzemesine bağlamayı önler.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Seramik ekibi ilk sırayı bir köşeden başlatmak üzere olsun. Kuru yerleşimde kapı önünde çok dar bir parça kalacağı görülürse başlangıç çizgisi henüz yapıştırıcı sürülmeden değiştirilebilir. Bu kısa prova, odanın sonunda ortaya çıkacak görsel sorunu işin başında çözmeye yarar.</p>
+</aside>
 
 ## Karo seçimi
 

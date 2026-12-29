@@ -4,11 +4,16 @@ seo: "Raf taşıyıcılı (rack-clad) ASRS depo nedir?"
 description: "Raf taşıyıcılı depoda çatı ve cephe doğrudan rafa oturur. Deprem hattı, çapraz, kiriş ve ankraj hesabını 3B çizimlerle ve öbür AS/RS tipleriyle kıyaslayarak görün."
 answer: "Raf taşıyıcılı (rack-clad) depoda raf hem paletleri hem binayı taşır: çatı makasları ve cephe kaplaması doğrudan raf dikmelerine bağlanır. Ayrı bina çeliği gerekmez, ama raf artık kar, rüzgâr ve deprem yükünü de karşılar. Bu yüzden çelik tonajı, deprem bağlantıları ve ankraj sayısı bütçenin ana girdileri olur."
 date: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [AS/RS, raf-taşıyıcılı, çelik-yapı, deprem, depo]
 ---
 
-Klasik depoda önce bina yapılır, sonra raf kurulur. Raf taşıyıcılı depoda sıra tersine döner: raf yükselir, çatı ve cephe ona asılır. 2 yapı yerine tek yapı vardır. Bu yazı o tek yapının neyi taşıdığını ve ön hesapta nasıl sayıldığını gösteriyor. Kitaplığı odaya koymak yerine odayı kitaplığın üstüne giydirmek gibi.
+Klasik depoda önce bina yapılır, sonra raf kurulur. Raf taşıyıcılı depoda sıra tersine döner: raf yükselir, çatı ve cephe ona asılır. 2 yapı yerine tek yapı vardır. Bu yazı o tek yapının neyi taşıdığını ve ön hesapta nasıl sayıldığını gösteriyor. Raf sistemi bu çözümde bina taşıyıcısının görevini de üstlenir.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Montaj ekibi rafları kurarken çatı ekibinin de sahaya gelmek üzere olduğunu düşünün. İstif makinesinin içeri alınacağı açıklık önceden kararlaştırılmamışsa çatının erken kapanması işleri hızlandırmak yerine durdurabilir. Montaj sırası, geçici stabilite ve makine erişimi aynı programda ele alındığında her ekip bir sonraki ekibin çalışacağı koşulu da hazırlamış olur.</p>
+</aside>
 
 ## Raf neyi taşır?
 
@@ -30,7 +35,7 @@ Raf dikmesi paletin ağırlığını indirir. Bu tipte aynı dikmeye 3 yük daha
 4. Cephe kuşakları ve çatı makasları rafa bağlanır.
 5. Cephe, ardından çatı kaplanır.
 
-Kaplama bitene kadar raf açıkta durur. Bu sürede rüzgâr yükü tamamlanmış binadakinden farklıdır; geçici bağlantıları statik proje vermelidir. Şemsiyeyi rüzgârda yarı açık tutmak gibi: tam kapalıyken de tam açıkken de ne olacağı bellidir, asıl zor olan aradaki hâlidir.
+Kaplama bitene kadar raf açıkta durur. Bu sürede rüzgâr yükü tamamlanmış binadakinden farklıdır; geçici bağlantıları statik proje vermelidir. Tamamlanmış yapının hesabı, bütün geçici montaj durumlarını kendiliğinden kapsamaz.
 
 ## Deprem hatları
 
@@ -67,7 +72,7 @@ Bu değerler proje verisi yokken kullanılan ön tasarım kabulleridir. Çelik t
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Karşılaştırmada 2 bütçeyi aynı kapsama getirin. Bina içi rafın yanına ayrı binanın taşıyıcı çeliğini de yazmazsanız raf taşıyıcılı çözüm olduğundan pahalı görünür. Çatı ve cephe kaplaması 2 çözümde de vardır. Biri eşyalı, öbürü boş 2 evin kirasını kıyaslamak gibi olur.
+Karşılaştırmada 2 bütçeyi aynı kapsama getirin. Bina içi rafın yanına ayrı binanın taşıyıcı çeliğini de yazmazsanız raf taşıyıcılı çözüm olduğundan pahalı görünür. Çatı ve cephe kaplaması 2 çözümde de vardır. Aynı kapsam sağlanmadan toplamlar arasındaki fark bir sistemin daha pahalı olduğunu göstermez.
 
 ## Ne zaman seçilir?
 

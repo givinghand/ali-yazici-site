@@ -4,13 +4,18 @@ seo: "Şantiye envanter takibi: çelik ve AS/RS malzemesi"
 description: "Üretilecek, sahaya gelen ve taşerona teslim edilen miktarı aynı kod listesinde izleyin. Kontrol noktaları, sözleşme maddeleri ve sevkiyat hesabı."
 answer: "Her ürün kodu için 3 miktar izlenir: üretilecek toplam, sahaya gelen ve çelik montaj ekibine teslim edilen. Aradaki farklar malzemenin fabrikada, depoda ya da taşeronda olduğunu gösterir. Taşeronun envanter sorumlusu her gün ana yükleniciye rapor verir, haftalık ortak sayım kaydı doğrular. Yeni sevkiyatın tarihi, sahadaki malzemenin kaç gün yeteceğinden hesaplanır."
 date: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [envanter, malzeme-takibi, sevkiyat, taşeron, çelik-montaj, otomatik-depo]
 ---
 
 Sahada 11.400 kiriş var, ekip yine de duruyor. Çünkü beklediği parça kiriş değil, deprem çaprazı.
 
 Çelik işlerinde ürün çeşidi çoktur: 15 çeşit cıvata, somun, kiriş, ayak, deprem kolonu, çapraz, sigma profil. Toplam tonaja bakarak hangisinin biteceğini göremezsiniz. Aşağıdaki düzen her ürünü kod bazında, fabrikadan montajın bittiği yere kadar izler. Örnekteki kodlar ve sayılar temsilîdir. Mutfakta 5 kilo un, 30 yumurta olması kek yapabileceğiniz anlamına gelmez; kabartma tozu yoksa fırını yakmanın faydası yok.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Bir matkap depodan çıkmış, fakat hangi ekibe verildiği kaydedilmemiş olsun. Yeni ekip aynı aleti isteyince sahada bulunmasına rağmen tekrar satın alma gündeme gelebilir. Zimmet, iade ve bakım kaydı birlikte tutulduğunda satın alma kararı tahmine değil mevcut envantere dayanır.</p>
+</aside>
 
 ## 3 miktar, 3 fark
 
@@ -211,7 +216,7 @@ Ekip günde 4 modülün çelik montajını yapıyor. Yettiği modül sayısını
 | SM-16 | 20 | 5 + 2 | 13 | İzleyin |
 | CV-16 | 25 | 5 + 2 | 18 | İzleyin |
 
-Çaprazda malzeme 9 gün yetiyor, yenisi 10 günde geliyor. Bugün çağrılsa bile ekip bir gün bekler. Bir günlük iş 20 çaprazdır; bu kadarlık küçük bir partiyi öne almak, vinci ve ekibi bekletmekten çoğu zaman ucuzdur. Beklemenin tutarını [vinç beklemesi ve ekip](/yazilar/vinc-beklemesi-ve-ekip) yazısındaki gibi hesaplayabilirsiniz. Tüp bittikten sonra sipariş verirseniz yemek yarım kalır; tüpün hafiflediğini fark ettiğiniz gün aramanız gerekir.
+Çaprazda malzeme 9 gün yetiyor, yenisi 10 günde geliyor. Bugün çağrılsa bile ekip bir gün bekler. Bir günlük iş 20 çaprazdır; bu kadarlık küçük bir partiyi öne almak, vinci ve ekibi bekletmekten çoğu zaman ucuzdur. Beklemenin tutarını [vinç beklemesi ve ekip](/yazilar/vinc-beklemesi-ve-ekip) yazısındaki gibi hesaplayabilirsiniz. Sipariş eşiğini, kalan stok ve tedarik süresini birlikte izleyerek belirleyin.
 
 Günlük hızı son 2 haftanın gerçekleşen ortalamasından alın. Hız artarsa bütün tarihler öne gelir.
 

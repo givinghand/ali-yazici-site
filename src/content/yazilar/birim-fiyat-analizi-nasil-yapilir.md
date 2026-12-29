@@ -4,13 +4,18 @@ seo: "Birim fiyat analizi nasıl yapılır?"
 description: "Günlük üretim 16 m²’den 12 m²’ye düştüğünde işçilik ve toplam birim fiyat nasıl değişir? Hesabı Excel’de izleyin."
 answer: "Birim fiyat analizi; malzeme, işçilik ve makinenin birim fiyattaki payını ayrı satırlarda gösterir, toplama genel gider ve kârı ekler. Örnekteki seramik işinde günlük üretim 16 m²’den 12 m²’ye düşünce birim işçilik 356,25 TL’den 475 TL’ye, birim fiyat 1.159,92 TL’den 1.312,81 TL’ye çıkar."
 date: 2026-03-20
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [birim-fiyat, analiz, teklif, maliyet, teknik-ofis]
 ---
 
 Aynı ekip daha az alan tamamladığında birim işçilik maliyeti yükselir. Örnekte günlük üretim 1/4 azalıyor. Malzeme fiyatları sabitken toplam birim fiyat 1.159,92 TL’den **1.312,81 TL**’ye çıkıyor.
 
-**Birim fiyat analizi**; malzeme, işçilik ve makinenin birim fiyattaki payını satır satır gösterir. Teklifte, ek işte ve taşeron görüşmesinde fiyatın dayanağı bu tablodur. Lokantada menüye bakınca yalnız fiyatı görürsünüz. Analiz sizi mutfağa sokar: et ne kadar, aşçı ne kadar, kira ne kadar, patrona ne kalıyor.
+**Birim fiyat analizi**; malzeme, işçilik ve makinenin birim fiyattaki payını satır satır gösterir. Teklifte, ek işte ve taşeron görüşmesinde fiyatın dayanağı bu tablodur. Analiz, toplam fiyatın hangi kaynak ve kabullerden oluştuğunu görünür kılar.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Aynı duvar için iki ekip aynı malzeme fiyatını kullanıp farklı teklif versin. Farkın nedeni bir ekibin kesim, taşıma ve beklemeyi işçilik hesabına katması olabilir. Analiz girdileri açıldığında hangi teklifin uygulanabilir olduğu anlaşılır; düşük görünen toplamın arkasında eksik bir iş adımı kalıp kalmadığı da görülür.</p>
+</aside>
 
 ## Analizin yapısı
 
@@ -76,7 +81,7 @@ Taşeron teklifini görüşürken ilk soru şu olmalı: "Günlük üretimi kaç 
 
 ### Kâr hangi tutar üzerinden?
 
-Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulanır. 2 satıra ayırırsanız matrah değişir: önce %15 genel gider (139,19 TL) eklenir, kâr bunun üzerinden hesaplanır. Geriye kalan 92,79 TL kârın 1.067,13 TL’ye oranı yaklaşık %8,70’tir ve toplam yine 1.159,92 TL olur. Oranı %8,7 diye yuvarlayıp geri çarparsanız 92,84 TL bulursunuz; bu yüzden tutarı esas alın. Aynı %25'i satış fiyatı üzerinden kâr marjı sanmak yaygın bir hatadır; 231,98 TL, satış fiyatının %20'sidir. Teklifte oranın yanına matrahını da yazın. Fiyatın üstüne %25 koymak ile fiyatın içinden %25 almak ayrı şeylerdir. %20 indirimi %20 zamla geri alamadığınız gibi.
+Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulanır. 2 satıra ayırırsanız matrah değişir: önce %15 genel gider (139,19 TL) eklenir, kâr bunun üzerinden hesaplanır. Geriye kalan 92,79 TL kârın 1.067,13 TL’ye oranı yaklaşık %8,70’tir ve toplam yine 1.159,92 TL olur. Oranı %8,7 diye yuvarlayıp geri çarparsanız 92,84 TL bulursunuz; bu yüzden tutarı esas alın. Aynı %25'i satış fiyatı üzerinden kâr marjı sanmak yaygın bir hatadır; 231,98 TL, satış fiyatının %20'sidir. Teklifte oranın yanına matrahını da yazın. Fiyatın üstüne %25 koymak ile fiyatın içinden %25 almak ayrı şeylerdir. Oranlar farklı matrahlara uygulandığında aynı sonucu vermez.
 
 ### Hazır şablon
 

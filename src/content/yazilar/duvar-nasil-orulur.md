@@ -4,10 +4,16 @@ seo: "Tuğla, gazbeton ve bims duvar nasıl örülür?"
 description: "1 m² duvara kaç tuğla gider, harç mı yapıştırıcı mı kullanılır, lento kaç cm oturur? 3 malzemenin farkı ve örme kuralları."
 answer: "Duvar örmede sonucu ilk sıra belirler: ilk sıra terazide ve harç yatağında kurulur, sonraki sıralar şaşırtmalı örülür. Tuğla ve bims harçla, gazbeton 2–3 mm ince yapıştırıcıyla örülür. Günde en çok yaklaşık 1,5 m yükselin, lentoyu her yanda en az 20 cm oturtun, duvarı kirişin altına sıkıştırmadan esnek dolguyla bitirin."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [duvar, tuğla, gazbeton, bims, lento]
 ---
 
-Duvarın kaderi ilk sırada yazılır. İlk sırada 1 cm’lik eğrilik, 3 metre yukarıda sıvacının kapatacağı bir kambur olur. Gömleğin ilk düğmesini yanlış iliklemek gibi: fark ettiğinizde en üste gelmişsinizdir.
+İlk sıra, duvarın konumunu ve doğrultusunu belirler. Başlangıçtaki kot veya gönye farkı üst sıraları ve sıva kalınlığını etkileyebilir. İlk sırayı aks, kot ve proje ölçüleriyle kontrol edin.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Duvardaki ilk sıra birkaç milimetre kaçık başlasın. Üst sıralarda bu farkı harçla toparlamak, sıva kalınlığını ve kapı boşluklarını da etkileyebilir. İlk sırada aks, kot ve gönye kontrolüne ayrılan zaman, sonraki ekiplerin aynı hatayı farklı malzemelerle düzeltmesini önler.</p>
+</aside>
 
 ## Hangi malzeme?
 
@@ -53,7 +59,7 @@ Uzun ya da yüksek duvarda yatay ve düşey hatıl gerekir. Yaklaşık 3 metreyi
 
 ## Betonla birleşim
 
-Kolon ve kirişe sıkı örülen duvar, sarsıntıda çerçeveyle birlikte zorlanır ve köşesinden ezilir. Bu yüzden duvarı taşıyıcıya esnek dolgu ve tutucu profille bağlayan ayrıntılar kullanılır. Kapının menteşe tarafındaki pay gibi düşünün; pay yoksa sürter.
+Kolon ve kirişe sıkı örülen duvar, sarsıntıda çerçeveyle birlikte zorlanır ve köşesinden ezilir. Bu yüzden duvarı taşıyıcıya esnek dolgu ve tutucu profille bağlayan ayrıntılar kullanılır. Birleşim detayları, taşıyıcı sistemle dolgu duvarın etkileşimi dikkate alınarak uygulanmalıdır.
 
 Betonla tuğlanın birleştiği çizgiye sıvadan önce file konur. 2 malzeme sıcaklıkla farklı uzar, filesiz sıva tam o çizgiden çatlar.
 

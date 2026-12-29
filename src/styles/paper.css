@@ -187,3 +187,9 @@ body.paper .tocdock { font-family: var(--serif) }
 /* Küçük menü işaretleri: iki zeminde de belirgin çerçeve ve kalın çizgi */
 body.paper .nav button:not(.menu) { border: 1.5px solid var(--ink); color: var(--ink) }
 body.paper .nav button svg { stroke-width: 2.2 }
+
+/* Tablo başlığı, govde.ts'nin eklediği kaydırma kutusundan kopmasın. */
+@media print {
+  .pp-body .tbl-cap { break-after: avoid }
+  .pp-body .tbx { break-inside: avoid; overflow: visible }
+}

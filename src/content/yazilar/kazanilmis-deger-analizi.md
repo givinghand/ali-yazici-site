@@ -4,7 +4,7 @@ seo: "Kazanılmış değer analizi (EVM)"
 description: "PV, EV ve AC ile maliyet ve program performansını ölçün. CPI ve SPI değerlerini aynı rapor tarihinde yorumlayın."
 answer: "Harcama oranı tek başına fiziksel ilerlemeyi göstermez. Kazanılmış değer analizinde (EVM) tamamlanan işin bütçedeki karşılığı (EV), aynı tarihteki gerçekleşen maliyetle (AC) ve planlanan değerle (PV) karşılaştırılır: CPI = EV ÷ AC, SPI = EV ÷ PV. İş geç bitse bile tamamlandığında EV ve PV eşitlenebilir; bu yüzden bitiş tarihini ayrıca kontrol edin."
 date: 2026-06-19
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [kazanılmış-değer, EVM, maliyet-kontrol, planlama, raporlama]
 ---
 
@@ -14,13 +14,18 @@ Bir tencere yemek yapacaksınız, malzeme paranızın %60’ı gitti. Soğan do�
 
 Bu hesaba **kazanılmış değer yöntemi** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)) denir.
 
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Aylık toplantıda bütçenin yarısının harcandığı söylenince işin de yarılandığı düşünülebilir. Sahadaki ölçüm tamamlanan işin daha az olduğunu gösteriyorsa harcama ile ilerleme aynı hızda gitmiyordur. İki veri aynı kesim tarihinde karşılaştırıldığında sorun aylar sonra değil, ekip ve yöntem kararlarını değiştirebilecek kadar erken görülür.</p>
+</aside>
+
 ## 3 temel büyüklük
 
 - **PV (Planlanan Değer):** Bugüne kadar, iş programına göre yapılmış olması gereken işin bütçe tutarı. [S-eğrisindeki](/yazilar/nakit-akisi-ve-s-egrisi) planlanan çizgidir.
 - **EV (Kazanılmış Değer):** Bugüne kadar **fiilen yapılan** işin bütçe tutarı. Yapılan miktar × bütçe birim fiyatı.
 - **AC (Gerçekleşen Maliyet):** Yapılan iş için fiilen harcanan tutar.
 
-Aynı yemekle söylersek: PV “saat 6’da tencerenin yarısı pişmiş olacak” sözünüz, EV o saatte gerçekten pişen kısım, AC ise markete bıraktığınız paradır.
+PV, rapor tarihinde yapılması planlanan işin bütçe karşılığıdır. EV, aynı tarihte tamamlanan işin bütçe karşılığını; AC ise bu iş için gerçekleşen maliyeti gösterir.
 
 ## Sapmalar ve endeksler
 
@@ -29,7 +34,7 @@ Aynı yemekle söylersek: PV “saat 6’da tencerenin yarısı pişmiş olacak�
 - **CPI** = EV ÷ AC. 1'in altı, harcanan her liranın bir liradan az iş ürettiğini gösterir.
 - **SPI** = EV ÷ PV. 1'in altı, planlanandan yavaş ilerlemeyi gösterir.
 
-CPI 1’in altına indiyse iş sizi yiyor demektir: cebinizden 1 lira çıkıyor, sahada karşılığı 1 lira etmiyor. 1’in üstündeyse rahat olun, aynen devam. SPI da saatinizdir; 1’in altındaysa otobüsün arkasından koşuyorsunuz.
+CPI 1’in altındaysa gerçekleşen maliyet, tamamlanan işin bütçe karşılığını aşmıştır. 1’in üzerinde olması olumlu bir işaret olabilir; veri bütünlüğü ve kalan işin koşulları yine kontrol edilmelidir. SPI ise parasal ilerlemeyi planla karşılaştırır; bitiş tarihine etkisi kritik yolla birlikte değerlendirilir.
 
 ## Bir örnek
 
@@ -74,7 +79,7 @@ EVM bir sorunun varlığını ve büyüklüğünü gösterir, **nedenini** göst
 - İlerleme ölçüm yöntemi (miktar, kilometre taşı, yüzde) her aktivite için belli mi?
 - Gerçekleşen maliyet aynı kırılım kodlarıyla muhasebeden alınabiliyor mu?
 - Ölçüm tarihi PV, EV ve AC için aynı gün mü?
-- Rapor tek sayfada CPI, SPI ve tamamlanma tahminini (EAC) gösteriyor mu?
+- Rapor tek sayfada CPI, SPI ve iş sonu maliyet öngörüsünü (EAC) gösteriyor mu?
 
 ## Sık sorulan sorular
 

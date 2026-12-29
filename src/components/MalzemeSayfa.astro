@@ -1,4 +1,6 @@
 ---
+import Anlati from './Anlati.astro';
+import { MALZEME_ANLATILARI } from '../data/sayfa-anlatilari';
 // Yapı malzemeleri: grup verilmezse grupların dizini, verilirse grubun genel özellikleri, tablosu ve malzemeleri
 import Detay from './Detay.astro';
 import Kart from './Kart.astro';
@@ -33,6 +35,7 @@ const yan = a ? [
   {a && m ? <>
     <h2>{T('Genel özellikler', 'General properties')}</h2>
     {m[2].map((p) => <p>{p}</p>)}
+    {lang === 'tr' && <Anlati metin={MALZEME_ANLATILARI[a.id]} />}
     <h2>{T('Hangisi nerede kullanılır?', 'Which one goes where?')}</h2>
     <div class="dt-tw"><table><thead><tr><th scope="col">{T('Malzeme', 'Material')}</th><th scope="col">{T('Kullanım yeri', 'Where it is used')}</th><th scope="col">{T('Bakılacak özellik', 'What to check')}</th></tr></thead>
       <tbody>{m[3].map(([id, yer, bak]) => <tr><th scope="row"><a class="link" href={terimYol(id, lang)}>{kisa(id)}</a></th><td>{yer}</td><td>{bak}</td></tr>)}</tbody></table></div>

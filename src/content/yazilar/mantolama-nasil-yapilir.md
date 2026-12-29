@@ -4,10 +4,16 @@ seo: "Mantolama nasıl yapılır? Kaç cm olmalı, sık hatalar"
 description: "Mantolama katmanları, EPS ve taş yünü farkı, kalınlık hesabı, dübel sayısı ve cephede çatlağa yol açan 10 hata."
 answer: "Mantolama 7 adımda yapılır: yüzey hazırlığı, su basman profili, levhanın yapıştırılması, dübelleme, köşe ve file sıvası, astar, dış kaplama. Çoğu konutta 5–10 cm yalıtım kullanılır; kalınlık iklim bölgesine göre hesaplanır. Levha kenarlarına çepeçevre, ortasına öbek hâlinde yapıştırıcı sürülür, m²’ye çoğunlukla 6 dübel çakılır, file en az 10 cm bindirilir."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [mantolama, ısı-yalıtımı, eps, taş-yünü, cephe]
 ---
 
 Mantolama binanın kabanıdır. Düğmesi eksik, omzu açık bir kaban ne kadar kalın olursa olsun üşütür. Cephede de sonucu levhanın kalınlığından önce köşeler, pencere kenarları ve birleşimler belirler.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Cephede levhalar düzgün dizilmiş ve sıva tamamlanmış olsun. Pencere denizliği yeni kaplama kalınlığına göre uzatılmadıysa ilk yağmurda su bitmiş cephenin içine yürüyebilir. Yalıtım sistemi açıklıklar ve su tahliye detaylarıyla birlikte ele alındığında yalnız geniş yüzey değil, sistemin kesildiği noktalar da korunur.</p>
+</aside>
 
 ## Hangi levha?
 

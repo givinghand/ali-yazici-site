@@ -1,6 +1,8 @@
 ---
 // Tek terim sayfası: tanım, açıklama, örnek, uygulama adımları, sık hata, sorular ve ilgili yazı/araç/şablon
 import Detay from './Detay.astro';
+import Anlati from './Anlati.astro';
+import { ANLATILAR } from '../data/anlatilar';
 import Cizim from './Cizim.astro';
 import { ARAMA_BASLIK, ARAMA_YAZI } from '../data/arama';
 import type { Derin } from '../data/derin/tip';
@@ -51,6 +53,7 @@ const yan = [
   {ciz && <Cizim id={id} lang={lang} />}
   <h2>{T('Ne işe yarar?', 'What it is for')}</h2>
   <p>{t.u}</p>
+  {lang === 'tr' && <Anlati metin={ANLATILAR[id]} />}
   {t.o && <p class="dt-orn"><b>{T('Örnek', 'Example')}</b>{t.o}</p>}
   {t.o2 && <p class="dt-orn"><b>{T('2. örnek', 'Second example')}</b>{t.o2}</p>}
   {derin?.b.map(([baslik, parcalar]) => <><h2>{baslik}</h2>{parcalar.map((x) => typeof x === 'string' ? <p>{x}</p> : Array.isArray(x) ? <ul>{x.map((y) => <li>{y}</li>)}</ul> :

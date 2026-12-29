@@ -1,4 +1,6 @@
 ---
+import Anlati from './Anlati.astro';
+import { ARAC_ANLATILARI } from '../data/sayfa-anlatilari';
 // Araç sayfası altı: nasıl kullanılır, sık sorulan sorular ve WebApplication + FAQPage yapısal verisi
 import Author from './Author.astro';
 import { TOOL_INFO } from '../data/tool-info';
@@ -17,6 +19,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
 ---
 <section class="wrap tinfo">
   <div class="article">
+    {tr && <Anlati metin={ARAC_ANLATILARI[slug]} />}
     <h2>{T('Nasıl kullanılır?', 'How to use it')}</h2>
     <ol>{d.how.map((s) => <li>{s}</li>)}</ol>
     <h2>{T('Sık sorulan sorular', 'Frequently asked questions')}</h2>

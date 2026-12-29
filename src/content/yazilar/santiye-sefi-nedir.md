@@ -4,13 +4,18 @@ seo: "Şantiye şefi nedir, ne iş yapar?"
 description: "Şantiye şefinin günlük işlerini, kullandığı belgeleri ve Türkiye’deki resmî görevlerini ayrı başlıklarda inceleyin."
 answer: "Şantiye şefi, bir yapının sahada projesine, sözleşmesine ve programına uygun yapılmasını yöneten teknik kişidir: günlük işleri dağıtır, ekipleri koordine eder, imalatı kontrol eder ve ilerlemeyi kaydeder. Türkiye’de ruhsata kayıtlı şantiye şefinin ayrıca yönetmelikle belirlenmiş resmî yükümlülükleri vardır; firmadaki unvan tek başına bu atamanın kanıtı değildir."
 date: 2026-06-29
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [şantiye-yönetimi, kariyer, taşeron, planlama, temel-bilgi]
 ---
 
 Sabah ilk iş, o gün hangi imalatların başlayabileceğini kontrol etmek. Güncel pafta var mı, ekip hazır mı, gerekli kontrol yapılmış mı? Bu iş dağılımı firmaya göre değişir. Resmî şantiye şefliği sorumluluklarını ayrı ele alıyorum. Bir orkestra şefi hiçbir enstrümanı çalmaz ama kemancı geç kalınca salondaki herkes ona bakar. Şantiye şefliği de biraz böyledir.
 
 Günlük görevleri bir döküm günü üzerinden anlatacağım; saat saat plan yazının ortasında.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Sabah saha turunda ertesi gün başlayacak ekibin çalışma alanının malzemeyle dolu olduğu görülsün. Bu konu yalnız o günkü imalata bakılan bir toplantıda fark edilmeyebilir. Alanın zamanında hazırlanması, ekipler arasındaki teslimin kontrol edilmesi ve sorumlunun belirlenmesi, şantiye şefinin günlük koordinasyonunu somutlaştırır.</p>
+</aside>
 
 ## Kısaca şantiye şefi
 

@@ -4,10 +4,16 @@ seo: "Laminat parke mi, lamine parke mi? Farkları ve döşeme"
 description: "Laminat, lamine, masif ve SPC parke farkı, AC sınıfı, döşeme payı ve fire hesabı. Hangi odaya hangisi uygun?"
 answer: "Laminat parke, üstünde ahşap desenli baskı olan preslenmiş levhadır; çizilmeye dayanıklı ve ekonomiktir. Lamine parkenin üstünde gerçek ahşap katmanı bulunur; daha sıcak görünür ve zımparalanabilir, ama çizilir ve pahalıdır. Yoğun kullanılan evde AC4 laminat, salonda doğallık isteyenler için lamine, ıslanma riski olan mutfakta SPC uygun seçimdir. Hepsinde duvardan 10–15 mm boşluk bırakılır."
 date: 2026-12-28
+updated: 2026-12-29
 tags: [parke, laminat, lamine, zemin-kaplama, süpürgelik]
 ---
 
 Adları 1 harf farklı, kendileri bambaşka 2 ürün. Laminat ahşabın fotoğrafı, lamine ahşabın kendisidir. Fotoğrafı silerek temizlersiniz; gerçeğini zımparalayıp yenilersiniz.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Mağazada iki parke numunesi benzer renkte görünsün. Kullanılacak oda, yerden ısıtma koşulları ve bakım beklentisi konuşulduğunda aynı görünümün aynı kullanım ömrünü vaat etmediği anlaşılır. Seçim yüzey deseninin yanında ürünün teknik özellikleriyle yapıldığında teslimden sonraki beklentiler de daha gerçekçi olur.</p>
+</aside>
 
 ## 4 parkenin farkı
 
@@ -39,7 +45,7 @@ Kalınlık da önemlidir: 8 mm yaygın, 10–12 mm daha tok ses verir ve küçü
 
 1. Şapın nemini ölçtürün: çimentolu şapta %2, yerden ısıtmalıda %1,8 CM sınırı yaygındır. Süre hesabı [şap yazısında](/yazilar/sap-kac-cm-kac-gunde-kurur).
 2. Zemini 2 metrelik mastarla kontrol edin; 2–3 mm’den fazla dalgayı tesviye edin.
-3. Paketleri açmadan, döşeneceği odada 48 saat yatay bekletin. Uçaktan inen yolcu gibi, ahşabın da iklime alışması gerekir.
+3. Paketleri açmadan, döşeneceği odada 48 saat yatay bekletin. Bekletme süresi ve ortam koşullarında ürünün uygulama talimatını esas alın.
 4. Boya, seramik ve mutfak işini bitirin.
 
 ## Döşeme sırası

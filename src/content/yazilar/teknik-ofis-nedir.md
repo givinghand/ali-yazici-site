@@ -2,15 +2,15 @@
 title: "Teknik ofis bir imalatı nasıl takip eder?"
 seo: "Teknik ofis nedir, ne iş yapar?"
 description: "Teknik ofiste bir imalatın paftadan metraja, fiyat analizine ve hakedişe nasıl geçtiğini örnek görevlerle izleyin."
-answer: "Teknik ofis, inşaat projesinin miktar, fiyat ve program kayıtlarını tutan birimdir. Bir imalatı 4 adımda izler: paftadan miktarı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. İş programı, sözleşme ve taşeron kontrolü, doküman yönetimi, fiyat farkı ve kesin hesap da görevleri arasındadır."
+answer: "Teknik ofis, inşaat projesinin miktar, fiyat ve program kayıtlarını tutan birimdir. Bir imalatı 4 adımda izler: projeden metrajı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. İş programı, sözleşme ve taşeron kontrolü, doküman yönetimi, fiyat farkı ve kesin hesap da görevleri arasındadır."
 date: 2026-02-13
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [teknik-ofis, kariyer, hakediş, metraj, temel-bilgi]
 ---
 
 Bir katın duvarları için iş önce paftada başlar. Teknik ofis miktarı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. Bir satırın bu 4 aşamada nasıl değiştiğine bakalım.
 
-Saha ve teknik ofis ekipleri aynı imalatı farklı kayıtlarla izler. Örnekte bir duvarın metrajını ve hakedişini birlikte izleyeceğiz. Saha yemeği pişirir, teknik ofis malzemeyi, tarifi ve hesabı tutar. Biri olmadan öteki ya aç kalır ya zarar eder.
+Saha ve teknik ofis ekipleri aynı imalatı farklı kayıtlarla izler. Örnekte bir duvarın metrajını ve hakedişini birlikte izleyeceğiz. Sahadaki üretimle teknik ofisteki miktar, maliyet ve program kayıtları birbirini besler; kayıtların güvenilirliği bu iki ekibin birlikte kontrolüne bağlıdır.
 
 ## Bir duvarın 4 kaydı
 
@@ -21,7 +21,7 @@ Saha ve teknik ofis ekipleri aynı imalatı farklı kayıtlarla izler. Örnekte 
 | 3. Saha | İmzalı ataşman | Ölçülen net 14,54 m² |
 | 4. Hakediş | Birikimli icmal | 14,54 × 1.000 = 14.540 TL |
 
-Paftadaki miktar bütçeyi, sahada ölçülen miktar ödemeyi belirler. Rakamlar örnektir; ölçü ayrıntısı [2 metraj arasındaki fark](/yazilar/metraj-cikarirken-dogruluk) yazısında.
+Projedeki miktar bütçe hesabına temel olur; hakediş miktarı ise sözleşmedeki ölçüm ve ödeme esaslarına göre belirlenir. Rakamlar örnektir; ölçü ayrıntısı [2 metraj arasındaki fark](/yazilar/metraj-cikarirken-dogruluk) yazısında.
 
 ## 8 temel görev
 
@@ -35,7 +35,7 @@ Metrajı birim fiyatlarla çarparak işin toplam maliyetini tahmin etmek. Teklif
 
 ### 3. Hakediş
 
-Yapılan işin parasını işverenden istemek ve taşeronların hakedişlerini kontrol etmek. Örnek hesap için [hakediş nedir?](/yazilar/hakedis-nedir) yazısına bakabilirsiniz.
+Gerçekleşen imalatı sözleşmedeki ölçüm ve ödeme esaslarıyla değerlendirerek işveren hakedişini hazırlamak ve taşeron hakedişlerini kontrol etmek. Örnek hesap için [hakediş nedir?](/yazilar/hakedis-nedir) yazısına bakabilirsiniz.
 
 ### 4. Sözleşme ve taşeron yönetimi
 
@@ -47,11 +47,15 @@ Taşeron sözleşmelerinin teknik maddelerini hazırlamak ve kontrol etmek: kaps
 
 ### 6. Maliyet kontrolü ve raporlama
 
-Harcanan para ile yapılan işi karşılaştırmak, nakit akışını tahmin etmek, yönetime aylık rapor hazırlamak. [Nakit akışı ve S eğrisi](/yazilar/nakit-akisi-ve-s-egrisi) ve [kazanılmış değer analizi](/yazilar/kazanilmis-deger-analizi) bu işin araçlarıdır. Ay sonunda kartınızın ekstresine bakıp “ben bu parayı nereye harcadım?” demek yerine, ay ortasında bakmak gibi düşünün.
+Harcanan para ile yapılan işi karşılaştırmak, nakit akışını öngörmek, yönetime aylık rapor hazırlamak. [Nakit akışı ve S eğrisi](/yazilar/nakit-akisi-ve-s-egrisi) ve [kazanılmış değer analizi](/yazilar/kazanilmis-deger-analizi) bu işin araçlarıdır.
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Ay sonunda kredi kartı ekstresine bakıp “Bu parayı nereye harcadım?” dediğinizi düşünün. Aynı kontrolü ay ortasında yaptığınızda hangi giderlerin arttığını görür, kalan ödemeleri analiz eder ve ay sonuna kadar nasıl ilerleyeceğinize karar verebilirsiniz. Teknik ofiste maliyet kontrolü de böyle çalışır: gerçekleşeni kayda almak, kalan işi ve nakit ihtiyacını öngörmek için bir başlangıçtır. Amaç, raporu kapatırken durumu öğrenmenin yanında hâlâ müdahale edebileceğiniz sırada bir yol haritası çizmektir.</p>
+</aside>
 
 ### 7. Doküman kontrolü
 
-Projelerin, revizyonların, yazışmaların ve tutanakların düzenli tutulması. Sahada eski revizyonla imalat yapılmasını önler. Ayrıntısı [doküman kontrolü ve revizyon yönetimi](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) yazısında. Tarif defterinin eski baskısıyla yemek yapan aşçı kötü aşçı değildir, ama yemek yine yanlış çıkar.
+Projelerin, revizyonların, yazışmaların ve tutanakların düzenli tutulması. Sahada eski revizyonla imalat yapılmasını önler. Ayrıntısı [doküman kontrolü ve revizyon yönetimi](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) yazısında. Güncel pafta yayımlandığında eski kopyaların sahadan geri çekilmesi de bu takibin parçasıdır.
 
 ### 8. Ek işler, fiyat farkı ve kesin hesap
 
@@ -59,11 +63,11 @@ Sözleşmede olmayan işler için [yeni birim fiyat analizi](/yazilar/ek-is-ve-y
 
 ## İlk hafta teslim paketi
 
-Teknik ofiste yeni başlayan biri için en iyi alıştırma, küçük ama tamamlanmış bir paket teslim etmektir. Tek bir duvar poziyle 5 günde kurulabilir:
+Teknik ofiste yeni başlayan biri için en iyi alıştırma, küçük ama tamamlanmış bir paket teslim etmektir. Tek bir duvar pozuyla 5 günde kurulabilir:
 
 <div data-gorsel="paket"></div>
 
-Yüzmeyi kitaptan öğrenemezsiniz; ama ilk gün de denizin ortasına atlamazsınız. Bu paket, havuzun sığ tarafıdır.
+Bu küçük çalışma, ölçünün kaynağından ödeme tutarına kadar bütün adımların birlikte kontrol edilmesini sağlar.
 
 Fizibilite aşamasında bir iş varsa pakete altıncı bir satır eklenir: yapının sınıf ve grubunu [yapı yaklaşık maliyeti aracında](/araclar/yapi-yaklasik-maliyet) seçip gerekçesini bir cümleyle yazmak. Paketi kontrol ederken her rakamın hangi paftadan ya da hangi fiyattan geldiğini arayın.
 

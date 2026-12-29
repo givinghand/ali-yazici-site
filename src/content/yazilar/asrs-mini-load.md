@@ -4,11 +4,16 @@ seo: "Mini-load ASRS nedir? Koli ve kasa deposu"
 description: "Mini-load, palet yerine koli ve kasa taşıyan otomatik depodur. 30 cm'ye inen kat aralığını, dar koridoru ve paletli AS/RS'den farkını 3B çizimlerle görün."
 answer: "Mini-load, plastik kasa ve kolileri saklayan küçük ölçekli AS/RS'dir. Hafif bir istif makinesi kasayı raftan alıp toplama istasyonuna getirir. Yük küçük olduğu için kat aralığı 30 cm'ye kadar iner, koridor 1 m civarına daralır ve bir binaya çok sayıda küçük konum sığar."
 date: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-29
 tags: [AS/RS, mini-load, depo, sipariş-toplama, raf-sistemleri]
 ---
 
 Bir vida kutusu için paletin tamamını indirmek gerekmez. Küçük parçalar kasada saklanır, sipariş gelince yalnız o kasa operatörün önüne gelir. Mini-load bu işi yapar: palet deposunun makinesi, rafı ve koridoru küçülür, hareketi hızlanır. Eczacı reçetenizi alınca dolabın tamamını tezgâha yığmaz, ilgili çekmeceyi çeker. Burada çekmeceyi çeken makinedir.
+
+
+<aside class="anlati" aria-label="Bir örnekle düşünelim">
+<p>Bir bakım atölyesinde teknisyen, tek bir rulman için raflar arasında dolaşıyor olsun. Kasa istasyona getirildiğinde yürüme süresi azalır; ancak teknisyenin doğru parçayı seçmesi ve işlemi onaylaması yine gerekir. Bu nedenle sistem seçilirken yalnız kasanın geliş hızı değil, istasyondaki çalışma düzeni de birlikte değerlendirilir.</p>
+</aside>
 
 ## Sistem nasıl çalışır?
 
@@ -44,7 +49,7 @@ Bina eni yine sonuçtur: 2 yandaki raf derinliği ile koridor toplanır, koridor
 
 <div data-gorsel="asrs-ornek-kutu"></div>
 
-Konum sayısı palet deposuyla doğrudan karşılaştırılmaz. Bir palete kabaca 20 ile 25 kasa sığar. Önce ürünlerin kasada mı palette mi duracağına karar verin, sonra konum sayın. Yoksa bavulla çorap çekmecesini sayıca karşılaştırmış olursunuz.
+Konum sayısı palet deposuyla doğrudan karşılaştırılmaz. Bir palete kabaca 20 ile 25 kasa sığar. Önce ürünlerin kasada mı palette mi duracağına karar verin, sonra konum sayın. Taşınan birim ve kullanılabilir hacim eşitlenmeden konum sayıları anlamlı bir karşılaştırma vermez.
 
 ## Öbür tiplerle farkı
 
@@ -61,7 +66,7 @@ En yakın akrabası [tepsili depodur](/yazilar/asrs-tepsili-depo). Fark taşına
 - Toplama işinde yürüme süresi uzunsa,
 - Yedek parça, ilaç, elektronik ve e-ticaret gibi küçük ürünlerde.
 
-Ürünler hacimli ya da ağırsa uygun değildir. Kasa başına yük genelde 50 kg'ı geçmez. Bu makine kurye motosikletidir; ona buzdolabı taşıtmaya kalkmayın.
+Ürünler hacimli ya da ağırsa uygun değildir. Kasa başına yük genelde 50 kg'ı geçmez. Yük ölçüsü ve ağırlığı, seçilen ekipmanın onaylı çalışma sınırlarıyla karşılaştırılmalıdır.
 
 ## Sık sorulan sorular
 

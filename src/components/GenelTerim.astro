@@ -43,7 +43,7 @@ const yan = [
 const not = (tur: NotTur, m = terimNot(id, tur, lang)) => m ? notHtml(tur, m, lang) : '';
 const trAd = GENEL.find((x) => x.id === id)!.ad.replace(/ \([^)]*\)$/, '');
 ---
-<Detay lang={lang} title={title} description={t.tan} h1={hece(h1, lang)} lede={t.tan}
+<Detay lang={lang} dinle title={title} description={t.tan} h1={hece(h1, lang)} lede={t.tan}
   crumbs={[[T('Sözlük', 'Glossary'), kok], yer.ust, [g, yer.h], [t.ad]]}
   meta={[[T('Pafta', 'Sheet'), `G-${101 + hepsi.indexOf(t)}`], [T('Tür', 'Type'), T('Terim', 'Term')], [T('Bölüm', 'Section'), g], lang === 'tr' ? ['Ölçek', 'Ölçeksiz'] : [T('', 'In Turkish'), trAd]]}
   faq={t.f} ld={ld} yan={yan} image={`${cizimYol(id, lang)}.png`}>

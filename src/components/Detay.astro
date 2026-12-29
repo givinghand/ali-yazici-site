@@ -4,11 +4,12 @@ import { hece } from '../lib/hece';
 import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
 import Crumbs from './Crumbs.astro';
+import Listen from './Listen.astro';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { tt, locale, type Lang } from '../i18n';
 type Link = [string, string];
-interface Props { lang: Lang; title: string; description: string; h1: string; lede: string; crumbs: [string, string?][]; meta: [string, string][]; variant?: 'posts' | 'post' | 'tools' | 'tool' | 'pubs' | 'pub'; faq?: [string, string][]; ld?: object[]; yan?: { ad: string; link: Link[] }[]; image?: string }
-const { lang, title, description, h1, lede, crumbs, meta, variant = 'post', faq = [], ld = [], yan = [], image } = Astro.props;
+interface Props { lang: Lang; title: string; description: string; h1: string; lede: string; crumbs: [string, string?][]; meta: [string, string][]; variant?: 'posts' | 'post' | 'tools' | 'tool' | 'pubs' | 'pub'; faq?: [string, string][]; dinle?: boolean; ld?: object[]; yan?: { ad: string; link: Link[] }[]; image?: string }
+const { lang, title, description, h1, lede, crumbs, meta, variant = 'post', faq = [], ld = [], yan = [], image, dinle = false } = Astro.props;
 const T = tt(lang);
 const url = PUBLIC_SITE + Astro.url.pathname.replace(/\/?$/, '/');
 const graph = { '@context': 'https://schema.org', '@graph': [
@@ -30,6 +31,7 @@ const yanVar = yanlar.length > 0 || Astro.slots.has('yan');
   </PageStage>
   <div class:list={['wrap dt', !yanVar && 'tek']}>
     <article class="dt-m glass">
+      {dinle && <Listen lang={lang} mins={2} ad={T('Dinle', 'Listen')} read=".phead h1|.phead .lede|.dt-m" />}
       <slot />
       {faq.length > 0 && <><h2>{T('Sık sorulanlar', 'FAQ')}</h2><dl class="dt-faq">{faq.map(([q, a]) => <><dt>{q}</dt><dd>{a}</dd></>)}</dl></>}
       <slot name="son" />

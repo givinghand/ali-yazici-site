@@ -36,7 +36,7 @@ function clean(el: HTMLElement, lang: string) {
   }
   const c = el.cloneNode(true) as HTMLElement;
   c.querySelectorAll('.hlink,sup,svg,script,style,[aria-hidden="true"],ul,ol').forEach((n) => n !== c && n.remove());
-  c.querySelector(':scope > b:first-child')?.matches('.kn > b') && c.querySelector('b')!.append('. ');
+  if (c.matches('.kn, .dt-orn')) c.querySelector(':scope > b:first-child')?.append('. '); // "Örnek" etiketi metne yapışmasın
   let t = (c.textContent || '').replace(/\s+/g, ' ').trim();
   t = t.replace(/[→⟶➝]/g, ', ').replace(/[#*_|]/g, ' ').replace(/\s+([,.;:!?])/g, '$1').replace(/\s{2,}/g, ' ');
   if (t && (/^H\d$/.test(el.tagName) || el.matches('.tbl-cap')) && !/[.!?:…]$/.test(t)) t += '.';

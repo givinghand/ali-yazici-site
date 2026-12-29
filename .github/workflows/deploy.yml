@@ -42,31 +42,13 @@ jobs:
       # Kurulamazsa yayın durmaz: CV'nin sitedeki son sürümü korunur
       - run: python3 -m pip install --quiet --user --break-system-packages pypdf==6.21.4
         continue-on-error: true
-      # Sesler Hugging Face'te hazırsa site oradan okur; değilse dosyalar siteye konur
-      - name: Ses adresi
-        id: ses
-        continue-on-error: true
-        env:
-          HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: |
-          [ -n "$HF_TOKEN" ] || exit 0
-          python3 -m pip install --quiet --user --break-system-packages huggingface_hub
-          echo "adres=$(python3 scripts/ses/hf.py adres)" >> "$GITHUB_OUTPUT"
       - run: npm run build
         env:
-          PUBLIC_SES: ${{ steps.ses.outputs.adres }}
+          # Sesli okuma dosyaları burada (Seslendirme iş akışı yükler); dosyası olmayan sayfayı cihaz sesi okur
+          PUBLIC_SES: https://huggingface.co/datasets/asdada12367/ses-dosyalari/resolve/main
           SITE_URL: ${{ steps.pages.outputs.origin }}
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
           GOATCOUNTER: ${{ vars.GOATCOUNTER }}
-      # Sesli okuma dosyaları (Seslendirme iş akışı üretir); yoksa oynatıcı cihaz sesiyle okur
-      - name: Ses dosyaları
-        if: steps.ses.outputs.adres == ''
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release download ses -p 'ses-*.tar' -D "$RUNNER_TEMP/ses"
-          for f in "$RUNNER_TEMP"/ses/*.tar; do tar xf "$f" -C dist; done
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist

@@ -5,8 +5,11 @@ name: Seslendirme
 on:
   push:
     branches: [main]
-    paths: ['src/content/**', 'src/components/Listen.astro', 'src/scripts/listen.ts', 'src/lib/seslendir.js', 'scripts/ses/**', '.github/workflows/ses.yml']
+    paths: ['src/content/**', 'src/data/**', 'src/components/Detay.astro', 'src/components/Term.astro', 'src/components/GenelTerim.astro', 'src/components/Listen.astro', 'src/scripts/listen.ts', 'src/lib/seslendir.js', 'scripts/ses/**', '.github/workflows/ses.yml']
   workflow_dispatch:
+  # Otomatik güncellemelerin değiştirdiği metinler de günde bir yakalanır
+  schedule:
+    - cron: '40 2 * * *'
 
 permissions:
   contents: read

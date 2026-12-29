@@ -1,0 +1,59 @@
+/* Açılır sorular, "sık hata" kartları, yazı sonu kartı ve okunan yazı işareti (scripts/okuma.ts) */
+.ac-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; margin: 1.2em 0 10px; font-size: 14px; font-weight: 600; color: var(--ink-2) }
+.ac-bar.tam span::before { content: '✓ '; color: var(--acc-ink); font-weight: 800 }
+.ac-bar button { min-height: 44px; padding: 8px 14px; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--ink); font: 600 14px var(--body); cursor: pointer }
+.prose .ac-grup { margin: 0 0 1.6em; padding: 0; list-style: none; border-top: 1px solid var(--rule) }
+.prose ol.ac-grup { counter-reset: hata }
+.prose .ac-grup li { margin: 0; padding: 0; counter-increment: hata; transform: none !important }
+.prose .ac-grup li::before, .prose .ac-grup li::marker { content: none }
+.ac-grup details { border-bottom: 1px solid var(--rule) }
+.ac-grup summary { display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 14px 4px; cursor: pointer; list-style: none; font-weight: 600; line-height: 1.4 }
+.ac-grup summary::-webkit-details-marker { display: none }
+.ac-grup summary strong { font-weight: 600 }
+.ac-grup summary::after { content: '+'; flex: none; margin-inline-start: auto; width: 24px; text-align: center; color: var(--ink-2); font: 300 24px/1 var(--mono); transition: transform .4s var(--ease), color .3s }
+.ac-grup summary:hover::after { color: var(--acc-ink) }
+.ac-grup details[open] summary::after { transform: rotate(45deg); color: var(--acc-ink) }
+.ac-grup details > div { padding: 0 4px 18px; animation: ac-in .45s var(--ease) }
+.ac-grup details > div > :first-child { margin-top: 0 }
+.ac-grup details > div > :last-child { margin-bottom: 0 }
+@keyframes ac-in { from { opacity: 0; transform: translateY(-8px) } }
+.hatalar summary::before { content: counter(hata, decimal-leading-zero); flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--rule); color: var(--ink-2); font: 500 12px/1 var(--mono); transition: border-color .3s, color .3s }
+.hatalar .gorulen summary::before { content: '✓'; border-color: var(--acc-ink); color: var(--acc-ink) }
+.hatalar details > div { padding-inline-start: 50px }
+.hatalar.isaretli label { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 14px; align-items: center; min-height: 56px; padding: 12px 4px; cursor: pointer; border-bottom: 1px solid var(--rule) }
+.hatalar.isaretli input { appearance: none; width: 32px; height: 32px; margin: 0; border-radius: 50%; border: 1px solid var(--rule); background: none; display: grid; place-items: center; cursor: pointer; transition: background .3s, border-color .3s }
+.hatalar.isaretli input::before { content: counter(hata, decimal-leading-zero); color: var(--ink-2); font: 500 12px/1 var(--mono) }
+.hatalar.isaretli input:checked { border-color: var(--acc-ink); background: var(--acc-ink) }
+.hatalar.isaretli input:checked::before { content: '✓'; color: var(--paper) }
+.hatalar.isaretli label:has(:checked) span { color: var(--ink-2) }
+.hatalar.isaretli input:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px }
+
+.bitti { margin-top: 64px; padding-top: 40px; border-top: 1px solid var(--rule); text-align: center }
+.bitti p { margin: 0 }
+.bt-im { display: block; margin-inline: auto; width: 46px; height: 46px; fill: none; stroke: var(--acc-ink); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round }
+.bt-im circle { opacity: .45; transform: rotate(-90deg); transform-origin: center }
+.bitti .bt-bas { margin-top: 18px; font: 600 clamp(20px, 2.4vw, 25px)/1.3 var(--display); letter-spacing: -.01em; text-wrap: balance }
+.bitti .bt-ozet { display: flex; justify-content: center; flex-wrap: wrap; margin-top: 10px; font: 500 12.5px/1.6 var(--mono); color: var(--ink-2); text-transform: uppercase; letter-spacing: .08em }
+.bt-ozet span + span::before { content: '·'; padding-inline: 10px }
+.bitti .bt-say { margin-top: 6px; font-size: 14px; color: var(--ink-2) }
+.bt-say:not(.var) { display: none }
+.bt-sira { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 18px; align-items: center; margin-top: 32px; padding: 20px 4px; border-block: 1px solid var(--rule); color: var(--ink) !important; text-decoration: none; text-align: start }
+.bt-sira small { font: 500 11.5px/1.2 var(--mono); color: var(--ink-2); text-transform: uppercase; letter-spacing: .12em }
+.bt-sira span { grid-column: 1; font: 600 clamp(17px, 2vw, 20px)/1.35 var(--display) }
+.bt-sira i { grid-column: 2; grid-row: 1 / 3; font-style: normal; font-size: 22px; color: var(--acc-ink); transition: transform .45s var(--ease) }
+.bt-sira:hover i { transform: translateX(6px) }
+html[dir=rtl] .bt-sira i { transform: scaleX(-1) }
+/* Halka çizilir, ardından işaret; metin yumuşakça gelir */
+.bitti.bekle:not(.in) > * { opacity: 0 }
+.bt-im :is(circle, path) { stroke-dasharray: 100 }
+.bitti.in .bt-im circle { animation: bt-ciz 1.1s var(--ease) backwards }
+.bitti.in .bt-im path { animation: bt-ciz .7s var(--ease) .65s backwards }
+.bitti.in > :not(svg) { animation: bt-gel .8s var(--ease) .25s backwards }
+@keyframes bt-ciz { from { stroke-dashoffset: 100 } }
+@keyframes bt-gel { from { opacity: 0; transform: translateY(10px) } }
+
+a.kk.okundu, a.post.okundu { position: relative }
+a.kk.okundu::after, a.post.okundu::after { content: '✓'; position: absolute; top: 8px; inset-inline-end: 8px; z-index: 2; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: var(--paper); font: 800 14px/1 var(--mono); box-shadow: 0 4px 10px -3px rgba(0, 0, 0, .45) }
+
+@media (prefers-reduced-motion: reduce) { .ac-grup details > div, .bitti * { animation: none !important } }
+@media print { .ac-bar, .bitti { display: none !important } .hatalar.isaretli input { display: none } .hatalar.isaretli label { grid-template-columns: 1fr } }

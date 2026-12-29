@@ -16,6 +16,7 @@ import { kaya } from './kaya';
 import { kayit, puan } from '../lib/ara';
 import { vurgula } from './vurgula';
 import { acilir } from './acilir';
+import { okuma } from './okuma';
 import { olay } from './olay';
 import { kaydirinca, simdi, degisken, boyandi } from './kare';
 import { uyku } from './uyku';
@@ -402,7 +403,7 @@ async function init() {
     () => { magnetic(); spy(); filters(); cleanups.push(acilir(), extras()); },
     scrollStory, heroScroll,
     () => cleanups.push(interact()), () => cleanups.push(subnav(), filterInk(), liveOut()),
-    () => cleanups.push(wideTables(), postImages(), buyut(), kontrol(), prose(), readMeter(), sonBolum(), calcFx(), listen()),
+    () => cleanups.push(wideTables(), postImages(), buyut(), kontrol(), prose(), readMeter(), sonBolum(), calcFx(), okuma(), listen()),
     () => cleanups.push(uyku()),
   ];
   // İlk açılışta önce içerik ekrana gelir, etkileşim ve çizimler ardından kurulur

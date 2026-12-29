@@ -132,12 +132,33 @@ body.aky { --toc-on: var(--acc-ink); --toc-bg: color-mix(in srgb, var(--acc) 16%
 .sn-rail a.on { color: var(--toc-on); font-weight: 600 }
 .sn-rail a.on small { color: var(--toc-on) }
 .sn-ink { position: absolute; z-index: 0; left: 0; top: 8px; height: 36px; border-radius: 999px; background: var(--toc-bg); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--toc-on) 38%, transparent); transition: transform .55s var(--ease), width .55s var(--ease) }
-.sn-prog { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: linear-gradient(90deg, var(--acc), var(--num)); transform-origin: left; transform: scaleX(var(--p, 0)) }
+/* İlerleme yolu (ilerleme.ts): bölüm başına ince bir dilim, sağda yüzde. Tek ton, süs yok. */
+.sn-yol { max-width: var(--max); margin-inline: auto; padding: 2px var(--gut) 10px; display: flex; align-items: center; gap: 14px }
+.sn-segs { flex: 1; display: flex; gap: 3px; height: 5px; transition: gap .8s var(--ease) }
+.sn-sg { flex: 1 1 0; min-width: 0; position: relative; overflow: hidden; border-radius: 99px; background: color-mix(in srgb, var(--ink) 10%, transparent) }
+.sn-sg b { position: absolute; inset: 0; transform: scaleX(var(--d, 0)); transform-origin: left; background: var(--acc-ink) }
+.sn-pay { flex: none; display: inline-flex; align-items: center; justify-content: flex-end; gap: 6px; min-width: 4ch; font: 500 12px/1 var(--mono); color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap }
+.sn-pay em { font-style: normal }
+.sn-pay svg { display: none; width: 14px; height: 14px; fill: none; stroke: var(--acc-ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 26 }
+/* Tamamlanınca dilimler tek çizgide birleşir, onay işareti çizilir */
+.sn-yol.tamam .sn-segs { gap: 0 }
+.sn-yol.tamam .sn-sg { border-radius: 0 }
+.sn-yol.tamam .sn-pay { color: var(--acc-ink) }
+.sn-yol.tamam .sn-pay svg { display: block; animation: sn-tik .9s var(--ease) .2s backwards }
+@keyframes sn-tik { from { stroke-dashoffset: 26 } }
+html[dir=rtl] .sn-sg b { transform-origin: right }
+html.sub-on .prog { opacity: 0 }
+/* Okunan bölümün işareti (şerit ve içindekiler) */
+.sn-rail a.okundu:not(.on) small { font-size: 0 }
+.sn-rail a.okundu:not(.on) small::after { content: '✓'; font: 800 13px var(--mono) }
+.ptoc a.okundu::before { content: '✓'; counter-increment: t; font-weight: 800; color: var(--acc-ink) }
+@media (prefers-reduced-motion: reduce) { .sn-yol * { transition: none !important; animation: none !important } }
+body.paper .sn-sg b { background: var(--ink) }
 @keyframes sn-flip { from { opacity: 0; transform: translateY(-60%) } }
-html.has-sub { scroll-padding-top: 140px }
+html.has-sub { scroll-padding-top: 162px }
 html.open-menu .subnav { transform: translateY(-110%); opacity: 0 }
 /* Başlık şeridi gelince yapışkan öğeler aşağı kayar */
-html.sub-on main .out { top: 146px !important }
+html.sub-on main .out { top: 166px !important }
 /* Hesap sayfalarında sonuç kısayolu ve başa dön oku */
 .sn-x { flex: none; display: flex; align-items: center; gap: 6px }
 .sn-res { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--acc-ink); color: var(--acc-ink); font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap }
@@ -146,8 +167,8 @@ html.sub-on main .out { top: 146px !important }
 .sn-up svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round }
 @media (hover: hover) { .sn-res:hover { background: var(--acc-ink); color: var(--paper) } .sn-up:hover { background: var(--paper-2) } }
 .out:focus { outline: none }
-html.sub-on .cs-side, html.sub-on .cv-side { top: 148px }
-html.sub-on .tl-years { top: 156px }
+html.sub-on .cs-side, html.sub-on .cv-side { top: 168px }
+html.sub-on .tl-years { top: 176px }
 html.has-sub main .engine .snav { display: none }
 @media (max-width: 700px) {
   .sn-k { font-size: 0; gap: 0 } .sn-k i { display: none }

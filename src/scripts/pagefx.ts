@@ -4,6 +4,7 @@
 import { m } from './dil';
 import { kaydirinca, simdi, iste, degisken } from './kare';
 import { buyutAc } from './buyut';
+import { yol } from './ilerleme';
 
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -115,7 +116,7 @@ export function subnav(): Clean {
   bar.className = 'subnav';
   bar.setAttribute('aria-label', U.on || 'On this page');
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${U.toc || 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small><span class="sn-t">${esc(it.label.replace(/^\d+\.\s+/, ''))}</span></a></li>`).join('')}</ol></div>${sonuc || yazi ? `<span class="sn-x">${sonuc ? `<a class="sn-res" href="#${sonuc.id}">${U.res || 'Result'}</a>` : '<span class="sn-r" aria-hidden="true"></span>'}<a class="sn-up" href="#main" aria-label="${U.top || 'Back to top'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a></span>` : ''}</div><span class="sn-prog" aria-hidden="true"></span>`;
+  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${U.toc || 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small><span class="sn-t">${esc(it.label.replace(/^\d+\.\s+/, ''))}</span></a></li>`).join('')}</ol></div>${sonuc || yazi ? `<span class="sn-x">${sonuc ? `<a class="sn-res" href="#${sonuc.id}">${U.res || 'Result'}</a>` : '<span class="sn-r" aria-hidden="true"></span>'}<a class="sn-up" href="#main" aria-label="${U.top || 'Back to top'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a></span>` : ''}</div>`;
   document.body.append(bar);
   root.classList.add('has-sub');
   const rail = bar.querySelector<HTMLElement>('.sn-rail')!;
@@ -124,7 +125,9 @@ export function subnav(): Clean {
   const links = [...bar.querySelectorAll<HTMLAnchorElement>('ol a')];
   const ptoc = [...document.querySelectorAll<HTMLAnchorElement>('.ptoc a, main .snav a')];
   const stage = document.querySelector<HTMLElement>('.ph, .hero, .cs-stage');
-  const prog = bar.querySelector<HTMLElement>('.sn-prog')!;
+  // Okunan bölümler içindekilerde de işaretlenir
+  const ptocSira = items.map((it) => ptoc.find((a) => a.hash === `#${it.id}`)!);
+  const ciz = yol(bar, items.map((it) => it.el), [links, ptocSira]);
   let cur = -1, shown = false, lock = 0;
   const top = () => (nav?.getBoundingClientRect().bottom || 68);
   const place = () => {
@@ -149,7 +152,7 @@ export function subnav(): Clean {
     if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) c = items.length - 1;
     if (Date.now() < lock) c = cur;
     const sonucta = !!res && getComputedStyle(sonuc!).position !== 'sticky' && sonuc!.getBoundingClientRect().top <= line + 60 && sonuc!.getBoundingClientRect().bottom > line;
-    const h = document.documentElement.scrollHeight - innerHeight, p = (h > 0 ? scrollY / h : 0).toFixed(4);
+    const yaz = ciz(t + bar.offsetHeight);
     return () => {
     const ust = `${t - 1}px`;
     if (bar.style.top !== ust) bar.style.top = ust;
@@ -163,8 +166,7 @@ export function subnav(): Clean {
       num.classList.remove('flip'); void num.offsetWidth; num.classList.add('flip');
       place();
     }
-    // İlerleme yalnız çizgiye yazılır (çubuğa yazılınca bütün bağlantıların stili her karede yenileniyordu)
-    degisken(prog, '--p', p);
+    yaz();
     };
   };
   const res = bar.querySelector<HTMLAnchorElement>('.sn-res');

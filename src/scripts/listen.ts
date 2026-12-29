@@ -20,7 +20,7 @@ const NOT: Record<string, string> = {
   es: 'Esta voz está generada por ordenador.', ar: 'هذا الصوت مولَّد بالحاسوب.', ru: 'Этот голос создан на компьютере.',
 };
 
-const BLOCKS = 'h1,h2,h3,h4,h5,p,li,blockquote,dt,dd,table,.kn,.tbl-cap';
+const BLOCKS = 'h1,h2,h3,h4,h5,p,summary,li,blockquote,dt,dd,table,.kn,.tbl-cap';
 const SKIP = 'figure,pre,nav,.ptoc,.chips,[aria-hidden="true"],.listen,.kicker';
 const RATES = [1, 1.25, 1.5, 0.8];
 
@@ -200,6 +200,9 @@ export function listen(): Clean {
     cur = el;
     if (!el) return;
     el.classList.add('ls-now');
+    // Kapalı bir sorunun ya da kartın içi okunuyorsa o açılır
+    const kapali = el.querySelector('details:not([open])') || el.closest('details:not([open])');
+    if (kapali) (kapali as HTMLDetailsElement).open = true;
     if (Date.now() - lastUser < 5000) return;
     const r = el.getBoundingClientRect();
     if (r.top < 150 || r.bottom > innerHeight - 40) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });

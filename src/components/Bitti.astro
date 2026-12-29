@@ -1,0 +1,14 @@
+---
+// Yazı sonu: sakin bir kapanış; ince bir halka ve onay işareti çizilir, altında sıradaki yazı. okuma.ts ekrana gelince başlatır.
+import { tt, type Lang } from '../i18n';
+interface Props { lang: Lang; bolum: number; dk: number; sira?: { h: string; ad: string } | null }
+const { lang, bolum, dk, sira } = Astro.props;
+const T = tt(lang);
+---
+<aside class="article bitti" aria-label={T('Yazı tamamlandı', 'Post completed')}>
+  <svg class="bt-im" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" pathLength="100" /><path d="M15 24.5 21.5 31 34 18" pathLength="100" /></svg>
+  <p class="bt-bas">{T('Yazının sonuna geldiniz.', 'You have reached the end of the post.')}</p>
+  <p class="bt-ozet">{bolum > 1 && <span>{bolum} {T('bölüm', 'sections')}</span>}<span>{dk} {T('dk okuma', 'min read')}</span></p>
+  <p class="bt-say" data-bitti-say></p>
+  {sira && <a class="bt-sira" href={sira.h}><small>{T('Sıradaki yazı', 'Next post')}</small><span>{sira.ad}</span><i aria-hidden="true">→</i></a>}
+</aside>

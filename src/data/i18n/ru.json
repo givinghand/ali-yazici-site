@@ -1,5 +1,9 @@
 {
  "ui": {
+  "Next post": "Следующая статья",
+  "Post completed": "Статья дочитана",
+  "You have reached the end of the post.": "Вы дочитали статью до конца.",
+  "sections": "разделов",
   "#1": "#1",
   "#18": "#18",
   "0 (evening shift)": "0 (вечерняя смена)",

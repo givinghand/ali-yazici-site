@@ -1,5 +1,9 @@
 {
  "ui": {
+  "Next post": "المقالة التالية",
+  "Post completed": "اكتملت المقالة",
+  "You have reached the end of the post.": "وصلت إلى نهاية المقالة.",
+  "sections": "أقسام",
   "#1": "#1",
   "#18": "#18",
   "0 (evening shift)": "0 (وردية مسائية)",

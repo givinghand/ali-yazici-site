@@ -1,5 +1,9 @@
 {
  "ui": {
+  "Next post": "Nächster Beitrag",
+  "Post completed": "Beitrag zu Ende gelesen",
+  "You have reached the end of the post.": "Sie sind am Ende des Beitrags angekommen.",
+  "sections": "Abschnitte",
   "#1": "#1",
   "#18": "#18",
   "0 (evening shift)": "0 (Abendschicht)",

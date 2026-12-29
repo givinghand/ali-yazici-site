@@ -107,6 +107,9 @@ main .ptoc a { background: none; }
 .ptoc a.on::before { color: var(--toc-on); font-weight: 700 }
 .ptoc a:focus-visible { outline: 3px solid var(--ink); outline-offset: -1px }
 body.paper { --toc-on: var(--ink); --toc-bg: var(--paper-2) }
+/* Paragraf bağlantılarının siyah/beyaz alt çizgisi yerine ince, soluk ayırıcı */
+html body main .ptoc a { background-image: linear-gradient(var(--rule), var(--rule)); background-size: 100% 1px; background-position: 0 100%; background-repeat: no-repeat }
+body.aky { --toc-on: var(--acc-ink); --toc-bg: color-mix(in srgb, var(--acc) 16%, var(--paper)) }
 
 /* Üst menü altında takip eden içindekiler (pagefx.ts → subnav) */
 .subnav { position: fixed; left: 0; right: 0; top: 68px; z-index: 49; background: color-mix(in srgb, var(--nav-bg) 97%, transparent); backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3); border-bottom: 1px solid var(--rule); box-shadow: 0 14px 30px -26px rgba(0, 0, 0, .55);
@@ -125,10 +128,10 @@ body.paper { --toc-on: var(--ink); --toc-bg: var(--paper-2) }
 .sn-rail a { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 999px; text-decoration: none; white-space: nowrap; font-size: 14px; font-weight: 500; color: var(--ink-2); transition: color .35s, transform .35s var(--ease) }
 .sn-rail a small { font: 500 11px var(--mono); color: var(--acc-ink); transition: color .35s }
 .sn-t { min-width: 0; max-width: min(34ch, 62vw); overflow: hidden; text-overflow: ellipsis }
-.sn-rail a:hover { color: var(--ink); transform: translateY(-1px) }
-.sn-rail a.on { color: var(--paper) }
-.sn-rail a.on small { color: var(--acc-bp) }
-.sn-ink { position: absolute; z-index: 0; left: 0; top: 8px; height: 36px; border-radius: 999px; background: var(--ink); box-shadow: 0 8px 20px -10px rgba(0, 0, 0, .5); transition: transform .55s var(--ease), width .55s var(--ease) }
+.sn-rail a:hover { color: var(--toc-on); transform: translateY(-1px) }
+.sn-rail a.on { color: var(--toc-on); font-weight: 600 }
+.sn-rail a.on small { color: var(--toc-on) }
+.sn-ink { position: absolute; z-index: 0; left: 0; top: 8px; height: 36px; border-radius: 999px; background: var(--toc-bg); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--toc-on) 38%, transparent); transition: transform .55s var(--ease), width .55s var(--ease) }
 .sn-prog { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: linear-gradient(90deg, var(--acc), var(--num)); transform-origin: left; transform: scaleX(var(--p, 0)) }
 @keyframes sn-flip { from { opacity: 0; transform: translateY(-60%) } }
 html.has-sub { scroll-padding-top: 140px }

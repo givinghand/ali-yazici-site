@@ -36,25 +36,27 @@ export function planiSuz(plan, mevcut) {
 
 // Terim: model alanları -> sitedeki Ceviri dizisi [ad, soru, tanım, açıklama, adımlar, püf, hata, sorular]
 export function terimDizisi(t) {
-  return [metin(t.ad, 2, 60), metin(t.soru, 8, 90), metin(t.tanim, 60, 320), metin(t.aciklama, 150, 800),
-    liste(t.adimlar, 3, 6, x => metin(x, 10, 200)), metin(t.puf, 40, 400), metin(t.hata, 40, 400),
-    liste(t.sorular, 2, 3, x => [metin(x.s, 8, 140), metin(x.c, 30, 500)])];
+  return [metin(t.ad, 2, 90), metin(t.soru, 8, 140), metin(t.tanim, 40, 700), metin(t.aciklama, 100, 2500),
+    liste(t.adimlar, 3, 6, x => metin(x, 5, 400)), metin(t.puf, 30, 1200), metin(t.hata, 30, 1200),
+    liste(t.sorular, 2, 3, x => [metin(x.s, 8, 220), metin(x.c, 20, 1200)])];
 }
-export const cizimEtiketi = c => ({ baslik: metin(c?.baslik, 3, 46), kutular: liste(c?.kutular, 3, 5, x => metin(x, 2, 44)) });
+export const cizimEtiketi = c => ({ baslik: metin(c?.baslik, 3, 80), kutular: liste(c?.kutular, 3, 5, x => metin(x, 2, 80)) });
 
 // Yazı: yapılandırılmış alanlardan markdown
 export function yaziMd(y, lang, { date, tags }) {
   const q = s => JSON.stringify(s);
-  const kisaAd = k => { const s = metin(k, 2, 30); if (s.split(/\s+/).length > 2) throw new Error('Kısa başlık en çok 2 kelime'); return s; };
-  const bolumler = liste(y.bolumler, 3, 7, b => ({ k: kisaAd(b.kisa), h: metin(b.baslik, 4, 60), p: liste(b.paragraflar, 1, 4, x => metin(x, 60, 900)), m: b.maddeler?.length ? liste(b.maddeler, 2, 8, x => metin(x, 4, 220)) : [] }));
-  const sss = liste(y.sorular, 2, 4, x => [metin(x.s, 8, 140), metin(x.c, 30, 600)]);
-  const baslik = metin(y.baslik, 12, 80), aciklama = metin(y.aciklama, 70, 170);
-  const govde = [metin(y.giris, 100, 900), '',
+  const kisaAd = k => metin(k, 2, 80).split(/\s+/).slice(0, 2).join(' ');
+  // Markdown derleyicisi tırnak ve noktaları tipografik biçime çevirir; başlık baştan o biçimde yazılır ki içindekiler etiketiyle eşleşsin
+  const baslikBicimi = s => s.replace(/\s+/g, ' ').replace(/'/g, '’').replace(/"/g, '').replace(/\.{3}/g, '…').replace(/-{2,}/g, '–').replace(/^\d+[.)]\s+/, '');
+  const bolumler = liste(y.bolumler, 3, 7, b => ({ k: kisaAd(b.kisa), h: baslikBicimi(metin(b.baslik, 3, 110)), p: liste(b.paragraflar, 1, 4, x => metin(x, 30, 2000)), m: b.maddeler?.length ? liste(b.maddeler, 1, 8, x => metin(x, 2, 500)) : [] }));
+  const sss = liste(y.sorular, 2, 4, x => [metin(x.s, 8, 220), metin(x.c, 20, 1200)]);
+  const baslik = metin(y.baslik, 8, 120), aciklama = metin(y.aciklama, 50, 260);
+  const govde = [metin(y.giris, 60, 2000), '',
     ...bolumler.flatMap(b => [`## ${b.h}`, '', ...b.p.flatMap(p => [p, '']), ...(b.m.length ? [...b.m.map(m => `- ${m}`), ''] : [])]),
     `## ${SSS[lang]}`, '', ...sss.flatMap(([s, c]) => [`**${s}**`, c, ''])].join('\n');
   // İçindekiler etiketi (src/data/kisa/<dil>.json)
   const kisa = Object.fromEntries(bolumler.filter(b => b.h.split(/\s+/).length > 2).map(b => [b.h.replace(/\s+/g, ' '), b.k]));
-  return { baslik, kisa, md: `---\ntitle: ${q(baslik)}\nseo: ${q(metin(y.seo, 12, 70))}\ndescription: ${q(aciklama)}\nanswer: ${q(metin(y.cevap, 80, 600))}\ndate: ${date}\ntags: ${JSON.stringify(tags)}\n---\n${govde}` };
+  return { baslik, kisa, md: `---\ntitle: ${q(baslik)}\nseo: ${q(metin(y.seo, 8, 110))}\ndescription: ${q(aciklama)}\nanswer: ${q(metin(y.cevap, 50, 1400))}\ndate: ${date}\ntags: ${JSON.stringify(tags)}\n---\n${govde}` };
 }
 
 const str = { type: 'string' };

@@ -53,6 +53,19 @@ jobs:
         env:
           SITE_URL: https://alikyazici.com
           BASE_PATH: ''
+      # Bir adım durursa yazılan içerik kaybolmasın
+      - name: Yazılanları sakla
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: icerik
+          path: |
+            src/data/otomatik.json
+            src/data/sozluk-cizim.json
+            src/data/cizim-alt
+            src/data/kisa
+            src/content/yazilar
+          retention-days: 14
       - name: Kaydet
         if: steps.uret.outputs.changed == 'true'
         env:

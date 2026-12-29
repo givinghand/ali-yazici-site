@@ -15,3 +15,11 @@ test('İçerik metni: işaretleme, bağlantı ve eksik alan reddedilir', () => {
   assert.throws(() => terimDizisi({ ad: 'Ad' }));
   assert.throws(() => yaziMd({ bolumler: [] }, 'tr', { date: '2026-12-29', tags: [] }));
 });
+test('İçerik yazısı: başlık tipografisi ve kısa etiket derleyiciyle eşleşir', () => {
+  const p = 'Bu paragraf deneme için yazılmış yeterince uzun bir metindir ve kurala uyar.';
+  const y = { baslik: 'Deneme yazısı başlığı', seo: 'Deneme arama başlığı', aciklama: p, cevap: p, giris: `${p} ${p}`,
+    bolumler: [1, 2, 3].map(i => ({ baslik: `L'étape ${i} du permis de construire`, kisa: 'Permis de construire', paragraflar: [p] })), sorular: [{ s: 'Deneme sorusu mu?', c: p }, { s: 'İkinci soru mu?', c: p }] };
+  const r = yaziMd(y, 'fr', { date: '2026-12-29', tags: [] });
+  assert.match(r.md, /## L’étape 1 du permis de construire/);
+  assert.equal(r.kisa['L’étape 1 du permis de construire'], 'Permis de');
+});

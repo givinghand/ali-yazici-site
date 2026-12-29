@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/ok-yonu.mjs && node scripts/base-path.mjs && node scripts/cv-pdf.mjs && node scripts/denetle.mjs",
+    "build": "astro build && node scripts/ok-yonu.mjs && node scripts/arama-dizin.mjs && node scripts/base-path.mjs && node scripts/cv-pdf.mjs && node scripts/denetle.mjs",
     "preview": "astro preview",
     "yayin-pdf": "node scripts/yayin-pdf.mjs",
     "cv": "node scripts/cv-pdf.mjs",

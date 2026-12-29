@@ -1,6 +1,15 @@
 {
  "ui": {
   "Keep scrolling to finish": "واصل التمرير للإنهاء",
+  "Search the site": "ابحث في الموقع",
+  "Search the site…": "ابحث في الموقع…",
+  "Close search": "إغلاق البحث",
+  "Results": "النتائج",
+  "Page": "صفحة",
+  "No results found.": "لا توجد نتائج.",
+  "Searching…": "جارٍ البحث…",
+  "Search could not be loaded.": "تعذّر تحميل البحث.",
+  "Showing the first 20 of {0} results.": "تُعرض أول 20 نتيجة من أصل {0}.",
   "This site is written by Ali Kasım Yazıcı (Ali K. Yazıcı), a civil engineer.": "يُعدّ هذا الموقع المهندس المدني Ali Kasım Yazıcı (Ali K. Yazıcı).",
   "Next post": "المقالة التالية",
   "Post completed": "اكتملت المقالة",

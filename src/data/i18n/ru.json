@@ -1,6 +1,15 @@
 {
  "ui": {
   "Keep scrolling to finish": "Листайте дальше, чтобы завершить",
+  "Search the site": "Поиск по сайту",
+  "Search the site…": "Поиск по сайту…",
+  "Close search": "Закрыть поиск",
+  "Results": "Результаты",
+  "Page": "Страница",
+  "No results found.": "Ничего не найдено.",
+  "Searching…": "Идёт поиск…",
+  "Search could not be loaded.": "Не удалось загрузить поиск.",
+  "Showing the first 20 of {0} results.": "Показаны первые 20 результатов из {0}.",
   "This site is written by Ali Kasım Yazıcı (Ali K. Yazıcı), a civil engineer.": "Сайт ведёт инженер-строитель Ali Kasım Yazıcı (Ali K. Yazıcı).",
   "Next post": "Следующая статья",
   "Post completed": "Статья дочитана",

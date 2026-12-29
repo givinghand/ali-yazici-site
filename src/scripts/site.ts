@@ -22,6 +22,7 @@ import { kaydirinca, simdi, degisken, boyandi } from './kare';
 import { uyku } from './uyku';
 import { isikKur } from './isik';
 import { imlec } from './imlec';
+import { araKutu } from './ara-kutu';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -399,7 +400,7 @@ async function init() {
     () => cleanups.push(edu(), certs(), split(), marquee()),
     () => cleanups.push(tilt(), spotlight()), () => cleanups.push(rails(), scrollFx()),
     () => cleanups.push(ripple(), approach(), tlFollow()),
-    () => { themeBtn(); langMenu(); langSuggest(); skipLink(); nav(); sonArac(); }, reveal, typer, progress,
+    () => { themeBtn(); langMenu(); cleanups.push(araKutu()); langSuggest(); skipLink(); nav(); sonArac(); }, reveal, typer, progress,
     () => { magnetic(); spy(); filters(); cleanups.push(acilir(), extras()); },
     scrollStory, heroScroll,
     () => cleanups.push(interact()), () => cleanups.push(subnav(), filterInk(), liveOut()),

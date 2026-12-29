@@ -17,6 +17,7 @@ import '../styles/buyut.css';
 import '../styles/gorsel.css';
 import '../styles/profile.css';
 import '../styles/acilir.css';
+import '../styles/ara.css';
 import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
 import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
 import archivoTrUrl from '../assets/fonts/archivo-500-900-tr.woff2?url';
@@ -91,6 +92,14 @@ if (path === '/404') Object.assign(alts, { tr: '/', en: '/en' }); else alts[lang
 const altJson = JSON.stringify(Object.fromEntries(Object.entries(alts).map(([k, v]) => [k, B + (v === '/' ? '/' : v + '/')])));
 const ONERI: Record<Lang, string> = { tr: 'Bu sayfayı Türkçe aç', en: 'Open this page in English', de: 'Diese Seite auf Deutsch öffnen', fr: 'Ouvrir cette page en français', es: 'Abrir esta página en español', ar: 'افتح هذه الصفحة بالعربية', ru: 'Открыть эту страницу на русском' };
 const year = new Date().getFullYear();
+// Arama penceresinin metinleri; tür sırası scripts/arama-dizin.mjs ile aynıdır
+const araYazi = {
+  tur: [T('Sayfa', 'Page'), T('Yazı', 'Post'), T('Sözlük', 'Glossary'), T('Araç', 'Tool'), T('Şablon', 'Template'), T('Yayın', 'Publication'), T('Proje', 'Project')],
+  yok: T('Sonuç bulunamadı.', 'No results found.'),
+  bekle: T('Aranıyor…', 'Searching…'),
+  hata: T('Arama şu an yüklenemedi.', 'Search could not be loaded.'),
+  sayi: T('{0} sonuçtan ilk 20’si gösteriliyor.', 'Showing the first 20 of {0} results.'),
+};
 // Sayfaya özel paylaşım görseli varsa onu, yoksa İngilizce eşini, o da yoksa genel görseli kullan
 const ogAuto = `/og/${ogKey(path)}.png`;
 const ogEn = `/og/${ogKey(path.replace(/^\/(de|fr|es|ar|ru)(?=\/)/, '/en'))}.png`;
@@ -215,6 +224,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
         <li class="m-foot" style={`--i:${links.length}`}><a href={`mailto:${EMAIL}`}>{EMAIL}</a><a href={cvPdf(lang)} download>{T('Öz geçmişi indir (PDF)', 'Download CV (PDF)')} ↓</a></li>
       </ul>
       <div class="nav-sag">
+      <button class="ara-d" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="ara-kutu" aria-label={T('Sitede ara', 'Search the site')} title={T('Sitede ara', 'Search the site')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg></button>
       <button class="theme" type="button" role="switch" aria-checked="false" aria-label={T('Koyu tema', 'Dark theme')} title={T('Açık / koyu tema', 'Light / dark theme')} data-l-light={T('Açık temaya geç', 'Switch to light theme')} data-l-dark={T('Koyu temaya geç', 'Switch to dark theme')} data-b-light={T('Aydınlık tema açık', 'Light theme on')} data-b-dark={T('Koyu tema açık', 'Dark theme on')}>
         <span class="knob" aria-hidden="true">
           <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" /></svg>
@@ -235,6 +245,15 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
         </ul>
       </div>
       </div>
+    </div>
+    <div class="ara-k" id="ara-kutu" role="dialog" aria-label={T('Sitede ara', 'Search the site')} data-yazi={JSON.stringify(araYazi)} hidden>
+      <div class="ara-g">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+        <input type="search" placeholder={T('Sitede ara…', 'Search the site…')} aria-label={T('Sitede ara', 'Search the site')} role="combobox" aria-expanded="false" aria-controls="ara-liste" aria-autocomplete="list" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+        <button class="ara-x" type="button" aria-label={T('Aramayı kapat', 'Close search')}>Esc</button>
+      </div>
+      <div class="ara-l" id="ara-liste" role="listbox" aria-label={T('Sonuçlar', 'Results')}></div>
+      <p class="ara-n" role="status" hidden></p>
     </div>
   </header>
   <main id="main" tabindex="-1"><slot />{ek && <SeoEk lang={lang} ek={ek} />}</main>

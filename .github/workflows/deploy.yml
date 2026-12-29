@@ -89,3 +89,21 @@ jobs:
               console.log("IndexNow", r.status, urls.length, "adres");
             })();
           '
+
+  # Yayından sonra gerçek adres dışarıdan denetlenir: biri açılmazsa iş akışı hata verir (GitHub e-posta gönderir).
+  canli:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Canlı adres denetimi
+        run: |
+          fail=0
+          for ua in 'Mozilla/5.0' 'ChatGPT-User/1.0' 'OAI-SearchBot/1.0'; do
+            for u in https://alikyazici.com/ https://www.alikyazici.com/ http://alikyazici.com/ https://alikyazici.com/robots.txt https://alikyazici.com/sitemap-index.xml; do
+              code=$(curl -s -L -A "$ua" --retry 4 --retry-delay 15 --retry-all-errors -m 30 -o /dev/null -w '%{http_code}' "$u")
+              echo "$code $ua $u"
+              [ "$code" = 200 ] || { echo "::error::$u açılmadı ($ua): $code"; fail=1; }
+            done
+          done
+          exit $fail

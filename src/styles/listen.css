@@ -86,6 +86,8 @@ html.listen-dock :is(.oner, .rtoast) { bottom: 96px }
 .listen.side .ls-rate { min-width: 44px; padding: 0 4px !important; font-size: 12px !important }
 .listen.side .ls-note { position: absolute; left: calc(100% + 10px); top: 0; width: 220px; margin: 0; padding: 10px 14px; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper) }
 
+[dir=rtl] .listen.side .ls-note { left: auto; right: calc(100% + 10px) }
+
 @media (max-width: 700px) {
   .listen { margin-bottom: 20px }
   .ls-bar { gap: 10px; padding: 6px 8px 6px 6px }

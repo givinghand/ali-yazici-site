@@ -5,6 +5,7 @@ import PageStage from './PageStage.astro';
 import Crumbs from './Crumbs.astro';
 import Author from './Author.astro';
 import Listen from './Listen.astro';
+import Yan from './Yan.astro';
 import { render } from 'astro:content';
 import { anaKonu, konuAd, konuYol, metin, yerler } from '../lib/konu';
 import { yaziListe, adi } from '../lib/yazi';
@@ -34,9 +35,15 @@ const ana = anaKonu(post.id), kat = konuAd(post.id, lang);
 const konuBag = ana && konuYol(ana.konu, lang);
 // Yakınlık: ortak etiket, aynı alt konu, aynı ana konu
 const score = (p: any) => p.data.tags.filter((g: string) => post.data.tags.includes(g)).length * 2 + yerler(p.id).filter((y) => y.includes('/') && yerler(post.id).includes(y)).length * 2 + (ana && anaKonu(p.id)?.konu === ana.konu ? 1 : 0);
-const related = pool.map((p) => [score(p), p] as const).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0] || +b[1].data.date - +a[1].data.date).slice(0, 3).map(([, p]) => p);
+const yakin = pool.map((p) => [score(p), p] as const).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0] || +b[1].data.date - +a[1].data.date).map(([, p]) => p);
+const related = yakin.slice(0, 3);
 const trYazi = (tr ? post : (await yaziListe('tr')).find((p) => p.id === adi(post.id)))?.rendered?.html || '';
 const terim = yaziTerimleri(trYazi, adi(post.id));
+// Sağ sütun: sözlük sayfalarındaki “Birlikte okunanlar” ile aynı düzen
+const yan = [
+  { ad: T('Birlikte okunanlar', 'Read together'), link: yakin.slice(0, 5).map((p) => [p.data.title, href(`/yazilar/${p.id}`, lang)] as [string, string]) },
+  { ad: T('Sözlükten', 'From the glossary'), link: terim.map((id) => [terimKart(id, lang).ad, terimKart(id, lang).h] as [string, string]) },
+];
 const d = post.data;
 const all = [...liste].reverse();
 const sheetNo = all.findIndex((p) => p.id === post.id);
@@ -58,7 +65,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
     ...(ana ? [{ '@type': 'ListItem', position: 3, name: metin(ana.konu, lang).ad, item: PUBLIC_SITE + konuBag + '/' }] : []),
     { '@type': 'ListItem', position: ana ? 4 : 3, name: d.title } ] } ] };
 ---
-<Base lang={lang} title={d.seo || d.title} description={d.description} type="article" darkTop>
+<Base lang={lang} title={d.seo || d.title} description={d.description} type="article" bodyClass="oku" darkTop>
   <div class="prog" aria-hidden="true"></div>
   <PageStage lang={lang} variant="post" meta={[[T('Pafta', 'Sheet'), `B-${String(101 + (sheetNo < 0 ? 0 : sheetNo)).padStart(3, '0')}`], [T('Kategori', 'Category'), kat], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Yazar', 'Author'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
   <header class="phead wrap ph-art"><div class="article">
@@ -69,7 +76,8 @@ const ld = { '@context': 'https://schema.org', '@graph': [
       <div class="dimline" style="margin-top:32px"><span><a href={href('/hakkimda', lang)} rel="author">Ali K. Yazıcı</a> · {T('İnşaat Mühendisi', 'Civil Engineer')}</span></div>
   </div></header>
   </PageStage>
-  <article class="wrap" style="padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(64px,8vw,120px)">
+  <div class="wrap dt yazi">
+  <article>
     <Listen lang={lang} mins={readMins(post.body)} read=".ph-art h1|.ph-art .lede|.qa p|main .prose" />
     {d.answer && (
       <aside class="article qa" aria-label={T('Kısa cevap', 'Short answer')}>
@@ -107,5 +115,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
       </div>
     </footer>
   </article>
+  <Yan etiket={T('İlgili sayfalar', 'Related pages')} gruplar={yan} class="dt-yazi" />
+  </div>
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 </Base>

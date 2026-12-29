@@ -1,10 +1,15 @@
-/* Terim, şablon, maliyet ve endeks sayfaları (Detay.astro) */
+/* Ortak okuma düzeni: sözlük, şablon, maliyet, endeks (Detay.astro) ve yazı sayfaları (PostPage.astro).
+   Solda geniş metin kartı, sağda "Birlikte okunanlar" sütunu. */
+body.oku { --max: 1500px; --gp: clamp(22px, 3vw, 44px) }
+/* Soldaki dikey dinleme çubuğuna yer kalır (listen.ts) */
+@media (min-width: 1101px) { body.oku { --gut: max(5vw, 92px) } }
 .dt { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; padding-block: clamp(28px, 4vw, 56px) clamp(56px, 7vw, 104px) }
 .dt.tek { grid-template-columns: minmax(0, 1fr) }
 .dt > * { min-width: 0 }
-.dt-m { border-radius: 26px; padding: clamp(20px, 3.6vw, 48px) }
-.dt-m > * { max-width: 74ch }
-.dt-m > :is(.dt-tw, .dt-kart, .dt-im, .dt-gal, .dt-iki, .dt-ay, .dt-lnk) { max-width: none }
+.dt-m, body.oku .article.prose { border-radius: 28px; padding: var(--gp) }
+body.oku .dt-m { background: light-dark(#fcfcf9, #10171e); -webkit-backdrop-filter: none; backdrop-filter: none; font-size: 18px }
+body.oku .article { max-width: none }
+body.oku :is(.prose, .dt-m) > .not { max-width: none }
 .dt-m > :first-child { margin-top: 0 }
 .dt-m p { line-height: 1.7; margin: 0 0 14px }
 .dt-m h2 { font-size: clamp(22px, 2.6vw, 30px); margin: 40px 0 12px; scroll-margin-top: 96px }
@@ -51,9 +56,14 @@
 .dt-s li a { display: block; padding: 7px 0; line-height: 1.4; color: var(--acc-ink); text-decoration: none }
 .dt-s li a:hover { text-decoration: underline; text-underline-offset: 3px }
 .dt-s .btn { width: 100%; justify-content: center }
+.dt.yazi { padding-top: clamp(40px, 5vw, 64px) }
+.dt.yazi .ptoc ol { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); column-gap: 36px }
+/* Yazıda üstte içindekiler şeridi de durur; sağ sütun onun altında kalır */
+.dt-s.dt-yazi { top: calc(var(--ust, 126px) + 16px); max-height: calc(100vh / .85 - var(--ust, 126px) - 40px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin }
 .dt-nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; margin-top: 40px; padding-top: 18px; border-top: 1.5px solid var(--ink) }
 @media (max-width: 960px) { .dt { grid-template-columns: minmax(0, 1fr) } .dt-s { position: static; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)) } }
-@media (max-width: 700px) { .dt-m { border-radius: 20px; margin-inline: calc(-1 * var(--gut) + 8px) } .dt-tw table { font-size: 14px } .dt-tw :is(th, td) { padding: 9px 10px } .dt-ay li { grid-template-columns: 82px minmax(0, 1fr) auto; font-size: 13.5px; gap: 8px } }
+@media (max-width: 960px) { .dt-s.dt-yazi { display: none } }
+@media (max-width: 700px) { body.oku { --gp: 18px } body.oku .dt-m, body.oku .article.prose { border-radius: 20px } .dt-m { margin-inline: calc(-1 * var(--gut) + 8px) } .dt-tw table { font-size: 14px } .dt-tw :is(th, td) { padding: 9px 10px } .dt-ay li { grid-template-columns: 82px minmax(0, 1fr) auto; font-size: 13.5px; gap: 8px } }
 .dt-ind { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; margin: 18px 0 }
 /* Sözlük bağlantıları turuncu ve noktalı; yazıdan yazıya bağlantılar tema yeşil-mavisinde kalır */
 .prose a:is(.trm, [href*="/sozluk/"], [href*="/glossary/"]) { color: var(--num); text-decoration: underline dotted 2px; text-underline-offset: 4px } .prose a:is(.trm, [href*="/sozluk/"], [href*="/glossary/"]):hover { text-decoration-style: solid }

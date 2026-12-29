@@ -188,16 +188,20 @@ export function listen(): Clean {
   };
   const yerlestir = () => {
     const p = panel?.getBoundingClientRect(), oynuyor = state !== 'idle';
-    const yan = !!p && p.left >= 72 && innerHeight >= 480; // 56 px çubuk ve iki yanında boşluk
+    // Yazının başladığı kenar: Arapçada sağ, sağ sütun orada solda kalır
+    const sagda = document.documentElement.dir === 'rtl', en = document.documentElement.clientWidth;
+    const bos = p ? (sagda ? en - p.right : p.left) : 0;
+    const yan = bos >= 72 && innerHeight >= 480; // 56 px çubuk ve iki yanında boşluk
     if (yan !== box.classList.contains('side')) { tasi(false, false); box.classList.remove('side'); }
     tasi(yan || oynuyor, !yan);
     box.classList.toggle('side', yan);
     box.classList.toggle('on', oynuyor);
     document.documentElement.classList.toggle('listen-dock', oynuyor && !yan);
-    let x = yan ? p!.left - 56 - Math.min(24, p!.left - 64) : 0;
+    const ara = Math.min(24, bos - 64);
+    let x = yan ? (sagda ? p!.right + ara : p!.left - 56 - ara) : 0;
     // Sayfa başlığı ekrandayken (yazı henüz aşağıda) çubuk başlık metninin de soluna çekilir
     const h1 = yan && p!.top > innerHeight * 0.6 ? document.querySelector('.phead h1, .pp-head h1') : null;
-    if (h1) x = Math.max(8, Math.min(x, h1.getBoundingClientRect().left - 72));
+    if (h1) x = sagda ? Math.min(en - 64, Math.max(x, h1.getBoundingClientRect().right + 16)) : Math.max(8, Math.min(x, h1.getBoundingClientRect().left - 72));
     box.style.left = yan ? `${Math.round(x)}px` : '';
     box.classList.toggle('gor', yan && (oynuyor || (p!.top < innerHeight * 0.6 && p!.bottom > innerHeight * 0.5)));
   };

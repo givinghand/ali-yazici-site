@@ -5,6 +5,7 @@ import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
 import Crumbs from './Crumbs.astro';
 import Listen from './Listen.astro';
+import Yan from './Yan.astro';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { tt, locale, type Lang } from '../i18n';
 type Link = [string, string];
@@ -20,7 +21,7 @@ const graph = { '@context': 'https://schema.org', '@graph': [
 const yanlar = yan.filter((y) => y.link.length);
 const yanVar = yanlar.length > 0 || Astro.slots.has('yan');
 ---
-<Base lang={lang} title={title} description={description} image={image} darkTop>
+<Base lang={lang} title={title} description={description} image={image} bodyClass="oku" darkTop>
   <PageStage lang={lang} variant={variant} meta={meta}>
   <header class="phead wrap">
     <Crumbs lang={lang} items={crumbs} />
@@ -36,10 +37,7 @@ const yanVar = yanlar.length > 0 || Astro.slots.has('yan');
       {faq.length > 0 && <><h2>{T('Sık sorulanlar', 'FAQ')}</h2><dl class="dt-faq">{faq.map(([q, a]) => <><dt>{q}</dt><dd>{a}</dd></>)}</dl></>}
       <slot name="son" />
     </article>
-    {yanVar && <aside class="dt-s" aria-label={T('İlgili sayfalar', 'Related pages')}>
-      <slot name="yan" />
-      {yanlar.map((y) => <nav aria-label={y.ad}><h2>{y.ad}</h2><ul>{y.link.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul></nav>)}
-    </aside>}
+    {yanVar && <Yan etiket={T('İlgili sayfalar', 'Related pages')} gruplar={yanlar}><slot name="yan" /></Yan>}
   </div>
   <script type="application/ld+json" set:html={JSON.stringify(graph)} />
 </Base>

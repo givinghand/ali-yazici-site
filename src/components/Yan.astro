@@ -1,0 +1,9 @@
+---
+// Okuma sayfalarının sağ sütunu: sözlük ve yazı sayfaları aynı görünümü kullanır
+interface Props { etiket: string; gruplar: { ad: string; link: [string, string][] }[]; class?: string }
+const { etiket, gruplar, class: sinif } = Astro.props;
+---
+<aside class:list={['dt-s', sinif]} aria-label={etiket}>
+  <slot />
+  {gruplar.filter((y) => y.link.length).map((y) => <nav aria-label={y.ad}><h2>{y.ad}</h2><ul>{y.link.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul></nav>)}
+</aside>

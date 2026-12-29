@@ -1,5 +1,5 @@
 // Açılır listenin (Acilir.astro) verisi: yazılar kategoriler.ts'ten, terimler sozluk-konu.ts'ten gelir
-import { KONULAR, YAPILAR } from '../data/kategoriler';
+import { KONULAR } from '../data/kategoriler';
 import { SOZLUK, terimYeri, type SozlukAlt, type SozlukKonu } from '../data/sozluk-konu';
 import { TERMS } from '../data/sozluk';
 import { terimDil } from '../data/terim/dil';
@@ -7,7 +7,7 @@ import { genelDil } from '../data/genel/dil';
 import { postImageList } from '../data/post-images';
 import { readMins } from '../data/site';
 import { cizimYol } from './cizim';
-import { HEPSI, anaKonu, dizin, icinde, konuAd, konuYol, metin } from './konu';
+import { HEPSI, dizin, icinde, konuAd, konuYol, metin } from './konu';
 import { adi } from './yazi';
 import { href, tt, type Lang } from '../i18n';
 
@@ -32,12 +32,7 @@ export function yaziKonulari(posts: any[], lang: Lang): AcilirKonu[] {
     id: x.k.id, ad: x.ad, soz: x.soz, h: [x.h, sayfa] as [string, string], n: x.n,
     alt: x.alt.map((a) => ({ id: a.id, ad: a.ad, kart: posts.filter((p) => icinde(p.id, `${x.k.id}/${a.id}`)).map(kart) })),
   }));
-  // Yapı türü ikinci yoldur: aynı yazılar ana konularına göre bölünür
-  const yapi = dizin(YAPILAR, posts, lang).map((x, i) => ({
-    id: x.k.id, ad: x.ad, soz: x.soz, h: [x.h, sayfa] as [string, string], n: x.n, baslik: i ? undefined : T('Yapı türüne göre', 'By building type'),
-    alt: KONULAR.map((k) => ({ id: k.id, ad: metin(k, lang).ad, kart: posts.filter((p) => icinde(p.id, x.k.id) && anaKonu(p.id)?.konu === k).map(kart) })).filter((a) => a.kart.length),
-  }));
-  return [...konu, ...yapi];
+  return konu;
 }
 
 // ── Sözlük ──
@@ -63,7 +58,10 @@ export const terimKart = (id: string, lang: Lang, ara = false): KartVeri => {
 };
 export function sozlukKonulari(lang: Lang): AcilirKonu[] {
   const T = tt(lang);
-  return SOZLUK.map((k) => ({
+  // Yazılardaki 2 ana başlık sözlükte de geçerlidir; konu sırası (SOZLUK) yalnız gösterimde değişir
+  const PROJE = ['teknik-ofis', 'imar'], sirali = [...SOZLUK].sort((x, y) => +PROJE.includes(y.id) - +PROJE.includes(x.id));
+  return sirali.map((k, i) => ({
+    baslik: i === 0 ? T('Proje Yönetimi', 'Project Management') : i === PROJE.length ? T('Şantiye Yönetimi', 'Site Management') : undefined,
     id: k.id, ad: yerAd(k, lang), n: new Set(k.alt.flatMap((a) => a.t)).size,
     ...(k.id === 'malzeme' ? { soz: T('Malzemeler kullanıldıkları işe göre gruplandı. Her grubun genel özellikleri kendi sayfasında.', 'Materials are grouped by the job they do. Each group has a page with its general properties.'), h: [href(`/sozluk/${MALZEME_YOL}`, lang), T('Yapı malzemeleri', 'Building materials')] as [string, string] } : {}),
     alt: k.alt.map((a) => ({

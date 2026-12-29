@@ -1,13 +1,12 @@
 ---
-// Kategori sayfasındaki konu ve yapı türü düğmeleri; her düğme kendi kategori sayfasına gider
+// Kategori sayfasındaki ana başlık düğmeleri; her düğme kendi kategori sayfasına gider
 import { tt, href, type Lang } from '../i18n';
 import type { dizin } from '../lib/konu';
 type D = ReturnType<typeof dizin>;
-interface Props { lang: Lang; konular: D; yapilar: D; toplam: number; secili?: string }
-const { lang, konular, yapilar, toplam, secili = '' } = Astro.props;
+interface Props { lang: Lang; konular: D; toplam: number; secili?: string }
+const { lang, konular, toplam, secili = '' } = Astro.props;
 const T = tt(lang), hepsi = href('/yazilar', lang);
 const cur = (v: string) => (v === secili ? 'true' : undefined);
-const yapiMi = yapilar.some((y) => y.k.id === secili);
 ---
 <div class="ks">
   <nav class="ks-s" aria-label={T('Konu', 'Topic')}>
@@ -15,12 +14,6 @@ const yapiMi = yapilar.some((y) => y.k.id === secili);
     <div>
       <a href={hepsi} aria-current={cur('')}>{T('Tümü', 'All')} <small>{toplam}</small></a>
       {konular.map((x) => <a href={x.h} aria-current={cur(x.k.id)}>{x.ad} <small>{x.n}</small></a>)}
-    </div>
-  </nav>
-  <nav class="ks-s" aria-label={T('Yapı türü', 'Building type')}>
-    <b>{T('Yapı türü', 'Building type')}</b>
-    <div>
-      {yapilar.map((x) => <a href={x.h} aria-current={yapiMi ? cur(x.k.id) : undefined}>{x.kisa} <small>{x.n}</small></a>)}
     </div>
   </nav>
 </div>

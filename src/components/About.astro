@@ -46,8 +46,8 @@ const id = tr
   : { ozet: 'summary', yak: 'approach', pro: 'projects', fir: 'companies', edu: 'education', cert: 'certifications', sk: 'skills', more: 'more', ref: 'references', tools: 'tools', posts: 'posts', contact: 'contact' };
 const toc: [string, string][] = [
   [id.ozet, T('Özet', 'Summary')], [id.yak, T('Yaklaşım', 'Approach')], [id.pro, T('Projeler', 'Projects')], [id.fir, T('Firmalar', 'Companies')],
-  [id.edu, T('Eğitim', 'Education')], [id.cert, T('Sertifikalar ve sınavlar', 'Certifications & exams')], [id.sk, T('Yetkinlikler', 'Skills')], [tr ? 'diller' : 'languages', T('Diller', 'Languages')],
-  [id.more, T('Üyelik, gönüllülük ve ödüller', 'Memberships, volunteering & honors')], [id.ref, T('Referanslar', 'References')], [id.tools, T('Araçlar', 'Tools')], [id.posts, T('Yazılar ve yayınlar', 'Posts and publications')], [id.contact, T('İletişim', 'Contact')],
+  [id.edu, T('Eğitim', 'Education')], [id.cert, T('Sertifikalar', 'Certifications')], [id.sk, T('Yetkinlikler', 'Skills')], [tr ? 'diller' : 'languages', T('Diller', 'Languages')],
+  [id.more, T('Üyelikler', 'Memberships')], [id.ref, T('Referanslar', 'References')], [id.tools, T('Araçlar', 'Tools')], [id.posts, T('Yazılar', 'Posts')], [id.contact, T('İletişim', 'Contact')],
 ];
 const cvPdf = pdfOf(lang);
 // Özet metni ilk anda tam okunur; sayılar ve kurum adları renkle ayrılır, sayı birimiyle aynı satırda kalır
@@ -201,7 +201,7 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
   <!-- Yazılar ve yayınlar -->
   <section id={id.posts} class="band wrap anchor">
     <div class="head rv">
-      <div><p class="kicker">{T('Yazılar ve yayınlar', 'Posts and publications')}</p><h2>{T('Saha notları', 'Site notes')} <br />{T('ve örnek hesaplar', 'and worked examples')}</h2></div>
+      <div><p class="kicker">{T('Yazılar', 'Posts')}</p><h2>{T('Saha notları', 'Site notes')} <br />{T('ve örnek hesaplar', 'and worked examples')}</h2></div>
       <a class="more" href={href('/yazilar', lang)}>{T('Tüm yazılar', 'All posts')}</a>
     </div>
     {posts.length > 0 && (

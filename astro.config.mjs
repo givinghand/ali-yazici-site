@@ -15,6 +15,8 @@ const OLD_EN = [...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'(
 // Yönlendirme sayfaları (Redirect bileşeni kullanan statik dosyalar): dosya adı adresin son parçasıdır
 const REDIR_SLUGS = [...new Set(fs.globSync ? fs.globSync('src/pages/**/*.astro').filter((f) => !/\[/.test(f.split('/').pop()) && fs.readFileSync(f, 'utf8').includes('<Redirect')).map((f) => '/' + f.split('/').pop().replace('.astro', '') + '/') : [])];
 const REDIRECTS = ['/projeler/', ...OLD_EN, ...REDIR_SLUGS];
+// Kaldırılan yazı kategorilerinin eski adresleri (kategoriler.ts → ESKI_KONU) de yönlendirmedir
+const ESKI_KONU_YOL = /\/(yazilar\/konu|posts\/topic)\/(teknik-ofis-proje-yonetimi|technical-office-project-management|santiye|construction-site|betonarme|reinforced-concrete|celik-yapi|steel-structures|asrs|konut|residential|endustriyel|industrial)\/$/;
 // Site haritasında yazıların son değişiklik tarihi (updated, yoksa date): arama motorları güncellenen sayfayı önce tarar
 const EN_MAP = Object.fromEntries([...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'([a-z0-9-]+)': '([a-z0-9-]+)'/g)].map((m) => [m[1], m[2]]));
 const LASTMOD = {};
@@ -58,7 +60,7 @@ export default defineConfig({
       console.warn(`i18n: ${m.length} eksik/eskimiş çeviri (İngilizce gösteriliyor)`);
       if (process.env.I18N_REPORT) fs.writeFileSync('i18n-eksik.txt', m.sort().join('\n') + '\n');
     } },
-  }, sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)), serialize: (item) => { const k = Object.keys(LASTMOD).find((u) => (u.startsWith('http') ? item.url === u : item.url.endsWith(u))); if (k) item.lastmod = LASTMOD[k]; else item.lastmod = altGuncel(item.url); const l = dilKarsiliklari(item.url); if (l.length > 1) item.links = l; return item; } })],
+  }, sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)) && !ESKI_KONU_YOL.test(p), serialize: (item) => { const k = Object.keys(LASTMOD).find((u) => (u.startsWith('http') ? item.url === u : item.url.endsWith(u))); if (k) item.lastmod = LASTMOD[k]; else item.lastmod = altGuncel(item.url); const l = dilKarsiliklari(item.url); if (l.length > 1) item.links = l; return item; } })],
   // Yazı tipleri CSS'e gömülmez: güvenlik politikası (font-src 'self') data: adresli yazı tipini engeller
   vite: { build: { assetsInlineLimit: (f) => (f.endsWith('.woff2') ? false : undefined) }, define: { 'import.meta.env.PUBLIC_GOATCOUNTER': JSON.stringify(GC) } },
   markdown: { shikiConfig: { theme: 'github-dark-dimmed' } },

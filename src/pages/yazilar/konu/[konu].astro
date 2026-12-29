@@ -1,6 +1,11 @@
 ---
+import Redirect from '../../../components/Redirect.astro';
+import { ESKI_KONU } from '../../../data/kategoriler';
+import { KONULAR } from '../../../data/kategoriler';
+import { konuYol } from '../../../lib/konu';
 import KonuPage from '../../../components/KonuPage.astro';
 import { HEPSI } from '../../../lib/konu';
-export const getStaticPaths = () => HEPSI.map((k) => ({ params: { konu: k.yol } }));
+export const getStaticPaths = () => [...HEPSI.map((k) => k.yol), ...Object.keys(ESKI_KONU)].map((konu) => ({ params: { konu } }));
+const eski = ESKI_KONU[Astro.params.konu!];
 ---
-<KonuPage lang="tr" yol={Astro.params.konu!} />
+{eski ? <Redirect to={`${konuYol(KONULAR.find((k) => k.id === eski[0])!, 'tr')}${eski[1] && '/#' + eski[1]}`} /> : <KonuPage lang="tr" yol={Astro.params.konu!} />}

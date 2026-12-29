@@ -9,7 +9,7 @@ interface Props { slug: string; no?: string }
 const { slug, no = '' } = Astro.props;
 const s = slug.replace(/^en\//, '');
 // Araç kartlarının kısa adı yazı değildir, kategorisi olmaz
-const konu = adi(slug) in YERLER ? anaKonu(slug)?.konu.id : undefined;
+const yer = adi(slug) in YERLER ? anaKonu(slug) : null, alt = yer?.alt[0];
 let seed = [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 const rnd = () => ((seed = (seed * 1103515245 + 12345) >>> 0) % 1000) / 1000;
 const kind =
@@ -23,7 +23,7 @@ const kind =
   /hakedis|kesin-hesap|dokuman|taseron|teknik-ofis|beton-dokumu|fat-ve|wms/.test(s) ? 'docs' :
   /birim-fiyat|ek-is|ihale|teklif|yaklasik|denetim-bedeli/.test(s) ? 'bars' :
   /zelanda|kariyer|santiye-sefi/.test(s) ? 'route' :
-  konu === 'asrs' ? 'rack' : konu === 'betonarme' || konu === 'celik' ? 'iso' : konu === 'teknik-ofis' ? 'docs' : 'note';
+  alt === 'asrs' ? 'rack' : alt === 'betonarme' || alt === 'celik' ? 'iso' : yer?.konu.id === 'proje' ? 'docs' : 'note';
 const W = 400, H = 170;
 const bars = Array.from({ length: 7 }, (_, i) => 30 + i * 10 + rnd() * 40);
 const gantt = Array.from({ length: 5 }, (_, i) => { const x = 40 + i * 38 + rnd() * 20; return [x, 50 + rnd() * 70]; });

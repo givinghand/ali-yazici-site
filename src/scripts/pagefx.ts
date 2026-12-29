@@ -47,7 +47,9 @@ function sections(): Item[] {
   links = [...document.querySelectorAll<HTMLAnchorElement>('main .snav a[href^="#"]')];
   if (links.length) return fromLinks(links);
   const prose = [...document.querySelectorAll<HTMLElement>('.prose h2')];
-  if (prose.length) return fromEls(prose, (h) => txt(h));
+  // Yazılarda başlığın 2 kelimelik kısası kullanılır (lib/kisa.ts → data-kisa)
+  const kisa: Record<string, string> = JSON.parse(document.querySelector<HTMLElement>('.prose[data-kisa]')?.dataset.kisa || '{}');
+  if (prose.length) return fromEls(prose, (h) => kisa[h.id] || txt(h));
   const cs = [...document.querySelectorAll<HTMLElement>('.cs-kpi, .cs-main h2')];
   if (cs.length > 1) return fromEls(cs, (h) => (h.classList.contains('cs-kpi') ? txt(h.querySelector('.kicker')) : txt(h)));
   const fs = [...document.querySelectorAll<HTMLElement>('main .inputs > fieldset, main .inputs > .sec')];

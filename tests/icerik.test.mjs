@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { kayit, puan } from '../src/lib/ara.ts';
 import { TERMS } from '../src/data/sozluk.ts';
-import { KONULAR, YAPILAR, YERLER } from '../src/data/kategoriler.ts';
+import { KONULAR, YERLER } from '../src/data/kategoriler.ts';
 import { KONU_EN } from '../src/data/adresler.ts';
 import { DURUM } from '../src/data/durum.ts';
 import { YIL, RG, ONCEKI, GRUPLAR } from '../src/data/yapi-maliyet.ts';
@@ -110,14 +110,14 @@ test('Sesli okuma: birim, sayı, kısaltma ve formül', () => {
 test('Kategoriler: her yazının yeri var, yerler tanımlı, her konunun İngilizce adresi var', () => {
   const adlar = readdirSync(new URL('../src/content/yazilar/', import.meta.url)).filter((f) => f.endsWith('.md') && !f.startsWith('_')).map((f) => f.slice(0, -3));
   assert.deepEqual(Object.keys(YERLER).sort(), adlar.sort());
-  const gecerli = new Set([...KONULAR.flatMap((k) => k.alt.map((a) => `${k.id}/${a[0]}`)), ...YAPILAR.map((k) => k.id)]);
+  const gecerli = new Set([...KONULAR.flatMap((k) => k.alt.map((a) => `${k.id}/${a[0]}`))]);
   for (const [ad, y] of Object.entries(YERLER)) {
     for (const x of y) assert.ok(gecerli.has(x), `${ad}: ${x}`);
     const konu = y.filter((x) => x.includes('/')).map((x) => x.split('/')[0]);
     assert.equal(new Set(konu).size, konu.length, `${ad}: aynı konuda 2 alt konu`);
     if (y.length) assert.ok(y[0].includes('/'), `${ad}: ana konu ilk sırada olmalı`);
   }
-  assert.deepEqual([...KONULAR, ...YAPILAR].map((k) => k.yol).sort(), Object.keys(KONU_EN).sort());
+  assert.deepEqual(KONULAR.map((k) => k.yol).sort(), Object.keys(KONU_EN).sort());
 });
 
 // ---------------------------------------------------------------- sözlük konuları ve yapı malzemeleri

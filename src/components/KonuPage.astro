@@ -1,5 +1,5 @@
 ---
-// Kategori sayfası: konunun yazıları alt konulara, yapı türünün yazıları ana konulara göre bölümlenir
+// Kategori sayfası: ana başlığın yazıları alt konulara göre bölümlenir
 import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
 import Crumbs from './Crumbs.astro';
@@ -7,8 +7,8 @@ import PostCard from './PostCard.astro';
 import KonuSec from './KonuSec.astro';
 import { hece } from '../lib/hece';
 import { yaziListe, adi } from '../lib/yazi';
-import { KONULAR, YAPILAR } from '../data/kategoriler';
-import { HEPSI, altAd, anaKonu, dizin, icinde, konuYol, metin } from '../lib/konu';
+import { KONULAR } from '../data/kategoriler';
+import { HEPSI, altAd, dizin, icinde, konuYol, metin } from '../lib/konu';
 import { tools, toolText } from '../data/tools';
 import { SABLONLAR, sablonText } from '../data/sablonlar';
 import { PUBLIC_SITE, PERSON_ID, readMins } from '../data/site';
@@ -19,9 +19,7 @@ const { lang = 'tr', yol } = Astro.props;
 const T = tt(lang);
 const k = HEPSI.find((x) => x.yol === yol)!, m = metin(k, lang);
 const hepsi = await yaziListe(lang), posts = hepsi.filter((p) => icinde(p.id, k.id));
-const bolumler = (k.alt.length
-  ? k.alt.map((a) => ({ id: a[0], ad: altAd(a, lang), l: posts.filter((p) => icinde(p.id, `${k.id}/${a[0]}`)) }))
-  : KONULAR.map((x) => ({ id: x.id, ad: metin(x, lang).ad, l: posts.filter((p) => anaKonu(p.id)?.konu === x) }))).filter((b) => b.l.length);
+const bolumler = k.alt.map((a) => ({ id: a[0], ad: altAd(a, lang), l: posts.filter((p) => icinde(p.id, `${k.id}/${a[0]}`)) })).filter((b) => b.l.length);
 const sira = bolumler.flatMap((b) => b.l);
 const kaynak = [
   ...k.araclar.map((s) => ({ h: href(`/araclar/${s}`, lang), n: toolText(tools.find((t) => t.slug === s)!, lang).name })),
@@ -40,7 +38,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
   </header>
   </PageStage>
   <section class="wrap ks-sayfa" id="posts">
-    <KonuSec lang={lang} konular={dizin(KONULAR, hepsi, lang)} yapilar={dizin(YAPILAR, hepsi, lang)} toplam={hepsi.length} secili={k.id} />
+    <KonuSec lang={lang} konular={dizin(KONULAR, hepsi, lang)} toplam={hepsi.length} secili={k.id} />
     {bolumler.length > 1 && <nav class="gl-nav" aria-label={T('Bölümler', 'Sections')}>{bolumler.map((b) => <a href={`#${b.id}`}>{b.ad} <small>{b.l.length}</small></a>)}</nav>}
     {bolumler.map((b) => (
       <section class="ks-b" aria-labelledby={b.id}>

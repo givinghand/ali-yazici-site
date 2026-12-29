@@ -48,6 +48,10 @@ export const MALIYET_EN: Record<string, string> = {
 };
 // Yazı kategorileri (src/data/kategoriler.ts → yol)
 export const KONU_EN: Record<string, string> = {
+  'proje-yonetimi': 'project-management', 'santiye-yonetimi': 'site-management',
+};
+// Kaldırılan kategorilerin yayında kalmış İngilizce adresleri (kategoriler.ts → ESKI_KONU)
+export const ESKI_EN: Record<string, string> = {
   'teknik-ofis-proje-yonetimi': 'technical-office-project-management', santiye: 'construction-site', betonarme: 'reinforced-concrete', 'celik-yapi': 'steel-structures', asrs: 'asrs', konut: 'residential', endustriyel: 'industrial',
 };
 // Malzeme grupları (sozluk-konu.ts → malzeme): /sozluk/yapi-malzemeleri/<ad> ↔ /en/glossary/building-materials/<slug>

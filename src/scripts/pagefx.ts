@@ -4,7 +4,7 @@
 import { m } from './dil';
 import { kaydirinca, simdi, iste, degisken } from './kare';
 import { buyutAc } from './buyut';
-import { yol } from './ilerleme';
+import { yol, okumaCizgisi } from './ilerleme';
 
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -195,7 +195,14 @@ export function subnav(): Clean {
     if (!a) return;
     e.preventDefault();
     const i = links.indexOf(a), el = items[i].el;
-    const y = git(el);
+    let y = git(el);
+    // Kısa bölümde sonu ortaya gelecek kadar aşağıda bırakılır; yoksa bir sonraki bölüm seçili görünürdü
+    const son = items[i + 1]?.el;
+    if (son) {
+      const boy = son.getBoundingClientRect().top - el.getBoundingClientRect().top;
+      const pay = okumaCizgisi(ustler()) - boy + 8 - (ustler() + 18);
+      if (boy > 0 && pay > 0) y -= pay;
+    }
     cur = i; lock = Date.now() + 900;
     links.forEach((l, j) => l.classList.toggle('on', j === i));
     num.textContent = `${String(i + 1).padStart(2, '0')}/${String(items.length).padStart(2, '0')}`;

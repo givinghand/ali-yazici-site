@@ -1,14 +1,36 @@
 ---
-// Yazı sonu: sakin bir kapanış; ince bir halka ve onay işareti çizilir, altında sıradaki yazı. okuma.ts ekrana gelince başlatır.
+// Yazı sonu: aşağı çekildikçe gerilen bir hat, kopunca açılan tamamlama kartı. Hareket src/scripts/kapi.ts'te.
+// Betik yoksa ya da hareket azaltılmışsa kart düz hâliyle durur.
 import { tt, type Lang } from '../i18n';
 interface Props { lang: Lang; bolum: number; dk: number; sira?: { h: string; ad: string } | null }
 const { lang, bolum, dk, sira } = Astro.props;
 const T = tt(lang);
 ---
-<aside class="article bitti" aria-label={T('Yazı tamamlandı', 'Post completed')}>
-  <svg class="bt-im" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" pathLength="100" /><path d="M15 24.5 21.5 31 34 18" pathLength="100" /></svg>
-  <p class="bt-bas">{T('Yazının sonuna geldiniz.', 'You have reached the end of the post.')}</p>
-  <p class="bt-ozet">{bolum > 1 && <span>{bolum} {T('bölüm', 'sections')}</span>}<span>{dk} {T('dk okuma', 'min read')}</span></p>
-  <p class="bt-say" data-bitti-say></p>
-  {sira && <a class="bt-sira" href={sira.h}><small>{T('Sıradaki yazı', 'Next post')}</small><span>{sira.ad}</span><i aria-hidden="true">→</i></a>}
-</aside>
+<div class="article bt-kapi">
+  <div class="bt-sahne">
+    <div class="bt-gergi" aria-hidden="true">
+      <p>{T('Tamamlamak için kaydırmayı sürdürün', 'Keep scrolling to finish')}</p>
+      <svg viewBox="0 0 320 130" preserveAspectRatio="xMidYMin meet">
+        <path class="bt-iz" d="M10 14H310" />
+        <path class="bt-ip" d="M10 14Q160 14 310 14" />
+        <circle class="bt-uc" cx="10" cy="14" r="4" /><circle class="bt-uc" cx="310" cy="14" r="4" />
+        <g class="bt-agirlik"><circle cx="160" cy="14" r="17" /><path d="m153 12 7 7 7-7" /></g>
+      </svg>
+      <b class="bt-yuzde"></b>
+    </div>
+    <aside class="bitti" aria-label={T('Yazı tamamlandı', 'Post completed')}>
+      <i class="bt-isik" aria-hidden="true"></i>
+      <svg class="bt-im" viewBox="-40 -40 128 128" aria-hidden="true">
+        <g class="bt-isin">{Array.from({ length: 16 }, (_, i) => <path d="M24 -6v-9" transform={`rotate(${i * 22.5} 24 24)`} pathLength="100" />)}</g>
+        <circle class="bt-dalga" cx="24" cy="24" r="23" /><circle class="bt-dalga iki" cx="24" cy="24" r="23" />
+        <circle class="bt-halka" cx="24" cy="24" r="23" pathLength="100" />
+        <path class="bt-tik" d="M14 24.5 21 31.5 35 17" pathLength="100" />
+      </svg>
+      <p class="bt-etiket">{T('Tamamlandı', 'Completed')}</p>
+      <p class="bt-bas">{T('Yazının sonuna geldiniz.', 'You have reached the end of the post.')}</p>
+      <p class="bt-ozet">{bolum > 1 && <span><b data-say>{bolum}</b> {T('bölüm', 'sections')}</span>}<span><b data-say>{dk}</b> {T('dk okuma', 'min read')}</span></p>
+      <p class="bt-say" data-bitti-say></p>
+      {sira && <a class="bt-sira" href={sira.h}><small>{T('Sıradaki yazı', 'Next post')}</small><span>{sira.ad}</span><i aria-hidden="true">→</i></a>}
+    </aside>
+  </div>
+</div>

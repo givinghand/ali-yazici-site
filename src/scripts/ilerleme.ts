@@ -4,6 +4,14 @@
 import { m, yerel } from './dil';
 import { degisken } from './kare';
 
+// Görünen okuma alanının ortası (ekranın üstünden piksel)
+export function okumaCizgisi(ustte: number) {
+  const oynatici = document.querySelector<HTMLElement>('.listen.on');
+  const r = oynatici?.getBoundingClientRect();
+  const alt = r && r.top > innerHeight / 2 ? r.top : innerHeight;
+  return Math.round((ustte + alt) / 2);
+}
+
 export function yol(bar: HTMLElement, els: HTMLElement[], linkler: HTMLAnchorElement[][]) {
   const yazili = document.querySelector<HTMLElement>('main .prose');
   const son = yazili || document.querySelector<HTMLElement>('main .cs-main') || document.getElementById('main')!;
@@ -28,17 +36,21 @@ export function yol(bar: HTMLElement, els: HTMLElement[], linkler: HTMLAnchorEle
   const durum: (boolean | undefined)[] = [];
   let ilk = true;
   const sinir = (v: number) => Math.min(1, Math.max(0, v));
-  // Ölçer; etkin bölümü (c) ve yazma işini döndürür (kare.ts düzeni). ustte: üstte duran çubukların yüksekliği
+  // Ölçer; etkin bölümü (c) ve yazma işini döndürür (kare.ts düzeni). ustte: üstte duran çubukların alt kenarı
   return (ustte: number) => {
     const sy = scrollY, vh = innerHeight, n = els.length;
     const b = els.map((el) => sy + el.getBoundingClientRect().top);
     b.push(sy + son.getBoundingClientRect().bottom);
     for (let i = 1; i < b.length; i++) b[i] = Math.max(b[i], b[i - 1]);
     const metinSonu = b[n];
-    // Okuma çizgisi şeridin hemen altında durur; son ekran boyunda metnin sonuna doğru iner
-    const ust = ustte + 40;
-    const k = sinir(1 - (metinSonu - vh - sy) / vh);
-    const cizgi = sy + ust + k * Math.max(0, vh - ust);
+    // Okuma çizgisi görünen alanın tam ortasıdır: ortayı geçen metin okunmuş sayılır. Alan, üstteki menü ve
+    // bu şeritle alttaki yüzen oynatıcı düşülerek ölçülür; telefonda ve bilgisayarda kendiliğinden ayrışır.
+    const orta = okumaCizgisi(ustte);
+    // Sayfa sonu ortaya kadar kaydırılamıyorsa (altında az içerik varsa) çizgi son bölümde aşağı iner
+    const enCok = document.documentElement.scrollHeight - vh;
+    const acik = Math.max(0, metinSonu - (enCok + orta));
+    const k = acik ? sinir(1 - (enCok - sy) / Math.max(acik * 2, vh / 2)) : 0;
+    const cizgi = sy + orta + acik * k;
     const bitti = cizgi >= metinSonu - 1;
     // Yan yana duran kartlar (aynı hizada) aynı aralığı paylaşır
     const oran = els.map((_, i) => {

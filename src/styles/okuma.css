@@ -28,32 +28,82 @@
 .hatalar.isaretli label:has(:checked) span { color: var(--ink-2) }
 .hatalar.isaretli input:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px }
 
-.bitti { margin-top: 64px; padding-top: 40px; border-top: 1px solid var(--rule); text-align: center }
+.bt-kapi { margin-top: 56px }
+.bt-gergi { display: none }
+/* Kart: tek koyu ton, ince çizgiler */
+.bitti { --a: #8fe3d5; position: relative; isolation: isolate; overflow: hidden; width: 100%; padding: clamp(30px, 6vw, 52px) clamp(20px, 5vw, 48px) clamp(24px, 4vw, 36px); border-radius: 24px; text-align: center; color: #eef7f5; background: radial-gradient(120% 80% at 50% 0, #14564e 0, #0b2b27 52%, #071a18 100%); box-shadow: inset 0 0 0 1px rgba(143, 227, 213, .2), 0 40px 70px -40px rgba(4, 30, 26, .75) }
 .bitti p { margin: 0 }
-.bt-im { display: block; margin-inline: auto; width: 46px; height: 46px; fill: none; stroke: var(--acc-ink); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round }
-.bt-im circle { opacity: .45; transform: rotate(-90deg); transform-origin: center }
-.bitti .bt-bas { margin-top: 18px; font: 600 clamp(20px, 2.4vw, 25px)/1.3 var(--display); letter-spacing: -.01em; text-wrap: balance }
-.bitti .bt-ozet { display: flex; justify-content: center; flex-wrap: wrap; margin-top: 10px; font: 500 12.5px/1.6 var(--mono); color: var(--ink-2); text-transform: uppercase; letter-spacing: .08em }
-.bt-ozet span + span::before { content: '·'; padding-inline: 10px }
-.bitti .bt-say { margin-top: 6px; font-size: 14px; color: var(--ink-2) }
+.bt-isik { position: absolute; z-index: -1; top: -20%; bottom: -20%; left: 0; width: 45%; background: linear-gradient(90deg, transparent, rgba(190, 255, 244, .16), transparent); transform: translateX(-130%) skewX(-16deg); pointer-events: none }
+.bt-im { display: block; margin: -34px auto -30px; width: 190px; height: 190px; max-width: none; overflow: visible; fill: none; stroke: var(--a); stroke-linecap: round; stroke-linejoin: round }
+.bt-halka { stroke-width: 1.2; transform: rotate(-90deg); transform-origin: 24px 24px }
+.bt-tik { stroke-width: 2.4 }
+.bt-isin path { stroke-width: 1; opacity: 0 }
+.bitti .bt-etiket { position: relative; z-index: 1 }
+.bt-dalga { stroke-width: .8; opacity: 0; transform-origin: 24px 24px }
+.bitti .bt-etiket { font: 500 11.5px/1 var(--mono); letter-spacing: .34em; text-transform: uppercase; color: var(--a) }
+.bitti .bt-bas { margin-top: 14px; font: 600 clamp(24px, 4vw, 34px)/1.22 var(--display); letter-spacing: -.015em; text-wrap: balance; color: #fff }
+.bt-bas span { display: inline-block }
+.bitti .bt-ozet { display: flex; justify-content: center; margin-top: 22px; font: 500 11.5px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: rgba(238, 247, 245, .7) }
+.bt-ozet span { display: grid; gap: 6px; min-width: 116px; padding-inline: 14px }
+.bt-ozet span + span { border-inline-start: 1px solid rgba(143, 227, 213, .25) }
+.bt-ozet b { font: 600 34px/1 var(--display); letter-spacing: 0; color: #fff; font-variant-numeric: tabular-nums }
+.bitti .bt-say { margin-top: 16px; font-size: 14px; color: rgba(238, 247, 245, .75) }
 .bt-say:not(.var) { display: none }
-.bt-sira { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 18px; align-items: center; margin-top: 32px; padding: 20px 4px; border-block: 1px solid var(--rule); color: var(--ink) !important; text-decoration: none; text-align: start }
-.bt-sira small { font: 500 11.5px/1.2 var(--mono); color: var(--ink-2); text-transform: uppercase; letter-spacing: .12em }
-.bt-sira span { grid-column: 1; font: 600 clamp(17px, 2vw, 20px)/1.35 var(--display) }
-.bt-sira i { grid-column: 2; grid-row: 1 / 3; font-style: normal; font-size: 22px; color: var(--acc-ink); transition: transform .45s var(--ease) }
+.bt-sira { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px 16px; align-items: center; margin-top: 28px; padding: 18px 20px; border-radius: 14px; background: #f1faf8; color: #0b2b27 !important; text-decoration: none; text-align: start; transition: transform .45s var(--ease), box-shadow .45s }
+.bt-sira:hover { transform: translateY(-3px); box-shadow: 0 18px 30px -18px rgba(0, 0, 0, .7) }
+.bt-sira small { font: 500 11px/1.2 var(--mono); text-transform: uppercase; letter-spacing: .14em; opacity: .65 }
+.bt-sira span { grid-column: 1; font: 600 clamp(16px, 2vw, 19px)/1.35 var(--display) }
+.bt-sira i { grid-column: 2; grid-row: 1 / 3; font-style: normal; font-size: 22px; transition: transform .45s var(--ease) }
 .bt-sira:hover i { transform: translateX(6px) }
 html[dir=rtl] .bt-sira i { transform: scaleX(-1) }
-/* Halka çizilir, ardından işaret; metin yumuşakça gelir */
-.bitti.bekle:not(.in) > * { opacity: 0 }
-.bt-im :is(circle, path) { stroke-dasharray: 100 }
-.bitti.in .bt-im circle { animation: bt-ciz 1.1s var(--ease) backwards }
-.bitti.in .bt-im path { animation: bt-ciz .7s var(--ease) .65s backwards }
-.bitti.in > :not(svg) { animation: bt-gel .8s var(--ease) .25s backwards }
+/* Kapı: sahne ekranda tutulur, aradaki yükseklik "çekme payı"dır */
+.bt-kapi.kapi { --ust: 140px; height: calc(100svh - var(--ust) + 62svh) }
+.kapi .bt-sahne { position: sticky; top: var(--ust); height: calc(100svh - var(--ust)); display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); align-items: center }
+.kapi .bt-sahne > * { grid-area: 1 / 1 }
+.kapi .bt-gergi { display: block; align-self: center; text-align: center; transition: opacity .35s, transform .5s var(--ease); transform: translateY(calc(var(--p, 0) * 26px)) }
+.bt-gergi p { margin: 0 0 22px; font: 500 12px/1.5 var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2) }
+.bt-gergi svg { display: block; width: min(100%, 420px); margin: 0 auto; overflow: visible; fill: none; stroke: var(--acc-ink); stroke-linecap: round; stroke-linejoin: round }
+.bt-iz { stroke-width: 1; stroke-dasharray: 2 6; opacity: .4 }
+.bt-ip { stroke-width: calc(2.4px - var(--p, 0) * 1.3px) }
+.bt-uc { fill: var(--acc-ink); stroke: none }
+.bt-agirlik circle { fill: var(--paper); stroke-width: 1.5 }
+.bt-agirlik path { stroke-width: 2; animation: bt-ok 1.4s ease-in-out infinite }
+.geriliyor .bt-agirlik path { animation: none }
+@keyframes bt-ok { 50% { transform: translateY(3px) } }
+.bt-yuzde { display: block; min-height: 1.3em; margin-top: 12px; font: 600 calc(14px + var(--p, 0) * 22px)/1.3 var(--display); color: var(--acc-ink); font-variant-numeric: tabular-nums }
+.bt-yuzde:not(:empty)::after { content: '%'; font-size: .6em; margin-inline-start: 2px }
+.kapi .bitti:not(.in) { opacity: 0; pointer-events: none }
+.kapi.acik .bt-gergi { opacity: 0; pointer-events: none; transform: translateY(-40px) }
+/* Sıkışma: iki yandan yaklaşan gölge */
+.bt-mengene { position: fixed; inset: 0; z-index: 40; pointer-events: none; overflow: hidden }
+.bt-mengene i { position: absolute; top: 0; bottom: 0; width: min(9vw, 130px); background: linear-gradient(90deg, color-mix(in srgb, var(--ink) 26%, transparent), transparent); opacity: var(--s, 0); transform: translateX(calc((var(--s, 0) - 1) * 100%)) }
+.bt-mengene i + i { right: 0; transform: translateX(calc((1 - var(--s, 0)) * 100%)) scaleX(-1) }
+.bt-mengene i:first-child { left: 0 }
+.prose.bt-yay { transition: transform .7s cubic-bezier(.3, 1.9, .4, 1) }
+/* Açılış: kart yükselir, halka ve onay çizilir, ışınlar yayılır, ışık süpürür, satırlar sırayla gelir */
+.kapi .bitti.in { animation: bt-kart .85s cubic-bezier(.2, 1.25, .35, 1) backwards }
+@keyframes bt-kart { from { opacity: 0; transform: translateY(90px) scale(.86); clip-path: inset(46% 10% round 24px) } to { clip-path: inset(0 round 24px) } }
+.bitti.in .bt-halka { stroke-dasharray: 100; animation: bt-ciz .9s var(--ease) .3s backwards }
+.bitti.in .bt-tik { stroke-dasharray: 100; animation: bt-ciz .55s var(--ease) .95s backwards }
+.bitti.in .bt-isin path { stroke-dasharray: 100; animation: bt-isin 1.1s var(--ease) 1.3s }
+.bitti.in .bt-dalga { animation: bt-dalga 1.6s var(--ease) 1.3s }
+.bitti.in .bt-dalga.iki { animation-delay: 1.6s }
+.bitti.in .bt-isik { animation: bt-supur 1.7s var(--ease) 1.25s }
+.bitti.in .bt-bas span { animation: bt-gel .7s var(--ease) calc(.75s + var(--i) * 75ms) backwards }
+.bitti.in :is(.bt-etiket, .bt-ozet, .bt-sira) { animation: bt-gel .8s var(--ease) backwards }
+.bitti.in .bt-etiket { animation-delay: .6s }
+.bitti.in .bt-ozet { animation-delay: 1.15s }
+.bitti.in .bt-sira { animation-delay: 1.45s }
 @keyframes bt-ciz { from { stroke-dashoffset: 100 } }
-@keyframes bt-gel { from { opacity: 0; transform: translateY(10px) } }
+@keyframes bt-isin { 0% { opacity: 0; stroke-dashoffset: 100 } 25% { opacity: .9 } 60% { stroke-dashoffset: 0 } 100% { opacity: 0; stroke-dashoffset: -100 } }
+@keyframes bt-dalga { 0% { opacity: .7; transform: scale(1) } 100% { opacity: 0; transform: scale(2.3) } }
+@keyframes bt-supur { to { transform: translateX(360%) skewX(-16deg) } }
+@keyframes bt-gel { from { opacity: 0; transform: translateY(14px) } }
+@media (max-width: 700px) { .bt-kapi.kapi { --ust: 128px } .bt-im { margin-top: -44px; margin-bottom: -38px } .bt-ozet span { min-width: 0; flex: 1 } }
+@media (max-height: 700px) { .kapi .bitti { padding-block: 22px 18px } .kapi .bt-im { margin: -52px auto -48px } .kapi .bt-say { display: none } .kapi .bt-sira { margin-top: 18px; padding-block: 12px } .kapi .bt-ozet { margin-top: 14px } .kapi .bt-ozet b { font-size: 26px } }
 
 a.kk.okundu, a.post.okundu { position: relative }
 a.kk.okundu::after, a.post.okundu::after { content: '✓'; position: absolute; top: 8px; inset-inline-end: 8px; z-index: 2; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: var(--paper); font: 800 14px/1 var(--mono); box-shadow: 0 4px 10px -3px rgba(0, 0, 0, .45) }
 
-@media (prefers-reduced-motion: reduce) { .ac-grup details > div, .bitti * { animation: none !important } }
-@media print { .ac-bar, .bitti { display: none !important } .hatalar.isaretli input { display: none } .hatalar.isaretli label { grid-template-columns: 1fr } }
+@media (prefers-reduced-motion: reduce) { .ac-grup details > div, .bitti, .bitti * { animation: none !important } }
+@media print { .ac-bar, .bt-kapi { display: none !important } .hatalar.isaretli input { display: none } .hatalar.isaretli label { grid-template-columns: 1fr } }

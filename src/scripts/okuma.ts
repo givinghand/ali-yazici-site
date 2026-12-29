@@ -1,6 +1,7 @@
 // Yazıların etkileşimli parçaları: açılır sorular ve "sık hata" kartları (lib/govde.ts → acilirlar),
 // yazı sonundaki tamamlama kartı ve okunan yazıların işareti. Kayıt yalnız bu tarayıcıda tutulur.
 import { m } from './dil';
+import { kapi } from './kapi';
 
 const AD = 'ay-okunan';
 const okunanlar = (): string[] => { try { return JSON.parse(localStorage.getItem(AD) || '[]'); } catch { return []; } };
@@ -74,8 +75,7 @@ function bitis(): () => void {
   if (!kart) return () => {};
   const t0 = Date.now();
   let z = 0;
-  const io = new IntersectionObserver((es) => {
-    if (!es[0].isIntersecting) { clearTimeout(z); return; }
+  const birak = kapi(kart, () => {
     kart.classList.add('in');
     // Sayfanın sonuna atlayan sayılmaz: yazıda en az 20 saniye kalınmış olmalı
     z = window.setTimeout(() => {
@@ -86,10 +86,8 @@ function bitis(): () => void {
       say.classList.add('var');
       isaretle();
     }, Math.max(0, 20000 - (Date.now() - t0)));
-  }, { threshold: 0.45 });
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) kart.classList.add('bekle');
-  io.observe(kart);
-  return () => { io.disconnect(); clearTimeout(z); };
+  });
+  return () => { birak(); clearTimeout(z); };
 }
 
 export function okuma(): () => void {

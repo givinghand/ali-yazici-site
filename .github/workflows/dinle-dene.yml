@@ -1,0 +1,28 @@
+# Canlı sitede sesli dinlemeyi gerçek tarayıcıyla dener (elle çalıştırılır).
+name: Dinleme denemesi
+
+on:
+  workflow_dispatch:
+    inputs:
+      adresler:
+        description: Boşlukla ayrılmış sayfa adresleri
+        default: https://alikyazici.com/yazilar/sicak-ve-soguk-havada-beton/
+
+permissions:
+  contents: read
+
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: node scripts/ses/dene.mjs $ADRESLER
+        env:
+          ADRESLER: ${{ inputs.adresler }}

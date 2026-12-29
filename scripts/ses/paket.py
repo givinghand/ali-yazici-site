@@ -1,8 +1,10 @@
 # plan:  python3 paket.py plan metin.json eski_klasör  → metin.json yalnız üretilecek sayfalara iner, sayısını yazar
 # tar:   python3 paket.py tar  metin.json ses_klasörü çıktı_klasörü → dil başına ses-<dil>.tar (silinen sayfalar çıkar)
+#        Sürüm dosyası sınırı 2 GB: büyüyen dil ses-<dil>-2.tar, -3.tar diye bölünür
 import json, os, sys, tarfile
 from ortak import kimlik
 
+SINIR = int(1.5 * 1024 ** 3)
 is_, metin, klasor = sys.argv[1:4]
 sayfalar = json.load(open(metin))
 
@@ -22,10 +24,19 @@ else:
     cikti = sys.argv[4]
     os.makedirs(cikti, exist_ok=True)
     for dil in sorted({s['dil'] for s in sayfalar}):
-        with tarfile.open(f'{cikti}/ses-{dil}.tar', 'w') as t:
-            for s in sayfalar:
-                yol = os.path.join(klasor, 'ses', s['yol'])
-                if s['dil'] == dil and os.path.exists(yol + '.json'):
-                    for uz in ('.json', '.mp3'):
-                        t.add(yol + uz, arcname=f"ses/{s['yol']}{uz}")
+        no, boyut = 1, 0
+        t = tarfile.open(f'{cikti}/ses-{dil}.tar', 'w')
+        for s in sayfalar:
+            yol = os.path.join(klasor, 'ses', s['yol'])
+            if s['dil'] != dil or not os.path.exists(yol + '.json'):
+                continue
+            ek = os.path.getsize(yol + '.mp3') + os.path.getsize(yol + '.json')
+            if boyut and boyut + ek > SINIR:
+                t.close()
+                no, boyut = no + 1, 0
+                t = tarfile.open(f'{cikti}/ses-{dil}-{no}.tar', 'w')
+            boyut += ek
+            for uz in ('.json', '.mp3'):
+                t.add(yol + uz, arcname=f"ses/{s['yol']}{uz}")
+        t.close()
     print('tam' if all(hazir(s) for s in sayfalar) else 'eksik')

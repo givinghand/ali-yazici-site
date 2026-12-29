@@ -6,7 +6,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: [Piyasa verisi, Haftalık SEO, Seslendirme]
+    workflows: [Piyasa verisi, Haftalık içerik, Haftalık SEO, Seslendirme]
     types: [completed]
     branches: [main]
   workflow_dispatch:
@@ -18,7 +18,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  # Atlanacak tetiklemeler ayrı grupta: bekleyen gerçek yayını düşürmesin
+  group: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.conclusion != 'success' && format('atla-{0}', github.run_id) || 'pages' }}
   cancel-in-progress: false
 
 jobs:

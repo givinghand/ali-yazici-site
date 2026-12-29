@@ -1,5 +1,5 @@
 # Yazıların sesli okuma dosyalarını üretir (scripts/ses). Yalnız metni değişen sayfalar yeniden üretilir.
-# Dosyalar "ses" adlı sürümde (release) tutulur; Yayınla iş akışı oradan alıp siteye koyar.
+# Dosyalar "ses" adlı sürümde (release) saklanır ve Hugging Face'e yüklenir; site oradan çalar.
 name: Seslendirme
 
 on:
@@ -7,7 +7,12 @@ on:
     branches: [main]
     paths: ['src/content/**', 'src/data/**', 'src/components/Detay.astro', 'src/components/Term.astro', 'src/components/GenelTerim.astro', 'src/components/Listen.astro', 'src/scripts/listen.ts', 'src/lib/seslendir.js', 'scripts/ses/**', '.github/workflows/ses.yml']
   workflow_dispatch:
-  # Otomatik güncellemelerin değiştirdiği metinler de günde bir yakalanır
+  # Haftalık otomatik yazı, sözlük ve SEO güncellemeleri "push" tetiklemez; bitince buradan başlar
+  workflow_run:
+    workflows: [Haftalık içerik, Haftalık SEO]
+    types: [completed]
+    branches: [main]
+  # Kaçan ya da yarım kalan bir şey olursa günde bir tamamlanır
   schedule:
     - cron: '40 2 * * *'
 

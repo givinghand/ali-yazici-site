@@ -17,6 +17,9 @@
 .ph-in > * { pointer-events: auto }
 .ph .phead { padding-block: clamp(48px, 8vw, 120px) clamp(28px, 4vw, 44px); width: 100% }
 .ph .phead h1 { color: #fff; text-shadow: 0 2px 40px rgba(14, 44, 74, .6) }
+/* İç sayfa başlığı ekrana yüksekliğiyle de uyar: kelime ortadan bölünmez, ilk ekran taşmaz */
+.ph .phead h1 { font-size: clamp(34px, min(5.6vw, 10vh), 84px); line-height: .98 }
+@media (max-width: 900px) { .ph .phead h1 { font-size: clamp(30px, 9vw, 64px); line-height: 1 } }
 .ph .phead h1::after { content: ''; display: block; width: min(100%, 420px); height: 2px; margin-top: clamp(18px, 2.4vw, 28px); background: linear-gradient(90deg, var(--acc-bp), var(--num-bp) 45%, transparent); transform-origin: left; animation: ph-line 1.4s .7s var(--ease) both }
 .ph .phead p.lede { color: #c9d8e8; animation: slip .8s .05s var(--ease) both }
 .ph .phead .kicker { animation: slip .8s var(--ease) both }
@@ -379,6 +382,7 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 .ks-kaynak ul { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 0; padding: 0; list-style: none }
 .ks-kaynak a { display: inline-block; padding: 8px 0 }
 /* Yazı arşivi ve sözlük: arama ve sonuç sayısı menünün altında kalır */
+.psearch.gl-ara { max-width: none }
 .ara-bar { display: flex; gap: 10px; align-items: stretch; margin: 0 0 8px }
 .ara-bar .psearch { flex: 1 1 0; min-width: 0; max-width: none; margin: 0 }
 .ara-bar .psearch:focus-within, .gl-ara:focus-within { transform: none }

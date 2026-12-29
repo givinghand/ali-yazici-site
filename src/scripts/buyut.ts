@@ -27,7 +27,9 @@ export function buyutAc(kaynak: { img?: string; w?: number; h?: number; tablo?: 
   alan.setAttribute('aria-label', m('{a}. Ok tuşlarıyla gezinin.', '{a}. Use the arrow keys to move around.', kaynak.ad));
   let img: HTMLImageElement | null = null, W = kaynak.w || 1000, H = kaynak.h || 600;
   if (kaynak.tablo) { const t = kaynak.tablo.cloneNode(true) as HTMLElement; t.removeAttribute('id'); ic.append(t); }
-  else { img = new Image(); img.alt = kaynak.ad; img.src = kaynak.img!; img.draggable = false; ic.append(img); }
+  else { img = new Image(); img.alt = kaynak.ad; img.src = kaynak.img!; img.draggable = false; ic.append(img);
+    // Görsel inene kadar boş beyaz kutu yerine dönen halka
+    if (!img.complete) { alan.classList.add('yukleniyor'); const bitti = () => alan.classList.remove('yukleniyor'); img.addEventListener('load', bitti); img.addEventListener('error', bitti); } }
   document.body.append(d);
 
   let z = 1, aci = 0;

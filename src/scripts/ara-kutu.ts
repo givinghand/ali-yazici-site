@@ -123,8 +123,15 @@ export function araKutu(): () => void {
       if (m) { const e = document.createElement('span'); e.dir = 'auto'; isaretle(e, alinti(m, q), q); a.append(e); }
       liste.append(a);
     });
+    // Sonuç yoksa boş kalmasın: hesap araçları önerilir (dizinden gelir, her dilde kendi adıyla)
+    if (tam && !l.length) d.s.filter((p) => p.k === 3 && p.u.split('/').filter(Boolean).length > (dil === 'tr' ? 1 : 2)).slice(0, 5).forEach((p, i) => {
+      const a = document.createElement('a'), ust = document.createElement('span'), t = document.createElement('b'), tur = document.createElement('small');
+      a.id = `ara-s${i}`; a.setAttribute('role', 'option'); a.href = B + p.u;
+      t.dir = 'auto'; t.textContent = p.t; tur.textContent = yazi.tur[p.k];
+      ust.append(t, tur); a.append(ust); liste.append(a);
+    });
     liste.scrollTop = 0;
-    inp.setAttribute('aria-expanded', String(!!l.length));
+    inp.setAttribute('aria-expanded', String(!!liste.childElementCount));
     const not = hata ? yazi.hata : !tam && !l.length ? yazi.bekle : !l.length ? yazi.yok : l.length > 20 ? yazi.sayi.replace('{0}', String(l.length)) : '';
     durum.textContent = not; durum.hidden = !not;
     sec(0);

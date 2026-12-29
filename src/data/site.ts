@@ -30,7 +30,7 @@ for (const L of ['tr', 'en', ...XLANGS] as Lang[]) {
   const saving = ex.reduce((s, e) => s + (e.saving_eur || 0), 0);
   for (const m of cv[L].metrics) {
     if (m.auto === 'budget') { m.value = Math.floor(budget / 1e8) / 10; m.dec = 1; m.suffix = L === 'tr' ? ' mlr EUR+' : ui(L, 'B+ EUR'); }
-    if (m.auto === 'saving') { m.value = Math.round(saving / 1e5) / 10; m.dec = 1; m.suffix = L === 'tr' ? 'M+ EUR' : ui(L, 'M+ EUR'); }
+    if (m.auto === 'saving') { m.value = Math.round(saving / 1e5) / 10; m.dec = 1; m.suffix = L === 'tr' ? ' mn EUR+' : ui(L, 'M+ EUR'); }
     if (m.auto === 'team') { m.value = team; m.suffix = '+'; }
   }
   // Metinlerdeki toplamlar da aynı hesaptan gelir: {butce} = 2,8 · {butceM} = 2800 (milyon) · {tasarruf} = 9,8 · {yil} = 6+ (ilk gösterge)

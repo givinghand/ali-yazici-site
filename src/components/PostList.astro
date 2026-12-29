@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
+import Crumbs from './Crumbs.astro';
 import { yaziListe } from '../lib/yazi';
 import { fmtDate, readMins } from '../data/site';
 import { tt, href, type Lang } from '../i18n';
@@ -20,8 +21,8 @@ const url = (id: string) => (href(`/yazilar/${id}`, lang));
 <Base lang={lang} title={T('İnşaat yönetimi yazıları: hakediş, metraj, maliyet, planlama', 'Construction management articles: payments, take-off, cost, planning')} description={T('Hakediş, maliyet, iş programı ve şantiye yönetimi üzerine saha notları, örnek hesaplar ve uygulama yazıları.', 'Site notes, worked examples and practical guides on progress payments, cost, work programmes and site management.')} darkTop>
   <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'B-100'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Kategori', 'Categories'), String(KONULAR.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`], ['Rev.', REV]]}>
   <header class="phead wrap">
-    <p class="kicker">{T('Yazılar', 'Posts')}</p>
-    <h1 style="font-size:clamp(36px,5.6vw,76px)">{T('Şantiyeden notlar ve örnek hesaplar', 'Site notes, worked examples and construction guides')}</h1>
+    <Crumbs lang={lang} items={[[T('Yazılar', 'Posts')]]} />
+    <h1>{T('Şantiyeden notlar ve örnek hesaplar', 'Site notes, worked examples and construction guides')}</h1>
     <p class="lede">{T('Bir konuya dokunun, alt konuyu açın ve yazıları kapaklarıyla görün; isterseniz kullandığınız belgeyi arayın. Hakediş yazılarında örnek hesapları, saha notlarında ise teknik ofiste ve kalite kontrollerinde karşılaştığım sorunları bulabilirsiniz. Yeni yazıları takip etmek için ', 'Field notes and worked examples cover construction planning, cost control and payment applications. Open a topic and a subtopic to see the posts with their covers, or search for the document you are working on. To follow new posts, subscribe to the ')}<a class="link" href={href('/rss.xml', lang)}>{T('RSS akışına', 'RSS feed')}</a>{T(' abone olun.', '.')}</p>
   </header>
   </PageStage>

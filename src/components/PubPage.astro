@@ -70,7 +70,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'ScholarlyArticle', head
           {d.next && <><dt>{T('Sonraki sürüm', 'Next version')}</dt><dd>{d.next}</dd></>}
         </dl>
       )}
-      {pub.rendered?.html ? <div class="prose pp-body" data-kisa={kisaHarita(headings, lang)} set:html={govde(pub.rendered.html, lang)} /> : <div class="prose pp-body" data-kisa={kisaHarita(headings, lang)}><Content /></div>}
+      {pub.rendered?.html ? <div class="prose pp-body" data-dk={readMins(pub.body)} data-kisa={kisaHarita(headings, lang)} set:html={govde(pub.rendered.html, lang)} /> : <div class="prose pp-body" data-dk={readMins(pub.body)} data-kisa={kisaHarita(headings, lang)}><Content /></div>}
       <footer class="pp-foot">
         {d.changelog.length > 0 && <><h2>{T('Sürüm notları', 'Version notes')}</h2><ul class="pp-log">{d.changelog.map((c: string) => <li>{c}</li>)}</ul></>}
         <h2 id="atif">{T('Atıf için', 'How to cite')}</h2>

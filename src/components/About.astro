@@ -229,7 +229,7 @@ const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.fin
         <div class="pubx-t">
           <p class="pubx-k"><span>{T('Yayın', 'Publication')}</span>{pub.data.series && <span>{pub.data.series}</span>}{pub.data.version && <span>v{pub.data.version}</span>}</p>
           <h3>{pub.data.title}</h3>
-          <p class="pubx-a">{pub.data.authors.join(', ')} · {fmtDate(pub.data.date, lang)}</p>
+          <p class="pubx-a">{pub.data.authors.join(', ')} · {fmtDate(pub.data.updated || pub.data.date, lang)}</p>
           <p class="pubx-ab">{pub.data.abstract.split(/(?<=\.)\s(?=\p{Lu}|\p{Script=Arabic})/u).slice(0, 2).join(' ')}</p>
           {pub.data.keywords.length > 0 && <p class="pubx-kw">{pub.data.keywords.slice(0, 5).map((k: string) => <span>{k}</span>)}</p>}
           <span class="pubx-go">{T('Makaleyi oku', 'Read the paper')} <span class="ar">→</span></span>

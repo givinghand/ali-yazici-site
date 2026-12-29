@@ -91,7 +91,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
         <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}><span>{kisaBaslik(h.text, lang)}</span></a></li>)}</ol>
       </nav>
     )}
-    {post.rendered?.html ? <div class="article prose" data-kisa={kisaHarita(headings, lang)} set:html={notlariDagit(acilirlar(govde(withPostImages(terimBag(post.rendered.html, adi(post.id), lang), post.id, lang), lang)), `y:${adi(post.id)}`, lang)} /> : <div class="article prose" data-kisa={kisaHarita(headings, lang)}><Content /></div>}
+    {post.rendered?.html ? <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)} set:html={notlariDagit(acilirlar(govde(withPostImages(terimBag(post.rendered.html, adi(post.id), lang), post.id, lang), lang)), `y:${adi(post.id)}`, lang)} /> : <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)}><Content /></div>}
     <Bitti lang={lang} bolum={toc.length} dk={readMins(post.body)} sira={(related[0] || prev) && { h: url((related[0] || prev).id), ad: (related[0] || prev).data.title }} />
     <footer class="article" style="margin-top:56px">
       {d.tags.length > 0 && <ul class="chips">{d.tags.map((g: string) => <li>#{g}</li>)}</ul>}

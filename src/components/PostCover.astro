@@ -12,7 +12,10 @@ const s = slug.replace(/^en\//, '');
 const yer = adi(slug) in YERLER ? anaKonu(slug) : null, alt = yer?.alt[0];
 let seed = [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 const rnd = () => ((seed = (seed * 1103515245 + 12345) >>> 0) % 1000) / 1000;
+// Araç kartındaki pafta kodu, aracın kendi sayfasındaki antetle aynıdır
+const ARAC: Record<string, string> = { 'asrs-anahtar-teslim': 'C-201', 'fiyat-farki': 'C-202', 'kaba-yapi-maliyet': 'C-203', 'yapi-yaklasik-maliyet': 'C-204', 'yapi-denetim-bedeli': 'C-205' };
 const kind =
+  s === 'arac-yapi-denetim-bedeli' ? 'denetim' :
   /standart/.test(s) ? 'std' :
   /maliyet/.test(s) && /asrs|depo/.test(s) ? 'bars' :
   /asrs|raf|envanter/.test(s) ? 'rack' :
@@ -57,7 +60,7 @@ const idx = Array.from({ length: 13 }, (_, i) => [40 + i * 25, 130 - i * 6 - rnd
       <path d="M30 140H370" stroke="rgba(180,210,240,.5)" />
       <path d={'M' + idx.map(([x, y]) => `${x} ${y.toFixed(1)}`).join(' L')} />
       {idx.map(([x, y]) => <circle cx={x} cy={y} r="2.4" fill="#0e2c4a" />)}
-      <text x="300" y="44" fill="#f0915e" stroke="none" font-family="monospace" font-size="15">Pn − 1</text>
+      <text x="272" y="44" fill="#f0915e" stroke="none" font-family="monospace" font-size="15">Pn − 1</text>
     </>}
     {kind === 'rack' && <>
       {Array.from({ length: 6 }, (_, i) => <path d={`M${70 + i * 46} 150V${26 + (i % 2) * 6}`} />)}
@@ -90,12 +93,19 @@ const idx = Array.from({ length: 13 }, (_, i) => [40 + i * 25, 130 - i * 6 - rnd
       <circle cx="356" cy="58" r="22" stroke="#f0915e" stroke-dasharray="3 3" />
       <path d="M346 58l7 7 13-15" stroke="#f0915e" stroke-width="2.2" />
     </>}
+    {kind === 'denetim' && <>
+      <path d="M70 148H250M90 148V52H190V148" />
+      {[0, 1, 2].map((j) => <path d={`M90 ${76 + j * 24}H190M${115 + j * 25} 52V148`} stroke="rgba(95,208,191,.4)" />)}
+      <circle cx="262" cy="80" r="36" fill="#0e2c4a" stroke="#f0915e" />
+      <path d="M246 80l12 12 22-24" stroke="#f0915e" stroke-width="2.6" />
+      <path d="M288 106l30 30" stroke="#f0915e" stroke-width="3" />
+    </>}
     {kind === 'note' && <>
       {Array.from({ length: 6 }, (_, i) => <path d={`M60 ${40 + i * 18}H${180 + rnd() * 160}`} stroke="rgba(95,208,191,.7)" />)}
     </>}
   </g>
   <g font-family="monospace" font-size="10" fill="rgba(180,210,240,.75)">
-    <rect x={W - 92} y={H - 30} width="80" height="20" fill="none" stroke="rgba(180,210,240,.4)" />
-    <text x={W - 86} y={H - 16}>{s.startsWith('arac-') ? 'C-200' : no ? `B-1${no}` : 'B-100'}</text>
+    <rect x={W - 128} y={H - 30} width="80" height="20" fill="none" stroke="rgba(180,210,240,.4)" />
+    <text x={W - 122} y={H - 16}>{s.startsWith('arac-') ? ARAC[s.slice(5)] || 'C-200' : no ? `B-1${no}` : 'B-100'}</text>
   </g>
 </svg>

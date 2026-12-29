@@ -15,7 +15,8 @@ export function okumaCizgisi(ustte: number) {
 export function yol(bar: HTMLElement, els: HTMLElement[], linkler: HTMLAnchorElement[][]) {
   const yazili = document.querySelector<HTMLElement>('main .prose');
   const son = yazili || document.querySelector<HTMLElement>('main .cs-main') || document.getElementById('main')!;
-  const dk = yazili ? Math.max(1, Math.round((yazili.textContent || '').trim().split(/\s+/).length / 200)) : 0;
+  // Süre, sayfa başında yazan okuma süresiyle aynı kaynaktan gelir
+  const dk = yazili ? Number(yazili.dataset.dk) || Math.max(1, Math.round((yazili.textContent || '').trim().split(/\s+/).length / 200)) : 0;
   // Çubuk bağlantıyla aynı li içindedir: genişliği ve yeri adla birlikte değişir, şerit kayınca birlikte kayar
   const seg = linkler[0].map((a) => {
     const s = document.createElement('span');

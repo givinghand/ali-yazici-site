@@ -159,8 +159,8 @@ const ihtiyac = [
         {pub && (
           <li class="rv lx-pub">
             <a href={pubHref}>
-              <span class="lx-ln">{pub.data.series || 'AKY'}</span>
-              <span class="lx-lm"><b>{T('Yayın', 'Publication')}</b> · {fmtDate(pub.data.date, lang)}{pub.data.wip && <> · {T('Çalışma aşamasında', 'Work in progress')}</>}</span>
+              <span class="lx-ln">AKY</span>
+              <span class="lx-lm"><b>{T('Yayın', 'Publication')}</b> · {fmtDate(pub.data.updated || pub.data.date, lang)}{pub.data.wip && <> · {T('Çalışma aşamasında', 'Work in progress')}</>}{pub.data.series && <> · <span dir="ltr" style="white-space: nowrap">{pub.data.series}</span></>}</span>
               <strong>{pub.data.title}</strong>
               <span class="ar" aria-hidden="true">→</span>
             </a>

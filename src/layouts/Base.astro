@@ -263,12 +263,14 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
     <button type="button" aria-label={T('Dil seçimini kapat', 'Close the language suggestion')}>×</button>
   </div>
   <footer class="foot">
+    <nav class="wrap foot-nav" aria-label={T('Site bölümleri', 'Site sections')}>
+      {links.map(([h, l]) => <a href={h}>{l}</a>)}
+      <a href={href('/sablonlar', lang)}>{T('Şablonlar', 'Templates')}</a>
+    </nav>
     <div class="wrap">
       <span>© {year} {FULL_NAME}</span>
       <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
       {PROFILES.map((p) => <a href={p.url} rel="me noopener">{p.name}</a>)}
-      <a href={href('/sozluk', lang)}>{T('Sözlük', 'Glossary')}</a>
-      <a href={href('/sablonlar', lang)}>{T('Şablonlar', 'Templates')}</a>
       <span class="sp"></span>
       <a class="cvdl" href={cvPdf(lang)} download>{T('Öz geçmişi indir (PDF)', 'Download CV (PDF)')} ↓</a>
     </div>

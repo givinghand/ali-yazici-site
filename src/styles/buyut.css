@@ -17,6 +17,9 @@ html.byt-acik { overflow: hidden }
 .byt-alan { overflow: auto; overscroll-behavior: contain; display: grid; padding: 12px; touch-action: pan-x pan-y; background: var(--paper-2) }
 .byt:not(.byt-tb) .byt-alan { cursor: grab } .byt .byt-alan.tut { cursor: grabbing }
 .byt-ic { position: relative; margin: auto }
+.byt-alan.yukleniyor .byt-ic { visibility: hidden }
+.byt-alan.yukleniyor::after { content: ''; position: absolute; left: calc(50% - 20px); top: 50%; width: 40px; height: 40px; border: 3px solid var(--rule); border-top-color: var(--acc); border-radius: 50%; animation: byt-don .8s linear infinite }
+@keyframes byt-don { to { transform: rotate(360deg) } }
 .byt-ic > img { position: absolute; left: 50%; top: 50%; max-width: none; background: #fff; user-select: none }
 .byt-not { margin: 0; padding: 10px 16px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--rule); font-size: 15px; line-height: 1.5 }
 .byt-tb .byt-alan { padding: 0; display: block; background: var(--paper) }

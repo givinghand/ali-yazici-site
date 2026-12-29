@@ -106,10 +106,17 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 .nav .theme svg { grid-area: 1 / 1; width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round }
 .nav .theme .sun { animation: sunspin 12s linear infinite }
 .nav .theme .moon, .nav .theme .t-d { display: none }
-.nav .theme[aria-checked=true] { flex-direction: row-reverse; padding: 0 3px 0 11px }
-.nav .theme[aria-checked=true] :is(.sun, .t-l) { display: none }
-.nav .theme[aria-checked=true] .moon { display: block; animation: moonrock 4s ease-in-out infinite }
-.nav .theme[aria-checked=true] .t-d { display: inline }
+/* Görünüm düğme durumundan değil sayfa temasından okunur: betik yüklenmeden de doğru yazar */
+html[data-theme=dark] .nav .theme { flex-direction: row-reverse; padding: 0 3px 0 11px }
+html[data-theme=dark] .nav .theme :is(.sun, .t-l) { display: none }
+html[data-theme=dark] .nav .theme .moon { display: block; animation: moonrock 4s ease-in-out infinite }
+html[data-theme=dark] .nav .theme .t-d { display: inline }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) .nav .theme { flex-direction: row-reverse; padding: 0 3px 0 11px }
+  html:not([data-theme]) .nav .theme :is(.sun, .t-l) { display: none }
+  html:not([data-theme]) .nav .theme .moon { display: block; animation: moonrock 4s ease-in-out infinite }
+  html:not([data-theme]) .nav .theme .t-d { display: inline }
+}
 @keyframes sunspin { to { transform: rotate(360deg) } }
 @keyframes moonrock { 0%, 100% { transform: rotate(-12deg) } 50% { transform: rotate(10deg) } }
 .langsw { position: relative; flex: none }
@@ -177,7 +184,7 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 .tblock div { padding: 7px 12px; border-right: 1px solid rgba(234, 242, 251, .3); border-bottom: 1px solid rgba(234, 242, 251, .3) }
 .tblock div:nth-child(3n) { border-right: 0 }
 .tblock div:nth-last-child(-n+3) { border-bottom: 0 }
-.tblock small { display: block; color: #7f9bb8; font-size: 11px; margin-bottom: 2px }
+.tblock small { display: block; color: #a3bcd6; font-size: 11px; margin-bottom: 2px }
 .scroll-cue { position: absolute; left: var(--gut); bottom: 32px; display: flex; align-items: center; gap: 12px; font: 500 13px var(--mono); color: #bfd0e2; text-decoration: none }
 .scroll-cue i { width: 1.5px; height: 44px; background: rgba(234, 242, 251, .25); position: relative; overflow: hidden }
 .scroll-cue i::after { content: ''; position: absolute; inset: 0; background: var(--acc); animation: drop 2s var(--ease) infinite }
@@ -296,6 +303,7 @@ code { overflow-wrap: anywhere; font-family: var(--mono); font-size: .9em }
 .foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center }
 .foot a { text-decoration: none } .foot a:hover { color: #fff }
 .foot .sp { margin-left: auto }
+.foot-nav { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid rgba(180, 210, 240, .18); font-weight: 600 }
 
 /* ---------- Page header (inner pages) ---------- */
 .phead { padding-block: clamp(56px, 9vw, 120px) clamp(40px, 5vw, 64px); position: relative; overflow: hidden }

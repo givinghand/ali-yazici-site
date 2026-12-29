@@ -30,12 +30,13 @@ const posts = allPosts.filter((p) => !cats.has(konuAd(p.id, lang)) && cats.add(k
 // Yayınlar: bu dildeki en yeni çalışma
 const pub = (await yayinListe(lang))[0];
 const pubHref = pub ? href(`/yayinlar/${adi(pub.id)}`, lang) : '';
-const icons = ['cost', 'portfolio', 'doc', 'users'];
+const icons = ['cost', 'doc', 'time', 'users', 'portfolio'];
 const scale = t.metrics.find((m: any) => m.auto === 'budget');
 const scaleTxt = /^(tr|de|fr|es|ru)$/.test(lang) ? String(scale.value).replace('.', ',') : String(scale.value);
 const sav = t.metrics.find((m: any) => m.auto === 'saving');
 const savTxt = lang === 'en' || lang === 'ar' ? String(sav.value) : String(sav.value).replace('.', ',');
-const big = [T('{n}M €', '€{n}M').replace('{n}', savTxt), T('{n} mlr €', '€{n}B').replace('{n}', scaleTxt), T('AB + Afrika', 'EU + Africa'), '84'];
+// Kartların sırası cv.json highlights ile aynı: maliyet, teknik ofis, proje kontrol, teklif, ölçek
+const big = [T('{n}M €', '€{n}M').replace('{n}', savTxt), '84', 'P6', T('AB + Afrika', 'EU + Africa'), T('{n} mlr €', '€{n}B').replace('{n}', scaleTxt)];
 const skills = t.skills.flatMap((g: any) => g.items);
 const sectors = tr
   ? ['Yüksek katlı konut', 'Otomatik depo', 'Altyapı', 'Endüstriyel tesis', 'Hakediş', 'Fiyat farkı', 'Nakit akışı', 'Primavera P6', 'Keşif ve metraj', 'Değer mühendisliği', 'Kalite kontrol']

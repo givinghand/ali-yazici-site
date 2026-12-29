@@ -4255,36 +4255,36 @@
    "Bauingenieur"
   ],
   "roles.0": [
-   "bf1737fd",
-   "Kostenanalyse & -steuerung"
-  ],
-  "roles.1": [
-   "1a9a746d",
-   "Value Engineering"
-  ],
-  "roles.2": [
-   "0b5e2b68",
-   "Ausschreibung & Kalkulation"
-  ],
-  "roles.3": [
    "94ad9b58",
    "Technisches Büro"
   ],
+  "roles.1": [
+   "bf1737fd",
+   "Kostenanalyse & -steuerung"
+  ],
+  "roles.2": [
+   "f19893c4",
+   "Projektsteuerung"
+  ],
+  "roles.3": [
+   "1a9a746d",
+   "Value Engineering"
+  ],
   "roles.4": [
+   "0b5e2b68",
+   "Ausschreibung & Kalkulation"
+  ],
+  "roles.5": [
    "a2b8a658",
    "Planung & Abrechnung"
   ],
-  "roles.5": [
+  "roles.6": [
    "15aeb161",
    "Bauleitung"
   ],
-  "roles.6": [
-   "e5acb1a7",
-   "Qualitätskontrolle"
-  ],
   "tagline": [
-   "fefd34ec",
-   "Bauingenieur mit Erfahrung in Bauleitung und Projektsteuerung in der Türkei, in Katar und in Neuseeland seit 2021."
+   "92206b4d",
+   "Bauingenieur mit Schwerpunkt technisches Büro, Kosten- und Projektsteuerung, seit 2021 in der Türkei, Katar und Neuseeland tätig."
   ],
   "summary": [
    "5583ffdd",
@@ -4331,28 +4331,28 @@
    "Die Einsparungen in 7 Tätigkeiten betragen zusammen über {tasarruf} Mio. EUR, aus Value-Engineering-Vorschlägen, Mengen- und Abrechnungsprüfungen und Kollisionsprüfungen vor der Ausführung."
   ],
   "highlights.1.title": [
-   "a90fb390",
-   "Projektgröße"
+   "4e9a2138",
+   "Technisches Büro"
   ],
   "highlights.1.text": [
-   "6c53b7a7",
-   "Aufgaben in Projekten mit einem Gesamtwert von über {butce} Mrd. EUR, darunter Al Khor Expressway (1,95 Mrd. EUR), Folkart Mona Mavişehir (374 Mio. EUR), Tual Adalar und das automatische Lager Abdi İbrahim ULMP."
+   "a2344527",
+   "Vergleichende Kostenermittlungen bei Tual Adalar sowie Prüfung von Mengen, Aufmaßblättern und Abzügen in den monatlichen Abrechnungen von 84 Nachunternehmern (SAP ERP)."
   ],
   "highlights.2.title": [
+   "f7c73ba4",
+   "Projektsteuerung"
+  ],
+  "highlights.2.text": [
+   "9f1c615e",
+   "Primavera-P6-Terminplan für 7 Blöcke bei Folkart, tägliche Soll-Ist-Leistungsverfolgung am Al Khor, monatliche Budget-Ist-Berichte bei Tual Adalar."
+  ],
+  "highlights.3.title": [
    "379498ff",
    "Angebote und Ausschreibungen"
   ],
-  "highlights.2.text": [
+  "highlights.3.text": [
    "855f49cb",
    "Bepreisung von Leistungsverzeichnissen, Gespräche mit örtlichen Nachunternehmern und Joint-Venture-Partnern sowie Angebotserstellung, vor allem für Afrika, daneben für Europa, Asien und Russland."
-  ],
-  "highlights.3.title": [
-   "8a9511ed",
-   "Nachunternehmersteuerung"
-  ],
-  "highlights.3.text": [
-   "0a01e7bf",
-   "Leistungsstand, Aufmaß und Abzüge in den Monatsabrechnungen von 84 Nachunternehmern wurden in SAP geprüft."
   ],
   "experience.0.place": [
    "49413b52",
@@ -4411,20 +4411,20 @@
    "Montageplan für die Regalanlage erstellt; tägliche Arbeitsaufträge und Prioritäten der Kolonnen an der Liefersequenz ausgerichtet."
   ],
   "experience.0.details.1": [
-   "d66e8080",
-   "Achsen, Höhen und Anker gegen Tragwerksplanung und Layout geprüft; Montagetoleranzen von Stützen, Traversen und Verbindungen kontrolliert."
+   "0cd1b317",
+   "Berichtet dem Auftraggeber und der Projektleitung über den Fortschritt; nutzt Checklisten, um offene Punkte vor der ersten Abnahmebegehung zu schließen."
   ],
   "experience.0.details.2": [
    "97cdebe8",
    "Material auf der Baustelle angenommen, fehlende und beschädigte Teile vor der Montage erkannt, Rücksendungen und Ersatz beim Lieferanten gesteuert; Bestandsabgleich."
   ],
   "experience.0.details.3": [
-   "61b95e33",
-   "Planung von Staplern, Arbeitsbühnen und weiterem Baustellengerät entlang der Montagesequenz; Schnittstellenkoordination mit Mechanik- und Automatisierungsteams."
+   "d66e8080",
+   "Achsen, Höhen und Anker gegen Tragwerksplanung und Layout geprüft; Montagetoleranzen von Stützen, Traversen und Verbindungen kontrolliert."
   ],
   "experience.0.details.4": [
-   "0cd1b317",
-   "Berichtet dem Auftraggeber und der Projektleitung über den Fortschritt; nutzt Checklisten, um offene Punkte vor der ersten Abnahmebegehung zu schließen."
+   "61b95e33",
+   "Planung von Staplern, Arbeitsbühnen und weiterem Baustellengerät entlang der Montagesequenz; Schnittstellenkoordination mit Mechanik- und Automatisierungsteams."
   ],
   "experience.0.case.challenge": [
    "b82e52df",
@@ -4487,24 +4487,24 @@
    "Einsparung"
   ],
   "experience.1.details.0": [
-   "f916ec74",
-   "Identifizierung von Ausschreibungen, die zu Referenzen und Qualifikationen von Metag passen; Sichtung nationaler und internationaler Bekanntmachungen und Erstbewertung für Go/No-Go-Entscheidungen."
-  ],
-  "experience.1.details.1": [
-   "63305825",
-   "Analyse der Vergabeunterlagen (Bieterbedingungen, technische Spezifikationen, Vertragsentwurf, Finanzierungsbedingungen); Erstellung von Leistungsumfangs-, Risiko- und Qualifikationslisten."
-  ],
-  "experience.1.details.2": [
-   "8fb33d79",
-   "Geschäftsentwicklung: Identifizierung lokaler Nachunternehmer, Lieferanten und Joint-Venture-Partner (JV) in den Zielländern; Gespräche über Arbeitsteilung und Vorvereinbarungen."
-  ],
-  "experience.1.details.3": [
    "e241147e",
    "BOQ-Kalkulation: Mengenermittlung aus Plänen und Einheitspreisanalyse je Position; Abgleich von Material-, Lohn- und Geräteansätzen mit lokalen Marktpreisen."
   ],
-  "experience.1.details.4": [
+  "experience.1.details.1": [
    "10a63ed9",
    "Nivellierung von Nachunternehmer- und Lieferantenangeboten auf einem Leistungsblatt zum technischen und kaufmännischen Vergleich; Entscheidungsvorlagen für Angebotspreis und Risikozuschlag mit Cashflow- und GuV-Szenarien."
+  ],
+  "experience.1.details.2": [
+   "63305825",
+   "Analyse der Vergabeunterlagen (Bieterbedingungen, technische Spezifikationen, Vertragsentwurf, Finanzierungsbedingungen); Erstellung von Leistungsumfangs-, Risiko- und Qualifikationslisten."
+  ],
+  "experience.1.details.3": [
+   "f916ec74",
+   "Identifizierung von Ausschreibungen, die zu Referenzen und Qualifikationen von Metag passen; Sichtung nationaler und internationaler Bekanntmachungen und Erstbewertung für Go/No-Go-Entscheidungen."
+  ],
+  "experience.1.details.4": [
+   "8fb33d79",
+   "Geschäftsentwicklung: Identifizierung lokaler Nachunternehmer, Lieferanten und Joint-Venture-Partner (JV) in den Zielländern; Gespräche über Arbeitsteilung und Vorvereinbarungen."
   ],
   "experience.1.case.challenge": [
    "fe6258d3",
@@ -4567,16 +4567,16 @@
    "Wohngebäude"
   ],
   "experience.2.details.0": [
-   "20b4c677",
-   "Rohbauarbeiten (Schalung, Bewehrung, Beton) der 7 Blöcke blockweise, täglich und wöchentlich geplant, auf einem mit 980 Bohrpfählen und 4.700 Düsenstrahlsäulen verbesserten Baugrund."
+   "7a98b2b6",
+   "Mengen- und Abrechnungsprüfung der Nachunternehmer; Abweichungen aus Positionsbeschreibungen und Aufmaßregeln wurden vor der Abrechnung auf der Baustelle geklärt."
   ],
   "experience.2.details.1": [
    "2baa33be",
    "Blockweiser Terminplan in Primavera P6; Materialbeschaffung und Mobilisierung der Nachunternehmer an den Plan gekoppelt, damit kein Block auf einen anderen warten musste."
   ],
   "experience.2.details.2": [
-   "7a98b2b6",
-   "Mengen- und Abrechnungsprüfung der Nachunternehmer; Abweichungen aus Positionsbeschreibungen und Aufmaßregeln wurden vor der Abrechnung auf der Baustelle geklärt."
+   "20b4c677",
+   "Rohbauarbeiten (Schalung, Bewehrung, Beton) der 7 Blöcke blockweise, täglich und wöchentlich geplant, auf einem mit 980 Bohrpfählen und 4.700 Düsenstrahlsäulen verbesserten Baugrund."
   ],
   "experience.2.details.3": [
    "eeb445d2",
@@ -4639,24 +4639,24 @@
    "Einsparung"
   ],
   "experience.3.details.0": [
-   "bd84aa67",
-   "Wohnbauarbeiten nach NZBC und freigegebenen Plänen; Genehmigungsverfahren und städtische Prüftermine im Terminplan verfolgt."
-  ],
-  "experience.3.details.1": [
-   "2584f09c",
-   "Kollisionsprüfung zwischen den Gewerken im BIM-Modell; RFIs zu den Kollisionen gestellt und die Antworten in Procore verfolgt."
-  ],
-  "experience.3.details.2": [
-   "a1f1c443",
-   "Tagesplanung für multinationale Kolonnen und Nachunternehmer; Schnittstellenarbeiten (Rohbau–Ausbau, TGA–Verkleidung) so getaktet, dass Wartezeiten sanken."
-  ],
-  "experience.3.details.3": [
    "de1b5b8f",
    "Mengen-, Budget- und Einkaufsverfolgung im ERP; Bestellmengen mit dem Aufmaß aus dem Modell verglichen, um Überbestellungen zu vermeiden."
   ],
-  "experience.3.details.4": [
+  "experience.3.details.1": [
+   "bd84aa67",
+   "Wohnbauarbeiten nach NZBC und freigegebenen Plänen; Genehmigungsverfahren und städtische Prüftermine im Terminplan verfolgt."
+  ],
+  "experience.3.details.2": [
+   "2584f09c",
+   "Kollisionsprüfung zwischen den Gewerken im BIM-Modell; RFIs zu den Kollisionen gestellt und die Antworten in Procore verfolgt."
+  ],
+  "experience.3.details.3": [
    "4b2de465",
    "Arbeitsablauf und Baustellenlogistik von 2 Gebäuden über teilweise gemeinsamem Untergeschoss geplant; Kontrollen der Penthouse-Geschosse vor der Übergabe."
+  ],
+  "experience.3.details.4": [
+   "a1f1c443",
+   "Tagesplanung für multinationale Kolonnen und Nachunternehmer; Schnittstellenarbeiten (Rohbau–Ausbau, TGA–Verkleidung) so getaktet, dass Wartezeiten sanken."
   ],
   "experience.3.case.challenge": [
    "c8747b6d",
@@ -4719,24 +4719,24 @@
    "Wohnungen, 6 Blöcke"
   ],
   "experience.4.details.0": [
-   "299428f7",
-   "Offizielle Korrespondenz, Freigaben und Dokumentation mit Emlak Konut; nachverfolgbare Ablage von Bauherrenanweisungen und Genehmigungen."
-  ],
-  "experience.4.details.1": [
    "4a59fac6",
    "Vergleichende Kostenermittlung: positionsweiser Abgleich der Vertragskalkulation mit geänderten Kalkulationen bei Planungsänderungen; Mehr- und Mindermengen und neue Einheitspreise."
   ],
-  "experience.4.details.2": [
-   "9f00478e",
-   "Erstellung und monatliche Fortschreibung des Terminplans; Leistungsstandmessung und Cashflow-Prognose."
+  "experience.4.details.1": [
+   "a2ebd03b",
+   "Architektur- und Tragwerkspläne auf Kollisionen vor der Ausführung abgeglichen; Einsparungen von 700.000 EUR aus Value-Engineering-Vorschlägen."
   ],
-  "experience.4.details.3": [
+  "experience.4.details.2": [
    "b216fd3a",
    "Leistungsstand, Aufmaßblätter und Abzüge in den Monatsabrechnungen von 84 Nachunternehmern in SAP ERP geprüft; doppelte Zahlungen und Mengenüberschreitungen vor der Freigabe erkannt."
   ],
+  "experience.4.details.3": [
+   "6da79c25",
+   "Bestellanforderungen und Kostenkodierung in SAP ERP; monatliche Soll-Ist-Berichte, die Überschreitungen bereits in der Bestellphase sichtbar machten."
+  ],
   "experience.4.details.4": [
-   "a2ebd03b",
-   "Architektur- und Tragwerkspläne auf Kollisionen vor der Ausführung abgeglichen; Einsparungen von 700.000 EUR aus Value-Engineering-Vorschlägen."
+   "9f00478e",
+   "Erstellung und monatliche Fortschreibung des Terminplans; Leistungsstandmessung und Cashflow-Prognose."
   ],
   "experience.4.case.challenge": [
    "662cffa5",
@@ -4799,20 +4799,20 @@
    "Autobahn, 8 Knotenpunkte, 12 Brücken"
   ],
   "experience.5.details.0": [
-   "4d79fde7",
-   "Erdbau, Tragschicht, Asphalteinbau und Bauwerke nach täglichen Mengenzielen ausgeführt; Ist-Leistung täglich mit dem Terminplan verglichen."
-  ],
-  "experience.5.details.1": [
-   "cea4257a",
-   "Schichtplanung für Großgeräteflotte und Kolonnen; Arbeiten umgetaktet, um Stillstandszeiten der Geräte zu senken."
-  ],
-  "experience.5.details.2": [
    "e9e3d5e5",
    "Über 5 Mio. EUR Einsparungen durch Arbeitsfolge, bessere Geräteauslastung und weniger wiederkehrende Mängel."
   ],
-  "experience.5.details.3": [
+  "experience.5.details.1": [
+   "4d79fde7",
+   "Erdbau, Tragschicht, Asphalteinbau und Bauwerke nach täglichen Mengenzielen ausgeführt; Ist-Leistung täglich mit dem Terminplan verglichen."
+  ],
+  "experience.5.details.2": [
    "8b0bc96d",
    "Prüfpläne (ITP) nach der Projektspezifikation; Prüfanträge in der Reihenfolge der Arbeiten gestellt, Proben und Laborprüfungen verfolgt."
+  ],
+  "experience.5.details.3": [
+   "cea4257a",
+   "Schichtplanung für Großgeräteflotte und Kolonnen; Arbeiten umgetaktet, um Stillstandszeiten der Geräte zu senken."
   ],
   "experience.5.details.4": [
    "c58c1fe4",
@@ -4879,20 +4879,20 @@
    "2 Türme, 46 und 40 Geschosse"
   ],
   "experience.6.details.0": [
-   "6f492e69",
-   "Kontrolle von Schalung und Bewehrung vor dem Betonieren mit Prüfformularen; kein Betonieren ohne Freigabe der zuständigen Stelle."
+   "e0fd331c",
+   "Aufmaßblätter, Stundenlisten und Lieferscheine passend zur Abrechnung abgelegt."
   ],
   "experience.6.details.1": [
-   "2302fb42",
-   "Mauerwerk, Putz, Bekleidung und Fassade gegen Werkpläne geprüft; Schnittstellendetails an Türmen mit 27 Fassadensystemen kontrolliert."
-  ],
-  "experience.6.details.2": [
    "7989ebc0",
    "Materialfreigabeanträge, Verfolgung von Laborprüfungen und Abweichungsberichte."
   ],
+  "experience.6.details.2": [
+   "6f492e69",
+   "Kontrolle von Schalung und Bewehrung vor dem Betonieren mit Prüfformularen; kein Betonieren ohne Freigabe der zuständigen Stelle."
+  ],
   "experience.6.details.3": [
-   "e0fd331c",
-   "Aufmaßblätter, Stundenlisten und Lieferscheine passend zur Abrechnung abgelegt."
+   "2302fb42",
+   "Mauerwerk, Putz, Bekleidung und Fassade gegen Werkpläne geprüft; Schnittstellendetails an Türmen mit 27 Fassadensystemen kontrolliert."
   ],
   "experience.6.details.4": [
    "052c3c16",
@@ -5399,8 +5399,8 @@
    "Englisch"
   ],
   "experience.4.details.5": [
-   "6da79c25",
-   "Bestellanforderungen und Kostenkodierung in SAP ERP; monatliche Soll-Ist-Berichte, die Überschreitungen bereits in der Bestellphase sichtbar machten."
+   "299428f7",
+   "Offizielle Korrespondenz, Freigaben und Dokumentation mit Emlak Konut; nachverfolgbare Ablage von Bauherrenanweisungen und Genehmigungen."
   ],
   "experience.5.details.5": [
    "b350def5",
@@ -5503,44 +5503,28 @@
    "Bauleitungs-, Planungs- und Lagerprojekte des Bauingenieurs Ali Kasım Yazıcı in der Türkei, in Katar und in Neuseeland."
   ],
   "hero": [
-   "766a3237",
-   "Ich bin Bauingenieur und koordiniere die Montage von Hochregallagern. Erfahrung in Bauleitung und Projektsteuerung habe ich in der Türkei, in Katar und in Neuseeland gesammelt; heute arbeite ich bei ÜÇGE DRS."
+   "43b6e2b2",
+   "Als Bauingenieur liegt mein Schwerpunkt auf technischem Büro, Kosten- und Projektsteuerung, mit Baustellenerfahrung in der Türkei, Katar und Neuseeland. Derzeit plane ich bei ÜÇGE DRS die Montage automatischer Lager."
   ],
   "about": [
-   "22e4d7ed",
-   "Seit 2021 arbeite ich in Bauleitung, Qualitätskontrolle, Terminplanung, Abrechnung und Ausschreibung in 3 Ländern. Ich prüfe Mengen auf der Baustelle und vergleiche sie mit Abrechnungs- und Kostenunterlagen. Um Fehler vor der Montage zu erkennen, verfolge ich Liefer- und Vermessungsunterlagen gemeinsam. Auf dieser Website erkläre ich, wie sich eine Messung auf der Baustelle auf Budget, Terminplan und Abschlagsrechnung auswirkt. Ich habe an der İTÜ Bauingenieurwesen abgeschlossen und studiere Construction Management (Master) an der University of Maryland."
+   "083fe432",
+   "Mein Schwerpunkt sind technisches Büro, Kosten- und Projektsteuerung. Seit 2021 habe ich in 3 Ländern an Mengenermittlung, Abrechnung, vergleichenden Kostenermittlungen, Budgetverfolgung, Terminplänen, Ausschreibungen, Bauleitung und Qualitätskontrolle gearbeitet. Ich prüfe Mengen auf der Baustelle und vergleiche sie mit Abrechnungs- und Kostenunterlagen. Um Fehler vor der Montage zu erkennen, verfolge ich Liefer- und Vermessungsunterlagen gemeinsam. Auf dieser Website erkläre ich, wie sich eine Messung auf der Baustelle auf Budget, Terminplan und Abschlagsrechnung auswirkt. Ich habe an der İTÜ Bauingenieurwesen abgeschlossen und studiere Construction Management (Master) an der University of Maryland."
   ],
   "experience.6.kpis.3.0": [
    "0847f018",
    "430.986 m²"
   ],
-  "cv_roles.0": [
-   "94ad9b58",
-   "Technisches Büro"
+  "roles.7": [
+   "e5acb1a7",
+   "Qualitätskontrolle"
   ],
-  "cv_roles.1": [
-   "10e668dd",
-   "Kostenkontrolle"
+  "highlights.4.title": [
+   "a90fb390",
+   "Projektgröße"
   ],
-  "cv_roles.2": [
-   "f19893c4",
-   "Projektsteuerung"
-  ],
-  "cv_highlights.0.title": [
-   "4e9a2138",
-   "Technisches Büro"
-  ],
-  "cv_highlights.0.text": [
-   "a2344527",
-   "Vergleichende Kostenermittlungen bei Tual Adalar sowie Prüfung von Mengen, Aufmaßblättern und Abzügen in den monatlichen Abrechnungen von 84 Nachunternehmern (SAP ERP)."
-  ],
-  "cv_highlights.1.title": [
-   "f7c73ba4",
-   "Projektsteuerung"
-  ],
-  "cv_highlights.1.text": [
-   "9f1c615e",
-   "Primavera-P6-Terminplan für 7 Blöcke bei Folkart, tägliche Soll-Ist-Leistungsverfolgung am Al Khor, monatliche Budget-Ist-Berichte bei Tual Adalar."
+  "highlights.4.text": [
+   "6c53b7a7",
+   "Aufgaben in Projekten mit einem Gesamtwert von über {butce} Mrd. EUR, darunter Al Khor Expressway (1,95 Mrd. EUR), Folkart Mona Mavişehir (374 Mio. EUR), Tual Adalar und das automatische Lager Abdi İbrahim ULMP."
   ]
  },
  "countries": {

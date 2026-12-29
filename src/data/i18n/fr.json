@@ -4255,36 +4255,36 @@
    "Ingénieur civil"
   ],
   "roles.0": [
-   "bf1737fd",
-   "Analyse et maîtrise des coûts"
-  ],
-  "roles.1": [
-   "1a9a746d",
-   "Ingénierie de la valeur"
-  ],
-  "roles.2": [
-   "0b5e2b68",
-   "Appels d’offres et chiffrage"
-  ],
-  "roles.3": [
    "94ad9b58",
    "Bureau technique"
   ],
+  "roles.1": [
+   "bf1737fd",
+   "Analyse et maîtrise des coûts"
+  ],
+  "roles.2": [
+   "f19893c4",
+   "Contrôle de projet"
+  ],
+  "roles.3": [
+   "1a9a746d",
+   "Ingénierie de la valeur"
+  ],
   "roles.4": [
+   "0b5e2b68",
+   "Appels d’offres et chiffrage"
+  ],
+  "roles.5": [
    "a2b8a658",
    "Planification et situations de travaux"
   ],
-  "roles.5": [
+  "roles.6": [
    "15aeb161",
    "Gestion de chantier"
   ],
-  "roles.6": [
-   "e5acb1a7",
-   "Contrôle qualité"
-  ],
   "tagline": [
-   "fefd34ec",
-   "Ingénieur en génie civil, expérience de la conduite de travaux et du contrôle de projet en Turquie, au Qatar et en Nouvelle-Zélande depuis 2021."
+   "92206b4d",
+   "Ingénieur civil spécialisé en bureau technique, coûts et contrôle de projet, actif en Turquie, au Qatar et en Nouvelle-Zélande depuis 2021."
   ],
   "summary": [
    "5583ffdd",
@@ -4331,28 +4331,28 @@
    "Les économies sur 7 missions dépassent {tasarruf} millions d’euros au total : propositions d’ingénierie de la valeur, contrôles des quantités et des paiements, recherche des conflits avant l’exécution."
   ],
   "highlights.1.title": [
-   "a90fb390",
-   "Envergure des projets"
+   "4e9a2138",
+   "Bureau technique"
   ],
   "highlights.1.text": [
-   "6c53b7a7",
-   "Fonctions sur des projets d’une valeur totale supérieure à {butce} milliards d’euros, dont l’Al Khor Expressway (1,95 milliard), Folkart Mona Mavişehir (374 millions), Tual Adalar et l’entrepôt automatisé Abdi İbrahim ULMP."
+   "a2344527",
+   "Devis comparatifs sur Tual Adalar et contrôle des quantités, attachements et retenues des situations mensuelles de 84 sous-traitants (SAP ERP)."
   ],
   "highlights.2.title": [
+   "f7c73ba4",
+   "Contrôle de projet"
+  ],
+  "highlights.2.text": [
+   "9f1c615e",
+   "Planning Primavera P6 de 7 blocs chez Folkart, suivi quotidien rendement-planning sur Al Khor, rapports mensuels budget-réalisé sur Tual Adalar."
+  ],
+  "highlights.3.title": [
    "379498ff",
    "Offres et appels d’offres"
   ],
-  "highlights.2.text": [
+  "highlights.3.text": [
    "855f49cb",
    "Chiffrage des BOQ, échanges avec les sous-traitants locaux et les partenaires de joint-venture et préparation des offres, surtout en Afrique, ainsi qu’en Europe, en Asie et en Russie."
-  ],
-  "highlights.3.title": [
-   "8a9511ed",
-   "Gestion des sous-traitants"
-  ],
-  "highlights.3.text": [
-   "0a01e7bf",
-   "Avancement, attachements et retenues des situations mensuelles de 84 sous-traitants ont été contrôlés dans SAP."
   ],
   "experience.0.place": [
    "49413b52",
@@ -4411,20 +4411,20 @@
    "Établi le planning de montage des rayonnages ; fixé les ordres de travail quotidiens et les priorités des équipes selon la séquence de livraison."
   ],
   "experience.0.details.1": [
-   "d66e8080",
-   "Contrôlé axes, niveaux et ancrages par rapport aux plans de structure et à l’implantation ; vérifié les tolérances de montage des échelles, lisses et assemblages."
+   "0cd1b317",
+   "Rend compte de l’avancement au client et à la direction de projet ; utilise des listes de contrôle pour lever les points ouverts avant la première visite de réception."
   ],
   "experience.0.details.2": [
    "97cdebe8",
    "Réceptionné le matériel sur site, repéré les pièces manquantes ou endommagées avant montage et géré retours et remplacements fournisseurs ; rapprochement des stocks."
   ],
   "experience.0.details.3": [
-   "61b95e33",
-   "Planification des chariots, nacelles et autres équipements de chantier selon la séquence de montage ; coordination des interfaces avec les équipes mécanique et automatisme."
+   "d66e8080",
+   "Contrôlé axes, niveaux et ancrages par rapport aux plans de structure et à l’implantation ; vérifié les tolérances de montage des échelles, lisses et assemblages."
   ],
   "experience.0.details.4": [
-   "0cd1b317",
-   "Rend compte de l’avancement au client et à la direction de projet ; utilise des listes de contrôle pour lever les points ouverts avant la première visite de réception."
+   "61b95e33",
+   "Planification des chariots, nacelles et autres équipements de chantier selon la séquence de montage ; coordination des interfaces avec les équipes mécanique et automatisme."
   ],
   "experience.0.case.challenge": [
    "b82e52df",
@@ -4487,24 +4487,24 @@
    "économies"
   ],
   "experience.1.details.0": [
-   "f916ec74",
-   "Identification des appels d'offres correspondant aux références et qualifications de Metag ; veille des avis nationaux et internationaux et première évaluation pour les décisions go/no-go."
-  ],
-  "experience.1.details.1": [
-   "63305825",
-   "Analyse des dossiers d'appel d'offres (instructions, spécifications techniques, projet de contrat, conditions de financement) ; listes de périmètre, de risques et de qualification."
-  ],
-  "experience.1.details.2": [
-   "8fb33d79",
-   "Développement commercial : identification de sous-traitants, fournisseurs et partenaires de coentreprise (JV) locaux dans les pays cibles ; négociation du partage des travaux et des pré-accords."
-  ],
-  "experience.1.details.3": [
    "e241147e",
    "Chiffrage du BOQ : métrés à partir des plans et analyse des prix unitaires par poste ; vérification des coûts de matériaux, main-d'œuvre et matériel aux prix du marché local."
   ],
-  "experience.1.details.4": [
+  "experience.1.details.1": [
    "10a63ed9",
    "Nivellement des offres de sous-traitants et fournisseurs sur un même tableau de périmètre pour comparaison technique et commerciale ; tableaux de décision sur le prix d'offre et la provision pour risques avec scénarios de trésorerie et de résultat."
+  ],
+  "experience.1.details.2": [
+   "63305825",
+   "Analyse des dossiers d'appel d'offres (instructions, spécifications techniques, projet de contrat, conditions de financement) ; listes de périmètre, de risques et de qualification."
+  ],
+  "experience.1.details.3": [
+   "f916ec74",
+   "Identification des appels d'offres correspondant aux références et qualifications de Metag ; veille des avis nationaux et internationaux et première évaluation pour les décisions go/no-go."
+  ],
+  "experience.1.details.4": [
+   "8fb33d79",
+   "Développement commercial : identification de sous-traitants, fournisseurs et partenaires de coentreprise (JV) locaux dans les pays cibles ; négociation du partage des travaux et des pré-accords."
   ],
   "experience.1.case.challenge": [
    "fe6258d3",
@@ -4567,16 +4567,16 @@
    "bâtiments résidentiels"
   ],
   "experience.2.details.0": [
-   "20b4c677",
-   "Planifié le gros œuvre (coffrage, ferraillage, béton) des 7 bâtiments, bâtiment par bâtiment, au jour et à la semaine, sur un sol renforcé par 980 pieux forés et 4 700 colonnes de jet grouting."
+   "7a98b2b6",
+   "Contrôle des quantités et des paiements des sous-traitants ; les écarts dus aux descriptions de postes et aux règles de métré ont été réglés sur le chantier avant la préparation du dossier de paiement."
   ],
   "experience.2.details.1": [
    "2baa33be",
    "Planning Primavera P6 par bâtiment ; approvisionnements et mobilisation des sous-traitants calés sur le planning pour qu’aucun bâtiment n’attende l’autre."
   ],
   "experience.2.details.2": [
-   "7a98b2b6",
-   "Contrôle des quantités et des paiements des sous-traitants ; les écarts dus aux descriptions de postes et aux règles de métré ont été réglés sur le chantier avant la préparation du dossier de paiement."
+   "20b4c677",
+   "Planifié le gros œuvre (coffrage, ferraillage, béton) des 7 bâtiments, bâtiment par bâtiment, au jour et à la semaine, sur un sol renforcé par 980 pieux forés et 4 700 colonnes de jet grouting."
   ],
   "experience.2.details.3": [
    "eeb445d2",
@@ -4639,24 +4639,24 @@
    "économies"
   ],
   "experience.3.details.0": [
-   "bd84aa67",
-   "Travaux de logements conformes au NZBC et aux plans approuvés ; suivi de la procédure de permis et des inspections municipales dans le programme."
-  ],
-  "experience.3.details.1": [
-   "2584f09c",
-   "Détection des conflits entre corps d’état dans la maquette BIM ; ouverture des RFI correspondantes et suivi des réponses dans Procore."
-  ],
-  "experience.3.details.2": [
-   "a1f1c443",
-   "Planification quotidienne d’équipes multinationales et de sous-traitants ; enchaînement des interfaces (structure–finitions, réseaux–doublages) pour réduire les attentes."
-  ],
-  "experience.3.details.3": [
    "de1b5b8f",
    "Suivi des quantités, du budget et des achats dans l’ERP ; comparaison des quantités commandées au métré de la maquette pour éviter les excédents."
   ],
-  "experience.3.details.4": [
+  "experience.3.details.1": [
+   "bd84aa67",
+   "Travaux de logements conformes au NZBC et aux plans approuvés ; suivi de la procédure de permis et des inspections municipales dans le programme."
+  ],
+  "experience.3.details.2": [
+   "2584f09c",
+   "Détection des conflits entre corps d’état dans la maquette BIM ; ouverture des RFI correspondantes et suivi des réponses dans Procore."
+  ],
+  "experience.3.details.3": [
    "4b2de465",
    "Planification de l’ordre des travaux et de la logistique de 2 bâtiments sur un sous-sol en partie commun ; contrôles des étages penthouse avant livraison."
+  ],
+  "experience.3.details.4": [
+   "a1f1c443",
+   "Planification quotidienne d’équipes multinationales et de sous-traitants ; enchaînement des interfaces (structure–finitions, réseaux–doublages) pour réduire les attentes."
   ],
   "experience.3.case.challenge": [
    "c8747b6d",
@@ -4719,24 +4719,24 @@
    "logements, 6 bâtiments"
   ],
   "experience.4.details.0": [
-   "299428f7",
-   "Correspondance officielle, approbations et documentation avec Emlak Konut ; suivi tracé des instructions et approbations du maître d'ouvrage."
-  ],
-  "experience.4.details.1": [
    "4a59fac6",
    "Devis comparatifs : comparaison poste par poste du devis contractuel et des devis révisés lors des modifications de projet ; plus et moins-values et nouveaux prix unitaires."
   ],
-  "experience.4.details.2": [
-   "9f00478e",
-   "Établissement du planning et mise à jour mensuelle ; mesure de l'avancement et prévision de trésorerie."
+  "experience.4.details.1": [
+   "a2ebd03b",
+   "Comparaison des plans d’architecture et de structure pour trouver les conflits avant l’exécution ; 700 000 EUR d’économies grâce aux propositions d’ingénierie de la valeur."
   ],
-  "experience.4.details.3": [
+  "experience.4.details.2": [
    "b216fd3a",
    "Contrôle dans SAP ERP de l’avancement, des attachements et des retenues des situations mensuelles de 84 sous-traitants ; doubles paiements et dépassements de quantités repérés avant approbation."
   ],
+  "experience.4.details.3": [
+   "6da79c25",
+   "Demandes d'achat et codification des coûts sous SAP ERP ; rapports mensuels budget/réel révélant les dépassements dès la commande."
+  ],
   "experience.4.details.4": [
-   "a2ebd03b",
-   "Comparaison des plans d’architecture et de structure pour trouver les conflits avant l’exécution ; 700 000 EUR d’économies grâce aux propositions d’ingénierie de la valeur."
+   "9f00478e",
+   "Établissement du planning et mise à jour mensuelle ; mesure de l'avancement et prévision de trésorerie."
   ],
   "experience.4.case.challenge": [
    "662cffa5",
@@ -4799,20 +4799,20 @@
    "autoroute, 8 échangeurs, 12 ponts"
   ],
   "experience.5.details.0": [
-   "4d79fde7",
-   "Terrassements, couches de forme, enrobés et ouvrages réalisés selon des objectifs quotidiens de quantités ; productivité réelle comparée chaque jour au planning."
-  ],
-  "experience.5.details.1": [
-   "cea4257a",
-   "Planification par postes de la flotte d’engins lourds et des équipes ; réordonnancement des travaux pour réduire l’immobilisation du matériel."
-  ],
-  "experience.5.details.2": [
    "e9e3d5e5",
    "Plus de 5 millions d’euros d’économies grâce à l’ordre des travaux, à un meilleur emploi des engins et à moins de défauts répétés."
   ],
-  "experience.5.details.3": [
+  "experience.5.details.1": [
+   "4d79fde7",
+   "Terrassements, couches de forme, enrobés et ouvrages réalisés selon des objectifs quotidiens de quantités ; productivité réelle comparée chaque jour au planning."
+  ],
+  "experience.5.details.2": [
    "8b0bc96d",
    "Plans d’inspection et d’essai (ITP) selon le cahier des charges ; demandes d’inspection déposées dans l’ordre des travaux, suivi des prélèvements et des essais de laboratoire."
+  ],
+  "experience.5.details.3": [
+   "cea4257a",
+   "Planification par postes de la flotte d’engins lourds et des équipes ; réordonnancement des travaux pour réduire l’immobilisation du matériel."
   ],
   "experience.5.details.4": [
    "c58c1fe4",
@@ -4879,20 +4879,20 @@
    "2 tours, 46 et 40 étages"
   ],
   "experience.6.details.0": [
-   "6f492e69",
-   "Contrôle du coffrage et du ferraillage avant coulage avec des fiches d’inspection ; aucun coulage sans l’accord de la personne habilitée."
+   "e0fd331c",
+   "Classement des métrés, feuilles de présence et bons de livraison en accord avec le dossier de paiement."
   ],
   "experience.6.details.1": [
-   "2302fb42",
-   "Vérification de la maçonnerie, des enduits, des revêtements et des façades par rapport aux plans d’exécution ; contrôle des détails d’interface sur des tours à 27 systèmes de façade."
-  ],
-  "experience.6.details.2": [
    "7989ebc0",
    "Demandes de validation de matériaux, suivi des essais de laboratoire et rapports de non-conformité."
   ],
+  "experience.6.details.2": [
+   "6f492e69",
+   "Contrôle du coffrage et du ferraillage avant coulage avec des fiches d’inspection ; aucun coulage sans l’accord de la personne habilitée."
+  ],
   "experience.6.details.3": [
-   "e0fd331c",
-   "Classement des métrés, feuilles de présence et bons de livraison en accord avec le dossier de paiement."
+   "2302fb42",
+   "Vérification de la maçonnerie, des enduits, des revêtements et des façades par rapport aux plans d’exécution ; contrôle des détails d’interface sur des tours à 27 systèmes de façade."
   ],
   "experience.6.details.4": [
    "052c3c16",
@@ -5399,8 +5399,8 @@
    "Anglais"
   ],
   "experience.4.details.5": [
-   "6da79c25",
-   "Demandes d'achat et codification des coûts sous SAP ERP ; rapports mensuels budget/réel révélant les dépassements dès la commande."
+   "299428f7",
+   "Correspondance officielle, approbations et documentation avec Emlak Konut ; suivi tracé des instructions et approbations du maître d'ouvrage."
   ],
   "experience.5.details.5": [
    "b350def5",
@@ -5503,44 +5503,28 @@
    "Projets de chantier, de planification et d’entrepôts automatisés de l’ingénieur civil Ali Kasım Yazıcı en Turquie, au Qatar et en Nouvelle-Zélande."
   ],
   "hero": [
-   "766a3237",
-   "Ingénieur en génie civil, je coordonne le montage d’entrepôts automatisés. J’ai une expérience de la conduite de travaux et du contrôle de projet en Turquie, au Qatar et en Nouvelle-Zélande ; je travaille aujourd’hui chez ÜÇGE DRS."
+   "43b6e2b2",
+   "Ingénieur civil spécialisé en bureau technique, maîtrise des coûts et contrôle de projet, avec une expérience de chantier en Turquie, au Qatar et en Nouvelle-Zélande. Je planifie aujourd’hui le montage d’entrepôts automatisés chez ÜÇGE DRS."
   ],
   "about": [
-   "22e4d7ed",
-   "Depuis 2021, je travaille en conduite de travaux, contrôle qualité, planification, situations de travaux et appels d’offres dans 3 pays. Je vérifie les quantités sur le chantier et je les compare aux dossiers de paiement et de coûts. Pour repérer les erreurs avant le montage, je suis ensemble les livraisons et les relevés topographiques. Sur ce site, j’explique comment une mesure prise sur le chantier influe sur le budget, le programme et la situation de travaux. Je suis diplômé en génie civil de l’İTÜ et je prépare un master en Construction Management à l’University of Maryland."
+   "083fe432",
+   "Je me concentre sur le bureau technique, la maîtrise des coûts et le contrôle de projet. Depuis 2021, j’ai travaillé dans 3 pays sur les métrés, les situations de travaux, les devis comparatifs, le suivi budgétaire, les plannings, les appels d’offres, la conduite de travaux et le contrôle qualité. Je vérifie les quantités sur le chantier et je les compare aux dossiers de paiement et de coûts. Pour repérer les erreurs avant le montage, je suis ensemble les livraisons et les relevés topographiques. Sur ce site, j’explique comment une mesure prise sur le chantier influe sur le budget, le programme et la situation de travaux. Je suis diplômé en génie civil de l’İTÜ et je prépare un master en Construction Management à l’University of Maryland."
   ],
   "experience.6.kpis.3.0": [
    "0847f018",
    "430 986 m²"
   ],
-  "cv_roles.0": [
-   "94ad9b58",
-   "Bureau technique"
+  "roles.7": [
+   "e5acb1a7",
+   "Contrôle qualité"
   ],
-  "cv_roles.1": [
-   "10e668dd",
-   "Maîtrise des coûts"
+  "highlights.4.title": [
+   "a90fb390",
+   "Envergure des projets"
   ],
-  "cv_roles.2": [
-   "f19893c4",
-   "Contrôle de projet"
-  ],
-  "cv_highlights.0.title": [
-   "4e9a2138",
-   "Bureau technique"
-  ],
-  "cv_highlights.0.text": [
-   "a2344527",
-   "Devis comparatifs sur Tual Adalar et contrôle des quantités, attachements et retenues des situations mensuelles de 84 sous-traitants (SAP ERP)."
-  ],
-  "cv_highlights.1.title": [
-   "f7c73ba4",
-   "Contrôle de projet"
-  ],
-  "cv_highlights.1.text": [
-   "9f1c615e",
-   "Planning Primavera P6 de 7 blocs chez Folkart, suivi quotidien rendement-planning sur Al Khor, rapports mensuels budget-réalisé sur Tual Adalar."
+  "highlights.4.text": [
+   "6c53b7a7",
+   "Fonctions sur des projets d’une valeur totale supérieure à {butce} milliards d’euros, dont l’Al Khor Expressway (1,95 milliard), Folkart Mona Mavişehir (374 millions), Tual Adalar et l’entrepôt automatisé Abdi İbrahim ULMP."
   ]
  },
  "countries": {

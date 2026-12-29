@@ -226,6 +226,9 @@ main .disc > article > b { font-size: min(34px, 100cqi / var(--len, 6) * 1.45); 
 .disc.apx > article > b { background: linear-gradient(90deg, var(--acc-ink), color-mix(in srgb, var(--acc-ink) calc(100% - var(--f) * 100%), var(--num))); -webkit-background-clip: text; background-clip: text; color: transparent }
 @media (hover: hover) { .disc.apx > article.rv:hover { --f: 1 } }
 @media (max-width: 980px) { .disc.apx { grid-template-columns: 1fr 1fr } }
+/* 5 kart: geniş ekranda 3 + 2, orta ekranda son kart tam satır */
+@media (min-width: 1181px) { .disc.apx { grid-template-columns: repeat(6, minmax(0, 1fr)) } .disc.apx > article { grid-column: span 2 } .disc.apx > article:nth-child(n+4) { grid-column: span 3 } }
+@media (min-width: 761px) and (max-width: 1180px) { .disc.apx > article:last-child { grid-column: 1 / -1 } }
 /* Hizalama: ikon, başlık, metin ve rakam satırları tüm kartlarda aynı hizada (subgrid) */
 @media (min-width: 761px) {
   /* kartta container-type subgrid'i bozar (layout containment); ölçü ızgaranın kendisinden alınır */

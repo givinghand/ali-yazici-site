@@ -47,16 +47,8 @@ const stats: [string, string][] = [
   [String(Math.max(...t.experience.map((e: any) => e.team || 0))), T('Yönettiği en büyük ekip (kişi)', 'Largest team managed (people)')],
   [String(ulke), T('Çalıştığı ülke', 'Countries worked in')],
 ];
-// Görev maddeleri: cv_order'daki (teknik ofis, maliyet, proje kontrol) maddeler önce; kalanlarda ölçülebilir rakam geçenler önde (P6, LEED gibi adlardaki rakamlar sayılmaz)
-const sayili = (s: string) => /(?<![\p{L}\d])\d/u.test(s);
-const maddeler = (e: any): string[] => {
-  const once: string[] = (e.cv_order || []).map((i: number) => e.details[i]).filter(Boolean);
-  const kalan = e.details.filter((d: string) => !once.includes(d));
-  return [...once, ...kalan.filter(sayili), ...kalan.filter((d: string) => !sayili(d))].map((d) => d.replace(/\.$/, ''));
-};
-// Öne çıkanlar CV'de maliyet, teknik ofis, proje kontrol sırasıyla; taşeron hakedişi teknik ofis maddesinin içindedir
-const [butceH, olcekH, teklifH] = t.highlights;
-const basarilar = [butceH, ...t.cv_highlights, teklifH, olcekH];
+// Başlık, öne çıkanlar ve görev maddeleri Hakkımda sayfasındakiyle aynı alanlar, aynı sırada
+const maddeler = (e: any): string[] => e.details.map((d: string) => d.replace(/\.$/, ''));
 // Yetkinliklerde geçmeyen proje etiketleri tek satırda toplanır
 const kucuk = (s: string) => s.toLocaleLowerCase(locale(lang));
 const varOlan = skills.flatMap((g: any) => g.items).map(kucuk);
@@ -115,7 +107,7 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > NOW ? ` (${T('
 <main>
   <header>
     <h1>{cv.name}</h1>
-    <p class="title">{t.title} | {t.cv_roles.join(' | ')}</p>
+    <p class="title">{t.title} | {t.roles.slice(0, 3).join(' | ')}</p>
     <p class="contact">
       {loc} ({L.reloc}) | <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
       {LINKEDIN && <> | <a href={LINKEDIN}>{LINKEDIN.replace(/^https:\/\/(www\.)?/, '')}</a></>}
@@ -129,7 +121,7 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > NOW ? ` (${T('
   <div class="st">{stats.map(([v, l]) => <p><b dir="auto">{v}</b> {l}</p>)}</div>
 
   <h2>{L.key}</h2>
-  <ul>{basarilar.map((h: any) => <li><b>{h.title}:</b> {h.text}</li>)}</ul>
+  <ul>{t.highlights.map((h: any) => <li><b>{h.title}:</b> {h.text}</li>)}</ul>
 
   <h2>{L.exp}</h2>
   {t.experience.map((e: any) => (

@@ -15,10 +15,6 @@ type Clean = () => void;
 type Chunk = { t: string; b: number; c: number; s?: number; e?: number }; // metin, blok sırası, öncesindeki karakter (ses dosyasında saniye) sayısı, dosyadaki başlangıç ve bitiş
 // Hazır ses dosyasında bir bloğun yeri, okunan metnin özetiyle bulunur (scripts/ses/metin.mjs aynı işlevi kullanır)
 const ozet = (t: string) => { let h = 0x811c9dc5; for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 0x01000193); return (h >>> 0).toString(36) + '.' + t.length; };
-const NOT: Record<string, string> = {
-  tr: 'Bu ses bilgisayarda üretildi.', en: 'This voice is computer-generated.', de: 'Diese Stimme wurde am Computer erzeugt.', fr: 'Cette voix est générée par ordinateur.',
-  es: 'Esta voz está generada por ordenador.', ar: 'هذا الصوت مولَّد بالحاسوب.', ru: 'Этот голос создан на компьютере.',
-};
 
 const BLOCKS = 'h1,h2,h3,h4,h5,p,summary,li,blockquote,dt,dd,table,.kn,.tbl-cap';
 const SKIP = 'figure,pre,nav,.ptoc,.chips,[aria-hidden="true"],.listen,.kicker';
@@ -223,7 +219,7 @@ export function listen(): Clean {
   // Dosya çalınamazsa cihaz sesine dönülür
   const sesiBirak = () => {
     const b = state === 'idle' ? 0 : chunks[i].b, oynuyor = state === 'play';
-    halt(); ses = null; note.hidden = true; kur();
+    halt(); ses = null; kur();
     if (!tts) { state = 'idle'; box.hidden = true; return; }
     off = 0; i = first[b] || 0;
     if (oynuyor) speak(i); else ui();
@@ -381,8 +377,6 @@ export function listen(): Clean {
     ses = harita;
     audio.src = `${yol}.mp3?v=${v.k}`;
     kur();
-    note.textContent = NOT[lang.slice(0, 2)] || NOT.en;
-    note.hidden = false;
     goster();
   }).catch(() => {});
 

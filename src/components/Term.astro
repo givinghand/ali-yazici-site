@@ -2,6 +2,7 @@
 // Tek terim sayfası: tanım, açıklama, örnek, uygulama adımları, sık hata, sorular ve ilgili yazı/araç/şablon
 import Detay from './Detay.astro';
 import Cizim from './Cizim.astro';
+import { notHtml, terimNot, type NotTur } from '../lib/saha-not';
 import { ARAMA_BASLIK, ARAMA_YAZI } from '../data/arama';
 import type { Derin } from '../data/derin/tip';
 import { cizimVar, cizimLd, cizimYol } from '../lib/cizim';
@@ -29,6 +30,8 @@ const yaziVar = ['hakedis', 'asrs', 'teknik-ofis', 'santiye-sefi'].includes(id);
 const cogul = !tr && /(CPI and SPI|EN 15512|drawings|weights|deductions)/i.test(kisa);
 const ozel = ARAMA_BASLIK[id]?.[lang];
 const derin = import.meta.glob<{ default: Record<string, Derin> }>('../data/derin/{tr,en,de,fr,es,ar,ru}.ts', { eager: true })[`../data/derin/${lang}.ts`].default[id];
+const not = (tur: NotTur, m = terimNot(id, tur, lang)) => m ? notHtml(tur, m, lang) : '';
+const yalin = !t.o && !derin?.b.length; // örnek ve ayrıntı yoksa notlar yan yana gelmesin diye püf noktası açıklamanın önüne alınır
 const kalip = isX(lang) ? `${kisa}: ${T('', 'definition and example')}` : yaziVar ? T(`${kisa}: kısa tanım ve örnek`, `${kisa}: definition and example`) : T(`${kisa} nedir?`, `What ${cogul ? 'are' : 'is'} ${/^[A-Z][a-z]/.test(kisa) ? kisa[0].toLowerCase() + kisa.slice(1) : kisa}?`);
 const h1 = ozel || kalip;
 const uzun = isX(lang) ? h1 : h1 + T(' Örnek ve sık hatalar', ' Example and common mistakes');
@@ -50,16 +53,19 @@ const yan = [
   faq={[...t.f, ...(derin?.f || [])]} ld={ld} yan={yan} image={ciz ? `${cizimYol(id, lang)}.png` : `/og/${tr ? 'sozluk' : 'en-glossary'}.png`}>
   {ciz && <Cizim id={id} lang={lang} />}
   <h2>{T('Ne işe yarar?', 'What it is for')}</h2>
+  {yalin && <Fragment set:html={not('P', t.puf)} />}
   <p>{t.u}</p>
+  {!yalin && <Fragment set:html={not('P', t.puf)} />}
   {t.o && <p class="dt-orn"><b>{T('Örnek', 'Example')}</b>{t.o}</p>}
   {t.o2 && <p class="dt-orn"><b>{T('2. örnek', 'Second example')}</b>{t.o2}</p>}
   {derin?.b.map(([baslik, parcalar]) => <><h2>{baslik}</h2>{parcalar.map((x) => typeof x === 'string' ? <p>{x}</p> : Array.isArray(x) ? <ul>{x.map((y) => <li>{y}</li>)}</ul> :
     <div class="dt-tw"><table><thead><tr>{x.t[0].map((y) => <th scope="col">{y}</th>)}</tr></thead><tbody>{x.t.slice(1).map((r) => <tr>{r.map((y, i) => i ? <td>{y}</td> : <th scope="row">{y}</th>)}</tr>)}</tbody></table></div>)}</>)}
+  <Fragment set:html={not('H', t.h)} />
   <h2>{T('Uygulamada', 'In practice')}</h2>
   <ol>{t.n.map((x) => <li>{x}</li>)}</ol>
-  <p class="dt-puf"><b>{T('Şantiyeden püf noktası', 'Tip from site')}</b>{t.puf}</p>
-  <p class="dt-hata"><b>{T('Sık yapılan hata', 'Common mistake')}</b>{t.h}</p>
+  <Fragment set:html={not('O')} />
   {post && <p>{T('İlgili uygulama yazısı: ', 'Related practical post: ')}<a class="link" href={post[1]}>{post[0]}</a>.</p>}
+  <Fragment slot="son" set:html={not('T')} />
   <nav class="dt-nav" slot="son" aria-label={T('Bölümdeki terimler', 'Terms in this section')}>
     {once ? <a class="link" href={yol(once.id)} rel="prev">← {once.ad}</a> : <a class="link" href={yer.h}>← {g}</a>}
     {sonra ? <a class="link" href={yol(sonra.id)} rel="next">{sonra.ad} →</a> : <a class="link" href={kok}>{T('Tüm terimler', 'All terms')} →</a>}

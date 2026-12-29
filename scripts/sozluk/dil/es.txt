@@ -174,7 +174,7 @@ insaat-programlari: Tarea ; Programas habituales ; Dibujo ; AutoCAD, ZWCAD ; Mod
 iskele: Montante ; Plataforma ; Anclaje a muro ; Placa base ; Andamio
 kule-vinc: Radio 30 m ; Contrapeso ; Pluma ; Torre ; Menos capacidad|en la punta ; Grúa torre
 metraj: Salón 24,00 m² ; Partida ; Cantidad ; Parqué ; Rodapié ; 19,00 m ; Perímetro 20,00 − puerta 1,00 = 19,00 m|Muro 20 × 2,80 − puerta y ventana 4,20 = 51,80 m² ; Medición de obra
-pursantaj: Mecánica ; Muros y enlucido 14 % × 50 % hecho = 7 % ; 5.600.000 TL en un contrato de 80.000.000 ; Pesos de pago
+pursantaj: Mecánica ; Muros y enlucido 14 % × 50 % hecho = 7 % ; 560.000 € en un contrato de 8.000.000 ; Pesos de pago
 yesil-defter: Partida ; Anterior ; Periodo ; Hormigón C30 ; El periodo viene del acta de medición; el total va a la certificación ; Libro de mediciones
 atasman: ACTA n.º 14 ; Bloque B, planta 2|Eje: C / 3–4|16,80 − 2,20|= 14,60 m² ; Contratista ; Acta de medición
 taseron: Propiedad ; cliente ; Contratista principal ; contratista ; Encofrado, acero ; subcontratista ; Contrato principal ; Subcontrato ; Ante la propiedad responde el contratista principal ; Subcontratista
@@ -199,7 +199,7 @@ yapi-yaklasik-birim-maliyeti: III ; IV ; Clase de edificio ; Coste unitario ; se
 5d-bim: modelo ; plazo ; coste ; Si cambia el modelo, cambian medición y presupuesto ; BIM 5D
 deger-muhendisligi: mantenimiento y uso ; inversión inicial ; Lo barato al comprar puede salir caro en total ; Ingeniería de valor
 ek-is: Alcance del contrato ; Orden escrita ; Precio ; Aprobación ; Ejecución ; Lo hecho sin aprobación es difícil de cobrar ; Obra adicional
-hakedis: Hasta hoy ; Anterior ; Este periodo 1.100.000 ; Importe bruto; las deducciones van después ; Certificación de obra
+hakedis: Hasta hoy ; Anterior ; Este periodo 33.000 ; Importe bruto; las deducciones van después ; Certificación de obra
 kumulatif: Naranja: este periodo ; Gris: total anterior ; Certificación n.º ; Certificación a origen
 fiyat-farki: Mes base ; Mes de ejecución ; Diferencia ; Certificación de obra ; Si baja el índice, la revisión puede ser negativa ; Revisión de precios
 yi-ufe: Productor ; Mercado interior ; precio de venta ; La revisión divide los índices de 2 meses ; Índice de precios de producción

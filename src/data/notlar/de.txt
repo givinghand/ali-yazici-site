@@ -1,0 +1,542 @@
+# key|type|text
+slump|T|Schreiben Sie die Konsistenz in die Bestellung und korrigieren Sie sie nie mit Wasser auf der Baustelle. Ein abgelehnter oder schwacher Fahrmischer kostet mit Bohrkern, Sanierung und Wartezeit mehr als der Beton selbst.
+slump|O|Tragen Sie den Slump-Wert mit der Lieferscheinnummer ins Betonierprotokoll ein. Fällt eine Probe durch, zeigt das Protokoll, welcher Mischer in welches Bauteil ging.
+yaklasik-maliyet|T|Suchen Sie das Einsparpotenzial in den 10 teuersten Positionen. 3 % Verbesserung dort bringt mehr als Rabatte auf Hunderte kleiner Zeilen.
+yaklasik-maliyet|O|Übergeben Sie die Kostenschätzung mit einem Blatt Annahmen. Stehen Preisstand, Kurs und Ausschlüsse fest, ist der Streit nach 6 Monaten auf 1 Seite erledigt.
+kesif|T|Suchen Sie nach doppelten Positionen. Dieselbe Leistung in Rohbau und Ausbau ist die am leichtesten zu findende Einsparung ohne jeden Aufwand.
+kesif|O|Verknüpfen Sie jede Mengenzeile mit Plannummer und Revision. Bei einer neuen Revision messen Sie nur die betroffenen Zeilen neu.
+mukayeseli-kesif|T|Legen Sie Mehr- und Mindermengen gemeinsam vor. Wer die entfallene Leistung weglässt, zahlt weiter für Arbeiten, die nicht mehr ausgeführt werden.
+mukayeseli-kesif|O|Ergänzen Sie jede Änderungszeile um Anweisung, Protokoll oder Plannummer. Eine Zeile ohne Nachweis wird bei der Freigabe zuerst gestrichen.
+boq|T|Bepreisen Sie die 5 größten Mengen nicht, ohne selbst zu messen. Ob der Fehler für oder gegen Sie wirkt, sollten Sie vor der Abgabe wissen.
+boq|O|Legen Sie dem Angebot Rückfragen und Annahmen als Anlage bei. Eine unklare Beschreibung wird nach Vertragsschluss zum Nachtragsstreit.
+birim-fiyat-sozlesme|T|Verhandeln Sie besonders die Einheitspreise der Positionen, deren Menge sich am ehesten ändert. Bei gleicher Summe macht der richtige Zeilenpreis beim Wachsen des Auftrags den Unterschied.
+birim-fiyat-sozlesme|O|Schreiben Sie die Aufmaßregel in den Vertrag: Werden Abzüge, Verschnitt und Überlappungen vergütet? Ohne Regel wird jede Abrechnung neu verhandelt.
+goturu-bedel|T|Schließen Sie Leistungslücken vor der Unterschrift. Jede spätere Frage „War das enthalten?“ wird beantwortet, wenn Ihre Position am schwächsten ist.
+goturu-bedel|O|Hängen Sie die Planliste mit Revisionsdaten an. Der Umfang eines Pauschalpreises ist genau das, was auf diesen Plänen steht.
+fidic|T|Tragen Sie jedes Ereignis, das Zeit- oder Kostenansprüche auslöst, in den Kalender ein. Eine rechtzeitige Anzeige von 2 Seiten ist mehr wert als ein dicker Nachtrag später.
+fidic|O|Fassen Sie Besondere und Allgemeine Bedingungen in einer Tabelle nebeneinander zusammen. Das Bauteam liest dort die geänderten Fristen.
+jv|T|Beschaffen Sie gemeinsame Güter in einer Ausschreibung. Größere Mengen an Stahl, Beton und Gerüst senken den Preis; getrennte Bestellungen verschenken diese Verhandlungsmacht.
+jv|O|Halten Sie die Aufgabenteilung als Positionsliste fest. Überschriften wie „Rohbau“ lassen die Zwischenleistungen ohne Verantwortlichen.
+teminat|T|Lassen Sie die Bürgschaft mit dem Baufortschritt reduzieren. Erlaubt es der Vertrag, sinken nach jeder Abnahme Avalprovision und Kreditbelastung.
+teminat|O|Führen Sie Bürgschaften in einer Tabelle mit Ablauf, Betrag, Bank und Rückgabebedingung. Eine vergessene Urkunde kostet weiter Provision.
+ara-yuz|T|Lassen Sie Öffnungen und Anker vor dem Betonieren setzen. Nachträgliches Kernbohren kostet Maschine, Reparatur und Zeit.
+ara-yuz|O|Benennen Sie je Zeile der Schnittstellenmatrix genau einen Verantwortlichen. Eine Leistung mit 2 Namen gehört praktisch niemandem.
+metraj|T|Gliedern Sie das Aufmaß für Stahl, Beton und Schalung nach Bauabschnitten. Nur so sehen Sie, aus welchem Geschoss Mehrbestellung oder Verschnitt stammen.
+metraj|O|Schreiben Sie die Aufmaßregel auf die erste Seite. Unterschiedliche Ergebnisse zweier Ingenieure liegen meist an der Regel, nicht am Rechnen.
+poz|T|Bepreisen Sie dieselbe Leistung nicht unter 2 Positionen. Wird die schwere Beschreibung kalkuliert, aber leicht gebaut, verlieren Sie pro Meter.
+poz|O|Notieren Sie neben der Positionsnummer die Kernbegriffe: Transport, Pumpe, Abladen enthalten oder nicht. Erst damit wird der Preisvergleich sinnvoll.
+birim-fiyat-analizi|T|Aktualisieren Sie die Löhne in der Kalkulation mit eigenen Leistungswerten. Ein Angebot nach Tabellenwerten lässt Geld liegen oder verliert die Vergabe.
+birim-fiyat-analizi|O|Führen Sie Material, Lohn und Gerät in getrennten Zeilen. Bei Preisänderungen aktualisieren Sie eine Zeile statt neu zu kalkulieren.
+verim|T|Wartezeiten zu vermeiden ist billiger als mehr Personal. Sind Kranzeit, Material und Pläne bereit, schafft dieselbe Kolonne deutlich mehr.
+verim|O|Erfassen Sie Leistung in Stunden je m² oder m³. Die reine Kopfzahl lässt sich nicht vergleichen; ein Einheitswert hilft auch beim Angebot.
+fire|T|Fangen Sie den Verschnitt schon bei der Bestellung ab. Verlegepläne nach Modulmaßen reduzieren Reste bei Fliesen, Gipsplatten und Stahl mit wenig Aufwand.
+fire|O|Vergleichen Sie monatlich Soll- und Liefermenge. Die Ursache einer wachsenden Differenz suchen Sie in diesem Monat, nicht in der Schlussrechnung.
+yapi-yaklasik-birim-maliyeti|T|Nutzen Sie diesen Wert für Gebühren und Prüfkosten, nicht für Ihr Angebot. Ein Preis aus eigenem Aufmaß kann deutlich abweichen.
+yapi-yaklasik-birim-maliyeti|O|Notieren Sie das Jahr der Bekanntmachung und die Gebäudeklasse am Anfang der Berechnung.
+5d-bim|T|Lösen Sie Kollisionen im Modell. Ein aufgebrochener Durchbruch oder neu verlegte Leitungen kosten ein Vielfaches einer Stunde Modellkorrektur.
+5d-bim|O|Versehen Sie Modellbauteile mit Positionscodes. Ohne Code lässt sich das Volumen keiner Kostenzeile zuordnen.
+deger-muhendisligi|T|Schlagen Sie die günstigere Lösung mit gleicher Funktion vor Planungsende vor. Die Wahl von Decke, Fassade und Gründung wiegt mehr als jeder Ausbaurabatt.
+deger-muhendisligi|O|Stellen Sie jeden Vorschlag auf 1 Seite mit Kosten, Terminen und Betriebsfolgen dar. Der Bauherr will sehen, dass die Qualität nicht leidet.
+ek-is|T|Bepreisen Sie Zusatzleistungen vor Beginn. Danach liegt die Verhandlungsmacht beim anderen und die Menge ist schwer zu beweisen.
+ek-is|O|Nummerieren Sie jeden Nachtrag und halten Sie Anweisung, Fotos, Menge und Preis in einem Ordner.
+is-artisi|T|Verfolgen Sie Mehrungen monatlich. Wer die Grenze früh kommen sieht, spricht über Budget oder Umfang, bevor die Arbeit stockt.
+is-artisi|O|Berichten Sie die Mehrungsquote zusammen mit Vertragssumme und genehmigten Nachträgen.
+hakedis|T|Verzögern Sie die Abschlagsrechnung nicht. Jeder Tag bedeutet Material und Lohn, die Sie selbst finanzieren.
+hakedis|O|Stellen Sie Aufmaßblätter, Fotos und Zusammenstellung in gleicher Reihenfolge zusammen. Was leicht zu prüfen ist, wird schneller freigegeben.
+pursantaj|T|Gewichten Sie nach echten Kosten. Wer Geld nach vorne legt, hat am Ende einen Nachunternehmer ohne Mittel.
+pursantaj|O|Bewahren Sie die Gewichtungstabelle mit der Kostenanalyse auf; bei Einwänden zeigen Sie die Herkunft jeder Quote.
+avans|T|Binden Sie die Anzahlung an Materialeinkauf. Frühes Kaufen eines teurer werdenden Materials kann mehr bringen als die Anzahlung selbst.
+avans|O|Weisen Sie die Verrechnung der Anzahlung in jeder Abrechnung als eigene Zeile mit Restbetrag aus.
+kumulatif|T|Kumulative Nachverfolgung entdeckt Doppelzahlungen. Wurde eine Leistung 2-mal gebucht, zeigt sich das, sobald die Summe den Vertrag übersteigt.
+kumulatif|O|Der Monatsbetrag ist Gesamtleistung minus bereits Bezahltes; von Hand eingetragene Monatswerte verstecken Fehler.
+atasman|T|Messen und unterzeichnen Sie verdeckte Arbeiten am selben Tag. Jeder unbewiesene Meter ist geleistete, aber nicht bezahlte Arbeit.
+atasman|O|Schreiben Sie die Aufmaßnummer in die Abrechnungszeile. Von der Zeile zum Beleg und zur Baustelle muss man zurückfinden.
+yesil-defter|T|Vergleichen Sie gebuchte Mengen mit Bestellungen und Lieferungen. Die Differenz ist entweder Verschnitt oder Doppelbuchung.
+yesil-defter|O|Jede Zeile braucht Achse, Geschoss und Blattnummer; eine Menge ohne Adresse ist nicht prüfbar.
+fiyat-farki|T|Bestellen Sie früh, was im Index am schwersten wiegt. Bei stark steigenden Materialien zählen Lager und Liefertermin mehr als die Formel.
+fiyat-farki|O|Halten Sie den Basismonat laut Vertrag oben in der Datei fest; ein falscher Monat verfälscht jede Abrechnung.
+yi-ufe|T|Setzen Sie sich für den Teilindex ein, der die Leistung wirklich abbildet. Ein allgemeiner Index bleibt bei stahlintensiven Arbeiten zurück.
+yi-ufe|O|Legen Sie Stand und Version der verwendeten Indextabelle der Abrechnung bei.
+kesinti|T|Verhindern Sie Abzüge an der Quelle. Ein fehlendes Dokument oder eine späte Bürgschaft schafft Liquiditätsprobleme ohne Bezug zur Qualität.
+kesinti|O|Listen Sie jeden Abzug mit Grundlage und Rückzahlungsbedingung auf, damit Rückforderbares nicht vergessen wird.
+kdv-tevkifati|T|Prüfen Sie den Satz vor der Rechnung. Eine falsche Rechnung verzögert die Zahlung um Wochen, das sind Finanzierungskosten.
+kdv-tevkifati|O|Nehmen Sie den Einbehaltsatz und den Rechnungstext der Leistung in den Vertrag auf.
+kesin-hesap|T|Schließen Sie die Schlussrechnung laufend ab. In einer bis zum Ende liegenden Akte gehen Nachträge und Maße zu Ihren Lasten.
+kesin-hesap|O|Markieren Sie in Abschlägen vereinbarte Positionen als erledigt; am Ende werden nur offene besprochen.
+gecici-kabul|T|Erstellen und erledigen Sie Ihre Mängelliste vor der Abnahme. Kolonnen später zurückzuholen kostet das Doppelte.
+gecici-kabul|O|Eröffnen Sie die Liste der Übergabeunterlagen im ersten Monat; Handbücher, Garantien und Bestandspläne findet man am Ende nicht.
+is-programi|T|Planen Sie Schalung und Gerät in Takten. Einen Satz Geschoss für Geschoss zu nutzen ist günstiger als zusätzliche zu mieten.
+is-programi|O|Frieren Sie den Basisplan ein und messen Sie Verzug daran; ein ständig geänderter Plan zeigt nichts.
+wbs|T|Ordnen Sie Arbeitspakete den Nachunternehmerverträgen zu. Doppelt oder gar nicht vergebene Leistungen fallen so auf.
+wbs|O|Halten Sie Paket- und Kostencode gleich, damit Termin- und Kostenplan dieselbe Sprache sprechen.
+kritik-yol|T|Geben Sie Beschleunigungsgeld nur für den kritischen Weg aus. Überstunden anderswo ziehen die Übergabe keinen Tag vor.
+kritik-yol|O|Vermerken Sie bei jeder Aktualisierung, ob sich der kritische Weg geändert hat; er kann unbemerkt wandern.
+bolluk|T|Nutzen Sie Puffer zum Ressourcenausgleich. Gleichmäßige Auslastung von Kran und Kolonne ist billiger als Zusatzmiete für Spitzen.
+bolluk|O|Trennen Sie Gesamt- und freien Puffer; Zusagen an Nachunternehmer nur gegen den freien.
+sure-uzatimi|T|Lesen Sie eine Fristverlängerung auch als Kostenfrage. Baustellengemeinkosten laufen täglich; unbelegter Verzug zahlen Sie selbst.
+sure-uzatimi|O|Zeigen Sie die Wirkung mit einem Plan vorher und nachher.
+s-egrisi|T|Freuen Sie sich nicht, wenn die Ausgaben unter Plan liegen; suchen Sie den Grund. Späte Lieferungen kehren als Beschleunigungskosten zurück.
+s-egrisi|O|Stellen Sie Plan-, Ist- und Leistungswertkurve monatlich in einer Grafik dar.
+nakit-akisi|T|Stimmen Sie Zahlungsziele auf Ihre Einnahmen ab. Wer in 30 Tagen zahlt und nach 60 kassiert, trägt die Lücke auf Kredit.
+nakit-akisi|O|Führen Sie Rechnungs-, Freigabe- und Zahlungsdatum in getrennten Spalten.
+evm|T|Handeln Sie in dem Monat, in dem der CPI unter 1 fällt. Bei 20 % Fortschritt lassen sich Verfahren, Personal und Einkauf noch ändern.
+evm|O|Messen Sie den Leistungswert am Baufortschritt, nicht am ausgegebenen Geld.
+cpi-spi|T|Öffnen Sie das Paket mit niedrigem CPI Position für Position. Das Problem steckt meist in 2 bis 3 Zeilen.
+cpi-spi|O|Berichten Sie die Kennzahlen je Nachunternehmer und Paket.
+look-ahead|T|Rufen Sie Material Wochen vor Bedarf ab. Eine Eilbestellung bedeutet keine Verhandlung und teuren Transport.
+look-ahead|O|Ergänzen Sie je Aufgabe Spalten für Plan, Material, Kolonne und Gerät bereit.
+teknik-ofis|T|Der größte Beitrag des Baubüros ist, falsche Pläne zu stoppen. Eine nach alter Revision betonierte Decke kostet mehr als ein Monat Ingenieur.
+teknik-ofis|O|Führen Sie ein- und ausgehende Pläne, Rückfragen und Materialfreigaben in einem Register.
+taseron|T|Vergleichen Sie Angebote nach gleichem Leistungsumfang, nicht nach dem niedrigsten Preis. Wer Transport, Abladen, Reinigung und Verschnitt trägt, ändert die Rangfolge.
+taseron|O|Hängen Sie Aufmaßregel, Zahlungsbedingungen und Abzugsliste an den Vertrag.
+yaptirim-merdiveni|T|Früh warnen ist billiger als kündigen. Ersatz für eine abgezogene Kolonne kostet Zeit und höheren Preis.
+yaptirim-merdiveni|O|Dokumentieren Sie jede Stufe schriftlich mit Datum; bei Kündigung wird genau diese Folge geprüft.
+rfi|T|Halten Sie Unklarheiten vor der Ausführung schriftlich fest. Für Arbeit auf eine offene Frage fühlt sich beim Rückbau niemand zuständig.
+rfi|O|Gehen Sie die offenen Rückfragen wöchentlich nach Alter durch.
+revizyon|T|Prüfen Sie bei neuer Revision sofort die bestellten Materialien. Eine noch nicht gefertigte Bestellung zu ändern ist billiger als eine Rücksendung.
+revizyon|O|Geben Sie keinen Plan ohne Revisionswolke und Änderungsvermerk aus.
+cde|T|Eine einzige Quelle verhindert Arbeit nach falschem Stand. Ein Plan außerhalb der gemeinsamen Umgebung endet meist im Abbruch.
+cde|O|Arbeiten Sie mit Status statt Ordnern: Entwurf, in Prüfung, freigegeben, ungültig.
+mobilizasyon|T|Vergleichen Sie Miete und Kauf von Containern, Gerüst und Gerät; die Antwort ändert sich mit der Dauer. Zweimal bewegtes Material ist zweimal bezahlter Lohn.
+mobilizasyon|O|Planen Sie Lager, Kran und Wege je Bauphase.
+eksik-kusur|T|Finden Sie den Mangel im ersten Geschoss und ändern Sie die Methode. Auf 10 Geschossen wiederholt, verzehnfachen sich die Kosten.
+eksik-kusur|O|Jeder Mangel bekommt Foto, Ort, Verantwortlichen und Erledigungsdatum.
+santiye-sefi|T|Morgendliche Planung ist kostenlose Produktivität. Wer Aufgabe und Material kennt, wartet weniger.
+santiye-sefi|O|Übertragen Sie mündliche Anweisungen am selben Tag ins Tagebuch und in eine schriftliche Notiz.
+gunluk-rapor|T|Schreiben Sie den Bericht wie ein Anspruchsdokument. Sind Wartezeiten und späte Lieferungen erfasst, steht der Nachweis für Fristverlängerung und Mehrkosten.
+gunluk-rapor|O|Ordnen Sie Personalzahlen der Arbeit und dem Ort zu; daraus ergibt sich die Leistung.
+paspayi|T|An Abstandhaltern zu sparen kostet Geld. Freiliegende Bewehrung zu sanieren kostet ein Vielfaches.
+paspayi|O|Hängen Sie eine Tabelle der Betondeckung je Bauteil auf der Baustelle aus.
+kur|T|Nachbehandlung ist die billigste Festigkeitsinvestition. Risse und Oberflächenreparaturen kosten weit mehr als Wasser und Folie.
+kur|O|Halten Sie Beginn und Dauer der Nachbehandlung im Betonierprotokoll fest.
+dokum-onayi|T|Markieren Sie vor der Freigabe jedes Einbauteil. Für eine vergessene Leitung aufzubrechen kostet Geld und Tage.
+dokum-onayi|O|Gliedern Sie das Formular in Bewehrung, Schalung, Haustechnik und Vermessung mit 4 Unterschriften.
+soguk-derz|T|Stimmen Sie Betoniertempo und Mischerfolge ab. Eine ungeplante Arbeitsfuge zu sanieren ist teurer als eine Ersatzpumpe.
+soguk-derz|O|Zeigen Sie die geplante Fugenlage im Plan und lassen Sie sie freigeben.
+capa|T|Eine Korrektur ohne Ursachenanalyse kostet jeden Monat dasselbe Geld. Die Liste wiederkehrender Mängel ist Ihre lohnendste Verbesserungsliste.
+capa|O|Prüfen Sie die Wirksamkeit jeder Maßnahme nach einer Frist, bevor Sie sie schließen.
+as-built|T|Aktuelle Bestandspläne ersparen das Aufstemmen. Jede Wandöffnung auf der Suche nach einer Leitung ist eine spätere Rechnung.
+as-built|O|Tragen Sie Änderungen am selben Tag ein; aus dem Gedächtnis entsteht kein Plan.
+imalat-projesi|T|Optimieren Sie die Zuschnittliste vor dem Schneiden. Gute Schachtelung senkt die Bestellmenge.
+imalat-projesi|O|Beginnen Sie ohne freigegebene Werkplanung keine Fertigung; messen Sie vor Ort.
+asrs|T|Der größte Gewinn steckt in den Entwurfsparametern. Gänge, Regalhöhe und Geschwindigkeit nach dem benötigten Spiel zu wählen vermeidet Zusatzgeräte.
+asrs|O|Vergleichen Sie Angebote mit gleichen Palettenmaßen, Spielzeiten und Betriebsstunden.
+stacker-crane|T|Rechnen Sie Spielzeiten für die Spitzenlast, nicht darüber. Ein unnötiges Gerät zahlen Sie jedes Jahr als Kapital, Schiene, Software und Wartung.
+stacker-crane|O|Definieren Sie die Abnahmebedingungen im Vertrag: Last, Weg und Zeit.
+raf-tasiyicili|T|Die Kombination von Halle und Regal erleichtert den Rohbau eines neuen Lagers. Spät entschieden, bezahlen Sie 2 Stahlbauten.
+raf-tasiyicili|O|Fordern Sie Wind- und Erdbebenlasten mit statischer Berechnung vom Regallieferanten.
+selektif-raf|T|Wählen Sie die Gangbreite nach dem Stapler. Schmale Gänge bringen Kapazität, aber rechnen Sie Gerät und Bodenebenheit mit.
+selektif-raf|O|Legen Sie das Lastschild, mit der Bemessungslast verglichen, zur Akte.
+shuttle|T|Tiefe Kanäle lohnen nur bei vielen Paletten je Artikel. Bei mehr Artikeln fressen leere Plätze den Flächengewinn auf.
+shuttle|O|Wählen Sie die Kanaltiefe anhand einer Tabelle Paletten je Artikel.
+en-15512|T|Bemessung nach Norm beseitigt auch Überstahl. Ein leichteres Profil mit gleicher Last spart direkt Tonnage.
+en-15512|O|Lassen Sie sich die verwendete Normausgabe schriftlich geben.
+fem-9851|T|Lassen Sie Spielzeiten nach derselben Methode berechnen. Ungleiche Werte lassen ein unnötiges Gerät „erforderlich“ wirken.
+fem-9851|O|Weisen Sie Geschwindigkeit, Beschleunigung und Referenzpunkte in einer Annahmentabelle aus.
+beton|T|Eine höhere Klasse als geplant ist verschwendetes Geld je m³. Eine niedrigere bedeutet Bohrkerne und Verstärkung; bestellen Sie die Klasse aus dem Plan.
+beton-kusurlari|T|Kiesnester zu sanieren kostet ein Vielfaches des richtigen Betonierens. Ein zusätzlicher Rüttler und Arbeiter sind günstiger als Mörtel, Harz und Nacharbeit.
+segregasyon|T|Führen Sie den Pumpenschlauch bis zur Einbaustelle. Ein nicht verdichteter Fuß bedeutet, die Stütze herauszubrechen und neu zu betonieren.
+beton-katki-maddesi|T|Mit Fließmittel erreicht man dieselbe Festigkeit mit weniger Zement. Besprechen Sie die Rezeptur mit dem Werk; bei Großmengen summiert sich jeder m³.
+beton-dokumu|T|Bestellen Sie nach berechnetem Volumen, nicht nach Augenmaß. Ein zurückgeschickter Mischer oder verkippter Rest ist bezahlt und nie genutzt.
+beton-sinifi|T|Eine höhere Klasse kann Stützenquerschnitt und Bewehrung verringern. Bewerten Sie den Gewinn mit Stahl und Schalung, nicht nur mit dem Betonpreis.
+vibrator|T|Ein gemieteter Ersatzrüttler ist billiger als ein stehender Betoniervorgang. Ausfälle enden als Arbeitsfugen und Sanierungen.
+karot|T|Vermeiden Sie Kernbohrungen von vornherein. Richtige Probenahme und Lagerung sparen Bohrung, Lochsanierung und Verzug.
+hazir-beton|T|Wählen Sie das Werk nicht nur nach dem m³-Preis. Mit Pumpe, Wartezeit und Mindermengen ändert sich oft das günstigste Angebot.
+cimento|T|Verbrauchen Sie die Säcke in Einkaufsreihenfolge. Feucht gewordener Zement wird entsorgt oder minderwertig verwendet, beides ist Verlust.
+portland-cimento|T|Nicht jede Arbeit braucht CEM I. Kompositzement ist oft günstiger und entwickelt in dicken Fundamenten weniger Wärme; maßgebend sind Planung und Leistungsverzeichnis.
+hidratasyon-isisi|T|Planen Sie die Wärmekontrolle vor dem Betonieren. Eine gerissene Bodenplatte zu verpressen kostet weit mehr als Dämmmatten und Fühler.
+durabilite|T|Betrachten Sie die Lebenszykluskosten. 1 cm mehr Deckung kostet heute wenig und spart später viel Verstärkung.
+kalip-sokme-suresi|T|Nach Prüfergebnissen zu entschalen kann den Takt beschleunigen. Im Sommer messen statt schätzen erspart zusätzliche Schalungssätze.
+tunel-kalip|T|Tunnelschalung wird mit jeder Wiederholung günstiger. Bei wenigen Blöcken rechnet sich Schalung samt Kran womöglich nicht.
+donati|T|Vergleichen Sie Biegebetrieb mit Binden auf der Baustelle. Vorgefertigte Eisen senken meist Verschnitt und Leerlauf.
+insaat-demiri|T|Stahlpreise schwanken schnell. Teillieferungen nach Bauzeitenplan senken Lager- und Finanzierungsrisiko.
+bindirme-boyu|T|Planen Sie die Stöße auf 12-m-Stäbe. Überlange Stöße an jeder Stütze sind verschenkter Stahl.
+etriye|T|Lassen Sie Bügel vorbiegen und halten Sie wenige Durchmesser. Handbiegen erzeugt Maßfehler und Reste.
+ciroz|T|Fassen Sie S-Haken nach Typ in einer Liste zusammen. Gleiche Längen im Paket schneiden spart Verschnitt.
+pilye|T|Wo keine Schrägeisen nötig sind, sparen gerade Stäbe Arbeit. Nur der Planer darf ändern, schlagen Sie es in der Planung vor.
+sapo|T|Verlängern Sie obere Zulagen nicht über den Plan hinaus. 20 cm je Auflager summieren sich auf Tonnen.
+filiz|T|Anschlussbewehrung am richtigen Ort ist die billigste Korrektur. Bohren, Vergießen und Genehmigung eines verschobenen Stabs zahlen Sie.
+celik-hasir|T|Matten sparen in Decken deutlich Bindearbeit. Verlegen Sie nach Zuschnittplan, damit Stöße und Reste überschaubar bleiben.
+demir-agirlik-tablosu|T|Vergleichen Sie je Charge das theoretische mit dem Waagegewicht. Zu schwere Stäbe sind bezahlter, unnötiger Stahl.
+demir-hesabi|T|Führen Sie das Aufmaß je Bauteil, nicht als Gesamttonnage. Nur so sehen Sie, wo zu viel bestellt wird.
+ardgerme-ongerme|T|Bei großen Spannweiten macht Vorspannung die Decke dünner und spart Stützen. Rechnen Sie Fundamentlast und Geschosshöhe mit.
+akma-dayanimi|T|Prüfen Sie Chargen bei der Lieferung. Ausbau oder Verstärkung nach Fehlergebnis kostet das Hundertfache der Probe.
+cekme-dayanimi|T|Fordern Sie das Werkszeugnis mit der Lieferung. Eine zurückgehaltene Charge stoppt die Arbeit, und jeder Tag ist Lohn.
+tesviye-betonu|T|Gut nivellierter Untergrund verringert die Ausgleichsschicht. 2 cm mehr sind auf großer Fläche Dutzende m³.
+sap|T|Die Ebenheit der Decke bestimmt den Estrichpreis. 1 cm zusätzlich sind 10 m³ Material und unnötige Last je 1.000 m².
+ankraj|T|Den Anker einzubetonieren ist billiger als nachträgliches Bohren und Kleben. Loch, Harz und Prüfung kosten ein zweites Mal.
+dilatasyon|T|Lösen Sie das Fugendetail in der Planung. Beläge wegen einer undichten Fuge aufzureißen kostet weit mehr als das Fugenband.
+olcek|T|Prüfen Sie vor dem Messen den Druckmaßstab. Falscher Maßstab bedeutet falsche Bestellung und falsches Angebot.
+metretul|T|Klären Sie bei Positionen nach laufendem Meter Ecken und Stöße vorab. Ohne Regel wächst die Differenz zu Lasten des Zahlers.
+metrekup-hesabi|T|Berücksichtigen Sie den Auflockerungsfaktor bei Aushub und Verfüllung. Sonst zahlen Sie die Zusatzfahrten.
+insaat-m2-hesabi|T|Vergrößern Sie die vermietbare Fläche im Entwurf. Jeder m² Gemeinschaftsfläche kostet; kleinere Flure und Schächte sind reiner Gewinn.
+insaat-yuzdesi|T|Messen Sie den Fortschritt an der Leistung, nicht am Geld. Wer Ausgabenprozente verfolgt, merkt den Rückstand erst beim Geldmangel.
+minha|T|Schreiben Sie die Abzugsregel für Öffnungen in den Nachunternehmervertrag. Ungeregelt werden Öffnungen mitbezahlt.
+kot-farki|T|Das Gebäude an das Gelände anzupassen verringert Auf- und Abtrag. 30 cm höher oder tiefer bewegen Hunderte m³.
+nivo|T|Lassen Sie das Nivelliergerät regelmäßig justieren. Eine nach falscher Höhe betonierte Decke auszugleichen kostet viel mehr.
+nivelman|T|Betonieren Sie erst nach Abschluss der Höhenschleife. 1 cm Fehler wird Ihnen als Estrich- und Belagdicke berechnet.
+total-station|T|Stecken Sie die Achsen einmal richtig ab und sichern Sie die Punkte. Neuabsteckung und falsches Fundament kosten weit mehr als die Gerätemiete.
+adam-saat|T|Erfassen Sie Stunden je Arbeitsart. Wo Zeit verloren geht, ändern Sie die Methode; die Gesamtzahl zeigt das nicht.
+eskalasyon|T|Kalkulieren Sie die Preisgleitklausel im Angebot. Ohne sie zahlen Sie die Teuerung aus Ihrer Marge.
+ilk-insaat|T|Legen Sie beim ersten Projekt 10 % für Unvorhergesehenes zurück. Überraschungen ohne Geld enden in Schulden.
+insaat-oncesi|T|Sparen Sie nicht am Baugrundgutachten. Unbekannter Boden ist als Gründungsänderung die teuerste Überraschung.
+insaat-mevsimi|T|Legen Sie Erdarbeiten und Gründung in die trockene Jahreszeit. Bei Regen häufen sich Pumpen, Verbau und Wartezeiten.
+insaat-programlari|T|Beginnen Sie den Terminplan schon im Angebot. Die richtige Reihenfolge erspart später bezahlte Zusatzkolonnen.
+iskele|T|Planen Sie das Gerüst nach Arbeitsfolge und stellen Sie es einmal auf. Zweimal an derselben Fassade verteuert Putz und Anstrich.
+kule-vinc|T|Lassen Sie den Kran nicht stehen; teilen Sie den Tag in Zeitfenster. Die Miete läuft täglich, die wartende Kolonne ist die zweite Rechnung.
+arsa-cesitleri|T|Lassen Sie sich den Bebauungsstatus vor dem Kauf schriftlich geben. Ein billiges Grundstück ohne Baurecht ist das teuerste.
+imarli-imarsiz-arsa|T|Bewerten Sie unbeplantes Land nicht als Bauland. Kommt die Ausweisung nicht, bleibt das Geld jahrelang gebunden.
+ada-pafta-parsel|T|Vergleichen Sie Grundbuch- und Katastergrenze. Ein Fundament auf dem Nachbargrundstück bedeutet Abriss und Prozess.
+imar-durumu|T|Klären Sie den Bebauungsstatus vor dem Entwurf. Geänderte Geschosse oder Abstände bedeuten Neuplanung und verlorene Monate.
+emsal|T|Prüfen Sie mit dem Architekten die nicht anrechenbaren Flächen. Jeder zulässige Nutz-m² verteilt die Grundstückskosten weiter.
+cekme-mesafesi|T|Setzen Sie den Baukörper von Beginn an auf die Abstandsgrenzen. Spätes Verkleinern verliert Fläche und Planungshonorar.
+gabari|T|Stimmen Sie die Geschosshöhen sorgfältig ab. Passt dank 10 cm Ersparnis ein weiteres Geschoss, ist das Ertrag.
+yapi-nizami|T|Kalkulieren Sie Fassaden nicht ohne die Bauweise zu kennen; geschlossen oder offen ändert die Fensterfläche direkt.
+ifraz-tevhid|T|Zusammengelegte Grundstücke ermöglichen effizientere Grundrisse. Planen Sie die Verfahrensdauer ein, Wartezeit bindet Geld.
+arsa-duzenlemesi|T|Erfragen Sie den Flächenabzug für die Allgemeinheit vor dem Kauf. Kleineres Nettogrundstück bedeutet weniger Baurecht.
+irtifak-intifa-oturma|T|Lesen Sie die Rechte im Grundbuch vor dem Kauf. Ein Wegerecht verringert die bebaubare Fläche.
+roperli-kroki|T|Fotografieren und schützen Sie Festpunkte vor Baubeginn. Ein verlorener Punkt kostet Neuvermessung und Wartezeit.
+aplikasyon|T|Lassen Sie die Absteckung vor der Gründung von einer 2. Person prüfen. Eine falsche Lage bedeutet Abbruch und Neubau.
+lihkab|T|Starten Sie Vermessungsverfahren früh. Ein offenes Verfahren verschiebt Genehmigung oder Bezugsfertigkeit.
+muvafakatname|T|Holen Sie Zustimmungen vor Beginn ein. Widerspricht später ein Miteigentümer, stoppt die Arbeit und das Geld ist verloren.
+kat-irtifaki|T|Eine früh eingetragene Teilungserklärung öffnet Verkauf und Kredit; der Zahlungsfluss senkt Finanzierungskosten.
+kat-mulkiyeti|T|Bereiten Sie die Abnahmeakte vor Bauende vor. Verspätetes Wohnungseigentum blockiert Verkäufe und Kredite.
+kat-karsiligi|T|Regeln Sie die Teilung mit dem Grundeigentümer nach Netto-m² und Leistungsbeschreibung. Vage Formulierungen werden zu geschenkter Qualität.
+hisseli-tapu|T|Investieren Sie auf gemeinschaftlichem Grundstück nur mit schriftlicher Vereinbarung. Ein Streit kann das Geld jahrelang binden.
+yapi-ruhsati|T|Reichen Sie die Unterlagen einmal vollständig ein. Jede Rückgabe hält Planung und Finanzierung wochenlang auf.
+iskan|T|Sammeln Sie die Nachweise für die Bezugsfertigkeit während der Ausführung. Später eine Wand zu öffnen ist teuer.
+iskan-sorgulama|T|Prüfen Sie vor dem Kauf die Nutzungsgenehmigung. Ohne sie drohen Anschluss- und Verkaufsprobleme, die jeden Nachlass übersteigen.
+yapi-denetim|T|Stimmen Sie Prüfbesuche auf den Terminplan ab. Wartende Schalung verbrennt Kran- und Lohnkosten.
+denetci-belgesi|T|Lassen Sie Prüfunterlagen rechtzeitig unterzeichnen. Eine fehlende Unterschrift verzögert Zahlungen und Bezug.
+sim-belgesi|T|Verlangen Sie Befähigungsnachweise der Handwerker vor Beginn. Fehlende Nachweise bedeuten Baustopp und Bußgeld.
+muteahhitlik-belgesi|T|Prüfen Sie früh die für die Projektgröße nötige Unternehmerklasse. Eine wegen falscher Klasse verzögerte Genehmigung ist der teuerste Fehler.
+kentsel-donusum|T|Informieren Sie sich vor dem Antrag über Förderungen und Befreiungen. Jede verpasste Befreiung sind reine Kosten.
+mimari-tadilat-projesi|T|Zeichnen Sie Änderungen vor der Ausführung ein. Ungenehmigte Änderungen kehren als Abbruch und Bußgeld zurück.
+tadilat-izni|T|Trennen Sie genehmigungspflichtige Arbeiten zuerst ab. Eine stillgelegte Baustelle kostet weit mehr als die Gebühr.
+ev-tadilati|T|Listen Sie Arbeiten und Material vor dem Abbruch auf. Jede Änderung mittendrin bezahlen Sie in jedem neu gemachten Meter.
+brut-net-metrekare|T|Schreiben Sie fest, auf welche Fläche sich Preise beziehen. Brutto und netto können im Preis 15–30 % auseinanderliegen.
+toplam-insaat-alani|T|Kalkulieren Sie Keller und Gemeinflächen mit eigenen Faktoren. Derselbe m²-Preis im Keller bläht das Budget oder unterschätzt es.
+vaziyet-plani|T|Verkürzen Sie Stellplatz- und Leitungswege im Lageplan. Jeder Meter Graben, Rohr und Belag kostet.
+uygulama-ve-kesin-proje|T|Schreiben Sie erst mit fertiger Ausführungsplanung aus. Jedes fehlende Detail wird zur Nachtragsrechnung.
+akli-meleke-raporu|T|Besorgen Sie ein nötiges Geschäftsfähigkeitsattest vorab. Ein anfechtbares Geschäft gefährdet das gezahlte Geld.
+otopark-olculeri|T|Planen Sie Stellplätze zusammen mit dem Stützenraster. Richtig gesetzte Stützen fassen mehr Autos und sparen Aushub.
+agrega|T|Gut abgestufte Gesteinskörnung senkt den Zementbedarf. Lassen Sie das im Preis abbilden.
+grout|T|Geben Sie die Ankerhöhen exakt vor, damit die Vergussschicht dünn bleibt. Zu dicker Verguss füllt teuer Hohlraum.
+yapi-celigi|T|Überdimensionieren Sie Profile nicht und verringern Sie die Anschlüsse. Jede Werkstattstunde spart Geld auf der Baustelle und Tonnage.
+civata|T|Halten Sie wenige Schraubentypen und beschriften Sie die Sätze. Die Suche nach der Schraube ist die teuerste Wartezeit.
+kimyasal-ankraj|T|Saubere Bohrlöcher vermeiden versagte Zugprüfungen und Neubohrungen. Berechnen Sie den Kartuschenbedarf aus dem Lochvolumen.
+trapez-sac|T|Bestellen Sie Trapezblech in Spannweitenlängen. Stöße und Reste kosten Material und Dichtigkeit.
+sandvic-panel|T|Lassen Sie Paneele nach Gebäudemaß fertigen. Jeder Baustellenschnitt ist Verschnitt und Eckdetail.
+bims|T|Leichtsteine senken Last auf Tragwerk und Fundament. Vergleichen Sie auch Kleber- und Putzverbrauch.
+eps-xps|T|Wählen Sie die Dämmdicke rechnerisch. 2 cm zu wenig kosten jahrelang Heizenergie, 2 cm zu viel nur einmal.
+tas-yunu|T|Lagern Sie Platten trocken. Nasse Steinwolle verliert ihre Dämmwirkung und wird neu gekauft.
+bitumlu-membran|T|Sparen Sie beim Schutz, nicht an den Stößen. Eine ohne Schutzplatte durchlöcherte Bahn kostet jahrelange Kellersanierung.
+seramik|T|Wählen Sie das Format passend zum Raum. Mit Verlegeplan lässt sich der Verschnitt fast halbieren.
+seramik-yapistirici|T|Die Zahnung bestimmt den Verbrauch. Ein ebener Untergrund spart Sack um Sack.
+boya|T|Die Ebenheit des Putzes bestimmt die Malerkosten. Ohne Grundierung und Spachtel braucht es einen Anstrich mehr.
+kiremit|T|Berechnen Sie Neigung und Deckmaß vorab. Richtige Lattenabstände bedeuten weniger Schnitte und Bruch.
+parke|T|Bestellen Sie alle Räume aus einer Charge und planen Sie die Verlegerichtung. Ein echter Zuschnittplan schützt besser als pauschal 5 %.
+alci|T|Verwenden Sie Gips dünn und richten Sie die Wand im Mauerwerk. Dicker Putz kostet Material und Trockenzeit.
+tugla-ve-gazbeton|T|Wählen Sie Tür- und Fenstermaße passend zum Steinraster. Jeder gesägte Stein ist Verschnitt und Arbeitszeit.
+tugla-mi-gazbeton-mi|T|Vergleichen Sie je m² fertige Wand. Ein teurerer Stein kann durch Dünnputz und schnelles Mauern gewinnen.
+siva|T|Gerade gemauerte Wände verringern die Putzdicke. 1 cm mehr auf 1.000 m² sind 10 m³ Mörtel.
+alcipan|T|Zeichnen Sie den Plattenplan nach Lieferlängen. Weniger Fugen, weniger Verschnitt, weniger Fugenband und Spachtel.
+asma-tavan|T|Klären Sie die Installationshöhe früh. Unnötig tiefe Decken brauchen mehr Abhänger, spätere Revisionsklappen kosten extra.
+cati|T|Eine einfache Dachform ist günstig. Jede zusätzliche Kehle kommt als Arbeit, Blech und Leckrisiko zurück.
+parapet|T|Führen Sie die Attikaabdeckung gleich richtig aus. Eine undichte Attika bedeutet Innensanierung und neue Abdichtung.
+sacak|T|Wählen Sie den Dachüberstand so, dass er die Fassade schützt. Zu kurze Überstände erhöhen den Unterhalt.
+denizlik|T|Geben Sie Fensterbänken Gefälle und Tropfkante. Ablaufspuren kosten bei jedem Anstrich.
+harpusta|T|Bestellen Sie Abdeckstücke passend zur Wandlänge. Weniger Stöße sparen Material und Abdichtung.
+sove|T|Fertige Laibungsprofile und richtige Maße senken Stemm- und Nacharbeit im Putz.
+karolaj|T|Verlegen Sie von der Raummitte aus, nicht von der Tür. Ein symmetrisches Raster spart Schnitte und Verschnitt.
+riht|T|Legen Sie die Stufenmaße vor der Schalung fest. Ungleiche Steigungen werden durch Stemmen und Putzen korrigiert.
+merdiven-hesabi|T|Rechnen Sie die Geschosshöhe inklusive Beläge. Passen erste und letzte Stufe nicht, muss neu gebaut werden.
+subasman|T|Die richtige Sockelhöhe senkt Auffüllvolumen und Putzschäden. 20 cm sind beim großen Bau Dutzende m³.
+saft|T|Zeichnen Sie Schächte nach Installationsmaß. Zu eng heißt Stemmen, zu weit ist unverkäufliche Fläche.
+tefris|T|Planen Sie Steckdosen und Licht nach dem Möblierungsplan. Spätere Schlitze und Neuanstrich sind unnötig.
+oda-olculeri|T|Halten Sie Maße nah an Modullängen. Fliesen, Parkett und Gipsplatten brauchen weniger Zuschnitt.
+ideal-daire-m2|T|Verkleinern Sie Flure und Dielen. Ungenutzte m² bringen beim Verkauf nichts, kosten aber vollen Preis.
+kalorifer-yeri|T|Setzen Sie Heizkörper unter Fenster mit kurzen Leitungen. Lange Wege kosten Rohr und Pumpenstrom.
+giydirme-cephe|T|Bauen Sie Fassadenmodule aus wiederkehrenden Maßen. Jedes Sondermaß erhöht Fertigungs- und Montagepreis.
+tretuvar|T|Vernachlässigen Sie die Verdichtung nicht. Ein abgesackter Traufstreifen wird neu gebaut und führt Wasser ans Fundament.
+menfez|T|Legen Sie Lüftungsöffnungen in der Planung fest. Späteres Kernbohren kostet Geld und Dämmschäden.
+foseptik|T|Prüfen Sie vor der Sickergrube den Kanalanschluss. Saugwagenkosten fallen jahrelang an.
+surme-izolasyon|T|Glätten und grundieren Sie den Untergrund, dann sinkt der Verbrauch. Auf Lunkern braucht man mehr und es bleibt undicht.
+su-yalitimi|T|Abdichten ist am billigsten, bevor der Belag liegt. Nachträglich aufzubrechen kostet ein Mehrfaches.
+mantolama|T|Stellen Sie das Gerüst einmal und erledigen Sie Dämmung, Putz, Anstrich und Fensterbänke im selben Durchgang.
+rutubet|T|Streichen Sie nicht, bevor die Feuchtequelle gefunden ist. Jeden Winter neu zu streichen bezahlt die Dämmung mehrfach.
+terleme|T|Unterbrechen Sie Wärmebrücken in der Planung. Spätere Schimmelreinigung und Zusatzdämmung sind teurer als das richtige Detail.
+asmolen-doseme|T|Hohlkörperdecken sparen Unterzüge und Schalarbeit, werden aber dicker. Vergleichen Sie auch die Gesamtgeschosshöhe.
+aks|T|Wiederholen Sie Achsabstände möglichst oft. Ein wiederverwendeter Schalsatz verteilt seine Kosten auf alle Geschosse.
+kolon|T|Ändern Sie Stützenquerschnitte nicht zu oft. Jedes neue Maß ist neue Schalung und neue Fehlerquelle.
+kolon-yerlesimi|T|Lösen Sie Stellplätze mit dem Stützenplan. Abfangträger sind in Beton und Stahl teuer.
+kiris|T|Legen Sie die Unterzughöhe mit den Durchbrüchen fest. Spätere Löcher können Verstärkung erfordern.
+saplama-kiris|T|Weniger Nebenträger senken Bewehrungs- und Schalarbeit.
+perde-beton|T|Verbinden Sie Wandscheiben mit Aufzugs- und Treppenkern. Ein Kern spart Zusatzwände und Schalung.
+doseme|T|Jeder Zentimeter Decke sind 10 Liter Beton je m². Beim Großprojekt sind das Hunderte m³.
+kaset-doseme|T|Nutzen Sie Kassettenschalung bei wiederholten Spannweiten. Bei wenig Wiederholung frisst die Miete den Gewinn.
+mantar-doseme|T|Flachdecken senken die Geschosshöhe. Stellen Sie Fassaden- und Wandersparnis der Zusatzbewehrung gegenüber.
+doseme-maliyet-farki|T|Wählen Sie das System nach Summe aus Beton, Stahl, Schalung und Zeit. Eine Einzelposition täuscht meist.
+hatil|T|Betonieren Sie Ringbalken beim Mauern mit fertiger Schalung. So vermeiden Sie spätes Stemmen und Putzrisse.
+lento|T|Fertigstürze verkürzen Schalung und Wartezeit. Bestellen Sie nach der Türliste.
+karkas-yapi|T|Planen Sie Schalsätze nach dem Geschosstakt. Wenige Sätze mit schnellem Umlauf senken die Miete.
+kargir-yapi|T|Wählen Sie Öffnungen nach dem Mauerraster. Kleine Änderungen verlangen Stemmen und Verstärken.
+celik-yapi|T|Fertigen Sie mehr in der Werkstatt als auf der Baustelle. Baustellenschweißen ist langsam und teuer.
+prefabrik-yapi|T|Standardisieren Sie die Elemente. Weniger Formen senken den Stückpreis; planen Sie Transport und Kranwege früh.
+konsol|T|Große Kragarme treiben Stahl- und Schalungsrechnung. Wägen Sie den Entwurf gegen echten Flächengewinn ab.
+yapi-elemanlari|T|Führen Sie das Aufmaß nach Bauteilgruppen; gespart wird dort, wo das Budget am größten ist.
+statik|T|Prüfen Sie Querschnitte und Bewehrung mit dem Statiker. Auf dem Papier ist Ändern billig, auf der Baustelle teuer.
+struktur|T|Wählen Sie das Tragwerk früh zusammen mit der Architektur. Eine späte Entscheidung zeichnet beide Pläne neu.
+mukavemet|T|Mehr Festigkeit zahlt sich nicht überall aus. Höhere Klassen nur dort, wo nötig.
+elastisite-modulu|T|Prüfen Sie die Durchbiegung bei großen Spannweiten früh. Spätere Verstärkung ist teurer als ein etwas höherer Querschnitt.
+suneklik|T|Duktile Details sind Erdbebensicherheit, hier wird nicht gespart. Suchen Sie bei Querschnitten und Grundriss.
+periyot|T|Unnötige Steifigkeit kann die Erdbebenlast erhöhen. Lassen Sie die Wandmenge rechnerisch optimieren.
+modal-analiz|T|Prüfen Sie früh 2 Tragwerksvarianten im Modell. Der Unterschied bei Beton und Stahl zeigt sich in der Planung.
+lineer-nonlineer-analiz|T|Bei komplexen Bauten kann eine genauere Berechnung Überdimensionierung senken. Wägen Sie Honorar gegen Materialersparnis.
+esdeger-deprem-yuku|T|Bei einfachen regelmäßigen Bauten ist das Ersatzlastverfahren schnell. Unregelmäßigkeit verteuert Berechnung und Bewehrung.
+rijit-diyafram|T|Sehen Sie keine großen Öffnungen in der Decke vor. Sie bringen Zusatzbewehrung und Verstärkung.
+zayif-kat|T|Lassen Sie vor dem Entfernen von Wänden im Erdgeschoss rechnen. Spätere Verstärkung verkleinert die vermietbare Fläche.
+yumusak-kat|T|Planen Sie Ladengeschosse von Beginn an mit Wandscheiben. Nachträgliche Verstärkung stoppt Mieter und Einnahmen.
+kisa-kolon|T|Lösen Sie Fensterband-Details in der Planung. Neu gemauerte Wände und Zusatzstahl sind unnötig.
+burulma-duzensizligi|T|Verteilen Sie die Steifigkeit im Grundriss gleichmäßig. Die Strafe für Unregelmäßigkeit ist mehr Stahl und Wände.
+deprem-izolatoru|T|Bewerten Sie über die Lebensdauer. Bei Bauten, die nicht ausfallen dürfen, kann vermiedener Schaden den Isolator bezahlen.
+guclendirme|T|Vergleichen Sie Abriss und Neubau mit Verstärkung einschließlich Zeit und Mietausfall. Nur die Baukosten täuschen.
+geotekstil|T|Geotextil verhindert das Vermischen der Schüttung und erhält die Schichtdicke. Es kostet weniger als neuer Aufbau.
+drenaj-levhasi|T|Lassen Sie die Schutzbahn der Abdichtung nicht weg. Die Grube zur Reparatur zu öffnen ist viel teurer.
+topraklama|T|Erden Sie das Fundament beim Bewehren. Späteres Rammen von Staberdern ist Zusatzarbeit.
+temel|T|Wählen Sie die Gründung nach dem Gutachten. Unnötige Pfähle oder zu dicke Platten sind der teuerste Überschuss.
+evin-temeli|T|Heben Sie maßgenau aus. Zu viel Ausgehobenes wird bezahlt und wieder verfüllt.
+surekli-temel|T|Wo der Boden es zulässt, braucht ein Streifenfundament weniger Beton und Stahl als eine Platte. Entscheiden Sie mit dem Gutachten.
+somel|T|Vereinheitlichen Sie Einzelfundamente. Dieselbe Schalung mehrfach genutzt spart Arbeit.
+radye-temel|T|Lassen Sie Plattendicke und Bewehrung optimieren. 10 cm auf 1.000 m² sind 100 m³ Beton.
+kazik-temel|T|Probepfähle und Belastungsversuche verhindern zu lange oder zu viele Pfähle.
+blokaj|T|Verdichten Sie die Sohle gut und halten Sie die Tragschicht nicht dicker als nötig. Setzungsreparaturen sind sehr teuer.
+grobeton|T|Betonieren Sie die Sauberkeitsschicht höhengerecht. Unebenheit kostet m³ und Schalungszeit.
+barbakan|T|Bauen Sie Entwässerungsöffnungen von Anfang an ein. Eine durch Wasserdruck gerissene Wand ist die teuerste Ersparnis.
+kohezyon|T|Bestimmen Sie Bodenkennwerte durch Versuche. Geschätzter Verbau ist zu teuer oder riskant.
+konsolidasyon|T|Planen Sie die Setzungszeit ein. Ein übereilter Hochbau bringt Risse und Verstärkungen.
+zemin-etudu|T|Bohren Sie genug Sondierungen für die Gebäudegröße. Unsicherheit kostet mehr als das Gutachten.
+istinat-duvari|T|Vergleichen Sie Stützwandtypen nach Höhe und Boden. Schwergewichts-, Winkel- und Fertigteilwand brauchen sehr unterschiedlich viel Beton.
+iksa|T|Optimieren Sie Aushubtiefe und Verbau gemeinsam. Weniger Aushub heißt auch weniger Verbau.
+jet-grout|T|Prüfen Sie Durchmesser und Dosierung an Probesäulen. Zu dichte oder lange Säulen sind Verschwendung.
+zemin-tasima-gucu|T|Nutzen Sie den echten Kennwert aus dem Gutachten. Zu vorsichtig vergrößert Fundamente, zu optimistisch bringt Reparaturen.
+sivilasma|T|Fragen Sie beim Grundstückskauf nach Verflüssigung. Die Verbesserung gehört vom Preis abgezogen.
+kompaksiyon|T|Verdichten Sie in dünnen Lagen und prüfen Sie. Dick eingebaute Auffüllung setzt sich und wird zur Deckenreparatur.
+hafriyat|T|Verwenden Sie geeigneten Aushub als Auffüllung. Abfuhr und Deponie sinken doppelt.
+drenaj|T|Bauen Sie die Dränage mit der Abdichtung. Ein eigener Graben kostet wieder Aushub und Verbau.
+reglaj|T|Planieren Sie mit Laser. Jeder Zentimeter Schotter und Beton zu viel kostet direkt.
+bohcalama|T|Planen Sie wenige Bahnenstöße. Jeder Stoß ist Arbeit und Leckrisiko.
+aderans|T|Reinigen Sie rostige oder verschmutzte Stäbe vor dem Betonieren. Sanierungen wegen schwachen Verbunds kosten weit mehr als 30 Minuten Reinigung.
+avan-proje|T|Treffen Sie große Entscheidungen im Vorentwurf. Dann bleiben Änderungen auf Papier, später wird abgebrochen.
+basinc-testi|T|Drücken Sie die Leitungen ab, bevor Sie schließen. Ein Leck unter Belägen kostet 10-mal mehr.
+beton-pompasi|T|Buchen Sie die Pumpe nach Plan. Eine wartende Pumpe rechnet stundenweise ab.
+cati-egimi|T|Wählen Sie die Neigung nach dem Belag. Zu steil heißt mehr Fläche, zu flach Wasserprobleme.
+cift-cam|T|Wählen Sie die Verglasung nach Himmelsrichtung. Norden verliert Wärme, Süden gewinnt Sonne; eine Lösung für alles ist teuer.
+derz-dolgu|T|Berechnen Sie Fugenbreite und Format zusammen. Blind gekaufte Säcke bleiben übrig oder wechseln die Farbcharge.
+donati-tahvili|T|Vorrätige Durchmesser vermeiden Lieferwarten. Ein Austausch ohne viel Mehrfläche spart Zeit und Stahl.
+enerji-kimlik-belgesi|T|Zielen Sie in der Planung auf die Energieklasse. Spätere Dämm- oder Glaswechsel kosten mehr als eine Zeile im Entwurf.
+helikopter-perdahi|T|Streuen Sie die Hartstoffschicht am Betoniertag ein. Epoxid oder Erneuerung sind später ein zweiter Auftrag.
+is-bitirme-belgesi|T|Holen Sie die Fertigstellungsbescheinigung gleich nach der vorläufigen Abnahme. Verzug kann die nächste Ausschreibung kosten.
+isi-koprusu|T|Unterbrechen Sie Wärmebrücken an Balkonen und Deckenrändern. Schimmel und Anstrich bezahlt man sonst jeden Winter.
+kacak-akim-rolesi|T|Trennen Sie die Stromkreise. Löst ein Schalter das ganze Haus aus, kostet das Service und Zeit.
+kalip-yagi|T|Tragen Sie Schalöl dünn und gleichmäßig auf. Zu viel kostet Geld und bringt Flecken und schlechte Putzhaftung.
+kolektor|T|Setzen Sie den Verteiler in die Wohnungsmitte. Kurze Leitungen sparen Material und Pumpenstrom.
+kor-kasa|T|Setzen Sie die Blindzarge vor dem Putz maßgenau. Ein falsches Maß führt zu Sondertüren und Ausbau.
+korkuluk|T|Legen Sie Geländermaße von Beginn an nach Vorschrift fest. Ein abgelehntes Geländer wird neu gebaut.
+linye-sorti|T|Zeichnen Sie Steckdosen und Leuchten in den Möblierungsplan. Spätere Schlitze sind teurer als Kabel.
+mahya|T|Bestellen Sie Firstziegel nach Neigung und Maß. Ein wegen Leck geöffnetes Dach ist die teuerste Reparatur.
+mertek-asik|T|Wählen Sie Abstände nach der Spannweite des Belags. Zu enge Konstruktion verschwendet Holz oder Stahl.
+osb|T|Verlegen Sie Platten nach Zuschnittplan. Ein auf 122×244 gezeichnetes Raster senkt den Verschnitt deutlich.
+pis-su-egimi|T|Berechnen Sie das Gefälle vor dem Betonieren. Späteres Stemmen oder Rückstau wird teuer.
+plywood|T|Versiegeln Sie Schalungskanten und ölen Sie die Platten. Mehr Einsätze senken den Preis je Platte.
+rogar|T|Legen Sie Schachthöhen fest, bevor der Belag fertig ist. Anheben oder Absenken erfordert neuen Belag.
+rotre|T|Schneiden Sie die Fugen rechtzeitig. Eine wild gerissene Fläche zu reparieren ist teurer als ein paar Meter Schnitt.
+saha-betonu|T|Bemessen Sie die Dicke nach Last und verdichten Sie gleichmäßig. 2 cm mehr auf 1.000 m² sind 20 m³.
+sehpa-donatisi|T|Fertigen Sie Abstandsböcke aus Reststücken. Aus Verschnitt wird ein nützliches Teil.
+self-leveling|T|Schleifen und kehren Sie den Boden und messen Sie die Dicke. Dicker Verlaufsmörtel ist das teuerste Ausgleichsmaterial.
+su-tutucu-bant|T|Setzen Sie das Fugenband im ersten Betonierabschnitt richtig. Späteres Verpressen kostet ein Vielfaches.
+supurgelik|T|Montieren Sie Sockelleisten nach dem Anstrich und mit Fertigecken. Weniger Zuschnitt und Ausbesserung.
+teleskopik-dikme|T|Bestimmen Sie die Stützenzahl rechnerisch und halten Sie sie nicht länger gemietet. Nicht ausgeschalte Flächen kosten täglich.
+temel-vizesi|T|Melden Sie die Fundamentabnahme rechtzeitig an. Wartende Arbeiten lassen Kolonne und Kran stillstehen.
+tie-rod|T|Wählen Sie den Ankerabstand nach der Tabelle des Schalungsherstellers. Zu wenige bauchen die Schalung aus, zu viele heißen Löcher schließen.
+u-degeri|T|Vergleichen Sie U-Werte, nicht Plattendicken. Prüfen Sie, ob eine günstigere Schicht denselben Wert erreicht.
+yagmur-olugu|T|Bemessen Sie Rinnen und Fallrohre nach der Dachfläche. Überlauf schadet Fassade, Anstrich und Fundament.
+yerden-isitma|T|Legen Sie den Rohrabstand aus der Heizlastberechnung fest. Unnötig dicht verlegt kostet Material und Pumpenleistung.
+yuzer-sap|T|Verlegen Sie Trittschall- und Wärmedämmung lückenlos mit Randstreifen. Eine Reparatur heißt, den ganzen Estrich auszubrechen.
+y:alci-siva-ve-boya-sirasi|P|Leuchten Sie vor dem Streichen flach an der Wand entlang. Was bei Tageslicht eben wirkt, zeigt sofort Wellen, die sich vor der Grundierung leicht beheben lassen.
+y:alci-siva-ve-boya-sirasi|T|Bestellen Sie Säcke nach dem Wandaufmaß, nicht nach der Wohnungszahl. Eine Liste ohne Tür- und Fensterabzug bringt in jedem Geschoss zu viel Material.
+y:alci-siva-ve-boya-sirasi|O|Legen Sie eine maximale Putzdicke im Nachunternehmervertrag fest, damit klar ist, wer dicken Putz auf schiefen Wänden bezahlt.
+y:asrs-depo-maliyetini-ne-belirler|T|Prüfen Sie zuerst eine Variante mit weniger Gängen bei gleicher Kapazität. Jeder Gang ist eine Zeile für Gerät, Schiene und Software; Regalhöhe kann ihn ersetzen, wenn Boden und Halle es erlauben.
+y:asrs-depo-maliyetini-ne-belirler|O|Gleichen Sie Angebote Position für Position in einer Tabelle an. Ohne Angabe zu Sprinkler, Ebenheit, Stromversorgung und Integration sind Summen nicht vergleichbar.
+y:asrs-depo-maliyetini-ne-belirler|P|Frieren Sie Palettenmaß und Gewichtsklassen vor der Anfrage ein. Eine später größere Palette ändert alles von der Platzzahl bis zum Trägerquerschnitt.
+y:asrs-mekikli-depo|T|Wählen Sie die Kanaltiefe nach der tatsächlichen Palettenzahl je Artikel. Leere Kanalplätze fressen den Flächen- und Baukostengewinn wieder auf.
+y:asrs-mekikli-depo|S|Staub und Palettensplitter auf der Shuttleschiene stoppen das System. Legen Sie vor dem Betrieb schriftlich Annahmekriterien für Paletten fest.
+y:asrs-mekikli-depo|O|Messen Sie bei der Abnahme auch das Szenario mit dem tiefsten Kanal; Mittelwerte beschreiben die Spitzenstunde nicht.
+y:asrs-mini-load|T|Reduzieren Sie die Behältergrößen auf 2 oder 3 Typen. Weniger Typen heißt weniger Leerraum, kleineres Regal und einfacheres Lastaufnahmemittel.
+y:asrs-mini-load|O|Rechnen Sie die geforderte Leistung in Zeilen je Stunde um und verlangen Sie danach die Gerätezahl; nur Platzzahlen reichen für ein Angebot nicht.
+y:asrs-mini-load|P|Testen Sie Behälterboden und Randform mit Mustern. Ein durchbiegender Behälter steht am häufigsten auf der Förderstrecke.
+y:asrs-nedir|T|Messen Sie vor der Entscheidung 3 Monate Sortiment und Ein- und Ausgänge. Ein überdimensioniertes System läuft jahrelang leer.
+y:asrs-nedir|P|Planen Sie Halle, Regal und Gerät mit einem Team. Kommen Bodenebenheit oder Löschleitungen spät, bricht das Lager an der teuersten Stelle.
+y:asrs-nedir|S|Bei der Montage kostet fehlendes Material am meisten Zeit. Verlangen Sie die Lieferliste gangweise in Montagereihenfolge.
+y:asrs-palet-istif-makineli|T|Legen Sie die Gerätezahl nach der akzeptablen Wartezeit in der Spitze fest, nicht nach der Spitze selbst. Etwas Verzug zu dulden kann ein Gerät sparen.
+y:asrs-palet-istif-makineli|O|Fordern Sie mit dem Angebot die Toleranzen für Schienenlage und Ebenheit; sie gehen in die Bodenausschreibung ein.
+y:asrs-palet-istif-makineli|S|Stellen Sie den ersten Gang fertig und nehmen Sie ihn vor den anderen in Betrieb. Ein Montagefehler aus 1 Gang wiederholt sich dann nicht in 6.
+y:asrs-raf-tasiyicili-depo|T|Trägt das Regal das Gebäude, entfällt ein Teil des Stahlbaus. Das gelingt nur, wenn Fassaden-, Dach- und Erdbebenlasten von Beginn an in der Regalstatik sind.
+y:asrs-raf-tasiyicili-depo|P|Setzen Sie Ankerbolzen mit Schablone und messen Sie vor dem Betonieren. Regale werden auf Millimeter montiert, Fundamente auf Zentimeter gebaut.
+y:asrs-raf-tasiyicili-depo|O|Lassen Sie sich Lastkombinationen und Annahmen schriftlich geben; wird die Palette später schwerer, steht dort, was noch trägt.
+y:asrs-standartlari-fem-en-rehberi|O|Nennen Sie Normen mit Jahr und Ausgabe. „Nach FEM“ allein sagt nicht, welche Berechnung gemeint ist.
+y:asrs-standartlari-fem-en-rehberi|T|Verlangen Sie keine schärfere Leistungsklasse als nötig. Jede höhere Klasse hat ihren Preis bei Gerät und Boden.
+y:asrs-standartlari-fem-en-rehberi|P|Halten Sie Last und Zyklenzahl des Abnahmetests vor der Unterschrift tabellarisch fest. Ein später definierter Test heißt Streit.
+y:asrs-tepsili-depo|T|Ordnen Sie Tablare nach Nutzungshäufigkeit. Mit Schnelldrehern vorn leisten weniger Geräte dieselbe Arbeit.
+y:asrs-tepsili-depo|S|Schwere Teile gehören nach unten. Ein überladenes Tablar stoppt das System und ruft den Service.
+y:asrs-tepsili-depo|O|Erstellen Sie die Teileliste mit Maßen und Gewichten; ohne sie ist die Tablargröße geraten.
+y:asrs-testinde-durus-kaydi|O|Lassen Sie Störungscodes und Verantwortliche vor dem Test auf 1 Seite unterzeichnen. Eine später geschriebene Liste bindet niemanden.
+y:asrs-testinde-durus-kaydi|P|Notieren Sie bei jedem Stopp Uhrzeit, Gang, Auftragsnummer und Foto. Die abends erinnerten 15 Minuten waren oft 25.
+y:asrs-testinde-durus-kaydi|T|Vermeiden Sie eine Wiederholung des Tests. Beginnt er ohne bereitstehende Paletten und Bediener, zahlen Sie Team und Gerät 2-mal.
+y:asrs-yatirimi-geri-donus-suresi|T|Der große Gewinn liegt oft bei der Fläche, nicht beim Personal. Fließen Anbau oder Lagermiete ein, kann sich die Amortisation verkürzen.
+y:asrs-yatirimi-geri-donus-suresi|O|Halten Sie jede Eingabe mit Quelle fest und vergleichen Sie nach 1 Jahr mit den Istwerten; das ist die beste Basis für die nächste Investition.
+y:asrs-yatirimi-geri-donus-suresi|H|Nur mit Lohnkosten zu rechnen. Ohne Wartung, Softwarelizenz, Ersatzteile und Strom wirkt die Amortisation kürzer als sie ist.
+y:banyo-su-yalitimi-nasil-yapilir|P|Betten Sie das Dichtband um Ablauf und Ecken in die erste Lage ein. Die meisten Lecks beginnen an diesen Anschlüssen, nicht in der Fläche.
+y:banyo-su-yalitimi-nasil-yapilir|T|Lassen Sie den 24-Stunden-Wassertest nicht aus. Ein Anruf aus der Wohnung darunter nach dem Fliesen kostet ein Vielfaches.
+y:banyo-su-yalitimi-nasil-yapilir|O|Halten Sie den Testtag im Fotoprotokoll fest; bei Lecks nach der Übergabe schaut man zuerst dorthin.
+y:beton-dokumu-oncesi-kontrol-listesi|S|Gehen Sie die Liste am Vortag durch, nicht am Betoniermorgen. Was morgens fehlt, wird mit dem Mischer am Tor repariert.
+y:beton-dokumu-oncesi-kontrol-listesi|T|Bestellen Sie nach Volumen plus 2–3 % und halten Sie eine kleine Verwendung für den Rest bereit. Verkippter Beton wird bezahlt, gebrochen und entsorgt.
+y:beton-dokumu-oncesi-kontrol-listesi|O|Legen Sie das unterschriebene Formular mit Lieferscheinen und Probennummern ab; spätere Fragen klärt ein Ordner.
+y:bim-ile-metraj-ve-5d-maliyet|T|Nutzen Sie das Modell zuerst für Kollisionen, nicht für Mengen. Jede vor der Baustelle gelöste Kollision spart Abbruch und Nacharbeit.
+y:bim-ile-metraj-ve-5d-maliyet|O|Richten Sie das Codesystem zwischen Modellmengen und Kostenzeilen zu Beginn ein; später dauert die Zuordnung Wochen.
+y:bim-ile-metraj-ve-5d-maliyet|P|Stellen Sie je Revision alte und neue Mengen auf ein Differenzblatt. Die Differenz zu lesen beschleunigt die Entscheidung.
+y:birim-fiyat-analizi-nasil-yapilir|T|Finden Sie die Zeile, die den Preis am stärksten bewegt, meist Leistung oder Hauptmaterial, und verhandeln und verbessern Sie dort.
+y:birim-fiyat-analizi-nasil-yapilir|O|Notieren Sie Preisdatum und Angebotsquelle unter der Kalkulation; so ist in 6 Monaten klar, welche Zeile zu aktualisieren ist.
+y:birim-fiyat-analizi-nasil-yapilir|S|Messen Sie die Tagesleistung mindestens 1 Woche, nicht 1 Tag. Der erste Tag ist Lernen, der letzte Aufräumen.
+y:bodrum-su-yalitimi-ve-drenaj|P|Verfüllen Sie erst nach den Schutzplatten und lagenweise. Ein vom Bagger geschobener Stein kann die Bahn unbemerkt durchstoßen.
+y:bodrum-su-yalitimi-ve-drenaj|T|Einmal richtig von außen abzudichten ist weit günstiger, als Wasser später von innen zu verpressen.
+y:bodrum-su-yalitimi-ve-drenaj|O|Tragen Sie Dränkoten und Spülschächte in den Bestandsplan ein; bei Verstopfung wissen Sie, wo zu öffnen ist.
+y:cati-cesitleri-ve-egim-hesabi|T|Halten Sie die Dachform schlicht. Mehr Kehlen, Grate und Knicke erhöhen Ziegelverschnitt, Bleche und Arbeit.
+y:cati-cesitleri-ve-egim-hesabi|P|Gießen Sie vor der Eindeckung Wasser aufs Dach und schauen Sie darunter. Ein Riss in der Bahn wird jetzt geklebt, später das Dach geöffnet.
+y:cati-cesitleri-ve-egim-hesabi|O|Rechnen Sie die Dachfläche mit Neigungsfaktor; eine Bestellung nach Grundfläche reicht nie.
+y:daire-teslim-alirken-kontrol-listesi|P|Gehen Sie bei Tageslicht mit Ladegerät, kleiner Wasserwaage und einer Münze. Steckdosen, Gefälle und hohle Fliesen prüft man in 3 Minuten.
+y:daire-teslim-alirken-kontrol-listesi|T|Lassen Sie Mängel bei der Übergabe aufschreiben. Später liegt der Beweis bei Ihnen und die Reparatur zahlen oft Sie selbst.
+y:daire-teslim-alirken-kontrol-listesi|O|Jeder Eintrag braucht Ort, Foto und Behebungstermin; „es gibt Mängel“ bindet nichts.
+y:demir-kontrolu-nasil-yapilir|S|Verschieben Sie die Prüfung nicht auf den Betoniermorgen. Einen halben Tag vor dem Schalen lassen sich fehlende Bügel ergänzen; mit der Pumpe am Tor bleibt nur Streit.
+y:demir-kontrolu-nasil-yapilir|T|Lassen Sie die Zuschnittliste auf 12-m-Stäbe optimieren. Ist festgehalten, wohin jedes Reststück geht, sinkt der Verschnitt sichtbar; bei 1.000 t sind 1 % 10 t Stahl.
+y:demir-kontrolu-nasil-yapilir|O|Ändern Sie Durchmesser nicht auf Zuruf. Tragen Sie die Freigabe als Revision in den Plan ein, sonst passt das theoretische Gewicht nicht zur Baustelle.
+y:depo-raf-sistemleri-cesitleri|T|Wählen Sie das Regal nach dem Sortiment, nicht nach dem Spitzentag. Doppeltiefe spart nur Fläche bei vielen Paletten je Artikel, sonst arbeitet der Stapler doppelt.
+y:depo-raf-sistemleri-cesitleri|O|Lassen Sie Paletten-, Stapler- und Regalmaße in einer Tabelle freigeben. Die Gangbreite ergibt sich aus diesen 3.
+y:depo-raf-sistemleri-cesitleri|P|Messen Sie die Bodenebenheit vor der Regalbestellung. Späteres Schleifen verschiebt die Montage um Wochen.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|T|Ein nach altem Plan gebautes Teil kostet mehr als ein Monat Dokumentenlenkung. Eine aktuelle Verteilerliste ist die billigste Versicherung.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|S|Datum und Revision müssen auf Baustellenplänen sichtbar sein, auch auf dem gefalteten in der Maurertasche.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|P|Übergeben Sie die neue Revision und nehmen Sie die alte im selben Moment zurück. Die „später“ eingesammelte Kopie wird nie eingesammelt.
+y:duvar-nasil-orulur|P|Setzen Sie die erste Schicht mit Laser und Schnur. 1 cm Abweichung unten wird bis zur Decke im Putz ausgeglichen.
+y:duvar-nasil-orulur|T|Legen Sie Tür- und Fensteröffnungen nach dem Steinraster fest. Weniger Schnitte, weniger Verschnitt, schnelleres Mauern.
+y:duvar-nasil-orulur|O|Schreiben Sie die Abzugsregel für Öffnungen in den Vertrag; dieselbe Wand kann 2 verschiedene m² ergeben.
+y:ek-is-ve-yeni-birim-fiyat|T|Suchen Sie vor einem neuen Preis nach ähnlichen Positionen im Vertrag. Eine passende verkürzt die Verhandlung und beschleunigt die Zahlung.
+y:ek-is-ve-yeni-birim-fiyat|P|Bestätigen Sie die Anweisung noch am selben Tag schriftlich. Was am Telefon „machen Sie“ hieß, wird bei der Abrechnung zu „wir haben nicht bestellt“.
+y:ek-is-ve-yeni-birim-fiyat|S|Fotografieren Sie Zusatzarbeit vorher und nachher aus gleichem Winkel; bei verdeckten Leistungen sind diese 2 Fotos der einzige Beweis.
+y:eksik-parca-ve-raf-modulu|T|Lassen Sie die Kolonne nicht warten: Umplanen auf einen offenen Gang ist oft günstiger als Sonderfracht und Überstunden.
+y:eksik-parca-ve-raf-modulu|O|Verschlüsseln Sie in der Materialliste, welches Modul jedes Teil braucht; so sieht man sofort, was eine fehlende Schraube stoppt.
+y:eksik-parca-ve-raf-modulu|S|Zählen und wiegen Sie die Kisten bei Anlieferung. Ein nach 2 Montagetagen entdeckter Fehlbestand sind 2 Tage Warten.
+y:endustriyel-zemin-betonu|P|Schneiden Sie die Fugen zum ersten geeigneten Zeitpunkt nach dem Betonieren. Spät geschnittene Böden wählen ihren Riss selbst.
+y:endustriyel-zemin-betonu|T|Schreiben Sie die Ebenheitsklasse nach Bedarf vor. Im schmalgängigen Automatiklager ist eine hohe Klasse Pflicht, sonst unnötige Kosten.
+y:endustriyel-zemin-betonu|O|Geben Sie dem Bodenplaner die Regalstützenlasten schriftlich; die Dicke richtet sich nach Last, nicht nach Schätzung.
+y:ev-elektrik-ve-su-tesisati|T|Legen Sie die Möblierung vor dem Schlitzen fest. Eine später versetzte Dose kostet Stemmen, Putz und Anstrich, 3-mal.
+y:ev-elektrik-ve-su-tesisati|P|Fotografieren Sie alle Rohr- und Kabelwege mit Maßband vor dem Schließen; dann wissen Sie, wo man nicht bohren darf.
+y:ev-elektrik-ve-su-tesisati|O|Tragen Sie Druckprüfung mit Datum und Dauer ins Protokoll ein; im Gewährleistungsstreit ist das der einzige Beleg.
+y:ev-yapim-asamalari|T|Vor der Gründung spart man am meisten: Gutachten, einfacher Grundriss und klare Leistungsbeschreibung. Änderungen nach Baubeginn kosten immer mehr.
+y:ev-yapim-asamalari|P|Zahlen Sie erst nach Fotos und Aufmaß der fertigen Leistung. Läuft das Geld voraus, sinkt das Tempo.
+y:ev-yapim-asamalari|O|Hängen Sie die Marken- und Typenliste an den Vertrag; „erste Qualität“ ist keine Beschreibung.
+y:fat-ve-sat-tekrar-test|T|Wiederholen Sie nicht auf der Baustelle, was im Werk bewiesen ist; ist die Änderungsfrage beantwortet, wird der Umfang kleiner und die Inbetriebnahme kürzer.
+y:fat-ve-sat-tekrar-test|O|Verfolgen Sie offene FAT-Punkte mit Termin in einer Liste vor dem SAT.
+y:fat-ve-sat-tekrar-test|P|Halten Sie Paletten, Last und Bediener am Vortag bereit; ein wartendes Testteam ist das teuerste Warten.
+y:fiyat-farki-nasil-hesaplanir|T|Rechnen Sie jede Abrechnung mit derselben Vorlage und lassen Sie eine Kontrollzelle. Falscher Monat oder Index erzeugt bei großen Summen schwer korrigierbare Differenzen.
+y:fiyat-farki-nasil-hesaplanir|O|Legen Sie Indexwerte mit Quelle und Abrufdatum ab, damit der Prüfer dieselbe Tabelle findet.
+y:fiyat-farki-nasil-hesaplanir|P|Übernehmen Sie den Basismonat einmal aus dem Vertrag und sperren Sie ihn oben. Zelle für Zelle getippte Monate sind die erste Fehlerquelle.
+y:gunluk-santiye-raporu-nasil-yazilir|T|Schreiben Sie Wartezeiten mit Ursache auf. Diese Zeilen sind das billigste Dokument für Ihre Termin- und Kostenansprüche.
+y:gunluk-santiye-raporu-nasil-yazilir|S|Füllen Sie den Bericht vor Feierabend auf der Baustelle aus; die im Büro erinnerte Zahl ist oft die von gestern.
+y:gunluk-santiye-raporu-nasil-yazilir|O|Notieren Sie je Nachunternehmer Personen, Arbeit und Ort; Leistungs- und Abrechnungskontrolle kommen aus derselben Zeile.
+y:hakedis-hazirlarken-yapilan-7-hata|T|Geben Sie den Entwurf 3 Tage vor dem Stichtag heraus. Eine zurückgehende Akte kostet dann 1 Tag statt 1 Monat.
+y:hakedis-hazirlarken-yapilan-7-hata|P|Messen Sie mit dem Prüfer gemeinsam und unterschreiben Sie am selben Tag; unterschriebene Mengen werden nicht bestritten.
+y:hakedis-hazirlarken-yapilan-7-hata|O|Halten Sie vorher, diese Periode und gesamt neben jeder Position offen; so finden Sie Fehler am schnellsten.
+y:hakedis-ingilizce-karsiligi|O|Verwenden Sie den englischen Begriff exakt wie im Vertrag definiert; ein Synonym öffnet neue Auslegung.
+y:hakedis-ingilizce-karsiligi|T|Benennen Sie das fristauslösende Dokument richtig. Ein falscher Name verschiebt den Fristbeginn.
+y:hakedis-ingilizce-karsiligi|P|Schreiben Sie Nummer und Zeitraum in die Betreffzeile; eine auffindbare E-Mail ist der halbe Beweis.
+y:hakedis-nedir|T|Planen Sie Abzüge und Anzahlungsverrechnung von Anfang an ein. Wer auf den Bruttobetrag baut, lebt bis zum Netto auf Kredit.
+y:hakedis-nedir|P|Trennen Sie erbracht, freigegeben und bezahlt. Mit 3 Spalten fragt niemand, wofür das Geld ist.
+y:hakedis-nedir|O|Speichern Sie jede Periodenübersicht gesperrt als PDF; nachträgliche Änderungen zerstören Vertrauen.
+y:hakedis-ve-tahsilat-tarihleri|T|Berechnen Sie die Finanzierungskosten jedes Verzugstags. Steht die Zahl da, wird die Freigabe erstaunlich schneller.
+y:hakedis-ve-tahsilat-tarihleri|O|Verfolgen Sie Freigabe- und Zahltermine in einer Tabelle; so sieht man, wo es hängt und wen man anruft.
+y:hakedis-ve-tahsilat-tarihleri|P|Lassen Sie den Fristbeginn schriftlich bestätigen. Eine nicht bestätigte Rechnung hat keine laufende Frist.
+y:is-programi-ve-kritik-yol|T|Geben Sie Beschleunigungsgeld nur dem kritischen Weg. Überstunden anderswo ziehen die Übergabe keinen Tag vor.
+y:is-programi-ve-kritik-yol|S|Besprechen Sie wöchentlich nur die Hindernisse der nächsten 3 Wochen; der Gesamtplan hängt, der Kurzplan geht auf die Baustelle.
+y:is-programi-ve-kritik-yol|O|Behalten Sie den Basisplan und berichten Sie jede Änderung dagegen; ein still geänderter Plan verbirgt Verzug.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|T|Verwenden Sie den amtlichen Wert nicht fürs Budget. Ein Aufmaß zeigt zu viel oder zu wenig Budget von Anfang an.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|O|Listen Sie zeilenweise auf, was enthalten ist; die Differenz zweier Zahlen ist oft eine Umfangsdifferenz.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|P|Definieren Sie „Rohbau“ beim Anfragen: wer stellt Gerüst, Schalung, Pumpe und Transport?
+y:kalip-metraji-iki-olcum-kurali|T|Legen Sie die Aufmaßregel vor der Vergabe im Vertrag fest. 2 Regeln ergeben am selben Bau große m²-Abweichungen, und Sie zahlen sie.
+y:kalip-metraji-iki-olcum-kurali|O|Zeigen Sie Öffnungen, Anschlüsse und Kreuzungen mit Beispiel auf der ersten Seite.
+y:kalip-metraji-iki-olcum-kurali|P|Messen Sie das erste Geschoss mit beiden Teams und klären Sie die Differenz; im 20. Geschoss wurde sie 20-mal bezahlt.
+y:kazanilmis-deger-analizi|T|Öffnen Sie das Paket im Monat, in dem der CPI fällt, und notieren Sie die Ursache. Früh handeln verkleinert die Überschreitung.
+y:kazanilmis-deger-analizi|S|Zählen Sie den Fortschritt auf der Baustelle; die „zu 90 % fertige“ Arbeit braucht für die letzten 10 % am längsten.
+y:kazanilmis-deger-analizi|O|Berichten Sie je Paket; ein Gesamtindex kann einen schwachen Nachunternehmer verbergen.
+y:kesin-hesap-ve-kabul-sureci|T|Schließen Sie offene Posten monatlich. Unbewiesene Leistung ist am Ende Ihr Verlust.
+y:kesin-hesap-ve-kabul-sureci|P|Sammeln Sie Baustellenmaße für das Schlussaufmaß mit Datum und Unterschrift; aus dem Gedächtnis entsteht keine Schlussrechnung.
+y:kesin-hesap-ve-kabul-sureci|O|Tragen Sie die Rückgabebedingung der Sicherheit in den Kalender ein; vergessene Urkunden kosten Provision.
+y:laminat-mi-lamine-parke-mi|T|Wählen Sie die Klasse passend zum Raum, nicht die höchste. Objektbelag im Schlafzimmer ist verschwendetes Geld.
+y:laminat-mi-lamine-parke-mi|P|Lagern Sie Pakete mindestens 48 Stunden im Raum; zu früh verlegte Böden wölben sich.
+y:laminat-mi-lamine-parke-mi|S|Messen Sie vor dem Verlegen die Estrichfeuchte. Was trocken aussieht, sagt das Messgerät oft anders.
+y:mantolama-nasil-yapilir|T|Erledigen Sie mit dem Gerüst auch Fensterbänke, Rinnen und Anstrich. Ein zweites Gerüst ist teuer.
+y:mantolama-nasil-yapilir|P|Versetzen Sie die Platten und schneiden Sie an Fensterecken L-Stücke; durchgehende Fugen reißen im Putz.
+y:mantolama-nasil-yapilir|O|Legen Sie die Dicke per Berechnung fest; verlangen Sie einen Ziel-U-Wert statt „5-cm-Platte“.
+y:metraj-cikarirken-dogruluk|T|Lassen Sie die 10 teuersten Positionen von einer 2. Person messen; wenig Mehraufwand fängt große Bestellfehler.
+y:metraj-cikarirken-dogruluk|P|Markieren Sie Gemessenes farbig im Plan und notieren Sie die Farbe im Blatt; Vergessenes und Doppeltes fällt auf.
+y:metraj-cikarirken-dogruluk|S|Prüfen Sie zweifelhafte Maße vor Ort; der Unterschied zwischen Plan und Ausführung wird bei der Abrechnung zu Geld.
+y:montaj-teklifi-karsilastirma|T|Der niedrigste Tonnenpreis kann mit Kran, Gerüst, Wartezeit und Nachtschichten der teuerste werden. Vergleichen Sie montierte Gesamtkosten.
+y:montaj-teklifi-karsilastirma|O|Lassen Sie alle Bieter dieselbe leere Tabelle ausfüllen; so sehen Sie Umfangslücken Zeile für Zeile.
+y:montaj-teklifi-karsilastirma|P|Gehen Sie die Baustelle mit dem Bieter ab; Zufahrt und Materialfluss versteht man vor Ort, nicht auf Papier.
+y:nakit-akisi-ve-s-egrisi|T|Stimmen Sie Zahlungen auf den Zahlungseingang ab. Die Lücke per Kredit zu schließen frisst still die Marge.
+y:nakit-akisi-ve-s-egrisi|O|Stellen Sie geplante und tatsächliche Zahlungseingänge monatlich nebeneinander; hält die Abweichung 2 Monate an, lesen Sie den Plan neu.
+y:nakit-akisi-ve-s-egrisi|P|Nehmen Sie keinen Auftrag, ohne die Verrechnungsquote der Anzahlung in die Liquiditätstabelle zu setzen; eine kleine Quote wiegt in den letzten Monaten viel.
+y:pvc-mi-aluminyum-pencere-mi|T|Halten Sie Rahmenfarbe und Glas in allen Wohnungen gleich. Ein Typ senkt den Preis und beschleunigt die Lieferung.
+y:pvc-mi-aluminyum-pencere-mi|P|Verlangen Sie dreischichtigen Anschluss mit Band, nicht nur Schaum; ein undichtes Fenster heißt Wandsanierung.
+y:pvc-mi-aluminyum-pencere-mi|S|Messen Sie erst, wenn Putz- und Fensterbankhöhen feststehen; nach Planmaß gefertigte Rahmen passen nicht.
+y:santiye-envanter-takibi|T|Verlorenes Material ist unsichtbarer Gewinn. Wöchentlicher Abgleich von Eingang, Verbrauch und Lager senkt Nachbestellungen und Frachten.
+y:santiye-envanter-takibi|P|Beschriften Sie Regale und Lagerplätze; was man nicht findet, wird neu bestellt.
+y:santiye-envanter-takibi|O|Buchen Sie Lieferscheine mit Unterschrift am selben Tag; spätere Zuordnung wird angezweifelt.
+y:santiye-kurulumu-nasil-yapilir|T|Wählen Sie Kran- und Lagerplatz nach Transportweg. Material 2-mal anfassen ist eine versteckte Lohnrechnung.
+y:santiye-kurulumu-nasil-yapilir|P|Hängen Sie am ersten Tag den Baustelleneinrichtungsplan aus; weiß jeder Nachunternehmer, wohin, bleibt es ordentlich.
+y:santiye-kurulumu-nasil-yapilir|O|Kalkulieren Sie die Einrichtung samt Dauer; ein gemieteter Container kann über 18 Monate teurer als ein gekaufter sein.
+y:santiye-sefi-nedir|T|Ein 15-Minuten-Rundgang am Morgen verhindert Wartezeiten den ganzen Tag. Material und Arbeitsflächen prüft man in der ersten Runde.
+y:santiye-sefi-nedir|S|Halten Sie mündliche Anweisungen am Abend schriftlich fest; wer was verlangt hat, ist dann schnell geklärt.
+y:santiye-sefi-nedir|O|Führen Sie amtliche Bücher und Berichte täglich; wöchentlich ausgefüllte sind unzuverlässig.
+y:santiye-taseron-yonetim-proseduru|T|Wählen Sie Nachunternehmer nach Gesamtkosten: Ein niedriger Preis kann als Mahnungen und Rückbau zurückkehren.
+y:santiye-taseron-yonetim-proseduru|P|Lassen Sie in Woche 1 ein kleines Teil als Muster freigeben; Qualität erklärt dieses Teil, nicht Worte.
+y:santiye-taseron-yonetim-proseduru|O|Verbinden Sie jeden Abzug mit Protokoll und Vertragsklausel; unbegründete kommen zurück.
+y:sap-kac-cm-kac-gunde-kurur|T|Legen Sie die Estrichdicke nach Höhenaufnahme fest. Ohne Messen verlegter Estrich heißt in manchen Räumen Mehrmaterial und Last.
+y:sap-kac-cm-kac-gunde-kurur|P|Reißen Sie die Fenster nicht zum Trocknen weit auf; schnelles Trocknen reißt. Halten Sie ihn anfangs feucht.
+y:sap-kac-cm-kac-gunde-kurur|S|Messen Sie vor dem Belag die Feuchte; die Messung entscheidet, nicht der Kalender.
+y:seramik-nasil-dosenir|T|Planen Sie die Verlegung erst auf Papier. Lassen sich Reststücke im zweiten Raum nutzen, sinkt der Verschnitt deutlich.
+y:seramik-nasil-dosenir|P|Beginnen Sie die erste Reihe an der sichtbarsten Wand mit ganzen Fliesen; Zuschnitte kommen hinter die Tür.
+y:seramik-nasil-dosenir|O|Bestellen Sie aus einer Charge mit 5–10 % Reserve; später gekaufte Kartons können im Ton abweichen.
+y:sicak-ve-soguk-havada-beton|T|Bei Kälte sind Heizung und Abdeckung immer billiger, als gefrorenen Beton abzubrechen.
+y:sicak-ve-soguk-havada-beton|S|Prüfen Sie am Vorabend den Wetterbericht; an heißen Tagen früh, an kalten gegen Mittag betonieren.
+y:sicak-ve-soguk-havada-beton|O|Protokollieren Sie Luft- und Betontemperatur und Nachbehandlung; das wird später zuerst gefragt.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|T|1 Stunde Leistungsprüfung vor der Unterschrift verhindert monatelange Nachtragsstreitigkeiten. Die billigste Einsparung überhaupt.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|P|Verwandeln Sie jeden vagen Satz in „wer, wann, wie gemessen“.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|S|Hängen Sie ein Musterabrechnungsblatt an den Vertrag, damit beide sehen, wie gezahlt wird.
+y:teknik-ofis-nedir|T|Das Baubüro verdient, indem es Fehler vor der Baustelle stoppt: ein richtiger Plan ist günstiger als eine Woche Abbruch.
+y:teknik-ofis-nedir|S|Einmal pro Woche gehen Büro und Baustelle gemeinsam; Planfehler sieht man vor Ort leichter.
+y:teknik-ofis-nedir|P|Führen Sie die 4 Nachweise je Bauteil in einer Zeile: Plan, Materialfreigabe, Aufmaß, Zahlung.
+y:vinc-beklemesi-ve-ekip|T|Planen Sie den Kran stundenweise. Der Lohn der wartenden Kolonne ist eine unsichtbare Zeile zur Kranmiete.
+y:vinc-beklemesi-ve-ekip|O|Notieren Sie Mannschaft, Stunden und Ursache; Termin- und Kostenansprüche rechnet man daraus.
+y:vinc-beklemesi-ve-ekip|P|Halten Sie kleine kranunabhängige Aufgaben bereit, damit die Kolonne ohne Haken nicht steht.
+y:wms-wcs-plc-palet-izi|T|Suchen Sie den Fehler beim ersten fehlenden Protokolleintrag. Am richtigen Ort anzufangen erspart stundenlanges Warten von 3 Firmen.
+y:wms-wcs-plc-palet-izi|O|Synchronisieren Sie die Uhren der 3 Systeme; abweichende Zeiten zeigen den falschen Schuldigen.
+y:wms-wcs-plc-palet-izi|P|Halten Sie eine Barcode-Identität je Palette von Anfang bis Ende; eine geänderte Nummer reißt die Spur ab.
+y:yapi-yaklasik-birim-maliyetleri-2026|T|Die falsche Gruppe erhöht Gebühren unnötig. Gleichen Sie Nutzung und Merkmale Punkt für Punkt mit der Tabelle ab.
+y:yapi-yaklasik-birim-maliyetleri-2026|S|Prüfen Sie das Jahr der Bekanntmachung; ein Antrag mit dem Vorjahreswert kommt zurück.
+y:yapi-yaklasik-birim-maliyetleri-2026|P|Halten Sie die Gesamtbaufläche wie im Genehmigungsplan; Abweichungen werden hinterfragt.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|T|Gut vorbereitet zur Abnahme zu gehen ist billiger, als die Kolonne wegen Ablehnung zurückzurufen und auf den nächsten Termin zu warten.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|P|Messen Sie vor der Bestellung noch einmal; auf eine Nachlieferung zu warten stoppt die Arbeit.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|O|Halten Sie freigegebene Pläne und Prüflisten in einem Ordner auf der Baustelle, damit nichts gesucht wird.
+y:yerden-isitma-mi-petek-mi|T|Wählen Sie den Kessel nicht ohne Heizlastberechnung; ein zu großer kostet beim Kauf und im Betrieb mehr.
+y:yerden-isitma-mi-petek-mi|P|Fotografieren und messen Sie die Rohre vor dem Belag, damit niemand hineinbohrt.
+y:yerden-isitma-mi-petek-mi|O|Geben Sie Dämmdicke und Belagwiderstand früh in die Berechnung; dickes Parkett senkt die Leistung der Fußbodenheizung.

@@ -1,0 +1,542 @@
+# key|type|text   (P site tip, H common mistake, O office note, T savings, S site note)
+slump|T|Write the consistency on the order and never adjust it with water on site. One rejected or weak truckload costs more than the concrete itself once you add cores, repairs and waiting.
+slump|O|Record the slump with the delivery ticket number on the pour sheet. If a sample fails, that sheet shows which truck went into which element.
+yaklasik-maliyet|T|Look for savings in the 10 most expensive items. A 3% gain on the lines that carry most of the total beats discounts on hundreds of small ones.
+yaklasik-maliyet|O|Deliver the estimate with an assumptions page. If price date, exchange rate and exclusions are written down, the argument 6 months later ends in 1 page.
+kesif|T|Hunt for duplicated lines. The same work listed under both structure and finishes is the easiest saving to catch and costs no effort.
+kesif|O|Tie every quantity line to a drawing number and revision. When a revision arrives you remeasure only the lines linked to that sheet.
+mukayeseli-kesif|T|Present increases and reductions together. Whoever leaves the omitted work off the list keeps paying for work that was removed.
+mukayeseli-kesif|O|Add an instruction, record or drawing number to every change line. A line without evidence is the first one deleted at approval.
+boq|T|Do not price the 5 biggest quantities without measuring them yourself. An error may help or hurt you; knowing which before tender shapes your pricing.
+boq|O|Attach your query list and assumptions to the tender. An ambiguous description turns into a variation dispute after signing.
+birim-fiyat-sozlesme|T|Negotiate the unit prices of the items most likely to change in quantity. Even with the same total, the right line price makes a big difference when the job grows.
+birim-fiyat-sozlesme|O|Put the measurement rule in the contract: are deductions, waste and laps paid or not? Without a rule every payment is a new negotiation.
+goturu-bedel|T|Close the scope gaps before signing. Every later “was that included?” gets answered when your bargaining position is weakest.
+goturu-bedel|O|Attach the drawing list with revision dates. The scope of a lump sum is what is on those sheets.
+fidic|T|Put every event that creates a right to time or cost in the calendar. A 2-page notice sent on time is worth more than a thick claim written later.
+fidic|O|Summarise particular and general conditions side by side in one table. The site team reads the changed periods from there.
+jv|T|Buy common items in one tender. Larger volumes of rebar, concrete and scaffolding lower the price; two partners ordering separately split that leverage.
+jv|O|Write the division of work as an item list. Headings such as “structural works” leave the work in between without an owner.
+teminat|T|Have the guarantee reduced as work progresses. If the contract allows, lowering it after each acceptance cuts bank commission and frees your credit limit.
+teminat|O|Keep guarantees in one table with expiry, amount, bank and release condition. A forgotten letter keeps charging commission on finished work.
+ara-yuz|T|Get openings and anchors in place before concreting. Coring afterwards means machine cost, repair and delay.
+ara-yuz|O|Name one owner per line in the interface matrix. Work with two names is in practice nobody’s.
+metraj|T|Break down take-offs for rebar, concrete and formwork by work zone. Only then can you see which floor the over-order or waste comes from and stop it at the source.
+metraj|O|State the measurement rule on the first page. When two engineers get different results it is usually the rule, not the arithmetic.
+poz|T|Do not price the same work under two different items. If a heavy description is priced while a light solution is built, you lose on every metre.
+poz|O|Add the key words next to the item number: transport, pumping, loading included or not. They make price comparison meaningful.
+birim-fiyat-analizi|T|Update labour in your analysis with your own productivity records. A bid based on book rates either leaves money or loses the tender, and luck decides which.
+birim-fiyat-analizi|O|Keep material, labour and plant on separate lines. When a price changes you update one line instead of rebuilding.
+verim|T|Keeping the crew from waiting is cheaper than adding people. With crane slot, materials and drawings ready, the same crew clearly does more in a day.
+verim|O|Record productivity in man-hours per m² or m³. Headcount alone cannot be compared; a unit record can also feed tenders.
+fire|T|Catch waste at order stage. Layout plans based on module sizes cut offcuts in tiles, drywall and rebar with very little effort.
+fire|O|Compare theoretical quantity with delivered quantity every month. Find the reason for a growing gap that month, not at final account.
+yapi-yaklasik-birim-maliyeti|T|Use this figure for fees and inspection charges, not for your bid. A price from your own take-off can differ enough from the official rate to mean a big loss or overpayment.
+yapi-yaklasik-birim-maliyeti|O|Write the year of the notice and the building class at the top of your calculation.
+5d-bim|T|Resolve clashes in the model. A broken beam opening or rerun pipe on site costs many times an hour of correction in the model.
+5d-bim|O|Tag model elements with item codes. Without them the volume from the model cannot be linked to an estimate line.
+deger-muhendisligi|T|Propose the cheaper way to the same function before design is finished. Choosing the slab, facade and foundation system outweighs every discount on finishes.
+deger-muhendisligi|O|Present each proposal on one page with cost, programme and operating effect. The client wants to see quality is not lost.
+ek-is|T|Price extra work before it starts. After it is done the leverage moves to the other side and the quantity is hard to prove.
+ek-is|O|Number each variation and keep instruction, photos, quantity and price in one folder.
+is-artisi|T|Track increases monthly. Whoever sees the limit coming early can discuss budget or scope before work stops.
+is-artisi|O|Report the increase ratio together with contract price and approved variations.
+hakedis|T|Do not delay your payment application. Every late day is material and labour you are financing yourself.
+hakedis|O|Assemble measurements, photos and summary in the same order. An application that is easy to check gets approved sooner.
+pursantaj|T|Set the weights by real cost. A client who front-loads ends up with a subcontractor out of money at the end of the job.
+pursantaj|O|Keep the weight table with the cost analysis; when challenged you can show where each ratio came from.
+avans|T|Tie the advance to material purchases. Buying early an item expected to rise can gain more than the advance itself.
+avans|O|Show advance recovery on its own line in every certificate with the remaining balance.
+kumulatif|T|Cumulative tracking catches double payment. If the same work was booked twice, it shows the moment totals exceed the contract.
+kumulatif|O|This month should be total done minus previously paid; a hand-typed monthly figure hides errors.
+atasman|T|Measure and sign work the same day it is covered up. Every metre you cannot prove is money for work you did but will not be paid for.
+atasman|O|Write the measurement sheet number on the payment line. You must be able to go from line to document to site.
+yesil-defter|T|Compare booked quantities with orders and deliveries. The gap between what is paid and what arrived is either waste or double entry.
+yesil-defter|O|Give each line a grid, floor and sheet number; a quantity without an address cannot be checked.
+fiyat-farki|T|Order early the inputs that weigh most in the index. For fast-rising materials, stock and delivery date can matter more than the escalation formula.
+fiyat-farki|O|Write the base index month at the top of the file from the contract; a wrong month breaks every certificate.
+yi-ufe|T|Argue for the sub-index that truly represents the item. A general index can trail behind cost increases on a rebar-heavy job.
+yi-ufe|O|Attach the date and version of the index table you used to the certificate.
+kesinti|T|Prevent deductions at source. A missing document or late guarantee creates a cash squeeze unrelated to workmanship.
+kesinti|O|List each deduction with its basis and release condition so refundable amounts are not forgotten.
+kdv-tevkifati|T|Confirm the rate before invoicing. Correcting a wrong invoice delays payment for weeks and that time is financing cost.
+kdv-tevkifati|O|Add the withholding rate and the invoice description of the work to the contract.
+kesin-hesap|T|Close the final account as you go. In a file left to the end, forgotten variations and missing measurements become your loss.
+kesin-hesap|O|Mark items agreed in interim certificates as closed; only open ones are discussed at the end.
+gecici-kabul|T|Make and close your own snag list before handover. Bringing crews back afterwards costs twice as much.
+gecici-kabul|O|Open the list of handover documents in the first month; manuals, warranties and as-builts are not found at the end.
+is-programi|T|Plan formwork and equipment in cycles. Reusing one set floor after floor is cheaper than renting extra sets.
+is-programi|O|Freeze the baseline and measure delay against it; a constantly updated plan shows nothing.
+wbs|T|Match packages to subcontracts. Work given to two subcontractors, or to none, shows up in the package list.
+wbs|O|Keep the package code the same as the cost code so programme and budget speak one language.
+kritik-yol|T|Spend acceleration money only on the critical path. Overtime elsewhere does not bring handover forward by a single day.
+kritik-yol|O|State in each update whether the critical path has changed; it can quietly move to another activity.
+bolluk|T|Use float to level resources. A steady load on crane and crew is cheaper than renting extra for peaks.
+bolluk|O|Separate total float from free float; promise subcontractors only against free float.
+sure-uzatimi|T|Read an extension of time for cost, not just date. Site overheads run daily; a delay without evidence comes out of your pocket.
+sure-uzatimi|O|Show the effect on the programme with a before and after plan.
+s-egrisi|T|Do not celebrate if spending is below plan; find out why. Late materials or closed work fronts return as acceleration cost.
+s-egrisi|O|Plot planned, actual and earned curves on one monthly chart.
+nakit-akisi|T|Match payment terms to collection. A site that pays in 30 days and collects in 60 carries the gap on credit.
+nakit-akisi|O|Keep payment application, approval and collection dates in separate columns.
+evm|T|Act the month CPI drops below 1. A team that sees the trend at 20% can still change method, crew and purchasing.
+evm|O|Measure earned value by physical progress, not by money spent.
+cpi-spi|T|Open up the low-CPI package item by item. The problem usually sits in 2 or 3 items, and that is where it gets fixed.
+cpi-spi|O|Report the indices per subcontractor and package.
+look-ahead|T|Call off materials weeks before you need them. A rush order means no negotiation and expensive delivery.
+look-ahead|O|Add columns for drawing, material, crew and plant readiness next to each task.
+teknik-ofis|T|The office’s biggest contribution is stopping a wrong drawing from reaching site. One slab poured to an old revision costs more than an engineer’s month.
+teknik-ofis|O|Keep incoming and outgoing drawings, RFIs and material approvals in one register.
+taseron|T|Compare subcontractor bids on equalised scope, not lowest price. Who handles transport, unloading, cleaning and waste can change the ranking.
+taseron|O|Attach measurement rule, payment terms and deduction list to the subcontract.
+yaptirim-merdiveni|T|Early warning is cheaper than removing a subcontractor. Replacing a crew that walks off means time and a higher price.
+yaptirim-merdiveni|O|Record every step with a dated letter; on termination that sequence is checked first.
+rfi|T|Put uncertainty in writing before building. Nobody owns work done on an unanswered question when it has to be redone.
+rfi|O|Read the open RFI list by age at the weekly meeting.
+revizyon|T|When a revision arrives, check ordered materials at once. Changing an order not yet produced is cheaper than returning delivered goods.
+revizyon|O|Do not issue a drawing to site without a revision cloud and change note.
+cde|T|A single source prevents work from the wrong version. A drawing not taken from the common environment usually ends in demolition.
+cde|O|Use status instead of folders: draft, in review, published, superseded.
+mobilizasyon|T|Compare renting with buying cabins, scaffolding and plant; the answer changes as the job runs longer. Material moved twice on site is labour paid twice.
+mobilizasyon|O|Draw store, crane and road layout by construction stage.
+eksik-kusur|T|Catch the defect on the first floor and fix the method. Repeated on 10 floors, repair cost is multiplied by 10.
+eksik-kusur|O|Give every defect a photo, location, owner and closing date.
+santiye-sefi|T|Morning planning is free productivity. A crew that knows its task and materials at the start of the day waits far less.
+santiye-sefi|O|Turn verbal instructions into the daily report and a written note the same day.
+gunluk-rapor|T|Write the report as if it were a claim document. If waiting hours and late deliveries are recorded, your extension of time and extra cost evidence is ready.
+gunluk-rapor|O|Match crew numbers with work done and location; productivity comes from there.
+paspayi|T|Skimping on spacers costs, it does not save. Repairing exposed rebar costs many times all the spacers.
+paspayi|O|Post one table of cover values per element type on site.
+kur|T|Curing is the cheapest strength investment. Cracks and surface repairs on uncured concrete cost far more than water and sheets.
+kur|O|Record curing start and duration in the pour log.
+dokum-onayi|T|Mark every embedded item before approval. Breaking out for a forgotten pipe or box costs money and days.
+dokum-onayi|O|Split the approval form into rebar, formwork, services and survey with 4 signatures.
+soguk-derz|T|Match pour rate to truck supply. Repairing and waterproofing an unplanned cold joint costs more than a backup pump booking.
+soguk-derz|O|Show the planned joint location on the drawing and get it approved.
+capa|T|A fix that ignores the root cause spends the same money again every month. A list of repeat non-conformities is your most profitable improvement list.
+capa|O|Check the effectiveness of each action after a set period before closing it.
+as-built|T|Up-to-date drawings let you find things without breaking them. Every wall opened to find an unknown line is a later invoice.
+as-built|O|Mark the change on the drawing the day it is made; drawings are not rebuilt from memory.
+imalat-projesi|T|Optimise the cut list before cutting. A good plate and profile nesting reduces the order quantity.
+imalat-projesi|O|Do not start fabrication without an approved shop drawing; measure on site.
+asrs|T|The biggest gain hides in the design parameters. Sizing aisles, rack height and machine speed to the required cycle avoids extra machines and racks.
+asrs|O|Compare bids on the same pallet size, cycle and operating hours.
+stacker-crane|T|Calculate cycles for peak demand, not beyond. An unnecessary crane is paid again every year in capital, rail, software and maintenance.
+stacker-crane|O|Define acceptance test conditions in the contract: load, distance and time.
+raf-tasiyicili|T|Combining building and rack lightens the structure in a new warehouse. Decide it at the start or you pay for two steel frames.
+raf-tasiyicili|O|Get wind and seismic loads from the rack supplier with calculations.
+selektif-raf|T|Choose aisle width for the forklift. Narrow aisles add capacity but count the truck and floor flatness cost together.
+selektif-raf|O|File the rack load label checked against the design load.
+shuttle|T|Deep lanes only pay with many pallets of the same item. More SKUs mean empty slots that eat back the aisle space you gained.
+shuttle|O|Choose lane depth from a table of pallets per item.
+en-15512|T|Designing to the standard also weeds out excess steel. A lighter section carrying the same load saves rack tonnage directly.
+en-15512|O|Ask in writing which edition the rack design used.
+fem-9851|T|Have cycle times calculated by the same method. Comparing unlike figures can make an unnecessary machine look “required”.
+fem-9851|O|Show speed, acceleration and reference points in an assumptions table.
+beton|T|Choosing a higher class than the design is money wasted on every m³. Going lower means cores and strengthening; order the class on the drawing.
+beton-kusurlari|T|Repairing honeycombing costs many times doing the pour right. An extra vibrator and worker are cheaper than mortar, epoxy and rework.
+segregasyon|T|Lower the pump hose to the placing level. A base that cannot be compacted means a column broken out and recast.
+beton-katki-maddesi|T|With a plasticiser the same strength can be reached with less cement. Discuss the mix with the plant; on large pours each m³ adds up.
+beton-dokumu|T|Order by calculated m³, not by eye. A truck sent back or concrete dumped on site is paid for and never used.
+beton-sinifi|T|A higher class can shrink column sections and rebar. Judge the gain with steel and formwork, not concrete price alone.
+vibrator|T|Renting a spare vibrator is cheaper than a stopped pour. Waiting at a breakdown returns as cold joints and repairs.
+karot|T|Avoid the need for cores in the first place. Proper sampling and storage removes the cost of coring, hole repair and delay.
+hazir-beton|T|Do not choose a plant by m³ price alone. Add pump, waiting and part-load charges and the cheapest bid often changes.
+cimento|T|Use bags in order of purchase. Cement that has absorbed moisture is thrown away or used at low quality; both are a loss.
+portland-cimento|T|Not every job needs CEM I. Blended cement is often cheaper and gives less heat in thick foundations; follow design and specification.
+hidratasyon-isisi|T|Plan heat control before the pour. Injecting a cracked raft costs far more than curing blankets and thermometers.
+durabilite|T|Look at lifetime cost. 1 cm more cover or a low water/cement ratio is a small cost now and a large strengthening saving later.
+kalip-sokme-suresi|T|Deciding by test results can speed up the formwork cycle. Measuring rather than guessing in summer avoids renting extra sets.
+tunel-kalip|T|Tunnel formwork gets cheaper with repetition. On a few blocks the form and crane investment may not pay; calculate by block count.
+donati|T|Compare a cut-and-bend yard with tying on site. Pre-cut bars usually cut waste and idle labour.
+insaat-demiri|T|Rebar prices move fast. Tying deliveries to the programme in parts lowers stock and financing risk.
+bindirme-boyu|T|Plan splice positions around 12 m bars. Excess lap repeated on every column is steel given away.
+etriye|T|Have stirrups pre-bent and keep few bar sizes. Hand bending on site produces size errors and offcuts.
+ciroz|T|Group cross-tie lengths by type in one list. Batch cutting of one length wastes less than cutting one by one.
+pilye|T|Where bent bars are not needed, straight bars cut labour. Only the designer can approve the change, so propose it at design stage.
+sapo|T|Do not make top bars longer than designed. 20 cm extra at each support adds up to tonnes on a large slab.
+filiz|T|Putting starter bars in the right place is the cheapest fix. Drilling, grouting, anchoring and approvals for a displaced bar come out of your pocket.
+celik-hasir|T|Mesh clearly reduces tying labour in slabs. Lay out sheets from a cutting plan to keep laps and offcuts under control.
+demir-agirlik-tablosu|T|Compare theoretical and weighbridge weight per batch. Bars running heavy beyond tolerance are steel you pay for and do not need.
+demir-hesabi|T|Keep take-offs by element, not as one tonnage. Only then can you see which element causes over-ordering and cut it.
+ardgerme-ongerme|T|On long spans post-tensioning thins the slab and reduces columns. Compare including foundation load and storey height gains.
+akma-dayanimi|T|Test batches as they are delivered. Removing or strengthening for failed steel costs hundreds of times the sample.
+cekme-dayanimi|T|Ask for the mill certificate with the delivery. A batch held without papers stops work, and every stopped day is labour.
+tesviye-betonu|T|Levelling the ground well reduces the screed-concrete thickness. 2 cm extra over a large area is tens of m³.
+sap|T|The level of the slab below sets the price of the screed. 1 cm extra is 10 m³ of material and needless load per 1,000 m².
+ankraj|T|Casting the anchor in is cheaper than drilling and bonding it later. Hole, resin and testing cost money a second time.
+dilatasyon|T|Solve the joint detail in design. Ripping up finishes for a leaking joint costs far more than the sealing strip.
+olcek|T|Check the print scale before measuring. A wrong scale means a wrong order and a wrong bid.
+metretul|T|For linear-metre items agree corners and joints up front. Without a written rule the difference grows against the payer.
+metrekup-hesabi|T|Allow for bulking in excavation and fill. If truck numbers are based on in-place volume, you pay for the extra trips.
+insaat-m2-hesabi|T|Increase sellable area in design. Every m² of common space costs money; shrinking corridors and shafts is pure profit.
+insaat-yuzdesi|T|Measure progress physically, not by money. Those who watch spend percentages learn of the shortfall only when funds run out.
+minha|T|Write the opening deduction rule into the subcontract. An unwritten rule turns into paying for openings.
+kot-farki|T|Setting the building to the land reduces cut and fill. Raising or lowering the ground floor by 30 cm moves hundreds of m³ on a large plot.
+nivo|T|Calibrate the level regularly. Levelling a slab poured at the wrong height costs far more than the service.
+nivelman|T|Do not pour before closing the level loop. A 1 cm error over a large area is billed to you as screed and finish thickness.
+total-station|T|Set out axes right once and protect the points. Re-setting out and a misplaced foundation cost far more than instrument hire.
+adam-saat|T|Keep man-hours by work item. Seeing where time burns lets you change the method there; a total number cannot.
+eskalasyon|T|Price the escalation clause in your bid. On a long job without one you fund the increase from your margin.
+ilk-insaat|T|On a first project set aside 10% of budget for the unforeseen. Surprises without funds are closed with debt.
+insaat-oncesi|T|Do not skip the soil survey. Unknown ground is the most expensive surprise, as a foundation change.
+insaat-mevsimi|T|Schedule excavation and foundations in the dry season. Pumping, shoring and waiting costs pile up in rain.
+insaat-programlari|T|Start the programme at tender stage. The right sequence from the start avoids paying for extra crews later.
+iskele|T|Plan scaffolding by work sequence and erect it once. Erecting twice on one facade inflates render and paint budgets.
+kule-vinc|T|Do not let the crane stand idle; split the day into hourly slots. Rent runs every day and a waiting crew is a second bill.
+arsa-cesitleri|T|Get the zoning status in writing before buying. A cheap plot with no building right is the most expensive.
+imarli-imarsiz-arsa|T|Do not value unzoned land as a building plot. If zoning never comes, your money is tied up for years.
+ada-pafta-parsel|T|Compare title and cadastral boundary. A foundation crossing into the next parcel means demolition and lawsuits.
+imar-durumu|T|Get the zoning status before design. A later change in floors or setbacks means redrawing and lost months.
+emsal|T|Study areas excluded from the floor area ratio with the architect. Every lawful sellable m² spreads land cost further.
+cekme-mesafesi|T|Place the footprint to the setback lines from the start. Shrinking later loses sellable area and design fees.
+gabari|T|Set storey heights carefully. If 10 cm savings per floor fit one more floor within the height limit, that is real income.
+yapi-nizami|T|Do not price facades without knowing attached or detached layout; it changes the windowed facade quantity directly.
+ifraz-tevhid|T|Merging plots can allow an efficient floor plan. Put the process time in the programme; a waiting project ties up money.
+arsa-duzenlemesi|T|Learn the public land contribution before buying. A smaller net plot means less building right and income.
+irtifak-intifa-oturma|T|Read the rights on the title before buying. A plot with a right of way loses buildable area.
+roperli-kroki|T|Photograph and protect benchmarks before work starts. A lost corner point means paying for resurvey and waiting.
+aplikasyon|T|Have a second person check setting out before placing foundations. A wrong position means breaking and rebuilding them.
+lihkab|T|Open survey procedures early in the programme. A pending file shifts permit or occupancy dates.
+muvafakatname|T|Collect consents before starting. A partner who objects later stops the work and wastes the renovation money.
+kat-irtifaki|T|Setting up construction servitude early opens sales and credit; cash flow lowers financing cost.
+kat-mulkiyeti|T|Prepare the occupancy file before the job ends. Late condominium title holds back sales and loans.
+kat-karsiligi|T|Agree the split with the landowner on net m² and a technical specification. Vague wording becomes quality given away free.
+hisseli-tapu|T|Do not spend on shared-title land without a written agreement. A dispute can mean money not returning for years.
+yapi-ruhsati|T|Apply once with a complete file. Each return holds design and finance for weeks.
+iskan|T|Collect occupancy documents during construction. Opening a wall or redoing a test for a late report is costly.
+iskan-sorgulama|T|Check occupancy status before buying. A building without it brings utility and resale problems worth more than any discount.
+yapi-denetim|T|Match inspection visits to the programme. Formwork waiting for approval burns crane and crew rent.
+denetci-belgesi|T|Get inspection papers signed on time. A missing signature delays both payments and occupancy.
+sim-belgesi|T|Ask for tradesmen’s certificates before work starts. A missing one means stoppage and fines at inspection.
+muteahhitlik-belgesi|T|Check the contractor group for the job size in advance. A permit delayed by an inadequate grade is the costliest programme error.
+kentsel-donusum|T|Learn the incentives and exemptions before applying. A missed exemption is pure cost.
+mimari-tadilat-projesi|T|Put changes on the drawings before building them. Unpermitted changes return as demolition and fines.
+tadilat-izni|T|Separate permit-requiring work at the start. A stopped site with waiting crews costs far more than the fee.
+ev-tadilati|T|List the work and materials before demolition. A mid-job change is paid for in every metre removed and redone.
+brut-net-metrekare|T|State which area your subcontract and sale prices refer to. The gross to net gap can reach 15–30% in price.
+toplam-insaat-alani|T|Price basement and common areas with their own factors. The same m² rate on a basement inflates or starves the budget.
+vaziyet-plani|T|Shorten parking and utility routes on the site plan. Every metre of trench, pipe and paving is a cost line.
+uygulama-ve-kesin-proje|T|Do not tender before construction drawings are complete. Each missing detail is a variation invoice later.
+akli-meleke-raporu|T|Get the medical capacity report needed for title or power of attorney beforehand. A transaction at risk of annulment endangers the money paid.
+otopark-olculeri|T|Solve parking together with the column grid. Columns in the right place fit more cars and reduce basement excavation.
+agrega|T|Well-graded aggregate lowers cement demand. Ask the plant to reflect that in the price.
+grout|T|Set anchor levels correctly to keep the grout bed thin. Extra thickness spends expensive material on filling gaps.
+yapi-celigi|T|Do not oversize sections, and reduce the number of connections. Every workshop hour saved turns into money on site and in tonnage.
+civata|T|Keep bolt types few and label sets. Hunting for the right bolt is the erection crew’s most expensive waiting.
+kimyasal-ankraj|T|Cleaning holes properly avoids failed pull tests and re-drilling. Estimate cartridge use from hole volume.
+trapez-sac|T|Order sheet lengths to span. Laps and offcuts cost material and waterproofing trouble.
+sandvic-panel|T|Have panels made to the building’s dimensions. Every site cut is waste and corner detailing labour.
+bims|T|Lightweight block cuts structural and foundation loads. Compare adhesive and plaster use, not block price alone.
+eps-xps|T|Choose insulation thickness by calculation. 2 cm too little costs fuel for years; 2 cm too much costs once.
+tas-yunu|T|Store boards dry. Wet stone wool loses its insulating value and is bought again.
+bitumlu-membran|T|Save through protection, not at the laps. A membrane punctured in backfill without protection boards means years of basement repairs.
+seramik|T|Choose tile size for the room. A size picked with a layout plan can cut waste almost in half.
+seramik-yapistirici|T|The trowel notch sets consumption. Levelling the base to thin the adhesive saves bag after bag.
+boya|T|Render flatness decides paint cost. Skipping primer and filler means one extra coat for the same colour.
+kiremit|T|Calculate pitch and module in advance. A roof laid on the right spacing has fewer cuts and breakages.
+parke|T|Order rooms from one batch and plan the laying direction. Ordering from a real cutting plan instead of a flat 5% protects money.
+alci|T|Use gypsum in thin layers and correct the wall in masonry. Thick gypsum plaster costs material and drying time.
+tugla-ve-gazbeton|T|Pick door and window sizes to suit the module. Every cut block is waste and mason time.
+tugla-mi-gazbeton-mi|T|Compare per m² of finished wall. A dearer block can still win on thin plaster and faster laying.
+siva|T|Straight masonry reduces plaster thickness. 1 cm extra on 1,000 m² of wall is 10 m³ of mortar.
+alcipan|T|Draw the layout to board lengths. Fewer joints, less waste, less tape and filler.
+asma-tavan|T|Solve services height early. A needlessly low ceiling adds hangers and framing, and hatches cut later cost extra.
+cati|T|A simple roof shape is cheap. Every extra valley returns as labour, sheet metal and leak risk.
+parapet|T|Get the parapet coping right first time. A leaking parapet means interior repairs and renewed waterproofing.
+sacak|T|Give eaves enough length to protect the facade. Short eaves raise facade maintenance within years.
+denizlik|T|Give sills a fall and drip. Streaks down the facade cost money at every repaint.
+harpusta|T|Order pieces to the wall size. Fewer joints and cuts reduce material and sealing work.
+sove|T|Ready reveal profiles and correct sizes cut chopping and rework in plaster.
+karolaj|T|Set out from the room centre, not the door. A symmetrical layout cuts fewer tiles and wastes less.
+riht|T|Fix step dimensions before formwork. Uneven risers are corrected by breaking and plastering.
+merdiven-hesabi|T|Calculate storey height including finishes. A first and last step that do not fit mean rebuilding.
+subasman|T|The right plinth level cuts fill volume and external plaster problems. 20 cm on a large building is tens of m³ of fill.
+saft|T|Draw shafts to the size of services. A tight shaft means breaking, a wide one is unsellable area.
+tefris|T|Plan sockets and lights from the furniture layout. Chases cut later and repainting are waste.
+oda-olculeri|T|Keep dimensions close to module lengths. Tiles, parquet and drywall need less cutting.
+ideal-daire-m2|T|Shrink corridors and halls. Unused m² adds no sale value but costs full price to build.
+kalorifer-yeri|T|Place radiators under windows with short pipe runs. Long runs cost pipe and pumping energy.
+giydirme-cephe|T|Build panel modules from repeating sizes. More special sizes push up fabrication and installation price.
+tretuvar|T|Do not neglect compaction. A sunken apron is rebuilt and lets water to the foundation.
+menfez|T|Fix vent locations in design. Coring later means cost and damaged insulation.
+foseptik|T|Check a sewer connection before a septic tank. Tanker fees repeat for years.
+surme-izolasyon|T|Level and prime the surface to cut consumption. Coating voided concrete uses more and still leaks.
+su-yalitimi|T|Waterproofing is cheapest just before the floor is covered. Breaking out later costs several times as much.
+mantolama|T|Erect scaffolding once and finish insulation, render, paint and sills in the same setup.
+rutubet|T|Do not paint before finding the moisture source. Repainting the same wall every winter pays for insulation many times over.
+terleme|T|Break thermal bridges in design. Later mould cleaning and added insulation cost more than the right detail.
+asmolen-doseme|T|Hollow-block slabs can cut beams and formwork labour but thicken the floor. Compare total storey height too.
+aks|T|Repeat grid spacings where possible. Reusing one formwork set spreads its cost over every floor.
+kolon|T|Do not change column size too often up the building. Every new size is new formwork and a new chance of error.
+kolon-yerlesimi|T|Solve parking with the column plan. A layout needing transfer beams is costly in concrete and steel.
+kiris|T|Set beam depth with service penetrations in mind. Holes cut later may need strengthening.
+saplama-kiris|T|A layout with fewer secondary beams cuts rebar and formwork labour.
+perde-beton|T|Combine shear walls with lift and stair cores. One core reduces extra walls and formwork.
+doseme|T|Every centimetre of slab is 10 litres of concrete per m². On a big project that is hundreds of m³.
+kaset-doseme|T|Use waffle forms on repeated spans. With little repetition the form hire eats the gain.
+mantar-doseme|T|Flat slabs lower storey height. Weigh the facade and wall saving against the extra rebar.
+doseme-maliyet-farki|T|Choose the system on total concrete, steel, formwork and time. A single-item view is usually wrong.
+hatil|T|Cast bond beams with ready forms while laying. That avoids later breaking and cracked plaster repairs.
+lento|T|Precast lintels shorten formwork and waiting. Order sizes from the door schedule.
+karkas-yapi|T|Plan formwork sets to the floor cycle. Fewer sets turning fast lowers hire.
+kargir-yapi|T|Choose openings to the wall module. Small changes need breaking and strengthening.
+celik-yapi|T|Do more fabrication in the shop than on site. Site welding is slow and expensive.
+prefabrik-yapi|T|Standardise elements. Fewer moulds lower unit price; plan transport and crane routes early.
+konsol|T|Large cantilevers quickly raise steel and formwork bills. Weigh the architecture against real area gain.
+yapi-elemanlari|T|Keep take-offs by element group; saving starts where the budget is biggest.
+statik|T|Review sections and reinforcement with the engineer. Change is cheap on paper and expensive on site.
+struktur|T|Choose the structural system early with the architecture. A late decision redraws both designs.
+mukavemet|T|Extra strength does not pay everywhere. Use higher grades only where needed.
+elastisite-modulu|T|Check deflection early on long spans. Later strengthening costs more than a slightly deeper section.
+suneklik|T|Ductile detailing is earthquake safety and not the place to cut. Look for savings in sections and layout efficiency.
+periyot|T|Needless stiffness can raise seismic load. Have the wall quantity optimised by calculation.
+modal-analiz|T|Test 2 structural options in the model early. The concrete and steel difference shows at design stage.
+lineer-nonlineer-analiz|T|On complex structures advanced analysis can trim over-design. Weigh the analysis fee against material saved.
+esdeger-deprem-yuku|T|On simple regular buildings the equivalent method is quick. An irregular layout raises both analysis and steel cost.
+rijit-diyafram|T|Do not cut large openings in the slab. Extra reinforcement and strengthening follow.
+zayif-kat|T|Have the calculation checked before removing ground floor walls. Later strengthening shrinks sellable area.
+yumusak-kat|T|Design shop floors with shear walls from the start. Later strengthening stops tenants and loses income.
+kisa-kolon|T|Solve strip window details in design. Rebuilt walls and extra steel are needless cost.
+burulma-duzensizligi|T|Distribute stiffness evenly on plan. The irregularity penalty is more steel and walls.
+deprem-izolatoru|T|Judge by lifetime cost. For buildings that must not stop, avoided damage and downtime can pay for the isolator.
+guclendirme|T|Compare demolish-and-rebuild with strengthening including time and lost rent. Construction price alone misleads.
+geotekstil|T|Geotextile stops fill mixing and keeps the stone layer thickness. It costs less than replacing fill.
+drenaj-levhasi|T|Do not omit the board protecting the membrane. Reopening backfill to fix a punctured one is far dearer.
+topraklama|T|Do foundation earthing while the rebar is tied. Driving rods later is extra work and testing.
+temel|T|Choose foundation type from the soil report. Unneeded piles or extra raft thickness are the building’s costliest waste.
+evin-temeli|T|Excavate to size. Over-dug volume is paid for and then backfilled.
+surekli-temel|T|Where the soil allows, strip footings use less concrete and steel than a raft. Decide with the soil report.
+somel|T|Standardise pad footing sizes. Repeating one formwork cuts labour.
+radye-temel|T|Have raft thickness and steel optimised. Each 10 cm on 1,000 m² is 100 m³ of concrete.
+kazik-temel|T|Test piles and load tests prevent driving piles that are too long or too many.
+blokaj|T|Compact the base well and keep the stone layer no thicker than needed. Repairing a slab on settled ground is very costly.
+grobeton|T|Pour the blinding level. A rough base uses extra m³ and slows formwork.
+barbakan|T|Install weep holes from the start. A wall cracked by water pressure is the most expensive saving.
+kohezyon|T|Determine soil parameters by test. Guessed shoring is either too costly or risky.
+konsolidasyon|T|Put settlement time in the programme. A rushed superstructure brings cracks and strengthening bills.
+zemin-etudu|T|Drill enough boreholes for the building size. Uncertainty in foundation design costs far more than the survey.
+istinat-duvari|T|Compare wall types by height and soil. Gravity, cantilever and precast options differ greatly in concrete.
+iksa|T|Optimise excavation depth and shoring together. Every design choice that cuts digging also cuts shoring metres.
+jet-grout|T|Verify diameter and dosage with trial columns. Columns closer or longer than needed are pure waste.
+zemin-tasima-gucu|T|Take the real value from the survey. An over-cautious assumption enlarges foundations, an optimistic one brings repairs.
+sivilasma|T|Ask about liquefaction when choosing the plot. Treatment cost should come off the land price.
+kompaksiyon|T|Compact fill in thin layers and test it. Thickly placed fill settles later and turns into floor repairs.
+hafriyat|T|Reuse suitable excavated soil as fill. Haulage and tipping fees fall from both directions.
+drenaj|T|Do drainage with the waterproofing. A separate trench costs excavation and shoring again.
+reglaj|T|Grade with laser levels. Every extra centimetre of stone and concrete is direct cost.
+bohcalama|T|Plan membrane laps to be few. A lap is both labour and leak risk.
+aderans|T|Clean rusty or muddy bars before pouring. Repairs from weak bond cost far more than half an hour of cleaning.
+avan-proje|T|Make big decisions at concept stage. Changing plan or system then stays on paper; later it is demolished.
+basinc-testi|T|Pressure test before closing up. A leak under finishes costs 10 times as much with breaking and relaying.
+beton-pompasi|T|Book the pump by the plan. A pump waiting beside unready formwork bills by the hour.
+cati-egimi|T|Choose pitch for the covering. Too steep means more surface and material, too flat means water trouble.
+cift-cam|T|Choose glazing by orientation. Heat loss in the north and solar gain in the south differ; one unit everywhere is dear.
+derz-dolgu|T|Calculate joint width and tile size together. Bags bought blind are left over or come in a new colour batch.
+donati-tahvili|T|Using stock diameters avoids waiting for delivery. A substitution without much extra area saves time and steel.
+enerji-kimlik-belgesi|T|Aim for the rating at design stage. Changing insulation or glazing later costs more than changing one line in the design.
+helikopter-perdahi|T|Apply the surface hardener on the day of the pour. Epoxy or renewal later is a second job.
+is-bitirme-belgesi|T|Get the completion certificate right after provisional handover. Delay can cost you the next tender.
+isi-koprusu|T|Cut thermal bridges at balconies and slab edges with a detail. Later mould cleaning and paint are paid every winter.
+kacak-akim-rolesi|T|Group circuits separately. A system that trips the whole house costs service and time.
+kalip-yagi|T|Apply thin and even. Too much oil costs money and causes stains and poor plaster bond.
+kolektor|T|Put the manifold near the middle of the home. Short pipe runs save material and pumping energy.
+kor-kasa|T|Fix the sub-frame to correct size before plastering. A wrong size leads to custom doors and removal.
+korkuluk|T|Set railing dimensions to the regulations from the start. A rejected railing is removed and rebuilt.
+linye-sorti|T|Draw sockets and lights on the furniture plan. Chases cut later cost more than the cable.
+mahya|T|Order ridge tiles to pitch and module. Reopening a roof for a leak is the dearest repair.
+mertek-asik|T|Space members to the span of the covering. An over-tight frame wastes timber or steel.
+osb|T|Lay boards from a cutting plan. Spacing drawn to 122×244 lowers waste clearly.
+pis-su-egimi|T|Calculate falls before pouring the floor. Breaking out later or backflow is a big bill.
+plywood|T|Seal edges and oil formwork boards. More reuses lower cost per board.
+rogar|T|Fix manhole levels before paving is finished. Raising or lowering means redoing asphalt.
+rotre|T|Cut joints in time. Repairing a randomly cracked floor costs more than a few metres of saw cutting.
+saha-betonu|T|Set thickness by load and compact the base evenly. 2 cm extra on 1,000 m² is 20 m³.
+sehpa-donatisi|T|Make chairs from offcuts. Waste becomes a useful site part.
+self-leveling|T|Grind and sweep the floor, then measure thickness. Thick self-levelling is the most expensive levelling material.
+su-tutucu-bant|T|Place the waterstop correctly in the first pour. Injecting water later costs many times the strip.
+supurgelik|T|Fit skirting after painting and use ready corner pieces. Less cutting and touching up.
+teleskopik-dikme|T|Size the number of props by calculation and do not keep them on hire. Unstruck formwork runs up rent daily.
+temel-vizesi|T|Notify the municipality for the foundation check in time. Work waiting on approval leaves crew and crane idle.
+tie-rod|T|Space ties from the formwork maker’s table. Too few bulge the form, too many add hole filling.
+u-degeri|T|Compare by U-value, not board thickness. Check whether a cheaper layer can reach the same value.
+yagmur-olugu|T|Size gutters and downpipes to roof area. Overflow damages facade, paint and foundations.
+yerden-isitma|T|Set pipe spacing from a heat loss calculation. Pipe packed closer than needed is wasted material and pump power.
+yuzer-sap|T|Lay the acoustic and thermal layer unbroken with edge strip. A repair means breaking out the whole screed.
+y:alci-siva-ve-boya-sirasi|P|Before painting, shine a light along the wall. A surface that looks flat in daylight shows its waves at once, and they are easy to fix before primer.
+y:alci-siva-ve-boya-sirasi|T|Order bags from the wall take-off, not the flat count. A list that forgets door and window openings brings extra material to every floor.
+y:alci-siva-ve-boya-sirasi|O|Write a plaster thickness limit into the subcontract, so it is clear who pays for covering a crooked wall with thick plaster.
+y:asrs-depo-maliyetini-ne-belirler|T|Try the layout with fewer aisles for the same capacity first. Each aisle is a crane, rail and software line; rack height can replace it if floor and building allow.
+y:asrs-depo-maliyetini-ne-belirler|O|Equalise bids line by line in one table. Without stating whether sprinklers, floor flatness, power supply and integration are in, totals cannot be compared.
+y:asrs-depo-maliyetini-ne-belirler|P|Freeze pallet size and weight classes before asking for quotes. A pallet that grows later changes everything from slot count to beam section.
+y:asrs-mekikli-depo|T|Set lane depth by the real number of pallets per item. Empty lane slots take back the aisle area and building cost you saved.
+y:asrs-mekikli-depo|S|Dust and broken pallet pieces on the shuttle rail are the smallest thing that stops the system. Write pallet acceptance criteria before going live.
+y:asrs-mekikli-depo|O|Measure the deepest-lane scenario in the acceptance test too; average time does not describe the peak hour.
+y:asrs-mini-load|T|Cut tote sizes to 2 or 3 types. Fewer types mean less empty space, a smaller rack and a simpler carrier.
+y:asrs-mini-load|O|Convert the required capacity into lines per hour and ask for the number of cranes on that basis; slot count alone does not get a bid.
+y:asrs-mini-load|P|Test tote bottoms and rim shape with samples. A bending tote is the one that stops most often on the conveyor.
+y:asrs-nedir|T|Before deciding on automation, measure product range and daily flow for 3 months. An oversized system is an investment that runs empty for years.
+y:asrs-nedir|P|Design building, rack and machine with one team. If floor flatness or fire lines come late, an automated store breaks at its most expensive point.
+y:asrs-nedir|S|The biggest time loss in erection is a waiting part. Ask for the delivery list aisle by aisle, in erection order.
+y:asrs-palet-istif-makineli|T|Set the crane count by the waiting time you can accept at peak, not by the peak itself. Tolerating a small delay may remove one crane.
+y:asrs-palet-istif-makineli|O|Ask the crane supplier for rail level and flatness tolerances with the quote; that figure goes into the floor tender.
+y:asrs-palet-istif-makineli|S|Finish and commission the first aisle before the others. An erection fault found in 1 aisle is not repeated in 6.
+y:asrs-raf-tasiyicili-depo|T|Making the rack carry the building reduces the separate steel frame. You only get that if facade, roof and seismic loads are in the rack design from the start.
+y:asrs-raf-tasiyicili-depo|P|Set anchor bolts with a template and survey them before concreting. Racking is erected to millimetres, foundations are built to centimetres.
+y:asrs-raf-tasiyicili-depo|O|Get the load combinations and assumptions of the calculation in writing; if pallet weight rises later, that is where you read what still holds.
+y:asrs-standartlari-fem-en-rehberi|O|Name standards with year and edition in the specification. “To FEM” alone does not say which calculation is meant.
+y:asrs-standartlari-fem-en-rehberi|T|Do not specify a heavier performance class than needed. Each higher class has a price in machine and floor.
+y:asrs-standartlari-fem-en-rehberi|P|Table the load and number of cycles for the acceptance test before signing. A test defined later means a dispute.
+y:asrs-tepsili-depo|T|Place trays by frequency of use. With fast movers in front, fewer machines do the same work.
+y:asrs-tepsili-depo|S|Put heavy parts on lower levels. A tray over its limit stops the system and calls maintenance.
+y:asrs-tepsili-depo|O|Produce the part list with sizes and weights; without it, choosing tray size is guesswork.
+y:asrs-testinde-durus-kaydi|O|Get stoppage codes and owners signed on one page before the test. A code list written later binds no one.
+y:asrs-testinde-durus-kaydi|P|Note time, aisle, task number and a photo at each stop. The 15 minutes remembered in the evening were often 25.
+y:asrs-testinde-durus-kaydi|T|Avoid rerunning the test. Starting before feed pallets and operator are ready pays crew and equipment twice.
+y:asrs-yatirimi-geri-donus-suresi|T|The big saving is often area, not staff. If extra building or rented warehouse rent enters the calculation, payback can shorten.
+y:asrs-yatirimi-geri-donus-suresi|O|Record each input with its source and compare with actuals after 1 year; it is the best basis for the next investment.
+y:asrs-yatirimi-geri-donus-suresi|H|Calculating on labour alone. Without maintenance, software licence, spares and power, payback looks shorter than it is.
+y:banyo-su-yalitimi-nasil-yapilir|P|Bed the preformed tape into the first coat around the drain and corners. Most leaks start at these joints, not on the flat.
+y:banyo-su-yalitimi-nasil-yapilir|T|Do not skip the 24-hour water test. A phone call from the flat below after tiling costs many times the waterproofing.
+y:banyo-su-yalitimi-nasil-yapilir|O|Record the test date in a photo report; it is the first record checked when a leak appears after handover.
+y:beton-dokumu-oncesi-kontrol-listesi|S|Walk the list a day before, not on the morning of the pour. A gap found in the morning is fixed with the truck at the gate.
+y:beton-dokumu-oncesi-kontrol-listesi|T|Order by calculated volume plus 2–3% and have a small use ready for the rest. Dumped concrete is bought, broken and thrown away.
+y:beton-dokumu-oncesi-kontrol-listesi|O|File the signed form with delivery tickets and sample numbers; every later question is answered from one folder.
+y:bim-ile-metraj-ve-5d-maliyet|T|Use the model first for clashes, not quantities. Every clash solved before site saves breaking and rework.
+y:bim-ile-metraj-ve-5d-maliyet|O|Set up the code system linking model quantities to estimate lines at the start; matching later takes weeks.
+y:bim-ile-metraj-ve-5d-maliyet|P|For each revision take old and new quantities on a difference sheet. Reading the difference, not the total, speeds the decision.
+y:birim-fiyat-analizi-nasil-yapilir|T|Find the line that moves the price most, usually productivity or the main material, and negotiate and improve there.
+y:birim-fiyat-analizi-nasil-yapilir|O|Write price date and quote source under the analysis so it is clear which line to update 6 months later.
+y:birim-fiyat-analizi-nasil-yapilir|S|Measure daily output over at least 1 week, not 1 day. The first day is learning, the last is tidying up.
+y:bodrum-su-yalitimi-ve-drenaj|P|Backfill only after protection boards are on, layer by layer. A rock pushed by the excavator can pierce the membrane unseen.
+y:bodrum-su-yalitimi-ve-drenaj|T|Waterproofing right from outside once is far cheaper than stopping water by injection from inside.
+y:bodrum-su-yalitimi-ve-drenaj|O|Mark drain levels and cleaning chambers on the as-built; when it blocks you know where to open.
+y:cati-cesitleri-ve-egim-hesabi|T|Keep the roof shape simple. More valleys, ridges and breaks raise tile waste, flashing and labour together.
+y:cati-cesitleri-ve-egim-hesabi|P|Before tiling, pour water on the roof and look underneath. A tear in the membrane is taped now; later the roof is opened.
+y:cati-cesitleri-ve-egim-hesabi|O|Calculate roof area with the slope factor; ordering from plan area always falls short.
+y:daire-teslim-alirken-kontrol-listesi|P|Go in daylight with a phone charger, a small spirit level and a coin. Sockets, falls and hollow tiles are checked in 3 minutes.
+y:daire-teslim-alirken-kontrol-listesi|T|Get defects written down at handover. Faults found later leave the proof with you and the repair often comes out of your pocket.
+y:daire-teslim-alirken-kontrol-listesi|O|Give each item a location, photo and fix date; “there are defects” binds nothing.
+y:demir-kontrolu-nasil-yapilir|S|Do not leave the check to the morning of the pour. Walk it half a day before the forms close and missing stirrups get added; with the pump at the gate the same gap only becomes an argument.
+y:demir-kontrolu-nasil-yapilir|T|Have the cut list optimised for 12 m bars. If it is written down where each offcut goes, waste drops visibly; on a 1,000-tonne job 1% is 10 tonnes of steel.
+y:demir-kontrolu-nasil-yapilir|O|Do not run a bar size change on verbal approval. Put the approved version on the drawing as a revision, or theoretical weight will not match the steel on site.
+y:depo-raf-sistemleri-cesitleri|T|Choose racking for the product mix, not the busiest day. Double deep saves area only with many pallets of one item, otherwise the forklift works twice.
+y:depo-raf-sistemleri-cesitleri|O|Get pallet, forklift and rack dimensions approved in one table. Aisle width is the joint result of those 3.
+y:depo-raf-sistemleri-cesitleri|P|Survey floor flatness before ordering the rack. Grinding later delays racking by weeks.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|T|One item built from an old sheet costs more than a document controller’s month. Keeping the distribution list current is the cheapest insurance.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|S|Date and revision must be visible on site sheets, including the folded one in the mason’s pocket.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|P|Hand over the new revision and take the old one back at the same moment. The copy to be collected later never is.
+y:duvar-nasil-orulur|P|Set the first course with laser and string line. 1 cm of drift in course one is corrected in plaster up to the ceiling.
+y:duvar-nasil-orulur|T|Size door and window openings to the block module. Less cutting, less waste, faster mason.
+y:duvar-nasil-orulur|O|State the opening deduction rule for wall quantities in the subcontract; the same wall can give 2 different m².
+y:ek-is-ve-yeni-birim-fiyat|T|Before pricing extra work as new, search the contract for a similar item. A fitting item shortens negotiation and speeds payment.
+y:ek-is-ve-yeni-birim-fiyat|P|Confirm in writing the same day with whoever gave the instruction. Work ordered by phone becomes “we never asked” on payment day.
+y:ek-is-ve-yeni-birim-fiyat|S|Photograph the extra work before and after from the same angle; for covered work those 2 photos are the only proof.
+y:eksik-parca-ve-raf-modulu|T|Do not leave the crew idle while waiting for a part: resequencing to an open aisle is often cheaper than extra freight and overtime.
+y:eksik-parca-ve-raf-modulu|O|Code in the material list which module uses each part; you find in seconds what a missing screw stops.
+y:eksik-parca-ve-raf-modulu|S|Count and weigh the crates on arrival. A shortage found 2 days into erection is 2 days of waiting.
+y:endustriyel-zemin-betonu|P|Saw the joints at the first suitable moment after the pour. A late-cut floor chooses its own crack.
+y:endustriyel-zemin-betonu|T|Specify flatness class by need. A narrow-aisle automated store needs a high class; in an ordinary store it is needless cost.
+y:endustriyel-zemin-betonu|O|Give rack leg loads to the floor designer in writing; thickness is set by load, not guess.
+y:ev-elektrik-ve-su-tesisati|T|Fix the furniture layout before chasing. A socket moved later costs breaking, plaster and paint, 3 times over.
+y:ev-elektrik-ve-su-tesisati|P|Photograph every pipe and cable route with a tape before closing up; you will know where the drill must not go.
+y:ev-elektrik-ve-su-tesisati|O|Record pressure test result with date and duration; it is the only proof in a warranty dispute.
+y:ev-yapim-asamalari|T|Money is saved most before the foundation: soil survey, simple plan and clear specification. Changing after work starts always costs more.
+y:ev-yapim-asamalari|P|Before each payment take photos and measurements of finished work. If money runs ahead of work, pace drops.
+y:ev-yapim-asamalari|O|Attach the brand and model list to the contract; “first class” is not a specification.
+y:fat-ve-sat-tekrar-test|T|Do not repeat on site what was proven in the factory; if the change question is answered, the test scope narrows and commissioning shortens.
+y:fat-ve-sat-tekrar-test|O|Track open FAT items with closing dates in one list before SAT.
+y:fat-ve-sat-tekrar-test|P|Have pallet, load and operator ready a day ahead; a waiting test team is the most expensive wait.
+y:fiyat-farki-nasil-hesaplanir|T|Use the same template for every certificate and leave a check cell. A wrong month or index writes a hard-to-reverse difference on big sums.
+y:fiyat-farki-nasil-hesaplanir|O|File index values with source and download date so the checker can find the same table.
+y:fiyat-farki-nasil-hesaplanir|P|Take the base month from the contract once and lock it at the top. Months typed cell by cell are the first error.
+y:gunluk-santiye-raporu-nasil-yazilir|T|Write waiting hours with their cause. Those lines are the cheapest document speaking for you in time and cost claims.
+y:gunluk-santiye-raporu-nasil-yazilir|S|Fill the report on site before the day ends; the number remembered in the office is usually yesterday’s.
+y:gunluk-santiye-raporu-nasil-yazilir|O|Write people, work and location per subcontractor; productivity and payment checks come from the same line.
+y:hakedis-hazirlarken-yapilan-7-hata|T|Share a draft 3 days before the cut-off. A file returned at approval costs a day, not a month.
+y:hakedis-hazirlarken-yapilan-7-hata|P|Take measurements with the checker and sign the same day; signed quantities are not argued at payment.
+y:hakedis-hazirlarken-yapilan-7-hata|O|Keep previous, this period and total columns open beside each item; that is the fastest way to catch errors.
+y:hakedis-ingilizce-karsiligi|O|Use the English term exactly as defined in the contract; a synonym opens a new door to interpretation.
+y:hakedis-ingilizce-karsiligi|T|Name the document that starts the payment term correctly. A submission under the wrong name delays the clock.
+y:hakedis-ingilizce-karsiligi|P|Put number and period in the subject line of every submission; an e-mail you can find is half the proof.
+y:hakedis-nedir|T|Put deductions and advance recovery in the cash plan from the start. A subcontractor counting on gross lives on credit until net arrives.
+y:hakedis-nedir|P|Keep done, approved and paid apart. With 3 columns nobody asks what this money is.
+y:hakedis-nedir|O|Lock each period’s summary as PDF in the cumulative account; editing history breaks trust.
+y:hakedis-ve-tahsilat-tarihleri|T|Calculate the financing cost of each day of delay. With a number on paper, approval files somehow get ready faster.
+y:hakedis-ve-tahsilat-tarihleri|O|Track approval and payment dates in one table; seeing where it waits shows whom to call.
+y:hakedis-ve-tahsilat-tarihleri|P|Get written confirmation of the term start. A file not acknowledged is a file whose clock has not started.
+y:is-programi-ve-kritik-yol|T|Spend acceleration money only on the critical path. Overtime elsewhere does not move handover by a day.
+y:is-programi-ve-kritik-yol|S|In the weekly meeting discuss only blockers for the next 3 weeks; hang the long programme and send the short plan to site.
+y:is-programi-ve-kritik-yol|O|Keep the baseline and report every update against it; a quietly updated plan hides delay.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|T|Do not budget with the official figure. A calculation from your own take-off shows over and under budgets up front.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|O|List line by line what is included; the gap between 2 figures is often a scope gap.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|P|Define “shell works” when asking quotes: who has scaffolding, formwork, pumping and transport?
+y:kalip-metraji-iki-olcum-kurali|T|Write the measurement rule into the contract before choosing the subcontractor. 2 rules make a big m² gap on one building, and you pay it.
+y:kalip-metraji-iki-olcum-kurali|O|Show openings, joints and intersections with an example on the first page of the take-off.
+y:kalip-metraji-iki-olcum-kurali|P|Measure the first floor with both teams and solve the gap; a gap solved at floor 20 has been paid 20 times.
+y:kazanilmis-deger-analizi|T|Open the package the month CPI drops and write the root cause. Early action shrinks the final overrun.
+y:kazanilmis-deger-analizi|S|Count progress on site, not in the office; the work “90% done” takes longest in the last 10%.
+y:kazanilmis-deger-analizi|O|Report by package; a total index can hide a poor subcontractor.
+y:kesin-hesap-ve-kabul-sureci|T|Close open items monthly. Work you cannot prove at the end is your loss.
+y:kesin-hesap-ve-kabul-sureci|P|Collect site measurements for the final take-off with date and signature; a final account is not built from memory.
+y:kesin-hesap-ve-kabul-sureci|O|Put the guarantee release condition in the calendar; a forgotten letter keeps charging commission.
+y:laminat-mi-lamine-parke-mi|T|Choose the class that suits the room, not the highest. Heavy commercial grade in a bedroom is wasted money.
+y:laminat-mi-lamine-parke-mi|P|Leave the packs in the room for at least 48 hours; rushed flooring buckles and comes up.
+y:laminat-mi-lamine-parke-mi|S|Measure screed moisture before laying. A floor that looks dry may say otherwise on the meter.
+y:mantolama-nasil-yapilir|T|While the scaffold is up, finish sills, gutters and paint too. A second erection is expensive.
+y:mantolama-nasil-yapilir|P|Stagger boards and cut L pieces at window corners; straight joints draw cracks in the render.
+y:mantolama-nasil-yapilir|O|Specify thickness with a calculation report; ask for a target U-value instead of “5 cm board”.
+y:metraj-cikarirken-dogruluk|T|Have a second person measure the 10 most expensive items; a little extra effort catches a big ordering error.
+y:metraj-cikarirken-dogruluk|P|Colour what you measure on the drawing and note each colour in the sheet; missed and doubled items jump out.
+y:metraj-cikarirken-dogruluk|S|Check doubtful dimensions on site; the gap between drawing and built turns into money at payment.
+y:montaj-teklifi-karsilastirma|T|The lowest price per tonne can become the dearest once crane, scaffold, waiting and night shifts are added. Compare installed cost.
+y:montaj-teklifi-karsilastirma|O|Have every bidder fill the same blank table; you see scope gaps line by line.
+y:montaj-teklifi-karsilastirma|P|Walk the site with the bidder; access and material flow are understood on the ground, not on paper.
+y:nakit-akisi-ve-s-egrisi|T|Stage payments in step with collection. Covering the gap with credit quietly eats the margin.
+y:nakit-akisi-ve-s-egrisi|O|Keep planned and actual collection side by side each month; if the gap lasts 2 months, reread the programme.
+y:nakit-akisi-ve-s-egrisi|P|Do not take a job without putting the advance recovery rate in the cash table; a small rate matters a lot in the last months.
+y:pvc-mi-aluminyum-pencere-mi|T|Keep frame colour and glazing the same across flats. One type lowers price and speeds delivery.
+y:pvc-mi-aluminyum-pencere-mi|P|Ask for 3-layer taped sealing, not just foam; a leaking window means wall repair.
+y:pvc-mi-aluminyum-pencere-mi|S|Measure on site after plaster and sill levels are final; a frame made to drawing size will not fit.
+y:santiye-envanter-takibi|T|Lost material is invisible profit. Matching received, used and stored quantities weekly cuts reorders and extra freight.
+y:santiye-envanter-takibi|P|Label racks and locations; a part that cannot be found gets ordered again.
+y:santiye-envanter-takibi|O|Book delivery notes with the receiver’s signature the same day; later matching is disputed.
+y:santiye-kurulumu-nasil-yapilir|T|Place crane and store by travel distance. Handling material twice is a hidden labour bill.
+y:santiye-kurulumu-nasil-yapilir|P|Post the layout on day one; when every subcontractor knows where to put material, the site stays tidy.
+y:santiye-kurulumu-nasil-yapilir|O|Cost the setup with its duration; a rented cabin over 18 months may cost more than a bought one.
+y:santiye-sefi-nedir|T|A 15-minute morning walk prevents waiting all day. Material and work fronts are checked on the first round.
+y:santiye-sefi-nedir|S|Put verbal instructions in writing the same evening; who asked what is quick to settle when written.
+y:santiye-sefi-nedir|O|Keep official logs and reports daily; records filled weekly are unreliable.
+y:santiye-taseron-yonetim-proseduru|T|Choose subcontractors on total cost: a low price can return as warnings and demolished work.
+y:santiye-taseron-yonetim-proseduru|P|Have one small item approved as a sample in week 1; quality is explained by that piece, not words.
+y:santiye-taseron-yonetim-proseduru|O|Tie every deduction to a record and a contract clause; unsupported ones come back.
+y:sap-kac-cm-kac-gunde-kurur|T|Set screed thickness from a level survey. Screed laid without measuring means extra material and load in some rooms.
+y:sap-kac-cm-kac-gunde-kurur|P|Do not throw windows wide open to dry it; fast drying cracks. Keep it moist for the first days.
+y:sap-kac-cm-kac-gunde-kurur|S|Measure moisture before covering; let the reading decide, not the calendar.
+y:seramik-nasil-dosenir|T|Plan the layout on paper first. If offcuts can be used in the second room, waste drops a lot.
+y:seramik-nasil-dosenir|P|Start the first row at the most visible wall with full tiles; cut pieces go behind the door.
+y:seramik-nasil-dosenir|O|Order from one batch with 5–10% spare; boxes bought later may differ in shade.
+y:sicak-ve-soguk-havada-beton|T|In cold weather heating and covers are always cheaper than breaking out frozen concrete.
+y:sicak-ve-soguk-havada-beton|S|Check the forecast the evening before; pour early on hot days and towards noon on cold days.
+y:sicak-ve-soguk-havada-beton|O|Log air temperature, concrete temperature and curing method; they are the first questions later.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|T|A 1-hour scope reading before signing prevents months of variation disputes. The cheapest saving there is.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|P|Turn every vague sentence into “who, when, measured how”.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|S|Attach a sample payment sheet to the contract so both sides see how payment is calculated.
+y:teknik-ofis-nedir|T|The office earns by stopping errors before site: one right drawing is cheaper than a week of breaking and rework.
+y:teknik-ofis-nedir|S|One morning a week let office and site walk together; drawing problems show more easily on the ground.
+y:teknik-ofis-nedir|P|Join the 4 records of each item on one line: drawing, material approval, measurement, payment.
+y:vinc-beklemesi-ve-ekip|T|Plan the crane by the hour. The waiting crew’s wages are an invisible line added to crane rent.
+y:vinc-beklemesi-ve-ekip|O|Record crew size, hours and cause of waiting; time and cost claims are calculated from those lines.
+y:vinc-beklemesi-ve-ekip|P|Keep small crane-free tasks on a standby list so the crew is not idle when the hook does not come.
+y:wms-wcs-plc-palet-izi|T|Search for a fault from the first missing record. Starting in the right place avoids 3 firms waiting on each other for hours.
+y:wms-wcs-plc-palet-izi|O|Synchronise the clocks of all 3 systems; different times point to the wrong culprit.
+y:wms-wcs-plc-palet-izi|P|Keep one barcode identity for each pallet from start to end; a changed number breaks the trail.
+y:yapi-yaklasik-birim-maliyetleri-2026|T|Picking the wrong group inflates fees for nothing. Match use and building features to the table one by one.
+y:yapi-yaklasik-birim-maliyetleri-2026|S|Check the year of the notice; an application with last year’s figure comes back.
+y:yapi-yaklasik-birim-maliyetleri-2026|P|Keep total construction area the same as on the permit drawings; a difference gets questioned.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|T|Being ready for inspection is cheaper than calling the crew back for rejected work and waiting for a new slot.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|P|Measure again before ordering; waiting for an extra delivery for a missing piece stops the work.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|O|Keep approved drawings and checklists in one folder on site so nothing is hunted when the inspector asks.
+y:yerden-isitma-mi-petek-mi|T|Do not size the boiler without a heat loss calculation; an oversized one costs more to buy and to run.
+y:yerden-isitma-mi-petek-mi|P|Photograph and measure the pipes before the floor covers them, so nobody drills into them.
+y:yerden-isitma-mi-petek-mi|O|Give insulation thickness and covering resistance to the calculation early; thick parquet lowers underfloor output.

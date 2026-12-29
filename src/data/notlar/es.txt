@@ -1,0 +1,542 @@
+# key|type|text
+slump|T|Indique la consistencia en el pedido y no la corrija nunca con agua en obra. Un camión rechazado o flojo cuesta más que el hormigón, entre testigos, reparación y espera.
+slump|O|Anote el asiento de cono junto al número de albarán en el parte de hormigonado. Si una probeta falla, se sabe qué camión fue a cada elemento.
+yaklasik-maliyet|T|Busque el ahorro en las 10 partidas más caras. Mejorar un 3 % ahí rinde más que rebajar cientos de líneas pequeñas.
+yaklasik-maliyet|O|Entregue el presupuesto con una hoja de hipótesis. Con fecha de precios, cambio y exclusiones escritas, la discusión a los 6 meses cabe en 1 página.
+kesif|T|Cace partidas duplicadas. La misma obra en estructura y en acabados es el ahorro más fácil de detectar.
+kesif|O|Vincule cada medición a un plano y su revisión; al llegar una nueva, solo remide lo afectado.
+mukayeseli-kesif|T|Presente juntos aumentos y reducciones. Quien omite lo suprimido sigue pagándolo.
+mukayeseli-kesif|O|Añada a cada cambio una orden, acta o número de plano. Sin prueba, es la primera línea que se borra.
+boq|T|No oferte las 5 mayores cantidades sin medirlas usted. Saber si el error le favorece cambia la estrategia de precio.
+boq|O|Adjunte la lista de dudas y supuestos. Una descripción ambigua se vuelve disputa tras firmar.
+birim-fiyat-sozlesme|T|Negocie sobre todo los precios de las partidas cuya cantidad puede variar. Con igual total, el precio correcto marca la diferencia.
+birim-fiyat-sozlesme|O|Escriba en el contrato cómo se mide: ¿se pagan huecos, mermas y solapes? Sin regla, cada certificación se negocia.
+goturu-bedel|T|Cierre los huecos de alcance antes de firmar. Cada «¿estaba incluido?» posterior se decide cuando usted es más débil.
+goturu-bedel|O|Adjunte la lista de planos con sus revisiones: ese es el alcance del precio cerrado.
+fidic|T|Lleve al calendario todo hecho que genere plazo o coste. Un aviso de 2 páginas a tiempo vale más que una reclamación gruesa tardía.
+fidic|O|Resuma en una tabla condiciones particulares y generales; la obra lee ahí los plazos cambiados.
+jv|T|Compre lo común en una sola licitación. Más volumen de acero, hormigón y andamio baja el precio.
+jv|O|Escriba el reparto de trabajos partida por partida; los títulos amplios dejan huecos sin dueño.
+teminat|T|Haga reducir el aval con el avance. Si el contrato lo permite, baja la comisión y libera línea bancaria.
+teminat|O|Lleve los avales en una tabla: vencimiento, importe, banco y devolución. El olvidado sigue cobrando comisión.
+ara-yuz|T|Coloque pasos y anclajes antes de hormigonar. Perforar después cuesta máquina, reparación y tiempo.
+ara-yuz|O|Un solo responsable por fila de la matriz. Lo que tiene 2 nombres no es de nadie.
+metraj|T|Desglose acero, hormigón y encofrado por zonas; así ve de dónde vienen excesos y mermas.
+metraj|O|Escriba el criterio de medición en la primera página; las diferencias suelen ser de criterio.
+poz|T|No valore la misma obra con 2 partidas. Si cotiza la pesada y ejecuta la ligera, pierde en cada metro.
+poz|O|Anote junto al código: transporte, bomba y descarga incluidos o no.
+birim-fiyat-analizi|T|Actualice la mano de obra del precio con sus propios rendimientos. Las tablas dejan dinero o hacen perder la oferta.
+birim-fiyat-analizi|O|Separe material, mano de obra y maquinaria; cambia un precio y actualiza una línea.
+verim|T|Evitar esperas cuesta menos que más gente. Con grúa, material y planos listos, la misma cuadrilla rinde mucho más.
+verim|O|Registre horas por m² o m³; el número de personas por sí solo no compara.
+fire|T|Ataje la merma en el pedido. El despiece por módulos reduce recortes en azulejo, placa y acero.
+fire|O|Compare cada mes cantidad teórica y recibida; busque la causa ese mes, no en la liquidación.
+yapi-yaklasik-birim-maliyeti|T|Use este valor para tasas e inspección, no para ofertar. Su medición puede alejarse mucho.
+yapi-yaklasik-birim-maliyeti|O|Anote el año de la publicación y la clase del edificio.
+5d-bim|T|Resuelva interferencias en el modelo. Romper un paso cuesta mucho más que corregir el modelo.
+5d-bim|O|Codifique los elementos del modelo; sin código no se enlazan con partidas.
+deger-muhendisligi|T|Proponga la opción más barata antes de cerrar el proyecto. Forjado, fachada y cimentación pesan más que cualquier descuento.
+deger-muhendisligi|O|Presente cada propuesta en 1 página con coste, plazo y uso.
+ek-is|T|Valore el trabajo extra antes de empezarlo; después pierde fuerza y la cantidad es difícil de probar.
+ek-is|O|Numere cada modificado y guarde orden, fotos, medición y precio juntos.
+is-artisi|T|Vigile los aumentos cada mes; verlos pronto permite hablar antes de parar.
+is-artisi|O|Informe el porcentaje junto con el contrato y los modificados aprobados.
+hakedis|T|No retrase la certificación: cada día usted financia material y mano de obra.
+hakedis|O|Monte el expediente con mediciones, fotos y resumen en el mismo orden; se aprueba antes.
+pursantaj|T|Pondere según coste real. Quien paga por adelantado acaba con un subcontratista sin fondos.
+pursantaj|O|Guarde la tabla de pesos con el análisis de costes.
+avans|T|Ligue el anticipo a compras; adquirir pronto lo que subirá puede rendir más que el anticipo.
+avans|O|Muestre la amortización del anticipo en línea aparte con el saldo.
+kumulatif|T|El seguimiento acumulado detecta pagos dobles cuando el total supera el contrato.
+kumulatif|O|El mes es el acumulado menos lo ya pagado; teclearlo a mano esconde errores.
+atasman|T|Mida y haga firmar el mismo día lo que quedará oculto. Cada metro sin prueba es trabajo sin cobrar.
+atasman|O|Ponga el número de medición en la línea de certificación.
+yesil-defter|T|Compare cantidades anotadas con pedidos y entregas: la diferencia es merma o duplicado.
+yesil-defter|O|Cada línea con eje, planta y hoja; sin dirección no se verifica.
+fiyat-farki|T|Pida pronto los insumos que más pesan en el índice; stock y plazo pesan más que la fórmula.
+fiyat-farki|O|Anote el mes base del contrato arriba; un mes erróneo rompe todas las certificaciones.
+yi-ufe|T|Defienda el subíndice que representa la obra; el general queda atrás en obras de acero.
+yi-ufe|O|Adjunte fecha y versión de la tabla de índices.
+kesinti|T|Evite descuentos en origen: un documento que falta causa tensión de caja sin relación con la calidad.
+kesinti|O|Liste cada retención con su base y condición de devolución.
+kdv-tevkifati|T|Confirme el tipo antes de facturar; corregir retrasa semanas el cobro.
+kdv-tevkifati|O|Ponga en contrato el tipo de retención y la descripción de la factura.
+kesin-hesap|T|Cierre la liquidación sobre la marcha; lo que se deja al final se pierde.
+kesin-hesap|O|Marque como cerradas las partidas acordadas; al final solo quedan las abiertas.
+gecici-kabul|T|Haga y cierre su lista de repasos antes de la entrega; volver después cuesta el doble.
+gecici-kabul|O|Abra la lista de documentos de entrega el primer mes.
+is-programi|T|Planifique encofrado y equipos por ciclos; reutilizar un juego sale más barato que alquilar más.
+is-programi|O|Congele el plan base y mida el retraso contra él.
+wbs|T|Ajuste los paquetes a los subcontratos; lo duplicado u olvidado salta a la vista.
+wbs|O|Use el mismo código para paquete y coste.
+kritik-yol|T|Gaste en acelerar solo en la ruta crítica; horas extra fuera no adelantan la entrega.
+kritik-yol|O|Indique en cada actualización si cambió la ruta crítica.
+bolluk|T|Use la holgura para nivelar recursos; una carga estable cuesta menos que picos alquilados.
+bolluk|O|Distinga holgura total y libre; prometa solo sobre la libre.
+sure-uzatimi|T|Lea la ampliación de plazo también en coste; los gastos de obra corren cada día.
+sure-uzatimi|O|Muestre el efecto con un plan antes y después.
+s-egrisi|T|Gastar por debajo del plan no es buena señal: vuelve como coste de aceleración.
+s-egrisi|O|Grafique plan, real y ganado cada mes.
+nakit-akisi|T|Ajuste pagos a cobros; pagar a 30 y cobrar a 60 es financiar a crédito.
+nakit-akisi|O|Fechas de presentación, aprobación y cobro en columnas separadas.
+evm|T|Actúe el mes en que el CPI baje de 1; al 20 % aún se puede cambiar método.
+evm|O|Mida el valor ganado por avance físico, no por gasto.
+cpi-spi|T|Abra el paquete con CPI bajo partida a partida; suelen ser 2 o 3.
+cpi-spi|O|Informe índices por subcontratista y paquete.
+look-ahead|T|Pida materiales con semanas de antelación; lo urgente no se negocia.
+look-ahead|O|Añada columnas de plano, material, cuadrilla y equipo listos.
+teknik-ofis|T|El mayor valor de la oficina es parar un plano erróneo; una losa sobre versión antigua cuesta más que un mes de ingeniero.
+teknik-ofis|O|Registre en una sola lista planos, consultas y aprobaciones.
+taseron|T|Compare ofertas con alcance igualado, no por precio mínimo.
+taseron|O|Adjunte al subcontrato criterio de medición, pagos y retenciones.
+yaptirim-merdiveni|T|Avisar pronto sale más barato que rescindir; sustituir cuesta tiempo y precio.
+yaptirim-merdiveni|O|Registre cada paso por escrito fechado.
+rfi|T|Escriba la duda antes de ejecutar; nadie asume lo hecho sin respuesta.
+rfi|O|Revise las consultas abiertas por antigüedad cada semana.
+revizyon|T|Al llegar una revisión, revise los pedidos; cambiar antes de fabricar cuesta menos que devolver.
+revizyon|O|No entregue planos sin nube de revisión y nota.
+cde|T|Una única fuente evita construir con versión equivocada, que suele acabar en demolición.
+cde|O|Use estados en lugar de carpetas: borrador, en revisión, publicado, anulado.
+mobilizasyon|T|Compare alquilar o comprar casetas, andamio y equipos según la duración. Material movido 2 veces se paga 2 veces.
+mobilizasyon|O|Dibuje acopios, grúa y accesos por fase.
+eksik-kusur|T|Detecte el defecto en la primera planta y corrija el método; en 10 plantas se multiplica por 10.
+eksik-kusur|O|Cada defecto con foto, lugar, responsable y fecha de cierre.
+santiye-sefi|T|Planificar por la mañana es productividad gratis.
+santiye-sefi|O|Pase las órdenes verbales al diario y a una nota el mismo día.
+gunluk-rapor|T|Redacte el parte como prueba de reclamación: esperas y retrasos anotados sustentan plazo y coste.
+gunluk-rapor|O|Relacione personal con tarea y zona; de ahí sale el rendimiento.
+paspayi|T|Ahorrar separadores sale caro: reparar armadura expuesta cuesta mucho más.
+paspayi|O|Cuelgue en obra una tabla de recubrimientos por elemento.
+kur|T|El curado es la inversión más barata en resistencia; las fisuras cuestan mucho más que agua y lonas.
+kur|O|Anote inicio y duración del curado.
+dokum-onayi|T|Marque cada elemento embebido antes de aprobar; romper por un tubo olvidado cuesta días.
+dokum-onayi|O|Divida la ficha en armado, encofrado, instalaciones y topografía, con 4 firmas.
+soguk-derz|T|Ajuste el ritmo de hormigonado a los camiones; reparar una junta imprevista cuesta más que una bomba de reserva.
+soguk-derz|O|Señale en plano la junta prevista y haga que se apruebe.
+capa|T|Corregir sin causa raíz se paga cada mes; la lista de repeticiones es la más rentable.
+capa|O|Compruebe la eficacia tras un plazo antes de cerrar.
+as-built|T|Planos al día evitan romper para buscar; cada pared abierta es otra factura.
+as-built|O|Anote el cambio el mismo día; no se redibuja de memoria.
+imalat-projesi|T|Optimice el despiece antes de cortar; reduce el pedido.
+imalat-projesi|O|No fabrique sin plano de taller aprobado; mida en obra.
+asrs|T|La mayor ganancia está en los parámetros: pasillos, altura y velocidad según el ciclo evitan máquinas de más.
+asrs|O|Compare ofertas con igual palet, ciclo y horas.
+stacker-crane|T|Calcule los ciclos para la punta, no más; una máquina de más se paga cada año.
+stacker-crane|O|Defina en contrato las condiciones de prueba: carga, distancia y tiempo.
+raf-tasiyicili|T|Unir nave y estantería aligera la obra; decidirlo tarde es pagar 2 estructuras.
+raf-tasiyicili|O|Pida viento y sismo al proveedor con cálculo.
+selektif-raf|T|Elija el pasillo según la carretilla; el estrecho gana capacidad, pero cuente máquina y planeidad.
+selektif-raf|O|Archive la placa de carga contrastada con el cálculo.
+shuttle|T|El canal profundo solo rinde con muchos palets por referencia; más referencias, huecos vacíos.
+shuttle|O|Elija la profundidad con una tabla de palets por referencia.
+en-15512|T|Calcular según norma elimina acero sobrante.
+en-15512|O|Pida por escrito la edición usada.
+fem-9851|T|Exija el mismo método para los ciclos; cifras dispares hacen «necesaria» una máquina.
+fem-9851|O|Muestre velocidad, aceleración y puntos de referencia en una tabla.
+beton|T|Una clase superior a la del proyecto es dinero tirado en cada m³; inferior, testigos y refuerzos. Pida la del plano.
+beton-kusurlari|T|Reparar coqueras cuesta mucho más que hormigonar bien. Un vibrador y un operario más salen baratos.
+segregasyon|T|Baje la manguera hasta el punto de vertido; una base sin compactar es un pilar que se rompe y se repite.
+beton-katki-maddesi|T|Con plastificante se logra la misma resistencia con menos cemento; hable con la planta.
+beton-dokumu|T|Pida por m³ calculados, no a ojo; el camión devuelto se paga igual.
+beton-sinifi|T|Una clase mayor puede reducir pilares y armado; valórelo con acero y encofrado.
+vibrator|T|Un vibrador de reserva alquilado cuesta menos que un vertido parado.
+karot|T|Evite tener que sacar testigos: muestree y conserve bien.
+hazir-beton|T|No elija planta solo por el precio del m³; bomba, espera y cargas parciales cambian el orden.
+cimento|T|Use los sacos por orden de compra; el cemento húmedo es pérdida.
+portland-cimento|T|No todo necesita CEM I; el cemento con adiciones suele ser más barato y genera menos calor.
+hidratasyon-isisi|T|Planifique el control térmico antes; inyectar una losa fisurada cuesta mucho más que mantas y sondas.
+durabilite|T|Mire el coste de vida útil: 1 cm más de recubrimiento ahora ahorra refuerzos.
+kalip-sokme-suresi|T|Desencofrar por resultados acelera la rotación.
+tunel-kalip|T|El encofrado túnel se abarata con la repetición; en pocos bloques puede no compensar.
+donati|T|Compare ferralla en taller con armado en obra; lo preparado reduce merma y esperas.
+insaat-demiri|T|El precio del acero varía rápido; entregas por tandas reducen riesgo.
+bindirme-boyu|T|Coloque los empalmes pensando en barras de 12 m; solape de más es acero regalado.
+etriye|T|Pida estribos ya doblados y pocos diámetros.
+ciroz|T|Agrupe las horquillas por tipo y córtelas en serie.
+pilye|T|Si no hacen falta barras dobladas, las rectas ahorran mano de obra; solo el proyectista puede cambiarlo.
+sapo|T|No alargue los negativos más de lo proyectado; 20 cm por apoyo son toneladas.
+filiz|T|Colocar bien las esperas es la corrección más barata.
+celik-hasir|T|La malla reduce mucho el atado; despiécela para controlar solapes.
+demir-agirlik-tablosu|T|Compare peso teórico y báscula por partida; barras pesadas de más es acero pagado sin necesidad.
+demir-hesabi|T|Mida por elemento, no en toneladas globales, para ver dónde sobra pedido.
+ardgerme-ongerme|T|En grandes luces el postesado afina la losa y quita pilares; compare también cimentación.
+akma-dayanimi|T|Ensaye las partidas al recibirlas; demoler después cuesta cientos de veces la muestra.
+cekme-dayanimi|T|Exija el certificado con la entrega; un lote retenido para la obra.
+tesviye-betonu|T|Nivelar bien el terreno reduce la capa de regularización.
+sap|T|La planeidad del forjado fija el precio del recrecido; 1 cm son 10 m³ por 1.000 m².
+ankraj|T|Dejar el anclaje embebido cuesta menos que taladrar y sellar después.
+dilatasyon|T|Resuelva la junta en proyecto; levantar pavimento por una fuga cuesta mucho más.
+olcek|T|Compruebe la escala de impresión antes de medir.
+metretul|T|En partidas por metro lineal acuerde esquinas y uniones de antemano.
+metrekup-hesabi|T|Tenga en cuenta el esponjamiento o pagará viajes de más.
+insaat-m2-hesabi|T|Aumente la superficie vendible en proyecto; cada m² común cuesta.
+insaat-yuzdesi|T|Mida el avance en unidades, no en dinero.
+minha|T|Escriba en el subcontrato cómo se descuentan los huecos.
+kot-farki|T|Adaptar el edificio al terreno reduce desmonte y relleno.
+nivo|T|Calibre el nivel con regularidad.
+nivelman|T|No hormigone sin cerrar la nivelación; 1 cm de error se paga en recrecido y acabado.
+total-station|T|Replantee los ejes bien una vez y proteja los puntos.
+adam-saat|T|Lleve horas por tarea para saber dónde cambiar el método.
+eskalasyon|T|Valore la cláusula de revisión en la oferta; sin ella la subida sale del margen.
+ilk-insaat|T|En la primera obra reserve un 10 % para imprevistos.
+insaat-oncesi|T|No se salte el estudio geotécnico; el terreno desconocido es la sorpresa más cara.
+insaat-mevsimi|T|Programe excavación y cimentación en época seca.
+insaat-programlari|T|Empiece el plan en la oferta; la secuencia correcta evita cuadrillas extra.
+iskele|T|Monte el andamio una sola vez según la secuencia.
+kule-vinc|T|No deje la grúa parada: reparta el día por franjas.
+arsa-cesitleri|T|Pida por escrito la calificación urbanística antes de comprar.
+imarli-imarsiz-arsa|T|No valore suelo no urbanizable como solar.
+ada-pafta-parsel|T|Compare escritura y catastro; invadir al vecino es demolición y pleito.
+imar-durumu|T|Consiga la información urbanística antes de diseñar.
+emsal|T|Estudie con el arquitecto la superficie no computable.
+cekme-mesafesi|T|Ajuste la huella a los retranqueos desde el principio.
+gabari|T|Cuide las alturas de planta; 10 cm pueden permitir una planta más.
+yapi-nizami|T|No valore fachadas sin saber si es adosado o aislado.
+ifraz-tevhid|T|Agrupar parcelas permite plantas más eficientes; cuente el plazo del trámite.
+arsa-duzenlemesi|T|Averigüe la cesión pública antes de comprar.
+irtifak-intifa-oturma|T|Lea las servidumbres antes de comprar.
+roperli-kroki|T|Fotografíe y proteja las referencias antes de empezar.
+aplikasyon|T|Que una 2.ª persona revise el replanteo antes de cimentar.
+lihkab|T|Abra pronto los trámites topográficos.
+muvafakatname|T|Recoja los consentimientos antes de empezar.
+kat-irtifaki|T|Constituir pronto la división horizontal abre ventas y crédito.
+kat-mulkiyeti|T|Prepare el expediente de ocupación antes de terminar.
+kat-karsiligi|T|Pacte el reparto con el propietario por m² útiles y memoria de calidades.
+hisseli-tapu|T|No invierta en suelo proindiviso sin acuerdo escrito.
+yapi-ruhsati|T|Presente el expediente completo de una vez.
+iskan|T|Reúna los documentos de ocupación durante la obra.
+iskan-sorgulama|T|Compruebe la licencia de ocupación antes de comprar.
+yapi-denetim|T|Coordine las inspecciones con el programa; un encofrado esperando quema grúa y salarios.
+denetci-belgesi|T|Haga firmar a tiempo los documentos de control.
+sim-belgesi|T|Pida las acreditaciones de oficios antes de empezar.
+muteahhitlik-belgesi|T|Compruebe la categoría de contratista requerida.
+kentsel-donusum|T|Infórmese de ayudas y exenciones antes de solicitar.
+mimari-tadilat-projesi|T|Refleje los cambios en planos antes de ejecutarlos.
+tadilat-izni|T|Separe desde el inicio los trabajos que necesitan licencia.
+ev-tadilati|T|Liste trabajos y materiales antes de demoler.
+brut-net-metrekare|T|Indique a qué superficie se refieren los precios; bruto y útil pueden diferir 15–30 %.
+toplam-insaat-alani|T|Valore sótanos y zonas comunes con sus coeficientes.
+vaziyet-plani|T|Acorte aparcamiento e instalaciones en la implantación.
+uygulama-ve-kesin-proje|T|No licite sin proyecto de ejecución completo.
+akli-meleke-raporu|T|Obtenga antes el certificado médico que exija la operación.
+otopark-olculeri|T|Resuelva aparcamiento junto con la retícula de pilares.
+agrega|T|Un árido bien graduado baja el cemento necesario.
+grout|T|Dé las cotas de anclaje exactas para un mortero fino.
+yapi-celigi|T|No sobredimensione perfiles y reduzca uniones.
+civata|T|Limite los tipos de tornillo y etiquete los juegos.
+kimyasal-ankraj|T|Limpiar bien los taladros evita ensayos fallidos.
+trapez-sac|T|Pida la chapa a la medida de las luces.
+sandvic-panel|T|Haga fabricar los paneles a medida del edificio.
+bims|T|El bloque ligero alivia estructura y cimentación; compare también adhesivo y yeso.
+eps-xps|T|Calcule el espesor del aislamiento; 2 cm de menos cuestan años de calefacción.
+tas-yunu|T|Guarde las placas secas; la lana mojada pierde aislamiento.
+bitumlu-membran|T|Ahorre en protección, no en solapes.
+seramik|T|Elija el formato según la estancia; con despiece la merma puede caer casi a la mitad.
+seramik-yapistirici|T|El tamaño de la llana fija el consumo.
+boya|T|La planeidad del enlucido fija el coste de pintura.
+kiremit|T|Calcule pendiente y solape antes; menos cortes y roturas.
+parke|T|Pida todas las estancias del mismo lote y fije la dirección de colocación.
+alci|T|Use yeso en capa fina y enderece el muro en la fábrica.
+tugla-ve-gazbeton|T|Elija huecos al módulo del bloque.
+tugla-mi-gazbeton-mi|T|Compare por m² de muro terminado.
+siva|T|Una fábrica recta reduce el espesor del revoco.
+alcipan|T|Despiece según la longitud de las placas.
+asma-tavan|T|Resuelva pronto la altura de las instalaciones.
+cati|T|Una cubierta sencilla es barata; cada limahoya es riesgo de fuga.
+parapet|T|Haga bien la albardilla del peto desde el principio.
+sacak|T|Dé vuelo suficiente para proteger la fachada.
+denizlik|T|Dé pendiente y goterón a los alféizares.
+harpusta|T|Pida las albardillas a la medida del muro.
+sove|T|Las jambas prefabricadas y las medidas correctas reducen repasos.
+karolaj|T|Replantee desde el centro de la sala, no desde la puerta.
+riht|T|Fije los peldaños antes de encofrar; alturas desiguales se corrigen rompiendo.
+merdiven-hesabi|T|Calcule la altura de planta con los acabados incluidos.
+subasman|T|La cota correcta del zócalo reduce relleno y daños en el revoco.
+saft|T|Dibuje los patinillos a la medida de las instalaciones.
+tefris|T|Coloque enchufes y luces según el mobiliario.
+oda-olculeri|T|Ajuste las medidas a los módulos.
+ideal-daire-m2|T|Reduzca pasillos y vestíbulos; los m² inútiles se pagan igual.
+kalorifer-yeri|T|Ponga radiadores bajo ventanas con recorridos cortos.
+giydirme-cephe|T|Repita los módulos de fachada.
+tretuvar|T|No descuide la compactación; una acera hundida lleva agua a la cimentación.
+menfez|T|Fije las rejillas en proyecto; perforar después daña el aislamiento.
+foseptik|T|Estudie la conexión a la red antes que la fosa.
+surme-izolasyon|T|Regularice e imprima el soporte.
+su-yalitimi|T|Impermeabilizar es más barato justo antes del pavimento.
+mantolama|T|Monte el andamio una vez y termine aislamiento, revoco, pintura y alféizares.
+rutubet|T|No pinte sin hallar el origen de la humedad.
+terleme|T|Rompa los puentes térmicos en proyecto.
+asmolen-doseme|T|El forjado aligerado ahorra vigas y encofrado pero engruesa; compare alturas.
+aks|T|Repita las luces; un mismo juego de encofrado se amortiza en todas las plantas.
+kolon|T|No cambie a menudo la sección de los pilares.
+kolon-yerlesimi|T|Resuelva el aparcamiento junto con el plano de pilares.
+kiris|T|Fije el canto de vigas pensando en los pasos de instalaciones.
+saplama-kiris|T|Menos viguetas secundarias, menos armado y encofrado.
+perde-beton|T|Una pantallas con el núcleo de ascensor y escalera.
+doseme|T|Cada centímetro de losa son 10 litros de hormigón por m².
+kaset-doseme|T|Use casetones en vanos repetidos.
+mantar-doseme|T|La losa sin vigas reduce la altura de planta; compare con el acero extra.
+doseme-maliyet-farki|T|Elija el sistema por el total de hormigón, acero, encofrado y plazo.
+hatil|T|Hormigone los zunchos mientras se levanta el muro.
+lento|T|Los dinteles prefabricados acortan encofrado y espera.
+karkas-yapi|T|Planifique los juegos de encofrado según el ciclo de planta.
+kargir-yapi|T|Elija huecos según el módulo del muro.
+celik-yapi|T|Fabrique en taller más que soldar en obra.
+prefabrik-yapi|T|Estandarice elementos; menos moldes, menor precio.
+konsol|T|Los grandes voladizos disparan acero y encofrado.
+yapi-elemanlari|T|Mida por familias de elementos; ahorre donde más pesa el presupuesto.
+statik|T|Revise secciones y armado con el calculista.
+struktur|T|Elija pronto la estructura junto con la arquitectura.
+mukavemet|T|Más resistencia no compensa en todas partes.
+elastisite-modulu|T|Revise pronto la flecha en grandes luces.
+suneklik|T|La ductilidad es seguridad sísmica: ahí no se recorta.
+periyot|T|Una rigidez innecesaria puede elevar la carga sísmica.
+modal-analiz|T|Pruebe pronto 2 variantes en el modelo.
+lineer-nonlineer-analiz|T|En estructuras complejas, el análisis avanzado puede reducir el sobredimensionado.
+esdeger-deprem-yuku|T|En edificios regulares el método equivalente es rápido.
+rijit-diyafram|T|Evite grandes huecos en la losa.
+zayif-kat|T|Haga calcular antes de quitar muros en planta baja.
+yumusak-kat|T|Diseñe los locales con pantallas desde el inicio.
+kisa-kolon|T|Resuelva en proyecto las ventanas corridas.
+burulma-duzensizligi|T|Distribuya la rigidez por igual en planta.
+deprem-izolatoru|T|Valore el coste de toda la vida útil.
+guclendirme|T|Compare demoler y reforzar incluyendo plazo y alquiler perdido.
+geotekstil|T|El geotextil evita mezclar capas y mantiene el espesor.
+drenaj-levhasi|T|No omita la placa protectora de la lámina.
+topraklama|T|Haga la puesta a tierra al armar la cimentación.
+temel|T|Elija la cimentación según el estudio geotécnico.
+evin-temeli|T|Excave a medida; lo que sobra se paga y se rellena.
+surekli-temel|T|Si el terreno lo permite, la zapata corrida usa menos hormigón que la losa.
+somel|T|Unifique las zapatas aisladas.
+radye-temel|T|Optimice espesor y armado de la losa; 10 cm en 1.000 m² son 100 m³.
+kazik-temel|T|Los pilotes de prueba evitan hincar de más.
+blokaj|T|Compacte bien y no engruese de más la base.
+grobeton|T|Hormigone la capa de limpieza a nivel.
+barbakan|T|Ponga mechinales desde el principio.
+kohezyon|T|Determine los parámetros del terreno con ensayos.
+konsolidasyon|T|Meta el tiempo de asiento en el programa.
+zemin-etudu|T|Haga suficientes sondeos.
+istinat-duvari|T|Compare tipos de muro según altura y terreno.
+iksa|T|Optimice juntos excavación y entibación.
+jet-grout|T|Verifique diámetro y dosis con columnas de prueba.
+zemin-tasima-gucu|T|Use el valor real del estudio.
+sivilasma|T|Pregunte por la licuefacción al elegir parcela.
+kompaksiyon|T|Compacte en capas finas y ensaye.
+hafriyat|T|Reutilice como relleno las tierras aptas.
+drenaj|T|Haga el drenaje junto con la impermeabilización.
+reglaj|T|Refine con láser.
+bohcalama|T|Planifique pocos solapes de lámina.
+aderans|T|Limpie barras oxidadas o embarradas antes de hormigonar.
+avan-proje|T|Tome las grandes decisiones en anteproyecto.
+basinc-testi|T|Pruebe las tuberías antes de cerrar.
+beton-pompasi|T|Reserve la bomba según el plan.
+cati-egimi|T|Elija la pendiente según la cubierta.
+cift-cam|T|Elija el acristalamiento según la orientación.
+derz-dolgu|T|Calcule juntas y formato a la vez.
+donati-tahvili|T|Usar diámetros en stock evita esperas.
+enerji-kimlik-belgesi|T|Fije la calificación energética en proyecto.
+helikopter-perdahi|T|Aplique el endurecedor el día del hormigonado.
+is-bitirme-belgesi|T|Pida el certificado de obra tras la recepción.
+isi-koprusu|T|Resuelva balcones y bordes para evitar puentes térmicos.
+kacak-akim-rolesi|T|Separe los circuitos.
+kalip-yagi|T|Aplique el desencofrante fino y uniforme.
+kolektor|T|Coloque el colector en el centro de la vivienda.
+kor-kasa|T|Fije el premarco a medida antes del revoco.
+korkuluk|T|Dimensione las barandillas según normativa.
+linye-sorti|T|Dibuje tomas y puntos de luz sobre el mobiliario.
+mahya|T|Pida las cumbreras según pendiente y módulo.
+mertek-asik|T|Separe los rastreles según la luz de la cubierta.
+osb|T|Coloque los tableros según despiece.
+pis-su-egimi|T|Calcule las pendientes antes de hormigonar.
+plywood|T|Selle cantos y unte los tableros.
+rogar|T|Fije las cotas de arquetas antes de acabar el pavimento.
+rotre|T|Corte las juntas a tiempo.
+saha-betonu|T|Fije el espesor según la carga.
+sehpa-donatisi|T|Haga las sillas con recortes de acero.
+self-leveling|T|Lije y barra el suelo y mida antes de autonivelar.
+su-tutucu-bant|T|Coloque bien la banda de junta en el primer vertido.
+supurgelik|T|Coloque el rodapié tras pintar, con esquinas prefabricadas.
+teleskopik-dikme|T|Calcule los puntales y no los tenga alquilados de más.
+temel-vizesi|T|Avise a tiempo para la inspección de cimentación.
+tie-rod|T|Siga la tabla del fabricante para los tirantes.
+u-degeri|T|Compare por valor U, no por espesor.
+yagmur-olugu|T|Dimensione canalones y bajantes según la cubierta.
+yerden-isitma|T|Fije la separación de tubos según el cálculo.
+yuzer-sap|T|Coloque el aislante continuo con banda perimetral.
+y:alci-siva-ve-boya-sirasi|P|Ilumine la pared de lado antes de pintar: las ondas aparecen y se corrigen fácil antes de la imprimación.
+y:alci-siva-ve-boya-sirasi|T|Pida los sacos según la medición de muros, no por número de viviendas; olvidar los huecos trae material de sobra.
+y:alci-siva-ve-boya-sirasi|O|Fije en el subcontrato un espesor máximo de yeso, para saber quién paga el muro torcido.
+y:asrs-depo-maliyetini-ne-belirler|T|Pruebe primero menos pasillos con la misma capacidad; cada pasillo es máquina, carril y software, y la altura puede sustituirlo si suelo y nave lo permiten.
+y:asrs-depo-maliyetini-ne-belirler|O|Iguale las ofertas línea a línea; sin saber si rociadores, planeidad, alimentación e integración van incluidos no se comparan.
+y:asrs-depo-maliyetini-ne-belirler|P|Congele medidas y pesos de palet antes de pedir ofertas; un palet mayor lo cambia todo.
+y:asrs-mekikli-depo|T|Ajuste la profundidad del canal al número real de palets; los huecos vacíos devuelven la superficie ganada.
+y:asrs-mekikli-depo|S|Polvo y trozos de palet en el raíl paran el sistema; escriba criterios de aceptación de palets.
+y:asrs-mekikli-depo|O|Mida en la recepción también el canal más profundo; la media no describe la punta.
+y:asrs-mini-load|T|Reduzca las cajas a 2 o 3 formatos.
+y:asrs-mini-load|O|Convierta la capacidad en líneas por hora y pida las máquinas según eso.
+y:asrs-mini-load|P|Pruebe fondo y borde de las cajas con muestras; la que flexa es la que más para.
+y:asrs-nedir|T|Antes de automatizar mida 3 meses de referencias y movimientos.
+y:asrs-nedir|P|Diseñe edificio, estantería y máquina con un solo equipo.
+y:asrs-nedir|S|En el montaje lo que falta es lo que más tiempo cuesta; pida la lista pasillo a pasillo.
+y:asrs-palet-istif-makineli|T|Fije las máquinas según la espera aceptable en punta; tolerar un poco puede ahorrar una.
+y:asrs-palet-istif-makineli|O|Pida con la oferta las tolerancias de raíl y planeidad.
+y:asrs-palet-istif-makineli|S|Termine y ponga en marcha el primer pasillo antes que los demás.
+y:asrs-raf-tasiyicili-depo|T|Que la estantería sea la estructura reduce acero, si fachada, cubierta y sismo están calculados desde el inicio.
+y:asrs-raf-tasiyicili-depo|P|Coloque pernos con plantilla y compruébelos antes de hormigonar.
+y:asrs-raf-tasiyicili-depo|O|Exija por escrito combinaciones de carga e hipótesis.
+y:asrs-standartlari-fem-en-rehberi|O|Cite las normas con año y edición.
+y:asrs-standartlari-fem-en-rehberi|T|No exija una clase de prestaciones mayor de la necesaria.
+y:asrs-standartlari-fem-en-rehberi|P|Defina carga y ciclos de la prueba antes de firmar.
+y:asrs-tepsili-depo|T|Coloque las bandejas según la frecuencia de uso.
+y:asrs-tepsili-depo|S|Las piezas pesadas, abajo.
+y:asrs-tepsili-depo|O|Haga la lista de piezas con medidas y pesos.
+y:asrs-testinde-durus-kaydi|O|Firme códigos y responsables de paradas en 1 página antes del ensayo.
+y:asrs-testinde-durus-kaydi|P|Anote hora, pasillo, tarea y foto en cada parada; los 15 minutos de la tarde solían ser 25.
+y:asrs-testinde-durus-kaydi|T|Evite repetir el ensayo: empezar sin palets ni operario listos se paga 2 veces.
+y:asrs-yatirimi-geri-donus-suresi|T|El gran ahorro suele ser de superficie, no de personal.
+y:asrs-yatirimi-geri-donus-suresi|O|Anote cada dato con su fuente y compárelo 1 año después.
+y:asrs-yatirimi-geri-donus-suresi|H|Calcular solo con la mano de obra. Sin mantenimiento, licencias, repuestos y electricidad el retorno parece más corto.
+y:banyo-su-yalitimi-nasil-yapilir|P|Embeba la banda en sumidero y esquinas en la primera capa.
+y:banyo-su-yalitimi-nasil-yapilir|T|No se salte la prueba de agua de 24 horas.
+y:banyo-su-yalitimi-nasil-yapilir|O|Anote la fecha de la prueba con fotos.
+y:beton-dokumu-oncesi-kontrol-listesi|S|Repase la lista el día anterior, no la mañana del vertido.
+y:beton-dokumu-oncesi-kontrol-listesi|T|Pida el volumen calculado más 2–3 % y tenga destino para el resto.
+y:beton-dokumu-oncesi-kontrol-listesi|O|Archive la ficha firmada con albaranes y probetas.
+y:bim-ile-metraj-ve-5d-maliyet|T|Use el modelo primero para interferencias, no para mediciones.
+y:bim-ile-metraj-ve-5d-maliyet|O|Cree desde el inicio el código que enlaza modelo y partidas.
+y:bim-ile-metraj-ve-5d-maliyet|P|En cada revisión saque una hoja de diferencias.
+y:birim-fiyat-analizi-nasil-yapilir|T|Busque la línea que más mueve el precio y negocie ahí.
+y:birim-fiyat-analizi-nasil-yapilir|O|Anote fecha de precios y fuente bajo el análisis.
+y:birim-fiyat-analizi-nasil-yapilir|S|Mida el rendimiento al menos 1 semana, no 1 día.
+y:bodrum-su-yalitimi-ve-drenaj|P|Rellene solo con la protección puesta y por capas.
+y:bodrum-su-yalitimi-ve-drenaj|T|Impermeabilizar bien por fuera cuesta mucho menos que inyectar por dentro.
+y:bodrum-su-yalitimi-ve-drenaj|O|Refleje cotas de dren y arquetas en los planos finales.
+y:cati-cesitleri-ve-egim-hesabi|T|Mantenga sencilla la forma de la cubierta.
+y:cati-cesitleri-ve-egim-hesabi|P|Antes de tejar, eche agua y mire por debajo.
+y:cati-cesitleri-ve-egim-hesabi|O|Calcule la superficie con el factor de pendiente.
+y:daire-teslim-alirken-kontrol-listesi|P|Vaya de día con cargador, un nivel pequeño y una moneda.
+y:daire-teslim-alirken-kontrol-listesi|T|Haga anotar los defectos en la entrega.
+y:daire-teslim-alirken-kontrol-listesi|O|Cada repaso con lugar, foto y fecha.
+y:demir-kontrolu-nasil-yapilir|S|No deje la revisión para la mañana del vertido; medio día antes aún se añaden estribos.
+y:demir-kontrolu-nasil-yapilir|T|Optimice el corte en barras de 12 m; en 1.000 t un 1 % son 10 t de acero.
+y:demir-kontrolu-nasil-yapilir|O|No cambie diámetros de palabra; póngalo en el plano.
+y:depo-raf-sistemleri-cesitleri|T|Elija la estantería por el surtido, no por el día punta.
+y:depo-raf-sistemleri-cesitleri|O|Apruebe palet, carretilla y estantería en una tabla.
+y:depo-raf-sistemleri-cesitleri|P|Mida la planeidad antes de pedir la estantería.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|T|Una pieza hecha con plano viejo cuesta más que un mes de control documental.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|S|Fecha y revisión visibles en los planos de obra.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|P|Entregue la nueva revisión y retire la anterior a la vez.
+y:duvar-nasil-orulur|P|Asiente la primera hilada con láser y cordel.
+y:duvar-nasil-orulur|T|Ajuste huecos al módulo del bloque.
+y:duvar-nasil-orulur|O|Escriba en el subcontrato la regla de descuento de huecos.
+y:ek-is-ve-yeni-birim-fiyat|T|Busque antes una partida similar en el contrato.
+y:ek-is-ve-yeni-birim-fiyat|P|Confirme la orden por escrito el mismo día.
+y:ek-is-ve-yeni-birim-fiyat|S|Fotografíe antes y después desde el mismo ángulo.
+y:eksik-parca-ve-raf-modulu|T|No deje esperando a la cuadrilla: reordene a otro pasillo.
+y:eksik-parca-ve-raf-modulu|O|Codifique qué módulo usa cada pieza.
+y:eksik-parca-ve-raf-modulu|S|Cuente y pese las cajas al llegar.
+y:endustriyel-zemin-betonu|P|Corte las juntas en cuanto se pueda.
+y:endustriyel-zemin-betonu|T|Pida la clase de planeidad según la necesidad.
+y:endustriyel-zemin-betonu|O|Entregue por escrito las cargas de las patas al proyectista del suelo.
+y:ev-elektrik-ve-su-tesisati|T|Cierre el mobiliario antes de hacer rozas.
+y:ev-elektrik-ve-su-tesisati|P|Fotografíe tubos y cables con metro antes de tapar.
+y:ev-elektrik-ve-su-tesisati|O|Registre la prueba de presión con fecha y duración.
+y:ev-yapim-asamalari|T|El mayor ahorro está antes de cimentar: geotécnico, planta sencilla y memoria clara.
+y:ev-yapim-asamalari|P|Pague tras fotos y mediciones de lo hecho.
+y:ev-yapim-asamalari|O|Adjunte marcas y modelos al contrato.
+y:fat-ve-sat-tekrar-test|T|No repita en obra lo probado en fábrica.
+y:fat-ve-sat-tekrar-test|O|Siga los puntos abiertos FAT con fechas antes del SAT.
+y:fat-ve-sat-tekrar-test|P|Tenga palets, carga y operario el día anterior.
+y:fiyat-farki-nasil-hesaplanir|T|Use la misma plantilla en cada certificación y deje un control.
+y:fiyat-farki-nasil-hesaplanir|O|Archive índices con fuente y fecha de descarga.
+y:fiyat-farki-nasil-hesaplanir|P|Tome una vez el mes base del contrato y bloquéelo.
+y:gunluk-santiye-raporu-nasil-yazilir|T|Anote las esperas con su causa: es la prueba más barata.
+y:gunluk-santiye-raporu-nasil-yazilir|S|Rellene el parte en obra antes de que acabe el día.
+y:gunluk-santiye-raporu-nasil-yazilir|O|Anote por subcontratista personas, tarea y zona.
+y:hakedis-hazirlarken-yapilan-7-hata|T|Envíe el borrador 3 días antes del cierre.
+y:hakedis-hazirlarken-yapilan-7-hata|P|Mida con el controlador y firme el mismo día.
+y:hakedis-hazirlarken-yapilan-7-hata|O|Mantenga anterior, período y acumulado en cada partida.
+y:hakedis-ingilizce-karsiligi|O|Use el término inglés exactamente como está definido en el contrato.
+y:hakedis-ingilizce-karsiligi|T|Nombre bien el documento que inicia el plazo.
+y:hakedis-ingilizce-karsiligi|P|Ponga número y período en el asunto.
+y:hakedis-nedir|T|Prevea retenciones y anticipo en la tesorería desde el inicio.
+y:hakedis-nedir|P|Separe ejecutado, aprobado y pagado.
+y:hakedis-nedir|O|Bloquee cada resumen en PDF.
+y:hakedis-ve-tahsilat-tarihleri|T|Calcule el coste financiero de cada día de retraso.
+y:hakedis-ve-tahsilat-tarihleri|O|Siga aprobaciones y pagos en una sola tabla.
+y:hakedis-ve-tahsilat-tarihleri|P|Haga confirmar por escrito el inicio del plazo.
+y:is-programi-ve-kritik-yol|T|Acelere solo la ruta crítica.
+y:is-programi-ve-kritik-yol|S|En la reunión hable solo de los bloqueos de las próximas 3 semanas.
+y:is-programi-ve-kritik-yol|O|Conserve el plan base y compare cada actualización.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|T|No presupueste con la cifra oficial.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|O|Liste lo incluido línea a línea.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|P|Defina «estructura» al pedir ofertas: quién pone andamio, encofrado, bomba y transporte.
+y:kalip-metraji-iki-olcum-kurali|T|Fije el criterio de medición antes de elegir subcontratista.
+y:kalip-metraji-iki-olcum-kurali|O|Ilustre huecos y encuentros con un ejemplo.
+y:kalip-metraji-iki-olcum-kurali|P|Mida la primera planta con los 2 equipos y resuelva la diferencia.
+y:kazanilmis-deger-analizi|T|Abra el paquete cuando baje el CPI y anote la causa.
+y:kazanilmis-deger-analizi|S|Cuente el avance en obra, no en oficina.
+y:kazanilmis-deger-analizi|O|Informe por paquetes.
+y:kesin-hesap-ve-kabul-sureci|T|Cierre partidas abiertas cada mes.
+y:kesin-hesap-ve-kabul-sureci|P|Recoja medidas firmadas y fechadas para la liquidación.
+y:kesin-hesap-ve-kabul-sureci|O|Ponga la devolución del aval en el calendario.
+y:laminat-mi-lamine-parke-mi|T|Elija la clase adecuada a la estancia, no la más alta.
+y:laminat-mi-lamine-parke-mi|P|Deje los paquetes 48 horas en la estancia.
+y:laminat-mi-lamine-parke-mi|S|Mida la humedad del recrecido antes de colocar.
+y:mantolama-nasil-yapilir|T|Aproveche el andamio para alféizares, canalones y pintura.
+y:mantolama-nasil-yapilir|P|Alterne las placas y corte en L en las esquinas de ventana.
+y:mantolama-nasil-yapilir|O|Pida un valor U objetivo en lugar de «placa de 5 cm».
+y:metraj-cikarirken-dogruluk|T|Que una 2.ª persona mida las 10 partidas más caras.
+y:metraj-cikarirken-dogruluk|P|Coloree en el plano lo medido.
+y:metraj-cikarirken-dogruluk|S|Compruebe en obra las cotas dudosas.
+y:montaj-teklifi-karsilastirma|T|El menor precio por tonelada puede ser el más caro con grúa, andamio y noches.
+y:montaj-teklifi-karsilastirma|O|Que todos rellenen la misma tabla.
+y:montaj-teklifi-karsilastirma|P|Recorra la obra con el ofertante.
+y:nakit-akisi-ve-s-egrisi|T|Ajuste los pagos a los cobros.
+y:nakit-akisi-ve-s-egrisi|O|Compare cobros previstos y reales cada mes.
+y:nakit-akisi-ve-s-egrisi|P|No firme sin meter el anticipo en la tesorería.
+y:pvc-mi-aluminyum-pencere-mi|T|Unifique color y vidrio en todas las viviendas.
+y:pvc-mi-aluminyum-pencere-mi|P|Exija sellado en 3 capas con bandas.
+y:pvc-mi-aluminyum-pencere-mi|S|Tome las medidas con el enfoscado y los alféizares terminados.
+y:santiye-envanter-takibi|T|El material perdido es beneficio invisible; cuadre cada semana.
+y:santiye-envanter-takibi|P|Etiquete estanterías y ubicaciones.
+y:santiye-envanter-takibi|O|Registre los albaranes firmados el mismo día.
+y:santiye-kurulumu-nasil-yapilir|T|Ubique grúa y acopio según los recorridos.
+y:santiye-kurulumu-nasil-yapilir|P|Cuelgue el plano de implantación el primer día.
+y:santiye-kurulumu-nasil-yapilir|O|Calcule la implantación con su duración.
+y:santiye-sefi-nedir|T|Una ronda de 15 minutos por la mañana evita esperas.
+y:santiye-sefi-nedir|S|Escriba las órdenes verbales esa misma tarde.
+y:santiye-sefi-nedir|O|Lleve libros y partes a diario.
+y:santiye-taseron-yonetim-proseduru|T|Elija subcontratistas por coste total.
+y:santiye-taseron-yonetim-proseduru|P|Apruebe una muestra pequeña la primera semana.
+y:santiye-taseron-yonetim-proseduru|O|Vincule cada retención a un acta y una cláusula.
+y:sap-kac-cm-kac-gunde-kurur|T|Fije el espesor del recrecido con un levantamiento.
+y:sap-kac-cm-kac-gunde-kurur|P|No abra las ventanas de par en par para secar.
+y:sap-kac-cm-kac-gunde-kurur|S|Mida la humedad antes del revestimiento.
+y:seramik-nasil-dosenir|T|Despiece sobre papel primero.
+y:seramik-nasil-dosenir|P|Empiece por la pared más visible con piezas enteras.
+y:seramik-nasil-dosenir|O|Pida de un solo lote con 5–10 % de reserva.
+y:sicak-ve-soguk-havada-beton|T|Con frío, calentar y cubrir siempre cuesta menos que demoler.
+y:sicak-ve-soguk-havada-beton|S|Mire el pronóstico la víspera.
+y:sicak-ve-soguk-havada-beton|O|Registre temperatura del aire, del hormigón y el curado.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|T|1 hora leyendo el alcance antes de firmar evita meses de disputa.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|P|Convierta cada frase vaga en «quién, cuándo y cómo se mide».
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|S|Adjunte un ejemplo de certificación al contrato.
+y:teknik-ofis-nedir|T|La oficina gana parando errores antes de la obra.
+y:teknik-ofis-nedir|S|Una mañana por semana, oficina y obra caminan juntas.
+y:teknik-ofis-nedir|P|Una en una línea plano, aprobación, medición y pago.
+y:vinc-beklemesi-ve-ekip|T|Planifique la grúa por horas.
+y:vinc-beklemesi-ve-ekip|O|Anote personas, horas y causa de cada espera.
+y:vinc-beklemesi-ve-ekip|P|Tenga tareas sin grúa en reserva.
+y:wms-wcs-plc-palet-izi|T|Busque desde el primer registro que falta.
+y:wms-wcs-plc-palet-izi|O|Sincronice los relojes de los 3 sistemas.
+y:wms-wcs-plc-palet-izi|P|Mantenga un solo código de barras por palet.
+y:yapi-yaklasik-birim-maliyetleri-2026|T|Un grupo mal elegido infla las tasas.
+y:yapi-yaklasik-birim-maliyetleri-2026|S|Compruebe el año de la publicación.
+y:yapi-yaklasik-birim-maliyetleri-2026|P|Mantenga la superficie total igual a la del permiso.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|T|Llegar preparado a la inspección cuesta menos que volver a llamar al equipo.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|P|Mida otra vez antes de pedir.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|O|Guarde planos aprobados y fichas en una carpeta en obra.
+y:yerden-isitma-mi-petek-mi|T|No elija la caldera sin cálculo de pérdidas.
+y:yerden-isitma-mi-petek-mi|P|Fotografíe y mida los tubos antes de tapar.
+y:yerden-isitma-mi-petek-mi|O|Dé pronto al cálculo el aislamiento y la resistencia del pavimento.

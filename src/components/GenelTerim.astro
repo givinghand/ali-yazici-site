@@ -2,6 +2,7 @@
 // Genel inşaat terimi sayfası: çizim, açıklama, örnek, tablo, adımlar, şantiye püf noktası, sık hata, sorular
 import Detay from './Detay.astro';
 import Cizim from './Cizim.astro';
+import { notHtml, terimNot, type NotTur } from '../lib/saha-not';
 import { GENEL } from '../data/genel';
 import { genelDil } from '../data/genel/dil';
 import { terimDil } from '../data/terim/dil';
@@ -39,6 +40,7 @@ const yan = [
   { ad: T('İlgili yazı', 'Related post'), link: post ? [post] : [] },
   { ad: T('Birlikte okunanlar', 'Related terms'), link: t.b.map((x) => [adi(x), yol(x)]) },
 ] as { ad: string; link: [string, string][] }[];
+const not = (tur: NotTur, m = terimNot(id, tur, lang)) => m ? notHtml(tur, m, lang) : '';
 const trAd = GENEL.find((x) => x.id === id)!.ad.replace(/ \([^)]*\)$/, '');
 ---
 <Detay lang={lang} title={title} description={t.tan} h1={hece(h1, lang)} lede={t.tan}
@@ -48,13 +50,15 @@ const trAd = GENEL.find((x) => x.id === id)!.ad.replace(/ \([^)]*\)$/, '');
   <Cizim id={id} lang={lang} />
   <h2>{T('Bilmeniz gerekenler', 'What you need to know')}</h2>
   <p>{t.u}</p>
+  <Fragment set:html={not('P', t.p)} />
   {t.o && <p class="dt-orn"><b>{T('Örnek', 'Example')}</b>{t.o}</p>}
   {t.tab && <><h2>{t.tab.ad}</h2><div class="dt-tw"><table><thead><tr>{t.tab.bas.map((x) => <th scope="col">{x}</th>)}</tr></thead><tbody>{t.tab.sat.map(([a, ...r]) => <tr><th scope="row">{a}</th>{r.map((x) => <td>{x}</td>)}</tr>)}</tbody></table></div></>}
+  <Fragment set:html={not('O')} />
   <h2>{T('Adım adım', 'Step by step')}</h2>
   <ol>{t.n.map((x) => <li>{x}</li>)}</ol>
-  <p class="dt-puf"><b>{T('Şantiyeden püf noktası', 'Tip from site')}</b>{t.p}</p>
-  <p class="dt-hata"><b>{T('Sık yapılan hata', 'Common mistake')}</b>{t.h}</p>
+  <Fragment set:html={not('H', t.h)} />
   {NOT[t.g] && <p class="dt-not">{NOT[t.g]}</p>}
+  <Fragment slot="son" set:html={not('T')} />
   <nav class="dt-nav" slot="son" aria-label={T('Bölümdeki terimler', 'Terms in this section')}>
     {once ? <a class="link" href={yol(once.id)} rel="prev">← {once.ad}</a> : <a class="link" href={yer.h}>← {g}</a>}
     {sonra ? <a class="link" href={yol(sonra.id)} rel="next">{sonra.ad} →</a> : <a class="link" href={kok}>{T('Tüm terimler', 'All terms')} →</a>}

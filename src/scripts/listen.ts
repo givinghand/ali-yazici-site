@@ -3,7 +3,8 @@
 // - Metin, sayfadaki sırayla paragraf/başlık/madde bloklarına, bloklar da kısa cümle parçalarına bölünür
 //   (Chrome uzun tek parçayı ~15 sn sonra kesiyor).
 // - Duraklatma, tarayıcıların pause/resume hatalarından kaçınmak için iptal + aynı parçadan yeniden başlatmadır.
-// - Okunan blok vurgulanır; ekran dışına çıkarsa (okur o sırada kaydırmıyorsa) görünüme getirilir.
+// - Okunan blok vurgulanır; ekran dışındaysa ortaya kaydırılır. Okur kendisi kaydırdıysa 5 sn beklenir,
+//   ekrana sığmayan uzun blokta okunan yer izlenir.
 // - Birim, kısaltma, formül ve sayılar lib/seslendir.js'teki konuşma karşılıklarıyla okunur.
 // - Tablo önce tek cümleyle özetlenir, sonra satır satır okunur.
 // - Dinleme açıkken bir paragrafa tıklamak oradan devam ettirir.
@@ -226,9 +227,25 @@ export function listen(): Clean {
     // Kapalı bir sorunun ya da kartın içi okunuyorsa o açılır
     const kapali = el.querySelector('details:not([open])') || el.closest('details:not([open])');
     if (kapali) (kapali as HTMLDetailsElement).open = true;
-    if (Date.now() - lastUser < 5000) return;
-    const r = el.getBoundingClientRect();
-    if (r.top < 150 || r.bottom > innerHeight - 110) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    takip();
+  };
+  // Okunan yeri ekranda tutar: görünmüyorsa, yapışkan üst çubuklarla alttaki oynatıcının arasına ortalar
+  const takip = () => {
+    if (!cur || Date.now() - lastUser < 5000) return;
+    const r = cur.getBoundingClientRect();
+    const ust = 130, alt = innerHeight - (document.documentElement.classList.contains('listen-dock') ? 100 : 30);
+    let orta = (r.top + r.bottom) / 2;
+    if (r.height <= alt - ust) { if (r.top >= ust && r.bottom <= alt) return; }
+    else { // uzun blok: okunan yerin bloktaki oranı
+      const b = chunks[i].b, bas = chunks[first[b]].c, son = chunks[first[b + 1]]?.c ?? chars;
+      const oran = state !== 'play' ? 0 : ses ? (audio.currentTime - chunks[i].s!) / (chunks[i].e! - chunks[i].s!) : (chunks[i].c + off - bas) / (son - bas);
+      orta = r.top + r.height * Math.max(0, Math.min(1, oran || 0));
+      if (orta >= ust + 30 && orta <= alt - 60) return;
+    }
+    let kutu = cur.parentElement; // yayın panelinde sayfa değil panel kayar
+    while (kutu && kutu !== document.body && !(kutu.scrollHeight > kutu.clientHeight && /auto|scroll/.test(getComputedStyle(kutu).overflowY))) kutu = kutu.parentElement;
+    const fark = orta - (ust + alt) / 2;
+    if (Math.abs(fark) > 8) (kutu && kutu !== document.body ? kutu : window).scrollBy({ top: fark, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   };
   // Okunan parçada kalınan yer (ses motoru sözcük olayı veriyorsa): devam ederken baş tarafı yinelenmez
   let off = 0, errK = -1, sessiz = 0;
@@ -297,6 +314,7 @@ export function listen(): Clean {
   const halt = () => { tok++; synth.cancel(); if (ses) audio.pause(); };
   // Bazı tarayıcılar "bitti" olayını hiç göndermiyor: motor 3 sn sessiz kalırsa sıradaki parçaya geçilir
   const bekci = setInterval(() => {
+    if (state === 'play') takip(); // okur başka yere kaydırdıysa ya da uzun blokta okuma ilerlediyse
     if (ses || state !== 'play' || synth.speaking !== false || synth.pending) { sessiz = 0; return; }
     if (++sessiz < 3) return;
     halt();
@@ -323,6 +341,7 @@ export function listen(): Clean {
 
   const onPlay = () => {
     if (state === 'play') { if (ses) off = audio.currentTime; halt(); state = 'pause'; ui(); return; }
+    lastUser = 0;
     start(state === 'pause' ? i : 0, state === 'pause' ? off : 0);
   };
   const jump = (d: number) => {
@@ -349,6 +368,10 @@ export function listen(): Clean {
     lastUser = 0;
     halt(); speak(first[b]);
   };
+  // Klavyeyle, kaydırma çubuğuyla ya da sayfa içi bağlantıyla gezinmek de "okur kaydırıyor" sayılır
+  const onNav = (e: Event) => {
+    if (e instanceof MouseEvent ? e.clientX >= document.documentElement.clientWidth || (e.target as Element).closest?.('a[href^="#"]') : /^(Arrow|Page|Home|End| )/.test((e as KeyboardEvent).key)) onUser();
+  };
   const onKey = (e: KeyboardEvent) => {
     if (state === 'idle' || e.key !== 'Escape') return;
     stop();
@@ -369,6 +392,8 @@ export function listen(): Clean {
   stopB.addEventListener('click', () => stop());
   document.addEventListener('click', onBlock);
   document.addEventListener('keydown', onKey);
+  document.addEventListener('keydown', onNav);
+  document.addEventListener('pointerdown', onNav);
   addEventListener('wheel', onUser, { passive: true });
   addEventListener('touchmove', onTouch, { passive: true });
   addEventListener('pagehide', onLeave);
@@ -403,6 +428,8 @@ export function listen(): Clean {
     document.documentElement.classList.remove('listen-dock');
     document.removeEventListener('click', onBlock);
     document.removeEventListener('keydown', onKey);
+    document.removeEventListener('keydown', onNav);
+    document.removeEventListener('pointerdown', onNav);
     removeEventListener('wheel', onUser);
     removeEventListener('touchmove', onTouch);
     clearInterval(bekci);

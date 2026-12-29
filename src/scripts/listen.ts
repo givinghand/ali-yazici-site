@@ -5,7 +5,7 @@
 // - Duraklatma, tarayıcıların pause/resume hatalarından kaçınmak için iptal + aynı parçadan yeniden başlatmadır.
 // - Okunan blok vurgulanır; ekran dışına çıkarsa (okur o sırada kaydırmıyorsa) görünüme getirilir.
 // - Birim, kısaltma, formül ve sayılar lib/seslendir.js'teki konuşma karşılıklarıyla okunur.
-// - Tablo tek cümleyle özetlenir; satır satır okuma dinleyicinin seçimine bağlıdır.
+// - Tablo önce tek cümleyle özetlenir, sonra satır satır okunur.
 // - Dinleme açıkken bir paragrafa tıklamak oradan devam ettirir.
 
 import { m, virgul, yerel } from './dil';
@@ -126,8 +126,6 @@ export function listen(): Clean {
   let chars = 0;
   const live: HTMLElement[] = [];
   const sec: string[] = []; // her bloğun bağlı olduğu başlık (çubukta gösterilir)
-  let satirli = false; // tablolar satır satır okunsun mu
-  try { satirli = localStorage.getItem('ay-tablo') === '1'; } catch {}
   // Ses dosyası üretimi okunacak metni buradan alır (tablo satırları dahil)
   (box as any).ayMetin = () => blocks.map((el) => clean(el, lang)).filter(Boolean).map((t) => ({ h: ozet(t), t }));
   let ses: Map<string, [number, number]> | null = null; // hazır ses dosyası: metin özeti → [başlangıç, bitiş]
@@ -137,7 +135,6 @@ export function listen(): Clean {
     chars = 0; chunks.length = first.length = live.length = sec.length = 0;
     let head = '';
     blocks.forEach((el) => {
-      if (el.matches('tr') && !satirli) return;
       const t = clean(el, lang);
       if (!t) return;
       const b = live.length;
@@ -229,7 +226,6 @@ export function listen(): Clean {
     if (!ses || state !== 'play' || audio.seeking || audio.currentTime < chunks[i].e!) return;
     const n = chunks[i + 1];
     if (!n) { stop(true); return; }
-    if (n.s! - audio.currentTime > 1) audio.currentTime = n.s!; // okunmayan tablo satırları atlanır
     if (audio.currentTime >= n.s! - .3) { i++; mark(live[n.b]); ui(); }
   });
   audio.addEventListener('ended', () => { if (ses && state === 'play') stop(true); });
@@ -312,23 +308,6 @@ export function listen(): Clean {
     localStorage.setItem('ay-rate', String(rate));
     if (state === 'play') { if (ses) off = audio.currentTime; halt(); speak(i, off); } else ui();
   };
-  // Tablo satırlarını aç/kapat: okuma, bulunduğu yerden sürer
-  const tblB = $<HTMLButtonElement>('.ls-tbl');
-  tblB.hidden = !blocks.some((el) => el.matches('table'));
-  tblB.setAttribute('aria-pressed', String(satirli));
-  const onTablo = () => {
-    const el = live[chunks[i].b], sira = blocks.indexOf(el);
-    satirli = !satirli;
-    try { localStorage.setItem('ay-tablo', satirli ? '1' : '0'); } catch {}
-    tblB.setAttribute('aria-pressed', String(satirli));
-    if (state === 'play') halt();
-    kur();
-    let b = live.findIndex((x) => blocks.indexOf(x) >= sira); if (b < 0) b = live.length - 1;
-    i = state === 'idle' ? 0 : first[b];
-    off = 0;
-    if (state === 'play') speak(i); else { if (state === 'pause') mark(live[b]); ui(); }
-  };
-  tblB.addEventListener('click', onTablo);
   const onBlock = (e: MouseEvent) => {
     // Kaydırmayı durdurmak için yapılan dokunuş okumayı başka yere atlatmasın
     if (state === 'idle' || Date.now() - lastTouch < 600) return;

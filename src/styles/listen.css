@@ -52,10 +52,7 @@
 .listen.on .ls-lbl { font-size: 13.5px }
 .listen.on :is(.ls-step, .ls-stop) { width: 32px; height: 40px }
 .listen.playing.on .ls-play::after { content: none }
-/* Tablo okuma seçimi: yalnız sayfada tablo varken görünür */
-.ls-tbl { min-height: 32px; padding: 0 12px !important; border: 1px solid var(--rule) !important; border-radius: 999px !important; font: 600 13px/1 var(--body) !important; color: var(--ink-2) !important }
-.listen :is(.ls-tbl, .ls-stop)[hidden] { display: none }
-.ls-tbl[aria-pressed=true] { color: var(--ink) !important; border-color: var(--acc) !important; box-shadow: inset 0 0 0 1px var(--acc) }
+.listen .ls-stop[hidden] { display: none }
 .ls-note { margin: 8px 18px 0; font: 400 12.5px/1.4 var(--body); color: var(--ink-2) }
 
 /* Okunan blok */
@@ -68,7 +65,6 @@
   .listen { margin-bottom: 20px }
   .listen.on { top: 70px }
   .sub-on .listen.on { top: 118px }
-  .listen.on .ls-tbl { display: none }
   .ls-bar { gap: 10px; padding: 6px 8px 6px 6px }
   .ls-play { width: 40px; height: 40px }
   .ls-step { width: 32px; height: 32px }

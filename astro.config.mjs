@@ -50,6 +50,8 @@ for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync('./src/data/seo-e
 // Terim, şablon, maliyet ve endeks alt sayfaları bağlı oldukları bölümün tarihini alır
 const altGuncel = (u) => { const k = Object.keys(LASTMOD).filter((x) => x.startsWith('http') && u.startsWith(x)).sort((a, b) => b.length - a.length)[0]; return k ? LASTMOD[k] : undefined; };
 
+const SES_HOST = 'https://huggingface.co https://*.huggingface.co https://*.hf.co';
+
 export default defineConfig({
   site: SITE,
   base: BASE,
@@ -75,7 +77,9 @@ export default defineConfig({
         "default-src 'self'",
         `img-src 'self' data:${GC ? ' ' + GC_HOST : ''}`,
         "font-src 'self'",
-        `connect-src 'self' https://open.er-api.com${GC ? ' ' + GC_HOST : ''}`,
+        // Sesli okuma dosyaları Hugging Face'ten gelir (dosyalar *.hf.co adreslerine yönlenir)
+        `connect-src 'self' https://open.er-api.com ${SES_HOST}${GC ? ' ' + GC_HOST : ''}`,
+        `media-src 'self' ${SES_HOST}`,
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self' mailto:",

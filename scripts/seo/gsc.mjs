@@ -11,7 +11,7 @@ async function fetchJSON(url, options = {}) {
     throw new Error(`Remote service returned HTTP ${response.status}`);
   }
 }
-async function googleToken() {
+export async function googleToken() {
   const key = JSON.parse(process.env.GSC_CREDENTIALS_JSON || '{}');
   if (key.type !== 'service_account' || !key.client_email || !key.private_key) throw new Error('Invalid GSC_CREDENTIALS_JSON');
   const enc = obj => Buffer.from(JSON.stringify(obj)).toString('base64url');

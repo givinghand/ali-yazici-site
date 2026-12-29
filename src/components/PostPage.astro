@@ -92,7 +92,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
       </nav>
     )}
     {post.rendered?.html ? <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)} set:html={notlariDagit(acilirlar(govde(withPostImages(terimBag(post.rendered.html, adi(post.id), lang), post.id, lang), lang)), `y:${adi(post.id)}`, lang)} /> : <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)}><Content /></div>}
-    <Bitti lang={lang} bolum={toc.length} dk={readMins(post.body)} sira={(related[0] || prev) && { h: url((related[0] || prev).id), ad: (related[0] || prev).data.title }} />
+    <Bitti lang={lang} ozet={[[toc.length > 1 ? toc.length : 0, T('bölüm', 'sections')], [readMins(post.body), T('dk okuma', 'min read')]]} sira={(related[0] || prev) && { h: url((related[0] || prev).id), ad: (related[0] || prev).data.title }} />
     <footer class="article" style="margin-top:56px">
       {d.tags.length > 0 && <ul class="chips">{d.tags.map((g: string) => <li>#{g}</li>)}</ul>}
       <Author lang={lang} />

@@ -11,7 +11,7 @@ export function kapi(kart: HTMLElement, acildi: () => void): () => void {
     return () => io.disconnect();
   }
   const ip = k.querySelector<SVGPathElement>('.bt-ip')!, agirlik = k.querySelector<SVGGElement>('.bt-agirlik')!;
-  const yuzde = k.querySelector<HTMLElement>('.bt-yuzde')!, metin = document.querySelector<HTMLElement>('main .prose');
+  const yuzde = k.querySelector<HTMLElement>('.bt-yuzde')!, metin = document.querySelector<HTMLElement>('main .prose, main .dt-m');
   const bas = kart.querySelector<HTMLElement>('.bt-bas')!;
   // Başlık sözcük sözcük yükselir
   const asil = bas.textContent || '';
@@ -20,7 +20,7 @@ export function kapi(kart: HTMLElement, acildi: () => void): () => void {
   const mengene = document.createElement('div');
   mengene.className = 'bt-mengene';
   mengene.setAttribute('aria-hidden', 'true');
-  mengene.innerHTML = '<i></i><i></i>';
+  mengene.innerHTML = '<i></i><i></i><b></b>';
   document.body.append(mengene);
   k.classList.add('kapi');
   let acik = false, kare = 0;
@@ -41,7 +41,11 @@ export function kapi(kart: HTMLElement, acildi: () => void): () => void {
   const ac = () => {
     if (acik) return;
     acik = true;
+    document.body.classList.add('bt-gorunur');
     k.classList.add('acik');
+    // Kopan hattın yerinden ekran boyunca ince bir ışık çizgisi geçer
+    degisken(mengene, '--y', `${Math.round(ip.getBoundingClientRect().bottom)}px`);
+    mengene.classList.add('koptu');
     metin?.classList.add('bt-yay');
     sikis(0);
     // Kopan hat sönümlenerek titrer
@@ -73,9 +77,20 @@ export function kapi(kart: HTMLElement, acildi: () => void): () => void {
       yuzde.textContent = p > 0.02 ? String(Math.round(p * 100)) : '';
     };
   };
+  // Fareyle gezerken kartın üzerinde hafif bir ışık imleci izler
+  const isik = (e: PointerEvent) => {
+    if (e.pointerType !== 'mouse') return;
+    const r = kart.getBoundingClientRect();
+    degisken(kart, '--mx', `${Math.round(e.clientX - r.left)}px`);
+    degisken(kart, '--my', `${Math.round(e.clientY - r.top)}px`);
+  };
+  kart.addEventListener('pointermove', isik);
+  // Telefonda "yukarı" düğmesi kartın bağlantısını örtmesin
+  const gozcu = new IntersectionObserver((es) => document.body.classList.toggle('bt-gorunur', es[0].isIntersecting && acik), { threshold: [0, 0.6] });
+  gozcu.observe(kart);
   const odak = () => ac();
   kart.addEventListener('focusin', odak);
   simdi(f);
   const off = kaydirinca(f);
-  return () => { off(); cancelAnimationFrame(kare); kart.removeEventListener('focusin', odak); mengene.remove(); if (metin) { metin.style.transform = ''; metin.classList.remove('bt-yay'); } };
+  return () => { off(); gozcu.disconnect(); document.body.classList.remove('bt-gorunur'); cancelAnimationFrame(kare); kart.removeEventListener('focusin', odak); kart.removeEventListener('pointermove', isik); mengene.remove(); if (metin) { metin.style.transform = ''; metin.classList.remove('bt-yay'); } };
 }

@@ -1,5 +1,10 @@
 {
  "ui": {
+  "Entry completed": "Fiche terminée",
+  "You have reached the end of the entry.": "Vous êtes arrivé à la fin de la fiche.",
+  "Next term": "Terme suivant",
+  "steps": "étapes",
+  "questions": "questions",
   "Keep scrolling to finish": "Continuez à défiler pour terminer",
   "Site sections": "Rubriques du site",
   "Search the site": "Rechercher sur le site",

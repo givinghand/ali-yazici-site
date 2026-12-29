@@ -4,7 +4,8 @@ import { m } from './dil';
 import { kapi } from './kapi';
 
 const AD = 'ay-okunan';
-const okunanlar = (): string[] => { try { return JSON.parse(localStorage.getItem(AD) || '[]'); } catch { return []; } };
+const TERIM = 'ay-okunan-terim';
+const okunanlar = (ad = AD): string[] => { try { return JSON.parse(localStorage.getItem(ad) || '[]'); } catch { return []; } };
 const yol = (p: string) => p.replace(/\/$/, '');
 
 function gruplar(): () => void {
@@ -65,7 +66,7 @@ function isaretKartlari(g: HTMLElement, kutu: HTMLInputElement[]) {
 }
 
 function isaretle() {
-  const l = new Set(okunanlar());
+  const l = new Set([...okunanlar(), ...okunanlar(TERIM)]);
   if (!l.size) return;
   document.querySelectorAll<HTMLAnchorElement>('main a.kk, main a.post').forEach((a) => a.classList.toggle('okundu', l.has(yol(a.pathname))));
 }
@@ -79,10 +80,11 @@ function bitis(): () => void {
     kart.classList.add('in');
     // Sayfanın sonuna atlayan sayılmaz: yazıda en az 20 saniye kalınmış olmalı
     z = window.setTimeout(() => {
-      const l = okunanlar(), p = yol(location.pathname);
-      if (!l.includes(p)) { l.push(p); try { localStorage.setItem(AD, JSON.stringify(l)); } catch {} }
+      const terim = kart.dataset.tur === 'terim', ad = terim ? TERIM : AD;
+      const l = okunanlar(ad), p = yol(location.pathname);
+      if (!l.includes(p)) { l.push(p); try { localStorage.setItem(ad, JSON.stringify(l)); } catch {} }
       const say = kart.querySelector<HTMLElement>('[data-bitti-say]')!;
-      say.textContent = m('Bu cihazda tamamladığınız yazı sayısı: {a}', 'Posts you have completed on this device: {a}', l.length);
+      say.textContent = terim ? m('Bu cihazda tamamladığınız terim sayısı: {a}', 'Terms you have completed on this device: {a}', l.length) : m('Bu cihazda tamamladığınız yazı sayısı: {a}', 'Posts you have completed on this device: {a}', l.length);
       say.classList.add('var');
       isaretle();
     }, Math.max(0, 20000 - (Date.now() - t0)));

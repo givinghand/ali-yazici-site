@@ -1,5 +1,10 @@
 {
  "ui": {
+  "Entry completed": "Статья прочитана",
+  "You have reached the end of the entry.": "Вы дошли до конца статьи.",
+  "Next term": "Следующий термин",
+  "steps": "шагов",
+  "questions": "вопросов",
   "Keep scrolling to finish": "Листайте дальше, чтобы завершить",
   "Site sections": "Разделы сайта",
   "Search the site": "Поиск по сайту",

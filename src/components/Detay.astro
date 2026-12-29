@@ -39,5 +39,6 @@ const yanVar = yanlar.length > 0 || Astro.slots.has('yan');
     </article>
     {yanVar && <Yan etiket={T('İlgili sayfalar', 'Related pages')} gruplar={yanlar}><slot name="yan" /></Yan>}
   </div>
+  {Astro.slots.has('bitti') && <div class="wrap dt-bitti"><slot name="bitti" /></div>}
   <script type="application/ld+json" set:html={JSON.stringify(graph)} />
 </Base>

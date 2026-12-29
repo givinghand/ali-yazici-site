@@ -1,5 +1,10 @@
 {
  "ui": {
+  "Entry completed": "اكتملت المادة",
+  "You have reached the end of the entry.": "وصلتم إلى نهاية المادة.",
+  "Next term": "المصطلح التالي",
+  "steps": "خطوات",
+  "questions": "أسئلة",
   "Keep scrolling to finish": "واصل التمرير للإنهاء",
   "Site sections": "أقسام الموقع",
   "Search the site": "ابحث في الموقع",

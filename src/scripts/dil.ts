@@ -34,6 +34,7 @@ const S: Record<string, string[]> = {
   'Open all': ['Alle öffnen', 'Tout ouvrir', 'Abrir todo', 'فتح الكل', 'Открыть все'],
   'Close all': ['Alle schließen', 'Tout fermer', 'Cerrar todo', 'إغلاق الكل', 'Закрыть все'],
   'Posts you have completed on this device: {a}': ['Auf diesem Gerät zu Ende gelesene Beiträge: {a}', 'Articles terminés sur cet appareil : {a}', 'Artículos terminados en este dispositivo: {a}', 'المقالات التي أكملتها على هذا الجهاز: {a}', 'Статей дочитано на этом устройстве: {a}'],
+  'Terms you have completed on this device: {a}': ['Auf diesem Gerät zu Ende gelesene Begriffe: {a}', 'Termes terminés sur cet appareil : {a}', 'Términos terminados en este dispositivo: {a}', 'المصطلحات التي أكملتها على هذا الجهاز: {a}', 'Терминов дочитано на этом устройстве: {a}'],
   Done: ['Fertig', 'Terminé', 'Terminado', 'انتهى', 'Готово'],
   'Where you left off: ': ['Zuletzt gelesen: ', 'Vous en étiez à : ', 'Se quedó en: ', 'توقفت عند: ', 'Вы остановились здесь: '],
 };

@@ -67,6 +67,23 @@ jobs:
           settings: '{"disableAllHooks":true,"permissions":{"defaultMode":"dontAsk"}}'
           show_full_output: 'false'
           display_report: 'false'
+      # Uygun yazı olmayan haftalarda da abonelik bağlantısı denenir; süresi dolan yetki erkenden görünür.
+      - name: Claude bağlantı testi
+        if: steps.context.outputs.has_candidates != 'true'
+        uses: anthropics/claude-code-action@a1c1ca95b1c7d4bc259239f197fef687e3c00ebf
+        with:
+          github_token: ${{ github.token }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: 'Reply with OK.'
+          claude_args: >-
+            --model haiku
+            --max-turns 1
+            --tools ""
+            --permission-mode dontAsk
+            --disallowedTools "mcp__*"
+          settings: '{"disableAllHooks":true,"permissions":{"defaultMode":"dontAsk"}}'
+          show_full_output: 'false'
+          display_report: 'false'
       - name: Öneriyi doğrula ve uygula
         if: steps.context.outputs.has_candidates == 'true'
         id: apply

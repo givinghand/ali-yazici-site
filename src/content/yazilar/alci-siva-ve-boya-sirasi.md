@@ -11,8 +11,8 @@ tags: [alçı-sıva, sıva, boya, metraj, ince-işler]
 Duvarın makyajı boya, cildi sıvadır. Cilt nemliyse makyaj akar; alçı kurumadan atılan boyanın başına gelen de budur.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Bir dairede boya ekibi pazartesi işe başlayacak olsun. Duvarın yüzeyi açık renk görünse de ölçümde nemin hâlâ yüksek olduğu anlaşılıyor. Boyayı takvime yetiştirmek için uygulamak yerine kuruma koşulları düzeltilip yeniden ölçüm yapıldığında, birkaç günlük bekleme sonradan bütün duvarı kazıyıp boyama işini önlüyor.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Yeni taşındığınız evde duvarı sabah boyayıp akşam tablo asmak istersiniz; boya yüzeyi kuru görünür, ama alttaki nem kabarmayı birkaç gün sonra gösterir. Şantiyede de alçı, sıva ve boya arasındaki bekleme süresi takvim boşluğu değildir. Her katmanın gerçekten hazır olduğunu ölçüp bir sonrakine öyle geçersiniz.</p>
 </aside>
 
 ## Hangi sıva nereye?

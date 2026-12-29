@@ -11,8 +11,8 @@ tags: [çatı, çatı-eğimi, kiremit, metraj, osb]
 Çatı, binanın şemsiyesidir. Şemsiyeyi biraz eğik tutunca su omzunuza değil yana akar; çok yatırınca birikir, çok dikince rüzgâr alır. Çatı eğimi de aynı dengeyi arar.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Çatı kaplaması için sipariş verirken yalnız binanın plandaki alanı kullanılsın. Eğimli yüzeyin gerçek alanı ve kesim kayıpları hesaba katılmadığında malzeme son sırada eksilebilir. Çatı geometrisi, ürünün uygulama koşulları ve detaylar birlikte çıkarıldığında sipariş de teklif de aynı kapsamı anlatır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Bir yokuşu haritada cetvelle ölçtüğünüzde yol kısa görünür; yürürken çıktığınız eğimi bacaklarınız hisseder. Çatının plandaki alanı ile kaplanacak eğimli yüzeyi de aynı değildir. Siparişi eğimli alan, saçak ve kesim payıyla yapmak eksik malzemeyi son gün fark etmeyi önler.</p>
 </aside>
 
 ## Çatı çeşitleri

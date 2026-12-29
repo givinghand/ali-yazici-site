@@ -15,8 +15,8 @@ Taşeron yönetimi, aslında elinizde doğru zamanda oynayacağınız birkaç ko
 Aşağıdaki örnek düzen, sözleşme hazırlığından kesin hesap ve teminat iadesine kadar bütün aşamaları ve onaylı alt taşeronları kapsar.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Taşeronun eksik yaptığı bir imalat için sözlü uyarı verildiğini düşünün. Düzeltmenin kapsamı, sorumlusu ve son tarihi kaydedilmezse bir sonraki toplantıda aynı konu yeniden açılır. Sözleşmeye uygun bildirim ve takip düzeni kurulduğunda beklenti herkes için görünür olur; sonraki işlem de belgelenmiş sürece dayanır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Eve çağırdığınız tamirciye “şurayı düzelt” deyip hangi parçayı, ne zamana kadar yapacağını söylemezseniz ertesi gün aynı sorunu konuşursunuz. Taşeronla da sözlü uyarı yerine konum, eksik iş, sorumlu ve son tarih yazılır. Yeniden kontrol kaydı tutulunca işin gerçekten kapanıp kapanmadığı görülür.</p>
 </aside>
 
 ## Bir sayfalık özet

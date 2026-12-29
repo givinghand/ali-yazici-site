@@ -17,8 +17,8 @@ Aşağıdaki 7 hata bu sıranın bir adımı atlandığında ortaya çıkıyor.
 <nav class="dz" aria-label="Doğrudan geçiş"><a href="#2-ataşmanı-geciktirmek">Ataşmana geç</a><a href="#4-ezbere-kesinti">Kesintiye geç</a></nav>
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Kredi kartıyla yapılan bir harcama, ekstre henüz gelmedi diye ortadan kalkmaz. Benzer biçimde sahada tamamlanan taşeron işi de fatura veya hakediş onayı beklerken maliyet takibinde görünür olmalıdır. Yapılan iş ve beklenen belge ayrı izlendiğinde ay sonundaki rapor, yalnız muhasebeye ulaşan evrakı değil mevcut yükümlülüğü de gösterir.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Arkadaşınızla hesabı bölüşürken önce geçen hafta ödediği kısmı çıkarmazsanız aynı yemeğe iki kez para verirsiniz. Hakedişte de birikimli miktarı bu dönemin miktarı sanmak aynı yanlışı büyütür. Önceki onaylı tutar, yeni ölçü ve kesintileri ayrı satırlarda görmek ödemeyi doğru döneme bağlar.</p>
 </aside>
 
 ## 1. Sahada doğrulamamak

@@ -13,8 +13,8 @@ tags: [nakit-akışı, S-eğrisi, finansman, iş-programı, hakediş]
 Bu sayıları bulmak için önce her işin maliyetini ödeme yapılacak aylara dağıtın. Ortaya çıkan tabloya **nakit akışı tablosu**, birikimli grafiğine **S-eğrisi** denir. Kâğıt üstünde kârlı bir iş de nakitsizlikten durabilir. Kârlılık ile ödeme gününde kullanılabilir nakit farklı göstergelerdir.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Aylık geliriniz giderlerinizi karşılıyor olsa da kira ayın başında, maaş ayın ortasında yatıyorsa aradaki günler için kaynak ayırmanız gerekir. Şantiyede de malzeme ve personel ödemeleri, hakediş tahsilatını beklemez. Tarihleri aynı tabloda görmek, ay sonunda açığı fark etmek yerine vade ve finansman kararlarını önceden vermenizi sağlar.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Ayın birinde kira, onunda kredi kartı ödemesi var; maaşınız yirmisinde yatacak. Ay sonunda toplam geliriniz yüksek olsa da ilk on dokuz gün cebinizde para gerekir. Şantiyede gider ve hakediş tahsilatını takvimde ayrı göstermek, kârlı işte bile oluşabilecek nakit açığını önceden görmenizi sağlar.</p>
 </aside>
 
 ## 1. Programa maliyet yükle

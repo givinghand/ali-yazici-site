@@ -13,8 +13,8 @@ tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 İş programı, bağımlılıklar ve takvimler doğru girildiğinde [gecikmenin etkisini gösterir](https://www.gao.gov/assets/d1689G.pdf). İlerleme bilgisiyle güncellenmeyen bir Gantt şemasından bu cevap okunamaz.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Bir banyoda seramik ekibi hazır, fakat su yalıtımının kontrolü tamamlanmamış olsun. Seramikçiye daha fazla personel vermek, başlayabilmesi için gereken onayı öne çekmez. İşler arasındaki bağımlılık görüldüğünde müdahale doğru noktaya yapılır; programda önemli olan yalnız her işin süresi değil, bir sonrakini ne zaman serbest bıraktığıdır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Yola çıkmadan önce arabanın anahtarını bulmanız gerekir; bagaja ikinci valizi daha hızlı koymak anahtar yoksa sizi erken ulaştırmaz. İş programında da her gecikme bitiş tarihini aynı şekilde etkilemez. Seramik ekibini büyütmeden önce bekleyen su yalıtımı onayının kritik yol üzerinde olup olmadığına bakarsınız.</p>
 </aside>
 
 ## 1. İş kırılım yapısı (WBS)

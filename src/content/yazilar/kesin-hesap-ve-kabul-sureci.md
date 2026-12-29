@@ -13,8 +13,8 @@ Taşeron düzeltmeyi tamamlayabilir. Kontrol ekibi henüz incelemediyse kaydı �
 Son imalattan sonra saha ekibi eksikleri giderirken teknik ofis kesin miktarları mutabakata hazırlar. 2 iş aynı haftalarda yürür.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>İşin son günlerinde iki yıl önce kapanmış bir tesisatın miktarı sorulsun. İmzalı ölçü ve revizyon kaydı düzenli tutulmuşsa dosya açılarak cevap verilir; tutulmamışsa sökülmüş imalatı fotoğraflardan yeniden kurmaya çalışmak gerekir. Kesin hesabın ilk hakedişten itibaren hazırlanması, teslim dönemindeki iş yükünü bu yüzden azaltır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Taşınırken kutuların üzerine hangi odadan geldiğini yazmazsanız aylar sonra bir küçük parçanın izini sürersiniz. Şantiyede kapanan imalatın ölçüsü ve onayı kaydedilmezse son hesapta aynı arama yaşanır. Her bölüm bittiğinde dosyasını kapatmak, teslim masasında hafızaya güvenmekten sağlamdır.</p>
 </aside>
 
 ## 1. Geçici kabul

@@ -11,8 +11,8 @@ tags: [AS/RS, tepsili-depo, depo, yedek-parça, raf-sistemleri]
 Bir rafta 2 m'lik profil, yanında küçük bir motor, onun yanında açık bir vida kutusu. Bu ürünler ne palete ne kasaya düzgün sığar. Tepsili depo sorunu yükü değil, yükün altındaki yüzeyi standart yaparak çözer. Fırıncı da böyle yapar: poğaça, simit, kurabiye ayrı ayrı biçimdedir, ama hepsi fırına aynı tepsiyle girer.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Bir işletmede aynı rafta küçük bağlantı parçalarıyla uzun profiller saklanıyor olsun. Küçük parçalara uygun bir kasa seçimi, uzun ürünün de aynı sistemde taşınabileceği anlamına gelmez. Önce gerçek ürünler ölçülüp tepsiye yerleştirildiğinde kullanılabilir alan ve taşıma düzeni ortaya çıkar; katalogdaki konum sayısı ancak bundan sonra anlam kazanır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Çatal bıçak çekmecesine uzun bir süpürge koymaya çalıştığınızı hayal edin. Çekmecelerin sayısını artırmak uzun eşyanın sorununu çözmez. Tepsili depoda ürünlerin boy ve ağırlık dağılımına göre tepsi ölçüsü seçilirse yerleşim kâğıt üzerindeki kapasiteden gerçek kullanıma geçer.</p>
 </aside>
 
 ## Sistem nasıl çalışır?

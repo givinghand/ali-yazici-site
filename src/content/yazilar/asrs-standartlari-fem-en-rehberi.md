@@ -15,8 +15,8 @@ Aşağıdaki tablo, otomatik depolama ve geri alma sistemi (**AS/RS**) şartname
 > Not: Liste Aralık 2026 itibarıyla resmi yayıncı sayfalarından kontrol edilmiştir. Standartlar revize edilir; sözleşmeye yazmadan önce güncel sürümü yayıncıdan doğrulayın.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Bir kabul toplantısında üretici makinenin tek başına ölçülen hızını sunuyor, işletme ise rampadan çıkan paletleri sayıyor olsun. İki taraf farklı sınırları ölçtüğü için aynı testten farklı sonuç çıkarır. Testin başlangıç ve bitiş noktaları, yük koşulları ve duruşların ele alınışı sözleşmede netleştiğinde standart maddesi sahada uygulanabilir bir ölçüte dönüşür.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Bir lokantanın mutfağı dakikada on tabak çıkarabilir; garson iki tabak taşıyabiliyorsa müşterinin gördüğü hız on değildir. Makine kataloğundaki çevrim değeriyle işletmenin gerçek palet akışı da farklı olabilir. Kabul testinde hangi yükün, hangi koşulda, nereden nereye gittiğini birlikte tarif etmek gerekir.</p>
 </aside>
 
 ## FEM, EN ve VDI farkı

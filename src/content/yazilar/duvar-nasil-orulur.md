@@ -11,8 +11,8 @@ tags: [duvar, tuğla, gazbeton, bims, lento]
 İlk sıra, duvarın konumunu ve doğrultusunu belirler. Başlangıçtaki kot veya gönye farkı üst sıraları ve sıva kalınlığını etkileyebilir. İlk sırayı aks, kot ve proje ölçüleriyle kontrol edin.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Duvardaki ilk sıra birkaç milimetre kaçık başlasın. Üst sıralarda bu farkı harçla toparlamak, sıva kalınlığını ve kapı boşluklarını da etkileyebilir. İlk sırada aks, kot ve gönye kontrolüne ayrılan zaman, sonraki ekiplerin aynı hatayı farklı malzemelerle düzeltmesini önler.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>İlk düğmeyi yanlış iliklediğiniz gömlekte son düğmeye kadar bir kayma görürsünüz. Duvarın ilk sırası da teraziden kaçarsa üst sıralarda harçla düzeltmeye çalışmak yüzeyi ve kapı boşluğunu bozar. İlk sırayı ip ve teraziyle kurmak sonradan kalın sıvayla hata saklamaktan kolaydır.</p>
 </aside>
 
 ## Hangi malzeme?

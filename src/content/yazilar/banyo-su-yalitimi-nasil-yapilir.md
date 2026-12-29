@@ -11,8 +11,8 @@ tags: [su-yalıtımı, banyo, seramik, ıslak-hacim]
 Seramik su geçirmez, ama seramik döşeme geçirir. Su derzden, köşeden, süzgecin kenarından yol bulur ve alt komşunun tavanında çiçek açar. Banyoyu kuru tutan şey gördüğünüz karo değil, altındaki 2 milimetrelik katmandır.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Yeni banyoda seramikler döşendiğinde her şey tamamlanmış görünebilir. Oysa süzgeç çevresindeki küçük bir süreksizlik ilk kullanımda alt katta leke olarak ortaya çıkabilir. Kaplama öncesinde sistemin tarifine uygun kontrol ve sızdırmazlık deneyi yapıldığında kusur henüz erişilebilir durumdayken giderilir; güzel görünen yüzeyin altındaki iş de doğrulanmış olur.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Duştan sonra kapının önünde bir damla su görüp havluyla silersiniz; her gün aynı damla çıkıyorsa sorun havlu değildir. Süzgeç ve duvar birleşimindeki küçük açıklık suyu seramiğin altına taşıyabilir. Kaplama kapanmadan birleşimleri ve su testini kontrol etmek, alttaki komşunun tavanında iz beklemekten çok daha kolaydır.</p>
 </aside>
 
 ## Nerelere uygulanır?

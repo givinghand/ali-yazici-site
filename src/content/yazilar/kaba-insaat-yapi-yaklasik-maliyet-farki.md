@@ -13,8 +13,8 @@ tags: [kaba-inşaat, yapı-yaklaşık-maliyeti, maliyet, birim-maliyet, teklif]
 2 hesap farklı kapsam ve varsayımlara dayanıyor. Sonuçları karşılaştırmadan önce kapsam tablosuna bakın. Kapsamı ve hesap dayanağı farklı iki toplamın farkı, tek başına başka bir iş grubunun maliyetini vermez.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>İki teklifin başlığında da “inşaat maliyeti” yazdığını düşünün. Biri yalnız betonarme karkası, diğeri bitmiş yapıya ilişkin resmî hesap tabanını anlatıyorsa tutarların farklı olması beklenir. Kapsamlar yan yana yazılınca aradaki farkın doğrudan ince iş bedeli sayılamayacağı anlaşılır; önce aynı işin karşılaştırılması gerekir.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>İki ilan da “hazır ev” diye başlasın; birinde yalnız duvarlar ayaktadır, diğerinde mutfak ve kapılar da bitmiştir. Metrekareleri aynı olsa bile fiyatlar farklı işi anlatır. Kaba yapı maliyetiyle resmî yapı yaklaşık maliyetini karşılaştırmadan önce hangi işlerin hesaba girdiğini açmak gerekir.</p>
 </aside>
 
 ## Aynı bina, 2 sonuç

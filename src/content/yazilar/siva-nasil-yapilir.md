@@ -8,8 +8,8 @@ tags: ["siva"]
 ---
 Sıva, duvarın üstüne giydirilen ceket gibidir: eğrilikleri örter, yüzeyi korur ve boyaya hazırlar. Ceketin düzgün durması ise altındaki hazırlığa bağlıdır. Aşağıda işi sahadaki sırasıyla, yüzey hazırlığından küre kadar anlatıyoruz. Harç veya hazır sıva kullanırken karışım suyu, kat kalınlığı ve bekleme süresi için torbanın üstündeki ve ürün föyündeki değerleri esas alın.
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Bir odanın duvarları sıvaya hazır görünsün; ancak elektrik buatlarının yerleri henüz kesinleşmemiş olsun. Ekip yüzeyi kapatırsa sonraki gün açılan kanallar yeni imalatı bozar ve aynı alan yeniden onarım ister. Tesisat, yüzey temizliği ve uygulama koşulları işe başlamadan birlikte kontrol edildiğinde sıva ekibi işi bir kez, doğru sırayla tamamlayabilir.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Evin duvarını boyamadan önce eski bir çiviyi çıkarırsınız; boyadan sonra yeni priz yeri açmak yüzeyi yeniden bozar. Sıvada da tesisat borusu ve buat yeri kapanmadan kesinleşmelidir. Ekip işe başlamadan altlık, birleşimler ve uygulama koşulları kontrol edilince aynı duvar iki kez yapılmaz.</p>
 </aside>
 
 ## Başlamadan önce

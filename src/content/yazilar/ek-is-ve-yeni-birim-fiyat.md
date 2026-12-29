@@ -20,8 +20,8 @@ Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni
 | 4. Onay | Onaylı fiyat yazısı | Süre uzatımı kararı ayrı yazıda |
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>İşveren sahada yeni bir bölme duvar istediğinde ekip hemen başlayabilecek durumda olsun. Kapsam, miktar ve fiyatlandırma usulü kayda alınmazsa imalat bittiğinde talebin neyi içerdiği tartışılabilir. Talimat ve onay süreci sözleşmeye uygun biçimde yürütüldüğünde yapılan işin teknik tarifiyle ödeme dayanağı aynı dosyada buluşur.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Lokantada menüye dahil olmayan tatlıyı sipariş edince hesabın sonunda fiyatı ilk kez duymak istemezsiniz. Şantiyede sözleşme dışı bir bölme duvar istendiğinde de işin tarifi, ölçüsü ve fiyatı uygulamadan önce yazılı netleşmeli. Böylece biten imalat için iki taraf farklı bir hesap beklemez.</p>
 </aside>
 
 ## 1. Tespit

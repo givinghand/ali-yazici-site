@@ -11,8 +11,8 @@ tags: [beton, kür, kalıp, soğuk-hava, sıcak-hava]
 Beton kurumaz, sertleşir. İçindeki çimento suyla tepkimeye girer ve bu tepkime sıcaklığa çok duyarlıdır. Sıcaklık, dayanım gelişimini ve korunma ihtiyacını etkiler.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Döküm saati için uygun görünen hava, gün içinde rüzgâr ve sıcaklıkla değişsin. Beton yerleştirilmiş olsa da yüzeyin korunması ve kür koşullarının sürdürülmesi gerekir. Hava verisi, tedarik ve koruma planı birlikte hazırlandığında ekip döküm bittikten sonra malzeme aramak zorunda kalmaz.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Yaz günü masadaki su bardağı rüzgârda daha hızlı boşalmasa da yüzeyindeki damlalar hızla kurur. Yeni dökülmüş betonun yüzeyi de güneş ve rüzgârda su kaybedebilir; kışın ise soğuk başka bir risk doğurur. Döküm saati, koruma ve kür planı o günün gerçek hava koşuluna göre hazırlanır.</p>
 </aside>
 
 ## Sıcaklık tablosu

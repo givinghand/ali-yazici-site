@@ -1037,37 +1037,68 @@ html[dir=rtl] .sn-rail { direction: ltr }
 /* Yalnız yazara ait açıklayıcı anlatılar; teknik alıntı ve tutanaklardan ayrıdır. */
 .anlati {
   position: relative;
-  margin-block: clamp(26px, 4vw, 42px);
-  padding: clamp(22px, 3vw, 34px);
-  border-inline-start: 4px solid var(--acc-ink);
-  border-radius: 0 12px 12px 0;
-  background: light-dark(#e6eeea, #142722);
-  color: var(--ink);
+  isolation: isolate;
+  margin-block: clamp(32px, 5vw, 52px);
+  padding: clamp(28px, 4vw, 42px);
+  border: 1px solid light-dark(#d9bea0, #635340);
+  border-top: 5px solid light-dark(#b55b30, #f1a46c);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 95% 8%, light-dark(rgba(211, 142, 84, .22), rgba(208, 133, 79, .13)), transparent 32%),
+    repeating-linear-gradient(0deg, transparent 0 32px, light-dark(rgba(142, 110, 70, .035), rgba(255, 230, 195, .025)) 33px 34px),
+    light-dark(#fff9ed, #251f1b);
+  box-shadow: 0 12px 0 -5px light-dark(#eadac3, #3a3026), 0 22px 36px -28px rgba(27, 32, 28, .42);
+  color: light-dark(#28221d, #f6e9d7);
   break-inside: avoid;
 }
 .anlati::before {
-  content: 'Bir örnekle düşünelim';
-  display: block;
-  margin-block-end: 12px;
-  color: var(--acc-ink);
-  font: 600 12px/1.4 var(--body);
-  letter-spacing: .06em;
+  content: '✦  HAYATTAN BİR SAHNE';
+  display: inline-block;
+  margin-block-end: 18px;
+  padding: 6px 12px 5px;
+  border-radius: 999px;
+  background: light-dark(#f4dcc0, #48352b);
+  color: light-dark(#874322, #ffd0a4);
+  font: 800 11px/1.3 var(--display);
+  letter-spacing: .12em;
+}
+.anlati::after {
+  content: '“';
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: clamp(16px, 3vw, 32px);
+  color: light-dark(rgba(174, 91, 45, .14), rgba(246, 177, 115, .12));
+  font: 150px/.9 Georgia, serif;
+  pointer-events: none;
 }
 .anlati p,
 .prose .anlati p,
 .dt-m .anlati p {
   margin: 0;
   font-family: Georgia, 'DejaVu Serif', 'Times New Roman', serif;
-  font-size: clamp(20px, 2.3vw, 24px);
+  font-size: clamp(17px, 2vw, 20px);
   font-weight: 400;
-  font-style: italic;
-  line-height: 1.65;
+  font-style: normal;
+  line-height: 1.72;
   text-wrap: pretty;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
   hyphens: none;
 }
+.anlati p::first-letter {
+  float: left;
+  margin: .06em .12em 0 0;
+  color: light-dark(#b55b30, #f1a46c);
+  font: 700 2.65em/.82 Georgia, serif;
+}
+.anlati p::first-line { font-weight: 700 }
+@media (max-width: 600px) {
+  .anlati { padding: 24px 22px 28px; border-radius: 14px }
+  .anlati::after { font-size: 120px }
+}
 @media print {
-  .anlati { background: transparent; color: #000; border-color: #555; padding: 12pt; }
-  .anlati::before { color: #333; }
+  .anlati { background: transparent; box-shadow: none; color: #000; border-color: #777; padding: 12pt; }
+  .anlati::before { background: transparent; color: #333; padding: 0; }
+  .anlati::after { display: none }
   .anlati p, .prose .anlati p, .dt-m .anlati p { font-size: 12pt; }
 }

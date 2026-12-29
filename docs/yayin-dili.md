@@ -10,15 +10,15 @@ Bu sitenin dili, teknik ofis ve şantiye deneyimini doğal Türkçeyle aktarmal�
 
 ## Açıklayıcı örnekler
 
-Her Türkçe yazı ve açıklama belgesinde konuya özgü kısa bir anlatı bulunur. Amaç bilgiye ara vermek değil, o bilginin bir kararda nasıl kullanılacağını göstermektir. Anlatı bir durumla başlar, neye bakıldığını açıklar ve alınacak kararın etkisini gösterir. Her sayfaya aynı benzetmeyi veya aynı kapanış cümlesini eklemeyin.
+Her Türkçe yazı ve açıklama belgesinde konuya özgü kısa bir sahne bulunur. Önce okuyucunun gözünde canlanacak gündelik bir olay kurun: pazarda alınan üç kasa meyve, ayın beşindeki kira, eksik gelen dolap menteşesi gibi. Bir kişi, nesne, miktar veya zaman ayrıntısı sahneyi elle tutulur kılar. Ardından bu olayın teknik konudaki karşılığını bir veya iki cümlede gösterin. Tanımı başka kelimelerle tekrar etmek anlatı değildir. Her sayfaya aynı benzetmeyi veya aynı kapanış cümlesini eklemeyin.
 
-Örnek: Ay sonundaki kredi kartı ekstresi geçmiş harcamayı gösterir. Ay ortasında yapılan kontrol ise artan giderleri ve kalan ödemeleri görüp sonraki günler için yol haritası çizmeyi sağlar. Maliyet kontrolü de gerçekleşeni raporlamanın yanında kalan işi ve nakit ihtiyacını öngörmeye yarar.
+Örnek: Ayın on beşinde kart uygulamanızda market harcamasının beklediğinizden fazla olduğunu görün. Kalan iki haftanın alışverişini buna göre ayarlayabilirsiniz. Maliyet kontrolü de gerçekleşeni erken göstererek kalan imalata ve nakit ihtiyacına müdahale edecek zaman kazandırır.
 
 Temsili durumları gerçek bir proje, müşteri olayı veya yazarın yaşadığı bir anı gibi sunmayın. Kullanıcının vermediği birinci tekil şahıs deneyimi üretmeyin. Mevcut sayısal örnekleri, kaynakları ve ölçüm kurallarını koruyun.
 
 ## Uygulama
 
-- Yazılarda anlatı, ilgili açıklamanın yanında `<aside class="anlati" aria-label="Bir örnekle düşünelim"><p>…</p></aside>` olarak bulunur. Her alıntı veya tutanak bu sınıfı almaz.
+- Yazılarda anlatı, ilgili açıklamanın yanında `<aside class="anlati" aria-label="Hayattan bir sahne"><p>…</p></aside>` olarak bulunur. Her alıntı veya tutanak bu sınıfı almaz.
 - Sözlük örnekleri `src/data/anlatilar.ts` içinde terim kimliğiyle, araç/şablon/malzeme örnekleri `src/data/sayfa-anlatilari.ts` içinde tutulur. Sayfalar bunları `Anlati.astro` ile gösterir.
-- Anlatılarda ana metinden farklı serif yazı ailesi, ölçülü italik, belirgin kenar çizgisi ve açık/koyu temaya uyumlu zemin kullanılır. Animasyon veya otomatik hareket eklenmez.
+- Anlatılar sıcak kâğıt tonlu, ayrı başlıklı kartlarda; serif yazı ailesi ve belirgin ilk harfle gösterilir. Açık ve koyu temada okunurluğu koruyun. Animasyon veya otomatik hareket eklemeyin.
 - Yeni bir Türkçe belge eklendiğinde örneği de yazın. Çeviri sayfasına Türkçe anlatı taşımayın; diğer diller için ayrıca editoryal çeviri gerekir.

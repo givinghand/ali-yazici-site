@@ -11,8 +11,8 @@ tags: [AS/RS, istif-makinesi, depo, palet-rafı, raf-sistemleri]
 Aynı binaya kaç palet sığar? Cevap 2 palet arasındaki birkaç santimetrede gizlidir. Göz boyunu, koridor enini ve kat aralığını doğru seçmeden kapasite de maliyet de tutmaz. Bu yazı istif makineli palet deposunun ölçülerini ve [otomatik depo bütçe aracında](/araclar/asrs-anahtar-teslim) kullandığım kabulleri anlatıyor. Yerleşimde tekrar eden küçük paylar toplam kapasite üzerinde belirgin fark oluşturabilir.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Yerleşim toplantısına iki tedarikçi de aynı kapasiteyi yazarak gelsin. Biri Euro palet, diğeri daha geniş bir palet ve farklı yük taşması kabul etmişse rakamlar aynı ihtiyacı anlatmaz. Palet ölçüsü, yük sınırı ve gerekli boşluklar ortaklaştırıldığında gerçek kapasite görünür; siparişten önce yapılan bu kontrol sonradan kaybedilecek raf gözlerini önler.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Arabanızı dar bir otoparka aldığınızı düşünün: park yeri sayısı tabelada yeterli görünür, ama kapılar açılmıyorsa düzen kullanışlı değildir. Depoda da raf gözü sayısı tek başına kapasite değildir. Palet ölçüsü, makinenin dönüş ve erişim alanı aynı planda doğrulanır.</p>
 </aside>
 
 ## Sistem nasıl çalışır?

@@ -11,8 +11,8 @@ tags: [parke, laminat, lamine, zemin-kaplama, süpürgelik]
 Adları 1 harf farklı, kendileri bambaşka 2 ürün. Laminat ahşabın fotoğrafı, lamine ahşabın kendisidir. Fotoğrafı silerek temizlersiniz; gerçeğini zımparalayıp yenilersiniz.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Mağazada iki parke numunesi benzer renkte görünsün. Kullanılacak oda, yerden ısıtma koşulları ve bakım beklentisi konuşulduğunda aynı görünümün aynı kullanım ömrünü vaat etmediği anlaşılır. Seçim yüzey deseninin yanında ürünün teknik özellikleriyle yapıldığında teslimden sonraki beklentiler de daha gerçekçi olur.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Mağazada iki ayakkabı aynı renkte görünür; birini her gün yağmurda, diğerini yalnız evde giyecekseniz seçiminiz değişir. Parkede de görüntü tek ölçüt değildir. Odanın kullanımı, yerden ısıtma ve bakım beklentisi konuşulunca laminat ile lamine arasındaki fark satın alma kararına dönüşür.</p>
 </aside>
 
 ## 4 parkenin farkı

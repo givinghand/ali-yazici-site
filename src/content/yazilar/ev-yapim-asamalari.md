@@ -13,8 +13,8 @@ Ev yaptırmaya karar verenlerin ilk sorusu genellikle “kaça çıkar” olur. 
 Aşağıda işin arsadan anahtara kadar olan sırası, her adımda elinizde olması gereken belge ve yaklaşık süre var. Süreler 2 katlı, 200–250 m² betonarme bir ev içindir; ilçeye, mevsime ve ekibe göre değişir.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Ev yaptırmaya karar veren biri önce ustalarla fiyat görüşmeye başlasın. Proje ve malzeme kapsamı netleşmeden alınan iki teklif, aynı evi tarif etmeyebilir. Hazırlık aşamasında ihtiyaçlar, projeler ve iş kalemleri belirlendiğinde bütçe görüşmesi de daha somut ilerler; yapım sırasında verilecek kararların sayısı azalır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Bir düğün salonunu tutmadan önce kaç davetli geleceğini bilmek istersiniz; sayı belirsizken aldığınız iki fiyat aynı hizmeti anlatmayabilir. Ev yaptırırken de proje, alan ve malzeme kapsamı netleşmeden ustalardan gelen teklifleri karşılaştırmak yanıltır. Önce ne yapılacağını tanımlayıp sonra fiyat toplarsınız.</p>
 </aside>
 
 ## 12 adım, tek tablo

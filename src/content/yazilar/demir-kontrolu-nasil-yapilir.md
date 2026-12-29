@@ -13,8 +13,8 @@ Donatının çapı, adedi ve yerleşimi döküm öncesinde erişilebilir durumda
 Aşağıdaki sıra, elinde pafta ve şerit metre olan herkesin uygulayabileceği bir kontrol sırasıdır.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Dökümden önce kolon donatısının uzaktan düzenli göründüğünü düşünün. Çap, adet, etriye aralığı ve birleşim detayları paftayla karşılaştırılmadan bu görünüş yeterli bir kontrol sayılmaz. Eksik henüz beton gelmeden görüldüğünde projeye uygun düzeltme yapılabilir; üstü kapandıktan sonra aynı konu ayrıca inceleme ve mühendislik değerlendirmesi gerektirir.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Bir dolabın dışarıdan sağlam görünmesi, içindeki vidaların eksiksiz olduğu anlamına gelmez. Beton dökülmeden önce kolon donatısı da yalnız uzaktan düzgün görünmesine göre kabul edilmez. Çap, adet, etriye aralığı ve paspayı paftayla tek tek karşılaştırılır; beton kapattıktan sonra bu fırsat kalmaz.</p>
 </aside>
 
 ## Demir gelince

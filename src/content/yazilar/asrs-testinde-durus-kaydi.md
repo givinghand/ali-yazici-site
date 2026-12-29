@@ -13,8 +13,8 @@ Bir saatlik denemede makine 5 dakika arızalıydı. 10 dakika da girişte palet 
 Yüzdeyi hesaplamadan önce 2 şeyi yazın: testin nerede başlayıp nerede bittiğini ve her duruşun kime ait olduğunu. Aşağıdaki saatler ve oranlar temsilîdir; belirli bir tesisin test kaydı değildir.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Test sonunda toplam duruş süresi üzerinde anlaşan iki ekip düşünün. Biri sensör beklemesini makine arızası sayarken diğeri işletme kaynaklı bekleme olarak ayırmışsa aynı toplamdan farklı kullanılabilirlik oranları çıkar. Olay anında başlangıç, bitiş ve neden birlikte kaydedildiğinde toplantı hatırlananlara değil, ortak kayda dayanır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Telefonunuz bir saat çalışmadığında servis “bir saatlik arıza” der; siz o sırada internet kesildiğini hatırlarsınız. Süre aynı, neden farklıdır. AS/RS testinde de sensör hatası, dış sistem beklemesi ve planlı duruş ayrı kaydedilirse kimin neyi düzelteceği anlaşılır.</p>
 </aside>
 
 ## Önce test sınırı

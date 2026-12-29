@@ -11,8 +11,8 @@ tags: [pencere, pvc, alüminyum, cam, montaj]
 Pencereciye “en iyisi hangisi” diye sorarsanız, sattığını söyler. Doğru soru şudur: açıklık kaç metre, cephe hangi yöne bakıyor, kenarını kim, neyle kapatacak?
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Aynı pencere boşluğu için gelen iki teklifte yalnız profil adı yazsın. Cam dizilimi, açılım, sızdırmazlık ve montaj kapsamı farklıysa fiyat farkını tek başına malzemeyle açıklamak mümkün olmaz. İhtiyaçlar ortak bir tarifte toplandığında teklif karşılaştırması da teslim kontrolü de aynı ölçüte dayanır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>İki yağmurluk aynı renk olsun; birinin dikişleri su geçiriyor, diğerinin fermuarı kapanmıyor. Kumaşın adını öğrenmek hangisinin kuru tutacağını söylemez. Pencere teklifinde de yalnız PVC veya alüminyum profili değil camı, contayı, açılımı ve montaj detayını birlikte karşılaştırırsınız.</p>
 </aside>
 
 ## PVC ve alüminyum farkı

@@ -19,8 +19,8 @@ Burada yalnızca çalıştığım şantiyelerde gördüklerimi anlatıyorum.
 | Belgeler | RFI, değişiklik, denetim ve fotoğraf aynı sistemde | Şantiye defteri, ataşman ve tutanaklar; sözlü karar aynı gün yazıya geçirilmeli |
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Kapatma öncesi denetim için randevu alınmış, duvarın içindeki küçük bir eksik ise son güne kalmış olsun. Eksiği gidermek kısa sürse bile yeni denetim tarihi beklenirken sonraki ekip başlayamayabilir. Ön kontrolün programda ayrı bir iş olarak yer alması, küçük bir düzeltmenin birkaç ekibi bekleten bir soruna dönüşmesini önlemeye yardımcı olur.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Uçuşa giderken pasaport kontrolünü kapı kapanmasına beş dakika kala çözmeye çalışmazsınız; gerekli belgeyi çıkmadan hazırlarsınız. Kapatılacak imalatın denetimi de benzer biçimde iş sırasının parçasıdır. Kontrol randevusu ve kayıtlar önceden planlandığında duvar kapanmadan eksik görülebilir.</p>
 </aside>
 
 ## İzin ve denetim

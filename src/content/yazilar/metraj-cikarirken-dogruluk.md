@@ -13,8 +13,8 @@ Bir duvarı ilk ölçümde 16,80 m², 2. ölçümde 16,74 m² buldunuz. Kapı bo
 Teklif, sipariş ve hakediş miktarları aynı paftaya dayanabilir. Paftadaki bir ölçü hatası düzeltilmezse siparişe ve hakedişe de yansır; bu yüzden aşağıdaki kontroller miktar çıkarılırken yapılır. Terzi mezurayı bir kere yanlış tutarsa yalnız kol kısa olmaz; kumaş da yanlış alınmış, para da yanlış ödenmiştir.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Bir duvarın projedeki uzunluğu ile sahadaki ölçüsü arasında küçük bir fark çıksın. Sonucu değiştirmeden önce pafta revizyonu, ölçüm noktaları ve boşluk düşme kuralı kontrol edilir. Bu kayıtlar aynı satırda bulunduğunda farkın nedeni görülebilir; sonraki revizyonda da hangi miktarın yeniden hesaplanacağı anlaşılır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Terziye iki santimetre kısa ölçü verdiğinizde kumaşı kestikten sonra o farkı eklemek kolay olmaz. Metrajda da küçük bir uzunluk farkı yüzlerce tekrarda büyür. Önce hangi paftanın güncel olduğunu, sonra hangi boşluğun düşüleceğini kontrol etmek sayıdan önce ölçünün kaynağını doğrular.</p>
 </aside>
 
 ## 1. Önce poz listesi

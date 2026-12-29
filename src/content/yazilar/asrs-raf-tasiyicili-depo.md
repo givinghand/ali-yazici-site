@@ -11,8 +11,8 @@ tags: [AS/RS, raf-taşıyıcılı, çelik-yapı, deprem, depo]
 Klasik depoda önce bina yapılır, sonra raf kurulur. Raf taşıyıcılı depoda sıra tersine döner: raf yükselir, çatı ve cephe ona asılır. 2 yapı yerine tek yapı vardır. Bu yazı o tek yapının neyi taşıdığını ve ön hesapta nasıl sayıldığını gösteriyor. Raf sistemi bu çözümde bina taşıyıcısının görevini de üstlenir.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Montaj ekibi rafları kurarken çatı ekibinin de sahaya gelmek üzere olduğunu düşünün. İstif makinesinin içeri alınacağı açıklık önceden kararlaştırılmamışsa çatının erken kapanması işleri hızlandırmak yerine durdurabilir. Montaj sırası, geçici stabilite ve makine erişimi aynı programda ele alındığında her ekip bir sonraki ekibin çalışacağı koşulu da hazırlamış olur.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Bir evin çatısını taşıyan duvarları, duvarlar bitmeden çatıdan bağımsız düşünemezsiniz. Raf taşıyıcılı depoda raf, yalnız ürünün konduğu mobilya değil, dış kabuğun da taşıyıcısıdır. Montaj sırasında raf ile çatı ekiplerinin sırası bu yüzden birlikte planlanır.</p>
 </aside>
 
 ## Raf neyi taşır?

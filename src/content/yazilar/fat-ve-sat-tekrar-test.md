@@ -13,8 +13,8 @@ Bir paletin boyut kontrolü fabrikada geçti. Sahadaki giriş konveyörü deği�
 Cevap “hepsi” de değil, “hiçbiri” de. Fabrikada neyin denendiğine ve sahada neyin değiştiğine satır satır bakmak gerekir. Aşağıdaki ekipman, sürüm ve ölçüler temsilîdir. Arabayı galeride deneyip beğendiniz, sonra lastiklerini değiştirdiniz. Motoru yeniden denemeye gerek yok, ama frene bir kez daha basmanız iyi olur.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Fabrikada başarıyla çalışan bir ekipman sahaya geldiğinde diğer sistemlerle haberleşemiyor olsun. Fabrika testi kendi sınırları içinde doğru sonuç vermiş olsa da saha bağlantıları ayrıca doğrulanmalıdır. Hatanın giderilmesinden sonra hangi senaryoların tekrarlanacağı baştan tanımlandığında yalnız sorunlu parça değil, etkilenen bütün akış kontrol edilmiş olur.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Mağazada çalıştığını gördüğünüz kahve makinesi eve gelince prizinizle uyumsuz çıkabilir. Fabrika kabul testini geçen depo ekipmanı da sahadaki yazılım, sensör ve konveyörle ilk kez birlikte çalışır. Bu yüzden fabrikada neyin, sahada neyin yeniden deneneceği ayrı listelenir.</p>
 </aside>
 
 ## FAT neyi, SAT neyi ölçer?

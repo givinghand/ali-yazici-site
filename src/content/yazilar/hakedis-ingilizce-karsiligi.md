@@ -13,8 +13,8 @@ Taşeron dosyasını gönderdi, kontrol ekibi tutarı onayladı, işveren ödeme
 Türkçede 3’üne de “hakediş” diyebiliriz: hakediş verildi, hakediş onaylandı, hakediş yattı. İngilizce yazışmada her aşamanın ayrı adı vardır. Yanlış kelime, onaylanmamış bir tutarı onaylanmış gösterebilir. Aşağıdaki yazışmalar temsilîdir. “Kargo yola çıktı”, “kargo şubede” ve “kargo elimde” demek arasındaki farkı düşünün. 3’ü de aynı kutudur, ama yalnız birinde kutuyu açabilirsiniz.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Yurt dışındaki işverene bir hakediş dosyası gönderdiğinizi düşünün. Dosyanın hazırlanması, onaylanması ve ödenmesi aynı kelimeyle anlatılırsa karşı taraf hangi aşamanın kastedildiğini kaçırabilir. Yazışmada başvuru, sertifika ve ödeme aşamaları açıkça ayrıldığında vade görüşmesi de belgenin durumu da daha net yürür.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Kargoyu gönderdiğiniz gün teslim edildi sanırsanız alıcı kapıda bekler. Yurt dışındaki işverene gönderilen hakediş de hazırlanma, onay ve ödeme aşamalarından geçer. İngilizce dosyada “payment application”, “certificate” ve “payment” ayrımını doğru kurmak iki tarafın hangi aşamayı konuştuğunu netleştirir.</p>
 </aside>
 
 ## 3 aşama, 3 kelime

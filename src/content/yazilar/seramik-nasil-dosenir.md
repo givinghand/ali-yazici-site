@@ -11,8 +11,8 @@ tags: [seramik, yapıştırıcı, derz, metraj, ince-işler]
 Seramikte kabarma ve ayrılma; altlık, yapışma, nem ve hareket derzi koşullarıyla ilişkili olabilir. Uygulama öncesinde yüzeyi ve sistem detaylarını birlikte kontrol etmek, sorunu yalnız kaplama malzemesine bağlamayı önler.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Seramik ekibi ilk sırayı bir köşeden başlatmak üzere olsun. Kuru yerleşimde kapı önünde çok dar bir parça kalacağı görülürse başlangıç çizgisi henüz yapıştırıcı sürülmeden değiştirilebilir. Bu kısa prova, odanın sonunda ortaya çıkacak görsel sorunu işin başında çözmeye yarar.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Mutfak masasının örtüsünü bir köşeden açınca karşı tarafta iki parmaklık bir şerit kalmasını istemezsiniz. Seramikte ilk sırayı rastgele köşeden başlatmak da kapı önünde çok dar kesimler bırakabilir. Yapıştırıcı açılmadan kuru yerleşim yapmak bütün parçaları gözünüzle görmenizi sağlar.</p>
 </aside>
 
 ## Karo seçimi

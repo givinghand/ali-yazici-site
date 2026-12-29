@@ -11,8 +11,8 @@ tags: [şap, çimento, parke, yerden-ısıtma, kür]
 “Üstünde yürünüyor, demek ki kurudu.” Parke kabarmalarının yarısı bu cümleyle başlar. Şapın sertleşmesi başka, içindeki suyu bırakması başkadır. Çamaşır da dokununca kuru gelir, ama katlayıp dolaba koyunca nem kokar.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Parke teslimatı planlanan gün şapın yüzeyi kuru görünsün. Ölçüm, kaplama üreticisinin izin verdiği nem koşulunun henüz sağlanmadığını gösterebilir. Uygulama tarihi yalnız geçen güne göre değil ölçüm ve sistem koşullarına göre belirlendiğinde bitmiş kaplamayı sökme riski azaltılır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Çamaşırın dışı kuru hissedildiğinde kalın dikişlerinin hâlâ nemli kalabildiğini bilirsiniz. Şapın yüzeyi açık renk olduğunda da içindeki nem parke için uygun düzeye inmiş olmayabilir. Teslim tarihini yalnız geçen gün sayısına göre değil, ürün koşuluna uygun nem ölçümüne göre belirlersiniz.</p>
 </aside>
 
 ## Kaç cm olmalı?

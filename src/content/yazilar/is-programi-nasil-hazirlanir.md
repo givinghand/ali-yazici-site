@@ -8,8 +8,8 @@ tags: ["planlama"]
 ---
 İş programı, hangi işin ne zaman, hangi sırayla ve hangi kaynakla yapılacağını gösteren plandır. İngilizcede construction programme of works ya da work program olarak geçer. Yemek tarifine benzer: malzeme listesi tek başına yetmez, neyin önce ocağa gireceğini de bilmek gerekir. Aşağıda programı sıfırdan kurmanın ve sahada güncel tutmanın yolunu bulacaksınız.
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Bir katın sıvasına pazartesi başlanacağı yazılmış olsun. Cuma günü tesisat testi hâlâ bitmemişse takvimdeki tarih tek başına ekibi çalıştırmaz. Testi, onayı ve alan teslimini faaliyetlerin ön koşulu olarak gösterdiğinizde gecikmenin hangi işi etkileyeceğini önceden görür; ekipleri hazır olan imalata yönlendirebilirsiniz.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Cumartesi misafir gelecek diye sofraya saat yazabilirsiniz; yemek pişmeden servis saati işlemeye başlamaz. Şantiyede pazartesi sıvaya başlamak da tesisat testi ve alan teslimi bitmediyse mümkün değildir. Programda tarihlerin yanına ön koşulları koymak, ekibi kapalı kapının önünde bekletmez.</p>
 </aside>
 
 ## Başlamadan önce

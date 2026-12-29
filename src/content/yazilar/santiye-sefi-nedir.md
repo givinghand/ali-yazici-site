@@ -13,8 +13,8 @@ Sabah ilk iş, o gün hangi imalatların başlayabileceğini kontrol etmek. Gün
 Günlük görevleri bir döküm günü üzerinden anlatacağım; saat saat plan yazının ortasında.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Sabah saha turunda ertesi gün başlayacak ekibin çalışma alanının malzemeyle dolu olduğu görülsün. Bu konu yalnız o günkü imalata bakılan bir toplantıda fark edilmeyebilir. Alanın zamanında hazırlanması, ekipler arasındaki teslimin kontrol edilmesi ve sorumlunun belirlenmesi, şantiye şefinin günlük koordinasyonunu somutlaştırır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Sabah çocukları okula bırakacak biri arabayı hazır eder, ama anahtarın kimde olduğunu ve yolun kapalı olup olmadığını da kontrol eder. Şantiye şefi de yalnız ekiplerin sahada olmasına bakmaz. Yarın başlayacak imalatın alan, malzeme, onay ve güvenlik koşullarını bugün kontrol eder.</p>
 </aside>
 
 ## Kısaca şantiye şefi

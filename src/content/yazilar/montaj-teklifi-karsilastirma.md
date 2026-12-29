@@ -13,8 +13,8 @@ Aynı tonaj için 2 teklif arasında %12 fark var. İlkinde vinç dahil, ikincis
 Ton fiyatı kısa bir sayıdır ve bu yüzden önce o okunur. Oysa farkın nedeni çoğu zaman ekipte değil, fiyatın içinde ne olduğundadır. Aşağıdaki 2 teklif ve bütün tutarlar temsilîdir. Teklif dışında bırakılan gerekli işler eklendiğinde ilk fiyat sıralaması değişebilir.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>İki montaj teklifinden biri ilk bakışta daha ucuz görünsün. Platform, nakliye ve konaklama kapsamları eşitlendiğinde başlangıçtaki sıralama değişebilir. Eksik kalemleri karşılaştırma tablosunda görünür kılmak, pazarlığı yalnız indirime değil hangi bedel karşılığında hangi işin yapılacağına taşır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>İki nakliye firması aynı kolileri taşıyacak gibi görünür; biri merdiveni ve paketlemeyi fiyata koyar, diğeri kapıda ek ücret ister. Montaj tekliflerinde de platform, vinç, konaklama ve test kapsamını yan yana yazmadan yalnız toplamı seçmek yanıltır. Önce aynı işi fiyatlattığınızdan emin olursunuz.</p>
 </aside>
 
 ## 2 teklif, ilk bakış

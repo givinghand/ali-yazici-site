@@ -13,8 +13,8 @@ A revizyonunun 3 kopyasını sahaya dağıttınız. İkisi geri geldi, üçünc�
 Geçerliliğini yitirmiş bir paftayla çalışan ekip eski detayı uygularsa imalatı söküp yeniden yapmak gerekebilir. Aynı risk tabletteki eski dosyada da vardır. Taşındığınız evin eski adresini kapıdan sökmezseniz postacı oraya gitmeye devam eder. Suç postacıda değildir.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Teknik ofiste yeni pafta yayımlanmış, sahada ise bir önceki çıktı kullanılıyor olsun. İki ekip de kendi elindeki belgeye göre doğru çalıştığını düşünürken aynı duvar farklı ölçülerle tarif edilir. Revizyonun dağıtımı, eski kopyaların geri çekilmesi ve teslim kaydı birlikte yürütüldüğünde doğru dosya yalnız sistemde bulunmaz, uygulayan kişinin eline de ulaşır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Telefonunuza güncel bir tren bileti gelmişken çantanızdaki eski biletin saatine göre istasyona gittiğinizi düşünün. İki belgede aynı yolculuk yazsa da biri artık geçerli değildir. Şantiyede de yeni pafta yayımlandığında eski çıktının sahadan çekilmesi, doğru işin yanlış revizyonla yapılmasını önler.</p>
 </aside>
 
 ## 1. Numaralandırma düzeni

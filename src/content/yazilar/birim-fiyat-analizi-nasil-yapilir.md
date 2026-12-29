@@ -13,8 +13,8 @@ Aynı ekip daha az alan tamamladığında birim işçilik maliyeti yükselir. Ö
 **Birim fiyat analizi**; malzeme, işçilik ve makinenin birim fiyattaki payını satır satır gösterir. Teklifte, ek işte ve taşeron görüşmesinde fiyatın dayanağı bu tablodur. Analiz, toplam fiyatın hangi kaynak ve kabullerden oluştuğunu görünür kılar.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Aynı duvar için iki ekip aynı malzeme fiyatını kullanıp farklı teklif versin. Farkın nedeni bir ekibin kesim, taşıma ve beklemeyi işçilik hesabına katması olabilir. Analiz girdileri açıldığında hangi teklifin uygulanabilir olduğu anlaşılır; düşük görünen toplamın arkasında eksik bir iş adımı kalıp kalmadığı da görülür.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Aynı tarifi yapan iki aşçıdan biri malzemeyi kapısında bulur, diğeri sabah pazara gidip taşır. Tabak aynı olsa da emek ve süre aynı değildir. Birim fiyat analizinde de malzeme tutarının yanında taşıma, fire, ekip verimi ve makine beklemesi yazılınca fiyatın nasıl oluştuğu anlaşılır.</p>
 </aside>
 
 ## Analizin yapısı

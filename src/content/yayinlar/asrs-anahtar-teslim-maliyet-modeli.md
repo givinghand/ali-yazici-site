@@ -31,8 +31,8 @@ Yatırım kararının ilk aşamasında işveren ve yüklenicinin elinde genellik
 
 Önerilen model, yazarın sitesinde yayımlanan [otomatik depo yatırım bütçesi aracının](/araclar/asrs-anahtar-teslim) ilk sürümünde kullanılan yöntemdir. Bu metin yöntemin gerekçesini, varsayımlarını ve sınırlılıklarını belgeler. Araç o günden beri 17 pozdan 100'ün üzerinde kaleme ayrıntılandırılmıştır; 2 sürümün aynı senaryodaki farkı [v11 ile karşılaştırma](#v11-ile-karşılaştırma) bölümünde verilir.
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Bir yatırımcı kapasite hedefini belirlemiş, tedarikçi teklifleri ise henüz tamamlanmamış olsun. İlk bütçe görüşmesinde tek bir toplam vermek yerine çelik, makine ve saha işlerinin hangi kabullerle hesaplandığı ayrı gösterilebilir. Böylece yeni teklif geldiğinde bütün hesabı baştan kurmak yerine ilgili kalem güncellenir; kapsam dışında bırakılan işler de toplamın yanında görünür kalır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Yeni bir evin mutfağını yenileyeceksiniz; dolapçı, tezgâhçı ve tesisatçı henüz fiyat vermemiş olsun. Yine de bütçe için her işi ayrı satıra yazar, bildiğiniz ölçüye ve güncel fiyat aralığına göre ilk toplamı kurarsınız. Otomatik depo yatırımında da çelik, makine ve saha işlerini ayrı kabullerle hesaplamak, ilk gerçek teklif geldiğinde yalnız ilgili satırı yenilemenizi sağlar.</p>
 </aside>
 
 ## Kapsam ve tanımlar

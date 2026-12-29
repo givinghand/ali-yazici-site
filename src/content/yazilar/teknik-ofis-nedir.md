@@ -49,8 +49,8 @@ Taşeron sözleşmelerinin teknik maddelerini hazırlamak ve kontrol etmek: kaps
 
 Harcanan para ile yapılan işi karşılaştırmak, nakit akışını öngörmek, yönetime aylık rapor hazırlamak. [Nakit akışı ve S eğrisi](/yazilar/nakit-akisi-ve-s-egrisi) ve [kazanılmış değer analizi](/yazilar/kazanilmis-deger-analizi) bu işin araçlarıdır.
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Ay sonunda kredi kartı ekstresine bakıp “Bu parayı nereye harcadım?” dediğinizi düşünün. Aynı kontrolü ay ortasında yaptığınızda hangi giderlerin arttığını görür, kalan ödemeleri analiz eder ve ay sonuna kadar nasıl ilerleyeceğinize karar verebilirsiniz. Teknik ofiste maliyet kontrolü de böyle çalışır: gerçekleşeni kayda almak, kalan işi ve nakit ihtiyacını öngörmek için bir başlangıçtır. Amaç, raporu kapatırken durumu öğrenmenin yanında hâlâ müdahale edebileceğiniz sırada bir yol haritası çizmektir.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Ayın on beşinde telefonunuza kart harcamaları bildirimi gelsin: market ve ulaşım bu ay beklediğinizden fazla tutmuş. Ay sonu ekstresini beklemeden kalan iki haftanın alışverişini ve ödemelerini gözden geçirir, gerekirse planınızı değiştirirsiniz. Teknik ofiste maliyet kontrolü de gerçekleşeni erken görüp kalan imalatı ve nakit ihtiyacını öngörerek hâlâ müdahale edilebilecek zamanda karar vermektir.</p>
 </aside>
 
 ### 7. Doküman kontrolü

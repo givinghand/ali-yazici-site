@@ -8,8 +8,8 @@ tags: ["maliyet"]
 ---
 Ev bütçesi yapılırken demir, beton ve işçilik hesaplanır, belediye veznesi ise çoğu zaman sona kalır. Oysa bu ödemelerin bir kısmı yapılmadan ruhsat ya da iskân alınamaz. Harçları bir yolculuktaki gişeler gibi düşünebilirsiniz: Her aşamada birinden geçersiniz ve hazırlıksızsanız orada beklersiniz. Aşağıda hangi ödemenin ne zaman karşınıza çıktığını sırayla anlattık.
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Bir evin yapım bütçesinde temel ve kaba yapı için ödeme takvimi hazırlanmış olsun. Ruhsat başvurusu sırasında parselinize özel harç dökümü istenmediği için beklenmeyen bir ödeme çıkarsa ilk malzeme siparişinin zamanı değişebilir. Belediyeden ve ilgili altyapı idarelerinden alınan güncel bedelleri en başta takvime işlediğinizde hangi aşamada ne kadar nakit gerekeceğini daha sağlıklı öngörürsünüz.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Bir aile tatil bütçesine yalnız oteli yazar, yoldaki geçişleri ve park ücretini unutursa ilk gün cebindeki para şaşar. Ev yapımında da beton ve demirin yanında ruhsat, bağlantı ve olası katılım bedelleri ayrı tarihlerde çıkar. Kendi parseliniz için kurumdan alınan dökümü ödeme takvimine koymak bütçeyi gerçek hayata yaklaştırır.</p>
 </aside>
 
 ## Ödemelerin mantığı

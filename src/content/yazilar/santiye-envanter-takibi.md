@@ -13,8 +13,8 @@ Sahada 11.400 kiriş var, ekip yine de duruyor. Çünkü beklediği parça kiri�
 Çelik işlerinde ürün çeşidi çoktur: 15 çeşit cıvata, somun, kiriş, ayak, deprem kolonu, çapraz, sigma profil. Toplam tonaja bakarak hangisinin biteceğini göremezsiniz. Aşağıdaki düzen her ürünü kod bazında, fabrikadan montajın bittiği yere kadar izler. Örnekteki kodlar ve sayılar temsilîdir. Mutfakta 5 kilo un, 30 yumurta olması kek yapabileceğiniz anlamına gelmez; kabartma tozu yoksa fırını yakmanın faydası yok.
 
 
-<aside class="anlati" aria-label="Bir örnekle düşünelim">
-<p>Bir matkap depodan çıkmış, fakat hangi ekibe verildiği kaydedilmemiş olsun. Yeni ekip aynı aleti isteyince sahada bulunmasına rağmen tekrar satın alma gündeme gelebilir. Zimmet, iade ve bakım kaydı birlikte tutulduğunda satın alma kararı tahmine değil mevcut envantere dayanır.</p>
+<aside class="anlati" aria-label="Hayattan bir sahne">
+<p>Evin tek matkabını komşuya verdiğinizi yazmazsanız ertesi gün dolap kurarken bütün evi ararsınız. Şantiyede ortak ekipman çok daha fazla kişiye dolaşır. Çıkışta kime, ne zaman verildiği ve ne durumda geri geldiği kaydedilirse ikinci ekip aynı aletin peşine boşuna düşmez.</p>
 </aside>
 
 ## 3 miktar, 3 fark

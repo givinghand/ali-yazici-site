@@ -3,8 +3,11 @@
 // - Metin, sayfadaki sırayla paragraf/başlık/madde bloklarına, bloklar da kısa cümle parçalarına bölünür
 //   (Chrome uzun tek parçayı ~15 sn sonra kesiyor).
 // - Duraklatma, tarayıcıların pause/resume hatalarından kaçınmak için iptal + aynı parçadan yeniden başlatmadır.
-// - Okunan blok vurgulanır; ekran dışındaysa ortaya kaydırılır. Okur kendisi kaydırdıysa 5 sn beklenir,
-//   ekrana sığmayan uzun blokta okunan yer izlenir.
+// - Okunan blok vurgulanır; ekran dışındaysa ortaya kaydırılır, ekrana sığmayan uzun blokta okunan yer izlenir.
+//   Okur kendisi kaydırdıysa sayfa geri çekilmez: okunan yer yeniden görününce, bir düğmeye basınca ya da
+//   15 sn hareketsizlikten sonra takip sürer.
+// - Yalnız kadın sesi: metni değişip dosyası henüz yenilenmemiş sayfada eski dosya çalınır; dosyası hiç olmayan
+//   sayfada cihazın kadın sesi okur, o da yoksa "ses hazırlanıyor" notu çıkar (erkek sesiyle okunmaz).
 // - Birim, kısaltma, formül ve sayılar lib/seslendir.js'teki konuşma karşılıklarıyla okunur.
 // - Tablo önce tek cümleyle özetlenir, sonra satır satır okunur.
 // - Dinleme açıkken bir paragrafa tıklamak oradan devam ettirir.
@@ -13,13 +16,13 @@ import { m, virgul, yerel } from './dil';
 import { seslendir, tabloOzet } from '../lib/seslendir.js';
 
 type Clean = () => void;
-type Chunk = { t: string; b: number; c: number; s?: number; e?: number }; // metin, blok sırası, öncesindeki karakter (ses dosyasında saniye) sayısı, dosyadaki başlangıç ve bitiş
+type Chunk = { t: string; b: number; c: number; s?: number; e?: number }; // metin, blok sırası (dosyada karşılığı olmayan kesitte -1), öncesindeki karakter (ses dosyasında saniye) sayısı, dosyadaki başlangıç ve bitiş
 // Hazır ses dosyasında bir bloğun yeri, okunan metnin özetiyle bulunur (scripts/ses/metin.mjs aynı işlevi kullanır)
 const ozet = (t: string) => { let h = 0x811c9dc5; for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 0x01000193); return (h >>> 0).toString(36) + '.' + t.length; };
 
 const BLOCKS = 'h1,h2,h3,h4,h5,p,summary,li,blockquote,dt,dd,table,.kn,.tbl-cap';
 const SKIP = 'figure,pre,nav,.ptoc,.chips,[aria-hidden="true"],.listen,.kicker';
-const RATES = [1, 1.25, 1.5, 0.8];
+const RATES = [1, 1.25, 1.5, 1.75, 2, 0.8];
 
 const metin = (el: HTMLElement) => {
   const c = el.cloneNode(true) as HTMLElement;
@@ -72,7 +75,7 @@ function pieces(t: string) { // "2. ölçüm" gibi sıra sayılarındaki nokta c
 }
 
 const KADIN = /emel|yelda|seda|sonia|libby|maisie|aria|jenny|michelle|samantha|serena|kate|martha|zira|hazel|susan|female|salma|zariyah|hoda|laila|katja|amala|anna|petra|elvira|helena|m[oó]nica|paulina|denise|hortense|amelie|audrey|svetlana|irina|milena|katya/i;
-const ERKEK = /tolga|ahmet|cem\b|ryan|thomas|george|david|mark|daniel|arthur|guy\b|\bmale|hamed|shakir|naayf|conrad|killian|stefan|alvaro|pablo|jorge|henri|paul\b|claude|dmitry|pavel|yuri/i;
+const ERKEK = /tolga|ahmet|cem\b|eddy|reed|rocko|grandpa|fred\b|albert|ralph|junior|aaron|gordon|rishi|maged|tarik|yannick|markus|martin|diego|juan|carlos|nicolas|yuri|ryan|thomas|george|david|mark|daniel|arthur|guy\b|\bmale|hamed|shakir|naayf|conrad|killian|stefan|alvaro|pablo|jorge|henri|paul\b|claude|dmitry|pavel|yuri/i;
 function pickVoice(lang: string) {
   const vs = speechSynthesis.getVoices();
   const base = lang.slice(0, 2).toLowerCase();
@@ -90,7 +93,9 @@ function pickVoice(lang: string) {
     if (/compact|eloquence|espeak/i.test(n)) s -= 4;
     return s;
   };
-  return vs.filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith(base)).sort((a, b) => score(b) - score(a))[0] || null;
+  // Erkek olduğu bilinen sesler hiç kullanılmaz; adı tanınmayan Microsoft sesleri de (Windows'ta çoğu erkek) elenir
+  return vs.filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith(base) && (KADIN.test(v.name) || (!ERKEK.test(v.name) && !/microsoft/i.test(v.name))))
+    .sort((a, b) => score(b) - score(a))[0] || null;
 }
 
 const voicesReady = () => new Promise<void>((res) => {
@@ -129,12 +134,13 @@ export function listen(): Clean {
   const sec: string[] = []; // her bloğun bağlı olduğu başlık (çubukta gösterilir)
   // Ses dosyası üretimi okunacak metni buradan alır (tablo satırları dahil)
   (box as any).ayMetin = () => blocks.map((el) => clean(el, lang)).filter(Boolean).map((t) => ({ h: ozet(t), t }));
-  let ses: Map<string, [number, number]> | null = null; // hazır ses dosyası: metin özeti → [başlangıç, bitiş]
+  let ses: [string, number, number][] | null = null; // hazır ses dosyasının kesitleri: metin özeti, başlangıç, bitiş
   const audio = new Audio();
   audio.preload = 'none';
   const kur = () => {
     chars = 0; chunks.length = first.length = live.length = sec.length = 0;
     let head = '';
+    const ozetler: string[] = [];
     blocks.forEach((el) => {
       const t = clean(el, lang);
       if (!t) return;
@@ -142,9 +148,17 @@ export function listen(): Clean {
       if (/^H[12]$/.test(el.tagName)) head = metin(el);
       sec.push(head);
       live.push(el);
+      if (ses) { ozetler.push(ozet(t)); return; }
       first.push(chunks.length);
-      if (ses) { const [s, e] = ses.get(ozet(t))!; chunks.push({ t, b, c: chars, s, e }); chars += e - s; return; }
       for (const p of pieces(t)) { chunks.push({ t: p, b, c: chars }); chars += p.length + 1; }
+    });
+    // Hazır dosyada sıra dosyanındır. Her kesit, sayfada ileriye doğru aranan aynı metinli blokla eşlenir;
+    // böylece yinelenen satırlar karışmaz ve vurgu geriye sıçramaz
+    let son = 0;
+    ses?.forEach(([h, s, e]) => {
+      const b = ozetler.indexOf(h, son);
+      if (b >= 0) { son = b + 1; first[b] = chunks.length; }
+      chunks.push({ t: '', b, c: chars, s, e }); chars += e - s;
     });
     blocks.forEach((el) => el.classList.toggle('ls-blk', live.includes(el)));
   };
@@ -234,22 +248,29 @@ export function listen(): Clean {
     takip();
   };
   // Okunan yeri ekranda tutar: görünmüyorsa, yapışkan üst çubuklarla alttaki oynatıcının arasına ortalar
+  let sonKaydirma = 0;
   const takip = () => {
-    if (!cur || Date.now() - lastUser < 5000) return;
+    if (!cur) return;
     const r = cur.getBoundingClientRect();
+    if (!r.height) return; // gizli öğe: sayfa boşa kaydırılmaz
     const ust = 130, alt = innerHeight - (document.documentElement.classList.contains('listen-dock') ? 100 : 30);
-    let orta = (r.top + r.bottom) / 2;
-    if (r.height <= alt - ust) { if (r.top >= ust && r.bottom <= alt) return; }
-    else { // uzun blok: okunan yerin bloktaki oranı
-      const b = chunks[i].b, bas = chunks[first[b]].c, son = chunks[first[b + 1]]?.c ?? chars;
-      const oran = state !== 'play' ? 0 : ses ? (audio.currentTime - chunks[i].s!) / (chunks[i].e! - chunks[i].s!) : (chunks[i].c + off - bas) / (son - bas);
+    const uzun = r.height > alt - ust;
+    let orta = (r.top + r.bottom) / 2, gorunur = r.top >= ust && r.bottom <= alt;
+    if (uzun) { // uzun blok: okunan yerin bloktaki oranı
+      const c = chunks[i], b = c.b;
+      const oran = state !== 'play' ? 0 : ses ? (audio.currentTime - c.s!) / (c.e! - c.s!) : (c.c + off - chunks[first[b]].c) / ((chunks[first[b + 1]]?.c ?? chars) - chunks[first[b]].c);
       orta = r.top + r.height * Math.max(0, Math.min(1, oran || 0));
-      if (orta >= ust + 30 && orta <= alt - 60) return;
+      gorunur = orta >= ust + 30 && orta <= alt - 60;
     }
+    // Okur başka yere kaydırdıysa geri çekilmez: okunan yer yeniden görünene ya da 15 sn geçene kadar beklenir
+    if (lastUser && (Date.now() - lastUser > 15000 || (gorunur && Date.now() - lastUser > 2000))) lastUser = 0;
+    if (lastUser || gorunur || Date.now() - sonKaydirma < 900) return;
     let kutu = cur.parentElement; // yayın panelinde sayfa değil panel kayar
     while (kutu && kutu !== document.body && !(kutu.scrollHeight > kutu.clientHeight && /auto|scroll/.test(getComputedStyle(kutu).overflowY))) kutu = kutu.parentElement;
     const fark = orta - (ust + alt) / 2;
-    if (Math.abs(fark) > 8) (kutu && kutu !== document.body ? kutu : window).scrollBy({ top: fark, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    if (Math.abs(fark) <= 8) return;
+    sonKaydirma = Date.now();
+    (kutu && kutu !== document.body ? kutu : window).scrollBy({ top: fark, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   };
   // Okunan parçada kalınan yer (ses motoru sözcük olayı veriyorsa): devam ederken baş tarafı yinelenmez
   let off = 0, errK = -1, sessiz = 0;
@@ -260,24 +281,25 @@ export function listen(): Clean {
     audio.currentTime = from || chunks[i].s!;
     audio.playbackRate = rate;
     state = 'play';
-    mark(live[chunks[i].b]);
+    mark(live[chunks[i].b] || null);
     ui();
     audio.play().catch((e) => { if (my !== tok || e.name === 'AbortError') return; if (e.name === 'NotAllowedError') { state = 'pause'; off = audio.currentTime; ui(); } else sesiBirak(); });
   };
   // Dosya çalınamazsa cihaz sesine dönülür
   const sesiBirak = () => {
-    const b = state === 'idle' ? 0 : chunks[i].b, oynuyor = state === 'play';
+    const b = state === 'idle' ? 0 : Math.max(0, chunks[i].b), oynuyor = state === 'play';
     halt(); ses = null; kur();
     if (!tts) { state = 'idle'; box.hidden = true; return; }
     off = 0; i = first[b] || 0;
-    if (oynuyor) speak(i); else ui();
+    state = 'idle'; ui();
+    if (oynuyor) start(i);
   };
   audio.addEventListener('error', () => { if (ses) sesiBirak(); });
   audio.addEventListener('timeupdate', () => {
     if (!ses || state !== 'play' || audio.seeking || audio.currentTime < chunks[i].e!) return;
     const n = chunks[i + 1];
     if (!n) { stop(true); return; }
-    if (audio.currentTime >= n.s! - .3) { i++; mark(live[n.b]); ui(); }
+    if (audio.currentTime >= n.s! - .3) { i++; mark(live[n.b] || null); ui(); }
   });
   audio.addEventListener('ended', () => { if (ses && state === 'play') stop(true); });
   // Kilit ekranı, kulaklık düğmesi ya da arama sesi durdurursa düğme de güncellenir
@@ -332,13 +354,17 @@ export function listen(): Clean {
     ui();
     if (finished) { box.classList.add('done'); setTimeout(() => box.classList.remove('done'), 2400); }
   }
+  let dosya: Promise<unknown> = Promise.resolve(); // hazır ses dosyasının aranması
   const start = async (k: number, from = 0) => {
-    if (!ses && !voiceDone) {
-      await voicesReady();
-      voice = pickVoice(lang);
-      voiceDone = true;
-      if (!voice && speechSynthesis.getVoices().length) { note.textContent = note.dataset.lNovoice || ''; note.hidden = false; }
+    // Dosya daha aranırken cihaz sesiyle başlanmaz
+    if (!ses) await Promise.race([dosya, new Promise((r) => setTimeout(r, 4000))]);
+    if (!ses) {
+      if (!tts) return;
+      if (!voiceDone) { await voicesReady(); voice = pickVoice(lang); voiceDone = true; }
+      // Sesler var ama hiçbiri uygun değilse okunmaz
+      if (!voice && speechSynthesis.getVoices().length) { stop(); note.textContent = note.dataset.lNovoice || ''; note.hidden = false; return; }
     }
+    note.hidden = true;
     halt();
     speak(k, from);
   };
@@ -350,13 +376,18 @@ export function listen(): Clean {
   };
   const jump = (d: number) => {
     if (state === 'idle') return;
-    const b = chunks[i].b;
-    const target = d < 0 ? (i > first[b] ? b : Math.max(0, b - 1)) : Math.min(live.length - 1, b + 1);
+    let k: number;
+    if (ses) k = Math.max(0, Math.min(chunks.length - 1, i + d));
+    else {
+      const b = chunks[i].b;
+      k = first[d < 0 ? (i > first[b] ? b : Math.max(0, b - 1)) : Math.min(live.length - 1, b + 1)];
+    }
     lastUser = 0;
-    if (state === 'pause') { i = first[target]; off = 0; mark(live[target]); ui(); return; }
-    halt(); speak(first[target]);
+    if (state === 'pause') { i = k; off = 0; mark(live[chunks[k].b] || null); ui(); takip(); return; }
+    halt(); speak(k);
   };
   const onRate = () => {
+    lastUser = 0;
     rate = RATES[(RATES.indexOf(rate) + 1) % RATES.length];
     localStorage.setItem('ay-rate', String(rate));
     if (state === 'play') { if (ses) off = audio.currentTime; halt(); speak(i, off); } else ui();
@@ -368,7 +399,7 @@ export function listen(): Clean {
     if (t.closest('a,button,input,select,textarea,summary') || getSelection()?.toString()) return;
     const el = t.closest<HTMLElement>('.ls-blk');
     const b = el ? live.indexOf(el) : -1;
-    if (b < 0) return;
+    if (b < 0 || first[b] === undefined) return;
     lastUser = 0;
     halt(); speak(first[b]);
   };
@@ -412,11 +443,9 @@ export function listen(): Clean {
   const kok = import.meta.env.BASE_URL.replace(/\/$/, '');
   // PUBLIC_SES: dosyalar site dışında tutuluyorsa adresi (deploy.yml verir)
   const yol = `${import.meta.env.PUBLIC_SES || kok}/ses${location.pathname.slice(kok.length).replace(/\/(index\.html)?$/, '')}`;
-  fetch(`${yol}.json`).then((r) => (r.ok ? r.json() : null)).then((v) => {
-    if (!v || state !== 'idle') return;
-    const harita = new Map<string, [number, number]>(v.b.map((x: [string, number, number]) => [x[0], [x[1], x[2]]]));
-    if ((box as any).ayMetin().some((x: { h: string }) => !harita.has(x.h))) return;
-    ses = harita;
+  dosya = fetch(`${yol}.json`).then((r) => (r.ok ? r.json() : null)).then((v) => {
+    if (!v?.b?.length || state !== 'idle') return;
+    ses = v.b;
     audio.src = `${yol}.mp3?v=${v.k}`;
     kur();
     goster();

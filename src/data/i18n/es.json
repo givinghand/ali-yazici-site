@@ -4287,8 +4287,8 @@
    "Ingeniero civil con experiencia en dirección de obra y control de proyectos en Turquía, Catar y Nueva Zelanda desde 2021."
   ],
   "summary": [
-   "b5b23943",
-   "Ingeniero civil con {yil} años de experiencia, titulado por la Universidad Técnica de Estambul (İTÜ). Ha trabajado en dirección de obra, control de calidad, planificación, certificaciones y licitaciones en Turquía, Catar y Nueva Zelanda, en proyectos con un valor conjunto de más de {butceM} millones de euros. Comprueba las cantidades en obra y las compara con las certificaciones y los registros de coste. Actualmente es supervisor de operaciones de obra en ÜÇGE DRS y cursa un M.S. en Construction Management en la University of Maryland. LEED Green Associate."
+   "5583ffdd",
+   "Ingeniero civil con {yil} años de experiencia, titulado por la Universidad Técnica de Estambul (İTÜ), centrado en oficina técnica, control de costes y control de proyectos. Se ha encargado de mediciones y BOQ, certificaciones, presupuestos comparativos, seguimiento de presupuesto frente a real, programas de obra y valoración de ofertas. Ha trabajado en proyectos con un valor conjunto de más de {butceM} millones de euros y logrado ahorros de más de {tasarruf} millones de euros. Con su experiencia de obra en Turquía, Catar y Nueva Zelanda, contrasta los registros de coste con lo realmente ejecutado. Actualmente es supervisor de operaciones de obra en ÜÇGE DRS y cursa un M.S. en Construction Management en la University of Maryland. LEED Green Associate."
   ],
   "metrics.0.label": [
    "baba4286",
@@ -5513,6 +5513,34 @@
   "experience.6.kpis.3.0": [
    "0847f018",
    "430 986 m²"
+  ],
+  "cv_roles.0": [
+   "94ad9b58",
+   "Oficina técnica"
+  ],
+  "cv_roles.1": [
+   "10e668dd",
+   "Control de costes"
+  ],
+  "cv_roles.2": [
+   "f19893c4",
+   "Control de proyectos"
+  ],
+  "cv_highlights.0.title": [
+   "4e9a2138",
+   "Oficina técnica"
+  ],
+  "cv_highlights.0.text": [
+   "a2344527",
+   "Presupuestos comparativos en Tual Adalar y revisión de cantidades, mediciones y deducciones en las certificaciones mensuales de 84 subcontratistas (SAP ERP)."
+  ],
+  "cv_highlights.1.title": [
+   "f7c73ba4",
+   "Control de proyectos"
+  ],
+  "cv_highlights.1.text": [
+   "9f1c615e",
+   "Programa en Primavera P6 para 7 bloques en Folkart, seguimiento diario del rendimiento frente al programa en Al Khor e informes mensuales de presupuesto frente a real en Tual Adalar."
   ]
  },
  "countries": {

@@ -4287,8 +4287,8 @@
    "Bauingenieur mit Erfahrung in Bauleitung und Projektsteuerung in der Türkei, in Katar und in Neuseeland seit 2021."
   ],
   "summary": [
-   "b5b23943",
-   "Bauingenieur mit {yil} Jahren Erfahrung, Absolvent der Technischen Universität Istanbul (İTÜ). In Bauleitung, Qualitätskontrolle, Terminplanung, Abrechnung und Ausschreibung in der Türkei, in Katar und in Neuseeland tätig, in Projekten mit einem Gesamtwert von über {butce} Mrd. EUR. Prüft Mengen auf der Baustelle und vergleicht sie mit Abrechnungs- und Kostenunterlagen. Derzeit Bauleiter Betrieb bei ÜÇGE DRS; Masterstudium (M.S.) Construction Management an der University of Maryland. LEED Green Associate."
+   "5583ffdd",
+   "Bauingenieur mit {yil} Jahren Erfahrung, Absolvent der Technischen Universität Istanbul (İTÜ), mit Schwerpunkt technisches Büro, Kosten- und Projektsteuerung. Zuständig gewesen für Mengenermittlung und Leistungsverzeichnisse, Abrechnung, vergleichende Kostenermittlungen, Soll-Ist-Verfolgung des Budgets, Terminpläne und Angebotskalkulation. In Projekten mit einem Gesamtwert von über {butce} Mrd. EUR tätig, mit Einsparungen von über {tasarruf} Mio. EUR. Gleicht mit Baustellenerfahrung aus der Türkei, Katar und Neuseeland die Kostenunterlagen mit der ausgeführten Leistung ab. Derzeit Bauleiter Betrieb bei ÜÇGE DRS; Masterstudium (M.S.) Construction Management an der University of Maryland. LEED Green Associate."
   ],
   "metrics.0.label": [
    "baba4286",
@@ -5513,6 +5513,34 @@
   "experience.6.kpis.3.0": [
    "0847f018",
    "430.986 m²"
+  ],
+  "cv_roles.0": [
+   "94ad9b58",
+   "Technisches Büro"
+  ],
+  "cv_roles.1": [
+   "10e668dd",
+   "Kostenkontrolle"
+  ],
+  "cv_roles.2": [
+   "f19893c4",
+   "Projektsteuerung"
+  ],
+  "cv_highlights.0.title": [
+   "4e9a2138",
+   "Technisches Büro"
+  ],
+  "cv_highlights.0.text": [
+   "a2344527",
+   "Vergleichende Kostenermittlungen bei Tual Adalar sowie Prüfung von Mengen, Aufmaßblättern und Abzügen in den monatlichen Abrechnungen von 84 Nachunternehmern (SAP ERP)."
+  ],
+  "cv_highlights.1.title": [
+   "f7c73ba4",
+   "Projektsteuerung"
+  ],
+  "cv_highlights.1.text": [
+   "9f1c615e",
+   "Primavera-P6-Terminplan für 7 Blöcke bei Folkart, tägliche Soll-Ist-Leistungsverfolgung am Al Khor, monatliche Budget-Ist-Berichte bei Tual Adalar."
   ]
  },
  "countries": {

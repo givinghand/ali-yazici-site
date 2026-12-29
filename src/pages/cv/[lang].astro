@@ -1,7 +1,7 @@
 ---
 // ATS uyumlu tek tip özgeçmiş. scripts/cv-pdf.mjs her yayında bunu PDF'e çevirir.
 // İçerik Hakkımda sayfasıyla aynı alanlardan gelir (göstergeler, görev ayrıntıları, yetkinlik rozetleri); ayrı metin tutulmaz.
-// İlk sayfa kapak (CvKapak.astro), sonraki 2 sayfa ayrıntılı CV.
+// İlk sayfa kapak (CvKapak.astro), sonrasında ayrıntılı CV (sayfa sınırı yok, bütün maddeler basılır).
 // Kurallar: tek sütun, standart başlıklar, gerçek metin, ikon/tablo yok, ligatür yok. Firma ve işveren logoları
 // yalnız süs olarak satırın sağında durur; adları her zaman metin olarak da yazılır.
 import { cv, clientOf, NOW, EMAIL, LINKEDIN, PUBLIC_SITE, slugify } from '../../data/site';
@@ -47,9 +47,16 @@ const stats: [string, string][] = [
   [String(Math.max(...t.experience.map((e: any) => e.team || 0))), T('Yönettiği en büyük ekip (kişi)', 'Largest team managed (people)')],
   [String(ulke), T('Çalıştığı ülke', 'Countries worked in')],
 ];
-// Görev maddeleri: içinde ölçülebilir bir rakam geçenler önce (P6, LEED gibi adlardaki rakamlar sayılmaz)
+// Görev maddeleri: cv_order'daki (teknik ofis, maliyet, proje kontrol) maddeler önce; kalanlarda ölçülebilir rakam geçenler önde (P6, LEED gibi adlardaki rakamlar sayılmaz)
 const sayili = (s: string) => /(?<![\p{L}\d])\d/u.test(s);
-const maddeler = (e: any): string[] => [...e.details.filter(sayili), ...e.details.filter((d: string) => !sayili(d))].map((d) => d.replace(/\.$/, ''));
+const maddeler = (e: any): string[] => {
+  const once: string[] = (e.cv_order || []).map((i: number) => e.details[i]).filter(Boolean);
+  const kalan = e.details.filter((d: string) => !once.includes(d));
+  return [...once, ...kalan.filter(sayili), ...kalan.filter((d: string) => !sayili(d))].map((d) => d.replace(/\.$/, ''));
+};
+// Öne çıkanlar CV'de maliyet, teknik ofis, proje kontrol sırasıyla; taşeron hakedişi teknik ofis maddesinin içindedir
+const [butceH, olcekH, teklifH] = t.highlights;
+const basarilar = [butceH, ...t.cv_highlights, teklifH, olcekH];
 // Yetkinliklerde geçmeyen proje etiketleri tek satırda toplanır
 const kucuk = (s: string) => s.toLocaleLowerCase(locale(lang));
 const varOlan = skills.flatMap((g: any) => g.items).map(kucuk);
@@ -82,7 +89,6 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > NOW ? ` (${T('
   li { margin: .25mm 0 }
   .job { margin-top: 1.9mm; break-inside: avoid-page }
   :is(h2, .jh, .org, .pr, .kpi) { break-after: avoid-page } li { break-inside: avoid-page }
-  html[data-bol] .job { break-inside: auto }
   .job li:first-child { break-before: avoid-page }
   .job:first-of-type { margin-top: 0 }
   .jh { display: flex; justify-content: space-between; gap: 4mm; align-items: baseline }
@@ -94,13 +100,11 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > NOW ? ` (${T('
   .lgs { display: flex; align-items: center; gap: 3.5mm; height: 5mm; padding-inline-end: .3mm }
   .lgs img { display: block; height: auto; overflow: visible }
   .kw { font-size: 9pt; color: #333; margin-top: .6mm }
-  main { zoom: var(--z, 1) }
   .st { display: flex; gap: 5mm; margin-top: 3mm; padding: 2mm 0; border-block: .2mm solid #c9d6de }
   .st p { flex: 1 1 0; font-size: 8.4pt; line-height: 1.2; color: #333 }
   .st b { display: block; font-size: 14pt; line-height: 1.15; color: #0b5f5a; white-space: nowrap }
   .pr { font-weight: bold; color: #0b5f5a }
   .kpi { margin: .3mm 0 }
-  li[hidden] { display: none }
   .line { margin: .8mm 0 }
   .line b { font-weight: bold }
   @media screen { main { max-width: 178mm; margin: 24px auto; padding: 0 10px } }
@@ -111,7 +115,7 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > NOW ? ` (${T('
 <main>
   <header>
     <h1>{cv.name}</h1>
-    <p class="title">{t.title} | {t.roles.slice(0, 3).join(' | ')}</p>
+    <p class="title">{t.title} | {t.cv_roles.join(' | ')}</p>
     <p class="contact">
       {loc} ({L.reloc}) | <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
       {LINKEDIN && <> | <a href={LINKEDIN}>{LINKEDIN.replace(/^https:\/\/(www\.)?/, '')}</a></>}
@@ -125,7 +129,7 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > NOW ? ` (${T('
   <div class="st">{stats.map(([v, l]) => <p><b dir="auto">{v}</b> {l}</p>)}</div>
 
   <h2>{L.key}</h2>
-  <ul>{t.highlights.map((h: any) => <li><b>{h.title}:</b> {h.text}</li>)}</ul>
+  <ul>{basarilar.map((h: any) => <li><b>{h.title}:</b> {h.text}</li>)}</ul>
 
   <h2>{L.exp}</h2>
   {t.experience.map((e: any) => (
@@ -134,7 +138,7 @@ const edu = (e: any) => `${md(e.start)} – ${md(e.end)}${e.end > NOW ? ` (${T('
       <div class="org"><p class="sub"><b><a href={caseUrl(e.org)}>{e.org}</a></b> | {e.place}{clientOf(e, lang) && <> | {clientOf(e, lang)!.label}: <b>{clientOf(e, lang)!.name}</b></>}</p><span class="lgs" aria-hidden="true">{marks(e).map((m) => <img src={m.src} alt="" style={`width:${m.w}px;aspect-ratio:${m.r.toFixed(3)}`} />)}</span></div>
       {e.project && <p class="pr">{e.project}</p>}
       {e.kpis?.length > 0 && <p class="kpi">{e.kpis.map(([v, l]: [string, string], i: number) => <>{i > 0 && ' · '}<b dir="auto">{v}</b> {l}</>)}</p>}
-      <ul>{maddeler(e).map((d, i) => <li data-m={i}>{d}</li>)}</ul>
+      <ul>{maddeler(e).map((d) => <li>{d}</li>)}</ul>
     </div>
   ))}
 

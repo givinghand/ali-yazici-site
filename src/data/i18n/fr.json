@@ -4287,8 +4287,8 @@
    "Ingénieur en génie civil, expérience de la conduite de travaux et du contrôle de projet en Turquie, au Qatar et en Nouvelle-Zélande depuis 2021."
   ],
   "summary": [
-   "b5b23943",
-   "Ingénieur en génie civil, {yil} ans d’expérience, diplômé de l’Université technique d’Istanbul (İTÜ). A travaillé en conduite de travaux, contrôle qualité, planification, situations de travaux et appels d’offres en Turquie, au Qatar et en Nouvelle-Zélande, sur des projets d’une valeur cumulée de plus de {butce} milliards d’euros. Vérifie les quantités sur le chantier et les compare aux dossiers de paiement et de coûts. Actuellement responsable des opérations de chantier chez ÜÇGE DRS ; prépare un M.S. en Construction Management à l’University of Maryland. LEED Green Associate."
+   "5583ffdd",
+   "Ingénieur en génie civil, {yil} ans d’expérience, diplômé de l’Université technique d’Istanbul (İTÜ), spécialisé en bureau technique, maîtrise des coûts et contrôle de projet. A pris en charge les métrés et BOQ, les situations de travaux, les devis comparatifs, le suivi budget-réalisé, les plannings et le chiffrage des offres. A travaillé sur des projets d’une valeur cumulée de plus de {butce} milliards d’euros et obtenu plus de {tasarruf} millions d’euros d’économies. Grâce à son expérience de chantier en Turquie, au Qatar et en Nouvelle-Zélande, compare les dossiers de coûts aux travaux réellement exécutés. Actuellement responsable des opérations de chantier chez ÜÇGE DRS ; prépare un M.S. en Construction Management à l’University of Maryland. LEED Green Associate."
   ],
   "metrics.0.label": [
    "baba4286",
@@ -5513,6 +5513,34 @@
   "experience.6.kpis.3.0": [
    "0847f018",
    "430 986 m²"
+  ],
+  "cv_roles.0": [
+   "94ad9b58",
+   "Bureau technique"
+  ],
+  "cv_roles.1": [
+   "10e668dd",
+   "Maîtrise des coûts"
+  ],
+  "cv_roles.2": [
+   "f19893c4",
+   "Contrôle de projet"
+  ],
+  "cv_highlights.0.title": [
+   "4e9a2138",
+   "Bureau technique"
+  ],
+  "cv_highlights.0.text": [
+   "a2344527",
+   "Devis comparatifs sur Tual Adalar et contrôle des quantités, attachements et retenues des situations mensuelles de 84 sous-traitants (SAP ERP)."
+  ],
+  "cv_highlights.1.title": [
+   "f7c73ba4",
+   "Contrôle de projet"
+  ],
+  "cv_highlights.1.text": [
+   "9f1c615e",
+   "Planning Primavera P6 de 7 blocs chez Folkart, suivi quotidien rendement-planning sur Al Khor, rapports mensuels budget-réalisé sur Tual Adalar."
   ]
  },
  "countries": {

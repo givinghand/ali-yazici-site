@@ -38,7 +38,7 @@ jobs:
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - run: npm ci --ignore-scripts
       - run: npm test
-      # Derleme, CV PDF'lerini de sitedeki güncel bilgiden üretir (7 dil, kapak + 2 sayfa; scripts/cv-pdf.mjs)
+      # Derleme, CV PDF'lerini de sitedeki güncel bilgiden üretir (7 dil, kapak + ayrıntı sayfaları; scripts/cv-pdf.mjs)
       # Kurulamazsa yayın durmaz: CV'nin sitedeki son sürümü korunur
       - run: python3 -m pip install --quiet --user --break-system-packages pypdf==6.21.4
         continue-on-error: true

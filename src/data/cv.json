@@ -26,7 +26,7 @@
       "Kalite Kontrol"
     ],
     "tagline": "2021'den bu yana Türkiye, Katar ve Yeni Zelanda'da saha yönetimi, kalite kontrol ve hakediş işlerinde çalışan inşaat mühendisi.",
-    "summary": "{yil} yıl deneyimli, İTÜ mezunu inşaat mühendisi. Türkiye, Katar ve Yeni Zelanda'da saha yönetimi, kalite kontrol, planlama, hakediş ve ihale süreçlerinde görev aldı; çalıştığı projelerin toplam büyüklüğü {butce} milyar euronun üzerinde. İmalat miktarlarını sahada kontrol edip hakediş ve maliyet kayıtlarıyla karşılaştırıyor. Şu anda ÜÇGE DRS'te saha operasyonları süpervizörü; University of Maryland'de inşaat yönetimi yüksek lisansına devam ediyor. LEED Green Associate.",
+    "summary": "{yil} yıl deneyimli, İTÜ mezunu inşaat mühendisi; odağı teknik ofis, maliyet ve proje kontrol. Metraj ve keşif (BOQ), hakediş, mukayeseli keşif, bütçe–gerçekleşen takibi, iş programı ve teklif fiyatlandırması işlerini yürüttü. Toplam büyüklüğü {butce} milyar euroyu aşan projelerde çalıştı, {tasarruf}M+ EUR tasarruf sağladı. Türkiye, Katar ve Yeni Zelanda'daki saha deneyimiyle maliyet kayıtlarını sahadaki imalatla karşılaştırıyor. Şu anda ÜÇGE DRS'te saha operasyonları süpervizörü; University of Maryland'de inşaat yönetimi yüksek lisansına devam ediyor. LEED Green Associate.",
     "metrics": [
       {
         "value": 6,
@@ -141,7 +141,12 @@
           "result": "Eksik ve hasarlı parçaları montaj başlamadan ayırabiliyoruz; stok mutabakatı sahada güncel tutuluyor. Proje kabul hazırlığında. İlk kabul incelemesinden önce açık maddeleri gidermeyi hedefliyoruz.",
           "lesson": "Eksik parça ekibi bekletir. Geç fark edilen ölçü hatası ise söküm ve yeniden montaj gerektirebilir. Parçayı montajdan önce, toleransı montaj sırasında kontrol etmek bu 2 riski azaltıyor."
         },
-        "saving_eur": 230000
+        "saving_eur": 230000,
+        "cv_order": [
+          0,
+          4,
+          2
+        ]
       },
       {
         "org": "Metag Holding",
@@ -206,7 +211,12 @@
           "result": "Yönetim teklif fiyatına, risk payına ve ortaklık yapısına aynı kapsama getirilmiş tekliflerle karar veriyor. Teklif dosyasında yeterlilik ve teminat belgeleri de aynı kontrol listesinden izleniyor.",
           "lesson": "İhalede gözden kaçan bir iş kalemi, yanlış birim fiyattan daha pahalıya gelebilir. Teklifleri aynı tabloya yazınca eksik kapsamı pazarlıktan önce görebiliyorsunuz."
         },
-        "saving_eur": 1200000
+        "saving_eur": 1200000,
+        "cv_order": [
+          3,
+          4,
+          1
+        ]
       },
       {
         "org": "Folkart",
@@ -285,7 +295,12 @@
         ],
         "budget_eur": 374000000,
         "budget_note": null,
-        "saving_eur": 1900000
+        "saving_eur": 1900000,
+        "cv_order": [
+          2,
+          1,
+          0
+        ]
       },
       {
         "org": "HFC Group",
@@ -349,7 +364,12 @@
           "result": "Yanıtı beklenen RFI'lar ve denetim tarihleri aynı programda görünüyordu; ekiplerin sırasını buna göre değiştirebildik. Siparişler model metrajına, bütçe ve satın alma kayıtları ERP'ye bağlıydı.",
           "lesson": "Siparişten önce model metrajına bakmak, sahada artan malzemeyi azaltmanın ucuz bir yolu. Denetim randevusunu programa yazınca bekleme süresi önceden planlanabiliyor."
         },
-        "saving_eur": 420000
+        "saving_eur": 420000,
+        "cv_order": [
+          3,
+          0,
+          1
+        ]
       },
       {
         "org": "Dağ Holding",
@@ -429,7 +449,14 @@
         "budget_eur": 125700000,
         "budget_note": null,
         "subcontractors": 84,
-        "saving_eur": 700000
+        "saving_eur": 700000,
+        "cv_order": [
+          1,
+          4,
+          3,
+          5,
+          2
+        ]
       },
       {
         "org": "Tekfen Construction",
@@ -502,7 +529,12 @@
         ],
         "budget_eur": 1952000000,
         "budget_note": null,
-        "saving_eur": 5000000
+        "saving_eur": 5000000,
+        "cv_order": [
+          2,
+          0,
+          3
+        ]
       },
       {
         "org": "Kalyon İnşaat",
@@ -579,7 +611,12 @@
           "result": "Her dökümün kontrol formu, onayı ve laboratuvar sonucu aynı kayıtta bulunuyordu; uygunsuzluklar raporlanıp kapatıldı. Hakediş hazırlanırken metraj, puantaj ve irsaliye kayıtları yeniden toplanmadan kullanılabildi.",
           "lesson": "Hatayı beton dökülmeden bulmak, sonradan kırıp düzeltmekten çok daha ucuz. Kayıtları ilk günden hakediş sırasına göre dosyalamak ay sonunda arama işini azaltıyor."
         },
-        "saving_eur": 350000
+        "saving_eur": 350000,
+        "cv_order": [
+          3,
+          2,
+          0
+        ]
       }
     ],
     "education": [
@@ -933,7 +970,22 @@
     "desc": "İnşaat mühendisi Ali Kasım Yazıcı’nın Türkiye, Katar ve Yeni Zelanda’daki saha, planlama ve otomatik depo projelerini inceleyin.",
     "hero": "Türkiye, Katar ve Yeni Zelanda’da saha yönetimi, kalite kontrol ve hakediş işlerinde çalıştım. Şimdi ÜÇGE DRS’te otomatik depo montajını planlıyorum.",
     "about": "2021’den bu yana 3 ülkede saha yönetimi, kalite kontrol, planlama, hakediş ve ihale işlerinde çalıştım. İmalat miktarlarını sahada kontrol ediyor, hakediş ve maliyet kayıtlarıyla karşılaştırıyorum. Hataları montajdan önce yakalamak için sevkiyat ve ölçüm kayıtlarını birlikte izliyorum. Bu sitede sahadaki bir ölçünün bütçeye, iş programına ve hakedişe nasıl yansıdığını anlatıyorum. İTÜ İnşaat Mühendisliği mezunuyum; University of Maryland’de inşaat yönetimi yüksek lisansına devam ediyorum.",
-    "references_note": "İletişim bilgileri istek üzerine verilir."
+    "references_note": "İletişim bilgileri istek üzerine verilir.",
+    "cv_roles": [
+      "Teknik Ofis",
+      "Maliyet Kontrolü",
+      "Proje Kontrol"
+    ],
+    "cv_highlights": [
+      {
+        "title": "Teknik ofis",
+        "text": "Tual Adalar'da mukayeseli keşif ve 84 taşeronun aylık hakedişlerinde miktar, ataşman ve kesinti kontrolü (SAP ERP)."
+      },
+      {
+        "title": "Proje kontrol",
+        "text": "Folkart'ta 7 blok için Primavera P6 iş programı, Al Khor'da günlük verim–program takibi, Tual Adalar'da aylık bütçe–gerçekleşen raporları."
+      }
+    ]
   },
   "en": {
     "lang": "en",
@@ -948,7 +1000,7 @@
       "Quality Control"
     ],
     "tagline": "Civil engineer with site management and project controls experience in Türkiye, Qatar and New Zealand since 2021.",
-    "summary": "Civil engineer with {yil} years of experience, İTÜ graduate. Has worked in site management, quality control, planning, progress payments and tendering in Türkiye, Qatar and New Zealand, on projects with a combined value of more than EUR {butce} billion. Checks quantities on site and compares them with payment and cost records. Currently Site Operations Supervisor at ÜÇGE DRS; studying for an M.S. in Construction Management at the University of Maryland. LEED Green Associate.",
+    "summary": "Civil engineer with {yil} years of experience, İTÜ graduate, focused on technical office, cost and project controls. Has handled quantity take-off and BOQ, progress payments, comparative estimates, budget-vs-actual tracking, work programmes and bid pricing. Has worked on projects with a combined value of more than EUR {butce} billion and delivered savings of EUR {tasarruf}M+. Uses site experience in Türkiye, Qatar and New Zealand to check cost records against the work actually built. Currently Site Operations Supervisor at ÜÇGE DRS; studying for an M.S. in Construction Management at the University of Maryland. LEED Green Associate.",
     "metrics": [
       {
         "value": 6,
@@ -1063,7 +1115,12 @@
           "result": "Missing and damaged parts are set aside before erection starts, and stock reconciliation is kept current on site. The project is being prepared for handover. We aim to clear the open items before the first acceptance inspection.",
           "lesson": "A missing part keeps a crew waiting. A measurement error found late may mean dismantling and re-erecting. Checking parts before erection and tolerances during it reduces both risks."
         },
-        "saving_eur": 230000
+        "saving_eur": 230000,
+        "cv_order": [
+          0,
+          4,
+          2
+        ]
       },
       {
         "org": "Metag Holding",
@@ -1128,7 +1185,12 @@
           "result": "Management decides the bid price, risk allowance and partnership structure on quotes brought to the same scope. Qualification and bond documents are tracked on the same checklist as the bid.",
           "lesson": "An item missed in a tender can cost more than a wrong unit rate. Writing the quotes into one table shows the missing scope before negotiation starts."
         },
-        "saving_eur": 1200000
+        "saving_eur": 1200000,
+        "cv_order": [
+          3,
+          4,
+          1
+        ]
       },
       {
         "org": "Folkart",
@@ -1207,7 +1269,12 @@
         ],
         "budget_eur": 374000000,
         "budget_note": null,
-        "saving_eur": 1900000
+        "saving_eur": 1900000,
+        "cv_order": [
+          2,
+          1,
+          0
+        ]
       },
       {
         "org": "HFC Group",
@@ -1271,7 +1338,12 @@
           "result": "Open RFIs and inspection dates were visible in the same programme, so we could change the order of the crews around them. Orders were tied to model quantities, and budget and purchase records were kept in the ERP.",
           "lesson": "Checking the model take-off before ordering is a cheap way to reduce leftover material on site. Once the inspection booking is in the programme, waiting time can be planned."
         },
-        "saving_eur": 420000
+        "saving_eur": 420000,
+        "cv_order": [
+          3,
+          0,
+          1
+        ]
       },
       {
         "org": "Dağ Holding",
@@ -1351,7 +1423,14 @@
         "budget_eur": 125700000,
         "budget_note": null,
         "subcontractors": 84,
-        "saving_eur": 700000
+        "saving_eur": 700000,
+        "cv_order": [
+          1,
+          4,
+          3,
+          5,
+          2
+        ]
       },
       {
         "org": "Tekfen Construction",
@@ -1424,7 +1503,12 @@
         ],
         "budget_eur": 1952000000,
         "budget_note": null,
-        "saving_eur": 5000000
+        "saving_eur": 5000000,
+        "cv_order": [
+          2,
+          0,
+          3
+        ]
       },
       {
         "org": "Kalyon İnşaat",
@@ -1501,7 +1585,12 @@
           "result": "The checklist, approval and laboratory result for each pour were kept in one record, and non-conformities were reported and closed. When the payment was prepared, quantity, timesheet and delivery records could be used without compiling them again.",
           "lesson": "Finding an error before the concrete is poured is far cheaper than breaking it out later. Filing records in payment order from day one cuts the searching at month end."
         },
-        "saving_eur": 350000
+        "saving_eur": 350000,
+        "cv_order": [
+          3,
+          2,
+          0
+        ]
       }
     ],
     "education": [
@@ -1855,7 +1944,22 @@
     "desc": "Site, planning and automated warehouse projects by civil engineer Ali Kasım Yazıcı in Türkiye, Qatar and New Zealand.",
     "hero": "I’m a civil engineer with site management and project controls experience in Türkiye, Qatar and New Zealand. I now plan automated warehouse installation at ÜÇGE DRS.",
     "about": "Since 2021 I have worked in site management, quality control, planning, progress payments and tendering in 3 countries. I check quantities on site and compare them with the payment and cost records. To catch errors before installation, I follow delivery and survey records together. On this site I explain how a measurement taken on site affects the budget, the programme and the progress payment. I graduated in civil engineering from İTÜ and am studying for a master’s in construction management at the University of Maryland.",
-    "references_note": "Contact details available on request."
+    "references_note": "Contact details available on request.",
+    "cv_roles": [
+      "Technical Office",
+      "Cost Control",
+      "Project Controls"
+    ],
+    "cv_highlights": [
+      {
+        "title": "Technical office",
+        "text": "Comparative estimates on Tual Adalar and quantity, measurement-sheet and deduction checks on the monthly payments of 84 subcontractors (SAP ERP)."
+      },
+      {
+        "title": "Project controls",
+        "text": "Primavera P6 programme for 7 blocks at Folkart, daily output-vs-programme tracking on Al Khor, monthly budget-vs-actual reports on Tual Adalar."
+      }
+    ]
   },
   "countries": {
     "TR": {

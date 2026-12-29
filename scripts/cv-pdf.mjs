@@ -1,18 +1,13 @@
 // CV PDF'lerini derlenmiş siteden üretir: dist/cv/<dil>/ sayfaları → dist/cv/Ali_Yazici_CV_<DİL>.pdf (7 dil).
 // Her derlemede (npm run build) ve dolayısıyla her yayında kendiliğinden çalışır; dosyalar depoda tutulmaz.
-// CV, Hakkımda sayfasıyla aynı veriden (cv.json) gelir. Sayfada bütün görev maddeleri vardır; burada
-// kapaktan sonraki 2 sayfaya sığan en çok madde (ve gerekirse biraz küçük punto) seçilir. İçerik uzasa da elle ayar gerekmez.
+// CV, Hakkımda sayfasıyla aynı veriden (cv.json) gelir. Sayfa sınırı yoktur: kapaktan sonra bütün görev
+// maddeleri normal puntoda basılır, içerik uzadıkça sayfa sayısı artar.
 // Yalnız PDF'leri yenilemek için (derlemeden sonra): npm run cv
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { chromium } from 'playwright-core';
-
-const SAYFA = 3;                              // kapak + 2 sayfa ayrıntı
-const EN_COK = 5, EN_AZ = 2;                  // deneyim başına görev maddesi
-const OLCEK = [1, 0.97, 0.94, 0.92];             // önce punto, sonra madde sayısı azalır
-const SON_CARE = [0.9, 0.88, 0.86, 0.83];           // en az maddeyle de sığmazsa
 
 const root = path.resolve('dist');
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2' };
@@ -28,10 +23,6 @@ const base = `http://localhost:${server.address().port}`;
 
 let browser;
 const pageCount = (buf) => (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
-const secenekler = [];
-for (let n = EN_COK; n >= EN_AZ; n--) for (const s of OLCEK) secenekler.push([n, s]);
-// Sığmazsa önce bir deneyimin iki sayfaya bölünmesine izin verilir, yazı ancak ondan sonra küçülür
-for (const s of [0.94, 0.92, ...SON_CARE]) secenekler.push([EN_AZ, s, true]);
 
 async function uret(lang) {
   const page = await browser.newPage();
@@ -47,25 +38,16 @@ async function uret(lang) {
   const meta = JSON.parse(await page.getAttribute('meta[name="x-pdf"]', 'content'));
   const ay = new Intl.DateTimeFormat(meta.lang, { month: 'long', year: 'numeric' }).format(new Date());
   const foot = `Ali K. Yazıcı · ${meta.resume} · ${meta.updated}: ${ay}`;
-  for (const [n, scale, bol = false] of secenekler) {
-    await page.evaluate(([k, z, alt, bol]) => {
-      document.documentElement.toggleAttribute('data-bol', bol);
-      document.documentElement.style.setProperty('--z', z);
-      document.documentElement.style.setProperty('--alt', JSON.stringify(alt));
-      document.querySelectorAll('li[data-m]').forEach((li) => { li.hidden = +li.dataset.m >= k; });
-    }, [n, scale, foot, bol]);
-    const pdf = await page.pdf({
-      format: 'A4', printBackground: true, preferCSSPageSize: true, tagged: true, outline: true,
-    });
-    if (pageCount(pdf) > SAYFA) continue;
-    fs.writeFileSync(file, pdf);
-    // Belge bilgileri: başlık, yazar, konu, anahtar kelimeler
-    const r = spawnSync('python3', ['scripts/pdf-meta.py', file], { input: JSON.stringify(meta), encoding: 'utf8' });
-    if (r.status) throw new Error(`${file}: PDF bilgileri yazılamadı (pypdf kurulu mu?)\n${r.stderr}`);
-    console.log(`${file}: ${pageCount(pdf)} sayfa, deneyim başına ${n} madde, ölçek ${scale}${bol ? ', bölünmüş' : ''}`);
-    return page.close();
-  }
-  throw new Error(`${file}: en kısa hâliyle bile ${SAYFA} sayfaya sığmıyor; cv.json metinlerini kısaltın`);
+  await page.evaluate((alt) => document.documentElement.style.setProperty('--alt', JSON.stringify(alt)), foot);
+  const pdf = await page.pdf({
+    format: 'A4', printBackground: true, preferCSSPageSize: true, tagged: true, outline: true,
+  });
+  fs.writeFileSync(file, pdf);
+  // Belge bilgileri: başlık, yazar, konu, anahtar kelimeler
+  const r = spawnSync('python3', ['scripts/pdf-meta.py', file], { input: JSON.stringify(meta), encoding: 'utf8' });
+  if (r.status) throw new Error(`${file}: PDF bilgileri yazılamadı (pypdf kurulu mu?)\n${r.stderr}`);
+  console.log(`${file}: ${pageCount(pdf)} sayfa`);
+  return page.close();
 }
 
 // Yayında bir dilin PDF'i üretilemezse sitedeki son sürümü kullanılır; CV yüzünden sitenin yayını durmaz.

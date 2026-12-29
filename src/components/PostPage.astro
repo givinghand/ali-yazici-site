@@ -16,7 +16,10 @@ import { withPostImages, postImageList } from '../data/post-images';
 import { terimBag, yaziTerimleri } from '../lib/terim-bag';
 import { terimKart } from '../lib/acilir';
 import Kart from './Kart.astro';
-import { govde } from '../lib/govde';
+import { govde, acilirlar } from '../lib/govde';
+import Bitti from './Bitti.astro';
+import { notlariDagit } from '../lib/saha-not';
+import { kisaBaslik, kisaHarita } from '../lib/kisa';
 import { ogKey } from '../data/og';
 import fs from 'node:fs';
 import { semaTarih } from '../lib/tarih';
@@ -77,10 +80,11 @@ const ld = { '@context': 'https://schema.org', '@graph': [
     {toc.length > 2 && (
       <nav class="article ptoc" aria-label={T('İçindekiler', 'Contents')}>
         <p class="kicker">{T('İçindekiler', 'Contents')}</p>
-        <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}><span>{h.text.replace(/^\d+\.\s+/, '')}</span></a></li>)}</ol>
+        <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}><span>{kisaBaslik(h.text, lang)}</span></a></li>)}</ol>
       </nav>
     )}
-    {post.rendered?.html ? <div class="article prose" set:html={govde(withPostImages(terimBag(post.rendered.html, adi(post.id), lang), post.id, lang), lang)} /> : <div class="article prose"><Content /></div>}
+    {post.rendered?.html ? <div class="article prose" data-kisa={kisaHarita(headings, lang)} set:html={notlariDagit(acilirlar(govde(withPostImages(terimBag(post.rendered.html, adi(post.id), lang), post.id, lang), lang)), `y:${adi(post.id)}`, lang)} /> : <div class="article prose" data-kisa={kisaHarita(headings, lang)}><Content /></div>}
+    <Bitti lang={lang} bolum={toc.length} dk={readMins(post.body)} sira={(related[0] || prev) && { h: url((related[0] || prev).id), ad: (related[0] || prev).data.title }} />
     <footer class="article" style="margin-top:56px">
       {d.tags.length > 0 && <ul class="chips">{d.tags.map((g: string) => <li>#{g}</li>)}</ul>}
       <Author lang={lang} />

@@ -18,7 +18,7 @@ jobs:
     # Tek seferlik kurulum tamamlanmadan gizli bilgi gerektiren iş çalışmaz.
     if: vars.SEO_AUTOMATION_ENABLED == 'true' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -38,6 +38,11 @@ jobs:
       - run: npm ci --ignore-scripts
       - name: Başlangıç testleri
         run: npm test
+      - name: Siteyi derle (taranacak sayfalar)
+        run: npx astro build
+        env:
+          SITE_URL: https://alikyazici.com
+          BASE_PATH: ''
       - name: Search Console verisini al
         id: context
         env:

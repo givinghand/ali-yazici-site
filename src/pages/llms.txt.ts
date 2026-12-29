@@ -10,6 +10,7 @@ import { enSlug } from '../data/enslugs';
 import { href } from '../i18n';
 import { HEPSI, anaKonu, konuYol, metin } from '../lib/konu';
 import { FULL_NAME, NAME_VARIANTS } from '../data/person';
+import { SAME_AS } from '../data/site';
 // llms.txt (llmstxt.org): sitenin kim hakkında olduğunu ve en değerli sayfalarını tek dosyada özetler.
 // İçerik cv.json, araçlar ve yazılardan derlemede üretilir; elle güncelleme gerekmez.
 export async function GET() {
@@ -23,6 +24,7 @@ export async function GET() {
     '# Ali K. Yazıcı', '',
     `> ${e.title}. ${e.summary}`, '',
     `Full name: ${FULL_NAME}. Also written as: ${NAME_VARIANTS.join(', ')}.`,
+    `Official profiles: ${SAME_AS.join(', ')}.`,
     `Key figures: ${metrics}.`,
     `Experience: ${e.experience.map((x: any) => `${x.role}, ${x.org}${x.client?.rel === 'client' ? `, client ${x.client.name}` : ''} (${x.start.slice(0, 4)}–${x.end ? x.end.slice(0, 4) : 'present'})`).join('; ')}.`,
     `Education: ${e.education.map((x: any) => x.school).join('; ')}.`,

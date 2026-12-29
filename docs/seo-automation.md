@@ -55,25 +55,24 @@ Bu ilk test, geçerli veri ve faydalı öneri varsa siteye gerçek düzenleme g�
 
 Pazartesi yaklaşık **06:23 Türkiye saati** çalışır; GitHub zamanlamayı geciktirebilir.
 
-1. Search Console'dan son kesinleşmiş veri günü belirlenir. Verinin tarih sınırı Google'ın Pacific Time dilimine göre ele alınır.
-2. Son 28 gün ve önceki 28 günün sayfa verileri çekilir; API sayfaları atlanmaz. Aday sayfaların görünür sorguları da alınır.
-3. En az 100 gösterimi, ortalama 1–30 konumu olan mevcut Türkçe yazılar değerlendirilir. Otomasyonun son 28 günde değiştirdiği sayfa tekrar seçilmez.
-4. Claude Sonnet, Pro kotandan kullanarak en çok 3 sayfa için SEO başlığı, açıklama ve mevcut ifadeler üzerinden ilgili iç bağlantı önerir.
-5. Ayrı doğrulayıcı yalnızca izin verilen değişiklikleri uygular. Bağlam dosyası Claude Code tarafından girişe eklenir; modelin araçları kapalıdır. Model komut çalıştıramaz, dosya okuyamaz veya düzenleyemez; yalnızca yapılandırılmış öneri döndürür.
-6. Mevcut testler, otomasyona eklenen güvenlik testleri, tam site derlemesi ve mevcut site denetimi geçerse bot commit atar.
-7. `Yayınla` iş akışı yeni main sürümünü tekrar test eder ve GitHub Pages'e yayımlar. GitHub'ın bot commit'lerinde push tetiklememe davranışı ayrıca `workflow_run` ile karşılanır.
+1. Site derlenir; dizine açık tüm sayfalar (7 dil; yazılar, sözlük, şablonlar, araçlar ve diğerleri) taranır.
+2. Search Console'dan son 28 günün sayfa verisi alınır ve her sayfa bir kategoriye ayrılır:
 
-Başka bir commit test sırasında main'e gelirse otomasyon onu zorla ezmez, o çalışmada yayın yapmaz. Sonraki haftanın analizi güncel içerikle yeniden başlar.
+| Kategori | Koşul (28 gün) | Çözüm |
+| --- | --- | --- |
+| Çok talep gören | 100+ gösterim, sıra 1–30 | Yeni bölüm, soru-cevap, başlık/açıklama, iç bağlantı |
+| Görünüyor ama tıklanmıyor | 30–99 gösterim, sıra 1–15, tıklama oranı %2'nin altında | Başlık ve açıklama |
+| İlk sayfaya yakın | 30–99 gösterim, sıra 11–30 | Başlık/açıklama, kısa bölüm, iç bağlantı |
+| Geride | 30+ gösterim, sıra 30 sonrası | Bölüm, soru-cevap, iç bağlantı |
+| İyi gidiyor / Veri az | diğerleri | Dokunulmaz |
 
-## İlk sürümün sınırları
+3. Kategori başına en çok 5, toplam en çok 12 sayfa işlenir. Değişen sayfa 28 gün yeniden seçilmez.
+4. Öneriler `src/data/seo-ek.json` dosyasına yazılır; sayfaların kaynak metni değişmez. Bir öneriyi geri almak için o sayfanın kaydını silmek yeterlidir.
+5. Sayfada geçmeyen sayı, dış bağlantı, işaretleme ve yinelenen başlık içeren öneriler uygulanmaz.
+6. Testler ve tam derleme geçerse değişiklik kaydedilir, `Yayınla` siteyi yayımlar.
+7. Çalışmanın özetinde kategori sayıları, değişen sayfalar ve (10 günlük veri birikince) önce/sonra ölçümü görünür. Arama sorguları yazılmaz.
 
-- Türkçe blog yazıları kapsamdadır; diğer diller, hesap motorları, mevzuat bilgisi, fiyatlar, CV, ana başlıklar, tarihler ve teknik cevaplar otomatik değiştirilmez.
-- Yazının gövdesine yeni teknik cümle eklenmez. İç bağlantı yalnızca mevcut benzersiz bir ifadeye, mevcut yayımlanmış bir başka Türkçe yazıya eklenebilir.
-- Sayfa başına en çok 2 bağlantı; kod, başlık, tablo ve mevcut bağlantı satırlarında değişiklik yok.
-- Düşük veri, yararlı değişiklik olmaması veya bekleme süresi nedeniyle sıfır değişiklik normaldir. Sistem sırf çalışmış olmak için içerik değiştirmez.
-- Search Console API tüm sorguları garanti etmez; anonimleştirilmiş sorgular görünmeyebilir. Dönem farkları neden-sonuç veya sıralama artışı garantisi sayılmaz.
-- Ham sorgular/ölçümler depoya, siteye veya indirilebilir Actions artifact'larına kaydedilmez. Geçici giriş dosyaları temizlenir. Bu veriler analiz için yetkilendirdiğin Claude hesabına gönderilir.
-- Her commit'te değişen dosyaları ve `scripts/seo/state.json` geçmişini görebilirsin. Genel Actions özeti yalnızca uygun/değişen yazı sayısını ve çalışma durumunu verir; özel sorguları içermez.
+Metinler yayımlanmadan önce ayrıca insan onayından geçmez.
 
 ## Rapor, hata ve durdurma
 
@@ -111,3 +110,13 @@ Girişler `scripts/seo/run.mjs collect`, öneri doğrulaması `apply`, testlerde
 - [Search Console API yetkilendirmesi](https://developers.google.com/webmaster-tools/v1/how-tos/authorizing)
 - [Search Console kullanıcı ve izinleri](https://support.google.com/webmasters/answer/7687615)
 - [GitHub: GITHUB_TOKEN ile başka iş akışlarını tetikleme](https://docs.github.com/en/actions/how-tos/writing-workflows/choosing-when-your-workflow-runs/triggering-a-workflow)
+
+## Haftalık içerik (yeni sayfalar)
+
+`.github/workflows/icerik.yml`, pazartesi yaklaşık 07:23 Türkiye saati.
+
+- Konu kaynakları: Search Console'da karşılığı zayıf aramalar, Google arama kutusu tamamlamaları (resmi olmayan servis) ve mevcut konu haritasındaki boşluklar.
+- Yazı haftada en çok 5; sözlük teriminde sınır yok (bir planda en çok 100). Her biri 7 dilde ve çizimiyle eklenir.
+- Her öğe yayından önce ayrı bir denetim isteğinden geçer; elenenler `scripts/icerik/state.json` içinde tutulur ve yeniden önerilmez.
+- Sayfalar insan onayı olmadan yayımlanır. Bir terimi ya da yazıyı kaldırmak için o haftanın `İçerik:` commit'i geri alınır.
+- Claude aboneliğinin kotasını kullanır. Kota ya da süre dolarsa biten içerik yayımlanır, kalanı sonraki hafta yeniden değerlendirilir.

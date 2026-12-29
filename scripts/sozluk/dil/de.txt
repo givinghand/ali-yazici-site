@@ -174,7 +174,7 @@ insaat-programlari: Aufgabe ; Übliche Software ; Zeichnen ; AutoCAD, ZWCAD ; Mo
 iskele: Ständer ; Belag ; Wandanker ; Fußplatte ; Gerüst
 kule-vinc: Radius 30 m ; Gegengewicht ; Ausleger ; Turm ; Weniger Tragkraft|an der Spitze ; Turmdrehkran
 metraj: Wohnzimmer 24,00 m² ; Position ; Menge ; Parkett ; Sockelleiste ; 19,00 m ; Umfang 20,00 − Tür 1,00 = 19,00 m|Wand 20 × 2,80 − Tür und Fenster 4,20 = 51,80 m² ; Aufmaß
-pursantaj: Technik ; Wände, Putz 14 % × 50 % fertig = 7 % ; 5.600.000 TL bei einem Auftrag von 80.000.000 ; Gewichtung in Prozent
+pursantaj: Technik ; Wände, Putz 14 % × 50 % fertig = 7 % ; 560.000 € bei einem Auftrag von 8.000.000 ; Gewichtung in Prozent
 yesil-defter: Position ; Bisher ; Diese Periode ; Beton C30 ; Diese Periode kommt vom Aufmaßblatt, die Summe geht in die Abrechnung ; Aufmaßbuch
 atasman: AUFMASSBLATT Nr. 14 ; Block B, 2. Geschoss|Achse: C / 3–4|16,80 − 2,20|= 14,60 m² ; Unternehmer ; Aufmaßblatt
 taseron: Auftraggeber ; Bauherr ; Hauptunternehmer ; Unternehmer ; Schalung, Stahl ; Nachunternehmer ; Hauptvertrag ; Nachunternehmervertrag ; Dem Auftraggeber haftet der Hauptunternehmer ; Nachunternehmer
@@ -199,7 +199,7 @@ yapi-yaklasik-birim-maliyeti: III ; IV ; Gebäudeklasse ; Kosten je m² ; jährl
 5d-bim: Modell ; Zeit ; Kosten ; Mit dem Modell ändern sich Mengen und Budget ; 5D-BIM
 deger-muhendisligi: Wartung und Betrieb ; Erstinvestition ; Billig gekauft kann insgesamt teuer sein ; Value Engineering
 ek-is: Vertragsumfang ; Schriftliche Anordnung ; Preis ; Freigabe ; Ausführung ; Ohne Freigabe ist die Vergütung schwer durchzusetzen ; Nachtrag
-hakedis: Bis heute ; Bisher ; Diese Periode 1.100.000 ; Bruttobetrag; Abzüge folgen danach ; Abschlagsrechnung
+hakedis: Bis heute ; Bisher ; Diese Periode 33.000 ; Bruttobetrag; Abzüge folgen danach ; Abschlagsrechnung
 kumulatif: Orange: diese Periode ; Grau: bisherige Summe ; Abschlag Nr. ; Kumulierte Abrechnung
 fiyat-farki: Basismonat ; Ausführungsmonat ; Differenz ; Abschlagsrechnung ; Fällt der Index, kann die Differenz negativ sein ; Preisgleitung
 yi-ufe: Hersteller ; Inlandsmarkt ; Verkaufspreis ; Für die Preisgleitung teilt man 2 Monatsindizes ; Erzeugerpreisindex Inland

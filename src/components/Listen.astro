@@ -3,21 +3,20 @@
 // Ses tarayıcının konuşma sentezinden gelir (scripts/listen.ts); desteklenmeyen tarayıcıda gizli kalır.
 // read: okunacak öğelerin seçicileri, sırasıyla (başlık, özet, gövde…).
 import { tt, type Lang } from '../i18n';
-interface Props { lang?: Lang; read: string; mins: number }
-const { lang = 'tr', read, mins } = Astro.props;
+interface Props { lang?: Lang; read: string; mins: number; ad?: string }
+const { lang = 'tr', read, mins, ad } = Astro.props;
 const T = tt(lang);
 ---
 <div class="article listen" data-listen data-read={read} data-mins={mins} hidden>
-  <div class="ls-bar" role="group" aria-label={T('Yazıyı sesli dinle', 'Listen to this article')}>
+  <div class="ls-bar" role="group" aria-label={ad || T('Yazıyı sesli dinle', 'Listen to this article')}>
     <button type="button" class="ls-play" aria-label={T('Dinle', 'Listen')} data-l-play={T('Dinle', 'Listen')} data-l-pause={T('Duraklat', 'Pause')} data-l-resume={T('Devam et', 'Resume')}>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l10.5-6.5z"/><path class="i-pause" d="M7.5 5h3v14h-3zM13.5 5h3v14h-3z"/></svg>
     </button>
     <div class="ls-main">
-      <span class="ls-t"><b class="ls-lbl">{T('Yazıyı dinle', 'Listen to this article')}</b><span class="ls-time">{mins} {T('dk', 'min')}</span></span>
+      <span class="ls-t"><b class="ls-lbl">{ad || T('Yazıyı dinle', 'Listen to this article')}</b><span class="ls-time">{mins} {T('dk', 'min')}</span></span>
       <span class="ls-track" aria-hidden="true"><i></i></span>
     </div>
     <div class="ls-ctl">
-      <button type="button" class="ls-tbl" aria-pressed="false" aria-label={T('Tabloları satır satır oku', 'Read tables row by row')} hidden>{T('Tablolar', 'Tables')}</button>
       <button type="button" class="ls-step ls-back" aria-label={T('Önceki paragraf', 'Previous paragraph')} disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 5.5v13L9 12z"/></svg></button>
       <button type="button" class="ls-step ls-fwd" aria-label={T('Sonraki paragraf', 'Next paragraph')} disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 5.5v13L15 12z"/></svg></button>
       <button type="button" class="ls-rate" aria-label={T('Okuma hızı', 'Playback speed')}>1×</button>

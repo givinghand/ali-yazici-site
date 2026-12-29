@@ -174,7 +174,7 @@ insaat-programlari: Task ; Common software ; Drawing ; AutoCAD, ZWCAD ; Model, B
 iskele: Standard ; Platform ; Wall tie ; Base plate ; Scaffolding
 kule-vinc: Radius 30 m ; Counterweight ; Jib ; Mast ; Less capacity|at the tip ; Tower crane
 metraj: Living room 24.00 m² ; Item ; Quantity ; Parquet ; Skirting ; 19.00 m ; Perimeter 20.00 − door 1.00 = 19.00 m|Wall 20 × 2.80 − door and window 4.20 = 51.80 m² ; Quantity take-off
-pursantaj: Mechanical ; Walls, plaster 14% × 50% complete = 7% ; TRY 5,600,000 on an 80,000,000 job ; Percentage weights
+pursantaj: Mechanical ; Walls, plaster 14% × 50% complete = 7% ; €560,000 on an 8,000,000 job ; Percentage weights
 yesil-defter: Item ; Previous ; This period ; Concrete C30 ; This period comes from the measurement sheet, the total goes to the payment ; Measurement book
 atasman: MEASUREMENT No: 14 ; Block B, 2nd floor|Grid: C / 3–4|16.80 − 2.20|= 14.60 m² ; Contractor ; Measurement sheet
 taseron: Employer ; client ; Main contractor ; contractor ; Formwork, rebar ; subcontractor ; Main contract ; Subcontract ; The main contractor answers to the employer ; Subcontractor
@@ -199,7 +199,7 @@ yapi-yaklasik-birim-maliyeti: III ; IV ; Building class ; Unit cost ; published 
 5d-bim: model ; time ; cost ; Change the model and quantities and budget update together ; 5D BIM
 deger-muhendisligi: maintenance and running ; first cost ; Cheap to buy can be expensive overall ; Value engineering
 ek-is: Contract scope ; Written instruction ; Price ; Approval ; Execution ; Work done before approval is hard to get paid for ; Variation
-hakedis: To date ; Previous ; This period 1,100,000 ; Gross amount; deductions come later ; Progress payment
+hakedis: To date ; Previous ; This period 33,000 ; Gross amount; deductions come later ; Progress payment
 kumulatif: Orange: this period ; Grey: previous total ; Payment no. ; Cumulative payment
 fiyat-farki: Base month ; Month of work ; Difference ; Progress payment ; If the index falls, the adjustment can be negative ; Price adjustment
 yi-ufe: Producer ; Domestic market ; selling price ; Price adjustment divides one month’s index by another ; D-PPI (Türkiye)

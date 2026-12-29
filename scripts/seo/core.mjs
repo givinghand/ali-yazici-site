@@ -1,137 +1,174 @@
-// No model-generated code is executed. Only these validated content operations exist.
+// No model-generated code or markup is executed. Model output only becomes validated plain text in src/data/seo-ek.json.
 import { createHash } from 'node:crypto';
-export const POLICY = Object.freeze({ maxPages: 3, minImpressions: 100, cooldownDays: 28, maxLinks: 2 });
-export const sha256 = text => createHash('sha256').update(text).digest('hex');
+
+export const POLICY = Object.freeze({
+  minImpressions: 30, highDemand: 100, lowCtr: 0.02, cooldownDays: 28,
+  maxPerCategory: 5, maxPages: 12, maxSections: 4, maxFaq: 6, maxRelated: 5, donorsPerPage: 3
+});
+
+// Her kategorinin çözümü ayrıdır. ops: modelin değiştirebileceği alanlar; donors: başka sayfalardan iç bağlantı verilir.
+export const CATEGORIES = Object.freeze({
+  talep: { ad: 'Çok talep gören', cozum: 'içerik büyütme (yeni bölüm, soru-cevap), başlık/açıklama, iç bağlantı', ops: ['title', 'description', 'sections', 'faq'], donors: true },
+  tiklanmiyor: { ad: 'Görünüyor ama tıklanmıyor', cozum: 'arama başlığı ve açıklamayı yeniden yazma', ops: ['title', 'description'], donors: false },
+  yakin: { ad: 'İlk sayfaya yakın (11-30)', cozum: 'başlık/açıklama, kısa ek bölüm, iç bağlantı', ops: ['title', 'description', 'sections'], donors: true },
+  uzak: { ad: 'Geride (30 sonrası)', cozum: 'konuyu derinleştirme (bölüm, soru-cevap) ve iç bağlantı', ops: ['sections', 'faq'], donors: true },
+  iyi: { ad: 'İyi gidiyor', cozum: 'dokunulmaz', ops: [], donors: false },
+  azveri: { ad: 'Veri az', cozum: 'beklenir', ops: [], donors: false }
+});
+
 export const day = date => new Date(date).toISOString().slice(0, 10);
 export const shift = (date, days) => day(Date.parse(date) + days * 864e5);
+export const sha256 = text => createHash('sha256').update(text).digest('hex');
+
+export function categorize({ impressions, clicks, position }) {
+  if (impressions < POLICY.minImpressions) return 'azveri';
+  if (position > 30) return 'uzak';
+  if (impressions >= POLICY.highDemand) return 'talep';
+  if (position <= 15 && clicks / impressions < POLICY.lowCtr) return 'tiklanmiyor';
+  if (position > 10) return 'yakin';
+  return 'iyi';
+}
+
+// Sitedeki adres anahtarı: sondaki "/" olmadan ("/" kök için)
+export function pageKey(url, origin = 'https://alikyazici.com') {
+  try {
+    const u = new URL(url);
+    if (u.origin !== origin || u.search || u.hash) return null;
+    return u.pathname.replace(/\/+$/, '') || '/';
+  } catch { return null; }
+}
+
+const decode = s => s.replace(/&nbsp;/g, ' ').replace(/&shy;|\u00ad/g, '').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'")
+  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+  .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&amp;/g, '&');
+
+// Derlenmiş sayfadan dil, başlık, açıklama ve ana metin. Her sayfa türü ve 7 dil aynı yoldan okunur.
+export function parsePage(html) {
+  if (/<meta name="robots" content="[^"]*noindex/.test(html) || /http-equiv="refresh"/.test(html)) return null;
+  const title = html.match(/<title>([^<]*)<\/title>/)?.[1], description = html.match(/<meta name="description" content="([^"]*)"/)?.[1];
+  const lang = html.match(/<html[^>]*\slang="?([a-z]{2})/)?.[1];
+  const main = html.match(/<main\b[\s\S]*<\/main>/)?.[0];
+  if (!title || !description || !lang || !main) return null;
+  const plain = s => decode(s.replace(/<(script|style|svg|nav|template|button)\b[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+  return { lang, title: decode(title), description: decode(description), h1: plain(main.match(/<h1\b[\s\S]*?<\/h1>/)?.[0] ?? ''), text: plain(main) };
+}
+
+export function selectCandidates(rows, pages, state, today) {
+  const byKey = new Map();
+  for (const row of rows) {
+    const key = pageKey(row.keys?.[0]);
+    if (!key || !pages.has(key)) continue;
+    if (![row.impressions, row.clicks, row.position].every(Number.isFinite) || row.clicks < 0 || row.clicks > row.impressions || row.position < 1) continue;
+    if (!byKey.has(key) || row.impressions > byKey.get(key).impressions) byKey.set(key, row);
+  }
+  const counts = Object.fromEntries(Object.keys(CATEGORIES).map(k => [k, 0]));
+  let cooling = 0;
+  const all = [];
+  for (const [key, row] of byKey) {
+    const category = categorize(row);
+    counts[category]++;
+    if (!CATEGORIES[category].ops.length) continue;
+    const changed = state.pages?.[key]?.changedAt;
+    if (changed && Date.parse(today) - Date.parse(changed) < POLICY.cooldownDays * 864e5) { cooling++; continue; }
+    all.push({ key, category, url: row.keys[0], impressions: row.impressions, clicks: row.clicks, position: Math.round(row.position * 10) / 10 });
+  }
+  all.sort((a, b) => b.impressions - a.impressions);
+  const taken = {}, candidates = [];
+  for (const c of all) {
+    if (candidates.length === POLICY.maxPages || (taken[c.category] ?? 0) === POLICY.maxPerCategory) continue;
+    taken[c.category] = (taken[c.category] ?? 0) + 1;
+    candidates.push(c);
+  }
+  return { candidates, counts, cooling, seen: byKey.size };
+}
+
+// İç bağlantı kaynakları: aynı dilde, başlık sözcükleri en çok örtüşen sayfalar (model seçmez)
+const words = s => new Set(s.toLocaleLowerCase('tr').match(/[\p{L}\p{N}]{3,}/gu) ?? []);
+export function pickDonors(key, pages, related, limit = POLICY.donorsPerPage) {
+  const target = pages.get(key), want = words(`${target.h1} ${target.title.split(' — ')[0]}`);
+  return [...pages].filter(([k, p]) => k !== key && p.lang === target.lang && k.split('/').length > 2 && (related[k]?.length ?? 0) < POLICY.maxRelated && !related[k]?.includes(key))
+    .map(([k, p]) => [[...words(`${p.h1} ${p.title.split(' — ')[0]}`)].filter(w => want.has(w)).length, k])
+    .filter(([score]) => score > 0).sort((a, b) => b[0] - a[0] || a[1].localeCompare(b[1])).slice(0, limit).map(([, k]) => k);
+}
+
+const str = (min, max) => ({ type: 'string', minLength: min, maxLength: max });
 export const schema = {
   type: 'object', additionalProperties: false, required: ['changes'], properties: {
     changes: { type: 'array', maxItems: POLICY.maxPages, items: {
-      type: 'object', additionalProperties: false,
-      required: ['path', 'sourceHash', 'seo', 'description', 'links'], properties: {
-        path: { type: 'string' }, sourceHash: { type: 'string' },
-        seo: { type: 'string', minLength: 15, maxLength: 70 },
-        description: { type: 'string', minLength: 60, maxLength: 170 },
-        links: { type: 'array', maxItems: POLICY.maxLinks, items: {
-          type: 'object', additionalProperties: false, required: ['anchor', 'target'],
-          properties: { anchor: { type: 'string' }, target: { type: 'string' } }
-        } }
+      type: 'object', additionalProperties: false, required: ['page'], properties: {
+        page: { type: 'string' }, title: str(15, 70), description: str(60, 170),
+        sections: { type: 'array', maxItems: 2, items: { type: 'object', additionalProperties: false, required: ['heading', 'paragraphs'],
+          properties: { heading: str(8, 90), paragraphs: { type: 'array', minItems: 1, maxItems: 3, items: str(60, 700) } } } },
+        faq: { type: 'array', maxItems: 3, items: { type: 'object', additionalProperties: false, required: ['q', 'a'], properties: { q: str(10, 140), a: str(40, 500) } } }
       }
     } }
   }
 };
 
-export function parsePost(source) {
-  const m = source.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/);
-  if (!m) throw new Error('Unsupported frontmatter');
-  const field = key => {
-    const lines = m[1].split(/\r?\n/).filter(x => x.startsWith(`${key}:`));
-    if (lines.length > 1) throw new Error(`Duplicate field: ${key}`);
-    const raw = lines[0]?.slice(key.length + 1).trim();
-    if (!raw) return '';
-    // Current site uses JSON-quoted YAML scalars. Unsupported forms fail closed.
-    if (raw.startsWith('"')) return JSON.parse(raw);
-    return raw;
-  };
-  const title = field('title'), description = field('description');
-  if (!title || !description) throw new Error('Missing metadata');
-  return { header: m[0], body: source.slice(m[0].length), title, description,
-    seo: field('seo'), draft: field('draft') === 'true' };
-}
-
-export function localPath(url, origin = 'https://alikyazici.com') {
-  try {
-    const u = new URL(url);
-    if (u.origin !== origin || u.search || u.hash) return null;
-    const m = decodeURIComponent(u.pathname).match(/^\/yazilar\/([a-z0-9-]+)\/?$/);
-    return m ? `src/content/yazilar/${m[1]}.md` : null;
-  } catch { return null; }
-}
-
-export function selectCandidates(posts, current, previous, state, today) {
-  const byPath = new Map();
-  for (const row of current) {
-    const path = localPath(row.keys?.[0]);
-    if (!path || !posts.has(path)) continue;
-    if (!Number.isFinite(row.impressions) || !Number.isFinite(row.clicks) ||
-        !Number.isFinite(row.position) || row.impressions < POLICY.minImpressions ||
-        row.clicks < 0 || row.clicks > row.impressions || row.position < 1 || row.position > 30) continue;
-    const changed = state.pages?.[path]?.changedAt;
-    if (changed && Date.parse(today) - Date.parse(changed) < POLICY.cooldownDays * 864e5) continue;
-    // A URL can have trailing-slash variants; choose one, never duplicate a page.
-    if (!byPath.has(path) || row.impressions > byPath.get(path).impressions) byPath.set(path, row);
-  }
-  const old = new Map(previous.map(x => [localPath(x.keys?.[0]), x]));
-  return [...byPath].map(([path, row]) => ({ path, ...posts.get(path),
-    metrics: { current: row, previous: old.get(path) ?? null },
-    opportunity: row.impressions * (1 - row.clicks / row.impressions) / Math.sqrt(row.position)
-  })).sort((a, b) => b.opportunity - a.opportunity).slice(0, 8);
-}
-
+const BANNED = /https?:\/\/|www\.|[<>\[\]{}`*#|\x00-\x1f]|yapay zek|artificial intelligence|\bTL\b|\bTRY\b|toolbox|\bİSG\b|\bISG\b/i;
 function exactKeys(obj, allowed) {
-  if (!obj || typeof obj !== 'object' || Array.isArray(obj) ||
-      Object.keys(obj).some(x => !allowed.includes(x))) throw new Error('Unexpected output fields');
+  if (!obj || typeof obj !== 'object' || Array.isArray(obj) || Object.keys(obj).some(x => !allowed.includes(x))) throw new Error('Unexpected output fields');
 }
-function metadata(text, min, max, source) {
-  if (typeof text !== 'string' || text.length < min || text.length > max || text.trim() !== text ||
-      /[\r\n<>\[\]{}\x00-\x1f]|https?:\/\//i.test(text)) throw new Error('Invalid metadata');
-  const numbers = new Set(source.match(/\d+(?:[.,]\d+)*/g) ?? []);
-  if ((text.match(/\d+(?:[.,]\d+)*/g) ?? []).some(x => !numbers.has(x))) throw new Error('New numeric claim');
-}
-
-export function applyChange(source, change, targets) {
-  exactKeys(change, ['path', 'sourceHash', 'seo', 'description', 'links']);
-  if (!/^src\/content\/yazilar\/[a-z0-9-]+\.md$/.test(change.path) ||
-      sha256(source) !== change.sourceHash) throw new Error('Path or source hash mismatch');
-  const post = parsePost(source);
-  if (post.draft) throw new Error('Draft cannot be edited');
-  metadata(change.seo, 15, 70, source);
-  metadata(change.description, 60, 170, source);
-  if (!Array.isArray(change.links) || change.links.length > POLICY.maxLinks) throw new Error('Invalid links');
-  let body = post.body;
-  const anchors = new Set();
-  for (const link of change.links) {
-    exactKeys(link, ['anchor', 'target']);
-    const { anchor, target } = link;
-    if (typeof anchor !== 'string' || anchor.length < 8 || anchor.length > 80 ||
-        /[\r\n\[\]`<>|\\]/.test(anchor) || anchors.has(anchor) ||
-        !targets.has(target) || target === `/yazilar/${change.path.split('/').at(-1).slice(0, -3)}/` ||
-        body.split(anchor).length !== 2) throw new Error('Invalid or ambiguous link');
-    anchors.add(anchor);
-    const pos = body.indexOf(anchor);
-    const before = body.slice(0, pos), line = body.slice(before.lastIndexOf('\n') + 1, body.indexOf('\n', pos) < 0 ? undefined : body.indexOf('\n', pos));
-    // Never change code, headings, tables, HTML or existing Markdown links.
-    const fences = [...before.matchAll(/^\s*(```|~~~)/gm)].length;
-    if (fences % 2 || /^\s*(?:#|>|\|| {4})/.test(line) || /[\[\]`<>|]/.test(line) || /https?:\/\//i.test(line) || body.includes(`](${target})`)) throw new Error('Unsafe anchor location');
-    body = body.slice(0, pos) + `[${anchor}](${target})` + body.slice(pos + anchor.length);
-  }
-  let header = post.header;
-  for (const key of ['seo', 'description']) {
-    const line = `${key}: ${JSON.stringify(change[key])}`;
-    const regex = new RegExp(`^${key}:.*$`, 'm');
-    header = regex.test(header) ? header.replace(regex, () => line) : header.replace(/\r?\n---\r?\n$/, `\n${line}\n---\n`);
-  }
-  return header + body;
+const digits = s => s.match(/\d+(?:[.,]\d+)*/g) ?? [];
+function text(value, min, max, numbers) {
+  if (typeof value !== 'string' || value.length < min || value.length > max || value.trim() !== value || BANNED.test(value)) throw new Error('Invalid text');
+  if (digits(value).some(x => !numbers.has(x))) throw new Error('New numeric claim');
+  return value;
 }
 
-export function validatePlan(plan, context, sources, state, today) {
+// Bir sayfanın önerisi geçersizse yalnız o sayfa atlanır; diğerleri uygulanır.
+export function applyPlan(plan, context, store, pages, today) {
   exactKeys(plan, ['changes']);
   if (!Array.isArray(plan.changes) || plan.changes.length > POLICY.maxPages) throw new Error('Too many changes');
   if (context.createdAt !== today) throw new Error('Stale context');
-  const candidates = new Map(context.candidates.map(x => [x.path, x]));
-  const targets = new Set(context.targets.map(x => x.url));
-  const result = new Map();
+  const next = structuredClone(store), candidates = new Map(context.candidates.map(x => [x.key, x]));
+  const titles = new Set([...pages.values()].map(p => p.title));
+  const applied = [], rejected = [], done = new Set();
   for (const change of plan.changes) {
-    if (!candidates.has(change.path) || result.has(change.path)) throw new Error('Not an eligible candidate');
-    if (change.sourceHash !== candidates.get(change.path).sourceHash) throw new Error('Candidate mismatch');
-    const changed = state.pages?.[change.path]?.changedAt;
-    if (changed && Date.parse(today) - Date.parse(changed) < POLICY.cooldownDays * 864e5) throw new Error('Cooldown');
-    const source = sources.get(change.path);
-    if (typeof source !== 'string') throw new Error('Missing source');
-    const updated = applyChange(source, change, targets);
-    if (source !== updated) result.set(change.path, updated);
+    const c = candidates.get(change?.page);
+    if (!c || done.has(c.key)) throw new Error('Not an eligible candidate');
+    done.add(c.key);
+    try {
+      exactKeys(change, ['page', 'title', 'description', 'sections', 'faq']);
+      const ops = CATEGORIES[c.category].ops, page = pages.get(c.key), numbers = new Set(digits(`${page.title} ${page.description} ${page.text}`));
+      const entry = structuredClone(next[c.key] ?? {}), fields = [];
+      if (ops.includes('title') && change.title !== undefined && change.title !== page.title) {
+        const title = text(change.title, 15, 70, numbers);
+        if (titles.has(title) || [...titles].some(t => t.startsWith(`${title} — `))) throw new Error('Duplicate title');
+        entry.title = title; titles.add(title); fields.push('başlık');
+      }
+      if (ops.includes('description') && change.description !== undefined && change.description !== page.description) {
+        entry.description = text(change.description, 60, 170, numbers); fields.push('açıklama');
+      }
+      if (ops.includes('sections') && change.sections?.length) {
+        const have = entry.sections ?? [];
+        const add = change.sections.slice(0, 2).map(s => {
+          exactKeys(s, ['heading', 'paragraphs']);
+          if (!Array.isArray(s.paragraphs) || !s.paragraphs.length || s.paragraphs.length > 3) throw new Error('Invalid section');
+          return { heading: text(s.heading, 8, 90, numbers), paragraphs: s.paragraphs.map(p => text(p, 60, 700, numbers)) };
+        }).filter(s => !have.some(h => h.heading === s.heading) && !page.text.includes(s.paragraphs[0]));
+        if (add.length && have.length < POLICY.maxSections) { entry.sections = [...have, ...add].slice(0, POLICY.maxSections); fields.push('yeni bölüm'); }
+      }
+      if (ops.includes('faq') && change.faq?.length) {
+        const have = entry.faq ?? [];
+        const add = change.faq.slice(0, 3).map(f => { exactKeys(f, ['q', 'a']); return { q: text(f.q, 10, 140, numbers), a: text(f.a, 40, 500, numbers) }; })
+          .filter(f => !have.some(h => h.q === f.q));
+        if (add.length && have.length < POLICY.maxFaq) { entry.faq = [...have, ...add].slice(0, POLICY.maxFaq); fields.push('soru-cevap'); }
+      }
+      const donors = CATEGORIES[c.category].donors ? c.donors ?? [] : [];
+      let links = 0;
+      for (const donor of donors) {
+        const d = next[donor] ?? {}, related = d.related ?? [];
+        if (!pages.has(donor) || related.some(r => r.h === c.key) || related.length >= POLICY.maxRelated) continue;
+        next[donor] = { ...d, related: [...related, { h: c.key, ad: page.h1 || page.title.split(' — ')[0] }], changed: today }; links++;
+      }
+      if (links) fields.push(`${links} iç bağlantı`);
+      if (!fields.length) continue;
+      next[c.key] = { ...entry, ...(next[c.key]?.related ? { related: next[c.key].related } : {}), changed: today };
+      applied.push({ ...c, fields });
+    } catch (error) { rejected.push({ key: c.key, reason: error.message }); }
   }
-  return result;
+  return { store: next, applied, rejected };
 }
 
 export async function queryRows(request, base, pageSize = 25000) {

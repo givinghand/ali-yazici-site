@@ -174,7 +174,7 @@ insaat-programlari: İş ; Yaygın programlar ; Çizim ; AutoCAD, ZWCAD ; Mimari
 iskele: Dikme ; Platform ; Duvar bağlantısı ; Taban plakası ; İskele
 kule-vinc: Yarıçap 30 m ; Karşı ağırlık ; Bom ; Gövde ; Uçta kapasite|düşer ; Kule vinç
 metraj: Salon 24,00 m² ; Kalem ; Miktar ; Parke ; Süpürgelik ; 19,00 mt ; Çevre 20,00 − kapı 1,00 = 19,00 mt|Duvar 20 × 2,80 − kapı ve pencere 4,20 = 51,80 m² ; Metraj
-pursantaj: Mekanik ; Duvar, sıva %14 × %50 tamamlandı = %7 ; 80.000.000 TL işte 5.600.000 TL ; Pursantaj
+pursantaj: Mekanik ; Duvar, sıva %14 × %50 tamamlandı = %7 ; 8.000.000 € işte 560.000 € ; Pursantaj
 yesil-defter: Poz ; Önceki ; Bu dönem ; Beton C30 ; Bu dönemin miktarı ataşmandan gelir, toplam hakedişe gider ; Yeşil defter
 atasman: ATAŞMAN No: 14 ; B blok, 2. kat|Aks: C / 3–4|16,80 − 2,20|= 14,60 m² ; Yüklenici ; Ataşman
 taseron: İşveren ; iş sahibi ; Ana yüklenici ; müteahhit ; Kalıp, demir ; taşeron ; Ana sözleşme ; Taşeron sözleşmesi ; İşverene karşı sorumlu olan ana yüklenicidir ; Taşeron
@@ -199,7 +199,7 @@ yapi-yaklasik-birim-maliyeti: III ; IV ; Yapı sınıfı ; Birim maliyet ; her y
 5d-bim: model ; süre ; maliyet ; Model değişince metraj ve bütçe birlikte yenilenir ; 5D BIM
 deger-muhendisligi: bakım ve işletme ; ilk yatırım ; İlk yatırımı ucuz olan, toplamda pahalı olabilir ; Değer mühendisliği
 ek-is: Sözleşme kapsamı ; Yazılı talimat ; Fiyat ; Onay ; Uygulama ; Onaydan önce yapılan işin bedelini almak zorlaşır ; Ek iş
-hakedis: Bugüne kadar ; Önceki ; Bu dönem 1.100.000 ; Brüt tutardır; kesintiler sonra düşülür ; Hakediş
+hakedis: Bugüne kadar ; Önceki ; Bu dönem 33.000 ; Brüt tutardır; kesintiler sonra düşülür ; Hakediş
 kumulatif: Turuncu: bu dönem ; Gri: önceki toplam ; Hakediş no ; Kümülatif hakediş
 fiyat-farki: Temel ay ; Uygulama ayı ; Fark ; Hakediş ; Endeks düşerse fark eksi de olabilir ; Fiyat farkı
 yi-ufe: Üretici ; İç piyasa ; satış fiyatı ; Fiyat farkında 2 ayın endeksi birbirine bölünür ; Yİ-ÜFE

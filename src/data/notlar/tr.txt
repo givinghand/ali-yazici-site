@@ -1,0 +1,542 @@
+# anahtar|tür|metin   (P püf noktası, H sık hata, O teknik ofis, T tasarruf, S şantiye notu)
+y:demir-kontrolu-nasil-yapilir|S|Kontrolü döküm sabahına bırakmayın. Kalıp kapanmadan yarım gün önce gezerseniz eksik etriye tamamlanır; pompa kapıdayken aynı eksik yalnız tartışma olur.
+y:demir-kontrolu-nasil-yapilir|T|Kesim listesini 12 metrelik çubuğa göre optimize ettirin. Aynı artığın hangi kısa parçada kullanılacağı baştan yazılırsa fire gözle görülür biçimde düşer; 1.000 tonluk işte %1 fire 10 ton demir demektir.
+y:demir-kontrolu-nasil-yapilir|O|Çap değişikliğini sözlü onayla yürütmeyin. Onaylı hâlini paftaya revizyon olarak işleyin, yoksa hakedişte teorik ağırlık ile sahadaki demir tutmaz.
+slump|T|Kıvamı siparişte yazın, şantiyede suyla ayarlamayın. Reddedilen ya da zayıf çıkan tek bir mikser, karot, onarım ve bekleme ile betonun kendisinden pahalıya gelir.
+slump|O|Slump değerini irsaliye numarasıyla birlikte döküm formuna yazın. Numune düşük çıkarsa hangi mikserin hangi elemana gittiğini o form gösterir.
+yaklasik-maliyet|T|Tasarrufu en pahalı 10 kalemde arayın. Toplamın büyük kısmını taşıyan bu kalemlerde %3’lük bir iyileşme, geri kalan yüzlerce satırda yapılacak indirimden daha çok kazandırır.
+yaklasik-maliyet|O|Yaklaşık maliyeti varsayım sayfasıyla teslim edin. Fiyat tarihi, kur ve dahil olmayan işler yazılıysa altı ay sonraki fark tartışması tek sayfada biter.
+kesif|T|Keşifte mükerrer satır avına çıkın. Aynı imalatın hem kaba iş hem ince iş listesinde durması en kolay yakalanan ve hiç emek istemeyen kazançtır.
+kesif|O|Her miktar satırını pafta numarası ve revizyonla bağlayın. Revizyon geldiğinde bütün keşfi değil yalnız o paftaya bağlı satırları ölçersiniz.
+mukayeseli-kesif|T|Artan ve azalan kalemleri birlikte sunun. Azalan işi listelemeyen taraf, eksilen imalatın parasını da ödemeye devam eder.
+mukayeseli-kesif|O|Her değişiklik satırına talimat, tutanak ya da pafta numarası ekleyin. Dayanağı olmayan satır onay masasında ilk silinen satırdır.
+boq|T|Miktarı büyük 5 kalemi kendiniz ölçmeden fiyat vermeyin. Cetveldeki hata lehinize ya da aleyhinize olabilir; hangisi olduğunu teklif öncesi bilmek fiyatlama stratejisini belirler.
+boq|O|Teklif dosyasına soru listesi ve kabulleri ayrı ek olarak koyun. Yoruma açık bir tanım, sözleşmeden sonra ek iş tartışmasına dönüşür.
+birim-fiyat-sozlesme|T|Miktarı en çok oynayacak kalemlerin birim fiyatını ayrıca pazarlık edin. Toplam bedel aynı kalsa bile doğru satırdaki fiyat, iş büyüdüğünde ciddi fark yaratır.
+birim-fiyat-sozlesme|O|Ölçü kuralını sözleşmeye yazın: minha, fire ve bindirme ödenir mi, ödenmez mi? Kural yoksa her hakediş yeni bir pazarlıktır.
+goturu-bedel|T|İmzadan önce kapsam boşluklarını kapatın. Sonradan çıkan her “bu fiyata dahil miydi?” sorusu, pazarlıkta en zayıf olduğunuz anda cevaplanır.
+goturu-bedel|O|Teklife pafta listesi ve revizyon tarihlerini ek yapın. Götürü bedelin kapsamı, o listedeki paftalardır.
+fidic|T|Süre ve maliyet hakkını doğuran olayı takvime bağlayın. Zamanında gönderilen iki sayfalık bildirim, sonradan yazılan kalın bir talep dosyasından değerlidir.
+fidic|O|Sözleşmenin özel şartlarını genel şartlarla yan yana tek tabloda özetleyin. Saha ekibi değişen süreyi oradan okur.
+jv|T|Ortak alımları tek ihaleyle yapın. Demir, beton ve iskelede miktar büyüyünce fiyat iner; iki ortağın ayrı ayrı sipariş vermesi bu pazarlık gücünü böler.
+jv|O|İş paylaşımını kalem listesi olarak yazın. “Kaba inşaat” gibi başlıklar, ara yüzdeki işi sahipsiz bırakır.
+teminat|T|Teminat mektubunu iş ilerledikçe indirtin. Sözleşme izin veriyorsa her kabulden sonra tutarı düşürmek komisyon giderini azaltır ve banka limitini başka işe açar.
+teminat|O|Mektup listesini vade, tutar, banka ve iade koşuluyla tek tabloda tutun. Unutulan bir mektup, biten iş için komisyon ödetmeye devam eder.
+ara-yuz|T|Delik, yuva ve ankrajları betondan önce yerine koydurun. Sonradan karot açmak, hem makine parası hem onarım hem de gecikme demektir.
+ara-yuz|O|Ara yüz matrisine her satır için tek sorumlu yazın. İki isim yazılan iş, pratikte sahipsizdir.
+metraj|T|Metrajı demir, beton ve kalıpta imalat bölgesine göre tutun. Fazla sipariş ya da fire hangi kattan geliyor, ancak böyle görünür ve kaynağında durdurulur.
+metraj|O|Metraj dosyasında ölçü kuralını ilk sayfaya yazın. İki mühendisin farklı sonuç bulması çoğu zaman hesap hatası değil, kural farkıdır.
+poz|T|Aynı işi iki farklı pozla fiyatlamayın. Tarifi ağır olan poz seçilip sahada hafif çözüm uygulanıyorsa fark her metrede kaybedilir.
+poz|O|Poz numarasının yanına tarifin kritik kelimelerini yazın: nakliye, pompa, yükleme dahil mi. Fiyat kıyasını bu kelimeler anlamlı yapar.
+birim-fiyat-analizi|T|Analizde işçiliği kendi verim kayıtlarınızla güncelleyin. Kitaptaki verimle verilen teklif ya kâr bırakır ya da ihale kaybettirir; ikisini de şans belirler.
+birim-fiyat-analizi|O|Malzeme, işçilik ve ekipmanı ayrı satırlarda tutun. Fiyat değiştiğinde yalnız o satırı günceller, analizi baştan kurmazsınız.
+verim|T|Ekibi beklemeden kurtarmak ek işçiden ucuzdur. Vinç sırası, malzeme yeri ve pafta hazır olduğunda aynı ekip aynı gün belirgin biçimde daha çok iş çıkarır.
+verim|O|Verimi adam-saat/m² ya da adam-saat/m³ olarak kaydedin. Kişi sayısı tek başına kıyas vermez, birim üzerinden tutulan kayıt teklifte de kullanılır.
+fire|T|Fireyi sipariş boyunda yakalayın. Seramikte, alçıpanda ve demirde modül ölçüsüne göre yapılan yerleşim planı, kesim artığını en az emekle azaltır.
+fire|O|Teorik miktar ile sahaya giren miktarı aylık karşılaştırın. Fark büyüyorsa sebebi kesin hesapta değil, o ay aranır.
+yapi-yaklasik-birim-maliyeti|T|Bu rakamı harç ve denetim bedeli için kullanın, teklif için değil. Kendi projenizin metrajıyla çıkan fiyat, genel birim maliyetten aylar süren fazla ödeme ya da zarar kadar farklı olabilir.
+yapi-yaklasik-birim-maliyeti|O|Hangi yılın tebliğini ve hangi yapı sınıfını kullandığınızı hesabın başına yazın.
+5d-bim|T|Çakışmaları modelde çözün. Sahada kırılan bir kiriş kanalı ya da yeniden çekilen bir boru hattı, modelde yapılan bir saatlik düzeltmeden kat kat pahalıdır.
+5d-bim|O|Model elemanlarını poz koduyla etiketleyin. Kod yoksa modelden çıkan hacim keşif satırına bağlanamaz.
+deger-muhendisligi|T|Aynı işlevi daha düşük maliyetle veren çözümü tasarım bitmeden önerin. Döşeme sistemi, cephe ve temel tipinde yapılan seçim, ince işlerdeki bütün indirimlerden büyüktür.
+deger-muhendisligi|O|Her öneriyi maliyet, süre ve işletme etkisiyle tek sayfada sunun. İşveren kalite kaybı olmadığını görmek ister.
+ek-is|T|Ek işi başlamadan fiyatlandırın. İş bittikten sonra pazarlık gücü karşı tarafa geçer ve ölçü de ispat edilemez olur.
+ek-is|O|Ek işe sıra numarası verin; talimat, fotoğraf, metraj ve fiyatı aynı klasöre koyun.
+is-artisi|T|Artışı aylık izleyin. Sınıra yaklaşıldığını erken gören taraf, ek bütçeyi ya da kapsam değişikliğini iş durmadan konuşur.
+is-artisi|O|Artış oranını sözleşme bedeliyle ve onaylı ek işlerle birlikte raporlayın.
+hakedis|T|Hakedişi geciktirmeyin. Her geciken gün, sizin finanse ettiğiniz malzeme ve işçilik demektir.
+hakedis|O|Hakediş dosyasını ataşman, fotoğraf ve icmalle aynı sırada kurun. Kontrol eden kolay bulursa onay daha hızlı çıkar.
+pursantaj|T|Ağırlıkları gerçek maliyete göre kurun. Erken aşamaya fazla ağırlık veren işveren, işin sonunda parası kalmamış bir taşeronla kalır.
+pursantaj|O|Pursantaj tablosunu maliyet analiziyle birlikte saklayın; itiraz geldiğinde oranın nereden çıktığını gösterirsiniz.
+avans|T|Avansı malzeme alımına bağlayın. Fiyat artışı beklenen kalemi erken almak, avansın kendisinden daha büyük kazanç sağlayabilir.
+avans|O|Avans mahsubunu her hakedişte ayrı satırda gösterin ve kalan bakiyeyi yazın.
+kumulatif|T|Kümülatif takip mükerrer ödemeyi yakalar. Aynı imalat iki ay yazıldıysa toplam miktar sözleşmeyi aştığı an görünür.
+kumulatif|O|Bu ayın tutarı, toplam yapılan eksi önceki ödenen olmalıdır; elle yazılan ay tutarı hatayı saklar.
+atasman|T|Kapanacak imalatı aynı gün ölçüp imzalatın. İspatlanamayan her metre, yaptığınız işin bedelini kaybetmek demektir.
+atasman|O|Ataşman numarasını hakediş satırına yazın. Satırdan belgeye, belgeden sahaya geri dönebilmelisiniz.
+yesil-defter|T|Deftere yazılan miktarı sipariş ve sahaya giren malzemeyle karşılaştırın. Ödenen ile gelen arasındaki fark ya fire ya mükerrer yazımdır.
+yesil-defter|O|Her satıra aks, kat ve ataşman numarası yazın; adresi olmayan miktar doğrulanamaz.
+fiyat-farki|T|Endeksi ağır olan girdiyi erken sipariş edin. Fiyatı hızlı artan malzemede stok ve teslim tarihi, fark hesabından daha büyük etki yapabilir.
+fiyat-farki|O|Temel endeks ayını sözleşmeye bakarak dosyanın başına yazın; yanlış ay bütün hakedişleri bozar.
+yi-ufe|T|Sözleşmede kalemi gerçekten temsil eden alt endeksi savunun. Genel endeks, demiri ağır bir işte maliyet artışını geride bırakabilir.
+yi-ufe|O|Kullandığınız endeks tablosunun tarihini ve sürümünü hakedişe ekleyin.
+kesinti|T|Kesintiyi kaynağında önleyin. Teslim edilmeyen belge ya da geç kalan teminat, iş kalitesiyle ilgisi olmayan bir nakit sıkıntısı yaratır.
+kesinti|O|Her kesintiyi dayanağı ve iade koşuluyla listeleyin; iade edilecek tutarlar unutulmaz.
+kdv-tevkifati|T|Oranı faturadan önce doğrulayın. Yanlış faturayı düzeltmek ödemeyi haftalarca geciktirir ve o süre finansman maliyetidir.
+kdv-tevkifati|O|Sözleşmeye tevkifat oranını ve faturada yazılacak işin tanımını ekleyin.
+kesin-hesap|T|Kesin hesabı iş boyunca kapatın. Sona kalan dosyada unutulan ek iş, eksik ölçü olarak sizin kaybınıza yazılır.
+kesin-hesap|O|Ara hakedişlerde anlaşılan kalemleri “kapandı” diye işaretleyin; sonda yalnız açık kalanlar konuşulur.
+gecici-kabul|T|Eksik listesini kabulden önce kendiniz çıkarıp kapatın. Kabulden sonra ekip toplamak, aynı kusuru iki kat pahalıya giderir.
+gecici-kabul|O|Kabulde teslim edilecek belge listesini işin ilk ayında açın; kılavuz, garanti ve as-built sonda bulunmaz.
+is-programi|T|Kalıbı ve ekipmanı döngüyle planlayın. Aynı kalıbı kat kat kullanmak, fazla takım kiralamaktan ucuzdur.
+is-programi|O|Temel planı dondurun ve gecikmeyi ona göre ölçün; sürekli güncellenen plan hiçbir şey göstermez.
+wbs|T|Paketleri taşeron sözleşmeleriyle eşleştirin. Aynı imalatın iki taşerona verilmesi ya da hiç verilmemesi paket listesinde görünür.
+wbs|O|Paket kodunu maliyet koduyla aynı tutun; program ile bütçe aynı dilden konuşsun.
+kritik-yol|T|Parayı yalnız kritik yoldaki işe hızlandırma için harcayın. Kritik olmayan işte fazla mesai ya da ek ekip, teslim tarihini bir gün bile öne almaz.
+kritik-yol|O|Her güncellemede kritik yolun değişip değişmediğini yazın; yol sessizce başka işe kayabilir.
+bolluk|T|Bolluğu olan işleri kaynak dengelemede kullanın. Vinci ve ekibi düz bir yükle çalıştırmak, zirveler için ek kiralama yapmaktan ucuzdur.
+bolluk|O|Toplam bolluk ile serbest bolluğu ayırın; taşeron sözü yalnız serbest bolluğa göre verilmelidir.
+sure-uzatimi|T|Süre uzatımını yalnız tarih için değil gider için de okuyun. Şantiye genel gideri her gün işler; dayanağı kurulmayan gecikme cebinizden çıkar.
+sure-uzatimi|O|Gecikmenin programa etkisini önce/sonra planıyla gösterin.
+s-egrisi|T|Harcama eğrisi planın altında kalıyorsa sevinmeyin, sebebine bakın. Geç gelen malzeme ya da açılmayan cephe, sonradan hızlandırma maliyeti olarak geri döner.
+s-egrisi|O|Planlanan, gerçekleşen ve kazanılan eğriyi aynı grafikte aylık verin.
+nakit-akisi|T|Ödeme vadesini tahsilatla eşitleyin. Taşerona 30 günde ödeyip 60 günde tahsil eden şantiye farkı krediyle taşır.
+nakit-akisi|O|Nakit tablosunda hakediş, onay ve tahsilat tarihini ayrı sütunlarda tutun.
+evm|T|CPI 1’in altına indiği ay müdahale edin. Gidişatı işin %20’sinde gören ekip hâlâ yöntem, ekip ve satın alma kararını değiştirebilir.
+evm|O|Kazanılan değeri fiziki ilerlemeyle ölçün, harcanan parayla değil.
+cpi-spi|T|Düşük CPI veren paketi kalem kalem açın. Sorun çoğunlukla bütün işte değil, iki üç kalemde toplanır ve oradan düzeltilir.
+cpi-spi|O|Endeksleri taşeron ve paket bazında ayrı raporlayın.
+look-ahead|T|Malzemeyi ihtiyaçtan haftalar önce talep edin. Acil sipariş, pazarlık yapmadan ve nakliyeyi pahalıya alarak geçen sipariştir.
+look-ahead|O|Her işin yanına pafta, malzeme, ekip ve ekipman hazır mı sütunu açın.
+teknik-ofis|T|Teknik ofisin en büyük katkısı sahaya giden hatalı paftayı durdurmaktır. Yanlış revizyonla dökülen tek bir döşeme, bir mühendisin aylık emeğinden pahalıdır.
+teknik-ofis|O|Gelen ve giden pafta, RFI ve malzeme onayını tek kayıt listesinde tutun.
+taseron|T|Taşeron teklifini en düşük fiyatla değil, eşitlenmiş kapsamla karşılaştırın. Nakliye, yükleme, temizlik ve fire kimde sorusu sıralamayı değiştirebilir.
+taseron|O|Sözleşmeye ölçü kuralı, ödeme koşulu ve kesinti listesini ek yapın.
+yaptirim-merdiveni|T|Erken uyarı, taşeronu sahadan çıkarmaktan ucuzdur. İş bırakan bir ekibin yerine yenisini bulmak hem süre hem yüksek fiyat demektir.
+yaptirim-merdiveni|O|Her basamağı tarihli yazıyla kayda alın; fesihte ilk bakılan bu sıradır.
+rfi|T|Belirsizliği imalattan önce yazın. Cevapsız bir soruyla yapılan iş, sökülüp yeniden yapıldığında kimse sahiplenmez.
+rfi|O|Açık RFI listesini haftalık toplantıda yaş sırasına göre okuyun.
+revizyon|T|Revizyon gelince sipariş edilen malzemeyi hemen kontrol edin. Üretime girmemiş siparişi değiştirmek, gelmiş malzemeyi iade etmekten ucuzdur.
+revizyon|O|Revizyon bulutu ve değişiklik notu olmayan paftayı sahaya vermeyin.
+cde|T|Tek kaynak, yanlış sürümle yapılan işi önler. Ortak ortamdan alınmayan bir paftanın bedeli çoğunlukla söküm olur.
+cde|O|Klasör yerine durum kullanın: taslak, onayda, yayında, iptal.
+mobilizasyon|T|Konteyner, iskele ve ekipmanı satın alma yerine kiralama ile kıyaslayın; iş süresi uzadıkça cevap değişir. Sahada taşınan her malzeme ikinci kez ödenen işçiliktir.
+mobilizasyon|O|Yerleşim planında depo, vinç ve yol sırasını işin aşamalarına göre çizin.
+eksik-kusur|T|Kusuru ilk katta yakalayıp yöntemi düzeltin. Aynı hata 10 katta tekrarlanırsa onarım bedeli 10’la çarpılır.
+eksik-kusur|O|Her kusura fotoğraf, yer, sorumlu ve kapanış tarihi yazın.
+santiye-sefi|T|Sabah planlaması bedava verimdir. Gün başında malzemesi ve işi belli olan ekip, beklemeyle geçen saatleri azaltır.
+santiye-sefi|O|Sözlü talimatları aynı gün günlük rapora ve yazılı bildirime çevirin.
+gunluk-rapor|T|Raporu talep belgesi gibi yazın. Bekleme saatleri ve geç teslimat kayıtlıysa süre uzatımı ve ek ödeme ispatı hazır demektir.
+gunluk-rapor|O|Raporda ekip sayısını yapılan iş ve konumla eşleştirin; verim hesabı oradan çıkar.
+paspayi|T|Takozu eksik bırakmak para değil zarar getirir. Açığa çıkan donatının onarımı, takozların toplam bedelini kat kat aşar.
+paspayi|O|Paspayı değerini eleman tipine göre tek tabloda verip sahaya asın.
+kur|T|Kür, en ucuz dayanım yatırımıdır. Sulanmayan ya da örtülmeyen betonda çatlak onarımı ve yüzey tamiri, su ve örtü parasından çok fazlasını alır.
+kur|O|Kür başlangıcını ve süresini döküm kaydına yazın.
+dokum-onayi|T|Onaydan önce gömülü elemanları tek tek işaretleyin. Unutulan bir boru ya da kutu için kırım, hem parayı hem günleri götürür.
+dokum-onayi|O|Onay formunu donatı, kalıp, tesisat ve ölçü başlıklarıyla 4 imzaya ayırın.
+soguk-derz|T|Döküm hızını mikser sırasıyla eşitleyin. Plansız bir soğuk derzin onarımı ve su yalıtımı, fazladan bir pompa rezervinden pahalıdır.
+soguk-derz|O|Planlanan derz yerini paftada gösterip onaylatın.
+capa|T|Kök nedeni çözmeyen düzeltme, aynı parayı her ay yeniden harcatır. Tekrar eden bir uygunsuzluk listesi, en kârlı iyileştirme listesidir.
+capa|O|Her faaliyetin etkinliğini belli bir süre sonra kontrol edip kapatın.
+as-built|T|Güncel çizim, işletmede kırmadan bulmayı sağlar. Yeri bilinmeyen hattı aramak için açılan her duvar, sonradan ödenen bir faturadır.
+as-built|O|Değişikliği yapıldığı gün çizime işleyin; iş sonunda hafızadan çizim yapılmaz.
+imalat-projesi|T|Parça listesini kesimden önce optimize edin. Levha ve profil yerleşimi iyi yapılırsa artık, sipariş miktarından düşülür.
+imalat-projesi|O|Onaylı imalat projesi olmadan üretime başlamayın; ölçü sahada alınmalıdır.
+asrs|T|En büyük kazanç tasarım parametresinde saklıdır. Koridor sayısı, raf yüksekliği ve makine hızı gereken çevrime göre seçilirse fazladan makine ve raf alınmaz.
+asrs|O|Teklifleri aynı palet ölçüsü, çevrim ve çalışma saati kabulüyle kıyaslayın.
+stacker-crane|T|Çevrim hesabını zirve talebe göre yapın, fazlasına göre değil. Gereksiz bir makine; yatırım, ray, yazılım ve bakım olarak her yıl yeniden ödenir.
+stacker-crane|O|Kabul testinin koşullarını sözleşmede tanımlayın: yük, mesafe ve süre.
+raf-tasiyicili|T|Bina ile rafı birleştirmek yeni depoda kaba yapıyı hafifletir. Karar tasarım başında verilmezse çift çelik taşıyıcı ödenir.
+raf-tasiyicili|O|Rüzgâr ve deprem yüklerini raf tedarikçisinden statik hesapla isteyin.
+selektif-raf|T|Koridor genişliğini forklifte göre seçin. Dar koridor kapasiteyi artırır ama makine ve zemin düzgünlüğü bedelini birlikte hesaplayın.
+selektif-raf|O|Raf yük etiketini tasarım yüküyle karşılaştırıp dosyaya koyun.
+shuttle|T|Derin kanal yalnız aynı ürünün çok paletinde kazandırır. Ürün çeşidi artınca boş kalan göz, koridordan kazanılan alanı geri alır.
+shuttle|O|Kanal derinliğini ürün başına palet sayısı tablosuyla seçin.
+en-15512|T|Hesabı standarda göre yaptırmak fazla çeliği de ayıklar. Aynı yükü taşıyan daha hafif profil, raf tonajında doğrudan kazançtır.
+en-15512|O|Raf hesabında hangi sürümün kullanıldığını yazılı isteyin.
+fem-9851|T|Çevrim süresini aynı yöntemle hesaplatın. Elma ile armut karşılaştırılırsa gereksiz bir makine “gerekli” görünebilir.
+fem-9851|O|Hesapta hız, ivme ve referans noktalarını varsayım tablosunda gösterin.
+beton|T|Beton sınıfını projeden fazla seçmek her m³’te boşa ödenen paradır. Eksik seçmek ise karot ve güçlendirme demektir; siparişi paftadaki sınıfa göre verin.
+beton-kusurlari|T|Petek onarmak, dökümü doğru yapmaktan kat kat pahalıdır. Fazladan bir vibratör ve bir usta, harç ve epoksi ile işçilik tekrarından ucuza gelir.
+segregasyon|T|Pompa hortumunu döküm yerine kadar indirin. Sıkıştırılamayan taban, sonradan kırılıp yeniden dökülen kolon demektir.
+beton-katki-maddesi|T|Akışkanlaştırıcı ile aynı dayanım daha az çimentoyla tutturulabilir. Reçeteyi santralle karşılıklı konuşun, büyük dökümde her m³’teki fark toplanır.
+beton-dokumu|T|Siparişi m³ olarak hesaplayın, göz kararı fazla istemeyin. Geri dönen mikser ya da sahaya dökülen artık, parası ödenmiş ama kullanılmayan betondur.
+beton-sinifi|T|Yüksek sınıf beton kolon kesitini ve donatıyı küçültebilir. Kazancı yalnız beton fiyatıyla değil, demir ve kalıpla birlikte hesaplayın.
+vibrator|T|Yedek vibratör kiralamak, durmuş dökümden ucuzdur. Arıza anında yapılan beklemeler soğuk derz ve onarım olarak geri döner.
+karot|T|Karot gerektiren durumu baştan önleyin. Numuneyi doğru alıp saklamak, sonradan karot, delik onarımı ve gecikme maliyetini ortadan kaldırır.
+hazir-beton|T|Santral seçiminde yalnız m³ fiyatına bakmayın. Pompa, bekleme ve eksik yük bedelleri eklenince en ucuz teklif çoğu zaman yer değiştirir.
+cimento|T|Torbaları alış sırasıyla kullanın. Nem alıp topaklanan çimento atılır ya da düşük kaliteyle kullanılır; ikisi de zarardır.
+portland-cimento|T|Her işe CEM I gerekmez. Katkılı çimento kalın temelde hem uygun fiyat hem daha az ısı sağlar; karar projeye ve şartnameye göre verilir.
+hidratasyon-isisi|T|Isı kontrolünü dökümden önce planlayın. Çatlayan bir radyeyi enjeksiyonla kapatmak, kür örtüsü ve ısı ölçerden çok daha pahalıdır.
+durabilite|T|Ömür maliyetine bakın. 1 cm fazla paspayı ya da düşük su/çimento oranı bugün küçük bir gider, yıllar sonra büyük bir güçlendirme tasarrufudur.
+kalip-sokme-suresi|T|Numune sonucuyla karar vermek kalıp döngüsünü hızlandırabilir. Yaz aylarında süreyi ölçüp görmek, fazladan kalıp takımı kiralamayı önler.
+tunel-kalip|T|Tünel kalıp tekrar sayısı arttıkça ucuzlar. Az bloklu işte kalıp ve vinç yatırımı kendini ödemeyebilir; kararı blok sayısıyla hesaplayın.
+donati|T|Kesim ve büküm atölyesiyle sahada bağlamayı karşılaştırın. Hazır kesilmiş demir çoğu zaman fireyi ve bekleyen işçiliği azaltır.
+insaat-demiri|T|Demir fiyatı hızlı oynar. Teslimatı iş programına göre parça parça bağlamak, hem stok hem finansman riskini azaltır.
+bindirme-boyu|T|Ek yerlerini 12 metrelik boya göre planlayın. Gereksiz fazla bindirme, her kolonda tekrarlanan bedava verilmiş demirdir.
+etriye|T|Etriyeleri hazır büktürün ve çap çeşidini az tutun. Sahada elle bükmek hem ölçü hatası hem de artık üretir.
+ciroz|T|Çiroz boylarını tiplere göre tek listede toplayın. Aynı boyda toplu kesim, sahada tek tek kesmekten az fire bırakır.
+pilye|T|Pilye gerekmiyorsa düz çubukla çalışmak işçiliği azaltır. Projede değişiklik ancak müellif onayıyla yapılır; öneriyi tasarım aşamasında getirin.
+sapo|T|Şapo boyunu projeden fazla kesmeyin. Her mesnette 20 cm fazlalık, büyük bir döşemede tonlarca demire ulaşır.
+filiz|T|Filizi doğru yerde bırakmak en ucuz düzeltmedir. Kayan filiz için ekim, delme ve ankraj masrafı ile onay süreci sizin hanenize yazılır.
+celik-hasir|T|Döşemede hasır, bağlama işçiliğini belirgin azaltır. Levha yerleşimini kesim planıyla yapın, bindirme ve artık kontrol altında kalsın.
+demir-agirlik-tablosu|T|Teorik ağırlık ile kantar ağırlığını partide karşılaştırın. Tolerans dışı ağır gelen çubuk, ödediğiniz ama gerekmeyen demirdir.
+demir-hesabi|T|Metrajı elemana göre tutun, toplam ton olarak değil. Fazla sipariş hangi elemandan geliyor, ancak böyle görünür ve kesilir.
+ardgerme-ongerme|T|Geniş açıklıkta ard germe döşemeyi inceltir ve kolon sayısını azaltır. Karşılaştırmayı temel yükü ve kat yüksekliği kazancıyla birlikte yapın.
+akma-dayanimi|T|Deneyi partiler teslim alınırken yaptırın. Sonradan uygun çıkmayan demir için sökmek ya da güçlendirmek, numune parasının yüzlerce katıdır.
+cekme-dayanimi|T|Mill sertifikasını teslimatla birlikte isteyin. Belgesiz parti bekletilirse iş durur; durma her gün işçilik demektir.
+tesviye-betonu|T|Zemini iyi kotlamak tesviye kalınlığını azaltır. 2 cm fazla tabaka, büyük bir alanda onlarca m³ beton eder.
+sap|T|Alt döşemenin kot düzgünlüğü şapın parasını belirler. 1 cm fazla şap, her 1.000 m²’de 10 m³ malzeme ve binaya gereksiz yük demektir.
+ankraj|T|Ankrajı kalıp içinde yerine koymak sonradan delip ekmekten ucuzdur. Delik, epoksi ve test ikinci kez para ister.
+dilatasyon|T|Derz detayını tasarımda çözün. Sonradan su alan derz için sökülen kaplama, derz bandının parasını kat kat geçer.
+olcek|T|Baskı ölçeğini kontrol etmeden ölçüm yapmayın. Yanlış ölçekle çıkan metraj, yanlış sipariş ve yanlış teklif demektir.
+metretul|T|Metretül fiyatlanan işte köşe ve ek yerlerini baştan konuşun. Sayım kuralı yazılmazsa fark hep ödeyenin aleyhine büyür.
+metrekup-hesabi|T|Kazı ve dolguda kabarma payını hesaba katın. Kamyon sayısı yerinde ölçülen hacme göre kalırsa fazla sefer parasını siz ödersiniz.
+insaat-m2-hesabi|T|Satılabilir alanı tasarımda artırın. Her m² ortak alan yapım maliyeti getirir; koridor ve saft boşluklarını küçültmek doğrudan kârdır.
+insaat-yuzdesi|T|İlerlemeyi para yerine fiziki ölçüyle hesaplayın. Harcama yüzdesine bakan, gerçekte geride kalan işi ancak finansman tükenince görür.
+minha|T|Boşluk düşme kuralını taşeron sözleşmesine yazın. Yazılmayan kural, hakedişte boşlukların da ödenmesine dönüşür.
+kot-farki|T|Araziyi kota göre yerleştirmek kazı ve dolguyu azaltır. Zemin katı 30 cm yukarı ya da aşağı almak büyük parselde yüzlerce m³ fark eder.
+nivo|T|Cihazı düzenli kalibre ettirin. Yanlış kotla dökülen döşemenin tesviyesi, bakım parasından kat kat pahalıdır.
+nivelman|T|Poligon kontrolünü kapatmadan döküm yapmayın. 1 cm’lik kot hatası büyük alanda şap ve kaplama kalınlığı olarak size fatura edilir.
+total-station|T|Aks aplikasyonunu bir kez doğru yapın ve noktaları koruyun. Tekrar aplikasyon ve yanlış yere dökülen temel, cihaz kirasından çok daha pahalıdır.
+adam-saat|T|Adam-saati kalem bazında tutun. Hangi işte zaman yandığını görürseniz yöntemi orada değiştirirsiniz; toplam sayı bunu göstermez.
+eskalasyon|T|Fiyat farkı maddesini teklifte fiyatlayın. Maddesiz uzun işte artışı kâr payınızdan karşılarsınız.
+ilk-insaat|T|İlk projede bütçenin %10’unu öngörülemeyen giderlere ayırın. Kaynağı olmayan sürprizler borçla kapanır.
+insaat-oncesi|T|Zemin etüdünü atlamayın. Bilinmeyen zemin, temel değişikliği olarak işin en pahalı sürprizidir.
+insaat-mevsimi|T|Kazı ve temeli kurak mevsime denk getirin. Yağmurda pompa, iksa ve bekleme giderleri birikir.
+insaat-programlari|T|Programı teklif aşamasında kurmaya başlayın. Sonradan hızlandırma yerine baştan doğru sıra, ek ekip parası ödemeyi önler.
+iskele|T|İskeleyi iş sırasıyla planlayıp bir kez kurun. Aynı cephede iki kez kurmak sıva ve boya bütçesini büyütür.
+kule-vinc|T|Vinci boş bekletmeyin, günü saatlere bölüp sıraya bağlayın. Kira her gün işler; bekleyen ekip ise ikinci bir bedeldir.
+arsa-cesitleri|T|Satın almadan önce imar durumunu yazılı alın. Ucuz görünen arsa, yapılamayacak inşaat hakkıyla en pahalısıdır.
+imarli-imarsiz-arsa|T|İmarsız arsayı inşaat hesabıyla değerlendirmeyin. Beklenen imar gelmezse para yıllarca bağlı kalır.
+ada-pafta-parsel|T|Tapu ile kadastro sınırını karşılaştırın. Komşu parsele taşan temel, yıkım ve dava gideri demektir.
+imar-durumu|T|İmar durumunu tasarımdan önce alın. Sonradan değişen kat ya da çekme, projeyi baştan çizdirir ve aylar kaybettirir.
+emsal|T|Emsale dahil olmayan alanları mimarla birlikte çalışın. Mevzuata uygun her satılabilir m², arsa maliyetini daha fazla alana böler.
+cekme-mesafesi|T|Taban alanını çekme sınırına göre baştan yerleştirin. Sonradan küçültülen bina hem satılabilir alan hem proje ücreti kaybettirir.
+gabari|T|Kat yüksekliğini doğru ayarlayın. Gabari içinde 10 cm tasarrufla bir kat daha sığabiliyorsa bu, büyük bir gelirdir.
+yapi-nizami|T|Bitişik ya da ayrık nizamı bilmeden cephe maliyeti hesaplamayın; pencereli cephe miktarı bütçeyi doğrudan değiştirir.
+ifraz-tevhid|T|Parsel birleştirme verimli kat planı sağlayabilir. İşlemin süresini programa koyun, bekleyen proje parayı bağlar.
+arsa-duzenlemesi|T|Kamuya terk oranını satın almadan önce öğrenin. Net arsa küçülürse inşaat hakkı ve gelir de küçülür.
+irtifak-intifa-oturma|T|Tapudaki hakları satın almadan önce okuyun. Üzerinde geçit hakkı olan arsada yapı alanı düşer.
+roperli-kroki|T|Röperleri inşaat başlamadan fotoğraflayıp koruyun. Kaybolan bir köşe noktası için tekrar ölçüm ve bekleme ödenir.
+aplikasyon|T|Temeli yerine koymadan ölçümü ikinci bir kişiye kontrol ettirin. Yanlış aplikasyon, temelin kırılıp yeniden yapılmasıdır.
+lihkab|T|Ölçüm işlemlerini programda erken açın. Bekleyen bir harita işlemi ruhsat ya da iskân gününü kaydırır.
+muvafakatname|T|Onayları işe başlamadan toplayın. Ortaklardan biri sonradan itiraz ederse iş durur ve tadilat parası boşa gider.
+kat-irtifaki|T|İrtifakı erken kurdurmak satış ve kredi yolunu açar; nakit akışı işin finansman maliyetini azaltır.
+kat-mulkiyeti|T|İskân dosyasını iş bitmeden hazırlayın. Gecikmiş kat mülkiyeti satış ve kredi işlemlerini bekletir.
+kat-karsiligi|T|Paylaşımı arsa sahibiyle net m² ve teknik şartname üzerinden yapın. Belirsiz tanım, sonradan bedava verilen kaliteye dönüşür.
+hisseli-tapu|T|Hisseli arsada yazılı anlaşma olmadan harcama yapmayın. Uyuşmazlık, yatırılan paranın yıllarca dönmemesi demektir.
+yapi-ruhsati|T|Eksiksiz dosyayla bir kerede başvurun. Her iade, projeyi ve finansmanı haftalarca bekletir.
+iskan|T|İskâna gereken belgeleri imalat sırasında toplayın. Sonradan aranan bir rapor için açılan duvar ya da yaptırılan test pahalıdır.
+iskan-sorgulama|T|Alış öncesi iskân durumunu sorgulayın. İskânsız binada abonelik ve satış sorunu, fiyat indiriminden fazlasını götürür.
+yapi-denetim|T|Denetim ziyaretlerini programla eşleştirin. Onaysız bekleyen kalıp ya da döşeme, vinç ve ekip kirasını boşa yakar.
+denetci-belgesi|T|Denetim evraklarını zamanında imzalatın. Eksik imza hakediş ve iskân tarihini birlikte geciktirir.
+sim-belgesi|T|Sorumlu ustaların belgesini işe başlamadan isteyin. Eksik belge denetimde durdurma ve ceza demektir.
+muteahhitlik-belgesi|T|İşin büyüklüğüne uygun grubu önceden kontrol edin. Yetersiz belge yüzünden ruhsat gecikmesi, programın en pahalı hatasıdır.
+kentsel-donusum|T|Teşvik ve muafiyetleri başvurudan önce öğrenin. Kaçırılan bir muafiyet, doğrudan maliyettir.
+mimari-tadilat-projesi|T|Değişiklikleri uygulamadan önce projeye işleyin. Ruhsatsız değişiklik sonradan yıkım ve ceza olarak döner.
+tadilat-izni|T|İzin gerektiren işi baştan ayırın. Durdurulan şantiyede bekleyen ekip ve malzeme, harçtan çok daha pahalıdır.
+ev-tadilati|T|Yıkımdan önce yapılacakları ve malzemeyi yazın. İş ortasında değişen karar, sökülen ve yeniden yapılan her metrede ödenir.
+brut-net-metrekare|T|Taşeron ve satış fiyatını hangi alandan konuştuğunuzu yazın. Brüt ile net arasındaki fark, fiyatta %15–30’a varabilir.
+toplam-insaat-alani|T|Fiyatlamada bodrum ve ortak alanı ayrı katsayıyla yazın. Aynı m² fiyatı bodruma uygulanırsa bütçe şişer ya da eksik kalır.
+vaziyet-plani|T|Otopark ve altyapı güzergâhını vaziyet planında kısaltın. Her metre kazı, boru ve kaplama ayrı bir gider kalemidir.
+uygulama-ve-kesin-proje|T|Uygulama projesi bitmeden ihaleye çıkmayın. Eksik detay, sonradan yazılan her ek iş faturasıdır.
+akli-meleke-raporu|T|Tapu ve vekalet işlemlerinde gereken raporu önceden alın. İptal riski olan bir işlem, ödenen parayı tehlikeye atar.
+otopark-olculeri|T|Otopark yerleşimini taşıyıcı akslarla birlikte çözün. Kolonu doğru yere koymak, aynı alana fazladan araç sığdırır ve bodrum kazısını azaltır.
+agrega|T|Dane dağılımı iyi olan agrega çimento ihtiyacını düşürür. Santral reçetesinde bu avantajı fiyata yansıttırın.
+grout|T|Grout payını küçük tutmak için ankraj kotunu doğru verin. Fazla kalınlık, pahalı malzemeyi boşluk doldurmaya harcamaktır.
+yapi-celigi|T|Profil kesitini gereğinden büyük seçmeyin, birleşim sayısını da azaltın. Atölyede kazanılan her saat, sahada ve tonajda paraya döner.
+civata|T|Cıvata çeşidini az tutun ve setleri etiketleyin. Yanlış cıvatayı aramak montaj ekibinin en pahalı beklemesidir.
+kimyasal-ankraj|T|Delik temizliğini doğru yaptırmak, düşük çıkan çekme testi ve yeniden ekim parasını önler. Kartuş sarfiyatını delik hacmine göre hesaplayın.
+trapez-sac|T|Levha boyunu açıklığa göre sipariş edin. Bindirme ve kesim artığı hem malzeme hem de sızdırmazlık sorunudur.
+sandvic-panel|T|Panel boyunu binanın ölçüsüne göre ürettirin. Sahada kesilen her parça, fire ve köşe detayı işçiliğidir.
+bims|T|Hafif blok, taşıyıcı sistem ve temel yükünü azaltır. Karşılaştırırken yalnız blok fiyatına değil, yapıştırıcı ve sıva sarfiyatına da bakın.
+eps-xps|T|Yalıtım kalınlığını hesapla seçin. 2 cm eksik levha yakıtta yıllarca, 2 cm fazlası satın almada bir kez para yazar.
+tas-yunu|T|Levhayı kuru depolayın. Islanan taş yünü yalıtım değerini kaybeder ve yeniden alınır.
+bitumlu-membran|T|Yalıtımda tasarruf, ek yerinden değil korumadan yapılır. Koruma levhası olmadan dolguda delinen membran, bodrumu yıllarca tamir ettirir.
+seramik|T|Karo ölçüsünü odaya göre seçin. Yerleşim planıyla seçilen boy, kesim firesini yarıya yakın azaltabilir.
+seramik-yapistirici|T|Doğru tarak boyu sarfiyatı belirler. Zemini düzelterek yapıştırıcı kalınlığını azaltmak, torba torba tasarruf demektir.
+boya|T|Sıvanın düzgünlüğü boya masrafını belirler. Astar ve macun atlandığında aynı renk için 1 kat fazla boya gider.
+kiremit|T|Eğimi ve modülü önceden hesaplayın. Uygun aralıkta döşenen çatıda kesim ve kırık sayısı azalır.
+parke|T|Odaları aynı partiden sipariş edin ve döşeme yönünü planlayın. Fazladan %5 yerine gerçek kesim planıyla sipariş vermek parayı korur.
+alci|T|Alçıyı ince tabaka için kullanın, düzeltme duvarda yapılsın. Kalın alçı sıva hem malzeme hem kuruma süresidir.
+tugla-ve-gazbeton|T|Modüle uygun kapı ve pencere ölçüsü seçin. Kesilen her blok hem fire hem usta zamanıdır.
+tugla-mi-gazbeton-mi|T|Karşılaştırmayı m² bitmiş duvar üzerinden yapın. Blok fiyatı yüksek olsa da ince sıva ve hızlı örme toplamı değiştirebilir.
+siva|T|Duvarı düzgün ördürmek sıva kalınlığını düşürür. 1 cm fazla sıva, her 1.000 m² duvarda 10 m³ harç demektir.
+alcipan|T|Levha boyuna göre yerleşim çizin. Ek yeri azalır, fire düşer ve derz bandı ile macun da azalır.
+asma-tavan|T|Tesisat yüksekliğini önceden çözün. Gereksiz alçak tavan için fazla askı ve karkas, sonradan açılan kapaklar ek gider olur.
+cati|T|Basit çatı formu ucuzdur. Her ek vadi ve dere, işçilik, sac ve sızıntı riski olarak geri döner.
+parapet|T|Parapet harpuştasını baştan doğru yapın. Sızan bir parapet, iç duvar tamiri ve yalıtımın yenilenmesi demektir.
+sacak|T|Saçak boyunu cepheyi koruyacak kadar verin. Kısa saçak, birkaç yılda cephe bakımını artırır.
+denizlik|T|Denizliğe eğim ve damlalık verin. Cepheden akan lekeler her boya yenilemesinde yeniden para ister.
+harpusta|T|Parça ölçüsünü duvara göre sipariş edin. Ek ve kesim azalınca hem malzeme hem sızdırmazlık işi düşer.
+sove|T|Hazır söve profili ve doğru ölçü, sıvada kesim ve düzeltme işçiliğini azaltır.
+karolaj|T|Aksı kapıdan değil odanın ortasından verin. Simetrik yerleşim kesilen karo sayısını ve fireyi azaltır.
+riht|T|Basamak ölçüsünü kalıptan önce sabitleyin. Farklı rıht, döküm sonrası kırma ve sıva ile düzeltilir.
+merdiven-hesabi|T|Kat yüksekliğini kaplama dahil hesaplayın. Sonradan uymayan ilk ve son basamak, tekrar imalat demektir.
+subasman|T|Subasman kotunu doğru vermek dolgu hacmini ve dış sıva sorunlarını azaltır. 20 cm fark büyük binada onlarca m³ dolgudur.
+saft|T|Şaftı tesisat boyutuna göre çizin. Dar şaftta kırma, geniş şaftta satılamayan alan paradır.
+tefris|T|Mobilya yerleşimine göre priz ve aydınlatma planlayın. Sonradan açılan kanal ve yenilenen boya gereksiz gider.
+oda-olculeri|T|Ölçüleri modül boyuna yakın tutun. Seramik, parke ve alçıpanda kesim azalır.
+ideal-daire-m2|T|Koridor ve hol alanını küçültün. Kullanılmayan her m², satışta değer katmaz ama yapımda tam bedel ister.
+kalorifer-yeri|T|Peteği pencere altına ve kısa boru güzergâhına göre yerleştirin. Uzun hat, hem boru hem pompa enerjisi demektir.
+giydirme-cephe|T|Panel modülünü tekrar eden ölçülerden kurun. Özel ölçü sayısı arttıkça üretim ve montaj fiyatı yükselir.
+tretuvar|T|Zemin sıkıştırmasını ihmal etmeyin. Çöken tretuvar, sökülüp yeniden yapılır ve temel dibine su verir.
+menfez|T|Menfez yerini tasarımda belirleyin. Sonradan karot açmak, hem para hem yalıtım hasarı demektir.
+foseptik|T|Kanalizasyon bağlantısı mümkünse foseptikten önce araştırın. Vidanjör gideri yıllarca tekrarlanır.
+surme-izolasyon|T|Yüzeyi düzeltip astarlayın, sarfiyat düşer. Boşluklu betona sürülen malzeme hem fazla gider hem sızdırır.
+su-yalitimi|T|Yalıtım en ucuz olduğu an döşeme kaplanmadan önceki andır. Sonradan kırıp yapmak, ilk bedelin birkaç katıdır.
+mantolama|T|Cephede iskele bir kez kurulsun; mantolama, sıva, boya ve denizlik sırası aynı kurulumla tamamlansın.
+rutubet|T|Nemin kaynağını bulmadan boyamayın. Aynı duvarı her kış yeniden boyatmak, yalıtım parasını defalarca ödetir.
+terleme|T|Isı köprülerini tasarımda kesin. Sonradan küf temizliği ve ek yalıtım, ilk seferde doğru detaydan pahalıdır.
+asmolen-doseme|T|Asmolen ile kiriş sayısı ve kalıp işçiliği azalabilir, ama döşeme kalınlaşır. Toplam kat yüksekliğiyle birlikte karşılaştırın.
+aks|T|Aks aralıklarını mümkün olduğunca tekrarlayın. Aynı kalıbın tekrar kullanılması, kalıp bedelini kat sayısına böler.
+kolon|T|Kolon kesitini katlarda çok sık değiştirmeyin. Her ölçü yeni kalıp ve yeni hata ihtimalidir.
+kolon-yerlesimi|T|Otoparkı kolon planıyla birlikte çözün. Transfer kirişi gerektiren bir yerleşim, hem beton hem demirde pahalıdır.
+kiris|T|Kiriş yüksekliğini tesisat geçişleriyle birlikte belirleyin. Sonradan açılan delik güçlendirme gerektirebilir.
+saplama-kiris|T|Saplama kiriş sayısını azaltan yerleşim, donatı ve kalıp işçiliğini düşürür.
+perde-beton|T|Perdeleri asansör ve merdiven çekirdeğiyle birleştirin. Tek çekirdek, ek perde ve kalıp ihtiyacını azaltır.
+doseme|T|Döşeme kalınlığındaki her santimetre, m² alanda 10 litre beton demektir. Büyük projede bu, yüzlerce m³ eder.
+kaset-doseme|T|Kaset kalıbını tekrarlı açıklıkta kullanın. Az tekrarda kalıp kirası kazancı siler.
+mantar-doseme|T|Mantar döşeme kat yüksekliğini düşürür. Cephe ve duvar maliyetinden kazanç, fazla donatıyla birlikte hesaplanmalı.
+doseme-maliyet-farki|T|Sistem seçimini beton, demir, kalıp ve süre toplamıyla yapın. Tek kaleme bakan karar çoğu zaman yanlıştır.
+hatil|T|Hatılı duvar örülürken hazır kalıpla dökün. Sonradan kırma ve sıva çatlağı onarımı önlenir.
+lento|T|Hazır lento kullanmak kalıp ve bekleme süresini kısaltır. Ölçüleri kapı listesiyle birlikte sipariş edin.
+karkas-yapi|T|Kalıp takımını kat döngüsüne göre planlayın. Az takımla hızlı dönüş, kiralama bedelini düşürür.
+kargir-yapi|T|Açıklıkları duvar modülüne göre seçin. Küçük değişiklikler kırma ve güçlendirme gerektirir.
+celik-yapi|T|Çelikte atölye imalatını sahadakinden fazla yapın. Sahada kaynak hem yavaş hem pahalıdır.
+prefabrik-yapi|T|Elemanları standartlaştırın. Kalıp sayısı azaldıkça parça fiyatı düşer; nakliye ve vinç rotasını baştan planlayın.
+konsol|T|Büyük konsol, demir ve kalıp faturasını hızla büyütür. Mimari isteği gerçek alan kazancıyla tartın.
+yapi-elemanlari|T|Metrajı eleman grubuna göre tutun; bütçenin büyük payı hangi grupta, tasarruf araması orada başlar.
+statik|T|Statik projede kesit ve donatıyı mühendisle birlikte gözden geçirin. Tasarım aşamasında değişiklik ucuz, sahada pahalıdır.
+struktur|T|Taşıyıcı sistemi mimariyle birlikte erken seçin. Geç karar, iki projeyi de baştan çizdirir.
+mukavemet|T|Dayanım fazlalığı her yerde kazanç getirmez. Gereken yerde yüksek sınıf, gerekmeyen yerde standart sınıf kullanın.
+elastisite-modulu|T|Geniş açıklıkta sehim şartını erken kontrol edin. Sonradan güçlendirme, biraz daha derin kesitten pahalıdır.
+suneklik|T|Sünek detay deprem güvenliğidir, kesilmeyecek yer burasıdır. Tasarrufu kesit ve plan verimliliğinde arayın.
+periyot|T|Gereksiz rijitlik deprem yükünü artırabilir. Perde miktarını hesapla optimize ettirin.
+modal-analiz|T|Model karşılaştırmasıyla iki taşıyıcı seçeneği erken deneyin. Beton ve demir farkı tasarımda görülür.
+lineer-nonlineer-analiz|T|Karmaşık yapıda ileri analiz fazla güvenli tasarımı azaltabilir. Analiz ücretini malzeme kazancıyla karşılaştırın.
+esdeger-deprem-yuku|T|Basit ve düzenli yapıda eşdeğer yöntem hızlıdır. Yapıyı düzensiz tasarlamak hem hesabı hem donatıyı pahalılaştırır.
+rijit-diyafram|T|Döşemede büyük boşluk açmayın. Ek donatı ve güçlendirme maliyeti doğar.
+zayif-kat|T|Zemin katta duvar kaldırmadan önce hesabı kontrol ettirin. Sonradan güçlendirme satılabilir alanı küçültür.
+yumusak-kat|T|Dükkan katını baştan perdeyle tasarlayın. Sonradan güçlendirme kiracıyı durdurur ve gelir kaybı yazar.
+kisa-kolon|T|Band pencere detayını tasarımda çözün. Kırılıp yeniden örülen duvar ve ek donatı gereksiz giderdir.
+burulma-duzensizligi|T|Planda rijitliği dengeli dağıtın. Düzensizlik cezası daha çok demir ve perde demektir.
+deprem-izolatoru|T|Toplam ömür maliyetiyle değerlendirin. İşletmesi durmaması gereken yapıda hasar ve duruş kaybı izolatörün bedelini karşılayabilir.
+guclendirme|T|Yıkıp yapma ile güçlendirmeyi süre ve kira kaybı dahil karşılaştırın. Yalnız inşaat bedeli yanlış sonuç verir.
+geotekstil|T|Geotekstil ile dolgu altı karışımını önlemek, stabilize malzeme kalınlığını korur. Levha parası dolgu yenilemekten küçüktür.
+drenaj-levhasi|T|Membranı koruyan levhayı atlamayın. Delinen yalıtımın onarımı için dolguyu açmak çok daha pahalıdır.
+topraklama|T|Temel topraklamasını demir bağlanırken yapın. Sonradan kazık çakmak ek iş ve ölçüm parasıdır.
+temel|T|Temel tipini zemin etüdüne göre seçin. Gerekmeyen kazık ya da fazla radye kalınlığı binanın en pahalı gereksiz betonudur.
+evin-temeli|T|Kazıyı ölçülü yapın. Fazla kazılan yer, parası ödenip geri doldurulan hacimdir.
+surekli-temel|T|Zemin uygunsa radye yerine sürekli temel beton ve demiri azaltır. Kararı etüt raporuyla verin.
+somel|T|Tekil temelde ölçüleri standartlaştırın. Aynı kalıbın tekrarı işçiliği düşürür.
+radye-temel|T|Radye kalınlığını ve donatısını optimize ettirin. Her 10 cm, 1.000 m² temelde 100 m³ beton demektir.
+kazik-temel|T|Deneme kazığı ve yükleme deneyi, gereğinden uzun ya da fazla kazık çakmayı önler.
+blokaj|T|Tabanı iyi sıkıştırın, blokaj kalınlığı gereğinden fazla olmasın. Çöken zeminde döşemenin onarımı çok pahalıdır.
+grobeton|T|Grobetonu düzgün kotla dökün. Bozuk yüzeyde temel altı betonu fazladan m³ harcar ve kalıp ayarı uzar.
+barbakan|T|Barbakanı baştan yerleştirin. Su basıncıyla yıkılan ya da çatlayan bir duvar, en pahalı tasarruftur.
+kohezyon|T|Zemin parametresini deneyle belirleyin. Tahminle yapılan iksa ya fazla pahalı ya riskli olur.
+konsolidasyon|T|Oturma süresini programa koyun. Acele yapılan üst yapı, sonradan çatlak ve güçlendirme gideri yazar.
+zemin-etudu|T|Sondaj sayısını yapı boyutuna göre yeterli tutun. Temel tasarımındaki belirsizlik, etüt ücretinden çok daha pahalıdır.
+istinat-duvari|T|Duvar tipini yükseklik ve zemine göre karşılaştırın. Ağırlık, konsol ve prefabrik seçeneklerinde beton miktarı çok değişir.
+iksa|T|Kazı derinliğini ve iksa tipini birlikte optimize edin. Kazıyı azaltan her tasarım kararı, iksa metresinden de düşer.
+jet-grout|T|Deneme kolonuyla çap ve dozajı doğrulayın. Gereğinden sık ya da uzun kolon doğrudan boşa paradır.
+zemin-tasima-gucu|T|Gerçek zemin değerini etütle alın. Gereksiz güvenli varsayım temeli büyütür, iyimser varsayım onarım getirir.
+sivilasma|T|Sıvılaşma riskini parsel seçiminde sorun. İyileştirme bedeli arsa fiyatından düşülmelidir.
+kompaksiyon|T|Dolguyu ince tabakalarla sıkıştırıp test edin. Kalın serilen dolgu sonradan oturur ve döşeme onarımına döner.
+hafriyat|T|Kazıdan çıkan uygun toprağı sahada dolguda kullanın. Nakliye ve döküm ücreti iki yönden birden azalır.
+drenaj|T|Drenajı yalıtımla birlikte yapın. Ayrı kazı açmak hem hafriyat hem iksa parasıdır.
+reglaj|T|Lazerli kot ile reglaj yapın. Her santimetre fazla stabilize ve beton doğrudan maliyettir.
+bohcalama|T|Membran ek yerlerini az tutacak bir plan çizin. Ek, hem işçilik hem sızıntı riskidir.
+aderans|T|Paslı ve çamurlu demiri döküm öncesi temizletin. Aderans zayıflığından doğan onarım, temizlik için harcanacak yarım saatten kat kat pahalıdır.
+avan-proje|T|Büyük kararları avan projede verin. Kat planı ve sistem bu aşamada değişirse kağıt üzerinde kalır, uygulamada ise sökülür.
+basinc-testi|T|Tesisatı kapatmadan basınç testi yapın. Kaplama altındaki kaçak, kırım ve yeniden kaplama ile 10 katına döner.
+beton-pompasi|T|Pompa süresini plana göre kiralayın. Hazır olmayan kalıbın başında bekleyen pompa saat ücreti yazar.
+cati-egimi|T|Eğimi kaplama malzemesine göre seçin. Gereğinden dik çatı daha fazla yüzey ve malzeme, az eğimli çatı ise su sorunu demektir.
+cift-cam|T|Cam paketini cepheye göre seçin. Kuzeyde ısı kaybı, güneyde güneş kazancı farklıdır; hepsine aynı paket pahalı kalır.
+derz-dolgu|T|Derz genişliğini ve karo boyunu birlikte hesaplayın. Sarfiyatı bilmeden alınan torba ya artar ya da renk partisi değişir.
+donati-tahvili|T|Stoktaki çapı kullanmak sevkiyat beklemeyi önler. Alanı fazla artırmadan yapılan tahvil hem zaman hem demir kazandırır.
+enerji-kimlik-belgesi|T|Belge notunu tasarımda hedefleyin. Sonradan yapılan yalıtım ve cam değişimi, projede 1 satır değiştirmekten pahalıdır.
+helikopter-perdahi|T|Yüzey sertleştiriciyi döküm günü uygulayın. Sonradan epoksi ya da yenileme, bir ikinci iş demektir.
+is-bitirme-belgesi|T|Belgeyi geçici kabulden hemen sonra alın. Gecikme, gireceğiniz bir sonraki ihaleyi kaçırtabilir.
+isi-koprusu|T|Isı köprüsünü balkon ve döşeme ucunda detayla kesin. Sonradan küf temizliği ve boya her kış yeniden ödenir.
+kacak-akim-rolesi|T|Devreleri grup grup ayırın. Tek röle atınca tüm evi durduran sistem, servis ve zaman kaybı yaratır.
+kalip-yagi|T|İnce ve eşit sürün. Fazla yağ hem para hem yüzeyde leke ve sıva tutunma sorunudur.
+kolektor|T|Kolektörü evin ortasına yerleştirin. Kısa boru hatları hem malzeme hem pompa enerjisi kazandırır.
+kor-kasa|T|Kör kasayı sıva öncesi doğru ölçüyle takın. Yanlış ölçü, kapıyı özel imalata ve söküm işine götürür.
+korkuluk|T|Korkuluk ölçüsünü yönetmeliğe göre baştan verin. Kabulde reddedilen korkuluk söküp yeniden yapılır.
+linye-sorti|T|Priz ve aydınlatma noktalarını mobilya planıyla çizin. Sonradan açılan kanal, kablo parasından pahalıdır.
+mahya|T|Mahya kiremidini eğime ve modüle göre sipariş edin. Sızıntı için yeniden açılan çatı en pahalı onarımdır.
+mertek-asik|T|Aralıkları kaplamanın taşıma açıklığına göre seçin. Gereğinden sık kurulan sistem ahşap ya da çeliği boşa harcar.
+osb|T|Levhaları kesim planıyla yerleştirin. 122×244 boyuna göre çizilen aralık, fireyi belirgin düşürür.
+pis-su-egimi|T|Eğimi döşeme dökümünden önce hesaplayın. Sonradan kırmak ya da borunun geri tepmesi büyük fatura demektir.
+plywood|T|Kalıp levhasının kenarını boyayın ve yağlayın. Kullanım sayısı artarsa levha başına maliyet düşer.
+rogar|T|Rögar kotunu sert zemin bitmeden sabitleyin. Yükseltip alçaltmak, asfalt ve kaplamayı yeniden yaptırır.
+rotre|T|Derz kesimini zamanında yapın. Düzensiz çatlayan döşemeyi onarmak, birkaç metre derz kesiminden pahalıdır.
+saha-betonu|T|Kalınlığı yük durumuna göre belirleyin ve tabanı düzgün sıkıştırın. 2 cm fazla kalınlık 1.000 m² alanda 20 m³ beton demektir.
+sehpa-donatisi|T|Sehpayı artık demirden hazırlatın. Fire, sahada işe yarayan bir parçaya döner.
+self-leveling|T|Zemini önce taşlayıp süpürün, kalınlığı ölçün. Kalın dökülen self-leveling en pahalı düzeltme malzemesidir.
+su-tutucu-bant|T|Bandı ilk dökümde doğru yerleştirin. Sonradan enjeksiyonla su kesmek, bant parasının katlarıdır.
+supurgelik|T|Süpürgeliği boyadan önce değil sonra takın, köşeleri hazır parçayla çözün. Kesim ve boya düzeltmesi azalır.
+teleskopik-dikme|T|Dikme sayısını hesaba göre seçin ve kirada tutmayın. Sökülemeyen kalıp için kira her gün işler.
+temel-vizesi|T|Vize için belediyeye zamanında haber verin. Onaysız bekleyen temel üstü imalat durursa ekip ve vinç boşa yatar.
+tie-rod|T|Gergi aralığını kalıp üreticisinin tablosuna göre seçin. Az gergi kalıbı şişirir, fazlası ise delik kapatma işçiliği yaratır.
+u-degeri|T|U değeriyle karşılaştırın, yalnız levha kalınlığıyla değil. Aynı U değerine daha ucuz bir katmanla ulaşılabiliyor mu, hesaplayın.
+yagmur-olugu|T|Oluk kesiti ve iniş sayısını çatı alanına göre seçin. Taşan su cephe, boya ve temel dibine zarar yazar.
+yerden-isitma|T|Boru aralığını ısı kaybı hesabıyla belirleyin. Gereğinden sık döşenen boru fazla malzeme ve pompa gücüdür.
+yuzer-sap|T|Ses ve ısı katmanını kesintisiz döşeyin, kenar bandını atlamayın. Onarım, şapın tamamen kırılmasıdır.
+y:alci-siva-ve-boya-sirasi|P|Boyaya geçmeden duvara yandan ışık tutun. Gündüz düz görünen yüzeydeki dalgayı yan ışık hemen ele verir; düzeltme astardan önce kolaydır.
+y:alci-siva-ve-boya-sirasi|T|Torba siparişini duvar metrajından yapın, daire sayısından değil. Kapı ve pencere boşluklarını düşmeyi unutan liste her katta fazladan malzeme getirtir.
+y:alci-siva-ve-boya-sirasi|O|Sıva kalınlığını taşeron sözleşmesinde sınırla yazın. Bozuk duvarı kalın sıvayla kapatmanın faturası kime, baştan belli olsun.
+y:asrs-depo-maliyetini-ne-belirler|T|Aynı kapasiteyi daha az koridorla çözen yerleşimi önce deneyin. Her koridor bir makine, ray ve yazılım satırı demektir; raf yüksekliği zemin ve bina izin veriyorsa bunun yerine geçebilir.
+y:asrs-depo-maliyetini-ne-belirler|O|Teklifleri tek tabloda kalem kalem eşitleyin. Sprinkler, zemin düzlüğü, elektrik beslemesi ve entegrasyon dahil mi hariç mi yazılmadan toplamlar kıyaslanamaz.
+y:asrs-depo-maliyetini-ne-belirler|P|Palet ölçüsü ve ağırlık sınıflarını teklif istemeden dondurun. Sonradan büyüyen bir palet, göz sayısından kiriş kesitine kadar her şeyi değiştirir.
+y:asrs-mekikli-depo|T|Kanalı ürün başına gerçek palet sayısına göre derinleştirin. Boş kalan kanal gözü, koridordan kazandığınız alanı ve bina bedelini geri alır.
+y:asrs-mekikli-depo|S|Mekik rayındaki toz ve kırık palet parçası, sistemi durduran en küçük sebeptir. İşletmeye geçmeden palet kabul ölçütünü yazılı yapın.
+y:asrs-mekikli-depo|O|Kabul testinde kanal derinliği en uzak olan senaryoyu da ölçtürün; ortalama süre zirve saati anlatmaz.
+y:asrs-mini-load|T|Kasa boyunu 2 ya da 3 tipe indirin. Az tip, daha az boş hacim, daha küçük raf ve daha basit taşıyıcı demektir.
+y:asrs-mini-load|O|İstenen kapasiteyi saatlik satır sayısına çevirip makine sayısını ona göre isteyin; yalnız göz sayısıyla teklif alınmaz.
+y:asrs-mini-load|P|Kasaların tabanını ve kenar formunu numuneyle deneyin. Eğilen kasa, konveyörde en sık duran kasadır.
+y:asrs-nedir|T|Otomasyon kararından önce ürün çeşidini ve günlük giriş çıkışı 3 ay ölçün. Gereğinden büyük sistem, yıllarca boş çalışan yatırımdır.
+y:asrs-nedir|P|Binayı, rafı ve makineyi tek ekiple tasarlayın. Zemin düzlüğü ya da yangın hattı sonradan düşünülürse otomatik depo en pahalı yerinden bozulur.
+y:asrs-nedir|S|Montajda en çok vakit kaybı bekleyen parçadan gelir. Sevk listesini koridor koridor, montaj sırasına göre isteyin.
+y:asrs-palet-istif-makineli|T|Makine sayısını zirve saate göre değil, zirvede kabul edebileceğiniz bekleme süresine göre belirleyin. Küçük bir gecikmeyi tolere etmek bir makineyi kaldırabilir.
+y:asrs-palet-istif-makineli|O|Makine tedarikçisinden rayın eğim ve düzlük toleransını teklifle birlikte isteyin; zemin ihalesine o rakam girer.
+y:asrs-palet-istif-makineli|S|İlk koridoru diğerlerinden önce tamamlayıp devreye alın. Montaj hatası 1 koridorda bulunursa 6 koridorda tekrarlanmaz.
+y:asrs-raf-tasiyicili-depo|T|Rafı binanın taşıyıcısı yapınca ayrı çelik bina azalır. Bu kazancı ancak cephe, çatı ve deprem yükleri raf hesabında baştan varsa alırsınız.
+y:asrs-raf-tasiyicili-depo|P|Ankraj saplamalarını şablonla yerleştirin ve beton dökülmeden ölçün. Raf montajı milimetreyle ilerler, temel ise santimetreyle.
+y:asrs-raf-tasiyicili-depo|O|Statik hesapta yükleme kombinasyonlarını ve kabulleri yazılı alın; ileride palet ağırlığı artarsa neyin yeteceği oradan okunur.
+y:asrs-standartlari-fem-en-rehberi|O|Şartnamede standardı yıl ve sürümle yazın. “FEM’e uygun” cümlesi tek başına hangi hesabın yapılacağını söylemez.
+y:asrs-standartlari-fem-en-rehberi|T|Gereğinden ağır bir performans sınıfı yazmayın. Her üst sınıf, makine ve zemin fiyatında karşılığı olan bir istektir.
+y:asrs-standartlari-fem-en-rehberi|P|Kabul testinin hangi yükle ve kaç çevrimle yapılacağını imzadan önce tabloya dökün. Sonradan tanımlanan test, tartışma demektir.
+y:asrs-tepsili-depo|T|Kullanım sıklığına göre tepsi yerleşimi yapın. Sık çıkan ürün önde olursa aynı işi daha az makineyle yaparsınız.
+y:asrs-tepsili-depo|S|Ağır parçayı alt seviyelere yazın. Yük sınırını aşan tepsi hem sistemi durdurur hem bakım çağırır.
+y:asrs-tepsili-depo|O|Parça listesini ölçü ve ağırlıkla birlikte çıkarın; tepsi boyu seçimi bu liste olmadan tahmindir.
+y:asrs-testinde-durus-kaydi|O|Test başlamadan duruş kodlarını ve sorumlularını tek sayfada imzalatın. Sonradan yazılan kod listesi kimseyi bağlamaz.
+y:asrs-testinde-durus-kaydi|P|Her duruşta saat, koridor, görev numarası ve fotoğrafı anında yazın. Akşam hatırlanan 15 dakika çoğu zaman 25 dakikadır.
+y:asrs-testinde-durus-kaydi|T|Test süresini yeniden koşturmaktan kaçının. Besleme paletleri ve operatör hazır değilken başlayan test, ekip ve ekipman bedelini 2 kez ödetir.
+y:asrs-yatirimi-geri-donus-suresi|T|Tasarrufun büyüğü çoğu zaman personelde değil alandadır. Ek bina ya da kiralık depo kirası hesaba girerse geri dönüş yılı kısalabilir.
+y:asrs-yatirimi-geri-donus-suresi|O|Girdileri kaynağıyla yazın ve 1 yıl sonra gerçekleşenle karşılaştırın; sonraki yatırımın en güvenilir dayanağı budur.
+y:asrs-yatirimi-geri-donus-suresi|H|Yalnız işçilik farkıyla hesap yapmak. Bakım, yazılım lisansı, yedek parça ve elektrik yazılmazsa geri dönüş süresi olduğundan kısa görünür.
+y:banyo-su-yalitimi-nasil-yapilir|P|Süzgeç çevresine ve köşelere hazır bandı ilk katın içine gömün. Kaçakların büyük çoğunluğu düz yüzeyde değil bu birleşimlerde çıkar.
+y:banyo-su-yalitimi-nasil-yapilir|T|24 saat su testini atlamayın. Seramikten sonra alt kattan gelen bir telefon, yalıtımın bedelinin kat kat üstüne mal olur.
+y:banyo-su-yalitimi-nasil-yapilir|O|Test gününü fotoğraflı tutanağa yazın; teslimden sonra çıkan sızıntıda ilk bakılan kayıt budur.
+y:beton-dokumu-oncesi-kontrol-listesi|S|Listeyi döküm sabahı değil bir gün önce dolaşın. Sabah bulunan eksik, mikser kapıdayken düzeltilmeye çalışılır.
+y:beton-dokumu-oncesi-kontrol-listesi|T|Siparişi hacim hesabı ve %2–3 payla verin, kalan için küçük bir kullanım yeri belirleyin. Sahaya dökülen artık beton parasıyla alınıp kırılarak atılır.
+y:beton-dokumu-oncesi-kontrol-listesi|O|İmzalı formu irsaliye ve numune numaralarıyla aynı klasöre koyun; sonradan sorulan her soru tek dosyadan cevaplanır.
+y:bim-ile-metraj-ve-5d-maliyet|T|Modeli metraj için değil, önce çakışma için kullanın. Sahaya gitmeden çözülen her çakışma, kırım ve yeniden imalat tasarrufudur.
+y:bim-ile-metraj-ve-5d-maliyet|O|Modelden çıkan miktarı keşif satırına bağlayan kod sistemini işin başında kurun; sonradan eşleştirmek haftalar alır.
+y:bim-ile-metraj-ve-5d-maliyet|P|Her revizyonda eski ve yeni miktarı fark sayfasıyla alın. Toplamı okumak değil, farkı okumak kararı hızlandırır.
+y:birim-fiyat-analizi-nasil-yapilir|T|Fiyatı en çok oynatan satırı bulun: çoğu kalemde verim ya da ana malzeme. Pazarlığı ve iyileştirmeyi oraya yapın.
+y:birim-fiyat-analizi-nasil-yapilir|O|Analizin altına fiyat tarihini ve teklif kaynağını yazın; altı ay sonra hangi satırın güncelleneceği belli olur.
+y:birim-fiyat-analizi-nasil-yapilir|S|Günlük üretimi 1 gün değil en az 1 hafta ölçün. İlk gün öğrenme, son gün toparlama günüdür.
+y:bodrum-su-yalitimi-ve-drenaj|P|Dolguyu yalnız koruma levhası takıldıktan sonra ve katman katman yapın. Kepçenin ittiği bir kaya parçası membranı görünmeden deler.
+y:bodrum-su-yalitimi-ve-drenaj|T|Yalıtımı dışarıdan bir kerede doğru yapmak, içeriden enjeksiyonla su kesmekten kat kat ucuzdur.
+y:bodrum-su-yalitimi-ve-drenaj|O|Drenaj borusunun kotunu ve temizleme bacalarını as-built çizimine işleyin; tıkanınca nereyi açacağınız belli olur.
+y:cati-cesitleri-ve-egim-hesabi|T|Çatı formunu sade tutun. Dere, mahya ve kırık sayısı arttıkça kiremit firesi, sac parçası ve işçilik birlikte artar.
+y:cati-cesitleri-ve-egim-hesabi|P|Kiremit döşemeden önce çatı yüzeyine su dökün ve altından bakın. Membranda yırtık varsa şimdi bantlanır, sonra çatı açılır.
+y:cati-cesitleri-ve-egim-hesabi|O|Çatı alanını eğim katsayısıyla hesaplayın; plan alanından verilen sipariş her zaman eksik gelir.
+y:daire-teslim-alirken-kontrol-listesi|P|Gündüz gidin, yanınıza telefon şarj aletini, küçük bir su terazisini ve bozuk para alın. Priz, eğim ve boş seramik 3 dakikada kontrol edilir.
+y:daire-teslim-alirken-kontrol-listesi|T|Kusuru teslimde yazdırın. Sonradan bulunan arızada ispat sizin üzerinizde kalır ve tamir çoğu kez cebinizden çıkar.
+y:daire-teslim-alirken-kontrol-listesi|O|Tutanakta her eksiğe yer, fotoğraf ve giderme tarihi yazın; “eksikler var” cümlesi hiçbir şeyi bağlamaz.
+y:depo-raf-sistemleri-cesitleri|T|Rafı en yoğun güne değil ürün karışımına göre seçin. Çift derinlik yalnız aynı üründen çok palet varsa alan kazandırır; yoksa forklift çift iş yapar.
+y:depo-raf-sistemleri-cesitleri|O|Palet, forklift ve raf ölçülerini tek tabloda onaylatın. Koridor genişliği bu 3 bilginin ortak sonucudur.
+y:depo-raf-sistemleri-cesitleri|P|Raf siparişinden önce zemin düzlüğünü ölçtürün. Sonradan taşlanan zemin, raf açılışını haftalarca erteler.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|T|Eski paftayla yapılan tek bir imalat, doküman kontrolörünün aylık emeğinden pahalıdır. Dağıtım listesini her revizyonda güncel tutmak en ucuz sigortadır.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|S|Sahadaki paftaların üstünde tarih ve revizyon görünür olsun; ustanın cebindeki katlı kâğıt da listeye dahil.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|P|Yeni revizyonu teslim ederken eskisini aynı anda elden alın. “Sonra toplarız” denen kopya hiç toplanmaz.
+y:duvar-nasil-orulur|P|İlk sırayı lazerle ve aks ipiyle oturtun. İlk sıradaki 1 cm’lik kayma, tavana kadar sıvada düzeltilir.
+y:duvar-nasil-orulur|T|Kapı ve pencere boşluklarını blok modülüne göre belirleyin. Az kesim, az fire ve hızlı usta demektir.
+y:duvar-nasil-orulur|O|Duvar metrajında boşluk düşme kuralını taşeron sözleşmesinde yazın; aynı duvar 2 farklı m² verebilir.
+y:ek-is-ve-yeni-birim-fiyat|T|Ek işi yeni fiyatla yapmadan önce sözleşmedeki benzer pozları tarayın. Uygun bir poz varsa pazarlık kısalır, ödeme hızlanır.
+y:ek-is-ve-yeni-birim-fiyat|P|Talimatı verenle aynı gün yazılı teyitleşin. Telefonda “yapın” denen iş, hakediş günü “istemedik” olur.
+y:ek-is-ve-yeni-birim-fiyat|S|Ek işin öncesini ve sonrasını aynı açıdan fotoğraflayın; kapanan imalatta tek kanıt o 2 fotoğraftır.
+y:eksik-parca-ve-raf-modulu|T|Eksik parçayı beklerken ekibi boş tutmayın: açık koridorun sırasını değiştirmek, ek nakliye ve fazla mesaiden çoğu zaman ucuzdur.
+y:eksik-parca-ve-raf-modulu|O|Malzeme listesinde her parçanın hangi modülde kullanıldığını kodlayın; eksik gelen vidanın nereyi durdurduğu saniyede bulunur.
+y:eksik-parca-ve-raf-modulu|S|Sevkiyat gelir gelmez kasaları sayın ve tartın. Montaja 2 gün sonra fark edilen eksik, 2 günlük beklemedir.
+y:endustriyel-zemin-betonu|P|Derz kesimini döküm sabahından sonraki ilk uygun anda yapın. Geç kesilen döşeme kendi çatlağını kendisi seçer.
+y:endustriyel-zemin-betonu|T|Düzgünlük sınıfını ihtiyaca göre yazın. Dar koridorlu otomatik depoda yüksek sınıf şart, normal depoda aynı istek gereksiz bir bedeldir.
+y:endustriyel-zemin-betonu|O|Raf ayak yüklerini zemin tasarımcısına yazılı verin; kalınlık tahminle değil yükle belirlenir.
+y:ev-elektrik-ve-su-tesisati|T|Kanalları açmadan mobilya yerleşimini kesinleştirin. Sonradan taşınan priz, kırma, sıva ve boya olarak 3 kez para ister.
+y:ev-elektrik-ve-su-tesisati|P|Kapatmadan önce tüm boru ve kablo güzergâhını metre ile fotoğraflayın; ileride matkap vuracağınız yer bellidir.
+y:ev-elektrik-ve-su-tesisati|O|Basınç testi sonucunu tarih ve süreyle tutanağa yazın; garanti tartışmasında tek dayanak budur.
+y:ev-yapim-asamalari|T|Parayı en çok temel öncesi kararlar kurtarır: zemin etüdü, plan sadeliği ve açık şartname. İş başladıktan sonra değiştirmek her zaman daha pahalıdır.
+y:ev-yapim-asamalari|P|Her aşamada ödeme yapmadan önce bitmiş işin fotoğrafını ve ölçüsünü alın. Para işin önünden giderse tempo düşer.
+y:ev-yapim-asamalari|O|Malzeme marka ve model listesini sözleşmeye ek yapın; “1. sınıf” sözü şartname değildir.
+y:fat-ve-sat-tekrar-test|T|Fabrikada kanıtlanan maddeyi sahada aynen tekrarlamayın; değişiklik sorusu cevaplanmışsa test kapsamı daralır ve devreye alma kısalır.
+y:fat-ve-sat-tekrar-test|O|FAT tutanağındaki açık maddeleri SAT öncesi tek listede kapanış tarihiyle takip edin.
+y:fat-ve-sat-tekrar-test|P|Testi yapacak paleti, yükü ve operatörü bir gün önceden hazır edin; bekleyen test ekibi en pahalı bekleme kalemidir.
+y:fiyat-farki-nasil-hesaplanir|T|Hesabı her hakedişte aynı şablonla yapın ve ara kontrol bırakın. Yanlış ay ya da endeks, büyük tutarlarda dönülmesi zor bir fark yazar.
+y:fiyat-farki-nasil-hesaplanir|O|Endeks değerlerini kaynağıyla ve indirildiği tarihle dosyalayın; kontrol eden aynı tabloyu bulabilsin.
+y:fiyat-farki-nasil-hesaplanir|P|Temel ayı sözleşmeden bir kez alıp şablonun tepesine kilitleyin. Hücre hücre elle yazılan ay, ilk hata yeridir.
+y:gunluk-santiye-raporu-nasil-yazilir|T|Bekleme saatlerini sebebiyle yazın. Bu satırlar, süre uzatımı ve ek ödeme talebinde sizin lehinize konuşan en ucuz belgedir.
+y:gunluk-santiye-raporu-nasil-yazilir|S|Raporu gün bitmeden sahada doldurun; ofiste hatırlanan sayı çoğu zaman dünkü sayıdır.
+y:gunluk-santiye-raporu-nasil-yazilir|O|Taşeron başına kişi, iş ve konum yazın; verim ve hakediş kontrolü aynı satırdan çıkar.
+y:hakedis-hazirlarken-yapilan-7-hata|T|Hakedişi aylık kesim gününden 3 gün önce taslak olarak paylaşın. Onay turunda dönen dosya bir ay değil bir gün kaybettirir.
+y:hakedis-hazirlarken-yapilan-7-hata|P|Kontrolörle ölçüyü birlikte alıp aynı gün imzalatın; imzalı ölçü hakedişte tartışılmaz.
+y:hakedis-hazirlarken-yapilan-7-hata|O|Her kalemin yanında önceki, bu dönem ve toplam sütunu açık dursun; hatayı en hızlı böyle yakalarsınız.
+y:hakedis-ingilizce-karsiligi|O|Yazışmada kullandığınız İngilizce terimi sözleşmedeki tanımla birebir aynı tutun; eş anlamlı kullanmak yeni bir yorum kapısı açar.
+y:hakedis-ingilizce-karsiligi|T|Ödeme vadesini başlatan belgenin adını doğru yazın. Yanlış adla giden başvuru, günlerin saymaya başlamasını geciktirir.
+y:hakedis-ingilizce-karsiligi|P|Gönderilen her başvuruya konu satırında numara ve dönem yazın; arşivde bulunan e-posta ispat yarısıdır.
+y:hakedis-nedir|T|Kesintileri ve avans mahsubunu baştan nakit planına koyun. Brüt tutara güvenen taşeron, net gelene kadar krediyle yaşar.
+y:hakedis-nedir|P|Ödenen ile yapılanı ayrı tutun: yapıldı, onaylandı, ödendi. 3 sütun açıkken kimse “bu para ne” diye sormaz.
+y:hakedis-nedir|O|Birikimli hesapta her dönemin icmalini PDF olarak kilitleyin; geçmişe dönüp değiştirilen dosya güveni bozar.
+y:hakedis-ve-tahsilat-tarihleri|T|Her gecikme gününün finansman bedelini hesaplayın. Rakam yazılı olunca onay dosyası nedense daha hızlı hazırlanır.
+y:hakedis-ve-tahsilat-tarihleri|O|Onay ve ödeme tarihlerini aynı tabloda izleyin; hangi adımda beklendiği görülünce kime gidileceği belli olur.
+y:hakedis-ve-tahsilat-tarihleri|P|Vade başlangıcını yazılı teyit ettirin. “Aldık” denmeyen dosya, sayılmaya başlamamış dosyadır.
+y:is-programi-ve-kritik-yol|T|Hızlandırma parasını yalnız kritik yola verin. Kritik olmayan işte mesai, teslim tarihini bir gün bile öne almaz.
+y:is-programi-ve-kritik-yol|S|Haftalık toplantıda sadece önümüzdeki 3 haftanın engellerini konuşun; uzun program asılı kalsın, sahaya kısa plan insin.
+y:is-programi-ve-kritik-yol|O|Temel planı kayıtta tutun ve her güncellemeyi ona karşı raporlayın; sessizce güncellenen plan gecikmeyi gizler.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|T|Resmî bedeli bütçe için kullanmayın. Kendi metrajınızla kurulan hesap, fazla ayrılan ve eksik kalan parayı baştan gösterir.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|O|Karşılaştırmada hangi işlerin dahil olduğunu satır satır yazın; 2 sayı farkı çoğu zaman kapsam farkıdır.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|P|Teklif isterken “kaba” sözünü tanımlayın: iskele, kalıp, pompa ve nakliye kimde?
+y:kalip-metraji-iki-olcum-kurali|T|Ölçü kuralını taşeron seçmeden sözleşmeye yazın. 2 farklı kural aynı binada büyük bir m² farkı yaratır ve fark hakedişte ödenir.
+y:kalip-metraji-iki-olcum-kurali|O|Metraj dosyasının ilk sayfasında boşluk, birleşim ve kesişim kuralını örnekle gösterin.
+y:kalip-metraji-iki-olcum-kurali|P|İlk katta 2 ekiple birlikte ölçüp farkı hemen çözün; 20. katta çözülen fark 20 kez ödenmiştir.
+y:kazanilmis-deger-analizi|T|CPI düştüğü ay paketi açın ve kök sebebi yazın. Erken müdahale, sonda bütçe aşımını küçültür.
+y:kazanilmis-deger-analizi|S|İlerlemeyi ofisten değil sahada sayın; “%90 bitti” denen iş kalan %10’da en çok vakit alır.
+y:kazanilmis-deger-analizi|O|Paket bazlı raporlayın; toplam endeks kötü taşeronu saklayabilir.
+y:kesin-hesap-ve-kabul-sureci|T|Açık kalemleri her ay kapatın. Sona kalan dosyada ispatlanamayan iş, sizin kaybınız olur.
+y:kesin-hesap-ve-kabul-sureci|P|Kesin metraj için sahadan taahhütlü ölçüleri tarih ve imzayla toplayın; hafızayla kesin hesap yapılmaz.
+y:kesin-hesap-ve-kabul-sureci|O|Teminat iade koşulunu takvime bağlayın; unutulan mektup banka komisyonu yazmaya devam eder.
+y:laminat-mi-lamine-parke-mi|T|Odaya uygun sınıfı seçin, en yükseği değil. Yatak odasına ağır ticari sınıf almak boşa giden paradır.
+y:laminat-mi-lamine-parke-mi|P|Paketleri döşenecek odada en az 48 saat bekletin; acele döşenen parke kabarır ve sökülür.
+y:laminat-mi-lamine-parke-mi|S|Döşemeden önce şapın nemini ölçtürün. Kuru görünen zemin, nem ölçerde başka şey söyleyebilir.
+y:mantolama-nasil-yapilir|T|İskeleyi kurmuşken denizlik, oluk ve boya işlerini birlikte bitirin. İkinci iskele kurmak pahalıdır.
+y:mantolama-nasil-yapilir|P|Levhaları şaşırtmalı dizin ve pencere köşelerinde L kesim yapın; düz derzler sıvada çatlak çizer.
+y:mantolama-nasil-yapilir|O|Kalınlığı hesap raporuyla yazın; teklifte “5 cm levha” yerine hedef U değeri isteyin.
+y:metraj-cikarirken-dogruluk|T|En pahalı 10 kalemi 2. kişiye ölçtürün; bu küçük ek emek, büyük sipariş hatasını baştan yakalar.
+y:metraj-cikarirken-dogruluk|P|Ölçüleni paftada boyayın ve her rengin karşılığını cetvele yazın; unutulan da 2 kez sayılan da göze çarpar.
+y:metraj-cikarirken-dogruluk|S|Şüpheli ölçüyü sahada kontrol edin; çizim ile yapılan arasındaki fark hakedişte para olur.
+y:montaj-teklifi-karsilastirma|T|Ton fiyatı en düşük teklif, vinç, iskele, bekleme ve gece mesaisi eklenince en pahalıya dönebilir. Toplam kurulu maliyeti kıyaslayın.
+y:montaj-teklifi-karsilastirma|O|Her teklife aynı boş tabloyu doldurtun; kapsam farkını satır satır görürsünüz.
+y:montaj-teklifi-karsilastirma|P|Teklif verenle sahada birlikte yürüyün; erişim ve malzeme akışı yazıdan değil yerde anlaşılır.
+y:nakit-akisi-ve-s-egrisi|T|Ödemeyi tahsilatla uyumlu taksitlendirin. Aradaki boşluğu krediyle kapatmak, kâr marjını sessizce yer.
+y:nakit-akisi-ve-s-egrisi|O|Her ay planlanan ve gerçekleşen tahsilatı yan yana tutun; sapma 2 ay sürerse programı yeniden okuyun.
+y:nakit-akisi-ve-s-egrisi|P|Avansın mahsup oranını nakit tablosuna koymadan iş almayın; küçük oran son aylarda büyük fark eder.
+y:pvc-mi-aluminyum-pencere-mi|T|Profil rengi ve cam paketini tüm dairelerde aynı tutun. Tek tip sipariş fiyatı düşürür, teslimi hızlandırır.
+y:pvc-mi-aluminyum-pencere-mi|P|Montajda köpük değil, bantlı 3 katmanlı sızdırmazlık isteyin; su sızdıran pencere duvar tamiri demektir.
+y:pvc-mi-aluminyum-pencere-mi|S|Ölçüyü sıva ve denizlik kotu kesinleştikten sonra yerinde alın; çizim ölçüsüyle gelen kasa sığmaz.
+y:santiye-envanter-takibi|T|Kayıp malzeme görünmeyen kârdır. Gelen, kullanılan ve depodaki miktarı her hafta eşitlerseniz tekrar sipariş ve ek nakliye azalır.
+y:santiye-envanter-takibi|P|Raf ve konum kodu yapıştırın; aranan parça bulunamayınca yeniden sipariş edilir.
+y:santiye-envanter-takibi|O|Sevk irsaliyesini teslim alan imzasıyla sisteme aynı gün işleyin; sonradan yapılan eşleştirme tartışmalıdır.
+y:santiye-kurulumu-nasil-yapilir|T|Vinç ve deponun yerini taşıma mesafesine göre seçin. Malzemeyi 2 kez elleçlemek, gizli işçilik faturasıdır.
+y:santiye-kurulumu-nasil-yapilir|P|İlk gün yerleşim planını panoya asın; her taşeron malzemeyi nereye koyacağını bilirse alan dağılmaz.
+y:santiye-kurulumu-nasil-yapilir|O|Kurulum maliyetini süreyle birlikte hesaplayın; kiralık konteyner 18 ayda satın alınandan pahalı olabilir.
+y:santiye-sefi-nedir|T|Sabah 15 dakikalık saha turu, gün boyu süren beklemeleri önler. Malzeme ve cephe hazır mı ilk turda görülür.
+y:santiye-sefi-nedir|S|Sözlü talimatı aynı akşam yazıya dökün; kim ne istedi sorusu yazılıysa kısa sürer.
+y:santiye-sefi-nedir|O|Resmî defter ve raporları günlük tutun; haftalık doldurulan kayıt güvenilmez.
+y:santiye-taseron-yonetim-proseduru|T|Taşeron seçiminde toplam maliyete bakın: düşük fiyat, sık uyarı ve sökülen iş olarak geri dönebilir.
+y:santiye-taseron-yonetim-proseduru|P|İlk hafta 1 küçük imalatı örnek olarak onaylatın; kalite beklentisi sözle değil o parçayla anlatılır.
+y:santiye-taseron-yonetim-proseduru|O|Her kesintiyi tutanağa ve sözleşme maddesine bağlayın; dayanaksız kesinti geri döner.
+y:sap-kac-cm-kac-gunde-kurur|T|Şap kalınlığını kot taramasıyla belirleyin. Ölçmeden dökülen şap, bazı odalarda fazla malzeme ve yük demektir.
+y:sap-kac-cm-kac-gunde-kurur|P|Kuruyor diye pencereleri sonuna kadar açmayın; ani kuruma çatlak çizer. İlk günler nemli tutun.
+y:sap-kac-cm-kac-gunde-kurur|S|Kaplamadan önce nemi ölçün; takvim değil ölçüm karar versin.
+y:seramik-nasil-dosenir|T|Döşeme planını önce kağıtta yapın. Kesilen karonun artığı ikinci odada kullanılabiliyorsa fire ciddi biçimde düşer.
+y:seramik-nasil-dosenir|P|İlk sırayı en görünen duvardan ve tam karo olacak şekilde başlatın; kırpık parçalar kapının arkasına kalsın.
+y:seramik-nasil-dosenir|O|Siparişi tek partiden ve %5–10 payla yazın; sonradan alınan kutuda ton farkı çıkabilir.
+y:sicak-ve-soguk-havada-beton|T|Soğuk havada ısıtma ve örtü parası, donmuş betonu kırıp yeniden dökmekten her zaman ucuzdur.
+y:sicak-ve-soguk-havada-beton|S|Hava tahminine döküm öncesi akşam bakın; sıcak günde sabah erken, soğuk günde öğlene doğru dökün.
+y:sicak-ve-soguk-havada-beton|O|Döküm kaydına hava sıcaklığı, beton sıcaklığı ve kür yöntemini yazın; sonradan sorulan ilk bilgi budur.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|T|İmzadan önceki 1 saatlik kapsam okuması, sahada aylarca süren ek iş tartışmasını önler. En ucuz tasarruf kalemidir.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|P|Belirsiz her cümleyi “kim, ne zaman, hangi ölçüyle” sorusuna çevirin.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|S|Sözleşme ekine örnek hakediş sayfasını koyun; taraflar ödemenin nasıl hesaplanacağını görür.
+y:teknik-ofis-nedir|T|Teknik ofisin kazancı sahaya giden hatayı durdurmaktır: bir doğru pafta, haftalık kırım ve yeniden imalattan pahalı değildir.
+y:teknik-ofis-nedir|S|Haftada 1 sabah teknik ofis ve saha birlikte yürüsün; çizimdeki sorun yerde daha kolay görülür.
+y:teknik-ofis-nedir|P|Her imalatın 4 kaydını tek satırda birleştirin: pafta, malzeme onayı, ölçü, ödeme.
+y:vinc-beklemesi-ve-ekip|T|Vinç sırasını saat bazında planlayın. Bekleyen ekibin ücreti, vincin kira bedeline eklenen görünmez satırdır.
+y:vinc-beklemesi-ve-ekip|O|Bekleme kaydına ekip sayısı, saat ve sebep yazın; süre uzatımı ve ek maliyet bu satırlardan hesaplanır.
+y:vinc-beklemesi-ve-ekip|P|Vince bağlı olmayan küçük işleri yedek listede tutun; kanca gelmeyince ekip boşta kalmasın.
+y:wms-wcs-plc-palet-izi|T|Arızayı ilk eksik kayıttan arayın. Doğru yerden başlamak, saatlerce 3 firmanın birbirini beklemesini önler.
+y:wms-wcs-plc-palet-izi|O|3 sistemin saatlerini eşitleyin; farklı saatli kayıtlar yanlış suçluyu gösterir.
+y:wms-wcs-plc-palet-izi|P|Her paletin kimliğini tek barkodla baştan sona koruyun; değiştirilen numara izi koparır.
+y:yapi-yaklasik-birim-maliyetleri-2026|T|Grubu yanlış seçmek harç ve denetim bedelini boşuna büyütür. Kullanım amacını ve yapı özelliklerini tabloyla tek tek eşleştirin.
+y:yapi-yaklasik-birim-maliyetleri-2026|S|Tebliğ yılını kontrol edin; eski yılın rakamıyla yapılan başvuru geri döner.
+y:yapi-yaklasik-birim-maliyetleri-2026|P|Toplam inşaat alanını ruhsat projesindeki alanla aynı tutun; fark başvuruda sorulur.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|T|Denetim tarihine hazır gitmek, reddedilen iş için ekip çağırmaktan ve yeni randevu beklemekten ucuzdur.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|P|Sipariş öncesi metrajı bir kez daha ölçün; eksik gelen parça için ekstra sevkiyat beklemek işi durdurur.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|O|Onaylı paftayı ve kontrol formunu sahada tek klasörde tutun; denetçi sorunca aranmasın.
+y:yerden-isitma-mi-petek-mi|T|Isı kaybı hesabı olmadan kazan büyüklüğü seçmeyin; gereğinden büyük kazan hem satın alırken hem yakıtta pahalıdır.
+y:yerden-isitma-mi-petek-mi|P|Boruları döşeme altında kalmadan fotoğraflayıp ölçün; sonradan delinmesin.
+y:yerden-isitma-mi-petek-mi|O|Yalıtım kalınlığı ve kaplama direncini hesaba baştan verin; kalın parke yerden ısıtmanın verimini düşürür.

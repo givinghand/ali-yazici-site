@@ -1,0 +1,301 @@
+{
+  "/en/glossary/as-built-drawings": {
+    "related": [
+      {
+        "h": "/en/glossary/asrs",
+        "ad": "AS/RS (ASRS): meaning, types and examples"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/concrete-admixture": {
+    "related": [
+      {
+        "h": "/en/glossary/asrs",
+        "ad": "AS/RS (ASRS): meaning, types and examples"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/snag-list": {
+    "related": [
+      {
+        "h": "/en/glossary/asrs",
+        "ad": "AS/RS (ASRS): meaning, types and examples"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/asrs": {
+    "sections": [
+      {
+        "heading": "Pallet AS/RS: stacker crane or shuttle system?",
+        "paragraphs": [
+          "In a crane-based pallet AS/RS, a stacker crane travels along the aisle and lifts at the same time, placing each pallet directly into its rack position. In a shuttle system, a carrier runs inside the storage lanes, while lifts, cranes or transfer cars bring pallets to and from those lanes.",
+          "The choice starts with your stock profile. Many pallets of the same product suit deep lanes. If there are many products and you must reach any pallet at any moment, shallow storage is usually easier to manage. Think of a kitchen cupboard: the jar at the back is hard to reach until the front ones are moved."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is an AS/RS the same as a WMS?",
+        "a": "No. A warehouse management system (WMS) is software that keeps track of stock and locations. An AS/RS includes the racking and the machines that physically move the loads, working together with that software."
+      },
+      {
+        "q": "What should be checked before fitting an AS/RS into an existing building?",
+        "a": "Check the clear height, the floor capacity and flatness, the column positions and the fire protection arrangement. These decide which equipment fits and how much usable storage you actually gain."
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/posts/pallet-stacker-crane-asrs": {
+    "related": [
+      {
+        "h": "/en/posts/what-is-asrs-automated-warehouse",
+        "ad": "How a pallet moves through an automated warehouse"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/posts/what-drives-asrs-warehouse-cost": {
+    "related": [
+      {
+        "h": "/en/posts/what-is-asrs-automated-warehouse",
+        "ad": "How a pallet moves through an automated warehouse"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/projects/ucge-drs": {
+    "related": [
+      {
+        "h": "/en/posts/what-is-asrs-automated-warehouse",
+        "ad": "How a pallet moves through an automated warehouse"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/posts/what-is-asrs-automated-warehouse": {
+    "sections": [
+      {
+        "heading": "How AS/RS racking differs from ordinary pallet racking",
+        "paragraphs": [
+          "In an AS/RS, the racking and the machine work as a single system. A forklift driver can see a slightly misplaced beam and correct the approach; an automatic crane goes to the programmed position. Rack tolerances, deflection and floor settlement therefore need to be agreed between the rack supplier, the crane supplier and the floor designer.",
+          "Ask early who sets those limits and who measures them on site. Crane rails, fire protection pipes and maintenance access also need space in the rack drawings, because adding them after erection is difficult."
+        ]
+      },
+      {
+        "heading": "AS/RS building: inside a hall or rack-supported?",
+        "paragraphs": [
+          "The racking can stand inside a separate building, or it can carry the roof and walls itself. In the rack-supported version, wind, snow and earthquake loads must be included in the rack design along with the pallets, and the cladding and roof details have to be settled together with the steelwork."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are forklifts still needed in an AS/RS warehouse?",
+        "a": "Often, yes. Forklifts or other handling equipment may unload trucks and place pallets on the inbound conveyor. The AS/RS takes over from the handover point, so the dock area still needs its own planning."
+      },
+      {
+        "q": "Is every automated warehouse an AS/RS?",
+        "a": "No. A warehouse can automate only part of its work, for example with conveyors or sorting equipment. The term AS/RS refers to automated storing and retrieving of loads at defined locations."
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/progress-payment": {
+    "related": [
+      {
+        "h": "/en/glossary/s-curve",
+        "ad": "S-curve: definition, graph and example"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/site-manager": {
+    "related": [
+      {
+        "h": "/en/glossary/s-curve",
+        "ad": "S-curve: definition, graph and example"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/technical-office": {
+    "related": [
+      {
+        "h": "/en/glossary/s-curve",
+        "ad": "S-curve: definition, graph and example"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/s-curve": {
+    "sections": [
+      {
+        "heading": "S-curve analysis: time gap and progress gap",
+        "paragraphs": [
+          "You can read the distance between the planned and actual curves in two directions. The vertical gap shows how much progress or cost is missing on a given date. The horizontal gap shows how long ago the plan expected you to be where you are now.",
+          "The graph shows that there is a difference, not why. Check which activities are behind, because extra progress on easy work can hide a delay on work that controls the finish date. It is like packing for a move: many boxes may be filled while the large wardrobe that blocks the door is still standing."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I make an S-curve graph in Excel?",
+        "a": "Put the dates or months in one column and the planned amount for each period in the next. Add a running total column, then insert a line chart from it. Add the actual running total as a second line."
+      },
+      {
+        "q": "Can a project have more than one planned S-curve?",
+        "a": "Yes. Plotting the programme with early start dates and again with late start dates gives two curves with a band between them. An actual curve inside the band can still hide delay on critical activities, so check the programme too."
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/easement-usufruct-and-right-of-residence": {
+    "related": [
+      {
+        "h": "/en/glossary/linear-and-nonlinear-analysis",
+        "ad": "How do linear and nonlinear analysis differ?"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/final-design-and-construction-design": {
+    "related": [
+      {
+        "h": "/en/glossary/linear-and-nonlinear-analysis",
+        "ad": "How do linear and nonlinear analysis differ?"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/gross-and-net-floor-area": {
+    "related": [
+      {
+        "h": "/en/glossary/linear-and-nonlinear-analysis",
+        "ad": "How do linear and nonlinear analysis differ?"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/linear-and-nonlinear-analysis": {
+    "sections": [
+      {
+        "heading": "What is linear analysis?",
+        "paragraphs": [
+          "Linear analysis assumes that the stiffness of the structure stays the same while it is loaded, and that it returns to its original shape when the load is removed. Because of this, the results of separate load cases can be added together. It is quicker to run and easier to check."
+        ]
+      },
+      {
+        "heading": "What makes an analysis nonlinear?",
+        "paragraphs": [
+          "Material nonlinearity means concrete cracks or steel yields, so stiffness changes as the load grows. Geometric nonlinearity means the movement itself changes the forces, as when a leaning column carries its load off centre. Contact that opens or closes, such as a footing lifting from the soil, is another source.",
+          "A plastic ruler is a simple picture: bend it gently and it springs back; bend it hard and it may stay bent or break. A model that assumes it always springs back cannot show that second stage."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the main difference between linear and nonlinear analysis?",
+        "a": "In linear analysis the stiffness is fixed, so response grows in proportion to load. In nonlinear analysis the stiffness is updated as the structure cracks, yields or changes shape, so the response is no longer proportional."
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/coping": {
+    "related": [
+      {
+        "h": "/en/glossary/curtain-wall",
+        "ad": "What is a curtain wall?"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/retaining-wall": {
+    "related": [
+      {
+        "h": "/en/glossary/curtain-wall",
+        "ad": "What is a curtain wall?"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/shear-wall": {
+    "related": [
+      {
+        "h": "/en/glossary/curtain-wall",
+        "ad": "What is a curtain wall?"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/en/glossary/curtain-wall": {
+    "sections": [
+      {
+        "heading": "Curtain wall details to check on the drawings",
+        "paragraphs": [
+          "At the slab edge, look for the bracket, the anchor, the room for adjustment and the fire and smoke seal. At the base, check how water drains out and how the frame meets the waterproofing and the finished ground level. At the top, check the coping or parapet joint.",
+          "In the frame sections, look for the thermal break, the gaskets, the drainage path and the movement joints. A simple question helps on site: if water gets past the outer seal, where does it go next? The detail should show a clear way back out."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is a curtain wall load-bearing?",
+        "a": "It does not carry the floors or roof of the building. It does carry its own weight and resists wind, then passes these loads to the structure through its brackets, so those connections still need structural design."
+      },
+      {
+        "q": "What is the difference between a curtain wall and a window wall?",
+        "a": "A curtain wall is usually hung outside the slab edges and runs continuously past the floors. A window wall sits between the floor slabs, so the slab edge needs its own cover, insulation and waterproofing detail."
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/sozluk/akli-meleke-raporu": {
+    "title": "Akli meleke ne demek? Raporu tapuda zorunlu mu?",
+    "description": "Akli meleke, kişinin yaptığı işlemin anlamını ve sonucunu kavrama yeteneğidir. Raporun tapuda ne zaman istenebileceğini ve nasıl alınacağını okuyun.",
+    "changed": "2026-12-29"
+  },
+  "/sablonlar/gunluk-santiye-raporu-sablonu": {
+    "related": [
+      {
+        "h": "/sablonlar",
+        "ad": "Şantiye ve teknik ofis için 11 Excel dosyası"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/sablonlar/hakedis-icmal-sablonu": {
+    "related": [
+      {
+        "h": "/sablonlar",
+        "ad": "Şantiye ve teknik ofis için 11 Excel dosyası"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/araclar/kaba-yapi-maliyet": {
+    "related": [
+      {
+        "h": "/sablonlar",
+        "ad": "Şantiye ve teknik ofis için 11 Excel dosyası"
+      }
+    ],
+    "changed": "2026-12-29"
+  },
+  "/sablonlar": {
+    "title": "Ücretsiz İnşaat Excel Şablonları İndir: Metraj, Hakediş",
+    "description": "11 inşaat Excel dosyasını ücretsiz indirin: metraj cetveli, hakediş icmali, günlük şantiye raporu, detay plan ve daha fazlası. Örnekli ve boş sürümler.",
+    "sections": [
+      {
+        "heading": "Hangi iş için hangi Excel şablonunu indirmelisiniz?",
+        "paragraphs": [
+          "Miktar çıkaracaksanız metraj cetveliyle, yapılan işi ödemeye bağlayacaksanız hakediş icmal şablonuyla başlayın. Sahadaki günü kayda geçirmek için günlük şantiye raporu, yakın dönemdeki işleri ve engelleri izlemek için detay plan dosyası uygundur.",
+          "İlk kullanımda örnekli dosyayı açıp hangi sayfanın hangisini beslediğine bakın, sonra kendi verinizi boş dosyaya girin. Örneğin metrajda bir kapı ölçüsünü değiştirdiğinizde icmaldeki karşılığını da kontrol edin."
+        ]
+      }
+    ],
+    "changed": "2026-12-29"
+  }
+}

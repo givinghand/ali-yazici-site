@@ -1,8 +1,13 @@
 ---
+import Redirect from '../../../../components/Redirect.astro';
+import { ESKI_KONU } from '../../../../data/kategoriler';
+import { KONULAR } from '../../../../data/kategoriler';
+import { konuYol } from '../../../../lib/konu';
 import KonuPage from '../../../../components/KonuPage.astro';
 import { HEPSI } from '../../../../lib/konu';
-import { KONU_EN } from '../../../../data/adresler';
+import { KONU_EN, ESKI_EN } from '../../../../data/adresler';
 import { XLANGS, ACIK, type XLang } from '../../../../i18n';
-export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('yazilar')).flatMap((lang) => HEPSI.map((k) => ({ params: { lang, konu: KONU_EN[k.yol] }, props: { yol: k.yol } })));
+export const getStaticPaths = () => XLANGS.filter((l) => ACIK[l].includes('yazilar')).flatMap((lang) => [...HEPSI.map((k) => ({ params: { lang, konu: KONU_EN[k.yol] }, props: { yol: k.yol } })), ...Object.entries(ESKI_EN).map(([eski, konu]) => ({ params: { lang, konu }, props: { yol: eski } }))]);
+const eski = ESKI_KONU[Astro.props.yol];
 ---
-<KonuPage lang={Astro.params.lang as XLang} yol={Astro.props.yol} />
+{eski ? <Redirect to={`${konuYol(KONULAR.find((k) => k.id === eski[0])!, Astro.params.lang as XLang)}${eski[1] && '/#' + eski[1]}`} /> : <KonuPage lang={Astro.params.lang as XLang} yol={Astro.props.yol} />}

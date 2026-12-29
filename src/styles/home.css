@@ -5,15 +5,17 @@
 main .toc ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 212px), 1fr)); gap: 0; margin-top: 18px; border-top: 1.5px solid var(--ink); counter-reset: none }
 main .toc li { border-bottom: 1px solid var(--rule); border-right: 1px solid var(--rule) }
 main .toc a { position: relative; display: flex; align-items: center; gap: 14px; min-height: 58px; padding: 0 18px; border: 0; border-radius: 0; font-size: 15px; font-weight: 500; overflow: hidden; isolation: isolate; transition: color .35s var(--ease) }
-main .toc a::before { content: ''; position: absolute; inset: 0; background: var(--ink); transform: scaleY(0); transform-origin: bottom; transition: transform .45s var(--ease); z-index: -1 }
+/* Paragraf bağlantılarının alt çizgisi ve hapı bu ızgarada yok (çizgi temada siyah ya da beyaz duruyordu) */
+html body main nav.toc a, html body main nav.toc a:hover { background: none; box-shadow: none; border-radius: 0 }
+main .toc a::before { content: ''; position: absolute; inset: 0; background: linear-gradient(var(--toc-on), var(--toc-on)) 0 100% / 100% 3px no-repeat, var(--toc-bg); transform: scaleY(0); transform-origin: bottom; transition: transform .45s var(--ease); z-index: -1 }
 main .toc a b { font: 500 12px var(--mono); color: var(--num); min-width: 20px; transition: color .35s }
 main .toc a span { flex: 1; min-width: 0 }
 main .toc a i { font-style: normal; color: var(--acc-ink); opacity: 0; transform: translateX(-10px); transition: opacity .3s, transform .45s var(--ease), color .3s }
 @media (hover: hover) {
-  main .toc a:hover { color: var(--paper); background: none; transform: none }
+  main .toc a:hover { color: var(--toc-on); background: none; transform: none }
   main .toc a:hover::before { transform: none }
-  main .toc a:hover b { color: var(--num-bp) }
-  main .toc a:hover i { opacity: 1; transform: none; color: var(--paper) }
+  main .toc a:hover b { color: var(--toc-on) }
+  main .toc a:hover i { opacity: 1; transform: none; color: var(--toc-on) }
 }
 .js main .toc li { transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: calc(var(--i) * 40ms) }
 .js main .toc.pre li { opacity: 0; transform: translateY(14px) }

@@ -9,17 +9,20 @@ import '../styles/media.css';
 import '../styles/pages.css';
 import '../styles/paper.css';
 import '../styles/read.css';
+import '../styles/okuma.css';
 import '../styles/detay.css';
+import '../styles/not.css';
 import '../styles/listen.css';
 import '../styles/buyut.css';
 import '../styles/gorsel.css';
 import '../styles/profile.css';
 import '../styles/acilir.css';
+import '../styles/ara.css';
 import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
 import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
 import archivoTrUrl from '../assets/fonts/archivo-500-900-tr.woff2?url';
 import interTrUrl from '../assets/fonts/inter-var-tr.woff2?url';
-import { cv, EMAIL, LINKEDIN, PUBLIC_SITE, PERSON_ID, SAME_AS } from '../data/site';
+import { cv, EMAIL, PROFILES, PUBLIC_SITE, PERSON_ID, SAME_AS } from '../data/site';
 import { NAME, FULL_NAME, NAME_VARIANTS, NAME_PARTS, PHOTO } from '../data/person';
 import { alternates, home, about, href, cvPdf, langInfo, LANGS, tt, isX, type Lang } from '../i18n';
 import { yaziListe } from '../lib/yazi';
@@ -29,16 +32,22 @@ import { enSlug } from '../data/enslugs';
 import { SOZLUK } from '../data/sozluk-konu';
 import { MALZEME_YOL, yerAd } from '../lib/acilir';
 import { semaTarih } from '../lib/tarih';
+import seoEk from '../data/seo-ek.json';
+import SeoEk from '../components/SeoEk.astro';
 
 interface Props { title?: string; description?: string; lang?: Lang; image?: string; type?: string; darkTop?: boolean; alt?: string; bodyClass?: string; marka?: 'aky' }
-const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false, alt, bodyClass, marka } = Astro.props;
+const { title: ozgunBaslik, description: ozgunAciklama, lang = 'tr', image: img, type = 'website', darkTop = false, alt, bodyClass, marka } = Astro.props;
 const GC = import.meta.env.PUBLIC_GOATCOUNTER as string;
+// Haftalık arama taramasının sayfaya özel başlık, açıklama ve ek içeriği (src/data/seo-ek.json)
+const ekler = seoEk as Record<string, any>;
+const ek = ekler[Astro.url.pathname.slice(import.meta.env.BASE_URL.replace(/\/$/, '').length).replace(/\/$/, '') || '/'];
+const title = ek?.title || ozgunBaslik, description = ek?.description || ozgunAciklama;
 const t = cv[lang];
 const T = tt(lang);
 const info = langInfo(lang);
 // Uzun başlıklarda isim eki arama sonucunda kesildiği için eklenmez. Açıklama cümle ortasından kesilmez: sığan tam cümleler alınır
 // Ana sayfa başlığı sitenin konusunu ve tam adı (Ali Kasım Yazıcı) taşır; kısa ad (Ali K. Yazıcı) diğer başlıklarda kullanılır
-const homeTitle = `${T('İnşaat Hesap Araçları ve Excel Şablonları', 'Construction Calculators and Excel Templates')} | ${FULL_NAME}`;
+const homeTitle = `${FULL_NAME} | ${T('İnşaat Hesap Araçları ve Excel Şablonları', 'Construction Calculators and Excel Templates')}`;
 const tamCumle = (s: string, n = 165) => {
   const c = s.trim().split(/(?<=[.!?”])\s+(?=[A-ZÇĞİÖŞÜ“])/);
   let d = c[0];
@@ -83,6 +92,14 @@ if (path === '/404') Object.assign(alts, { tr: '/', en: '/en' }); else alts[lang
 const altJson = JSON.stringify(Object.fromEntries(Object.entries(alts).map(([k, v]) => [k, B + (v === '/' ? '/' : v + '/')])));
 const ONERI: Record<Lang, string> = { tr: 'Bu sayfayı Türkçe aç', en: 'Open this page in English', de: 'Diese Seite auf Deutsch öffnen', fr: 'Ouvrir cette page en français', es: 'Abrir esta página en español', ar: 'افتح هذه الصفحة بالعربية', ru: 'Открыть эту страницу на русском' };
 const year = new Date().getFullYear();
+// Arama penceresinin metinleri; tür sırası scripts/arama-dizin.mjs ile aynıdır
+const araYazi = {
+  tur: [T('Sayfa', 'Page'), T('Yazı', 'Post'), T('Sözlük', 'Glossary'), T('Araç', 'Tool'), T('Şablon', 'Template'), T('Yayın', 'Publication'), T('Proje', 'Project')],
+  yok: T('Sonuç bulunamadı.', 'No results found.'),
+  bekle: T('Aranıyor…', 'Searching…'),
+  hata: T('Arama şu an yüklenemedi.', 'Search could not be loaded.'),
+  sayi: T('{0} sonuçtan ilk 20’si gösteriliyor.', 'Showing the first 20 of {0} results.'),
+};
 // Sayfaya özel paylaşım görseli varsa onu, yoksa İngilizce eşini, o da yoksa genel görseli kullan
 const ogAuto = `/og/${ogKey(path)}.png`;
 const ogEn = `/og/${ogKey(path.replace(/^\/(de|fr|es|ar|ru)(?=\/)/, '/en'))}.png`;
@@ -207,6 +224,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
         <li class="m-foot" style={`--i:${links.length}`}><a href={`mailto:${EMAIL}`}>{EMAIL}</a><a href={cvPdf(lang)} download>{T('Öz geçmişi indir (PDF)', 'Download CV (PDF)')} ↓</a></li>
       </ul>
       <div class="nav-sag">
+      <button class="ara-d" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="ara-kutu" aria-label={T('Sitede ara', 'Search the site')} title={T('Sitede ara', 'Search the site')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg></button>
       <button class="theme" type="button" role="switch" aria-checked="false" aria-label={T('Koyu tema', 'Dark theme')} title={T('Açık / koyu tema', 'Light / dark theme')} data-l-light={T('Açık temaya geç', 'Switch to light theme')} data-l-dark={T('Koyu temaya geç', 'Switch to dark theme')} data-b-light={T('Aydınlık tema açık', 'Light theme on')} data-b-dark={T('Koyu tema açık', 'Dark theme on')}>
         <span class="knob" aria-hidden="true">
           <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" /></svg>
@@ -228,8 +246,17 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
       </div>
       </div>
     </div>
+    <div class="ara-k" id="ara-kutu" role="dialog" aria-label={T('Sitede ara', 'Search the site')} data-yazi={JSON.stringify(araYazi)} hidden>
+      <div class="ara-g">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+        <input type="search" placeholder={T('Sitede ara…', 'Search the site…')} aria-label={T('Sitede ara', 'Search the site')} role="combobox" aria-expanded="false" aria-controls="ara-liste" aria-autocomplete="list" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+        <button class="ara-x" type="button" aria-label={T('Aramayı kapat', 'Close search')}>Esc</button>
+      </div>
+      <div class="ara-l" id="ara-liste" role="listbox" aria-label={T('Sonuçlar', 'Results')}></div>
+      <p class="ara-n" role="status" hidden></p>
+    </div>
   </header>
-  <main id="main" tabindex="-1"><slot /></main>
+  <main id="main" tabindex="-1"><slot />{ek && <SeoEk lang={lang} ek={ek} />}</main>
   <a class="totop" href="#main" aria-label={T('Sayfa başına dön', 'Back to top')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg></a>
   <div class="oner" hidden role="region" aria-label="Language">
     {LANGS.filter((x) => x.code !== lang && alts[x.code]).map((x) => <a href={alts[x.code]} hreflang={x.code} data-astro-reload lang={x.code} dir={x.dir} hidden>{ONERI[x.code]}</a>)}
@@ -239,7 +266,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
     <div class="wrap">
       <span>© {year} {FULL_NAME}</span>
       <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
-      {LINKEDIN && <a href={LINKEDIN} rel="me noopener">LinkedIn</a>}
+      {PROFILES.map((p) => <a href={p.url} rel="me noopener">{p.name}</a>)}
       <a href={href('/sozluk', lang)}>{T('Sözlük', 'Glossary')}</a>
       <a href={href('/sablonlar', lang)}>{T('Şablonlar', 'Templates')}</a>
       <span class="sp"></span>

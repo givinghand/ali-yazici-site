@@ -4,6 +4,7 @@
 import { m } from './dil';
 import { kaydirinca, simdi, iste, degisken } from './kare';
 import { buyutAc } from './buyut';
+import { yol, okumaCizgisi } from './ilerleme';
 
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -46,7 +47,9 @@ function sections(): Item[] {
   links = [...document.querySelectorAll<HTMLAnchorElement>('main .snav a[href^="#"]')];
   if (links.length) return fromLinks(links);
   const prose = [...document.querySelectorAll<HTMLElement>('.prose h2')];
-  if (prose.length) return fromEls(prose, (h) => txt(h));
+  // Yazılarda başlığın 2 kelimelik kısası kullanılır (lib/kisa.ts → data-kisa)
+  const kisa: Record<string, string> = JSON.parse(document.querySelector<HTMLElement>('.prose[data-kisa]')?.dataset.kisa || '{}');
+  if (prose.length) return fromEls(prose, (h) => kisa[h.id] || txt(h));
   const cs = [...document.querySelectorAll<HTMLElement>('.cs-kpi, .cs-main h2')];
   if (cs.length > 1) return fromEls(cs, (h) => (h.classList.contains('cs-kpi') ? txt(h.querySelector('.kicker')) : txt(h)));
   const fs = [...document.querySelectorAll<HTMLElement>('main .inputs > fieldset, main .inputs > .sec')];
@@ -115,7 +118,7 @@ export function subnav(): Clean {
   bar.className = 'subnav';
   bar.setAttribute('aria-label', U.on || 'On this page');
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${U.toc || 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small><span class="sn-t">${esc(it.label.replace(/^\d+\.\s+/, ''))}</span></a></li>`).join('')}</ol></div>${sonuc || yazi ? `<span class="sn-x">${sonuc ? `<a class="sn-res" href="#${sonuc.id}">${U.res || 'Result'}</a>` : '<span class="sn-r" aria-hidden="true"></span>'}<a class="sn-up" href="#main" aria-label="${U.top || 'Back to top'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a></span>` : ''}</div><span class="sn-prog" aria-hidden="true"></span>`;
+  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${U.toc || 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small><span class="sn-t">${esc(it.label.replace(/^\d+\.\s+/, ''))}</span></a></li>`).join('')}</ol></div>${sonuc || yazi ? `<span class="sn-x">${sonuc ? `<a class="sn-res" href="#${sonuc.id}">${U.res || 'Result'}</a>` : ''}<a class="sn-up" href="#main" aria-label="${U.top || 'Back to top'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a></span>` : ''}</div>`;
   document.body.append(bar);
   root.classList.add('has-sub');
   const rail = bar.querySelector<HTMLElement>('.sn-rail')!;
@@ -124,7 +127,9 @@ export function subnav(): Clean {
   const links = [...bar.querySelectorAll<HTMLAnchorElement>('ol a')];
   const ptoc = [...document.querySelectorAll<HTMLAnchorElement>('.ptoc a, main .snav a')];
   const stage = document.querySelector<HTMLElement>('.ph, .hero, .cs-stage');
-  const prog = bar.querySelector<HTMLElement>('.sn-prog')!;
+  // Okunan bölümler içindekilerde de işaretlenir
+  const ptocSira = items.map((it) => ptoc.find((a) => a.hash === `#${it.id}`)!);
+  const ciz = yol(bar, items.map((it) => it.el), [links, ptocSira]);
   let cur = -1, shown = false, lock = 0;
   const top = () => (nav?.getBoundingClientRect().bottom || 68);
   const place = () => {
@@ -142,14 +147,11 @@ export function subnav(): Clean {
     const past = stage ? stage.getBoundingClientRect().bottom < t + 10 : first < innerHeight * 0.6;
     const show = past && !root.classList.contains('open-menu');
     const line = t + bar.offsetHeight + 24;
-    // Çizgiyi geçen en alttaki satır; aynı satırdaki kartlardan ilki
-    let c = 0, best = -Infinity;
-    items.forEach((it, i) => { const y = Math.round(it.el.getBoundingClientRect().top); if (y <= Math.max(line + 40, innerHeight * 0.35) && y > best + 2) { best = y; c = i; } });
-    // Sayfa sonundaysa son bölüm
-    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) c = items.length - 1;
+    // Etkin bölüm ilerleme çubuklarıyla aynı okuma çizgisinden gelir
+    const olcum = ciz(t + bar.offsetHeight);
+    let c = olcum.c;
     if (Date.now() < lock) c = cur;
     const sonucta = !!res && getComputedStyle(sonuc!).position !== 'sticky' && sonuc!.getBoundingClientRect().top <= line + 60 && sonuc!.getBoundingClientRect().bottom > line;
-    const h = document.documentElement.scrollHeight - innerHeight, p = (h > 0 ? scrollY / h : 0).toFixed(4);
     return () => {
     const ust = `${t - 1}px`;
     if (bar.style.top !== ust) bar.style.top = ust;
@@ -163,14 +165,13 @@ export function subnav(): Clean {
       num.classList.remove('flip'); void num.offsetWidth; num.classList.add('flip');
       place();
     }
-    // İlerleme yalnız çizgiye yazılır (çubuğa yazılınca bütün bağlantıların stili her karede yenileniyordu)
-    degisken(prog, '--p', p);
+    olcum.yaz();
     };
   };
   const res = bar.querySelector<HTMLAnchorElement>('.sn-res');
-  // Üstte duran çubukların toplam yüksekliği: menü, bu şerit ve oynuyorsa dinleme satırı.
+  // Üstte duran çubukların toplam yüksekliği: menü ve bu şerit.
   // Başlıkların scroll-margin-top değeri de aynı sayıdan gelir (pages.css → --ust).
-  const ustler = () => (nav?.offsetHeight || 68) + bar.offsetHeight + (document.querySelector<HTMLElement>('.listen.on')?.offsetHeight || 0);
+  const ustler = () => (nav?.offsetHeight || 68) + bar.offsetHeight;
   const ustYaz = () => root.style.setProperty('--ust', `${ustler()}px`);
   ustYaz();
   const git = (el: HTMLElement) => {
@@ -194,7 +195,14 @@ export function subnav(): Clean {
     if (!a) return;
     e.preventDefault();
     const i = links.indexOf(a), el = items[i].el;
-    const y = git(el);
+    let y = git(el);
+    // Kısa bölümde sonu ortaya gelecek kadar aşağıda bırakılır; yoksa bir sonraki bölüm seçili görünürdü
+    const son = items[i + 1]?.el;
+    if (son) {
+      const boy = son.getBoundingClientRect().top - el.getBoundingClientRect().top;
+      const pay = okumaCizgisi(ustler()) - boy + 8 - (ustler() + 18);
+      if (boy > 0 && pay > 0) y -= pay;
+    }
     cur = i; lock = Date.now() + 900;
     links.forEach((l, j) => l.classList.toggle('on', j === i));
     num.textContent = `${String(i + 1).padStart(2, '0')}/${String(items.length).padStart(2, '0')}`;
@@ -207,8 +215,9 @@ export function subnav(): Clean {
   const off = kaydirinca(f, false);
   const rs = () => { iste(f); place(); ustYaz(); };
   addEventListener('resize', rs);
-  document.addEventListener('dinleme', ustYaz);
-  return () => { off(); removeEventListener('resize', rs); document.removeEventListener('dinleme', ustYaz); bar.remove(); root.classList.remove('has-sub', 'sub-on'); root.style.removeProperty('--ust'); };
+  const boy = new ResizeObserver(() => iste(f));
+  boy.observe(document.getElementById('main')!);
+  return () => { off(); boy.disconnect(); removeEventListener('resize', rs); bar.remove(); root.classList.remove('has-sub', 'sub-on'); root.style.removeProperty('--ust'); };
 }
 
 // ------------------------------------------------------------------ filtrelerde kayan seçim hapı

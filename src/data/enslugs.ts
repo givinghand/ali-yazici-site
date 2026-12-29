@@ -1,3 +1,4 @@
+import OTO from './otomatik.json' with { type: 'json' };
 // İngilizce yazıların adresleri: içerik dosyaları Türkçe adla tutulur (src/content/yazilar/en/<tr-ad>.md),
 // yayın adresi İngilizce anahtar kelimeyle verilir. Yeni bir İngilizce yazı eklenince buraya da eklenir;
 // eklenmezse Türkçe adla yayınlanır. Eski (Türkçe adlı) İngilizce adresler yeni adrese yönlendirilir.
@@ -62,6 +63,7 @@ export const EN_SLUG: Record<string, string> = {
   'mantolama-nasil-yapilir': 'external-wall-insulation-guide',
   'endustriyel-zemin-betonu': 'industrial-concrete-floor',
   'daire-teslim-alirken-kontrol-listesi': 'new-flat-handover-checklist',
+  ...Object.fromEntries((OTO.yazilar as { slug: string; en: string }[]).map((y) => [y.slug, y.en])),
 };
 const TR_SLUG: Record<string, string> = Object.fromEntries(Object.entries(EN_SLUG).map(([t, e]) => [e, t]));
 // İçerik kimliği (en/<tr-ad>) ya da Türkçe ad → İngilizce adres parçası

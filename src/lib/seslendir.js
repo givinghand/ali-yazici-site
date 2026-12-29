@@ -108,11 +108,14 @@ function en(s) {
   return t.replace(/\s?×\s?/g, ' times ').replace(/\s?÷\s?/g, ' divided by ').replace(/\s?±\s?/g, ' plus or minus ').replace(/\s?≥\s?/g, ' at least ').replace(/\s?≤\s?/g, ' at most ').replace(/\s=\s/g, ' equals ').replace(/\s\+\s/g, ' plus ').replace(/\s−\s/g, ' minus ').replace(/−(?=\d)/g, 'minus ').replace(/Σ/g, 'the sum of ');
 }
 
-export const seslendir = (s, dil = 'tr') => (dil.startsWith('tr') ? tr(s) : en(s)).replace(/\s+/g, ' ').replace(/\s([,.;:!?)])/g, '$1').trim();
+// Diğer dillerde sayı ve birimler olduğu gibi bırakılır: İngilizce karşılıklar başka dilde okunmaz
+export const seslendir = (s, dil = 'tr') => (dil.startsWith('tr') ? tr(s) : dil.startsWith('en') ? en(s) : s).replace(/\s+/g, ' ').replace(/\s([,.;:!?)])/g, '$1').trim();
 
 /** Tablonun tek cümlelik özeti: "Tabloda 3 satır var. Sütunlar: Zaman, Bekleyen, Süre." */
 export const tabloOzet = (baslik, satir, dil = 'tr') => {
   const b = baslik.filter(Boolean), tr = dil.startsWith('tr');
+  const d = { de: ['Tabellenzeilen', 'Spalten'], fr: ['Lignes du tableau', 'Colonnes'], es: ['Filas de la tabla', 'Columnas'], ar: ['عدد صفوف الجدول', 'الأعمدة'], ru: ['Строк в таблице', 'Столбцы'] }[dil.slice(0, 2)];
+  if (d) return `${d[0]}: ${satir}.${b.length ? ` ${d[1]}: ${b.join(', ')}.` : ''}`;
   if (!b.length) return tr ? `Burada ${satir} satırlık bir tablo var.` : `There is a table with ${satir} ${satir === 1 ? 'row' : 'rows'} here.`;
   const son = b.length > 1 ? `${b.slice(0, -1).join(', ')} ${tr ? 've' : 'and'} ${b.at(-1)}` : b[0];
   return tr ? `Tabloda ${satir} satır var ve şu bilgiler karşılaştırılıyor: ${son}.` : `The table has ${satir} ${satir === 1 ? 'row' : 'rows'} covering ${son}.`;

@@ -174,7 +174,7 @@ insaat-programlari: Tâche ; Logiciels courants ; Dessin ; AutoCAD, ZWCAD ; Maqu
 iskele: Montant ; Plateforme ; Amarrage ; Platine ; Échafaudage
 kule-vinc: Portée 30 m ; Contrepoids ; Flèche de grue ; Mât ; Moins de capacité|au bout ; Grue à tour
 metraj: Séjour 24,00 m² ; Poste ; Quantité ; Parquet ; Plinthe ; 19,00 m ; Périmètre 20,00 − porte 1,00 = 19,00 m|Mur 20 × 2,80 − porte et fenêtre 4,20 = 51,80 m² ; Métré
-pursantaj: Fluides ; Murs, enduit 14 % × fait à 50 % = 7 % ; 5 600 000 TL sur un marché de 80 000 000 ; Pondération des travaux
+pursantaj: Fluides ; Murs, enduit 14 % × fait à 50 % = 7 % ; 560 000 € sur un marché de 8 000 000 ; Pondération des travaux
 yesil-defter: Poste ; Précédent ; Cette période ; Béton C30 ; La période vient de l’attachement, le total va à la situation ; Registre des quantités
 atasman: ATTACHEMENT N° : 14 ; Bloc B, 2e étage|Axe : C / 3–4|16,80 − 2,20|= 14,60 m² ; Entrepreneur ; Attachement
 taseron: Maître d’ouvrage ; client ; Entreprise générale ; entrepreneur ; Coffrage, acier ; sous-traitant ; Contrat principal ; Sous-traité ; L’entreprise générale répond devant le maître d’ouvrage ; Sous-traitant
@@ -199,7 +199,7 @@ yapi-yaklasik-birim-maliyeti: III ; IV ; Classe de bâtiment ; Coût unitaire ; 
 5d-bim: maquette ; délai ; coût ; Le modèle change, métré et budget suivent ; BIM 5D
 deger-muhendisligi: entretien et exploitation ; investissement initial ; Moins cher à l’achat, parfois plus cher au total ; Ingénierie de la valeur
 ek-is: Objet du marché ; Ordre écrit ; Prix ; Accord ; Exécution ; Un travail fait sans accord est difficile à faire payer ; Travaux supplémentaires
-hakedis: À ce jour ; Précédent ; Cette période 1 100 000 ; Montant brut ; les retenues viennent après ; Situation de travaux
+hakedis: À ce jour ; Précédent ; Cette période 33 000 ; Montant brut ; les retenues viennent après ; Situation de travaux
 kumulatif: Orange : cette période ; Gris : total précédent ; Situation n° ; Situation cumulée
 fiyat-farki: Mois de base ; Mois des travaux ; Écart ; Situation de travaux ; Si l’indice baisse, l’écart peut être négatif ; Révision de prix
 yi-ufe: Producteur ; Marché intérieur ; prix de vente ; La révision divise les indices de 2 mois ; Indice des prix à la production

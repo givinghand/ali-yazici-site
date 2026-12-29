@@ -29,6 +29,11 @@ const S: Record<string, string[]> = {
   'CBRT rate: {a}': ['Kurs der Zentralbank: {a}', 'Cours de la banque centrale : {a}', 'Cambio del banco central: {a}', 'سعر البنك المركزي: {a}', 'Курс центрального банка: {a}'],
   'CPI: {a}': ['VPI: {a}', 'IPC : {a}', 'IPC: {a}', 'مؤشر أسعار المستهلك: {a}', 'ИПЦ: {a}'],
   'D-PPI sub-indices: {a}': ['Yİ-ÜFE-Teilindizes: {a}', 'Sous-indices Yİ-ÜFE : {a}', 'Subíndices Yİ-ÜFE: {a}', 'مؤشرات Yİ-ÜFE الفرعية: {a}', 'Субиндексы Yİ-ÜFE: {a}'],
+  'Completed': ['Geschafft', 'Terminé', 'Completado', 'اكتمل', 'Прочитано'],
+  '{a} of {b} opened': ['{a} von {b} geöffnet', '{a} sur {b} ouvertes', '{a} de {b} abiertas', 'تم فتح {a} من {b}', 'Открыто {a} из {b}'],
+  'Open all': ['Alle öffnen', 'Tout ouvrir', 'Abrir todo', 'فتح الكل', 'Открыть все'],
+  'Close all': ['Alle schließen', 'Tout fermer', 'Cerrar todo', 'إغلاق الكل', 'Закрыть все'],
+  'Posts you have completed on this device: {a}': ['Auf diesem Gerät zu Ende gelesene Beiträge: {a}', 'Articles terminés sur cet appareil : {a}', 'Artículos terminados en este dispositivo: {a}', 'المقالات التي أكملتها على هذا الجهاز: {a}', 'Статей дочитано на этом устройстве: {a}'],
   Done: ['Fertig', 'Terminé', 'Terminado', 'انتهى', 'Готово'],
   'Where you left off: ': ['Zuletzt gelesen: ', 'Vous en étiez à : ', 'Se quedó en: ', 'توقفت عند: ', 'Вы остановились здесь: '],
 };

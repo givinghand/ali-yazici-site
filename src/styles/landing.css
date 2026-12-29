@@ -331,3 +331,4 @@ a.lt-card:hover { border-color: rgba(95, 224, 211, .55); background: rgba(255, 2
 .lx-orn a { padding: 10px 16px 10px 14px; border-radius: 0 12px 12px 0; background: light-dark(#f4f7fa, rgba(255, 255, 255, .06)) !important; color: light-dark(#34424f, #c4d5e6) }
 [dir=rtl] .lx-orn a { border-radius: 12px 0 0 12px }
 .lx-orn b { color: light-dark(#0e2c4a, #fff) }
+.lx-kim { margin-top: 18px; color: var(--ink-2); font-size: 15px }

@@ -62,4 +62,41 @@ function gorseller(html: string, lang: Lang) {
     });
 }
 
+// Yazılardaki "Sık sorulan sorular" açılır soru olur, "Sık yapılan hatalar" maddeleri dokununca açılan kart olur.
+// Metin Markdown'daki gibi kalır; yalnız sarmalayıcı eklenir.
+const SSS = /^(Sık sorulan sorular|Frequently asked questions|Häufige Fragen|Questions fréquentes|Preguntas frecuentes|أسئلة شائعة|Частые вопросы)$/;
+const HATA = /^(Sık yapılan hatalar|Common mistakes|Häufige Fehler|Erreurs courantes|Errores habituales|أخطاء شائعة|Частые ошибки)$/;
+
+// Soru: kalın paragraf başı, soru işaretiyle biter (içinde sözlük bağlantısı olabilir)
+const SORU = /^<p><strong>((?:(?!<\/strong>)[\s\S])*?[?？؟])<\/strong>\s*([\s\S]*?)<\/p>([\s\S]*)$/;
+function sorular(ic: string) {
+  const parca = ic.split(/(?=<p><strong>)/);
+  let out = parca.shift()!, liste = '';
+  const kapat = () => (liste ? `<div class="ac-grup sss">${liste}</div>` : '');
+  for (let i = 0; i < parca.length; i++) {
+    const x = parca[i].match(SORU);
+    if (!x) return out + kapat() + parca.slice(i).join('');
+    let [, soru, cevap, kalan] = x;
+    const sonraki = SORU.test(parca[i + 1] || '');
+    // Sorudan sonraki paragraflar, ardından yeni soru geliyorsa aynı cevaba aittir; son sorudan sonrakiler açıkta kalır
+    let ek = '';
+    if (sonraki) { ek = kalan; kalan = ''; }
+    liste += `<details><summary>${soru}</summary><div>${cevap.trim() ? `<p>${cevap}</p>` : ''}${ek}</div></details>`;
+    if (!sonraki) return out + kapat() + kalan + parca.slice(i + 1).join('');
+  }
+  return out + kapat();
+}
+// Her maddenin açıklaması varsa açılır kart, yoksa "kontrol ettim" diye işaretlenen kart
+function hatalar(ic: string) {
+  return ic.replace(/<(ol|ul)>([\s\S]*?)<\/\1>/, (liste, _t: string, li: string) => {
+    const m = [...li.matchAll(/<li>\s*(?:<p>)?([\s\S]*?)(?:<\/p>)?\s*<\/li>/g)].map((x) => x[1].trim());
+    if (!m.length || m.length !== (li.match(/<li[\s>]/g) || []).length || /<(ul|ol|li)[\s>]/.test(m.join())) return liste;
+    const ayir = m.map((t) => t.match(/^<strong>([\s\S]*?)<\/strong>\s*([\s\S]+)$/) || t.match(/^([^<]{12,}?[.!?؟])\s+([\s\S]+)$/));
+    if (ayir.every(Boolean)) return `<ol class="ac-grup hatalar">${ayir.map((x) => `<li><details><summary><strong>${x![1]}</strong></summary> <div>${x![2]}</div></details></li>`).join('')}</ol>`;
+    return `<ol class="ac-grup hatalar isaretli">${m.map((t) => `<li><label><input type="checkbox"><span>${t}</span></label></li>`).join('')}</ol>`;
+  });
+}
+export const acilirlar = (html: string) => html.replace(/(<h2[^>]*>([^<]*)<\/h2>)([\s\S]*?)(?=<h2[\s>]|$)/g, (p, h2: string, ad: string, ic: string) =>
+  SSS.test(ad.trim()) ? h2 + sorular(ic) : HATA.test(ad.trim()) ? h2 + hatalar(ic) : p);
+
 export const govde = (html: string, lang: Lang) => semalar(tablolar(gorseller(html, lang), lang), lang);

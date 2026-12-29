@@ -3,7 +3,7 @@
 export const NAME = 'Ali K. Yazıcı';
 export const FULL_NAME = 'Ali Kasım Yazıcı';
 export const NAME_VARIANTS = [
-  'Ali K. Yazıcı', 'Ali K Yazıcı', 'Ali Yazıcı', 'A. K. Yazıcı',
+  'Ali K. Yazıcı', 'Ali K Yazıcı', 'Ali Yazıcı', 'A. K. Yazıcı', 'Ali Kasım', 'Ali K.',
   'Ali Kasim Yazici', 'Ali K. Yazici', 'Ali K Yazici', 'Ali Yazici',
 ];
 // Fotoğraf: yapısal veride kişi görseli (kare) ve Hakkımda'daki portre

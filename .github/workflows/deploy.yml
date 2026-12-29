@@ -6,7 +6,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: [Piyasa verisi, Haftalık SEO]
+    workflows: [Piyasa verisi, Haftalık içerik, Haftalık SEO, Seslendirme]
     types: [completed]
     branches: [main]
   workflow_dispatch:
@@ -18,7 +18,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  # Atlanacak tetiklemeler ayrı grupta: bekleyen gerçek yayını düşürmesin
+  group: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.conclusion != 'success' && format('atla-{0}', github.run_id) || 'pages' }}
   cancel-in-progress: false
 
 jobs:
@@ -44,6 +45,8 @@ jobs:
         continue-on-error: true
       - run: npm run build
         env:
+          # Sesli okuma dosyaları burada (Seslendirme iş akışı yükler); dosyası olmayan sayfayı cihaz sesi okur
+          PUBLIC_SES: https://huggingface.co/datasets/asdada12367/ses-dosyalari/resolve/main
           SITE_URL: ${{ steps.pages.outputs.origin }}
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
           GOATCOUNTER: ${{ vars.GOATCOUNTER }}
@@ -86,3 +89,21 @@ jobs:
               console.log("IndexNow", r.status, urls.length, "adres");
             })();
           '
+
+  # Yayından sonra gerçek adres dışarıdan denetlenir: biri açılmazsa iş akışı hata verir (GitHub e-posta gönderir).
+  canli:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Canlı adres denetimi
+        run: |
+          fail=0
+          for ua in 'Mozilla/5.0' 'ChatGPT-User/1.0' 'OAI-SearchBot/1.0'; do
+            for u in https://alikyazici.com/ https://www.alikyazici.com/ http://alikyazici.com/ https://alikyazici.com/robots.txt https://alikyazici.com/sitemap-index.xml; do
+              code=$(curl -s -L -A "$ua" --retry 4 --retry-delay 15 --retry-all-errors -m 30 -o /dev/null -w '%{http_code}' "$u")
+              echo "$code $ua $u"
+              [ "$code" = 200 ] || { echo "::error::$u açılmadı ($ua): $code"; fail=1; }
+            done
+          done
+          exit $fail

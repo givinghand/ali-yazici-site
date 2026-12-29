@@ -12,7 +12,7 @@ import { tools, toolStatus, toolText } from '../data/tools';
 import { TERMS } from '../data/sozluk';
 import { GENEL } from '../data/genel';
 import { SABLONLAR, sablonText } from '../data/sablonlar';
-import { tt, href, type Lang } from '../i18n';
+import { tt, href, about, type Lang } from '../i18n';
 import { yazim } from '../lib/yazim';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
@@ -63,7 +63,7 @@ const ihtiyac = [
     l: ['hakedis-icmal-sablonu', 'gunluk-santiye-raporu-sablonu', 'metraj-cetveli-sablonu', 'nakit-akisi-s-egrisi-sablonu'].map((x) => SABLONLAR.find((y) => sabAd(y) === x)!).map((x) => ({ s: '', h: sabHref(x), n: sablonText(x, lang)[0], g: '.xlsx' })),
     go: [rh('/sablonlar'), T('Tüm şablonlar', 'All templates')] },
   { k: 'konu', b: T('Bir konuyu öğrenmek istiyorum', 'I want to learn a topic'), t: T('Konularına göre yazılar', 'Posts by topic'),
-    l: dizin(HEPSI, posts, lang).map((x) => ({ s: '', h: x.h, n: x.ad, g: String(x.n) })),
+    l: dizin(HEPSI, posts, lang).flatMap((x) => [{ s: '', h: x.h, n: x.ad, g: String(x.n) }, ...x.alt.filter((a) => ['hakedis', 'metraj', 'betonarme', 'yalitim'].includes(a.id)).map((a) => ({ s: '', h: `${x.h}/#${a.id}`, n: a.ad, g: String(a.n) }))]),
     go: [rh('/yazilar'), T('Tüm yazılar', 'All posts')] },
 ];
 ---
@@ -126,6 +126,7 @@ const ihtiyac = [
     <nav class="lx-dizin" aria-label={T('Bölümler', 'Sections')}>
       {bolum.map((x) => <a href={x.h}><b>{x.k}</b><span>{x.stat[0]} {x.stat[1]}</span></a>)}
     </nav>
+    <p class="lx-kim">{T('Bu siteyi inşaat mühendisi Ali Kasım Yazıcı (Ali K. Yazıcı) hazırlıyor.', 'This site is written by Ali Kasım Yazıcı (Ali K. Yazıcı), a civil engineer.')} <a class="link" href={about(lang)}>{T('Hakkımda', 'About')} →</a></p>
   </section>
 
   <!-- Güncel: son yazılar, duyurular ve son yayın -->
@@ -206,7 +207,7 @@ const ihtiyac = [
   </section>
 
   <section class="wrap lx-son-bant">
-    <a class="lx-end rv" href={konuYol(HEPSI.find((x) => x.id === 'teknik-ofis')!, lang)}>
+    <a class="lx-end rv" href={konuYol(HEPSI.find((x) => x.id === 'proje')!, lang)}>
       <span class="lx-end-k">{T('Yeni başlıyorsanız', 'New to this?')}</span>
       <span class="lx-end-t">{T('Teknik ofis ne iş yapar, metraj nasıl çıkarılır, hakediş nasıl hazırlanır? Bu yazılarla başlayabilirsiniz.', 'What does the technical office do, and how are take-offs and payments prepared? These posts are a good place to start.')}</span>
       <span class="btn red">{T('Yazıları aç', 'Open the posts')} <span class="ar">→</span></span>

@@ -11,12 +11,16 @@ const GC = (process.env.GOATCOUNTER || '').trim().toLowerCase();
 if (GC && !/^[a-z0-9-]{2,40}$/.test(GC)) throw new Error('GOATCOUNTER geçersiz: yalnızca hesap kodu girin');
 const GC_HOST = GC ? `https://${GC}.goatcounter.com` : '';
 // Yalnızca yönlendirme yapan (noindex) sayfalar site haritasına girmez
-const OLD_EN = [...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'([a-z0-9-]+)': '([a-z0-9-]+)'/g)].filter((m) => m[1] !== m[2]).map((m) => `/en/posts/${m[1]}/`);
+const OLD_EN = [...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'([a-z0-9-]+)': '([a-z0-9-]+)'/g)].filter((m) => m[1] !== m[2]).map((m) => `/en/posts/${m[1]}/`)
+  .concat(JSON.parse(fs.readFileSync('./src/data/otomatik.json', 'utf8')).yazilar.filter((y) => y.slug !== y.en).map((y) => `/en/posts/${y.slug}/`));
 // Yönlendirme sayfaları (Redirect bileşeni kullanan statik dosyalar): dosya adı adresin son parçasıdır
 const REDIR_SLUGS = [...new Set(fs.globSync ? fs.globSync('src/pages/**/*.astro').filter((f) => !/\[/.test(f.split('/').pop()) && fs.readFileSync(f, 'utf8').includes('<Redirect')).map((f) => '/' + f.split('/').pop().replace('.astro', '') + '/') : [])];
 const REDIRECTS = ['/projeler/', ...OLD_EN, ...REDIR_SLUGS];
+// Kaldırılan yazı kategorilerinin eski adresleri (kategoriler.ts → ESKI_KONU) de yönlendirmedir
+const ESKI_KONU_YOL = /\/(yazilar\/konu|posts\/topic)\/(teknik-ofis-proje-yonetimi|technical-office-project-management|santiye|construction-site|betonarme|reinforced-concrete|celik-yapi|steel-structures|asrs|konut|residential|endustriyel|industrial)\/$/;
 // Site haritasında yazıların son değişiklik tarihi (updated, yoksa date): arama motorları güncellenen sayfayı önce tarar
 const EN_MAP = Object.fromEntries([...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'([a-z0-9-]+)': '([a-z0-9-]+)'/g)].map((m) => [m[1], m[2]]));
+for (const y of JSON.parse(fs.readFileSync('./src/data/otomatik.json', 'utf8')).yazilar) EN_MAP[y.slug] = y.en;
 const LASTMOD = {};
 // Dil karşılıkları derlenen sayfanın kendi hreflang etiketlerinden okunur; site haritası ile sayfa hep aynı kalır
 const dilKarsiliklari = (url) => {
@@ -42,8 +46,13 @@ for (const [u, d] of Object.entries(GUNCEL.araclar)) for (const p of [u, GUNCEL.
 // Metni güncellenen terim sayfaları (7 dil)
 for (const p of [...GUNCEL.terimler.tr.map((x) => `/sozluk/${x}/`), ...['en', 'de', 'fr', 'es', 'ar', 'ru'].flatMap((d) => GUNCEL.terimler.adlar.map((x) => `/${d}/glossary/${x}/`))]) LASTMOD[SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + p] = new Date(GUNCEL.terimler.tarih).toISOString();
 
+// Haftalık arama taramasının güncellediği sayfalar
+for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync('./src/data/seo-ek.json', 'utf8')))) if (v.changed) LASTMOD[SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + k.replace(/\/?$/, '/')] = new Date(v.changed).toISOString();
+
 // Terim, şablon, maliyet ve endeks alt sayfaları bağlı oldukları bölümün tarihini alır
 const altGuncel = (u) => { const k = Object.keys(LASTMOD).filter((x) => x.startsWith('http') && u.startsWith(x)).sort((a, b) => b.length - a.length)[0]; return k ? LASTMOD[k] : undefined; };
+
+const SES_HOST = 'https://huggingface.co https://*.huggingface.co https://*.hf.co';
 
 export default defineConfig({
   site: SITE,
@@ -58,7 +67,7 @@ export default defineConfig({
       console.warn(`i18n: ${m.length} eksik/eskimiş çeviri (İngilizce gösteriliyor)`);
       if (process.env.I18N_REPORT) fs.writeFileSync('i18n-eksik.txt', m.sort().join('\n') + '\n');
     } },
-  }, sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)), serialize: (item) => { const k = Object.keys(LASTMOD).find((u) => (u.startsWith('http') ? item.url === u : item.url.endsWith(u))); if (k) item.lastmod = LASTMOD[k]; else item.lastmod = altGuncel(item.url); const l = dilKarsiliklari(item.url); if (l.length > 1) item.links = l; return item; } })],
+  }, sitemap({ filter: (p) => !p.includes('/cv/') && !p.includes('/og/') && !REDIRECTS.some((r) => p.endsWith(r)) && !ESKI_KONU_YOL.test(p), serialize: (item) => { const k = Object.keys(LASTMOD).find((u) => (u.startsWith('http') ? item.url === u : item.url.endsWith(u))); if (k) item.lastmod = LASTMOD[k]; else item.lastmod = altGuncel(item.url); const l = dilKarsiliklari(item.url); if (l.length > 1) item.links = l; return item; } })],
   // Yazı tipleri CSS'e gömülmez: güvenlik politikası (font-src 'self') data: adresli yazı tipini engeller
   vite: { build: { assetsInlineLimit: (f) => (f.endsWith('.woff2') ? false : undefined) }, define: { 'import.meta.env.PUBLIC_GOATCOUNTER': JSON.stringify(GC) } },
   markdown: { shikiConfig: { theme: 'github-dark-dimmed' } },
@@ -70,7 +79,9 @@ export default defineConfig({
         "default-src 'self'",
         `img-src 'self' data:${GC ? ' ' + GC_HOST : ''}`,
         "font-src 'self'",
-        `connect-src 'self' https://open.er-api.com${GC ? ' ' + GC_HOST : ''}`,
+        // Sesli okuma dosyaları Hugging Face'ten gelir (dosyalar *.hf.co adreslerine yönlenir)
+        `connect-src 'self' https://open.er-api.com ${SES_HOST}${GC ? ' ' + GC_HOST : ''}`,
+        `media-src 'self' ${SES_HOST}`,
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self' mailto:",

@@ -1,0 +1,542 @@
+# key|type|text
+slump|T|Indiquez la consistance à la commande et ne la corrigez jamais à l’eau sur chantier. Une toupie refusée ou faible coûte plus que le béton lui-même avec carottage, réparation et attente.
+slump|O|Notez l’affaissement avec le numéro du bon de livraison sur la fiche de coulage. Si une éprouvette échoue, la fiche dit quelle toupie est allée dans quel élément.
+yaklasik-maliyet|T|Cherchez l’économie dans les 10 postes les plus chers. 3 % gagnés sur eux valent plus que des remises sur des centaines de petites lignes.
+yaklasik-maliyet|O|Remettez l’estimation avec une page d’hypothèses. Date des prix, taux de change et exclusions écrits, le débat dans 6 mois tient en 1 page.
+kesif|T|Traquez les lignes en double. Le même ouvrage en gros œuvre et en second œuvre est l’économie la plus facile à trouver.
+kesif|O|Liez chaque quantité à un numéro de plan et à son indice. À la révision, vous ne remesurez que les lignes concernées.
+mukayeseli-kesif|T|Présentez ensemble plus et moins-values. Qui oublie les travaux supprimés continue de les payer.
+mukayeseli-kesif|O|Ajoutez à chaque modification un ordre, un constat ou un numéro de plan. Une ligne sans preuve est la première supprimée.
+boq|T|Ne chiffrez pas les 5 plus grosses quantités sans les métrer vous-même. Savoir avant l’offre si l’erreur vous avantage change la stratégie.
+boq|O|Joignez à l’offre la liste des questions et des hypothèses. Une désignation floue devient un litige après signature.
+birim-fiyat-sozlesme|T|Négociez surtout les prix des postes dont la quantité risque de varier. À total égal, le bon prix unitaire fait la différence quand le marché grossit.
+birim-fiyat-sozlesme|O|Écrivez la règle de métré au contrat : déductions, chutes et recouvrements sont-ils payés ? Sans règle, chaque situation se renégocie.
+goturu-bedel|T|Fermez les trous de périmètre avant de signer. Chaque « c’était compris ? » tardif se tranche quand vous êtes le plus faible.
+goturu-bedel|O|Annexez la liste des plans avec leurs indices. Le périmètre du forfait, c’est ce qui figure sur ces plans.
+fidic|T|Inscrivez au calendrier tout événement ouvrant droit à délai ou coût. Une notification de 2 pages à temps vaut mieux qu’un gros mémoire tardif.
+fidic|O|Résumez côte à côte conditions particulières et générales. L’équipe chantier y lit les délais modifiés.
+jv|T|Achetez les fournitures communes en une seule consultation. Plus de volume en acier, béton et échafaudage fait baisser le prix.
+jv|O|Écrivez la répartition du travail poste par poste. Des titres comme « gros œuvre » laissent les interfaces sans responsable.
+teminat|T|Faites réduire la caution avec l’avancement. Si le contrat le permet, chaque réception diminue la commission et libère votre plafond bancaire.
+teminat|O|Tenez les cautions dans un tableau : échéance, montant, banque, mainlevée. Une caution oubliée continue de coûter.
+ara-yuz|T|Faites poser réservations et ancrages avant bétonnage. Carotter après coûte machine, reprise et délai.
+ara-yuz|O|Nommez un seul responsable par ligne de la matrice d’interfaces. Un travail à 2 noms n’appartient à personne.
+metraj|T|Détaillez les métrés d’acier, de béton et de coffrage par zone. Vous voyez alors d’où viennent surcommande et chutes.
+metraj|O|Écrivez la règle de métré en première page. Deux résultats différents viennent souvent de la règle, pas du calcul.
+poz|T|Ne chiffrez pas le même ouvrage sous 2 articles. Si vous comptez la version lourde et posez la légère, vous perdez à chaque mètre.
+poz|O|Notez à côté du numéro les mots clés : transport, pompe, déchargement inclus ou non. La comparaison prend alors un sens.
+birim-fiyat-analizi|T|Actualisez la main-d’œuvre du sous-détail avec vos propres rendements. Une offre aux ratios du livre laisse de l’argent ou perd l’appel.
+birim-fiyat-analizi|O|Séparez matériaux, main-d’œuvre et matériel. Un prix change : vous mettez à jour une ligne.
+verim|T|Éviter l’attente coûte moins qu’ajouter des ouvriers. Grue, matériaux et plans prêts, la même équipe produit bien plus.
+verim|O|Notez le rendement en heures par m² ou m³. L’effectif seul ne se compare pas et ces ratios servent aux offres.
+fire|T|Piégez les chutes à la commande. Un calepinage aux modules réduit les déchets de carrelage, plaque et acier.
+fire|O|Comparez chaque mois la quantité théorique à la livrée. Cherchez l’écart le mois même, pas au décompte final.
+yapi-yaklasik-birim-maliyeti|T|Utilisez ce chiffre pour les taxes et le contrôle, pas pour l’offre. Votre propre métré peut s’en écarter beaucoup.
+yapi-yaklasik-birim-maliyeti|O|Indiquez l’année de la publication et la classe du bâtiment en tête de calcul.
+5d-bim|T|Réglez les conflits dans la maquette. Un percement cassé ou un réseau déplacé coûte bien plus qu’une heure de correction.
+5d-bim|O|Codez les objets de la maquette par article. Sans code, le volume ne rejoint aucune ligne d’estimation.
+deger-muhendisligi|T|Proposez la solution moins chère à fonction égale avant la fin des études. Plancher, façade et fondation pèsent plus que toutes les remises de finition.
+deger-muhendisligi|O|Présentez chaque proposition sur 1 page : coût, délai, exploitation. Le maître d’ouvrage veut voir la qualité préservée.
+ek-is|T|Chiffrez le travail supplémentaire avant de le commencer. Après, le rapport de force s’inverse et la quantité se prouve mal.
+ek-is|O|Numérotez chaque avenant et gardez ordre, photos, métré et prix ensemble.
+is-artisi|T|Suivez les hausses chaque mois. Voir la limite tôt permet de parler budget avant l’arrêt.
+is-artisi|O|Présentez le taux de hausse avec le montant du marché et les avenants validés.
+hakedis|T|Ne tardez pas à présenter la situation. Chaque jour, vous financez matériaux et main-d’œuvre.
+hakedis|O|Montez le dossier avec métrés, photos et récapitulatif dans le même ordre. Facile à vérifier, plus vite validé.
+pursantaj|T|Pondérez selon les coûts réels. Qui paie trop tôt finit avec un sous-traitant à sec.
+pursantaj|O|Gardez le tableau des pondérations avec l’analyse des coûts pour justifier chaque taux.
+avans|T|Liez l’avance aux achats. Acheter tôt un matériau qui monte peut rapporter plus que l’avance.
+avans|O|Montrez le remboursement de l’avance sur une ligne avec le solde restant.
+kumulatif|T|Le suivi cumulé détecte le double paiement. Un ouvrage saisi 2 fois saute aux yeux quand le total dépasse le marché.
+kumulatif|O|Le montant du mois est le cumul moins le déjà payé ; une saisie manuelle cache les erreurs.
+atasman|T|Mesurez et faites signer le jour même ce qui va être caché. Chaque mètre non prouvé est un travail non payé.
+atasman|O|Inscrivez le numéro d’attachement sur la ligne de situation pour remonter jusqu’au terrain.
+yesil-defter|T|Comparez les quantités saisies aux commandes et livraisons. L’écart est une chute ou un double comptage.
+yesil-defter|O|Chaque ligne doit porter axe, étage et feuille ; une quantité sans adresse n’est pas vérifiable.
+fiyat-farki|T|Commandez tôt les intrants qui pèsent dans l’indice. Pour les matériaux en hausse, stock et délai comptent plus que la formule.
+fiyat-farki|O|Inscrivez le mois de base prévu au contrat en tête de fichier ; une erreur fausse toutes les situations.
+yi-ufe|T|Défendez le sous-indice qui représente vraiment l’ouvrage. Un indice général peut rester loin derrière sur un travail lourd en acier.
+yi-ufe|O|Joignez la date et la version du tableau d’indices utilisé.
+kesinti|T|Prévenez les retenues à la source. Un document manquant ou une caution tardive crée un problème de trésorerie sans lien avec la qualité.
+kesinti|O|Listez chaque retenue avec sa base et sa condition de restitution.
+kdv-tevkifati|T|Vérifiez le taux avant de facturer. Corriger une facture retarde le paiement de semaines.
+kdv-tevkifati|O|Ajoutez au contrat le taux de retenue et l’intitulé de l’ouvrage.
+kesin-hesap|T|Clôturez le décompte au fil de l’eau. Dans un dossier laissé à la fin, les oublis sont pour vous.
+kesin-hesap|O|Marquez « clos » les postes convenus aux situations ; seuls les ouverts se discutent à la fin.
+gecici-kabul|T|Dressez et levez vos réserves avant la réception. Faire revenir une équipe coûte le double.
+gecici-kabul|O|Ouvrez la liste des documents à remettre dès le premier mois.
+is-programi|T|Planifiez coffrage et matériel par rotation. Réutiliser un jeu coûte moins qu’en louer plusieurs.
+is-programi|O|Figez le planning de référence et mesurez le retard par rapport à lui.
+wbs|T|Alignez les lots sur les contrats de sous-traitance. Les doublons ou oublis apparaissent dans la liste.
+wbs|O|Gardez le même code pour le lot et le coût : planning et budget parlent la même langue.
+kritik-yol|T|Ne dépensez pour accélérer que sur le chemin critique. Ailleurs, les heures sup n’avancent pas la livraison.
+kritik-yol|O|Notez à chaque mise à jour si le chemin critique a changé.
+bolluk|T|Utilisez les marges pour lisser les ressources. Une charge régulière coûte moins que des locations de pointe.
+bolluk|O|Distinguez marge totale et libre ; ne promettez aux sous-traitants que sur la libre.
+sure-uzatimi|T|Lisez la prolongation de délai aussi en coût. Les frais de chantier courent chaque jour ; un retard non prouvé est pour vous.
+sure-uzatimi|O|Montrez l’effet sur le planning avec un avant et un après.
+s-egrisi|T|Des dépenses sous le plan ne sont pas une bonne nouvelle. Cherchez la cause : elle revient en coûts d’accélération.
+s-egrisi|O|Tracez prévu, réel et acquis sur un même graphique mensuel.
+nakit-akisi|T|Alignez les délais de paiement sur les encaissements. Payer à 30 jours et encaisser à 60, c’est financer à crédit.
+nakit-akisi|O|Gardez dates de présentation, validation et paiement dans des colonnes séparées.
+evm|T|Agissez le mois où le CPI passe sous 1. À 20 % d’avancement, on peut encore changer méthode et achats.
+evm|O|Mesurez la valeur acquise par l’avancement physique, pas par la dépense.
+cpi-spi|T|Ouvrez le lot au CPI faible poste par poste. Le problème tient souvent à 2 ou 3 lignes.
+cpi-spi|O|Présentez les indices par sous-traitant et par lot.
+look-ahead|T|Appelez les matériaux des semaines avant. Une commande urgente se paie sans négociation.
+look-ahead|O|Ajoutez les colonnes plan, matériau, équipe et matériel prêts.
+teknik-ofis|T|La plus grande valeur du bureau est d’arrêter un mauvais plan. Une dalle coulée sur un ancien indice coûte plus qu’un mois d’ingénieur.
+teknik-ofis|O|Tenez plans, demandes d’information et validations dans un seul registre.
+taseron|T|Comparez les offres à périmètre égal, pas au prix le plus bas. Transport, déchargement, nettoyage et chutes changent le classement.
+taseron|O|Annexez règle de métré, conditions de paiement et retenues au contrat.
+yaptirim-merdiveni|T|Avertir tôt coûte moins que résilier. Remplacer une équipe partie, c’est du temps et un prix plus élevé.
+yaptirim-merdiveni|O|Consignez chaque étape par courrier daté ; c’est vérifié en cas de résiliation.
+rfi|T|Écrivez le doute avant de réaliser. Personne n’assume un travail fait sur une question restée sans réponse.
+rfi|O|Relisez chaque semaine les demandes ouvertes par ancienneté.
+revizyon|T|À chaque indice, vérifiez les commandes. Modifier avant fabrication coûte moins que retourner la marchandise.
+revizyon|O|Ne diffusez aucun plan sans nuage de révision et note.
+cde|T|Une source unique évite de construire sur un mauvais indice, souvent synonyme de démolition.
+cde|O|Travaillez par statut plutôt que par dossiers : brouillon, en visa, diffusé, annulé.
+mobilizasyon|T|Comparez location et achat des bungalows, échafaudages et engins selon la durée. Un matériau déplacé 2 fois se paie 2 fois.
+mobilizasyon|O|Dessinez stockage, grue et accès phase par phase.
+eksik-kusur|T|Attrapez le défaut au premier étage et corrigez la méthode. Sur 10 étages, le coût est multiplié par 10.
+eksik-kusur|O|Chaque défaut reçoit photo, lieu, responsable et date de levée.
+santiye-sefi|T|La planification du matin est un rendement gratuit. Une équipe qui sait quoi faire attend moins.
+santiye-sefi|O|Transformez les consignes verbales en journal et en écrit le jour même.
+gunluk-rapor|T|Rédigez le rapport comme une pièce de réclamation. Attentes et retards notés prouvent délais et surcoûts.
+gunluk-rapor|O|Reliez effectifs, ouvrages et zones : le rendement en sort.
+paspayi|T|Économiser des cales coûte cher. Réparer une armature apparente dépasse de loin leur prix total.
+paspayi|O|Affichez un tableau des enrobages par élément.
+kur|T|La cure est l’investissement le moins cher en résistance. Fissures et reprises coûtent bien plus que l’eau et les bâches.
+kur|O|Notez début et durée de cure au registre de coulage.
+dokum-onayi|T|Repérez chaque insert avant validation. Casser pour un tube oublié coûte argent et jours.
+dokum-onayi|O|Divisez la fiche en ferraillage, coffrage, réseaux et topographie, avec 4 visas.
+soguk-derz|T|Accordez la cadence de coulage aux toupies. Réparer une reprise non prévue coûte plus qu’une pompe de secours.
+soguk-derz|O|Indiquez la reprise prévue sur le plan et faites-la valider.
+capa|T|Une correction sans cause racine se repaie chaque mois. La liste des défauts répétés est la plus rentable.
+capa|O|Vérifiez l’efficacité de chaque action après un délai avant de la clore.
+as-built|T|Des plans à jour évitent de casser pour chercher. Chaque mur ouvert est une facture de plus.
+as-built|O|Reportez la modification le jour même ; on ne redessine pas de mémoire.
+imalat-projesi|T|Optimisez la liste de débit avant de couper. Un bon imbriquement réduit la quantité commandée.
+imalat-projesi|O|Ne fabriquez pas sans plan d’atelier validé ; relevez sur place.
+asrs|T|Le plus gros gain est dans les paramètres de conception. Allées, hauteur et vitesse selon le cycle requis évitent des machines en trop.
+asrs|O|Comparez les offres avec mêmes palettes, cycles et heures.
+stacker-crane|T|Calculez les cycles pour la pointe, pas au-delà. Une machine en trop se repaie chaque année en capital, rails et maintenance.
+stacker-crane|O|Définissez au contrat les conditions d’essai : charge, distance et temps.
+raf-tasiyicili|T|Faire porter le bâtiment par le rack allège le gros œuvre. Décidé tard, on paie 2 charpentes.
+raf-tasiyicili|O|Demandez au fournisseur les charges de vent et de séisme avec note de calcul.
+selektif-raf|T|Choisissez la largeur d’allée selon le chariot. L’allée étroite gagne en capacité, mais comptez machine et planéité.
+selektif-raf|O|Classez l’étiquette de charge vérifiée par rapport au calcul.
+shuttle|T|Les canaux profonds ne paient que avec beaucoup de palettes par référence. Plus de références, et les vides mangent le gain.
+shuttle|O|Choisissez la profondeur d’après un tableau de palettes par référence.
+en-15512|T|Le calcul selon la norme élimine aussi l’acier en trop. Un profil plus léger réduit le tonnage.
+en-15512|O|Demandez par écrit quelle édition a servi.
+fem-9851|T|Faites calculer les cycles avec la même méthode. Des chiffres différents rendent une machine « nécessaire ».
+fem-9851|O|Montrez vitesses, accélérations et points de référence dans un tableau d’hypothèses.
+beton|T|Une classe plus forte que prévu, c’est de l’argent perdu à chaque m³. Trop faible, ce sont carottages et renforts ; commandez la classe du plan.
+beton-kusurlari|T|Réparer des nids de cailloux coûte bien plus que bien couler. Un vibrateur et un ouvrier de plus valent mieux que mortier, résine et reprise.
+segregasyon|T|Descendez le tuyau de pompe jusqu’au point de mise en place. Un pied non compacté, c’est un poteau à casser et recouler.
+beton-katki-maddesi|T|Un plastifiant donne la même résistance avec moins de ciment. Discutez la formule avec la centrale : sur de gros volumes, chaque m³ compte.
+beton-dokumu|T|Commandez au m³ calculé, pas à l’œil. Une toupie renvoyée ou un reste jeté est payé sans être utilisé.
+beton-sinifi|T|Une classe supérieure peut réduire poteaux et armatures. Jugez avec acier et coffrage, pas au seul prix du béton.
+vibrator|T|Un vibrateur de secours loué coûte moins qu’un coulage arrêté. La panne finit en reprises et réparations.
+karot|T|Évitez d’avoir à carotter. Un bon prélèvement et stockage supprime carotte, rebouchage et retard.
+hazir-beton|T|Ne choisissez pas la centrale au seul prix du m³. Pompe, attente et appoint changent souvent le moins-disant.
+cimento|T|Utilisez les sacs dans l’ordre d’achat. Un ciment humidifié est jeté ou dégradé : perte dans les 2 cas.
+portland-cimento|T|Tous les travaux n’exigent pas un CEM I. Un ciment composé est souvent moins cher et chauffe moins en fondation épaisse.
+hidratasyon-isisi|T|Prévoyez la maîtrise de la chaleur avant coulage. Injecter un radier fissuré coûte bien plus que des bâches et des sondes.
+durabilite|T|Regardez le coût sur la durée de vie. 1 cm d’enrobage en plus est peu aujourd’hui et évite des renforts.
+kalip-sokme-suresi|T|Décoffrer sur résultats d’essai accélère la rotation. En été, mesurer évite de louer des jeux en plus.
+tunel-kalip|T|Le coffrage tunnel s’amortit avec la répétition. Sur peu de bâtiments, il peut ne pas payer avec la grue.
+donati|T|Comparez façonnage en atelier et sur chantier. L’acier prêt réduit chutes et temps mort.
+insaat-demiri|T|Le prix de l’acier bouge vite. Livrer par tranches suivant le planning réduit stock et financement.
+bindirme-boyu|T|Calez les recouvrements sur des barres de 12 m. Un surplus répété à chaque poteau est de l’acier offert.
+etriye|T|Faites façonner les étriers et limitez les diamètres. Le cintrage à la main crée erreurs et chutes.
+ciroz|T|Regroupez les épingles par type. Une coupe en série perd moins qu’une coupe une à une.
+pilye|T|Sans besoin de barres relevées, les barres droites économisent de la main-d’œuvre. Seul le bureau d’études peut modifier.
+sapo|T|N’allongez pas les chapeaux au-delà du plan. 20 cm par appui font des tonnes sur une grande dalle.
+filiz|T|Bien placer les attentes est la correction la moins chère. Forer et sceller une barre déplacée est à vos frais.
+celik-hasir|T|Le treillis réduit nettement le ligaturage en dalle. Calepinez les panneaux pour maîtriser recouvrements et chutes.
+demir-agirlik-tablosu|T|Comparez poids théorique et pesée par lot. Des barres trop lourdes, c’est de l’acier payé inutilement.
+demir-hesabi|T|Métrez par élément, pas en tonnage global. Vous voyez alors où se fait la surcommande.
+ardgerme-ongerme|T|Sur grandes portées, la précontrainte affine la dalle et supprime des poteaux. Comptez aussi fondations et hauteur d’étage.
+akma-dayanimi|T|Faites les essais à la livraison. Démolir ou renforcer après coup coûte des centaines de fois l’échantillon.
+cekme-dayanimi|T|Exigez le certificat avec la livraison. Un lot bloqué arrête le travail et chaque jour est payé.
+tesviye-betonu|T|Bien régler le sol réduit la forme. 2 cm de trop sur une grande surface font des dizaines de m³.
+sap|T|La planéité de la dalle fixe le prix de la chape. 1 cm de plus, c’est 10 m³ par 1 000 m².
+ankraj|T|Poser l’ancrage avant coulage coûte moins que forer et sceller après. Trou, résine et essai se paient 2 fois.
+dilatasyon|T|Réglez le détail du joint en études. Arracher un revêtement pour un joint fuyard coûte bien plus que la bande.
+olcek|T|Vérifiez l’échelle d’impression avant de mesurer. Une mauvaise échelle fausse commande et offre.
+metretul|T|Pour les postes au mètre linéaire, réglez angles et jonctions à l’avance. Sans règle, l’écart grossit au détriment du payeur.
+metrekup-hesabi|T|Tenez compte du foisonnement en déblai et remblai, sinon les rotations en plus sont pour vous.
+insaat-m2-hesabi|T|Augmentez la surface vendable en conception. Chaque m² commun coûte ; réduire couloirs et gaines est un gain net.
+insaat-yuzdesi|T|Mesurez l’avancement en quantités, pas en argent. Qui suit les dépenses découvre le retard à la fin du budget.
+minha|T|Écrivez la règle de déduction des ouvertures au contrat de sous-traitance, sinon vous les payez.
+kot-farki|T|Caler le bâtiment sur le terrain réduit déblais et remblais. 30 cm de plus ou de moins déplacent des centaines de m³.
+nivo|T|Faites étalonner le niveau. Rattraper une dalle coulée à la mauvaise cote coûte bien plus.
+nivelman|T|Ne coulez pas avant de fermer le cheminement de nivellement. 1 cm d’erreur se paie en chape et revêtement.
+total-station|T|Implantez les axes une fois juste et protégez les points. Une réimplantation coûte bien plus que la location.
+adam-saat|T|Suivez les heures par tâche. Vous changez la méthode là où le temps se perd ; un total ne le montre pas.
+eskalasyon|T|Chiffrez la clause de révision à l’offre. Sans elle, la hausse sort de votre marge.
+ilk-insaat|T|Sur un premier projet, réservez 10 % aux imprévus. Sans fonds, ils finissent en dettes.
+insaat-oncesi|T|Ne sautez pas l’étude de sol. Un sol inconnu est la plus chère des surprises.
+insaat-mevsimi|T|Programmez terrassement et fondations en saison sèche. Sous la pluie, pompage et attentes s’accumulent.
+insaat-programlari|T|Commencez le planning dès l’offre. Le bon ordre évite de payer des équipes en plus.
+iskele|T|Montez l’échafaudage une seule fois selon le phasage. 2 montages gonflent enduit et peinture.
+kule-vinc|T|Ne laissez pas la grue inoccupée : découpez la journée en créneaux. La location court chaque jour.
+arsa-cesitleri|T|Demandez par écrit les règles d’urbanisme avant d’acheter. Un terrain bon marché sans droit à construire est le plus cher.
+imarli-imarsiz-arsa|T|N’évaluez pas un terrain non constructible comme un terrain à bâtir. Sans classement, l’argent reste bloqué.
+ada-pafta-parsel|T|Comparez titre et cadastre. Une fondation chez le voisin, c’est démolition et procès.
+imar-durumu|T|Obtenez le certificat d’urbanisme avant de concevoir. Un changement d’étages ou de reculs relance tout.
+emsal|T|Étudiez avec l’architecte les surfaces non comptées. Chaque m² vendable de plus répartit le coût du terrain.
+cekme-mesafesi|T|Implantez l’emprise sur les reculs dès le départ. Réduire ensuite perd surface et honoraires.
+gabari|T|Réglez finement les hauteurs d’étage. Si 10 cm gagnés font un étage de plus, c’est un vrai revenu.
+yapi-nizami|T|Ne chiffrez pas les façades sans connaître le type d’implantation : il change la surface de fenêtres.
+ifraz-tevhid|T|Réunir des parcelles permet des plans efficaces. Planifiez la durée de la procédure, l’attente immobilise l’argent.
+arsa-duzenlemesi|T|Connaissez la cession à la collectivité avant d’acheter. Moins de surface nette, moins de droits.
+irtifak-intifa-oturma|T|Lisez les droits inscrits avant d’acheter. Une servitude de passage réduit le constructible.
+roperli-kroki|T|Photographiez et protégez les repères avant travaux. Un point perdu, c’est un relevé à repayer.
+aplikasyon|T|Faites contrôler l’implantation par une 2e personne. Une erreur, et la fondation se casse.
+lihkab|T|Lancez tôt les démarches topographiques. Un dossier en attente décale permis ou conformité.
+muvafakatname|T|Recueillez les accords avant de commencer. Une opposition tardive arrête tout.
+kat-irtifaki|T|Établir tôt la copropriété future ouvre la vente et le crédit ; la trésorerie allège le financement.
+kat-mulkiyeti|T|Préparez le dossier de conformité avant la fin. Un titre en retard bloque ventes et prêts.
+kat-karsiligi|T|Convenez du partage avec le propriétaire en m² nets et cahier des charges. Le flou devient de la qualité offerte.
+hisseli-tapu|T|Ne dépensez pas sur un terrain indivis sans accord écrit. Un litige peut bloquer l’argent des années.
+yapi-ruhsati|T|Déposez un dossier complet en une fois. Chaque retour bloque études et financement.
+iskan|T|Rassemblez les pièces de conformité pendant les travaux. Ouvrir un mur ensuite coûte cher.
+iskan-sorgulama|T|Vérifiez la conformité avant d’acheter. Son absence crée des problèmes de raccordement et de revente.
+yapi-denetim|T|Calez les visites de contrôle sur le planning. Un coffrage en attente brûle grue et salaires.
+denetci-belgesi|T|Faites signer les documents de contrôle à temps. Une signature manquante retarde paiements et livraison.
+sim-belgesi|T|Demandez les attestations des artisans avant de commencer. Leur absence signifie arrêt et amende.
+muteahhitlik-belgesi|T|Vérifiez tôt la catégorie d’entreprise requise. Un permis retardé pour cela est l’erreur la plus chère.
+kentsel-donusum|T|Renseignez-vous sur les aides et exonérations avant la demande. En manquer une, c’est du coût pur.
+mimari-tadilat-projesi|T|Reportez les modifications sur les plans avant travaux. Sans autorisation : démolition et amende.
+tadilat-izni|T|Isolez d’abord les travaux soumis à autorisation. Un chantier arrêté coûte bien plus que la taxe.
+ev-tadilati|T|Listez travaux et matériaux avant la démolition. Changer en cours se paie à chaque mètre refait.
+brut-net-metrekare|T|Précisez la surface de référence des prix. L’écart brut-net peut atteindre 15–30 %.
+toplam-insaat-alani|T|Chiffrez sous-sol et parties communes avec leurs coefficients. Le même prix au m² fausse le budget.
+vaziyet-plani|T|Raccourcissez stationnement et réseaux sur le plan masse. Chaque mètre de tranchée coûte.
+uygulama-ve-kesin-proje|T|Ne consultez pas sans plans d’exécution complets. Chaque détail manquant sera un avenant.
+akli-meleke-raporu|T|Obtenez à l’avance le certificat médical exigé pour l’acte. Un acte annulable met l’argent en danger.
+otopark-olculeri|T|Étudiez le stationnement avec la trame des poteaux. Bien placés, ils logent plus de voitures et réduisent l’excavation.
+agrega|T|Des granulats bien calibrés réduisent le ciment nécessaire. Faites-le répercuter au prix.
+grout|T|Réglez précisément les ancrages pour un scellement mince. Trop d’épaisseur gaspille un produit cher.
+yapi-celigi|T|Ne surdimensionnez pas les profilés et réduisez les assemblages. Chaque heure d’atelier gagnée rapporte.
+civata|T|Limitez les types de boulons et étiquetez les lots. Chercher le bon boulon est l’attente la plus chère.
+kimyasal-ankraj|T|Des trous propres évitent essais ratés et reforages. Calculez les cartouches selon le volume des trous.
+trapez-sac|T|Commandez le bac à la longueur des portées. Recouvrements et chutes coûtent matière et étanchéité.
+sandvic-panel|T|Faites fabriquer les panneaux aux cotes du bâtiment. Chaque coupe sur place fait chute et angle.
+bims|T|Un bloc léger allège structure et fondations. Comparez aussi colle et enduit.
+eps-xps|T|Calculez l’épaisseur d’isolant. 2 cm de moins coûtent des années de chauffage, 2 cm de trop une seule fois.
+tas-yunu|T|Stockez les panneaux au sec. La laine de roche mouillée perd son pouvoir isolant.
+bitumlu-membran|T|Économisez par la protection, pas aux recouvrements. Une membrane percée au remblai, ce sont des années de reprises.
+seramik|T|Choisissez le format selon la pièce. Avec un calepinage, les chutes peuvent presque diminuer de moitié.
+seramik-yapistirici|T|La taille de la spatule fixe la consommation. Un support plan économise sacs après sacs.
+boya|T|La planéité de l’enduit fixe le coût de peinture. Sans primaire ni enduit de lissage, il faut une couche de plus.
+kiremit|T|Calculez pente et pureau avant. Un bon entraxe réduit coupes et casse.
+parke|T|Commandez toutes les pièces dans le même lot et fixez le sens de pose. Un vrai calepinage vaut mieux qu’un 5 % forfaitaire.
+alci|T|Appliquez le plâtre en couche mince et dressez le mur à la maçonnerie. Un enduit épais coûte matière et séchage.
+tugla-ve-gazbeton|T|Choisissez portes et fenêtres au module du bloc. Chaque bloc coupé est chute et temps.
+tugla-mi-gazbeton-mi|T|Comparez au m² de mur fini. Un bloc plus cher peut gagner par l’enduit mince et la pose rapide.
+siva|T|Une maçonnerie droite réduit l’enduit. 1 cm de plus sur 1 000 m², c’est 10 m³ de mortier.
+alcipan|T|Calepinez à la longueur des plaques. Moins de joints, de chutes et de bandes.
+asma-tavan|T|Réglez tôt la hauteur des réseaux. Un plafond trop bas multiplie suspentes et trappes.
+cati|T|Une toiture simple est économique. Chaque noue en plus revient en travail, zinc et fuites.
+parapet|T|Réussissez la couvertine d’acrotère d’emblée. Une fuite, ce sont reprises intérieures et étanchéité.
+sacak|T|Donnez un débord qui protège la façade. Un débord court augmente l’entretien.
+denizlik|T|Donnez une pente et une goutte d’eau aux appuis. Les coulures se paient à chaque ravalement.
+harpusta|T|Commandez les couvertines à la longueur du mur. Moins de joints, moins de matière et d’étanchéité.
+sove|T|Des tableaux préfabriqués aux bonnes cotes réduisent les reprises d’enduit.
+karolaj|T|Partez du centre de la pièce, pas de la porte. Un calepinage symétrique réduit coupes et chutes.
+riht|T|Fixez les marches avant coffrage. Des hauteurs inégales se corrigent en cassant et en enduisant.
+merdiven-hesabi|T|Calculez la hauteur d’étage revêtements compris. Des marches extrêmes fausses obligent à refaire.
+subasman|T|Un bon niveau de soubassement réduit remblai et désordres d’enduit. 20 cm sur un grand bâtiment font des dizaines de m³.
+saft|T|Dessinez les gaines aux dimensions des réseaux. Trop étroites, on casse ; trop larges, on perd de la surface.
+tefris|T|Placez prises et luminaires selon le mobilier. Saignées et reprises tardives sont inutiles.
+oda-olculeri|T|Restez proche des modules. Carrelage, parquet et plaques se coupent moins.
+ideal-daire-m2|T|Réduisez couloirs et dégagements. Un m² inutile ne se vend pas mais se paie.
+kalorifer-yeri|T|Placez les radiateurs sous les fenêtres avec des réseaux courts. Les longues conduites coûtent tube et pompage.
+giydirme-cephe|T|Répétez les mêmes modules de façade. Chaque cote spéciale renchérit fabrication et pose.
+tretuvar|T|Ne négligez pas le compactage. Un trottoir affaissé se refait et amène l’eau aux fondations.
+menfez|T|Placez les aérations dès les études. Carotter après coûte et abîme l’isolant.
+foseptik|T|Étudiez le raccordement à l’égout avant la fosse. La vidange se paie pendant des années.
+surme-izolasyon|T|Dressez et primairez le support. Sur un béton creusé, on consomme plus et ça fuit encore.
+su-yalitimi|T|L’étanchéité coûte le moins juste avant le revêtement. Casser après coûte plusieurs fois plus.
+mantolama|T|Montez l’échafaudage une fois et faites isolation, enduit, peinture et appuis d’un seul coup.
+rutubet|T|Ne peignez pas avant d’avoir trouvé la source d’humidité. Repeindre chaque hiver paie l’isolation plusieurs fois.
+terleme|T|Coupez les ponts thermiques en études. Nettoyer les moisissures et isoler après coûte plus.
+asmolen-doseme|T|Les planchers à entrevous réduisent poutres et coffrage mais s’épaississent. Comparez la hauteur totale.
+aks|T|Répétez les entraxes. Un même jeu de coffrage s’amortit sur tous les étages.
+kolon|T|Ne changez pas trop souvent la section des poteaux. Chaque taille est un coffrage et un risque de plus.
+kolon-yerlesimi|T|Étudiez le stationnement avec le plan de poteaux. Une poutre de transfert coûte cher en béton et acier.
+kiris|T|Fixez la hauteur des poutres avec les réseaux. Percer ensuite peut imposer un renfort.
+saplama-kiris|T|Moins de poutres secondaires, moins de ferraillage et de coffrage.
+perde-beton|T|Associez les voiles aux cages d’ascenseur et d’escalier. Un noyau unique évite des voiles en plus.
+doseme|T|Chaque centimètre de dalle fait 10 litres de béton par m². Sur un grand projet, ce sont des centaines de m³.
+kaset-doseme|T|Utilisez les coffrages à caissons sur des portées répétées. Sans répétition, la location mange le gain.
+mantar-doseme|T|Les dalles sans poutres réduisent la hauteur d’étage. Mettez en balance façade et acier.
+doseme-maliyet-farki|T|Choisissez le système sur le total béton, acier, coffrage et délai. Un seul poste trompe.
+hatil|T|Coulez les chaînages en montant le mur avec des coffrages prêts. Cela évite casse et fissures d’enduit.
+lento|T|Les linteaux préfabriqués raccourcissent coffrage et attente. Commandez d’après les portes.
+karkas-yapi|T|Calez les jeux de coffrage sur le cycle d’étage. Peu de jeux qui tournent vite coûtent moins.
+kargir-yapi|T|Choisissez les ouvertures au module des murs. Changer impose casse et renfort.
+celik-yapi|T|Préfabriquez en atelier plutôt que souder sur place. La soudure de chantier est lente et chère.
+prefabrik-yapi|T|Standardisez les éléments. Moins de moules, prix unitaire plus bas ; préparez transport et grue.
+konsol|T|Les grands porte-à-faux font grimper acier et coffrage. Pesez l’effet contre la surface gagnée.
+yapi-elemanlari|T|Métrez par famille d’éléments ; l’économie commence là où le budget est le plus lourd.
+statik|T|Revoyez sections et armatures avec l’ingénieur. Changer sur plan est peu coûteux.
+struktur|T|Choisissez tôt la structure avec l’architecture. Un choix tardif redessine tout.
+mukavemet|T|Plus de résistance ne paie pas partout. Réservez les classes hautes aux points utiles.
+elastisite-modulu|T|Contrôlez tôt la flèche des grandes portées. Renforcer après coûte plus qu’une section un peu plus haute.
+suneklik|T|La ductilité est la sécurité sismique : on n’y touche pas. Cherchez dans les sections et le plan.
+periyot|T|Une rigidité inutile peut accroître l’effort sismique. Faites optimiser les voiles.
+modal-analiz|T|Testez 2 variantes tôt dans le modèle. L’écart béton et acier apparaît en études.
+lineer-nonlineer-analiz|T|Sur les ouvrages complexes, un calcul avancé limite le surdimensionnement. Comparez honoraires et matière.
+esdeger-deprem-yuku|T|Sur un bâtiment régulier, la méthode équivalente va vite. L’irrégularité renchérit calcul et acier.
+rijit-diyafram|T|Évitez les grandes trémies dans la dalle. Elles entraînent renforts et acier en plus.
+zayif-kat|T|Faites vérifier avant de retirer un mur au rez-de-chaussée. Un renfort tardif réduit la surface vendable.
+yumusak-kat|T|Concevez les commerces avec des voiles dès le départ. Renforcer ensuite arrête le locataire.
+kisa-kolon|T|Réglez les bandeaux vitrés en études. Murs refaits et acier en plus sont inutiles.
+burulma-duzensizligi|T|Répartissez la raideur en plan. La pénalité d’irrégularité, c’est plus d’acier et de voiles.
+deprem-izolatoru|T|Jugez sur la durée de vie. Pour un bâtiment qui ne doit pas s’arrêter, les dégâts évités paient l’isolateur.
+guclendirme|T|Comparez démolir-reconstruire et renforcer avec délais et loyers perdus. Le seul prix des travaux trompe.
+geotekstil|T|Le géotextile évite le mélange des couches et préserve l’épaisseur. Il coûte moins que refaire.
+drenaj-levhasi|T|N’oubliez pas la plaque de protection. Rouvrir le remblai pour une membrane percée coûte bien plus.
+topraklama|T|Faites la terre de fondation au ferraillage. Planter des piquets après est un travail en plus.
+temel|T|Choisissez la fondation selon l’étude de sol. Pieux ou radier inutiles sont le surcoût le plus lourd.
+evin-temeli|T|Terrassez aux cotes. Le surplus se paie puis se remblaie.
+surekli-temel|T|Si le sol le permet, des semelles filantes prennent moins de béton qu’un radier. Décidez avec l’étude.
+somel|T|Standardisez les semelles isolées. Un même coffrage réduit la main-d’œuvre.
+radye-temel|T|Faites optimiser épaisseur et acier du radier. 10 cm sur 1 000 m² font 100 m³.
+kazik-temel|T|Pieux d’essai et essais de charge évitent des pieux trop longs ou trop nombreux.
+blokaj|T|Compactez bien et ne dépassez pas l’épaisseur utile. Réparer un tassement coûte très cher.
+grobeton|T|Coulez le béton de propreté à la bonne cote. Une surface irrégulière gaspille du béton.
+barbakan|T|Prévoyez les barbacanes dès le départ. Un mur fissuré par la pression d’eau est la pire économie.
+kohezyon|T|Mesurez les paramètres du sol par essais. Un soutènement deviné est trop cher ou risqué.
+konsolidasyon|T|Mettez le temps de tassement au planning. Une superstructure précipitée fissure.
+zemin-etudu|T|Faites assez de sondages. L’incertitude coûte bien plus que l’étude.
+istinat-duvari|T|Comparez les types de murs selon hauteur et sol : le béton nécessaire varie beaucoup.
+iksa|T|Optimisez ensemble profondeur et soutènement. Moins creuser réduit aussi les mètres de paroi.
+jet-grout|T|Validez diamètre et dosage sur colonnes d’essai. Trop de colonnes est de l’argent perdu.
+zemin-tasima-gucu|T|Utilisez la valeur du sol de l’étude. Trop prudent grossit les fondations, optimiste amène des réparations.
+sivilasma|T|Interrogez-vous sur la liquéfaction dès l’achat. Le traitement se déduit du prix.
+kompaksiyon|T|Compactez en couches minces et contrôlez. Un remblai épais tasse et fait reprendre la dalle.
+hafriyat|T|Réemployez en remblai les bons déblais. Transport et décharge diminuent 2 fois.
+drenaj|T|Faites le drainage avec l’étanchéité. Une tranchée séparée coûte à nouveau.
+reglaj|T|Réglez au laser. Chaque centimètre en trop de grave et de béton coûte.
+bohcalama|T|Prévoyez peu de recouvrements de membrane : chacun est un travail et un risque de fuite.
+aderans|T|Nettoyez les barres rouillées avant coulage. Les reprises pour mauvaise adhérence coûtent bien plus qu’une demi-heure.
+avan-proje|T|Prenez les grandes décisions en esquisse. Ensuite, on démolit.
+basinc-testi|T|Testez les réseaux avant de fermer. Une fuite sous revêtement coûte 10 fois plus.
+beton-pompasi|T|Réservez la pompe selon le planning. Une pompe qui attend se facture à l’heure.
+cati-egimi|T|Choisissez la pente selon la couverture. Trop raide, plus de surface ; trop plate, des fuites.
+cift-cam|T|Choisissez le vitrage selon l’orientation. Un seul modèle partout revient cher.
+derz-dolgu|T|Calculez largeur de joint et format ensemble. Des sacs achetés au hasard restent ou changent de teinte.
+donati-tahvili|T|Utiliser les diamètres en stock évite l’attente. Une substitution sans excès gagne temps et acier.
+enerji-kimlik-belgesi|T|Visez la note énergétique dès les études. Changer vitrage et isolant ensuite coûte plus.
+helikopter-perdahi|T|Appliquez le durcisseur le jour du coulage. L’époxy ou la réfection est un second chantier.
+is-bitirme-belgesi|T|Demandez l’attestation de fin de travaux dès la réception. Son retard peut coûter le prochain marché.
+isi-koprusu|T|Coupez les ponts thermiques aux balcons et rives. Sinon moisissures et peinture reviennent chaque hiver.
+kacak-akim-rolesi|T|Séparez les circuits. Un différentiel qui coupe toute la maison coûte en dépannage.
+kalip-yagi|T|Huilez fin et régulier. Trop d’huile tache et fait mal accrocher l’enduit.
+kolektor|T|Placez le collecteur au centre du logement. Des réseaux courts économisent tube et pompage.
+kor-kasa|T|Posez le précadre aux bonnes cotes avant enduit. Une erreur impose porte sur mesure et dépose.
+korkuluk|T|Dimensionnez les garde-corps selon la réglementation dès le départ.
+linye-sorti|T|Placez prises et points lumineux sur le plan de mobilier. Une saignée coûte plus que le câble.
+mahya|T|Commandez les faîtières selon pente et module. Rouvrir un toit qui fuit est la pire réparation.
+mertek-asik|T|Espacez selon la portée de la couverture. Trop serré, du bois ou de l’acier gaspillé.
+osb|T|Posez les panneaux selon un plan de débit. Un entraxe calé sur 122×244 réduit les chutes.
+pis-su-egimi|T|Calculez les pentes avant de couler. Casser ensuite ou un refoulement coûte cher.
+plywood|T|Protégez les chants et huilez les panneaux de coffrage. Plus de réemplois, moins cher par panneau.
+rogar|T|Calez les regards avant la finition de la chaussée. Les rehausser refait le revêtement.
+rotre|T|Sciez les joints à temps. Réparer une dalle fissurée coûte plus que quelques mètres de sciage.
+saha-betonu|T|Fixez l’épaisseur selon les charges et compactez régulièrement. 2 cm en plus sur 1 000 m² font 20 m³.
+sehpa-donatisi|T|Fabriquez les chaises avec les chutes d’acier.
+self-leveling|T|Poncez, balayez et mesurez avant le ragréage. Un ragréage épais est le plus cher.
+su-tutucu-bant|T|Placez la bande d’arrêt d’eau au premier coulage. Injecter après coûte bien plus.
+supurgelik|T|Posez les plinthes après la peinture avec des angles prêts. Moins de coupes et de retouches.
+teleskopik-dikme|T|Calculez le nombre d’étais et ne les gardez pas en location. Le loyer court chaque jour.
+temel-vizesi|T|Demandez à temps le contrôle des fondations. L’attente immobilise équipe et grue.
+tie-rod|T|Suivez le tableau du fabricant pour les tiges. Trop peu fait bomber le coffrage, trop coûte en rebouchage.
+u-degeri|T|Comparez les valeurs U, pas les épaisseurs. Une couche moins chère atteint parfois la même valeur.
+yagmur-olugu|T|Dimensionnez chéneaux et descentes selon la toiture. Un débordement abîme façade et fondations.
+yerden-isitma|T|Fixez le pas des tubes selon le calcul. Des tubes trop serrés gaspillent tube et pompage.
+yuzer-sap|T|Posez l’isolant sans rupture avec bande périphérique. Réparer, c’est casser toute la chape.
+y:alci-siva-ve-boya-sirasi|P|Éclairez le mur en rasant avant de peindre. Une surface plate en plein jour révèle ses vagues, faciles à corriger avant le primaire.
+y:alci-siva-ve-boya-sirasi|T|Commandez les sacs d’après le métré des murs, pas le nombre de logements. Oublier les ouvertures amène du surplus à chaque étage.
+y:alci-siva-ve-boya-sirasi|O|Fixez au contrat une épaisseur maximale d’enduit : on saura qui paie un mur de travers.
+y:asrs-depo-maliyetini-ne-belirler|T|Essayez d’abord moins d’allées à capacité égale. Chaque allée est une machine, un rail et un logiciel ; la hauteur peut la remplacer si le sol et le bâtiment le permettent.
+y:asrs-depo-maliyetini-ne-belirler|O|Harmonisez les offres ligne par ligne. Sans préciser sprinklage, planéité, alimentation et intégration, les totaux ne se comparent pas.
+y:asrs-depo-maliyetini-ne-belirler|P|Figez dimensions et poids des palettes avant de consulter. Une palette qui grossit change tout.
+y:asrs-mekikli-depo|T|Réglez la profondeur de canal sur le nombre réel de palettes. Les places vides reprennent la surface gagnée.
+y:asrs-mekikli-depo|S|Poussière et éclats de palette sur le rail arrêtent le système. Écrivez les critères d’acceptation des palettes avant la mise en service.
+y:asrs-mekikli-depo|O|Mesurez aussi le canal le plus profond à la réception : la moyenne ne décrit pas l’heure de pointe.
+y:asrs-mini-load|T|Limitez les bacs à 2 ou 3 formats. Moins de vide, un rack plus petit et un préhenseur plus simple.
+y:asrs-mini-load|O|Convertissez la capacité en lignes par heure et demandez le nombre de machines sur cette base.
+y:asrs-mini-load|P|Essayez fond et bord des bacs sur échantillon. Un bac qui fléchit est celui qui s’arrête le plus.
+y:asrs-nedir|T|Avant d’automatiser, mesurez 3 mois de références et de flux. Un système surdimensionné tourne à vide pendant des années.
+y:asrs-nedir|P|Concevez bâtiment, rack et machine avec une seule équipe. Sol ou incendie tardifs cassent au point le plus cher.
+y:asrs-nedir|S|Au montage, la pièce manquante coûte le plus de temps. Exigez la liste de livraison allée par allée.
+y:asrs-palet-istif-makineli|T|Fixez le nombre de machines selon l’attente acceptable en pointe. Un léger retard peut en supprimer une.
+y:asrs-palet-istif-makineli|O|Demandez avec l’offre les tolérances de rail et de planéité : elles entrent dans le marché du sol.
+y:asrs-palet-istif-makineli|S|Terminez et mettez en service la première allée avant les autres. Une erreur vue sur 1 allée ne se répète pas sur 6.
+y:asrs-raf-tasiyicili-depo|T|Quand le rack porte le bâtiment, la charpente séparée diminue, à condition que façade, toit et séisme soient calculés dès le départ.
+y:asrs-raf-tasiyicili-depo|P|Posez les tiges d’ancrage au gabarit et relevez-les avant bétonnage. Le rack se monte au millimètre.
+y:asrs-raf-tasiyicili-depo|O|Exigez par écrit combinaisons de charges et hypothèses ; on y lira ce qui tient si la palette s’alourdit.
+y:asrs-standartlari-fem-en-rehberi|O|Citez les normes avec année et édition. « Selon FEM » ne dit pas quel calcul.
+y:asrs-standartlari-fem-en-rehberi|T|N’exigez pas une classe de performance plus sévère que nécessaire : chacune a son prix.
+y:asrs-standartlari-fem-en-rehberi|P|Fixez avant signature la charge et le nombre de cycles de réception. Un essai défini plus tard, c’est un litige.
+y:asrs-tepsili-depo|T|Placez les plateaux selon la fréquence d’usage. Les fortes rotations devant permettent moins de machines.
+y:asrs-tepsili-depo|S|Mettez les pièces lourdes en bas. Un plateau surchargé arrête le système.
+y:asrs-tepsili-depo|O|Établissez la liste des pièces avec dimensions et poids ; sans elle, la taille des plateaux est un pari.
+y:asrs-testinde-durus-kaydi|O|Faites signer codes d’arrêt et responsables sur 1 page avant l’essai.
+y:asrs-testinde-durus-kaydi|P|Notez à chaque arrêt heure, allée, numéro de tâche et photo. Les 15 minutes du soir étaient souvent 25.
+y:asrs-testinde-durus-kaydi|T|Évitez de refaire l’essai : commencer sans palettes ni opérateur prêts fait payer 2 fois.
+y:asrs-yatirimi-geri-donus-suresi|T|Le gros gain est souvent la surface, pas le personnel. Avec un loyer d’entrepôt en moins, le retour s’accélère.
+y:asrs-yatirimi-geri-donus-suresi|O|Notez chaque donnée avec sa source et comparez au réel après 1 an.
+y:asrs-yatirimi-geri-donus-suresi|H|Calculer sur la seule main-d’œuvre. Sans maintenance, licences, pièces et électricité, le retour paraît plus court.
+y:banyo-su-yalitimi-nasil-yapilir|P|Noyez la bande d’étanchéité au siphon et aux angles dans la 1re couche. Les fuites partent souvent de là.
+y:banyo-su-yalitimi-nasil-yapilir|T|Ne sautez pas l’essai d’eau de 24 heures. Un appel du voisin après carrelage coûte bien plus.
+y:banyo-su-yalitimi-nasil-yapilir|O|Consignez la date de l’essai avec photos ; c’est la première pièce consultée en cas de fuite.
+y:beton-dokumu-oncesi-kontrol-listesi|S|Parcourez la liste la veille, pas le matin. Sinon, on répare avec la toupie à la porte.
+y:beton-dokumu-oncesi-kontrol-listesi|T|Commandez au volume calculé plus 2–3 % et prévoyez un usage du reste. Le béton jeté est acheté puis cassé.
+y:beton-dokumu-oncesi-kontrol-listesi|O|Classez la fiche signée avec bons et numéros d’éprouvettes.
+y:bim-ile-metraj-ve-5d-maliyet|T|Utilisez d’abord la maquette pour les conflits. Chacun résolu avant chantier évite casse et reprise.
+y:bim-ile-metraj-ve-5d-maliyet|O|Mettez en place dès le début le code reliant quantités et lignes d’estimation.
+y:bim-ile-metraj-ve-5d-maliyet|P|À chaque indice, sortez une feuille d’écarts : lire la différence accélère la décision.
+y:birim-fiyat-analizi-nasil-yapilir|T|Trouvez la ligne qui fait le plus bouger le prix, souvent le rendement ou le matériau principal, et négociez là.
+y:birim-fiyat-analizi-nasil-yapilir|O|Notez date des prix et source sous le sous-détail.
+y:birim-fiyat-analizi-nasil-yapilir|S|Mesurez le rendement sur 1 semaine, pas 1 jour. Le 1er jour on apprend, le dernier on range.
+y:bodrum-su-yalitimi-ve-drenaj|P|Remblayez seulement après les plaques de protection, par couches. Une pierre poussée par la pelle perce en silence.
+y:bodrum-su-yalitimi-ve-drenaj|T|Bien étancher une fois par l’extérieur coûte bien moins qu’injecter de l’intérieur.
+y:bodrum-su-yalitimi-ve-drenaj|O|Reportez cotes de drain et regards au dossier des ouvrages exécutés.
+y:cati-cesitleri-ve-egim-hesabi|T|Gardez une forme de toit simple : noues et arêtiers augmentent chutes, zinguerie et travail.
+y:cati-cesitleri-ve-egim-hesabi|P|Avant la couverture, arrosez et regardez dessous. Une déchirure se répare maintenant, pas plus tard.
+y:cati-cesitleri-ve-egim-hesabi|O|Calculez la surface avec le coefficient de pente ; la surface au sol est toujours insuffisante.
+y:daire-teslim-alirken-kontrol-listesi|P|Visitez de jour avec chargeur, petit niveau et pièce de monnaie : prises, pentes et carreaux creux en 3 minutes.
+y:daire-teslim-alirken-kontrol-listesi|T|Faites noter les défauts à la réception. Après, la preuve est à votre charge.
+y:daire-teslim-alirken-kontrol-listesi|O|Chaque réserve a lieu, photo et date de levée ; « il y a des défauts » n’engage à rien.
+y:demir-kontrolu-nasil-yapilir|S|Ne laissez pas le contrôle au matin du coulage. La veille, on ajoute les étriers manquants ; la pompe à la porte, ce n’est plus qu’une dispute.
+y:demir-kontrolu-nasil-yapilir|T|Faites optimiser le débit sur des barres de 12 m. Les chutes affectées d’avance, le gaspillage baisse ; sur 1 000 t, 1 % fait 10 t d’acier.
+y:demir-kontrolu-nasil-yapilir|O|Pas de changement de diamètre sur parole : reportez l’accord sur le plan, sinon le poids théorique ne colle plus.
+y:depo-raf-sistemleri-cesitleri|T|Choisissez le rack selon le mélange de produits, pas le jour de pointe. La double profondeur ne paie qu’avec beaucoup de palettes par référence.
+y:depo-raf-sistemleri-cesitleri|O|Faites valider palette, chariot et rack dans un même tableau : la largeur d’allée en découle.
+y:depo-raf-sistemleri-cesitleri|P|Mesurez la planéité avant de commander le rack. Poncer après retarde de semaines.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|T|Un ouvrage sur un vieux plan coûte plus qu’un mois de gestion documentaire. La liste de diffusion à jour est la meilleure assurance.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|S|Date et indice doivent se voir sur les plans de chantier, même celui plié dans la poche.
+y:dokuman-kontrolu-ve-revizyon-yonetimi|P|Remettez le nouvel indice et reprenez l’ancien au même moment.
+y:duvar-nasil-orulur|P|Posez le 1er rang au laser et au cordeau. 1 cm d’écart en bas se rattrape en enduit jusqu’au plafond.
+y:duvar-nasil-orulur|T|Calez portes et fenêtres sur le module : moins de coupes, maçon plus rapide.
+y:duvar-nasil-orulur|O|Fixez au contrat la règle de déduction : un même mur peut donner 2 surfaces.
+y:ek-is-ve-yeni-birim-fiyat|T|Cherchez d’abord un article similaire au contrat : la négociation raccourcit.
+y:ek-is-ve-yeni-birim-fiyat|P|Confirmez l’ordre par écrit le jour même. Un « faites-le » au téléphone devient « nous n’avons rien demandé ».
+y:ek-is-ve-yeni-birim-fiyat|S|Photographiez avant et après sous le même angle : pour un ouvrage caché, c’est la seule preuve.
+y:eksik-parca-ve-raf-modulu|T|Ne laissez pas l’équipe attendre : réorganiser sur une autre allée coûte moins qu’un transport express.
+y:eksik-parca-ve-raf-modulu|O|Codez dans la liste le module de chaque pièce : on voit vite ce qu’une vis bloque.
+y:eksik-parca-ve-raf-modulu|S|Comptez et pesez les caisses à l’arrivée. Un manque vu 2 jours après, c’est 2 jours d’attente.
+y:endustriyel-zemin-betonu|P|Sciez les joints au premier moment possible. Une dalle sciée tard choisit sa fissure.
+y:endustriyel-zemin-betonu|T|Choisissez la classe de planéité selon le besoin : indispensable en allée étroite automatisée, superflue ailleurs.
+y:endustriyel-zemin-betonu|O|Donnez par écrit les charges de pied de rack au bureau d’études du sol.
+y:ev-elektrik-ve-su-tesisati|T|Figez le mobilier avant les saignées. Une prise déplacée se paie 3 fois.
+y:ev-elektrik-ve-su-tesisati|P|Photographiez tubes et câbles avec un mètre avant de fermer.
+y:ev-elektrik-ve-su-tesisati|O|Notez date et durée de l’essai de pression : seule preuve en cas de garantie.
+y:ev-yapim-asamalari|T|On économise surtout avant les fondations : étude de sol, plan simple, cahier des charges clair.
+y:ev-yapim-asamalari|P|Ne payez qu’après photos et mesures du travail fini. Si l’argent devance, le rythme baisse.
+y:ev-yapim-asamalari|O|Annexez la liste des marques et modèles ; « 1er choix » n’est pas une spécification.
+y:fat-ve-sat-tekrar-test|T|Ne refaites pas sur site ce qui est prouvé en usine ; l’essai se réduit et la mise en service raccourcit.
+y:fat-ve-sat-tekrar-test|O|Suivez les réserves FAT avec dates avant le SAT.
+y:fat-ve-sat-tekrar-test|P|Préparez palettes, charge et opérateur la veille ; une équipe d’essai qui attend coûte cher.
+y:fiyat-farki-nasil-hesaplanir|T|Utilisez le même modèle à chaque situation et gardez un contrôle. Un mauvais mois crée un écart difficile à reprendre.
+y:fiyat-farki-nasil-hesaplanir|O|Classez les indices avec source et date de téléchargement.
+y:fiyat-farki-nasil-hesaplanir|P|Reprenez une fois le mois de base du contrat et verrouillez-le en tête.
+y:gunluk-santiye-raporu-nasil-yazilir|T|Écrivez les heures d’attente avec leur cause : c’est la pièce la moins chère pour vos réclamations.
+y:gunluk-santiye-raporu-nasil-yazilir|S|Remplissez le rapport sur place avant la fin du jour ; au bureau, on donne souvent le chiffre de la veille.
+y:gunluk-santiye-raporu-nasil-yazilir|O|Notez effectif, travail et zone par sous-traitant ; rendement et paiement sortent de la même ligne.
+y:hakedis-hazirlarken-yapilan-7-hata|T|Partagez un projet 3 jours avant l’échéance : un retour coûte 1 jour, pas 1 mois.
+y:hakedis-hazirlarken-yapilan-7-hata|P|Métrez avec le contrôleur et signez le jour même ; une quantité signée ne se discute pas.
+y:hakedis-hazirlarken-yapilan-7-hata|O|Gardez précédent, période et cumul sur chaque poste : les erreurs sautent aux yeux.
+y:hakedis-ingilizce-karsiligi|O|Employez le terme anglais défini au contrat ; un synonyme ouvre une interprétation.
+y:hakedis-ingilizce-karsiligi|T|Nommez bien le document qui déclenche le délai : une erreur décale le départ.
+y:hakedis-ingilizce-karsiligi|P|Mettez numéro et période en objet ; un courriel retrouvable est la moitié de la preuve.
+y:hakedis-nedir|T|Intégrez dès le départ retenues et avance au plan de trésorerie.
+y:hakedis-nedir|P|Séparez réalisé, validé et payé : avec 3 colonnes, personne ne demande à quoi sert l’argent.
+y:hakedis-nedir|O|Verrouillez chaque récapitulatif en PDF ; retoucher le passé détruit la confiance.
+y:hakedis-ve-tahsilat-tarihleri|T|Calculez le coût de financement de chaque jour de retard ; le dossier avance alors plus vite.
+y:hakedis-ve-tahsilat-tarihleri|O|Suivez validations et paiements dans un tableau pour savoir qui relancer.
+y:hakedis-ve-tahsilat-tarihleri|P|Faites confirmer par écrit le départ du délai ; sans accusé, il ne court pas.
+y:is-programi-ve-kritik-yol|T|N’accélérez que sur le chemin critique ; ailleurs, rien ne bouge la livraison.
+y:is-programi-ve-kritik-yol|S|En réunion, traitez seulement les blocages des 3 semaines à venir.
+y:is-programi-ve-kritik-yol|O|Gardez la référence et comparez chaque mise à jour ; un planning retouché en silence cache le retard.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|T|Ne budgétez pas avec le chiffre officiel. Votre métré montre tôt les écarts.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|O|Listez ce qui est inclus ; l’écart entre 2 chiffres est souvent un écart de périmètre.
+y:kaba-insaat-yapi-yaklasik-maliyet-farki|P|Définissez « gros œuvre » à la consultation : qui fournit échafaudage, coffrage, pompe et transport ?
+y:kalip-metraji-iki-olcum-kurali|T|Fixez la règle de métré avant de choisir le sous-traitant : 2 règles donnent un grand écart, et vous payez.
+y:kalip-metraji-iki-olcum-kurali|O|Montrez ouvertures et jonctions par un exemple en 1re page.
+y:kalip-metraji-iki-olcum-kurali|P|Métrez le 1er étage à 2 équipes et réglez l’écart ; réglé au 20e, il a été payé 20 fois.
+y:kazanilmis-deger-analizi|T|Ouvrez le lot dès que le CPI baisse et notez la cause.
+y:kazanilmis-deger-analizi|S|Comptez l’avancement sur place ; le « fini à 90 % » traîne sur les 10 derniers.
+y:kazanilmis-deger-analizi|O|Présentez par lot : un indice global cache un mauvais sous-traitant.
+y:kesin-hesap-ve-kabul-sureci|T|Soldez les points ouverts chaque mois ; l’improuvé à la fin est votre perte.
+y:kesin-hesap-ve-kabul-sureci|P|Recueillez les mesures signées et datées ; on ne fait pas un décompte de mémoire.
+y:kesin-hesap-ve-kabul-sureci|O|Mettez la mainlevée au calendrier ; une caution oubliée coûte.
+y:laminat-mi-lamine-parke-mi|T|Choisissez la classe adaptée à la pièce, pas la plus haute.
+y:laminat-mi-lamine-parke-mi|P|Laissez les paquets 48 heures dans la pièce ; une pose hâtive gondole.
+y:laminat-mi-lamine-parke-mi|S|Mesurez l’humidité de la chape avant la pose ; l’appareil contredit souvent l’œil.
+y:mantolama-nasil-yapilir|T|Profitez de l’échafaudage pour appuis, gouttières et peinture.
+y:mantolama-nasil-yapilir|P|Posez les panneaux à joints croisés, en L aux angles de fenêtres.
+y:mantolama-nasil-yapilir|O|Justifiez l’épaisseur par calcul et demandez une valeur U cible plutôt que « 5 cm ».
+y:metraj-cikarirken-dogruluk|T|Faites métrer les 10 postes les plus chers par une 2e personne.
+y:metraj-cikarirken-dogruluk|P|Coloriez le mesuré sur le plan : oublis et doublons se voient.
+y:metraj-cikarirken-dogruluk|S|Vérifiez sur site les cotes douteuses ; l’écart devient de l’argent.
+y:montaj-teklifi-karsilastirma|T|Le prix à la tonne le plus bas peut devenir le plus cher avec grue, échafaudage, attente et nuit. Comparez le coût posé.
+y:montaj-teklifi-karsilastirma|O|Faites remplir le même tableau vide à tous les candidats.
+y:montaj-teklifi-karsilastirma|P|Parcourez le site avec l’entreprise : accès et flux se comprennent sur place.
+y:nakit-akisi-ve-s-egrisi|T|Calez les paiements sur les encaissements ; combler au crédit ronge la marge.
+y:nakit-akisi-ve-s-egrisi|O|Suivez prévu et réel chaque mois ; 2 mois d’écart imposent de relire le planning.
+y:nakit-akisi-ve-s-egrisi|P|Ne signez pas sans le taux de remboursement de l’avance dans la trésorerie.
+y:pvc-mi-aluminyum-pencere-mi|T|Uniformisez couleur et vitrage sur tous les logements : prix et délai baissent.
+y:pvc-mi-aluminyum-pencere-mi|P|Exigez un calfeutrement à 3 couches avec bandes, pas seulement de la mousse.
+y:pvc-mi-aluminyum-pencere-mi|S|Relevez les cotes après enduit et appuis définitifs ; au plan, le cadre n’entre pas.
+y:santiye-envanter-takibi|T|La matière perdue est du bénéfice invisible. Un rapprochement hebdomadaire réduit les recommandes.
+y:santiye-envanter-takibi|P|Étiquetez racks et emplacements ; l’introuvable se recommande.
+y:santiye-envanter-takibi|O|Saisissez les bons signés le jour même ; le rapprochement tardif se conteste.
+y:santiye-kurulumu-nasil-yapilir|T|Placez grue et stock selon les trajets : manipuler 2 fois est une facture cachée.
+y:santiye-kurulumu-nasil-yapilir|P|Affichez le plan d’installation dès le 1er jour.
+y:santiye-kurulumu-nasil-yapilir|O|Chiffrez l’installation avec la durée : un bungalow loué 18 mois peut dépasser l’achat.
+y:santiye-sefi-nedir|T|Une ronde de 15 minutes le matin évite l’attente toute la journée.
+y:santiye-sefi-nedir|S|Écrivez les consignes orales le soir même.
+y:santiye-sefi-nedir|O|Tenez registres et rapports chaque jour ; hebdomadaires, ils ne sont pas fiables.
+y:santiye-taseron-yonetim-proseduru|T|Choisissez au coût total : un prix bas peut revenir en avertissements et démolitions.
+y:santiye-taseron-yonetim-proseduru|P|Faites valider un petit ouvrage témoin la 1re semaine : il dit la qualité attendue.
+y:santiye-taseron-yonetim-proseduru|O|Liez chaque retenue à un constat et à une clause.
+y:sap-kac-cm-kac-gunde-kurur|T|Réglez la chape d’après un relevé ; sans mesure, des pièces en reçoivent trop.
+y:sap-kac-cm-kac-gunde-kurur|P|N’ouvrez pas grand les fenêtres pour sécher : ça fissure. Gardez humide les premiers jours.
+y:sap-kac-cm-kac-gunde-kurur|S|Mesurez l’humidité avant revêtement ; l’appareil décide, pas le calendrier.
+y:seramik-nasil-dosenir|T|Calepinez sur papier : si les chutes servent ailleurs, le gaspillage fond.
+y:seramik-nasil-dosenir|P|Commencez au mur le plus visible avec des carreaux entiers ; les coupes derrière la porte.
+y:seramik-nasil-dosenir|O|Commandez un seul lot avec 5–10 % de marge.
+y:sicak-ve-soguk-havada-beton|T|Par froid, chauffer et couvrir coûte toujours moins que démolir un béton gelé.
+y:sicak-ve-soguk-havada-beton|S|Regardez la météo la veille : tôt les jours chauds, vers midi les jours froids.
+y:sicak-ve-soguk-havada-beton|O|Notez températures de l’air et du béton et mode de cure.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|T|1 heure de lecture du périmètre avant signature évite des mois de litiges : l’économie la moins chère.
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|P|Transformez chaque phrase vague en « qui, quand, mesuré comment ».
+y:taseron-sozlesmesinde-teknik-ofis-kontrolu|S|Annexez un exemple de situation au contrat.
+y:teknik-ofis-nedir|T|Le bureau gagne en arrêtant l’erreur avant le chantier : un bon plan vaut mieux qu’une semaine de démolition.
+y:teknik-ofis-nedir|S|Un matin par semaine, bureau et chantier marchent ensemble.
+y:teknik-ofis-nedir|P|Réunissez plan, validation, métré et paiement sur une ligne.
+y:vinc-beklemesi-ve-ekip|T|Planifiez la grue heure par heure : le salaire qui attend s’ajoute à la location.
+y:vinc-beklemesi-ve-ekip|O|Notez effectif, heures et cause : délais et coûts en découlent.
+y:vinc-beklemesi-ve-ekip|P|Gardez des tâches sans grue en réserve.
+y:wms-wcs-plc-palet-izi|T|Partez du premier enregistrement manquant : on évite que 3 entreprises s’attendent.
+y:wms-wcs-plc-palet-izi|O|Synchronisez les horloges des 3 systèmes ; sinon le mauvais est accusé.
+y:wms-wcs-plc-palet-izi|P|Gardez un seul code-barres par palette du début à la fin.
+y:yapi-yaklasik-birim-maliyetleri-2026|T|Un mauvais groupe gonfle les taxes. Comparez usage et caractéristiques au tableau.
+y:yapi-yaklasik-birim-maliyetleri-2026|S|Vérifiez l’année : le chiffre de l’an passé est rejeté.
+y:yapi-yaklasik-birim-maliyetleri-2026|P|Gardez la même surface totale qu’au permis ; un écart est questionné.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|T|Arriver prêt au contrôle coûte moins que rappeler l’équipe et attendre un nouveau créneau.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|P|Remesurez avant de commander : attendre une pièce arrête le travail.
+y:yeni-zelanda-ve-turkiye-santiye-kulturu|O|Gardez plans validés et fiches dans un dossier sur site.
+y:yerden-isitma-mi-petek-mi|T|Ne choisissez pas la chaudière sans calcul de déperditions ; trop grosse, elle coûte à l’achat et à l’usage.
+y:yerden-isitma-mi-petek-mi|P|Photographiez et cotez les tubes avant de couvrir.
+y:yerden-isitma-mi-petek-mi|O|Donnez tôt l’épaisseur d’isolant et la résistance du revêtement ; un parquet épais réduit le rendement.

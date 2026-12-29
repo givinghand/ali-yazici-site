@@ -45,6 +45,9 @@ export const EMAIL = 'akyaz0261@gmail.com';
 export const LINKEDIN = cv.links.linkedin;
 // Kişinin başka sitelerdeki profilleri (yapısal veride sameAs): cv.json links alanına eklenen her adres buraya gelir
 export const SAME_AS: string[] = Object.values(cv.links as Record<string, string>).filter((u) => /^https:\/\//.test(u));
+// Görünen profil bağlantıları (alt bilgi ve iletişim); adresi boş olan gösterilmez
+export const PROFILES = ([['LinkedIn', 'linkedin'], ['Instagram', 'instagram'], ['Facebook', 'facebook'], ['YouTube', 'youtube'], ['ORCID', 'orcid']] as const)
+  .map(([name, k]) => ({ name, url: (cv.links as Record<string, string>)[k] })).filter((p) => p.url);
 // Sitenin herkese açık adresi (yapısal veri, llms.txt, CV PDF). Yayın derlemesinde GitHub Pages ayarından gelir
 // (SITE_URL + BASE_PATH); yerel derlemede ve github.io'dan derlenirse kendi alan adı kullanılır.
 const SITE_ENV = (import.meta.env.SITE || '').replace(/\/$/, '');

@@ -4,11 +4,11 @@
 //   yarıda okunsa, kopyalansa ya da ekran okuyucuyla dinlense de doğru sonuç alınır.
 // - prose(): başlıklarda bağlantı kopyalama. Gövde metni, listeler ve tablo değerleri ilk karede son
 //   hâliyle durur; gecikmeli belirme ve sayma yoktur.
-// - readMeter(): bölüm şeridinde kalan okuma süresi. sonBolum(): uzun yazıda kalınan bölüme dönüş.
+// - sonBolum(): uzun yazıda kalınan bölüme dönüş.
 // - calcFx(): hesap araçlarında girdi satırında kısa iz. Hepsi "prefers-reduced-motion" tercihine uyar.
 
 import { m, virgul } from './dil';
-import { kaydirinca, simdi } from './kare';
+import { kaydirinca } from './kare';
 
 type Clean = () => void;
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -148,24 +148,6 @@ export function toast(msg: string) {
   t.classList.remove('show'); void t.offsetWidth; t.classList.add('show');
   clearTimeout(toastT);
   toastT = window.setTimeout(() => t!.classList.remove('show'), 1800);
-}
-
-// ------------------------------------------------------------------ kalan okuma süresi
-// Süre bölüm şeridinde durur (pagefx.ts → subnav); metnin üstünde ayrı bir gösterge yoktur.
-export function readMeter(): Clean {
-  const body = document.querySelector<HTMLElement>('main .prose');
-  const el = document.querySelector<HTMLElement>('.sn-r');
-  if (!body || !el) return () => {};
-  const mins = Math.max(1, Math.round((body.textContent || '').trim().split(/\s+/).length / 200));
-  let son = '';
-  const f = () => {
-    const r = body.getBoundingClientRect();
-    const p = Math.min(1, Math.max(0, (innerHeight * 0.55 - r.top) / r.height));
-    const txt = p > 0.97 ? m('Bitti', 'Done') : `${Math.max(1, Math.ceil(mins * (1 - p)))} ${m('dk', 'min')}`;
-    return () => { if (txt !== son) { son = txt; el.textContent = txt; } };
-  };
-  simdi(f);
-  return kaydirinca(f);
 }
 
 // ------------------------------------------------------------------ kalınan bölüm

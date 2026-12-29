@@ -28,4 +28,4 @@ else:
                 if s['dil'] == dil and os.path.exists(yol + '.json'):
                     for uz in ('.json', '.mp3'):
                         t.add(yol + uz, arcname=f"ses/{s['yol']}{uz}")
-    print('eksik kalan:', sum(not hazir(s) for s in sayfalar))
+    print('tam' if all(hazir(s) for s in sayfalar) else 'eksik')

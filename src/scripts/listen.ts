@@ -369,7 +369,8 @@ export function listen(): Clean {
   if (tts) goster(); else if (go) go.hidden = true;
   // Sayfanın ses dosyası varsa ve metnin tamamını karşılıyorsa ona geçilir
   const kok = import.meta.env.BASE_URL.replace(/\/$/, '');
-  const yol = `${kok}/ses${location.pathname.slice(kok.length).replace(/\/(index\.html)?$/, '')}`;
+  // PUBLIC_SES: dosyalar site dışında tutuluyorsa adresi (deploy.yml verir)
+  const yol = `${import.meta.env.PUBLIC_SES || kok}/ses${location.pathname.slice(kok.length).replace(/\/(index\.html)?$/, '')}`;
   fetch(`${yol}.json`).then((r) => (r.ok ? r.json() : null)).then((v) => {
     if (!v || state !== 'idle') return;
     const harita = new Map<string, [number, number]>(v.b.map((x: [string, number, number]) => [x[0], [x[1], x[2]]]));

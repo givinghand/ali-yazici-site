@@ -84,7 +84,7 @@ jobs:
 
   sakla:
     needs: [plan, uret]
-    if: always() && needs.plan.result == 'success' && needs.plan.outputs.sayi != '0'
+    if: always() && needs.plan.result == 'success'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -96,6 +96,7 @@ jobs:
         with:
           name: metin
       - uses: actions/download-artifact@v4
+        if: needs.plan.outputs.sayi != '0'
         with:
           pattern: ses-*
           path: yeni
@@ -104,11 +105,20 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
-          mkdir -p hepsi indir
+          mkdir -p hepsi/ses yeni/ses indir
           gh release download ses -p 'ses-*.tar' -D indir || true
           for f in indir/*.tar; do [ -f "$f" ] && tar xf "$f" -C hepsi; done
-          [ -d yeni/ses ] && cp -r yeni/ses/. hepsi/ses/ 2>/dev/null || { mkdir -p hepsi/ses && cp -r yeni/ses/. hepsi/ses/; }
-          python3 scripts/ses/paket.py tar tum.json hepsi paket
+          cp -r yeni/ses/. hepsi/ses/
+          durum=$(python3 scripts/ses/paket.py tar tum.json hepsi paket)
+          echo "durum: $durum"
           gh release view ses >/dev/null 2>&1 || gh release create ses --title "Ses dosyaları" --notes "Yazıların sesli okuma dosyaları." --latest=false
           gh release upload ses paket/*.tar --clobber
+          # Hugging Face anahtarı tanımlıysa dosyalar oraya da konur; site oradan çalar
+          if [ -n "$HF_TOKEN" ]; then
+            python3 -m pip install --quiet --user --break-system-packages huggingface_hub
+            # Silinen sayfaların dosyaları yüklenmesin: yalnız paketlenenler
+            mkdir -p hf && for f in paket/*.tar; do tar xf "$f" -C hf; done
+            python3 scripts/ses/hf.py yukle hf "$durum"
+          fi

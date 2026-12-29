@@ -1012,12 +1012,12 @@ html[dir=rtl] .sn-rail { direction: ltr }
   .cs-meta dl, .cs-meta dl > div { grid-template-columns: minmax(0, 1fr) !important }
 }
 
-/* Menüde Danışmanlık: AKY temasının kırmızısı, kaya gibi kesik kenarlı zemin (bütün sayfalarda) */
+/* Menüde Danışmanlık: AKY temasının kırmızısı, çatlaklı, çok köşeli taş zemin (bütün sayfalarda) */
 @media (min-width: 901px) {
   html .nav ul:not(.lsm) .m-aky { margin-inline-end: 6px }
-  html .nav ul:not(.lsm) .m-aky > a { position: relative; isolation: isolate; color: #fff; font-weight: 600 }
-  html .nav ul:not(.lsm) .m-aky > a::before { content: ''; position: absolute; inset: 3px 0; z-index: -1; opacity: 1 !important; transform: none; border: 0; border-radius: 0; box-shadow: none; backdrop-filter: none; background: #a51220; clip-path: polygon(0 10%, 58% 0, 100% 14%, 97% 88%, 44% 100%, 3% 90%); transition: background .2s }
-  html .nav ul:not(.lsm) .m-aky > a:hover::before { background: #c41a2b }
+  html .nav ul:not(.lsm) .m-aky > a { position: relative; isolation: isolate; color: #fff; font-weight: 600; text-shadow: 0 1px 2px rgba(40, 2, 8, .75) }
+  html .nav ul:not(.lsm) .m-aky > a::before { content: ''; position: absolute; inset: -1px -4px; z-index: -1; opacity: 1 !important; transform: none; border: 0; border-radius: 0; box-shadow: none; backdrop-filter: none; background: url('../assets/aky/tas-sekme.webp') center / 100% 100% no-repeat; transition: filter .2s }
+  html .nav ul:not(.lsm) .m-aky > a:hover::before { filter: brightness(1.18) }
   html .nav ul:not(.lsm) .m-aky > a[aria-current=page]::after { background: #fff; bottom: 8px }
 }
 @media (max-width: 900px) { html .nav ul:not(.lsm) .m-aky > a, html .nav ul:not(.lsm) .m-aky > a small { color: #ff8a82 } }

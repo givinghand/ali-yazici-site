@@ -1,5 +1,5 @@
 ---
-// Danışmanlık sayfası (tüm dillerde), AKY adıyla: kırmızı kaya teması styles/aky.css, kaya yüzeyi scripts/kaya.ts.
+// Danışmanlık sayfası (tüm dillerde), Alkaya adıyla (logo AKY): kırmızı kaya teması styles/aky.css, kaya yüzeyi scripts/kaya.ts.
 // İçerik src/data/danismanlik.ts içinde; konu sayısı kaya duvarının tabaka sayısıdır.
 import Base from '../layouts/Base.astro';
 import '../styles/aky.css';
@@ -8,6 +8,7 @@ import { SABLONLAR, sablonText } from '../data/sablonlar';
 import { tools, toolText } from '../data/tools';
 import { yaziListe, adi } from '../lib/yazi';
 import { hece } from '../lib/hece';
+import duvar from '../data/kaya-duvar.json';
 import { EMAIL, PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { about, href, locale, tt, type Lang } from '../i18n';
 interface Props { lang?: Lang }
@@ -27,21 +28,9 @@ const projeler = `${about(lang)}#${lang === 'tr' ? 'projeler' : 'projects'}`;
 const title = T('İnşaat proje ve maliyet danışmanlığı', 'Construction project and cost consulting');
 const aciklama = T('Teklif, metraj, hakediş, iş programı, taşeron sözleşmesi ve otomatik depo projelerinde destek verdiğim konular ve çalışmanın nasıl ilerlediği.', 'The topics I support, from bids, take-off and progress payments to scheduling, subcontracts and automated warehouses, and how the work proceeds.');
 const url = PUBLIC_SITE + href('/danismanlik', lang) + '/';
-const ld = { '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#hizmet', url, name: title, description: aciklama, serviceType: title, brand: { '@type': 'Brand', name: 'AKY' }, provider: { '@id': PERSON_ID }, availableLanguage: ['tr', 'en'],
+const ld = { '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#hizmet', url, name: title, description: aciklama, serviceType: title, brand: { '@type': 'Brand', name: 'Alkaya' }, provider: { '@id': PERSON_ID }, availableLanguage: ['tr', 'en'],
   hasOfferCatalog: { '@type': 'OfferCatalog', name: title, inLanguage: locale(lang), itemListElement: basliklar.map((b) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: b.ad, description: b.soz } })) } };
-// Kaya duvarı: tabakaların ortak kırık çizgileri; sol kenar her tabakada farklı yerden kırılır
-let tohum = 41;
-const rs = () => ((tohum = (tohum * 16807) % 2147483647) - 1) / 2147483646;
-const NT = basliklar.length, yuv = (n: number) => n.toFixed(1);
-const cizgi = Array.from({ length: NT + 1 }, (_, k) => Array.from({ length: 8 }, (_, i) => [i / 7, (k / NT) * 96 + 2 + (3 - i) * 1.1 + (rs() - 0.5) * 3.2]));
-const tabakalar = Array.from({ length: NT }, (_, k) => {
-  const sol = 5 + rs() * 9, x = (t: number, s: number) => s + t * (100 - s), s1 = sol + (rs() - 0.5) * 5, s2 = sol + (rs() - 0.5) * 5;
-  const ust = cizgi[k].map(([t, y]) => `${yuv(x(t, s1))}% ${yuv(y + 0.22)}%`), alt = cizgi[k + 1].map(([t, y]) => `${yuv(x(t, s2))}% ${yuv(y - 0.22)}%`).reverse();
-  const orta = (cizgi[k][0][1] + cizgi[k + 1][0][1]) / 2;
-  return `polygon(${[...ust, ...alt, `${yuv(sol - 3.5)}% ${yuv(orta + 2)}%`, `${yuv(sol - 1)}% ${yuv(orta - 3)}%`].join(', ')})`;
-});
-// Tabakaların arkasındaki koyu dip: aralıklar çatlak gibi görünür
-const dip = `polygon(17% 3%, 100% 1%, 100% 97%, ${Array.from({ length: 9 }, (_, i) => `${yuv(15 + (i % 2) * 2.5)}% ${yuv(95 - i * 11)}%`).join(', ')})`;
+// Kaya duvarının kesim çizgileri görselle birlikte üretilir (scripts/aky-kaya.py duvar)
 ---
 <Base lang={lang} title={title} description={aciklama} marka="aky" darkTop>
   <div class="ak-sahne" data-kaya>
@@ -53,12 +42,20 @@ const dip = `polygon(17% 3%, 100% 1%, 100% 97%, ${Array.from({ length: 9 }, (_, 
         <p class="ak-cta"><a class="ak-btn" href={posta}>{T('E-posta yazın', 'Send an email')}</a><a class="ak-lnk" href={projeler}>{T('Çalıştığım projeler', 'Projects I have worked on')}</a></p>
       </div>
     </header>
-    <div class="ak-duvar" aria-hidden="true"><div><i class="ak-dip" style={`clip-path: ${dip}`}></i>{tabakalar.map((c) => <i class="ak-tabaka" style={`clip-path: ${c}`}></i>)}</div></div>
+    <svg class="ak-suz" width="0" height="0" aria-hidden="true"><filter id="oyma" x="-4%" y="-12%" width="108%" height="130%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="3" seed="4" /><feDisplacementMap in="SourceGraphic" scale="1.8" xChannelSelector="R" yChannelSelector="G" result="y" />
+      <feComponentTransfer in="y" result="d"><feFuncA type="table" tableValues="1 0" /></feComponentTransfer><feOffset in="d" dx=".8" dy="1.6" /><feGaussianBlur stdDeviation=".8" result="g" />
+      <feFlood flood-color="#1c0205" flood-opacity=".7" /><feComposite in2="g" operator="in" /><feComposite in2="y" operator="in" result="ic" />
+      <feOffset in="y" dx="1" dy="2" result="o" /><feFlood flood-color="#ffa696" flood-opacity=".72" /><feComposite in2="o" operator="in" result="isik" />
+      <feOffset in="y" dx="-1" dy="-1.5" result="u" /><feFlood flood-color="#2a0306" flood-opacity=".7" /><feComposite in2="u" operator="in" result="ust" />
+      <feMerge><feMergeNode in="isik" /><feMergeNode in="ust" /><feMergeNode in="y" /><feMergeNode in="ic" /></feMerge>
+    </filter></svg>
+    <div class="ak-duvar" aria-hidden="true"><div><i class="ak-dip" style={`clip-path: polygon(${duvar.dip})`}></i>{basliklar.map((b, i) => <a class="ak-tabaka" href={`#${b.id}`} tabindex="-1" style={`clip-path: polygon(${duvar.tabaka[i]})`}><span style={`top: ${duvar.yazi[i][0]}%; height: ${(Math.min(duvar.yazi[i][1], 92.5) - duvar.yazi[i][0]).toFixed(1)}%`}><b>{hece(b.ad, lang)}</b></span></a>)}</div></div>
     <section class="ak-konular wrap" aria-labelledby="konular">
       <h2 id="konular">{T('Destek verdiğim konular', 'Topics I can help with')}</h2>
       {basliklar.map((b, i) => (
         <section class="ak-t" style={`--i:${i}`} data-katman aria-labelledby={b.id}>
-          <h3 id={b.id}>{hece(b.ad, lang)}</h3>
+          <h3 id={b.id}><span>{hece(b.ad, lang)}</span></h3>
           <p>{b.soz}</p>
           <ul>{b.l.map((x) => <li>{x}</li>)}</ul>
           <dl>{b.kaynak.map((x) => <div><dt>{x.t}</dt><dd><a class="ak-lnk" href={x.h} dir="auto">{x.n}</a></dd></div>)}</dl>
@@ -72,13 +69,10 @@ const dip = `polygon(17% 3%, 100% 1%, 100% 97%, ${Array.from({ length: 9 }, (_, 
     <ol>{ADIMLAR.map((a) => { const [ad, soz] = T(a.tr, a.en); return <li><h3>{ad}</h3><p>{soz}</p></li>; })}</ol>
   </section>
 
-  <section class="ak-ad" data-nav-dark aria-labelledby="ad">
+  <section class="ak-ad" data-nav-dark aria-label="Alkaya">
     <div class="wrap">
-      <p class="ak-dev" aria-hidden="true" dir="ltr"><span>A</span><span>K</span><span>Y</span></p>
-      <div>
-        <h2 id="ad">{T('AKY adı nereden geliyor?', 'Where does the name AKY come from?')}</h2>
-        <p>{T('AKY, adımın baş harfleri: Ali Kasım Yazıcı. Aynı zamanda kırmızı kayayı anlatıyor: yük taşıyan, yerinden oynamayan sağlam zemin. Bir projenin maliyeti, sözleşmesi ve iş programı da böyle bir zemine oturmalı.', 'AKY stands for my initials, Ali Kasım Yazıcı. It also stands for red rock: solid ground that carries load and does not move. The cost, contract and schedule of a project should rest on ground like that.')}</p>
-      </div>
+      <p class="ak-dev" aria-hidden="true" dir="ltr">ALKAYA</p>
+      <p class="ak-soz">{T('Sağlam zemin, net hesap.', 'Solid ground, clear figures.')}</p>
     </div>
   </section>
 

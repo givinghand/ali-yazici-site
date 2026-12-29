@@ -14,7 +14,7 @@ import { seslendir, tabloOzet } from '../lib/seslendir.js';
 type Clean = () => void;
 type Chunk = { t: string; b: number; c: number }; // metin, blok sırası, öncesindeki karakter sayısı
 
-const BLOCKS = 'h1,h2,h3,h4,h5,p,li,blockquote,dt,dd,table';
+const BLOCKS = 'h1,h2,h3,h4,h5,p,li,blockquote,dt,dd,table,.kn,.tbl-cap';
 const SKIP = 'figure,pre,nav,.ptoc,.chips,[aria-hidden="true"],.listen,.kicker';
 const RATES = [1, 1.25, 1.5, 0.8];
 
@@ -34,15 +34,16 @@ function clean(el: HTMLElement, lang: string) {
   }
   const c = el.cloneNode(true) as HTMLElement;
   c.querySelectorAll('.hlink,sup,svg,script,style,[aria-hidden="true"],ul,ol').forEach((n) => n !== c && n.remove());
+  c.querySelector(':scope > b:first-child')?.matches('.kn > b') && c.querySelector('b')!.append('. ');
   let t = (c.textContent || '').replace(/\s+/g, ' ').trim();
   t = t.replace(/[→⟶➝]/g, ', ').replace(/[#*_|]/g, ' ').replace(/\s+([,.;:!?])/g, '$1').replace(/\s{2,}/g, ' ');
-  if (t && /^H\d$/.test(el.tagName) && !/[.!?:…]$/.test(t)) t += '.';
+  if (t && (/^H\d$/.test(el.tagName) || el.matches('.tbl-cap')) && !/[.!?:…]$/.test(t)) t += '.';
   return seslendir(t, lang);
 }
 
-// Bir bloğu ~200 karakteri geçmeyen parçalara böler: önce cümleler, uzun cümle noktalı virgül,
+// Bir bloğu ~160 karakteri geçmeyen parçalara böler: önce cümleler, uzun cümle noktalı virgül,
 // iki nokta ve virgüllerden, gerekirse boşluklardan; kısa parçalar sınırı aşmadan birleştirilir.
-const MAX = 200;
+const MAX = 160; // yavaş hızda da tarayıcının ~15 sn kesme sınırının altında kalır
 function greedy(parts: string[], out: string[]) {
   let cur = '';
   for (const p of parts) {
@@ -67,6 +68,8 @@ function pieces(t: string) { // "2. ölçüm" gibi sıra sayılarındaki nokta c
   return out;
 }
 
+const KADIN = /emel|yelda|seda|sonia|libby|maisie|aria|jenny|michelle|samantha|serena|kate|martha|zira|hazel|susan|female|salma|zariyah|hoda|laila|katja|amala|anna|petra|elvira|helena|m[oó]nica|paulina|denise|hortense|amelie|audrey|svetlana|irina|milena|katya/i;
+const ERKEK = /tolga|ahmet|cem\b|ryan|thomas|george|david|mark|daniel|arthur|guy\b|\bmale|hamed|shakir|naayf|conrad|killian|stefan|alvaro|pablo|jorge|henri|paul\b|claude|dmitry|pavel|yuri/i;
 function pickVoice(lang: string) {
   const vs = speechSynthesis.getVoices();
   const base = lang.slice(0, 2).toLowerCase();
@@ -74,6 +77,8 @@ function pickVoice(lang: string) {
   const score = (v: SpeechSynthesisVoice) => {
     const l = v.lang.replace('_', '-').toLowerCase(), n = v.name;
     let s = 0;
+    // Kadın sesi tercih edilir; tarayıcı cinsiyet bildirmediği için bilinen ses adlarına bakılır
+    if (KADIN.test(n)) s += 10; else if (ERKEK.test(n)) s -= 5;
     if (/natural|neural|online/i.test(n)) s += 6;
     if (/google/i.test(n)) s += 4;
     if (/premium|enhanced|siri/i.test(n)) s += 3;
@@ -185,11 +190,15 @@ export function listen(): Clean {
     const r = el.getBoundingClientRect();
     if (r.top < 150 || r.bottom > innerHeight - 40) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   };
-  const speak = (k: number) => {
+  // Okunan parçada kalınan yer (ses motoru sözcük olayı veriyorsa): devam ederken baş tarafı yinelenmez
+  let off = 0, errK = -1, sessiz = 0;
+  const speak = (k: number, from = 0) => {
     const my = ++tok;
     i = Math.max(0, Math.min(k, chunks.length - 1));
     const ch = chunks[i];
-    const u = new SpeechSynthesisUtterance(ch.t);
+    off = from; sessiz = 0;
+    const u = new SpeechSynthesisUtterance(ch.t.slice(from));
+    u.onboundary = (e) => { if (my === tok && e.name !== 'sentence') off = from + e.charIndex; };
     u.lang = voice?.lang || (lang.slice(0, 2) === 'ar' ? 'ar-SA' : yerel());
     if (voice) u.voice = voice;
     u.rate = rate;
@@ -202,6 +211,8 @@ export function listen(): Clean {
     u.onerror = (e) => {
       keep.delete(u);
       if (my !== tok || e.error === 'interrupted' || e.error === 'canceled') return;
+      // Geçici hatada parça atlanmaz, kaldığı yerden bir kez daha denenir
+      if (errK !== i && e.error !== 'not-allowed' && e.error !== 'synthesis-unavailable') { errK = i; speak(i, off); return; }
       // Ses motoru hiç çalışmıyorsa parçaları boşuna tüketmeden durur ve not düşer
       if (++fails >= 2 || e.error === 'not-allowed' || e.error === 'synthesis-unavailable') { stop(); note.textContent = note.dataset.lNoengine || ''; note.hidden = false; return; }
       if (i + 1 < chunks.length) speak(i + 1); else stop();
@@ -214,6 +225,13 @@ export function listen(): Clean {
     if (synth.paused) synth.resume();
   };
   const halt = () => { tok++; synth.cancel(); };
+  // Bazı tarayıcılar "bitti" olayını hiç göndermiyor: motor 3 sn sessiz kalırsa sıradaki parçaya geçilir
+  const bekci = setInterval(() => {
+    if (state !== 'play' || synth.speaking !== false || synth.pending) { sessiz = 0; return; }
+    if (++sessiz < 3) return;
+    halt();
+    if (i + 1 < chunks.length) speak(i + 1); else stop(true);
+  }, 1000);
   function stop(finished = false) {
     halt();
     state = 'idle';
@@ -222,7 +240,7 @@ export function listen(): Clean {
     ui();
     if (finished) { box.classList.add('done'); setTimeout(() => box.classList.remove('done'), 2400); }
   }
-  const start = async (k: number) => {
+  const start = async (k: number, from = 0) => {
     if (!voiceDone) {
       await voicesReady();
       voice = pickVoice(lang);
@@ -230,25 +248,25 @@ export function listen(): Clean {
       if (!voice && speechSynthesis.getVoices().length) { note.textContent = note.dataset.lNovoice || ''; note.hidden = false; }
     }
     halt();
-    speak(k);
+    speak(k, from);
   };
 
   const onPlay = () => {
     if (state === 'play') { halt(); state = 'pause'; ui(); return; }
-    start(state === 'pause' ? i : 0);
+    start(state === 'pause' ? i : 0, state === 'pause' ? off : 0);
   };
   const jump = (d: number) => {
     if (state === 'idle') return;
     const b = chunks[i].b;
     const target = d < 0 ? (i > first[b] ? b : Math.max(0, b - 1)) : Math.min(live.length - 1, b + 1);
     lastUser = 0;
-    if (state === 'pause') { i = first[target]; mark(live[target]); ui(); return; }
+    if (state === 'pause') { i = first[target]; off = 0; mark(live[target]); ui(); return; }
     halt(); speak(first[target]);
   };
   const onRate = () => {
     rate = RATES[(RATES.indexOf(rate) + 1) % RATES.length];
     localStorage.setItem('ay-rate', String(rate));
-    if (state === 'play') { halt(); speak(i); } else ui();
+    if (state === 'play') { halt(); speak(i, off); } else ui();
   };
   // Tablo satırlarını aç/kapat: okuma, bulunduğu yerden sürer
   const tblB = $<HTMLButtonElement>('.ls-tbl');
@@ -263,11 +281,13 @@ export function listen(): Clean {
     kur();
     let b = live.findIndex((x) => blocks.indexOf(x) >= sira); if (b < 0) b = live.length - 1;
     i = state === 'idle' ? 0 : first[b];
+    off = 0;
     if (state === 'play') speak(i); else { if (state === 'pause') mark(live[b]); ui(); }
   };
   tblB.addEventListener('click', onTablo);
   const onBlock = (e: MouseEvent) => {
-    if (state === 'idle') return;
+    // Kaydırmayı durdurmak için yapılan dokunuş okumayı başka yere atlatmasın
+    if (state === 'idle' || Date.now() - lastTouch < 600) return;
     const t = e.target as HTMLElement;
     if (t.closest('a,button,input,select,textarea,summary') || getSelection()?.toString()) return;
     const el = t.closest<HTMLElement>('.ls-blk');
@@ -280,13 +300,15 @@ export function listen(): Clean {
     if (state === 'idle' || e.key !== 'Escape') return;
     stop();
   };
+  let lastTouch = 0;
   const onUser = () => { lastUser = Date.now(); };
+  const onTouch = () => { lastUser = lastTouch = Date.now(); };
   const onLeave = () => { if (state !== 'idle') { tok++; synth.cancel(); } };
 
   play.addEventListener('click', onPlay);
   // Sayfa başlığındaki "Sesli dinle" düğmesi baştan başlatır; okunan blok kendiliğinden görünüme gelir
   const go = document.querySelector<HTMLButtonElement>('[data-listen-go]');
-  const onGo = () => { lastUser = 0; if (state !== 'play') start(state === 'pause' ? i : 0); };
+  const onGo = () => { lastUser = 0; if (state !== 'play') start(state === 'pause' ? i : 0, state === 'pause' ? off : 0); };
   if (go) { go.hidden = false; go.addEventListener('click', onGo); }
   back.addEventListener('click', () => jump(-1));
   fwd.addEventListener('click', () => jump(1));
@@ -295,7 +317,7 @@ export function listen(): Clean {
   document.addEventListener('click', onBlock);
   document.addEventListener('keydown', onKey);
   addEventListener('wheel', onUser, { passive: true });
-  addEventListener('touchmove', onUser, { passive: true });
+  addEventListener('touchmove', onTouch, { passive: true });
   addEventListener('pagehide', onLeave);
   document.addEventListener('astro:before-preparation', onLeave);
   synth.cancel();
@@ -307,7 +329,8 @@ export function listen(): Clean {
     document.removeEventListener('click', onBlock);
     document.removeEventListener('keydown', onKey);
     removeEventListener('wheel', onUser);
-    removeEventListener('touchmove', onUser);
+    removeEventListener('touchmove', onTouch);
+    clearInterval(bekci);
     removeEventListener('pagehide', onLeave);
     document.removeEventListener('astro:before-preparation', onLeave);
     document.documentElement.classList.remove('listen-on');

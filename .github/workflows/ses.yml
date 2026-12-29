@@ -1,0 +1,113 @@
+# Yazıların sesli okuma dosyalarını üretir (scripts/ses). Yalnız metni değişen sayfalar yeniden üretilir.
+# Dosyalar "ses" adlı sürümde (release) tutulur; Yayınla iş akışı oradan alıp siteye koyar.
+name: Seslendirme
+
+on:
+  push:
+    branches: [main]
+    paths: ['src/content/**', 'src/components/Listen.astro', 'src/scripts/listen.ts', 'src/lib/seslendir.js', 'scripts/ses/**', '.github/workflows/ses.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ses
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      parcalar: ${{ steps.plan.outputs.parcalar }}
+      sayi: ${{ steps.plan.outputs.sayi }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npx astro build
+      - run: node scripts/ses/metin.mjs metin.json
+      - name: Hazır olanları ayır
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p eski indir
+          gh release download ses -p 'ses-*.tar' -D indir || true
+          for f in indir/*.tar; do [ -f "$f" ] && tar xf "$f" -C eski; done
+          cp metin.json tum.json
+          n=$(python3 scripts/ses/paket.py plan metin.json eski)
+          sayi=$(( n < 20 ? n : 20 ))
+          echo "üretilecek sayfa: $n"
+          echo "sayi=$sayi" >> "$GITHUB_OUTPUT"
+          echo "parcalar=$(python3 -c "import json;print(json.dumps(list(range($sayi))))")" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: metin
+          path: |
+            metin.json
+            tum.json
+          retention-days: 3
+
+  uret:
+    needs: plan
+    if: needs.plan.outputs.sayi != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        parca: ${{ fromJSON(needs.plan.outputs.parcalar) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: metin
+      - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - run: python3 -m pip install --quiet --user --break-system-packages sherpa-onnx==2.0.4 numpy
+      - run: python3 scripts/ses/model.py "$RUNNER_TEMP/model"
+      - run: python3 scripts/ses/uret.py metin.json "$RUNNER_TEMP/model" cikti ${{ matrix.parca }} ${{ needs.plan.outputs.sayi }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ses-${{ matrix.parca }}
+          path: cikti
+          retention-days: 3
+
+  sakla:
+    needs: [plan, uret]
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.sayi != '0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: metin
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ses-*
+          path: yeni
+          merge-multiple: true
+      - name: Birleştir ve sakla
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mkdir -p hepsi indir
+          gh release download ses -p 'ses-*.tar' -D indir || true
+          for f in indir/*.tar; do [ -f "$f" ] && tar xf "$f" -C hepsi; done
+          [ -d yeni/ses ] && cp -r yeni/ses/. hepsi/ses/ 2>/dev/null || { mkdir -p hepsi/ses && cp -r yeni/ses/. hepsi/ses/; }
+          python3 scripts/ses/paket.py tar tum.json hepsi paket
+          gh release view ses >/dev/null 2>&1 || gh release create ses --title "Ses dosyaları" --notes "Yazıların sesli okuma dosyaları." --latest=false
+          gh release upload ses paket/*.tar --clobber

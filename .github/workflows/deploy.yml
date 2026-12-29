@@ -6,7 +6,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: [Piyasa verisi, Haftalık SEO]
+    workflows: [Piyasa verisi, Haftalık SEO, Seslendirme]
     types: [completed]
     branches: [main]
   workflow_dispatch:
@@ -47,6 +47,14 @@ jobs:
           SITE_URL: ${{ steps.pages.outputs.origin }}
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
           GOATCOUNTER: ${{ vars.GOATCOUNTER }}
+      # Sesli okuma dosyaları (Seslendirme iş akışı üretir); yoksa oynatıcı cihaz sesiyle okur
+      - name: Ses dosyaları
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download ses -p 'ses-*.tar' -D "$RUNNER_TEMP/ses"
+          for f in "$RUNNER_TEMP"/ses/*.tar; do tar xf "$f" -C dist; done
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist

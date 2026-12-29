@@ -1,5 +1,5 @@
-// Yazıları sesli dinleme (Listen.astro). Tarayıcının konuşma sentezi (Web Speech API) kullanılır:
-// sunucu, anahtar ya da ses dosyası gerekmez; ses cihazın kendi (çoğu zaman yapay zeka tabanlı) sesidir.
+// Yazıları sesli dinleme (Listen.astro). Sayfanın hazır ses dosyası varsa (/ses/…, scripts/ses) o çalınır:
+// her cihazda aynı ses, atlamasız. Dosya yoksa ya da metin değiştiyse cihazın konuşma sentezi (Web Speech API) okur.
 // - Metin, sayfadaki sırayla paragraf/başlık/madde bloklarına, bloklar da kısa cümle parçalarına bölünür
 //   (Chrome uzun tek parçayı ~15 sn sonra kesiyor).
 // - Duraklatma, tarayıcıların pause/resume hatalarından kaçınmak için iptal + aynı parçadan yeniden başlatmadır.
@@ -12,7 +12,13 @@ import { m, virgul, yerel } from './dil';
 import { seslendir, tabloOzet } from '../lib/seslendir.js';
 
 type Clean = () => void;
-type Chunk = { t: string; b: number; c: number }; // metin, blok sırası, öncesindeki karakter sayısı
+type Chunk = { t: string; b: number; c: number; s?: number; e?: number }; // metin, blok sırası, öncesindeki karakter (ses dosyasında saniye) sayısı, dosyadaki başlangıç ve bitiş
+// Hazır ses dosyasında bir bloğun yeri, okunan metnin özetiyle bulunur (scripts/ses/metin.mjs aynı işlevi kullanır)
+const ozet = (t: string) => { let h = 0x811c9dc5; for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 0x01000193); return (h >>> 0).toString(36) + '.' + t.length; };
+const NOT: Record<string, string> = {
+  tr: 'Bu ses bilgisayarda üretildi.', en: 'This voice is computer-generated.', de: 'Diese Stimme wurde am Computer erzeugt.', fr: 'Cette voix est générée par ordinateur.',
+  es: 'Esta voz está generada por ordenador.', ar: 'هذا الصوت مولَّد بالحاسوب.', ru: 'Этот голос создан на компьютере.',
+};
 
 const BLOCKS = 'h1,h2,h3,h4,h5,p,li,blockquote,dt,dd,table,.kn,.tbl-cap';
 const SKIP = 'figure,pre,nav,.ptoc,.chips,[aria-hidden="true"],.listen,.kicker';
@@ -98,8 +104,9 @@ const voicesReady = () => new Promise<void>((res) => {
 
 export function listen(): Clean {
   const box = document.querySelector<HTMLElement>('[data-listen]');
-  if (!box || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return () => {};
-  const synth = window.speechSynthesis;
+  if (!box) return () => {};
+  const tts = 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+  const synth: any = tts ? window.speechSynthesis : { cancel() {}, speaking: false, pending: false };
   const lang = document.documentElement.lang || 'tr';
 
   // Okunacak bloklar, sayfa sırasıyla
@@ -125,6 +132,11 @@ export function listen(): Clean {
   const sec: string[] = []; // her bloğun bağlı olduğu başlık (çubukta gösterilir)
   let satirli = false; // tablolar satır satır okunsun mu
   try { satirli = localStorage.getItem('ay-tablo') === '1'; } catch {}
+  // Ses dosyası üretimi okunacak metni buradan alır (tablo satırları dahil)
+  (box as any).ayMetin = () => blocks.map((el) => clean(el, lang)).filter(Boolean).map((t) => ({ h: ozet(t), t }));
+  let ses: Map<string, [number, number]> | null = null; // hazır ses dosyası: metin özeti → [başlangıç, bitiş]
+  const audio = new Audio();
+  audio.preload = 'none';
   const kur = () => {
     chars = 0; chunks.length = first.length = live.length = sec.length = 0;
     let head = '';
@@ -137,6 +149,7 @@ export function listen(): Clean {
       sec.push(head);
       live.push(el);
       first.push(chunks.length);
+      if (ses) { const [s, e] = ses.get(ozet(t))!; chunks.push({ t, b, c: chars, s, e }); chars += e - s; return; }
       for (const p of pieces(t)) { chunks.push({ t: p, b, c: chars }); chars += p.length + 1; }
     });
     blocks.forEach((el) => el.classList.toggle('ls-blk', live.includes(el)));
@@ -160,6 +173,7 @@ export function listen(): Clean {
 
   const fmtRate = (r: number) => `${String(r).replace('.', virgul() ? ',' : '.')}×`;
   const left = (k: number) => {
+    if (ses) return Math.max(1, Math.round((chars - (chunks[k]?.c || 0)) / 60 / rate));
     const w = chunks.slice(k).reduce((n, c) => n + c.t.split(/\s+/).length, 0);
     return Math.max(1, Math.round(w / (WPM * rate)));
   };
@@ -192,7 +206,38 @@ export function listen(): Clean {
   };
   // Okunan parçada kalınan yer (ses motoru sözcük olayı veriyorsa): devam ederken baş tarafı yinelenmez
   let off = 0, errK = -1, sessiz = 0;
+  // Hazır dosyada çalma: from verilmişse (saniye) kaldığı yerden sürer
+  const cal = (k: number, from: number) => {
+    const my = ++tok;
+    i = Math.max(0, Math.min(k, chunks.length - 1));
+    audio.currentTime = from || chunks[i].s!;
+    audio.playbackRate = rate;
+    state = 'play';
+    mark(live[chunks[i].b]);
+    ui();
+    audio.play().catch((e) => { if (my !== tok || e.name === 'AbortError') return; if (e.name === 'NotAllowedError') { state = 'pause'; off = audio.currentTime; ui(); } else sesiBirak(); });
+  };
+  // Dosya çalınamazsa cihaz sesine dönülür
+  const sesiBirak = () => {
+    const b = state === 'idle' ? 0 : chunks[i].b, oynuyor = state === 'play';
+    halt(); ses = null; note.hidden = true; kur();
+    if (!tts) { state = 'idle'; box.hidden = true; return; }
+    off = 0; i = first[b] || 0;
+    if (oynuyor) speak(i); else ui();
+  };
+  audio.addEventListener('error', () => { if (ses) sesiBirak(); });
+  audio.addEventListener('timeupdate', () => {
+    if (!ses || state !== 'play' || audio.seeking || audio.currentTime < chunks[i].e!) return;
+    const n = chunks[i + 1];
+    if (!n) { stop(true); return; }
+    if (n.s! - audio.currentTime > 1) audio.currentTime = n.s!; // okunmayan tablo satırları atlanır
+    if (audio.currentTime >= n.s! - .3) { i++; mark(live[n.b]); ui(); }
+  });
+  audio.addEventListener('ended', () => { if (ses && state === 'play') stop(true); });
+  // Kilit ekranı, kulaklık düğmesi ya da arama sesi durdurursa düğme de güncellenir
+  audio.addEventListener('pause', () => { if (ses && state === 'play' && audio.paused && !audio.ended) { state = 'pause'; off = audio.currentTime; ui(); } });
   const speak = (k: number, from = 0) => {
+    if (ses) return cal(k, from);
     const my = ++tok;
     i = Math.max(0, Math.min(k, chunks.length - 1));
     const ch = chunks[i];
@@ -224,10 +269,10 @@ export function listen(): Clean {
     synth.speak(u);
     if (synth.paused) synth.resume();
   };
-  const halt = () => { tok++; synth.cancel(); };
+  const halt = () => { tok++; synth.cancel(); if (ses) audio.pause(); };
   // Bazı tarayıcılar "bitti" olayını hiç göndermiyor: motor 3 sn sessiz kalırsa sıradaki parçaya geçilir
   const bekci = setInterval(() => {
-    if (state !== 'play' || synth.speaking !== false || synth.pending) { sessiz = 0; return; }
+    if (ses || state !== 'play' || synth.speaking !== false || synth.pending) { sessiz = 0; return; }
     if (++sessiz < 3) return;
     halt();
     if (i + 1 < chunks.length) speak(i + 1); else stop(true);
@@ -241,7 +286,7 @@ export function listen(): Clean {
     if (finished) { box.classList.add('done'); setTimeout(() => box.classList.remove('done'), 2400); }
   }
   const start = async (k: number, from = 0) => {
-    if (!voiceDone) {
+    if (!ses && !voiceDone) {
       await voicesReady();
       voice = pickVoice(lang);
       voiceDone = true;
@@ -252,7 +297,7 @@ export function listen(): Clean {
   };
 
   const onPlay = () => {
-    if (state === 'play') { halt(); state = 'pause'; ui(); return; }
+    if (state === 'play') { if (ses) off = audio.currentTime; halt(); state = 'pause'; ui(); return; }
     start(state === 'pause' ? i : 0, state === 'pause' ? off : 0);
   };
   const jump = (d: number) => {
@@ -266,7 +311,7 @@ export function listen(): Clean {
   const onRate = () => {
     rate = RATES[(RATES.indexOf(rate) + 1) % RATES.length];
     localStorage.setItem('ay-rate', String(rate));
-    if (state === 'play') { halt(); speak(i, off); } else ui();
+    if (state === 'play') { if (ses) off = audio.currentTime; halt(); speak(i, off); } else ui();
   };
   // Tablo satırlarını aç/kapat: okuma, bulunduğu yerden sürer
   const tblB = $<HTMLButtonElement>('.ls-tbl');
@@ -303,13 +348,13 @@ export function listen(): Clean {
   let lastTouch = 0;
   const onUser = () => { lastUser = Date.now(); };
   const onTouch = () => { lastUser = lastTouch = Date.now(); };
-  const onLeave = () => { if (state !== 'idle') { tok++; synth.cancel(); } };
+  const onLeave = () => { if (state !== 'idle') halt(); };
 
   play.addEventListener('click', onPlay);
   // Sayfa başlığındaki "Sesli dinle" düğmesi baştan başlatır; okunan blok kendiliğinden görünüme gelir
   const go = document.querySelector<HTMLButtonElement>('[data-listen-go]');
   const onGo = () => { lastUser = 0; if (state !== 'play') start(state === 'pause' ? i : 0, state === 'pause' ? off : 0); };
-  if (go) { go.hidden = false; go.addEventListener('click', onGo); }
+  if (go) go.addEventListener('click', onGo);
   back.addEventListener('click', () => jump(-1));
   fwd.addEventListener('click', () => jump(1));
   rateB.addEventListener('click', onRate);
@@ -321,8 +366,22 @@ export function listen(): Clean {
   addEventListener('pagehide', onLeave);
   document.addEventListener('astro:before-preparation', onLeave);
   synth.cancel();
-  box.hidden = false;
-  ui();
+  const goster = () => { box.hidden = false; if (go) go.hidden = false; ui(); };
+  if (tts) goster(); else if (go) go.hidden = true;
+  // Sayfanın ses dosyası varsa ve metnin tamamını karşılıyorsa ona geçilir
+  const kok = import.meta.env.BASE_URL.replace(/\/$/, '');
+  const yol = `${kok}/ses${location.pathname.slice(kok.length).replace(/\/(index\.html)?$/, '')}`;
+  fetch(`${yol}.json`).then((r) => (r.ok ? r.json() : null)).then((v) => {
+    if (!v || state !== 'idle') return;
+    const harita = new Map<string, [number, number]>(v.b.map((x: [string, number, number]) => [x[0], [x[1], x[2]]]));
+    if ((box as any).ayMetin().some((x: { h: string }) => !harita.has(x.h))) return;
+    ses = harita;
+    audio.src = `${yol}.mp3?v=${v.k}`;
+    kur();
+    note.textContent = NOT[lang.slice(0, 2)] || NOT.en;
+    note.hidden = false;
+    goster();
+  }).catch(() => {});
 
   return () => {
     onLeave();

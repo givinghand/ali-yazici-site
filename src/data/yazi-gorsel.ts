@@ -100,7 +100,7 @@ export const YAZI_SVG: Record<string, (t: T, lang: Lang) => string> = {
   paket: (t, lang) => {
     const d: [S, S, S, string][] = [
       [['Bir katın duvarlarını ölç, kapı boşluklarını düş', 'Measure the walls of one floor, deduct door openings'], ['Metraj', 'Take-off'], ['Metraj cetveli', 'Take-off sheet'], 'metraj-cetveli-sablonu'],
-      [['Paftalar arasında uyuşmayan bir ölçüyü sor', 'Ask about a dimension that differs between drawings'], ['Doküman kontrolü', 'Document control'], ['RFI ve doküman listesi', 'RFI and document register'], 'rfi-ve-dokuman-kayit-listesi'],
+      [['Projeler arasında uyuşmayan bir ölçüyü sor', 'Ask about a dimension that differs between drawings'], ['Doküman kontrolü', 'Document control'], ['RFI ve doküman listesi', 'RFI and document register'], 'rfi-ve-dokuman-kayit-listesi'],
       [['Duvarın birim fiyatını girdilerinden kur', "Build the wall's unit rate from its inputs"], ['Keşif ve maliyet', 'Estimating'], ['Birim fiyat analizi', 'Unit rate analysis'], 'birim-fiyat-analizi-sablonu'],
       [['Sahada ölç, ataşmanla karşılaştır', 'Measure on site, compare with the measurement sheet'], ['Metraj ve hakediş', 'Take-off and payment'], ['Metraj cetveli, 2. ölçüm sütunu', 'Take-off sheet, second-measurement column'], 'metraj-cetveli-sablonu'],
       [['Kümülatif hakedişi doldur, neti açıkla', 'Fill in the cumulative payment, explain the net amount'], ['Hakediş', 'Payment'], ['Hakediş icmali', 'Payment summary'], 'hakedis-icmal-sablonu']];

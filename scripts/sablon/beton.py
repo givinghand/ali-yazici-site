@@ -30,7 +30,7 @@ def kur(ornek):
     # Döküm bilgisi
     bl.bolum(5, 'Kimlik|Identification')
     r = 6
-    for m, v, o in (('Proje|Project', 'Örnek konut projesi / Example housing project', {}), ('Döküm no|Pour no.', 'DÖ-041 / PR-041', {}), ('Blok, kat, aks|Block, level, grid', 'B blok, 4. kat, 1–5 / A–D / Block B, L4', {}), ('Eleman|Element', 'Döşeme ve kirişler / Slab and beams', {}), ('Paftalar|Drawings', 'PRJ-STR-DWG-B1-0104 / C', {}), ('Döküm tarihi|Pour date', T(2026, 8, 10), {'fmt': TARIH}), ('Planlanan başlangıç|Planned start', S(12, 30), {'fmt': SAAT}), ('Beton üreticisi ve santral|Supplier and plant', 'Örnek Hazır Beton, Kemalpaşa / Example Ready-mix, Kemalpasa', {}), ('Şartname maddesi|Specification clause', 'Teknik şartname 5.4 (örnek) / Specification 5.4 (example)', {})):
+    for m, v, o in (('Proje|Project', 'Örnek konut projesi / Example housing project', {}), ('Döküm no|Pour no.', 'DÖ-041 / PR-041', {}), ('Blok, kat, aks|Block, level, grid', 'B blok, 4. kat, 1–5 / A–D / Block B, L4', {}), ('Eleman|Element', 'Döşeme ve kirişler / Slab and beams', {}), ('Projeler|Drawings', 'PRJ-STR-DWG-B1-0104 / C', {}), ('Döküm tarihi|Pour date', T(2026, 8, 10), {'fmt': TARIH}), ('Planlanan başlangıç|Planned start', S(12, 30), {'fmt': SAAT}), ('Beton üreticisi ve santral|Supplier and plant', 'Örnek Hazır Beton, Kemalpaşa / Example Ready-mix, Kemalpasa', {}), ('Şartname maddesi|Specification clause', 'Teknik şartname 5.4 (örnek) / Specification 5.4 (example)', {})):
         r = bl.alanlar(r, [(m, v, dict(inp=True, **o))], 'A', 'B', 'C', 'H')
     r = 16; bl.bolum(r, 'Beton ve kabul sınırları|Concrete and acceptance limits')
     alan = {}
@@ -126,7 +126,7 @@ def kur(ornek):
         rp.yuk(r, 27)
     bos = lambda a: f'=IF({a}="","",{a})'
     SOL, SAG, TUM = ('A', 'A', 'B', 'C'), ('D', 'D', 'E', 'F'), ('A', 'A', 'B', 'F')
-    rp.bolum(5, 'Döküm|Pour'); cift(6, [(SOL, 'Planlanan başlangıç|Planned start', bos(P['bas']), SAAT), (SAG, 'Üretici|Supplier', bos(P['ure']), None)]); cift(7, [(SOL, 'Eleman|Element', bos(P['ele']), None), (SAG, 'Pafta|Drawing', bos(P['paf']), None)]); cift(8, [(SOL, 'Beton sınıfı|Class', bos(alan['sin']), None), (SAG, 'Aranan dayanım (MPa)|Required strength', f'={fck}', '0')])
+    rp.bolum(5, 'Döküm|Pour'); cift(6, [(SOL, 'Planlanan başlangıç|Planned start', bos(P['bas']), SAAT), (SAG, 'Üretici|Supplier', bos(P['ure']), None)]); cift(7, [(SOL, 'Eleman|Element', bos(P['ele']), None), (SAG, 'Proje|Drawing', bos(P['paf']), None)]); cift(8, [(SOL, 'Beton sınıfı|Class', bos(alan['sin']), None), (SAG, 'Aranan dayanım (MPa)|Required strength', f'={fck}', '0')])
     rp.bolum(11, 'Ön kontrol ve izin|Check and permission'); cift(12, [(SOL, 'Kontrol listesi|Checklist', f'={sonuc}', None), (SAG, 'Düzeltilen madde|Items corrected', f'=COUNTIF({K("st")},"Düzeltildi / Corrected")', '0')]); cift(13, [(SOL, 'İzni veren|Permission by', bos(izv), None), (SAG, 'İzin saati|Time', bos(izin), SAAT)])
     rp.bolum(15, 'Döküm verileri|Pour data')
     bas, bit = f'INDEX({M("s3")},1)', f'LOOKUP(9.99E+307,{M("s4")})'

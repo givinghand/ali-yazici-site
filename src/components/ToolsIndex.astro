@@ -23,7 +23,7 @@ const acik = tools.filter((x) => x.status !== 'planned').length;
 const ARA: Record<string, { f: string }> = { 'nakit-akisi': { f: 'nakit-akisi-s-egrisi-sablonu' }, 'ihale-teklif': { f: 'birim-fiyat-analizi-sablonu' } };
 ---
 <Base lang={lang} title={T('İnşaat hesap araçları: fiyat farkı, yapı maliyeti, ASRS', 'Construction calculators: escalation, building cost, ASRS')} description={T('Otomatik depo, fiyat farkı, kaba yapı, yapı denetimi ve yapı yaklaşık maliyeti için 5 araç. Örnek girdileri ve sonuçları karşılaştırın.', '5 calculators for automated warehouses, price escalation, structural frames, inspection fees and building unit costs. Compare inputs and results.')} darkTop>
-  <PageStage lang={lang} variant="tools" meta={[[T('Pafta', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), T(`${acik} araç kullanıma açık · ${tools.length - acik} araç hazırlanıyor`, E`${acik} available · ${tools.length - acik} in preparation`)], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
+  <PageStage lang={lang} variant="tools" meta={[[T('Proje', 'Sheet'), 'C-200'], [T('Araç', 'Tools'), T(`${acik} araç kullanıma açık · ${tools.length - acik} araç hazırlanıyor`, E`${acik} available · ${tools.length - acik} in preparation`)], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap">
     <p class="kicker">{T('İnşaat maliyeti hesaplama araçları', 'Construction cost calculators')}</p>
     <h1>{T('Hangi hesabı yapmak istiyorsunuz?', 'Choose a calculator by the decision you need to make')}</h1>

@@ -39,7 +39,7 @@ Beton pompası için ayakları açık hâlde yaklaşık 8 × 10 m düz ve sert a
 | Alan | Ne gerekir? | Püf noktası |
 |---|---|---|
 | Sınır | Çit, kapı, tabela, aydınlatma | Tabelayı ruhsattaki bilgilerle doldurun |
-| Ofis | Masa, yazıcı, pafta askısı, internet | Kapıyı gören pencere bırakın |
+| Ofis | Masa, yazıcı, proje askısı, internet | Kapıyı gören pencere bırakın |
 | Depo | Kilitli konteyner, raf, teslim defteri | Pahalı ve küçük malzemeyi en içeri koyun |
 | Demir sahası | Kalas, etiket, kesme–bükme tezgâhı | Çapları ayrı ayrı istifleyin |
 | Çimento, alçı | Kapalı yer, palet | Yerden 10 cm yüksek, duvardan 20 cm uzak |
@@ -58,7 +58,7 @@ Su için de aynı mantık geçerlidir. Kür, harç ve yıkama aynı saate denk g
 
 Araç gereç ilk ay kaybolmaya başlar, çünkü kimin aldığı yazılmaz. Her alete numara verin, teslim defterinde aldı ve getirdi saatini tutun. Kütüphanede kitap nasıl kayıtsız çıkmıyorsa hilti de çıkmasın. Malzeme tarafı için [şantiye envanter takibi](/yazilar/santiye-envanter-takibi) yazısındaki düzeni kullanabilirsiniz.
 
-İlk gün açılması gereken 4 kayıt daha var: günlük rapor, pafta listesi, irsaliye klasörü ve fotoğraf arşivi. Komşu binaların mevcut hâlini de kazıdan önce fotoğraflayın.
+İlk gün açılması gereken 4 kayıt daha var: günlük rapor, proje listesi, irsaliye klasörü ve fotoğraf arşivi. Komşu binaların mevcut hâlini de kazıdan önce fotoğraflayın.
 
 ## Sık yapılan hatalar
 
@@ -79,4 +79,4 @@ Sözleşmede mobilizasyon ya da genel gider kalemi varsa girer. Yoksa birim fiya
 Ruhsat tarihi ve numarası, iş sahibi, müteahhit, proje müellifleri, şantiye şefi ve yapı denetim kuruluşu. Belediyenin istediği ölçü ve bilgileri sorun.
 
 **Küçük inşaatta ofis gerekir mi?**
-Konteyner şart değil, ama kuru bir yerde güncel paftanın ve ruhsatın bulunması gerekir.
+Konteyner şart değil, ama kuru bir yerde güncel projenin ve ruhsatın bulunması gerekir.

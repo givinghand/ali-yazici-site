@@ -52,7 +52,7 @@ const ld = [{ '@type': 'Dataset', name: title, description: T(`${ad} için inşa
   lede={ana ? T(`${da} örnek konutun KDV hariç karkas maliyeti ${tl(kb)}/m² oldu. Bu tahmin, sabit imalat oranlarıyla güncellenen fiyatlara dayanıyor. Resmî veri serileri aşağıda ayrı satırlarda yer alıyor.`, E`In ${ad} the frame cost of the example housing block was ${tl(kb)}/m², excluding VAT. The estimate applies updated prices to fixed quantity ratios. The official series are listed separately below.`) : giris}
   image={`/og/${T('insaat-maliyet-endeksi', 'en-construction-cost-index')}.png`}
   crumbs={ana ? [[T('Aylık maliyetler', 'Monthly costs')]] : [[T('Aylık maliyetler', 'Monthly costs'), kok], [ad]]}
-  meta={[[T('Pafta', 'Sheet'), 'C-500'], [T('Dönem', 'Period'), ad], [T('Endeksler', 'Indices'), T('TÜİK', 'TurkStat')], [T('Karkas', 'Frame'), T('Site modeli', 'Site model')], [T('Yenileme', 'Update'), T('Her ay', 'Monthly')]]}
+  meta={[[T('Proje', 'Sheet'), 'C-500'], [T('Dönem', 'Period'), ad], [T('Endeksler', 'Indices'), T('TÜİK', 'TurkStat')], [T('Karkas', 'Frame'), T('Site modeli', 'Site model')], [T('Yenileme', 'Update'), T('Her ay', 'Monthly')]]}
   faq={faq} ld={ld}
   yan={[{ ad: T('Hesapla', 'Calculate'), link: [[T('Fiyat farkı', 'Price escalation'), href('/araclar/fiyat-farki', lang)], [T('Kaba yapı maliyeti', 'Structural frame cost'), href('/araclar/kaba-yapi-maliyet', lang)], [T('Örnek yapı hesapları', 'Worked building examples'), href('/yapi-maliyeti', lang)]] },
     { ad: T('Aylar', 'Months'), link: aylar.slice(0, 12).filter((a) => ana || a !== ay).map((a) => [ayAd(a, lang), `${kok}/${a}`]) },

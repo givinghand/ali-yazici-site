@@ -10,7 +10,7 @@ tags: [şantiye-yönetimi, raporlama, doküman, hakediş, temel-bilgi]
 
 Gündüz 18, akşam 10 kalıpçı çalıştı. 4 kişi her 2 vardiyada da çalıştı. Günlük raporda **24 ayrı kalıpçı** var. Çalışılan toplam saati bulmak içinse her birinin giriş ve çıkışına bakmak gerekir.
 
-Bugünkü vardiya, imalat ve bekleme kayıtları 3 ay sonra bir hakediş ya da süre talebinde yeniden açılır: O gün sahada kaç kişi vardı, beton neden gecikti, revizyon paftası ne zaman geldi? Geçen salı öğle yemeğinde ne yediğinizi hatırlıyor musunuz? 3 ay önceki bir salı günü sahada kaç kişi olduğunu da kimse hatırlamaz.
+Bugünkü vardiya, imalat ve bekleme kayıtları 3 ay sonra bir hakediş ya da süre talebinde yeniden açılır: O gün sahada kaç kişi vardı, beton neden gecikti, revizyon projesi ne zaman geldi? Geçen salı öğle yemeğinde ne yediğinizi hatırlıyor musunuz? 3 ay önceki bir salı günü sahada kaç kişi olduğunu da kimse hatırlamaz.
 
 
 <aside class="anlati" aria-label="Hayattan bir sahne">
@@ -32,7 +32,7 @@ Günlük rapor, imalatın o günkü koşullarını kayıt altına alır. Sonrada
 3. **Ekipman.** Vinç, pompa, ekskavatör gibi makinelerin sayısı ve çalışma / bekleme durumu.
 4. **Yapılan işler.** Bölge, kat ve aks belirterek: "B blok 4. kat döşeme kalıbı %80, A blok 2. kat kolon donatısı tamamlandı".
 5. **Gelen malzeme.** Cins, miktar ve irsaliye numarası; reddedilen malzeme varsa nedeni.
-6. **Talimatlar ve yazışmalar.** İşverenden ya da kontrol tarafından gelen sözlü ve yazılı talimatlar, revizyon paftaları, cevaplanan teknik sorular.
+6. **Talimatlar ve yazışmalar.** İşverenden ya da kontrol tarafından gelen sözlü ve yazılı talimatlar, revizyon projeleri, cevaplanan teknik sorular.
 7. **Denetimler ve onaylar.** Yapılan kontroller, döküm onayları, numune alımları.
 8. **Gecikmeler ve sorunlar.** Ne oldu, ne kadar sürdü, hangi işi etkiledi, kimden kaynaklandı.
 9. **Fotoğraflar.** Tarihli, numaralı ve rapordaki maddeye bağlı.

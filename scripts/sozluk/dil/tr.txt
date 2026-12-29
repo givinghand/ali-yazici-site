@@ -219,13 +219,13 @@ cpi-spi: CPI 0,94 ; bütçeden pahalı ; SPI 0,90 ; programdan yavaş ; 1’in a
 teknik-ofis: metraj, program, hakediş ; Proje müellifi ; İşveren ; Şantiye ; Satın alma ; Bilgi buradan geçer, burada kayda girer ; Teknik ofis
 yaptirim-merdiveni: Yazılı bildirim ; Düzeltme süresi ; Yeniden kontrol ; Yetkili kararı ; Basamak atlanmaz, her adım yazılı kalır ; Uygunsuzlukta izlenecek adımlar
 rfi: Soru: hangi çizim geçerli? ; Yazılı cevap ; Şantiye ; Tasarımcı ; RFI no ; Gönderim ; Cevap ; 3 Mart ; 8 Mart ; Cevap gelmeden o iş yapılmaz ; RFI (bilgi talebi)
-revizyon: Geçersiz ; Uygulanacak ; Değişen yer bulutla işaretlenir ; Sahadaki eski pafta toplanır ; Revizyon
+revizyon: Geçersiz ; Uygulanacak ; Değişen yer bulutla işaretlenir ; Sahadaki eski proje toplanır ; Revizyon
 cde: Taslak ; Paylaşılan ; Yayımlanan ; Arşiv ; kontrol ; onay ; Sahada yalnız yayımlanan belge kullanılır ; Tek kaynak, tek geçerli sürüm ; Ortak veri ortamı (CDE)
 mobilizasyon: Yapı alanı ; Ofis ; Depo ; Vinç ; Enerji, su ; Giriş ; Mobilizasyon
 eksik-kusur: No ; Eksik ; Sorumlu ; Durum ; Kapı pervazı çizik ; Marangoz ; Priz kapağı yok ; Elektrik ; Derz dolgusu eksik ; Seramik ; Kapı kapanmıyor ; Fotoğraf, yer ve tarih olmadan madde kapanmaz ; Eksik ve kusur listesi
 santiye-sefi: Program ; bugün ne bitecek ; Ekip ; kim nerede çalışacak ; Kalite ; projeye uygun mu ; Kayıt ; günlük rapor ; Sahadaki işin tek elden yürütülmesi ; Şantiye şefi
 gunluk-rapor: Günlük rapor ; Hava ; Ekip ; Yapılan iş ; Gelen malzeme ; Bekleme ; Aynı gün yazılır, ertesi güne kalmaz ; Günlük şantiye raporu
-as-built: Projedeki hat ; Yapılan hat ; AS-BUILT ; Üstü kapanmadan ölçülür ve çizilir ; Yıllar sonra duvarı delecek kişi bu paftaya bakar ; As-built (yapıldığı hâl)
+as-built: Projedeki hat ; Yapılan hat ; AS-BUILT ; Üstü kapanmadan ölçülür ve çizilir ; Yıllar sonra duvarı delecek kişi bu projeye bakar ; As-built (yapıldığı hâl)
 look-ahead: 1. hafta ; hazır ; 2. hafta ; malzeme bekliyor ; 3. hafta ; proje bekliyor ; Engeli kalkmayan iş haftalık programa girmez ; 3 haftalık detay plan
 paspayi: Takoz ; Etriye ; Ölçü, en dıştaki donatının yüzünden alınır ; Paspayı
 kur: Nemli örtü, su ; Su kaybı ; İlk 7 gün nemli tutulur, döküm biter bitmez başlar ; Beton kürü

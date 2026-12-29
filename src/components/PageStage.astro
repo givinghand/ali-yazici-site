@@ -22,7 +22,7 @@ const cols = cells.length % 3 === 0 ? 3 : cells.length % 2 === 0 ? 2 : 3;
   <div class="ph-foot wrap">
     {cue ? <a class="scroll-cue ph-cue" href="#ph-end"><i></i>{T('Aşağı kaydırın', 'Scroll down')}</a> : <span></span>}
     {cells.length > 0 && (
-      <div class="tblock ph-tb" style={`--cols:${cols}`} aria-label={T('Pafta antedi', 'Drawing title block')}>
+      <div class="tblock ph-tb" style={`--cols:${cols}`} aria-label={T('Proje antedi', 'Drawing title block')}>
         {cells.map(([k, v], i) => <div style={`--i:${i}`}><small>{k}</small>{v}</div>)}
       </div>
     )}

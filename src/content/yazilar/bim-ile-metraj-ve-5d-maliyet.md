@@ -1,14 +1,14 @@
 ---
 title: "Modeldeki beton hacmi hakedişe aynen geçer mi?"
 seo: "BIM ile metraj ve 5D maliyet"
-description: "Modelden alınan beton hacmini pafta ve sözleşmenin ölçüm kuralıyla karşılaştırın. Poz kodlarıyla 5D maliyet ilişkisini kurun."
-answer: "Çoğu zaman düzeltilmeden geçmez. Modelde tanımlı ölçüm kuralı sözleşmedekiyle uyuşmayabilir; kiriş–döşeme birleşimi, boşluk düşümü ve fire ayrıca kontrol edilir. Modele iş programı bağlanınca 4D, maliyet bağlanınca 5D elde edilir. Önce bir katta model ve pafta miktarını karşılaştırın, fark açıklanınca diğer katlara geçin."
+description: "Modelden alınan beton hacmini proje ve sözleşmenin ölçüm kuralıyla karşılaştırın. Poz kodlarıyla 5D maliyet ilişkisini kurun."
+answer: "Çoğu zaman düzeltilmeden geçmez. Modelde tanımlı ölçüm kuralı sözleşmedekiyle uyuşmayabilir; kiriş–döşeme birleşimi, boşluk düşümü ve fire ayrıca kontrol edilir. Modele iş programı bağlanınca 4D, maliyet bağlanınca 5D elde edilir. Önce bir katta model ve proje miktarını karşılaştırın, fark açıklanınca diğer katlara geçin."
 date: 2026-09-25
 updated: 2026-12-29
 tags: [BIM, 5D, metraj, maliyet, dijital-inşaat]
 ---
 
-Kiriş ve döşeme birleşiminde aynı beton 2 kez ölçülebilir. Önce bir katı seçin. Modelden aldığınız hacmi paftayla ve sözleşmedeki ölçüm kuralıyla karşılaştırın. Farkı açıklayabildiğinizde hesabı diğer katlara uygulayın. Akrabaları sayarken hem annenizin hem babanızın listesine yazdığınız kuzeni düşünün; düğüne bir kişi gelir, siz 2 tabak ayırırsınız.
+Kiriş ve döşeme birleşiminde aynı beton 2 kez ölçülebilir. Önce bir katı seçin. Modelden aldığınız hacmi projeyle ve sözleşmedeki ölçüm kuralıyla karşılaştırın. Farkı açıklayabildiğinizde hesabı diğer katlara uygulayın. Akrabaları sayarken hem annenizin hem babanızın listesine yazdığınız kuzeni düşünün; düğüne bir kişi gelir, siz 2 tabak ayırırsınız.
 
 BIM (Yapı Bilgi Modellemesi), 3 boyutlu yapı modelini miktar, malzeme ve konum bilgisiyle birlikte tutar. Modele iş programı bağlanınca **4D**, maliyet bağlanınca **5D** denir.
 
@@ -56,7 +56,7 @@ Model elemanları [iş programındaki](/yazilar/is-programi-ve-kritik-yol) aktiv
 
 ## Nereden başlamalı?
 
-- Önce bir döşemenin beton hacmini 2 yöntemle ölçün: modelden ve paftadan.
+- Önce bir döşemenin beton hacmini 2 yöntemle ölçün: modelden ve projeden.
 - Modelleme ve sınıflandırma kurallarını yazılı hale getirin.
 - Farkın nedenini ve kullandığınız model sürümünü metraj cetveline yazın.
 - Doküman tarafında ortak veri ortamı kurun; düzeni [doküman kontrolü yazısında](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) anlattım.
@@ -82,6 +82,6 @@ Sözleşme izin veriyorsa ve model sahadaki son durumu yansıtıyorsa evet. Anca
 Revit, Tekla ve Archicad gibi modelleme araçlarının yanında Navisworks, Solibri ya da maliyet odaklı yazılımlar kullanılır. Hangi araç seçilirse seçilsin sınıflandırma düzeni ve modelleme kuralları önceden yazılmalıdır.
 
 **Teknik ofis BIM'e nereden başlamalı?**
-Tek bir döşemenin beton hacmiyle. Modelden alınan miktar paftadan çıkarılanla karşılaştırılır, fark kurala bağlanır, sonra kat ve blok eklenir. Elle metrajın kuralları [metrajda doğruluk](/yazilar/metraj-cikarirken-dogruluk) yazısında.
+Tek bir döşemenin beton hacmiyle. Modelden alınan miktar projeden çıkarılanla karşılaştırılır, fark kurala bağlanır, sonra kat ve blok eklenir. Elle metrajın kuralları [metrajda doğruluk](/yazilar/metraj-cikarirken-dogruluk) yazısında.
 
 **[Metraj cetvelini indir (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: model miktarını 1., elle ölçümü 2. ölçüm sütununa yazın; farkı dosya hesaplar.

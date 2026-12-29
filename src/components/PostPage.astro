@@ -67,7 +67,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
 ---
 <Base lang={lang} title={d.seo || d.title} description={d.description} type="article" bodyClass="oku" darkTop>
   <div class="prog" aria-hidden="true"></div>
-  <PageStage lang={lang} variant="post" meta={[[T('Pafta', 'Sheet'), `B-${String(101 + (sheetNo < 0 ? 0 : sheetNo)).padStart(3, '0')}`], [T('Kategori', 'Category'), kat], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Yazar', 'Author'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
+  <PageStage lang={lang} variant="post" meta={[[T('Proje', 'Sheet'), `B-${String(101 + (sheetNo < 0 ? 0 : sheetNo)).padStart(3, '0')}`], [T('Kategori', 'Category'), kat], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Yazar', 'Author'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
   <header class="phead wrap ph-art"><div class="article">
       <Crumbs lang={lang} ld={false} items={[[T('Yazılar', 'Posts'), href('/yazilar', lang)], ana ? [metin(ana.konu, lang).ad, konuBag!] : [kat]]} />
       <h1 style="font-size:clamp(34px,6vw,72px);text-wrap:balance">{hece(d.title, lang)}</h1>

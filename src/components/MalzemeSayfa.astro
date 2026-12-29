@@ -30,7 +30,7 @@ const yan = a ? [
 ---
 <Detay lang={lang} title={h1} description={lede} h1={h1} lede={lede}
   crumbs={a ? [[T('Sözlük', 'Glossary'), kok], [ana, hub], [yerAd(a, lang)]] : [[T('Sözlük', 'Glossary'), kok], [ana]]}
-  meta={[[T('Pafta', 'Sheet'), `M-${101 + i}`], [T('Tür', 'Type'), ana], [a ? T('Terim', 'Terms') : T('Bölüm', 'Sections'), String(liste.length)]]}
+  meta={[[T('Proje', 'Sheet'), `M-${101 + i}`], [T('Tür', 'Type'), ana], [a ? T('Terim', 'Terms') : T('Bölüm', 'Sections'), String(liste.length)]]}
   faq={m?.[5]} ld={ld} yan={yan} image={`${cizimYol(a ? a.t[0] : 'agrega', lang)}.png`}>
   {a && m ? <>
     <h2>{T('Genel özellikler', 'General properties')}</h2>

@@ -17,7 +17,7 @@ Aynı perdeyi ölçen ekiplerden biri kapı boşluğunu düşmüş. Diğerinin c
 <p>Bir masaya örtü alırken masanın üstünü ölçersiniz; cilacı ise kenar yüzlerini de işinin parçası sayabilir. İkisi de alan hesaplar ama kapsamları farklıdır. Kalıp metrajında betonla temas eden yüzey ile sözleşmeye göre ödenecek yüzeyi ayrı tarif etmezseniz aynı perde için iki doğru görünen toplam çıkar.</p>
 </aside>
 
-## Tek pafta
+## Tek proje
 
 Perde 5,00 m uzunluğunda, 3,00 m yüksekliğinde ve 0,30 m kalınlığındadır. İçinde 1,00 × 2,20 m bir kapı boşluğu var. 2 ucu kolona birleştiği için uç yüzeylerde kalıp yok.
 

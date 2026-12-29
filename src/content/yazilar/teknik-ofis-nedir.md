@@ -1,14 +1,14 @@
 ---
 title: "Teknik ofis bir imalatı nasıl takip eder?"
 seo: "Teknik ofis nedir, ne iş yapar?"
-description: "Teknik ofiste bir imalatın paftadan metraja, fiyat analizine ve hakedişe nasıl geçtiğini örnek görevlerle izleyin."
+description: "Teknik ofiste bir imalatın projeden metraja, fiyat analizine ve hakedişe nasıl geçtiğini örnek görevlerle izleyin."
 answer: "Teknik ofis, inşaat projesinin miktar, fiyat ve program kayıtlarını tutan birimdir. Bir imalatı 4 adımda izler: projeden metrajı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. İş programı, sözleşme ve taşeron kontrolü, doküman yönetimi, fiyat farkı ve kesin hesap da görevleri arasındadır."
 date: 2026-02-13
 updated: 2026-12-29
 tags: [teknik-ofis, kariyer, hakediş, metraj, temel-bilgi]
 ---
 
-Bir katın duvarları için iş önce paftada başlar. Teknik ofis miktarı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. Bir satırın bu 4 aşamada nasıl değiştiğine bakalım.
+Bir katın duvarları için iş önce projede başlar. Teknik ofis miktarı çıkarır, teklif fiyatıyla eşleştirir, gerçekleşen imalatı saha ekibiyle kontrol eder ve hakedişe aktarır. Bir satırın bu 4 aşamada nasıl değiştiğine bakalım.
 
 Saha ve teknik ofis ekipleri aynı imalatı farklı kayıtlarla izler. Örnekte bir duvarın metrajını ve hakedişini birlikte izleyeceğiz. Sahadaki üretimle teknik ofisteki miktar, maliyet ve program kayıtları birbirini besler; kayıtların güvenilirliği bu iki ekibin birlikte kontrolüne bağlıdır.
 
@@ -16,7 +16,7 @@ Saha ve teknik ofis ekipleri aynı imalatı farklı kayıtlarla izler. Örnekte 
 
 | Aşama | Kayıt | Örnek |
 |---|---|---|
-| 1. Pafta | Metraj cetveli | 6,00 × 2,80 − 1,00 × 2,20 = 14,60 m² |
+| 1. Proje | Metraj cetveli | 6,00 × 2,80 − 1,00 × 2,20 = 14,60 m² |
 | 2. Fiyat | Birim fiyat listesi | 14,60 × 1.000 = 14.600 TL (sözleşme fiyatıyla) |
 | 3. Saha | İmzalı ataşman | Ölçülen net 14,54 m² |
 | 4. Hakediş | Birikimli icmal | 14,54 × 1.000 = 14.540 TL |
@@ -55,7 +55,7 @@ Harcanan para ile yapılan işi karşılaştırmak, nakit akışını öngörmek
 
 ### 7. Doküman kontrolü
 
-Projelerin, revizyonların, yazışmaların ve tutanakların düzenli tutulması. Sahada eski revizyonla imalat yapılmasını önler. Ayrıntısı [doküman kontrolü ve revizyon yönetimi](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) yazısında. Güncel pafta yayımlandığında eski kopyaların sahadan geri çekilmesi de bu takibin parçasıdır.
+Projelerin, revizyonların, yazışmaların ve tutanakların düzenli tutulması. Sahada eski revizyonla imalat yapılmasını önler. Ayrıntısı [doküman kontrolü ve revizyon yönetimi](/yazilar/dokuman-kontrolu-ve-revizyon-yonetimi) yazısında. Güncel proje yayımlandığında eski kopyaların sahadan geri çekilmesi de bu takibin parçasıdır.
 
 ### 8. Ek işler, fiyat farkı ve kesin hesap
 
@@ -69,7 +69,7 @@ Teknik ofiste yeni başlayan biri için en iyi alıştırma, küçük ama tamaml
 
 Bu küçük çalışma, ölçünün kaynağından ödeme tutarına kadar bütün adımların birlikte kontrol edilmesini sağlar.
 
-Fizibilite aşamasında bir iş varsa pakete altıncı bir satır eklenir: yapının sınıf ve grubunu [yapı yaklaşık maliyeti aracında](/araclar/yapi-yaklasik-maliyet) seçip gerekçesini bir cümleyle yazmak. Paketi kontrol ederken her rakamın hangi paftadan ya da hangi fiyattan geldiğini arayın.
+Fizibilite aşamasında bir iş varsa pakete altıncı bir satır eklenir: yapının sınıf ve grubunu [yapı yaklaşık maliyeti aracında](/araclar/yapi-yaklasik-maliyet) seçip gerekçesini bir cümleyle yazmak. Paketi kontrol ederken her rakamın hangi projeden ya da hangi fiyattan geldiğini arayın.
 
 ## Kimler çalışır?
 

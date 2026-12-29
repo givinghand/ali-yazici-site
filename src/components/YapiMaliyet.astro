@@ -26,7 +26,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
 <Base lang={lang} title={T(`Yapı Yaklaşık Maliyeti Hesaplama ${ONCEKI.yil} ve ${YIL}`, E`Building Unit Cost Calculator ${ONCEKI.yil} & ${YIL} (Türkiye)`)} description={T(`${ONCEKI.yil} veya ${YIL} tebliğinden yapı grubunu seçin. Birim maliyeti, toplam alanı ve KDV etkisini aynı hesapta inceleyin.`, E`Select a building group from the ${ONCEKI.yil} or ${YIL} communiqué. See the unit cost, the total area and the VAT effect in one calculation.`)} darkTop>
   <Sozcuk lang={lang} slug="yapi-yaklasik-maliyet" />
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
-  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-204'], [T('Tür', 'Type'), T('Yayında', 'Live')], [T('Veri', 'Data'), `RG ${RG.sayi}`], ['Rev.', `${YIL}.02`]]}>
+  <PageStage lang={lang} variant="tool" meta={[[T('Proje', 'Sheet'), 'C-204'], [T('Tür', 'Type'), T('Yayında', 'Live')], [T('Veri', 'Data'), `RG ${RG.sayi}`], ['Rev.', `${YIL}.02`]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('Yapı yaklaşık maliyeti', 'Building unit cost')]]} />
     <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Yapı sınıfına göre yaklaşık maliyet', 'Calculate the official building cost basis for design fees')}</h1>

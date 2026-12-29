@@ -2,7 +2,7 @@
 title: "Sahada demir kontrolü nasıl yapılır?"
 seo: "İnşaatta demir kontrolü: kolon, kiriş ve döşeme donatısı"
 description: "Beton dökülmeden önce kolon, kiriş ve döşeme demirinde neye bakılır? Kontrol listesi, bindirme, etriye ve çap değişikliği hesabı."
-answer: "Demir kontrolünde 6 şeye bakılır: çap ve adet, aralık, bindirme yeri ve boyu, etriye sıklaştırması ile 135° kanca, paspayı, temizlik ve sabitlik. Kontrol, paftadan ölçü okunup sahada şerit metreyle doğrulanarak yapılır ve kalıp kapanmadan önce biter. Projedeki çap bulunmuyorsa değişikliğe saha değil proje müellifi karar verir."
+answer: "Demir kontrolünde 6 şeye bakılır: çap ve adet, aralık, bindirme yeri ve boyu, etriye sıklaştırması ile 135° kanca, paspayı, temizlik ve sabitlik. Kontrol, projeden ölçü okunup sahada şerit metreyle doğrulanarak yapılır ve kalıp kapanmadan önce biter. Projedeki çap bulunmuyorsa değişikliğe saha değil proje müellifi karar verir."
 date: 2026-12-28
 updated: 2026-12-29
 tags: [donatı, demir, betonarme, kalite, kontrol-listesi]
@@ -10,23 +10,23 @@ tags: [donatı, demir, betonarme, kalite, kontrol-listesi]
 
 Donatının çapı, adedi ve yerleşimi döküm öncesinde erişilebilir durumdadır. Döküm sonrasında inceleme için tarama veya başka değerlendirme yöntemleri gerekebilir. Bu nedenle kontrolü imalat kapanmadan tamamlayıp kayda alın.
 
-Aşağıdaki sıra, elinde pafta ve şerit metre olan herkesin uygulayabileceği bir kontrol sırasıdır.
+Aşağıdaki sıra, elinde proje ve şerit metre olan herkesin uygulayabileceği bir kontrol sırasıdır.
 
 
 <aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Bir dolabın dışarıdan sağlam görünmesi, içindeki vidaların eksiksiz olduğu anlamına gelmez. Beton dökülmeden önce kolon donatısı da yalnız uzaktan düzgün görünmesine göre kabul edilmez. Çap, adet, etriye aralığı ve paspayı paftayla tek tek karşılaştırılır; beton kapattıktan sonra bu fırsat kalmaz.</p>
+<p>Bir dolabın dışarıdan sağlam görünmesi, içindeki vidaların eksiksiz olduğu anlamına gelmez. Beton dökülmeden önce kolon donatısı da yalnız uzaktan düzgün görünmesine göre kabul edilmez. Çap, adet, etriye aralığı ve paspayı projeyle tek tek karşılaştırılır; beton kapattıktan sonra bu fırsat kalmaz.</p>
 </aside>
 
 ## Demir gelince
 
-- Etiketteki çelik sınıfını paftayla karşılaştırın. Nervürlü inşaat çeliğinde B420C ve B500C en yaygın olanlardır; 2 sınıfı aynı istifte karıştırmayın.
+- Etiketteki çelik sınıfını projeyle karşılaştırın. Nervürlü inşaat çeliğinde B420C ve B500C en yaygın olanlardır; 2 sınıfı aynı istifte karıştırmayın.
 - Rastgele 3 çubuğu 1 metre kesip tartın. Ø16 için 1,58 kg, Ø12 için 0,89 kg beklenir; sapma sınırı üretim standardında yazar.
 - Kantar fişini, irsaliyeyi ve test belgesini aynı dosyaya koyun.
 - Demiri toprağa değil kalasın üstüne indirin.
 
 ## Kolonda bakılanlar
 
-Kolon paftasında 4Ø16 + 8Ø14 gibi bir yazı, 4 köşede Ø16 ve yüzlerde toplam 8 adet Ø14 demektir. Önce adedi sayın, sonra çapı kumpasla ölçün.
+Kolon projesinde 4Ø16 + 8Ø14 gibi bir yazı, 4 köşede Ø16 ve yüzlerde toplam 8 adet Ø14 demektir. Önce adedi sayın, sonra çapı kumpasla ölçün.
 
 ![Beton içindeki nervürlü çubuğun çekilirken betona tutunması](/sozluk/aderans.svg)
 
@@ -48,7 +48,7 @@ Konsolda ana demir **üsttedir**. Projedeki üst donatı konumunun döküm sıra
 
 <div data-gorsel="kontrol-ac"></div>
 
-- Pafta revizyonu güncel mi?
+- Proje revizyonu güncel mi?
 - Çap ve adet her elemanda projeye uygun mu?
 - Etriye aralığı uçta ve ortada ölçüldü mü?
 - Kancalar 135° ve yerleri şaşırtmalı mı?
@@ -86,7 +86,7 @@ Alan yeterli, ama iş bitmedi. 30 cm genişlikteki kirişte 6 çubuk yan yana s�
 Yüzeydeki ince, silinince geçen pas sorun değildir. Tabaka hâlinde dökülen pas çubuğu inceltmiştir, kullanılmaz.
 
 **Bindirme boyu kaç cm olur?**
-Çap, beton sınıfı ve yere göre hesaplanır. Çoğu durumda çapın 40–60 katı çıkar; paftadaki değer esastır.
+Çap, beton sınıfı ve yere göre hesaplanır. Çoğu durumda çapın 40–60 katı çıkar; projedeki değer esastır.
 
 **Demir kontrolünü kim yapar?**
 Saha mühendisi ilk kontrolü, yapı denetim kuruluşu resmî kontrolü yapar. Döküm izni ikisinden sonra verilir.

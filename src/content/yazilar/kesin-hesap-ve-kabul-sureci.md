@@ -70,10 +70,10 @@ Kapanış raporunda bütçe–gerçekleşen karşılaştırmasını, ölçülen 
 ## Kapanış kontrol listesi
 
 - Yüklenici kendi eksik–kusur listesini kabul heyetinden önce çıkardı mı?
-- Tüm imalatların kesin metrajı ataşman ve son revizyon paftalarla uyumlu mu?
+- Tüm imalatların kesin metrajı ataşman ve son revizyon projelerle uyumlu mu?
 - Ek işler ve yeni birim fiyatlar onaylı ve kesin hesaba işlenmiş mi?
 - Fiyat farkı ve kesintiler son hakedişe kadar eksiksiz hesaplandı mı?
-- Garanti belgeleri, test raporları, kullanım kılavuzları ve as-built paftalar teslim dosyasında mı?
+- Garanti belgeleri, test raporları, kullanım kılavuzları ve as-built projeler teslim dosyasında mı?
 - Taşeronların kesin hesapları ve ibraları ana sözleşmenin kapanışıyla eşzamanlı yürüyor mu?
 
 ## Sık sorulan sorular

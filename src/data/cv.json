@@ -197,7 +197,7 @@
         ],
         "image": "",
         "details": [
-          "İş kalemleri ve miktar cetvelinin fiyatlandırması: paftalardan metraj ve poz bazlı birim fiyat analizi; malzeme, işçilik ve makine girdilerini yerel piyasa rayiçleriyle doğrulama.",
+          "İş kalemleri ve miktar cetvelinin fiyatlandırması: projelerden metraj ve poz bazlı birim fiyat analizi; malzeme, işçilik ve makine girdilerini yerel piyasa rayiçleriyle doğrulama.",
           "Taşeron ve tedarikçi tekliflerini aynı kapsam tablosunda teknik ve ticari karşılaştırma; nakit akışı ve kâr-zarar senaryolarıyla teklif fiyatı ve risk payı için karar tablosu.",
           "İhale evrakının (idari ve teknik şartname, sözleşme taslağı, finansman koşulları) analizi; kapsam, risk ve yeterlilik listesinin çıkarılması.",
           "Metag'ın referans ve yeterliliklerine uygun ihalelerin tespiti; ulusal ve uluslararası ihale duyurularını tarayıp teklife girme kararı için ön değerlendirme.",
@@ -210,7 +210,7 @@
         "budget_note": null,
         "case": {
           "challenge": "Metag, Afrika ağırlıklı olmak üzere Avrupa, Asya ve Rusya'da kamu kurumlarının ve uluslararası finans kuruluşlarının ihalelerine giriyor. Teklif süresi kısa, kapsam geniş. Her ülkede yerel taşeron ve ortak bulmak gerekiyor; fiyatlandırılmamış tek bir iş kalemi kazanılan ihaleyi zarara çevirebilir.",
-          "approach": "İhale evrakını inceleyip kapsam ve risk listesini çıkarıyorum. Hedef ülkede yerel taşeron ve ortak adaylarıyla görüşüyor, iş bölümünü fiyatlandırmadan önce netleştiriyorum. Metrajı paftalardan alıp iş kalemlerini yerel fiyatlarla hesaplıyor, taşeron ve tedarikçi tekliflerini aynı kapsam tablosunda karşılaştırıyorum.",
+          "approach": "İhale evrakını inceleyip kapsam ve risk listesini çıkarıyorum. Hedef ülkede yerel taşeron ve ortak adaylarıyla görüşüyor, iş bölümünü fiyatlandırmadan önce netleştiriyorum. Metrajı projelerden alıp iş kalemlerini yerel fiyatlarla hesaplıyor, taşeron ve tedarikçi tekliflerini aynı kapsam tablosunda karşılaştırıyorum.",
           "result": "Yönetim teklif fiyatına, risk payına ve ortaklık yapısına aynı kapsama getirilmiş tekliflerle karar veriyor. Teklif dosyasında yeterlilik ve teminat belgeleri de aynı kontrol listesinden izleniyor.",
           "lesson": "İhalede gözden kaçan bir iş kalemi, yanlış birim fiyattan daha pahalıya gelebilir. Teklifleri aynı tabloya yazınca eksik kapsamı pazarlıktan önce görebiliyorsunuz."
         },
@@ -411,7 +411,7 @@
         "image": "",
         "details": [
           "Mukayeseli keşif: proje değişikliklerinde sözleşme keşfiyle yeni keşfi kalem bazında karşılaştırma; artış–azalış ve yeni birim fiyat hesapları.",
-          "Mimari ve statik paftaları karşılaştırarak çakışmaları imalattan önce tespit etme; değer mühendisliği önerileriyle 700.000 EUR tasarruf.",
+          "Mimari ve statik projeleri karşılaştırarak çakışmaları imalattan önce tespit etme; değer mühendisliği önerileriyle 700.000 EUR tasarruf.",
           "84 taşeronun aylık hakedişlerinde ilerleme miktarı, ataşman ve kesintileri SAP ERP üzerinde sırayla kontrol etme; mükerrer ödeme ve metraj aşımını onaydan önce ayırma.",
           "SAP ERP'de satın alma talepleri ve maliyet kodlaması; aylık bütçe–gerçekleşen raporlarıyla sapmaları sipariş aşamasında görünür kılma.",
           "İş programının hazırlanması ve aylık güncellenmesi; ilerleme ölçümü ve nakit akışı öngörüsü.",

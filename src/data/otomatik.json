@@ -2087,9 +2087,9 @@
      "İlave donatı, ana (sürekli) donatının yetmediği bölgelere projede ayrıca gösterilen ek demirdir. İngilizcede additional bars diye geçer. Döşeme ve kirişlerde mesnet üstlerine, açıklık ortasına ya da boşluk kenarlarına konur.",
      "Bir elemanda zorlanma her yerde aynı değildir. Her yeri en ağır duruma göre donatmak yerine temel demir boydan boya döşenir, yükün arttığı yere takviye yapılır. Trafiğin sıkıştığı kesimde yola şerit eklemek gibi düşünülebilir. Sürekli kirişte ve döşemede mesnet bölgesinde çekme genellikle üstte, açıklık ortasında ise altta oluşur. İlave demirin çapı, adedi, aralığı, boyu ve katı statik projeden alınır. Boy kafadan kısaltılmaz, çünkü demirin gerekli bölgeyi geçip betona yeterince tutunacak kadar uzaması gerekir. Bu tutunma payına kenetlenme boyu denir.",
      [
-      "Kalıp ve donatı paftasından ilave demirlerin yerini, çapını, adedini ve boyunu çıkarın.",
-      "Demirleri paftadaki ölçülere göre kesip bükün, yerlerine göre ayırıp etiketleyin.",
-      "Önce ana donatıyı, paftadaki sıraya uyarak yerleştirin.",
+      "Kalıp ve donatı projesinden ilave demirlerin yerini, çapını, adedini ve boyunu çıkarın.",
+      "Demirleri projedeki ölçülere göre kesip bükün, yerlerine göre ayırıp etiketleyin.",
+      "Önce ana donatıyı, projedeki sıraya uyarak yerleştirin.",
       "İlave demirleri gösterilen katta ve aralıkta dizip bağlayın.",
       "Paspayını ve üst demirlerin sehpalarını kontrol edin.",
       "Beton dökümünden önce adet, boy ve konumu yapı denetimiyle birlikte kontrol edin."
@@ -5190,7 +5190,7 @@
       "Gün sonunda yapılan işi, eksikleri ve ertesi günün ihtiyaçlarını bildirir."
      ],
      "Ertesi günün malzeme, vinç ve adam ihtiyacını akşamdan yazın. Sabah eksik aramakla geçen zaman bütün ekibi bekletir.",
-     "Talimatı ayaküstü ve eski paftaya göre vermek. Ustanın elindeki çizimin güncel olduğu işe başlamadan kontrol edilmezse, yapılan imalatın sökülmesi gerekebilir.",
+     "Talimatı ayaküstü ve eski projeye göre vermek. Ustanın elindeki çizimin güncel olduğu işe başlamadan kontrol edilmezse, yapılan imalatın sökülmesi gerekebilir.",
      [
       [
        "Formen ile ustabaşı aynı şey mi?",

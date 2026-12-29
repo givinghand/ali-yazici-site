@@ -30,7 +30,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
   mainEntity: { '@type': 'ItemList', numberOfItems: sira.length, itemListElement: sira.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: PUBLIC_SITE + href(`/yazilar/${adi(p.id)}`, lang) + '/', name: p.data.title })) } };
 ---
 <Base lang={lang} title={T(`${m.ad} yazıları`, E`${m.ad}: articles`)} description={m.soz} darkTop>
-  <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), `B-${100 + (HEPSI.indexOf(k) + 1) * 10}`], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Bölüm', 'Sections'), String(bolumler.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`]]}>
+  <PageStage lang={lang} variant="posts" meta={[[T('Proje', 'Sheet'), `B-${100 + (HEPSI.indexOf(k) + 1) * 10}`], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Bölüm', 'Sections'), String(bolumler.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`]]}>
   <header class="phead wrap">
     <Crumbs lang={lang} items={[[T('Yazılar', 'Posts'), href('/yazilar', lang)], [m.ad]]} />
     <h1 style="font-size:clamp(34px,5.4vw,72px)">{hece(m.ad, lang)}</h1>

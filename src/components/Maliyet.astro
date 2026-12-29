@@ -52,7 +52,7 @@ const kok = href('/yapi-maliyeti', lang);
   lede={T(`${m.tarif[0].toLocaleUpperCase('tr')}${m.tarif.slice(1)} örneği. ${tl(net)} + örnek %20 KDV = ${tl(brut)}. Bu tutar mimarlık ve mühendislik hizmet bedellerinin hesap tabanıdır, uygulama bütçesi değildir.`, E`Example: ${m.tarif}. ${tl(net)} + 20% VAT (example rate) = ${tl(brut)}. This is the basis for architecture and engineering fees, not a construction budget.`)}
   image={`/og/${T('yapi-maliyeti', 'en-building-cost')}.png`}
   crumbs={[[T('Örnek yapı hesapları', 'Worked building examples'), kok], [m.ad]]}
-  meta={[[T('Pafta', 'Sheet'), `C-${401 + SENARYO.indexOf(s)}`], [T('Alan', 'Area'), `${n(s.alan)} ${M2}`], [T('Grup', 'Group'), g.id], [T('Endeks', 'Index'), ayAd(SON_AY, lang)]]}
+  meta={[[T('Proje', 'Sheet'), `C-${401 + SENARYO.indexOf(s)}`], [T('Alan', 'Area'), `${n(s.alan)} ${M2}`], [T('Grup', 'Group'), g.id], [T('Endeks', 'Index'), ayAd(SON_AY, lang)]]}
   faq={faq}
   yan={[{ ad: T('Kendi yapın için hesapla', 'Calculate your own'), link: [[T('Yapı yaklaşık maliyeti', 'Building unit cost'), arac('yapi-yaklasik-maliyet', `?g=${g.id}&a=${s.alan}`)], [T('Kaba yapı maliyeti', 'Structural frame cost'), arac('kaba-yapi-maliyet', `?a=${s.alan}&k=${s.kat}${ev ? '&t=radye' : ''}`)], [T('Yapı denetim bedeli', 'Building inspection fee'), arac('yapi-denetim-bedeli', `?a=${s.alan}&s=${sinif}`)]] },
     { ad: T('Oku', 'Read'), link: [[T('2026 birim maliyetleri', '2026 unit costs'), yazi('yapi-yaklasik-birim-maliyetleri-2026')], [T('Kaba inşaat ile yaklaşık maliyet farkı', 'Frame cost versus official cost basis'), yazi('kaba-insaat-yapi-yaklasik-maliyet-farki')], [T('Aylık kaba yapı maliyeti', 'Monthly frame cost'), href('/insaat-maliyet-endeksi', lang)]] }]}>

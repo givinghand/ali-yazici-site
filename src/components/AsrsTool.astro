@@ -86,7 +86,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
 ---
 <Base lang={lang} title={T('Otomatik Depo (AS/RS) Maliyeti Hesaplama – ASRS €/Palet', 'AS/RS Cost Calculator – Automated Warehouse €/Pallet')} description={T('Koridor sayısı ve çelik tonajıyla otomatik depo ön bütçesi çıkarın. Kendi tekliflerinizi referans fiyatlardan ayırın.', 'Build an early budget for an automated warehouse from the number of aisles and the steel tonnage. Keep your own quotes apart from the reference prices.')} darkTop>
   <Sozcuk lang={lang} slug="asrs-anahtar-teslim" />
-  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-201'], [T('Tür', 'Type'), T('Hesap aracı', 'Calculator')], [T('Sürüm', 'Version'), SURUM], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
+  <PageStage lang={lang} variant="tool" meta={[[T('Proje', 'Sheet'), 'C-201'], [T('Tür', 'Type'), T('Hesap aracı', 'Calculator')], [T('Sürüm', 'Version'), SURUM], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap ahead">
     <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('AS/RS bütçesi', 'AS/RS budget')]]} />
     <h1 class="split">{T('Otomatik deponun yatırım bütçesi', 'Estimate the installed cost of an automated warehouse')}</h1>

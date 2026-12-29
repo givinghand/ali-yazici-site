@@ -2,7 +2,7 @@
 title: "Yeni birim fiyat için hangi kayıtlar gerekir?"
 seo: "Ek iş ve yeni birim fiyat süreci"
 description: "Bir ek iş talebinin kapsamını, miktarını ve süre etkisini kaydedin. Yeni birim fiyat önerisini dayanaklarıyla hazırlayın."
-answer: "Önce talebin sözleşmedeki bir poza girip girmediğine bakılır. Girmiyorsa yazılı talimat, ölçü, fotoğraf ve etkilenen paftalar kaydedilir; yeni birim fiyat, sözleşmede ya da uygulanacak mevzuatta yazan yönteme göre analizle önerilir. Bedel ve süre etkisi ayrı izlenir; tutar hakedişe fiyat onayından sonra girer."
+answer: "Önce talebin sözleşmedeki bir poza girip girmediğine bakılır. Girmiyorsa yazılı talimat, ölçü, fotoğraf ve etkilenen projeler kaydedilir; yeni birim fiyat, sözleşmede ya da uygulanacak mevzuatta yazan yönteme göre analizle önerilir. Bedel ve süre etkisi ayrı izlenir; tutar hakedişe fiyat onayından sonra girer."
 date: 2026-07-10
 updated: 2026-12-29
 tags: [ek-iş, yeni-birim-fiyat, sözleşme, hakediş, teknik-ofis]
@@ -14,7 +14,7 @@ Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni
 
 | Adım | Gereken belge | Süre etkisi |
 |---|---|---|
-| 1. Tespit | Sözleşmedeki poz tarifi, etkilenen pafta | Etkilenen faaliyet işaretlenir |
+| 1. Tespit | Sözleşmedeki poz tarifi, etkilenen proje | Etkilenen faaliyet işaretlenir |
 | 2. Kayıt | Yazılı talimat, tarihli fotoğraf ve ölçü | Bildirim süresi bu tarihte başlayabilir |
 | 3. Fiyat | Metraj, birim fiyat analizi, rayiç kaynakları | Gün sayısı bedelden ayrı satırda |
 | 4. Onay | Onaylı fiyat yazısı | Süre uzatımı kararı ayrı yazıda |
@@ -30,7 +30,7 @@ Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni
 
 ## 2. Kayıt
 
-Sözleşme dışı iş, idare veya işveren talimatıyla ve **yazılı olarak** başlamalıdır. Talimatın tarihi, kapsamı, etkilenen paftalar ve fotoğraflar kayda geçmelidir. Talimat yazılı değilse işin kapsamı ve bedeli sonradan ispatlanmak zorunda kalır. Telefonda söylenen “başlayın siz” sözünün tutanağı yoktur; o konuşmayı 6 ay sonra yalnız siz hatırlarsınız.
+Sözleşme dışı iş, idare veya işveren talimatıyla ve **yazılı olarak** başlamalıdır. Talimatın tarihi, kapsamı, etkilenen projeler ve fotoğraflar kayda geçmelidir. Talimat yazılı değilse işin kapsamı ve bedeli sonradan ispatlanmak zorunda kalır. Telefonda söylenen “başlayın siz” sözünün tutanağı yoktur; o konuşmayı 6 ay sonra yalnız siz hatırlarsınız.
 
 ## 3. Fiyat belirleme
 
@@ -81,7 +81,7 @@ Onaylanan tutarın bankaya ne zaman geçtiğini izlemek için [hakediş ve tahsi
 ## Ek iş kontrol listesi
 
 - İşin mevcut pozlarla karşılanmadığı yazılı olarak tespit edildi mi?
-- İşveren talimatı ya da onaylı revizyon paftası dosyada mı?
+- İşveren talimatı ya da onaylı revizyon projesi dosyada mı?
 - İşe başlamadan önce durum fotoğrafı ve ölçüsü alındı mı?
 - Yeni birim fiyat, benzer pozlardan ya da analizle gerekçelendirildi mi?
 - Süreye etkisi sözleşmedeki bildirim süresi içinde yazıyla bildirildi mi?

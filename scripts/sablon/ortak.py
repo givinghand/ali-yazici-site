@@ -75,7 +75,7 @@ def kod(m):
     return re.sub(r'^(EI|EK)-(?=\d{3}$)', lambda x: KOD_EN[x[1]] + '-', m) if DIL == 'en' else m
 
 def iki(m):
-    """'TR|EN' ya da 'TR / EN' metninin seçili dildeki yarısı; formüldeki metinlere de uygulanır. Pafta/revizyon ('BET-101 / B') olduğu gibi kalır."""
+    """'TR|EN' ya da 'TR / EN' metninin seçili dildeki yarısı; formüldeki metinlere de uygulanır. Proje/revizyon ('BET-101 / B') olduğu gibi kalır."""
     if not isinstance(m, str): return m
     if m.startswith('='): return re.sub(r'"([^"]*)"', lambda x: '"' + (re.match(' *', x[1])[0] + yari(x[1].strip(' ')) + re.search(' *$', x[1])[0] if x[1].split(' / ')[0].strip() else x[1]) + '"', m)
     if '|' in m: return m.split('|', 1)[DIL == 'en']

@@ -15,7 +15,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'DefinedTermSet', '@id':
   hasDefinedTerm: hepsi.map((t) => ({ '@type': 'DefinedTerm', '@id': page + '#' + t.id, name: t.ad, description: t.tan, url: PUBLIC_SITE + terimYol(t.id, lang) + '/', inDefinedTermSet: page + '#set' })) };
 ---
 <Base lang={lang} title={T('İnşaat sözlüğü: çizimli terimler ve püf noktaları', 'Construction glossary with drawings and site tips')} description={T(`Temelden iskâna ${toplam} inşaat terimi: anlamı, çizimi, hesap örneği ve şantiye püf noktası.`, 'Construction terms from foundation to occupancy permit: meaning, drawing, worked example and a tip from site.')} darkTop>
-  <PageStage lang={lang} variant="posts" meta={[[T('Pafta', 'Sheet'), 'D-100'], [T('Tür', 'Type'), T('Sözlük', 'Glossary')], [T('Terim', 'Terms'), String(toplam)], [T('Bölüm', 'Sections'), String(konular.length)]]}>
+  <PageStage lang={lang} variant="posts" meta={[[T('Proje', 'Sheet'), 'D-100'], [T('Tür', 'Type'), T('Sözlük', 'Glossary')], [T('Terim', 'Terms'), String(toplam)], [T('Bölüm', 'Sections'), String(konular.length)]]}>
   <header class="phead wrap">
     <p class="kicker">{T('Sözlük', 'Glossary')}</p>
     <h1 style="font-size:clamp(34px,5.4vw,72px)">{AD}</h1>

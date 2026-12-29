@@ -29,7 +29,7 @@ Bu 3’ünün toplamına **genel gider ve kâr** eklenir. Kamu işlerinde rayiç
 
 ## Günlük üretim ve fiyat
 
-Bir ekibin günlük üretimi fiyatı nasıl etkiler? Malzeme miktarları paftadan ölçülür; işçilik ise **verim** varsayımına dayanır. Bir ekibin günde kaç metrekare kalıp kurduğu; kat yüksekliği, tekrar sayısı, hava koşulları ve ekipmana göre değişir. Verim varsayımını sahadaki günlük kayıtlarla güncelleyin. Teklifte en kolay oynanan sayı da budur. Malzemeyi herkes aynı yerden alır; “benim ekip günde 20 yapar” sözünü ise ancak sahada, kronometreyle doğrularsınız.
+Bir ekibin günlük üretimi fiyatı nasıl etkiler? Malzeme miktarları projeden ölçülür; işçilik ise **verim** varsayımına dayanır. Bir ekibin günde kaç metrekare kalıp kurduğu; kat yüksekliği, tekrar sayısı, hava koşulları ve ekipmana göre değişir. Verim varsayımını sahadaki günlük kayıtlarla güncelleyin. Teklifte en kolay oynanan sayı da budur. Malzemeyi herkes aynı yerden alır; “benim ekip günde 20 yapar” sözünü ise ancak sahada, kronometreyle doğrularsınız.
 
 ## Fire ve zayiat
 

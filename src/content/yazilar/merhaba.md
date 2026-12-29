@@ -15,7 +15,7 @@ Bir işin miktarını sahada ölçüp hakediş dosyasına taşıyana kadar birka
 
 
 <aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Pazarda tartılan bir kilo meyveyi eve gelince yeniden saymak zorunda kalmazsınız; tartının, etiketin ve fiyatın birbirini tutmasını beklersiniz. Ben de bir duvarın miktarını yazarken paftayı, ölçüyü ve ödeme kuralını aynı çizgide tutmaya çalışıyorum. Bu sitedeki yazılar bu basit kontrol alışkanlığını sahaya taşımak için var.</p>
+<p>Pazarda tartılan bir kilo meyveyi eve gelince yeniden saymak zorunda kalmazsınız; tartının, etiketin ve fiyatın birbirini tutmasını beklersiniz. Ben de bir duvarın miktarını yazarken projeyi, ölçüyü ve ödeme kuralını aynı çizgide tutmaya çalışıyorum. Bu sitedeki yazılar bu basit kontrol alışkanlığını sahaya taşımak için var.</p>
 </aside>
 
 ## Burada neler bulacaksınız

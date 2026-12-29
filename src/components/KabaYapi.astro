@@ -36,7 +36,7 @@ import ToolInfo from './ToolInfo.astro';
 ---
 <Base lang={lang} title={T('Kaba İnşaat Maliyeti Hesaplama – Beton, Demir ve Kalıp', 'Structural Frame Cost Calculator – Concrete, Rebar, Formwork')} description={T('Beton, donatı ve kalıp için tahmini miktarları hesaplayın. İşverenin sağladığı malzemeyi ve temel bedelini ayrı değerlendirin.', 'Estimate concrete, rebar and formwork quantities. Treat client-supplied materials and the foundation cost separately.')} darkTop>
   <Sozcuk lang={lang} slug="kaba-yapi-maliyet" />
-  <PageStage lang={lang} variant="tool" meta={[[T('Pafta', 'Sheet'), 'C-203'], [T('Tür', 'Type'), 'Beta'], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
+  <PageStage lang={lang} variant="tool" meta={[[T('Proje', 'Sheet'), 'C-203'], [T('Tür', 'Type'), 'Beta'], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
     <Crumbs lang={lang} items={[[T('Araçlar', 'Tools'), href('/araclar', lang)], [T('Kaba yapı', 'Structural frame')]]} />
     <h1 style="font-size:clamp(40px,6.5vw,88px)">{T('Betonarme karkas için ön maliyet', 'Estimate concrete, reinforcement and formwork quantities')}</h1>

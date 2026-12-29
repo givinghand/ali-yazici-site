@@ -93,17 +93,17 @@
  ],
  "bim-ile-metraj-ve-5d-maliyet": [
   {
-   "f": "cok-katli-binanin-kesit-paftasi",
+   "f": "cok-katli-binanin-kesit-projesi",
    "w": 1600,
    "h": 1040,
-   "tr": "Çok katlı binanın kesit paftası",
+   "tr": "Çok katlı binanın kesit projesi",
    "en": "Section drawing of a multi-storey building"
   },
   {
-   "f": "dizustu-bilgisayar-paftalar-ve-olcu-aletleri",
+   "f": "dizustu-bilgisayar-projeler-ve-olcu-aletleri",
    "w": 1600,
    "h": 1040,
-   "tr": "Dizüstü bilgisayar, paftalar ve ölçü aletleri",
+   "tr": "Dizüstü bilgisayar, projeler ve ölçü aletleri",
    "en": "Laptop, drawings and measuring tools"
   }
  ],
@@ -162,10 +162,10 @@
    "en": "Archive shelf full of binders"
   },
   {
-   "f": "kat-plani-paftasi",
+   "f": "kat-plani-projesi",
    "w": 1600,
    "h": 1040,
-   "tr": "Kat planı paftası",
+   "tr": "Kat planı projesi",
    "en": "Floor plan drawing"
   }
  ],
@@ -304,10 +304,10 @@
    "en": "Measuring tapes"
   },
   {
-   "f": "cephe-ve-kesit-paftasi",
+   "f": "cephe-ve-kesit-projesi",
    "w": 1600,
    "h": 1040,
-   "tr": "Cephe ve kesit paftası",
+   "tr": "Cephe ve kesit projesi",
    "en": "Elevation and section drawing"
   }
  ],
@@ -345,17 +345,17 @@
  ],
  "teknik-ofis-nedir": [
   {
-   "f": "santiyede-pafta-inceleyen-muhendis",
+   "f": "santiyede-proje-inceleyen-muhendis",
    "w": 1600,
    "h": 1040,
-   "tr": "Şantiyede pafta inceleyen mühendis",
+   "tr": "Şantiyede proje inceleyen mühendis",
    "en": "Engineer reviewing drawings on site"
   },
   {
-   "f": "masada-paftalar-uzerinde-calisma",
+   "f": "masada-projeler-uzerinde-calisma",
    "w": 1600,
    "h": 1040,
-   "tr": "Masada paftalar üzerinde çalışma",
+   "tr": "Masada projeler üzerinde çalışma",
    "en": "Working over drawings at a desk"
   },
   {
@@ -465,10 +465,10 @@
  ],
  "santiye-sefi-nedir": [
   {
-   "f": "santiyede-paftalari-inceleyen-muhendis",
+   "f": "santiyede-projeleri-inceleyen-muhendis",
    "w": 1600,
    "h": 1040,
-   "tr": "Şantiyede paftaları inceleyen mühendis",
+   "tr": "Şantiyede projeleri inceleyen mühendis",
    "en": "Engineer reviewing drawings on site"
   },
   {
@@ -495,17 +495,17 @@
    "en": "2 site staff reviewing plans on a tablet"
   },
   {
-   "f": "sahada-paftaya-bakan-muhendis",
+   "f": "sahada-projeye-bakan-muhendis",
    "w": 1600,
    "h": 1040,
-   "tr": "Sahada paftaya bakan mühendis",
+   "tr": "Sahada projeye bakan mühendis",
    "en": "Engineer looking at a drawing on site"
   },
   {
-   "f": "masada-santiye-paftalari-ve-notlar",
+   "f": "masada-santiye-projeleri-ve-notlar",
    "w": 1600,
    "h": 1040,
-   "tr": "Masada şantiye paftaları ve notlar",
+   "tr": "Masada şantiye projeleri ve notlar",
    "en": "Site drawings and notes on a desk"
   }
  ],

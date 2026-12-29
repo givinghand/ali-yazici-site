@@ -36,7 +36,7 @@ const ld = [
 import { notHtml } from '../lib/saha-not';
 ---
 <Detay lang={lang} variant="tools" title={ARAMA_SABLON[s.file.slice(0, -5)]?.[lang] || m.ad} h1={m.h1 || m.ad} description={`${ozet} ${T('Formüller, örnek ve ücretsiz indirme.', 'Formulas, example and free download.')}`} lede={ozet}
-  crumbs={[[T('Şablonlar', 'Templates'), kok], [ad]]} meta={[[T('Pafta', 'Sheet'), `C-${301 + SABLONLAR.indexOf(s)}`], [T('Tür', 'Type'), 'Excel (.xlsx)'], [T('Sayfalar', 'Sheets'), String(sayfa.length)], [T('Sürüm', 'Version'), SURUM], [T('Dil', 'Language'), T('Türkçe', 'English')]]} faq={m.s} ld={ld}
+  crumbs={[[T('Şablonlar', 'Templates'), kok], [ad]]} meta={[[T('Proje', 'Sheet'), `C-${301 + SABLONLAR.indexOf(s)}`], [T('Tür', 'Type'), 'Excel (.xlsx)'], [T('Sayfalar', 'Sheets'), String(sayfa.length)], [T('Sürüm', 'Version'), SURUM], [T('Dil', 'Language'), T('Türkçe', 'English')]]} faq={m.s} ld={ld}
   yan={[{ ad: T('Hesapla', 'Calculate'), link: arac ? [[toolText(arac, lang).name, href(`/araclar/${arac.slug}`, lang)]] : [] }, { ad: T('Ayrıntılı yazı', 'Full post'), link: post ? [post] : [] }, { ad: T('Terimler', 'Terms'), link: d.t.map((t) => [terimler.find((x) => x.id === t)!.ad, href(`/sozluk/${t}`, lang)]) }]}
   image={`/og/${tr ? 'sablonlar' : 'en-templates'}.png`}>
   <p>{m.g}</p>

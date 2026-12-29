@@ -2,7 +2,7 @@
 
 Bu sitenin dili, teknik ofis ve şantiye deneyimini doğal Türkçeyle aktarmalıdır. Mesleki doğrulukla anlaşılır anlatım birlikte korunur.
 
-- Miktar anlatılırken bağlamı belirtin: projedeki miktar, sözleşme miktarı, gerçekleşen imalat miktarı, hakedişe esas miktar. Çizim sürümü ve dağıtımı anlatılırken “pafta” yerinde bir terimdir.
+- Miktar anlatılırken bağlamı belirtin: projedeki miktar, sözleşme miktarı, gerçekleşen imalat miktarı, hakedişe esas miktar. Proje, çizim sürümü ve dağıtımı anlatılırken “proje” deyin; “pafta” yazmayın. Tek istisna tapudaki “ada, pafta, parsel” terimidir.
 - Nakit akışı ve gelecekteki finansman ihtiyacı için “öngörmek”, “öngörü” ifadelerini kullanın. Henüz metrajı olmayan bir ön hesapta “yaklaşık miktar” veya “ön maliyet hesabı” daha açıklayıcı olabilir. Yerleşik teknik kavram olan “maliyet tahmini”ni bağlamından bağımsız yasaklamayın.
 - Haftalık iş programı, vardiya ve aylık hakediş gibi gerçek dönemleri koruyun. Dönem adıyla proje miktarını birbirinin yerine kullanmayın.
 - “İş sizi yiyor”, “kavga çıkar”, “duvar süsüdür” gibi ifadeler yerine görülen durumu ve sonucunu açıkça anlatın. Mesleki kavramı benzetmeyle tanımlamak yerine önce doğru açıklamayı verin.

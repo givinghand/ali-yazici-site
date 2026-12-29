@@ -44,6 +44,9 @@ for (const [u, d] of Object.entries(GUNCEL.araclar)) for (const p of [u, GUNCEL.
 // Metni güncellenen terim sayfaları (7 dil)
 for (const p of [...GUNCEL.terimler.tr.map((x) => `/sozluk/${x}/`), ...['en', 'de', 'fr', 'es', 'ar', 'ru'].flatMap((d) => GUNCEL.terimler.adlar.map((x) => `/${d}/glossary/${x}/`))]) LASTMOD[SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + p] = new Date(GUNCEL.terimler.tarih).toISOString();
 
+// Haftalık arama taramasının güncellediği sayfalar
+for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync('./src/data/seo-ek.json', 'utf8')))) if (v.changed) LASTMOD[SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + k.replace(/\/?$/, '/')] = new Date(v.changed).toISOString();
+
 // Terim, şablon, maliyet ve endeks alt sayfaları bağlı oldukları bölümün tarihini alır
 const altGuncel = (u) => { const k = Object.keys(LASTMOD).filter((x) => x.startsWith('http') && u.startsWith(x)).sort((a, b) => b.length - a.length)[0]; return k ? LASTMOD[k] : undefined; };
 

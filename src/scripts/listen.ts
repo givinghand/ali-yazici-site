@@ -170,19 +170,40 @@ export function listen(): Clean {
     const w = chunks.slice(k).reduce((n, c) => n + c.t.split(/\s+/).length, 0);
     return Math.max(1, Math.round(w / (WPM * rate)));
   };
-  // Dinlerken çubuk ekranın altına taşınır; yazıdaki yerini boş kutu tutar (sayfa kaymaz). body'ye taşınır,
-  // çünkü camlı ya da dönüşümlü bir üst kutunun içinde "fixed" ekrana göre durmaz.
+  // Geniş ekranda oynatıcı yazının solunda dikey durur ve yazı boyunca ekranda kalır. Yanında yer olmayan dar ekranda
+  // yazının başında durur, dinlerken ekranın altına iner. Her iki durumda da body'ye taşınır, çünkü camlı ya da
+  // dönüşümlü bir üst kutunun içinde "fixed" ekrana göre durmaz; akıştaki yerini (gerekirse) boş kutu tutar.
   const yer = document.createElement('div');
-  const tasi = (alta: boolean) => {
+  const panel = box.closest<HTMLElement>('.dt-m, .pp-sheet') || document.querySelector<HTMLElement>('main .prose');
+  const tasi = (govdeye: boolean, yerTut: boolean) => {
     const odak = box.contains(document.activeElement) ? (document.activeElement as HTMLElement) : null;
-    if (alta) { const c = getComputedStyle(box); yer.style.height = `${box.offsetHeight}px`; yer.style.marginBottom = c.marginBottom; box.before(yer); document.body.append(box); }
-    else if (yer.isConnected) yer.replaceWith(box);
+    if (govdeye && !yer.isConnected) {
+      const h = box.offsetHeight, mb = getComputedStyle(box).marginBottom;
+      box.before(yer); document.body.append(box);
+      yer.style.height = yerTut ? `${h}px` : ''; yer.style.marginBottom = yerTut ? mb : '';
+    } else if (!govdeye && yer.isConnected) yer.replaceWith(box);
+    else { if (!yerTut) yer.style.height = yer.style.marginBottom = ''; return; }
     odak?.focus({ preventScroll: true });
   };
-  let acik = false;
+  const yerlestir = () => {
+    const p = panel?.getBoundingClientRect(), oynuyor = state !== 'idle';
+    const yan = !!p && p.left >= 72 && innerHeight >= 480; // 56 px çubuk ve iki yanında boşluk
+    if (yan !== box.classList.contains('side')) { tasi(false, false); box.classList.remove('side'); }
+    tasi(yan || oynuyor, !yan);
+    box.classList.toggle('side', yan);
+    box.classList.toggle('on', oynuyor);
+    document.documentElement.classList.toggle('listen-dock', oynuyor && !yan);
+    let x = yan ? p!.left - 56 - Math.min(24, p!.left - 64) : 0;
+    // Sayfa başlığı ekrandayken (yazı henüz aşağıda) çubuk başlık metninin de soluna çekilir
+    const h1 = yan && p!.top > innerHeight * 0.6 ? document.querySelector('.phead h1, .pp-head h1') : null;
+    if (h1) x = Math.max(8, Math.min(x, h1.getBoundingClientRect().left - 72));
+    box.style.left = yan ? `${Math.round(x)}px` : '';
+    box.classList.toggle('gor', yan && (oynuyor || (p!.top < innerHeight * 0.6 && p!.bottom > innerHeight * 0.5)));
+  };
+  let kare = 0;
+  const iz = () => { if (!kare) kare = requestAnimationFrame(() => { kare = 0; if (!box.hidden) yerlestir(); }); };
   const ui = () => {
-    if (acik !== (state !== 'idle')) { acik = !acik; tasi(acik); }
-    box.classList.toggle('on', state !== 'idle');
+    yerlestir();
     box.classList.toggle('playing', state === 'play');
     document.documentElement.classList.toggle('listen-on', state !== 'idle');
     const l = state === 'play' ? play.dataset.lPause : state === 'pause' ? play.dataset.lResume : play.dataset.lPlay;
@@ -194,7 +215,7 @@ export function listen(): Clean {
     lbl.textContent = state === 'idle' ? idleLbl : sec[chunks[i].b] || idleLbl;
     const sure = `${left(state === 'idle' ? 0 : i)} ${unit}`;
     time.textContent = state === 'idle' ? sure : m('{a} kaldı', '{a} left', sure);
-    bar.style.transform = `scaleX(${state === 'idle' ? 0 : (chunks[i].c / chars).toFixed(4)})`;
+    bar.style.setProperty('--p', state === 'idle' ? '0' : (chunks[i].c / chars).toFixed(4));
   };
   const mark = (el: HTMLElement | null) => {
     if (cur === el) return;
@@ -351,6 +372,9 @@ export function listen(): Clean {
   addEventListener('wheel', onUser, { passive: true });
   addEventListener('touchmove', onTouch, { passive: true });
   addEventListener('pagehide', onLeave);
+  addEventListener('scroll', iz, { passive: true });
+  addEventListener('resize', iz);
+  const sonra = setTimeout(iz, 800); // giriş canlandırmaları bitince yazının yeri kesinleşir
   document.addEventListener('astro:before-preparation', onLeave);
   synth.cancel();
   const goster = () => { box.hidden = false; if (go) go.hidden = false; ui(); };
@@ -371,7 +395,12 @@ export function listen(): Clean {
 
   return () => {
     onLeave();
-    tasi(false);
+    removeEventListener('scroll', iz);
+    removeEventListener('resize', iz);
+    clearTimeout(sonra);
+    cancelAnimationFrame(kare);
+    tasi(false, false);
+    document.documentElement.classList.remove('listen-dock');
     document.removeEventListener('click', onBlock);
     document.removeEventListener('keydown', onKey);
     removeEventListener('wheel', onUser);

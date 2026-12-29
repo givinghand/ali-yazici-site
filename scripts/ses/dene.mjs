@@ -14,6 +14,9 @@ for (const adres of process.argv.slice(2)) {
   await s.addInitScript(() => { const A = window.Audio; window.Audio = function () { window.__ses = new A(); return window.__ses; }; });
   await s.goto(adres, { waitUntil: 'load' });
   await s.waitForTimeout(5000);
+  // Geniş ekranda oynatıcı yazıya gelince görünür
+  await s.evaluate(() => document.querySelector('main .prose, .dt-m')?.scrollIntoView());
+  await s.waitForTimeout(1500);
   await s.click('.ls-play').catch((e) => gunluk.push('tıklanamadı: ' + e.message.split('\n')[0]));
   await s.waitForTimeout(6000);
   const durum = await s.evaluate(() => {

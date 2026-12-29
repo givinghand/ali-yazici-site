@@ -61,6 +61,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
+      max-parallel: 14 # kalan çalıştırıcılar site yayınına boş kalsın
       matrix:
         parca: ${{ fromJSON(needs.plan.outputs.parcalar) }}
     steps:

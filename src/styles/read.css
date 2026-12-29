@@ -23,8 +23,7 @@ body.paper .hlink:hover { color: var(--ink-2) }
 .rtoast.show { opacity: 1; transform: translate(-50%, 0) }
 body.paper .rtoast { border-radius: 0; font: 400 15px/1 var(--serif) }
 
-/* Kalan okuma süresi bölüm şeridinde, kalınan bölüme dönüş içindekilerin üstünde */
-.sn-r { font: 600 13px/1 var(--mono); color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums }
+/* Kalınan bölüme dönüş içindekilerin üstünde */
 .devam-et { margin-bottom: 16px; font-size: 15.5px; line-height: 1.5 }
 .devam-et a { font-weight: 600; color: var(--acc-ink); text-underline-offset: 3px }
 @media print { .devam-et, .rtoast, .hlink { display: none !important } }

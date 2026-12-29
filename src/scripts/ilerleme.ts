@@ -1,50 +1,75 @@
-// Bölüm şeridindeki ilerleme yolu (pagefx.ts → subnav). Her bölüm bir dilimdir, okundukça dolar; yanında yüzde durur.
-// Metnin sonuna gelinince dilimler tek çizgide birleşir ve onay işareti çizilir.
+// Bölüm şeridinin ilerlemesi (pagefx.ts → subnav). Her bölüm adının tam altında kendi çubuğu vardır: bölüm
+// okundukça dolar, bitince ucundaki daireye onay işareti çizilir. Seçili bölüm, sayaç, yüzde, kalan süre ve
+// içindekiler işaretleri aynı okuma çizgisinden hesaplanır; birbirinden ayrılamaz.
 import { m, yerel } from './dil';
 import { degisken } from './kare';
 
 export function yol(bar: HTMLElement, els: HTMLElement[], linkler: HTMLAnchorElement[][]) {
-  const son = document.querySelector<HTMLElement>('main .prose') || document.querySelector<HTMLElement>('main .cs-main') || document.getElementById('main')!;
-  const kutu = document.createElement('div');
-  kutu.className = 'sn-yol';
-  kutu.setAttribute('aria-hidden', 'true');
-  kutu.innerHTML = `<div class="sn-segs">${els.map(() => '<i class="sn-sg"><b></b></i>').join('')}</div><span class="sn-pay"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17l9-10"/></svg><em></em></span>`;
-  bar.append(kutu);
-  const seg = [...kutu.querySelectorAll<HTMLElement>('.sn-sg')];
-  const yazi = kutu.querySelector('em')!;
+  const yazili = document.querySelector<HTMLElement>('main .prose');
+  const son = yazili || document.querySelector<HTMLElement>('main .cs-main') || document.getElementById('main')!;
+  const dk = yazili ? Math.max(1, Math.round((yazili.textContent || '').trim().split(/\s+/).length / 200)) : 0;
+  // Çubuk bağlantıyla aynı li içindedir: genişliği ve yeri adla birlikte değişir, şerit kayınca birlikte kayar
+  const seg = linkler[0].map((a) => {
+    const s = document.createElement('span');
+    s.className = 'sn-sg';
+    s.setAttribute('aria-hidden', 'true');
+    s.innerHTML = '<i><b></b></i><em><svg viewBox="0 0 24 24"><path d="M6 12.5 10.5 17 18 8"/></svg></em>';
+    a.parentElement!.append(s);
+    return s;
+  });
+  const pay = document.createElement('span');
+  pay.className = 'sn-pay';
+  pay.setAttribute('aria-hidden', 'true');
+  pay.innerHTML = '<small></small><em></em>';
+  const x = bar.querySelector('.sn-x');
+  if (x) x.prepend(pay); else bar.querySelector('.sn-in')!.append(pay);
+  const kalan = pay.querySelector('small')!, yazi = pay.querySelector('em')!;
   const yuzde = new Intl.NumberFormat(yerel(), { style: 'percent' });
-  let tamam = false, pay = '', durum: boolean[] = [];
-  const sinir = (x: number) => Math.min(1, Math.max(0, x));
-  // Ölçer, yazma işini döndürür (kare.ts düzeni). ustte: üstte duran çubukların yüksekliği
+  const durum: (boolean | undefined)[] = [];
+  let ilk = true;
+  const sinir = (v: number) => Math.min(1, Math.max(0, v));
+  // Ölçer; etkin bölümü (c) ve yazma işini döndürür (kare.ts düzeni). ustte: üstte duran çubukların yüksekliği
   return (ustte: number) => {
-    const sy = scrollY, vh = innerHeight;
+    const sy = scrollY, vh = innerHeight, n = els.length;
     const b = els.map((el) => sy + el.getBoundingClientRect().top);
     b.push(sy + son.getBoundingClientRect().bottom);
     for (let i = 1; i < b.length; i++) b[i] = Math.max(b[i], b[i - 1]);
-    const basla = Math.max(0, b[0] - ustte), aralik = b[b.length - 1] - vh - basla;
-    const p = aralik > 0 ? sinir((sy - basla) / aralik) : 1;
-    // Okuma çizgisi ilerledikçe ekranın üstünden altına iner: başta 0, metnin sonu görününce tam
-    const cizgi = sy + ustte + p * (vh - ustte);
-    const boy = seg.map((_, i) => b[i + 1] - b[i]), enAz = ((b[b.length - 1] - b[0]) / seg.length) * 0.25 || 1;
-    const dolu = seg.map((_, i) => (p >= 0.999 ? 1 : boy[i] > 0 ? sinir((cizgi - b[i]) / boy[i]) : cizgi > b[i] ? 1 : 0));
-    const agir = boy.map((x) => Math.max(x, enAz)), top = agir.reduce((a, x) => a + x, 0);
-    const uc = agir.reduce((a, x, i) => a + x * dolu[i], 0) / top;
-    return () => {
-      const g = agir.map((x) => (x / top).toFixed(4)).join();
-      if (g !== pay) { pay = g; seg.forEach((s, i) => { s.style.flexGrow = String(agir[i] / top); }); }
+    const metinSonu = b[n];
+    // Okuma çizgisi şeridin hemen altında durur; son ekran boyunda metnin sonuna doğru iner
+    const ust = ustte + 40;
+    const k = sinir(1 - (metinSonu - vh - sy) / vh);
+    const cizgi = sy + ust + k * Math.max(0, vh - ust);
+    const bitti = cizgi >= metinSonu - 1;
+    // Yan yana duran kartlar (aynı hizada) aynı aralığı paylaşır
+    const oran = els.map((_, i) => {
+      if (bitti) return 1;
+      let j = i + 1;
+      while (j < n && b[j] - b[i] < 2) j++;
+      return b[j] - b[i] > 0 ? sinir((cizgi - b[i]) / (b[j] - b[i])) : cizgi > b[i] ? 1 : 0;
+    });
+    // Yuvarlanmış tek değer: çubuk, tik ve seçili bölüm aynı sayıya bakar
+    const dolu = oran.map((d) => Math.round(d * 1000) / 1000);
+    let c = dolu.findIndex((d) => d < 0.999);
+    if (c < 0) c = n - 1;
+    const uc = bitti ? 1 : sinir((cizgi - b[0]) / (metinSonu - b[0] || 1));
+    const yaz = () => {
       seg.forEach((s, i) => {
-        degisken(s.firstElementChild as HTMLElement, '--d', dolu[i].toFixed(3));
+        degisken(s.querySelector('b'), '--d', dolu[i].toFixed(3));
         const ok = dolu[i] >= 0.999;
-        if (ok === !!durum[i]) return;
+        if (ok === durum[i]) return;
         durum[i] = ok;
         s.classList.toggle('ok', ok);
+        // Animasyon yalnız okurken biten bölümde oynar; sayfa ortasından açılınca hepsi hazır gelir
+        s.classList.toggle('yeni', ok && !ilk);
         linkler.forEach((l) => l[i]?.classList.toggle('okundu', ok));
       });
-      const bitti = p >= 0.999;
+      ilk = false;
       const t = bitti ? m('Tamamlandı', 'Completed') : yuzde.format(Math.floor(uc * 100) / 100);
       if (yazi.textContent !== t) yazi.textContent = t;
-      if (bitti && !tamam) { tamam = true; kutu.classList.add('tamam'); }
-      else if (tamam && p < 0.97) { tamam = false; kutu.classList.remove('tamam'); }
+      const s = dk && !bitti ? `${Math.max(1, Math.ceil(dk * (1 - uc)))} ${m('dk', 'min')}` : '';
+      if (kalan.textContent !== s) kalan.textContent = s;
+      pay.classList.toggle('tamam', bitti);
     };
+    return { c, yaz };
   };
 }

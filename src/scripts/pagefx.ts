@@ -118,7 +118,7 @@ export function subnav(): Clean {
   bar.className = 'subnav';
   bar.setAttribute('aria-label', U.on || 'On this page');
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${U.toc || 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small><span class="sn-t">${esc(it.label.replace(/^\d+\.\s+/, ''))}</span></a></li>`).join('')}</ol></div>${sonuc || yazi ? `<span class="sn-x">${sonuc ? `<a class="sn-res" href="#${sonuc.id}">${U.res || 'Result'}</a>` : '<span class="sn-r" aria-hidden="true"></span>'}<a class="sn-up" href="#main" aria-label="${U.top || 'Back to top'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a></span>` : ''}</div>`;
+  bar.innerHTML = `<div class="sn-in"><span class="sn-k"><i></i>${U.toc || 'Contents'}<b class="sn-n">01/${String(items.length).padStart(2, '0')}</b></span><div class="sn-rail"><span class="sn-ink" aria-hidden="true"></span><ol>${items.map((it, i) => `<li style="--i:${i}"><a href="#${it.id}"><small>${String(i + 1).padStart(2, '0')}</small><span class="sn-t">${esc(it.label.replace(/^\d+\.\s+/, ''))}</span></a></li>`).join('')}</ol></div>${sonuc || yazi ? `<span class="sn-x">${sonuc ? `<a class="sn-res" href="#${sonuc.id}">${U.res || 'Result'}</a>` : ''}<a class="sn-up" href="#main" aria-label="${U.top || 'Back to top'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a></span>` : ''}</div>`;
   document.body.append(bar);
   root.classList.add('has-sub');
   const rail = bar.querySelector<HTMLElement>('.sn-rail')!;
@@ -147,14 +147,11 @@ export function subnav(): Clean {
     const past = stage ? stage.getBoundingClientRect().bottom < t + 10 : first < innerHeight * 0.6;
     const show = past && !root.classList.contains('open-menu');
     const line = t + bar.offsetHeight + 24;
-    // Çizgiyi geçen en alttaki satır; aynı satırdaki kartlardan ilki
-    let c = 0, best = -Infinity;
-    items.forEach((it, i) => { const y = Math.round(it.el.getBoundingClientRect().top); if (y <= Math.max(line + 40, innerHeight * 0.35) && y > best + 2) { best = y; c = i; } });
-    // Sayfa sonundaysa son bölüm
-    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) c = items.length - 1;
+    // Etkin bölüm ilerleme çubuklarıyla aynı okuma çizgisinden gelir
+    const olcum = ciz(t + bar.offsetHeight);
+    let c = olcum.c;
     if (Date.now() < lock) c = cur;
     const sonucta = !!res && getComputedStyle(sonuc!).position !== 'sticky' && sonuc!.getBoundingClientRect().top <= line + 60 && sonuc!.getBoundingClientRect().bottom > line;
-    const yaz = ciz(t + bar.offsetHeight);
     return () => {
     const ust = `${t - 1}px`;
     if (bar.style.top !== ust) bar.style.top = ust;
@@ -168,7 +165,7 @@ export function subnav(): Clean {
       num.classList.remove('flip'); void num.offsetWidth; num.classList.add('flip');
       place();
     }
-    yaz();
+    olcum.yaz();
     };
   };
   const res = bar.querySelector<HTMLAnchorElement>('.sn-res');
@@ -212,7 +209,9 @@ export function subnav(): Clean {
   const rs = () => { iste(f); place(); ustYaz(); };
   addEventListener('resize', rs);
   document.addEventListener('dinleme', ustYaz);
-  return () => { off(); removeEventListener('resize', rs); document.removeEventListener('dinleme', ustYaz); bar.remove(); root.classList.remove('has-sub', 'sub-on'); root.style.removeProperty('--ust'); };
+  const boy = new ResizeObserver(() => iste(f));
+  boy.observe(document.getElementById('main')!);
+  return () => { off(); boy.disconnect(); removeEventListener('resize', rs); document.removeEventListener('dinleme', ustYaz); bar.remove(); root.classList.remove('has-sub', 'sub-on'); root.style.removeProperty('--ust'); };
 }
 
 // ------------------------------------------------------------------ filtrelerde kayan seçim hapı

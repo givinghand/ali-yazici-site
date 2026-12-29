@@ -6,7 +6,7 @@ import { stage } from './stage';
 import { flyStage } from './flystage';
 import { edu, certs } from './edu';
 import { autoReveal, sectionGates, subnav, filterInk, liveOut, wideTables, postImages } from './pagefx';
-import { prose, readMeter, sonBolum, calcFx, toast } from './readfx';
+import { prose, sonBolum, calcFx, toast } from './readfx';
 import { buyut } from './buyut';
 import { kontrol } from './kontrol';
 import { listen } from './listen';
@@ -403,7 +403,7 @@ async function init() {
     () => { magnetic(); spy(); filters(); cleanups.push(acilir(), extras()); },
     scrollStory, heroScroll,
     () => cleanups.push(interact()), () => cleanups.push(subnav(), filterInk(), liveOut()),
-    () => cleanups.push(wideTables(), postImages(), buyut(), kontrol(), prose(), readMeter(), sonBolum(), calcFx(), okuma(), listen()),
+    () => cleanups.push(wideTables(), postImages(), buyut(), kontrol(), prose(), sonBolum(), calcFx(), okuma(), listen()),
     () => cleanups.push(uyku()),
   ];
   // İlk açılışta önce içerik ekrana gelir, etkileşim ve çizimler ardından kurulur

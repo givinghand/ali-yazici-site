@@ -12,7 +12,7 @@ import { tools, toolStatus, toolText } from '../data/tools';
 import { TERMS } from '../data/sozluk';
 import { GENEL } from '../data/genel';
 import { SABLONLAR, sablonText } from '../data/sablonlar';
-import { tt, href, type Lang } from '../i18n';
+import { tt, href, about, type Lang } from '../i18n';
 import { yazim } from '../lib/yazim';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
@@ -126,6 +126,7 @@ const ihtiyac = [
     <nav class="lx-dizin" aria-label={T('Bölümler', 'Sections')}>
       {bolum.map((x) => <a href={x.h}><b>{x.k}</b><span>{x.stat[0]} {x.stat[1]}</span></a>)}
     </nav>
+    <p class="lx-kim">{T('Bu siteyi inşaat mühendisi Ali Kasım Yazıcı (Ali K. Yazıcı) hazırlıyor.', 'This site is written by Ali Kasım Yazıcı (Ali K. Yazıcı), a civil engineer.')} <a class="link" href={about(lang)}>{T('Hakkımda', 'About')} →</a></p>
   </section>
 
   <!-- Güncel: son yazılar, duyurular ve son yayın -->

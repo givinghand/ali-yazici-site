@@ -14,7 +14,7 @@ import Icon from './Icon.astro';
 import { konuAd } from '../lib/konu';
 import { yaziListe, yayinListe, adi } from '../lib/yazi';
 import { cv, fmtDate } from '../data/site';
-import { FULL_NAME, PORTRAIT } from '../data/person';
+import { NAME, FULL_NAME, PORTRAIT } from '../data/person';
 import { tools, toolStatus, toolText } from '../data/tools';
 import { tt, ui, href, cvPdf as pdfOf, type Lang } from '../i18n';
 import PostCover from './PostCover.astro';
@@ -67,7 +67,7 @@ const metricTxt = (m: any) => (m.dec ? String(m.value).replace('.', decSep) : St
 const byAuto = (a: string) => t.metrics.find((m: any) => m.auto === a);
 const specs = [byAuto('saving'), byAuto('budget'), byAuto('team'), t.metrics.find((m: any) => !m.auto)].filter(Boolean);
 ---
-<Base lang={lang} darkTop title={T('Hakkımda', 'About')} description={t.desc}>
+<Base lang={lang} darkTop title={`${FULL_NAME} (${NAME}) — ${t.title}`} description={t.desc}>
   <!-- Kahraman: ürün lansmanı gibi açılan sahne. Ad harf harf gelir; kaydırınca otomatik depo büyür, rakamlar çevresinde belirir. -->
   <section class="hero hx" data-nav-dark data-hx>
     <div class="hx-stick">

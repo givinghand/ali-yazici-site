@@ -46,7 +46,7 @@ const T = tt(lang);
 const info = langInfo(lang);
 // Uzun başlıklarda isim eki arama sonucunda kesildiği için eklenmez. Açıklama cümle ortasından kesilmez: sığan tam cümleler alınır
 // Ana sayfa başlığı sitenin konusunu ve tam adı (Ali Kasım Yazıcı) taşır; kısa ad (Ali K. Yazıcı) diğer başlıklarda kullanılır
-const homeTitle = `${T('İnşaat Hesap Araçları ve Excel Şablonları', 'Construction Calculators and Excel Templates')} | ${FULL_NAME}`;
+const homeTitle = `${FULL_NAME} | ${T('İnşaat Hesap Araçları ve Excel Şablonları', 'Construction Calculators and Excel Templates')}`;
 const tamCumle = (s: string, n = 165) => {
   const c = s.trim().split(/(?<=[.!?”])\s+(?=[A-ZÇĞİÖŞÜ“])/);
   let d = c[0];

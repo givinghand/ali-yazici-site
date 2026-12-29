@@ -121,13 +121,19 @@ def plaket(ad,W,H,seed,acik=False,n=(6,2),c=5):
     """Logo, menü sekmesi ve düğme zemini: çok köşeli, pahlı, çatlaklı taş (saydam kenarlı PNG)."""
     global DUR
     from scipy.ndimage import distance_transform_edt as E
-    r=np.random.default_rng(seed);m=H*.07;g=H*.105
+    r=np.random.default_rng(seed);m=H*.045;g=H*.105
     K=[np.array(x,float) for x in [(m+g*1.3,m+g*.5),(W-m-g*1.6,m),(W-m,m+g*1.5),(W-m-g*.4,H-m-g*1.7),(W-m-g*2,H-m),(m+g*1.8,H-m-g*.2),(m,H-m-g*2),(m+g*.4,m+g*2)]]
     P=[]
     for i in range(8):
         a,b=K[i],K[(i+1)%8];uz=np.hypot(*(b-a));t=n[0] if uz>W*.45 else n[1] if uz>H*.3 else 1
         P.append(kir(a,b,r,t,g*(1 if uz>H*.3 else .3))[:-1])
-    P=np.clip(np.vstack(P),1,[W-1,H-1]);al=icerde(P,W,H);k=H/190
+    P=np.vstack(P)
+    # Çentikler yazıya girmez: uzun kenarlarda en çok yüksekliğin %11'i, kısa kenarlarda %17'si kadar içeri
+    uzun=(P[:,0]>H*.34)&(P[:,0]<W-H*.34);ust=P[:,1]<H/2;u=H*.11;v=H*.17
+    P[uzun&ust,1]=np.minimum(P[uzun&ust,1],u*(.75+.25*r.random((uzun&ust).sum())));P[uzun&~ust,1]=np.maximum(P[uzun&~ust,1],H-u*(.75+.25*r.random((uzun&~ust).sum())))
+    kisa=(P[:,1]>H*.24)&(P[:,1]<H*.76);sol=P[:,0]<W/2
+    P[kisa&sol,0]=np.minimum(P[kisa&sol,0],v);P[kisa&~sol,0]=np.maximum(P[kisa&~sol,0],W-v)
+    P=np.clip(P,1,[W-1,H-1]);al=icerde(P,W,H);k=H/190
     d=E(np.pad(al>.5,2))[2:-2,2:-2];h,_=yukseklik(W,H,seed,k*.62,.3)
     en=H*.045*(1+.35*np.clip(fbm(r,W,H,H*.3,3),-1.2,1.2))
     T=(H*.075*(1-np.exp(-d/en))+h*.34).astype(np.float32);C=catlak(W,H,r,P,c,H*.8,H*.0105)

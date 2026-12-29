@@ -1021,3 +1021,6 @@ html[dir=rtl] .sn-rail { direction: ltr }
   html .nav ul:not(.lsm) .m-aky > a[aria-current=page]::after { background: #fff; bottom: 8px }
 }
 @media (max-width: 900px) { html .nav ul:not(.lsm) .m-aky > a, html .nav ul:not(.lsm) .m-aky > a small { color: #ff8a82 } }
+
+/* ALKAYA adı sitede nerede geçerse geçsin büyük harfle ve kendi yazı tipiyle yazılır: <span class="alkaya">ALKAYA</span> */
+.alkaya { font-family: 'Alkaya', var(--display); font-weight: 400; font-stretch: 100%; letter-spacing: 0; font-kerning: normal }

@@ -1,5 +1,5 @@
 ---
-// Danışmanlık sayfası (tüm dillerde), Alkaya adıyla (logo AKY): kırmızı kaya teması styles/aky.css, kaya yüzeyi scripts/kaya.ts.
+// Danışmanlık sayfası (tüm dillerde), ALKAYA adıyla (logo AKY): kırmızı kaya teması styles/aky.css, kaya yüzeyi scripts/kaya.ts.
 // İçerik src/data/danismanlik.ts içinde; konu sayısı kaya duvarının tabaka sayısıdır.
 import Base from '../layouts/Base.astro';
 import '../styles/aky.css';
@@ -28,7 +28,7 @@ const projeler = `${about(lang)}#${lang === 'tr' ? 'projeler' : 'projects'}`;
 const title = T('İnşaat proje ve maliyet danışmanlığı', 'Construction project and cost consulting');
 const aciklama = T('Teklif, metraj, hakediş, iş programı, taşeron sözleşmesi ve otomatik depo projelerinde destek verdiğim konular ve çalışmanın nasıl ilerlediği.', 'The topics I support, from bids, take-off and progress payments to scheduling, subcontracts and automated warehouses, and how the work proceeds.');
 const url = PUBLIC_SITE + href('/danismanlik', lang) + '/';
-const ld = { '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#hizmet', url, name: title, description: aciklama, serviceType: title, brand: { '@type': 'Brand', name: 'Alkaya' }, provider: { '@id': PERSON_ID }, availableLanguage: ['tr', 'en'],
+const ld = { '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#hizmet', url, name: title, description: aciklama, serviceType: title, brand: { '@type': 'Brand', name: 'ALKAYA' }, provider: { '@id': PERSON_ID }, availableLanguage: ['tr', 'en'],
   hasOfferCatalog: { '@type': 'OfferCatalog', name: title, inLanguage: locale(lang), itemListElement: basliklar.map((b) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: b.ad, description: b.soz } })) } };
 // Kaya duvarının kesim çizgileri görselle birlikte üretilir (scripts/aky-kaya.py duvar)
 ---
@@ -69,9 +69,9 @@ const ld = { '@context': 'https://schema.org', '@type': 'Service', '@id': url + 
     <ol>{ADIMLAR.map((a) => { const [ad, soz] = T(a.tr, a.en); return <li><h3>{ad}</h3><p>{soz}</p></li>; })}</ol>
   </section>
 
-  <section class="ak-ad" data-nav-dark aria-label="Alkaya">
+  <section class="ak-ad" data-nav-dark aria-label="ALKAYA">
     <div class="wrap">
-      <p class="ak-dev" aria-hidden="true" dir="ltr">ALKAYA</p>
+      <p class="ak-dev alkaya" aria-hidden="true" dir="ltr">ALKAYA</p>
       <p class="ak-soz">{T('Sağlam zemin, net hesap.', 'Solid ground, clear figures.')}</p>
     </div>
   </section>

@@ -30,7 +30,7 @@ Hafif duvar binaya gelen yükü azaltır, bu da depremde lehinize çalışır. A
 
 ## 1 m²’ye kaç adet?
 
-Hesap basittir: 1 ÷ (blok boyu + derz) × (blok yüksekliği + derz).
+Hesap basittir: 1 ÷ [(blok boyu + derz) × (blok yüksekliği + derz)].
 
 - **19 × 19 cm görünen yüzlü tuğla**, 1 cm derz: 1 ÷ (0,20 × 0,20) = 25 adet.
 - **60 × 25 cm gazbeton**, ince derz: 1 ÷ (0,60 × 0,25) ≈ 6,7 adet.

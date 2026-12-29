@@ -2,13 +2,13 @@
 title: "Tahsilat bir ay gecikince ne kadar ek para gerekir?"
 seo: "Nakit akışı ve S-eğrisi"
 description: "Tahsilat bir ay geciktiğinde nakit açığı ne kadar büyür? Aynı harcamayla 2 ödeme senaryosunu karşılaştırın."
-answer: "Örnekte 6. ayın sonundaki en yüksek birikimli nakit açığı 1.915.000 TL’dir; tahsilat bir ay daha gecikince 3.265.000 TL’ye çıkar. Nakit akışı tablosu her ay için harcamayı ve tahsilatı ayrı yazar, birikimli farkın en büyük olduğu ay gereken işletme sermayesini gösterir. Birikimli harcama grafiğine S-eğrisi denir."
+answer: "Toplam 9.350.000 TL harcaması olan örnek bir işte 6. ayın sonundaki en yüksek birikimli nakit açığı 1.915.000 TL’dir; tahsilat bir ay daha gecikince 3.265.000 TL’ye çıkar. Nakit akışı tablosu her ay için harcamayı ve tahsilatı ayrı yazar, birikimli farkın en büyük olduğu ay gereken işletme sermayesini gösterir. Birikimli harcama grafiğine S-eğrisi denir."
 date: 2026-06-05
 updated: 2026-12-29
 tags: [nakit-akışı, S-eğrisi, finansman, iş-programı, hakediş]
 ---
 
-Örnekte 6. ayın sonundaki nakit açığı 1.915.000 TL. Ödemeler bir ay daha geciktiğinde aynı iş için 3.265.000 TL gerekiyor. 2 senaryo arasındaki **1.350.000 TL** fark, vade görüşmesinde hesaba katılmalı.
+Toplam 9.350.000 TL harcanacak bir işi örnek alalım. Hakedişler 1 ay sonra tahsil edilirse 6. ayın sonunda nakit açığı 1.915.000 TL olur. Tahsilat 2 ay sonraya kalırsa aynı iş için 3.265.000 TL gerekir. 2 senaryo arasındaki **1.350.000 TL** fark, vade görüşmesinde hesaba katılmalı.
 
 Bu sayıları bulmak için önce her işin maliyetini ödeme yapılacak aylara dağıtın. Ortaya çıkan tabloya **nakit akışı tablosu**, birikimli grafiğine **S-eğrisi** denir. Kâğıt üstünde kârlı bir iş de nakitsizlikten durabilir. Kârlılık ile ödeme gününde kullanılabilir nakit farklı göstergelerdir.
 

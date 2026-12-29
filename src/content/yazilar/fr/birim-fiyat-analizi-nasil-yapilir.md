@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [prix unitaire, analyse, appel d’offres, coût, bureau technique]
 ---
 
-Un prix unitaire dit ce que coûte une unité de travail mesurée. Le détail explique la part des matériaux, de la main-d’œuvre et du matériel. Si la même équipe fait moins de surface, la main-d’œuvre par unité augmente : dans l’exemple, le rendement baisse d’un quart et, à prix de matériaux égaux, le prix unitaire passe de 1 159,92 TL à **1 312,81 TL**.
+Un prix unitaire dit ce que coûte une unité de travail mesurée. Le détail explique la part des matériaux, de la main-d’œuvre et du matériel. Si la même équipe fait moins de surface, la main-d’œuvre par unité augmente : prenons une équipe de carreleurs qui pose 12 m² par jour au lieu de 16 m². Le rendement baisse d’un quart et, à prix de matériaux égaux, le prix unitaire passe de 1 159,92 TL à **1 312,81 TL**.
 
 Dans les offres, les travaux supplémentaires et les négociations avec les sous-traitants, c’est cette **analyse de prix unitaire** qui soutient le prix. La carte ne montre que le prix. Le sous-détail vous fait entrer en cuisine : combien pour la viande, le cuisinier, le loyer, et ce qui reste au patron.
 
@@ -76,7 +76,7 @@ Pour 2 000 m² de carrelage, 152,89 × 2 000 représente **305 780 TL** de
 
 ### Marge sur quelle base ?
 
-Les 25 % du tableau sont une seule ligne appliquée au **coût direct** de 927,94 TL. Séparez-la en 2 et la base change : d’abord 15 % de frais généraux (139,19 TL), puis la marge par-dessus. La marge restante de 92,79 TL vaut environ 8,70 % de 1 067,13 TL, et le total est de nouveau 1 159,92 TL. Si vous arrondissez à 8,7 % et recalculez, vous obtenez 92,84 TL ; travaillez donc à partir du montant. On confond souvent ces 25 % avec une marge sur le prix de vente ; 231,98 TL représentent 20 % du prix de vente. Écrivez la base à côté du pourcentage dans votre offre. Ajouter 25 % au-dessus et prendre 25 % dans le prix, ce n’est pas pareil, tout comme une hausse de 20 % n’efface pas une remise de 20 %.
+Les 25 % du tableau sont une seule ligne appliquée au **coût direct** de 927,94 TL. Répartissons les mêmes 231,98 TL sur 2 lignes. On ajoute d’abord 15 % de frais généraux (139,19 TL), ce qui donne un sous-total de 1 067,13 TL. Pour que le prix unitaire reste à 1 159,92 TL, la marge doit être de 231,98 − 139,19 = 92,79 TL, soit environ 8,70 % du sous-total. Si vous arrondissez à 8,7 % et recalculez, vous obtenez 92,84 TL ; travaillez donc à partir du montant. On confond souvent ces 25 % avec une marge sur le prix de vente ; 231,98 TL représentent 20 % du prix de vente. Écrivez la base à côté du pourcentage dans votre offre. Ajouter 25 % au-dessus et prendre 25 % dans le prix, ce n’est pas pareil, tout comme une hausse de 20 % n’efface pas une remise de 20 %.
 
 ### Modèle prêt à l’emploi
 

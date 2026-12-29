@@ -18,9 +18,8 @@ Todos los importes son **valores de ejemplo** elegidos para mostrar el método; 
 
 **Plazo de recuperación simple = inversión extra ÷ ahorro neto anual**
 
-- **Inversión extra** = precio del almacén automático − precio del almacén alternativo. Las 2 ofertas deben cumplir la misma capacidad y servicio, con suelo, edificio e impuestos tratados igual en ambos lados.
+- **Inversión extra** = precio del almacén automático − precio del almacén alternativo. Las 2 ofertas deben cumplir la misma capacidad y servicio, con suelo, edificio e impuestos tratados igual en ambos lados. Si la diferencia es cero o negativa, automatizar no exige inversión extra; entonces solo se comparan los costes de explotación.
 - **Ahorro neto anual** = ahorros anuales − nuevos costes anuales que trae la automatización.
-- Si la diferencia es cero o negativa, automatizar no exige inversión extra; entonces solo se comparan los costes de explotación.
 
 El resultado es un plazo en años. No lo confunda con el retorno de la inversión (ROI), que es un porcentaje.
 

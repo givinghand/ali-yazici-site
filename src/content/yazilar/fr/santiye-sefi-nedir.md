@@ -10,7 +10,7 @@ tags: [conduite de travaux, métier, sous-traitants, planning, bases]
 
 Un jour de coulage, le **conducteur de travaux** (en turc, *şantiye şefi*) vérifie que plans, équipes et contrôles sont prêts. Chaque matin, la première tâche est de voir quel travail peut commencer. Le partage des tâches varie selon l’entreprise ; les obligations légales sont traitées à part. Le chef d’orchestre ne joue d’aucun instrument, mais si le violoniste est en retard, toute la salle le regarde. Diriger un chantier, c’est un peu cela.
 
-Je décris le travail quotidien à travers un jour de coulage ; le plan heure par heure est au milieu de la page.
+Je décris le travail quotidien à travers un jour de coulage ; le plan heure par heure se trouve plus bas, sous « Une journée type ».
 
 ## Le conducteur en bref
 

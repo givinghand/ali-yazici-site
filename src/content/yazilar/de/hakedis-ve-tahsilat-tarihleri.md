@@ -51,7 +51,7 @@ Die noch offenen 300.000 TL sind etwas anderes als Geld, das nie kommt:
 
 - **240.000 TL Vorauszahlung** sind längst auf dem Konto. Sie werden nicht noch einmal erwartet.
 - **60.000 TL Sicherheitseinbehalt** stehen Ihnen zu, hängen aber von den Abnahmebedingungen ab. Führen Sie sie in einer eigenen Zeile.
-- **300.000 TL Rest** sind eine überfällige Forderung. Diesem Betrag gehen Sie nach.
+- **Die restlichen 300.000 TL** sind seit dem 14. August überfällig; in der Tabelle stehen sie in einer eigenen Zeile mit dem 11. September. Diesen Betrag fordert man ein.
 
 Wer alles zu „600.000 TL nicht bezahlt“ addiert, schickt dem Auftraggeber ein falsches Schreiben. Sie würden jemanden an eine bezahlte Schuld und eine hinterlegte Kaution erinnern, und die 300.000 TL, die Ihnen wirklich zustehen, gehen im Lärm unter.
 

@@ -2,13 +2,13 @@
 title: "Reconciling 2 quantity take-offs for the same wall"
 seo: "Accuracy in quantity take-off"
 description: "Find the difference between 2 measurements of one wall. Check the door opening, drawing revision and measurement rule on the take-off sheet."
-answer: "Before you interpret the difference between 2 measurements, check that both use the same drawing revision and the same measurement rule. In the example a wall is measured as 16.80 m² and 16.74 m²; after deducting the door the net quantities are 14.60 and 14.54 m², a difference of 0.4%. A reliable take-off needs written item descriptions and rules, a traceable sheet and a check by a second person."
+answer: "Before you interpret the difference between 2 measurements, check that both use the same drawing revision and the same measurement rule. In the example one person takes the height of a 6.00 m wall as 2.80 m and another as 2.79 m. After deducting the door the net areas are 14.60 and 14.54 m², a difference of 0.4%. A reliable take-off needs written item descriptions and rules, a traceable sheet and a check by a second person."
 date: 2026-03-06
 updated: 2026-12-26
 tags: [quantity-takeoff, technical-office, estimate, progress-payment]
 ---
 
-The first measurement of a wall gave 16.80 m² and the second 16.74 m². Before deducting the door opening, compare the drawing revision and the lengths taken. The net difference only means something if both measurements follow the same rule.
+2 people measured the same wall: one took the height as 2.80 m, the other as 2.79 m. On a 6.00 m wall that 1 cm makes the gross area 16.74 instead of 16.80 m². Before deducting the door opening, compare the drawing revision and the lengths taken. The net difference only means something if both measurements follow the same rule.
 
 A quantity error can affect the tender, the purchase order and the next payment application. That is why the checks below are made while the quantities are being taken off. When a tailor holds the tape wrong once, it is not only the sleeve that comes out short; the wrong cloth was bought and the wrong price paid.
 
@@ -26,15 +26,16 @@ In a good take-off sheet every row should be traceable: **drawing no., grid/floo
 
 ### A wall with a door opening
 
-Let 2 people measure the same wall. It is 6.00 m long and 2.80 m high with a 1.00 × 2.20 m door. The second person finds a wall face of 16.74 m².
+Let 2 people measure the same wall. It is 6.00 m long with a 1.00 × 2.20 m door. The first person measures the height as 2.80 m, the second as 2.79 m. Both take the same door size.
 
 | Item | Calculation | Unit | First measurement | Second measurement | Difference |
 |---|---|---|---:|---:|---:|
-| Gross wall | 6.00 × 2.80 | m² | 16.80 | 16.74 | −0.06 |
+| Height | measured on site | m | 2.80 | 2.79 | −0.01 |
+| Gross wall | 6.00 × height | m² | 16.80 | 16.74 | −0.06 |
 | Deduction (door) | 1.00 × 2.20 | m² | −2.20 | −2.20 | 0.00 |
 | **Net wall** | gross − deduction | m² | **14.60** | **14.54** | **−0.06** |
 
-The difference is 0.06 m², or 0.4%. If the acceptance limit is 1%, the line passes; if it did not, you would go back to the drawing instead of taking the average.
+The whole difference comes from 1 cm of height. On the net area it is 0.06 m², or 0.4%. If the acceptance limit is 1%, the line passes; if it did not, you would go back to the drawing instead of taking the average.
 
 **[Download the take-off sheet template (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)**: this wall is on the first 2 rows of the “Take-off” sheet; the deduction is entered with a minus sign, and the second-measurement column compares the difference with the acceptance limit. Not every opening is deducted; the measurement rule in the contract says from what size. For one wall measured under 2 rules, see the [formwork example](/en/posts/formwork-measurement-two-rules).
 

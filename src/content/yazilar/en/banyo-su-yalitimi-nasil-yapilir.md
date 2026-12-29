@@ -19,7 +19,7 @@ A tile does not let water through, but a tiled floor does. Water finds its way t
 | Around the bath | At least 50 cm above the bath |
 | Shower wall | At least 2.00 m |
 
-How many m² is that in one bathroom? In a 2.40 × 1.80 m bathroom the floor is 4.32 m². The perimeter is 8.40 m, or 7.60 m without the door; at 20 cm high that is 1.52 m². The 2 shower walls, 0.90 m wide and 2 m high, make 3.60 m², of which 0.36 m² at the foot is already counted. The total is 4.32 + 1.52 + 3.24 = 9.08 m². At 3 kg per m² for 2 coats, you need about 27 kg.
+How many m² is that in one bathroom? In a 2.40 × 1.80 m bathroom the floor is 4.32 m². The perimeter is 8.40 m, or 7.60 m without the door; at 20 cm high that is 1.52 m². The 2 shower walls, 0.90 m wide and 2 m high, make 3.60 m². The bottom 0.36 m² is already in the 20 cm band, so only 3.24 m² is added. The total is 4.32 + 1.52 + 3.24 = 9.08 m². At 3 kg per m² for 2 coats, you need about 27 kg.
 
 ## The floor first
 

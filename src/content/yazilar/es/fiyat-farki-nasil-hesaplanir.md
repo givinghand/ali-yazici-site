@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [revisión de precios, certificación de obra, Yİ-ÜFE, TÜFE, licitación pública]
 ---
 
-En el ejemplo de 10 millones de TL, el índice general y el cálculo ponderado se separan **582.976,35 TL**. En un contrato turco de obra pública, el método depende del pliego y del contrato. Para entender la diferencia, compare los códigos de índice y los meses.
+La revisión de precios se puede calcular de 2 maneras: con el índice general o con una fórmula ponderada. En el ejemplo de 10 millones de TL, los 2 resultados se separan **582.976,35 TL**. En un contrato turco de obra pública, el método depende del pliego y del contrato. Para entender la diferencia, compare los códigos de índice y los meses.
 
 Si se toma un índice de otro mes o de otra serie, la fórmula está bien y el resultado sigue mal. La [calculadora de revisión](/es/tools/price-escalation) carga los índices de los meses que elija; compare los códigos con su pliego. La idea es sencilla: si el pan costaba 10 cuando ganó la obra y 15 cuando la ejecutó, la fórmula dice quién paga los 5 de diferencia.
 

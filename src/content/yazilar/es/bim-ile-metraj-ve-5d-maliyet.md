@@ -8,9 +8,9 @@ updated: 2026-12-26
 tags: [BIM, 5D, medición, coste, construcción digital]
 ---
 
-Antes de certificar con cantidades del modelo, revise las reglas de medición del contrato. Donde una viga se une a una losa, el mismo hormigón puede medirse 2 veces. Elija primero una planta y compare el volumen del modelo con el plano. Cuando sepa explicar la diferencia, aplique el cálculo a las demás. Piense en el invitado de boda que está en la lista de la novia y en la del novio: viene una persona y ha pagado 2 cubiertos.
-
 BIM (Building Information Modelling) reúne un modelo en 3 dimensiones con datos de cantidad, material y ubicación. Al vincular el programa se obtiene **4D**; al vincular el coste, **5D**.
+
+Antes de certificar con cantidades del modelo, revise las reglas de medición del contrato. Donde una viga se une a una losa, el mismo hormigón puede medirse 2 veces. Elija primero una planta y compare el volumen del modelo con el plano. Cuando sepa explicar la diferencia, aplique el cálculo a las demás. Piense en el invitado de boda que está en la lista de la novia y en la del novio: viene una persona y ha pagado 2 cubiertos.
 
 ## Medición del modelo
 

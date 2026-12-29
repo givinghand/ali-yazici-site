@@ -2,13 +2,13 @@
 title: "2 metraj arasındaki fark nereden geliyor?"
 seo: "Metrajda doğruluk: yöntem ve kontrol"
 description: "Bir duvarda 2 ölçümün farkını bulun. Kapı boşluğu, proje revizyonu ve ölçüm kuralını metraj cetvelinde kontrol edin."
-answer: "2 ölçüm arasındaki farkı yorumlamadan önce aynı proje revizyonuna ve aynı ölçü kuralına dayandıklarını kontrol edin. Örnekte bir duvar 16,80 m² ve 16,74 m² ölçülür; kapı boşluğu düşülünce net miktarlar 14,60 ve 14,54 m² olur, fark %0,4’tür. Güvenilir metraj için poz tanımı ve ölçü kuralı yazılı, cetvel izlenebilir olmalı, sonucu ikinci bir kişi kontrol etmelidir."
+answer: "2 ölçüm arasındaki farkı yorumlamadan önce aynı proje revizyonuna ve aynı ölçü kuralına dayandıklarını kontrol edin. Örnekte 6,00 m’lik bir duvarın yüksekliğini bir kişi 2,80 m, öbürü 2,79 m alır. Kapı boşluğu düşülünce net alan 14,60 ve 14,54 m² olur, fark %0,4’tür. Güvenilir metraj için poz tanımı ve ölçü kuralı yazılı, cetvel izlenebilir olmalı, sonucu ikinci bir kişi kontrol etmelidir."
 date: 2026-03-06
 updated: 2026-12-29
 tags: [metraj, teknik-ofis, keşif, hakediş]
 ---
 
-Bir duvarı ilk ölçümde 16,80 m², 2. ölçümde 16,74 m² buldunuz. Kapı boşluğunu düşmeden önce proje revizyonunu ve alınan boyu karşılaştırın. Net miktardaki farkı ancak 2 ölçüm de aynı kurala dayanıyorsa yorumlayabilirsiniz.
+Aynı duvarı 2 kişi ölçtü: biri yüksekliği 2,80 m, öbürü 2,79 m aldı. 6,00 m’lik duvarda bu 1 cm’lik fark, brüt alanı 16,80 yerine 16,74 m² yapar. Kapı boşluğunu düşmeden önce proje revizyonunu ve alınan boyu karşılaştırın. Net miktardaki farkı ancak 2 ölçüm de aynı kurala dayanıyorsa yorumlayabilirsiniz.
 
 Teklif, sipariş ve hakediş miktarları aynı projeye dayanabilir. Projedeki bir ölçü hatası düzeltilmezse siparişe ve hakedişe de yansır; bu yüzden aşağıdaki kontroller miktar çıkarılırken yapılır. Terzi mezurayı bir kere yanlış tutarsa yalnız kol kısa olmaz; kumaş da yanlış alınmış, para da yanlış ödenmiştir.
 
@@ -31,15 +31,16 @@ Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi ku
 
 ### Kapı boşluklu bir duvar
 
-Aynı duvarı 2 kişi ölçsün. Duvar 6,00 m boyunda ve 2,80 m yüksekliğinde, içinde 1,00 × 2,20 m bir kapı var. 2. ölçümde duvar yüzeyi 16,74 m² bulunuyor.
+Aynı duvarı 2 kişi ölçsün. Duvar 6,00 m boyunda, içinde 1,00 × 2,20 m bir kapı var. İlk kişi yüksekliği 2,80 m, 2. kişi 2,79 m ölçüyor. Kapı ölçüsünü ikisi de aynı alıyor.
 
 | Poz | İşlem | Birim | 1. ölçüm | 2. ölçüm | Fark |
 |---|---|---|---:|---:|---:|
-| Brüt duvar | 6,00 × 2,80 | m² | 16,80 | 16,74 | −0,06 |
+| Yükseklik | sahada ölçülen | m | 2,80 | 2,79 | −0,01 |
+| Brüt duvar | 6,00 × yükseklik | m² | 16,80 | 16,74 | −0,06 |
 | Kapı boşluğu (minha) | 1,00 × 2,20 | m² | −2,20 | −2,20 | 0,00 |
 | **Net duvar** | brüt − minha | m² | **14,60** | **14,54** | **−0,06** |
 
-Fark 0,06 m², yani %0,4. Kabul sınırı %1 ise satır geçer; geçmeseydi projeye dönülür, ortalama alınmazdı.
+Farkın tamamı 1 cm’lik yükseklikten geliyor. Net alanda 0,06 m² eder, yani %0,4. Kabul sınırı %1 ise satır geçer; geçmeseydi projeye dönülür, ortalama alınmazdı.
 
 **[Metraj cetveli şablonunu indir (.xlsx)](/sablonlar/metraj-cetveli-sablonu.xlsx)**: bu duvar “Metraj” sayfasının ilk 2 satırındadır; minha satırı eksi işaretle girilir, 2. ölçüm sütunu farkı kabul sınırıyla karşılaştırır. Her boşluk düşülmez; hangi büyüklükten sonra düşüleceğini sözleşmedeki ölçü kuralı söyler. Aynı perdenin 2 kuralla ölçümü [kalıp metrajı örneğinde](/yazilar/kalip-metraji-iki-olcum-kurali).
 

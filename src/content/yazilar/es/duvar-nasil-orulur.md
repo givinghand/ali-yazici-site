@@ -24,7 +24,7 @@ Una pared ligera carga menos el edificio, y eso ayuda en un sismo. Pero no mire 
 
 ## ¿Cuántos por 1 m²?
 
-La cuenta es simple: 1 ÷ (largo + junta) × (alto + junta).
+La cuenta es simple: 1 ÷ [(largo + junta) × (alto + junta)].
 
 - **Ladrillo de cara 19 × 19 cm**, junta 1 cm: 1 ÷ (0,20 × 0,20) = 25 piezas.
 - **Hormigón celular 60 × 25 cm**, junta fina: 1 ÷ (0,60 × 0,25) ≈ 6,7 piezas.

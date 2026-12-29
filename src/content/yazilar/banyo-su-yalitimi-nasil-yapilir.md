@@ -25,7 +25,7 @@ Seramik su geçirmez, ama seramik döşeme geçirir. Su derzden, köşeden, süz
 | Küvet çevresi | Küvet üstünden en az 50 cm |
 | Duş duvarı | En az 2,00 m |
 
-Bir banyoda kaç m² eder? 2,40 × 1,80 m banyoda zemin 4,32 m²’dir. Çevre 8,40 m, kapı düşünce 7,60 m; 20 cm yükseklikle 1,52 m². Duşun 2 duvarında 0,90 m’den 2 m yükseklik için 3,60 m², bunun dipteki 0,36 m²’si sayılmıştır. Toplam 4,32 + 1,52 + 3,24 = 9,08 m². m²’ye 2 katta 3 kg’dan yaklaşık 27 kg malzeme gerekir.
+Bir banyoda kaç m² eder? 2,40 × 1,80 m banyoda zemin 4,32 m²’dir. Çevre 8,40 m, kapı düşünce 7,60 m; 20 cm yükseklikle 1,52 m². Duşun 0,90 m’lik 2 duvarında 2 m yüksekliğe kadar 3,60 m² eder. Bunun en alttaki 0,36 m²’lik şeridi 20 cm’lik bantta sayıldığı için buraya 3,24 m² yazılır. Toplam 4,32 + 1,52 + 3,24 = 9,08 m². m²’ye 2 katta 3 kg’dan yaklaşık 27 kg malzeme gerekir.
 
 ## Önce zemin
 

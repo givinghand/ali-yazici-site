@@ -19,7 +19,7 @@ Eine Fliese lässt kein Wasser durch, ein Fliesenboden schon. Wasser findet den 
 | Um die Wanne | Mindestens 50 cm über der Wanne |
 | Duschwand | Mindestens 2,00 m |
 
-Wie viele m² sind das? Bei einem Bad mit 2,40 × 1,80 m hat der Boden 4,32 m². Der Umfang ist 8,40 m, ohne Tür 7,60 m; bei 20 cm Höhe sind das 1,52 m². Die 2 Duschwände mit je 0,90 m und 2 m Höhe ergeben 3,60 m², davon sind 0,36 m² am Fuß schon gezählt. Zusammen 4,32 + 1,52 + 3,24 = 9,08 m². Bei 3 kg je m² für 2 Anstriche braucht man etwa 27 kg.
+Wie viele m² sind das? Bei einem Bad mit 2,40 × 1,80 m hat der Boden 4,32 m². Der Umfang ist 8,40 m, ohne Tür 7,60 m; bei 20 cm Höhe sind das 1,52 m². Die 2 Duschwände mit je 0,90 m und 2 m Höhe ergeben 3,60 m². Die unteren 0,36 m² stecken schon im 20 cm hohen Streifen, deshalb kommen nur 3,24 m² dazu. Zusammen 4,32 + 1,52 + 3,24 = 9,08 m². Bei 3 kg je m² für 2 Anstriche braucht man etwa 27 kg.
 
 ## Zuerst der Boden
 

@@ -2,13 +2,13 @@
 title: "Comment un mois de retard d’encaissement change le besoin"
 seo: "Trésorerie de chantier et courbe en S"
 description: "De combien grandit le trou de trésorerie si l’argent arrive un mois plus tard ? 2 scénarios de paiement avec les mêmes dépenses."
-answer: "Dans l’exemple, le plus grand découvert cumulé, à la fin du mois 6, est de 1 915 000 TL ; si l’argent arrive un mois plus tard, il monte à 3 265 000 TL. Un tableau de trésorerie sépare dépenses et encaissements pour chaque mois, et le mois au plus grand découvert cumulé montre le fonds de roulement nécessaire. La courbe des dépenses cumulées s’appelle la courbe en S."
+answer: "Pour un chantier de 9 350 000 TL de dépenses, le plus grand découvert cumulé, à la fin du mois 6, est de 1 915 000 TL ; si l’argent arrive un mois plus tard, il monte à 3 265 000 TL. Un tableau de trésorerie sépare dépenses et encaissements pour chaque mois, et le mois au plus grand découvert cumulé montre le fonds de roulement nécessaire. La courbe des dépenses cumulées s’appelle la courbe en S."
 date: 2026-06-05
 updated: 2026-12-26
 tags: [trésorerie, courbe en S, financement, planning de chantier, situation de travaux]
 ---
 
-Dans l’exemple, le découvert à la fin du mois 6 est de 1 915 000 TL. Si les paiements arrivent un mois plus tard, le même chantier a besoin de 3 265 000 TL. Les **1 350 000 TL** entre les 2 scénarios ont leur place dans toute discussion sur les délais de paiement.
+Prenons un chantier qui dépensera 9 350 000 TL au total. Si les situations sont encaissées 1 mois plus tard, le découvert à la fin du mois 6 est de 1 915 000 TL. Si l’encaissement prend 2 mois, le même chantier a besoin de 3 265 000 TL. Les **1 350 000 TL** entre les 2 scénarios ont leur place dans toute discussion sur les délais de paiement.
 
 Reliez chaque tâche à sa date de paiement, puis comparez les sorties d’argent aux encaissements attendus. Le résultat est le **tableau de trésorerie**, et sa courbe cumulée la **courbe en S**. Un chantier rentable sur le papier peut s’arrêter faute de liquidités, comme quelqu’un qui possède une maison mais n’a pas de monnaie pour le bus.
 

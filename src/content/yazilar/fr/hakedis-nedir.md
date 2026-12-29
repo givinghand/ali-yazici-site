@@ -46,8 +46,6 @@ Lisez maintenant case par case les 2 premières périodes du même poste. En ble
 
 <figure class="hk"><table><thead><tr><th>Poste Y.01</th><th>Cumulé</th><th>Précédent</th><th>Période</th></tr></thead><tbody><tr><th scope="row">Période 1</th><td class="k">800 m²<br>800 000 TL</td><td class="p">0 m²<br>0 TL</td><td class="b">800 m²<br>800 000 TL</td></tr><tr><th scope="row">Période 2</th><td class="k">2 000 m²<br>2 000 000 TL</td><td class="p">800 m²<br>800 000 TL</td><td class="b">1 200 m²<br>1 200 000 TL</td></tr></tbody></table><figcaption>La case bleue de la période 1 passe dans la case orange de la période 2. La case verte ne se saisit jamais à la main.</figcaption></figure>
 
-Si l’on trouve en mars une erreur de 50 m² de février, on corrige la quantité cumulée et la différence apparaît dans le montant du mois.
-
 Mars en 3 lignes :
 
 | Situation de mars | Quantité | Montant |
@@ -55,6 +53,8 @@ Mars en 3 lignes :
 | Période précédente | 2 000 m² | 2 000 000 TL |
 | Ce mois | 1 100 m² | 1 100 000 TL |
 | **Total** | **3 100 m²** | **3 100 000 TL** |
+
+Si l’on avait découvert en mars que 50 m² de trop avaient été mesurés en février, la quantité cumulée serait corrigée et la différence déduite du montant du mois.
 
 C’est le montant **brut**. Les retenues mènent au montant **net** payé. C’est comme une fiche de paie : le chiffre du haut fait plaisir, on vit avec celui du bas.
 
@@ -76,7 +76,7 @@ J’ai préparé un fichier où couverture, certificat de paiement, récapitulat
 
 **[Télécharger le modèle de récapitulatif de situation (.xlsx)](/sablonlar/progress-payment-summary.xlsx)**
 
-Dans l’exemple, on retire le total des paiements précédents du total à ce jour : la situation n° 3 vaut 4 979 824,40 TL. Avec la TVA et après 1 667 640,80 TL de retenues, le net à payer est 4 308 148,48 TL. Pour vérifier la révision à part, calculez la même période dans l’[outil de révision de prix](/fr/tools/price-escalation).
+Dans l’exemple chargé dans le modèle, on retire le total des paiements précédents du total à ce jour : la situation n° 3 vaut 4 979 824,40 TL. Avec la TVA et après 1 667 640,80 TL de retenues, le net à payer est 4 308 148,48 TL. Pour vérifier la révision à part, calculez la même période dans l’[outil de révision de prix](/fr/tools/price-escalation).
 
 <table class="net"><thead><tr><th>Ligne du certificat</th><th>Montant</th></tr></thead><tbody><tr><td>Montant de cette situation</td><td>4 979 824,40 TL</td></tr><tr><td>TVA</td><td>+995 964,88 TL</td></tr><tr><td>Retenues</td><td>−1 667 640,80 TL</td></tr><tr class="son"><td>Net à payer</td><td>4 308 148,48 TL</td></tr></tbody></table>
 

@@ -57,7 +57,7 @@ Dans une console, l’acier principal est **en haut**. Le mettre en bas d’un b
 
 ## Si le diamètre change
 
-Si le fournisseur n’a pas de Ø16, on obtient la même section en Ø14. Comparez :
+Si le fournisseur n’a pas de Ø16, on obtient la même section en Ø14. Par exemple, dans une poutre de 30 cm de large, on envisage 6Ø14 à la place de 4Ø16. Comparez :
 
 | | Au projet | Proposition |
 |---|---:|---:|
@@ -65,7 +65,7 @@ Si le fournisseur n’a pas de Ø16, on obtient la même section en Ø14. Compar
 | Section de 1 barre | 201 mm² | 154 mm² |
 | Section totale | 804 mm² | 924 mm² |
 
-La section suffit, mais ce n’est pas fini. 6 barres tiennent-elles côte à côte dans une poutre de 30 cm et le béton passe-t-il entre elles ? Les 15 % de plus rendent-ils la poutre plus forte que le poteau ? L’ingénieur structure répond à ces 2 questions et valide par écrit. Le calcul est expliqué dans [équivalence d’armatures](/fr/glossary/rebar-substitution).
+La section suffit, mais ce n’est pas fini. 6 barres tiennent-elles côte à côte dans cette poutre et le béton passe-t-il entre elles ? Les 15 % de plus rendent-ils la poutre plus forte que le poteau ? L’ingénieur structure répond à ces 2 questions et valide par écrit. Le calcul est expliqué dans [équivalence d’armatures](/fr/glossary/rebar-substitution).
 
 ## Erreurs courantes
 

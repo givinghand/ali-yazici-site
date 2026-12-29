@@ -57,7 +57,7 @@ Bei der Auskragung liegt der Hauptstahl **oben**. Ihn beim Balkon unten zu verle
 
 ## Anderer Durchmesser
 
-Hat der Händler kein Ø16, erreicht man mit Ø14 dieselbe Fläche. Vergleichen Sie die Flächen:
+Hat der Händler kein Ø16, erreicht man mit Ø14 dieselbe Fläche. Ein Beispiel: In einem 30 cm breiten Balken sollen 6Ø14 statt 4Ø16 eingebaut werden. Vergleichen Sie die Flächen:
 
 | | Im Plan | Vorschlag |
 |---|---:|---:|
@@ -65,7 +65,7 @@ Hat der Händler kein Ø16, erreicht man mit Ø14 dieselbe Fläche. Vergleichen 
 | Fläche von 1 Stab | 201 mm² | 154 mm² |
 | Gesamtfläche | 804 mm² | 924 mm² |
 
-Die Fläche reicht, fertig ist man noch nicht. Passen 6 Stäbe nebeneinander in einen 30 cm breiten Balken, und kommt der Beton dazwischen? Machen 15 % mehr Stahl den Balken stärker als die Stütze? Diese 2 Fragen beantwortet der Tragwerksplaner und gibt die Änderung schriftlich frei. Die Rechnung steht unter [Bewehrung umrechnen](/de/glossary/rebar-substitution).
+Die Fläche reicht, fertig ist man noch nicht. Passen 6 Stäbe nebeneinander in diesen Balken, und kommt der Beton dazwischen? Machen 15 % mehr Stahl den Balken stärker als die Stütze? Diese 2 Fragen beantwortet der Tragwerksplaner und gibt die Änderung schriftlich frei. Die Rechnung steht unter [Bewehrung umrechnen](/de/glossary/rebar-substitution).
 
 ## Häufige Fehler
 

@@ -6,7 +6,7 @@ answer: "Beim Hausbau fallen vor allem die Baugebühr, weitere baurechtliche Geb
 date: 2026-12-29
 tags: ["maliyet"]
 ---
-Wer ein Hausbudget aufstellt, rechnet Stahl, Beton und Lohnkosten durch, die Gemeindekasse kommt jedoch oft zuletzt. Dabei erhält man ohne einige dieser Zahlungen weder Bau- noch Nutzungsgenehmigung. Stellen Sie sich die Gebühren wie Mautstellen auf einer Reise vor: In jeder Phase passieren Sie eine, und wer unvorbereitet ist, wartet dort. Im Folgenden erklären wir der Reihe nach, welche Zahlung wann auf Sie zukommt.
+Wer ein Hausbudget aufstellt, rechnet Stahl, Beton und Lohnkosten durch, die Gemeindekasse kommt jedoch oft zuletzt. Dabei erhält man ohne einige dieser Zahlungen weder Bau- noch Nutzungsgenehmigung. Stellen Sie sich die Gebühren wie Mautstellen auf einer Reise vor: In jeder Phase passieren Sie eine, und wer unvorbereitet ist, wartet dort. Im Folgenden erkläre ich der Reihe nach, welche Zahlung wann auf Sie zukommt.
 
 ## Die Logik der Zahlungen
 

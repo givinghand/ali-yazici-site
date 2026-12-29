@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [AS/RS, entrepôt automatisé, transstockeur, entrepôt, bases]
 ---
 
-La palette est identifiée à la réception. Le logiciel choisit une adresse. Un convoyeur l’amène au point de transfert et le transstockeur la pose à son emplacement. Cet article suit ces 4 étapes dans un système sur rail.
+La palette est identifiée à la réception. Le logiciel choisit une adresse. Un convoyeur l’amène au point de transfert et le transstockeur la pose à son emplacement. Cet article suit ce parcours étape par étape dans un système sur rail.
 
 L’ensemble s’appelle **système automatisé de stockage et de déstockage (AS/RS)**, souvent cherché comme ASRS. Il range les charges à des emplacements attribués et les ressort à la demande.
 

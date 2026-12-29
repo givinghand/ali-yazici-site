@@ -57,7 +57,7 @@ En un voladizo el acero principal va **arriba**. Ponerlo abajo en un balcón es 
 
 ## Si cambia el diámetro
 
-Si el proveedor no tiene Ø16, se logra la misma área con Ø14. Compare:
+Si el proveedor no tiene Ø16, se logra la misma área con Ø14. Por ejemplo, en una viga de 30 cm de ancho se plantea poner 6Ø14 en lugar de 4Ø16. Compare:
 
 | | En proyecto | Propuesta |
 |---|---:|---:|
@@ -65,7 +65,7 @@ Si el proveedor no tiene Ø16, se logra la misma área con Ø14. Compare:
 | Área de 1 barra | 201 mm² | 154 mm² |
 | Área total | 804 mm² | 924 mm² |
 
-El área basta, pero no ha terminado. ¿Caben 6 barras juntas en una viga de 30 cm y pasa el hormigón entre ellas? ¿El 15 % de más hace la viga más fuerte que el pilar? El proyectista responde a estas 2 preguntas y aprueba el cambio por escrito. El cálculo está en [equivalencia de armaduras](/es/glossary/rebar-substitution).
+El área basta, pero no ha terminado. ¿Caben 6 barras juntas en esta viga y pasa el hormigón entre ellas? ¿El 15 % de más hace la viga más fuerte que el pilar? El proyectista responde a estas 2 preguntas y aprueba el cambio por escrito. El cálculo está en [equivalencia de armaduras](/es/glossary/rebar-substitution).
 
 ## Errores habituales
 

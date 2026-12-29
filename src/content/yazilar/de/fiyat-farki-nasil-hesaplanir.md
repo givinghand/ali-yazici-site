@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [Preisgleitung, Abschlagsrechnung, Yİ-ÜFE, TÜFE, öffentliche Vergabe]
 ---
 
-Im Beispiel mit 10 Millionen TL liegen allgemeiner Index und gewichtete Rechnung **582.976,35 TL** auseinander. Bei einem öffentlichen Bauauftrag in der Türkei hängt die geltende Methode von Vergabe- und Vertragsunterlagen ab. Um den Unterschied zu verstehen, vergleichen Sie Indexcodes und Monate.
+Die Preisgleitung lässt sich auf 2 Arten berechnen: mit dem allgemeinen Index oder mit einer gewichteten Formel. Im Beispiel mit 10 Millionen TL liegen die 2 Ergebnisse **582.976,35 TL** auseinander. Bei einem öffentlichen Bauauftrag in der Türkei hängt die geltende Methode von Vergabe- und Vertragsunterlagen ab. Um den Unterschied zu verstehen, vergleichen Sie Indexcodes und Monate.
 
 Wird ein Index aus dem falschen Monat oder der falschen Reihe gewählt, stimmt die Formel, das Ergebnis trotzdem nicht. Der [Rechner für die Preisgleitung](/de/tools/price-escalation) lädt die Indizes der gewählten Monate; vergleichen Sie die Codes mit Ihren Vergabeunterlagen. Die Idee dahinter ist einfach: Kostete das Brot bei der Vergabe 10 und bei der Ausführung 15, sagt die Formel, wer die 5 dazwischen zahlt.
 

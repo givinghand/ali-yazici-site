@@ -51,7 +51,7 @@ Les 300 000 TL encore dus ne sont pas de l’argent perdu :
 
 - **240 000 TL d’avance** sont arrivés à la banque plus tôt. On ne les attend plus.
 - **60 000 TL de retenue** vous reviennent, mais dépendent des conditions de réception. Suivez-les sur leur propre ligne.
-- **300 000 TL de solde** sont une créance échue. C’est ce montant qu’il faut relancer.
+- **Les 300 000 TL restants** sont en retard au 14 août ; dans le tableau, ils occupent une ligne à part datée du 11 septembre. C’est le montant à réclamer.
 
 Si vous additionnez le tout en « 600 000 TL impayés », vous enverrez au client une lettre fausse. Vous réclameriez une dette déjà payée et une caution déjà déposée, et les 300 000 TL qui vous sont vraiment dues se perdraient dans le bruit.
 

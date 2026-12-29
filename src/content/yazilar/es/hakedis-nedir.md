@@ -46,8 +46,6 @@ Lea ahora celda a celda los 2 primeros periodos de la misma partida. Azul es el 
 
 <figure class="hk"><table><thead><tr><th>Partida Y.01</th><th>A origen</th><th>Anterior</th><th>Este periodo</th></tr></thead><tbody><tr><th scope="row">Periodo 1</th><td class="k">800 m²<br>800.000 TL</td><td class="p">0 m²<br>0 TL</td><td class="b">800 m²<br>800.000 TL</td></tr><tr><th scope="row">Periodo 2</th><td class="k">2.000 m²<br>2.000.000 TL</td><td class="p">800 m²<br>800.000 TL</td><td class="b">1.200 m²<br>1.200.000 TL</td></tr></tbody></table><figcaption>La celda azul del periodo 1 pasa a la naranja en el periodo 2. La verde nunca se escribe a mano.</figcaption></figure>
 
-Si en marzo se encuentra un error de 50 m² de febrero, se corrige la cantidad a origen y la diferencia se refleja en el importe del mes.
-
 Marzo en 3 líneas:
 
 | Certificación de marzo | Cantidad | Importe |
@@ -55,6 +53,8 @@ Marzo en 3 líneas:
 | Periodo anterior | 2.000 m² | 2.000.000 TL |
 | Este mes | 1.100 m² | 1.100.000 TL |
 | **Total** | **3.100 m²** | **3.100.000 TL** |
+
+Si en marzo se hubiera visto que en febrero se midieron 50 m² de más, se corregiría la cantidad a origen y la diferencia se restaría del importe del mes.
 
 Este es el importe **bruto**. Con los descuentos se llega al importe **líquido** que se paga. Es como una nómina: la cifra de arriba alegra, con la de abajo se vive.
 
@@ -76,7 +76,7 @@ He preparado un archivo en el que están enlazados carátula, certificado de pag
 
 **[Descargar la plantilla de resumen de certificación (.xlsx)](/sablonlar/progress-payment-summary.xlsx)**
 
-En el ejemplo, al restar el total de los pagos anteriores del total a la fecha, la certificación n.º 3 es de 4.979.824,40 TL. Con el IVA y tras 1.667.640,80 TL de descuentos, el líquido es de 4.308.148,48 TL. Para comprobar la revisión aparte, calcule el mismo periodo en la [herramienta de revisión de precios](/es/tools/price-escalation).
+En el ejemplo cargado en la plantilla, al restar el total de los pagos anteriores del total a la fecha, la certificación n.º 3 es de 4.979.824,40 TL. Con el IVA y tras 1.667.640,80 TL de descuentos, el líquido es de 4.308.148,48 TL. Para comprobar la revisión aparte, calcule el mismo periodo en la [herramienta de revisión de precios](/es/tools/price-escalation).
 
 <table class="net"><thead><tr><th>Línea del certificado</th><th>Importe</th></tr></thead><tbody><tr><td>Importe de esta certificación</td><td>4.979.824,40 TL</td></tr><tr><td>IVA</td><td>+995.964,88 TL</td></tr><tr><td>Descuentos</td><td>−1.667.640,80 TL</td></tr><tr class="son"><td>Líquido a pagar</td><td>4.308.148,48 TL</td></tr></tbody></table>
 

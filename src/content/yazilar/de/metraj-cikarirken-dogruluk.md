@@ -2,13 +2,13 @@
 title: "2 Aufmaße derselben Wand in Einklang bringen"
 seo: "Genaues Aufmaß: Mengen richtig ermitteln"
 description: "Finden Sie den Unterschied zwischen 2 Messungen einer Wand: Türöffnung, Planstand und Aufmaßregel auf dem Aufmaßblatt prüfen."
-answer: "Bevor Sie den Unterschied von 2 Messungen deuten, prüfen Sie, ob beide denselben Planstand und dieselbe Aufmaßregel verwenden. Im Beispiel wird eine Wand mit 16,80 m² und 16,74 m² gemessen; nach Abzug der Tür bleiben netto 14,60 und 14,54 m², ein Unterschied von 0,4 %. Ein verlässliches Aufmaß braucht schriftliche Positionstexte und Regeln, ein nachvollziehbares Blatt und die Kontrolle durch eine zweite Person."
+answer: "Bevor Sie den Unterschied von 2 Messungen deuten, prüfen Sie, ob beide denselben Planstand und dieselbe Aufmaßregel verwenden. Im Beispiel nimmt eine Person die Höhe einer 6,00 m langen Wand mit 2,80 m, die andere mit 2,79 m. Nach Abzug der Tür bleiben netto 14,60 und 14,54 m², ein Unterschied von 0,4 %. Ein verlässliches Aufmaß braucht schriftliche Positionstexte und Regeln, ein nachvollziehbares Blatt und die Kontrolle durch eine zweite Person."
 date: 2026-03-06
 updated: 2026-12-26
 tags: [Aufmaß, technisches Büro, Kostenschätzung, Abschlagsrechnung]
 ---
 
-Die erste Messung einer Wand ergab 16,80 m², die zweite 16,74 m². Vergleichen Sie vor dem Abzug der Türöffnung den Planstand und die genommenen Längen. Der Nettounterschied sagt nur etwas aus, wenn beide Messungen derselben Regel folgen.
+2 Personen haben dieselbe Wand gemessen: Die eine nahm die Höhe mit 2,80 m, die andere mit 2,79 m. Bei 6,00 m Wandlänge macht dieser 1 cm aus 16,80 m² brutto 16,74 m². Vergleichen Sie vor dem Abzug der Türöffnung den Planstand und die genommenen Längen. Der Nettounterschied sagt nur etwas aus, wenn beide Messungen derselben Regel folgen.
 
 Ein Mengenfehler kann das Angebot, die Bestellung und die nächste Abschlagsrechnung treffen. Deshalb gehören die Prüfungen unten in das Aufmessen selbst. Hält der Schneider das Maßband einmal falsch, wird nicht nur der Ärmel zu kurz: Auch der Stoff wurde falsch gekauft und falsch bezahlt.
 
@@ -26,15 +26,16 @@ In einem guten Aufmaßblatt ist jede Zeile nachvollziehbar: **Plannummer, Achse/
 
 ### Eine Wand mit Türöffnung
 
-2 Personen messen dieselbe Wand. Sie ist 6,00 m lang und 2,80 m hoch, mit einer Tür von 1,00 × 2,20 m. Die zweite Person kommt auf eine Wandfläche von 16,74 m².
+2 Personen messen dieselbe Wand. Sie ist 6,00 m lang und hat eine Tür von 1,00 × 2,20 m. Die erste Person misst die Höhe mit 2,80 m, die zweite mit 2,79 m. Das Türmaß nehmen beide gleich.
 
 | Posten | Berechnung | Einheit | Erste Messung | Zweite Messung | Unterschied |
 |---|---|---|---:|---:|---:|
-| Wand brutto | 6,00 × 2,80 | m² | 16,80 | 16,74 | −0,06 |
+| Höhe | vor Ort gemessen | m | 2,80 | 2,79 | −0,01 |
+| Wand brutto | 6,00 × Höhe | m² | 16,80 | 16,74 | −0,06 |
 | Abzug (Tür) | 1,00 × 2,20 | m² | −2,20 | −2,20 | 0,00 |
 | **Wand netto** | brutto − Abzug | m² | **14,60** | **14,54** | **−0,06** |
 
-Der Unterschied beträgt 0,06 m² oder 0,4 %. Liegt die Toleranz bei 1 %, ist die Zeile in Ordnung; wenn nicht, geht man zur Zeichnung zurück, statt den Mittelwert zu nehmen.
+Der ganze Unterschied kommt von 1 cm in der Höhe. Netto sind das 0,06 m², also 0,4 %. Liegt die Toleranz bei 1 %, ist die Zeile in Ordnung; wenn nicht, geht man zur Zeichnung zurück, statt den Mittelwert zu nehmen.
 
 **[Aufmaßvorlage herunterladen (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)**: Diese Wand steht in den ersten 2 Zeilen des Blattes „Take-off“; der Abzug wird mit Minuszeichen eingetragen, und die Spalte der zweiten Messung vergleicht den Unterschied mit der Toleranz. Nicht jede Öffnung wird abgezogen; ab welcher Größe, sagt die Aufmaßregel im Vertrag. Eine Wand nach 2 Regeln zeigt das [Schalungsbeispiel](/de/posts/formwork-measurement-two-rules).
 

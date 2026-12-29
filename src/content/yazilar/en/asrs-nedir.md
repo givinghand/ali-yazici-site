@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [AS/RS, automated-warehouse, stacker-crane, warehouse, basics]
 ---
 
-The pallet is identified at goods-in. The warehouse software picks a suitable address. A conveyor takes the pallet to the handover point and the stacker crane places it in its rack location. This post follows those 4 steps in a rail-guided system.
+The pallet is identified at goods-in. The warehouse software picks a suitable address. A conveyor takes the pallet to the handover point and the stacker crane places it in its rack location. This post follows that route step by step in a rail-guided system.
 
 The arrangement is called an **automated storage and retrieval system (AS/RS)**, also searched as ASRS. An AS/RS stores loads in assigned locations and retrieves them on request.
 

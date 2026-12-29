@@ -57,7 +57,7 @@ In a cantilever the main steel is **at the top**. Putting balcony steel at the b
 
 ## If the bar size changes
 
-If the supplier has no Ø16, the same area can be reached with Ø14. Compare the areas:
+If the supplier has no Ø16, the same area can be reached with Ø14. Say 6Ø14 is proposed instead of 4Ø16 in a 30 cm wide beam. Compare the areas:
 
 | | In the design | Proposal |
 |---|---:|---:|
@@ -65,7 +65,7 @@ If the supplier has no Ø16, the same area can be reached with Ø14. Compare the
 | Area of 1 bar | 201 mm² | 154 mm² |
 | Total area | 804 mm² | 924 mm² |
 
-The area is enough, but the job is not done. Do 6 bars fit side by side in a 30 cm wide beam, and can concrete pass between them? Does the extra 15% make the beam stronger than the column? The structural designer answers these 2 questions and approves the change in writing. The logic is explained under [rebar substitution](/en/glossary/rebar-substitution).
+The area is enough, but the job is not done. Do 6 bars fit side by side in this beam, and can concrete pass between them? Does the extra 15% make the beam stronger than the column? The structural designer answers these 2 questions and approves the change in writing. The logic is explained under [rebar substitution](/en/glossary/rebar-substitution).
 
 ## Common mistakes
 

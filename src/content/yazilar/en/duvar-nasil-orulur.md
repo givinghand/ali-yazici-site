@@ -24,7 +24,7 @@ A light wall reduces the load on the building, which helps you in an earthquake.
 
 ## How many per 1 m²?
 
-The sum is simple: 1 ÷ (block length + joint) × (block height + joint).
+The sum is simple: 1 ÷ [(block length + joint) × (block height + joint)].
 
 - **Brick with a 19 × 19 cm face**, 1 cm joint: 1 ÷ (0.20 × 0.20) = 25 pieces.
 - **60 × 25 cm aerated concrete**, thin joint: 1 ÷ (0.60 × 0.25) ≈ 6.7 pieces.

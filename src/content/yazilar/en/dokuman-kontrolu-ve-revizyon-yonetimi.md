@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [document-control, revision, RFI, technical-office, quality]
 ---
 
-3 copies of revision A went to site. 2 came back and the third is with the formwork crew. Revision B may be approved, but the old drawing can still be used. Track the reply date, the distribution and the withdrawal separately.
+3 copies of revision A went to site. 2 came back and the third is with the rebar crew. Revision B may be approved, but the old drawing can still be used. Track the reply date, the distribution and the withdrawal separately.
 
 Work started from a superseded drawing can lead to rework. Track every copy when issuing the new revision, including the old file on a tablet. Move house without telling anyone and the postman keeps going to the old address. You can hardly blame the postman.
 

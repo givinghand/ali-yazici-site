@@ -19,7 +19,7 @@ Un carreau est étanche, un sol carrelé ne l’est pas. L’eau passe par les j
 | Autour de la baignoire | Au moins 50 cm au-dessus |
 | Mur de douche | Au moins 2,00 m |
 
-Combien de m² ? Pour 2,40 × 1,80 m, le sol fait 4,32 m². Le périmètre fait 8,40 m, 7,60 m sans la porte ; sur 20 cm, 1,52 m². Les 2 murs de douche, larges de 0,90 m et hauts de 2 m, font 3,60 m², dont 0,36 m² déjà comptés en pied. Total 4,32 + 1,52 + 3,24 = 9,08 m². À 3 kg par m² pour 2 couches, il faut environ 27 kg.
+Combien de m² ? Pour 2,40 × 1,80 m, le sol fait 4,32 m². Le périmètre fait 8,40 m, 7,60 m sans la porte ; sur 20 cm, 1,52 m². Les 2 murs de douche, larges de 0,90 m et hauts de 2 m, font 3,60 m². Les 0,36 m² du bas sont déjà dans la bande de 20 cm : on n’ajoute donc que 3,24 m². Total 4,32 + 1,52 + 3,24 = 9,08 m². À 3 kg par m² pour 2 couches, il faut environ 27 kg.
 
 ## D’abord le sol
 

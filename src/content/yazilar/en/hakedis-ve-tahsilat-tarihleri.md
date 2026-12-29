@@ -51,7 +51,7 @@ The TRY 300,000 still outstanding is not the same as money that will never come:
 
 - **TRY 240,000 of advance** reached the bank earlier. It is not expected again.
 - **TRY 60,000 of retention** is owed to you, but depends on the acceptance conditions. Track it on its own line.
-- **TRY 300,000 of balance** is an overdue receivable. This is the amount to chase.
+- **The remaining TRY 300,000** is overdue as of 14 August; it sits on its own row in the table, dated 11 September. This is the amount to chase.
 
 Add the 3 up as “TRY 600,000 unpaid” and you will send the client an incorrect letter. You would be chasing someone for a debt they have paid and a deposit they have left, and the TRY 300,000 you are rightly owed gets lost in the noise.
 

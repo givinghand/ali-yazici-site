@@ -23,9 +23,8 @@ Buradaki bütün tutarlar yöntemi anlatmak için seçilmiş **örnek değerlerd
 
 **Basit geri ödeme süresi = ek yatırım ÷ net yıllık tasarruf**
 
-- **Ek yatırım** = otomatik deponun bedeli − alternatif deponun bedeli. 2 teklif aynı kapasiteyi ve hizmet düzeyini karşılamalı; arazi, bina ve vergiler 2 tarafta da aynı kapsamda tutulmalıdır.
+- **Ek yatırım** = otomatik deponun bedeli − alternatif deponun bedeli. 2 teklif aynı kapasiteyi ve hizmet düzeyini karşılamalı; arazi, bina ve vergiler 2 tarafta da aynı kapsamda tutulmalıdır. Fark sıfır ya da negatifse otomasyon için ek yatırım gerekmiyor demektir; o zaman yalnızca işletme giderleri karşılaştırılır.
 - **Net yıllık tasarruf** = yıllık tasarruflar − otomasyonun getirdiği yeni yıllık giderler.
-- Fark sıfır ya da negatifse otomasyon için ek yatırım gerekmiyor demektir; o zaman yalnızca işletme giderleri karşılaştırılır.
 
 Sonuç yıl cinsinden bir süredir. Yüzdeyle ifade edilen yatırım getirisiyle (ROI) karıştırmayın.
 

@@ -56,7 +56,7 @@ Eksik 300.000 TL ile hiç gelmeyecek para aynı şey değildir:
 
 - **240.000 TL avans** daha önce banka hesabına girmişti. Yeniden beklenmez.
 - **60.000 TL teminat** alacaktır, ama kabul koşullarına bağlıdır. Ayrı satırda izlenir.
-- **300.000 TL kalan** vadesi geçmiş alacaktır. Aranacak tutar budur.
+- **300.000 TL kalan**, 14 Ağustos itibarıyla vadesi geçmiş alacaktır; tabloda 11 Eylül tarihiyle ayrı satırda durur. Aranacak tutar budur.
 
 3’ünü “ödenmeyen 600.000 TL” diye toplarsanız işverene yanlış bir yazı gönderirsiniz. Birine hem ödediği borcu hem bıraktığı depozitoyu yeniden sormuş olursunuz; haklı olduğunuz 300.000 TL de o gürültüde kaynar.
 

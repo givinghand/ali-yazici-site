@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [programa de obra, camino crítico, CPM, Primavera, planificación]
 ---
 
-En el ejemplo la planta dura 15 días y los pasatubos de instalaciones tienen 4 días de holgura. Si lo demás sigue igual, 2 días de retraso ahí no cambian la fecha final. Aplique el mismo retraso a una actividad crítica: si el encofrado llega 2 días tarde, la planta termina el día 17. Usted hace esa cuenta cada mañana: si el café tarda 5 minutos más, se lo toma por el camino; si pierde el autobús por 5 minutos, se le corre el día.
+En nuestro ejemplo, la estructura de una planta se divide en 6 actividades y dura 15 días. Los pasatubos de instalaciones tienen 4 días de holgura: pueden retrasarse 4 días sin cambiar la fecha final. Si lo demás sigue igual, 2 días de retraso ahí no cambian la fecha final. Aplique el mismo retraso a una actividad crítica: si el encofrado llega 2 días tarde, la planta termina el día 17. Usted hace esa cuenta cada mañana: si el café tarda 5 minutos más, se lo toma por el camino; si pierde el autobús por 5 minutos, se le corre el día.
 
 El programa muestra qué actividades se pueden retrasar sin mover el final, siempre que [la lógica y los calendarios estén al día](https://www.gao.gov/assets/d1689G.pdf).
 

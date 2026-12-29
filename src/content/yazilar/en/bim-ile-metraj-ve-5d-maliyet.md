@@ -8,9 +8,9 @@ updated: 2026-12-26
 tags: [BIM, 5D, quantity-takeoff, cost, digital-construction]
 ---
 
-Before using model quantities for payment, check the measurement rules in the contract. The same concrete can be measured twice where a beam meets a slab. Pick one floor first and compare the model volume with the drawing. Once you can explain the difference, apply the calculation to the other floors. Think of the wedding guest who is on both the bride’s list and the groom’s: one person turns up, and you have paid for 2 plates.
-
 BIM (Building Information Modelling) keeps a 3-dimensional model together with quantity, material and location data. Linking the programme gives **4D**; linking cost gives **5D**.
+
+Before using model quantities for payment, check the measurement rules in the contract. The same concrete can be measured twice where a beam meets a slab. Pick one floor first and compare the model volume with the drawing. Once you can explain the difference, apply the calculation to the other floors. Think of the wedding guest who is on both the bride’s list and the groom’s: one person turns up, and you have paid for 2 plates.
 
 ## Model take-off
 

@@ -2,13 +2,13 @@
 title: "How a month’s delay in receipts changes funding needs"
 seo: "Cash flow and the S-curve"
 description: "How much does the cash gap grow when receipts arrive a month later? Compare 2 payment scenarios with the same spending."
-answer: "In the example the largest cumulative cash gap, at the end of month 6, is TRY 1,915,000; if receipts come a month later it rises to TRY 3,265,000. A cash flow table lists spending and receipts separately for each month, and the month with the largest cumulative gap shows the working capital needed. The cumulative spending chart is called the S-curve."
+answer: "In a job that spends TRY 9,350,000 in total, the largest cumulative cash gap, at the end of month 6, is TRY 1,915,000; if receipts come a month later it rises to TRY 3,265,000. A cash flow table lists spending and receipts separately for each month, and the month with the largest cumulative gap shows the working capital needed. The cumulative spending chart is called the S-curve."
 date: 2026-06-05
 updated: 2026-12-26
 tags: [cash-flow, S-curve, financing, work-programme, progress-payment]
 ---
 
-In the example the cash gap at the end of month 6 is TRY 1,915,000. If payments arrive one month later, the same job needs TRY 3,265,000. The **TRY 1,350,000** between the 2 scenarios belongs in any discussion of payment terms.
+Take a job that will spend TRY 9,350,000 in total. If payments are collected 1 month later, the cash gap at the end of month 6 is TRY 1,915,000. If collection takes 2 months, the same job needs TRY 3,265,000. The **TRY 1,350,000** between the 2 scenarios belongs in any discussion of payment terms.
 
 Map each activity to its payment date, then compare cash outflows with expected receipts. The result is the **cash flow table**, and its cumulative chart is the **S-curve**. A job that is profitable on paper can still stop for lack of cash, like someone who owns a house but has no change for the bus.
 

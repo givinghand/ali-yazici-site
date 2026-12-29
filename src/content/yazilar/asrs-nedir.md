@@ -8,7 +8,7 @@ updated: 2026-12-29
 tags: [AS/RS, otomatik-depo, stacker-crane, depo, temel-bilgi]
 ---
 
-Girişte paletin kimliği okunur. Depo yazılımı uygun adresi seçer. Konveyör paleti teslim noktasına taşır ve istif makinesi onu raf gözüne yerleştirir. Bu yazı, raylı bir sistemde bu 4 adımı izliyor.
+Girişte paletin kimliği okunur. Depo yazılımı uygun adresi seçer. Konveyör paleti teslim noktasına taşır ve istif makinesi onu raf gözüne yerleştirir. Bu yazı, raylı bir sistemde o yolu adım adım izliyor.
 
 Bu düzenin adı **otomatik depolama ve geri alma sistemi (AS/RS)**; İngilizcesi *Automated Storage and Retrieval System*, aramalarda ASRS olarak da geçer.
 

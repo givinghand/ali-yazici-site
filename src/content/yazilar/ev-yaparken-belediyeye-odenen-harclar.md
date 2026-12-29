@@ -6,7 +6,7 @@ answer: "Ev yaparken başlıca ödemeler bina inşaat harcı, imarla ilgili diğ
 date: 2026-12-29
 tags: ["maliyet"]
 ---
-Ev bütçesi yapılırken demir, beton ve işçilik hesaplanır, belediye veznesi ise çoğu zaman sona kalır. Oysa bu ödemelerin bir kısmı yapılmadan ruhsat ya da iskân alınamaz. Harçları bir yolculuktaki gişeler gibi düşünebilirsiniz: Her aşamada birinden geçersiniz ve hazırlıksızsanız orada beklersiniz. Aşağıda hangi ödemenin ne zaman karşınıza çıktığını sırayla anlattık.
+Ev bütçesi yapılırken demir, beton ve işçilik hesaplanır, belediye veznesi ise çoğu zaman sona kalır. Oysa bu ödemelerin bir kısmı yapılmadan ruhsat ya da iskân alınamaz. Harçları bir yolculuktaki gişeler gibi düşünebilirsiniz: Her aşamada birinden geçersiniz ve hazırlıksızsanız orada beklersiniz. Aşağıda hangi ödemenin ne zaman karşınıza çıktığını sırayla anlattım.
 
 <aside class="anlati" aria-label="Hayattan bir sahne">
 <p>Bir aile tatil bütçesine yalnız oteli yazar, yoldaki geçişleri ve park ücretini unutursa ilk gün cebindeki para şaşar. Ev yapımında da beton ve demirin yanında ruhsat, bağlantı ve olası katılım bedelleri ayrı tarihlerde çıkar. Kendi parseliniz için kurumdan alınan dökümü ödeme takvimine koymak bütçeyi gerçek hayata yaklaştırır.</p>

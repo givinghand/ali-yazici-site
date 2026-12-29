@@ -6,7 +6,7 @@ answer: "Zum Verputzen wird der Untergrund gereinigt und vorgenässt oder grundi
 date: 2026-12-29
 tags: ["siva"]
 ---
-Putz ist wie eine Jacke für die Wand: Er verdeckt Unebenheiten, schützt die Oberfläche und bereitet sie für den Anstrich vor. Ob die Jacke gut sitzt, hängt von der Vorbereitung darunter ab. Im Folgenden erklären wir die Arbeit in der Reihenfolge auf der Baustelle, von der Untergrundvorbereitung bis zur Nachbehandlung. Bei Mörtel oder Fertigputz gelten für Anmachwasser, Schichtdicke und Wartezeit die Angaben auf dem Sack und im technischen Merkblatt.
+Putz ist wie eine Jacke für die Wand: Er verdeckt Unebenheiten, schützt die Oberfläche und bereitet sie für den Anstrich vor. Ob die Jacke gut sitzt, hängt von der Vorbereitung darunter ab. Im Folgenden erkläre ich die Arbeit in der Reihenfolge auf der Baustelle, von der Untergrundvorbereitung bis zur Nachbehandlung. Bei Mörtel oder Fertigputz gelten für Anmachwasser, Schichtdicke und Wartezeit die Angaben auf dem Sack und im technischen Merkblatt.
 
 ## Vor dem Start
 

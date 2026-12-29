@@ -46,8 +46,6 @@ Now read the first 2 periods of the same item cell by cell. Blue is the total to
 
 <figure class="hk"><table><thead><tr><th>Item Y.01</th><th>Cumulative</th><th>Previous</th><th>This period</th></tr></thead><tbody><tr><th scope="row">Period 1</th><td class="k">800 m²<br>TRY 800,000</td><td class="p">0 m²<br>TRY 0</td><td class="b">800 m²<br>TRY 800,000</td></tr><tr><th scope="row">Period 2</th><td class="k">2,000 m²<br>TRY 2,000,000</td><td class="p">800 m²<br>TRY 800,000</td><td class="b">1,200 m²<br>TRY 1,200,000</td></tr></tbody></table><figcaption>The blue cell of period 1 moves to the orange cell in period 2. The green cell is never typed by hand.</figcaption></figure>
 
-If a 50 m² error from February is found in March, the cumulative quantity is corrected and the difference is reflected in this month's amount.
-
 March in 3 lines:
 
 | March payment | Quantity | Amount |
@@ -55,6 +53,8 @@ March in 3 lines:
 | Previous period | 2,000 m² | 2,000,000 TL |
 | This month | 1,100 m² | 1,100,000 TL |
 | **Total** | **3,100 m²** | **3,100,000 TL** |
+
+If it had turned out in March that 50 m² too much was measured in February, the cumulative quantity would be corrected and the difference taken off this month’s amount.
 
 This is the **gross** amount. Deductions are made to reach the **net** amount paid. It is just like a payslip: the figure at the top makes you happy, the one at the bottom is what you live on.
 
@@ -76,7 +76,7 @@ I prepared a payment file in which the cover, payment certificate, summary, meas
 
 **[Download the progress payment summary template (.xlsx)](/sablonlar/progress-payment-summary.xlsx)**
 
-In the example, the total of previous payments is taken off the total to date to give TRY 4,979,824.40 for payment no. 3. With VAT added and deductions of TRY 1,667,640.80 taken off, the net payable is TRY 4,308,148.48. To check the price adjustment separately, calculate the same period in the [price escalation tool](/en/tools/price-escalation).
+In the sample loaded in the template, the total of previous payments is taken off the total to date to give TRY 4,979,824.40 for payment no. 3. With VAT added and deductions of TRY 1,667,640.80 taken off, the net payable is TRY 4,308,148.48. To check the price adjustment separately, calculate the same period in the [price escalation tool](/en/tools/price-escalation).
 
 <table class="net"><thead><tr><th>Line on the certificate</th><th>Amount</th></tr></thead><tbody><tr><td>Amount of this payment</td><td>TRY 4,979,824.40</td></tr><tr><td>VAT</td><td>+TRY 995,964.88</td></tr><tr><td>Deductions</td><td>−TRY 1,667,640.80</td></tr><tr class="son"><td>Net payable</td><td>TRY 4,308,148.48</td></tr></tbody></table>
 

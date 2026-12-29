@@ -2,13 +2,13 @@
 title: "Rapprocher 2 métrés du même mur"
 seo: "Un métré juste : mesurer sans erreur"
 description: "Trouvez l’écart entre 2 mesures d’un mur : vérifiez l’ouverture de la porte, l’indice du plan et la règle de métré sur la feuille."
-answer: "Avant d’interpréter l’écart entre 2 mesures, vérifiez que les 2 utilisent le même indice de plan et la même règle de métré. Dans l’exemple, un mur est mesuré à 16,80 m² puis à 16,74 m² ; porte déduite, il reste net 14,60 et 14,54 m², soit 0,4 % d’écart. Un métré fiable demande des descriptions et des règles écrites, une feuille traçable et le contrôle d’une seconde personne."
+answer: "Avant d’interpréter l’écart entre 2 mesures, vérifiez que les 2 utilisent le même indice de plan et la même règle de métré. Dans l’exemple, une personne prend 2,80 m pour la hauteur d’un mur de 6,00 m, une autre 2,79 m. Porte déduite, il reste net 14,60 et 14,54 m², soit 0,4 % d’écart. Un métré fiable demande des descriptions et des règles écrites, une feuille traçable et le contrôle d’une seconde personne."
 date: 2026-03-06
 updated: 2026-12-26
 tags: [métré, bureau technique, estimation, situation de travaux]
 ---
 
-La première mesure d’un mur a donné 16,80 m² et la seconde 16,74 m². Avant de déduire la porte, comparez l’indice du plan et les longueurs relevées. L’écart net n’a de sens que si les 2 mesures suivent la même règle.
+2 personnes ont mesuré le même mur : l’une a pris 2,80 m de hauteur, l’autre 2,79 m. Sur 6,00 m de long, ce 1 cm donne une surface brute de 16,74 m² au lieu de 16,80 m². Avant de déduire la porte, comparez l’indice du plan et les longueurs relevées. L’écart net n’a de sens que si les 2 mesures suivent la même règle.
 
 Une erreur de quantité peut toucher l’offre, la commande et la prochaine situation de travaux. C’est pourquoi les contrôles ci-dessous se font pendant le métré. Si le tailleur tient mal son mètre une seule fois, il n’y a pas que la manche qui est trop courte : le tissu a été mal acheté et mal payé.
 
@@ -26,15 +26,16 @@ Dans une bonne feuille, chaque ligne est traçable : **n° de plan, axe/étage,
 
 ### Un mur avec une porte
 
-2 personnes mesurent le même mur. Il fait 6,00 m de long et 2,80 m de haut, avec une porte de 1,00 × 2,20 m. La seconde trouve une surface de 16,74 m².
+2 personnes mesurent le même mur. Il fait 6,00 m de long, avec une porte de 1,00 × 2,20 m. La première mesure une hauteur de 2,80 m, la seconde de 2,79 m. Les 2 retiennent la même dimension de porte.
 
 | Poste | Calcul | Unité | Première mesure | Seconde mesure | Écart |
 |---|---|---|---:|---:|---:|
-| Mur brut | 6,00 × 2,80 | m² | 16,80 | 16,74 | −0,06 |
+| Hauteur | mesurée sur place | m | 2,80 | 2,79 | −0,01 |
+| Mur brut | 6,00 × hauteur | m² | 16,80 | 16,74 | −0,06 |
 | Déduction (porte) | 1,00 × 2,20 | m² | −2,20 | −2,20 | 0,00 |
 | **Mur net** | brut − déduction | m² | **14,60** | **14,54** | **−0,06** |
 
-L’écart est de 0,06 m², soit 0,4 %. Si la tolérance est de 1 %, la ligne passe ; sinon, on retourne au plan au lieu de prendre la moyenne.
+Tout l’écart vient de 1 cm de hauteur. Sur la surface nette, il représente 0,06 m², soit 0,4 %. Si la tolérance est de 1 %, la ligne passe ; sinon, on retourne au plan au lieu de prendre la moyenne.
 
 **[Télécharger le modèle de métré (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)** : ce mur occupe les 2 premières lignes de la feuille « Take-off » ; la déduction se saisit avec le signe moins, et la colonne de seconde mesure compare l’écart à la tolérance. Toutes les ouvertures ne se déduisent pas ; la règle du contrat dit à partir de quelle taille. Pour un voile mesuré selon 2 règles, voyez l’[exemple du coffrage](/fr/posts/formwork-measurement-two-rules).
 

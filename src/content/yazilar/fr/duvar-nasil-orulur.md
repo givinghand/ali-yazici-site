@@ -24,7 +24,7 @@ Un mur léger charge moins le bâtiment, ce qui aide au séisme. Mais ne regarde
 
 ## Combien pour 1 m² ?
 
-Le calcul est simple : 1 ÷ (longueur + joint) × (hauteur + joint).
+Le calcul est simple : 1 ÷ [(longueur + joint) × (hauteur + joint)].
 
 - **Brique de 19 × 19 cm en face**, joint 1 cm : 1 ÷ (0,20 × 0,20) = 25 pièces.
 - **Béton cellulaire 60 × 25 cm**, joint mince : 1 ÷ (0,60 × 0,25) ≈ 6,7 pièces.

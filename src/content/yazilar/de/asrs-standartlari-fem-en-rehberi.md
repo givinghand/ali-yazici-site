@@ -10,7 +10,7 @@ tags: [AS/RS, FEM, EN 15512, EN 528, Normen, Regale, Regalbediengerät, Automati
 
 Eine AS/RS-Leistungsbeschreibung sollte sagen, welche Normen für Regal, Maschine und Abnahme gelten. Eine Normnummer neben dem Angebot reicht nicht: Schreiben Sie zu jedem Punkt Ausgabe, Messgröße, Grenzwert der Abnahme und wer das Ergebnis unterschreibt. Führen Sie Regalvermessung und Leistungstest getrennt. Wer nur „gute Qualität“ verlangt, bestellt einen Anzug, ohne dem Schneider Maße zu geben: Der Anzug kommt, aber woran misst man, ob er passt?
 
-Die Tabelle ordnet die Dokumente aus Leistungsbeschreibungen für automatische Lagersysteme (**AS/RS**) nach Aufgabe; danach folgen Umfang und Quelle jedes Dokuments.
+Dieser Beitrag behandelt die Dokumente aus Leistungsbeschreibungen für automatische Lagersysteme (**AS/RS**). Zuerst kommt der Unterschied zwischen FEM, EN und VDI, dann eine Tabelle, die die Dokumente nach Aufgabe ordnet, mit Umfang und Quelle jedes Dokuments.
 
 > Hinweis: Die Liste wurde im Dezember 2026 mit den Seiten der amtlichen Herausgeber abgeglichen. Normen werden überarbeitet; klären Sie die aktuelle Ausgabe beim Herausgeber, bevor Sie sie in den Vertrag schreiben.
 

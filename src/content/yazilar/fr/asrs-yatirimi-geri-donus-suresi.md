@@ -18,9 +18,8 @@ Tous les montants sont des **valeurs d’exemple** choisies pour montrer la mét
 
 **Délai de retour simple = surcoût d’investissement ÷ économie nette annuelle**
 
-- **Surcoût** = prix de l’entrepôt automatisé − prix de l’entrepôt de comparaison. Les 2 offres doivent répondre à la même capacité et au même service, avec terrain, bâtiment et taxes traités de la même façon.
+- **Surcoût** = prix de l’entrepôt automatisé − prix de l’entrepôt de comparaison. Les 2 offres doivent répondre à la même capacité et au même service, avec terrain, bâtiment et taxes traités de la même façon. Si l’écart est nul ou négatif, l’automatisation ne demande aucun surcoût ; on compare alors seulement les coûts d’exploitation.
 - **Économie nette annuelle** = économies annuelles − nouveaux coûts annuels apportés par l’automatisation.
-- Si l’écart est nul ou négatif, l’automatisation ne demande aucun surcoût ; on compare alors seulement les coûts d’exploitation.
 
 Le résultat est une durée en années. Ne la confondez pas avec le retour sur investissement (ROI), qui est un pourcentage.
 

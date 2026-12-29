@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [price-escalation, progress-payment, Yİ-ÜFE, TÜFE, public-tender]
 ---
 
-In the TRY 10 million example the general index and the weighted calculation are **TRY 582,976.35** apart. For a Turkish public works contract, the applicable adjustment method depends on the tender and contract documents. To understand the difference, compare the index codes and the months.
+Price adjustment can be calculated in 2 ways: with the general index or with a weighted formula. In the TRY 10 million example the 2 results are **TRY 582,976.35** apart. For a Turkish public works contract, the applicable method depends on the tender and contract documents. To understand the difference, compare the index codes and the months.
 
 If an index from the wrong month or series is chosen, the formula is right and the result is still wrong. The [price adjustment calculator](/en/tools/price-escalation) loads the indices for the months you select; compare the codes with your tender documents. The idea behind it is simple: if a loaf cost 10 when you won the job and 15 when you did the work, the formula decides who pays the extra 5.
 

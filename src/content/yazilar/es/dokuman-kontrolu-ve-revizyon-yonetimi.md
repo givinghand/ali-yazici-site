@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [control documental, revisión, RFI, oficina técnica, calidad]
 ---
 
-3 copias de la revisión A fueron a la obra. 2 volvieron y la tercera la tiene la cuadrilla de encofrado. Puede que la revisión B esté aprobada, pero el plano antiguo aún se puede usar. Siga por separado la fecha de respuesta, la distribución y la retirada.
+3 copias de la revisión A fueron a la obra. 2 volvieron y la tercera la tiene la cuadrilla de ferralla. Puede que la revisión B esté aprobada, pero el plano antiguo aún se puede usar. Siga por separado la fecha de respuesta, la distribución y la retirada.
 
 Trabajar con un plano anulado puede obligar a rehacer. Al emitir la revisión nueva, siga cada copia, incluido el archivo antiguo de una tableta. Si se muda sin avisar, el cartero seguirá yendo a la dirección antigua. No es culpa del cartero.
 

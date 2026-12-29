@@ -19,7 +19,7 @@ Una baldosa no deja pasar el agua, pero un suelo de baldosas sí. El agua entra 
 | Alrededor de la bañera | Al menos 50 cm por encima |
 | Pared de la ducha | Al menos 2,00 m |
 
-¿Cuántos m² salen en 1 baño? En uno de 2,40 × 1,80 m el suelo tiene 4,32 m². El perímetro es de 8,40 m, sin la puerta 7,60 m; a 20 cm de alto son 1,52 m². Las 2 paredes de la ducha, de 0,90 m de ancho y 2 m de alto, son 3,60 m²; los 0,36 m² del pie ya están contados. Total: 4,32 + 1,52 + 3,24 = 9,08 m². A 3 kg por m² en 2 capas hacen falta unos 27 kg.
+¿Cuántos m² salen en 1 baño? En uno de 2,40 × 1,80 m el suelo tiene 4,32 m². El perímetro es de 8,40 m, sin la puerta 7,60 m; a 20 cm de alto son 1,52 m². Las 2 paredes de la ducha, de 0,90 m de ancho y 2 m de alto, son 3,60 m². Los 0,36 m² de abajo ya están en la franja de 20 cm, así que solo se suman 3,24 m². Total: 4,32 + 1,52 + 3,24 = 9,08 m². A 3 kg por m² en 2 capas hacen falta unos 27 kg.
 
 ## Primero el suelo
 

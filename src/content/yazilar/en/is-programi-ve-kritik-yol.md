@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [work-programme, critical-path, CPM, Primavera, planning]
 ---
 
-In the example the floor takes 15 days and the service sleeves have 4 days of float. If other conditions stay the same, a 2-day delay there does not change the finish date. Apply the same delay to a critical activity: if the formwork is 2 days late, the floor finishes on day 17. You do the same sum every morning: if the coffee takes 5 minutes longer you drink it on the way, but miss the bus by 5 minutes and the whole day shifts.
+In our example the structural work of one floor is split into 6 activities and takes 15 days. The service sleeves have 4 days of float, which means they can slip 4 days without moving the finish date. If other conditions stay the same, a 2-day delay there does not change the finish date. Apply the same delay to a critical activity: if the formwork is 2 days late, the floor finishes on day 17. You do the same sum every morning: if the coffee takes 5 minutes longer you drink it on the way, but miss the bus by 5 minutes and the whole day shifts.
 
 The programme shows which activities can slip without delaying completion, provided [the logic and calendars are up to date](https://www.gao.gov/assets/d1689G.pdf).
 

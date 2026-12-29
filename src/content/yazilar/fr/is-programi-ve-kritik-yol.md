@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [planning, chemin critique, CPM, Primavera, planification]
 ---
 
-Dans l’exemple, l’étage prend 15 jours et les réservations des réseaux ont 4 jours de marge. Si rien d’autre ne change, 2 jours de retard sur ce point ne déplacent pas la date de fin. Appliquez le même retard à une tâche critique : si le coffrage a 2 jours de retard, l’étage finit au jour 17. Vous faites ce calcul chaque matin : si le café prend 5 minutes de plus, vous le buvez en route ; ratez le bus de 5 minutes, et toute la journée glisse.
+Dans notre exemple, le gros œuvre d’un étage est découpé en 6 tâches et prend 15 jours. Les réservations des réseaux ont 4 jours de marge : elles peuvent glisser de 4 jours sans déplacer la date de fin. Si rien d’autre ne change, 2 jours de retard sur ce point ne déplacent pas la date de fin. Appliquez le même retard à une tâche critique : si le coffrage a 2 jours de retard, l’étage finit au jour 17. Vous faites ce calcul chaque matin : si le café prend 5 minutes de plus, vous le buvez en route ; ratez le bus de 5 minutes, et toute la journée glisse.
 
 Le planning montre quelles tâches peuvent glisser sans retarder la fin, à condition que [la logique et les calendriers soient à jour](https://www.gao.gov/assets/d1689G.pdf).
 

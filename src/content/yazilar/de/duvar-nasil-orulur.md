@@ -24,7 +24,7 @@ Eine leichte Wand belastet das Gebäude weniger, das hilft beim Erdbeben. Schaue
 
 ## Steine pro 1 m²
 
-Die Rechnung ist einfach: 1 ÷ (Steinlänge + Fuge) × (Steinhöhe + Fuge).
+Die Rechnung ist einfach: 1 ÷ [(Steinlänge + Fuge) × (Steinhöhe + Fuge)].
 
 - **Ziegel mit 19 × 19 cm Ansicht**, 1 cm Fuge: 1 ÷ (0,20 × 0,20) = 25 Stück.
 - **Porenbeton 60 × 25 cm**, dünne Fuge: 1 ÷ (0,60 × 0,25) ≈ 6,7 Stück.

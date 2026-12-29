@@ -10,7 +10,7 @@ tags: [site-management, career, subcontractors, planning, basics]
 
 On a pour day, the **site manager** (in Turkish, *şantiye şefi*) checks that drawings, crews and inspections are in place. The first job every morning is to see which work can start. How the tasks are split varies by company; the statutory duties of the role are covered separately. A conductor plays no instrument, yet when the violinist is late the whole hall looks at the conductor. Running a site is a bit like that.
 
-I describe the daily work through one pour day; the hour-by-hour plan is halfway down the page.
+I describe the daily work through one pour day; the hour-by-hour plan is further down, under “A sample working day”.
 
 ## The site manager in brief
 

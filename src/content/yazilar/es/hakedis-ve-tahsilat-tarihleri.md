@@ -51,7 +51,7 @@ Los 300.000 TL pendientes no son lo mismo que dinero que nunca llegará:
 
 - **240.000 TL de anticipo** llegaron antes al banco. No se esperan otra vez.
 - **60.000 TL de retención** son suyos, pero dependen de las condiciones de recepción. Sígalos en su propia línea.
-- **300.000 TL de resto** son un cobro vencido. Este es el importe que hay que reclamar.
+- **Los 300.000 TL restantes** están vencidos desde el 14 de agosto; en la tabla van en fila aparte con fecha 11 de septiembre. Es el importe que hay que reclamar.
 
 Si suma todo como «600.000 TL sin pagar», enviará al cliente una carta equivocada. Estaría reclamando una deuda ya pagada y una fianza ya entregada, y los 300.000 TL que sí le deben se perderían en el ruido.
 

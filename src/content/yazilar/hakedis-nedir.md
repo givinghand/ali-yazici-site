@@ -51,8 +51,6 @@ Aynı pozun ilk 2 dönemini hücre hücre okuyalım. Mavi hücre başlangıçtan
 
 <figure class="hk"><table><thead><tr><th>Poz Y.01</th><th>Kümülatif</th><th>Önceki</th><th>Bu dönem</th></tr></thead><tbody><tr><th scope="row">1. dönem</th><td class="k">800 m²<br>800.000 TL</td><td class="p">0 m²<br>0 TL</td><td class="b">800 m²<br>800.000 TL</td></tr><tr><th scope="row">2. dönem</th><td class="k">2.000 m²<br>2.000.000 TL</td><td class="p">800 m²<br>800.000 TL</td><td class="b">1.200 m²<br>1.200.000 TL</td></tr></tbody></table><figcaption>1. dönemin mavi hücresi, 2. dönemde turuncu hücreye taşınır. Yeşil hücre hiçbir zaman elle yazılmaz.</figcaption></figure>
 
-Mart hakedişinde, Şubat'ta yanlış ölçülmüş 50 m² fark çıktıysa, toplam metraj düzeltilir ve fark bu ayın tutarına yansır.
-
 Mart ayını 3 satırda okuyalım:
 
 | Mart hakedişi | Miktar | Tutar |
@@ -60,6 +58,8 @@ Mart ayını 3 satırda okuyalım:
 | Önceki dönem | 2.000 m² | 2.000.000 TL |
 | Bu ay | 1.100 m² | 1.100.000 TL |
 | **Toplam** | **3.100 m²** | **3.100.000 TL** |
+
+Örneğin Şubat’ta 50 m² fazla ölçüldüğü Mart’ta fark edilseydi toplam metraj düzeltilir ve fark bu ayın tutarından düşülürdü.
 
 Bu tutar **brüt** tutardır. Yükleniciye ödenecek **net** tutara ulaşmak için kesintiler yapılır. Brüt imalat tutarıyla hesaba geçecek net ödeme bu nedenle ayrı gösterilir.
 
@@ -81,7 +81,7 @@ Kesinti oranları her sözleşmede farklıdır. Göndermeden önce bakılacak no
 
 **[Hakediş icmal şablonunu indir (.xlsx)](/sablonlar/hakedis-icmal-sablonu.xlsx)**
 
-Örnekteki 3. hakedişte bugüne kadarki toplamdan önceki hakedişlerin toplamı düşülür; bu hakedişin tutarı 4.979.824,40 TL olur. KDV eklenip 1.667.640,80 TL kesinti düşülünce ödenecek tutar 4.308.148,48 TL çıkar. Fiyat farkını ayrıca kontrol etmek için aynı dönemi [fiyat farkı aracında](/araclar/fiyat-farki) hesaplayabilirsiniz.
+Şablonda yüklü örneğin 3. hakedişinde bugüne kadarki toplamdan önceki hakedişlerin toplamı düşülür; bu hakedişin tutarı 4.979.824,40 TL olur. KDV eklenip 1.667.640,80 TL kesinti düşülünce ödenecek tutar 4.308.148,48 TL çıkar. Fiyat farkını ayrıca kontrol etmek için aynı dönemi [fiyat farkı aracında](/araclar/fiyat-farki) hesaplayabilirsiniz.
 
 <table class="net"><thead><tr><th>Arka kapaktaki satır</th><th>Tutar</th></tr></thead><tbody><tr><td>Bu hakedişin tutarı</td><td>4.979.824,40 TL</td></tr><tr><td>KDV</td><td>+995.964,88 TL</td></tr><tr><td>Kesintiler</td><td>−1.667.640,80 TL</td></tr><tr class="son"><td>Ödenecek net tutar</td><td>4.308.148,48 TL</td></tr></tbody></table>
 

@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [unit-rate, analysis, tender, cost, technical-office]
 ---
 
-A unit rate shows what one measured unit of work costs. The breakdown explains how materials, labour and plant contribute. When the same crew completes less area, unit labour cost goes up: in the example daily output falls by a quarter and, with material prices unchanged, the unit rate rises from TRY 1,159.92 to **TRY 1,312.81**.
+A unit rate shows what one measured unit of work costs. The breakdown explains how materials, labour and plant contribute. When the same crew completes less area, unit labour cost goes up: say a tiling crew lays 12 m² a day instead of 16 m². Daily output falls by a quarter and, with material prices unchanged, the unit rate rises from TRY 1,159.92 to **TRY 1,312.81**.
 
 In tenders, variations and subcontractor negotiations this **unit rate analysis** is what supports the price. A menu shows you only the price. The analysis takes you into the kitchen: how much is the meat, the cook, the rent, and what is left for the owner.
 
@@ -76,7 +76,7 @@ For 2,000 m² of tiling, 152.89 × 2,000 means **TRY 305,780** of extra cost. Du
 
 ### Profit on which base?
 
-The 25% in the table is a single line applied to the **direct cost** of TRY 927.94. Split it into 2 lines and the base changes: overheads of 15% (TRY 139.19) come first and profit is calculated on top. The remaining profit of TRY 92.79 is about 8.70% of TRY 1,067.13, and the total is again TRY 1,159.92. Round the rate to 8.7% and multiply back and you get TRY 92.84, so work from the amount. Mistaking the same 25% for a margin on the selling price is common; TRY 231.98 is 20% of the selling price. Write the base next to the percentage in your bid. Adding 25% on top and taking 25% out of the price are different things, just as a 20% rise does not undo a 20% discount.
+The 25% in the table is a single line applied to the **direct cost** of TRY 927.94. Now split the same TRY 231.98 into 2 lines. Overheads of 15% (TRY 139.19) come first, giving a subtotal of TRY 1,067.13. For the unit rate to stay at TRY 1,159.92, profit must be 231.98 − 139.19 = TRY 92.79, which is about 8.70% of the subtotal. Round the rate to 8.7% and multiply back and you get TRY 92.84, so work from the amount. Mistaking the same 25% for a margin on the selling price is common; TRY 231.98 is 20% of the selling price. Write the base next to the percentage in your bid. Adding 25% on top and taking 25% out of the price are different things, just as a 20% rise does not undo a 20% discount.
 
 ### Ready-made template
 

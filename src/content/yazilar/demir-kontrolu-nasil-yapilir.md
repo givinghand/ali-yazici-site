@@ -63,7 +63,7 @@ Konsolda ana demir **üsttedir**. Projedeki üst donatı konumunun döküm sıra
 
 ## Çap değişirse
 
-Tedarikçide Ø16 yoksa Ø14 ile aynı alan sağlanabilir. Alanları karşılaştırın:
+Tedarikçide Ø16 yoksa Ø14 ile aynı alan sağlanabilir. Örneğin 30 cm genişliğinde bir kirişte 4Ø16 yerine 6Ø14 düşünülüyor. Alanları karşılaştırın:
 
 | | Projede | Öneri |
 |---|---:|---:|
@@ -71,7 +71,7 @@ Tedarikçide Ø16 yoksa Ø14 ile aynı alan sağlanabilir. Alanları karşılaş
 | 1 çubuk alanı | 201 mm² | 154 mm² |
 | Toplam alan | 804 mm² | 924 mm² |
 
-Alan yeterli, ama iş bitmedi. 30 cm genişlikteki kirişte 6 çubuk yan yana sığıyor mu, aralarından beton geçer mi? Fazladan gelen %15 demir kirişi kolondan güçlü hâle getirir mi? Bu 2 soruyu proje müellifi yanıtlar ve değişikliği yazılı onaylar. Hesabın mantığı [donatı tahvili](/sozluk/donati-tahvili) maddesinde.
+Alan yeterli, ama iş bitmedi. Bu kirişte 6 çubuk yan yana sığıyor mu, aralarından beton geçer mi? Fazladan gelen %15 demir kirişi kolondan güçlü hâle getirir mi? Bu 2 soruyu proje müellifi yanıtlar ve değişikliği yazılı onaylar. Hesabın mantığı [donatı tahvili](/sozluk/donati-tahvili) maddesinde.
 
 ## Sık yapılan hatalar
 

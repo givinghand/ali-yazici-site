@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [AS/RS, Automatiklager, Regalbediengerät, Lager, Grundlagen]
 ---
 
-Die Palette wird am Wareneingang erkannt. Die Lagersoftware wählt einen passenden Platz. Ein Förderer bringt sie zum Übergabepunkt, das Regalbediengerät setzt sie auf ihren Regalplatz. Dieser Beitrag folgt den 4 Schritten in einem schienengeführten System.
+Die Palette wird am Wareneingang erkannt. Die Lagersoftware wählt einen passenden Platz. Ein Förderer bringt sie zum Übergabepunkt, das Regalbediengerät setzt sie auf ihren Regalplatz. Dieser Beitrag folgt diesem Weg Schritt für Schritt in einem schienengeführten System.
 
 Die Anlage heißt **automatisches Lager- und Bereitstellungssystem (AS/RS)**, oft auch als ASRS gesucht. Ein AS/RS lagert Ladungen auf zugewiesene Plätze ein und holt sie auf Anforderung wieder.
 

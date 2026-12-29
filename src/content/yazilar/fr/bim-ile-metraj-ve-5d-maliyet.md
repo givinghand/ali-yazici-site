@@ -8,9 +8,9 @@ updated: 2026-12-26
 tags: [BIM, 5D, métré, coût, construction numérique]
 ---
 
-Avant de payer sur des quantités de maquette, vérifiez les règles de métré du contrat. Là où une poutre rencontre une dalle, le même béton peut être compté 2 fois. Prenez d’abord un étage et comparez le volume de la maquette au plan. Quand vous savez expliquer l’écart, appliquez le calcul aux autres étages. Pensez à l’invité de mariage inscrit sur la liste de la mariée et sur celle du marié : une personne vient, vous avez payé 2 assiettes.
-
 Le BIM (Building Information Modelling) réunit une maquette en 3 dimensions et des données de quantité, de matériau et d’emplacement. Relier le planning donne la **4D** ; relier le coût donne la **5D**.
+
+Avant de payer sur des quantités de maquette, vérifiez les règles de métré du contrat. Là où une poutre rencontre une dalle, le même béton peut être compté 2 fois. Prenez d’abord un étage et comparez le volume de la maquette au plan. Quand vous savez expliquer l’écart, appliquez le calcul aux autres étages. Pensez à l’invité de mariage inscrit sur la liste de la mariée et sur celle du marié : une personne vient, vous avez payé 2 assiettes.
 
 ## Métré tiré de la maquette
 

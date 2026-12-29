@@ -8,9 +8,9 @@ updated: 2026-12-26
 tags: [BIM, 5D, Aufmaß, Kosten, digitales Bauen]
 ---
 
-Bevor Sie nach Modellmengen abrechnen, prüfen Sie die Aufmaßregeln im Vertrag. Wo ein Balken auf eine Decke trifft, kann derselbe Beton 2-mal gemessen werden. Nehmen Sie zuerst ein Geschoss und vergleichen Sie das Modellvolumen mit der Zeichnung. Können Sie den Unterschied erklären, übertragen Sie die Rechnung auf die übrigen Geschosse. Denken Sie an den Hochzeitsgast, der auf der Liste der Braut und auf der des Bräutigams steht: Es kommt eine Person, bezahlt sind 2 Teller.
-
 BIM (Building Information Modelling) hält ein dreidimensionales Modell zusammen mit Mengen-, Material- und Ortsdaten. Mit dem Bauzeitenplan entsteht **4D**, mit den Kosten **5D**.
+
+Bevor Sie nach Modellmengen abrechnen, prüfen Sie die Aufmaßregeln im Vertrag. Wo ein Balken auf eine Decke trifft, kann derselbe Beton 2-mal gemessen werden. Nehmen Sie zuerst ein Geschoss und vergleichen Sie das Modellvolumen mit der Zeichnung. Können Sie den Unterschied erklären, übertragen Sie die Rechnung auf die übrigen Geschosse. Denken Sie an den Hochzeitsgast, der auf der Liste der Braut und auf der des Bräutigams steht: Es kommt eine Person, bezahlt sind 2 Teller.
 
 ## Aufmaß aus dem Modell
 

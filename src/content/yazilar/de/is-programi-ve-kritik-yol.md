@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [Bauzeitenplan, kritischer Weg, CPM, Primavera, Terminplanung]
 ---
 
-Im Beispiel dauert das Geschoss 15 Tage, und die Durchführungen der Haustechnik haben 4 Tage Puffer. Bleibt alles andere gleich, ändern 2 Tage Verzug dort nichts am Endtermin. Trifft derselbe Verzug einen kritischen Vorgang, sieht es anders aus: Ist die Schalung 2 Tage zu spät, endet das Geschoss an Tag 17. Dieselbe Rechnung machen Sie jeden Morgen: Dauert der Kaffee 5 Minuten länger, trinken Sie ihn unterwegs. Verpassen Sie den Bus um 5 Minuten, verschiebt sich der Tag.
+In unserem Beispiel ist der Rohbau eines Geschosses in 6 Vorgänge geteilt und dauert 15 Tage. Die Durchführungen der Haustechnik haben 4 Tage Puffer: Sie können sich 4 Tage verschieben, ohne den Endtermin zu ändern. Bleibt alles andere gleich, ändern 2 Tage Verzug dort nichts am Endtermin. Trifft derselbe Verzug einen kritischen Vorgang, sieht es anders aus: Ist die Schalung 2 Tage zu spät, endet das Geschoss an Tag 17. Dieselbe Rechnung machen Sie jeden Morgen: Dauert der Kaffee 5 Minuten länger, trinken Sie ihn unterwegs. Verpassen Sie den Bus um 5 Minuten, verschiebt sich der Tag.
 
 Der Plan zeigt, welche Vorgänge sich verschieben dürfen, ohne die Fertigstellung zu verzögern, sofern [Logik und Kalender aktuell sind](https://www.gao.gov/assets/d1689G.pdf).
 

@@ -10,7 +10,7 @@ tags: [AS/RS, FEM, EN 15512, EN 528, normas, estanterías, transelevador, almac�
 
 Un pliego de AS/RS debe decir qué normas valen para la estantería, la máquina y la recepción. Un número de norma junto a la oferta no basta: en cada punto escriba la edición, la magnitud a medir, el límite de recepción y quién firma el resultado. Lleve aparte la medición de la estantería y la prueba de rendimiento. Pedir «buena calidad» es encargar un traje sin dar las medidas al sastre: el traje llega y no hay con qué comprobar si queda bien.
 
-La tabla ordena por tarea los documentos que aparecen en los pliegos de **AS/RS**; después vienen el alcance y la fuente de cada uno.
+Este artículo trata los documentos que aparecen en los pliegos de **AS/RS**. Primero verá la diferencia entre FEM, EN y VDI y después una tabla que ordena los documentos por tarea, con el alcance y la fuente de cada uno.
 
 > Nota: la lista se comparó con las páginas de los editores oficiales en diciembre de 2026. Las normas se revisan; confirme la edición vigente con el editor antes de escribirla en el contrato.
 

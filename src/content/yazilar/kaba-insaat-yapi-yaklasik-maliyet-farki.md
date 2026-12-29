@@ -8,9 +8,9 @@ updated: 2026-12-29
 tags: [kaba-inşaat, yapı-yaklaşık-maliyeti, maliyet, birim-maliyet, teklif]
 ---
 
-1.500 m² örneğinde ilk tutar betonarme karkas için bir tahmin. İkincisi III.B grubunun 2026 birim bedeliyle bulunan hizmet hesabı tabanı. İkisi de KDV hariç. Aradaki farktan doğrudan ince iş bütçesi çıkarılamaz.
+1.500 m²’lik bir apartman için 2 ayrı tutar çıkıyor. Betonarme karkas tahmini 9.964.411 TL; III.B grubunun 2026 birim bedeliyle bulunan hizmet hesabı tabanı ise 31.575.000 TL. İkisi de KDV hariç. Aradaki farktan doğrudan ince iş bütçesi çıkarılamaz.
 
-2 hesap farklı kapsam ve varsayımlara dayanıyor. Sonuçları karşılaştırmadan önce kapsam tablosuna bakın. Kapsamı ve hesap dayanağı farklı iki toplamın farkı, tek başına başka bir iş grubunun maliyetini vermez.
+2 hesap farklı kapsam ve varsayımlara dayanıyor. Sonuçları karşılaştırmadan önce kapsam tablosuna bakın.
 
 
 <aside class="anlati" aria-label="Hayattan bir sahne">

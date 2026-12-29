@@ -10,7 +10,7 @@ tags: [Bauleitung, Beruf, Nachunternehmer, Terminplanung, Grundlagen]
 
 An einem Betoniertag prüft der **Bauleiter** (türkisch *şantiye şefi*), ob Zeichnungen, Kolonnen und Prüfungen bereit sind. Die erste Aufgabe jeden Morgen ist zu sehen, welche Arbeit beginnen kann. Wie die Aufgaben verteilt sind, ist je nach Firma verschieden; die gesetzlichen Pflichten stehen getrennt. Ein Dirigent spielt kein Instrument, aber wenn der Geiger zu spät kommt, schauen alle auf ihn. Mit der Bauleitung ist es ähnlich.
 
-Die Tagesarbeit beschreibe ich an einem Betoniertag; der Plan nach Uhrzeit steht in der Mitte der Seite.
+Die Tagesarbeit beschreibe ich an einem Betoniertag; der Plan nach Uhrzeit steht weiter unten unter „Ein Arbeitstag als Beispiel“.
 
 ## Der Bauleiter kurz erklärt
 

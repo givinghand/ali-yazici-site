@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [révision de prix, situation de travaux, Yİ-ÜFE, TÜFE, marché public]
 ---
 
-Dans l’exemple de 10 millions de TL, l’indice général et le calcul pondéré s’écartent de **582 976,35 TL**. Pour un marché public de travaux turc, la méthode dépend du dossier d’appel d’offres et du contrat. Pour comprendre l’écart, comparez les codes d’indices et les mois.
+La révision des prix peut se calculer de 2 façons : avec l’indice général ou avec une formule pondérée. Dans l’exemple de 10 millions de TL, les 2 résultats s’écartent de **582 976,35 TL**. Pour un marché public de travaux turc, la méthode dépend du dossier d’appel d’offres et du contrat. Pour comprendre l’écart, comparez les codes d’indices et les mois.
 
 Si l’on choisit un indice du mauvais mois ou de la mauvaise série, la formule est juste et le résultat reste faux. Le [calculateur de révision](/fr/tools/price-escalation) charge les indices des mois choisis ; comparez les codes avec votre dossier. L’idée est simple : si le pain valait 10 le jour où vous avez obtenu le marché et 15 le jour des travaux, la formule dit qui paie les 5 de différence.
 

@@ -46,7 +46,7 @@ Kabuldeki göz, küçük tepsi ya da yan yana 2 kutu içindir. Çizimdeki gibi b
 
 <div data-gorsel="asrs-ornek-tepsi"></div>
 
-Karşılaştırmada konum sayısı yerine **kullanılabilir tepsi alanına** bakın. Yarısı boş duran büyük tepsi, dolu duran küçük kasadan daha az ürün saklar. Konum sayısı yerine ürünlerin kapladığı kullanılabilir alanı karşılaştırın.
+Karşılaştırmada konum sayısı yerine **kullanılabilir tepsi alanına** bakın. Yarısı boş duran büyük tepsi, dolu duran küçük kasadan daha az ürün saklar.
 
 ## Öbür tiplerle farkı
 

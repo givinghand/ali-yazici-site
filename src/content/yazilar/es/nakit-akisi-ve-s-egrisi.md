@@ -2,13 +2,13 @@
 title: "Cómo un mes de retraso en el cobro cambia la financiación"
 seo: "Flujo de caja y curva S en obra"
 description: "¿Cuánto crece el déficit de caja si el dinero llega un mes más tarde? Compare 2 escenarios de cobro con el mismo gasto."
-answer: "En el ejemplo el mayor déficit acumulado, al final del mes 6, es de 1.915.000 TL; si se cobra un mes después sube a 3.265.000 TL. Una tabla de flujo de caja separa gastos y cobros de cada mes, y el mes con mayor déficit acumulado muestra el capital circulante necesario. La curva del gasto acumulado se llama curva S."
+answer: "En una obra con 9.350.000 TL de gasto total, el mayor déficit acumulado, al final del mes 6, es de 1.915.000 TL; si se cobra un mes después sube a 3.265.000 TL. Una tabla de flujo de caja separa gastos y cobros de cada mes, y el mes con mayor déficit acumulado muestra el capital circulante necesario. La curva del gasto acumulado se llama curva S."
 date: 2026-06-05
 updated: 2026-12-26
 tags: [flujo de caja, curva S, financiación, programa de obra, certificación de obra]
 ---
 
-En el ejemplo el déficit al final del mes 6 es de 1.915.000 TL. Si los pagos llegan un mes más tarde, la misma obra necesita 3.265.000 TL. Los **1.350.000 TL** entre los 2 escenarios deben estar en cualquier conversación sobre plazos de pago.
+Tomemos una obra que gastará 9.350.000 TL en total. Si se cobra 1 mes después, el déficit al final del mes 6 es de 1.915.000 TL. Si el cobro tarda 2 meses, la misma obra necesita 3.265.000 TL. Los **1.350.000 TL** entre los 2 escenarios deben estar en cualquier conversación sobre plazos de pago.
 
 Relacione cada actividad con su fecha de pago y compare las salidas de dinero con los cobros previstos. El resultado es la **tabla de flujo de caja**, y su gráfica acumulada, la **curva S**. Una obra rentable sobre el papel puede pararse por falta de caja, como quien tiene una casa pero no lleva suelto para el autobús.
 

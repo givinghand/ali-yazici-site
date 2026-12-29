@@ -10,7 +10,7 @@ tags: [şantiye-yönetimi, kariyer, taşeron, planlama, temel-bilgi]
 
 Sabah ilk iş, o gün hangi imalatların başlayabileceğini kontrol etmek. Güncel proje var mı, ekip hazır mı, gerekli kontrol yapılmış mı? Bu iş dağılımı firmaya göre değişir. Resmî şantiye şefliği sorumluluklarını ayrı ele alıyorum. Bir orkestra şefi hiçbir enstrümanı çalmaz ama kemancı geç kalınca salondaki herkes ona bakar. Şantiye şefliği de biraz böyledir.
 
-Günlük görevleri bir döküm günü üzerinden anlatacağım; saat saat plan yazının ortasında.
+Günlük görevleri bir döküm günü üzerinden anlatacağım; saat saat planı aşağıda, “Örnek iş günü” başlığında.
 
 
 <aside class="anlati" aria-label="Hayattan bir sahne">

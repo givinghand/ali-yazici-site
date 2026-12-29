@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [gros œuvre, coût au m², coût, coût unitaire, appel d’offres]
 ---
 
-Un chiffre estime le gros œuvre. L’autre est la base officielle des honoraires de conception, au taux 2026 du groupe III.B. Les deux sont hors TVA, et leur différence ne se lit pas comme un budget de finitions.
+Pour un immeuble de 1 500 m², on obtient 2 montants différents. L’estimation du gros œuvre est de 9 964 411 TL. La base officielle des honoraires de conception, au taux 2026 du groupe III.B, est de 31 575 000 TL. Les deux sont hors TVA, et leur différence ne se lit pas comme un budget de finitions.
 
 Les 2 calculs n’ont pas le même périmètre ni les mêmes hypothèses. Regardez le tableau du périmètre avant de comparer les résultats. L’un ressemble au prix du châssis, l’autre au prix catalogue de la voiture finie. On ne peut pas soustraire et dire « voilà donc le prix des sièges ».
 

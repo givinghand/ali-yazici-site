@@ -8,7 +8,7 @@ updated: 2026-12-29
 tags: [fiyat-farkı, hakediş, Yİ-ÜFE, TÜFE, kamu-ihale]
 ---
 
-10 milyon liralık örnekte genel endeksle ağırlıklı hesabın arasında **582.976,35 TL** var. Yöntemi sözleşme ve ihale dokümanı belirliyor. 2 hesap arasındaki farkı anlamak için endeks kodlarını ve ayları karşılaştıralım.
+Fiyat farkı 2 yöntemle hesaplanabilir: genel endeksle ya da ağırlıklı formülle. 10 milyon liralık örnekte 2 sonuç arasında **582.976,35 TL** var. Hangi yöntemin geçerli olduğunu sözleşme ve ihale dokümanı belirliyor. Farkın nereden geldiğini anlamak için endeks kodlarını ve ayları karşılaştıralım.
 
 Yanlış aya veya seriye ait endeks seçilirse formül doğru olsa da sonuç yanlış çıkar. [Fiyat farkı aracı](/araclar/fiyat-farki) seçtiğiniz aylara ait endeksleri yükler; kodları ihale dokümanınızla karşılaştırın. Mantığı aslında basit: işi aldığınız gün simit 10 lira, yaptığınız gün 15 lira ise aradaki 5 lirayı kimin ödeyeceğini bu formül söyler.
 

@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [AS/RS, almacén automático, transelevador, almacén, conceptos básicos]
 ---
 
-El palé se identifica en la entrada. El software elige una dirección. Un transportador lo lleva al punto de entrega y el transelevador lo coloca en su ubicación. Este artículo sigue esos 4 pasos en un sistema sobre carril.
+El palé se identifica en la entrada. El software elige una dirección. Un transportador lo lleva al punto de entrega y el transelevador lo coloca en su ubicación. Este artículo sigue ese recorrido paso a paso en un sistema sobre carril.
 
 El conjunto se llama **sistema automático de almacenamiento y recuperación (AS/RS)**, buscado también como ASRS. Guarda las cargas en ubicaciones asignadas y las saca cuando se piden.
 

@@ -10,7 +10,7 @@ tags: [AS/RS, FEM, EN 15512, EN 528, standards, racking, stacker-crane, automate
 
 An AS/RS specification should identify which standards apply to rack design, machinery and acceptance testing. A standard number next to an offer is not enough: for each clause write the edition, the quantity to be measured, the acceptance limit and who signs the result. Record the rack survey and the system performance test separately. Asking for “good quality” is like ordering a suit without giving the tailor your measurements: the suit arrives, and there is nothing to check the fit against.
 
-The table below sorts the documents found in automated storage and retrieval system (**AS/RS**) specifications by job; the scope and source of each document follow.
+This post covers the documents found in automated storage and retrieval system (**AS/RS**) specifications. First comes the difference between FEM, EN and VDI, then a table that sorts the documents by job, with the scope and source of each one.
 
 > Note: the list was checked against the official publishers' pages in December 2026. Standards get revised; confirm the current edition with the publisher before you write it into a contract.
 

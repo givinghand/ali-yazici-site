@@ -10,7 +10,7 @@ tags: [AS/RS, FEM, EN 15512, EN 528, normes, rayonnage, transstockeur, entrepôt
 
 Un cahier des charges AS/RS doit dire quelles normes valent pour le rayonnage, la machine et la réception. Un numéro de norme à côté de l’offre ne suffit pas : pour chaque point, écrivez l’édition, la grandeur à mesurer, la limite de réception et qui signe le résultat. Tenez à part le relevé du rayonnage et l’essai de performance. Demander « du bon travail », c’est commander un costume sans donner ses mesures au tailleur : le costume arrive, et on n’a rien pour vérifier qu’il va.
 
-Le tableau classe par tâche les documents que l’on trouve dans les cahiers des charges d’**AS/RS** ; la portée et la source de chacun suivent.
+Cet article porte sur les documents que l’on trouve dans les cahiers des charges d’**AS/RS**. Vous trouverez d’abord la différence entre FEM, EN et VDI, puis un tableau qui classe les documents par tâche, avec la portée et la source de chacun.
 
 > Remarque : la liste a été comparée aux pages des éditeurs officiels en décembre 2026. Les normes sont révisées ; confirmez l’édition en vigueur auprès de l’éditeur avant de l’écrire au contrat.
 

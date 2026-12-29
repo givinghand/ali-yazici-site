@@ -2,13 +2,13 @@
 title: "Conciliar 2 mediciones del mismo muro"
 seo: "Medición exacta: cantidades sin errores"
 description: "Encuentre la diferencia entre 2 mediciones de un muro: revise el hueco de la puerta, la revisión del plano y la regla de medición."
-answer: "Antes de interpretar la diferencia entre 2 mediciones, compruebe que ambas usan la misma revisión del plano y la misma regla. En el ejemplo un muro se mide en 16,80 m² y 16,74 m²; descontada la puerta quedan netos 14,60 y 14,54 m², un 0,4 % de diferencia. Una medición fiable necesita descripciones y reglas escritas, una hoja que se pueda seguir y la revisión de otra persona."
+answer: "Antes de interpretar la diferencia entre 2 mediciones, compruebe que ambas usan la misma revisión del plano y la misma regla. En el ejemplo una persona toma 2,80 m como altura de un muro de 6,00 m y otra 2,79 m. Descontada la puerta quedan netos 14,60 y 14,54 m², un 0,4 % de diferencia. Una medición fiable necesita descripciones y reglas escritas, una hoja que se pueda seguir y la revisión de otra persona."
 date: 2026-03-06
 updated: 2026-12-26
 tags: [medición, oficina técnica, presupuesto, certificación de obra]
 ---
 
-La primera medición de un muro dio 16,80 m² y la segunda 16,74 m². Antes de descontar la puerta, compare la revisión del plano y las longitudes tomadas. La diferencia neta solo significa algo si las 2 siguen la misma regla.
+2 personas midieron el mismo muro: una tomó 2,80 m de altura y la otra 2,79 m. En un muro de 6,00 m, ese 1 cm da una superficie bruta de 16,74 m² en lugar de 16,80 m². Antes de descontar la puerta, compare la revisión del plano y las longitudes tomadas. La diferencia neta solo significa algo si las 2 siguen la misma regla.
 
 Un error de cantidad puede afectar a la oferta, al pedido y a la próxima certificación. Por eso las comprobaciones de abajo se hacen mientras se mide. Si el sastre coloca mal la cinta una vez, no solo queda corta la manga: también se compró mal la tela y se pagó mal.
 
@@ -26,15 +26,16 @@ En una buena hoja se puede seguir cada fila: **n.º de plano, eje/planta, descri
 
 ### Un muro con hueco de puerta
 
-2 personas miden el mismo muro. Tiene 6,00 m de largo y 2,80 m de alto, con una puerta de 1,00 × 2,20 m. La segunda obtiene una superficie de 16,74 m².
+2 personas miden el mismo muro. Tiene 6,00 m de largo y una puerta de 1,00 × 2,20 m. La primera mide 2,80 m de altura y la segunda 2,79 m. Las 2 toman la misma medida de puerta.
 
 | Concepto | Cálculo | Unidad | Primera medición | Segunda medición | Diferencia |
 |---|---|---|---:|---:|---:|
-| Muro bruto | 6,00 × 2,80 | m² | 16,80 | 16,74 | −0,06 |
+| Altura | medida en obra | m | 2,80 | 2,79 | −0,01 |
+| Muro bruto | 6,00 × altura | m² | 16,80 | 16,74 | −0,06 |
 | Descuento (puerta) | 1,00 × 2,20 | m² | −2,20 | −2,20 | 0,00 |
 | **Muro neto** | bruto − descuento | m² | **14,60** | **14,54** | **−0,06** |
 
-La diferencia es de 0,06 m², un 0,4 %. Si el límite aceptado es el 1 %, la fila vale; si no, se vuelve al plano en vez de sacar la media.
+Toda la diferencia viene de 1 cm de altura. En la superficie neta son 0,06 m², un 0,4 %. Si el límite aceptado es el 1 %, la fila vale; si no, se vuelve al plano en vez de sacar la media.
 
 **[Descargar la plantilla de medición (.xlsx)](/sablonlar/quantity-take-off-sheet.xlsx)**: este muro está en las 2 primeras filas de la hoja «Take-off»; el descuento se anota con signo menos y la columna de la segunda medición compara la diferencia con el límite. No todos los huecos se descuentan; la regla del contrato dice desde qué tamaño. Un muro medido con 2 reglas está en el [ejemplo del encofrado](/es/posts/formwork-measurement-two-rules).
 

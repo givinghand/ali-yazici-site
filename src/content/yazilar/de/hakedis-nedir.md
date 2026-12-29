@@ -46,8 +46,6 @@ Lesen Sie nun die ersten 2 Zeiträume derselben Position Zelle für Zelle. Blau 
 
 <figure class="hk"><table><thead><tr><th>Position Y.01</th><th>Kumuliert</th><th>Vorher</th><th>Dieser Zeitraum</th></tr></thead><tbody><tr><th scope="row">Zeitraum 1</th><td class="k">800 m²<br>800.000 TL</td><td class="p">0 m²<br>0 TL</td><td class="b">800 m²<br>800.000 TL</td></tr><tr><th scope="row">Zeitraum 2</th><td class="k">2.000 m²<br>2.000.000 TL</td><td class="p">800 m²<br>800.000 TL</td><td class="b">1.200 m²<br>1.200.000 TL</td></tr></tbody></table><figcaption>Die blaue Zelle von Zeitraum 1 wandert in Zeitraum 2 in die orange Zelle. Die grüne Zelle trägt man nie von Hand ein.</figcaption></figure>
 
-Findet man im März einen Fehler von 50 m² aus dem Februar, wird die kumulierte Menge korrigiert, und die Differenz erscheint im Betrag dieses Monats.
-
 Der März in 3 Zeilen:
 
 | Rechnung März | Menge | Betrag |
@@ -55,6 +53,8 @@ Der März in 3 Zeilen:
 | Früherer Zeitraum | 2.000 m² | 2.000.000 TL |
 | Dieser Monat | 1.100 m² | 1.100.000 TL |
 | **Summe** | **3.100 m²** | **3.100.000 TL** |
+
+Hätte sich im März gezeigt, dass im Februar 50 m² zu viel gemessen wurden, würde die kumulierte Menge korrigiert und die Differenz vom Betrag dieses Monats abgezogen.
 
 Das ist der **Bruttobetrag**. Abzüge führen zum gezahlten **Nettobetrag**. Wie auf der Gehaltsabrechnung: Über die Zahl oben freut man sich, von der unten lebt man.
 
@@ -76,7 +76,7 @@ Ich habe eine Datei vorbereitet, in der Deckblatt, Zahlungsbescheinigung, Zusamm
 
 **[Vorlage zur Abrechnungsübersicht herunterladen (.xlsx)](/sablonlar/progress-payment-summary.xlsx)**
 
-Im Beispiel wird von der Gesamtsumme bis heute die Summe der früheren Zahlungen abgezogen; das ergibt für Rechnung Nr. 3 4.979.824,40 TL. Mit Mehrwertsteuer und nach Abzügen von 1.667.640,80 TL sind netto 4.308.148,48 TL zu zahlen. Um die Preisgleitung getrennt zu prüfen, berechnen Sie denselben Zeitraum im [Werkzeug für die Preisgleitung](/de/tools/price-escalation).
+Im Beispiel, das in der Vorlage geladen ist, wird von der Gesamtsumme bis heute die Summe der früheren Zahlungen abgezogen; das ergibt für Rechnung Nr. 3 4.979.824,40 TL. Mit Mehrwertsteuer und nach Abzügen von 1.667.640,80 TL sind netto 4.308.148,48 TL zu zahlen. Um die Preisgleitung getrennt zu prüfen, berechnen Sie denselben Zeitraum im [Werkzeug für die Preisgleitung](/de/tools/price-escalation).
 
 <table class="net"><thead><tr><th>Zeile der Bescheinigung</th><th>Betrag</th></tr></thead><tbody><tr><td>Betrag dieser Rechnung</td><td>4.979.824,40 TL</td></tr><tr><td>Mehrwertsteuer</td><td>+995.964,88 TL</td></tr><tr><td>Abzüge</td><td>−1.667.640,80 TL</td></tr><tr class="son"><td>Netto zu zahlen</td><td>4.308.148,48 TL</td></tr></tbody></table>
 

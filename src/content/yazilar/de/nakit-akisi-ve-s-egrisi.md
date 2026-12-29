@@ -2,13 +2,13 @@
 title: "Wie ein Monat Zahlungsverzug den Finanzbedarf ändert"
 seo: "Cashflow und S-Kurve im Bauprojekt"
 description: "Wie stark wächst die Liquiditätslücke, wenn das Geld einen Monat später kommt? 2 Zahlungsszenarien bei gleichen Ausgaben."
-answer: "Im Beispiel beträgt die größte kumulierte Liquiditätslücke am Ende von Monat 6 1.915.000 TL; kommt das Geld einen Monat später, steigt sie auf 3.265.000 TL. Eine Cashflow-Tabelle führt Ausgaben und Einnahmen für jeden Monat getrennt auf, und der Monat mit der größten kumulierten Lücke zeigt das nötige Betriebskapital. Die Linie der kumulierten Ausgaben heißt S-Kurve."
+answer: "Bei einem Projekt mit insgesamt 9.350.000 TL Ausgaben beträgt die größte kumulierte Liquiditätslücke am Ende von Monat 6 1.915.000 TL; kommt das Geld einen Monat später, steigt sie auf 3.265.000 TL. Eine Cashflow-Tabelle führt Ausgaben und Einnahmen für jeden Monat getrennt auf, und der Monat mit der größten kumulierten Lücke zeigt das nötige Betriebskapital. Die Linie der kumulierten Ausgaben heißt S-Kurve."
 date: 2026-06-05
 updated: 2026-12-26
 tags: [Cashflow, S-Kurve, Finanzierung, Bauzeitenplan, Abschlagsrechnung]
 ---
 
-Im Beispiel beträgt die Lücke am Ende von Monat 6 1.915.000 TL. Kommen die Zahlungen einen Monat später, braucht dasselbe Projekt 3.265.000 TL. Die **1.350.000 TL** zwischen den beiden Fällen gehören in jedes Gespräch über Zahlungsfristen.
+Nehmen wir ein Projekt mit insgesamt 9.350.000 TL Ausgaben. Kommt das Geld 1 Monat später, beträgt die Lücke am Ende von Monat 6 1.915.000 TL. Dauert es 2 Monate, braucht dasselbe Projekt 3.265.000 TL. Die **1.350.000 TL** zwischen den beiden Fällen gehören in jedes Gespräch über Zahlungsfristen.
 
 Ordnen Sie jedem Vorgang sein Zahlungsdatum zu und vergleichen Sie dann Ausgaben mit erwarteten Eingängen. Das Ergebnis ist die **Cashflow-Tabelle**, ihre kumulierte Linie die **S-Kurve**. Auch eine Baustelle mit Gewinn auf dem Papier kann an fehlendem Geld stehen bleiben. Wie jemand, dem ein Haus gehört, der aber kein Kleingeld für den Bus hat.
 

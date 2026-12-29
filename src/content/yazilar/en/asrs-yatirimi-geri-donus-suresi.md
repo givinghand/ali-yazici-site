@@ -18,9 +18,8 @@ All amounts here are **example values** chosen to show the method; they do not b
 
 **Simple payback period = extra investment ÷ net annual saving**
 
-- **Extra investment** = price of the automated warehouse − price of the alternative warehouse. Both quotes must meet the same capacity and service level, with land, building and taxes treated the same way on both sides.
+- **Extra investment** = price of the automated warehouse − price of the alternative warehouse. Both quotes must meet the same capacity and service level, with land, building and taxes treated the same way on both sides. If the difference is zero or negative, automation needs no extra investment; only the running costs are then compared.
 - **Net annual saving** = annual savings − the new annual costs that automation brings.
-- If the difference is zero or negative, automation needs no extra investment; only the running costs are then compared.
 
 The result is a period in years. Do not confuse it with return on investment (ROI), which is a percentage.
 

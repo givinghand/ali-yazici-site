@@ -10,7 +10,7 @@ tags: [dirección de obra, profesión, subcontratistas, planificación, concepto
 
 El día del hormigonado el **jefe de obra** (en turco, *şantiye şefi*) comprueba que planos, cuadrillas e inspecciones están listos. La primera tarea de cada mañana es ver qué trabajo puede empezar. El reparto de tareas cambia con la empresa; las obligaciones legales se tratan aparte. El director de orquesta no toca ningún instrumento, pero si el violinista llega tarde toda la sala lo mira a él. Llevar una obra se parece a eso.
 
-Describo el trabajo diario con un día de hormigonado; el plan por horas está a mitad de la página.
+Describo el trabajo diario con un día de hormigonado; el plan por horas está más abajo, en «Una jornada de ejemplo».
 
 ## El jefe de obra en breve
 

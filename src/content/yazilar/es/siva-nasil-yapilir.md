@@ -6,7 +6,7 @@ answer: "Para revocar una pared se limpia el soporte y se humedece o se imprima,
 date: 2026-12-29
 tags: ["siva"]
 ---
-El revoco es como una chaqueta que se le pone a la pared: disimula las irregularidades, protege la superficie y la prepara para pintar. Pero que la chaqueta siente bien depende de la preparación que hay debajo. A continuación explicamos el trabajo en el orden de obra, desde la preparación del soporte hasta el curado. Si usa mortero o revoco preparado, siga los valores del saco y de la ficha técnica para el agua de amasado, el espesor de capa y los tiempos de espera.
+El revoco es como una chaqueta que se le pone a la pared: disimula las irregularidades, protege la superficie y la prepara para pintar. Pero que la chaqueta siente bien depende de la preparación que hay debajo. A continuación explico el trabajo en el orden de obra, desde la preparación del soporte hasta el curado. Si usa mortero o revoco preparado, siga los valores del saco y de la ficha técnica para el agua de amasado, el espesor de capa y los tiempos de espera.
 
 ## Antes de empezar
 

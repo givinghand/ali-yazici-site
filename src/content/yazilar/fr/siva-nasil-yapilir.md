@@ -6,7 +6,7 @@ answer: "Pour enduire, on nettoie le support puis on l'humidifie ou on applique 
 date: 2026-12-29
 tags: ["siva"]
 ---
-L'enduit est comme une veste posée sur le mur : il masque les défauts, protège la surface et la prépare à la peinture. Mais pour que la veste tombe bien, tout dépend de la préparation en dessous. Nous décrivons ci-dessous le travail dans l'ordre du chantier, de la préparation du support à la cure. Avec un mortier ou un enduit prêt à l'emploi, respectez les valeurs indiquées sur le sac et la fiche technique pour l'eau de gâchage, l'épaisseur des couches et les temps d'attente.
+L'enduit est comme une veste posée sur le mur : il masque les défauts, protège la surface et la prépare à la peinture. Mais pour que la veste tombe bien, tout dépend de la préparation en dessous. Je décris ci-dessous le travail dans l'ordre du chantier, de la préparation du support à la cure. Avec un mortier ou un enduit prêt à l'emploi, respectez les valeurs indiquées sur le sac et la fiche technique pour l'eau de gâchage, l'épaisseur des couches et les temps d'attente.
 
 ## Avant de commencer
 

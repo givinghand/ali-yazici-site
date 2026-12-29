@@ -6,7 +6,7 @@ answer: "To plaster a wall, clean the surface and dampen or prime it, reinforce 
 date: 2026-12-29
 tags: ["siva"]
 ---
-Plaster is like a jacket put on a wall: it hides unevenness, protects the surface and gets it ready for paint. How well the jacket sits depends on the preparation underneath. Below we describe the job in the order it is done on site, from surface preparation to curing. When using mortar or ready-mixed plaster, go by the values on the bag and the product data sheet for mixing water, coat thickness and waiting time.
+Plaster is like a jacket put on a wall: it hides unevenness, protects the surface and gets it ready for paint. How well the jacket sits depends on the preparation underneath. Below I describe the job in the order it is done on site, from surface preparation to curing. When using mortar or ready-mixed plaster, go by the values on the bag and the product data sheet for mixing water, coat thickness and waiting time.
 
 ## Before you start
 

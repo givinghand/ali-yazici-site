@@ -10,7 +10,7 @@ tags: [AS/RS, FEM, EN 15512, EN 528, standartlar, raf-sistemleri, stacker-crane,
 
 Bir teklifin yanında standart numarası görmek yetmez. Her madde için uygulanacak baskıyı, ölçülecek büyüklüğü, kabul sınırını ve sonucu imzalayacak tarafı yazın. Raf ölçümüyle sistem performans testini ayrı kaydedin. Kabul ölçütü yazılmadığında standarda yapılan genel atıf, sahadaki anlaşmazlığı çözmeye yetmeyebilir.
 
-Aşağıdaki tablo, otomatik depolama ve geri alma sistemi (**AS/RS**) şartnamelerinde geçen belgeleri iş kalemine göre ayırır; ardından her belgenin kapsamı ve kaynağı gelir.
+Bu yazı, otomatik depolama ve geri alma sistemi (**AS/RS**) şartnamelerinde geçen belgeleri ele alır. Önce FEM, EN ve VDI ayrımını, sonra belgeleri iş kalemine göre ayıran tabloyu ve her belgenin kapsamı ile kaynağını bulacaksınız.
 
 > Not: Liste Aralık 2026 itibarıyla resmi yayıncı sayfalarından kontrol edilmiştir. Standartlar revize edilir; sözleşmeye yazmadan önce güncel sürümü yayıncıdan doğrulayın.
 

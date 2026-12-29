@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [contrôle documentaire, révision, RFI, bureau technique, qualité]
 ---
 
-3 exemplaires de la révision A sont partis sur le chantier. 2 sont revenus, le troisième est chez les coffreurs. La révision B est peut-être approuvée, mais l’ancien plan peut encore servir. Suivez séparément la date de réponse, la diffusion et le retrait.
+3 exemplaires de la révision A sont partis sur le chantier. 2 sont revenus, le troisième est chez les ferrailleurs. La révision B est peut-être approuvée, mais l’ancien plan peut encore servir. Suivez séparément la date de réponse, la diffusion et le retrait.
 
 Un travail commencé sur un plan périmé peut être à refaire. En diffusant la nouvelle révision, suivez chaque exemplaire, y compris l’ancien fichier sur une tablette. Déménagez sans prévenir personne, et le facteur continuera d’aller à l’ancienne adresse. Difficile de lui en vouloir.
 

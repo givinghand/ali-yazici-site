@@ -8,7 +8,7 @@ updated: 2026-12-29
 tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 ---
 
-Örnekte katın tamamlanması 15 gün sürüyor. Tesisat kılıflarında 4 gün bolluk var. Diğer koşullar aynı kalırsa bu işteki 2 günlük gecikme teslim tarihini değiştirmiyor. Aynı gecikmeyi kritik bir işe uygulayalım: kalıp 2 gün gecikirse kat 17. günde biter. Sabah işe çıkarken de aynı hesabı yaparsınız: çay 5 dakika geç demlenirse yolda içersiniz, ama servisi 5 dakika kaçırırsanız gün kayar.
+Bir katın kaba işini 6 faaliyete böldüğümüz örnekte kat 15 günde tamamlanıyor. Tesisat kılıflarının 4 gün bolluğu var; yani bu iş, bitiş tarihini etkilemeden 4 gün kayabilir. Diğer koşullar aynı kalırsa bu işteki 2 günlük gecikme teslim tarihini değiştirmiyor. Aynı gecikmeyi kritik bir işe uygulayalım: kalıp 2 gün gecikirse kat 17. günde biter. Sabah işe çıkarken de aynı hesabı yaparsınız: çay 5 dakika geç demlenirse yolda içersiniz, ama servisi 5 dakika kaçırırsanız gün kayar.
 
 İş programı, bağımlılıklar ve takvimler doğru girildiğinde [gecikmenin etkisini gösterir](https://www.gao.gov/assets/d1689G.pdf). İlerleme bilgisiyle güncellenmeyen bir Gantt şemasından bu cevap okunamaz.
 

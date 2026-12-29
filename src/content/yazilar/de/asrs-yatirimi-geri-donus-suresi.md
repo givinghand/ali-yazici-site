@@ -18,9 +18,8 @@ Alle Beträge hier sind **Beispielwerte**, die den Rechenweg zeigen; sie gehöre
 
 **Einfache Amortisationszeit = Mehrinvestition ÷ jährliche Nettoersparnis**
 
-- **Mehrinvestition** = Preis des Automatiklagers − Preis des Vergleichslagers. Beide Angebote müssen dieselbe Kapazität und Leistung erfüllen; Grundstück, Gebäude und Steuern werden auf beiden Seiten gleich behandelt.
+- **Mehrinvestition** = Preis des Automatiklagers − Preis des Vergleichslagers. Beide Angebote müssen dieselbe Kapazität und Leistung erfüllen; Grundstück, Gebäude und Steuern werden auf beiden Seiten gleich behandelt. Ist die Differenz null oder negativ, braucht die Automatisierung keine Mehrinvestition; dann werden nur die Betriebskosten verglichen.
 - **Jährliche Nettoersparnis** = jährliche Ersparnis − neue jährliche Kosten der Automatisierung.
-- Ist die Differenz null oder negativ, braucht die Automatisierung keine Mehrinvestition; dann werden nur die Betriebskosten verglichen.
 
 Das Ergebnis ist eine Zeit in Jahren. Verwechseln Sie es nicht mit der Kapitalrendite (ROI), einem Prozentsatz.
 

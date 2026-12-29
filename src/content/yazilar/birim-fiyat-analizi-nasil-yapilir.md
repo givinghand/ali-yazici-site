@@ -8,7 +8,7 @@ updated: 2026-12-29
 tags: [birim-fiyat, analiz, teklif, maliyet, teknik-ofis]
 ---
 
-Aynı ekip daha az alan tamamladığında birim işçilik maliyeti yükselir. Örnekte günlük üretim 1/4 azalıyor. Malzeme fiyatları sabitken toplam birim fiyat 1.159,92 TL’den **1.312,81 TL**’ye çıkıyor.
+Aynı ekip daha az alan tamamladığında birim işçilik maliyeti yükselir. Örneğin bir seramik ekibi günde 16 m² yerine 12 m² yaparsa günlük üretim 1/4 azalır. Malzeme fiyatları sabitken toplam birim fiyat 1.159,92 TL’den **1.312,81 TL**’ye çıkıyor.
 
 **Birim fiyat analizi**; malzeme, işçilik ve makinenin birim fiyattaki payını satır satır gösterir. Teklifte, ek işte ve taşeron görüşmesinde fiyatın dayanağı bu tablodur. Analiz, toplam fiyatın hangi kaynak ve kabullerden oluştuğunu görünür kılar.
 
@@ -81,7 +81,7 @@ Taşeron teklifini görüşürken ilk soru şu olmalı: "Günlük üretimi kaç 
 
 ### Kâr hangi tutar üzerinden?
 
-Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulanır. 2 satıra ayırırsanız matrah değişir: önce %15 genel gider (139,19 TL) eklenir, kâr bunun üzerinden hesaplanır. Geriye kalan 92,79 TL kârın 1.067,13 TL’ye oranı yaklaşık %8,70’tir ve toplam yine 1.159,92 TL olur. Oranı %8,7 diye yuvarlayıp geri çarparsanız 92,84 TL bulursunuz; bu yüzden tutarı esas alın. Aynı %25'i satış fiyatı üzerinden kâr marjı sanmak yaygın bir hatadır; 231,98 TL, satış fiyatının %20'sidir. Teklifte oranın yanına matrahını da yazın. Fiyatın üstüne %25 koymak ile fiyatın içinden %25 almak ayrı şeylerdir. Oranlar farklı matrahlara uygulandığında aynı sonucu vermez.
+Tablodaki %25 tek satırdır ve **doğrudan maliyet** olan 927,94 TL'ye uygulanır. Aynı 231,98 TL’yi 2 satıra ayıralım. Önce %15 genel gider eklenir (139,19 TL) ve ara toplam 1.067,13 TL olur. Birim fiyatın yine 1.159,92 TL çıkması için kâra 231,98 − 139,19 = 92,79 TL kalır; bu, ara toplamın yaklaşık %8,70’idir. Oranı %8,7 diye yuvarlayıp geri çarparsanız 92,84 TL bulursunuz; bu yüzden tutarı esas alın. Aynı %25'i satış fiyatı üzerinden kâr marjı sanmak yaygın bir hatadır; 231,98 TL, satış fiyatının %20'sidir. Teklifte oranın yanına matrahını da yazın. Fiyatın üstüne %25 koymak ile fiyatın içinden %25 almak ayrı şeylerdir. Oranlar farklı matrahlara uygulandığında aynı sonucu vermez.
 
 ### Hazır şablon
 

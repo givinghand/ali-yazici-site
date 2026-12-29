@@ -1,5 +1,5 @@
 ---
-import { EMAIL, LINKEDIN, cv } from '../data/site';
+import { EMAIL, PROFILES, cv } from '../data/site';
 import { tt, cvPdf, type Lang } from '../i18n';
 const { lang = 'tr' } = Astro.props as { lang?: Lang };
 const T = tt(lang);
@@ -17,7 +17,7 @@ const T = tt(lang);
         <a class="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
         <ul>
           <li><span>{T('Konum', 'Location')}</span><span>{T('İstanbul, Türkiye', 'İstanbul, Türkiye')}</span></li>
-          {LINKEDIN && <li><span>LinkedIn</span><a class="link" href={LINKEDIN} rel="me noopener">{LINKEDIN.replace('https://www.', '')}</a></li>}
+          {PROFILES.map((p) => <li><span>{p.name}</span><a class="link" href={p.url} rel="me noopener" dir="ltr">{p.url.replace(/\/$/, '').split('/').pop()}</a></li>)}
           <li><span>{T('Öz geçmiş', 'CV')}</span><span><a class="link" href={cvPdf(lang)} download>{T('Öz geçmişi indir (PDF)', 'Download CV (PDF)')}</a></span></li>
         </ul>
       </div>

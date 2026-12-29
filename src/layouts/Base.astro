@@ -21,7 +21,7 @@ import archivoUrl from '../assets/fonts/archivo-500-900-latin.woff2?url';
 import interUrl from '../assets/fonts/inter-var-latin.woff2?url';
 import archivoTrUrl from '../assets/fonts/archivo-500-900-tr.woff2?url';
 import interTrUrl from '../assets/fonts/inter-var-tr.woff2?url';
-import { cv, EMAIL, LINKEDIN, PUBLIC_SITE, PERSON_ID, SAME_AS } from '../data/site';
+import { cv, EMAIL, PROFILES, PUBLIC_SITE, PERSON_ID, SAME_AS } from '../data/site';
 import { NAME, FULL_NAME, NAME_VARIANTS, NAME_PARTS, PHOTO } from '../data/person';
 import { alternates, home, about, href, cvPdf, langInfo, LANGS, tt, isX, type Lang } from '../i18n';
 import { yaziListe } from '../lib/yazi';
@@ -247,7 +247,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
     <div class="wrap">
       <span>© {year} {FULL_NAME}</span>
       <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
-      {LINKEDIN && <a href={LINKEDIN} rel="me noopener">LinkedIn</a>}
+      {PROFILES.map((p) => <a href={p.url} rel="me noopener">{p.name}</a>)}
       <a href={href('/sozluk', lang)}>{T('Sözlük', 'Glossary')}</a>
       <a href={href('/sablonlar', lang)}>{T('Şablonlar', 'Templates')}</a>
       <span class="sp"></span>

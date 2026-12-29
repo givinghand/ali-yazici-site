@@ -14,7 +14,7 @@ Duvar malzemesi siparişinde iki kötü sonuç vardır: eksik gelirse usta bekle
 
 ## Adet hesabının formülü
 
-Formül tektir: 1 m² adedi = 1 / ((blok uzunluğu + derz) × (blok yüksekliği + derz)). Bütün ölçüler metre olarak yazılır. Derz, iki blok arasındaki harç veya yapıştırıcı çizgisidir. Her bloğu çevresindeki derz payıyla birlikte tek bir parça gibi düşünün.
+Formül tektir: 1 m² adedi = 1 / ((blok uzunluğu + derz) × (blok yüksekliği + derz)). Bütün ölçüler metre olarak yazılır. Derz, iki blok arasındaki harç veya yapıştırıcı çizgisidir. Hesaba her bloğun çevresindeki derz payını da katın.
 
 Örneğin yüzü 19×19 cm olan tuğlada derz 1 cm ise her tuğla duvarda 20×20 cm yer tutar. Bu 0,04 m² eder ve 1 / 0,04 = 25 adet bulunur. Duvar kalınlığı bu adedi, blok aynı yüzü üzerinde durduğu sürece değiştirmez. Aynı tuğlayı başka yüzü üzerine çevirerek örerseniz hesabı yeniden yapmanız gerekir.
 
@@ -59,7 +59,7 @@ Sahadaki tüketim bundan fazla olabilir, çünkü harç deliklere kaçar, yere d
 
 Gazbeton çoğu zaman m³ ile satılır. m³ miktarı, net duvar alanı ile duvar kalınlığının çarpımıdır. 10,43 m² ve 20 cm kalınlık için 2,09 m³ eder; fire eklenince yaklaşık 2,19 m³ olur. Satıcı palet hesabıyla veriyorsa 1 palette kaç adet veya kaç m³ olduğunu sorun.
 
-Büyük işlerde her duvarı ayrı satıra yazın: uzunluk, yükseklik, boşluk, kalınlık. Market fişi gibi alt alta toplandığında hangi kalınlıktan ne kadar gerektiği hemen görünür ve 10 cm ile 20 cm bloklar birbirine karışmaz.
+Büyük işlerde her duvarı ayrı satıra yazın: uzunluk, yükseklik, boşluk, kalınlık. Satırları topladığınızda hangi kalınlıktan ne kadar gerektiği görünür ve 10 cm ile 20 cm bloklar birbirine karışmaz.
 
 - Bloğun gerçek ölçüsünü şerit metreyle doğrulayın
 - Her duvar kalınlığını ayrı hesaplayın

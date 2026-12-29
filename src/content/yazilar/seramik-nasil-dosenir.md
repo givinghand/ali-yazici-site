@@ -81,7 +81,7 @@ Duvar dibinde 5–10 mm boşluk bırakılır ve süpürgelikle örtülür. İç 
 
 ## Sık yapılan hatalar
 
-- 5 noktaya öbek koyup karoyu üstüne oturtmak. Topuklu ayakkabı ve ağır dolap boşluğu bulur.
+- 5 noktaya öbek koyup karoyu üstüne oturtmak. Altta kalan boşluklar noktasal yükte karonun kırılmasına yol açabilir.
 - Kapı altında farklı kaplamayla birleşimi son güne bırakmak.
 - Banyoda su yalıtımını atlamak. Ayrıntısı [banyo su yalıtımı](/yazilar/banyo-su-yalitimi-nasil-yapilir) yazısında.
 - Derz dolgusuna göz kararı su katmak.

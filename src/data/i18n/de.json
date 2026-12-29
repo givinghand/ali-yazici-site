@@ -4258,22 +4258,30 @@
    "Bauingenieur"
   ],
   "roles.0": [
-   "54596d36",
-   "Bauleiter Betrieb"
+   "bf1737fd",
+   "Kostenanalyse & -steuerung"
   ],
   "roles.1": [
-   "49d0c5b1",
-   "Bauleiter"
+   "1a9a746d",
+   "Value Engineering"
   ],
   "roles.2": [
    "0b5e2b68",
    "Ausschreibung & Kalkulation"
   ],
   "roles.3": [
+   "94ad9b58",
+   "Technisches Büro"
+  ],
+  "roles.4": [
    "a2b8a658",
    "Planung & Abrechnung"
   ],
-  "roles.4": [
+  "roles.5": [
+   "15aeb161",
+   "Bauleitung"
+  ],
+  "roles.6": [
    "e5acb1a7",
    "Qualitätskontrolle"
   ],

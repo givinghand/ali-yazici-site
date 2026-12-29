@@ -17,10 +17,12 @@
     "lang": "tr",
     "title": "İnşaat Mühendisi",
     "roles": [
-      "Saha Operasyonları Süpervizörü",
-      "Şantiye Şefi",
+      "Maliyet Analizi ve Kontrolü",
+      "Değer Mühendisliği",
       "İhale ve Teklif",
+      "Teknik Ofis",
       "Planlama ve Hakediş",
+      "Şantiye Yönetimi",
       "Kalite Kontrol"
     ],
     "tagline": "2021'den bu yana Türkiye, Katar ve Yeni Zelanda'da saha yönetimi, kalite kontrol ve hakediş işlerinde çalışan inşaat mühendisi.",
@@ -937,10 +939,12 @@
     "lang": "en",
     "title": "Civil Engineer",
     "roles": [
-      "Site Operations Supervisor",
-      "Site Manager",
+      "Cost Analysis & Control",
+      "Value Engineering",
       "Tendering & Estimating",
+      "Technical Office",
       "Planning & Progress Payments",
+      "Site Management",
       "Quality Control"
     ],
     "tagline": "Civil engineer with site management and project controls experience in Türkiye, Qatar and New Zealand since 2021.",

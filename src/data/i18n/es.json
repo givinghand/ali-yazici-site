@@ -4258,22 +4258,30 @@
    "Ingeniero civil"
   ],
   "roles.0": [
-   "54596d36",
-   "Supervisor de operaciones de obra"
+   "bf1737fd",
+   "Análisis y control de costes"
   ],
   "roles.1": [
-   "49d0c5b1",
-   "Jefe de obra"
+   "1a9a746d",
+   "Ingeniería de valor"
   ],
   "roles.2": [
    "0b5e2b68",
    "Licitaciones y presupuestos"
   ],
   "roles.3": [
+   "94ad9b58",
+   "Oficina técnica"
+  ],
+  "roles.4": [
    "a2b8a658",
    "Planificación y certificaciones"
   ],
-  "roles.4": [
+  "roles.5": [
+   "15aeb161",
+   "Gestión de obra"
+  ],
+  "roles.6": [
    "e5acb1a7",
    "Control de calidad"
   ],

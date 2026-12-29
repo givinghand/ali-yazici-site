@@ -4258,22 +4258,30 @@
    "Ingénieur civil"
   ],
   "roles.0": [
-   "54596d36",
-   "Superviseur des opérations de chantier"
+   "bf1737fd",
+   "Analyse et maîtrise des coûts"
   ],
   "roles.1": [
-   "49d0c5b1",
-   "Chef de chantier"
+   "1a9a746d",
+   "Ingénierie de la valeur"
   ],
   "roles.2": [
    "0b5e2b68",
    "Appels d’offres et chiffrage"
   ],
   "roles.3": [
+   "94ad9b58",
+   "Bureau technique"
+  ],
+  "roles.4": [
    "a2b8a658",
    "Planification et situations de travaux"
   ],
-  "roles.4": [
+  "roles.5": [
+   "15aeb161",
+   "Gestion de chantier"
+  ],
+  "roles.6": [
    "e5acb1a7",
    "Contrôle qualité"
   ],

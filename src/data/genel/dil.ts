@@ -2,9 +2,11 @@
 import { GENEL, GENEL_GRUP } from './index';
 import { ui, type Lang } from '../../i18n';
 import type { Genel, Ceviri } from './tip';
+import OTO from '../otomatik.json' with { type: 'json' };
 const DOSYA = import.meta.glob<Record<string, Record<string, Ceviri>>>('./{en,de,fr,es,ar,ru}/*.ts', { eager: true });
 const C: Record<string, Record<string, Ceviri>> = {};
 for (const [yol, m] of Object.entries(DOSYA)) Object.assign((C[yol.split('/')[1]] ||= {}), ...Object.values(m));
+for (const t of OTO.terimler as any[]) for (const d of ['en', 'de', 'fr', 'es', 'ar', 'ru']) (C[d] ||= {})[t.id] = t.dil[d] as Ceviri;
 // "What is a …?" kalıbında belirsizlik eki almayan İngilizce adlar
 const EKSIZ = /concrete|cement|investigation|grouting|liquefaction|drainage|grading|segregation|hydration|durability|formwork|rebar|mesh|strength|ductility|analysis|irregularity|capacity|elasticity|load$/i;
 const soru = (ad: string, lang: Lang) => {

@@ -11,7 +11,8 @@ const GC = (process.env.GOATCOUNTER || '').trim().toLowerCase();
 if (GC && !/^[a-z0-9-]{2,40}$/.test(GC)) throw new Error('GOATCOUNTER geçersiz: yalnızca hesap kodu girin');
 const GC_HOST = GC ? `https://${GC}.goatcounter.com` : '';
 // Yalnızca yönlendirme yapan (noindex) sayfalar site haritasına girmez
-const OLD_EN = [...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'([a-z0-9-]+)': '([a-z0-9-]+)'/g)].filter((m) => m[1] !== m[2]).map((m) => `/en/posts/${m[1]}/`);
+const OLD_EN = [...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'([a-z0-9-]+)': '([a-z0-9-]+)'/g)].filter((m) => m[1] !== m[2]).map((m) => `/en/posts/${m[1]}/`)
+  .concat(JSON.parse(fs.readFileSync('./src/data/otomatik.json', 'utf8')).yazilar.filter((y) => y.slug !== y.en).map((y) => `/en/posts/${y.slug}/`));
 // Yönlendirme sayfaları (Redirect bileşeni kullanan statik dosyalar): dosya adı adresin son parçasıdır
 const REDIR_SLUGS = [...new Set(fs.globSync ? fs.globSync('src/pages/**/*.astro').filter((f) => !/\[/.test(f.split('/').pop()) && fs.readFileSync(f, 'utf8').includes('<Redirect')).map((f) => '/' + f.split('/').pop().replace('.astro', '') + '/') : [])];
 const REDIRECTS = ['/projeler/', ...OLD_EN, ...REDIR_SLUGS];
@@ -19,6 +20,7 @@ const REDIRECTS = ['/projeler/', ...OLD_EN, ...REDIR_SLUGS];
 const ESKI_KONU_YOL = /\/(yazilar\/konu|posts\/topic)\/(teknik-ofis-proje-yonetimi|technical-office-project-management|santiye|construction-site|betonarme|reinforced-concrete|celik-yapi|steel-structures|asrs|konut|residential|endustriyel|industrial)\/$/;
 // Site haritasında yazıların son değişiklik tarihi (updated, yoksa date): arama motorları güncellenen sayfayı önce tarar
 const EN_MAP = Object.fromEntries([...fs.readFileSync('./src/data/enslugs.ts', 'utf8').matchAll(/'([a-z0-9-]+)': '([a-z0-9-]+)'/g)].map((m) => [m[1], m[2]]));
+for (const y of JSON.parse(fs.readFileSync('./src/data/otomatik.json', 'utf8')).yazilar) EN_MAP[y.slug] = y.en;
 const LASTMOD = {};
 // Dil karşılıkları derlenen sayfanın kendi hreflang etiketlerinden okunur; site haritası ile sayfa hep aynı kalır
 const dilKarsiliklari = (url) => {

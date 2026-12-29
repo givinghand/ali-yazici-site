@@ -1,0 +1,60 @@
+# Sitede olmayan ve aranan konuları bulup 7 dilde yazar. Yazı haftada en çok 5, sözlük terimi sınırsız.
+name: Haftalık içerik
+
+on:
+  schedule:
+    # Pazartesi 07:23 Europe/Istanbul (SEO taramasından sonra)
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-seo
+  cancel-in-progress: false
+
+jobs:
+  uret:
+    if: vars.SEO_AUTOMATION_ENABLED == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm install --global @anthropic-ai/claude-code@2.1.358
+      - run: python3 -m pip install --quiet --user --break-system-packages pillow pypdf==6.21.4
+      - name: Siteyi derle (mevcut içerik)
+        run: npx astro build
+        env:
+          SITE_URL: https://alikyazici.com
+          BASE_PATH: ''
+      - name: Konuları bul, yaz ve denetle
+        id: uret
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GSC_CREDENTIALS_JSON: ${{ secrets.GSC_CREDENTIALS_JSON }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
+        run: node scripts/icerik/run.mjs uret
+      - name: İçerik ve hesap testleri
+        if: steps.uret.outputs.changed == 'true'
+        run: npm test
+      - name: Yayın öncesi derleme ve site denetimi
+        if: steps.uret.outputs.changed == 'true'
+        run: npm run build
+        env:
+          SITE_URL: https://alikyazici.com
+          BASE_PATH: ''
+      - name: Kaydet
+        if: steps.uret.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/icerik/run.mjs commit

@@ -1,3 +1,4 @@
+import OTO from './otomatik.json' with { type: 'json' };
 // Sözlüğün konu ağacı: ana konu → alt konu → terimler. Konu adları yazılarla ortaktır (kategoriler.ts);
 // yalnız sözlükte olan konular burada eklenir. Bir terim birden çok alt konuda durabilir.
 // 'malzeme' alt konularının ayrı sayfası vardır (/sozluk/yapi-malzemeleri/<ad>, metni malzeme/ klasöründe).
@@ -74,6 +75,8 @@ export const SOZLUK: SozlukKonu[] = [
     a('proje', 'Proje, tadilat', 'Design, alterations', 'vaziyet-plani uygulama-ve-kesin-proje brut-net-metrekare toplam-insaat-alani mimari-tadilat-projesi tadilat-izni ev-tadilati kentsel-donusum avan-proje'),
   ] },
 ];
+// Haftalık içerik üretiminin eklediği terimler kendi alt konusuna yerleşir
+for (const t of OTO.terimler as { id: string; konu: string }[]) { const [k, x] = t.konu.split('/'); SOZLUK.find((y) => y.id === k)?.alt.find((y) => y.id === x)?.t.push(t.id); }
 // Malzemelerin asıl yeri malzeme grubudur; öbür terimlerin asıl yeri ilk yazıldığı alt konudur
 const SIRA = [...SOZLUK].sort((x, y) => +(y.id === 'malzeme') - +(x.id === 'malzeme'));
 export const terimYeri = (id: string) => {

@@ -110,3 +110,13 @@ Girişler `scripts/seo/run.mjs collect`, öneri doğrulaması `apply`, testlerde
 - [Search Console API yetkilendirmesi](https://developers.google.com/webmaster-tools/v1/how-tos/authorizing)
 - [Search Console kullanıcı ve izinleri](https://support.google.com/webmasters/answer/7687615)
 - [GitHub: GITHUB_TOKEN ile başka iş akışlarını tetikleme](https://docs.github.com/en/actions/how-tos/writing-workflows/choosing-when-your-workflow-runs/triggering-a-workflow)
+
+## Haftalık içerik (yeni sayfalar)
+
+`.github/workflows/icerik.yml`, pazartesi yaklaşık 07:23 Türkiye saati.
+
+- Konu kaynakları: Search Console'da karşılığı zayıf aramalar, Google arama kutusu tamamlamaları (resmi olmayan servis) ve mevcut konu haritasındaki boşluklar.
+- Yazı haftada en çok 5; sözlük teriminde sınır yok (bir planda en çok 100). Her biri 7 dilde ve çizimiyle eklenir.
+- Her öğe yayından önce ayrı bir denetim isteğinden geçer; elenenler `scripts/icerik/state.json` içinde tutulur ve yeniden önerilmez.
+- Sayfalar insan onayı olmadan yayımlanır. Bir terimi ya da yazıyı kaldırmak için o haftanın `İçerik:` commit'i geri alınır.
+- Claude aboneliğinin kotasını kullanır. Kota ya da süre dolarsa biten içerik yayımlanır, kalanı sonraki hafta yeniden değerlendirilir.

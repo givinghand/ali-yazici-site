@@ -1,3 +1,4 @@
+import OTO from './otomatik.json' with { type: 'json' };
 // Yazı kategorileri. 2 ana başlık vardır: Proje Yönetimi ve Şantiye Yönetimi. Her yazı bunların bir alt konusuna yerleşir;
 // gerekirse ikinci ana başlıkta da listelenir. Ara başlık (ince işler gibi) ve yapı türü süzgeci kullanılmaz.
 // Adlar en çok 2 kelimedir. Yazısı olmayan alt konu sitede görünmez; ilk yazı eklenince kendiliğinden çıkar.
@@ -116,4 +117,5 @@ export const YERLER: Record<string, string[]> = {
   'mantolama-nasil-yapilir': ['santiye/yalitim'],
   'endustriyel-zemin-betonu': ['santiye/betonarme'],
   'daire-teslim-alirken-kontrol-listesi': ['santiye/kalite'],
+  ...Object.fromEntries((OTO.yazilar as { slug: string; yer: string }[]).map((y) => [y.slug, [y.yer]])),
 };

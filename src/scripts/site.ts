@@ -12,6 +12,7 @@ import { kontrol } from './kontrol';
 import { listen } from './listen';
 import { approach, tlFollow } from './homefx';
 import { landing } from './landing';
+import { kaya } from './kaya';
 import { kayit, puan } from '../lib/ara';
 import { vurgula } from './vurgula';
 import { acilir } from './acilir';
@@ -391,7 +392,7 @@ async function init() {
   document.documentElement.classList.add('js');
   const steps: (() => void)[] = [
     () => { const cv = document.getElementById('hero-cv') as HTMLCanvasElement | null; if (cv) cleanups.push(hero(cv)); },
-    () => cleanups.push(landing()),
+    () => cleanups.push(landing(), kaya()),
     intro, ambient, autoReveal, () => cleanups.push(sectionGates()),
     () => cleanups.push(stage(), flyStage()),
     () => cleanups.push(edu(), certs(), split(), marquee()),

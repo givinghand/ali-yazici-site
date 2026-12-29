@@ -3988,7 +3988,6 @@
   "Topics I can help with": "Themen, bei denen ich unterstütze",
   "Projects I have worked on": "Projekte, an denen ich gearbeitet habe",
   "Send an email": "E-Mail schreiben",
-  "Related on this site": "Dazu auf dieser Website",
   "Post": "Beitrag",
   "Template": "Vorlage",
   "How does the work proceed?": "Wie läuft die Arbeit ab?",
@@ -4250,7 +4249,9 @@
   "Dimensions of measured work. Keep earlier rows and add the new payment’s rows below.": "Maße der aufgemessenen Arbeiten. Alte Zeilen behalten, die der neuen Rechnung darunter einfügen.",
   "Total percentage reached at each payment for lump-sum items.": "Erreichter Gesamtprozentsatz der Pauschalpositionen je Rechnung.",
   "Work groups, items, quantities and rates. Entered once at the start.": "Gewerke, Positionen, Mengen und Preise. Einmal zu Beginn eingetragen.",
-  "Total of the variation in payments, previous and this payment, and receipts.": "Summe des Nachtrags in den Rechnungen, bisher und in dieser Rechnung, und die Zahlungseingänge."
+  "Total of the variation in payments, previous and this payment, and receipts.": "Summe des Nachtrags in den Rechnungen, bisher und in dieser Rechnung, und die Zahlungseingänge.",
+  "Where does the name AKY come from?": "Woher kommt der Name AKY?",
+  "AKY stands for my initials, Ali Kasım Yazıcı. It also stands for red rock: solid ground that carries load and does not move. The cost, contract and schedule of a project should rest on ground like that.": "AKY sind meine Initialen: Ali Kasım Yazıcı. Der Name steht auch für roten Fels: tragfähigen Grund, der nicht nachgibt. Auf solchem Grund sollten auch Kosten, Vertrag und Terminplan eines Projekts stehen."
  },
  "cv": {
   "title": [

@@ -3989,7 +3989,6 @@
   "Topics I can help with": "موضوعات يمكنني المساعدة فيها",
   "Projects I have worked on": "مشاريع عملت فيها",
   "Send an email": "أرسل بريدًا إلكترونيًا",
-  "Related on this site": "مواد ذات صلة في الموقع",
   "Post": "مقال",
   "Template": "قالب",
   "How does the work proceed?": "كيف يسير العمل؟",
@@ -4251,7 +4250,9 @@
   "Dimensions of measured work. Keep earlier rows and add the new payment’s rows below.": "أبعاد الأعمال المقيسة. احتفظ بالأسطر السابقة وأضف أسطر المستخلص الجديد تحتها.",
   "Total percentage reached at each payment for lump-sum items.": "النسبة الكلية المحققة عند كل مستخلص لبنود المقطوعية.",
   "Work groups, items, quantities and rates. Entered once at the start.": "مجموعات العمل والبنود والكميات والأسعار. تُدخل مرة واحدة في البداية.",
-  "Total of the variation in payments, previous and this payment, and receipts.": "مجموع العمل الإضافي في المستخلصات السابقة والحالي، والمقبوضات."
+  "Total of the variation in payments, previous and this payment, and receipts.": "مجموع العمل الإضافي في المستخلصات السابقة والحالي، والمقبوضات.",
+  "Where does the name AKY come from?": "من أين جاء اسم AKY؟",
+  "AKY stands for my initials, Ali Kasım Yazıcı. It also stands for red rock: solid ground that carries load and does not move. The cost, contract and schedule of a project should rest on ground like that.": "AKY هي الأحرف الأولى من اسمي: Ali Kasım Yazıcı. ويرمز الاسم أيضًا إلى الصخر الأحمر: أرض صلبة تحمل الثقل ولا تتحرك. وعلى أرض كهذه ينبغي أن تقوم تكلفة المشروع وعقده وبرنامجه الزمني."
  },
  "cv": {
   "title": [

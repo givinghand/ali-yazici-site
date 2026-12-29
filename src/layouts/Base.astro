@@ -30,8 +30,8 @@ import { SOZLUK } from '../data/sozluk-konu';
 import { MALZEME_YOL, yerAd } from '../lib/acilir';
 import { semaTarih } from '../lib/tarih';
 
-interface Props { title?: string; description?: string; lang?: Lang; image?: string; type?: string; darkTop?: boolean; alt?: string; bodyClass?: string }
-const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false, alt, bodyClass } = Astro.props;
+interface Props { title?: string; description?: string; lang?: Lang; image?: string; type?: string; darkTop?: boolean; alt?: string; bodyClass?: string; marka?: 'aky' }
+const { title, description, lang = 'tr', image: img, type = 'website', darkTop = false, alt, bodyClass, marka } = Astro.props;
 const GC = import.meta.env.PUBLIC_GOATCOUNTER as string;
 const t = cv[lang];
 const T = tt(lang);
@@ -62,8 +62,8 @@ const fullTitle = title ? (title.length > 44 ? title : `${title} — ${isProfile
 // Üst menü. Masaüstünde Araçlar, Yazılar ve Sözlük açılır panel taşır.
 const ab = about(lang);
 const links: [string, string, string, string?][] = [
-  [ab, T('Hakkımda', 'About'), ab],
   [href('/danismanlik', lang), T('Danışmanlık', 'Consulting'), href('/danismanlik', lang)],
+  [ab, T('Hakkımda', 'About'), ab],
   [href('/araclar', lang), T('Araçlar', 'Tools'), href('/araclar', lang), 'tools'],
   [href('/yazilar', lang), T('Yazılar', 'Posts'), href('/yazilar', lang), 'posts'],
   [href('/sozluk', lang), T('Sözlük', 'Glossary'), href('/sozluk', lang), 'sozluk'],
@@ -114,7 +114,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
   <title>{fullTitle}</title>
   <meta name="description" content={desc} />
   <meta name="author" content={FULL_NAME} />
-  <meta name="theme-color" content="#0e2c4a" />
+  <meta name="theme-color" content={marka ? '#4a0810' : '#0e2c4a'} />
   <link rel="canonical" href={canonical} />
   {LANGS.filter((x) => alts[x.code]).map((x) => <link rel="alternate" hreflang={x.code} href={absPage(alts[x.code]!)} />)}
   <link rel="alternate" hreflang="x-default" href={absPage(alts.tr!)} />
@@ -135,9 +135,11 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
   <meta name="twitter:image" content={abs(image)} />
   <meta name="twitter:image:alt" content={fullTitle} />
   <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
+  {marka ? <link rel="icon" href="/favicon-aky.svg" type="image/svg+xml" /> : <>
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96" />
+  </>}
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="preload" href={archivoUrl} as="font" type="font/woff2" crossorigin />
@@ -164,17 +166,17 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
   {GC && <script is:inline async src="https://gc.zgo.at/count.js" data-goatcounter={`https://${GC}.goatcounter.com/count`} data-goatcounter-settings='{"no_onload":true}'></script>}
   {GC && <script is:inline>document.addEventListener('astro:page-load',function(){var n=0;(function c(){var g=window.goatcounter;if(g&&g.count)g.count({path:location.pathname});else if(n++<15)setTimeout(c,400)})()})</script>}
 </head>
-<body class={bodyClass}>
+<body class={[bodyClass, marka].filter(Boolean).join(' ') || undefined}>
   <div class="amb" aria-hidden="true" transition:persist="amb"><i class="a1"></i><i class="a2"></i><i class="a3"></i><b class="amb-g"></b><b class="amb-l"></b></div>
   <a class="skip" href="#main">{T('İçeriğe geç', 'Skip to content')}</a>
   <div class="sbar" aria-hidden="true"></div>
   <header class="nav" class:list={{ 'on-bp': darkTop }}>
     <div class="wrap">
-      <a class="brand" href={hm} aria-label={`Ali K. Yazıcı — ${T('ana sayfa', 'home')}`}><b>AKY</b><span class="bt">Ali K. Yazıcı</span></a>
+      <a class="brand" href={hm} aria-label={`Ali K. Yazıcı — ${T('ana sayfa', 'home')}`}><b>AKY</b>{marka ? <span class="bt">AKY <small>{T('Danışmanlık', 'Consulting')}</small></span> : <span class="bt">Ali K. Yazıcı</span>}</a>
       <button class="menu-btn" type="button" aria-controls="ana-menu" aria-label={T('Menüyü aç', 'Open the menu')} data-ac={T('Menüyü aç', 'Open the menu')} data-kapat={T('Menüyü kapat', 'Close the menu')} aria-expanded="false"><i></i></button>
       <ul id="ana-menu">
         {links.map(([h, l, k, dd], i) => (
-          <li style={`--i:${i}`} class:list={[dd && 'has-dd']}>
+          <li style={`--i:${i}`} class:list={[dd && 'has-dd', k === href('/danismanlik', lang) && 'm-aky']}>
             <a href={h} aria-current={cur(k) ? 'page' : undefined}><small>{String(i + 1).padStart(2, '0')}</small>{l}{dd && <svg class="dd-car" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>}</a>
             {dd && <button class="dd-t" type="button" aria-expanded="false" aria-controls={`alt-${dd}`} aria-label={`${l}: ${T('alt başlıkları göster', 'show sub-items')}`}><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg></button>}
             {dd === 'tools' && (

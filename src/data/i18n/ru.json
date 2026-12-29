@@ -3989,7 +3989,6 @@
   "Topics I can help with": "С чем я могу помочь",
   "Projects I have worked on": "Проекты, в которых я работал",
   "Send an email": "Написать письмо",
-  "Related on this site": "Материалы на сайте",
   "Post": "Статья",
   "Template": "Шаблон",
   "How does the work proceed?": "Как строится работа?",
@@ -4251,7 +4250,9 @@
   "Dimensions of measured work. Keep earlier rows and add the new payment’s rows below.": "Размеры измеренных работ. Старые строки оставьте, строки нового акта добавляйте ниже.",
   "Total percentage reached at each payment for lump-sum items.": "Общий процент по паушальным позициям, достигнутый к каждому акту.",
   "Work groups, items, quantities and rates. Entered once at the start.": "Группы работ, позиции, объёмы и расценки. Вводятся один раз в начале.",
-  "Total of the variation in payments, previous and this payment, and receipts.": "Итог дополнительной работы в актах, прошлых и текущем, и поступления."
+  "Total of the variation in payments, previous and this payment, and receipts.": "Итог дополнительной работы в актах, прошлых и текущем, и поступления.",
+  "Where does the name AKY come from?": "Откуда название AKY?",
+  "AKY stands for my initials, Ali Kasım Yazıcı. It also stands for red rock: solid ground that carries load and does not move. The cost, contract and schedule of a project should rest on ground like that.": "AKY — мои инициалы: Ali Kasım Yazıcı. Название означает и красную скалу: прочное основание, которое держит нагрузку и не сдвигается. На таком основании должны стоять стоимость, договор и график проекта."
  },
  "cv": {
   "title": [

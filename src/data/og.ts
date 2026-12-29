@@ -1,5 +1,5 @@
 // Sayfa bazlı paylaşım görselleri (1200×630). `npm run og` bu listeyi /og/<ad>/ sayfalarından
-// public/og/<ad>.png olarak üretir; Base.astro dosya varsa kullanır, yoksa /og.png'ye düşer.
+// public/og/<ad>.png olarak üretir (Danışmanlık'ın kırmızı görselleri sayfanın kendi ekranıdır, burada yer almaz); Base.astro dosya varsa kullanır, yoksa /og.png'ye düşer.
 import { getCollection } from 'astro:content';
 import { cv, slugify } from './site';
 import { tools } from './tools';
@@ -18,8 +18,6 @@ export async function ogCards(): Promise<OgCard[]> {
     { key: 'yazilar', kicker: 'Yazılar', title: 'Saha notları ve maliyet analizleri.', sub: 'Planlama, hakediş, ihale ve kalite üzerine', lang: 'tr' },
     { key: 'en-posts', kicker: 'Posts', title: 'Site notes and cost analysis.', sub: 'On planning, progress payments, tendering and quality', lang: 'en' },
     { key: 'en', kicker: 'alikyazici.com', title: 'Calculate. Learn. Apply.', sub: 'Free calculators, practical posts, Excel templates and technical papers on construction cost and site management', lang: 'en' },
-    { key: 'danismanlik', kicker: 'Danışmanlık', title: 'İnşaat projelerinde danışmanlık.', sub: 'Teklif, metraj, hakediş, iş programı, taşeron sözleşmesi ve otomatik depo', lang: 'tr' },
-    { key: 'en-consulting', kicker: 'Consulting', title: 'Consulting for construction projects.', sub: 'Bids, take-off, progress payments, scheduling, subcontracts and automated warehouses', lang: 'en' },
     { key: 'sozluk', kicker: 'Sözlük', title: 'İnşaat sözlüğü.', sub: `Temelden iskâna ${TUM.length} terim: tanım, çizim, örnek ve şantiyeden püf noktası`, lang: 'tr' },
     { key: 'en-glossary', kicker: 'Glossary', title: 'Construction glossary.', sub: `${TUM.length} terms from foundation to occupancy permit: meaning, drawing, example and site tip`, lang: 'en' },
     { key: 'sablonlar', kicker: 'Şablonlar', title: 'Ücretsiz inşaat Excel şablonları.', sub: 'Hakediş, günlük rapor, döküm kontrolü, nakit akışı, EVM, ek iş, RFI', lang: 'tr' },

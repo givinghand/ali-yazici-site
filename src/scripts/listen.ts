@@ -170,10 +170,19 @@ export function listen(): Clean {
     const w = chunks.slice(k).reduce((n, c) => n + c.t.split(/\s+/).length, 0);
     return Math.max(1, Math.round(w / (WPM * rate)));
   };
+  // Dinlerken çubuk ekranın altına taşınır; yazıdaki yerini boş kutu tutar (sayfa kaymaz). body'ye taşınır,
+  // çünkü camlı ya da dönüşümlü bir üst kutunun içinde "fixed" ekrana göre durmaz.
+  const yer = document.createElement('div');
+  const tasi = (alta: boolean) => {
+    const odak = box.contains(document.activeElement) ? (document.activeElement as HTMLElement) : null;
+    if (alta) { const c = getComputedStyle(box); yer.style.height = `${box.offsetHeight}px`; yer.style.marginBottom = c.marginBottom; box.before(yer); document.body.append(box); }
+    else if (yer.isConnected) yer.replaceWith(box);
+    odak?.focus({ preventScroll: true });
+  };
   let acik = false;
   const ui = () => {
+    if (acik !== (state !== 'idle')) { acik = !acik; tasi(acik); }
     box.classList.toggle('on', state !== 'idle');
-    if (acik !== (state !== 'idle')) { acik = !acik; document.dispatchEvent(new Event('dinleme')); }
     box.classList.toggle('playing', state === 'play');
     document.documentElement.classList.toggle('listen-on', state !== 'idle');
     const l = state === 'play' ? play.dataset.lPause : state === 'pause' ? play.dataset.lResume : play.dataset.lPlay;
@@ -198,7 +207,7 @@ export function listen(): Clean {
     if (kapali) (kapali as HTMLDetailsElement).open = true;
     if (Date.now() - lastUser < 5000) return;
     const r = el.getBoundingClientRect();
-    if (r.top < 150 || r.bottom > innerHeight - 40) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    if (r.top < 150 || r.bottom > innerHeight - 110) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   };
   // Okunan parçada kalınan yer (ses motoru sözcük olayı veriyorsa): devam ederken baş tarafı yinelenmez
   let off = 0, errK = -1, sessiz = 0;
@@ -362,6 +371,7 @@ export function listen(): Clean {
 
   return () => {
     onLeave();
+    tasi(false);
     document.removeEventListener('click', onBlock);
     document.removeEventListener('keydown', onKey);
     removeEventListener('wheel', onUser);

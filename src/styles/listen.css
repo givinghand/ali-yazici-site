@@ -1,18 +1,15 @@
 /* ==========================================================================
    Sesli dinleme çubuğu (components/Listen.astro, scripts/listen.ts).
-   Yazının başında akışta durur; dinleme başlayınca bölüm şeridinin altına tek dar satır olarak yapışır.
+   Yazının başında akışta durur; dinleme başlayınca ekranın altında yüzen oynatıcıya dönüşür.
    Okunan paragraf işaretlenir.
    Makale teması (body.paper) siyah-beyaz ve köşesiz alır.
    ========================================================================== */
 .listen { position: relative; z-index: 40; margin-bottom: 26px }
-.listen.on { position: sticky; top: 72px }
-/* İçindekiler şeridi açıkken onun altına iner */
-.sub-on .listen.on { top: 122px }
 .listen[hidden] { display: none }
 .ls-bar { display: flex; align-items: center; gap: 14px; padding: 7px 10px 7px 7px; border: 1px solid var(--rule); border-radius: 999px;
   background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3);
   box-shadow: 0 14px 34px -26px rgba(0, 0, 0, .55); transition: border-color .3s, box-shadow .4s }
-.listen.on .ls-bar { border-color: color-mix(in srgb, var(--acc) 55%, var(--rule)); box-shadow: 0 18px 40px -24px rgba(0, 0, 0, .6) }
+
 .listen button { display: inline-grid; place-items: center; border: 0; background: none; color: inherit; cursor: pointer; font: inherit; padding: 0 }
 .listen button:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px }
 .listen button:disabled { opacity: .35; cursor: default }
@@ -44,14 +41,25 @@
 
 .listen.done .ls-bar { animation: ls-done .9s var(--ease) }
 @keyframes ls-done { 40% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--acc) 35%, transparent) } }
-/* Dinlerken: tek satır, 44 px */
-.listen.on .ls-bar { padding: 1px 6px 1px 3px; gap: 8px; background: var(--paper); backdrop-filter: none; -webkit-backdrop-filter: none }
-.listen.on .ls-play { width: 36px; height: 36px }
-.listen.on .ls-play svg { width: 17px; height: 17px }
-.listen.on .ls-main { gap: 4px }
-.listen.on .ls-lbl { font-size: 13.5px }
-.listen.on :is(.ls-step, .ls-stop) { width: 32px; height: 40px }
+/* Dinlerken çubuk yazıdan ayrılıp ekranın altında yüzen koyu bir oynatıcı olur (listen.ts onu body'ye taşır):
+   üstteki menü ve içindekiler şeridiyle hiç kesişmez */
+.listen.on { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 70; width: min(640px, calc(100vw - 24px)); max-width: none; margin: 0;
+  --ink: #eef5fb; --ink-2: #a8bdd0; --rule: rgba(190, 220, 245, .18); animation: ls-gel .45s var(--ease) }
+@keyframes ls-gel { from { opacity: 0; transform: translate(-50%, 18px) } }
+.listen.on .ls-bar { padding: 8px 10px 8px 8px; gap: 12px; color: var(--ink); background: linear-gradient(180deg, #132c45, #0b1d30); border: 1px solid var(--rule); backdrop-filter: none; -webkit-backdrop-filter: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07), 0 2px 6px rgba(3, 12, 22, .22), 0 22px 48px -18px rgba(3, 12, 22, .6) }
+.listen.on .ls-play { width: 44px; height: 44px }
+.listen.on .ls-main { gap: 8px }
+.listen.on .ls-lbl { font-size: 14px }
+.listen.on .ls-track { background: rgba(190, 220, 245, .16) }
+.listen.on .ls-track i { background: #5fe0d3 }
+.listen.on :is(.ls-step, .ls-stop) { width: 36px; height: 40px }
+.listen.on .ls-note { margin: 6px 0 0; padding: 6px 14px; border-radius: 999px; background: #0b1d30; color: var(--ink-2); text-align: center }
 .listen.playing.on .ls-play::after { content: none }
+/* Alttaki diğer yüzen öğeler oynatıcının üstüne çıkar */
+html.listen-on .totop { bottom: 96px }
+html.listen-on :is(.oner, .rtoast) { bottom: 96px }
+@media (max-width: 900px) { html.listen-on .totop { bottom: 92px } }
 .listen .ls-stop[hidden] { display: none }
 .ls-note { margin: 8px 18px 0; font: 400 12.5px/1.4 var(--body); color: var(--ink-2) }
 
@@ -63,25 +71,27 @@
 
 @media (max-width: 700px) {
   .listen { margin-bottom: 20px }
-  .listen.on { top: 70px }
-  .sub-on .listen.on { top: 118px }
   .ls-bar { gap: 10px; padding: 6px 8px 6px 6px }
   .ls-play { width: 40px; height: 40px }
   .ls-step { width: 32px; height: 32px }
   .ls-lbl { font-size: 13.5px; white-space: normal }
+  .listen.on { width: calc(100vw - 16px); bottom: max(8px, env(safe-area-inset-bottom)) }
+  .listen.on .ls-bar { gap: 8px; padding: 7px 6px 7px 7px }
   .listen.on .ls-time { display: none }
-.listen.on .ls-lbl { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2 }
+  .listen.on .ls-lbl { display: block; white-space: nowrap }
+  .listen.on :is(.ls-step, .ls-stop) { width: 30px }
+  .listen.on .ls-rate { min-width: 40px; padding: 0 6px !important }
 }
 @media (prefers-reduced-motion: reduce) { .listen.playing .ls-play::after { animation: none } }
 
 /* Makale teması */
-body.paper .ls-bar { border-radius: 0; border-color: var(--ink); background: color-mix(in srgb, var(--paper) 94%, transparent); box-shadow: none }
-body.paper .ls-play { background: var(--ink) !important; color: var(--paper) !important }
-body.paper .listen.playing .ls-play::after { border-color: var(--ink) }
+body.paper .listen:not(.on) .ls-bar { border-radius: 0; border-color: var(--ink); background: color-mix(in srgb, var(--paper) 94%, transparent); box-shadow: none }
+body.paper .listen:not(.on) .ls-play { background: var(--ink) !important; color: var(--paper) !important }
+body.paper .listen.playing:not(.on) .ls-play::after { border-color: var(--ink) }
 body.paper .ls-lbl { font-family: var(--serif) ; font-size: 16px; font-weight: 700 }
 body.paper .ls-t, body.paper .ls-rate { font-family: var(--serif) !important }
 body.paper .ls-rate { border-radius: 0 !important; border-color: var(--ink) !important }
-body.paper .ls-track i { background: var(--ink) }
+body.paper .listen:not(.on) .ls-track i { background: var(--ink) }
 body.paper .ls-now { background-color: color-mix(in srgb, var(--ink) 8%, transparent) !important; box-shadow: -10px 0 0 color-mix(in srgb, var(--ink) 8%, transparent), 10px 0 0 color-mix(in srgb, var(--ink) 8%, transparent), inset 3px 0 0 var(--ink); border-radius: 0 }
 
 /* Sayfa başlığında (pafta üstünde) "Sesli dinle" */

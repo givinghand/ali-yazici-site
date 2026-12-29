@@ -169,9 +169,9 @@ export function subnav(): Clean {
     };
   };
   const res = bar.querySelector<HTMLAnchorElement>('.sn-res');
-  // Üstte duran çubukların toplam yüksekliği: menü, bu şerit ve oynuyorsa dinleme satırı.
+  // Üstte duran çubukların toplam yüksekliği: menü ve bu şerit.
   // Başlıkların scroll-margin-top değeri de aynı sayıdan gelir (pages.css → --ust).
-  const ustler = () => (nav?.offsetHeight || 68) + bar.offsetHeight + (document.querySelector<HTMLElement>('.listen.on')?.offsetHeight || 0);
+  const ustler = () => (nav?.offsetHeight || 68) + bar.offsetHeight;
   const ustYaz = () => root.style.setProperty('--ust', `${ustler()}px`);
   ustYaz();
   const git = (el: HTMLElement) => {
@@ -208,10 +208,9 @@ export function subnav(): Clean {
   const off = kaydirinca(f, false);
   const rs = () => { iste(f); place(); ustYaz(); };
   addEventListener('resize', rs);
-  document.addEventListener('dinleme', ustYaz);
   const boy = new ResizeObserver(() => iste(f));
   boy.observe(document.getElementById('main')!);
-  return () => { off(); boy.disconnect(); removeEventListener('resize', rs); document.removeEventListener('dinleme', ustYaz); bar.remove(); root.classList.remove('has-sub', 'sub-on'); root.style.removeProperty('--ust'); };
+  return () => { off(); boy.disconnect(); removeEventListener('resize', rs); bar.remove(); root.classList.remove('has-sub', 'sub-on'); root.style.removeProperty('--ust'); };
 }
 
 // ------------------------------------------------------------------ filtrelerde kayan seçim hapı

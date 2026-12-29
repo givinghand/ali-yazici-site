@@ -13,8 +13,8 @@ Gündüz 18, akşam 10 kalıpçı çalıştı. 4 kişi her 2 vardiyada da çalı
 Bugünkü vardiya, imalat ve bekleme kayıtları 3 ay sonra bir hakediş ya da süre talebinde yeniden açılır: O gün sahada kaç kişi vardı, beton neden gecikti, revizyon projesi ne zaman geldi? Geçen salı öğle yemeğinde ne yediğinizi hatırlıyor musunuz? 3 ay önceki bir salı günü sahada kaç kişi olduğunu da kimse hatırlamaz.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Akşam “trafik vardı” diye not alırsanız bir ay sonra hangi yolda, kaç dakika kaybettiğinizi hatırlamazsınız. Şantiyede “vinç bekledi” kaydı da tek başına aynı ölçüde eksiktir. Saat, etkilenen ekip, bekleyen imalat ve alınan önlem o gün yazılırsa kayıt sonradan işe yarar.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Akşam “trafik vardı” diye not alırsanız bir ay sonra hangi yolda, kaç dakika kaybettiğinizi hatırlamazsınız. Şantiyede “vinç bekledi” kaydı da tek başına aynı ölçüde eksiktir.</p>
 </aside>
 
 ## Günlük rapor neden önemli?

@@ -15,8 +15,8 @@ Bir tencere yemek yapacaksınız, malzeme paranızın %60’ı gitti. Soğan do�
 Bu hesaba **kazanılmış değer yöntemi** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)) denir.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Bir kitabın yarı parasını ödemiş olmanız yarısını okuduğunuzu göstermez. Projede de bütçenin yarısını harcamak işin yarısının bittiği anlamına gelmez. Planlanan iş, gerçekten tamamlanan iş ve harcanan para aynı tarihte yan yana konunca EVM’nin gösterdiği fark anlaşılır.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Bir kitabın yarı parasını ödemiş olmanız yarısını okuduğunuzu göstermez. Projede de bütçenin yarısını harcamak işin yarısının bittiği anlamına gelmez.</p>
 </aside>
 
 ## 3 temel büyüklük

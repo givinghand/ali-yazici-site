@@ -13,8 +13,8 @@ Mayıs imalatı haziranda onaylandı. Tahsilat temmuzdaysa hangi raporda hangi a
 3 ay da doğrudur, çünkü 3 rapor 3 ayrı olayı anlatır. Karışıklık, hepsi “mayıs hakedişi” diye anıldığında başlar. Aşağıdaki sözleşmeler, tarihler ve tutarlar temsilîdir; tutarlar KDV hariçtir. Düğünün, nikâhın ve balayının tarihi ayrıdır; “ne zaman evlendiniz?” diye sorana hangisini söylediğinizi belirtmeniz gerekir.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Maaşınız ayın yirmisinde yatacakken kira ayın beşinde ödenecekse ay sonunda artıda olmanız o on beş günü finanse etmez. Şantiyede de hakedişin onay tarihi ile paranın hesaba geçtiği tarih farklı olabilir. Taşeron ve malzeme ödemelerini gerçek tahsilat gününe karşı koymadan nakit açığını göremezsiniz.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Maaşınız ayın yirmisinde yatacakken kira ayın beşinde ödenecekse ay sonunda artıda olmanız o on beş günü finanse etmez. Şantiyede de hakedişin onay tarihi ile paranın hesaba geçtiği tarih farklı olabilir.</p>
 </aside>
 
 ## Tek satırda 6 tarih

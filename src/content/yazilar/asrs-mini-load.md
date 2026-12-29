@@ -8,11 +8,15 @@ updated: 2026-12-29
 tags: [AS/RS, mini-load, depo, sipariş-toplama, raf-sistemleri]
 ---
 
-Bir vida kutusu için paletin tamamını indirmek gerekmez. Küçük parçalar kasada saklanır, sipariş gelince yalnız o kasa operatörün önüne gelir. Mini-load bu işi yapar: palet deposunun makinesi, rafı ve koridoru küçülür, hareketi hızlanır. Eczacı reçetenizi alınca dolabın tamamını tezgâha yığmaz, ilgili çekmeceyi çeker. Burada çekmeceyi çeken makinedir.
+Bir vida kutusu için paletin tamamını indirmek gerekmez. Küçük parçalar kasada saklanır, sipariş gelince yalnız o kasa operatörün önüne gelir. Mini-load bu işi yapar: palet deposunun makinesi, rafı ve koridoru küçülür, hareketi hızlanır.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Eczacı bir kutu ilaç için dolabın tamamını tezgâha yığmaz; ilgili çekmeceyi çeker. Mini-load’da o çekmeceyi makine getirir.</p>
+</aside>
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Evde bir vida ararken kilerdeki bütün kutuları tek tek açtığınız anı düşünün. Kutuları etiketleyip sık kullanılan parçaları erişilebilir çekmeceye koyarsanız arama süresi kısalır. Mini-load sisteminde de küçük parçanın doğru kasa içinde tanımlanması, otomatik taşımanın hızını gerçekten işe dönüştürür.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Evde bir vida ararken kilerdeki bütün kutuları tek tek açtığınız anı düşünün. Kutuları etiketleyip sık kullanılan parçaları erişilebilir çekmeceye koyarsanız arama süresi kısalır.</p>
 </aside>
 
 ## Sistem nasıl çalışır?
@@ -24,7 +28,7 @@ Bir vida kutusu için paletin tamamını indirmek gerekmez. Küçük parçalar k
 3. Kasa toplama istasyonuna gelir, operatör gereken adedi alır.
 4. Kalan ürünle kasa rafa döner.
 
-Operatör rafların arasında yürümez. Paletli depoda ölçü saatlik palet hareketiyken burada saatte kaç kasanın istasyona geldiğidir. Lokantada garsonun mutfağa gidip gelmesiyle, tabağın bant üzerinde önünüze gelmesi arasındaki fark budur.
+Operatör rafların arasında yürümez. Paletli depoda ölçü saatlik palet hareketiyken burada saatte kaç kasanın istasyona geldiğidir.
 
 ## Modülün ölçüleri
 

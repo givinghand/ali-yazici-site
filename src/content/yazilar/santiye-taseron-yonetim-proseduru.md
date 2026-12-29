@@ -15,8 +15,8 @@ Taşeron yönetimi, aslında elinizde doğru zamanda oynayacağınız birkaç ko
 Aşağıdaki örnek düzen, sözleşme hazırlığından kesin hesap ve teminat iadesine kadar bütün aşamaları ve onaylı alt taşeronları kapsar.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Eve çağırdığınız tamirciye “şurayı düzelt” deyip hangi parçayı, ne zamana kadar yapacağını söylemezseniz ertesi gün aynı sorunu konuşursunuz. Taşeronla da sözlü uyarı yerine konum, eksik iş, sorumlu ve son tarih yazılır. Yeniden kontrol kaydı tutulunca işin gerçekten kapanıp kapanmadığı görülür.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Eve çağırdığınız tamirciye “şurayı düzelt” deyip hangi parçayı, ne zamana kadar yapacağını söylemezseniz ertesi gün aynı sorunu konuşursunuz. Taşeronla da sözlü uyarı yerine konum, eksik iş, sorumlu ve son tarih yazılır.</p>
 </aside>
 
 ## Bir sayfalık özet

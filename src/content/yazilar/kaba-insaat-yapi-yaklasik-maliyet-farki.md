@@ -13,8 +13,8 @@ tags: [kaba-inşaat, yapı-yaklaşık-maliyeti, maliyet, birim-maliyet, teklif]
 2 hesap farklı kapsam ve varsayımlara dayanıyor. Sonuçları karşılaştırmadan önce kapsam tablosuna bakın.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>İki ilan da “hazır ev” diye başlasın; birinde yalnız duvarlar ayaktadır, diğerinde mutfak ve kapılar da bitmiştir. Metrekareleri aynı olsa bile fiyatlar farklı işi anlatır. Kaba yapı maliyetiyle resmî yapı yaklaşık maliyetini karşılaştırmadan önce hangi işlerin hesaba girdiğini açmak gerekir.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>İki ilan da “hazır ev” diye başlasın; birinde yalnız duvarlar ayaktadır, diğerinde mutfak ve kapılar da bitmiştir. Metrekareleri aynı olsa bile fiyatlar farklı işi anlatır.</p>
 </aside>
 
 ## Aynı bina, 2 sonuç

@@ -11,8 +11,8 @@ tags: [mantolama, ısı-yalıtımı, eps, taş-yünü, cephe]
 Mantolama binanın kabanıdır. Düğmesi eksik, omzu açık bir kaban ne kadar kalın olursa olsun üşütür. Cephede de sonucu levhanın kalınlığından önce köşeler, pencere kenarları ve birleşimler belirler.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Kışın montunuzu giyip fermuarını açık bırakırsanız kalın kumaş sizi bütünüyle korumaz. Cephede yalıtım levhası doğru kalınlıkta olsa da pencere çevresi ve denizlik birleşimi açık kalırsa soğuk ve su oradan geçer. Mantolamada düz yüzey kadar kenar ayrıntısı da tamamlanmalıdır.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Kışın montunuzu giyip fermuarını açık bırakırsanız kalın kumaş sizi bütünüyle korumaz. Cephede yalıtım levhası doğru kalınlıkta olsa da pencere çevresi ve denizlik birleşimi açık kalırsa soğuk ve su oradan geçer.</p>
 </aside>
 
 ## Hangi levha?

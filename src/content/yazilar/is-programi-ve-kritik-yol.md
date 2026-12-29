@@ -13,8 +13,8 @@ Bir katın kaba işini 6 faaliyete böldüğümüz örnekte kat 15 günde tamaml
 İş programı, bağımlılıklar ve takvimler doğru girildiğinde [gecikmenin etkisini gösterir](https://www.gao.gov/assets/d1689G.pdf). İlerleme bilgisiyle güncellenmeyen bir Gantt şemasından bu cevap okunamaz.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Yola çıkmadan önce arabanın anahtarını bulmanız gerekir; bagaja ikinci valizi daha hızlı koymak anahtar yoksa sizi erken ulaştırmaz. İş programında da her gecikme bitiş tarihini aynı şekilde etkilemez. Seramik ekibini büyütmeden önce bekleyen su yalıtımı onayının kritik yol üzerinde olup olmadığına bakarsınız.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Yola çıkmadan önce arabanın anahtarını bulmanız gerekir; bagaja ikinci valizi daha hızlı koymak anahtar yoksa sizi erken ulaştırmaz. İş programında da her gecikme bitiş tarihini aynı şekilde etkilemez.</p>
 </aside>
 
 ## 1. İş kırılım yapısı (WBS)

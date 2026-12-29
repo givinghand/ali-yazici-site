@@ -11,8 +11,8 @@ tags: [AS/RS, shuttle, mekikli-raf, depo, raf-sistemleri]
 İstif makineli depoda bir koridora tek makine girer; koridor meşgulse sıradaki palet bekler. Mekikli depoda bu iş katlara bölünür. 5 katta 5 araç aynı anda çalışabilir. Bu kez sınırı asansör koyar. Mekik sayısı artırılsa bile ortak asansörün kapasitesi bütün katların akışını sınırlayabilir.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Bir apartmanda her katta çok sayıda insanı taşıyan koridorlar olsun, ama binada yalnız bir asansör çalışsın. Koridordaki insan sayısını artırmak girişteki kuyruğu eritmez. Mekikli depoda da raf içindeki mekik sayısı kadar katlar arası taşıma kapasitesini ölçmek gerekir.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Bir apartmanda her katta çok sayıda insanı taşıyan koridorlar olsun, ama binada yalnız bir asansör çalışsın. Koridordaki insan sayısını artırmak girişteki kuyruğu eritmez.</p>
 </aside>
 
 ## Sistem nasıl çalışır?

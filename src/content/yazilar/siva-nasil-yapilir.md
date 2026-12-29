@@ -6,10 +6,10 @@ answer: "Sıva; yüzey temizlenip nemlendirilerek veya astarlanarak, ek yerleri 
 date: 2026-12-29
 tags: ["siva"]
 ---
-Sıva, duvarın üstüne giydirilen ceket gibidir: eğrilikleri örter, yüzeyi korur ve boyaya hazırlar. Ceketin düzgün durması ise altındaki hazırlığa bağlıdır. Aşağıda işi sahadaki sırasıyla, yüzey hazırlığından küre kadar anlatıyorum. Harç veya hazır sıva kullanırken karışım suyu, kat kalınlığı ve bekleme süresi için torbanın üstündeki ve ürün föyündeki değerleri esas alın.
+Sıva yüzeyi düzeltir, korur ve boyaya hazırlar. Aşağıda işi sahadaki sırasıyla, yüzey hazırlığından küre kadar anlatıyorum. Harç veya hazır sıva kullanırken karışım suyu, kat kalınlığı ve bekleme süresi için torbanın üstündeki ve ürün föyündeki değerleri esas alın.
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Evin duvarını boyamadan önce eski bir çiviyi çıkarırsınız; boyadan sonra yeni priz yeri açmak yüzeyi yeniden bozar. Sıvada da tesisat borusu ve buat yeri kapanmadan kesinleşmelidir. Ekip işe başlamadan altlık, birleşimler ve uygulama koşulları kontrol edilince aynı duvar iki kez yapılmaz.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Evin duvarını boyamadan önce eski bir çiviyi çıkarırsınız; boyadan sonra yeni priz yeri açmak yüzeyi yeniden bozar. Sıvada da tesisat borusu ve buat yeri kapanmadan kesinleşmelidir.</p>
 </aside>
 
 ## Başlamadan önce
@@ -20,9 +20,9 @@ Havayı da kontrol edin. Hazır sıvaların çoğunda uygulama sıcaklığı iç
 
 ## Yüzey hazırlığı
 
-Duvar ve beton yüzeyindeki toz, kalıp yağı, gevşek harç ve çapaklar temizlenir. Tozlu yüzeye atılan sıva, unlanmış tezgaha yapışmayan hamur gibi tutunamaz. Derin boşluklar ve tesisat kanalları önceden harçla doldurulur, dışarı taşan fazlalıklar kırılır.
+Duvar ve beton yüzeyindeki toz, kalıp yağı, gevşek harç ve çapaklar temizlenir. Tozlu yüzey, sıvanın tutunmasını engeller. Derin boşluklar ve tesisat kanalları önceden harçla doldurulur, dışarı taşan fazlalıklar kırılır.
 
-Tuğla gibi su emen yüzeyler uygulamadan önce nemlendirilir; yüzeyde su akmamalı veya parlamamalıdır. Kuru duvar, harcın suyunu sünger gibi çeker ve sıva yanar. Düz brüt betonda ise serpme (çimentolu ince harcın pütürlü biçimde atılması) veya ürüne uygun brüt beton astarı kullanılır. Gazbeton gibi yüzeylerde üreticinin önerdiği astar ve sıva seçilmelidir.
+Tuğla gibi su emen yüzeyler uygulamadan önce nemlendirilir; yüzeyde su akmamalı veya parlamamalıdır. Kuru duvar harcın suyunu hızla çeker ve sıva yanar. Düz brüt betonda ise serpme (çimentolu ince harcın pütürlü biçimde atılması) veya ürüne uygun brüt beton astarı kullanılır. Gazbeton gibi yüzeylerde üreticinin önerdiği astar ve sıva seçilmelidir.
 
 - Kolon veya kiriş ile duvarın birleştiği yere sıva filesi koyun
 - Tesisat kanallarının üstünü fileyle güçlendirin
@@ -32,7 +32,11 @@ Tuğla gibi su emen yüzeyler uygulamadan önce nemlendirilir; yüzeyde su akmam
 
 ## Anoların atılması
 
-Ano, duvarın düzgün çıkması için önceden yapılan kılavuz sıva şerididir. Trenin rayı gibi düşünün: mastar bu rayların üstünde kayar, yüzey de onların gösterdiği düzlemde oluşur. Önce duvar ip, şakül veya lazerle kontrol edilir, en çok dışarı taşan nokta bulunur. Sıva kalınlığı bu noktaya göre belirlenir.
+Ano, duvarın düzgün çıkması için önceden yapılan kılavuz sıva şerididir.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Tren ray üzerinde gider; mastar da iki ano arasında kayar, duvarın düzlemi böyle oluşur.</p>
+</aside> Önce duvar ip, şakül veya lazerle kontrol edilir, en çok dışarı taşan nokta bulunur. Sıva kalınlığı bu noktaya göre belirlenir.
 
 Duvarın üst ve alt köşelerine küçük harç veya alçı takozları (mastar noktaları) yapılır ve aynı düzleme getirilir. Aralarına ip çekilerek ara noktalar konur. Sonra alttaki ve üstteki noktalar düşey şeritlerle birleştirilir. Anolar arasındaki açıklık, kullanılacak mastarın boyundan kısa tutulur ki mastar iki şeride birden rahatça otursun. Hazır metal ano profilleri de aynı işi görür.
 
@@ -50,7 +54,7 @@ Mastardan sonra yüzey biraz çekmeye bırakılır. Parmakla bastırınca iz kal
 
 ## Kür ve kontrol
 
-Kür, çimento esaslı sıvanın sertleşirken suyunu kaybetmemesi için nemli tutulmasıdır. Yeni dikilen fidan gibi ilk günlerde susuz bırakılmamalıdır. Yüzey sertleştikten sonra püskürtme şeklinde sulanır; en az ilk 3 gün nemli tutmak yaygın ve yerinde bir uygulamadır. Sıcak ve rüzgarlı havada daha sık sulayın, gerekirse cepheyi örtüyle gölgeleyin.
+Kür, çimento esaslı sıvanın sertleşirken suyunu kaybetmemesi için nemli tutulmasıdır. İlk günlerde nemli tutulmalıdır. Yüzey sertleştikten sonra püskürtme şeklinde sulanır; en az ilk 3 gün nemli tutmak yaygın ve yerinde bir uygulamadır. Sıcak ve rüzgarlı havada daha sık sulayın, gerekirse cepheyi örtüyle gölgeleyin.
 
 Alçı sıvada durum tersidir: sulanmaz, havalandırılarak kurumaya bırakılır. Hazır sıvalarda ürün föyündeki bakım talimatı geçerlidir. Teslimden önce yüzeye mastar tutup boşluk kalıp kalmadığına bakın, köşeleri gönyeyle kontrol edin. Sapla hafifçe vurduğunuzda boş ses veren yerler, sıvanın duvardan ayrıldığını gösterir; bu kısımlar sökülüp yeniden yapılmalıdır.
 

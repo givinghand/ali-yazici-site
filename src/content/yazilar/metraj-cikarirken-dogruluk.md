@@ -10,11 +10,11 @@ tags: [metraj, teknik-ofis, keşif, hakediş]
 
 Aynı duvarı 2 kişi ölçtü: biri yüksekliği 2,80 m, öbürü 2,79 m aldı. 6,00 m’lik duvarda bu 1 cm’lik fark, brüt alanı 16,80 yerine 16,74 m² yapar. Kapı boşluğunu düşmeden önce proje revizyonunu ve alınan boyu karşılaştırın. Net miktardaki farkı ancak 2 ölçüm de aynı kurala dayanıyorsa yorumlayabilirsiniz.
 
-Teklif, sipariş ve hakediş miktarları aynı projeye dayanabilir. Projedeki bir ölçü hatası düzeltilmezse siparişe ve hakedişe de yansır; bu yüzden aşağıdaki kontroller miktar çıkarılırken yapılır. Terzi mezurayı bir kere yanlış tutarsa yalnız kol kısa olmaz; kumaş da yanlış alınmış, para da yanlış ödenmiştir.
+Teklif, sipariş ve hakediş miktarları aynı projeye dayanabilir. Projedeki bir ölçü hatası düzeltilmezse siparişe ve hakedişe de yansır; bu yüzden aşağıdaki kontroller miktar çıkarılırken yapılır.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Terziye iki santimetre kısa ölçü verdiğinizde kumaşı kestikten sonra o farkı eklemek kolay olmaz. Metrajda da küçük bir uzunluk farkı yüzlerce tekrarda büyür. Önce hangi projenin güncel olduğunu, sonra hangi boşluğun düşüleceğini kontrol etmek sayıdan önce ölçünün kaynağını doğrular.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Terzi mezurayı iki santimetre kısa tutarsa yalnız kol kısa çıkmaz; kumaş da eksik alınır, ödeme de şaşar.</p>
 </aside>
 
 ## 1. Önce poz listesi
@@ -27,7 +27,11 @@ Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi ku
 
 ## 3. Metraj cetveli düzeni
 
-İyi bir metraj cetvelinde her satır izlenebilir olmalı: **proje no, aks/kat, açıklama, adet × boyutlar, miktar**. Yalnızca "Toplam 1.240 m³" yazan bir tablo kontrol edilemez. Kat ve blok bazlı ara toplamlar, hem iş programına hem hakedişe doğrudan taşınabilir. Restoran hesabında yalnız toplam yazsaydı öder miydiniz? Önce kaç çorba, kaç kebap yazılmış ona bakarsınız.
+İyi bir metraj cetvelinde her satır izlenebilir olmalı: **proje no, aks/kat, açıklama, adet × boyutlar, miktar**. Yalnızca "Toplam 1.240 m³" yazan bir tablo kontrol edilemez. Kat ve blok bazlı ara toplamlar, hem iş programına hem hakedişe doğrudan taşınabilir.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Restoran hesabında yalnız toplam yazsaydı öder miydiniz? Önce kaç çorba, kaç kebap yazılmış ona bakarsınız.</p>
+</aside>
 
 ### Kapı boşluklu bir duvar
 
@@ -62,7 +66,7 @@ Proje revize olduğunda metrajın hangi kısmının etkilendiği kayda geçmeli.
 
 ## 6. 2. göz
 
-Kritik kalemlerde metrajı çıkaran ile kontrol eden farklı kişi olmalı. Kontrol, sonucu tekrar hesaplamak değil, **örnekleme** yaparak birkaç satırı projeden doğrulamak ve oranlara bakmaktır. Kendi yazdığınız mesajdaki harf hatasını siz göremezsiniz, karşınızdaki ilk saniyede görür.
+Kritik kalemlerde metrajı çıkaran ile kontrol eden farklı kişi olmalı. Kontrol, sonucu tekrar hesaplamak değil, **örnekleme** yaparak birkaç satırı projeden doğrulamak ve oranlara bakmaktır.
 
 ## Metraj kontrol listesi
 

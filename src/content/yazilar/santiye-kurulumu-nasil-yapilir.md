@@ -13,8 +13,8 @@ tags: [şantiye-kurulumu, mobilizasyon, şantiye-yönetimi, yerleşim-planı]
 İyi bir yerleşim ilk hafta 1 gün daha düşünmeyi gerektirir, sonraki 12 ay boyunca her gün zaman kazandırır.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Yeni bir dükkânın tabelası asılı, rafları dizili olsun; elektrik açılmamışsa ilk müşteriye satış yapamaz. Şantiyede de konteynerin yerine konması başlangıç için yeterli değildir. Geçici enerji, su, güvenli giriş ve izinler aynı açılış listesinde kapanır.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Yeni bir dükkânın tabelası asılı, rafları dizili olsun; elektrik açılmamışsa ilk müşteriye satış yapamaz. Şantiyede de konteynerin yerine konması başlangıç için yeterli değildir.</p>
 </aside>
 
 ## Önce yolu çizin

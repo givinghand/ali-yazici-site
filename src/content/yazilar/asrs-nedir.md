@@ -13,8 +13,8 @@ Girişte paletin kimliği okunur. Depo yazılımı uygun adresi seçer. Konveyö
 Bu düzenin adı **otomatik depolama ve geri alma sistemi (AS/RS)**; İngilizcesi *Automated Storage and Retrieval System*, aramalarda ASRS olarak da geçer.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Kütüphanede aradığınız kitap hangi rafta yazılı olsa da görevli her seferinde bütün salonu yürüyorsa sıra uzar. Kitabın kimliği, yeri ve getirme sırası birlikte çalışınca bekleme azalır. AS/RS de yalnız yüksek raf değil; ürünü kaydeden, yerleştiren ve istenince geri getiren bu düzenin otomatik hâlidir.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Kütüphanede aradığınız kitap hangi rafta yazılı olsa da görevli her seferinde bütün salonu yürüyorsa sıra uzar. Kitabın kimliği, yeri ve getirme sırası birlikte çalışınca bekleme azalır.</p>
 </aside>
 
 ## Önce normal bir depo

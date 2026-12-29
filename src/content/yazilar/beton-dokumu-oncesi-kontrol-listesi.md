@@ -13,8 +13,8 @@ Pompa sahaya geldiğinde tesisat geçişlerinden biri hâlâ açıksa döküm ka
 Beton döküldükten sonra fark edilen bir uygunsuzluğun nasıl giderileceğine yetkili teknik ekip karar verir; aşağıdaki sıra, o karara gerek kalmadan eksikleri görmek içindir. Beton affetmez ve beklemez. Döküldükten sonra “bir dakika, şurayı düzeltelim” diyebileceğiniz bir tuşu yoktur.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Fırına kek koymadan önce yumurta, un ve kalıbı tezgâhta hazırlarsınız; fırın ısındıktan sonra eksik yumurta aramak telaşa dönüşür. Beton dökümünde de pompa ve araç gelmeden rezervasyon, donatı, kalıp ve deney hazırlığı bitmiş olmalı. Kontrol listesi, döküm başladıktan sonra geri alınamayacak eksikleri kapıda yakalar.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Fırına kek koymadan önce yumurta, un ve kalıbı tezgâhta hazırlarsınız; fırın ısındıktan sonra eksik yumurta aramak telaşa dönüşür.</p>
 </aside>
 
 ## Neden bir liste?

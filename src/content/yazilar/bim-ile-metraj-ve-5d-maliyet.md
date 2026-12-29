@@ -13,8 +13,8 @@ BIM (Yapı Bilgi Modellemesi), 3 boyutlu yapı modelini miktar, malzeme ve konum
 Kiriş ve döşeme birleşiminde aynı beton 2 kez ölçülebilir. Önce bir katı seçin. Modelden aldığınız hacmi projeyle ve sözleşmedeki ölçüm kuralıyla karşılaştırın. Farkı açıklayabildiğinizde hesabı diğer katlara uygulayın. Akrabaları sayarken hem annenizin hem babanızın listesine yazdığınız kuzeni düşünün; düğüne bir kişi gelir, siz 2 tabak ayırırsınız.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Market fişiniz önceki haftadan yüksek çıkınca önce hangi ürünün miktarı veya fiyatı değişmiş diye bakarsınız. BIM modelinden gelen maliyet artışında da aynı soru sorulur: yeni eleman mı eklendi, ölçü mü değişti, birim fiyat mı güncellendi? Model revizyonuyla hesap satırını eşleştirince farkın nedeni görünür.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Market fişiniz önceki haftadan yüksek çıkınca önce hangi ürünün miktarı veya fiyatı değişmiş diye bakarsınız.</p>
 </aside>
 
 ## Modelden metraj

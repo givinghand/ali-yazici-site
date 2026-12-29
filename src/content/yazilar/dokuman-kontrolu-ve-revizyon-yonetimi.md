@@ -13,8 +13,8 @@ A revizyonunun 3 kopyasını sahaya dağıttınız. İkisi geri geldi, üçünc�
 Geçerliliğini yitirmiş bir projeyle çalışan ekip eski detayı uygularsa imalatı söküp yeniden yapmak gerekebilir. Aynı risk tabletteki eski dosyada da vardır. Taşındığınız evin eski adresini kapıdan sökmezseniz postacı oraya gitmeye devam eder. Suç postacıda değildir.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Telefonunuza güncel bir tren bileti gelmişken çantanızdaki eski biletin saatine göre istasyona gittiğinizi düşünün. İki belgede aynı yolculuk yazsa da biri artık geçerli değildir. Şantiyede de revize proje yayımlandığında eski çıktının sahadan çekilmesi, doğru işin yanlış revizyonla yapılmasını önler.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Telefonunuza güncel bir tren bileti gelmişken çantanızdaki eski biletin saatine göre istasyona gittiğinizi düşünün. İki belgede aynı yolculuk yazsa da biri artık geçerli değildir.</p>
 </aside>
 
 ## 1. Numaralandırma düzeni

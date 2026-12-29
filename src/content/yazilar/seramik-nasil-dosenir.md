@@ -11,8 +11,8 @@ tags: [seramik, yapıştırıcı, derz, metraj, ince-işler]
 Seramikte kabarma ve ayrılma; altlık, yapışma, nem ve hareket derzi koşullarıyla ilişkili olabilir. Uygulama öncesinde yüzeyi ve sistem detaylarını birlikte kontrol etmek, sorunu yalnız kaplama malzemesine bağlamayı önler.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Mutfak masasının örtüsünü bir köşeden açınca karşı tarafta iki parmaklık bir şerit kalmasını istemezsiniz. Seramikte ilk sırayı rastgele köşeden başlatmak da kapı önünde çok dar kesimler bırakabilir. Yapıştırıcı açılmadan kuru yerleşim yapmak bütün parçaları gözünüzle görmenizi sağlar.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Mutfak masasının örtüsünü bir köşeden açınca karşı tarafta iki parmaklık bir şerit kalmasını istemezsiniz. Seramikte ilk sırayı rastgele köşeden başlatmak da kapı önünde çok dar kesimler bırakabilir.</p>
 </aside>
 
 ## Karo seçimi
@@ -24,7 +24,11 @@ Seramikte kabarma ve ayrılma; altlık, yapışma, nem ve hareket derzi koşulla
 | Su emme | Gözeneklilik | Dışarıda %0,5 ve altı (porselen) |
 | Rektifiyeli | Kenarı kesilip gönyelenmiş | İnce derz isteyenler |
 
-Kutudaki ton ve kalibre numaralarının aynı olmasına bakın. Farklı ton gündüz fark edilmez, akşam ışığı yandığında dama tahtası gibi görünür. Aynı partiden 1–2 kutu yedek saklayın.
+Kutudaki ton ve kalibre numaralarının aynı olmasına bakın.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Gündüz aynı görünen iki seramik tonu, akşam ışık yandığında zemini dama tahtasına çevirebilir.</p>
+</aside> Aynı partiden 1–2 kutu yedek saklayın.
 
 ## Yapıştırıcı kodları
 

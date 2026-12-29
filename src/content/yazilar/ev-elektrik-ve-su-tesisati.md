@@ -13,8 +13,8 @@ Tesisat bir evin damarlarıdır; dışarıdan görünmez, tıkanınca herkes far
 Bu yazı tesisatçının yerini almaz. Onunla konuşurken doğru soruları sormanız içindir; hesap ve proje elektrik ve makine mühendisinin işidir.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Yeni mutfak dolabınız takıldıktan sonra kettle prizinin dolabın arkasında kaldığını gördüğünüzü düşünün. Priz çalışır ama kullanılamaz; taşımak için yeni duvarı kırmak gerekir. Ev tesisatında dolap, tezgâh ve cihaz yerlerini boru ve kablo döşenmeden birlikte işaretlemek bu küçük sürprizi önler.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Yeni mutfak dolabınız takıldıktan sonra kettle prizinin dolabın arkasında kaldığını gördüğünüzü düşünün. Priz çalışır ama kullanılamaz; taşımak için yeni duvarı kırmak gerekir.</p>
 </aside>
 
 ## Priz planı

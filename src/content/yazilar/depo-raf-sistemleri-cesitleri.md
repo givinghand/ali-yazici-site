@@ -11,8 +11,8 @@ tags: [raf-sistemleri, depo, palet-rafı, AS/RS, temel-bilgi]
 Bir ürünün 3 partisi aynı kanalda duruyorsa sevk tarihi en yakın paleti öndekileri taşımadan alabilir misiniz? Raf seçimini bu soruyla başlatın. Sonra palet yeri sayısını ve saatteki işlem talebini karşılaştırın.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Dolabın en arkasına her gün giydiğiniz ceketi koyarsanız dolap çok şey alır ama sabah sizi yavaşlatır. Depoda da sık çıkan ürünün arkadaki paletlerin arkasına saklanması kapasiteyi artırırken erişimi düşürür. Raf düzeni ürün çeşidi ve çıkış sıklığına göre seçilir.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Dolabın en arkasına her gün giydiğiniz ceketi koyarsanız dolap çok şey alır ama sabah sizi yavaşlatır. Depoda da sık çıkan ürünün arkadaki paletlerin arkasına saklanması kapasiteyi artırırken erişimi düşürür.</p>
 </aside>
 
 ## Önce 3 temel kavram

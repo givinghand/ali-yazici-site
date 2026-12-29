@@ -13,8 +13,8 @@ Donatının çapı, adedi ve yerleşimi döküm öncesinde erişilebilir durumda
 Aşağıdaki sıra, elinde proje ve şerit metre olan herkesin uygulayabileceği bir kontrol sırasıdır.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Bir dolabın dışarıdan sağlam görünmesi, içindeki vidaların eksiksiz olduğu anlamına gelmez. Beton dökülmeden önce kolon donatısı da yalnız uzaktan düzgün görünmesine göre kabul edilmez. Çap, adet, etriye aralığı ve paspayı projeyle tek tek karşılaştırılır; beton kapattıktan sonra bu fırsat kalmaz.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Bir dolabın dışarıdan sağlam görünmesi, içindeki vidaların eksiksiz olduğu anlamına gelmez. Beton dökülmeden önce kolon donatısı da yalnız uzaktan düzgün görünmesine göre kabul edilmez.</p>
 </aside>
 
 ## Demir gelince

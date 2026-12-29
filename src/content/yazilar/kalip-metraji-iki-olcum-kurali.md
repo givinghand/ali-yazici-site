@@ -13,8 +13,8 @@ Aynı perdeyi ölçen ekiplerden biri kapı boşluğunu düşmüş. Diğerinin c
 Şerit metreyi yeniden açmadan önce sözleşmedeki ölçüm maddesini okuyun. 2 ekip aynı ölçüleri almış, fakat farklı kural uygulamış olabilir. Aşağıdaki perde ve 2 kural temsilîdir; kendi işinizde birim fiyat tarifini ya da sözleşmeyi esas alın. Evin alanını sorunca emlakçı brüt, siz net söylersiniz ya; ikiniz de haklısınızdır, ama aynı evden bahsettiğinizi anlamak biraz sürer.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Bir masaya örtü alırken masanın üstünü ölçersiniz; cilacı ise kenar yüzlerini de işinin parçası sayabilir. İkisi de alan hesaplar ama kapsamları farklıdır. Kalıp metrajında betonla temas eden yüzey ile sözleşmeye göre ödenecek yüzeyi ayrı tarif etmezseniz aynı perde için iki doğru görünen toplam çıkar.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Bir masaya örtü alırken masanın üstünü ölçersiniz; cilacı ise kenar yüzlerini de işinin parçası sayabilir. İkisi de alan hesaplar ama kapsamları farklıdır.</p>
 </aside>
 
 ## Tek proje

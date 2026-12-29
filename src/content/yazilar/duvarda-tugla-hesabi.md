@@ -8,8 +8,8 @@ tags: ["metraj"]
 ---
 Duvar malzemesi siparişinde iki kötü sonuç vardır: eksik gelirse usta bekler, fazla gelirse paletler köşede yer kaplar. Doğru hesap için bilmeniz gerekenler bloğun duvarda görünen yüz ölçüsü, derz kalınlığı ve boşluklar düşüldükten sonraki net alandır. Mantığı fayans döşemeye benzer: 1 m² alana kaç parça sığdığını bulursunuz.
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Pazardan on kişilik yemek için elma alacaksınız; kaç kilo gerektiğini hesaplamadan rastgele iki kasa almak ya yetmez ya da artar. Duvar bloğunda da önce kapı ve pencereyi düştüğünüz net alanı bulur, sonra seçtiğiniz bloğun bir metrekareye kaç adet girdiğini hesaplarsınız. Fireyi de bu gerçek miktarın üzerine eklersiniz.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Pazardan on kişilik yemek için elma alacaksınız; kaç kilo gerektiğini hesaplamadan rastgele iki kasa almak ya yetmez ya da artar.</p>
 </aside>
 
 ## Adet hesabının formülü
@@ -20,7 +20,11 @@ Formül tektir: 1 m² adedi = 1 / ((blok uzunluğu + derz) × (blok yüksekliği
 
 ## Malzemeye göre adetler
 
-Aşağıdaki değerler sık karşılaşılan örnek ölçüler içindir ve fire içermez. Üreticiden üreticiye ölçü değişebildiği için sipariş vermeden önce paletteki veya ürün föyündeki gerçek ölçüye bakın. Aynı numara giyilen 2 ayakkabının kalıbı nasıl farklı olabiliyorsa, aynı adla satılan 2 bloğun boyu da farklı olabilir.
+Aşağıdaki değerler sık karşılaşılan örnek ölçüler içindir ve fire içermez. Üreticiden üreticiye ölçü değişebildiği için sipariş vermeden önce paletteki veya ürün föyündeki gerçek ölçüye bakın.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Aynı numara iki ayakkabı ayağınıza farklı oturabilir. Aynı adla satılan iki bloğun ölçüsü de farklı çıkabilir.</p>
+</aside>
 
 - Delikli tuğla, yüzü 19×19 cm (8,5 veya 13,5 cm duvar), 1 cm derz: 25 adet
 - Dolu tuğla 19×9×5 cm, yarım tuğla duvar (9 cm), 1 cm derz: yaklaşık 83 adet

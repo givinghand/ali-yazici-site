@@ -13,8 +13,8 @@ tags: [AS/RS, depo, maliyet, raf-sistemleri, teklif]
 Otomatik depolama ve geri alma sistemi (**AS/RS**, aramalarda ASRS), depolama yüksekliğini artırarak aynı arsada daha fazla palet saklar. Önce bütçeyi kuran kalemlere, sonra bu karşılaştırmanın dökümüne bakalım. Kalem yapısı sitedeki [otomatik depo bütçe aracıyla](/araclar/asrs-anahtar-teslim) aynıdır.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Bir markette iki kasanın da önünde beşer kişi vardır. Birinde herkes tek ekmek alır, diğerinde arabalar tepeleme doludur; sıra sayısı aynı olsa da bekleme süresi aynı değildir. İki deponun palet kapasitesi eşitken çevrim hızı ve vardiya yükü farklıysa yatırım bedelini yalnız raf adediyle karşılaştıramazsınız.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Bir markette iki kasanın da önünde beşer kişi vardır. Birinde herkes tek ekmek alır, diğerinde arabalar tepeleme doludur; sıra sayısı aynı olsa da bekleme süresi aynı değildir.</p>
 </aside>
 
 ## 1. Kapasite ve geometri

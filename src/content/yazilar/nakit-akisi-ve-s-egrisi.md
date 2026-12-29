@@ -13,8 +13,8 @@ Toplam 9.350.000 TL harcanacak bir işi örnek alalım. Hakedişler 1 ay sonra t
 Bu sayıları bulmak için önce her işin maliyetini ödeme yapılacak aylara dağıtın. Ortaya çıkan tabloya **nakit akışı tablosu**, birikimli grafiğine **S-eğrisi** denir. Kâğıt üstünde kârlı bir iş de nakitsizlikten durabilir. Kârlılık ile ödeme gününde kullanılabilir nakit farklı göstergelerdir.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Ayın birinde kira, onunda kredi kartı ödemesi var; maaşınız yirmisinde yatacak. Ay sonunda toplam geliriniz yüksek olsa da ilk on dokuz gün cebinizde para gerekir. Şantiyede gider ve hakediş tahsilatını takvimde ayrı göstermek, kârlı işte bile oluşabilecek nakit açığını önceden görmenizi sağlar.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Ayın birinde kira, onunda kredi kartı ödemesi var; maaşınız yirmisinde yatacak. Ay sonunda toplam geliriniz yüksek olsa da ilk on dokuz gün cebinizde para gerekir.</p>
 </aside>
 
 ## 1. Programa maliyet yükle

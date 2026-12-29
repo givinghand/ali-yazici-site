@@ -13,8 +13,8 @@ Kamyonda eksik görünen 8 parçanın etkisi, hangi modüllere ait olduklarını
 “8 parça eksik” cümlesi ustabaşına hangi aksa gideceğini söylemez. Ona modül modül neyin tam olduğunu gösteren bir liste gerekir. Aşağıdaki sevk listesi temsilîdir; kodlar ve sayılar gerçek bir projeden alınmadı. Mobilya kurarken bir vidanın eksik olduğunu düşünün. Kutudaki vida sayısı değil, hangi dolabın kapağının takılamadığı önemlidir.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Yeni aldığınız dolabı kurarken tek bir menteşe eksik çıkar; kutudaki diğer yüz parça tamam olsa da kapak yerinde durmaz. Raf modülünde de ucuz bir bağlantı parçasının yokluğu bütün gözün kabulünü durdurabilir. Eksik parça listesine yalnız bedeli değil hangi modülü beklettiğini de yazarsınız.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Yeni aldığınız dolabı kurarken tek bir menteşe eksik çıkar; kutudaki diğer yüz parça tamam olsa da kapak yerinde durmaz. Raf modülünde de ucuz bir bağlantı parçasının yokluğu bütün gözün kabulünü durdurabilir.</p>
 </aside>
 
 ## 3 ayrı eksik

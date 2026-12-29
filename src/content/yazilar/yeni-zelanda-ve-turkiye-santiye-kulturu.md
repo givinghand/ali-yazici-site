@@ -19,8 +19,8 @@ Burada yalnızca çalıştığım şantiyelerde gördüklerimi anlatıyorum.
 | Belgeler | RFI, değişiklik, denetim ve fotoğraf aynı sistemde | Şantiye defteri, ataşman ve tutanaklar; sözlü karar aynı gün yazıya geçirilmeli |
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Uçuşa giderken pasaport kontrolünü kapı kapanmasına beş dakika kala çözmeye çalışmazsınız; gerekli belgeyi çıkmadan hazırlarsınız. Kapatılacak imalatın denetimi de benzer biçimde iş sırasının parçasıdır. Kontrol randevusu ve kayıtlar önceden planlandığında duvar kapanmadan eksik görülebilir.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Uçuşa giderken pasaport kontrolünü kapı kapanmasına beş dakika kala çözmeye çalışmazsınız; gerekli belgeyi çıkmadan hazırlarsınız. Kapatılacak imalatın denetimi de benzer biçimde iş sırasının parçasıdır.</p>
 </aside>
 
 ## İzin ve denetim

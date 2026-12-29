@@ -13,8 +13,8 @@ Günlük raporda 120 dakika bekleme var. Ekibin bir kısmı o sırada başka aks
 Bu yazı için kurulan örnekteki saatler, ekip büyüklüğü ve iş programı temsilîdir. Belirli bir projeye ait kayıt kullanılmadı.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Taksi kapıda arızalansın; sekiz kişi önce bekler, sonra üçü otobüse biner, beşi kalır. “Taksi bir saat çalışmadı” demek sekiz kişinin de bir saat kaybettiği anlamına gelmez. Vinç duruşunda da her ekibin kaç dakika beklediği ve başka işe geçip geçmediği ayrı kaydedilir.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Taksi kapıda arızalansın; sekiz kişi önce bekler, sonra üçü otobüse biner, beşi kalır. “Taksi bir saat çalışmadı” demek sekiz kişinin de bir saat kaybettiği anlamına gelmez.</p>
 </aside>
 
 ## Saat 10.00’da iş durdu

@@ -15,8 +15,8 @@ Mimarlık ve mühendislik hizmet bedellerinde kullanılan tablo, Çevre, Şehirc
 Hesabı elle yapmak istemezseniz [yapı yaklaşık maliyet hesaplayıcısı](/araclar/yapi-yaklasik-maliyet) sınıf ve grubu seçip alanı girdiğinizde toplamı, KDV'yi ve EUR karşılığını anında verir.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Bir otel odasıyla öğrenci yurdunun odası aynı metrekare olabilir; mutfak, ortak alan ve teknik donanım ihtiyaçları aynı değildir. Yapı yaklaşık birim maliyetinde de yalnız alanı çarpmak yetmez. Yapının kullanımını ve sınıfını güncel tebliğle doğrulamak hesabın doğru gruptan başlamasını sağlar.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Bir otel odasıyla öğrenci yurdunun odası aynı metrekare olabilir; mutfak, ortak alan ve teknik donanım ihtiyaçları aynı değildir. Yapı yaklaşık birim maliyetinde de yalnız alanı çarpmak yetmez.</p>
 </aside>
 
 ## Birim maliyet nedir?

@@ -1059,17 +1059,6 @@ html[dir=rtl] .sn-rail { direction: ltr }
   color: light-dark(#28221d, #f6e9d7);
   break-inside: avoid;
 }
-.anlati::before {
-  content: '✦  HAYATTAN BİR SAHNE';
-  display: inline-block;
-  margin-block-end: 18px;
-  padding: 6px 12px 5px;
-  border-radius: 999px;
-  background: light-dark(#f4dcc0, #48352b);
-  color: light-dark(#874322, #ffd0a4);
-  font: 800 11px/1.3 var(--display);
-  letter-spacing: .12em;
-}
 .anlati::after {
   content: '“';
   position: absolute;
@@ -1106,7 +1095,6 @@ html[dir=rtl] .sn-rail { direction: ltr }
 }
 @media print {
   .anlati { background: transparent; box-shadow: none; color: #000; border-color: #777; padding: 12pt; }
-  .anlati::before { background: transparent; color: #333; padding: 0; }
   .anlati::after { display: none }
   .anlati p, .prose .anlati p, .dt-m .anlati p { font-size: 12pt; }
 }

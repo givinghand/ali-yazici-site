@@ -13,8 +13,8 @@ Taşeron düzeltmeyi tamamlayabilir. Kontrol ekibi henüz incelemediyse kaydı �
 Son imalattan sonra saha ekibi eksikleri giderirken teknik ofis kesin miktarları mutabakata hazırlar. 2 iş aynı haftalarda yürür.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Taşınırken kutuların üzerine hangi odadan geldiğini yazmazsanız aylar sonra bir küçük parçanın izini sürersiniz. Şantiyede kapanan imalatın ölçüsü ve onayı kaydedilmezse son hesapta aynı arama yaşanır. Her bölüm bittiğinde dosyasını kapatmak, teslim masasında hafızaya güvenmekten sağlamdır.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Taşınırken kutuların üzerine hangi odadan geldiğini yazmazsanız aylar sonra bir küçük parçanın izini sürersiniz. Şantiyede kapanan imalatın ölçüsü ve onayı kaydedilmezse son hesapta aynı arama yaşanır.</p>
 </aside>
 
 ## 1. Geçici kabul

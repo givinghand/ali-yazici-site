@@ -6,10 +6,10 @@ answer: "İş programı hazırlamak için önce kapsamı belirleyip işi parçal
 date: 2026-12-29
 tags: ["planlama"]
 ---
-İş programı, hangi işin ne zaman, hangi sırayla ve hangi kaynakla yapılacağını gösteren plandır. İngilizcede construction programme of works ya da work program olarak geçer. Yemek tarifine benzer: malzeme listesi tek başına yetmez, neyin önce ocağa gireceğini de bilmek gerekir. Aşağıda programı sıfırdan kurmanın ve sahada güncel tutmanın yolunu bulacaksınız.
+İş programı, hangi işin ne zaman, hangi sırayla ve hangi kaynakla yapılacağını gösteren plandır. İngilizcede construction programme of works ya da work program olarak geçer. Aşağıda programı sıfırdan kurmanın ve sahada güncel tutmanın yolunu bulacaksınız.
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Cumartesi misafir gelecek diye sofraya saat yazabilirsiniz; yemek pişmeden servis saati işlemeye başlamaz. Şantiyede pazartesi sıvaya başlamak da tesisat testi ve alan teslimi bitmediyse mümkün değildir. Programda tarihlerin yanına ön koşulları koymak, ekibi kapalı kapının önünde bekletmez.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Yemek tarifindeki malzeme listesi tek başına yetmez; önce neyin ocağa gireceğini de bilmek gerekir.</p>
 </aside>
 
 ## Başlamadan önce
@@ -29,7 +29,11 @@ Sahayı da gezin. Giriş yolu, depolama alanı, vinç yeri, komşu yapılar ve a
 
 İlk adım iş kırılım yapısıdır. İngilizce kısaltması WBS, açılımı Work Breakdown Structure olan bu yapı, projeyi yönetilebilir parçalara bölen bir ağaçtır. Üstte proje, altında hafriyat, temel, kaba yapı, çatı, tesisat, ince işler ve çevre düzenlemesi gibi ana başlıklar, onların altında da tek tek faaliyetler yer alır.
 
-Faaliyet, sahada başladığı ve bittiği gözle görülebilen iş olmalı. Kaba yapı çok geniştir; 2. kat döşeme kalıbı, demiri ve betonu ise takip edilebilir. Her çiviyi ayrı satır yapmak da programı okunmaz hâle getirir. Haritada ölçek seçmek gibi düşünün: yolu görecek kadar yakın, bütünü kaybetmeyecek kadar uzak.
+Faaliyet, sahada başladığı ve bittiği gözle görülebilen iş olmalı. Kaba yapı çok geniştir; 2. kat döşeme kalıbı, demiri ve betonu ise takip edilebilir. Her çiviyi ayrı satır yapmak da programı okunmaz hâle getirir.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Haritada evinizin sokağını görmek için yaklaşırsınız; bütün şehri görmek için uzaklaşırsınız. İş programındaki faaliyetler de takip edilecek kadar ayrıntılı olmalı.</p>
+</aside>
 
 ## Süreleri hesaplamak
 

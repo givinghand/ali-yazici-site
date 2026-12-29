@@ -20,8 +20,8 @@ Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni
 | 4. Onay | Onaylı fiyat yazısı | Süre uzatımı kararı ayrı yazıda |
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Lokantada menüye dahil olmayan tatlıyı sipariş edince hesabın sonunda fiyatı ilk kez duymak istemezsiniz. Şantiyede sözleşme dışı bir bölme duvar istendiğinde de işin tarifi, ölçüsü ve fiyatı uygulamadan önce yazılı netleşmeli. Böylece biten imalat için iki taraf farklı bir hesap beklemez.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Lokantada menüye dahil olmayan tatlıyı sipariş edince hesabın sonunda fiyatı ilk kez duymak istemezsiniz.</p>
 </aside>
 
 ## 1. Tespit

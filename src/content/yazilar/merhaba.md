@@ -14,8 +14,8 @@ Bir işin miktarını sahada ölçüp hakediş dosyasına taşıyana kadar birka
 **İlk kez mi geldiniz?** [Yazılar](/yazilar) sayfasında konunuzu seçin: teknik ofis, şantiye, betonarme, çelik ya da otomatik depo. Bilmediğiniz bir terim çıkarsa [sözlüğe](/sozluk) bakın, hesap yapacaksanız [araçları](/araclar) açın.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Pazarda tartılan bir kilo meyveyi eve gelince yeniden saymak zorunda kalmazsınız; tartının, etiketin ve fiyatın birbirini tutmasını beklersiniz. Ben de bir duvarın miktarını yazarken projeyi, ölçüyü ve ödeme kuralını aynı çizgide tutmaya çalışıyorum. Bu sitedeki yazılar bu basit kontrol alışkanlığını sahaya taşımak için var.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Pazarda tartılan bir kilo meyveyi eve gelince yeniden saymak zorunda kalmazsınız; tartının, etiketin ve fiyatın birbirini tutmasını beklersiniz.</p>
 </aside>
 
 ## Burada neler bulacaksınız

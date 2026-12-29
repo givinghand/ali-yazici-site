@@ -13,8 +13,8 @@ Geçen ay sonuna kadar 80 m³, bu ay sonuna kadar 110 m³ beton ölçüldüyse a
 **Hakediş**, belirli bir tarihe kadar yapılan işin miktarını ve karşılığını gösteren hesaptır. 3 aşaması vardır: dosya hazırlanır, onaylanan bedel belli olur, ödeme bankaya geçer. Hesabı önce bu beton kaleminin mantığıyla, sonra bir duvar işinin 3 aylık tablosuyla izleyelim.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Pazardan aldığınız üç kasa domatesin parasını öderken satıcıyla kasaları birlikte sayarsınız; önceden ödediğiniz bir kasa varsa onu da hesaptan ayırırsınız. Hakediş de tamamlanan imalatın sözleşmedeki ölçüm kuralına göre birlikte doğrulanmış ödeme hesabıdır. Projedeki miktar değil, ödeme döneminde kabul edilen gerçekleşme esas alınır.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Pazardan aldığınız üç kasa domatesin parasını öderken satıcıyla kasaları birlikte sayarsınız; önceden ödediğiniz bir kasa varsa onu da hesaptan ayırırsınız.</p>
 </aside>
 
 ## Hakediş neden var?

@@ -13,8 +13,8 @@ Fiyat farkı 2 yöntemle hesaplanabilir: genel endeksle ya da ağırlıklı form
 Yanlış aya veya seriye ait endeks seçilirse formül doğru olsa da sonuç yanlış çıkar. [Fiyat farkı aracı](/araclar/fiyat-farki) seçtiğiniz aylara ait endeksleri yükler; kodları ihale dokümanınızla karşılaştırın. Mantığı aslında basit: işi aldığınız gün simit 10 lira, yaptığınız gün 15 lira ise aradaki 5 lirayı kimin ödeyeceğini bu formül söyler.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Markette geçen ayki fiyatla bugünkü fiyatı karşılaştırırken aynı ürüne, aynı miktara ve doğru tarihe bakarsınız. Fiyat farkı hesabında da rastgele bir enflasyon oranı seçilmez. Sözleşmede yazan endeks, temel ay ve uygulama ayı aynı iş kalemine bağlandığında sonuç izlenebilir olur.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Markette geçen ayki fiyatla bugünkü fiyatı karşılaştırırken aynı ürüne, aynı miktara ve doğru tarihe bakarsınız. Fiyat farkı hesabında da rastgele bir enflasyon oranı seçilmez.</p>
 </aside>
 
 ## Formül

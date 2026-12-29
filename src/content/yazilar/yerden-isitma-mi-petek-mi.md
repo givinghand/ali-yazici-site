@@ -11,8 +11,8 @@ tags: [yerden-ısıtma, petek, kolektör, şap, ısıtma]
 Radyatörlü sistemler ve yerden ısıtma, tepki süresi ve çalışma sıcaklığı bakımından farklılaşır. Uygun seçim; binanın ısı kaybına, kullanım düzenine ve sistem tasarımına bağlıdır.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Hafta sonu yalnız iki saat kullandığınız bir odayı ısıtmakla bütün gün yaşadığınız salonu sıcak tutmak aynı ihtiyaç değildir. Birinde hızlı tepki, diğerinde düzenli konfor daha çok önem taşır. Yerden ısıtma ile radyatörü seçerken yalnız cihaz fiyatını değil kullanım saatini ve yapının ısı kaybını düşünürsünüz.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Hafta sonu yalnız iki saat kullandığınız bir odayı ısıtmakla bütün gün yaşadığınız salonu sıcak tutmak aynı ihtiyaç değildir. Birinde hızlı tepki, diğerinde düzenli konfor daha çok önem taşır.</p>
 </aside>
 
 ## Karşılaştırma

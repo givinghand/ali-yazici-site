@@ -11,8 +11,8 @@ tags: [saha-betonu, endüstriyel-zemin, depo, derz, yüzey-sertleştirici]
 Depoda en çok çalışan makine forklift değil, zemindir. Günde yüzlerce geçişi taşır ve arızalandığında üstündeki her şey durur. Buna karşılık çoğu işte bütçenin en son konuşulan kalemidir.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Mutfak masanızın ayağını fayansın tam birleşim çizgisine koyduğunuzda küçük oynama hemen fark edilir. Depo raf ayağının altında derz bırakılması da yük aktarımı ve kullanım açısından ayrıca değerlendirilmelidir. Zemin dökülmeden raf yerleşimi ile derz planı üst üste konursa sonradan ayak taşımak gerekmez.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Mutfak masanızın ayağını fayansın tam birleşim çizgisine koyduğunuzda küçük oynama hemen fark edilir. Depo raf ayağının altında derz bırakılması da yük aktarımı ve kullanım açısından ayrıca değerlendirilmelidir.</p>
 </aside>
 
 ## Katmanlar

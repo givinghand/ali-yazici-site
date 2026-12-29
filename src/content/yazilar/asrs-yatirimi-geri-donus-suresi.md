@@ -15,8 +15,8 @@ Aynı tasarrufu otomatik deponun bütün bedeline bölerseniz 13,2 yıl çıkar.
 Buradaki bütün tutarlar yöntemi anlatmak için seçilmiş **örnek değerlerdir**; belirli bir projeye ait değildir.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Yeni bir buzdolabı daha az elektrik harcıyor diye eskisini bugün atmazsınız; fiyatını, tüketimini ve kaç yıl kullanacağınızı birlikte hesaplarsınız. Otomatik depo yatırımı da yalnız satın alma tutarıyla değerlendirilmez. Bakım, işçilik, kapasite ve işletme süresi aynı tabloda buluşunca geri dönüş süresi anlam kazanır.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Yeni bir buzdolabı daha az elektrik harcıyor diye eskisini bugün atmazsınız; fiyatını, tüketimini ve kaç yıl kullanacağınızı birlikte hesaplarsınız. Otomatik depo yatırımı da yalnız satın alma tutarıyla değerlendirilmez.</p>
 </aside>
 
 ## Formül

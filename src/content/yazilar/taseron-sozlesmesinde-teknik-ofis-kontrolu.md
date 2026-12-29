@@ -27,8 +27,8 @@ Aşağıdaki 8 kontrol, uyuşmazlık yaratabilecek ölçü ve kapsam farkların�
 Kesinti o ayın gideridir ve geri dönmez. Teminat ise taşeronun parasıdır; koşul sağlanınca iade edilir. İkisini hakedişte ayrı satırda gösterin.
 
 
-<aside class="anlati" aria-label="Hayattan bir sahne">
-<p>Evde su kaçağını tesisatçı bulsun, fayansı söken usta işi bıraksın; deliği kimin kapatacağını önceden konuşmadıysanız koridorda açık bir yer kalır. Taşeron sözleşmesindeki iş sınırları da böyle birleşimlerde önem kazanır. Açma, kapama, malzeme ve kontrol sorumlusu ayrı yazıldığında son gün sürpriz çıkmaz.</p>
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Evde su kaçağını tesisatçı bulsun, fayansı söken usta işi bıraksın; deliği kimin kapatacağını önceden konuşmadıysanız koridorda açık bir yer kalır.</p>
 </aside>
 
 ## 1. Kapsam ve sınırlar

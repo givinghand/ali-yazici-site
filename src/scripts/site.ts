@@ -23,6 +23,7 @@ import { uyku } from './uyku';
 import { isikKur } from './isik';
 import { imlec } from './imlec';
 import { araKutu } from './ara-kutu';
+import { bulUygula } from './bul';
 
 let cleanups: (() => void)[] = [];
 const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -406,6 +407,7 @@ async function init() {
     () => cleanups.push(interact()), () => cleanups.push(subnav(), filterInk(), liveOut()),
     () => cleanups.push(wideTables(), postImages(), buyut(), kontrol(), prose(), sonBolum(), calcFx(), okuma(), listen()),
     () => cleanups.push(uyku()),
+    () => cleanups.push(bulUygula()),
   ];
   // İlk açılışta önce içerik ekrana gelir, etkileşim ve çizimler ardından kurulur
   if (my === 1) { await boyandi(); if (my !== gen) return; }

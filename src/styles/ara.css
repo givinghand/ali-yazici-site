@@ -25,3 +25,9 @@
 @media print { .ara-k { display: none } }
 /* Dar telefonda tema anahtarı yazısızdır: ad ile düğmeler üst üste binmez */
 @media (max-width: 480px) { .nav-sag { gap: 8px } html:root .nav .theme[aria-checked] { padding: 0 3px; gap: 0 } html:root .nav .theme[aria-checked] span:is(.t-l, .t-d) { display: none } }
+/* Aramadan gelindiğinde bulunan yer (bul.ts) */
+mark.bul { background: color-mix(in srgb, var(--acc) 30%, transparent); color: inherit; border-radius: 3px; box-shadow: 0 0 0 2px color-mix(in srgb, var(--acc) 30%, transparent); animation: bul-isik 1.1s ease-out 2 }
+.bul-blok { animation: bul-blok 2.6s ease-out }
+@keyframes bul-isik { 30% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--acc) 45%, transparent) } }
+@keyframes bul-blok { 0%, 55% { background-color: color-mix(in srgb, var(--acc) 9%, transparent); outline: 6px solid color-mix(in srgb, var(--acc) 9%, transparent) } }
+@media (prefers-reduced-motion: reduce) { mark.bul { animation: none } }

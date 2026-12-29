@@ -1,5 +1,6 @@
 // Üst menüdeki site araması: küçük pencere, yazdıkça sonuç. Dizin: scripts/arama-dizin.mjs
 import { kayit, sade, sozcukler, yerler } from '../lib/ara';
+import { bulNiyet } from './bul';
 
 type Bas = [string, string];
 type Sayfa = { u: string; t: string; k: number; h: Bas[]; dt: string; dh: string[]; m?: string[]; dm?: string[] };
@@ -173,7 +174,13 @@ export function araKutu(): () => void {
     const a = (e.target as HTMLElement).closest('a');
     if (a && a.getAttribute('aria-selected') !== 'true') sec([...liste.querySelectorAll('a')].indexOf(a));
   };
-  liste.onclick = (e) => { if ((e.target as HTMLElement).closest('a')) kapat(); };
+  liste.onclick = (e) => {
+    const a = (e.target as HTMLElement).closest('a');
+    if (!a) return;
+    kapat();
+    // Gidilen sayfada aranan sözcüğün yeri açılır; aynı sayfadaysa yeniden yüklenmez
+    if (!e.ctrlKey && !e.metaKey && !e.shiftKey && bulNiyet(a, inp.value)) e.preventDefault();
+  };
   kutu.querySelector<HTMLButtonElement>('.ara-x')!.onclick = kapatOdak;
 
   const tus = (e: KeyboardEvent) => {

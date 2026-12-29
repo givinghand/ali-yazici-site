@@ -29,7 +29,7 @@ A, B’den 24.000 € yani %12 pahalı görünüyor. Kapsam listelerini açmadan
 
 ## Kapsamı eşitleyin
 
-Her kalemi 2 teklifte de arayın. “Dahil”, “hariç” ya da “yazmıyor” deyin. Yazmayan kalemi hariç sayıp teklif sahibine sorun. “Yazmıyor” cevabını en çok seveni ek iş faturasını kesecek olandır.
+Her kalemi 2 teklifte de arayın. “Dahil”, “hariç” ya da “yazmıyor” deyin. Yazmayan kalemi hariç sayıp teklif sahibine sorun. “Yazmıyor” denen kalemler sonradan çoğunlukla ek iş faturası olarak gelir.
 
 | Kalem | A | B | A’ya eklenen | B’ye eklenen |
 |---|---|---|---:|---:|

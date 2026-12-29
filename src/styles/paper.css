@@ -34,6 +34,9 @@ body.paper .prog, body.paper .sbar { background: var(--ink) }
   body.paper, body.paper * { cursor: url('../assets/imlec/nokta-siyah.png') 8 8, auto !important; cursor: image-set(url('../assets/imlec/nokta-siyah.png') 1x, url('../assets/imlec/nokta-siyah@2x.png') 2x) 8 8, auto !important }
 }
 
+/* İmleç halkası: nokta gibi siyah (koyu temada beyaz) */
+body.paper .cur-ring, body.paper .cur-ring.dark { --cr: var(--ink) }
+
 /* Kâğıt */
 .pp { padding-block: clamp(28px, 5vw, 64px) clamp(64px, 8vw, 120px) }
 .pp-sheet { max-width: 820px; margin-inline: auto; position: relative }

@@ -492,13 +492,22 @@ h3.sub { font-size: 20px; margin: 36px 0 8px }
 @media (hover: hover) and (pointer: fine) {
   *, *::before, *::after { cursor: url('../assets/imlec/nokta.png') 8 8, auto !important; cursor: image-set(url('../assets/imlec/nokta.png') 1x, url('../assets/imlec/nokta@2x.png') 2x) 8 8, auto !important }
 }
-.cur-ring { position: fixed; left: 0; top: 0; z-index: 300; width: 34px; height: 34px; border: 1.5px solid color-mix(in srgb, var(--ink) 50%, transparent); border-radius: 50%; pointer-events: none; contain: strict; will-change: transform; opacity: 0; transition: opacity .2s, border-color .25s, background-color .25s }
+/* Halkanın rengi sayfa temasından gelir (--cr): genelde ördek başı, yayınlarda siyah (paper.css), danışmanlıkta kırmızı (aky.css). */
+.cur-ring { --cr: var(--acc-ink); position: fixed; left: 0; top: 0; z-index: 300; width: 34px; height: 34px; border: 1.5px solid color-mix(in srgb, var(--cr) 72%, transparent); border-radius: 50%; pointer-events: none; contain: strict; will-change: transform; opacity: 0; transition: opacity .2s, border-color .25s, background-color .25s, box-shadow .25s }
 .has-cur .cur-ring { opacity: 1 }
-.cur-ring.dark { border-color: rgba(255, 255, 255, .6) }
-.cur-ring.ttl, .cur-ring.read, .cur-ring.hov { border-color: var(--acc-ink); background-color: color-mix(in srgb, var(--acc-ink) 10%, transparent) }
-.cur-ring.dark:is(.ttl, .read, .hov) { border-color: var(--acc-bp); background-color: color-mix(in srgb, var(--acc-bp) 12%, transparent) }
+.cur-ring.dark { --cr: var(--acc-bp) }
+.cur-ring.ttl, .cur-ring.read { border-color: var(--cr); background-color: color-mix(in srgb, var(--cr) 10%, transparent) }
+/* Tıklanabilir öğeyi saran sıvı cam hap: parlak üst kenar, renkli çerçeve, yumuşak gölge */
+.cur-ring.hov { border-color: color-mix(in srgb, var(--cr) 80%, transparent); background-color: color-mix(in srgb, var(--cr) 9%, transparent);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, .24), rgba(255, 255, 255, .05) 46%, rgba(255, 255, 255, 0) 70%, rgba(255, 255, 255, .12));
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, .85), inset 0 -1px 1px rgba(255, 255, 255, .45), inset 0 0 10px color-mix(in srgb, var(--cr) 22%, transparent), 0 10px 22px -12px color-mix(in srgb, var(--cr) 75%, transparent) }
+.cur-ring.hov.dark { background-image: linear-gradient(180deg, rgba(255, 255, 255, .14), rgba(255, 255, 255, .03) 46%, rgba(255, 255, 255, 0) 70%, rgba(255, 255, 255, .07));
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, .45), inset 0 -1px 1px rgba(255, 255, 255, .2), inset 0 0 10px color-mix(in srgb, var(--cr) 24%, transparent), 0 10px 22px -12px rgba(0, 0, 0, .6) }
+/* Bulanıklık yalnız kenar şeridinde: ortadaki yazı net kalır, ekran kartı da yorulmaz */
+.cur-ring.hov:not(.big)::before { content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 5px; -webkit-backdrop-filter: blur(5px) saturate(1.8) brightness(1.06); backdrop-filter: blur(5px) saturate(1.8) brightness(1.06);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0) }
 /* kart ve görselde yalnız çerçeve: içerik boyanmaz */
-.cur-ring.hov.big { background-color: transparent }
+.cur-ring.hov.big { background: none; box-shadow: inset 0 1px 1px rgba(255, 255, 255, .5), 0 0 0 4px color-mix(in srgb, var(--cr) 12%, transparent) }
 
 /* ==========================================================================
    Her öğe etkileşimli: başlık, metin, görsel, bağlantı, buton

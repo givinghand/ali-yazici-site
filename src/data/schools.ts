@@ -32,7 +32,6 @@ export const SCHOOLS: School[] = [
     place: { tr: 'Taşkışla binası', en: 'Taşkışla building' },
     // QS World University Rankings by Subject 2026 (itu.edu.tr haber, 26.03.2026)
     stats: [
-      { v: { tr: '#91', en: '#91' }, l: { tr: 'Dünya · Mühendislik ve Teknoloji (QS 2026)', en: 'World · Engineering & Technology (QS 2026)' } },
       { v: { tr: 'İlk 100', en: 'Top 100' }, l: { tr: 'Dünya · İnşaat ve Yapı Mühendisliği (QS 2026)', en: 'World · Civil & Structural Eng. (QS 2026)' } },
       { v: { tr: '#1', en: '#1' }, l: { tr: 'Türkiye · Mühendislik (QS 2026)', en: 'Türkiye · Engineering (QS 2026)' } },
     ],
@@ -51,11 +50,10 @@ export const SCHOOLS: School[] = [
     city: { tr: 'Eskişehir, Türkiye', en: 'Eskişehir, Türkiye' },
     place: { tr: 'Merkez kütüphane', en: 'Central library' },
     // THE World University Rankings by Subject 2026, Business & Economics: 601–800 (timeshighereducation.com)
-    // anadolu.edu.tr "Sayılarla üniversitemiz": açıköğretimde 1 milyonu aşkın aktif öğrenci, 4 milyonu aşkın mezun
+    // anadolu.edu.tr "Sayılarla üniversitemiz": açıköğretimde 1 milyonu aşkın aktif öğrenci
     stats: [
       { v: { tr: 'İlk 800', en: 'Top 800' }, l: { tr: 'Dünya · İşletme ve Ekonomi (THE 2026)', en: 'World · Business & Economics (THE 2026)' } },
       { v: { tr: '1M+', en: '1M+' }, l: { tr: 'Öğrenci · dünyanın mega üniversitelerinden', en: 'Students · one of the world’s mega universities' } },
-      { v: { tr: '4M+', en: '4M+' }, l: { tr: 'Mezun ağı', en: 'Alumni network' } },
     ],
     credit: { tr: 'Wikimedia Commons (kamu malı)', en: 'Wikimedia Commons (public domain)' },
   },

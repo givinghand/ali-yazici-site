@@ -1,0 +1,1092 @@
+@ipe-profil
+tr
+U IPE, sıcak haddelenmiş ve flanşları paralel olan I kesitli çelik profildir. Yüksekliği flanş genişliğine göre büyük olduğundan eğilmede verimlidir. Kirişlerde ve aşıklarda yaygındır. Ölçüler standart tablodan seçilir.
+N Profil adını ve çelik kalitesini projeden okuyun.
+N Teslimde boy ve ezik kontrolü yapın.
+N Depoda takoz üstünde dik ve düzenli istifleyin.
+H IPE yerine benzer yükseklikte başka profil koymak. Taşıma aynı değildir.
+O Kesim planı ve teslim listesini profil bazında tutun.
+T Planlı boy siparişi fire ve kaynak ekini azaltır.
+Q IPE ile HEA farkı? | HEA daha geniş flanşlıdır, kolonda daha elverişlidir.
+Q Sayı neyi söyler? | Yaklaşık kesit yüksekliğini milimetre olarak.
+S Cetvelin dik tutulunca daha zor eğilmesi gibi.
+en
+U IPE is a hot rolled I section with parallel flanges. Being deep relative to flange width, it is efficient in bending, common in beams and purlins, chosen from standard tables.
+N Read section and grade on design.
+N Check length and damage on delivery.
+N Stack upright on timbers.
+H Swapping for another profile of similar depth.
+O Keep cutting and delivery lists by section.
+T Planned lengths reduce offcuts and splices.
+Q IPE versus HEA? | HEA has wider flanges, better for columns.
+Q What is the number? | Approximate depth in millimetres.
+S Like a ruler stiffer on its edge.
+de
+U IPE ist ein warmgewalztes I-Profil mit parallelen Flanschen, biegeeffizient, für Träger und Pfetten.
+N Profil und Güte lesen.
+N Bei Lieferung prüfen.
+N Aufrecht lagern.
+H Durch ähnliches Profil ersetzen.
+O Listen je Profil.
+T Geplante Längen sparen.
+Q HEA? | Breitere Flansche.
+Q Zahl? | Höhe in mm.
+S Wie ein Lineal hochkant.
+fr
+U L’IPE est un profilé en I laminé à chaud à ailes parallèles, efficace en flexion, pour poutres et pannes.
+N Lisez section et nuance.
+N Contrôlez à la livraison.
+N Stockez sur cales.
+H Remplacer par un profil voisin.
+O Listes par section.
+T Longueurs prévues, moins de chutes.
+Q HEA ? | Ailes plus larges.
+Q Le chiffre ? | Hauteur en mm.
+S Comme une règle sur chant.
+es
+U El IPE es un perfil en I laminado en caliente de alas paralelas, eficiente a flexión, para vigas y correas.
+N Lea perfil y clase.
+N Revise al recibir.
+N Acopie sobre tacos.
+H Cambiar por otro parecido.
+O Listas por perfil.
+T Largos planificados ahorran.
+Q ¿HEA? | Alas más anchas.
+Q ¿El número? | Canto en mm.
+S Como una regla de canto.
+ar
+U مقطع IPE فولاذ مدرفل على الساخن بشكل I وأجنحة متوازية، كفء في الانحناء ويستخدم في الجسور والمدادات.
+N اقرأ المقطع والرتبة.
+N افحص عند الاستلام.
+N خزّنه على قطع خشبية.
+H استبداله بمقطع مشابه العمق.
+O احتفظ بقوائم القص.
+T الأطوال المخططة تقلل الهالك.
+Q وما HEA؟ | أجنحته أعرض.
+Q الرقم؟ | العمق بالمليمتر تقريبًا.
+S مثل مسطرة على حافتها.
+ru
+U IPE — горячекатаный двутавр с параллельными полками, эффективен на изгиб: балки и прогоны.
+N Читайте профиль и марку.
+N Проверьте при приёмке.
+N Храните на прокладках.
+H Заменить похожим профилем.
+O Ведомости по профилям.
+T Планированные длины экономят.
+Q HEA? | Полки шире.
+Q Число? | Высота в мм.
+S Как линейка на ребре.
+@birim-fiyat
+tr
+U Birim fiyat, metrajla çarpılarak toplam bedeli bulmaya yarar. Malzeme, işçilik, ekipman ve genel gider payını içerebilir. Kapsam net yazılmazsa tartışma çıkar. Poz tarifi ölçü usulünü de belirtir.
+N Poz tarifini metrajla birlikte okuyun.
+N Fire ve nakliye payını kontrol edin.
+N Analizle fiyatı doğrulayın.
+H Farklı kapsamlı fiyatları yan yana karşılaştırmak.
+O Teklifleri aynı poz numarası ve ölçü usulüyle tablolayın.
+T Kapsamı net birim fiyat, ek iş talebini azaltır.
+Q Götürü ile farkı? | Götürüde toplam sabittir, birim fiyatta gerçekleşen miktara göre ödenir.
+Q Metraj artarsa? | Sözleşme hükmüne göre ödeme ve revizyon.
+S Manavda kilo fiyatı gibi: ne kadar aldığınız tutarı belirler.
+en
+U A unit rate multiplied by quantity gives the sum; it may include material, labour, plant and overhead. Unclear scope causes dispute; item text states measurement rules.
+N Read item text with quantities.
+N Check waste and haulage.
+N Verify with analysis.
+H Comparing different scopes.
+O Tabulate bids by same items and rules.
+T Clear scope cuts extra claims.
+Q Versus lump sum? | Lump sum is fixed; unit rate follows quantity.
+Q Quantity grows? | Contract terms apply.
+S Like the price per kilo at a greengrocer.
+de
+U Der Einheitspreis mal Menge ergibt die Summe; Umfang und Aufmaßregeln müssen klar sein.
+N Positionstext lesen.
+N Verschnitt prüfen.
+N Kalkulieren.
+H Ungleiches vergleichen.
+O Gleiche Positionen.
+T Klarer Umfang spart Nachträge.
+Q Pauschal? | Fest; EP nach Menge.
+Q Mehrmenge? | Vertrag.
+S Wie Kilopreis.
+fr
+U Le prix unitaire multiplié par la quantité donne le montant ; périmètre et métré doivent être clairs.
+N Lisez le libellé.
+N Vérifiez pertes.
+N Contrôlez par sous-détail.
+H Comparer des périmètres différents.
+O Mêmes postes.
+T Périmètre clair, moins d’extras.
+Q Forfait ? | Fixe ; au métré sinon.
+Q Plus de quantité ? | Selon le contrat.
+S Comme le prix au kilo.
+es
+U El precio unitario por medición da el total; alcance y forma de medir deben estar claros.
+N Lea la partida.
+N Revise mermas.
+N Verifique con descompuesto.
+H Comparar alcances distintos.
+O Mismas partidas.
+T Alcance claro evita extras.
+Q ¿Alzado? | Fijo; unitario según medida.
+Q ¿Más medición? | Según contrato.
+S Como el precio por kilo.
+ar
+U سعر الوحدة يُضرب في الكمية ليعطي المبلغ، ويجب أن يكون النطاق وطريقة القياس واضحين.
+N اقرأ وصف البند.
+N تحقق من الهالك والنقل.
+N راجع التحليل.
+H مقارنة نطاقات مختلفة.
+O جدولة العروض بنفس البنود.
+T النطاق الواضح يقلل المطالبات.
+Q والمقطوعية؟ | المبلغ ثابت.
+Q وإن زادت الكمية؟ | حسب العقد.
+S مثل سعر الكيلو.
+ru
+U Единичная расценка, умноженная на объём, даёт сумму; объём и правила обмера должны быть ясны.
+N Читайте описание.
+N Проверьте отходы.
+N Проверьте анализом.
+H Сравнивать разный состав.
+O Одинаковые позиции.
+T Ясный состав без допрасценок.
+Q Твёрдая цена? | Фикс; расценка по факту.
+Q Больше объём? | По договору.
+S Как цена за килограмм.
+@ihale
+tr
+U İhalede kapsam ve şartlar ilan edilir, istekliler teklif verir ve uygun olan seçilir. Şartname, çizim ve metraj birlikte okunmalıdır. Teklif süresi ve teminat koşulları önemlidir.
+N Dokümanı tam okuyup soru listesi çıkarın.
+N Metrajı kendiniz kontrol edin.
+N Teklif ve teminat tarihlerini takvime yazın.
+H Sahayı görmeden fiyat vermek.
+O Teklif dosyasının kontrol listesini imzalı kapatın.
+T Kapsam analizi, eksik fiyatlanan işten doğan zararı önler.
+Q Açıklama talebi ne zaman? | İhale dokümanındaki süre içinde.
+Q En düşük teklif kazanır mı? | Ölçüt yöntem ve şartnameye bağlıdır.
+S Evi boyatmak için birkaç ustadan fiyat almak gibi.
+en
+U Tendering publishes scope and terms, bidders offer and the suitable one is chosen; read specification, drawings and quantities together.
+N List questions after full reading.
+N Check quantities yourself.
+N Calendar bid dates.
+H Pricing without seeing the site.
+O Close the bid checklist signed.
+T Scope analysis avoids underpriced items.
+Q When to ask? | Within the stated period.
+Q Does lowest win? | Depends on the criteria.
+S Like getting quotes from several painters.
+de
+U In der Ausschreibung werden Leistung und Bedingungen bekannt gegeben, Angebote eingeholt und vergeben.
+N Fragen listen.
+N Mengen prüfen.
+N Termine eintragen.
+H Ohne Besichtigung.
+O Checkliste zeichnen.
+T Analyse verhindert Verluste.
+Q Fragen wann? | Frist.
+Q Billigster? | Nach Kriterien.
+S Wie mehrere Malerangebote.
+fr
+U L’appel d’offres publie périmètre et conditions, reçoit les offres et choisit.
+N Listez les questions.
+N Vérifiez le métré.
+N Notez les dates.
+H Chiffrer sans visite.
+O Signez la check-list.
+T Analyse évite les pertes.
+Q Quand demander ? | Dans le délai.
+Q Moins-disant ? | Selon critères.
+S Comme comparer des devis.
+es
+U La licitación publica alcance y condiciones, recibe ofertas y adjudica.
+N Liste dudas.
+N Verifique mediciones.
+N Anote fechas.
+H Ofertar sin visitar.
+O Firme la lista.
+T Analizar evita pérdidas.
+Q ¿Cuándo preguntar? | En plazo.
+Q ¿Gana la más baja? | Según criterios.
+S Como pedir presupuestos.
+ar
+U في المناقصة يُعلن النطاق والشروط وتُقدم العروض ويختار المناسب، وتقرأ المواصفات والمخططات والكميات معًا.
+N أعدّ قائمة أسئلة.
+N تحقق من الكميات.
+N سجّل المواعيد.
+H التسعير دون زيارة الموقع.
+O أغلق قائمة الملف بتوقيع.
+T تحليل النطاق يمنع الخسارة.
+Q متى الاستفسار؟ | ضمن المدة.
+Q هل يفوز الأقل؟ | حسب المعايير.
+S مثل أخذ عروض من دهانين.
+ru
+U Тендер объявляет объём и условия, собирает предложения и выбирает подходящее.
+N Составьте вопросы.
+N Проверьте объёмы.
+N Отметьте сроки.
+H Оценивать без осмотра.
+O Закройте чек-лист.
+T Анализ объёма без убытков.
+Q Когда спрашивать? | В срок.
+Q Побеждает дешёвый? | По критериям.
+S Как сметы у маляров.
+@is-kalemi
+tr
+U İş kalemi, keşifte miktarı ve fiyatı olan tanımlı iştir. Her kalemin ölçü birimi ve ölçme usulü vardır. Kalem tarifi belirsizse hakedişte anlaşmazlık çıkar.
+N Kalem numarası ve tarifini eşleştirin.
+N Ölçü birimini ve sınırlarını netleştirin.
+N Metraj föyüyle bağlayın.
+H Aynı işi iki kalemde saymak ya da hiç saymamak.
+O Keşif tablosu ile hakedişi aynı numaralarla yürütün.
+T Net kalem tarifi fazla ödeme ve eksik fiyatlamayı önler.
+Q Yeni iş çıkarsa? | Yeni fiyat tutanağı yapılır.
+Q Kalem sayısı çok mu olmalı? | Takip edilebilir ayrıntıda olmalı.
+S Alışveriş listesindeki her satır gibi.
+en
+U A work item is a defined job with quantity and price, with a unit and measurement rule. Unclear text causes payment disputes.
+N Match number and text.
+N Fix unit and limits.
+N Link to take off sheets.
+H Counting work twice or not at all.
+O Use the same numbers in estimate and payments.
+T Clear items prevent over or under payment.
+Q New work? | A new rate is agreed.
+Q How detailed? | Enough to track.
+S Like each line on a shopping list.
+de
+U Die Position ist eine beschriebene Leistung mit Menge und Preis, Einheit und Aufmaßregel.
+N Nummer und Text.
+N Grenzen festlegen.
+N Mit Aufmaß verknüpfen.
+H Doppelt zählen.
+O Gleiche Nummern.
+T Klare Positionen sparen.
+Q Neue Leistung? | Nachtragspreis.
+Q Detailtiefe? | Verfolgbar.
+S Wie die Einkaufsliste.
+fr
+U Le poste est un travail défini avec quantité, prix, unité et règle de métré.
+N Numéro et libellé.
+N Fixez limites.
+N Liez au métré.
+H Compter deux fois.
+O Mêmes numéros.
+T Postes clairs, moins de litiges.
+Q Travail nouveau ? | Prix nouveau.
+Q Détail ? | Suivable.
+S Comme une liste de courses.
+es
+U La partida es trabajo definido con medición, precio, unidad y criterio.
+N Número y texto.
+N Fije límites.
+N Vincule mediciones.
+H Contar dos veces.
+O Mismos números.
+T Partidas claras ahorran.
+Q ¿Trabajo nuevo? | Precio contradictorio.
+Q ¿Detalle? | Seguible.
+S Como la lista de la compra.
+ar
+U بند العمل عمل محدد بكمية وسعر ووحدة وقاعدة قياس، وغموضه يسبب النزاع.
+N طابق الرقم والوصف.
+N حدد الحدود.
+N اربطه بكشف الكميات.
+H احتساب العمل مرتين.
+O استخدم الأرقام نفسها.
+T البنود الواضحة توفر.
+Q وعمل جديد؟ | يُتفق على سعر.
+Q ما التفصيل؟ | قابل للتتبع.
+S مثل قائمة المشتريات.
+ru
+U Позиция — определённая работа с объёмом, ценой, единицей и правилом обмера.
+N Номер и текст.
+N Задайте границы.
+N Свяжите с ведомостью.
+H Считать дважды.
+O Те же номера.
+T Ясные позиции экономят.
+Q Новая работа? | Новая расценка.
+Q Детализация? | Отслеживаемая.
+S Как список покупок.
+@kesin-kabul
+tr
+U Kesin kabul, geçici kabulden sonraki süre dolunca yapılan son teslimdir. Gizli kusurlar ve geçici kabulde kalan eksikler kontrol edilir. Sonrasında teminat iadesi ve hesap kapanışı yapılır.
+N Kusur listesini tamamlayıp kanıtlayın.
+N Komisyon için tarih isteyin.
+N Kesin kabul tutanağını imzalatın.
+H Eksikleri kapatmadan başvurmak.
+O Teminat ve ödeme kapanış listesini kabul dosyasına ekleyin.
+T Zamanında kabul, teminat maliyetini ve bekleyen parayı azaltır.
+Q Geçici kabul farkı? | Geçici kabul kullanım başlangıcı, kesin kabul son teslimdir.
+Q Sorumluluk biter mi? | Yasadan doğan sorumluluklar sürebilir.
+S Garanti süresi bittiğinde yapılan son kontrol gibi.
+en
+U Final acceptance is the last handover after the defects period; remaining defects are checked, then security is released and accounts close.
+N Close and evidence the defect list.
+N Request the committee date.
+N Sign the record.
+H Applying with open items.
+O Attach release checklist.
+T Timely acceptance frees security money.
+Q Versus provisional? | Provisional starts use; final closes.
+Q Liability ends? | Legal duties may continue.
+S Like the last check at warranty end.
+de
+U Die Schlussabnahme erfolgt nach der Gewährleistungsfrist; Restmängel prüfen, Sicherheit freigeben.
+N Mängel abschließen.
+N Termin beantragen.
+N Protokoll.
+H Mit offenen Punkten.
+O Checkliste.
+T Rechtzeitig spart Bürgschaftskosten.
+Q Vorläufig? | Nutzungsbeginn.
+Q Haftung? | Gesetzlich weiter.
+S Wie Garantie-Endcheck.
+fr
+U La réception définitive suit la période de garantie ; réserves levées, cautions libérées.
+N Soldez les réserves.
+N Demandez la date.
+N Signez le PV.
+H Demander avec réserves ouvertes.
+O Liste de clôture.
+T À temps, caution libérée.
+Q Provisoire ? | Début d’usage.
+Q Responsabilité ? | Légale subsiste.
+S Comme un contrôle fin de garantie.
+es
+U La recepción definitiva sigue al plazo de garantía; se revisan defectos y se libera la fianza.
+N Cierre defectos.
+N Pida fecha.
+N Firme acta.
+H Pedir con pendientes.
+O Lista de cierre.
+T A tiempo libera dinero.
+Q ¿Provisional? | Inicio de uso.
+Q ¿Responsabilidad? | La legal sigue.
+S Como la revisión final.
+ar
+U الاستلام النهائي بعد فترة الضمان، تُفحص العيوب المتبقية ثم يُرد التأمين.
+N أنهِ قائمة العيوب بالإثبات.
+N اطلب موعد اللجنة.
+N وقّع المحضر.
+H التقديم مع نواقص مفتوحة.
+O أرفق قائمة الإغلاق.
+T في الوقت يحرر الأموال.
+Q وما الابتدائي؟ | بداية الاستخدام.
+Q هل تنتهي المسؤولية؟ | القانونية تبقى.
+S مثل فحص نهاية الضمان.
+ru
+U Окончательная приёмка после гарантийного срока: проверяют дефекты, возвращают обеспечение.
+N Закройте дефекты.
+N Запросите дату.
+N Подпишите акт.
+H Подавать с замечаниями.
+O Чек-лист закрытия.
+T Вовремя освободит деньги.
+Q Предварительная? | Начало эксплуатации.
+Q Ответственность? | Законная остаётся.
+S Как проверка в конце гарантии.
+@genel-gider
+tr
+U Genel gider, doğrudan bir iş kalemine yazılamayan maliyetlerdir. Ofis, yönetim, sigorta, şantiye tesisleri ve finansman bu gruba girer. Teklifte oran ya da tutar olarak eklenir. Süre uzadıkça artar.
+N Şantiye genel giderini aylık listeleyin.
+N Merkez payını ayrıca hesaplayın.
+N Süre uzaması senaryosunu ekleyin.
+H Oranı alışkanlıkla koyup gerçek giderleri hesaplamamak.
+O Aylık raporda planlanan ve gerçekleşen genel gideri karşılaştırın.
+T Süreyi kısaltmak genel giderden doğrudan tasarruf sağlar.
+Q Kalıp maliyeti genel gider mi? | Hayır, doğrudan işe yazılır.
+Q Oran kaç olmalı? | Şirket ve işe göre hesaplanır.
+S Evin kirası ve faturası gibi: hiçbir yemeğe yazılmaz ama her ay ödenir.
+en
+U Overheads cannot be assigned to one item: office, management, insurance, site facilities, finance. Added as rate or sum, they grow with duration.
+N List site overheads monthly.
+N Calculate head office share.
+N Add a delay scenario.
+H Using a habitual rate without costs.
+O Compare planned and actual monthly.
+T Shortening duration saves overheads directly.
+Q Is formwork overhead? | No, direct.
+Q What rate? | Calculated per job.
+S Like rent and bills: not part of one meal, still paid.
+de
+U Gemeinkosten lassen sich keiner Position zuordnen; sie wachsen mit der Bauzeit.
+N Monatlich listen.
+N Zentrale rechnen.
+N Verzögerungsfall.
+H Pauschal schätzen.
+O Soll-Ist.
+T Kürzere Bauzeit spart.
+Q Schalung? | Direkt.
+Q Satz? | Je Projekt.
+S Wie Miete.
+fr
+U Les frais généraux ne s’imputent à aucun poste ; ils croissent avec la durée.
+N Listez par mois.
+N Part du siège.
+N Scénario de retard.
+H Taux au hasard.
+O Prévu/réel.
+T Durée réduite, économie.
+Q Coffrage ? | Direct.
+Q Taux ? | Calculé.
+S Comme le loyer.
+es
+U Los gastos generales no van a una partida; crecen con el plazo.
+N Liste mensual.
+N Parte central.
+N Escenario de retraso.
+H Porcentaje por costumbre.
+O Previsto y real.
+T Menor plazo ahorra.
+Q ¿Encofrado? | Directo.
+Q ¿Porcentaje? | Se calcula.
+S Como el alquiler.
+ar
+U المصاريف العامة لا تنسب لبند محدد وتزداد بطول المدة.
+N عددها شهريًا.
+N احسب حصة المركز.
+N أضف سيناريو التأخير.
+H وضع نسبة بالعادة.
+O قارن المخطط بالفعلي.
+T تقصير المدة يوفر مباشرة.
+Q هل القوالب منها؟ | لا، مباشرة.
+Q كم النسبة؟ | تحسب لكل مشروع.
+S مثل الإيجار والفواتير.
+ru
+U Накладные расходы не относятся к позиции и растут со сроком.
+N Перечень по месяцам.
+N Доля центрального офиса.
+N Сценарий задержки.
+H Процент по привычке.
+O План-факт.
+T Короче срок — экономия.
+Q Опалубка? | Прямые.
+Q Процент? | По расчёту.
+S Как аренда.
+@kesim-listesi
+tr
+U Kesim listesi, demir imalatının sırasını ve fire oranını belirler. Projeden pozlar okunur, standart boydan (genellikle 12 m) kesim planlanır. Büküm şekilleri de listeye eklenir.
+N Çap, boy, şekil ve adet sütunlarını eksiksiz doldurun.
+N Bindirme boylarını projeden alın.
+N Artıkları kullanılacak pozlarla eşleştirin.
+H Projeden kontrol etmeden eski listeyi kullanmak.
+O Listeyi revizyon numarasıyla yayınlayın.
+T Optimize kesim demir firesini düşürür; çelikte bu büyük para demektir.
+Q Fire oranı kaç? | Projeye göre değişir; hedefi listeyle belirleyin.
+Q Program kullanılır mı? | Kesim optimizasyonu yazılımları yardımcı olur.
+S Kumaşı kalıplara göre yerleştirip kesmek gibi.
+en
+U A cutting list sets fabrication order and waste: bars read from drawings, cut from stock length (often 12 m), with bending shapes.
+N Complete size, length, shape, count.
+N Take laps from design.
+N Match offcuts to marks.
+H Using an old list without checking.
+O Issue with revision number.
+T Optimised cutting lowers waste, significant for steel.
+Q Waste rate? | Depends on project; set a target.
+Q Software? | Cutting optimisers help.
+S Like laying patterns on fabric.
+de
+U Die Biege- und Schnittliste legt Reihenfolge und Verschnitt fest, aus Lagerlängen (oft 12 m).
+N Vollständig ausfüllen.
+N Stöße laut Plan.
+N Reste zuordnen.
+H Alte Liste nutzen.
+O Mit Revision.
+T Optimierung spart Stahl.
+Q Verschnitt? | Projektabhängig.
+Q Software? | Hilft.
+S Wie Schnittmuster.
+fr
+U La nomenclature de coupe fixe l’ordre et les chutes, à partir des longueurs (souvent 12 m).
+N Tout remplir.
+N Recouvrements au plan.
+N Affectez les chutes.
+H Ancienne liste.
+O Avec indice.
+T Optimiser réduit l’acier perdu.
+Q Taux ? | Selon projet.
+Q Logiciel ? | Utile.
+S Comme un patron sur tissu.
+es
+U La lista de despiece fija orden y merma, a partir de barras (a menudo 12 m).
+N Complete datos.
+N Solapes del plano.
+N Asigne sobrantes.
+H Usar lista vieja.
+O Con revisión.
+T Optimizar ahorra acero.
+Q ¿Merma? | Según obra.
+Q ¿Programa? | Ayuda.
+S Como patrones en tela.
+ar
+U قائمة القص تحدد ترتيب التصنيع ونسبة الهالك من أطوال القضبان (غالبًا 12 م).
+N أكمل القطر والطول والشكل والعدد.
+N خذ التراكب من المشروع.
+N وزّع البقايا على البنود.
+H استعمال قائمة قديمة.
+O أصدرها برقم مراجعة.
+T تحسين القص يقلل هالك الحديد.
+Q كم الهالك؟ | حسب المشروع.
+Q برامج؟ | تساعد.
+S مثل رص الباترون على القماش.
+ru
+U Ведомость раскроя задаёт порядок и отходы из прутков (часто 12 м).
+N Заполните всё.
+N Нахлёсты по проекту.
+N Остатки распределите.
+H Старая ведомость.
+O С номером изменения.
+T Оптимизация экономит сталь.
+Q Отходы? | По проекту.
+Q Программы? | Помогают.
+S Как лекала на ткани.
+@yapi-sinifi
+tr
+U Yapı sınıfı ve grubu, yapının türüne ve karmaşıklığına göre yayımlanan tebliğle belirlenir. Yaklaşık yapı maliyeti bu sınıfa göre hesaplanır; proje, denetim ve harç hesaplarında kullanılır. Tebliğ her yıl güncellenir.
+N Yapının kullanım amacını netleştirin.
+N Güncel tebliğde karşılığını bulun.
+N Alan hesabıyla birlikte dosyaya yazın.
+H Geçen yılın tebliğini kullanmak.
+O Sınıf seçimini gerekçesiyle not edin.
+T Doğru sınıf, eksik harç cezasını ya da fazla ödemeyi önler.
+Q Birim maliyet nereden? | İlgili yılın resmi tebliğinden.
+Q Birden fazla kullanım? | Tebliğdeki açıklamalara bakın.
+S Uçak biletindeki sınıf gibi: sınıf, ödeyeceğiniz tutarı belirler.
+en
+U Building class and group are set by an annual communiqué according to type and complexity; approximate cost, design, inspection and permit fees follow.
+N Define the use.
+N Find it in the current edition.
+N Record with areas.
+H Using last year’s edition.
+O Note the reasoning.
+T Right class avoids penalties and overpayment.
+Q Unit cost source? | The year’s official communiqué.
+Q Mixed use? | Read its notes.
+S Like a ticket class setting the fare.
+de
+U Gebäudeklasse und -gruppe werden jährlich amtlich festgelegt; Kosten und Gebühren richten sich danach.
+N Nutzung klären.
+N Aktuelle Fassung.
+N Mit Flächen ablegen.
+H Vorjahr nutzen.
+O Begründung.
+T Richtige Klasse spart.
+Q Kostensatz? | Amtlich.
+Q Mischnutzung? | Hinweise lesen.
+S Wie die Ticketklasse.
+fr
+U La classe et le groupe du bâtiment sont fixés chaque année ; coûts et droits en découlent.
+N Définissez l’usage.
+N Texte en vigueur.
+N Notez avec surfaces.
+H Ancien barème.
+O Justifiez.
+T Bonne classe, pas d’amende.
+Q Coût ? | Barème officiel.
+Q Mixte ? | Lisez les notes.
+S Comme la classe d’un billet.
+es
+U La clase y grupo del edificio se fijan cada año; de ello salen costes y tasas.
+N Defina uso.
+N Edición vigente.
+N Anote con superficies.
+H Edición anterior.
+O Justifique.
+T Clase correcta ahorra.
+Q ¿Coste? | Texto oficial.
+Q ¿Mixto? | Lea notas.
+S Como la clase del billete.
+ar
+U صنف المبنى ومجموعته يحدد ببلاغ سنوي حسب النوع والتعقيد، وعليه تُحسب التكلفة والرسوم.
+N حدد الاستعمال.
+N ابحث في الإصدار الحالي.
+N دوّنه مع المساحات.
+H استخدام إصدار العام الماضي.
+O اذكر السبب.
+T الصنف الصحيح يمنع الغرامة.
+Q مصدر الكلفة؟ | البلاغ الرسمي.
+Q استعمال مختلط؟ | راجع الملاحظات.
+S مثل درجة التذكرة.
+ru
+U Класс и группа здания задаются ежегодным официальным перечнем; по ним стоимость и сборы.
+N Определите назначение.
+N Текущая редакция.
+N Запишите с площадями.
+H Прошлогодняя редакция.
+O Обоснуйте.
+T Верный класс без штрафов.
+Q Стоимость? | Официальный перечень.
+Q Смешанное? | Читайте примечания.
+S Как класс билета.
+@yasam-dongusu-maliyeti
+tr
+U Yaşam döngüsü maliyeti, yalnız yapım bedelini değil yıllar boyu enerji, bakım, yenileme ve ömür sonu giderlerini de toplar. Karşılaştırmada zaman içindeki para değeri dikkate alınır. Tasarım kararları erken verildiğinde etkisi büyüktür.
+N Karşılaştırılacak seçenekleri tanımlayın.
+N Enerji ve bakım varsayımlarını yazın.
+N Belirli yıl için toplamı iskonto ile hesaplayın.
+H Varsayımları yazmadan sonuç sunmak.
+O Hesabı varsayım tablosuyla birlikte dosyalayın.
+T Yalıtım ve verimli cihaz gibi kararlar çoğu kez işletmede geri döner.
+Q Hangi süre? | Yapının kullanım süresine göre seçilir.
+Q Ucuz olan hep iyi mi? | Toplam maliyet farklı çıkabilir.
+S Araba alırken yalnız fiyata değil yakıt ve bakıma bakmak gibi.
+en
+U Life cycle cost adds energy, maintenance, renewal and end of life to construction cost, discounting over time; early design choices matter most.
+N Define options.
+N State assumptions.
+N Discount over a chosen period.
+H Presenting results without assumptions.
+O File with assumption table.
+T Insulation and efficient plant often pay back.
+Q Period? | By building life.
+Q Cheapest best? | Totals may differ.
+S Like counting fuel when buying a car.
+de
+U Lebenszykluskosten addieren Energie, Wartung, Erneuerung zum Bau, abgezinst.
+N Varianten definieren.
+N Annahmen nennen.
+N Abzinsen.
+H Ohne Annahmen.
+O Ablegen.
+T Dämmung zahlt sich aus.
+Q Zeitraum? | Nutzungsdauer.
+Q Billigste? | Nicht immer.
+S Wie beim Autokauf.
+fr
+U Le coût global ajoute énergie, entretien, renouvellement et fin de vie, actualisés.
+N Définissez les variantes.
+N Écrivez les hypothèses.
+N Actualisez.
+H Sans hypothèses.
+O Archivez.
+T L’isolation se rembourse.
+Q Durée ? | Vie du bâtiment.
+Q Moins cher ? | Pas toujours.
+S Comme l’achat d’une voiture.
+es
+U El coste del ciclo de vida suma energía, mantenimiento, renovación y fin de vida, descontados.
+N Defina opciones.
+N Anote supuestos.
+N Descuente.
+H Sin supuestos.
+O Archive.
+T Aislar suele compensar.
+Q ¿Plazo? | Vida útil.
+Q ¿Más barato? | No siempre.
+S Como comprar coche.
+ar
+U تكلفة دورة الحياة تجمع الطاقة والصيانة والتجديد ونهاية العمر مع البناء بقيمة مخصومة.
+N عرّف الخيارات.
+N اكتب الافتراضات.
+N اخصم على مدة.
+H عرض النتائج دون افتراضات.
+O أرفقها بجدول.
+T العزل غالبًا يسترد ثمنه.
+Q أي مدة؟ | عمر المبنى.
+Q الأرخص أفضل؟ | ليس دائمًا.
+S مثل شراء سيارة مع وقودها.
+ru
+U Стоимость жизненного цикла включает энергию, обслуживание, замены и утилизацию с дисконтом.
+N Определите варианты.
+N Запишите допущения.
+N Дисконтируйте.
+H Без допущений.
+O Сохраните расчёт.
+T Утепление часто окупается.
+Q Срок? | Срок службы.
+Q Дешёвое лучше? | Не всегда.
+S Как покупка машины.
+@stopaj
+tr
+U Stopajda ödemeyi yapan, vergiyi keserek hak sahibine net tutarı öder. İnşaatta yıllara yaygın işlerde hakediş ödemelerinden kesinti yapılabilir. Oran ve kapsam güncel mevzuata bağlıdır.
+N Sözleşmenin stopaj durumunu muhasebeyle teyit edin.
+N Güncel oranı resmi metinden alın.
+N Makbuz ve beyannameyi dosyalayın.
+H Stopajı net tutarda unutup nakit planını bozmak.
+O Hakediş tablosunda kesinti sütunu açın.
+T Doğru hesap ceza ve gecikme faizini önler.
+Q Stopaj mahsup edilir mi? | Yıllık vergi hesabında kural ve koşullara göre.
+Q Kimin yükümlülüğü? | Ödemeyi yapanın.
+S Maaştan verginin kesilip size kalanın ödenmesi gibi.
+en
+U Withholding tax is deducted by the payer who pays the net amount; on multi year construction, payments may be withheld. Rates depend on current law.
+N Confirm with accounting.
+N Take the current rate officially.
+N File receipts.
+H Forgetting it in cash planning.
+O Add a deduction column.
+T Correct handling avoids penalties.
+Q Is it offset? | Under annual tax rules.
+Q Whose duty? | The payer’s.
+S Like tax taken from your salary.
+de
+U Die Quellensteuer behält der Zahlende ein; Satz nach geltendem Recht.
+N Mit Buchhaltung klären.
+N Aktuellen Satz.
+N Belege.
+H In Liquidität vergessen.
+O Spalte Abzug.
+T Vermeidet Säumnis.
+Q Anrechenbar? | Nach Regeln.
+Q Pflicht? | Zahler.
+S Wie Lohnsteuer.
+fr
+U La retenue à la source est prélevée par le payeur ; taux selon la loi en vigueur.
+N Confirmez en comptabilité.
+N Taux officiel.
+N Justificatifs.
+H L’oublier en trésorerie.
+O Colonne retenue.
+T Évite pénalités.
+Q Imputable ? | Selon règles.
+Q Qui ? | Le payeur.
+S Comme l’impôt sur salaire.
+es
+U La retención la practica el pagador; el tipo depende de la norma vigente.
+N Confirme con contabilidad.
+N Tipo oficial.
+N Guarde justificantes.
+H Olvidarla en caja.
+O Columna de retención.
+T Evita multas.
+Q ¿Se compensa? | Según normas.
+Q ¿Quién? | El pagador.
+S Como el IRPF del sueldo.
+ar
+U الاقتطاع من المنبع يخصمه الدافع ويدفع الصافي، ونسبته حسب القانون الحالي.
+N أكد مع المحاسبة.
+N خذ النسبة الرسمية.
+N احفظ الإيصالات.
+H نسيانه في خطة السيولة.
+O أضف عمود الخصم.
+T يمنع الغرامات.
+Q هل يقاص؟ | وفق القواعد.
+Q على من؟ | الدافع.
+S مثل ضريبة الراتب.
+ru
+U Налог у источника удерживает плательщик; ставка по действующему закону.
+N Уточните в бухгалтерии.
+N Официальная ставка.
+N Храните квитанции.
+H Забыть в кассовом плане.
+O Колонка удержаний.
+T Без штрафов.
+Q Зачитывается? | По правилам.
+Q Чья обязанность? | Плательщика.
+S Как налог с зарплаты.
+@bakim-suresi
+tr
+U Bakım süresi, işin teslim edildiği ama kusurların izlendiği dönemdir. Ortaya çıkan eksikler yüklenici tarafından giderilir. Süre ve kapsam sözleşmede yazılır.
+N Bakım süresi başlangıcını tutanakla belirleyin.
+N Kusurları tarih ve konumla kaydedin.
+N Giderilen işleri fotoğrafla kapatın.
+H Sözlü bildirimle yetinmek.
+O Kusur takip listesini tarihli tutun.
+T Erken bildirim küçük kusurun büyümesini ve büyük onarımı önler.
+Q Her arıza yüklenicide mi? | Kullanım hatası ve dış etkenler ayrı değerlendirilir.
+Q Teminat ne olur? | Kesin kabule kadar tutulabilir.
+S Telefon garantisi gibi: kusur varsa firmaya bildirilir.
+en
+U The defects period follows handover; defects are fixed by the contractor, as the contract states.
+N Record its start.
+N Log defects with date and place.
+N Close with photos.
+H Relying on verbal notice.
+O Keep a dated defect list.
+T Early notice prevents larger repairs.
+Q All faults? | Misuse and external causes are separate.
+Q Security? | May be held till final acceptance.
+S Like a phone warranty.
+de
+U In der Gewährleistungszeit behebt der Auftragnehmer Mängel laut Vertrag.
+N Beginn protokollieren.
+N Mängel erfassen.
+N Mit Foto schließen.
+H Mündlich melden.
+O Liste führen.
+T Früh melden spart.
+Q Alle? | Fehlgebrauch ausgenommen.
+Q Sicherheit? | Bis Schlussabnahme.
+S Wie Garantie.
+fr
+U Durant la période de garantie, l’entreprise corrige les défauts selon le contrat.
+N Actez le début.
+N Notez les défauts.
+N Soldez avec photos.
+H Signaler à l’oral.
+O Liste datée.
+T Signaler tôt évite gros travaux.
+Q Tout ? | Hors mauvais usage.
+Q Caution ? | Jusqu’au définitif.
+S Comme une garantie.
+es
+U En el periodo de garantía el contratista corrige defectos según contrato.
+N Registre el inicio.
+N Anote defectos.
+N Cierre con fotos.
+H Aviso verbal.
+O Lista fechada.
+T Avisar pronto ahorra.
+Q ¿Todo? | Salvo mal uso.
+Q ¿Fianza? | Hasta la definitiva.
+S Como una garantía.
+ar
+U خلال فترة الضمان يعالج المقاول العيوب وفق العقد.
+N وثّق تاريخ البدء.
+N سجّل العيوب بالتاريخ والمكان.
+N أغلقها بالصور.
+H الاكتفاء بالإبلاغ الشفهي.
+O قائمة مؤرخة.
+T الإبلاغ المبكر يمنع إصلاحًا كبيرًا.
+Q كل الأعطال؟ | سوء الاستعمال يستثنى.
+Q التأمين؟ | قد يبقى حتى النهائي.
+S مثل كفالة الهاتف.
+ru
+U В гарантийный период подрядчик устраняет дефекты по договору.
+N Зафиксируйте начало.
+N Записывайте дефекты.
+N Закрывайте с фото.
+H Только устно.
+O Журнал с датами.
+T Раннее сообщение экономит.
+Q Всё? | Кроме неправильной эксплуатации.
+Q Обеспечение? | До окончательной приёмки.
+S Как гарантия на телефон.
+@kdv
+tr
+U KDV, mal ve hizmet satışında eklenen dolaylı vergidir. Faturada ayrıca gösterilir. İnşaatta oran, işin türü ve alan gibi koşullara göre değişir; güncel mevzuattan teyit edilmelidir.
+N Sözleşmede KDV durumunu açık yazın.
+N Fatura ve hakedişte ayrı satırda gösterin.
+N Güncel oranı resmi kaynaktan alın.
+H KDV dahil fiyatı KDV hariçle karıştırmak.
+O Nakit akışında KDV ödeme ve mahsup tarihlerini planlayın.
+T Baştan netlik, fiyat anlaşmazlığı ve ek ödeme riskini azaltır.
+Q Tevkifat ne? | Belli işlerde KDV’nin bir kısmını alıcının beyan etmesidir.
+Q Oran her yapıda aynı mı? | Hayır, koşullara göre değişir.
+S Kasadaki fişte ayrı yazan vergi satırı gibi.
+en
+U VAT is an indirect tax on goods and services, shown separately; construction rates vary with conditions, check current law.
+N State VAT status in contracts.
+N Show it on invoices.
+N Take the official rate.
+H Mixing inclusive and exclusive prices.
+O Plan VAT in cash flow.
+T Clarity avoids price disputes.
+Q Reverse charge? | The buyer declares part for some works.
+Q Same rate? | No, it depends.
+S Like the tax line on a receipt.
+de
+U Die Mehrwertsteuer wird gesondert ausgewiesen; Sätze nach geltendem Recht.
+N Im Vertrag klar.
+N Auf Rechnungen.
+N Aktuellen Satz.
+H Brutto und netto verwechseln.
+O Liquidität planen.
+T Klarheit spart Streit.
+Q Umkehr? | Bei bestimmten Leistungen.
+Q Gleicher Satz? | Nein.
+S Wie auf dem Kassenbon.
+fr
+U La TVA est affichée à part ; taux selon la réglementation.
+N Précisez au contrat.
+N Sur factures.
+N Taux officiel.
+H Confondre HT et TTC.
+O Trésorerie.
+T Clarté, moins de litiges.
+Q Autoliquidation ? | Pour certains travaux.
+Q Même taux ? | Non.
+S Comme sur un ticket.
+es
+U El IVA se indica aparte; el tipo depende de la norma vigente.
+N Aclare en contrato.
+N En facturas.
+N Tipo oficial.
+H Confundir con y sin IVA.
+O En tesorería.
+T Claridad evita disputas.
+Q ¿Inversión del sujeto? | En ciertos trabajos.
+Q ¿Mismo tipo? | No.
+S Como en el tique.
+ar
+U ضريبة القيمة المضافة تظهر منفصلة، ونسبتها حسب القانون الحالي.
+N وضّح وضعها في العقد.
+N أظهرها في الفواتير.
+N خذ النسبة الرسمية.
+H الخلط بين السعر شامل الضريبة وغير الشامل.
+O خطط لها في السيولة.
+T الوضوح يمنع النزاع.
+Q الاحتساب العكسي؟ | في أعمال محددة.
+Q نسبة واحدة؟ | لا.
+S مثل سطر الضريبة في الإيصال.
+ru
+U НДС указывают отдельно; ставка по действующему закону.
+N Пропишите в договоре.
+N В счетах отдельно.
+N Официальная ставка.
+H Путать с НДС и без.
+O В кассовом плане.
+T Ясность без споров.
+Q Обратное начисление? | Для некоторых работ.
+Q Одна ставка? | Нет.
+S Как строка в чеке.
+@is-paketi
+tr
+U İş paketi, sorumlusu, süresi ve bütçesi belli küçük bir iş grubudur. İlerleme ve maliyet bu seviyede ölçülür. Paket çok büyükse takip zorlaşır, çok küçükse yönetim yükü artar.
+N Teslim çıktısını tanımlayın.
+N Sorumlu, başlangıç ve bitiş atayın.
+N Kazanılan değer ölçme yöntemini seçin.
+H Paketi “devam ediyor” diye ölçüsüz bırakmak.
+O WBS kodlarını iş programı ve bütçeyle aynı tutun.
+T Ölçülebilir paket, sapmayı erken gösterip düzeltme maliyetini azaltır.
+Q WBS ile ilişkisi? | İş paketi WBS’nin en alt seviyesidir.
+Q Ne kadar büyük olmalı? | Raporlama dönemi içinde anlamlı ilerleme görülmeli.
+S Büyük temizliği oda oda listelemek gibi.
+en
+U A work package is a small group with owner, duration and budget where progress and cost are measured; too big hides problems, too small adds admin.
+N Define the deliverable.
+N Assign owner and dates.
+N Pick an earned value method.
+H Leaving it just “in progress”.
+O Keep codes identical in schedule and budget.
+T Measurable packages show drift early.
+Q Relation to WBS? | Its lowest level.
+Q How big? | Progress visible each period.
+S Like listing cleaning room by room.
+de
+U Das Arbeitspaket hat Verantwortliche, Dauer, Budget; hier wird gemessen.
+N Ergebnis definieren.
+N Zuweisen.
+N Messmethode wählen.
+H Nur „läuft“.
+O Gleiche Codes.
+T Früh Abweichung sehen.
+Q PSP? | Unterste Ebene.
+Q Größe? | Fortschritt je Periode.
+S Wie Putzplan.
+fr
+U Le lot de travail a responsable, durée et budget ; on y mesure avancement et coût.
+N Définissez le livrable.
+N Affectez dates.
+N Choisissez la mesure.
+H « En cours » sans chiffre.
+O Mêmes codes.
+T Dérive vue tôt.
+Q WBS ? | Niveau le plus bas.
+Q Taille ? | Avancement visible.
+S Comme ménage pièce par pièce.
+es
+U El paquete de trabajo tiene responsable, plazo y presupuesto; ahí se mide.
+N Defina entregable.
+N Asigne fechas.
+N Elija método.
+H «En curso» sin cifra.
+O Mismos códigos.
+T Detecta desvíos pronto.
+Q ¿EDT? | Nivel inferior.
+Q ¿Tamaño? | Avance visible.
+S Como limpiar por habitaciones.
+ar
+U حزمة العمل مجموعة صغيرة لها مسؤول ومدة وميزانية ويقاس عندها التقدم والكلفة.
+N عرّف المخرج.
+N حدد المسؤول والتواريخ.
+N اختر طريقة القياس.
+H تركها «قيد التنفيذ» دون قياس.
+O وحّد الرموز مع البرنامج والميزانية.
+T الحزم القابلة للقياس تكشف الانحراف مبكرًا.
+Q وعلاقتها بهيكل العمل؟ | أدنى مستوى فيه.
+Q ما حجمها؟ | يظهر تقدم كل فترة.
+S مثل تنظيف البيت غرفة غرفة.
+ru
+U Пакет работ имеет ответственного, срок и бюджет; здесь меряют ход и затраты.
+N Определите результат.
+N Назначьте даты.
+N Выберите метод.
+H «В работе» без цифр.
+O Единые коды.
+T Отклонение видно рано.
+Q ИСР? | Нижний уровень.
+Q Размер? | Виден прогресс за период.
+S Как уборка по комнатам.
+@tahsilat
+tr
+U Tahsilat, hakediş ya da faturanın parası hesaba geçtiğinde tamamlanır. Onay, fatura ve ödeme vadesi arasında gecikme olabilir. Nakit akışını bu tarihler belirler.
+N Fatura ve vade tarihini takip edin.
+N Gecikmeyi yazıyla hatırlatın.
+N Aylık yaşlandırma listesi tutun.
+H Hakediş onaylandı diye parayı gelmiş saymak.
+O Tahsilat ve ödeme takvimini aynı tabloda gösterin.
+T Zamanında tahsilat finansman maliyetini düşürür.
+Q Gecikme faizi alınır mı? | Sözleşme ve mevzuata göre.
+Q Temlik ne? | Alacağın başka kişiye devridir.
+S Maaşın hesaba geçmesi: rakam yazılı olmak yetmez, para gelmeli.
+en
+U Collection is complete only when money arrives; approval, invoice and due dates drive cash flow.
+N Track invoice and due dates.
+N Remind in writing.
+N Keep an ageing list.
+H Counting approved as paid.
+O Show in and out on one table.
+T Timely collection lowers finance cost.
+Q Late interest? | Per contract and law.
+Q Assignment? | Transfer of receivable.
+S Like salary: it counts when it lands.
+de
+U Der Zahlungseingang zählt, nicht die Freigabe; Fristen bestimmen die Liquidität.
+N Fälligkeiten verfolgen.
+N Schriftlich mahnen.
+N Altersliste.
+H Freigabe als Geld zählen.
+O Eine Tabelle.
+T Pünktlich spart Zins.
+Q Verzugszins? | Nach Vertrag.
+Q Abtretung? | Forderung übertragen.
+S Wie Gehaltseingang.
+fr
+U L’encaissement n’est fait qu’à l’arrivée de l’argent ; les échéances pilotent la trésorerie.
+N Suivez les échéances.
+N Relancez par écrit.
+N Balance âgée.
+H Compter l’approuvé comme payé.
+O Un seul tableau.
+T À temps, moins de frais.
+Q Intérêts ? | Selon contrat.
+Q Cession ? | Transfert de créance.
+S Comme le salaire versé.
+es
+U El cobro se completa cuando entra el dinero; los vencimientos marcan la caja.
+N Siga vencimientos.
+N Reclame por escrito.
+N Lista de antigüedad.
+H Dar por cobrado lo aprobado.
+O Una tabla.
+T Cobrar a tiempo abarata.
+Q ¿Intereses? | Según contrato.
+Q ¿Cesión? | Transferir crédito.
+S Como el sueldo ingresado.
+ar
+U التحصيل يتم عند وصول المال، ومواعيد الاستحقاق تحدد السيولة.
+N تابع تواريخ الفواتير.
+N ذكّر كتابيًا.
+N قائمة أعمار الديون.
+H اعتبار المعتمد مدفوعًا.
+O جدول واحد للداخل والخارج.
+T التحصيل في وقته يقلل الكلفة.
+Q فائدة التأخير؟ | حسب العقد.
+Q الحوالة؟ | نقل الحق لآخر.
+S مثل وصول الراتب.
+ru
+U Поступление — когда деньги на счёте; сроки оплаты определяют денежный поток.
+N Следите за сроками.
+N Напоминайте письменно.
+N Список по давности.
+H Считать согласованное оплаченным.
+O Одна таблица.
+T Вовремя — дешевле финансирование.
+Q Пени? | По договору.
+Q Уступка? | Передача долга.
+S Как зарплата на счёте.

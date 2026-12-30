@@ -1,0 +1,1170 @@
+@planlanan-deger
+tr
+U Planlanan değer, rapor tarihine kadar bitmiş olması gereken işin bütçe tutarıdır. İş programındaki faaliyetlere bütçe dağıtılarak bulunur. Kazanılan değerle karşılaştırılınca işin programın önünde mi gerisinde mi olduğu görülür.
+N Bütçeyi faaliyetlere dağıtın.
+N Rapor tarihindeki planlanan yüzdeleri okuyun.
+N Tutarları toplayıp PV olarak kaydedin.
+H Onaylı programı her ay sessizce değiştirip karşılaştırmak.
+O Onaylı referans programı saklayın, raporu ona göre hazırlayın.
+T Gecikmeyi erken görmek hızlandırma masrafını azaltır.
+Q PV paranın harcandığını gösterir mi? | Hayır, yalnız planı gösterir.
+Q Program yoksa? | Güvenilir PV hesaplanamaz.
+S Aylık 10 sayfa okumayı hedeflemek ve 3. ayın sonunda 30 sayfa beklemek gibi.
+en
+U Planned value is the budgeted cost of work that should be done by the report date, found by spreading budget over schedule activities and compared with earned value.
+N Spread budget over activities.
+N Read planned percentages.
+N Sum as PV.
+H Quietly changing the approved schedule.
+O Keep the baseline and report against it.
+T Early delay detection saves acceleration cost.
+Q Does PV show spending? | No, only the plan.
+Q Without a schedule? | No reliable PV.
+S Like aiming for 10 pages a month.
+de
+U Der Planwert ist der Budgetwert der bis zum Stichtag geplanten Arbeit und wird mit dem Fertigstellungswert verglichen.
+N Budget verteilen.
+N Planprozente lesen.
+N Summieren.
+H Basisplan still ändern.
+O Basisplan sichern.
+T Früh erkennen spart.
+Q Zeigt er Ausgaben? | Nein.
+Q Ohne Terminplan? | Nicht verlässlich.
+S Wie 10 Seiten je Monat planen.
+fr
+U La valeur planifiée est le budget du travail prévu à la date du rapport, comparée à la valeur acquise.
+N Répartissez le budget.
+N Lisez les pourcentages prévus.
+N Additionnez.
+H Modifier le planning de référence.
+O Conservez la référence.
+T Voir tôt le retard économise.
+Q Montre-t-elle les dépenses ? | Non.
+Q Sans planning ? | Pas fiable.
+S Comme viser 10 pages par mois.
+es
+U El valor planificado es el presupuesto del trabajo previsto hasta la fecha del informe y se compara con el valor ganado.
+N Reparta el presupuesto.
+N Lea porcentajes previstos.
+N Sume.
+H Cambiar la línea base.
+O Guarde la línea base.
+T Detectar pronto ahorra.
+Q ¿Muestra gasto? | No.
+Q ¿Sin programa? | No es fiable.
+S Como leer 10 páginas al mes.
+ar
+U القيمة المخططة هي ميزانية العمل المفترض إنجازه حتى تاريخ التقرير، وتقارن بالقيمة المكتسبة.
+N وزّع الميزانية على الأنشطة.
+N اقرأ النسب المخططة.
+N اجمعها.
+H تعديل البرنامج المعتمد بصمت.
+O احتفظ بخط الأساس.
+T اكتشاف التأخر مبكرًا يوفر.
+Q هل تبين الصرف؟ | لا، الخطة فقط.
+Q دون برنامج؟ | لا تكون موثوقة.
+S مثل هدف 10 صفحات شهريًا.
+ru
+U Плановый объём — бюджет работ, запланированных к дате отчёта; его сравнивают с освоенным.
+N Разнесите бюджет.
+N Считайте плановые проценты.
+N Суммируйте.
+H Тихо менять базовый план.
+O Храните базовый план.
+T Раннее выявление экономит.
+Q Это расходы? | Нет.
+Q Без графика? | Ненадёжно.
+S Как план 10 страниц в месяц.
+@kazanilan-deger
+tr
+U Kazanılan değer, rapor tarihine kadar gerçekten bitirilen işin bütçedeki karşılığıdır. Harcanan parayla değil, biten miktarla hesaplanır. Planlanan değerle programı, gerçekleşen maliyetle bütçeyi kontrol eder.
+N Biten miktarı sahada ölçün.
+N Kalem bütçesiyle çarpın.
+N PV ve AC ile karşılaştırın.
+H Harcanan parayı ilerleme saymak.
+O Ölçüm kurallarını kalem bazında önceden yazın.
+T Sapmayı erken görmek bütçe aşımını küçültür.
+Q EV eksi AC negatifse? | İş bütçeden pahalıya yapılıyor.
+Q EV eksi PV negatifse? | İş programın gerisinde.
+S 100 sayfalık işin 40’ı bitti ise kazandığınız 40’ın bütçesidir.
+en
+U Earned value is the budgeted worth of work actually done by the report date, measured by quantity not spending, and used to check schedule and cost.
+N Measure completed quantities.
+N Multiply by budget.
+N Compare with PV and AC.
+H Counting spending as progress.
+O Write measurement rules in advance.
+T Early variance detection limits overrun.
+Q EV minus AC negative? | Over cost.
+Q EV minus PV negative? | Behind schedule.
+S 40 of 100 pages done earns 40 pages’ budget.
+de
+U Der Fertigstellungswert ist der Budgetwert der tatsächlich erbrachten Leistung, nach Mengen gemessen.
+N Mengen messen.
+N Mit Budget multiplizieren.
+N Mit PV und AC vergleichen.
+H Ausgaben als Fortschritt.
+O Regeln festlegen.
+T Früh reagieren spart.
+Q EV−AC negativ? | Zu teuer.
+Q EV−PV negativ? | Verzug.
+S 40 von 100 Seiten.
+fr
+U La valeur acquise est le budget du travail réellement fait, mesuré en quantités.
+N Mesurez.
+N Multipliez par le budget.
+N Comparez à PV et AC.
+H Compter la dépense comme avancement.
+O Fixez les règles.
+T Réagir tôt économise.
+Q EV−AC négatif ? | Surcoût.
+Q EV−PV négatif ? | Retard.
+S 40 pages sur 100.
+es
+U El valor ganado es el presupuesto del trabajo realmente hecho, medido en cantidades.
+N Mida.
+N Multiplique por presupuesto.
+N Compare con PV y AC.
+H Contar gasto como avance.
+O Fije reglas.
+T Actuar pronto ahorra.
+Q ¿EV−AC negativo? | Sobrecoste.
+Q ¿EV−PV negativo? | Retraso.
+S 40 de 100 páginas.
+ar
+U القيمة المكتسبة هي ميزانية العمل المنجز فعلًا، وتقاس بالكميات لا بالصرف.
+N قس الكميات المنجزة.
+N اضربها في الميزانية.
+N قارنها بـ PV وAC.
+H اعتبار الصرف تقدمًا.
+O اكتب قواعد القياس مسبقًا.
+T الكشف المبكر يقلل التجاوز.
+Q إذا كان EV−AC سالبًا؟ | تجاوز كلفة.
+Q إذا كان EV−PV سالبًا؟ | تأخر.
+S إنجاز 40 من 100 صفحة.
+ru
+U Освоенный объём — бюджетная стоимость реально выполненной работы по объёмам.
+N Замерьте объёмы.
+N Умножьте на бюджет.
+N Сравните с PV и AC.
+H Считать расходы прогрессом.
+O Правила заранее.
+T Ранняя реакция экономит.
+Q EV−AC < 0? | Перерасход.
+Q EV−PV < 0? | Отставание.
+S 40 страниц из 100.
+@gerceklesen-maliyet
+tr
+U Gerçekleşen maliyet, yapılan iş için rapor tarihine kadar oluşan harcamadır. Fatura gelmemiş işler tahakkukla eklenir. Malzeme stoğu ile kullanılan malzeme ayrı izlenmelidir.
+N Faturaları iş kalemlerine dağıtın.
+N Tahakkuk listesini ekleyin.
+N Stok ve avansı ayrı tutun.
+H Ödemeyi maliyetle aynı saymak.
+O Muhasebe kayıtlarını saha miktarlarıyla aylık mutabık yapın.
+T Kalemdeki sapmayı hemen görmek fiyat ve miktar kaybını durdurur.
+Q Avans maliyet mi? | İş yapılana kadar ayrı izlenir.
+Q AC ne zaman toplanır? | Her rapor döneminde.
+S Ay sonunda henüz gelmemiş elektrik faturasını da hesaba katmak gibi.
+en
+U Actual cost is what the completed work has cost by the report date, including accruals; stock and used material are tracked separately.
+N Allocate invoices.
+N Add accruals.
+N Keep stock and advances apart.
+H Treating payment as cost.
+O Reconcile accounts and site quantities monthly.
+T Seeing item variance early stops losses.
+Q Is an advance a cost? | Tracked separately until work is done.
+Q When collected? | Every period.
+S Like counting an unbilled power bill.
+de
+U Die Ist-Kosten umfassen den bis zum Stichtag entstandenen Aufwand samt Abgrenzungen.
+N Rechnungen zuordnen.
+N Abgrenzen.
+N Lager getrennt.
+H Zahlung gleich Kosten.
+O Monatlich abstimmen.
+T Früh erkennen spart.
+Q Anzahlung? | Getrennt.
+Q Wann? | Je Periode.
+S Wie offene Stromrechnung.
+fr
+U Le coût réel comprend les dépenses engagées à la date, charges à payer incluses.
+N Affectez les factures.
+N Ajoutez les provisions.
+N Séparez stock et avances.
+H Confondre paiement et coût.
+O Rapprochement mensuel.
+T Voir tôt les écarts.
+Q Avance ? | À part.
+Q Quand ? | Chaque période.
+S Comme une facture non reçue.
+es
+U El coste real incluye lo gastado hasta la fecha, con devengos.
+N Asigne facturas.
+N Añada devengos.
+N Separe stock y anticipos.
+H Confundir pago con coste.
+O Conciliación mensual.
+T Detectar pronto ahorra.
+Q ¿Anticipo? | Aparte.
+Q ¿Cuándo? | Cada periodo.
+S Como la factura pendiente.
+ar
+U التكلفة الفعلية هي ما صُرف حتى تاريخ التقرير شاملة المستحقات غير المفوترة.
+N وزّع الفواتير على البنود.
+N أضف المستحقات.
+N افصل المخزون والسلف.
+H اعتبار الدفع هو الكلفة.
+O طابق الحسابات مع الموقع شهريًا.
+T الكشف المبكر يوقف الخسارة.
+Q هل السلفة كلفة؟ | تتابع منفصلة.
+Q متى تجمع؟ | كل فترة.
+S مثل فاتورة لم تصل بعد.
+ru
+U Фактические затраты — расходы к дате отчёта, включая начисления.
+N Разнесите счета.
+N Добавьте начисления.
+N Склад и авансы отдельно.
+H Платёж = затраты.
+O Ежемесячная сверка.
+T Раннее выявление экономит.
+Q Аванс? | Отдельно.
+Q Когда? | Каждый период.
+S Как ещё не пришедший счёт.
+@satin-alma
+tr
+U Satın alma, ihtiyacın tanımlanmasıyla başlar; teklif alma, karşılaştırma, sipariş ve teslim kontrolüyle sürer. Uzun teslim süreli kalemler programa erken yazılır. Teknik şartname siparişe eklenir.
+N Talep formunu miktar ve şartnameyle açın.
+N En az 2-3 teklifi aynı koşullarda karşılaştırın.
+N Teslimde irsaliyeyle siparişi eşleştirin.
+H Yalnız birim fiyata bakıp teslim süresini ve şartı atlamak.
+O Onaylı malzeme listesini siparişle kontrol edin.
+T Erken sipariş acil alım ve bekleme masrafını önler.
+Q Teklifler nasıl karşılaştırılır? | Aynı miktar, teslim yeri ve ödeme koşuluyla.
+Q Sipariş sözlü olur mu? | Yazılı olmalı.
+S Düğün için salonu aylar önce ayırtmak gibi.
+en
+U Procurement runs from need to quotes, comparison, order and receiving check; long lead items go into the schedule early with specifications attached.
+N Request with quantity and spec.
+N Compare 2-3 quotes equally.
+N Match delivery to order.
+H Judging on unit price alone.
+O Check approved materials.
+T Early ordering avoids rush costs.
+Q How to compare? | Same terms.
+Q Verbal order? | Put it in writing.
+S Like booking a wedding hall early.
+de
+U Die Beschaffung reicht vom Bedarf bis zur Eingangskontrolle; lange Lieferzeiten früh einplanen.
+N Anfrage mit Spezifikation.
+N Angebote vergleichen.
+N Lieferung prüfen.
+H Nur Preis beachten.
+O Freigegebene Materialien.
+T Früh bestellen spart.
+Q Vergleich? | Gleiche Bedingungen.
+Q Mündlich? | Schriftlich.
+S Wie den Saal früh buchen.
+fr
+U L’achat va du besoin au contrôle à réception ; les longs délais sont planifiés tôt.
+N Demande avec spécification.
+N Comparez les offres.
+N Contrôlez la livraison.
+H Ne regarder que le prix.
+O Matériaux agréés.
+T Commander tôt évite l’urgence.
+Q Comparer ? | Mêmes conditions.
+Q Oral ? | Par écrit.
+S Comme réserver une salle.
+es
+U La compra va de la necesidad a la recepción; los plazos largos se planifican pronto.
+N Pedido con especificación.
+N Compare ofertas.
+N Revise la entrega.
+H Mirar solo el precio.
+O Materiales aprobados.
+T Pedir pronto ahorra.
+Q ¿Comparar? | Iguales condiciones.
+Q ¿Verbal? | Por escrito.
+S Como reservar un salón.
+ar
+U الشراء يبدأ بتحديد الحاجة ثم العروض والمقارنة والطلب والاستلام، وتُبرمج البنود طويلة التوريد مبكرًا.
+N اطلب بالكمية والمواصفة.
+N قارن عرضين أو ثلاثة.
+N طابق التوريد مع الطلب.
+H الاكتفاء بالسعر.
+O راجع قائمة المواد المعتمدة.
+T الطلب المبكر يمنع تكاليف العجلة.
+Q كيف أقارن؟ | بنفس الشروط.
+Q طلب شفهي؟ | اكتبه.
+S مثل حجز قاعة الزفاف مبكرًا.
+ru
+U Закупка идёт от потребности до приёмки; долгие поставки планируют рано.
+N Заявка со спецификацией.
+N Сравните предложения.
+N Проверьте поставку.
+H Смотреть только цену.
+O Согласованные материалы.
+T Ранний заказ экономит.
+Q Как сравнить? | В равных условиях.
+Q Устно? | Письменно.
+S Как заранее бронировать зал.
+@ihtarname
+tr
+U İhtarname, bir borcun ya da yükümlülüğün yerine getirilmesini isteyen resmi bildirimdir. Sözleşmedeki bildirim şekline uyulmalıdır. Konu, süre ve sonuç açık yazılır. Gerekirse hukuki destek alınır.
+N Dayanak sözleşme maddesini belirleyin.
+N İstenen işi ve süreyi net yazın.
+N Noter ya da KEP ile gönderip teslim kaydını saklayın.
+H Genel ve suçlayıcı ifadelerle belirsiz talep yazmak.
+O Gönderimden önce yazışma geçmişini dosyalayın.
+T Zamanında yazılı bildirim hak kaybını ve uzun uyuşmazlığı önler.
+Q Telefon yeterli mi? | Delil için yazılı bildirim gerekir.
+Q Süre ne olmalı? | İşin niteliğine ve sözleşmeye göre makul olmalı.
+S Uyarıyı sözle değil yazılı ve tarihli vermek gibi.
+en
+U A formal notice asks a party to fulfil an obligation; follow the contract’s form, state subject, period and consequence, and seek legal help if needed.
+N Find the clause.
+N State action and period.
+N Send by registered route and keep proof.
+H Vague accusing text.
+O File the correspondence.
+T Timely notice protects rights.
+Q Is a call enough? | Keep it in writing.
+Q What period? | Reasonable and per contract.
+S Like a dated written warning.
+de
+U Die Mahnung fordert förmlich zur Erfüllung auf; Form, Frist und Folge klar nennen.
+N Klausel finden.
+N Frist setzen.
+N Nachweisbar senden.
+H Vage Vorwürfe.
+O Schriftverkehr ablegen.
+T Rechtzeitig sichert Rechte.
+Q Anruf? | Schriftlich.
+Q Frist? | Angemessen.
+S Wie eine datierte Warnung.
+fr
+U La mise en demeure exige formellement l’exécution, avec forme, délai et conséquence.
+N Trouvez la clause.
+N Fixez le délai.
+N Envoyez avec preuve.
+H Texte vague.
+O Archivez les échanges.
+T À temps protège les droits.
+Q Un appel ? | Écrit.
+Q Délai ? | Raisonnable.
+S Comme un avertissement écrit.
+es
+U El requerimiento exige formalmente cumplir, con forma, plazo y consecuencia claros.
+N Busque la cláusula.
+N Fije plazo.
+N Envíe con prueba.
+H Texto vago.
+O Archive el historial.
+T A tiempo protege derechos.
+Q ¿Llamada? | Por escrito.
+Q ¿Plazo? | Razonable.
+S Como un aviso fechado.
+ar
+U الإنذار تبليغ رسمي بتنفيذ التزام، مع مراعاة الشكل وذكر الموضوع والمدة والنتيجة.
+N حدد بند العقد.
+N اكتب المطلوب والمدة.
+N أرسله مع إثبات الاستلام.
+H نص غامض واتهامي.
+O احفظ المراسلات.
+T الإبلاغ في وقته يحفظ الحقوق.
+Q هل تكفي المكالمة؟ | الكتابة أفضل.
+Q أي مدة؟ | معقولة وحسب العقد.
+S مثل تنبيه مكتوب ومؤرخ.
+ru
+U Претензия формально требует исполнения: форма, срок и последствия должны быть ясны.
+N Найдите пункт.
+N Укажите срок.
+N Отправьте с подтверждением.
+H Расплывчатый текст.
+O Сохраните переписку.
+T Вовремя защищает права.
+Q Звонок? | Письменно.
+Q Срок? | Разумный.
+S Как письменное предупреждение.
+@revizyon-bulutu
+tr
+U Revizyon bulutu, projede değişen bölgeyi çevreleyen bulut biçimli işarettir. Yanında revizyon numarası bulunur. Başlık bloğundaki tabloda değişikliğin açıklaması yazılır.
+N Değişen bölgeyi bulutla işaretleyin.
+N Numara ve tarihi tabloya işleyin.
+N Eski sürümü sahadan toplatın.
+H Eski bulutları silmeyip hepsini birbirine karıştırmak.
+O Dağıtım listesiyle kimin hangi revizyonu aldığını kaydedin.
+T Güncel projeyle çalışmak sökme ve tekrar işi önler.
+Q Numara nasıl artar? | Her yayında yeni harf ya da rakamla.
+Q Bulut şart mı? | Ofis standardına göre; ama değişiklik görünür olmalı.
+S Metinde değişen satırı fosforlu kalemle işaretlemek gibi.
+en
+U A revision cloud rings the changed area with a revision number; the title block table describes it.
+N Cloud the change.
+N Log number and date.
+N Withdraw old prints.
+H Leaving old clouds piled up.
+O Record who has which revision.
+T Current drawings avoid rework.
+Q How numbered? | New letter or digit per issue.
+Q Is the cloud mandatory? | Per office standard, but show changes.
+S Like highlighting a changed line.
+de
+U Die Revisionswolke umrahmt Änderungen; die Tabelle beschreibt sie.
+N Markieren.
+N Eintragen.
+N Alte Pläne einziehen.
+H Alte Wolken lassen.
+O Verteiler führen.
+T Aktuell spart Nacharbeit.
+Q Nummer? | Je Ausgabe.
+Q Pflicht? | Büroregel.
+S Wie Textmarker.
+fr
+U Le nuage de révision entoure les modifications, décrites au cartouche.
+N Entourez.
+N Notez la date.
+N Retirez les anciens plans.
+H Garder les vieux nuages.
+O Liste de diffusion.
+T À jour, moins de reprises.
+Q Numéro ? | À chaque émission.
+Q Obligatoire ? | Selon la charte.
+S Comme surligner.
+es
+U La nube de revisión rodea los cambios, descritos en el cajetín.
+N Marque.
+N Anote fecha.
+N Retire planos viejos.
+H Dejar nubes antiguas.
+O Lista de distribución.
+T Al día evita rehacer.
+Q ¿Número? | Cada emisión.
+Q ¿Obligatoria? | Según norma.
+S Como subrayar.
+ar
+U سحابة المراجعة تحيط بالمنطقة المعدلة مع رقم المراجعة، وتشرحها خانة العنوان.
+N أحط التعديل.
+N سجّل الرقم والتاريخ.
+N اسحب النسخ القديمة.
+H إبقاء سحب قديمة متراكمة.
+O سجّل من استلم أي مراجعة.
+T المخطط المحدث يمنع إعادة العمل.
+Q كيف تُرقَّم؟ | برقم جديد لكل إصدار.
+Q إلزامية؟ | حسب معيار المكتب.
+S مثل تظليل سطر معدل.
+ru
+U Облачко изменений обводит место правки; в штампе даётся описание.
+N Обведите.
+N Запишите номер и дату.
+N Изымите старые листы.
+H Копить старые облачка.
+O Учёт рассылки.
+T Актуальные чертежи без переделок.
+Q Номер? | Каждый выпуск.
+Q Обязательно? | По стандарту.
+S Как выделить маркером.
+@kapi-pervazi
+tr
+U Kapı pervazı, kasa ile duvar arasındaki derz ve düzensizliği örten çıtadır. Ahşap, MDF ya da PVC olabilir. Boya ve döşeme işinden sonra monte edilmesi yüzeyi korur.
+N Kasanın terazisini kontrol edin.
+N Köşeleri 45° ölçüp kesin.
+N Çivi veya yapıştırıcıyla sabitleyip derzi kapatın.
+H Nemli mekânda korumasız MDF kullanmak.
+O Doğrama listesinde pervaz genişliğini kapı tipiyle eşleştirin.
+T Doğru kesim fire ve ikinci işçiliği azaltır.
+Q Süpürgelikle nasıl birleşir? | Süpürgelik pervaza dayanacak biçimde kesilir.
+Q PVC ne zaman? | Neme maruz yerlerde uygundur.
+S Fotoğrafa çerçeve geçirmek gibi: kenardaki aralığı gizler.
+en
+U A door architrave covers the gap between frame and wall, in timber, MDF or PVC; fixing after painting and flooring protects it.
+N Check the frame.
+N Mitre at 45°.
+N Fix and caulk.
+H Unprotected MDF in wet rooms.
+O Match widths to door types.
+T Accurate cuts reduce waste.
+Q Skirting junction? | Skirting butts to it.
+Q PVC when? | Damp areas.
+S Like a picture frame hiding the edge.
+de
+U Die Türbekleidung deckt den Spalt zwischen Zarge und Wand ab.
+N Zarge prüfen.
+N 45° schneiden.
+N Befestigen.
+H MDF im Nassraum.
+O Breiten je Türtyp.
+T Genaue Schnitte sparen.
+Q Sockelleiste? | Stößt an.
+Q PVC? | Feuchträume.
+S Wie ein Bilderrahmen.
+fr
+U Le chambranle couvre le joint entre huisserie et mur.
+N Contrôlez l’huisserie.
+N Coupez à 45°.
+N Fixez.
+H MDF en pièce humide.
+O Largeurs par porte.
+T Coupes justes, moins de chutes.
+Q Plinthe ? | Butée.
+Q PVC ? | Zones humides.
+S Comme un cadre.
+es
+U El tapajuntas cubre la unión entre marco y pared.
+N Revise el marco.
+N Corte a 45°.
+N Fije.
+H MDF en baño.
+O Ancho por puerta.
+T Buen corte ahorra.
+Q ¿Rodapié? | A tope.
+Q ¿PVC? | Zonas húmedas.
+S Como un marco.
+ar
+U حِلية الباب تغطي الفاصل بين الحلق والجدار، من الخشب أو MDF أو PVC.
+N تحقق من استقامة الحلق.
+N اقطع الزوايا 45°.
+N ثبّت وأغلق الفاصل.
+H MDF غير محمي في الحمام.
+O طابق العرض مع نوع الباب.
+T القص الدقيق يقلل الهالك.
+Q وعند النعلة؟ | تنتهي ملاصقة له.
+Q متى PVC؟ | في الأماكن الرطبة.
+S مثل إطار الصورة.
+ru
+U Наличник закрывает зазор между коробкой и стеной.
+N Проверьте коробку.
+N Режьте под 45°.
+N Закрепите.
+H МДФ без защиты в санузле.
+O Ширина по типу двери.
+T Точный рез экономит.
+Q Плинтус? | Встык.
+Q ПВХ? | Во влажных местах.
+S Как рамка картины.
+@kok-neden
+tr
+U Kök neden, görünen hatanın arkasındaki asıl sebeptir. Yalnız belirti giderilirse hata tekrarlanır. Nedeni bulmak için kanıt toplanır ve süreç incelenir.
+N Hatayı ölçü ve fotoğrafla tanımlayın.
+N “Neden” sorusunu art arda sorun.
+N Kalıcı önlemi sorumlu ve tarihle yazın.
+H İlk akla gelen kişiyi suçlayıp incelemeyi bitirmek.
+O Uygunsuzluk raporuna kök neden ve takip alanı ekleyin.
+T Tekrarı önlemek her defasında yapılan düzeltme masrafını keser.
+Q 5 neden şart mı? | Sayı değil, gerçek sebebe ulaşmak önemli.
+Q Önlem işe yaradı mı? | Sonraki işte kontrol edin.
+S Sızıntıda sadece yeri silmek değil, delik boruyu bulmak gibi.
+en
+U The root cause lies behind the visible fault; fixing symptoms repeats it. Gather evidence and study the process.
+N Describe with measures and photos.
+N Ask why repeatedly.
+N Write actions with owner and date.
+H Blaming the first person.
+O Add fields to the nonconformance report.
+T Preventing repeats cuts rework.
+Q Exactly five whys? | Reach the real cause.
+Q Did it work? | Check next job.
+S Like finding the leaking pipe, not mopping.
+de
+U Die Grundursache liegt hinter dem Fehlerbild; nur Symptome beheben reicht nicht.
+N Beschreiben.
+N Warum fragen.
+N Maßnahme mit Termin.
+H Person beschuldigen.
+O Im Bericht festhalten.
+T Keine Wiederholung spart.
+Q Fünfmal? | Bis zur Ursache.
+Q Wirkung? | Prüfen.
+S Wie das Leck finden.
+fr
+U La cause racine est derrière le défaut visible ; traiter le symptôme ne suffit pas.
+N Décrivez.
+N Demandez pourquoi.
+N Action datée.
+H Accuser quelqu’un.
+O Dans la fiche.
+T Éviter la répétition.
+Q Cinq pourquoi ? | Jusqu’à la cause.
+Q Efficace ? | Vérifiez.
+S Trouver la fuite.
+es
+U La causa raíz está detrás del fallo visible; tratar el síntoma no basta.
+N Describa.
+N Pregunte por qué.
+N Acción con fecha.
+H Culpar a alguien.
+O En el informe.
+T Evitar repetir ahorra.
+Q ¿Cinco porqués? | Hasta la causa.
+Q ¿Funcionó? | Compruebe.
+S Hallar la fuga.
+ar
+U السبب الجذري هو ما وراء الخطأ الظاهر، ومعالجة العرض وحده تعيده.
+N صف الخطأ بالقياس والصورة.
+N اسأل «لماذا» مرارًا.
+N اكتب الإجراء بمسؤول وتاريخ.
+H لوم أول شخص.
+O أضف الحقول لتقرير عدم المطابقة.
+T منع التكرار يوفر.
+Q هل خمس مرات شرط؟ | المهم الوصول للسبب.
+Q هل نجح؟ | تحقق لاحقًا.
+S مثل إيجاد أنبوب التسرب.
+ru
+U Коренная причина стоит за видимым дефектом; лечить симптом мало.
+N Опишите с фото.
+N Спрашивайте «почему».
+N Меры со сроком.
+H Винить человека.
+O Поле в отчёте.
+T Нет повторов — экономия.
+Q Пять раз? | До причины.
+Q Помогло? | Проверьте.
+S Как найти течь.
+@palet-rafi
+tr
+U Palet rafı, dikmeler ve kirişlerle paletleri katlarda taşıyan çelik sistemdir. Yük, palet ölçüsü ve istif aracı tasarımı belirler. Zemin ve ankraj montajdan önce kontrol edilir.
+N Palet ölçüsü ve ağırlığını netleştirin.
+N Kat yüklerini etiket olarak asın.
+N Montaj sonrası dikey ve ankraj kontrolü yapın.
+H Kiriş yerini değiştirip taşıma etiketini güncellememek.
+O Raf tasarımı ile zemin yük değerini birlikte onaylatın.
+T Doğru palet ve aks düzeni, hacmi artırıp metrekare maliyetini düşürür.
+Q Hasarlı dikme ne olur? | Boşaltıp uzmana kontrol ettirin.
+Q Zemin önemli mi? | Düzlük ve taşıma belirleyicidir.
+S Kitaplık gibi, ama her rafın ağırlık sınırı yazılı.
+en
+U Pallet racking is a steel frame carrying pallets by level; load, pallet size and lift truck set the design, checking floor and anchors first.
+N Fix pallet size and weight.
+N Post level loads.
+N Check plumb and anchors.
+H Moving beams without updating plates.
+O Approve rack and floor together.
+T Good layout lowers cost per place.
+Q Damaged upright? | Unload and inspect.
+Q Floor? | Flatness and capacity matter.
+S Like a bookcase with stated limits.
+de
+U Das Palettenregal trägt Paletten ebenenweise; Last, Palette und Stapler bestimmen.
+N Palettenmaß.
+N Lastschild.
+N Lot und Anker.
+H Träger versetzen ohne Schild.
+O Mit Boden freigeben.
+T Gutes Layout spart.
+Q Schaden? | Entladen, prüfen.
+Q Boden? | Ebenheit.
+S Wie ein Regal.
+fr
+U Le rayonnage à palettes porte les charges par niveau.
+N Palette et poids.
+N Affichez les charges.
+N Contrôlez aplomb et ancrages.
+H Déplacer sans plaque.
+O Validez avec le dallage.
+T Bon plan, moins cher.
+Q Montant abîmé ? | Déchargez.
+Q Sol ? | Planéité.
+S Comme une étagère.
+es
+U La estantería de palés carga por niveles.
+N Palé y peso.
+N Señale cargas.
+N Revise plomo y anclajes.
+H Mover vigas sin placa.
+O Apruebe con el piso.
+T Buen diseño abarata.
+Q ¿Puntal dañado? | Descargue.
+Q ¿Suelo? | Planitud.
+S Como una librería.
+ar
+U رف الطبليات هيكل فولاذي يحمل الطبليات على مستويات، ويحدده الحمل وحجم الطبلية والرافعة.
+N حدد المقاس والوزن.
+N علّق لوحة الأحمال.
+N تحقق من الشاقولية والتثبيت.
+H نقل العوارض دون تحديث اللوحة.
+O اعتمد الرف مع حمل الأرضية.
+T التخطيط الجيد يخفض الكلفة.
+Q عمود متضرر؟ | أفرغه وافحصه.
+Q والأرضية؟ | استواؤها مهم.
+S مثل مكتبة لها حد وزن.
+ru
+U Паллетный стеллаж несёт груз по ярусам; решают нагрузка, паллета и техника.
+N Размер и вес.
+N Таблички нагрузок.
+N Отвес и анкеры.
+H Переставить балки без таблички.
+O Согласуйте с полом.
+T Планировка экономит.
+Q Повреждение? | Разгрузите.
+Q Пол? | Ровность.
+S Как книжный шкаф.
+@wms
+tr
+U WMS, depodaki stok, yer, sipariş ve görev bilgisini tutan yazılımdır. Mal kabulden sevkiyata kadar izlenebilirlik sağlar. ERP ve makine kontrol yazılımlarıyla veri alışverişi yapar.
+N Süreçleri ve yer kodlarını tanımlayın.
+N Arayüz testini gerçek verilerle yapın.
+N Kullanıcı yetkilerini ve yedeği kurun.
+H Yazılımı hatalı süreci otomatikleştirmek için kullanmak.
+O Arayüz sorumlularını ve veri alanlarını yazılı yapın.
+T Doğru stok bilgisi, gereksiz alım ve arama süresini azaltır.
+Q ERP’den farkı? | ERP şirket yönetimi, WMS depo içi işlemlerdir.
+Q Barkod şart mı? | İzlenebilirlik için yaygın yöntemdir.
+S Kütüphanede her kitabın rafını bilen defter gibi.
+en
+U A warehouse management system holds stock, locations, orders and tasks from receipt to dispatch, exchanging data with ERP and control software.
+N Define processes and location codes.
+N Test interfaces with real data.
+N Set users and backup.
+H Automating a broken process.
+O Write interface owners and fields.
+T Accurate stock cuts excess buying.
+Q Versus ERP? | WMS runs the warehouse.
+Q Barcodes needed? | Common for traceability.
+S Like a library catalogue.
+de
+U Das Lagerverwaltungssystem führt Bestand, Plätze, Aufträge.
+N Prozesse definieren.
+N Schnittstellen testen.
+N Rechte, Backup.
+H Schlechten Prozess automatisieren.
+O Verantwortliche nennen.
+T Genauer Bestand spart.
+Q ERP? | WMS im Lager.
+Q Barcode? | Üblich.
+S Wie ein Bibliothekskatalog.
+fr
+U Le WMS gère stocks, emplacements et commandes.
+N Définissez les processus.
+N Testez les interfaces.
+N Droits et sauvegarde.
+H Automatiser un mauvais processus.
+O Responsables d’interface.
+T Stock juste, moins d’achats.
+Q ERP ? | WMS à l’entrepôt.
+Q Codes-barres ? | Courants.
+S Comme un catalogue.
+es
+U El SGA gestiona stock, ubicaciones y pedidos.
+N Defina procesos.
+N Pruebe interfaces.
+N Permisos y respaldo.
+H Automatizar un mal proceso.
+O Responsables de interfaz.
+T Stock exacto ahorra.
+Q ¿ERP? | SGA en almacén.
+Q ¿Códigos? | Habituales.
+S Como un catálogo.
+ar
+U نظام إدارة المستودع يتابع المخزون والمواقع والطلبات ويتبادل البيانات مع ERP وأنظمة التحكم.
+N عرّف العمليات ورموز المواقع.
+N اختبر الواجهات ببيانات حقيقية.
+N حدد الصلاحيات والنسخ.
+H أتمتة عملية خاطئة.
+O سمِّ مسؤولي الواجهات.
+T المخزون الدقيق يقلل الشراء الزائد.
+Q الفرق عن ERP؟ | WMS داخل المستودع.
+Q هل الباركود ضروري؟ | شائع للتتبع.
+S مثل فهرس المكتبة.
+ru
+U WMS ведёт остатки, ячейки, заказы и задания склада.
+N Опишите процессы.
+N Тест интерфейсов.
+N Права и копии.
+H Автоматизировать плохой процесс.
+O Ответственные за интерфейсы.
+T Точный учёт экономит.
+Q ERP? | WMS внутри склада.
+Q Штрихкоды? | Обычны.
+S Как каталог библиотеки.
+@wcs
+tr
+U WCS, depo yönetim sisteminden gelen işleri istif makinesi, konveyör ve ayırıcılara dağıtan ara yazılımdır. Sıralamayı ve çakışmayı yönetir. PLC’lerle haberleşir.
+N Görev mesaj formatını tanımlayın.
+N Arıza ve yeniden başlatma senaryolarını test edin.
+N Görev durum kayıtlarını saklayın.
+H Arızada görevin nerede kaldığını izleyen kayıt tutmamak.
+O Devreye alma test föyünü her senaryoyla imzalayın.
+T Akıcı görev sırası bekleme süresini ve enerji kaybını azaltır.
+Q WMS’ten farkı? | WMS işi belirler, WCS makinelerin sırasını yönetir.
+Q Manuel mod olmalı mı? | Bakım için güvenli prosedürle evet.
+S Trafik ışıklarının araçları sıraya koyması gibi.
+en
+U A warehouse control system dispatches WMS jobs to stacker cranes, conveyors and sorters, managing sequence and talking to PLCs.
+N Define message formats.
+N Test fault and restart cases.
+N Keep task logs.
+H No record of where a task stopped.
+O Sign each commissioning test.
+T Smooth sequencing cuts waiting.
+Q Versus WMS? | WMS decides work, WCS sequences machines.
+Q Manual mode? | Yes, with safe procedure.
+S Like traffic lights.
+de
+U Die Steuerungsebene verteilt Aufträge an Maschinen und SPS.
+N Formate definieren.
+N Störfälle testen.
+N Protokollieren.
+H Kein Aufgabenstatus.
+O Tests zeichnen.
+T Gute Reihenfolge spart.
+Q WMS? | WCS steuert Maschinen.
+Q Hand? | Sicher.
+S Wie Ampeln.
+fr
+U Le WCS répartit les tâches vers les machines et automates.
+N Définissez les messages.
+N Testez les pannes.
+N Journalisez.
+H Perdre l’état des tâches.
+O Signez les essais.
+T Bon ordonnancement, moins d’attente.
+Q WMS ? | WCS pilote les machines.
+Q Manuel ? | Sécurisé.
+S Comme des feux.
+es
+U El WCS reparte tareas a máquinas y PLC.
+N Defina mensajes.
+N Pruebe fallos.
+N Guarde registros.
+H Perder el estado.
+O Firme las pruebas.
+T Buena secuencia ahorra.
+Q ¿SGA? | WCS controla máquinas.
+Q ¿Manual? | Con seguridad.
+S Como semáforos.
+ar
+U نظام التحكم بالمستودع يوزع مهام WMS على الرافعات والناقلات ويتواصل مع PLC.
+N عرّف صيغة الرسائل.
+N اختبر الأعطال وإعادة التشغيل.
+N احفظ سجل المهام.
+H عدم تسجيل موضع المهمة.
+O وقّع اختبارات التشغيل.
+T حسن الترتيب يقلل الانتظار.
+Q الفرق عن WMS؟ | WCS يرتب الآلات.
+Q الوضع اليدوي؟ | بإجراء آمن.
+S مثل إشارات المرور.
+ru
+U WCS раздаёт задания машинам и ПЛК и управляет очередью.
+N Форматы сообщений.
+N Тест аварий.
+N Журналы задач.
+H Нет статуса задачи.
+O Подписывать тесты.
+T Очерёдность экономит.
+Q WMS? | WCS управляет машинами.
+Q Ручной режим? | Безопасно.
+S Как светофоры.
+@plc
+tr
+U PLC, sensörlerden gelen bilgiyi okuyup motor, valf ve lambaları programına göre çalıştıran endüstriyel bilgisayardır. Panoya monte edilir. Programı yedeklenmeli ve değişiklikleri kayıt altına alınmalıdır.
+N Giriş ve çıkış listesini hazırlayın.
+N Acil durdurma devresini ayrı tasarlayıp test edin.
+N Program yedeği ve parolaları teslim alın.
+H Sahada yapılan değişikliği yedeğe işlememek.
+O Kablo numaralarını pano şemasıyla eşleştirin.
+T Yedek ve belge, arıza süresini ve dışa bağımlılık masrafını azaltır.
+Q Elektrik kesilirse? | Program kalır; davranış projeye göre belirlenir.
+Q PLC değiştirilir mi? | Uygun model ve program yedeğiyle.
+S Çamaşır makinesinin sırayla iş yapmasını yöneten beyin gibi.
+en
+U A PLC reads sensors and drives motors, valves and lamps by program; panel mounted, backed up and change controlled.
+N Prepare the I/O list.
+N Design and test emergency stop separately.
+N Get backup and passwords.
+H Not saving site changes.
+O Match wire numbers with drawings.
+T Backups cut downtime.
+Q Power cut? | Program stays; behaviour per design.
+Q Replaceable? | With right model and backup.
+S Like a washing machine’s brain.
+de
+U Die SPS liest Sensoren und steuert Aktoren.
+N E/A-Liste.
+N Not-Halt testen.
+N Backup, Passwörter.
+H Änderungen nicht sichern.
+O Kabelnummern.
+T Backup spart Ausfall.
+Q Stromausfall? | Programm bleibt.
+Q Tausch? | Mit Backup.
+S Wie das Gehirn der Waschmaschine.
+fr
+U L’automate lit capteurs et commande actionneurs.
+N Liste E/S.
+N Testez l’arrêt d’urgence.
+N Sauvegarde et mots de passe.
+H Ne pas sauvegarder.
+O Repères de câbles.
+T Sauvegarde réduit l’arrêt.
+Q Coupure ? | Programme conservé.
+Q Remplacement ? | Avec sauvegarde.
+S Comme le cerveau d’un lave-linge.
+es
+U El PLC lee sensores y gobierna actuadores.
+N Lista E/S.
+N Pruebe la parada.
+N Copia y claves.
+H No guardar cambios.
+O Numeración de cables.
+T La copia reduce paradas.
+Q ¿Corte? | El programa queda.
+Q ¿Sustituir? | Con copia.
+S Como el cerebro de la lavadora.
+ar
+U المتحكم المنطقي PLC يقرأ الحساسات ويشغل المحركات والصمامات حسب برنامج.
+N أعدّ قائمة المداخل والمخارج.
+N صمم واختبر التوقف الطارئ منفصلًا.
+N استلم نسخة البرنامج وكلمات المرور.
+H عدم حفظ تعديلات الموقع.
+O طابق أرقام الكابلات مع المخطط.
+T النسخ الاحتياطي يقلل التوقف.
+Q عند انقطاع الكهرباء؟ | يبقى البرنامج.
+Q هل يستبدل؟ | بنفس الطراز والنسخة.
+S مثل عقل الغسالة.
+ru
+U ПЛК читает датчики и управляет приводами по программе.
+N Список сигналов.
+N Проверьте аварийный стоп.
+N Копия и пароли.
+H Не сохранить изменения.
+O Номера кабелей.
+T Копия сокращает простой.
+Q Отключение? | Программа остаётся.
+Q Замена? | С копией.
+S Как мозг стиральной машины.
+@konveyor
+tr
+U Konveyör, palet, koli ya da dökme malzemeyi sabit bir hat üzerinde taşır. Rulo, bant ve zincirli tipleri vardır. Yük tipi, hız ve aktarma noktaları seçimi belirler.
+N Yük ölçüsü, ağırlık ve kapasiteyi belirleyin.
+N Kot ve eksen ayarını yapın.
+N Sensör ve acil durdurmayı yüklü test edin.
+H Korumasız döner parçalarla çalıştırmak.
+O Bakım erişim mesafelerini projede ayırın.
+T Doğru hız ve aktarma, durmayı ve hasarlı ürün kaybını azaltır.
+Q Hangi tip? | Yükün tabanı ve eğime göre seçilir.
+Q Bakımda ne yapılır? | Enerji kesilip kilitlenir.
+S Marketteki kasa bandı gibi.
+en
+U A conveyor moves pallets, cartons or bulk material along a fixed line; roller, belt and chain types follow load, speed and transfers.
+N Define load and rate.
+N Set level and axis.
+N Test sensors and stops loaded.
+H Running with unguarded parts.
+O Reserve maintenance access.
+T Good transfers reduce stoppages.
+Q Which type? | By load base and slope.
+Q Maintenance? | Isolate and lock power.
+S Like a supermarket belt.
+de
+U Förderer bewegen Güter auf festen Strecken.
+N Last definieren.
+N Höhe ausrichten.
+N Beladen testen.
+H Ohne Schutz.
+O Wartungszugang.
+T Gute Übergaben sparen.
+Q Typ? | Nach Last.
+Q Wartung? | Freischalten.
+S Wie das Kassenband.
+fr
+U Le convoyeur déplace les charges sur une ligne fixe.
+N Définissez la charge.
+N Réglez le niveau.
+N Testez en charge.
+H Sans protecteurs.
+O Accès maintenance.
+T Bons transferts, moins d’arrêts.
+Q Type ? | Selon la charge.
+Q Entretien ? | Consigner.
+S Comme un tapis de caisse.
+es
+U El transportador mueve cargas en línea fija.
+N Defina carga.
+N Ajuste nivel.
+N Pruebe con carga.
+H Sin protecciones.
+O Acceso de mantenimiento.
+T Buenas transferencias ahorran.
+Q ¿Tipo? | Según carga.
+Q ¿Mantenimiento? | Bloquee energía.
+S Como la cinta de caja.
+ar
+U الناقل يحرك الطبليات والكراتين على خط ثابت، وأنواعه بكرات وسيور وسلاسل.
+N حدد الحمل والطاقة.
+N اضبط المنسوب والمحور.
+N اختبر الحساسات بحمل.
+H تشغيله دون حماية.
+O احجز مساحة للصيانة.
+T النقل الجيد يقلل التوقف.
+Q أي نوع؟ | حسب قاعدة الحمل.
+Q عند الصيانة؟ | افصل الطاقة واقفلها.
+S مثل سير المحاسبة.
+ru
+U Конвейер перемещает грузы по фиксированной линии.
+N Задайте груз.
+N Выставьте уровень.
+N Тест под нагрузкой.
+H Без ограждений.
+O Доступ для обслуживания.
+T Хорошие передачи экономят.
+Q Тип? | По грузу.
+Q Обслуживание? | Обесточить.
+S Как лента на кассе.
+@teleskopik-catal
+tr
+U Teleskopik çatal, istif makinesinin paleti raf gözünden alıp bırakmak için uzayan çatalıdır. Tek derinlikli ve çift derinlikli tipleri vardır. Sehim ve boşluk hesabı önemlidir.
+N Palet tipi ve alt boşluğunu doğrulayın.
+N Gerçek yükle sehimi ölçün.
+N Konum sensörlerini ayarlayın.
+H Boş çatalla denemeyi yeterli saymak.
+O Raf toleransı ile makine toleransını birlikte onaylayın.
+T Doğru derinlik seçimi koridor sayısını azaltabilir.
+Q Çift derinlik farkı? | Arkadaki palete ulaşır, erişim sırası daha karmaşıktır.
+Q Sehim büyürse? | Yük ve mekanik kontrol edilir.
+S Çekmeceyi iki kademede uzatıp arkadakine ulaşmak gibi.
+en
+U Telescopic forks extend to fetch and place pallets in the rack, single or double deep; deflection and clearance matter.
+N Confirm pallet and gap.
+N Measure deflection loaded.
+N Set sensors.
+H Testing only unloaded.
+O Approve rack and machine tolerances together.
+T Right depth can save aisles.
+Q Double deep? | Reaches rear pallet, more complex.
+Q Excess sag? | Check load and mechanics.
+S Like a two stage drawer.
+de
+U Teleskopgabeln greifen Paletten ins Regal; Durchbiegung zählt.
+N Palette prüfen.
+N Beladen messen.
+N Sensoren.
+H Nur leer testen.
+O Toleranzen abstimmen.
+T Tiefe spart Gänge.
+Q Doppeltief? | Hintere Palette.
+Q Durchhang? | Prüfen.
+S Wie eine Schublade.
+fr
+U La fourche télescopique prend les palettes dans le rayonnage.
+N Vérifiez la palette.
+N Flèche en charge.
+N Capteurs.
+H Essai à vide seul.
+O Tolérances ensemble.
+T Profondeur gagne des allées.
+Q Double ? | Palette arrière.
+Q Flèche ? | Contrôlez.
+S Comme un tiroir.
+es
+U La horquilla telescópica coge palés en la estantería.
+N Verifique el palé.
+N Flecha con carga.
+N Sensores.
+H Probar solo vacía.
+O Tolerancias conjuntas.
+T Profundidad ahorra pasillos.
+Q ¿Doble? | Palé trasero.
+Q ¿Flecha? | Revise.
+S Como un cajón.
+ar
+U الشوكة التلسكوبية تمتد لأخذ الطبليات من الرف، مفردة أو مزدوجة العمق.
+N تحقق من الطبلية والفراغ.
+N قس الترخيم بحمل.
+N اضبط الحساسات.
+H الاختبار دون حمل فقط.
+O اعتمد تفاوت الرف والآلة معًا.
+T العمق المناسب يوفر ممرات.
+Q المزدوج؟ | يصل للخلفية.
+Q ترخيم زائد؟ | افحص الحمل والآلية.
+S مثل درج بمرحلتين.
+ru
+U Телескопические вилы берут паллеты из стеллажа; важен прогиб.
+N Проверьте паллету.
+N Прогиб под грузом.
+N Датчики.
+H Тест только пустыми.
+O Согласуйте допуски.
+T Глубина экономит проходы.
+Q Двойная? | Задняя паллета.
+Q Прогиб? | Проверьте.
+S Как выдвижной ящик.
+@ncr
+tr
+U NCR, projeye ya da şartnameye uymayan işi kayda alan formdur. Uygunsuzluk, düzeltme önerisi, sorumlu ve kapanış bilgisi yazılır. Kapanmadan iş tamam sayılmaz.
+N Konum, fotoğraf ve ilgili maddeyi yazın.
+N Düzeltme yöntemini onaylatın.
+N Sonucu kontrol edip imzayla kapatın.
+H Sözlü uyarıyla kapatıp kayıt tutmamak.
+O NCR listesini haftalık açık/kapalı olarak raporlayın.
+T Erken kayıt, hatalı işin üstüne imalat yapılıp sökülmesini önler.
+Q Kim açar? | Kalite ya da yetkili saha sorumlusu.
+Q Ücret kesilir mi? | Sözleşme ve tespite göre.
+S Sınavda yanlışı işaretleyip doğrusunu yazdırmak gibi.
+en
+U A nonconformance report records work not meeting drawings or specification, with correction, owner and closure; the job is not done until closed.
+N Record place, photo and clause.
+N Approve the fix.
+N Verify and sign off.
+H Verbal warning only.
+O Report open and closed weekly.
+T Early records avoid tearing out later.
+Q Who opens? | Quality or site lead.
+Q Deduction? | Per contract.
+S Like marking an exam error and requiring the fix.
+de
+U Der Mängelbericht hält Abweichungen mit Maßnahme und Abschluss fest.
+N Ort, Foto, Klausel.
+N Behebung freigeben.
+N Abzeichnen.
+H Nur mündlich.
+O Wochenliste.
+T Früh erfassen spart.
+Q Wer? | Qualität.
+Q Abzug? | Vertrag.
+S Wie Prüfungskorrektur.
+fr
+U La fiche de non-conformité consigne l’écart, la correction et la clôture.
+N Lieu, photo, article.
+N Validez la reprise.
+N Signez la clôture.
+H Avertir à l’oral.
+O Liste hebdomadaire.
+T Noter tôt évite démolitions.
+Q Qui ? | Qualité.
+Q Retenue ? | Contrat.
+S Comme une copie corrigée.
+es
+U El informe de no conformidad registra la desviación, corrección y cierre.
+N Lugar, foto, cláusula.
+N Apruebe la solución.
+N Firme el cierre.
+H Solo verbal.
+O Lista semanal.
+T Registrar pronto ahorra.
+Q ¿Quién? | Calidad.
+Q ¿Descuento? | Según contrato.
+S Como un examen corregido.
+ar
+U تقرير عدم المطابقة يسجل العمل المخالف مع الإصلاح والمسؤول والإغلاق.
+N اكتب الموقع والصورة والبند.
+N اعتمد طريقة الإصلاح.
+N تحقق ووقّع الإغلاق.
+H الاكتفاء بالتنبيه الشفهي.
+O تقرير أسبوعي بالمفتوح والمغلق.
+T التسجيل المبكر يمنع الهدم لاحقًا.
+Q من يفتحه؟ | الجودة أو مشرف مخوّل.
+Q هل يُخصم؟ | حسب العقد.
+S مثل تصحيح خطأ الامتحان.
+ru
+U Акт несоответствия фиксирует отклонение, исправление и закрытие.
+N Место, фото, пункт.
+N Согласуйте исправление.
+N Подпишите закрытие.
+H Только устно.
+O Еженедельный список.
+T Ранняя запись экономит.
+Q Кто? | Качество.
+Q Удержание? | По договору.
+S Как исправление в работе.

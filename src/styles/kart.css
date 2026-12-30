@@ -14,12 +14,12 @@ body:not(.paper) :is(.kk, .sk, .tpl > li) { background-color: var(--card); borde
 body:not(.paper) .kk.secili { border-color: var(--acc); box-shadow: 0 0 0 2px var(--acc), var(--card-sh) }
 
 /* Izgaradaki yazı kartları (Gündem, Hakkımda) */
-body:not(.paper) .grid3 > .post { padding-inline: 28px; background-color: var(--card); border: 1px solid var(--card-line); border-radius: 24px; box-shadow: var(--card-sh) }
+body:not(.paper) .grid3 > .post { padding-inline: 28px; background-color: var(--card); border: 1px solid var(--card-line); border-radius: var(--kose); box-shadow: var(--card-sh) }
 
 /* Şerit görünümlü kutular: canlı piyasa verisi, ana sayfadaki bölüm dizini, proje göstergeleri */
-body:not(.paper) main .ticker { border-color: var(--card-line); border-radius: 16px; background-color: var(--card); box-shadow: var(--card-sh) }
-body:not(.paper) main .lx-dizin { border: 1px solid var(--card-line); border-radius: 18px; background: var(--card); box-shadow: var(--card-sh) }
-body:not(.paper) main .kpis { border-color: var(--card-line); border-radius: 16px; background-color: var(--card); box-shadow: var(--card-sh) }
+body:not(.paper) main .ticker { border-color: var(--card-line); border-radius: var(--kose); background-color: var(--card); box-shadow: var(--card-sh) }
+body:not(.paper) main .lx-dizin { border: 1px solid var(--card-line); border-radius: var(--kose); background: var(--card); box-shadow: var(--card-sh) }
+body:not(.paper) main .kpis { border-color: var(--card-line); border-radius: var(--kose); background-color: var(--card); box-shadow: var(--card-sh) }
 
 /* Kart içindeki küçük kartlar: aynı dil, daha kısa gölge */
 body:not(.paper) main :is(.dt-lnk a, .dt-kart li, .dt-tw, .tbx, .iki a, .tl-kpis div, .edx-stats li) { border-color: var(--card-line); box-shadow: var(--card-sh-s) }
@@ -38,13 +38,26 @@ body:not(.paper) main :is(.dt-lnk a, .dt-kart li, .iki a) { background-color: va
 @media screen {
   body.paper { --paper: light-dark(#f1f1ef, #0b0b0b); --nav-bg: light-dark(#ffffff, #0d0d0d); --card: light-dark(#ffffff, #191919); --card-line: light-dark(#d3d3cf, #363636); --card-edge: light-dark(#c2c2bd, #000000) }
   body.paper :is(.nav, .foot) { background: var(--nav-bg) }
-  body.paper article.pp > .pp-sheet { max-width: 920px; padding: clamp(18px, 5vw, 52px); background: var(--card); border: 1px solid var(--card-line); border-radius: 22px; box-shadow: var(--card-sh) }
+  body.paper article.pp > .pp-sheet { max-width: 920px; padding: clamp(18px, 5vw, 52px); background: var(--card); border: 1px solid var(--card-line); border-radius: var(--kose); box-shadow: var(--card-sh) }
   body.paper .pp-list { display: grid; gap: 20px; border-top: 0 }
-  body.paper .pp-list li { padding-inline: clamp(16px, 3vw, 28px); background: var(--card); border: 1px solid var(--card-line); border-radius: 18px; box-shadow: var(--card-sh) }
-  body.paper :is(.pp-wip, .pp-sum, .pp-cite, .pp-body .tbx) { padding-inline: 16px; background: var(--card); border: 1px solid var(--card-line); border-radius: 14px; box-shadow: var(--card-sh-s) }
+  body.paper .pp-list li { padding-inline: clamp(16px, 3vw, 28px); background: var(--card); border: 1px solid var(--card-line); border-radius: var(--kose); box-shadow: var(--card-sh) }
+  body.paper :is(.pp-wip, .pp-sum, .pp-cite, .pp-body .tbx) { padding-inline: 16px; background: var(--card); border: 1px solid var(--card-line); border-radius: var(--kose); box-shadow: var(--card-sh-s) }
   body.paper .pp-body .tbx { padding-inline: 0 }
   body.paper .pp-body .tbx.wide tr:not(.grp) > :first-child { background: var(--card) }
 }
 @media screen and (max-width: 700px) {
-  body.paper article.pp > .pp-sheet { margin-inline: calc(-1 * var(--gut) + 8px); padding-inline: 14px; border-radius: 18px }
+  body.paper article.pp > .pp-sheet { margin-inline: calc(-1 * var(--gut) + 8px); padding-inline: 14px; border-radius: var(--kose) }
 }
+
+/* ---------- Köşeler: kenarlık ya da zemin taşıyan her kutu aynı yarıçapı (--kose) kullanır ---------- */
+html body :is(.tblock, .kl.chg, .sz-t, .tur, .btc, .krl, .kabd, .kps, .cov, .kpi, .snav, .oz-nav, .lokout.yer, .gr-f, .pp-oku, .pp-bib pre, .pubx, .pubx::before, .pubx-sheet, .pubx-sheet em, .pubx-kw span) { border-radius: var(--kose) }
+html body :is(.tblock, .sz-t, .tur, .btc, .kabd, .kpi) { overflow: hidden }
+/* Araç sonucunun altındaki kutular birbirine yapışık değil, ayrı ayrı köşeli durur */
+html body :is(.cov, .kpi) { border: 1px solid var(--rule); margin-top: 10px }
+body.paper main .pp-abs { padding-inline: 16px; background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-sh-s); border-radius: var(--kose) }
+html body .kpis { overflow: hidden }
+/* Hakkımda içindekiler: köşesi dik çizgi tablosu yerine aralıklı, yuvarlak hücreler */
+html body main nav.toc ol { gap: 8px; border-top: 0 }
+html body main nav.toc li { border: 1px solid var(--card-line); border-radius: var(--kose); background: var(--card); box-shadow: var(--card-sh-s); overflow: hidden }
+html body .menu-btn { border-radius: var(--kose) }
+html body :is(.covbar, .gr-t) { border-radius: var(--kose); overflow: hidden }

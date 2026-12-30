@@ -22,13 +22,13 @@ body.paper h1, body.paper h2, body.paper h3, body.paper h4 { font-family: var(--
 
 /* Üst menü ve alt bilgi: siyah-beyaz */
 body.paper .nav { background: var(--paper); color: var(--ink); border-bottom: 1px solid var(--ink); backdrop-filter: none; -webkit-backdrop-filter: none }
-body.paper .nav ul:not(.lsm) a { font: 400 17px var(--serif); border-radius: 0 }
+body.paper .nav ul:not(.lsm) a { font: 400 17px var(--serif); border-radius: var(--kose) }
 body.paper .nav ul:not(.lsm) a small { font-family: var(--serif) }
 body.paper .brand { font: 700 18px/1 var(--serif) }
-body.paper .brand b { background: var(--ink); color: var(--paper); border-radius: 0; font-family: var(--serif) }
+body.paper .brand b { background: var(--ink); color: var(--paper); border-radius: var(--kose); font-family: var(--serif) }
 body.paper .foot { background: var(--paper); color: var(--ink); border-top: 1px solid var(--ink) }
 body.paper .foot a:hover { color: var(--ink-2) }
-body.paper .totop { background: var(--ink); color: var(--paper); border-radius: 0; box-shadow: none }
+body.paper .totop { background: var(--ink); color: var(--paper); border-radius: var(--kose); box-shadow: none }
 body.paper .prog, body.paper .sbar { background: var(--ink) }
 @media (hover: hover) and (pointer: fine) {
   body.paper, body.paper * { cursor: url('../assets/imlec/nokta-siyah.png') 8 8, auto !important; cursor: image-set(url('../assets/imlec/nokta-siyah.png') 1x, url('../assets/imlec/nokta-siyah@2x.png') 2x) 8 8, auto !important }
@@ -100,7 +100,7 @@ body.paper .cur-ring, body.paper .cur-ring.dark { --cr: var(--ink) }
 /* Tablolar: üç çizgili (booktabs) */
 .pp-body .tbl-cap { margin-top: 1.6em; font-size: 16.5px; text-align: center; font-variant: small-caps; letter-spacing: .03em }
 .pp-body .tbl-cap + :is(table, .tbx, .tb-ust) { margin-top: .5em }
-.pp-body table { border-radius: 0; border-left: 0; border-right: 0; background: none; width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.4; text-align: left; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); font-variant-numeric: tabular-nums; display: table }
+.pp-body table { border-radius: var(--kose); border-left: 0; border-right: 0; background: none; width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.4; text-align: left; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); font-variant-numeric: tabular-nums; display: table }
 .pp-body th, .pp-body td { font-family: var(--serif); border-bottom: 0; background: none }
 .pp-body thead th { border-bottom: 1px solid var(--ink); font-weight: 700; font-size: 16px; padding: 7px 10px }
 .pp-body td { padding: 5px 10px; vertical-align: top }
@@ -108,10 +108,10 @@ body.paper .cur-ring, body.paper .cur-ring.dark { --cr: var(--ink) }
 .pp-body tbody tr:has(strong) td { border-top: 1px solid var(--ink) }
 .pp-body tbody tr { transition: background .2s }
 .pp-body tbody tr:hover { background: var(--paper-2) }
-body.paper .tbx { border: 0; border-block: 2px solid var(--ink); border-radius: 0; background: var(--paper) }
+body.paper .tbx { border: 0; border-block: 2px solid var(--ink); border-radius: var(--kose); background: var(--paper) }
 body.paper .tbx table { border: 0 }
 body.paper .tbx.wide tr:not(.grp) > :first-child { background: var(--paper) }
-body.paper .tb-ust button { border-radius: 0; font-family: var(--serif); font-size: 15px }
+body.paper .tb-ust button { border-radius: var(--kose); font-family: var(--serif); font-size: 15px }
 body.paper .tb-ust + .tbx { margin-top: 6px }
 @media screen and (max-width: 640px) { .pp-body .tbl-cap { text-align: left } .pp-body .eq { font-size: 17px; justify-content: flex-start; flex-wrap: wrap; gap: 4px 16px } .pp-body .eq .eqn { position: static; margin-left: auto } }
 /* Dar ekranda iki yana yaslama kelime aralarını açar: metin başlangıç kenarına hizalanır. Baskıda akademik düzen kalır. */
@@ -132,7 +132,7 @@ body.paper .tb-ust + .tbx { margin-top: 6px }
 /* Yayın listesi */
 .pp-ix { padding-bottom: 36px }
 body.paper .filters { justify-content: center; gap: 0; margin-bottom: 0; border-top: 1px solid var(--ink) }
-body.paper .filters button { border: 0; border-radius: 0; font: 400 17px var(--serif); padding: 0 16px; min-height: 42px; background: none !important; color: var(--ink) !important }
+body.paper .filters button { border: 0; border-radius: var(--kose); font: 400 17px var(--serif); padding: 0 16px; min-height: 42px; background: none !important; color: var(--ink) !important }
 body.paper .filters button[aria-pressed=true] { text-decoration: underline; text-underline-offset: 5px; font-weight: 700 }
 body.paper .filters .f-ink { display: none }
 .pp-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink) }
@@ -159,7 +159,7 @@ body.paper .tocdock { font-family: var(--serif) }
 @media (prefers-reduced-motion: reduce) { .pp-stamp, .pp-head > * { animation: none } }
 .pp-act { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0 0 }
 .pp-head .pp-act { justify-content: center }
-.pp-act a, .pp-act button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--ink); background: none; color: var(--ink); font: inherit; font-size: 16px; text-decoration: none; cursor: pointer; border-radius: 0 }
+.pp-act a, .pp-act button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--ink); background: none; color: var(--ink); font: inherit; font-size: 16px; text-decoration: none; cursor: pointer; border-radius: var(--kose) }
 .pp-act a:hover, .pp-act button:hover { background: var(--ink); color: #fff }
 .pp-bib { margin-top: 12px; font-size: 15px } .pp-bib summary { cursor: pointer; padding: 8px 0 } .pp-bib pre { overflow-x: auto; margin: 0; padding: 12px 16px; border: 1px solid var(--ink); background: none; color: var(--ink); font: 13px/1.5 ui-monospace, monospace }
 @media print {

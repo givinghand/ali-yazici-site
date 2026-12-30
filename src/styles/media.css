@@ -4,9 +4,9 @@
    Açılış: soldan sağa perde, ardından tek seferlik tarama çizgisi.
    ========================================================================== */
 .pm { margin: 0 0 22px; position: relative }
-.pm-frame { position: relative; overflow: hidden; border-radius: 18px; background: var(--bp); isolation: isolate;
+.pm-frame { position: relative; overflow: hidden; border-radius: var(--kose); background: var(--bp); isolation: isolate;
   box-shadow: 0 30px 60px -38px rgba(0, 0, 0, .6); clip-path: inset(-60px); transition: clip-path 1.25s var(--ease), box-shadow .6s, transform .6s var(--ease) }
-.js .pm:not(.in) .pm-frame { clip-path: inset(0 100% 0 0 round 18px) }
+.js .pm:not(.in) .pm-frame { clip-path: inset(0 100% 0 0 round var(--kose)) }
 .pm-frame img { display: block; width: 100%; height: auto; filter: grayscale(.85) contrast(1.08) brightness(.92); transition: filter .9s var(--ease) }
 .pm-tint { position: absolute; inset: 0; background: linear-gradient(160deg, color-mix(in srgb, var(--bp) 55%, transparent), color-mix(in srgb, var(--acc) 38%, transparent));
   mix-blend-mode: multiply; transition: opacity .9s var(--ease) }
@@ -18,10 +18,10 @@
 @keyframes pm-scan { 0% { opacity: 0; transform: translateY(0) } 10% { opacity: 1 } 90% { opacity: 1 } 100% { opacity: 0; transform: translateY(var(--sh, 420px)) } }
 /* Köşe işaretleri: görselin yuvarlak köşesini izleyen yaylar */
 .pm-ticks i { position: absolute; width: 28px; height: 28px; border: 0 solid rgba(225, 240, 255, .9); transition: inset .6s var(--ease), width .6s var(--ease), height .6s var(--ease) }
-.pm-ticks i:nth-child(1) { top: 10px; left: 10px; border-width: 2.5px 0 0 2.5px; border-top-left-radius: 14px }
-.pm-ticks i:nth-child(2) { top: 10px; right: 10px; border-width: 2.5px 2.5px 0 0; border-top-right-radius: 14px }
-.pm-ticks i:nth-child(3) { bottom: 10px; left: 10px; border-width: 0 0 2.5px 2.5px; border-bottom-left-radius: 14px }
-.pm-ticks i:nth-child(4) { bottom: 10px; right: 10px; border-width: 0 2.5px 2.5px 0; border-bottom-right-radius: 14px }
+.pm-ticks i:nth-child(1) { top: 10px; left: 10px; border-width: 2.5px 0 0 2.5px; border-top-left-radius: var(--kose) }
+.pm-ticks i:nth-child(2) { top: 10px; right: 10px; border-width: 2.5px 2.5px 0 0; border-top-right-radius: var(--kose) }
+.pm-ticks i:nth-child(3) { bottom: 10px; left: 10px; border-width: 0 0 2.5px 2.5px; border-bottom-left-radius: var(--kose) }
+.pm-ticks i:nth-child(4) { bottom: 10px; right: 10px; border-width: 0 2.5px 2.5px 0; border-bottom-right-radius: var(--kose) }
 /* Etkin durum: masaüstünde üzerine gelince, dokunmatikte ortadayken ya da dokununca renklenir */
 .pm:hover .pm-frame img, .pm.live .pm-frame img, .pm.held .pm-frame img, .tl-card:hover .pm-frame img { filter: none }
 .pm:hover .pm-tint, .pm.live .pm-tint, .pm.held .pm-tint, .tl-card:hover .pm-tint { opacity: .12 }
@@ -46,4 +46,4 @@
   .pm.in .pm-scan { animation: none }
 }
 /* Görev, konum ve tarih: fotoğraftan ayrı, tek renkli satır */
-.cs-stage .cs-meta { padding: 18px 20px; border: 1px solid rgba(180, 210, 240, .2); border-radius: 14px; background: color-mix(in srgb, var(--bp) 88%, #000) }
+.cs-stage .cs-meta { padding: 18px 20px; border: 1px solid rgba(180, 210, 240, .2); border-radius: var(--kose); background: color-mix(in srgb, var(--bp) 88%, #000) }

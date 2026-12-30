@@ -30,7 +30,7 @@ const liste = (VIDEO as Record<string, { yt: string; kanal: string; ad: string }
   .vd-l.cok { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)) }
   .vd-l.cok figure:first-child { grid-column: 1 / -1 }
   .vd figure { margin: 0; min-width: 0 }
-  .vd-k, .vd iframe { display: grid; place-content: center; justify-items: center; gap: 12px; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 14px; background: #0e2c4a; color: #eaf2fb; cursor: pointer }
+  .vd-k, .vd iframe { display: grid; place-content: center; justify-items: center; gap: 12px; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--kose); background: #0e2c4a; color: #eaf2fb; cursor: pointer }
   .vd-k svg { width: 58px; height: 58px; padding: 15px; border-radius: 50%; background: #5fe0d3; fill: #0a2139 }
   .vd-k b { font: 600 15px/1.2 var(--body) }
   .vd-k:hover svg { background: #fff }

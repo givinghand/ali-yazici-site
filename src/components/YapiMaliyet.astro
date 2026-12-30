@@ -107,7 +107,7 @@ import Sorular from './Sorular.astro';
   .gl { font: 700 15px var(--mono); color: var(--acc-ink); text-underline-offset: 3px; display: inline-block; padding: 6px 0 }
   .note { font-size: 14px; color: var(--ink-2); margin: 8px 0 16px }
   .ym-tab h2 { font-size: clamp(26px, 3vw, 38px); margin-bottom: 8px }
-  .ym-scroll { overflow-x: auto; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2) }
+  .ym-scroll { overflow-x: auto; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper-2) }
   table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 620px }
   th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--rule); vertical-align: top }
   th { font: 600 13px var(--mono); color: var(--ink-2); background: color-mix(in srgb, var(--ink) 5%, transparent) }
@@ -121,10 +121,10 @@ import Sorular from './Sorular.astro';
   tbody tr.on .num { color: light-dark(#8c310c, #ffb491) }
   .secili { display: inline-block; margin-left: 10px; padding: 3px 9px; border-radius: 999px; background: light-dark(#075950, #6fe3d8); color: light-dark(#ffffff, #0b1f1c); font: 700 12.5px/1.3 var(--body); white-space: nowrap }
   .secili[hidden] { display: none }
-  .gl:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px }
+  .gl:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: var(--kose) }
   /* Telefonda her grup kendi bloğunda: grup solda, iki yıl ve birim sağda, örnek yapılar altta */
   @media (max-width: 700px) {
-    .ym-sinif { overflow: visible; border-radius: 12px }
+    .ym-sinif { overflow: visible; border-radius: var(--kose) }
     .ym-sinif table { display: block; min-width: 0; position: relative }
     .ym-sinif thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
     .ym-sinif tbody { display: block }

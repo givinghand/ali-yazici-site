@@ -158,14 +158,14 @@ import ToolInfo from './ToolInfo.astro';
   .wr[data-auto] .io, .wr[data-auto] .inn { color: var(--acc-ink) }
   .wh, .wr { grid-template-columns: minmax(0, 1fr) 76px 96px 96px }
   .ksec { grid-column: 1 / -1 }
-  .ksec select { text-overflow: ellipsis; display: block; width: 100%; min-height: 40px; border: 1px solid var(--alan-s); background: var(--alan); color: inherit; border-radius: 6px; font: 500 13px var(--mono); padding: 0 6px; cursor: pointer }
+  .ksec select { text-overflow: ellipsis; display: block; width: 100%; min-height: 40px; border: 1px solid var(--alan-s); background: var(--alan); color: inherit; border-radius: var(--kose); font: 500 13px var(--mono); padding: 0 6px; cursor: pointer }
   .ix { display: block; text-align: right; font: 500 14px var(--mono); color: var(--acc-ink); padding: 0 4px; overflow-wrap: anywhere }
   .ix.bad { color: var(--bad) }
   .wr[hidden], label[hidden] { display: none }
   label.chk { grid-template-columns: 22px minmax(0, 1fr); cursor: pointer } .chk input { width: 20px; height: 20px; accent-color: var(--acc) }
   .ayc input { width: 100%; min-width: 0 }
   .fixed { font: 500 15.5px var(--mono); color: var(--num); text-align: right; padding: 0 10px }
-  .w-dur { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 10px; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--rule); background: var(--paper-2); font-size: 15px; font-weight: 600; line-height: 1.45; font-variant-numeric: tabular-nums }
+  .w-dur { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 10px; padding: 10px 14px; border-radius: var(--kose); border: 1px solid var(--rule); background: var(--paper-2); font-size: 15px; font-weight: 600; line-height: 1.45; font-variant-numeric: tabular-nums }
   .w-dur.bad { border: 2px solid var(--bad); color: var(--bad); background: var(--paper) }
   .w-dur:not(.bad)::before { content: '✓'; color: var(--acc-ink); font-weight: 800 }
   .wsum { display: flex; justify-content: space-between; padding: 12px 0; font-weight: 600 }

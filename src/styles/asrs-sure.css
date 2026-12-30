@@ -13,15 +13,15 @@
 .sz-r.c-top, .sz-r.c-ana { font-weight: 700 } .sz-r.c-top b, .sz-r.c-ana b { font-weight: 700 }
 .sz-r.c-alt > span:first-child { padding-left: 14px; color: var(--ink-2) }
 .sz-i { position: relative; height: 12px }
-.sz-i i { position: absolute; top: 0; bottom: 0; border-radius: 4px; min-width: 4px; background: var(--acc) }
-.sz-i i.c-top { background: var(--ink) } .sz-i i.c-ana { top: 4px; bottom: 4px; background: var(--ink-2); border-radius: 2px }
+.sz-i i { position: absolute; top: 0; bottom: 0; border-radius: var(--kose); min-width: 4px; background: var(--acc) }
+.sz-i i.c-top { background: var(--ink) } .sz-i i.c-ana { top: 4px; bottom: 4px; background: var(--ink-2); border-radius: var(--kose) }
 .sz-x { position: relative; height: 22px; margin-left: calc(15rem + 4.6rem + 20px); font: 12px/22px var(--mono); color: var(--ink-2) } .sz-x span { position: absolute; white-space: nowrap }
 .sz-h { margin-top: 10px } .sz-h p { margin: 0 0 6px; font-size: 14px; font-weight: 600 }
-.sz-lg { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--ink-2); margin-bottom: 18px } .sz-lg i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px }
+.sz-lg { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--ink-2); margin-bottom: 18px } .sz-lg i { display: inline-block; width: 10px; height: 10px; border-radius: var(--kose); margin-right: 6px }
 .sz-k { position: relative; height: 96px; margin-left: calc(15rem + 4.6rem + 20px); border-bottom: 1px solid var(--ink-2); background: linear-gradient(var(--rule), var(--rule)) 0 0 / 100% 1px no-repeat, linear-gradient(var(--rule), var(--rule)) 0 50% / 100% 1px no-repeat }
 .sz-k em { position: absolute; right: calc(100% + 8px); transform: translateY(50%); font: 12px var(--mono); color: var(--ink-2) }
 .sz-k span { position: absolute; top: 0; bottom: 0; display: flex; flex-direction: column-reverse; align-items: center; gap: 2px }
-.sz-k span i { width: min(24px, 68%); flex: none } .sz-k span i:last-child { border-radius: 4px 4px 0 0 } .sz-k span:hover { background: color-mix(in srgb, var(--ink) 6%, transparent) }
+.sz-k span i { width: min(24px, 68%); flex: none } .sz-k span i:last-child { border-radius: var(--kose) } .sz-k span:hover { background: color-mix(in srgb, var(--ink) 6%, transparent) }
 .sz table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums }
 .sz td, .sz th { padding: 7px 6px; border-bottom: 1px solid var(--rule); text-align: right; vertical-align: top } .sz td { font-family: var(--mono) }
 .sz th { font: 600 12.5px/1.35 var(--body); color: var(--ink-2) } .sz td:first-child, .sz th:first-child { text-align: left; font-family: var(--body) }
@@ -31,7 +31,7 @@
 .sz-n { margin: 8px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2) } .sz-n.bad { color: var(--bad) }
 .sz-d summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--acc-ink) }
 .sz-a { display: grid; gap: 10px } .sz-a b { font: 500 13px var(--body); color: var(--ink-2) } .sz-a svg { display: block; width: 100%; height: 30px; background: var(--paper-2); border-bottom: 1px solid var(--ink-2) } .sz-a .sz-x { margin-left: 0 }
-.sz-ip { position: absolute; z-index: 8; max-width: 260px; padding: 8px 10px; border-radius: 6px; background: var(--ink); color: var(--paper); font-size: 13px; line-height: 1.4; pointer-events: none } .sz-ip b, .sz-ip span { display: block }
+.sz-ip { position: absolute; z-index: 8; max-width: 260px; padding: 8px 10px; border-radius: var(--kose); background: var(--ink); color: var(--paper); font-size: 13px; line-height: 1.4; pointer-events: none } .sz-ip b, .sz-ip span { display: block }
 @container (max-width: 680px) {
   .sz-r { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; padding: 6px 0 } .sz-i { grid-column: 1 / -1 }
   .sz-x { margin-left: 0 } .sz-k { margin-left: 0; margin-top: 8px } .sz-k em { right: auto; left: 0; transform: none }

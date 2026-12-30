@@ -25,7 +25,7 @@ body.aky .cur-ring:not(.hov) { box-shadow: 0 0 0 1px rgba(255, 255, 255, .5) }
 /* Üst menü ve logo */
 .aky .nav.on-bp { background: rgba(60, 6, 13, .94); border-color: rgba(255, 190, 184, .2) }
 .aky :is(.foot, .nav.on-bp, [data-nav-dark]) { --hov: var(--acc-bp); --hov-t: #fff; --pill: rgba(255, 176, 168, .18); --pill-glass: rgba(255, 176, 168, .14); --pill-line: rgba(255, 176, 168, .38) }
-.aky .brand b { min-width: 62px; height: 48px; margin-block: -4px; border-radius: 0; background: url('../assets/aky/tas-logo.webp') center / 100% 100% no-repeat; font-family: 'Alkaya', var(--display); font-weight: 400; font-size: 16px; letter-spacing: 0; text-shadow: 0 1px 2px rgba(40, 2, 8, .7) }
+.aky .brand b { min-width: 62px; height: 48px; margin-block: -4px; border-radius: var(--kose); background: url('../assets/aky/tas-logo.webp') center / 100% 100% no-repeat; font-family: 'Alkaya', var(--display); font-weight: 400; font-size: 16px; letter-spacing: 0; text-shadow: 0 1px 2px rgba(40, 2, 8, .7) }
 .aky .brand .bt { display: inline-flex; align-items: baseline; gap: .45em; font-size: 23px; letter-spacing: 0 }
 .aky .brand small { font: 500 14px/1 var(--body); letter-spacing: 0 }
 .aky .foot { background: var(--kan-3); color: #e3c4c1; border-color: rgba(255, 190, 184, .16) }

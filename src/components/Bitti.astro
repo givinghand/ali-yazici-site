@@ -27,7 +27,7 @@ const toz = Array.from({ length: 34 }, (_, i) => {
     <aside class="bitti" aria-label={sablon ? T('Sayfa tamamlandı', 'Page completed') : terim ? T('Madde tamamlandı', 'Entry completed') : T('Yazı tamamlandı', 'Post completed')} data-tur={tur}>
       <i class="bt-pafta" aria-hidden="true"></i>
       <i class="bt-isik" aria-hidden="true"></i>
-      <svg class="bt-cerceve" aria-hidden="true"><rect width="100%" height="100%" rx="24" pathLength="100" /><rect class="iki" width="100%" height="100%" rx="24" pathLength="100" /></svg>
+      <svg class="bt-cerceve" aria-hidden="true"><rect width="100%" height="100%" rx="16" pathLength="100" /><rect class="iki" width="100%" height="100%" rx="16" pathLength="100" /></svg>
       <span class="bt-toz" aria-hidden="true">{toz.map((s) => <i style={s}></i>)}</span>
       <svg class="bt-im" viewBox="-40 -40 128 128" aria-hidden="true">
         <g class="bt-kadran">{Array.from({ length: 60 }, (_, i) => <path d={i % 5 ? 'M24 -9v-4' : 'M24 -9v-8'} transform={`rotate(${i * 6} 24 24)`} style={`--i:${i}`} />)}</g>

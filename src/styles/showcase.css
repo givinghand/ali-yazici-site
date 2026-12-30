@@ -23,7 +23,7 @@
 
 /* ── Deneyim: zaman çizgisi ─────────────────────────────── */
 .tl { --tlx: 150px; position: relative; display: grid; gap: clamp(28px, 4vw, 56px) }
-.tl-rail { position: absolute; left: calc(var(--tlx) - 1px); top: 10px; bottom: 10px; width: 2px; background: var(--rule); border-radius: 2px }
+.tl-rail { position: absolute; left: calc(var(--tlx) - 1px); top: 10px; bottom: 10px; width: 2px; background: var(--rule); border-radius: var(--kose) }
 .tl-rail i { position: absolute; left: 0; right: 0; top: 0; height: 100%; transform-origin: top; transform: scaleY(var(--tlp, 0)); background: linear-gradient(var(--acc), var(--num)); box-shadow: 0 0 14px color-mix(in srgb, var(--acc) 70%, transparent) }
 .tl-item { position: relative; display: grid; grid-template-columns: var(--tlx) minmax(0, 1fr) }
 .tl-years { position: sticky; top: 104px; align-self: start; padding-right: 30px; text-align: right }
@@ -33,7 +33,7 @@
 .tl-dot { position: absolute; left: calc(var(--tlx) - 9px); top: 16px; width: 18px; height: 18px; border-radius: 50%; background: var(--paper); border: 2px solid var(--rule); z-index: 2; transition: background .5s, border-color .5s, box-shadow .5s }
 .tl-item.seen .tl-dot { background: var(--acc); border-color: var(--acc); box-shadow: 0 0 0 6px color-mix(in srgb, var(--acc) 18%, transparent) }
 .tl-item.on.seen .tl-dot { animation: ping 2s infinite }
-.tl-card { grid-column: 2; margin-left: 38px; padding: clamp(22px, 3vw, 38px); border-radius: 24px; border: 1px solid var(--rule); position: relative; overflow: hidden;
+.tl-card { grid-column: 2; margin-left: 38px; padding: clamp(22px, 3vw, 38px); border-radius: var(--kose); border: 1px solid var(--rule); position: relative; overflow: hidden;
   background: linear-gradient(160deg, color-mix(in srgb, var(--acc) 7%, var(--paper-2)), var(--paper-2) 55%);
   transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .4s, box-shadow .6s; transition-delay: var(--rd, 0s) }
 .tl-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)); box-shadow: 0 34px 70px -40px rgba(0, 0, 0, .55) }
@@ -41,7 +41,7 @@
 .tl-head { display: flex; gap: 16px; align-items: center; margin-bottom: 20px }
 /* Firma logosu: görselin alt kenarına oturan, dönen renkli halkalı ve parıltılı rozet */
 /* Logolar yatay (en/boy 2–10); rozet de yatay, logo kutuyu dolduracak kadar büyük ve taşmadan */
-.tl-logo { position: relative; flex: none; width: clamp(176px, 24vw, 236px); max-width: 100%; height: 84px; border-radius: 20px; display: grid; place-items: center; padding: 12px 18px; isolation: isolate;
+.tl-logo { position: relative; flex: none; width: clamp(176px, 24vw, 236px); max-width: 100%; height: 84px; border-radius: var(--kose); display: grid; place-items: center; padding: 12px 18px; isolation: isolate;
   box-shadow: 0 22px 40px -20px rgba(0, 0, 0, .6), 0 0 0 6px var(--paper-2); transition: transform .6s var(--ease), box-shadow .6s var(--ease); animation: lg-float 6s ease-in-out infinite }
 .tl-logos { display: flex; gap: 18px; flex: none; max-width: 100% }
 .tl-logos.duo .tl-logo { width: clamp(150px, 19vw, 204px) }
@@ -52,14 +52,14 @@
 /* ~ şart: ilk kartta görselle başlık arasına bileşenin <script> etiketi girer, + orada tutmaz */
 /* Pay başlığın kendisinde: tarih satırı alta kaysa da logolar her kartta görsele aynı kadar biner */
 .tl-card > .pm ~ .tl-head { align-items: flex-end; margin-top: -40px }
-.tl-logo::before { content: ''; position: absolute; inset: -3px; border-radius: 23px; z-index: -1;
+.tl-logo::before { content: ''; position: absolute; inset: -3px; border-radius: var(--kose); z-index: -1;
   background: conic-gradient(from var(--ang), var(--acc), color-mix(in srgb, var(--acc) 10%, transparent) 25%, #f28c5a 50%, color-mix(in srgb, var(--acc) 10%, transparent) 75%, var(--acc));
   animation: lg-spin 7s linear infinite }
-.tl-logo::after { content: ''; position: absolute; inset: 0; border-radius: 20px; z-index: -1;
+.tl-logo::after { content: ''; position: absolute; inset: 0; border-radius: var(--kose); z-index: -1;
   background: radial-gradient(120% 90% at 30% 15%, #fff 0%, #f4f7f9 55%, #dfe7ec 100%) }
 .tl-logo img { position: relative; display: block; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 2px 3px rgba(14, 44, 74, .18)); transition: transform .6s var(--ease) }
 .tl-logo span { position: relative; font-family: var(--display); font-weight: 800; color: #0e2c4a; font-size: 20px }
-.tl-shine { position: absolute; inset: 0; border-radius: 20px; overflow: hidden; pointer-events: none; z-index: 1 }
+.tl-shine { position: absolute; inset: 0; border-radius: var(--kose); overflow: hidden; pointer-events: none; z-index: 1 }
 .tl-shine::before { content: ''; position: absolute; top: -20%; bottom: -20%; width: 45%; left: -60%; transform: skewX(-20deg);
   background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .85), transparent); animation: lg-shine 5.5s var(--ease) infinite; animation-delay: calc(var(--i, 0) * .7s) }
 /* Yalnız gerçek fare üzerindeyken hafif kalkar; dokunmatikte :hover takılı kalıp logoyu eğik bırakmasın diye döndürme yok */
@@ -88,7 +88,7 @@
 .tl-src a { color: inherit; text-decoration: underline; text-underline-offset: 2px }
 .tl-proj { margin-top: 12px; font: 500 13.5px var(--mono); color: var(--acc-ink) }
 .tl-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 10px; margin-top: 22px }
-.tl-kpis div { padding: 16px 16px 14px; border-radius: 16px; background: color-mix(in srgb, var(--acc) 8%, transparent); border: 1px solid color-mix(in srgb, var(--acc) 24%, transparent);
+.tl-kpis div { padding: 16px 16px 14px; border-radius: var(--kose); background: color-mix(in srgb, var(--acc) 8%, transparent); border: 1px solid color-mix(in srgb, var(--acc) 24%, transparent);
   transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: calc(var(--k) * .1s + .35s) }
 .js .tl-card.pre .tl-kpis div { opacity: 0; transform: translateY(16px) scale(.95) }
 .tl-kpis b { display: block; font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1.15; color: var(--num) }
@@ -105,7 +105,7 @@
 .tl-more[open] summary i::after { rotate: 0deg }
 .tl-more ul { list-style: none; padding: 0; margin: 0 0 10px; display: grid; gap: 12px }
 .tl-more li { position: relative; padding-left: 28px; color: var(--ink-2); line-height: 1.55; animation: tl-in .55s var(--ease) both; animation-delay: calc(var(--k) * .06s) }
-.tl-more li::before { content: ''; position: absolute; left: 0; top: .42em; width: 12px; height: 12px; border-radius: 4px; border: 1.6px solid var(--acc); background: color-mix(in srgb, var(--acc) 15%, transparent) }
+.tl-more li::before { content: ''; position: absolute; left: 0; top: .42em; width: 12px; height: 12px; border-radius: var(--kose); border: 1.6px solid var(--acc); background: color-mix(in srgb, var(--acc) 15%, transparent) }
 @keyframes tl-in { from { transform: translateX(-12px) } }
 .tl-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-top: 18px }
 .tl-foot .chips { margin: 0 }
@@ -118,7 +118,7 @@
 
 /* ── Eğitim kartları ───────────────────────────────────── */
 .edu { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px }
-.edu-c { position: relative; overflow: hidden; padding: 28px; border-radius: 24px; border: 1px solid var(--rule); background: var(--paper-2); transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s; transition-delay: var(--rd, 0s) }
+.edu-c { position: relative; overflow: hidden; padding: 28px; border-radius: var(--kose); border: 1px solid var(--rule); background: var(--paper-2); transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s; transition-delay: var(--rd, 0s) }
 .edu-c:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)) }
 .edu-c.on { border-color: color-mix(in srgb, var(--acc) 40%, var(--rule)); background: radial-gradient(120% 80% at 100% 0%, color-mix(in srgb, var(--acc) 20%, transparent), transparent 60%), var(--paper-2) }
 .edu-top { position: relative; display: flex; align-items: center; justify-content: space-between; height: 84px; margin-bottom: 22px }
@@ -138,7 +138,7 @@
 /* ── Bento kartlar ─────────────────────────────────────── */
 .bento { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px }
 .bento.three, .bento.sk { grid-template-columns: repeat(3, minmax(0, 1fr)) }
-.bento-c { position: relative; overflow: hidden; padding: clamp(22px, 2.6vw, 32px); border-radius: 24px; border: 1px solid var(--rule); background: var(--paper-2); transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s; transition-delay: var(--rd, 0s) }
+.bento-c { position: relative; overflow: hidden; padding: clamp(22px, 2.6vw, 32px); border-radius: var(--kose); border: 1px solid var(--rule); background: var(--paper-2); transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s; transition-delay: var(--rd, 0s) }
 .bento-c::after { content: ''; position: absolute; right: -25%; bottom: -55%; width: 70%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 22%, transparent), transparent 70%); transition: transform 1s var(--ease); pointer-events: none; z-index: 0 }
 .bento-c > * { position: relative; z-index: 1 }
 .bento-c:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)) }
@@ -192,7 +192,7 @@
 
 /* ── Yaklaşım: düz sütunlar yerine cam kartlar ─────────── */
 .disc { gap: 16px; border-top: 0 }
-.disc > article.rv { padding: clamp(24px, 2.4vw, 32px) !important; border: 1px solid var(--rule) !important; border-radius: 24px; background: linear-gradient(160deg, color-mix(in srgb, var(--acc) 7%, var(--paper-2)), var(--paper-2) 55%); overflow: hidden; transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s; transition-delay: var(--rd, 0s) }
+.disc > article.rv { padding: clamp(24px, 2.4vw, 32px) !important; border: 1px solid var(--rule) !important; border-radius: var(--kose); background: linear-gradient(160deg, color-mix(in srgb, var(--acc) 7%, var(--paper-2)), var(--paper-2) 55%); overflow: hidden; transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s; transition-delay: var(--rd, 0s) }
 .disc > article.rv:hover { border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)) !important }
 .disc b { background: linear-gradient(90deg, var(--acc-ink), var(--num)); -webkit-background-clip: text; background-clip: text; color: transparent; padding-block: .14em .2em; margin-top: calc(22px - .14em); margin-bottom: -.15em }
 .disc svg { margin-bottom: 22px }
@@ -203,7 +203,7 @@
 
 /* ── Ana sayfa yazı kartları ───────────────────────────── */
 #yazilar .grid3, #posts .grid3 { gap: 16px }
-#yazilar .post, #posts .post { padding: 28px 28px 30px; border: 1px solid var(--rule); border-radius: 24px; background: var(--paper-2); overflow: hidden; transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s, box-shadow .4s; transition-delay: var(--rd, 0s) }
+#yazilar .post, #posts .post { padding: 28px 28px 30px; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper-2); overflow: hidden; transition: opacity 1s var(--ease), transform .6s var(--ease), border-color .3s, box-shadow .4s; transition-delay: var(--rd, 0s) }
 .post .pn { position: absolute; right: 22px; bottom: 12px; font: 800 56px/1 var(--display); letter-spacing: -.03em; color: var(--ink); opacity: .07; transition: opacity .4s, color .4s; pointer-events: none }
 #yazilar .post:hover, #posts .post:hover { border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)); box-shadow: 0 30px 60px -40px rgba(0, 0, 0, .5) }
 .post:hover .pn { opacity: .9; color: var(--acc-ink) }
@@ -236,10 +236,10 @@
 @media (max-width: 560px) { .tl-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px } .tl-kpis div { padding: 12px 12px 10px } .tl-kpis b { font-size: 18px } .tl-kpis span { font-size: 12px } }
 
 /* Yazı kapakları (PostCover.astro) */
-.post .pcv { display: block; width: 100%; height: auto; aspect-ratio: 40 / 17; margin: 0 0 4px; border-radius: 14px }
+.post .pcv { display: block; width: 100%; height: auto; aspect-ratio: 40 / 17; margin: 0 0 4px; border-radius: var(--kose) }
 .post .pcv g:first-of-type { transition: transform .8s var(--ease); transform-origin: center }
 .post:hover .pcv g:first-of-type { transform: scale(1.04) }
-.tool .pcv { display: block; width: 100%; height: auto; aspect-ratio: 40 / 17; border-radius: 14px }
+.tool .pcv { display: block; width: 100%; height: auto; aspect-ratio: 40 / 17; border-radius: var(--kose) }
 .tool.planned .pcv { opacity: .55; filter: grayscale(.6) }
 .tool:hover .pcv g:first-of-type { transform: scale(1.04) }
 .tool .pcv g:first-of-type { transition: transform .8s var(--ease); transform-origin: center }

@@ -504,7 +504,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .snav a.on { background: var(--ink); color: var(--paper); border-color: var(--ink) }
   .snav a.on b { color: var(--acc) }
   .out { position: sticky; top: calc(140px + var(--nh, 69px) - 69px); max-height: calc(100vh - 156px - var(--nh, 69px) + 69px); overflow-y: auto; scrollbar-width: thin; padding-bottom: 0; container: none }
-  .out:focus-visible { outline: 3px solid var(--acc-ink); outline-offset: 4px; border-radius: 6px }
+  .out:focus-visible { outline: 3px solid var(--acc-ink); outline-offset: 4px; border-radius: var(--kose) }
   .oz-nav { position: sticky; top: 0; z-index: 3; display: flex; gap: 6px; padding: 0 0 8px; background: var(--paper) }
   .oz-nav a { flex: 1; display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 8px; border: 1px solid var(--alan-s); border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap }
   @media (hover: hover) { .oz-nav a:hover { border-color: var(--ink); background: var(--paper-2) } }
@@ -567,7 +567,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .teyit { margin-top: 12px; font-size: 14px; line-height: 1.45; border-top: 1px solid var(--rule); padding-top: 10px } .teyit ol { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 3px }
   .teyit :global(a) { color: inherit; text-underline-offset: 3px }
   .xek { display: flex; gap: 8px; align-items: center; font-size: 14px; min-height: 40px; cursor: pointer } .xek input { width: 18px; height: 18px; accent-color: var(--acc) }
-  .kps { width: min(680px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; border: 1px solid var(--rule); border-radius: 10px; background: var(--paper); color: var(--ink); padding: clamp(18px, 4vw, 30px) }
+  .kps { width: min(680px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper); color: var(--ink); padding: clamp(18px, 4vw, 30px) }
   .kps::backdrop { background: rgba(6, 12, 20, .6) }
   .kps h2 { font-size: 26px; margin: 0 0 8px } .kps p { margin: 0 0 12px; font-size: 15px }
   .kps-l :global(h3) { font: 600 12.5px var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--ink-2); margin: 14px 0 4px }
@@ -577,7 +577,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .kps-b { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px }
 
   /* --- harita --- */
-  .map { border: 1px solid var(--rule); background: var(--paper-2); border-radius: 6px; padding: 10px; margin-top: 8px }
+  .map { border: 1px solid var(--rule); background: var(--paper-2); border-radius: var(--kose); padding: 10px; margin-top: 8px }
   .map svg { display: block; width: 100%; height: auto; cursor: crosshair }
   .map path { fill: var(--paper); stroke: var(--ink-2); stroke-width: .6; stroke-linejoin: round; transition: fill .2s }
   .map path:hover { fill: color-mix(in srgb, var(--acc) 22%, var(--paper)) }
@@ -589,7 +589,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .sec-il { margin: 10px 0 0; font: 600 16px/1.45 var(--body) }
   .olcek { display: flex; align-items: center; gap: 10px; margin-top: 8px; font: 500 13px/1.35 var(--body); color: var(--ink-2) }
   .olcek[hidden] { display: none }
-  .olcek i { flex: 1; height: 10px; border-radius: 3px; border: 1px solid var(--rule); background: linear-gradient(90deg, color-mix(in srgb, var(--acc) 8%, var(--paper)), color-mix(in srgb, var(--acc) 70%, var(--paper))) }
+  .olcek i { flex: 1; height: 10px; border-radius: var(--kose); border: 1px solid var(--rule); background: linear-gradient(90deg, color-mix(in srgb, var(--acc) 8%, var(--paper)), color-mix(in srgb, var(--acc) 70%, var(--paper))) }
   .olcek span:last-child { text-align: right }
   .pin .halo { fill: var(--bad); opacity: .25; transform-box: fill-box; transform-origin: center; animation: ping 1.8s infinite }
   @keyframes ping { 0% { transform: scale(.6); opacity: .5 } 100% { transform: scale(1.8); opacity: 0 } }
@@ -609,7 +609,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .bolt .hd { font-weight: 600; color: var(--ink-2) }
 
   /* --- kalem satırı --- */
-  .legend-k { border: 1px solid var(--rule); background: var(--paper-2); padding: 14px 16px; border-radius: 6px; margin: 0 0 30px; font-size: 14px }
+  .legend-k { border: 1px solid var(--rule); background: var(--paper-2); padding: 14px 16px; border-radius: var(--kose); margin: 0 0 30px; font-size: 14px }
   .legend-k p { margin: 0 0 6px } .legend-k p:last-child { margin: 0; line-height: 2 }
   /* Kapalıyken tek özet satırı: anahtar, kod, ad, tutar, durum. Ayrıntı seçilen kalemin altında açılır */
   .kl { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--rule); font-size: 15px; scroll-margin-top: 150px }
@@ -619,7 +619,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .kl-ac b { font-weight: 600; line-height: 1.35; overflow-wrap: anywhere }
   .kl-ac::after { content: ''; width: 9px; height: 9px; border: solid var(--ink-2); border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); transition: transform .18s }
   .kl-ac[aria-expanded=true]::after { transform: translateY(3px) rotate(225deg) }
-  .kl-ac:focus-visible { outline: 3px solid var(--acc-ink); outline-offset: 2px; border-radius: 4px }
+  .kl-ac:focus-visible { outline: 3px solid var(--acc-ink); outline-offset: 2px; border-radius: var(--kose) }
   .kl-ac .chip { margin-left: 8px }
   .kl-t { display: grid; grid-template-columns: minmax(104px, auto) 132px; gap: 12px; align-items: center; justify-items: end; text-align: right }
   .kl-t b { font: 700 15px var(--mono); font-variant-numeric: tabular-nums; color: var(--num); white-space: nowrap }
@@ -627,7 +627,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .miss:empty { display: none }
   .kl.off .kl-ac, .kl.off .kl-t { opacity: .62 }
   .kl.off .kl-q, .kl.off .kl-p, .kl.off .kl-d, .kl.off .xs { pointer-events: none; opacity: .55 }
-  .kl-b { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; margin: 4px 0 12px; padding: 14px; border: 1px solid var(--rule); border-left: 4px solid var(--acc-ink); border-radius: 4px 10px 10px 4px; background: var(--paper) }
+  .kl-b { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; margin: 4px 0 12px; padding: 14px; border: 1px solid var(--rule); border-left: 4px solid var(--acc-ink); border-radius: var(--kose); background: var(--paper) }
   .kl-b[hidden] { display: none }
   .kl-n, .libn, .kl-d { grid-column: 1 / -1 }
   .kl-n { display: grid; gap: 4px; min-width: 0 }
@@ -749,7 +749,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .covbar i[data-pay=kb], .cov-l .kb::before { background: repeating-linear-gradient(135deg, #4b5b7c 0 5px, #7688ad 5px 8px) }
   .cov-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px }
   .cov-l li { display: grid; grid-template-columns: 14px minmax(0, 1fr) auto; gap: 8px; align-items: center; font-size: 14.5px }
-  .cov-l li::before { content: ''; width: 14px; height: 14px; border-radius: 3px }
+  .cov-l li::before { content: ''; width: 14px; height: 14px; border-radius: var(--kose) }
   .cov-l b { font: 600 14px var(--mono); font-variant-numeric: tabular-nums; text-align: right }
   .covd summary { cursor: pointer; color: var(--ink-2); font-size: 13px; margin-top: 8px }
   .covd p { font: 500 12.5px/1.6 var(--mono); color: var(--bad) }
@@ -767,7 +767,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .btc :global(.k-dogrudan) { --c: var(--ink) } .btc :global(.k-surec) { --c: var(--acc) } .btc :global(.k-kalite) { --c: #2c9b62 } .btc :global(.k-finansal) { --c: #7688ad } .btc :global(.k-dis) { --c: var(--ink-2) } .btc :global(.k-risk) { --c: #e2b100 } .btc :global(.k-rezerv) { --c: repeating-linear-gradient(135deg, #e2b100 0 3px, transparent 3px 6px) }
   .btc .dim, .btc :global(.b-bos) { margin: 12px }
   .btc :global(.b-r) { display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: 1px 10px; align-items: baseline; padding: 8px 12px; border-bottom: 1px solid var(--rule) }
-  .btc :global(.b-r::before) { content: ''; width: 10px; height: 10px; border-radius: 2px; background: var(--c, transparent) }
+  .btc :global(.b-r::before) { content: ''; width: 10px; height: 10px; border-radius: var(--kose); background: var(--c, transparent) }
   .btc :global(.b-r small) { grid-column: 2 / -1; font-size: 12.5px; line-height: 1.4; color: var(--ink-2) }
   .btc :global(.b-r span:last-of-type) { text-align: right; white-space: nowrap; font: 500 13.5px var(--mono); font-variant-numeric: tabular-nums }
   .btc :global(.b-r em) { font-style: normal; color: var(--ink-2); margin-left: 8px }
@@ -823,7 +823,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .krl :global(tr.krl-h b) { display: flex; justify-content: space-between; gap: 12px } .krl :global(tr.krl-h b span) { font: 600 13.5px var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap }
   .krl tfoot tr { border: 0; border-top: 2px solid var(--ink) }
   .fin { margin-top: 14px; display: grid; gap: 10px }
-  .fin :global(.fin-pay) { display: flex; gap: 3px; border-radius: 6px; overflow: hidden }
+  .fin :global(.fin-pay) { display: flex; gap: 3px; border-radius: var(--kose); overflow: hidden }
   .fin :global(.fin-pay span) { min-width: 64px; padding: 8px 10px; background: var(--paper-2); display: grid; gap: 2px }
   .fin :global(.fin-pay .p-TL) { background: color-mix(in srgb, var(--bad) 16%, var(--paper)) } .fin :global(.fin-pay .p-EUR) { background: color-mix(in srgb, var(--acc) 22%, var(--paper)) } .fin :global(.fin-pay .p-USD) { background: color-mix(in srgb, var(--ink) 10%, var(--paper)) }
   .fin :global(.fin-pay b) { font: 600 14px var(--mono) } .fin :global(.fin-pay small) { font: 12px var(--mono); color: var(--ink-2) }
@@ -841,7 +841,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .lokout.yer { margin: 10px 0 2px; padding: 9px 12px; background: var(--paper-2); border-left: 3px solid var(--acc); font: 500 12.5px/1.55 var(--mono) }
   .lokout.yer.bad { border-left-color: var(--bad) }
   .kur-v { font: 600 13px/1.4 var(--mono); color: var(--ink); align-self: center } .kur-v.bad { color: var(--bad) }
-  .iso { margin: 0 0 14px; padding: 0 0 10px; border-radius: 10px; overflow: hidden; background: linear-gradient(135deg, #fff7ea, #eaf6ff 55%, #f4ecff); color: #0f3b45; box-shadow: 0 0 0 1px rgba(15, 118, 110, .2), 0 14px 36px -20px rgba(15, 118, 110, .35) }
+  .iso { margin: 0 0 14px; padding: 0 0 10px; border-radius: var(--kose); overflow: hidden; background: linear-gradient(135deg, #fff7ea, #eaf6ff 55%, #f4ecff); color: #0f3b45; box-shadow: 0 0 0 1px rgba(15, 118, 110, .2), 0 14px 36px -20px rgba(15, 118, 110, .35) }
   :global(html[data-theme='dark']) .iso { background: linear-gradient(135deg, #070b1d, #0b1d33 55%, #14102e); color: #e0fbff; box-shadow: 0 0 0 1px rgba(103, 232, 249, .25), 0 14px 40px -18px rgba(34, 211, 238, .45) }
   .iso .iso-cv { display: block; width: 100%; aspect-ratio: 360 / 260; height: auto }
   .iso figcaption { font: 500 11px/1.45 var(--mono); color: #0f766e; margin-top: 6px; padding: 0 10px; text-align: center; letter-spacing: .01em }
@@ -870,7 +870,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .disclaimer p { font-size: 12px; line-height: 1.55; color: var(--ink-2); max-width: 80ch; border-top: 1px solid var(--rule); padding-top: 18px }
 
   /* --- mobil alt bar --- */
-  .dock { position: fixed; left: max(10px, env(safe-area-inset-left)); right: max(10px, env(safe-area-inset-right)); bottom: calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 40; display: none; align-items: center; gap: 10px; padding: 10px 10px 10px 16px; background: var(--bp); color: var(--bp-ink); border-radius: 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, .35); transform: translateY(140%); transition: transform .5s var(--ease) }
+  .dock { position: fixed; left: max(10px, env(safe-area-inset-left)); right: max(10px, env(safe-area-inset-right)); bottom: calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 40; display: none; align-items: center; gap: 10px; padding: 10px 10px 10px 16px; background: var(--bp); color: var(--bp-ink); border-radius: var(--kose); box-shadow: 0 14px 40px rgba(0, 0, 0, .35); transform: translateY(140%); transition: transform .5s var(--ease) }
   .dock.show { transform: none }
   /* Ekran klavyesi açıkken şerit çekilir; yazılan alan ve klavye üst üste gelmez */
   .dock.yazi { transform: translateY(140%) }

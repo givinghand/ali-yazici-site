@@ -21,7 +21,7 @@ body.paper .hlink:hover { color: var(--ink-2) }
 /* Bildirim */
 .rtoast { position: fixed; left: 50%; bottom: 26px; z-index: 80; padding: 10px 18px; border-radius: 999px; background: var(--ink); color: var(--paper); font: 500 13.5px/1 var(--mono); box-shadow: 0 16px 40px -18px rgba(0, 0, 0, .6); opacity: 0; transform: translate(-50%, 16px) scale(.96); pointer-events: none; transition: opacity .3s, transform .45s var(--ease) }
 .rtoast.show { opacity: 1; transform: translate(-50%, 0) }
-body.paper .rtoast { border-radius: 0; font: 400 15px/1 var(--serif) }
+body.paper .rtoast { border-radius: var(--kose); font: 400 15px/1 var(--serif) }
 
 /* Kalınan bölüme dönüş içindekilerin üstünde */
 .devam-et { margin-bottom: 16px; font-size: 15.5px; line-height: 1.5 }

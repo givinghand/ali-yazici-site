@@ -8,7 +8,7 @@
 }
 
 /* ── Girdiler ──────────────────────────────────────────── */
-.hs .in { display: flex; align-items: center; min-width: 0; border: 1px solid var(--alan-s); background: var(--alan); border-radius: 6px; transition: border-color .15s, box-shadow .15s }
+.hs .in { display: flex; align-items: center; min-width: 0; border: 1px solid var(--alan-s); background: var(--alan); border-radius: var(--kose); transition: border-color .15s, box-shadow .15s }
 .hs .in:hover { border-color: var(--ink-2) }
 .hs .in:focus-within { border-color: var(--acc-ink); box-shadow: 0 0 0 2px var(--acc-ink) !important; transform: none !important }
 .hs .in em { align-self: stretch; display: flex; align-items: center; flex: none; margin: 0; padding: 0 10px 0 8px; font: 500 13px var(--mono); font-style: normal; color: var(--ink-2); white-space: nowrap }
@@ -24,7 +24,7 @@
 .hs label > small:not(.err) { grid-column: 1 / -1; font: 500 13px/1.45 var(--body); color: var(--ink-2) }
 
 /* AS/RS motorunun seçim kutuları, salt okunur ve boş kalmış alanları */
-.hs .selw { position: relative; display: flex; align-items: center; min-width: 0; border: 1px solid var(--alan-s); background: var(--alan); border-radius: 6px }
+.hs .selw { position: relative; display: flex; align-items: center; min-width: 0; border: 1px solid var(--alan-s); background: var(--alan); border-radius: var(--kose) }
 .hs .selw:hover { border-color: var(--ink-2) }
 .hs .selw:focus-within { border-color: var(--acc-ink); box-shadow: 0 0 0 2px var(--acc-ink) !important; transform: none !important }
 .hs .in.ro { border-style: dashed; background: transparent }
@@ -32,7 +32,7 @@
 
 /* ── Sonuç kartı ───────────────────────────────────────── */
 .hs .out { min-width: 0; container: sonuc / inline-size }
-.hs .total { container-type: inline-size; padding: 26px 28px; border-radius: 18px }
+.hs .total { container-type: inline-size; padding: 26px 28px; border-radius: var(--kose) }
 .hs .total > span { color: #b9cbde; font-size: 15px }
 /* Tutar her genişlikte tek satır: yazı önce karta, uzun sayıda karakter sayısına (--n, tutar.ts) göre küçülür */
 .hs .total strong { display: block; margin: 8px 0 18px; font: 800 44px/1.1 var(--display); font-size: min(clamp(18px, 8.8cqi, 44px), calc(100cqi / (var(--n, 14) * .66))); font-stretch: 112%; letter-spacing: -.015em; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--num-bp) }
@@ -55,14 +55,14 @@ main .out .total.yeni::after { animation: none; background: var(--num-bp); -webk
 .bars { display: grid; gap: 12px; container-type: inline-size }
 .bars .r { display: grid; grid-template-columns: 36% minmax(0, 1fr) var(--vw, 9ch); gap: 14px; align-items: center; font-size: 15px; line-height: 1.35 }
 .bars .r > span:first-child { min-width: 0; overflow-wrap: anywhere; hyphens: auto }
-.bars .t { height: 14px; background: var(--paper-2); position: relative; overflow: hidden; border-radius: 2px }
+.bars .t { height: 14px; background: var(--paper-2); position: relative; overflow: hidden; border-radius: var(--kose) }
 .bars .t i { position: absolute; inset: 0 auto 0 0; background: var(--acc) }
 .bars .v { font: 500 14px var(--mono); text-align: right; white-space: nowrap; color: var(--num); font-variant-numeric: tabular-nums }
 @container (max-width: 520px) {
   .bars .r { grid-template-columns: minmax(0, 1fr) auto; gap: 5px 14px }
   .bars .t { grid-column: 1 / -1; grid-row: 2 }
 }
-.hs .qty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--rule); border-radius: 10px }
+.hs .qty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--rule); border-radius: var(--kose) }
 .hs .qty > div { container-type: inline-size; padding: 16px; border-right: 1px solid var(--rule) }
 .hs .qty > div:last-child { border-right: 0 }
 .hs .qty b { display: block; font: 800 clamp(16px, 15cqi, 28px)/1.1 var(--display); font-stretch: 112%; color: var(--num) }

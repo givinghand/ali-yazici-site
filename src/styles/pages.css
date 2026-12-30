@@ -77,17 +77,17 @@
 .prose ol > li::marker { color: var(--num); font: 600 .92em var(--mono) }
 .prose li:hover { transform: translateX(4px) }
 .prose ul > li:hover::before { transform: rotate(225deg) scale(1.25); background: var(--acc) }
-.prose blockquote { position: relative; border-left: 0; padding: 22px 28px 22px 32px; border-radius: 0 18px 18px 0; background: linear-gradient(100deg, color-mix(in srgb, var(--acc) 10%, transparent), transparent 75%); transition: transform .5s var(--ease), background .5s }
-.prose blockquote::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(var(--acc), var(--num)); transform-origin: top; transition: transform 1s var(--ease) .35s; border-radius: 3px }
+.prose blockquote { position: relative; overflow: hidden; border-left: 0; padding: 22px 28px 22px 32px; border-radius: var(--kose); background: linear-gradient(100deg, color-mix(in srgb, var(--acc) 10%, transparent), transparent 75%); transition: transform .5s var(--ease), background .5s }
+.prose blockquote::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(var(--acc), var(--num)); transform-origin: top; transition: transform 1s var(--ease) .35s; border-radius: var(--kose) }
 .prose blockquote::after { content: '”'; position: absolute; right: 18px; top: -18px; font: 800 110px/1 var(--display); color: var(--acc-ink); opacity: .14; transition: transform .6s var(--ease), opacity .4s; pointer-events: none }
 .prose blockquote.pre::before { transform: scaleY(0) }
 .prose blockquote:hover { transform: translateX(6px) }
 .prose blockquote:hover::after { transform: translateY(6px) rotate(-8deg); opacity: .32 }
-.prose :not(pre) > code { padding: .12em .42em; border-radius: 6px; background: color-mix(in srgb, var(--acc) 11%, transparent); color: var(--acc-ink); transition: background .3s }
+.prose :not(pre) > code { padding: .12em .42em; border-radius: var(--kose); background: color-mix(in srgb, var(--acc) 11%, transparent); color: var(--acc-ink); transition: background .3s }
 .prose :not(pre) > code:hover { background: color-mix(in srgb, var(--acc) 22%, transparent) }
-.prose pre { border-radius: 14px; border: 1px solid var(--rule); transition: transform .5s var(--ease), box-shadow .5s, border-color .4s }
+.prose pre { border-radius: var(--kose); border: 1px solid var(--rule); transition: transform .5s var(--ease), box-shadow .5s, border-color .4s }
 .prose pre:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--acc) 55%, var(--rule)); box-shadow: 0 30px 60px -40px rgba(0, 0, 0, .55) }
-.prose table { border-radius: 14px; border: 1px solid var(--rule); background: var(--paper-2) }
+.prose table { border-radius: var(--kose); border: 1px solid var(--rule); background: var(--paper-2) }
 .prose th { background: color-mix(in srgb, var(--ink) 6%, var(--paper-2)); font-size: 14.5px }
 .prose tbody tr { transition: background .3s }
 .prose tbody tr:hover { background: color-mix(in srgb, var(--acc) 10%, transparent) }
@@ -95,14 +95,14 @@
 .prose tbody tr:hover td:first-child { box-shadow: inset 3px 0 var(--acc) }
 .prose strong { color: var(--ink); background: linear-gradient(transparent 62%, color-mix(in srgb, var(--num) 22%, transparent) 62%) no-repeat 0 0 / 0% 100%; transition: background-size .8s var(--ease) }
 .prose p:hover strong, .prose li:hover strong { background-size: 100% 100% }
-.prose hr { height: 2px; background: linear-gradient(90deg, transparent, var(--acc), var(--num), transparent); border-radius: 2px }
+.prose hr { height: 2px; background: linear-gradient(90deg, transparent, var(--acc), var(--num), transparent); border-radius: var(--kose) }
 
 /* İçindekiler kutusu */
-.ptoc { position: relative; border: 1px solid var(--rule); border-left: 3px solid var(--acc); border-radius: 0 18px 18px 0; padding: 22px 26px 22px 24px; background: var(--paper-2); overflow: hidden }
+.ptoc { position: relative; border: 1px solid var(--rule); border-left: 3px solid var(--acc); border-radius: var(--kose); padding: 22px 26px 22px 24px; background: var(--paper-2); overflow: hidden }
 .ptoc ol { list-style: none; padding: 0; counter-reset: t; gap: 2px }
 .ptoc li { counter-increment: t }
 main .ptoc a { background: none; }
-.ptoc a { display: flex; align-items: baseline; gap: 14px; padding: 8px 10px; margin-inline: -10px; border-radius: 10px; border: 0; transition: background .3s, color .3s, padding .4s var(--ease) }
+.ptoc a { display: flex; align-items: baseline; gap: 14px; padding: 8px 10px; margin-inline: -10px; border-radius: var(--kose); border: 0; transition: background .3s, color .3s, padding .4s var(--ease) }
 .ptoc a::before { content: counter(t, decimal-leading-zero); font: 500 12px var(--mono); color: var(--num) }
 .ptoc a::after { content: '→'; margin-left: auto; color: var(--acc-ink); opacity: 0; transform: translateX(-8px); transition: opacity .3s, transform .4s var(--ease) }
 :root { --toc-on: light-dark(#075950, #7fe3d6); --toc-bg: light-dark(#d3ded8, #14342f) }
@@ -237,7 +237,7 @@ html.has-sub main .engine .snav { display: none }
 #posts .post:hover .meta b, .rel-grid .post:hover .meta b { background: var(--acc); color: #fff }
 #posts .post h3 { transition: color .3s, transform .5s var(--ease) }
 #posts .post:hover h3 { transform: translateX(4px) }
-.rel-grid .post { padding: 22px; border: 1px solid var(--rule); border-radius: 18px; background: var(--paper-2); overflow: hidden; transition: transform .5s var(--ease), border-color .3s, box-shadow .4s }
+.rel-grid .post { padding: 22px; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper-2); overflow: hidden; transition: transform .5s var(--ease), border-color .3s, box-shadow .4s }
 .rel-grid .post:hover { border-color: color-mix(in srgb, var(--acc) 45%, var(--rule)); box-shadow: 0 26px 50px -36px rgba(0, 0, 0, .5) }
 footer.article .more { transition: color .3s }
 footer.article .more:hover { color: var(--acc-ink) }
@@ -255,7 +255,7 @@ footer.article .more:hover { color: var(--acc-ink) }
 .psearch:focus-within { transform: translateY(-2px); box-shadow: 0 0 0 4px color-mix(in srgb, var(--acc) 22%, transparent), 0 18px 40px -24px color-mix(in srgb, var(--acc) 80%, transparent) }
 
 /* Araç kartları */
-.tool { border-radius: 20px }
+.tool { border-radius: var(--kose) }
 .tool::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: linear-gradient(90deg, var(--acc), var(--num)); transform: scaleX(0); transform-origin: left; transition: transform .7s var(--ease) }
 .tool:not(.planned):hover::after, .tool.tap::after { transform: none }
 .tool h3 { transition: color .3s }
@@ -272,7 +272,7 @@ footer.article .more:hover { color: var(--acc-ink) }
 .pub:hover::before { transform: none }
 .pub:hover { padding-left: 16px }
 .pub:hover .y { color: var(--num) }
-.empty { position: relative; border-radius: 22px; overflow: hidden; transition: border-color .4s, transform .5s var(--ease) }
+.empty { position: relative; border-radius: var(--kose); overflow: hidden; transition: border-color .4s, transform .5s var(--ease) }
 .empty:hover { border-color: var(--acc); transform: translateY(-3px) }
 .empty svg { transition: transform 1s var(--ease), stroke .3s }
 .empty:hover svg { transform: rotate(-8deg) scale(1.08); stroke: var(--acc-ink) }
@@ -295,7 +295,7 @@ main .inputs fieldset::before { content: ''; position: absolute; left: 0; right:
 main .inputs fieldset:focus-within::before, main .inputs fieldset:hover::before { transform: none }
 main .seg button { transition: background .35s, color .35s, border-color .3s, transform .35s var(--ease) }
 main .seg button:hover { transform: translateY(-2px); border-color: var(--ink) }
-main .out .total { position: relative; overflow: hidden; isolation: isolate; border-radius: 18px !important; box-shadow: 0 40px 80px -50px rgba(14, 44, 74, .9) }
+main .out .total { position: relative; overflow: hidden; isolation: isolate; border-radius: var(--kose) !important; box-shadow: 0 40px 80px -50px rgba(14, 44, 74, .9) }
 main .out .total::before { content: ''; position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(var(--bp-line) 1px, transparent 1px), linear-gradient(90deg, var(--bp-line) 1px, transparent 1px); background-size: 24px 24px; mask: radial-gradient(260px circle at var(--gx, 80%) var(--gy, 20%), #000, transparent 75%); -webkit-mask: radial-gradient(260px circle at var(--gx, 80%) var(--gy, 20%), #000, transparent 75%) }
 main .out .total::after { content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; z-index: 1; pointer-events: none; background: conic-gradient(from var(--ang), transparent 0 70%, var(--acc-bp) 85%, var(--num-bp) 92%, transparent 100%); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); animation: ph-spin 6s linear infinite }
 @keyframes ph-spin { to { --ang: 360deg } }
@@ -344,13 +344,13 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 /* ------------------------------------------------------------------ yazı görselleri (rehype-post-images)
    Görsel her zaman tamamıyla görünür (kutu görselin oranını alır, kırpma yok).
    Ekrana girince dört efektten biriyle açılır (data-fx), üzerine gelince olduğu yerde biraz büyür. */
-.prose > figure.pimg { margin: 2.4em 0; position: relative; --kr: 16px }
-.pimg-f { position: relative; overflow: hidden; border-radius: var(--kr); background: var(--paper-2); isolation: isolate; transition: transform .6s var(--ease), box-shadow .6s }
+.prose > figure.pimg { margin: 2.4em 0; position: relative; --kr: var(--kose) }
+.pimg-f { position: relative; overflow: hidden; border-radius: var(--kose); background: var(--paper-2); isolation: isolate; transition: transform .6s var(--ease), box-shadow .6s }
 .pimg-f img { display: block; width: 100%; height: auto; margin: 0; border-radius: inherit; transition: filter 1.2s var(--ease) }
 /* köşe işaretleri: görselin yuvarlak köşesini izleyen iki yay */
 .pimg::before, .pimg::after { content: ''; position: absolute; width: 36px; height: 36px; border: 2.5px solid var(--acc); z-index: 2; pointer-events: none; opacity: 0; transition: opacity .6s .9s, transform .8s .9s var(--ease), inset .6s var(--ease), width .6s var(--ease), height .6s var(--ease) }
-.pimg::before { top: -7px; left: -7px; border-right: 0; border-bottom: 0; border-top-left-radius: calc(var(--kr) + 7px); transform: translate(8px, 8px) }
-.pimg::after { bottom: -7px; right: -7px; border-left: 0; border-top: 0; border-bottom-right-radius: calc(var(--kr) + 7px); transform: translate(-8px, -8px) }
+.pimg::before { top: -7px; left: -7px; border-right: 0; border-bottom: 0; border-top-left-radius: calc(var(--kose) + 7px); transform: translate(8px, 8px) }
+.pimg::after { bottom: -7px; right: -7px; border-left: 0; border-top: 0; border-bottom-right-radius: calc(var(--kose) + 7px); transform: translate(-8px, -8px) }
 .pimg.in::before, .pimg.in::after { opacity: 1; transform: none }
 /* tarama çizgisi */
 .pimg-f::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(100deg, transparent 40%, rgba(95, 224, 211, .28) 49%, rgba(255, 255, 255, .5) 50%, rgba(95, 224, 211, .28) 51%, transparent 60%); transform: translateX(-110%) }
@@ -376,7 +376,7 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 .pimg-b i { background: var(--paper); transform-origin: right; transition: transform .9s var(--ease); transition-delay: calc(var(--i) * .09s) }
 .pimg.in .pimg-b i { transform: scaleX(0) }
 
-@media (max-width: 700px) { .prose > figure.pimg { margin: 1.8em 0; --kr: 12px } .pimg::before, .pimg::after { width: 26px; height: 26px } }
+@media (max-width: 700px) { .prose > figure.pimg { margin: 1.8em 0; --kr: var(--kose) } .pimg::before, .pimg::after { width: 26px; height: 26px } }
 @media (prefers-reduced-motion: reduce) {
   .js .pimg .pimg-f, .js .pimg:not(.in) .pimg-f { clip-path: none !important }
   .js .pimg img, .pimg-f { filter: none !important; transform: none !important; transition: none }
@@ -425,7 +425,7 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 .ara-durum button { min-height: 44px; padding: 0 16px; border: 1.5px solid var(--acc-ink); border-radius: 999px; background: none; color: var(--acc-ink); font: 600 15px/1 var(--body); cursor: pointer }
 .ara-durum button[hidden] { display: none }
 .ara-durum button:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px }
-.ara-dizin { margin: 0 0 26px; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper) }
+.ara-dizin { margin: 0 0 26px; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper) }
 .ara-dizin summary { display: flex; align-items: center; min-height: 48px; padding: 0 16px; cursor: pointer; font-weight: 600 }
 .ara-dizin ol { list-style: none; margin: 0; padding: 0 16px 10px }
 .ara-dizin li { border-top: 1px solid var(--rule) }
@@ -434,7 +434,7 @@ main details.how > summary:hover { color: var(--acc-ink); padding-left: 6px }
 .ara-dizin a:hover { color: var(--acc-ink) }
 .ara-dizin a:focus-visible, .ara-dizin summary:focus-visible { outline: 3px solid var(--acc); outline-offset: -2px }
 .ara-dizin small { font-size: 13.5px; color: var(--ink-2) }
-mark { padding: 0 .1em; border-radius: 3px; background: light-dark(#ffe08a, #6b4e00); color: light-dark(#101418, #fff) }
+mark { padding: 0 .1em; border-radius: var(--kose); background: light-dark(#ffe08a, #6b4e00); color: light-dark(#101418, #fff) }
 .gl-nav a { color: var(--acc-ink); text-decoration: none; border-bottom: 1px solid transparent }
 .gl-nav a:hover { border-color: currentColor }
 /* Aramada başlıkta geçen terim öne alınır (order); bölümler de sıralanabilsin diye esnek sütun */
@@ -449,13 +449,13 @@ mark { padding: 0 .1em; border-radius: 3px; background: light-dark(#ffe08a, #6b4
 .tinfo h2:first-child { margin-top: 0 }
 .tinfo ol { padding-left: 22px; display: grid; gap: 8px; line-height: 1.6 }
 .tpl { list-style: none; max-width: 920px; margin: 0 auto; padding: 0; display: grid; gap: 18px }
-.tpl > li { min-width: 0; padding: clamp(18px, 2.6vw, 28px); border: 1px solid var(--rule); border-radius: 20px; background: light-dark(#fcfcf9, #10171e) }
+.tpl > li { min-width: 0; padding: clamp(18px, 2.6vw, 28px); border: 1px solid var(--rule); border-radius: var(--kose); background: light-dark(#fcfcf9, #10171e) }
 .tpl h2 { font-size: clamp(20px, 2.4vw, 25px); margin: 0 0 6px }
 .tpl h2 a { color: inherit; text-decoration: none }
 .tpl h2 a:hover { color: var(--acc-ink) }
 .tpl p { margin: 0; line-height: 1.55; color: var(--ink-2) }
 /* Önizleme sütun başlıklarını ve örnek satırları okunur boyda gösterir; sağa taşan sütunlar büyütünce görünür */
-.tpl-on { position: relative; display: block; margin: 14px 0; border: 1px solid color-mix(in srgb, var(--ink) 25%, transparent); border-radius: 10px; overflow: hidden; background: #fff; cursor: zoom-in }
+.tpl-on { position: relative; display: block; margin: 14px 0; border: 1px solid color-mix(in srgb, var(--ink) 25%, transparent); border-radius: var(--kose); overflow: hidden; background: #fff; cursor: zoom-in }
 .tpl-on img { display: block; width: 100%; height: auto; border-radius: inherit }
 .tpl .tpl-ind { display: flex; flex-wrap: wrap; gap: 10px }
 .tpl-ind .btn small { font: 500 13px/1 var(--mono); margin-left: 6px; opacity: .92 }
@@ -491,17 +491,17 @@ html body :is(.prose, .cs-main) :is(h2, h3, h4) { scroll-margin-top: calc(var(--
 .glass, .article.prose, .cs-main, .tinfo, .ozx-body { background: var(--glass); border: 1px solid var(--glass-line); box-shadow: var(--glass-sh);
   -webkit-backdrop-filter: blur(16px) saturate(1.25); backdrop-filter: blur(16px) saturate(1.25) }
 body.paper :is(.article.prose, .glass) { background: none; border: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none }
-.article.prose { --gp: clamp(22px, 4vw, 52px); max-width: calc(700px + 2 * var(--gp)); background: light-dark(#fcfcf9, #10171e); -webkit-backdrop-filter: none; backdrop-filter: none; padding: calc(var(--gp) * .8) var(--gp) var(--gp); border-radius: 28px; margin-top: 32px }
-.cs-main { padding: clamp(22px, 3.4vw, 44px); border-radius: 24px }
-.tinfo { border-radius: 24px; padding: clamp(24px, 3.6vw, 44px) !important; margin-block: clamp(32px, 5vw, 64px) }
-.ozx-body { padding: clamp(22px, 3vw, 40px); border-radius: 26px }
-@media (max-width: 700px) { .article.prose { --gp: 18px; border-radius: 20px; margin-inline: calc(-1 * var(--gut) + 8px); } }
+.article.prose { --gp: clamp(22px, 4vw, 52px); max-width: calc(700px + 2 * var(--gp)); background: light-dark(#fcfcf9, #10171e); -webkit-backdrop-filter: none; backdrop-filter: none; padding: calc(var(--gp) * .8) var(--gp) var(--gp); border-radius: var(--kose); margin-top: 32px }
+.cs-main { padding: clamp(22px, 3.4vw, 44px); border-radius: var(--kose) }
+.tinfo { border-radius: var(--kose); padding: clamp(24px, 3.6vw, 44px) !important; margin-block: clamp(32px, 5vw, 64px) }
+.ozx-body { padding: clamp(22px, 3vw, 40px); border-radius: var(--kose) }
+@media (max-width: 700px) { .article.prose { --gp: 18px; border-radius: var(--kose); margin-inline: calc(-1 * var(--gut) + 8px); } }
 /* Hesap araçlarının girdi bölümü ve açıklama kutusu da cam panelde; panel içerik sütunuyla hizalı */
-main section.calc, main section.ym-tab, .tinfo { width: calc(100% - 2 * var(--gut)); max-width: calc(var(--max) - 2 * var(--gut)); margin-inline: auto; border-radius: 26px;
+main section.calc, main section.ym-tab, .tinfo { width: calc(100% - 2 * var(--gut)); max-width: calc(var(--max) - 2 * var(--gut)); margin-inline: auto; border-radius: var(--kose);
   background: var(--glass); border: 1px solid var(--glass-line); box-shadow: var(--glass-sh); -webkit-backdrop-filter: blur(16px) saturate(1.25); backdrop-filter: blur(16px) saturate(1.25) }
 main section.calc, main section.ym-tab { padding: clamp(20px, 3vw, 40px) !important; margin-block: clamp(28px, 4vw, 48px) }
-@media (max-width: 700px) { main section.calc, main section.ym-tab, .tinfo { width: calc(100% - 16px); border-radius: 20px } }
-main .engine > form.inputs { padding: clamp(18px, 2.6vw, 32px); border-radius: 26px; background: var(--glass); border: 1px solid var(--glass-line); box-shadow: var(--glass-sh); -webkit-backdrop-filter: blur(16px) saturate(1.25); backdrop-filter: blur(16px) saturate(1.25) }
+@media (max-width: 700px) { main section.calc, main section.ym-tab, .tinfo { width: calc(100% - 16px); border-radius: var(--kose) } }
+main .engine > form.inputs { padding: clamp(18px, 2.6vw, 32px); border-radius: var(--kose); background: var(--glass); border: 1px solid var(--glass-line); box-shadow: var(--glass-sh); -webkit-backdrop-filter: blur(16px) saturate(1.25); backdrop-filter: blur(16px) saturate(1.25) }
 
 /* Sayfa yolu, yazar satırı, dil önerisi ve İngilizce sayfa etiketi */
 .crumb ol { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0 0 16px; padding: 0; list-style: none; font: 500 13px/1.5 var(--mono) }
@@ -518,7 +518,7 @@ main .engine > form.inputs { padding: clamp(18px, 2.6vw, 32px); border-radius: 2
 .oner a:hover { text-decoration: underline }
 .oner button { border: 0; background: none; color: inherit; font-size: 22px; line-height: 1; padding: 10px 16px; cursor: pointer }
 @media print { .oner, .crumb { display: none } }
-a[data-en]::after { content: 'EN'; display: inline-block; margin-inline-start: .5em; padding: 1px 5px; border: 1px solid currentColor; border-radius: 4px; font: 600 10px/1.4 var(--mono); letter-spacing: .04em; vertical-align: middle; opacity: .75 }
+a[data-en]::after { content: 'EN'; display: inline-block; margin-inline-start: .5em; padding: 1px 5px; border: 1px solid currentColor; border-radius: var(--kose); font: 600 10px/1.4 var(--mono); letter-spacing: .04em; vertical-align: middle; opacity: .75 }
 .cs-main .cs-rel a[data-en]::after { position: absolute; inset: 14px 14px auto auto; width: auto; height: auto; margin: 0; transform: none; opacity: .85 }
 [dir=rtl] .cs-main .cs-rel a[data-en]::after { inset: 14px auto auto 14px }
 .psearch-none p { margin: 0 0 8px }
@@ -529,7 +529,7 @@ a[data-en]::after { content: 'EN'; display: inline-block; margin-inline-start: .
 .t-is dd { margin: 0; overflow-wrap: anywhere }
 
 /* Proje sayfası: örnek iş */
-.cs-ex { margin: 48px 0 40px; padding: clamp(18px, 3vw, 30px); border: 1px solid var(--rule); border-radius: 18px; background: var(--paper-2) }
+.cs-ex { margin: 48px 0 40px; padding: clamp(18px, 3vw, 30px); border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper-2) }
 .cs-ex > .kicker { margin: 0 0 8px }
 .cs-ex > h2 { margin-top: 0 }
 .cs-ex > ul { margin: 14px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px 22px }

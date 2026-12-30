@@ -8,7 +8,7 @@ html.byt-acik { overflow: hidden }
 .byt-ust { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; padding: calc(8px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) 8px calc(14px + env(safe-area-inset-left)); border-bottom: 1px solid var(--rule) }
 .byt-ad { flex: 1 1 240px; min-width: 0; font: 600 15px/1.35 var(--body); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
 .byt-dgm { display: flex; align-items: center; gap: 6px }
-.byt-dgm button { min-width: 44px; min-height: 44px; padding: 0 12px; border: 1px solid color-mix(in srgb, var(--ink) 45%, transparent); border-radius: 10px; background: var(--paper); color: var(--ink); font: 600 14px/1 var(--body); cursor: pointer }
+.byt-dgm button { min-width: 44px; min-height: 44px; padding: 0 12px; border: 1px solid color-mix(in srgb, var(--ink) 45%, transparent); border-radius: var(--kose); background: var(--paper); color: var(--ink); font: 600 14px/1 var(--body); cursor: pointer }
 .byt-dgm [data-k='+'], .byt-dgm [data-k='-'] { font-size: 20px }
 .byt-dgm .byt-kapat { background: var(--ink); color: var(--paper); border-color: var(--ink) }
 .byt-dgm output { min-width: 3.4em; text-align: center; font: 500 13px/1 var(--mono); font-variant-numeric: tabular-nums }
@@ -35,19 +35,19 @@ html.byt-acik { overflow: hidden }
 
 /* Şemalar */
 .sema { margin: 2em 0 }
-.sema-a { position: relative; display: block; border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; background: #fff; cursor: zoom-in; transition: transform .6s var(--ease) }
+.sema-a { position: relative; display: block; border: 1px solid var(--rule); border-radius: var(--kose); overflow: hidden; background: #fff; cursor: zoom-in; transition: transform .6s var(--ease) }
 @media (hover: hover) { .sema-a:hover, .dt-im > a:hover, .tpl-on:hover { transform: scale(1.025) } .a3-g:hover, .t-ara img:hover { transform: scale(1.025) } }
 .a3-g, .dt-im > a, .tpl-on, .t-ara img { transition: transform .6s var(--ease) }
 .dt-im > a { display: block }
-.sema-a img { display: block; width: 100%; height: auto; border-radius: 0 }
+.sema-a img { display: block; width: 100%; height: auto; border-radius: var(--kose) }
 .sema-a:focus-visible, a[data-buyut]:focus-visible { outline: 3px solid var(--acc); outline-offset: 3px }
 .byt-et { position: absolute; right: 8px; bottom: 8px; display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 12px; border-radius: 999px; background: #10232e; color: #fff; font: 600 13px/1 var(--body) }
 .byt-et::before { content: ''; width: 11px; height: 11px; background: linear-gradient(currentColor, currentColor) center / 100% 1.6px no-repeat, linear-gradient(currentColor, currentColor) center / 1.6px 100% no-repeat }
 .sema figcaption { margin-top: 10px; padding-left: 12px; border-left: 3px solid var(--acc); font-size: 16px; line-height: 1.5; color: var(--ink) }
 
 /* Geniş tablolar: iş adı sabit kalır, kalan sütunlar onun arkasından geçer */
-.tbx { overflow-x: auto; overscroll-behavior-x: contain; border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-2) }
-.prose .tbx table { display: table; width: 100%; border: 0; border-radius: 0; border-collapse: separate; border-spacing: 0; background: none; overflow: visible }
+.tbx { overflow-x: auto; overscroll-behavior-x: contain; border: 1px solid var(--rule); border-radius: var(--kose); background: var(--paper-2) }
+.prose .tbx table { display: table; width: 100%; border: 0; border-radius: var(--kose); border-collapse: separate; border-spacing: 0; background: none; overflow: visible }
 .prose .tbx tr:last-child > * { border-bottom: 0 }
 .tbx.wide:focus-visible, .dt-tw:focus-visible, .ym-scroll:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px }
 :is(.tbx, .dt-tw).wide tr:not(.grp) > :first-child { position: sticky; left: 0; z-index: 1; min-width: 6.5em; max-width: 9.5em; background: var(--paper-2); background-clip: padding-box; box-shadow: 1px 0 0 color-mix(in srgb, var(--ink) 30%, transparent), 10px 0 12px -10px rgba(0, 0, 0, .35); overflow-wrap: break-word; hyphens: auto }

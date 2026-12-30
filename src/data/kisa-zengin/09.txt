@@ -1,0 +1,780 @@
+@gomulu-bulon
+tr
+U Gömülü bulon, beton dökülmeden önce yerine konan ve ucu dışarıda kalan ankraj cıvatasıdır. Çelik kolon tabanı, makine kaidesi ve cephe bağlantıları buna oturur. Yeri döküm sonrası kolay düzeltilemediği için ölçü hassasiyeti çok önemlidir.
+N Bulonları delikli bir şablonda birlikte tutun.
+N Aks ve kotu döküm öncesi aletle ölçün.
+N Dişleri bant ya da kılıfla betondan koruyun.
+H Bulonu taze betona sonradan bastırmak. Yeri ve tutunması güvenilmez olur.
+O Döküm sonrası ölçüm krokisini çelik imalatçısına göndererek onay alın.
+T Bir şablonun bedeli, kaçan bulon için delik büyütme ve plaka değişiminden azdır.
+Q Bulon eğri kalırsa? | Kendi başınıza ısıtıp doğrultmayın; mühendisin onayladığı yöntem uygulanır.
+Q Dişler neden korunur? | Beton dolan dişe somun girmez.
+S Duvara raf asmadan önce delik yerlerini kâğıtla işaretlemek gibi: şablon hepsini aynı anda tutar.
+en
+U A cast-in bolt is placed before concreting with its end left exposed. Steel column bases, machine plinths and façade brackets sit on it. It is hard to correct after the pour, so accuracy matters greatly.
+N Hold the bolts together in a drilled template.
+N Survey axis and level before pouring.
+N Protect threads with tape or sleeves.
+H Pushing bolts into fresh concrete afterwards. Position and grip become unreliable.
+O Send the as-built survey to the steel fabricator for approval.
+T A template costs less than enlarging holes and changing plates.
+Q What if a bolt is bent? | Do not heat and straighten it yourself; use an approved method.
+Q Why protect threads? | Concrete in the thread stops the nut.
+S Like marking shelf holes with a paper pattern: the template keeps them together.
+de
+U Die Einbetonierschraube wird vor dem Betonieren gesetzt, ihr Ende bleibt frei. Darauf stehen Stahlstützen, Maschinensockel und Fassadenanker. Nachträglich kaum korrigierbar, daher sehr genau.
+N Schrauben in einer Schablone zusammenhalten.
+N Achse und Höhe vor dem Betonieren messen.
+N Gewinde mit Band oder Hülse schützen.
+H Schrauben nachträglich in Frischbeton drücken. Lage und Halt sind unsicher.
+O Aufmaß an den Stahlbauer zur Freigabe senden.
+T Eine Schablone ist billiger als Lochweiten und Plattentausch.
+Q Schraube verbogen? | Nicht selbst warm richten; freigegebenes Verfahren.
+Q Warum Gewinde schützen? | Beton im Gewinde blockiert die Mutter.
+S Wie eine Bohrschablone für ein Regal.
+fr
+U La tige scellée est posée avant coulage, son extrémité restant apparente. Pieds de poteaux métalliques, socles de machines et attaches de façade s’y fixent. Difficile à corriger ensuite, elle exige de la précision.
+N Maintenez les tiges dans un gabarit percé.
+N Relevez axe et niveau avant coulage.
+N Protégez les filets par ruban ou fourreau.
+H Enfoncer les tiges dans le béton frais après coup. Position et tenue incertaines.
+O Envoyez le récolement au charpentier métallique.
+T Un gabarit coûte moins qu’agrandir des trous ou changer des platines.
+Q Tige tordue ? | Ne la chauffez pas ; méthode validée par l’ingénieur.
+Q Pourquoi protéger les filets ? | Le béton bloque l’écrou.
+S Comme un gabarit de perçage pour une étagère.
+es
+U El perno embebido se coloca antes de hormigonar y deja su extremo visible. Sobre él van bases de pilares metálicos, bancadas y anclajes de fachada. Es difícil corregirlo después, por eso exige precisión.
+N Sujete los pernos en una plantilla taladrada.
+N Mida eje y cota antes de verter.
+N Proteja la rosca con cinta o funda.
+H Clavar pernos en hormigón fresco después. Posición y agarre inciertos.
+O Envíe el levantamiento al fabricante metálico.
+T Una plantilla cuesta menos que agrandar taladros o cambiar placas.
+Q ¿Perno torcido? | No lo caliente; método aprobado.
+Q ¿Por qué proteger la rosca? | El hormigón impide la tuerca.
+S Como una plantilla para los agujeros de una repisa.
+ar
+U البرغي المدفون يوضع قبل الصب ويبقى طرفه ظاهرًا، وتثبت عليه قواعد الأعمدة الفولاذية وقواعد الآلات ومثبتات الواجهة. يصعب تصحيحه بعد الصب لذا تلزم الدقة.
+N اجمع البراغي في قالب مثقوب.
+N قِس المحور والمنسوب قبل الصب.
+N احمِ السن بشريط أو غمد.
+H غرس البرغي في خرسانة طازجة لاحقًا. موضعه وتماسكه غير مضمونين.
+O أرسل الرفع المساحي لمصنّع الفولاذ للموافقة.
+T القالب أرخص من توسيع الثقوب وتبديل الصفائح.
+Q وإن انحنى البرغي؟ | لا تسخنه وتعدله؛ اتبع طريقة معتمدة.
+Q لماذا حماية السن؟ | الخرسانة تمنع دخول الصامولة.
+S مثل ورقة تحديد ثقوب الرف.
+ru
+U Закладной болт ставят до бетонирования, конец остаётся снаружи. На нём стоят базы стальных колонн, фундаменты машин и крепления фасада. Исправить после заливки трудно, нужна точность.
+N Держите болты вместе в кондукторе.
+N Снимите ось и отметку до заливки.
+N Защитите резьбу лентой или гильзой.
+H Втыкать болты в свежий бетон позже. Положение и сцепление ненадёжны.
+O Передайте исполнительную съёмку металлистам.
+T Кондуктор дешевле рассверловки и замены плит.
+Q Болт погнулся? | Не грейте и не правьте сами; только согласованный способ.
+Q Зачем защищать резьбу? | Бетон мешает накрутить гайку.
+S Как шаблон для отверстий под полку.
+@mekanik-dubel
+tr
+U Mekanik dübel, açılan deliğe yerleştirilip sıkıldığında genişleyerek ya da betona dişlenerek tutunur. Hemen yük alabilir. Taşıma gücü beton sınıfına, delik derinliğine ve kenar mesafesine bağlıdır.
+N Delik çapını ve derinliğini üretici föyünden okuyun.
+N Deliği fırça ve hava ile temizleyin.
+N Tork anahtarıyla istenen sıkma momentini uygulayın.
+H Çatlaklı bölgeye ya da kenara çok yakın dübel çakmak.
+O Ankraj tiplerini yük değeriyle birlikte malzeme onayına sunun.
+T Doğru dübeli baştan seçmek sökme ve ek delik giderini önler.
+Q Kimyasal ankrajdan farkı ne? | Mekanik dübel sürtünme ve genişleme ile, kimyasal yapıştırma ile tutunur.
+Q Aynı delik tekrar kullanılır mı? | Kullanılmaz; yeni delik açılır.
+S Duvardaki plastik dübel gibi: vida sıkıldıkça yanlara basar ve tutunur.
+en
+U A mechanical anchor grips by expanding or cutting into concrete when installed in a drilled hole and tightened. It can be loaded at once. Capacity depends on concrete class, depth and edge distance.
+N Read hole size and depth from the data sheet.
+N Clean the hole with brush and air.
+N Tighten to the required torque with a torque wrench.
+H Fixing in cracked zones or too near an edge.
+O Submit anchor types with load values for approval.
+T Choosing the right anchor first avoids removal and new holes.
+Q Versus chemical anchors? | Mechanical grip by expansion, chemical by bonding.
+Q Reuse a hole? | No, drill a new one.
+S Like a wall plug: the screw pushes it outwards.
+de
+U Der Metalldübel hält durch Spreizen oder Hinterschnitt im Bohrloch und ist sofort belastbar. Die Tragfähigkeit hängt von Betonklasse, Tiefe und Randabstand ab.
+N Bohrlochmaße aus dem Datenblatt.
+N Loch ausbürsten und ausblasen.
+N Mit Drehmomentschlüssel anziehen.
+H In gerissene Zonen oder zu nah am Rand setzen.
+O Dübeltypen mit Lasten zur Freigabe einreichen.
+T Richtige Wahl spart Ausbau und neue Löcher.
+Q Unterschied zum Verbundanker? | Spreizen statt Kleben.
+Q Loch wiederverwenden? | Nein, neu bohren.
+S Wie ein Wanddübel, den die Schraube spreizt.
+fr
+U La cheville mécanique tient par expansion ou ancrage dans un trou foré, et reprend la charge aussitôt. Sa capacité dépend du béton, de la profondeur et de la distance au bord.
+N Lisez diamètre et profondeur sur la fiche.
+N Brossez et soufflez le trou.
+N Serrez au couple prescrit.
+H Poser en zone fissurée ou près d’un bord.
+O Soumettez les types avec leurs charges.
+T Le bon choix évite dépose et nouveaux perçages.
+Q Et le scellement chimique ? | Il colle ; la mécanique serre.
+Q Réutiliser un trou ? | Non.
+S Comme une cheville que la vis écarte.
+es
+U El anclaje mecánico agarra al expandirse o morder el hormigón en un taladro y admite carga enseguida. Su capacidad depende del hormigón, la profundidad y la distancia al borde.
+N Lea diámetro y profundidad en la ficha.
+N Cepille y sople el taladro.
+N Apriete con llave dinamométrica.
+H Colocar en zonas fisuradas o muy al borde.
+O Presente tipos y cargas para aprobación.
+T Elegir bien evita quitar y taladrar de nuevo.
+Q ¿Y el químico? | Pega; el mecánico expande.
+Q ¿Reutilizar el taladro? | No.
+S Como un taco que el tornillo abre.
+ar
+U المثبت الميكانيكي يمسك بالتمدد أو التعشق داخل الثقب بعد الشد ويتحمل فورًا. قدرته تتعلق برتبة الخرسانة وعمق الثقب وبعده عن الحافة.
+N اقرأ قطر وعمق الثقب من نشرة المصنع.
+N نظّف الثقب بالفرشاة والهواء.
+N شدّ بمفتاح عزم.
+H التثبيت في منطقة متشققة أو قرب الحافة.
+O قدّم أنواع المثبتات وأحمالها للاعتماد.
+T الاختيار الصحيح يمنع الفك وثقوبًا جديدة.
+Q ما الفرق عن الكيميائي؟ | الكيميائي باللصق والميكانيكي بالتمدد.
+Q هل يعاد استخدام الثقب؟ | لا.
+S مثل فيشر الجدار يتمدد بالبرغي.
+ru
+U Механический анкер держится распором или врезкой в отверстии и сразу несёт нагрузку. Несущая способность зависит от класса бетона, глубины и расстояния до края.
+N Диаметр и глубину берите из паспорта.
+N Прочистите отверстие щёткой и воздухом.
+N Затяните динамометрическим ключом.
+H Ставить в трещиноватой зоне или у края.
+O Согласуйте типы анкеров с нагрузками.
+T Правильный выбор избавит от новых отверстий.
+Q Отличие от химического? | Тот клеит, этот распирает.
+Q Отверстие повторно? | Нет.
+S Как дюбель, который раздвигает шуруп.
+@epoksi
+tr
+U Epoksi, reçine ve sertleştirici karışınca kimyasal tepkimeyle sertleşir. Filiz ekimi, kimyasal ankraj, çatlak enjeksiyonu ve zemin kaplamasında kullanılır. Sıcaklık yükseldikçe kullanma süresi kısalır; yüksek sıcaklıkta dayanımı düşebilir.
+N Yüzeyi temiz, sağlam ve ürünün istediği kuruluğa getirin.
+N Bileşenleri verilen oranda ve tam karıştırın.
+N Kür süresi dolmadan yük vermeyin.
+H Sertleştiriciyi göz kararı eklemek. Karışım sertleşmez ya da çok çabuk donar.
+O Uygulama sırasında ürün parti numarası ve ortam sıcaklığını kaydedin.
+T Az miktarda hazırlayıp süresinde bitirmek atık malzemeyi azaltır.
+Q Islak yüzeye olur mu? | Yalnız bunun için üretilmiş ürünlerle.
+Q Ne zaman yük verilir? | Föyde sıcaklığa göre verilen kür süresi dolunca.
+S İki bileşenli yapıştırıcı gibi: oran tutmazsa yapışmaz.
+en
+U Epoxy sets by chemical reaction when resin and hardener are mixed. It is used for post-installed bars, chemical anchors, crack injection and floor coatings. Warmth shortens working time and high temperature may lower strength.
+N Make the surface clean, sound and as dry as required.
+N Mix in the given ratio, thoroughly.
+N Do not load before curing time ends.
+H Adding hardener by eye. It may not set or sets too fast.
+O Record batch number and ambient temperature.
+T Mixing small amounts that are used in time reduces waste.
+Q On wet surfaces? | Only products made for it.
+Q When to load? | After the cure time for that temperature.
+S Like two part glue: wrong ratio, no bond.
+de
+U Epoxidharz härtet durch Reaktion mit dem Härter. Einsatz: Bewehrungsanschlüsse, Verbundanker, Rissverpressung, Beschichtungen. Wärme verkürzt die Topfzeit, Hitze kann die Festigkeit senken.
+N Untergrund sauber, tragfähig und wie gefordert trocken.
+N Im Mischverhältnis gründlich mischen.
+N Vor Ende der Aushärtung nicht belasten.
+H Härter nach Gefühl zugeben.
+O Charge und Temperatur dokumentieren.
+T Kleine Mengen rechtzeitig verarbeiten spart Abfall.
+Q Auf feucht? | Nur dafür zugelassene Produkte.
+Q Wann belasten? | Nach der temperaturabhängigen Härtezeit.
+S Wie Zweikomponentenkleber.
+fr
+U La résine époxy durcit par réaction avec son durcisseur : scellement d’aciers, ancrages chimiques, injection de fissures, sols. La chaleur réduit la durée d’emploi et peut abaisser la résistance.
+N Support propre, sain et sec selon la fiche.
+N Mélangez au bon dosage, complètement.
+N Pas de charge avant la fin de cure.
+H Doser le durcisseur à l’œil.
+O Notez le lot et la température.
+T Préparer de petites quantités limite les pertes.
+Q Sur support humide ? | Seulement avec un produit prévu.
+Q Quand charger ? | Après la cure selon la température.
+S Comme une colle à deux composants.
+es
+U La resina epoxi endurece al reaccionar con su endurecedor: esperas ancladas, anclajes químicos, inyección de fisuras y pavimentos. El calor acorta el tiempo de uso y puede bajar la resistencia.
+N Soporte limpio, sano y seco según ficha.
+N Mezcle en la proporción indicada.
+N No cargue antes del curado.
+H Echar endurecedor a ojo.
+O Anote lote y temperatura.
+T Preparar poco y usarlo a tiempo reduce desperdicio.
+Q ¿Sobre húmedo? | Solo productos aptos.
+Q ¿Cuándo cargar? | Tras el curado según temperatura.
+S Como un pegamento de dos componentes.
+ar
+U الإيبوكسي يتصلب بتفاعل الراتنج مع المصلّب، ويستخدم لزرع الأسياخ والتثبيت الكيميائي وحقن الشقوق وتغطية الأرضيات. الحرارة تقصر زمن التشغيل وقد تخفض المقاومة.
+N اجعل السطح نظيفًا سليمًا وجافًا حسب النشرة.
+N اخلط بالنسبة المحددة جيدًا.
+N لا تحمّل قبل انتهاء المعالجة.
+H إضافة المصلّب بالتقدير.
+O سجّل رقم الدفعة ودرجة الحرارة.
+T تحضير كميات صغيرة تُستهلك في وقتها يقلل الهدر.
+Q هل على سطح رطب؟ | فقط بمنتج مخصص.
+Q متى التحميل؟ | بعد زمن المعالجة حسب الحرارة.
+S مثل غراء من مكونين.
+ru
+U Эпоксидная смола твердеет при реакции с отвердителем: вклейка арматуры, химические анкеры, инъекция трещин, полы. Тепло сокращает жизнеспособность, нагрев может снижать прочность.
+N Основание чистое, прочное и сухое по паспорту.
+N Смешивайте в нужной пропорции.
+N Не нагружайте до отверждения.
+H Добавлять отвердитель на глаз.
+O Записывайте партию и температуру.
+T Готовить малыми порциями — меньше отходов.
+Q По мокрому? | Только специальные составы.
+Q Когда нагружать? | После срока по температуре.
+S Как двухкомпонентный клей.
+@yapi-yuku
+tr
+U Yapıya etkiyen yükler kalıcı ve hareketli diye ayrılır. Kalıcı yük yapının kendi ağırlığı ve kaplamalardır; hareketli yük insan, eşya ve kar gibidir. Rüzgâr ve deprem yataydan etkir. Hesapta yükler katsayılarla birlikte ele alınır.
+N Mahalin kullanım amacını ve yük değerini projeden öğrenin.
+N İnşaat sırasındaki istif ve ekipman ağırlığını hesaba katın.
+N Kullanım değişikliğinde yük kontrolü isteyin.
+H Döşemeye tuğla ya da demir paletlerini tek noktada yığmak.
+O Ağır ekipman ve depolama alanları için yük planı hazırlayın.
+T İstif yerini önceden planlamak çatlak onarımı ve ek dikme giderini azaltır.
+Q Konutta hareketli yük ne kadar? | Yük standardı ve projede mahal türüne göre verilir.
+Q Kar yükü her yerde aynı mı? | Hayır, bölge ve yüksekliğe göre değişir.
+S Kitaplığa ağır ansiklopedileri tek rafa dizmek gibi: raf sarkar.
+en
+U Loads on a building are permanent or variable. Permanent loads are self weight and finishes; variable loads include people, goods and snow. Wind and earthquake act sideways. Design combines them with safety factors.
+N Learn the use and load value of each room.
+N Allow for stored material and equipment during construction.
+N Ask for a load check when use changes.
+H Stacking brick or steel pallets at one point on a slab.
+O Prepare a loading plan for heavy equipment and storage.
+T Planning storage early avoids crack repairs and extra props.
+Q Live load in housing? | Given by the load code and design by room type.
+Q Is snow load the same everywhere? | No, it depends on region and altitude.
+S Like putting all heavy books on one shelf: it sags.
+de
+U Lasten sind ständig oder veränderlich: Eigengewicht und Aufbauten gegenüber Personen, Gütern, Schnee. Wind und Erdbeben wirken seitlich. Die Bemessung kombiniert sie mit Beiwerten.
+N Nutzung und Lastansatz je Raum kennen.
+N Bauzustandslasten berücksichtigen.
+N Bei Umnutzung Nachweis verlangen.
+H Paletten punktförmig auf die Decke stapeln.
+O Lastplan für Lager und Gerät erstellen.
+T Geplante Lagerflächen sparen Risssanierung.
+Q Verkehrslast im Wohnbau? | Nach Norm und Planung je Raum.
+Q Schneelast überall gleich? | Nein, nach Zone und Höhe.
+S Wie alle schweren Bücher auf einem Brett.
+fr
+U Les charges sont permanentes ou variables : poids propre et revêtements d’un côté, personnes, biens et neige de l’autre. Vent et séisme agissent latéralement. Le calcul les combine avec des coefficients.
+N Connaissez usage et charge de chaque local.
+N Comptez les stockages de chantier.
+N Vérifiez tout changement d’usage.
+H Empiler des palettes en un point.
+O Établissez un plan de charges.
+T Prévoir le stockage évite fissures et étais.
+Q Charge d’exploitation en logement ? | Selon la norme et le projet.
+Q Neige partout égale ? | Non, selon zone et altitude.
+S Comme tous les gros livres sur une étagère.
+es
+U Las cargas son permanentes o variables: peso propio y acabados frente a personas, enseres y nieve. Viento y sismo actúan en horizontal. El cálculo las combina con coeficientes.
+N Conozca el uso y la carga de cada local.
+N Cuente los acopios de obra.
+N Revise cualquier cambio de uso.
+H Apilar palés en un punto.
+O Prepare un plan de cargas.
+T Planificar acopios evita fisuras y puntales extra.
+Q ¿Sobrecarga en vivienda? | Según norma y proyecto.
+Q ¿Nieve igual en todas partes? | No, según zona y altitud.
+S Como todos los libros pesados en una balda.
+ar
+U الأحمال دائمة ومتغيرة: الوزن الذاتي والتشطيبات من جهة، والناس والأثاث والثلج من جهة. الرياح والزلازل تؤثر أفقيًا. يجمعها الحساب بمعاملات أمان.
+N اعرف استخدام كل فراغ وحمله.
+N احسب تخزين المواد أثناء التنفيذ.
+N اطلب تحققًا عند تغيير الاستخدام.
+H تكديس منصات الطوب أو الحديد في نقطة.
+O أعدّ خطة أحمال للتخزين والمعدات.
+T تخطيط التخزين يمنع التشققات ودعمًا إضافيًا.
+Q كم الحمل الحي في السكن؟ | حسب الكود والمشروع.
+Q هل حمل الثلج واحد؟ | لا، حسب المنطقة والارتفاع.
+S مثل وضع كل الكتب الثقيلة على رف واحد.
+ru
+U Нагрузки бывают постоянные и временные: собственный вес и отделка против людей, вещей и снега. Ветер и землетрясение действуют горизонтально. Расчёт сочетает их с коэффициентами.
+N Знайте назначение и нагрузку помещения.
+N Учитывайте складирование на стройке.
+N При смене назначения запросите проверку.
+H Складывать поддоны в одной точке.
+O Составьте план загружения.
+T Продуманное складирование избавит от трещин.
+Q Временная нагрузка в жилье? | По нормам и проекту.
+Q Снег везде одинаков? | Нет, по району и высоте.
+S Как все тяжёлые книги на одной полке.
+@cerceve-sistem
+tr
+U Çerçeve sistemde kolon ve kirişler düğüm noktalarında rijit bağlanır ve hem düşey hem yatay yükleri birlikte taşır. Duvarlar taşıyıcı olmadığı için plan esnektir. Yüksek yapılarda genellikle perdelerle birlikte kullanılır.
+N Akslar ve kolon yerlerini projeden kontrol edin.
+N Birleşim bölgesinde etriyeyi eksiksiz koyun.
+N Güçlü kolon zayıf kiriş ilkesine uyan projeyi değiştirmeyin.
+H Düğüm bölgesinde etriye sıklığını atlamak.
+O Duvar açıklığı ve parapet değişikliklerinin kısa kolon oluşturup oluşturmadığını sorgulayın.
+T Düzenli aks kalıp tekrarını artırır ve maliyeti düşürür.
+Q Kısa kolon nedir? | Yarım duvar gibi nedenlerle serbest boyu kısalan ve depremde zorlanan kolondur.
+Q Perde gerekli mi? | Yapı yüksekliğine ve depreme göre statikçi belirler.
+S Masanın ayakları ve üst çerçevesi birbirine sıkı bağlıysa sallanmaz.
+en
+U In a frame system columns and beams are rigidly joined and carry both vertical and horizontal loads together. Walls are not structural, so the plan is flexible. Taller buildings usually combine frames with shear walls.
+N Check grids and column positions.
+N Place all joint stirrups.
+N Do not alter a design following strong column, weak beam.
+H Skipping stirrups in the beam column joint.
+O Check whether wall or parapet changes create a short column.
+T A regular grid increases formwork reuse and lowers cost.
+Q What is a short column? | One whose free height is shortened, for example by a half wall, and stressed in quakes.
+Q Are walls needed? | The engineer decides by height and seismicity.
+S Like a table whose legs and rails are tightly joined: it does not wobble.
+de
+U Beim Rahmensystem sind Stützen und Riegel biegesteif verbunden und tragen vertikale und horizontale Lasten gemeinsam. Wände tragen nicht, der Grundriss bleibt flexibel. Höhere Bauten kombinieren mit Wandscheiben.
+N Raster und Stützenlage prüfen.
+N Alle Knotenbügel einbauen.
+N Prinzip starke Stütze, schwacher Riegel nicht ändern.
+H Bügel im Knoten weglassen.
+O Prüfen, ob Wandänderungen kurze Stützen erzeugen.
+T Regelraster senkt Schalungskosten.
+Q Kurze Stütze? | Freie Höhe verkürzt, bei Beben stark beansprucht.
+Q Wandscheiben nötig? | Entscheidet der Statiker.
+S Wie ein Tisch mit fest verbundenen Zargen.
+fr
+U Dans un portique, poteaux et poutres sont encastrés et reprennent ensemble charges verticales et horizontales. Les murs ne portent pas, d’où la souplesse du plan. En hauteur on ajoute des voiles.
+N Vérifiez trame et implantation.
+N Posez tous les cadres de nœud.
+N Respectez poteau fort, poutre faible.
+H Oublier les cadres du nœud.
+O Vérifiez qu’une modification ne crée pas de poteau court.
+T Une trame régulière réduit le coût du coffrage.
+Q Poteau court ? | Hauteur libre réduite, très sollicité au séisme.
+Q Faut-il des voiles ? | L’ingénieur décide.
+S Comme une table bien assemblée.
+es
+U En el pórtico, pilares y vigas se unen rígidamente y resisten juntos cargas verticales y horizontales. Los muros no portan, lo que da flexibilidad. En altura se añaden pantallas.
+N Revise ejes y pilares.
+N Coloque todos los cercos del nudo.
+N No altere pilar fuerte, viga débil.
+H Omitir cercos en el nudo.
+O Compruebe que los cambios de muros no creen pilar corto.
+T Malla regular abarata el encofrado.
+Q ¿Pilar corto? | Altura libre reducida, muy exigido en sismo.
+Q ¿Pantallas? | Lo decide el calculista.
+S Como una mesa bien ensamblada.
+ar
+U في النظام الإطاري تتصل الأعمدة والجسور بصلابة وتحمل معًا الأحمال الرأسية والأفقية. الجدران غير حاملة فيصير المخطط مرنًا، وتضاف جدران القص في المباني العالية.
+N تحقق من المحاور ومواقع الأعمدة.
+N ضع كل كانات العقدة.
+N لا تغيّر تصميم عمود قوي وجسر ضعيف.
+H إهمال كانات العقدة.
+O تحقق من أن تغيير الجدران لا ينشئ عمودًا قصيرًا.
+T الشبكة المنتظمة تخفض كلفة القوالب.
+Q ما العمود القصير؟ | ما قصر ارتفاعه الحر فيجهد في الزلزال.
+Q هل يلزم جدار قص؟ | يقرره المهندس.
+S مثل طاولة محكمة الوصلات لا تهتز.
+ru
+U В каркасе колонны и ригели жёстко соединены и вместе несут вертикальные и горизонтальные нагрузки. Стены не несущие, планировка гибкая. В высоких зданиях добавляют диафрагмы.
+N Проверьте оси и колонны.
+N Ставьте все хомуты узла.
+N Не меняйте принцип «сильная колонна — слабый ригель».
+H Пропускать хомуты узла.
+O Проверьте, не создают ли изменения стен короткую колонну.
+T Регулярная сетка удешевляет опалубку.
+Q Короткая колонна? | С уменьшенной свободной высотой, перегружается при землетрясении.
+Q Нужны диафрагмы? | Решает конструктор.
+S Как стол с крепкими соединениями.
+@ana-kiris
+tr
+U Ana kiriş, döşeme ve ikincil kirişlerden gelen yükü toplayıp kolonlara aktarır. Genellikle daha derin kesitlidir ve donatısı daha yoğundur. İkincil kiriş saplandığı noktada tekil yük oluşturur.
+N Projede hangi kirişin ana, hangisinin saplama olduğunu ayırın.
+N Saplama noktasında ek etriye ve askı donatısını koyun.
+N Alt donatıyı mesnede yeterince uzatın.
+H Saplama noktasına askı etriyesi koymamak. Yük kirişin altını koparmaya çalışır.
+O Tesisat için kirişten delik geçilecekse projeciden onay alın.
+T Delikleri baştan projeye işlemek sonradan karot ve güçlendirme giderini önler.
+Q Saplama kiriş nedir? | Ucu kolona değil başka bir kirişe oturan kiriştir.
+Q Ana kiriş neden derin? | Daha büyük yük ve moment taşır.
+S Balık kılçığında omurga gibi: yan kemikler ona bağlanır, o da uçlardan tutulur.
+en
+U A main beam collects loads from slabs and secondary beams and passes them to columns. It is usually deeper and more heavily reinforced. A secondary beam framing into it creates a point load.
+N Tell main and secondary beams apart on the drawing.
+N Add hanger stirrups where secondaries frame in.
+N Extend bottom bars enough into supports.
+H Omitting hanger stirrups. The load tries to tear off the bottom.
+O Get designer approval for service holes through beams.
+T Planning openings early avoids coring and strengthening.
+Q What is a framed-in beam? | One ending on another beam instead of a column.
+Q Why deeper? | It carries larger loads and moments.
+S Like a spine: side ribs attach to it and it is held at the ends.
+de
+U Der Hauptträger sammelt Lasten aus Decken und Nebenträgern und leitet sie in Stützen. Er ist meist höher und stärker bewehrt. Einbindende Nebenträger erzeugen Einzellasten.
+N Haupt- und Nebenträger im Plan unterscheiden.
+N Aufhängebewehrung am Anschluss einbauen.
+N Untere Stäbe ausreichend ins Auflager führen.
+H Aufhängebügel vergessen.
+O Durchbrüche vom Planer freigeben lassen.
+T Früh geplante Öffnungen sparen Kernbohrungen.
+Q Nebenträger? | Liegt auf einem Träger statt auf der Stütze.
+Q Warum höher? | Größere Lasten.
+S Wie eine Wirbelsäule mit Rippen.
+fr
+U La poutre principale recueille les charges des dalles et poutres secondaires vers les poteaux. Plus haute et plus armée, elle reçoit des charges ponctuelles des secondaires.
+N Distinguez principales et secondaires au plan.
+N Posez les cadres de suspente aux appuis.
+N Prolongez assez les aciers bas.
+H Oublier les suspentes.
+O Faites valider les réservations.
+T Prévoir les trous tôt évite carottage et renfort.
+Q Poutre secondaire ? | Elle s’appuie sur une poutre.
+Q Pourquoi plus haute ? | Charges plus fortes.
+S Comme une colonne vertébrale et ses côtes.
+es
+U La viga principal recoge cargas de losas y viguetas y las lleva a los pilares. Suele tener más canto y armado. Las vigas secundarias le dan cargas puntuales.
+N Distinga principales y secundarias.
+N Ponga estribos de suspensión en los encuentros.
+N Prolongue bien el armado inferior.
+H Olvidar la suspensión.
+O Apruebe pasos de instalaciones con el calculista.
+T Prever huecos evita taladros y refuerzos.
+Q ¿Viga secundaria? | Apoya en otra viga.
+Q ¿Por qué más canto? | Mayores cargas.
+S Como una columna vertebral.
+ar
+U الجسر الرئيسي يجمع أحمال البلاطات والجسور الثانوية وينقلها للأعمدة، وهو أعمق وأكثر تسليحًا، وتشكل الجسور الثانوية عليه أحمالًا مركزة.
+N ميّز الرئيسي من الثانوي في المخطط.
+N ضع كانات تعليق عند الارتكاز.
+N مدّ الحديد السفلي بما يكفي داخل المسند.
+H إهمال كانات التعليق.
+O اعتمد فتحات التمديدات من المصمم.
+T تخطيط الفتحات مبكرًا يمنع القص والتقوية.
+Q ما الجسر الثانوي؟ | ما يرتكز على جسر لا على عمود.
+Q لماذا أعمق؟ | يحمل أحمالًا أكبر.
+S مثل العمود الفقري تتصل به الأضلاع.
+ru
+U Главная балка собирает нагрузки от плит и второстепенных балок и передаёт колоннам. Она выше и сильнее армирована; второстепенные балки дают сосредоточенные силы.
+N Различайте главные и второстепенные балки.
+N Ставьте подвески в местах опирания.
+N Нижние стержни достаточно заводите в опоры.
+H Забыть подвески.
+O Согласуйте отверстия с проектировщиком.
+T Заранее запланированные проёмы избавят от бурения.
+Q Второстепенная балка? | Опирается на балку.
+Q Почему выше? | Большие нагрузки.
+S Как позвоночник с рёбрами.
+@aski-donatisi
+tr
+U Askı donatısı, ikincil kirişin ana kirişe alt seviyeden aktardığı yükü ana kirişin basınç bölgesine yukarı taşır. Genellikle saplama noktasının iki yanına sık etriye olarak konur. Unutulursa ana kirişin altında kopma çatlağı oluşabilir.
+N Saplama noktasını kalıpta işaretleyin.
+N Ek etriyeleri projede verilen sayıda ve aralıkta yerleştirin.
+N Döküm öncesi demir kontrolünde ayrıca sayın.
+H Askı etriyesini normal etriye aralığı sanıp eklememek.
+O Demir kontrol listesine saplama noktalarını ayrı satır yapın.
+T Birkaç etriyenin bedeli, sonradan güçlendirmeyle kıyaslanamayacak kadar azdır.
+Q Kolona oturan kirişte gerekir mi? | Hayır, yük doğrudan mesnede gider.
+Q Saplama daha alçaksa da gerekir mi? | Evet, yük alttan gelir.
+S Alttan asılan bir ağırlığı üstten ipe bağlamak gibi.
+en
+U Hanger reinforcement lifts the load a secondary beam delivers low on a main beam up to its compression zone. It is usually close stirrups on each side of the connection. Without it a tearing crack can form underneath.
+N Mark the connection on the formwork.
+N Place the extra stirrups in the designed number and spacing.
+N Count them separately at inspection.
+H Assuming normal stirrup spacing is enough.
+O List each connection on the rebar checklist.
+T A few stirrups cost nothing compared with strengthening later.
+Q Needed at columns? | No, load goes straight to support.
+Q Also if the secondary is shallower? | Yes, the load still comes in low.
+S Like tying a hanging weight to a rope from above.
+de
+U Aufhängebewehrung hebt die unten eingeleitete Last des Nebenträgers in die Druckzone des Hauptträgers, meist enge Bügel beidseits. Fehlt sie, drohen Abrisse unten.
+N Anschluss an der Schalung markieren.
+N Zusatzbügel nach Plan setzen.
+N Bei der Abnahme separat zählen.
+H Normalen Bügelabstand für genug halten.
+O Jeden Anschluss in der Checkliste führen.
+T Wenige Bügel sind viel billiger als Verstärkung.
+Q An Stützen nötig? | Nein.
+Q Auch bei niedrigerem Nebenträger? | Ja.
+S Wie eine Last, die oben am Seil hängt.
+fr
+U Les suspentes remontent vers la zone comprimée de la poutre principale la charge apportée en bas par la secondaire : cadres serrés de part et d’autre. Sans elles, fissure d’arrachement.
+N Marquez l’appui sur le coffrage.
+N Posez les cadres prévus.
+N Comptez-les à part au contrôle.
+H Croire que l’espacement courant suffit.
+O Listez chaque appui au contrôle.
+T Quelques cadres coûtent bien moins qu’un renfort.
+Q Sur poteau ? | Inutile.
+Q Secondaire moins haute ? | Toujours nécessaire.
+S Comme suspendre un poids par le haut.
+es
+U La armadura de suspensión sube a la zona comprimida de la viga principal la carga que la secundaria entrega abajo: cercos juntos a ambos lados. Sin ella puede fisurar por debajo.
+N Marque el encuentro en el encofrado.
+N Coloque los cercos de proyecto.
+N Cuéntelos aparte en la revisión.
+H Creer que la separación normal basta.
+O Anote cada encuentro en la lista.
+T Unos cercos cuestan poco frente a reforzar.
+Q ¿En pilares? | No hace falta.
+Q ¿Secundaria más baja? | También.
+S Como colgar un peso desde arriba.
+ar
+U حديد التعليق يرفع الحمل الذي يسلمه الجسر الثانوي من الأسفل إلى منطقة الضغط في الرئيسي، وهو كانات متقاربة على الجانبين، وبغيابه قد يتشقق الأسفل.
+N علّم موضع الارتكاز على القالب.
+N ضع الكانات الإضافية حسب المشروع.
+N عدّها على حدة عند الفحص.
+H ظن أن تباعد الكانات العادي يكفي.
+O أدرج كل ارتكاز في قائمة الفحص.
+T بضع كانات أرخص بكثير من التقوية.
+Q هل يلزم عند العمود؟ | لا.
+Q وإن كان الثانوي أقل عمقًا؟ | نعم.
+S مثل تعليق ثقل بحبل من الأعلى.
+ru
+U Подвески поднимают нагрузку, приложенную второстепенной балкой снизу, в сжатую зону главной: это частые хомуты по обе стороны. Без них возможна отрывная трещина.
+N Отметьте узел на опалубке.
+N Ставьте дополнительные хомуты по проекту.
+N Считайте их отдельно при приёмке.
+H Считать обычный шаг достаточным.
+O Вносите каждый узел в чек-лист.
+T Несколько хомутов несравнимо дешевле усиления.
+Q У колонны нужны? | Нет.
+Q Если второстепенная ниже? | Нужны.
+S Как подвесить груз сверху.
+@deprem-kuvveti
+tr
+U Deprem sırasında zemin hareket eder, yapının kütlesi ise yerinde kalmak ister; bu direnç yatay kuvvet olarak ortaya çıkar. Kuvvet kütleye, zemine ve yapının titreşim davranışına bağlıdır. Perde ve çerçeveler bu kuvveti temele indirir.
+N Projedeki zemin sınıfı ve deprem verisini öğrenin.
+N Perde ve etriye detaylarını eksiksiz uygulayın.
+N Yapıda yumuşak kat oluşturacak değişiklik yapmayın.
+H Zemin katta duvar ya da perdeyi kaldırıp dükkân açmak.
+O Tadilat taleplerini statik etkisine göre ayırıp mühendise yönlendirin.
+T Hafif bölme ve kaplama seçmek kütleyi ve taşıyıcı maliyetini azaltır.
+Q Yeni bina depremde hasarsız mı kalır? | Amaç can güvenliğidir; büyük depremde onarılabilir hasar beklenebilir.
+Q Kat sayısı artarsa? | Kütle ve devrilme etkisi artar; yeniden hesap gerekir.
+S Otobüs aniden hareket edince ayaktakinin geriye savrulması gibi.
+en
+U In an earthquake the ground moves while the building’s mass tends to stay, producing horizontal force. It depends on mass, soil and the building’s vibration. Walls and frames carry it to the foundations.
+N Learn the soil class and seismic data in the design.
+N Apply wall and stirrup details fully.
+N Do not create a soft storey by changes.
+H Removing ground floor walls to open a shop.
+O Screen alteration requests for structural effect and refer them.
+T Light partitions and finishes reduce mass and structural cost.
+Q Will a new building stay undamaged? | The aim is life safety; repairable damage can occur.
+Q More floors? | Mass and overturning rise; recalculate.
+S Like being thrown back when a bus starts suddenly.
+de
+U Beim Beben bewegt sich der Boden, die Gebäudemasse will bleiben; so entsteht Horizontalkraft, abhängig von Masse, Boden und Schwingverhalten. Wände und Rahmen leiten sie ab.
+N Bodenklasse und Erdbebendaten kennen.
+N Wand- und Bügeldetails vollständig ausführen.
+N Kein weiches Geschoss schaffen.
+H Im Erdgeschoss Wände für einen Laden entfernen.
+O Umbauwünsche statisch prüfen lassen.
+T Leichte Ausbauten mindern Masse und Kosten.
+Q Neubau schadensfrei? | Ziel ist Personenschutz.
+Q Mehr Geschosse? | Neu berechnen.
+S Wie im anfahrenden Bus.
+fr
+U Lors d’un séisme le sol bouge alors que la masse du bâtiment résiste, d’où une force horizontale liée à la masse, au sol et aux vibrations. Voiles et portiques la conduisent aux fondations.
+N Connaissez classe de sol et données sismiques.
+N Exécutez voiles et cadres complètement.
+N Ne créez pas d’étage souple.
+H Supprimer des murs au rez pour un commerce.
+O Faites étudier toute modification.
+T Cloisons légères : moins de masse, moins de coût.
+Q Neuf sans dégât ? | Le but est la sécurité des personnes.
+Q Plus d’étages ? | Recalculez.
+S Comme dans un bus qui démarre.
+es
+U En un sismo el suelo se mueve y la masa del edificio se resiste: surge fuerza horizontal según masa, suelo y vibración. Pantallas y pórticos la llevan a la cimentación.
+N Conozca suelo y datos sísmicos.
+N Ejecute pantallas y cercos completos.
+N No cree planta débil.
+H Quitar muros en bajo para un local.
+O Derive las reformas al calculista.
+T Tabiques ligeros reducen masa y coste.
+Q ¿Edificio nuevo sin daños? | El objetivo es proteger vidas.
+Q ¿Más plantas? | Recalcular.
+S Como en un autobús que arranca.
+ar
+U في الزلزال تتحرك الأرض وتقاوم كتلة المبنى فتنشأ قوة أفقية تتعلق بالكتلة والتربة واهتزاز المبنى، وتنقلها جدران القص والإطارات إلى الأساس.
+N اعرف صنف التربة وبيانات الزلزال.
+N نفّذ تفاصيل الجدران والكانات كاملة.
+N لا تنشئ طابقًا رخوًا.
+H إزالة جدران الأرضي لفتح محل.
+O حوّل طلبات التعديل للمهندس.
+T القواطع الخفيفة تقلل الكتلة والتكلفة.
+Q هل يبقى الجديد دون ضرر؟ | الهدف سلامة الأرواح.
+Q طوابق أكثر؟ | يلزم إعادة الحساب.
+S مثل اندفاعك للخلف حين تنطلق الحافلة.
+ru
+U При землетрясении грунт движется, а масса здания сопротивляется, возникает горизонтальная сила, зависящая от массы, грунта и колебаний. Диафрагмы и рамы передают её в фундамент.
+N Узнайте тип грунта и сейсмичность.
+N Выполняйте диафрагмы и хомуты полностью.
+N Не создавайте гибкий этаж.
+H Убрать стены первого этажа под магазин.
+O Перепланировки направляйте конструктору.
+T Лёгкие перегородки снижают массу и стоимость.
+Q Новое здание без повреждений? | Цель — сохранить жизни.
+Q Больше этажей? | Нужен пересчёт.
+S Как в резко тронувшемся автобусе.
+@tek-yonlu-doseme
+tr
+U Tek yönlü döşemede yük ağırlıklı olarak kısa yöndeki iki mesnede gider. Ana donatı kısa açıklık boyunca konur; uzun yöndeki dağıtma donatısı yükü yayar ve çatlağı sınırlar. Dişli ve nervürlü döşemeler de çoğu zaman bu düzendedir.
+N Projede taşıma yönünü oklardan okuyun.
+N Ana donatıyı alt sıraya, dağıtmayı üstüne koyun.
+N Mesnetlerde ek donatıyı unutmayın.
+H Ana ve dağıtma demirinin yönünü ters koymak.
+O Döşeme paftalarında taşıma yönü işaretini kontrol edin.
+T Doğru yön ve aralık, gereksiz demiri ve sehim onarımını önler.
+Q Dağıtma donatısı ne işe yarar? | Rötre ve sıcaklık çatlaklarını sınırlar, yükü yayar.
+Q Uzun yöne hiç yük gitmez mi? | Az miktarda gider.
+S İki ucundan tutulan dar uzun bir tahta gibi.
+en
+U In a one way slab the load goes mainly to two supports across the short direction. Main bars run along the short span; distribution bars across spread load and limit cracks. Ribbed slabs usually work this way.
+N Read the spanning direction arrows.
+N Put main bars in the lower layer, distribution above.
+N Do not forget support bars.
+H Swapping main and distribution bar directions.
+O Check spanning direction marks on slab drawings.
+T Correct direction and spacing avoid waste and deflection repairs.
+Q What do distribution bars do? | Limit shrinkage and thermal cracks and spread load.
+Q No load the long way? | A small amount.
+S Like a narrow plank held at both ends.
+de
+U Bei der einachsig gespannten Decke geht die Last überwiegend in zwei Auflager der kurzen Richtung. Haupteisen liegen dort, Querbewehrung verteilt und begrenzt Risse.
+N Spannrichtung im Plan lesen.
+N Haupteisen unten, Querbewehrung darüber.
+N Stützzulagen nicht vergessen.
+H Haupt- und Querrichtung vertauschen.
+O Spannrichtungssymbole prüfen.
+T Richtige Lage spart Stahl und Sanierung.
+Q Querbewehrung? | Gegen Schwind- und Temperaturrisse.
+Q Keine Last längs? | Ein kleiner Teil.
+S Wie ein schmales Brett an zwei Enden.
+fr
+U Dans une dalle portant dans un sens, la charge va surtout à deux appuis selon la petite portée. Les aciers principaux y vont ; ceux de répartition limitent les fissures.
+N Lisez le sens porteur au plan.
+N Principaux en bas, répartition au-dessus.
+N N’oubliez pas les chapeaux.
+H Inverser les deux sens.
+O Vérifiez les flèches de portée.
+T Bon sens de pose : moins de gaspillage.
+Q Aciers de répartition ? | Contre retrait et température.
+Q Rien dans l’autre sens ? | Un peu.
+S Comme une planche tenue aux deux bouts.
+es
+U En la losa unidireccional la carga va sobre todo a dos apoyos según la luz corta. El armado principal va ahí; el de reparto limita fisuras.
+N Lea la dirección de trabajo.
+N Principal abajo, reparto encima.
+N No olvide los negativos.
+H Invertir las direcciones.
+O Revise las flechas de apoyo.
+T Colocar bien ahorra acero.
+Q ¿Reparto? | Contra retracción y temperatura.
+Q ¿Nada en la otra? | Algo poco.
+S Como una tabla estrecha en sus extremos.
+ar
+U في البلاطة ذات الاتجاه الواحد يذهب الحمل أساسًا لمسندين في الاتجاه القصير، فيوضع الحديد الرئيسي فيه، وحديد التوزيع يحد الشقوق.
+N اقرأ اتجاه الحمل من المخطط.
+N الرئيسي في الأسفل والتوزيع فوقه.
+N لا تنسَ حديد المساند.
+H تبديل اتجاه الرئيسي والتوزيع.
+O تحقق من أسهم اتجاه الحمل.
+T الترتيب الصحيح يوفر الحديد والإصلاح.
+Q ما وظيفة حديد التوزيع؟ | مقاومة شقوق الانكماش والحرارة.
+Q ألا يذهب حمل للاتجاه الطويل؟ | قليل.
+S مثل لوح ضيق محمول من طرفيه.
+ru
+U В балочной плите нагрузка идёт в основном на две опоры по короткому пролёту. Там ставят рабочую арматуру; распределительная ограничивает трещины.
+N Прочитайте направление работы.
+N Рабочая внизу, распределительная сверху неё.
+N Не забудьте опорную арматуру.
+H Перепутать направления.
+O Проверьте стрелки опирания.
+T Правильная укладка экономит сталь.
+Q Распределительная зачем? | Против усадочных и температурных трещин.
+Q В длинном направлении ничего? | Немного.
+S Как узкая доска на двух концах.
+@cift-yonlu-doseme
+tr
+U Kenarları birbirine yakın döşemede yük iki yönde dört mesnede dağılır. Bu yüzden her iki yöndeki donatı da asıl taşıyıcıdır. Kısa yöndeki demir daha fazla yük aldığı için genellikle dışta yerleştirilir.
+N Kenar boylarını projeden oranlayın.
+N Kısa yön demirini en alt sıraya koyun.
+N Köşelerde projede verilen ek donatıyı bağlayın.
+H Uzun yön demirini dağıtma demiri sanıp seyreltmek.
+O Demir imalat listesinde her iki yönü ayrı poz olarak verin.
+T Hasır yerine hazır kesilmiş çubuk kullanımı açıklığa göre fireyi azaltabilir; iki seçeneği kıyaslayın.
+Q Oran 2’yi aşarsa? | Döşeme tek yönlü gibi çalışır.
+Q Köşe donatısı neden? | Köşeler kalkmak ister ve çatlayabilir.
+S Dört kenarından tutulan bir çarşaf gibi: ağırlık her yöne dağılır.
+en
+U When the sides of a slab are similar, load spreads in two directions to four supports, so bars both ways are primary. The short direction takes more and is usually placed outermost.
+N Compare side lengths from the drawing.
+N Lay short direction bars lowest.
+N Tie the corner reinforcement shown.
+H Thinning the long direction bars as if distribution steel.
+O Give each direction its own mark in the bar list.
+T Compare mesh and cut bars for waste on your spans.
+Q If the ratio exceeds 2? | It behaves as one way.
+Q Why corner bars? | Corners try to lift and crack.
+S Like a sheet held on four sides: weight spreads every way.
+de
+U Bei ähnlichen Seiten trägt die Platte zweiachsig auf vier Auflager; beide Richtungen sind Haupttragbewehrung. Die kurze Richtung trägt mehr und liegt meist außen.
+N Seitenverhältnis prüfen.
+N Kurze Richtung zuunterst.
+N Eckbewehrung nach Plan binden.
+H Die lange Richtung wie Querbewehrung ausdünnen.
+O Je Richtung eigene Position.
+T Matten und Stäbe auf Verschnitt vergleichen.
+Q Verhältnis über 2? | Wirkt einachsig.
+Q Warum Eckeisen? | Ecken heben sich und reißen.
+S Wie ein vierseitig gehaltenes Tuch.
+fr
+U Quand les côtés sont proches, la dalle porte dans deux sens vers quatre appuis : les deux nappes sont porteuses. Le petit côté reprend plus et se place à l’extérieur.
+N Comparez les côtés.
+N Petite portée en nappe inférieure.
+N Ligaturez les aciers d’angle.
+H Espacer le grand sens comme répartition.
+O Un repère par direction.
+T Comparez treillis et barres pour les chutes.
+Q Rapport supérieur à 2 ? | Porte dans un sens.
+Q Aciers d’angle ? | Les coins se soulèvent.
+S Comme un drap tenu aux quatre côtés.
+es
+U Con lados parecidos la losa trabaja en dos direcciones sobre cuatro apoyos; ambas armaduras son principales. La corta toma más y suele ir exterior.
+N Compare los lados.
+N La luz corta en la capa inferior.
+N Ate el armado de esquinas.
+H Separar la larga como reparto.
+O Marca propia por dirección.
+T Compare mallazo y barras por recortes.
+Q ¿Relación mayor que 2? | Actúa en una dirección.
+Q ¿Esquinas? | Tienden a levantarse.
+S Como una sábana sujeta por cuatro lados.
+ar
+U عند تقارب أضلاع البلاطة يتوزع الحمل باتجاهين على 4 مساند، فالحديد في الاتجاهين رئيسي، ويوضع القصير غالبًا في الأسفل لأنه يحمل أكثر.
+N قارن طولي الضلعين.
+N ضع حديد الاتجاه القصير أسفل.
+N اربط حديد الزوايا.
+H تخفيف حديد الاتجاه الطويل كأنه توزيع.
+O اذكر كل اتجاه ببند مستقل.
+T قارن الشبك والأسياخ من حيث الهالك.
+Q وإن تجاوزت النسبة 2؟ | تعمل باتجاه واحد.
+Q لماذا حديد الزوايا؟ | الزوايا ترتفع وتتشقق.
+S مثل ملاءة ممسوكة من 4 جهات.
+ru
+U При близких сторонах плита работает в двух направлениях на четыре опоры; обе сетки рабочие. Короткое направление берёт больше и лежит снаружи.
+N Сравните стороны.
+N Стержни короткого пролёта внизу.
+N Вяжите угловую арматуру.
+H Разредить длинное направление как распределительное.
+O Отдельная позиция на направление.
+T Сравните сетки и стержни по отходам.
+Q Отношение больше 2? | Работает как балочная.
+Q Зачем угловая? | Углы стремятся подняться.
+S Как простыня, удерживаемая с 4 сторон.

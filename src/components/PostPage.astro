@@ -45,8 +45,27 @@ const yan = [
   { ad: T('Sözlükten', 'From the glossary'), link: terim.map((id) => [terimKart(id, lang).ad, terimKart(id, lang).h] as [string, string]) },
 ];
 const d = post.data;
+const nitelik = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+const terimAciklama = (html: string) => html.replace(/ data-t="([^"]+)"/g, (tum, id) => {
+  try { const k = terimKart(id, lang); return ` data-ta="${nitelik(k.ad)}" data-tt="${nitelik(k.soz)}"`; } catch { return ''; }
+});
 const all = [...liste].reverse();
 const sheetNo = all.findIndex((p) => p.id === post.id);
+const kod = `B-${String(101 + (sheetNo < 0 ? 0 : sheetNo)).padStart(3, '0')}`;
+// Yazı sonu köprüsü: metinde bağlantısı geçen ilk hesap aracı ve ilk Excel şablonu
+const ARAC: Record<string, string> = {
+  'fiyat-farki': T('Fiyat farkı hesabı', 'Price escalation calculator'),
+  'kaba-yapi-maliyet': T('Kaba yapı maliyeti aracı', 'Structural frame cost tool'),
+  'yapi-yaklasik-maliyet': T('Yapı yaklaşık maliyeti hesabı', 'Building unit cost calculator'),
+  'yapi-denetim-bedeli': T('Yapı denetim bedeli hesabı', 'Building inspection fee calculator'),
+  'asrs-anahtar-teslim': T('Otomatik depo bütçe aracı', 'AS/RS cost tool'),
+};
+const aracBag = trYazi.match(/href="[^"]*\/araclar\/([a-z-]+)\/?(#[^"]*)?"/);
+const sablonBag = (post.rendered?.html || '').match(/href="([^"]*\/sablonlar\/[^"]+\.xlsx)"/);
+const kopru = [
+  ...(aracBag && ARAC[aracBag[1]] ? [{ h: href(`/araclar/${aracBag[1]}`, lang) + (aracBag[2] || ''), tur: T('Hesap aracı', 'Calculator'), ad: ARAC[aracBag[1]] }] : []),
+  ...(sablonBag ? [{ h: sablonBag[1], tur: T('Şablon', 'Template'), ad: T('Excel indir', 'Download Excel'), indir: true }] : []),
+];
 const url = (id: string) => (href(`/yazilar/${id}`, lang));
 const faq = faqOf(post.body);
 const pageUrl = PUBLIC_SITE + url(post.id) + '/';
@@ -67,7 +86,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
 ---
 <Base lang={lang} title={d.seo || d.title} description={d.description} type="article" bodyClass="oku" darkTop>
   <div class="prog" aria-hidden="true"></div>
-  <PageStage lang={lang} variant="post" meta={[[T('Proje', 'Sheet'), `B-${String(101 + (sheetNo < 0 ? 0 : sheetNo)).padStart(3, '0')}`], [T('Kategori', 'Category'), kat], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Yazar', 'Author'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
+  <PageStage lang={lang} variant="post" meta={[[T('Proje', 'Sheet'), kod], [T('Kategori', 'Category'), kat], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Yazar', 'Author'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
   <header class="phead wrap ph-art"><div class="article">
       <Crumbs lang={lang} ld={false} items={[[T('Yazılar', 'Posts'), href('/yazilar', lang)], ana ? [metin(ana.konu, lang).ad, konuBag!] : [kat]]} />
       <h1 style="font-size:clamp(34px,6vw,72px);text-wrap:balance">{hece(d.title, lang)}</h1>
@@ -91,8 +110,8 @@ const ld = { '@context': 'https://schema.org', '@graph': [
         <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}><span>{kisaBaslik(h.text, lang)}</span></a></li>)}</ol>
       </nav>
     )}
-    {post.rendered?.html ? <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)} set:html={notlariDagit(acilirlar(govde(withPostImages(terimBag(post.rendered.html, adi(post.id), lang), post.id, lang), lang)), `y:${adi(post.id)}`, lang)} /> : <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)}><Content /></div>}
-    <Bitti lang={lang} ozet={[[toc.length > 1 ? toc.length : 0, T('bölüm', 'sections')], [readMins(post.body), T('dk okuma', 'min read')]]} sira={(related[0] || prev) && { h: url((related[0] || prev).id), ad: (related[0] || prev).data.title }} />
+    {post.rendered?.html ? <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)} set:html={notlariDagit(acilirlar(govde(withPostImages(terimAciklama(terimBag(post.rendered.html, adi(post.id), lang)), post.id, lang), lang)), `y:${adi(post.id)}`, lang)} /> : <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)}><Content /></div>}
+    <Bitti lang={lang} kod={kod} kopru={kopru} ozet={[[toc.length > 1 ? toc.length : 0, T('bölüm', 'sections')], [readMins(post.body), T('dk okuma', 'min read')]]} sira={(related[0] || prev) && { h: url((related[0] || prev).id), ad: (related[0] || prev).data.title }} />
     <footer class="article" style="margin-top:56px">
       {d.tags.length > 0 && <ul class="chips">{d.tags.map((g: string) => <li>#{g}</li>)}</ul>}
       <Author lang={lang} />
@@ -110,7 +129,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
         </section>
       )}
       <div style="display:flex;justify-content:space-between;gap:24px;margin-top:40px;padding-top:24px;border-top:1.5px solid var(--ink);flex-wrap:wrap">
-        {next ? <a class="more" href={url(next.id)}>← {next.data.title}</a> : <span></span>}
+        {next ? <a class="more geri" href={url(next.id)}>← {next.data.title}</a> : <span></span>}
         {prev ? <a class="more" href={url(prev.id)}>{prev.data.title}</a> : <a class="more" href={href('/yazilar', lang)}>{T('Tüm yazılar', 'All posts')}</a>}
       </div>
     </footer>

@@ -92,8 +92,57 @@ function bitis(): () => void {
   return () => { birak(); clearTimeout(z); };
 }
 
+// Sözlük terimine fareyle gelince ya da klavyeyle odaklanınca kısa açıklama; dokunmatikte bağlantı doğrudan açılır
+function onizleme(): () => void {
+  const linkler = [...document.querySelectorAll<HTMLAnchorElement>('.prose a.trm[data-tt]')];
+  if (!linkler.length) return () => {};
+  const kutu = document.createElement('div');
+  kutu.className = 'trm-on';
+  kutu.id = 'trm-on';
+  kutu.setAttribute('role', 'tooltip');
+  kutu.hidden = true;
+  const ad = document.createElement('b'), soz = document.createElement('span');
+  kutu.append(ad, soz);
+  document.body.append(kutu);
+  let z = 0, acik: HTMLAnchorElement | null = null;
+  const kapat = () => { clearTimeout(z); acik?.removeAttribute('aria-describedby'); acik = null; kutu.classList.remove('ac'); kutu.hidden = true; };
+  const goster = (a: HTMLAnchorElement) => {
+    kapat();
+    z = window.setTimeout(() => {
+      acik = a;
+      ad.textContent = a.dataset.ta!;
+      soz.textContent = a.dataset.tt!;
+      kutu.hidden = false;
+      // Satır sonunda bölünen bağlantıda ilk parça esas alınır
+      const r = a.getClientRects()[0], g = kutu.offsetWidth, y = kutu.offsetHeight;
+      kutu.style.left = `${Math.max(12, Math.min(document.documentElement.clientWidth - g - 12, r.left + r.width / 2 - g / 2))}px`;
+      kutu.style.top = `${r.bottom + y + 20 > innerHeight ? r.top - y - 10 : r.bottom + 10}px`;
+      a.setAttribute('aria-describedby', kutu.id);
+      kutu.classList.add('ac');
+    }, 140);
+  };
+  const gir = (e: Event) => { if ((e as PointerEvent).pointerType === 'mouse') goster(e.currentTarget as HTMLAnchorElement); };
+  const odak = (e: Event) => { const a = e.currentTarget as HTMLAnchorElement; if (a.matches(':focus-visible')) goster(a); };
+  const tus = (e: KeyboardEvent) => { if (e.key === 'Escape') kapat(); };
+  linkler.forEach((a) => { a.addEventListener('pointerenter', gir); a.addEventListener('pointerleave', kapat); a.addEventListener('focus', odak); a.addEventListener('blur', kapat); });
+  addEventListener('scroll', kapat, { passive: true });
+  addEventListener('keydown', tus);
+  return () => { kapat(); kutu.remove(); removeEventListener('scroll', kapat); removeEventListener('keydown', tus); };
+}
+
+function okunanSayisi() {
+  const el = document.querySelector<HTMLElement>('[data-okunan]');
+  if (!el) return;
+  const toplam = Number(el.dataset.okunan);
+  // Aynı yazı iki dilde okunduysa bir kez sayılır
+  const n = Math.min(toplam, new Set(okunanlar().map((p) => p.split('/').pop())).size);
+  el.hidden = !n;
+  if (n) el.textContent = m('Bu cihazda tamamladığınız yazı sayısı: {a}', 'Posts you have completed on this device: {a}', `${n} / ${toplam}`);
+}
+
 export function okuma(): () => void {
   isaretle();
-  const a = gruplar(), b = bitis();
-  return () => { a(); b(); };
+  okunanSayisi();
+  const a = gruplar(), b = bitis(), c = onizleme();
+  return () => { a(); b(); c(); };
 }

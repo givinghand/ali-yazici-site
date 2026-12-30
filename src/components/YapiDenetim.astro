@@ -31,7 +31,7 @@ const asama = [T('Ruhsat alınınca (proje inceleme)', 'Permit issued (design re
       <fieldset>
         <legend>{T('Yapı', 'Building')}</legend>
         <label for="yd-a"><span>{T('Toplam inşaat alanı', 'Total floor area')}</span><span class="in"><input id="yd-a" type="text" inputmode="decimal" value={T('1.500', '1,500')} aria-describedby="yd-ea" /><em>m²</em></span><small class="err" id="yd-ea" hidden></small></label>
-        <label for="yd-s"><span>{T('Yapı sınıfı', 'Building class')}</span><span class="in"><select id="yd-s">{SINIF.map((s) => <option value={s} selected={s === 'III'}>{T(`${s}. sınıf`, E`Class ${s}`)} · {n(birimMaliyet(GRUP[s]))} TL/m²</option>)}</select></span></label>
+        <label class="genis" for="yd-s"><span>{T('Yapı sınıfı', 'Building class')}</span><span class="in"><select id="yd-s">{SINIF.map((s) => <option value={s} selected={s === 'III'}>{T(`${s}. sınıf`, E`Class ${s}`)} · {n(birimMaliyet(GRUP[s]))} TL/m²</option>)}</select></span></label>
         <label for="yd-y"><span>{T('Yapım süresi', 'Construction period')}</span><span class="in"><select id="yd-y">{Object.keys(ORAN).map((y) => <option value={y}>{y === '1' ? T('1 yıla kadar', 'Up to 1 year') : T(`${y} yıl`, E`${y} years`)}</option>)}</select></span></label>
         <label for="yd-i"><span>{T('Bulunduğu yer', 'Location')}</span><span class="in"><select id="yd-i"><option value="yok">{T('İndirim yok', 'No discount')}</option><option value="osb">{T('OSB, TGB, serbest bölge (−%35)', 'Organised zone, technopark, free zone (−35%)')}</option><option value="endustri">{T('Endüstri bölgesi (−%20)', 'Industrial region (−20%)')}</option></select></span></label>
       </fieldset>
@@ -80,6 +80,7 @@ const asama = [T('Ruhsat alınınca (proje inceleme)', 'Permit issued (design re
 </Base>
 
 <style>
+  label.genis { grid-template-columns: minmax(0, 1fr); gap: 8px }
   .calc { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: start }
   @media (max-width: 900px) { .calc { grid-template-columns: 1fr } }
   fieldset { border: 0; border-top: 1.5px solid var(--ink); margin: 0 0 16px; padding: 14px 0 0 }

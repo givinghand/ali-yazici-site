@@ -28,7 +28,7 @@ export function edu(): Clean {
     const r = box.getBoundingClientRect();
     const span = box.offsetHeight - innerHeight;
     const p = Math.min(1, Math.max(0, -r.top / span));
-    const dist = track.scrollWidth - innerWidth;
+    const dist = track.scrollWidth - document.documentElement.clientWidth;
     const f = p * (n - 1);
     const act = Math.round(f);
     return () => {
@@ -48,6 +48,8 @@ export function edu(): Clean {
 
   const setup = () => {
     pinned = mq.matches && !reduce();
+    // Ekran genişliği kaydırma çubuğu düşülerek verilir; 100vw çubuk kadar yana taşırıyordu
+    box.style.setProperty('--ew', `${document.documentElement.clientWidth}px`);
     box.classList.toggle('pin', pinned);
     if (!pinned) { track.style.transform = ''; panels.forEach((el) => el.style.removeProperty('--d')); return; }
     simdi(frame);
@@ -127,6 +129,7 @@ export function certs(): Clean {
     const layout = () => {
       if (!sec || !stick) return;
       pinned = !box.classList.contains('liste') && mq.matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      tr.style.setProperty('--ew', `${document.documentElement.clientWidth}px`);
       sec.classList.toggle('pin', pinned);
       sec.style.height = '';
       stick.style.top = '';

@@ -55,7 +55,7 @@
 .edx-hud { display: none }
 
 /* Sabitlenen yatay sahne (geniş ekran) */
-.edx.pin { height: calc(var(--n) * 80vh + 30vh); width: 100vw; margin-inline: calc(50% - 50vw) }
+.edx.pin { height: calc(var(--n) * 80vh + 30vh); width: var(--ew, 100vw); margin-inline: calc(50% - var(--ew, 100vw) / 2) }
 .edx.pin .edx-stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-rows: minmax(0, 1fr) auto; grid-template-columns: minmax(0, 1fr); align-items: center; padding: 140px 0 22px }
 .edx.pin .edx-track { display: flex; align-items: center; gap: 24px; padding-inline: var(--gut); will-change: transform; width: max-content }
 .edx.pin .edx-p { flex: 0 0 min(78vw, 1160px); min-height: min(440px, 100%); transform: scale(calc(1 - min(1, max(var(--d), calc(var(--d) * -1))) * .06)); transition: transform .25s linear, opacity .4s; opacity: calc(1 - min(1, max(var(--d), calc(var(--d) * -1))) * .45) }
@@ -232,7 +232,7 @@
 .csx-btn:not(:disabled):active { transform: scale(.94) }
 /* Geniş ekran: bölüm sabitlenir, dikey kaydırma kartları yana taşır (edu.ts certs) */
 .csx-sec.pin .csx-stick { position: sticky }
-.csx-sec.pin .csx-track { scroll-snap-type: none; overflow-x: hidden; cursor: default; margin-inline: calc(50% - 50vw); padding-inline: calc(50vw - 50%);
+.csx-sec.pin .csx-track { scroll-snap-type: none; overflow-x: hidden; cursor: default; margin-inline: calc(50% - var(--ew, 100vw) / 2); padding-inline: calc(var(--ew, 100vw) / 2 - 50%);
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 80px, #000 calc(100% - 80px), transparent); mask-image: linear-gradient(90deg, transparent, #000 80px, #000 calc(100% - 80px), transparent) }
 @media (max-width: 760px) {
   .csx { --cw: 76% }

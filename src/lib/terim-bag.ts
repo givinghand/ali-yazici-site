@@ -59,7 +59,7 @@ export function terimBag(html: string, slug: string, lang: Lang) {
       for (const t of kalan) { const m = t.re.exec(kuyruk); if (m && (!ilk || m.index < ilk.m.index)) ilk = { t, m }; }
       if (!ilk) break;
       const { t, m } = ilk;
-      cikti += `${kuyruk.slice(0, m.index)}<a class="trm" href="${href(`/sozluk/${t.id}`, lang)}">${m[0]}</a>`;
+      cikti += `${kuyruk.slice(0, m.index)}<a class="trm" href="${href(`/sozluk/${t.id}`, lang)}" data-t="${t.id}">${m[0]}</a>`;
       kuyruk = kuyruk.slice(m.index + m[0].length);
       kalan.splice(kalan.indexOf(t), 1); sayi++;
     }

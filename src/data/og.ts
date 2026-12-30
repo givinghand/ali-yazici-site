@@ -1,44 +1,49 @@
-// Sayfa bazlı paylaşım görselleri (1200×630). `npm run og` bu listeyi /og/<ad>/ sayfalarından
-// public/og/<ad>.png olarak üretir (Danışmanlık'ın kırmızı görselleri sayfanın kendi ekranıdır, burada yer almaz); Base.astro dosya varsa kullanır, yoksa /og.png'ye düşer.
+// Sayfa bazlı paylaşım görselleri (1200×630), 7 dilde. `npm run og` bu listeyi /og/<ad>/ sayfalarından
+// public/og/<ad>.png olarak üretir (Danışmanlık görselleri sayfanın kendi ekranıdır, burada yer almaz);
+// Base.astro dosya varsa kullanır, yoksa üst bölümün, o da yoksa İngilizce eşinin görseline düşer.
 import { getCollection } from 'astro:content';
+import { E } from '../lib/cumle';
 import { cv, slugify } from './site';
-import { tools } from './tools';
-import { HEPSI, konuAd, metin } from '../lib/konu';
-import { KONU_EN } from './adresler';
+import { tools, toolText } from './tools';
+import { HEPSI, konuAd, konuYol, metin } from '../lib/konu';
+import { adi, yayinListe, yaziListe } from '../lib/yazi';
 import { TUM } from './genel';
-import { enSlug } from './enslugs';
+import { SABLONLAR, sablonText } from './sablonlar';
+import { FULL_NAME } from './person';
+import media from './media.json';
+import { LANGS, href, about, projRoot, tt, type Lang } from '../i18n';
 
-export type OgCard = { key: string; kicker: string; title: string; sub: string; lang: 'tr' | 'en' };
+export type OgCard = { key: string; kicker: string; title: string; sub: string; lang: Lang; photo?: string };
 export const ogKey = (path: string) => path.replace(/^\/+|\/+$/g, '').replace(/\//g, '-') || 'home';
+const PORTRE = '/gorseller/kisi/ali-kasim-yazici-portre.webp';
 
 export async function ogCards(): Promise<OgCard[]> {
-  const c: OgCard[] = [
-    { key: 'araclar', kicker: 'Araçlar', title: 'Tarayıcıda çalışan mühendislik hesapları.', sub: 'Maliyet, hakediş, fiyat farkı — canlı TCMB ve TÜİK verisiyle', lang: 'tr' },
-    { key: 'en-tools', kicker: 'Tools', title: 'Engineering calculations in your browser.', sub: 'Cost, progress payments, price escalation — live CBRT and TurkStat data', lang: 'en' },
-    { key: 'yazilar', kicker: 'Yazılar', title: 'Saha notları ve maliyet analizleri.', sub: 'Planlama, hakediş, ihale ve kalite üzerine', lang: 'tr' },
-    { key: 'en-posts', kicker: 'Posts', title: 'Site notes and cost analysis.', sub: 'On planning, progress payments, tendering and quality', lang: 'en' },
-    { key: 'en', kicker: 'alikyazici.com', title: 'Learn. Calculate. Apply.', sub: 'Free calculators, practical posts, Excel templates and technical papers on construction cost and site management', lang: 'en' },
-    { key: 'sozluk', kicker: 'Sözlük', title: 'İnşaat sözlüğü.', sub: `Temelden iskâna ${TUM.length} terim: tanım, çizim, örnek ve şantiye püf noktası`, lang: 'tr' },
-    { key: 'en-glossary', kicker: 'Glossary', title: 'Construction glossary.', sub: `${TUM.length} terms from foundation to occupancy permit: meaning, drawing, example and site tip`, lang: 'en' },
-    { key: 'sablonlar', kicker: 'Şablonlar', title: 'Ücretsiz inşaat Excel şablonları.', sub: 'Hakediş, günlük rapor, döküm kontrolü, nakit akışı, EVM, ek iş, RFI', lang: 'tr' },
-    { key: 'en-templates', kicker: 'Templates', title: 'Free construction Excel templates.', sub: 'Payments, daily report, pre-pour checks, cash flow, EVM, variations, RFIs', lang: 'en' },
-    { key: 'yapi-maliyeti', kicker: 'Yapı maliyeti', title: 'Ev ve bina yapmak kaça mal olur?', sub: '100, 150, 200, 300 m² ev, apartman ve villa için resmî birim maliyetle hesap', lang: 'tr' },
-    { key: 'en-building-cost', kicker: 'Building cost', title: 'What does it cost to build in Türkiye?', sub: 'Houses from 100 to 300 m², apartments and villas, from official unit costs', lang: 'en' },
-    { key: 'insaat-maliyet-endeksi', kicker: 'Maliyet endeksi', title: 'İnşaat maliyetlerinde aylık değişim.', sub: 'Çimento, demir, kereste ve akaryakıttaki aylık ve yıllık değişim', lang: 'tr' },
-    { key: 'en-construction-cost-index', kicker: 'Cost index', title: 'Monthly changes in construction costs.', sub: 'Monthly and yearly change in cement, steel, timber and fuel', lang: 'en' },
-  ];
-  const toolPath: Record<string, string> = { 'asrs-anahtar-teslim': 'asrs-turnkey', 'fiyat-farki': 'price-escalation', 'kaba-yapi-maliyet': 'structural-frame-cost', 'yapi-yaklasik-maliyet': 'building-unit-cost', 'yapi-denetim-bedeli': 'building-inspection-fee' };
-  for (const t of tools.filter((x) => x.status !== 'planned')) {
-    c.push({ key: `araclar-${t.slug}`, kicker: `Araç · ${t.tr.tags.join(' · ')}`, title: t.tr.name, sub: t.tr.text.split(/[.:;]/)[0], lang: 'tr' });
-    c.push({ key: `en-tools-${toolPath[t.slug]}`, kicker: `Tool · ${t.en.tags.join(' · ')}`, title: t.en.name, sub: t.en.text.split(/[.:;]/)[0], lang: 'en' });
-  }
-  for (const p of await getCollection('yazilar', (p) => !p.data.draft && (!p.id.includes('/') || p.id.startsWith('en/')))) {
-    const en = p.id.startsWith('en/');
-    c.push({ key: en ? `en-posts-${enSlug(p.id)}` : `yazilar-${p.id}`, kicker: `${en ? 'Post' : 'Yazı'} · ${konuAd(p.id, en ? 'en' : 'tr')}`, title: p.data.title, sub: p.data.description, lang: en ? 'en' : 'tr' });
-  }
-  for (const k of HEPSI) for (const lang of ['tr', 'en'] as const) c.push({ key: lang === 'tr' ? `yazilar-konu-${k.yol}` : `en-posts-topic-${KONU_EN[k.yol]}`, kicker: lang === 'tr' ? 'Yazılar' : 'Posts', title: metin(k, lang).ad, sub: metin(k, lang).soz, lang });
-  for (const lang of ['tr', 'en'] as const) for (const e of cv[lang].experience as any[]) {
-    c.push({ key: `${lang === 'tr' ? 'projeler' : 'en-projects'}-${slugify(e.org)}`, kicker: `${lang === 'tr' ? 'Proje dosyası' : 'Case file'} · ${e.org}`, title: e.project || e.org, sub: `${e.role} · ${e.place}`, lang });
+  const c: OgCard[] = [];
+  for (const { code: lang } of LANGS) {
+    const T = tt(lang);
+    const ekle = (path: string, kicker: string, title: string, sub: string, photo?: string) => c.push({ key: ogKey(path), kicker, title, sub, lang, photo });
+    // Türkçe ana sayfanın görseli sayfanın kendi ekranıdır (public/og.png)
+    if (lang !== 'tr') ekle(href('/', lang), 'alikyazici.com', T('Öğren. Hesapla. Uygula.', 'Learn. Calculate. Apply.'), T('İnşaat maliyeti ve şantiye yönetimi üzerine ücretsiz hesap araçları, yazılar, Excel şablonları ve teknik yayınlar', 'Free calculators, practical posts, Excel templates and technical papers on construction cost and site management'));
+    ekle(about(lang), T('Hakkımda', 'About'), FULL_NAME, cv[lang].tagline, PORTRE);
+    ekle(href('/araclar', lang), T('Araçlar', 'Tools'), T('Tarayıcıda çalışan mühendislik hesapları.', 'Engineering calculations in your browser.'), T('Maliyet, hakediş, fiyat farkı — canlı TCMB ve TÜİK verisiyle', 'Cost, progress payments, price escalation — live CBRT and TurkStat data'));
+    ekle(href('/yazilar', lang), T('Yazılar', 'Posts'), T('Saha notları ve maliyet analizleri.', 'Site notes and cost analysis.'), T('Planlama, hakediş, ihale ve kalite üzerine', 'On planning, progress payments, tendering and quality'));
+    ekle(href('/sozluk', lang), T('Sözlük', 'Glossary'), T('İnşaat sözlüğü.', 'Construction glossary.'), T(`Temelden iskâna ${TUM.length} terim: tanım, çizim, örnek ve şantiye püf noktası`, E`${TUM.length} terms from foundation to occupancy permit: meaning, drawing, example and site tip`));
+    ekle(href('/sablonlar', lang), T('Şablonlar', 'Templates'), T('Ücretsiz inşaat Excel şablonları.', 'Free construction Excel templates.'), T('Hakediş, günlük rapor, döküm kontrolü, nakit akışı, EVM, ek iş, RFI', 'Payments, daily report, pre-pour checks, cash flow, EVM, variations, RFIs'));
+    ekle(href('/yapi-maliyeti', lang), T('Yapı maliyeti', 'Building cost'), T('Ev ve bina yapmak kaça mal olur?', 'What does it cost to build in Türkiye?'), T('100, 150, 200, 300 m² ev, apartman ve villa için resmî birim maliyetle hesap', 'Houses from 100 to 300 m², apartments and villas, from official unit costs'));
+    ekle(href('/insaat-maliyet-endeksi', lang), T('Maliyet endeksi', 'Cost index'), T('İnşaat maliyetlerinde aylık değişim.', 'Monthly changes in construction costs.'), T('Çimento, demir, kereste ve akaryakıttaki aylık ve yıllık değişim', 'Monthly and yearly change in cement, steel, timber and fuel'));
+    for (const t of tools.filter((x) => x.status !== 'planned')) {
+      const x = toolText(t, lang);
+      ekle(href(`/araclar/${t.slug}`, lang), `${T('Araç', 'Tool')} · ${x.tags.join(' · ')}`, x.name, x.text.split(/[.:;]/)[0]);
+    }
+    for (const t of SABLONLAR) { const [ad, soz] = sablonText(t, lang); ekle(href(`/sablonlar/${t.file.slice(0, -5)}`, lang), `${T('Şablon', 'Template')} · Excel`, ad, soz); }
+    for (const p of await yaziListe(lang)) ekle(href(`/yazilar/${adi(p.id)}`, lang), `${T('Yazı', 'Post')} · ${konuAd(p.id, lang)}`, p.data.title, p.data.description);
+    for (const k of HEPSI) ekle(konuYol(k, lang), T('Yazılar', 'Posts'), metin(k, lang).ad, metin(k, lang).soz);
+    ekle(href('/yayinlar', lang), T('Yayınlar', 'Publications'), T('Yayınlar: inşaat maliyeti ve otomatik depo çalışmaları', 'Publications: construction cost and automated warehouses'), 'Ali K. Yazıcı');
+    for (const p of await yayinListe(lang)) ekle(href(`/yayinlar/${adi(p.id)}`, lang), T('Yayın', 'Publication'), p.data.title, p.data.description || '');
+    for (const e of cv[lang].experience as any[]) {
+      const s = slugify(e.org), m = (media as Record<string, any>)[s];
+      ekle(`${projRoot(lang)}/${s}`, `${T('Proje dosyası', 'Case file')} · ${e.org}`, e.project || e.org, `${e.role} · ${e.place}`, m ? `/gorseller/projeler/${s}-800.webp` : undefined);
+    }
   }
   return c;
 }

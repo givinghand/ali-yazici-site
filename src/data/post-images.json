@@ -63,11 +63,11 @@
    "en": "High-bay racking and aisle"
   },
   {
-   "f": "bos-depo-zemininde-olcum-yapan-ekip",
+   "f": "depo-zemininde-calisan-baretli-ekip",
    "w": 1600,
    "h": 1040,
-   "tr": "Boş depo zemininde ölçüm yapan ekip",
-   "en": "Team inspecting an empty warehouse floor"
+   "tr": "Depo zemininde çalışan baretli ekip",
+   "en": "Crew in hard hats working on a warehouse floor"
   },
   {
    "f": "raflarla-dolu-buyuk-depo",
@@ -162,11 +162,11 @@
    "en": "Archive shelf full of binders"
   },
   {
-   "f": "kat-plani-projesi",
+   "f": "eski-temel-plani-ve-kesit-cizimi",
    "w": 1600,
    "h": 1040,
-   "tr": "Kat planı projesi",
-   "en": "Floor plan drawing"
+   "tr": "Eski temel planı ve kesit çizimi",
+   "en": "Old foundation plan and section drawing"
   }
  ],
  "ek-is-ve-yeni-birim-fiyat": [
@@ -345,11 +345,11 @@
  ],
  "teknik-ofis-nedir": [
   {
-   "f": "santiyede-proje-inceleyen-muhendis",
+   "f": "pencere-boslugunda-olcu-alan-usta",
    "w": 1600,
    "h": 1040,
-   "tr": "Şantiyede proje inceleyen mühendis",
-   "en": "Engineer reviewing drawings on site"
+   "tr": "Pencere boşluğunda ölçü alan usta",
+   "en": "Worker measuring a window opening"
   },
   {
    "f": "masada-projeler-uzerinde-calisma",
@@ -359,11 +359,11 @@
    "en": "Working over drawings at a desk"
   },
   {
-   "f": "dizustu-bilgisayarda-metraj-tablosu",
+   "f": "dizustu-bilgisayarda-hesap-tablosu",
    "w": 1600,
    "h": 1040,
-   "tr": "Dizüstü bilgisayarda metraj tablosu",
-   "en": "Quantity spreadsheet on a laptop"
+   "tr": "Dizüstü bilgisayarda hesap tablosu",
+   "en": "Spreadsheet on a laptop"
   }
  ],
  "yapi-yaklasik-birim-maliyetleri-2026": [
@@ -465,11 +465,11 @@
  ],
  "santiye-sefi-nedir": [
   {
-   "f": "santiyede-projeleri-inceleyen-muhendis",
+   "f": "pencere-boslugunda-olcu-alan-usta",
    "w": 1600,
    "h": 1040,
-   "tr": "Şantiyede projeleri inceleyen mühendis",
-   "en": "Engineer reviewing drawings on site"
+   "tr": "Pencere boşluğunda ölçü alan usta",
+   "en": "Worker measuring a window opening"
   },
   {
    "f": "yukaridan-bakisla-kolon-donatisi-uzerinde-calisan-ekip",
@@ -635,11 +635,11 @@
    "en": "Tower crane against a blue sky"
   },
   {
-   "f": "kancasi-bos-duran-vinc",
+   "f": "turuncu-ayakli-vincin-kabini",
    "w": 1600,
    "h": 1040,
-   "tr": "Kancası boş duran vinç",
-   "en": "Crane with an empty hook"
+   "tr": "Turuncu ayaklı vincin kabini",
+   "en": "Crane cab on an orange tower"
   }
  ],
  "eksik-parca-ve-raf-modulu": [

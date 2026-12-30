@@ -15,6 +15,10 @@
     "caption": {
       "tr": "İstanbul Finans Merkezi, Ataşehir — Ziraat Kuleleri",
       "en": "Istanbul Finance Center, Ataşehir — Ziraat Towers"
+    },
+    "place": {
+      "city": "Istanbul",
+      "country": "Türkiye"
     }
   },
   "tekfen-construction": {
@@ -33,6 +37,10 @@
     "caption": {
       "tr": "Tekfen İnşaat, Katar otoyol projeleri — Al Khor Expressway",
       "en": "Tekfen Construction, Qatar expressway works — Al Khor Expressway"
+    },
+    "place": {
+      "city": "Doha",
+      "country": "Qatar"
     }
   },
   "folkart": {
@@ -51,6 +59,10 @@
     "caption": {
       "tr": "Folkart Mona, Mavişehir — Karşıyaka, İzmir",
       "en": "Folkart Mona, Mavişehir — Karşıyaka, İzmir"
+    },
+    "place": {
+      "city": "İzmir",
+      "country": "Türkiye"
     }
   },
   "ucge-drs": {
@@ -81,12 +93,16 @@
     "license": "",
     "source": "https://www.metag.com.tr/project-category/roads-and-bridges/",
     "alt": {
-      "tr": "Romanya'da çevre yolu inşaatında silindir ve greyderler",
-      "en": "Rollers and graders on a bypass road site in Romania"
+      "tr": "Moldova'da çevre yolu inşaatında silindir ve greyderler",
+      "en": "Rollers and graders on a bypass road site in Moldova"
     },
     "caption": {
-      "tr": "Metag, Avrupa yol projeleri — M3 Slobozia Mare çevre yolu, Romanya",
-      "en": "Metag European road works — M3 Slobozia Mare bypass, Romania"
+      "tr": "Metag, Avrupa yol projeleri — M3 Slobozia Mare çevre yolu, Moldova",
+      "en": "Metag European road works — M3 Slobozia Mare bypass, Moldova"
+    },
+    "place": {
+      "city": "Slobozia Mare",
+      "country": "Moldova"
     }
   },
   "dag-holding": {
@@ -105,6 +121,10 @@
     "caption": {
       "tr": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, İstanbul",
       "en": "Tual Adalar (Emlak Konut — Dağ Holding), Kartal, Istanbul"
+    },
+    "place": {
+      "city": "Istanbul",
+      "country": "Türkiye"
     }
   },
   "hfc-group": {
@@ -123,6 +143,10 @@
     "caption": {
       "tr": "Beach and Cavalli Apartments — East Coast Bays, Auckland",
       "en": "Beach and Cavalli Apartments — East Coast Bays, Auckland"
+    },
+    "place": {
+      "city": "Auckland",
+      "country": "New Zealand"
     }
   }
 }

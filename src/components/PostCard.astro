@@ -13,7 +13,7 @@ const g = kapak(post.id, lang)!;
 const konular = HEPSI.filter((k) => icinde(post.id, k.id)).map((k) => metin(k, lang).ad);
 ---
 <a class="post rv" data-cat={etiketler(post.id).join(' ')} data-ad={d.title} data-q={[d.title, d.description, ...d.tags, ...konular].join(' ')} style={`--rd:${(i % 3) * 0.08}s`} href={href(`/yazilar/${adi(post.id)}`, lang)} aria-label={`${d.title}. ${kat}, ${sure}`}>
-  <img class="pcf" src={g.img} srcset={g.set} sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 420px" width={g.w} height={g.hh} alt="" loading="lazy" decoding="async" />
+  <img class="pcf" src={g.img} srcset={g.set} sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 420px" width={g.w} height={g.hh} alt={g.alt} loading="lazy" decoding="async" />
   <span class="meta"><b>{kat}</b><span>{fmtDate(d.date, lang)}</span><span>{sure}</span></span>
   <h3>{d.title}</h3>
   <p>{d.description}</p>

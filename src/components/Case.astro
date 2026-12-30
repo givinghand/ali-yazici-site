@@ -3,6 +3,8 @@
 // h: sayfa başlığı, lede: giriş, desc: arama açıklaması, status: proje durumu (DURUM, src/data/durum.ts).
 // İsteğe bağlı `case: { challenge, approach, result, lesson }` alanı varsa ayrı bölümler olarak gösterilir.
 import fs from 'node:fs';
+import media from '../data/media.json';
+import { PUBLIC_SITE } from '../data/site';
 import Base from '../layouts/Base.astro';
 import Crumbs from './Crumbs.astro';
 import Contact from './Contact.astro';
@@ -13,7 +15,7 @@ import { ORNEK, ORNEK_GORSEL } from '../data/ornek-is';
 import { gorselHtml } from '../lib/gorsel';
 import { hece } from '../lib/hece';
 import { durum } from '../data/durum';
-import { tt, loc, href, home, about, projRoot, cvPdf, type Lang } from '../i18n';
+import { tt, loc, href, home, about, projRoot, cvPdf, locale, type Lang } from '../i18n';
 interface Props { lang: Lang; index: number }
 const { lang, index } = Astro.props;
 const tr = lang === 'tr';
@@ -74,8 +76,16 @@ const st = durum(e, lang);
 const head = title.split(' — ')[0];
 // Başlık proje adını korur, görev sayfanın dilinde yazılır (diller arasında aynı başlık oluşmaz)
 const pageTitle = [`${head}: ${e.role} · ${e.org}`, `${head}: ${e.role}`, `${e.org}: ${e.role}`].find((x) => x.length <= 68) || `${e.org}: ${e.role}`;
+// Proje fotoğrafının görsel arama kaydı: açıklama sayfanın dilinde, yer alt yazıdaki yerdir
+const m = (media as Record<string, any>)[s];
+const gorselLd = m && { '@context': 'https://schema.org', '@type': 'ImageObject', contentUrl: `${PUBLIC_SITE}/gorseller/projeler/${s}-1600.webp`, width: m.w, height: m.h,
+  name: T(m.alt.tr, m.alt.en), caption: T(m.caption.tr, m.caption.en), inLanguage: locale(lang), representativeOfPage: true,
+  creditText: m.author, copyrightNotice: m.license ? `${m.license} · ${m.author}` : `© ${m.author}`, creator: { '@type': m.license ? 'Person' : 'Organization', name: m.author },
+  ...(m.license ? { license: 'https://creativecommons.org/publicdomain/zero/1.0/', acquireLicensePage: m.source } : {}),
+  ...(m.place ? { contentLocation: { '@type': 'Place', name: `${m.place.city}, ${m.place.country}` } } : {}) };
 ---
 <Base title={pageTitle} description={e.desc || e.text} lang={lang} darkTop>
+  {gorselLd && <script slot="head" type="application/ld+json" set:html={JSON.stringify(gorselLd)} />}
   <section class="bp bp-grid cs-stage" data-nav-dark style="margin-top:-69px;padding-top:69px">
     <ProjMedia slug={s} lang={lang} hero eager />
     <header class="phead wrap cs-head">

@@ -173,7 +173,7 @@ function commit() {
   const auth = 'http.extraHeader=Authorization: Basic ' + Buffer.from(`x-access-token:${process.env.GH_TOKEN}`).toString('base64');
   git('config', 'user.name', 'github-actions[bot]');
   git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com');
-  git('add', '--', DATA, STATE, 'src/data/sozluk-cizim.json', 'src/data/cizim-alt', 'src/data/kisa', 'src/content/yazilar', 'public/sozluk', 'public/gorseller/yazilar');
+  git('add', '--', DATA, STATE, 'src/data/sozluk-cizim.json', 'src/data/cizim-alt', 'src/data/kisa', 'src/content/yazilar', 'public/sozluk', 'public/gorseller/yazilar', 'public/og');
   if (!git('diff', '--cached', '--name-only')) return;
   git('commit', '-m', `İçerik: ${today}`);
   git('checkout', '--', '.');

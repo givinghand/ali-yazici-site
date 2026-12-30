@@ -17,11 +17,13 @@ if (DIL !== 'tr') {
   dilSec(DIL, S);
   // Alternatif metin: başlık ve etiketler
   const A = {}; for (const id in b) { const e = b[id].map((x) => x.replaceAll('|', ' ')); A[id] = `${e.at(-1)}${e.length > 1 ? `: ${e.slice(0, -1).slice(0, 8).join(', ')}` : ''}`; }
-  fs.mkdirSync(kok + 'src/data/cizim-alt', { recursive: true }); fs.writeFileSync(`${kok}src/data/cizim-alt/${DIL}.json`, JSON.stringify(A, null, 1) + '\n');
+  fs.mkdirSync(kok + 'src/data/cizim-alt', { recursive: true }); const F = `${kok}src/data/cizim-alt/${DIL}.json`;
+  // Haftalık üretimin eklediği kayıtlar (bu dosyada çizimi olmayanlar) korunur
+  fs.writeFileSync(F, JSON.stringify({ ...(fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, 'utf8')) : {}), ...A }, null, 1) + '\n');
 }
 for (const id of Object.keys(D)) { const [ad, a, g] = D[id](); alt[id] = a; if (!ids.includes(id)) continue; fs.writeFileSync(`${OUT}${id}.svg`, cizim(ad, g)); isler.push([id, cizim(ad, g + t(852, 40, 'alikyazici.com', 'dim', 'e', 18, 600), 952.4, 500, -76.2, 0)]); }
 if (eksik.size) console.log('eksik:', [...eksik].join(' ; '));
-if (DIL === 'tr') fs.writeFileSync(AD, JSON.stringify(alt, null, 1) + '\n');
+if (DIL === 'tr') fs.writeFileSync(AD, JSON.stringify({ ...JSON.parse(fs.readFileSync(AD, 'utf8')), ...alt }, null, 1) + '\n');
 if (!process.env.PNGSIZ) {
   const { chromium } = createRequire(import.meta.url)('playwright');
   const b = await chromium.launch(), s = await b.newPage({ viewport: { width: 1200, height: 630 } });

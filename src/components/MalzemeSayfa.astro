@@ -7,7 +7,7 @@ import Kart from './Kart.astro';
 import { MALZEME, terimYeri } from '../data/sozluk-konu';
 import { malzemeDil } from '../data/malzeme';
 import { MALZEME_YOL, altTerimler, grupYol, terimKart, terimler, terimYol, yerAd } from '../lib/acilir';
-import { cizimYol } from '../lib/cizim';
+import { cizimKisa, cizimYol } from '../lib/cizim';
 import { PUBLIC_SITE } from '../data/site';
 import { tt, href, locale, type Lang } from '../i18n';
 interface Props { lang: Lang; grup?: string }
@@ -44,7 +44,7 @@ const yan = a ? [
     <h2>{T('Seçim ve teslim kontrolü', 'Choosing and checking on delivery')}</h2>
     <ol>{m[4].map((x) => <li>{x}</li>)}</ol>
     <p class="dt-not">{T('Buradaki değerler ön bilgi içindir. Siparişte ürünün teknik föyü ve proje şartnamesi esas alınır.', 'The figures here are for guidance. When ordering, follow the product data sheet and the project specification.')}</p>
-  </> : <div class="kk-liste">{MALZEME.alt.map((x) => <Kart h={grupYol(x.id, lang)} img={`${cizimYol(M[x.id][3][0][0], lang)}.svg`} w={800} hh={500} ad={yerAd(x, lang)} soz={M[x.id][1]} />)}</div>}
+  </> : <div class="kk-liste">{MALZEME.alt.map((x) => <Kart h={grupYol(x.id, lang)} img={`${cizimYol(M[x.id][3][0][0], lang)}.svg`} alt={cizimKisa(M[x.id][3][0][0], lang)} w={800} hh={500} ad={yerAd(x, lang)} soz={M[x.id][1]} />)}</div>}
   {a && <nav class="dt-nav" slot="son" aria-label={ana}>
     {once ? <a class="link" href={grupYol(once.id, lang)} rel="prev">← {yerAd(once, lang)}</a> : <a class="link" href={hub}>← {ana}</a>}
     {sonra ? <a class="link" href={grupYol(sonra.id, lang)} rel="next">{yerAd(sonra, lang)} →</a> : <a class="link" href={hub}>{ana} →</a>}

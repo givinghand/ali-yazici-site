@@ -53,7 +53,7 @@ const yan = [
 <Detay lang={lang} dinle title={title} description={t.tan} h1={hece(h1, lang)} lede={t.tan}
   crumbs={[[T('Sözlük', 'Glossary'), kok], yer.ust, [g, yer.h], [kisa]]}
   meta={[[T('Proje', 'Sheet'), `D-${101 + TERMS.indexOf(t)}`], [T('Tür', 'Type'), T('Terim', 'Term')], [T('Bölüm', 'Section'), g], [T('İngilizcesi', 'In Turkish'), kayit[tr ? 'en' : 'tr'][0].replace(/ \([^)]*\)$/, '')]]}
-  faq={[...t.f, ...(derin?.f || [])]} ld={ld} yan={yan} image={ciz ? `${cizimYol(id, lang)}.png` : `/og/${tr ? 'sozluk' : 'en-glossary'}.png`}>
+  faq={[...t.f, ...(derin?.f || [])]} ld={ld} yan={yan} image={ciz ? `${cizimYol(id, lang)}.png` : undefined}>
   {ciz && <Cizim id={id} lang={lang} />}
   <h2>{T('Ne işe yarar?', 'What it is for')}</h2>
   {yalin && <Fragment set:html={not('P', t.puf)} />}

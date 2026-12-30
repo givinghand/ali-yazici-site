@@ -6,18 +6,18 @@ import { terimDil } from '../data/terim/dil';
 import { genelDil } from '../data/genel/dil';
 import { postImageList } from '../data/post-images';
 import { readMins } from '../data/site';
-import { cizimYol } from './cizim';
+import { cizimKisa, cizimYol } from './cizim';
 import { HEPSI, dizin, icinde, konuAd, konuYol, metin } from './konu';
 import { adi } from './yazi';
 import { href, tt, type Lang } from '../i18n';
 
-export type KartVeri = { h: string; img: string; set?: string; w: number; hh: number; ad: string; ust?: string; soz: string; id?: string; ara?: string; araAd?: string };
+export type KartVeri = { h: string; img: string; alt: string; set?: string; w: number; hh: number; ad: string; ust?: string; soz: string; id?: string; ara?: string; araAd?: string };
 export type AcilirKonu = { id: string; ad: string; soz?: string; h?: [string, string]; baslik?: string; n: number; alt: { id: string; ad: string; h?: [string, string]; kart: KartVeri[] }[] };
 
 // ── Yazılar ──
 export const kapak = (id: string, lang: Lang) => {
   const g = postImageList(id, lang)[0];
-  return g && { img: g.url.replace('.webp', '-800.webp'), set: `${g.url.replace('.webp', '-800.webp')} 800w, ${g.url} ${g.w}w`, w: g.w, hh: g.h };
+  return g && { img: g.url.replace('.webp', '-800.webp'), set: `${g.url.replace('.webp', '-800.webp')} 800w, ${g.url} ${g.w}w`, w: g.w, hh: g.h, alt: g.alt };
 };
 export function yaziKonulari(posts: any[], lang: Lang): AcilirKonu[] {
   const T = tt(lang), gorulen = new Set<string>();
@@ -54,7 +54,7 @@ export const terimKart = (id: string, lang: Lang, ara = false): KartVeri => {
   const t = terimler(lang).get(id)!;
   // Arama, terimin Türkçe adını da tanır
   const ek = enAd.get(id) || (lang === 'tr' ? '' : terimler('tr').get(id)!.ad);
-  return { h: terimYol(id, lang), img: `${cizimYol(id, lang)}.svg`, w: 800, hh: 500, ad: t.ad, soz: t.tan, ...(ara ? { id, ara: `${t.ad} ${ek} ${t.soru} ${t.tan}`, araAd: `${t.ad} ${ek}` } : {}) };
+  return { h: terimYol(id, lang), img: `${cizimYol(id, lang)}.svg`, alt: cizimKisa(id, lang), w: 800, hh: 500, ad: t.ad, soz: t.tan, ...(ara ? { id, ara: `${t.ad} ${ek} ${t.soru} ${t.tan}`, araAd: `${t.ad} ${ek}` } : {}) };
 };
 export function sozlukKonulari(lang: Lang): AcilirKonu[] {
   const T = tt(lang);

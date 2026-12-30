@@ -50,7 +50,6 @@ const kok = href('/yapi-maliyeti', lang);
 <Detay lang={lang} variant="tool" title={m.seo} h1={m.baslik}
   description={T(`${m.tarif[0].toLocaleUpperCase('tr')}${m.tarif.slice(1)} için ${YIL} yaklaşık maliyeti KDV hariç ${tl(net)}. Kaba yapı kalemleri, karşılaştırma tablosu ve yapı denetim bedeli ayrı.`, E`${YIL} official cost basis in Türkiye for ${m.tarif}: ${tl(net)} excluding VAT. Frame items, comparison table and inspection fee shown separately.`)}
   lede={T(`${m.tarif[0].toLocaleUpperCase('tr')}${m.tarif.slice(1)} örneği. ${tl(net)} + örnek %20 KDV = ${tl(brut)}. Bu tutar mimarlık ve mühendislik hizmet bedellerinin hesap tabanıdır, uygulama bütçesi değildir.`, E`Example: ${m.tarif}. ${tl(net)} + 20% VAT (example rate) = ${tl(brut)}. This is the basis for architecture and engineering fees, not a construction budget.`)}
-  image={`/og/${T('yapi-maliyeti', 'en-building-cost')}.png`}
   crumbs={[[T('Örnek yapı hesapları', 'Worked building examples'), kok], [m.ad]]}
   meta={[[T('Proje', 'Sheet'), `C-${401 + SENARYO.indexOf(s)}`], [T('Alan', 'Area'), `${n(s.alan)} ${M2}`], [T('Grup', 'Group'), g.id], [T('Endeks', 'Index'), ayAd(SON_AY, lang)]]}
   faq={faq}

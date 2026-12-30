@@ -53,6 +53,10 @@ jobs:
         env:
           SITE_URL: https://alikyazici.com
           BASE_PATH: ''
+      # Yeni sayfaların paylaşım görseli ve yeni görsellerin gömülü künyesi
+      - name: Paylaşım görselleri ve görsel künyesi
+        if: steps.uret.outputs.changed == 'true'
+        run: node scripts/og-gorsel.mjs eksik && python3 scripts/img-meta.py
       # Bir adım durursa yazılan içerik kaybolmasın
       - name: Yazılanları sakla
         if: failure()

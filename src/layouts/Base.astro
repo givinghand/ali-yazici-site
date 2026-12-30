@@ -100,10 +100,9 @@ const araYazi = {
   hata: T('Arama şu an yüklenemedi.', 'Search could not be loaded.'),
   sayi: T('{0} sonuçtan ilk 20’si gösteriliyor.', 'Showing the first 20 of {0} results.'),
 };
-// Sayfaya özel paylaşım görseli varsa onu, yoksa İngilizce eşini, o da yoksa genel görseli kullan
-const ogAuto = `/og/${ogKey(path)}.png`;
-const ogEn = `/og/${ogKey(path.replace(/^\/(de|fr|es|ar|ru)(?=\/)/, '/en'))}.png`;
-const image = img || [ogAuto, ogEn].find((f) => fs.existsSync(`public${f}`)) || '/og.png';
+// Paylaşım görseli: sayfanın kendi görseli, yoksa üst bölümününki, o da yoksa İngilizce eşininki, en sonda genel görsel
+const ogAdaylari = (p: string) => p.split('/').map((_, i, a) => a.slice(0, a.length - i).join('/')).filter((x) => x.replace(/^\/(en|de|fr|es|ar|ru)?/, '')).map((x) => `/og/${ogKey(x)}.png`);
+const image = img || [...ogAdaylari(path), ...ogAdaylari(path.replace(/^\/(de|fr|es|ar|ru)(?=\/)/, '/en'))].find((f) => fs.existsSync(`public${f}`)) || (lang !== 'tr' && fs.existsSync(`public/og/${lang}.png`) ? `/og/${lang}.png` : '/og.png');
 ---
 <!DOCTYPE html>
 <html lang={lang} dir={info.dir} data-alt={altJson} data-kok={path === '/' ? '' : undefined} data-ui={JSON.stringify({ toc: T('İçindekiler', 'Contents'), on: T('Bu sayfada', 'On this page'), res: T('Sonuç', 'Result'), top: T('Başa dön', 'Back to top') })}>

@@ -5,7 +5,8 @@ Kaynaklar:
   public/gorseller/yazilar/*.webp   → src/data/post-images.json (alt metin) + yazının başlığı ve etiketleri
   public/gorseller/projeler/*.webp  → src/data/media.json (alt metin, sahibi, kaynak)
   public/gorseller/okullar/*.webp   → src/data/schools.ts (künye)
-  public/og/*.png, public/og.png    → derlenmiş sayfaların başlık ve açıklaması (önce `npm run build`)
+  public/og/*.png, public/og.png, public/sozluk/**.png → derlenmiş sayfaların başlık ve açıklaması (önce `npm run build`)
+  asrs, şablon önizlemesi, portre ve künyesi elle olmayan yazı görselleri → derlenmiş sayfalardaki alt metin
 Kullanım: python3 scripts/img-meta.py   (yeni görsel ya da paylaşım görseli eklendikten sonra)
 """
 import glob, html, json, os, re, struct, zlib
@@ -19,7 +20,7 @@ J = lambda *p: os.path.join(ROOT, *p)
 X = lambda s: html.escape(str(s), quote=True)
 
 
-def xmp(title=None, desc=None, subject=(), creator=None, rights=None, credit=None, web=None, marked=None):
+def xmp(title=None, desc=None, subject=(), creator=None, rights=None, credit=None, web=None, marked=None, place=None):
     def alt(tag, v):
         if not v: return ''
         if isinstance(v, str): v = {'x-default': v}
@@ -31,6 +32,7 @@ def xmp(title=None, desc=None, subject=(), creator=None, rights=None, credit=Non
     if credit: body += f'<photoshop:Credit>{X(credit)}</photoshop:Credit>'
     if web: body += f'<xmpRights:WebStatement>{X(web)}</xmpRights:WebStatement>'
     if marked is not None: body += f'<xmpRights:Marked>{"True" if marked else "False"}</xmpRights:Marked>'
+    if place: body += f'<photoshop:City>{X(place["city"])}</photoshop:City><photoshop:Country>{X(place["country"])}</photoshop:Country>'
     if creator == ME: body += f'<Iptc4xmpCore:CreatorContactInfo rdf:parseType="Resource"><Iptc4xmpCore:CiUrlWork>{SITE}/</Iptc4xmpCore:CiUrlWork></Iptc4xmpCore:CreatorContactInfo>'
     return ('<?xpacket begin="\ufeff" id="W5M0MpCehiHzreSzNTczkc9d"?>'
             '<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">'
@@ -74,6 +76,62 @@ def png_set_xmp(path, packet):
     open(path, 'wb').write(b''.join(out))
 
 
+def jpg_set_xmp(path, packet):
+    b = open(path, 'rb').read()
+    assert b[:2] == b'\xff\xd8', path
+    ns = b'http://ns.adobe.com/xap/1.0/\0'
+    out, i = [b[:2]], 2
+    while b[i] == 0xff and 0xe0 <= b[i + 1] <= 0xef:  # APPn parçaları; eski XMP atlanır
+        n = struct.unpack('>H', b[i + 2:i + 4])[0]
+        if not (b[i + 1] == 0xe1 and b[i + 4:i + 4 + len(ns)] == ns): out.append(b[i:i + 2 + n])
+        i += 2 + n
+    out.append(b'\xff\xe1' + struct.pack('>H', len(ns) + len(packet) + 2) + ns + packet)
+    open(path, 'wb').write(b''.join(out) + b[i:])
+
+
+SET = {'.webp': webp_set_xmp, '.png': png_set_xmp, '.jpg': jpg_set_xmp}
+DILLER = ('tr', 'en', 'de', 'fr', 'es', 'ar', 'ru')
+SITE_KLASOR = ('gorseller/asrs/', 'gorseller/yazilar/', 'gorseller/kisi/', 'sablonlar/onizleme/')  # sitenin kendi görselleri
+
+
+def sayfalardan(yazilmis):
+    """Elle künyesi olmayan görseller: derlenmiş sayfalardaki alt metinler ve sayfa adresi."""
+    alts, urls = {}, {}
+    for h in sorted(glob.glob(J('dist', '**', 'index.html'), recursive=True)):
+        t = open(h, encoding='utf8').read()
+        if re.search(r'http-equiv="refresh"|name="robots" content="[^"]*noindex', t): continue
+        lang = re.search(r'<html lang="([a-z]{2})"', t)
+        can = re.search(r'<link rel="canonical" href="([^"]+)"', t)
+        if not lang or not can: continue
+        for tag in re.findall(r'<img\b[^>]*>', t):
+            src = re.search(r'\ssrc="/([^"?]+)"', tag)
+            alt = re.search(r'\salt="([^"]+)"', tag)
+            if not src or not alt or not src.group(1).startswith(SITE_KLASOR): continue
+            alts.setdefault(src.group(1), {}).setdefault(lang.group(1), html.unescape(alt.group(1)))
+            urls.setdefault(src.group(1), {}).setdefault(lang.group(1), html.unescape(can.group(1)))
+    # Paylaşım için ayrı duran JPG portre (yapısal veride kişi görseli)
+    ad = {d: 'Ali Kasım Yazıcı' for d in ('tr', 'en')}
+    alts['gorseller/kisi/ali-kasim-yazici.jpg'] = ad
+    urls['gorseller/kisi/ali-kasim-yazici.jpg'] = {'tr': SITE + '/hakkimda/', 'en': SITE + '/en/about/'}
+    n = 0
+    for rel, a in alts.items():
+        u = urls[rel]
+        sira = [d for d in DILLER if d in a]
+        ana = 'tr' if 'tr' in a else sira[0]
+        nm = {'x-default': a[ana], **{d: a[d] for d in sira}}
+        p = xmp(title=nm, desc=nm, creator=ME, rights=f'© {YEAR} {ME}' if '/kisi/' in rel else None, web=u.get(ana),
+                subject=['inşaat', 'construction'])
+        govde, ext = os.path.splitext(rel)
+        govde = re.sub(r'-(800|900)$', '', govde)
+        # Şablonun genel önizlemesi (…-yakin yanındaki eksiz dosya) aynı açıklamayı alır
+        adlar = [govde + suf + ext for suf in ('', '-800', '-900')] + ([govde[:-6] + ext] if govde.endswith('-yakin') else [])
+        for yol in adlar:
+            f = J('public', yol)
+            if os.path.exists(f) and f not in yazilmis and ext in SET:
+                SET[ext](f, p); yazilmis.add(f); n += 1
+    return n
+
+
 def front(md):
     s = open(md, encoding='utf8').read()
     t = re.search(r'^title:\s*["\']?(.+?)["\']?\s*$', s, re.M)
@@ -84,6 +142,7 @@ def front(md):
 
 def main():
     n = 0
+    yazilmis = set()
     # Yazı fotoğrafları
     posts = json.load(open(J('src/data/post-images.json'), encoding='utf8'))
     for slug, imgs in posts.items():
@@ -96,7 +155,7 @@ def main():
                     subject=tags, web=f'{SITE}/yazilar/{slug}/')
             for suf in ('', '-800'):
                 f = J('public/gorseller/yazilar', im['f'] + suf + '.webp')
-                if os.path.exists(f): webp_set_xmp(f, p); n += 1
+                if os.path.exists(f): webp_set_xmp(f, p); yazilmis.add(f); n += 1
     # Proje görselleri
     media = json.load(open(J('src/data/media.json'), encoding='utf8'))
     for key, m in media.items():
@@ -104,19 +163,20 @@ def main():
         rights = f"{m['license']} · {author}" if m.get('license') else f'© {author}'
         p = xmp(title={'x-default': a.get('tr', ''), 'tr-TR': a.get('tr', ''), 'en-GB': a.get('en', '')},
                 desc={'x-default': (m.get('caption') or a).get('tr', ''), 'tr-TR': (m.get('caption') or a).get('tr', ''), 'en-GB': (m.get('caption') or a).get('en', '')},
-                creator=author or None, rights=rights, credit=author or None, web=m.get('source') or None, marked=not m.get('license'))
-        for f in glob.glob(J('public/gorseller/projeler', key + '-*.webp')): webp_set_xmp(f, p); n += 1
+                creator=author or None, rights=rights, credit=author or None, web=m.get('source') or None, marked=not m.get('license'), place=m.get('place'))
+        for f in glob.glob(J('public/gorseller/projeler', key + '-*.webp')): webp_set_xmp(f, p); yazilmis.add(f); n += 1
     # Okul fotoğrafları
     s = open(J('src/data/schools.ts'), encoding='utf8').read()
     for ntr, nen, photo, credit in re.findall(r"names: \['([^']+)'(?:, '([^']+)')?\].*?photo: '([^']+)'.*?credit: \{ tr: '[^']*', en: '([^']+)'", s, re.S):
         nm = {'x-default': ntr, 'tr-TR': ntr, 'en-GB': nen or ntr}
         p = xmp(title=nm, desc=nm, rights=credit, credit=credit, marked=False)
-        for f in glob.glob(J('public/gorseller/okullar', photo + '-*.webp')): webp_set_xmp(f, p); n += 1
+        for f in glob.glob(J('public/gorseller/okullar', photo + '-*.webp')): webp_set_xmp(f, p); yazilmis.add(f); n += 1
     # Paylaşım görselleri: derlenmiş sayfadaki og:image → sayfa başlığı ve açıklaması
     pages = {}
-    for h in glob.glob(J('dist', '**', 'index.html'), recursive=True):
+    # Malzeme grubu sayfaları sona: aynı çizimi terimin kendi sayfası adlandırır
+    for h in sorted(glob.glob(J('dist', '**', 'index.html'), recursive=True), key=lambda x: ('yapi-malzemeleri' in x or 'building-materials' in x, x)):
         t = open(h, encoding='utf8').read(60000)
-        img = re.search(r'<meta property="og:image" content="[^"]*?(/og[^"]*\.png)"', t)
+        img = re.search(r'<meta property="og:image" content="(?:https://alikyazici\.com)?(/(?:og|sozluk)[^"]*\.png)"', t)
         if not img or img.group(1) in pages: continue
         tit = re.search(r'<meta property="og:title" content="([^"]*)"', t)
         des = re.search(r'<meta property="og:description" content="([^"]*)"', t)
@@ -128,6 +188,7 @@ def main():
         png_set_xmp(f, xmp(title=tit, desc=des, creator=ME, rights=f'© {YEAR} {ME}', credit=ME, web=url, marked=True,
                            subject=['Ali K. Yazıcı', 'inşaat mühendisi', 'civil engineer']))
         n += 1
+    n += sayfalardan(yazilmis)
     print('img-meta:', n, 'dosya')
 
 

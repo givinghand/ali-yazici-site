@@ -35,7 +35,12 @@ export function yaziKonulari(posts: any[], lang: Lang): AcilirKonu[] {
     id: x.k.id, ad: x.ad, soz: x.soz, h: [x.h, sayfa] as [string, string], n: x.n,
     alt: x.alt.map((a) => ({ id: a.id, ad: a.ad, kart: posts.filter((p) => icinde(p.id, `${x.k.id}/${a.id}`)).map(kart) })),
   }));
-  return [...konu, sablonKonu(lang)];
+  // Gündem en başta durur; "gündem" etiketli her yazı kendiliğinden buraya düşer. Kartlar konulardan sonra üretilir ki arama sonucunda yazı bir kez çıksın
+  const haber = posts.filter((p) => p.data.tags.includes('gündem'));
+  const gundem: AcilirKonu = { id: 'gundem', ad: T('Gündem', 'News'), n: haber.length,
+    soz: T('İnşaatı ilgilendiren duyurular, resmî veriler ve sahadaki gelişmeler; rakamları kaynağıyla ve kıyaslamalı.', 'Announcements, official data and site developments that matter to construction, with sources and comparisons.'),
+    h: [href('/gundem', lang), sayfa], alt: [{ id: 'son', ad: T('Son haberler', 'Latest news'), kart: haber.map(kart) }] };
+  return [...(haber.length ? [gundem] : []), ...konu, sablonKonu(lang)];
 }
 // Excel şablonları yazılar sayfasında 3. başlıktır; adresleri /sablonlar altında kalır
 function sablonKonu(lang: Lang): AcilirKonu {

@@ -5,7 +5,7 @@ name: Seslendirme
 on:
   push:
     branches: [main]
-    paths: ['src/content/**', 'src/data/**', 'src/components/Detay.astro', 'src/components/Sablon.astro', 'src/components/Term.astro', 'src/components/GenelTerim.astro', 'src/components/Listen.astro', 'src/scripts/listen.ts', 'src/lib/seslendir.js', 'scripts/ses/**', '.github/workflows/ses.yml']
+    paths: ['src/content/**', 'src/data/**', 'src/components/Detay.astro', 'src/components/Sablon.astro', 'src/components/Term.astro', 'src/components/GenelTerim.astro', 'src/components/KisaTerim.astro', 'src/components/Listen.astro', 'src/scripts/listen.ts', 'src/lib/seslendir.js', 'scripts/ses/**', '.github/workflows/ses.yml']
   workflow_dispatch:
   # Haftalık otomatik yazı, sözlük ve SEO güncellemeleri "push" tetiklemez; bitince buradan başlar
   workflow_run:

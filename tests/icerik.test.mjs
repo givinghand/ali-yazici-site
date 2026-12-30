@@ -146,3 +146,24 @@ test('sözlük: her terimin konusu ve 7 dilde çizimi var; malzeme gruplarının
   for (const id of Object.values(KISA.cizim).flat()) assert.ok(hepsi.includes(id), `cizim-terim.txt: ${id}`);
   assert.equal(new Set(Object.values(TERIM_EN)).size, hepsi.length, 'yinelenen İngilizce adres');
 });
+
+test('kısa maddelerin ayrıntılı metni 7 dilde eksiksiz', () => {
+  const dir = new URL('../src/data/kisa-zengin/', import.meta.url);
+  const ids = new Set(JSON.parse(readFileSync(new URL('../src/data/terim-kisa.json', import.meta.url))).terimler.map((t) => t.id));
+  const gorulen = new Map();
+  for (const f of readdirSync(dir)) {
+    for (const blok of readFileSync(new URL(f, dir), 'utf8').split(/^@/m).filter((x) => x.trim())) {
+      const [id, ...satir] = blok.trim().split('\n');
+      assert.ok(ids.has(id), `${f}: bilinmeyen madde ${id}`);
+      assert.ok(!gorulen.has(id), `${id} 2 kez yazılmış`);
+      const diller = {};
+      let d;
+      for (const s of satir.map((x) => x.trim()).filter(Boolean)) {
+        if (/^[a-z]{2}$/.test(s)) diller[(d = s)] = '';
+        else diller[d] += s[0];
+      }
+      for (const dil of ['tr', 'en', 'de', 'fr', 'es', 'ar', 'ru']) assert.equal(diller[dil], 'UNNNHOTQQS', `${id} ${dil}`);
+      gorulen.set(id, true);
+    }
+  }
+});

@@ -21,7 +21,7 @@ type Chunk = { t: string; b: number; c: number; s?: number; e?: number }; // met
 const ozet = (t: string) => { let h = 0x811c9dc5; for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 0x01000193); return (h >>> 0).toString(36) + '.' + t.length; };
 
 const BLOCKS = 'h1,h2,h3,h4,h5,p,summary,li,blockquote,dt,dd,table,.kn,.tbl-cap';
-const SKIP = 'figure,pre,nav,.ptoc,.chips,[aria-hidden="true"],.listen,.kicker';
+const SKIP = 'figure,pre,nav,.ptoc,.chips,[aria-hidden="true"],.listen,.kicker,.czt';
 const RATES = [1, 1.25, 1.5, 1.75, 2, 0.8];
 
 const metin = (el: HTMLElement) => {

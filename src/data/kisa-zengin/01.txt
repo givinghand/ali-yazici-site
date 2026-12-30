@@ -1,0 +1,624 @@
+@asmolen-dolgu-blogu
+tr
+U Asmolen döşemede dişlerin arasına dizilen bloklar, hem kalıp görevi görür hem de düz bir tavan elde edilmesini sağlar. Gazbeton, bims, briket ya da köpük (EPS) olabilirler. Hafif blok döşemenin ölü yükünü azaltır, ama yangın ve ses davranışı malzemeye göre değişir.
+N Projeden blok yüksekliğini ve diş aralığını kontrol edin.
+N Blokları kalıbın üstüne diş yerleri boş kalacak şekilde çizgiyle dizin.
+N Dökümden önce kırık ve kaymış blokları değiştirin, boşlukları kapatın.
+H Blokların üstünde yığılı malzeme bırakmak ve el arabasını doğrudan bloğun üstünden geçirmek. Blok kırılır, beton boşluğa dolar.
+O Keşifte blok adedini döşeme alanından diş ve kirişleri düşerek hesaplayın; fire payını ayrı satırda gösterin.
+T Blok yerleşim planını kalıptan önce çizin. Yarım blok sayısı azalır, kesim firesi ve işçilik düşer.
+Q Asmolen bloğu yük taşır mı? | Hayır. Yükü dişler ve üstteki tabla betonu taşır; blok yalnız boşluğu doldurur.
+Q Köpük blok mu, briket mi? | Köpük çok daha hafiftir; sıva tutunması, yangın ve ses istekleri ise ayrıca çözülmelidir.
+S Yumurta kolisindeki karton gibi: asıl işi taşımak değil, boşluğu düzenli tutmaktır.
+en
+U In a ribbed slab the blocks laid between the ribs act as permanent formwork and give a flat ceiling. They may be aerated concrete, pumice, concrete block or expanded polystyrene. A light block reduces the dead load, but fire and sound behaviour depend on the material.
+N Check block height and rib spacing on the drawing.
+N Lay the blocks in line on the formwork, leaving the rib zones clear.
+N Before pouring, replace broken or shifted blocks and close the gaps.
+H Stacking materials on the blocks or wheeling a barrow straight over them. The block breaks and concrete fills the void.
+O In the take-off, count blocks from the slab area after deducting ribs and beams, and show waste on a separate line.
+T Draw a block layout before the formwork. Fewer half blocks means less cutting waste and labour.
+Q Does the filler block carry load? | No. The ribs and the topping carry it; the block only fills the space.
+Q Polystyrene or concrete block? | Polystyrene is much lighter, but plaster bond, fire and sound requirements need separate solutions.
+S Like the card in an egg box: its job is not to carry, but to keep the spaces in order.
+de
+U Bei der Rippendecke dienen die Steine zwischen den Rippen als verlorene Schalung und ergeben eine ebene Untersicht. Sie bestehen aus Porenbeton, Bims, Beton oder Polystyrol. Leichte Steine senken das Eigengewicht, Brand- und Schallschutz hängen jedoch vom Material ab.
+N Steinhöhe und Rippenabstand im Plan prüfen.
+N Steine fluchtgerecht auf die Schalung legen und die Rippenbereiche frei lassen.
+N Vor dem Betonieren gebrochene oder verrutschte Steine tauschen und Fugen schließen.
+H Material auf den Steinen lagern oder mit der Schubkarre direkt darüberfahren. Der Stein bricht und der Beton läuft hinein.
+O Die Stückzahl aus der Deckenfläche ohne Rippen und Unterzüge ermitteln und den Verschnitt getrennt ausweisen.
+T Vor der Schalung einen Verlegeplan zeichnen. Weniger halbe Steine bedeuten weniger Verschnitt und Arbeit.
+Q Trägt der Füllstein mit? | Nein. Rippen und Aufbeton tragen; der Stein füllt nur den Raum.
+Q Polystyrol oder Betonstein? | Polystyrol ist viel leichter, Putzhaftung, Brand- und Schallschutz müssen aber gesondert gelöst werden.
+S Wie der Karton im Eierfach: Er soll nicht tragen, sondern die Zwischenräume ordnen.
+fr
+U Dans un plancher nervuré, les entrevous posés entre les nervures servent de coffrage perdu et donnent un plafond plan. Ils sont en béton cellulaire, en ponce, en béton ou en polystyrène. Un entrevous léger réduit le poids propre, mais la tenue au feu et au bruit dépend du matériau.
+N Vérifiez sur le plan la hauteur des entrevous et l’entraxe des nervures.
+N Posez-les alignés sur le coffrage en laissant libres les nervures.
+N Avant le coulage, remplacez les blocs cassés ou déplacés et fermez les vides.
+H Stocker du matériel sur les entrevous ou rouler la brouette directement dessus. Le bloc casse et le béton remplit le vide.
+O Au métré, comptez les blocs sur la surface du plancher sans les nervures ni les poutres, avec les pertes sur une ligne à part.
+T Dessinez un plan de pose avant le coffrage. Moins de demi-blocs, moins de découpes et de main-d’œuvre.
+Q L’entrevous est-il porteur ? | Non. Les nervures et la dalle de compression portent ; le bloc remplit seulement le vide.
+Q Polystyrène ou béton ? | Le polystyrène est bien plus léger, mais l’accroche de l’enduit, le feu et le bruit se traitent à part.
+S Comme le carton d’une boîte d’œufs : il ne porte pas, il garde les espaces réguliers.
+es
+U En un forjado nervado, las bovedillas colocadas entre nervios sirven de encofrado perdido y dejan un techo plano. Pueden ser de hormigón celular, piedra pómez, hormigón o poliestireno. Una bovedilla ligera reduce el peso propio, pero el comportamiento al fuego y al ruido depende del material.
+N Compruebe en el plano la altura de la bovedilla y la separación de nervios.
+N Colóquelas alineadas sobre el encofrado dejando libres los nervios.
+N Antes de hormigonar, cambie las piezas rotas o movidas y cierre los huecos.
+H Acopiar material sobre las bovedillas o pasar la carretilla directamente por encima. La pieza se rompe y el hormigón llena el hueco.
+O En la medición, cuente las piezas sobre la superficie del forjado descontando nervios y vigas, con las mermas en línea aparte.
+T Dibuje un plano de colocación antes de encofrar. Menos medias piezas significa menos cortes y mano de obra.
+Q ¿La bovedilla soporta carga? | No. Cargan los nervios y la capa de compresión; la pieza solo rellena.
+Q ¿Poliestireno o bloque de hormigón? | El poliestireno pesa mucho menos, pero la adherencia del yeso, el fuego y el ruido se resuelven aparte.
+S Como el cartón de una huevera: no está para cargar, sino para ordenar los huecos.
+ar
+U في السقف الهوردي تُرص الكتل بين الأعصاب فتعمل قالبًا دائمًا وتعطي سقفًا مستويًا. قد تكون من الخرسانة الخلوية أو الخفاف أو الخرسانة أو البوليسترين. الكتلة الخفيفة تقلل الحمل الميت، لكن مقاومة الحريق والصوت تعتمد على المادة.
+N تحقق من ارتفاع الطوب والمسافة بين الأعصاب في المخطط.
+N رص الطوب على القالب بخطوط مستقيمة مع ترك أماكن الأعصاب فارغة.
+N قبل الصب استبدل المكسور والمنزاح وأغلق الفتحات.
+H تكديس المواد فوق الطوب أو دفع العربة فوقه مباشرة. ينكسر الطوب وتملأ الخرسانة الفراغ.
+O في الحصر احسب عدد الطوب من مساحة السقف بعد خصم الأعصاب والجسور، واذكر الهالك في بند منفصل.
+T ارسم مخطط توزيع الطوب قبل القالب. قلة أنصاف الطوب تعني هالكًا وعمالة أقل.
+Q هل يحمل طوب الهوردي أحمالًا؟ | لا. تحمل الأعصاب وطبقة الضغط، والطوب يملأ الفراغ فقط.
+Q بوليسترين أم طوب خرساني؟ | البوليسترين أخف بكثير، لكن التصاق اللياسة والحريق والصوت تُعالج على حدة.
+S مثل كرتون علبة البيض: وظيفته ليست الحمل بل ترتيب الفراغات.
+ru
+U В ребристом перекрытии вкладыши между рёбрами служат несъёмной опалубкой и дают ровный потолок. Они бывают из газобетона, пемзы, бетона или пенополистирола. Лёгкий блок снижает собственный вес, но огнестойкость и звукоизоляция зависят от материала.
+N Проверьте по чертежу высоту блока и шаг рёбер.
+N Разложите блоки по линии на опалубке, оставив места рёбер свободными.
+N Перед бетонированием замените разбитые и сдвинутые блоки и закройте щели.
+H Складывать материалы на блоки или возить тачку прямо по ним. Блок ломается, и бетон заполняет пустоту.
+O В ведомости считайте блоки по площади перекрытия за вычетом рёбер и балок, отходы укажите отдельной строкой.
+T До опалубки начертите раскладку блоков. Меньше половинок — меньше отходов и труда.
+Q Несёт ли вкладыш нагрузку? | Нет. Несут рёбра и верхняя плита, блок только заполняет пространство.
+Q Пенополистирол или бетонный блок? | Пенополистирол гораздо легче, но сцепление штукатурки, огонь и шум решаются отдельно.
+S Как картон в коробке для яиц: он не несёт, а держит промежутки в порядке.
+@doseme-disi
+tr
+U Döşeme dişleri, sık aralıkla dizilmiş küçük kirişlerdir. Yükü kendi aralarında paylaşır ve ana kirişlere aktarır. Böylece aynı açıklık, dolu plağa göre daha az betonla geçilir. Açıklık büyüdüğünde dişlere dik enine diş konarak yükün yana dağılması sağlanır.
+N Diş genişliğini, yüksekliğini ve aralığını projeden okuyun.
+N Diş donatısını paspayı takozlarının üstüne oturtun, ek yerlerini projedeki bölgede yapın.
+N Dökümde dişlerin dibine kadar vibratör uygulayın.
+H Dar dişte vibratörü atlamak. Kalıp sökülünce alt yüzde boşluk ve açıkta donatı görülür.
+O Diş donatısını imalat listesinde açıklıklara göre gruplayın; aynı boydaki çubuklar kesim firesini azaltır.
+T Diş aralığını ve blok ölçüsünü tasarım aşamasında standart ölçülere getirin. Özel kesim blok ve kalıp işçiliği ortadan kalkar.
+Q Diş ile kiriş farkı nedir? | Diş dar ve sık dizilmiş küçük bir kiriştir; ana kiriş ise dişlerin yükünü toplayıp kolona verir.
+Q Enine diş ne işe yarar? | Tek bir dişe gelen yükü komşu dişlere de dağıtır.
+S Bir bankta tek tahta yerine yan yana dizilmiş çıtalar gibi: her biri ince, birlikte taşır.
+en
+U Slab ribs are small beams spaced closely together. They share the load among themselves and pass it to the main beams, so the same span needs less concrete than a solid slab. On longer spans a transverse rib is added to spread load sideways.
+N Read rib width, depth and spacing from the drawing.
+N Seat the rib bars on cover spacers and lap them only where the design allows.
+N Vibrate right to the bottom of each rib during the pour.
+H Skipping vibration in narrow ribs. When the formwork is struck you see voids and exposed bars underneath.
+O Group rib bars by span in the bar schedule; equal lengths reduce cutting waste.
+T Fix rib spacing and block size to standard dimensions at design stage. Special cut blocks and extra formwork labour disappear.
+Q How does a rib differ from a beam? | A rib is a narrow, closely spaced small beam; the main beam collects the ribs’ load and takes it to the column.
+Q What does a transverse rib do? | It shares a load on one rib with its neighbours.
+S Like the slats of a bench instead of one thick plank: each is thin, together they carry.
+de
+U Deckenrippen sind eng stehende kleine Balken. Sie verteilen die Last untereinander und geben sie an die Unterzüge ab, so braucht dieselbe Spannweite weniger Beton als eine Vollplatte. Bei größeren Spannweiten verteilt eine Querrippe die Last seitlich.
+N Rippenbreite, -höhe und -abstand aus dem Plan entnehmen.
+N Rippenbewehrung auf Abstandhalter setzen und nur in den geplanten Bereichen stoßen.
+N Beim Betonieren jede Rippe bis zum Grund verdichten.
+H In schmalen Rippen das Rütteln auslassen. Nach dem Ausschalen zeigen sich unten Kiesnester und freie Stäbe.
+O Die Rippenstäbe in der Biegeliste nach Spannweiten gruppieren; gleiche Längen verringern den Verschnitt.
+T Rippenabstand und Steinmaß schon im Entwurf auf Standardmaße festlegen. Sonderzuschnitte und Zusatzschalung entfallen.
+Q Was unterscheidet Rippe und Balken? | Die Rippe ist schmal und eng gereiht; der Unterzug sammelt ihre Last und gibt sie an die Stütze.
+Q Wozu dient die Querrippe? | Sie verteilt die Last einer Rippe auf die Nachbarrippen.
+S Wie die Latten einer Bank statt einer dicken Bohle: jede ist dünn, zusammen tragen sie.
+fr
+U Les nervures sont de petites poutres rapprochées. Elles se partagent la charge et la transmettent aux poutres principales : la même portée demande moins de béton qu’une dalle pleine. Sur les grandes portées, une nervure transversale répartit la charge latéralement.
+N Relevez sur le plan la largeur, la hauteur et l’entraxe des nervures.
+N Posez les armatures sur des cales et ne les recouvrez que dans les zones prévues.
+N Vibrez jusqu’au fond de chaque nervure pendant le coulage.
+H Oublier la vibration dans les nervures étroites. Au décoffrage apparaissent des nids de cailloux et des aciers nus.
+O Groupez les aciers de nervure par portée dans la nomenclature ; des longueurs égales réduisent les chutes.
+T Fixez dès l’étude un entraxe et un bloc aux dimensions standard. Les découpes spéciales et le coffrage en plus disparaissent.
+Q Quelle différence entre nervure et poutre ? | La nervure est étroite et répétée ; la poutre principale recueille sa charge et la porte au poteau.
+Q À quoi sert la nervure transversale ? | Elle partage la charge d’une nervure avec ses voisines.
+S Comme les lattes d’un banc au lieu d’un seul madrier : chacune est mince, ensemble elles portent.
+es
+U Los nervios son pequeñas vigas muy próximas. Se reparten la carga y la llevan a las vigas principales, de modo que la misma luz necesita menos hormigón que una losa maciza. En luces grandes, un nervio transversal reparte la carga hacia los lados.
+N Lea en el plano el ancho, el canto y la separación de los nervios.
+N Apoye las armaduras en separadores y solape solo donde lo indique el proyecto.
+N Vibre hasta el fondo de cada nervio al hormigonar.
+H Saltarse el vibrado en nervios estrechos. Al desencofrar aparecen coqueras y barras a la vista.
+O Agrupe las barras de nervio por luces en el despiece; las longitudes iguales reducen recortes.
+T Fije desde el diseño una separación y una bovedilla de medidas estándar. Desaparecen los cortes especiales y el encofrado extra.
+Q ¿Qué diferencia un nervio de una viga? | El nervio es estrecho y repetido; la viga principal recoge su carga y la lleva al pilar.
+Q ¿Para qué sirve el nervio transversal? | Reparte la carga de un nervio entre los vecinos.
+S Como los listones de un banco en vez de un tablón: cada uno es fino, juntos aguantan.
+ar
+U أعصاب السقف جسور صغيرة متقاربة. تتقاسم الحمل وتنقله إلى الجسور الرئيسية، فيحتاج البحر نفسه خرسانة أقل من البلاطة المصمتة. وفي البحور الكبيرة يُضاف عصب عرضي يوزع الحمل جانبيًا.
+N اقرأ عرض العصب وارتفاعه والمسافة بين الأعصاب من المخطط.
+N ضع حديد العصب على كراسي الغطاء الخرساني ولا تصل القضبان إلا في المناطق المسموحة.
+N اهزز كل عصب حتى القاع أثناء الصب.
+H إهمال الهزاز في الأعصاب الضيقة. عند فك القالب تظهر تعشيشات وحديد مكشوف في الأسفل.
+O اجمع حديد الأعصاب في جدول التفريد حسب البحور؛ الأطوال المتساوية تقلل الهالك.
+T ثبّت مسافة الأعصاب ومقاس الطوب على قياسات قياسية منذ التصميم. تختفي القصّات الخاصة وأعمال القالب الإضافية.
+Q ما الفرق بين العصب والجسر؟ | العصب ضيق ومتكرر، والجسر الرئيسي يجمع أحمال الأعصاب وينقلها إلى العمود.
+Q ما فائدة العصب العرضي؟ | يوزع الحمل الواقع على عصب واحد على الأعصاب المجاورة.
+S مثل شرائح المقعد الخشبي بدل لوح واحد سميك: كل واحدة رفيعة ومعًا تحمل.
+ru
+U Рёбра перекрытия — это часто расположенные маленькие балки. Они распределяют нагрузку между собой и передают её на главные балки, поэтому тот же пролёт требует меньше бетона, чем сплошная плита. При больших пролётах поперечное ребро распределяет нагрузку вбок.
+N Прочитайте по чертежу ширину, высоту и шаг рёбер.
+N Уложите арматуру рёбер на фиксаторы и стыкуйте только в разрешённых зонах.
+N При бетонировании провибрируйте каждое ребро до дна.
+H Не вибрировать узкие рёбра. После распалубки снизу видны раковины и открытые стержни.
+O В спецификации сгруппируйте стержни рёбер по пролётам: одинаковые длины уменьшают отходы.
+T На стадии проекта приведите шаг рёбер и блок к стандартным размерам. Не будет специальной резки и лишней опалубки.
+Q Чем ребро отличается от балки? | Ребро узкое и повторяется часто; главная балка собирает нагрузку рёбер и передаёт на колонну.
+Q Зачем поперечное ребро? | Оно делит нагрузку одного ребра с соседними.
+S Как рейки скамейки вместо одной толстой доски: каждая тонкая, вместе держат.
+@tabla-betonu
+tr
+U Tabla betonu, dişlerle aynı anda ve tek seferde dökülen ince plaktır. Üzerine gelen yükü dişlere dağıtır, döşemenin deprem anında tek parça gibi davranmasına yardım eder. İçine dağıtma donatısı konur; tesisat boruları bu ince tabakayı zayıflatmayacak şekilde planlanmalıdır.
+N Dökümden önce mastar kotlarını ve tabla kalınlığını işaretleyin.
+N Dağıtma donatısını takozla yükseltin, borunun altında kalmasını önleyin.
+N Dişlerle birlikte, ara vermeden dökün ve yüzeyi mastarlayın.
+H Elektrik borularını tabla içinde üst üste geçirmek. Beton o noktada çok incelir ve çatlar.
+O Beton metrajında tabla, diş ve kirişi ayrı satır yazın; döküm sonrası sapmanın nereden geldiği görülür.
+T Kalınlığı lazer kotuyla denetleyin. Her 1 cm fazlalık, 100 m² döşemede 1 m³ fazla beton demektir.
+Q Tabla betonu sonradan dökülebilir mi? | Projede aksi yazmadıkça dişlerle birlikte dökülür; ayrı dökülürse birlikte çalışma zayıflar.
+Q Tesisat tablanın içinden geçer mi? | Geçebilir, ama güzergâh statik mühendisiyle belirlenmeli ve borular üst üste bindirilmemelidir.
+S Pastanın üstündeki krema tabakası gibi: ince ama parçaları bir arada tutar, kalınlığı her yerde aynı olmalıdır.
+en
+U The topping is the thin plate cast in one go with the ribs. It spreads loads to the ribs and helps the floor act as one piece in an earthquake. It holds distribution mesh, and service conduits must be planned so they do not weaken this thin layer.
+N Mark screed levels and topping thickness before the pour.
+N Lift the mesh on spacers and keep it above the conduits.
+N Pour together with the ribs without a break and level the surface.
+H Crossing electrical conduits on top of each other inside the topping. The concrete gets very thin there and cracks.
+O Show topping, ribs and beams as separate lines in the concrete take-off, so you can see where an overrun comes from.
+T Control the thickness with a laser level. Each extra 1 cm means 1 m³ more concrete on 100 m² of floor.
+Q Can the topping be poured later? | Unless the design says otherwise it is cast with the ribs; a separate pour weakens the joint action.
+Q Can services run in the topping? | Yes, but the route should be agreed with the structural engineer and conduits must not stack.
+S Like the icing on a cake: thin, but it holds the pieces together and should be even everywhere.
+de
+U Der Aufbeton ist die dünne Platte, die in einem Guss mit den Rippen betoniert wird. Er verteilt Lasten auf die Rippen und lässt die Decke bei Erdbeben als Scheibe wirken. Er enthält eine Verteilerbewehrung; Leerrohre dürfen diese dünne Schicht nicht schwächen.
+N Vor dem Betonieren Höhenmarken und Aufbetondicke festlegen.
+N Die Matte auf Abstandhalter heben, sodass sie über den Rohren liegt.
+N Ohne Unterbrechung mit den Rippen betonieren und abziehen.
+H Elektrorohre im Aufbeton übereinander kreuzen. Dort bleibt kaum Beton und es reißt.
+O In der Betonmenge Aufbeton, Rippen und Balken getrennt führen, dann sieht man, woher Mehrverbrauch kommt.
+T Die Dicke mit dem Laser kontrollieren. Jeder zusätzliche 1 cm bedeutet auf 100 m² 1 m³ mehr Beton.
+Q Kann der Aufbeton später kommen? | Ohne andere Planangabe wird er mit den Rippen betoniert; getrennt wirkt der Querschnitt schlechter zusammen.
+Q Dürfen Leitungen hinein? | Ja, mit abgestimmter Trasse und ohne Rohrkreuzungen übereinander.
+S Wie die Glasur auf dem Kuchen: dünn, hält aber alles zusammen und soll überall gleich dick sein.
+fr
+U La dalle de compression est la plaque mince coulée en une fois avec les nervures. Elle répartit les charges et fait travailler le plancher d’un seul tenant en cas de séisme. Elle contient un treillis, et les gaines ne doivent pas affaiblir cette couche mince.
+N Repérez les niveaux et l’épaisseur avant le coulage.
+N Surélevez le treillis sur des cales, au-dessus des gaines.
+N Coulez avec les nervures sans arrêt et réglez la surface.
+H Croiser des gaines électriques l’une sur l’autre dans la dalle. Le béton y devient très mince et fissure.
+O Au métré du béton, séparez dalle, nervures et poutres pour voir d’où vient un dépassement.
+T Contrôlez l’épaisseur au laser. Chaque centimètre en trop représente 1 m³ de béton sur 100 m².
+Q Peut-on couler la dalle plus tard ? | Sauf indication du projet, elle est coulée avec les nervures ; en deux fois, l’ensemble travaille moins bien.
+Q Peut-on y passer des réseaux ? | Oui, avec un tracé validé par l’ingénieur et sans superposer les gaines.
+S Comme le glaçage d’un gâteau : mince, il tient l’ensemble et doit être régulier partout.
+es
+U La capa de compresión es la losa fina que se hormigona de una vez con los nervios. Reparte las cargas y ayuda a que el forjado trabaje como una sola pieza en un sismo. Lleva mallazo, y los tubos de instalaciones no deben debilitarla.
+N Marque niveles y espesor antes de hormigonar.
+N Levante el mallazo sobre separadores, por encima de los tubos.
+N Hormigone junto con los nervios sin parar y nivele la superficie.
+H Cruzar tubos eléctricos unos sobre otros dentro de la capa. Allí queda muy poco hormigón y fisura.
+O En la medición separe capa, nervios y vigas; así se ve de dónde viene un exceso.
+T Controle el espesor con láser. Cada centímetro de más supone 1 m³ de hormigón en 100 m².
+Q ¿Se puede hormigonar después? | Salvo que el proyecto diga otra cosa, va con los nervios; por separado colaboran peor.
+Q ¿Pueden pasar instalaciones? | Sí, con un trazado acordado con el calculista y sin apilar tubos.
+S Como la cobertura de una tarta: fina, pero mantiene todo unido y debe ser igual en todas partes.
+ar
+U طبقة الضغط بلاطة رقيقة تُصب دفعة واحدة مع الأعصاب. توزع الأحمال على الأعصاب وتساعد السقف على العمل كقطعة واحدة عند الزلزال. تحتوي على شبك توزيع، ويجب ألا تُضعفها مواسير الخدمات.
+N حدد مناسيب القدة وسماكة الطبقة قبل الصب.
+N ارفع الشبك على كراسٍ فوق المواسير.
+N صب مع الأعصاب دون توقف وسوِّ السطح.
+H تمرير مواسير الكهرباء فوق بعضها داخل الطبقة. تصبح الخرسانة رقيقة جدًا هناك وتتشقق.
+O في حصر الخرسانة اذكر الطبقة والأعصاب والجسور في بنود منفصلة لتعرف مصدر الزيادة.
+T راقب السماكة بميزان الليزر. كل 1 سم زيادة يعني 1 م³ إضافيًا في كل 100 م².
+Q هل تُصب الطبقة لاحقًا؟ | ما لم يذكر المشروع غير ذلك تُصب مع الأعصاب؛ الصب المنفصل يضعف العمل المشترك.
+Q هل تمر الخدمات داخلها؟ | نعم، بمسار يتفق عليه مع المهندس الإنشائي ودون تراكب المواسير.
+S مثل طبقة الكريمة على الكعكة: رقيقة لكنها تجمع القطع ويجب أن تكون متساوية.
+ru
+U Верхняя плита — тонкий слой, который бетонируют за один раз вместе с рёбрами. Она распределяет нагрузки и помогает перекрытию работать как единое целое при землетрясении. В ней лежит сетка, а трубы коммуникаций не должны ослаблять этот тонкий слой.
+N До бетонирования отметьте уровни и толщину плиты.
+N Поднимите сетку на фиксаторы выше труб.
+N Бетонируйте вместе с рёбрами без перерыва и выровняйте поверхность.
+H Пересекать электротрубы друг над другом внутри плиты. Там остаётся очень мало бетона, и появляется трещина.
+O В объёмах бетона ведите плиту, рёбра и балки отдельными строками, чтобы видеть источник перерасхода.
+T Контролируйте толщину лазерным нивелиром. Каждый лишний 1 см — это 1 м³ бетона на 100 м².
+Q Можно ли залить плиту позже? | Если в проекте не сказано иное, её льют с рёбрами; раздельно они работают хуже.
+Q Можно ли пускать коммуникации? | Да, по согласованной с конструктором трассе и без наложения труб.
+S Как глазурь на торте: тонкая, но держит всё вместе и должна быть ровной.
+@kalip
+tr
+U Kalıp ahşap, plywood, çelik panel ya da alüminyum olabilir. Taze betonun ağırlığını ve basıncını taşıyacak şekilde dikme, kuşak ve gergiyle desteklenir. Beton kalitesi ve ölçü doğruluğu büyük ölçüde kalıba bağlıdır; söküm, beton yeterli dayanıma ulaşınca ve projedeki sırayla yapılır.
+N Kalıp projesine göre aks, kot ve düşeylik kontrolü yapın.
+N Ek yerlerini kapatın, yüzeye kalıp yağı sürün ve içini temizleyin.
+N Döküm sırasında dikme ve gergileri gözleyin; sökümü yapan ekibe sırayı yazılı verin.
+H Zemine basan dikmeyi takozsuz ve gevşek toprağa koymak. Dikme oturur, döşeme sehim yapar.
+O Kalıp metrajını betona temas eden yüzey olarak çıkarın ve kullanım sayısını keşfe yazın; birim fiyat buna göre çok değişir.
+T Kat planlarını tekrarlı tasarlayın ve aynı panoyu döndürün. Kullanım sayısı arttıkça m² başına kalıp gideri düşer.
+Q Kalıp ne zaman sökülür? | Süre çimento tipine, havaya ve elemana bağlıdır; projede ve şartnamede yazan dayanım ve süre esas alınır.
+Q Kalıp yağı şart mı? | Evet. Kalıp kolay ayrılır, yüzey bozulmaz ve pano daha çok kullanılır.
+S Kek kalıbı gibi: içine dökülen şekli alır, sağlam ve yağlı değilse kek dağılır.
+en
+U Formwork can be timber, plywood, steel panels or aluminium. It is braced with props, walers and ties to carry the weight and pressure of fresh concrete. Quality and accuracy depend heavily on it; it is struck when the concrete has gained enough strength and in the planned order.
+N Check grid lines, levels and plumb against the formwork drawing.
+N Seal joints, apply release oil and clean out the inside.
+N Watch props and ties during the pour; give the striking crew the sequence in writing.
+H Setting props on loose soil without a sole plate. The prop sinks and the slab sags.
+O Measure formwork as the area in contact with concrete and state the number of reuses; the unit rate depends strongly on it.
+T Design repeating floor plans and rotate the same panels. The more reuses, the lower the cost per m².
+Q When can formwork be struck? | It depends on cement type, weather and element; follow the strength and time stated in the design and specification.
+Q Is release oil necessary? | Yes. The form comes away cleanly, the surface stays intact and the panel lasts longer.
+S Like a cake tin: the cake takes its shape, and if it is weak or not greased the cake falls apart.
+de
+U Schalung besteht aus Holz, Sperrholz, Stahlelementen oder Aluminium. Stützen, Gurte und Anker nehmen Gewicht und Druck des Frischbetons auf. Qualität und Maßhaltigkeit hängen stark von ihr ab; ausgeschalt wird bei ausreichender Festigkeit und in geplanter Reihenfolge.
+N Achsen, Höhen und Lot nach Schalplan prüfen.
+N Fugen dichten, Trennmittel auftragen und die Schalung reinigen.
+N Beim Betonieren Stützen und Anker beobachten und die Ausschalfolge schriftlich vorgeben.
+H Stützen ohne Lastverteilung auf losen Boden stellen. Die Stütze sinkt ein und die Decke hängt durch.
+O Schalung als betonberührte Fläche messen und die Einsatzzahl angeben; der Einheitspreis hängt stark davon ab.
+T Geschosse wiederholbar planen und dieselben Elemente umsetzen. Mehr Einsätze senken die Kosten je m².
+Q Wann darf ausgeschalt werden? | Das hängt von Zement, Wetter und Bauteil ab; maßgeblich sind Festigkeit und Fristen aus Planung und Vertrag.
+Q Braucht es Trennmittel? | Ja. Die Schalung löst sich sauber, die Fläche bleibt heil und das Element hält länger.
+S Wie eine Kuchenform: Der Kuchen nimmt ihre Form an, ohne Stabilität und Fett zerfällt er.
+fr
+U Le coffrage peut être en bois, contreplaqué, panneaux d’acier ou aluminium. Étais, raidisseurs et tiges reprennent le poids et la poussée du béton frais. La qualité et la précision en dépendent ; on décoffre quand le béton a assez durci et dans l’ordre prévu.
+N Contrôlez axes, niveaux et aplomb selon le plan de coffrage.
+N Fermez les joints, appliquez l’huile de décoffrage et nettoyez l’intérieur.
+N Surveillez étais et tiges pendant le coulage ; donnez par écrit l’ordre de décoffrage.
+H Poser les étais sur un sol meuble sans semelle. L’étai s’enfonce et la dalle fléchit.
+O Métrez le coffrage en surface en contact avec le béton et indiquez le nombre de réemplois ; le prix en dépend fortement.
+T Dessinez des étages répétitifs et faites tourner les mêmes panneaux. Plus de réemplois, moins de coût au m².
+Q Quand décoffrer ? | Cela dépend du ciment, du temps et de l’élément ; suivez la résistance et les délais du projet.
+Q L’huile est-elle nécessaire ? | Oui. Le coffrage se détache proprement, la surface reste intacte et le panneau dure plus longtemps.
+S Comme un moule à gâteau : la forme vient de lui, et s’il est faible ou non graissé, le gâteau se défait.
+es
+U El encofrado puede ser de madera, contrachapado, paneles de acero o aluminio. Puntales, correas y tirantes soportan el peso y el empuje del hormigón fresco. De él dependen la calidad y la precisión; se retira cuando el hormigón ha ganado resistencia y en el orden previsto.
+N Compruebe ejes, niveles y plomo según el plano de encofrado.
+N Selle juntas, aplique desencofrante y limpie el interior.
+N Vigile puntales y tirantes durante el vertido y entregue por escrito el orden de desencofrado.
+H Apoyar puntales en terreno suelto sin durmiente. El puntal se hunde y el forjado se flecha.
+O Mida el encofrado como superficie en contacto con el hormigón e indique el número de usos; el precio depende mucho de ello.
+T Diseñe plantas repetitivas y rote los mismos paneles. Más usos, menor coste por m².
+Q ¿Cuándo se desencofra? | Depende del cemento, el clima y el elemento; siga la resistencia y los plazos del proyecto.
+Q ¿Es necesario el desencofrante? | Sí. El molde se separa limpio, la superficie no se daña y el panel dura más.
+S Como un molde de bizcocho: le da la forma, y si es flojo o no está engrasado, el bizcocho se rompe.
+ar
+U قد يكون القالب من الخشب أو الأبلكاش أو ألواح الفولاذ أو الألمنيوم. تسنده القوائم والمدادات والشدادات ليحمل وزن الخرسانة الطازجة وضغطها. تعتمد جودة العمل ودقته عليه، ويُفك عند اكتساب الخرسانة مقاومة كافية وبالترتيب المخطط.
+N تحقق من المحاور والمناسيب والرأسية حسب مخطط الشدة.
+N أغلق الوصلات وادهن زيت القوالب ونظف الداخل.
+N راقب القوائم والشدادات أثناء الصب، وسلّم طاقم الفك ترتيبًا مكتوبًا.
+H وضع القوائم على تربة رخوة دون قاعدة. تهبط القائمة ويترخم السقف.
+O احصر القالب بمساحة التماس مع الخرسانة واذكر عدد مرات الاستخدام؛ فالسعر يتأثر به كثيرًا.
+T صمم أدوارًا متكررة ودوّر الألواح نفسها. كلما زاد الاستخدام انخفضت تكلفة المتر المربع.
+Q متى يُفك القالب؟ | حسب نوع الإسمنت والطقس والعنصر؛ المعتمد هو المقاومة والمدة في المشروع والمواصفات.
+Q هل زيت القوالب ضروري؟ | نعم. ينفصل القالب بسهولة ولا يتضرر السطح ويعيش اللوح أطول.
+S مثل قالب الكيك: يأخذ الكيك شكله، وإن كان ضعيفًا أو غير مدهون يتفتت.
+ru
+U Опалубка бывает из досок, фанеры, стальных щитов или алюминия. Стойки, схватки и тяжи держат вес и давление свежего бетона. От неё сильно зависят качество и точность; снимают её после набора прочности и в заданном порядке.
+N Проверьте оси, отметки и вертикальность по проекту опалубки.
+N Уплотните стыки, нанесите смазку и очистите внутренность.
+N Во время заливки следите за стойками и тяжами; порядок распалубки выдайте письменно.
+H Ставить стойки на рыхлый грунт без подкладки. Стойка проседает, и плита прогибается.
+O Считайте опалубку по площади контакта с бетоном и указывайте оборачиваемость: от неё сильно зависит расценка.
+T Проектируйте повторяющиеся этажи и переставляйте те же щиты. Чем выше оборачиваемость, тем дешевле м².
+Q Когда снимать опалубку? | Зависит от цемента, погоды и элемента; ориентируйтесь на прочность и сроки из проекта.
+Q Нужна ли смазка? | Да. Щит отходит чисто, поверхность не портится и служит дольше.
+S Как форма для кекса: он принимает её вид, а если форма слабая или не смазана, кекс разваливается.
+@engelli-park-yeri
+tr
+U Engelli park yeri, normal yerden daha geniştir; kapının sonuna kadar açılıp sandalyenin yanaşabileceği bir boşluk bırakılır. Zemin düz olmalı, yerde ve levhada işaretlenmeli, binaya giden yol basamaksız ve rampalı olmalıdır. Sayı ve ölçüler yürürlükteki otopark ve erişilebilirlik kurallarından alınır.
+N Projede park yerini girişe ve asansöre en yakın noktaya alın.
+N Yan boşluğu ve basamaksız yaya yolunu zeminde işaretleyin.
+N Levha koyun; boşluğa kolon, boru ya da bariyer gelmediğini yerinde kontrol edin.
+H Park yerini geniş çizip çıkışta kaldırım basamağı bırakmak. Kullanıcı araçtan iner ama binaya ulaşamaz.
+O Otopark projesinde engelli yerini, yan boşluğunu ve rampa eğimini tek detayda gösterin; ruhsat incelemesinde ilk bakılan yerlerdendir.
+T Yeri tasarım aşamasında asansöre yakın aksa oturtun. Sonradan yer değiştirmek kolon, rampa ve çizgi işlerini yeniden yaptırır.
+Q Neden normalden geniştir? | Tekerlekli sandalyenin araç kapısına yandan yanaşabilmesi için.
+Q Bu yeri başkası kullanabilir mi? | Hayır. Yalnız engelli kullanıcılar için ayrılır ve işaretlenir.
+S Dar koridorda bavulla dönmek gibi: kapı açılıyor ama hareket edecek yer yoksa yer işe yaramaz.
+en
+U An accessible space is wider than a normal one, with a clear strip so the car door opens fully and a wheelchair can draw alongside. The floor must be level, marked on the ground and by a sign, with a step-free route to the building. Numbers and sizes come from the parking and accessibility rules in force.
+N Place the space closest to the entrance and lift.
+N Mark the side strip and the step-free path on the floor.
+N Put up a sign and check on site that no column, pipe or barrier intrudes.
+H Drawing a wide space but leaving a kerb on the way out. The user gets out of the car but cannot reach the building.
+O Show the space, side strip and ramp slope in one detail; reviewers check it early at permit stage.
+T Fix the space near the lift grid at design stage. Moving it later means redoing columns, ramps and markings.
+Q Why is it wider? | So a wheelchair can come alongside the car door.
+Q May others use it? | No. It is reserved and marked for disabled users only.
+S Like turning with a suitcase in a narrow corridor: the door opens, but without room to move it is useless.
+de
+U Ein Behindertenstellplatz ist breiter als ein normaler, damit die Tür ganz öffnet und der Rollstuhl seitlich heranfahren kann. Er muss eben, am Boden und mit Schild gekennzeichnet und stufenlos mit dem Gebäude verbunden sein. Anzahl und Maße folgen den geltenden Stellplatz- und Barrierefreiregeln.
+N Den Platz nahe an Eingang und Aufzug legen.
+N Seitenstreifen und stufenlosen Weg am Boden markieren.
+N Schild anbringen und prüfen, dass keine Stütze, Leitung oder Absperrung hineinragt.
+H Den Platz breit zeichnen, aber auf dem Weg eine Bordsteinstufe lassen. Man steigt aus, erreicht aber das Gebäude nicht.
+O Platz, Seitenstreifen und Rampenneigung in einem Detail zeigen; bei der Genehmigung wird früh darauf geschaut.
+T Den Platz im Entwurf am Aufzugraster festlegen. Spätes Verlegen ändert Stützen, Rampen und Markierungen.
+Q Warum ist er breiter? | Damit der Rollstuhl seitlich an die Autotür kommt.
+Q Dürfen andere dort parken? | Nein. Er ist nur für Menschen mit Behinderung reserviert.
+S Wie mit dem Koffer im engen Flur: Die Tür geht auf, aber ohne Platz zum Bewegen nützt das nichts.
+fr
+U Une place adaptée est plus large qu’une place normale, avec une bande libre pour ouvrir la portière en grand et approcher le fauteuil. Le sol doit être plat, marqué et signalé, et relié au bâtiment sans marche. Nombre et dimensions suivent les règles de stationnement et d’accessibilité en vigueur.
+N Placez la place au plus près de l’entrée et de l’ascenseur.
+N Marquez au sol la bande latérale et le cheminement sans marche.
+N Posez la signalisation et vérifiez qu’aucun poteau, tuyau ou potelet n’empiète.
+H Dessiner une place large mais laisser une bordure sur le trajet. La personne sort de voiture sans pouvoir rejoindre le bâtiment.
+O Montrez la place, la bande et la pente de rampe sur un même détail ; l’instruction les vérifie tôt.
+T Fixez la place près de l’ascenseur dès l’étude. La déplacer ensuite oblige à revoir poteaux, rampes et marquage.
+Q Pourquoi est-elle plus large ? | Pour que le fauteuil vienne le long de la portière.
+Q D’autres peuvent-ils s’y garer ? | Non. Elle est réservée aux personnes handicapées.
+S Comme tourner avec une valise dans un couloir étroit : la porte s’ouvre, mais sans place pour bouger c’est inutile.
+es
+U Una plaza accesible es más ancha que una normal, con una franja libre para abrir la puerta del todo y acercar la silla. El suelo debe ser plano, señalizado, y unido al edificio sin escalones. Número y medidas siguen las normas de aparcamiento y accesibilidad vigentes.
+N Sitúe la plaza lo más cerca de la entrada y del ascensor.
+N Marque en el suelo la franja lateral y el recorrido sin escalones.
+N Coloque la señal y compruebe que no invadan pilares, tubos ni bolardos.
+H Dibujar una plaza ancha y dejar un bordillo en el recorrido. La persona baja del coche pero no llega al edificio.
+O Muestre plaza, franja y pendiente de rampa en un mismo detalle; se revisa pronto en la licencia.
+T Fije la plaza junto al ascensor en el diseño. Moverla después obliga a rehacer pilares, rampas y pintura.
+Q ¿Por qué es más ancha? | Para que la silla se acerque por el lado a la puerta.
+Q ¿Pueden usarla otros? | No. Está reservada para personas con discapacidad.
+S Como girar con una maleta en un pasillo estrecho: la puerta abre, pero sin sitio para moverse no sirve.
+ar
+U موقف ذوي الإعاقة أعرض من العادي، مع شريط جانبي يسمح بفتح الباب كاملًا واقتراب الكرسي المتحرك. يجب أن تكون الأرضية مستوية ومعلَّمة بلوحة، مع طريق دون درج إلى المبنى. العدد والمقاسات من أنظمة المواقف وسهولة الوصول المعمول بها.
+N ضع الموقف في أقرب نقطة إلى المدخل والمصعد.
+N علّم على الأرض الشريط الجانبي والممر الخالي من الدرج.
+N ثبّت اللوحة وتأكد في الموقع أن لا عمود أو ماسورة أو حاجز يتعدى عليه.
+H رسم موقف عريض مع ترك رصيف مرتفع في الطريق. ينزل المستخدم من السيارة ولا يصل إلى المبنى.
+O اعرض الموقف والشريط وميل المنحدر في تفصيلة واحدة؛ تُراجع مبكرًا عند الترخيص.
+T ثبّت الموقف قرب المصعد في مرحلة التصميم. نقله لاحقًا يعيد أعمال الأعمدة والمنحدرات والتخطيط.
+Q لماذا هو أعرض؟ | ليقترب الكرسي المتحرك من جانب باب السيارة.
+Q هل يستخدمه غيرهم؟ | لا. هو مخصص ومعلَّم لذوي الإعاقة فقط.
+S مثل الالتفاف بحقيبة في ممر ضيق: الباب يفتح لكن دون مساحة للحركة لا فائدة.
+ru
+U Место для инвалида шире обычного: рядом оставляют свободную полосу, чтобы дверь открывалась полностью и подъезжала коляска. Покрытие ровное, с разметкой и знаком, путь в здание без ступеней. Количество и размеры берут из действующих норм по парковкам и доступности.
+N Разместите место ближе всего ко входу и лифту.
+N Нанесите разметку боковой полосы и пути без ступеней.
+N Поставьте знак и проверьте на месте, что туда не выступают колонны, трубы и ограждения.
+H Начертить широкое место, но оставить бордюр на пути. Человек выходит из машины, но не может попасть в здание.
+O Покажите место, полосу и уклон пандуса на одном узле: при согласовании это смотрят рано.
+T Закрепите место у лифта ещё на проекте. Перенос потом переделывает колонны, пандусы и разметку.
+Q Почему оно шире? | Чтобы коляска подъехала сбоку к двери.
+Q Можно ли другим? | Нет. Место предназначено только для людей с инвалидностью.
+S Как разворачиваться с чемоданом в узком коридоре: дверь открывается, но без простора это бесполезно.
+@manevra-yolu
+tr
+U Manevra yolu, park yerlerinin önünde aracın dönüp girip çıkabilmesi için bırakılan boş şerittir. Genişliği park açısına bağlıdır: dik park daha geniş yol ister, açılı park daha dar yolla çalışır. Kolon, rampa ağzı ve tesisat boruları bu alanı daraltmamalıdır.
+N Park açısını ve gerekli yol genişliğini otopark kurallarından belirleyin.
+N Kolon akslarını park yeri ve yol ölçüleriyle birlikte oturtun.
+N Sahada bitmiş yüzeyler arasından net genişliği ölçün.
+H Ölçüyü aks çizgisinden almak. Kolon sıvası, koruma köşebendi ve borular net genişliği yer.
+O Otopark yerleşimini mimari ve statikle aynı altlıkta kontrol edin; kolon büyürse park adedi yeniden sayılmalıdır.
+T Çift taraflı park düzeniyle tek yolu 2 sıra araca hizmet ettirin. Araç başına düşen bodrum alanı ve kazı azalır.
+Q Manevra yolu neden park açısıyla değişir? | Dik açıda araç daha fazla dönmek zorundadır, bu yüzden daha geniş yol ister.
+Q Kolon yola taşabilir mi? | Net genişlik korunmalıdır; taşan kolon hem geçişi hem ruhsat hesabını bozar.
+S Mutfak dolaplarının arasındaki geçit gibi: dolap kapağı açılınca geçilemiyorsa ölçü yetmemiştir.
+en
+U The manoeuvring aisle is the clear lane in front of the bays where a car turns in and out. Its width depends on the parking angle: 90° bays need a wider aisle, angled bays work with a narrower one. Columns, ramp mouths and pipes must not encroach.
+N Set the parking angle and required aisle width from the parking rules.
+N Position column grids together with bay and aisle dimensions.
+N On site, measure the clear width between finished faces.
+H Measuring from grid lines. Plaster, corner guards and pipes eat into the clear width.
+O Check the car park layout on the same base as architecture and structure; if a column grows, recount the bays.
+T Serve 2 rows of bays from one aisle. Basement area and excavation per car go down.
+Q Why does the width change with the angle? | At 90° the car has to turn more, so it needs a wider aisle.
+Q May a column intrude? | The clear width must be kept; an intruding column spoils access and the permit calculation.
+S Like the gap between kitchen units: if you cannot pass with a cupboard open, the size was not enough.
+de
+U Die Fahrgasse ist der freie Streifen vor den Stellplätzen, in dem das Auto ein- und ausparkt. Ihre Breite hängt vom Parkwinkel ab: Senkrechtparken braucht mehr, Schrägparken weniger. Stützen, Rampenmündungen und Leitungen dürfen sie nicht einengen.
+N Parkwinkel und nötige Breite aus den Stellplatzregeln festlegen.
+N Stützenraster zusammen mit Stellplatz- und Gassenmaß anordnen.
+N Auf der Baustelle die lichte Breite zwischen fertigen Flächen messen.
+H Von den Achslinien messen. Putz, Rammschutz und Rohre nehmen der lichten Breite Platz weg.
+O Parkplan auf derselben Grundlage wie Architektur und Tragwerk prüfen; wächst eine Stütze, Stellplätze neu zählen.
+T Eine Gasse für 2 Stellplatzreihen nutzen. Untergeschossfläche und Aushub je Auto sinken.
+Q Warum hängt die Breite vom Winkel ab? | Bei 90° muss das Auto stärker drehen und braucht mehr Platz.
+Q Darf eine Stütze hineinragen? | Die lichte Breite muss bleiben; sonst leiden Zufahrt und Stellplatznachweis.
+S Wie der Gang zwischen Küchenzeilen: Kommt man bei offener Schranktür nicht durch, reicht das Maß nicht.
+fr
+U L’allée de manœuvre est la bande libre devant les places où la voiture entre et sort. Sa largeur dépend de l’angle : en bataille elle doit être plus large, en épi elle peut être réduite. Poteaux, arrivées de rampe et tuyaux ne doivent pas l’empiéter.
+N Fixez l’angle et la largeur d’allée selon les règles de stationnement.
+N Calez la trame des poteaux avec les places et l’allée.
+N Sur place, mesurez la largeur libre entre faces finies.
+H Mesurer d’après les axes. Enduit, protections d’angle et tuyaux réduisent la largeur libre.
+O Vérifiez le plan de parking sur le même fond que l’architecture et la structure ; si un poteau grossit, recomptez les places.
+T Desservez 2 rangées de places avec une seule allée. La surface de sous-sol et le terrassement par voiture diminuent.
+Q Pourquoi la largeur dépend-elle de l’angle ? | À 90° la voiture doit tourner davantage et demande plus de place.
+Q Un poteau peut-il dépasser ? | La largeur libre doit être conservée, sinon l’accès et le calcul du permis sont faussés.
+S Comme le passage entre deux meubles de cuisine : si on ne passe plus porte ouverte, c’est trop juste.
+es
+U El vial de maniobra es la franja libre delante de las plazas por donde el coche entra y sale. Su ancho depende del ángulo: en batería hace falta más, en espiga menos. Pilares, embocaduras de rampa y tubos no deben invadirlo.
+N Defina el ángulo y el ancho necesario según la normativa.
+N Replantee la malla de pilares junto con plazas y vial.
+N En obra, mida el ancho libre entre caras acabadas.
+H Medir desde los ejes. Enfoscado, protecciones de esquina y tubos se comen el ancho libre.
+O Revise el garaje sobre la misma base que arquitectura y estructura; si crece un pilar, recuente las plazas.
+T Sirva 2 filas de plazas con un solo vial. Bajan la superficie de sótano y la excavación por coche.
+Q ¿Por qué depende del ángulo? | A 90° el coche debe girar más y necesita más ancho.
+Q ¿Puede invadir un pilar? | Debe mantenerse el ancho libre; si no, fallan el acceso y el cómputo de la licencia.
+S Como el paso entre muebles de cocina: si con la puerta abierta no se pasa, la medida no bastaba.
+ar
+U ممر المناورة هو الشريط الخالي أمام المواقف الذي تدخل منه السيارة وتخرج. يعتمد عرضه على زاوية الوقوف: المتعامد يحتاج ممرًا أعرض والمائل أضيق. يجب ألا تضيّقه الأعمدة أو مداخل المنحدرات أو المواسير.
+N حدد زاوية الوقوف وعرض الممر من أنظمة المواقف.
+N وزّع محاور الأعمدة مع مقاسات الموقف والممر معًا.
+N في الموقع قِس العرض الصافي بين الأوجه المنتهية.
+H القياس من خطوط المحاور. اللياسة وحماية الزوايا والمواسير تأكل من العرض الصافي.
+O راجع توزيع المواقف على نفس مخطط المعماري والإنشائي؛ إذا كبر عمود أعد عد المواقف.
+T اخدم صفّين من المواقف بممر واحد. تقل مساحة القبو والحفر لكل سيارة.
+Q لماذا يتغير العرض مع الزاوية؟ | عند 90 درجة تحتاج السيارة دورانًا أكبر وممرًا أعرض.
+Q هل يجوز أن يبرز عمود؟ | يجب الحفاظ على العرض الصافي، وإلا تضرر الوصول وحساب الترخيص.
+S مثل الممر بين خزائن المطبخ: إن لم تمر والباب مفتوح فالمقاس لم يكفِ.
+ru
+U Проезд — это свободная полоса перед местами, где машина заезжает и выезжает. Его ширина зависит от угла парковки: при 90° нужен широкий проезд, при косой расстановке — уже. Колонны, выходы рамп и трубы не должны его сужать.
+N Определите угол и ширину проезда по нормам парковок.
+N Размещайте сетку колонн вместе с размерами мест и проезда.
+N На площадке измерьте ширину в свету между отделанными поверхностями.
+H Мерить от осей. Штукатурка, отбойники и трубы съедают ширину в свету.
+O Проверяйте план паркинга на одной подоснове с архитектурой и конструкциями; если колонна выросла, пересчитайте места.
+T Обслуживайте 2 ряда мест одним проездом. Площадь подвала и объём котлована на машину уменьшаются.
+Q Почему ширина зависит от угла? | При 90° машине нужно сильнее поворачивать, ей требуется больше места.
+Q Может ли колонна выступать? | Ширину в свету нужно сохранить, иначе страдают заезд и расчёт мест.
+S Как проход между кухонными шкафами: если с открытой дверцей не пройти, размера не хватило.
+@ayrik-nizam
+tr
+U Ayrık nizamda bina parselin içinde tek başına durur; ön, arka ve 2 yan bahçe bırakılır. Her cephe pencere açılabilir, ışık ve hava alır. Buna karşılık aynı parselde taban alanı küçülür ve dış cephe yüzeyi artar. Çekme mesafeleri imar planından ve imar durumu belgesinden okunur.
+N İmar durumu belgesinden nizamı ve çekme mesafelerini okuyun.
+N Aplikasyondan sonra bina köşelerinin parsel sınırına uzaklığını ölçün.
+N Balkon, saçak ve merdiven çıkmalarının sınır içinde kaldığını kontrol edin.
+H Çekme mesafesini kaba duvardan ölçmek. Mantolama ve kaplama eklendiğinde bina sınırı aşabilir.
+O Alan hesabında taban alanı ile çekme mesafelerinin izin verdiği oturumu ayrı ayrı kontrol edin; küçük olan geçerlidir.
+T Cephe girinti çıkıntısını sade tutun. 4 cephesi açık binada her köşe iskele, yalıtım ve sıva gideri ekler.
+Q Ayrık nizamda yan bahçe şart mı? | Evet, binanın 2 yanında da planın verdiği mesafe bırakılır.
+Q Bu mesafe her yerde aynı mı? | Hayır. Plana, kat sayısına ve parsele göre değişir.
+S Aralarında boşluk bırakılarak dizilmiş kitaplar gibi: her biri kendi ayağında durur ve 4 yanı görünür.
+en
+U In detached layout the building stands alone on its plot with front, rear and 2 side gardens. Every façade can have windows and gets light and air. In return the footprint shrinks and the external wall area grows. Setbacks are read from the zoning plan and the zoning status document.
+N Read the layout type and setbacks from the zoning status document.
+N After setting out, measure corner distances to the plot boundary.
+N Check that balconies, eaves and stairs stay within the limits.
+H Measuring the setback from the bare wall. With insulation and cladding the building may cross the line.
+O Check permitted ground coverage and the area left by setbacks separately; the smaller one governs.
+T Keep the façade simple. On a building open on 4 sides every corner adds scaffolding, insulation and plaster cost.
+Q Are side gardens required? | Yes, the distance set by the plan is left on both sides.
+Q Is the setback the same everywhere? | No. It varies with the plan, number of floors and plot.
+S Like books set apart on a shelf: each stands on its own and shows all 4 sides.
+de
+U Bei offener Bauweise steht das Gebäude allein auf dem Grundstück mit Vor-, Hinter- und 2 Seitengärten. Jede Fassade kann Fenster haben. Dafür wird die Grundfläche kleiner und die Außenwandfläche größer. Abstände ergeben sich aus Bebauungsplan und Grundstücksauskunft.
+N Bauweise und Abstandsflächen aus der Auskunft entnehmen.
+N Nach dem Abstecken die Eckabstände zur Grenze messen.
+N Prüfen, ob Balkone, Dachüberstände und Treppen innerhalb bleiben.
+H Den Abstand ab Rohbauwand messen. Mit Dämmung und Bekleidung wird die Grenze überschritten.
+O Zulässige Grundfläche und die durch Abstände verbleibende Fläche getrennt prüfen; die kleinere gilt.
+T Die Fassade einfach halten. Bei 4 freien Seiten kostet jede Ecke Gerüst, Dämmung und Putz.
+Q Sind seitliche Abstände Pflicht? | Ja, auf beiden Seiten gilt der im Plan festgelegte Abstand.
+Q Ist der Abstand überall gleich? | Nein. Er hängt von Plan, Geschosszahl und Grundstück ab.
+S Wie Bücher mit Lücken im Regal: Jedes steht für sich und zeigt alle 4 Seiten.
+fr
+U En ordre ouvert, le bâtiment est isolé sur sa parcelle avec jardins avant, arrière et 2 côtés. Chaque façade peut avoir des fenêtres. En contrepartie l’emprise diminue et la surface de façade augmente. Les reculs se lisent dans le plan d’urbanisme et le certificat.
+N Relevez le type d’implantation et les reculs dans le certificat.
+N Après implantation, mesurez la distance des angles aux limites.
+N Vérifiez que balcons, débords et escaliers restent à l’intérieur.
+H Mesurer le recul depuis le mur brut. Avec l’isolant et le parement, la limite est dépassée.
+O Contrôlez séparément l’emprise autorisée et la surface laissée par les reculs ; la plus petite l’emporte.
+T Gardez une façade simple. Sur 4 faces libres, chaque angle ajoute échafaudage, isolation et enduit.
+Q Les jardins latéraux sont-ils obligatoires ? | Oui, la distance fixée par le plan est laissée des 2 côtés.
+Q Le recul est-il partout le même ? | Non. Il dépend du plan, du nombre d’étages et de la parcelle.
+S Comme des livres espacés sur une étagère : chacun tient seul et montre ses 4 faces.
+es
+U En edificación aislada, el edificio está solo en la parcela, con retranqueos delantero, trasero y 2 laterales. Todas las fachadas pueden tener ventanas. A cambio se reduce la ocupación y crece la fachada. Los retranqueos se leen en el planeamiento y la cédula urbanística.
+N Lea en la cédula la tipología y los retranqueos.
+N Tras el replanteo, mida la distancia de las esquinas a los linderos.
+N Compruebe que balcones, aleros y escaleras no sobrepasen el límite.
+H Medir el retranqueo desde el muro bruto. Con aislamiento y revestimiento se invade el límite.
+O Revise por separado la ocupación permitida y la que dejan los retranqueos; manda la menor.
+T Mantenga la fachada sencilla. Con 4 caras libres, cada esquina suma andamio, aislamiento y enfoscado.
+Q ¿Son obligatorios los laterales? | Sí, se deja en ambos lados la distancia del plan.
+Q ¿Es igual en todas partes? | No. Cambia según el plan, las plantas y la parcela.
+S Como libros separados en un estante: cada uno se sostiene solo y muestra sus 4 caras.
+ar
+U في النظام المنفصل يقف المبنى وحده في القطعة مع ارتداد أمامي وخلفي وجانبيين. يمكن فتح نوافذ في كل الواجهات. في المقابل تصغر مساحة الدور الأرضي وتزيد مساحة الواجهات. تُقرأ الارتدادات من المخطط التنظيمي ووثيقة حالة التنظيم.
+N اقرأ نظام البناء والارتدادات من وثيقة التنظيم.
+N بعد التوقيع قِس بُعد زوايا المبنى عن حدود القطعة.
+N تأكد أن الشرفات والأفاريز والأدراج داخل الحدود.
+H قياس الارتداد من الجدار الخام. مع العزل والتكسية يتجاوز المبنى الحد.
+O راجع نسبة البناء المسموحة والمساحة التي تتركها الارتدادات كلًا على حدة؛ الأصغر هو المعتمد.
+T اجعل الواجهة بسيطة. في مبنى مكشوف من 4 جهات كل زاوية تضيف سقالة وعزلًا ولياسة.
+Q هل الارتداد الجانبي إلزامي؟ | نعم، تُترك المسافة المحددة في المخطط على الجانبين.
+Q هل هي نفسها في كل مكان؟ | لا. تتغير حسب المخطط وعدد الأدوار والقطعة.
+S مثل كتب متباعدة على الرف: كل منها قائم وحده ويظهر من 4 جهات.
+ru
+U При отдельно стоящей застройке дом стоит один на участке с отступами спереди, сзади и с 2 боков. Окна можно сделать на всех фасадах. Зато пятно застройки меньше, а площадь стен больше. Отступы берут из плана застройки и градостроительной справки.
+N Прочитайте тип застройки и отступы в справке.
+N После разбивки измерьте расстояния от углов до границ участка.
+N Проверьте, что балконы, свесы и лестницы не выходят за пределы.
+H Мерить отступ от черновой стены. С утеплением и облицовкой дом выходит за линию.
+O Отдельно проверьте разрешённую площадь застройки и площадь, оставшуюся после отступов; действует меньшая.
+T Держите фасад простым. У дома с 4 свободными сторонами каждый угол добавляет леса, утепление и штукатурку.
+Q Обязательны ли боковые отступы? | Да, с обеих сторон оставляют расстояние по плану.
+Q Везде ли отступ одинаков? | Нет. Он зависит от плана, этажности и участка.
+S Как книги на полке с просветами: каждая стоит сама и видна с 4 сторон.
+@bitisik-nizam
+tr
+U Bitişik nizamda bina, parsel sınırına kadar gelir ve komşu binayla yan yana durur; yan bahçe yoktur, cephe yalnız ön ve arkadadır. Sokak boyunca kesintisiz bir cephe oluşur. Kazı, temel ve yalıtım komşuyu doğrudan ilgilendirir; 2 bina arasında deprem derzi bırakılır.
+N Komşu binanın temel derinliğini, katlarını ve mevcut çatlaklarını belgeleyin.
+N Kazıdan önce iksa ya da aşamalı kazı yöntemini projeyle belirleyin.
+N Projedeki deprem derzini kat kat koruyun, içine beton ve moloz doldurmayın.
+H Derzi kalıp artığı ve harçla doldurmak. Depremde 2 bina birbirine vurur.
+O İşe başlamadan komşu cephesinin tarihli fotoğraflarını ve çatlak ölçülerini tutanağa bağlayın; sonraki iddialarda dayanak budur.
+T Yan cephede pencere ve kaplama işi olmadığı için keşfi buna göre kurun; ortak duvar tarafında su yalıtımını ise kısmayın.
+Q Komşuya yaslanınca aynı duvar mı kullanılır? | Hayır. Her bina kendi taşıyıcısını ve duvarını yapar, arada derz kalır.
+Q Yan pencere açılır mı? | Komşu parsel sınırındaki cepheye pencere açılmaz.
+S Otobüste yan yana oturmak gibi: omuz omuza durulur ama herkesin koltuğu kendinindir ve arada pay vardır.
+en
+U In attached layout the building reaches the plot boundary and stands next to its neighbour; there is no side garden and façades are only front and back. It forms a continuous street front. Excavation, foundations and waterproofing affect the neighbour directly, and a seismic gap is left between buildings.
+N Record the neighbour’s foundation depth, floors and existing cracks.
+N Decide on shoring or staged excavation from the design before digging.
+N Keep the seismic gap clear at every floor, with no concrete or rubble in it.
+H Filling the gap with formwork offcuts and mortar. In an earthquake the 2 buildings pound each other.
+O Before starting, attach dated photos and crack widths of the neighbour to a signed record; it is your evidence in later claims.
+T There are no side windows or cladding, so price accordingly; do not cut back on waterproofing on the party side.
+Q Do the buildings share a wall? | No. Each has its own structure and wall, with a gap between.
+Q Can there be side windows? | No windows are opened on the façade on the neighbour’s boundary.
+S Like sitting side by side on a bus: shoulder to shoulder, but each has their own seat with a little room.
+de
+U Bei geschlossener Bauweise reicht das Gebäude bis an die Grenze und steht neben dem Nachbarhaus; Seitengärten fehlen, Fassaden gibt es nur vorn und hinten. Es entsteht eine durchgehende Straßenfront. Aushub, Gründung und Abdichtung betreffen den Nachbarn direkt; zwischen den Häusern bleibt eine Erdbebenfuge.
+N Gründungstiefe, Geschosse und vorhandene Risse des Nachbarn dokumentieren.
+N Vor dem Aushub Verbau oder abschnittsweises Vorgehen nach Plan festlegen.
+N Die Fuge in jedem Geschoss frei von Beton und Schutt halten.
+H Die Fuge mit Schalungsresten und Mörtel füllen. Im Erdbeben schlagen die 2 Häuser aneinander.
+O Vor Beginn datierte Fotos und Rissbreiten des Nachbarhauses protokollieren; das ist der Nachweis bei Ansprüchen.
+T Seitenfenster und Bekleidung entfallen, entsprechend kalkulieren; an der Abdichtung zur Nachbarseite nicht sparen.
+Q Teilen sich die Häuser eine Wand? | Nein. Jedes hat eigene Konstruktion und Wand, dazwischen eine Fuge.
+Q Sind Seitenfenster möglich? | An der Grenzwand zum Nachbarn werden keine Fenster geöffnet.
+S Wie nebeneinander im Bus: Schulter an Schulter, aber jeder hat seinen Sitz und etwas Abstand.
+fr
+U En mitoyenneté, le bâtiment va jusqu’à la limite et jouxte le voisin ; pas de jardin latéral, façades seulement devant et derrière. Il forme un front de rue continu. Terrassement, fondations et étanchéité concernent directement le voisin, et un joint parasismique sépare les bâtiments.
+N Documentez la profondeur des fondations, les étages et les fissures du voisin.
+N Avant de terrasser, choisissez blindage ou terrassement par phases selon l’étude.
+N Gardez le joint libre à chaque niveau, sans béton ni gravats.
+H Remplir le joint de chutes de coffrage et de mortier. Au séisme, les 2 bâtiments s’entrechoquent.
+O Avant de commencer, consignez photos datées et ouvertures de fissures du voisin ; c’est la preuve en cas de réclamation.
+T Pas de fenêtres ni de parement latéraux : chiffrez en conséquence, sans réduire l’étanchéité côté voisin.
+Q Les bâtiments partagent-ils un mur ? | Non. Chacun a sa structure et son mur, avec un joint entre eux.
+Q Peut-on ouvrir des fenêtres latérales ? | Pas de fenêtre sur la façade en limite de propriété.
+S Comme deux voisins de siège dans un bus : épaule contre épaule, chacun à sa place avec un peu de jeu.
+es
+U En edificación entre medianeras, el edificio llega hasta el lindero y se adosa al vecino; no hay retranqueo lateral y solo hay fachada delantera y trasera. Forma un frente de calle continuo. Excavación, cimentación e impermeabilización afectan directamente al vecino, y se deja una junta sísmica.
+N Documente la cota de cimentación, plantas y fisuras existentes del vecino.
+N Antes de excavar, decida entibación o excavación por fases según proyecto.
+N Mantenga libre la junta en todas las plantas, sin hormigón ni escombros.
+H Rellenar la junta con restos de encofrado y mortero. En un sismo los 2 edificios chocan.
+O Antes de empezar, levante acta con fotos fechadas y aberturas de fisura del vecino; es su prueba ante reclamaciones.
+T No hay ventanas ni revestimientos laterales: presupueste en consecuencia, sin recortar la impermeabilización del lado vecino.
+Q ¿Comparten muro? | No. Cada edificio tiene su estructura y su muro, con junta entre ambos.
+Q ¿Se abren ventanas laterales? | No se abren huecos en la fachada sobre el lindero vecino.
+S Como dos viajeros en un autobús: hombro con hombro, cada uno en su asiento y con un pequeño margen.
+ar
+U في النظام المتلاصق يصل المبنى إلى حد القطعة ويجاور المبنى المجاور؛ لا ارتداد جانبي والواجهات أمامية وخلفية فقط. تتشكل واجهة شارع متصلة. الحفر والأساسات والعزل تمس الجار مباشرة، ويُترك فاصل زلزالي بين المبنيين.
+N وثّق عمق أساس الجار وعدد أدواره والشقوق الموجودة.
+N قبل الحفر حدد من المشروع طريقة السند أو الحفر على مراحل.
+N أبقِ الفاصل نظيفًا في كل دور دون خرسانة أو ركام.
+H ملء الفاصل ببقايا القالب والمونة. عند الزلزال يصطدم المبنيان.
+O قبل البدء دوّن في محضر صورًا مؤرخة وعرض شقوق مبنى الجار؛ هي دليلك عند المطالبات.
+T لا نوافذ ولا تكسية جانبية فاحسب التكلفة على ذلك، ولا تقلل العزل من جهة الجار.
+Q هل يشترك المبنيان في جدار؟ | لا. لكل مبنى هيكله وجداره وبينهما فاصل.
+Q هل تُفتح نوافذ جانبية؟ | لا تُفتح نوافذ على الواجهة الملاصقة لحد الجار.
+S مثل راكبين متجاورين في الحافلة: كتف بكتف ولكل مقعده مع مسافة صغيرة.
+ru
+U При сплошной застройке дом доходит до границы участка и примыкает к соседнему; боковых отступов нет, фасады только спереди и сзади. Образуется сплошной уличный фронт. Котлован, фундамент и гидроизоляция напрямую касаются соседа, между домами оставляют антисейсмический шов.
+N Зафиксируйте глубину фундамента соседа, этажи и имеющиеся трещины.
+N До рытья определите по проекту крепление котлована или поэтапную разработку.
+N Держите шов свободным на всех этажах, без бетона и мусора.
+H Забивать шов обрезками опалубки и раствором. При землетрясении 2 здания бьются друг о друга.
+O До начала оформите акт с датированными фото и шириной трещин соседнего дома: это ваше доказательство при претензиях.
+T Боковых окон и облицовки нет — считайте смету соответственно, но не экономьте на гидроизоляции со стороны соседа.
+Q Общая ли стена? | Нет. У каждого дома свой каркас и стена, между ними шов.
+Q Можно ли окна сбоку? | Окна в стене на границе соседнего участка не делают.
+S Как соседи в автобусе: плечом к плечу, но у каждого своё место и небольшой зазор.

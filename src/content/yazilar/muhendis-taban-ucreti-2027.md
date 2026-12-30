@@ -3,7 +3,7 @@ title: "2027 mühendis taban ücreti 125.000 TL: kıyaslı tablo"
 seo: "2027 mühendis taban ücreti ve açlık sınırı"
 description: "TMMOB'un 2027 için tavsiye ettiği 125.000 TL brüt ücret; asgari ücret, açlık ve yoksulluk sınırıyla kıyaslı."
 answer: "TMMOB, 2027 için mühendis, mimar ve şehir plancılarına 125.000 TL brüt taban ücret tavsiye ediyor. Bu, brüt asgari ücretin 2,91 katı, 2026 tavsiyesinin %32,28 üzeridir."
-date: 2026-12-30
+date: 2026-12-30T17:50:00+03:00
 tags: ["mühendis-maaşı", "gündem", "temel-bilgi"]
 ---
 TMMOB 29 Aralık 2026'da 2027 taban ücretini duyurdu. Bir rakam tek başına az şey söyler; yanına açlık sınırı ve asgari ücret konunca anlamı görünür.

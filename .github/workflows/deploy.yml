@@ -9,6 +9,9 @@ on:
     workflows: [Piyasa verisi, Haftalık içerik, Haftalık SEO, Seslendirme]
     types: [completed]
     branches: [main]
+  # Haber site haritasından 48 saati dolan yazılar düşsün diye günde 2 kez yeniden derlenir
+  schedule:
+    - cron: '23 3,15 * * *'
   workflow_dispatch:
 
 # En az yetki: yalnızca okuma + Pages'e yayın
@@ -63,11 +66,11 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
-      # IndexNow: yeni ve güncellenen sayfaları Bing'e (ve ChatGPT/Copilot aramasına), Yandex'e anında bildirir.
-      # main'e push'ta son 14 günde değişen yazılar ve ana sayfalar, elle çalıştırmada (Actions → Yayınla → Run workflow)
-      # site haritasındaki tüm adresler gönderilir (ör. alan adı değişince). Hata yayını etkilemez.
+      # IndexNow: yeni ve güncellenen sayfaları Bing'e (ve Bing dizinini kullanan aramalara), Yandex'e anında bildirir.
+      # main'e push'ta ve haftalık içerik/SEO yayınında son 3 günde değişen sayfalar ve ana sayfalar, elle çalıştırmada
+      # (Actions → Yayınla → Run workflow) site haritasındaki tüm adresler gönderilir (ör. alan adı değişince). Hata yayını etkilemez.
       - name: IndexNow
-        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && (github.event.workflow_run.name == 'Haftalık içerik' || github.event.workflow_run.name == 'Haftalık SEO'))
         continue-on-error: true
         env:
           PAGE_URL: ${{ steps.deploy.outputs.page_url }}
@@ -79,16 +82,27 @@ jobs:
             const base = process.env.PAGE_URL.replace(/\/$/, ""), key = process.env.KEY;
             (async () => {
               const xml = await (await fetch(base + "/sitemap-0.xml")).text();
-              const since = Date.now() - 14 * 864e5;
+              const since = Date.now() - 3 * 864e5;
               const urls = [...xml.matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?/g)]
-                .filter(([, u, m]) => process.env.ALL === "true" || (m && Date.parse(m) >= since) || /^\/(en\/)?(rehber\/|guide\/|sozluk\/|glossary\/)?$/.test(u.slice(base.length) || "/"))
+                .filter(([, u, m]) => process.env.ALL === "true" || (m && Date.parse(m) >= since) || /^\/((en|de|fr|es|ar|ru)\/)?$/.test(u.slice(base.length) || "/"))
                 .map(([, u]) => u);
               const host = new URL(base).host;
               const r = await fetch("https://api.indexnow.org/indexnow", { method: "POST", headers: { "Content-Type": "application/json; charset=utf-8" },
-                body: JSON.stringify({ host, key, keyLocation: base + "/" + key + ".txt", urlList: urls }) });
+                body: JSON.stringify({ host, key, keyLocation: base + "/" + key + ".txt", urlList: urls.slice(0, 10000) }) });
               console.log("IndexNow", r.status, urls.length, "adres");
             })();
           '
+      # WebSub: 7 dildeki RSS beslemesinin yenilendiği hub'a bildirilir (Google bu yolu site haritası belgesinde öneriyor)
+      - name: WebSub
+        if: github.event_name != 'schedule'
+        continue-on-error: true
+        env:
+          PAGE_URL: ${{ steps.deploy.outputs.page_url }}
+        run: |
+          base="${PAGE_URL%/}"
+          for f in rss.xml en/rss.xml de/rss.xml fr/rss.xml es/rss.xml ar/rss.xml ru/rss.xml; do
+            curl -s -m 30 -o /dev/null -w "WebSub %{http_code} $f\n" --data-urlencode "hub.mode=publish" --data-urlencode "hub.url=$base/$f" https://pubsubhubbub.appspot.com/
+          done
 
   # Yayından sonra gerçek adres dışarıdan denetlenir: biri açılmazsa iş akışı hata verir (GitHub e-posta gönderir).
   canli:
@@ -99,8 +113,8 @@ jobs:
       - name: Canlı adres denetimi
         run: |
           fail=0
-          for ua in 'Mozilla/5.0' 'ChatGPT-User/1.0' 'OAI-SearchBot/1.0'; do
-            for u in https://alikyazici.com/ https://www.alikyazici.com/ http://alikyazici.com/ https://alikyazici.com/robots.txt https://alikyazici.com/sitemap-index.xml; do
+          for ua in 'Mozilla/5.0' 'ChatGPT-User/1.0' 'OAI-SearchBot/1.0' 'PerplexityBot/1.0' 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)' 'Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)'; do
+            for u in https://alikyazici.com/ https://www.alikyazici.com/ http://alikyazici.com/ https://alikyazici.com/robots.txt https://alikyazici.com/sitemap-index.xml https://alikyazici.com/news-sitemap.xml https://alikyazici.com/rss.xml; do
               code=$(curl -s -L -A "$ua" --retry 4 --retry-delay 15 --retry-all-errors -m 30 -o /dev/null -w '%{http_code}' "$u")
               echo "$code $ua $u"
               [ "$code" = 200 ] || { echo "::error::$u açılmadı ($ua): $code"; fail=1; }

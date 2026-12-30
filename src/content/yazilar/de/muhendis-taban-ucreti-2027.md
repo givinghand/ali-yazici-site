@@ -3,7 +3,7 @@ title: "Mindestgehalt für Ingenieure 2027: 125.000 TL im Vergleich"
 seo: "Türkei Ingenieurgehalt 2027 Mindestsatz"
 description: "Die für 2027 empfohlenen 125.000 TL brutto im Vergleich mit Mindestlohn, Hunger- und Armutsgrenze."
 answer: "TMMOB, der Dachverband der Ingenieurkammern, empfiehlt für 2027 ein Mindestgehalt von 125.000 TL brutto: das 2,91-Fache des Bruttomindestlohns und 32,28 % mehr als 2026."
-date: 2026-12-30
+date: 2026-12-30T17:50:00+03:00
 tags: ["mühendis-maaşı", "gündem", "temel-bilgi"]
 ---
 TMMOB hat am 29. Dezember 2026 das Mindestgehalt für 2027 bekannt gegeben. Eine Zahl allein sagt wenig; neben Hungergrenze und Mindestlohn wird sie verständlich.

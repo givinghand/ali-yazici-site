@@ -3,7 +3,7 @@ title: "Sueldo base de ingeniería 2027: 125.000 TL en comparación"
 seo: "Turquía sueldo mínimo ingeniero 2027"
 description: "Los 125.000 TL brutos recomendados para 2027 frente al salario mínimo y los umbrales de hambre y pobreza."
 answer: "TMMOB, la unión de colegios de ingeniería, recomienda para 2027 un sueldo base de 125.000 TL brutos: 2,91 veces el salario mínimo bruto y un 32,28 % más que en 2026."
-date: 2026-12-30
+date: 2026-12-30T17:50:00+03:00
 tags: ["mühendis-maaşı", "gündem", "temel-bilgi"]
 ---
 TMMOB anunció el 29 de diciembre de 2026 el sueldo base de 2027. Una cifra sola dice poco; junto al umbral de hambre y el salario mínimo se entiende mejor.

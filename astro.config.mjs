@@ -28,13 +28,15 @@ const dilKarsiliklari = (url) => {
   if (!fs.existsSync(f)) return [];
   return [...fs.readFileSync(f, 'utf8').matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => ({ lang: m[1], url: m[2] }));
 };
-for (const [dir, url] of [['./src/content/yazilar/', (s) => `/yazilar/${s}/`], ['./src/content/yazilar/en/', (s) => `/en/posts/${EN_MAP[s] || s}/`]]) {
+const YAZI_DIZIN = [['./src/content/yazilar/', (s) => `/yazilar/${s}/`, '/yazilar/'],
+  ...['en', 'de', 'fr', 'es', 'ar', 'ru'].map((d) => [`./src/content/yazilar/${d}/`, (s) => `/${d}/posts/${EN_MAP[s] || s}/`, `/${d}/posts/`])];
+for (const [dir, url, kok] of YAZI_DIZIN) {
   for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.md') && !f.startsWith('_'))) {
     const fm = fs.readFileSync(dir + f, 'utf8').split('---')[1] || '';
     const d = (fm.match(/^updated:\s*(\S+)/m) || fm.match(/^date:\s*(\S+)/m) || [])[1];
     if (d) LASTMOD[url(f.slice(0, -3))] = new Date(d).toISOString();
     // Yazı listesi en yeni yazının tarihini alır
-    const liste = SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + (dir.endsWith('/en/') ? '/en/posts/' : '/yazilar/');
+    const liste = SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + kok;
     if (d && !(LASTMOD[liste] >= new Date(d).toISOString())) LASTMOD[liste] = new Date(d).toISOString();
   }
 }
@@ -45,6 +47,9 @@ for (const [u, d] of Object.entries(GUNCEL.araclar)) for (const p of [u, GUNCEL.
 
 // Metni güncellenen terim sayfaları (7 dil)
 for (const p of [...GUNCEL.terimler.tr.map((x) => `/sozluk/${x}/`), ...['en', 'de', 'fr', 'es', 'ar', 'ru'].flatMap((d) => GUNCEL.terimler.adlar.map((x) => `/${d}/glossary/${x}/`))]) LASTMOD[SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + p] = new Date(GUNCEL.terimler.tarih).toISOString();
+
+// Haftalık eklenen terimler (7 dil)
+for (const t of JSON.parse(fs.readFileSync('./src/data/otomatik.json', 'utf8')).terimler) if (t.tarih) for (const p of [`/sozluk/${t.id}/`, ...['en', 'de', 'fr', 'es', 'ar', 'ru'].map((d) => `/${d}/glossary/${t.en}/`)]) LASTMOD[SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + p] = new Date(t.tarih).toISOString();
 
 // Haftalık arama taramasının güncellediği sayfalar
 for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync('./src/data/seo-ek.json', 'utf8')))) if (v.changed) LASTMOD[SITE.replace(/\/$/, '') + BASE.replace(/\/$/, '') + k.replace(/\/?$/, '/')] = new Date(v.changed).toISOString();

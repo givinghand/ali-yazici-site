@@ -3,7 +3,7 @@ title: "¿Cuánto encarece la construcción el salario mínimo 2027 en Turquía?
 seo: "Salario mínimo 2027 Turquía y coste de construcción"
 description: "Salario mínimo 2027 de Turquía, coste para la empresa y efecto en el coste de obra según el peso de la mano de obra."
 answer: "El salario mínimo bruto de 2027 es 42.966 TL, neto 36.521,10 TL, un 30,08 % más. Si todos los salarios suben igual, una obra con un 30 % de mano de obra cuesta cerca de un 9 % más."
-date: 2026-12-30
+date: 2026-12-30T17:50:00+03:00
 tags: ["asgari-ücret", "maliyet", "gündem"]
 ---
 El nuevo salario mínimo rige desde el 1 de enero de 2027. Primero van las cifras oficiales y después el cálculo de cómo llegan al coste total de una obra.

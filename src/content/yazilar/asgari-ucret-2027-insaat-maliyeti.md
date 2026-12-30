@@ -3,7 +3,7 @@ title: "2027 asgari ücreti inşaat maliyetini ne kadar artırır?"
 seo: "2027 asgari ücret inşaat maliyetine etkisi"
 description: "2027 asgari ücreti, işverene maliyeti ve işçilik payına göre inşaat maliyetine etkisi: hazır tablo ve hesap yolu."
 answer: "2027 brüt asgari ücreti 42.966 TL, net 36.521,10 TL; artış %30,08. Tüm işçilik ücretleri aynı oranda artarsa, işçilik payı %30 olan bir işte toplam maliyet yaklaşık %9 yükselir."
-date: 2026-12-30
+date: 2026-12-30T17:50:00+03:00
 tags: ["asgari-ücret", "maliyet", "gündem"]
 ---
 Yeni asgari ücret 1 Ocak 2027'de yürürlüğe giriyor. Aşağıda önce resmî rakamlar, sonra bu artışın bir inşaatın toplam maliyetine nasıl yansıyacağını gösteren hesap var.

@@ -3,7 +3,7 @@ title: "How much will Turkey's 2027 minimum wage add to construction cost?"
 seo: "Turkey 2027 minimum wage and construction cost"
 description: "Turkey's 2027 minimum wage, employer cost and its effect on construction cost by labour share, with a ready table."
 answer: "Turkey's 2027 gross minimum wage is TL 42,966, net TL 36,521.10, up 30.08%. If all labour pay rises by the same rate, total cost on a job with a 30% labour share goes up by about 9%."
-date: 2026-12-30
+date: 2026-12-30T17:50:00+03:00
 tags: ["asgari-ücret", "maliyet", "gündem"]
 ---
 The new minimum wage takes effect on 1 January 2027. Below are the official figures first, then how the increase reaches the total cost of a building job.

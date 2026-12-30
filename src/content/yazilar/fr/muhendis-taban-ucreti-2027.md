@@ -3,7 +3,7 @@ title: "Salaire plancher des ingénieurs 2027 : 125 000 TL comparés"
 seo: "Turquie salaire minimum ingénieur 2027"
 description: "Les 125 000 TL bruts recommandés pour 2027, comparés au salaire minimum et aux seuils de faim et de pauvreté."
 answer: "La TMMOB, union des chambres d’ingénieurs, recommande pour 2027 un salaire plancher de 125 000 TL bruts : 2,91 fois le salaire minimum brut et 32,28 % de plus qu’en 2026."
-date: 2026-12-30
+date: 2026-12-30T17:50:00+03:00
 tags: ["mühendis-maaşı", "gündem", "temel-bilgi"]
 ---
 La TMMOB a annoncé le 29 décembre 2026 le plancher 2027. Un chiffre seul dit peu ; placé à côté du seuil de faim et du salaire minimum, il prend son sens.

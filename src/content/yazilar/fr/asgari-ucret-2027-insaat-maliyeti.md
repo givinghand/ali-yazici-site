@@ -3,7 +3,7 @@ title: "Combien le salaire minimum 2027 ajoute-t-il au coût de construction en 
 seo: "Salaire minimum 2027 Turquie et coût de construction"
 description: "Salaire minimum 2027 en Turquie, coût employeur et effet sur le coût de construction selon la part de main-d’œuvre."
 answer: "Le salaire minimum brut 2027 est de 42 966 TL, net 36 521,10 TL, soit +30,08 %. Si tous les salaires montent au même taux, un chantier avec 30 % de main-d’œuvre coûte environ 9 % de plus."
-date: 2026-12-30
+date: 2026-12-30T17:50:00+03:00
 tags: ["asgari-ücret", "maliyet", "gündem"]
 ---
 Le nouveau salaire minimum s’applique au 1er janvier 2027. Voici d’abord les chiffres officiels, puis le calcul de leur effet sur le coût total d’un chantier.

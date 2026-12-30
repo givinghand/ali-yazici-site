@@ -3,7 +3,7 @@ title: "Wie stark verteuert der Mindestlohn 2027 das Bauen in der Türkei?"
 seo: "Türkei Mindestlohn 2027 und Baukosten"
 description: "Mindestlohn 2027 in der Türkei, Arbeitgeberkosten und Wirkung auf die Baukosten nach Lohnanteil, mit Tabelle."
 answer: "Der Bruttomindestlohn 2027 beträgt 42.966 TL, netto 36.521,10 TL, plus 30,08 %. Steigen alle Löhne im selben Maß, erhöhen sich bei 30 % Lohnanteil die Gesamtkosten um etwa 9 %."
-date: 2026-12-30
+date: 2026-12-30T17:50:00+03:00
 tags: ["asgari-ücret", "maliyet", "gündem"]
 ---
 Der neue Mindestlohn gilt ab dem 1. Januar 2027. Zuerst die amtlichen Zahlen, dann die Rechnung, wie sich die Erhöhung auf die Gesamtkosten eines Bauprojekts auswirkt.

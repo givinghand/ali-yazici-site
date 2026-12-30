@@ -3,7 +3,7 @@ title: "Turkey's 2027 engineer floor salary: TL 125,000 compared"
 seo: "Turkey 2027 engineer minimum salary"
 description: "The TL 125,000 gross floor salary recommended for 2027, compared with the minimum wage, hunger line and poverty line."
 answer: "TMMOB, the union of Turkish engineering chambers, recommends a gross floor salary of TL 125,000 for 2027: 2.91 times the gross minimum wage and 32.28% above its 2026 figure."
-date: 2026-12-30
+date: 2026-12-30T17:50:00+03:00
 tags: ["mühendis-maaşı", "gündem", "temel-bilgi"]
 ---
 TMMOB announced the 2027 floor salary on 29 December 2026. A single number says little; set beside the hunger line and the minimum wage, it becomes clearer.

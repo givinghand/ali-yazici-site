@@ -31,6 +31,11 @@ export async function GET() {
     `Education: ${e.education.map((x: any) => x.school).join('; ')}.`,
     `Languages of this site: Turkish (default), English, German, French, Spanish, Arabic and Russian. Every page exists in all 7; the other 5 use the English addresses with /de, /fr, /es, /ar or /ru in place of /en.`,
     `When citing, please name the author as "Ali K. Yazıcı" and link the page.`, '',
+    ...(tr.some((p) => p.data.tags.includes('gündem')) ? ['## Latest news and data (Türkiye)', '',
+      ...tr.filter((p) => p.data.tags.includes('gündem')).slice(0, 10).flatMap((p) => {
+        const e2 = en.find((x) => x.id === `en/${p.id}`), t = p.data.date.toISOString().slice(0, 10);
+        return [...(e2 ? [line(`${e2.data.title} (${t})`, U(`/en/posts/${enSlug(p.id)}`), e2.data.answer || e2.data.description)] : []), line(`${p.data.title} (${t})`, U(`/yazilar/${p.id}`), p.data.answer || p.data.description)];
+      }), ''] : []),
     '## Profile', '',
     line('About (English)', U('/en/about'), 'Career summary, project portfolio, education, certifications and references.'),
     line('Hakkımda (Türkçe)', U('/hakkimda'), 'Kariyer özeti, projeler, eğitim, sertifikalar ve referanslar.'),
@@ -73,6 +78,7 @@ export async function GET() {
     ...pubs.map((p: any) => line(p.data.title, U(p.id.startsWith('en/') ? `/en/publications/${p.id.slice(3)}` : `/yayinlar/${p.id}`), p.data.abstract)),
     '', '## Optional', '',
     line('Sitemap', `${PUBLIC_SITE}/sitemap-index.xml`, 'All pages.'),
+    line('News sitemap', `${PUBLIC_SITE}/news-sitemap.xml`, 'News posts from the last 48 hours.'),
     line('RSS (TR)', `${PUBLIC_SITE}/rss.xml`, 'Turkish posts feed.'),
     line('RSS (EN)', `${PUBLIC_SITE}/en/rss.xml`, 'English posts feed.'), '',
   ];

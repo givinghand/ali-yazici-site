@@ -79,7 +79,7 @@ const ldImages = [
   ...postImageList(post.id, lang).map((im) => ({ '@type': 'ImageObject', url: PUBLIC_SITE + im.url, contentUrl: PUBLIC_SITE + im.url, width: im.w, height: im.h, caption: im.alt, description: `${im.alt} · ${d.title}`, inLanguage: locale(lang), representativeOfPage: false })),
 ];
 const ld = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'BlogPosting', headline: d.title, description: d.description, ...(d.answer ? { abstract: d.answer } : {}), datePublished: semaTarih(d.date), dateModified: semaTarih(d.updated || d.date), inLanguage: locale(lang), keywords: d.tags.join(', '), author: { '@type': 'Person', '@id': PERSON_ID, name: 'Ali K. Yazıcı', url: PUBLIC_SITE + (href('/hakkimda/', lang)) }, publisher: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, image: ldImages, thumbnailUrl: ldImages[0].url, wordCount: post.body.split(/\s+/).length, articleSection: ana ? metin(ana.konu, lang).ad : kat, mainEntityOfPage: pageUrl },
+  { '@type': d.tags.includes('gündem') ? 'NewsArticle' : 'BlogPosting', headline: d.title, description: d.description, ...(d.answer ? { abstract: d.answer } : {}), datePublished: semaTarih(d.date), dateModified: semaTarih(d.updated || d.date), inLanguage: locale(lang), keywords: d.tags.join(', '), author: { '@type': 'Person', '@id': PERSON_ID, name: 'Ali K. Yazıcı', url: PUBLIC_SITE + (href('/hakkimda/', lang)) }, publisher: { '@id': PERSON_ID }, isPartOf: { '@id': PUBLIC_SITE + '/#website' }, image: ldImages, thumbnailUrl: ldImages[0].url, wordCount: post.body.split(/\s+/).length, articleSection: ana ? metin(ana.konu, lang).ad : kat, mainEntityOfPage: pageUrl },
   ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
   { '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: T('Ana sayfa', 'Home'), item: PUBLIC_SITE + (href('/', lang)) },
@@ -95,6 +95,8 @@ if (ekSorular.length) {
 }
 ---
 <Base lang={lang} title={d.seo || d.title} description={d.description} type="article" bodyClass="oku" darkTop ekIcerde>
+  <meta slot="head" property="article:published_time" content={semaTarih(d.date)} />
+  <meta slot="head" property="article:modified_time" content={semaTarih(d.updated || d.date)} />
   <div class="prog" aria-hidden="true"></div>
   <PageStage lang={lang} variant="post" meta={[[T('Proje', 'Sheet'), kod], [T('Kategori', 'Category'), kat], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Yazar', 'Author'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
   <header class="phead wrap ph-art"><div class="article">

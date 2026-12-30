@@ -132,6 +132,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
   <title>{fullTitle}</title>
   <meta name="description" content={desc} />
   <meta name="author" content={FULL_NAME} />
+  <meta name="robots" content="max-image-preview:large" />
   <meta name="theme-color" content={marka ? '#4a0810' : '#0e2c4a'} />
   <link rel="canonical" href={canonical} />
   {LANGS.filter((x) => alts[x.code]).map((x) => <link rel="alternate" hreflang={x.code} href={absPage(alts[x.code]!)} />)}

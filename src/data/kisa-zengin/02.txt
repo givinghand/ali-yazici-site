@@ -1,0 +1,624 @@
+@blok-nizam
+tr
+U Blok nizamda birkaç bina yan yana gelerek tek bir kütle oluşturur; uçtaki binalar bir yandan bitişik, diğer yandan bahçelidir. Binalar ayrı ayrı yapılsa da cephe, kat yüksekliği ve derinlik imar planındaki ortak çizgiye uyar. Her binanın taşıyıcı sistemi bağımsızdır ve aralarında derz bulunur.
+N İmar planındaki blok sınırını, derinliği ve kat yüksekliğini okuyun.
+N Komşu parsellerde yapılmış binaların kot ve cephe çizgisini ölçün.
+N Derz genişliğini projeye göre koruyun, cephede derz profiliyle kapatın.
+H Komşu binanın kotunu ölçmeden projeyi bitirmek. Sahada döşemeler ve saçak çizgisi tutmaz.
+O Ruhsattan önce komşu parsellerin onaylı projelerindeki kot ve derinlik bilgisini belediyeden kontrol edin.
+T Komşu parsellerle aynı dönemde yapıyorsanız iksa ve vinç giderini paylaşacak şekilde anlaşın.
+Q Blok nizamda yan bahçe olur mu? | Yalnız bloğun uçlarında; aradaki binalarda yan bahçe yoktur.
+Q Binalar birbirine bağlı mı? | Yapısal olarak bağlı değildir, derzle ayrılır.
+S Sıra evlerde yan yana duran kapılar gibi: cephe tek görünür, her evin duvarı kendinindir.
+en
+U In block layout several buildings join into one mass; the end buildings are attached on one side and have a garden on the other. Though built separately, façade line, floor height and depth follow the zoning plan. Each building has its own structure, with a joint between them.
+N Read block limits, depth and floor height on the zoning plan.
+N Measure levels and façade lines of buildings already on neighbouring plots.
+N Keep the joint width of the design and cover it with a joint profile.
+H Finishing the design without measuring the neighbour’s levels. On site floors and eaves do not line up.
+O Before the permit, check levels and depths in the neighbours’ approved drawings at the municipality.
+T If neighbouring plots build at the same time, agree to share shoring and crane costs.
+Q Are there side gardens? | Only at the ends of the block.
+Q Are the buildings structurally linked? | No, a joint separates them.
+S Like terraced houses: the street sees one front, but each home has its own wall.
+de
+U Bei der Blockbauweise bilden mehrere Gebäude eine Baumasse; die Eckhäuser sind einseitig angebaut und haben auf der anderen Seite Garten. Auch wenn sie getrennt gebaut werden, folgen Bauflucht, Geschosshöhe und Tiefe dem Bebauungsplan. Jedes Haus hat sein eigenes Tragwerk, dazwischen eine Fuge.
+N Baugrenzen, Tiefe und Geschosshöhe aus dem Plan lesen.
+N Höhen und Bauflucht der Nachbarbauten einmessen.
+N Die Fugenbreite der Planung einhalten und mit Profil abdecken.
+H Die Planung abschließen, ohne die Nachbarhöhen zu messen. Auf der Baustelle passen Decken und Traufe nicht.
+O Vor dem Bauantrag Höhen und Tiefen in den genehmigten Plänen der Nachbarn prüfen.
+T Bauen die Nachbarn gleichzeitig, Verbau- und Krankosten gemeinsam vereinbaren.
+Q Gibt es Seitengärten? | Nur an den Blockenden.
+Q Sind die Häuser statisch verbunden? | Nein, eine Fuge trennt sie.
+S Wie Reihenhäuser: Von der Straße eine Front, doch jedes hat seine eigene Wand.
+fr
+U En îlot, plusieurs bâtiments forment un seul volume ; ceux des extrémités sont mitoyens d’un côté et ont un jardin de l’autre. Même construits séparément, alignement, hauteur et profondeur suivent le plan d’urbanisme. Chaque bâtiment a sa structure propre, avec un joint.
+N Lisez limites d’îlot, profondeur et hauteur sur le plan.
+N Relevez niveaux et alignements des bâtiments voisins.
+N Respectez la largeur de joint prévue et couvrez-le d’un profilé.
+H Finir le projet sans relever les niveaux voisins. Sur place, planchers et égouts ne s’alignent pas.
+O Avant le permis, vérifiez en mairie niveaux et profondeurs des projets voisins approuvés.
+T Si les parcelles voisines construisent en même temps, partagez blindage et grue.
+Q Y a-t-il des jardins latéraux ? | Seulement aux extrémités.
+Q Les bâtiments sont-ils liés ? | Non, un joint les sépare.
+S Comme des maisons en bande : une façade sur la rue, mais chaque maison a son mur.
+es
+U En manzana compacta varios edificios forman un solo volumen; los de los extremos se adosan por un lado y tienen retranqueo por el otro. Aunque se construyan por separado, alineación, altura y fondo siguen el planeamiento. Cada edificio tiene su estructura y una junta.
+N Lea límites del bloque, fondo y altura en el plano.
+N Mida cotas y alineaciones de los edificios vecinos.
+N Respete la junta del proyecto y tápela con un perfil.
+H Cerrar el proyecto sin medir las cotas vecinas. En obra no coinciden forjados ni aleros.
+O Antes de la licencia, revise en el ayuntamiento cotas y fondos de los proyectos vecinos aprobados.
+T Si los vecinos construyen a la vez, acuerden compartir entibación y grúa.
+Q ¿Hay retranqueos laterales? | Solo en los extremos.
+Q ¿Están unidos estructuralmente? | No, los separa una junta.
+S Como las casas adosadas: una sola fachada a la calle, pero cada una con su muro.
+ar
+U في نظام الكتلة تتجمع عدة مبانٍ في كتلة واحدة؛ مباني الأطراف متلاصقة من جهة ولها حديقة من الأخرى. رغم بنائها منفصلة يتبع خط الواجهة والارتفاع والعمق المخطط التنظيمي. لكل مبنى هيكله الخاص وبينها فاصل.
+N اقرأ حدود الكتلة والعمق وارتفاع الدور من المخطط.
+N قِس مناسيب وخطوط واجهات المباني المجاورة.
+N حافظ على عرض الفاصل حسب المشروع وغطّه بقطاع فاصل.
+H إنهاء التصميم دون قياس مناسيب الجيران. في الموقع لا تتطابق البلاطات والأفاريز.
+O قبل الترخيص تحقق في البلدية من المناسيب والأعماق في مشاريع الجيران المعتمدة.
+T إن كان الجيران يبنون في الفترة نفسها فاتفقوا على تقاسم تكلفة السند والرافعة.
+Q هل توجد حدائق جانبية؟ | في أطراف الكتلة فقط.
+Q هل المباني متصلة إنشائيًا؟ | لا، يفصلها فاصل.
+S مثل البيوت المتصلة في صف: واجهة واحدة للشارع ولكل بيت جداره.
+ru
+U При блокированной застройке несколько домов образуют один объём; крайние примыкают с одной стороны и имеют сад с другой. Даже если их строят отдельно, линия фасада, высота этажей и глубина следуют плану застройки. У каждого дома свой каркас, между ними шов.
+N Прочитайте границы блока, глубину и высоту этажа по плану.
+N Измерьте отметки и фасадные линии соседних домов.
+N Выдержите проектную ширину шва и закройте его профилем.
+H Закончить проект, не замерив отметки соседей. На площадке перекрытия и карнизы не совпадают.
+O До разрешения проверьте в администрации отметки и глубины в утверждённых проектах соседей.
+T Если соседи строятся одновременно, договоритесь делить расходы на крепление котлована и кран.
+Q Есть ли боковые сады? | Только на концах блока.
+Q Связаны ли дома конструктивно? | Нет, их разделяет шов.
+S Как таунхаусы: с улицы один фасад, а стена у каждого своя.
+@kaba-alci
+tr
+U Kaba alçı, tuğla, gazbeton ya da beton duvarın üstüne sürülerek yüzeyi düzleştirir. Kalın kat olduğu için duvardaki eğrilik ve küçük boşluklar burada kapatılır. Üstüne saten alçı ve boya gelir. Suya dayanıklı olmadığından ıslak hacimlerde ve dış cephede kullanılmaz.
+N Duvarı temizleyin, emici yüzeyi nemlendirin, pürüzsüz betona astar sürün.
+N Köşe profillerini ve ana mastar noktalarını şakülünde yerleştirin.
+N Alçıyı sürüp mastarla düzleyin; kuruyunca saten katına geçin.
+H Priz almaya başlayan harca su ekleyip yeniden kullanmak. Alçı tutunmaz ve ovalanınca dökülür.
+O Keşifte alçı sarfiyatını kalınlığa göre hesaplayın; eğri duvar sarfiyatı planın üstüne çıkarır.
+T Kalın alçıyla eğri duvar düzeltmek yerine duvar örgüsünü şakulünde yaptırın. Malzeme ve işçilik azalır.
+Q Kaba alçı banyoda kullanılır mı? | Önerilmez; alçı suyla temas eden yerde yumuşar.
+Q Üstüne hemen boya atılır mı? | Hayır. Kuruyana kadar beklenir, saten ve astar uygulanır.
+S Pasta kaplamasının ilk kalın katı gibi: şekli düzeltir, parlaklık üst katta gelir.
+en
+U Base coat gypsum plaster levels brick, aerated block or concrete walls. As a thick layer it takes out unevenness and small gaps. Finishing plaster and paint go on top. It is not water resistant, so it is not used in wet rooms or outside.
+N Clean the wall, damp absorbent surfaces and prime smooth concrete.
+N Set corner beads and screed points plumb.
+N Apply and rule off; move to the finish coat once dry.
+H Re-tempering plaster that has started to set by adding water. It does not bond and crumbles when rubbed.
+O Estimate consumption by thickness; uneven walls push it above plan.
+T Get the masonry plumb instead of correcting it with thick plaster. Material and labour fall.
+Q Can it be used in a bathroom? | Not advisable; gypsum softens where water reaches it.
+Q Can you paint straight away? | No. Wait until dry, then finish coat and primer.
+S Like the first thick layer on a cake: it sets the shape; the shine comes from the top.
+de
+U Gips-Unterputz gleicht Ziegel-, Porenbeton- oder Betonwände aus. Als dicke Lage nimmt er Unebenheiten und kleine Löcher auf. Darauf folgen Feinputz und Anstrich. Er ist nicht wasserbeständig, also nicht für Nassräume oder außen.
+N Wand reinigen, saugende Flächen annässen, glatten Beton grundieren.
+N Eckschienen und Lehren lotrecht setzen.
+N Auftragen, abziehen und nach dem Trocknen den Feinputz aufbringen.
+H Anziehenden Gips mit Wasser wieder gängig machen. Er haftet nicht und bröselt.
+O Den Verbrauch nach Dicke ansetzen; schiefe Wände erhöhen ihn.
+T Das Mauerwerk lotrecht ausführen lassen, statt dick auszugleichen. Material und Lohn sinken.
+Q Geht er ins Bad? | Nicht empfohlen; Gips weicht bei Wasser auf.
+Q Darf man gleich streichen? | Nein. Erst trocknen lassen, dann Feinputz und Grundierung.
+S Wie die erste dicke Schicht auf der Torte: Sie gibt die Form, der Glanz kommt oben.
+fr
+U Le plâtre de dégrossissage dresse les murs en brique, béton cellulaire ou béton. Appliqué en couche épaisse, il rattrape les défauts et petits trous. L’enduit de lissage et la peinture viennent ensuite. Non résistant à l’eau, il ne convient ni aux pièces humides ni à l’extérieur.
+N Nettoyez le mur, humidifiez les supports absorbants, primez le béton lisse.
+N Posez cornières et repères d’aplomb.
+N Appliquez, dressez à la règle ; passez au lissage après séchage.
+H Rebattre avec de l’eau un plâtre qui a commencé sa prise. Il n’adhère plus et s’effrite.
+O Estimez la consommation selon l’épaisseur ; des murs de travers la font grimper.
+T Exigez une maçonnerie d’aplomb plutôt qu’un rattrapage épais. Moins de matière et de main-d’œuvre.
+Q Peut-on l’utiliser en salle de bain ? | Déconseillé : le plâtre ramollit au contact de l’eau.
+Q Peut-on peindre aussitôt ? | Non. Après séchage, lissage puis impression.
+S Comme la première couche épaisse d’un gâteau : elle donne la forme, l’éclat vient au-dessus.
+es
+U El yeso grueso nivela tabiques de ladrillo, hormigón celular u hormigón. Al ir en capa gruesa corrige desplomes y huecos pequeños. Encima van el yeso fino y la pintura. No resiste el agua, así que no se usa en zonas húmedas ni en fachada.
+N Limpie la pared, humedezca soportes absorbentes e imprime el hormigón liso.
+N Coloque guardavivos y maestras a plomo.
+N Aplique y reglee; pase al fino cuando seque.
+H Reamasar con agua un yeso que ha empezado a fraguar. No agarra y se desmorona.
+O Calcule el consumo según el espesor; las paredes torcidas lo disparan.
+T Exija una fábrica a plomo en lugar de corregir con yeso grueso. Menos material y mano de obra.
+Q ¿Sirve para el baño? | No se recomienda; el yeso se ablanda con el agua.
+Q ¿Se puede pintar enseguida? | No. Tras secar, fino e imprimación.
+S Como la primera capa gruesa de una tarta: da la forma, el brillo llega arriba.
+ar
+U طبقة الجص الأساسية تسوّي جدران الطوب أو الخرسانة الخلوية أو الخرسانة. ولأنها سميكة تعالج عدم الاستواء والفتحات الصغيرة، ثم يأتي المعجون الناعم والدهان. لا تقاوم الماء فلا تُستخدم في الأماكن الرطبة أو الخارجية.
+N نظف الجدار ورطّب الأسطح الماصة وادهن أساسًا للخرسانة الملساء.
+N ثبّت زوايا الحماية ونقاط القدة رأسيًا.
+N افرد وسوِّ بالقدة وانتقل للطبقة الناعمة بعد الجفاف.
+H إضافة الماء إلى جص بدأ بالشك لإعادة استعماله. لا يلتصق ويتفتت.
+O احسب الاستهلاك حسب السماكة؛ الجدران المائلة ترفعه.
+T اطلب بناءً رأسيًا بدل تصحيحه بطبقة سميكة. تقل المواد والعمالة.
+Q هل يصلح للحمام؟ | لا يُنصح؛ الجص يلين بالماء.
+Q هل ندهن فورًا؟ | لا. بعد الجفاف تأتي الطبقة الناعمة والأساس.
+S مثل الطبقة السميكة الأولى على الكعكة: تعطي الشكل واللمعان يأتي فوقها.
+ru
+U Черновая гипсовая штукатурка выравнивает стены из кирпича, газоблока и бетона. Толстый слой убирает неровности и мелкие пустоты. Сверху идут шпаклёвка и краска. Она не водостойка, поэтому не годится для мокрых помещений и фасада.
+N Очистите стену, смочите впитывающие поверхности, гладкий бетон загрунтуйте.
+N Установите уголки и маяки по отвесу.
+N Нанесите и протяните правилом; после высыхания — финишный слой.
+H Разбавлять водой начавший схватываться гипс. Он не держится и крошится.
+O Расход считайте по толщине: кривые стены его увеличивают.
+T Добивайтесь ровной кладки вместо толстой штукатурки. Меньше материала и труда.
+Q Можно ли в ванной? | Не стоит: гипс размокает от воды.
+Q Можно сразу красить? | Нет. После высыхания — финиш и грунт.
+S Как первый толстый слой крема на торте: задаёт форму, блеск — сверху.
+@saten-alci
+tr
+U Saten alçı, çok ince taneli bir bitirme alçısıdır; kaba alçının ya da alçıpanın üstüne 1–2 mm kalınlıkta, genellikle 2 kat çekilir. Yüzeydeki iz ve gözenekleri kapatır, boya öncesi pürüzsüz zemin verir. Kuruduktan sonra zımparalanır, tozu alınır ve astarlanır.
+N Alt katın kuruduğunu ve sağlam olduğunu kontrol edin.
+N İlk katı ince çekin, kuruyunca ikinci katı dik yönde uygulayın.
+N Işığı yandan tutarak zımparalayın, tozu alın ve astar sürün.
+H Zımpara tozunu almadan boyamak. Boya tozun üstüne yapışır ve sonradan kalkar.
+O İmalat kabulünde yüzeyi yandan ışıkla kontrol etmeyi şartnameye yazın; tartışma azalır.
+T Saten öncesi elektrik ve tesisat kanallarını bitirin. Sonradan açılan kanal aynı duvarda işi 2 kez yaptırır.
+Q Saten alçı ile macun aynı mı? | İkisi de ince düzeltme katıdır; bileşimleri farklıdır, üretici talimatına bakılır.
+Q Kalın sürülebilir mi? | Hayır. Kalın kat çatlar; eksik kalınlık kaba alçıyla tamamlanır.
+S Ciltteki fondöten gibi: ince sürülür, alttaki eğriliği gizlemez ama yüzeyi eşitler.
+en
+U Finishing plaster is a very fine gypsum applied 1–2 mm thick, usually in 2 coats, over base plaster or plasterboard. It closes marks and pores and gives a smooth base for paint. Once dry it is sanded, dusted and primed.
+N Check the base coat is dry and sound.
+N Apply a thin first coat, then a second coat across it when dry.
+N Sand with a side light, remove dust and prime.
+H Painting over sanding dust. The paint sticks to dust and later peels.
+O Write into the specification that surfaces are checked with raking light; disputes fall.
+T Finish electrical and service chases first. A chase cut later means doing the same wall twice.
+Q Is it the same as filler? | Both are thin levelling coats with different compositions; follow the maker’s data.
+Q Can it go on thick? | No. Thick coats crack; build thickness with base plaster.
+S Like foundation on skin: applied thinly, it evens the surface but does not hide a crooked shape.
+de
+U Feinspachtel ist sehr feiner Gips, 1–2 mm, meist in 2 Lagen auf Unterputz oder Gipskarton. Er schließt Spuren und Poren und ergibt einen glatten Anstrichgrund. Nach dem Trocknen wird geschliffen, entstaubt und grundiert.
+N Prüfen, ob der Untergrund trocken und tragfähig ist.
+N Dünn auftragen, die 2. Lage quer nach dem Trocknen.
+N Mit Streiflicht schleifen, entstauben, grundieren.
+H Auf Schleifstaub streichen. Die Farbe haftet am Staub und löst sich später.
+O Die Prüfung mit Streiflicht ins Leistungsverzeichnis schreiben; das spart Streit.
+T Schlitze für Elektro und Sanitär vorher fertigstellen. Spätere Schlitze bedeuten doppelte Arbeit.
+Q Ist das dasselbe wie Spachtelmasse? | Beides sind dünne Ausgleichslagen, anders zusammengesetzt; Herstellerangaben beachten.
+Q Darf er dick aufgetragen werden? | Nein. Dicke Lagen reißen; Dicke mit Unterputz herstellen.
+S Wie Make-up: dünn aufgetragen, gleicht es aus, verbirgt aber keine schiefe Form.
+fr
+U L’enduit de finition est un plâtre très fin, appliqué en 1–2 mm, souvent en 2 passes, sur plâtre de fond ou plaque de plâtre. Il bouche traces et pores avant peinture. Sec, on le ponce, on dépoussière et on imprime.
+N Vérifiez que le fond est sec et sain.
+N Passez une couche mince, puis une seconde croisée après séchage.
+N Poncez à la lumière rasante, dépoussiérez et imprimez.
+H Peindre sur la poussière de ponçage. La peinture tient à la poussière et se décolle.
+O Inscrivez au cahier des charges le contrôle à la lumière rasante ; moins de litiges.
+T Terminez saignées électriques et plomberie avant. Une saignée tardive fait refaire le mur.
+Q Est-ce le même produit que l’enduit à joint ? | Ce sont deux finitions minces de composition différente ; suivez la fiche.
+Q Peut-on l’appliquer épais ? | Non, il fissure ; faites l’épaisseur au plâtre de fond.
+S Comme un fond de teint : en fine couche, il unifie sans cacher une forme tordue.
+es
+U El yeso fino es un yeso muy molido que se aplica en 1–2 mm, normalmente en 2 manos, sobre yeso grueso o placa. Cierra marcas y poros y deja base lisa para pintar. Seco, se lija, se limpia el polvo y se imprima.
+N Compruebe que la base esté seca y firme.
+N Dé una mano fina y, seca, otra cruzada.
+N Lije con luz rasante, quite el polvo e imprima.
+H Pintar sobre el polvo del lijado. La pintura se pega al polvo y luego se despega.
+O Indique en el pliego la revisión con luz rasante; se evitan disputas.
+T Termine antes las rozas de instalaciones. Una roza tardía obliga a repetir la pared.
+Q ¿Es igual que la masilla? | Ambas son capas finas con composición distinta; siga al fabricante.
+Q ¿Puede ir grueso? | No, fisura; el espesor se da con yeso grueso.
+S Como el maquillaje: en capa fina iguala, pero no oculta una forma torcida.
+ar
+U المعجون الجصي الناعم جص دقيق جدًا يُطبق بسماكة 1–2 مم، غالبًا على طبقتين فوق الجص الأساسي أو ألواح الجبس. يغلق الآثار والمسام ويعطي سطحًا ناعمًا للدهان. بعد الجفاف يُصنفر ويُزال الغبار ويُدهن الأساس.
+N تأكد أن الطبقة السفلية جافة وسليمة.
+N افرد طبقة رقيقة ثم طبقة ثانية متعامدة بعد الجفاف.
+N صنفر بإضاءة جانبية وأزل الغبار وادهن الأساس.
+H الدهان فوق غبار الصنفرة. يلتصق الدهان بالغبار ثم يتقشر.
+O اذكر في المواصفات فحص السطح بإضاءة جانبية؛ تقل النزاعات.
+T أنهِ مسارات الكهرباء والسباكة أولًا. الفتح لاحقًا يعني عمل الجدار مرتين.
+Q هل هو نفسه المعجون الجاهز؟ | كلاهما طبقة تسوية رقيقة بتركيب مختلف؛ اتبع تعليمات المصنع.
+Q هل يُطبق سميكًا؟ | لا، يتشقق؛ تُبنى السماكة بالجص الأساسي.
+S مثل كريم الأساس: طبقة رقيقة توحّد السطح لكنها لا تخفي شكلًا مائلًا.
+ru
+U Финишная гипсовая шпаклёвка очень мелкая, наносится слоем 1–2 мм, обычно в 2 прохода, по черновой штукатурке или гипсокартону. Она закрывает следы и поры и готовит гладкое основание под краску. После высыхания шлифуют, обеспыливают и грунтуют.
+N Проверьте, что основание сухое и прочное.
+N Нанесите тонкий слой, после высыхания — второй поперёк.
+N Шлифуйте при боковом свете, удалите пыль и загрунтуйте.
+H Красить по шлифовальной пыли. Краска держится за пыль и потом отслаивается.
+O Впишите в ТЗ приёмку поверхности при боковом свете: споров меньше.
+T Сначала закончите штробы под электрику и трубы. Поздняя штроба — стену делать дважды.
+Q Это то же, что шпаклёвка? | Обе — тонкие выравнивающие слои разного состава; следуйте инструкции.
+Q Можно толстым слоем? | Нет, трескается; толщину набирают штукатуркой.
+S Как тональный крем: тонко выравнивает, но кривую форму не скроет.
+@boya-astari
+tr
+U Boya astarı, boyayla yüzey arasında köprü görevi görür. Emiciliği eşitler, tozu bağlar, boyanın tutunmasını ve kapatıcılığını artırır. Alçı, sıva, alçıpan, ahşap ve metal için ayrı astarlar vardır; yüzeye uygun olan seçilir. Astar kurumadan boya sürülmez.
+N Yüzeyi zımparalayıp tozunu alın, rutubet varsa nedenini giderin.
+N Üreticinin belirttiği oranda inceltip rulo ile eşit sürün.
+N Kuruma süresini bekledikten sonra boyaya geçin.
+H Astarı su gibi inceltip geçiştirmek. Yüzey eşitlenmez, boyada bantlar görünür.
+O Şartnameye astar ve boyayı aynı üretici sistemi olarak yazın; garanti bu şekilde istenebilir.
+T Doğru astar, son kat boya sarfiyatını düşürür; üstüne 3. kat boya atmaktan ucuzdur.
+Q Eski boyalı duvara astar gerekir mi? | Yüzey tozuyorsa, lekeliyse ya da renk çok değişiyorsa gerekir.
+Q Alçıpana hangi astar? | Alçı esaslı yüzeye uygun, su bazlı bir astar seçilir.
+S Tırnak bakımındaki baz kat gibi: görünmez ama üstteki rengin tutunmasını sağlar.
+en
+U Primer bridges paint and surface. It evens suction, binds dust and improves adhesion and coverage. There are separate primers for gypsum, render, plasterboard, timber and metal; choose the one for the surface. Do not paint before it is dry.
+N Sand and dust the surface; fix the cause of any damp.
+N Thin as the maker states and roll evenly.
+N Wait the drying time, then paint.
+H Watering primer down and skimming over. The surface stays uneven and bands show.
+O Specify primer and paint as one maker’s system so a warranty can be claimed.
+T The right primer cuts topcoat consumption and is cheaper than a 3rd coat.
+Q Do old painted walls need primer? | If they dust, are stained or change colour strongly, yes.
+Q Which primer for plasterboard? | A water-based primer suited to gypsum surfaces.
+S Like a base coat on nails: unseen, but it makes the colour stick.
+de
+U Die Grundierung verbindet Farbe und Untergrund. Sie gleicht die Saugfähigkeit aus, bindet Staub und verbessert Haftung und Deckkraft. Für Gips, Putz, Gipskarton, Holz und Metall gibt es eigene Grundierungen. Erst nach dem Trocknen streichen.
+N Untergrund schleifen und entstauben, Feuchteursache beseitigen.
+N Nach Herstellerangabe verdünnen und gleichmäßig rollen.
+N Trocknungszeit abwarten, dann streichen.
+H Grundierung stark verwässern. Der Untergrund bleibt ungleich, Streifen erscheinen.
+O Grundierung und Farbe als System eines Herstellers ausschreiben, damit Gewährleistung gilt.
+T Die passende Grundierung senkt den Farbverbrauch und ist billiger als ein 3. Anstrich.
+Q Braucht alter Anstrich Grundierung? | Ja, wenn er kreidet, fleckig ist oder der Ton stark wechselt.
+Q Welche für Gipskarton? | Eine wasserbasierte Grundierung für Gipsuntergründe.
+S Wie der Unterlack beim Nagellack: unsichtbar, aber die Farbe hält.
+fr
+U L’impression fait le lien entre peinture et support. Elle régule l’absorption, fixe la poussière et améliore adhérence et pouvoir couvrant. Il en existe pour plâtre, enduit, plaque, bois et métal. Ne peignez qu’une fois sèche.
+N Poncez, dépoussiérez et traitez la cause d’humidité.
+N Diluez selon la fiche et appliquez au rouleau régulièrement.
+N Respectez le séchage avant de peindre.
+H Diluer l’impression à l’excès. Le support reste inégal et des bandes apparaissent.
+O Prescrivez impression et peinture d’un même système pour obtenir la garantie.
+T Une bonne impression réduit la consommation de finition et coûte moins qu’une 3e couche.
+Q Faut-il imprimer un ancien mur peint ? | Oui s’il farine, est taché ou change fortement de teinte.
+Q Quelle impression pour la plaque de plâtre ? | Une impression à l’eau pour supports plâtre.
+S Comme la base d’un vernis à ongles : invisible, elle fait tenir la couleur.
+es
+U La imprimación une pintura y soporte. Iguala la absorción, fija el polvo y mejora adherencia y cubrición. Las hay para yeso, mortero, placa, madera y metal. No se pinta hasta que seque.
+N Lije, quite el polvo y corrija la causa de humedades.
+N Diluya según el fabricante y aplique a rodillo por igual.
+N Respete el secado antes de pintar.
+H Aguar en exceso la imprimación. El soporte queda desigual y salen bandas.
+O Prescriba imprimación y pintura del mismo sistema para exigir garantía.
+T La imprimación correcta reduce el gasto de pintura y cuesta menos que una 3.ª mano.
+Q ¿Hace falta sobre pintura vieja? | Sí si hace polvo, tiene manchas o cambia mucho el color.
+Q ¿Cuál para placa de yeso? | Una al agua para soportes de yeso.
+S Como la base del esmalte de uñas: no se ve, pero sujeta el color.
+ar
+U طلاء الأساس جسر بين الدهان والسطح. يوحّد الامتصاص ويثبت الغبار ويزيد الالتصاق والتغطية. توجد أساسات مختلفة للجص واللياسة وألواح الجبس والخشب والمعدن. لا يُدهن قبل جفافه.
+N صنفر وأزل الغبار وعالج سبب الرطوبة إن وجد.
+N خفف حسب تعليمات المصنع وافرد بالرول بالتساوي.
+N انتظر زمن الجفاف ثم ادهن.
+H تخفيف الأساس بماء كثير. يبقى السطح غير متجانس وتظهر أشرطة.
+O حدد في المواصفات الأساس والدهان كنظام من مصنع واحد ليمكن طلب الضمان.
+T الأساس المناسب يقلل استهلاك الدهان وهو أرخص من طبقة ثالثة.
+Q هل يحتاج الجدار المدهون قديمًا إلى أساس؟ | نعم إن كان يغبّر أو فيه بقع أو يتغير اللون كثيرًا.
+Q أي أساس لألواح الجبس؟ | أساس مائي مناسب للأسطح الجبسية.
+S مثل طبقة الأساس في طلاء الأظافر: لا تُرى لكنها تثبت اللون.
+ru
+U Грунтовка связывает краску с основанием. Она выравнивает впитывание, связывает пыль, улучшает сцепление и укрывистость. Для гипса, штукатурки, гипсокартона, дерева и металла есть свои составы. Красить можно только после высыхания.
+N Отшлифуйте и обеспыльте, устраните причину сырости.
+N Разведите по инструкции и равномерно нанесите валиком.
+N Дождитесь высыхания и красьте.
+H Сильно разбавить грунт водой. Основание остаётся неровным, видны полосы.
+O Задавайте грунт и краску как систему одного производителя, чтобы действовала гарантия.
+T Правильный грунт снижает расход краски и дешевле 3-го слоя.
+Q Нужна ли грунтовка по старой краске? | Да, если она пылит, в пятнах или цвет сильно меняется.
+Q Какой грунт для гипсокартона? | Водный грунт для гипсовых оснований.
+S Как базовый слой под лак для ногтей: не виден, но цвет держится.
+@mala
+tr
+U Mala; sıva, alçı, yapıştırıcı ve harcı alıp yüzeye yayan ve düzelten el aletidir. Üçgen mala örgüde, düz çelik mala perdahta, dişli mala seramik yapıştırmada kullanılır. Doğru mala seçimi hem yüzey kalitesini hem malzeme sarfiyatını etkiler.
+N İşe uygun tipi ve diş boyunu seçin.
+N Harcı eşit kalınlıkta yayın; yapıştırıcıda dişleri tek yöne çekin.
+N İş arasında ve sonunda temizleyip kuru yerde saklayın.
+H Seramikte küçük dişli mala kullanmak. Karonun altında boşluk kalır ve karo kırılır.
+O Seramik şartnamesine karo boyuna göre diş ölçüsünü ve gerekiyorsa karo arkasına da sürmeyi yazın.
+T Doğru diş boyu yapıştırıcı fazlasını önler; büyük alanda torba sayısı belirgin azalır.
+Q Dişli mala ne için? | Yapıştırıcıyı eşit kalınlıkta yaymak ve altında hava kalmaması için.
+Q Çelik mala paslanır mı? | Yıkanıp kurulanmazsa paslanır; paslanmaz çelik tipleri vardır.
+S Ekmeğe tereyağı süren bıçak gibi: her yere aynı kalınlıkta yaymak için doğru ağız gerekir.
+en
+U A trowel picks up, spreads and finishes mortar, plaster and adhesive. A pointed trowel is used for masonry, a flat steel one for finishing and a notched one for tiling. The right choice affects finish and material use.
+N Choose the type and notch size for the job.
+N Spread evenly; comb tile adhesive in one direction.
+N Clean during and after work and store dry.
+H Using a small notch for large tiles. Voids remain under the tile and it cracks.
+O Specify notch size by tile size in the tiling spec, with back-buttering where needed.
+T The correct notch avoids wasted adhesive; over a large area the bag count drops noticeably.
+Q What is a notched trowel for? | To spread adhesive at an even depth without trapped air.
+Q Does a steel trowel rust? | Yes if not washed and dried; stainless types exist.
+S Like a butter knife on bread: you need the right edge to spread evenly.
+de
+U Die Kelle nimmt Mörtel, Putz und Kleber auf, verteilt und glättet. Die Maurerkelle für das Mauern, die Glättkelle für Oberflächen, die Zahnkelle beim Fliesen. Die Wahl beeinflusst Fläche und Verbrauch.
+N Typ und Zahnung passend zur Arbeit wählen.
+N Gleichmäßig auftragen, Fliesenkleber in eine Richtung kämmen.
+N Zwischendurch und am Ende reinigen und trocken lagern.
+H Kleine Zahnung für große Fliesen. Hohlstellen bleiben und die Fliese bricht.
+O Zahnung nach Fliesenformat ausschreiben, bei Bedarf Buttering-Floating.
+T Die richtige Zahnung vermeidet Kleberverschwendung; auf großen Flächen spart das Säcke.
+Q Wozu die Zahnkelle? | Für gleiche Kleberdicke ohne Lufteinschlüsse.
+Q Rostet die Kelle? | Ungereinigt ja; es gibt Edelstahlkellen.
+S Wie ein Buttermesser: Mit der richtigen Kante wird alles gleich dick.
+fr
+U La truelle prend, étale et finit mortier, plâtre et colle. La truelle pointue sert à maçonner, la lisseuse à finir et la peigne à carreler. Le choix influe sur la finition et la consommation.
+N Choisissez le type et la denture selon le travail.
+N Étalez régulièrement ; peignez la colle dans un seul sens.
+N Nettoyez pendant et après, rangez au sec.
+H Une petite denture pour de grands carreaux. Des vides restent sous le carreau, qui casse.
+O Indiquez dans le CCTP la denture selon le format, avec double encollage si besoin.
+T La bonne denture évite le gaspillage de colle ; sur grande surface, des sacs en moins.
+Q À quoi sert la taloche crantée ? | À étaler la colle à épaisseur régulière sans bulles.
+Q La lame rouille-t-elle ? | Oui sans lavage ; il existe des lames inox.
+S Comme un couteau à beurre : la bonne lame donne la même épaisseur partout.
+es
+U La llana y la paleta toman, extienden y rematan mortero, yeso y adhesivo. La paleta sirve para levantar fábrica, la llana lisa para acabar y la dentada para alicatar. La elección influye en el acabado y el consumo.
+N Elija tipo y tamaño de diente según el trabajo.
+N Extienda por igual; peine el adhesivo en una dirección.
+N Limpie durante y al final y guarde en seco.
+H Usar diente pequeño en piezas grandes. Quedan huecos bajo la pieza y se rompe.
+O Indique en el pliego el diente según el formato y, si hace falta, doble encolado.
+T El diente correcto evita desperdiciar adhesivo; en superficies grandes ahorra sacos.
+Q ¿Para qué la llana dentada? | Para extender adhesivo con espesor uniforme y sin aire.
+Q ¿Se oxida? | Sí si no se limpia; las hay de acero inoxidable.
+S Como el cuchillo de la mantequilla: con el filo adecuado queda igual en todas partes.
+ar
+U المالج أداة تأخذ المونة والجص واللاصق وتفرده وتنهي سطحه. المسطرين المدبب للبناء، والمالج المستوي للتشطيب، والمشرشر لتركيب البلاط. اختياره يؤثر في جودة السطح واستهلاك المواد.
+N اختر النوع ومقاس الأسنان حسب العمل.
+N افرد بالتساوي ومشّط لاصق البلاط في اتجاه واحد.
+N نظف أثناء العمل وبعده واحفظه جافًا.
+H استخدام أسنان صغيرة لبلاط كبير. تبقى فراغات تحت البلاطة فتنكسر.
+O حدد في مواصفات البلاط مقاس الأسنان حسب حجم البلاطة، مع الدهن على ظهرها عند الحاجة.
+T المقاس الصحيح يمنع هدر اللاصق؛ في المساحات الكبيرة يقل عدد الأكياس.
+Q ما فائدة المالج المشرشر؟ | فرد اللاصق بسماكة متساوية دون هواء محبوس.
+Q هل يصدأ؟ | نعم إن لم يُغسل ويُجفف؛ وتوجد أنواع من الفولاذ المقاوم للصدأ.
+S مثل سكين الزبدة: الحافة المناسبة تعطي سماكة واحدة.
+ru
+U Мастерок и гладилка набирают, распределяют и заглаживают раствор, гипс и клей. Треугольный мастерок — для кладки, гладилка — для отделки, зубчатая — для плитки. Выбор влияет на качество и расход.
+N Подберите тип и размер зуба под работу.
+N Наносите ровно; клей прочёсывайте в одном направлении.
+N Очищайте во время и после работы, храните сухим.
+H Мелкий зуб под крупную плитку. Под ней остаются пустоты, и она трескается.
+O Указывайте в ТЗ зуб по формату плитки и при необходимости нанесение на тыльную сторону.
+T Правильный зуб не даёт перерасхода клея: на больших площадях это мешки.
+Q Зачем зубчатая гладилка? | Чтобы слой клея был равномерным и без воздуха.
+Q Ржавеет ли инструмент? | Да, если не мыть; есть нержавеющие.
+S Как нож для масла: с подходящей кромкой слой ровный везде.
+@harc
+tr
+U Harç; çimento, kireç ya da alçı gibi bir bağlayıcının kum ve suyla karışımıdır. Örgüde tuğlaları birbirine bağlar ve yükü eşit yayar, sıvada yüzeyi kaplar. Hazır torba harçlar oranı sabit tutar. Karışım oranı ve su miktarı dayanımı belirler.
+N Yapılacak işe uygun harç sınıfını ve oranı belirleyin.
+N Kuru karışımı hazırlayıp suyu azar azar ekleyin.
+N Hazırladığınızı priz başlamadan kullanın, yüzeyi güneşten koruyun.
+H Harcı işlemesi kolaylaşsın diye fazla sulandırmak. Kuruyunca büzülüp çatlar.
+O Örgü ve sıva metrajında harç sarfiyatını birim alan için yazıp torba siparişini buna göre verin.
+T Hazır harçta silo kullanmak büyük işte torba taşıma, dökülme ve karışım hatasını azaltır.
+Q Harç ile beton farkı nedir? | Harçta iri agrega yoktur; taşıyıcı eleman için beton kullanılır.
+Q Kireç neden katılır? | Harcı yumuşak ve işlenebilir yapar, çatlamayı azaltır.
+S Sandviçteki krema gibi: parçaları birbirine tutturur ve aradaki boşluğu doldurur.
+en
+U Mortar is a binder such as cement, lime or gypsum mixed with sand and water. In masonry it bonds units and spreads load; in plastering it covers the surface. Factory bagged mortar keeps proportions constant. Mix ratio and water decide strength.
+N Choose the mortar class and ratio for the job.
+N Mix dry, then add water a little at a time.
+N Use before setting starts and protect fresh work from sun.
+H Adding too much water to make it easy to work. It shrinks and cracks on drying.
+O State mortar consumption per unit area in the take-off and order bags accordingly.
+T On large jobs a silo of dry mortar cuts bag handling, spillage and mixing errors.
+Q Mortar versus concrete? | Mortar has no coarse aggregate; structural members use concrete.
+Q Why add lime? | It makes mortar softer and more workable and reduces cracking.
+S Like the filling in a sandwich: it holds the pieces and fills the gap.
+de
+U Mörtel ist ein Bindemittel wie Zement, Kalk oder Gips mit Sand und Wasser. Im Mauerwerk verbindet er Steine und verteilt Lasten, beim Putzen deckt er die Fläche. Werktrockenmörtel hält die Anteile konstant. Mischung und Wasser bestimmen die Festigkeit.
+N Mörtelklasse und Mischung passend wählen.
+N Trocken mischen und Wasser nach und nach zugeben.
+N Vor Erstarrungsbeginn verarbeiten und vor Sonne schützen.
+H Zu viel Wasser für leichtes Verarbeiten. Beim Trocknen schwindet und reißt er.
+O Den Verbrauch je Fläche ansetzen und Säcke danach bestellen.
+T Bei großen Baustellen spart ein Silo Sackhandling, Verlust und Mischfehler.
+Q Mörtel oder Beton? | Mörtel hat keine grobe Gesteinskörnung; tragende Bauteile brauchen Beton.
+Q Warum Kalk? | Er macht den Mörtel geschmeidiger und mindert Risse.
+S Wie die Füllung im Sandwich: Sie hält zusammen und füllt die Lücke.
+fr
+U Le mortier est un liant (ciment, chaux ou plâtre) mélangé à du sable et de l’eau. En maçonnerie il lie les éléments et répartit la charge, en enduit il couvre la surface. Le mortier prêt en sac garde des proportions constantes. Dosage et eau font la résistance.
+N Choisissez la classe et le dosage adaptés.
+N Mélangez à sec puis ajoutez l’eau progressivement.
+N Employez avant la prise et protégez du soleil.
+H Trop d’eau pour faciliter la pose. En séchant, il se rétracte et fissure.
+O Indiquez la consommation au m² au métré et commandez les sacs en conséquence.
+T Sur grand chantier, un silo réduit manutention de sacs, pertes et erreurs de dosage.
+Q Mortier ou béton ? | Le mortier n’a pas de gros granulats ; les éléments porteurs demandent du béton.
+Q Pourquoi de la chaux ? | Elle assouplit le mortier et limite la fissuration.
+S Comme la garniture d’un sandwich : elle tient les morceaux et comble le vide.
+es
+U El mortero es un conglomerante (cemento, cal o yeso) con arena y agua. En fábrica une las piezas y reparte la carga; en revoco cubre la superficie. El mortero seco en saco mantiene las proporciones. Dosificación y agua marcan la resistencia.
+N Elija la clase y dosificación según el trabajo.
+N Mezcle en seco y añada agua poco a poco.
+N Úselo antes del fraguado y proteja del sol.
+H Echar agua de más para trabajarlo mejor. Al secar retrae y fisura.
+O Indique el consumo por m² en la medición y pida los sacos según eso.
+T En obras grandes, un silo reduce manejo de sacos, pérdidas y errores de mezcla.
+Q ¿Mortero u hormigón? | El mortero no lleva árido grueso; lo estructural es de hormigón.
+Q ¿Por qué cal? | Lo hace más trabajable y reduce fisuras.
+S Como el relleno de un bocadillo: une las piezas y rellena el hueco.
+ar
+U المونة مادة رابطة كالإسمنت أو الجير أو الجص مخلوطة بالرمل والماء. في البناء تربط الطوب وتوزع الحمل، وفي اللياسة تغطي السطح. المونة الجاهزة في أكياس تحفظ النسب ثابتة. نسبة الخلط والماء تحددان المقاومة.
+N حدد صنف المونة ونسبتها حسب العمل.
+N اخلط على الناشف ثم أضف الماء تدريجيًا.
+N استعملها قبل بدء الشك واحمِ العمل من الشمس.
+H زيادة الماء لتسهيل العمل. عند الجفاف تنكمش وتتشقق.
+O اذكر استهلاك المونة لكل متر مربع في الحصر واطلب الأكياس على أساسه.
+T في المشاريع الكبيرة يقلل السيلو من نقل الأكياس والهدر وأخطاء الخلط.
+Q ما الفرق بين المونة والخرسانة؟ | المونة بلا ركام خشن؛ العناصر الحاملة تحتاج خرسانة.
+Q لماذا يضاف الجير؟ | يجعل المونة أطرى وأسهل ويقلل التشقق.
+S مثل حشوة الشطيرة: تمسك القطع وتملأ الفراغ.
+ru
+U Раствор — это вяжущее (цемент, известь или гипс) с песком и водой. В кладке он связывает камни и распределяет нагрузку, в штукатурке покрывает поверхность. Сухие смеси в мешках держат пропорции. Состав и количество воды определяют прочность.
+N Выберите марку и состав под работу.
+N Смешайте насухо, воду добавляйте постепенно.
+N Используйте до начала схватывания, берегите от солнца.
+H Лить много воды для удобства. При высыхании раствор усаживается и трескается.
+O В ведомости указывайте расход на м² и по нему заказывайте мешки.
+T На крупных объектах силос сокращает переноску мешков, потери и ошибки смешивания.
+Q Раствор или бетон? | В растворе нет крупного заполнителя; несущие элементы — из бетона.
+Q Зачем известь? | Она делает раствор пластичнее и уменьшает трещины.
+S Как начинка в бутерброде: держит части и заполняет зазор.
+@temel-kirisi
+tr
+U Temel kirişi, tekil temelleri ya da kazık başlıklarını birbirine bağlar. Deprem sırasında temellerin birbirinden bağımsız hareket etmesini ve farklı ötelenmesini sınırlar. Bodrumsuz yapılarda zemin kat duvarlarını da taşıyabilir. Donatısı temel ve kolonla düzgün kenetlenmelidir.
+N Aks ve kotu aplikasyonla işaretleyin, grobetonu dökün.
+N Donatıyı temel içine projedeki kenetlenme boyuyla sokun, etriyeleri sık yerlerde eksiksiz bağlayın.
+N Kalıbı kurup betonu temelle uyumlu dökün, derz yerini projeye göre seçin.
+H Kiriş donatısını kolon düğümünde kısa bırakmak. Bağlantı beklendiği gibi çalışmaz.
+O Kenetlenme ve bindirme boylarını imalat listesinde ayrı gösterin; demir kesiminden önce kontrol edilir.
+T Temel kotlarını mümkün olduğunca eşitleyin. Kademeli kiriş kalıp ve kazı işçiliğini artırır.
+Q Temel kirişi şart mı? | Deprem bölgesinde tekil temeller çoğunlukla bağ kirişiyle bağlanır; karar statik projenindir.
+Q Radye temelde de olur mu? | Radye tek parça döşeme olduğundan ayrıca bağ kirişi genellikle gerekmez.
+S Masa ayaklarını birbirine bağlayan alt çıta gibi: ayaklar tek tek oynamaz.
+en
+U A tie beam connects pad footings or pile caps. In an earthquake it limits footings moving independently and drifting differently. Without a basement it may also carry ground floor walls. Its bars must be properly anchored into footing and column.
+N Set out line and level and cast blinding.
+N Take bars into the footing with the designed anchorage and fix all closely spaced links.
+N Form and pour together with the footing as the design allows.
+H Leaving beam bars short at the column joint. The connection does not work as intended.
+O Show anchorage and lap lengths separately in the bar schedule and check before cutting.
+T Keep footing levels equal where possible. Stepped beams add formwork and excavation labour.
+Q Is a tie beam required? | In seismic areas pad footings are usually tied; the structural design decides.
+Q Is it needed on a raft? | A raft is one slab, so separate tie beams are normally not needed.
+S Like the rail joining table legs: the legs cannot move on their own.
+de
+U Zerrbalken verbinden Einzelfundamente oder Pfahlkopfplatten. Bei Erdbeben begrenzen sie unabhängige Bewegungen der Fundamente. Ohne Keller tragen sie auch Erdgeschosswände. Die Bewehrung muss sauber in Fundament und Stütze verankert sein.
+N Achse und Höhe abstecken, Sauberkeitsschicht einbringen.
+N Stäbe mit geplanter Verankerung ins Fundament führen, alle Bügel setzen.
+N Einschalen und nach Plan zusammen mit dem Fundament betonieren.
+H Balkenstäbe am Stützenknoten zu kurz lassen. Der Anschluss wirkt nicht wie geplant.
+O Verankerungs- und Stoßlängen in der Biegeliste ausweisen und vor dem Schneiden prüfen.
+T Fundamenthöhen möglichst gleich halten; Versprünge kosten Schalung und Aushub.
+Q Ist der Balken Pflicht? | In Erdbebengebieten werden Einzelfundamente meist verbunden; die Statik entscheidet.
+Q Auch bei Plattengründung? | Eine Bodenplatte ist zusammenhängend, separate Balken sind meist unnötig.
+S Wie die Querstrebe am Tisch: Kein Bein bewegt sich allein.
+fr
+U La longrine relie les semelles isolées ou les têtes de pieux. En séisme elle limite les mouvements indépendants des fondations. Sans sous-sol, elle peut porter les murs du rez-de-chaussée. Ses aciers doivent être bien ancrés dans la semelle et le poteau.
+N Implantez axe et niveau, coulez le béton de propreté.
+N Ancrez les aciers selon le plan et posez tous les cadres rapprochés.
+N Coffrez et coulez avec la semelle comme prévu.
+H Laisser les aciers trop courts au nœud poteau. La liaison ne fonctionne pas comme prévu.
+O Indiquez ancrages et recouvrements dans la nomenclature et contrôlez avant découpe.
+T Égalisez les niveaux de fondation ; les longrines en gradins coûtent coffrage et terrassement.
+Q La longrine est-elle obligatoire ? | En zone sismique les semelles isolées sont généralement reliées ; l’étude décide.
+Q Et sur radier ? | Le radier est monolithe, des longrines séparées sont rarement utiles.
+S Comme la traverse sous une table : les pieds ne bougent pas chacun de leur côté.
+es
+U La viga de atado une zapatas aisladas o encepados. En un sismo limita que las cimentaciones se muevan por separado. Sin sótano puede cargar los muros de planta baja. Su armado debe anclar bien en zapata y pilar.
+N Replantee eje y cota y hormigone la limpieza.
+N Ancle las barras según proyecto y coloque todos los cercos.
+N Encofre y hormigone con la zapata según se prevea.
+H Dejar cortas las barras en el nudo del pilar. La unión no trabaja como se espera.
+O Indique anclajes y solapes en el despiece y revíselos antes de cortar.
+T Iguale cotas de cimentación cuando pueda; las vigas escalonadas suman encofrado y excavación.
+Q ¿Es obligatoria? | En zonas sísmicas las zapatas suelen atarse; lo decide el cálculo.
+Q ¿También en losa? | La losa es continua, normalmente no necesita vigas de atado.
+S Como el travesaño de una mesa: ninguna pata se mueve sola.
+ar
+U شداد الأساس يربط القواعد المنفصلة أو هامات الأوتاد. يحد عند الزلزال من حركة الأساسات منفصلة عن بعضها. في المباني دون قبو قد يحمل جدران الدور الأرضي. يجب تثبيت حديده جيدًا داخل القاعدة والعمود.
+N وقّع المحور والمنسوب وصب خرسانة النظافة.
+N أدخل القضبان بطول التماسك المصمم وثبّت كل الكانات المتقاربة.
+N ركّب القالب وصب مع القاعدة حسب المشروع.
+H ترك قضبان الشداد قصيرة عند عقدة العمود. لا تعمل الوصلة كما يجب.
+O اذكر أطوال التماسك والتراكب في جدول التفريد وتحقق قبل القص.
+T وحّد مناسيب الأساسات ما أمكن؛ الشدادات المتدرجة تزيد القالب والحفر.
+Q هل الشداد إلزامي؟ | في المناطق الزلزالية تُربط القواعد المنفصلة غالبًا؛ القرار للتصميم الإنشائي.
+Q هل يلزم مع اللبشة؟ | اللبشة قطعة واحدة ولا تحتاج عادة شدادات منفصلة.
+S مثل العارضة بين أرجل الطاولة: لا تتحرك رجل وحدها.
+ru
+U Фундаментная связь соединяет столбчатые фундаменты или ростверки свай. При землетрясении ограничивает их независимые смещения. Без подвала может нести стены первого этажа. Арматуру нужно правильно заанкерить в фундамент и колонну.
+N Разбейте ось и отметку, залейте бетонную подготовку.
+N Заведите стержни в фундамент на проектную анкеровку и поставьте все хомуты.
+N Установите опалубку и бетонируйте вместе с фундаментом по проекту.
+H Оставить стержни короткими в узле колонны. Соединение не работает как задумано.
+O Укажите анкеровку и нахлёст в спецификации и проверьте до резки.
+T По возможности выравнивайте отметки: уступы добавляют опалубку и земляные работы.
+Q Обязательна ли связь? | В сейсмических районах отдельные фундаменты обычно связывают; решает конструктор.
+Q Нужна ли с плитой? | Плита цельная, отдельные связи обычно не нужны.
+S Как перекладина у стола: ни одна ножка не двигается сама.
+@ampatman
+tr
+U Ampatman, temel tabanının duvar ya da kolon kesitinden dışarıya doğru genişleyen kısmıdır. Yükü daha geniş bir alana yayarak zemindeki basıncı azaltır. Taşma miktarı zemin taşıma gücüne ve yüke göre hesaplanır; içindeki donatı eğilmeye göre yerleştirilir.
+N Projedeki taşma ölçüsünü ve temel yüksekliğini okuyun.
+N Kazıda ampatman ve kalıp için çalışma payı bırakın.
+N Alt donatıyı paspayı takozuyla yerleştirip betonu dökün.
+H Kazıyı dar açıp ampatmanı kısaltmak. Zemine gelen basınç hesaptakinden büyük olur.
+O Kazı ve beton metrajını ampatman dahil ölçülerle yapın; yalnız duvar aksıyla yapılan hesap eksik çıkar.
+T Zemin etüdüne göre optimum taşma için statik projeciye 2 seçenek isteyin; beton ve donatı farkını karşılaştırın.
+Q Ampatman ne kadar olmalı? | Sabit bir ölçü yoktur; zemin ve yük hesabı belirler.
+Q Parsel sınırında ampatman olur mu? | Sınır dışına taşamaz; o durumda eksantrik temel ya da başka çözüm gerekir.
+S Karda ayakkabı yerine kar ayakkabısı giymek gibi: taban genişleyince batma azalır.
+en
+U The footing projection is the part of the base that extends beyond the wall or column. It spreads the load over a larger area and lowers soil pressure. The size follows bearing capacity and load, and reinforcement is placed for bending.
+N Read projection and footing depth from the drawing.
+N Leave working space for projection and formwork in the excavation.
+N Set bottom bars on cover spacers and pour.
+H Digging narrow and shortening the projection. Soil pressure exceeds the design value.
+O Take off excavation and concrete including the projection; wall-line figures come out short.
+T Ask the designer for 2 options and compare concrete and rebar for the soil data.
+Q How big should it be? | There is no fixed size; soil and load calculation decide.
+Q Can it cross the plot boundary? | No; then an eccentric footing or another solution is needed.
+S Like snowshoes: a wider sole sinks less.
+de
+U Der Fundamentüberstand ist der Teil der Sohle, der über Wand oder Stütze hinausragt. Er verteilt die Last und senkt die Bodenpressung. Das Maß richtet sich nach Tragfähigkeit und Last, die Bewehrung nach der Biegung.
+N Überstand und Fundamenthöhe aus dem Plan lesen.
+N Im Aushub Platz für Überstand und Schalung lassen.
+N Untere Bewehrung auf Abstandhalter legen und betonieren.
+H Zu schmal ausheben und den Überstand kürzen. Die Pressung wird größer als berechnet.
+O Aushub und Beton mit Überstand messen; Wandachsmaße ergeben zu wenig.
+T Vom Planer 2 Varianten verlangen und Beton und Stahl vergleichen.
+Q Wie groß muss er sein? | Es gibt kein festes Maß; Boden und Last entscheiden.
+Q Darf er über die Grenze? | Nein; dann ist ein exzentrisches Fundament oder eine andere Lösung nötig.
+S Wie Schneeschuhe: Die breitere Sohle sinkt weniger ein.
+fr
+U Le débord de semelle est la partie de la base qui dépasse du mur ou du poteau. Il répartit la charge et réduit la pression sur le sol. Sa largeur dépend de la portance et de la charge ; les aciers sont placés pour la flexion.
+N Lisez débord et hauteur de semelle sur le plan.
+N Prévoyez l’espace de travail au terrassement.
+N Posez les aciers inférieurs sur cales et coulez.
+H Creuser trop étroit et raccourcir le débord. La pression dépasse le calcul.
+O Métrez terrassement et béton débord compris ; l’axe du mur seul sous-estime.
+T Demandez 2 variantes à l’ingénieur et comparez béton et acier.
+Q Quelle largeur ? | Pas de valeur fixe : le calcul du sol et des charges décide.
+Q Peut-il dépasser la limite ? | Non ; il faut alors une semelle excentrée ou autre solution.
+S Comme des raquettes à neige : une semelle plus large s’enfonce moins.
+es
+U El vuelo de la zapata es la parte que sobresale del muro o pilar. Reparte la carga en más superficie y baja la presión sobre el terreno. Su tamaño depende de la capacidad portante y la carga, con armado a flexión.
+N Lea vuelo y canto en el plano.
+N Deje sobreancho de trabajo en la excavación.
+N Coloque la armadura inferior con separadores y hormigone.
+H Excavar estrecho y acortar el vuelo. La presión supera la calculada.
+O Mida excavación y hormigón con el vuelo; solo con el eje del muro sale corto.
+T Pida 2 alternativas al calculista y compare hormigón y acero.
+Q ¿Cuánto debe volar? | No hay medida fija; lo dicta el cálculo.
+Q ¿Puede pasar el lindero? | No; entonces hace falta zapata excéntrica u otra solución.
+S Como las raquetas de nieve: una suela más ancha se hunde menos.
+ar
+U بروز القاعدة هو الجزء الممتد من قاعدة الأساس خارج الجدار أو العمود. يوزع الحمل على مساحة أكبر فيقل الضغط على التربة. مقداره حسب قدرة التحمل والحمل، وحديده موضوع لمقاومة الانحناء.
+N اقرأ البروز وارتفاع القاعدة من المخطط.
+N اترك في الحفر مساحة عمل للبروز والقالب.
+N ضع الحديد السفلي على قطع الغطاء ثم صب.
+H تضييق الحفر وتقصير البروز. يزيد ضغط التربة عن المحسوب.
+O احصر الحفر والخرسانة مع البروز؛ الحساب على محور الجدار وحده يأتي ناقصًا.
+T اطلب من المصمم خيارين وقارن الخرسانة والحديد.
+Q كم يجب أن يكون؟ | لا مقاس ثابت؛ يحدده حساب التربة والأحمال.
+Q هل يتجاوز حد القطعة؟ | لا؛ عندها تلزم قاعدة لامركزية أو حل آخر.
+S مثل حذاء الثلج: القاعدة الأعرض تغوص أقل.
+ru
+U Уширение фундамента — часть подошвы, выступающая за стену или колонну. Оно распределяет нагрузку на большую площадь и снижает давление на грунт. Размер зависит от несущей способности и нагрузки, арматура рассчитывается на изгиб.
+N Прочитайте вылет и высоту по чертежу.
+N Оставьте в котловане место для вылета и опалубки.
+N Уложите нижнюю арматуру на фиксаторы и бетонируйте.
+H Копать узко и укорачивать вылет. Давление на грунт превышает расчётное.
+O Считайте земляные работы и бетон с уширением; по оси стены выходит меньше.
+T Запросите у конструктора 2 варианта и сравните бетон и арматуру.
+Q Какой нужен вылет? | Фиксированного нет: решает расчёт грунта и нагрузок.
+Q Можно ли за границу участка? | Нет; тогда нужен эксцентричный фундамент или другое решение.
+S Как снегоступы: широкая подошва меньше проваливается.

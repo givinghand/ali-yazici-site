@@ -1,0 +1,780 @@
+@kazik-basligi
+tr
+U Kazık başlığı, bir ya da birkaç kazığın tepesini tek blok içinde toplar. Kolondan gelen yükü kazıklara paylaştırır ve deprem sırasında birlikte çalışmalarını sağlar. Kazık uçları belirli bir boy kırılır, donatıları başlığın içine uzatılır. Başlıklar çoğunlukla bağ kirişleriyle birbirine bağlanır.
+N Kazık başındaki zayıf betonu projedeki kota kadar kırın, donatıyı temizleyin.
+N Grobeton dökün, kazık yerlerini ölçüp kaçıklığı projeciye bildirin.
+N Başlık donatısını bağlayın, kazık filizlerini içine alıp tek seferde dökün.
+H Kazık başını hidrolik kırıcıyla kontrolsüz kırmak. Kazık gövdesi çatlar ve donatı kopar.
+O Kazık kaçıklığı ölçümlerini başlık dökülmeden önce as-built olarak projeciye gönderin; donatı değişikliği gerekebilir.
+T Kazık kırım kotunu iyi belirleyin; fazla dökülen kazık boyu hem beton hem kırım işçiliğidir.
+Q Başlık neden gerekli? | Kolon yükü tek noktadan gelir; başlık onu kazıklara dağıtır.
+Q Kazık yanlış yerdeyse ne olur? | Kaçıklık sınırı aşılıyorsa projeci ek donatı, büyütme ya da ek kazık ister.
+S Masa tablasının ayakları bir arada tutması gibi: ağırlık tablaya gelir, ayaklara paylaştırılır.
+en
+U A pile cap gathers one or more pile heads into a single block. It shares the column load among the piles and makes them act together in an earthquake. Pile heads are broken down by a set length and their bars extended into the cap. Caps are usually linked by tie beams.
+N Break back weak pile head concrete to design level and clean the bars.
+N Cast blinding, survey pile positions and report deviations to the designer.
+N Fix the cap steel, enclose pile bars and pour in one go.
+H Breaking pile heads uncontrolled with a hydraulic breaker. The pile cracks and bars snap.
+O Send as-built pile positions to the designer before casting; extra reinforcement may be needed.
+T Set the cut-off level well; excess pile length costs both concrete and breaking labour.
+Q Why is a cap needed? | The column load arrives at one point; the cap spreads it to the piles.
+Q What if a pile is out of position? | Beyond tolerance the designer asks for extra steel, a bigger cap or an added pile.
+S Like a table top holding its legs together: load lands on the top and is shared.
+de
+U Die Pfahlkopfplatte fasst einen oder mehrere Pfahlköpfe in einem Block zusammen. Sie verteilt die Stützenlast auf die Pfähle und lässt sie bei Erdbeben zusammenwirken. Die Köpfe werden auf Sollhöhe abgebrochen, die Stäbe in die Platte geführt. Platten sind meist durch Zerrbalken verbunden.
+N Schwachen Kopfbeton bis zur Sollhöhe abbrechen, Stäbe reinigen.
+N Sauberkeitsschicht einbringen, Pfahllage einmessen und Abweichungen melden.
+N Plattenbewehrung einbauen, Pfahlstäbe einbinden und in einem Guss betonieren.
+H Pfahlköpfe unkontrolliert mit dem Hydraulikmeißel abbrechen. Der Pfahl reißt, Stäbe brechen.
+O Die Ist-Lage der Pfähle vor dem Betonieren an den Planer senden; Zusatzbewehrung kann nötig sein.
+T Die Kapphöhe genau festlegen; Mehrlänge kostet Beton und Abbrucharbeit.
+Q Warum eine Platte? | Die Last kommt an einem Punkt an; die Platte verteilt sie auf die Pfähle.
+Q Was bei falscher Pfahllage? | Über die Toleranz hinaus verlangt der Planer Zusatzstahl, größere Platte oder Zusatzpfahl.
+S Wie eine Tischplatte, die die Beine zusammenhält und die Last verteilt.
+fr
+U La tête de pieux réunit un ou plusieurs pieux dans un bloc. Elle répartit la charge du poteau et fait travailler les pieux ensemble en séisme. Les têtes sont recépées au niveau prévu et les aciers ancrés dans le massif. Les massifs sont souvent reliés par des longrines.
+N Recépez le béton faible jusqu’au niveau prévu et nettoyez les aciers.
+N Coulez la propreté, relevez les pieux et signalez les écarts.
+N Ferraillez le massif, enrobez les aciers des pieux et coulez d’un seul tenant.
+H Recéper au brise-roche sans contrôle. Le pieu fissure et des aciers cassent.
+O Envoyez l’implantation réelle au bureau d’études avant coulage ; un renfort peut être nécessaire.
+T Fixez bien la cote de recépage ; la surlongueur coûte béton et démolition.
+Q Pourquoi un massif ? | La charge arrive en un point ; le massif la répartit sur les pieux.
+Q Et si un pieu est mal placé ? | Hors tolérance, renfort, massif agrandi ou pieu ajouté.
+S Comme un plateau de table qui tient les pieds et partage le poids.
+es
+U El encepado reúne una o varias cabezas de pilote en un bloque. Reparte la carga del pilar y hace que trabajen juntos en un sismo. Las cabezas se descabezan hasta la cota y sus barras entran en el encepado. Suelen atarse con vigas.
+N Descabece el hormigón débil hasta la cota y limpie las barras.
+N Hormigone la limpieza, replantee los pilotes y comunique desviaciones.
+N Arme el encepado, abrace las esperas y hormigone de una vez.
+H Descabezar con martillo sin control. El pilote fisura y se rompen barras.
+O Envíe al proyectista la posición real antes de hormigonar; puede pedir refuerzo.
+T Defina bien la cota de descabezado; la longitud sobrante cuesta hormigón y demolición.
+Q ¿Para qué el encepado? | La carga llega en un punto y se reparte entre los pilotes.
+Q ¿Y si un pilote queda desplazado? | Fuera de tolerancia se pide refuerzo, agrandar o añadir pilote.
+S Como el tablero de una mesa que une las patas y reparte el peso.
+ar
+U هامة الأوتاد تجمع رأس وتد أو أكثر في كتلة واحدة. توزع حمل العمود على الأوتاد وتجعلها تعمل معًا عند الزلزال. تُكسر رؤوس الأوتاد إلى المنسوب ويمتد حديدها داخل الهامة. وغالبًا تُربط الهامات بشدادات.
+N اكسر خرسانة الرأس الضعيفة حتى المنسوب ونظف القضبان.
+N صب خرسانة النظافة وارفع مواقع الأوتاد وبلّغ عن الانحرافات.
+N ركّب حديد الهامة واحتضن حديد الأوتاد وصب دفعة واحدة.
+H كسر رؤوس الأوتاد بالمطرقة الهيدروليكية دون ضبط. يتشقق الوتد وتنقطع القضبان.
+O أرسل المواقع الفعلية للأوتاد للمصمم قبل الصب؛ قد يلزم حديد إضافي.
+T حدد منسوب القطع جيدًا؛ الطول الزائد يكلف خرسانة وعمالة تكسير.
+Q لماذا الهامة؟ | يأتي حمل العمود من نقطة وتوزعه على الأوتاد.
+Q وإن كان الوتد في غير مكانه؟ | عند تجاوز السماح يطلب المصمم حديدًا أو تكبير الهامة أو وتدًا إضافيًا.
+S مثل سطح الطاولة الذي يجمع الأرجل ويوزع الوزن.
+ru
+U Ростверк объединяет головы одной или нескольких свай в блок. Он распределяет нагрузку колонны и заставляет сваи работать вместе при землетрясении. Головы срубают до отметки, арматуру заводят в ростверк. Ростверки часто связывают балками.
+N Срубите слабый бетон оголовка до отметки, очистите стержни.
+N Залейте подготовку, снимите положение свай и сообщите об отклонениях.
+N Свяжите арматуру, заведите выпуски свай и бетонируйте за один раз.
+H Рубить оголовки гидромолотом без контроля. Свая трескается, стержни рвутся.
+O Отправьте конструктору исполнительную схему свай до бетонирования: может понадобиться усиление.
+T Точно задайте отметку срубки: лишняя длина — это бетон и труд.
+Q Зачем ростверк? | Нагрузка приходит в одну точку, ростверк делит её на сваи.
+Q Если свая не на месте? | Сверх допуска конструктор требует усиление, увеличение или добавочную сваю.
+S Как столешница, что держит ножки вместе и делит вес.
+@cevre-surtunmesi
+tr
+U Kazık yükünü 2 yoldan aktarır: yan yüzeyinden sürtünmeyle ve ucundan basınçla. Sürtünme payı, kazığın çapına, boyuna ve geçtiği zemin tabakalarına bağlıdır. Yumuşak zeminlerde sağlam tabakaya inmeyen kazıklar yükün çoğunu bu yolla taşır. Delme yöntemi ve delik duvarının durumu değeri doğrudan etkiler.
+N Etüt raporundaki tabakaları ve kazık boyunu karşılaştırın.
+N Delgiyi ve betonlamayı aynı gün bitirin, bentonit kullanılıyorsa özelliğini kontrol edin.
+N Projede istenen yükleme deneyiyle taşınan yükü doğrulayın.
+H Delik saatlerce açık bekleyince betonu dökmek. Duvar gevşer ve sürtünme azalır.
+O Kazık imalat tutanağında delgi ve döküm saatlerini yazın; kapasite tartışmasında kanıt olur.
+T İlk kazıklarda yükleme deneyi yapıp boyu doğrulayın. Gerçek değer yüksek çıkarsa tüm kazık boyu kısalabilir.
+Q Sürtünme kazığı nedir? | Yükün büyük kısmını yan yüzey sürtünmesiyle taşıyan kazıktır.
+Q Zemin oturursa ne olur? | Oturan zemin kazığı aşağı çekebilir; buna negatif çevre sürtünmesi denir.
+S Dar bir şişe mantarının çekilmeye direnmesi gibi: tutunan yan yüzeydir.
+en
+U A pile passes load in 2 ways: friction along its side and bearing at its tip. The friction share depends on diameter, length and soil layers. Piles that do not reach firm ground in soft soil carry mostly this way. Drilling method and bore wall condition affect it directly.
+N Compare the report’s layers with the pile length.
+N Drill and concrete the same day; check bentonite properties if used.
+N Verify capacity with the load test the design asks for.
+H Concreting a bore that stood open for hours. The wall loosens and friction drops.
+O Record drilling and pouring times in the pile log; it is evidence in capacity disputes.
+T Load-test the first piles; if results are higher, all pile lengths may be shortened.
+Q What is a friction pile? | One that carries most load by side friction.
+Q What if the ground settles? | Settling soil can drag the pile down: negative skin friction.
+S Like a tight cork resisting being pulled: the grip is on the sides.
+de
+U Ein Pfahl gibt Last auf 2 Wegen ab: Mantelreibung und Spitzendruck. Der Reibungsanteil hängt von Durchmesser, Länge und Schichten ab. In weichem Boden ohne tragfähige Schicht trägt der Pfahl vor allem so. Bohrverfahren und Bohrlochwand wirken direkt darauf.
+N Schichten im Gutachten mit der Pfahllänge vergleichen.
+N Am selben Tag bohren und betonieren; Bentonit prüfen.
+N Die Tragfähigkeit mit der geforderten Probebelastung nachweisen.
+H Ein stundenlang offenes Bohrloch betonieren. Die Wand lockert sich, die Reibung sinkt.
+O Bohr- und Betonierzeiten im Protokoll erfassen; Nachweis bei Streit.
+T Probebelastung an den ersten Pfählen; bei guten Werten können alle kürzer werden.
+Q Was ist ein Reibungspfahl? | Er trägt überwiegend über die Mantelfläche.
+Q Was bei Bodensetzung? | Der Boden kann den Pfahl mitziehen: negative Mantelreibung.
+S Wie ein fester Korken: Der Halt sitzt an der Seite.
+fr
+U Un pieu transmet la charge de 2 façons : frottement latéral et appui en pointe. La part du frottement dépend du diamètre, de la longueur et des couches. En sol mou sans couche dure, il porte surtout ainsi. Le mode de forage et l’état de la paroi jouent directement.
+N Comparez les couches du rapport à la longueur du pieu.
+N Forez et bétonnez le même jour ; contrôlez la bentonite.
+N Vérifiez la capacité par l’essai de chargement demandé.
+H Bétonner un forage resté ouvert des heures. La paroi se relâche et le frottement chute.
+O Notez heures de forage et de coulage au registre ; preuve en cas de litige.
+T Essayez les premiers pieux ; si les valeurs sont bonnes, tous peuvent être raccourcis.
+Q Qu’est-ce qu’un pieu flottant ? | Il porte surtout par frottement latéral.
+Q Et si le sol tasse ? | Il peut entraîner le pieu : frottement négatif.
+S Comme un bouchon serré qui résiste : l’accroche est sur les côtés.
+es
+U Un pilote transmite la carga de 2 formas: rozamiento lateral y apoyo en punta. La parte del rozamiento depende del diámetro, la longitud y los estratos. En suelos blandos sin capa firme trabaja sobre todo así. La perforación y la pared influyen directamente.
+N Compare los estratos del informe con la longitud.
+N Perfore y hormigone el mismo día; controle la bentonita.
+N Verifique la capacidad con la prueba de carga del proyecto.
+H Hormigonar un taladro abierto durante horas. La pared se afloja y baja el rozamiento.
+O Anote horas de perforación y vertido; sirve de prueba ante disputas.
+T Ensaye los primeros pilotes; si salen altos, pueden acortarse todos.
+Q ¿Qué es un pilote por fuste? | El que carga sobre todo por rozamiento lateral.
+Q ¿Y si el suelo asienta? | Puede arrastrar el pilote: rozamiento negativo.
+S Como un corcho ajustado que resiste: el agarre está en los lados.
+ar
+U ينقل الوتد الحمل بطريقتين: الاحتكاك على جوانبه والارتكاز عند طرفه. حصة الاحتكاك تعتمد على القطر والطول وطبقات التربة. في التربة الرخوة دون طبقة صلبة يحمل غالبًا بهذه الطريقة. طريقة الحفر وحالة جدار الحفرة تؤثران مباشرة.
+N قارن طبقات التقرير بطول الوتد.
+N احفر وصب في اليوم نفسه وافحص البنتونيت إن استُخدم.
+N تحقق من القدرة باختبار التحميل المطلوب.
+H صب حفرة بقيت مفتوحة ساعات. يرتخي الجدار ويقل الاحتكاك.
+O سجّل أوقات الحفر والصب؛ دليل عند الخلاف على القدرة.
+T اختبر أول الأوتاد؛ إن جاءت النتائج أعلى يمكن تقصير الجميع.
+Q ما وتد الاحتكاك؟ | وتد يحمل أغلب الحمل باحتكاك جوانبه.
+Q وإن هبطت التربة؟ | قد تسحب الوتد إلى أسفل: الاحتكاك السالب.
+S مثل سدادة ضيقة تقاوم السحب: التمسك على الجوانب.
+ru
+U Свая передаёт нагрузку 2 путями: трением по боковой поверхности и опиранием острия. Доля трения зависит от диаметра, длины и слоёв. В слабых грунтах без плотного слоя свая работает в основном так. Способ бурения и состояние стенки влияют напрямую.
+N Сравните слои из отчёта с длиной сваи.
+N Бурите и бетонируйте в один день; проверьте бентонит.
+N Подтвердите несущую способность испытанием по проекту.
+H Бетонировать скважину, простоявшую часами. Стенка разрыхляется, трение падает.
+O Записывайте время бурения и заливки: это доказательство при спорах.
+T Испытайте первые сваи: если результат выше, все можно укоротить.
+Q Что такое висячая свая? | Она несёт в основном трением по боку.
+Q Если грунт оседает? | Он может тянуть сваю вниз: отрицательное трение.
+S Как тугая пробка: держат бока.
+@uc-direnci
+tr
+U Uç direnci, kazığın alt kesitinin altındaki zeminin karşı koyduğu kuvvettir. Kazık sağlam kaya ya da sıkı bir tabakaya oturuyorsa yükün büyük kısmı buradan aktarılır. Tabakaya girme boyu önemlidir. Delik tabanında kalan gevşek malzeme bu direncin tam gelişmesini engeller.
+N Etüt raporundan sağlam tabakanın derinliğini belirleyin ve her kazıkta doğrulayın.
+N Tabakaya projedeki boy kadar girin, gelen malzemeyi numuneyle kontrol edin.
+N Tabanı temizleyin ve betonu bekletmeden borusu dipten dökün.
+H Sağlam tabaka göründü diye girme boyunu kısa kesmek. Uç direnci hesaptakinden küçük kalır.
+O Her kazıkta gerçek soket derinliğini tutanağa yazın; zemin farkı ödeme ve revizyonun dayanağıdır.
+T Tabaka kotlarını ilk kazıklardan sonra haritalayın; boyları gereksiz uzatmadan tek tek ayarlayın.
+Q Soket boyu nedir? | Kazığın sağlam tabaka içine girdiği uzunluktur.
+Q Tabandaki çamur neden zararlı? | Kazık yumuşak yastığa oturur ve yük altında daha fazla oturur.
+S Bastonun ucunun sert taşa basması gibi: altı yumuşaksa baston gömülür.
+en
+U End bearing is the resistance of the soil under the pile tip. If the pile sits on rock or a dense layer, most load goes there. The length socketed into the layer matters. Loose material left at the bottom prevents the resistance from developing.
+N Find the firm layer depth in the report and confirm it at each pile.
+N Penetrate the design socket length and check the spoil with samples.
+N Clean the base and concrete without delay with the tremie from the bottom.
+H Stopping short as soon as the firm layer appears. End resistance stays below design.
+O Log the actual socket depth for each pile; it supports payment and revisions.
+T Map the layer levels after the first piles and adjust lengths one by one.
+Q What is socket length? | The length of pile inside the firm layer.
+Q Why is bottom slurry harmful? | The pile sits on a soft cushion and settles more.
+S Like a walking stick on stone: if the ground under it is soft, it sinks.
+de
+U Spitzendruck ist der Widerstand des Bodens unter der Pfahlspitze. Steht der Pfahl auf Fels oder dichter Schicht, geht dort die meiste Last ab. Die Einbindelänge ist wichtig. Lockeres Material auf der Sohle verhindert den Widerstand.
+N Tiefe der tragfähigen Schicht laut Gutachten an jedem Pfahl bestätigen.
+N Geplante Einbindelänge bohren und das Bohrgut prüfen.
+N Sohle reinigen und ohne Verzug mit Schüttrohr von unten betonieren.
+H Beim ersten Kontakt mit der festen Schicht aufhören. Der Spitzendruck bleibt zu klein.
+O Die tatsächliche Einbindetiefe je Pfahl protokollieren; Grundlage für Vergütung und Änderungen.
+T Nach den ersten Pfählen die Schichtoberkante kartieren und Längen einzeln anpassen.
+Q Was ist die Einbindelänge? | Die Pfahllänge in der tragfähigen Schicht.
+Q Warum schadet Schlamm unten? | Der Pfahl steht auf einem weichen Polster und setzt sich stärker.
+S Wie ein Stock auf Stein: Ist der Grund weich, sinkt er ein.
+fr
+U La résistance de pointe est celle du sol sous la base du pieu. Sur rocher ou couche compacte, la plus grande part passe par là. La longueur d’ancrage compte. Les déblais restés au fond empêchent cette résistance de se développer.
+N Confirmez à chaque pieu la profondeur de la couche porteuse.
+N Ancrez la longueur prévue et contrôlez les déblais.
+N Nettoyez le fond et bétonnez sans attendre au tube plongeur.
+H S’arrêter dès la couche dure atteinte. La pointe porte moins que prévu.
+O Notez l’ancrage réel de chaque pieu ; il justifie paiement et modifications.
+T Cartographiez le toit de couche après les premiers pieux et ajustez les longueurs.
+Q Qu’est-ce que la longueur d’ancrage ? | La partie du pieu dans la couche porteuse.
+Q Pourquoi la boue au fond nuit-elle ? | Le pieu repose sur un coussin mou et tasse davantage.
+S Comme une canne sur la pierre : sur un sol mou, elle s’enfonce.
+es
+U La resistencia por punta es la del terreno bajo la base del pilote. Si apoya en roca o capa densa, por ahí pasa la mayor parte de la carga. Importa la longitud de empotramiento. Los detritos en el fondo impiden que se desarrolle.
+N Confirme en cada pilote la profundidad de la capa firme.
+N Empotre la longitud de proyecto y revise el detritus.
+N Limpie el fondo y hormigone sin demora con tubo tremie.
+H Parar al tocar la capa firme. La punta resiste menos de lo calculado.
+O Registre el empotramiento real; justifica pagos y revisiones.
+T Tras los primeros pilotes, mapee la capa y ajuste longitudes una a una.
+Q ¿Qué es el empotramiento? | La longitud del pilote dentro de la capa firme.
+Q ¿Por qué perjudica el lodo del fondo? | El pilote apoya en un colchón blando y asienta más.
+S Como un bastón sobre piedra: si el suelo es blando, se hunde.
+ar
+U مقاومة الطرف هي مقاومة التربة أسفل قاعدة الوتد. إن ارتكز الوتد على صخر أو طبقة كثيفة انتقل معظم الحمل من هناك. طول الاختراق داخل الطبقة مهم. المواد المفككة في القاع تمنع تطور هذه المقاومة.
+N تأكد من عمق الطبقة الصلبة في كل وتد حسب التقرير.
+N اخترق الطول المطلوب وافحص ناتج الحفر.
+N نظف القاع وصب دون تأخير بأنبوب يصل إلى الأسفل.
+H التوقف عند ظهور الطبقة الصلبة. تبقى مقاومة الطرف أقل من المحسوب.
+O سجّل عمق الاختراق الفعلي لكل وتد؛ أساس للدفع والتعديل.
+T بعد أول الأوتاد ارسم منسوب الطبقة واضبط الأطوال فرديًا.
+Q ما طول الارتكاز داخل الطبقة؟ | جزء الوتد داخل الطبقة الصلبة.
+Q لماذا يضر الطين في القاع؟ | يرتكز الوتد على وسادة رخوة فيهبط أكثر.
+S مثل عصا على حجر: إن كان ما تحتها رخوًا غاصت.
+ru
+U Сопротивление под остриём — отпор грунта под подошвой сваи. Если свая стоит на скале или плотном слое, туда идёт большая часть нагрузки. Важна глубина заделки. Рыхлый шлам на дне не даёт сопротивлению проявиться.
+N Проверяйте глубину плотного слоя у каждой сваи.
+N Заглубляйтесь на проектную длину и смотрите на выбуренный грунт.
+N Очистите забой и без задержки бетонируйте через трубу снизу.
+H Остановиться, едва достигнув плотного слоя. Отпор меньше расчётного.
+O Фиксируйте фактическую заделку каждой сваи: основание для оплаты и изменений.
+T После первых свай постройте карту кровли слоя и корректируйте длины.
+Q Что такое глубина заделки? | Часть сваи внутри плотного слоя.
+Q Чем вреден шлам на дне? | Свая стоит на мягкой подушке и сильнее оседает.
+S Как трость на камне: если внизу мягко, она проваливается.
+@zemin-sinifi
+tr
+U Zemin sınıfı, üst 30 m’deki tabakaların sertliğine göre zemini gruplandırır; Türkiye Bina Deprem Yönetmeliği’nde ZA’dan ZF’ye kadar sınıflar vardır. ZA sağlam kayayı, ZF sahaya özel inceleme isteyen zeminleri gösterir. Sınıf, deprem yükünün hesabını doğrudan etkiler. Zemin etüdüyle belirlenir.
+N Etüt raporundaki sondaj ve sismik ölçüm sonuçlarını isteyin.
+N Rapordaki sınıfı statik projedekiyle karşılaştırın.
+N Kazıda gözlenen zemin rapordan farklıysa mühendise bildirin.
+H Komşu parselin raporunu kullanmak. Zemin birkaç metrede değişebilir.
+O Proje kontrol listesine zemin sınıfı ve rapor tarihini yazın; ruhsat ekleri bununla tutmalıdır.
+T Etüdü doğru derinlikte ve yeterli sondajla yaptırın. Belirsizlik yüzünden kötümser sınıf seçilirse taşıyıcı sistem ağırlaşır.
+Q Zemin sınıfını kim belirler? | Zemin etüdünü yapan jeoloji ve jeofizik ile geoteknik mühendisleri.
+Q ZF ne demek? | Sahaya özel araştırma ve değerlendirme gerektiren zemin demektir.
+S Yatağın sertliği gibi: sert yatakta sarsıntı az büyür, yumuşakta daha çok sallanırsınız.
+en
+U The soil class groups ground by the stiffness of the top 30 m; the Turkish Building Earthquake Code uses classes ZA to ZF. ZA is sound rock, ZF needs a site specific study. It directly affects the seismic load calculation and comes from the soil investigation.
+N Ask for the borehole and seismic test results in the report.
+N Compare the class in the report with the structural design.
+N If the ground exposed in excavation differs, inform the engineer.
+H Using the neighbour’s report. Ground can change within a few metres.
+O Put soil class and report date on the design checklist; permit documents must match.
+T Commission enough boreholes to the right depth. A cautious class chosen out of doubt makes the structure heavier.
+Q Who determines it? | The geological, geophysical and geotechnical engineers doing the investigation.
+Q What is ZF? | Ground that needs site specific study and assessment.
+S Like a mattress: a firm one barely amplifies shaking, a soft one rocks you more.
+de
+U Die Baugrundklasse ordnet den Untergrund nach der Steifigkeit der obersten 30 m; die türkische Erdbebennorm kennt ZA bis ZF. ZA ist Fels, ZF verlangt eine standortspezifische Untersuchung. Die Klasse wirkt direkt auf die Erdbebenlast und kommt aus dem Gutachten.
+N Bohr- und seismische Messergebnisse anfordern.
+N Klasse im Gutachten mit der Statik vergleichen.
+N Weicht der Boden im Aushub ab, den Ingenieur informieren.
+H Das Gutachten des Nachbarn verwenden. Der Boden ändert sich auf wenigen Metern.
+O Klasse und Berichtsdatum in die Planprüfliste aufnehmen; die Unterlagen müssen übereinstimmen.
+T Genug Bohrungen in richtiger Tiefe beauftragen; eine vorsichtshalber schlechte Klasse macht das Tragwerk schwerer.
+Q Wer bestimmt sie? | Geologen, Geophysiker und Geotechniker im Gutachten.
+Q Was ist ZF? | Boden, der eine standortbezogene Untersuchung braucht.
+S Wie eine Matratze: Eine harte schwingt wenig, eine weiche schaukelt mehr.
+fr
+U La classe de sol groupe le terrain selon la raideur des 30 premiers mètres ; le code parasismique turc va de ZA à ZF. ZA est un rocher sain, ZF exige une étude spécifique. Elle influence directement le calcul sismique et vient de l’étude de sol.
+N Demandez les résultats de sondages et d’essais sismiques.
+N Comparez la classe du rapport au calcul de structure.
+N Si le sol ouvert diffère, prévenez l’ingénieur.
+H Utiliser l’étude du voisin. Le sol change en quelques mètres.
+O Inscrivez classe et date du rapport à la liste de contrôle ; le permis doit concorder.
+T Commandez assez de sondages à la bonne profondeur ; une classe prudente par doute alourdit la structure.
+Q Qui la détermine ? | Les géologues, géophysiciens et géotechniciens de l’étude.
+Q Que signifie ZF ? | Sol demandant une étude spécifique au site.
+S Comme un matelas : ferme, il bouge peu ; mou, il vous secoue davantage.
+es
+U La clase de suelo agrupa el terreno según la rigidez de los 30 m superiores; la norma sísmica turca usa de ZA a ZF. ZA es roca sana y ZF exige estudio específico. Afecta directamente al cálculo sísmico y sale del estudio geotécnico.
+N Pida resultados de sondeos y ensayos sísmicos.
+N Compare la clase del informe con el cálculo estructural.
+N Si el suelo excavado difiere, avise al ingeniero.
+H Usar el informe del vecino. El terreno cambia en pocos metros.
+O Anote clase y fecha del informe en la lista de revisión; la licencia debe coincidir.
+T Encargue sondeos suficientes y a la profundidad adecuada; elegir una clase prudente por dudas encarece la estructura.
+Q ¿Quién la determina? | Geólogos, geofísicos y geotécnicos del estudio.
+Q ¿Qué es ZF? | Suelo que requiere estudio específico del sitio.
+S Como un colchón: uno firme apenas se mueve, uno blando le mece más.
+ar
+U صنف التربة يصنفها حسب صلابة طبقات أعلى 30 م؛ وفي كود الزلازل التركي أصناف من ZA إلى ZF. ZA صخر سليم وZF يحتاج دراسة خاصة بالموقع. يؤثر مباشرة في حساب الحمل الزلزالي ويُحدد بدراسة التربة.
+N اطلب نتائج الجسات والقياسات الزلزالية من التقرير.
+N قارن الصنف في التقرير بما في التصميم الإنشائي.
+N إن ظهرت في الحفر تربة مختلفة فأبلغ المهندس.
+H استخدام تقرير الجار. قد تتغير التربة خلال أمتار.
+O اكتب صنف التربة وتاريخ التقرير في قائمة مراجعة المشروع.
+T كلّف بعدد وعمق كافيين من الجسات؛ اختيار صنف متشائم للشك يثقّل الهيكل.
+Q من يحدد الصنف؟ | مهندسو الجيولوجيا والجيوفيزياء والجيوتقنية.
+Q ما معنى ZF؟ | تربة تحتاج دراسة خاصة بالموقع.
+S مثل الفراش: القاسي لا يضخم الاهتزاز كثيرًا والرخو يهزك أكثر.
+ru
+U Категория грунта зависит от жёсткости верхних 30 м; в турецких сейсмических нормах есть классы от ZA до ZF. ZA — прочная скала, ZF требует отдельного изучения площадки. Категория напрямую влияет на расчёт сейсмических нагрузок и определяется изысканиями.
+N Запросите результаты бурения и сейсмических замеров.
+N Сравните категорию в отчёте с расчётом.
+N Если грунт в котловане иной, сообщите инженеру.
+H Пользоваться отчётом соседа. Грунт меняется за несколько метров.
+O Внесите категорию и дату отчёта в чек-лист проекта.
+T Закажите достаточно скважин нужной глубины: осторожный класс из-за сомнений утяжеляет каркас.
+Q Кто определяет категорию? | Геологи, геофизики и геотехники по изысканиям.
+Q Что значит ZF? | Грунт, требующий изучения конкретной площадки.
+S Как матрас: жёсткий почти не раскачивает, мягкий качает сильнее.
+@proje-kotu
+tr
+U Kot, bir noktanın belirlenmiş bir referansa göre yüksekliğidir. Projede çoğunlukla bina girişindeki döşeme 0,00 kabul edilir ve diğer katlar buna göre yazılır; ayrıca deniz seviyesine göre mutlak kot da verilir. Temel, döşeme ve dış saha kotlarının birbiriyle tutması gerekir.
+N Aplikasyondan önce projedeki 0,00 kotunun mutlak değerini belirleyin.
+N Sahada hareket etmeyecek bir noktaya röper koyun.
+N Her katta nivo ya da lazerle kotu aynı röperden taşıyın.
+H Bir önceki kattan ölçüp üstüne eklemek. Küçük hatalar toplanır.
+O Kot listesini mimari, statik ve altyapı projeleri arasında karşılaştırın; fark çoğunlukla giriş ve rampada çıkar.
+T Kot hatasını dökümden önce yakalamak kırma ve dolgu işini tamamen önler.
+Q Kırmızı kot nedir? | Arazinin bitmiş durumda olacağı tasarım kotudur; siyah kot mevcut zemindir.
+Q Kot neden 0,00’dan başlar? | Kat ölçülerini kolay okumak için; mutlak kot yanında ayrıca yazılır.
+S Cetvelin sıfır çizgisi gibi: herkes aynı sıfırdan ölçmezse sonuçlar tutmaz.
+en
+U A level is the height of a point relative to a datum. Designs usually take the ground floor at the entrance as ±0.00 and give other floors from it, with the absolute level above sea also stated. Foundation, floor and site levels must agree.
+N Before setting out, fix the absolute value of the design’s ±0.00.
+N Set a benchmark on a point that will not move.
+N Transfer levels to each floor from the same benchmark with level or laser.
+H Measuring up from the floor below. Small errors add up.
+O Compare levels across architecture, structure and utilities; differences often show at entrance and ramps.
+T Catching a level error before pouring avoids breaking out and filling.
+Q What are design and existing levels? | The design level is the finished one; the existing level is today’s ground.
+Q Why start at 0.00? | Floor heights read easily; the absolute level is noted beside it.
+S Like the zero mark on a ruler: everyone must measure from the same zero.
+de
+U Die Kote ist die Höhe eines Punktes über einem Bezug. Meist gilt der Erdgeschossboden am Eingang als ±0,00, die anderen Geschosse beziehen sich darauf; die Höhe über NN wird zusätzlich genannt. Gründung, Decken und Außenanlage müssen zusammenpassen.
+N Vor dem Abstecken die absolute Höhe von ±0,00 festlegen.
+N Einen Festpunkt an unbeweglicher Stelle setzen.
+N Höhen jedes Geschosses mit Nivellier oder Laser vom selben Festpunkt übertragen.
+H Vom unteren Geschoss aus aufmessen. Kleine Fehler summieren sich.
+O Höhen aus Architektur, Tragwerk und Leitungen abgleichen; Abweichungen zeigen sich an Eingang und Rampe.
+T Höhenfehler vor dem Betonieren zu finden erspart Abbruch und Auffüllung.
+Q Soll- und Bestandshöhe? | Soll ist die fertige Höhe, Bestand das heutige Gelände.
+Q Warum ±0,00? | Geschosshöhen lesen sich leichter; die NN-Höhe steht daneben.
+S Wie die Null am Lineal: Alle müssen von derselben Null messen.
+fr
+U La cote est la hauteur d’un point par rapport à une référence. On prend souvent le sol d’entrée comme ±0,00 et on rapporte les étages à lui, en indiquant aussi l’altitude. Cotes de fondations, planchers et abords doivent concorder.
+N Avant implantation, fixez l’altitude du ±0,00.
+N Placez un repère sur un point stable.
+N Reportez les niveaux à chaque étage depuis le même repère.
+H Mesurer depuis l’étage inférieur. Les petites erreurs s’additionnent.
+O Comparez les cotes entre architecture, structure et réseaux ; les écarts apparaissent à l’entrée et aux rampes.
+T Détecter une erreur de cote avant coulage évite démolition et remblai.
+Q Cote projet et cote terrain ? | La première est celle finie, la seconde le sol actuel.
+Q Pourquoi partir de 0,00 ? | Les hauteurs se lisent mieux ; l’altitude est notée à côté.
+S Comme le zéro d’une règle : chacun doit mesurer depuis le même.
+es
+U La cota es la altura de un punto respecto a una referencia. Suele tomarse el suelo de acceso como ±0,00 y referir las plantas a él, indicando además la altitud. Cotas de cimentación, forjados y urbanización deben coincidir.
+N Antes del replanteo, fije la altitud del ±0,00.
+N Coloque una referencia en un punto estable.
+N Traslade las cotas a cada planta desde la misma referencia.
+H Medir desde la planta inferior. Los errores pequeños se acumulan.
+O Coteje cotas de arquitectura, estructura e instalaciones; las diferencias salen en accesos y rampas.
+T Detectar un error de cota antes de hormigonar evita demoler y rellenar.
+Q ¿Cota de proyecto y de terreno? | La primera es la acabada; la segunda, la actual.
+Q ¿Por qué 0,00? | Las alturas se leen mejor; la altitud va al lado.
+S Como el cero de una regla: todos deben medir desde el mismo.
+ar
+U المنسوب ارتفاع نقطة بالنسبة إلى مرجع. يُعتمد غالبًا أرضية المدخل ±0,00 وتُنسب الأدوار إليها، مع ذكر المنسوب عن سطح البحر. يجب أن تتوافق مناسيب الأساسات والأسقف والموقع.
+N قبل التوقيع حدد القيمة المطلقة للمنسوب ±0,00.
+N ضع نقطة مرجعية ثابتة لا تتحرك.
+N انقل المناسيب لكل دور من المرجع نفسه بالميزان أو الليزر.
+H القياس من الدور السفلي. تتراكم الأخطاء الصغيرة.
+O قارن المناسيب بين المعماري والإنشائي والمرافق؛ تظهر الفروق غالبًا عند المدخل والمنحدرات.
+T اكتشاف خطأ المنسوب قبل الصب يمنع التكسير والردم.
+Q ما منسوب التصميم ومنسوب الأرض؟ | الأول للوضع المنتهي والثاني للأرض الحالية.
+Q لماذا نبدأ من 0,00؟ | لتسهيل قراءة الأدوار مع ذكر المنسوب المطلق بجانبه.
+S مثل صفر المسطرة: يجب أن يقيس الجميع من الصفر نفسه.
+ru
+U Отметка — это высота точки относительно начала отсчёта. Обычно пол входа принимают за ±0,00 и этажи считают от него, указывая и абсолютную высоту. Отметки фундамента, перекрытий и территории должны сходиться.
+N До разбивки задайте абсолютное значение ±0,00.
+N Установите репер в неподвижном месте.
+N Переносите отметки на каждый этаж от одного репера нивелиром или лазером.
+H Мерить от нижнего этажа. Мелкие ошибки накапливаются.
+O Сверяйте отметки архитектуры, конструкций и сетей: расхождения видны у входа и на рампах.
+T Найти ошибку до бетонирования — значит не ломать и не подсыпать.
+Q Что такое проектная и существующая отметка? | Первая — после отделки, вторая — нынешний грунт.
+Q Почему от 0,00? | Этажи читать проще, абсолютная высота указана рядом.
+S Как нуль на линейке: все должны мерить от одного нуля.
+@paspayi-takozu
+tr
+U Paspayı takozu, donatının kalıp ya da grobetonla arasında projedeki beton örtüsünü bırakır. Bu örtü demiri paslanmaya ve yangına karşı korur ve betonla kenetlenmesini sağlar. Beton, plastik ve çelik sehpa tipleri vardır. Takozun yüksekliği elemanın ve ortamın istediği örtüye göre seçilir.
+N Projedeki paspayı ölçüsünü eleman bazında okuyun.
+N Takozları donatının altına ve yan yüzlerine yeterli sıklıkta yerleştirin.
+N Döküm öncesi kırılan ve kayan takozları değiştirin.
+H Döşemede üst donatıyı sehpasız bırakmak. Üstünde yürünce demir alta iner ve mesnette görevini yapamaz.
+O Kalıp ve demir kontrol formuna paspayını ayrı madde yazın; kabulde ölçülerek bakılır.
+T Takozu eksik almak sonradan korozyon onarımı demektir. Takoz bedeli onarımın yanında çok küçüktür.
+Q Kaç santim paspayı gerekir? | Ortam koşulu ve eleman tipine göre değişir; projedeki değer uygulanır.
+Q Tuğla parçası kullanılır mı? | Hayır. Su emer, ezilir ve betonla birlikte davranmaz.
+S Yorganın altındaki çarşaf payı gibi: demirin üstünde her yerde koruyucu kalınlık kalmalı.
+en
+U A cover spacer keeps the designed concrete cover between bars and formwork or blinding. The cover protects steel against corrosion and fire and ensures bond. Concrete, plastic and wire chair types exist. The height follows the cover the element and exposure require.
+N Read the cover value per element from the design.
+N Place spacers under and beside bars at adequate spacing.
+N Replace broken or shifted spacers before pouring.
+H Leaving top slab bars without chairs. Foot traffic pushes them down and they stop working at supports.
+O List cover as a separate item on the rebar checklist and measure at inspection.
+T Too few spacers means corrosion repair later; spacers cost very little by comparison.
+Q How much cover? | It depends on exposure and element; use the design value.
+Q Can a brick chip be used? | No. It absorbs water, crushes and does not act with concrete.
+S Like the margin of a blanket: the steel needs a protective thickness everywhere.
+de
+U Der Abstandhalter sichert die geplante Betondeckung zwischen Bewehrung und Schalung oder Sauberkeitsschicht. Die Deckung schützt vor Korrosion und Brand und sichert den Verbund. Es gibt Beton-, Kunststoff- und Stahlunterstützungen. Die Höhe richtet sich nach der geforderten Deckung.
+N Deckung je Bauteil aus dem Plan lesen.
+N Abstandhalter unten und seitlich in ausreichendem Abstand setzen.
+N Gebrochene oder verrutschte vor dem Betonieren tauschen.
+H Obere Deckenbewehrung ohne Unterstützung lassen. Beim Begehen sinkt sie und wirkt an den Auflagern nicht.
+O Die Deckung als eigenen Punkt in die Bewehrungsabnahme aufnehmen und messen.
+T Zu wenige Abstandhalter bedeuten später Korrosionssanierung; sie kosten vergleichsweise wenig.
+Q Wie viel Deckung? | Je nach Exposition und Bauteil; es gilt der Planwert.
+Q Ziegelstücke als Ersatz? | Nein. Sie saugen Wasser, brechen und wirken nicht mit.
+S Wie der Rand einer Decke: Überall muss Schutzdicke bleiben.
+fr
+U La cale d’enrobage maintient l’enrobage prévu entre aciers et coffrage ou béton de propreté. Cet enrobage protège de la corrosion et du feu et assure l’adhérence. Il existe des cales béton, plastique et des chaises en acier. La hauteur suit l’enrobage requis.
+N Relevez l’enrobage de chaque élément sur le plan.
+N Posez les cales dessous et sur les côtés assez serrées.
+N Remplacez les cales cassées ou déplacées avant coulage.
+H Laisser les aciers supérieurs sans chaises. En marchant dessus ils descendent et ne travaillent plus aux appuis.
+O Faites de l’enrobage un point distinct de la réception des aciers.
+T Trop peu de cales, c’est une réparation de corrosion plus tard ; leur coût est minime en comparaison.
+Q Quel enrobage ? | Selon l’exposition et l’élément ; suivez le plan.
+Q Un bout de brique convient-il ? | Non. Il absorbe l’eau, s’écrase et ne fait pas corps.
+S Comme le bord d’une couverture : il faut une épaisseur protectrice partout.
+es
+U El separador mantiene el recubrimiento de proyecto entre armadura y encofrado u hormigón de limpieza. Ese recubrimiento protege de corrosión y fuego y asegura adherencia. Hay de hormigón, plástico y caballetes de acero. La altura sigue el recubrimiento exigido.
+N Lea el recubrimiento de cada elemento en el plano.
+N Coloque separadores debajo y en los lados con separación suficiente.
+N Sustituya los rotos o movidos antes de hormigonar.
+H Dejar la armadura superior sin caballetes. Al pisarla baja y no trabaja en los apoyos.
+O Ponga el recubrimiento como punto propio en la revisión de armado.
+T Pocos separadores significan reparar corrosión después; su coste es mínimo.
+Q ¿Cuánto recubrimiento? | Depende del ambiente y del elemento; manda el proyecto.
+Q ¿Vale un trozo de ladrillo? | No. Absorbe agua, se aplasta y no colabora.
+S Como el margen de una manta: hace falta grosor protector en todas partes.
+ar
+U قطعة الغطاء الخرساني تحفظ المسافة المصممة بين الحديد والقالب أو خرسانة النظافة. هذا الغطاء يحمي من الصدأ والحريق ويضمن التماسك. توجد قطع خرسانية وبلاستيكية وكراسي حديدية. يُختار ارتفاعها حسب الغطاء المطلوب.
+N اقرأ الغطاء لكل عنصر من المخطط.
+N ضع القطع تحت الحديد وعلى الجوانب بتباعد كافٍ.
+N استبدل المكسور والمنزاح قبل الصب.
+H ترك الحديد العلوي للبلاطة دون كراسي. يهبط بالمشي عليه فلا يعمل عند المساند.
+O اجعل الغطاء بندًا مستقلًا في استلام التسليح وقِسه.
+T نقص القطع يعني ترميم الصدأ لاحقًا وتكلفتها ضئيلة مقارنة به.
+Q كم الغطاء؟ | حسب ظروف التعرض ونوع العنصر؛ يُطبق ما في المشروع.
+Q هل تصلح قطعة طوب؟ | لا. تمتص الماء وتنسحق ولا تعمل مع الخرسانة.
+S مثل حاشية اللحاف: يجب أن تبقى سماكة واقية في كل مكان.
+ru
+U Фиксатор удерживает проектный защитный слой бетона между арматурой и опалубкой или подготовкой. Слой защищает сталь от коррозии и огня и обеспечивает сцепление. Бывают бетонные, пластиковые и стальные «лягушки». Высоту подбирают по требуемому слою.
+N Прочитайте защитный слой по каждому элементу.
+N Ставьте фиксаторы снизу и по бокам с достаточным шагом.
+N Сломанные и сдвинутые замените до бетонирования.
+H Оставлять верхнюю арматуру плиты без опор. От ходьбы она опускается и не работает у опор.
+O Выделите защитный слой отдельным пунктом приёмки арматуры и измеряйте.
+T Нехватка фиксаторов — это будущий ремонт коррозии; они стоят копейки по сравнению с ним.
+Q Какой нужен слой? | Зависит от среды и элемента; берите значение из проекта.
+Q Можно кусок кирпича? | Нет. Он впитывает воду, крошится и не работает с бетоном.
+S Как край одеяла: защитная толщина нужна везде.
+@cakil-filtre
+tr
+U Çakıl filtre, drenaj borusunun ve istinat ya da bodrum duvarının arkasında suyun serbestçe inmesini sağlar. Yıkanmış, ince malzeme içermeyen çakıl kullanılır. Geotekstil keçe, zemindeki ince taneleri tutarak çakılın zamanla dolmasını önler. Suyun gideceği bir çıkış olmadan filtre işe yaramaz.
+N Boru yatağına keçeyi serin, üstüne bir miktar çakıl döşeyin.
+N Delikli boruyu eğimli yerleştirip çevresini çakılla doldurun.
+N Keçeyi üstten kapatıp toprağı tabakalar hâlinde geri doldurun.
+H Kazıdan çıkan toprağı doğrudan borunun üstüne atmak. İnce taneler delikleri tıkar.
+O Drenaj detayında keçe bindirme payını ve çakıl kesitini ölçülü gösterin; hakediş bu ölçüyle yapılır.
+T Boru ve çakılı temel yalıtımıyla aynı açık kazıda bitirin. İkinci kez kazmak toplam gideri katlar.
+Q Hangi çakıl kullanılır? | Yıkanmış, tek boyuta yakın iri taneli çakıl; kum ve kil istenmez.
+Q Geotekstil şart mı? | İnce taneli zeminde evet; yoksa filtre zamanla çamurla dolar.
+S Süzgeç gibi: su geçer, parçacıklar dışarıda kalır.
+en
+U A gravel filter lets water drop freely behind a retaining or basement wall and around the drain pipe. Washed gravel without fines is used. A geotextile keeps soil fines from clogging it. Without an outlet the filter is useless.
+N Lay the geotextile in the pipe bed and add some gravel.
+N Place the perforated pipe to fall and surround it with gravel.
+N Wrap the fabric over and backfill in layers.
+H Throwing excavated soil straight onto the pipe. Fines block the holes.
+O Dimension fabric overlap and gravel section in the drain detail; payment follows it.
+T Finish pipe and gravel in the same open trench as waterproofing; digging twice multiplies cost.
+Q Which gravel? | Washed, fairly single-sized coarse gravel without sand or clay.
+Q Is geotextile required? | In fine soils yes, or the filter fills with mud.
+S Like a sieve: water passes, particles stay out.
+de
+U Der Kiesfilter lässt Wasser hinter Stütz- oder Kellerwänden und um das Dränrohr frei abfließen. Verwendet wird gewaschener Kies ohne Feinanteil. Ein Geotextil verhindert das Zusetzen. Ohne Abfluss ist der Filter wirkungslos.
+N Vlies im Rohrbett auslegen und etwas Kies einbringen.
+N Dränrohr mit Gefälle verlegen und mit Kies umhüllen.
+N Vlies überschlagen und lagenweise verfüllen.
+H Aushubboden direkt auf das Rohr werfen. Feinteile setzen die Öffnungen zu.
+O Vliesüberlappung und Kiesquerschnitt im Detail bemaßen; danach wird abgerechnet.
+T Rohr und Kies im selben offenen Graben wie die Abdichtung fertigstellen; zweimal graben vervielfacht Kosten.
+Q Welcher Kies? | Gewaschener, gleichkörniger Grobkies ohne Sand und Ton.
+Q Ist Vlies nötig? | Bei feinem Boden ja, sonst verschlammt der Filter.
+S Wie ein Sieb: Wasser geht durch, Teilchen bleiben draußen.
+fr
+U Le filtre en gravier laisse l’eau descendre derrière un mur de soutènement ou de sous-sol et autour du drain. On utilise un gravier lavé sans fines. Un géotextile empêche le colmatage. Sans exutoire, le filtre ne sert à rien.
+N Posez le géotextile dans le lit et un peu de gravier.
+N Placez le drain en pente et enrobez de gravier.
+N Rabattez le textile et remblayez par couches.
+H Jeter la terre de déblai sur le drain. Les fines bouchent les fentes.
+O Cotez recouvrement du textile et section de gravier au détail ; le paiement suit.
+T Finissez drain et gravier dans la même fouille que l’étanchéité ; creuser deux fois coûte bien plus.
+Q Quel gravier ? | Lavé, assez calibré et grossier, sans sable ni argile.
+Q Le géotextile est-il obligatoire ? | En sol fin oui, sinon le filtre s’envase.
+S Comme une passoire : l’eau passe, les grains restent.
+es
+U El filtro de grava deja bajar el agua tras muros de contención o sótano y alrededor del tubo. Se usa grava lavada sin finos. Un geotextil evita que se colmate. Sin salida, el filtro no sirve.
+N Coloque el geotextil en el lecho y algo de grava.
+N Ponga el tubo con pendiente y rodéelo de grava.
+N Cierre el geotextil y rellene por tongadas.
+H Echar la tierra excavada encima del tubo. Los finos tapan las ranuras.
+O Acote solape y sección de grava en el detalle; la medición va por ahí.
+T Termine tubo y grava en la misma zanja que la impermeabilización; excavar dos veces multiplica el coste.
+Q ¿Qué grava? | Lavada, gruesa y uniforme, sin arena ni arcilla.
+Q ¿Es obligatorio el geotextil? | En suelo fino sí, o se llena de lodo.
+S Como un colador: pasa el agua y quedan las partículas.
+ar
+U مرشح الحصى يسمح للماء بالنزول بحرية خلف جدار الاستناد أو القبو وحول أنبوب الصرف. يُستخدم حصى مغسول خالٍ من الناعم. القماش الأرضي يمنع انسداده. ودون مخرج للماء لا فائدة منه.
+N افرد القماش في قاع الأنبوب وضع قليلًا من الحصى.
+N ضع الأنبوب المثقب بميل وأحطه بالحصى.
+N اطوِ القماش فوقه واردم على طبقات.
+H إلقاء تربة الحفر على الأنبوب مباشرة. تسد الحبيبات الناعمة الفتحات.
+O بيّن تراكب القماش ومقطع الحصى بالأبعاد؛ المحاسبة على أساسها.
+T أنهِ الأنبوب والحصى في الخندق المفتوح نفسه مع العزل؛ الحفر مرتين يضاعف التكلفة.
+Q أي حصى يُستعمل؟ | مغسول خشن متقارب الحجم دون رمل أو طين.
+Q هل القماش الأرضي ضروري؟ | في التربة الناعمة نعم وإلا امتلأ بالطين.
+S مثل المصفاة: يمر الماء وتبقى الحبيبات.
+ru
+U Гравийный фильтр даёт воде свободно стекать за подпорной или подвальной стеной и вокруг дрены. Берут мытый гравий без мелких частиц. Геотекстиль не даёт ему заилиться. Без выпуска воды фильтр бесполезен.
+N Расстелите геотекстиль в ложе и насыпьте немного гравия.
+N Уложите перфорированную трубу с уклоном и обсыпьте.
+N Заверните полотно и засыпайте слоями.
+H Засыпать трубу сразу вынутым грунтом. Мелочь забивает отверстия.
+O На узле укажите нахлёст полотна и сечение гравия: по ним идёт оплата.
+T Делайте дрену и гравий в той же открытой траншее, что и гидроизоляцию: копать дважды дорого.
+Q Какой гравий? | Мытый, крупный, близкий по размеру, без песка и глины.
+Q Нужен ли геотекстиль? | В мелкозернистых грунтах да, иначе заилится.
+S Как дуршлаг: вода проходит, частицы остаются.
+@geri-dolgu
+tr
+U Geri dolgu, temel ve bodrum perdeleri bittikten sonra kazı boşluğunun uygun malzemeyle doldurulmasıdır. Tabakalar hâlinde serilip her biri sıkıştırılır. Organik toprak, moloz ve büyük taş kullanılmaz. Sıkıştırma kötü olursa çevrede çökme ve çatlak oluşur.
+N Yalıtımın ve koruma katmanının bittiğini kontrol edin.
+N Malzemeyi ince tabakalar hâlinde serip nemini ayarlayın.
+N Her tabakayı sıkıştırıp istenen deneyle kontrol edin.
+H Bütün boşluğu kepçeyle bir kerede doldurmak. Alt kısım hiç sıkışmaz, zemin sonradan oturur.
+O Tabaka kalınlığı ve sıkışma deneyi sonucunu tarihli tutanağa bağlayın; sonraki çökme iddiasında dayanaktır.
+T Kazıdan çıkan uygun malzemeyi ayrı stoklayın. Dışarıdan malzeme alıp toprağı taşımaktan ucuzdur.
+Q Hangi malzeme uygundur? | İyi derecelenmiş, sıkışabilen, organik içermeyen malzeme.
+Q Ne zaman doldurulur? | Perde yeterli dayanıma ulaşıp yalıtım koruması yapıldıktan sonra.
+S Valizi kat kat bastırarak doldurmak gibi: hepsini birden tıkarsan altı boş kalır.
+en
+U Backfilling is refilling the excavation with suitable material once foundations and basement walls are done. It is placed in layers and each is compacted. Topsoil, rubble and large stones are not used. Poor compaction causes settlement and cracks around the building.
+N Check waterproofing and protection are complete.
+N Spread thin layers and adjust moisture.
+N Compact each layer and test as specified.
+H Filling the whole gap at once with the bucket. The bottom never compacts and settles later.
+O File dated records of layer thickness and test results; they support later settlement claims.
+T Stockpile suitable excavated material; cheaper than importing fill and hauling soil away.
+Q Which material is suitable? | Well graded, compactable material free of organics.
+Q When to backfill? | After the wall has strength and waterproofing is protected.
+S Like packing a suitcase in layers: stuff it all at once and the bottom stays loose.
+de
+U Verfüllen heißt, nach Gründung und Kellerwänden den Arbeitsraum mit geeignetem Material zu schließen. Es wird lagenweise eingebracht und verdichtet. Oberboden, Schutt und große Steine sind unzulässig. Schlechte Verdichtung bringt Setzungen und Risse.
+N Abdichtung und Schutzschicht kontrollieren.
+N Dünne Lagen einbringen und Feuchte anpassen.
+N Jede Lage verdichten und wie gefordert prüfen.
+H Den Raum in einem Zug mit der Schaufel füllen. Unten wird nichts verdichtet, später sackt es.
+O Lagendicken und Prüfwerte datiert dokumentieren; Nachweis bei späteren Setzungsansprüchen.
+T Geeigneten Aushub getrennt lagern; billiger als Fremdmaterial und Abfuhr.
+Q Welches Material? | Gut abgestuft, verdichtbar und frei von Organik.
+Q Wann verfüllen? | Wenn die Wand tragfähig und die Abdichtung geschützt ist.
+S Wie ein Koffer, lagenweise gepackt: Alles auf einmal, bleibt unten Luft.
+fr
+U Le remblaiement comble la fouille avec un matériau adapté une fois fondations et murs de sous-sol finis. Il se met en couches compactées une à une. Ni terre végétale, ni gravats, ni gros blocs. Un mauvais compactage provoque tassements et fissures.
+N Vérifiez étanchéité et protection terminées.
+N Étalez des couches minces et réglez l’humidité.
+N Compactez chaque couche et testez selon le cahier.
+H Remplir d’un seul coup à la pelle. Le bas n’est pas compacté et tasse ensuite.
+O Consignez épaisseurs et essais datés ; preuve en cas de réclamation.
+T Stockez à part les bons déblais ; moins cher qu’un apport et une évacuation.
+Q Quel matériau ? | Bien gradué, compactable, sans matière organique.
+Q Quand remblayer ? | Quand le mur a sa résistance et l’étanchéité est protégée.
+S Comme une valise remplie par couches : d’un bloc, le fond reste lâche.
+es
+U El relleno cierra la excavación con material adecuado tras cimientos y muros de sótano. Se coloca en tongadas compactadas una a una. No se usan tierra vegetal, escombro ni piedras grandes. Una mala compactación trae asientos y fisuras.
+N Compruebe que impermeabilización y protección estén listas.
+N Extienda tongadas finas y ajuste la humedad.
+N Compacte cada tongada y ensaye según pliego.
+H Rellenar todo de una vez con la cuchara. El fondo no compacta y asienta después.
+O Guarde actas fechadas de espesores y ensayos; son prueba ante reclamaciones.
+T Acopie aparte el material excavado apto; es más barato que traer otro y sacar tierras.
+Q ¿Qué material sirve? | Bien graduado, compactable y sin materia orgánica.
+Q ¿Cuándo rellenar? | Cuando el muro resista y la impermeabilización esté protegida.
+S Como llenar una maleta por capas: todo de golpe deja huecos abajo.
+ar
+U الردم هو ملء الحفرية بمادة مناسبة بعد إنهاء الأساسات وجدران القبو. يُفرد على طبقات تُدمك واحدة واحدة. لا يُستعمل التراب العضوي أو الركام أو الحجارة الكبيرة. سوء الدمك يسبب هبوطًا وتشققات.
+N تأكد من اكتمال العزل وطبقة حمايته.
+N افرد طبقات رقيقة واضبط الرطوبة.
+N ادمك كل طبقة وافحصها كما هو مطلوب.
+H ملء الفراغ دفعة واحدة بالحفار. لا يُدمك الأسفل فيهبط لاحقًا.
+O وثّق سماكة الطبقات ونتائج الفحص بتاريخها؛ دليل عند مطالبات الهبوط.
+T خزّن ناتج الحفر الصالح منفصلًا؛ أرخص من جلب مواد ونقل التربة.
+Q ما المادة المناسبة؟ | متدرجة جيدًا قابلة للدمك دون مواد عضوية.
+Q متى يُردم؟ | بعد أن يقوى الجدار ويُحمى العزل.
+S مثل ترتيب الحقيبة طبقة طبقة: دفعة واحدة تترك الأسفل رخوًا.
+ru
+U Обратная засыпка — заполнение котлована подходящим материалом после фундаментов и подвальных стен. Укладывают слоями и уплотняют каждый. Растительный грунт, мусор и крупные камни не применяют. Плохое уплотнение даёт просадки и трещины.
+N Проверьте, что гидроизоляция и защита готовы.
+N Отсыпайте тонкими слоями и регулируйте влажность.
+N Уплотняйте каждый слой и проверяйте по требованиям.
+H Засыпать всё сразу ковшом. Низ не уплотнится и потом осядет.
+O Оформляйте датированные акты толщин и испытаний: это доказательство при спорах о просадке.
+T Складируйте пригодный вынутый грунт отдельно: дешевле, чем возить новый и вывозить старый.
+Q Какой материал подходит? | Хорошо подобранный, уплотняемый, без органики.
+Q Когда засыпать? | Когда стена набрала прочность и изоляция защищена.
+S Как собирать чемодан слоями: если всё разом, внизу пустоты.
+@kum
+tr
+U Kum, taneleri gözle görülen, yapışkanlığı olmayan bir malzemedir. Zemin olarak suyu hızlı geçirir ve yük altında hemen oturur; agrega olarak beton, harç ve sıvanın iskeletini oluşturur. İçindeki kil ve organik madde kaliteyi düşürür. Suya doygun gevşek kum depremde sıvılaşabilir.
+N Etüt raporundan kumun sıkılığını ve su seviyesini okuyun.
+N Kazıda şev ya da iksa planlayın.
+N Betona girecek kumda temizlik ve tane dağılımı raporunu isteyin.
+H Deniz kumunu yıkamadan kullanmak. Tuz donatıyı paslandırır.
+O Malzeme onayında elek analizi ve ince madde oranı raporlarını dosyalayın.
+T Uygun tane dağılımlı kum daha az çimento ve su ister; reçete ve maliyet düşer.
+Q Kum zemin kötü mü? | Sıkı kum iyi taşır; gevşek ve suya doygun kum iyileştirme ister.
+Q Beton kumu ile sıva kumu aynı mı? | Tane boyu farklıdır; sıvada daha ince kum kullanılır.
+S Plajda kumda çukur açmak gibi: kuru kumun duvarı durmaz, hemen akar.
+en
+U Sand is a non-cohesive material with visible grains. As ground it drains fast and settles immediately under load; as aggregate it forms the skeleton of concrete, mortar and render. Clay and organics lower quality. Loose saturated sand can liquefy in an earthquake.
+N Read density and water level from the soil report.
+N Plan a batter or shoring in excavation.
+N Ask for cleanliness and grading reports for concrete sand.
+H Using sea sand without washing. Salt corrodes reinforcement.
+O File sieve analysis and fines content reports for material approval.
+T Well graded sand needs less cement and water, lowering the mix cost.
+Q Is sandy ground bad? | Dense sand bears well; loose saturated sand needs improvement.
+Q Is concrete sand the same as plaster sand? | Grain sizes differ; render uses finer sand.
+S Like digging on a beach: dry sand walls do not stand.
+de
+U Sand ist ein nichtbindiges Material mit sichtbaren Körnern. Als Baugrund entwässert er schnell und setzt sich sofort, als Gesteinskörnung bildet er das Gerüst von Beton und Mörtel. Ton und Organik mindern die Qualität. Lockerer, gesättigter Sand kann sich verflüssigen.
+N Lagerungsdichte und Wasserstand aus dem Gutachten lesen.
+N Böschung oder Verbau vorsehen.
+N Für Betonsand Reinheit und Sieblinie nachweisen lassen.
+H Meersand ungewaschen verwenden. Salz korrodiert die Bewehrung.
+O Siebanalyse und Feinanteil zur Materialfreigabe ablegen.
+T Gut abgestufter Sand braucht weniger Zement und Wasser; die Rezeptur wird günstiger.
+Q Ist Sandboden schlecht? | Dichter Sand trägt gut, lockerer gesättigter braucht Verbesserung.
+Q Beton- und Putzsand gleich? | Die Körnung ist verschieden; Putz nutzt feineren.
+S Wie ein Loch am Strand: Trockener Sand hält keine Wand.
+fr
+U Le sable est un matériau sans cohésion à grains visibles. En sol, il draine vite et tasse immédiatement ; en granulat, il forme le squelette du béton et du mortier. Argile et matières organiques le dégradent. Un sable lâche saturé peut se liquéfier.
+N Lisez compacité et niveau d’eau dans l’étude.
+N Prévoyez talus ou blindage.
+N Exigez propreté et granulométrie pour le sable à béton.
+H Utiliser du sable de mer non lavé. Le sel corrode les aciers.
+O Classez analyses granulométriques et fines pour l’agrément.
+T Un sable bien gradué demande moins de ciment et d’eau, la formule coûte moins.
+Q Un sol sableux est-il mauvais ? | Dense, il porte bien ; lâche et saturé, il faut l’améliorer.
+Q Sable à béton et à enduit ? | La taille diffère ; l’enduit prend plus fin.
+S Comme creuser à la plage : une paroi de sable sec ne tient pas.
+es
+U La arena es un material sin cohesión de grano visible. Como terreno drena rápido y asienta de inmediato; como árido forma el esqueleto del hormigón y mortero. Arcilla y materia orgánica la empeoran. La arena suelta saturada puede licuarse.
+N Lea compacidad y nivel freático en el estudio.
+N Prevea talud o entibación.
+N Exija limpieza y granulometría para arena de hormigón.
+H Usar arena de mar sin lavar. La sal corroe la armadura.
+O Archive el análisis granulométrico y los finos para aprobar el material.
+T Una arena bien graduada pide menos cemento y agua y abarata la dosificación.
+Q ¿Es malo el terreno arenoso? | La arena densa porta bien; la suelta y saturada pide mejora.
+Q ¿Es la misma arena para enfoscar? | Cambia el tamaño; el revoco usa más fina.
+S Como cavar en la playa: la pared de arena seca no se sostiene.
+ar
+U الرمل مادة غير متماسكة حبيباتها مرئية. كتربة يصرف الماء بسرعة ويهبط فورًا تحت الحمل، وكركام يشكل هيكل الخرسانة والمونة. الطين والمواد العضوية تخفض جودته. الرمل المفكك المشبع قد يتسيّل في الزلزال.
+N اقرأ كثافته ومنسوب الماء من تقرير التربة.
+N خطط لميل أو سند في الحفر.
+N اطلب تقرير النظافة والتدرج لرمل الخرسانة.
+H استخدام رمل البحر دون غسل. الملح يصدئ الحديد.
+O احفظ نتائج التحليل المنخلي ونسبة الناعم لاعتماد المادة.
+T الرمل الجيد التدرج يحتاج إسمنتًا وماءً أقل فتقل تكلفة الخلطة.
+Q هل التربة الرملية سيئة؟ | الكثيفة تحمل جيدًا، والمفككة المشبعة تحتاج تحسينًا.
+Q هل رمل الخرسانة هو رمل اللياسة؟ | يختلف حجم الحبيبات؛ اللياسة أنعم.
+S مثل الحفر على الشاطئ: جدار الرمل الجاف لا يقف.
+ru
+U Песок — несвязный материал с видимыми зёрнами. Как основание быстро пропускает воду и сразу оседает под нагрузкой; как заполнитель образует скелет бетона и раствора. Глина и органика ухудшают качество. Рыхлый водонасыщенный песок может разжижаться.
+N Прочитайте в отчёте плотность и уровень воды.
+N Предусмотрите откос или крепление.
+N Для бетона требуйте отчёт о чистоте и зерновом составе.
+H Брать морской песок без промывки. Соль разъедает арматуру.
+O Сохраняйте ситовой анализ и содержание мелочи для приёмки.
+T Хорошо подобранный песок требует меньше цемента и воды: состав дешевле.
+Q Плох ли песчаный грунт? | Плотный несёт хорошо, рыхлый водонасыщенный требует усиления.
+Q Песок для бетона и штукатурки одинаков? | Крупность разная: для штукатурки мельче.
+S Как яма на пляже: стенка из сухого песка не держится.
+@kil
+tr
+U Kil, elle yoğrulduğunda şekil alan, suyu çok yavaş geçiren bir zemindir. Su aldıkça şişer, kurudukça büzülür; bu hareket temel ve döşemede çatlak yapabilir. Yük altında oturması yavaş ve uzun sürelidir. Sert killer iyi taşıyabilirken yumuşak killer iyileştirme ister.
+N Etüt raporundan şişme potansiyelini ve kıvamı okuyun.
+N Temel tabanını yağış ve güneşten koruyun.
+N Bina çevresinde suyu uzaklaştıracak eğim ve drenaj yapın.
+H Kil zeminde dolguyu aynı kille yapmak. Sıkışmaz ve yağmurda şişer.
+O Zemin etüdünde şişen kil tespit edildiyse temel altı detayını ve dolgu şartını ihale dokümanına yazın.
+T Temel tabanını açtığınız gün grobetonla kapatın. Bozulan tabanı kazıp değiştirmek daha pahalıdır.
+Q Şişen kil ne demek? | Su alınca hacmi belirgin artan kil demektir.
+Q Kil üzerine ev yapılır mı? | Yapılır; etüde göre temel tipi ve drenaj tasarlanır.
+S Hamur gibi: ıslanınca kabarır, kuruyunca çatlar.
+en
+U Clay can be moulded by hand and passes water very slowly. It swells when wet and shrinks when dry, which can crack foundations and floors. Settlement under load is slow and long. Stiff clays can bear well; soft clays need improvement.
+N Read swelling potential and consistency from the report.
+N Protect the foundation base from rain and sun.
+N Slope and drain the ground around the building.
+H Backfilling with the same clay. It does not compact and swells in rain.
+O If swelling clay is found, write the under-foundation detail and fill requirement into the tender documents.
+T Blind the formation the same day; replacing softened ground costs more.
+Q What is expansive clay? | Clay whose volume rises noticeably with water.
+Q Can you build on clay? | Yes, with foundation and drainage designed to the report.
+S Like dough: it swells when wet and cracks when dry.
+de
+U Ton lässt sich kneten und ist sehr wasserundurchlässig. Er quillt bei Nässe und schwindet beim Trocknen, was Fundamente und Böden reißen lässt. Setzungen verlaufen langsam. Steifer Ton trägt gut, weicher braucht Verbesserung.
+N Quellpotenzial und Konsistenz aus dem Gutachten lesen.
+N Gründungssohle vor Regen und Sonne schützen.
+N Gelände vom Gebäude weg neigen und dränieren.
+H Mit demselben Ton verfüllen. Er verdichtet schlecht und quillt bei Regen.
+O Bei quellendem Ton Sohlaufbau und Verfüllanforderung in die Ausschreibung aufnehmen.
+T Die Sohle am selben Tag abdecken; aufgeweichten Boden zu ersetzen kostet mehr.
+Q Was ist quellfähiger Ton? | Ton, dessen Volumen mit Wasser deutlich wächst.
+Q Kann man auf Ton bauen? | Ja, mit passender Gründung und Dränage.
+S Wie Teig: nass geht er auf, trocken reißt er.
+fr
+U L’argile se pétrit à la main et laisse très peu passer l’eau. Elle gonfle humide et se rétracte sèche, ce qui fissure fondations et dallages. Le tassement est lent et long. Les argiles raides portent bien, les molles exigent un traitement.
+N Lisez gonflement et consistance dans l’étude.
+N Protégez le fond de fouille de la pluie et du soleil.
+N Éloignez l’eau par pente et drainage.
+H Remblayer avec la même argile. Elle se compacte mal et gonfle sous la pluie.
+O Si l’argile est gonflante, inscrivez le détail sous fondation et le remblai au dossier d’appel d’offres.
+T Bétonnez la propreté le jour même ; remplacer un sol ramolli coûte plus.
+Q Qu’est-ce qu’une argile gonflante ? | Une argile dont le volume augmente nettement avec l’eau.
+Q Peut-on bâtir sur argile ? | Oui, avec fondations et drainage adaptés.
+S Comme une pâte : elle gonfle mouillée, se fend sèche.
+es
+U La arcilla se amasa con la mano y deja pasar muy poco el agua. Se hincha mojada y retrae seca, lo que fisura cimientos y soleras. Asienta despacio y durante mucho tiempo. La arcilla firme porta bien; la blanda exige mejora.
+N Lea en el estudio la expansividad y consistencia.
+N Proteja el fondo de lluvia y sol.
+N Aleje el agua con pendiente y drenaje.
+H Rellenar con la misma arcilla. No compacta y se hincha con la lluvia.
+O Si es expansiva, incluya en la licitación el detalle bajo cimientos y el relleno.
+T Hormigone la limpieza el mismo día; cambiar terreno reblandecido cuesta más.
+Q ¿Qué es arcilla expansiva? | La que aumenta mucho de volumen con agua.
+Q ¿Se puede construir sobre arcilla? | Sí, con cimentación y drenaje adecuados.
+S Como una masa: mojada crece, seca se agrieta.
+ar
+U الطين يتشكل باليد ويمرر الماء ببطء شديد. ينتفخ بالبلل وينكمش بالجفاف فيشقق الأساسات والأرضيات. هبوطه تحت الحمل بطيء وطويل. الطين الصلب يحمل جيدًا والرخو يحتاج تحسينًا.
+N اقرأ قابلية الانتفاخ والقوام من التقرير.
+N احمِ قاع الأساس من المطر والشمس.
+N اعمل ميلًا وصرفًا يبعد الماء عن المبنى.
+H الردم بالطين نفسه. لا يُدمك وينتفخ مع المطر.
+O إن ظهر طين منتفخ فاكتب تفصيلة أسفل الأساس وشرط الردم في وثائق المناقصة.
+T غطِّ قاع الحفر بخرسانة النظافة في اليوم نفسه؛ استبدال التربة المتليّنة أغلى.
+Q ما الطين المنتفخ؟ | طين يزيد حجمه بوضوح بالماء.
+Q هل يُبنى على الطين؟ | نعم بأساس وصرف مناسبين للتقرير.
+S مثل العجين: ينتفخ بالبلل ويتشقق بالجفاف.
+ru
+U Глина лепится руками и очень плохо пропускает воду. Во влажном виде разбухает, при высыхании усаживается, что даёт трещины в фундаментах и полах. Осадка медленная и долгая. Твёрдая глина несёт хорошо, мягкой нужно усиление.
+N Прочитайте в отчёте набухаемость и консистенцию.
+N Берегите основание котлована от дождя и солнца.
+N Отводите воду уклоном и дренажом.
+H Засыпать той же глиной. Она не уплотняется и разбухает от дождя.
+O При набухающей глине впишите узел под фундаментом и требования к засыпке в тендер.
+T Укрывайте основание подготовкой в тот же день: заменять раскисший грунт дороже.
+Q Что такое набухающая глина? | Глина, заметно растущая в объёме от воды.
+Q Можно ли строить на глине? | Да, при подходящем фундаменте и дренаже.
+S Как тесто: мокрое поднимается, сухое трескается.

@@ -85,10 +85,10 @@ import Sorular from './Sorular.astro';
     <h2 style="margin-top:56px">{T('Örnek hesaplar', 'Example calculations')}</h2>
     <MaliyetLinks lang={lang} />
     <Anlati lang={lang} metin={anlati(lang, 'sayfa', 'yapi-yaklasik-maliyet')} />
+    <p class="fine">{T('Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
     <h2 style="margin-top:56px">{T('Sık sorulanlar', 'FAQ')}</h2>
     <Sorular sorular={faq} />
   </section>
-  <p class="fine wrap">{T('Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
 </Base>
 
 <style>

@@ -3,6 +3,7 @@ import Anlati from './Anlati.astro';
 import { anlati } from '../lib/anlati';
 // Yapı malzemeleri: grup verilmezse grupların dizini, verilirse grubun genel özellikleri, tablosu ve malzemeleri
 import Detay from './Detay.astro';
+import Bitti from './Bitti.astro';
 import Kart from './Kart.astro';
 import { MALZEME, terimYeri } from '../data/sozluk-konu';
 import { malzemeDil } from '../data/malzeme';
@@ -49,4 +50,5 @@ const yan = a ? [
     {once ? <a class="link" href={grupYol(once.id, lang)} rel="prev">← {yerAd(once, lang)}</a> : <a class="link" href={hub}>← {ana}</a>}
     {sonra ? <a class="link" href={grupYol(sonra.id, lang)} rel="next">{yerAd(sonra, lang)} →</a> : <a class="link" href={hub}>{ana} →</a>}
   </nav>}
+  {a && m && <Bitti slot="bitti" lang={lang} tur="terim" siraAd={T('Sıradaki grup', 'Next group')} ozet={[[liste.length, T('terim', 'terms')], [m[5]?.length || 0, T('soru', 'questions')]]} sira={sonra ? { h: grupYol(sonra.id, lang), ad: yerAd(sonra, lang) } : { h: hub, ad: ana }} />}
 </Detay>

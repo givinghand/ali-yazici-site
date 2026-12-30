@@ -20,6 +20,8 @@ import Kart from './Kart.astro';
 import { govde, acilirlar } from '../lib/govde';
 import Bitti from './Bitti.astro';
 import { notlariDagit } from '../lib/saha-not';
+import { yaziSirasi, sorularSonda } from '../lib/sayfa-sirasi';
+import { ekBul, ekBolum, ekSoru, ekBag } from '../lib/ek';
 import { kisaBaslik, kisaHarita } from '../lib/kisa';
 import { ogKey } from '../data/og';
 import fs from 'node:fs';
@@ -28,7 +30,8 @@ interface Props { lang?: Lang; post: any; next: any; prev: any }
 const { lang = 'tr', post, next, prev } = Astro.props;
 const T = tt(lang), tr = lang === 'tr';
 const { Content, headings } = await render(post);
-const toc = headings.filter((h: any) => h.depth === 2);
+const ek = ekBul(Astro.url.pathname);
+const toc = sorularSonda(headings.filter((h: any) => h.depth === 2));
 const liste = await yaziListe(lang);
 const pool = liste.filter((p) => p.id !== post.id);
 const ana = anaKonu(post.id), kat = konuAd(post.id, lang);
@@ -83,8 +86,15 @@ const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'ListItem', position: 2, name: T('Yazılar', 'Posts'), item: PUBLIC_SITE + (href('/yazilar/', lang)) },
     ...(ana ? [{ '@type': 'ListItem', position: 3, name: metin(ana.konu, lang).ad, item: PUBLIC_SITE + konuBag + '/' }] : []),
     { '@type': 'ListItem', position: ana ? 4 : 3, name: d.title } ] } ] };
+// Gövde: notlar dağıtılır, sorular en sona alınır; haftalık ek bölümler ve sorular da soruların yanında yerini alır
+let govdeHtml = post.rendered?.html ? yaziSirasi(notlariDagit(acilirlar(govde(withPostImages(terimAciklama(terimBag(post.rendered.html + ekBolum(ek), adi(post.id), lang)), post.id, lang), lang)), `y:${adi(post.id)}`, lang)) : '';
+const ekSorular = ekSoru(ek);
+if (ekSorular.length) {
+  const liste = ekSorular.map(([q, a]) => `<details><summary>${q}</summary><div><p>${a}</p></div></details>`).join('');
+  govdeHtml = /class="ac-grup sss"/.test(govdeHtml) ? govdeHtml.replace(/<\/details><\/div>(?![\s\S]*<\/details><\/div>)/, `</details>${liste}</div>`) : `${govdeHtml}<h2>${T('Sık sorulan sorular', 'Frequently asked questions')}</h2><div class="ac-grup sss">${liste}</div>`;
+}
 ---
-<Base lang={lang} title={d.seo || d.title} description={d.description} type="article" bodyClass="oku" darkTop>
+<Base lang={lang} title={d.seo || d.title} description={d.description} type="article" bodyClass="oku" darkTop ekIcerde>
   <div class="prog" aria-hidden="true"></div>
   <PageStage lang={lang} variant="post" meta={[[T('Proje', 'Sheet'), kod], [T('Kategori', 'Category'), kat], [T('Okuma', 'Reading'), `${readMins(post.body)} ${T('dk', 'min')}`], [T('Tarih', 'Date'), fmtDate(d.date, lang)], [T('Yazar', 'Author'), 'A. K. Yazıcı'], [T('Bölüm', 'Sections'), String(toc.length || 1)]]}>
   <header class="phead wrap ph-art"><div class="article">
@@ -110,7 +120,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
         <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}><span>{kisaBaslik(h.text, lang)}</span></a></li>)}</ol>
       </nav>
     )}
-    {post.rendered?.html ? <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)} set:html={notlariDagit(acilirlar(govde(withPostImages(terimAciklama(terimBag(post.rendered.html, adi(post.id), lang)), post.id, lang), lang)), `y:${adi(post.id)}`, lang)} /> : <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)}><Content /></div>}
+    {post.rendered?.html ? <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)} set:html={govdeHtml} /> : <div class="article prose" data-dk={readMins(post.body)} data-kisa={kisaHarita(headings, lang)}><Content /></div>}
     <Bitti lang={lang} kod={kod} kopru={kopru} ozet={[[toc.length > 1 ? toc.length : 0, T('bölüm', 'sections')], [readMins(post.body), T('dk okuma', 'min read')]]} sira={(related[0] || prev) && { h: url((related[0] || prev).id), ad: (related[0] || prev).data.title }} />
     <footer class="article" style="margin-top:56px">
       {d.tags.length > 0 && <ul class="chips">{d.tags.map((g: string) => <li>#{g}</li>)}</ul>}
@@ -120,6 +130,12 @@ const ld = { '@context': 'https://schema.org', '@graph': [
         <section class="related">
           <p class="kicker">{T('Bu yazıyla ilgili sözlük terimleri', 'Glossary terms for this post')}</p>
           <div class="kk-liste yazi">{terim.map((id) => <Kart {...terimKart(id, lang)} />)}</div>
+        </section>
+      )}
+      {ek?.related?.length && (
+        <section class="related">
+          <p class="kicker">{T('İlgili sayfalar', 'Related pages')}</p>
+          <ul>{ekBag(ek).map(([ad, h]) => <li><a class="link" href={h}>{ad}</a></li>)}</ul>
         </section>
       )}
       {related.length > 0 && (

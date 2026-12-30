@@ -2,8 +2,8 @@
 // Yazı sonu: aşağı çekildikçe gerilen bir hat, kopunca açılan tamamlama kartı. Hareket src/scripts/kapi.ts'te.
 // Betik yoksa ya da hareket azaltılmışsa kart düz hâliyle durur.
 import { tt, type Lang } from '../i18n';
-interface Props { lang: Lang; tur?: 'yazi' | 'terim' | 'sablon'; ozet: [number, string][]; sira?: { h: string; ad: string } | null; kod?: string; kopru?: { h: string; tur: string; ad: string; indir?: boolean }[] }
-const { lang, tur = 'yazi', ozet, sira, kod, kopru = [] } = Astro.props;
+interface Props { lang: Lang; tur?: 'yazi' | 'terim' | 'sablon'; ozet: [number, string][]; sira?: { h: string; ad: string } | null; siraAd?: string; kod?: string; kopru?: { h: string; tur: string; ad: string; indir?: boolean }[] }
+const { lang, tur = 'yazi', ozet, sira, siraAd, kod, kopru = [] } = Astro.props;
 const T = tt(lang), terim = tur === 'terim', sablon = tur === 'sablon';
 // Onaydan çıkan ışık tozu: her derlemede aynı dağılım
 const toz = Array.from({ length: 34 }, (_, i) => {
@@ -43,7 +43,7 @@ const toz = Array.from({ length: 34 }, (_, i) => {
         <div><p></p><i class="bt-olcek" aria-hidden="true"><i></i></i><small></small></div>
       </div>
       {kopru.length > 0 && <ul class="bt-kopru">{kopru.map((k) => <li><a href={k.h} download={k.indir}><small>{k.tur}</small><span>{k.ad}</span><i aria-hidden="true">{k.indir ? '↓' : '→'}</i></a></li>)}</ul>}
-      {sira && <a class="bt-sira" href={sira.h}><small>{sablon ? T('Sıradaki şablon', 'Next template') : terim ? T('Sıradaki terim', 'Next term') : T('Sıradaki yazı', 'Next post')}</small><span>{sira.ad}</span><i aria-hidden="true">→</i></a>}
+      {sira && <a class="bt-sira" href={sira.h}><small>{siraAd ? siraAd : sablon ? T('Sıradaki şablon', 'Next template') : terim ? T('Sıradaki terim', 'Next term') : T('Sıradaki yazı', 'Next post')}</small><span>{sira.ad}</span><i aria-hidden="true">→</i></a>}
     </aside>
   </div>
 </div>

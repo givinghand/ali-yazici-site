@@ -7,25 +7,31 @@ import Crumbs from './Crumbs.astro';
 import Listen from './Listen.astro';
 import Yan from './Yan.astro';
 import Sorular from './Sorular.astro';
+import { seyrelt } from '../lib/sayfa-sirasi';
+import { ekBul, ekBolum, ekSoru, ekBag } from '../lib/ek';
 import Author from './Author.astro';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { tt, locale, type Lang } from '../i18n';
 type Link = [string, string];
 interface Props { lang: Lang; title: string; description: string; h1: string; lede: string; crumbs: [string, string?][]; meta: [string, string][]; variant?: 'posts' | 'post' | 'tools' | 'tool' | 'pubs' | 'pub'; faq?: [string, string][]; dinle?: boolean; ld?: object[]; yan?: { ad: string; link: Link[] }[]; image?: string; yazi?: { dk: number; bolum: [string, string][]; sss: string } }
-const { lang, title, description, h1, lede, crumbs, meta, variant = 'post', faq = [], ld = [], yan = [], image, dinle = false, yazi } = Astro.props;
+const { lang, title, description, h1, lede, crumbs, meta, variant = 'post', faq: kendiSorulari = [], ld = [], yan = [], image, dinle = false, yazi } = Astro.props;
 const T = tt(lang);
+const ek = ekBul(Astro.url.pathname), faq = [...kendiSorulari, ...ekSoru(ek)];
 const url = PUBLIC_SITE + Astro.url.pathname.replace(/\/?$/, '/');
 const graph = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'WebPage', '@id': url + '#page', url, name: title, description, inLanguage: locale(lang), isPartOf: { '@id': PUBLIC_SITE + '/#website' }, author: { '@id': PERSON_ID } },
   ...ld,
   ...(faq.length ? [{ '@type': 'FAQPage', '@id': url + '#sss', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
 ] };
-const yanlar = yan.filter((y) => y.link.length);
+const yanlar = [...yan, { ad: T('İlgili sayfalar', 'Related pages'), link: ekBag(ek) }].filter((y) => y.link.length);
 const yanVar = yanlar.length > 0 || Astro.slots.has('yan');
+// Sorular gövdenin en sonunda durur: sayfa sonu parçaları (son) üstlerine alınır, notlar aralanır.
+// Yazı biçimindeki sayfalarda "son" kapanış kartının altındaki alt bölümdür.
+const govde = seyrelt(await Astro.slots.render('default') + (!yazi && Astro.slots.has('son') ? await Astro.slots.render('son') : '') + ekBolum(ek));
 // yazi: sayfa yazı biçiminde kurulur (sesli dinleme, içindekiler, ilerleme, yazı sonu kartı). Başlık kimlikleri bolum listesindedir
 const toc: Link[] = yazi ? [...yazi.bolum, ...(faq.length ? [['sss', yazi.sss] as Link] : [])] : [];
 ---
-<Base lang={lang} title={title} description={description} image={image} bodyClass="oku" darkTop>
+<Base lang={lang} title={title} description={description} image={image} bodyClass="oku" darkTop ekIcerde>
   {yazi && <div class="prog" aria-hidden="true"></div>}
   <PageStage lang={lang} variant={variant} meta={meta}>
   <header class="phead wrap">
@@ -45,7 +51,7 @@ const toc: Link[] = yazi ? [...yazi.bolum, ...(faq.length ? [['sss', yazi.sss] a
           <ol>{toc.map(([id, ad]) => <li><a href={`#${id}`}><span>{ad}</span></a></li>)}</ol>
         </nav>
         <div class="dt-m glass prose" data-dk={yazi.dk} data-kisa={JSON.stringify(Object.fromEntries(toc))}>
-          <slot />
+          <Fragment set:html={govde} />
           {faq.length > 0 && <><h2 id="sss">{T('Sık sorulanlar', 'FAQ')}</h2><Sorular sorular={faq} /></>}
         </div>
         <slot name="bitti" />
@@ -61,9 +67,8 @@ const toc: Link[] = yazi ? [...yazi.bolum, ...(faq.length ? [['sss', yazi.sss] a
       <div class:list={['wrap dt', !yanVar && 'tek']}>
         <article class="dt-m glass">
           {dinle && <Listen lang={lang} mins={2} ad={T('Dinle', 'Listen')} read=".phead h1|.phead .lede|.dt-m" />}
-          <slot />
+          <Fragment set:html={govde} />
           {faq.length > 0 && <><h2>{T('Sık sorulanlar', 'FAQ')}</h2><Sorular sorular={faq} /></>}
-          <slot name="son" />
         </article>
         {Astro.slots.has('bitti') && <div class="dt-bitti"><slot name="bitti" /></div>}
         {yanVar && <div class="dt-yer"><Yan etiket={T('İlgili sayfalar', 'Related pages')} gruplar={yanlar}><slot name="yan" /></Yan></div>}

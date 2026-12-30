@@ -25,7 +25,7 @@ const rows = [
 ];
 import ToolInfo from './ToolInfo.astro';
 ---
-<Base lang={lang} title={T('Hakediş Fiyat Farkı Hesaplama – Yİ-ÜFE, TÜFE ve Pn', 'Price Adjustment Calculator – Turkish Public Works (CPI, D-PPI, Pn)')} description={T('İhale ve uygulama ayını seçin. Ağırlıklı fiyat farkı hesabını 10 milyon TL tutarındaki hakediş örneğiyle kontrol edin.', 'Select the tender month and the application month. Check the weighted price adjustment with a worked example for a TRY 10 million payment.')} darkTop>
+<Base ekIcerde lang={lang} title={T('Hakediş Fiyat Farkı Hesaplama – Yİ-ÜFE, TÜFE ve Pn', 'Price Adjustment Calculator – Turkish Public Works (CPI, D-PPI, Pn)')} description={T('İhale ve uygulama ayını seçin. Ağırlıklı fiyat farkı hesabını 10 milyon TL tutarındaki hakediş örneğiyle kontrol edin.', 'Select the tender month and the application month. Check the weighted price adjustment with a worked example for a TRY 10 million payment.')} darkTop>
   <Sozcuk lang={lang} slug="fiyat-farki" />
   <PageStage lang={lang} variant="tool" meta={[[T('Proje', 'Sheet'), 'C-202'], [T('Tür', 'Type'), T('Canlı veri', 'Live data')], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
@@ -125,8 +125,8 @@ import ToolInfo from './ToolInfo.astro';
       </details>
     </div>
   </section>
-  <ToolInfo lang={lang} slug="fiyat-farki" />
   <p class="fine wrap">{T('Sonuç ön kontrol içindir; resmî hakedişte TÜİK tabloları ve sözleşme esastır. Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'The result is a preliminary check; official payments follow the TurkStat tables and the contract. Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
+  <ToolInfo lang={lang} slug="fiyat-farki" />
 </Base>
 
 <style>

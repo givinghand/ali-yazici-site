@@ -34,7 +34,7 @@ const [by, bm] = BAZ.split('-').map(Number);
 const bazAd = new Date(Date.UTC(by, bm - 1, 1)).toLocaleDateString(yerel(lang), { month: 'long', year: 'numeric', timeZone: 'UTC' });
 import ToolInfo from './ToolInfo.astro';
 ---
-<Base lang={lang} title={T('Kaba İnşaat Maliyeti Hesaplama – Beton, Demir ve Kalıp', 'Structural Frame Cost Calculator – Concrete, Rebar, Formwork')} description={T('Beton, donatı ve kalıp için tahmini miktarları hesaplayın. İşverenin sağladığı malzemeyi ve temel bedelini ayrı değerlendirin.', 'Estimate concrete, rebar and formwork quantities. Treat client-supplied materials and the foundation cost separately.')} darkTop>
+<Base ekIcerde lang={lang} title={T('Kaba İnşaat Maliyeti Hesaplama – Beton, Demir ve Kalıp', 'Structural Frame Cost Calculator – Concrete, Rebar, Formwork')} description={T('Beton, donatı ve kalıp için tahmini miktarları hesaplayın. İşverenin sağladığı malzemeyi ve temel bedelini ayrı değerlendirin.', 'Estimate concrete, rebar and formwork quantities. Treat client-supplied materials and the foundation cost separately.')} darkTop>
   <Sozcuk lang={lang} slug="kaba-yapi-maliyet" />
   <PageStage lang={lang} variant="tool" meta={[[T('Proje', 'Sheet'), 'C-203'], [T('Tür', 'Type'), 'Beta'], [T('Veri', 'Data'), 'TCMB · TÜİK'], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap" style="padding-bottom:28px">
@@ -147,8 +147,8 @@ import ToolInfo from './ToolInfo.astro';
       </div>
     </div>
   </section>
-  <ToolInfo lang={lang} slug="kaba-yapi-maliyet" />
   <p class="fine wrap">{T('Tahmini miktarlar ön bütçe ve teklif kontrolü içindir. Sözleşme bedeli için projeden ölçülen metrajı kullanın. Hesaplar tarayıcınızda çalışır; girdiler hiçbir yere gönderilmez, yalnızca bu cihazda saklanır.', 'The estimated quantities are for early budgets and bid checks. Use quantities measured from the drawings for a contract price. Calculations run in your browser; inputs are never sent anywhere and are stored only on this device.')}</p>
+  <ToolInfo lang={lang} slug="kaba-yapi-maliyet" />
 </Base>
 
 <style>

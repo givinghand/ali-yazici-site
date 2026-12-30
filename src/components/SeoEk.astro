@@ -11,8 +11,8 @@ const ilgili = ek.related || [];
   <section class="wrap seo-ek">
     <div class="article">
       {ek.sections?.map((s) => <><h2>{s.heading}</h2>{s.paragraphs.map((p) => <p>{p}</p>)}</>)}
-      {ek.faq?.length && <><h2>{T('Sık sorulan sorular', 'Frequently asked questions')}</h2><Sorular sorular={ek.faq.map((f) => [f.q, f.a])} /></>}
       {ilgili.length > 0 && <><p class="kicker">{T('İlgili sayfalar', 'Related pages')}</p><ul>{ilgili.map((x) => <li><a class="link" href={`${B}${x.h}/`}>{x.ad}</a></li>)}</ul></>}
+      {ek.faq?.length && <><h2>{T('Sık sorulan sorular', 'Frequently asked questions')}</h2><Sorular sorular={ek.faq.map((f) => [f.q, f.a])} /></>}
     </div>
   </section>
 )}

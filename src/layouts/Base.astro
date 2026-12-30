@@ -37,8 +37,8 @@ import { semaTarih } from '../lib/tarih';
 import seoEk from '../data/seo-ek.json';
 import SeoEk from '../components/SeoEk.astro';
 
-interface Props { title?: string; description?: string; lang?: Lang; image?: string; type?: string; darkTop?: boolean; alt?: string; bodyClass?: string; marka?: 'aky' }
-const { title: ozgunBaslik, description: ozgunAciklama, lang = 'tr', image: img, type = 'website', darkTop = false, alt, bodyClass, marka } = Astro.props;
+interface Props { title?: string; description?: string; lang?: Lang; image?: string; type?: string; darkTop?: boolean; alt?: string; bodyClass?: string; marka?: 'aky'; ekIcerde?: boolean }
+const { title: ozgunBaslik, description: ozgunAciklama, lang = 'tr', image: img, type = 'website', darkTop = false, alt, bodyClass, marka, ekIcerde = false } = Astro.props;
 const GC = import.meta.env.PUBLIC_GOATCOUNTER as string;
 // Haftalık arama taramasının sayfaya özel başlık, açıklama ve ek içeriği (src/data/seo-ek.json)
 const ekler = seoEk as Record<string, any>;
@@ -259,7 +259,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
       <p class="ara-n" role="status" hidden></p>
     </div>
   </header>
-  <main id="main" tabindex="-1"><slot />{ek && <SeoEk lang={lang} ek={ek} />}</main>
+  <main id="main" tabindex="-1"><slot />{ek && !ekIcerde && <SeoEk lang={lang} ek={ek} />}</main>
   <a class="totop" href="#main" aria-label={T('Sayfa başına dön', 'Back to top')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg></a>
   <div class="oner" hidden role="region" aria-label="Language">
     {LANGS.filter((x) => x.code !== lang && alts[x.code]).map((x) => <a href={alts[x.code]} hreflang={x.code} data-astro-reload lang={x.code} dir={x.dir} hidden>{ONERI[x.code]}</a>)}

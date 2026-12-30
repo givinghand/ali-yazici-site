@@ -84,7 +84,7 @@ const KAYNAKCA: { g: string; ad: string; en: string; url?: string; kul: string; 
 const KG: Record<string, [string, string]> = { veri: ['Veri ve endeksler (otomatik)', 'Data and indices (automatic)'], std: ['Standartlar ve yönetmelikler', 'Standards and codes'], ref: ['Kalibrasyon seti', 'Calibration set'] };
 const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 ---
-<Base lang={lang} title={T('Otomatik Depo (AS/RS) Maliyeti Hesaplama – ASRS €/Palet', 'AS/RS Cost Calculator – Automated Warehouse €/Pallet')} description={T('Koridor sayısı ve çelik tonajıyla otomatik depo ön bütçesi çıkarın. Kendi tekliflerinizi referans fiyatlardan ayırın.', 'Build an early budget for an automated warehouse from the number of aisles and the steel tonnage. Keep your own quotes apart from the reference prices.')} darkTop>
+<Base ekIcerde lang={lang} title={T('Otomatik Depo (AS/RS) Maliyeti Hesaplama – ASRS €/Palet', 'AS/RS Cost Calculator – Automated Warehouse €/Pallet')} description={T('Koridor sayısı ve çelik tonajıyla otomatik depo ön bütçesi çıkarın. Kendi tekliflerinizi referans fiyatlardan ayırın.', 'Build an early budget for an automated warehouse from the number of aisles and the steel tonnage. Keep your own quotes apart from the reference prices.')} darkTop>
   <Sozcuk lang={lang} slug="asrs-anahtar-teslim" />
   <PageStage lang={lang} variant="tool" meta={[[T('Proje', 'Sheet'), 'C-201'], [T('Tür', 'Type'), T('Hesap aracı', 'Calculator')], [T('Sürüm', 'Version'), SURUM], ['Rev.', new Date().toISOString().slice(0, 7).replace('-', '.')]]}>
   <header class="phead wrap ahead">

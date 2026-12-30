@@ -1,6 +1,6 @@
 /* ==========================================================================
    Kartlar zeminden ayrı ve yükseltilmiş durur (gölge değerleri global.css --card-sh).
-   En sonda yüklenir. Akademik yayın teması (body.paper) düz kalır.
+   En sonda yüklenir. Akademik yayın sayfaları (body.paper) için kurallar dosyanın sonundadır.
    ========================================================================== */
 
 /* Büyük yüzeyler: yazı gövdesi, kısa cevap, içindekiler, sağ sütun, hesap araçları */
@@ -33,3 +33,18 @@ body:not(.paper) main :is(.dt-lnk a, .dt-kart li, .iki a) { background-color: va
 .dt-s.dt-yazi { padding: 2px 16px 40px; margin: -2px -16px -40px }
 
 @media print { main :is(.article.prose, .dt-m, .article.qa, .article.ptoc, .dt-s > *, .tinfo, section.calc, section.ym-tab, form.inputs, .kk, .sk, .dt-lnk a, .dt-kart li, .dt-tw, .tbx) { box-shadow: none !important } }
+
+/* Yayın sayfaları: siyah-beyaz akademik dil kalır; zemin hafif gri, kâğıt ve kutular yükseltilmiş kart */
+@media screen {
+  body.paper { --paper: light-dark(#f1f1ef, #0b0b0b); --nav-bg: light-dark(#ffffff, #0d0d0d); --card: light-dark(#ffffff, #191919); --card-line: light-dark(#d3d3cf, #363636); --card-edge: light-dark(#c2c2bd, #000000) }
+  body.paper :is(.nav, .foot) { background: var(--nav-bg) }
+  body.paper article.pp > .pp-sheet { max-width: 920px; padding: clamp(18px, 5vw, 52px); background: var(--card); border: 1px solid var(--card-line); border-radius: 22px; box-shadow: var(--card-sh) }
+  body.paper .pp-list { display: grid; gap: 20px; border-top: 0 }
+  body.paper .pp-list li { padding-inline: clamp(16px, 3vw, 28px); background: var(--card); border: 1px solid var(--card-line); border-radius: 18px; box-shadow: var(--card-sh) }
+  body.paper :is(.pp-wip, .pp-sum, .pp-cite, .pp-body .tbx) { padding-inline: 16px; background: var(--card); border: 1px solid var(--card-line); border-radius: 14px; box-shadow: var(--card-sh-s) }
+  body.paper .pp-body .tbx { padding-inline: 0 }
+  body.paper .pp-body .tbx.wide tr:not(.grp) > :first-child { background: var(--card) }
+}
+@media screen and (max-width: 700px) {
+  body.paper article.pp > .pp-sheet { margin-inline: calc(-1 * var(--gut) + 8px); padding-inline: 14px; border-radius: 18px }
+}

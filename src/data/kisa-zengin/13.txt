@@ -1,0 +1,780 @@
+@karbon-fiber
+tr
+U Karbon fiber güçlendirmede yüksek dayanımlı lifler epoksiyle elemanın yüzeyine yapıştırılır. Kesit çok az büyür ve ağırlık az artar. Eğilme, kesme ya da sargı amacıyla kullanılır. Başarı yüzey hazırlığı ve yapışmaya bağlıdır.
+N Yüzeydeki sıva ve gevşek betonu kaldırın.
+N Köşeleri üreticinin verdiği yarıçapla yuvarlatın.
+N Reçineyi ve dokumayı hava kabarcığı bırakmadan uygulayın.
+H Pah yapılmamış keskin köşeye sarmak. Lifler kırılabilir.
+O Uygulayıcı belgesi, yüzey kontrolü ve çekme testi kayıtlarını isteyin.
+T Kesit büyütmeye göre kısa sürede biter ve kullanım alanı az kaybolur.
+Q Yangında ne olur? | Epoksi ısıda dayanımını kaybeder; yangın koruması gerekir.
+Q Her hasara yeter mi? | Hayır; hesapla uygunluk belirlenir.
+S Kırılan yerden sıkıca sarılan sağlam bant gibi.
+en
+U Carbon fibre strengthening bonds high strength fibres to a member with epoxy. It adds little size and weight and serves bending, shear or confinement. Success depends on surface preparation and bond.
+N Remove plaster and loose concrete.
+N Round corners to the maker’s radius.
+N Apply resin and fabric without air pockets.
+H Wrapping over sharp corners. Fibres may break.
+O Require installer certificates, surface checks and pull off tests.
+T Faster than enlarging sections and loses little space.
+Q In a fire? | Epoxy loses strength; protection is needed.
+Q Enough for all damage? | No; calculation decides.
+S Like strong tape wound tight around a weak spot.
+de
+U Bei CFK-Verstärkung werden hochfeste Fasern mit Epoxid aufgeklebt; kaum Querschnittszuwachs. Für Biegung, Schub oder Umschnürung; entscheidend ist der Untergrund.
+N Putz und Loses entfernen.
+N Kanten runden.
+N Blasenfrei aufbringen.
+H Über scharfe Kanten wickeln.
+O Nachweise und Haftzugversuche verlangen.
+T Schneller als Aufbeton, wenig Platz.
+Q Brand? | Epoxid versagt, Schutz nötig.
+Q Immer genug? | Nachweis entscheidet.
+S Wie festes Klebeband.
+fr
+U Le renfort carbone colle des fibres à la résine époxy sur l’élément, avec peu d’épaisseur, pour flexion, tranchant ou confinement. La préparation du support est clé.
+N Ôtez enduit et béton friable.
+N Arrondissez les angles.
+N Appliquez sans bulles.
+H Enrouler sur arête vive.
+O Demandez qualifications et essais d’arrachement.
+T Plus rapide qu’un chemisage, peu d’encombrement.
+Q Incendie ? | La résine faiblit, protégez.
+Q Toujours suffisant ? | Le calcul décide.
+S Comme un ruban très serré.
+es
+U El refuerzo de fibra de carbono pega fibras con epoxi a la pieza, casi sin aumentar tamaño, para flexión, cortante o confinamiento. La preparación manda.
+N Quite yeso y hormigón suelto.
+N Redondee esquinas.
+N Aplique sin burbujas.
+H Envolver aristas vivas.
+O Exija certificados y ensayos de arranque.
+T Más rápido que recrecer y ocupa poco.
+Q ¿Fuego? | El epoxi cede; proteja.
+Q ¿Siempre basta? | Lo dice el cálculo.
+S Como cinta fuerte bien apretada.
+ar
+U التقوية بألياف الكربون لصق ألياف عالية المقاومة بالإيبوكسي على العنصر بزيادة طفيفة في المقاس، للانحناء أو القص أو الاحتواء، وأساسها تحضير السطح.
+N أزل اللياسة والخرسانة الهشة.
+N دوّر الزوايا حسب المصنع.
+N طبّق دون فقاعات.
+H اللف على زاوية حادة.
+O اطلب شهادات واختبار السحب.
+T أسرع من تكبير المقطع وتوفر المساحة.
+Q وفي الحريق؟ | الإيبوكسي يضعف وتلزم حماية.
+Q هل تكفي دائمًا؟ | يقرر الحساب.
+S مثل شريط قوي ملفوف بإحكام.
+ru
+U Усиление углеволокном — приклейка высокопрочных волокон эпоксидной смолой почти без увеличения сечения: изгиб, срез, обойма. Важна подготовка.
+N Удалите штукатурку и слабый бетон.
+N Скруглите углы.
+N Наносите без пузырей.
+H Обматывать острые грани.
+O Требуйте допуски и испытания на отрыв.
+T Быстрее наращивания и не занимает место.
+Q Пожар? | Смола слабеет, нужна защита.
+Q Всегда хватит? | Решает расчёт.
+S Как тугая прочная лента.
+@tugla
+tr
+U Tuğla dolu, delikli ya da asmolen gibi çeşitlerde üretilir. Duvar, bölme ve döşeme dolgusunda kullanılır. Dayanım, ısı ve ses davranışı delik yapısına göre değişir. Harçla şaşırtmalı derzlerle örülür.
+N İlk sırayı terazide ve aksta kurun.
+N İple doğrultu, terazi ile düzlük kontrol edin.
+N Duvar uçlarını ve köşeleri kenetli örün.
+H Kuru tuğlayı harca koymak. Harç suyunu emer ve bağ zayıflar.
+O Duvar cinsini metrajda ayrı poz olarak gösterin.
+T Doğru palet ve sipariş miktarı kırığı ve taşıma firesini azaltır.
+Q Fire oranı? | İşe ve nakliyeye göre değişir; projeye küçük bir pay ekleyin.
+Q Delikli tuğla yatay mı dikey mi? | Üretici ve projede belirtilen yönde örülür.
+S Lego gibi: her sıra alttakinin ek yerini kapatır.
+en
+U Bricks come solid, perforated or as floor blocks, used for walls, partitions and slab infill. Strength, thermal and acoustic behaviour vary with the holes. They are laid with staggered mortar joints.
+N Set the first course level and on axis.
+N Check line with string and flatness with level.
+N Bond wall ends and corners.
+H Laying dry bricks. They draw water from mortar and weaken the bond.
+O Show wall type as a separate quantity item.
+T Right pallets and quantity cut breakage and waste.
+Q Waste rate? | It varies; add a small allowance.
+Q Holes horizontal or vertical? | As the maker and design state.
+S Like building blocks: each row covers the joints below.
+de
+U Ziegel gibt es voll, gelocht oder als Deckenstein, für Wände und Ausfachung. Festigkeit und Dämmung hängen vom Lochbild ab; mit versetzten Fugen vermauert.
+N Erste Lage ausrichten.
+N Mit Schnur und Wasserwaage prüfen.
+N Ecken verzahnen.
+H Trockene Steine vermauern.
+O Wandtyp eigene Position.
+T Richtige Liefermenge senkt Bruch.
+Q Verschnitt? | Kleine Reserve.
+Q Lochrichtung? | Laut Hersteller und Plan.
+S Wie Bausteine im Verband.
+fr
+U La brique existe pleine, creuse ou en hourdis, pour murs, cloisons et planchers. Ses performances dépendent des alvéoles ; montée à joints croisés.
+N Posez le premier rang de niveau.
+N Contrôlez au cordeau et niveau.
+N Harpez les angles.
+H Poser des briques sèches.
+O Métrez chaque type à part.
+T Bonne commande, moins de casse.
+Q Perte ? | Prévoyez une petite marge.
+Q Sens des trous ? | Selon fabricant et plan.
+S Comme des briques de jeu.
+es
+U El ladrillo puede ser macizo, perforado o de forjado, para muros, tabiques y entrevigado. Sus prestaciones dependen de los huecos; se coloca con juntas alternas.
+N Primera hilada nivelada.
+N Controle con cordel y nivel.
+N Trabe esquinas.
+H Colocar ladrillo seco.
+O Mida cada tipo aparte.
+T Pedido justo reduce roturas.
+Q ¿Merma? | Un pequeño margen.
+Q ¿Huecos? | Según fabricante y proyecto.
+S Como bloques de juego.
+ar
+U الطوب منه المصمت والمثقب وطوب الأسقف، للجدران والقواطع وحشو البلاطات، وتختلف خواصه بحسب الثقوب، ويبنى بفواصل متبادلة.
+N اضبط المدماك الأول على المنسوب والمحور.
+N تحقق بالخيط والميزان.
+N شبّك النهايات والزوايا.
+H بناء طوب جاف يمتص ماء المونة.
+O اذكر نوع الجدار بندًا مستقلًا.
+T الكمية المناسبة تقلل الكسر.
+Q كم الهالك؟ | أضف هامشًا صغيرًا.
+Q اتجاه الثقوب؟ | حسب المصنع والمشروع.
+S مثل المكعبات كل صف يغطي وصلات تحته.
+ru
+U Кирпич бывает полнотелый, пустотелый и перекрытийный: стены, перегородки, заполнение. Свойства зависят от пустот; кладут с перевязкой.
+N Первый ряд по уровню и оси.
+N Проверяйте шнуром и уровнем.
+N Перевязывайте углы.
+H Класть сухой кирпич.
+O Тип стены — отдельная позиция.
+T Верный заказ — меньше боя.
+Q Отход? | Небольшой запас.
+Q Пустоты как? | По производителю и проекту.
+S Как кубики со смещением.
+@gazbeton
+tr
+U Gazbeton, ince kum, çimento, kireç ve gaz yapıcı katkıyla hazırlanıp otoklavda sertleşen hafif malzemedir. Isı yalıtımı iyidir ve kolay kesilir. Duvarın yanında çatı ve döşeme paneli olarak da üretilir. Su emmesi yüksektir.
+N Ambalajı açana kadar kuru tutun.
+N Üreticinin ince yapıştırıcısını dişli mala ile sürün.
+N Islak hacimde yalıtım ve astar uygulayın.
+H Normal harçla kalın derz bırakmak. Isı köprüsü oluşur.
+O Blok yoğunluk sınıfını ve yalıtım değerini projeyle eşleştirin.
+T Hafiflik taşıyıcı yükünü azaltır ve işçiliği hızlandırır.
+Q Yük taşır mı? | Taşıyıcı sınıfı olan ürünler vardır; projede belirtilmeli.
+Q Vida tutar mı? | Gazbetona özel dübel kullanılmalıdır.
+S Süngere benzer: hafif, hava dolu ve suyu da emer.
+en
+U Aerated concrete is a light material of fine sand, cement, lime and gas former, hardened in an autoclave. It insulates well and cuts easily, comes as blocks and panels, and absorbs much water.
+N Keep it dry until use.
+N Apply thin adhesive with a notched trowel.
+N Use primer and waterproofing in wet rooms.
+H Using thick ordinary mortar joints. Thermal bridges result.
+O Match density and thermal value to design.
+T Low weight reduces structural load and speeds work.
+Q Load bearing? | Some grades are; the design must say.
+Q Do screws hold? | Use special plugs.
+S Like a sponge: light, full of air, absorbs water.
+de
+U Porenbeton aus Sand, Zement, Kalk und Treibmittel härtet im Autoklav. Er dämmt gut, lässt sich sägen, gibt es als Steine und Platten und saugt viel Wasser.
+N Trocken lagern.
+N Dünnbettmörtel mit Zahnkelle.
+N In Nassräumen abdichten.
+H Dicke Mörtelfugen.
+O Rohdichte und Dämmwert abgleichen.
+T Leicht: weniger Last, schneller.
+Q Tragend? | Bestimmte Klassen.
+Q Schrauben? | Spezialdübel.
+S Wie ein Schwamm.
+fr
+U Le béton cellulaire, sable, ciment, chaux et agent moussant, durcit à l’autoclave. Isolant et facile à couper, en blocs et panneaux, il absorbe beaucoup d’eau.
+N Gardez-le au sec.
+N Colle mince au peigne.
+N Primaire et étanchéité en pièces humides.
+H Joints épais au mortier courant.
+O Comparez densité et isolation au projet.
+T Léger : moins de charge, pose rapide.
+Q Porteur ? | Certaines classes.
+Q Vis ? | Chevilles spéciales.
+S Comme une éponge.
+es
+U El hormigón celular, de arena, cemento, cal y espumante, endurece en autoclave. Aísla bien, se corta fácil, hay bloques y paneles y absorbe mucha agua.
+N Manténgalo seco.
+N Cola fina con llana dentada.
+N Imprimación en zonas húmedas.
+H Juntas gruesas de mortero.
+O Compare densidad y aislamiento.
+T Ligero: menos carga, más rápido.
+Q ¿Portante? | Algunas clases.
+Q ¿Tornillos? | Tacos especiales.
+S Como una esponja.
+ar
+U الخرسانة الخلوية مادة خفيفة من رمل وإسمنت وجير ومادة مولدة للغاز تتصلب في الأوتوكلاف، عازلة وسهلة القص وتأتي كتلًا وألواحًا وتمتص الماء كثيرًا.
+N احفظها جافة.
+N استخدم لاصقًا رقيقًا بمالج مسنن.
+N اعزل الأماكن الرطبة.
+H فواصل سميكة بمونة عادية.
+O طابق الكثافة والعزل مع المشروع.
+T خفتها تقلل الأحمال وتسرّع العمل.
+Q هل تحمل؟ | بعض الرتب.
+Q هل تمسك البراغي؟ | بمثبتات خاصة.
+S مثل الإسفنج.
+ru
+U Газобетон из песка, цемента, извести и газообразователя твердеет в автоклаве. Тепло, легко пилится, блоки и панели, сильно впитывает воду.
+N Храните сухим.
+N Тонкий клей зубчатой кельмой.
+N Грунт и гидроизоляция в мокрых зонах.
+H Толстые швы обычным раствором.
+O Сверяйте плотность и теплопроводность.
+T Лёгкий: меньше нагрузка, быстрее.
+Q Несущий? | Некоторые классы.
+Q Шурупы? | Специальные дюбели.
+S Как губка.
+@serpme
+tr
+U Serpme, su oranı yüksek, kaba kumlu çimento harcının yüzeye atılmasıdır. Amaç sonraki sıva katmanının tutunacağı pürüzlü bir köprü oluşturmaktır. Düzgünleştirilmez; priz alması ve kurutulmaması önemlidir.
+N Yüzeyi tozdan ve kalıp yağından temizleyin.
+N Ince ve kesintili serpin, tam örtmeye çalışmayın.
+N Priz aldıktan sonra nemli tutun.
+H Kalın ve kaygan bir tabaka sürmek. Tutunma azalır.
+O Yüzey hazırlığı ve astar adımını iş tarifine ayrı yazın.
+T Doğru serpme, sonradan dökülen sıvanın söküp yenilenmesini önler.
+Q Astar yerine geçer mi? | Brüt betonda hazır aderans astarı da kullanılabilir; şartnameye bakın.
+Q Ne kadar beklenir? | Sertleşip tırnakla dağılmayacak hâle gelinceye kadar.
+S Boyadan önce zımparalamak gibi: tutunacak yer açar.
+en
+U A spatterdash coat is a runny, coarse cement mortar thrown on the surface to make a rough bridge for the render. It is not levelled and must set without drying out.
+N Clean off dust and formwork oil.
+N Throw it thin and broken, not fully covering.
+N Keep damp after setting.
+H Trowelling a thick smooth layer. Bond drops.
+O Write surface preparation as its own step.
+T Good preparation avoids renewing fallen render.
+Q Instead of primer? | Bonding primers also exist; check the specification.
+Q How long to wait? | Until it is hard and does not crumble.
+S Like sanding before paint: it gives grip.
+de
+U Der Spritzbewurf ist dünnflüssiger, grobkörniger Zementmörtel als rauer Haftgrund. Er wird nicht abgezogen und darf nicht zu schnell trocknen.
+N Staub und Schalöl entfernen.
+N Dünn und netzartig werfen.
+N Feucht halten.
+H Dick und glatt aufziehen.
+O Untergrundvorbereitung separat ausschreiben.
+T Gute Haftung spart Neuverputz.
+Q Statt Grundierung? | Auch Haftbrücken möglich.
+Q Wartezeit? | Bis er fest ist.
+S Wie Anschleifen vor dem Streichen.
+fr
+U Le gobetis est un mortier clair et grossier projeté pour créer un accrochage rugueux. On ne le dresse pas et il doit prendre sans dessécher.
+N Ôtez poussière et huile.
+N Projetez mince et discontinu.
+N Gardez humide.
+H Étaler une couche lisse.
+O Décrivez la préparation à part.
+T Bonne accroche, moins de reprises.
+Q À la place du primaire ? | Voir le CCTP.
+Q Attente ? | Jusqu’à dureté.
+S Comme poncer avant peindre.
+es
+U El salpicado es mortero fluido y grueso lanzado para crear un puente rugoso. No se alisa y debe fraguar sin secarse.
+N Quite polvo y desencofrante.
+N Lance fino y discontinuo.
+N Mantenga húmedo.
+H Extender capa lisa.
+O Describa la preparación aparte.
+T Buena adherencia evita rehacer.
+Q ¿En vez de imprimación? | Ver pliego.
+Q ¿Espera? | Hasta endurecer.
+S Como lijar antes de pintar.
+ar
+U الطرطشة مونة إسمنتية سائلة خشنة تُرمى على السطح لتكوين جسر تماسك خشن للياسة، لا تُسوّى ويجب ألا تجف سريعًا.
+N أزل الغبار وزيت القالب.
+N ارمها رقيقة متقطعة.
+N أبقها رطبة.
+H فردها طبقة ناعمة سميكة.
+O اذكر تحضير السطح خطوة مستقلة.
+T التماسك الجيد يمنع تساقط اللياسة.
+Q بدل الأساس اللاصق؟ | راجع المواصفات.
+Q كم ننتظر؟ | حتى تتصلب.
+S مثل صنفرة السطح قبل الدهان.
+ru
+U Обрызг — жидкий крупнозернистый раствор, набрасываемый для шероховатого сцепляющего слоя. Его не выравнивают и не пересушивают.
+N Очистите пыль и смазку.
+N Бросайте тонко, с разрывами.
+N Увлажняйте.
+H Намазать толстым гладким слоем.
+O Подготовку основания — отдельным пунктом.
+T Хорошее сцепление избавит от переделок.
+Q Вместо грунта? | Смотрите спецификацию.
+Q Ждать? | До твёрдости.
+S Как шкурить перед покраской.
+@kaba-siva
+tr
+U Kaba sıva, duvar yüzeyini aynı düzleme getiren asıl kattır. Çimento, kireç ve kum karışımıyla ya da hazır harçla yapılır. Ana kılavuzlar verilip mastarla çekilir ve üzerine ince kat için pürüzlü bırakılır.
+N Terazili ana kılavuzlarını verin.
+N Harcı atıp mastarla aşağıdan yukarıya çekin.
+N Priz sonrası nemli tutun.
+H Bir seferde çok kalın sürmek. Sarkar ve çatlar.
+O Sıva altı tesisat ve kasa yerlerini kontrol listesine alın.
+T Düzgün duvar işi sıva kalınlığını ve harç sarfiyatını azaltır.
+Q Kalınlığı? | Projeye göre genellikle birkaç cm; fazlasında file kullanın.
+Q Kışın yapılır mı? | Donma riski varsa koruma gerekir.
+S Yamuk zemini düzleyen kaba tesviye gibi.
+en
+U Rendering coat levels the wall to one plane, with cement, lime and sand or ready mortar. Screeds are set, the surface is struck with a board and left keyed for the finish.
+N Set plumb screeds.
+N Throw mortar and draw the board upward.
+N Keep damp after setting.
+H Applying too thick in one go. It slumps and cracks.
+O Check services and frames before plastering.
+T Accurate masonry reduces thickness and mortar use.
+Q How thick? | Usually a few cm; use mesh if more.
+Q In winter? | Protect if frost is possible.
+S Like levelling an uneven floor first.
+de
+U Der Unterputz bringt die Wand in eine Ebene, aus Zement, Kalk, Sand oder Werkmörtel. Lehren setzen, abziehen, rau lassen.
+N Lotrechte Lehren setzen.
+N Antragen und abziehen.
+N Feucht halten.
+H Zu dick in einem Zug.
+O Leitungen und Dosen vorab prüfen.
+T Gerades Mauerwerk spart Mörtel.
+Q Dicke? | Wenige cm, sonst Gewebe.
+Q Winter? | Frostschutz.
+S Wie Ausgleichen vor dem Boden.
+fr
+U L’enduit de dressage met le mur dans un plan, au mortier ciment-chaux ou prêt à l’emploi, sur repères, puis réglé et laissé rugueux.
+N Posez des repères d’aplomb.
+N Projetez et réglez.
+N Curez.
+H Charger trop épais.
+O Contrôlez réseaux et boîtiers avant.
+T Une maçonnerie juste économise le mortier.
+Q Épaisseur ? | Quelques cm, sinon treillis.
+Q Hiver ? | Protéger du gel.
+S Comme un premier nivellement.
+es
+U El enfoscado maestreado deja la pared en un plano con mortero; se pone maestras, se regla y queda rugoso.
+N Coloque maestras a plomo.
+N Lance y regle.
+N Cure.
+H Capa demasiado gruesa de una vez.
+O Revise instalaciones antes.
+T Fábrica recta ahorra mortero.
+Q ¿Espesor? | Pocos cm; si más, malla.
+Q ¿Invierno? | Proteja de helada.
+S Como nivelar primero.
+ar
+U اللياسة الخشنة تسوّي الجدار على مستوى واحد بمونة إسمنتية أو جاهزة، بوضع الدلائل والتسوية بالمسطرة وترك السطح خشنًا.
+N ضع دلائل رأسية.
+N ارمِ المونة وسوّ بالمسطرة.
+N عالج بالرطوبة.
+H طبقة سميكة دفعة واحدة.
+O تحقق من التمديدات والعلب قبل اللياسة.
+T جودة البناء توفر المونة.
+Q السماكة؟ | بضعة سنتيمترات وإلا شبك.
+Q في الشتاء؟ | احمِها من الصقيع.
+S مثل التسوية الأولى للأرض.
+ru
+U Выравнивающий штукатурный слой выводит стену в плоскость: маяки, нанесение, правило, шероховатость под отделку.
+N Поставьте маяки по отвесу.
+N Набросьте и протяните.
+N Увлажняйте.
+H Слишком толстый слой за раз.
+O Проверьте сети и коробки до штукатурки.
+T Ровная кладка экономит раствор.
+Q Толщина? | Несколько см, больше — сетка.
+Q Зимой? | Защита от мороза.
+S Как черновое выравнивание.
+@ince-siva
+tr
+U İnce sıva, kaba sıvanın üstüne boya için düzgün yüzey oluşturan birkaç milimetrelik kattır. İnce kumlu harç ya da hazır ince sıva kullanılır. Perdahlanarak yüzey kapatılır.
+N Alt kattaki toz ve gevşek parçaları temizleyin.
+N Yüzeyi nemlendirip ince sıvayı çekin.
+N Süngerli mala ile perdahlayın.
+H Güneşte ya da rüzgârda hızla kurutmak. Kılcal çatlak olur.
+O Mahal listesinde sıva ve boya sistemini eşleştirin.
+T Hazır ince sıva fire ve karışım hatasını azaltabilir.
+Q Alçı sıvadan farkı? | Alçı kuru iç mekân içindir; çimento esaslı nemli yerde kullanılır.
+Q Boyaya ne zaman? | Tam kuruyunca.
+S Yüzün makyajından önceki düz zemin gibi.
+en
+U The finish coat is a few millimetres over the base render to give a smooth surface for paint, with fine sand mortar or ready mix, then floated closed.
+N Clean loose material from the base.
+N Dampen and apply the finish.
+N Float with a sponge float.
+H Drying too fast in sun or wind. Hairline cracks appear.
+O Match render and paint systems in the room schedule.
+T Ready finish mortar may cut waste and mixing errors.
+Q Versus gypsum plaster? | Gypsum is for dry interiors; cement suits damp areas.
+Q Paint when? | When fully dry.
+S Like a smooth base before painting.
+de
+U Der Oberputz ist eine wenige mm dicke Schicht für glatte Flächen vor dem Anstrich, gefilzt.
+N Untergrund säubern.
+N Anfeuchten und auftragen.
+N Filzen.
+H Zu schnell trocknen.
+O Putz und Farbe im Raumbuch abstimmen.
+T Werkmörtel senkt Fehler.
+Q Gips? | Nur trockene Innenräume.
+Q Streichen? | Nach völligem Trocknen.
+S Wie Grundierung vor Make-up.
+fr
+U La finition est une couche de quelques mm pour une surface lisse avant peinture, talochée à l’éponge.
+N Nettoyez le support.
+N Humidifiez et appliquez.
+N Talochez.
+H Séchage trop rapide.
+O Accordez enduit et peinture.
+T Mortier prêt réduit les erreurs.
+Q Plâtre ? | Intérieur sec seulement.
+Q Peindre ? | Une fois sec.
+S Comme une base avant maquillage.
+es
+U El enlucido es una capa de pocos mm para dejar lisa la pared antes de pintar, fratasada con esponja.
+N Limpie el soporte.
+N Humedezca y aplique.
+N Fratase.
+H Secar demasiado rápido.
+O Coordine revoco y pintura.
+T Mortero listo reduce errores.
+Q ¿Yeso? | Solo interior seco.
+Q ¿Pintar? | Cuando seque.
+S Como la base antes del maquillaje.
+ar
+U اللياسة الناعمة طبقة ببضعة مليمترات لسطح أملس قبل الدهان، تُنهى بالإسفنجة.
+N نظّف الطبقة السفلية.
+N رطّب وافرد.
+N أنهِ بمالج إسفنجي.
+H التجفيف السريع بالشمس أو الريح.
+O طابق اللياسة والدهان في جدول الفراغات.
+T المونة الجاهزة تقلل أخطاء الخلط.
+Q وما الفرق عن الجص؟ | الجص للداخل الجاف.
+Q متى الدهان؟ | بعد الجفاف.
+S مثل الأساس قبل المكياج.
+ru
+U Накрывочный слой в несколько мм даёт гладкую поверхность под окраску, затирается губкой.
+N Очистите основание.
+N Увлажните и нанесите.
+N Затрите.
+H Быстро сушить на солнце.
+O Согласуйте штукатурку и краску.
+T Готовая смесь сокращает ошибки.
+Q Гипс? | Только сухие помещения.
+Q Красить? | После высыхания.
+S Как основа под макияж.
+@alci-levha
+tr
+U Alçı levha, metal ya da ahşap iskelete vidalanan hafif kuru yapı levhasıdır. Hızlı montaj ve düzgün yüzey sağlar. Neme ve yangına dayanımlı tipleri vardır. Ses yalıtımı için araya yalıtım konur.
+N İskelet aralığını levha boyutuna göre ayarlayın.
+N Ekleri şaşırtmalı yapın ve bant çekin.
+N Vida başlarını alçıyla kapatın.
+H Levha eklerinde bant kullanmamak. Derz çatlar.
+O Tesisat ve takviye yerlerini levhalamadan önce fotoğraflayın.
+T Ölçüye göre sipariş kesim firesini azaltır.
+Q Islak hacimde kullanılır mı? | Nem dayanımlı tip ve üstüne yalıtım ile.
+Q Ağır eşya asılır mı? | Arkasına takviye konursa.
+S Kitap kapağı gibi iki yüzü karton, içi alçı.
+en
+U Plasterboard is a light dry board screwed to metal or timber framing, quick to fit and smooth. Moisture and fire resistant types exist; insulation between adds sound control.
+N Set stud spacing to board size.
+N Stagger joints and tape them.
+N Fill screw heads.
+H Skipping joint tape. Joints crack.
+O Photograph services and noggings before boarding.
+T Ordering to size cuts waste.
+Q In wet rooms? | Moisture resistant board with waterproofing.
+Q Heavy items? | With backing support.
+S Like a book cover: card faces, gypsum inside.
+de
+U Gipskartonplatten werden auf Ständerwerk geschraubt: schnell, glatt, feuchte- und feuerfeste Typen; Dämmung dazwischen mindert Schall.
+N Ständerabstand auf Plattenmaß.
+N Fugen versetzen und armieren.
+N Schraubenköpfe spachteln.
+H Fugen ohne Band.
+O Leitungen vor Beplankung fotografieren.
+T Maßbestellung spart Verschnitt.
+Q Nassraum? | Imprägniert plus Abdichtung.
+Q Schweres? | Mit Verstärkung.
+S Wie ein Buchdeckel.
+fr
+U La plaque de plâtre se visse sur ossature : pose rapide et lisse, versions hydro et feu ; isolant pour l’acoustique.
+N Entraxe selon la plaque.
+N Décalez et bandez les joints.
+N Enduisez les vis.
+H Oublier les bandes.
+O Photographiez réseaux et renforts.
+T Commande sur mesure, moins de chutes.
+Q Pièces humides ? | Hydro plus étanchéité.
+Q Charges lourdes ? | Avec renfort.
+S Comme une couverture de livre.
+es
+U La placa de yeso se atornilla a perfiles: rápida y lisa, con tipos hidrófugos e ignífugos; aislante para acústica.
+N Separación según placa.
+N Juntas alternas y con cinta.
+N Tape cabezas.
+H Sin cinta en juntas.
+O Fotografíe antes de cerrar.
+T Pedir a medida reduce recortes.
+Q ¿Húmedo? | Hidrófuga e impermeabilización.
+Q ¿Cargas? | Con refuerzo.
+S Como las tapas de un libro.
+ar
+U لوح الجبس لوح خفيف يُثبت بالبراغي على هيكل معدني، سريع وأملس وله أنواع مقاومة للرطوبة والحريق، ويوضع العزل داخله للصوت.
+N اضبط تباعد القوائم.
+N بادل الوصلات وضع شريطًا.
+N عالج رؤوس البراغي.
+H إهمال شريط الوصلات.
+O صوّر التمديدات قبل الإغلاق.
+T الطلب على المقاس يقلل الهالك.
+Q في الأماكن الرطبة؟ | النوع المقاوم مع عزل.
+Q أشياء ثقيلة؟ | بتقوية خلفية.
+S مثل غلاف كتاب.
+ru
+U Гипсокартон крепят на каркас: быстро и ровно, есть влаго- и огнестойкий; внутрь изоляция от шума.
+N Шаг стоек по листу.
+N Швы вразбежку с лентой.
+N Шпаклюйте саморезы.
+H Без ленты в швах.
+O Фотографируйте сети до обшивки.
+T Заказ по размеру — меньше отходов.
+Q Мокрые зоны? | Влагостойкий плюс гидроизоляция.
+Q Тяжёлое? | С закладными.
+S Как обложка книги.
+@c-profil
+tr
+U C profil, soğuk şekillendirilmiş ince galvaniz saçtan yapılır. Duvarda dikey dikme, tavanda taşıyıcı olarak kullanılır. U profiller içine oturtulup levha vidalanır. Et kalınlığı ve aralık duvar yüksekliğine göre seçilir.
+N U profilleri zemin ve tavana akslı sabitleyin.
+N Dikmeleri şakülde ve levha eklerine denk koyun.
+N Kapı kasasında güçlendirilmiş profil kullanın.
+H İnce profili yüksek duvarda kullanmak. Duvar esner.
+O Profil kalınlığını malzeme onayında belirtin.
+T Doğru profil boyu kesim ve fire maliyetini azaltır.
+Q Galvaniz neden? | Paslanmayı geciktirir.
+Q Profil kesiti neden C? | İnce saçla yeterli rijitlik sağlar.
+S Çadırın direk iskeleti gibi: kaplama üstüne gelir.
+en
+U The C stud is cold formed thin galvanised steel, used as wall studs or ceiling members, fitted into U tracks and boarded over. Thickness and spacing suit wall height.
+N Fix tracks to floor and ceiling on the line.
+N Plumb studs at board joints.
+N Use reinforced studs at door frames.
+H Thin studs in tall walls. The wall flexes.
+O State gauge in material approval.
+T Correct lengths reduce cutting and waste.
+Q Why galvanised? | To resist rust.
+Q Why C shape? | Stiffness from thin sheet.
+S Like tent poles under the covering.
+de
+U C-Profile sind kalt geformte verzinkte Bleche, als Ständer oder Deckenprofile in U-Profilen. Blechdicke und Abstand nach Wandhöhe.
+N U-Profile ausrichten.
+N Ständer lotrecht an Stößen.
+N Türzargen verstärken.
+H Dünne Profile bei hohen Wänden.
+O Blechdicke in Freigabe nennen.
+T Passende Längen sparen Verschnitt.
+Q Verzinkt? | Rostschutz.
+Q Warum C? | Steif.
+S Wie Zeltstangen.
+fr
+U Le montant C en acier galvanisé mince sert aux cloisons et plafonds, dans des rails U. Épaisseur et entraxe selon la hauteur.
+N Fixez les rails à l’aplomb.
+N Montants aux joints de plaques.
+N Renforcez les huisseries.
+H Profil mince sur grande hauteur.
+O Précisez l’épaisseur.
+T Bonnes longueurs, moins de chutes.
+Q Galvanisé ? | Contre la rouille.
+Q Pourquoi en C ? | Rigidité.
+S Comme les mâts d’une tente.
+es
+U El perfil C de acero galvanizado fino sirve de montante en tabiques y techos, dentro de canales U. Espesor y separación según altura.
+N Fije canales a plomo.
+N Montantes en juntas.
+N Refuerce marcos.
+H Perfil fino en tabique alto.
+O Indique espesor.
+T Largos correctos ahorran.
+Q ¿Galvanizado? | Contra óxido.
+Q ¿Por qué C? | Rigidez.
+S Como los palos de una tienda.
+ar
+U قطاع C من صاج مجلفن رقيق يستخدم قوائم للقواطع والأسقف داخل مجاري U، وسماكته وتباعده حسب ارتفاع الجدار.
+N ثبّت المجاري على المحور.
+N ضع القوائم رأسية عند الوصلات.
+N قوِّ عند الأبواب.
+H قطاع رقيق لجدار مرتفع.
+O اذكر السماكة في الاعتماد.
+T الأطوال الصحيحة تقلل الهالك.
+Q لماذا مجلفن؟ | ضد الصدأ.
+Q لماذا C؟ | صلابة بصاج رقيق.
+S مثل أعمدة الخيمة.
+ru
+U C-профиль из тонкой оцинковки: стойки перегородок и потолков в П-направляющих. Толщина и шаг по высоте.
+N Направляющие по оси.
+N Стойки на стыках листов.
+N Усильте у дверей.
+H Тонкий профиль на высокой стене.
+O Укажите толщину.
+T Верные длины — меньше отходов.
+Q Оцинковка? | От ржавчины.
+Q Почему C? | Жёсткость.
+S Как стойки палатки.
+@havalandirma-kanali
+tr
+U Havalandırma kanalları galvaniz sacdan ya da esnek borulardan yapılır. Taze hava verir, kirli ve nemli havayı atar. Kesit, hava debisi ve gürültüye göre hesaplanır. Yalıtımsız soğuk kanal yoğuşma yapabilir.
+N Kanal güzergâhını tesisat koordinasyonuyla netleştirin.
+N Askıları projedeki aralıkta sabitleyin.
+N Ek yerlerini sızdırmaz yapın.
+H Kanalı keskin dirsek ve ezilmiş borularla geçirmek. Debi düşer, ses artar.
+O Kiriş geçişlerini tesisat paftasında kesit ve kotla gösterin.
+T Kısa ve düz güzergâh hem malzeme hem fan enerjisi tasarrufu sağlar.
+Q Temizlenir mi? | Temizlik kapakları projeye eklenmelidir.
+Q Gürültü nasıl azaltılır? | Susturucu ve uygun hava hızıyla.
+S Evin nefes borusu gibi.
+en
+U Air ducts of galvanised sheet or flexible pipe bring fresh air and remove stale, moist air. Size follows flow and noise; uninsulated cold ducts may condense.
+N Fix the route by coordination.
+N Fix hangers at designed spacing.
+N Seal the joints.
+H Sharp bends and crushed flex. Flow drops, noise rises.
+O Show beam crossings with section and level.
+T Short straight routes save material and fan energy.
+Q Cleaning? | Access hatches should be designed.
+Q Less noise? | Silencers and proper velocity.
+S Like the building’s windpipe.
+de
+U Lüftungskanäle aus verzinktem Blech oder Flexrohr führen Frischluft zu und Abluft ab. Querschnitt nach Volumenstrom und Geräusch; kalte Kanäle dämmen.
+N Trasse koordinieren.
+N Aufhängungen nach Plan.
+N Stöße abdichten.
+H Scharfe Bögen, geknickte Schläuche.
+O Durchführungen mit Höhen zeigen.
+T Kurze Trasse spart Energie.
+Q Reinigung? | Revisionsöffnungen.
+Q Lärm? | Schalldämpfer.
+S Wie eine Luftröhre.
+fr
+U Les gaines en tôle ou flexibles apportent l’air neuf et évacuent l’air vicié. Section selon débit et bruit ; gaines froides à isoler.
+N Coordonnez le tracé.
+N Suspentes selon plan.
+N Étanchez les joints.
+H Coudes serrés et flexibles écrasés.
+O Montrez les passages avec niveaux.
+T Tracé court, énergie économisée.
+Q Nettoyage ? | Trappes prévues.
+Q Bruit ? | Silencieux.
+S Comme la trachée.
+es
+U Los conductos de chapa o flexibles aportan aire limpio y extraen el viciado. Sección según caudal y ruido; los fríos se aíslan.
+N Coordine el trazado.
+N Cuelgue según plano.
+N Selle uniones.
+H Codos cerrados y flexibles aplastados.
+O Señale pasos con cotas.
+T Trazado corto ahorra energía.
+Q ¿Limpieza? | Registros.
+Q ¿Ruido? | Silenciadores.
+S Como la tráquea.
+ar
+U مجاري التهوية من الصاج أو الأنابيب المرنة تجلب الهواء النقي وتطرد الفاسد، ومقطعها حسب التدفق والضجيج، والباردة تُعزل.
+N حدد المسار بالتنسيق.
+N ثبّت المعاليق بالتباعد.
+N أحكم الوصلات.
+H انحناءات حادة وأنابيب مضغوطة.
+O بيّن عبور الجسور بالمقطع والمنسوب.
+T المسار القصير يوفر الطاقة.
+Q التنظيف؟ | فتحات كشف.
+Q الضجيج؟ | كواتم صوت.
+S مثل القصبة الهوائية.
+ru
+U Воздуховоды из оцинковки или гибкие подают свежий воздух и удаляют отработанный. Сечение по расходу и шуму; холодные изолируют.
+N Согласуйте трассу.
+N Подвесы по проекту.
+N Герметизируйте стыки.
+H Крутые повороты и смятые гибкие.
+O Показывайте пересечения с отметками.
+T Короткая трасса экономит энергию.
+Q Чистка? | Лючки.
+Q Шум? | Глушители.
+S Как трахея.
+@besik-cati
+tr
+U Beşik çatı, iki eğimli yüzeyin mahyada birleştiği en yaygın çatı tipidir. İmalatı basit, suyu kolay atar. Kalkan duvarları rüzgâra açık olduğundan bağlantıları önemlidir. Eğim, örtü tipine göre seçilir.
+N Mahya ve saçak kotlarını projeden aktarın.
+N Çatı altında su yalıtımı ve havalandırma boşluğu bırakın.
+N Kalkan duvarını hatılla bağlayın.
+H Mahya havalandırmasını kapatmak. Çatı altında nem birikir.
+O Kalkan duvarı detaylarını rüzgâr yüküyle birlikte projeciden isteyin.
+T Sade form kesim firesini ve su kaçağı riskini azaltır.
+Q Hangi eğim? | Örtü üreticisinin en az eğimine uyulur.
+Q Çatı katı kullanılabilir mi? | Eğim ve yükseklik yeterliyse.
+S İki kitabı birbirine yaslayınca oluşan şekil.
+en
+U A gable roof has two slopes meeting at the ridge, the most common type. It is simple and sheds water well. Gable walls take wind, so ties matter. Pitch suits the covering.
+N Set out ridge and eaves levels.
+N Keep underlay and ventilation gap.
+N Tie gable walls with bond beams.
+H Blocking ridge ventilation. Moisture builds up.
+O Ask the designer for gable details with wind load.
+T Simple form cuts waste and leaks.
+Q What pitch? | At least the covering maker’s minimum.
+Q Loft use? | If pitch and height allow.
+S Like two books leaning together.
+de
+U Das Satteldach hat zwei Flächen am First, die häufigste Form: einfach, gute Entwässerung; Giebel brauchen Windanker.
+N First- und Traufhöhen.
+N Unterspannbahn und Lüftung.
+N Giebel mit Ringbalken.
+H Firstlüftung verschließen.
+O Giebeldetails mit Windlast.
+T Einfache Form spart Verschnitt.
+Q Neigung? | Mindestmaß des Deckmaterials.
+Q Dachraum? | Bei ausreichender Höhe.
+S Wie zwei gelehnte Bücher.
+fr
+U Le toit à deux pans se rejoignant au faîtage est le plus courant : simple et drainant ; les pignons demandent des ancrages.
+N Implantez faîtage et égouts.
+N Écran et ventilation.
+N Chaînez les pignons.
+H Boucher la ventilation du faîtage.
+O Demandez les détails de pignon.
+T Forme simple, moins de fuites.
+Q Pente ? | Au minimum du fabricant.
+Q Combles ? | Si la hauteur suffit.
+S Comme deux livres appuyés.
+es
+U La cubierta a dos aguas es la más común: sencilla y evacua bien; los hastiales necesitan anclajes.
+N Replantee cumbrera y alero.
+N Lámina y ventilación.
+N Zunche hastiales.
+H Tapar ventilación de cumbrera.
+O Pida detalles de hastial.
+T Forma simple ahorra.
+Q ¿Pendiente? | Mínimo del fabricante.
+Q ¿Bajocubierta? | Si hay altura.
+S Como dos libros apoyados.
+ar
+U السقف الجملوني بميلين يلتقيان عند القمة وهو الأشيع، بسيط ويصرف الماء، والجدار المثلث يحتاج ربطًا ضد الرياح.
+N وقّع منسوب القمة والإفريز.
+N ضع عازلًا وفراغ تهوية.
+N اربط الجدار المثلث بكمرة.
+H سد تهوية القمة.
+O اطلب تفاصيل الجدار المثلث.
+T الشكل البسيط يقلل التسرب.
+Q كم الميل؟ | لا يقل عن حد المصنع.
+Q استغلال العلية؟ | إن كفى الارتفاع.
+S مثل كتابين متكئين.
+ru
+U Двускатная крыша с двумя скатами у конька — самая частая: проста и хорошо отводит воду; фронтоны крепят от ветра.
+N Разбейте конёк и карнизы.
+N Подкровельная плёнка и вентиляция.
+N Пояс по фронтонам.
+H Заделать вентиляцию конька.
+O Узлы фронтона с ветром.
+T Простая форма — меньше отходов.
+Q Уклон? | Не меньше минимума покрытия.
+Q Чердак? | Если хватает высоты.
+S Как две прислонённые книги.

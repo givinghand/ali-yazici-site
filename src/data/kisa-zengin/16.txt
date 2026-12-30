@@ -1,0 +1,780 @@
+@kuf
+tr
+U Küf, nemli ve az havalanan yüzeylerde çoğalan bir mantardır. Boyayı ve sıvayı bozar, koku yapar ve solunum sorunlarını artırabilir. Nem kaynağı kurutulmadan temizlik kalıcı olmaz.
+N Lekenin yerine ve yayılışına bakarak nem kaynağını arayın.
+N Kaynağı giderin ve yüzeyin kurumasını bekleyin.
+N Uygun temizleyiciyle temizleyip sonra boyayın.
+H Küfün üstünü boyayla kapatmak. Kısa sürede geri gelir.
+O Nem ölçüm sonuçlarını ve fotoğrafları rapora ekleyin.
+T Kaynağı baştan çözmek, her yıl boya yenileme giderini bitirir.
+Q Küf tehlikeli mi? | Bazı kişilerde solunum ve alerji sorunlarını artırabilir.
+Q Antiküf boya yeter mi? | Nem sürdükçe tek başına yetmez.
+S Ekmeğin nemli dolapta küflenmesi gibi: nem varsa gelir.
+en
+U Mould is a fungus that spreads on damp, poorly ventilated surfaces. It damages paint and plaster, smells and can worsen breathing problems. Cleaning lasts only if moisture is removed.
+N Find the source from position and spread.
+N Fix it and let the surface dry.
+N Clean with a suitable product, then paint.
+H Painting over mould. It returns quickly.
+O Attach moisture readings and photos to the report.
+T Solving the source ends yearly repainting.
+Q Is it harmful? | It may aggravate breathing and allergy issues.
+Q Is anti mould paint enough? | Not while moisture remains.
+S Like bread going mouldy in a damp cupboard.
+de
+U Schimmel ist ein Pilz auf feuchten, schlecht gelüfteten Flächen; er schädigt Anstrich und Putz und belastet die Atemwege.
+N Feuchtequelle suchen.
+N Beheben und trocknen.
+N Reinigen, dann streichen.
+H Überstreichen.
+O Messwerte und Fotos beilegen.
+T Ursache beheben spart Anstriche.
+Q Schädlich? | Kann Allergien verstärken.
+Q Antischimmelfarbe? | Allein nicht.
+S Wie Brot im feuchten Schrank.
+fr
+U La moisissure est un champignon des surfaces humides mal ventilées ; elle abîme peinture et enduit et gêne la respiration.
+N Trouvez la source d’humidité.
+N Traitez et laissez sécher.
+N Nettoyez puis peignez.
+H Peindre par-dessus.
+O Joignez mesures et photos.
+T Traiter la cause évite de repeindre.
+Q Dangereux ? | Peut aggraver les allergies.
+Q Peinture anti-moisissure ? | Insuffisante seule.
+S Comme le pain en placard humide.
+es
+U El moho es un hongo de superficies húmedas y poco ventiladas; daña pintura y yeso y afecta la respiración.
+N Busque la fuente de humedad.
+N Corríjala y deje secar.
+N Limpie y pinte.
+H Pintar encima.
+O Adjunte medidas y fotos.
+T Resolver la causa ahorra pintura.
+Q ¿Dañino? | Puede agravar alergias.
+Q ¿Pintura antimoho? | Sola no basta.
+S Como el pan en armario húmedo.
+ar
+U العفن فطر ينمو على الأسطح الرطبة قليلة التهوية، يتلف الدهان واللياسة وقد يزيد مشاكل التنفس، ولا يزول دائمًا دون إزالة الرطوبة.
+N ابحث عن مصدر الرطوبة.
+N عالجه واترك السطح يجف.
+N نظّف ثم ادهن.
+H الدهان فوق العفن.
+O أرفق القياسات والصور.
+T علاج السبب يغني عن إعادة الدهان.
+Q هل هو ضار؟ | قد يزيد الحساسية.
+Q دهان مضاد للعفن؟ | لا يكفي وحده.
+S مثل الخبز في خزانة رطبة.
+ru
+U Плесень — грибок на сырых плохо проветриваемых поверхностях; портит краску и штукатурку, вредит дыханию.
+N Найдите источник влаги.
+N Устраните и высушите.
+N Очистите и покрасьте.
+H Закрасить поверх.
+O Приложите замеры и фото.
+T Устранение причины экономит краску.
+Q Вредна? | Может усиливать аллергию.
+Q Антиплесневая краска? | Одна не поможет.
+S Как хлеб в сыром шкафу.
+@kadastro
+tr
+U Kadastro, her parselin ada, parsel numarası, alan ve sınırını resmi olarak kayda geçirir. Tapu kaydının geometrik dayanağıdır. İnşaat öncesi aplikasyonla sınırlar arazide belirlenir.
+N Tapu ve kadastro bilgisini karşılaştırın.
+N Lisanslı harita mühendisine aplikasyon yaptırın.
+N Sınır noktalarını kazıkla işaretleyip koruyun.
+H Komşunun duvarını sınır kabul etmek. Taşma riski doğar.
+O Aplikasyon krokisini proje dosyasına ekleyin.
+T Baştan ölçüm, sonradan yıkım ve dava giderini önler.
+Q Alan farkı çıkarsa? | Kadastro müdürlüğüne başvurulur.
+Q Kadastro planı yapı ruhsatı için yeter mi? | Hayır; imar durumu da gerekir.
+S Kimlik kartı gibi: arsanın resmi tanımı.
+en
+U Cadastre records each parcel’s block, number, area and boundary officially, the geometric basis of title. Before building, boundaries are set out on site.
+N Compare title and cadastre data.
+N Have a licensed surveyor set out.
+N Stake and protect corners.
+H Taking a neighbour’s wall as boundary.
+O File the setting out sketch with the project.
+T Surveying first prevents demolition and lawsuits.
+Q Area differs? | Apply to the cadastre office.
+Q Enough for permit? | No, zoning data is also needed.
+S Like an identity card of the plot.
+de
+U Das Kataster erfasst Flurstücke mit Nummer, Fläche und Grenzen, die geometrische Grundlage des Grundbuchs.
+N Grundbuch und Kataster vergleichen.
+N Vermesser abstecken lassen.
+N Grenzpunkte sichern.
+H Nachbarmauer als Grenze nehmen.
+O Absteckskizze ablegen.
+T Vorab messen verhindert Streit.
+Q Abweichung? | Katasteramt.
+Q Für Baugenehmigung genug? | Nein, Baurecht nötig.
+S Wie der Ausweis des Grundstücks.
+fr
+U Le cadastre enregistre chaque parcelle, numéro, surface et limites, base géométrique du titre.
+N Comparez titre et cadastre.
+N Faites borner par un géomètre.
+N Protégez les bornes.
+H Prendre le mur voisin pour limite.
+O Joignez le plan d’implantation.
+T Mesurer d’abord évite démolition.
+Q Écart ? | Voir le cadastre.
+Q Suffit au permis ? | Non, il faut l’urbanisme.
+S Comme la carte d’identité du terrain.
+es
+U El catastro registra cada parcela, número, superficie y linderos, base geométrica del título.
+N Compare escritura y catastro.
+N Replantee con topógrafo.
+N Proteja hitos.
+H Tomar el muro vecino como linde.
+O Adjunte croquis.
+T Medir antes evita pleitos.
+Q ¿Difiere el área? | Acuda al catastro.
+Q ¿Basta para licencia? | No, falta urbanismo.
+S Como el DNI del terreno.
+ar
+U المساحة العقارية تسجل لكل قطعة رقمها ومساحتها وحدودها رسميًا، وهي الأساس الهندسي لسند الملكية.
+N قارن بيانات السند والمساحة.
+N كلّف مساحًا مرخصًا بتوقيع الحدود.
+N احمِ علامات الزوايا.
+H اعتبار جدار الجار حدًا.
+O أرفق مخطط التوقيع بالملف.
+T القياس أولًا يمنع النزاع.
+Q فرق في المساحة؟ | راجع دائرة المساحة.
+Q هل تكفي للرخصة؟ | لا، يلزم وضع التنظيم.
+S مثل بطاقة هوية الأرض.
+ru
+U Кадастр фиксирует участок: номер, площадь, границы — геометрическая основа права.
+N Сверьте документы и кадастр.
+N Вынос границ геодезистом.
+N Сохраняйте знаки.
+H Считать забор соседа границей.
+O Приложите схему.
+T Съёмка вначале без споров.
+Q Расхождение? | В кадастровый орган.
+Q Для разрешения хватит? | Нет, нужны градданные.
+S Как паспорт участка.
+@yencok
+tr
+U Yençok, imar planında binanın çıkabileceği en üst yükseklik sınırıdır. Kat adedi yerine ya da onunla birlikte verilir. Kot alınan noktadan ölçülür; ölçüm kuralı imar yönetmeliğinde yazar.
+N İmar durum belgesindeki yüksekliği okuyun.
+N Kot alma noktasını belediyeden teyit edin.
+N Kat yüksekliklerini döşeme dahil hesaplayın.
+H Çatı ve asansör kulesi gibi elemanların sayılıp sayılmadığını varsaymak.
+O Kesit çizimine kot ve yençok çizgisini işleyin.
+T Yüksekliği baştan doğru kullanmak, ruhsatta ret ve proje revizyonunu önler.
+Q Yençok serbest ne demek? | Planda özel sınır yoksa yönetmelik ve plan notlarına bakılır.
+Q Kat adedi ile aynı mı? | Hayır; yükseklik metre cinsindendir.
+S Otoparktaki yükseklik barı gibi: üstüne çıkamazsınız.
+en
+U Maximum height is the upper limit set by the zoning plan, given with or instead of storey count, measured from the level datum defined in regulations.
+N Read it in the zoning document.
+N Confirm the datum with the municipality.
+N Include slabs in storey heights.
+H Assuming roof elements are excluded.
+O Show datum and limit on sections.
+T Using it correctly avoids rejection and redesign.
+Q Unlimited? | Check regulations and plan notes.
+Q Same as storeys? | No, it is in metres.
+S Like a car park height bar.
+de
+U Die maximale Gebäudehöhe aus dem Bebauungsplan, mit oder statt Geschosszahl, vom Bezugspunkt gemessen.
+N Aus der Auskunft lesen.
+N Bezugshöhe bestätigen.
+N Decken einrechnen.
+H Dachaufbauten voraussetzen.
+O Im Schnitt eintragen.
+T Richtig nutzen spart Umplanung.
+Q Frei? | Vorschriften prüfen.
+Q Geschosszahl? | Nein, Meter.
+S Wie die Höhenschranke.
+fr
+U La hauteur maximale fixée au plan, avec ou à la place des niveaux, mesurée depuis le point de référence.
+N Lisez le certificat.
+N Confirmez la référence.
+N Comptez les planchers.
+H Supposer les superstructures exclues.
+O Reportez sur la coupe.
+T Bien l’utiliser évite refus.
+Q Libre ? | Voir le règlement.
+Q Comme les niveaux ? | Non, en mètres.
+S Comme un gabarit de parking.
+es
+U La altura máxima del plan, con o en lugar del número de plantas, medida desde la cota de referencia.
+N Léala en la cédula.
+N Confirme la cota.
+N Incluya forjados.
+H Suponer exentos los remates.
+O Márquela en sección.
+T Usarla bien evita rechazos.
+Q ¿Libre? | Vea normas.
+Q ¿Igual que plantas? | No, en metros.
+S Como el gálibo de un parking.
+ar
+U أقصى ارتفاع يحدده مخطط التنظيم مع عدد الأدوار أو بدله، ويقاس من نقطة المنسوب المعتمدة.
+N اقرأه من وثيقة التنظيم.
+N أكد نقطة المنسوب.
+N احسب سماكة البلاطات.
+H افتراض استثناء عناصر السطح.
+O بيّنه في المقطع.
+T الاستعمال الصحيح يمنع الرفض.
+Q بلا حد؟ | راجع اللوائح.
+Q هل هو عدد الأدوار؟ | لا، بالمتر.
+S مثل حاجز ارتفاع المواقف.
+ru
+U Предельная высота по плану застройки, вместе или вместо этажности, от расчётной отметки.
+N Прочитайте в градсправке.
+N Подтвердите отметку.
+N Учтите перекрытия.
+H Считать надстройки не в счёт.
+O Покажите на разрезе.
+T Верное использование без отказов.
+Q Без ограничения? | Смотрите правила.
+Q Как этажность? | Нет, в метрах.
+S Как габарит паркинга.
+@taks
+tr
+U TAKS (taban alanı katsayısı), yapının zemine oturan alanının parsele oranıdır. Bahçe ve açık alan miktarını belirler. İmar planında verilir ve çekme mesafeleriyle birlikte uygulanır.
+N Parsel alanını TAKS ile çarpın.
+N Çekme mesafeleriyle çizilen alanla karşılaştırın.
+N İkisinden küçük olanı esas alın.
+H Çıkmaların ve saçakların sayılıp sayılmadığını bilmeden hesap yapmak.
+O Alan hesabı tablosunu ruhsat dosyasıyla birlikte tutun.
+T Doğru taban alanı hesabı, projede sonradan küçültme maliyetini önler.
+Q KAKS ile farkı? | KAKS toplam kat alanı, TAKS yalnız taban alanı oranıdır.
+Q Bodrum sayılır mı? | İlgili yönetmeliğe bakın.
+S Bahçede evin kapladığı yer payı.
+en
+U Lot coverage is the ratio of the building footprint to parcel area. It sets open space and is applied with setbacks.
+N Multiply parcel area by the ratio.
+N Compare with the setback envelope.
+N Use the smaller.
+H Calculating without knowing whether projections count.
+O Keep the area table with the permit file.
+T Correct footprint avoids later shrinking of the design.
+Q Versus floor area ratio? | That is total floor area; this is footprint only.
+Q Does basement count? | Check regulations.
+S Like the share of garden the house covers.
+de
+U Die Grundflächenzahl ist das Verhältnis der überbauten zur Grundstücksfläche, zusammen mit Abstandsflächen anzuwenden.
+N Fläche mal GRZ.
+N Mit Abstandsflächen vergleichen.
+N Kleineren Wert nehmen.
+H Auskragungen unklar lassen.
+O Flächentabelle führen.
+T Richtig rechnen spart Umplanung.
+Q GFZ? | Gesamtgeschossfläche.
+Q Keller? | Vorschrift prüfen.
+S Wie der Anteil am Garten.
+fr
+U L’emprise au sol est le rapport entre surface bâtie au sol et parcelle, avec les reculs.
+N Surface fois coefficient.
+N Comparez au gabarit des reculs.
+N Retenez le plus petit.
+H Ignorer les débords.
+O Tableau de surfaces au dossier.
+T Bon calcul, pas de reprise.
+Q Et le COS ? | Surface totale.
+Q Sous-sol ? | Voir règlement.
+S Comme la part du jardin occupée.
+es
+U La ocupación es la relación entre huella del edificio y parcela, con los retranqueos.
+N Parcela por coeficiente.
+N Compare con retranqueos.
+N Tome el menor.
+H Ignorar voladizos.
+O Cuadro de superficies.
+T Calcular bien evita rediseñar.
+Q ¿Edificabilidad? | Superficie total.
+Q ¿Sótano? | Ver norma.
+S Como lo que ocupa la casa del jardín.
+ar
+U نسبة البناء الأرضي هي مساحة قاعدة المبنى إلى مساحة القطعة، وتطبق مع الارتدادات.
+N اضرب مساحة القطعة بالنسبة.
+N قارنها بغلاف الارتدادات.
+N اعتمد الأصغر.
+H إهمال البروزات.
+O احفظ جدول المساحات بالملف.
+T الحساب الصحيح يمنع التصغير لاحقًا.
+Q وما معامل الاستغلال؟ | مجموع مساحات الأدوار.
+Q القبو؟ | راجع اللائحة.
+S مثل حصة البيت من الحديقة.
+ru
+U Коэффициент застройки — отношение пятна здания к площади участка; применяется вместе с отступами.
+N Площадь участка на коэффициент.
+N Сравните с отступами.
+N Берите меньшее.
+H Не учесть свесы.
+O Таблица площадей в деле.
+T Верный расчёт без переделок.
+Q Плотность? | Общая площадь этажей.
+Q Подвал? | Смотрите нормы.
+S Как доля сада под домом.
+@ifraz
+tr
+U İfraz, büyük bir parselin ölçülüp tescille küçük parsellere bölünmesidir. İmar planı ve en küçük parsel koşulları aranır. Yeni parsellerin yola cephesi olmalıdır.
+N İmar koşullarını belediyeden öğrenin.
+N Harita mühendisine ifraz folyosu hazırlatın.
+N Encümen ve tapu işlemlerini takip edin.
+H Plan şartlarını incelemeden bölme sözü vermek.
+O Başvuru evraklarını ve onay tarihlerini tabloda izleyin.
+T Uygunluk ön kontrolü boşa ölçüm ve harç giderini önler.
+Q Her arsa bölünür mü? | Hayır; en küçük ölçüler sağlanmalı.
+Q Tarım arazisi? | Ayrı kurallar uygulanır.
+S Büyük bir pastayı kurala uygun dilimlemek gibi.
+en
+U Subdivision splits a parcel into smaller registered ones. Zoning and minimum size rules apply and each needs road frontage.
+N Learn zoning terms from the municipality.
+N Have a surveyor prepare the plan.
+N Follow committee and registry steps.
+H Promising a split before checking rules.
+O Track documents and dates.
+T A pre check avoids wasted fees.
+Q Any plot? | No, minimum sizes apply.
+Q Farmland? | Separate rules.
+S Like cutting a cake by rules.
+de
+U Die Teilung zerlegt ein Flurstück in kleinere; Bebauungsplan und Mindestmaße gelten, jede Parzelle braucht Zufahrt.
+N Vorgaben erfragen.
+N Teilungsplan erstellen lassen.
+N Genehmigung und Eintragung verfolgen.
+H Teilung ohne Prüfung zusagen.
+O Unterlagen nachhalten.
+T Vorprüfung spart Gebühren.
+Q Jedes Grundstück? | Nein.
+Q Acker? | Eigene Regeln.
+S Wie Kuchen nach Regeln schneiden.
+fr
+U La division parcellaire découpe un terrain en lots enregistrés, selon le plan et les surfaces minimales, avec accès à la voie.
+N Renseignez-vous en mairie.
+N Faites établir le plan.
+N Suivez validation et publicité.
+H Promettre avant de vérifier.
+O Suivez pièces et dates.
+T Pré-étude évite des frais.
+Q Tout terrain ? | Non.
+Q Agricole ? | Règles propres.
+S Comme découper un gâteau.
+es
+U La segregación divide una parcela en otras registradas, según plan y superficie mínima, con frente a vía.
+N Consulte al municipio.
+N Encargue el plano.
+N Siga aprobación y registro.
+H Prometer sin verificar.
+O Controle documentos.
+T Estudio previo ahorra tasas.
+Q ¿Cualquiera? | No.
+Q ¿Rústico? | Normas propias.
+S Como cortar un pastel.
+ar
+U الإفراز تقسيم قطعة إلى قطع أصغر مسجلة وفق المخطط والحد الأدنى للمساحة مع واجهة على طريق.
+N اعرف الشروط من البلدية.
+N كلّف مساحًا بإعداد المخطط.
+N تابع الموافقة والتسجيل.
+H الوعد بالتقسيم قبل الفحص.
+O تابع الوثائق والتواريخ.
+T الفحص المسبق يوفر الرسوم.
+Q هل كل أرض تقسم؟ | لا.
+Q الأرض الزراعية؟ | لها قواعد خاصة.
+S مثل تقطيع الكعكة وفق قاعدة.
+ru
+U Раздел участка делит его на меньшие с регистрацией по плану и минимальной площади, с выходом к дороге.
+N Узнайте условия.
+N Закажите схему.
+N Следите за согласованием.
+H Обещать без проверки.
+O Отслеживайте документы.
+T Предпроверка экономит пошлины.
+Q Любой участок? | Нет.
+Q Сельхозземля? | Свои правила.
+S Как резать торт по правилам.
+@tevhid
+tr
+U Tevhid, bitişik parsellerin birleştirilmesidir. Malikler anlaşır, harita işlemi yapılır ve tapuda tek parsel oluşur. Plan notları ve malik sayısı süreci etkiler.
+N Maliklerin paylarını ve onayını yazılı alın.
+N İmar koşullarını yeni parsel için sorun.
+N Harita ve tapu işlemlerini yürütün.
+H Paylaşım anlaşmasını sözlü bırakmak.
+O Birleşik parsel için ön proje alan hesabı yapın.
+T Birleştirme, ortak altyapı ve tek temel çözümüyle maliyeti düşürebilir.
+Q Hep avantaj mı? | Plan notlarına ve paylaşıma bağlı.
+Q Ayrılabilir mi? | Yeniden ifraz şartlara bağlıdır.
+S İki küçük masayı yan yana koyup büyük masa yapmak gibi.
+en
+U Amalgamation joins adjoining parcels into one, with owner agreement, survey and registration. Plan notes and number of owners affect it.
+N Get shares and consent in writing.
+N Ask zoning terms for the new parcel.
+N Run survey and registry steps.
+H Leaving sharing verbal.
+O Draft area studies for the merged plot.
+T Shared infrastructure can cut cost.
+Q Always better? | Depends on plan and sharing.
+Q Can it be split again? | Subject to rules.
+S Like pushing two small tables together.
+de
+U Die Vereinigung fasst angrenzende Flurstücke zusammen: Zustimmung, Vermessung, Grundbuch.
+N Anteile schriftlich.
+N Neue Baurechte erfragen.
+N Vermessung und Eintragung.
+H Aufteilung mündlich lassen.
+O Flächenstudie erstellen.
+T Gemeinsame Infrastruktur spart.
+Q Immer besser? | Je nach Plan.
+Q Wieder teilen? | Nach Regeln.
+S Wie zwei Tische zusammenschieben.
+fr
+U La réunion de parcelles les fusionne avec accord des propriétaires, bornage et publicité.
+N Parts et accord écrits.
+N Règles du nouveau lot.
+N Bornage et inscription.
+H Partage verbal.
+O Étude de surfaces.
+T Réseaux communs, coût réduit.
+Q Toujours mieux ? | Selon le plan.
+Q Redivisible ? | Selon les règles.
+S Comme accoler deux tables.
+es
+U La agrupación une parcelas colindantes con acuerdo, medición y registro.
+N Cuotas y consentimiento escritos.
+N Condiciones de la nueva parcela.
+N Topografía y registro.
+H Reparto verbal.
+O Estudio de superficies.
+T Infraestructura común ahorra.
+Q ¿Siempre mejor? | Según plan.
+Q ¿Volver a dividir? | Según normas.
+S Como juntar dos mesas.
+ar
+U التوحيد دمج القطع المتجاورة في قطعة واحدة باتفاق الملاك والرفع والتسجيل.
+N وثّق الحصص والموافقة.
+N اسأل عن شروط القطعة الجديدة.
+N أنجز المساحة والتسجيل.
+H ترك القسمة شفهية.
+O أعدّ دراسة مساحات.
+T البنية المشتركة تقلل الكلفة.
+Q هل أفضل دائمًا؟ | حسب المخطط.
+Q هل تقسم مجددًا؟ | وفق القواعد.
+S مثل ضم طاولتين.
+ru
+U Объединение участков: согласие владельцев, съёмка и регистрация.
+N Доли и согласие письменно.
+N Условия для нового участка.
+N Съёмка и регистрация.
+H Устный раздел долей.
+O Эскиз площадей.
+T Общие сети дешевле.
+Q Всегда выгодно? | Зависит от плана.
+Q Разделить снова? | По правилам.
+S Как сдвинуть два стола.
+@imar-parseli
+tr
+U İmar parseli, imar planı uygulamasıyla düzenlenmiş, yola cepheli ve yapıya uygun parseldir. Üzerinde yapılaşma koşulları bellidir. Ruhsat bu parsellere verilir.
+N İmar durum belgesi alın.
+N Parselin terk ve DOP durumunu kontrol edin.
+N Çekme mesafelerini plandan okuyun.
+H Tarla vasfındaki yeri hazır arsa sanmak.
+O Arsa analizinde kadastro ve imar haritasını üst üste koyun.
+T Alımdan önce inceleme, yapılamayacak arsaya para bağlamayı önler.
+Q Kadastro parseli farkı? | Kadastro ölçüdür; imar parseli yapılaşmaya hazır hâlidir.
+Q Ruhsat için yeter mi? | Proje ve onaylar da gerekir.
+S Kiralanacak dükkân gibi: kullanıma hazır hâle gelmiş yer.
+en
+U A development parcel is one arranged by zoning with road frontage and known building terms; permits go to such parcels.
+N Get the zoning certificate.
+N Check road cession and deductions.
+N Read setbacks.
+H Treating farmland as ready plot.
+O Overlay cadastral and zoning maps.
+T Checking before buying avoids dead money.
+Q Versus cadastral parcel? | Cadastral is measurement; this is buildable.
+Q Enough for permit? | Design and approvals are needed too.
+S Like a shop ready to rent.
+de
+U Das Baugrundstück ist nach Plan geordnet, erschlossen und mit Baurechten; nur dort gibt es Genehmigungen.
+N Bauauskunft holen.
+N Abtretungen prüfen.
+N Abstände lesen.
+H Acker für Bauland halten.
+O Kataster und Bebauungsplan überlagern.
+T Vorab prüfen schützt Geld.
+Q Katasterparzelle? | Nur vermessen.
+Q Reicht das? | Planung nötig.
+S Wie ein bezugsfertiger Laden.
+fr
+U La parcelle constructible est mise en conformité avec le plan, desservie et aux règles connues ; le permis y est délivré.
+N Demandez le certificat.
+N Vérifiez les cessions.
+N Lisez les reculs.
+H Prendre un champ pour un terrain.
+O Superposez cadastre et plan.
+T Vérifier avant d’acheter protège.
+Q Cadastrale ? | Simple mesure.
+Q Suffit ? | Il faut le projet.
+S Comme une boutique prête.
+es
+U La parcela edificable está ordenada según plan, con acceso y condiciones conocidas; ahí se da licencia.
+N Pida cédula urbanística.
+N Revise cesiones.
+N Lea retranqueos.
+H Tomar rústico por solar.
+O Superponga catastro y plan.
+T Revisar antes protege.
+Q ¿Catastral? | Solo medición.
+Q ¿Basta? | Hace falta proyecto.
+S Como un local listo.
+ar
+U قطعة التنظيم مرتبة وفق المخطط لها واجهة على طريق وشروط بناء معروفة، وعليها تمنح الرخصة.
+N استخرج وثيقة التنظيم.
+N تحقق من التنازلات والاقتطاع.
+N اقرأ الارتدادات.
+H اعتبار الحقل أرضًا جاهزة.
+O طابق خريطة المساحة والتنظيم.
+T الفحص قبل الشراء يحمي المال.
+Q وقطعة المساحة؟ | قياس فقط.
+Q هل تكفي؟ | يلزم المشروع.
+S مثل محل جاهز للإيجار.
+ru
+U Участок под застройку оформлен по плану, имеет выход к дороге и регламент; на нём дают разрешение.
+N Возьмите градсправку.
+N Проверьте изъятия.
+N Прочитайте отступы.
+H Считать поле участком под стройку.
+O Наложите кадастр на план.
+T Проверка до покупки бережёт деньги.
+Q Кадастровый? | Только измерения.
+Q Достаточно? | Нужен проект.
+S Как готовое помещение.
+@dop
+tr
+U DOP (düzenleme ortaklık payı), imar uygulamasında parsellerden yol, park, okul gibi kamu alanları için kesilen paydır. Oranı mevzuatla sınırlandırılır ve her parselden aynı şekilde kesilir. Kesilen alan bedelsiz kamuya geçer.
+N Parselin daha önce DOP kesintisi görüp görmediğini sorun.
+N Satın almadan önce net arsa alanını hesaplayın.
+N Belediye kararlarını yazılı alın.
+H Brüt alan üzerinden kat planlamak.
+O Fizibilitede kesinti sonrası alanı esas alın.
+T Kesintiyi baştan bilmek yanlış alım fiyatını önler.
+Q Bedeli ödenir mi? | DOP karşılığı ödenmez.
+Q Oran sabit mi? | Mevzuatta üst sınırı vardır; güncel metne bakın.
+S Apartman aidatı gibi: ortak alan için herkesten pay.
+en
+U DOP is the share taken from parcels for roads, parks and schools during zoning implementation, within legal limits and applied equally; the land passes free to the public.
+N Ask if the parcel was already deducted.
+N Compute net area before buying.
+N Get municipal decisions in writing.
+H Planning on gross area.
+O Base feasibility on net area.
+T Knowing it avoids overpaying.
+Q Compensated? | No.
+Q Fixed rate? | A legal cap; check the current text.
+S Like a common fee for shared space.
+de
+U DOP ist der Flächenanteil für Straßen, Parks, Schulen bei der Umlegung, gesetzlich begrenzt.
+N Frühere Abzüge erfragen.
+N Nettofläche rechnen.
+N Beschlüsse schriftlich.
+H Mit Brutto planen.
+O Wirtschaftlichkeit netto.
+T Kenntnis verhindert Überzahlung.
+Q Entschädigung? | Nein.
+Q Satz? | Gesetzliche Obergrenze prüfen.
+S Wie ein Gemeinschaftsbeitrag.
+fr
+U La DOP est la part prélevée pour voies, parcs et écoles lors du remembrement, plafonnée par la loi.
+N Vérifiez les prélèvements passés.
+N Calculez la surface nette.
+N Décisions écrites.
+H Planifier en brut.
+O Faisabilité en net.
+T Évite de surpayer.
+Q Indemnisée ? | Non.
+Q Taux ? | Plafond légal à vérifier.
+S Comme une charge commune.
+es
+U La DOP es la cesión de parte de la parcela para viales, parques y escuelas en la reparcelación, con tope legal.
+N Consulte cesiones previas.
+N Calcule área neta.
+N Acuerdos por escrito.
+H Planear en bruto.
+O Viabilidad en neto.
+T Evita pagar de más.
+Q ¿Se paga? | No.
+Q ¿Tasa? | Tope legal vigente.
+S Como una cuota común.
+ar
+U DOP حصة تُقتطع من القطع للطرق والحدائق والمدارس عند تطبيق التنظيم بحد قانوني وتنتقل للعموم دون مقابل.
+N اسأل إن اقتطع سابقًا.
+N احسب المساحة الصافية قبل الشراء.
+N خذ القرارات كتابيًا.
+H التخطيط على المساحة الإجمالية.
+O ابنِ الدراسة على الصافي.
+T المعرفة تمنع الدفع الزائد.
+Q هل لها تعويض؟ | لا.
+Q النسبة؟ | لها حد قانوني، راجع النص الحالي.
+S مثل اشتراك للمساحات المشتركة.
+ru
+U DOP — доля участка под дороги, парки и школы при реализации плана, с законным пределом, без компенсации.
+N Узнайте о прежних изъятиях.
+N Считайте чистую площадь.
+N Решения письменно.
+H Планировать по брутто.
+O ТЭО по нетто.
+T Знание спасает от переплаты.
+Q Компенсация? | Нет.
+Q Ставка? | Предел по действующему закону.
+S Как общий взнос.
+@irtifak-hakki
+tr
+U İrtifak hakkı, taşınmaz üzerinde geçit, boru, enerji hattı gibi kullanımlara izin veren sınırlı ayni haktır. Tapuya şerh edilir ve malik değişse de devam eder. Yapılaşma alanını kısıtlayabilir.
+N Tapu kaydındaki beyan ve şerhleri okuyun.
+N İrtifak alanını plana işleyin.
+N Kullanım koşullarını sözleşmeden görün.
+H Geçit alanına duvar ya da garaj yapmak.
+O İrtifak krokisini vaziyet planına aktarın.
+T Baştan bilmek, yıkım ve dava giderini önler.
+Q Satınca kalkar mı? | Hayır; taşınmazla devam eder.
+Q Kim kaldırabilir? | Hak sahibinin muvafakati ya da mahkeme.
+S Bahçeden komşuya verilen geçiş izni gibi.
+en
+U An easement is a limited real right allowing passage, pipes or power lines over land. Registered, it survives sales and may limit building.
+N Read entries in the title.
+N Plot the area.
+N Check terms.
+H Building a wall in a right of way.
+O Show it on the site plan.
+T Knowing it avoids demolition and suits.
+Q Ends on sale? | No.
+Q Who can remove it? | Holder’s consent or a court.
+S Like letting a neighbour cross your garden.
+de
+U Die Grunddienstbarkeit erlaubt Wege, Leitungen auf fremdem Grund, im Grundbuch eingetragen und bei Verkauf fortbestehend.
+N Eintragungen lesen.
+N Fläche im Plan.
+N Bedingungen prüfen.
+H Auf Wegerecht bauen.
+O Im Lageplan zeigen.
+T Spart Abriss.
+Q Endet bei Verkauf? | Nein.
+Q Löschen? | Zustimmung oder Gericht.
+S Wie ein Durchgang für den Nachbarn.
+fr
+U La servitude autorise passage, canalisations ou lignes ; inscrite, elle suit le bien.
+N Lisez les inscriptions.
+N Reportez l’assiette.
+N Vérifiez les conditions.
+H Construire sur le passage.
+O Sur le plan masse.
+T Évite démolition.
+Q Vente ? | Elle reste.
+Q Supprimer ? | Accord ou juge.
+S Comme un droit de passage au jardin.
+es
+U La servidumbre permite paso, tuberías o líneas; inscrita, sigue al inmueble.
+N Lea cargas.
+N Márquela.
+N Revise condiciones.
+H Construir sobre el paso.
+O En el plano de emplazamiento.
+T Evita derribos.
+Q ¿Se extingue al vender? | No.
+Q ¿Quitarla? | Consentimiento o juez.
+S Como dejar pasar al vecino.
+ar
+U حق الارتفاق يتيح المرور أو مد الأنابيب والخطوط على العقار، ويسجل في السند ويستمر مع البيع.
+N اقرأ القيود في السند.
+N حدد منطقته على المخطط.
+N راجع الشروط.
+H البناء في ممر المرور.
+O بيّنه في مخطط الموقع.
+T المعرفة المبكرة تمنع الهدم.
+Q هل يزول بالبيع؟ | لا.
+Q كيف يُرفع؟ | برضا صاحبه أو القضاء.
+S مثل السماح للجار بالمرور.
+ru
+U Сервитут даёт право прохода, труб или линий по участку; регистрируется и сохраняется при продаже.
+N Читайте обременения.
+N Нанесите зону.
+N Проверьте условия.
+H Строить на проезде.
+O Покажите на генплане.
+T Избавит от сноса.
+Q При продаже? | Сохраняется.
+Q Снять? | Согласие или суд.
+S Как пропустить соседа через сад.
+@intifa-hakki
+tr
+U İntifa hakkında mülkiyet (çıplak mülkiyet) bir kişide, kullanma ve yararlanma hakkı başkasındadır. Genellikle aile içi devirlerde görülür. Süreli ya da ömür boyu olabilir ve tapuya işlenir.
+N Tapuda intifa kaydı olup olmadığına bakın.
+N Hak sahibinin kullanım durumunu öğrenin.
+N Satış sözleşmesine etkisini avukata danışın.
+H İntifalı taşınmazı boş teslim alacağını sanmak.
+O Kredi ve ipotek dosyasında hakkın etkisini kontrol ettirin.
+T Ön araştırma, kullanılamayan mülke ödeme yapılmasını önler.
+Q Sahibi satabilir mi? | Çıplak mülkiyet satılabilir; intifa devam eder.
+Q Ne zaman biter? | Süre dolunca, vazgeçme ya da hak sahibinin ölümüyle.
+S Kitabın sahibi siz, ama okuma hakkı bir süre başkasında.
+en
+U Usufruct splits bare ownership from use and income. Common in family transfers, fixed term or for life, registered in title.
+N Check the title for usufruct.
+N Learn how the holder uses it.
+N Ask a lawyer about effects.
+H Expecting vacant possession.
+O Check effect on loan files.
+T Due diligence avoids paying for unusable property.
+Q Can it be sold? | Bare ownership yes; usufruct stays.
+Q When does it end? | Term, waiver or death.
+S Owning a book someone else has the right to read.
+de
+U Beim Nießbrauch sind Eigentum und Nutzung getrennt; oft in Familien, befristet oder lebenslang, im Grundbuch.
+N Grundbuch prüfen.
+N Nutzung klären.
+N Anwalt fragen.
+H Leeren Besitz erwarten.
+O Wirkung auf Kredit.
+T Prüfung schützt Geld.
+Q Verkaufbar? | Das nackte Eigentum ja.
+Q Ende? | Frist, Verzicht, Tod.
+S Wie ein Buch, das ein anderer lesen darf.
+fr
+U L’usufruit sépare nue-propriété et jouissance ; souvent familial, temporaire ou viager, publié.
+N Vérifiez le titre.
+N Renseignez l’occupation.
+N Consultez un juriste.
+H Espérer un bien libre.
+O Effet sur le prêt.
+T Évite de payer l’inutilisable.
+Q Vendre ? | La nue-propriété oui.
+Q Fin ? | Terme, renonciation, décès.
+S Comme un livre qu’un autre peut lire.
+es
+U El usufructo separa nuda propiedad y uso; común en familia, temporal o vitalicio, inscrito.
+N Revise el título.
+N Conozca el uso.
+N Consulte abogado.
+H Esperar posesión libre.
+O Efecto en préstamo.
+T Evita pagar por algo inutilizable.
+Q ¿Vender? | La nuda sí.
+Q ¿Fin? | Plazo, renuncia, muerte.
+S Como un libro que otro puede leer.
+ar
+U حق الانتفاع يفصل ملكية الرقبة عن الاستعمال والغلة، ويشيع بين الأقارب، لمدة أو مدى الحياة، ويسجل في السند.
+N تحقق من السند.
+N اعرف وضع الاستعمال.
+N استشر محاميًا.
+H انتظار تسليم خالٍ.
+O افحص أثره على القرض.
+T التحقق المسبق يمنع دفع ثمن ما لا يستعمل.
+Q هل يباع؟ | الرقبة تباع والانتفاع يبقى.
+Q متى ينتهي؟ | بانتهاء المدة أو التنازل أو الوفاة.
+S مثل كتاب لك وحق قراءته لغيرك.
+ru
+U Узуфрукт разделяет голую собственность и пользование; часто в семье, на срок или пожизненно, регистрируется.
+N Проверьте реестр.
+N Узнайте о пользовании.
+N Спросите юриста.
+H Ждать свободное жильё.
+O Влияние на кредит.
+T Проверка бережёт деньги.
+Q Продать? | Голую собственность можно.
+Q Конец? | Срок, отказ, смерть.
+S Как книга, которую читает другой.

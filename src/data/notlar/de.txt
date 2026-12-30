@@ -546,3 +546,83 @@ y:asgari-ucret-2027-insaat-maliyeti|S|Januar-Stundenlisten mit dem neuen Lohn pr
 y:muhendis-taban-ucreti-2027|T|Fachpersonal nicht nur nach Gehalt kalkulieren. Eine Nacharbeit, die einem zu kleinen Team entgeht, kann mehr kosten als Monate Gehaltsunterschied.
 y:muhendis-taban-ucreti-2027|O|Personalkosten im Angebot mit den Werten des laufenden Jahres und Arbeitgeberanteil ansetzen; keine Vorjahrestabelle kopieren.
 y:muhendis-taban-ucreti-2027|S|Im Gespräch von Anfang an klären, ob brutto oder netto gemeint ist, und es schriftlich festhalten.
+basinc-dayanimi|O|Probennummern mit Bauteil, Datum und Lieferschein verknüpfen.
+basinc-dayanimi|T|Richtige Probenlagerung vermeidet Bohrkerne und Verzug durch falsche Ergebnisse.
+priz-suresi|O|Abfahrt und Ankunft auf dem Lieferschein notieren.
+priz-suresi|T|Ein geplanter Ablauf vermeidet zurückgewiesene Ladungen.
+beton-kivam-sinifi|O|Konsistenzklasse mit der Festigkeitsklasse bestellen.
+beton-kivam-sinifi|T|Passende Konsistenz spart Nesterreparaturen und Pumpenstillstand.
+kalkerli-cimento|O|Zementart in Rezeptur und Lieferschein prüfen und ablegen.
+kalkerli-cimento|T|Die passende Zementart vermeidet frühe Sanierungen.
+brut-beton|O|Schalungs- und Ankerlochplan freigeben lassen.
+brut-beton|T|Eine Musterfläche verringert das Risiko teurer Nacharbeit.
+kopuk-beton|O|Rohdichte und Festigkeit in LV und Bestellung angeben.
+kopuk-beton|T|Leichte Füllung kann Eigenlast und Einbauaufwand senken.
+baski-beton|O|Farbe, Muster und Fugenplan am Muster freigeben.
+baski-beton|T|Richtige Fugen und Nachbehandlung vermeiden Erneuerung.
+puskurtme-beton|O|Dickenmessstellen mit Skizze dokumentieren.
+puskurtme-beton|T|Rückprall erfassen macht Bestellungen genauer.
+beton-santrali|O|Rezeptur und Wiegeprotokolle anfordern und ablegen.
+beton-santrali|T|Ein nahes, leistungsfähiges Werk vermeidet Wartezeit und Arbeitsfugen.
+transmikser|O|Ankunft und Entladezeiten je Fahrzeug erfassen.
+transmikser|T|Passende Taktung senkt Wartekosten.
+ilave-donati|O|Zulagen nach Positionsnummer getrennt aufführen.
+ilave-donati|T|Im Schnittplan berücksichtigt, sinkt der Verschnitt.
+kalip-iskelesi|O|Traggerüstnachweis und Plan der Betonierfreigabe beifügen.
+kalip-iskelesi|T|Geplante Taktung senkt die Mietmenge.
+yatik-kiris|O|Durchbiegung und Durchbrüche mit der Statik abstimmen.
+yatik-kiris|T|Höhengewinn gegen Mehrstahl und Schalung abwägen.
+baslik-kirisi|O|Pfahlhöhen und Anschlusslängen vor der Schalung aufnehmen.
+baslik-kirisi|T|Genaues Kappen vermeidet Ausgleichsbeton.
+fore-kazik|O|Je Pfahl Tiefe, Betonmenge und Zeiten protokollieren.
+fore-kazik|T|Soll-Ist-Vergleich der Mengen zeigt Verluste früh.
+kuyu-temel|O|Sohlhöhe und Baugrund je Schacht abnehmen lassen.
+kuyu-temel|T|Gute Bohrdaten begrenzen Mehraushub.
+temel-oturmasi|O|Setzungsmesspunkte und Termine tabellarisch führen.
+temel-oturmasi|T|Ein Baugrundgutachten kostet weit weniger als Nachgründung.
+palplans|O|Rammfolge, Tiefen und Nachbarmessungen dokumentieren.
+palplans|T|Wiederverwendete Bohlen senken die Kosten.
+negatif-yalitim|O|Feuchteursache, Messung und System mit Fotos dokumentieren.
+negatif-yalitim|T|Erst Risse und Ursache beheben, dann beschichten.
+cekirdek-yalitim|O|Wandaufbau und Anker nach freigegebenem Detail prüfen.
+cekirdek-yalitim|T|Kontrolle vor dem Schließen vermeidet Rückbau.
+karo-doseme-plani|O|Verlegeplan mit Startlinie und Fugenachsen freigeben.
+karo-doseme-plani|T|Zählen nach Plan senkt Verschnitt und Mehrbestellung.
+beton-briket|O|Maß und Festigkeit laut Datenblatt prüfen und ablegen.
+beton-briket|T|Palettierte Lieferung senkt Bruch.
+kaba-insaat|O|Beton, Stahl und Schalung je Geschoss Soll-Ist vergleichen.
+kaba-insaat|T|Schalungstakt und Schnittplan sparen Zeit und Material.
+ano|O|Abschnitte und Reihenfolge auf der Skizze nummerieren.
+ano|T|Gleich große Takte vermeiden Leerlauf.
+puantaj|O|Stundenliste mit Zutritt abgleichen und täglich zeichnen.
+puantaj|T|Tägliche Erfassung vermeidet Lohnstreit.
+formen|O|Tagesaufgaben und Mannzahl im Bericht festhalten.
+formen|T|Morgens vorbereitetes Material vermeidet Wartezeit.
+baret-renkleri|O|Farbschema am Eingang und in der Einweisung zeigen.
+baret-renkleri|T|Ein festes Schema vermeidet Doppelkäufe.
+frp|O|Bemessung, Untergrund und Haftzugprüfung ablegen.
+frp|T|Verstärken ohne Querschnittsvergrößerung spart Zeit und Fläche.
+mekanik-elektrik-tesisat|O|Gewerke gemeinsam auf Kollisionen prüfen.
+mekanik-elektrik-tesisat|T|Kollisionen im Plan lösen spart Umbau.
+onay-dosyasi|O|Vorlagen mit Nummer und Terminen listen.
+onay-dosyasi|T|Rechtzeitige Freigaben vermeiden Eilbestellungen.
+garantili-azami-bedel|O|Umfang und Änderungsverfahren im Anhang festlegen.
+garantili-azami-bedel|T|Eine Einsparbeteiligung motiviert beide Seiten.
+anahtar-teslim|O|Materialliste mit Marke, Typ und Klasse beifügen.
+anahtar-teslim|T|Klarer Umfang mindert Nachträge.
+acik-ihale-usulu|O|Bekanntmachung, Fragen und Abgabe in einem Kalender.
+acik-ihale-usulu|T|Mehr gültige Angebote stärken den Wettbewerb.
+pazarlik-usulu|O|Begründung, Eingeladene und Angebote protokollieren.
+pazarlik-usulu|T|Auch bei Eile mehrere Angebote vergleichen.
+sinir-deger|O|Berechnung mit der bei Bekanntmachung gültigen Formel ablegen.
+sinir-deger|T|Vorbereitete Nachweise sichern den Zuschlag.
+icmal|O|Jede Zeile per Formel mit dem Detailblatt verknüpfen.
+icmal|T|Formeln vermeiden Übertragungsfehler.
+gecikme-cezasi|O|Störungen täglich mit Datum und Schriftverkehr erfassen.
+gecikme-cezasi|T|Rechtzeitige Fristverlängerung mindert Vertragsstrafen.
+esasli-tadilat|O|Genehmigungspflicht vorab schriftlich klären.
+esasli-tadilat|T|Frühe Genehmigung vermeidet Baustopp und Bußgeld.
+basit-tadilat|O|Arbeiten und Material kurz schriftlich listen.
+basit-tadilat|T|Gebündelte Planung spart doppelten Rückbau.
+yuksek-rafli-depo|O|Palettenmaß, Anzahl und Durchsatz als Grundlage freigeben.
+yuksek-rafli-depo|T|Höhe nutzen senkt Grundstücks- und Bodenplattenkosten.

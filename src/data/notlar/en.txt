@@ -546,3 +546,83 @@ y:asgari-ucret-2027-insaat-maliyeti|S|Check the January timesheets against the n
 y:muhendis-taban-ucreti-2027|T|Do not cost technical staff by salary alone. Redoing one piece of work that slipped past a thin team can cost more than months of pay difference.
 y:muhendis-taban-ucreti-2027|O|Price technical staff in bids with this year's figure including employer contributions; do not copy last year's table.
 y:muhendis-taban-ucreti-2027|S|In a job interview, settle at the start whether the figure is gross or net, and get it in writing.
+basinc-dayanimi|O|Keep a sheet linking sample numbers to pour location, date and delivery note.
+basinc-dayanimi|T|Proper sampling and curing avoid cores and delays caused by false results.
+priz-suresi|O|Have dispatch and arrival times written on the delivery note.
+priz-suresi|T|Planning the pour sequence avoids rejected loads that waited too long.
+beton-kivam-sinifi|O|Order the consistency class together with the strength class.
+beton-kivam-sinifi|T|The right consistency cuts honeycomb repairs and idle pump time.
+kalkerli-cimento|O|Check the cement type in the mix design and delivery note and file it.
+kalkerli-cimento|T|Choosing the type to suit exposure avoids early repairs.
+brut-beton|O|Get a panel and tie hole layout drawing approved.
+brut-beton|T|A small mock up lowers the risk of having to clad a failed surface.
+kopuk-beton|O|State the target density and strength in the bill and order.
+kopuk-beton|T|Light fill can cut dead load and placing labour.
+baski-beton|O|Approve colour, pattern and joint plan on a sample.
+baski-beton|T|Right joints and curing avoid replacing a cracked surface.
+puskurtme-beton|O|Record thickness check points and results on a sketch.
+puskurtme-beton|T|Tracking rebound loss brings orders closer to reality.
+beton-santrali|O|Ask for the approved mix design and batch tickets and file them.
+beton-santrali|T|A close plant with enough capacity cuts waiting and cold joints.
+transmikser|O|Log arrival, start and end of discharge for each truck.
+transmikser|T|Matching truck intervals to pour rate cuts waiting charges.
+ilave-donati|O|List extra bars separately by their drawing mark.
+ilave-donati|T|Including them in the cutting plan lowers waste.
+kalip-iskelesi|O|Attach the falsework calculation and layout to the pour approval.
+kalip-iskelesi|T|Planning floor cycles reduces rented quantity.
+yatik-kiris|O|Approve deflection check and service openings with the structural design.
+yatik-kiris|T|Weigh the storey height gain against extra steel and formwork.
+baslik-kirisi|O|Record pile levels and starter lengths before formwork.
+baslik-kirisi|T|Trimming pile heads to level avoids make up concrete.
+fore-kazik|O|Keep a record per pile: depth, concrete volume and times.
+fore-kazik|T|Comparing theoretical and placed volume reveals losses early.
+kuyu-temel|O|Sign off each shaft base level and soil condition.
+kuyu-temel|T|Good borehole data limits extra excavation.
+temel-oturmasi|O|Track settlement points and reading dates in a table.
+temel-oturmasi|T|Ground investigation costs far less than later strengthening.
+palplans|O|Record driving sequence, depths and neighbour monitoring.
+palplans|T|Extracting and reusing sheets lowers temporary works cost.
+negatif-yalitim|O|Report moisture source, readings and chosen system with photos.
+negatif-yalitim|T|Fixing cracks and sources first avoids reapplication.
+cekirdek-yalitim|O|Follow the wall section and ties on the approved drawing.
+cekirdek-yalitim|T|Checking before closing avoids opening the wall later.
+karo-doseme-plani|O|Approve a plan showing start line and joint axes.
+karo-doseme-plani|T|Counting from the plan reduces waste and over ordering.
+beton-briket|O|Check block size and strength on the data sheet and file it.
+beton-briket|T|Palletised delivery and stacking cut breakage.
+kaba-insaat|O|Compare planned and actual concrete, steel and formwork by floor.
+kaba-insaat|T|Formwork cycles and cutting plans cut both time and waste.
+ano|O|Number bay limits and sequence on a sketch.
+ano|T|Balanced bays reduce idle formwork and crews.
+puantaj|O|Match the timesheet with entry records and sign daily.
+puantaj|T|Daily records prevent month end overtime and pay disputes.
+formen|O|Tie the foreman’s daily task list and crew count to the report.
+formen|T|Preparing material and drawings each morning cuts idle time.
+baret-renkleri|O|Show the site colour scheme at the gate and in induction.
+baret-renkleri|T|A fixed scheme avoids buying helmets twice.
+frp|O|File design calculation, surface preparation and pull off tests.
+frp|T|Strengthening without enlarging sections can save time and space.
+mekanik-elektrik-tesisat|O|Run a combined clash check of the disciplines.
+mekanik-elektrik-tesisat|T|Solving clashes on the drawing avoids site rework.
+onay-dosyasi|O|Track submittals by number, sent and reply date.
+onay-dosyasi|T|Timely approvals cut rush orders and waiting.
+garantili-azami-bedel|O|Write the scope within the cap and the change procedure in the annex.
+garantili-azami-bedel|T|A stated savings share encourages both sides to cut cost.
+anahtar-teslim|O|Attach a material list with brand, model and class.
+anahtar-teslim|T|A clear scope reduces later extra claims.
+acik-ihale-usulu|O|Track notice, query and bid dates in one calendar.
+acik-ihale-usulu|T|More valid bids mean stronger price competition.
+pazarlik-usulu|O|File the justification, invitees and offers in minutes.
+pazarlik-usulu|T|Comparing several offers even quickly protects the price.
+sinir-deger|O|Record the calculation with the formula in force at notice date.
+sinir-deger|T|Having justification papers ready lowers the risk of losing the award.
+icmal|O|Link each summary line to its detail sheet by formula.
+icmal|T|Formula links avoid losses from manual copying.
+gecikme-cezasi|O|Log delaying events daily with dates and letters.
+gecikme-cezasi|T|Claiming extensions in writing on time reduces penalties.
+esasli-tadilat|O|Ask the municipality in writing whether a permit is needed.
+esasli-tadilat|T|Getting the permit first avoids stop orders and fines.
+basit-tadilat|O|Write a short list of works and materials.
+basit-tadilat|T|Planning all works at once avoids repeated removal and labour.
+yuksek-rafli-depo|O|Approve pallet size, count and throughput as design data.
+yuksek-rafli-depo|T|Using height lowers land and slab cost for the same capacity.

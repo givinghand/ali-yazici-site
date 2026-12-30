@@ -546,3 +546,83 @@ y:asgari-ucret-2027-insaat-maliyeti|S|Ocak puantajını yeni ücretle kontrol ed
 y:muhendis-taban-ucreti-2027|T|Teknik personeli yalnız maaşla hesaplamayın. Eksik kadroyla kaçan bir imalat hatasının söküp yeniden yapma bedeli, aylar süren maaş farkından büyük olabilir.
 y:muhendis-taban-ucreti-2027|O|Teklifte teknik personel giderini güncel yıl rakamıyla ve işveren payıyla birlikte yazın; geçen yılın tablosunu kopyalamayın.
 y:muhendis-taban-ucreti-2027|S|İş görüşmesinde rakamı brüt mü net mi konuştuğunuzu baştan netleştirin ve yazılı alın.
+basinc-dayanimi|O|Numune numaralarını döküm yeri, tarih ve irsaliyeyle eşleştiren bir föy tutun.
+basinc-dayanimi|T|Numuneyi doğru alıp saklamak, hatalı sonuç yüzünden karot ve gecikme masrafını önler.
+priz-suresi|O|Santralden çıkış ve sahaya varış saatlerini irsaliyeye yazdırın.
+priz-suresi|T|Döküm sırasını önceden planlamak, bekleyip reddedilen beton kaybını önler.
+beton-kivam-sinifi|O|Siparişte dayanım sınıfıyla birlikte kıvam sınıfını da yazın.
+beton-kivam-sinifi|T|Eleman ve pompaya uygun kıvam, boşluk tamiri ve bekleyen pompa masrafını azaltır.
+kalkerli-cimento|O|Çimento tipini beton tasarımında ve irsaliyede kontrol edip dosyaya işleyin.
+kalkerli-cimento|T|Ortama uygun tip seçmek, erken onarım masrafını önler.
+brut-beton|O|Kalıp paneli ve delik düzenini gösteren bir yerleşim çizimini onaylatın.
+brut-beton|T|Küçük bir deneme dökümü, büyük yüzeyin kırılıp kaplanması riskini azaltır.
+kopuk-beton|O|İstenen birim ağırlık ve dayanımı keşif ve siparişte yazın.
+kopuk-beton|T|Hafif dolgu, ölü yükü ve döküm işçiliğini azaltabilir.
+baski-beton|O|Renk, desen ve derz planını numune üzerinde onaylatın.
+baski-beton|T|Derz ve kürü baştan doğru yapmak, çatlayan yüzeyin yenilenmesini önler.
+puskurtme-beton|O|Kalınlık ölçüm noktalarını ve sonuçlarını krokiyle kaydedin.
+puskurtme-beton|T|Geri sıçrama kaybını izlemek, malzeme siparişini gerçeğe yaklaştırır.
+beton-santrali|O|Onaylı karışım tasarımını ve tartım fişlerini isteyip arşivleyin.
+beton-santrali|T|Yakın ve kapasitesi yeterli santral, bekleme ve soğuk derz riskini azaltır.
+transmikser|O|Her araç için varış, döküm başlangıcı ve bitiş saatini kaydedin.
+transmikser|T|Araç aralığını döküm hızına göre ayarlamak, bekleme ücretini azaltır.
+ilave-donati|O|İlave demirleri projedeki poz numarasıyla metraj listesine ayrı satır yazın.
+ilave-donati|T|Boyları kesim planına katmak, fireyi azaltır.
+kalip-iskelesi|O|İskele hesabı ve yerleşim planını döküm onayının eki yapın.
+kalip-iskelesi|T|Kat rotasyonunu planlamak, kiralanan iskele miktarını düşürür.
+yatik-kiris|O|Sehim kontrolünü ve tesisat geçişlerini statik projeyle birlikte onaylatın.
+yatik-kiris|T|Kat yüksekliği kazancını kalıp ve demir artışıyla birlikte karşılaştırın.
+baslik-kirisi|O|Kazık kotlarını ve filiz boylarını kalıptan önce ölçüp kaydedin.
+baslik-kirisi|T|Kazık başı kırımını doğru kotta bitirmek, tamir betonunu önler.
+fore-kazik|O|Her kazık için derinlik, beton hacmi ve saat bilgisini ayrı föye yazın.
+fore-kazik|T|Teorik ve dökülen hacmi karşılaştırmak, kaybı erken gösterir.
+kuyu-temel|O|Her kuyunun taban kotunu ve zemin görünümünü tutanakla onaylatın.
+kuyu-temel|T|Sağlam tabakayı sondajla doğru tahmin etmek, fazladan kazıyı azaltır.
+temel-oturmasi|O|Oturma ölçüm noktalarını ve okuma tarihlerini tabloyla izleyin.
+temel-oturmasi|T|Zemin etüdüne yapılan harcama, sonradan güçlendirmeden çok küçüktür.
+palplans|O|Çakma sırasını, derinlikleri ve komşu yapı ölçümlerini kaydedin.
+palplans|T|Geçici işlerde sökülüp yeniden kullanılan palplanş maliyeti düşürür.
+negatif-yalitim|O|Nem kaynağını, ölçümü ve seçilen sistemi fotoğraflarla raporlayın.
+negatif-yalitim|T|Önce çatlak ve su kaynağını gidermek, tekrar uygulama masrafını önler.
+cekirdek-yalitim|O|Duvar kesit detayını ve bağlantı elemanlarını onaylı çizimle takip edin.
+cekirdek-yalitim|T|Kapanacak katmanı zamanında kontrol etmek, sökme masrafını önler.
+karo-doseme-plani|O|Başlangıç çizgisi ve derz aksını gösteren planı onaylatın.
+karo-doseme-plani|T|Plan üzerinden sayım yapmak, fire ve fazla siparişi azaltır.
+beton-briket|O|Briket ölçüsü ve dayanımını ürün belgesinden kontrol edip dosyalayın.
+beton-briket|T|Kırık oranını azaltan paletli teslim ve istif, fireyi düşürür.
+kaba-insaat|O|Kat bazında beton, demir ve kalıp metrajını gerçekleşenle karşılaştırın.
+kaba-insaat|T|Kalıp rotasyonu ve kesim planı, süreyi ve fireyi birlikte azaltır.
+ano|O|Ano sınırlarını ve döküm sırasını kroki üzerinde numaralandırın.
+ano|T|Dengeli anolar, kalıp ve ekip boş beklemesini azaltır.
+puantaj|O|Puantajı giriş kayıtlarıyla eşleştirip günlük imzalatın.
+puantaj|T|Günlük kayıt, ay sonunda hatalı mesai ve ödeme tartışmasını önler.
+formen|O|Formenin günlük iş listesini ve ekip sayısını rapora bağlayın.
+formen|T|Sabah malzeme ve proje hazırlığı, ekibin boş beklemesini azaltır.
+baret-renkleri|O|Sahadaki renk düzenini giriş panosunda ve oryantasyonda yazılı gösterin.
+baret-renkleri|T|Renkleri baştan belirlemek, gereksiz yeniden alımı önler.
+frp|O|Güçlendirme hesabını, yüzey hazırlığı ve yapışma deneyini dosyalayın.
+frp|T|Kesit büyütmeden güçlendirme, süre ve kullanım kaybını azaltabilir.
+mekanik-elektrik-tesisat|O|Disiplinlerin modelini birlikte çakışma kontrolünden geçirin.
+mekanik-elektrik-tesisat|T|Çakışmayı projede çözmek, sahada sökme ve yeniden montajı önler.
+onay-dosyasi|O|Onay dosyalarını numara, gönderim ve cevap tarihiyle bir listede izleyin.
+onay-dosyasi|T|Zamanında onay, acil sipariş ve bekleme masrafını azaltır.
+garantili-azami-bedel|O|Tavana dahil kapsamı ve değişiklik usulünü sözleşme ekinde yazın.
+garantili-azami-bedel|T|Tasarruf paylaşım oranını baştan yazmak, iki tarafı da maliyet düşürmeye yöneltir.
+anahtar-teslim|O|Malzeme listesini marka, model ve sınıf düzeyinde sözleşmeye ekleyin.
+anahtar-teslim|T|Net kapsam, sonradan çıkan ek ödeme taleplerini azaltır.
+acik-ihale-usulu|O|İlan, soru ve teklif tarihlerini tek takvimde izleyin.
+acik-ihale-usulu|T|Daha çok geçerli teklif, fiyat rekabetini artırır.
+pazarlik-usulu|O|Gerekçeyi, davet edilenleri ve teklifleri tutanakla dosyalayın.
+pazarlik-usulu|T|Kısa sürede de en az birkaç teklifi karşılaştırmak fiyatı korur.
+sinir-deger|O|Hesabı ilanın yapıldığı tarihteki formül ve katsayıyla kayda alın.
+sinir-deger|T|Açıklama belgelerini baştan hazır tutmak, işi kaybetme riskini azaltır.
+icmal|O|İcmaldeki her satırı ayrıntı sayfasına formülle bağlayın.
+icmal|T|Formül bağlantısı elle aktarma hatasından doğan kaybı önler.
+gecikme-cezasi|O|Gecikmeye yol açan olayları tarih ve yazışmayla günlük kaydedin.
+gecikme-cezasi|T|Süre uzatımı hakkını zamanında yazılı istemek ceza riskini azaltır.
+esasli-tadilat|O|İşten önce ruhsat gerekip gerekmediğini belediyeye yazıyla sorun.
+esasli-tadilat|T|Ruhsatı baştan almak, durdurma ve ceza masrafını önler.
+basit-tadilat|O|Yapılacak işleri ve malzemeyi kısa bir listeyle yazılı hale getirin.
+basit-tadilat|T|İşleri tek seferde planlamak, tekrar söküm ve işçilik masrafını azaltır.
+yuksek-rafli-depo|O|Palet ölçüsü, adet ve çevrim hızını tasarım verisi olarak yazılı onaylatın.
+yuksek-rafli-depo|T|Yüksekliği kullanmak, aynı kapasite için arsa ve zemin maliyetini düşürür.

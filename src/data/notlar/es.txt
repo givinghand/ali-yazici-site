@@ -546,3 +546,83 @@ y:asgari-ucret-2027-insaat-maliyeti|S|Revise los partes de enero con el nuevo sa
 y:muhendis-taban-ucreti-2027|T|No calcule el personal técnico solo por el sueldo. Rehacer un trabajo que se escapó a un equipo corto puede costar más que meses de diferencia.
 y:muhendis-taban-ucreti-2027|O|Presupueste el personal técnico con la cifra del año y las cuotas de empresa; no copie la tabla anterior.
 y:muhendis-taban-ucreti-2027|S|En la entrevista, aclare desde el principio si la cifra es bruta o neta y pídala por escrito.
+basinc-dayanimi|O|Vincule cada probeta con el elemento, la fecha y el albarán.
+basinc-dayanimi|T|Un buen muestreo evita testigos y retrasos por resultados falsos.
+priz-suresi|O|Anote en el albarán las horas de salida y llegada.
+priz-suresi|T|Planificar el vertido evita camiones rechazados.
+beton-kivam-sinifi|O|Pida la consistencia junto con la resistencia.
+beton-kivam-sinifi|T|La consistencia adecuada reduce coqueras y bombeo parado.
+kalkerli-cimento|O|Compruebe el tipo de cemento en la dosificación y el albarán.
+kalkerli-cimento|T|El tipo adecuado al ambiente evita reparaciones tempranas.
+brut-beton|O|Apruebe un plano de paneles y taladros.
+brut-beton|T|Una muestra previa evita tener que revestir un paño fallido.
+kopuk-beton|O|Indique densidad y resistencia en el presupuesto y el pedido.
+kopuk-beton|T|El relleno ligero reduce peso muerto y mano de obra.
+baski-beton|O|Apruebe color, dibujo y juntas sobre muestra.
+baski-beton|T|Juntas y curado correctos evitan rehacer el pavimento.
+puskurtme-beton|O|Registre en un croquis los puntos y espesores.
+puskurtme-beton|T|Controlar el rebote ajusta mejor los pedidos.
+beton-santrali|O|Pida la dosificación aprobada y los tiques de pesada.
+beton-santrali|T|Una planta cercana reduce esperas y juntas frías.
+transmikser|O|Anote llegada, inicio y fin de descarga.
+transmikser|T|Ajustar la frecuencia al vertido reduce esperas cobradas.
+ilave-donati|O|Liste los refuerzos aparte con su marca.
+ilave-donati|T|Incluirlos en el despiece reduce la merma.
+kalip-iskelesi|O|Adjunte cálculo y plano del apeo a la autorización de vertido.
+kalip-iskelesi|T|Planificar los ciclos reduce el alquiler.
+yatik-kiris|O|Apruebe flecha y pasos con el cálculo estructural.
+yatik-kiris|T|Compare la altura ganada con el acero adicional.
+baslik-kirisi|O|Registre cotas de pilotes y esperas antes de encofrar.
+baslik-kirisi|T|Descabezar a cota evita hormigón de reposición.
+fore-kazik|O|Un parte por pilote: profundidad, volumen y horas.
+fore-kazik|T|Comparar volumen teórico y real revela pérdidas.
+kuyu-temel|O|Haga aprobar el fondo de cada pozo.
+kuyu-temel|T|Buenos sondeos limitan la excavación extra.
+temel-oturmasi|O|Controle puntos y fechas de lectura en una tabla.
+temel-oturmasi|T|El estudio del suelo cuesta mucho menos que recalzar.
+palplans|O|Registre orden de hinca, profundidades y vecinos.
+palplans|T|Reutilizar las tablestacas abarata la obra provisional.
+negatif-yalitim|O|Documente origen de humedad, medidas y sistema.
+negatif-yalitim|T|Reparar primero fisuras y origen evita repetir.
+cekirdek-yalitim|O|Siga la sección del muro y los anclajes aprobados.
+cekirdek-yalitim|T|Revisar antes de cerrar evita demoler.
+karo-doseme-plani|O|Apruebe un despiece con línea de arranque.
+karo-doseme-plani|T|Contar sobre plano reduce merma y sobrepedido.
+beton-briket|O|Compruebe medida y resistencia en la ficha.
+beton-briket|T|El suministro paletizado reduce roturas.
+kaba-insaat|O|Compare por planta hormigón, acero y encofrado previstos y reales.
+kaba-insaat|T|Ciclos de encofrado y despiece reducen plazo y merma.
+ano|O|Numere tramos y orden en un croquis.
+ano|T|Tramos equilibrados reducen tiempos muertos.
+puantaj|O|Cruce el parte con los accesos y firme a diario.
+puantaj|T|El registro diario evita disputas de nómina.
+formen|O|Vincule tareas y cuadrilla diarias al parte.
+formen|T|Preparar material y planos por la mañana reduce esperas.
+baret-renkleri|O|Muestre el código de colores en el acceso y la inducción.
+baret-renkleri|T|Un código fijo evita compras repetidas.
+frp|O|Archive cálculo, preparación y ensayos de adherencia.
+frp|T|Reforzar sin recrecer ahorra tiempo y espacio.
+mekanik-elektrik-tesisat|O|Revise interferencias entre especialidades juntas.
+mekanik-elektrik-tesisat|T|Resolverlas en plano evita rehacer en obra.
+onay-dosyasi|O|Controle aprobaciones por número y fechas.
+onay-dosyasi|T|Aprobar a tiempo evita pedidos urgentes.
+garantili-azami-bedel|O|Anexe el alcance del tope y el procedimiento de cambios.
+garantili-azami-bedel|T|Repartir el ahorro motiva a ambas partes.
+anahtar-teslim|O|Adjunte la lista de materiales con marca y clase.
+anahtar-teslim|T|Un alcance claro reduce extras.
+acik-ihale-usulu|O|Siga anuncio, consultas y ofertas en un calendario.
+acik-ihale-usulu|T|Más ofertas válidas, más competencia.
+pazarlik-usulu|O|Archive justificación, invitados y ofertas en acta.
+pazarlik-usulu|T|Comparar varias ofertas protege el precio.
+sinir-deger|O|Guarde el cálculo con la fórmula vigente al anuncio.
+sinir-deger|T|Tener la justificación lista evita perder la adjudicación.
+icmal|O|Vincule cada línea con su detalle por fórmula.
+icmal|T|Las fórmulas evitan errores de transcripción.
+gecikme-cezasi|O|Registre a diario los hechos con fechas y cartas.
+gecikme-cezasi|T|Pedir prórroga a tiempo reduce penalizaciones.
+esasli-tadilat|O|Consulte por escrito si se necesita licencia.
+esasli-tadilat|T|Tener licencia evita paralización y multas.
+basit-tadilat|O|Anote trabajos y materiales en una lista.
+basit-tadilat|T|Planificar todo junto evita repetir demoliciones.
+yuksek-rafli-depo|O|Apruebe medida, número de palés y rendimiento.
+yuksek-rafli-depo|T|Aprovechar la altura reduce suelo y solera.

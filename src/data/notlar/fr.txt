@@ -546,3 +546,83 @@ y:asgari-ucret-2027-insaat-maliyeti|S|Vérifiez les pointages de janvier au nouv
 y:muhendis-taban-ucreti-2027|T|Ne chiffrez pas le personnel technique au seul salaire. Une reprise qui échappe à une équipe trop réduite peut coûter plus que des mois d’écart.
 y:muhendis-taban-ucreti-2027|O|Chiffrez le personnel technique avec les valeurs de l’année, charges patronales comprises ; ne recopiez pas l’an passé.
 y:muhendis-taban-ucreti-2027|S|En entretien, précisez dès le départ brut ou net et obtenez-le par écrit.
+basinc-dayanimi|O|Reliez chaque éprouvette au lieu de coulage, à la date et au bon de livraison.
+basinc-dayanimi|T|Des éprouvettes bien conservées évitent carottages et retards.
+priz-suresi|O|Faites noter les heures de départ et d’arrivée sur le bon.
+priz-suresi|T|Planifier le coulage évite les toupies refusées.
+beton-kivam-sinifi|O|Commandez la classe de consistance avec la résistance.
+beton-kivam-sinifi|T|La bonne consistance réduit les reprises et l’attente de la pompe.
+kalkerli-cimento|O|Vérifiez le type de ciment sur la formule et le bon.
+kalkerli-cimento|T|Un type adapté à l’exposition évite des réparations précoces.
+brut-beton|O|Faites valider le calepinage des panneaux et des trous.
+brut-beton|T|Un témoin limite le risque de devoir habiller une surface ratée.
+kopuk-beton|O|Indiquez densité et résistance au devis et à la commande.
+kopuk-beton|T|Un remblai léger réduit charge permanente et main-d’œuvre.
+baski-beton|O|Validez couleur, motif et joints sur échantillon.
+baski-beton|T|De bons joints et une cure évitent de refaire la surface.
+puskurtme-beton|O|Notez sur croquis les points et mesures d’épaisseur.
+puskurtme-beton|T|Suivre le rebond rend les commandes plus justes.
+beton-santrali|O|Demandez la formule validée et les bons de pesée.
+beton-santrali|T|Une centrale proche limite attentes et reprises de bétonnage.
+transmikser|O|Notez arrivée, début et fin de déchargement.
+transmikser|T|Caler les rotations sur le coulage réduit les attentes facturées.
+ilave-donati|O|Listez les renforts à part avec leur repère.
+ilave-donati|T|Les intégrer au plan de coupe réduit les chutes.
+kalip-iskelesi|O|Joignez calcul et plan d’étaiement à l’autorisation de coulage.
+kalip-iskelesi|T|Planifier les rotations réduit le matériel loué.
+yatik-kiris|O|Faites valider flèche et réservations avec l’étude.
+yatik-kiris|T|Comparez la hauteur gagnée à l’acier supplémentaire.
+baslik-kirisi|O|Relevez cotes des pieux et attentes avant coffrage.
+baslik-kirisi|T|Un recépage juste évite le béton de reprise.
+fore-kazik|O|Une fiche par pieu : profondeur, volume, heures.
+fore-kazik|T|Comparer volumes théorique et coulé révèle les pertes.
+kuyu-temel|O|Faites réceptionner le fond de chaque puits.
+kuyu-temel|T|De bons sondages limitent les terrassements en plus.
+temel-oturmasi|O|Suivez repères et dates de mesure dans un tableau.
+temel-oturmasi|T|Une étude de sol coûte bien moins qu’une reprise.
+palplans|O|Notez ordre de battage, fiches et suivi des voisins.
+palplans|T|La réutilisation des palplanches réduit le coût.
+negatif-yalitim|O|Documentez source d’humidité, mesures et système.
+negatif-yalitim|T|Traiter d’abord fissures et source évite de recommencer.
+cekirdek-yalitim|O|Suivez la coupe de mur et les attaches validées.
+cekirdek-yalitim|T|Contrôler avant fermeture évite de démonter.
+karo-doseme-plani|O|Validez un calepinage avec ligne de départ.
+karo-doseme-plani|T|Compter sur plan réduit chutes et surcommande.
+beton-briket|O|Vérifiez format et résistance sur la fiche.
+beton-briket|T|La livraison palettisée réduit la casse.
+kaba-insaat|O|Comparez prévu et réel par niveau : béton, acier, coffrage.
+kaba-insaat|T|Rotations et plan de coupe réduisent délai et chutes.
+ano|O|Numérotez les plots et l’ordre sur un croquis.
+ano|T|Des plots équilibrés limitent les temps morts.
+puantaj|O|Croisez le pointage avec les accès et signez chaque jour.
+puantaj|T|Le relevé quotidien évite les litiges de paie.
+formen|O|Reliez les tâches et effectifs du jour au rapport.
+formen|T|Préparer matériaux et plans le matin limite l’attente.
+baret-renkleri|O|Affichez le code couleur à l’entrée et à l’accueil.
+baret-renkleri|T|Un code fixé évite les achats en double.
+frp|O|Archivez calcul, préparation et essais d’adhérence.
+frp|T|Renforcer sans épaissir gagne du temps et de la place.
+mekanik-elektrik-tesisat|O|Faites une synthèse des lots pour détecter les conflits.
+mekanik-elektrik-tesisat|T|Résoudre sur plan évite les reprises.
+onay-dosyasi|O|Suivez les visas par numéro et dates.
+onay-dosyasi|T|Des visas à temps évitent les urgences.
+garantili-azami-bedel|O|Annexez le périmètre plafonné et la procédure de modification.
+garantili-azami-bedel|T|Un partage des économies incite à réduire les coûts.
+anahtar-teslim|O|Joignez la liste des matériaux avec marques et classes.
+anahtar-teslim|T|Un périmètre clair limite les suppléments.
+acik-ihale-usulu|O|Suivez avis, questions et remise dans un calendrier.
+acik-ihale-usulu|T|Plus d’offres valables, plus de concurrence.
+pazarlik-usulu|O|Consignez motif, invités et offres au procès-verbal.
+pazarlik-usulu|T|Comparer plusieurs offres protège le prix.
+sinir-deger|O|Archivez le calcul avec la formule en vigueur à l’avis.
+sinir-deger|T|Des justificatifs prêts limitent le risque de rejet.
+icmal|O|Liez chaque ligne au détail par formule.
+icmal|T|Les formules évitent les erreurs de recopie.
+gecikme-cezasi|O|Consignez les aléas avec dates et courriers.
+gecikme-cezasi|T|Demander à temps une prolongation limite les pénalités.
+esasli-tadilat|O|Demandez par écrit si un permis est requis.
+esasli-tadilat|T|Obtenir le permis d’abord évite arrêt et amende.
+basit-tadilat|O|Listez par écrit travaux et matériaux.
+basit-tadilat|T|Tout planifier d’un coup évite de redémonter.
+yuksek-rafli-depo|O|Validez format, nombre de palettes et débit.
+yuksek-rafli-depo|T|La hauteur réduit le coût du terrain et du dallage.

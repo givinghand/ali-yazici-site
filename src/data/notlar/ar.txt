@@ -632,3 +632,6 @@ y:muteahhitlik-yetki-belgesi-2027|S|قبل التعاقد مع مقاول باط
 y:izmir-kentsel-donusum-destegi-2027|T|ضعوا المشروع من البداية ضمن حد 1.5 ضعف. تجاوزه يُضيع الدعم ويكلف إعادة التصميم.
 y:izmir-kentsel-donusum-destegi-2027|O|دفعات المنحة تتبع تقدم العمل؛ خططوا للسيولة قبل الدفعة الأولى.
 y:izmir-kentsel-donusum-destegi-2027|S|وثّقوا عدد الوحدات الحالية ومساحتها قبل الهدم.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|T|عند طلب عرض هدم اطلب الطريقة والترتيب كتابةً، فالنظر إلى السعر وحده قد يحملك كلفة الضرر والتوقف.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|H|إضعاف الأسفل وترك المبنى يسقط يبدو أسرع، لكنه قد ينقلب في الاتجاه الخطأ.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|S|قبل الهدم بجانب طريق قس منطقة الأمان، فإن وصلت مسافة السقوط إليه فاطلب تدابير مرورية.

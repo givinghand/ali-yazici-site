@@ -632,3 +632,6 @@ y:muteahhitlik-yetki-belgesi-2027|S|Before signing with a subcontractor or partn
 y:izmir-kentsel-donusum-destegi-2027|T|Set up the project around the 1.5 times limit from the start. Exceeding it loses the support, and redrawing costs both time and money.
 y:izmir-kentsel-donusum-destegi-2027|O|Grant instalments follow site progress; plan cash flow for spending before the first one arrives.
 y:izmir-kentsel-donusum-destegi-2027|S|Document the existing number and area of units before demolition; the 1.5 times check rests on it.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|T|When asking for a demolition quote, have the method and sequence written down; looking only at the total can leave damage and stoppage costs with you.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|H|Weakening the lower floor and letting the building come down looks faster. The structure can tip the wrong way.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|S|Before demolishing beside a road, measure the safety zone; if the fall distance reaches the road, ask for traffic measures.

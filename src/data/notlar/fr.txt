@@ -632,3 +632,6 @@ y:muteahhitlik-yetki-belgesi-2027|S|Avant de signer avec un sous-traitant, véri
 y:izmir-kentsel-donusum-destegi-2027|T|Concevez le projet dès le départ sous la limite de 1,5 fois. La dépasser fait perdre l’aide et oblige à redessiner.
 y:izmir-kentsel-donusum-destegi-2027|O|Les tranches suivent l’avancement ; prévoyez la trésorerie avant la première.
 y:izmir-kentsel-donusum-destegi-2027|S|Avant démolition, documentez le nombre et la surface des lots existants.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|T|Pour un devis de démolition, faites écrire la méthode et l’ordre ; ne regarder que le prix peut vous laisser les dégâts et les arrêts.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|H|Affaiblir le bas pour faire tomber l’immeuble paraît plus rapide. Il peut basculer du mauvais côté.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|S|Avant de démolir près d’une route, mesurez la zone de sécurité ; si la chute l’atteint, demandez des mesures de circulation.

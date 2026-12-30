@@ -632,3 +632,6 @@ y:muteahhitlik-yetki-belgesi-2027|S|Vor Vertragsschluss mit Nachunternehmern Liz
 y:izmir-kentsel-donusum-destegi-2027|T|Das Projekt von Anfang an auf die 1,5-fache Grenze auslegen. Wer sie überschreitet, verliert die Förderung und zahlt für Umplanung.
 y:izmir-kentsel-donusum-destegi-2027|O|Die Zuschussraten folgen dem Baufortschritt; Liquidität für die Zeit vor der ersten Rate planen.
 y:izmir-kentsel-donusum-destegi-2027|S|Vor dem Abriss Zahl und Fläche der Bestandseinheiten dokumentieren; darauf beruht die 1,5-fache Grenze.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|T|Beim Abrissangebot Verfahren und Reihenfolge schriftlich verlangen; wer nur auf den Preis schaut, trägt Schäden und Stillstand oft selbst.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|H|Unten zu schwächen und das Haus fallen zu lassen wirkt schneller. Es kann in die falsche Richtung kippen.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|S|Vor dem Abriss an der Straße die Sicherheitszone messen; reicht die Fallweite bis zur Fahrbahn, Verkehrsmaßnahmen verlangen.

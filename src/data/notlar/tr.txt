@@ -632,3 +632,6 @@ y:muteahhitlik-yetki-belgesi-2027|S|Taşeron ya da ortak seçerken yetki belgesi
 y:izmir-kentsel-donusum-destegi-2027|T|Projeyi 1,5 kat sınırına göre baştan kurun. Sınırı aşan bir proje desteği kaybettirir ve yeniden çizim hem zaman hem para harcatır.
 y:izmir-kentsel-donusum-destegi-2027|O|Hibe taksitleri yapım ilerledikçe ödenir; nakit akışını ilk taksit gelmeden önceki harcamaya göre kurun.
 y:izmir-kentsel-donusum-destegi-2027|S|Yıkımdan önce mevcut bağımsız bölüm sayısını ve alanını belgeleyin; 1,5 kat hesabı bu rakama dayanır.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|T|Yıkım teklifi alırken yöntemi ve sırayı yazdırın; yalnız toplam fiyata bakmak, hasar ve durma maliyetini sizin üstünüze bırakabilir.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|H|Alt katı zayıflatıp binanın kendiliğinden inmesini beklemek süreyi kısaltır gibi görünür. Yapı istenmeyen yöne devrilebilir.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|S|Yola bakan yıkımda işe başlamadan güvenlik alanını ölçün; devrilme mesafesi yola ulaşıyorsa trafik tedbiri isteyin.

@@ -8512,6 +8512,42 @@
      }
     }
    ]
+  },
+  {
+   "slug": "bina-yikiminda-yonetmelik-sarti-esenyurt",
+   "en": "esenyurt-demolition-collapse-regulation",
+   "yer": "santiye/yonetim",
+   "tarih": "2026-12-30",
+   "resim": [
+    {
+     "f": "bina-yikiminda-yonetmelik-sarti-esenyurt-1",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "Yıkım sırası: Doğru: kat kat yukarıdan, Yanlış: alttan zayıflatma, 1. kat önce",
+      "en": "Demolition sequence: Right: floor by floor from top, Wrong: weakening from below, Floor 1 first",
+      "de": "Abrissreihenfolge: Richtig: von oben je Geschoss, Falsch: unten geschwächt, Unten zuerst",
+      "fr": "Ordre de démolition: Bon : étage par étage, Faux : affaibli par le bas, Le bas d’abord",
+      "es": "Orden de demolición: Bien: planta por planta, Mal: debilitar abajo, Abajo primero",
+      "ar": "ترتيب الهدم: صحيح: طابقاً طابقاً من أعلى, خطأ: إضعاف من أسفل, الأسفل أولاً",
+      "ru": "Порядок сноса: Верно: этаж за этажом, Неверно: ослабление снизу, Низ первым"
+     }
+    },
+    {
+     "f": "bina-yikiminda-yonetmelik-sarti-esenyurt-2",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "Yıkımda yükseklik sınırları: Fenni mesul: bugün 21,50 m, Fenni mesul: 2027’de 18,50 m, 11 kat: yaklaşık 33 m",
+      "en": "Height limits in demolition: Supervisor: 21.50 m today, Supervisor: 18.50 m in 2027, 11 storeys: about 33 m",
+      "de": "Höhengrenzen beim Abriss: Aufsicht heute: 21,50 m, Aufsicht 2027: 18,50 m, 11 Geschosse: etwa 33 m",
+      "fr": "Seuils de hauteur: Responsable : 21,50 m, En 2027 : 18,50 m, 11 étages : environ 33 m",
+      "es": "Límites de altura: Responsable: 21,50 m, En 2027: 18,50 m, 11 plantas: unos 33 m",
+      "ar": "حدود الارتفاع في الهدم: المسؤول الفني اليوم: 21.50 م, في 2027: 18.50 م, 11 طابقاً: نحو 33 م",
+      "ru": "Пороги высоты при сносе: Руководитель: 21,50 м, С 2027 года: 18,50 м, 11 этажей: около 33 м"
+     }
+    }
+   ]
   }
  ]
 }

@@ -632,3 +632,6 @@ y:muteahhitlik-yetki-belgesi-2027|S|Antes de firmar con un subcontratista, compr
 y:izmir-kentsel-donusum-destegi-2027|T|Plantee el proyecto desde el inicio dentro del límite de 1,5 veces. Superarlo hace perder la ayuda y obliga a redibujar.
 y:izmir-kentsel-donusum-destegi-2027|O|Los pagos siguen el avance de obra; prevea la caja antes del primero.
 y:izmir-kentsel-donusum-destegi-2027|S|Antes de demoler, documente número y superficie de las unidades actuales.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|T|Al pedir presupuesto de demolición, exija por escrito método y orden; mirar solo el precio puede dejarle los daños y las paradas.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|H|Debilitar abajo y dejar caer el edificio parece más rápido. Puede volcar hacia donde no debe.
+y:bina-yikiminda-yonetmelik-sarti-esenyurt|S|Antes de demoler junto a una vía, mida la zona de seguridad; si la caída la alcanza, pida medidas de tráfico.

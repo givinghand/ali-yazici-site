@@ -1,0 +1,858 @@
+@asansor-tescili
+tr
+U Asansör kullanılmadan önce yetkili kuruluşça kontrol edilir ve belediye ya da ilgili idareye tescil ettirilir. Uygunluk belgeleri ve bakım sözleşmesi istenir. Tescil edilen asansör sonra periyodik olarak denetlenir.
+N Uygunluk beyanı ve teknik dosyayı toplayın.
+N Bakım firmasıyla sözleşme yapın.
+N Başvuru ve kontrol randevusunu iş programına koyun.
+H Asansörü teslime bırakıp iskânı geciktirmek.
+O Asansör evraklarını iskân dosyasında ayrı klasörde toplayın.
+T Erken başvuru, iskân gecikmesinden doğan finansman giderini önler.
+Q Kim bakımdan sorumlu? | Bina yönetimi ve sözleşmeli bakım firması.
+Q Etiket ne gösterir? | Son kontrolün sonucunu renkle belirtir.
+S Araç muayenesi gibi: kayıtsız ve denetimsiz kullanılmaz.
+en
+U Before use a lift is inspected by an authorised body and registered with the authority, with conformity papers and a maintenance contract, then checked periodically.
+N Collect declaration and technical file.
+N Sign a maintenance contract.
+N Put inspection in the programme.
+H Leaving the lift to the end and delaying occupancy.
+O Keep a lift folder in the permit file.
+T Early application avoids financing cost of delay.
+Q Who maintains it? | Management with the contracted firm.
+Q What does the label show? | The latest inspection result by colour.
+S Like a car test: no use without it.
+de
+U Vor Nutzung wird der Aufzug geprüft und bei der Behörde registriert, mit Konformität und Wartungsvertrag, danach wiederkehrend.
+N Unterlagen sammeln.
+N Wartungsvertrag.
+N Termin einplanen.
+H Bis zuletzt warten.
+O Eigener Ordner.
+T Früh beantragen spart Zinsen.
+Q Wer wartet? | Verwaltung mit Fachfirma.
+Q Plakette? | Prüfergebnis.
+S Wie die Hauptuntersuchung.
+fr
+U L’ascenseur est contrôlé et enregistré avant usage, avec déclaration de conformité et contrat d’entretien, puis vérifié périodiquement.
+N Réunissez le dossier.
+N Contrat d’entretien.
+N Planifiez le contrôle.
+H Le traiter en dernier.
+O Classeur dédié.
+T Déposer tôt évite des frais de retard.
+Q Entretien ? | Syndic et société.
+Q Étiquette ? | Résultat du contrôle.
+S Comme le contrôle technique.
+es
+U El ascensor se inspecciona y registra antes de usarse, con conformidad y contrato de mantenimiento, y luego periódicamente.
+N Reúna expediente.
+N Contrate mantenimiento.
+N Programe inspección.
+H Dejarlo al final.
+O Carpeta propia.
+T Pedir pronto evita costes.
+Q ¿Quién mantiene? | La comunidad y la empresa.
+Q ¿Etiqueta? | Resultado de la revisión.
+S Como la ITV.
+ar
+U يُفحص المصعد ويسجل قبل الاستعمال مع شهادات المطابقة وعقد الصيانة، ثم يُفحص دوريًا.
+N اجمع الملف الفني.
+N وقّع عقد صيانة.
+N أدرج موعد الفحص في البرنامج.
+H تأجيله للنهاية.
+O خصص له ملفًا.
+T التقديم المبكر يمنع كلفة التأخير.
+Q من يصونه؟ | الإدارة وشركة متعاقدة.
+Q ما الملصق؟ | نتيجة آخر فحص.
+S مثل فحص السيارة.
+ru
+U Лифт до эксплуатации проверяют и регистрируют, нужны декларация и договор на обслуживание; затем периодические проверки.
+N Соберите документацию.
+N Заключите договор.
+N Запланируйте проверку.
+H Оставить на конец.
+O Отдельная папка.
+T Ранняя подача без затрат на простой.
+Q Кто обслуживает? | Управляющая и подрядчик.
+Q Наклейка? | Итог проверки.
+S Как техосмотр.
+@ilisiksizlik-belgesi
+tr
+U İlişiksizlik belgesi, bir inşaat için bildirilen işçiliğin yeterli olduğunu ve prim borcu bulunmadığını SGK’nın onayladığı belgedir. İskân aşamasında istenir. Eksik bildirim prim tahakkukuna yol açar.
+N Sigorta girişlerini işe başlamadan yapın.
+N Puantaj ve bordroları her ay eşleştirin.
+N İş bitiminde SGK’ya başvurun.
+H Kayıtsız işçi çalıştırmak ya da bordroyu sonradan uydurmak.
+O Asgari işçilik hesabını iş boyunca takip tablosunda tutun.
+T Düzenli bildirim, ceza ve toplu prim sürprizini önler.
+Q Neden eksik çıkar? | Bildirilen işçilik asgari hesabın altında kalırsa.
+Q Taşeronlar dahil mi? | Evet, iş yerine bildirilen işçilik hesaba katılır.
+S Kira borcu yoktur yazısı gibi: kapanış için temiz hesap.
+en
+U A clearance certificate from social security confirms declared labour is sufficient and no premiums are owed; needed for occupancy. Shortfalls lead to assessments.
+N Register workers before starting.
+N Reconcile timesheets and payroll monthly.
+N Apply at completion.
+H Unregistered work or back filled payroll.
+O Track minimum labour throughout.
+T Regular filing avoids penalties and lump sums.
+Q Why a shortfall? | Declared labour below the minimum estimate.
+Q Subcontractors included? | Yes, their declared labour counts.
+S Like a no-debt letter before closing.
+de
+U Die Unbedenklichkeitsbescheinigung der Sozialversicherung bestätigt ausreichende Meldungen und keine Rückstände; für den Bezug nötig.
+N Vor Beginn anmelden.
+N Monatlich abgleichen.
+N Bei Abschluss beantragen.
+H Schwarzarbeit.
+O Mindestlohnsumme verfolgen.
+T Spart Strafen.
+Q Fehlbetrag? | Gemeldete Arbeit zu niedrig.
+Q Nachunternehmer? | Zählen mit.
+S Wie eine Schuldenfreiheit.
+fr
+U L’attestation de la sécurité sociale confirme des déclarations suffisantes et l’absence de dettes ; requise à la réception.
+N Déclarez avant de commencer.
+N Rapprochez chaque mois.
+N Demandez à la fin.
+H Travail non déclaré.
+O Suivez la main-d’œuvre minimale.
+T Évite pénalités.
+Q Écart ? | Déclaré insuffisant.
+Q Sous-traitants ? | Comptés.
+S Comme un quitus.
+es
+U El certificado de la seguridad social confirma cotizaciones suficientes y sin deudas; se pide al final.
+N Dé altas antes.
+N Concilie cada mes.
+N Solicite al terminar.
+H Trabajo no declarado.
+O Controle mano de obra mínima.
+T Evita multas.
+Q ¿Por qué falta? | Declarado por debajo.
+Q ¿Subcontratas? | Cuentan.
+S Como un finiquito.
+ar
+U شهادة براءة الذمة من الضمان تؤكد كفاية العمالة المصرحة وعدم وجود أقساط متأخرة، وتلزم للإشغال.
+N سجّل العمال قبل البدء.
+N طابق الدوام والرواتب شهريًا.
+N قدّم الطلب عند الانتهاء.
+H تشغيل عمالة غير مسجلة.
+O تابع الحد الأدنى للعمالة.
+T التصريح المنتظم يمنع الغرامات.
+Q لماذا النقص؟ | المصرح دون الحد الأدنى.
+Q وعمال الباطن؟ | يُحتسبون.
+S مثل خطاب خلو الطرف.
+ru
+U Справка соцстраха подтверждает достаточность заявленного труда и отсутствие долгов; нужна при вводе.
+N Регистрируйте до начала.
+N Сверяйте ежемесячно.
+N Подайте по окончании.
+H Незарегистрированный труд.
+O Следите за минимумом.
+T Без штрафов и доначислений.
+Q Почему не хватает? | Заявлено меньше нормы.
+Q Субподрядчики? | Учитываются.
+S Как справка об отсутствии долгов.
+@riskli-yapi
+tr
+U Riskli yapı tespiti, lisanslı kurum ya da kuruluşlarca incelemeyle yapılır. Rapor onaylanınca tapuya işlenir ve dönüşüm süreci başlar. Maliklerin yasal süre içinde itiraz hakkı vardır.
+N Tespit için lisanslı kuruluşa başvurun.
+N Raporu ve tebligat tarihini takip edin.
+N Malik toplantısı ve karar oranlarını güncel mevzuattan teyit edin.
+H İtiraz süresini kaçırmak.
+O Tebligat ve başvuru tarihlerini takvime bağlayın.
+T Zamanında süreç yönetimi, geçici konut ve gecikme giderini kontrol eder.
+Q Kim isteyebilir? | Malik ya da yetkili idare.
+Q Hemen yıkılır mı? | Sürecin süreleri ve itirazı tamamlanmadan olmaz.
+S Sağlık taraması gibi: önce tanı, sonra tedavi.
+en
+U Risk assessment is done by licensed bodies; once approved it is noted in the register and renewal starts. Owners may object within legal time.
+N Apply to a licensed body.
+N Track the report and notice date.
+N Confirm voting rules in current law.
+H Missing the objection period.
+O Calendar notices and filings.
+T Managing timing limits temporary housing cost.
+Q Who may request? | Owner or authority.
+Q Demolished at once? | Not before the process runs.
+S Like a health check: diagnose first.
+de
+U Die Risikofeststellung erfolgt durch lizenzierte Stellen, wird eingetragen; Eigentümer können fristgerecht widersprechen.
+N Lizenzierte Stelle beauftragen.
+N Bericht und Zustellung verfolgen.
+N Mehrheiten prüfen.
+H Frist versäumen.
+O Termine führen.
+T Gutes Timing spart Kosten.
+Q Wer beantragt? | Eigentümer oder Behörde.
+Q Sofort Abriss? | Nein.
+S Wie eine Untersuchung.
+fr
+U L’évaluation de risque est faite par des organismes agréés, puis inscrite ; recours possible dans le délai.
+N Saisissez un organisme agréé.
+N Suivez rapport et notification.
+N Vérifiez les majorités.
+H Rater le délai.
+O Agenda des dates.
+T Bon calendrier, moins de relogement.
+Q Qui demande ? | Propriétaire ou autorité.
+Q Démolition immédiate ? | Non.
+S Comme un diagnostic.
+es
+U La declaración de riesgo la hacen entidades autorizadas y se anota; se puede recurrir en plazo.
+N Acuda a entidad autorizada.
+N Siga informe y notificación.
+N Confirme mayorías.
+H Perder el plazo.
+O Calendario de fechas.
+T Buen ritmo ahorra alquiler.
+Q ¿Quién pide? | Dueño o administración.
+Q ¿Derribo ya? | No.
+S Como un diagnóstico.
+ar
+U تحديد خطورة المبنى تجريه جهات مرخصة، وبعد اعتماده يسجل ويبدأ التجديد، وللملاك حق الاعتراض ضمن المدة.
+N قدّم لجهة مرخصة.
+N تابع التقرير وتاريخ التبليغ.
+N أكد نسب القرار من القانون الحالي.
+H تفويت مدة الاعتراض.
+O أدرج التواريخ في تقويم.
+T حسن التوقيت يقلل كلفة السكن المؤقت.
+Q من يطلبه؟ | المالك أو الإدارة.
+Q هل يهدم فورًا؟ | لا.
+S مثل الفحص الطبي.
+ru
+U Признание здания опасным делают лицензированные организации; после утверждения вносится в реестр, можно обжаловать в срок.
+N Обратитесь в лицензированную организацию.
+N Следите за отчётом и уведомлением.
+N Уточните кворум по закону.
+H Пропустить срок.
+O Календарь дат.
+T Сроки под контролем — меньше расходов.
+Q Кто подаёт? | Собственник или власти.
+Q Сразу снос? | Нет.
+S Как медосмотр.
+@dograma
+tr
+U Doğrama, kapı ve pencerenin çerçevesi ile kanatlarını kapsar. PVC, ahşap ve alüminyum yaygındır. Isı ve ses yalıtımı profil ve cam birlikte belirler. Montajda çevre yalıtımı su sızmasını önler.
+N Ölçüyü kaba boşluktan üç noktadan alın.
+N Kasayı terazide ve şakülde sabitleyin.
+N Kasa-duvar arasını köpük ve bant ile yalıtın.
+H Mimari ölçüden sipariş vermek. Boşluk uymaz.
+O Doğrama listesini cam tipi ve açılım yönüyle hazırlayın.
+T Doğru ölçü ve tip tekrarı fire ve yeniden imalat giderini azaltır.
+Q En iyi malzeme? | İklim, bütçe ve bakım isteğine göre değişir.
+Q Kör kasa ne? | Sıva öncesi takılan alt çerçevedir.
+S Gözlük çerçevesi gibi: camı tutar ve açıklığa oturur.
+en
+U Joinery is the frame and sashes of doors and windows, in PVC, timber or aluminium. Thermal and sound performance comes from profile and glass together; sealing prevents leaks.
+N Measure openings at three points.
+N Set frames level and plumb.
+N Seal with foam and tapes.
+H Ordering from drawing sizes.
+O Schedule with glass type and handing.
+T Accurate sizes and repeats cut waste.
+Q Best material? | Depends on climate and budget.
+Q What is a subframe? | A frame fixed before plaster.
+S Like spectacle frames holding the lens.
+de
+U Die Türen und Fenster mit Rahmen und Flügeln aus PVC, Holz, Alu; Dämmung aus Profil und Glas, Abdichtung umlaufend.
+N Öffnungen dreifach messen.
+N Lotrecht setzen.
+N Fuge abdichten.
+H Nach Plan bestellen.
+O Liste mit Verglasung.
+T Genaue Maße sparen.
+Q Bestes Material? | Je nach Klima.
+Q Blindrahmen? | Vor dem Putz.
+S Wie eine Brillenfassung.
+fr
+U La menuiserie comprend dormants et ouvrants en PVC, bois ou alu ; isolation par profil et vitrage, étanchéité en pourtour.
+N Mesurez en trois points.
+N Posez d’aplomb.
+N Calfeutrez.
+H Commander au plan.
+O Nomenclature avec vitrage.
+T Cotes justes, moins de rebuts.
+Q Meilleur ? | Selon climat.
+Q Précadre ? | Posé avant enduit.
+S Comme une monture.
+es
+U La carpintería son marcos y hojas en PVC, madera o aluminio; aislamiento por perfil y vidrio, sellado perimetral.
+N Mida en tres puntos.
+N Aplome el marco.
+N Selle.
+H Pedir por plano.
+O Cuadro con vidrio.
+T Medidas exactas ahorran.
+Q ¿Mejor? | Según clima.
+Q ¿Premarco? | Antes del yeso.
+S Como la montura de gafas.
+ar
+U النجارة هي إطارات وضلف الأبواب والنوافذ من PVC أو خشب أو ألمنيوم، وعزلها من المقطع والزجاج معًا مع إحكام المحيط.
+N قِس الفتحة من ثلاث نقاط.
+N ثبّت مستويًا ورأسيًا.
+N أحكم الفاصل.
+H الطلب من مقاس المخطط.
+O جدول بنوع الزجاج.
+T المقاس الدقيق يقلل الهالك.
+Q أفضل مادة؟ | حسب المناخ.
+Q الحلق الأعمى؟ | يثبت قبل اللياسة.
+S مثل إطار النظارة.
+ru
+U Окна и двери: рамы и створки из ПВХ, дерева, алюминия; теплоизоляция профилем и стеклом, герметизация по контуру.
+N Замерьте в трёх точках.
+N Ставьте ровно.
+N Герметизируйте.
+H Заказ по чертежу.
+O Ведомость со стеклом.
+T Точные размеры экономят.
+Q Лучший материал? | По климату.
+Q Черновая рама? | До штукатурки.
+S Как оправа очков.
+@kullanim-degisikligi
+tr
+U Kullanım değişikliği, ruhsatta belirtilen işlevin farklı bir işleve dönüştürülmesidir. Yük, yangın, otopark ve erişim koşulları yeni kullanıma göre aranır. Ruhsat eki proje ve çoğu durumda malik onayı gerekir.
+N Yeni kullanım için imar ve yönetim planı koşullarını öğrenin.
+N Statik ve yangın durumunu inceletin.
+N Proje hazırlatıp ruhsat başvurusu yapın.
+H Onay almadan tadilata ve kullanıma başlamak.
+O Eski ve yeni yük değerlerini karşılaştırmalı tabloyla verin.
+T Uygunluk ön incelemesi boşa tadilat masrafını önler.
+Q Konut iş yeri olur mu? | Plan ve malik onayına bağlıdır.
+Q Sadece tabela yeter mi? | Hayır; resmi işlem gerekir.
+S Evi klinik yapmadan önce kapı ve yangın koşullarını sormak gibi.
+en
+U Change of use turns the permitted function into another; load, fire, parking and access rules follow the new use. Drawings and often owners’ consent are needed.
+N Learn zoning and management terms.
+N Check structure and fire.
+N Submit drawings for permit.
+H Starting works and use without approval.
+O Compare old and new loads in a table.
+T A pre check saves wasted fit out.
+Q Home to office? | Subject to plan and consent.
+Q Is a sign enough? | No.
+S Ask about fire exits before opening a clinic.
+de
+U Die Nutzungsänderung wandelt den genehmigten Zweck; Last, Brand, Stellplätze gelten neu; Pläne und oft Zustimmung.
+N Baurecht klären.
+N Statik und Brand prüfen.
+N Antrag stellen.
+H Ohne Genehmigung beginnen.
+O Lastvergleich.
+T Vorprüfung spart.
+Q Wohnung zu Büro? | Je nach Plan.
+Q Schild genügt? | Nein.
+S Wie vor Praxisgründung prüfen.
+fr
+U Le changement d’usage modifie la destination ; charges, incendie, stationnement s’appliquent ; plans et souvent accord.
+N Renseignez-vous.
+N Vérifiez structure et incendie.
+N Déposez le dossier.
+H Commencer sans accord.
+O Tableau comparatif des charges.
+T Étude préalable économise.
+Q Logement en bureau ? | Selon plan.
+Q Enseigne suffit ? | Non.
+S Comme vérifier avant d’ouvrir un cabinet.
+es
+U El cambio de uso transforma la función autorizada; cargas, incendio y aparcamiento se exigen; planos y a menudo consentimiento.
+N Consulte normas.
+N Revise estructura y fuego.
+N Solicite licencia.
+H Empezar sin permiso.
+O Compare cargas.
+T Estudio previo ahorra.
+Q ¿Vivienda a local? | Según plan.
+Q ¿Basta un letrero? | No.
+S Como revisar antes de abrir consulta.
+ar
+U تغيير الاستعمال تحويل الوظيفة المرخصة لأخرى، فتُطبق شروط الأحمال والحريق والمواقف، ويلزم مشروع وغالبًا موافقة الملاك.
+N اعرف شروط التنظيم والإدارة.
+N افحص الإنشاء والحريق.
+N قدّم للرخصة.
+H البدء دون موافقة.
+O قارن الأحمال بجدول.
+T الدراسة المسبقة توفر.
+Q سكن إلى مكتب؟ | حسب المخطط والموافقة.
+Q هل تكفي اللافتة؟ | لا.
+S مثل فحص المكان قبل فتح عيادة.
+ru
+U Смена назначения меняет разрешённую функцию; действуют новые требования по нагрузкам, пожару, парковке; нужен проект и часто согласие.
+N Узнайте правила.
+N Проверьте конструкции и пожар.
+N Подайте на разрешение.
+H Начать без согласования.
+O Сравните нагрузки.
+T Предпроверка экономит.
+Q Квартира в офис? | По плану.
+Q Вывески хватит? | Нет.
+S Как проверить перед открытием клиники.
+@moloz
+tr
+U Moloz, inşaat ve yıkımdan çıkan katı atıktır. Ayrıştırılınca bir kısmı geri kazanılabilir. Rastgele dökmek yasaktır; taşıma ve döküm belediyenin izinli sahalarına yapılır.
+N Metal, ahşap ve beton atığını ayırın.
+N Konteyneri kaydıyla doldurun.
+N Döküm sahasından fiş alın.
+H Moloz çuvalını boş arsaya bırakmak.
+O Atık miktarını ve döküm fişlerini kayıtta tutun.
+T Ayrıştırma hurda geliri getirir ve döküm ücretini azaltır.
+Q Asbestli parça? | Özel yöntemle ve yetkili ekiple sökülür.
+Q Dolguya kullanılır mı? | Yalnız uygun ve izinli malzeme ise.
+S Mutfak çöpünü ayırmak gibi: karışınca hem pahalı hem işe yaramaz.
+en
+U Rubble is solid waste from building and demolition; sorting recovers part of it. Dumping is illegal; it goes to licensed sites.
+N Separate metal, wood and concrete.
+N Fill containers with records.
+N Get disposal tickets.
+H Leaving bags on empty plots.
+O Keep quantities and tickets.
+T Sorting earns scrap money and cuts fees.
+Q Asbestos? | Removed by licensed teams.
+Q Use as fill? | Only if suitable and permitted.
+S Like sorting kitchen waste.
+de
+U Bauschutt entsteht bei Bau und Abbruch; Trennung ermöglicht Verwertung; Entsorgung nur auf genehmigten Anlagen.
+N Metall, Holz, Beton trennen.
+N Container dokumentieren.
+N Wiegescheine.
+H Wild abladen.
+O Mengen ablegen.
+T Trennen spart Gebühren.
+Q Asbest? | Fachfirma.
+Q Als Auffüllung? | Nur zugelassen.
+S Wie Mülltrennung.
+fr
+U Les gravats viennent des travaux et démolitions ; triés, ils se valorisent ; dépôt en site autorisé uniquement.
+N Triez métal, bois, béton.
+N Suivez les bennes.
+N Bons de décharge.
+H Déverser en terrain vague.
+O Conservez bons et volumes.
+T Trier rapporte et coûte moins.
+Q Amiante ? | Entreprise certifiée.
+Q En remblai ? | Si autorisé.
+S Comme le tri à la maison.
+es
+U El escombro viene de obras y derribos; separado se recupera parte; se lleva a vertedero autorizado.
+N Separe metal, madera, hormigón.
+N Registre contenedores.
+N Pida tiques.
+H Tirar en solares.
+O Guarde tiques.
+T Separar ahorra tasas.
+Q ¿Amianto? | Empresa autorizada.
+Q ¿Como relleno? | Si es apto.
+S Como reciclar en casa.
+ar
+U الركام نفايات صلبة من البناء والهدم، ويُسترد جزء منه بالفرز، ولا يُرمى إلا في مواقع مرخصة.
+N افصل المعادن والخشب والخرسانة.
+N سجّل الحاويات.
+N خذ إيصال المكب.
+H رميه في أرض خالية.
+O احتفظ بالكميات والإيصالات.
+T الفرز يدر دخل الخردة ويقلل الرسوم.
+Q الأسبستوس؟ | تزيله جهة مرخصة.
+Q للردم؟ | إن كان مناسبًا ومرخصًا.
+S مثل فرز نفايات المنزل.
+ru
+U Строительный мусор от стройки и сноса; сортировка возвращает часть; вывоз только на разрешённые полигоны.
+N Разделяйте металл, дерево, бетон.
+N Учитывайте контейнеры.
+N Берите талоны.
+H Сваливать на пустырь.
+O Храните талоны и объёмы.
+T Сортировка экономит.
+Q Асбест? | Лицензированная бригада.
+Q В засыпку? | Только пригодный и разрешённый.
+S Как раздельный сбор дома.
+@islak-hacim
+tr
+U Islak hacimde döşeme ve duvar alt kısmı su yalıtımı ister. Süzgece doğru eğim verilir. Yalıtım süpürgelik yüksekliğinde duvara döndürülür, köşe ve boru çevreleri bantla güçlendirilir.
+N Eğimi süzgece verin.
+N Köşe ve boru çevresine yalıtım bandı koyun.
+N Su testi yapmadan seramik döşemeyin.
+H Yalıtımı sadece zemine sürüp duvar dönüşünü atlamak.
+O Islak hacim listesini yalıtım detayıyla birlikte onaylatın.
+T Test edilmiş yalıtım, alt kat tavanı ve seramik yenileme maliyetini önler.
+Q Test süresi? | Saha notunda 48 saat; şartnameye göre artırılabilir.
+Q Seramik su geçirmez mi? | Derzler geçirir; altındaki yalıtım esastır.
+S Teknenin içi gibi: su aşağıya değil gidere gitmeli.
+en
+U Wet rooms need waterproofing on floor and lower walls with fall to the drain; upturns and reinforced corners and pipe entries.
+N Fall to the drain.
+N Tape corners and pipes.
+N Water test before tiling.
+H Skipping the wall upturn.
+O Approve list with details.
+T Tested waterproofing prevents leaks below.
+Q Test duration? | 48 hours, more if specified.
+Q Are tiles waterproof? | Joints leak; membrane matters.
+S Like a boat hull: water goes to the drain.
+de
+U Nassräume brauchen Abdichtung an Boden und Wandsockel mit Gefälle; Ecken und Rohre verstärken.
+N Gefälle zum Ablauf.
+N Dichtbänder.
+N Wasserprobe.
+H Wandanschluss auslassen.
+O Details freigeben.
+T Spart Schäden unten.
+Q Dauer? | 48 Stunden oder mehr.
+Q Fliesen dicht? | Fugen nicht.
+S Wie ein Bootsrumpf.
+fr
+U Les pièces humides demandent une étanchéité au sol et en bas des murs, avec pente ; renforts aux angles et traversées.
+N Pente vers le siphon.
+N Bandes aux angles.
+N Mise en eau.
+H Oublier le relevé.
+O Validez les détails.
+T Évite dégâts en dessous.
+Q Durée ? | 48 h ou plus.
+Q Carrelage étanche ? | Non aux joints.
+S Comme une coque.
+es
+U Los locales húmedos requieren impermeabilización en suelo y zócalo, con pendiente; refuerzos en esquinas y tubos.
+N Pendiente al sumidero.
+N Bandas.
+N Prueba de agua.
+H Olvidar la subida.
+O Apruebe detalles.
+T Evita goteras abajo.
+Q ¿Duración? | 48 horas o más.
+Q ¿Azulejo estanco? | No las juntas.
+S Como el casco de un barco.
+ar
+U المناطق الرطبة تحتاج عزلًا للأرضية وأسفل الجدران مع ميل للمصرف وتقوية الزوايا وحول المواسير.
+N ميّل نحو المصرف.
+N ضع أشرطة العزل.
+N اختبر بالماء قبل التبليط.
+H إهمال صعود العزل على الجدار.
+O اعتمد التفاصيل.
+T يمنع التسرب للأسفل.
+Q مدة الاختبار؟ | 48 ساعة أو أكثر.
+Q هل البلاط عازل؟ | الفواصل تسرب.
+S مثل بدن القارب.
+ru
+U Мокрые помещения требуют гидроизоляции пола и низа стен с уклоном; усиление углов и проходов.
+N Уклон к трапу.
+N Ленты в углах.
+N Пролив до плитки.
+H Не завести на стены.
+O Согласуйте узлы.
+T Избавит от протечек вниз.
+Q Сколько? | 48 часов и больше.
+Q Плитка водонепроницаема? | Швы нет.
+S Как корпус лодки.
+@galeri-boslugu
+tr
+U Galeri boşluğu, üst kat döşemesinde bırakılan ve alt katla görsel bağ kuran açıklıktır. Işık ve hacim kazandırır. Kenarında korkuluk şarttır; yangın ve ısı açısından etkisi değerlendirilir.
+N Kenar koruma ve korkuluk detayını projeden alın.
+N İnşaat sırasında geçici kenar koruması kurun.
+N Isıtma ve havalandırmayı boşluk hacmine göre kontrol edin.
+H Geçici korumayı korkuluk takılmadan sökmek.
+O Alan tablosunda boşluk düşümünü açıkça gösterin.
+T Boşluk büyüklüğünü tasarımda optimize etmek ısıtma giderini azaltır.
+Q Alana dahil mi? | Genellikle döşeme alanından düşülür; yönetmeliğe bakın.
+Q Korkuluk yüksekliği? | Yönetmelik en az değeri verir.
+S Evin ortasında iki kata açılan bir pencere gibi.
+en
+U A void is an opening in an upper slab linking floors visually, giving light and volume. It needs guards and fire and heat are considered.
+N Take guard details from design.
+N Fit temporary edge protection.
+N Check heating for the volume.
+H Removing temporary protection before the guard.
+O Show void deductions clearly.
+T Sizing it wisely cuts heating cost.
+Q Counted in area? | Usually deducted; check rules.
+Q Guard height? | Codes set a minimum.
+S Like a window between two floors.
+de
+U Der Luftraum ist eine Deckenöffnung zwischen Geschossen; Geländer nötig, Brand und Wärme beachten.
+N Geländerdetail.
+N Absturzsicherung.
+N Heizung prüfen.
+H Schutz zu früh entfernen.
+O Abzug ausweisen.
+T Richtige Größe spart Energie.
+Q Flächenzählung? | Meist abgezogen.
+Q Höhe? | Mindestmaß.
+S Wie ein Fenster zwischen Etagen.
+fr
+U La trémie ou vide sur séjour relie les niveaux ; garde-corps obligatoire ; incendie et chauffage à étudier.
+N Détail du garde-corps.
+N Protection provisoire.
+N Vérifiez le chauffage.
+H Ôter trop tôt la protection.
+O Indiquez la déduction.
+T Bien dimensionné, moins de chauffage.
+Q Surface ? | Souvent déduite.
+Q Hauteur ? | Minimum réglementaire.
+S Comme une fenêtre entre étages.
+es
+U La doble altura es un hueco en el forjado que une plantas; requiere barandilla y estudio de fuego y calor.
+N Detalle de barandilla.
+N Protección provisional.
+N Revise calefacción.
+H Quitar protección pronto.
+O Muestre la deducción.
+T Buen tamaño ahorra calefacción.
+Q ¿Computa? | Suele descontarse.
+Q ¿Altura? | Mínimo normativo.
+S Como una ventana entre plantas.
+ar
+U الفراغ المفتوح فتحة في سقف علوي تربط الأدوار بصريًا، ويلزمه درابزين ودراسة الحريق والحرارة.
+N خذ تفصيلة الدرابزين.
+N ركّب حماية مؤقتة.
+N تحقق من التدفئة.
+H إزالة الحماية قبل الدرابزين.
+O بيّن خصم المساحة.
+T الحجم المناسب يوفر التدفئة.
+Q هل يحسب في المساحة؟ | يخصم غالبًا.
+Q ارتفاع الدرابزين؟ | له حد أدنى.
+S مثل نافذة بين دورين.
+ru
+U Второй свет — проём в перекрытии, связывающий этажи; нужны ограждения, учёт пожара и тепла.
+N Узел ограждения.
+N Временная защита.
+N Проверьте отопление.
+H Снять защиту раньше.
+O Покажите вычет площади.
+T Разумный размер экономит тепло.
+Q В площадь? | Обычно вычитают.
+Q Высота? | Есть минимум.
+S Как окно между этажами.
+@kaba-yapi
+tr
+U Kaba yapı, binanın iskeletinin ve dış kabuğunun ayağa kalktığı aşamadır. Hakediş, süre ve kalite kontrol bu aşamada yoğunlaşır. Sonraki ince işler kaba yapının doğruluğuna bağlıdır.
+N Aks, kot ve şakül ölçümlerini kat kat kaydedin.
+N Beton dayanım sonuçlarını takip edin.
+N Tesisat rezervasyonlarını döküm öncesi kontrol edin.
+H Hataları ince işe “düzeltiriz” diye taşımak.
+O Kat teslim tutanağını ölçümlerle imzalayın.
+T Doğru kaba yapı, sıva ve şap kalınlığından tasarruf ettirir.
+Q Anahtar teslimden farkı? | Kaba yapı ince işleri içermez.
+Q Ne zaman biter? | Taşıyıcı, duvar ve çatı tamamlanınca.
+S Evin iskeleti; giydirilmeden önceki hali.
+en
+U Carcass is the stage where frame and envelope go up; payments, time and quality concentrate here and finishes depend on its accuracy.
+N Record grid, level and plumb each floor.
+N Track concrete results.
+N Check service openings before pours.
+H Leaving errors for finishes to fix.
+O Sign floor handovers with surveys.
+T Accuracy saves plaster and screed.
+Q Versus turnkey? | Carcass excludes finishes.
+Q When complete? | Frame, walls and roof done.
+S The skeleton before dressing.
+de
+U Der Rohbau errichtet Tragwerk und Hülle; Zahlungen, Zeit und Qualität bündeln sich hier.
+N Achsen und Höhen je Geschoss.
+N Betonergebnisse verfolgen.
+N Aussparungen prüfen.
+H Fehler in den Ausbau tragen.
+O Geschossabnahme mit Aufmaß.
+T Genauigkeit spart Putz.
+Q Schlüsselfertig? | Rohbau ohne Ausbau.
+Q Fertig? | Tragwerk, Wände, Dach.
+S Das Skelett.
+fr
+U Le gros œuvre élève structure et enveloppe ; paiements, délais et qualité s’y concentrent.
+N Contrôlez axes et niveaux.
+N Suivez le béton.
+N Vérifiez réservations.
+H Reporter les défauts au second œuvre.
+O PV par niveau avec levés.
+T Précision, moins d’enduit.
+Q Clé en main ? | Sans finitions.
+Q Fin ? | Structure, murs, toit.
+S Le squelette.
+es
+U La obra gruesa levanta estructura y envolvente; pagos, plazo y calidad se concentran aquí.
+N Ejes y cotas por planta.
+N Siga el hormigón.
+N Revise pasatubos.
+H Dejar errores para acabados.
+O Acta por planta.
+T Precisión ahorra mortero.
+Q ¿Llave en mano? | Sin acabados.
+Q ¿Fin? | Estructura, muros, cubierta.
+S El esqueleto.
+ar
+U العظم مرحلة قيام الهيكل والغلاف، وفيها تتركز المستخلصات والزمن والجودة، وتعتمد التشطيبات على دقتها.
+N سجّل المحاور والمناسيب لكل دور.
+N تابع نتائج الخرسانة.
+N تحقق من فتحات التمديدات.
+H ترحيل الأخطاء للتشطيب.
+O وقّع استلام الدور بالقياسات.
+T الدقة توفر اللياسة.
+Q وما الفرق عن التسليم الجاهز؟ | بلا تشطيبات.
+Q متى ينتهي؟ | بالهيكل والجدران والسقف.
+S هيكل الجسم قبل الكساء.
+ru
+U Коробка — этап возведения каркаса и оболочки; здесь платежи, сроки и качество, от точности зависит отделка.
+N Фиксируйте оси и отметки.
+N Следите за бетоном.
+N Проверяйте проёмы.
+H Переносить ошибки в отделку.
+O Акты по этажам.
+T Точность экономит штукатурку.
+Q Под ключ? | Без отделки.
+Q Окончание? | Каркас, стены, крыша.
+S Скелет до одежды.
+@ince-isler
+tr
+U İnce işler, yapının yaşanabilir ve görünür yüzeylerini oluşturur. İş sırası önemlidir: ıslak işler önce, hassas yüzeyler sonra. Kalite doğrudan kullanıcının gördüğü yerde olduğu için teslimde en çok tartışılan bölümdür.
+N Mahal bazında iş sırası tablosu yapın.
+N Numune mahal hazırlayıp onay alın.
+N Biten yüzeyleri koruyun.
+H Boya bittikten sonra tesisat kırımı yapmak.
+O Mahal listesi ve malzeme onaylarını güncel tutun.
+T Doğru sıra, yeniden boyama ve onarım giderini önler.
+Q Numune mahal ne? | Kalite ölçütü olarak bitirilen örnek oda.
+Q En son ne yapılır? | Genellikle temizlik, küçük rötuşlar ve teslim.
+S Yemeği sunmadan önce tabağı düzenlemek gibi: son dokunuş görünür.
+en
+U Finishes make the visible, usable surfaces. Sequence matters: wet work first, sensitive surfaces later; quality is what users see and most disputed at handover.
+N Sequence by room.
+N Build a sample room.
+N Protect finished work.
+H Chasing walls after painting.
+O Keep schedules and approvals current.
+T Right order avoids repainting.
+Q Sample room? | A finished benchmark.
+Q Last step? | Cleaning, touch ups, handover.
+S Like plating a meal.
+de
+U Ausbau schafft sichtbare Oberflächen; Reihenfolge zählt: Nasses zuerst. Bei Abnahme oft strittig.
+N Ablauf je Raum.
+N Musterraum.
+N Flächen schützen.
+H Nach dem Streichen stemmen.
+O Listen aktuell.
+T Richtige Folge spart.
+Q Musterraum? | Referenz.
+Q Zuletzt? | Reinigung, Übergabe.
+S Wie das Anrichten.
+fr
+U Le second œuvre crée les surfaces visibles ; l’ordre compte : travaux humides d’abord.
+N Planifiez par local.
+N Local témoin.
+N Protégez.
+H Saigner après peinture.
+O Tableaux à jour.
+T Bon ordre, pas de reprise.
+Q Témoin ? | Référence finie.
+Q Fin ? | Nettoyage, réception.
+S Comme dresser une assiette.
+es
+U Los acabados crean las superficies visibles; el orden importa: primero lo húmedo.
+N Secuencia por estancia.
+N Habitación muestra.
+N Proteja.
+H Abrir rozas tras pintar.
+O Cuadros actualizados.
+T Buen orden evita repintar.
+Q ¿Muestra? | Referencia.
+Q ¿Último? | Limpieza y entrega.
+S Como emplatar.
+ar
+U التشطيبات تصنع الأسطح الظاهرة، والترتيب مهم: الأعمال الرطبة أولًا، وهي أكثر ما يُناقش عند التسليم.
+N رتّب العمل حسب الغرفة.
+N جهّز غرفة نموذجية.
+N احمِ المنجز.
+H فتح المجاري بعد الدهان.
+O حدّث الجداول والاعتمادات.
+T الترتيب الصحيح يمنع إعادة الدهان.
+Q ما الغرفة النموذجية؟ | مرجع للجودة.
+Q آخر خطوة؟ | التنظيف والتسليم.
+S مثل ترتيب الطبق قبل التقديم.
+ru
+U Отделка создаёт видимые поверхности; важен порядок: мокрые работы сначала.
+N Очерёдность по помещениям.
+N Эталонная комната.
+N Защищайте готовое.
+H Штробить после покраски.
+O Актуальные ведомости.
+T Порядок без перекрасок.
+Q Эталон? | Образец качества.
+Q Финал? | Уборка и сдача.
+S Как оформить блюдо.
+@kot
+tr
+U Kot, bir noktanın referansa göre yüksekliğidir. Projede genellikle zemin kat bitmiş döşemesi ±0,00 alınır ve diğer noktalar buna göre yazılır. Arazi kotları ile bina kotları arasındaki bağ baştan kurulmalıdır.
+N ±0,00 noktasını röpere bağlayın.
+N Her katta ara kot işareti bırakın.
+N Kaplama kalınlığını kaba kot hesabında düşün.
+H Kaba ve bitmiş kotu karıştırmak.
+O Kot planında her noktanın kaba ve bitmiş değerini ayrı verin.
+T Baştan doğru kot, kırım ve şap ilave maliyetini önler.
+Q Eksi kot ne? | Referansın altındaki seviyedir.
+Q Kim verir? | Proje ve harita mühendisi.
+S Boy ölçerken zeminden başlamak gibi: herkes aynı sıfırdan ölçmeli.
+en
+U Level is the height of a point against a datum, often the ground floor finish as ±0.00. Site and building levels must be linked early.
+N Tie ±0.00 to a benchmark.
+N Leave marks on each floor.
+N Deduct finishes for rough levels.
+H Confusing rough and finished levels.
+O Give both on level plans.
+T Correct levels avoid hacking.
+Q Negative level? | Below datum.
+Q Who sets it? | Design and surveyor.
+S Measuring height from the same floor.
+de
+U Die Höhenkote bezieht sich auf einen Nullpunkt, meist Fertigfußboden EG ±0,00.
+N ±0,00 an Festpunkt.
+N Meterriss je Geschoss.
+N Beläge abziehen.
+H Roh und fertig verwechseln.
+O Beide im Plan.
+T Spart Stemmen.
+Q Minus? | Unter Bezug.
+Q Wer? | Planung und Vermesser.
+S Vom gleichen Boden messen.
+fr
+U La cote est la hauteur d’un point par rapport à une référence, souvent le fini du rez ±0,00.
+N Liez ±0,00 à un repère.
+N Trait de niveau par étage.
+N Déduisez les finitions.
+H Confondre brut et fini.
+O Les deux au plan.
+T Évite repiquage.
+Q Négatif ? | Sous la référence.
+Q Qui ? | Projet et géomètre.
+S Mesurer du même sol.
+es
+U La cota es la altura respecto a una referencia, a menudo el suelo acabado de planta baja ±0,00.
+N Ligue ±0,00 a un punto.
+N Marca por planta.
+N Descuente acabados.
+H Confundir bruto y acabado.
+O Ambas en plano.
+T Evita picar.
+Q ¿Negativa? | Bajo la referencia.
+Q ¿Quién? | Proyecto y topógrafo.
+S Medir desde el mismo suelo.
+ar
+U المنسوب ارتفاع نقطة عن مرجع، وغالبًا أرضية الأرضي النهائية ±0.00.
+N اربط ±0.00 بنقطة مرجعية.
+N علّم في كل دور.
+N اخصم التشطيبات للمنسوب الخام.
+H الخلط بين الخام والنهائي.
+O أعطِ القيمتين في المخطط.
+T المنسوب الصحيح يمنع التكسير.
+Q المنسوب السالب؟ | أسفل المرجع.
+Q من يحدده؟ | المشروع والمساح.
+S مثل القياس من أرضية واحدة.
+ru
+U Отметка — высота точки относительно нуля, обычно чистого пола первого этажа ±0,00.
+N Привяжите ±0,00 к реперу.
+N Метка на этаже.
+N Вычитайте отделку.
+H Путать черновую и чистовую.
+O Обе на плане.
+T Без долбёжки.
+Q Минус? | Ниже нуля.
+Q Кто? | Проект и геодезист.
+S Мерить от одного пола.

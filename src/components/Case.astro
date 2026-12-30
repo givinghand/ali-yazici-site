@@ -87,7 +87,6 @@ const gorselLd = m && { '@context': 'https://schema.org', '@type': 'ImageObject'
 <Base title={pageTitle} description={e.desc || e.text} lang={lang} darkTop>
   {gorselLd && <script slot="head" type="application/ld+json" set:html={JSON.stringify(gorselLd)} />}
   <section class="bp bp-grid cs-stage" data-nav-dark style="margin-top:-69px;padding-top:69px">
-    <ProjMedia slug={s} lang={lang} hero eager />
     <header class="phead wrap cs-head">
       <Crumbs lang={lang} items={[[T('Hakkımda', 'About'), about(lang)], [T('Projeler', 'Projects'), `${about(lang)}#${tr ? 'projeler' : 'projects'}`], [e.org]]} />
       <p class="kicker">{L.kicker} · {String(index + 1).padStart(2, '0')}/{String(list.length).padStart(2, '0')}</p>
@@ -105,6 +104,8 @@ const gorselLd = m && { '@context': 'https://schema.org', '@type': 'ImageObject'
       </div>
     </header>
   </section>
+
+  {m && <div class="wrap cs-foto"><ProjMedia slug={s} lang={lang} eager /></div>}
 
   {e.kpis?.length > 0 && (
     <section class="wrap cs-kpi">

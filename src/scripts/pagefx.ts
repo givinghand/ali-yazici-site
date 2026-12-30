@@ -340,7 +340,7 @@ export function wideTables(): Clean {
 }
 
 // ------------------------------------------------------------------ yazı görselleri
-// .pimg ekrana girince .in alır (açılış efekti CSS'te); ekrandayken kaydırmayla hafif paralaks.
+// .pimg ekrana girince .in alır (açılış efekti CSS'te).
 export function postImages() {
   const figs = [...document.querySelectorAll<HTMLElement>('.prose figure.pimg')];
   if (!figs.length) return () => {};
@@ -351,23 +351,9 @@ export function postImages() {
       f.querySelector('.pimg-f')?.append(b);
     }
   });
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const vis = new Set<HTMLElement>();
   const io = new IntersectionObserver((es) => es.forEach((e) => {
-    const f = e.target as HTMLElement;
-    if (e.isIntersecting) { vis.add(f); if (e.intersectionRatio > 0.18) f.classList.add('in'); } else vis.delete(f);
+    if (e.intersectionRatio > 0.18) { e.target.classList.add('in'); io.unobserve(e.target); }
   }), { threshold: [0, 0.18, 0.4], rootMargin: '0px 0px -6% 0px' });
   figs.forEach((f) => io.observe(f));
-  const tick = () => {
-    const vh = innerHeight, yaz: (() => void)[] = [];
-    vis.forEach((f) => {
-      const r = f.getBoundingClientRect();
-      const k = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2); // -1 … 1
-      yaz.push(() => degisken(f.querySelector('img'), '--py', `${(-k * 6).toFixed(2)}%`));
-    });
-    return () => yaz.forEach((y) => y());
-  };
-  if (!reduce) simdi(tick);
-  const off = reduce ? () => {} : kaydirinca(tick, false);
-  return () => { io.disconnect(); off(); };
+  return () => io.disconnect();
 }

@@ -35,7 +35,10 @@ html.byt-acik { overflow: hidden }
 
 /* Şemalar */
 .sema { margin: 2em 0 }
-.sema-a { position: relative; display: block; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; background: #fff; cursor: zoom-in }
+.sema-a { position: relative; display: block; border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; background: #fff; cursor: zoom-in; transition: transform .6s var(--ease) }
+@media (hover: hover) { .sema-a:hover, .dt-im > a:hover, .tpl-on:hover { transform: scale(1.025) } .a3-g:hover, .t-ara img:hover { transform: scale(1.025) } }
+.a3-g, .dt-im > a, .tpl-on, .t-ara img { transition: transform .6s var(--ease) }
+.dt-im > a { display: block }
 .sema-a img { display: block; width: 100%; height: auto; border-radius: 0 }
 .sema-a:focus-visible, a[data-buyut]:focus-visible { outline: 3px solid var(--acc); outline-offset: 3px }
 .byt-et { position: absolute; right: 8px; bottom: 8px; display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 12px; border-radius: 999px; background: #10232e; color: #fff; font: 600 13px/1 var(--body) }

@@ -32,11 +32,11 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
     <ol class="tpl">
-      {SABLONLAR.map((s) => { const d = sablonDosya(s, lang), g = G[s.file.replace('.xlsx', '')][lang === 'tr' ? 'tr' : 'en'], [n, w, h] = g.yakin, [ad, gw, gh] = g.sayfalar[n - 1]; return (
+      {SABLONLAR.map((s) => { const d = sablonDosya(s, lang), g = G[s.file.replace('.xlsx', '')][lang === 'tr' ? 'tr' : 'en'], [n] = g.yakin, [ad, gw, gh] = g.sayfalar[n - 1]; return (
         <li>
           <h2><a href={sayfaYolu(s.file)}>{met(s)[0]}</a></h2>
           <p>{met(s)[1]}</p>
-          <a class="tpl-on" href={`${d.gorsel}-${n}.webp`} data-buyut data-w={gw} data-h={gh} data-ad={`${met(s)[0]}: ${ad}`} aria-haspopup="dialog" aria-label={T(`${s.tr[0]}: ${ad} sayfasının önizlemesini büyüt`, E`Enlarge the preview of ${met(s)[0]}: ${ad} sheet`)}><img src={`${d.gorsel}-yakin.webp`} width={w} height={h} loading="lazy" decoding="async" alt={`${met(s)[0]}: ${ad}`} /><span class="byt-et">{T('Büyüt', 'Enlarge')}</span></a>
+          <a class="tpl-on" href={`${d.gorsel}-${n}.webp`} data-buyut data-w={gw} data-h={gh} data-ad={`${met(s)[0]}: ${ad}`} aria-haspopup="dialog" aria-label={T(`${s.tr[0]}: ${ad} sayfasının önizlemesini büyüt`, E`Enlarge the preview of ${met(s)[0]}: ${ad} sheet`)}><img src={`${d.gorsel}-${n}.webp`} width={gw} height={gh} loading="lazy" decoding="async" alt={`${met(s)[0]}: ${ad}`} /><span class="byt-et">{T('Büyüt', 'Enlarge')}</span></a>
           <p class="tpl-ind">
             <a class="btn red" href={d.ornek} download aria-label={T(`${s.tr[0]}: örnekli Excel dosyasını indir, ${kb(d.ornek)}`, E`Download ${met(s)[0]}: Excel file with example, ${kb(d.ornek)}`)}>{T('Excel indir', 'Download Excel')} ↓ <small>{kb(d.ornek)}</small></a>
             <a class="btn" href={d.bos} download aria-label={T(`${s.tr[0]}: boş Excel dosyasını indir, ${kb(d.bos)}`, E`Download ${met(s)[0]}: blank Excel file, ${kb(d.bos)}`)}>{T('Boş dosya', 'Blank file')} ↓ <small>{kb(d.bos)}</small></a>

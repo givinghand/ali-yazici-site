@@ -4340,7 +4340,20 @@
   "Plots, zoning": "Grundstück, Baurecht",
   "Title, rights": "Grundbuch, Rechte",
   "Permits, inspection": "Genehmigung, Aufsicht",
-  "Design, alterations": "Entwurf, Umbau"
+  "Design, alterations": "Entwurf, Umbau",
+  "Excel files for payments, take-off, reports and tracking; each comes with a filled example and a blank version.": "Excel-Dateien für Abschlagsrechnungen, Mengenermittlung, Berichte und Nachverfolgung; jede mit ausgefülltem Beispiel und als leere Fassung.",
+  "Filling in": "Ausfüllen",
+  "Formulas": "Formeln",
+  "Next template": "Nächste Vorlage",
+  "Page completed": "Seite abgeschlossen",
+  "Questions": "Fragen",
+  "Screenshots": "Ansichten",
+  "View template": "Vorlage ansehen",
+  "With example": "Mit Beispiel",
+  "You have been through the whole template.": "Sie haben die ganze Vorlage durchgesehen.",
+  "formulas": "Formeln",
+  "sheets": "Blätter",
+  "template": "Vorlage"
  },
  "cv": {
   "title": [

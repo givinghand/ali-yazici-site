@@ -5,6 +5,8 @@ import { ARAMA_SABLON } from '../data/arama';
 // Tek şablon sayfası: ekran görüntüleri, sayfa listesi, formüller, doldurma adımları, örnek, sorular ve indirme
 import fs from 'node:fs';
 import Detay from './Detay.astro';
+import Bitti from './Bitti.astro';
+import SablonKart from './SablonKart.astro';
 import { E } from '../lib/cumle';
 import { yaziBag } from '../lib/yazi';
 import { terimDil } from '../data/terim/dil';
@@ -28,6 +30,9 @@ const TUR: Record<string, string> = { G: T('Girdi', 'Input'), H: T('Hesap', 'Cal
 const post = s.post ? await yaziBag(s.post, lang) : null, terimler = terimDil(lang);
 const arac = d.arac ? tools.find((x) => x.slug === d.arac) : null;
 const url = PUBLIC_SITE + yol(id) + '/';
+const dk = Math.max(1, Math.round([m.g, m.o, m.h, ...m.n, ...m.f.flat(), ...m.s.flat(), ...sayfa.map((x) => T(x.tr, x.en))].join(' ').split(/\s+/).length / 180));
+const bolum: [string, string][] = [['goruntuler', T('Görüntüler', 'Screenshots')], ['sayfalar', T('Sayfalar', 'Sheets')], ['formuller', T('Formüller', 'Formulas')], ['doldurma', T('Doldurma', 'Filling in')]];
+const sira = SABLONLAR[(SABLONLAR.indexOf(s) + 1) % SABLONLAR.length];
 const benzer = SABLONLAR.filter((x) => x !== s && SABLON_DETAY[x.file.slice(0, -5)].t.some((t) => d.t.includes(t))).concat(SABLONLAR.filter((x) => x !== s)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 4);
 const ld = [
   { '@type': 'DigitalDocument', '@id': url + '#dosya', name: m.ad, description: ozet, url, encodingFormat: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', encoding: { '@type': 'MediaObject', contentUrl: PUBLIC_SITE + dosya, contentSize: `${kb} KB` }, version: SURUM, dateModified: semaTarih(SURUM_TARIH), inLanguage: tr ? 'tr-TR' : 'en-GB', isAccessibleForFree: true, author: { '@id': PERSON_ID }, image: PUBLIC_SITE + gor + '.webp' },
@@ -36,31 +41,34 @@ const ld = [
 import { notHtml } from '../lib/saha-not';
 ---
 <Detay lang={lang} variant="tools" title={ARAMA_SABLON[s.file.slice(0, -5)]?.[lang] || m.ad} h1={m.h1 || m.ad} description={`${ozet} ${T('Formüller, örnek ve ücretsiz indirme.', 'Formulas, example and free download.')}`} lede={ozet}
-  crumbs={[[T('Şablonlar', 'Templates'), kok], [ad]]} meta={[[T('Proje', 'Sheet'), `C-${301 + SABLONLAR.indexOf(s)}`], [T('Tür', 'Type'), 'Excel (.xlsx)'], [T('Sayfalar', 'Sheets'), String(sayfa.length)], [T('Sürüm', 'Version'), SURUM], [T('Dil', 'Language'), T('Türkçe', 'English')]]} faq={m.s} ld={ld}
+  crumbs={[[T('Şablonlar', 'Templates'), kok], [ad]]} meta={[[T('Proje', 'Sheet'), `C-${301 + SABLONLAR.indexOf(s)}`], [T('Tür', 'Type'), 'Excel (.xlsx)'], [T('Sayfalar', 'Sheets'), String(sayfa.length)], [T('Sürüm', 'Version'), SURUM], [T('Dil', 'Language'), T('Türkçe', 'English')]]} faq={m.s} ld={ld} yazi={{ dk, bolum, sss: T('Sorular', 'Questions') }}
   yan={[{ ad: T('Hesapla', 'Calculate'), link: arac ? [[toolText(arac, lang).name, href(`/araclar/${arac.slug}`, lang)]] : [] }, { ad: T('Ayrıntılı yazı', 'Full post'), link: post ? [post] : [] }, { ad: T('Terimler', 'Terms'), link: d.t.map((t) => [terimler.find((x) => x.id === t)!.ad, href(`/sozluk/${t}`, lang)]) }]}>
   <p>{m.g}</p>
   <Anlati lang={lang} metin={anlati(lang, 'sayfa', id)} />
   <p class="dt-ind"><a class="btn red" href={dosya} download>{T('Örnekli dosyayı indir', 'Download with example')} ↓</a><a class="btn" href={bos} download>{T('Boş dosyayı indir', 'Download blank')} ↓</a><small class="dt-not">{T(`Ücretsiz, ${kb} KB, sürüm ${SURUM} (${fmtDate(new Date(SURUM_TARIH), lang)})`, E`Free, ${kb} KB, version ${SURUM} (${fmtDate(new Date(SURUM_TARIH), lang)})`)}</small></p>
-  <h2>{T('Dosyadan görüntüler', 'Inside the file')}</h2>
+  <h2 id="goruntuler">{T('Dosyadan görüntüler', 'Inside the file')}</h2>
   <div class="dt-gal">{gorsel.map(([sy, w, h], i) => <figure class:list={['dt-im', h > w / 1.6 && 'kes']}><a href={`${gor}-${i + 1}.webp`} data-buyut data-w={w} data-h={h} data-ad={`${ad}: ${sy}`} aria-haspopup="dialog"><img src={`${gor}-${i + 1}.webp`} width={w} height={h} loading={i ? 'lazy' : 'eager'} decoding="async" alt={T(`${ad}: ${sy} sayfası, örnek veriyle`, E`${ad}: ${sy} sheet with example data`)} /></a><figcaption>{sy}{h > w / 1.6 && T(' (tamamı için görsele dokunun)', ' (tap the image for the full page)')}</figcaption></figure>)}</div>
-  <h2>{T(`Dosyadaki ${sayfa.length} sayfa`, E`The ${sayfa.length} sheets`)}</h2>
+  <h2 id="sayfalar">{T(`Dosyadaki ${sayfa.length} sayfa`, E`The ${sayfa.length} sheets`)}</h2>
   <div class="dt-tw"><table>
     <thead><tr><th>{T('Sayfa', 'Sheet')}</th><th>{T('Ne işe yarar?', 'What it does')}</th><th>{T('Tür', 'Type')}</th></tr></thead>
     <tbody>{sayfa.map((x) => <tr><th>{tr ? x.ad : x.ad_en}</th><td>{T(x.tr, x.en)}</td><td>{TUR[x.tur]}</td></tr>)}</tbody>
   </table></div>
   <p class="dt-not">{T('Turuncu hücreleri siz doldurursunuz, öbürleri hesaplanır. Sayfalar A4 çıktıya hazırdır; sondaki Kullanım sayfası adımları anlatır.', 'Fill in the orange cells; the rest is calculated. The file is in English. Each sheet prints on A4, and the last one explains the steps.')}</p>
-  <h2>{T('Hangi formüller var?', 'Formulas inside')}</h2>
+  <h2 id="formuller">{T('Hangi formüller var?', 'Formulas inside')}</h2>
   <div class="dt-tw"><table>
     <thead><tr><th>{T('Hücre', 'Cell')}</th><th>{T('Hesap', 'Calculation')}</th><th>{T('Ne gösterir?', 'What it shows')}</th></tr></thead>
     <tbody>{m.f.map(([h, f, a]) => <tr><th>{h}</th><td>{f}</td><td>{a}</td></tr>)}</tbody>
   </table></div>
-  <h2>{T('Nasıl doldurulur?', 'How to fill it in')}</h2>
+  <h2 id="doldurma">{T('Nasıl doldurulur?', 'How to fill it in')}</h2>
   <ol>{m.n.map((x) => <li>{x}</li>)}</ol>
   <p class="dt-orn"><b>{T('Örnek senaryo', 'Example scenario')}</b>{m.o}</p>
   <Fragment set:html={notHtml('H', m.h, lang)} />
-  <Fragment slot="son">
-    <h2>{T('Öbür şablonlar', 'Other templates')}</h2>
-    <ul class="dt-lnk">{benzer.map((x) => <li><a href={yol(x.file.slice(0, -5))}><b>{sablonText(x, lang)[0]}</b><small>{sablonText(x, lang)[1]}</small></a></li>)}</ul>
+  <Bitti slot="bitti" lang={lang} tur="sablon" kod={`C-${301 + SABLONLAR.indexOf(s)}`} ozet={[[sayfa.length, T('sayfa', 'sheets')], [m.f.length, T('formül', 'formulas')], [dk, T('dk okuma', 'min read')]]}
+    kopru={[{ h: dosya, tur: T('Örnekli dosya', 'With example'), ad: T('Excel indir', 'Download Excel'), indir: true }, { h: bos, tur: T('Boş dosya', 'Blank file'), ad: T('Excel indir', 'Download Excel'), indir: true }]}
+    sira={{ h: yol(sira.file.slice(0, -5)), ad: sablonText(sira, lang)[0] }} />
+  <section class="sk-bolum" slot="son">
+    <p class="kicker">{T('Diğer şablonlar', 'Other templates')}</p>
+    <div class="sk-liste">{benzer.map((x) => <SablonKart lang={lang} s={x} />)}</div>
     <p class="dt-not">{T('Şablonlar serbestçe kullanılır ve paylaşılır; kaynak gösterilmesi rica olunur.', 'Templates are free to use and share; a credit is appreciated.')}</p>
-  </Fragment>
+  </section>
 </Detay>

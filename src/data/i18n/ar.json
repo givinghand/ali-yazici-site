@@ -4341,7 +4341,20 @@
   "Plots, zoning": "الأرض والتنظيم",
   "Title, rights": "الملكية والحقوق",
   "Permits, inspection": "التراخيص والرقابة",
-  "Design, alterations": "التصميم والتعديلات"
+  "Design, alterations": "التصميم والتعديلات",
+  "Excel files for payments, take-off, reports and tracking; each comes with a filled example and a blank version.": "ملفات Excel للمستخلصات وحصر الكميات والتقارير والمتابعة؛ كل ملف متاح بمثال معبأ وبنسخة فارغة.",
+  "Filling in": "التعبئة",
+  "Formulas": "المعادلات",
+  "Next template": "القالب التالي",
+  "Page completed": "اكتملت الصفحة",
+  "Questions": "الأسئلة",
+  "Screenshots": "لقطات الشاشة",
+  "View template": "عرض القالب",
+  "With example": "مع مثال",
+  "You have been through the whole template.": "اطلعت على القالب كاملاً.",
+  "formulas": "معادلات",
+  "sheets": "أوراق",
+  "template": "قالب"
  },
  "cv": {
   "title": [

@@ -9,19 +9,19 @@ interface Props { lang: Lang; id: string; konular: AcilirKonu[]; toplam: number;
 const { lang, id, konular, toplam, birim } = Astro.props;
 const T = tt(lang), ek = ['ar', 'ru'].includes(lang);
 // Arapça ve Rusçada sayı adı çekime sokar; orada yalnız rakam yazılır
-const say = (n: number) => (ek ? String(n) : `${n} ${n === 1 ? birim[0] : birim[1]}`);
+const say = (n: number, b = birim) => (ek ? String(n) : `${n} ${n === 1 ? b[0] : b[1]}`);
 ---
 <div class="ac" id={id} data-acilir data-toplam={toplam}>
   {konular.map((k) => (
     <>
       {k.baslik && <p class="ac-b">{k.baslik}</p>}
       <details class="ac-k" name={`${id}-k`} id={`k-${k.id}`} data-k={k.id}>
-        <summary><h2>{hece(k.ad, lang)}</h2><small>{say(k.n)}</small><i aria-hidden="true"></i></summary>
+        <summary><h2>{hece(k.ad, lang)}</h2><small>{say(k.n, k.birim)}</small><i aria-hidden="true"></i></summary>
         <div class="ac-ic">
           {(k.soz || k.h) && <p class="ac-s">{k.soz} {k.h && <a class="link" href={k.h[0]}>{k.h[1]}</a>}</p>}
           {k.alt.map((a) => (
             <details class="ac-a" name={`${id}-${k.id}`} id={`k-${k.id}-${a.id}`} data-k={`${k.id}/${a.id}`}>
-              <summary><h3>{a.ad}</h3><small>{say(a.kart.length)}</small><i aria-hidden="true"></i></summary>
+              <summary><h3>{a.ad}</h3><small>{say(a.kart.length, k.birim)}</small><i aria-hidden="true"></i></summary>
               <div class="ser" data-ser>
                 <div class="ser-st">
                   <div class="ser-u">

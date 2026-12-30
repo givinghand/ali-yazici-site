@@ -4340,7 +4340,20 @@
   "Plots, zoning": "Parcela, urbanismo",
   "Title, rights": "Propiedad, derechos",
   "Permits, inspection": "Licencias, inspección",
-  "Design, alterations": "Proyecto, reformas"
+  "Design, alterations": "Proyecto, reformas",
+  "Excel files for payments, take-off, reports and tracking; each comes with a filled example and a blank version.": "Archivos Excel para certificaciones, mediciones, informes y seguimiento; cada uno con un ejemplo relleno y una versión en blanco.",
+  "Filling in": "Cómo rellenar",
+  "Formulas": "Fórmulas",
+  "Next template": "Siguiente plantilla",
+  "Page completed": "Página completada",
+  "Questions": "Preguntas",
+  "Screenshots": "Capturas",
+  "View template": "Ver plantilla",
+  "With example": "Con ejemplo",
+  "You have been through the whole template.": "Ha revisado la plantilla completa.",
+  "formulas": "fórmulas",
+  "sheets": "hojas",
+  "template": "plantilla"
  },
  "cv": {
   "title": [

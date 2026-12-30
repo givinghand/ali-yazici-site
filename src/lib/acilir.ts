@@ -7,12 +7,14 @@ import { genelDil } from '../data/genel/dil';
 import { postImageList } from '../data/post-images';
 import { readMins } from '../data/site';
 import { cizimKisa, cizimYol } from './cizim';
-import { HEPSI, dizin, icinde, konuAd, konuYol, metin } from './konu';
+import { HEPSI, dizin, icinde, konuAd, konuYol, metin, yerler } from './konu';
+import { SABLONLAR, sablonDosya, sablonText } from '../data/sablonlar';
+import GORSEL from '../data/sablon-gorsel.json';
 import { adi } from './yazi';
 import { href, tt, type Lang } from '../i18n';
 
 export type KartVeri = { h: string; img: string; alt: string; set?: string; w: number; hh: number; ad: string; ust?: string; soz: string; id?: string; ara?: string; araAd?: string };
-export type AcilirKonu = { id: string; ad: string; soz?: string; h?: [string, string]; baslik?: string; n: number; alt: { id: string; ad: string; h?: [string, string]; kart: KartVeri[] }[] };
+export type AcilirKonu = { id: string; ad: string; soz?: string; h?: [string, string]; baslik?: string; n: number; birim?: [string, string]; alt: { id: string; ad: string; h?: [string, string]; kart: KartVeri[] }[] };
 
 // ── Yazılar ──
 export const kapak = (id: string, lang: Lang) => {
@@ -32,7 +34,23 @@ export function yaziKonulari(posts: any[], lang: Lang): AcilirKonu[] {
     id: x.k.id, ad: x.ad, soz: x.soz, h: [x.h, sayfa] as [string, string], n: x.n,
     alt: x.alt.map((a) => ({ id: a.id, ad: a.ad, kart: posts.filter((p) => icinde(p.id, `${x.k.id}/${a.id}`)).map(kart) })),
   }));
-  return konu;
+  return [...konu, sablonKonu(lang)];
+}
+// Excel şablonları yazılar sayfasında 3. başlıktır; adresleri /sablonlar altında kalır
+function sablonKonu(lang: Lang): AcilirKonu {
+  const T = tt(lang), tr = lang === 'tr';
+  const G = GORSEL as unknown as Record<string, Record<'tr' | 'en', { sayfalar: [string, number, number][] }>>;
+  const kart = (s: (typeof SABLONLAR)[number]): KartVeri => {
+    const id = s.file.slice(0, -5), [ad, soz] = sablonText(s, lang), g = `${sablonDosya(s, lang).gorsel}-1.webp`, [, w, h] = G[id][tr ? 'tr' : 'en'].sayfalar[0];
+    return { h: href(`/sablonlar/${id}`, lang), img: g, set: `${g} ${w}w`, w, hh: h, alt: ad, ad, ust: T('Excel şablonu', 'Excel template'), soz, ara: `${ad} ${soz} Excel ${T('şablon', 'template')}`, araAd: ad };
+  };
+  const projede = (s: (typeof SABLONLAR)[number]) => !!s.post && yerler(s.post)[0]?.startsWith('proje');
+  return { id: 'sablon', ad: T('Şablonlar', 'Templates'), soz: T('Hakediş, metraj, rapor ve takip için Excel dosyaları; her biri örnekli ve boş sürümüyle iner.', 'Excel files for payments, take-off, reports and tracking; each comes with a filled example and a blank version.'),
+    h: [href('/sablonlar', lang), T('Konunun sayfası', 'Topic page')], n: SABLONLAR.length, birim: [T('şablon', 'template'), T('şablon', 'templates')],
+    alt: [
+      { id: 'proje', ad: T('Proje Yönetimi', 'Project Management'), kart: SABLONLAR.filter(projede).map(kart) },
+      { id: 'santiye', ad: T('Şantiye Yönetimi', 'Site Management'), kart: SABLONLAR.filter((s) => !projede(s)).map(kart) },
+    ] };
 }
 
 // ── Sözlük ──

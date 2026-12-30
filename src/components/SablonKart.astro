@@ -1,0 +1,22 @@
+---
+// Şablon kartı: dosyanın gerçek ekran görüntüsü koyu zeminde, altında ad, kısa açıklama ve sayfa sayısı
+import { sablonDosya, sablonText, type Sablon } from '../data/sablonlar';
+import SAYFALAR from '../data/sablon-sayfalar.json';
+import GORSEL from '../data/sablon-gorsel.json';
+import { tt, href, type Lang } from '../i18n';
+interface Props { lang: Lang; s: Sablon }
+const { lang, s } = Astro.props;
+const T = tt(lang), id = s.file.slice(0, -5), [ad, ozet] = sablonText(s, lang);
+const { gorsel } = sablonDosya(s, lang);
+const [, w, h] = (GORSEL as unknown as Record<string, Record<'tr' | 'en', { sayfalar: [string, number, number][] }>>)[id][lang === 'tr' ? 'tr' : 'en'].sayfalar[0];
+const sayfa = (SAYFALAR as Record<string, unknown[]>)[id].length;
+---
+<a class="sk" href={href(`/sablonlar/${id}`, lang)}>
+  <span class="sk-g"><img src={`${gorsel}-1.webp`} width={w} height={h} alt="" loading="lazy" decoding="async" /><b dir="ltr">XLSX</b></span>
+  <span class="sk-m">
+    <small>{sayfa} {T('sayfa', 'sheets')}</small>
+    <strong>{ad}</strong>
+    <span>{ozet}</span>
+    <em>{T('Şablonu incele', 'View template')} <i aria-hidden="true">→</i></em>
+  </span>
+</a>

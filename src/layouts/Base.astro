@@ -29,6 +29,7 @@ import { alternates, home, about, href, cvPdf, langInfo, LANGS, tt, isX, type La
 import { yaziListe } from '../lib/yazi';
 import { HEPSI, dizin } from '../lib/konu';
 import { tools, toolText } from '../data/tools';
+import { SABLONLAR } from '../data/sablonlar';
 import { enSlug } from '../data/enslugs';
 import { SOZLUK } from '../data/sozluk-konu';
 import { MALZEME_YOL, yerAd } from '../lib/acilir';
@@ -82,7 +83,7 @@ const links: [string, string, string, string?][] = [
 const ddTools = tools.filter((x) => x.status !== 'planned').map((x) => ({ h: href(`/araclar/${x.slug}`, lang), n: toolText(x, lang).name, g: toolText(x, lang).tags[0] }));
 const ddPosts = (await yaziListe(lang)).slice(0, 3)
   .map((p) => ({ h: href(`/yazilar/${p.id}`, lang), n: p.data.title, d: p.data.date }));
-const ddKonu = dizin(HEPSI, await yaziListe(lang), lang);
+const ddKonu = [...dizin(HEPSI, await yaziListe(lang), lang), { h: href('/sablonlar', lang), ad: T('Şablonlar', 'Templates'), n: SABLONLAR.length }];
 const ddSozluk = SOZLUK.map((k) => ({ h: k.id === 'malzeme' ? href(`/sozluk/${MALZEME_YOL}`, lang) : `${href('/sozluk', lang)}#k-${k.id}`, n: yerAd(k, lang), g: String(new Set(k.alt.flatMap((a) => a.t)).size) }));
 const dfmt = new Intl.DateTimeFormat(info.locale, { day: 'numeric', month: 'short', year: 'numeric' });
 const cur = (k: string) => (k === hm ? path === k : path === k || path.startsWith(k + '/'));

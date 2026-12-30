@@ -4341,7 +4341,20 @@
   "Plots, zoning": "Участок, градостроительство",
   "Title, rights": "Собственность, права",
   "Permits, inspection": "Разрешения, надзор",
-  "Design, alterations": "Проект, перепланировка"
+  "Design, alterations": "Проект, перепланировка",
+  "Excel files for payments, take-off, reports and tracking; each comes with a filled example and a blank version.": "Файлы Excel для актов выполненных работ, подсчёта объёмов, отчётов и контроля; каждый есть с заполненным примером и в пустом виде.",
+  "Filling in": "Заполнение",
+  "Formulas": "Формулы",
+  "Next template": "Следующий шаблон",
+  "Page completed": "Страница пройдена",
+  "Questions": "Вопросы",
+  "Screenshots": "Снимки",
+  "View template": "Открыть шаблон",
+  "With example": "С примером",
+  "You have been through the whole template.": "Вы просмотрели весь шаблон.",
+  "formulas": "формул",
+  "sheets": "листов",
+  "template": "шаблон"
  },
  "cv": {
   "title": [

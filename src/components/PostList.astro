@@ -9,7 +9,7 @@ import { konuAd } from '../lib/konu';
 import { yaziKonulari } from '../lib/acilir';
 import { E } from '../lib/cumle';
 import Acilir from './Acilir.astro';
-import { KONULAR } from '../data/kategoriler';
+import { SABLONLAR } from '../data/sablonlar';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
@@ -19,7 +19,7 @@ const REV = new Date().toISOString().slice(0, 7).replace('-', '.');
 const url = (id: string) => (href(`/yazilar/${id}`, lang));
 ---
 <Base lang={lang} title={T('İnşaat yönetimi yazıları: hakediş, metraj, maliyet, planlama', 'Construction management articles: payments, take-off, cost, planning')} description={T('Hakediş, maliyet, iş programı ve şantiye yönetimi üzerine saha notları, örnek hesaplar ve uygulama yazıları.', 'Site notes, worked examples and practical guides on progress payments, cost, work programmes and site management.')} darkTop>
-  <PageStage lang={lang} variant="posts" meta={[[T('Proje', 'Sheet'), 'B-100'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Kategori', 'Categories'), String(KONULAR.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`], ['Rev.', REV]]}>
+  <PageStage lang={lang} variant="posts" meta={[[T('Proje', 'Sheet'), 'B-100'], [T('Tür', 'Type'), 'Blog'], [T('Yazı', 'Posts'), String(posts.length)], [T('Kategori', 'Categories'), String(konular.length)], [T('Toplam okuma', 'Total reading'), `${posts.reduce((n, p) => n + readMins(p.body), 0)} ${T('dk', 'min')}`], ['Rev.', REV]]}>
   <header class="phead wrap">
     <Crumbs lang={lang} items={[[T('Yazılar', 'Posts')]]} />
     <h1>{T('Şantiyeden notlar ve örnek hesaplar', 'Site notes, worked examples and construction guides')}</h1>
@@ -30,13 +30,13 @@ const url = (id: string) => (href(`/yazilar/${id}`, lang));
     <div class="ara-bar">
       <label class="psearch"><span class="sr">{T('Yazılarda ara', 'Search posts')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#posts" placeholder={T('Yazı ara', 'Search posts')} autocomplete="off" /></label>
     </div>
-    <div class="ara-durum" data-for="#posts" data-birim={T('sonuç', 'results')} data-birim1={T('sonuç', 'result')}><b role="status">{T(`Toplam ${posts.length} sonuç`, E`All ${posts.length} results`)}</b><button type="button" data-is="sil" hidden>{T('Aramayı temizle', 'Clear search')}</button></div>
+    <div class="ara-durum" data-for="#posts" data-birim={T('sonuç', 'results')} data-birim1={T('sonuç', 'result')}><b role="status">{T(`Toplam ${posts.length + SABLONLAR.length} sonuç`, E`All ${posts.length + SABLONLAR.length} results`)}</b><button type="button" data-is="sil" hidden>{T('Aramayı temizle', 'Clear search')}</button></div>
     <p class="okunan-say" data-okunan={posts.length} hidden></p>
     <div class="psearch-none" hidden>
       <p>{T('Daha kısa bir terim deneyebilir veya bu sayfalardan başlayabilirsiniz:', 'Try a shorter term, or start with one of these pages:')}</p>
       <ul>{[['/yazilar/hakedis-nedir', T('Hakediş nedir?', 'What is a progress payment?')], ['/yazilar/metraj-cikarirken-dogruluk', T('Metraj nasıl kontrol edilir?', 'Checking a take-off')], ['/araclar/kaba-yapi-maliyet', T('Kaba yapı maliyeti aracı', 'Structural frame cost tool')], ['/araclar/fiyat-farki', T('Fiyat farkı aracı', 'Price escalation tool')], ['/sablonlar', T('Excel şablonları', 'Excel templates')], ['/sozluk', T('Sözlük', 'Glossary')]].map(([h, n]) => <li><a class="link" href={href(h, lang)}>{n}</a></li>)}</ul>
     </div>
-    <Acilir lang={lang} id="posts" konular={konular} toplam={posts.length} birim={[T('yazı', 'post'), T('yazı', 'posts')]} />
+    <Acilir lang={lang} id="posts" konular={konular} toplam={posts.length + SABLONLAR.length} birim={[T('yazı', 'post'), T('yazı', 'posts')]} />
     <details class="ara-dizin">
       <summary>{T('Bütün başlıklar, yeniden eskiye', 'All titles, newest first')}</summary>
       <ol>{posts.map((p) => <li><a href={url(p.id)}><span>{p.data.title}</span><small>{fmtDate(p.data.date, lang)} · {konuAd(p.id, lang)}</small></a></li>)}</ol>

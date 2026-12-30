@@ -7,11 +7,12 @@ import Crumbs from './Crumbs.astro';
 import Listen from './Listen.astro';
 import Yan from './Yan.astro';
 import Sorular from './Sorular.astro';
+import Author from './Author.astro';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { tt, locale, type Lang } from '../i18n';
 type Link = [string, string];
-interface Props { lang: Lang; title: string; description: string; h1: string; lede: string; crumbs: [string, string?][]; meta: [string, string][]; variant?: 'posts' | 'post' | 'tools' | 'tool' | 'pubs' | 'pub'; faq?: [string, string][]; dinle?: boolean; ld?: object[]; yan?: { ad: string; link: Link[] }[]; image?: string }
-const { lang, title, description, h1, lede, crumbs, meta, variant = 'post', faq = [], ld = [], yan = [], image, dinle = false } = Astro.props;
+interface Props { lang: Lang; title: string; description: string; h1: string; lede: string; crumbs: [string, string?][]; meta: [string, string][]; variant?: 'posts' | 'post' | 'tools' | 'tool' | 'pubs' | 'pub'; faq?: [string, string][]; dinle?: boolean; ld?: object[]; yan?: { ad: string; link: Link[] }[]; image?: string; yazi?: { dk: number; bolum: [string, string][]; sss: string } }
+const { lang, title, description, h1, lede, crumbs, meta, variant = 'post', faq = [], ld = [], yan = [], image, dinle = false, yazi } = Astro.props;
 const T = tt(lang);
 const url = PUBLIC_SITE + Astro.url.pathname.replace(/\/?$/, '/');
 const graph = { '@context': 'https://schema.org', '@graph': [
@@ -21,25 +22,53 @@ const graph = { '@context': 'https://schema.org', '@graph': [
 ] };
 const yanlar = yan.filter((y) => y.link.length);
 const yanVar = yanlar.length > 0 || Astro.slots.has('yan');
+// yazi: sayfa yazı biçiminde kurulur (sesli dinleme, içindekiler, ilerleme, yazı sonu kartı). Başlık kimlikleri bolum listesindedir
+const toc: Link[] = yazi ? [...yazi.bolum, ...(faq.length ? [['sss', yazi.sss] as Link] : [])] : [];
 ---
 <Base lang={lang} title={title} description={description} image={image} bodyClass="oku" darkTop>
+  {yazi && <div class="prog" aria-hidden="true"></div>}
   <PageStage lang={lang} variant={variant} meta={meta}>
   <header class="phead wrap">
     <Crumbs lang={lang} items={crumbs} />
     <h1 style="font-size:clamp(34px,5.4vw,72px)">{hece(h1, lang)}</h1>
     <p class="lede">{lede}</p>
+    {yazi && <div class="meta dt-meta"><span>{yazi.dk} {T('dk okuma', 'min read')}</span><button type="button" class="ls-go" data-listen-go hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>{T('Sesli dinle', 'Listen')}</button></div>}
     <slot name="ust" />
   </header>
   </PageStage>
-  <div class:list={['wrap dt', !yanVar && 'tek']}>
-    <article class="dt-m glass">
-      {dinle && <Listen lang={lang} mins={2} ad={T('Dinle', 'Listen')} read=".phead h1|.phead .lede|.dt-m" />}
-      <slot />
-      {faq.length > 0 && <><h2>{T('Sık sorulanlar', 'FAQ')}</h2><Sorular sorular={faq} /></>}
-      <slot name="son" />
-    </article>
-    {yanVar && <Yan etiket={T('İlgili sayfalar', 'Related pages')} gruplar={yanlar}><slot name="yan" /></Yan>}
-  </div>
-  {Astro.slots.has('bitti') && <div class="wrap dt-bitti"><slot name="bitti" /></div>}
+  {yazi ? (
+    <div class:list={['wrap dt yazi', !yanVar && 'tek']}>
+      <article>
+        <Listen lang={lang} mins={yazi.dk} read=".phead h1|.phead .lede|.dt-m" />
+        <nav class="article ptoc" aria-label={T('İçindekiler', 'Contents')}>
+          <p class="kicker">{T('İçindekiler', 'Contents')}</p>
+          <ol>{toc.map(([id, ad]) => <li><a href={`#${id}`}><span>{ad}</span></a></li>)}</ol>
+        </nav>
+        <div class="dt-m glass prose" data-dk={yazi.dk} data-kisa={JSON.stringify(Object.fromEntries(toc))}>
+          <slot />
+          {faq.length > 0 && <><h2 id="sss">{T('Sık sorulanlar', 'FAQ')}</h2><Sorular sorular={faq} /></>}
+        </div>
+        <slot name="bitti" />
+        <footer class="dt-alt">
+          <Author lang={lang} />
+          <slot name="son" />
+        </footer>
+      </article>
+      {yanVar && <Yan etiket={T('İlgili sayfalar', 'Related pages')} gruplar={yanlar} class="dt-yazi kal"><slot name="yan" /></Yan>}
+    </div>
+  ) : (
+    <>
+      <div class:list={['wrap dt', !yanVar && 'tek']}>
+        <article class="dt-m glass">
+          {dinle && <Listen lang={lang} mins={2} ad={T('Dinle', 'Listen')} read=".phead h1|.phead .lede|.dt-m" />}
+          <slot />
+          {faq.length > 0 && <><h2>{T('Sık sorulanlar', 'FAQ')}</h2><Sorular sorular={faq} /></>}
+          <slot name="son" />
+        </article>
+        {yanVar && <Yan etiket={T('İlgili sayfalar', 'Related pages')} gruplar={yanlar}><slot name="yan" /></Yan>}
+      </div>
+      {Astro.slots.has('bitti') && <div class="wrap dt-bitti"><slot name="bitti" /></div>}
+    </>
+  )}
   <script type="application/ld+json" set:html={JSON.stringify(graph)} />
 </Base>

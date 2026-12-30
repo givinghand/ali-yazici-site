@@ -200,7 +200,11 @@ export function listen(): Clean {
     else { if (!yerTut) yer.style.height = yer.style.marginBottom = ''; return; }
     odak?.focus({ preventScroll: true });
   };
-  // Dar ekranda oynatıcı yukarıda kalınca ekranın köşesinde beliren oynat düğmesi
+  // Dar ekran: oynatıcı ekrandan çıkınca sağ üstte oynat düğmesi belirir; okuma sürerken aynı yerden sola açılan ince çubuk olur
+  const dar = matchMedia('(max-width: 960px)'), az = matchMedia('(prefers-reduced-motion: reduce)');
+  // Yapışkan menünün, açıksa altındaki içindekiler şeridinin alt kenarı
+  const ustKenar = () => (document.querySelector<HTMLElement>('.nav')?.getBoundingClientRect().bottom || 0) + (document.querySelector<HTMLElement>('.subnav.show')?.offsetHeight || 0);
+  let kapaniyor = 0;
   const fab = document.createElement('button');
   fab.type = 'button'; fab.className = 'ls-fab';
   fab.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>';
@@ -212,10 +216,22 @@ export function listen(): Clean {
     const bos = p ? (sagda ? en - p.right : p.left) : 0;
     const yan = bos >= 72 && innerHeight >= 480; // 56 px çubuk ve iki yanında boşluk
     if (yan !== box.classList.contains('side')) { tasi(false, false); box.classList.remove('side'); }
-    tasi(yan || oynuyor, !yan);
+    const ust = ustKenar();
+    box.style.setProperty('--ls-ust', `${Math.round(ust)}px`);
+    fab.style.setProperty('--ls-ust', `${Math.round(ust)}px`);
+    // Oynatıcının akıştaki yeri menünün arkasında kaldı mı
+    const disarida = !yan && (yer.isConnected ? yer : box).getBoundingClientRect().bottom < ust;
+    let cubuk = !yan && oynuyor && (!dar.matches || disarida);
+    // Durdurunca ince çubuk önce sağdaki düğmeye doğru toplanır
+    if (!oynuyor && !yan && disarida && dar.matches && !az.matches && box.classList.contains('on')) {
+      cubuk = true;
+      if (!kapaniyor) { box.classList.add('kapan'); kapaniyor = window.setTimeout(() => { box.classList.remove('kapan', 'on'); kapaniyor = 0; yerlestir(); }, 300); }
+    } else { if (kapaniyor) clearTimeout(kapaniyor); kapaniyor = 0; box.classList.remove('kapan'); }
+    tasi(yan || cubuk, !yan);
     box.classList.toggle('side', yan);
-    box.classList.toggle('on', oynuyor);
-    document.documentElement.classList.toggle('listen-dock', oynuyor && !yan);
+    box.classList.toggle('oynar', oynuyor);
+    box.classList.toggle('on', yan ? oynuyor : cubuk);
+    document.documentElement.classList.toggle('listen-dock', cubuk && !dar.matches);
     const ara = Math.min(24, bos - 64);
     let x = yan ? (sagda ? p!.right + ara : p!.left - 56 - ara) : 0;
     // Sayfa başlığı ekrandayken (yazı henüz aşağıda) çubuk başlık metninin de soluna çekilir
@@ -224,7 +240,7 @@ export function listen(): Clean {
     box.style.left = yan ? `${Math.round(x)}px` : '';
     box.classList.toggle('gor', yan && (oynuyor || (p!.top < innerHeight * 0.6 && p!.bottom > innerHeight * 0.5)));
     fab.setAttribute('aria-label', play.dataset.lPlay || '');
-    fab.classList.toggle('gor', !yan && !oynuyor && !!p && box.getBoundingClientRect().bottom < 60 && p.bottom > innerHeight * 0.6);
+    fab.classList.toggle('gor', disarida && !oynuyor && !kapaniyor && !!p && p.bottom > innerHeight * 0.3);
   };
   let kare = 0;
   const iz = () => { if (!kare) kare = requestAnimationFrame(() => { kare = 0; if (!box.hidden) yerlestir(); }); };
@@ -260,7 +276,7 @@ export function listen(): Clean {
     if (!cur) return;
     const r = cur.getBoundingClientRect();
     if (!r.height) return; // gizli öğe: sayfa boşa kaydırılmaz
-    const ust = 130, alt = innerHeight - (document.documentElement.classList.contains('listen-dock') ? 100 : 30);
+    const ust = dar.matches && !box.classList.contains('side') ? ustKenar() + 62 : 130, alt = innerHeight - (document.documentElement.classList.contains('listen-dock') ? 100 : 30);
     const uzun = r.height > alt - ust;
     let orta = (r.top + r.bottom) / 2, gorunur = r.top >= ust && r.bottom <= alt;
     if (uzun) { // uzun blok: okunan yerin bloktaki oranı
@@ -448,6 +464,10 @@ export function listen(): Clean {
   addEventListener('pagehide', onLeave);
   addEventListener('scroll', iz, { passive: true });
   addEventListener('resize', iz);
+  // İçindekiler şeridi açılıp kapanınca düğme ve çubuk da yerini alır
+  let serit = false;
+  const izleyici = new MutationObserver(() => { const v = document.documentElement.classList.contains('sub-on'); if (v !== serit) { serit = v; iz(); } });
+  izleyici.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   const sonra = setTimeout(iz, 800); // giriş canlandırmaları bitince yazının yeri kesinleşir
   document.addEventListener('astro:before-preparation', onLeave);
   synth.cancel();
@@ -473,6 +493,8 @@ export function listen(): Clean {
     cancelAnimationFrame(kare);
     tasi(false, false);
     fab.remove();
+    izleyici.disconnect();
+    clearTimeout(kapaniyor);
     document.documentElement.classList.remove('listen-dock');
     document.removeEventListener('click', onBlock);
     document.removeEventListener('keydown', onKey);

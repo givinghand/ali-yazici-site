@@ -45,7 +45,7 @@
 .ls-step:not(:disabled):hover, .ls-stop:hover { background: color-mix(in srgb, var(--ink) 8%, transparent) !important; color: var(--ink) !important }
 .ls-rate { min-width: 46px; height: 32px; padding: 0 10px !important; border-radius: 999px !important; border: 1px solid var(--rule) !important; font: 600 13px/1 var(--mono) !important; color: var(--ink) !important; font-variant-numeric: tabular-nums; transition: border-color .25s }
 .ls-rate:hover { border-color: var(--acc) !important }
-.listen:not(.on) .ls-step { display: none }
+.listen:not(.on):not(.oynar) .ls-step { display: none }
 
 .listen.done .ls-bar { animation: ls-done .9s var(--ease) }
 @keyframes ls-done { 40% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--acc) 35%, transparent) } }
@@ -71,17 +71,47 @@ html.listen-dock :is(.oner, .rtoast) { bottom: 96px }
 .listen .ls-stop[hidden] { display: none }
 .ls-note { margin: 8px 18px 0; font: 400 12.5px/1.4 var(--body); color: var(--ink-2) }
 
-/* Dar ekran: aşağı inildiğinde takip eden oynat düğmesi. Sol alt köşede; yukarı çık düğmesi sağda */
-.ls-fab { position: fixed; left: 18px; bottom: max(24px, env(safe-area-inset-bottom)); z-index: 60; display: none; place-items: center; width: 52px; height: 52px; padding: 0; border: 0; border-radius: 50%; background: var(--acc); color: #fff; cursor: pointer;
-  box-shadow: 0 0 0 5px color-mix(in srgb, var(--acc) 18%, transparent), 0 14px 28px -10px rgba(8, 24, 40, .55); opacity: 0; visibility: hidden; transform: translateY(18px) scale(.6);
-  transition: opacity .3s, transform .45s var(--ease), visibility 0s .45s }
-.ls-fab.gor { opacity: 1; visibility: visible; transform: none; transition: opacity .35s, transform .55s cubic-bezier(.34, 1.56, .64, 1), visibility 0s }
-.ls-fab:active { transform: scale(.92) }
-.ls-fab svg { width: 24px; height: 24px; fill: currentColor; margin-left: 2px }
-body.paper .ls-fab { background: var(--ink); color: var(--paper); box-shadow: 0 14px 28px -12px rgba(0, 0, 0, .55) }
+/* Dar ekran: oynatıcı ekrandan çıkınca sağ üstte, menü ve içindekiler şeridinin altında beliren oynat düğmesi */
+.ls-fab { position: fixed; right: 12px; top: calc(var(--ls-ust, 68px) + 10px); z-index: 60; display: none; place-items: center; width: 46px; height: 46px; padding: 0; border: 0; border-radius: 50%; background: var(--acc); color: #fff; cursor: pointer;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--acc) 16%, transparent), 0 12px 24px -10px rgba(8, 24, 40, .6); opacity: 0; visibility: hidden; transform: translateX(64px) scale(.5) rotate(90deg);
+  transition: opacity .25s, transform .4s var(--ease), top .5s var(--ease), visibility 0s .4s }
+.ls-fab.gor { opacity: 1; visibility: visible; transform: none; transition: opacity .3s, transform .6s cubic-bezier(.34, 1.56, .64, 1), top .5s var(--ease), visibility 0s }
+.ls-fab::after { content: ''; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--acc); opacity: 0; pointer-events: none }
+.ls-fab.gor::after { animation: ls-ping 1.1s .35s 2 ease-out }
+.ls-fab:active { transform: scale(.88) }
+.ls-fab svg { width: 22px; height: 22px; fill: currentColor; margin-left: 2px }
+body.paper .ls-fab { background: var(--ink); color: var(--paper); box-shadow: 0 12px 24px -12px rgba(0, 0, 0, .55) }
+body.paper .ls-fab::after { border-color: var(--ink) }
 body.bt-gorunur .ls-fab { opacity: 0; pointer-events: none }
-@media (max-width: 960px) { .ls-fab { display: grid } }
-@media (prefers-reduced-motion: reduce) { .ls-fab { transition: none } }
+@media (max-width: 960px) {
+  .ls-fab { display: grid }
+  /* Okurken: aynı yerden sola doğru açılan ince yatay çubuk */
+  .listen.on:not(.side) { left: auto; right: 8px; top: calc(var(--ls-ust, 68px) + 6px); bottom: auto; width: min(640px, calc(100vw - 16px)); transform: none; transition: top .5s var(--ease); animation: ls-ac .6s var(--ease) both }
+  .listen.on:not(.side) .ls-bar { gap: 6px; padding: 4px 6px 4px 4px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07), 0 10px 22px -12px rgba(3, 12, 22, .65) }
+  .listen.on:not(.side) .ls-play { width: 34px; height: 34px }
+  .listen.on:not(.side) .ls-play svg { width: 16px; height: 16px }
+  .listen.on:not(.side) .ls-main { gap: 5px }
+  .listen.on:not(.side) .ls-lbl { display: block; font-size: 12.5px; white-space: nowrap }
+  .listen.on:not(.side) .ls-time { display: none }
+  .listen.on:not(.side) .ls-track { height: 2px }
+  .listen.on:not(.side) :is(.ls-step, .ls-stop) { width: 28px; height: 32px }
+  .listen.on:not(.side) .ls-rate { min-width: 38px; height: 26px; padding: 0 5px !important; font-size: 12px !important }
+  .listen.on:not(.side) :is(.ls-main, .ls-ctl > *) { animation: ls-belir .4s .18s var(--ease) both }
+  .listen.on:not(.side) .ls-ctl > :nth-child(2) { animation-delay: .23s }
+  .listen.on:not(.side) .ls-ctl > :nth-child(3) { animation-delay: .28s }
+  .listen.on:not(.side) .ls-ctl > :nth-child(4) { animation-delay: .33s }
+  .listen.kapan.on:not(.side) { animation: ls-kapa .3s cubic-bezier(.6, 0, .8, .4) forwards; pointer-events: none }
+  .listen.kapan.on:not(.side) :is(.ls-main, .ls-ctl > *) { animation: none; opacity: 0; transition: opacity .12s }
+}
+/* Oynatma ve duraklatmada düğme kısa bir nabız atar */
+.ls-play svg { animation: ls-nabiz .35s var(--ease) }
+.listen.playing .ls-play svg { animation-name: ls-nabiz2 }
+@keyframes ls-nabiz { from { transform: scale(.55) } }
+@keyframes ls-nabiz2 { from { transform: scale(.55) } }
+@keyframes ls-ac { from { clip-path: inset(0 0 0 calc(100% - 46px) round 999px); translate: 0 4px } to { clip-path: inset(-30px -30px -30px -30px round 999px); translate: 0 0 } }
+@keyframes ls-kapa { from { clip-path: inset(0 0 0 0 round 999px) } to { clip-path: inset(0 0 0 calc(100% - 46px) round 999px); opacity: .2 } }
+@keyframes ls-belir { from { opacity: 0; transform: translateX(14px) } }
+@media (prefers-reduced-motion: reduce) { .ls-fab, .ls-fab::after, .ls-play svg, .listen.on:not(.side), .listen.on:not(.side) :is(.ls-main, .ls-ctl > *) { animation: none !important; transition: none !important } }
 @media print { .ls-fab { display: none } }
 
 /* Okunan blok */
@@ -115,12 +145,6 @@ body.bt-gorunur .ls-fab { opacity: 0; pointer-events: none }
   .ls-play { width: 40px; height: 40px }
   .ls-step { width: 32px; height: 32px }
   .ls-lbl { font-size: 13.5px; white-space: normal }
-  .listen.on:not(.side) { width: calc(100vw - 16px); bottom: max(8px, env(safe-area-inset-bottom)) }
-  .listen.on:not(.side) .ls-bar { gap: 8px; padding: 7px 6px 7px 7px }
-  .listen.on:not(.side) .ls-time { display: none }
-  .listen.on:not(.side) .ls-lbl { display: block; white-space: nowrap }
-  .listen.on:not(.side) :is(.ls-step, .ls-stop) { width: 30px }
-  .listen.on:not(.side) .ls-rate { min-width: 40px; padding: 0 6px !important }
 }
 @media (prefers-reduced-motion: reduce) { .listen.playing .ls-play::after { animation: none } }
 

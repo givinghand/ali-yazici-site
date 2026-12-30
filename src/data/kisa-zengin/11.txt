@@ -1,0 +1,780 @@
+@canak-temel
+tr
+U Soket temel, ortasında prefabrik kolonun gireceği boşluk bulunan tekil temeldir. Kolon boşluğa oturtulur, kamalarla ayarlanır ve çevresi harç ya da betonla doldurulur. Sanayi yapılarında sık kullanılır. Soket derinliği kolon boyutuna göre hesaplanır.
+N Soket tabanı kotunu kolon gelmeden ölçün.
+N Soket içini temiz ve susuz tutun.
+N Dolgu harcını boşluksuz yerleştirin.
+H Soket tabanındaki çamur ve molozu temizlemeden kolonu indirmek.
+O Temel aks ve kot ölçümlerini montaj öncesi tabloyla onaylatın.
+T Kotu doğru soket, montajda kırma ve altlık kesme giderini önler.
+Q Kolon nasıl sabitlenir? | Kamalarla şaküle alınıp dolgu dayanımını alana kadar desteklenir.
+Q Ankrajlı birleşim farkı? | Kolon plakayla bulonlara bağlanır, sokete girmez.
+S Mumun şamdandaki yuvaya oturması gibi.
+en
+U A socket footing is a pad with a cup that receives a precast column. The column is seated, adjusted with wedges and grouted in. It is common in industrial buildings; socket depth follows column size.
+N Survey the socket base before the column arrives.
+N Keep the socket clean and dry.
+N Fill the grout without voids.
+H Lowering the column onto mud and debris.
+O Approve footing axis and level surveys before erection.
+T A correct level avoids breaking out and shim cutting.
+Q How is the column held? | Wedged plumb and propped until the fill gains strength.
+Q Versus bolted bases? | A bolted column sits on a plate, not in a socket.
+S Like a candle seated in its holder.
+de
+U Das Köcherfundament ist ein Einzelfundament mit Öffnung für die Fertigteilstütze, die mit Keilen ausgerichtet und vergossen wird. Im Industriebau verbreitet.
+N Köchersohle vorab einmessen.
+N Köcher sauber und trocken halten.
+N Hohlraumfrei vergießen.
+H Auf Schlamm und Schutt absetzen.
+O Aufmaß vor Montage freigeben.
+T Richtige Höhe spart Stemmarbeit.
+Q Befestigung? | Verkeilt und abgestützt bis zur Festigkeit.
+Q Unterschied zur Fußplatte? | Die wird verschraubt.
+S Wie eine Kerze im Halter.
+fr
+U La fondation à encuvement est une semelle avec un fût recevant le poteau préfabriqué, calé puis scellé. Courante en bâtiments industriels.
+N Relevez le fond du fût avant la pose.
+N Gardez-le propre et sec.
+N Scellez sans vide.
+H Poser sur boue et gravats.
+O Validez les relevés avant montage.
+T Un bon niveau évite repiquage.
+Q Maintien ? | Cales et étais jusqu’à la prise.
+Q Et la platine ? | Elle se boulonne.
+S Comme une bougie dans son bougeoir.
+es
+U La zapata de cáliz es aislada con un hueco que recibe el pilar prefabricado, acuñado y rellenado. Habitual en naves.
+N Mida el fondo antes del montaje.
+N Manténgalo limpio y seco.
+N Rellene sin huecos.
+H Apoyar sobre barro y escombro.
+O Apruebe mediciones antes de montar.
+T Buena cota evita picar y calzar.
+Q ¿Cómo se sujeta? | Cuñas y puntales hasta endurecer.
+Q ¿Y con pernos? | Se atornilla a placa.
+S Como una vela en su portavelas.
+ar
+U أساس الجيب قاعدة منفردة بفجوة تستقبل العمود الجاهز، يضبط بالأوتاد ثم يُملأ حوله، وهو شائع في المنشآت الصناعية.
+N قِس قاع الجيب قبل وصول العمود.
+N أبقه نظيفًا وجافًا.
+N املأ دون فراغ.
+H إنزال العمود على طين وأنقاض.
+O اعتمد القياسات قبل التركيب.
+T المنسوب الصحيح يمنع التكسير.
+Q كيف يُثبت؟ | بالأوتاد والدعم حتى تصلب الملء.
+Q وما فرقه عن البراغي؟ | ذاك يربط بلوح.
+S مثل شمعة في شمعدان.
+ru
+U Стаканный фундамент — отдельный фундамент с гнездом для сборной колонны, которую выверяют клиньями и замоноличивают. Обычен в промзданиях.
+N Заранее снимите отметку дна стакана.
+N Держите чистым и сухим.
+N Заполняйте без пустот.
+H Ставить колонну на грязь и мусор.
+O Согласуйте съёмку до монтажа.
+T Верная отметка избавит от долбёжки.
+Q Как фиксируют? | Клинья и подкосы до набора прочности.
+Q А на болтах? | Крепится плитой.
+S Как свеча в подсвечнике.
+@sehim
+tr
+U Sehim, yük altında elemanın ilk konumundan aşağı kaymasıdır. Yük, açıklık, kesit derinliği ve malzeme rijitliği sehimi belirler. Betonda sünme nedeniyle zamanla artar. Yönetmelikler açıklığa bağlı sınırlar koyar.
+N Projede ters sehim istenip istenmediğine bakın.
+N Kalıp sökümünü dayanım ve süreye göre yapın.
+N Şüpheli elemanda ölçüm alıp kaydedin.
+H Taze döşemeye erken yük koymak. Kalıcı sehim oluşur.
+O Büyük açıklıklarda cam ve cephe detaylarını sehim payıyla çizin.
+T Doğru söküm sırası sonradan şap kalınlaştırma ve güçlendirme giderini önler.
+Q Sehim tehlikeli mi? | Sınır içindeyse normaldir; artıyorsa ve çatlak varsa mühendise danışın.
+Q Nasıl azaltılır? | Derinliği artırmak en etkili yoldur.
+S Yüklü kitap rafının ortasından sarkması.
+en
+U Deflection is the downward movement of a member under load. Load, span, depth and stiffness govern it. In concrete it grows over time by creep. Codes limit it relative to span.
+N Check if pre-camber is specified.
+N Strike formwork by strength and time.
+N Measure and record doubtful members.
+H Loading a young slab. Permanent deflection results.
+O Detail glazing and façades with deflection allowance on long spans.
+T Correct striking sequence avoids thick screed and strengthening.
+Q Is it dangerous? | Normal within limits; consult if growing with cracks.
+Q How to reduce it? | More depth is most effective.
+S Like a loaded bookshelf sagging.
+de
+U Durchbiegung ist die Verschiebung nach unten unter Last. Last, Spannweite, Höhe und Steifigkeit bestimmen sie; bei Beton wächst sie durch Kriechen. Normen begrenzen sie.
+N Überhöhung im Plan prüfen.
+N Nach Festigkeit ausschalen.
+N Verdächtige Bauteile messen.
+H Junge Decke belasten.
+O Fassaden mit Verformungsreserve detaillieren.
+T Richtiges Ausschalen spart Sanierung.
+Q Gefährlich? | In Grenzen normal, wachsend prüfen.
+Q Verringern? | Höhe erhöhen.
+S Wie ein Bücherbrett.
+fr
+U La flèche est le déplacement vers le bas sous charge. Elle dépend de la charge, portée, hauteur et raideur ; le fluage l’augmente avec le temps. Les normes la limitent.
+N Vérifiez la contre-flèche.
+N Décoffrez selon résistance.
+N Mesurez les éléments douteux.
+H Charger une dalle jeune.
+O Détaillez les façades avec jeu.
+T Bon décoffrage évite des reprises.
+Q Dangereux ? | Normal dans les limites.
+Q La réduire ? | Augmenter la hauteur.
+S Comme une étagère chargée.
+es
+U La flecha es el descenso bajo carga. Depende de carga, luz, canto y rigidez; en hormigón crece por fluencia. La norma la limita.
+N Revise la contraflecha.
+N Desencofre según resistencia.
+N Mida las piezas dudosas.
+H Cargar una losa joven.
+O Detalle fachadas con holgura.
+T Buen desencofrado evita reparaciones.
+Q ¿Peligrosa? | Normal dentro de límites.
+Q ¿Reducirla? | Más canto.
+S Como una balda cargada.
+ar
+U الترخيم هبوط العنصر تحت الحمل، يحدده الحمل والبحر والعمق والصلابة، ويزداد في الخرسانة بالزحف. الأكواد تحدده بنسبة من البحر.
+N تحقق من الحدبة المسبقة.
+N فك القالب حسب المقاومة والمدة.
+N قِس العناصر المشكوك فيها.
+H تحميل بلاطة حديثة.
+O فصّل الواجهات بخلوص للترخيم.
+T الفك الصحيح يمنع التقوية.
+Q هل خطر؟ | طبيعي ضمن الحدود.
+Q كيف يقل؟ | بزيادة العمق.
+S مثل رف كتب محمّل.
+ru
+U Прогиб — смещение вниз под нагрузкой; зависит от нагрузки, пролёта, высоты и жёсткости, в бетоне растёт от ползучести. Нормы ограничивают.
+N Проверьте строительный подъём.
+N Распалубка по прочности.
+N Замеряйте сомнительные элементы.
+H Нагружать молодую плиту.
+O Фасады с допуском на прогиб.
+T Верная распалубка избавит от ремонта.
+Q Опасен? | В пределах нормы нет.
+Q Как уменьшить? | Увеличить высоту.
+S Как книжная полка.
+@merdiven
+tr
+U Merdiven; basamak, rıht, sahanlık ve korkuluktan oluşur. Rahat yürüyüş için basamak genişliği ve yüksekliği orantılı olmalıdır. Betonarme merdivende taşıyıcı plak donatısı projeye göre yapılır. Yangın kaçış merdivenlerinin ayrı kuralları vardır.
+N Kat yüksekliğinden rıht sayısını hesaplayın.
+N Kalıpta her basamağın kotunu işaretleyin.
+N Bitiş kaplaması kalınlığını kaba betonda hesaba katın.
+H Kaplama payını unutup ilk ya da son basamağı farklı yükseklikte bırakmak.
+O Merdiven kovasının kaplama dahil kesitini imalattan önce çizin.
+T Doğru kaba imalat, sonradan kırma ve düzeltme harcını önler.
+Q Rahat ölçü ne? | Yaygın kural 2 rıht + 1 basamak yaklaşık 63 cm’dir; yönetmelik sınırlarına uyun.
+Q Sahanlık ne zaman? | Uzun kollarda dinlenme için gerekir.
+S Yürürken adımın ritmi gibi: tek farklı basamak ayağı şaşırtır.
+en
+U A stair consists of treads, risers, landings and guards. Tread and riser must be proportioned for comfort. In concrete stairs the slab is reinforced as designed. Escape stairs have their own rules.
+N Work out risers from floor height.
+N Mark each step level on the formwork.
+N Allow for finish thickness in the structure.
+H Forgetting finishes, leaving the first or last step unequal.
+O Draw the stair section with finishes before building.
+T Accurate structure avoids hacking and repair mortar.
+Q Comfortable size? | A common rule is 2 risers plus 1 tread about 63 cm, within code limits.
+Q When a landing? | Long flights need one to rest.
+S Like walking rhythm: one odd step trips you.
+de
+U Die Treppe besteht aus Auftritt, Steigung, Podest und Geländer. Schrittmaß muss stimmen; Stahlbetonläufe nach Plan bewehrt. Fluchttreppen haben eigene Regeln.
+N Steigungen aus Geschosshöhe berechnen.
+N Stufenhöhen an der Schalung anzeichnen.
+N Belagdicke einrechnen.
+H Belag vergessen, erste Stufe ungleich.
+O Schnitt mit Belag vorab zeichnen.
+T Genauer Rohbau spart Nacharbeit.
+Q Bequemes Maß? | 2 Steigungen + 1 Auftritt etwa 63 cm.
+Q Wann Podest? | Bei langen Läufen.
+S Wie ein Gehrhythmus.
+fr
+U L’escalier comprend marches, contremarches, paliers et garde-corps, proportionnés pour le confort. La paillasse béton est armée selon plan. Les issues de secours ont leurs règles.
+N Calculez les contremarches depuis la hauteur.
+N Tracez chaque niveau au coffrage.
+N Comptez l’épaisseur des revêtements.
+H Oublier le revêtement et créer une marche inégale.
+O Dessinez la coupe finie avant.
+T Un gros œuvre juste évite les reprises.
+Q Dimension confortable ? | 2 h + g d’environ 63 cm.
+Q Palier ? | Sur les volées longues.
+S Comme le rythme de la marche.
+es
+U La escalera tiene huellas, contrahuellas, descansillos y barandilla, proporcionados para comodidad. La losa se arma según plano. Las de evacuación tienen normas propias.
+N Calcule contrahuellas desde la altura.
+N Marque cada nivel en el encofrado.
+N Cuente el espesor del acabado.
+H Olvidar el acabado y dejar un peldaño distinto.
+O Dibuje la sección acabada antes.
+T Estructura precisa evita reparaciones.
+Q ¿Medida cómoda? | 2 contrahuellas + 1 huella, unos 63 cm.
+Q ¿Descansillo? | En tramos largos.
+S Como el ritmo al andar.
+ar
+U الدرج درجات وقوائم وبسطات ودرابزين بنسب مريحة، وتسلح بلاطته حسب المشروع، ولأدراج الهروب قواعد خاصة.
+N احسب عدد القوائم من ارتفاع الدور.
+N علّم منسوب كل درجة على القالب.
+N احسب سماكة التشطيب.
+H نسيان التشطيب فتختلف الدرجة الأولى.
+O ارسم المقطع النهائي قبل التنفيذ.
+T دقة العظم تمنع التكسير.
+Q المقاس المريح؟ | قائمتان + نائمة نحو 63 سم ضمن الكود.
+Q متى البسطة؟ | في القلبات الطويلة.
+S مثل إيقاع المشي، درجة مختلفة تعثرك.
+ru
+U Лестница: проступи, подступенки, площадки, ограждения в удобных пропорциях. Плиту армируют по проекту; у эвакуационных свои правила.
+N Рассчитайте ступени по высоте этажа.
+N Отметьте уровни на опалубке.
+N Учтите толщину отделки.
+H Забыть отделку и получить разную ступень.
+O Начертите разрез с отделкой заранее.
+T Точный каркас избавит от переделок.
+Q Удобный размер? | 2 подступенка + проступь около 63 см.
+Q Площадка? | На длинных маршах.
+S Как ритм шага.
+@yayili-yuk
+tr
+U Yayılı yük, bir alana ya da boya dağılan yüktür. Döşemede kN/m², kirişte kN/m olarak gösterilir. Kaplama, duvar ve kullanım yükü böyle tanımlanır. Tekil yüke göre kesitte daha yumuşak bir etki yapar.
+N Projedeki döşeme yük değerlerini öğrenin.
+N İstif yükünü alana yayarak hesaplayın.
+N Palet altına kalas koyup yükü dağıtın.
+H Bir döşemenin yük değerinin her noktada tek bir ağır cisme de yeteceğini sanmak.
+O Depo ve teknik hacim yük değerlerini planlara yazın.
+T Dağıtılmış istif, ek dikme ve çatlak onarımı giderini azaltır.
+Q Tekil yükten farkı? | Tekil yük bir noktada, yayılı yük alana dağılır.
+Q Döşeme ağırlığı hangisi? | Kalıcı yayılı yüktür.
+S Kar yorganı gibi: ağırlık her yere eşit yayılır.
+en
+U A distributed load spreads over an area or length, in kN/m² on slabs and kN/m on beams. Finishes, walls and use loads are described this way. It acts more gently than a point load.
+N Learn the slab load values in the design.
+N Calculate stored material spread over area.
+N Put planks under pallets to spread it.
+H Assuming a slab rating covers a single heavy object anywhere.
+O Note store and plant room loads on drawings.
+T Spreading storage reduces props and crack repair.
+Q Versus point load? | A point load sits in one spot.
+Q Is self weight distributed? | Yes, a permanent distributed load.
+S Like a blanket of snow spread evenly.
+de
+U Eine Flächen- oder Streckenlast verteilt sich, in kN/m² oder kN/m. Beläge, Wände, Nutzung werden so angesetzt; milder als Einzellasten.
+N Lastwerte aus dem Plan kennen.
+N Lagergut auf Fläche rechnen.
+N Bohlen unter Paletten legen.
+H Flächenlastwert mit Einzellast verwechseln.
+O Lager- und Technikraumlasten vermerken.
+T Verteilte Lagerung spart Stützen.
+Q Einzellast? | Wirkt an einem Punkt.
+Q Eigengewicht? | Ständige Flächenlast.
+S Wie eine Schneedecke.
+fr
+U La charge répartie s’étale sur une surface ou longueur, en kN/m² ou kN/m : revêtements, murs, exploitation. Plus douce qu’une charge ponctuelle.
+N Connaissez les valeurs du projet.
+N Répartissez le stockage par surface.
+N Madriers sous les palettes.
+H Croire qu’elle couvre toute charge ponctuelle.
+O Notez les charges des locaux.
+T Stockage réparti : moins d’étais.
+Q Ponctuelle ? | En un point.
+Q Poids propre ? | Permanent réparti.
+S Comme un manteau de neige.
+es
+U La carga repartida se extiende en área o longitud, en kN/m² o kN/m: acabados, muros, uso. Actúa más suave que la puntual.
+N Conozca los valores del proyecto.
+N Calcule acopios por área.
+N Tablones bajo palés.
+H Creer que vale para cualquier carga puntual.
+O Anote cargas de almacenes y técnicas.
+T Repartir acopios ahorra puntales.
+Q ¿Puntual? | En un punto.
+Q ¿Peso propio? | Permanente repartida.
+S Como una manta de nieve.
+ar
+U الحمل الموزع ينتشر على مساحة أو طول بوحدة كن/م² أو كن/م، كالتشطيبات والجدران والاستعمال، وتأثيره ألطف من المركز.
+N اعرف قيم الأحمال من المشروع.
+N احسب التخزين موزعًا على المساحة.
+N ضع ألواحًا تحت المنصات.
+H ظن أن القيمة تكفي لأي حمل مركز.
+O دوّن أحمال المستودعات وغرف الأجهزة.
+T توزيع التخزين يوفر دعامات.
+Q وما المركز؟ | في نقطة.
+Q وزن البلاطة؟ | حمل دائم موزع.
+S مثل غطاء ثلج متساوٍ.
+ru
+U Распределённая нагрузка действует по площади или длине, в кН/м² или кН/м: отделка, стены, эксплуатация. Мягче сосредоточенной.
+N Знайте значения из проекта.
+N Считайте складирование на площадь.
+N Доски под поддоны.
+H Считать, что норма по площади покроет точечный груз.
+O Отмечайте нагрузки складов и техпомещений.
+T Распределённое складирование — меньше стоек.
+Q Сосредоточенная? | В точке.
+Q Собственный вес? | Постоянная распределённая.
+S Как снежное одеяло.
+@mesnet-tepkisi
+tr
+U Mesnet tepkisi, mesnedin elemandan gelen yükü dengelemek için uyguladığı kuvvettir. Denge gereği tepkilerin toplamı yüke eşittir. Kolon, temel ve bağlantı hesabının başlangıç verisidir.
+N Projede kolon yük tablosunu inceleyin.
+N Kirişin hangi mesnede ne kadar yük verdiğini görün.
+N Çelik birleşimde bulon hesabının tepkiye göre yapıldığını kontrol edin.
+H Simetrik olmayan yükte iki mesnedin eşit tepki verdiğini varsaymak.
+O Temel ve kolon yük tablosunu revizyonlarla birlikte güncel tutun.
+T Doğru tepki değerleri gereksiz büyük temel ve bağlantıyı önler.
+Q Nasıl bulunur? | Denge denklemleriyle; yapıda analiz programı yapar.
+Q Tekil yük ortadaysa? | İki mesnet yükü yarı yarıya paylaşır.
+S Tahterevallide ağır olan uç daha çok bastırır; destekler de öyle paylaşır.
+en
+U A support reaction is the force a support applies to balance the load. By equilibrium the reactions add up to the load. It is the starting data for columns, footings and connections.
+N Study the column load table.
+N See how much each support receives from a beam.
+N Check steel bolts are designed from reactions.
+H Assuming equal reactions under unsymmetrical load.
+O Keep the load table updated with revisions.
+T Accurate reactions avoid oversized footings and joints.
+Q How found? | From equilibrium; software does it for buildings.
+Q Central point load? | Each support takes half.
+S Like a seesaw: supports share by position.
+de
+U Die Auflagerkraft ist die Kraft, die das Auflager zum Ausgleich ausübt; ihre Summe gleicht der Last. Grundlage für Stützen, Fundamente, Anschlüsse.
+N Stützenlasttabelle lesen.
+N Lastanteil je Auflager ansehen.
+N Schrauben nach Auflagerkräften prüfen.
+H Bei unsymmetrischer Last gleiche Kräfte annehmen.
+O Lasttabelle mit Revisionen pflegen.
+T Genaue Werte vermeiden Überdimensionierung.
+Q Berechnung? | Gleichgewicht.
+Q Last in der Mitte? | Je die Hälfte.
+S Wie eine Wippe.
+fr
+U La réaction d’appui est la force par laquelle l’appui équilibre la charge ; leur somme égale la charge. Base des poteaux, semelles et assemblages.
+N Lisez le tableau des descentes de charges.
+N Voyez la part de chaque appui.
+N Vérifiez les boulons sur les réactions.
+H Croire égales les réactions sous charge dissymétrique.
+O Tenez le tableau à jour.
+T Des valeurs justes évitent le surdimensionnement.
+Q Calcul ? | Par l’équilibre.
+Q Charge au milieu ? | Moitié chacun.
+S Comme une balançoire.
+es
+U La reacción de apoyo es la fuerza con que el apoyo equilibra la carga; su suma iguala la carga. Base de pilares, zapatas y uniones.
+N Lea el cuadro de cargas.
+N Vea cuánto recibe cada apoyo.
+N Compruebe tornillos según reacciones.
+H Suponer iguales con carga asimétrica.
+O Actualice el cuadro con revisiones.
+T Valores correctos evitan sobredimensionar.
+Q ¿Cómo se halla? | Por equilibrio.
+Q ¿Carga centrada? | Mitad cada uno.
+S Como un balancín.
+ar
+U رد فعل المسند قوة يقدمها المسند لموازنة الحمل، ومجموعها يساوي الحمل، وهو أساس تصميم الأعمدة والقواعد والوصلات.
+N ادرس جدول أحمال الأعمدة.
+N اعرف نصيب كل مسند.
+N تحقق من حساب البراغي على الردود.
+H افتراض تساوي الردين مع حمل غير متماثل.
+O حدّث الجدول مع المراجعات.
+T القيم الصحيحة تمنع التضخيم.
+Q كيف تحسب؟ | بمعادلات الاتزان.
+Q حمل في الوسط؟ | نصف لكل مسند.
+S مثل الأرجوحة المتوازنة.
+ru
+U Опорная реакция — сила опоры, уравновешивающая нагрузку; сумма реакций равна нагрузке. Основа расчёта колонн, фундаментов и узлов.
+N Изучите таблицу нагрузок на колонны.
+N Смотрите долю каждой опоры.
+N Проверьте болты по реакциям.
+H Считать равными при несимметричной нагрузке.
+O Обновляйте таблицу по изменениям.
+T Точные значения избавят от переразмеривания.
+Q Как найти? | Из равновесия.
+Q Груз в середине? | По половине.
+S Как качели.
+@asma-sistem
+tr
+U Asma sistemde taşıyıcı elemanlar çekmeye çalışan kablolardır; yük kablodan kuleye, oradan temele ve ankraj bloklarına iner. Köprülerde ve geniş açıklıklı çatılarda kullanılır. Rüzgâr ve titreşim etkisi tasarımda önemlidir.
+N Kablo gerilim değerlerini tasarımdan takip edin.
+N Germe sırasını ve ölçüm noktalarını uygulayın.
+N Ankraj ve sele noktalarını korozyona karşı koruyun.
+H Kablo bağlantı detaylarını bakıma ulaşılamayacak şekilde kapatmak.
+O Bakım için erişim ve muayene planını teslim dosyasına koyun.
+T Düzenli bakım, kablo değişiminden çok daha ucuzdur.
+Q Gergi köprüden farkı ne? | Eğik askılı köprüde kablolar doğrudan kuleden tabliyeye iner; asma köprüde ana kablo ve düşey askılar vardır.
+Q Neden büyük açıklık? | Çelik çekmede çok verimlidir.
+S Çamaşır ipine asılan çamaşır gibi: yük iple direklere gider.
+en
+U In a suspended structure cables work in tension; load passes from cable to towers, foundations and anchor blocks. It is used in bridges and long span roofs. Wind and vibration matter greatly.
+N Follow cable forces from the design.
+N Apply the stressing order and check points.
+N Protect anchorages and saddles from corrosion.
+H Enclosing connections so maintenance cannot reach.
+O Include access and inspection plans in handover.
+T Regular maintenance is far cheaper than cable replacement.
+Q Versus cable stayed? | Stays run straight to the deck; suspension bridges have main cables and hangers.
+Q Why long spans? | Steel is very efficient in tension.
+S Like washing on a line: load goes to the posts.
+de
+U Bei Hängekonstruktionen tragen Seile auf Zug; die Last geht über Pylone, Fundamente und Ankerblöcke ab. Für Brücken und weite Dächer; Wind und Schwingung wichtig.
+N Seilkräfte überwachen.
+N Spannfolge einhalten.
+N Verankerungen vor Korrosion schützen.
+H Anschlüsse unzugänglich verkleiden.
+O Zugangs- und Prüfplan übergeben.
+T Wartung ist billiger als Seiltausch.
+Q Schrägseil? | Seile laufen direkt zum Deck.
+Q Warum weit? | Stahl ist im Zug effizient.
+S Wie eine Wäscheleine.
+fr
+U Dans une structure suspendue les câbles travaillent en traction ; la charge va aux pylônes, fondations et massifs. Ponts et grandes toitures ; vent et vibrations comptent.
+N Suivez les tensions.
+N Respectez l’ordre de mise en tension.
+N Protégez ancrages et selles.
+H Cacher les liaisons sans accès.
+O Remettez un plan d’inspection.
+T L’entretien coûte moins qu’un câble neuf.
+Q Pont à haubans ? | Haubans directs au tablier.
+Q Pourquoi grand ? | L’acier excelle en traction.
+S Comme une corde à linge.
+es
+U En las estructuras colgantes los cables trabajan a tracción; la carga pasa a torres, cimientos y macizos. Puentes y grandes cubiertas; viento y vibración cuentan.
+N Controle fuerzas de cables.
+N Respete el orden de tesado.
+N Proteja anclajes de la corrosión.
+H Tapar uniones sin acceso.
+O Entregue plan de inspección.
+T Mantener cuesta menos que cambiar cables.
+Q ¿Atirantado? | Tirantes directos al tablero.
+Q ¿Por qué grandes luces? | Acero eficiente a tracción.
+S Como un tendedero.
+ar
+U في المنشآت المعلقة تعمل الكابلات بالشد وينتقل الحمل إلى الأبراج والأساسات وكتل التثبيت، في الجسور والأسقف الواسعة، وللرياح والاهتزاز أهمية.
+N تابع قوى الكابلات.
+N التزم بترتيب الشد.
+N احمِ المراسي من الصدأ.
+H تغطية الوصلات بحيث لا يمكن الوصول إليها.
+O سلّم خطة وصول وفحص.
+T الصيانة أرخص من استبدال الكابل.
+Q وما الجسر المعلق بالكابلات المائلة؟ | كابلاته مباشرة للسطح.
+Q لماذا البحور الكبيرة؟ | الفولاذ كفء في الشد.
+S مثل حبل الغسيل.
+ru
+U В висячих системах тросы работают на растяжение; нагрузка идёт на пилоны, фундаменты и анкерные массивы. Мосты и большепролётные покрытия; важны ветер и колебания.
+N Контролируйте усилия в тросах.
+N Соблюдайте порядок натяжения.
+N Защищайте анкеры от коррозии.
+H Закрыть узлы без доступа.
+O Передайте план осмотров.
+T Обслуживание дешевле замены троса.
+Q Вантовый мост? | Ванты идут прямо к полотну.
+Q Почему большие пролёты? | Сталь эффективна на растяжение.
+S Как бельевая верёвка.
+@kabuk-yapi
+tr
+U Kabuk yapı, ince eğri bir yüzeyin biçimi sayesinde yük taşımasıdır. Kubbe, tonoz ve eyer yüzeyleri örnektir. Kuvvetler yüzey içinde dağıldığından az malzemeyle geniş alan örtülür. Kalıp ve imalat hassasiyeti yüksek iş ister.
+N Kalıp geometrisini koordinatla kontrol edin.
+N Donatıyı yüzeye uygun kesip yerleştirin.
+N Beton kalınlığını noktalarda ölçün.
+H Kalıbı düzensiz sökmek. Kabuk beklenmeyen gerilme alır.
+O Kalıp tasarımını imalat modelinden üretin ve söküm sırasını yazın.
+T Tekrarlı modüller kalıbı yeniden kullanarak maliyeti düşürür.
+Q Neden ince olabilir? | Eğrilik yükü basınca çevirir.
+Q Yumurta kabuğu benzetmesi? | Biçim sayesinde ince malzeme dayanır.
+S Yumurtayı uçlarından bastırmak gibi: kabuk biçimiyle direnir.
+en
+U A shell carries load through the form of a thin curved surface: domes, vaults, saddles. Forces spread within the surface, covering large areas with little material. Formwork and accuracy are demanding.
+N Check formwork geometry by coordinates.
+N Cut and place steel to the surface.
+N Measure concrete thickness at points.
+H Striking formwork unevenly, causing unexpected stress.
+O Derive formwork from the fabrication model and write the striking order.
+T Repeated modules reuse formwork and lower cost.
+Q Why so thin? | Curvature turns load into compression.
+Q Egg shell idea? | Shape lets thin material resist.
+S Like squeezing an egg end to end.
+de
+U Schalen tragen durch ihre dünne gekrümmte Form: Kuppeln, Gewölbe, Sattelflächen. Kräfte verteilen sich in der Fläche; große Räume mit wenig Material. Schalung anspruchsvoll.
+N Schalungsgeometrie per Koordinaten prüfen.
+N Bewehrung an die Fläche anpassen.
+N Dicke punktweise messen.
+H Ungleichmäßig ausschalen.
+O Ausschalfolge festlegen.
+T Wiederholte Module senken Kosten.
+Q Warum dünn? | Krümmung erzeugt Druck.
+Q Eierschale? | Form gibt Festigkeit.
+S Wie ein Ei an den Spitzen drücken.
+fr
+U La coque porte par sa forme mince et courbe : dômes, voûtes, selles. Les efforts se répartissent dans la surface, couvrant grand avec peu. Coffrage exigeant.
+N Contrôlez la géométrie par coordonnées.
+N Adaptez les aciers à la surface.
+N Mesurez l’épaisseur.
+H Décoffrer de façon inégale.
+O Écrivez l’ordre de décoffrage.
+T Des modules répétés réemploient le coffrage.
+Q Pourquoi si mince ? | La courbure crée la compression.
+Q La coquille d’œuf ? | La forme résiste.
+S Comme presser un œuf aux pointes.
+es
+U La lámina porta por su forma delgada y curva: cúpulas, bóvedas, sillas. Los esfuerzos se reparten en la superficie. Encofrado exigente.
+N Controle geometría por coordenadas.
+N Adapte la armadura.
+N Mida el espesor.
+H Desencofrar desigualmente.
+O Escriba el orden de desencofrado.
+T Módulos repetidos abaratan.
+Q ¿Por qué tan fina? | La curvatura da compresión.
+Q ¿Cáscara de huevo? | La forma resiste.
+S Como apretar un huevo por las puntas.
+ar
+U القشرية تحمل بفضل شكلها الرقيق المنحني كالقباب والأقبية والسرج، وتتوزع القوى في السطح فتغطي مساحات بمادة قليلة، لكن القالب دقيق.
+N تحقق من هندسة القالب بالإحداثيات.
+N كيّف الحديد مع السطح.
+N قِس السماكة في نقاط.
+H فك القالب بشكل غير منتظم.
+O اكتب ترتيب الفك.
+T الوحدات المتكررة تعيد استخدام القالب.
+Q لماذا رقيقة؟ | الانحناء يحول الحمل إلى ضغط.
+Q كقشرة البيض؟ | الشكل يقاوم.
+S مثل الضغط على البيضة من طرفيها.
+ru
+U Оболочка несёт благодаря тонкой изогнутой форме: купола, своды, сёдла. Силы расходятся по поверхности, большие площади малым материалом. Опалубка сложна.
+N Проверяйте геометрию по координатам.
+N Арматуру подгоняйте по поверхности.
+N Замеряйте толщину.
+H Распалубливать неравномерно.
+O Опишите порядок распалубки.
+T Повторяющиеся модули удешевляют.
+Q Почему тонкая? | Кривизна переводит нагрузку в сжатие.
+Q Как яичная скорлупа? | Форма сопротивляется.
+S Как сжать яйцо с концов.
+@cekme-kuvveti
+tr
+U Çekme kuvveti, elemanı iki ucundan ayırmaya çalışır ve boyunu uzatır. Çelik çekmeye çok dayanıklıdır; beton zayıftır. Bu yüzden betonda çekme demirle karşılanır, çelik yapıda kablo ve gergiler bu işi görür.
+N Projede çekmeye çalışan elemanları belirleyin.
+N Bağlantıların tüm kesit için yeterli olduğunu görün.
+N Ankraj ve bindirme boylarını ölçün.
+H Çekme elemanının bağlantısını kesit dayanımından zayıf bırakmak.
+O Kritik bağlantılar için muayene ve test kaydı tutun.
+T Doğru bağlantı detayı, onarım ve yeniden imalat giderini azaltır.
+Q Betonun çekme dayanımı var mı? | Var ama basınca göre çok düşüktür.
+Q Hangi eleman hep çekmede? | Kablolar ve askı çubukları.
+S İp çekme yarışındaki halat gibi.
+en
+U Tension pulls a member apart at its ends and lengthens it. Steel resists it very well, concrete poorly. So rebar takes tension in concrete, and cables and ties do it in steel structures.
+N Identify tension members in the design.
+N Check connections suit the full section.
+N Measure anchorage and lap lengths.
+H Leaving the connection weaker than the member.
+O Keep inspection records for critical joints.
+T Proper details reduce repair and remaking.
+Q Does concrete resist tension? | A little, far less than compression.
+Q Always in tension? | Cables and hangers.
+S Like the rope in tug of war.
+de
+U Zug zieht ein Bauteil auseinander. Stahl widersteht gut, Beton schlecht; daher Bewehrung, im Stahlbau Seile und Zugstäbe.
+N Zugglieder im Plan erkennen.
+N Anschlüsse auf volle Tragkraft prüfen.
+N Verankerungen messen.
+H Schwächeren Anschluss als Stab zulassen.
+O Kritische Anschlüsse dokumentieren.
+T Gute Details sparen Nacharbeit.
+Q Beton auf Zug? | Nur gering.
+Q Immer gezogen? | Seile, Hänger.
+S Wie beim Tauziehen.
+fr
+U La traction tire une pièce par ses bouts. L’acier y résiste bien, le béton mal : armatures, câbles et tirants.
+N Repérez les éléments tendus.
+N Vérifiez les assemblages.
+N Mesurez ancrages et recouvrements.
+H Assemblage plus faible que la pièce.
+O Gardez les contrôles des nœuds critiques.
+T Bons détails, moins de reprises.
+Q Béton en traction ? | Très peu.
+Q Toujours tendu ? | Câbles, suspentes.
+S Comme une corde de tir à la corde.
+es
+U La tracción tira de los extremos y alarga. El acero la resiste bien; el hormigón mal: armadura, cables y tirantes.
+N Identifique elementos traccionados.
+N Compruebe uniones completas.
+N Mida anclajes y solapes.
+H Unión más débil que la pieza.
+O Registre inspecciones de nudos.
+T Buenos detalles reducen retrabajos.
+Q ¿Hormigón a tracción? | Muy poco.
+Q ¿Siempre traccionados? | Cables y péndolas.
+S Como la cuerda del tira y afloja.
+ar
+U قوة الشد تسحب العنصر من طرفيه فتطيله، والفولاذ يقاومها جيدًا والخرسانة ضعيفة، لذا يتولاها حديد التسليح والكابلات والشدادات.
+N حدد عناصر الشد.
+N تحقق من الوصلات للمقطع كاملًا.
+N قِس أطوال التثبيت والتراكب.
+H وصلة أضعف من العنصر.
+O سجّل فحوص الوصلات الحرجة.
+T التفاصيل الصحيحة تقلل الإعادة.
+Q هل تقاوم الخرسانة الشد؟ | قليلًا جدًا.
+Q ما يعمل بالشد دائمًا؟ | الكابلات والمعاليق.
+S مثل حبل شد الحبل.
+ru
+U Растяжение тянет элемент за концы. Сталь держит его хорошо, бетон плохо: арматура, тросы, затяжки.
+N Найдите растянутые элементы.
+N Проверьте узлы на полное сечение.
+N Измерьте анкеровку и нахлёст.
+H Узел слабее элемента.
+O Фиксируйте контроль ответственных узлов.
+T Верные детали — меньше переделок.
+Q Держит ли бетон? | Очень мало.
+Q Всегда растянуты? | Тросы, подвески.
+S Как канат в перетягивании.
+@basinc-kuvveti
+tr
+U Basınç kuvveti elemanı ezmeye ve kısaltmaya çalışır. Beton bu işte güçlüdür, dayanım sınıfı basınca göre tanımlanır. Kolon ve perdelerin asıl yükü budur. İnce ve uzun elemanda burkulma sınırlayıcı olur.
+N Beton sınıfını ve numune sonucunu kontrol edin.
+N Yerleştirmede boşluk bırakmayın.
+N Narin kolonlarda projedeki yanal desteği koyun.
+H Küre önem vermemek. Dayanım projedekinin altında kalır.
+O Küp ya da silindir sonuçlarını döküm yerine göre takip tablosuna yazın.
+T İyi döküm ve kür, karot alma ve güçlendirme giderini önler.
+Q Dayanım nasıl ölçülür? | Silindir ya da küp numunesi kırılır.
+Q C30 ne demek? | 28 günlük karakteristik dayanımın silindirde 30 MPa olduğunu gösterir.
+S Pet şişeyi üstten bastırınca önce yana bel vermesi gibi: narin eleman burkulur.
+en
+U Compression crushes and shortens a member. Concrete is strong in it and graded by compressive strength. It is the main load of columns and walls. Slender members are limited by buckling.
+N Check grade and test results.
+N Place without voids.
+N Provide lateral support to slender columns.
+H Neglecting curing, so strength falls short.
+O Log cube or cylinder results by pour location.
+T Good placing and curing avoid coring and strengthening.
+Q How is it measured? | By crushing cylinders or cubes.
+Q What is C30? | 30 MPa characteristic cylinder strength at 28 days.
+S Like a bottle bowing when pressed: slender parts buckle.
+de
+U Druck staucht ein Bauteil. Beton ist hier stark und wird danach klassiert; Hauptlast von Stützen und Wänden. Schlanke Teile knicken.
+N Güte und Prüfergebnisse prüfen.
+N Hohlraumfrei einbauen.
+N Schlanke Stützen aussteifen.
+H Nachbehandlung vernachlässigen.
+O Würfel- und Zylinderwerte je Betonierabschnitt führen.
+T Gute Ausführung spart Kernbohrungen.
+Q Messung? | Probekörper abdrücken.
+Q C30? | 30 MPa Zylinderfestigkeit nach 28 Tagen.
+S Wie eine Flasche, die ausknickt.
+fr
+U La compression écrase et raccourcit. Le béton y excelle et se classe ainsi ; c’est la charge des poteaux et voiles. Les éléments élancés flambent.
+N Vérifiez classe et essais.
+N Mettez en œuvre sans vides.
+N Maintenez les poteaux élancés.
+H Négliger la cure.
+O Suivez les éprouvettes par coulage.
+T Bonne exécution évite carottages.
+Q Mesure ? | Écrasement d’éprouvettes.
+Q C30 ? | 30 MPa cylindre à 28 jours.
+S Comme une bouteille qui plie.
+es
+U La compresión aplasta y acorta. El hormigón es fuerte y se clasifica por ella; es la carga de pilares y muros. Los esbeltos pandean.
+N Revise clase y ensayos.
+N Coloque sin huecos.
+N Arriostre pilares esbeltos.
+H Descuidar el curado.
+O Registre probetas por vertido.
+T Buena ejecución evita testigos.
+Q ¿Medida? | Rompiendo probetas.
+Q ¿C30? | 30 MPa en cilindro a 28 días.
+S Como una botella que se dobla.
+ar
+U قوة الضغط تسحق العنصر وتقصّره، والخرسانة قوية فيها وتصنف بها، وهي حمل الأعمدة والجدران. العناصر النحيفة تنبعج.
+N تحقق من الرتبة والنتائج.
+N صب دون فراغات.
+N ادعم الأعمدة النحيفة جانبيًا.
+H إهمال المعالجة.
+O سجّل نتائج العينات حسب موقع الصب.
+T التنفيذ الجيد يمنع أخذ اللباب.
+Q كيف تقاس؟ | بكسر أسطوانات أو مكعبات.
+Q ما C30؟ | 30 ميغاباسكال أسطوانة بعمر 28 يومًا.
+S مثل قارورة تنبعج بالضغط.
+ru
+U Сжатие давит и укорачивает элемент. Бетон силён на сжатие и по нему классифицируется; это нагрузка колонн и стен. Гибкие теряют устойчивость.
+N Проверьте класс и испытания.
+N Укладывайте без пустот.
+N Раскрепляйте гибкие колонны.
+H Пренебречь уходом.
+O Ведите образцы по участкам.
+T Хорошая укладка избавит от кернов.
+Q Как измеряют? | Раздавливая образцы.
+Q C30? | 30 МПа по цилиндру на 28 суток.
+S Как выгибающаяся бутылка.
+@egilme
+tr
+U Eğilmede elemanın bir yüzü kısalır, diğeri uzar; ortada gerilmenin olmadığı tarafsız eksen bulunur. Kiriş ve döşemelerin temel davranışıdır. Kesit derinliği eğilme dayanımını genişlikten çok daha fazla etkiler.
+N Çekme yüzünü projeden görün.
+N Paspayını koruyarak donatı yerini sağlayın.
+N Kiriş derinliğini tesisat için azaltmayın.
+H Tesisat borusunu kirişin alt bölgesinden geçirmek.
+O Delik ve boşlukları projeciye sorup çizime işletin.
+T Derinliği tasarımda optimize etmek donatı miktarını azaltır.
+Q Tarafsız eksen ne? | Uzama ve kısalmanın sıfır olduğu çizgidir.
+Q Neden I profil? | Malzemeyi uçlara toplayınca eğilme verimli olur.
+S Cetveli dik tutup bükmenin, yatık tutmaktan zor olması gibi.
+en
+U In bending one face shortens and the other lengthens, with a neutral axis between. It is the basic action of beams and slabs. Depth affects bending strength far more than width.
+N See the tension face in the design.
+N Keep steel position with cover.
+N Do not reduce depth for services.
+H Running pipes through the bottom zone of a beam.
+O Refer openings to the designer and record them.
+T Optimising depth in design reduces steel.
+Q Neutral axis? | The line of zero strain.
+Q Why I sections? | Material at the edges bends efficiently.
+S Like a ruler on edge being harder to bend than flat.
+de
+U Bei Biegung verkürzt sich eine Seite, die andere dehnt sich, dazwischen die Nulllinie. Grundverhalten von Balken und Decken; die Höhe zählt weit mehr als die Breite.
+N Zugseite im Plan erkennen.
+N Bewehrungslage sichern.
+N Höhe nicht für Leitungen verringern.
+H Rohre durch den unteren Bereich führen.
+O Öffnungen vom Planer freigeben.
+T Optimierte Höhe spart Stahl.
+Q Nulllinie? | Keine Dehnung.
+Q Warum I-Profil? | Material außen.
+S Wie ein hochkant gehaltenes Lineal.
+fr
+U En flexion une face raccourcit et l’autre s’allonge autour d’un axe neutre. C’est le comportement des poutres et dalles ; la hauteur compte bien plus que la largeur.
+N Repérez la face tendue.
+N Gardez la position des aciers.
+N Ne réduisez pas la hauteur pour les réseaux.
+H Faire passer des tuyaux en bas de poutre.
+O Soumettez les réservations.
+T Hauteur optimisée, moins d’acier.
+Q Axe neutre ? | Déformation nulle.
+Q Pourquoi le profil en I ? | Matière aux bords.
+S Comme une règle sur chant.
+es
+U En flexión una cara se acorta y otra se alarga, con un eje neutro. Es el comportamiento de vigas y losas; el canto importa mucho más que el ancho.
+N Vea la cara traccionada.
+N Mantenga la posición del acero.
+N No reduzca el canto por instalaciones.
+H Pasar tubos por la zona baja.
+O Consulte huecos y regístrelos.
+T Canto optimizado ahorra acero.
+Q ¿Eje neutro? | Deformación nula.
+Q ¿Perfil en I? | Material en los bordes.
+S Como una regla de canto.
+ar
+U في الانحناء يقصر وجه ويطول الآخر وبينهما المحور المحايد، وهو سلوك الجسور والبلاطات. عمق المقطع أهم بكثير من عرضه.
+N اعرف وجه الشد.
+N حافظ على موضع الحديد.
+N لا تقلل العمق لأجل التمديدات.
+H تمرير المواسير في أسفل الجسر.
+O اعرض الفتحات على المصمم.
+T تحسين العمق يقلل الحديد.
+Q ما المحور المحايد؟ | خط الانفعال الصفري.
+Q لماذا مقطع I؟ | المادة في الأطراف.
+S مثل مسطرة على حافتها أصعب ثنيًا.
+ru
+U При изгибе одна грань укорачивается, другая удлиняется, между ними нейтральная ось. Основное поведение балок и плит; высота важнее ширины.
+N Найдите растянутую грань.
+N Держите положение арматуры.
+N Не уменьшайте высоту ради сетей.
+H Пропускать трубы в нижней зоне балки.
+O Согласуйте отверстия.
+T Оптимальная высота экономит сталь.
+Q Нейтральная ось? | Нулевая деформация.
+Q Почему двутавр? | Материал по краям.
+S Как линейка на ребре.

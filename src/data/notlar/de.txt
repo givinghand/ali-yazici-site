@@ -540,3 +540,9 @@ y:yeni-zelanda-ve-turkiye-santiye-kulturu|O|Halten Sie freigegebene Pläne und P
 y:yerden-isitma-mi-petek-mi|T|Wählen Sie den Kessel nicht ohne Heizlastberechnung; ein zu großer kostet beim Kauf und im Betrieb mehr.
 y:yerden-isitma-mi-petek-mi|P|Fotografieren und messen Sie die Rohre vor dem Belag, damit niemand hineinbohrt.
 y:yerden-isitma-mi-petek-mi|O|Geben Sie Dämmdicke und Belagwiderstand früh in die Berechnung; dickes Parkett senkt die Leistung der Fußbodenheizung.
+y:asgari-ucret-2027-insaat-maliyeti|T|Ziehen Sie Arbeiten vor, die vor Januar machbar sind und deren Material bereitliegt. Derselbe Manntag kostet danach mehr.
+y:asgari-ucret-2027-insaat-maliyeti|O|Den Lohnanteil aus Abrechnungen und Stundenlisten ermitteln, nicht schätzen; die Budgetwirkung hängt an dieser einen Zahl.
+y:asgari-ucret-2027-insaat-maliyeti|S|Januar-Stundenlisten mit dem neuen Lohn prüfen. Eine Abrechnungsvorlage mit altem Satz ist der typische Fehler des ersten Monats.
+y:muhendis-taban-ucreti-2027|T|Fachpersonal nicht nur nach Gehalt kalkulieren. Eine Nacharbeit, die einem zu kleinen Team entgeht, kann mehr kosten als Monate Gehaltsunterschied.
+y:muhendis-taban-ucreti-2027|O|Personalkosten im Angebot mit den Werten des laufenden Jahres und Arbeitgeberanteil ansetzen; keine Vorjahrestabelle kopieren.
+y:muhendis-taban-ucreti-2027|S|Im Gespräch von Anfang an klären, ob brutto oder netto gemeint ist, und es schriftlich festhalten.

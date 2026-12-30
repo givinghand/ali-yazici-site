@@ -8368,6 +8368,78 @@
      }
     }
    ]
+  },
+  {
+   "slug": "muhendis-taban-ucreti-2027",
+   "en": "engineer-floor-salary-turkey-2027",
+   "yer": "proje/maliyet",
+   "tarih": "2026-12-30",
+   "resim": [
+    {
+     "f": "muhendis-taban-ucreti-2027-1",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "Aylık tutarlar, TL: Net asgari ücret, Açlık sınırı, Brüt asgari ücret, Bekâr yaşama maliyeti, Mühendis tabanı (brüt), Yoksulluk sınırı",
+      "en": "Monthly amounts, TL: Net minimum wage, Hunger line, Gross minimum wage, Single living cost, Engineer floor (gross), Poverty line",
+      "de": "Monatsbeträge, TL: Nettomindestlohn, Hungergrenze, Bruttomindestlohn, Lebenshaltung Single, Ingenieursatz (brutto), Armutsgrenze",
+      "fr": "Montants mensuels, TL: Minimum net, Seuil de faim, Minimum brut, Vie d’un célibataire, Plancher ingénieur (brut), Seuil de pauvreté",
+      "es": "Importes mensuales, TL: Mínimo neto, Umbral de hambre, Mínimo bruto, Vida de una persona, Base ingeniería (bruto), Umbral de pobreza",
+      "ar": "المبالغ الشهرية، ليرة: الصافي الأدنى, حد الجوع, الإجمالي الأدنى, معيشة الأعزب, أجر المهندس (إجمالي), حد الفقر",
+      "ru": "Суммы в месяц, лиры: МРОТ на руки, Порог голода, МРОТ брутто, Жизнь одинокого, Инженер (брутто), Порог бедности"
+     }
+    },
+    {
+     "f": "muhendis-taban-ucreti-2027-2",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "Taban ücret / asgari ücret: 2026: 2,86 kat, 2027: 2,91 kat",
+      "en": "Floor salary / minimum wage: 2026: 2.86 times, 2027: 2.91 times",
+      "de": "Mindestgehalt / Mindestlohn: 2026: 2,86-fach, 2027: 2,91-fach",
+      "fr": "Plancher / salaire minimum: 2026 : 2,86 fois, 2027 : 2,91 fois",
+      "es": "Sueldo base / salario mínimo: 2026: 2,86 veces, 2027: 2,91 veces",
+      "ar": "أجر المهندس / الحد الأدنى: 2026: 2.86 ضعف, 2027: 2.91 ضعف",
+      "ru": "Минимум инженера / МРОТ: 2026: в 2,86 раза, 2027: в 2,91 раза"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "asgari-ucret-2027-insaat-maliyeti",
+   "en": "minimum-wage-2027-construction-cost",
+   "yer": "proje/maliyet",
+   "tarih": "2026-12-30",
+   "resim": [
+    {
+     "f": "asgari-ucret-2027-insaat-maliyeti-1",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "Asgari ücret, TL/ay: Brüt 2026, Brüt 2027, Net 2026, Net 2027, İşverene 2026, İşverene 2027",
+      "en": "Minimum wage, TL/month: Gross 2026, Gross 2027, Net 2026, Net 2027, Employer 2026, Employer 2027",
+      "de": "Mindestlohn, TL/Monat: Brutto 2026, Brutto 2027, Netto 2026, Netto 2027, Arbeitgeber 2026, Arbeitgeber 2027",
+      "fr": "Salaire minimum, TL/mois: Brut 2026, Brut 2027, Net 2026, Net 2027, Employeur 2026, Employeur 2027",
+      "es": "Salario mínimo, TL/mes: Bruto 2026, Bruto 2027, Neto 2026, Neto 2027, Empresa 2026, Empresa 2027",
+      "ar": "الحد الأدنى للأجور، ليرة/شهر: الإجمالي 2026, الإجمالي 2027, الصافي 2026, الصافي 2027, صاحب العمل 2026, صاحب العمل 2027",
+      "ru": "МРОТ, лир в месяц: Брутто 2026, Брутто 2027, Нетто 2026, Нетто 2027, Работодатель 2026, Работодатель 2027"
+     }
+    },
+    {
+     "f": "asgari-ucret-2027-insaat-maliyeti-2",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "Toplam maliyete etki: İşçilik payı %20, İşçilik payı %25, İşçilik payı %30, İşçilik payı %35",
+      "en": "Effect on total cost: Labour share 20%, Labour share 25%, Labour share 30%, Labour share 35%",
+      "de": "Wirkung auf Gesamtkosten: Lohnanteil 20 %, Lohnanteil 25 %, Lohnanteil 30 %, Lohnanteil 35 %",
+      "fr": "Effet sur le coût total: Main-d’œuvre 20 %, Main-d’œuvre 25 %, Main-d’œuvre 30 %, Main-d’œuvre 35 %",
+      "es": "Efecto en el coste total: Mano de obra 20 %, Mano de obra 25 %, Mano de obra 30 %, Mano de obra 35 %",
+      "ar": "الأثر على التكلفة الإجمالية: حصة العمالة 20%, حصة العمالة 25%, حصة العمالة 30%, حصة العمالة 35%",
+      "ru": "Влияние на общую стоимость: Доля труда 20%, Доля труда 25%, Доля труда 30%, Доля труда 35%"
+     }
+    }
+   ]
   }
  ]
 }

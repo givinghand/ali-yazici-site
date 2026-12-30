@@ -540,3 +540,9 @@ y:yeni-zelanda-ve-turkiye-santiye-kulturu|O|Gardez plans validés et fiches dans
 y:yerden-isitma-mi-petek-mi|T|Ne choisissez pas la chaudière sans calcul de déperditions ; trop grosse, elle coûte à l’achat et à l’usage.
 y:yerden-isitma-mi-petek-mi|P|Photographiez et cotez les tubes avant de couvrir.
 y:yerden-isitma-mi-petek-mi|O|Donnez tôt l’épaisseur d’isolant et la résistance du revêtement ; un parquet épais réduit le rendement.
+y:asgari-ucret-2027-insaat-maliyeti|T|Avancez les travaux faisables avant janvier et dont les matériaux sont là. Le même homme-jour coûte plus cher ensuite.
+y:asgari-ucret-2027-insaat-maliyeti|O|Tirez la part de main-d’œuvre des situations et pointages, pas d’une estimation ; l’effet budgétaire dépend de ce seul ratio.
+y:asgari-ucret-2027-insaat-maliyeti|S|Vérifiez les pointages de janvier au nouveau salaire. Un modèle de paie resté à l’ancien taux est l’erreur classique du premier mois.
+y:muhendis-taban-ucreti-2027|T|Ne chiffrez pas le personnel technique au seul salaire. Une reprise qui échappe à une équipe trop réduite peut coûter plus que des mois d’écart.
+y:muhendis-taban-ucreti-2027|O|Chiffrez le personnel technique avec les valeurs de l’année, charges patronales comprises ; ne recopiez pas l’an passé.
+y:muhendis-taban-ucreti-2027|S|En entretien, précisez dès le départ brut ou net et obtenez-le par écrit.

@@ -540,3 +540,9 @@ y:yeni-zelanda-ve-turkiye-santiye-kulturu|O|Guarde planos aprobados y fichas en 
 y:yerden-isitma-mi-petek-mi|T|No elija la caldera sin cálculo de pérdidas.
 y:yerden-isitma-mi-petek-mi|P|Fotografíe y mida los tubos antes de tapar.
 y:yerden-isitma-mi-petek-mi|O|Dé pronto al cálculo el aislamiento y la resistencia del pavimento.
+y:asgari-ucret-2027-insaat-maliyeti|T|Adelante los trabajos que puedan hacerse antes de enero y tengan el material listo. El mismo jornal costará más después.
+y:asgari-ucret-2027-insaat-maliyeti|O|Saque el peso de la mano de obra de certificaciones y partes, no de una estimación; el efecto depende de esa sola proporción.
+y:asgari-ucret-2027-insaat-maliyeti|S|Revise los partes de enero con el nuevo salario. Una plantilla de nómina con la tarifa antigua es el error típico del primer mes.
+y:muhendis-taban-ucreti-2027|T|No calcule el personal técnico solo por el sueldo. Rehacer un trabajo que se escapó a un equipo corto puede costar más que meses de diferencia.
+y:muhendis-taban-ucreti-2027|O|Presupueste el personal técnico con la cifra del año y las cuotas de empresa; no copie la tabla anterior.
+y:muhendis-taban-ucreti-2027|S|En la entrevista, aclare desde el principio si la cifra es bruta o neta y pídala por escrito.

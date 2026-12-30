@@ -540,3 +540,9 @@ y:yeni-zelanda-ve-turkiye-santiye-kulturu|O|Onaylı projeyi ve kontrol formunu s
 y:yerden-isitma-mi-petek-mi|T|Isı kaybı hesabı olmadan kazan büyüklüğü seçmeyin; gereğinden büyük kazan hem satın alırken hem yakıtta pahalıdır.
 y:yerden-isitma-mi-petek-mi|P|Boruları döşeme altında kalmadan fotoğraflayıp ölçün; sonradan delinmesin.
 y:yerden-isitma-mi-petek-mi|O|Yalıtım kalınlığı ve kaplama direncini hesaba baştan verin; kalın parke yerden ısıtmanın verimini düşürür.
+y:asgari-ucret-2027-insaat-maliyeti|T|Ocak öncesi yapılabilecek ve malzemesi hazır olan işleri iş programında öne çekin. Aynı adam/gün, yeni ücretle daha pahalıya gelir.
+y:asgari-ucret-2027-insaat-maliyeti|O|İşçilik payını tahminle değil hakediş ve puantajdan çıkarın; artışın bütçeye etkisi bu tek orana bağlıdır.
+y:asgari-ucret-2027-insaat-maliyeti|S|Ocak puantajını yeni ücretle kontrol edin. Eski ücretle hazırlanan bordro şablonu ilk ayın en sık hatasıdır.
+y:muhendis-taban-ucreti-2027|T|Teknik personeli yalnız maaşla hesaplamayın. Eksik kadroyla kaçan bir imalat hatasının söküp yeniden yapma bedeli, aylar süren maaş farkından büyük olabilir.
+y:muhendis-taban-ucreti-2027|O|Teklifte teknik personel giderini güncel yıl rakamıyla ve işveren payıyla birlikte yazın; geçen yılın tablosunu kopyalamayın.
+y:muhendis-taban-ucreti-2027|S|İş görüşmesinde rakamı brüt mü net mi konuştuğunuzu baştan netleştirin ve yazılı alın.

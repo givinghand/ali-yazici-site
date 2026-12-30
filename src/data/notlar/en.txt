@@ -540,3 +540,9 @@ y:yeni-zelanda-ve-turkiye-santiye-kulturu|O|Keep approved drawings and checklist
 y:yerden-isitma-mi-petek-mi|T|Do not size the boiler without a heat loss calculation; an oversized one costs more to buy and to run.
 y:yerden-isitma-mi-petek-mi|P|Photograph and measure the pipes before the floor covers them, so nobody drills into them.
 y:yerden-isitma-mi-petek-mi|O|Give insulation thickness and covering resistance to the calculation early; thick parquet lowers underfloor output.
+y:asgari-ucret-2027-insaat-maliyeti|T|Bring forward work that can be done before January and has its materials ready. The same man-day costs more at the new rate.
+y:asgari-ucret-2027-insaat-maliyeti|O|Take the labour share from payment certificates and timesheets, not from a guess; the budget effect hangs on this one ratio.
+y:asgari-ucret-2027-insaat-maliyeti|S|Check the January timesheets against the new wage. A payroll template left at the old rate is the usual first-month error.
+y:muhendis-taban-ucreti-2027|T|Do not cost technical staff by salary alone. Redoing one piece of work that slipped past a thin team can cost more than months of pay difference.
+y:muhendis-taban-ucreti-2027|O|Price technical staff in bids with this year's figure including employer contributions; do not copy last year's table.
+y:muhendis-taban-ucreti-2027|S|In a job interview, settle at the start whether the figure is gross or net, and get it in writing.

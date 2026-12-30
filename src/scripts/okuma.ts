@@ -2,6 +2,7 @@
 // yazı sonundaki tamamlama kartı ve okunan yazıların işareti. Kayıt yalnız bu tarayıcıda tutulur.
 import { m } from './dil';
 import { kapi } from './kapi';
+import { kutla } from './kutlama';
 
 const AD = 'ay-okunan';
 const SABLON = 'ay-okunan-sablon';
@@ -97,13 +98,15 @@ function bitis(): () => void {
   const kart = document.querySelector<HTMLElement>('.bitti');
   if (!kart) return () => {};
   const t0 = Date.now();
-  let z = 0;
+  let z = 0, an = 0;
   const tur = kart.dataset.tur || 'yazi', ad = tur === 'sablon' ? SABLON : tur === 'terim' ? TERIM : AD, p = yol(location.pathname);
   const kutu = kart.querySelector<HTMLElement>('[data-bitti-say]')!;
   // Kart yüksekliği ölçülmeden önce doldurulur
   sayac(kutu, tur, okunanlar(ad).length, false);
   const birak = kapi(kart, () => {
     kart.classList.add('in');
+    // Onay işareti çizilip ışınlar yayılırken
+    an = window.setTimeout(kutla, 1250);
     // Sayfanın sonuna atlayan sayılmaz: yazıda en az 20 saniye kalınmış olmalı
     z = window.setTimeout(() => {
       const l = okunanlar(ad), yeni = !l.includes(p);
@@ -112,7 +115,7 @@ function bitis(): () => void {
       isaretle();
     }, Math.max(0, 20000 - (Date.now() - t0)));
   });
-  return () => { birak(); clearTimeout(z); };
+  return () => { birak(); clearTimeout(z); clearTimeout(an); };
 }
 
 // Sözlük terimine fareyle gelince ya da klavyeyle odaklanınca kısa açıklama; dokunmatikte bağlantı doğrudan açılır

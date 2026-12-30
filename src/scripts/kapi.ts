@@ -55,7 +55,6 @@ export function kapi(kart: HTMLElement, acildi: () => void): () => void {
     const t0 = performance.now(), d0 = 70;
     const titre = (t: number) => { const x = (t - t0) / 700; ger(x >= 1 ? 0 : d0 * Math.exp(-4 * x) * Math.cos(x * 22)); if (x < 1) kare = requestAnimationFrame(titre); };
     kare = requestAnimationFrame(titre);
-    try { if (navigator.userActivation?.hasBeenActive) navigator.vibrate?.([12, 50, 22]); } catch {}
     say();
     acildi();
   };

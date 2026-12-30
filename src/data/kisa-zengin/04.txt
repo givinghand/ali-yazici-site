@@ -1,0 +1,858 @@
+@sev
+tr
+U Şev, zeminin kendi kendine durabileceği açıyla kesilmesi ya da doldurulmasıdır. Güvenli eğim zeminin cinsine, su durumuna, yüksekliğe ve üstündeki yüke bağlıdır. Yer dar olduğunda şev yerine iksa yapılır. Yağış, don ve titreşim dik şevi zamanla zayıflatır.
+N Etüt raporundan zemine uygun şev açısını okuyun.
+N Kazıyı yukarıdan aşağıya, verilen eğimle yapın; yüzeyi yağıştan koruyun.
+N Şev üstünü boş tutun ve çatlak, kayma belirtisini her gün kontrol edin.
+H Yer kazanmak için şevi dikleştirmek. Kayma ani olur ve altta çalışanı gömer.
+O Kazı keşfinde şev hacmini ve geri dolgusunu ayrı hesaplayın; dar parselde iksa daha ucuz çıkabilir.
+T Şev açısını etüde göre belirleyin. Gereksiz yatık şev fazla kazı, fazla nakliye ve fazla dolgu demektir.
+Q 1:1 şev ne demek? | 1 m yüksekliğe karşılık 1 m yatay mesafe, yani 45 derece.
+Q Şev yüzeyi nasıl korunur? | Geçici örtü, püskürtme beton ya da drenaj hendeği ile.
+S Kum yığını gibi: kendi açısından dik yapmaya çalışırsanız akar.
+en
+U A slope is ground cut or filled at an angle at which it stands on its own. The safe angle depends on soil type, water, height and loads above. Where space is tight shoring replaces it. Rain, frost and vibration weaken steep slopes over time.
+N Read the suitable slope angle in the soil report.
+N Excavate top down at the given batter and protect the face from rain.
+N Keep the crest clear and check daily for cracks or movement.
+H Steepening the batter to gain space. Failure is sudden and can bury workers.
+O In the take-off show batter volume and backfill separately; on a tight plot shoring may be cheaper.
+T Set the angle from the report. Needlessly flat slopes mean more excavation, haulage and fill.
+Q What is a 1:1 slope? | 1 m horizontal for 1 m height, i.e. 45 degrees.
+Q How is the face protected? | With covers, sprayed concrete or a drainage ditch.
+S Like a heap of sand: force it steeper than it wants and it flows.
+de
+U Die Böschung ist mit einem Winkel abgegrabener oder geschütteter Boden, der von selbst steht. Der sichere Winkel hängt von Bodenart, Wasser, Höhe und Auflast ab. Bei Platzmangel ersetzt Verbau die Böschung. Regen, Frost und Erschütterung schwächen steile Böschungen.
+N Den passenden Winkel aus dem Gutachten lesen.
+N Von oben nach unten mit dieser Neigung ausheben und vor Regen schützen.
+N Die Krone freihalten und täglich auf Risse prüfen.
+H Die Böschung für Platzgewinn steiler machen. Der Bruch kommt plötzlich und kann verschütten.
+O Böschungsvolumen und Verfüllung getrennt ansetzen; auf engem Grundstück kann Verbau billiger sein.
+T Den Winkel nach Gutachten wählen. Zu flach bedeutet mehr Aushub, Transport und Verfüllung.
+Q Was heißt 1:1? | 1 m waagerecht je 1 m Höhe, also 45 Grad.
+Q Wie schützt man die Fläche? | Mit Folie, Spritzbeton oder Entwässerungsgraben.
+S Wie ein Sandhaufen: Steiler als er will, rutscht er.
+fr
+U Le talus est un terrain taillé ou remblayé à un angle où il tient seul. L’angle sûr dépend du sol, de l’eau, de la hauteur et des charges. Faute de place, on blinde. Pluie, gel et vibrations affaiblissent les talus raides.
+N Lisez l’angle adapté dans l’étude.
+N Terrassez de haut en bas à cette pente et protégez de la pluie.
+N Gardez la crête libre et surveillez les fissures chaque jour.
+H Raidir le talus pour gagner de la place. La rupture est brutale et peut ensevelir.
+O Métrez à part volume de talus et remblai ; sur parcelle étroite, le blindage peut coûter moins.
+T Fixez l’angle selon l’étude : un talus trop doux ajoute terrassement, transport et remblai.
+Q Que signifie 1:1 ? | 1 m horizontal pour 1 m de haut, soit 45 degrés.
+Q Comment protéger la face ? | Bâche, béton projeté ou fossé de drainage.
+S Comme un tas de sable : trop raide, il coule.
+es
+U El talud es el terreno cortado o rellenado con un ángulo en el que se sostiene. El ángulo seguro depende del suelo, el agua, la altura y las cargas. Si falta sitio, se entiba. Lluvia, heladas y vibraciones debilitan los taludes empinados.
+N Lea en el estudio el ángulo adecuado.
+N Excave de arriba abajo con esa inclinación y proteja de la lluvia.
+N Mantenga libre la coronación y revise fisuras a diario.
+H Empinar el talud para ganar espacio. La rotura es súbita y puede sepultar.
+O Mida aparte el volumen de talud y el relleno; en parcela estrecha, entibar puede salir más barato.
+T Fije el ángulo según el estudio: un talud demasiado tendido suma excavación, transporte y relleno.
+Q ¿Qué es un talud 1:1? | 1 m horizontal por 1 m de altura, 45 grados.
+Q ¿Cómo se protege? | Con lona, hormigón proyectado o cuneta de drenaje.
+S Como un montón de arena: más empinado de lo que quiere, se desliza.
+ar
+U الميل هو قطع التربة أو ردمها بزاوية تثبت معها وحدها. الزاوية الآمنة تعتمد على نوع التربة والماء والارتفاع والأحمال فوقها. عند ضيق المكان يُستعاض عنه بالسند. المطر والصقيع والاهتزاز تضعف الميول الحادة.
+N اقرأ زاوية الميل المناسبة من تقرير التربة.
+N احفر من الأعلى للأسفل بهذا الميل واحمِ الوجه من المطر.
+N أبقِ حافة الميل خالية وافحص التشققات يوميًا.
+H زيادة حدة الميل لكسب مساحة. الانهيار مفاجئ وقد يدفن العمال.
+O احصر حجم الميل وردمه منفصلين؛ في القطع الضيقة قد يكون السند أرخص.
+T حدد الزاوية من التقرير. الميل المنبسط دون داعٍ يعني حفرًا ونقلًا وردمًا أكثر.
+Q ما معنى ميل 1:1؟ | 1 م أفقي لكل 1 م ارتفاع أي 45 درجة.
+Q كيف يُحمى الوجه؟ | بالأغطية أو الخرسانة المرشوشة أو خندق الصرف.
+S مثل كومة الرمل: إن أردتها أحدّ مما تحتمل انهالت.
+ru
+U Откос — это грунт, срезанный или отсыпанный под углом, при котором он держится сам. Безопасный угол зависит от грунта, воды, высоты и нагрузок сверху. Где тесно, вместо откоса ставят крепление. Дожди, мороз и вибрация ослабляют крутые откосы.
+N Прочитайте подходящий угол в отчёте.
+N Разрабатывайте сверху вниз с этим уклоном и защищайте от дождя.
+N Держите бровку свободной и ежедневно проверяйте трещины.
+H Делать откос круче ради места. Обрушение внезапно и может засыпать людей.
+O В ведомости отдельно объём откоса и засыпки; на тесном участке крепление может быть дешевле.
+T Назначайте угол по отчёту: слишком пологий откос — лишние земляные работы, вывоз и засыпка.
+Q Что такое откос 1:1? | 1 м по горизонтали на 1 м высоты, 45 градусов.
+Q Как защищают поверхность? | Плёнкой, торкрет-бетоном или водоотводной канавой.
+S Как куча песка: сделаешь круче — поползёт.
+@bosluk-suyu-basinci
+tr
+U Zemin taneleri arasındaki su da yük taşır. Zemine ani yük bindiğinde ya da deprem sarsıntısında bu basınç yükselir ve taneler birbirine daha az basar; zemin dayanımı düşer. Killerde basınç yavaş sönümlenir ve oturma uzun sürer. Piyezometre ile ölçülür.
+N Etüt raporunda su seviyesini ve ölçüm tarihini kontrol edin.
+N Büyük dolgu ve yükleme işlerinde basıncı piyezometreyle izleyin.
+N Gerekiyorsa drenaj ya da aşamalı yükleme uygulayın.
+H Yumuşak zemine dolguyu hızla yükseltmek. Su kaçamaz, basınç artar ve dolgu kayar.
+O Ön yükleme işlerinde ölçüm sıklığını ve durdurma sınırını iş programına yazın.
+T Drenaj ve aşamalı yükleme doğru planlanırsa derin temel yerine yüzeysel çözüm mümkün olabilir.
+Q Sıvılaşma ile ilgisi nedir? | Deprem basıncı tane temasını sıfırlarsa zemin sıvı gibi davranır.
+Q Nasıl azaltılır? | Drenajla ve suyun çıkacağı zaman tanınarak.
+S Islak süngere basmak gibi: önce su direnir, sonra yavaşça kaçar.
+en
+U Water between soil grains also carries load. When ground is loaded quickly or shaken by an earthquake, this pressure rises, grains press less on each other and strength drops. In clays it dissipates slowly and settlement takes long. It is measured with piezometers.
+N Check water level and measurement date in the report.
+N Monitor pressure with piezometers on large fills and preloads.
+N Use drainage or staged loading where needed.
+H Raising a fill quickly on soft ground. Water cannot escape, pressure rises and the fill slides.
+O For preloading, write the monitoring frequency and stop limit into the programme.
+T Well planned drainage and staging may allow shallow foundations instead of piles.
+Q How is it linked to liquefaction? | If earthquake pressure removes grain contact, soil behaves like a liquid.
+Q How is it reduced? | By drainage and allowing time for water to leave.
+S Like stepping on a wet sponge: water resists first, then slowly leaves.
+de
+U Auch das Wasser zwischen den Körnern trägt Last. Bei rascher Belastung oder Erdbeben steigt dieser Druck, die Körner berühren sich schwächer, die Festigkeit sinkt. In Ton baut er sich langsam ab, Setzungen dauern. Gemessen wird mit Piezometern.
+N Wasserstand und Messdatum im Gutachten prüfen.
+N Bei großen Schüttungen mit Piezometern überwachen.
+N Bei Bedarf dränieren oder stufenweise belasten.
+H Eine Schüttung auf weichem Boden schnell erhöhen. Das Wasser kann nicht weg, der Damm rutscht.
+O Bei Vorbelastung Messintervall und Abbruchgrenze in den Bauzeitenplan schreiben.
+T Gut geplante Dränage und Stufen können Flachgründung statt Pfählen ermöglichen.
+Q Zusammenhang mit Verflüssigung? | Hebt der Druck die Kornkontakte auf, verhält sich Boden flüssig.
+Q Wie senkt man ihn? | Durch Dränage und Zeit zum Entweichen.
+S Wie ein nasser Schwamm: Erst hält das Wasser, dann weicht es langsam.
+fr
+U L’eau entre les grains porte aussi la charge. Sous un chargement rapide ou un séisme, cette pression monte, les grains s’appuient moins et la résistance baisse. Dans l’argile elle se dissipe lentement et le tassement dure. On la mesure au piézomètre.
+N Vérifiez niveau d’eau et date de mesure.
+N Suivez au piézomètre les grands remblais.
+N Drainez ou chargez par étapes au besoin.
+H Monter vite un remblai sur sol mou. L’eau ne peut fuir et le remblai glisse.
+O En préchargement, inscrivez au planning la fréquence des mesures et le seuil d’arrêt.
+T Drainage et phasage bien prévus peuvent permettre des fondations superficielles au lieu de pieux.
+Q Quel lien avec la liquéfaction ? | Si la pression annule le contact des grains, le sol se comporte en liquide.
+Q Comment la réduire ? | En drainant et en laissant du temps.
+S Comme une éponge mouillée : l’eau résiste puis s’échappe lentement.
+es
+U El agua entre granos también soporta carga. Con carga rápida o un sismo esa presión sube, los granos se apoyan menos y baja la resistencia. En arcillas se disipa despacio y el asiento dura. Se mide con piezómetros.
+N Compruebe nivel freático y fecha de medida.
+N Controle con piezómetros los rellenos grandes.
+N Drene o cargue por fases si hace falta.
+H Levantar rápido un terraplén sobre suelo blando. El agua no sale y el terraplén desliza.
+O En precargas, ponga en el programa la frecuencia de lectura y el límite de parada.
+T Un drenaje y faseado bien planificados pueden permitir cimentación superficial en vez de pilotes.
+Q ¿Qué relación con la licuación? | Si la presión anula el contacto, el suelo actúa como líquido.
+Q ¿Cómo se reduce? | Con drenaje y tiempo para que salga el agua.
+S Como una esponja mojada: el agua resiste y luego sale despacio.
+ar
+U الماء بين حبيبات التربة يحمل جزءًا من الحمل. عند التحميل السريع أو اهتزاز الزلزال يرتفع هذا الضغط فيقل تلامس الحبيبات وتنخفض المقاومة. في الطين يتبدد ببطء ويطول الهبوط. يُقاس بالبيزومتر.
+N تحقق من منسوب الماء وتاريخ القياس.
+N راقب الضغط بالبيزومتر في الردميات الكبيرة.
+N استخدم الصرف أو التحميل على مراحل عند الحاجة.
+H رفع ردم بسرعة على تربة رخوة. لا يخرج الماء فيرتفع الضغط وينزلق الردم.
+O في التحميل المسبق اكتب في البرنامج تواتر القياس وحد الإيقاف.
+T الصرف والمراحل المخططة جيدًا قد تتيح أساسات سطحية بدل الأوتاد.
+Q ما علاقته بالتسيّل؟ | إذا ألغى الضغط تلامس الحبيبات سلكت التربة سلوك السائل.
+Q كيف يُقلل؟ | بالصرف وإتاحة الوقت لخروج الماء.
+S مثل إسفنجة مبللة: يقاوم الماء أولًا ثم يخرج ببطء.
+ru
+U Вода между частицами тоже воспринимает нагрузку. При быстром нагружении или землетрясении это давление растёт, частицы давят друг на друга слабее и прочность падает. В глинах оно рассеивается медленно, осадка долгая. Измеряют пьезометрами.
+N Проверьте уровень воды и дату замера.
+N На больших насыпях следите пьезометрами.
+N При необходимости дренируйте или нагружайте поэтапно.
+H Быстро поднять насыпь на слабом грунте. Вода не уходит, и насыпь сползает.
+O При предварительном нагружении впишите в график частоту замеров и порог остановки.
+T Хорошо спланированный дренаж и этапы могут позволить мелкий фундамент вместо свай.
+Q Связь с разжижением? | Если давление снимает контакты частиц, грунт ведёт себя как жидкость.
+Q Как снизить? | Дренажом и временем на отток воды.
+S Как мокрая губка: сначала вода держит, потом медленно уходит.
+@sondaj
+tr
+U Sondajla zeminin tabakaları, su seviyesi ve dayanımı yerinde öğrenilir. Delik boyunca numune alınır ve standart penetrasyon deneyi (SPT) gibi yerinde deneyler yapılır. Sondaj sayısı ve derinliği yapının büyüklüğüne ve zemine göre belirlenir. Sonuçlar zemin etüdü raporuna girer.
+N Sondaj noktalarını binanın oturacağı alana göre işaretleyin.
+N Delgi sırasında tabaka değişimlerini, su seviyesini ve deney sonuçlarını kaydettirin.
+N Karot ve numune sandıklarını etiketleyip fotoğraflayın.
+H Sondajı kolay yere, bina oturumunun dışına açmak. Rapor yanlış zemini anlatır.
+O Sondaj loglarını ve karot fotoğraflarını rapora ek olarak isteyin; kazıda farklılık olduğunda başvurulur.
+T Yeterli sondaj yaptırmak temel tasarımında belirsizliği azaltır; aşırı güvenli temel ya da sonradan revizyon daha pahalıdır.
+Q Kaç sondaj gerekir? | Yapı ve parsele göre değişir; yönetmelik ve geoteknik mühendisi belirler.
+Q Araştırma çukuru yeterli mi? | Küçük ve sığ işlerde yardımcı olur ama derin tabakaları göstermez.
+S Doktorun tahlil için kan alması gibi: küçük bir örnek, altta ne olduğunu gösterir.
+en
+U Boreholes reveal soil layers, water level and strength on site. Samples are taken along the hole and tests such as the standard penetration test (SPT) are done. Number and depth depend on building size and ground. Results go into the soil investigation report.
+N Mark borehole points where the building will sit.
+N Have layer changes, water level and test values logged.
+N Label and photograph core and sample boxes.
+H Drilling where access is easy, outside the footprint. The report describes the wrong ground.
+O Ask for logs and core photos with the report; you will need them if excavation differs.
+T Enough boreholes reduce uncertainty; an over-cautious foundation or later revision costs more.
+Q How many boreholes? | It depends on building and plot; code and geotechnical engineer decide.
+Q Is a trial pit enough? | It helps on small shallow works but does not show deep layers.
+S Like a blood test: a small sample shows what lies beneath.
+de
+U Bohrungen zeigen Schichten, Wasserstand und Festigkeit vor Ort. Entlang des Lochs werden Proben genommen und Versuche wie der Standard-Penetrationstest (SPT) durchgeführt. Anzahl und Tiefe richten sich nach Bauwerk und Boden. Die Ergebnisse gehen in das Gutachten.
+N Bohrpunkte im Gebäudegrundriss markieren.
+N Schichtwechsel, Wasserstand und Messwerte protokollieren lassen.
+N Kernkisten beschriften und fotografieren.
+H Dort bohren, wo es bequem ist, außerhalb des Grundrisses. Das Gutachten beschreibt falschen Boden.
+O Schichtenverzeichnisse und Kernfotos zum Bericht verlangen.
+T Ausreichende Bohrungen senken Unsicherheit; übervorsichtige Gründung oder späterer Umbau kostet mehr.
+Q Wie viele Bohrungen? | Abhängig von Bau und Grundstück; Norm und Geotechniker entscheiden.
+Q Reicht ein Schurf? | Bei kleinen Arbeiten hilfreich, tiefe Schichten zeigt er nicht.
+S Wie eine Blutprobe: Ein kleines Stück zeigt, was darunter liegt.
+fr
+U Le sondage montre sur place les couches, le niveau d’eau et la résistance. On prélève des échantillons et réalise des essais comme le SPT. Nombre et profondeur dépendent de l’ouvrage et du sol. Les résultats figurent dans l’étude de sol.
+N Implantez les sondages sous l’emprise du bâtiment.
+N Faites consigner couches, eau et valeurs d’essai.
+N Étiquetez et photographiez les caisses de carottes.
+H Forer là où c’est facile, hors emprise. Le rapport décrit un autre sol.
+O Exigez coupes de sondage et photos de carottes avec le rapport.
+T Des sondages suffisants réduisent l’incertitude ; une fondation surdimensionnée ou une reprise coûte plus.
+Q Combien de sondages ? | Selon l’ouvrage et la parcelle ; la norme et le géotechnicien décident.
+Q Un puits de reconnaissance suffit-il ? | Utile pour de petits travaux, il ne montre pas les couches profondes.
+S Comme une prise de sang : un petit prélèvement dit ce qu’il y a dessous.
+es
+U El sondeo muestra en obra los estratos, el nivel freático y la resistencia. Se toman muestras y se hacen ensayos como el SPT. Número y profundidad dependen del edificio y del suelo. Los resultados van al estudio geotécnico.
+N Marque los puntos dentro de la huella del edificio.
+N Haga anotar cambios de estrato, agua y valores de ensayo.
+N Etiquete y fotografíe las cajas de testigos.
+H Perforar donde es cómodo, fuera de la huella. El informe describe otro terreno.
+O Pida con el informe las columnas de sondeo y fotos de testigos.
+T Sondeos suficientes reducen la incertidumbre; una cimentación sobredimensionada o una revisión cuesta más.
+Q ¿Cuántos sondeos? | Según obra y parcela; lo deciden norma y geotécnico.
+Q ¿Basta una cata? | Ayuda en obras pequeñas, pero no ve estratos profundos.
+S Como un análisis de sangre: una pequeña muestra dice qué hay debajo.
+ar
+U تكشف الجسات طبقات التربة ومنسوب الماء والمقاومة في الموقع. تُؤخذ عينات وتُجرى اختبارات مثل الاختراق القياسي SPT. العدد والعمق حسب حجم المبنى والتربة. تُدرج النتائج في تقرير دراسة التربة.
+N علّم نقاط الجسات ضمن مساحة المبنى.
+N اطلب تسجيل تغير الطبقات ومنسوب الماء ونتائج الاختبارات.
+N ضع بطاقات على صناديق العينات وصورها.
+H الحفر في المكان السهل خارج مساحة المبنى. يصف التقرير تربة أخرى.
+O اطلب سجلات الجسات وصور العينات مع التقرير.
+T العدد الكافي من الجسات يقلل الغموض؛ الأساس المبالغ فيه أو التعديل لاحقًا أغلى.
+Q كم جسة تلزم؟ | حسب المبنى والقطعة؛ يحددها الكود ومهندس التربة.
+Q هل تكفي حفرة استكشاف؟ | تفيد في الأعمال الصغيرة لكنها لا تُظهر العمق.
+S مثل تحليل الدم: عينة صغيرة تخبر بما تحتها.
+ru
+U Бурение показывает на месте слои, уровень воды и прочность. По скважине берут пробы и проводят испытания, например SPT. Число и глубина зависят от здания и грунта. Результаты входят в отчёт об изысканиях.
+N Наметьте скважины в пятне здания.
+N Требуйте записывать смену слоёв, воду и результаты.
+N Подпишите и сфотографируйте керновые ящики.
+H Бурить там, где удобно, вне пятна застройки. Отчёт опишет другой грунт.
+O Требуйте колонки скважин и фото керна вместе с отчётом.
+T Достаточное число скважин снижает неопределённость: перестраховка или переделка дороже.
+Q Сколько нужно скважин? | Зависит от здания и участка; решают нормы и геотехник.
+Q Достаточно ли шурфа? | Для мелких работ помогает, глубоких слоёв не видно.
+S Как анализ крови: малая проба говорит, что внутри.
+@yeralti-suyu
+tr
+U Yeraltı suyu kazıyı, temel yalıtımını ve zemin dayanımını doğrudan etkiler. Su seviyesi mevsime ve yağışa göre yükselip alçalır. Temel seviyesinin üstündeyse kazıda suyu uzaklaştırma ve yapıda basınçlı su yalıtımı gerekir. Suyun kimyasal yapısı betona zarar verebilir.
+N Etütte ölçülen seviye ve ölçüm tarihini okuyun.
+N Kazı planına pompaj ve tahliye noktasını yazın.
+N Su kimyasal analizine göre beton sınıfı ve yalıtımı doğrulayın.
+H Kuru mevsimde ölçülen seviyeye güvenmek. Kışın su bodrumdan içeri girer.
+O Pompajın süresi ve günlük kaydı sözleşmede kimin gideri olduğuyla birlikte yazılmalıdır.
+T Bodrum kotunu su seviyesinin üstünde tutmak pompaj ve basınçlı yalıtım giderini ortadan kaldırabilir.
+Q Pompaj çevreye zarar verir mi? | Zeminden ince tane çekilirse komşuda oturma yapabilir; filtreli kuyu kullanılır.
+Q Su betonu bozar mı? | Sülfat gibi maddeler varsa bozabilir; dayanıklı beton tasarlanır.
+S Kumsalda kazdığınız çukurun altından su gelmesi gibi: seviye her zaman oradadır.
+en
+U Groundwater affects excavation, waterproofing and soil strength directly. Its level rises and falls with season and rain. Above foundation level it requires dewatering and waterproofing against pressure. Its chemistry can attack concrete.
+N Read the measured level and date in the report.
+N Write pumping and discharge point into the excavation plan.
+N Check concrete class and waterproofing against the water analysis.
+H Trusting a dry season reading. In winter water enters the basement.
+O State in the contract the pumping duration, daily record and who pays.
+T Keeping the basement above the water level can remove pumping and pressure waterproofing costs.
+Q Can dewatering harm neighbours? | If fines are pumped out, settlement may follow; use filtered wells.
+Q Can water damage concrete? | With sulphates it can; durable concrete is designed.
+S Like the hole you dig on a beach that fills from below: the level is always there.
+de
+U Grundwasser wirkt direkt auf Aushub, Abdichtung und Bodenfestigkeit. Sein Stand schwankt mit Jahreszeit und Regen. Liegt es über der Gründung, braucht man Wasserhaltung und drückende Abdichtung. Seine Chemie kann Beton angreifen.
+N Gemessenen Stand und Datum im Gutachten lesen.
+N Pumpen und Einleitstelle in den Aushubplan schreiben.
+N Betonklasse und Abdichtung nach Wasseranalyse prüfen.
+H Sich auf Trockenzeitwerte verlassen. Im Winter dringt Wasser ein.
+O Im Vertrag Pumpdauer, Tagesprotokoll und Kostenträger festlegen.
+T Ein Keller über dem Wasserstand spart Wasserhaltung und drückende Abdichtung.
+Q Schadet Pumpen den Nachbarn? | Werden Feinteile gefördert, sind Setzungen möglich; Filterbrunnen nutzen.
+Q Schadet Wasser dem Beton? | Bei Sulfat ja; dann dauerhaften Beton planen.
+S Wie das Loch am Strand, das von unten vollläuft.
+fr
+U La nappe influence directement terrassement, étanchéité et résistance du sol. Son niveau monte et descend avec les saisons. Au-dessus des fondations, il faut rabattement et étanchéité sous pression. Sa chimie peut attaquer le béton.
+N Lisez niveau et date de mesure dans l’étude.
+N Prévoyez pompage et point de rejet au plan de terrassement.
+N Vérifiez béton et étanchéité selon l’analyse d’eau.
+H Se fier à une mesure de saison sèche. L’hiver, l’eau entre au sous-sol.
+O Précisez au contrat durée de pompage, relevé quotidien et qui paie.
+T Un sous-sol au-dessus de la nappe évite pompage et étanchéité sous pression.
+Q Le pompage nuit-il aux voisins ? | S’il entraîne des fines, des tassements sont possibles ; utilisez des puits filtrants.
+Q L’eau abîme-t-elle le béton ? | Avec des sulfates, oui ; on formule un béton durable.
+S Comme un trou à la plage qui se remplit par dessous.
+es
+U El agua freática afecta a la excavación, la impermeabilización y la resistencia del suelo. Sube y baja con las estaciones. Si supera la cimentación, exige agotamiento e impermeabilización a presión. Su química puede atacar el hormigón.
+N Lea nivel y fecha de medida en el estudio.
+N Incluya bombeo y punto de vertido en el plan de excavación.
+N Revise hormigón e impermeabilización según el análisis de agua.
+H Fiarse de la medida en época seca. En invierno el agua entra al sótano.
+O Fije en el contrato duración del bombeo, registro diario y quién paga.
+T Situar el sótano por encima del nivel evita bombeo e impermeabilización a presión.
+Q ¿Perjudica el bombeo a vecinos? | Si arrastra finos puede asentar; use pozos con filtro.
+Q ¿Daña el hormigón? | Con sulfatos sí; se diseña hormigón durable.
+S Como el hoyo en la playa que se llena desde abajo.
+ar
+U المياه الجوفية تؤثر مباشرة في الحفر والعزل ومقاومة التربة. يرتفع منسوبها وينخفض مع المواسم. إن كانت فوق منسوب الأساس لزم نزح وعزل ضد الضغط. تركيبها الكيميائي قد يهاجم الخرسانة.
+N اقرأ المنسوب وتاريخ قياسه من التقرير.
+N أدرج الضخ ونقطة التصريف في خطة الحفر.
+N تحقق من رتبة الخرسانة والعزل حسب تحليل الماء.
+H الاعتماد على قياس موسم الجفاف. في الشتاء يدخل الماء القبو.
+O حدد في العقد مدة الضخ والسجل اليومي ومن يتحمل التكلفة.
+T رفع القبو فوق منسوب الماء يلغي تكلفة النزح والعزل الضغطي.
+Q هل يضر النزح بالجيران؟ | إن سُحبت الحبيبات الناعمة قد يحدث هبوط؛ استخدم آبارًا بمرشحات.
+Q هل يتلف الماء الخرسانة؟ | مع الكبريتات نعم، فتُصمم خرسانة متينة.
+S مثل حفرة على الشاطئ تمتلئ من الأسفل.
+ru
+U Грунтовые воды напрямую влияют на котлован, гидроизоляцию и прочность грунта. Уровень меняется по сезонам. Если он выше фундамента, нужны водопонижение и напорная изоляция. Химия воды может разрушать бетон.
+N Прочитайте уровень и дату замера в отчёте.
+N Укажите в плане котлована откачку и точку сброса.
+N Проверьте бетон и изоляцию по анализу воды.
+H Доверять замеру в сухой сезон. Зимой вода заходит в подвал.
+O В договоре укажите срок откачки, журнал и кто платит.
+T Подвал выше уровня воды избавляет от откачки и напорной изоляции.
+Q Вредит ли откачка соседям? | При выносе мелких частиц возможна осадка; нужны скважины с фильтром.
+Q Портит ли вода бетон? | С сульфатами да; проектируют стойкий бетон.
+S Как яма на пляже, что наполняется снизу.
+@zemin-numunesi
+tr
+U Numune, zeminin özelliklerini laboratuvarda ölçmek için alınır. Örselenmiş numune tane dağılımı ve sınıflama için, örselenmemiş numune dayanım ve sıkışma deneyleri için kullanılır. Alma, saklama ve taşıma koşulları sonucu etkiler. Numune nemini kaybetmeyecek şekilde kapatılır.
+N Numuneyi projede istenen derinlikten ve doğru yöntemle alın.
+N Hemen kapatıp derinlik, sondaj numarası ve tarih yazın.
+N Sarsmadan ve güneşte bırakmadan laboratuvara gönderin.
+H Numuneyi açıkta bekletmek. Nem kaybı dayanım sonucunu değiştirir.
+O Numune teslim tutanağını laboratuvar raporuyla eşleştirin; etiket numarası tutmalıdır.
+T Doğru numune tekrar sondaj ve tekrar deney masrafını önler.
+Q Örselenmemiş numune ne demek? | Doğal yapısı ve nemi mümkün olduğunca korunan numune.
+Q Kil ve kumda aynı mı? | Kumda örselenmemiş numune zordur; yerinde deney ağırlık kazanır.
+S Buzdolabına konan yemek gibi: açıkta kalırsa özelliği değişir.
+en
+U Samples are taken to measure soil properties in the laboratory. Disturbed samples serve grading and classification; undisturbed samples serve strength and compression tests. Sampling, storage and transport affect results. Seal the sample so it keeps its moisture.
+N Take the sample at the required depth with the right method.
+N Seal at once and write depth, borehole number and date.
+N Send to the lab without shaking or sun.
+H Leaving samples open. Moisture loss changes strength results.
+O Match the delivery record to the lab report; label numbers must agree.
+T A good sample avoids drilling and testing again.
+Q What is an undisturbed sample? | One whose natural structure and moisture are kept as far as possible.
+Q Same for clay and sand? | Undisturbed sand is hard to get; field tests matter more.
+S Like food for the fridge: left out, it changes.
+de
+U Bodenproben dienen Laborversuchen. Gestörte Proben für Kornverteilung und Klassifizierung, ungestörte für Festigkeit und Kompression. Entnahme, Lagerung und Transport beeinflussen die Ergebnisse. Die Probe wird feuchtedicht verschlossen.
+N In geforderter Tiefe mit richtigem Verfahren entnehmen.
+N Sofort verschließen und Tiefe, Bohrung und Datum notieren.
+N Ohne Erschütterung und Sonne ins Labor bringen.
+H Proben offen stehen lassen. Feuchteverlust verfälscht die Festigkeit.
+O Übergabeprotokoll mit dem Laborbericht abgleichen; Nummern müssen passen.
+T Eine gute Probe erspart erneutes Bohren und Prüfen.
+Q Was ist ungestört? | Gefüge und Feuchte bleiben weitgehend erhalten.
+Q Bei Ton und Sand gleich? | Ungestörter Sand ist schwer; dann zählen Feldversuche.
+S Wie Essen für den Kühlschrank: Steht es offen, verändert es sich.
+fr
+U L’échantillon sert aux essais de laboratoire. Remanié, il sert à la granulométrie et au classement ; intact, aux essais de résistance et de compressibilité. Prélèvement, stockage et transport influent. On le ferme pour garder son humidité.
+N Prélevez à la profondeur demandée avec la bonne méthode.
+N Fermez aussitôt et notez profondeur, sondage et date.
+N Envoyez au labo sans secousses ni soleil.
+H Laisser l’échantillon ouvert. La perte d’eau fausse la résistance.
+O Recoupez le bon de remise avec le rapport ; les numéros doivent concorder.
+T Un bon échantillon évite de reforer et de retester.
+Q Qu’est-ce qu’un échantillon intact ? | Sa structure et son eau sont conservées au mieux.
+Q Même chose argile et sable ? | Le sable intact est difficile ; les essais in situ priment.
+S Comme un plat pour le frigo : laissé dehors, il change.
+es
+U La muestra sirve para ensayos de laboratorio. Alterada, para granulometría y clasificación; inalterada, para resistencia y compresibilidad. Toma, almacenamiento y transporte influyen. Se sella para conservar la humedad.
+N Tome la muestra a la profundidad y con el método exigidos.
+N Séllela y anote profundidad, sondeo y fecha.
+N Envíela sin golpes ni sol.
+H Dejar la muestra abierta. Perder agua cambia la resistencia.
+O Cruce el acta de entrega con el informe; los números deben coincidir.
+T Una buena muestra evita volver a perforar y ensayar.
+Q ¿Qué es inalterada? | Conserva lo más posible estructura y humedad.
+Q ¿Igual en arcilla y arena? | La arena inalterada es difícil; pesan más los ensayos in situ.
+S Como la comida para la nevera: fuera, cambia.
+ar
+U تُؤخذ العينة لقياس خواص التربة في المختبر. المضطربة للتدرج والتصنيف، وغير المضطربة لاختبارات المقاومة والانضغاط. طريقة الأخذ والحفظ والنقل تؤثر في النتيجة. تُغلق حتى لا تفقد رطوبتها.
+N خذ العينة من العمق المطلوب بالطريقة الصحيحة.
+N أغلقها فورًا واكتب العمق ورقم الجسة والتاريخ.
+N أرسلها للمختبر دون اهتزاز أو شمس.
+H ترك العينة مكشوفة. فقد الرطوبة يغير نتيجة المقاومة.
+O طابق محضر التسليم مع تقرير المختبر؛ يجب تطابق الأرقام.
+T العينة الصحيحة تغني عن إعادة الجس والاختبار.
+Q ما العينة غير المضطربة؟ | تحافظ قدر الإمكان على بنيتها ورطوبتها.
+Q هل الطين والرمل سواء؟ | أخذ رمل غير مضطرب صعب فتزداد أهمية الاختبارات الحقلية.
+S مثل طعام للثلاجة: إن تُرك خارجها تغير.
+ru
+U Пробу берут для лабораторных испытаний. Нарушенную — для гранулометрии и классификации, ненарушенную — для прочности и сжимаемости. Отбор, хранение и перевозка влияют на результат. Пробу герметизируют, чтобы сохранить влагу.
+N Отбирайте с заданной глубины правильным способом.
+N Сразу закройте и запишите глубину, скважину и дату.
+N Везите в лабораторию без тряски и солнца.
+H Оставлять пробу открытой. Потеря влаги меняет прочность.
+O Сверяйте акт передачи с протоколом: номера должны совпадать.
+T Хорошая проба избавляет от повторного бурения и испытаний.
+Q Что такое ненарушенная проба? | Её структура и влажность сохранены по возможности.
+Q Глина и песок одинаково? | Ненарушенный песок взять трудно, важнее полевые испытания.
+S Как еда для холодильника: на воздухе меняется.
+@toprak-itkisi
+tr
+U Toprak itkisi, duvar arkasındaki zeminin ağırlığıyla yana doğru ittiği kuvvettir. Derinlik arttıkça büyür. Üstte yük ya da arkada su varsa daha da artar. İstinat duvarı ve bodrum perdesi bu kuvvete göre boyutlandırılır ve donatılır.
+N Duvar arkasındaki dolgu malzemesini projeye göre seçin.
+N Drenaj ve barbakanları eksiksiz yapın.
+N Perde dayanım kazanmadan ve döşemeler bağlanmadan dolguyu yapmayın.
+H Perdeyi döşeme henüz yokken dolgulamak. Duvar konsol gibi çalışıp çatlayabilir.
+O Dolgu yapılabilecek aşamayı iş programında döşeme dökümüne bağlayın.
+T Arkaya granüler ve drenajlı dolgu koymak itkiyi azaltır, gerekli duvar kalınlığını ve donatıyı düşürebilir.
+Q Su neden bu kadar etkili? | Su da basınç uygular; drenaj yoksa toprak itkisine eklenir.
+Q Araç yükü önemli mi? | Evet, duvar üstündeki yük itkiyi artırır.
+S Dolu bir çuvalı duvara yaslamak gibi: alta doğru daha çok bastırır.
+en
+U Earth pressure is the sideways push of the soil behind a wall from its own weight. It grows with depth and rises further with surcharge or water. Retaining and basement walls are sized and reinforced for it.
+N Choose backfill behind the wall as designed.
+N Build drainage and weep holes completely.
+N Do not backfill before the wall has strength and floors tie it.
+H Backfilling a basement wall before the slab exists. It acts as a cantilever and may crack.
+O Tie the backfill milestone to the slab pour in the programme.
+T Granular drained backfill lowers pressure and can reduce wall thickness and steel.
+Q Why does water matter so much? | It pushes too and adds to soil pressure without drainage.
+Q Do vehicle loads matter? | Yes, surcharge raises the pressure.
+S Like leaning a full sack on a wall: it pushes hardest at the bottom.
+de
+U Erddruck ist der seitliche Schub des Bodens hinter einer Wand aus seinem Gewicht. Er wächst mit der Tiefe und steigt durch Auflasten oder Wasser. Stütz- und Kellerwände werden dafür bemessen und bewehrt.
+N Hinterfüllmaterial wie geplant wählen.
+N Dränage und Entwässerungsöffnungen vollständig herstellen.
+N Erst hinterfüllen, wenn die Wand trägt und die Decken aussteifen.
+H Eine Kellerwand ohne Decke hinterfüllen. Sie wirkt als Kragarm und kann reißen.
+O Das Hinterfüllen im Plan an das Betonieren der Decke koppeln.
+T Körnige, dränierte Hinterfüllung senkt den Druck und kann Dicke und Stahl sparen.
+Q Warum wirkt Wasser so stark? | Es drückt zusätzlich, wenn nicht dräniert wird.
+Q Zählen Fahrzeuglasten? | Ja, Auflast erhöht den Druck.
+S Wie ein voller Sack an der Wand: unten drückt er am stärksten.
+fr
+U La poussée des terres est la force horizontale du sol derrière un mur. Elle augmente avec la profondeur, les surcharges et l’eau. Murs de soutènement et de sous-sol sont calculés et ferraillés pour elle.
+N Choisissez le remblai arrière selon le plan.
+N Réalisez complètement drainage et barbacanes.
+N Ne remblayez qu’avec mur résistant et planchers en place.
+H Remblayer un mur de sous-sol sans dalle. Il travaille en console et peut fissurer.
+O Liez au planning le remblai au coulage du plancher.
+T Un remblai granulaire drainé réduit la poussée et peut diminuer épaisseur et acier.
+Q Pourquoi l’eau compte-t-elle tant ? | Elle pousse aussi et s’ajoute sans drainage.
+Q Les véhicules comptent-ils ? | Oui, la surcharge augmente la poussée.
+S Comme un sac plein contre un mur : il pousse surtout en bas.
+es
+U El empuje de tierras es la fuerza lateral del suelo tras un muro. Crece con la profundidad y aumenta con sobrecargas o agua. Muros de contención y sótano se calculan y arman para él.
+N Elija el relleno trasero según proyecto.
+N Ejecute completos drenaje y mechinales.
+N No rellene antes de que el muro resista y los forjados lo aten.
+H Rellenar un muro de sótano sin forjado. Trabaja como voladizo y puede fisurar.
+O Vincule en el programa el relleno al hormigonado del forjado.
+T Un relleno granular drenado reduce el empuje y puede ahorrar espesor y acero.
+Q ¿Por qué influye tanto el agua? | Empuja también y se suma si no hay drenaje.
+Q ¿Cuentan los vehículos? | Sí, la sobrecarga aumenta el empuje.
+S Como un saco lleno contra la pared: empuja más abajo.
+ar
+U ضغط التربة هو الدفع الجانبي للتربة خلف الجدار بفعل وزنها. يزداد مع العمق ومع الأحمال العلوية أو الماء. تُصمم جدران الاستناد والقبو وتُسلح لمقاومته.
+N اختر مادة الردم خلف الجدار حسب المشروع.
+N نفّذ الصرف وفتحات التصريف كاملة.
+N لا تردم قبل أن يقوى الجدار وتربطه البلاطات.
+H ردم جدار القبو قبل البلاطة. يعمل كابوليًا وقد يتشقق.
+O اربط في البرنامج موعد الردم بصب البلاطة.
+T الردم الحبيبي المصرّف يقلل الضغط وقد يوفر السماكة والحديد.
+Q لماذا للماء هذا الأثر؟ | يضغط أيضًا ويضاف إن لم يوجد صرف.
+Q هل تؤثر أحمال المركبات؟ | نعم، الحمل العلوي يزيد الضغط.
+S مثل كيس ممتلئ مسند على الجدار: أشد ضغطه في الأسفل.
+ru
+U Давление грунта — боковой нажим грунта за стеной от собственного веса. Растёт с глубиной, увеличивается от нагрузок сверху и воды. Подпорные и подвальные стены рассчитывают и армируют под него.
+N Засыпайте за стеной материалом по проекту.
+N Полностью выполните дренаж и водовыпуски.
+N Не засыпайте, пока стена не набрала прочность и перекрытия не связали её.
+H Засыпать стену подвала без перекрытия. Она работает консолью и может треснуть.
+O Привяжите в графике засыпку к бетонированию перекрытия.
+T Дренирующая зернистая засыпка снижает давление и может уменьшить толщину и сталь.
+Q Почему так важна вода? | Она тоже давит и добавляется без дренажа.
+Q Важны ли нагрузки от машин? | Да, нагрузка сверху увеличивает давление.
+S Как полный мешок у стены: сильнее всего давит внизу.
+@ankraj-kok-bolgesi
+tr
+U Zemin ankrajı; serbest boy ve kök bölgesinden oluşur. Kök bölgesinde çelik halat, enjeksiyon şerbetiyle zemine bağlanır ve germe kuvveti buradan taşınır. Serbest boy kılıf içindedir ve yük aktarmaz. Ankraj kuvveti germe ve deneme yüklemesiyle doğrulanır.
+N Delgi açısını ve toplam boyu projeye göre kontrol edin.
+N Kök bölgesinde enjeksiyonu istenen basınç ve hacimde yapın, kaydını tutun.
+N Şerbet dayanım kazandıktan sonra germeyi yapın ve sonucu yazın.
+H Şerbet dayanım kazanmadan germek. Halat sıyrılır ve ankraj görevini yapmaz.
+O Her ankraj için delgi, enjeksiyon ve germe formunu ayrı tutun; iksa sorumluluğunda dayanaktır.
+T İlk ankrajlarda deneme yüklemesi yaparak kök boyunu doğrulayın; gerekenden uzun boy delgi ve malzeme gideridir.
+Q Serbest boy neden var? | Yükün kayma yüzeyinin gerisindeki sağlam zemine aktarılması için.
+Q Ankraj komşu parsele geçebilir mi? | Komşunun yazılı izni gerekir; izin yoksa başka çözüm düşünülür.
+S Vidanın dübele tutunması gibi: yük ucundaki sağlam yere oturur.
+en
+U A ground anchor has a free length and a bond length. In the bond length grout ties the strands to the ground and carries the prestress. The free length is sleeved and transfers no load. Capacity is proven by stressing and load testing.
+N Check drill angle and total length against the design.
+N Grout the bond length at the required pressure and volume and record it.
+N Stress after the grout gains strength and note results.
+H Stressing before the grout is strong. The strand pulls out and the anchor fails.
+O Keep drilling, grouting and stressing forms per anchor; they support the shoring responsibility.
+T Test the first anchors to confirm bond length; extra length is drilling and material cost.
+Q Why is there a free length? | So load goes to sound ground behind the slip surface.
+Q Can anchors cross into a neighbour’s plot? | Written consent is needed; otherwise another solution.
+S Like a screw in a wall plug: the load sits in the firm end.
+de
+U Ein Verpressanker hat freie Länge und Verankerungsstrecke. Dort verbindet Zementsuspension die Litzen mit dem Boden und trägt die Vorspannung. Die freie Länge ist umhüllt und überträgt nichts. Die Tragkraft wird durch Spannen und Probebelastung bestätigt.
+N Bohrneigung und Gesamtlänge nach Plan prüfen.
+N Verankerungsstrecke mit gefordertem Druck und Volumen verpressen und protokollieren.
+N Nach Erhärten spannen und Ergebnis notieren.
+H Vor dem Erhärten spannen. Die Litze zieht heraus.
+O Je Anker Bohr-, Verpress- und Spannprotokoll führen.
+T An den ersten Ankern die Verankerungslänge prüfen; Überlänge kostet Bohren und Material.
+Q Wozu die freie Länge? | Damit die Last hinter der Gleitfuge in festen Boden geht.
+Q Darf er ins Nachbargrundstück? | Nur mit schriftlicher Zustimmung.
+S Wie die Schraube im Dübel: Der Halt sitzt am festen Ende.
+fr
+U Un tirant d’ancrage comporte une longueur libre et un scellement. Dans le scellement, le coulis lie les torons au sol et reprend la précontrainte. La longueur libre est gainée. La capacité est vérifiée par mise en tension et essai.
+N Vérifiez inclinaison et longueur totale.
+N Injectez le scellement à la pression et au volume prévus et notez.
+N Tendez après prise et consignez.
+H Tendre avant que le coulis soit résistant. Le toron glisse.
+O Tenez par tirant une fiche de forage, injection et tension.
+T Testez les premiers tirants pour fixer le scellement ; une longueur en trop coûte forage et matière.
+Q Pourquoi une longueur libre ? | Pour reporter la charge derrière la surface de glissement.
+Q Peut-il passer chez le voisin ? | Seulement avec son accord écrit.
+S Comme une vis dans une cheville : la charge tient au bout solide.
+es
+U Un anclaje tiene longitud libre y bulbo. En el bulbo la lechada une los cordones al terreno y soporta el tesado. La longitud libre va enfundada y no transmite. La capacidad se comprueba tesando y ensayando.
+N Revise inclinación y longitud total.
+N Inyecte el bulbo a presión y volumen previstos y regístrelo.
+N Tese cuando la lechada resista y anote.
+H Tesar antes de que endurezca. El cordón se desliza.
+O Lleve ficha de perforación, inyección y tesado por anclaje.
+T Ensaye los primeros para ajustar el bulbo; longitud de más es perforación y material.
+Q ¿Para qué la longitud libre? | Para llevar la carga tras la superficie de deslizamiento.
+Q ¿Puede entrar en la parcela vecina? | Solo con permiso escrito.
+S Como un tornillo en su taco: la carga apoya en el extremo firme.
+ar
+U الشداد الأرضي له طول حر وطول تثبيت. في منطقة التثبيت يربط المحلول الإسمنتي الأسلاك بالتربة ويحمل قوة الشد. الطول الحر داخل غلاف ولا ينقل حملًا. تُثبت القدرة بالشد واختبار التحميل.
+N تحقق من زاوية الحفر والطول الكلي.
+N احقن منطقة التثبيت بالضغط والحجم المطلوبين وسجّل.
+N شدّ بعد اكتساب المحلول مقاومته ودوّن النتائج.
+H الشد قبل تصلب المحلول. ينسحب السلك ويفشل الشداد.
+O احتفظ لكل شداد بنموذج الحفر والحقن والشد.
+T اختبر أول الشدادات لتحديد طول التثبيت؛ الطول الزائد تكلفة حفر ومواد.
+Q لماذا الطول الحر؟ | ليصل الحمل إلى تربة سليمة خلف سطح الانزلاق.
+Q هل يمتد إلى أرض الجار؟ | بموافقة خطية فقط.
+S مثل البرغي في الخابور: الحمل يستقر في الطرف الثابت.
+ru
+U Грунтовый анкер состоит из свободной длины и корня. В корне цементный раствор связывает пряди с грунтом и держит натяжение. Свободная часть в оболочке и нагрузку не передаёт. Несущую способность проверяют натяжением и испытанием.
+N Проверьте угол бурения и общую длину.
+N Инъецируйте корень с заданными давлением и объёмом, записывайте.
+N Натягивайте после набора прочности и фиксируйте результат.
+H Натянуть раньше, чем раствор набрал прочность. Прядь выдёргивается.
+O На каждый анкер ведите карту бурения, инъекции и натяжения.
+T Испытайте первые анкеры и уточните корень: лишняя длина — это бурение и материал.
+Q Зачем свободная длина? | Чтобы нагрузка уходила за поверхность скольжения.
+Q Можно под соседний участок? | Только с письменного согласия.
+S Как шуруп в дюбеле: держит прочный конец.
+@sondaj-tiji
+tr
+U Tij, sondaj ve enjeksiyon makinesinin ucunu döndüren ve derine indiren borulardır. Parça parça eklenerek boy uzatılır. İçinden sondaj suyu, hava ya da enjeksiyon şerbeti geçer. Jet grout’ta tij yukarı çekilirken dönmeye devam eder ve kolon oluşturulur.
+N Tij boyunu ve ek sayısını projedeki derinlikle karşılaştırın.
+N Ek yerlerini kontrol edip sıkın.
+N Çekiş hızı, dönüş ve basıncı makine kaydından izleyin.
+H Derinliği tij sayısından tahmin edip ölçmemek. Kazık ya da kolon kısa kalır.
+O Makine kayıt çıktısını günlük imalat föyüne ekleyin; ölçüm tartışmasında tek delildir.
+T Tij ve matkabı zamanında bakıma alın; kopan tij kuyuyu kaybettirir ve yeniden delgi gerektirir.
+Q Tij eğilirse ne olur? | Delik kaçar; kazık ya da kolon projedeki yerden sapar.
+Q Derinlik nasıl doğrulanır? | Tij sayısı, makine kaydı ve şerit ile.
+S Uzayan bir pipet gibi: uzatıldıkça derine iner, içinden sıvı geçer.
+en
+U Drill rods turn the bit and take it down in drilling and grouting. Lengths are added piece by piece. Water, air or grout passes through them. In jet grouting the rods keep turning while being raised and form the column.
+N Compare rod length and number of joints with the design depth.
+N Check and tighten joints.
+N Watch withdrawal speed, rotation and pressure on the rig record.
+H Estimating depth from rod count without measuring. Piles or columns end short.
+O Attach the rig printout to the daily log; it is the evidence in measurement disputes.
+T Maintain rods and bit; a broken rod loses the hole and means drilling again.
+Q What if a rod bends? | The hole deviates and the pile or column moves off position.
+Q How is depth verified? | By rod count, rig record and tape.
+S Like a drinking straw made longer: it goes deeper and fluid passes through.
+de
+U Bohrgestänge dreht die Krone und führt sie in die Tiefe. Es wird stückweise verlängert. Wasser, Luft oder Suspension fließen hindurch. Beim Düsenstrahlverfahren dreht es sich beim Ziehen und bildet die Säule.
+N Gestängelänge und Verbindungen mit der Solltiefe vergleichen.
+N Verbindungen prüfen und anziehen.
+N Ziehgeschwindigkeit, Drehzahl und Druck im Geräteprotokoll verfolgen.
+H Die Tiefe nur aus der Stangenzahl schätzen. Pfahl oder Säule bleiben zu kurz.
+O Den Geräteausdruck zum Tagesbericht nehmen; Nachweis bei Streit.
+T Gestänge und Krone warten; ein Bruch bedeutet verlorene Bohrung.
+Q Was bei verbogenem Gestänge? | Die Bohrung läuft weg.
+Q Wie prüft man die Tiefe? | Über Stangenzahl, Geräteprotokoll und Maßband.
+S Wie ein verlängerter Strohhalm: Er reicht tiefer, Flüssigkeit fließt durch.
+fr
+U Les tiges entraînent l’outil et le descendent en forage et injection. On les ajoute bout à bout. Eau, air ou coulis y passent. En jet grouting, elles tournent en remontant et forment la colonne.
+N Comparez longueur et nombre de tiges à la profondeur prévue.
+N Contrôlez et serrez les raccords.
+N Suivez vitesse de remontée, rotation et pression sur l’enregistreur.
+H Estimer la profondeur au nombre de tiges sans mesurer. La colonne est trop courte.
+O Joignez l’enregistrement machine à la fiche journalière ; c’est la preuve en litige.
+T Entretenez tiges et outil ; une tige cassée perd le forage.
+Q Et si une tige se tord ? | Le forage dévie de l’implantation.
+Q Comment vérifier la profondeur ? | Nombre de tiges, enregistrement et ruban.
+S Comme une paille rallongée : elle descend plus et le liquide passe.
+es
+U El varillaje gira la herramienta y la baja en perforación e inyección. Se alarga por tramos. Por dentro pasan agua, aire o lechada. En jet grouting sube girando y forma la columna.
+N Compare longitud y número de varillas con la profundidad.
+N Revise y apriete las uniones.
+N Siga velocidad de extracción, giro y presión en el registrador.
+H Calcular la profundidad solo por las varillas. Pilote o columna quedan cortos.
+O Adjunte la impresión del equipo al parte diario; es la prueba ante disputas.
+T Mantenga varillas y broca; una rotura pierde la perforación.
+Q ¿Y si se dobla? | La perforación se desvía.
+Q ¿Cómo se comprueba la profundidad? | Con las varillas, el registro y la cinta.
+S Como una pajita que se alarga: llega más hondo y el líquido pasa.
+ar
+U قضبان الحفر تدير رأس الحفر وتنزله في الحفر والحقن. تُضاف قطعة بعد قطعة ويمر فيها الماء أو الهواء أو محلول الحقن. في الحقن النفاث تدور وهي تُسحب فتتكون الأعمدة.
+N قارن طول القضبان وعدد الوصلات بالعمق المطلوب.
+N افحص الوصلات وشدها.
+N راقب سرعة السحب والدوران والضغط من سجل الآلة.
+H تقدير العمق من عدد القضبان دون قياس. يأتي الوتد أو العمود قصيرًا.
+O أرفق سجل الآلة بالتقرير اليومي؛ دليل عند الخلاف.
+T صُن القضبان ورأس الحفر؛ القضيب المكسور يضيّع الحفرة.
+Q ماذا لو انحنى القضيب؟ | تنحرف الحفرة عن موقعها.
+Q كيف يُتحقق من العمق؟ | بعدد القضبان وسجل الآلة والشريط.
+S مثل ماصة تطول: تنزل أعمق ويمر السائل فيها.
+ru
+U Буровые штанги вращают долото и подают его вглубь при бурении и инъекции. Их наращивают секциями. Внутри проходят вода, воздух или раствор. При струйной цементации штанги вращаются при подъёме и формируют колонну.
+N Сравните длину и число штанг с проектной глубиной.
+N Проверьте и затяните соединения.
+N Следите за скоростью подъёма, вращением и давлением по регистратору.
+H Считать глубину только по штангам. Свая или колонна получаются короче.
+O Прикладывайте распечатку станка к сменному журналу: это доказательство.
+T Обслуживайте штанги и долото: обрыв означает потерю скважины.
+Q Что при изгибе штанги? | Скважина уходит в сторону.
+Q Как проверить глубину? | По штангам, регистратору и рулетке.
+S Как удлиняемая соломинка: идёт глубже, внутри течёт жидкость.
+@kayma-yuzeyi
+tr
+U Kayma yüzeyi, şev ya da dolguda zeminin koparak hareket ettiği çizgi ya da yüzeydir. Genellikle zayıf tabaka, su ve üst yük bu yüzeyi oluşturur. Tasarımda güvenlik katsayısı bu olası yüzeyler için hesaplanır. Belirtisi şev tepesinde çatlak ve alt kısımda kabarmadır.
+N Etüt raporundan zayıf tabakaları ve su durumunu okuyun.
+N Kazı sırasında şev üstünde çatlak ve su sızıntısını her gün arayın.
+N Belirti görürseniz alanı boşaltıp mühendise haber verin.
+H Küçük çatlağı toprak serip kapatmak. Hareket sürer ve su içeri girip hızlandırır.
+O Kayma riski olan işlerde ölçüm noktaları ve ölçüm sıklığını yazılı belirleyin.
+T Şev üstündeki yükü kaldırmak ve suyu uzaklaştırmak çoğu zaman ek iksadan daha ucuz çözümdür.
+Q Hangi zeminde sık olur? | Yumuşak kil ve suya doygun zayıf tabakalarda.
+Q Nasıl durdurulur? | Yük azaltma, drenaj, topuk dolgusu ya da ankraj ile.
+S Yağmurlu günde eğimli bir masadan örtünün kayması gibi: alttaki katman tutunamayınca üstü gider.
+en
+U A slip surface is the line or surface along which soil in a slope or fill breaks and moves. A weak layer, water and load on top usually create it. Design checks a safety factor on possible surfaces. Signs are cracks at the crest and heave at the toe.
+N Read weak layers and water conditions in the report.
+N During excavation look daily for crest cracks and seepage.
+N If you see signs, clear the area and call the engineer.
+H Filling a small crack with soil. Movement continues and water entering speeds it up.
+O Where sliding is a risk, set monitoring points and frequency in writing.
+T Removing crest load and draining water is often cheaper than extra shoring.
+Q In which soils is it common? | Soft clays and saturated weak layers.
+Q How is it stopped? | Unloading, drainage, a toe berm or anchors.
+S Like a tablecloth sliding off a tilted table on a wet day: when the layer beneath loses grip, everything moves.
+de
+U Die Gleitfläche ist die Fläche, auf der Boden in Böschung oder Damm bricht und rutscht. Meist entsteht sie durch schwache Schicht, Wasser und Auflast. Die Statik prüft die Sicherheit auf möglichen Flächen. Zeichen sind Risse an der Krone und Wölbung am Fuß.
+N Schwache Schichten und Wasser im Gutachten lesen.
+N Beim Aushub täglich nach Rissen und Sickerwasser schauen.
+N Bei Anzeichen räumen und den Ingenieur rufen.
+H Kleine Risse mit Erde zuschütten. Die Bewegung läuft weiter.
+O Bei Rutschgefahr Messpunkte und Intervalle schriftlich festlegen.
+T Auflast entfernen und Wasser ableiten ist oft billiger als zusätzlicher Verbau.
+Q In welchem Boden häufig? | In weichem Ton und gesättigten Schwachschichten.
+Q Wie stoppt man es? | Entlasten, dränieren, Fußschüttung oder Anker.
+S Wie eine Tischdecke, die vom schrägen Tisch gleitet.
+fr
+U La surface de glissement est celle le long de laquelle le sol d’un talus rompt et bouge. Couche faible, eau et surcharge la créent souvent. Le calcul vérifie la sécurité sur les surfaces possibles. Signes : fissures en crête et bourrelet en pied.
+N Repérez couches faibles et eau dans l’étude.
+N Cherchez chaque jour fissures et suintements.
+N Au moindre signe, évacuez et appelez l’ingénieur.
+H Combler une petite fissure avec de la terre. Le mouvement continue.
+O En cas de risque, fixez par écrit points et fréquence de mesure.
+T Décharger la crête et drainer coûte souvent moins qu’un blindage en plus.
+Q Dans quels sols ? | Argiles molles et couches faibles saturées.
+Q Comment l’arrêter ? | Décharge, drainage, butée de pied ou tirants.
+S Comme une nappe qui glisse d’une table inclinée.
+es
+U La superficie de deslizamiento es por donde el suelo de un talud rompe y se mueve. Suelen crearla una capa débil, el agua y la sobrecarga. El cálculo comprueba la seguridad en las superficies posibles. Señales: grietas en coronación y abultamiento al pie.
+N Identifique capas débiles y agua en el estudio.
+N Busque a diario grietas y filtraciones.
+N Si aparecen señales, desaloje y llame al ingeniero.
+H Tapar una grieta con tierra. El movimiento sigue.
+O Con riesgo de deslizamiento, fije por escrito puntos y frecuencia de control.
+T Descargar la coronación y drenar suele ser más barato que más entibación.
+Q ¿En qué suelos? | Arcillas blandas y capas débiles saturadas.
+Q ¿Cómo se frena? | Descarga, drenaje, contrafuerte al pie o anclajes.
+S Como un mantel que resbala de una mesa inclinada.
+ar
+U سطح الانزلاق هو السطح الذي تنفصل عليه التربة في الميل أو الردم وتتحرك. تسببه غالبًا طبقة ضعيفة وماء وحمل علوي. يُحسب معامل الأمان على الأسطح المحتملة. علاماته تشقق أعلى الميل وانتفاخ أسفله.
+N اقرأ الطبقات الضعيفة وحالة الماء من التقرير.
+N ابحث يوميًا عن تشققات ورشح أثناء الحفر.
+N عند ظهور العلامات أخلِ المكان وأبلغ المهندس.
+H ردم الشق الصغير بالتراب. تستمر الحركة ويسرّعها دخول الماء.
+O في حال خطر الانزلاق حدد كتابيًا نقاط القياس وتواتره.
+T إزالة الحمل أعلى الميل وتصريف الماء غالبًا أرخص من سند إضافي.
+Q في أي تربة يكثر؟ | الطين الرخو والطبقات الضعيفة المشبعة.
+Q كيف يُوقف؟ | بتخفيف الحمل أو الصرف أو ردم القدم أو الشدادات.
+S مثل مفرش ينزلق عن طاولة مائلة.
+ru
+U Поверхность скольжения — та, по которой грунт откоса или насыпи отрывается и движется. Обычно её создают слабый слой, вода и нагрузка сверху. Расчёт проверяет запас устойчивости по возможным поверхностям. Признаки — трещины на бровке и выпор у подошвы.
+N Найдите в отчёте слабые слои и воду.
+N Ежедневно ищите трещины и высачивание.
+N При признаках освободите зону и вызовите инженера.
+H Засыпать трещину землёй. Движение продолжается.
+O При риске оползня письменно задайте точки и частоту наблюдений.
+T Разгрузка бровки и отвод воды часто дешевле дополнительного крепления.
+Q Где бывает чаще? | В мягких глинах и слабых водонасыщенных слоях.
+Q Как остановить? | Разгрузкой, дренажом, пригрузом у подошвы или анкерами.
+S Как скатерть, что сползает с наклонного стола.
+@zemin-kabarmasi
+tr
+U Kazılan toprak, taneleri arasına hava girdiği için yerindeki hacminden fazla yer kaplar. Buna kabarma denir. Oran zemine göre değişir: kayada yüksek, kumda düşüktür. Nakliye, depolama ve geri dolgu hesabında bu fark hesaba katılır.
+N Kazı miktarını yerinde (sıkı) hacim olarak hesaplayın.
+N Zemin cinsine göre kabarma katsayısını belirleyin.
+N Kamyon seferi ve döküm alanını kabarmış hacme göre planlayın.
+H Keşifte yerindeki hacmi nakliye hacmi sanmak. Sefer sayısı ve bedel eksik çıkar.
+O Sözleşmede ödemenin yerinde hacim mi, kabarmış hacim mi üzerinden yapılacağını yazın.
+T Uygun zemini sahada geri dolguda kullanın; kabarmış hacmi taşımamak doğrudan tasarruftur.
+Q Kabarma katsayısı nedir? | Kazılan hacmin yerindeki hacme oranıdır.
+Q Sıkıştırınca ne olur? | Hacim küçülür; dolgu için daha fazla gevşek malzeme gerekir.
+S Un eleyince kabı doldurması gibi: aynı miktar daha çok yer kaplar.
+en
+U Excavated soil occupies more volume than in the ground because air gets between particles. This is bulking. It varies with soil: high in rock, low in sand. Haulage, storage and backfill calculations must allow for it.
+N Measure excavation as in situ (bank) volume.
+N Choose a bulking factor for the soil.
+N Plan truck trips and tipping area on loose volume.
+H Treating bank volume as haulage volume in the estimate. Trips and cost come out short.
+O State in the contract whether payment is on bank or loose volume.
+T Reuse suitable soil as backfill on site; not hauling bulked volume saves directly.
+Q What is the bulking factor? | Loose volume divided by in situ volume.
+Q What happens on compaction? | Volume shrinks, so more loose material is needed.
+S Like sifted flour filling a bigger bowl: the same amount takes more room.
+de
+U Ausgehobener Boden nimmt mehr Volumen ein als im gewachsenen Zustand, weil Luft zwischen die Körner kommt. Das heißt Auflockerung. Sie ist bei Fels hoch, bei Sand niedrig. Transport, Lagerung und Verfüllung müssen sie berücksichtigen.
+N Aushub als gewachsenes Volumen messen.
+N Auflockerungsfaktor je Boden wählen.
+N Fahrten und Kippfläche nach lockerem Volumen planen.
+H Gewachsenes Volumen als Transportvolumen ansetzen. Fahrten und Kosten fehlen.
+O Im Vertrag festlegen, ob nach gewachsenem oder lockerem Volumen abgerechnet wird.
+T Geeigneten Boden vor Ort wiederverwenden; das spart Transport direkt.
+Q Was ist der Auflockerungsfaktor? | Lockeres durch gewachsenes Volumen.
+Q Was beim Verdichten? | Das Volumen schrumpft, man braucht mehr loses Material.
+S Wie gesiebtes Mehl: dieselbe Menge braucht mehr Platz.
+fr
+U La terre excavée occupe plus qu’en place car de l’air s’insère entre les grains : c’est le foisonnement. Il est fort dans la roche, faible dans le sable. Transport, stockage et remblai doivent en tenir compte.
+N Métrez le déblai en volume en place.
+N Choisissez le coefficient selon le sol.
+N Planifiez rotations et décharge en volume foisonné.
+H Prendre le volume en place pour le volume transporté. Rotations et coût sous-estimés.
+O Précisez au contrat si l’on paie en place ou foisonné.
+T Réemployez la bonne terre sur place : ne pas transporter le foisonnement économise directement.
+Q Qu’est-ce que le coefficient ? | Volume foisonné sur volume en place.
+Q Au compactage ? | Le volume diminue, il faut plus de matériau meuble.
+S Comme la farine tamisée : la même quantité prend plus de place.
+es
+U La tierra excavada ocupa más que en banco porque entra aire entre los granos: es el esponjamiento. Es alto en roca y bajo en arena. Transporte, acopio y relleno deben considerarlo.
+N Mida la excavación en volumen en banco.
+N Elija el coeficiente según el suelo.
+N Planifique viajes y vertedero con volumen esponjado.
+H Tomar el volumen en banco como volumen a transportar. Faltan viajes y coste.
+O Indique en el contrato si se paga en banco o esponjado.
+T Reutilice en obra la tierra apta: no transportar el esponjamiento ahorra directamente.
+Q ¿Qué es el coeficiente? | Volumen suelto entre volumen en banco.
+Q ¿Al compactar? | El volumen baja y se necesita más material suelto.
+S Como la harina tamizada: la misma cantidad ocupa más.
+ar
+U التربة المحفورة تشغل حجمًا أكبر من حجمها في الأرض لدخول الهواء بين الحبيبات، وهذا هو الانتفاش. يكبر في الصخر ويصغر في الرمل. يجب مراعاته في النقل والتخزين والردم.
+N احسب الحفر بالحجم الطبيعي في الأرض.
+N حدد معامل الانتفاش حسب التربة.
+N خطط عدد النقلات ومكان التفريغ بالحجم المنتفش.
+H اعتبار الحجم الطبيعي هو حجم النقل. تأتي النقلات والتكلفة ناقصة.
+O اذكر في العقد هل الدفع على الحجم الطبيعي أم المنتفش.
+T أعد استخدام التربة الصالحة ردمًا في الموقع؛ عدم نقلها توفير مباشر.
+Q ما معامل الانتفاش؟ | الحجم المفكك مقسومًا على الحجم الطبيعي.
+Q وعند الدمك؟ | يصغر الحجم فتحتاج مادة مفككة أكثر.
+S مثل الدقيق المنخول: الكمية نفسها تأخذ مكانًا أكبر.
+ru
+U Вынутый грунт занимает больше, чем в массиве, потому что между частицами попадает воздух: это разрыхление. В скале оно велико, в песке мало. Его учитывают при вывозе, складировании и засыпке.
+N Считайте котлован по объёму в плотном теле.
+N Выберите коэффициент по грунту.
+N Планируйте рейсы и отвал по рыхлому объёму.
+H Принять объём в массиве за объём перевозки. Рейсы и стоимость занижены.
+O В договоре укажите, платят по плотному или рыхлому объёму.
+T Используйте пригодный грунт на засыпку: не возить разрыхление — прямая экономия.
+Q Что такое коэффициент разрыхления? | Рыхлый объём, делённый на плотный.
+Q Что при уплотнении? | Объём уменьшается, рыхлого материала нужно больше.
+S Как просеянная мука: то же количество занимает больше места.
+@drenaj-borusu
+tr
+U Drenaj borusu, zemindeki suyu yarıklarından içine alıp kontrollü olarak bacaya ya da hatta taşır. PVC ya da HDPE olabilir. Temel tabanının biraz altına, eğimli döşenir ve çevresine çakıl ile keçe sarılır. Temizleme bacaları olmazsa tıkanma fark edilemez.
+N Boru kotunu ve eğimini projeye göre ayarlayın.
+N Keçe ve çakıl içinde döşeyin, köşelere baca koyun.
+N Dolgudan önce su dökerek akışı deneyin.
+H Boruyu eğimsiz ya da ters eğimle döşemek. Su borunun içinde birikir ve çamurlanır.
+O Kot listesini tahliye noktasından geriye doğru çıkarın; sahada eğim bu listeye göre verilir.
+T Drenajı temel yalıtımıyla aynı kazıda yapmak sonradan bahçe kazmaktan çok daha ucuzdur.
+Q Boru eğimi ne olmalı? | Projede verilir; suyun durmaması için sürekli olmalıdır.
+Q Yağmur suyu bağlanır mı? | Hayır. Çatı suyu ayrı hatta verilir, yoksa drenaj dolar.
+S Oluktaki eğim gibi: azıcık eğim yoksa su durur.
+en
+U A drain pipe takes groundwater in through slots and carries it to a chamber or line. It may be PVC or HDPE, laid to fall a little below foundation level and wrapped in gravel and geotextile. Without access chambers a blockage goes unnoticed.
+N Set invert level and fall as designed.
+N Lay in geotextile and gravel with chambers at corners.
+N Pour water to test flow before backfilling.
+H Laying flat or with reverse fall. Water stands in the pipe and silts it.
+O Work levels back from the outlet and set the falls from that list.
+T Building the drain in the waterproofing trench is far cheaper than digging the garden later.
+Q What fall? | As designed; it must be continuous.
+Q Can rainwater connect to it? | No. Roof water goes to a separate line.
+S Like the slope of a gutter: without a little fall water sits.
+de
+U Das Dränrohr nimmt Wasser durch Schlitze auf und führt es zu Schacht oder Leitung. Aus PVC oder HDPE, mit Gefälle knapp unter der Gründungssohle, in Kies und Vlies. Ohne Spülschächte bleiben Verstopfungen unbemerkt.
+N Sohlhöhe und Gefälle nach Plan einstellen.
+N In Vlies und Kies verlegen, Schächte an den Ecken.
+N Vor dem Verfüllen mit Wasser den Abfluss prüfen.
+H Ohne oder mit falschem Gefälle verlegen. Wasser steht und verschlammt das Rohr.
+O Höhen vom Auslauf rückwärts berechnen und danach verlegen.
+T Die Dränage im Graben der Abdichtung herzustellen ist viel billiger als später den Garten aufzugraben.
+Q Welches Gefälle? | Nach Plan; durchgehend.
+Q Darf Regenwasser hinein? | Nein, Dachwasser getrennt ableiten.
+S Wie das Gefälle der Rinne: Ohne steht das Wasser.
+fr
+U Le drain capte l’eau par des fentes et la mène à un regard ou un réseau. En PVC ou PEHD, posé en pente un peu sous la fondation, dans du gravier et un géotextile. Sans regards, un bouchon passe inaperçu.
+N Réglez fil d’eau et pente selon le plan.
+N Posez dans textile et gravier avec regards aux angles.
+N Testez l’écoulement à l’eau avant remblai.
+H Poser à plat ou à contre-pente. L’eau stagne et envase le tube.
+O Calculez les cotes depuis l’exutoire et posez d’après ce relevé.
+T Faire le drain dans la fouille d’étanchéité coûte bien moins que rouvrir le jardin.
+Q Quelle pente ? | Celle du plan, continue.
+Q Raccorder la pluie ? | Non, l’eau de toiture va dans un réseau séparé.
+S Comme la pente d’une gouttière : sans elle l’eau reste.
+es
+U El tubo de drenaje capta el agua por ranuras y la lleva a una arqueta o red. De PVC o PEAD, con pendiente algo bajo la cimentación, en grava y geotextil. Sin arquetas no se detectan atascos.
+N Ajuste cota y pendiente según proyecto.
+N Coloque en geotextil y grava con arquetas en esquinas.
+N Pruebe el flujo con agua antes de rellenar.
+H Ponerlo sin pendiente o al revés. El agua se estanca y lo colmata.
+O Calcule cotas desde el desagüe hacia atrás y replantee con ello.
+T Hacer el drenaje en la zanja de impermeabilización es mucho más barato que abrir luego el jardín.
+Q ¿Qué pendiente? | La del proyecto, continua.
+Q ¿Conectar pluviales? | No, el agua del tejado va aparte.
+S Como la pendiente de un canalón: sin ella el agua queda quieta.
+ar
+U أنبوب الصرف يجمع ماء التربة من شقوقه ويوصله إلى غرفة تفتيش أو خط. من PVC أو HDPE ويُمد بميل أسفل منسوب الأساس قليلًا داخل حصى وقماش أرضي. دون غرف تنظيف لا يُكتشف الانسداد.
+N اضبط المنسوب والميل حسب المشروع.
+N مده داخل القماش والحصى مع غرف عند الزوايا.
+N اختبر الجريان بالماء قبل الردم.
+H مده دون ميل أو بميل معكوس. يركد الماء ويترسب الطين.
+O احسب المناسيب من نقطة التصريف رجوعًا ونفّذ عليها.
+T تنفيذ الصرف في خندق العزل أرخص كثيرًا من حفر الحديقة لاحقًا.
+Q ما الميل؟ | كما في المشروع وبشكل مستمر.
+Q هل يُوصل ماء المطر؟ | لا، ماء السطح في خط منفصل.
+S مثل ميل المزراب: دونه يقف الماء.
+ru
+U Дренажная труба принимает воду через прорези и отводит в колодец или сеть. Из ПВХ или ПЭНД, укладывается с уклоном чуть ниже подошвы фундамента в гравии и геотекстиле. Без ревизий засор не заметить.
+N Задайте отметку и уклон по проекту.
+N Уложите в геотекстиле и гравии с колодцами на углах.
+N Проверьте сток водой до засыпки.
+H Уложить без уклона или с обратным. Вода стоит и заиливает трубу.
+O Посчитайте отметки от выпуска назад и разбивайте по ним.
+T Делать дренаж в одной траншее с изоляцией намного дешевле, чем потом копать сад.
+Q Какой уклон? | По проекту, непрерывный.
+Q Можно ли дождевую воду? | Нет, воду с крыши — отдельной линией.
+S Как уклон желоба: без него вода стоит.

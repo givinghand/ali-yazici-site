@@ -1,0 +1,624 @@
+@greyder
+tr
+U Greyder, uzun gövdesinin ortasındaki bıçakla zemini düzeltir ve istenen eğimi verir. Yol, otopark ve geniş saha tesviyesinde kullanılır. Lazer ya da GNSS kontrol sistemi takılırsa kot hassasiyeti artar. İnce tesviyeyi dozerden daha düzgün yapar.
+N Kot kazıklarını ya da makine kontrol sistemini hazırlayın.
+N Malzemeyi serip kademeli pasolarla istenen kota getirin.
+N Silindirle sıkıştırdıktan sonra kotu yeniden ölçün.
+H Kotu yalnız göz kararıyla vermek. Sonradan dolgu ya da kazı gerekir.
+O Kabul için kot ölçüm noktalarının ızgarasını önceden belirleyin.
+T Makine kontrollü tesviye, malzemeyi fazla sermeyi ve tekrar pasoyu azaltır; beton altı dolguda tasarruf görünür.
+Q Dozerden farkı nedir? | Dozer iter ve kaba çalışır; greyder ince kot verir.
+Q Her sahada gerekli mi? | Küçük sahada ekskavatör kovası yeterli olabilir.
+S Ekmeğe yağ sürmek gibi: bıçak fazlasını alır, eksiği doldurur, yüzey eşitlenir.
+en
+U A grader levels ground with a blade under the middle of its long frame and sets the required falls. It is used on roads, car parks and large platforms. Laser or GNSS machine control improves level accuracy. It finishes more evenly than a dozer.
+N Set out level pegs or prepare the machine control model.
+N Spread material and reach level in several passes.
+N Re-check levels after rolling.
+H Grading by eye only. Extra fill or cut is needed later.
+O Define the grid of level check points for acceptance in advance.
+T Machine control cuts over-spreading and repeat passes; the saving shows in fill under concrete.
+Q How is it different from a dozer? | A dozer pushes roughly; a grader sets fine levels.
+Q Needed on every site? | On small sites an excavator bucket may do.
+S Like buttering bread: the blade takes off extra and fills gaps until it is even.
+de
+U Der Grader ebnet mit der Schar in der Mitte seines langen Rahmens und stellt Gefälle her. Er dient Straßen, Parkplätzen und großen Flächen. Laser- oder GNSS-Steuerung erhöht die Höhengenauigkeit. Er arbeitet feiner als die Raupe.
+N Höhenpflöcke setzen oder das Steuerungsmodell vorbereiten.
+N Material verteilen und in mehreren Übergängen auf Höhe bringen.
+N Nach dem Walzen erneut messen.
+H Nur nach Augenmaß planieren. Später muss aufgefüllt oder abgetragen werden.
+O Das Messraster für die Abnahme vorab festlegen.
+T Maschinensteuerung vermeidet Mehreinbau und Wiederholungen; unter Beton spart das sichtbar.
+Q Unterschied zur Raupe? | Die Raupe schiebt grob, der Grader stellt fein her.
+Q Immer nötig? | Auf kleinen Flächen reicht oft der Bagger.
+S Wie Butter streichen: Das Messer nimmt Zuviel weg und füllt Lücken.
+fr
+U La niveleuse dresse le sol avec une lame placée sous son long châssis et donne les pentes. Elle sert aux routes, parkings et grandes plateformes. Le guidage laser ou GNSS améliore la précision. Elle finit mieux qu’un bouteur.
+N Implantez les piquets de niveau ou préparez le modèle de guidage.
+N Répandez et réglez en plusieurs passes.
+N Recontrôlez après compactage.
+H Régler à l’œil. Il faudra remblayer ou redécaper.
+O Fixez à l’avance la maille de contrôle pour la réception.
+T Le guidage limite le surépandage et les reprises ; gain visible sous les dallages.
+Q Différence avec un bouteur ? | Le bouteur pousse grossièrement, la niveleuse règle.
+Q Toujours nécessaire ? | Sur petite surface, le godet de pelle suffit souvent.
+S Comme beurrer une tartine : la lame retire le trop et comble les creux.
+es
+U La motoniveladora nivela con una hoja bajo su largo bastidor y da las pendientes. Se usa en caminos, aparcamientos y plataformas. El guiado láser o GNSS mejora la precisión. Remata mejor que un buldócer.
+N Replantee estacas de cota o prepare el modelo de guiado.
+N Extienda y llegue a cota en varias pasadas.
+N Vuelva a medir tras compactar.
+H Nivelar a ojo. Luego habrá que rellenar o cortar.
+O Fije de antemano la malla de control para la recepción.
+T El guiado reduce el sobreextendido y las repasadas; el ahorro se ve bajo soleras.
+Q ¿Diferencia con el buldócer? | El buldócer empuja en basto; la niveladora afina.
+Q ¿Siempre hace falta? | En superficies pequeñas basta la cuchara de la excavadora.
+S Como untar mantequilla: la hoja quita lo que sobra y rellena huecos.
+ar
+U الممهدة تسوي الأرض بشفرة تحت منتصف هيكلها الطويل وتعطي الميول المطلوبة. تُستخدم في الطرق والمواقف والساحات الكبيرة. أنظمة التحكم بالليزر أو GNSS تزيد دقة المنسوب. تشطيبها أنعم من الجرافة.
+N ثبّت أوتاد المنسوب أو جهّز نموذج التحكم.
+N افرد المادة وابلغ المنسوب على عدة مرات.
+N أعد القياس بعد الدمك.
+H التسوية بالنظر فقط. ستحتاج لاحقًا ردمًا أو قطعًا.
+O حدد مسبقًا شبكة نقاط الفحص للاستلام.
+T التحكم الآلي يقلل الفرد الزائد والإعادة؛ يظهر التوفير تحت البلاطات.
+Q ما الفرق عن الجرافة؟ | الجرافة تدفع بخشونة والممهدة تضبط بدقة.
+Q هل تلزم دائمًا؟ | في المساحات الصغيرة قد تكفي دلو الحفارة.
+S مثل دهن الزبدة: السكين تزيل الزائد وتملأ الفراغ.
+ru
+U Грейдер выравнивает грунт отвалом под серединой длинной рамы и задаёт уклоны. Применяется на дорогах, стоянках и больших площадках. Лазерное или спутниковое управление повышает точность. Отделывает ровнее бульдозера.
+N Забейте колышки отметок или подготовьте модель для управления.
+N Разровняйте и выведите отметку несколькими проходами.
+N После уплотнения измерьте снова.
+H Планировать на глаз. Потом придётся подсыпать или срезать.
+O Заранее задайте сетку контрольных точек для приёмки.
+T Управление машиной сокращает лишнюю отсыпку и повторные проходы: экономия видна под плитами.
+Q Чем отличается от бульдозера? | Бульдозер работает грубо, грейдер — точно.
+Q Нужен ли всегда? | На малых площадках хватит ковша экскаватора.
+S Как намазывать масло: нож снимает лишнее и заполняет ямки.
+@koruma-tabakasi
+tr
+U Su yalıtımı ince ve kolay delinen bir katmandır. Koruma tabakası onu darbeden, donatı işçiliğinden ve geri dolgudaki taşlardan korur. Yatayda ince koruma betonu, düşeyde kabarcıklı levha, XPS ya da keçe kullanılır. Yalıtım yapıldıktan hemen sonra uygulanmalıdır.
+N Yalıtımı kontrol edip varsa yamaları tamamlayın.
+N Koruma katmanını geciktirmeden uygulayın, ek yerlerini bindirin.
+N Üzerinde çalışacak ekipleri uyarın, sivri malzeme bırakmayın.
+H Korumayı ertesi haftaya bırakmak. Bu sürede membran delinir ve fark edilmez.
+O Yalıtım kabulünü ve koruma uygulamasını aynı kontrol formunda arka arkaya alın.
+T Koruma levhası ucuzdur; delinmiş membranı bulmak için temel kazmak ise çok pahalıdır.
+Q Drenaj levhası koruma sayılır mı? | Kabarcıklı levha hem korur hem suyu aşağı yönlendirir.
+Q Koruma betonu kaç cm olur? | Projede verilir; yaygın uygulama birkaç santimetrelik ince betondur.
+S Telefona takılan kılıf gibi: asıl parça içeride, darbeyi kılıf karşılar.
+en
+U Waterproofing is thin and easily punctured. A protection layer shields it from impact, rebar work and stones in the backfill. Horizontally a thin screed is used; vertically dimpled sheet, XPS or geotextile. It should follow the membrane immediately.
+N Check the membrane and complete patches.
+N Apply protection without delay and lap joints.
+N Warn crews working above and leave no sharp material.
+H Leaving protection until next week. The membrane is punctured unnoticed.
+O Take membrane acceptance and protection on the same form, back to back.
+T Protection board is cheap; excavating to find a puncture is very expensive.
+Q Is a drainage sheet protection? | Dimpled sheet protects and leads water down.
+Q How thick is protection screed? | As designed; commonly a thin layer of a few centimetres.
+S Like a phone case: the device is inside, the case takes the knock.
+de
+U Die Abdichtung ist dünn und leicht verletzbar. Eine Schutzschicht bewahrt sie vor Stößen, Bewehrungsarbeiten und Steinen. Waagerecht ein dünner Schutzestrich, senkrecht Noppenbahn, XPS oder Vlies. Sie folgt sofort auf die Abdichtung.
+N Abdichtung prüfen und Fehlstellen flicken.
+N Schutz unverzüglich aufbringen, Stöße überlappen.
+N Folgegewerke warnen und nichts Spitzes liegen lassen.
+H Den Schutz auf nächste Woche verschieben. Die Bahn wird unbemerkt durchlöchert.
+O Abnahme der Abdichtung und Schutz im selben Formular nacheinander führen.
+T Schutzplatten sind billig; ein Loch freizulegen ist sehr teuer.
+Q Ist Noppenbahn ein Schutz? | Sie schützt und leitet Wasser ab.
+Q Wie dick der Schutzestrich? | Laut Plan; üblich sind wenige Zentimeter.
+S Wie eine Handyhülle: Die Hülle fängt den Stoß.
+fr
+U L’étanchéité est mince et se perce facilement. La protection la préserve des chocs, du ferraillage et des pierres du remblai. À plat, une chape mince ; en vertical, nappe à excroissances, XPS ou géotextile. Elle suit aussitôt la membrane.
+N Contrôlez la membrane et réparez.
+N Posez la protection sans délai avec recouvrements.
+N Prévenez les équipes et ne laissez rien de pointu.
+H Reporter la protection à la semaine suivante. La membrane est percée sans qu’on le voie.
+O Réceptionnez membrane puis protection sur la même fiche.
+T La plaque de protection coûte peu ; dégager un percement coûte très cher.
+Q La nappe drainante protège-t-elle ? | Elle protège et guide l’eau vers le bas.
+Q Quelle épaisseur de chape ? | Selon le plan ; souvent quelques centimètres.
+S Comme une coque de téléphone : elle prend le choc.
+es
+U La impermeabilización es fina y se perfora fácil. La protección la resguarda de golpes, armado y piedras del relleno. En horizontal, una capa fina de mortero; en vertical, lámina de nódulos, XPS o geotextil. Va inmediatamente después.
+N Revise la lámina y repare.
+N Coloque la protección sin demora y solape.
+N Avise a las cuadrillas y no deje objetos punzantes.
+H Dejar la protección para la semana siguiente. La lámina se perfora sin que se note.
+O Reciba lámina y protección en la misma ficha, seguidas.
+T La placa de protección es barata; excavar para hallar un pinchazo, muy caro.
+Q ¿La lámina de nódulos protege? | Protege y además conduce el agua.
+Q ¿Qué espesor de protección? | El del proyecto; suele ser de pocos centímetros.
+S Como la funda del móvil: el golpe lo recibe la funda.
+ar
+U طبقة العزل رقيقة وسهلة الثقب. طبقة الحماية تقيها الصدمات وأعمال التسليح وحجارة الردم. أفقيًا خرسانة رقيقة، ورأسيًا ألواح منقطة أو XPS أو قماش. تُنفذ فور العزل.
+N افحص العزل وأكمل الترقيعات.
+N نفّذ الحماية دون تأخير مع تراكب الوصلات.
+N نبّه الفرق ولا تترك أدوات حادة.
+H تأجيل الحماية للأسبوع التالي. يُثقب الغشاء دون ملاحظة.
+O استلم العزل ثم الحماية في النموذج نفسه.
+T لوح الحماية رخيص؛ الحفر للبحث عن ثقب مكلف جدًا.
+Q هل ألواح الصرف حماية؟ | تحمي وتوجه الماء للأسفل.
+Q ما سماكة خرسانة الحماية؟ | حسب المشروع، وغالبًا بضعة سنتيمترات.
+S مثل غطاء الهاتف: الغطاء يتلقى الصدمة.
+ru
+U Гидроизоляция тонкая и легко прокалывается. Защитный слой бережёт её от ударов, арматурных работ и камней засыпки. По горизонтали — тонкая стяжка, по вертикали — профилированная мембрана, XPS или геотекстиль. Укладывают сразу.
+N Проверьте изоляцию и заделайте дефекты.
+N Выполните защиту без задержки с нахлёстом.
+N Предупредите бригады, не оставляйте острого.
+H Отложить защиту на неделю. Мембрану пробьют незаметно.
+O Принимайте изоляцию и защиту в одном акте подряд.
+T Защитный лист дёшев, а откапывать прокол очень дорого.
+Q Защищает ли профилированная мембрана? | Защищает и отводит воду вниз.
+Q Какая толщина стяжки? | По проекту, обычно несколько сантиметров.
+S Как чехол для телефона: удар берёт на себя.
+@karma-suyu
+tr
+U Karma suyu çimentoyla tepkimeye girerek betonu sertleştirir. Tepkime için gerekenden fazla su, buharlaşınca boşluk bırakır. Bu yüzden su/çimento oranı betonun dayanımını ve geçirimsizliğini belirler. İçilebilir nitelikteki su genellikle uygundur.
+N Karışım reçetesindeki su miktarını ve katkıyı santralde doğrulayın.
+N Agreganın nemini hesaba kattığından emin olun.
+N Sahada su eklenmesine izin vermeyin; kıvam gerekiyorsa katkıyla ve kayıtla düzeltilir.
+H Pompa zorlanınca mikserin içine hortumla su basmak. Dayanım sessizce düşer.
+O Kıvam düzeltmesini yapan, saati ve miktarı tutanağa yazılsın.
+T Su azaltan katkı kullanmak aynı dayanımı daha az çimentoyla sağlayabilir.
+Q Su/çimento oranı kaç olmalı? | Projedeki dayanım ve çevre sınıfına göre belirlenir.
+Q Deniz suyu kullanılır mı? | Donatılı betonda kullanılmaz; tuz paslanma yapar.
+S Çorbaya fazla su katmak gibi: kolay akar ama kıvamını ve gücünü kaybeder.
+en
+U Mixing water reacts with cement and hardens concrete. Water beyond what the reaction needs leaves voids as it evaporates, so the water/cement ratio governs strength and tightness. Drinking quality water is usually suitable.
+N Confirm water and admixture in the mix design at the plant.
+N Make sure aggregate moisture is allowed for.
+N Do not allow water on site; correct workability with admixture and record it.
+H Hosing water into the drum when the pump struggles. Strength drops silently.
+O Record who adjusted consistency, when and how much.
+T Water reducing admixture can give the same strength with less cement.
+Q What water/cement ratio? | Set by design strength and exposure class.
+Q Can sea water be used? | Not in reinforced concrete; salt corrodes steel.
+S Like watering soup: it pours easily but loses body.
+de
+U Anmachwasser reagiert mit Zement und erhärtet den Beton. Überschüssiges Wasser hinterlässt beim Verdunsten Poren; darum bestimmt der w/z-Wert Festigkeit und Dichtheit. Trinkwasser ist meist geeignet.
+N Wasser und Zusatzmittel der Rezeptur im Werk bestätigen.
+N Die Eigenfeuchte der Körnung berücksichtigen.
+N Kein Wasser auf der Baustelle; Konsistenz mit Zusatzmittel und Protokoll korrigieren.
+H Bei stockender Pumpe Wasser in die Trommel spritzen. Die Festigkeit sinkt unbemerkt.
+O Wer wann wie viel korrigiert hat, protokollieren.
+T Fließmittel kann gleiche Festigkeit mit weniger Zement ermöglichen.
+Q Welcher w/z-Wert? | Nach Festigkeits- und Expositionsklasse.
+Q Meerwasser möglich? | Nicht bei Stahlbeton, Salz korrodiert.
+S Wie verdünnte Suppe: fließt leicht, verliert an Kraft.
+fr
+U L’eau de gâchage réagit avec le ciment. L’eau en excès laisse des vides en s’évaporant ; le rapport eau/ciment commande donc résistance et étanchéité. L’eau potable convient en général.
+N Vérifiez à la centrale eau et adjuvant de la formule.
+N Tenez compte de l’humidité des granulats.
+N Pas d’eau sur chantier ; corrigez la consistance avec adjuvant et trace.
+H Arroser dans la toupie quand la pompe peine. La résistance chute sans bruit.
+O Notez qui a corrigé, quand et combien.
+T Un plastifiant réducteur d’eau permet la même résistance avec moins de ciment.
+Q Quel rapport E/C ? | Selon la résistance et la classe d’exposition.
+Q Eau de mer ? | Non en béton armé, le sel corrode.
+S Comme une soupe allongée : elle coule mais perd du corps.
+es
+U El agua de amasado reacciona con el cemento. El exceso deja huecos al evaporarse, así que la relación agua/cemento manda en resistencia y estanqueidad. El agua potable suele servir.
+N Confirme en planta agua y aditivo de la dosificación.
+N Considere la humedad del árido.
+N No permita agua en obra; corrija consistencia con aditivo y regístrelo.
+H Echar agua a la cuba cuando la bomba sufre. La resistencia cae sin avisar.
+O Anote quién corrigió, cuándo y cuánto.
+T Un reductor de agua permite la misma resistencia con menos cemento.
+Q ¿Qué relación a/c? | Según resistencia y clase de exposición.
+Q ¿Agua de mar? | No en hormigón armado; la sal corroe.
+S Como aguar la sopa: corre fácil pero pierde cuerpo.
+ar
+U ماء الخلط يتفاعل مع الإسمنت فتتصلب الخرسانة. الماء الزائد يترك فراغات بعد تبخره، لذلك تحدد نسبة الماء إلى الإسمنت المقاومة والنفاذية. ماء الشرب مناسب غالبًا.
+N تأكد في المحطة من الماء والإضافة في الخلطة.
+N خذ رطوبة الركام في الحساب.
+N لا تسمح بإضافة الماء في الموقع؛ صحح القوام بالإضافات مع تسجيلها.
+H رش الماء داخل الخلاطة حين تتعب المضخة. تنخفض المقاومة دون أن يلاحظ أحد.
+O سجّل من عدّل القوام ومتى وكم.
+T مخفض الماء قد يعطي المقاومة نفسها بإسمنت أقل.
+Q ما النسبة المطلوبة؟ | حسب المقاومة وفئة التعرض.
+Q هل يصلح ماء البحر؟ | لا في الخرسانة المسلحة؛ الملح يصدئ الحديد.
+S مثل تخفيف الحساء: يسيل بسهولة لكنه يفقد قوامه.
+ru
+U Вода затворения реагирует с цементом. Лишняя вода, испаряясь, оставляет пустоты, поэтому водоцементное отношение определяет прочность и плотность. Обычно годится питьевая вода.
+N Проверьте на заводе воду и добавку в рецептуре.
+N Учтите влажность заполнителя.
+N Не разрешайте лить воду на площадке: подвижность корректируют добавкой с записью.
+H Лить воду в барабан, когда насосу тяжело. Прочность тихо падает.
+O Записывайте, кто, когда и сколько добавил.
+T Водоредуцирующая добавка даёт ту же прочность при меньшем расходе цемента.
+Q Какое В/Ц? | По прочности и классу среды.
+Q Можно ли морскую воду? | В железобетоне нет: соль разъедает сталь.
+S Как разбавленный суп: льётся легко, но пустой.
+@hava-boslugu
+tr
+U Karışım ve döküm sırasında betonun içinde hava hapsolur. Vibratörle büyük kabarcıklar çıkarılır. Kalan boşluklar dayanımı düşürür ve suyun içeri girmesini kolaylaştırır. Donma-çözülme etkisinde ise bilinçli olarak küçük ve düzenli hava kabarcığı istenir.
+N Betonu uygun tabakalar hâlinde dökün.
+N Vibratörü dik ve düzenli aralıkla daldırın, yavaş çekin.
+N Kalıp açılınca yüzeyi boşluk için kontrol edin.
+H Vibratörü kalıba ya da donatıya dayayıp yatay sürüklemek. Hava çıkmaz, ayrışma olur.
+O Şartnameye taze betonda hava miktarı deneyini gerekli sınıflarda yazın.
+T İyi vibrasyon sonradan boşluk tamiri ve geçirimsizlik onarımından ucuzdur.
+Q Tüm hava kötü mü? | Hayır. Katkıyla oluşturulan küçük kabarcıklar donmaya karşı koruyabilir.
+Q Boşluk dayanımı ne kadar etkiler? | Fazla hava dayanımı belirgin düşürür; miktarı ölçülerek kontrol edilir.
+S Ekmekteki delikler gibi: görünmese de içeride yer kaplar ve gücü azaltır.
+en
+U Air is trapped in concrete during mixing and placing. Vibration removes the large bubbles. Remaining voids reduce strength and let water in. Under freeze thaw, small evenly spaced bubbles are deliberately entrained.
+N Place concrete in suitable layers.
+N Insert the vibrator vertically at regular spacing and withdraw slowly.
+N Inspect the surface for voids after striking.
+H Dragging the vibrator sideways against form or steel. Air stays and concrete segregates.
+O Specify fresh concrete air content tests for the classes that need them.
+T Good vibration is cheaper than later void repair and leak treatment.
+Q Is all air bad? | No. Small entrained bubbles protect against frost.
+Q How much does it affect strength? | Excess air lowers it markedly; measure the content.
+S Like holes in bread: unseen inside, they take room and weaken.
+de
+U Beim Mischen und Einbauen wird Luft eingeschlossen. Rütteln entfernt große Blasen. Verbleibende Poren senken die Festigkeit und lassen Wasser ein. Bei Frost-Tau werden bewusst feine Luftporen erzeugt.
+N In geeigneten Lagen einbauen.
+N Den Rüttler senkrecht in Abständen eintauchen und langsam ziehen.
+N Nach dem Ausschalen auf Lunker prüfen.
+H Den Rüttler waagerecht an Schalung oder Stahl ziehen. Luft bleibt, der Beton entmischt.
+O Luftgehaltsprüfung für betroffene Klassen ausschreiben.
+T Gutes Verdichten ist billiger als spätere Sanierung.
+Q Ist jede Luft schlecht? | Nein, feine künstliche Poren schützen vor Frost.
+Q Wie stark sinkt die Festigkeit? | Zu viel Luft deutlich; Gehalt messen.
+S Wie Löcher im Brot: innen unsichtbar, sie schwächen.
+fr
+U De l’air est piégé au malaxage et à la mise en place. La vibration chasse les grosses bulles. Les vides restants baissent la résistance et laissent entrer l’eau. En gel-dégel, on entraîne volontairement de fines bulles.
+N Coulez en couches adaptées.
+N Plongez l’aiguille verticalement, à intervalles réguliers, et retirez lentement.
+N Contrôlez la surface au décoffrage.
+H Traîner l’aiguille contre le coffrage ou les aciers. L’air reste et le béton ségrège.
+O Prescrivez la mesure d’air pour les classes concernées.
+T Bien vibrer coûte moins que réparer les vides et les fuites.
+Q Tout l’air est-il mauvais ? | Non, les fines bulles entraînées protègent du gel.
+Q Quel effet sur la résistance ? | L’excès la fait nettement baisser ; on le mesure.
+S Comme les trous du pain : invisibles dedans, ils affaiblissent.
+es
+U Al amasar y colocar queda aire atrapado. El vibrado saca las burbujas grandes. Los huecos restantes bajan la resistencia y dejan entrar agua. En hielo-deshielo se incorporan adrede microburbujas.
+N Vierta en tongadas adecuadas.
+N Introduzca el vibrador vertical, a intervalos, y sáquelo despacio.
+N Revise la superficie al desencofrar.
+H Arrastrar el vibrador contra encofrado o armadura. El aire queda y el hormigón segrega.
+O Exija el ensayo de aire para las clases que lo requieran.
+T Vibrar bien es más barato que reparar coqueras y filtraciones.
+Q ¿Todo el aire es malo? | No, las microburbujas protegen del hielo.
+Q ¿Cuánto afecta? | El exceso baja mucho la resistencia; mídalo.
+S Como los agujeros del pan: ocultos, ocupan sitio y debilitan.
+ar
+U يُحتبس الهواء في الخرسانة أثناء الخلط والصب. يطرد الهزاز الفقاعات الكبيرة. الفراغات المتبقية تخفض المقاومة وتسهل دخول الماء. وفي حالات التجمد والذوبان يُدخل هواء دقيق منتظم عمدًا.
+N صب على طبقات مناسبة.
+N اغمس الهزاز رأسيًا بمسافات منتظمة واسحبه ببطء.
+N افحص السطح بعد فك القالب.
+H سحب الهزاز أفقيًا على القالب أو الحديد. يبقى الهواء وتنفصل الخرسانة.
+O اطلب اختبار محتوى الهواء للرتب التي تحتاجه.
+T الهز الجيد أرخص من ترميم الفراغات والتسرب لاحقًا.
+Q هل كل الهواء سيئ؟ | لا، الفقاعات الدقيقة تحمي من الصقيع.
+Q ما أثره على المقاومة؟ | الزيادة تخفضها بوضوح ويُراقب بالقياس.
+S مثل ثقوب الخبز: لا تُرى لكنها تضعف.
+ru
+U При перемешивании и укладке в бетоне остаётся воздух. Вибрирование убирает крупные пузыри. Оставшиеся поры снижают прочность и пропускают воду. Для морозостойкости мелкие пузырьки вводят намеренно.
+N Укладывайте слоями.
+N Погружайте вибратор вертикально с шагом и вынимайте медленно.
+N После распалубки проверьте раковины.
+H Тащить вибратор по опалубке или арматуре. Воздух остаётся, бетон расслаивается.
+O Пропишите контроль воздухосодержания для нужных классов.
+T Хорошее вибрирование дешевле ремонта раковин и протечек.
+Q Весь ли воздух вреден? | Нет, мелкие пузырьки защищают от мороза.
+Q Насколько падает прочность? | Избыток заметно снижает; измеряйте.
+S Как дырки в хлебе: внутри не видно, а крепость меньше.
+@petek-bosluk
+tr
+U Peteklenme, betonun bir bölümünde çimento hamurunun agregaları sarmaması yüzünden kalan boşluklu dokudur. Çoğunlukla sık donatılı düğümlerde, kolon diplerinde ve kalıp kaçağında görülür. Dayanımı ve paslanmaya karşı korumayı zayıflatır. Onarım derinliğe göre belirlenir.
+N Kalıp açılınca boşluklu yerleri işaretleyip fotoğraflayın.
+N Gevşek betonu sağlam yüzeye kadar kırın.
+N Mühendisin onayladığı onarım harcı ya da grout ile doldurun.
+H Boşluğu sıvayla kapatıp gizlemek. İçeride donatı korumasız kalır.
+O Onarım yöntemi onayını yazılı alın; kapatılmadan önce ve sonra fotoğraf ekleyin.
+T Uygun kıvam, doğru vibrasyon ve sızdırmaz kalıp, peteklenme onarımını baştan önler.
+Q Her peteklenme tehlikeli mi? | Yüzeysel olan onarılır; donatıyı gösteren ya da derin olan mühendis değerlendirmesi ister.
+Q Nasıl önlenir? | Katmanlı döküm, dik vibrasyon ve donatı aralığına uygun agrega boyu ile.
+S Sık tellerin arasından çakıl geçememesi gibi: taş takılır, altında boşluk kalır.
+en
+U Honeycombing is a porous patch where paste has not surrounded the aggregate. It appears mostly in congested joints, column feet and where formwork leaked. It weakens strength and corrosion protection. Repair depends on depth.
+N Mark and photograph voids after striking.
+N Break out loose concrete down to sound material.
+N Fill with a repair mortar or grout approved by the engineer.
+H Plastering over it to hide it. Bars inside stay unprotected.
+O Get written approval of the repair method and attach before and after photos.
+T Right consistency, vibration and tight formwork prevent repairs altogether.
+Q Is every case dangerous? | Surface patches are repaired; deep ones or exposed bars need engineering review.
+Q How to avoid it? | Layered pouring, vertical vibration and aggregate size suited to bar spacing.
+S Like pebbles that cannot pass between close wires: they jam and leave a hole below.
+de
+U Kiesnester sind poröse Stellen, wo Zementleim die Körnung nicht umhüllt. Sie treten an dicht bewehrten Knoten, Stützenfüßen und undichter Schalung auf. Sie schwächen Festigkeit und Korrosionsschutz. Die Reparatur richtet sich nach der Tiefe.
+N Nach dem Ausschalen markieren und fotografieren.
+N Lockeren Beton bis zum tragfähigen abstemmen.
+N Mit genehmigtem Instandsetzungsmörtel oder Vergussmörtel füllen.
+H Überputzen und verbergen. Die Stäbe bleiben ungeschützt.
+O Reparaturverfahren schriftlich freigeben lassen, Fotos vorher und nachher beilegen.
+T Richtige Konsistenz, Verdichtung und dichte Schalung verhindern Reparaturen.
+Q Ist jedes Nest gefährlich? | Oberflächliche werden ausgebessert; tiefe oder mit freien Stäben prüft der Ingenieur.
+Q Wie vermeiden? | Lagenweise einbauen, senkrecht rütteln, passendes Größtkorn.
+S Wie Kies, der nicht zwischen engen Drähten durchkommt.
+fr
+U Le nid de cailloux est une zone poreuse où la pâte n’enrobe pas les granulats. Il apparaît aux nœuds très ferraillés, pieds de poteau et fuites de coffrage. Il affaiblit la résistance et la protection. La réparation dépend de la profondeur.
+N Marquez et photographiez après décoffrage.
+N Purgez le béton friable jusqu’au sain.
+N Rebouchez avec un mortier de réparation ou coulis approuvé.
+H Masquer à l’enduit. Les aciers restent sans protection.
+O Faites valider par écrit la méthode et joignez photos avant et après.
+T Bonne consistance, vibration et coffrage étanche évitent la réparation.
+Q Est-ce toujours grave ? | Superficiel, on répare ; profond ou aciers visibles, avis d’ingénieur.
+Q Comment l’éviter ? | Couches, vibration verticale et granulat adapté.
+S Comme des cailloux bloqués entre des fils serrés, laissant un vide dessous.
+es
+U La coquera es una zona porosa donde la pasta no envuelve el árido. Sale en nudos muy armados, pies de pilar y fugas de encofrado. Debilita la resistencia y la protección. La reparación depende de la profundidad.
+N Marque y fotografíe al desencofrar.
+N Pique lo suelto hasta lo sano.
+N Rellene con mortero de reparación o grout aprobado.
+H Taparlo con revoco. Las barras quedan desprotegidas.
+O Pida aprobación escrita del método y adjunte fotos antes y después.
+T Consistencia, vibrado y encofrado estanco evitan reparar.
+Q ¿Toda coquera es peligrosa? | La superficial se repara; la profunda o con barras vistas la valora el ingeniero.
+Q ¿Cómo evitarla? | Tongadas, vibrado vertical y árido acorde a la separación.
+S Como piedras que no pasan entre alambres juntos y dejan hueco debajo.
+ar
+U التعشيش منطقة مسامية لم يغلف فيها المعجون الإسمنتي الركام. يظهر غالبًا في العقد كثيفة التسليح وأسفل الأعمدة وأماكن تسرب القالب. يضعف المقاومة وحماية الحديد. يتحدد الإصلاح حسب العمق.
+N علّم أماكن التعشيش وصورها بعد الفك.
+N اكسر الخرسانة المفككة حتى السليمة.
+N املأ بمونة إصلاح أو غراوت معتمد من المهندس.
+H تغطيته باللياسة لإخفائه. يبقى الحديد دون حماية.
+O احصل على اعتماد خطي لطريقة الإصلاح وأرفق صورًا قبل وبعد.
+T القوام الصحيح والهز والقالب المحكم تمنع الإصلاح من الأصل.
+Q هل كل تعشيش خطير؟ | السطحي يُصلح، والعميق أو الكاشف للحديد يقيّمه المهندس.
+Q كيف يُتجنب؟ | بالصب على طبقات والهز الرأسي ومقاس ركام يناسب تباعد الحديد.
+S مثل حصى لا تمر بين أسلاك متقاربة فيبقى فراغ تحتها.
+ru
+U Раковины — пористые участки, где цементное тесто не обволокло заполнитель. Чаще в густоармированных узлах, у основания колонн и при протечках опалубки. Снижают прочность и защиту арматуры. Ремонт зависит от глубины.
+N После распалубки отметьте и сфотографируйте.
+N Вырубите слабый бетон до прочного.
+N Заполните ремонтным составом или подливочной смесью, согласованной инженером.
+H Замазать штукатуркой. Стержни внутри останутся без защиты.
+O Согласуйте способ ремонта письменно и приложите фото до и после.
+T Нужная подвижность, вибрирование и плотная опалубка исключают ремонт.
+Q Всегда ли опасно? | Поверхностные ремонтируют; глубокие или с открытой арматурой оценивает инженер.
+Q Как избежать? | Слоями, вертикальным вибрированием и подходящей крупностью.
+S Как щебень, не проходящий между частыми прутьями.
+@akiskanlastirici
+tr
+U Akışkanlaştırıcı, çimento tanelerinin topaklanmasını dağıtır ve aynı su ile daha akıcı beton verir. Aynı kıvam istenirse daha az su kullanılır ve dayanım artar. Sık donatılı elemanlarda ve pompalamada işi kolaylaştırır. Fazlası ayrışma ve priz gecikmesi yapabilir.
+N Reçetedeki katkı türünü ve dozajını santral raporundan kontrol edin.
+N Sahada ekleme gerekiyorsa üretici talimatı ve miktarıyla yapın, mikseri yeterince karıştırın.
+N Ekledikten sonra çökme değerini yeniden ölçün.
+H Ölçmeden şişeyi mikserin içine boşaltmak. Beton ayrışır.
+O Sahada yapılan her katkı eklemesi irsaliyeye yazılsın ve imzalansın.
+T Su azaltan katkı, aynı dayanımı daha az çimentoyla verebildiği için hem maliyeti hem çatlak riskini azaltır.
+Q Süper akışkanlaştırıcı ne demek? | Su azaltma gücü daha yüksek olan katkı türüdür.
+Q Su eklemekten farkı nedir? | Kıvamı artırır ama su/çimento oranını yükseltmez.
+S Hamura yağ eklemek gibi: su vermeden daha yumuşak yoğrulur.
+en
+U A plasticiser breaks up cement clumps and gives more fluid concrete with the same water. For the same consistency less water is needed and strength rises. It helps in congested members and pumping. Overdosing may cause segregation and delayed set.
+N Check admixture type and dose on the plant report.
+N If added on site, follow the maker’s dose and mix thoroughly.
+N Re-measure slump after adding.
+H Emptying a container into the drum unmeasured. The concrete segregates.
+O Every site addition is written and signed on the delivery ticket.
+T A water reducer can give equal strength with less cement, cutting cost and cracking risk.
+Q What is a superplasticiser? | A type with a much higher water reducing effect.
+Q How does it differ from water? | It raises workability without raising the water/cement ratio.
+S Like adding oil to dough: softer without adding water.
+de
+U Fließmittel lösen Zementklumpen auf und machen den Beton bei gleicher Wassermenge fließfähiger. Bei gleicher Konsistenz braucht man weniger Wasser, die Festigkeit steigt. Es hilft bei dichter Bewehrung und beim Pumpen. Überdosierung kann entmischen und verzögern.
+N Art und Dosis im Werksprotokoll prüfen.
+N Bei Zugabe vor Ort Herstellerdosis einhalten und gut mischen.
+N Danach das Ausbreitmaß oder den Slump erneut messen.
+H Ungemessen in die Trommel kippen. Der Beton entmischt.
+O Jede Zugabe auf dem Lieferschein vermerken und unterschreiben.
+T Ein Wasserreduzierer ermöglicht gleiche Festigkeit mit weniger Zement.
+Q Was ist Superfließmittel? | Eine Art mit viel stärkerer Wasserreduktion.
+Q Unterschied zu Wasser? | Verarbeitbarkeit steigt, der w/z-Wert nicht.
+S Wie Öl im Teig: weicher ohne Wasser.
+fr
+U Le plastifiant disperse les grumeaux de ciment et rend le béton plus fluide à eau égale. À consistance égale, moins d’eau et plus de résistance. Utile en zones ferraillées et au pompage. En excès, ségrégation et retard de prise.
+N Vérifiez type et dosage sur le rapport de centrale.
+N En ajout sur site, respectez la dose et malaxez bien.
+N Remesurez le slump.
+H Vider un bidon sans mesurer. Le béton ségrège.
+O Tout ajout est noté et signé sur le bon de livraison.
+T Un réducteur d’eau permet la même résistance avec moins de ciment.
+Q Superplastifiant ? | Un type à pouvoir réducteur bien plus fort.
+Q Différence avec l’eau ? | Il fluidifie sans augmenter le rapport E/C.
+S Comme de l’huile dans la pâte : plus souple sans eau.
+es
+U El plastificante deshace grumos de cemento y da un hormigón más fluido con igual agua. A igual consistencia, menos agua y más resistencia. Ayuda en zonas muy armadas y en bombeo. En exceso segrega y retrasa.
+N Compruebe tipo y dosis en el parte de planta.
+N Si se añade en obra, siga la dosis y mezcle bien.
+N Vuelva a medir el asiento.
+H Vaciar el envase sin medir. El hormigón segrega.
+O Toda adición se anota y firma en el albarán.
+T Un reductor de agua permite igual resistencia con menos cemento.
+Q ¿Qué es superplastificante? | Un tipo con mucho más poder reductor.
+Q ¿Diferencia con el agua? | Fluidifica sin subir la relación a/c.
+S Como aceite en la masa: más blanda sin agua.
+ar
+U الملدن يفكك تكتلات الإسمنت فيعطي خرسانة أكثر سيولة بالماء نفسه. وللقوام نفسه يقل الماء وتزيد المقاومة. يفيد في العناصر كثيفة التسليح والضخ. زيادته تسبب الانفصال وتأخر الشك.
+N تحقق من نوع الإضافة وجرعتها في تقرير المحطة.
+N إن أُضيف في الموقع فالتزم بالجرعة واخلط جيدًا.
+N أعد قياس الهبوط بعد الإضافة.
+H إفراغ العبوة في الخلاطة دون قياس. تنفصل الخرسانة.
+O تُسجل كل إضافة على إيصال التوريد وتوقَّع.
+T مخفض الماء يعطي المقاومة نفسها بإسمنت أقل.
+Q ما الملدن الفائق؟ | نوع أقوى كثيرًا في تخفيض الماء.
+Q ما الفرق عن الماء؟ | يزيد التشغيلية دون رفع نسبة الماء.
+S مثل الزيت في العجين: أطرى دون ماء.
+ru
+U Пластификатор разбивает комки цемента и делает бетон подвижнее при той же воде. При той же подвижности воды нужно меньше и прочность выше. Помогает в густоармированных элементах и при перекачке. Передозировка даёт расслоение и замедление.
+N Проверьте вид и дозу по паспорту завода.
+N Добавляя на объекте, соблюдайте дозу и хорошо перемешайте.
+N Повторно измерьте осадку конуса.
+H Вылить канистру без замера. Бетон расслаивается.
+O Каждую добавку записывайте и подписывайте в накладной.
+T Водоредуцирующая добавка даёт ту же прочность с меньшим цементом.
+Q Что такое суперпластификатор? | Вид с намного большим водоредуцирующим эффектом.
+Q Чем отличается от воды? | Повышает подвижность, не повышая В/Ц.
+S Как масло в тесте: мягче без воды.
+@priz-geciktirici
+tr
+U Priz geciktirici, çimentonun sertleşme başlangıcını erteler. Sıcak havada, uzun mesafeli taşımada ve büyük dökümlerde soğuk derz oluşmasını önlemeye yardım eder. Dozaj sıcaklığa ve süreye göre ayarlanır. Fazlası sertleşmeyi günlerce geciktirebilir.
+N Hava sıcaklığı ve taşıma süresine göre katkı gereğini santralle konuşun.
+N Döküm planında mikser aralığını ve soğuk derz riskini belirleyin.
+N Kür ve kalıp söküm sürelerini gecikmeye göre yeniden değerlendirin.
+H Dozajı tahminle artırmak. Beton ertesi gün hâlâ yumuşak kalabilir.
+O Büyük dökümlerde planlanan döküm hızını ve priz süresini tutanağa yazın.
+T Doğru geciktirici soğuk derz onarımı ve yıkım riskini azaltır.
+Q Dayanımı düşürür mü? | Doğru dozda son dayanımı genellikle düşürmez, erken dayanımı geciktirir.
+Q Soğukta kullanılır mı? | Genellikle gerekmez; soğukta hızlandırıcı tercih edilir.
+S Buzdolabında bekleyen hamur gibi: mayalanma yavaşlar, iş için zaman kalır.
+en
+U A retarder delays the start of setting. In hot weather, long haulage and large pours it helps avoid cold joints. The dose depends on temperature and time. Too much can delay hardening by days.
+N Discuss the need with the plant based on temperature and haul time.
+N Plan mixer intervals and cold joint risk for the pour.
+N Review curing and striking times for the delay.
+H Raising the dose by guess. The concrete may still be soft next day.
+O On large pours record the planned rate and setting time.
+T The right retarder lowers the risk of cold joint repair or demolition.
+Q Does it reduce strength? | At the right dose final strength is usually unaffected; early strength comes later.
+Q Used in cold weather? | Usually not; accelerators are preferred.
+S Like dough kept in the fridge: it slows down and gives you time.
+de
+U Verzögerer schieben den Erstarrungsbeginn hinaus. Bei Hitze, langen Fahrten und großen Betonagen helfen sie, Arbeitsfugen zu vermeiden. Die Dosis hängt von Temperatur und Zeit ab. Zu viel verzögert das Erhärten um Tage.
+N Bedarf nach Temperatur und Fahrzeit mit dem Werk klären.
+N Fahrzeugtakt und Fugenrisiko planen.
+N Nachbehandlung und Ausschalfristen anpassen.
+H Die Dosis nach Gefühl erhöhen. Der Beton ist am nächsten Tag noch weich.
+O Bei großen Betonagen Einbauleistung und Erstarrungszeit festhalten.
+T Der passende Verzögerer senkt das Risiko teurer Fugensanierung.
+Q Sinkt die Festigkeit? | Richtig dosiert meist nicht; die Frühfestigkeit kommt später.
+Q Bei Kälte? | Meist nicht, dann eher Beschleuniger.
+S Wie Teig im Kühlschrank: Er lässt Ihnen Zeit.
+fr
+U Le retardateur repousse le début de prise. Par forte chaleur, long transport et gros coulages, il aide à éviter les reprises à froid. Le dosage dépend de la température et du délai. En excès, le durcissement traîne des jours.
+N Voyez avec la centrale selon température et trajet.
+N Planifiez rotations et risque de reprise.
+N Ajustez cure et décoffrage.
+H Augmenter la dose au jugé. Le béton reste mou le lendemain.
+O Sur gros coulage, consignez cadence et temps de prise.
+T Le bon retardateur évite réparations ou démolitions de reprise froide.
+Q La résistance baisse-t-elle ? | Bien dosé, en général non ; le jeune âge est retardé.
+Q Par temps froid ? | Rarement ; on préfère un accélérateur.
+S Comme une pâte au frigo : elle vous laisse le temps.
+es
+U El retardador aplaza el inicio del fraguado. Con calor, transportes largos y grandes vertidos evita juntas frías. La dosis depende de temperatura y tiempo. En exceso retrasa días el endurecimiento.
+N Acuerde con planta según temperatura y trayecto.
+N Planifique frecuencia de cubas y riesgo de junta.
+N Revise curado y desencofrado.
+H Subir la dosis a ojo. Al día siguiente sigue blando.
+O En grandes vertidos registre ritmo y tiempo de fraguado.
+T El retardador adecuado evita reparar o demoler juntas frías.
+Q ¿Baja la resistencia? | Bien dosificado normalmente no; la inicial llega más tarde.
+Q ¿Con frío? | Casi nunca; se prefiere acelerante.
+S Como la masa en la nevera: le da tiempo.
+ar
+U مبطئ الشك يؤخر بدء التصلب. في الحر والنقل الطويل والصبات الكبيرة يساعد على تجنب الفواصل الباردة. الجرعة حسب الحرارة والزمن. زيادته قد تؤخر التصلب أيامًا.
+N ناقش الحاجة مع المحطة حسب الحرارة ومدة النقل.
+N خطط فترات وصول الخلاطات وخطر الفاصل البارد.
+N راجع المعالجة ومواعيد فك القالب.
+H زيادة الجرعة بالتخمين. تبقى الخرسانة طرية في اليوم التالي.
+O في الصبات الكبيرة سجّل معدل الصب وزمن الشك.
+T المبطئ الصحيح يقلل خطر إصلاح الفواصل الباردة أو الهدم.
+Q هل يقلل المقاومة؟ | بالجرعة الصحيحة غالبًا لا، لكن المقاومة المبكرة تتأخر.
+Q هل يُستعمل في البرد؟ | نادرًا؛ يُفضل المسرع.
+S مثل عجين في الثلاجة: يمنحك الوقت.
+ru
+U Замедлитель отодвигает начало схватывания. В жару, при дальней доставке и больших заливках помогает избежать холодных швов. Доза зависит от температуры и времени. Избыток задерживает твердение на дни.
+N Обсудите с заводом с учётом жары и пути.
+N Спланируйте интервалы миксеров и риск шва.
+N Пересмотрите уход и сроки распалубки.
+H Добавить дозу наугад. Бетон и на следующий день мягкий.
+O На больших заливках фиксируйте темп и время схватывания.
+T Правильный замедлитель снижает риск ремонта или демонтажа из-за холодных швов.
+Q Снижает ли прочность? | При верной дозе обычно нет, ранняя прочность позже.
+Q Нужен ли в холод? | Обычно нет, берут ускоритель.
+S Как тесто в холодильнике: даёт время.
+@priz-hizlandirici
+tr
+U Hızlandırıcı, çimentonun tepkimesini öne çeker ve erken dayanımı artırır. Soğuk havada, erken kalıp sökümünde ve püskürtme betonda kullanılır. Klorür içeren türler donatılı betonda paslanma riski taşır ve genellikle kullanılmaz. Isı ve kür yine gereklidir.
+N Katkının klorürsüz ve projeye uygun olduğunu belgeyle doğrulayın.
+N Dozu santralde ayarlatın ve döküm planını daha kısa çalışma süresine göre yapın.
+N Beton üstünü örtüp ısısını koruyun.
+H Hızlandırıcıya güvenip soğukta kürü bırakmak. Beton yine donabilir.
+O Soğuk dökümlerde hava ve beton sıcaklığını günlük rapora yazın.
+T Erken kalıp sökümü kalıbın daha çok dönmesini sağlar, ama gerekçesi ve dayanım ölçümü olmalıdır.
+Q Donmaya karşı yeter mi? | Hayır. Sıcaklık koruması ve örtü gerekir.
+Q Püskürtme betonda neden kullanılır? | Betonun yüzeyde hemen tutunup akmaması için.
+S Sıcak havada hamurun çabuk kabarması gibi: işlem hızlanır ama ilgi yine gerekir.
+en
+U An accelerator brings cement hydration forward and raises early strength. It is used in cold weather, early striking and sprayed concrete. Chloride based types risk corrosion and are generally avoided in reinforced concrete. Heat and curing are still needed.
+N Verify by document that it is chloride free and suits the design.
+N Have the dose set at the plant and plan for a shorter working time.
+N Cover the concrete and keep it warm.
+H Trusting the accelerator and dropping cold weather curing. Concrete can still freeze.
+O Record air and concrete temperature daily on cold pours.
+T Early striking lets formwork turn faster, but only with strength evidence.
+Q Does it protect against frost? | No, insulation is still required.
+Q Why in sprayed concrete? | So it grips the surface at once without sagging.
+S Like dough rising fast in warmth: quicker, but still needs care.
+de
+U Beschleuniger ziehen die Hydratation vor und erhöhen die Frühfestigkeit, bei Kälte, frühem Ausschalen und Spritzbeton. Chloridhaltige gefährden die Bewehrung und werden meist vermieden. Wärmeschutz und Nachbehandlung bleiben nötig.
+N Chloridfreiheit und Eignung schriftlich belegen lassen.
+N Dosis im Werk einstellen und kürzere Verarbeitungszeit planen.
+N Den Beton abdecken und warm halten.
+H Auf den Beschleuniger vertrauen und die Nachbehandlung weglassen. Er kann noch gefrieren.
+O Bei Kälte Luft- und Betontemperatur täglich notieren.
+T Frühes Ausschalen erhöht die Einsatzzahl, aber nur mit Festigkeitsnachweis.
+Q Schützt er vor Frost? | Nein, Wärmeschutz bleibt nötig.
+Q Warum bei Spritzbeton? | Damit er sofort haftet.
+S Wie Teig in der Wärme: schneller, aber nicht ohne Aufsicht.
+fr
+U L’accélérateur avance l’hydratation et augmente la résistance au jeune âge : par froid, décoffrage précoce et béton projeté. Les types chlorés risquent la corrosion et sont en général évités en béton armé. Protection thermique et cure restent nécessaires.
+N Vérifiez sur document qu’il est sans chlorure.
+N Faites doser à la centrale et prévoyez un délai d’emploi court.
+N Couvrez et gardez le béton chaud.
+H Compter sur l’accélérateur et abandonner la cure par froid. Le béton peut geler.
+O Notez chaque jour températures de l’air et du béton.
+T Décoffrer tôt accélère la rotation, mais seulement avec preuve de résistance.
+Q Protège-t-il du gel ? | Non, l’isolation reste nécessaire.
+Q Pourquoi en béton projeté ? | Pour accrocher aussitôt sans couler.
+S Comme une pâte au chaud : plus vite, mais à surveiller.
+es
+U El acelerante adelanta la hidratación y sube la resistencia inicial: en frío, desencofrado temprano y gunitado. Los de cloruros arriesgan corrosión y suelen evitarse en armado. Abrigo y curado siguen siendo necesarios.
+N Verifique con documento que sea sin cloruros.
+N Que la planta ajuste la dosis y planifique menor tiempo de trabajo.
+N Cubra y mantenga caliente.
+H Fiarse del acelerante y abandonar el curado en frío. Aún puede helarse.
+O Registre a diario temperatura del aire y del hormigón.
+T Desencofrar antes rota más el encofrado, solo con prueba de resistencia.
+Q ¿Protege de las heladas? | No, sigue haciendo falta abrigo.
+Q ¿Por qué en gunita? | Para que agarre al instante.
+S Como masa al calor: más rápida, pero hay que cuidarla.
+ar
+U المسرّع يقدم تفاعل الإسمنت ويرفع المقاومة المبكرة، ويُستخدم في البرد وفك القالب المبكر والخرسانة المرشوشة. الأنواع الكلوريدية تسبب خطر الصدأ وتُتجنب عادة في المسلحة. تبقى الحرارة والمعالجة ضرورية.
+N تأكد بالمستند أنه خالٍ من الكلوريد ومناسب للمشروع.
+N اضبط الجرعة في المحطة وخطط لزمن تشغيل أقصر.
+N غطِّ الخرسانة وحافظ على دفئها.
+H الاعتماد على المسرع وترك المعالجة في البرد. قد تتجمد رغم ذلك.
+O سجّل حرارة الجو والخرسانة يوميًا في صبات البرد.
+T الفك المبكر يزيد دوران القالب بشرط إثبات المقاومة.
+Q هل يحمي من التجمد؟ | لا، يلزم العزل الحراري.
+Q لماذا في المرشوشة؟ | لتلتصق فورًا دون سيلان.
+S مثل عجين في الدفء: أسرع لكنه يحتاج عناية.
+ru
+U Ускоритель приближает гидратацию и повышает раннюю прочность: в холод, при ранней распалубке и в торкрете. Хлоридные грозят коррозией и в железобетоне обычно не применяются. Тепло и уход всё равно нужны.
+N Убедитесь по документам, что он без хлоридов.
+N Дозу задавайте на заводе и планируйте короткое время укладки.
+N Укройте бетон и держите тепло.
+H Надеяться на ускоритель и бросить уход в холод. Бетон всё равно может замёрзнуть.
+O Ежедневно записывайте температуры воздуха и бетона.
+T Ранняя распалубка повышает оборачиваемость, но только с подтверждённой прочностью.
+Q Защищает ли от мороза? | Нет, нужно утепление.
+Q Зачем в торкрете? | Чтобы держался сразу и не оплывал.
+S Как тесто в тепле: быстрее, но требует присмотра.

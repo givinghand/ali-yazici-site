@@ -211,7 +211,6 @@
 /* ── İletişim: aurora ve parıldayan başlık ─────────────── */
 .contact { isolation: isolate }
 .ct-i { position: absolute; z-index: -1; pointer-events: none; animation: aurora 16s ease-in-out infinite alternate }
-.ct-i { --bl: 60px }
 .ct-1 { width: 520px; height: 520px; left: -120px; top: -160px }
 .ct-1 { color: light-dark(color-mix(in srgb, var(--acc) 16%, transparent), color-mix(in srgb, var(--acc) 30%, transparent)) }
 .ct-2 { width: 440px; height: 440px; right: -100px; bottom: -180px; animation-delay: -8s }

@@ -30,7 +30,7 @@ export function hero(cv: HTMLCanvasElement) {
   let s0 = 40, s1 = 60, cy0 = 0, cy1 = 0, pin = false;
   const size = () => {
     const r = cv.getBoundingClientRect();
-    dpr = Math.min(devicePixelRatio || 1, 2);
+    dpr = Math.min(devicePixelRatio || 1, 1.5);
     w = r.width; h = r.height;
     if (w < 2 || h < 2) return; // düzen oturmadı: ölçü gelince ResizeObserver yeniden çağırır
     cv.width = w * dpr; cv.height = h * dpr;
@@ -366,7 +366,7 @@ export function hero(cv: HTMLCanvasElement) {
   const onMove = (e: PointerEvent) => { mY = (e.clientX / innerWidth - 0.5) * 0.3; };
   const ro = new ResizeObserver(() => { size(); if (reduce) frame(performance.now()); });
   ro.observe(cv);
-  const dongu = cizim(frame);
+  const dongu = cizim(frame, 30, true);
   const ob = new IntersectionObserver(([e]) => {
     if (e.isIntersecting && !reduce) dongu.basla(); else dongu.dur();
   });

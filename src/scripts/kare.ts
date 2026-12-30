@@ -34,8 +34,12 @@ export const degisken = (el: HTMLElement | null | undefined, ad: string, deger: 
 // Sürekli çizilen büyük tuvaller için kare döngüsü. Bilgisayar yetişiyorsa her karede çizer (hiçbir fark yok).
 // Sayfa saniyede 25 karenin altına düşüyorsa çizimin arası açılır, toparlayınca yeniden sıklaşır: tuval daha az
 // yenilenir ama kaydırma ve metin beklemez. Çizimler zamana göre ilerlediğinden hızları değişmez.
-export function cizim(f: (now: number) => void) {
+// kps verilirse çizim saniyede en çok o kadar yenilenir; kayarken=true ise kaydırma sürerken sınır kalkar.
+let kaydi = -1e4;
+if (typeof addEventListener === 'function') addEventListener('scroll', () => { kaydi = performance.now(); }, { passive: true });
+export function cizim(f: (now: number) => void, kps = 0, kayarken = false) {
   let raf = 0, son = 0, once = 0, n = 0, top = 0, ara = 0;
+  const enAz = kps ? 1000 / kps - 3 : 0;
   const don = (now: number) => {
     raf = requestAnimationFrame(don);
     if (once) { top += Math.min(now - once, 400); n++; }
@@ -44,7 +48,7 @@ export function cizim(f: (now: number) => void) {
       const ort = top / n; n = top = 0;
       if (ort > 40) ara = Math.min(250, Math.max(60, ara * 1.6)); else if (ort < 24) ara = ara > 40 ? ara / 1.4 : 0;
     }
-    if (now - son < ara) return;
+    if (now - son < Math.max(ara, kayarken && now - kaydi < 200 ? 0 : enAz)) return;
     son = now; f(now);
   };
   const basla = () => { if (!raf) { once = n = top = 0; raf = requestAnimationFrame(don); } };

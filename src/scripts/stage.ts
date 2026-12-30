@@ -36,6 +36,7 @@ function run(cv: HTMLCanvasElement): Clean {
   let W = 0, H = 0, pts: Pt[] = [];
   let mx = -1e4, my = -1e4, pmx = 0.5, pmy = 0.5, tmx = 0.5, tmy = 0.5;
   const t0 = performance.now();
+  let onceki = 0;
 
   const size = () => {
     const r = sec.getBoundingClientRect();
@@ -202,16 +203,18 @@ function run(cv: HTMLCanvasElement): Clean {
     if (W < 2 || H < 2) return;
     if (!cv.classList.contains('cizili')) cv.classList.add('cizili'); // durağan alt çizim (pages.css) yerini canlı çizime bırakır
     const T = (now - t0) / 1000;
+    // Hız kare sayısından bağımsız: geçen süre 60 kare/sn adımına çevrilir
+    const dt = onceki ? Math.min(4, (now - onceki) / 16.7) : 1; onceki = now;
     const k = still ? 1 : ease(T / 1.9);
     ctx!.clearRect(0, 0, W, H);
-    pmx += (tmx - pmx) * 0.06; pmy += (tmy - pmy) * 0.06;
+    pmx += (tmx - pmx) * 0.12; pmy += (tmy - pmy) * 0.12;
     // Noktalar ağı
     const D = 132;
     for (const p of pts) {
-      if (!still) { p.x += p.vx; p.y += p.vy; if (p.x < -10) p.x = W + 10; if (p.x > W + 10) p.x = -10; if (p.y < -10) p.y = H + 10; if (p.y > H + 10) p.y = -10; }
+      if (!still) { p.x += p.vx * dt; p.y += p.vy * dt; if (p.x < -10) p.x = W + 10; if (p.x > W + 10) p.x = -10; if (p.y < -10) p.y = H + 10; if (p.y > H + 10) p.y = -10; }
       // İmlece hafifçe çekilsin
       const dx = mx - p.x, dy = my - p.y, dm = Math.hypot(dx, dy);
-      if (dm < 200 && !still) { p.x += dx * 0.004; p.y += dy * 0.004; }
+      if (dm < 200 && !still) { p.x += dx * 0.004 * dt; p.y += dy * 0.004 * dt; }
     }
     for (let i = 0; i < pts.length; i++) {
       const a = pts[i];
@@ -238,7 +241,7 @@ function run(cv: HTMLCanvasElement): Clean {
     ctx!.restore();
   }
 
-  const dongu = cizim(frame);
+  const dongu = cizim(frame, 30);
   const ro = new ResizeObserver(size); ro.observe(sec);
   size();
   const io = new IntersectionObserver(([e]) => { if (e.isIntersecting && !still) dongu.basla(); else dongu.dur(); });

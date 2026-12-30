@@ -1,0 +1,59 @@
+/* Kaydırmaya bağlı hareketler ve sayfa geçişi. Hepsi CSS ile, betik çalıştırmadan yürür (animation-timeline);
+   desteklemeyen tarayıcıda sayfa düz hâliyle görünür. Yalnız transform, translate, scale, opacity ve clip-path canlanır.
+   Giriş hareketleri "backwards" dolgusuyla biter: aralık tamamlanınca öğenin kendi stili (hover dahil) geçerlidir. */
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* Üst sahne: sayfa kayarken yazı yukarı çekilip söner, arkadaki çizim daha yavaş kalır */
+    .ph { view-timeline: --ph block; view-timeline-inset: 0px }
+    .ph-in { animation-name: hr-cik; animation-timing-function: linear; animation-fill-mode: both; animation-timeline: --ph; animation-range: exit 0% exit 85% }
+    .ph-cv { animation-name: hr-derin; animation-timing-function: linear; animation-fill-mode: both; animation-timeline: --ph; animation-range: exit }
+    .ak-hero { view-timeline: --ak block; view-timeline-inset: 0px }
+    .ak-hero :is(h1, .ak-lede, .ak-cta) { animation-name: hr-cik; animation-timing-function: linear; animation-fill-mode: both; animation-timeline: --ak; animation-range: exit 0% exit 80% }
+    .ak-hero h1 { animation-range: exit 8% exit 90% }
+
+    /* Danışmanlık: konu maddeleri, adımlar, ALKAYA yazısı */
+    .ak-t :is(ul li, dl > div) { animation-name: hr-yan; animation-timing-function: linear; animation-fill-mode: backwards; animation-timeline: view(); animation-range: entry 0% cover 24% }
+    .ak-t h3 { animation-name: hr-yuksel; animation-timing-function: linear; animation-fill-mode: backwards; animation-timeline: view(); animation-range: entry 0% cover 26% }
+    .ak-surec li, .ak-posta li { animation-name: hr-adim; animation-timing-function: linear; animation-fill-mode: backwards; animation-timeline: view(); animation-range: entry 0% cover 28% }
+    .ak-ad { view-timeline: --ad block; overflow: clip }
+    .ak-dev { animation-name: hr-dev; animation-timing-function: linear; animation-fill-mode: backwards; animation-timeline: --ad; animation-range: entry 10% cover 48% }
+    .ak-soz { animation-name: hr-yuksel; animation-timing-function: linear; animation-fill-mode: backwards; animation-timeline: --ad; animation-range: entry 40% cover 52% }
+
+    /* Konu listeleri (yazılar, sözlük) */
+    .ac > :is(.ac-k, .ac-b) { animation-name: hr-yuksel; animation-timing-function: linear; animation-fill-mode: backwards; animation-timeline: view(); animation-range: entry 0% entry 100% }
+
+    /* Yazı ve sözlük maddesi: şema, tablo ve kutular açılarak gelir; metin baştan okunur kalır */
+    :is(.prose, .dt-m) :is(.tbx, .dt-tw, figure.a3, figure.gr) { animation-name: hr-ac; animation-timing-function: linear; animation-fill-mode: backwards; animation-timeline: view(); animation-range: entry 5% cover 26% }
+    /* Teknik şemalar soldan sağa, kalemle çiziliyormuş gibi açılır */
+    figure.sema img { animation-name: hr-kalem; animation-timing-function: linear; animation-fill-mode: backwards; animation-timeline: view(); animation-range: entry 20% cover 38% }
+    :is(.prose, .dt-m) > :is(ul, ol) > li { animation-name: hr-madde; animation-timing-function: linear; animation-fill-mode: backwards; animation-timeline: view(); animation-range: entry 0% cover 18% }
+
+    .foot .wrap { animation-name: hr-yuksel; animation-timing-function: linear; animation-fill-mode: backwards; animation-timeline: view(); animation-range: entry }
+  }
+
+  /* Sayfa geçişi: eski sayfa geriye çekilir, yenisi alttan oturur. Tıklanan başlık yeni sayfanın başlığına taşınır. */
+  ::view-transition-old(root) { animation: .26s cubic-bezier(.4, 0, 1, 1) both hr-eski }
+  ::view-transition-new(root) { animation: .6s cubic-bezier(.16, 1, .3, 1) both hr-yeni }
+  ::view-transition-group(baslik) { animation-duration: .6s; animation-timing-function: cubic-bezier(.16, 1, .3, 1) }
+  ::view-transition-old(baslik) { animation: .2s linear both hr-sonuk }
+  ::view-transition-new(baslik) { animation: .45s .1s linear both hr-belir }
+
+  /* Aşağıdan gelen bloklar (site.ts → reveal) hafif derinlikle oturur */
+  .js .rv.pre { transform: perspective(1100px) translateY(48px) rotateX(9deg) scale(.975) }
+  .js .rv { transform-origin: 50% 100% }
+}
+
+@keyframes hr-cik { to { opacity: 0; translate: 0 -56px; scale: .965 } }
+@keyframes hr-derin { to { translate: 0 22%; scale: 1.08; opacity: .35 } }
+@keyframes hr-yan { from { opacity: 0; translate: -34px 0 } }
+@keyframes hr-yuksel { from { opacity: 0; translate: 0 34px } }
+@keyframes hr-adim { from { opacity: 0; translate: 0 56px; scale: .95 } }
+@keyframes hr-dev { from { opacity: 0; translate: 0 38%; scale: .86 } }
+@keyframes hr-ac { from { opacity: 0; clip-path: inset(0 0 72% 0 round 14px); translate: 0 28px } to { clip-path: inset(0 0 0 0 round 0) } }
+@keyframes hr-kalem { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0 0 0 0) } }
+@keyframes hr-madde { from { opacity: .25; translate: -18px 0 } }
+@keyframes hr-eski { to { opacity: 0; scale: .975; translate: 0 -10px } }
+@keyframes hr-yeni { from { opacity: 0; translate: 0 34px; scale: .99 } }
+@keyframes hr-sonuk { to { opacity: 0 } }
+@keyframes hr-belir { from { opacity: 0 } }

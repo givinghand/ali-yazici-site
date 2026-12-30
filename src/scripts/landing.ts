@@ -83,6 +83,7 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
   function frame(now: number) {
     // Yerleşim henüz oturmadıysa (0 ölçü) çizim bir sonraki kareye kalır; size() ResizeObserver ile yenilenir
     if (!(w > 0 && h > 0)) return;
+    if (!cv.classList.contains('cizili')) cv.classList.add('cizili');
     const hz = (cv as any).hz || 0;
     if (!fit) { const k = io3(hz / 0.7); s = s0 + (s1 - s0) * k; cx = cx0 + (cx1 - cx0) * k; cy = cy0 + (cy1 - cy0) * k; }
     // kurulum: açılışta ilk dört kat kendiliğinden, sonrası kaydırmayla (yumuşatılarak)
@@ -202,7 +203,7 @@ function tower(cv: HTMLCanvasElement, stage: HTMLElement | null) {
   void DIM; const onMove = (e: PointerEvent) => { mX = (e.clientX / innerWidth - 0.5) * 0.18; };
   const ro = new ResizeObserver(() => { size(); if (reduce) frame(performance.now()); });
   ro.observe(cv); if (stage) ro.observe(stage);
-  const dongu = cizim(frame);
+  const dongu = cizim(frame, 30, true);
   const ob = new IntersectionObserver(([e]) => { if (e.isIntersecting && !reduce) dongu.basla(); else dongu.dur(); });
   ob.observe(cv);
   addEventListener('pointermove', onMove, { passive: true });

@@ -8,7 +8,6 @@
 .lx-stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; isolation: isolate }
 .lx-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: radial-gradient(110% 80% at 70% 110%, #123c66 0%, #08203a 42%, #030a15 80%) }
 .lx-bg i { position: absolute; width: 60vmax; aspect-ratio: 1; border-radius: 50%; mix-blend-mode: screen }
-.lx-bg i { --bl: 90px }
 .lx-a1 { color: rgba(95, 224, 211, .36) }
 .lx-a2 { color: rgba(255, 150, 100, .22) }
 .lx-a1 { left: -20vmax; top: -24vmax; animation: hxo1 24s ease-in-out infinite alternate; translate: calc(var(--lp) * 18vmax) calc(var(--lp) * 10vmax) }
@@ -18,6 +17,13 @@
 .lx-grid::before { content: ''; position: absolute; inset: calc(var(--g) * -1) 0 0; background-image: linear-gradient(rgba(150, 200, 255, .11) 1px, transparent 1px), linear-gradient(90deg, rgba(150, 200, 255, .11) 1px, transparent 1px); background-size: var(--g) var(--g); animation: hxfloor 6s linear infinite }
 .lx-spot { position: absolute; inset: 0; background: radial-gradient(520px circle at var(--mx, 70%) var(--my, 50%), rgba(130, 200, 255, .12), transparent 70%) }
 #lx-cv { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1 }
+/* İlk karede sağ yarı boş kalmasın: aks çizgileri ve temel betik beklemeden görünür, tuval çizince söner */
+.lx-temel { position: absolute; z-index: -1; right: 4%; bottom: 8%; width: min(46vw, 640px); height: auto; pointer-events: none; fill: none; transition: opacity .5s }
+.lx-temel .aks { stroke: rgba(180, 210, 240, .24); stroke-width: .8 }
+.lx-temel .plak { stroke: rgba(95, 224, 211, .6); stroke-width: 1.3; fill: rgba(29, 74, 116, .4) }
+[dir=rtl] .lx-temel { right: auto; left: 4% }
+#lx-cv.cizili + .lx-temel { opacity: 0 }
+@media (max-width: 900px) { .lx-temel, [dir=rtl] .lx-temel { right: 8%; left: 8%; width: 84%; bottom: 43% } }
 
 /* --- metin: solda başlık ve aşama paneli --- */
 .lx-copy { position: absolute; inset-inline-start: max(var(--gut), calc((100% - var(--max)) / 2)); top: calc(69px + clamp(28px, 9vh, 120px)); width: min(50%, 660px) }

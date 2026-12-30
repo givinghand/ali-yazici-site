@@ -10,7 +10,6 @@
 /* --- arka plan: derin lacivert, yavaş dolaşan ışık bulutları, perspektif zemin, imleç ışığı --- */
 .hx-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: radial-gradient(120% 85% at 50% 112%, #123c66 0%, #08203a 40%, #030a15 78%) }
 .hx-bg i { position: absolute; width: 62vmax; aspect-ratio: 1; border-radius: 50%; mix-blend-mode: screen; will-change: transform }
-.hx-bg i { --bl: 90px }
 .hx-a1 { color: rgba(95, 224, 211, .42) }
 .hx-a2 { color: rgba(76, 132, 255, .38) }
 .hx-a3 { color: rgba(255, 150, 100, .26) }

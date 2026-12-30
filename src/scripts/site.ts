@@ -20,8 +20,9 @@ import { okuma } from './okuma';
 import { olay } from './olay';
 import { kaydirinca, simdi, degisken, boyandi } from './kare';
 import { uyku } from './uyku';
-import { isikKur } from './isik';
 import { imlec } from './imlec';
+import { gecis } from './gecis';
+import { ciz } from './ciz';
 import { araKutu } from './ara-kutu';
 import { bulUygula } from './bul';
 
@@ -406,7 +407,7 @@ async function init() {
     scrollStory, heroScroll,
     () => cleanups.push(interact()), () => cleanups.push(subnav(), filterInk(), liveOut()),
     () => cleanups.push(wideTables(), postImages(), buyut(), kontrol(), prose(), sonBolum(), calcFx(), okuma(), listen()),
-    () => cleanups.push(uyku()),
+    () => cleanups.push(uyku(), ciz()),
     () => cleanups.push(bulUygula()),
   ];
   // İlk açılışta önce içerik ekrana gelir, etkileşim ve çizimler ardından kurulur
@@ -419,5 +420,5 @@ async function init() {
 
 // İmleç sayfanın yüklenmesini, görselleri ya da açılış animasyonlarını beklemez
 imlec();
-isikKur();
+gecis();
 document.addEventListener('astro:page-load', init);

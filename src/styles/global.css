@@ -32,9 +32,8 @@
 
 *, *::before, *::after { box-sizing: border-box; min-width: 0 }
 html { scroll-padding-top: 84px; -webkit-text-size-adjust: 100% }
-/* Genel ölçek: geniş ekranda her şey ekranla birlikte büyür; 1100'de %100, 1920'de %125
-   (px değerleri derlemede rem'e çevrilir, postcss.config.mjs). Telefon ve tablette %100. */
-@media screen and (min-width: 1100px) { html { font-size: clamp(100%, 66.5% + .488vw, 130%) } :root { --fz: 1.05 } }
+/* Genel ölçek: geniş ekranda her şey %85 (px değerleri derlemede rem'e çevrilir, postcss.config.mjs) */
+@media screen and (min-width: 1100px) { html { font-size: 85% } :root { --fz: 1.1 } }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.65 var(--body); overflow-x: clip; -webkit-font-smoothing: antialiased }
 img, svg, canvas { max-width: 100%; display: block }
 /* Zemin: akışkan ışık lekeleri (teal, pafta mavisi, sıcak turuncu) yavaşça döner, şekil değiştirir ve

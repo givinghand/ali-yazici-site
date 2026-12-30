@@ -10,7 +10,7 @@ tags: [dallage, sol-industriel, entrepôt, joints, durcisseur]
 La machine qui travaille le plus dans un entrepôt n’est pas le chariot, c’est le sol. Il porte des centaines de passages par jour, et quand il lâche, tout s’arrête dessus. Pourtant, on en parle souvent en dernier dans le budget.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Si un pied de chaise tombe entre deux dalles du trottoir, vous branlez dès que vous vous asseyez. On vérifie donc à l’avance qu’un montant de rack ne tombe pas sur un joint.</p>
+<p>Si un pied de votre chaise tombe dans le joint entre deux dalles du trottoir, elle bascule dès que vous vous asseyez. Un pied de rayonnage ne doit pas non plus reposer sur un joint du sol ; on le vérifie en dessinant l’implantation.</p>
 </aside>
 
 ## Les couches
@@ -23,7 +23,7 @@ La machine qui travaille le plus dans un entrepôt n’est pas le chariot, c’e
 4. **Béton :** épaisseur et classe du projet, souvent C25–C35.
 5. **Surface :** durcisseur et talochage mécanique.
 
-Le béton est le matelas, le sol les ressorts. Sur un lit aux ressorts cassés, le creux reste, quelle que soit l’épaisseur du matelas.
+Si l’assise sous le béton est meuble, épaissir la dalle n’empêche pas le tassement.
 
 ## Combien de cm ?
 
@@ -63,7 +63,7 @@ Exemple : un entrepôt de 2 000 m² à 5 kg/m² demande 10 tonnes, soit 400 sa
 
 ## La planéité
 
-Le vide sous la règle suffit pour un parking. Pas pour un entrepôt à allées étroites et racks hauts : à 10 mètres, la fourche ressent 3 mm au sol comme un balancement de plusieurs centimètres. Le petit mouvement du poignet du pêcheur grandit au bout de la canne.
+Le vide sous la règle suffit pour un parking. Pas pour un entrepôt à allées étroites et racks hauts : à 10 mètres, la fourche ressent 3 mm au sol comme un balancement de plusieurs centimètres.
 
 La classe de planéité s’écrit donc au contrat et se mesure dans les jours qui suivent. Les valeurs demandées par les fournisseurs de racks et d’engins entrent dans le cahier du sol. En entrepôt automatique, ces tolérances sont un sujet à part ; le cadre est dans [qu’est-ce qu’un AS/RS](/fr/posts/what-is-asrs-automated-warehouse).
 

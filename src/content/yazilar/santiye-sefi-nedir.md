@@ -8,13 +8,12 @@ updated: 2026-12-29
 tags: [şantiye-yönetimi, kariyer, taşeron, planlama, temel-bilgi]
 ---
 
-Sabah ilk iş, o gün hangi imalatların başlayabileceğini kontrol etmek. Güncel proje var mı, ekip hazır mı, gerekli kontrol yapılmış mı? Bu iş dağılımı firmaya göre değişir. Resmî şantiye şefliği sorumluluklarını ayrı ele alıyorum. Bir orkestra şefi hiçbir enstrümanı çalmaz ama kemancı geç kalınca salondaki herkes ona bakar. Şantiye şefliği de biraz böyledir.
+Sabah ilk iş, o gün hangi imalatların başlayabileceğini kontrol etmek. Güncel proje var mı, ekip hazır mı, gerekli kontrol yapılmış mı? Bu iş dağılımı firmaya göre değişir. Resmî şantiye şefliği sorumluluklarını ayrı ele alıyorum.
 
 Günlük görevleri bir döküm günü üzerinden anlatacağım; saat saat planı aşağıda, “Örnek iş günü” başlığında.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Düğün evinde yemeği yapan, sandalyeyi dizen, misafiri karşılayan ayrıdır; yine de biri hepsinin saatine bakar. Şantiye şefi de ekiplerin sırasını, sorumluluğunu ve kaydını birlikte takip eder.</p>
+<p>Orkestra şefi hiçbir enstrümanı çalmaz, ama biri geç girince herkes ona bakar. Şantiye şefi de işi kendi eliyle yapmaz; ekiplerin doğru sırada ve zamanında işe girmesinden sorumludur.</p>
 </aside>
 
 ## Kısaca şantiye şefi
@@ -85,7 +84,7 @@ Bir konut şantiyesinden örnek; saatler ve sıra işe göre değişir:
 - **Gün sonunda:** Günlük raporun yazılması, yarın kritik olan işlerin listelenmesi.
 - **Haftalık:** Haftalık koordinasyon toplantısı, program güncellemesi ve önümüzdeki 2–3 haftanın detaylı planı (look-ahead).
 
-Akşam raporu yazarken yarını da düşünen şef, sabah sahaya 1–0 önde girer.
+Akşam raporu yazarken yarını da düşünen şef, sabah sahaya hazırlıklı girer.
 
 ### Döküm gününün planı
 
@@ -120,7 +119,11 @@ Akşam raporu yazarken yarını da düşünen şef, sabah sahaya 1–0 önde gir
 
 ## Kariyer yolu
 
-Tipik bir yol: **saha mühendisi → blok / disiplin şefi → şantiye şefi → proje müdürü.** Teknik ofiste birkaç yıl geçirmiş bir şantiye şefi, sahadaki kararların maliyetini daha iyi okur; 2 tarafta da çalışmak bu yüzden yararlıdır. Mutfakta çalışmamış lokanta müdürü, yemeğin neden pahalı olduğunu anlamakta zorlanır; tersi de geçerlidir.
+Tipik bir yol: **saha mühendisi → blok / disiplin şefi → şantiye şefi → proje müdürü.** Teknik ofiste birkaç yıl geçirmiş bir şantiye şefi, sahadaki kararların maliyetini daha iyi okur; 2 tarafta da çalışmak bu yüzden yararlıdır.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Hiç mutfakta çalışmamış bir lokanta müdürü yemeğin neden pahalıya çıktığını anlamakta zorlanır. Teknik ofiste birkaç yıl geçirmiş bir şantiye şefi de sahada verdiği kararın maliyetini daha iyi görür.</p>
+</aside>
 
 ## Günlük saha kontrolü
 

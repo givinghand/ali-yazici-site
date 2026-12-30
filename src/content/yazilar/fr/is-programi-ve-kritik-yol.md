@@ -8,12 +8,12 @@ updated: 2026-12-26
 tags: [planning, chemin critique, CPM, Primavera, planification]
 ---
 
-Dans notre exemple, le gros œuvre d’un étage est découpé en 6 tâches et prend 15 jours. Les réservations des réseaux ont 4 jours de marge : elles peuvent glisser de 4 jours sans déplacer la date de fin. Si rien d’autre ne change, 2 jours de retard sur ce point ne déplacent pas la date de fin. Appliquez le même retard à une tâche critique : si le coffrage a 2 jours de retard, l’étage finit au jour 17. Vous faites ce calcul chaque matin : si le café prend 5 minutes de plus, vous le buvez en route ; ratez le bus de 5 minutes, et toute la journée glisse.
+Dans notre exemple, le gros œuvre d’un étage est découpé en 6 tâches et prend 15 jours. Les réservations des réseaux ont 4 jours de marge : elles peuvent glisser de 4 jours sans déplacer la date de fin. Si rien d’autre ne change, 2 jours de retard sur ce point ne déplacent pas la date de fin. Appliquez le même retard à une tâche critique : si le coffrage a 2 jours de retard, l’étage finit au jour 17.
 
 Le planning montre quelles tâches peuvent glisser sans retarder la fin, à condition que [la logique et les calendriers soient à jour](https://www.gao.gov/assets/d1689G.pdf).
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Avant de partir, il faut la clé de la voiture ; charger la deuxième valise plus vite ne sert à rien sans elle. Tous les retards d’un planning ne pèsent pas pareil sur la fin.</p>
+<p>Si le thé du matin infuse 5 minutes plus tard, vous le buvez en route ; mais si vous ratez la navette de 5 minutes, toute la journée glisse. Dans un planning aussi, certains retards ne touchent pas la date de livraison, d’autres la repoussent jour pour jour.</p>
 </aside>
 
 ## 1. Découpage du projet (WBS)
@@ -30,7 +30,7 @@ Durée = quantité ÷ (nombre d’équipes × rendement de l’équipe). Les ren
 
 ## 4. Le chemin critique
 
-Le chemin critique est la suite des tâches du début à la fin **dont la marge totale est nulle**. Sans date imposée ni calendriers différents, chaque jour de retard sur cette chaîne repousse la fin d’un jour. En pratique, il faut aussi surveiller les tâches « presque critiques » qui n’ont que quelques jours de marge ; une petite perturbation les rend critiques. Au dîner, tout le monde attend le rôti, personne n’attend la salade. Le chemin critique, c’est le rôti.
+Le chemin critique est la suite des tâches du début à la fin **dont la marge totale est nulle**. Sans date imposée ni calendriers différents, chaque jour de retard sur cette chaîne repousse la fin d’un jour. En pratique, il faut aussi surveiller les tâches « presque critiques » qui n’ont que quelques jours de marge ; une petite perturbation les rend critiques.
 
 ### Exemple à 6 tâches
 
@@ -70,7 +70,7 @@ Un planning juste par ses liens ne peut pas être exécuté s’il demande 3 éq
 
 ## 6. Référence et mises à jour
 
-Le planning approuvé est figé comme **planning de référence**. Ensuite, chaque semaine ou chaque mois, on saisit les dates réelles de début et de fin et les durées restantes. Comparer la référence et le planning actuel montre où le retard a commencé ; cette comparaison se joint aux demandes de prolongation. Si vous ne notez pas votre poids au premier jour du régime, vous ne saurez pas 2 mois plus tard combien vous avez perdu.
+Le planning approuvé est figé comme **planning de référence**. Ensuite, chaque semaine ou chaque mois, on saisit les dates réelles de début et de fin et les durées restantes. Comparer la référence et le planning actuel montre où le retard a commencé ; cette comparaison se joint aux demandes de prolongation.
 
 ## Erreurs courantes
 

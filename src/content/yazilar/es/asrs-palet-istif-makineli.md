@@ -18,7 +18,7 @@ tags: [AS/RS, transelevador, almacén, estantería de palés, estanterías]
 
 <div data-gorsel="asrs-palet-sistem"></div>
 
-La máquina se apoya en un carril en el suelo y una guía la sujeta arriba. Mientras avanza por el pasillo, el carro de elevación sube al mismo tiempo, así que el movimiento más largo marca la duración. Delante del hueco, las horquillas salen a la izquierda o a la derecha: la máquina coge y deja palés a **ambos lados** del pasillo. Imagine avanzar por el pasillo mientras el ascensor todavía sube: eso es justo lo que hace la máquina.
+La máquina se apoya en un carril en el suelo y una guía la sujeta arriba. Mientras avanza por el pasillo, el carro de elevación sube al mismo tiempo, así que el movimiento más largo marca la duración. Delante del hueco, las horquillas salen a la izquierda o a la derecha: la máquina coge y deja palés a **ambos lados** del pasillo.
 
 En este tipo la estantería está suelta dentro de un edificio. Otra estructura, de acero o de hormigón, sostiene la cubierta y la fachada. Si la estantería sostiene también el edificio, el sistema pasa a ser un [almacén autoportante](/es/posts/rack-supported-asrs-warehouse).
 

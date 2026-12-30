@@ -10,10 +10,10 @@ tags: [revisión de precios, certificación de obra, Yİ-ÜFE, TÜFE, licitació
 
 La revisión de precios se puede calcular de 2 maneras: con el índice general o con una fórmula ponderada. En el ejemplo de 10 millones de TL, los 2 resultados se separan **582.976,35 TL**. En un contrato turco de obra pública, el método depende del pliego y del contrato. Para entender la diferencia, compare los códigos de índice y los meses.
 
-Si se toma un índice de otro mes o de otra serie, la fórmula está bien y el resultado sigue mal. La [calculadora de revisión](/es/tools/price-escalation) carga los índices de los meses que elija; compare los códigos con su pliego. La idea es sencilla: si el pan costaba 10 cuando ganó la obra y 15 cuando la ejecutó, la fórmula dice quién paga los 5 de diferencia.
+Si se toma un índice de otro mes o de otra serie, la fórmula está bien y el resultado sigue mal. La [calculadora de revisión](/es/tools/price-escalation) carga los índices de los meses que elija; compare los códigos con su pliego.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Para comparar el precio del mes pasado con el de hoy mira el mismo producto, la misma cantidad y la fecha correcta. La revisión de precios tampoco usa una inflación cualquiera.</p>
+<p>Supongamos que un simit cuesta 10 liras el día del acuerdo y 15 el día de ejecutar la obra; quién paga qué parte de las 5 liras debe pactarse al principio. La fórmula de revisión lo resuelve con índices oficiales y no a ojo.</p>
 </aside>
 
 ## La fórmula
@@ -70,7 +70,11 @@ Suponga una licitación en noviembre de 2025 y un programa que prevé 10.000.000
 
 Pn está redondeado a 6 decimales en la tabla, por eso el cálculo a mano difiere en unas liras; la herramienta usa el coeficiente sin redondear. Compruebe en su pliego cuántos decimales usa el cálculo oficial.
 
-La columna ponderada usa pesos de ejemplo: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (gasóleo) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. La diferencia de 582.976,35 TL aparece porque la cesta de esos pesos subió más deprisa que el índice general; otros pesos pueden invertir el resultado. Lea el método en el contrato, no en el tamaño del resultado. El índice general es la cocina media del país; la fórmula ponderada es la suya. Si en casa se come mucha carne, su subida le duele antes que a la media.
+La columna ponderada usa pesos de ejemplo: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (gasóleo) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. La diferencia de 582.976,35 TL aparece porque la cesta de esos pesos subió más deprisa que el índice general; otros pesos pueden invertir el resultado. Lea el método en el contrato, no en el tamaño del resultado.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Aunque la inflación general parezca baja, la subida de la carne pesa más si es lo que más se cocina en su casa. Si en su obra domina el acero, la fórmula ponderada dará igualmente un resultado distinto del índice general.</p>
+</aside>
 
 Calcule la revisión de cada mes y lleve la suma acumulada; la misma línea va al plan de caja.
 

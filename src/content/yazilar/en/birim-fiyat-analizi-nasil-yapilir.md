@@ -32,7 +32,11 @@ How does a crew's daily output affect the price? Material quantities are measure
 
 ## Waste and losses
 
-Waste has a different cause in each item: pump and formwork losses in ready-mix concrete, cutting offcuts and laps in reinforcement, cutting and breakage in tiles. Instead of one general percentage, write a waste rate and its reason for each item. Peel a potato and you lose the skin, cut a shirt and you lose the edges of the cloth. Both are waste, and the percentages are nothing alike.
+Waste has a different cause in each item: pump and formwork losses in ready-mix concrete, cutting offcuts and laps in reinforcement, cutting and breakage in tiles. Instead of one general percentage, write a waste rate and its reason for each item.
+
+<aside class="anlati" aria-label="Short example">
+<p>Peeling potatoes leaves you with skins, and sewing a shirt leaves you with offcuts; both are waste, but the percentage isn't the same. For rebar, tiles and formwork too, the waste rate has to be set separately for each item.</p>
+</aside>
 
 ## Overheads and profit
 

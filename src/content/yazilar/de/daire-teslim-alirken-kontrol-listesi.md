@@ -12,7 +12,7 @@ Bei der Schlüsselübergabe lächeln alle, es wird fotografiert, und niemand dr�
 Nehmen Sie mit: Telefon und Ladegerät, kleine Wasserwaage, Maßband, Taschenlampe, 1 Murmel, farbiges Klebeband, eine Flasche Wasser und einen Stift.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Beim neuen Handy gehen Sie nicht nach einem Blick auf die glänzende Schachtel heim; Sie testen Display, Laden und Kamera und halten Mängel sofort fest.</p>
+<p>Beim Kauf eines neuen Telefons schauen Sie nicht nur auf die Verpackung; Sie prüfen Display, Ladefunktion und Kamera und lassen einen Fehler sofort festhalten. Probieren Sie auch bei der Wohnungsabnahme Wasserhähne, Steckdosen und Türen einzeln aus.</p>
 </aside>
 
 ## Wie geht man vor?

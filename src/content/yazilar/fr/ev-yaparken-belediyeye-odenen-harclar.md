@@ -10,14 +10,14 @@ tags: ["maliyet"]
 Quand on établit le budget d'une maison, on calcule l'acier, le béton et la main-d'œuvre, mais la caisse de la mairie passe souvent en dernier. Or, sans certains de ces paiements, impossible d'obtenir le permis de construire ou le permis d'occupation. Voici, dans l'ordre, à quel moment chaque paiement se présente.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Une famille ne prévoit que l’hôtel et oublie péages et parkings ; dès le premier jour, le compte n’y est plus.</p>
+<p>Une famille qui ne budgète que l’hôtel pour ses vacances voit l’argent manquer dès les péages et les parkings. La même surprise arrive en construisant une maison si les taxes communales ne figurent pas au budget dès le départ.</p>
 </aside>
 
 ## La logique des paiements
 
 Classer les paiements à la mairie en 3 groupes simplifie les choses. La taxe (harç) est perçue pour une autorisation, une approbation ou un examen effectué par la commune. La participation consiste à partager le coût des travaux réalisés devant votre parcelle, comme la voirie, l'eau ou l'assainissement. La redevance, elle, rémunère un service précis, comme l'ouverture d'un raccordement.
 
-La base principale des taxes est la loi n° 2464 sur les recettes communales. Le montant appliqué n'est pas le même partout : il dépend du barème de la commune, de la surface du bâtiment et de son usage. Le chiffre payé par une connaissance qui construit dans le district voisin ressemble à l'étiquette de prix d'une autre boutique : il donne une idée, mais ce n'est pas votre addition.
+La base principale des taxes est la loi n° 2464 sur les recettes communales. Le montant appliqué n'est pas le même partout : il dépend du barème de la commune, de la surface du bâtiment et de son usage. Ce qu’une connaissance a payé dans la commune voisine donne une idée, mais ne remplace pas votre propre calcul.
 
 Si votre parcelle se trouve hors des limites communales, les démarches de permis relèvent le plus souvent de l'administration spéciale de la province. Dans les métropoles, les compétences peuvent être partagées entre la mairie de district, la mairie métropolitaine et la régie des eaux. Avant de commencer, renseignez-vous sur le guichet auquel vous adresser.
 
@@ -62,7 +62,7 @@ Une fois la maison terminée, n'oubliez pas de déposer la déclaration de taxe 
 
 La méthode la plus sûre est de vous rendre à la mairie avec les numéros d'îlot et de parcelle et de demander le barème en vigueur aux services de l'urbanisme et des recettes. Apportez la surface de construction approximative, le nombre d'étages et l'usage prévu. Si vous disposez d'un avant-projet, le calcul sera bien plus réaliste.
 
-Inscrivez dans une colonne séparée les postes qui ne se paient pas à la mairie : études de projet, étude de sol, contrôle technique, cotisations SGK, raccordements à l'électricité et au gaz, démarches au cadastre. Si tout se mélange, le total sera incomplet. Comme une liste de courses classée par rayon, séparer les destinataires des paiements réduit le risque d'oubli.
+Inscrivez dans une colonne séparée les postes qui ne se paient pas à la mairie : études de projet, étude de sol, contrôle technique, cotisations SGK, raccordements à l'électricité et au gaz, démarches au cadastre. Si tout se mélange, le total sera incomplet. En séparant les destinataires des paiements, vous risquez moins d’oublier quelque chose.
 
 Les barèmes peuvent être actualisés au changement d'année. Si votre demande de permis tombe en fin d'année, demandez quel barème annuel sera appliqué. En cas d'exonération ou de réduction possible, renseignez-vous avant de payer, et conservez tous les reçus.
 

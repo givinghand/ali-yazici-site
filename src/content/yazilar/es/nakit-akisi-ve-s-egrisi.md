@@ -13,7 +13,7 @@ Tomemos una obra que gastará 9.350.000 TL en total. Si se cobra 1 mes después,
 Relacione cada actividad con su fecha de pago y compare las salidas de dinero con los cobros previstos. El resultado es la **tabla de flujo de caja**, y su gráfica acumulada, la **curva S**. Una obra rentable sobre el papel puede pararse por falta de caja.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>El alquiler vence el día 1, la tarjeta el 10 y el sueldo llega el 20. Aunque al mes le sobre, necesita dinero los primeros diecinueve días.</p>
+<p>El día 1 vence el alquiler, el 10 la tarjeta y el sueldo llega el 20. Aunque en el mes ingrese más de lo que gasta, necesita dinero en el bolsillo los primeros 19 días.</p>
 </aside>
 
 ## 1. Cargar el programa con costes
@@ -23,10 +23,6 @@ A cada actividad se le asigna su importe del presupuesto. Se fija cómo se repar
 ## 2. ¿Por qué una «S»?
 
 Al principio el gasto sube despacio por la preparación y la movilización; en medio se acelera porque se trabaja en paralelo; al final vuelve a frenarse con los acabados y la entrega. Por eso la curva del gasto acumulado tiene forma de «S». Una forma inesperada (por ejemplo, muy empinada al principio) puede señalar un problema en el programa o en el reparto del presupuesto.
-
-<aside class="anlati" aria-label="Ejemplo breve">
-<p>En una mudanza el primer día se hacen cajas, en los del medio se juntan camión, mozos y gastos, y el último quedan unos estantes. Al sumar el gasto sale esa S.</p>
-</aside>
 
 ## 3. ¿Cuándo se cobra?
 

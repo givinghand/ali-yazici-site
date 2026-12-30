@@ -17,7 +17,7 @@ A construction programme is the plan showing which work will be done when, in wh
 
 Before putting dates on the calendar, make the limits of the job clear. You should have the contract, drawings, room schedule, technical specification and quantity take-off on your desk. Commencement and completion dates, sectional completions, delay damages and the format in which the programme must be submitted are usually set out in the contract.
 
-Walk the site too. The access road, storage area, crane position, neighbouring buildings and utility lines directly affect sequencing. If there is nowhere to unload rebar on a tight plot, you will need to plan deliveries in small batches. It is like working in a small kitchen: if the worktop is full, there is no room for new ingredients.
+Walk the site too. The access road, storage area, crane position, neighbouring buildings and utility lines directly affect sequencing. If there is nowhere to unload rebar on a tight plot, you will need to plan deliveries in small batches.
 
 - Contract and handover dates
 - Latest approved drawings
@@ -32,17 +32,13 @@ The first step is the work breakdown structure. Abbreviated WBS, it is a tree th
 
 An activity should be a piece of work you can visibly see starting and finishing on site. "Structural frame" is far too broad; formwork, reinforcement and concrete for the second-floor slab can be tracked. Giving every nail its own line, on the other hand, makes the programme unreadable.
 
-<aside class="anlati" aria-label="Short example">
-<p>On a map you zoom in to see your street and zoom out to see the whole city. Activities in a programme should also be detailed just enough to be tracked.</p>
-</aside>
-
 ## Calculating durations
 
 Work out durations from the quantities, not from guesswork. The basic calculation is: duration equals total quantity divided by daily output. Daily output is the productivity of one crew multiplied by the number of crews.
 
 Take 600 m² of walling as an example. Assume one crew lays 20 m² a day; with 2 crews the daily output is 40 m² and the duration is 15 working days. The productivity rate here is only an example. Base yours on your own crews' output on past jobs, the subcontractor's commitment and the difficulty of the site.
 
-Include waiting times in the calculation as well: concrete gaining strength, plaster and screed drying, approval and testing periods. Just as you would not cut a cake straight out of the oven, squeezing these periods comes back later as damage.
+Include waiting times in the calculation as well: concrete gaining strength, plaster and screed drying, approval and testing periods. Squeezing these periods comes back later as damage.
 
 ## Sequencing and dependencies
 
@@ -54,13 +50,13 @@ Some work can overlap. The structural frame can continue on upper floors while b
 
 The critical path is the longest chain of linked activities, and it determines the project completion date. The calculation is called CPM, the Critical Path Method. If a task on this chain slips by 3 days and the time is not recovered, handover slips by 3 days too. Non-critical activities have some float, meaning room to move.
 
-The programme is usually shown as a Gantt chart, with bars on a timeline. However good the bars look, the plan will not work if there are not enough crews. Check whether demand for formwork carpenters, the crane or the concrete pump piles up in the same week. Like trying to squeeze 3 lorries onto a single-lane road at once, work that fits on paper can jam on site.
+The programme is usually shown as a Gantt chart, with bars on a timeline. However good the bars look, the plan will not work if there are not enough crews. Check whether demand for formwork carpenters, the crane or the concrete pump piles up in the same week.
 
 For materials, count backwards. For items such as lifts or façade elements, enter ordering, approval, fabrication and delivery periods in the programme as separate activities.
 
 ## Tracking and revision
 
-Keep the first approved programme as the baseline and do not overwrite it. At set intervals, for example once a week, record actual start and finish dates, quantities completed and remaining durations. As with satnav, you cannot correct the arrival time without first knowing where you are.
+Keep the first approved programme as the baseline and do not overwrite it. At set intervals, for example once a week, record actual start and finish dates, quantities completed and remaining durations.
 
 A revised programme is prepared when there is additional work, a design change, an extension of time or a delay that cannot be recovered. Simply pushing the completion date back is not a revision. The durations, dependencies and resources for the remaining work must be rebuilt, and the reason for the change recorded. Check your contract for the approval route and time limit.
 

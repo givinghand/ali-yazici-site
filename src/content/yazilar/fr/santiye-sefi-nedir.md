@@ -8,12 +8,12 @@ updated: 2026-12-26
 tags: [conduite de travaux, métier, sous-traitants, planning, bases]
 ---
 
-Un jour de coulage, le **conducteur de travaux** (en turc, *şantiye şefi*) vérifie que plans, équipes et contrôles sont prêts. Chaque matin, la première tâche est de voir quel travail peut commencer. Le partage des tâches varie selon l’entreprise ; les obligations légales sont traitées à part. Le chef d’orchestre ne joue d’aucun instrument, mais si le violoniste est en retard, toute la salle le regarde. Diriger un chantier, c’est un peu cela.
+Un jour de coulage, le **conducteur de travaux** (en turc, *şantiye şefi*) vérifie que plans, équipes et contrôles sont prêts. Chaque matin, la première tâche est de voir quel travail peut commencer. Le partage des tâches varie selon l’entreprise ; les obligations légales sont traitées à part.
 
 Je décris le travail quotidien à travers un jour de coulage ; le plan heure par heure se trouve plus bas, sous « Une journée type ».
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Lors d’une noce, l’un cuisine, l’autre installe les chaises, un autre accueille ; quelqu’un surveille pourtant l’horaire de tous. Le chef de chantier suit de même l’ordre, les responsabilités et les traces des équipes.</p>
+<p>Le chef d’orchestre ne joue d’aucun instrument, mais quand un musicien entre en retard, tous le regardent. Le chef de chantier non plus ne fait pas le travail de ses mains ; il doit faire intervenir les équipes à temps et dans le bon ordre.</p>
 </aside>
 
 ## Le conducteur en bref
@@ -84,7 +84,7 @@ Exemple d’un chantier de logements ; heures et ordre varient :
 - **En fin de journée :** rédiger le rapport journalier et lister les tâches critiques du lendemain.
 - **Chaque semaine :** réunion de coordination, mise à jour du planning et planning détaillé des 2 à 3 semaines à venir.
 
-Le chef qui pense au lendemain en écrivant le rapport du soir commence la matinée en menant 1 à 0.
+Celui qui pense à demain en rédigeant le rapport du soir arrive préparé le matin.
 
 ### Plan d’un jour de coulage
 
@@ -119,7 +119,11 @@ Le chef qui pense au lendemain en écrivant le rapport du soir commence la matin
 
 ## Parcours
 
-Un parcours type : **ingénieur de chantier → responsable de bloc ou de lot → conducteur de travaux → directeur de projet.** Celui qui a passé quelques années au bureau technique lit mieux le coût des décisions ; travailler des 2 côtés est donc utile. Un directeur de restaurant qui n’a jamais travaillé en cuisine comprend mal pourquoi les plats coûtent si cher ; l’inverse est vrai aussi.
+Un parcours type : **ingénieur de chantier → responsable de bloc ou de lot → conducteur de travaux → directeur de projet.** Celui qui a passé quelques années au bureau technique lit mieux le coût des décisions ; travailler des 2 côtés est donc utile.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Un directeur de restaurant qui n’a jamais travaillé en cuisine comprend mal pourquoi un plat coûte si cher. Un chef de chantier passé quelques années par le bureau technique voit de même mieux le coût d’une décision prise sur place.</p>
+</aside>
 
 ## Contrôle quotidien
 

@@ -10,11 +10,10 @@ tags: [hakediş, tahsilat, nakit-akışı, avans, teminat, alacak-takibi, teknik
 
 Mayıs imalatı haziranda onaylandı. Tahsilat temmuzdaysa hangi raporda hangi ayı görmeliyiz?
 
-3 ay da doğrudur, çünkü 3 rapor 3 ayrı olayı anlatır. Karışıklık, hepsi “mayıs hakedişi” diye anıldığında başlar. Aşağıdaki sözleşmeler, tarihler ve tutarlar temsilîdir; tutarlar KDV hariçtir. Düğünün, nikâhın ve balayının tarihi ayrıdır; “ne zaman evlendiniz?” diye sorana hangisini söylediğinizi belirtmeniz gerekir.
-
+3 ay da doğrudur, çünkü 3 rapor 3 ayrı olayı anlatır. Karışıklık, hepsi “mayıs hakedişi” diye anıldığında başlar. Aşağıdaki sözleşmeler, tarihler ve tutarlar temsilîdir; tutarlar KDV hariçtir.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Maaşınız ayın yirmisinde yatacakken kira ayın beşinde ödenecekse ay sonunda artıda olmanız o on beş günü finanse etmez. Şantiyede de hakedişin onay tarihi ile paranın hesaba geçtiği tarih farklı olabilir.</p>
+<p>Maaşınız ayın 20’sinde yatıyor, kiranız ise ayın 5’inde ödeniyorsa ay sonunda hesabınız artıda olsa bile ayın 5’inde o parayı bir yerden bulmanız gerekir. Şantiyede de hakedişin onaylandığı gün ile paranın hesaba geçtiği gün arasını birinin karşılaması gerekir.</p>
 </aside>
 
 ## Tek satırda 6 tarih

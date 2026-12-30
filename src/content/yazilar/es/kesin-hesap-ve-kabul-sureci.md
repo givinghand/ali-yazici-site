@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [liquidación final, recepción provisional, recepción definitiva, garantía, oficina técnica]
 ---
 
-Puede que un subcontratista haya terminado la reparación. Si el equipo de inspección aún no la ha visto, deje el registro en «Corregido, pendiente de visto bueno». Añada al expediente el nombre de quien verificó, la fecha de la inspección y las fotos. Cuando se va el fontanero, abre usted mismo el grifo. El asunto se cierra cuando ve que ya no gotea.
+Puede que un subcontratista haya terminado la reparación. Si el equipo de inspección aún no la ha visto, deje el registro en «Corregido, pendiente de visto bueno». Añada al expediente el nombre de quien verificó, la fecha de la inspección y las fotos.
 
 Terminada la obra, el equipo de obra verifica las reparaciones mientras el equipo comercial prepara la liquidación final.
 
@@ -43,7 +43,7 @@ Un punto se cierra al anotar **el nombre de quien verifica y la fecha de la insp
 
 ## 3. Mediciones finales
 
-La liquidación se apoya en las **mediciones finales** de todo lo ejecutado. Si las hojas de medición se llevaron con regularidad, las finales son en gran parte su suma. Si no, quizá haya que abrir trabajos ocultos para medirlos. Cómo revisar las hojas cada periodo se explica en las [comprobaciones de la certificación](/es/posts/progress-payment-7-common-mistakes). Es la diferencia entre guardar los recibos en una caja todo el año y rebuscar en los bolsillos al hacer la renta.
+La liquidación se apoya en las **mediciones finales** de todo lo ejecutado. Si las hojas de medición se llevaron con regularidad, las finales son en gran parte su suma. Si no, quizá haya que abrir trabajos ocultos para medirlos. Cómo revisar las hojas cada periodo se explica en las [comprobaciones de la certificación](/es/posts/progress-payment-7-common-mistakes).
 
 ## 4. El expediente de liquidación
 

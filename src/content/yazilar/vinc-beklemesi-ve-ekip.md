@@ -12,9 +12,8 @@ Günlük raporda 120 dakika bekleme var. Ekibin bir kısmı o sırada başka aks
 
 Bu yazı için kurulan örnekteki saatler, ekip büyüklüğü ve iş programı temsilîdir. Belirli bir projeye ait kayıt kullanılmadı.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Servis aracı yolda kalınca sekiz kişiden üçü otobüse biner, beşi bekler. “Servis bir saat yattı” demek sekiz kişinin de bir saat kaybettiğini göstermez.</p>
+<p>Servis yolda kalınca 8 kişiden 3’ü otobüsle işe gider, 5’i bekler; “herkes bir saat kaybetti” demek doğru olmaz. Vinç beklemesinde de başka işe geçenleri ayrı saymak gerekir.</p>
 </aside>
 
 ## Saat 10.00’da iş durdu

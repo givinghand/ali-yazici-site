@@ -10,7 +10,7 @@ tags: [BIM, 5D, medición, coste, construcción digital]
 
 BIM (Building Information Modelling) reúne un modelo en 3 dimensiones con datos de cantidad, material y ubicación. Al vincular el programa se obtiene **4D**; al vincular el coste, **5D**.
 
-Antes de certificar con cantidades del modelo, revise las reglas de medición del contrato. Donde una viga se une a una losa, el mismo hormigón puede medirse 2 veces. Elija primero una planta y compare el volumen del modelo con el plano. Cuando sepa explicar la diferencia, aplique el cálculo a las demás. Piense en el invitado de boda que está en la lista de la novia y en la del novio: viene una persona y ha pagado 2 cubiertos.
+Antes de certificar con cantidades del modelo, revise las reglas de medición del contrato. Donde una viga se une a una losa, el mismo hormigón puede medirse 2 veces. Elija primero una planta y compare el volumen del modelo con el plano. Cuando sepa explicar la diferencia, aplique el cálculo a las demás.
 
 <aside class="anlati" aria-label="Ejemplo breve">
 <p>La receta pide un kilo de tomate; en el mercado usted cuenta también lo golpeado y lo que se limpia. El hormigón del modelo es como la receta; lo que se pide y se certifica lo fija la medición en obra.</p>
@@ -28,7 +28,7 @@ Antes de certificar con cantidades del modelo, revise las reglas de medición de
 2. **El nivel de detalle puede no bastar.** El modelo de proyecto quizá no tenga armaduras, anclajes ni detalles pequeños. Decida al principio qué partida se mide en el modelo y cuál de forma tradicional.
 3. **Los errores de modelado pasan a las cantidades.** Elementos solapados, materiales mal asignados o muros modelados 2 veces cambian el total. La detección de colisiones también forma parte del control de cantidades.
 
-El modelo es un becario obediente que nunca pregunta. Si dibuja algo mal, lo medirá con la misma seriedad.
+Si dibuja algo mal, lo medirá con la misma seriedad.
 
 ## Una losa, 2 revisiones
 

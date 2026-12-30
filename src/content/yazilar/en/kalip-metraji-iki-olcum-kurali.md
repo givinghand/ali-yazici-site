@@ -10,10 +10,10 @@ tags: [take-off, formwork, openings, reveals, measurement-rule, progress-payment
 
 2 crews measured the same wall. One deducted the door opening. The other left it in and listed the reveals separately.
 
-Before you get the tape out again, read the measurement clause in the contract. Both crews may have taken the same dimensions and applied different rules. The wall and the 2 rules below are illustrative; on your own job, follow the unit price description or the contract. Ask how big a flat is and the agent quotes gross while you quote net. Both of you are right, and it takes a while to realise you mean the same flat.
+Before you get the tape out again, read the measurement clause in the contract. Both crews may have taken the same dimensions and applied different rules. The wall and the 2 rules below are illustrative; on your own job, follow the unit price description or the contract.
 
 <aside class="anlati" aria-label="Short example">
-<p>Buying a tablecloth you measure the tabletop; the varnisher may count the edges as part of the job too. Both calculate an area, but the scope differs.</p>
+<p>Asked how big your home is, the estate agent may quote the gross area and you the net; you are both right, but you aren't measuring the same thing. In formwork too, two crews can measure the same wall and arrive at different quantities under different rules.</p>
 </aside>
 
 ## One drawing
@@ -77,7 +77,7 @@ Before measuring, find these 4 answers in the contract and write them at the top
 3. Are return faces such as reveals, upstands and edges measured separately?
 4. Does the same rule apply in the main contract and in the subcontract?
 
-The fourth question is the expensive one. If the client pays you for 27.22 m² and you pay the subcontractor for 30.00 m², the difference comes out of your pocket on every floor. Buy tangerines by the kilo and sell them by the piece, and you cannot claim a profit without looking at their size.
+The fourth question is the expensive one. If the client pays you for 27.22 m² and you pay the subcontractor for 30.00 m², the difference comes out of your pocket on every floor.
 
 ## Entering it in the template
 

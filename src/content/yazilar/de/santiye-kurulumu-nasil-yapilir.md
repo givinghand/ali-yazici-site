@@ -12,7 +12,7 @@ Die Baustelle ist die Werkstatt, in der gebaut wird. Ein Koch, dessen Kühlschra
 Eine gute Einrichtung verlangt in der ersten Woche 1 Tag mehr Nachdenken und spart danach 12 Monate lang täglich Zeit.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Im neuen Laden hängt das Schild und die Regale sind voll; ohne Strom gibt es trotzdem keinen Verkauf. Auch auf der Baustelle reicht das Aufstellen der Container nicht.</p>
+<p>Selbst mit Schild und vollen Regalen können Sie im neuen Laden niemanden bedienen, solange der Strom nicht angeschlossen ist. Auch auf der Baustelle reicht es zum Arbeitsbeginn nicht, den Container aufzustellen.</p>
 </aside>
 
 ## Zuerst die Straße
@@ -54,7 +54,7 @@ Beim Wasser gilt dasselbe. Nachbehandlung, Mörtel und Reinigen fallen in diesel
 
 ## Kontrolle ab Tag 1
 
-Werkzeug verschwindet schon im ersten Monat, weil niemand notiert, wer es nimmt. Geben Sie jedem Gerät eine Nummer und schreiben Sie Ausgabe und Rückgabe mit Uhrzeit auf. Ein Buch verlässt die Bibliothek nicht ohne Eintrag, ein Bohrhammer sollte es auch nicht. Für Material hilft das System unter [Bestandskontrolle auf der Baustelle](/de/posts/construction-site-inventory-tracking).
+Werkzeug verschwindet schon im ersten Monat, weil niemand notiert, wer es nimmt. Geben Sie jedem Gerät eine Nummer und schreiben Sie Ausgabe und Rückgabe mit Uhrzeit auf. Auch der Bohrhammer soll nicht ohne Eintrag hinausgehen. Für Material hilft das System unter [Bestandskontrolle auf der Baustelle](/de/posts/construction-site-inventory-tracking).
 
 Am ersten Tag beginnen 4 weitere Aufzeichnungen: Bautagebuch, Planliste, Lieferscheinordner und Fotoarchiv. Fotografieren Sie vor dem Aushub auch den Zustand der Nachbargebäude.
 

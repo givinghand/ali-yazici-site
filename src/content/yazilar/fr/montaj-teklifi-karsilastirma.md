@@ -13,7 +13,7 @@ tags: [devis, montage, sous-traitant, charpente métallique, comparaison des off
 Le prix à la tonne est un chiffre court, on le lit donc en premier. Pourtant l’écart vient souvent de ce que le prix comprend, pas de l’équipe. Les 2 devis et tous les montants ci-dessous sont des exemples.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Deux déménageurs semblent porter les mêmes cartons ; l’un inclut l’escalier et l’emballage, l’autre demande un supplément à la porte.</p>
+<p>Un déménageur inclut l’emballage et la descente par l’escalier, un autre les facture sur le pas de la porte ; le moins cher en apparence peut coûter plus au final. Pour une offre de montage aussi, regardez d’abord ce qui est inclus.</p>
 </aside>
 
 ## 2 devis au premier regard
@@ -53,7 +53,7 @@ Le tonnage fait aussi partie du périmètre. Le paiement peut reposer sur 3 poid
 - **D’après la liste de fabrication :** avec platines, boulons et supplément pour soudures,
 - **Au pont-bascule :** pesé avec peinture, revêtement et emballage.
 
-Supposons que la pesée de la même structure donne 3 % de plus que le poids calculé. Si le devis A est payé au pont-bascule, il passe à 1 000 × 1,03 × 224 = 230 720 €, soit 6 720 € de plus. Son total à périmètre égal monte à 238 720 € et A devient 4 720 € **plus cher**. Une seule définition a inversé l’ordre une seconde fois. Chez le boucher, on demande si le poids est avec ou sans os. Pour l’acier, la question est la même.
+Supposons que la pesée de la même structure donne 3 % de plus que le poids calculé. Si le devis A est payé au pont-bascule, il passe à 1 000 × 1,03 × 224 = 230 720 €, soit 6 720 € de plus. Son total à périmètre égal monte à 238 720 € et A devient 4 720 € **plus cher**. Une seule définition a inversé l’ordre une seconde fois.
 
 En lançant la consultation, précisez donc la définition de la tonne en plus du tonnage.
 
@@ -67,7 +67,7 @@ Certaines conditions n’entrent pas dans le total mais changent quand même le 
 | Cadence de montage par jour | 14 t | 11 t | La grue et l’équipe derrière le chiffre |
 | Durée du montage | 72 jours ouvrés | 91 jours ouvrés | Date de fin et dates intermédiaires |
 
-A monte 1 000 tonnes en 72 jours ouvrés, B en 91. À 6 jours par semaine, les 12 semaines de grue du tableau couvrent A mais pas B. Avec une grue à 1 750 € par semaine, 19 jours ouvrés de plus ajoutent environ 5 500 €. Le garagiste au tarif horaire bas qui met 2 jours coûte plus cher que celui, plus cher, qui a fini à midi.
+A monte 1 000 tonnes en 72 jours ouvrés, B en 91. À 6 jours par semaine, les 12 semaines de grue du tableau couvrent A mais pas B. Avec une grue à 1 750 € par semaine, 19 jours ouvrés de plus ajoutent environ 5 500 €.
 
 ## Fixer la date des prix
 

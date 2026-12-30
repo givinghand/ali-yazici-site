@@ -19,7 +19,7 @@ Aynı binaya kaç palet sığar? Cevap 2 palet arasındaki birkaç santimetrede 
 
 <div data-gorsel="asrs-palet-sistem"></div>
 
-Makine alttaki raya oturur, üstte kılavuza tutunur. Koridorda yürürken kaldırma arabası da aynı anda yükselir. Bu yüzden süreyi yatay ve düşey hareketten uzun olanı belirler. Palet gözün önüne gelince çatal sağa ya da sola uzanır: makine koridorun **2 yanından** da palet alır ve bırakır. Asansörde yukarı çıkarken bir yandan da koridorda yürüyebildiğinizi düşünün; makinenin yaptığı tam olarak bu.
+Makine alttaki raya oturur, üstte kılavuza tutunur. Koridorda yürürken kaldırma arabası da aynı anda yükselir. Bu yüzden süreyi yatay ve düşey hareketten uzun olanı belirler. Palet gözün önüne gelince çatal sağa ya da sola uzanır: makine koridorun **2 yanından** da palet alır ve bırakır.
 
 Bu tipte raf bina içinde serbest durur. Çatıyı ve cepheyi ayrı bir çelik ya da betonarme yapı taşır. Raf binayı da taşıyorsa sistem [raf taşıyıcılı depo](/yazilar/asrs-raf-tasiyicili-depo) olur.
 

@@ -10,10 +10,10 @@ tags: [Abschlagsrechnung, Zahlungseingang, Cashflow, Vorauszahlung, Sicherheitse
 
 Die Leistung vom Mai wurde im Juni freigegeben. Wenn das Geld im Juli kommt, welchen Monat soll dann jeder Bericht zeigen?
 
-Alle 3 Monate stimmen, denn 3 Berichte beschreiben 3 verschiedene Ereignisse. Verwirrend wird es, wenn alle „die Mai-Zahlung“ heißen. Verträge, Termine und Beträge unten sind Beispiele, die Beträge verstehen sich ohne Mehrwertsteuer. Verlobung, Hochzeit und Flitterwochen haben jeweils ihr eigenes Datum. Fragt jemand „Wann war das?“, müssen Sie erst wissen, was gemeint ist.
+Alle 3 Monate stimmen, denn 3 Berichte beschreiben 3 verschiedene Ereignisse. Verwirrend wird es, wenn alle „die Mai-Zahlung“ heißen. Verträge, Termine und Beträge unten sind Beispiele, die Beträge verstehen sich ohne Mehrwertsteuer.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Kommt das Gehalt am 20., die Miete ist aber am 5. fällig, hilft ein Plus am Monatsende in diesen fünfzehn Tagen nicht. Auch auf der Baustelle liegen Freigabe und Geldeingang oft auseinander.</p>
+<p>Kommt Ihr Gehalt am 20. und ist die Miete am 5. fällig, müssen Sie das Geld am 5. auftreiben, auch wenn das Konto am Monatsende im Plus ist. Ebenso muss auf der Baustelle jemand die Tage zwischen Freigabe der Abrechnung und Geldeingang überbrücken.</p>
 </aside>
 
 ## 6 Termine in einer Zeile

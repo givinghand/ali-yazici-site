@@ -10,10 +10,10 @@ tags: [price-escalation, progress-payment, Yİ-ÜFE, TÜFE, public-tender]
 
 Price adjustment can be calculated in 2 ways: with the general index or with a weighted formula. In the TRY 10 million example the 2 results are **TRY 582,976.35** apart. For a Turkish public works contract, the applicable method depends on the tender and contract documents. To understand the difference, compare the index codes and the months.
 
-If an index from the wrong month or series is chosen, the formula is right and the result is still wrong. The [price adjustment calculator](/en/tools/price-escalation) loads the indices for the months you select; compare the codes with your tender documents. The idea behind it is simple: if a loaf cost 10 when you won the job and 15 when you did the work, the formula decides who pays the extra 5.
+If an index from the wrong month or series is chosen, the formula is right and the result is still wrong. The [price adjustment calculator](/en/tools/price-escalation) loads the indices for the months you select; compare the codes with your tender documents.
 
 <aside class="anlati" aria-label="Short example">
-<p>Comparing last month’s price with today’s, you look at the same product, the same amount and the right date. Price adjustment does not pick a random inflation rate either.</p>
+<p>Say a simit cost 10 liras the day you made the deal and 15 liras the day you do the work; who pays how much of the 5-lira difference should be agreed at the start. The price adjustment formula settles this with official indices instead of guesswork.</p>
 </aside>
 
 ## The formula
@@ -70,7 +70,11 @@ Suppose the tender took place in November 2025 and the work programme foresees T
 
 Pn is rounded to 6 decimals in the table, so a manual multiplication differs by a few lira; the tool uses the unrounded coefficient. Check in your tender documents how many decimals the official calculation uses.
 
-The weighted column uses example weights: a = 0.30, b1 = 0.20, b2 = 0.20, b3 (diesel) = 0, b4 = 0.10, b5 = 0.05, b6 = 0.05, c = 0.10. The difference of TRY 582,976.35 arises because the basket formed by these weights rose faster than the general index; other weights can reverse the result. Read the applicable method from the contract, not from the size of the result. The general index is the average kitchen in the country; the weighted formula is yours. If you cook a lot of meat, a rise in meat prices hits you well before it hits the average.
+The weighted column uses example weights: a = 0.30, b1 = 0.20, b2 = 0.20, b3 (diesel) = 0, b4 = 0.10, b5 = 0.05, b6 = 0.05, c = 0.10. The difference of TRY 582,976.35 arises because the basket formed by these weights rose faster than the general index; other weights can reverse the result. Read the applicable method from the contract, not from the size of the result.
+
+<aside class="anlati" aria-label="Short example">
+<p>Even if general inflation looks low, a rise in meat prices hits your budget harder if meat is what you cook most at home. If steel dominates your job, the weighted formula will likewise give a result different from the general index.</p>
+</aside>
 
 Calculate the adjustment for each month and track the running total; the same line goes into the cash flow plan.
 

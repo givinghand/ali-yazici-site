@@ -10,7 +10,7 @@ tags: [impermeabilización, drenaje, sótano, cimentación, membrana]
 El agua tiene paciencia. Espera años alrededor del edificio y encuentra el único hueco que dejó. La humedad del sótano casi nunca es culpa del material, sino de un sitio olvidado donde se juntan 2 materiales.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Cuando llueve pone un trapo bajo la ventana; mientras no encuentre por dónde entra el agua, seguirá cambiando trapos. Tapar solo la humedad visible del sótano alivia igual de poco.</p>
+<p>Si la ventana gotea cuando llueve, poner un trapo dentro solo salva el día; hay que encontrar por dónde entra el agua desde fuera y taparlo. En un sótano, tapar la humedad solo por dentro también es provisional.</p>
 </aside>
 
 ## ¿Por dónde entra?
@@ -27,7 +27,7 @@ La forma de la mancha dice la causa. Los puntos regulares son tirantes; una lín
 
 ## Impermeabilizar y drenar
 
-Estos 2 trabajos se confunden mucho. La impermeabilización es el chubasquero y el drenaje es el alero bajo el que se refugia. Bajo una lluvia larga, solo con el chubasquero acaba mojado.
+Estos 2 trabajos se confunden mucho. La impermeabilización impide que el agua entre y el drenaje la evacua antes de que presione sobre la impermeabilización.
 
 El **drenaje** recoge el agua de la cimentación con un tubo perforado y la aleja; así no empuja el muro. La **impermeabilización** frena la humedad y el agua que queden. Si el nivel freático está por encima, el drenaje solo no basta; hace falta un revestimiento continuo pensado para agua a presión.
 

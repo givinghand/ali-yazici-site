@@ -12,14 +12,17 @@ Pompa sahaya geldiğinde tesisat geçişlerinden biri hâlâ açıksa döküm ka
 
 Beton döküldükten sonra fark edilen bir uygunsuzluğun nasıl giderileceğine yetkili teknik ekip karar verir; aşağıdaki sıra, o karara gerek kalmadan eksikleri görmek içindir. Beton affetmez ve beklemez. Döküldükten sonra “bir dakika, şurayı düzeltelim” diyebileceğiniz bir tuşu yoktur.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Fırına kek koymadan önce yumurta, un ve kalıbı tezgâhta hazırlarsınız; fırın ısındıktan sonra eksik yumurta aramak telaşa dönüşür.</p>
+<p>Kek yapmadan önce yumurtayı, unu ve kalıbı tezgâha dizersiniz; fırın ısındıktan sonra yumurtanın bittiğini fark etmek istemezsiniz. Döküm günü de pompa, vibratör ve ekip, ilk transmikser gelmeden hazır olmalıdır.</p>
 </aside>
 
 ## Neden bir liste?
 
-Döküm günü pompa gelmiş, mikserler yola çıkmıştır; bir madde kolayca atlanır. Yazılı liste, kontrolü kimin yaptığından bağımsız olarak aynı sırayla yürütür ve döküm onayına dayanak olur. Pilotlar da kalkışı ezbere bilir, yine de her seferinde listeyi okur. Mesele bilgi değil, telaştır.
+Döküm günü pompa gelmiş, mikserler yola çıkmıştır; bir madde kolayca atlanır. Yazılı liste, kontrolü kimin yaptığından bağımsız olarak aynı sırayla yürütür ve döküm onayına dayanak olur.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Pilotlar kalkış adımlarını ezbere bilir, yine de her uçuştan önce listeyi tek tek okur; çünkü hata çoğunlukla bilgisizlikten değil, telaşta bir adımı atlamaktan çıkar. Döküm öncesi kontrol listesi de aynı işi görür.</p>
+</aside>
 
 <div data-gorsel="kontrol-ac"></div>
 
@@ -47,7 +50,7 @@ Döküm günü pompa gelmiş, mikserler yola çıkmıştır; bir madde kolayca a
 - Yeterli sıklıkta yerleştirilmiş mi, özellikle döşeme alt donatısında?
 - Üst donatı sehpalarla doğru yükseklikte tutuluyor mu?
 
-Paspayı donatının montudur. İnce kalırsa demir üşümez ama paslanır, pas da betonu içeriden çatlatır.
+Paspayı ince kalırsa demir paslanır, pas da betonu içeriden çatlatır.
 
 ## 4. Gömülü elemanlar
 

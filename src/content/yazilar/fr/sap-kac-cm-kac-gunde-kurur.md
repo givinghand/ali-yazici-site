@@ -7,10 +7,10 @@ date: 2026-12-28
 tags: [chape, ciment, parquet, plancher-chauffant, cure]
 ---
 
-« On marche dessus, donc c’est sec. » La moitié des parquets soulevés commence par cette phrase. Durcir est une chose, rendre son eau en est une autre. Le linge aussi paraît sec au toucher, puis sent le moisi une fois rangé dans l’armoire.
+« On marche dessus, donc c’est sec. » La moitié des parquets soulevés commence par cette phrase. Durcir est une chose, rendre son eau en est une autre.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Vous savez que les coutures épaisses restent humides quand le linge semble sec. Une chape claire en surface peut aussi être encore trop humide pour un parquet.</p>
+<p>Le linge peut sembler sec au toucher et sentir l’humidité une fois rangé, parce que les coutures épaisses restent mouillées à l’intérieur. De même, une chape claire en surface peut rester trop humide pour le parquet.</p>
 </aside>
 
 ## Combien de cm ?
@@ -49,7 +49,7 @@ Plus de ciment n’améliore pas la chape, cela augmente retrait et fissures. Le
 
 ![Chape tirée à la règle, avec l’isolant dessous](/sozluk/fr/sap.svg)
 
-En salle de bains et au balcon, la pente de 1–2 % vers le siphon se fait dans la chape. La chercher au carrelage, c’est redresser une table bancale avec la nappe.
+En salle de bains et au balcon, la pente de 1–2 % vers le siphon se fait dans la chape.
 
 ## Combien de jours ?
 

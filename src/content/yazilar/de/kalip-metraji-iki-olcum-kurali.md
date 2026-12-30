@@ -10,10 +10,10 @@ tags: [Aufmaß, Schalung, Öffnungen, Leibungen, Aufmaßregel, Abschlagsrechnung
 
 2 Trupps haben dieselbe Wand gemessen. Einer zog die Türöffnung ab. Der andere ließ sie stehen und führte die Leibungen gesondert auf.
 
-Lesen Sie die Aufmaßklausel im Vertrag, bevor Sie das Maßband noch einmal holen. Vielleicht haben beide Trupps dieselben Maße genommen und verschiedene Regeln angewandt. Die Wand und die 2 Regeln unten sind Beispiele; auf Ihrer Baustelle gilt die Leistungsbeschreibung oder der Vertrag. Fragt man nach der Wohnungsgröße, nennt der Makler brutto und Sie netto. Beide haben recht, und es dauert, bis klar ist, dass es dieselbe Wohnung ist.
+Lesen Sie die Aufmaßklausel im Vertrag, bevor Sie das Maßband noch einmal holen. Vielleicht haben beide Trupps dieselben Maße genommen und verschiedene Regeln angewandt. Die Wand und die 2 Regeln unten sind Beispiele; auf Ihrer Baustelle gilt die Leistungsbeschreibung oder der Vertrag.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Für eine Tischdecke messen Sie die Platte; wer lackiert, zählt vielleicht auch die Kanten mit. Beide rechnen Flächen, doch der Umfang ist verschieden.</p>
+<p>Nach der Größe Ihrer Wohnung gefragt, nennt der Makler vielleicht die Brutto- und Sie die Nettofläche; beide haben recht, messen aber nicht dasselbe. Auch bei der Schalung können zwei Kolonnen dieselbe Wand messen und nach verschiedenen Regeln auf verschiedene Mengen kommen.</p>
 </aside>
 
 ## Eine Zeichnung
@@ -77,7 +77,7 @@ Suchen Sie vor dem Messen diese 4 Antworten im Vertrag und schreiben Sie sie obe
 3. Werden Nebenflächen wie Leibungen, Aufkantungen und Ränder gesondert gemessen?
 4. Gilt im Hauptvertrag und im Nachunternehmervertrag dieselbe Regel?
 
-Die vierte Frage ist die teure. Zahlt Ihnen der Auftraggeber 27,22 m² und Sie dem Nachunternehmer 30,00 m², tragen Sie den Unterschied in jedem Geschoss selbst. Wer Mandarinen kiloweise kauft und stückweise verkauft, kann ohne Blick auf ihre Größe nicht sagen, ob er verdient.
+Die vierte Frage ist die teure. Zahlt Ihnen der Auftraggeber 27,22 m² und Sie dem Nachunternehmer 30,00 m², tragen Sie den Unterschied in jedem Geschoss selbst.
 
 ## Eintrag in die Vorlage
 

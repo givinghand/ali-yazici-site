@@ -8,15 +8,15 @@ updated: 2026-12-26
 tags: [Fertigstellungswert, EVM, Kostenkontrolle, Terminplanung, Berichtswesen]
 ---
 
-Sie kochen einen großen Topf Eintopf, 60 % des Einkaufsgelds sind weg. Die Zwiebeln sind geschnitten, der Topf ist noch leer. Viel Geld ausgegeben heißt nicht viel gekocht.
+60 % des Geldes auszugeben heißt nicht, 60 % der Arbeit erledigt zu haben.
 
 Dass 60 % des Budgets ausgegeben sind, sagt wenig darüber, wie viel fertig ist. Ermitteln Sie zuerst den Budgetwert der erledigten Arbeit. Verglichen mit den Istkosten zum selben Stichtag ergibt er die Kostenleistung, verglichen mit dem Planwert den Fortschritt gegenüber dem Terminplan.
 
-Das ist die **Fertigstellungswertmethode** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
-
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Die Hälfte eines Buches bezahlt zu haben heißt nicht, die Hälfte gelesen zu haben. Auch das halbe Budget auszugeben heißt nicht, dass die halbe Arbeit fertig ist.</p>
+<p>Wenn Sie 60 % Ihres Kochbudgets ausgegeben und die Zwiebel geschnitten haben, der Topf aber noch leer ist, ist das Essen nicht zu 60 % gekocht. Auch im Projekt ist ausgegebenes Geld kein Maß für erledigte Arbeit.</p>
 </aside>
+
+Das ist die **Fertigstellungswertmethode** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
 ## 3 Grundgrößen
 
@@ -59,7 +59,7 @@ Die 3 Werte und 2 Kennzahlen des Monats 1 mit vollem Namen:
 
 **Monat 1:** CPI = 450.000 ÷ 480.000 = 0,9375. Jede ausgegebene 1 TL brachte 0,94 TL Leistung. SPI = 450.000 ÷ 500.000 = 0,90; die Arbeit liegt 10 % hinter dem Plan. Bleibt die Kostenleistung so, ergibt sich EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
 
-**Monat 5:** Die Prognose liegt **1.078.431 TL** oder 10,8 % über dem Budget. Im Monat 1 waren es 666.667 TL; ab Monat 2 pendelte sich der CPI um 0,90 ein. Die Abweichung blieb nicht auf Monat 1 beschränkt, sie hielt sich 4 Monate auf demselben Niveau. Um die restlichen 4.900.000 TL Arbeit im Budget zu schaffen, müsste der CPI ab jetzt 4.900.000 ÷ 4.350.000 = 1,13 betragen. Bisher liegt er bei 0,90; schreiben Sie also Position für Position auf, was sich ändern soll. Können Sie das nicht, sprechen Sie noch diesen Monat über eine Budgetanpassung. Das ist der Unterschied zwischen einer schlechten Woche und einer Gewohnheit von 4 Monaten. Das eine holt man auf, für das andere muss man die Ernährung umstellen.
+**Monat 5:** Die Prognose liegt **1.078.431 TL** oder 10,8 % über dem Budget. Im Monat 1 waren es 666.667 TL; ab Monat 2 pendelte sich der CPI um 0,90 ein. Die Abweichung blieb nicht auf Monat 1 beschränkt, sie hielt sich 4 Monate auf demselben Niveau. Um die restlichen 4.900.000 TL Arbeit im Budget zu schaffen, müsste der CPI ab jetzt 4.900.000 ÷ 4.350.000 = 1,13 betragen. Bisher liegt er bei 0,90; schreiben Sie also Position für Position auf, was sich ändern soll. Können Sie das nicht, sprechen Sie noch diesen Monat über eine Budgetanpassung.
 
 ## In der Praxis
 
@@ -70,7 +70,7 @@ Die 3 Werte und 2 Kennzahlen des Monats 1 mit vollem Namen:
 
 ## Was EVM nicht sagt
 
-EVM zeigt, dass ein Problem besteht und wie groß es ist, aber nicht **warum**. Ist der CPI niedrig: Sank die Leistung, stieg der Verschnitt, wurden Einheitspreise teurer? Die Antwort liefert die Analyse der einzelnen Positionen. 39 °C Fieber sagen Ihnen, dass Sie krank sind, aber nicht warum. Das Thermometer hat seine Arbeit getan, der Rest ist Sache des Arztes.
+EVM zeigt, dass ein Problem besteht und wie groß es ist, aber nicht **warum**. Ist der CPI niedrig: Sank die Leistung, stieg der Verschnitt, wurden Einheitspreise teurer? Die Antwort liefert die Analyse der einzelnen Positionen.
 
 ## Checkliste zum Einrichten
 

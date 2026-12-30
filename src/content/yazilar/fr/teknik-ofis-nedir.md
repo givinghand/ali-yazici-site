@@ -52,7 +52,7 @@ Prévoir l’ordre et les dates des travaux et suivre les retards. Les bases dan
 Comparer l’argent dépensé au travail fait, prévoir la trésorerie et rendre compte chaque mois. Les outils : [trésorerie et courbe en S](/fr/posts/cash-flow-and-s-curve) et [analyse de la valeur acquise](/fr/posts/earned-value-analysis-evm).
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Si une alerte le 15 signale que les courses ont déjà augmenté, vous freinez sans attendre la fin du mois. Le suivi des coûts montre de même les écarts avant la fin des travaux.</p>
+<p>Si le 15 l’application bancaire montre des courses déjà en hausse, vous réduisez sans attendre la fin du mois. Le suivi des coûts du bureau technique sert de même à repérer un écart avant la fin des travaux.</p>
 </aside>
 
 ### 7. Contrôle documentaire

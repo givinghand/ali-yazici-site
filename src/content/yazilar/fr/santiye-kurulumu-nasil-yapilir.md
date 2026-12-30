@@ -12,7 +12,7 @@ Le chantier est l’atelier où se fait l’ouvrage. Un cuisinier dont le réfri
 Une bonne installation demande 1 jour de réflexion de plus la première semaine et rend du temps chaque jour pendant les 12 mois suivants.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Une boutique a son enseigne et ses rayons remplis ; sans électricité, pas de premier client. Sur chantier, poser les baraques ne suffit pas non plus.</p>
+<p>Même enseigne posée et rayons remplis, vous ne servez aucun client dans une boutique neuve sans électricité. Sur un chantier aussi, poser le bungalow ne suffit pas pour démarrer.</p>
 </aside>
 
 ## D’abord la piste
@@ -54,7 +54,7 @@ Pour l’eau, même logique. Cure, mortier et lavage tombent à la même heure 
 
 ## Suivre dès le jour 1
 
-Les outils disparaissent dès le premier mois parce que personne n’écrit qui les prend. Numérotez-les et notez l’heure de sortie et de retour. Un livre ne quitte pas la bibliothèque sans être inscrit ; un perforateur non plus. Pour les matériaux, voyez le système de [suivi du stock de chantier](/fr/posts/construction-site-inventory-tracking).
+Les outils disparaissent dès le premier mois parce que personne n’écrit qui les prend. Numérotez-les et notez l’heure de sortie et de retour. Le perforateur non plus ne sort pas sans être noté. Pour les matériaux, voyez le système de [suivi du stock de chantier](/fr/posts/construction-site-inventory-tracking).
 
 Il y a 4 autres registres à ouvrir le premier jour : journal, liste des plans, classeur des bons de livraison et archives photo. Photographiez aussi l’état des bâtiments voisins avant la fouille.
 

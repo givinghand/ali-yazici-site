@@ -13,7 +13,7 @@ Take a job that will spend TRY 9,350,000 in total. If payments are collected 1 m
 Map each activity to its payment date, then compare cash outflows with expected receipts. The result is the **cash flow table**, and its cumulative chart is the **S-curve**. A job that is profitable on paper can still stop for lack of cash.
 
 <aside class="anlati" aria-label="Short example">
-<p>Rent is due on the 1st and the card on the 10th; your salary arrives on the 20th. Even if the month’s income is ample, you need cash for the first nineteen days.</p>
+<p>You have rent on the 1st and a credit card payment on the 10th, while your salary arrives on the 20th. Even if your income exceeds your spending over the month, you need money in your pocket for the first 19 days.</p>
 </aside>
 
 ## 1. Load the programme with cost
@@ -23,10 +23,6 @@ Each activity is assigned its amount from the budget. How spending is distribute
 ## 2. Why an "S"?
 
 At the start of a project, spending rises slowly because of preparation and mobilisation; in the middle it speeds up as work runs in parallel; at the end it slows again with finishes and handover. The chart of cumulative spend against time is therefore "S"-shaped. An unexpected shape of the curve (for example, very steep at the start) can point to a problem in the programme or in the budget distribution.
-
-<aside class="anlati" aria-label="Short example">
-<p>Moving house, you pack boxes on day one; in the middle days the lorry, porters and costs pile up; on the last day only a few shelves remain. Add up the spending and plot it, and that is where the S shape comes from.</p>
-</aside>
 
 ## 3. When is it received?
 

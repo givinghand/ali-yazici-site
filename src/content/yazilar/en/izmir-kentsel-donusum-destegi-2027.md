@@ -6,6 +6,7 @@ answer: "Under the decision of 26 December 2026, Izmir offers a grant of up to T
 date: 2026-12-30T19:20:00+03:00
 tags: ["kentsel-dönüşüm", "gündem", "maliyet"]
 ---
+
 The urban renewal support specific to Izmir appeared in the Official Gazette of 26 December 2026. Besides the amounts, it is worth asking how much of a flat’s construction cost they cover.
 
 ## Support amounts
@@ -22,6 +23,10 @@ The grant is not repaid and applies to the first unit only. Moving support is pa
 ## Flat comparison
 
 Take a flat of 120 m² gross. At the official 2026 unit cost (III.B, TL 21,050/m²) it is TL 2,526,000. A TL 875,000 grant is 34.6% of that; grant and loan together are 69.3%. The official unit cost is not a market price, so the real construction price may differ. Agree who pays the rest, and from what money, before signing.
+
+<aside class="anlati" aria-label="Short example">
+<p>When renovating your home you add up the support you will receive and subtract it from the builder's price; what is left is the money you have to find. Here too, don't decide before comparing the grant and the loan with the flat's construction cost.</p>
+</aside>
 
 ## Conditions
 

@@ -10,7 +10,7 @@ tags: [BIM, 5D, quantity-takeoff, cost, digital-construction]
 
 BIM (Building Information Modelling) keeps a 3-dimensional model together with quantity, material and location data. Linking the programme gives **4D**; linking cost gives **5D**.
 
-Before using model quantities for payment, check the measurement rules in the contract. The same concrete can be measured twice where a beam meets a slab. Pick one floor first and compare the model volume with the drawing. Once you can explain the difference, apply the calculation to the other floors. Think of the wedding guest who is on both the bride’s list and the groom’s: one person turns up, and you have paid for 2 plates.
+Before using model quantities for payment, check the measurement rules in the contract. The same concrete can be measured twice where a beam meets a slab. Pick one floor first and compare the model volume with the drawing. Once you can explain the difference, apply the calculation to the other floors.
 
 <aside class="anlati" aria-label="Short example">
 <p>The recipe says one kilo of tomatoes; at the market you also allow for the bruised and trimmed bits. The concrete volume in the model is like the recipe; order and payment quantities are settled by site measurement.</p>
@@ -28,7 +28,7 @@ Before using model quantities for payment, check the measurement rules in the co
 2. **The level of development may be insufficient.** The design model may not contain reinforcement, anchors or small details. Which item will be measured from the model and which by the traditional method should be decided at the start.
 3. **Modelling errors pass into the quantities.** Overlapping elements, wrong material assignments or walls modelled twice change the total quantity. Clash detection is also part of the quantity check.
 
-A model is a trainee who does exactly what you say and never asks questions. Draw something wrong and it measures that just as seriously.
+Draw something wrong and it measures that just as seriously.
 
 ## One slab, 2 revisions
 

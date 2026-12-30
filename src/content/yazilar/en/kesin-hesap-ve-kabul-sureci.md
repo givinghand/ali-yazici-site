@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [final-account, provisional-acceptance, final-acceptance, bond, technical-office]
 ---
 
-A subcontractor may have finished the repair. If the inspection team has not checked it yet, keep the entry at "Fixed, awaiting sign-off". Add the name of the person who verified it, the inspection date and any photo to the acceptance file. After the plumber leaves, you turn the tap on yourself. The job is closed the moment you see it no longer drips.
+A subcontractor may have finished the repair. If the inspection team has not checked it yet, keep the entry at "Fixed, awaiting sign-off". Add the name of the person who verified it, the inspection date and any photo to the acceptance file.
 
 Once construction is complete, the site team verifies repairs while the commercial team prepares the final account.
 
@@ -43,7 +43,7 @@ An item closes when **the verifier's name and the inspection date** are entered.
 
 ## 3. Final quantities
 
-The final account rests on the **final quantities** of all work done. If measurement sheets were prepared regularly during the job, the final quantities are largely their sum. If not, covered work may have to be opened up to be measured. How to check the sheets every period is in the [payment application checks](/en/posts/progress-payment-7-common-mistakes). It is the difference between keeping receipts in a box all year and searching your coat pockets at tax time.
+The final account rests on the **final quantities** of all work done. If measurement sheets were prepared regularly during the job, the final quantities are largely their sum. If not, covered work may have to be opened up to be measured. How to check the sheets every period is in the [payment application checks](/en/posts/progress-payment-7-common-mistakes).
 
 ## 4. The final account file
 

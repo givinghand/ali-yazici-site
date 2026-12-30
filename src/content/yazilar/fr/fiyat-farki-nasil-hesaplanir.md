@@ -10,10 +10,10 @@ tags: [révision de prix, situation de travaux, Yİ-ÜFE, TÜFE, marché public]
 
 La révision des prix peut se calculer de 2 façons : avec l’indice général ou avec une formule pondérée. Dans l’exemple de 10 millions de TL, les 2 résultats s’écartent de **582 976,35 TL**. Pour un marché public de travaux turc, la méthode dépend du dossier d’appel d’offres et du contrat. Pour comprendre l’écart, comparez les codes d’indices et les mois.
 
-Si l’on choisit un indice du mauvais mois ou de la mauvaise série, la formule est juste et le résultat reste faux. Le [calculateur de révision](/fr/tools/price-escalation) charge les indices des mois choisis ; comparez les codes avec votre dossier. L’idée est simple : si le pain valait 10 le jour où vous avez obtenu le marché et 15 le jour des travaux, la formule dit qui paie les 5 de différence.
+Si l’on choisit un indice du mauvais mois ou de la mauvaise série, la formule est juste et le résultat reste faux. Le [calculateur de révision](/fr/tools/price-escalation) charge les indices des mois choisis ; comparez les codes avec votre dossier.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Pour comparer le prix du mois dernier avec celui d’aujourd’hui, vous prenez le même produit, la même quantité, la bonne date. La révision de prix ne choisit pas non plus un taux d’inflation au hasard.</p>
+<p>Supposons qu’un simit coûte 10 livres le jour de l’accord et 15 le jour des travaux : la répartition de ces 5 livres doit être décidée au départ. La formule de révision le règle avec des indices officiels plutôt qu’au jugé.</p>
 </aside>
 
 ## La formule
@@ -70,7 +70,11 @@ Supposons un appel d’offres en novembre 2025 et un planning qui prévoit 10 
 
 Pn est arrondi à 6 décimales dans le tableau, donc un calcul à la main diffère de quelques lires ; l’outil utilise le coefficient non arrondi. Vérifiez dans votre dossier combien de décimales prend le calcul officiel.
 
-La colonne pondérée utilise des poids d’exemple : a = 0,30, b1 = 0,20, b2 = 0,20, b3 (gazole) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. L’écart de 582 976,35 TL vient du panier formé par ces poids, qui a monté plus vite que l’indice général ; d’autres poids peuvent inverser le résultat. Lisez la méthode dans le contrat, pas dans la taille du résultat. L’indice général est la cuisine moyenne du pays, la formule pondérée est la vôtre. Si vous cuisinez beaucoup de viande, sa hausse vous touche bien avant la moyenne.
+La colonne pondérée utilise des poids d’exemple : a = 0,30, b1 = 0,20, b2 = 0,20, b3 (gazole) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. L’écart de 582 976,35 TL vient du panier formé par ces poids, qui a monté plus vite que l’indice général ; d’autres poids peuvent inverser le résultat. Lisez la méthode dans le contrat, pas dans la taille du résultat.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Même si l’inflation générale paraît faible, la hausse de la viande pèse davantage si c’est ce que vous cuisinez le plus. Si l’acier domine votre marché, la formule pondérée donne de même un résultat différent de l’indice général.</p>
+</aside>
 
 Calculez la révision chaque mois et suivez le cumul ; la même ligne entre dans le plan de trésorerie.
 

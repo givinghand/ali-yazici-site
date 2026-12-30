@@ -7,10 +7,10 @@ date: 2026-12-28
 tags: [roof, roof-pitch, roof-tiles, quantity-takeoff, osb]
 ---
 
-A roof is the umbrella of a building. Tilt an umbrella a little and water runs off to the side; hold it too flat and it collects, too upright and the wind takes it. Roof pitch looks for the same balance.
+Roof pitch strikes a balance between shedding water and wind load: with too little slope water collects, while a steep roof catches more wind.
 
 <aside class="anlati" aria-label="Short example">
-<p>A hill measured with a ruler on a map looks short, but your legs feel the climb. A roof’s plan area and its sloping surface to be covered are not the same either.</p>
+<p>A sloping street looks short on a map, but when you walk it you cover a longer distance because of the slope. On a roof too, the sloped surface to be covered is larger than the plan area, so if you order material from the plan you will come up short.</p>
 </aside>
 
 ## Roof types

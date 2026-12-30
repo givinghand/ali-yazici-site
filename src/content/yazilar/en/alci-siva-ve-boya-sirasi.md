@@ -7,10 +7,8 @@ date: 2026-12-28
 tags: [gypsum-plaster, plaster, paint, quantity-takeoff, finishes]
 ---
 
-Paint is the make-up of a wall, plaster is its skin. On damp skin the make-up runs, and that is what happens to paint put on before the gypsum is dry.
-
 <aside class="anlati" aria-label="Short example">
-<p>In your new home you want to paint a wall in the morning and hang a picture in the evening. The paint looks dry, but damp underneath shows itself as blistering a few days later.</p>
+<p>Paint is the wall's make-up and plaster is its skin. Just as make-up runs on damp skin, paint put on plaster that hasn't dried will blister within a few days, so don't be fooled because the wall looks dry from outside.</p>
 </aside>
 
 ## Which plaster goes where?

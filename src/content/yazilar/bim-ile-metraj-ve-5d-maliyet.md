@@ -10,7 +10,7 @@ tags: [BIM, 5D, metraj, maliyet, dijital-inşaat]
 
 BIM (Yapı Bilgi Modellemesi), 3 boyutlu yapı modelini miktar, malzeme ve konum bilgisiyle birlikte tutar. Modele iş programı bağlanınca **4D**, maliyet bağlanınca **5D** denir.
 
-Kiriş ve döşeme birleşiminde aynı beton 2 kez ölçülebilir. Önce bir katı seçin. Modelden aldığınız hacmi projeyle ve sözleşmedeki ölçüm kuralıyla karşılaştırın. Farkı açıklayabildiğinizde hesabı diğer katlara uygulayın. Akrabaları sayarken hem annenizin hem babanızın listesine yazdığınız kuzeni düşünün; düğüne bir kişi gelir, siz 2 tabak ayırırsınız.
+Kiriş ve döşeme birleşiminde aynı beton 2 kez ölçülebilir. Önce bir katı seçin. Modelden aldığınız hacmi projeyle ve sözleşmedeki ölçüm kuralıyla karşılaştırın. Farkı açıklayabildiğinizde hesabı diğer katlara uygulayın.
 
 
 <aside class="anlati" aria-label="Kısa örnek">
@@ -29,7 +29,7 @@ Kiriş ve döşeme birleşiminde aynı beton 2 kez ölçülebilir. Önce bir kat
 2. **Modelleme seviyesi yetersiz olabilir.** Tasarım modelinde donatı, ankraj ya da küçük detaylar bulunmayabilir. Hangi kalemin modelden, hangisinin geleneksel yöntemle ölçüleceği baştan belirlenmeli.
 3. **Modelleme hataları metraja geçer.** Üst üste binen elemanlar, yanlış malzeme atamaları ya da çift modellenmiş duvarlar toplam miktarı değiştirir. Çakışma kontrolü metraj kontrolünün de parçasıdır.
 
-Model söz dinleyen ama soru sormayan bir stajyerdir. Yanlış çizdiğinizi de aynı ciddiyetle ölçer.
+Yanlış çizdiğinizi de aynı ciddiyetle ölçer.
 
 ## Aynı döşeme, 2 revizyon
 

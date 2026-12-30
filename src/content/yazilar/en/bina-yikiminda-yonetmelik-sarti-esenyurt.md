@@ -6,6 +6,7 @@ answer: "Turkish rules require full demolition to start at the roof and move dow
 date: 2026-12-30T19:50:00+03:00
 tags: ["gündem", "yıkım", "temel-bilgi"]
 ---
+
 On 28 December 2026, a building being demolished for urban renewal in Mevlana, Esenyurt, fell out of control towards the D-100 highway and debris reached the road. No deaths or injuries were reported and prosecutors opened an investigation. Reports give 11 and 16 storeys.
 
 ## What the regulation requires
@@ -17,6 +18,10 @@ The Regulation on the Demolition of Buildings (Official Gazette 13 October 2021,
 - **Art. 6:** A demolition plan covering method and protection of the surroundings is prepared.
 - **Art. 8:** The site is enclosed with a screen at least 2.5 m high and entry is controlled.
 - **Art. 12:** Machines must suit the technique and operators need a vocational qualification.
+
+<aside class="anlati" aria-label="Short example">
+<p>If you try to take down a stack of boxes by pulling out the bottom one, the whole stack topples; the right way is to start with the top one and lift them down one by one. That is why a building being fully demolished is taken apart from the roof down to the foundations.</p>
+</aside>
 
 ## Height limit
 

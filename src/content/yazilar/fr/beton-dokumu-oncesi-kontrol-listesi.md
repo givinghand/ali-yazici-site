@@ -13,12 +13,16 @@ Contrôlez le ferraillage et les éléments noyés tant qu’ils sont visibles, 
 La réparation d’un défaut trouvé après le coulage relève de l’équipe technique habilitée ; l’ordre ci-dessous sert à le trouver avant. Le béton n’attend pas et ne pardonne pas. Une fois coulé, il n’y a pas de touche « attendez, on corrige ce coin ».
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Avant d’enfourner un gâteau, vous posez œufs, farine et moule sur le plan de travail. Chercher un œuf quand le four est déjà chaud tourne à la panique.</p>
+<p>Avant de faire un gâteau, vous posez les œufs, la farine et le moule sur le plan de travail, pour ne pas découvrir, four chaud, qu’il manque des œufs. Le jour du coulage aussi, la pompe, le vibreur et l’équipe doivent être prêts avant la première toupie.</p>
 </aside>
 
 ## Pourquoi une liste ?
 
-Le jour du coulage, la pompe est là et les toupies arrivent ; un point s’oublie vite. Une liste écrite fait le contrôle dans le même ordre, quelle que soit la personne, et appuie l’accord de bétonnage. Les pilotes connaissent le décollage par cœur et lisent quand même la liste à chaque fois. Ce n’est pas le savoir qui manque, c’est le calme.
+Le jour du coulage, la pompe est là et les toupies arrivent ; un point s’oublie vite. Une liste écrite fait le contrôle dans le même ordre, quelle que soit la personne, et appuie l’accord de bétonnage.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Les pilotes connaissent par cœur les étapes du décollage et lisent pourtant la liste avant chaque vol, car l’erreur vient moins de l’ignorance que d’une étape sautée dans la précipitation. La liste de contrôle avant coulage joue le même rôle.</p>
+</aside>
 
 <div data-gorsel="kontrol-ac"></div>
 
@@ -46,7 +50,7 @@ Le jour du coulage, la pompe est là et les toupies arrivent ; un point s’oub
 - Sont-elles assez rapprochées, surtout sous la nappe inférieure du plancher ?
 - La nappe supérieure tient-elle à la bonne hauteur sur ses chaises ?
 
-L’enrobage est l’imperméable des aciers. Trop mince, l’acier rouille, et la rouille fissure le béton de l’intérieur.
+Si l’enrobage est trop mince, l’acier rouille, et la rouille fissure le béton de l’intérieur.
 
 ## 4. Éléments noyés
 

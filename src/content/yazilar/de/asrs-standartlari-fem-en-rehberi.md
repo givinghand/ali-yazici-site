@@ -25,7 +25,9 @@ Dieser Beitrag behandelt die Dokumente aus Leistungsbeschreibungen für automati
 - **VDI:** Richtlinien des Vereins Deutscher Ingenieure, genutzt für Leistung und Zuverlässigkeit.
 - **Eurocodes (EN 1990–1999):** allgemeine Bemessungsnormen, auf die Regalnormen verweisen, wo sie selbst nichts regeln.
 
-Im Alltag gesprochen: EN ist die Straßenverkehrsordnung, FEM das Handbuch, das gute Fahrer füreinander geschrieben haben. Das Handbuch bindet niemanden, bis Sie es in den Vertrag schreiben.
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Im Straßenverkehr gibt es Regeln, die alle befolgen müssen, und daneben die Fahrgewohnheiten, die gute Fahrer einander beibringen. Die EN-Normen gleichen den Verkehrsregeln, die FEM-Richtlinien dem Handbuch dieser erfahrenen Fahrer; das Handbuch bindet Sie erst, wenn Sie es in den Vertrag schreiben.</p>
+</aside>
 
 ## Normen im Überblick
 

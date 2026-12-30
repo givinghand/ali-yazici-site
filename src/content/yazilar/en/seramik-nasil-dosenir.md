@@ -10,7 +10,7 @@ tags: [tiles, adhesive, grout, quantity-takeoff, finishes]
 Tiles lift with a bang. One winter night there is a sound like an explosion in the room, and in the morning 4 tiles stand up like a tent. The cause is mostly the same: hollow underneath and tight at the edges.
 
 <aside class="anlati" aria-label="Short example">
-<p>Spreading a tablecloth from one corner, you do not want a two-finger strip left on the other side. Starting tiles from a random corner can likewise leave very narrow cuts at the door.</p>
+<p>If you start laying patterned shelf liner in a kitchen cabinet from one end, you may be left with a very thin strip at the other. With tiles too, if you measure from the middle of the room and try the layout before fixing the first one, you avoid a narrow cut at the doorway.</p>
 </aside>
 
 ## Choosing tiles
@@ -24,10 +24,6 @@ Tiles lift with a bang. One winter night there is a sound like an explosion in t
 
 Check that shade and calibre numbers are the same on every box. Keep 1–2 spare boxes from the same batch.
 
-<aside class="anlati" aria-label="Short example">
-<p>Two tile shades that look the same by day can turn the floor into a chessboard when the lights come on in the evening.</p>
-</aside>
-
 ## Adhesive codes
 
 - **C1:** Normal cement-based adhesive. Indoors, small absorbent tiles.
@@ -35,7 +31,7 @@ Check that shade and calibre numbers are the same on every box. Keep 1–2 spare
 - **T:** Does not slip on walls. **E:** Longer working time.
 - **S1, S2:** Flexible. Underfloor heating, balconies, large sizes.
 
-Laying 60 × 120 cm porcelain with C1 is hanging a picture on the fridge with paper tape; it holds for a while.
+C1 adhesive isn't enough for 60 × 120 cm porcelain; the tile may come loose after a while.
 
 Consumption depends on the trowel notch: about 3–4 kg per m² with 8 mm, and 5–7 kg with 10 mm and adhesive on both faces.
 

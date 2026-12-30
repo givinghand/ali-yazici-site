@@ -10,11 +10,10 @@ tags: [fiyat-farkı, hakediş, Yİ-ÜFE, TÜFE, kamu-ihale]
 
 Fiyat farkı 2 yöntemle hesaplanabilir: genel endeksle ya da ağırlıklı formülle. 10 milyon liralık örnekte 2 sonuç arasında **582.976,35 TL** var. Hangi yöntemin geçerli olduğunu sözleşme ve ihale dokümanı belirliyor. Farkın nereden geldiğini anlamak için endeks kodlarını ve ayları karşılaştıralım.
 
-Yanlış aya veya seriye ait endeks seçilirse formül doğru olsa da sonuç yanlış çıkar. [Fiyat farkı aracı](/araclar/fiyat-farki) seçtiğiniz aylara ait endeksleri yükler; kodları ihale dokümanınızla karşılaştırın. Mantığı aslında basit: işi aldığınız gün simit 10 lira, yaptığınız gün 15 lira ise aradaki 5 lirayı kimin ödeyeceğini bu formül söyler.
-
+Yanlış aya veya seriye ait endeks seçilirse formül doğru olsa da sonuç yanlış çıkar. [Fiyat farkı aracı](/araclar/fiyat-farki) seçtiğiniz aylara ait endeksleri yükler; kodları ihale dokümanınızla karşılaştırın.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Markette geçen ayki fiyatla bugünkü fiyatı karşılaştırırken aynı ürüne, aynı miktara ve doğru tarihe bakarsınız. Fiyat farkı hesabında da rastgele bir enflasyon oranı seçilmez.</p>
+<p>Anlaşmayı yaptığınız gün simit 10 lira, işi yaptığınız gün 15 lira olsun; aradaki 5 liranın ne kadarını kimin ödeyeceği baştan konuşulmalıdır. Fiyat farkı formülü de bunu tahmine bırakmadan, resmî endekslerle hesaplar.</p>
 </aside>
 
 ## Formül
@@ -73,7 +72,11 @@ Bazı sözleşmelerde ağırlıklı formül yerine **genel endeks** yöntemi ön
 
 Tablodaki Pn 6 haneye yuvarlandığı için elle yapılan çarpma birkaç lira farklı çıkar; araç yuvarlanmamış katsayıyı kullanır. Resmî hesapta kaç hane kullanılacağını ihale dokümanınızdan kontrol edin.
 
-Ağırlıklı sütunda örnek katsayılar kullanıldı: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (motorin) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Aradaki 582.976,35 TL, bu ağırlıklarla oluşan sepetin genel endeksten hızlı artmasından gelir; başka katsayılarla sonuç ters dönebilir. Geçerli yöntemi sonucun büyüklüğüne bakarak değil, sözleşmeden okuyun. Genel endeks ülkenin ortalama mutfağıdır, ağırlıklı formül sizin mutfağınız. Evde çok et pişiyorsa ete gelen zam ortalamadan önce sizi yakar.
+Ağırlıklı sütunda örnek katsayılar kullanıldı: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (motorin) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Aradaki 582.976,35 TL, bu ağırlıklarla oluşan sepetin genel endeksten hızlı artmasından gelir; başka katsayılarla sonuç ters dönebilir. Geçerli yöntemi sonucun büyüklüğüne bakarak değil, sözleşmeden okuyun.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Genel enflasyon düşük görünse de sizin evde en çok et pişiyorsa ete gelen zam bütçenizi daha çok sarsar. İşinizde demir ağırlıktaysa ağırlıklı formül de genel endeksten farklı bir sonuç verir.</p>
+</aside>
 
 Fiyat farkını her ay ayrı ayrı hesaplayıp birikimli toplamını izleyin; aynı satır nakit akışı planına da girer.
 

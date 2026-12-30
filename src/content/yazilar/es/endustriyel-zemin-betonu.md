@@ -10,7 +10,7 @@ tags: [solera, suelo-industrial, nave, juntas, endurecedor]
 La máquina que más trabaja en una nave no es la carretilla, es el suelo. Aguanta cientos de pasadas al día y, cuando falla, se para todo lo que tiene encima. Aun así suele ser la última partida que se discute.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Si una pata de la silla cae en la junta entre dos losas, se tambalea en cuanto se sienta. Por eso se comprueba antes si un puntal de estantería coincide con una junta del suelo.</p>
+<p>Si una pata de su silla cae en la junta entre dos losas de la acera, se tambalea en cuanto se sienta. El pie de una estantería tampoco debe apoyarse en una junta del suelo; se comprueba al dibujar la distribución.</p>
 </aside>
 
 ## Capas
@@ -23,7 +23,7 @@ La máquina que más trabaja en una nave no es la carretilla, es el suelo. Aguan
 4. **Hormigón:** Espesor y clase del proyecto, casi siempre C25–C35.
 5. **Superficie:** Endurecedor y fratasado mecánico.
 
-El hormigón es el colchón y el terreno son los muelles. En una cama con muelles rotos, por grueso que sea el colchón, queda un hoyo.
+Si la base bajo el hormigón está suelta, engrosar la losa no evita el asiento.
 
 ## ¿Cuántos cm?
 
@@ -63,7 +63,7 @@ Ejemplo: una nave de 2.000 m² a 5 kg/m² necesita 10 toneladas, 400 sacos de 25
 
 ## Planeidad
 
-En un aparcamiento basta mirar el hueco bajo la regla. En una nave de pasillos estrechos y estanterías altas no: a 10 metros, la horquilla siente 3 mm del suelo como un vaivén de varios centímetros. Un pequeño gesto de la muñeca crece en la punta de la caña de pescar.
+En un aparcamiento basta mirar el hueco bajo la regla. En una nave de pasillos estrechos y estanterías altas no: a 10 metros, la horquilla siente 3 mm del suelo como un vaivén de varios centímetros.
 
 Por eso la clase de planeidad se escribe en el contrato y se mide en los días siguientes. El valor que piden los proveedores de estanterías y carretillas debe entrar en el pliego del suelo. Las tolerancias de los almacenes automáticos son un tema aparte; la idea general está en [qué es un AS/RS](/es/posts/what-is-asrs-automated-warehouse).
 

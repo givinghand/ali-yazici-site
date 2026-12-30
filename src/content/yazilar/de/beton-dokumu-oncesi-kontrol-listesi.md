@@ -13,12 +13,16 @@ Prüfen Sie Bewehrung und Einbauteile, solange sie vor dem Betonieren noch sicht
 Wie ein nach dem Betonieren gefundener Mangel behoben wird, entscheidet das befugte Fachteam; die Reihenfolge unten soll ihn vorher finden. Beton wartet nicht und verzeiht nichts. Ist er eingebaut, gibt es keine Taste für „Moment, das ändern wir noch schnell“.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Bevor der Kuchen in den Ofen kommt, stellen Sie Eier, Mehl und Form bereit. Ist der Ofen heiß und ein Ei fehlt, wird es hektisch.</p>
+<p>Bevor Sie einen Kuchen backen, stellen Sie Eier, Mehl und Form bereit, denn bei heißem Ofen wollen Sie nicht merken, dass die Eier fehlen. Auch am Betoniertag sollten Pumpe, Rüttler und Mannschaft bereit sein, bevor der erste Fahrmischer kommt.</p>
 </aside>
 
 ## Wozu eine Liste?
 
-Am Betoniertag ist die Pumpe da, die Fahrmischer sind unterwegs; schnell fehlt ein Punkt. Eine schriftliche Liste führt die Prüfung immer in derselben Reihenfolge durch, egal wer sie macht, und stützt die Freigabe. Auch Piloten können den Start auswendig und lesen trotzdem jedes Mal die Liste. Es fehlt nicht am Wissen, es ist die Hektik.
+Am Betoniertag ist die Pumpe da, die Fahrmischer sind unterwegs; schnell fehlt ein Punkt. Eine schriftliche Liste führt die Prüfung immer in derselben Reihenfolge durch, egal wer sie macht, und stützt die Freigabe.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Piloten kennen die Startschritte auswendig und lesen trotzdem vor jedem Flug die Liste Punkt für Punkt, denn Fehler entstehen meist nicht aus Unwissen, sondern weil in der Eile ein Schritt übersprungen wird. Die Checkliste vor dem Betonieren erfüllt denselben Zweck.</p>
+</aside>
 
 <div data-gorsel="kontrol-ac"></div>
 
@@ -46,7 +50,7 @@ Am Betoniertag ist die Pumpe da, die Fahrmischer sind unterwegs; schnell fehlt e
 - Liegen sie dicht genug, besonders unter der unteren Deckenbewehrung?
 - Hält die obere Bewehrung auf Unterstützungen ihre Höhe?
 
-Die Betondeckung ist der Regenmantel der Bewehrung. Ist sie zu dünn, rostet der Stahl, und der Rost sprengt den Beton von innen.
+Ist die Betondeckung zu dünn, rostet die Bewehrung, und der Rost sprengt den Beton von innen.
 
 ## 4. Einbauteile
 

@@ -10,10 +10,10 @@ tags: [hakediş, Baustellenenglisch, payment application, payment certificate, R
 
 Der Nachunternehmer hat die Akte geschickt, die Bauüberwachung den Betrag freigegeben und der Auftraggeber gezahlt. Ist das englische Wort für alle 3 dasselbe?
 
-Auf Türkisch kann alles 3 „hakediş“ heißen: Der hakediş wurde eingereicht, freigegeben, bezahlt. Im englischen Schriftverkehr hat jede Stufe einen eigenen Namen. Ein falsches Wort lässt einen Betrag freigegeben aussehen, der es nicht ist. Die Schreiben unten sind Beispiele. Denken Sie an ein Paket: „verschickt“, „in der Filiale“ und „in meiner Hand“ meinen dieselbe Kiste, aber nur im letzten Fall können Sie sie öffnen.
+Auf Türkisch kann alles 3 „hakediş“ heißen: Der hakediş wurde eingereicht, freigegeben, bezahlt. Im englischen Schriftverkehr hat jede Stufe einen eigenen Namen. Ein falsches Wort lässt einen Betrag freigegeben aussehen, der es nicht ist. Die Schreiben unten sind Beispiele.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Halten Sie ein Paket am Versandtag für zugestellt, wartet der Empfänger vergeblich. Auch eine Abschlagsrechnung an den Auftraggeber im Ausland durchläuft Erstellung, Freigabe und Zahlung.</p>
+<p>„Versandt“, „im Depot“ und „zugestellt“ beschreiben dasselbe Paket, sind aber nicht dasselbe; öffnen können Sie es erst beim letzten Stand. Auch eine Abschlagszahlung hat getrennte Stufen – Antrag, Bestätigung und Zahlung – mit jeweils eigenem englischen Begriff.</p>
 </aside>
 
 ## 3 Stufen, 3 Wörter
@@ -28,7 +28,7 @@ Auf Türkisch kann alles 3 „hakediş“ heißen: Der hakediş wurde eingereich
 
 ## Zuerst der Vertragsbegriff
 
-Dasselbe Dokument heißt nicht in jedem Vertrag gleich. In manchen heißt der Antrag des Auftragnehmers „statement“, in anderen „application for payment“ oder „invoice“. Die Freigabe kann „interim payment certificate“ (IPC) heißen. Schlagen Sie die Begriffsbestimmungen auf, übernehmen Sie den großgeschriebenen Begriff genau und wechseln Sie in E-Mails nicht zu einem Synonym. Zu Hause dürfen Sie das Ding nennen, wie Sie wollen. Steht im Vertrag „Opener“, heißt es ab jetzt Opener.
+Dasselbe Dokument heißt nicht in jedem Vertrag gleich. In manchen heißt der Antrag des Auftragnehmers „statement“, in anderen „application for payment“ oder „invoice“. Die Freigabe kann „interim payment certificate“ (IPC) heißen. Schlagen Sie die Begriffsbestimmungen auf, übernehmen Sie den großgeschriebenen Begriff genau und wechseln Sie in E-Mails nicht zu einem Synonym.
 
 ## E-Mail 1: Antrag
 
@@ -52,7 +52,7 @@ Dasselbe Dokument heißt nicht in jedem Vertrag gleich. In manchen heißt der An
 >
 > Guten Tag, wir haben die Abschlagsrechnung Nr. 5 geprüft. Freigegeben sind 940.000 TL. 60.000 TL für Gipsputz bleiben zurückgestellt, bis das unterschriebene Aufmaß vorliegt. Die Freigabe liegt bei.
 
-Nennen Sie die Nummer der Freigabe und die des Antrags zusammen. „On hold“ heißt, dass der Betrag nicht abgelehnt ist, sondern auf ein Dokument wartet; bei einem abgelehnten Posten schreiben Sie „not certified“ und nennen den Grund. Das eine heißt „noch nicht“, das andere „nein“. Bei Zahlungen ist der Unterschied so wichtig wie bei einem Heiratsantrag.
+Nennen Sie die Nummer der Freigabe und die des Antrags zusammen. „On hold“ heißt, dass der Betrag nicht abgelehnt ist, sondern auf ein Dokument wartet; bei einem abgelehnten Posten schreiben Sie „not certified“ und nennen den Grund. Das eine heißt „noch nicht“, das andere „nein“.
 
 ## E-Mail 3: Zahlung
 
@@ -64,7 +64,7 @@ Nennen Sie die Nummer der Freigabe und die des Antrags zusammen. „On hold“ h
 >
 > Guten Tag, heute sind 600.000 TL zur Freigabe Nr. 5 über 940.000 TL eingegangen. Können Sie uns mitteilen, wann die restlichen 340.000 TL gezahlt werden?
 
-„Against“ zeigt, zu welchem Dokument die Zahlung gehört. Ohne dieses Wort kann „we received the payment“ nach einer Teilzahlung wie eine vollständige Zahlung klingen. Wie man die Termine verfolgt, steht unter [von der Freigabe zum Geld](/de/posts/approved-payment-to-cash). Dasselbe passiert, wenn ein Freund 600 von 1.000 geliehenen Lira bringt und Sie sagen: „Passt, hab’s bekommen.“
+„Against“ zeigt, zu welchem Dokument die Zahlung gehört. Ohne dieses Wort kann „we received the payment“ nach einer Teilzahlung wie eine vollständige Zahlung klingen. Wie man die Termine verfolgt, steht unter [von der Freigabe zum Geld](/de/posts/approved-payment-to-cash).
 
 ## Dasselbe bei Zeichnungen
 

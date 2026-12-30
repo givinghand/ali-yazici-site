@@ -10,7 +10,7 @@ tags: [bodenplatte, industrieboden, lager, fugen, hartstoff]
 Die fleißigste Maschine im Lager ist nicht der Stapler, sondern der Boden. Er trägt täglich Hunderte Fahrten, und wenn er ausfällt, steht alles darauf still. Trotzdem spricht man in den meisten Projekten zuletzt über ihn.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Steht ein Stuhlbein in der Fuge zwischen zwei Gehwegplatten, wackeln Sie schon beim Hinsetzen. Darum prüft man vorab, ob eine Regalstütze auf einer Bodenfuge steht.</p>
+<p>Steht auf dem Gehweg ein Stuhlbein in der Fuge zwischen zwei Platten, wackelt der Stuhl, sobald Sie sich setzen. Auch ein Regalfuß im Lager darf nicht auf einer Bodenfuge stehen; das wird beim Zeichnen des Regallayouts geprüft.</p>
 </aside>
 
 ## Schichten
@@ -23,7 +23,7 @@ Die fleißigste Maschine im Lager ist nicht der Stapler, sondern der Boden. Er t
 4. **Beton:** Dicke und Klasse aus der Planung, meist C25–C35.
 5. **Oberfläche:** Hartstoff und Flügelglätten.
 
-Der Beton ist die Matratze, der Boden die Federn. Auf einem Bett mit kaputten Federn bleibt eine Kuhle, egal wie dick die Matratze ist.
+Ist die Unterlage unter dem Beton locker, verhindert auch eine dickere Platte die Setzung nicht.
 
 ## Wie viele cm?
 
@@ -63,7 +63,7 @@ Beispiel: Ein Lager mit 2.000 m² braucht bei 5 kg/m² 10 Tonnen, also 400 Säck
 
 ## Ebenheit
 
-Der Spalt unter der Latte genügt für ein Parkhaus. Für ein Lager mit schmalen Gängen und hohen Regalen nicht: In 10 Metern Höhe spürt die Gabel 3 mm Unterschied im Boden als mehrere Zentimeter Schwanken. Eine kleine Bewegung im Handgelenk des Anglers wird an der Rutenspitze groß.
+Der Spalt unter der Latte genügt für ein Parkhaus. Für ein Lager mit schmalen Gängen und hohen Regalen nicht: In 10 Metern Höhe spürt die Gabel 3 mm Unterschied im Boden als mehrere Zentimeter Schwanken.
 
 Deshalb steht die Ebenheitsklasse im Vertrag und wird in den Tagen nach dem Betonieren gemessen. Die Werte der Regal- und Gerätelieferanten gehören in die Ausschreibung des Bodens. In automatischen Lagern sind Bodentoleranzen ein eigenes Thema; den Rahmen zeigt [Was ist AS/RS](/de/posts/what-is-asrs-automated-warehouse).
 

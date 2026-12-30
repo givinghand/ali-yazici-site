@@ -7,10 +7,10 @@ date: 2026-12-29
 tags: ["metraj"]
 ---
 
-Beim Bestellen von Wandbaustoffen gibt es zwei schlechte Ergebnisse: Kommt zu wenig, wartet der Maurer; kommt zu viel, stehen Paletten in der Ecke im Weg. Für eine richtige Berechnung brauchen Sie das in der Wand sichtbare Ansichtsmaß des Steins, die Fugendicke und die Nettofläche nach Abzug der Öffnungen. Das Prinzip ähnelt dem Fliesenlegen: Man ermittelt, wie viele Stücke auf 1 m² passen.
+Beim Bestellen von Wandbaustoffen gibt es zwei schlechte Ergebnisse: Kommt zu wenig, wartet der Maurer; kommt zu viel, stehen Paletten in der Ecke im Weg. Für eine richtige Berechnung brauchen Sie das in der Wand sichtbare Ansichtsmaß des Steins, die Fugendicke und die Nettofläche nach Abzug der Öffnungen.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Kaufen Sie genau so viele Fliesen wie Wandfläche, müssen Sie wegen Verschnitt und Bruch noch einmal los. Auch beim Mauerwerk zieht man Öffnungen ab und rechnet den Verschnitt extra hinzu.</p>
+<p>Wenn Sie Fliesen genau für die Wandfläche kaufen, müssen Sie wegen zugeschnittener und zerbrochener Stücke noch einmal ins Geschäft. Auch bei der Wandberechnung werden Tür- und Fensteröffnungen abgezogen und dann der Verschnitt hinzugerechnet.</p>
 </aside>
 
 ## Die Formel für die Stückzahl
@@ -23,10 +23,6 @@ Hat ein Ziegel beispielsweise eine Ansichtsfläche von 19×19 cm und die Fuge mi
 
 Die folgenden Werte gelten für gängige Beispielmaße und enthalten keinen Verschnitt. Da die Maße je nach Hersteller abweichen können, prüfen Sie vor der Bestellung das tatsächliche Maß auf der Palette oder im Produktdatenblatt.
 
-<aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Zwei Schuhe derselben Größe können verschieden passen. Auch zwei Steine, die unter demselben Namen verkauft werden, können abweichende Maße haben.</p>
-</aside>
-
 - Lochziegel, Ansicht 19×19 cm (8,5- oder 13,5-cm-Wand), 1 cm Fuge: 25 Stück
 - Vollziegel 19×9×5 cm, halbsteinige Wand (9 cm), 1 cm Fuge: etwa 83 Stück
 - Porenbeton, Ansicht 60×25 cm, Dünnbettfuge: etwa 6,67 Stück
@@ -37,7 +33,7 @@ Die folgenden Werte gelten für gängige Beispielmaße und enthalten keinen Vers
 
 Multiplizieren Sie zuerst die Wandlänge mit der Höhe und ziehen Sie dann die Tür- und Fensteröffnungen ab. Als Höhe nehmen Sie nicht die Geschosshöhe, sondern die tatsächliche Wandhöhe von der Oberkante der Decke bis zur Unterkante des Balkens oder der Decke darüber. Auch der von Stützen belegte Teil zählt nicht zur Wandlänge.
 
-Werden Sturz (der kleine tragende Balken über einer Öffnung) und Ringbalken (das Band, das die Wand horizontal verbindet) statt aus Steinen aus Beton oder Fertigteilen hergestellt, ziehen Sie auch deren Fläche ab. So wie man beim Aufschneiden eines Kuchens die leere Stelle auf dem Teller nicht mitzählt, rechnen Sie Stellen ohne Steine nicht mit ein.
+Werden Sturz (der kleine tragende Balken über einer Öffnung) und Ringbalken (das Band, das die Wand horizontal verbindet) statt aus Steinen aus Beton oder Fertigteilen hergestellt, ziehen Sie auch deren Fläche ab.
 
 ## Rechenbeispiel
 
@@ -54,7 +50,7 @@ Multiplizieren Sie die Nettofläche mit der Stückzahl pro 1 m², für 5 % Versc
 
 Das theoretische Mörtelvolumen ist die von den Fugen belegte Fläche mal der Wanddicke. Bei 1 cm Fuge sind es rund 13 Liter bei einer 13,5-cm-Lochziegelwand, rund 19 Liter bei einer 9-cm-Vollziegelwand und rund 14 Liter bei einer 19 cm dicken Bimswand mit 39×19 cm Ansichtsfläche. Die Werte gelten pro 1 m² und setzen vollständig gefüllte Fugen voraus.
 
-Auf der Baustelle kann der Verbrauch höher sein, weil Mörtel in die Löcher rutscht, zu Boden fällt und zum Ausgleich schiefer Flächen dick aufgetragen wird. Bei Porenbeton wird Dünnbettmörtel verwendet; er bildet eine dünne Schicht, wie Butter auf dem Brot. Lesen Sie den Verbrauch für Ihre Wanddicke aus der Angabe auf dem Sack ab.
+Auf der Baustelle kann der Verbrauch höher sein, weil Mörtel in die Löcher rutscht, zu Boden fällt und zum Ausgleich schiefer Flächen dick aufgetragen wird. Lesen Sie den Verbrauch für Ihre Wanddicke aus der Angabe auf dem Sack ab.
 
 ## Kontrolle vor der Bestellung
 

@@ -8,12 +8,12 @@ updated: 2026-12-26
 tags: [dirección de obra, profesión, subcontratistas, planificación, conceptos básicos]
 ---
 
-El día del hormigonado el **jefe de obra** (en turco, *şantiye şefi*) comprueba que planos, cuadrillas e inspecciones están listos. La primera tarea de cada mañana es ver qué trabajo puede empezar. El reparto de tareas cambia con la empresa; las obligaciones legales se tratan aparte. El director de orquesta no toca ningún instrumento, pero si el violinista llega tarde toda la sala lo mira a él. Llevar una obra se parece a eso.
+El día del hormigonado el **jefe de obra** (en turco, *şantiye şefi*) comprueba que planos, cuadrillas e inspecciones están listos. La primera tarea de cada mañana es ver qué trabajo puede empezar. El reparto de tareas cambia con la empresa; las obligaciones legales se tratan aparte.
 
 Describo el trabajo diario con un día de hormigonado; el plan por horas está más abajo, en «Una jornada de ejemplo».
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>En una boda uno cocina, otro coloca sillas y otro recibe; aun así alguien vigila los tiempos de todos. El jefe de obra sigue a la vez el orden, la responsabilidad y el registro de las cuadrillas.</p>
+<p>El director de orquesta no toca ningún instrumento, pero cuando alguien entra tarde todos lo miran. El jefe de obra tampoco hace el trabajo con sus manos: responde de que las cuadrillas entren a tiempo y en el orden correcto.</p>
 </aside>
 
 ## El jefe de obra en breve
@@ -84,7 +84,7 @@ Ejemplo de una obra de viviendas; las horas y el orden cambian:
 - **Al final del día:** escribir el parte y apuntar las tareas críticas de mañana.
 - **Cada semana:** reunión de coordinación, actualización del programa y un programa detallado a 2 o 3 semanas.
 
-Quien piensa en mañana mientras escribe el parte de hoy empieza la mañana ganando 1 a 0.
+Quien piensa en mañana al escribir el parte de la tarde llega preparado por la mañana.
 
 ### Plan de un día de hormigonado
 
@@ -119,7 +119,11 @@ Quien piensa en mañana mientras escribe el parte de hoy empieza la mañana gana
 
 ## Trayectoria
 
-Un camino típico: **ingeniero de obra → jefe de bloque o especialidad → jefe de obra → director de proyecto.** Quien ha pasado unos años en la oficina técnica lee mejor el coste de las decisiones; por eso conviene trabajar en los 2 lados. A un gerente de restaurante que nunca ha pisado la cocina le cuesta entender por qué la comida cuesta lo que cuesta; al revés pasa igual.
+Un camino típico: **ingeniero de obra → jefe de bloque o especialidad → jefe de obra → director de proyecto.** Quien ha pasado unos años en la oficina técnica lee mejor el coste de las decisiones; por eso conviene trabajar en los 2 lados.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>A un gerente de restaurante que nunca ha trabajado en una cocina le cuesta entender por qué un plato sale tan caro. Un jefe de obra que pasó unos años en la oficina técnica ve mejor el coste de una decisión tomada en obra.</p>
+</aside>
 
 ## Control diario de la obra
 

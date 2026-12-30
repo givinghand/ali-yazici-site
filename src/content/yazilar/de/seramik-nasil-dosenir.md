@@ -10,7 +10,7 @@ tags: [fliesen, kleber, fuge, aufmaß, innenausbau]
 Fliesen heben sich mit Lärm. In einer Winternacht knallt es im Zimmer, und am Morgen stehen 4 Fliesen wie ein Zelt. Der Grund ist fast immer derselbe: unten hohl, am Rand eingeklemmt.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Beim Tischdeckenauflegen wollen Sie drüben keinen zwei Finger breiten Streifen. Beginnt man die Fliesen in einer beliebigen Ecke, entstehen an der Tür leicht sehr schmale Zuschnitte.</p>
+<p>Wenn Sie gemusterte Schrankfolie von einem Ende her auslegen, bleibt am anderen oft nur ein sehr schmaler Streifen. Messen Sie auch bei Fliesen von der Raummitte aus und legen Sie vor der ersten Fliese eine Probe, dann bleibt an der Tür kein schmales Stück.</p>
 </aside>
 
 ## Fliesen auswählen
@@ -24,10 +24,6 @@ Fliesen heben sich mit Lärm. In einer Winternacht knallt es im Zimmer, und am M
 
 Farbton und Kaliber müssen auf allen Kartons gleich sein. Heben Sie 1–2 Kartons derselben Charge auf.
 
-<aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Zwei Fliesentöne, die tagsüber gleich wirken, machen abends bei Licht aus dem Boden ein Schachbrett.</p>
-</aside>
-
 ## Kleber und Kürzel
 
 - **C1:** Normaler Zementkleber. Innen, kleine saugende Fliesen.
@@ -35,7 +31,7 @@ Farbton und Kaliber müssen auf allen Kartons gleich sein. Heben Sie 1–2 Karto
 - **T:** Rutscht an der Wand nicht ab. **E:** Längere offene Zeit.
 - **S1, S2:** Verformbar. Fußbodenheizung, Balkon, große Formate.
 
-Feinsteinzeug 60 × 120 cm mit C1 zu kleben ist wie ein Bild mit Kreppband am Kühlschrank; eine Zeit lang hält es.
+Für Feinsteinzeug im Format 60 × 120 cm reicht ein C1-Kleber nicht; die Fliese kann sich nach einiger Zeit lösen.
 
 Der Verbrauch hängt von der Zahnung ab: bei 8 mm etwa 3–4 kg je m², bei 10 mm und Kleber auf beiden Seiten 5–7 kg.
 

@@ -32,7 +32,11 @@ A la suma de los 3 se añaden **gastos generales y beneficio**. En obra pública
 
 ## Mermas y pérdidas
 
-La merma tiene una causa distinta en cada partida: bomba y encofrado en el hormigón preparado, recortes y solapes en el acero, cortes y roturas en el azulejo. En lugar de un porcentaje general, escriba en cada partida un valor y su motivo. Al pelar patatas se pierde la piel; al cortar una camisa, los bordes de la tela. Las dos cosas son merma, pero no con el mismo porcentaje.
+La merma tiene una causa distinta en cada partida: bomba y encofrado en el hormigón preparado, recortes y solapes en el acero, cortes y roturas en el azulejo. En lugar de un porcentaje general, escriba en cada partida un valor y su motivo.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Al pelar patatas sobran las mondas y al coser una camisa sobran retales; las dos cosas son merma, pero no en la misma proporción. En acero, baldosas y encofrado, la merma también se fija partida por partida.</p>
+</aside>
 
 ## Gastos y beneficio
 

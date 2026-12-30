@@ -6,15 +6,16 @@ answer: "Sıva; yüzey temizlenip nemlendirilerek veya astarlanarak, ek yerleri 
 date: 2026-12-29
 tags: ["siva"]
 ---
+
 Sıva yüzeyi düzeltir, korur ve boyaya hazırlar. Aşağıda işi sahadaki sırasıyla, yüzey hazırlığından küre kadar anlatıyorum. Harç veya hazır sıva kullanırken karışım suyu, kat kalınlığı ve bekleme süresi için torbanın üstündeki ve ürün föyündeki değerleri esas alın.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Evin duvarını boyamadan önce eski bir çiviyi çıkarırsınız; boyadan sonra yeni priz yeri açmak yüzeyi yeniden bozar. Sıvada da tesisat borusu ve buat yeri kapanmadan kesinleşmelidir.</p>
+<p>Yeni diktirdiğiniz pantolona sonradan cep açmak için kumaşını kesmek istemezsiniz. Tesisat borusu ve buat yerleri hazır olmadan sıva yapmak da aynı sonucu doğurur; yeni yüzey kırılıp yamanır.</p>
 </aside>
 
 ## Başlamadan önce
 
-Sıvaya, altında kalacak işler bitmeden başlanmaz. Elektrik boruları ve buatlar, su tesisatı, kapı ve pencere kasalarının yerleri tamamlanmış olmalıdır. Tesisatın basınç testi de sıvadan önce yapılmalıdır. Aksi halde yeni yapılan yüzey kırılıp yamanır; yeni dikilmiş pantolonu cep açmak için kesmeye benzer.
+Sıvaya, altında kalacak işler bitmeden başlanmaz. Elektrik boruları ve buatlar, su tesisatı, kapı ve pencere kasalarının yerleri tamamlanmış olmalıdır. Tesisatın basınç testi de sıvadan önce yapılmalıdır. Aksi halde yeni yapılan yüzey kırılıp yamanır.
 
 Havayı da kontrol edin. Hazır sıvaların çoğunda uygulama sıcaklığı için alt sınır +5 °C olarak verilir. Don tehlikesi varken, kızgın güneş altında veya sert rüzgarda dış sıva yapmak çatlama ve dökülme riskini artırır. Duvar örgüsünün oturması ve kuruması için de yeterli süre bırakılmalıdır.
 
@@ -34,15 +35,11 @@ Tuğla gibi su emen yüzeyler uygulamadan önce nemlendirilir; yüzeyde su akmam
 
 Ano, duvarın düzgün çıkması için önceden yapılan kılavuz sıva şerididir.
 
-<aside class="anlati" aria-label="Kısa örnek">
-<p>Tren ray üzerinde gider; mastar da iki ano arasında kayar, duvarın düzlemi böyle oluşur.</p>
-</aside> Önce duvar ip, şakül veya lazerle kontrol edilir, en çok dışarı taşan nokta bulunur. Sıva kalınlığı bu noktaya göre belirlenir.
-
 Duvarın üst ve alt köşelerine küçük harç veya alçı takozları (mastar noktaları) yapılır ve aynı düzleme getirilir. Aralarına ip çekilerek ara noktalar konur. Sonra alttaki ve üstteki noktalar düşey şeritlerle birleştirilir. Anolar arasındaki açıklık, kullanılacak mastarın boyundan kısa tutulur ki mastar iki şeride birden rahatça otursun. Hazır metal ano profilleri de aynı işi görür.
 
 ## Sıva ve mastar çekme
 
-Anolar mastara dayanacak kadar sertleştikten sonra aralarına harç mala ile atılır veya makineyle püskürtülür. Harç, anolardan biraz taşacak kadar doldurulur. Mastar iki anoya bastırılıp aşağıdan yukarıya, hafif sağa sola hareketle çekilir. Bu hareket, kaptaki unun üstünü bıçakla sıyırıp düzlemeye benzer.
+Anolar mastara dayanacak kadar sertleştikten sonra aralarına harç mala ile atılır veya makineyle püskürtülür. Harç, anolardan biraz taşacak kadar doldurulur. Mastar iki anoya bastırılıp aşağıdan yukarıya, hafif sağa sola hareketle çekilir.
 
 Mastarın üstünde biriken harç alınır, boş kalan yerlere tekrar harç atılıp bir kez daha çekilir. Kalın sıva gerekiyorsa tek seferde yığmak yerine kat kat uygulanır; alt kat tutunacak kıvama gelmeden üstüne yüklenirse sıva sarkar. Priz almaya (sertleşmeye) başlamış harç su katılarak yeniden kullanılmaz. Bu yüzden bir seferde yetiştirebileceğiniz kadar karın.
 

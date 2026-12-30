@@ -25,7 +25,9 @@ Este artículo trata los documentos que aparecen en los pliegos de **AS/RS**. Pr
 - **VDI:** directrices de la asociación alemana de ingenieros, usadas para medir rendimiento y fiabilidad.
 - **Eurocódigos (EN 1990–1999):** normas generales de cálculo a las que remiten las de estanterías cuando no tratan algo.
 
-En lenguaje de calle, la EN es el código de circulación y la FEM el manual que han escrito entre sí los buenos conductores. El manual no obliga a nadie hasta que usted lo pone en el contrato.
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>En la carretera hay normas que todos deben cumplir y también hábitos que los buenos conductores se enseñan entre sí. Las normas EN se parecen al código de circulación y las guías FEM al manual escrito por esos conductores expertos; el manual solo le obliga si lo incluye en el contrato.</p>
+</aside>
 
 ## Las normas en una tabla
 

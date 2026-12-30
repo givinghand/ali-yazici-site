@@ -10,12 +10,12 @@ tags: [AS/RS, automated-warehouse, payback, investment, cost]
 
 How long will the savings take to cover the extra cost of automation compared with a conventional warehouse? If the conventional option costs €13 million and the automated one €21.5 million, the figure that matters is the **€8.5 million** between them. With a net annual saving of €1,632,000 it is recovered in about **5.2 years**.
 
-Divide the full price of the automated warehouse by the same saving and you get 13.2 years. The 2 numbers answer 2 questions: one measures the difference paid for automation, the other the total investment. When you read a quote or a presentation, ask which one was used. We think the same way when buying a hybrid instead of a petrol car: you divide the fuel savings into the price difference, not into the whole car.
+Divide the full price of the automated warehouse by the same saving and you get 13.2 years. The 2 numbers answer 2 questions: one measures the difference paid for automation, the other the total investment. When you read a quote or a presentation, ask which one was used.
 
 All amounts here are **example values** chosen to show the method; they do not belong to a particular project.
 
 <aside class="anlati" aria-label="Short example">
-<p>You do not throw out your old fridge today just because a new one uses less power; you weigh price, consumption and years of use together. An automation investment is not judged by its purchase price alone either.</p>
+<p>If you buy a hybrid instead of a petrol car, you compare your fuel savings with the extra you paid for the hybrid, not with the car's full price. In automation too, payback is calculated on the additional investment compared with a conventional warehouse.</p>
 </aside>
 
 ## The formula

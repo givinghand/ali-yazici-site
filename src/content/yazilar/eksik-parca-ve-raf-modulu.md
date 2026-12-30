@@ -10,7 +10,7 @@ tags: [raf-montajı, sevkiyat, eksik-parça, otomatik-depo, montaj-sırası, sah
 
 Kamyonda eksik görünen 8 parçanın etkisi, hangi modüllere ait olduklarını bilmeden hesaplanamıyor.
 
-“8 parça eksik” cümlesi ustabaşına hangi aksa gideceğini söylemez. Ona modül modül neyin tam olduğunu gösteren bir liste gerekir. Aşağıdaki sevk listesi temsilîdir; kodlar ve sayılar gerçek bir projeden alınmadı. Mobilya kurarken bir vidanın eksik olduğunu düşünün. Kutudaki vida sayısı değil, hangi dolabın kapağının takılamadığı önemlidir.
+“8 parça eksik” cümlesi ustabaşına hangi aksa gideceğini söylemez. Ona modül modül neyin tam olduğunu gösteren bir liste gerekir. Aşağıdaki sevk listesi temsilîdir; kodlar ve sayılar gerçek bir projeden alınmadı.
 
 
 <aside class="anlati" aria-label="Kısa örnek">
@@ -25,7 +25,7 @@ Açık görünen parçaların hepsi kamyondan inmemiş değildir:
 - **Hasarlı:** Geldi ama takılamaz. Fotoğrafı çekilir, düzeltilip düzeltilemeyeceğine yetkili karar verir.
 - **Yanlış kodlu:** Geldi ama başka modüle ya da revizyona ait. Çoğu zaman doğrusu başka bir pakettedir.
 
-3’ünün sorumlusu ve bekleme süresi farklıdır. Hepsini “eksik” sütununa yazarsanız yanlış kodlu 2 parça için gereksiz yere yeni imalat beklersiniz. Kapıda bekleyen kargo da, kırık gelen de, komşuya bırakılan da “elimde yok” demektir; ama 3’ü için aradığınız kişi aynı değildir.
+3’ünün sorumlusu ve bekleme süresi farklıdır. Hepsini “eksik” sütununa yazarsanız yanlış kodlu 2 parça için gereksiz yere yeni imalat beklersiniz.
 
 ## Sevk listesi ve sayım
 
@@ -61,7 +61,7 @@ M-10’daki 37 levhadan 3’ünü M-08’e vermek mümkün görünür. M-08 tama
 3. M-10’a sıra gelmeden yeni parti sahada olacak mı?
 4. Kaydırma, tarih ve onaylayan adıyla listeye işlendi mi?
 
-4 sorunun da cevabı “evet” değilse parçayı yerinde bırakın. Kayda geçmeyen bir kaydırma, 2 hafta sonra M-10’da kimsenin açıklayamadığı 6 eksik olarak döner. Buna şantiyede yorganı baştan çekip ayağa örtmek denir; bir yer ısınır, öteki açıkta kalır.
+4 sorunun da cevabı “evet” değilse parçayı yerinde bırakın. Kayda geçmeyen bir kaydırma, 2 hafta sonra M-10’da kimsenin açıklayamadığı 6 eksik olarak döner.
 
 ## Montaj sürebilir mi?
 

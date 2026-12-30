@@ -32,7 +32,11 @@ Comment le rendement d’une équipe agit-il sur le prix ? Les quantités de ma
 
 ## Pertes et chutes
 
-Les pertes ont une cause différente pour chaque poste : pompe et coffrage pour le béton prêt à l’emploi, chutes et recouvrements pour l’acier, coupe et casse pour le carrelage. Au lieu d’un pourcentage général, écrivez pour chaque poste un taux et sa raison. On perd la peau en épluchant une pomme de terre, les bords du tissu en taillant une chemise. Les deux sont des pertes, mais pas au même pourcentage.
+Les pertes ont une cause différente pour chaque poste : pompe et coffrage pour le béton prêt à l’emploi, chutes et recouvrements pour l’acier, coupe et casse pour le carrelage. Au lieu d’un pourcentage général, écrivez pour chaque poste un taux et sa raison.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Éplucher des pommes de terre laisse des pelures, coudre une chemise laisse des chutes : ce sont deux pertes, mais pas dans la même proportion. Pour l’acier, le carrelage et le coffrage aussi, le taux de chutes se fixe poste par poste.</p>
+</aside>
 
 ## Frais généraux et marge
 

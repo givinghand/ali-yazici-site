@@ -7,7 +7,7 @@ date: 2026-12-28
 tags: [isolation-extérieure, isolation-thermique, eps, laine-de-roche, façade]
 ---
 
-L’isolation est le manteau du bâtiment. S’il manque un bouton et que l’épaule est ouverte, on a froid quelle que soit l’épaisseur. En façade aussi, angles, tours de fenêtre et raccords décident avant l’épaisseur du panneau.
+En façade aussi, angles, tours de fenêtre et raccords décident avant l’épaisseur du panneau.
 
 <aside class="anlati" aria-label="Bref exemple">
 <p>Mettez votre manteau sans le fermer : l’épaisseur ne vous protège pas. Même avec la bonne épaisseur d’isolant, des raccords ouverts autour des fenêtres et appuis laissent passer froid et eau.</p>
@@ -37,7 +37,7 @@ La chaleur qui traverse un mur se mesure par le [coefficient U](/fr/glossary/u-v
 | 8 cm | 2,29 | 0,32 |
 | 10 cm | 2,86 | 0,27 |
 
-Les 4 premiers cm coupent plus de la moitié des pertes, les suivants agissent moins. Mais échafaudage, main-d’œuvre et peinture coûtent autant quelle que soit l’épaisseur. Prendre 2 cm de moins une fois l’échafaudage monté, c’est louer une voiture de mariage et ne remplir que la moitié du réservoir.
+Les 4 premiers cm coupent plus de la moitié des pertes, les suivants agissent moins. Mais échafaudage, main-d’œuvre et peinture coûtent autant quelle que soit l’épaisseur. Si vous choisissez un isolant plus mince de 2 cm alors que l’échafaudage est monté, l’occasion ne reviendra pas de sitôt.
 
 ## Pas à pas
 

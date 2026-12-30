@@ -10,7 +10,7 @@ tags: [waterproofing, drainage, basement, foundation, membrane]
 Water is patient. It waits around the building for years and finds the one gap you left. Damp in a basement is mostly not caused by a bad material but by a forgotten place where 2 materials meet.
 
 <aside class="anlati" aria-label="Short example">
-<p>When it rains you put a cloth under the window; until you find how the water gets in from outside, you keep changing cloths. Covering only the damp you see inside a basement is the same short-lived relief.</p>
+<p>If your window leaks when it rains, putting a cloth down inside only saves that day; you have to find where the water gets in from outside and seal it. In a basement too, covering the damp only from the inside is a temporary fix.</p>
 </aside>
 
 ## Where does water get in?
@@ -27,7 +27,7 @@ The shape of the stain tells you the cause. Dots at regular spacing are tie rods
 
 ## Waterproofing and drainage
 
-These 2 jobs are often confused. Waterproofing is your raincoat, drainage is the canopy you stand under. If you wait in steady rain with only the raincoat, you get wet in the end.
+These 2 jobs are often confused. Waterproofing stops water getting in, while drainage carries it away before it can press on the waterproofing.
 
 **Drainage** collects the water around the foundation in a perforated pipe and takes it away, so it cannot build up pressure against the wall. **Waterproofing** stops the damp and water that remain. If the water table is above the foundation, drainage alone is not enough; you need a continuous coating designed for water under pressure.
 

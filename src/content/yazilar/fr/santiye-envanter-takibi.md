@@ -10,7 +10,7 @@ tags: [stock, suivi des matériaux, livraisons, sous-traitant, montage acier, en
 
 Il y a 11 400 lisses sur le chantier et l’équipe est quand même à l’arrêt. Elle n’attend pas une lisse mais un contreventement sismique.
 
-La charpente métallique comprend beaucoup de produits : 15 types de boulons, écrous, lisses, montants, poteaux sismiques, contreventements, profils sigma. Le tonnage total ne dit pas lequel manquera d’abord. Le système ci-dessous suit chaque produit par code, de l’usine jusqu’au lieu de pose. Codes et quantités de l’exemple sont fictifs. Avoir 5 kilos de farine et 30 œufs ne suffit pas pour un gâteau ; sans levure, inutile d’allumer le four.
+La charpente métallique comprend beaucoup de produits : 15 types de boulons, écrous, lisses, montants, poteaux sismiques, contreventements, profils sigma. Le tonnage total ne dit pas lequel manquera d’abord. Le système ci-dessous suit chaque produit par code, de l’usine jusqu’au lieu de pose. Codes et quantités de l’exemple sont fictifs.
 
 <aside class="anlati" aria-label="Bref exemple">
 <p>Si vous ne notez pas que le voisin a votre seule perceuse, le lendemain vous fouillez toute la maison. Sur chantier, le matériel commun passe par bien plus de mains.</p>
@@ -60,11 +60,15 @@ Les écarts du même tableau montrent où est le matériel :
 | CV-16 | 29 790 | 21 000 | 9 000 |
 | SM-16 | 35 790 | 15 000 | 9 000 |
 
-Ces chiffres viennent du relevé. Seul un comptage dit s’il y a vraiment 2 700 lisses au magasin. La liste sur le frigo dit peut-être qu’il y a du lait. On le sait vraiment en ouvrant la porte.
+Ces chiffres viennent du relevé. Seul un comptage dit s’il y a vraiment 2 700 lisses au magasin.
 
 ## Liste des codes
 
 Le suivi commence quand tout le monde regarde le même code. Si fabricant, magasin et sous-traitant nomment un produit différemment, les 3 listes ne concorderont jamais.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Avec 5 kilos de farine et 30 œufs, pas de gâteau sans levure. Sur un chantier aussi, une seule pièce de liaison manquante arrête le montage alors que le tonnage total paraît suffisant.</p>
+</aside>
 
 - **Un code pour chaque produit différent.** Une pièce d’une autre longueur, épaisseur, perforation ou finition est un autre produit. Les boulons M16×40 et M16×50 ne partagent pas une ligne.
 - **Écrire la quantité par module.** Le total en découle : nombre de modules × quantité par module, plus la réserve pour la boulonnerie.
@@ -112,7 +116,7 @@ Si l’un de ces cas apparaît, corrigez le relevé le jour même :
 
 N’utilisez que le quatrième dans le planning. Une pièce qui n’est pas revenue du traitement ne sera peut-être pas là la semaine prochaine. Pour les produits critiques, allez à l’usine, comptez les paquets et comparez les étiquettes à la liste.
 
-Appelez les livraisons **dans l’ordre des modules**, pas au tonnage. Un camion plein d’un seul produit arrange le fabricant ; un chargement mixte qui complète une zone arrange le chantier. La liste de colisage doit indiquer module ou zone pour chaque carton. Le déménageur range les cartons par taille, vous voulez les ouvrir par pièce ; c’est au moment de la commande qu’il faut le dire.
+Appelez les livraisons **dans l’ordre des modules**, pas au tonnage. Un camion plein d’un seul produit arrange le fabricant ; un chargement mixte qui complète une zone arrange le chantier. La liste de colisage doit indiquer module ou zone pour chaque carton.
 
 ## Responsable de stock
 
@@ -199,7 +203,11 @@ Pour savoir combien de modules couvre le matériel sur place, divisez la quantit
 
 <div data-gorsel="envanter"></div>
 
-Il y a des montants et des boulons pour 100 modules, mais on ne peut en finir que **36 modules**. Le produit le plus rare fixe la limite. En réunion hebdomadaire, parlez de ce chiffre plutôt que du tonnage. Une table avec 10 assiettes, 10 verres et 4 fourchettes est une table pour 4.
+Il y a des montants et des boulons pour 100 modules, mais on ne peut en finir que **36 modules**. Le produit le plus rare fixe la limite. En réunion hebdomadaire, parlez de ce chiffre plutôt que du tonnage.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Si une table de 10 a 10 assiettes et 10 verres mais seulement 4 fourchettes, 4 personnes mangent à la fois. De même, la pièce la plus rare fixe le nombre de modules que permet le stock sur site.</p>
+</aside>
 
 ## Appeler les livraisons
 

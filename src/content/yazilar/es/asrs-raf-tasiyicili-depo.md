@@ -42,7 +42,7 @@ Hasta terminar el cerramiento, la estantería queda a la intemperie. El viento n
 
 La máquina coge palés de los 2 lados del pasillo, por lo que N pasillos tienen 2N filas. Las 2 filas de borde están solas y cada una se une a su propia línea del lado de la pared. Las filas interiores forman parejas espalda con espalda y cada pareja comparte una línea. Son 2 + (N − 1), es decir, **N + 1** líneas.
 
-El cálculo estructural decide cada cuánto se arriostra: en cada columna o cada 2, 3 o 5. Cuanto mayor es la separación, menos uniones y menos mano de obra. En una cadena humana no es lo mismo que todos se den la mano o que lo haga 1 de cada 3: cambian el esfuerzo y la firmeza. Ese equilibrio lo da el cálculo, no el ojo.
+El cálculo estructural decide cada cuánto se arriostra: en cada columna o cada 2, 3 o 5. Cuanto mayor es la separación, menos uniones y menos mano de obra. Ese equilibrio lo da el cálculo, no el ojo.
 
 ## Vigas y diagonales
 

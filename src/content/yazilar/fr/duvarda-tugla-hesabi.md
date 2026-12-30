@@ -7,10 +7,10 @@ date: 2026-12-29
 tags: ["metraj"]
 ---
 
-Une commande de matériaux de maçonnerie peut mal tourner de deux façons : s'il en manque, le maçon attend ; s'il y en a trop, les palettes encombrent un coin. Pour calculer juste, il faut connaître les dimensions de la face du bloc visible sur le mur, l'épaisseur du joint et la surface nette, ouvertures déduites. La logique est la même que pour la pose de carrelage : on cherche combien de pièces tiennent dans 1 m².
+Une commande de matériaux de maçonnerie peut mal tourner de deux façons : s'il en manque, le maçon attend ; s'il y en a trop, les palettes encombrent un coin. Pour calculer juste, il faut connaître les dimensions de la face du bloc visible sur le mur, l'épaisseur du joint et la surface nette, ouvertures déduites.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Achetez juste la surface du mur en carrelage et les coupes et la casse vous renverront au magasin. En maçonnerie aussi, on déduit les ouvertures et on ajoute les pertes à part.</p>
+<p>Si vous achetez du carrelage pour la surface exacte du mur, les coupes et la casse vous renverront au magasin. Dans le calcul d’un mur aussi, on déduit les portes et les fenêtres, puis on ajoute une marge de chutes.</p>
 </aside>
 
 ## La formule de calcul du nombre de pièces
@@ -23,10 +23,6 @@ Par exemple, pour une brique à face de 19×19 cm posée avec un joint de 1 cm, 
 
 Les valeurs ci-dessous correspondent à des formats courants donnés à titre d'exemple et n'incluent pas les pertes. Les dimensions pouvant varier d'un fabricant à l'autre, vérifiez avant de commander les cotes réelles sur la palette ou la fiche produit.
 
-<aside class="anlati" aria-label="Bref exemple">
-<p>Deux chaussures de même pointure peuvent chausser différemment. Deux blocs vendus sous le même nom peuvent aussi avoir des dimensions différentes.</p>
-</aside>
-
 - Brique creuse, face 19×19 cm (mur de 8,5 ou 13,5 cm), joint 1 cm : 25 pièces
 - Brique pleine 19×9×5 cm, mur d'une demi-brique (9 cm), joint 1 cm : environ 83 pièces
 - Béton cellulaire, face 60×25 cm, joint mince : environ 6,67 pièces
@@ -37,7 +33,7 @@ Les valeurs ci-dessous correspondent à des formats courants donnés à titre d'
 
 Multipliez d'abord la longueur du mur par sa hauteur, puis retranchez les ouvertures des portes et des fenêtres. Prenez comme hauteur non pas la hauteur d'étage, mais la hauteur réelle du mur, du dessus de la dalle au-dessous de la poutre ou de la dalle supérieure. La partie occupée par les poteaux n'entre pas non plus dans la longueur du mur.
 
-Si le linteau (petite poutre porteuse au-dessus d'une ouverture) et le chaînage (ceinture horizontale qui lie le mur) sont réalisés en béton ou avec des éléments préfabriqués au lieu de blocs, déduisez aussi leur surface. Comme on ne compte pas la place vide dans le plat avant de découper un gâteau, ne comptez pas les endroits où aucun bloc n'ira.
+Si le linteau (petite poutre porteuse au-dessus d'une ouverture) et le chaînage (ceinture horizontale qui lie le mur) sont réalisés en béton ou avec des éléments préfabriqués au lieu de blocs, déduisez aussi leur surface.
 
 ## Exemple résolu
 
@@ -54,7 +50,7 @@ Multipliez la surface nette par le nombre au m², puis par 1,05 pour 5 % de pert
 
 Le volume théorique de mortier est la surface occupée par les joints multipliée par l'épaisseur du mur. Avec un joint de 1 cm, on obtient environ 13 litres pour un mur en briques creuses de 13,5 cm, environ 19 litres pour un mur en briques pleines de 9 cm et environ 14 litres pour un mur de 19 cm d'épaisseur en blocs ponce à face de 39×19 cm. Ces valeurs s'entendent pour 1 m², tous les joints étant supposés remplis.
 
-La consommation sur chantier peut être plus élevée, car le mortier file dans les alvéoles, tombe au sol et s'applique en couche épaisse pour rattraper les surfaces irrégulières. Le béton cellulaire se pose avec un mortier-colle à joint mince, étalé en couche fine comme du beurre sur du pain. Lisez sa consommation sur le sac, en fonction de l'épaisseur de votre mur.
+La consommation sur chantier peut être plus élevée, car le mortier file dans les alvéoles, tombe au sol et s'applique en couche épaisse pour rattraper les surfaces irrégulières. Lisez sa consommation sur le sac, en fonction de l'épaisseur de votre mur.
 
 ## Contrôles avant la commande
 

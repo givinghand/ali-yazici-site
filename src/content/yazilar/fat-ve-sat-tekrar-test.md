@@ -10,11 +10,10 @@ tags: [AS/RS, FAT, SAT, kabul-testi, otomatik-depo, istif-makinesi, yazılım-s�
 
 Bir paletin boyut kontrolü fabrikada geçti. Sahadaki giriş konveyörü değişince aynı testin hangi kısmı hâlâ geçerli?
 
-Cevap “hepsi” de değil, “hiçbiri” de. Fabrikada neyin denendiğine ve sahada neyin değiştiğine satır satır bakmak gerekir. Aşağıdaki ekipman, sürüm ve ölçüler temsilîdir. Arabayı galeride deneyip beğendiniz, sonra lastiklerini değiştirdiniz. Motoru yeniden denemeye gerek yok, ama frene bir kez daha basmanız iyi olur.
-
+Cevap “hepsi” de değil, “hiçbiri” de. Fabrikada neyin denendiğine ve sahada neyin değiştiğine satır satır bakmak gerekir. Aşağıdaki ekipman, sürüm ve ölçüler temsilîdir.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Mağazada çalıştığını gördüğünüz kahve makinesi eve gelince prizinizle uyumsuz çıkabilir. Fabrika kabul testini geçen depo ekipmanı da sahadaki yazılım, sensör ve konveyörle ilk kez birlikte çalışır.</p>
+<p>Galeride deneyip beğendiğiniz arabanın sonradan lastiklerini değiştirirseniz motoru yeniden denemenize gerek yoktur, ama frene basıp bir bakmanız iyi olur. Saha kabulünde de neyi değiştirdiyseniz ona bağlı testleri tekrar edersiniz.</p>
 </aside>
 
 ## FAT neyi, SAT neyi ölçer?
@@ -38,7 +37,7 @@ Fabrikada kapanan her madde için sahada şunları sorun:
 3. **Yük aynı mı?** Palet tipi, yük yüksekliği ve ağırlık fabrikadakiyle eşleşiyor mu?
 4. **Arayüz aynı mı?** Önündeki ve arkasındaki ekipman, kot, hız ve sinyal listesi değişti mi?
 
-4’üne de “aynı” diyebiliyorsanız madde kapalı kalır. Birinin cevabı “değişti” ise değişikliğin hangi ölçümü etkilediğini yazın. Tarifte tek malzeme değiştiyse yemeği baştan icat etmezsiniz, o malzemenin değdiği yerin tadına bakarsınız.
+4’üne de “aynı” diyebiliyorsanız madde kapalı kalır. Birinin cevabı “değişti” ise değişikliğin hangi ölçümü etkilediğini yazın.
 
 ## Örnek: boyut kontrolü
 

@@ -10,11 +10,10 @@ tags: [hakediş, saha-ingilizcesi, payment-application, payment-certificate, RFI
 
 Taşeron dosyasını gönderdi, kontrol ekibi tutarı onayladı, işveren ödemeyi yaptı. 3 olayın İngilizcesi de aynı mı?
 
-Türkçede 3’üne de “hakediş” diyebiliriz: hakediş verildi, hakediş onaylandı, hakediş yattı. İngilizce yazışmada her aşamanın ayrı adı vardır. Yanlış kelime, onaylanmamış bir tutarı onaylanmış gösterebilir. Aşağıdaki yazışmalar temsilîdir. “Kargo yola çıktı”, “kargo şubede” ve “kargo elimde” demek arasındaki farkı düşünün. 3’ü de aynı kutudur, ama yalnız birinde kutuyu açabilirsiniz.
-
+Türkçede 3’üne de “hakediş” diyebiliriz: hakediş verildi, hakediş onaylandı, hakediş yattı. İngilizce yazışmada her aşamanın ayrı adı vardır. Yanlış kelime, onaylanmamış bir tutarı onaylanmış gösterebilir. Aşağıdaki yazışmalar temsilîdir.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Kargoyu gönderdiğiniz gün teslim edildi sanırsanız alıcı kapıda bekler. Yurt dışındaki işverene gönderilen hakediş de hazırlanma, onay ve ödeme aşamalarından geçer.</p>
+<p>“Kargo yola çıktı”, “kargo şubede” ve “kargo elimde” aynı paketi anlatır ama aynı şey değildir; paketi ancak sonuncusunda açabilirsiniz. Hakedişte de başvuru, onay ve ödeme ayrı aşamalardır ve İngilizcede ayrı kelimelerle yazılır.</p>
 </aside>
 
 ## 3 aşama, 3 kelime
@@ -29,7 +28,7 @@ Türkçede 3’üne de “hakediş” diyebiliriz: hakediş verildi, hakediş on
 
 ## Önce sözleşmedeki tanım
 
-Aynı belge her sözleşmede aynı adla geçmez. Bazı sözleşmelerde yüklenicinin başvurusu “statement”, bazılarında “application for payment” ya da “invoice”tır. Onay belgesi “interim payment certificate” (IPC) olabilir. Sözleşmenin tanımlar bölümünü açın, orada büyük harfle yazılan terimi aynen kullanın ve e-postada başka bir eş anlamlıya geçmeyin. Dışarıda konserve açacağına ne derseniz deyin, sözleşme ona “Opener” demişse o artık Opener’dır.
+Aynı belge her sözleşmede aynı adla geçmez. Bazı sözleşmelerde yüklenicinin başvurusu “statement”, bazılarında “application for payment” ya da “invoice”tır. Onay belgesi “interim payment certificate” (IPC) olabilir. Sözleşmenin tanımlar bölümünü açın, orada büyük harfle yazılan terimi aynen kullanın ve e-postada başka bir eş anlamlıya geçmeyin.
 
 ## E-posta 1: Başvuru
 
@@ -53,7 +52,7 @@ Aynı belge her sözleşmede aynı adla geçmez. Bazı sözleşmelerde yüklenic
 >
 > Hello, we have reviewed Payment Application No. 5. The certified amount is TRY 940,000. TRY 60,000 for gypsum plaster is on hold until we receive the signed measurement record. The payment certificate is attached.
 
-Belge numarası ile başvuru numarasını birlikte yazın. “On hold” tutarın reddedilmediğini, belge beklediğini anlatır; reddedilen kalem için “not certified” deyip nedenini ekleyin. Biri “şimdi değil”, öteki “hayır” demektir; evlilik teklifinde olduğu kadar hakedişte de arada fark vardır.
+Belge numarası ile başvuru numarasını birlikte yazın. “On hold” tutarın reddedilmediğini, belge beklediğini anlatır; reddedilen kalem için “not certified” deyip nedenini ekleyin. Biri “şimdi değil”, öteki “hayır” demektir.
 
 ## E-posta 3: Ödeme
 
@@ -65,7 +64,7 @@ Belge numarası ile başvuru numarasını birlikte yazın. “On hold” tutarı
 >
 > Hello, we received TRY 600,000 today against Payment Certificate No. 5, which was issued for TRY 940,000. Could you let us know when the remaining TRY 340,000 will be paid?
 
-“Against” hangi belgeye karşılık ödendiğini gösterir. Kısmi ödemede bu ek olmadan yazılan “we received the payment” cümlesi, tamamını aldığınız anlamına gelebilir. Tarihlerin takibi için [onaydan tahsilata](/yazilar/hakedis-ve-tahsilat-tarihleri) örneğine bakın. Arkadaşınız 1.000 lira borcun 600’ünü getirdiğinde “tamam, aldım” demek de aynı kapıya çıkar.
+“Against” hangi belgeye karşılık ödendiğini gösterir. Kısmi ödemede bu ek olmadan yazılan “we received the payment” cümlesi, tamamını aldığınız anlamına gelebilir. Tarihlerin takibi için [onaydan tahsilata](/yazilar/hakedis-ve-tahsilat-tarihleri) örneğine bakın.
 
 ## Çizim talebinde aynı ayrım
 

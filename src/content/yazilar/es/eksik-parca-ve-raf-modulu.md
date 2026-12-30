@@ -10,7 +10,7 @@ tags: [montaje de estanterías, entrega, piezas faltantes, almacén automático,
 
 Parece que al camión le faltan 8 piezas, pero no se puede saber el efecto hasta averiguar a qué módulos pertenecen.
 
-«Faltan 8 piezas» no le dice al capataz a qué eje ir. Necesita una lista que muestre, módulo a módulo, qué está completo. La lista de entrega de abajo es un ejemplo; ningún código ni cantidad procede de un proyecto real. Piense en un mueble por montar al que le falta un tornillo. Importa menos cuántos hay en la bolsa que qué puerta no se puede colocar.
+«Faltan 8 piezas» no le dice al capataz a qué eje ir. Necesita una lista que muestre, módulo a módulo, qué está completo. La lista de entrega de abajo es un ejemplo; ningún código ni cantidad procede de un proyecto real.
 
 <aside class="anlati" aria-label="Ejemplo breve">
 <p>Al montar el armario nuevo falta una bisagra: están las otras cien piezas, pero la puerta no se sostiene. Un conector barato que falte también puede frenar la recepción de todo un módulo de estantería.</p>
@@ -24,7 +24,7 @@ No toda pieza pendiente se quedó sin cargar:
 - **Dañada:** llegó, pero no se puede montar. Haga una foto; una persona autorizada decide si se puede reparar.
 - **Mal codificada:** llegó, pero es de otro módulo o revisión. La correcta suele estar en otro paquete.
 
-Cada una tiene un responsable y una espera distintos. Si todas van a la columna «falta», acabará esperando la fabricación de 2 piezas que solo estaban mal etiquetadas. No salió, llegó roto o lo dejaron al vecino: en los 3 casos no tiene el paquete, pero no llama a la misma persona.
+Cada una tiene un responsable y una espera distintos. Si todas van a la columna «falta», acabará esperando la fabricación de 2 piezas que solo estaban mal etiquetadas.
 
 ## Lista de entrega y recuento
 
@@ -60,7 +60,7 @@ Parece posible pasar 3 de las 37 placas de M-10 a M-08. M-08 quedaría completo 
 3. ¿Estará el lote nuevo en obra antes de que toque M-10?
 4. ¿Se anotó el cambio con la fecha y el nombre de quien lo aprobó?
 
-Si alguna de las 4 respuestas es no, deje las piezas donde están. Un cambio sin anotar vuelve 2 semanas después en forma de 6 placas que faltan en M-10 y que nadie sabe explicar. Es la manta corta: si se tapa los hombros, se destapa los pies.
+Si alguna de las 4 respuestas es no, deje las piezas donde están. Un cambio sin anotar vuelve 2 semanas después en forma de 6 placas que faltan en M-10 y que nadie sabe explicar.
 
 ## ¿Puede seguir el montaje?
 

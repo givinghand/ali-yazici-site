@@ -6,6 +6,7 @@ answer: "TMMOB, the union of Turkish engineering chambers, recommends a gross fl
 date: 2026-12-30T17:50:00+03:00
 tags: ["mühendis-maaşı", "gündem", "temel-bilgi"]
 ---
+
 TMMOB announced the 2027 floor salary on 29 December 2026. A single number says little; set beside the hunger line and the minimum wage, it becomes clearer.
 
 ## The announced salary
@@ -24,6 +25,10 @@ The [TMMOB board](https://www.bmo.org.tr/2026/12/30/muhendis-mimar-ve-sehir-plan
 | Poverty line, family of 4 | 129,646 | 2,351 |
 
 The hunger line, poverty line and living cost are [TÜRK-İŞ data for December 2026](https://www.turkis.org.tr/turk-is-aralik-2026-aclik-ve-yoksulluk-siniri). The hunger line covers food only; the poverty line adds rent, transport and other essentials. The EUR column uses the central bank selling rate of 29 December (55.1496).
+
+<aside class="anlati" aria-label="Short example">
+<p>You can't tell whether a salary is high or low just from the figure; you look at whether it covers the rent, the kitchen and the bills. A minimum fee likewise makes sense only next to the hunger and poverty lines.</p>
+</aside>
 
 ## Change from 2026
 

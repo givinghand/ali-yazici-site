@@ -35,7 +35,7 @@ Der Test läuft von 10:00 bis 11:00 Uhr. Bediener, Fördertechnik-Team und Softw
 | D2 | 10:20–10:30 | 10 min | Keine Palette am Einlauf, RBG bereit und wartend | Bediener |
 | D3 | 10:22–10:26 | 4 min | Kein neuer Auftrag erhalten | Software |
 
-Wer die 3 Zeilen addiert, kommt auf 19 Minuten. D3 liegt aber innerhalb von D2: Weil keine Palette kam, hatte die Software keinen Auftrag zu vergeben. Dieselben Minuten zählen nicht 2-mal, der Stillstand beträgt also insgesamt **15 Minuten**. Lassen Sie die Zeile D3 stehen und vermerken Sie daneben: „überschneidet sich mit D2, nicht addiert“. Klingeln Telefon und Haustür gleichzeitig, haben Sie nicht 2-mal 5 Minuten verloren, sondern einmal.
+Wer die 3 Zeilen addiert, kommt auf 19 Minuten. D3 liegt aber innerhalb von D2: Weil keine Palette kam, hatte die Software keinen Auftrag zu vergeben. Dieselben Minuten zählen nicht 2-mal, der Stillstand beträgt also insgesamt **15 Minuten**. Lassen Sie die Zeile D3 stehen und vermerken Sie daneben: „überschneidet sich mit D2, nicht addiert“.
 
 ## Ein Protokoll, 2 Ergebnisse
 
@@ -65,8 +65,6 @@ Lassen Sie nach dem Test zuerst die Zeiten und erst danach die Quote unterschrei
 3. Lassen Sie die Vertreter beider Seiten Ursache und Zuständigkeit jedes Stillstands bestätigen. Eine strittige Zeile bleibt als „strittig“ markiert.
 4. Ist eine Zeile strittig, rechnen Sie die Quote auf beide Arten und nehmen beide in den Bericht auf.
 5. Nennen Sie die Vertragsklausel mit Testdauer, Zahl der Proben und Zielquote.
-
-Wer sich vor dem Spiel nicht einigt, wer die Zeit nimmt, wird sich danach auch über das Ergebnis streiten.
 
 Ein einstündiger Probelauf prüft das Protokoll selbst. Für die Abnahmequote gilt die Dauer aus dem Vertrag oder dem gewählten Verfahren. Wie sich FEM 9.222 und VDI 4486 unterscheiden, steht im Beitrag über [AS/RS-Normen](/de/posts/asrs-standards-guide-fem-en-vdi). Warum die Palette zu spät kam, ist eine eigene Aufgabe; siehe das [Beispiel zur Palettenspur](/de/posts/wms-wcs-plc-pallet-trace).
 

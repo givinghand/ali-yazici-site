@@ -13,12 +13,16 @@ Revise la armadura y los elementos embebidos mientras aún se ven, antes de horm
 Cómo corregir un defecto encontrado después lo decide el equipo técnico autorizado; el orden siguiente sirve para encontrarlo antes. El hormigón no espera ni perdona. Una vez vertido no hay botón de «un momento, que arreglo esto».
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Antes de meter el bizcocho en el horno, deja huevos, harina y molde preparados. Buscar un huevo con el horno ya caliente acaba en carreras.</p>
+<p>Antes de hacer un bizcocho deja en la encimera los huevos, la harina y el molde, para no descubrir con el horno caliente que faltan huevos. El día del hormigonado, la bomba, el vibrador y la cuadrilla deben estar listos antes de la primera hormigonera.</p>
 </aside>
 
 ## ¿Para qué una lista?
 
-El día del hormigonado la bomba está en obra y los camiones en camino; es fácil saltarse un punto. Una lista escrita hace el control en el mismo orden, lo haga quien lo haga, y apoya la aprobación. Los pilotos se saben el despegue de memoria y aun así leen la lista cada vez. No es falta de conocimiento, son las prisas.
+El día del hormigonado la bomba está en obra y los camiones en camino; es fácil saltarse un punto. Una lista escrita hace el control en el mismo orden, lo haga quien lo haga, y apoya la aprobación.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Los pilotos se saben de memoria los pasos del despegue y aun así leen la lista antes de cada vuelo, porque el error suele venir no de la ignorancia sino de saltarse un paso con las prisas. La lista previa al hormigonado hace lo mismo.</p>
+</aside>
 
 <div data-gorsel="kontrol-ac"></div>
 
@@ -46,7 +50,7 @@ El día del hormigonado la bomba está en obra y los camiones en camino; es fác
 - ¿Están lo bastante juntos, sobre todo bajo la armadura inferior del forjado?
 - ¿La armadura superior queda a su altura sobre los pies de pato?
 
-El recubrimiento es el impermeable de la armadura. Si queda fino, el acero se oxida y el óxido agrieta el hormigón desde dentro.
+Si el recubrimiento queda delgado, el acero se oxida y el óxido fisura el hormigón desde dentro.
 
 ## 4. Elementos embebidos
 

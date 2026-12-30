@@ -12,13 +12,9 @@ Si 80 m³ de béton étaient mesurés à la fin du mois dernier et 110 m³ à la
 
 Le mot turc est **hakediş**. Selon l’étape, il désigne la demande de paiement, l’évaluation ou le montant certifié. Suivons d’abord la logique de ce poste de béton, puis un tableau de 3 mois pour de la maçonnerie.
 
-<aside class="anlati" aria-label="Bref exemple">
-<p>En payant trois cageots de tomates, vous les comptez avec le vendeur ; si l’un est déjà réglé, vous le retirez du compte.</p>
-</aside>
-
 ## Pourquoi des situations ?
 
-Un bâtiment prend des mois, parfois des années. Si l’entreprise n’était payée qu’à la fin, elle devrait financer main-d’œuvre, matériaux et matériel tout ce temps. Le travail est donc **mesuré et payé par parties**, en général chaque mois : on mesure ce qui est fait à ce jour et on le paie. Ce document est le hakediş. Chez le coiffeur, on paie après chaque coupe, pas à la fin de l’année. La situation de travaux, c’est pareil, sauf que les 2 parties comptent d’abord les cheveux ensemble.
+Un bâtiment prend des mois, parfois des années. Si l’entreprise n’était payée qu’à la fin, elle devrait financer main-d’œuvre, matériaux et matériel tout ce temps. Le travail est donc **mesuré et payé par parties**, en général chaque mois : on mesure ce qui est fait à ce jour et on le paie. Ce document est le hakediş.
 
 ## Qui prépare, qui approuve ?
 
@@ -34,7 +30,11 @@ Le turc a un seul mot pour la demande, le certificat et le paiement ; [hakediş
 
 À chaque période, on mesure la quantité totale depuis le début et on la multiplie par le prix unitaire. On retire de cette valeur cumulée le total des périodes précédentes ; le reste est le paiement de la période.
 
-Ainsi, le travail déjà évalué n’est pas compté 2 fois, et une ancienne erreur de mesure se corrige dès que le total est rectifié. Le compteur électrique marche pareil : on ne vous demande pas votre consommation du mois, on soustrait l’ancien relevé du nouveau. Une erreur du mois dernier se corrige d’elle-même.
+Ainsi, le travail déjà évalué n’est pas compté 2 fois, et une ancienne erreur de mesure se corrige dès que le total est rectifié.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Le releveur ne vous demande pas ce que vous avez consommé ce mois-ci : il soustrait l’ancien index du nouveau. Dans un décompte aussi, on retranche les décomptes précédents du total exécuté à ce jour ; le reste est le montant de la période.</p>
+</aside>
 
 ## Un exemple simple
 
@@ -99,7 +99,9 @@ Le type de contrat décide de la mesure des paiements :
 - **Marché à prix unitaires :** chaque poste a un prix (m² de mur, m³ de béton) ; on paie ce qui est construit. L’exemple ci-dessus est de ce type.
 - **Marché au forfait (clé en main) :** le prix total est fixe ; les paiements suivent des **pourcentages** du planning, comme « gros œuvre à 40 % ».
 
-Le prix unitaire, c’est le taxi au compteur : on paie la distance parcourue. Le forfait, c’est la navette d’aéroport à prix fixe ; s’il y a des bouchons, c’est le chauffeur qui s’inquiète.
+<aside class="anlati" aria-label="Bref exemple">
+<p>En taxi au compteur, vous payez la distance parcourue ; pour un transfert d’aéroport à prix fixe, le tarif ne change pas même si le trajet s’allonge. Le marché à prix unitaires ressemble au premier, le forfait au second.</p>
+</aside>
 
 Et un travail hors contrat ? Il faut alors un nouveau prix ; voir [travaux supplémentaires et nouveaux prix](/fr/posts/variations-and-new-unit-rates).
 

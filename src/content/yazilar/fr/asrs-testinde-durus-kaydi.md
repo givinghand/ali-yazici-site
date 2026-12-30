@@ -35,7 +35,7 @@ L’essai va de 10:00 à 11:00. L’opérateur, l’équipe des convoyeurs et l�
 | D2 | 10:20–10:30 | 10 min | Pas de palette à l’entrée, transstockeur prêt et en attente | Opérateur |
 | D3 | 10:22–10:26 | 4 min | Aucune nouvelle tâche reçue | Logiciel |
 
-En additionnant les 3 lignes, on obtient 19 minutes. Mais D3 se trouve à l’intérieur de D2 : sans palette, le logiciel n’avait pas de tâche à donner. Les mêmes minutes ne se comptent pas 2 fois, l’arrêt total est donc de **15 minutes**. Gardez la ligne D3 et notez à côté : « recouvre D2, non ajouté ». Si le téléphone et la porte sonnent en même temps, vous n’avez pas perdu 2 fois 5 minutes, mais une seule.
+En additionnant les 3 lignes, on obtient 19 minutes. Mais D3 se trouve à l’intérieur de D2 : sans palette, le logiciel n’avait pas de tâche à donner. Les mêmes minutes ne se comptent pas 2 fois, l’arrêt total est donc de **15 minutes**. Gardez la ligne D3 et notez à côté : « recouvre D2, non ajouté ».
 
 ## Un relevé, 2 résultats
 
@@ -65,8 +65,6 @@ Faites ce contrôle : **temps de marche + arrêts comptés + temps exclu = temp
 3. Faites valider par les représentants des 2 parties la cause et le responsable de chaque arrêt. Une ligne contestée reste marquée « contestée ».
 4. Si une ligne est contestée, calculez le taux des 2 façons et mettez les deux dans le rapport.
 5. Citez la clause du contrat qui fixe la durée de l’essai, le nombre d’échantillons et le taux visé.
-
-Ceux qui ne se sont pas mis d’accord sur qui tient le chrono ne le seront pas non plus sur le score.
 
 Un essai d’une heure sert à éprouver le relevé lui-même. Pour le taux de réception, prenez la durée prévue au contrat ou par la méthode choisie. L’article sur les [normes AS/RS](/fr/posts/asrs-standards-guide-fem-en-vdi) explique la différence entre FEM 9.222 et VDI 4486. Chercher pourquoi la palette était en retard est un autre travail ; voyez l’[exemple de suivi d’une palette](/fr/posts/wms-wcs-plc-pallet-trace).
 

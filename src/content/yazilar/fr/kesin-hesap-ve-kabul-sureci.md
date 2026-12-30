@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [décompte final, réception provisoire, réception définitive, garantie, bureau technique]
 ---
 
-Un sous-traitant a peut-être fini la réparation. Si l’équipe de contrôle ne l’a pas encore vue, laissez la ligne à « Corrigé, en attente de validation ». Ajoutez au dossier de réception le nom de la personne qui a vérifié, la date du contrôle et les photos. Une fois le plombier parti, vous ouvrez vous-même le robinet. C’est réglé quand vous voyez qu’il ne goutte plus.
+Un sous-traitant a peut-être fini la réparation. Si l’équipe de contrôle ne l’a pas encore vue, laissez la ligne à « Corrigé, en attente de validation ». Ajoutez au dossier de réception le nom de la personne qui a vérifié, la date du contrôle et les photos.
 
 Une fois le chantier terminé, l’équipe de chantier vérifie les réparations pendant que l’équipe commerciale prépare le décompte final.
 
@@ -43,7 +43,7 @@ Un point est clos quand **le nom du vérificateur et la date du contrôle** sont
 
 ## 3. Quantités finales
 
-Le décompte final repose sur les **quantités finales** de tous les travaux faits. Si les feuilles de métré ont été tenues régulièrement, les quantités finales en sont en grande partie la somme. Sinon, il faudra peut-être ouvrir des ouvrages cachés pour les mesurer. La vérification des feuilles à chaque période est expliquée dans les [contrôles de la situation de travaux](/fr/posts/progress-payment-7-common-mistakes). C’est la différence entre garder ses reçus dans une boîte toute l’année et fouiller ses poches au moment des impôts.
+Le décompte final repose sur les **quantités finales** de tous les travaux faits. Si les feuilles de métré ont été tenues régulièrement, les quantités finales en sont en grande partie la somme. Sinon, il faudra peut-être ouvrir des ouvrages cachés pour les mesurer. La vérification des feuilles à chaque période est expliquée dans les [contrôles de la situation de travaux](/fr/posts/progress-payment-7-common-mistakes).
 
 ## 4. Le dossier du décompte final
 

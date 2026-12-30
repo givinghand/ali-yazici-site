@@ -72,7 +72,11 @@ Aus den 3 folgenden Fällen entstand dieses Verfahren. In allen 3 Fällen gab es
 
 ## 4. Auswahl
 
-Nehmen Sie das Angebot, das die Arbeit **fertig bringt**, nicht das billigste. Die Finanzkraft eines Nachunternehmers ist seine Fähigkeit, Löhne zu zahlen, und sie wird bei der Auswahl geprüft. Wer seine Leute nur mit Ihrer nächsten Abschlagszahlung bezahlen kann, ist mit leuchtender Tankanzeige losgefahren. Bleibt er liegen, sitzen Sie auf dem Beifahrersitz.
+Nehmen Sie das Angebot, das die Arbeit **fertig bringt**, nicht das billigste. Die Finanzkraft eines Nachunternehmers ist seine Fähigkeit, Löhne zu zahlen, und sie wird bei der Auswahl geprüft.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Wer mit fast leerem Tank zu einer langen Fahrt aufbricht, bleibt liegen. Ein Nachunternehmer, der seine Leute nur aus Ihrer Abschlagszahlung bezahlen kann, ist in derselben Lage, und wenn er liegen bleibt, steht auch Ihre Arbeit.</p>
+</aside>
 
 | Prüfung | Dokument / Weg | Warnzeichen |
 |---|---|---|
@@ -171,7 +175,11 @@ Kündigungsgründe werden einzeln genannt: Arbeitsstopp trotz Mitteilung, dauerh
 
 ## 6. Mobilisierung
 
-Bevor der Nachunternehmer auf die Baustelle kommt, gibt es ein Startgespräch; sein Protokoll wird Vertragsteil. Das ist wie beim Einzug in eine Mietwohnung: Die Kratzer an der Wand fotografiert man am ersten Tag.
+Bevor der Nachunternehmer auf die Baustelle kommt, gibt es ein Startgespräch; sein Protokoll wird Vertragsteil.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Bei der Übernahme einer Mietwohnung fotografieren Sie die Kratzer an den Wänden, damit sie Ihnen beim Auszug nicht angelastet werden. Die Anlaufbesprechung samt Protokoll, bevor der Nachunternehmer auf die Baustelle kommt, erfüllt denselben Zweck.</p>
+</aside>
 
 1. Die Leistungsmatrix wird vorgelesen, jede Zeile vom Vertreter des Nachunternehmers unterschrieben.
 2. Personalliste, Anmeldungen zur Sozialversicherung, HSE-Schulung und Gesundheitsnachweise werden eingesammelt; Zugangsausweise werden nur nach dieser Liste gedruckt.
@@ -224,7 +232,11 @@ Prüfen Sie Lohn- und Sozialversicherungsnachweise in jeder monatlichen Rechnung
 
 ## 8. Frühwarnung
 
-Die folgenden Zeichen werden in der Wochenprüfung bewertet; bei 2 oder mehr roten gibt es ein Gespräch auf Ebene der Projektleitung. Auch ein Auto zeigt eine Warnleuchte, bevor der Motor kaputtgeht. Beim Nachunternehmer sind es meist die 2 oder 3 Leute, die morgens beim Zählen fehlen.
+Die folgenden Zeichen werden in der Wochenprüfung bewertet; bei 2 oder mehr roten gibt es ein Gespräch auf Ebene der Projektleitung.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Im Auto leuchtet meist eine Warnlampe, bevor der Motor ausfällt. Beim Nachunternehmer sind die erste Warnung oft 2–3 Leute, die bei der Morgenzählung fehlen; lieber am selben Tag nachfragen als Wochen später.</p>
+</aside>
 
 | Zeichen | Grün | Gelb | Rot |
 |---|---|---|---|

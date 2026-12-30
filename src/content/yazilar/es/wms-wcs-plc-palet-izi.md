@@ -12,10 +12,6 @@ El pedido está abierto en el WMS, el transportador está vacío y el transeleva
 
 Juntos no demuestran si el palé salió de la estantería. Solo muestran que el pedido no se ha cerrado. Reduzca la búsqueda a un número de palé y lea sus registros en orden. El palé, las horas y la arquitectura de abajo son un ejemplo.
 
-<aside class="anlati" aria-label="Ejemplo breve">
-<p>Si la app dice “en preparación” cuando el repartidor llama a la puerta, la pantalla va por detrás. En el almacén, el pedido, la orden a la máquina y la señal del sensor son etapas distintas.</p>
-</aside>
-
 ## 3 sistemas, 3 tareas
 
 ![Recorrido del registro de un palé entre WMS, WCS y PLC](/yazilar/saha/palet-izi-es.svg)
@@ -69,8 +65,6 @@ Nombre un responsable de cada mensaje antes de empezar las pruebas. Durante un f
 | Orden al transelevador | WCS | PLC | 5 s | Responsable del WCS |
 | Señal de entrega | PLC | WCS | 30 s | Equipo de control |
 | Confirmación de stock | WCS | WMS | 10 s | Responsable del WCS |
-
-En una cocina compartida sin turnos de fregar, cuando el fregadero está lleno todos son inocentes.
 
 Los tiempos son ejemplos; tome los suyos de la lista de interfaces. Anote también la empresa de cada fila en la [matriz de alcance y responsabilidades](/es/glossary/interface-matrix).
 

@@ -19,7 +19,7 @@ Ich beschreibe nur, was ich auf den Baustellen gesehen habe, auf denen ich gearb
 | Aufzeichnungen | Rückfragen, Änderungen, Kontrollen und Fotos in einem System | Bautagebuch, Aufmaßblätter und Protokolle; mündliche Entscheidungen sollten am selben Tag aufgeschrieben werden |
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Vor dem Flug klären Sie den Pass nicht fünf Minuten vor Gate-Schluss, sondern vor der Abfahrt. Auch die Abnahme von Arbeiten, die verdeckt werden, gehört in den Ablauf.</p>
+<p>Vor einem Flug legen Sie den Pass schon zu Hause bereit, statt ihn am Gate zu suchen. Bei Zwischenabnahmen ist es genauso: Ist die zu verschließende Leistung nicht prüfbereit, muss die nächste Kolonne warten.</p>
 </aside>
 
 ## Genehmigung und Kontrolle

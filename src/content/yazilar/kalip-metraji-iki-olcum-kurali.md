@@ -10,11 +10,10 @@ tags: [metraj, kalıp, boşluk, minha, söve, ölçüm-kuralı, hakediş]
 
 Aynı perdeyi ölçen ekiplerden biri kapı boşluğunu düşmüş. Diğerinin cetvelinde boşluk duruyor, söveler ayrı yazılmış.
 
-Şerit metreyi yeniden açmadan önce sözleşmedeki ölçüm maddesini okuyun. 2 ekip aynı ölçüleri almış, fakat farklı kural uygulamış olabilir. Aşağıdaki perde ve 2 kural temsilîdir; kendi işinizde birim fiyat tarifini ya da sözleşmeyi esas alın. Evin alanını sorunca emlakçı brüt, siz net söylersiniz ya; ikiniz de haklısınızdır, ama aynı evden bahsettiğinizi anlamak biraz sürer.
-
+Şerit metreyi yeniden açmadan önce sözleşmedeki ölçüm maddesini okuyun. 2 ekip aynı ölçüleri almış, fakat farklı kural uygulamış olabilir. Aşağıdaki perde ve 2 kural temsilîdir; kendi işinizde birim fiyat tarifini ya da sözleşmeyi esas alın.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Bir masaya örtü alırken masanın üstünü ölçersiniz; cilacı ise kenar yüzlerini de işinin parçası sayabilir. İkisi de alan hesaplar ama kapsamları farklıdır.</p>
+<p>Evinizin alanı sorulduğunda emlakçı brüt, siz ise net metrekareyi söyleyebilirsiniz; ikiniz de doğru konuşursunuz ama aynı şeyi ölçmüyorsunuzdur. Kalıpta da iki ekip aynı perdeyi ölçüp farklı kurala göre farklı miktar bulabilir.</p>
 </aside>
 
 ## Tek proje
@@ -78,7 +77,7 @@ Aynı perdeden her katta 4 tane, binada 12 kat olsun. 2 kural arasındaki 2,78 m
 3. Söve, parapet ve alın gibi dönüş yüzeyleri ayrıca ölçülüyor mu?
 4. Aynı kural ana sözleşmede ve taşeron sözleşmesinde de geçerli mi?
 
-En pahalısı 4. sorudur. İşverenden 27,22 m² alıp taşerona 30,00 m² öderseniz fark her katta sizden çıkar. Mandalinayı kiloyla alıp taneyle satan, tanelerin iriliğine bakmadan kâr ettiğini söyleyemez.
+En pahalısı 4. sorudur. İşverenden 27,22 m² alıp taşerona 30,00 m² öderseniz fark her katta sizden çıkar.
 
 ## Şablona nasıl girilir?
 

@@ -8,16 +8,15 @@ updated: 2026-12-29
 tags: [kazanılmış-değer, EVM, maliyet-kontrol, planlama, raporlama]
 ---
 
-Bir tencere yemek yapacaksınız, malzeme paranızın %60’ı gitti. Soğan doğranmış, tencere hâlâ boş. Paranın çoğunu harcamak, yemeğin çoğunu pişirmek demek değildir.
+Paranın %60’ını harcamak, işin %60’ını bitirmek demek değildir.
 
 Önce tamamlanan işin bütçedeki karşılığını bulun. Bu tutarı aynı tarihte gerçekleşen maliyetle karşılaştırırsanız maliyet performansını, planlanan değerle karşılaştırırsanız programa göre ilerlemeyi ölçersiniz.
 
-Bu hesaba **kazanılmış değer yöntemi** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)) denir.
-
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Bir kitabın yarı parasını ödemiş olmanız yarısını okuduğunuzu göstermez. Projede de bütçenin yarısını harcamak işin yarısının bittiği anlamına gelmez.</p>
+<p>Yemek için ayırdığınız paranın %60’ını harcayıp soğanı doğradınız, ama tencere hâlâ boşsa yemeğin %60’ı pişmiş sayılmaz. Projede de harcanan para, tamamlanan işin ölçüsü değildir.</p>
 </aside>
+
+Bu hesaba **kazanılmış değer yöntemi** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)) denir.
 
 ## 3 temel büyüklük
 
@@ -64,7 +63,7 @@ Bütçesi (BAC) 10.000.000 TL olan bir işin kümülatif değerleri; aynı rakam
 
 **İlk ay:** CPI = 450.000 ÷ 480.000 = 0,9375. Harcanan her 1 TL, 0,94 TL'lik iş üretmiş. SPI = 450.000 ÷ 500.000 = 0,90; iş planın %10 gerisinde. Mevcut maliyet performansı sürerse EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
 
-**5. ay:** Tahmin bütçeyi **1.078.431 TL**, yani %10,8 aşıyor. İlk ayda bu fark 666.667 TL idi; 2. aydan sonra CPI 0,90 çevresinde sabitlendi. Sapma ilk aya özgü kalmamış, 4 ay boyunca aynı düzeyde sürmüştür. Kalan 4.900.000 TL'lik iş bütçeye sığacaksa bundan sonraki CPI'nin 4.900.000 ÷ 4.350.000 = 1,13 olması gerekir. Bugüne kadarki değer 0,90 olduğuna göre bu hedef için neyin değişeceğini kalem kalem yazın; yazılamıyorsa bütçe revizyonunu bu ay görüşün. Bir haftalık kaçamakla 4 aydır süren alışkanlık arasındaki farktır bu. İlki telafi edilir, ikincisi için beslenme düzenini değiştirmek gerekir.
+**5. ay:** Tahmin bütçeyi **1.078.431 TL**, yani %10,8 aşıyor. İlk ayda bu fark 666.667 TL idi; 2. aydan sonra CPI 0,90 çevresinde sabitlendi. Sapma ilk aya özgü kalmamış, 4 ay boyunca aynı düzeyde sürmüştür. Kalan 4.900.000 TL'lik iş bütçeye sığacaksa bundan sonraki CPI'nin 4.900.000 ÷ 4.350.000 = 1,13 olması gerekir. Bugüne kadarki değer 0,90 olduğuna göre bu hedef için neyin değişeceğini kalem kalem yazın; yazılamıyorsa bütçe revizyonunu bu ay görüşün.
 
 ## Pratik kullanım
 
@@ -75,7 +74,7 @@ Bütçesi (BAC) 10.000.000 TL olan bir işin kümülatif değerleri; aynı rakam
 
 ## EVM ne söylemez?
 
-EVM bir sorunun varlığını ve büyüklüğünü gösterir, **nedenini** göstermez. CPI düşükse; verim mi düştü, fire mi arttı, birim fiyat mı yükseldi? Bunun cevabı kalem bazında analizdedir. Ateşiniz 39 çıktıysa hasta olduğunuzu bilirsiniz, neden hasta olduğunuzu değil. Derece işini yapmıştır, gerisi doktorundur.
+EVM bir sorunun varlığını ve büyüklüğünü gösterir, **nedenini** göstermez. CPI düşükse; verim mi düştü, fire mi arttı, birim fiyat mı yükseldi? Bunun cevabı kalem bazında analizdedir.
 
 ## EVM kurulum kontrol listesi
 

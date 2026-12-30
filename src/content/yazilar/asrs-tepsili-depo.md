@@ -8,7 +8,7 @@ updated: 2026-12-29
 tags: [AS/RS, tepsili-depo, depo, yedek-parça, raf-sistemleri]
 ---
 
-Bir rafta 2 m'lik profil, yanında küçük bir motor, onun yanında açık bir vida kutusu. Bu ürünler ne palete ne kasaya düzgün sığar. Tepsili depo sorunu yükü değil, yükün altındaki yüzeyi standart yaparak çözer. Fırıncı da böyle yapar: poğaça, simit, kurabiye ayrı ayrı biçimdedir, ama hepsi fırına aynı tepsiyle girer.
+Bir rafta 2 m'lik profil, yanında küçük bir motor, onun yanında açık bir vida kutusu. Bu ürünler ne palete ne kasaya düzgün sığar. Tepsili depo sorunu yükü değil, yükün altındaki yüzeyi standart yaparak çözer.
 
 
 <aside class="anlati" aria-label="Kısa örnek">
@@ -21,7 +21,7 @@ Bir rafta 2 m'lik profil, yanında küçük bir motor, onun yanında açık bir 
 
 Tepsi rafta kenarlarından destek alır. Makine tepsiyi çekip üstüne alır, koridor başındaki istasyona bırakır. Operatör gereken parçayı alır, tepsi rafa döner. 2 istasyon varsa operatör birinde çalışırken makine öbür tepsiyi hazırlar.
 
-Yazılım parçanın yalnız hangi tepside değil, tepsinin neresinde olduğunu da tutabilir. Bir tepsiye birden çok ürün konduğunda bu kayıt şarttır. “Makas mutfakta” demekle “makas üst çekmecenin sol gözünde” demek arasındaki fark, acelesi olan herkese tanıdıktır.
+Yazılım parçanın yalnız hangi tepside değil, tepsinin neresinde olduğunu da tutabilir. Bir tepsiye birden çok ürün konduğunda bu kayıt şarttır.
 
 ## Modülün ölçüleri
 

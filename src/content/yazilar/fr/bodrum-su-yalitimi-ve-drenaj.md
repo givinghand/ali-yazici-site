@@ -10,7 +10,7 @@ tags: [étanchéité, drainage, sous-sol, fondation, membrane]
 L’eau est patiente. Elle attend des années autour du bâtiment et trouve le seul vide que vous avez laissé. L’humidité d’un sous-sol vient rarement d’un mauvais produit, mais d’un endroit oublié où 2 matériaux se rencontrent.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Quand il pleut, vous mettez un chiffon sous la fenêtre ; tant que l’entrée d’eau n’est pas trouvée, vous changez de chiffon. Masquer seulement l’humidité visible d’une cave soulage aussi peu de temps.</p>
+<p>Si votre fenêtre fuit quand il pleut, poser un chiffon à l’intérieur ne sauve que la journée : il faut trouver par où l’eau entre à l’extérieur et boucher cet endroit. En sous-sol aussi, masquer l’humidité seulement de l’intérieur reste provisoire.</p>
 </aside>
 
 ## Par où l’eau entre-t-elle ?
@@ -27,7 +27,7 @@ La forme de la tache donne la cause. Des points réguliers, ce sont les tiges ;
 
 ## Étanchéité et drainage
 
-On confond souvent ces 2 travaux. L’étanchéité est l’imperméable, le drain est l’auvent sous lequel vous vous abritez. Sous une pluie continue, l’imperméable seul finit par vous laisser mouillé.
+On confond souvent ces 2 travaux. L’étanchéité empêche l’eau d’entrer, tandis que le drainage l’évacue avant qu’elle ne pèse sur l’étanchéité.
 
 Le **drainage** recueille l’eau autour de la fondation dans un tuyau perforé et l’éloigne ; elle ne peut plus pousser sur le mur. L’**étanchéité** arrête l’humidité et l’eau qui restent. Si la nappe est au-dessus de la fondation, le drain seul ne suffit pas ; il faut un revêtement continu prévu pour l’eau sous pression.
 

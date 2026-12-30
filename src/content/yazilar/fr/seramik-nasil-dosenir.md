@@ -10,7 +10,7 @@ tags: [carrelage, colle, joint, métré, finitions]
 Un carrelage se soulève avec fracas. Une nuit d’hiver, on entend comme une explosion, et le matin 4 carreaux forment une tente. La cause est presque toujours la même : creux dessous, serré au bord.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>En posant une nappe depuis un coin, vous ne voulez pas d’une bande de deux doigts de l’autre côté. Commencer le carrelage dans un coin au hasard peut laisser des coupes très étroites à la porte.</p>
+<p>Si vous posez un revêtement d’étagère à motifs en partant d’un bout, il peut rester une bande très étroite à l’autre. Pour le carrelage aussi, mesurez depuis le milieu de la pièce et essayez le calepinage avant le premier carreau : aucune coupe étroite à la porte.</p>
 </aside>
 
 ## Choisir les carreaux
@@ -24,10 +24,6 @@ Un carrelage se soulève avec fracas. Une nuit d’hiver, on entend comme une ex
 
 Teinte et calibre doivent être identiques sur toutes les boîtes. Gardez 1–2 boîtes du même lot.
 
-<aside class="anlati" aria-label="Bref exemple">
-<p>Deux teintes de carreaux identiques le jour peuvent transformer le sol en damier le soir, lumière allumée.</p>
-</aside>
-
 ## Les codes de colle
 
 - **C1 :** colle ciment normale. Intérieur, petits carreaux absorbants.
@@ -35,7 +31,7 @@ Teinte et calibre doivent être identiques sur toutes les boîtes. Gardez 1–2 
 - **T :** ne glisse pas au mur. **E :** temps ouvert long.
 - **S1, S2 :** déformable. Plancher chauffant, balcon, grands formats.
 
-Coller du 60 × 120 cm en grès cérame avec C1, c’est accrocher un tableau au réfrigérateur avec du ruban de papier : cela tient un moment.
+Une colle C1 ne suffit pas pour du grès cérame 60 × 120 cm ; le carreau peut se décoller au bout d’un moment.
 
 La consommation dépend du peigne : environ 3–4 kg par m² en 8 mm, 5–7 kg en 10 mm avec double encollage.
 

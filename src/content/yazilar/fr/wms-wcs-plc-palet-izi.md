@@ -12,10 +12,6 @@ La commande est ouverte dans le WMS, le convoyeur est vide et le transstockeur e
 
 Ensemble, ils ne prouvent pas que la palette a quitté le rayonnage. Ils montrent seulement que la commande n’est pas close. Limitez la recherche à un numéro de palette et lisez ses enregistrements dans l’ordre. La palette, les heures et l’architecture ci-dessous sont un exemple.
 
-<aside class="anlati" aria-label="Bref exemple">
-<p>Si l’application affiche « en préparation » quand le livreur sonne, l’écran est en retard sur la réalité. En entrepôt aussi, commande, ordre machine et signal capteur décrivent des étapes différentes.</p>
-</aside>
-
 ## 3 systèmes, 3 rôles
 
 ![Parcours de l’enregistrement d’une palette entre WMS, WCS et automate](/yazilar/saha/palet-izi-fr.svg)
@@ -69,8 +65,6 @@ Nommez un responsable pour chaque message avant le début des essais. En cas de 
 | Ordre au transstockeur | WCS | PLC | 5 s | Responsable WCS |
 | Signal de transfert | PLC | WCS | 30 s | Équipe automatisme |
 | Confirmation du stock | WCS | WMS | 10 s | Responsable WCS |
-
-Dans une cuisine partagée sans tour de vaisselle, tout le monde est innocent quand l’évier déborde.
 
 Les délais sont des exemples ; prenez les vôtres dans la liste des interfaces. Inscrivez aussi l’entreprise de chaque ligne dans la [matrice de périmètre et de responsabilités](/fr/glossary/interface-matrix).
 

@@ -10,14 +10,14 @@ tags: ["maliyet"]
 When people budget for a house, they work out the steel, concrete and labour, but the municipal cashier is often left to the end. Yet without some of these payments you cannot get a building permit or an occupancy permit. Below I explain in order which payment comes up when.
 
 <aside class="anlati" aria-label="Short example">
-<p>A family budgets only for the hotel and forgets the road tolls and parking; on day one the cash already falls short.</p>
+<p>A family that budgets only the hotel for a holiday finds its money running short once the motorway tolls and parking fees start. The same surprise happens when building a house if municipal fees aren't in the budget from the start.</p>
 </aside>
 
 ## The logic behind the payments
 
 It helps to split payments to the municipality into 3 groups. A fee (harç) is charged for a permit, approval or review carried out by the municipality. A contribution is your share of the cost of works such as a road, water main or sewer built in front of your plot. A service charge pays for a specific service, such as opening a connection.
 
-The main legal basis for the fees is Law No. 2464 on Municipal Revenues. The amount applied is not the same everywhere; it varies with the municipality's tariff, the building's area and its type of use. What an acquaintance building in the next district paid is like the price tag in another shop: it gives you an idea, but it is not your bill.
+The main legal basis for the fees is Law No. 2464 on Municipal Revenues. The amount applied is not the same everywhere; it varies with the municipality's tariff, the building's area and its type of use. What an acquaintance paid to build in the next district gives you an idea, but it doesn't replace your own calculation.
 
 If your plot lies outside municipal boundaries, permit procedures usually go through the special provincial administration. In metropolitan cities, authority may be shared between the district municipality, the metropolitan municipality and the water authority. Find out which door to knock on before you start.
 
@@ -62,7 +62,7 @@ Once the house is complete, do not forget to file your property tax declaration.
 
 The most reliable way is to go to the municipality with your block and parcel numbers and ask the zoning and revenue offices for the current tariff. Take along the approximate construction area, the number of storeys and the intended use. If you have a preliminary design, the calculation will be far more realistic.
 
-Write the items not paid to the municipality in a separate column: design services, soil investigation, building inspection, SGK premiums, electricity and natural gas connections, and land registry transactions. If these get mixed up, the total comes out short. Like splitting a shopping list by aisle, separating whom you will pay makes it less likely you forget something.
+Write the items not paid to the municipality in a separate column: design services, soil investigation, building inspection, SGK premiums, electricity and natural gas connections, and land registry transactions. If these get mixed up, the total comes out short. Once you separate who gets paid, you are less likely to forget something.
 
 Tariffs may be updated when the year changes. If your permit application falls near the end of the year, ask which year's tariff will apply. If an exemption or discount is possible, find out before paying, and keep all your receipts.
 

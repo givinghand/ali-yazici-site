@@ -6,6 +6,7 @@ answer: "TMMOB, der Dachverband der Ingenieurkammern, empfiehlt für 2027 ein Mi
 date: 2026-12-30T17:50:00+03:00
 tags: ["mühendis-maaşı", "gündem", "temel-bilgi"]
 ---
+
 TMMOB hat am 29. Dezember 2026 das Mindestgehalt für 2027 bekannt gegeben. Eine Zahl allein sagt wenig; neben Hungergrenze und Mindestlohn wird sie verständlich.
 
 ## Das empfohlene Gehalt
@@ -24,6 +25,10 @@ Der [TMMOB-Vorstand](https://www.bmo.org.tr/2026/12/30/muhendis-mimar-ve-sehir-p
 | Armutsgrenze, 4 Personen | 129.646 | 2.351 |
 
 Hungergrenze, Armutsgrenze und Lebenshaltungskosten stammen von [TÜRK-İŞ, Dezember 2026](https://www.turkis.org.tr/turk-is-aralik-2026-aclik-ve-yoksulluk-siniri). Die Hungergrenze umfasst nur Lebensmittel; die Armutsgrenze auch Miete, Verkehr und weitere Grundausgaben. EUR zum Verkaufskurs der Zentralbank vom 29. Dezember (55,1496).
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Ob ein Gehalt hoch oder niedrig ist, erkennt man nicht an der Zahl allein, sondern daran, ob es für Miete, Küche und Rechnungen reicht. Auch ein Mindestentgelt bekommt erst neben Hunger- und Armutsgrenze eine Bedeutung.</p>
+</aside>
 
 ## Änderung seit 2026
 

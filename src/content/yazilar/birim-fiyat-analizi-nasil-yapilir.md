@@ -33,7 +33,11 @@ Bir ekibin günlük üretimi fiyatı nasıl etkiler? Malzeme miktarları projede
 
 ## Fire ve zayiat
 
-Fire her kalemde farklı nedenle oluşur: hazır betonda pompa ve kalıp kaybı, donatıda kesim artığı ve bindirme, seramikte kesim ve kırılma. Tek bir genel oran yerine her kalemin fire oranını ve gerekçesini ayrı yazın. Patates soyarken kabuğu, gömlek dikerken kumaşın kenarı gider; ikisinin de adı firedir ama oranı aynı değildir.
+Fire her kalemde farklı nedenle oluşur: hazır betonda pompa ve kalıp kaybı, donatıda kesim artığı ve bindirme, seramikte kesim ve kırılma. Tek bir genel oran yerine her kalemin fire oranını ve gerekçesini ayrı yazın.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Patates soyarken kabuğu gider, gömlek dikerken de kumaşın kenarı artar; ikisi de firedir ama oranları aynı değildir. Demirde, seramikte ve kalıpta da fire oranını her kalem için ayrı belirlemek gerekir.</p>
+</aside>
 
 ## Genel gider ve kâr
 

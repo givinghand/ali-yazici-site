@@ -13,7 +13,7 @@ Le rapport journalier indique 120 minutes d’attente. Entre-temps, une partie d
 Les horaires, l’effectif et le planning de cet exemple sont fictifs. Aucun relevé d’un projet précis n’a été utilisé.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>La navette tombe en panne : trois des huit prennent le bus, cinq attendent. « La navette a été arrêtée une heure » ne prouve pas que les huit ont perdu une heure.</p>
+<p>Si la navette tombe en panne, que 3 personnes sur 8 prennent le bus et que 5 attendent, on ne peut pas dire que tous ont perdu une heure. Pour l’attente de grue aussi, ceux qui passent à une autre tâche se comptent à part.</p>
 </aside>
 
 ## Le travail s’arrête à 10:00

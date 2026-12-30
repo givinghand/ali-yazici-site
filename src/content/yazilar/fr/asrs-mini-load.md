@@ -11,11 +11,7 @@ tags: [AS/RS, mini-load, entrepôt, préparation de commandes, rayonnage]
 Pour une boîte de vis, inutile de descendre une palette entière. Les petites pièces sont rangées dans des bacs et, à la commande, seul le bon bac vient à l’opérateur. C’est le travail du mini-load : la machine, le rayonnage et l’allée du stockage de palettes rétrécissent, et le mouvement s’accélère.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Pour une boîte de médicaments, le pharmacien ne vide pas toute l’armoire sur le comptoir : il tire le bon tiroir. Dans un mini-load, c’est la machine qui l’apporte.</p>
-</aside>
-
-<aside class="anlati" aria-label="Bref exemple">
-<p>Souvenez-vous du jour où vous avez ouvert tous les cartons de la cave pour une vis. Étiquetez-les et gardez les pièces courantes à portée de main : la recherche raccourcit.</p>
+<p>Quand vous demandez un médicament à la pharmacie, on ne descend pas toute l’étagère sur le comptoir : on ouvre seulement le tiroir où il se trouve et on prend la boîte. Dans un système mini-load aussi, la machine ne prélève que le bac demandé parmi tous ceux du rayonnage et l’apporte à l’opérateur.</p>
 </aside>
 
 ## Comment ça marche ?

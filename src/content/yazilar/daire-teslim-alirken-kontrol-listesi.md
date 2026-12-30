@@ -12,9 +12,8 @@ Anahtar elinize verildiği an herkes gülümser, fotoğraf çekilir ve kimse klo
 
 Yanınıza şunları alın: telefon ve şarj aleti, küçük terazi, metre, el feneri, 1 bilye, renkli bant, su şişesi ve kalem.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Yeni bir telefon alırken kutusunun parlaklığına bakıp eve dönmezsiniz; ekranı, şarjı ve kamerayı dener, kusuru o anda kaydedersiniz.</p>
+<p>Yeni telefon alırken yalnız kutusuna bakıp çıkmazsınız; ekranı, şarjı ve kamerayı dener, bir kusur görürseniz hemen kayda geçirtirsiniz. Daire teslim alırken de muslukları, prizleri ve kapıları tek tek deneyin.</p>
 </aside>
 
 ## Nasıl gezilir?

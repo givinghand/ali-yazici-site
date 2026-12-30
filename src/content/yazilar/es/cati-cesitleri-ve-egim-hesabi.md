@@ -7,10 +7,10 @@ date: 2026-12-28
 tags: [tejado, pendiente-de-tejado, tejas, mediciones, osb]
 ---
 
-El tejado es el paraguas del edificio. Si lo inclina un poco, el agua resbala; si lo pone muy plano se acumula, y muy derecho se lo lleva el viento. La pendiente busca ese mismo equilibrio.
+La pendiente de una cubierta busca el equilibrio entre evacuar el agua y la carga de viento: con poca pendiente el agua se queda y una cubierta empinada recibe más viento.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Medida con regla en el mapa, la cuesta parece corta, pero las piernas notan la pendiente. En una cubierta tampoco coinciden la superficie en planta y la inclinada que se cubre.</p>
+<p>Una calle en cuesta parece corta en el mapa, pero al caminarla recorre más distancia por la pendiente. En una cubierta la superficie inclinada también es mayor que la de la planta; si compra el material según la planta, le faltará.</p>
 </aside>
 
 ## Tipos de tejado

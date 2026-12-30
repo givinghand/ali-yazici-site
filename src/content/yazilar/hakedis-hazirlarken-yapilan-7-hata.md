@@ -10,16 +10,13 @@ tags: [hakediş, teknik-ofis, taşeron, metraj]
 
 84 taşeronun hakedişini takip ederken şunu gördüm. Hesabın tutması tek başına yetmiyor. Bir kalemi kontrol ederken önce ölçüye, sonra imzalı ataşmana ve sözleşme satırına bakmak gerekiyor.
 
-Kasada fişin toplamı doğru çıkabilir. Sepete hiç almadığınız bir şey okutulduysa toplama yine doğrudur, siz yine fazla ödersiniz.
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Market kasasında fişin toplaması doğru olabilir. Ama sepetinize hiç koymadığınız bir ürün de okutulduysa, toplam doğru çıksa bile cebinizden fazla para çıkar. Hakedişte de toplama bakmadan önce her kalemin gerçekten yapılıp yapılmadığına bakılır.</p>
+</aside>
 
 Aşağıdaki 7 hata bu sıranın bir adımı atlandığında ortaya çıkıyor.
 
 <nav class="dz" aria-label="Doğrudan geçiş"><a href="#2-ataşmanı-geciktirmek">Ataşmana geç</a><a href="#4-ezbere-kesinti">Kesintiye geç</a></nav>
-
-
-<aside class="anlati" aria-label="Kısa örnek">
-<p>Arkadaşınızla hesabı bölüşürken önce geçen hafta ödediği kısmı çıkarmazsanız aynı yemeğe iki kez para verirsiniz. Hakedişte de birikimli miktarı bu dönemin miktarı sanmak aynı yanlışı büyütür.</p>
-</aside>
 
 ## 1. Sahada doğrulamamak
 

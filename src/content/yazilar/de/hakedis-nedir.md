@@ -12,13 +12,9 @@ Waren Ende letzten Monats 80 m³ Beton gemessen und Ende dieses Monats 110 m³, 
 
 Das türkische Wort ist **hakediş**. Je nach Stufe kann hakediş den Antrag auf Zahlung, die Bewertung oder den freigegebenen Betrag meinen. Zuerst folgen wir der Logik dieser Betonposition, dann einer Tabelle über 3 Monate für Mauerwerk.
 
-<aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Beim Bezahlen von drei Kisten Tomaten zählen Sie mit dem Händler nach; ist eine schon bezahlt, ziehen Sie sie ab.</p>
-</aside>
-
 ## Wozu Abschlagsrechnungen?
 
-Ein Bau dauert Monate, manchmal Jahre. Würde der Auftragnehmer erst am Ende bezahlt, müsste er Lohn, Material und Gerät die ganze Zeit vorfinanzieren. Deshalb wird die Arbeit **in Teilen gemessen und in Teilen bezahlt**, meist monatlich: Die bis heute erledigte Arbeit wird gemessen und bezahlt. Dieses Zahlungsdokument ist der hakediş. Beim Friseur zahlt man nach jedem Schnitt und nicht erst am Jahresende. So ist es auch hier, nur zählen vorher beide Seiten gemeinsam die Haare.
+Ein Bau dauert Monate, manchmal Jahre. Würde der Auftragnehmer erst am Ende bezahlt, müsste er Lohn, Material und Gerät die ganze Zeit vorfinanzieren. Deshalb wird die Arbeit **in Teilen gemessen und in Teilen bezahlt**, meist monatlich: Die bis heute erledigte Arbeit wird gemessen und bezahlt. Dieses Zahlungsdokument ist der hakediş.
 
 ## Wer erstellt, wer gibt frei?
 
@@ -34,7 +30,11 @@ Türkisch hat ein Wort für Antrag, Bescheinigung und Zahlung; [hakediş auf Eng
 
 In jedem Zeitraum wird die gesamte Menge seit Beginn gemessen und mit dem Einheitspreis multipliziert. Von diesem kumulierten Wert wird die Summe der früheren Zeiträume abgezogen; der Rest ist die Zahlung dieses Zeitraums.
 
-So wird bereits bewertete Arbeit nicht doppelt gezählt, und ein alter Messfehler schließt sich, sobald die Summe stimmt. Der Stromzähler arbeitet genauso: Niemand fragt, was Sie diesen Monat verbraucht haben, man zieht den alten Stand vom neuen ab. Wurde letzten Monat falsch abgelesen, gleicht sich das jetzt aus.
+So wird bereits bewertete Arbeit nicht doppelt gezählt, und ein alter Messfehler schließt sich, sobald die Summe stimmt.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Der Stromableser fragt nicht, wie viel Sie diesen Monat verbraucht haben; er zieht den vorigen Zählerstand vom letzten ab. Auch bei der Abschlagsrechnung werden die früheren Abrechnungen von der bisherigen Gesamtleistung abgezogen, der Rest ist der Betrag dieser Periode.</p>
+</aside>
 
 ## Ein einfaches Beispiel
 
@@ -99,7 +99,9 @@ Die Vertragsart bestimmt, wie Zahlungen gemessen werden:
 - **Einheitspreisvertrag:** Jede Position hat einen Preis (m² Wand, m³ Beton); bezahlt wird, was gebaut ist. Das Beispiel oben gehört dazu.
 - **Pauschalvertrag (schlüsselfertig):** Der Gesamtpreis steht fest; Zahlungen folgen **Prozentsätzen** im Plan, etwa „Rohbau 40 % fertig“.
 
-Der Einheitspreis ist das Taxi mit laufendem Taxameter: Sie zahlen die gefahrene Strecke. Die Pauschale ist der Flughafentransfer zum Festpreis; steht man im Stau, ärgert sich der Fahrer.
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Im Taxi mit Taxameter zahlen Sie für die gefahrene Strecke; bei einem Flughafentransfer zum Festpreis bleibt der Preis gleich, auch wenn der Weg länger wird. Der Einheitspreisvertrag gleicht dem ersten, der Pauschalvertrag dem zweiten.</p>
+</aside>
 
 Und Arbeit außerhalb des Vertrags? Dann braucht es einen neuen Preis; siehe [Nachträge und neue Einheitspreise](/de/posts/variations-and-new-unit-rates).
 

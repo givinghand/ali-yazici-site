@@ -10,7 +10,7 @@ tags: [Dokumentenlenkung, Revision, RFI, technisches Büro, Qualität]
 
 3 Kopien der Revision A gingen auf die Baustelle. 2 kamen zurück, die dritte liegt beim Bewehrungstrupp. Revision B ist vielleicht freigegeben, aber die alte Zeichnung kann noch benutzt werden. Verfolgen Sie Antwortdatum, Verteilung und Rückholung getrennt.
 
-Arbeit nach einer überholten Zeichnung kann Nacharbeit bedeuten. Verfolgen Sie beim Ausgeben der neuen Revision jede Kopie, auch die alte Datei auf dem Tablet. Wer umzieht und niemandem Bescheid sagt, dessen Post geht weiter an die alte Adresse. Dem Briefträger kann man das kaum vorwerfen.
+Arbeit nach einer überholten Zeichnung kann Nacharbeit bedeuten. Verfolgen Sie beim Ausgeben der neuen Revision jede Kopie, auch die alte Datei auf dem Tablet.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
 <p>Die neue Fahrkarte ist auf dem Handy, doch Sie richten sich nach der alten in der Tasche. Beide zeigen dieselbe Reise, aber nur eine gilt noch.</p>

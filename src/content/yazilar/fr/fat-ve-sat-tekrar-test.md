@@ -10,10 +10,10 @@ tags: [AS/RS, FAT, SAT, essai de réception, entrepôt automatisé, transstockeu
 
 Un contrôle de gabarit de palette a été validé en usine. Puis le convoyeur d’entrée a été remplacé sur site. Quelle partie de l’essai reste valable ?
 
-Pas tout, mais pas rien non plus. Avancez ligne par ligne : qu’a-t-on essayé en usine, et qu’est-ce qui a changé sur site ? Les équipements, versions et dimensions ci-dessous sont un exemple. Vous avez essayé la voiture chez le concessionnaire, puis changé les pneus. Inutile de retester le moteur, mais un coup de frein s’impose.
+Pas tout, mais pas rien non plus. Avancez ligne par ligne : qu’a-t-on essayé en usine, et qu’est-ce qui a changé sur site ? Les équipements, versions et dimensions ci-dessous sont un exemple.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>La machine à café qui marchait en magasin peut ne pas convenir à votre prise. Un équipement réceptionné en usine travaille aussi pour la première fois avec le logiciel, les capteurs et les convoyeurs du site.</p>
+<p>Si vous avez essayé une voiture en concession puis changé ses pneus, inutile de retester le moteur, mais mieux vaut vérifier le freinage. À la réception sur site aussi, on refait les essais liés à ce qui a changé.</p>
 </aside>
 
 ## Ce que mesurent FAT et SAT
@@ -37,7 +37,7 @@ Pour chaque point clos en usine, demandez sur site :
 3. **Même charge ?** Le type de palette, la hauteur de charge et le poids correspondent-ils à l’essai en usine ?
 4. **Même interface ?** L’équipement en amont ou en aval, le niveau, la vitesse ou la liste des signaux ont-ils changé ?
 
-Si les 4 réponses sont « identique », le point reste clos. Si l’une est « changé », notez quelle mesure est touchée. Si un seul ingrédient change, on ne réinvente pas la recette : on goûte là où il est entré.
+Si les 4 réponses sont « identique », le point reste clos. Si l’une est « changé », notez quelle mesure est touchée.
 
 ## Exemple : contrôle de gabarit
 

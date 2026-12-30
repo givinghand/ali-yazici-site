@@ -10,7 +10,7 @@ tags: [envanter, malzeme-takibi, sevkiyat, taşeron, çelik-montaj, otomatik-dep
 
 Sahada 11.400 kiriş var, ekip yine de duruyor. Çünkü beklediği parça kiriş değil, deprem çaprazı.
 
-Çelik işlerinde ürün çeşidi çoktur: 15 çeşit cıvata, somun, kiriş, ayak, deprem kolonu, çapraz, sigma profil. Toplam tonaja bakarak hangisinin biteceğini göremezsiniz. Aşağıdaki düzen her ürünü kod bazında, fabrikadan montajın bittiği yere kadar izler. Örnekteki kodlar ve sayılar temsilîdir. Mutfakta 5 kilo un, 30 yumurta olması kek yapabileceğiniz anlamına gelmez; kabartma tozu yoksa fırını yakmanın faydası yok.
+Çelik işlerinde ürün çeşidi çoktur: 15 çeşit cıvata, somun, kiriş, ayak, deprem kolonu, çapraz, sigma profil. Toplam tonaja bakarak hangisinin biteceğini göremezsiniz. Aşağıdaki düzen her ürünü kod bazında, fabrikadan montajın bittiği yere kadar izler. Örnekteki kodlar ve sayılar temsilîdir.
 
 
 <aside class="anlati" aria-label="Kısa örnek">
@@ -61,11 +61,15 @@ Aynı tablonun farkları malzemenin nerede olduğunu verir:
 | CV-16 | 29.790 | 21.000 | 9.000 |
 | SM-16 | 35.790 | 15.000 | 9.000 |
 
-Bu sayılar kayıttan çıkar. Depoda gerçekten 2.700 kiriş olup olmadığını yalnızca sayım gösterir. Buzdolabı listesinde süt yazıyor olabilir. Sütün olup olmadığını kapağı açınca öğrenirsiniz.
+Bu sayılar kayıttan çıkar. Depoda gerçekten 2.700 kiriş olup olmadığını yalnızca sayım gösterir.
 
 ## Ürün kod listesi
 
 Takip, herkesin aynı koda bakmasıyla başlar. Üretici, depo ve taşeron aynı ürüne farklı ad verirse 3 liste hiçbir zaman tutmaz.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Mutfakta 5 kilo un ve 30 yumurta olsa bile kabartma tozu yoksa keki yapamazsınız. Şantiyede de toplam tonaj yeterli görünürken eksik bir bağlantı parçası montajı durdurur.</p>
+</aside>
 
 - **Her farklı ürüne ayrı kod verin.** Boyu, kalınlığı, delik düzeni ya da kaplaması değişen parça ayrı üründür. M16×40 ile M16×50 cıvata aynı satıra yazılmaz.
 - **Modül başına adedi yazın.** Toplam miktar buradan hesaplanır: modül sayısı × modül başına adet, bağlantı elemanlarında ayrıca yedek.
@@ -113,7 +117,7 @@ Aşağıdaki durumlardan biri görünürse kayıt aynı gün düzeltilir:
 
 Planda yalnızca 4. sayıyı kullanın. Kaplamadan dönmemiş parça gelecek hafta sahada olmayabilir. Kritik ürünlerde fabrikaya gidip hazır paketleri sayın ve paket etiketlerini listeyle karşılaştırın.
 
-Sevkiyatı tonaja göre değil **modül sırasına göre** isteyin. Üreticinin işine tek çeşit ürünle dolu bir kamyon gelir, sahanın işine ise bir bölgeyi tamamlayan karışık yük. Paketleme listesinde her kolinin modül ya da bölge kodu yazmalıdır. Kargocu kutuları boyuna göre dizer, siz odasına göre açmak istersiniz; kimin rahat edeceğini sipariş verirken siz söylersiniz.
+Sevkiyatı tonaja göre değil **modül sırasına göre** isteyin. Üreticinin işine tek çeşit ürünle dolu bir kamyon gelir, sahanın işine ise bir bölgeyi tamamlayan karışık yük. Paketleme listesinde her kolinin modül ya da bölge kodu yazmalıdır.
 
 ## Envanter sorumlusu şartı
 
@@ -200,7 +204,11 @@ Sahadaki malzemenin kaç modüle yettiğini bulmak için montajı yapılmamış 
 
 <div data-gorsel="envanter"></div>
 
-Sahada 100 modüllük ayak ve cıvata var, ama yalnızca **36 modül** tamamlanabilir. Sınırı en az bulunan ürün koyar. Haftalık toplantıda tonaj yerine bu sayıyı konuşun. 10 kişilik sofrada 10 tabak, 10 bardak ve 4 çatal varsa o sofrada 4 kişi yemek yer.
+Sahada 100 modüllük ayak ve cıvata var, ama yalnızca **36 modül** tamamlanabilir. Sınırı en az bulunan ürün koyar. Haftalık toplantıda tonaj yerine bu sayıyı konuşun.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>10 kişilik sofrada 10 tabak ve 10 bardak varken yalnız 4 çatal varsa yemeği aynı anda 4 kişi yiyebilir. Sahadaki malzemenin kaç modüle yettiğini de en az bulunan parça belirler.</p>
+</aside>
 
 ## Sevkiyat çağrısı
 

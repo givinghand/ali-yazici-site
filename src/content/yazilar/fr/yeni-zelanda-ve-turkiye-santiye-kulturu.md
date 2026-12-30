@@ -19,7 +19,7 @@ Je décris seulement ce que j’ai vu sur les chantiers où j’ai travaillé.
 | Relevés | Demandes d’information, modifications, contrôles et photos dans un seul système | Journal de chantier, feuilles de métré et procès-verbaux ; les décisions orales devraient être écrites le jour même |
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Avant un vol, vous ne réglez pas le contrôle du passeport cinq minutes avant la fermeture de la porte. L’inspection d’un ouvrage à recouvrir fait de même partie de l’enchaînement.</p>
+<p>Avant un vol, vous préparez le passeport chez vous plutôt que de le chercher à l’embarquement. Le contrôle d’étape fonctionne de même : si l’ouvrage à refermer n’est pas prêt à être inspecté, l’équipe suivante attend.</p>
 </aside>
 
 ## Permis et contrôle

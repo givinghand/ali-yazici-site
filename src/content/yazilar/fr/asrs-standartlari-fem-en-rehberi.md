@@ -25,7 +25,9 @@ Cet article porte sur les documents que l’on trouve dans les cahiers des charg
 - **VDI :** directives de l’association des ingénieurs allemands, utilisées pour mesurer performance et fiabilité.
 - **Eurocodes (EN 1990–1999) :** normes générales de calcul auxquelles renvoient les normes de rayonnage quand elles ne traitent pas un sujet.
 
-En langage courant, l’EN est le code de la route et la FEM le manuel que de bons conducteurs ont écrit entre eux. Ce manuel n’engage personne tant que vous ne l’avez pas mis au contrat.
+<aside class="anlati" aria-label="Bref exemple">
+<p>Sur la route, il y a les règles que tout le monde doit respecter, et les habitudes de conduite que les bons conducteurs se transmettent. Les normes EN ressemblent au code de la route, les guides FEM au manuel écrit par ces conducteurs expérimentés ; ce manuel ne vous engage que si vous l’inscrivez au contrat.</p>
+</aside>
 
 ## Les normes en un tableau
 

@@ -35,7 +35,7 @@ The test runs from 10:00 to 11:00. The operator, the conveyor team and the softw
 | D2 | 10:20–10:30 | 10 min | No pallet at infeed, crane ready and waiting | Operator |
 | D3 | 10:22–10:26 | 4 min | No new task received | Software |
 
-Add the 3 rows and you get 19 minutes. But D3 sits inside D2: with no pallet arriving, the software had no task to give. The same minutes are not counted twice, so total downtime is **15 minutes**. Keep the D3 row and note next to it: “overlaps D2, not added”. If your phone and the doorbell rang at the same moment, you did not lose 5 minutes twice; you lost them once.
+Add the 3 rows and you get 19 minutes. But D3 sits inside D2: with no pallet arriving, the software had no task to give. The same minutes are not counted twice, so total downtime is **15 minutes**. Keep the D3 row and note next to it: “overlaps D2, not added”.
 
 ## One record, 2 results
 
@@ -65,8 +65,6 @@ When the test ends, get the times signed first and the rate second:
 3. Have both parties’ representatives agree the cause and owner of each stop. Leave a disputed row marked “disputed”.
 4. If a row is disputed, calculate the rate both ways and put both in the report.
 5. Quote the contract clause that sets the test duration, number of samples and target rate.
-
-Teams that never agreed who holds the stopwatch will not agree on the score afterwards either.
 
 A one-hour trial is for testing the record itself. For the acceptance rate, use the duration stated in the contract or in the chosen method. The post on [AS/RS standards](/en/posts/asrs-standards-guide-fem-en-vdi) explains how FEM 9.222 and VDI 4486 differ. Finding out why the pallet was late is a separate job; see the [pallet trace example](/en/posts/wms-wcs-plc-pallet-trace).
 

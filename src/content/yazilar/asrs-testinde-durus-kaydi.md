@@ -36,7 +36,7 @@ Test 10.00–11.00 arasında yapılıyor. Operatör, konveyör ekibi ve yazılı
 | D2 | 10.20–10.30 | 10 dk | Girişte palet yok, makine hazır bekliyor | Operatör |
 | D3 | 10.22–10.26 | 4 dk | Yeni görev gelmedi | Yazılım |
 
-3 satırı toplarsanız 19 dakika çıkar. Oysa D3, D2’nin içindedir: palet gelmediği için yazılım da yeni görev vermemiştir. Aynı dakikalar 2. kez sayılmaz ve toplam duruş **15 dakikadır**. D3 satırını silmeyin; yanına “D2 ile çakışıyor, süreye eklenmedi” yazın. Aynı anda hem telefonunuz çaldı hem kapı çaldıysa 2 ayrı 5 dakika kaybetmediniz, bir 5 dakika kaybettiniz.
+3 satırı toplarsanız 19 dakika çıkar. Oysa D3, D2’nin içindedir: palet gelmediği için yazılım da yeni görev vermemiştir. Aynı dakikalar 2. kez sayılmaz ve toplam duruş **15 dakikadır**. D3 satırını silmeyin; yanına “D2 ile çakışıyor, süreye eklenmedi” yazın.
 
 ## Aynı kayıt, 2 sonuç
 
@@ -66,8 +66,6 @@ Test bittiğinde önce süreleri, sonra oranı imzalatın:
 3. Her duruşun nedenini ve sorumlusunu 2 tarafın temsilcisi onaylasın. Anlaşılmayan satır “itirazlı” kalsın.
 4. İtirazlı satır varsa oranı 2 türlü hesaplayıp ikisini de tutanağa yazın.
 5. Test süresinin, örnek sayısının ve hedef oranın sözleşmedeki maddesini belirtin.
-
-Maç bitmeden kronometreyi kimin tuttuğunda anlaşmayanlar, bittikten sonra skorda hiç anlaşamaz.
 
 Bir saatlik deneme kaydı düzenini sınamak içindir. Kabul oranı için sözleşmede ya da seçilen yöntemde yazan süreyi kullanın. Yöntemler (FEM 9.222 ve VDI 4486) arasındaki farkı [AS/RS standartları](/yazilar/asrs-standartlari-fem-en-rehberi) yazısında bulabilirsiniz. Palet beklemesinin kaynağını bulmak ayrı bir iştir; onun için [palet izini sürme](/yazilar/wms-wcs-plc-palet-izi) örneğine bakın.
 

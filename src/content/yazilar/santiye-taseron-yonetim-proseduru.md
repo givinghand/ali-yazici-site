@@ -71,7 +71,11 @@ Aşağıdaki 3 vaka bu prosedürün çıkış noktasıdır. 3’ünde de sorun o
 
 ## 4. Taşeron seçimi
 
-En ucuz teklif değil, işi **bitirebilecek** teklif seçilir. Taşeronun finansal gücü, işçisine maaş ödeyebilme kapasitesidir; bu kapasite seçim aşamasında ölçülür. İşçisinin maaşını sizin hakedişinizle ödeyen taşeron, benzini bitmek üzere olan arabayla yola çıkmış demektir; yolda kalırsa siz de onunla kalırsınız.
+En ucuz teklif değil, işi **bitirebilecek** teklif seçilir. Taşeronun finansal gücü, işçisine maaş ödeyebilme kapasitesidir; bu kapasite seçim aşamasında ölçülür.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Deposunda benzini bitmek üzere olan bir arabayla uzun yola çıkarsanız yolda kalırsınız. İşçisinin maaşını ancak sizin hakedişinizle ödeyebilen taşeron da aynı durumdadır; o yolda kaldığında sizin işiniz de durur.</p>
+</aside>
 
 | Kontrol | İstenecek belge / yöntem | Kırmızı bayrak |
 |---|---|---|
@@ -170,7 +174,11 @@ Haklı fesih halleri tek tek sayılır: işin ihtara rağmen durdurulması, hist
 
 ## 6. Mobilizasyon
 
-Taşeron sahaya girmeden önce bir başlangıç toplantısı yapılır; tutanağı sözleşmenin eki sayılır. Kiraladığınız evi teslim alırken duvardaki çiziği fotoğraflamak neyse, bu toplantı da odur.
+Taşeron sahaya girmeden önce bir başlangıç toplantısı yapılır; tutanağı sözleşmenin eki sayılır.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Kiraladığınız evi teslim alırken duvardaki çizikleri fotoğraflarsınız ki çıkarken size yazılmasın. Taşeron sahaya girmeden yapılan başlangıç toplantısı ve tutanağı da aynı işi görür.</p>
+</aside>
 
 1. Kapsam matrisi okunur, her satır taşeron yetkilisine imzalatılır.
 2. İşçi listesi, SGK giriş bildirgeleri, İSG eğitim ve sağlık belgeleri teslim alınır; giriş kartları yalnızca bu listeye göre basılır.
@@ -223,7 +231,11 @@ Hakediş incelemesinde işçi ücreti ve SGK belgelerini her ay kontrol edin; b�
 
 ## 8. Erken uyarı
 
-Haftalık değerlendirmede aşağıdaki göstergeler puanlanır; 2 veya daha fazla kırmızı gösterge çıkan taşeron için proje müdürü düzeyinde toplantı yapılır. Araba da motoru yakmadan önce ışık yakar. Taşeronun ışığı genellikle sabah sayımında eksilen 2–3 kişidir.
+Haftalık değerlendirmede aşağıdaki göstergeler puanlanır; 2 veya daha fazla kırmızı gösterge çıkan taşeron için proje müdürü düzeyinde toplantı yapılır.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Arabada motor arızalanmadan önce çoğunlukla göstergede bir uyarı ışığı yanar. Taşeronda ilk uyarı genellikle sabah sayımında eksik çıkan 2–3 işçidir; nedenini o gün sormak haftalar sonra sormaktan iyidir.</p>
+</aside>
 
 | Gösterge | Yeşil | Sarı | Kırmızı |
 |---|---|---|---|

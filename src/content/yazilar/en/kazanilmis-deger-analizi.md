@@ -8,15 +8,15 @@ updated: 2026-12-26
 tags: [earned-value, EVM, cost-control, planning, reporting]
 ---
 
-You are cooking a big pot of stew and 60% of the grocery money is gone. The onions are chopped and the pot is still empty. Spending most of the money does not mean most of the meal is cooked.
+Spending 60% of the money doesn't mean finishing 60% of the work.
 
 Spending 60% of the budget tells us little about how much of the work is complete. Find the budgeted value of the completed work first. Compared with the actual cost at the same date it gives cost performance; compared with the planned value it gives progress against the programme.
 
-This is the **earned value method** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
-
 <aside class="anlati" aria-label="Short example">
-<p>Having paid half the price of a book does not mean you have read half of it. Spending half the budget does not mean half the work is done either.</p>
+<p>If you have spent 60% of your cooking money and chopped the onion but the pot is still empty, the meal isn't 60% cooked. On a project too, money spent isn't a measure of work completed.</p>
 </aside>
+
+This is the **earned value method** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
 ## 3 basic quantities
 
@@ -59,7 +59,7 @@ The 3 figures and 2 indices of month 1, with their full names:
 
 **Month 1:** CPI = 450,000 ÷ 480,000 = 0.9375. Every TRY 1 spent produced TRY 0.94 of work. SPI = 450,000 ÷ 500,000 = 0.90; the work is 10% behind plan. If the current cost performance continues, EAC = 10,000,000 ÷ 0.9375 = TRY 10,666,666.67.
 
-**Month 5:** the forecast exceeds the budget by **TRY 1,078,431**, or 10.8%. In month 1 the gap was TRY 666,667; from month 2 the CPI settled around 0.90. The deviation was not limited to month 1; it stayed at the same level for 4 months. To finish the remaining TRY 4,900,000 of work within budget, the CPI from now on would have to be 4,900,000 ÷ 4,350,000 = 1.13. The value so far is 0.90, so write down item by item what will change to reach that target; if you cannot, discuss the budget revision this month. That is the gap between one bad week and a 4-month habit. You can make up for the first; the second needs a different diet.
+**Month 5:** the forecast exceeds the budget by **TRY 1,078,431**, or 10.8%. In month 1 the gap was TRY 666,667; from month 2 the CPI settled around 0.90. The deviation was not limited to month 1; it stayed at the same level for 4 months. To finish the remaining TRY 4,900,000 of work within budget, the CPI from now on would have to be 4,900,000 ÷ 4,350,000 = 1.13. The value so far is 0.90, so write down item by item what will change to reach that target; if you cannot, discuss the budget revision this month.
 
 ## Practical use
 
@@ -70,7 +70,7 @@ The 3 figures and 2 indices of month 1, with their full names:
 
 ## What EVM does not say
 
-EVM shows that a problem exists and how big it is; it does not show **why**. If CPI is low, did productivity drop, did waste increase, did unit prices rise? The answer lies in item-by-item analysis. A reading of 39 °C tells you that you are ill, not why. The thermometer has done its job; the rest is for the doctor.
+EVM shows that a problem exists and how big it is; it does not show **why**. If CPI is low, did productivity drop, did waste increase, did unit prices rise? The answer lies in item-by-item analysis.
 
 ## EVM set-up checklist
 

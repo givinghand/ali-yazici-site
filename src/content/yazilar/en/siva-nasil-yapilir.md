@@ -10,12 +10,12 @@ tags: ["siva"]
 Plaster is like a jacket put on a wall: it hides unevenness, protects the surface and gets it ready for paint. How well the jacket sits depends on the preparation underneath. Below I describe the job in the order it is done on site, from surface preparation to curing. When using mortar or ready-mixed plaster, go by the values on the bag and the product data sheet for mixing water, coat thickness and waiting time.
 
 <aside class="anlati" aria-label="Short example">
-<p>Before painting a wall you pull out an old nail; cutting a new socket after painting damages the surface again. With plaster too, pipe runs and box positions must be fixed before closing up.</p>
+<p>You don't want to cut the cloth of newly tailored trousers to add a pocket afterwards. Plastering before the pipes and socket boxes are ready leads to the same thing: the new surface gets broken and patched.</p>
 </aside>
 
 ## Before you start
 
-Plastering does not start until the work that will be hidden underneath is finished. Electrical conduits and back boxes, plumbing and the positions of door and window frames must be complete. The pressure test of the pipework should also be done before plastering. Otherwise the new surface gets broken open and patched; it is like cutting into newly sewn trousers to add a pocket.
+Plastering does not start until the work that will be hidden underneath is finished. Electrical conduits and back boxes, plumbing and the positions of door and window frames must be complete. The pressure test of the pipework should also be done before plastering. Otherwise the new surface gets broken open and patched.
 
 Check the weather too. Most ready-mixed plasters give +5 °C as the lower limit for application temperature. Rendering outdoors when there is a risk of frost, under blazing sun or in strong wind raises the risk of cracking and falling off. The masonry should also be given enough time to settle and dry.
 
@@ -35,15 +35,11 @@ Absorbent surfaces such as brick are dampened before application; water should n
 
 A screed is a guide strip of plaster made beforehand so that the wall comes out true. First the wall is checked with a string line, plumb bob or laser, and the point that sticks out furthest is found. The plaster thickness is set from this point.
 
-<aside class="anlati" aria-label="Short example">
-<p>A train runs on rails; the straightedge likewise slides between two screeding guides, and that is how the wall’s plane is formed.</p>
-</aside>
-
 Small pads of mortar or gypsum (plaster dots) are made at the top and bottom corners of the wall and brought into the same plane. A line is stretched between them and intermediate dots are added. Then the lower and upper dots are joined with vertical strips. The spacing between screeds is kept shorter than the straightedge to be used, so that it rests comfortably on both strips at once. Ready-made metal screed beads do the same job.
 
 ## Plastering and ruling off
 
-Once the screeds are hard enough to bear the straightedge, mortar is thrown between them with a trowel or sprayed by machine. It is filled so that it stands slightly proud of the screeds. The straightedge is pressed against both screeds and drawn from bottom to top with a slight side-to-side motion. This movement is like levelling off flour in a container with a knife.
+Once the screeds are hard enough to bear the straightedge, mortar is thrown between them with a trowel or sprayed by machine. It is filled so that it stands slightly proud of the screeds. The straightedge is pressed against both screeds and drawn from bottom to top with a slight side-to-side motion.
 
 The mortar that builds up on the straightedge is removed, more is thrown onto the hollow spots and the area is ruled off once more. If thick plaster is needed, it is applied in layers rather than piled on in one go; if the undercoat is loaded before it has firmed up enough to hold, the plaster sags. Mortar that has started to set (harden) is not reused by adding water. So mix only as much as you can use in one go.
 

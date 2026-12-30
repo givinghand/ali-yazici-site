@@ -6,10 +6,11 @@ answer: "Derz dahil yaklaşık değerler, fire hariç: 19×19 cm yüzlü delikli
 date: 2026-12-29
 tags: ["metraj"]
 ---
-Duvar malzemesi siparişinde iki kötü sonuç vardır: eksik gelirse usta bekler, fazla gelirse paletler köşede yer kaplar. Doğru hesap için bilmeniz gerekenler bloğun duvarda görünen yüz ölçüsü, derz kalınlığı ve boşluklar düşüldükten sonraki net alandır. Mantığı fayans döşemeye benzer: 1 m² alana kaç parça sığdığını bulursunuz.
+
+Duvar malzemesi siparişinde iki kötü sonuç vardır: eksik gelirse usta bekler, fazla gelirse paletler köşede yer kaplar. Doğru hesap için bilmeniz gerekenler bloğun duvarda görünen yüz ölçüsü, derz kalınlığı ve boşluklar düşüldükten sonraki net alandır.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Banyoya fayansı tam duvarın alanı kadar alırsanız kesilen ve kırılan parçalar yüzünden mağazaya ikinci kez gidersiniz. Duvar hesabında da boşluklar düşülür, fire payı ayrıca eklenir.</p>
+<p>Banyoya duvarın alanı kadar fayans alırsanız kesilen ve kırılan parçalar yüzünden mağazaya ikinci kez gitmek zorunda kalırsınız. Duvar hesabında da kapı ve pencere boşlukları düşülür, üstüne fire payı eklenir.</p>
 </aside>
 
 ## Adet hesabının formülü
@@ -22,10 +23,6 @@ Formül tektir: 1 m² adedi = 1 / ((blok uzunluğu + derz) × (blok yüksekliği
 
 Aşağıdaki değerler sık karşılaşılan örnek ölçüler içindir ve fire içermez. Üreticiden üreticiye ölçü değişebildiği için sipariş vermeden önce paletteki veya ürün föyündeki gerçek ölçüye bakın.
 
-<aside class="anlati" aria-label="Kısa örnek">
-<p>Aynı numara iki ayakkabı ayağınıza farklı oturabilir. Aynı adla satılan iki bloğun ölçüsü de farklı çıkabilir.</p>
-</aside>
-
 - Delikli tuğla, yüzü 19×19 cm (8,5 veya 13,5 cm duvar), 1 cm derz: 25 adet
 - Dolu tuğla 19×9×5 cm, yarım tuğla duvar (9 cm), 1 cm derz: yaklaşık 83 adet
 - Gazbeton, yüzü 60×25 cm, ince derz: yaklaşık 6,67 adet
@@ -36,7 +33,7 @@ Aşağıdaki değerler sık karşılaşılan örnek ölçüler içindir ve fire 
 
 Önce duvarın uzunluğunu yüksekliğiyle çarpın, sonra kapı ve pencere boşluklarını çıkarın. Yükseklik olarak kat yüksekliğini değil, döşeme üstünden kiriş veya döşeme altına kadar olan gerçek duvar yüksekliğini alın. Kolonların kapladığı kısım da duvar uzunluğuna girmez.
 
-Lento (boşluğun üstündeki taşıyıcı küçük kiriş) ve hatıl (duvarı yatay bağlayan kuşak) blok yerine beton veya hazır elemanla yapılıyorsa bunların alanını da düşün. Pasta dilimlemeden önce tabaktaki boş yeri saymamak gibi, blok girmeyecek yeri hesaba katmayın.
+Lento (boşluğun üstündeki taşıyıcı küçük kiriş) ve hatıl (duvarı yatay bağlayan kuşak) blok yerine beton veya hazır elemanla yapılıyorsa bunların alanını da düşün.
 
 ## Çözümlü örnek
 
@@ -53,7 +50,7 @@ Net alanı 1 m² adediyle çarpın, %5 fire için 1,05 ile çarpın ve sonucu yu
 
 Harcın kuramsal hacmi, derzlerin kapladığı alanın duvar kalınlığıyla çarpımıdır. 1 cm derzle 13,5 cm delikli tuğla duvarda yaklaşık 13 litre, 9 cm dolu tuğla duvarda yaklaşık 19 litre, 19 cm kalınlığında 39×19 cm yüzlü bims duvarda yaklaşık 14 litre çıkar. Değerler 1 m² içindir ve tüm derzlerin dolu olduğu kabul edilmiştir.
 
-Sahadaki tüketim bundan fazla olabilir, çünkü harç deliklere kaçar, yere dökülür ve eğri yüzeyi kapatmak için kalın sürülür. Gazbetonda ince derz yapıştırıcısı kullanılır; ekmeğe tereyağı sürer gibi ince bir tabakadır. Tüketimini torbanın üzerindeki değerden, kendi duvar kalınlığınıza göre okuyun.
+Sahadaki tüketim bundan fazla olabilir, çünkü harç deliklere kaçar, yere dökülür ve eğri yüzeyi kapatmak için kalın sürülür. Tüketimini torbanın üzerindeki değerden, kendi duvar kalınlığınıza göre okuyun.
 
 ## Sipariş öncesi kontrol
 

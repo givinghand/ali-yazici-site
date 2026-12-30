@@ -6,6 +6,7 @@ answer: "Selon la décision du 26 décembre 2026, Izmir offre jusqu’à 875 000
 date: 2026-12-30T19:20:00+03:00
 tags: ["kentsel-dönüşüm", "gündem", "maliyet"]
 ---
+
 L’aide propre à Izmir a paru au Journal officiel du 26 décembre 2026. Au-delà des montants, il faut voir quelle part du coût d’un logement ils couvrent.
 
 ## Montants de l’aide
@@ -22,6 +23,10 @@ La subvention n’est pas remboursée et ne vaut que pour le premier lot. L’ai
 ## Comparaison logement
 
 Un logement de 120 m² bruts au coût unitaire officiel 2026 (III.B, 21 050 TL/m²) revient à 2 526 000 TL. La subvention de 875 000 TL en couvre 34,6 %, subvention et prêt 69,3 %. Ce coût officiel n’est pas un prix de marché. Avant de signer, fixez qui paie le reste et avec quoi.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Pour rénover, vous additionnez les aides et les soustrayez du prix de l’artisan ; le reste, c’est à vous de le trouver. Ici aussi, ne décidez pas avant d’avoir comparé la subvention et le prêt au coût de construction du logement.</p>
+</aside>
 
 ## Conditions
 

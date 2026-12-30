@@ -8,12 +8,12 @@ updated: 2026-12-26
 tags: [programa de obra, camino crítico, CPM, Primavera, planificación]
 ---
 
-En nuestro ejemplo, la estructura de una planta se divide en 6 actividades y dura 15 días. Los pasatubos de instalaciones tienen 4 días de holgura: pueden retrasarse 4 días sin cambiar la fecha final. Si lo demás sigue igual, 2 días de retraso ahí no cambian la fecha final. Aplique el mismo retraso a una actividad crítica: si el encofrado llega 2 días tarde, la planta termina el día 17. Usted hace esa cuenta cada mañana: si el café tarda 5 minutos más, se lo toma por el camino; si pierde el autobús por 5 minutos, se le corre el día.
+En nuestro ejemplo, la estructura de una planta se divide en 6 actividades y dura 15 días. Los pasatubos de instalaciones tienen 4 días de holgura: pueden retrasarse 4 días sin cambiar la fecha final. Si lo demás sigue igual, 2 días de retraso ahí no cambian la fecha final. Aplique el mismo retraso a una actividad crítica: si el encofrado llega 2 días tarde, la planta termina el día 17.
 
 El programa muestra qué actividades se pueden retrasar sin mover el final, siempre que [la lógica y los calendarios estén al día](https://www.gao.gov/assets/d1689G.pdf).
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Antes de salir hay que encontrar la llave del coche; cargar más rápido la segunda maleta no le hará llegar antes sin ella. No todos los retrasos del programa mueven igual la fecha final.</p>
+<p>Si el té de la mañana se hace 5 minutos tarde, lo toma por el camino; pero si pierde el autobús de empresa por 5 minutos, se le va el día entero. En un programa de obra hay retrasos que no tocan la fecha de entrega y otros que la mueven día por día.</p>
 </aside>
 
 ## 1. Estructura de desglose (EDT)
@@ -30,7 +30,7 @@ Duración = cantidad ÷ (número de cuadrillas × rendimiento de la cuadrilla). 
 
 ## 4. El camino crítico
 
-El camino crítico es la cadena de actividades de principio a fin **con holgura total cero**. Sin fechas impuestas ni calendarios distintos, cada día de retraso en esa cadena empuja el final un día. En la práctica hay que vigilar también las actividades «casi críticas», con pocos días de holgura; un pequeño contratiempo las vuelve críticas. En la cena todos esperan el asado y nadie espera la ensalada. El camino crítico es el asado.
+El camino crítico es la cadena de actividades de principio a fin **con holgura total cero**. Sin fechas impuestas ni calendarios distintos, cada día de retraso en esa cadena empuja el final un día. En la práctica hay que vigilar también las actividades «casi críticas», con pocos días de holgura; un pequeño contratiempo las vuelve críticas.
 
 ### Ejemplo con 6 actividades
 
@@ -70,7 +70,7 @@ Un programa correcto en sus dependencias no se puede ejecutar si pide 3 cuadrill
 
 ## 6. Línea base y actualización
 
-El programa aprobado se congela como **línea base**. Después, cada semana o cada mes, se anotan las fechas reales de inicio y fin y las duraciones que quedan. Comparar la línea base con el programa actual muestra dónde empezó el retraso y se adjunta a las peticiones de ampliación. Si no apunta su peso el primer día de la dieta, a los 2 meses no sabrá cuánto ha perdido.
+El programa aprobado se congela como **línea base**. Después, cada semana o cada mes, se anotan las fechas reales de inicio y fin y las duraciones que quedan. Comparar la línea base con el programa actual muestra dónde empezó el retraso y se adjunta a las peticiones de ampliación.
 
 ## Errores habituales
 

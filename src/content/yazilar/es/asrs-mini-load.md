@@ -11,11 +11,7 @@ tags: [AS/RS, mini-load, almacén, preparación de pedidos, estanterías]
 Para una caja de tornillos no hace falta bajar un palé entero. Las piezas pequeñas se guardan en cubetas y, cuando llega un pedido, solo esa cubeta va al operario. Eso hace el mini-load: la máquina, la estantería y el pasillo del almacén de palés se reducen, y el movimiento se acelera.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Para una caja de medicina, la farmacia no vuelca todo el armario sobre el mostrador: se abre el cajón correcto. En un mini-load, ese cajón lo trae la máquina.</p>
-</aside>
-
-<aside class="anlati" aria-label="Ejemplo breve">
-<p>Recuerde aquel día en que abrió todas las cajas del trastero por un tornillo. Si las etiqueta y deja a mano lo que más usa, la búsqueda se acorta.</p>
+<p>Cuando pide un medicamento en la farmacia, no bajan toda la estantería al mostrador: abren solo el cajón donde está y sacan la caja. En un sistema mini-load la máquina también toma solo la caja solicitada entre todas las de la estantería y la lleva al operario.</p>
 </aside>
 
 ## Cómo funciona

@@ -34,7 +34,7 @@ Schalter sitzen meist auf 105–110 cm, auf der Seite, wo die Tür aufgeht. Trep
 
 ## Stromkreise
 
-Jede Leitung, die von einer Sicherung abgeht, ist ein [Stromkreis](/de/glossary/electrical-circuits-and-points). Alles an eine Leitung zu hängen heißt, das ganze Viertel über eine einspurige Straße zu schicken.
+Jede Leitung, die von einer Sicherung abgeht, ist ein [Stromkreis](/de/glossary/electrical-circuits-and-points).
 
 - Licht und Steckdosen liegen auf getrennten Kreisen.
 - Herd, Waschmaschine, Spülmaschine, Trockner und Klimagerät bekommen eigene Leitungen.

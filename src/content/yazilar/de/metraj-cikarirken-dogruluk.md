@@ -12,10 +12,6 @@ tags: [Aufmaß, technisches Büro, Kostenschätzung, Abschlagsrechnung]
 
 Ein Mengenfehler kann das Angebot, die Bestellung und die nächste Abschlagsrechnung treffen. Deshalb gehören die Prüfungen unten in das Aufmessen selbst.
 
-<aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Hält der Schneider das Maßband zwei Zentimeter zu kurz, wird nicht nur der Ärmel zu kurz: Auch der Stoff reicht nicht und die Rechnung stimmt nicht.</p>
-</aside>
-
 ## 1. Zuerst die Positionen
 
 Vor dem Aufmaß müssen Positionen und Beschreibungen klar sein. Wird dieselbe Leistung unter 2 Positionen gemessen, zählt sie doppelt; eine unscharf beschriebene Position wird zu knapp oder zu reichlich gemessen. Der Positionstext sollte sagen, was enthalten ist und was nicht (zum Beispiel, ob die Schalung im Beton steckt).
@@ -29,7 +25,7 @@ Regeln für Öffnungsabzug, Übergreifungslängen, Verschnitt und die Kreuzung v
 In einem guten Aufmaßblatt ist jede Zeile nachvollziehbar: **Plannummer, Achse/Geschoss, Beschreibung, Anzahl × Maße, Menge**. Eine Tabelle, in der nur „Summe 1.240 m³“ steht, kann niemand prüfen. Zwischensummen je Geschoss und Block lassen sich direkt in Bauzeitenplan und Abschlagsrechnung übernehmen.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Würden Sie eine Restaurantrechnung zahlen, auf der nur die Summe steht? Erst schauen Sie, wie viele Suppen und Kebabs aufgeführt sind.</p>
+<p>Stünde auf der Restaurantrechnung nur die Summe, würden Sie vor dem Zahlen fragen, wie viele Suppen und Kebabs gebucht wurden. Auch in der Mengenermittlung muss erkennbar sein, aus welchem Plan, welcher Achse und welchem Maß jede Summe stammt.</p>
 </aside>
 
 ### Eine Wand mit Türöffnung

@@ -27,12 +27,12 @@ Les 8 contrôles ci-dessous font ressortir les écarts de métré et de périmè
 Une déduction est un coût du mois et ne revient pas. La retenue de garantie est l’argent du sous-traitant et se libère quand la condition est remplie. Montrez-les sur des lignes séparées.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Le plombier trouve la fuite, le carreleur qui a ouvert s’en va ; si personne n’a dit qui rebouche, un trou reste dans le couloir.</p>
+<p>Si, pour une fuite dans la salle de bain, on n’a pas convenu qui dépose et qui repose le carrelage, le mur reste ouvert même après la réparation. Un contrat de sous-traitance doit de même préciser sur une ligne à part qui traite la limite entre deux équipes.</p>
 </aside>
 
 ## 1. Périmètre et limites
 
-Ce que le sous-traitant **ne** fera **pas** doit être écrit aussi clairement que ce qu’il fera. Qui fournit l’échafaudage, qui transporte et distribue les matériaux aux étages, qui s’occupe des déchets et du nettoyage ? Listez les points où 2 sous-traitants se rencontrent (par exemple gros œuvre et second œuvre) sur des lignes propres de la matrice. Si vous commandez un déménagement sans préciser qui monte le réfrigérateur au 4e étage, vous passerez la soirée sur le trottoir avec le réfrigérateur.
+Ce que le sous-traitant **ne** fera **pas** doit être écrit aussi clairement que ce qu’il fera. Qui fournit l’échafaudage, qui transporte et distribue les matériaux aux étages, qui s’occupe des déchets et du nettoyage ? Listez les points où 2 sous-traitants se rencontrent (par exemple gros œuvre et second œuvre) sur des lignes propres de la matrice.
 
 Pour les 3 moyens partagés qui causent le plus de discussions, cette matrice peut être annexée au contrat. L’exemple montre la limite entre un sous-traitant de coffrage et l’entreprise générale :
 
@@ -52,7 +52,7 @@ Avec plusieurs offres, alignez d’abord le périmètre avant de comparer les pr
 
 ## 3. Règle de métré
 
-Quelle règle suivent les quantités ? Les déductions d’ouvertures, les pertes et les unités (m², m³, tonnes, pièces) sont-elles celles du contrat principal ? Si le contrat principal paie au m³ et le sous-traitant est payé au m² sans règle de conversion, les coûts se comparent mal. Écrivez l’épaisseur et la tolérance acceptée sur la même ligne. Si vous achetez le tissu au mètre et vendez des chemises à la pièce, sans savoir combien il en faut par chemise vous ignorez si vous gagnez ou perdez.
+Quelle règle suivent les quantités ? Les déductions d’ouvertures, les pertes et les unités (m², m³, tonnes, pièces) sont-elles celles du contrat principal ? Si le contrat principal paie au m³ et le sous-traitant est payé au m² sans règle de conversion, les coûts se comparent mal. Écrivez l’épaisseur et la tolérance acceptée sur la même ligne.
 
 ## 4. Déductions et retenue
 
@@ -60,7 +60,11 @@ Taux de retenue et conditions de libération, avance et mode de remboursement, d
 
 ## 5. Conditions de paiement
 
-Le délai de paiement du sous-traitant se regarde avec le délai d’encaissement du contrat principal. Payer le sous-traitant avant d’être payé crée un trou dans la [trésorerie](/fr/posts/cash-flow-and-s-curve). Si votre salaire tombe le 15 et le loyer part le 1er, le souci n’est pas votre revenu, ce sont les 14 jours entre les deux.
+Le délai de paiement du sous-traitant se regarde avec le délai d’encaissement du contrat principal. Payer le sous-traitant avant d’être payé crée un trou dans la [trésorerie](/fr/posts/cash-flow-and-s-curve).
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Si votre salaire arrive le 15 et le loyer est prélevé le 1er, le problème n’est pas le revenu mais les jours entre les deux dates. Si vous payez le sous-traitant avant d’être payé par le maître d’ouvrage, c’est vous qui avancez l’argent.</p>
+</aside>
 
 ## 6. Évolution des prix
 

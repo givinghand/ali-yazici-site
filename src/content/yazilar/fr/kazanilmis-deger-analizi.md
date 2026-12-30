@@ -8,15 +8,15 @@ updated: 2026-12-26
 tags: [valeur acquise, EVM, contrôle des coûts, planification, reporting]
 ---
 
-Vous préparez une grande marmite de ragoût et 60 % de l’argent des courses est parti. Les oignons sont coupés, la marmite est toujours vide. Avoir dépensé presque tout ne veut pas dire que le repas est presque prêt.
+Dépenser 60 % de l’argent ne veut pas dire avoir fait 60 % du travail.
 
 Avoir dépensé 60 % du budget dit peu de chose sur ce qui est fait. Trouvez d’abord la valeur budgétée du travail terminé. Comparée au coût réel à la même date, elle donne la performance des coûts ; comparée à la valeur prévue, l’avancement par rapport au planning.
 
-C’est la **méthode de la valeur acquise** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
-
 <aside class="anlati" aria-label="Bref exemple">
-<p>Avoir payé la moitié d’un livre ne veut pas dire en avoir lu la moitié. Dépenser la moitié du budget ne veut pas dire avoir fait la moitié du travail.</p>
+<p>Si vous avez dépensé 60 % de votre budget de cuisine et émincé l’oignon mais que la marmite est vide, le plat n’est pas cuit à 60 %. Sur un projet aussi, l’argent dépensé ne mesure pas le travail accompli.</p>
 </aside>
+
+C’est la **méthode de la valeur acquise** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
 ## 3 grandeurs de base
 
@@ -59,7 +59,7 @@ Les 3 valeurs et les 2 indices du mois 1, avec leur nom complet :
 
 **Mois 1 :** CPI = 450 000 ÷ 480 000 = 0,9375. Chaque 1 TL dépensée a produit 0,94 TL de travail. SPI = 450 000 ÷ 500 000 = 0,90 ; le travail a 10 % de retard sur le plan. Si la performance des coûts reste la même, EAC = 10 000 000 ÷ 0,9375 = 10 666 666,67 TL.
 
-**Mois 5 :** la prévision dépasse le budget de **1 078 431 TL**, soit 10,8 %. Au mois 1, l’écart était de 666 667 TL ; dès le mois 2, le CPI s’est stabilisé autour de 0,90. L’écart ne s’est pas limité au mois 1, il est resté au même niveau pendant 4 mois. Pour finir les 4 900 000 TL de travail restants dans le budget, le CPI devrait être désormais de 4 900 000 ÷ 4 350 000 = 1,13. Il est de 0,90 jusqu’ici ; écrivez donc poste par poste ce qui va changer. Si vous n’y arrivez pas, discutez de la révision du budget dès ce mois-ci. C’est la différence entre un écart d’une semaine et une habitude de 4 mois. Le premier se rattrape, la seconde demande de changer de régime.
+**Mois 5 :** la prévision dépasse le budget de **1 078 431 TL**, soit 10,8 %. Au mois 1, l’écart était de 666 667 TL ; dès le mois 2, le CPI s’est stabilisé autour de 0,90. L’écart ne s’est pas limité au mois 1, il est resté au même niveau pendant 4 mois. Pour finir les 4 900 000 TL de travail restants dans le budget, le CPI devrait être désormais de 4 900 000 ÷ 4 350 000 = 1,13. Il est de 0,90 jusqu’ici ; écrivez donc poste par poste ce qui va changer. Si vous n’y arrivez pas, discutez de la révision du budget dès ce mois-ci.
 
 ## En pratique
 
@@ -70,7 +70,7 @@ Les 3 valeurs et les 2 indices du mois 1, avec leur nom complet :
 
 ## Ce que l’EVM ne dit pas
 
-L’EVM montre qu’un problème existe et quelle est sa taille, pas **pourquoi**. Si le CPI est bas, est-ce la productivité, les chutes ou les prix unitaires ? La réponse est dans l’analyse poste par poste. 39 °C de fièvre vous disent que vous êtes malade, pas pourquoi. Le thermomètre a fait son travail, le reste est pour le médecin.
+L’EVM montre qu’un problème existe et quelle est sa taille, pas **pourquoi**. Si le CPI est bas, est-ce la productivité, les chutes ou les prix unitaires ? La réponse est dans l’analyse poste par poste.
 
 ## Mise en place : liste de contrôle
 

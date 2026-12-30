@@ -10,15 +10,13 @@ tags: [certificación de obra, oficina técnica, subcontratista, medición]
 
 Al revisar las certificaciones de 84 subcontratistas aprendí a comprobar las mediciones antes de cuadrar los totales. En cada partida mire primero la medición, luego la hoja firmada y la línea del contrato.
 
-Un tique de caja puede sumar perfecto. Si incluye algo que nunca puso en la cesta, la suma sigue siendo correcta y usted sigue pagando de más.
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>La caja puede sumar bien el tique. Pero si se ha pasado un producto que usted nunca puso en la cesta, sale más dinero de su bolsillo aunque el total sea correcto. En una certificación, antes de mirar el total se comprueba que cada partida se haya ejecutado de verdad.</p>
+</aside>
 
 Los 7 errores siguientes aparecen cuando se salta un paso de ese orden.
 
 <nav class="dz" aria-label="Ir a"><a href="#2-medir-demasiado-tarde">Ir a las hojas de medición</a><a href="#4-descuentos-por-costumbre">Ir a los descuentos</a></nav>
-
-<aside class="anlati" aria-label="Ejemplo breve">
-<p>Si al repartir la cuenta no resta lo pagado la semana anterior, paga la misma comida dos veces. Confundir la medición acumulada con la del periodo agranda el mismo error.</p>
-</aside>
 
 ## 1. Cantidades sin verificar
 

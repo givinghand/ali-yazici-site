@@ -52,7 +52,7 @@ Planning the sequence and timing of the work and tracking delays. Basics in [wor
 Comparing money spent with work done, forecasting cash flow and reporting monthly. [Cash flow and the S-curve](/en/posts/cash-flow-and-s-curve) and [earned value analysis](/en/posts/earned-value-analysis-evm) are the tools.
 
 <aside class="anlati" aria-label="Short example">
-<p>If a card alert on the 15th says grocery spending is already up, you cut back without waiting for month-end. The technical office tracks cost to show deviations before the job is over.</p>
+<p>If on the 15th your banking app shows grocery spending already up, you cut back without waiting for month end. Cost tracking in the technical office exists to spot a variance in the same way before the job is over.</p>
 </aside>
 
 ### 7. Document control

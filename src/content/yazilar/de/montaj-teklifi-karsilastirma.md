@@ -13,7 +13,7 @@ tags: [Angebot, Montage, Nachunternehmer, Stahlbau, Angebotsvergleich, Einheitsp
 Der Tonnenpreis ist eine kurze Zahl, deshalb wird er zuerst gelesen. Der Abstand kommt aber oft nicht vom Trupp, sondern von dem, was der Preis enthält. Beide Angebote und alle Beträge unten sind Beispiele.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Zwei Umzugsfirmen scheinen dieselben Kartons zu tragen; die eine hat Treppe und Verpackung im Preis, die andere verlangt an der Tür Aufschlag.</p>
+<p>Ein Umzugsunternehmen rechnet Treppentragen und Verpacken in den Preis ein, ein anderes verlangt dafür an der Tür Aufpreis; was zuerst billig aussieht, kann am Ende teurer sein. Prüfen Sie auch beim Montageangebot zuerst, was enthalten ist.</p>
 </aside>
 
 ## 2 Angebote auf den ersten Blick
@@ -53,7 +53,7 @@ Auch die Tonnage gehört zum Leistungsumfang. Bezahlt werden kann nach 3 Gewicht
 - **Nach Fertigungsliste:** mit Anschlussblechen, Schrauben und Schweißzuschlag,
 - **Nach Fahrzeugwaage:** gewogen mit Farbe, Beschichtung und Verpackung.
 
-Angenommen, die Waage zeigt für dasselbe Tragwerk 3 % mehr als das berechnete Gewicht. Wird Angebot A nach Waage bezahlt, ergibt das 1.000 × 1,03 × 224 = 230.720 €, also 6.720 € mehr. Die Summe bei gleichem Umfang steigt auf 238.720 €, und A ist nun 4.720 € **teurer**. Eine einzige Definition hat die Reihenfolge ein zweites Mal gedreht. Beim Metzger fragt man, ob mit oder ohne Knochen gewogen wird. Beim Stahl ist es dieselbe Frage.
+Angenommen, die Waage zeigt für dasselbe Tragwerk 3 % mehr als das berechnete Gewicht. Wird Angebot A nach Waage bezahlt, ergibt das 1.000 × 1,03 × 224 = 230.720 €, also 6.720 € mehr. Die Summe bei gleichem Umfang steigt auf 238.720 €, und A ist nun 4.720 € **teurer**. Eine einzige Definition hat die Reihenfolge ein zweites Mal gedreht.
 
 Nennen Sie deshalb in der Anfrage nicht nur die Tonnage, sondern auch die Definition der Tonne.
 
@@ -67,7 +67,7 @@ Manche Bedingungen stehen nicht in der Summe und verändern das Angebot trotzdem
 | Tägliche Montageleistung | 14 t | 11 t | Kran und Trupp hinter der Zahl |
 | Montagedauer | 72 Arbeitstage | 91 Arbeitstage | Endtermin und Zwischentermine |
 
-A montiert 1.000 Tonnen in 72 Arbeitstagen, B in 91. Bei 6 Tagen pro Woche reichen die 12 Wochen Kranmiete aus der Tabelle für A, aber nicht für B. Bei einem Kran für 1.750 € pro Woche kosten 19 weitere Arbeitstage rund 5.500 €. Die Werkstatt mit dem niedrigen Stundensatz, die 2 Tage braucht, ist teurer als die teure, die mittags fertig ist.
+A montiert 1.000 Tonnen in 72 Arbeitstagen, B in 91. Bei 6 Tagen pro Woche reichen die 12 Wochen Kranmiete aus der Tabelle für A, aber nicht für B. Bei einem Kran für 1.750 € pro Woche kosten 19 weitere Arbeitstage rund 5.500 €.
 
 ## Den Preisstand festlegen
 

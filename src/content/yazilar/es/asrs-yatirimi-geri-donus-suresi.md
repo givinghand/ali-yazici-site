@@ -10,12 +10,12 @@ tags: [AS/RS, almacén automático, recuperación, inversión, coste]
 
 ¿Cuánto tardan los ahorros en cubrir el sobrecoste de automatizar frente a un almacén convencional? Si la opción convencional cuesta 13 millones de euros y la automática 21,5, la cifra que importa es la diferencia de **8,5 millones de euros**. Con un ahorro neto anual de 1.632.000 € se recupera en unos **5,2 años**.
 
-Divida el precio completo del almacén automático entre el mismo ahorro y saldrán 13,2 años. Las 2 cifras responden a 2 preguntas: una mide la diferencia que se paga por automatizar y la otra la inversión total. Ante una oferta o una presentación, pregunte cuál se ha usado. Pensamos igual al comprar un híbrido en vez de uno de gasolina: el ahorro en combustible se compara con la diferencia de precio, no con el coche entero.
+Divida el precio completo del almacén automático entre el mismo ahorro y saldrán 13,2 años. Las 2 cifras responden a 2 preguntas: una mide la diferencia que se paga por automatizar y la otra la inversión total. Ante una oferta o una presentación, pregunte cuál se ha usado.
 
 Todos los importes son **valores de ejemplo** elegidos para mostrar el método; no pertenecen a un proyecto concreto.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Nadie tira hoy la nevera vieja solo porque la nueva gasta menos; se calculan juntos precio, consumo y años de uso. Un almacén automático tampoco se valora solo por su precio.</p>
+<p>Si compra un híbrido en lugar de un coche de gasolina, compara el ahorro de combustible con lo que pagó de más por el híbrido, no con el precio total del coche. En automatización el retorno también se calcula sobre la inversión adicional respecto a un almacén convencional.</p>
 </aside>
 
 ## La fórmula

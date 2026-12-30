@@ -12,9 +12,8 @@ Aynı tonaj için 2 teklif arasında %12 fark var. İlkinde vinç dahil, ikincis
 
 Ton fiyatı kısa bir sayıdır ve bu yüzden önce o okunur. Oysa farkın nedeni çoğu zaman ekipte değil, fiyatın içinde ne olduğundadır. Aşağıdaki 2 teklif ve bütün tutarlar temsilîdir. Teklif dışında bırakılan gerekli işler eklendiğinde ilk fiyat sıralaması değişebilir.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>İki nakliye firması aynı kolileri taşıyacak gibi görünür; biri merdiveni ve paketlemeyi fiyata koyar, diğeri kapıda ek ücret ister.</p>
+<p>İki nakliye firmasından biri merdivenden taşımayı ve paketlemeyi fiyata katar, diğeri bunları kapıda ayrıca ister; ilk bakışta ucuz görünen sonunda pahalıya gelebilir. Montaj teklifinde de önce neyin fiyata dahil olduğuna bakın.</p>
 </aside>
 
 ## 2 teklif, ilk bakış
@@ -54,7 +53,7 @@ Tonaj da bir kapsam maddesidir. Ödeme şu 3 ağırlıktan birine göre yapılab
 - **İmalat listesinden:** Bağlantı levhası, cıvata ve kaynak payı eklenmiş,
 - **Kantardan:** Boya, kaplama ve ambalajla birlikte tartılmış.
 
-Aynı yapı için kantar ağırlığı projeden hesaplanan ağırlığın %3 üzerinde olsun. A teklifi kantara göre ödeniyorsa 1.000 × 1,03 × 224 = 230.720 € olur; 6.720 € fazladır. Eş kapsamlı toplam 238.720 €’ya çıkar ve A bu kez 4.720 € **pahalı** kalır. Tek bir tanım, sıralamayı 2. kez değiştirdi. Kasap da eti kemiğiyle mi tartıyor kemiksiz mi diye sorarız; çelikte de sorulacak soru aynıdır.
+Aynı yapı için kantar ağırlığı projeden hesaplanan ağırlığın %3 üzerinde olsun. A teklifi kantara göre ödeniyorsa 1.000 × 1,03 × 224 = 230.720 € olur; 6.720 € fazladır. Eş kapsamlı toplam 238.720 €’ya çıkar ve A bu kez 4.720 € **pahalı** kalır. Tek bir tanım, sıralamayı 2. kez değiştirdi.
 
 Bu yüzden teklif isterken tonajı değil, ton tanımını da siz yazın.
 
@@ -68,7 +67,7 @@ Bazı kalemler toplam tutara girmez ama teklifi değiştirir:
 | Günlük montaj verimi | 14 t | 11 t | Verimin dayandığı vinç ve ekip |
 | Montaj süresi | 72 iş günü | 91 iş günü | Bitiş tarihi ve ara tarihler |
 
-1.000 ton A’nın verimiyle 72, B’ninkiyle 91 iş gününde biter. Haftada 6 gün çalışılırsa tablodaki 12 haftalık vinç kirası A’ya yeter, B’ye yetmez. Haftalığı 1.750 € olan vinçte 19 iş günü yaklaşık 5.500 € daha ekler. Saati ucuz ama işi 2 günde bitiren tamirci, saati pahalı ama öğlene kalmadan çıkandan pahalıdır.
+1.000 ton A’nın verimiyle 72, B’ninkiyle 91 iş gününde biter. Haftada 6 gün çalışılırsa tablodaki 12 haftalık vinç kirası A’ya yeter, B’ye yetmez. Haftalığı 1.750 € olan vinçte 19 iş günü yaklaşık 5.500 € daha ekler.
 
 ## Fiyat tarihini sabitleyin
 

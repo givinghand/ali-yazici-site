@@ -10,9 +10,8 @@ tags: [saha-betonu, endüstriyel-zemin, depo, derz, yüzey-sertleştirici]
 
 Depoda en çok çalışan makine forklift değil, zemindir. Günde yüzlerce geçişi taşır ve arızalandığında üstündeki her şey durur. Buna karşılık çoğu işte bütçenin en son konuşulan kalemidir.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Kaldırımda sandalyenin bir ayağı iki taşın arasındaki boşluğa gelirse oturur oturmaz sallanırsınız. Depo raf ayağının derze denk gelip gelmediği de bu yüzden önceden kontrol edilir.</p>
+<p>Kaldırımda sandalyenizin bir ayağı iki taşın arasındaki boşluğa denk gelirse oturur oturmaz sallanırsınız. Depo rafının ayağı da zemindeki bir derzin üstüne gelmemelidir; bu, raf yerleşimi çizilirken kontrol edilir.</p>
 </aside>
 
 ## Katmanlar
@@ -25,7 +24,7 @@ Depoda en çok çalışan makine forklift değil, zemindir. Günde yüzlerce ge�
 4. **Beton:** Kalınlık ve sınıf projeden, çoğunlukla C25–C35.
 5. **Yüzey:** Sertleştirici ve perdah.
 
-Beton yatak, zemin yayıdır. Yayı bozuk yatağın üstüne kaç cm kalın şilte koyarsanız koyun çukur kalır.
+Betonun altındaki yatak gevşekse kaplamayı kalınlaştırmak çökmeyi önlemez.
 
 ## Kaç cm olmalı?
 
@@ -65,7 +64,7 @@ Derz istenmeyen büyük alanda çelik lifli, ardgermeli ya da büzülmesi dengel
 
 ## Düzgünlük
 
-Mastarın altındaki boşluk otopark için yeterli bir ölçüdür. Dar koridorlu ve yüksek raflı depoda ise yetmez: 10 metre yukarıda çatal, zemindeki 3 mm farkı birkaç santim salınım olarak yaşar. Balık tutan kişinin bileğindeki küçük oynama, oltanın ucunda büyür.
+Mastarın altındaki boşluk otopark için yeterli bir ölçüdür. Dar koridorlu ve yüksek raflı depoda ise yetmez: 10 metre yukarıda çatal, zemindeki 3 mm farkı birkaç santim salınım olarak yaşar.
 
 Bu yüzden düzgünlük sınıfı sözleşmeye yazılır, dökümden sonraki günlerde ölçülür. Raf ve makine tedarikçisinin istediği değer zemin şartnamesine girmelidir. Otomatik depolarda zemin toleransı ayrıca ele alınır; genel çerçeve [ASRS nedir](/yazilar/asrs-nedir) yazısında.
 

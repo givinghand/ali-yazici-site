@@ -19,7 +19,7 @@ Solo cuento lo que vi en las obras donde trabajé.
 | Registros | Consultas, cambios, inspecciones y fotos en un sistema | Diario de obra, hojas de medición y actas; las decisiones verbales deberían escribirse el mismo día |
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Antes de volar no resuelve el pasaporte cinco minutos antes de cerrar la puerta; lo prepara al salir. La inspección de lo que va a quedar oculto también es parte de la secuencia.</p>
+<p>Antes de un vuelo deja el pasaporte preparado en casa en vez de buscarlo en la puerta de embarque. La inspección por fases funciona igual: si lo que se va a tapar no está listo, la siguiente cuadrilla espera.</p>
 </aside>
 
 ## Licencia e inspección

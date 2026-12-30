@@ -6,6 +6,7 @@ answer: "In der Türkei beginnt der Totalabriss am Dach und läuft nach unten, n
 date: 2026-12-30T19:50:00+03:00
 tags: ["gündem", "yıkım", "temel-bilgi"]
 ---
+
 Am 28. Dezember 2026 kippte im Viertel Mevlana in Esenyurt ein Gebäude beim Abriss für die Stadterneuerung unkontrolliert Richtung Schnellstraße D-100; Trümmer erreichten die Fahrbahn. Tote oder Verletzte wurden nicht gemeldet, die Staatsanwaltschaft ermittelt. Die Berichte nennen 11 und 16 Geschosse.
 
 ## Was die Verordnung verlangt
@@ -17,6 +18,10 @@ Die Verordnung über den Abriss von Gebäuden (Amtsblatt 13. Oktober 2021, Nr. 3
 - **Art. 6:** Ein Abbruchplan zu Verfahren und Schutz der Umgebung wird erstellt.
 - **Art. 8:** Die Baustelle wird mit mindestens 2,5 m hoher Wand abgesperrt, der Zugang kontrolliert.
 - **Art. 12:** Maschinen müssen zum Verfahren passen, Fahrer brauchen einen Befähigungsnachweis.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Wenn Sie einen Kistenstapel abbauen wollen, indem Sie unten eine herausziehen, kippt der ganze Stapel; richtig ist, oben anzufangen und eine nach der anderen herunterzunehmen. Deshalb wird ein Gebäude beim vollständigen Abbruch vom Dach bis zum Fundament zurückgebaut.</p>
+</aside>
 
 ## Grenze der Höhe
 

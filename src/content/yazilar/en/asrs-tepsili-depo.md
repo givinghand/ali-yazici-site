@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [AS/RS, tray-storage, warehouse, spare-parts, racking]
 ---
 
-A 2 m profile on a shelf, a small motor next to it and an open box of screws beside that. None of these fits neatly on a pallet or in a tote. A tray store solves this by standardising the surface under the load, not the load itself. A baker does the same: buns, bagels and biscuits all have their own shape, yet they go into the oven on the same tray.
+A 2 m profile on a shelf, a small motor next to it and an open box of screws beside that. None of these fits neatly on a pallet or in a tote. A tray store solves this by standardising the surface under the load, not the load itself.
 
 <aside class="anlati" aria-label="Short example">
 <p>Everything has its slot in the cutlery drawer, but the long ladle will not fit. A vertical lift module also needs a separate place for parts larger than the tray.</p>
@@ -20,7 +20,7 @@ A 2 m profile on a shelf, a small motor next to it and an open box of screws bes
 
 The tray rests on its edges in the rack. The machine pulls the tray onto itself and leaves it at the station at the end of the aisle. The operator takes the part and the tray goes back. With 2 stations, the machine prepares the next tray while the operator works at the other.
 
-The software can record not only which tray a part is on but where on the tray it lies. When one tray holds several products, that record is essential. “The scissors are in the kitchen” and “the scissors are in the left half of the top drawer” are very different answers when you are in a hurry.
+The software can record not only which tray a part is on but where on the tray it lies. When one tray holds several products, that record is essential.
 
 ## Module dimensions
 

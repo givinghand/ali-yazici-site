@@ -10,9 +10,8 @@ tags: [su-yalıtımı, drenaj, bodrum, temel, membran]
 
 Su sabırlıdır. Binanın çevresinde yıllarca bekler ve bıraktığınız tek boşluğu bulur. Bodrumdaki nemin nedeni çoğu zaman yalıtım malzemesinin kötü olması değil, 2 malzemenin birleştiği yerin unutulmasıdır.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Yağmurda pencerenin altına bez koyarsınız; suyun dışarıda hangi yoldan geldiği çözülmedikçe bez değiştirmeniz gerekir. Bodrumda yalnız içte görünen ıslaklığı kapatmak da benzer bir geçici rahatlık sağlar.</p>
+<p>Yağmurda pencereniz su sızdırıyorsa içeriye bez koymak yalnız o günü kurtarır; suyun dışarıdan nereden girdiğini bulup orayı kapatmanız gerekir. Bodrumda da ıslaklığı yalnız içeriden örtmek geçici bir çözümdür.</p>
 </aside>
 
 ## Su nereden girer?
@@ -29,7 +28,7 @@ Lekenin biçimi size nedenini söyler. Düzenli aralıklı noktalar gergi çubu�
 
 ## Yalıtım ve drenaj
 
-Bu 2 iş sık sık karıştırılır. Yalıtım yağmurluktur, drenaj ise altında durduğunuz saçak. Sürekli sağanakta yalnız yağmurlukla beklerseniz sonunda ıslanırsınız.
+Bu 2 iş sık sık karıştırılır. Yalıtım suyun içeri geçmesini engeller, drenaj ise suyu yalıtıma yüklenmeden uzaklaştırır.
 
 **Drenaj**, temel çevresindeki suyu delikli boruyla toplar ve uzaklaştırır. Su duvarda birikip basınç yapamaz. **Yalıtım** da kalan nemi ve suyu durdurur. Yeraltı suyu temelin üstündeyse drenaj tek başına yetmez; basınçlı suya göre tasarlanmış kesintisiz bir kaplama gerekir.
 

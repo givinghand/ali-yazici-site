@@ -7,10 +7,10 @@ date: 2026-12-29
 tags: ["metraj"]
 ---
 
-Al pedir material para un muro hay dos malos resultados: si falta, el albañil espera; si sobra, los palés ocupan sitio en un rincón. Para calcular bien necesita saber las medidas de la cara del bloque que queda vista en el muro, el espesor de la junta y la superficie neta una vez descontados los huecos. La lógica es parecida a la de colocar azulejos: se averigua cuántas piezas caben en 1 m².
+Al pedir material para un muro hay dos malos resultados: si falta, el albañil espera; si sobra, los palés ocupan sitio en un rincón. Para calcular bien necesita saber las medidas de la cara del bloque que queda vista en el muro, el espesor de la junta y la superficie neta una vez descontados los huecos.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Si compra azulejo justo para la superficie, los cortes y roturas le harán volver a la tienda. En la fábrica también se descuentan los huecos y se añade aparte la merma.</p>
+<p>Si compra azulejos para la superficie exacta de la pared, los cortes y las roturas le harán volver a la tienda. En el cálculo de un muro también se descuentan puertas y ventanas y luego se añade la merma.</p>
 </aside>
 
 ## La fórmula para calcular las piezas
@@ -23,10 +23,6 @@ Por ejemplo, en un ladrillo con cara de 19×19 cm y junta de 1 cm, cada ladrillo
 
 Los siguientes valores corresponden a medidas habituales tomadas como ejemplo y no incluyen desperdicio. Como las medidas pueden variar de un fabricante a otro, antes de hacer el pedido compruebe la medida real en el palé o en la ficha del producto.
 
-<aside class="anlati" aria-label="Ejemplo breve">
-<p>Dos zapatos de la misma talla pueden sentar distinto. Dos bloques vendidos con el mismo nombre también pueden medir diferente.</p>
-</aside>
-
 - Ladrillo hueco, cara de 19×19 cm (muro de 8,5 o 13,5 cm), junta de 1 cm: 25 piezas
 - Ladrillo macizo 19×9×5 cm, muro de media asta (9 cm), junta de 1 cm: unas 83 piezas
 - Hormigón celular, cara de 60×25 cm, junta fina: unas 6,67 piezas
@@ -37,7 +33,7 @@ Los siguientes valores corresponden a medidas habituales tomadas como ejemplo y 
 
 Multiplique primero la longitud del muro por su altura y después reste los huecos de puertas y ventanas. Como altura no tome la altura de planta, sino la altura real del muro, desde la parte superior del forjado hasta la cara inferior de la viga o del forjado superior. La parte que ocupan los pilares tampoco entra en la longitud del muro.
 
-Si el dintel (la pequeña viga resistente sobre un hueco) y el zuncho (la banda horizontal que ata el muro) se hacen de hormigón o con piezas prefabricadas en lugar de bloques, reste también su superficie. Igual que antes de cortar una tarta no se cuenta el espacio vacío de la bandeja, no incluya en el cálculo los lugares donde no irá ningún bloque.
+Si el dintel (la pequeña viga resistente sobre un hueco) y el zuncho (la banda horizontal que ata el muro) se hacen de hormigón o con piezas prefabricadas en lugar de bloques, reste también su superficie.
 
 ## Ejemplo resuelto
 
@@ -54,7 +50,7 @@ Multiplique la superficie neta por las piezas por m², multiplique por 1,05 para
 
 El volumen teórico de mortero es la superficie que ocupan las juntas multiplicada por el espesor del muro. Con junta de 1 cm salen unos 13 litros en un muro de ladrillo hueco de 13,5 cm, unos 19 litros en uno de ladrillo macizo de 9 cm y unos 14 litros en un muro de 19 cm de espesor de bloques de pómez con cara de 39×19 cm. Los valores son para 1 m² y suponen todas las juntas llenas.
 
-El consumo en obra puede ser mayor, porque el mortero se cuela en las perforaciones, cae al suelo y se aplica en capa gruesa para corregir superficies irregulares. En el hormigón celular se usa adhesivo de capa fina, que se extiende en una capa delgada, como la mantequilla en el pan. Consulte el consumo indicado en el saco según el espesor de su muro.
+El consumo en obra puede ser mayor, porque el mortero se cuela en las perforaciones, cae al suelo y se aplica en capa gruesa para corregir superficies irregulares. Consulte el consumo indicado en el saco según el espesor de su muro.
 
 ## Comprobaciones antes del pedido
 

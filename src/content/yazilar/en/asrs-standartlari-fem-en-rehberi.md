@@ -25,7 +25,9 @@ This post covers the documents found in automated storage and retrieval system (
 - **VDI:** guidelines of the Association of German Engineers, used for performance and reliability measurement.
 - **Eurocodes (EN 1990–1999):** general structural design standards that racking standards refer to where they do not cover something themselves.
 
-In everyday terms, EN is the highway code and FEM is the handbook good drivers wrote for each other. The handbook binds nobody until you put it in the contract.
+<aside class="anlati" aria-label="Short example">
+<p>On the road there are rules everyone has to follow, and then there are the driving habits good drivers teach one another. EN standards are like the traffic rules, while FEM guides are like the handbook written by those experienced drivers; the handbook binds you only when you write it into the contract.</p>
+</aside>
 
 ## Standards at a glance
 

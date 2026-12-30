@@ -13,7 +13,7 @@ Nehmen wir ein Projekt mit insgesamt 9.350.000 TL Ausgaben. Kommt das Geld 1 Mon
 Ordnen Sie jedem Vorgang sein Zahlungsdatum zu und vergleichen Sie dann Ausgaben mit erwarteten Eingängen. Das Ergebnis ist die **Cashflow-Tabelle**, ihre kumulierte Linie die **S-Kurve**. Auch eine Baustelle mit Gewinn auf dem Papier kann an fehlendem Geld stehen bleiben.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Am 1. ist die Miete fällig, am 10. die Karte, das Gehalt kommt am 20. Auch wenn es im Monat reicht, brauchen Sie neunzehn Tage lang Geld.</p>
+<p>Am 1. ist die Miete fällig, am 10. die Kreditkarte, und das Gehalt kommt erst am 20. Auch wenn die Einnahmen im Monat die Ausgaben übersteigen, brauchen Sie in den ersten 19 Tagen Geld in der Tasche.</p>
 </aside>
 
 ## 1. Plan mit Kosten belegen
@@ -23,10 +23,6 @@ Jeder Vorgang erhält seinen Betrag aus dem Budget. Festgelegt wird auch, wie si
 ## 2. Warum ein „S“?
 
 Am Anfang steigen die Ausgaben wegen Vorbereitung und Einrichtung langsam, in der Mitte schneller, weil vieles parallel läuft, am Ende mit Ausbau und Übergabe wieder langsamer. Die kumulierte Linie über der Zeit hat deshalb die Form eines „S“. Eine unerwartete Form (zum Beispiel ein sehr steiler Anfang) kann auf ein Problem im Plan oder in der Budgetverteilung hinweisen.
-
-<aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Beim Umzug packen Sie am ersten Tag Kisten, in der Mitte häufen sich Lkw, Träger und Kosten, am Ende bleiben ein paar Regale. Die aufaddierten Ausgaben ergeben deshalb ein S.</p>
-</aside>
 
 ## 3. Wann kommt das Geld?
 

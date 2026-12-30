@@ -10,14 +10,14 @@ tags: ["maliyet"]
 Al presupuestar una casa se calculan el acero, el hormigón y la mano de obra, pero la caja del ayuntamiento suele quedar para el final. Sin embargo, sin algunos de estos pagos no se puede obtener la licencia de obra ni la de ocupación. A continuación explico en orden cuándo aparece cada pago.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Una familia presupuesta solo el hotel y olvida peajes y aparcamiento; el primer día ya no le salen las cuentas.</p>
+<p>Una familia que solo presupuesta el hotel de las vacaciones ve que el dinero no llega cuando empiezan los peajes y aparcamientos. Lo mismo ocurre al construir una casa si las tasas municipales no están en el presupuesto desde el principio.</p>
 </aside>
 
 ## La lógica de los pagos
 
 Dividir los pagos al ayuntamiento en 3 grupos facilita las cosas. La tasa (harç) se cobra por un permiso, una aprobación o una revisión que hace el ayuntamiento. La contribución especial es su participación en el coste de obras hechas frente a su parcela, como la calle, el agua o el alcantarillado. La cuota, en cambio, es el precio de un servicio concreto, como abrir una acometida.
 
-La base principal de las tasas es la Ley n.º 2464 de Ingresos Municipales. El importe no es igual en todas partes: depende de la tarifa del ayuntamiento, de la superficie del edificio y de su uso. La cifra que pagó un conocido que construye en el distrito vecino es como la etiqueta de precio de otra tienda: orienta, pero no es su cuenta.
+La base principal de las tasas es la Ley n.º 2464 de Ingresos Municipales. El importe no es igual en todas partes: depende de la tarifa del ayuntamiento, de la superficie del edificio y de su uso. Lo que pagó un conocido en el municipio vecino orienta, pero no sustituye a su propio cálculo.
 
 Si su parcela está fuera de los límites municipales, los trámites de licencia suelen gestionarse ante la administración especial provincial. En las áreas metropolitanas, las competencias pueden repartirse entre el ayuntamiento de distrito, el metropolitano y la empresa de aguas. Antes de empezar, averigüe a qué puerta debe llamar.
 
@@ -62,7 +62,7 @@ Cuando la casa esté terminada, no olvide presentar la declaración del impuesto
 
 Lo más seguro es acudir al ayuntamiento con los números de manzana y parcela y preguntar la tarifa vigente en las oficinas de urbanismo y recaudación. Lleve la superficie aproximada, el número de plantas y el uso previsto. Si tiene un anteproyecto, el cálculo será mucho más realista.
 
-Anote en una columna aparte lo que no se paga al ayuntamiento: servicios de proyecto, estudio geotécnico, inspección de obra, cuotas de la SGK, acometidas de electricidad y gas, y trámites en el registro de la propiedad. Si se mezclan, el total quedará incompleto. Como al ordenar la lista de la compra por pasillos, separar a quién se paga reduce los olvidos.
+Anote en una columna aparte lo que no se paga al ayuntamiento: servicios de proyecto, estudio geotécnico, inspección de obra, cuotas de la SGK, acometidas de electricidad y gas, y trámites en el registro de la propiedad. Si se mezclan, el total quedará incompleto. Si separa a quién paga cada cosa, es menos probable que olvide algo.
 
 Las tarifas pueden actualizarse al cambiar de año. Si su solicitud de licencia coincide con fin de año, pregunte qué tarifa anual se aplicará. Si cabe alguna exención o rebaja, infórmese antes de pagar y guarde todos los recibos.
 

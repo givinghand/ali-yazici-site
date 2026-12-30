@@ -6,17 +6,18 @@ answer: "Ev yaparken başlıca ödemeler bina inşaat harcı, imarla ilgili diğ
 date: 2026-12-29
 tags: ["maliyet"]
 ---
+
 Ev bütçesi yapılırken demir, beton ve işçilik hesaplanır, belediye veznesi ise çoğu zaman sona kalır. Oysa bu ödemelerin bir kısmı yapılmadan ruhsat ya da iskân alınamaz. Aşağıda hangi ödemenin ne zaman karşınıza çıktığını sırayla anlattım.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Bir aile tatil bütçesine yalnız oteli yazar, yoldaki gişe ve park ücretlerini unutursa ilk gün cebindeki para şaşar.</p>
+<p>Tatil bütçesine yalnız otel parasını yazan bir aile, yolda otoyol ve otopark ücretlerini ödemeye başlayınca parasının yetmediğini görür. Ev yaparken belediye harçları baştan bütçeye yazılmazsa aynı şaşkınlık yaşanır.</p>
 </aside>
 
 ## Ödemelerin mantığı
 
 Belediyeye yapılan ödemeleri 3 gruba ayırmak işi kolaylaştırır. Harç, belediyenin yaptığı bir izin, onay veya inceleme işlemi için alınır. Katılım payı, parselinizin önüne yapılan yol, su ya da kanalizasyon gibi işlerin masrafına ortak olmanızdır. Ücret ise bağlantı açmak gibi belirli bir hizmetin karşılığıdır.
 
-Harçların temel dayanağı 2464 sayılı Belediye Gelirleri Kanunu'dur. Uygulanan tutar her yerde aynı değildir; belediyenin tarifesine, yapının alanına ve kullanım türüne göre değişir. Komşu ilçede ev yapan tanıdığınızın ödediği rakam, başka bir dükkânın fiyat etiketi gibidir: Fikir verir ama sizin hesabınız olmaz.
+Harçların temel dayanağı 2464 sayılı Belediye Gelirleri Kanunu'dur. Uygulanan tutar her yerde aynı değildir; belediyenin tarifesine, yapının alanına ve kullanım türüne göre değişir. Komşu ilçede ev yapan tanıdığınızın ödediği rakam fikir verir, ama sizin hesabınız yerine geçmez.
 
 Parseliniz belediye sınırları dışındaysa ruhsat işlemleri için çoğunlukla il özel idaresine başvurulur. Büyükşehirlerde ise yetki ilçe belediyesi, büyükşehir belediyesi ve su idaresi arasında paylaşılabilir. İşe başlamadan hangi kapıya gideceğinizi öğrenin.
 
@@ -61,7 +62,7 @@ Ev tamamlandıktan sonra emlak vergisi bildirimi vermeyi de unutmayın. Emlak ve
 
 En sağlam yol, ada ve parsel numarasıyla belediyeye gidip imar ve gelir servislerinden güncel tarifeyi sormaktır. Yaklaşık inşaat alanını, kat sayısını ve kullanım amacını yanınızda götürün. Elinizde ön proje varsa hesap çok daha gerçekçi olur.
 
-Belediyeye ödenmeyen kalemleri ayrı bir sütuna yazın: proje hizmetleri, zemin etüdü, yapı denetimi, SGK primleri, elektrik ve doğal gaz bağlantıları, tapudaki işlemler. Bunlar karışırsa toplam eksik çıkar. Pazar listesini reyonlara ayırmak gibi, kime ödeyeceğinizi ayırınca unutma ihtimali azalır.
+Belediyeye ödenmeyen kalemleri ayrı bir sütuna yazın: proje hizmetleri, zemin etüdü, yapı denetimi, SGK primleri, elektrik ve doğal gaz bağlantıları, tapudaki işlemler. Bunlar karışırsa toplam eksik çıkar. Kime ödeyeceğinizi ayırınca unutma ihtimali azalır.
 
 Tarifeler yıl değişince güncellenebilir. Ruhsat başvurunuz yıl sonuna denk geliyorsa hangi yılın tarifesinin uygulanacağını sorun. Muafiyet veya indirim ihtimali varsa bunu da ödeme yapmadan önce öğrenin ve makbuzların tamamını saklayın.
 

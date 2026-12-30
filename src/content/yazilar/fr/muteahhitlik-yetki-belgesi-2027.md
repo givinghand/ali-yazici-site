@@ -6,6 +6,7 @@ answer: "Selon la modification du 19 décembre 2026, le ratio passe au 1er janvi
 date: 2026-12-30T19:20:00+03:00
 tags: ["müteahhitlik", "gündem", "temel-bilgi"]
 ---
+
 Les règles des licences d’entrepreneur du bâtiment ont changé avec le Journal officiel du 19 décembre 2026 (n° 33465). Elles s’appliquent au 1er janvier 2027.
 
 ## Ratios exigés
@@ -22,6 +23,10 @@ Le ratio s’applique au montant minimal d’expérience exigé pour le groupe. 
 ## Exemple chiffré
 
 Pour un groupe dont l’expérience exigée vaut 1 000 000 EUR, le seuil passe de 150 000 EUR à 120 000 EUR en A, B, B1 et de 150 000 EUR à 100 000 EUR en C, C1, D. L’exemple illustre les ratios ; les montants réels sont fixés en livres selon la valeur seuil annoncée chaque année.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>La catégorie de votre permis détermine les véhicules que vous pouvez conduire ; on ne conduit pas un poids lourd avec un permis voiture. De même, le groupe du certificat d’entrepreneur détermine la taille des marchés autorisés.</p>
+</aside>
 
 ## Autres changements
 

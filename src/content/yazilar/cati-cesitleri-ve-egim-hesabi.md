@@ -8,11 +8,10 @@ updated: 2026-12-29
 tags: [çatı, çatı-eğimi, kiremit, metraj, osb]
 ---
 
-Çatı, binanın şemsiyesidir. Şemsiyeyi biraz eğik tutunca su omzunuza değil yana akar; çok yatırınca birikir, çok dikince rüzgâr alır. Çatı eğimi de aynı dengeyi arar.
-
+Çatı eğimi, suyun akıp gitmesi ile rüzgâr yükü arasında bir denge arar: az eğimde su birikir, dik çatı ise rüzgârı daha fazla alır.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Bir yokuşu haritada cetvelle ölçtüğünüzde yol kısa görünür; yürürken çıktığınız eğimi bacaklarınız hisseder. Çatının plandaki alanı ile kaplanacak eğimli yüzeyi de aynı değildir.</p>
+<p>Yokuş bir sokak haritada kısa görünür, ama yürüdüğünüzde eğim yüzünden daha uzun yol gidersiniz. Çatıda da kaplanacak eğimli yüzey plandaki alandan büyüktür; malzemeyi plana göre alırsanız eksik kalır.</p>
 </aside>
 
 ## Çatı çeşitleri

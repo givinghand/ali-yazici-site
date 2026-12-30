@@ -13,7 +13,7 @@ Im Tagesbericht stehen 120 Minuten Wartezeit. Ein Teil des Trupps wechselte in d
 Uhrzeiten, Truppstärke und Plan in diesem Beispiel sind erfunden. Aufzeichnungen aus einem bestimmten Projekt wurden nicht verwendet.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Bleibt der Zubringer liegen, nehmen drei von acht den Linienbus, fünf warten. „Der Zubringer stand eine Stunde“ heißt nicht, dass alle acht eine Stunde verloren haben.</p>
+<p>Bleibt der Werksbus liegen und fahren 3 von 8 Leuten mit dem Linienbus zur Arbeit, während 5 warten, kann man nicht sagen, alle hätten eine Stunde verloren. Auch bei Kranwartezeit werden die, die zu anderer Arbeit wechseln, getrennt gezählt.</p>
 </aside>
 
 ## Um 10:00 stand die Arbeit

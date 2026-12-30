@@ -52,7 +52,7 @@ Reihenfolge und Termine planen und Verzug verfolgen. Grundlagen unter [Bauzeiten
 Ausgegebenes Geld mit erledigter Arbeit vergleichen, den Cashflow voraussagen und monatlich berichten. Die Werkzeuge: [Cashflow und S-Kurve](/de/posts/cash-flow-and-s-curve) und [Fertigstellungswertanalyse](/de/posts/earned-value-analysis-evm).
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Meldet die Karte am 15., dass die Lebensmittelausgaben schon gestiegen sind, sparen Sie sofort. Auch die Kostenverfolgung im Baubüro soll Abweichungen zeigen, bevor die Arbeit endet.</p>
+<p>Zeigt die Banking-App am 15., dass die Ausgaben für Lebensmittel schon gestiegen sind, sparen Sie sofort und warten nicht bis zum Monatsende. Die Kostenverfolgung im technischen Büro soll eine Abweichung ebenso vor Bauende erkennen.</p>
 </aside>
 
 ### 7. Dokumentenlenkung

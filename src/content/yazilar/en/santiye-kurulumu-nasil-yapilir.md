@@ -12,7 +12,7 @@ A site is the workshop where the job is made. A cook with the fridge in one room
 A good layout asks for 1 extra day of thought in the first week and gives time back every day for the next 12 months.
 
 <aside class="anlati" aria-label="Short example">
-<p>A new shop has its sign up and shelves stocked; with no electricity, it cannot serve the first customer. On site too, placing the cabins is not enough to start.</p>
+<p>Even with the sign up and the shelves filled, you can't serve your first customer in a new shop if the electricity isn't connected. On a site too, putting the cabin in place isn't enough to start work.</p>
 </aside>
 
 ## Draw the road first
@@ -54,7 +54,7 @@ The same logic applies to water. Curing, mortar and washing fall in the same hou
 
 ## Track from day 1
 
-Tools begin to vanish in the first month because nobody writes down who took them. Number every tool and keep the time taken and returned in an issue book. A book does not leave the library without a record, and neither should a hammer drill. For materials you can use the system in [site inventory tracking](/en/posts/construction-site-inventory-tracking).
+Tools begin to vanish in the first month because nobody writes down who took them. Number every tool and keep the time taken and returned in an issue book. The hammer drill shouldn't leave unrecorded either. For materials you can use the system in [site inventory tracking](/en/posts/construction-site-inventory-tracking).
 
 There are 4 more records to open on the first day: daily report, drawing list, delivery note folder and photo archive. Photograph the present state of the neighbouring buildings before you dig as well.
 

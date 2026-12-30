@@ -13,7 +13,7 @@ For a 1,500 m² apartment block there are 2 different figures. The estimate for 
 The 2 calculations rest on different scopes and assumptions. Check the scope table before comparing the results.
 
 <aside class="anlati" aria-label="Short example">
-<p>Two adverts both say “ready home”: in one only the walls stand, in the other the kitchen and doors are done. Even with the same floor area, the prices describe different work.</p>
+<p>Two cakes may have the same sponge, but if one has only icing sugar on top and the other cream and fruit, their prices differ. In a building too, even when the shell is similar, the finishing works change the total cost a great deal.</p>
 </aside>
 
 ## One building, 2 results
@@ -29,7 +29,7 @@ The example is a 5-storey apartment block no higher than 21.50 m with a total fl
 | Price date | November 2026 | 2026 communiqué (3 Feb 2026) |
 | Open in the tool | [1,500 m², 5 storeys](/en/tools/structural-frame-cost/#?a=1500&k=5&fiyat=2026-11) | [III.B, 1,500 m²](/en/tools/building-unit-cost/#?g=III.B&a=1500) |
 
-The frame is about **32%** of the official figure. The share is not constant: it falls in a hotel with expensive finishes and rises in a plain warehouse. The sponge costs about the same every time; what you put on top sets the price of the cake.
+The frame is about **32%** of the official figure. The share is not constant: it falls in a hotel with expensive finishes and rises in a plain warehouse.
 
 ## What is in, what is out?
 
@@ -93,7 +93,7 @@ This calculation uses the total floor area instead of separate quantities: 1,500
 No. It is a reference used in official procedures. The real cost ends up above or below it depending on material quality, ground and market conditions.
 
 **What share of the total is the structural frame?**
-About 32% of the official figure in this example. Typical ranges are often quoted for housing, but putting the 2 calculations side by side for your own project is safer. Many people want a one-line answer, but it is about as fixed as “what share of a wedding is the food?”
+About 32% of the official figure in this example. Typical ranges are often quoted for housing, but putting the 2 calculations side by side for your own project is safer.
 
 **Do walls belong to the structural frame?**
 It depends on the contract. The tool on this site leaves them out; if a quote includes walls, separate that line before comparing.

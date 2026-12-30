@@ -8,12 +8,12 @@ updated: 2026-12-26
 tags: [work-programme, critical-path, CPM, Primavera, planning]
 ---
 
-In our example the structural work of one floor is split into 6 activities and takes 15 days. The service sleeves have 4 days of float, which means they can slip 4 days without moving the finish date. If other conditions stay the same, a 2-day delay there does not change the finish date. Apply the same delay to a critical activity: if the formwork is 2 days late, the floor finishes on day 17. You do the same sum every morning: if the coffee takes 5 minutes longer you drink it on the way, but miss the bus by 5 minutes and the whole day shifts.
+In our example the structural work of one floor is split into 6 activities and takes 15 days. The service sleeves have 4 days of float, which means they can slip 4 days without moving the finish date. If other conditions stay the same, a 2-day delay there does not change the finish date. Apply the same delay to a critical activity: if the formwork is 2 days late, the floor finishes on day 17.
 
 The programme shows which activities can slip without delaying completion, provided [the logic and calendars are up to date](https://www.gao.gov/assets/d1689G.pdf).
 
 <aside class="anlati" aria-label="Short example">
-<p>Before setting off you must find the car key; loading a second suitcase faster will not get you there sooner without it. Not every delay in a programme moves the finish date equally.</p>
+<p>If your morning tea brews 5 minutes late you can drink it on the way, but if you miss the shuttle by 5 minutes your whole day slips. In a work programme too, some delays don't move the handover date at all, while others push it back day for day.</p>
 </aside>
 
 ## 1. Work breakdown structure (WBS)
@@ -30,7 +30,7 @@ Duration = quantity ÷ (number of crews × crew productivity). The productivitie
 
 ## 4. The critical path
 
-The critical path is the chain of activities from start to finish **with zero total float**. Without date constraints or differing calendars, each day of delay on this chain pushes the finish date by one day. In practice you need to watch not only the critical path but also "near-critical" activities with a few days of float; a small disruption makes them critical. At dinner everyone waits for the rice, nobody waits for the salad. The critical path is the rice.
+The critical path is the chain of activities from start to finish **with zero total float**. Without date constraints or differing calendars, each day of delay on this chain pushes the finish date by one day. In practice you need to watch not only the critical path but also "near-critical" activities with a few days of float; a small disruption makes them critical.
 
 ### Example with 6 activities
 
@@ -70,7 +70,7 @@ A programme that looks right by its dependencies cannot be executed if it needs 
 
 ## 6. Baseline and updates
 
-The approved programme is frozen as the **baseline**. Then each week or month, actual start and finish dates and remaining durations are entered. Comparing the baseline with the current programme shows where the delay began and is attached to extension of time claims. If you do not note your weight on the first day of a diet, you cannot tell 2 months later how much you have lost.
+The approved programme is frozen as the **baseline**. Then each week or month, actual start and finish dates and remaining durations are entered. Comparing the baseline with the current programme shows where the delay began and is attached to extension of time claims.
 
 ## Common mistakes
 

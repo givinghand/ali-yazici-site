@@ -11,7 +11,7 @@ tags: [Regal, Lager, Palettenregal, AS/RS, Grundlagen]
 Wie oft muss eine bestimmte Palette erreichbar sein, und welche muss zuerst hinaus? Angenommen, 3 Chargen eines Artikels teilen sich einen Kanal: Lässt sich die mit dem frühesten Versandtermin holen, ohne die davor zu bewegen? Fangen Sie dort an und vergleichen Sie dann Stellplätze und Bewegungen je Stunde.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Hängt die Alltagsjacke ganz hinten im Schrank, passt zwar viel hinein, aber morgens dauert es. Schnelldreher hinter anderen Paletten zu verstecken bringt Kapazität und kostet Zugriff.</p>
+<p>Hängen Sie die Jacke, die Sie täglich tragen, ganz hinten in den Schrank, passt viel hinein, aber jeden Morgen verlieren Sie Zeit beim Suchen. Auch im Lager spart es Platz, ein gängiges Produkt in die hintere Reihe zu stellen, bremst aber den Zugriff.</p>
 </aside>
 
 ## Zuerst 3 Grundbegriffe
@@ -67,7 +67,11 @@ Paletten rollen durch Schwerkraft auf geneigten Rollen von einem Ende zum andere
 
 ## 6. Verfahrregal
 
-Regale stehen auf Unterwagen, die auf Bodenschienen fahren. Nur eine Gasse ist offen; die Regale fahren auseinander, wo sie gebraucht wird. Es ist der große Bruder der Kurbelschränke im Krankenhausarchiv: Alle stehen dicht an dicht, und Sie öffnen den Gang dort, wo Sie hinmüssen.
+Regale stehen auf Unterwagen, die auf Bodenschienen fahren. Nur eine Gasse ist offen; die Regale fahren auseinander, wo sie gebraucht wird.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Die Kurbelregale in Krankenhaus- oder Stadtarchiven stehen dicht aneinander; man dreht an der Kurbel und öffnet nur den Gang vor dem benötigten Regal. Ein Verschieberegal erreicht auf dieselbe Weise mit einem einzigen Gang viele Regale.</p>
+</aside>
 
 - **Vorteile:** Zugriff fast wie beim einfachen Palettenregal, mit viel weniger Gassen.
 - **Nachteile:** Man wartet, bis die Gasse offen ist; geringer Durchsatz.

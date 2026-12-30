@@ -10,7 +10,7 @@ tags: [baldosas, adhesivo, junta, mediciones, acabados]
 Las baldosas se levantan con estruendo. Una noche de invierno suena como una explosión y por la mañana 4 piezas están de pie como una tienda de campaña. La causa suele ser la misma: hueco por debajo y apretado en los bordes.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Al extender el mantel desde una esquina no quiere que al otro lado quede una tira de dos dedos. Empezar el alicatado por cualquier esquina puede dejar cortes muy estrechos en la puerta.</p>
+<p>Si coloca papel estampado en un estante empezando por un extremo, en el otro puede quedar una tira finísima. Con las baldosas, mida desde el centro de la estancia y pruebe el despiece antes de pegar la primera; así no queda un corte estrecho en la puerta.</p>
 </aside>
 
 ## Elegir la baldosa
@@ -24,10 +24,6 @@ Las baldosas se levantan con estruendo. Una noche de invierno suena como una exp
 
 Compruebe que tono y calibre coinciden en todas las cajas. Guarde 1–2 cajas de la misma partida.
 
-<aside class="anlati" aria-label="Ejemplo breve">
-<p>Dos tonos de azulejo que de día parecen iguales pueden convertir el suelo en un tablero de ajedrez al encender la luz.</p>
-</aside>
-
 ## Códigos del adhesivo
 
 - **C1:** Adhesivo de cemento normal. Interior, baldosas pequeñas y absorbentes.
@@ -35,7 +31,7 @@ Compruebe que tono y calibre coinciden en todas las cajas. Guarde 1–2 cajas de
 - **T:** No resbala en la pared. **E:** Más tiempo abierto.
 - **S1, S2:** Flexible. Suelo radiante, balcón, gran formato.
 
-Colocar porcelánico de 60 × 120 cm con C1 es sujetar un cuadro a la nevera con cinta de papel: aguanta un rato.
+Un adhesivo C1 no basta para porcelánico de 60 × 120 cm; la pieza puede despegarse al cabo de un tiempo.
 
 El consumo depende del diente de la llana: unos 3–4 kg por m² con 8 mm y 5–7 kg con 10 mm y adhesivo en las 2 caras.
 

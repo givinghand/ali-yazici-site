@@ -12,11 +12,6 @@ Aynı duvarı 2 kişi ölçtü: biri yüksekliği 2,80 m, öbürü 2,79 m aldı.
 
 Teklif, sipariş ve hakediş miktarları aynı projeye dayanabilir. Projedeki bir ölçü hatası düzeltilmezse siparişe ve hakedişe de yansır; bu yüzden aşağıdaki kontroller miktar çıkarılırken yapılır.
 
-
-<aside class="anlati" aria-label="Kısa örnek">
-<p>Terzi mezurayı iki santimetre kısa tutarsa yalnız kol kısa çıkmaz; kumaş da eksik alınır, ödeme de şaşar.</p>
-</aside>
-
 ## 1. Önce poz listesi
 
 Metraja başlamadan iş kalemleri (pozlar) ve tanımları netleşmeli. Aynı imalat 2 farklı pozda ölçülürse çift sayılır; tanımı belirsiz bir kalem ise ya eksik ya fazla ölçülür. Poz tanımı, neyin dahil neyin hariç olduğunu (örneğin kalıbın betona dahil olup olmadığını) açıkça söylemeli.
@@ -30,7 +25,7 @@ Boşluk düşümü, bindirme payları, fire, kiriş–döşeme kesişimi gibi ku
 İyi bir metraj cetvelinde her satır izlenebilir olmalı: **proje no, aks/kat, açıklama, adet × boyutlar, miktar**. Yalnızca "Toplam 1.240 m³" yazan bir tablo kontrol edilemez. Kat ve blok bazlı ara toplamlar, hem iş programına hem hakedişe doğrudan taşınabilir.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Restoran hesabında yalnız toplam yazsaydı öder miydiniz? Önce kaç çorba, kaç kebap yazılmış ona bakarsınız.</p>
+<p>Restoran hesabında yalnız toplam tutar yazsaydı ödemeden önce kaç çorba, kaç kebap girildiğini sorardınız. Metraj cetvelinde de her toplamın hangi projeden, hangi aks ve ölçüden geldiği görülmelidir.</p>
 </aside>
 
 ### Kapı boşluklu bir duvar

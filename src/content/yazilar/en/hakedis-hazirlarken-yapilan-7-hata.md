@@ -10,15 +10,13 @@ tags: [progress-payment, technical-office, subcontractor, quantity-takeoff]
 
 While reviewing payment applications from 84 subcontractors, I learned to check measurement records before reconciling totals. For each item, look at the measurement first, then the signed sheet and the contract line.
 
-A till receipt can add up perfectly. If it includes something you never put in the basket, the sum is still correct and you still overpay.
+<aside class="anlati" aria-label="Short example">
+<p>The till may add up your receipt correctly. But if an item you never put in your basket was scanned, more money leaves your pocket even though the total is right. In a progress payment too, before looking at the total you check whether each item was actually done.</p>
+</aside>
 
 The 7 mistakes below appear when one step of that order is skipped.
 
 <nav class="dz" aria-label="Jump to"><a href="#2-late-measurement-sheets">Go to measurement sheets</a><a href="#4-deductions-by-habit">Go to deductions</a></nav>
-
-<aside class="anlati" aria-label="Short example">
-<p>Splitting a bill with a friend, if you do not first take off what was paid last week, you pay for the same meal twice. Treating a cumulative quantity as this period’s does the same on a larger scale.</p>
-</aside>
 
 ## 1. Unverified quantities
 

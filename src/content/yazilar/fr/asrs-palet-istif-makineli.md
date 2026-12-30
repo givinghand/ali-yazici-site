@@ -18,7 +18,7 @@ Combien de palettes tiennent dans le même bâtiment ? La réponse se cache dans
 
 <div data-gorsel="asrs-palet-sistem"></div>
 
-La machine repose sur un rail au sol et un guide la tient en haut. Pendant qu’elle avance dans l’allée, le chariot de levage monte en même temps : c’est donc le plus long des 2 mouvements qui fixe la durée. Devant la travée, les fourches sortent à gauche ou à droite : la machine prend et dépose des palettes des **2 côtés** de l’allée. Imaginez que vous avancez dans le couloir pendant que l’ascenseur monte encore : c’est exactement ce que fait la machine.
+La machine repose sur un rail au sol et un guide la tient en haut. Pendant qu’elle avance dans l’allée, le chariot de levage monte en même temps : c’est donc le plus long des 2 mouvements qui fixe la durée. Devant la travée, les fourches sortent à gauche ou à droite : la machine prend et dépose des palettes des **2 côtés** de l’allée.
 
 Dans ce type, le rayonnage est autoportant à l’intérieur d’un bâtiment. Une structure séparée, en acier ou en béton, porte le toit et la façade. Si le rayonnage porte aussi le bâtiment, le système devient un [entrepôt autoportant](/fr/posts/rack-supported-asrs-warehouse).
 

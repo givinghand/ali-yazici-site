@@ -10,10 +10,10 @@ tags: [medición, encofrado, huecos, jambas, regla de medición, certificación 
 
 2 cuadrillas midieron el mismo muro. Una descontó el hueco de la puerta. La otra lo dejó y anotó las jambas aparte.
 
-Antes de volver a sacar la cinta, lea la cláusula de medición del contrato. Puede que ambas tomaran las mismas medidas y aplicaran reglas distintas. El muro y las 2 reglas de abajo son ejemplos; en su obra siga la descripción de la partida o el contrato. Pregunte cuánto mide un piso: la inmobiliaria responde construidos y usted útiles. Los 2 tienen razón y cuesta un rato ver que es el mismo piso.
+Antes de volver a sacar la cinta, lea la cláusula de medición del contrato. Puede que ambas tomaran las mismas medidas y aplicaran reglas distintas. El muro y las 2 reglas de abajo son ejemplos; en su obra siga la descripción de la partida o el contrato.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Para un mantel mide el tablero; quien barniza puede contar también los cantos. Los dos calculan superficies, pero con distinto alcance.</p>
+<p>Si le preguntan cuánto mide su casa, el agente puede dar la superficie bruta y usted la útil: los dos aciertan, pero no miden lo mismo. En encofrado, dos cuadrillas pueden medir el mismo muro y obtener cantidades distintas según la regla.</p>
 </aside>
 
 ## Un solo dibujo
@@ -77,7 +77,7 @@ Antes de medir, busque estas 4 respuestas en el contrato y escríbalas en la cab
 3. ¿Se miden aparte las caras de retorno, como jambas, petos y bordes?
 4. ¿Rige la misma regla en el contrato principal y en el subcontrato?
 
-La cuarta es la cara. Si el cliente le paga 27,22 m² y usted paga 30,00 m² al subcontratista, la diferencia sale de su bolsillo en cada planta. Quien compra mandarinas por kilos y las vende por piezas no puede hablar de beneficio sin mirar el tamaño.
+La cuarta es la cara. Si el cliente le paga 27,22 m² y usted paga 30,00 m² al subcontratista, la diferencia sale de su bolsillo en cada planta.
 
 ## Cómo introducirlo en la plantilla
 

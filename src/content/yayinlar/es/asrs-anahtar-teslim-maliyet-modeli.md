@@ -31,7 +31,7 @@ Al principio de una decisión de inversión, el cliente y el contratista suelen 
 El modelo es el método de la primera versión de la [herramienta de presupuesto para almacenes automáticos](/es/tools/asrs-turnkey) publicada en la web del autor. Este trabajo recoge sus razones, supuestos y límites. Desde entonces la herramienta ha pasado de 17 partidas a más de 100; la diferencia entre las 2 versiones para el mismo caso está en [Comparación con v11](#comparación-con-v11).
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Va a renovar la cocina y el carpintero, el instalador de la encimera y el fontanero aún no han dado precio. Aun así, anota cada trabajo en su propia línea y arma un primer total con las medidas conocidas y los precios actuales.</p>
+<p>Va a reformar la cocina y aún no tiene precio del carpintero ni del fontanero. Aun así anota cada trabajo en una línea y hace un primer presupuesto con las medidas que conoce y los precios actuales.</p>
 </aside>
 
 ## Alcance y definiciones

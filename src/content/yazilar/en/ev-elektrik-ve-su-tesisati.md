@@ -34,7 +34,7 @@ Switches mostly go at 105–110 cm, on the side where the door opens. Stairs and
 
 ## Circuits
 
-Each line that leaves a breaker is a [circuit](/en/glossary/electrical-circuits-and-points). Putting everything on one line is sending the whole neighbourhood down a single-lane road.
+Each line that leaves a breaker is a [circuit](/en/glossary/electrical-circuits-and-points).
 
 - Lighting and sockets are on separate circuits.
 - Oven, washing machine, dishwasher, dryer and air conditioner get their own line.

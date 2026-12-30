@@ -72,7 +72,11 @@ De los 3 casos siguientes nació este procedimiento. En los 3 **no había un pro
 
 ## 4. Selección
 
-Elija la oferta que puede **terminar** la obra, no la más barata. La fuerza financiera de un subcontratista es su capacidad de pagar a su gente, y se mide al elegir. Un subcontratista que solo puede pagar a su gente con su próxima certificación ha salido con la reserva encendida; si se queda tirado, usted va de copiloto.
+Elija la oferta que puede **terminar** la obra, no la más barata. La fuerza financiera de un subcontratista es su capacidad de pagar a su gente, y se mide al elegir.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si sale a un viaje largo con el depósito casi vacío, se quedará tirado. El subcontratista que solo puede pagar a sus obreros con su certificación está igual, y cuando él se detiene, su obra también.</p>
+</aside>
 
 | Control | Documento / método | Señal de alarma |
 |---|---|---|
@@ -171,7 +175,11 @@ Las causas se enumeran una a una: parar pese al aviso, estar de forma continua b
 
 ## 6. Movilización
 
-Antes de que el subcontratista entre en obra hay una reunión de inicio; su acta forma parte del contrato. Es lo mismo que fotografiar los arañazos de la pared el día que entra en un piso alquilado.
+Antes de que el subcontratista entre en obra hay una reunión de inicio; su acta forma parte del contrato.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Al entrar en una casa alquilada fotografía los arañazos de las paredes para que no se los cobren al salir. La reunión de arranque y su acta, antes de que entre el subcontratista, hacen lo mismo.</p>
+</aside>
 
 1. Se lee la matriz y el representante del subcontratista firma cada fila.
 2. Se recogen lista de personal, altas sociales, formación HSE y salud; las tarjetas se imprimen solo con esa lista.
@@ -224,7 +232,11 @@ Revise salarios y seguridad social en cada revisión mensual y un impago se ver�
 
 ## 8. Alerta temprana
 
-Las señales se puntúan en la revisión semanal; con 2 o más en rojo hay reunión a nivel de dirección de proyecto. Un coche enciende un testigo antes de romper el motor. En un subcontratista, el testigo suelen ser las 2 o 3 personas que faltan en el recuento de la mañana.
+Las señales se puntúan en la revisión semanal; con 2 o más en rojo hay reunión a nivel de dirección de proyecto.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>En un coche suele encenderse un testigo antes de que falle el motor. En un subcontratista el primer aviso suelen ser 2 o 3 obreros que faltan en el recuento de la mañana; mejor preguntar ese día que semanas después.</p>
+</aside>
 
 | Señal | Verde | Ámbar | Rojo |
 |---|---|---|---|

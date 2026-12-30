@@ -31,7 +31,7 @@ At the first stage of an investment decision, the client and the contractor usua
 The proposed model is the method used in the first version of the [automated warehouse investment budget tool](/en/tools/asrs-turnkey) published on the author's site. This paper documents the rationale, assumptions and limitations of the method. Since then the tool has been broken down from 17 items to more than 100; the difference between the 2 versions for the same scenario is given in [Comparison with v11](#comparison-with-v11).
 
 <aside class="anlati" aria-label="Short example">
-<p>You are renewing the kitchen in a new home and the cabinet maker, worktop fitter and plumber have not quoted yet. You still give each job its own budget line and build a first total from the measurements you know and current price ranges.</p>
+<p>You are going to renovate your kitchen but have no price yet from the cabinet maker or the plumber. You still write each job on its own line and draw up a first budget from the measurements you know and current price ranges.</p>
 </aside>
 
 ## Scope and definitions

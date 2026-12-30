@@ -10,12 +10,12 @@ tags: [AS/RS, Automatiklager, Amortisation, Investition, Kosten]
 
 Wie lange braucht die Ersparnis, um die Mehrkosten der Automatisierung gegenüber einem konventionellen Lager zu decken? Kostet die konventionelle Lösung 13 Millionen € und die automatische 21,5 Millionen €, zählt die Differenz von **8,5 Millionen €**. Bei einer jährlichen Nettoersparnis von 1.632.000 € ist sie nach etwa **5,2 Jahren** zurückverdient.
 
-Teilt man den vollen Preis des Automatiklagers durch dieselbe Ersparnis, kommen 13,2 Jahre heraus. Die beiden Zahlen beantworten 2 Fragen: Die eine misst den Aufpreis für die Automatisierung, die andere die gesamte Investition. Fragen Sie bei jedem Angebot und jeder Präsentation, welche gemeint ist. So rechnet man auch beim Hybrid statt Benziner: Man teilt den Aufpreis durch die Spritersparnis, nicht den ganzen Autopreis.
+Teilt man den vollen Preis des Automatiklagers durch dieselbe Ersparnis, kommen 13,2 Jahre heraus. Die beiden Zahlen beantworten 2 Fragen: Die eine misst den Aufpreis für die Automatisierung, die andere die gesamte Investition. Fragen Sie bei jedem Angebot und jeder Präsentation, welche gemeint ist.
 
 Alle Beträge hier sind **Beispielwerte**, die den Rechenweg zeigen; sie gehören zu keinem bestimmten Projekt.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Sie werfen den alten Kühlschrank nicht heute weg, nur weil der neue weniger Strom braucht; Sie rechnen Preis, Verbrauch und Nutzungsjahre zusammen. Auch ein Automatiklager bewertet man nicht allein nach dem Kaufpreis.</p>
+<p>Wenn Sie statt eines Benziners einen Hybrid kaufen, vergleichen Sie die Kraftstoffersparnis mit dem Aufpreis für den Hybrid und nicht mit dem Gesamtpreis des Autos. Auch bei der Automatisierung wird die Amortisation auf die Mehrinvestition gegenüber dem konventionellen Lager gerechnet.</p>
 </aside>
 
 ## Die Formel

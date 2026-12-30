@@ -8,11 +8,10 @@ updated: 2026-12-29
 tags: [şap, çimento, parke, yerden-ısıtma, kür]
 ---
 
-“Üstünde yürünüyor, demek ki kurudu.” Parke kabarmalarının yarısı bu cümleyle başlar. Şapın sertleşmesi başka, içindeki suyu bırakması başkadır. Çamaşır da dokununca kuru gelir, ama katlayıp dolaba koyunca nem kokar.
-
+“Üstünde yürünüyor, demek ki kurudu.” Parke kabarmalarının yarısı bu cümleyle başlar. Şapın sertleşmesi başka, içindeki suyu bırakması başkadır.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Çamaşırın dışı kuru hissedildiğinde kalın dikişlerinin hâlâ nemli kalabildiğini bilirsiniz. Şapın yüzeyi açık renk olduğunda da içindeki nem parke için uygun düzeye inmiş olmayabilir.</p>
+<p>Çamaşır elinize kuru gelse de katlayıp dolaba koyduğunuzda nem kokabilir, çünkü kalın dikişlerin içi hâlâ ıslaktır. Şapın yüzeyi açık renge döndüğünde de içindeki nem parke için yeterince düşmemiş olabilir.</p>
 </aside>
 
 ## Kaç cm olmalı?
@@ -51,7 +50,7 @@ Kalınlık her odada aynı değildir. Parke 8–12 mm, seramik yapıştırıcıs
 
 ![Mastarla çekilen şap ve altındaki yalıtım](/sozluk/sap.svg)
 
-Banyo ve balkonda gidere doğru %1–2 eğim şapta verilir. Eğimi seramikte aramak, yamuk masayı masa örtüsüyle düzeltmeye çalışmaktır.
+Banyo ve balkonda gidere doğru %1–2 eğim şapta verilir.
 
 ## Kaç günde kurur?
 

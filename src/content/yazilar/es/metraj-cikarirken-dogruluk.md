@@ -12,10 +12,6 @@ tags: [medición, oficina técnica, presupuesto, certificación de obra]
 
 Un error de cantidad puede afectar a la oferta, al pedido y a la próxima certificación. Por eso las comprobaciones de abajo se hacen mientras se mide.
 
-<aside class="anlati" aria-label="Ejemplo breve">
-<p>Si el sastre sujeta mal la cinta por dos centímetros, no solo queda corta la manga: se pide menos tela y el pago también sale mal.</p>
-</aside>
-
 ## 1. Primero las partidas
 
 Antes de medir, las partidas y sus descripciones deben estar claras. Si el mismo trabajo se mide en 2 partidas, se cuenta 2 veces; una partida mal descrita se mide de menos o de más. La descripción debe decir qué incluye y qué no (por ejemplo, si el encofrado va dentro del hormigón).
@@ -29,7 +25,7 @@ Las reglas de descuento de huecos, solapes, mermas y cruce de viga y losa deben 
 En una buena hoja se puede seguir cada fila: **n.º de plano, eje/planta, descripción, número × medidas, cantidad**. Una tabla que solo dice «total 1.240 m³» no se puede comprobar. Los subtotales por planta y bloque pasan directamente al programa de obra y a la certificación.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>¿Pagaría una cuenta que solo muestra el total? Primero mira cuántas sopas y cuántos kebabs hay anotados.</p>
+<p>Si la cuenta del restaurante solo mostrara el total, preguntaría cuántas sopas y kebabs han apuntado antes de pagar. Una medición también debe mostrar de qué plano, eje y cota sale cada total.</p>
 </aside>
 
 ### Un muro con hueco de puerta

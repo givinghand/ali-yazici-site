@@ -6,6 +6,7 @@ answer: "Yıkım yönetmeliğine göre tam yıkım çatıdan başlar, yukarıdan
 date: 2026-12-30T19:50:00+03:00
 tags: ["gündem", "yıkım", "temel-bilgi"]
 ---
+
 28 Aralık 2026’da Esenyurt Mevlana Mahallesi’nde kentsel dönüşüm için yıkılan bina D-100 yönüne kontrolsüz devrildi; enkaz yola ulaştı. Can kaybı ve yaralanma bildirilmedi, savcılık soruşturma başlattı. Kat sayısı haberlerde 11 ve 16 olarak farklı veriliyor.
 
 ## Yönetmelik ne istiyor?
@@ -17,6 +18,10 @@ Binaların Yıkılması Hakkında Yönetmelik (Resmî Gazete 13 Ekim 2021, sayı
 - **Madde 6:** Yöntemi ve çevre korumasını anlatan bir yıkım planı hazırlanır.
 - **Madde 8:** Şantiye en az 2,5 m paravanla çevrilir, girişler denetlenir.
 - **Madde 12:** Makineler tekniğe uygun olur, operatörlerin mesleki yeterlilik belgesi bulunur.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Üst üste dizdiğiniz kolileri alttakini çekerek boşaltmaya kalkarsanız bütün yığın devrilir; doğrusu en üsttekinden başlayıp tek tek indirmektir. Tam yıkımda bina da bu yüzden çatıdan temele doğru sökülür.</p>
+</aside>
 
 ## Yükseklik sınırı
 

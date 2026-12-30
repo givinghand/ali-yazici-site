@@ -42,7 +42,7 @@ Jusqu’à la fin du bardage, le rayonnage reste à l’air libre. Le vent n’a
 
 La machine prend des 2 côtés de l’allée : N allées donnent donc 2N rangées. Les 2 rangées de rive sont seules, chacune reliée à sa propre ligne côté mur. Les rangées du milieu forment des paires dos à dos, et chaque paire partage une ligne. On obtient 2 + (N − 1), soit **N + 1** lignes.
 
-L’étude de structure fixe la fréquence des liaisons : à chaque poteau, ou tous les 2, 3 ou 5 poteaux. Plus l’espacement est grand, moins il y a de liaisons et de main-d’œuvre. Dans une chaîne humaine, se tenir tous par la main ou seulement 1 sur 3, ce n’est ni le même effort ni la même tenue. Cet équilibre se calcule, il ne s’estime pas à l’œil.
+L’étude de structure fixe la fréquence des liaisons : à chaque poteau, ou tous les 2, 3 ou 5 poteaux. Plus l’espacement est grand, moins il y a de liaisons et de main-d’œuvre. Cet équilibre se calcule, il ne s’estime pas à l’œil.
 
 ## Traverses et diagonales
 

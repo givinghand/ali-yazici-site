@@ -26,7 +26,9 @@ Bu yazı, otomatik depolama ve geri alma sistemi (**AS/RS**) şartnamelerinde ge
 - **VDI:** Alman Mühendisler Birliği'nin yönergeleridir. Performans ve güvenilirlik ölçümünde kullanılır.
 - **Eurocode'lar (EN 1990–1999):** Genel yapı tasarım standartlarıdır. Raf standartları kendi başına yetmediği yerde bunlara gönderme yapar.
 
-Günlük dille: EN trafik kuralıdır, FEM ise iyi şoförlerin kendi aralarında yazdığı el kitabı. El kitabı kimseyi bağlamaz, ta ki siz onu sözleşmeye koyana kadar.
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Trafikte herkesin uymak zorunda olduğu kurallar vardır, bir de usta şoförlerin birbirine öğrettiği sürüş alışkanlıkları. EN standartları trafik kurallarına, FEM rehberleri ise o ustaların yazdığı el kitabına benzer; el kitabı sizi ancak sözleşmeye yazdığınızda bağlar.</p>
+</aside>
 
 ## Tek tabloda standartlar
 

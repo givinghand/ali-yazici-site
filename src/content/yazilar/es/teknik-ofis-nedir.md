@@ -52,7 +52,7 @@ Planificar el orden y las fechas y seguir los retrasos. Lo básico en [programa 
 Comparar lo gastado con lo hecho, prever la caja e informar cada mes. Las herramientas: [flujo de caja y curva S](/es/posts/cash-flow-and-s-curve) y [análisis del valor ganado](/es/posts/earned-value-analysis-evm).
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Si el día 15 el banco avisa de que el gasto en comida ya ha subido, recorta sin esperar a fin de mes. El control de costes de la oficina técnica muestra las desviaciones antes de acabar la obra.</p>
+<p>Si el día 15 la aplicación del banco muestra que el gasto en comida ya ha subido, recorta sin esperar a fin de mes. El control de costes de la oficina técnica sirve igualmente para ver la desviación antes de acabar la obra.</p>
 </aside>
 
 ### 7. Control documental

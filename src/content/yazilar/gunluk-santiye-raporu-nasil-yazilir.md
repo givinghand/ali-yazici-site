@@ -10,11 +10,10 @@ tags: [şantiye-yönetimi, raporlama, doküman, hakediş, temel-bilgi]
 
 Gündüz 18, akşam 10 kalıpçı çalıştı. 4 kişi her 2 vardiyada da çalıştı. Günlük raporda **24 ayrı kalıpçı** var. Çalışılan toplam saati bulmak içinse her birinin giriş ve çıkışına bakmak gerekir.
 
-Bugünkü vardiya, imalat ve bekleme kayıtları 3 ay sonra bir hakediş ya da süre talebinde yeniden açılır: O gün sahada kaç kişi vardı, beton neden gecikti, revizyon projesi ne zaman geldi? Geçen salı öğle yemeğinde ne yediğinizi hatırlıyor musunuz? 3 ay önceki bir salı günü sahada kaç kişi olduğunu da kimse hatırlamaz.
-
+Bugünkü vardiya, imalat ve bekleme kayıtları 3 ay sonra bir hakediş ya da süre talebinde yeniden açılır: O gün sahada kaç kişi vardı, beton neden gecikti, revizyon projesi ne zaman geldi? 3 ay önceki bir günde sahada kaç kişi olduğunu kimse aklında tutamaz.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Akşam “trafik vardı” diye not alırsanız bir ay sonra hangi yolda, kaç dakika kaybettiğinizi hatırlamazsınız. Şantiyede “vinç bekledi” kaydı da tek başına aynı ölçüde eksiktir.</p>
+<p>Ajandanıza yalnız “trafik vardı” diye yazarsanız bir ay sonra hangi yolda, kaç dakika beklediğinizi hatırlayamazsınız. Şantiye raporuna yalnız “vinç bekledi” yazmak da aynı ölçüde eksiktir.</p>
 </aside>
 
 ## Günlük rapor neden önemli?
@@ -62,7 +61,7 @@ Yağış gecikmesi raporda tek satırda okunur:
 
 Bekleme saatini kişi sayısıyla çarpın: yağış 6 × 1,50 = 9,0, vinç 18 × 0,75 = 13,5 kişi-saat. O gün toplam **22,5 kişi-saat** bekleme var. Kayda "yağmur nedeniyle iş aksadı" yerine saati, ekibi ve kişi sayısını yazın. Ekibin bir bölümü başka işe geçerse hesap değişir: [vinç 2 saat bekledi, peki ekip?](/yazilar/vinc-beklemesi-ve-ekip)
 
-"Tamamlandı" ile "kabul edildi" 2 ayrı aşamadır. İmalat bittiyse ama kontrolü yapılmadıysa satıra "kontrolü bekliyor" ekleyin. Bulaşık yıkanmış olabilir; ev sahibi bardağı ışığa tutup bakana kadar iş bitmiş sayılmaz.
+"Tamamlandı" ile "kabul edildi" 2 ayrı aşamadır. İmalat bittiyse ama kontrolü yapılmadıysa satıra "kontrolü bekliyor" ekleyin.
 
 ## Bir gecikmenin izi
 

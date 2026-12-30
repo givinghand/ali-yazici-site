@@ -13,7 +13,7 @@ The daily report shows 120 minutes of waiting. Part of the crew moved to another
 The hours, crew size and programme in this example are illustrative. No record from a particular project has been used.
 
 <aside class="anlati" aria-label="Short example">
-<p>When the shuttle bus breaks down, three of eight people take another bus and five wait. “The shuttle was down for an hour” does not show that all eight lost an hour.</p>
+<p>If the shuttle breaks down and 3 of 8 people take the bus to work while 5 wait, it isn't right to say everyone lost an hour. With crane waiting too, those who moved to other work must be counted separately.</p>
 </aside>
 
 ## Work stopped at 10:00

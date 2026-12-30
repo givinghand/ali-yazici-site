@@ -10,10 +10,10 @@ tags: [situation de travaux, encaissement, trésorerie, avance, retenue de garan
 
 Les travaux de mai ont été approuvés en juin. Si l’argent arrive en juillet, quel mois chaque rapport doit-il montrer ?
 
-Les 3 mois sont justes, car 3 rapports décrivent 3 événements différents. La confusion commence quand on les appelle tous « le paiement de mai ». Les contrats, dates et montants ci-dessous sont des exemples, hors TVA. Les fiançailles, le mariage et le voyage de noces ont chacun leur date ; à qui demande « c’était quand ? », il faut d’abord demander de quoi il parle.
+Les 3 mois sont justes, car 3 rapports décrivent 3 événements différents. La confusion commence quand on les appelle tous « le paiement de mai ». Les contrats, dates et montants ci-dessous sont des exemples, hors TVA.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Si le salaire tombe le 20 et le loyer est dû le 5, finir le mois positif ne finance pas ces quinze jours. Sur un chantier aussi, l’approbation et l’arrivée de l’argent peuvent différer.</p>
+<p>Si votre salaire arrive le 20 et que le loyer tombe le 5, il faut trouver l’argent le 5, même si le compte finit le mois en positif. Sur un chantier aussi, quelqu’un doit couvrir les jours entre la validation du décompte et l’arrivée de l’argent.</p>
 </aside>
 
 ## 6 dates sur une ligne

@@ -10,7 +10,7 @@ tags: [control documental, revisión, RFI, oficina técnica, calidad]
 
 3 copias de la revisión A fueron a la obra. 2 volvieron y la tercera la tiene la cuadrilla de ferralla. Puede que la revisión B esté aprobada, pero el plano antiguo aún se puede usar. Siga por separado la fecha de respuesta, la distribución y la retirada.
 
-Trabajar con un plano anulado puede obligar a rehacer. Al emitir la revisión nueva, siga cada copia, incluido el archivo antiguo de una tableta. Si se muda sin avisar, el cartero seguirá yendo a la dirección antigua. No es culpa del cartero.
+Trabajar con un plano anulado puede obligar a rehacer. Al emitir la revisión nueva, siga cada copia, incluido el archivo antiguo de una tableta.
 
 <aside class="anlati" aria-label="Ejemplo breve">
 <p>Tiene el billete nuevo en el móvil, pero va a la estación con la hora del antiguo que lleva en el bolso. Los dos muestran el mismo viaje; solo uno sigue valiendo.</p>

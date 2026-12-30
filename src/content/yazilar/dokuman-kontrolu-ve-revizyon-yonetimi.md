@@ -10,7 +10,7 @@ tags: [doküman-kontrol, revizyon, RFI, teknik-ofis, kalite]
 
 A revizyonunun 3 kopyasını sahaya dağıttınız. İkisi geri geldi, üçüncüsü demir ekibinde. B revizyonu onaylanmış olsa da eski çizim hâlâ kullanılabilir. Kayıtta yanıt tarihini, dağıtımı ve geri çekmeyi ayrı izleyin.
 
-Geçerliliğini yitirmiş bir projeyle çalışan ekip eski detayı uygularsa imalatı söküp yeniden yapmak gerekebilir. Aynı risk tabletteki eski dosyada da vardır. Taşındığınız evin eski adresini kapıdan sökmezseniz postacı oraya gitmeye devam eder. Suç postacıda değildir.
+Geçerliliğini yitirmiş bir projeyle çalışan ekip eski detayı uygularsa imalatı söküp yeniden yapmak gerekebilir. Aynı risk tabletteki eski dosyada da vardır.
 
 
 <aside class="anlati" aria-label="Kısa örnek">

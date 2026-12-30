@@ -8,7 +8,7 @@ updated: 2026-12-29
 tags: [mantolama, ısı-yalıtımı, eps, taş-yünü, cephe]
 ---
 
-Mantolama binanın kabanıdır. Düğmesi eksik, omzu açık bir kaban ne kadar kalın olursa olsun üşütür. Cephede de sonucu levhanın kalınlığından önce köşeler, pencere kenarları ve birleşimler belirler.
+Cephede de sonucu levhanın kalınlığından önce köşeler, pencere kenarları ve birleşimler belirler.
 
 
 <aside class="anlati" aria-label="Kısa örnek">
@@ -39,7 +39,7 @@ Duvarın ısı geçirgenliği [U değeriyle](/sozluk/u-degeri) ölçülür. 19 c
 | 8 cm | 2,29 | 0,32 |
 | 10 cm | 2,86 | 0,27 |
 
-İlk 4 cm kaybı yarıdan fazla düşürür, sonraki santimlerin etkisi azalır. Ama iskele, işçilik ve boya kalınlıkla değişmez. İskele kurulmuşken 2 cm eksik levha almak, düğün için araba kiralayıp benzini yarım koymaktır.
+İlk 4 cm kaybı yarıdan fazla düşürür, sonraki santimlerin etkisi azalır. Ama iskele, işçilik ve boya kalınlıkla değişmez. İskele kurulmuşken 2 cm ince levha seçerseniz bu fırsat bir daha kolay gelmez.
 
 ## Adım adım uygulama
 

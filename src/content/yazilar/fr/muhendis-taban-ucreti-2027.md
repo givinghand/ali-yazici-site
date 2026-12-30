@@ -6,6 +6,7 @@ answer: "La TMMOB, union des chambres d’ingénieurs, recommande pour 2027 un s
 date: 2026-12-30T17:50:00+03:00
 tags: ["mühendis-maaşı", "gündem", "temel-bilgi"]
 ---
+
 La TMMOB a annoncé le 29 décembre 2026 le plancher 2027. Un chiffre seul dit peu ; placé à côté du seuil de faim et du salaire minimum, il prend son sens.
 
 ## Le salaire annoncé
@@ -24,6 +25,10 @@ Le [conseil de la TMMOB](https://www.bmo.org.tr/2026/12/30/muhendis-mimar-ve-seh
 | Seuil de pauvreté, 4 personnes | 129 646 | 2 351 |
 
 Seuil de faim, seuil de pauvreté et coût de la vie viennent de [TÜRK-İŞ, décembre 2026](https://www.turkis.org.tr/turk-is-aralik-2026-aclik-ve-yoksulluk-siniri). Le seuil de faim ne couvre que l’alimentation ; le seuil de pauvreté ajoute loyer, transport et autres dépenses essentielles. EUR au cours vendeur du 29 décembre (55,1496).
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>On ne sait pas si un salaire est élevé ou bas au seul chiffre : on regarde s’il couvre le loyer, les courses et les factures. Un salaire plancher prend de même son sens à côté des seuils de faim et de pauvreté.</p>
+</aside>
 
 ## Écart avec 2026
 

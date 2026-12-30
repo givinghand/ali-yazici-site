@@ -17,7 +17,7 @@ Le planning de travaux est le document qui montre quelle tâche sera réalisée,
 
 Avant d'inscrire des dates au calendrier, précisez les limites de la mission. Vous devez avoir sous la main le marché, les plans, le tableau des finitions par local, le cahier des clauses techniques et le métré. Les dates de démarrage et de livraison, les jalons intermédiaires, les pénalités de retard et le format de remise du planning figurent le plus souvent au marché.
 
-Visitez aussi le site. L'accès, les zones de stockage, l'emplacement de la grue, les bâtiments voisins et les réseaux influencent directement l'ordre des travaux. Sur une parcelle étroite sans place pour décharger les aciers, il faudra fractionner les livraisons. C'est comme travailler dans une petite cuisine : si le plan de travail est encombré, il n'y a plus de place pour de nouveaux ingrédients.
+Visitez aussi le site. L'accès, les zones de stockage, l'emplacement de la grue, les bâtiments voisins et les réseaux influencent directement l'ordre des travaux. Sur une parcelle étroite sans place pour décharger les aciers, il faudra fractionner les livraisons.
 
 - Marché et dates de livraison
 - Plans à jour et approuvés
@@ -32,17 +32,13 @@ La première étape est la structure de découpage du projet. Désignée en angl
 
 Une tâche doit être un travail dont on voit clairement le début et la fin sur le chantier. Le gros œuvre est un intitulé trop large ; le coffrage, le ferraillage et le bétonnage du plancher du 2e étage, eux, peuvent être suivis. Consacrer une ligne à chaque clou rend aussi le planning illisible.
 
-<aside class="anlati" aria-label="Bref exemple">
-<p>Sur une carte, vous zoomez pour voir votre rue et dézoomez pour voir la ville. Les tâches d’un planning doivent aussi être assez détaillées pour être suivies.</p>
-</aside>
-
 ## Calculer les durées
 
 Ne devinez pas la durée : partez du métré. Le calcul de base est le suivant : la durée est égale à la quantité totale divisée par la production journalière. La production journalière est le rendement d'une équipe multiplié par le nombre d'équipes.
 
 Prenons l'exemple de 600 m² de maçonnerie. Supposons qu'une équipe monte 20 m² par jour ; avec 2 équipes, la production journalière est de 40 m² et la durée de 15 jours ouvrés. Ce rendement n'est qu'un exemple. Basez-vous sur les rendements de vos équipes lors de chantiers passés, sur l'engagement du sous-traitant et sur la difficulté du site.
 
-Intégrez aussi les temps d'attente : montée en résistance du béton, séchage de l'enduit et de la chape, délais d'approbation et d'essais. Comme on ne découpe pas un gâteau à peine sorti du four, comprimer ces délais se paie ensuite en désordres.
+Intégrez aussi les temps d'attente : montée en résistance du béton, séchage de l'enduit et de la chape, délais d'approbation et d'essais. Comprimer ces délais se paie plus tard en désordres.
 
 ## Ordonnancement et liaisons
 
@@ -54,13 +50,13 @@ Certains travaux peuvent se chevaucher. Le gros œuvre peut se poursuivre aux é
 
 Le chemin critique est la plus longue chaîne de tâches liées, celle qui fixe la date de fin du projet. Ce calcul s'appelle CPM, pour Critical Path Method, soit la méthode du chemin critique. Si une tâche de cette chaîne glisse de 3 jours sans être rattrapée, la livraison glisse aussi de 3 jours. Les tâches non critiques disposent en revanche d'une certaine marge.
 
-Le planning est généralement représenté par un diagramme de Gantt, c'est-à-dire des barres sur une ligne de temps. Aussi soignées soient les barres, le plan ne tient pas si les équipes sont insuffisantes. Contrôlez les besoins en coffreurs, en grue ou en pompe qui s'accumulent sur une même semaine. Comme si l'on voulait engager 3 camions à la fois sur une route à une seule voie, ce qui tient sur le papier peut se bloquer sur le chantier.
+Le planning est généralement représenté par un diagramme de Gantt, c'est-à-dire des barres sur une ligne de temps. Aussi soignées soient les barres, le plan ne tient pas si les équipes sont insuffisantes. Contrôlez les besoins en coffreurs, en grue ou en pompe qui s'accumulent sur une même semaine.
 
 Pour les matériaux, comptez à rebours. Pour des postes tels que l'ascenseur ou les éléments de façade, inscrivez au planning la commande, l'approbation, la fabrication et le transport comme des tâches distinctes.
 
 ## Suivi et révision
 
-Conservez le premier planning approuvé comme planning de référence et ne l'écrasez pas. À intervalles réguliers, par exemple une fois par semaine, saisissez les dates réelles de début et de fin, les quantités réalisées et les durées restantes. Comme avec un GPS, impossible de corriger l'heure d'arrivée sans savoir d'abord où l'on se trouve.
+Conservez le premier planning approuvé comme planning de référence et ne l'écrasez pas. À intervalles réguliers, par exemple une fois par semaine, saisissez les dates réelles de début et de fin, les quantités réalisées et les durées restantes.
 
 Un planning révisé est établi en cas de travaux supplémentaires, de modification du projet, de prolongation de délai ou de retard impossible à rattraper. Repousser uniquement la date de fin n'est pas une révision. Il faut reconstruire les durées, les liaisons et les ressources des travaux restants et consigner le motif du changement. Pour la procédure et le délai d'approbation, reportez-vous à votre marché.
 

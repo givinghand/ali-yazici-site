@@ -26,14 +26,13 @@ Aşağıdaki 8 kontrol, uyuşmazlık yaratabilecek ölçü ve kapsam farkların�
 
 Kesinti o ayın gideridir ve geri dönmez. Teminat ise taşeronun parasıdır; koşul sağlanınca iade edilir. İkisini hakedişte ayrı satırda gösterin.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Evde su kaçağını tesisatçı bulsun, fayansı söken usta işi bıraksın; deliği kimin kapatacağını önceden konuşmadıysanız koridorda açık bir yer kalır.</p>
+<p>Banyodaki su kaçağı için fayansı kimin söküp kimin geri döşeyeceğini baştan konuşmazsanız tesisat tamir edilse bile duvar açık kalır. Taşeron sözleşmesinde de iki ekibin sınırındaki işleri kimin yapacağı ayrı satırda yazılmalıdır.</p>
 </aside>
 
 ## 1. Kapsam ve sınırlar
 
-Taşeronun yapacağı iş kadar, **yapmayacağı** iş de yazılmalı. İskele kimde, malzeme nakli ve kat dağıtımı kimde, atık ve temizlik kimde? 2 taşeronun kesiştiği yerleri (örneğin kaba inşaat ile ince işler arası) iş kapsamı ve sorumluluk matrisinde ayrı satır olarak yazın. Ev taşırken “eşyalar taşınacak” deyip buzdolabını 4. kata kimin çıkaracağını konuşmazsanız, akşam kapının önünde buzdolabıyla baş başa kalırsınız.
+Taşeronun yapacağı iş kadar, **yapmayacağı** iş de yazılmalı. İskele kimde, malzeme nakli ve kat dağıtımı kimde, atık ve temizlik kimde? 2 taşeronun kesiştiği yerleri (örneğin kaba inşaat ile ince işler arası) iş kapsamı ve sorumluluk matrisinde ayrı satır olarak yazın.
 
 En çok tartışılan 3 ortak kaynak için sözleşmenin ekine şu matris konabilir. Örnek, kalıp taşeronu ile ana yüklenici arasındaki sınırı gösterir:
 
@@ -53,7 +52,7 @@ Birden fazla teklif varsa fiyatlardan önce kapsamı eşitleyin; [2 montaj tekli
 
 ## 3. Ölçüm kuralı
 
-Metraj hangi kurala göre yapılacak? Boşluk düşümü, fire, ölçü birimi (m², m³, ton, adet) ana sözleşmeyle aynı mı? Ana sözleşmede m³, taşeronda m² ödenen bir iş için dönüşüm kuralı yazılmamışsa maliyet karşılaştırması güçleşir. Kalınlığı ve kabul edilen toleransı aynı satıra yazın. Kumaşı metreyle alıp gömleği adetle satıyorsanız, bir gömleğe kaç metre gittiğini bilmeden kâr mı zarar mı ettiğinizi söyleyemezsiniz.
+Metraj hangi kurala göre yapılacak? Boşluk düşümü, fire, ölçü birimi (m², m³, ton, adet) ana sözleşmeyle aynı mı? Ana sözleşmede m³, taşeronda m² ödenen bir iş için dönüşüm kuralı yazılmamışsa maliyet karşılaştırması güçleşir. Kalınlığı ve kabul edilen toleransı aynı satıra yazın.
 
 ## 4. Kesintiler ve teminat
 
@@ -61,7 +60,11 @@ Teminat oranı, iade koşulu, avans ve mahsup yöntemi, ortak gider kesintileri 
 
 ## 5. Ödeme vadesi
 
-Taşeron ödeme vadesi, ana sözleşmedeki hakediş tahsilat vadesiyle birlikte düşünülmeli. Taşerona ana işverenden önce ödeme yapılması, [nakit akışında](/yazilar/nakit-akisi-ve-s-egrisi) açık yaratır. Maaşınız ayın 15’inde yatıyor, kiranız ayın 1’inde çekiliyorsa sorun gelirinizde değil, 2 tarih arasındaki 14 gündedir.
+Taşeron ödeme vadesi, ana sözleşmedeki hakediş tahsilat vadesiyle birlikte düşünülmeli. Taşerona ana işverenden önce ödeme yapılması, [nakit akışında](/yazilar/nakit-akisi-ve-s-egrisi) açık yaratır.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Maaşınız ayın 15’inde yatıyor, kiranız ise ayın 1’inde çekiliyorsa sorun gelirinizde değil, iki tarih arasındaki günlerdedir. Taşerona, işverenden tahsilat yapmadan ödeme yaparsanız aradaki parayı siz bulursunuz.</p>
+</aside>
 
 ## 6. Fiyat değişimi
 

@@ -18,7 +18,7 @@ Wie viele Paletten passen in dasselbe Gebäude? Die Antwort steckt in den wenige
 
 <div data-gorsel="asrs-palet-sistem"></div>
 
-Das Gerät steht auf einer Bodenschiene und wird oben geführt. Während es durch die Gasse fährt, hebt sich gleichzeitig der Hubwagen. Deshalb bestimmt die längere der beiden Bewegungen die Zeit. Vor dem Feld fahren die Gabeln nach links oder rechts aus: Das Gerät holt und bringt Paletten auf **beiden Seiten** der Gasse. Stellen Sie sich vor, Sie könnten den Flur entlanglaufen, während der Aufzug noch hochfährt. Genau das macht die Maschine.
+Das Gerät steht auf einer Bodenschiene und wird oben geführt. Während es durch die Gasse fährt, hebt sich gleichzeitig der Hubwagen. Deshalb bestimmt die längere der beiden Bewegungen die Zeit. Vor dem Feld fahren die Gabeln nach links oder rechts aus: Das Gerät holt und bringt Paletten auf **beiden Seiten** der Gasse.
 
 Bei diesem Typ steht das Regal frei im Gebäude. Dach und Fassade trägt ein eigenes Tragwerk aus Stahl oder Beton. Trägt das Regal auch das Gebäude, wird daraus ein [Lager in Silobauweise](/de/posts/rack-supported-asrs-warehouse).
 

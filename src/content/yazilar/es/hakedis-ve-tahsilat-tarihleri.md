@@ -10,10 +10,10 @@ tags: [certificación de obra, cobros, flujo de caja, anticipo, retención, cuen
 
 El trabajo de mayo se aprobó en junio. Si el dinero llega en julio, ¿qué mes debe mostrar cada informe?
 
-Los 3 meses son correctos, porque 3 informes describen 3 hechos distintos. La confusión empieza cuando a todos se los llama «el pago de mayo». Los contratos, fechas e importes de abajo son ejemplos, sin IVA. El compromiso, la boda y la luna de miel tienen cada uno su fecha; si alguien pregunta «¿cuándo fue?», primero hay que saber a cuál se refiere.
+Los 3 meses son correctos, porque 3 informes describen 3 hechos distintos. La confusión empieza cuando a todos se los llama «el pago de mayo». Los contratos, fechas e importes de abajo son ejemplos, sin IVA.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Si cobra el día 20 y el alquiler vence el 5, acabar el mes en positivo no financia esos quince días. En obra, la fecha de aprobación y la del ingreso también pueden no coincidir.</p>
+<p>Si cobra el día 20 y el alquiler vence el 5, tiene que conseguir ese dinero el día 5 aunque termine el mes en positivo. En la obra también alguien debe cubrir los días entre la aprobación de la certificación y la llegada del dinero.</p>
 </aside>
 
 ## 6 fechas en una línea

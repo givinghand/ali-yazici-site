@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [AS/RS, almacén de bandejas, almacén, recambios, estanterías]
 ---
 
-Un perfil de 2 m, un motor pequeño al lado y una caja de tornillos abierta. Nada de eso va bien en un palé ni en una cubeta. El almacén de bandejas lo resuelve normalizando la superficie que hay debajo de la carga, no la carga. El panadero hace lo mismo: bollos, cruasanes y galletas tienen cada uno su forma, pero entran al horno en la misma bandeja.
+Un perfil de 2 m, un motor pequeño al lado y una caja de tornillos abierta. Nada de eso va bien en un palé ni en una cubeta. El almacén de bandejas lo resuelve normalizando la superficie que hay debajo de la carga, no la carga.
 
 <aside class="anlati" aria-label="Ejemplo breve">
 <p>En el cajón de los cubiertos todo tiene su hueco, pero el cucharón largo no cabe. En un almacén de bandejas, las piezas que superan la bandeja también necesitan otro sitio.</p>
@@ -20,7 +20,7 @@ Un perfil de 2 m, un motor pequeño al lado y una caja de tornillos abierta. Nad
 
 La bandeja se apoya en sus bordes. La máquina tira de ella, la carga y la deja en el puesto de cabecera. El operario coge la pieza y la bandeja vuelve. Con 2 puestos, la máquina prepara la bandeja siguiente mientras el operario trabaja en el otro.
 
-El software puede guardar en qué bandeja está la pieza y también en qué parte de la bandeja. Si una bandeja lleva varios productos, ese dato es imprescindible. «Las tijeras están en la cocina» y «las tijeras están a la izquierda en el cajón de arriba»: con prisa, la diferencia se nota.
+El software puede guardar en qué bandeja está la pieza y también en qué parte de la bandeja. Si una bandeja lleva varios productos, ese dato es imprescindible.
 
 ## Medidas del módulo
 

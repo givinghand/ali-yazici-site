@@ -10,10 +10,10 @@ tags: [progress-payment, receipts, cash-flow, advance-payment, retention, receiv
 
 May’s work was approved in June. If the money comes in July, which month should each report show?
 
-All 3 months are right, because 3 reports describe 3 different events. The confusion starts when all of them are called “the May payment”. The contracts, dates and amounts below are illustrative, and the amounts exclude VAT. An engagement, a wedding and a honeymoon each have their own date; if someone asks “when was it?”, you first ask which one they mean.
+All 3 months are right, because 3 reports describe 3 different events. The confusion starts when all of them are called “the May payment”. The contracts, dates and amounts below are illustrative, and the amounts exclude VAT.
 
 <aside class="anlati" aria-label="Short example">
-<p>If your salary arrives on the 20th but rent is due on the 5th, ending the month in credit does not fund those fifteen days. On site too, the approval date and the day the money lands can differ.</p>
+<p>If your salary arrives on the 20th but your rent is due on the 5th, you still have to find that money on the 5th, even if you end the month in credit. On site too, someone has to cover the days between the certificate being approved and the money reaching the account.</p>
 </aside>
 
 ## 6 dates on one line

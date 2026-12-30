@@ -6,6 +6,7 @@ answer: "TMMOB, 2027 için mühendis, mimar ve şehir plancılarına 125.000 TL 
 date: 2026-12-30T17:50:00+03:00
 tags: ["mühendis-maaşı", "gündem", "temel-bilgi"]
 ---
+
 TMMOB 29 Aralık 2026'da 2027 taban ücretini duyurdu. Bir rakam tek başına az şey söyler; yanına açlık sınırı ve asgari ücret konunca anlamı görünür.
 
 ## Açıklanan ücret
@@ -24,6 +25,10 @@ TMMOB 29 Aralık 2026'da 2027 taban ücretini duyurdu. Bir rakam tek başına az
 | Yoksulluk sınırı, 4 kişilik aile | 129.646 | 2.351 |
 
 Açlık ve yoksulluk sınırı ile yaşama maliyeti [TÜRK-İŞ Aralık 2026](https://www.turkis.org.tr/turk-is-aralik-2026-aclik-ve-yoksulluk-siniri) verisidir. Açlık sınırı yalnız gıda harcamasıdır; yoksulluk sınırı kira, ulaşım ve diğer zorunlu giderleri de kapsar. EUR sütunu 29 Aralık TCMB döviz satış kuruyla (55,1496) hesaplandı.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Bir maaşın yüksek mi düşük mü olduğunu yalnız rakama bakarak söyleyemezsiniz; aynı parayla kirayı, mutfağı ve faturaları karşılayıp karşılayamadığınıza bakarsınız. Taban ücret de açlık ve yoksulluk sınırının yanında anlam kazanır.</p>
+</aside>
 
 ## 2026 ile fark
 

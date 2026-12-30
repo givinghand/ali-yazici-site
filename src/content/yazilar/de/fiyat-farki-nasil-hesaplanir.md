@@ -10,10 +10,10 @@ tags: [Preisgleitung, Abschlagsrechnung, Yİ-ÜFE, TÜFE, öffentliche Vergabe]
 
 Die Preisgleitung lässt sich auf 2 Arten berechnen: mit dem allgemeinen Index oder mit einer gewichteten Formel. Im Beispiel mit 10 Millionen TL liegen die 2 Ergebnisse **582.976,35 TL** auseinander. Bei einem öffentlichen Bauauftrag in der Türkei hängt die geltende Methode von Vergabe- und Vertragsunterlagen ab. Um den Unterschied zu verstehen, vergleichen Sie Indexcodes und Monate.
 
-Wird ein Index aus dem falschen Monat oder der falschen Reihe gewählt, stimmt die Formel, das Ergebnis trotzdem nicht. Der [Rechner für die Preisgleitung](/de/tools/price-escalation) lädt die Indizes der gewählten Monate; vergleichen Sie die Codes mit Ihren Vergabeunterlagen. Die Idee dahinter ist einfach: Kostete das Brot bei der Vergabe 10 und bei der Ausführung 15, sagt die Formel, wer die 5 dazwischen zahlt.
+Wird ein Index aus dem falschen Monat oder der falschen Reihe gewählt, stimmt die Formel, das Ergebnis trotzdem nicht. Der [Rechner für die Preisgleitung](/de/tools/price-escalation) lädt die Indizes der gewählten Monate; vergleichen Sie die Codes mit Ihren Vergabeunterlagen.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Vergleichen Sie den Preis vom Vormonat mit heute, achten Sie auf gleiches Produkt, gleiche Menge und richtiges Datum. Auch bei der Preisgleitung wählt man keine beliebige Inflationsrate.</p>
+<p>Angenommen, ein Sesamkringel kostete am Tag der Einigung 10 Lira und am Tag der Ausführung 15; wer wie viel von den 5 Lira trägt, sollte vorher geklärt sein. Die Preisgleitformel regelt das mit amtlichen Indizes statt nach Schätzung.</p>
 </aside>
 
 ## Die Formel
@@ -70,7 +70,11 @@ Die Vergabe fand im November 2025 statt, und der Plan sieht für November 2026 A
 
 Pn ist in der Tabelle auf 6 Stellen gerundet, deshalb weicht die Rechnung von Hand um einige Lira ab; das Werkzeug nutzt den ungerundeten Beiwert. Prüfen Sie in den Vergabeunterlagen, wie viele Stellen die amtliche Rechnung verwendet.
 
-Die gewichtete Spalte nutzt Beispielgewichte: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (Diesel) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Der Unterschied von 582.976,35 TL entsteht, weil der Korb aus diesen Gewichten schneller stieg als der allgemeine Index; andere Gewichte können das Ergebnis umkehren. Lesen Sie die geltende Methode im Vertrag, nicht aus der Höhe des Ergebnisses. Der Gesamtindex ist die Durchschnittsküche des Landes, die gewichtete Formel Ihre eigene. Wer viel Fleisch kocht, spürt teureres Fleisch früher als der Durchschnitt.
+Die gewichtete Spalte nutzt Beispielgewichte: a = 0,30, b1 = 0,20, b2 = 0,20, b3 (Diesel) = 0, b4 = 0,10, b5 = 0,05, b6 = 0,05, c = 0,10. Der Unterschied von 582.976,35 TL entsteht, weil der Korb aus diesen Gewichten schneller stieg als der allgemeine Index; andere Gewichte können das Ergebnis umkehren. Lesen Sie die geltende Methode im Vertrag, nicht aus der Höhe des Ergebnisses.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Auch wenn die allgemeine Inflation niedrig wirkt, trifft teureres Fleisch Ihr Budget stärker, wenn bei Ihnen meist Fleisch auf den Tisch kommt. Überwiegt bei Ihrem Auftrag der Stahl, liefert die gewichtete Formel ebenso ein anderes Ergebnis als der Gesamtindex.</p>
+</aside>
 
 Berechnen Sie die Gleitung für jeden Monat und führen Sie die laufende Summe; dieselbe Zeile kommt in den Cashflow-Plan.
 

@@ -12,11 +12,6 @@ Sipariş WMS’te açık, konveyör boş, makine hazır. Bu 3 bilgi bize hangi k
 
 3’ü birlikte paletin raftan alındığını ya da alınmadığını kanıtlamaz. Yalnızca siparişin kapanmadığını gösterir. Aramayı bir palet numarasıyla daraltın ve kayıtları sırayla okuyun. Aşağıdaki palet, saatler ve mimari temsilîdir. Tek bir paletin zaman sıralı kayıtları, kesintinin hangi aşamada araştırılacağını gösterir.
 
-
-<aside class="anlati" aria-label="Kısa örnek">
-<p>Kargonuz uygulamada “hazırlanıyor” görünürken kurye kapınızı çalarsa ekrandaki bilgi gerçeği yakalamamıştır. Depoda da sipariş kaydı, makine komutu ve sensör olayı farklı aşamaları anlatır.</p>
-</aside>
-
 ## 3 yazılım, 3 iş
 
 ![Palet kaydının WMS, WCS ve PLC arasındaki yolu](/yazilar/saha/palet-izi-tr.svg)
@@ -72,8 +67,6 @@ Testten önce her mesajın sahibini yazın. Bu tablo, arıza anında “bizde so
 | Makine komutu | WCS | PLC | 5 sn | WCS sorumlusu |
 | Teslim sinyali | PLC | WCS | 30 sn | Otomasyon ekibi |
 | Stok teyidi | WCS | WMS | 10 sn | WCS sorumlusu |
-
-Ortak mutfakta bulaşık kimseye yazılmadıysa, lavabo dolduğunda herkes masumdur.
 
 Süreler örnektir; kendi değerlerinizi arayüz listesinden alın. Hangi firmanın hangi satıra baktığını [iş kapsamı ve sorumluluk matrisine](/sozluk/ara-yuz) de işleyin.
 

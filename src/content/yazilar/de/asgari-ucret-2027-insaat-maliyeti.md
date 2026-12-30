@@ -6,6 +6,7 @@ answer: "Der Bruttomindestlohn 2027 beträgt 42.966 TL, netto 36.521,10 TL, plus
 date: 2026-12-30T17:50:00+03:00
 tags: ["asgari-ücret", "maliyet", "gündem"]
 ---
+
 Der neue Mindestlohn gilt ab dem 1. Januar 2027. Zuerst die amtlichen Zahlen, dann die Rechnung, wie sich die Erhöhung auf die Gesamtkosten eines Bauprojekts auswirkt.
 
 ## Die neuen Zahlen
@@ -20,7 +21,11 @@ Der Beschluss erschien im [Amtsblatt vom 25. Dezember 2026](https://www.memurlar
 
 ## Wirkung auf Kosten
 
-Nicht alle Projektkosten sind Lohn. Deshalb schlagen die 30,08 % nicht voll durch. Ist Zucker nur ein Teil einer Tasse Tee, verteuert teurer Zucker die Tasse nur wenig; hier wirkt die Erhöhung so stark wie der Lohnanteil.
+Nicht alle Projektkosten sind Lohn. Deshalb schlagen die 30,08 % nicht voll durch.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Nur ein kleiner Teil eines Glases Tee ist Zucker; wird Zucker teurer, steigt der Teepreis nicht im selben Maß. Auch auf dem Bau erhöht ein Mindestlohnplus von 30,08 % die Gesamtkosten nicht um diesen Satz, sondern nur um den Anteil der Lohnkosten.</p>
+</aside>
 
 | Lohnanteil an den Gesamtkosten | Wirkung auf die Gesamtkosten |
 | --- | ---: |

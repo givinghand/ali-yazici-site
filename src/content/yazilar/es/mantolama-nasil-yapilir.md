@@ -7,7 +7,7 @@ date: 2026-12-28
 tags: [aislamiento-exterior, aislamiento-térmico, eps, lana-de-roca, fachada]
 ---
 
-El aislamiento exterior es el abrigo del edificio. Si le falta un botón y lleva el hombro abierto, pasará frío por muy grueso que sea. En la fachada, esquinas, ventanas y juntas deciden antes que el grosor de la placa.
+En la fachada, esquinas, ventanas y juntas deciden antes que el grosor de la placa.
 
 <aside class="anlati" aria-label="Ejemplo breve">
 <p>Si lleva el abrigo abierto, la tela gruesa no le protege del todo. Aunque el aislamiento tenga el espesor correcto, las juntas abiertas en ventanas y vierteaguas dejan pasar frío y agua.</p>
@@ -37,7 +37,7 @@ El calor que deja pasar una pared se mide con el [valor U](/es/glossary/u-value)
 | 8 cm | 2,29 | 0,32 |
 | 10 cm | 2,86 | 0,27 |
 
-Los primeros 4 cm bajan la pérdida a menos de la mitad; los siguientes rinden menos. Pero andamio, mano de obra y pintura cuestan igual con cualquier espesor. Comprar 2 cm menos con el andamio puesto es alquilar un coche para una boda y llenar medio depósito.
+Los primeros 4 cm bajan la pérdida a menos de la mitad; los siguientes rinden menos. Pero andamio, mano de obra y pintura cuestan igual con cualquier espesor. Si con el andamio montado elige un aislante 2 cm más delgado, la ocasión no volverá fácilmente.
 
 ## Paso a paso
 

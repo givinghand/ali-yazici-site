@@ -10,15 +10,13 @@ tags: [situation de travaux, bureau technique, sous-traitant, métré]
 
 En vérifiant les situations de 84 sous-traitants, j’ai appris à contrôler les attachements avant de rapprocher les totaux. Pour chaque poste, regardez d’abord la mesure, puis la feuille signée et la ligne du contrat.
 
-Un ticket de caisse peut être parfaitement additionné. S’il contient un article que vous n’avez jamais pris, la somme reste juste et vous payez quand même trop.
+<aside class="anlati" aria-label="Bref exemple">
+<p>La caisse peut additionner juste. Mais si un article que vous n’avez jamais mis dans votre panier a été scanné, plus d’argent sort de votre poche alors que le total est exact. Dans un décompte aussi, avant le total, on vérifie que chaque poste a réellement été exécuté.</p>
+</aside>
 
 Les 7 erreurs ci-dessous apparaissent quand on saute une étape de cet ordre.
 
 <nav class="dz" aria-label="Aller à"><a href="#2-attachements-tardifs">Voir les attachements</a><a href="#4-retenues-par-habitude">Voir les retenues</a></nav>
-
-<aside class="anlati" aria-label="Bref exemple">
-<p>Si en partageant l’addition vous ne déduisez pas ce qui a été payé la semaine passée, vous payez le repas deux fois. Prendre la quantité cumulée pour celle de la période agrandit la même erreur.</p>
-</aside>
 
 ## 1. Quantités non vérifiées
 

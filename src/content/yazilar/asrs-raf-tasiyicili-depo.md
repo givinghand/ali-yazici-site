@@ -43,7 +43,7 @@ Kaplama bitene kadar raf açıkta durur. Bu sürede rüzgâr yükü tamamlanmı�
 
 Robot koridorun 2 yanından palet aldığı için N koridorda 2N raf sırası vardır. Kenardaki 2 sıra tek başına durur ve duvar tarafında kendi hattına bağlanır. Ortadaki sıralar sırt sırta çift oluşturur ve her çift bir ortak hat kullanır. Hat sayısı böylece 2 + (N − 1), yani **N + 1** olur.
 
-Her hatta bağlantının kaç kolonda bir yapılacağını statik proje belirler. Her kolonda, 2, 3 ya da 5 kolonda bir olabilir. Aralık açıldıkça bağlantı sayısı ve işçilik azalır. Kolları tek tek tutmakla, 3 kişide bir el ele vermek arasında hem emek hem sağlamlık farkı vardır; bu dengeyi hesap kurar, usta gözü değil.
+Her hatta bağlantının kaç kolonda bir yapılacağını statik proje belirler. Her kolonda, 2, 3 ya da 5 kolonda bir olabilir. Aralık açıldıkça bağlantı sayısı ve işçilik azalır.
 
 ## Kiriş ve çapraz sayısı
 

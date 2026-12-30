@@ -36,7 +36,7 @@ Anahtarlar çoğunlukla 105–110 cm yükseğe, kapının açıldığı yana kon
 
 ## Linye düzeni
 
-Sigortadan çıkan her hatta [linye](/sozluk/linye-sorti) denir. Her şeyi tek hatta bağlamak, bütün mahalleyi tek şeritli yola sokmaktır.
+Sigortadan çıkan her hatta [linye](/sozluk/linye-sorti) denir.
 
 - Aydınlatma ve prizler ayrı linyededir.
 - Fırın, çamaşır, bulaşık, kurutma makinesi ve klima kendi hattını alır.

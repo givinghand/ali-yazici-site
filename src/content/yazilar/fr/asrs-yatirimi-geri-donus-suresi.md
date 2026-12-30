@@ -10,12 +10,12 @@ tags: [AS/RS, entrepôt automatisé, délai de retour, investissement, coût]
 
 Combien de temps faut-il aux économies pour couvrir le surcoût de l’automatisation par rapport à un entrepôt classique ? Si la solution classique coûte 13 millions d’euros et l’automatisée 21,5 millions, c’est l’écart de **8,5 millions d’euros** qui compte. Avec une économie nette de 1 632 000 € par an, il est récupéré en environ **5,2 ans**.
 
-Divisez le prix complet de l’entrepôt automatisé par la même économie et vous obtenez 13,2 ans. Les 2 chiffres répondent à 2 questions : l’un mesure l’écart payé pour l’automatisation, l’autre l’investissement total. Devant une offre ou une présentation, demandez lequel est utilisé. On raisonne pareil en achetant une hybride plutôt qu’une essence : on compare l’économie de carburant au surcoût, pas au prix de la voiture entière.
+Divisez le prix complet de l’entrepôt automatisé par la même économie et vous obtenez 13,2 ans. Les 2 chiffres répondent à 2 questions : l’un mesure l’écart payé pour l’automatisation, l’autre l’investissement total. Devant une offre ou une présentation, demandez lequel est utilisé.
 
 Tous les montants sont des **valeurs d’exemple** choisies pour montrer la méthode ; ils n’appartiennent à aucun projet précis.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>On ne jette pas son vieux réfrigérateur parce que le neuf consomme moins : on calcule ensemble prix, consommation et durée d’usage. Un entrepôt automatique ne se juge pas non plus au seul prix d’achat.</p>
+<p>Si vous achetez une hybride plutôt qu’une voiture à essence, vous comparez l’économie de carburant au supplément payé pour l’hybride, pas au prix total de la voiture. En automatisation aussi, le retour sur investissement se calcule sur le surcoût par rapport à un entrepôt classique.</p>
 </aside>
 
 ## La formule

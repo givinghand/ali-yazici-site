@@ -8,12 +8,12 @@ updated: 2026-12-26
 tags: [Bauzeitenplan, kritischer Weg, CPM, Primavera, Terminplanung]
 ---
 
-In unserem Beispiel ist der Rohbau eines Geschosses in 6 Vorgänge geteilt und dauert 15 Tage. Die Durchführungen der Haustechnik haben 4 Tage Puffer: Sie können sich 4 Tage verschieben, ohne den Endtermin zu ändern. Bleibt alles andere gleich, ändern 2 Tage Verzug dort nichts am Endtermin. Trifft derselbe Verzug einen kritischen Vorgang, sieht es anders aus: Ist die Schalung 2 Tage zu spät, endet das Geschoss an Tag 17. Dieselbe Rechnung machen Sie jeden Morgen: Dauert der Kaffee 5 Minuten länger, trinken Sie ihn unterwegs. Verpassen Sie den Bus um 5 Minuten, verschiebt sich der Tag.
+In unserem Beispiel ist der Rohbau eines Geschosses in 6 Vorgänge geteilt und dauert 15 Tage. Die Durchführungen der Haustechnik haben 4 Tage Puffer: Sie können sich 4 Tage verschieben, ohne den Endtermin zu ändern. Bleibt alles andere gleich, ändern 2 Tage Verzug dort nichts am Endtermin. Trifft derselbe Verzug einen kritischen Vorgang, sieht es anders aus: Ist die Schalung 2 Tage zu spät, endet das Geschoss an Tag 17.
 
 Der Plan zeigt, welche Vorgänge sich verschieben dürfen, ohne die Fertigstellung zu verzögern, sofern [Logik und Kalender aktuell sind](https://www.gao.gov/assets/d1689G.pdf).
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Vor der Abfahrt brauchen Sie den Autoschlüssel; den zweiten Koffer schneller zu laden bringt ohne ihn nichts. Auch nicht jede Verzögerung verschiebt das Bauende gleich.</p>
+<p>Zieht der Morgentee 5 Minuten später, trinken Sie ihn unterwegs; verpassen Sie aber den Werksbus um 5 Minuten, verschiebt sich der ganze Tag. Auch im Bauzeitenplan berühren manche Verzögerungen den Fertigstellungstermin gar nicht, andere schieben ihn Tag für Tag hinaus.</p>
 </aside>
 
 ## 1. Projektstrukturplan (PSP)
@@ -30,7 +30,7 @@ Dauer = Menge ÷ (Zahl der Kolonnen × Leistung der Kolonne). Hier kommen die Le
 
 ## 4. Der kritische Weg
 
-Der kritische Weg ist die Kette der Vorgänge vom Anfang bis zum Ende **mit Gesamtpuffer null**. Ohne feste Termine oder abweichende Kalender schiebt jeder Tag Verzug auf dieser Kette das Ende um einen Tag. In der Praxis beobachtet man auch „fast kritische“ Vorgänge mit wenigen Tagen Puffer; eine kleine Störung macht sie kritisch. Beim Abendessen warten alle auf den Braten, auf den Salat wartet niemand. Der kritische Weg ist der Braten.
+Der kritische Weg ist die Kette der Vorgänge vom Anfang bis zum Ende **mit Gesamtpuffer null**. Ohne feste Termine oder abweichende Kalender schiebt jeder Tag Verzug auf dieser Kette das Ende um einen Tag. In der Praxis beobachtet man auch „fast kritische“ Vorgänge mit wenigen Tagen Puffer; eine kleine Störung macht sie kritisch.
 
 ### Beispiel mit 6 Vorgängen
 
@@ -70,7 +70,7 @@ Ein Plan, der nach seinen Abhängigkeiten stimmt, lässt sich nicht ausführen, 
 
 ## 6. Basisplan und Fortschreibung
 
-Der freigegebene Plan wird als **Basisplan** eingefroren. Danach trägt man jede Woche oder jeden Monat tatsächliche Anfangs- und Endtermine und Restdauern ein. Der Vergleich von Basisplan und aktuellem Plan zeigt, wo der Verzug begann, und wird Anträgen auf Bauzeitverlängerung beigelegt. Wer sein Gewicht am ersten Diättag nicht notiert, weiß nach 2 Monaten nicht, wie viel er abgenommen hat.
+Der freigegebene Plan wird als **Basisplan** eingefroren. Danach trägt man jede Woche oder jeden Monat tatsächliche Anfangs- und Endtermine und Restdauern ein. Der Vergleich von Basisplan und aktuellem Plan zeigt, wo der Verzug begann, und wird Anträgen auf Bauzeitverlängerung beigelegt.
 
 ## Häufige Fehler
 

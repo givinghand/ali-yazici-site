@@ -27,12 +27,12 @@ The 8 checks below bring out differences in measurement and scope that could cau
 A deduction is a cost of that month and does not come back. Retention is the subcontractor’s money and is released when the condition is met. Show them on separate lines in the payment.
 
 <aside class="anlati" aria-label="Short example">
-<p>A plumber finds the leak, a tiler who lifted the tiles leaves; if nobody agreed who closes the hole, an open patch stays in the corridor.</p>
+<p>If you don't agree at the start who will remove and who will refit the tiles for a bathroom leak, the wall stays open even after the pipe is repaired. A subcontract should likewise say on a separate line who does the work on the boundary between two crews.</p>
 </aside>
 
 ## 1. Scope and boundaries
 
-What the subcontractor will **not** do should be written as clearly as what it will do. Who provides scaffolding, who handles material transport and distribution to floors, who handles waste and cleaning? List the points where 2 subcontractors meet (for example, between the frame and finishes) as separate rows in the scope and responsibility matrix. Book a removal with “move the furniture” and never mention who carries the fridge up to the 4th floor, and you will spend the evening on the pavement with a fridge.
+What the subcontractor will **not** do should be written as clearly as what it will do. Who provides scaffolding, who handles material transport and distribution to floors, who handles waste and cleaning? List the points where 2 subcontractors meet (for example, between the frame and finishes) as separate rows in the scope and responsibility matrix.
 
 For the 3 shared resources that cause most arguments, this matrix can be attached to the contract. The example shows the line between a formwork subcontractor and the main contractor:
 
@@ -52,7 +52,7 @@ With more than one quote, level the scope before comparing prices; the [comparis
 
 ## 3. Measurement rule
 
-Which rule will the quantities follow? Are opening deductions, waste and units of measurement (m², m³, tonnes, pieces) the same as in the main contract? If work is paid per m³ in the main contract and per m² to the subcontractor and no conversion rule is written, costs are hard to compare. Write the thickness and the accepted tolerance on the same line. Buy cloth by the metre and sell shirts by the piece, and until you know how much cloth goes into a shirt you cannot say whether you are making money.
+Which rule will the quantities follow? Are opening deductions, waste and units of measurement (m², m³, tonnes, pieces) the same as in the main contract? If work is paid per m³ in the main contract and per m² to the subcontractor and no conversion rule is written, costs are hard to compare. Write the thickness and the accepted tolerance on the same line.
 
 ## 4. Deductions and retention
 
@@ -60,7 +60,11 @@ The retention rate, its release conditions, the advance and recovery method, sha
 
 ## 5. Payment terms
 
-The subcontractor's payment term should be considered together with the collection term of payments under the main contract. Paying the subcontractor before the employer pays creates a gap in the [cash flow](/en/posts/cash-flow-and-s-curve). If your salary lands on the 15th and the rent goes out on the 1st, your income is not the problem; the 14 days in between are.
+The subcontractor's payment term should be considered together with the collection term of payments under the main contract. Paying the subcontractor before the employer pays creates a gap in the [cash flow](/en/posts/cash-flow-and-s-curve).
+
+<aside class="anlati" aria-label="Short example">
+<p>If your salary arrives on the 15th but your rent is taken on the 1st, the problem isn't your income but the days between the two dates. If you pay a subcontractor before collecting from the client, you are the one who finds the money in between.</p>
+</aside>
 
 ## 6. Price changes
 

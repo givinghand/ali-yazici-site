@@ -11,10 +11,6 @@ The first question of anyone who decides to build a house is usually “what wil
 
 Below is the order from plot to keys, the documents you should hold at each step and a rough duration. The figures are for a 2-storey reinforced concrete house of 200–250 m² in Türkiye; they change with the municipality, the season and the crew.
 
-<aside class="anlati" aria-label="Short example">
-<p>Before booking a wedding hall you want to know the number of guests; while it is unclear, two quotes may not describe the same service.</p>
-</aside>
-
 ## 12 steps in 1 table
 
 | Step | What is done? | Rough duration |
@@ -65,7 +61,7 @@ This is where most money is lost. The rule is simple: wet work before dry work, 
 7. Kitchen, doors and flooring come in; the last coat of paint is kept for the end.
 
 <aside class="anlati" aria-label="Short example">
-<p>Laying parquet while the kitchen is still being fitted is like walking on a clean rug in muddy shoes.</p>
+<p>You wouldn't walk over a newly laid living-room rug in muddy shoes. Parquet laid while the kitchen is still being fitted gets scratched and dirtied from the very first day in just the same way.</p>
 </aside>
 
 ## The occupancy file

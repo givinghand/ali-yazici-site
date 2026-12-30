@@ -18,9 +18,8 @@ Burada yalnızca çalıştığım şantiyelerde gördüklerimi anlatıyorum.
 | Sipariş | Miktar BIM metrajıyla eşleştirilir, malzeme imalat sırasına göre gelir | Çalıştığım büyük projelerde benzer kontrol vardı |
 | Belgeler | RFI, değişiklik, denetim ve fotoğraf aynı sistemde | Şantiye defteri, ataşman ve tutanaklar; sözlü karar aynı gün yazıya geçirilmeli |
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Uçuşa giderken pasaport kontrolünü kapı kapanmasına beş dakika kala çözmeye çalışmazsınız; gerekli belgeyi çıkmadan hazırlarsınız. Kapatılacak imalatın denetimi de benzer biçimde iş sırasının parçasıdır.</p>
+<p>Uçağa binecekseniz pasaportu kapıda aramamak için evden çıkmadan hazır edersiniz. Aşama denetimi de böyledir; kapatılacak imalat denetime hazır değilse sonraki ekip beklemek zorunda kalır.</p>
 </aside>
 
 ## İzin ve denetim

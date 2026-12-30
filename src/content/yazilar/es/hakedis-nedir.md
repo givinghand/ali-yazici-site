@@ -12,13 +12,9 @@ Si a final del mes pasado había 80 m³ de hormigón medidos y a final de este 1
 
 La palabra turca es **hakediş**. Según la etapa puede ser la solicitud de pago, la valoración o el importe certificado. Seguimos primero la lógica de esa partida de hormigón y luego una tabla de 3 meses de fábrica de bloque.
 
-<aside class="anlati" aria-label="Ejemplo breve">
-<p>Al pagar tres cajas de tomate las cuenta con el vendedor; si una ya estaba pagada, la descuenta.</p>
-</aside>
-
 ## Por qué existen
 
-Un edificio tarda meses, a veces años. Si el contratista cobrara solo al final, tendría que financiar mano de obra, materiales y máquinas todo ese tiempo. Por eso la obra se **mide y se paga por partes**, normalmente cada mes: se mide lo hecho hasta hoy y se paga. Ese documento es el hakediş. Al peluquero se le paga después de cada corte, no a final de año. La certificación es lo mismo, solo que antes las 2 partes cuentan juntas los pelos.
+Un edificio tarda meses, a veces años. Si el contratista cobrara solo al final, tendría que financiar mano de obra, materiales y máquinas todo ese tiempo. Por eso la obra se **mide y se paga por partes**, normalmente cada mes: se mide lo hecho hasta hoy y se paga. Ese documento es el hakediş.
 
 ## ¿Quién la prepara y quién aprueba?
 
@@ -34,7 +30,11 @@ El turco usa una sola palabra para solicitud, certificado y pago; [hakediş en i
 
 En cada periodo se mide la cantidad total desde el inicio y se multiplica por el precio unitario. De ese valor se resta el total de los periodos anteriores; lo que queda es el pago de este periodo.
 
-Así lo ya valorado no se suma 2 veces y un error antiguo de medición se cierra al corregir el total. El contador de la luz funciona igual: nadie pregunta cuánto gastó este mes, se resta la lectura anterior de la nueva. Si el mes pasado se leyó mal, este mes se corrige solo.
+Así lo ya valorado no se suma 2 veces y un error antiguo de medición se cierra al corregir el total.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>El lector del contador no le pregunta cuánto ha gastado este mes: resta la lectura anterior de la última. En una certificación se descuentan las anteriores del total ejecutado a la fecha y lo que queda es el importe del periodo.</p>
+</aside>
 
 ## Un ejemplo sencillo
 
@@ -99,7 +99,9 @@ El tipo de contrato decide cómo se miden los pagos:
 - **Contrato a precios unitarios:** cada partida tiene su precio (m² de muro, m³ de hormigón) y se paga lo construido. El ejemplo de arriba es de este tipo.
 - **Contrato a precio cerrado (llave en mano):** el total es fijo; los pagos siguen **porcentajes** del programa, como «estructura al 40 %».
 
-El precio unitario es el taxi con taxímetro: se paga lo recorrido. El precio cerrado es el traslado al aeropuerto con tarifa fija; si hay atasco, quien se preocupa es el conductor.
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>En un taxi con taxímetro paga por la distancia recorrida; en un traslado al aeropuerto a precio cerrado la tarifa no cambia aunque el camino sea más largo. El contrato a precios unitarios se parece a lo primero y el precio alzado a lo segundo.</p>
+</aside>
 
 ¿Y si aparece trabajo fuera de contrato? Hace falta un precio nuevo; vea [trabajos adicionales y precios nuevos](/es/posts/variations-and-new-unit-rates).
 

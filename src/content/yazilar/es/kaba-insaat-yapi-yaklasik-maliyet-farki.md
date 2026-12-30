@@ -13,7 +13,7 @@ Para un edificio de viviendas de 1.500 m² salen 2 importes distintos. La estima
 Los 2 cálculos tienen alcances y supuestos distintos. Mire la tabla de alcance antes de comparar los resultados.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Dos anuncios dicen “casa lista”: en uno solo están los muros; en el otro, cocina y puertas terminadas. Con los mismos metros, los precios hablan de trabajos distintos.</p>
+<p>Dos tartas pueden tener el mismo bizcocho; si una solo lleva azúcar glas y la otra crema y fruta, su precio cambia. En un edificio, aunque la estructura sea parecida, los acabados modifican mucho el coste total.</p>
 </aside>
 
 ## Un edificio, 2 cifras
@@ -29,7 +29,7 @@ El ejemplo es un edificio de viviendas de 5 plantas, de hasta 21,50 m de altura,
 | Fecha de precios | Noviembre de 2026 | Comunicado 2026 (3 feb 2026) |
 | Abrir en la herramienta | [1.500 m², 5 plantas](/es/tools/structural-frame-cost/#?a=1500&k=5&fiyat=2026-11) | [III.B, 1.500 m²](/es/tools/building-unit-cost/#?g=III.B&a=1500) |
 
-La estructura es alrededor del **32 %** de la cifra oficial. La parte no es fija: baja en un hotel con acabados caros y sube en una nave sencilla. El bizcocho cuesta siempre más o menos lo mismo; el precio de la tarta lo pone lo que va encima.
+La estructura es alrededor del **32 %** de la cifra oficial. La parte no es fija: baja en un hotel con acabados caros y sube en una nave sencilla.
 
 ## ¿Qué entra y qué no?
 
@@ -93,7 +93,7 @@ Este cálculo usa la superficie total en vez de cantidades separadas: 1.500 × 2
 No. Es una referencia para trámites oficiales. El coste real queda por encima o por debajo según materiales, terreno y mercado.
 
 **¿Qué parte del total es la estructura?**
-Cerca del 32 % de la cifra oficial en este ejemplo. Para viviendas se citan a menudo rangos habituales, pero es más seguro poner los 2 cálculos juntos para su propio proyecto. Muchos quieren una respuesta de una línea, pero es tan fija como la de «¿qué parte de una boda es el banquete?»
+Cerca del 32 % de la cifra oficial en este ejemplo. Para viviendas se citan a menudo rangos habituales, pero es más seguro poner los 2 cálculos juntos para su propio proyecto.
 
 **¿Los muros son parte de la estructura?**
 Depende del contrato. La herramienta de este sitio los deja fuera; si una oferta incluye muros, separe esa línea antes de comparar.

@@ -32,7 +32,7 @@ Yatırım kararının ilk aşamasında işveren ve yüklenicinin elinde genellik
 Önerilen model, yazarın sitesinde yayımlanan [otomatik depo yatırım bütçesi aracının](/araclar/asrs-anahtar-teslim) ilk sürümünde kullanılan yöntemdir. Bu metin yöntemin gerekçesini, varsayımlarını ve sınırlılıklarını belgeler. Araç o günden beri 17 pozdan 100'ün üzerinde kaleme ayrıntılandırılmıştır; 2 sürümün aynı senaryodaki farkı [v11 ile karşılaştırma](#v11-ile-karşılaştırma) bölümünde verilir.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Yeni bir evin mutfağını yenileyeceksiniz; dolapçı, tezgâhçı ve tesisatçı henüz fiyat vermemiş olsun. Yine de bütçe için her işi ayrı satıra yazar, bildiğiniz ölçüye ve güncel fiyat aralığına göre ilk toplamı kurarsınız.</p>
+<p>Evin mutfağını yenileyeceksiniz ama dolapçıdan da tesisatçıdan da henüz fiyat almadınız. Yine de her işi ayrı satıra yazıp bildiğiniz ölçü ve güncel fiyat aralığıyla ilk bütçeyi çıkarırsınız.</p>
 </aside>
 
 ## Kapsam ve tanımlar

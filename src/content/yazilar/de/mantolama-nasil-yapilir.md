@@ -7,7 +7,7 @@ date: 2026-12-28
 tags: [fassadendämmung, wärmedämmung, eps, steinwolle, fassade]
 ---
 
-Die Außendämmung ist der Mantel des Hauses. Fehlt ein Knopf und ist die Schulter offen, friert man, egal wie dick er ist. Auch an der Fassade entscheiden Ecken, Fensterränder und Anschlüsse vor der Plattendicke.
+Auch an der Fassade entscheiden Ecken, Fensterränder und Anschlüsse vor der Plattendicke.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
 <p>Wer im Winter die Jacke offen trägt, dem hilft der dicke Stoff nur halb. Auch bei richtiger Dämmstärke dringen durch offene Fensteranschlüsse und Fensterbankfugen Kälte und Wasser ein.</p>
@@ -37,7 +37,7 @@ Wie viel Wärme eine Wand durchlässt, misst der [U-Wert](/de/glossary/u-value).
 | 8 cm | 2,29 | 0,32 |
 | 10 cm | 2,86 | 0,27 |
 
-Die ersten 4 cm senken den Verlust um mehr als die Hälfte, weitere Zentimeter wirken schwächer. Gerüst, Arbeit und Farbe kosten aber bei jeder Dicke gleich viel. 2 cm zu dünn zu kaufen, während das Gerüst steht, ist wie ein Hochzeitsauto mieten und nur halb tanken.
+Die ersten 4 cm senken den Verlust um mehr als die Hälfte, weitere Zentimeter wirken schwächer. Gerüst, Arbeit und Farbe kosten aber bei jeder Dicke gleich viel. Wählen Sie bei stehendem Gerüst eine 2 cm dünnere Dämmung, kommt diese Gelegenheit so schnell nicht wieder.
 
 ## Schritt für Schritt
 

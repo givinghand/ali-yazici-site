@@ -10,10 +10,10 @@ tags: [Bauleitung, Berichte, Dokumente, Zahlungen, Grundlagen]
 
 18 Schaler waren in der Tagschicht, 10 in der Abendschicht. 4 arbeiteten in beiden. Der Tagesbericht nennt **24 verschiedene Schaler**; für die Gesamtstunden braucht man Beginn und Ende jeder Person.
 
-Ein Bautagesbericht soll zeigen, wer auf der Baustelle war, was fertig wurde und warum Arbeit stand. 3 Monate später schlägt man dieselbe Aufzeichnung für eine Zahlung oder einen Zeitanspruch wieder auf. Wissen Sie noch, was Sie letzten Dienstag zu Mittag hatten? Genauso wenig weiß jemand, wie viele Leute an einem Dienstag vor 3 Monaten auf der Baustelle waren.
+Ein Bautagesbericht soll zeigen, wer auf der Baustelle war, was fertig wurde und warum Arbeit stand. 3 Monate später schlägt man dieselbe Aufzeichnung für eine Zahlung oder einen Zeitanspruch wieder auf. Wie viele Personen an einem bestimmten Tag vor 3 Monaten auf der Baustelle waren, behält niemand im Kopf.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Notieren Sie abends nur „Stau“, wissen Sie nach einem Monat weder Straße noch Minuten. „Kran hat gewartet“ ist im Bautagebuch allein genauso lückenhaft.</p>
+<p>Wenn Sie im Kalender nur „Stau“ notieren, wissen Sie einen Monat später nicht mehr, auf welcher Straße Sie wie viele Minuten standen. Nur „auf den Kran gewartet“ in den Bautagesbericht zu schreiben, ist genauso unvollständig.</p>
 </aside>
 
 ## Warum er wichtig ist
@@ -60,7 +60,7 @@ Die 51 Personen ergeben sich so: Schalung 18 + 10 − 4 = 24, übrige Kolonnen 1
 
 Multiplizieren Sie die Wartezeit mit der Zahl der Personen: Regen 6 × 1,50 = 9,0, Kran 18 × 0,75 = 13,5 Personenstunden. Gewartet wurden an diesem Tag **22,5 Personenstunden**. Schreiben Sie statt „Regen störte die Arbeit“ Uhrzeit, Kolonne und Personenzahl. Die Rechnung ändert sich, wenn ein Teil der Kolonne an andere Arbeit geht: [Der Kran stand 2 Stunden, und die Kolonne?](/de/posts/crane-waiting-time-and-crew)
 
-„Fertig“ und „abgenommen“ sind 2 Stufen. Ist die Arbeit getan, aber nicht geprüft, ergänzen Sie „wartet auf Prüfung“. Die Gläser mögen gespült sein, fertig ist man erst, wenn jemand eines gegen das Licht gehalten hat.
+„Fertig“ und „abgenommen“ sind 2 Stufen. Ist die Arbeit getan, aber nicht geprüft, ergänzen Sie „wartet auf Prüfung“.
 
 ## Einen Verzug verfolgen
 

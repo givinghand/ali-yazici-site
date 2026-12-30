@@ -7,10 +7,10 @@ date: 2026-12-28
 tags: [dach, dachneigung, dachziegel, aufmaß, osb]
 ---
 
-Das Dach ist der Regenschirm des Hauses. Leicht geneigt läuft das Wasser zur Seite ab; zu flach sammelt es sich, zu steil greift der Wind hinein. Die Dachneigung sucht dasselbe Gleichgewicht.
+Die Dachneigung sucht ein Gleichgewicht zwischen Wasserableitung und Windlast: Bei zu wenig Gefälle bleibt Wasser stehen, ein steiles Dach fängt mehr Wind.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Auf der Karte mit dem Lineal gemessen wirkt der Hang kurz, doch Ihre Beine spüren die Steigung. Auch beim Dach sind Grundrissfläche und geneigte Deckfläche nicht dasselbe.</p>
+<p>Eine ansteigende Straße sieht auf der Karte kurz aus, doch beim Gehen legen Sie wegen der Steigung einen längeren Weg zurück. Auch beim Dach ist die geneigte Fläche größer als die Grundrissfläche; wer Material nach dem Grundriss bestellt, hat zu wenig.</p>
 </aside>
 
 ## Dachformen

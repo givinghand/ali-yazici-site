@@ -10,7 +10,7 @@ tags: [BIM, 5D, métré, coût, construction numérique]
 
 Le BIM (Building Information Modelling) réunit une maquette en 3 dimensions et des données de quantité, de matériau et d’emplacement. Relier le planning donne la **4D** ; relier le coût donne la **5D**.
 
-Avant de payer sur des quantités de maquette, vérifiez les règles de métré du contrat. Là où une poutre rencontre une dalle, le même béton peut être compté 2 fois. Prenez d’abord un étage et comparez le volume de la maquette au plan. Quand vous savez expliquer l’écart, appliquez le calcul aux autres étages. Pensez à l’invité de mariage inscrit sur la liste de la mariée et sur celle du marié : une personne vient, vous avez payé 2 assiettes.
+Avant de payer sur des quantités de maquette, vérifiez les règles de métré du contrat. Là où une poutre rencontre une dalle, le même béton peut être compté 2 fois. Prenez d’abord un étage et comparez le volume de la maquette au plan. Quand vous savez expliquer l’écart, appliquez le calcul aux autres étages.
 
 <aside class="anlati" aria-label="Bref exemple">
 <p>La recette dit un kilo de tomates ; au marché, vous comptez aussi les parties abîmées et épluchées. Le volume de béton du modèle est comme la recette ; les quantités commandées et payées se fixent au métré sur site.</p>
@@ -28,7 +28,7 @@ Avant de payer sur des quantités de maquette, vérifiez les règles de métré 
 2. **Le niveau de détail peut être insuffisant.** La maquette de projet ne contient pas toujours armatures, ancrages ou petits détails. Décidez au départ quel poste se mesure dans la maquette et lequel de façon classique.
 3. **Les erreurs de modélisation passent dans les quantités.** Éléments superposés, mauvais matériaux ou murs modélisés 2 fois changent le total. La détection de conflits fait aussi partie du contrôle des quantités.
 
-La maquette est un stagiaire obéissant qui ne pose jamais de questions. Dessinez une erreur, elle la mesurera avec le même sérieux.
+Dessinez une erreur, elle la mesurera avec le même sérieux.
 
 ## Une dalle, 2 révisions
 

@@ -13,7 +13,7 @@ El parte diario indica 120 minutos de espera. Mientras tanto, parte de la cuadri
 Las horas, la cuadrilla y el programa de este ejemplo son inventados. No se ha usado ningún registro de un proyecto concreto.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Si se avería el transporte, tres de ocho cogen el autobús y cinco esperan. “El transporte estuvo parado una hora” no demuestra que los ocho perdieran una hora.</p>
+<p>Si el autobús de empresa se avería, 3 de 8 personas van en autobús urbano y 5 esperan, no puede decirse que todos perdieron una hora. En las esperas de grúa también se cuentan aparte quienes pasan a otra tarea.</p>
 </aside>
 
 ## El trabajo se paró a las 10:00

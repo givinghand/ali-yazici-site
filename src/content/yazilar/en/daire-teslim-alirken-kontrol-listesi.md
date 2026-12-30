@@ -12,7 +12,7 @@ When the keys are handed over everyone smiles, a photo is taken, and nobody flus
 Take these with you: phone and charger, small spirit level, tape measure, torch, 1 marble, coloured tape, a bottle of water and a pen.
 
 <aside class="anlati" aria-label="Short example">
-<p>Buying a new phone, you do not go home after admiring the shiny box; you try the screen, charger and camera and note any fault there and then.</p>
+<p>When you buy a new phone you don't just look at the box and leave; you try the screen, the charger and the camera, and if you find a fault you have it recorded straight away. When taking over a flat, test the taps, sockets and doors one by one too.</p>
 </aside>
 
 ## How to go round

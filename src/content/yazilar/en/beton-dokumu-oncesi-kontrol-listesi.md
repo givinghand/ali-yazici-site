@@ -13,12 +13,16 @@ Check the reinforcement and embedded items while they are still visible, before 
 How to remedy a defect found after the pour is for the authorised technical team to decide; the sequence below is meant to find it before that point. Concrete does not wait and does not forgive. Once it is poured there is no button for “hang on, let me fix that bit”.
 
 <aside class="anlati" aria-label="Short example">
-<p>Before the cake goes into the oven, you set out eggs, flour and tin on the counter. Hunting for a missing egg once the oven is hot turns into a scramble.</p>
+<p>Before baking a cake you set out the eggs, flour and tin on the worktop, because you don't want to discover you're out of eggs once the oven is hot. On pour day too, the pump, the vibrator and the crew should be ready before the first mixer truck arrives.</p>
 </aside>
 
 ## Why a list?
 
-On pour day the pump has arrived and the trucks are on the way; an item is easily skipped. A written list runs the check in the same order whoever carries it out, and supports the pour approval. Pilots know take-off by heart and still read the checklist every single time. The issue is not knowledge, it is the rush.
+On pour day the pump has arrived and the trucks are on the way; an item is easily skipped. A written list runs the check in the same order whoever carries it out, and supports the pour approval.
+
+<aside class="anlati" aria-label="Short example">
+<p>Pilots know the take-off steps by heart, yet they still read through the checklist before every flight, because mistakes usually come not from ignorance but from skipping a step in a rush. A pre-pour checklist does the same job.</p>
+</aside>
 
 <div data-gorsel="kontrol-ac"></div>
 
@@ -46,7 +50,7 @@ On pour day the pump has arrived and the trucks are on the way; an item is easil
 - Are they placed often enough, especially under bottom slab bars?
 - Is top reinforcement held at the right height on chairs?
 
-Cover is the raincoat of the rebar. Too thin, and the steel rusts, then the rust cracks the concrete from the inside.
+If the cover is too thin, the reinforcement rusts, and the rust cracks the concrete from inside.
 
 ## 4. Cast-in items
 

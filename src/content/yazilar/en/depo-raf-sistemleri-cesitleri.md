@@ -11,7 +11,7 @@ tags: [racking, warehouse, pallet-racking, AS/RS, basics]
 How often do operators need to reach a particular pallet, and which pallet must leave first? Suppose 3 batches of a product share one lane: can you take the one with the earliest dispatch date without moving those in front? Start there, then compare the number of pallet locations and the movements per hour.
 
 <aside class="anlati" aria-label="Short example">
-<p>Put the jacket you wear daily at the very back of the wardrobe and it still holds a lot, but slows you every morning. Burying fast-moving goods behind other pallets gains capacity and loses access.</p>
+<p>If you hang the jacket you wear every day at the very back of the wardrobe, you can fit a lot in, but every morning you waste time pushing other things aside to find it. In a warehouse too, putting a fast-moving product in the back row saves space but slows access.</p>
 </aside>
 
 ## 3 basic ideas first
@@ -67,7 +67,11 @@ Pallets flow by gravity on inclined rollers from one end to the other. Loaded on
 
 ## 6. Mobile racking
 
-Racks sit on bases that move on floor rails. Only one aisle is open; the racks slide to open an aisle where needed. It is the big brother of the crank-handle cabinets in hospital archives: they all stand shut together and you open a gap where you need one.
+Racks sit on bases that move on floor rails. Only one aisle is open; the racks slide to open an aisle where needed.
+
+<aside class="anlati" aria-label="Short example">
+<p>The hand-cranked cabinets in hospital or municipal archives stand pressed together; you turn the handle and open an aisle only in front of the one you need. A mobile racking system reaches many racks with a single aisle in the same way.</p>
+</aside>
 
 - **Pros:** access close to selective racking with far fewer aisles.
 - **Cons:** you wait for the aisle to open; low throughput.

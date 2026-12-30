@@ -34,7 +34,7 @@ Les interrupteurs vont souvent à 105–110 cm, du côté où la porte s’ouvre
 
 ## Les circuits
 
-Chaque ligne qui part d’un disjoncteur est un [circuit](/fr/glossary/electrical-circuits-and-points). Tout brancher sur une seule, c’est faire passer le quartier entier sur une route à une voie.
+Chaque ligne qui part d’un disjoncteur est un [circuit](/fr/glossary/electrical-circuits-and-points).
 
 - Éclairage et prises sur des circuits séparés.
 - Four, lave-linge, lave-vaisselle, sèche-linge et climatiseur ont leur propre ligne.

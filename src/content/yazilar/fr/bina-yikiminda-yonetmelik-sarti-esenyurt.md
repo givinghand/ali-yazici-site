@@ -6,6 +6,7 @@ answer: "En Turquie, la démolition totale commence par le toit et descend, jama
 date: 2026-12-30T19:50:00+03:00
 tags: ["gündem", "yıkım", "temel-bilgi"]
 ---
+
 Le 28 décembre 2026, à Mevlana (Esenyurt), un immeuble démoli pour le renouvellement urbain a basculé sans contrôle vers la voie rapide D-100, où des gravats sont tombés. Aucune victime n’a été signalée et le parquet enquête. Les articles donnent 11 et 16 étages.
 
 ## Ce qu’exige le règlement
@@ -17,6 +18,10 @@ Le règlement sur la démolition des bâtiments (Journal officiel du 13 octobre 
 - **Art. 6 :** un plan de démolition décrit la méthode et la protection des abords.
 - **Art. 8 :** le chantier est clos par une palissade d’au moins 2,5 m, les accès contrôlés.
 - **Art. 12 :** les engins doivent convenir à la technique et les conducteurs être qualifiés.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Si vous voulez vider une pile de cartons en tirant celui du bas, toute la pile s’écroule ; il faut commencer par celui du haut et les descendre un à un. C’est pourquoi un bâtiment démoli entièrement est déconstruit du toit vers les fondations.</p>
+</aside>
 
 ## Seuil de hauteur
 

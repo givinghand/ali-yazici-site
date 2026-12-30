@@ -27,12 +27,12 @@ Die 8 Prüfungen unten bringen Unterschiede bei Aufmaß und Umfang ans Licht, ü
 Ein Abzug ist ein Kostenanteil dieses Monats und kommt nicht zurück. Der Einbehalt ist Geld des Nachunternehmers und wird ausgezahlt, sobald die Bedingung erfüllt ist. Führen Sie beide in der Abrechnung in getrennten Zeilen.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Der Installateur findet das Leck, der Fliesenleger geht nach dem Aufstemmen; ist nicht geklärt, wer das Loch schließt, bleibt im Flur eine offene Stelle.</p>
+<p>Ist bei einem Wasserschaden im Bad nicht vorher geklärt, wer die Fliesen ausbaut und wer sie wieder verlegt, bleibt die Wand auch nach der Rohrreparatur offen. Ebenso sollte im Nachunternehmervertrag in einer eigenen Zeile stehen, wer die Arbeiten an der Schnittstelle zweier Kolonnen ausführt.</p>
 </aside>
 
 ## 1. Umfang und Schnittstellen
 
-Was der Nachunternehmer **nicht** macht, gehört so klar hinein wie das, was er macht. Wer stellt das Gerüst, wer transportiert Material und verteilt es in die Geschosse, wer kümmert sich um Abfall und Reinigung? Führen Sie Punkte, an denen sich 2 Nachunternehmer treffen (etwa Rohbau und Ausbau), als eigene Zeilen in der Matrix. Wer beim Umzug nur „Möbel transportieren“ vereinbart und nicht klärt, wer den Kühlschrank in den 4. Stock trägt, steht abends mit dem Kühlschrank auf dem Gehweg.
+Was der Nachunternehmer **nicht** macht, gehört so klar hinein wie das, was er macht. Wer stellt das Gerüst, wer transportiert Material und verteilt es in die Geschosse, wer kümmert sich um Abfall und Reinigung? Führen Sie Punkte, an denen sich 2 Nachunternehmer treffen (etwa Rohbau und Ausbau), als eigene Zeilen in der Matrix.
 
 Für die 3 gemeinsamen Mittel, die den meisten Streit bringen, kann diese Matrix Vertragsanlage werden. Das Beispiel zeigt die Grenze zwischen einem Nachunternehmer für Schalung und dem Hauptunternehmer:
 
@@ -52,7 +52,7 @@ Bei mehr als einem Angebot gleichen Sie zuerst den Umfang an und vergleichen dan
 
 ## 3. Aufmaßregel
 
-Nach welcher Regel werden Mengen ermittelt? Sind Abzug von Öffnungen, Verschnitt und Einheiten (m², m³, Tonnen, Stück) wie im Hauptvertrag? Wird im Hauptvertrag je m³ und beim Nachunternehmer je m² bezahlt und fehlt eine Umrechnungsregel, lassen sich Kosten kaum vergleichen. Schreiben Sie Dicke und zulässige Toleranz in dieselbe Zeile. Wer Stoff nach Metern kauft und Hemden nach Stück verkauft, weiß ohne den Stoffverbrauch je Hemd nicht, ob er verdient oder draufzahlt.
+Nach welcher Regel werden Mengen ermittelt? Sind Abzug von Öffnungen, Verschnitt und Einheiten (m², m³, Tonnen, Stück) wie im Hauptvertrag? Wird im Hauptvertrag je m³ und beim Nachunternehmer je m² bezahlt und fehlt eine Umrechnungsregel, lassen sich Kosten kaum vergleichen. Schreiben Sie Dicke und zulässige Toleranz in dieselbe Zeile.
 
 ## 4. Abzüge und Einbehalt
 
@@ -60,7 +60,11 @@ Satz des Einbehalts und Bedingungen der Auszahlung, Vorauszahlung und ihre Verre
 
 ## 5. Zahlungsbedingungen
 
-Die Zahlungsfrist des Nachunternehmers gehört zusammen mit der Frist betrachtet, in der Geld aus dem Hauptvertrag eingeht. Zahlt man den Nachunternehmer, bevor der Auftraggeber zahlt, entsteht eine Lücke im [Cashflow](/de/posts/cash-flow-and-s-curve). Kommt das Gehalt am 15. und geht die Miete am 1. ab, liegt das Problem nicht am Einkommen, sondern an den 14 Tagen dazwischen.
+Die Zahlungsfrist des Nachunternehmers gehört zusammen mit der Frist betrachtet, in der Geld aus dem Hauptvertrag eingeht. Zahlt man den Nachunternehmer, bevor der Auftraggeber zahlt, entsteht eine Lücke im [Cashflow](/de/posts/cash-flow-and-s-curve).
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Kommt Ihr Gehalt am 15. und wird die Miete am 1. abgebucht, liegt das Problem nicht beim Einkommen, sondern bei den Tagen dazwischen. Zahlen Sie den Nachunternehmer, bevor der Auftraggeber gezahlt hat, müssen Sie das Geld dazwischen aufbringen.</p>
+</aside>
 
 ## 6. Preisänderung
 

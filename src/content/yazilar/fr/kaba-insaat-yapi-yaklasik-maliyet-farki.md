@@ -13,7 +13,7 @@ Pour un immeuble de 1 500 m², on obtient 2 montants différents. L’estimation
 Les 2 calculs n’ont pas le même périmètre ni les mêmes hypothèses. Regardez le tableau du périmètre avant de comparer les résultats.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Deux annonces disent « maison prête » : dans l’une, seuls les murs sont debout ; dans l’autre, cuisine et portes sont posées. À surface égale, les prix désignent des travaux différents.</p>
+<p>Deux gâteaux peuvent avoir la même génoise ; si l’un n’a que du sucre glace et l’autre de la crème et des fruits, leurs prix diffèrent. Pour un bâtiment aussi, même à gros œuvre comparable, le second œuvre change beaucoup le coût total.</p>
 </aside>
 
 ## Un immeuble, 2 chiffres
@@ -29,7 +29,7 @@ L’exemple est un immeuble de 5 niveaux, haut de 21,50 m au plus, d’une surfa
 | Date des prix | Novembre 2026 | Communiqué 2026 (3 févr. 2026) |
 | Ouvrir dans l’outil | [1 500 m², 5 niveaux](/fr/tools/structural-frame-cost/#?a=1500&k=5&fiyat=2026-11) | [III.B, 1 500 m²](/fr/tools/building-unit-cost/#?g=III.B&a=1500) |
 
-Le gros œuvre représente environ **32 %** du chiffre officiel. La part n’est pas fixe : elle baisse dans un hôtel aux finitions coûteuses et monte dans un simple entrepôt. La génoise coûte toujours à peu près pareil ; c’est ce qu’on met dessus qui fait le prix du gâteau.
+Le gros œuvre représente environ **32 %** du chiffre officiel. La part n’est pas fixe : elle baisse dans un hôtel aux finitions coûteuses et monte dans un simple entrepôt.
 
 ## Qu’est-ce qui est compris ?
 
@@ -93,7 +93,7 @@ Ce calcul part de la surface totale au lieu de quantités séparées : 1 500 
 Non. C’est une référence pour les démarches officielles. Le coût réel est au-dessus ou en dessous selon les matériaux, le sol et le marché.
 
 **Quelle part du total représente le gros œuvre ?**
-Environ 32 % du chiffre officiel dans cet exemple. On cite souvent des fourchettes pour le logement, mais mettre les 2 calculs côte à côte pour votre projet est plus sûr. Beaucoup voudraient une réponse en une ligne, mais elle est aussi fixe que pour « quelle part d’un mariage représente le repas ? »
+Environ 32 % du chiffre officiel dans cet exemple. On cite souvent des fourchettes pour le logement, mais mettre les 2 calculs côte à côte pour votre projet est plus sûr.
 
 **Les murs font-ils partie du gros œuvre ?**
 Cela dépend du contrat. L’outil de ce site les laisse de côté ; si un devis comprend des murs, isolez cette ligne avant de comparer.

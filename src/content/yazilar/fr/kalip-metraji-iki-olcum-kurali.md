@@ -10,10 +10,10 @@ tags: [métré, coffrage, ouvertures, tableaux, règle de métré, situation de 
 
 2 équipes ont mesuré le même voile. L’une a déduit l’ouverture de la porte. L’autre l’a gardée et a inscrit les tableaux à part.
 
-Avant de ressortir le mètre, lisez la clause de métré du contrat. Les 2 équipes ont peut-être relevé les mêmes cotes et appliqué des règles différentes. Le voile et les 2 règles ci-dessous sont des exemples ; sur votre chantier, suivez le descriptif des prix ou le contrat. Demandez la surface d’un appartement : l’agent répond en brut, vous en net. Vous avez raison tous les deux, et il faut un moment pour voir qu’il s’agit du même.
+Avant de ressortir le mètre, lisez la clause de métré du contrat. Les 2 équipes ont peut-être relevé les mêmes cotes et appliqué des règles différentes. Le voile et les 2 règles ci-dessous sont des exemples ; sur votre chantier, suivez le descriptif des prix ou le contrat.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Pour une nappe, vous mesurez le plateau ; le vernisseur peut aussi compter les chants. Deux calculs de surface, deux périmètres différents.</p>
+<p>Interrogé sur la surface de votre logement, l’agent peut donner la surface brute et vous la nette : vous avez tous deux raison, mais vous ne mesurez pas la même chose. En coffrage aussi, deux équipes peuvent mesurer le même voile et trouver des quantités différentes selon la règle.</p>
 </aside>
 
 ## Un seul dessin
@@ -77,7 +77,7 @@ Avant de mesurer, cherchez ces 4 réponses dans le contrat et écrivez-les en t�
 3. Les retours comme les tableaux, relevés et rives sont-ils mesurés à part ?
 4. La même règle vaut-elle dans le marché principal et dans le contrat de sous-traitance ?
 
-La quatrième question est celle qui coûte cher. Si le client vous paie 27,22 m² et que vous payez 30,00 m² au sous-traitant, l’écart sort de votre poche à chaque étage. Qui achète les mandarines au kilo et les vend à la pièce ne peut pas parler de bénéfice sans regarder leur taille.
+La quatrième question est celle qui coûte cher. Si le client vous paie 27,22 m² et que vous payez 30,00 m² au sous-traitant, l’écart sort de votre poche à chaque étage.
 
 ## Saisie dans le modèle
 

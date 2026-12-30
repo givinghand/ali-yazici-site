@@ -12,14 +12,9 @@ Geçen ay sonuna kadar 80 m³, bu ay sonuna kadar 110 m³ beton ölçüldüyse a
 
 **Hakediş**, belirli bir tarihe kadar yapılan işin miktarını ve karşılığını gösteren hesaptır. 3 aşaması vardır: dosya hazırlanır, onaylanan bedel belli olur, ödeme bankaya geçer. Hesabı önce bu beton kaleminin mantığıyla, sonra bir duvar işinin 3 aylık tablosuyla izleyelim.
 
-
-<aside class="anlati" aria-label="Kısa örnek">
-<p>Pazardan aldığınız üç kasa domatesin parasını öderken satıcıyla kasaları birlikte sayarsınız; önceden ödediğiniz bir kasa varsa onu da hesaptan ayırırsınız.</p>
-</aside>
-
 ## Hakediş neden var?
 
-Bir bina yapmak aylar, bazen yıllar sürer. Yüklenici (müteahhit) bedeli en sonda alsaydı işçi, malzeme ve makine giderini bu süre boyunca kendisi finanse ederdi. Bu yüzden iş **parça parça ölçülür ve parça parça ödenir.** Genellikle her ay, o güne kadar yapılan iş ölçülür ve karşılığı ödenir. Bu ödeme belgesine hakediş denir. Berbere aylık değil, tıraş oldukça ödersiniz ya; hakediş de odur, yalnız önce kaç tel kesildiğini 2 taraf birlikte sayar.
+Bir bina yapmak aylar, bazen yıllar sürer. Yüklenici (müteahhit) bedeli en sonda alsaydı işçi, malzeme ve makine giderini bu süre boyunca kendisi finanse ederdi. Bu yüzden iş **parça parça ölçülür ve parça parça ödenir.** Genellikle her ay, o güne kadar yapılan iş ölçülür ve karşılığı ödenir. Bu ödeme belgesine hakediş denir.
 
 ## Kim hazırlar, kim onaylar?
 
@@ -35,7 +30,11 @@ Yabancı ortaklı işlerde başvuru, onay ve ödeme ayrı sözcüklerle anlatıl
 
 Her dönem, işin başından o güne kadar yapılan toplam miktar ölçülür ve birim fiyatla çarpılır. Bu birikimli (kümülatif) tutardan önceki dönemlerin toplam tutarı düşülür; kalan, bu dönemin hakedişidir.
 
-Böylece önceki aylarda hesaplanan imalatı 2. kez eklemeyiz ve eski bir ölçü hatası, toplam düzeltildiğinde kapanır. Elektrik sayacı da böyle çalışır: görevli bu ay ne yaktığınızı sormaz, son endeksten öncekini çıkarır. Geçen ay yanlış okuduysa bu ay kendiliğinden düzelir.
+Böylece önceki aylarda hesaplanan imalatı 2. kez eklemeyiz ve eski bir ölçü hatası, toplam düzeltildiğinde kapanır.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Elektrik faturanızda görevli bu ay ne kadar harcadığınızı size sormaz; sayaçtaki son rakamdan bir önceki rakamı çıkarır. Hakedişte de bugüne kadar yapılan toplam işten önceki hakedişlerin toplamı düşülür, kalan bu dönemin tutarıdır.</p>
+</aside>
 
 ## Basit bir örnek
 
@@ -100,7 +99,9 @@ Hakedişin nasıl ölçüleceğini sözleşme türü belirler:
 - **Birim fiyat sözleşmesi:** Her kalemin birim fiyatı bellidir (m² duvar, m³ beton). Ne kadar yapılırsa o kadar ödenir. Yukarıdaki örnek budur.
 - **Götürü bedel (anahtar teslim) sözleşmesi:** Toplam fiyat bellidir. Hakediş, iş programındaki **yüzdelere** göre yapılır: "Kaba inşaat %40 tamamlandı" gibi.
 
-Birim fiyat taksimetredir, ne kadar yol giderseniz o kadar ödersiniz. Götürü bedel ise baştan konuşulmuş transfer ücretidir; trafik sıkışırsa bu kez şoför düşünür.
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Takside taksimetre açıksa gittiğiniz yol kadar ödersiniz; baştan sabit fiyata anlaştığınız havaalanı transferinde ise yol uzasa da ücret değişmez. Birim fiyatlı sözleşme birincisine, götürü bedel ikincisine benzer.</p>
+</aside>
 
 Sözleşmede olmayan bir iş çıkarsa ne olur? O zaman yeni birim fiyat yapılması gerekir; bunu [ek iş ve yeni birim fiyat](/yazilar/ek-is-ve-yeni-birim-fiyat) yazısında anlattım.
 

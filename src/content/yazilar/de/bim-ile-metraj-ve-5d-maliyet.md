@@ -10,7 +10,7 @@ tags: [BIM, 5D, Aufmaß, Kosten, digitales Bauen]
 
 BIM (Building Information Modelling) hält ein dreidimensionales Modell zusammen mit Mengen-, Material- und Ortsdaten. Mit dem Bauzeitenplan entsteht **4D**, mit den Kosten **5D**.
 
-Bevor Sie nach Modellmengen abrechnen, prüfen Sie die Aufmaßregeln im Vertrag. Wo ein Balken auf eine Decke trifft, kann derselbe Beton 2-mal gemessen werden. Nehmen Sie zuerst ein Geschoss und vergleichen Sie das Modellvolumen mit der Zeichnung. Können Sie den Unterschied erklären, übertragen Sie die Rechnung auf die übrigen Geschosse. Denken Sie an den Hochzeitsgast, der auf der Liste der Braut und auf der des Bräutigams steht: Es kommt eine Person, bezahlt sind 2 Teller.
+Bevor Sie nach Modellmengen abrechnen, prüfen Sie die Aufmaßregeln im Vertrag. Wo ein Balken auf eine Decke trifft, kann derselbe Beton 2-mal gemessen werden. Nehmen Sie zuerst ein Geschoss und vergleichen Sie das Modellvolumen mit der Zeichnung. Können Sie den Unterschied erklären, übertragen Sie die Rechnung auf die übrigen Geschosse.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
 <p>Das Rezept nennt ein Kilo Tomaten; auf dem Markt rechnen Sie Druckstellen und Putzabfall mit ein. Das Betonvolumen im Modell ist wie das Rezept; Bestell- und Abrechnungsmenge klärt erst das Aufmaß.</p>
@@ -28,7 +28,7 @@ Bevor Sie nach Modellmengen abrechnen, prüfen Sie die Aufmaßregeln im Vertrag.
 2. **Der Detaillierungsgrad reicht vielleicht nicht.** Im Entwurfsmodell fehlen oft Bewehrung, Anker oder kleine Details. Welche Position aus dem Modell und welche klassisch gemessen wird, gehört an den Anfang.
 3. **Modellierfehler landen in den Mengen.** Überlappende Bauteile, falsche Materialien oder doppelt modellierte Wände ändern die Summe. Die Kollisionsprüfung gehört auch zur Mengenkontrolle.
 
-Das Modell ist ein Praktikant, der alles tut und nie nachfragt. Zeichnen Sie etwas falsch, misst er es mit demselben Ernst.
+Zeichnen Sie etwas falsch, misst er es mit demselben Ernst.
 
 ## Eine Decke, 2 Revisionen
 

@@ -10,12 +10,12 @@ tags: ["siva"]
 Putz ist wie eine Jacke für die Wand: Er verdeckt Unebenheiten, schützt die Oberfläche und bereitet sie für den Anstrich vor. Ob die Jacke gut sitzt, hängt von der Vorbereitung darunter ab. Im Folgenden erkläre ich die Arbeit in der Reihenfolge auf der Baustelle, von der Untergrundvorbereitung bis zur Nachbehandlung. Bei Mörtel oder Fertigputz gelten für Anmachwasser, Schichtdicke und Wartezeit die Angaben auf dem Sack und im technischen Merkblatt.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Vor dem Streichen ziehen Sie einen alten Nagel; eine neue Steckdose nach dem Anstrich beschädigt die Fläche wieder. Auch beim Putz müssen Leitungen und Dosen vorher feststehen.</p>
+<p>In eine frisch geschneiderte Hose schneidet man ungern nachträglich eine Tasche. Verputzt man, bevor Leitungen und Dosen fertig sind, passiert dasselbe: Die neue Fläche wird aufgebrochen und geflickt.</p>
 </aside>
 
 ## Vor dem Start
 
-Mit dem Verputzen beginnt man erst, wenn alle Arbeiten fertig sind, die darunter verschwinden. Elektrorohre und Dosen, Wasserleitungen sowie die Positionen der Tür- und Fensterzargen müssen abgeschlossen sein. Auch die Druckprüfung der Leitungen sollte vor dem Verputzen erfolgen. Sonst wird die neue Fläche aufgestemmt und geflickt; das ist, als würde man eine frisch genähte Hose aufschneiden, um eine Tasche einzusetzen.
+Mit dem Verputzen beginnt man erst, wenn alle Arbeiten fertig sind, die darunter verschwinden. Elektrorohre und Dosen, Wasserleitungen sowie die Positionen der Tür- und Fensterzargen müssen abgeschlossen sein. Auch die Druckprüfung der Leitungen sollte vor dem Verputzen erfolgen. Sonst wird die neue Fläche aufgestemmt und geflickt.
 
 Prüfen Sie auch das Wetter. Bei den meisten Fertigputzen wird +5 °C als Untergrenze der Verarbeitungstemperatur angegeben. Außenputz bei Frostgefahr, in praller Sonne oder bei starkem Wind erhöht das Risiko von Rissen und Abplatzungen. Auch dem Mauerwerk muss genug Zeit zum Setzen und Trocknen gegeben werden.
 
@@ -35,15 +35,11 @@ Saugende Untergründe wie Ziegel werden vor dem Auftrag vorgenässt; das Wasser 
 
 Eine Putzleiste ist ein vorab angelegter Führungsstreifen aus Putz, damit die Wand eben wird. Zuerst wird die Wand mit Schnur, Lot oder Laser geprüft und der am weitesten vorstehende Punkt gesucht. Die Putzdicke wird nach diesem Punkt festgelegt.
 
-<aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Der Zug fährt auf Schienen; die Latte gleitet ebenso zwischen zwei Putzlehren, und so entsteht die ebene Wand.</p>
-</aside>
-
 In den oberen und unteren Ecken der Wand setzt man kleine Mörtel- oder Gipsbatzen (Putzpunkte) und bringt sie in eine Ebene. Dazwischen wird eine Schnur gespannt und Zwischenpunkte werden gesetzt. Dann verbindet man die unteren und oberen Punkte mit senkrechten Streifen. Der Abstand zwischen den Putzleisten bleibt kürzer als die verwendete Latte, damit diese bequem auf beiden Streifen aufliegt. Fertige Putzprofile aus Metall erfüllen denselben Zweck.
 
 ## Putz auftragen und abziehen
 
-Sobald die Putzleisten fest genug für die Latte sind, wird der Mörtel dazwischen mit der Kelle angeworfen oder maschinell angespritzt. Er wird so aufgefüllt, dass er leicht über die Leisten hinaussteht. Die Latte wird an beide Leisten gedrückt und mit leichten Bewegungen nach links und rechts von unten nach oben gezogen. Das ähnelt dem Glattstreichen von Mehl in einem Gefäß mit dem Messer.
+Sobald die Putzleisten fest genug für die Latte sind, wird der Mörtel dazwischen mit der Kelle angeworfen oder maschinell angespritzt. Er wird so aufgefüllt, dass er leicht über die Leisten hinaussteht. Die Latte wird an beide Leisten gedrückt und mit leichten Bewegungen nach links und rechts von unten nach oben gezogen.
 
 Der an der Latte gesammelte Mörtel wird abgenommen, an Fehlstellen wird erneut Mörtel angeworfen und nochmals abgezogen. Ist ein dicker Putz nötig, trägt man ihn in Lagen auf, statt alles auf einmal aufzuhäufen; wird die Unterlage belastet, bevor sie ausreichend angesteift ist, sackt der Putz ab. Mörtel, der bereits abbindet (erhärtet), wird nicht durch Wasserzugabe wiederverwendet. Mischen Sie daher nur so viel an, wie Sie in einem Zug verarbeiten können.
 

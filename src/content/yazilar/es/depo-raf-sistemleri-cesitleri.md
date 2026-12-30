@@ -11,7 +11,7 @@ tags: [estantería, almacén, estantería para palés, AS/RS, conceptos básicos
 ¿Con qué frecuencia hay que llegar a un palé concreto y cuál debe salir primero? Suponga que 3 lotes de un producto comparten un canal: ¿se puede sacar el que sale antes sin mover los de delante? Empiece por ahí y después compare el número de ubicaciones y los movimientos por hora.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Si guarda al fondo del armario la chaqueta de diario, cabe mucho, pero cada mañana pierde tiempo. Esconder lo que más sale detrás de otros palés gana capacidad y pierde acceso.</p>
+<p>Si cuelga al fondo del armario la chaqueta que usa a diario, cabe mucho, pero cada mañana pierde tiempo buscándola. En un almacén, poner un producto de mucha salida en la fila del fondo gana espacio pero frena el acceso.</p>
 </aside>
 
 ## Antes, 3 ideas básicas
@@ -67,7 +67,11 @@ Los palés bajan por gravedad sobre rodillos inclinados de un extremo al otro. S
 
 ## 6. Estantería móvil
 
-Las estanterías van sobre bases que se mueven por carriles en el suelo. Solo hay un pasillo abierto; se desplazan para abrir el que se necesita. Es el hermano mayor de los armarios con manivela de los archivos de hospital: están todos pegados y se abre el pasillo donde hace falta.
+Las estanterías van sobre bases que se mueven por carriles en el suelo. Solo hay un pasillo abierto; se desplazan para abrir el que se necesita.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Los archivadores de manivela de hospitales o ayuntamientos están pegados entre sí; se gira la manivela y se abre pasillo solo delante del que hace falta. Una estantería móvil llega igual a muchas estanterías con un solo pasillo.</p>
+</aside>
 
 - **Ventajas:** acceso parecido a la convencional con muchos menos pasillos.
 - **Inconvenientes:** hay que esperar a que se abra el pasillo; poco movimiento por hora.

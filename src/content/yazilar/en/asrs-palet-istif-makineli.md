@@ -18,7 +18,7 @@ How many pallets fit in the same building? The answer hides in the few centimetr
 
 <div data-gorsel="asrs-palet-sistem"></div>
 
-The machine stands on a floor rail and is held by a guide at the top. While it travels along the aisle, the lifting carriage rises at the same time, so the longer of the 2 movements sets the time. In front of the bay the forks extend left or right: the machine picks and drops pallets on **both sides** of the aisle. Imagine walking down the corridor while the lift is still taking you up; that is exactly what the machine does.
+The machine stands on a floor rail and is held by a guide at the top. While it travels along the aisle, the lifting carriage rises at the same time, so the longer of the 2 movements sets the time. In front of the bay the forks extend left or right: the machine picks and drops pallets on **both sides** of the aisle.
 
 In this type the racking stands free inside a building. A separate steel or concrete structure carries the roof and façade. If the racking also carries the building, the system becomes a [rack-supported warehouse](/en/posts/rack-supported-asrs-warehouse).
 

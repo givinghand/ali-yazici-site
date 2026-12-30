@@ -10,12 +10,12 @@ tags: ["siva"]
 El revoco es como una chaqueta que se le pone a la pared: disimula las irregularidades, protege la superficie y la prepara para pintar. Pero que la chaqueta siente bien depende de la preparación que hay debajo. A continuación explico el trabajo en el orden de obra, desde la preparación del soporte hasta el curado. Si usa mortero o revoco preparado, siga los valores del saco y de la ficha técnica para el agua de amasado, el espesor de capa y los tiempos de espera.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Antes de pintar quita un clavo viejo; abrir un enchufe después de pintar estropea otra vez la pared. En el enfoscado, tubos y cajas también deben estar decididos antes.</p>
+<p>No querría cortar un pantalón recién hecho a medida para añadirle un bolsillo. Enlucir antes de que estén tubos y cajas lleva a lo mismo: la superficie nueva se rompe y se parchea.</p>
 </aside>
 
 ## Antes de empezar
 
-No se empieza a revocar sin haber terminado los trabajos que van a quedar debajo. Los tubos y cajas eléctricas, la fontanería y la posición de los marcos de puertas y ventanas deben estar listos. La prueba de presión de la instalación también debe hacerse antes del revoco. De lo contrario, la superficie recién hecha se rompe y se parchea; es como cortar un pantalón recién cosido para abrirle un bolsillo.
+No se empieza a revocar sin haber terminado los trabajos que van a quedar debajo. Los tubos y cajas eléctricas, la fontanería y la posición de los marcos de puertas y ventanas deben estar listos. La prueba de presión de la instalación también debe hacerse antes del revoco. De lo contrario, la superficie recién hecha se rompe y se parchea.
 
 Compruebe también el tiempo. En la mayoría de los revocos preparados, el límite inferior de temperatura de aplicación es de +5 °C. Revocar el exterior con riesgo de helada, bajo un sol intenso o con viento fuerte aumenta el riesgo de fisuras y desprendimientos. Además, hay que dejar tiempo suficiente para que la fábrica asiente y se seque.
 
@@ -35,15 +35,11 @@ Las superficies absorbentes como el ladrillo se humedecen antes de aplicar; el a
 
 La maestra es una franja guía de mortero que se hace de antemano para que la pared quede plana. Primero se revisa la pared con cordel, plomada o láser y se localiza el punto que más sobresale. El espesor del revoco se fija según ese punto.
 
-<aside class="anlati" aria-label="Ejemplo breve">
-<p>El tren va sobre raíles; la regla corre igual entre dos maestras, y así se forma el plano de la pared.</p>
-</aside>
-
 En las esquinas superiores e inferiores de la pared se hacen pequeñas pelladas de mortero o yeso (puntos maestros) y se llevan al mismo plano. Tendiendo un cordel entre ellas se colocan los puntos intermedios. Después se unen los puntos de abajo y de arriba con franjas verticales. La separación entre maestras se mantiene menor que la longitud de la regla, para que esta apoye cómodamente en dos franjas a la vez. Las maestras metálicas prefabricadas cumplen la misma función.
 
 ## Revoco y regleado
 
-Cuando las maestras han endurecido lo suficiente para soportar la regla, se lanza el mortero entre ellas con la paleta o se proyecta a máquina. Se rellena hasta que sobresalga un poco de las maestras. La regla se presiona contra dos maestras y se pasa de abajo arriba con un ligero vaivén lateral. El gesto se parece a enrasar con un cuchillo la harina de un recipiente.
+Cuando las maestras han endurecido lo suficiente para soportar la regla, se lanza el mortero entre ellas con la paleta o se proyecta a máquina. Se rellena hasta que sobresalga un poco de las maestras. La regla se presiona contra dos maestras y se pasa de abajo arriba con un ligero vaivén lateral.
 
 Se retira el mortero acumulado sobre la regla, se vuelve a lanzar en los huecos y se pasa otra vez. Si hace falta un revoco grueso, se aplica por capas en lugar de cargarlo de una vez; si se carga antes de que la capa inferior tenga consistencia para sujetar, el revoco se descuelga. El mortero que ha empezado a fraguar (endurecerse) no se reutiliza añadiéndole agua. Por eso amase solo lo que pueda colocar a tiempo.
 

@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [Schlussrechnung, vorläufige Abnahme, endgültige Abnahme, Sicherheit, technisches Büro]
 ---
 
-Ein Nachunternehmer hat die Reparatur vielleicht fertig. Hat das Prüfteam sie noch nicht angesehen, lassen Sie den Eintrag auf „Behoben, wartet auf Freigabe“. Fügen Sie den Namen der prüfenden Person, das Prüfdatum und vorhandene Fotos der Abnahmeakte bei. Wenn der Klempner weg ist, drehen Sie den Hahn selbst noch einmal auf. Erledigt ist die Sache, wenn Sie sehen, dass nichts mehr tropft.
+Ein Nachunternehmer hat die Reparatur vielleicht fertig. Hat das Prüfteam sie noch nicht angesehen, lassen Sie den Eintrag auf „Behoben, wartet auf Freigabe“. Fügen Sie den Namen der prüfenden Person, das Prüfdatum und vorhandene Fotos der Abnahmeakte bei.
 
 Ist der Bau fertig, prüft das Bauleitungsteam die Reparaturen, während das kaufmännische Team die Schlussrechnung vorbereitet.
 
@@ -43,7 +43,7 @@ Ein Punkt ist erledigt, wenn **Name der prüfenden Person und Prüfdatum** einge
 
 ## 3. Endmengen
 
-Die Schlussrechnung beruht auf den **Endmengen** aller ausgeführten Leistungen. Wurden Aufmaßblätter während der Bauzeit laufend erstellt, sind die Endmengen weitgehend deren Summe. Wenn nicht, muss verdeckte Arbeit zum Messen vielleicht geöffnet werden. Wie man die Blätter jeden Monat prüft, steht in den [Prüfungen zur Abschlagsrechnung](/de/posts/progress-payment-7-common-mistakes). Es ist der Unterschied zwischen dem, der die Belege das Jahr über in einer Schachtel sammelt, und dem, der zur Steuer alle Jackentaschen durchsucht.
+Die Schlussrechnung beruht auf den **Endmengen** aller ausgeführten Leistungen. Wurden Aufmaßblätter während der Bauzeit laufend erstellt, sind die Endmengen weitgehend deren Summe. Wenn nicht, muss verdeckte Arbeit zum Messen vielleicht geöffnet werden. Wie man die Blätter jeden Monat prüft, steht in den [Prüfungen zur Abschlagsrechnung](/de/posts/progress-payment-7-common-mistakes).
 
 ## 4. Die Akte zur Schlussrechnung
 

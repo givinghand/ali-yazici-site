@@ -12,9 +12,8 @@ tags: [kaba-inşaat, yapı-yaklaşık-maliyeti, maliyet, birim-maliyet, teklif]
 
 2 hesap farklı kapsam ve varsayımlara dayanıyor. Sonuçları karşılaştırmadan önce kapsam tablosuna bakın.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>İki ilan da “hazır ev” diye başlasın; birinde yalnız duvarlar ayaktadır, diğerinde mutfak ve kapılar da bitmiştir. Metrekareleri aynı olsa bile fiyatlar farklı işi anlatır.</p>
+<p>İki pastanın keki aynı olabilir, ama birinin üstünde yalnız pudra şekeri, diğerinde krema ve meyve varsa fiyatları farklı olur. Yapıda da kaba inşaat benzer kalsa bile ince işler toplam maliyeti çok değiştirir.</p>
 </aside>
 
 ## Aynı bina, 2 sonuç
@@ -30,7 +29,7 @@ tags: [kaba-inşaat, yapı-yaklaşık-maliyeti, maliyet, birim-maliyet, teklif]
 | Fiyat tarihi | Kasım 2026 | 2026 tebliği (03.02.2026) |
 | Araçta aç | [1.500 m², 5 kat](/araclar/kaba-yapi-maliyet/#?a=1500&k=5&fiyat=2026-11) | [III.B, 1.500 m²](/araclar/yapi-yaklasik-maliyet/#?g=III.B&a=1500) |
 
-Karkas, resmî bedelin yaklaşık **%32**'sidir. Bu oran her yapıda aynı değildir; ince işi pahalı bir otelde düşer, sade bir depoda yükselir. Kekin hamuru hep aynı paraya gelir; pastanın fiyatını üstüne ne koyduğunuz belirler.
+Karkas, resmî bedelin yaklaşık **%32**'sidir. Bu oran her yapıda aynı değildir; ince işi pahalı bir otelde düşer, sade bir depoda yükselir.
 
 ## Neler dahil, neler hariç?
 
@@ -94,7 +93,7 @@ Bu hesapta ayrı imalat miktarları yerine toplam inşaat alanı kullanılır: 1
 Hayır. Resmî işlemlerde kullanılan bir referanstır. Gerçek maliyet; malzeme kalitesi, zemin ve piyasa koşullarıyla bunun altında ya da üstünde çıkar.
 
 **Kaba inşaat toplam maliyetin yüzde kaçıdır?**
-Bu örnekte resmî bedelin yaklaşık %32'si. Konutlarda sık anılan aralıklar vardır ama kendi projenizin oranını 2 hesabı yan yana koyarak bulmak daha güvenlidir. Tek cümlelik cevap arayan çok olur, ama “bir düğünün yüzde kaçı yemektir?” sorusu ne kadar netse bu da o kadar nettir.
+Bu örnekte resmî bedelin yaklaşık %32'si. Konutlarda sık anılan aralıklar vardır ama kendi projenizin oranını 2 hesabı yan yana koyarak bulmak daha güvenlidir.
 
 **Duvarlar kaba inşaata girer mi?**
 Uygulamada sözleşmeye göre değişir. Sitedeki araç duvarı dahil etmez; taşeron teklifinde duvar varsa o satırı ayırıp kıyaslayın.

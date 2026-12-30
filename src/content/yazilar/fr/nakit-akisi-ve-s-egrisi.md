@@ -13,7 +13,7 @@ Prenons un chantier qui dépensera 9 350 000 TL au total. Si les situations sont
 Reliez chaque tâche à sa date de paiement, puis comparez les sorties d’argent aux encaissements attendus. Le résultat est le **tableau de trésorerie**, et sa courbe cumulée la **courbe en S**. Un chantier rentable sur le papier peut s’arrêter faute de liquidités.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Loyer le 1er, carte le 10, salaire le 20. Même si le revenu du mois suffit, il faut de l’argent les dix-neuf premiers jours.</p>
+<p>Le loyer tombe le 1er, la carte de crédit le 10, et le salaire n’arrive que le 20. Même si vos revenus dépassent vos dépenses sur le mois, il vous faut de l’argent en poche les 19 premiers jours.</p>
 </aside>
 
 ## 1. Charger le planning en coûts
@@ -23,10 +23,6 @@ Chaque tâche reçoit son montant du budget. On fixe aussi la répartition de la
 ## 2. Pourquoi un « S » ?
 
 Au début, la dépense monte lentement à cause de la préparation et de l’installation ; au milieu, elle accélère car les travaux se font en parallèle ; à la fin, elle ralentit avec les finitions et la livraison. La courbe de dépense cumulée a donc la forme d’un « S ». Une forme inattendue (par exemple très raide au début) peut signaler un problème dans le planning ou dans la répartition du budget.
-
-<aside class="anlati" aria-label="Bref exemple">
-<p>Au déménagement, le premier jour on emballe, au milieu camion, porteurs et frais s’accumulent, à la fin il reste quelques étagères. En cumulant les dépenses, on obtient ce S.</p>
-</aside>
 
 ## 3. Quand l’argent arrive-t-il ?
 

@@ -6,6 +6,7 @@ answer: "En Turquía la demolición total empieza por la cubierta y baja, nunca 
 date: 2026-12-30T19:50:00+03:00
 tags: ["gündem", "yıkım", "temel-bilgi"]
 ---
+
 El 28 de diciembre de 2026, en Mevlana (Esenyurt), un edificio que se demolía para la renovación urbana cayó sin control hacia la autovía D-100 y los escombros alcanzaron la calzada. No se informó de víctimas y la fiscalía investiga. Las noticias hablan de 11 y de 16 plantas.
 
 ## Qué exige el reglamento
@@ -17,6 +18,10 @@ El Reglamento de demolición de edificios (Boletín Oficial de 13 de octubre de 
 - **Art. 6:** un plan de demolición describe el método y la protección del entorno.
 - **Art. 8:** la obra se cierra con una valla de al menos 2,5 m y se controla el acceso.
 - **Art. 12:** las máquinas deben ser adecuadas y los operadores tener cualificación.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si intenta vaciar una pila de cajas sacando la de abajo, se cae toda; lo correcto es empezar por la de arriba y bajarlas una a una. Por eso, en una demolición total, el edificio se desmonta desde la cubierta hasta los cimientos.</p>
+</aside>
 
 ## Límite de altura
 

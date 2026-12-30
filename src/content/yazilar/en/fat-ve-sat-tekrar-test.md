@@ -10,10 +10,10 @@ tags: [AS/RS, FAT, SAT, acceptance-test, automated-warehouse, stacker-crane, sof
 
 A pallet size check passed at the factory. Then the infeed conveyor on site was replaced. Which part of that test still holds?
 
-Not all of it, and not none of it. Go row by row: what was tested at the factory, and what has changed on site? The equipment, versions and dimensions below are illustrative. You test-drove the car at the dealer and liked it, then you changed the tyres. No need to test the engine again, but you would be wise to try the brakes once more.
+Not all of it, and not none of it. Go row by row: what was tested at the factory, and what has changed on site? The equipment, versions and dimensions below are illustrative.
 
 <aside class="anlati" aria-label="Short example">
-<p>The coffee machine that worked in the shop may not suit your socket at home. Equipment that passed factory acceptance also runs with the site software, sensors and conveyors for the first time.</p>
+<p>If you try a car at the dealer, like it and later change its tyres, you don't need to test the engine again, but it is wise to press the brake and check. In site acceptance too, you repeat the tests connected to whatever you changed.</p>
 </aside>
 
 ## What FAT and SAT measure
@@ -37,7 +37,7 @@ For every item closed at the factory, ask on site:
 3. **Same load?** Do pallet type, load height and weight match the factory test?
 4. **Same interface?** Has the equipment before or after it, or the level, speed or signal list, changed?
 
-If all 4 answers are “same”, the item stays closed. If one is “changed”, write down which measurement the change affects. Change one ingredient and you do not reinvent the recipe; you taste the part it touched.
+If all 4 answers are “same”, the item stays closed. If one is “changed”, write down which measurement the change affects.
 
 ## Example: size check
 

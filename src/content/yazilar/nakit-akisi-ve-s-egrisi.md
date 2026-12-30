@@ -12,9 +12,8 @@ Toplam 9.350.000 TL harcanacak bir işi örnek alalım. Hakedişler 1 ay sonra t
 
 Bu sayıları bulmak için önce her işin maliyetini ödeme yapılacak aylara dağıtın. Ortaya çıkan tabloya **nakit akışı tablosu**, birikimli grafiğine **S-eğrisi** denir. Kâğıt üstünde kârlı bir iş de nakitsizlikten durabilir. Kârlılık ile ödeme gününde kullanılabilir nakit farklı göstergelerdir.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Ayın birinde kira, onunda kredi kartı ödemesi var; maaşınız yirmisinde yatacak. Ay sonunda toplam geliriniz yüksek olsa da ilk on dokuz gün cebinizde para gerekir.</p>
+<p>Ayın 1’inde kira, 10’unda kredi kartı ödemeniz var, maaşınız ise 20’sinde yatıyor. Ay genelinde geliriniz giderinizden fazla olsa bile ilk 19 gün cebinizde para olması gerekir.</p>
 </aside>
 
 ## 1. Programa maliyet yükle
@@ -24,10 +23,6 @@ Her iş kalemine bütçedeki karşılığı atanır. Aktivite süresince harcama
 ## 2. Neden "S"?
 
 Projenin başında hazırlık ve mobilizasyon nedeniyle harcama yavaş artar, ortada imalatlar paralel yürüdüğü için hızlanır, sonda ince işler ve kabul süreçleriyle yine yavaşlar. Kümülatif harcamanın zamana göre grafiği bu yüzden "S" biçimindedir. Eğrinin beklenmedik bir şekli (örneğin başta çok dik), programda ya da bütçe dağılımında bir sorun olduğunu gösterebilir. Eğrinin biçimini proje türü ve işlerin zamana dağılımı belirler; her proje aynı profili izlemek zorunda değildir.
-
-<aside class="anlati" aria-label="Kısa örnek">
-<p>Ev taşırken ilk gün koli toplarsınız, ortadaki günlerde kamyon, hamal ve masraf üst üste biner, son gün birkaç raf kalır. Harcamayı toplayıp çizince çıkan S harfi bundandır.</p>
-</aside>
 
 ## 3. Tahsilat hangi ayda?
 

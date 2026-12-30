@@ -31,7 +31,7 @@ Au début d’une décision d’investissement, le client et l’entreprise n’
 Le modèle est la méthode de la première version de l’[outil de budget pour entrepôt automatisé](/fr/tools/asrs-turnkey) publié sur le site de l’auteur. Ce document en consigne les raisons, les hypothèses et les limites. Depuis, l’outil est passé de 17 à plus de 100 postes ; l’écart entre les 2 versions pour le même scénario figure dans [Comparaison avec v11](#comparaison-avec-v11).
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Vous refaites la cuisine, mais le menuisier, le poseur de plan de travail et le plombier n’ont pas encore chiffré. Vous inscrivez pourtant chaque travail sur sa ligne et établissez un premier total à partir des cotes connues et des prix actuels.</p>
+<p>Vous allez refaire la cuisine sans avoir encore de prix du cuisiniste ni du plombier. Vous inscrivez tout de même chaque travail sur sa ligne et établissez un premier budget avec les cotes connues et les fourchettes de prix actuelles.</p>
 </aside>
 
 ## Périmètre et définitions

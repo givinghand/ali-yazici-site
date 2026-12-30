@@ -10,7 +10,7 @@ tags: [abdichtung, dränage, keller, fundament, bahn]
 Wasser hat Geduld. Es wartet jahrelang um das Haus und findet die eine Lücke, die Sie gelassen haben. Feuchte im Keller liegt meist nicht am schlechten Material, sondern an einer vergessenen Stelle, an der 2 Materialien zusammentreffen.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Bei Regen legen Sie einen Lappen unters Fenster; solange der Weg des Wassers von außen nicht gefunden ist, wechseln Sie weiter Lappen. Nur die sichtbare Nässe im Keller abzudecken hilft ebenso kurz.</p>
+<p>Wenn Ihr Fenster bei Regen undicht ist, rettet ein Lappen innen nur diesen Tag; Sie müssen finden, wo das Wasser außen eindringt, und die Stelle abdichten. Auch im Keller ist es nur eine Notlösung, die Feuchte allein von innen zu verdecken.</p>
 </aside>
 
 ## Wo dringt Wasser ein?
@@ -27,7 +27,7 @@ Die Form des Flecks verrät die Ursache. Punkte in gleichem Abstand sind Schalun
 
 ## Abdichtung und Dränage
 
-Diese 2 Arbeiten werden oft verwechselt. Die Abdichtung ist der Regenmantel, die Dränage das Vordach, unter dem Sie stehen. Wer im Dauerregen nur mit dem Mantel wartet, wird am Ende nass.
+Diese 2 Arbeiten werden oft verwechselt. Die Abdichtung verhindert, dass Wasser eindringt; die Dränung leitet es ab, bevor es auf die Abdichtung drückt.
 
 Die **Dränage** sammelt das Wasser am Fundament in einem gelochten Rohr und führt es weg; es kann an der Wand keinen Druck aufbauen. Die **Abdichtung** hält die restliche Feuchte und das Wasser auf. Steht Grundwasser über dem Fundament, reicht Dränage allein nicht; dann braucht es eine durchgehende Abdichtung gegen drückendes Wasser.
 

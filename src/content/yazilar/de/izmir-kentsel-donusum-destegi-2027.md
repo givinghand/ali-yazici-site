@@ -6,6 +6,7 @@ answer: "Nach dem Beschluss vom 26. Dezember 2026 gibt es in Izmir bis 875.000 T
 date: 2026-12-30T19:20:00+03:00
 tags: ["kentsel-dönüşüm", "gündem", "maliyet"]
 ---
+
 Die Förderung für Izmir erschien im Amtsblatt vom 26. Dezember 2026. Neben den Beträgen lohnt die Frage, wie viel der Baukosten einer Wohnung sie decken.
 
 ## Förderbeträge
@@ -22,6 +23,10 @@ Der Zuschuss wird nicht zurückgezahlt und gilt nur für die erste Einheit. Die 
 ## Wohnungsvergleich
 
 Eine Wohnung mit 120 m² brutto kostet nach dem amtlichen Richtwert 2026 (III.B, 21.050 TL/m²) 2.526.000 TL. 875.000 TL Zuschuss sind 34,6 % davon, Zuschuss und Kredit zusammen 69,3 %. Der amtliche Richtwert ist kein Marktpreis. Vor Vertragsschluss sollte klar sein, wer den Rest womit bezahlt.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Bei der Renovierung zählen Sie die Zuschüsse zusammen und ziehen sie vom Angebot des Handwerkers ab; der Rest ist das Geld, das Sie selbst aufbringen müssen. Entscheiden Sie auch hier nicht, bevor Sie Zuschuss und Kredit mit den Baukosten der Wohnung verglichen haben.</p>
+</aside>
 
 ## Bedingungen
 

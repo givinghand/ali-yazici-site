@@ -11,12 +11,7 @@ tags: [AS/RS, mini-load, depo, sipariş-toplama, raf-sistemleri]
 Bir vida kutusu için paletin tamamını indirmek gerekmez. Küçük parçalar kasada saklanır, sipariş gelince yalnız o kasa operatörün önüne gelir. Mini-load bu işi yapar: palet deposunun makinesi, rafı ve koridoru küçülür, hareketi hızlanır.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Eczacı bir kutu ilaç için dolabın tamamını tezgâha yığmaz; ilgili çekmeceyi çeker. Mini-load’da o çekmeceyi makine getirir.</p>
-</aside>
-
-
-<aside class="anlati" aria-label="Kısa örnek">
-<p>Evde bir vida ararken kilerdeki bütün kutuları tek tek açtığınız anı düşünün. Kutuları etiketleyip sık kullanılan parçaları erişilebilir çekmeceye koyarsanız arama süresi kısalır.</p>
+<p>Eczaneden bir ilaç istediğinizde eczacı bütün rafı tezgâha indirmez, yalnız o ilacın durduğu çekmeceyi açıp kutuyu alır. Mini-load sisteminde de makine, raftaki onlarca kutu arasından yalnız istenen kutuyu alıp operatörün önüne getirir.</p>
 </aside>
 
 ## Sistem nasıl çalışır?

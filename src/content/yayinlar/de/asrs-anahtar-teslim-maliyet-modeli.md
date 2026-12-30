@@ -31,7 +31,7 @@ Am Anfang der Investitionsentscheidung haben Bauherr und Auftragnehmer meist nur
 Das Modell ist die Methode der ersten Version des [Budgetrechners für automatische Lager](/de/tools/asrs-turnkey) auf der Website des Autors. Diese Arbeit hält Begründung, Annahmen und Grenzen der Methode fest. Seitdem wurde der Rechner von 17 auf über 100 Positionen aufgeteilt; den Unterschied der beiden Versionen für denselben Fall zeigt [Vergleich mit v11](#vergleich-mit-v11).
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Sie erneuern die Küche, doch Schreiner, Arbeitsplattenbauer und Installateur haben noch kein Angebot abgegeben. Trotzdem setzen Sie für jede Arbeit eine eigene Zeile an und bilden aus bekannten Maßen und aktuellen Preisspannen eine erste Summe.</p>
+<p>Sie wollen die Küche erneuern, haben aber weder vom Schreiner noch vom Installateur einen Preis. Trotzdem schreiben Sie jede Arbeit in eine eigene Zeile und erstellen mit bekannten Maßen und aktuellen Preisspannen ein erstes Budget.</p>
 </aside>
 
 ## Umfang und Begriffe

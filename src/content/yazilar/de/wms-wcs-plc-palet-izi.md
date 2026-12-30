@@ -12,10 +12,6 @@ Der Auftrag ist im WMS offen, der Förderer ist leer und das Regalbediengerät b
 
 Zusammen beweisen sie nicht, ob die Palette das Regal verlassen hat. Sie zeigen nur, dass der Auftrag nicht abgeschlossen ist. Grenzen Sie die Suche auf eine Palettennummer ein und lesen Sie ihre Datensätze der Reihe nach. Palette, Uhrzeiten und Anlagenaufbau unten sind ein Beispiel.
 
-<aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Steht in der App noch „wird vorbereitet“, während der Bote klingelt, hinkt der Bildschirm hinterher. Auch im Lager beschreiben Auftrag, Maschinenbefehl und Sensorereignis verschiedene Stufen.</p>
-</aside>
-
 ## 3 Systeme, 3 Aufgaben
 
 ![Weg eines Palettendatensatzes zwischen WMS, WCS und SPS](/yazilar/saha/palet-izi-de.svg)
@@ -69,8 +65,6 @@ Benennen Sie vor Testbeginn für jedes Telegramm einen Verantwortlichen. Bei ein
 | Fahrbefehl | WCS | SPS | 5 s | WCS-Verantwortliche |
 | Übergabesignal | SPS | WCS | 30 s | Steuerungsteam |
 | Bestandsbestätigung | WCS | WMS | 10 s | WCS-Verantwortliche |
-
-In einer WG-Küche ohne Spülplan ist jeder unschuldig, wenn das Becken voll ist.
 
 Die Zeitgrenzen sind Beispiele; nehmen Sie Ihre aus der Schnittstellenliste. Tragen Sie die Firma hinter jeder Zeile auch in die [Matrix für Leistungsumfang und Zuständigkeiten](/de/glossary/interface-matrix) ein.
 

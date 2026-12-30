@@ -10,9 +10,8 @@ tags: [raf-sistemleri, depo, palet-rafı, AS/RS, temel-bilgi]
 
 Bir ürünün 3 partisi aynı kanalda duruyorsa sevk tarihi en yakın paleti öndekileri taşımadan alabilir misiniz? Raf seçimini bu soruyla başlatın. Sonra palet yeri sayısını ve saatteki işlem talebini karşılaştırın.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Dolabın en arkasına her gün giydiğiniz ceketi koyarsanız dolap çok şey alır ama sabah sizi yavaşlatır. Depoda da sık çıkan ürünün arkadaki paletlerin arkasına saklanması kapasiteyi artırırken erişimi düşürür.</p>
+<p>Her gün giydiğiniz ceketi dolabın en arkasına asarsanız dolaba çok şey sığar, ama her sabah öndekileri itip ceketi aramakla vakit kaybedersiniz. Depoda da sık çıkan ürünü arka sıraya koymak yer kazandırır, ama erişimi yavaşlatır.</p>
 </aside>
 
 ## Önce 3 temel kavram
@@ -68,7 +67,11 @@ Paletler eğimli makaralar üzerinde, yer çekimiyle bir uçtan diğer uca akar.
 
 ## 6. Mobil raf
 
-Raflar zemindeki raylar üzerinde hareket eden tabanlara oturur. Tek bir koridor açılır; hangi rafa ulaşmak gerekiyorsa raflar kayarak orada koridor açar. Hastane arşivlerindeki kollu dolapların büyüğüdür; hepsi bitişik durur, hangisini istiyorsanız arasını açarsınız.
+Raflar zemindeki raylar üzerinde hareket eden tabanlara oturur. Tek bir koridor açılır; hangi rafa ulaşmak gerekiyorsa raflar kayarak orada koridor açar.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Hastane ya da belediye arşivlerindeki kollu dolaplar bitişik durur; hangisinden dosya alacaksanız kolu çevirip yalnız onun önünü açarsınız. Hareketli raf sistemi de aynı mantıkla tek bir koridorla çok sayıda rafa ulaşır.</p>
+</aside>
 
 - **Artısı:** Selektif rafa yakın erişim, ama çok daha az koridor.
 - **Eksisi:** Koridor açılırken beklenir; giriş-çıkış hızı düşüktür.

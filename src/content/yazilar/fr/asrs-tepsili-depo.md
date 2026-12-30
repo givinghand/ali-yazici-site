@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [AS/RS, stockage sur plateaux, entrepôt, pièces détachées, rayonnage]
 ---
 
-Un profilé de 2 m, un petit moteur à côté, puis une boîte de vis ouverte. Rien de tout cela ne va bien sur une palette ni dans un bac. Le stockage sur plateaux règle le problème en standardisant la surface sous la charge, et non la charge. Le boulanger fait pareil : petits pains, croissants et biscuits ont chacun leur forme, mais ils entrent au four sur la même plaque.
+Un profilé de 2 m, un petit moteur à côté, puis une boîte de vis ouverte. Rien de tout cela ne va bien sur une palette ni dans un bac. Le stockage sur plateaux règle le problème en standardisant la surface sous la charge, et non la charge.
 
 <aside class="anlati" aria-label="Bref exemple">
 <p>Dans le tiroir à couverts, chaque chose a sa case, mais la longue louche n’y entre pas. Dans un stockeur à plateaux aussi, les pièces trop grandes demandent une place à part.</p>
@@ -20,7 +20,7 @@ Un profilé de 2 m, un petit moteur à côté, puis une boîte de vis ouverte. R
 
 Le plateau repose sur ses bords. La machine le tire sur elle et le dépose au poste en bout d’allée. L’opérateur prend la pièce et le plateau repart. Avec 2 postes, la machine prépare le plateau suivant pendant que l’opérateur travaille à l’autre.
 
-Le logiciel peut enregistrer le plateau où se trouve la pièce, mais aussi sa place sur le plateau. Quand un plateau porte plusieurs produits, cette information est indispensable. « Les ciseaux sont dans la cuisine » et « les ciseaux sont à gauche dans le tiroir du haut » : quand on est pressé, la différence se sent.
+Le logiciel peut enregistrer le plateau où se trouve la pièce, mais aussi sa place sur le plateau. Quand un plateau porte plusieurs produits, cette information est indispensable.
 
 ## Dimensions du module
 

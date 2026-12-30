@@ -12,7 +12,7 @@ Al dar las llaves todos sonríen, se hace una foto y nadie tira de la cisterna. 
 Lleve esto: móvil y cargador, nivel pequeño, metro, linterna, 1 canica, cinta de color, una botella de agua y un bolígrafo.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Al comprar un móvil no se va a casa tras mirar la caja brillante: prueba pantalla, carga y cámara, y anota cualquier fallo en el momento.</p>
+<p>Al comprar un teléfono no se limita a mirar la caja: prueba la pantalla, la carga y la cámara, y si ve un fallo lo hace anotar enseguida. Al recibir un piso, pruebe también uno a uno grifos, enchufes y puertas.</p>
 </aside>
 
 ## Cómo recorrerlo

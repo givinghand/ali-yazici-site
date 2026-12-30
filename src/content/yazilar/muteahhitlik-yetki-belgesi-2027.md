@@ -6,6 +6,7 @@ answer: "19 Aralık 2026 tarihli değişiklikle ciro oranları 1 Ocak 2027’den
 date: 2026-12-30T19:20:00+03:00
 tags: ["müteahhitlik", "gündem", "temel-bilgi"]
 ---
+
 Yapı müteahhitliği yetki belgesi kuralları 19 Aralık 2026 tarihli Resmî Gazete (sayı 33465) ile değişti. Yeni hükümler 1 Ocak 2027’de başlıyor.
 
 ## Ciro oranları
@@ -22,6 +23,10 @@ Oran, grup için aranan asgari iş deneyimi tutarına uygulanır. F ve altı gru
 ## Örnek hesap
 
 Aranan iş deneyimi tutarı 1.000.000 EUR karşılığı bir grup düşünün. Ciro eşiği A, B, B1’de 150.000 EUR’dan 120.000 EUR’ya, C, C1, D’de 150.000 EUR’dan 100.000 EUR’ya iner. Bu yalnız oranı anlatan bir örnektir; gerçek tutar her yıl ilan edilen yapı sınır bedeline göre TL olarak belirlenir.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Ehliyet sınıfınız hangi aracı kullanabileceğinizi belirler; otomobil ehliyetiyle tır kullanamazsınız. Müteahhitlik yetki belgesinin grubu da hangi büyüklükte işi üstlenebileceğinizi belirler.</p>
+</aside>
 
 ## Diğer değişiklikler
 

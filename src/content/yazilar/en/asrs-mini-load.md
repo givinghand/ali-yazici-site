@@ -11,11 +11,7 @@ tags: [AS/RS, mini-load, warehouse, order-picking, racking]
 You do not need to bring down a whole pallet for one box of screws. Small parts are kept in totes, and when an order arrives only that tote comes to the operator. That is the job of a mini-load: the machine, racking and aisle of a pallet store get smaller and the movement gets faster.
 
 <aside class="anlati" aria-label="Short example">
-<p>A pharmacist does not empty the whole cabinet onto the counter for one box of medicine; they pull out the right drawer. In a mini-load, a machine brings you that drawer.</p>
-</aside>
-
-<aside class="anlati" aria-label="Short example">
-<p>Think of the time you opened every box in the cellar to find one screw. Label the boxes and keep the parts you use most in a handy drawer, and the search gets short.</p>
+<p>When you ask for a medicine at the pharmacy, the pharmacist doesn't bring the whole shelf down to the counter; they open just the drawer that holds it and take out the box. In a mini-load system the machine likewise picks only the requested box from the many on the racks and brings it to the operator.</p>
 </aside>
 
 ## How it works

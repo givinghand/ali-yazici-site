@@ -10,7 +10,7 @@ tags: [rack-installation, delivery, missing-parts, automated-warehouse, erection
 
 The truck looks 8 parts short, but the effect cannot be worked out until we know which modules they belong to.
 
-“8 parts are missing” does not tell the foreman which grid line to go to. They need a list that shows what is complete, module by module. The delivery list below is illustrative; no codes or quantities come from a real project. Think of flat-pack furniture with a screw missing. The number of screws in the bag matters less than which door you cannot hang.
+“8 parts are missing” does not tell the foreman which grid line to go to. They need a list that shows what is complete, module by module. The delivery list below is illustrative; no codes or quantities come from a real project.
 
 <aside class="anlati" aria-label="Short example">
 <p>Assembling a new wardrobe, one hinge is missing: the other hundred parts may be there, but the door will not hang. A cheap missing connector can likewise block acceptance of a whole rack bay.</p>
@@ -24,7 +24,7 @@ Not every open part was left off the truck:
 - **Damaged:** arrived but cannot be fitted. Photograph it; an authorised person decides whether it can be repaired.
 - **Wrongly coded:** arrived but belongs to another module or revision. The right one is often in a different bundle.
 
-Each has a different owner and a different waiting time. If all of them go in the “missing” column, you end up waiting for new fabrication of 2 parts that are only mislabelled. A parcel that never left, one that arrived broken and one left with the neighbour all mean “I don’t have it”, but you call a different person for each.
+Each has a different owner and a different waiting time. If all of them go in the “missing” column, you end up waiting for new fabrication of 2 parts that are only mislabelled.
 
 ## Delivery list and count
 
@@ -60,7 +60,7 @@ It looks possible to give 3 of the 37 plates in M-10 to M-08. M-08 would be comp
 3. Will the new batch be on site before M-10 is due?
 4. Has the move been logged with a date and the name of the person who approved it?
 
-If the answer to any of the 4 is no, leave the parts where they are. An unrecorded move comes back 2 weeks later as 6 missing plates in M-10 that nobody can explain. It is a blanket that is too short: pull it over your shoulders and your feet stick out.
+If the answer to any of the 4 is no, leave the parts where they are. An unrecorded move comes back 2 weeks later as 6 missing plates in M-10 that nobody can explain.
 
 ## Can erection continue?
 

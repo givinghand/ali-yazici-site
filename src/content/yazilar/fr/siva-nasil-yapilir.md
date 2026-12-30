@@ -10,12 +10,12 @@ tags: ["siva"]
 L'enduit est comme une veste posée sur le mur : il masque les défauts, protège la surface et la prépare à la peinture. Mais pour que la veste tombe bien, tout dépend de la préparation en dessous. Je décris ci-dessous le travail dans l'ordre du chantier, de la préparation du support à la cure. Avec un mortier ou un enduit prêt à l'emploi, respectez les valeurs indiquées sur le sac et la fiche technique pour l'eau de gâchage, l'épaisseur des couches et les temps d'attente.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Avant de peindre, vous retirez un vieux clou ; percer une prise après la peinture abîme de nouveau le mur. Pour l’enduit aussi, gaines et boîtiers doivent être fixés avant.</p>
+<p>On n’a pas envie d’entailler un pantalon neuf sur mesure pour y ajouter une poche. Enduire avant que tuyaux et boîtiers soient en place mène au même résultat : la surface neuve est cassée puis rebouchée.</p>
 </aside>
 
 ## Avant de commencer
 
-On ne commence pas l'enduit tant que les travaux qui seront recouverts ne sont pas terminés. Les gaines et boîtiers électriques, la plomberie et les emplacements des dormants de portes et fenêtres doivent être achevés. L'essai de pression des canalisations doit aussi être fait avant l'enduit. Sinon, la surface neuve sera cassée puis rebouchée ; c'est comme découper un pantalon tout juste cousu pour y ajouter une poche.
+On ne commence pas l'enduit tant que les travaux qui seront recouverts ne sont pas terminés. Les gaines et boîtiers électriques, la plomberie et les emplacements des dormants de portes et fenêtres doivent être achevés. L'essai de pression des canalisations doit aussi être fait avant l'enduit. Sinon, la surface neuve sera cassée puis rebouchée.
 
 Vérifiez aussi la météo. Pour la plupart des enduits prêts à l'emploi, la température minimale d'application indiquée est de +5 °C. Enduire une façade par risque de gel, en plein soleil ou par vent fort augmente le risque de fissuration et de décollement. Il faut également laisser à la maçonnerie le temps de se tasser et de sécher.
 
@@ -35,15 +35,11 @@ Les supports absorbants comme la brique sont humidifiés avant l'application, sa
 
 Le repère de dressage est une bande guide en mortier réalisée à l'avance pour obtenir un mur bien plan. On contrôle d'abord le mur au cordeau, au fil à plomb ou au laser pour trouver le point le plus saillant. L'épaisseur de l'enduit est fixée d'après ce point.
 
-<aside class="anlati" aria-label="Bref exemple">
-<p>Le train roule sur des rails ; la règle glisse de même entre deux repères d’enduit, et le plan du mur se forme.</p>
-</aside>
-
 On pose de petits plots de mortier ou de plâtre (cueillies ponctuelles) dans les angles hauts et bas du mur et on les amène dans le même plan. Un cordeau tendu entre eux permet de placer les plots intermédiaires. On relie ensuite les plots du bas et du haut par des bandes verticales. L'écartement entre repères reste inférieur à la longueur de la règle, afin qu'elle s'appuie aisément sur deux bandes à la fois. Des profilés métalliques prêts à poser remplissent le même rôle.
 
 ## Application et dressage à la règle
 
-Quand les repères ont assez durci pour supporter la règle, on jette le mortier entre eux à la truelle ou on le projette à la machine. On remplit jusqu'à dépasser légèrement les repères. La règle, pressée sur deux repères, est tirée de bas en haut avec un léger mouvement de va-et-vient latéral. Le geste rappelle celui d'araser au couteau la farine d'un récipient.
+Quand les repères ont assez durci pour supporter la règle, on jette le mortier entre eux à la truelle ou on le projette à la machine. On remplit jusqu'à dépasser légèrement les repères. La règle, pressée sur deux repères, est tirée de bas en haut avec un léger mouvement de va-et-vient latéral.
 
 On récupère le mortier accumulé sur la règle, on recharge les manques et on tire une nouvelle fois. Si une forte épaisseur est nécessaire, on procède par couches au lieu de tout charger d'un coup ; si l'on recharge avant que la couche inférieure n'ait assez tiré, l'enduit s'affaisse. Un mortier qui a commencé sa prise (durcissement) ne se réutilise pas en ajoutant de l'eau. Ne gâchez donc que ce que vous pouvez mettre en œuvre à temps.
 

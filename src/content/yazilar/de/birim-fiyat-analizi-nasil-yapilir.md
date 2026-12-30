@@ -32,7 +32,11 @@ Wie wirkt sich die Tagesleistung einer Kolonne auf den Preis aus? Materialmengen
 
 ## Verschnitt und Verluste
 
-Verschnitt hat bei jeder Position eine andere Ursache: Pumpen- und Schalungsverluste beim Transportbeton, Reststücke und Übergreifungen bei der Bewehrung, Schnitt und Bruch bei Fliesen. Schreiben Sie statt eines pauschalen Prozentsatzes für jede Position einen Wert mit Grund. Beim Kartoffelschälen geht die Schale verloren, beim Hemdennähen der Stoffrand. Beides ist Verschnitt, nur eben nicht mit demselben Prozentsatz.
+Verschnitt hat bei jeder Position eine andere Ursache: Pumpen- und Schalungsverluste beim Transportbeton, Reststücke und Übergreifungen bei der Bewehrung, Schnitt und Bruch bei Fliesen. Schreiben Sie statt eines pauschalen Prozentsatzes für jede Position einen Wert mit Grund.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Beim Kartoffelschälen bleiben Schalen übrig, beim Hemdennähen Stoffreste; beides ist Verschnitt, aber der Anteil ist nicht gleich. Auch bei Bewehrungsstahl, Fliesen und Schalung muss der Verschnitt für jede Position einzeln angesetzt werden.</p>
+</aside>
 
 ## Gemeinkosten und Gewinn
 

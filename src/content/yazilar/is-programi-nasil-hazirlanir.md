@@ -6,6 +6,7 @@ answer: "İş programı hazırlamak için önce kapsamı belirleyip işi parçal
 date: 2026-12-29
 tags: ["planlama"]
 ---
+
 İş programı, hangi işin ne zaman, hangi sırayla ve hangi kaynakla yapılacağını gösteren plandır. İngilizcede construction programme of works ya da work program olarak geçer. Aşağıda programı sıfırdan kurmanın ve sahada güncel tutmanın yolunu bulacaksınız.
 
 <aside class="anlati" aria-label="Kısa örnek">
@@ -16,7 +17,7 @@ tags: ["planlama"]
 
 Takvime tarih yazmadan önce işin sınırlarını netleştirin. Sözleşme, projeler, mahal listesi, teknik şartname ve metraj masanızda olmalı. İşe başlama ve teslim tarihleri, ara teslimler, gecikme cezası ve programın hangi formatta sunulacağı çoğunlukla sözleşmede yazar.
 
-Sahayı da gezin. Giriş yolu, depolama alanı, vinç yeri, komşu yapılar ve altyapı hatları sıralamayı doğrudan etkiler. Dar bir parselde demiri indirecek yer yoksa teslimatları parça parça planlamanız gerekir. Küçük bir mutfakta çalışmak gibidir: tezgâh doluysa yeni malzemeyi koyacak yer kalmaz.
+Sahayı da gezin. Giriş yolu, depolama alanı, vinç yeri, komşu yapılar ve altyapı hatları sıralamayı doğrudan etkiler. Dar bir parselde demiri indirecek yer yoksa teslimatları parça parça planlamanız gerekir.
 
 - Sözleşme ve teslim tarihleri
 - Güncel onaylı projeler
@@ -31,17 +32,13 @@ Sahayı da gezin. Giriş yolu, depolama alanı, vinç yeri, komşu yapılar ve a
 
 Faaliyet, sahada başladığı ve bittiği gözle görülebilen iş olmalı. Kaba yapı çok geniştir; 2. kat döşeme kalıbı, demiri ve betonu ise takip edilebilir. Her çiviyi ayrı satır yapmak da programı okunmaz hâle getirir.
 
-<aside class="anlati" aria-label="Kısa örnek">
-<p>Haritada evinizin sokağını görmek için yaklaşırsınız; bütün şehri görmek için uzaklaşırsınız. İş programındaki faaliyetler de takip edilecek kadar ayrıntılı olmalı.</p>
-</aside>
-
 ## Süreleri hesaplamak
 
 Süreyi tahminle değil, metrajdan yola çıkarak bulun. Temel hesap şudur: süre eşittir toplam miktar bölü günlük üretim. Günlük üretim, bir ekibin verimi ile ekip sayısının çarpımıdır.
 
 Örnek olarak 600 m² duvar olsun. Bir ekibin günde 20 m² ördüğünü varsayalım; 2 ekiple günlük üretim 40 m², süre 15 iş günü olur. Buradaki verim yalnız örnektir. Kendi ekiplerinizin geçmiş işlerdeki verimini, taşeronun taahhüdünü ve sahanın zorluğunu esas alın.
 
-Hesaba bekleme sürelerini de katın: betonun dayanım kazanması, sıva ve şapın kuruması, onay ve test süreleri gibi. Fırından yeni çıkan keki hemen kesmemek gibi, bu süreleri sıkıştırmak sonradan hasar olarak döner.
+Hesaba bekleme sürelerini de katın: betonun dayanım kazanması, sıva ve şapın kuruması, onay ve test süreleri gibi. Bu süreleri sıkıştırmak sonradan hasar olarak geri döner.
 
 ## Sıralama ve bağlantılar
 
@@ -53,13 +50,13 @@ Bazı işler üst üste yürüyebilir. Alt katlarda duvar örülürken üst katl
 
 Kritik yol, projenin bitiş tarihini belirleyen en uzun bağlantılı faaliyet zinciridir. Bu hesabın adı CPM, açılımı Critical Path Method, yani kritik yol yöntemidir. Zincirdeki bir iş 3 gün kayarsa ve telafi edilmezse teslim de 3 gün kayar. Kritik olmayan işlerde ise bir miktar bolluk, yani oynama payı bulunur.
 
-Program çoğunlukla Gantt şemasıyla, yani zaman çizgisi üzerindeki çubuklarla gösterilir. Çubuklar güzel görünse de ekip yetmiyorsa plan yürümez. Aynı haftaya yığılan kalıpçı, vinç ya da pompa ihtiyacını kontrol edin. Tek şeritli yola aynı anda 3 kamyon sokmaya çalışmak gibi, kâğıtta sığan iş sahada tıkanabilir.
+Program çoğunlukla Gantt şemasıyla, yani zaman çizgisi üzerindeki çubuklarla gösterilir. Çubuklar güzel görünse de ekip yetmiyorsa plan yürümez. Aynı haftaya yığılan kalıpçı, vinç ya da pompa ihtiyacını kontrol edin.
 
 Malzeme için geriye doğru sayın. Asansör veya cephe elemanı gibi kalemlerde sipariş, onay, imalat ve nakliye sürelerini programa ayrı faaliyetler olarak yazın.
 
 ## Takip ve revizyon
 
-Onaylanan ilk programı referans program olarak saklayın ve üzerine yazmayın. Belirli aralıklarla, örneğin haftada bir, gerçek başlangıç ve bitiş tarihlerini, tamamlanma miktarlarını ve kalan süreleri işleyin. Navigasyon gibi, önce nerede olduğunuzu bilmeden varış saatini düzeltemezsiniz.
+Onaylanan ilk programı referans program olarak saklayın ve üzerine yazmayın. Belirli aralıklarla, örneğin haftada bir, gerçek başlangıç ve bitiş tarihlerini, tamamlanma miktarlarını ve kalan süreleri işleyin.
 
 Revize iş programı; ek iş, proje değişikliği, süre uzatımı ya da telafi edilemeyen gecikme olduğunda hazırlanır. Yalnız bitiş tarihini ileri atmak revizyon değildir. Kalan işlerin süreleri, bağlantıları ve kaynakları yeniden kurulmalı, değişikliğin nedeni yazılmalıdır. Onay yolu ve süresi için sözleşmenize bakın.
 

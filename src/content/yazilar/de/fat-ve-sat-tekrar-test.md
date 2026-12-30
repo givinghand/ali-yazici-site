@@ -10,10 +10,10 @@ tags: [AS/RS, FAT, SAT, Abnahmeprüfung, automatisches Lager, Regalbediengerät,
 
 Eine Konturenkontrolle hat im Werk bestanden. Dann wurde vor Ort der Zuförderer ausgetauscht. Welcher Teil der Prüfung gilt noch?
 
-Nicht alles, aber auch nicht nichts. Gehen Sie Zeile für Zeile vor: Was wurde im Werk geprüft, was hat sich vor Ort geändert? Geräte, Softwarestände und Maße unten sind ein Beispiel. Sie haben das Auto beim Händler Probe gefahren und danach die Reifen gewechselt. Den Motor müssen Sie nicht neu testen, die Bremse schon.
+Nicht alles, aber auch nicht nichts. Gehen Sie Zeile für Zeile vor: Was wurde im Werk geprüft, was hat sich vor Ort geändert? Geräte, Softwarestände und Maße unten sind ein Beispiel.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Die Kaffeemaschine, die im Laden lief, passt zu Hause vielleicht nicht an die Steckdose. Auch im Werk abgenommene Lagertechnik arbeitet auf der Baustelle erstmals mit Software, Sensoren und Fördertechnik zusammen.</p>
+<p>Wenn Sie ein Auto beim Händler Probe gefahren haben und später die Reifen wechseln, müssen Sie den Motor nicht erneut testen, sollten aber die Bremse prüfen. Auch bei der Abnahme vor Ort wiederholen Sie die Tests, die mit dem Geänderten zusammenhängen.</p>
 </aside>
 
 ## Was FAT und SAT messen
@@ -37,7 +37,7 @@ Fragen Sie vor Ort zu jedem im Werk geschlossenen Punkt:
 3. **Gleiche Last?** Stimmen Palettentyp, Ladehöhe und Gewicht mit der Werksprüfung überein?
 4. **Gleiche Schnittstelle?** Hat sich das Gerät davor oder dahinter, die Höhe, die Geschwindigkeit oder die Signalliste geändert?
 
-Lauten alle 4 Antworten „gleich“, bleibt der Punkt geschlossen. Lautet eine „geändert“, schreiben Sie auf, welche Messung davon betroffen ist. Ändert sich eine Zutat, erfinden Sie nicht das ganze Rezept neu. Sie probieren dort, wo sie hineinkam.
+Lauten alle 4 Antworten „gleich“, bleibt der Punkt geschlossen. Lautet eine „geändert“, schreiben Sie auf, welche Messung davon betroffen ist.
 
 ## Beispiel: Konturenkontrolle
 

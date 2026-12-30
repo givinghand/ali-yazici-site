@@ -12,13 +12,9 @@ If 80 m³ of concrete had been measured by the end of last month and 110 m³ by 
 
 The Turkish word is **hakediş**. Depending on the stage, hakediş can refer to an application for payment, a valuation or the amount certified. We follow the logic of this concrete item first, then a 3-month table for a blockwork item.
 
-<aside class="anlati" aria-label="Short example">
-<p>Paying for three crates of tomatoes, you count them with the seller; if one is already paid for, you take it off the bill.</p>
-</aside>
-
 ## Why progress payments exist
 
-A building takes months, sometimes years. If the contractor were paid only at the end, they would have to finance labour, materials and plant for the whole period. So the work is **measured in parts and paid in parts**, usually monthly: the work done to date is measured and paid for. That payment document is the hakediş. You pay the barber after each haircut, not once the whole year is over. A progress payment works the same way, except both sides count the hairs first.
+A building takes months, sometimes years. If the contractor were paid only at the end, they would have to finance labour, materials and plant for the whole period. So the work is **measured in parts and paid in parts**, usually monthly: the work done to date is measured and paid for. That payment document is the hakediş.
 
 ## Who prepares and approves?
 
@@ -34,7 +30,11 @@ Turkish uses one word for the application, the certificate and the payment; [hak
 
 Each period, the total quantity done since the start is measured and multiplied by the unit rate. The total of earlier periods is subtracted from this cumulative value; the remainder is this period's payment.
 
-This way work valued in earlier months is not added twice, and an old measurement error closes once the total is corrected. An electricity meter does the same: nobody asks what you used this month, they subtract the last reading from the new one. If last month was misread, this month puts it right.
+This way work valued in earlier months is not added twice, and an old measurement error closes once the total is corrected.
+
+<aside class="anlati" aria-label="Short example">
+<p>The meter reader doesn't ask you how much electricity you used this month; they subtract the previous reading from the latest one. In a progress payment too, the previous certificates are deducted from the total work done to date, and what remains is this period's amount.</p>
+</aside>
 
 ## A simple example
 
@@ -99,7 +99,9 @@ The contract type decides how payments are measured:
 - **Unit rate contract:** each item has a rate (m² of wall, m³ of concrete); you are paid for what you build. The example above is this type.
 - **Lump sum (turnkey) contract:** the total price is fixed; payments follow **percentages** in the programme, such as "frame 40% complete".
 
-A unit price contract is a taxi with the meter running: you pay for the distance you travel. A lump sum is an airport transfer at a fixed fare; if there is traffic, it is the driver who worries.
+<aside class="anlati" aria-label="Short example">
+<p>In a taxi with the meter running you pay for the distance you travel, but with an airport transfer agreed at a fixed price the fare stays the same even if the route gets longer. A unit price contract is like the first, and a lump sum is like the second.</p>
+</aside>
 
 What if work outside the contract comes up? Then a new rate is needed; see [variations and new unit rates](/en/posts/variations-and-new-unit-rates).
 

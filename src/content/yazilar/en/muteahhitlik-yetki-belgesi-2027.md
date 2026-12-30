@@ -6,6 +6,7 @@ answer: "Under the amendment of 19 December 2026, from 1 January 2027 the turnov
 date: 2026-12-30T19:20:00+03:00
 tags: ["müteahhitlik", "gündem", "temel-bilgi"]
 ---
+
 The rules for building contractor licences changed with the Official Gazette of 19 December 2026 (no. 33465). The new provisions start on 1 January 2027.
 
 ## Turnover ratios
@@ -22,6 +23,10 @@ The ratio applies to the minimum work experience amount required for the group. 
 ## Worked example
 
 Take a group whose required experience amount equals EUR 1,000,000. The turnover threshold falls from EUR 150,000 to EUR 120,000 for A, B, B1, and from EUR 150,000 to EUR 100,000 for C, C1, D. This only illustrates the ratios; the actual amounts are set in lira from the building threshold value announced each year.
+
+<aside class="anlati" aria-label="Short example">
+<p>Your driving licence class decides which vehicles you may drive; you can't drive a truck on a car licence. The grade on a contractor's authorisation certificate likewise decides how large a job you may take on.</p>
+</aside>
 
 ## Other changes
 

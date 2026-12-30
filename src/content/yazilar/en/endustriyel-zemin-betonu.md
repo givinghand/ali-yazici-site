@@ -10,7 +10,7 @@ tags: [ground-slab, industrial-floor, warehouse, joints, surface-hardener]
 The hardest-working machine in a warehouse is not the forklift but the floor. It takes hundreds of passes a day, and when it fails everything on it stops. Yet on most jobs it is the last item in the budget to be discussed.
 
 <aside class="anlati" aria-label="Short example">
-<p>If one chair leg lands in the gap between two paving stones, you wobble the moment you sit. That is why it is checked beforehand whether a rack upright falls on a floor joint.</p>
+<p>If one leg of your chair on the pavement lands in the gap between two slabs, it wobbles as soon as you sit down. A warehouse rack leg mustn't sit on a floor joint either, and this is checked while the rack layout is drawn.</p>
 </aside>
 
 ## Layers
@@ -23,7 +23,7 @@ The hardest-working machine in a warehouse is not the forklift but the floor. It
 4. **Concrete:** Thickness and class from the design, mostly C25–C35.
 5. **Surface:** Hardener and power trowelling.
 
-Concrete is the mattress and the soil is the springs. On a bed with broken springs a dip remains, however thick a mattress you put on it.
+If the bed under the concrete is loose, making the slab thicker won't stop it settling.
 
 ## How many cm?
 
@@ -63,7 +63,7 @@ Example: a 2,000 m² warehouse at 5 kg/m² needs 10 tonnes, or 400 bags of 25 kg
 
 ## Flatness
 
-The gap under a straightedge is enough for a car park. It is not enough for a warehouse with narrow aisles and high racks: 10 metres up, the fork feels a 3 mm difference in the floor as a sway of several centimetres. A small movement of an angler’s wrist grows at the tip of the rod.
+The gap under a straightedge is enough for a car park. It is not enough for a warehouse with narrow aisles and high racks: 10 metres up, the fork feels a 3 mm difference in the floor as a sway of several centimetres.
 
 So the flatness class is written into the contract and measured in the days after the pour. The value asked by the rack and truck suppliers must go into the floor specification. Floor tolerances in automated warehouses are a subject of their own; the general picture is in [what is AS/RS](/en/posts/what-is-asrs-automated-warehouse).
 

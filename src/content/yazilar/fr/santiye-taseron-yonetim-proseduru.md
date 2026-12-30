@@ -72,7 +72,11 @@ Cette procédure est née des 3 cas suivants. Dans les 3, il n’existait **aucu
 
 ## 4. Choix
 
-Prenez l’offre qui peut **finir** le travail, pas la moins chère. La solidité financière d’un sous-traitant est sa capacité à payer ses ouvriers, et elle se mesure au choix. Un sous-traitant qui ne peut payer ses ouvriers qu’avec votre prochaine situation est parti avec le voyant d’essence allumé ; s’il tombe en panne, vous êtes sur le siège passager.
+Prenez l’offre qui peut **finir** le travail, pas la moins chère. La solidité financière d’un sous-traitant est sa capacité à payer ses ouvriers, et elle se mesure au choix.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Partir pour un long trajet le réservoir presque vide, c’est tomber en panne en route. Un sous-traitant qui ne peut payer ses ouvriers qu’avec votre acompte est dans la même situation, et quand il cale, vos travaux s’arrêtent aussi.</p>
+</aside>
 
 | Contrôle | Pièce / méthode | Signal d’alerte |
 |---|---|---|
@@ -171,7 +175,11 @@ Les motifs se listent un à un : arrêt malgré notification, effectif durablem
 
 ## 6. Mobilisation
 
-Avant l’entrée du sous-traitant, une réunion de lancement se tient ; son compte rendu fait partie du contrat. C’est comme photographier les rayures du mur le jour où l’on entre dans un logement loué.
+Avant l’entrée du sous-traitant, une réunion de lancement se tient ; son compte rendu fait partie du contrat.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>En entrant dans un logement loué, vous photographiez les rayures des murs pour qu’on ne vous les impute pas au départ. La réunion de démarrage et son compte rendu, avant l’arrivée du sous-traitant, jouent le même rôle.</p>
+</aside>
 
 1. On lit la matrice et le représentant du sous-traitant signe chaque ligne.
 2. On réunit liste du personnel, inscriptions sociales, formation HSE et santé ; les cartes d’accès s’impriment seulement d’après cette liste.
@@ -224,7 +232,11 @@ Contrôlez les relevés de salaire et de cotisations à chaque revue mensuelle, 
 
 ## 8. Alerte précoce
 
-Les signes ci-dessous se notent à la revue hebdomadaire ; avec 2 rouges ou plus, le sous-traitant est reçu au niveau de la direction de projet. Une voiture allume un voyant avant de casser le moteur. Chez un sous-traitant, le voyant, ce sont souvent les 2 ou 3 personnes qui manquent à l’appel du matin.
+Les signes ci-dessous se notent à la revue hebdomadaire ; avec 2 rouges ou plus, le sous-traitant est reçu au niveau de la direction de projet.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>En voiture, un voyant s’allume généralement avant la panne moteur. Chez un sous-traitant, le premier signal est souvent 2 ou 3 ouvriers manquants au comptage du matin ; mieux vaut demander pourquoi le jour même que des semaines après.</p>
+</aside>
 
 | Signe | Vert | Orange | Rouge |
 |---|---|---|---|

@@ -72,7 +72,11 @@ The 3 cases below are where this procedure comes from. In all 3, there was **no 
 
 ## 4. Selection
 
-Pick the bid that can **finish** the job, not the cheapest one. A subcontractor's financial strength is its capacity to pay its workers, and that capacity is measured at selection. A subcontractor who can only pay wages out of your next payment has set off with the fuel light on; if they get stranded, you are in the passenger seat.
+Pick the bid that can **finish** the job, not the cheapest one. A subcontractor's financial strength is its capacity to pay its workers, and that capacity is measured at selection.
+
+<aside class="anlati" aria-label="Short example">
+<p>If you set off on a long journey with the tank nearly empty, you will be stranded on the way. A subcontractor who can pay their workers only with your progress payment is in the same position, and when they stall, your work stops too.</p>
+</aside>
 
 | Check | Document / method | Red flag |
 |---|---|---|
@@ -171,7 +175,11 @@ Grounds for termination are listed one by one: stopping work despite notice, sta
 
 ## 6. Mobilisation
 
-Before the subcontractor enters site, a kick-off meeting is held; its minutes form part of the contract. It does the same job as photographing the scratches on the wall the day you move into a rented flat.
+Before the subcontractor enters site, a kick-off meeting is held; its minutes form part of the contract.
+
+<aside class="anlati" aria-label="Short example">
+<p>When you take over a rented home you photograph the scratches on the walls so they aren't charged to you when you leave. The kick-off meeting and its minutes, before the subcontractor comes on site, do the same job.</p>
+</aside>
 
 1. The scope matrix is read and every row is signed by the subcontractor's representative.
 2. The worker list, social security registrations, HSE training and health records are collected; access cards are printed only from this list.
@@ -224,7 +232,11 @@ Check workers' wage and social security records in every monthly payment review,
 
 ## 8. Early warning
 
-The indicators below are scored in the weekly review; a subcontractor with 2 or more red indicators gets a meeting at project manager level. A car lights up the dashboard before it cooks the engine. With a subcontractor, the light is usually the 2 or 3 people missing from the morning headcount.
+The indicators below are scored in the weekly review; a subcontractor with 2 or more red indicators gets a meeting at project manager level.
+
+<aside class="anlati" aria-label="Short example">
+<p>A warning light usually comes on in a car before the engine fails. With a subcontractor the first warning is often 2–3 workers missing at the morning headcount; asking why that day is better than asking weeks later.</p>
+</aside>
 
 | Indicator | Green | Amber | Red |
 |---|---|---|---|

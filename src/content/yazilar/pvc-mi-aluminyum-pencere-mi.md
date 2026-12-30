@@ -10,9 +10,8 @@ tags: [pencere, pvc, alüminyum, cam, montaj]
 
 Pencereciye “en iyisi hangisi” diye sorarsanız, sattığını söyler. Doğru soru şudur: açıklık kaç metre, cephe hangi yöne bakıyor, kenarını kim, neyle kapatacak?
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>İki yağmurluk aynı renk olsun; birinin dikişleri su geçiriyor, diğerinin fermuarı kapanmıyor. Kumaşın adını öğrenmek hangisinin kuru tutacağını söylemez.</p>
+<p>Yağmurluğun kumaşı ne kadar iyi olursa olsun dikişi su alıyorsa ıslanırsınız. Pencerede de profilin PVC ya da alüminyum olması kadar contaları, camı ve montajı önemlidir.</p>
 </aside>
 
 ## PVC ve alüminyum farkı

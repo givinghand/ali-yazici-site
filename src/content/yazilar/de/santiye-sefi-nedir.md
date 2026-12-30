@@ -8,12 +8,12 @@ updated: 2026-12-26
 tags: [Bauleitung, Beruf, Nachunternehmer, Terminplanung, Grundlagen]
 ---
 
-An einem Betoniertag prüft der **Bauleiter** (türkisch *şantiye şefi*), ob Zeichnungen, Kolonnen und Prüfungen bereit sind. Die erste Aufgabe jeden Morgen ist zu sehen, welche Arbeit beginnen kann. Wie die Aufgaben verteilt sind, ist je nach Firma verschieden; die gesetzlichen Pflichten stehen getrennt. Ein Dirigent spielt kein Instrument, aber wenn der Geiger zu spät kommt, schauen alle auf ihn. Mit der Bauleitung ist es ähnlich.
+An einem Betoniertag prüft der **Bauleiter** (türkisch *şantiye şefi*), ob Zeichnungen, Kolonnen und Prüfungen bereit sind. Die erste Aufgabe jeden Morgen ist zu sehen, welche Arbeit beginnen kann. Wie die Aufgaben verteilt sind, ist je nach Firma verschieden; die gesetzlichen Pflichten stehen getrennt.
 
 Die Tagesarbeit beschreibe ich an einem Betoniertag; der Plan nach Uhrzeit steht weiter unten unter „Ein Arbeitstag als Beispiel“.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Bei der Hochzeit kocht einer, einer stellt Stühle, einer empfängt Gäste; trotzdem behält jemand alle Zeiten im Blick. So verfolgt die Bauleitung Reihenfolge, Verantwortung und Dokumentation der Kolonnen zusammen.</p>
+<p>Ein Dirigent spielt kein Instrument, doch wenn jemand zu spät einsetzt, schauen alle auf ihn. Auch der Bauleiter macht die Arbeit nicht mit eigenen Händen; er ist dafür verantwortlich, dass die Kolonnen rechtzeitig und in der richtigen Reihenfolge antreten.</p>
 </aside>
 
 ## Der Bauleiter kurz erklärt
@@ -84,7 +84,7 @@ Beispiel von einer Wohnungsbaustelle; Zeiten und Reihenfolge sind je nach Projek
 - **Am Tagesende:** Bautagesbericht schreiben und die kritischen Aufgaben von morgen notieren.
 - **Wöchentlich:** Koordinationsbesprechung, Bauzeitenplan fortschreiben und eine genaue Vorschau auf 2 bis 3 Wochen.
 
-Wer beim Abendbericht schon an morgen denkt, geht am nächsten Tag mit 1:0 auf den Platz.
+Wer beim Abendbericht schon an morgen denkt, kommt früh vorbereitet auf die Baustelle.
 
 ### Plan für einen Betoniertag
 
@@ -119,7 +119,11 @@ Wer beim Abendbericht schon an morgen denkt, geht am nächsten Tag mit 1:0 auf d
 
 ## Berufsweg
 
-Ein typischer Weg: **Ingenieur vor Ort → Block- oder Fachbauleiter → Bauleiter → Projektleiter.** Wer einige Jahre im technischen Büro gearbeitet hat, sieht die Kosten von Entscheidungen vor Ort besser; deshalb lohnt es sich, beide Seiten zu kennen. Ein Restaurantleiter, der nie in der Küche stand, versteht schwer, warum das Essen so viel kostet. Umgekehrt gilt das genauso.
+Ein typischer Weg: **Ingenieur vor Ort → Block- oder Fachbauleiter → Bauleiter → Projektleiter.** Wer einige Jahre im technischen Büro gearbeitet hat, sieht die Kosten von Entscheidungen vor Ort besser; deshalb lohnt es sich, beide Seiten zu kennen.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Wer als Restaurantleiter nie in einer Küche gearbeitet hat, versteht schwer, warum ein Gericht so teuer wird. Ebenso erkennt ein Bauleiter, der einige Jahre im technischen Büro war, die Kosten einer Entscheidung auf der Baustelle besser.</p>
+</aside>
 
 ## Tagesprüfung auf der Baustelle
 

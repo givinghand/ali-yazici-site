@@ -10,10 +10,10 @@ tags: [dirección de obra, informes, documentos, pagos, conceptos básicos]
 
 18 encofradores estaban en el turno de día y 10 en el de tarde. 4 hicieron los dos. El parte muestra **24 encofradores distintos**; para el total de horas hace falta la hora de entrada y salida de cada uno.
 
-Un parte diario debe mostrar quién estaba en obra, qué se terminó y por qué se paró un trabajo. 3 meses después se vuelve a abrir para un pago o una petición de plazo. ¿Recuerda qué comió el martes pasado? Tampoco nadie recuerda cuánta gente había en obra un martes de hace 3 meses.
+Un parte diario debe mostrar quién estaba en obra, qué se terminó y por qué se paró un trabajo. 3 meses después se vuelve a abrir para un pago o una petición de plazo. Nadie recuerda cuántas personas había en la obra un día concreto de hace 3 meses.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Si por la noche anota solo “había tráfico”, al mes no sabrá en qué calle ni cuántos minutos. “La grúa esperó” está igual de incompleto en un parte de obra.</p>
+<p>Si solo anota «había tráfico», un mes después no recordará en qué carretera ni cuántos minutos esperó. Escribir solo «esperamos la grúa» en el parte de obra es igual de incompleto.</p>
 </aside>
 
 ## Por qué importa
@@ -60,7 +60,7 @@ Las 51 personas salen así: encofrado 18 + 10 − 4 = 24, otras cuadrillas 12 + 
 
 Multiplique la espera por el número de personas: lluvia 6 × 1,50 = 9,0, grúa 18 × 0,75 = 13,5 horas-persona. Ese día se esperaron **22,5 horas-persona**. En lugar de «la lluvia afectó al trabajo», escriba la hora, la cuadrilla y cuántos eran. La cuenta cambia si parte de la cuadrilla pasa a otro trabajo: [la grúa esperó 2 horas, ¿y la cuadrilla?](/es/posts/crane-waiting-time-and-crew)
 
-«Terminado» y «aceptado» son 2 etapas. Si el trabajo está hecho pero no inspeccionado, añada «pendiente de inspección». Los vasos pueden estar lavados, pero no se ha terminado hasta que alguien mira uno a contraluz.
+«Terminado» y «aceptado» son 2 etapas. Si el trabajo está hecho pero no inspeccionado, añada «pendiente de inspección».
 
 ## Seguir un retraso
 

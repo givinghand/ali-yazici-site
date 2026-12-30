@@ -11,7 +11,7 @@ tags: [rayonnage, entrepôt, palettier, AS/RS, bases]
 À quelle fréquence faut-il atteindre une palette précise, et laquelle doit sortir en premier ? Supposons que 3 lots d’un produit partagent un couloir : peut-on prendre celui qui part le plus tôt sans déplacer ceux de devant ? Commencez par là, puis comparez le nombre d’emplacements et les mouvements par heure.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Rangez au fond de l’armoire la veste de tous les jours : l’armoire contient beaucoup, mais vous perdez du temps chaque matin. Cacher les produits à forte rotation derrière d’autres palettes gagne de la place et perd de l’accès.</p>
+<p>Si vous rangez au fond de l’armoire la veste que vous portez chaque jour, vous casez beaucoup de choses, mais vous perdez du temps chaque matin à la chercher. En entrepôt aussi, mettre un produit à forte rotation au dernier rang gagne de la place mais ralentit l’accès.</p>
 </aside>
 
 ## D’abord 3 notions
@@ -67,7 +67,11 @@ Les palettes glissent par gravité sur des rouleaux inclinés d’un bout à l�
 
 ## 6. Rayonnage mobile
 
-Les rayonnages sont sur des bases qui roulent sur des rails au sol. Une seule allée est ouverte ; les rayonnages se déplacent pour ouvrir l’allée voulue. C’est le grand frère des armoires à manivelle des archives d’hôpital : tout est serré, et on ouvre l’allée là où on en a besoin.
+Les rayonnages sont sur des bases qui roulent sur des rails au sol. Une seule allée est ouverte ; les rayonnages se déplacent pour ouvrir l’allée voulue.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Les rayonnages à manivelle des archives d’hôpital ou de mairie sont serrés les uns contre les autres ; on tourne la manivelle et l’on n’ouvre que l’allée devant celui qu’il faut. Un rayonnage mobile dessert de la même façon de nombreux rayons avec une seule allée.</p>
+</aside>
 
 - **Avantages :** accès proche du palettier classique avec bien moins d’allées.
 - **Inconvénients :** il faut attendre l’ouverture de l’allée ; faible débit.

@@ -10,13 +10,12 @@ tags: [AS/RS, otomatik-depo, geri-dönüş, yatırım, maliyet]
 
 Klasik depo 13 milyon, otomatik depo 21,5 milyon avroya kurulabiliyorsa karar için aradaki **8,5 milyon avroya** bakarım. Yıllık net tasarruf 1.632.000 avro olduğunda bu fark yaklaşık **5,2 yılda** geri kazanılır.
 
-Aynı tasarrufu otomatik deponun bütün bedeline bölerseniz 13,2 yıl çıkar. 2 sayı 2 ayrı sorunun cevabıdır: biri otomasyon için ödenen farkı, öteki toplam yatırımı ölçer. Teklif ya da sunum okurken önce hangisinin kullanıldığını sorun. Benzinli araba yerine hibrit alırken de böyle düşünürüz: yakıttan kazandığınızı arabanın tamamına değil, ödediğiniz farka bölersiniz.
+Aynı tasarrufu otomatik deponun bütün bedeline bölerseniz 13,2 yıl çıkar. 2 sayı 2 ayrı sorunun cevabıdır: biri otomasyon için ödenen farkı, öteki toplam yatırımı ölçer. Teklif ya da sunum okurken önce hangisinin kullanıldığını sorun.
 
 Buradaki bütün tutarlar yöntemi anlatmak için seçilmiş **örnek değerlerdir**; belirli bir projeye ait değildir.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Yeni bir buzdolabı daha az elektrik harcıyor diye eskisini bugün atmazsınız; fiyatını, tüketimini ve kaç yıl kullanacağınızı birlikte hesaplarsınız. Otomatik depo yatırımı da yalnız satın alma tutarıyla değerlendirilmez.</p>
+<p>Benzinli araba yerine hibrit alacaksanız yakıttan kazandığınız parayı arabanın toplam fiyatıyla değil, hibrit için fazladan ödediğiniz farkla karşılaştırırsınız. Otomasyonda da geri dönüş süresi, klasik depoya göre fazladan yapılan yatırıma bakılarak hesaplanır.</p>
 </aside>
 
 ## Formül

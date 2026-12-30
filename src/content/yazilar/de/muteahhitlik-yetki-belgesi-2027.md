@@ -6,6 +6,7 @@ answer: "Nach der Änderung vom 19. Dezember 2026 gilt ab 1. Januar 2027 eine Um
 date: 2026-12-30T19:20:00+03:00
 tags: ["müteahhitlik", "gündem", "temel-bilgi"]
 ---
+
 Die Regeln für Bauunternehmerlizenzen wurden mit dem Amtsblatt vom 19. Dezember 2026 (Nr. 33465) geändert. Sie gelten ab 1. Januar 2027.
 
 ## Umsatzquoten
@@ -22,6 +23,10 @@ Die Quote bezieht sich auf den für die Gruppe verlangten Mindestbetrag der Beru
 ## Rechenbeispiel
 
 Entspricht der verlangte Erfahrungsbetrag 1.000.000 EUR, sinkt die Umsatzschwelle bei A, B, B1 von 150.000 EUR auf 120.000 EUR und bei C, C1, D von 150.000 EUR auf 100.000 EUR. Das Beispiel zeigt nur die Quoten; die echten Beträge werden in Lira nach dem jährlich bekannt gegebenen Gebäudegrenzwert festgelegt.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Ihre Führerscheinklasse bestimmt, welche Fahrzeuge Sie fahren dürfen; mit dem Pkw-Schein darf man keinen Lkw fahren. Ebenso bestimmt die Gruppe im Unternehmerzulassungsschein, wie groß ein Auftrag sein darf.</p>
+</aside>
 
 ## Weitere Änderungen
 

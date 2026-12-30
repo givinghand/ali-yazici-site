@@ -13,7 +13,7 @@ tags: [oferta, montaje, subcontratista, estructura metálica, comparación de of
 El precio por tonelada es una cifra corta, así que se lee primero. Pero la diferencia suele venir de lo que incluye el precio y no de la cuadrilla. Las 2 ofertas y todos los importes de abajo son ejemplos.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Dos empresas de mudanza parecen llevar las mismas cajas; una incluye escaleras y embalaje, la otra pide extra en la puerta.</p>
+<p>Una empresa de mudanzas incluye embalar y bajar por la escalera, otra lo cobra aparte en la puerta; la que parece barata puede salir más cara. En una oferta de montaje mire primero qué está incluido.</p>
 </aside>
 
 ## 2 ofertas a primera vista
@@ -53,7 +53,7 @@ El tonelaje también forma parte del alcance. El pago puede basarse en 3 pesos:
 - **Según la lista de fabricación:** con placas de unión, tornillos y un aumento por soldadura,
 - **Según báscula:** pesado con pintura, recubrimiento y embalaje.
 
-Supongamos que la báscula da un 3 % más que el peso calculado de la misma estructura. Si la oferta A se paga por báscula, pasa a 1.000 × 1,03 × 224 = 230.720 €, es decir 6.720 € más. Su total con igual alcance sube a 238.720 € y ahora A es 4.720 € **más cara**. Una sola definición ha invertido el orden por segunda vez. En la carnicería se pregunta si el peso es con hueso o sin hueso. Con el acero la pregunta es la misma.
+Supongamos que la báscula da un 3 % más que el peso calculado de la misma estructura. Si la oferta A se paga por báscula, pasa a 1.000 × 1,03 × 224 = 230.720 €, es decir 6.720 € más. Su total con igual alcance sube a 238.720 € y ahora A es 4.720 € **más cara**. Una sola definición ha invertido el orden por segunda vez.
 
 Por eso, al pedir ofertas, indique la definición de tonelada además del tonelaje.
 
@@ -67,7 +67,7 @@ Algunas condiciones no entran en el total, pero cambian la oferta:
 | Montaje por día | 14 t | 11 t | La grúa y la cuadrilla detrás de la cifra |
 | Duración del montaje | 72 días laborables | 91 días laborables | Fecha final y fechas intermedias |
 
-A monta 1.000 toneladas en 72 días laborables, B en 91. Con 6 días por semana, las 12 semanas de grúa de la tabla alcanzan para A, pero no para B. Con una grúa a 1.750 € por semana, 19 días laborables más suman unos 5.500 €. El mecánico con la hora barata que tarda 2 días sale más caro que el caro que acaba antes de comer.
+A monta 1.000 toneladas en 72 días laborables, B en 91. Con 6 días por semana, las 12 semanas de grúa de la tabla alcanzan para A, pero no para B. Con una grúa a 1.750 € por semana, 19 días laborables más suman unos 5.500 €.
 
 ## Fijar la fecha de los precios
 

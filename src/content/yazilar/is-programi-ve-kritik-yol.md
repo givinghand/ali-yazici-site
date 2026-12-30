@@ -8,13 +8,12 @@ updated: 2026-12-29
 tags: [iş-programı, kritik-yol, CPM, Primavera, planlama]
 ---
 
-Bir katın kaba işini 6 faaliyete böldüğümüz örnekte kat 15 günde tamamlanıyor. Tesisat kılıflarının 4 gün bolluğu var; yani bu iş, bitiş tarihini etkilemeden 4 gün kayabilir. Diğer koşullar aynı kalırsa bu işteki 2 günlük gecikme teslim tarihini değiştirmiyor. Aynı gecikmeyi kritik bir işe uygulayalım: kalıp 2 gün gecikirse kat 17. günde biter. Sabah işe çıkarken de aynı hesabı yaparsınız: çay 5 dakika geç demlenirse yolda içersiniz, ama servisi 5 dakika kaçırırsanız gün kayar.
+Bir katın kaba işini 6 faaliyete böldüğümüz örnekte kat 15 günde tamamlanıyor. Tesisat kılıflarının 4 gün bolluğu var; yani bu iş, bitiş tarihini etkilemeden 4 gün kayabilir. Diğer koşullar aynı kalırsa bu işteki 2 günlük gecikme teslim tarihini değiştirmiyor. Aynı gecikmeyi kritik bir işe uygulayalım: kalıp 2 gün gecikirse kat 17. günde biter.
 
 İş programı, bağımlılıklar ve takvimler doğru girildiğinde [gecikmenin etkisini gösterir](https://www.gao.gov/assets/d1689G.pdf). İlerleme bilgisiyle güncellenmeyen bir Gantt şemasından bu cevap okunamaz.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Yola çıkmadan önce arabanın anahtarını bulmanız gerekir; bagaja ikinci valizi daha hızlı koymak anahtar yoksa sizi erken ulaştırmaz. İş programında da her gecikme bitiş tarihini aynı şekilde etkilemez.</p>
+<p>Sabah çayınız 5 dakika geç demlenirse yolda içersiniz, ama servisi 5 dakikayla kaçırırsanız bütün gününüz kayar. İş programında da bazı gecikmeler teslim tarihini hiç etkilemez, bazıları ise gün gün öteler.</p>
 </aside>
 
 ## 1. İş kırılım yapısı (WBS)
@@ -31,7 +30,7 @@ Süre = miktar ÷ (ekip sayısı × ekip verimi). Metraj ve [birim fiyat analizi
 
 ## 4. Kritik yol
 
-Kritik yol, başlangıçtan bitişe **toplam bolluğu (float) sıfır olan** aktiviteler zinciridir. Tarih kısıtı ve farklı çalışma takvimi yoksa bu zincirdeki bir günlük gecikme bitişi bir gün öteler. Pratikte yalnızca kritik yolu değil, bolluğu birkaç gün olan "kritiğe yakın" aktiviteleri de izlemek gerekir; küçük bir aksama onları kritik yapar. Yemekte pilavı beklersiniz ama salata kimseyi bekletmez. Kritik yol, sofranın kurulmasını belirleyen o pilavdır.
+Kritik yol, başlangıçtan bitişe **toplam bolluğu (float) sıfır olan** aktiviteler zinciridir. Tarih kısıtı ve farklı çalışma takvimi yoksa bu zincirdeki bir günlük gecikme bitişi bir gün öteler. Pratikte yalnızca kritik yolu değil, bolluğu birkaç gün olan "kritiğe yakın" aktiviteleri de izlemek gerekir; küçük bir aksama onları kritik yapar.
 
 ### 6 faaliyetli örnek
 
@@ -71,7 +70,7 @@ Aynı 6 faaliyetle 2 örnek. İlkinde tesisat ekibi 5. güne kadar başka katta,
 
 ## 6. Temel plan ve güncelleme
 
-Onaylanan program **temel plan** (baseline) olarak dondurulur. Sonra her hafta ya da ay, gerçekleşen başlangıç–bitiş tarihleri ve kalan süreler girilir. Temel plan ile güncel programın karşılaştırması, gecikmenin nerede başladığını gösterir ve süre uzatımı talebine eklenir. Kilo vermeye başlarken tartıldığınız günkü rakamı bir kenara yazmazsanız, 2 ay sonra ne kadar verdiğinizi bilemezsiniz.
+Onaylanan program **temel plan** (baseline) olarak dondurulur. Sonra her hafta ya da ay, gerçekleşen başlangıç–bitiş tarihleri ve kalan süreler girilir. Temel plan ile güncel programın karşılaştırması, gecikmenin nerede başladığını gösterir ve süre uzatımı talebine eklenir.
 
 ## Sık yapılan hatalar
 

@@ -27,12 +27,12 @@ Las 8 comprobaciones siguientes sacan a la luz diferencias de medición y alcanc
 Un descuento es un coste de ese mes y no vuelve. La retención es dinero del subcontratista y se devuelve al cumplirse la condición. Muéstrelos en líneas separadas de la certificación.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>El fontanero localiza la fuga y quien levantó el azulejo se va; si no se habló de quién tapa el hueco, queda un agujero en el pasillo.</p>
+<p>Si ante una fuga en el baño no se ha acordado quién quita y quién repone los azulejos, la pared queda abierta aunque se arregle la tubería. Un subcontrato debe indicar en una línea aparte quién hace los trabajos en el límite entre dos cuadrillas.</p>
 </aside>
 
 ## 1. Alcance y límites
 
-Lo que el subcontratista **no** hará debe estar tan claro como lo que hará. ¿Quién pone el andamio, quién transporta y reparte material a las plantas, quién se ocupa de residuos y limpieza? Ponga en líneas propias de la matriz los puntos donde se encuentran 2 subcontratistas (por ejemplo, estructura y acabados). Si contrata una mudanza sin aclarar quién sube la nevera al 4.º piso, pasará la tarde en la acera con la nevera.
+Lo que el subcontratista **no** hará debe estar tan claro como lo que hará. ¿Quién pone el andamio, quién transporta y reparte material a las plantas, quién se ocupa de residuos y limpieza? Ponga en líneas propias de la matriz los puntos donde se encuentran 2 subcontratistas (por ejemplo, estructura y acabados).
 
 Para los 3 recursos compartidos que más discusiones causan, esa matriz puede ir como anexo del contrato. El ejemplo muestra el límite entre un subcontratista de encofrado y el contratista principal:
 
@@ -52,7 +52,7 @@ Con más de una oferta, iguale primero el alcance y compare después los precios
 
 ## 3. Regla de medición
 
-¿Qué regla siguen las cantidades? ¿Los descuentos de huecos, la merma y las unidades (m², m³, toneladas, piezas) son los del contrato principal? Si el contrato principal paga por m³ y al subcontratista se le paga por m² sin regla de conversión, los costes son difíciles de comparar. Escriba el espesor y la tolerancia aceptada en la misma línea. Si compra tela por metros y vende camisas por unidades, sin saber cuánta tela lleva una camisa no sabe si gana o pierde.
+¿Qué regla siguen las cantidades? ¿Los descuentos de huecos, la merma y las unidades (m², m³, toneladas, piezas) son los del contrato principal? Si el contrato principal paga por m³ y al subcontratista se le paga por m² sin regla de conversión, los costes son difíciles de comparar. Escriba el espesor y la tolerancia aceptada en la misma línea.
 
 ## 4. Descuentos y retención
 
@@ -60,7 +60,11 @@ El porcentaje de retención y sus condiciones de devolución, el anticipo y cóm
 
 ## 5. Condiciones de pago
 
-El plazo de pago del subcontratista se mira junto con el plazo de cobro del contrato principal. Pagarle antes de que pague el cliente crea un hueco en el [flujo de caja](/es/posts/cash-flow-and-s-curve). Si la nómina entra el día 15 y el alquiler sale el día 1, el problema no son sus ingresos, son los 14 días de en medio.
+El plazo de pago del subcontratista se mira junto con el plazo de cobro del contrato principal. Pagarle antes de que pague el cliente crea un hueco en el [flujo de caja](/es/posts/cash-flow-and-s-curve).
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si cobra el día 15 y el alquiler se carga el día 1, el problema no son los ingresos sino los días entre ambas fechas. Si paga al subcontratista antes de cobrar del cliente, el dinero intermedio lo pone usted.</p>
+</aside>
 
 ## 6. Cambio de precios
 

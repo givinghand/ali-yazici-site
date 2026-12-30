@@ -17,7 +17,7 @@ El cronograma de obra es el plan que muestra qué trabajo se hará, cuándo, en 
 
 Antes de poner fechas en el calendario, delimite bien el trabajo. Debe tener sobre la mesa el contrato, los planos, el cuadro de acabados por estancia, el pliego de condiciones técnicas y las mediciones. Las fechas de inicio y entrega, las entregas parciales, la penalización por retraso y el formato en que se presentará el cronograma suelen figurar en el contrato.
 
-Recorra también el terreno. El acceso, la zona de acopio, la ubicación de la grúa, los edificios colindantes y las redes de servicios influyen directamente en la secuencia. Si en una parcela estrecha no hay sitio para descargar el acero, habrá que programar entregas parciales. Es como trabajar en una cocina pequeña: con la encimera llena, no queda dónde poner nuevos ingredientes.
+Recorra también el terreno. El acceso, la zona de acopio, la ubicación de la grúa, los edificios colindantes y las redes de servicios influyen directamente en la secuencia. Si en una parcela estrecha no hay sitio para descargar el acero, habrá que programar entregas parciales.
 
 - Contrato y fechas de entrega
 - Planos vigentes y aprobados
@@ -32,17 +32,13 @@ El primer paso es la estructura de desglose del trabajo. Conocida en inglés por
 
 Una actividad debe ser un trabajo cuyo inicio y final puedan verse claramente en obra. La estructura es un concepto demasiado amplio; en cambio, el encofrado, el acero y el hormigonado del forjado de la 2.ª planta sí pueden seguirse. Dedicar una línea a cada clavo también vuelve ilegible el cronograma.
 
-<aside class="anlati" aria-label="Ejemplo breve">
-<p>En un mapa se acerca para ver su calle y se aleja para ver toda la ciudad. Las actividades del programa también deben tener el detalle justo para poder seguirlas.</p>
-</aside>
-
 ## Calcular las duraciones
 
 No calcule la duración a ojo: parta de las mediciones. El cálculo básico es este: la duración es igual a la cantidad total dividida por la producción diaria. La producción diaria es el rendimiento de una cuadrilla multiplicado por el número de cuadrillas.
 
 Tomemos como ejemplo 600 m² de muro de fábrica. Supongamos que una cuadrilla levanta 20 m² al día; con 2 cuadrillas, la producción diaria es de 40 m² y la duración, de 15 días laborables. Este rendimiento es solo un ejemplo. Base sus cálculos en el rendimiento de sus cuadrillas en obras anteriores, en el compromiso del subcontratista y en la dificultad de la obra.
 
-Incluya también los tiempos de espera: el endurecimiento del hormigón, el secado del enlucido y del recrecido, y los plazos de aprobación y ensayos. Igual que no se corta un bizcocho recién sacado del horno, comprimir estos plazos se paga después en forma de daños.
+Incluya también los tiempos de espera: el endurecimiento del hormigón, el secado del enlucido y del recrecido, y los plazos de aprobación y ensayos. Acortar estos plazos vuelve después en forma de daños.
 
 ## Secuencia y dependencias
 
@@ -54,13 +50,13 @@ Algunos trabajos pueden solaparse. Mientras se levantan muros en las plantas baj
 
 La ruta crítica es la cadena más larga de actividades enlazadas y determina la fecha de finalización del proyecto. Este cálculo se llama CPM, Critical Path Method, es decir, método de la ruta crítica. Si una actividad de la cadena se desplaza 3 días y no se recupera, la entrega también se desplaza 3 días. Las actividades no críticas, en cambio, tienen cierta holgura.
 
-El cronograma suele representarse con un diagrama de Gantt, es decir, con barras sobre una línea de tiempo. Por bonitas que se vean las barras, el plan no avanza si faltan cuadrillas. Compruebe las necesidades de encofradores, grúa o bomba que se acumulan en una misma semana. Como intentar meter 3 camiones a la vez en una vía de un solo carril, lo que cabe en el papel puede atascarse en obra.
+El cronograma suele representarse con un diagrama de Gantt, es decir, con barras sobre una línea de tiempo. Por bonitas que se vean las barras, el plan no avanza si faltan cuadrillas. Compruebe las necesidades de encofradores, grúa o bomba que se acumulan en una misma semana.
 
 Con los materiales, cuente hacia atrás. En partidas como el ascensor o los elementos de fachada, incluya en el cronograma los plazos de pedido, aprobación, fabricación y transporte como actividades independientes.
 
 ## Seguimiento y revisión
 
-Guarde el primer cronograma aprobado como línea base y no lo sobrescriba. A intervalos regulares, por ejemplo una vez por semana, registre las fechas reales de inicio y fin, las cantidades ejecutadas y las duraciones restantes. Como con un navegador, no se puede corregir la hora de llegada sin saber primero dónde se está.
+Guarde el primer cronograma aprobado como línea base y no lo sobrescriba. A intervalos regulares, por ejemplo una vez por semana, registre las fechas reales de inicio y fin, las cantidades ejecutadas y las duraciones restantes.
 
 El cronograma revisado se elabora cuando hay trabajos adicionales, cambios de proyecto, ampliación de plazo o un retraso imposible de recuperar. Limitarse a aplazar la fecha final no es una revisión. Hay que rehacer las duraciones, dependencias y recursos de los trabajos pendientes y dejar por escrito el motivo del cambio. Para la vía y el plazo de aprobación, consulte su contrato.
 

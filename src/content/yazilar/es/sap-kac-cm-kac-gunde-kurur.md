@@ -7,10 +7,10 @@ date: 2026-12-28
 tags: [recrecido, cemento, tarima, suelo-radiante, curado]
 ---
 
-«Ya se puede pisar, así que está seco.» La mitad de los suelos hinchados empieza con esa frase. Que el recrecido endurezca es una cosa y que suelte su agua es otra. La ropa también parece seca al tacto y luego huele a humedad en el armario.
+«Ya se puede pisar, así que está seco.» La mitad de los suelos hinchados empieza con esa frase. Que el recrecido endurezca es una cosa y que suelte su agua es otra.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Sabe que las costuras gruesas siguen húmedas aunque la ropa parezca seca. Un recrecido claro por arriba puede seguir demasiado húmedo dentro para el parqué.</p>
+<p>La ropa puede parecer seca al tacto y oler a humedad en el armario porque las costuras gruesas siguen mojadas por dentro. Igualmente, una solera clara por encima puede conservar demasiada humedad para el parqué.</p>
 </aside>
 
 ## ¿Cuántos cm?
@@ -49,7 +49,7 @@ Más cemento no da mejor recrecido, da más retracción y fisuras. La arena debe
 
 ![Reglado del recrecido y aislamiento debajo](/sozluk/es/sap.svg)
 
-En baños y balcones la pendiente del 1–2 % hacia el sumidero se hace en el recrecido. Buscarla en la baldosa es arreglar una mesa coja con el mantel.
+En baños y balcones la pendiente del 1–2 % hacia el sumidero se hace en el recrecido.
 
 ## ¿Cuánto tarda en secar?
 

@@ -12,10 +12,6 @@ tags: [quantity-takeoff, technical-office, estimate, progress-payment]
 
 A quantity error can affect the tender, the purchase order and the next payment application. That is why the checks below are made while the quantities are being taken off.
 
-<aside class="anlati" aria-label="Short example">
-<p>If the tailor holds the tape two centimetres short, it is not just the sleeve that comes out short: too little cloth is bought and the payment is off as well.</p>
-</aside>
-
 ## 1. Item list first
 
 Before the take-off starts, the work items and their descriptions must be clear. If the same work is measured under 2 different items it is counted twice; an item with a vague description is measured either short or over. The item description should state clearly what is included and what is excluded (for example, whether formwork is included in concrete).
@@ -29,7 +25,7 @@ Rules such as opening deductions, lap lengths, waste, and beam–slab intersecti
 In a good take-off sheet every row should be traceable: **drawing no., grid/floor, description, count × dimensions, quantity**. A table that only says "total 1,240 m³" cannot be checked. Subtotals by floor and block can be carried directly into both the work programme and the progress payment.
 
 <aside class="anlati" aria-label="Short example">
-<p>Would you pay a restaurant bill that showed only the total? First you check how many soups and how many kebabs are listed.</p>
+<p>If a restaurant bill showed only the total, you would ask how many soups and kebabs had been entered before paying. A quantity sheet should likewise show which drawing, grid line and dimension each total comes from.</p>
 </aside>
 
 ### A wall with a door opening

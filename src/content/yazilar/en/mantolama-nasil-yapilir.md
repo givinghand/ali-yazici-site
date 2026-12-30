@@ -7,7 +7,7 @@ date: 2026-12-28
 tags: [external-insulation, thermal-insulation, eps, rock-wool, facade]
 ---
 
-External insulation is the coat of a building. A coat with a missing button and an open shoulder leaves you cold however thick it is. On a facade too, corners, window edges and joints decide the result before the thickness of the board does.
+On a facade too, corners, window edges and joints decide the result before the thickness of the board does.
 
 <aside class="anlati" aria-label="Short example">
 <p>Wear your winter coat with the zip open and the thick fabric will not fully protect you. Even with the right insulation thickness, open joints around windows and sills let cold and water through.</p>
@@ -37,7 +37,7 @@ How much heat a wall lets through is measured by its [U-value](/en/glossary/u-va
 | 8 cm | 2.29 | 0.32 |
 | 10 cm | 2.86 | 0.27 |
 
-The first 4 cm cut the loss by more than half; the next centimetres do less. But scaffolding, labour and paint cost the same at any thickness. Buying a board 2 cm too thin while the scaffold is up is like hiring a car for a wedding and filling half the tank.
+The first 4 cm cut the loss by more than half; the next centimetres do less. But scaffolding, labour and paint cost the same at any thickness. If you choose insulation 2 cm thinner while the scaffold is already up, the chance won't easily come again.
 
 ## Step by step
 

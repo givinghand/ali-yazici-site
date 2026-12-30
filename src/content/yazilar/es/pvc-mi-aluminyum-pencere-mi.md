@@ -10,7 +10,7 @@ tags: [ventanas, pvc, aluminio, vidrio, montaje]
 Pregunte a un vendedor de ventanas cuál es la mejor y le dirá la que vende. Las preguntas correctas son: ¿cuántos metros tiene el hueco, hacia dónde mira la fachada y quién va a sellar los bordes y con qué?
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Dos chubasqueros del mismo color: uno cala por las costuras y al otro no le cierra la cremallera. El nombre del tejido no dice cuál le mantendrá seco.</p>
+<p>Por buena que sea la tela de un chubasquero, se mojará si la costura deja pasar el agua. En una ventana, las juntas, el vidrio y el montaje importan tanto como que el perfil sea de PVC o aluminio.</p>
 </aside>
 
 ## PVC frente a aluminio

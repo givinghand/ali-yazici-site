@@ -42,7 +42,7 @@ Until the cladding is finished the racking stands in the open. Wind acts on it d
 
 Since the machine picks from both sides of the aisle, N aisles have 2N rack rows. The 2 edge rows stand alone, each tied to its own line on the wall side. The rows between them form back-to-back pairs, and each pair shares one line. That makes 2 + (N − 1), or **N + 1** lines.
 
-The structural design decides how often a line is braced: at every column, or at every second, third or fifth. The wider the spacing, the fewer the connections and the less the labour. In a line of people, everyone holding hands and every third person holding hands are not the same effort, nor the same strength. That balance comes from the calculation, not from a foreman’s eye.
+The structural design decides how often a line is braced: at every column, or at every second, third or fifth. The wider the spacing, the fewer the connections and the less the labour. That balance comes from the calculation, not from a foreman’s eye.
 
 ## Counting beams and braces
 

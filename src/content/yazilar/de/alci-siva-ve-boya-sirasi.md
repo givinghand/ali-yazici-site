@@ -7,10 +7,8 @@ date: 2026-12-28
 tags: [gipsputz, putz, farbe, aufmaß, innenausbau]
 ---
 
-Die Farbe ist das Make-up der Wand, der Putz ihre Haut. Auf feuchter Haut verläuft das Make-up, und genau das passiert der Farbe auf nassem Gips.
-
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Im neuen Zuhause möchten Sie morgens die Wand streichen und abends ein Bild aufhängen. Die Farbe wirkt trocken, doch die Feuchte darunter zeigt sich erst Tage später als Blasen.</p>
+<p>Die Farbe ist das Make-up der Wand und der Putz ihre Haut. So wie Make-up auf feuchter Haut verläuft, wirft Farbe auf noch nicht trockenem Putz nach ein paar Tagen Blasen; lassen Sie sich also nicht davon täuschen, dass die Wand außen trocken aussieht.</p>
 </aside>
 
 ## Welcher Putz wohin?

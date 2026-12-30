@@ -12,9 +12,8 @@ tags: [şantiye-kurulumu, mobilizasyon, şantiye-yönetimi, yerleşim-planı]
 
 İyi bir yerleşim ilk hafta 1 gün daha düşünmeyi gerektirir, sonraki 12 ay boyunca her gün zaman kazandırır.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Yeni bir dükkânın tabelası asılı, rafları dizili olsun; elektrik açılmamışsa ilk müşteriye satış yapamaz. Şantiyede de konteynerin yerine konması başlangıç için yeterli değildir.</p>
+<p>Yeni açacağınız dükkânda tabela asılı ve raflar dizili olsa bile elektrik bağlanmamışsa ilk müşteriye satış yapamazsınız. Şantiyede de konteyneri yerine koymak işe başlamak için yetmez.</p>
 </aside>
 
 ## Önce yolu çizin
@@ -56,7 +55,7 @@ Su için de aynı mantık geçerlidir. Kür, harç ve yıkama aynı saate denk g
 
 ## Takip ilk günden
 
-Araç gereç ilk ay kaybolmaya başlar, çünkü kimin aldığı yazılmaz. Her alete numara verin, teslim defterinde aldı ve getirdi saatini tutun. Kütüphanede kitap nasıl kayıtsız çıkmıyorsa hilti de çıkmasın. Malzeme tarafı için [şantiye envanter takibi](/yazilar/santiye-envanter-takibi) yazısındaki düzeni kullanabilirsiniz.
+Araç gereç ilk ay kaybolmaya başlar, çünkü kimin aldığı yazılmaz. Her alete numara verin, teslim defterinde aldı ve getirdi saatini tutun. Hilti de kayıtsız çıkmasın. Malzeme tarafı için [şantiye envanter takibi](/yazilar/santiye-envanter-takibi) yazısındaki düzeni kullanabilirsiniz.
 
 İlk gün açılması gereken 4 kayıt daha var: günlük rapor, proje listesi, irsaliye klasörü ve fotoğraf arşivi. Komşu binaların mevcut hâlini de kazıdan önce fotoğraflayın.
 

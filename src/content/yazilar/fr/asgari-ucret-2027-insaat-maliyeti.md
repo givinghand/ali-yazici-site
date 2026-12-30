@@ -6,6 +6,7 @@ answer: "Le salaire minimum brut 2027 est de 42 966 TL, net 36 521,10 TL, soit +
 date: 2026-12-30T17:50:00+03:00
 tags: ["asgari-ücret", "maliyet", "gündem"]
 ---
+
 Le nouveau salaire minimum s’applique au 1er janvier 2027. Voici d’abord les chiffres officiels, puis le calcul de leur effet sur le coût total d’un chantier.
 
 ## Les nouveaux chiffres
@@ -20,7 +21,11 @@ La décision figure au [Journal officiel du 25 décembre 2026](https://www.memur
 
 ## Effet sur les coûts
 
-Le coût d’un projet n’est pas fait que de main-d’œuvre. Les 30,08 % ne se répercutent donc pas en entier. Quand le sucre n’est qu’une partie d’une tasse de thé, sa hausse pèse peu sur la tasse ; ici l’effet est proportionnel à la part de main-d’œuvre.
+Le coût d’un projet n’est pas fait que de main-d’œuvre. Les 30,08 % ne se répercutent donc pas en entier.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Dans un verre de thé, le sucre ne représente qu’une petite part : quand le sucre augmente, le prix du thé n’augmente pas d’autant. Sur un chantier aussi, une hausse de 30,08 % du salaire minimum n’alourdit pas le coût total d’autant, mais seulement à hauteur de la part de la main-d’œuvre.</p>
+</aside>
 
 | Part de la main-d’œuvre | Effet sur le coût total |
 | --- | ---: |

@@ -13,7 +13,7 @@ tags: [bid, erection, subcontractor, steel, bid-comparison, unit-price, contract
 The tonne rate is one short number, so it gets read first. Yet the gap often comes from what the price includes rather than from the crew. Both quotes and all amounts below are illustrative.
 
 <aside class="anlati" aria-label="Short example">
-<p>Two removal firms seem to carry the same boxes; one prices in the stairs and packing, the other asks for extra at the door.</p>
+<p>One removal firm includes packing and carrying down the stairs in its price, another asks for them at the door; the one that looks cheap at first may end up costing more. With an erection quote too, first check what is included.</p>
 </aside>
 
 ## 2 quotes at first glance
@@ -53,7 +53,7 @@ Tonnage is a scope item too. Payment may be based on any of 3 weights:
 - **From the fabrication list:** with connection plates, bolts and an allowance for welds,
 - **From the weighbridge:** weighed with paint, coating and packaging.
 
-Suppose the weighbridge figure for the same structure is 3% above the calculated weight. If quote A is paid by weighbridge, it becomes 1,000 × 1.03 × 224 = €230,720, which is €6,720 more. Its total at equal scope rises to €238,720 and A is now €4,720 **dearer**. A single definition has reversed the order a second time. At the butcher’s you ask whether the price is with or without the bone. With steel the question is the same.
+Suppose the weighbridge figure for the same structure is 3% above the calculated weight. If quote A is paid by weighbridge, it becomes 1,000 × 1.03 × 224 = €230,720, which is €6,720 more. Its total at equal scope rises to €238,720 and A is now €4,720 **dearer**. A single definition has reversed the order a second time.
 
 So when you invite quotes, state the definition of a tonne as well as the tonnage.
 
@@ -67,7 +67,7 @@ Some terms do not enter the total but still change the quote:
 | Daily erection output | 14 t | 11 t | The crane and crew behind the figure |
 | Erection time | 72 working days | 91 working days | Finish date and interim dates |
 
-A finishes 1,000 tonnes in 72 working days, B in 91. At 6 days a week, the 12 weeks of crane hire in the table cover A but not B. With a crane at €1,750 a week, 19 more working days add about €5,500. A mechanic with a low hourly rate who takes 2 days costs more than the pricey one who is done by lunch.
+A finishes 1,000 tonnes in 72 working days, B in 91. At 6 days a week, the 12 weeks of crane hire in the table cover A but not B. With a crane at €1,750 a week, 19 more working days add about €5,500.
 
 ## Fix the price date
 

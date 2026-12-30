@@ -10,14 +10,14 @@ tags: ["maliyet"]
 Wer ein Hausbudget aufstellt, rechnet Stahl, Beton und Lohnkosten durch, die Gemeindekasse kommt jedoch oft zuletzt. Dabei erhält man ohne einige dieser Zahlungen weder Bau- noch Nutzungsgenehmigung. Im Folgenden erkläre ich der Reihe nach, welche Zahlung wann auf Sie zukommt.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Eine Familie plant fürs Urlaubsbudget nur das Hotel und vergisst Maut und Parkgebühren; schon am ersten Tag geht die Rechnung nicht auf.</p>
+<p>Eine Familie, die für den Urlaub nur das Hotel einplant, merkt bei Autobahnmaut und Parkgebühren, dass das Geld nicht reicht. Dieselbe Überraschung erlebt man beim Hausbau, wenn die kommunalen Gebühren nicht von Anfang an im Budget stehen.</p>
 </aside>
 
 ## Die Logik der Zahlungen
 
 Es hilft, die Zahlungen an die Gemeinde in 3 Gruppen zu teilen. Eine Gebühr (harç) wird für eine Genehmigung, Zustimmung oder Prüfung durch die Gemeinde erhoben. Mit einem Beitrag beteiligen Sie sich an den Kosten für Arbeiten wie Straße, Wasserleitung oder Kanal vor Ihrem Grundstück. Ein Entgelt ist die Bezahlung für eine bestimmte Leistung, etwa das Herstellen eines Anschlusses.
 
-Die wichtigste Rechtsgrundlage der Gebühren ist das Gesetz Nr. 2464 über die Einnahmen der Gemeinden. Der erhobene Betrag ist nicht überall gleich; er richtet sich nach dem Tarif der Gemeinde, der Gebäudefläche und der Nutzungsart. Was ein Bekannter im Nachbarbezirk gezahlt hat, gleicht dem Preisschild in einem anderen Laden: Es gibt eine Vorstellung, ist aber nicht Ihre Rechnung.
+Die wichtigste Rechtsgrundlage der Gebühren ist das Gesetz Nr. 2464 über die Einnahmen der Gemeinden. Der erhobene Betrag ist nicht überall gleich; er richtet sich nach dem Tarif der Gemeinde, der Gebäudefläche und der Nutzungsart. Was ein Bekannter im Nachbarbezirk gezahlt hat, gibt eine Vorstellung, ersetzt aber nicht Ihre eigene Rechnung.
 
 Liegt Ihr Grundstück außerhalb der Gemeindegrenzen, ist für die Genehmigung meist die Sonderverwaltung der Provinz zuständig. In Großstädten kann die Zuständigkeit zwischen Bezirksgemeinde, Großstadtverwaltung und Wasserbehörde aufgeteilt sein. Klären Sie vor Beginn, an welche Tür Sie klopfen müssen.
 
@@ -62,7 +62,7 @@ Vergessen Sie nach Fertigstellung nicht die Grundsteuererklärung. Die Grundsteu
 
 Am sichersten ist es, mit Block- und Parzellennummer zur Gemeinde zu gehen und beim Bau- und beim Steueramt nach dem aktuellen Tarif zu fragen. Nehmen Sie die ungefähre Baufläche, die Geschosszahl und den Nutzungszweck mit. Liegt ein Vorentwurf vor, wird die Rechnung deutlich realistischer.
 
-Führen Sie die Posten, die nicht an die Gemeinde gehen, in einer eigenen Spalte: Planungsleistungen, Baugrundgutachten, Bauüberwachung, SGK-Beiträge, Strom- und Gasanschluss, Vorgänge beim Grundbuchamt. Werden sie vermischt, fällt die Summe zu niedrig aus. Wie bei einer nach Abteilungen sortierten Einkaufsliste sinkt die Gefahr, etwas zu vergessen, wenn Sie nach Zahlungsempfängern trennen.
+Führen Sie die Posten, die nicht an die Gemeinde gehen, in einer eigenen Spalte: Planungsleistungen, Baugrundgutachten, Bauüberwachung, SGK-Beiträge, Strom- und Gasanschluss, Vorgänge beim Grundbuchamt. Werden sie vermischt, fällt die Summe zu niedrig aus. Wenn Sie trennen, an wen gezahlt wird, vergessen Sie seltener etwas.
 
 Tarife können zum Jahreswechsel angepasst werden. Fällt Ihr Bauantrag auf das Jahresende, fragen Sie, welcher Jahrestarif gilt. Kommt eine Befreiung oder Ermäßigung infrage, klären Sie das vor der Zahlung und bewahren Sie alle Quittungen auf.
 

@@ -8,12 +8,12 @@ updated: 2026-12-26
 tags: [site-management, career, subcontractors, planning, basics]
 ---
 
-On a pour day, the **site manager** (in Turkish, *şantiye şefi*) checks that drawings, crews and inspections are in place. The first job every morning is to see which work can start. How the tasks are split varies by company; the statutory duties of the role are covered separately. A conductor plays no instrument, yet when the violinist is late the whole hall looks at the conductor. Running a site is a bit like that.
+On a pour day, the **site manager** (in Turkish, *şantiye şefi*) checks that drawings, crews and inspections are in place. The first job every morning is to see which work can start. How the tasks are split varies by company; the statutory duties of the role are covered separately.
 
 I describe the daily work through one pour day; the hour-by-hour plan is further down, under “A sample working day”.
 
 <aside class="anlati" aria-label="Short example">
-<p>At a wedding house one person cooks, another sets chairs, another greets guests; still, someone watches everyone’s timing. A site manager likewise tracks the crews’ sequence, responsibility and records together.</p>
+<p>A conductor plays no instrument, yet when someone comes in late everyone looks at them. A site manager likewise doesn't do the work with their own hands; they are responsible for getting the crews in at the right time and in the right order.</p>
 </aside>
 
 ## The site manager in brief
@@ -84,7 +84,7 @@ An example from a housing site; times and order vary by job:
 - **End of day:** Writing the daily report and listing tomorrow's critical tasks.
 - **Weekly:** Coordination meeting, programme update and a detailed 2-to-3-week look-ahead.
 
-A site manager who thinks about tomorrow while writing tonight’s report starts the morning one goal up.
+A manager who thinks about tomorrow while writing the evening report arrives on site prepared in the morning.
 
 ### Plan for a pour day
 
@@ -119,7 +119,11 @@ A site manager who thinks about tomorrow while writing tonight’s report starts
 
 ## Career path
 
-A typical path: **site engineer → block or discipline lead → site manager → project manager.** A site manager who has spent a few years in the technical office reads the cost of site decisions better, which is why working on both sides is useful. A restaurant manager who has never worked in the kitchen struggles to see why the food costs what it does, and the reverse is just as true.
+A typical path: **site engineer → block or discipline lead → site manager → project manager.** A site manager who has spent a few years in the technical office reads the cost of site decisions better, which is why working on both sides is useful.
+
+<aside class="anlati" aria-label="Short example">
+<p>A restaurant manager who has never worked in a kitchen struggles to understand why a dish costs so much. A site manager who has spent a few years in the technical office likewise sees the cost of a decision made on site more clearly.</p>
+</aside>
 
 ## Daily site check
 

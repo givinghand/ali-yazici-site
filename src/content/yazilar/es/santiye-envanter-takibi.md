@@ -10,7 +10,7 @@ tags: [inventario, control de materiales, entregas, subcontratista, montaje de a
 
 Hay 11.400 largueros en obra y la cuadrilla está parada igualmente. No espera un larguero, sino un arriostramiento sísmico.
 
-El acero lleva muchos productos: 15 tipos de tornillo, tuercas, largueros, puntales, columnas sísmicas, arriostramientos, perfiles sigma. El tonelaje total no dice cuál se acaba primero. El sistema que sigue controla cada producto por código, de la fábrica al punto de montaje. Los códigos y cantidades del ejemplo son ilustrativos. Tener 5 kilos de harina y 30 huevos no significa que pueda hacer un bizcocho; sin levadura no sirve de nada encender el horno.
+El acero lleva muchos productos: 15 tipos de tornillo, tuercas, largueros, puntales, columnas sísmicas, arriostramientos, perfiles sigma. El tonelaje total no dice cuál se acaba primero. El sistema que sigue controla cada producto por código, de la fábrica al punto de montaje. Los códigos y cantidades del ejemplo son ilustrativos.
 
 <aside class="anlati" aria-label="Ejemplo breve">
 <p>Si no apunta que prestó su único taladro al vecino, al día siguiente revuelve toda la casa. En obra, el equipo común pasa por muchas más manos.</p>
@@ -60,11 +60,15 @@ Las diferencias de la misma tabla muestran dónde está el material:
 | CV-16 | 29.790 | 21.000 | 9.000 |
 | SM-16 | 35.790 | 15.000 | 9.000 |
 
-Estas cifras salen del registro. Solo un recuento dice si de verdad hay 2.700 largueros en el almacén. La lista de la nevera puede decir que hay leche. Se sabe al abrir la puerta.
+Estas cifras salen del registro. Solo un recuento dice si de verdad hay 2.700 largueros en el almacén.
 
 ## Lista de códigos
 
 El control empieza cuando todos miran el mismo código. Si fabricante, almacén y subcontratista llaman distinto a un producto, las 3 listas nunca coincidirán.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Con 5 kilos de harina y 30 huevos, sin levadura no hay bizcocho. En la obra, una sola pieza de unión que falte detiene el montaje aunque el tonelaje total parezca suficiente.</p>
+</aside>
 
 - **Un código para cada producto distinto.** Una pieza con otra longitud, espesor, taladro o recubrimiento es otro producto. Los tornillos M16×40 y M16×50 no comparten fila.
 - **Escriba la cantidad por módulo.** De ahí sale el total: número de módulos × cantidad por módulo, más repuesto en la tornillería.
@@ -112,7 +116,7 @@ Con «la fabricación va al 70 %» no se planifica una entrega. Pida al fabrica
 
 En el programa use solo la cuarta. Una pieza que no ha vuelto del recubrimiento quizá no esté en obra la semana que viene. En productos críticos, vaya a la fábrica, cuente los paquetes y compare las etiquetas con la lista.
 
-Pida las entregas **en el orden de los módulos**, no por tonelaje. Un camión lleno de un solo producto le va bien al fabricante; una carga mixta que completa una zona le va bien a la obra. La lista de bultos debe indicar módulo o zona de cada caja. El de la mudanza coloca las cajas por tamaño y usted quiere abrirlas por habitación; eso se dice al hacer el pedido.
+Pida las entregas **en el orden de los módulos**, no por tonelaje. Un camión lleno de un solo producto le va bien al fabricante; una carga mixta que completa una zona le va bien a la obra. La lista de bultos debe indicar módulo o zona de cada caja.
 
 ## Responsable de inventario
 
@@ -199,7 +203,11 @@ Para saber cuántos módulos cubre el material de obra, divida lo que aún no es
 
 <div data-gorsel="envanter"></div>
 
-Hay puntales y tornillos para 100 módulos, pero solo se pueden terminar **36 módulos**. El producto más escaso pone el límite. En la reunión semanal hable de esta cifra y no del tonelaje. Una mesa con 10 platos, 10 vasos y 4 tenedores es una mesa para 4.
+Hay puntales y tornillos para 100 módulos, pero solo se pueden terminar **36 módulos**. El producto más escaso pone el límite. En la reunión semanal hable de esta cifra y no del tonelaje.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si en una mesa para 10 hay 10 platos y 10 vasos pero solo 4 tenedores, comen 4 a la vez. Igualmente, la pieza más escasa decide cuántos módulos permite el material de la obra.</p>
+</aside>
 
 ## Pedir las entregas
 

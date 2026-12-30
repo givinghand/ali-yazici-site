@@ -6,6 +6,7 @@ answer: "TMMOB, la unión de colegios de ingeniería, recomienda para 2027 un su
 date: 2026-12-30T17:50:00+03:00
 tags: ["mühendis-maaşı", "gündem", "temel-bilgi"]
 ---
+
 TMMOB anunció el 29 de diciembre de 2026 el sueldo base de 2027. Una cifra sola dice poco; junto al umbral de hambre y el salario mínimo se entiende mejor.
 
 ## El sueldo anunciado
@@ -24,6 +25,10 @@ La [junta de TMMOB](https://www.bmo.org.tr/2026/12/30/muhendis-mimar-ve-sehir-pl
 | Umbral de pobreza, 4 personas | 129.646 | 2.351 |
 
 Los umbrales y el coste de vida son de [TÜRK-İŞ, diciembre de 2026](https://www.turkis.org.tr/turk-is-aralik-2026-aclik-ve-yoksulluk-siniri). El umbral de hambre solo cubre alimentación; el de pobreza añade alquiler, transporte y otros gastos básicos. EUR al cambio vendedor del 29 de diciembre (55,1496).
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>No se sabe si un sueldo es alto o bajo solo por la cifra, sino por si cubre el alquiler, la comida y las facturas. Un salario mínimo profesional cobra sentido junto a los umbrales de hambre y pobreza.</p>
+</aside>
 
 ## Cambio desde 2026
 

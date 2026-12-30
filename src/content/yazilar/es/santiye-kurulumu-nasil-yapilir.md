@@ -12,7 +12,7 @@ La obra es el taller donde se hace el trabajo. Un cocinero con la nevera en una 
 Una buena implantación pide 1 día más de reflexión la primera semana y ahorra tiempo cada día durante los 12 meses siguientes.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Una tienda nueva tiene rótulo y estantes llenos; sin luz no puede atender al primer cliente. En obra tampoco basta con colocar las casetas.</p>
+<p>Aunque el rótulo esté puesto y las estanterías llenas, no podrá vender en una tienda nueva sin electricidad. En una obra, colocar la caseta tampoco basta para empezar.</p>
 </aside>
 
 ## Primero el camino
@@ -54,7 +54,7 @@ Con el agua pasa igual. Curado, mortero y limpieza caen a la misma hora; un dep�
 
 ## Control desde el día 1
 
-Las herramientas empiezan a faltar el primer mes porque nadie apunta quién se las lleva. Numérelas y anote la hora de salida y vuelta. Un libro no sale de la biblioteca sin registro; un martillo perforador tampoco debería. Para el material sirve el sistema de [control de inventario en obra](/es/posts/construction-site-inventory-tracking).
+Las herramientas empiezan a faltar el primer mes porque nadie apunta quién se las lleva. Numérelas y anote la hora de salida y vuelta. El martillo perforador tampoco sale sin anotarse. Para el material sirve el sistema de [control de inventario en obra](/es/posts/construction-site-inventory-tracking).
 
 Hay 4 registros más que abrir el primer día: parte diario, lista de planos, carpeta de albaranes y archivo de fotos. Fotografíe también el estado de los edificios vecinos antes de excavar.
 

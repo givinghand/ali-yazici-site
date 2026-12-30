@@ -7,10 +7,10 @@ date: 2026-12-29
 tags: ["metraj"]
 ---
 
-Ordering wall materials can go wrong in two ways: if you order too little, the bricklayer waits; if you order too much, pallets take up space in a corner. For a correct calculation you need the face size of the block as seen in the wall, the joint thickness and the net area after deducting openings. The logic is like tiling: you work out how many pieces fit into 1 m².
+Ordering wall materials can go wrong in two ways: if you order too little, the bricklayer waits; if you order too much, pallets take up space in a corner. For a correct calculation you need the face size of the block as seen in the wall, the joint thickness and the net area after deducting openings.
 
 <aside class="anlati" aria-label="Short example">
-<p>Buy exactly the wall area in bathroom tiles and cut and broken pieces send you back to the shop. In masonry too, openings are deducted and a wastage allowance is added separately.</p>
+<p>If you buy bathroom tiles for exactly the area of the wall, cut and broken pieces will send you back to the shop a second time. In a wall calculation too, door and window openings are deducted and then a waste allowance is added.</p>
 </aside>
 
 ## The formula for the unit count
@@ -23,10 +23,6 @@ For example, if a brick has a 19×19 cm face and the joint is 1 cm, each brick o
 
 The values below apply to common sample sizes and exclude waste. Since sizes can vary between manufacturers, check the actual dimensions on the pallet or product data sheet before ordering.
 
-<aside class="anlati" aria-label="Short example">
-<p>Two shoes in the same size can fit your feet differently. Two blocks sold under the same name can also differ in size.</p>
-</aside>
-
 - Hollow clay brick, 19×19 cm face (8.5 or 13.5 cm wall), 1 cm joint: 25 units
 - Solid brick 19×9×5 cm, half-brick wall (9 cm), 1 cm joint: about 83 units
 - AAC block, 60×25 cm face, thin joint: about 6.67 units
@@ -37,7 +33,7 @@ The values below apply to common sample sizes and exclude waste. Since sizes can
 
 First multiply the wall length by its height, then subtract the door and window openings. For the height, do not use the storey height; use the actual wall height from the top of the floor slab to the underside of the beam or slab. The part taken up by columns is not included in the wall length either.
 
-If lintels (the small load-bearing beam above an opening) and bond beams (the band that ties the wall horizontally) are built with concrete or precast elements instead of blocks, deduct their area too. Just as you would not count the empty space on the plate before slicing a cake, do not include places where no block will go.
+If lintels (the small load-bearing beam above an opening) and bond beams (the band that ties the wall horizontally) are built with concrete or precast elements instead of blocks, deduct their area too.
 
 ## Worked example
 
@@ -54,7 +50,7 @@ Multiply the net area by the units per 1 m², multiply by 1.05 for 5% waste and 
 
 The theoretical mortar volume is the area covered by the joints multiplied by the wall thickness. With a 1 cm joint, it comes to about 13 litres for a 13.5 cm hollow brick wall, about 19 litres for a 9 cm solid brick wall and about 14 litres for a 19 cm thick pumice wall with 39×19 cm faces. The values are per 1 m² and assume all joints are completely filled.
 
-Consumption on site may be higher, because mortar slips into the holes, drops on the floor and is applied thickly to level uneven surfaces. AAC uses thin-bed adhesive, a thin layer like butter spread on bread. Read its consumption from the figure on the bag according to your own wall thickness.
+Consumption on site may be higher, because mortar slips into the holes, drops on the floor and is applied thickly to level uneven surfaces. Read its consumption from the figure on the bag according to your own wall thickness.
 
 ## Checks before ordering
 

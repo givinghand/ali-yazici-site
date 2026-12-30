@@ -34,7 +34,7 @@ Los interruptores suelen ir a 105–110 cm, del lado por donde se abre la puerta
 
 ## Circuitos
 
-Cada línea que sale de un automático es un [circuito](/es/glossary/electrical-circuits-and-points). Ponerlo todo en una línea es mandar a todo el barrio por una carretera de un solo carril.
+Cada línea que sale de un automático es un [circuito](/es/glossary/electrical-circuits-and-points).
 
 - Luces y enchufes van en circuitos distintos.
 - Horno, lavadora, lavavajillas, secadora y aire acondicionado tienen su línea.

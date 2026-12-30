@@ -8,15 +8,15 @@ updated: 2026-12-26
 tags: [valor ganado, EVM, control de costes, planificación, informes]
 ---
 
-Va a preparar una olla grande de guiso y ya se ha ido el 60 % del dinero de la compra. La cebolla está picada y la olla sigue vacía. Haber gastado casi todo no significa tener casi hecha la comida.
+Gastar el 60 % del dinero no significa haber hecho el 60 % del trabajo.
 
 Haber gastado el 60 % del presupuesto dice poco sobre cuánto está hecho. Busque primero el valor presupuestado del trabajo terminado. Comparado con el coste real en la misma fecha da el rendimiento de coste; comparado con el valor planificado, el avance frente al programa.
 
-Este es el **método del valor ganado** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
-
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>Haber pagado la mitad de un libro no significa haber leído la mitad. Gastar la mitad del presupuesto tampoco significa tener hecha la mitad de la obra.</p>
+<p>Si ha gastado el 60 % del dinero de la comida y ha picado la cebolla pero la olla sigue vacía, el guiso no está hecho al 60 %. En un proyecto el dinero gastado tampoco mide el trabajo terminado.</p>
 </aside>
+
+Este es el **método del valor ganado** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
 ## 3 magnitudes básicas
 
@@ -59,7 +59,7 @@ Las 3 cifras y los 2 índices del mes 1, con su nombre completo:
 
 **Mes 1:** CPI = 450.000 ÷ 480.000 = 0,9375. Cada 1 TL gastada produjo 0,94 TL de trabajo. SPI = 450.000 ÷ 500.000 = 0,90; el trabajo va un 10 % por detrás del plan. Si sigue el mismo rendimiento de coste, EAC = 10.000.000 ÷ 0,9375 = 10.666.666,67 TL.
 
-**Mes 5:** la previsión supera el presupuesto en **1.078.431 TL**, un 10,8 %. En el mes 1 la diferencia era de 666.667 TL; desde el mes 2 el CPI se quedó en torno a 0,90. La desviación no se limitó al mes 1; siguió al mismo nivel 4 meses. Para terminar los 4.900.000 TL de trabajo restantes dentro del presupuesto, el CPI debería ser desde ahora 4.900.000 ÷ 4.350.000 = 1,13. Hasta hoy es 0,90, así que escriba partida por partida qué va a cambiar; si no puede, hable este mismo mes de revisar el presupuesto. Es la diferencia entre una mala semana y un hábito de 4 meses. Lo primero se compensa; para lo segundo hay que cambiar de dieta.
+**Mes 5:** la previsión supera el presupuesto en **1.078.431 TL**, un 10,8 %. En el mes 1 la diferencia era de 666.667 TL; desde el mes 2 el CPI se quedó en torno a 0,90. La desviación no se limitó al mes 1; siguió al mismo nivel 4 meses. Para terminar los 4.900.000 TL de trabajo restantes dentro del presupuesto, el CPI debería ser desde ahora 4.900.000 ÷ 4.350.000 = 1,13. Hasta hoy es 0,90, así que escriba partida por partida qué va a cambiar; si no puede, hable este mismo mes de revisar el presupuesto.
 
 ## En la práctica
 
@@ -70,7 +70,7 @@ Las 3 cifras y los 2 índices del mes 1, con su nombre completo:
 
 ## Lo que el EVM no dice
 
-El EVM muestra que hay un problema y su tamaño, no **por qué**. Si el CPI es bajo, ¿cayó el rendimiento, aumentó la merma, subieron los precios unitarios? La respuesta está en el análisis por partidas. 39 °C de fiebre dicen que está enfermo, no por qué. El termómetro ha hecho su trabajo; lo demás es cosa del médico.
+El EVM muestra que hay un problema y su tamaño, no **por qué**. Si el CPI es bajo, ¿cayó el rendimiento, aumentó la merma, subieron los precios unitarios? La respuesta está en el análisis por partidas.
 
 ## Lista para ponerlo en marcha
 

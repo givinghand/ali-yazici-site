@@ -6,6 +6,7 @@ answer: "2027 brüt asgari ücreti 42.966 TL, net 36.521,10 TL; artış %30,08. 
 date: 2026-12-30T17:50:00+03:00
 tags: ["asgari-ücret", "maliyet", "gündem"]
 ---
+
 Yeni asgari ücret 1 Ocak 2027'de yürürlüğe giriyor. Aşağıda önce resmî rakamlar, sonra bu artışın bir inşaatın toplam maliyetine nasıl yansıyacağını gösteren hesap var.
 
 ## Yeni rakamlar
@@ -20,7 +21,11 @@ Karar [25 Aralık 2026 tarihli Resmî Gazete'de](https://www.memurlar.net/haber/
 
 ## Maliyete etkisi
 
-Maliyetin tamamı işçilik değildir. Bu yüzden ücretteki %30,08, toplama aynı oranda yansımaz. Çayın yalnız bir kısmı şeker olduğunda şekere gelen zam bardağın fiyatını daha az etkiler; burada da etki işçiliğin payı kadardır.
+Maliyetin tamamı işçilik değildir. Bu yüzden ücretteki %30,08, toplama aynı oranda yansımaz.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Bir bardak çayın yalnız küçük bir kısmı şekerdir; şekere zam gelince çayın fiyatı aynı oranda artmaz. İnşaatta da asgari ücret %30,08 artınca toplam maliyet o kadar değil, işçiliğin payı kadar artar.</p>
+</aside>
 
 | İşçiliğin toplam maliyetteki payı | Toplam maliyete etkisi |
 | --- | ---: |

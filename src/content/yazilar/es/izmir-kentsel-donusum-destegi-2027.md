@@ -6,6 +6,7 @@ answer: "Según la decisión del 26 de diciembre de 2026, Izmir ofrece hasta 875
 date: 2026-12-30T19:20:00+03:00
 tags: ["kentsel-dönüşüm", "gündem", "maliyet"]
 ---
+
 La ayuda específica de Izmir salió en el Boletín Oficial del 26 de diciembre de 2026. Además de los importes, conviene ver qué parte del coste de un piso cubren.
 
 ## Importes de ayuda
@@ -22,6 +23,10 @@ La subvención no se devuelve y solo vale para la primera unidad. La ayuda de mu
 ## Comparación vivienda
 
 Un piso de 120 m² construidos, al coste unitario oficial de 2026 (III.B, 21.050 TL/m²), cuesta 2.526.000 TL. La subvención de 875.000 TL cubre el 34,6 %; subvención y préstamo, el 69,3 %. Ese coste oficial no es precio de mercado. Antes de firmar, acuerde quién paga el resto y con qué.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Al reformar su casa suma las ayudas que recibirá y las resta del precio del albañil; lo que queda es el dinero que debe conseguir usted. Aquí tampoco decida sin comparar la subvención y el préstamo con el coste de construir la vivienda.</p>
+</aside>
 
 ## Condiciones
 

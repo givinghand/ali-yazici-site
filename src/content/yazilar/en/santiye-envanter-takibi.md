@@ -10,7 +10,7 @@ tags: [inventory, material-tracking, deliveries, subcontractor, steel-erection, 
 
 There are 11,400 beams on site and the crew has still stopped. What it is waiting for is not a beam but a seismic brace.
 
-Steel work involves many products: 15 types of bolt, nuts, beams, uprights, seismic columns, braces, sigma profiles. Total tonnage will not tell you which one runs out first. The system below follows every product by code, from the factory to the point where it is erected. The codes and quantities in the example are illustrative. Having 5 kilos of flour and 30 eggs does not mean you can bake a cake; without baking powder there is no point lighting the oven.
+Steel work involves many products: 15 types of bolt, nuts, beams, uprights, seismic columns, braces, sigma profiles. Total tonnage will not tell you which one runs out first. The system below follows every product by code, from the factory to the point where it is erected. The codes and quantities in the example are illustrative.
 
 <aside class="anlati" aria-label="Short example">
 <p>If you do not note that you lent your only drill to a neighbour, next day you search the whole house when building a cupboard. On site, shared equipment passes through far more hands.</p>
@@ -60,11 +60,15 @@ The differences in the same table show where the material is:
 | CV-16 | 29,790 | 21,000 | 9,000 |
 | SM-16 | 35,790 | 15,000 | 9,000 |
 
-These figures come from the record. Only a count shows whether there really are 2,700 beams in the store. The list on the fridge may say there is milk. You find out when you open the door.
+These figures come from the record. Only a count shows whether there really are 2,700 beams in the store.
 
 ## Product code list
 
 Tracking starts when everyone looks at the same code. If the manufacturer, the store and the subcontractor use different names for one product, the 3 lists will never agree.
+
+<aside class="anlati" aria-label="Short example">
+<p>You may have 5 kilos of flour and 30 eggs in the kitchen, but without baking powder you can't make the cake. On site too, one missing connector stops erection even when the total tonnage looks sufficient.</p>
+</aside>
 
 - **Give every different product its own code.** A part with a different length, thickness, hole pattern or coating is a different product. M16×40 and M16×50 bolts do not share a row.
 - **Write down the quantity per module.** The total comes from it: number of modules × quantity per module, plus spares for fasteners.
@@ -112,7 +116,7 @@ You cannot plan a delivery on “production is at 70%”. Ask the manufacturer f
 
 Use only the fourth figure in the plan. A part that is not back from coating may not be on site next week. For critical products, visit the factory, count the packed bundles and compare their labels with the list.
 
-Call deliveries off **in module order**, not by tonnage. A truck full of one product suits the manufacturer; a mixed load that completes an area suits the site. The packing list must show the module or area code of every box. The mover packs boxes by size and you want to unpack them by room; whoever speaks up at the start gets it their way.
+Call deliveries off **in module order**, not by tonnage. A truck full of one product suits the manufacturer; a mixed load that completes an area suits the site. The packing list must show the module or area code of every box.
 
 ## Inventory controller
 
@@ -199,7 +203,11 @@ To find how many modules the material on site will cover, divide the quantity no
 
 <div data-gorsel="envanter"></div>
 
-There are enough uprights and bolts on site for 100 modules, but only **36 modules** can be completed. The scarcest product sets the limit. Discuss this figure in the weekly meeting instead of tonnage. A table with 10 plates, 10 glasses and 4 forks seats 4 people.
+There are enough uprights and bolts on site for 100 modules, but only **36 modules** can be completed. The scarcest product sets the limit. Discuss this figure in the weekly meeting instead of tonnage.
+
+<aside class="anlati" aria-label="Short example">
+<p>If a table for 10 has 10 plates and 10 glasses but only 4 forks, 4 people can eat at a time. The scarcest part likewise decides how many modules the material on site will complete.</p>
+</aside>
 
 ## Calling off deliveries
 

@@ -10,7 +10,7 @@ tags: [waterproofing, bathroom, tiles, wet-rooms]
 A tile does not let water through, but a tiled floor does. Water finds its way through joints, corners and the edge of the drain, and blooms like a flower on the neighbour’s ceiling below. What keeps a bathroom dry is not the tile you see but a 2 millimetre layer under it.
 
 <aside class="anlati" aria-label="Short example">
-<p>You wipe up a drop of water outside the bathroom door with a towel; if it is back every day, the towel is not the problem. A small gap at the drain or wall joint can carry water under the tiles.</p>
+<p>If water collects in the same spot outside the bathroom door after every shower, wiping it with a towel won't solve anything; you need to find where it comes from. A small gap around the drain or at the foot of the wall can quietly carry water under the tiles too.</p>
 </aside>
 
 ## Where does it go?

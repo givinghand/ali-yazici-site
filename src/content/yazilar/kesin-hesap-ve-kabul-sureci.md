@@ -8,7 +8,7 @@ updated: 2026-12-29
 tags: [kesin-hesap, geçici-kabul, kesin-kabul, teminat, teknik-ofis]
 ---
 
-Taşeron düzeltmeyi tamamlayabilir. Kontrol ekibi henüz incelemediyse kaydı “Giderildi, onay bekliyor” olarak tutun. Kabul dosyasına doğrulayan kişiyi, kontrol tarihini ve varsa fotoğrafı ekleyin. Musluğu tamir eden usta gittikten sonra suyu bir de siz açarsınız. Damlamadığını gördüğünüz an iş kapanmıştır.
+Taşeron düzeltmeyi tamamlayabilir. Kontrol ekibi henüz incelemediyse kaydı “Giderildi, onay bekliyor” olarak tutun. Kabul dosyasına doğrulayan kişiyi, kontrol tarihini ve varsa fotoğrafı ekleyin.
 
 Son imalattan sonra saha ekibi eksikleri giderirken teknik ofis kesin miktarları mutabakata hazırlar. 2 iş aynı haftalarda yürür.
 
@@ -44,7 +44,7 @@ Madde, **doğrulayan kişi ve kontrol tarihi** yazılınca kapanır. Şablon aç
 
 ## 3. Kesin metraj
 
-Kesin hesap, yapılan tüm işlerin **kesin metrajına** dayanır. İş süresince ataşmanlar düzenli hazırlandıysa, kesin metraj büyük ölçüde onların toplamıdır. Hazırlanmadıysa üstü kapanmış imalatları ölçmek için açmak gerekebilir. Her dönem ataşman kontrolünü nasıl yapacağınızı [hakediş kontrolleri yazısında](/yazilar/hakedis-hazirlarken-yapilan-7-hata) bulabilirsiniz. Vergi zamanı fişleri kutuda duran ile ceplerinde arayan arasındaki fark burada da geçerlidir.
+Kesin hesap, yapılan tüm işlerin **kesin metrajına** dayanır. İş süresince ataşmanlar düzenli hazırlandıysa, kesin metraj büyük ölçüde onların toplamıdır. Hazırlanmadıysa üstü kapanmış imalatları ölçmek için açmak gerekebilir. Her dönem ataşman kontrolünü nasıl yapacağınızı [hakediş kontrolleri yazısında](/yazilar/hakedis-hazirlarken-yapilan-7-hata) bulabilirsiniz.
 
 ## 4. Kesin hesap dosyası
 

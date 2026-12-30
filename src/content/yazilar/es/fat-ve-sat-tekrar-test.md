@@ -10,10 +10,10 @@ tags: [AS/RS, FAT, SAT, prueba de aceptación, almacén automático, transelevad
 
 Un control de gálibo de palés se superó en fábrica. Después se cambió en obra el transportador de entrada. ¿Qué parte de la prueba sigue valiendo?
 
-No toda, pero tampoco ninguna. Vaya fila por fila: ¿qué se probó en fábrica y qué ha cambiado en obra? Los equipos, versiones y medidas de abajo son un ejemplo. Probó el coche en el concesionario y luego cambió los neumáticos. No hace falta volver a probar el motor, pero el freno sí conviene.
+No toda, pero tampoco ninguna. Vaya fila por fila: ¿qué se probó en fábrica y qué ha cambiado en obra? Los equipos, versiones y medidas de abajo son un ejemplo.
 
 <aside class="anlati" aria-label="Ejemplo breve">
-<p>La cafetera que funcionaba en la tienda puede no encajar en su enchufe. El equipo que pasó la prueba en fábrica también trabaja por primera vez con el software, los sensores y los transportadores de la obra.</p>
+<p>Si probó un coche en el concesionario y luego le cambia los neumáticos, no hace falta volver a probar el motor, pero conviene comprobar el freno. En la recepción en obra también se repiten las pruebas ligadas a lo que se cambió.</p>
 </aside>
 
 ## Qué miden FAT y SAT
@@ -37,7 +37,7 @@ Para cada punto cerrado en fábrica, pregunte en obra:
 3. **¿La misma carga?** ¿Coinciden tipo de palé, altura de carga y peso con la prueba de fábrica?
 4. **¿La misma interfaz?** ¿Ha cambiado el equipo anterior o posterior, el nivel, la velocidad o la lista de señales?
 
-Si las 4 respuestas son «igual», el punto sigue cerrado. Si una es «ha cambiado», anote a qué medición afecta. Si cambia un ingrediente no se reinventa la receta: se prueba la parte a la que afecta.
+Si las 4 respuestas son «igual», el punto sigue cerrado. Si una es «ha cambiado», anote a qué medición afecta.
 
 ## Ejemplo: control de gálibo
 

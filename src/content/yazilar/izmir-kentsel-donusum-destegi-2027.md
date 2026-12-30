@@ -6,6 +6,7 @@ answer: "26 Aralık 2026 tarihli karara göre İzmir’de ilk konut için 875.00
 date: 2026-12-30T19:20:00+03:00
 tags: ["kentsel-dönüşüm", "gündem", "maliyet"]
 ---
+
 İzmir’e özel kentsel dönüşüm desteği 26 Aralık 2026 tarihli Resmî Gazete’de yayımlandı. Tutarların yanında, bir dairenin yapım maliyetinin ne kadarını karşıladığına da bakmak gerekiyor.
 
 ## Destek tutarları
@@ -22,6 +23,10 @@ Hibe karşılıksızdır ve yalnız ilk bağımsız bölüm içindir. Tahliye de
 ## Daire kıyası
 
 Kıyas için brüt 120 m² bir daire alalım. 2026 resmî yaklaşık birim maliyeti (III.B, 21.050 TL/m²) ile 2.526.000 TL eder. 875.000 TL hibe bunun %34,6’sı, hibe ve kredi birlikte %69,3’üdür. Resmî birim maliyet piyasa fiyatı değildir; gerçek yapım bedeli farklı çıkabilir. Sözleşmeden önce kalan payı kimin, hangi parayla karşılayacağı konuşulmalı.
+
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Evinizi yenilerken elinize geçecek destekleri toplar, ustanın istediği tutardan çıkarırsınız; kalan, sizin bulmanız gereken paradır. Bu destekte de hibe ve krediyi dairenin yapım bedeliyle karşılaştırmadan karar vermeyin.</p>
+</aside>
 
 ## Şartlar
 

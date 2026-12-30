@@ -8,7 +8,7 @@ updated: 2026-12-26
 tags: [AS/RS, Tablarlager, Lager, Ersatzteile, Regal]
 ---
 
-Ein 2 m langes Profil, daneben ein kleiner Motor und eine offene Schachtel Schrauben. Nichts davon passt gut auf eine Palette oder in einen Behälter. Das Tablarlager löst das, indem es nicht die Ladung, sondern die Fläche darunter vereinheitlicht. Der Bäcker macht es genauso: Brötchen, Hörnchen und Kekse sehen alle anders aus, in den Ofen kommen sie auf demselben Blech.
+Ein 2 m langes Profil, daneben ein kleiner Motor und eine offene Schachtel Schrauben. Nichts davon passt gut auf eine Palette oder in einen Behälter. Das Tablarlager löst das, indem es nicht die Ladung, sondern die Fläche darunter vereinheitlicht.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
 <p>In der Besteckschublade hat alles sein Fach, nur die lange Schöpfkelle passt nicht. Auch im Lagerlift braucht alles, was größer als das Tablar ist, einen eigenen Platz.</p>
@@ -20,7 +20,7 @@ Ein 2 m langes Profil, daneben ein kleiner Motor und eine offene Schachtel Schra
 
 Das Tablar liegt im Regal auf seinen Rändern auf. Das Gerät zieht es auf sich und setzt es am Arbeitsplatz am Gassenanfang ab. Der Bediener nimmt das Teil, das Tablar geht zurück. Bei 2 Plätzen stellt das Gerät schon das nächste Tablar bereit, während am anderen gearbeitet wird.
 
-Die Software kann nicht nur speichern, auf welchem Tablar ein Teil liegt, sondern auch wo auf dem Tablar. Liegen mehrere Artikel auf einem Tablar, ist diese Angabe unverzichtbar. „Die Schere ist in der Küche“ und „die Schere liegt links in der obersten Schublade“ sind 2 sehr verschiedene Antworten, wenn man es eilig hat.
+Die Software kann nicht nur speichern, auf welchem Tablar ein Teil liegt, sondern auch wo auf dem Tablar. Liegen mehrere Artikel auf einem Tablar, ist diese Angabe unverzichtbar.
 
 ## Maße des Moduls
 

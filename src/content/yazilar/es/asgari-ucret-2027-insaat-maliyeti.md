@@ -6,6 +6,7 @@ answer: "El salario mínimo bruto de 2027 es 42.966 TL, neto 36.521,10 TL, un 30
 date: 2026-12-30T17:50:00+03:00
 tags: ["asgari-ücret", "maliyet", "gündem"]
 ---
+
 El nuevo salario mínimo rige desde el 1 de enero de 2027. Primero van las cifras oficiales y después el cálculo de cómo llegan al coste total de una obra.
 
 ## Las nuevas cifras
@@ -20,7 +21,11 @@ La decisión salió en el [Boletín Oficial del 25 de diciembre de 2026](https:/
 
 ## Efecto en costes
 
-No todo el coste de una obra es mano de obra, así que el 30,08 % no se traslada entero. Cuando el azúcar es solo una parte de una taza de té, su subida mueve poco el precio de la taza; aquí el efecto es tan grande como el peso de la mano de obra.
+No todo el coste de una obra es mano de obra, así que el 30,08 % no se traslada entero.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>En un vaso de té solo una pequeña parte es azúcar; cuando sube el azúcar, el té no sube en la misma proporción. En la obra tampoco un aumento del 30,08 % del salario mínimo eleva el coste total en esa medida, sino solo según el peso de la mano de obra.</p>
+</aside>
 
 | Peso de la mano de obra | Efecto en el coste total |
 | --- | ---: |

@@ -12,11 +12,6 @@ Ev yaptırmaya karar verenlerin ilk sorusu genellikle “kaça çıkar” olur. 
 
 Aşağıda işin arsadan anahtara kadar olan sırası, her adımda elinizde olması gereken belge ve yaklaşık süre var. Süreler 2 katlı, 200–250 m² betonarme bir ev içindir; ilçeye, mevsime ve ekibe göre değişir.
 
-
-<aside class="anlati" aria-label="Kısa örnek">
-<p>Bir düğün salonunu tutmadan önce kaç davetli geleceğini bilmek istersiniz; sayı belirsizken aldığınız iki fiyat aynı hizmeti anlatmayabilir.</p>
-</aside>
-
 ## 12 adım, tek tablo
 
 | Adım | Ne yapılır? | Yaklaşık süre |
@@ -66,10 +61,8 @@ En çok para burada kaybedilir. Kural basittir: ıslak iş kurudan, kapanacak i�
 6. Seramik döşenir, tavan ve duvar boyasının ilk katları atılır.
 7. Mutfak, iç kapı ve parke gelir; son kat boya en sona kalır.
 
-
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Mutfağın montajı sürerken parke döşetmek, temiz halıya çamurlu ayakkabıyla basmak gibidir.</p>
+<p>Salona yeni serilen halının üstünden çamurlu ayakkabıyla geçmezsiniz. Mutfak montajı sürerken döşenen parke de aynı şekilde daha ilk günden çizilir ve kirlenir.</p>
 </aside>
 
 ## İskân dosyası

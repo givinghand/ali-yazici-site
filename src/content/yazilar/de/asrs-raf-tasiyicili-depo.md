@@ -42,7 +42,7 @@ Bis die Verkleidung fertig ist, steht das Regal im Freien. Der Wind wirkt dann a
 
 Weil das Gerät beide Seiten der Gasse bedient, gehören zu N Gassen 2N Regalreihen. Die beiden Randreihen stehen allein und sind auf der Wandseite an eine eigene Linie angeschlossen. Die Reihen dazwischen bilden Paare Rücken an Rücken, und jedes Paar teilt sich eine Linie. Das ergibt 2 + (N − 1), also **N + 1** Linien.
 
-Wie oft eine Linie ausgesteift wird, legt die Statik fest: an jeder Stütze oder an jeder zweiten, dritten oder fünften. Je größer der Abstand, desto weniger Verbindungen und Arbeit. In einer Menschenkette macht es einen Unterschied, ob jeder jedem die Hand gibt oder nur jeder Dritte, beim Aufwand und beim Halt. Dieses Maß legt die Statik fest, nicht das Augenmaß.
+Wie oft eine Linie ausgesteift wird, legt die Statik fest: an jeder Stütze oder an jeder zweiten, dritten oder fünften. Je größer der Abstand, desto weniger Verbindungen und Arbeit. Dieses Maß legt die Statik fest, nicht das Augenmaß.
 
 ## Riegel und Verbände
 

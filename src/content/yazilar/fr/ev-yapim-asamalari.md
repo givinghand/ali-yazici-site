@@ -11,10 +11,6 @@ La première question de celui qui veut construire est souvent « combien ça c
 
 Voici l’ordre du terrain jusqu’aux clés, les documents à avoir à chaque étape et une durée approximative. Les chiffres valent pour une maison en béton armé de 2 niveaux et 200–250 m² en Turquie ; ils changent selon la commune, la saison et l’équipe.
 
-<aside class="anlati" aria-label="Bref exemple">
-<p>Avant de réserver une salle de mariage, il faut le nombre d’invités ; tant qu’il est flou, deux devis ne décrivent peut-être pas le même service.</p>
-</aside>
-
 ## 12 étapes en 1 tableau
 
 | Étape | Que fait-on ? | Durée approximative |
@@ -65,7 +61,7 @@ C’est là que l’on perd le plus d’argent. La règle est simple : l’humi
 7. Cuisine, portes et parquet arrivent ; la dernière couche de peinture reste pour la fin.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Poser le parquet pendant le montage de la cuisine, c’est marcher en chaussures boueuses sur un tapis propre.</p>
+<p>Vous ne traversez pas un tapis neuf du salon avec des chaussures boueuses. Un parquet posé pendant le montage de la cuisine se raye et se salit de la même façon dès le premier jour.</p>
 </aside>
 
 ## Le dossier d’occupation

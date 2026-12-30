@@ -10,9 +10,8 @@ tags: [seramik, yapıştırıcı, derz, metraj, ince-işler]
 
 Seramikte kabarma ve ayrılma; altlık, yapışma, nem ve hareket derzi koşullarıyla ilişkili olabilir. Uygulama öncesinde yüzeyi ve sistem detaylarını birlikte kontrol etmek, sorunu yalnız kaplama malzemesine bağlamayı önler.
 
-
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Mutfak masasının örtüsünü bir köşeden açınca karşı tarafta iki parmaklık bir şerit kalmasını istemezsiniz. Seramikte ilk sırayı rastgele köşeden başlatmak da kapı önünde çok dar kesimler bırakabilir.</p>
+<p>Mutfak dolabına desenli raf örtüsünü bir uçtan sermeye başlarsanız öbür uçta incecik bir şerit kalabilir. Seramikte de ilk karoyu koymadan önce odanın ortasından ölçüp dizilimi denerseniz kapı önünde dar parça kalmaz.</p>
 </aside>
 
 ## Karo seçimi
@@ -26,10 +25,6 @@ Seramikte kabarma ve ayrılma; altlık, yapışma, nem ve hareket derzi koşulla
 
 Kutudaki ton ve kalibre numaralarının aynı olmasına bakın.
 
-<aside class="anlati" aria-label="Kısa örnek">
-<p>Gündüz aynı görünen iki seramik tonu, akşam ışık yandığında zemini dama tahtasına çevirebilir.</p>
-</aside> Aynı partiden 1–2 kutu yedek saklayın.
-
 ## Yapıştırıcı kodları
 
 - **C1:** Normal çimento esaslı yapıştırıcı. İç mekân, küçük ve su emen karo.
@@ -37,7 +32,7 @@ Kutudaki ton ve kalibre numaralarının aynı olmasına bakın.
 - **T:** Duvarda kaymaz. **E:** Çalışma süresi uzun.
 - **S1, S2:** Esnek. Yerden ısıtma, balkon, büyük ebat.
 
-60 × 120 cm porseleni C1 ile döşemek, buzdolabı kapısına kâğıt bantla resim asmaktır; bir süre durur.
+60 × 120 cm porselen için C1 yapıştırıcı yeterli değildir; karo bir süre sonra yerinden ayrılabilir.
 
 Sarfiyat tarak dişine bağlıdır: 8 mm dişte m²’ye yaklaşık 3–4 kg, 10 mm dişte ve çift yönlü yapıştırmada 5–7 kg.
 

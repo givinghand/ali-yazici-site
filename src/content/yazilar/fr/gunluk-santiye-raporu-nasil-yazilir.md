@@ -10,10 +10,10 @@ tags: [conduite de travaux, rapports, documents, paiements, bases]
 
 18 coffreurs travaillaient le jour et 10 le soir. 4 ont fait les 2 postes. Le rapport indique **24 coffreurs différents** ; pour le total d’heures, il faut l’heure de début et de fin de chacun.
 
-Un rapport journalier doit montrer qui était sur le chantier, ce qui a été terminé et pourquoi un travail s’est arrêté. 3 mois plus tard, on rouvre le même document pour un paiement ou une demande de délai. Vous souvenez-vous de votre déjeuner de mardi dernier ? Personne ne se souvient non plus de l’effectif d’un mardi d’il y a 3 mois.
+Un rapport journalier doit montrer qui était sur le chantier, ce qui a été terminé et pourquoi un travail s’est arrêté. 3 mois plus tard, on rouvre le même document pour un paiement ou une demande de délai. Personne ne garde en tête combien de personnes étaient sur le chantier un jour donné il y a 3 mois.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Notez seulement « bouchons » le soir, et un mois plus tard vous ne saurez ni quelle route ni combien de minutes. « Grue en attente » est tout aussi incomplet à lui seul.</p>
+<p>Si vous notez seulement « il y avait des bouchons », un mois plus tard vous ne saurez plus sur quelle route ni combien de minutes. Écrire seulement « attente de la grue » dans le rapport de chantier est tout aussi incomplet.</p>
 </aside>
 
 ## Pourquoi il compte
@@ -60,7 +60,7 @@ Les 51 personnes se trouvent ainsi : coffrage 18 + 10 − 4 = 24, autres équip
 
 Multipliez l’attente par le nombre de personnes : pluie 6 × 1,50 = 9,0, grue 18 × 0,75 = 13,5 heures-personnes. L’attente de ce jour vaut **22,5 heures-personnes**. Au lieu de « la pluie a gêné le travail », écrivez l’heure, l’équipe et l’effectif. Le calcul change si une partie de l’équipe passe à un autre travail : [la grue a attendu 2 heures, et l’équipe ?](/fr/posts/crane-waiting-time-and-crew)
 
-« Terminé » et « accepté » sont 2 étapes. Si le travail est fait mais pas contrôlé, ajoutez « en attente de contrôle ». Les verres sont peut-être lavés, mais ce n’est fini que lorsque quelqu’un en a regardé un à la lumière.
+« Terminé » et « accepté » sont 2 étapes. Si le travail est fait mais pas contrôlé, ajoutez « en attente de contrôle ».
 
 ## Suivre un retard
 

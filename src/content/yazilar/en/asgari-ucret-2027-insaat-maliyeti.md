@@ -6,6 +6,7 @@ answer: "Turkey's 2027 gross minimum wage is TL 42,966, net TL 36,521.10, up 30.
 date: 2026-12-30T17:50:00+03:00
 tags: ["asgari-ücret", "maliyet", "gündem"]
 ---
+
 The new minimum wage takes effect on 1 January 2027. Below are the official figures first, then how the increase reaches the total cost of a building job.
 
 ## The new figures
@@ -20,7 +21,11 @@ The decision appeared in the [Official Gazette of 25 December 2026](https://www.
 
 ## Effect on cost
 
-Not all of a project's cost is labour, so the 30.08% does not pass through in full. When sugar is only part of a cup of tea, a dearer bag of sugar moves the price of the cup less; here the effect is as large as the labour share.
+Not all of a project's cost is labour, so the 30.08% does not pass through in full.
+
+<aside class="anlati" aria-label="Short example">
+<p>Only a small part of a glass of tea is sugar, so when sugar gets dearer the price of the tea doesn't rise by the same percentage. On a building site too, a 30.08% rise in the minimum wage doesn't raise the total cost by that much, only by labour's share of it.</p>
+</aside>
 
 | Labour share of total cost | Effect on total cost |
 | --- | ---: |

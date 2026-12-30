@@ -10,10 +10,10 @@ tags: [site-management, reporting, documents, payments, basics]
 
 18 formwork workers were on the day shift and 10 on the evening shift. 4 people worked both. The daily report shows **24 different formwork workers**; to find the total hours you need each person's start and finish time.
 
-A daily site report should show who was on site, what they completed and why any work stopped. 3 months later the same record is opened again for a payment or a time claim. Do you remember what you had for lunch last Tuesday? Nobody remembers how many people were on site on a Tuesday 3 months ago either.
+A daily site report should show who was on site, what they completed and why any work stopped. 3 months later the same record is opened again for a payment or a time claim. Nobody can remember how many people were on site on a particular day 3 months ago.
 
 <aside class="anlati" aria-label="Short example">
-<p>Note only “traffic” in the evening and a month later you will not recall which road or how many minutes. “Crane waiting” in a site record is just as incomplete on its own.</p>
+<p>If you only write “there was traffic” in your diary, a month later you won't remember which road it was or how many minutes you waited. Writing only “waited for the crane” in the site report is just as incomplete.</p>
 </aside>
 
 ## Why the daily report matters
@@ -60,7 +60,7 @@ The 51 people are found like this: formwork 18 + 10 − 4 = 24, other crews 12 +
 
 Multiply the waiting time by the number of people: rain 6 × 1.50 = 9.0, crane 18 × 0.75 = 13.5 person-hours. Waiting that day came to **22.5 person-hours**. Instead of "work was disrupted by rain", write the time, the crew and the number of people. The sum changes if part of the crew moves to other work: [the crane waited 2 hours, what about the crew?](/en/posts/crane-waiting-time-and-crew)
 
-"Completed" and "accepted" are 2 stages. If the work is done but not inspected, add "awaiting inspection" to the line. The glasses may be washed, but the job is not over until someone holds one up to the light.
+"Completed" and "accepted" are 2 stages. If the work is done but not inspected, add "awaiting inspection" to the line.
 
 ## Tracing one delay
 

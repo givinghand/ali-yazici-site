@@ -10,15 +10,13 @@ tags: [Abschlagsrechnung, technisches Büro, Nachunternehmer, Aufmaß]
 
 Beim Prüfen der Abschlagsrechnungen von 84 Nachunternehmern habe ich gelernt, vor den Summen das Aufmaß zu prüfen. Sehen Sie bei jeder Position zuerst auf die Messung, dann auf das unterschriebene Blatt und die Vertragszeile.
 
-Ein Kassenbon kann einwandfrei addiert sein. Steht etwas darauf, das nie im Korb lag, stimmt die Summe trotzdem, und Sie zahlen trotzdem zu viel.
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Die Kasse kann den Bon richtig addieren. Wurde aber ein Artikel gescannt, den Sie nie in den Korb gelegt haben, geht trotz richtiger Summe mehr Geld aus Ihrer Tasche. Auch bei der Abschlagsrechnung prüft man vor der Summe, ob jede Position wirklich ausgeführt wurde.</p>
+</aside>
 
 Die 7 Fehler unten entstehen, wenn ein Schritt dieser Reihenfolge ausfällt.
 
 <nav class="dz" aria-label="Springen zu"><a href="#2-aufmaß-zu-spät">Zu den Aufmaßblättern</a><a href="#4-abzüge-aus-gewohnheit">Zu den Abzügen</a></nav>
-
-<aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Teilen Sie eine Rechnung und ziehen die Zahlung der Vorwoche nicht ab, zahlen Sie dasselbe Essen zweimal. Eine kumulierte Menge für die Menge dieser Periode zu halten, vergrößert den Fehler.</p>
-</aside>
 
 ## 1. Ungeprüfte Mengen
 

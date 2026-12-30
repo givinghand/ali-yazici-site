@@ -13,7 +13,7 @@ Für ein Wohnhaus mit 1.500 m² gibt es 2 verschiedene Zahlen. Die Schätzung f�
 Die 2 Rechnungen haben verschiedenen Umfang und verschiedene Annahmen. Sehen Sie sich die Tabelle zum Umfang an, bevor Sie die Ergebnisse vergleichen.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Zwei Anzeigen beginnen mit „fertiges Haus“: Bei einer stehen nur die Wände, bei der anderen sind Küche und Türen fertig. Bei gleicher Fläche meinen die Preise verschiedene Leistungen.</p>
+<p>Zwei Kuchen können denselben Boden haben; liegt auf dem einen nur Puderzucker und auf dem anderen Creme und Obst, kosten sie unterschiedlich viel. Auch beim Gebäude verändert der Ausbau die Gesamtkosten stark, selbst wenn der Rohbau ähnlich ist.</p>
 </aside>
 
 ## Ein Haus, 2 Zahlen
@@ -29,7 +29,7 @@ Das Beispiel ist ein 5-geschossiges Wohnhaus bis 21,50 m Höhe mit einer Geschos
 | Preisstand | November 2026 | Bekanntmachung 2026 (3. Feb. 2026) |
 | Im Werkzeug öffnen | [1.500 m², 5 Geschosse](/de/tools/structural-frame-cost/#?a=1500&k=5&fiyat=2026-11) | [III.B, 1.500 m²](/de/tools/building-unit-cost/#?g=III.B&a=1500) |
 
-Der Rohbau macht rund **32 %** des amtlichen Werts aus. Der Anteil ist nicht fest: Bei einem Hotel mit teurem Ausbau sinkt er, bei einer einfachen Halle steigt er. Der Tortenboden kostet immer ungefähr dasselbe; den Preis der Torte bestimmt, was obendrauf kommt.
+Der Rohbau macht rund **32 %** des amtlichen Werts aus. Der Anteil ist nicht fest: Bei einem Hotel mit teurem Ausbau sinkt er, bei einer einfachen Halle steigt er.
 
 ## Was ist drin, was nicht?
 
@@ -93,7 +93,7 @@ Hier zählt statt einzelner Mengen die gesamte Geschossfläche: 1.500 × 21.050 
 Nein. Sie sind ein Bezugswert für amtliche Verfahren. Die echten Kosten liegen je nach Material, Baugrund und Markt darüber oder darunter.
 
 **Welchen Anteil hat der Rohbau an der Summe?**
-In diesem Beispiel rund 32 % des amtlichen Werts. Für den Wohnbau werden oft übliche Spannen genannt; sicherer ist es, beide Rechnungen für das eigene Projekt nebeneinanderzustellen. Viele hätten gern eine Antwort in einem Satz, aber sie ist so eindeutig wie bei „Wie viel Prozent einer Hochzeit ist das Essen?“
+In diesem Beispiel rund 32 % des amtlichen Werts. Für den Wohnbau werden oft übliche Spannen genannt; sicherer ist es, beide Rechnungen für das eigene Projekt nebeneinanderzustellen.
 
 **Gehören Wände zum Rohbau?**
 Das hängt vom Vertrag ab. Das Werkzeug auf dieser Seite lässt sie weg; enthält ein Angebot Wände, trennen Sie diese Zeile vor dem Vergleich ab.

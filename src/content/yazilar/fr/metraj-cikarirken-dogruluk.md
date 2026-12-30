@@ -12,10 +12,6 @@ tags: [métré, bureau technique, estimation, situation de travaux]
 
 Une erreur de quantité peut toucher l’offre, la commande et la prochaine situation de travaux. C’est pourquoi les contrôles ci-dessous se font pendant le métré.
 
-<aside class="anlati" aria-label="Bref exemple">
-<p>Si le tailleur tient son mètre deux centimètres trop court, ce n’est pas seulement la manche qui raccourcit : le tissu manque et le paiement est faussé.</p>
-</aside>
-
 ## 1. D’abord les postes
 
 Avant de commencer, les postes et leurs descriptions doivent être clairs. Un travail mesuré sous 2 postes est compté 2 fois ; un poste mal décrit est mesuré trop court ou trop large. La description doit dire ce qui est compris et ce qui ne l’est pas (par exemple, si le coffrage est inclus dans le béton).
@@ -29,7 +25,7 @@ Les règles de déduction des ouvertures, de recouvrement, de chutes et de crois
 Dans une bonne feuille, chaque ligne est traçable : **n° de plan, axe/étage, description, nombre × dimensions, quantité**. Un tableau qui dit seulement « total 1 240 m³ » ne peut pas être vérifié. Les sous-totaux par étage et par bloc passent directement dans le planning et dans la situation de travaux.
 
 <aside class="anlati" aria-label="Bref exemple">
-<p>Paieriez-vous une addition qui n’affiche que le total ? Vous regardez d’abord combien de soupes et de kebabs y figurent.</p>
+<p>Si l’addition au restaurant ne montrait que le total, vous demanderiez combien de soupes et de kebabs ont été comptés avant de payer. Un métré doit de même indiquer de quel plan, de quel axe et de quelle cote vient chaque total.</p>
 </aside>
 
 ### Un mur avec une porte

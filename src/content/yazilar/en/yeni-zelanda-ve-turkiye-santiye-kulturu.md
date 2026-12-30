@@ -19,7 +19,7 @@ I only describe what I saw on the sites where I worked.
 | Records | RFIs, changes, inspections and photos in one system | Site diary, measurement sheets and minutes; verbal decisions should be written up the same day |
 
 <aside class="anlati" aria-label="Short example">
-<p>Heading to a flight, you do not sort out passport control five minutes before the gate closes; you prepare the document before leaving. Inspection of work to be covered is likewise part of the sequence.</p>
+<p>If you are catching a flight, you get your passport ready before leaving home rather than hunting for it at the gate. Stage inspections work the same way: if the work to be closed up isn't ready for inspection, the next crew has to wait.</p>
 </aside>
 
 ## Consent and inspection

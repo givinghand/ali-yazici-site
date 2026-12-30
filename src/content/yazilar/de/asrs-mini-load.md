@@ -11,11 +11,7 @@ tags: [AS/RS, Mini-Load, Lager, Kommissionierung, Regal]
 Für eine Schachtel Schrauben muss keine ganze Palette herunter. Kleinteile liegen in Behältern, und bei einem Auftrag kommt nur dieser Behälter zum Bediener. Genau das leistet ein Mini-Load: Gerät, Regal und Gasse des Palettenlagers werden kleiner, die Bewegung wird schneller.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Für eine Schachtel Medizin räumt niemand in der Apotheke den ganzen Schrank auf den Tresen, sondern zieht die richtige Schublade. Beim Mini-Load bringt die Maschine diese Schublade.</p>
-</aside>
-
-<aside class="anlati" aria-label="Kurzes Beispiel">
-<p>Denken Sie daran, wie Sie für eine Schraube jede Kiste im Keller geöffnet haben. Sind die Kisten beschriftet und die häufigen Teile griffbereit, dauert die Suche nicht lange.</p>
+<p>Wenn Sie in der Apotheke ein Medikament verlangen, räumt die Apotheke nicht das ganze Regal auf den Tresen, sondern zieht nur die Schublade mit diesem Mittel auf und nimmt die Packung heraus. Auch beim Mini-Load holt die Maschine aus den vielen Behältern im Regal nur den angeforderten und bringt ihn zum Bediener.</p>
 </aside>
 
 ## So arbeitet das System

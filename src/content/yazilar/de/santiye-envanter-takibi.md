@@ -10,7 +10,7 @@ tags: [Bestand, Materialverfolgung, Lieferungen, Nachunternehmer, Stahlmontage, 
 
 Auf der Baustelle liegen 11.400 Träger, und die Kolonne steht trotzdem. Sie wartet nicht auf einen Träger, sondern auf eine Erdbebenstrebe.
 
-Zum Stahlbau gehören viele Produkte: 15 Schraubentypen, Muttern, Träger, Stützen, Erdbebenstützen, Streben, Sigma-Profile. Die Gesamttonnage sagt nicht, welches zuerst ausgeht. Das folgende System verfolgt jedes Produkt nach Code, vom Werk bis zum Einbauort. Codes und Mengen im Beispiel sind angenommen. 5 Kilo Mehl und 30 Eier machen noch keinen Kuchen. Fehlt das Backpulver, braucht man den Ofen nicht anzuheizen.
+Zum Stahlbau gehören viele Produkte: 15 Schraubentypen, Muttern, Träger, Stützen, Erdbebenstützen, Streben, Sigma-Profile. Die Gesamttonnage sagt nicht, welches zuerst ausgeht. Das folgende System verfolgt jedes Produkt nach Code, vom Werk bis zum Einbauort. Codes und Mengen im Beispiel sind angenommen.
 
 <aside class="anlati" aria-label="Kurzes Beispiel">
 <p>Notieren Sie nicht, dass der Nachbar Ihren einzigen Bohrer hat, suchen Sie am nächsten Tag das ganze Haus ab. Auf der Baustelle wandert gemeinsames Gerät durch weit mehr Hände.</p>
@@ -60,11 +60,15 @@ Die Differenzen derselben Tabelle zeigen, wo das Material ist:
 | CV-16 | 29.790 | 21.000 | 9.000 |
 | SM-16 | 35.790 | 15.000 | 9.000 |
 
-Diese Zahlen stammen aus der Aufzeichnung. Ob wirklich 2.700 Träger im Lager liegen, zeigt nur eine Zählung. Auf dem Zettel am Kühlschrank steht vielleicht Milch. Ob welche da ist, weiß man erst, wenn man die Tür aufmacht.
+Diese Zahlen stammen aus der Aufzeichnung. Ob wirklich 2.700 Träger im Lager liegen, zeigt nur eine Zählung.
 
 ## Die Codeliste
 
 Die Verfolgung beginnt, wenn alle auf denselben Code schauen. Nennen Hersteller, Lager und Nachunternehmer dasselbe Produkt verschieden, stimmen die 3 Listen nie überein.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Auch mit 5 Kilo Mehl und 30 Eiern in der Küche gelingt ohne Backpulver kein Kuchen. Ebenso stoppt auf der Baustelle ein fehlendes Verbindungsteil die Montage, obwohl die Gesamttonnage ausreichend aussieht.</p>
+</aside>
 
 - **Jedes andere Produkt bekommt einen eigenen Code.** Ein Teil mit anderer Länge, Dicke, Lochung oder Beschichtung ist ein anderes Produkt. Schrauben M16×40 und M16×50 stehen nicht in einer Zeile.
 - **Menge je Modul aufschreiben.** Daraus folgt die Gesamtmenge: Zahl der Module × Menge je Modul, bei Verbindungsmitteln plus Reserve.
@@ -112,7 +116,7 @@ Mit „die Fertigung steht bei 70 %“ lässt sich keine Lieferung planen. Verl
 
 Planen Sie nur mit der vierten Zahl. Ein Teil, das nicht von der Beschichtung zurück ist, ist nächste Woche vielleicht nicht da. Bei kritischen Produkten fahren Sie ins Werk, zählen die Bunde und vergleichen die Etiketten mit der Liste.
 
-Rufen Sie Lieferungen **in der Reihenfolge der Module** ab, nicht nach Tonnage. Ein Lkw voll mit einem Produkt passt dem Hersteller; eine gemischte Ladung, die einen Bereich fertig macht, passt der Baustelle. Die Packliste muss zu jedem Karton Modul oder Bereich nennen. Der Umzugswagen wird nach Kistengröße beladen, ausgepackt wird nach Zimmern. Wie es läuft, entscheidet, wer es vorher sagt.
+Rufen Sie Lieferungen **in der Reihenfolge der Module** ab, nicht nach Tonnage. Ein Lkw voll mit einem Produkt passt dem Hersteller; eine gemischte Ladung, die einen Bereich fertig macht, passt der Baustelle. Die Packliste muss zu jedem Karton Modul oder Bereich nennen.
 
 ## Wer führt den Bestand?
 
@@ -199,7 +203,11 @@ Teilen Sie die noch nicht montierte Menge durch die Menge je Modul, und Sie wiss
 
 <div data-gorsel="envanter"></div>
 
-Stützen und Schrauben reichen für 100 Module, fertig werden aber nur **36 Module**. Das knappste Produkt setzt die Grenze. Sprechen Sie in der Wochenbesprechung über diese Zahl statt über Tonnage. Ein Tisch mit 10 Tellern, 10 Gläsern und 4 Gabeln ist ein Tisch für 4 Personen.
+Stützen und Schrauben reichen für 100 Module, fertig werden aber nur **36 Module**. Das knappste Produkt setzt die Grenze. Sprechen Sie in der Wochenbesprechung über diese Zahl statt über Tonnage.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Gibt es an einer Tafel für 10 Personen 10 Teller und 10 Gläser, aber nur 4 Gabeln, können nur 4 gleichzeitig essen. Ebenso bestimmt das knappste Teil, für wie viele Module das Material auf der Baustelle reicht.</p>
+</aside>
 
 ## Lieferungen abrufen
 

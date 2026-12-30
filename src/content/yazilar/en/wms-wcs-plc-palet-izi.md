@@ -12,10 +12,6 @@ The order is open in the WMS, the conveyor is empty and the crane is ready. Whic
 
 Together they do not prove whether the pallet left the rack. They only show that the order has not closed. Narrow the search to one pallet number and read its records in sequence. The pallet, times and system layout below are illustrative.
 
-<aside class="anlati" aria-label="Short example">
-<p>If your parcel still shows “being prepared” when the courier rings the bell, the screen has not caught up with reality. In a warehouse too, order record, machine command and sensor event describe different stages.</p>
-</aside>
-
 ## 3 systems, 3 jobs
 
 ![Path of a pallet record between WMS, WCS and PLC](/yazilar/saha/palet-izi-en.svg)
@@ -69,8 +65,6 @@ Name an owner for every message before testing starts. During a fault, this tabl
 | Crane command | WCS | PLC | 5 s | WCS lead |
 | Handover signal | PLC | WCS | 30 s | Controls team |
 | Stock confirmation | WCS | WMS | 10 s | WCS lead |
-
-In a shared kitchen with no washing-up rota, everybody is innocent when the sink is full.
 
 The timeouts are examples; take your own from the interface list. Enter the company behind each row in the [scope and responsibility matrix](/en/glossary/interface-matrix) as well.
 

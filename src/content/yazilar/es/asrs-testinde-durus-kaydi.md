@@ -35,7 +35,7 @@ La prueba va de 10:00 a 11:00. El operador, el equipo de transportadores y el in
 | D2 | 10:20–10:30 | 10 min | Sin palé en la entrada, transelevador listo y esperando | Operador |
 | D3 | 10:22–10:26 | 4 min | No se recibió tarea nueva | Software |
 
-Si suma las 3 filas salen 19 minutos. Pero D3 está dentro de D2: sin palé, el software no tenía tarea que dar. Los mismos minutos no se cuentan 2 veces, así que la parada total es de **15 minutos**. Conserve la fila D3 y anote al lado: «coincide con D2, no se suma». Si suenan a la vez el teléfono y el timbre, no ha perdido 5 minutos 2 veces, sino una.
+Si suma las 3 filas salen 19 minutos. Pero D3 está dentro de D2: sin palé, el software no tenía tarea que dar. Los mismos minutos no se cuentan 2 veces, así que la parada total es de **15 minutos**. Conserve la fila D3 y anote al lado: «coincide con D2, no se suma».
 
 ## Un registro, 2 resultados
 
@@ -65,8 +65,6 @@ Al terminar la prueba, haga firmar primero los tiempos y después el porcentaje:
 3. Haga que los representantes de ambas partes acuerden la causa y el responsable de cada parada. Deje una fila discutida marcada como «en discusión».
 4. Si una fila está en discusión, calcule el porcentaje de las 2 formas e incluya ambas en el informe.
 5. Cite la cláusula del contrato que fija la duración de la prueba, el número de muestras y el porcentaje exigido.
-
-Quien no acuerda antes del partido quién lleva el cronómetro tampoco se pondrá de acuerdo con el marcador.
 
 Una prueba de una hora sirve para probar el propio registro. Para el porcentaje de recepción, use la duración del contrato o del método elegido. El artículo sobre [normas AS/RS](/es/posts/asrs-standards-guide-fem-en-vdi) explica en qué se diferencian FEM 9.222 y VDI 4486. Averiguar por qué llegó tarde el palé es otro trabajo; vea el [ejemplo de seguimiento de un palé](/es/posts/wms-wcs-plc-pallet-trace).
 

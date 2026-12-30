@@ -1,5 +1,12 @@
 {
  "ui": {
+  "The summary shows the total of priced items, the coverage ratio and the missing items; the result downloads as a numbered, protected Excel file.": "يعرض الملخص إجمالي البنود المسعّرة ونسبة التغطية والبنود الناقصة؛ وتُحمَّل النتيجة كملف Excel مرقّم ومحمي.",
+  "Each page gives its meaning, an example, a common mistake and a tip you can use on site.": "تجد في كل صفحة المعنى ومثالاً وخطأً شائعاً ونصيحة من الموقع.",
+  "Field notes and worked examples cover construction planning, cost control and payment applications. To follow new posts, subscribe to the ": "ملاحظات من الموقع وأمثلة محسوبة عن التخطيط وضبط التكلفة والمستخلصات. لمتابعة المقالات الجديدة اشترك في ",
+  "The estimated quantities are for early budgets and bid checks. Use quantities measured from the drawings for a contract price.": "الكميات التقديرية للميزانيات المبكرة وفحص العروض. للسعر التعاقدي استخدم كميات محصورة من المخططات.",
+  "The result is a preliminary check; official payments follow the TurkStat tables and the contract.": "النتيجة فحص أولي؛ والدفعات الرسمية تتبع جداول TÜİK والعقد.",
+  "The tool is for pre-feasibility and bid checking. Reference project values are labelled with their source and status; your own inputs always override them. Map: Natural Earth (public domain), simplified. FX shown in the ticker: CBRT indicative selling rate.": "الحاسبة لدراسة الجدوى الأولية وفحص العروض. قيم المشروع المرجعي معلّمة بمصدرها وحالتها؛ ومدخلاتك تتقدم عليها دائمًا. الخريطة: Natural Earth (ملكية عامة)، مبسطة. سعر الصرف المعروض: سعر البيع الاسترشادي للبنك المركزي التركي.",
+  "The sheets in each file are linked: enter data once and the summaries and forms fill themselves. Download Excel gives you the filled example; start your own job with the blank file. The files on this page are in English.": "أوراق كل ملف مترابطة: أدخل البيانات مرة فتمتلئ الملخصات والنماذج. ويعطيك «تنزيل Excel» المثال المملوء؛ فابدأ عملك بالملف الفارغ. ملفات هذه الصفحة بالإنكليزية.",
   "News videos": "فيديوهات الخبر",
   "Play video": "تشغيل الفيديو",
   "The player loads from YouTube when you click.": "يُحمَّل المشغّل من YouTube عند النقر.",

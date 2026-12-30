@@ -1,5 +1,12 @@
 {
  "ui": {
+  "The summary shows the total of priced items, the coverage ratio and the missing items; the result downloads as a numbered, protected Excel file.": "El resumen muestra el total de partidas con precio, el grado de cobertura y las partidas que faltan; el resultado se descarga en un Excel numerado y protegido.",
+  "Each page gives its meaning, an example, a common mistake and a tip you can use on site.": "Cada página da el significado, un ejemplo, un error frecuente y un consejo de obra.",
+  "Field notes and worked examples cover construction planning, cost control and payment applications. To follow new posts, subscribe to the ": "Notas de obra y ejemplos resueltos sobre planificación, control de costes y certificaciones. Para seguir los artículos nuevos, suscríbase al ",
+  "The estimated quantities are for early budgets and bid checks. Use quantities measured from the drawings for a contract price.": "Las cantidades estimadas sirven para primeros presupuestos y para comprobar ofertas. Para un precio de contrato, use la medición de los planos.",
+  "The result is a preliminary check; official payments follow the TurkStat tables and the contract.": "El resultado es una comprobación previa; los pagos oficiales siguen las tablas de TÜİK y el contrato.",
+  "The tool is for pre-feasibility and bid checking. Reference project values are labelled with their source and status; your own inputs always override them. Map: Natural Earth (public domain), simplified. FX shown in the ticker: CBRT indicative selling rate.": "La herramienta sirve para viabilidad previa y comprobación de ofertas. Los valores del proyecto de referencia llevan su fuente y estado; sus datos siempre prevalecen. Mapa: Natural Earth (dominio público), simplificado. Cambio mostrado: tipo vendedor indicativo de la TCMB.",
+  "The sheets in each file are linked: enter data once and the summaries and forms fill themselves. Download Excel gives you the filled example; start your own job with the blank file. The files on this page are in English.": "Las hojas de cada archivo están enlazadas: escriba los datos una vez y se rellenan resúmenes y formularios. «Descargar Excel» da el ejemplo relleno; empiece su obra con el archivo en blanco. Los archivos de esta página están en inglés.",
   "News videos": "Vídeos de la noticia",
   "Play video": "Reproducir vídeo",
   "The player loads from YouTube when you click.": "El reproductor se carga desde YouTube al hacer clic.",

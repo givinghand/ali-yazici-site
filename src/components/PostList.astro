@@ -23,7 +23,7 @@ const url = (id: string) => (href(`/yazilar/${id}`, lang));
   <header class="phead wrap">
     <Crumbs lang={lang} items={[[T('Yazılar', 'Posts')]]} />
     <h1>{T('Şantiyeden notlar ve örnek hesaplar', 'Site notes, worked examples and construction guides')}</h1>
-    <p class="lede">{T('Bir konuya dokunun, alt konuyu açın ve yazıları kapaklarıyla görün; isterseniz kullandığınız belgeyi arayın. Hakediş yazılarında örnek hesapları, saha notlarında ise teknik ofiste ve kalite kontrollerinde karşılaştığım sorunları bulabilirsiniz. Yeni yazıları takip etmek için ', 'Field notes and worked examples cover construction planning, cost control and payment applications. Open a topic and a subtopic to see the posts with their covers, or search for the document you are working on. To follow new posts, subscribe to the ')}<a class="link" href={href('/rss.xml', lang)}>{T('RSS akışına', 'RSS feed')}</a>{T(' abone olun.', '.')}</p>
+    <p class="lede">{T('Hakediş yazılarında örnek hesapları, saha notlarında ise teknik ofiste ve kalite kontrollerinde karşılaştığım sorunları bulabilirsiniz. Yeni yazıları takip etmek için ', 'Field notes and worked examples cover construction planning, cost control and payment applications. To follow new posts, subscribe to the ')}<a class="link" href={href('/rss.xml', lang)}>{T('RSS akışına', 'RSS feed')}</a>{T(' abone olun.', '.')}</p>
   </header>
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">

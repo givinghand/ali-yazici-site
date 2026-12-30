@@ -1,5 +1,12 @@
 {
  "ui": {
+  "The summary shows the total of priced items, the coverage ratio and the missing items; the result downloads as a numbered, protected Excel file.": "Die Zusammenfassung zeigt die Summe der bepreisten Positionen, den Abdeckungsgrad und fehlende Positionen; das Ergebnis lässt sich als nummerierte, geschützte Excel-Datei herunterladen.",
+  "Each page gives its meaning, an example, a common mistake and a tip you can use on site.": "Jede Seite zeigt Bedeutung, Beispiel, einen häufigen Fehler und einen Tipp für die Baustelle.",
+  "Field notes and worked examples cover construction planning, cost control and payment applications. To follow new posts, subscribe to the ": "Notizen von der Baustelle und Rechenbeispiele zu Bauplanung, Kostenkontrolle und Abschlagsrechnungen. Neue Beiträge erhalten Sie über den ",
+  "The estimated quantities are for early budgets and bid checks. Use quantities measured from the drawings for a contract price.": "Die geschätzten Mengen dienen frühen Budgets und der Angebotsprüfung. Für einen Vertragspreis verwenden Sie das Aufmaß aus den Plänen.",
+  "The result is a preliminary check; official payments follow the TurkStat tables and the contract.": "Das Ergebnis ist eine Vorprüfung; für amtliche Abrechnungen gelten die Tabellen von TÜİK und der Vertrag.",
+  "The tool is for pre-feasibility and bid checking. Reference project values are labelled with their source and status; your own inputs always override them. Map: Natural Earth (public domain), simplified. FX shown in the ticker: CBRT indicative selling rate.": "Das Tool dient der Vorprüfung und der Kontrolle von Angeboten. Werte des Referenzprojekts tragen Quelle und Status; Ihre eigenen Angaben haben immer Vorrang. Karte: Natural Earth (gemeinfrei), vereinfacht. Angezeigter Kurs: indikativer Verkaufskurs der TCMB.",
+  "The sheets in each file are linked: enter data once and the summaries and forms fill themselves. Download Excel gives you the filled example; start your own job with the blank file. The files on this page are in English.": "Die Blätter jeder Datei sind verknüpft: einmal eintragen, Zusammenfassungen und Formulare füllen sich selbst. „Excel herunterladen“ liefert das ausgefüllte Beispiel; für die eigene Baustelle beginnen Sie mit der leeren Datei. Die Dateien auf dieser Seite sind auf Englisch.",
   "News videos": "Videos zur Meldung",
   "Play video": "Video abspielen",
   "The player loads from YouTube when you click.": "Der Player wird erst beim Klick von YouTube geladen.",

@@ -63,6 +63,19 @@ html.listen-dock :is(.oner, .rtoast) { bottom: 96px }
 .listen .ls-stop[hidden] { display: none }
 .ls-note { margin: 8px 18px 0; font: 400 12.5px/1.4 var(--body); color: var(--ink-2) }
 
+/* Dar ekran: aşağı inildiğinde takip eden oynat düğmesi. Sol alt köşede; yukarı çık düğmesi sağda */
+.ls-fab { position: fixed; left: 18px; bottom: max(24px, env(safe-area-inset-bottom)); z-index: 60; display: none; place-items: center; width: 52px; height: 52px; padding: 0; border: 0; border-radius: 50%; background: var(--acc); color: #fff; cursor: pointer;
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--acc) 18%, transparent), 0 14px 28px -10px rgba(8, 24, 40, .55); opacity: 0; visibility: hidden; transform: translateY(18px) scale(.6);
+  transition: opacity .3s, transform .45s var(--ease), visibility 0s .45s }
+.ls-fab.gor { opacity: 1; visibility: visible; transform: none; transition: opacity .35s, transform .55s cubic-bezier(.34, 1.56, .64, 1), visibility 0s }
+.ls-fab:active { transform: scale(.92) }
+.ls-fab svg { width: 24px; height: 24px; fill: currentColor; margin-left: 2px }
+body.paper .ls-fab { background: var(--ink); color: var(--paper); box-shadow: 0 14px 28px -12px rgba(0, 0, 0, .55) }
+body.bt-gorunur .ls-fab { opacity: 0; pointer-events: none }
+@media (max-width: 960px) { .ls-fab { display: grid } }
+@media (prefers-reduced-motion: reduce) { .ls-fab { transition: none } }
+@media print { .ls-fab { display: none } }
+
 /* Okunan blok */
 .ls-blk { transition: background-color .35s, box-shadow .35s }
 .listen-on .ls-blk { cursor: pointer }

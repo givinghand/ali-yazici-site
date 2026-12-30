@@ -200,6 +200,11 @@ export function listen(): Clean {
     else { if (!yerTut) yer.style.height = yer.style.marginBottom = ''; return; }
     odak?.focus({ preventScroll: true });
   };
+  // Dar ekranda oynatıcı yukarıda kalınca ekranın köşesinde beliren oynat düğmesi
+  const fab = document.createElement('button');
+  fab.type = 'button'; fab.className = 'ls-fab';
+  fab.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>';
+  document.body.append(fab);
   const yerlestir = () => {
     const p = panel?.getBoundingClientRect(), oynuyor = state !== 'idle';
     // Yazının başladığı kenar: Arapçada sağ, sağ sütun orada solda kalır
@@ -218,6 +223,8 @@ export function listen(): Clean {
     if (h1) x = sagda ? Math.min(en - 64, Math.max(x, h1.getBoundingClientRect().right + 16)) : Math.max(8, Math.min(x, h1.getBoundingClientRect().left - 72));
     box.style.left = yan ? `${Math.round(x)}px` : '';
     box.classList.toggle('gor', yan && (oynuyor || (p!.top < innerHeight * 0.6 && p!.bottom > innerHeight * 0.5)));
+    fab.setAttribute('aria-label', play.dataset.lPlay || '');
+    fab.classList.toggle('gor', !yan && !oynuyor && !!p && box.getBoundingClientRect().bottom < 60 && p.bottom > innerHeight * 0.6);
   };
   let kare = 0;
   const iz = () => { if (!kare) kare = requestAnimationFrame(() => { kare = 0; if (!box.hidden) yerlestir(); }); };
@@ -421,6 +428,13 @@ export function listen(): Clean {
   const go = document.querySelector<HTMLButtonElement>('[data-listen-go]');
   const onGo = () => { lastUser = 0; if (state !== 'play') start(state === 'pause' ? i : 0, state === 'pause' ? off : 0); };
   if (go) go.addEventListener('click', onGo);
+  // Köşedeki düğme baştan değil, ekranda görünen yerden okur
+  fab.addEventListener('click', async () => {
+    lastUser = 0;
+    const b = live.findIndex((el, k) => first[k] !== undefined && el.getBoundingClientRect().bottom > 130);
+    await start(b > 0 ? first[b] : 0);
+    if (state === 'idle' && !note.hidden) box.scrollIntoView({ block: 'center' }); // uyarı görünsün
+  });
   back.addEventListener('click', () => jump(-1));
   fwd.addEventListener('click', () => jump(1));
   rateB.addEventListener('click', onRate);
@@ -458,6 +472,7 @@ export function listen(): Clean {
     clearTimeout(sonra);
     cancelAnimationFrame(kare);
     tasi(false, false);
+    fab.remove();
     document.documentElement.classList.remove('listen-dock');
     document.removeEventListener('click', onBlock);
     document.removeEventListener('keydown', onKey);

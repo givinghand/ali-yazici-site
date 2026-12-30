@@ -37,13 +37,25 @@ const sigdir = (e: HTMLElement) => {
   const yaz = (k: string, v: string) => e.style.setProperty(k, v, 'important');
   yaz('font-stretch', '100%');
   if (!sigmiyor(e)) return;
-  let az = e.tagName === 'H1' ? 20 : 15, cok = parseFloat(getComputedStyle(e).fontSize);
-  while (cok - az > 0.5) {
-    const orta = (az + cok) / 2;
-    yaz('font-size', `${orta}px`);
-    if (sigmiyor(e)) cok = orta; else az = orta;
-  }
-  yaz('font-size', `${az}px`);
+  const ust = parseFloat(getComputedStyle(e).fontSize);
+  // Verilen alt sınıra kadar sığan en büyük punto; sığmazsa false
+  const dene = (az: number) => {
+    let cok = ust;
+    while (cok - az > 0.5) {
+      const orta = (az + cok) / 2;
+      yaz('font-size', `${orta}px`);
+      if (sigmiyor(e)) cok = orta; else az = orta;
+    }
+    yaz('font-size', `${az}px`);
+    return !sigmiyor(e);
+  };
+  if (e.tagName === 'H1') { dene(20); return; }
+  if (dene(15)) return;
+  // Dar kart: başlık alanı kartın iç boşluğuna doğru açılır, punto en az 13 olur
+  yaz('letter-spacing', '-0.022em');
+  const bosluk = e.parentElement ? parseFloat(getComputedStyle(e.parentElement).paddingLeft) : 0;
+  if (bosluk >= 18) yaz('margin-inline', `-${Math.min(20, bosluk - 8)}px`);
+  dene(13);
 };
 
 export function basliklar() {

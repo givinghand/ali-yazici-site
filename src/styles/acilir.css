@@ -42,7 +42,7 @@
 .ser-t::-webkit-scrollbar { display: none }
 .ser.sabit .ser-t { overflow-x: hidden }
 [dir=rtl] .ser .csx-bar { transform: scaleX(-1) }
-.ser-t .kk { flex: 0 0 clamp(248px, 25vw, 330px); scroll-snap-align: start }
+.ser-t .kk { flex: 0 0 clamp(300px, 25vw, 330px); scroll-snap-align: start }
 
 /* Kapaklı kart */
 .kk { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--rule); border-radius: 18px; background: var(--paper-2); color: var(--ink); text-decoration: none; overflow: hidden; transition: border-color .3s, transform .4s var(--ease) }

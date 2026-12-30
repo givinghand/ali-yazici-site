@@ -566,3 +566,5 @@ html:not([lang=tr], [lang=en]) h3 { overflow-wrap: anywhere; hyphens: auto }
 /* İlgili yazı kartları geniş durur: başlık 2 satırda okunur */
 .rel-grid.rel-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)) }
 @media (min-width: 961px) and (max-width: 1240px) { .grid3.grid3:not(.rail) { grid-template-columns: 1fr 1fr } }
+/* Yatay telefonda 3 sütun başlıklara dar gelir */
+@media (min-width: 621px) and (max-width: 960px) { .grid3.grid3:not(.rail) { grid-template-columns: 1fr 1fr } }

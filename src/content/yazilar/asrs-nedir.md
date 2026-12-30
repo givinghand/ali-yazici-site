@@ -58,7 +58,7 @@ Aynı arsaya daha fazla palet sığar, manuel taşıma ihtiyacı azalır ve her 
 
 Raf kaç palet saklayacağınızı, çevrim süresi ise saatte kaç palet hareket ettireceğinizi belirler. Örnek: depoya saatte 75 palet giriyor, 75 palet çıkıyor; toplam 150 hareket. Bir makine saatte 25 çift çevrim yapıyorsa 50 palet taşır. Makinenin zamanının %85'ini verimli kullandığını kabul edelim: 150 ÷ (50 × 0,85) = 3,5, yani en az **4 makine**. Depolama kapasitesiyle saatlik hareket kapasitesi bu nedenle ayrı ayrı kontrol edilmelidir.
 
-Aynı depoda 55.000 palet için 6 koridor gerekiyorsa bu yerleşimde 6 koridor için 6 makine gerekir. Sonra yoğun saatteki talebin karşılanıp karşılanmadığı kontrol edilir: 6 × 50 × 0,85 = 255 hareket, 150 hareketlik talebin üzerindedir. Tersi durumda, yani az palet ve çok hareket varsa, hız için koridor eklemek gerekir. Her ek koridorun bütçeye etkisi [6 ve 8 koridor karşılaştırmasında](/yazilar/asrs-depo-maliyetini-ne-belirler#6-ve-8-koridor).
+Aynı depoda 12.000 palet için 4 koridor gerekiyorsa bu yerleşimde 4 koridor için 4 makine gerekir. Sonra yoğun saatteki talebin karşılanıp karşılanmadığı kontrol edilir: 4 × 50 × 0,85 = 170 hareket, 150 hareketlik talebin üzerindedir. Tersi durumda, yani az palet ve çok hareket varsa, hız için koridor eklemek gerekir. Her ek koridorun bütçeye etkisi [4 ve 6 koridor karşılaştırmasında](/yazilar/asrs-depo-maliyetini-ne-belirler#4-ve-6-koridor).
 
 ## AS/RS türleri
 

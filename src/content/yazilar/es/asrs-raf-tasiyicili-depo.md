@@ -57,7 +57,7 @@ Con 30 m, 30 ÷ 5 = 6 tramos: 12 diagonales y 6 vigas por módulo. Colocar y uni
 
 <div data-gorsel="asrs-ankraj"></div>
 
-Se cuentan **4 anclajes** por puntal. La perforación, el anclaje químico, el control de par y el mortero bajo la placa son trabajos distintos, pero todas las mediciones parten del número de puntales. Un almacén con 2.448 puntales necesita 9.792 anclajes. Lo que en 1 pie parece poca cosa, multiplicado por 2.448 son semanas.
+Se cuentan **4 anclajes** por puntal. La perforación, el anclaje químico, el control de par y el mortero bajo la placa son trabajos distintos, pero todas las mediciones parten del número de puntales. Un almacén con 1.000 puntales necesita 4.000 anclajes. Lo que en 1 pie parece poca cosa, multiplicado por 1.000 son semanas.
 
 ## Nuestros supuestos
 
@@ -90,4 +90,4 @@ Sí. La estantería es la estructura portante, así que se trata como edificio. 
 Es una cuestión de diseño. El cálculo sísmico de la estantería sigue la EN 16681 y la norma sísmica local; también se comprueba el deslizamiento de los palés sobre los largueros. Las normas están en la [guía de normas AS/RS](/es/posts/asrs-standards-guide-fem-en-vdi).
 
 **¿De verdad son los pasillos más uno?**
-Sí. 6 pasillos tienen 12 filas: 2 de borde y 5 parejas. 2 líneas de borde y 5 compartidas suman 7.
+Sí. 4 pasillos tienen 8 filas: 2 de borde y 3 parejas. 2 líneas de borde y 3 compartidas suman 5.

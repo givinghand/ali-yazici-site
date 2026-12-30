@@ -1,14 +1,14 @@
 ---
 title: "What 2 more aisles cost at the same storage capacity"
 seo: "What drives the cost of an ASRS warehouse?"
-description: "How does going from 6 to 8 aisles change the budget of a 55,000-pallet warehouse? Compare crane, rail and automation costs."
-answer: "With a 55,000-pallet target and a footprint of about 7,425 m² held constant, going from 6 to 8 aisles raises the example budget by €1,503,248 (8.9%); about 64% of the difference comes from cranes, rail and conveyors. The overall budget is set by capacity and geometry, steel, machinery, software, site works, indices and exchange rates, and scope."
+description: "How does going from 4 to 6 aisles change the budget of a 12,000-pallet warehouse? Compare crane, rail and automation costs."
+answer: "With a 12,000-pallet target and a footprint of about 3,100 m² held constant, going from 4 to 6 aisles raises the example budget by €984,117 (18.5%); about 81% of the difference comes from cranes, rail and conveyors. The overall budget is set by capacity and geometry, steel, machinery, software, site works, indices and exchange rates, and scope."
 date: 2026-11-27
 updated: 2026-12-26
 tags: [AS/RS, warehouse, cost, racking, tender]
 ---
 
-With a 55,000-pallet target and the same footprint, the example budget rises by **€1,503,248** when the layout goes from 6 aisles to 8. How much of that comes from the cranes, and how much from rail and automation?
+With a 12,000-pallet target and the same footprint, the example budget rises by **€984,117** when the layout goes from 4 aisles to 6. How much of that comes from the cranes, and how much from rail and automation?
 
 An automated storage and retrieval system (**AS/RS**, often searched as ASRS) uses height: a taller rack layout can create more pallet locations on the same footprint. We start with the items that make up the budget, then break down this comparison. The item structure is the same as in the [automated warehouse budget tool](/en/tools/asrs-turnkey).
 
@@ -44,26 +44,28 @@ In the months between offer, contract and handover, exchange rates and price ind
 
 Overheads, profit, contingencies and VAT are added last. If the scope is unclear (for example, whether the building is included or who provides the fire system), the risk allowance grows. Before asking for quotes, list what is included and excluded in one table.
 
-## 6 versus 8 aisles
+## 4 versus 6 aisles
 
-To see the effect of the number of aisles, we hold the pallet target (55,000), the height (30 m), the number of levels (15), the rack depth (double-deep) and the scope constant. 2 layouts were drawn separately: with 6 aisles the building is 165 × 45 m, with 8 aisles 126 × 58.9 m. The footprint is about 7,425 m² in both, the steel is 5,500 t and there are 2,448 uprights. With Euro pallets (800 × 1200) both layouts hold 55,000 pallets. One stacker crane is assigned to each aisle, so the number of machines rises from 6 to 8.
+To see the effect of the number of aisles, we hold the pallet target (12,000), the height (18 m), the number of levels (8), the rack depth (double-deep) and the scope constant. 2 layouts were drawn separately: with 4 aisles the building is 100 × 31 m, with 6 aisles 69 × 45 m. The footprint is about 3,100 m² in both, the steel is 950 t and there are 1,000 uprights. With Euro pallets (800 × 1200) both layouts hold 12,000 pallets. One stacker crane is assigned to each aisle, so the number of machines rises from 4 to 6.
 
 <div data-gorsel="koridor"></div>
 
-| Item | 6 aisles, 6 cranes | 8 aisles, 8 cranes | Difference |
+| Item | 4 aisles, 4 cranes | 6 aisles, 6 cranes | Difference |
 |---|---:|---:|---:|
-| Mechanical (cranes, rail, conveyors, stations) | €3,140,450 | €4,100,400 | +€959,950 |
-| Steel, erection labour and cranage | €9,507,802 | €9,705,439 | +€197,637 |
-| Software, electrical, testing | €714,594 | €807,277 | +€92,683 |
-| Other items | €3,436,656 | €3,689,634 | +€252,978 |
-| **Total** | **€16,799,502** | **€18,302,750** | **+€1,503,248 (8.9%)** |
-| Per pallet | €305 | €333 | +€28 |
+| Mechanical (cranes, rail, conveyors, stations) | €1,700,400 | €2,496,250 | +€795,850 |
+| Steel, erection labour and cranage | €1,805,497 | €1,817,012 | +€11,515 |
+| Software, electrical, testing | €621,911 | €714,594 | +€92,683 |
+| Other items | €1,203,211 | €1,287,280 | +€84,069 |
+| **Total** | **€5,331,019** | **€6,315,136** | **+€984,117 (18.5%)** |
+| Per pallet | €444 | €526 | +€82 |
 
-About 64% of the difference comes from the mechanical items and 6% from software, electrical works and testing. The number of tower cranes depends on tonnage, so both layouts use 2 rail-mounted cranes; the extra erection labour therefore lengthens the programme from 12 to 13 months and also raises the site, guarantee and financing items. To compare hourly throughput, include the waiting times at the inbound and outbound stations; the number of machines alone does not give the system output. Adding a seventh, spare machine to the same 6 aisles brings the total to €17,191,283; if that machine cannot move between aisles, capacity does not increase.
+About 81% of the difference comes from the mechanical items and 9% from software, electrical works and testing. With 950 t of steel, both layouts use 1 rail-mounted tower crane; steel erection takes about 5 months and the programme 11 months in both. To compare hourly throughput, include the waiting times at the inbound and outbound stations; the number of machines alone does not give the system output. Adding a fifth, spare machine to the same 4 aisles brings the total to €5,628,069; if that machine cannot move between aisles, capacity does not increase.
 
-**Price date and scope:** 21 December 2026, ₺55.00/€. Includes the rack-supported steel structure, automation, software, fire protection, engineering and site running costs; excludes land, raft foundation, roof and wall cladding (client scope), office building, profit and VAT. The inputs are the reference scenario of the calculation tool, not a real project.
+**Price date and scope:** 21 December 2026, ₺55.00/€. Includes the rack-supported steel structure, automation, software, fire protection, engineering and site running costs; excludes land, raft foundation, roof and wall cladding (client scope), office building, profit and VAT.
 
-You can open the same comparison in the tool: [6 aisles](/en/tools/asrs-turnkey/#?ornek=referans) · [8 aisles](/en/tools/asrs-turnkey/#?koridor=8&L=126&W=58.9) · [6 aisles, 7 cranes](/en/tools/asrs-turnkey/#?koridor=6&makine=7).
+<p class="fine">* Reference project data are given purely as an example and do not represent a real project.</p>
+
+You can open the same comparison in the tool: [4 aisles](/en/tools/asrs-turnkey/#?ornek=referans) · [6 aisles](/en/tools/asrs-turnkey/#?koridor=6&L=69&W=45) · [4 aisles, 5 cranes](/en/tools/asrs-turnkey/#?koridor=4&makine=5).
 
 ## For your own warehouse
 

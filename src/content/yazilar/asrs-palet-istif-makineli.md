@@ -63,7 +63,7 @@ Tek derinlikli yerleşimde her palete doğrudan ulaşılır. [Mekikli depo](/yaz
 - Saatlik hareket, koridor sayısı kadar makineyle karşılanıyorsa,
 - Paletler tek ölçüde ve sağlamsa.
 
-Her koridorda bir makine çalışır. Hareket ihtiyacı büyüdükçe koridor eklemek gerekir; bunun bütçeye etkisini [6 ve 8 koridor karşılaştırmasında](/yazilar/asrs-depo-maliyetini-ne-belirler#6-ve-8-koridor) görebilirsiniz. Kapasite artışı, seçilen sistemin makine ve koridor düzeniyle birlikte çözülmelidir.
+Her koridorda bir makine çalışır. Hareket ihtiyacı büyüdükçe koridor eklemek gerekir; bunun bütçeye etkisini [4 ve 6 koridor karşılaştırmasında](/yazilar/asrs-depo-maliyetini-ne-belirler#4-ve-6-koridor) görebilirsiniz. Kapasite artışı, seçilen sistemin makine ve koridor düzeniyle birlikte çözülmelidir.
 
 ## Sık sorulan sorular
 

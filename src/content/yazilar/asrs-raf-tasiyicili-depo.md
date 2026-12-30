@@ -58,7 +58,7 @@ Her hatta bağlantının kaç kolonda bir yapılacağını statik proje belirler
 
 <div data-gorsel="asrs-ankraj"></div>
 
-Her ayakta **4 ankraj** sayılır. Ankraj deliği, kimyasal dübel, tork kontrolü ve taban plakası altındaki grout ayrı işlerdir; metraj hepsinde ayak sayısından başlar. 2.448 ayaklı bir depoda 9.792 ankraj eder. Tek ayakta küçük görünen iş, 2.448 ile çarpılınca haftalara döner.
+Her ayakta **4 ankraj** sayılır. Ankraj deliği, kimyasal dübel, tork kontrolü ve taban plakası altındaki grout ayrı işlerdir; metraj hepsinde ayak sayısından başlar. 1.000 ayaklı bir depoda 4.000 ankraj eder. Tek ayakta küçük görünen iş, 1.000 ile çarpılınca haftalara döner.
 
 ## Tasarım kabullerimiz
 
@@ -91,4 +91,4 @@ Evet, raf binanın taşıyıcısı olduğu için yapı olarak değerlendirilir. 
 Bu, tasarımın konusudur. Rafın deprem hesabı EN 16681 ve yerel deprem yönetmeliğine göre yapılır; paletin kiriş üzerinde kayması da ayrıca değerlendirilir. Standartların listesi [AS/RS standartları rehberinde](/yazilar/asrs-standartlari-fem-en-rehberi).
 
 **Hat sayısı gerçekten koridor sayısı artı bir mi?**
-Evet. 6 koridorda 12 raf sırası vardır: 2 kenar sıra ve 5 sırt sırta çift. 2 kenar hattı ile 5 ortak hat 7 eder.
+Evet. 4 koridorda 8 raf sırası vardır: 2 kenar sıra ve 3 sırt sırta çift. 2 kenar hattı ile 3 ortak hat 5 eder.

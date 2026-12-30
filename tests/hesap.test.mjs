@@ -13,28 +13,29 @@ import { sayiOku } from '../src/lib/sayi.js';
 const V = JSON.parse(readFileSync(new URL('./veri/fiyat-paketi-2026-12-21.json', import.meta.url)));
 const X = endeksSeti(V.endeks, V.piyasa);
 const yakin = (a, b, tol = 0.005) => assert.ok(Math.abs(a - b) <= tol, `${a} ≠ ${b}`);
-const ANA = { ...REFERANS_PROJE };
+// Kural testleri büyük ölçekli sabit bir senaryoda çalışır (kalibrasyon ölçeği); sitede gösterilen referans proje A01 ve A10'da sınanır
+const ANA = Object.freeze({ ...REFERANS_PROJE, palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448 });
 const durum = (o = {}) => { const S = bosDurum(); Object.assign(S.proje, ANA, o); S.kur = { eurTl: 54.9999, usdTl: 51.4406, tarih: '2026-12-21', kaynak: 'TCMB' }; return S; };
 const tutar = (S) => hesapla(S, X).toplam.maliyet.eur;
 const satir = (S, k) => hesapla(S, X).satirlar.find((x) => x.kod === k);
 
 const REF = 16799501.59;
-test('A01 referans proje: 109 aktif satır (kapsam dışı işler kapalı), ana parametrelerle', () => {
-  const R = hesapla(durum(), X);
+test('A01 referans proje: 109 aktif satır (kapsam dışı işler kapalı), uyarısız', () => {
+  const R = hesapla(durum(REFERANS_PROJE), X);
   assert.equal(R.kapsam.verili, 109); assert.equal(R.kapsam.toplam, 109);
   for (const k of KAPSAM_DISI) assert.equal(KALEMLER.find((r) => r.k === k).g, 'KD', k);
   for (const k of KAPSAM_DISI) assert.equal(R.satirlar.find((x) => x.kod === k).aktif, false); assert.deepEqual(R.anaEksik, []);
-  yakin(R.toplam.maliyet.eur, REF);
-  const Y = R.yerlesim; assert.deepEqual([Y.A, Y.d, Y.kat, Y.L, Y.W, Y.tonajBek, Y.ayakBek], [6, 2, 15, 165, 45, 5500, 2088]);
-  assert.ok(Y.kapasite >= 55000 && !Y.sigmadi); assert.equal(R.uyarilar.length, 0);
+  yakin(R.toplam.maliyet.eur, 5331018.95);
+  const Y = R.yerlesim; assert.deepEqual([Y.A, Y.d, Y.kat, Y.L, Y.W, Y.tonajBek, Y.ayakBek], [4, 2, 8, 100, 31.1, 927, 840]);
+  assert.ok(Y.kapasite >= 12000 && !Y.sigmadi); assert.equal(R.uyarilar.length, 0);
   yakin(R.satirlar.reduce((a, x) => a + (x.tutar || 0), 0), R.toplam.maliyet.eur);
 });
-test('A10 referans proje tanımı değişmez: 165 × 45 × 30 m, 6 koridor ve 6 makine, 5.500 t, Euro palet 55.000, deprem 2 kolonda bir, kiriş ve çapraz var', () => {
-  assert.deepEqual({ ...REFERANS_PROJE }, { depoTipi: 'rackclad', derinlik: 'cift', paletTip: 'eur', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448, deprem: 'iki', depKiris: true, depCapraz: true });
-  const R = hesapla(durum(), X);
-  assert.equal(R.yerlesim.W, 45); assert.equal(R.yerlesim.L, 165); assert.equal(R.turetilen.crane, 6); assert.equal(R.turetilen.depHat, 7);
+test('A10 referans proje tanımı: 100 × 31 × 18 m, 4 koridor ve 4 makine, 950 t, Euro palet 12.000, deprem 2 kolonda bir, kiriş ve çapraz var', () => {
+  assert.deepEqual({ ...REFERANS_PROJE }, { depoTipi: 'rackclad', derinlik: 'cift', paletTip: 'eur', palet: 12000, H: 18, koridor: 4, kat: 8, L: 100, W: 31, tonaj: 950, ayak: 1000, deprem: 'iki', depKiris: true, depCapraz: true });
+  const R = hesapla(durum(REFERANS_PROJE), X);
+  assert.equal(R.turetilen.crane, 4); assert.equal(R.turetilen.depHat, 5);
   assert.equal(R.uyarilar.length, 0); assert.ok(!('palet' in R.turetilenProje) && !('deprem' in R.turetilenProje));
-  assert.ok(R.paletAralik === null || R.paletAralik === undefined); assert.ok(R.yerlesim.aralik.eur >= 55000); // Euro palette 55.000 sığar
+  assert.ok(R.paletAralik === null || R.paletAralik === undefined); assert.ok(R.yerlesim.aralik.eur >= 12000); // Euro palette 12.000 sığar
 });
 test('A00 ana parametrelerden biri eksikse hesap yapılmaz', () => {
   for (const k of ZORUNLU) {

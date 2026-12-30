@@ -62,7 +62,7 @@ In a single-deep layout every pallet can be reached directly. A [shuttle warehou
 - One machine per aisle covers the hourly movements.
 - The pallets are sound and all one size.
 
-One machine works in each aisle. As movements grow, aisles must be added; the [comparison of 6 and 8 aisles](/en/posts/what-drives-asrs-warehouse-cost#6-versus-8-aisles) shows what that does to the budget.
+One machine works in each aisle. As movements grow, aisles must be added; the [comparison of 4 and 6 aisles](/en/posts/what-drives-asrs-warehouse-cost#4-versus-6-aisles) shows what that does to the budget.
 
 ## Frequently asked questions
 

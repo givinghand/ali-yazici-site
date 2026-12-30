@@ -37,7 +37,7 @@ Le résultat est une durée en années. Ne la confondez pas avec le retour sur i
 | Entrepôt classique de même capacité, rayonnages et chariots compris | 13 000 000 € |
 | **Surcoût** | **8 500 000 €** |
 
-Le chiffre de l’AS/RS est le scénario de référence de l’[outil de coût](/fr/tools/asrs-turnkey). Son contenu est dans [ce que coûtent 2 allées de plus](/fr/posts/what-drives-asrs-warehouse-cost) ; remplacez le chiffre classique par votre propre devis.
+Le chiffre de l’AS/RS est un exemple choisi pour cet article ; vous pouvez calculer le vôtre avec l’[outil de coût](/fr/tools/asrs-turnkey). Les postes de coût sont dans [ce que coûtent 2 allées de plus](/fr/posts/what-drives-asrs-warehouse-cost) ; remplacez le chiffre classique par votre propre devis.
 
 | Économie annuelle | Calcul | Montant |
 |---|---|---:|
@@ -54,7 +54,7 @@ Le chiffre de l’AS/RS est le scénario de référence de l’[outil de coût](
 | Assurance supplémentaire | devis | 43 000 € |
 | **Coût total** | | **384 000 €** |
 
-L’économie nette annuelle est 2 016 000 − 384 000 = **1 632 000 €**. Le délai est 8 500 000 ÷ 1 632 000 = **5,2 ans**. Sans déduire les nouveaux coûts, il serait de 4,2 ans ; si une présentation montre un délai court, cherchez d’abord cette ligne. Entrez le prix de l’entrepôt de comparaison dans l’[outil](/fr/tools/asrs-turnkey) et vous verrez le même résultat.
+L’économie nette annuelle est 2 016 000 − 384 000 = **1 632 000 €**. Le délai est 8 500 000 ÷ 1 632 000 = **5,2 ans**. Sans déduire les nouveaux coûts, il serait de 4,2 ans ; si une présentation montre un délai court, cherchez d’abord cette ligne.
 
 ## Valeur de l’argent dans le temps
 

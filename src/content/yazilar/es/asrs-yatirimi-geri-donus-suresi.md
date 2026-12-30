@@ -37,7 +37,7 @@ Se comparan 2 opciones para una necesidad de 55.000 palés: un AS/RS autoportant
 | Almacén convencional de igual capacidad, estanterías y carretillas incluidas | 13.000.000 € |
 | **Inversión extra** | **8.500.000 €** |
 
-La cifra del AS/RS es el escenario de referencia de la [herramienta de coste](/es/tools/asrs-turnkey). Lo que contiene está en [cuánto cuestan 2 pasillos más](/es/posts/what-drives-asrs-warehouse-cost); cambie la cifra convencional por su propia oferta.
+La cifra del AS/RS es un ejemplo elegido para este artículo; puede obtener la suya con la [herramienta de coste](/es/tools/asrs-turnkey). Las partidas de coste están en [cuánto cuestan 2 pasillos más](/es/posts/what-drives-asrs-warehouse-cost); cambie la cifra convencional por su propia oferta.
 
 | Ahorro anual | Cálculo | Importe |
 |---|---|---:|
@@ -54,7 +54,7 @@ La cifra del AS/RS es el escenario de referencia de la [herramienta de coste](/e
 | Seguro adicional | oferta | 43.000 € |
 | **Coste total** | | **384.000 €** |
 
-El ahorro neto anual es 2.016.000 − 384.000 = **1.632.000 €**. La recuperación es 8.500.000 ÷ 1.632.000 = **5,2 años**. Sin restar los costes nuevos serían 4,2 años; si una presentación muestra un plazo corto, busque primero esta línea. Escriba el precio del almacén alternativo en la [herramienta](/es/tools/asrs-turnkey) y verá el mismo resultado.
+El ahorro neto anual es 2.016.000 − 384.000 = **1.632.000 €**. La recuperación es 8.500.000 ÷ 1.632.000 = **5,2 años**. Sin restar los costes nuevos serían 4,2 años; si una presentación muestra un plazo corto, busque primero esta línea.
 
 ## Valor del dinero en el tiempo
 

@@ -7,7 +7,7 @@ export type Tool = { slug: string; status: 'live' | 'beta' | 'planned'; tr: { na
 
 export const tools: Tool[] = [
   { slug: 'asrs-anahtar-teslim', status: 'live',
-    is: { tr: ["Teklif istemeden önce yatırımın büyüklüğünü görmek için", "5 dk · 7 temel girdi", "5.500 t, 55.000 palet: yaklaşık 21,5 M€ (21.12.2026)"], en: ["To size the investment before asking for quotes", "5 min · 7 basic inputs", "5,500 t, 55,000 pallets: about €21.5M (21 Dec 2026)"] },
+    is: { tr: ["Teklif istemeden önce yatırımın büyüklüğünü görmek için", "5 dk · 7 temel girdi", "950 t, 12.000 palet: yaklaşık 5,3 M€ (21.12.2026)"], en: ["To size the investment before asking for quotes", "5 min · 7 basic inputs", "950 t, 12,000 pallets: about €5.3M (21 Dec 2026)"] },
     tr: { name: 'Otomatik depo (AS/RS) yatırım bütçesi', text: 'Çelikten devreye almaya 100’ü aşkın kalemi fiyatlandırır. Her tutarın miktarını, birim fiyatını ve kaynağını görebilir, kendi teklifinizi girebilirsiniz.', tags: ['Maliyet', 'AS/RS', 'Canlı veri'] },
     en: { name: 'Automated warehouse (AS/RS) investment budget', text: 'Prices more than 100 items from steel to commissioning. Each amount shows its quantity, unit price and source, and you can enter your own quotes.', tags: ['Cost', 'AS/RS', 'Live data'] } },
   { slug: 'fiyat-farki', status: 'live',

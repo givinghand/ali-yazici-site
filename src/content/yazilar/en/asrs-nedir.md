@@ -57,7 +57,7 @@ More pallets fit on the same plot, there is less manual handling, and the addres
 
 The racking decides how many pallets you store; the cycle time decides how many you move per hour. Example: 75 pallets come in and 75 go out per hour, 150 movements in total. If one machine makes 25 double cycles per hour it moves 50 pallets. Assume it is productively used 85% of the time: 150 ÷ (50 × 0.85) = 3.5, so at least **4 machines**.
 
-If the same warehouse needs 6 aisles to store 55,000 pallets, this layout needs 6 machines for 6 aisles. Then check the peak hour: 6 × 50 × 0.85 = 255 movements, which is above the 150 required. In the opposite case, few pallets and many movements, aisles are added for speed. The budget effect of each extra aisle is in the [comparison of 6 and 8 aisles](/en/posts/what-drives-asrs-warehouse-cost#6-versus-8-aisles).
+If the same warehouse needs 4 aisles to store 12,000 pallets, this layout needs 4 machines for 4 aisles. Then check the peak hour: 4 × 50 × 0.85 = 170 movements, which is above the 150 required. In the opposite case, few pallets and many movements, aisles are added for speed. The budget effect of each extra aisle is in the [comparison of 4 and 6 aisles](/en/posts/what-drives-asrs-warehouse-cost#4-versus-6-aisles).
 
 ## Types of AS/RS
 

@@ -57,7 +57,7 @@ Bei 30 m Höhe sind das 30 ÷ 5 = 6 Abschnitte: 12 Diagonalen und 6 Riegel in ei
 
 <div data-gorsel="asrs-ankraj"></div>
 
-Je Stütze werden **4 Anker** gezählt. Bohren, Verbundanker, Drehmomentprüfung und Vergussmörtel unter der Fußplatte sind getrennte Arbeiten, doch jede Menge beginnt bei der Zahl der Stützen. Ein Lager mit 2.448 Stützen braucht 9.792 Anker. Was an einem Fuß nach nichts aussieht, wird mal 2.448 zu Wochen.
+Je Stütze werden **4 Anker** gezählt. Bohren, Verbundanker, Drehmomentprüfung und Vergussmörtel unter der Fußplatte sind getrennte Arbeiten, doch jede Menge beginnt bei der Zahl der Stützen. Ein Lager mit 1.000 Stützen braucht 4.000 Anker. Was an einem Fuß nach nichts aussieht, wird mal 1.000 zu Wochen.
 
 ## Unsere Annahmen
 
@@ -90,4 +90,4 @@ Ja. Das Regal ist das Tragwerk und gilt deshalb als Gebäude. Klären Sie die Un
 Das ist eine Frage der Bemessung. Die Erdbebenbemessung des Regals folgt EN 16681 und der örtlichen Erdbebennorm; auch das Gleiten der Paletten auf den Traversen wird geprüft. Die Normen stehen im [Leitfaden zu AS/RS-Normen](/de/posts/asrs-standards-guide-fem-en-vdi).
 
 **Sind es wirklich Gassen plus eins?**
-Ja. 6 Gassen haben 12 Regalreihen: 2 Randreihen und 5 Paare. 2 Randlinien und 5 gemeinsame Linien ergeben 7.
+Ja. 4 Gassen haben 8 Regalreihen: 2 Randreihen und 3 Paare. 2 Randlinien und 3 gemeinsame Linien ergeben 5.

@@ -56,9 +56,9 @@ export const PROJE_SEC = [
   ['vardiyaProfil', 'Vardiya profili', 'Shift profile', [['gunduz', 'Yalnız gündüz, Pazar hariç', 'Day shift only, no Sundays'], ['pazar', 'Gündüz + Pazar mesaisi (×1,5)', 'Day + Sunday overtime (×1.5)'], ['cift', 'Çift vardiya + Pazar + ek saat', 'Double shift + Sunday + overtime']]],
 ];
 export const DEPO_TIPI = PROJE_SEC[0][3];
-// REFERANS PROJE (kullanıcı tanımı, 25 Ara 2026): 165 × 45 × 30 m, 6 koridor ve 6 istif makinesi, 5.500 t çelik, palet AS/RS (rack-clad),
-// Euro palet 55.000 kapasite, deprem modülü 2 kolonda bir, deprem kirişi ve çaprazı var. Araç örneği, testler ve yazılar bunu kullanır; değiştirme.
-export const REFERANS_PROJE = Object.freeze({ depoTipi: 'rackclad', derinlik: 'cift', paletTip: 'eur', palet: 55000, H: 30, koridor: 6, kat: 15, L: 165, W: 45, tonaj: 5500, ayak: 2448, deprem: 'iki', depKiris: true, depCapraz: true });
+// REFERANS PROJE (örnek veridir, gerçek bir projeyi temsil etmez): 100 × 31 × 18 m, 4 koridor ve 4 istif makinesi, 950 t çelik, palet AS/RS (rack-clad),
+// Euro palet 12.000 kapasite, deprem modülü 2 kolonda bir, deprem kirişi ve çaprazı var. Araç örneği, testler ve yazılar bunu kullanır; değiştirme.
+export const REFERANS_PROJE = Object.freeze({ depoTipi: 'rackclad', derinlik: 'cift', paletTip: 'eur', palet: 12000, H: 18, koridor: 4, kat: 8, L: 100, W: 31, tonaj: 950, ayak: 1000, deprem: 'iki', depKiris: true, depCapraz: true });
 // Onay kutuları: [anahtar, TR, EN]. Boşsa (eski kayıt) işaretli sayılır.
 export const PROJE_ONAY = [
   ['depKiris', 'Deprem kirişi var', 'Seismic beams present'],
@@ -434,7 +434,7 @@ export function etkiHaritasi() {
   const taban = (satirDolu) => {
     const S0 = bosDurum();
     // Ana parametreler referans projenin değerleriyle dolu; ikinciller boş kalır ki türetme zinciri görünsün
-    Object.assign(S0.proje, REFERANS_PROJE, { sicaklik: 'ortam', form: 'dik', vardiyaProfil: 'cift', yuk: 1000, hareket: 150, ankrajAyak: 4, ss: 0.8 });
+    Object.assign(S0.proje, REFERANS_PROJE, { sicaklik: 'ortam', form: 'dik', vardiyaProfil: 'cift', yuk: 1000, hareket: 35, ankrajAyak: 4, ss: 0.8 });
     Object.assign(S0.kur, { eurTl: 50, usdTl: 45, tarih: '2026-12-01', kaynak: 'etki' });
     if (satirDolu) for (const r of KALEMLER) for (const x of r.x || []) if (x[4] !== 'sel' && !['n', 'vay', 'm', 'kisi', 'verim'].includes(x[0])) S0.satir[r.k].x[x[0]] = 10;
     return S0;

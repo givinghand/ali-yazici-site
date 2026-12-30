@@ -8,10 +8,10 @@ import { SABLON_EN } from './adresler';
 export const YAZI_GORSEL: Record<string, Gorsel> = {
   koridor: {
     baslik: ['2 yerleşimin toplam bütçesi', 'Total budget of the 2 layouts'],
-    cubuk: [{ son: 19536744, sat: [
-      { ad: ['6 koridor, 6 makine', '6 aisles, 6 cranes'], p: [{ v: 16799502 }], txt: ['16.799.502 €', '€16,799,502'] },
-      { ad: ['8 koridor, 8 makine', '8 aisles, 8 cranes'], p: [{ v: 16799502 }, { v: 1503248, t: 'c' }], txt: ['18.302.750 €', '€18,302,750'] }] }],
-    fark: ['2 koridor ve 2 makine: +1.503.248 € (%8,9)', '2 aisles and 2 cranes: +€1,503,248 (8.9%)'] },
+    cubuk: [{ son: 6740000, sat: [
+      { ad: ['4 koridor, 4 makine', '4 aisles, 4 cranes'], p: [{ v: 5331019 }], txt: ['5.331.019 €', '€5,331,019'] },
+      { ad: ['6 koridor, 6 makine', '6 aisles, 6 cranes'], p: [{ v: 5331019 }, { v: 984117, t: 'c' }], txt: ['6.315.136 €', '€6,315,136'] }] }],
+    fark: ['2 koridor ve 2 makine: +984.117 € (%18,5)', '2 aisles and 2 cranes: +€984,117 (18.5%)'] },
   palet: {
     baslik: ['4 ana adım', '4 main steps'],
     adim: [

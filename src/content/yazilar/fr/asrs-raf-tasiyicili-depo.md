@@ -57,7 +57,7 @@ L’avant-projet pose 2 questions : y a-t-il des traverses sismiques, y a-t-il d
 
 <div data-gorsel="asrs-ankraj"></div>
 
-On compte **4 ancrages** par pied. Le perçage, le scellement chimique, le contrôle du couple et le mortier sous la platine sont des travaux distincts, mais chaque quantité part du nombre de pieds. Un entrepôt de 2 448 pieds demande 9 792 ancrages. Ce qui a l’air de rien sur 1 pied devient des semaines une fois multiplié par 2 448.
+On compte **4 ancrages** par pied. Le perçage, le scellement chimique, le contrôle du couple et le mortier sous la platine sont des travaux distincts, mais chaque quantité part du nombre de pieds. Un entrepôt de 1 000 pieds demande 4 000 ancrages. Ce qui a l’air de rien sur 1 pied devient des semaines une fois multiplié par 1 000.
 
 ## Nos hypothèses
 
@@ -90,4 +90,4 @@ Oui. Le rayonnage est la structure porteuse, il est donc traité comme un bâtim
 C’est une question de conception. Le calcul sismique du rayonnage suit l’EN 16681 et le règlement parasismique local ; le glissement des palettes sur les lisses est aussi vérifié. Les normes sont réunies dans le [guide des normes AS/RS](/fr/posts/asrs-standards-guide-fem-en-vdi).
 
 **Le nombre de lignes est-il vraiment égal aux allées plus une ?**
-Oui. 6 allées donnent 12 rangées : 2 rangées de rive et 5 paires dos à dos. 2 lignes de rive et 5 lignes communes font 7.
+Oui. 4 allées donnent 8 rangées : 2 rangées de rive et 3 paires dos à dos. 2 lignes de rive et 3 lignes communes font 5.

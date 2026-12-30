@@ -1,14 +1,14 @@
 ---
 title: "Aynı palet kapasitesinde 2 koridor daha kaç avro tutar?"
 seo: "ASRS depo maliyetini ne belirler?"
-description: "55.000 paletlik bir depoda 6 koridordan 8’e geçmek bütçeyi nasıl etkiler? Makine, ray ve otomasyon maliyetlerini karşılaştırın."
-answer: "55.000 palet hedefi ve yaklaşık 7.425 m² taban sabitken 6 koridordan 8’e geçmek örnek bütçeyi 1.503.248 € (%8,9) artırır; farkın yaklaşık %64'ü istif makinesi, ray ve konveyörden gelir. Genel bütçeyi ise kapasite ve geometri, çelik yapı, makine, yazılım, saha işleri, endeks ve kur ile kapsam belirler."
+description: "12.000 paletlik bir depoda 4 koridordan 6’ya geçmek bütçeyi nasıl etkiler? Makine, ray ve otomasyon maliyetlerini karşılaştırın."
+answer: "12.000 palet hedefi ve yaklaşık 3.100 m² taban sabitken 4 koridordan 6’ya geçmek örnek bütçeyi 984.117 € (%18,5) artırır; farkın yaklaşık %81'ü istif makinesi, ray ve konveyörden gelir. Genel bütçeyi ise kapasite ve geometri, çelik yapı, makine, yazılım, saha işleri, endeks ve kur ile kapsam belirler."
 date: 2026-11-27
 updated: 2026-12-29
 tags: [AS/RS, depo, maliyet, raf-sistemleri, teklif]
 ---
 
-55.000 palet hedefi ve aynı taban alanıyla 6 koridordan 8’e geçince örnek bütçe **1.503.248 avro** artıyor. Farkın hangi kısmı makineden, hangisi ray ve otomasyondan geliyor?
+12.000 palet hedefi ve aynı taban alanıyla 4 koridordan 6’ya geçince örnek bütçe **984.117 avro** artıyor. Farkın hangi kısmı makineden, hangisi ray ve otomasyondan geliyor?
 
 Otomatik depolama ve geri alma sistemi (**AS/RS**, aramalarda ASRS), depolama yüksekliğini artırarak aynı arsada daha fazla palet saklar. Önce bütçeyi kuran kalemlere, sonra bu karşılaştırmanın dökümüne bakalım. Kalem yapısı sitedeki [otomatik depo bütçe aracıyla](/araclar/asrs-anahtar-teslim) aynıdır.
 
@@ -45,26 +45,28 @@ Teklif ile sözleşme ve teslim arasındaki aylarda kur ve fiyat endeksleri değ
 
 Genel gider, kâr, beklenmeyen giderler ve KDV en sona eklenir. Kapsam belirsizse (örneğin bina dahil mi, yangın sistemi kimde) risk payı büyür. Teklif istemeden önce dahil ve hariç işleri tek tabloda yazın. Belirsiz bırakılan kalemler, sözleşme sonrasında ek bedel ve sorumluluk uyuşmazlığına dönüşebilir.
 
-## 6 ve 8 koridor
+## 4 ve 6 koridor
 
-Koridor sayısının etkisini görmek için palet hedefini (55.000), yüksekliği (30 m), kat sayısını (15), raf derinliğini (çift derinlikli) ve kapsamı sabit tutuyoruz. 2 yerleşim ayrı ayrı çizildi: 6 koridorda bina 165 × 45 m, 8 koridorda 126 × 58,9 m. Taban alanı ikisinde de yaklaşık 7.425 m², çelik 5.500 t, ayak sayısı 2.448'dir. Euro palet (800 × 1200) ile 2 yerleşime de 55.000 palet sığar. Her koridora bir istif makinesi ayrıldığı için makine sayısı da 6'dan 8'e çıkar.
+Koridor sayısının etkisini görmek için palet hedefini (12.000), yüksekliği (18 m), kat sayısını (8), raf derinliğini (çift derinlikli) ve kapsamı sabit tutuyoruz. 2 yerleşim ayrı ayrı çizildi: 4 koridorda bina 100 × 31 m, 6 koridorda 69 × 45 m. Taban alanı ikisinde de yaklaşık 3.100 m², çelik 950 t, ayak sayısı 1.000'dir. Euro palet (800 × 1200) ile 2 yerleşime de 12.000 palet sığar. Her koridora bir istif makinesi ayrıldığı için makine sayısı da 4’ten 6’ya çıkar.
 
 <div data-gorsel="koridor"></div>
 
-| Kalem | 6 koridor, 6 makine | 8 koridor, 8 makine | Fark |
+| Kalem | 4 koridor, 4 makine | 6 koridor, 6 makine | Fark |
 |---|---:|---:|---:|
-| Mekanik (istif makinesi, ray, konveyör, istasyon) | 3.140.450 € | 4.100.400 € | +959.950 € |
-| Çelik, montaj işçiliği ve vinç | 9.507.802 € | 9.705.439 € | +197.637 € |
-| Yazılım, elektrik, test | 714.594 € | 807.277 € | +92.683 € |
-| Diğer kalemler | 3.436.656 € | 3.689.634 € | +252.978 € |
-| **Toplam** | **16.799.502 €** | **18.302.750 €** | **+1.503.248 € (%8,9)** |
-| Palet başına | 305 € | 333 € | +28 € |
+| Mekanik (istif makinesi, ray, konveyör, istasyon) | 1.700.400 € | 2.496.250 € | +795.850 € |
+| Çelik, montaj işçiliği ve vinç | 1.805.497 € | 1.817.012 € | +11.515 € |
+| Yazılım, elektrik, test | 621.911 € | 714.594 € | +92.683 € |
+| Diğer kalemler | 1.203.211 € | 1.287.280 € | +84.069 € |
+| **Toplam** | **5.331.019 €** | **6.315.136 €** | **+984.117 € (%18,5)** |
+| Palet başına | 444 € | 526 € | +82 € |
 
-Farkın yaklaşık %64’ü mekanik kalemlerden, %6’sı yazılım, elektrik ve testten gelir. Vinç sayısı tonaja bağlı olduğu için 2 yerleşimde de 2 raylı kule vinç çalışır; artan montaj işçiliği bu yüzden süreyi 12 aydan 13 aya uzatır ve şantiye, teminat ve finansman kalemlerini de büyütür. Saatlik kapasiteyi karşılaştırmak için giriş ve çıkış noktalarındaki bekleme sürelerini de hesaplayın; makine sayısı tek başına sistemin çıkış hızını vermez. Aynı 6 koridora yedek amaçlı yedinci bir makine eklenirse toplam 17.191.283 € olur; ama bu makine başka koridora geçemiyorsa kapasite artmaz.
+Farkın yaklaşık %81’ü mekanik kalemlerden, %9’u yazılım, elektrik ve testten gelir. Tonaj 950 t olduğu için 2 yerleşimde de 1 raylı kule vinç çalışır; çelik montaj süresi ikisinde de yaklaşık 5 ay, proje süresi 11 aydır. Saatlik kapasiteyi karşılaştırmak için giriş ve çıkış noktalarındaki bekleme sürelerini de hesaplayın; makine sayısı tek başına sistemin çıkış hızını vermez. Aynı 4 koridora yedek amaçlı beşinci bir makine eklenirse toplam 5.628.069 € olur; ama bu makine başka koridora geçemiyorsa kapasite artmaz.
 
-**Fiyat tarihi ve kapsam:** 21.12.2026, 55,00 ₺/€. Raf taşıyıcılı çelik yapı, otomasyon, yazılım, yangın, mühendislik ve şantiye giderleri dahil; arsa, radye temel, çatı ve cephe kaplaması (işveren kapsamı), idari bina, kâr ve KDV hariç. Girdiler gerçek bir projeyi değil, hesap aracındaki referans senaryoyu gösterir.
+**Fiyat tarihi ve kapsam:** 21.12.2026, 55,00 ₺/€. Raf taşıyıcılı çelik yapı, otomasyon, yazılım, yangın, mühendislik ve şantiye giderleri dahil; arsa, radye temel, çatı ve cephe kaplaması (işveren kapsamı), idari bina, kâr ve KDV hariç.
 
-Aynı karşılaştırmayı araçta açabilirsiniz: [6 koridor](/araclar/asrs-anahtar-teslim/#?ornek=referans) · [8 koridor](/araclar/asrs-anahtar-teslim/#?koridor=8&L=126&W=58.9) · [6 koridor, 7 makine](/araclar/asrs-anahtar-teslim/#?koridor=6&makine=7).
+<p class="fine">* Referans proje verileri tamamen örnek olarak verilmiştir; gerçek bir projeyi temsil etmez.</p>
+
+Aynı karşılaştırmayı araçta açabilirsiniz: [4 koridor](/araclar/asrs-anahtar-teslim/#?ornek=referans) · [6 koridor](/araclar/asrs-anahtar-teslim/#?koridor=6&L=69&W=45) · [4 koridor, 5 makine](/araclar/asrs-anahtar-teslim/#?koridor=4&makine=5).
 
 ## Kendi deponuz için
 

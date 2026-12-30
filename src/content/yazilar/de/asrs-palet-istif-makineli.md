@@ -62,7 +62,7 @@ Bei einfachtiefer Lagerung ist jede Palette direkt erreichbar. Ein [Shuttle-Lage
 - Ein Gerät je Gasse deckt die Bewegungen je Stunde ab.
 - Die Paletten sind unbeschädigt und haben ein einheitliches Maß.
 
-In jeder Gasse arbeitet ein Gerät. Wächst der Umschlag, braucht es weitere Gassen; was das für das Budget bedeutet, zeigt der [Vergleich von 6 und 8 Gassen](/de/posts/what-drives-asrs-warehouse-cost#6-oder-8-gassen).
+In jeder Gasse arbeitet ein Gerät. Wächst der Umschlag, braucht es weitere Gassen; was das für das Budget bedeutet, zeigt der [Vergleich von 4 und 6 Gassen](/de/posts/what-drives-asrs-warehouse-cost#4-oder-6-gassen).
 
 ## Häufige Fragen
 

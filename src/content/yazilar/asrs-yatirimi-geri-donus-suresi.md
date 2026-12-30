@@ -38,7 +38,7 @@ Sonuç yıl cinsinden bir süredir. Yüzdeyle ifade edilen yatırım getirisiyle
 | Aynı kapasitede klasik depo, raf ve forklift dahil | 13.000.000 € |
 | **Ek yatırım** | **8.500.000 €** |
 
-AS/RS tarafındaki rakam [hesap aracının](/araclar/asrs-anahtar-teslim) referans senaryosudur. İçeriği [AS/RS depo maliyetini ne belirler?](/yazilar/asrs-depo-maliyetini-ne-belirler) yazısında; klasik depo bedelini kendi teklifinizle değiştirin.
+AS/RS tarafındaki rakam bu yazı için seçilmiş bir örnektir; kendi tutarınızı [hesap aracıyla](/araclar/asrs-anahtar-teslim) bulabilirsiniz. Maliyet kalemleri [AS/RS depo maliyetini ne belirler?](/yazilar/asrs-depo-maliyetini-ne-belirler) yazısında; klasik depo bedelini kendi teklifinizle değiştirin.
 
 | Yıllık tasarruf | Hesap | Tutar |
 |---|---|---:|
@@ -55,7 +55,7 @@ AS/RS tarafındaki rakam [hesap aracının](/araclar/asrs-anahtar-teslim) refera
 | Sigorta farkı | teklif | 43.000 € |
 | **Toplam gider** | | **384.000 €** |
 
-Net yıllık tasarruf 2.016.000 − 384.000 = **1.632.000 €**. Geri ödeme 8.500.000 ÷ 1.632.000 = **5,2 yıl**. Yeni giderler düşülmeseydi sonuç 4,2 yıl çıkardı; bir sunumda süre kısa görünüyorsa önce bu satırı arayın. [Hesap aracında](/araclar/asrs-anahtar-teslim) alternatif deponun bedelini girdiğinizde aynı sonucu görürsünüz. İlave işletme giderlerinin atlanması geri ödeme süresini olduğundan kısa gösterir.
+Net yıllık tasarruf 2.016.000 − 384.000 = **1.632.000 €**. Geri ödeme 8.500.000 ÷ 1.632.000 = **5,2 yıl**. Yeni giderler düşülmeseydi sonuç 4,2 yıl çıkardı; bir sunumda süre kısa görünüyorsa önce bu satırı arayın. İlave işletme giderlerinin atlanması geri ödeme süresini olduğundan kısa gösterir.
 
 ## Paranın zaman değeri
 

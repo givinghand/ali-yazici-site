@@ -78,10 +78,10 @@ const KAYNAKCA: { g: string; ad: string; en: string; url?: string; kul: string; 
   { g: 'std', ad: 'FEM 9.851: Otomatik depo sistemlerinde performans verileri ve çevrim süreleri', en: 'FEM 9.851: Performance data of S/R machines, cycle times', url: 'https://www.fem-eur.com/', kul: 'Koridor, istif makinesi sayısı ve kapasite kontrolleri', kule: 'Aisle, stacker crane count and capacity checks' },
   { g: 'std', ad: 'PMI, PMBOK Guide, 8. baskı (2025): Finans performans alanı', en: 'PMI, PMBOK Guide, 8th edition (2025): Finance performance domain', url: 'https://www.pmi.org/standards/pmbok', kul: 'Proje bütçesi: maliyet tahmini, risk payı, maliyet temel çizgisi, yönetim rezervi', kule: 'Project budget: cost estimates, contingency reserve, cost baseline, management reserve' },
   { g: 'std', ad: 'TBDY 2018: Türkiye Bina Deprem Yönetmeliği (AFAD deprem tehlike haritası, Ss)', en: 'TBDY 2018: Turkish Building Earthquake Code (AFAD hazard map, Ss)', url: 'https://tdth.afad.gov.tr/', kul: 'Deprem girdisi (Ss) ve deprem modülü uyarısı', kule: 'Seismic input (Ss) and seismic module check' },
-  { g: 'ref', ad: 'Referans proje: saha maliyet icmali ve günlük puantaj derlemesi (U), fiyatlandırma modeli (M), anonim kalibrasyon seti', en: 'Reference project: compiled site cost summary and daily timesheets (U), pricing model (M), anonymised calibration set', kul: 'Verimlilik, ekip payları, oranlar ve referans birim fiyatlar', kule: 'Productivities, crew shares, ratios and reference unit prices' },
+  { g: 'ref', ad: 'Kalibrasyon seti: saha maliyet icmali ve günlük puantaj derlemesi (U), fiyatlandırma modeli (M), anonim proje kayıtları', en: 'Calibration set: compiled site cost summary and daily timesheets (U), pricing model (M), anonymised project records', kul: 'Verimlilik, ekip payları, oranlar ve referans birim fiyatlar', kule: 'Productivities, crew shares, ratios and reference unit prices' },
   { g: 'ref', ad: 'Piyasa araştırması ve benzer proje teklifleri, Aralık 2026', en: 'Market survey and comparable project quotes, December 2026', kul: 'Durumu VARSAYIM olan referans fiyatlar', kule: 'Reference prices marked ASSUMED' },
 ];
-const KG: Record<string, [string, string]> = { veri: ['Veri ve endeksler (otomatik)', 'Data and indices (automatic)'], std: ['Standartlar ve yönetmelikler', 'Standards and codes'], ref: ['Referans proje', 'Reference project'] };
+const KG: Record<string, [string, string]> = { veri: ['Veri ve endeksler (otomatik)', 'Data and indices (automatic)'], std: ['Standartlar ve yönetmelikler', 'Standards and codes'], ref: ['Kalibrasyon seti', 'Calibration set'] };
 const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 ---
 <Base lang={lang} title={T('Otomatik Depo (AS/RS) Maliyeti Hesaplama – ASRS €/Palet', 'AS/RS Cost Calculator – Automated Warehouse €/Pallet')} description={T('Koridor sayısı ve çelik tonajıyla otomatik depo ön bütçesi çıkarın. Kendi tekliflerinizi referans fiyatlardan ayırın.', 'Build an early budget for an automated warehouse from the number of aisles and the steel tonnage. Keep your own quotes apart from the reference prices.')} darkTop>
@@ -126,9 +126,10 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
         <legend><b>01</b>{T("Depo ölçüleri ve kapasite", "Warehouse dimensions and capacity")}</legend>
         <p class="hint">{T('Yıldızlı alanlar ana parametrelerdir: depo tipi, saçak yüksekliği, koridor sayısı, raf derinliği, bina boyu, çelik tonajı ve ayak sayısı. Hepsi girilmeden hesap yapılmaz; motor bunları tahmin etmez. Bina eni raf ve koridor enlerinden hesaplanır (koridor × koridor eni + raflar + yan pay); girdiğiniz en yalnız kontrol içindir. Kat sayısı, göz sayısı, koridor eni ve palet tipi projeye göre değişir, girmeniz önerilir: boş kalırsa depo tipine göre kabul kullanılır (kat = yükseklik ÷ 2; koridor eni Euro palette 1,65 m, standartta 1,85 m). Kapasite girilmezse yerleşimden bulunur; palet tipi seçilmemişse standart ve Euro palete göre aralık gösterilir. Girilen değerler birbiriyle kontrol edilir ve tutarsızlık uyarı olarak gösterilir.', 'Starred fields are the main parameters: warehouse type, eaves height, number of aisles, rack depth, building length, steel tonnage and uprights. Nothing is calculated until all of them are entered; the engine does not guess them. The building width is calculated from rack and aisle widths (aisles × aisle width + racks + side allowance); the width you enter is only a check. Levels, bays, aisle width and pallet type vary by project and are best entered: left blank, a warehouse-type assumption is used (levels = height ÷ 2; aisle width 1.65 m for Euro pallets, 1.85 m for standard). If capacity is left blank it is found from the layout; without a pallet type it is shown as a range for standard and Euro pallets. The values are checked against each other and inconsistencies are shown as warnings.')}</p>
         <label class="row"><span>{T("Proje adı", "Project name")}</span><span class="in"><input name="p:ad" type="text" class="txt" placeholder={T("girilmedi", "not entered")} /></span></label>
-        <label class="row libsw"><span>{T("Referans proje", "Reference project")} <b class="ref-st" data-o="refSt">{T("açık", "on")}</b><small>{T("Açıkken boş bıraktığınız fiyatlar ve ikincil değerler referans projeden gelir; gri yazılar onun değerleridir. Ana parametreler her zaman sizden gelir. Kapatınca referans değerleri hesaptan çıkar; elle girdiğiniz bilgiler korunur.", "When on, prices and secondary values you leave blank come from the reference project; grey text shows its values. The main parameters always come from you. Switching it off removes the reference values; information you entered yourself is kept.")}</small></span>
+        <label class="row libsw"><span>{T("Referans proje", "Reference project")}* <b class="ref-st" data-o="refSt">{T("açık", "on")}</b><small>{T("Açıkken boş bıraktığınız fiyatlar ve ikincil değerler referans projeden gelir; gri yazılar onun değerleridir. Ana parametreler her zaman sizden gelir. Kapatınca referans değerleri hesaptan çıkar; elle girdiğiniz bilgiler korunur.", "When on, prices and secondary values you leave blank come from the reference project; grey text shows its values. The main parameters always come from you. Switching it off removes the reference values; information you entered yourself is kept.")}</small></span>
           <span class="sw"><input type="checkbox" name="kutuphane" checked /><i class="switch" aria-hidden="true"></i></span>
         </label>
+        <p class="ref-not"><small>{T("* Referans proje verileri tamamen örnek olarak verilmiştir; gerçek bir projeyi temsil etmez.", "* Reference project data are given purely as an example and do not represent a real project.")}</small></p>
         {[false, true].map((ayr) => {
           const sec = PROJE_SEC.filter((r: any) => TEMEL.includes(r[0]) !== ayr), gir = PROJE.filter((r: any) => TEMEL.includes(r[0]) !== ayr);
           const govde = (<Fragment>
@@ -665,6 +666,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .ref-st { font: 600 11px/1 var(--mono); text-transform: uppercase; letter-spacing: .05em; padding: 3px 7px; border-radius: 999px; background: color-mix(in srgb, var(--acc) 14%, transparent); color: var(--acc-ink); margin-left: 6px; vertical-align: 2px }
   .ref-st.off { background: color-mix(in srgb, var(--bad) 14%, transparent); color: var(--bad) }
   .libsw small { display: block; font-size: 12px; color: var(--ink-2); font-weight: 400 }
+  .ref-not small { display: block; font-size: 11px; line-height: 1.5; color: var(--ink-2) }
   .libn { display: block; font: 13px/1.5 var(--body); color: var(--ink-2); overflow-wrap: anywhere }
   .libn:empty { display: none }
   .libn a { color: inherit; text-decoration: underline dotted }
@@ -1493,10 +1495,10 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
       geriBtn.hidden = false;
       render();
     }
-    // Referans proje: 55.000 Euro palet, 30 m, 6 koridor çift derinlikli, 15 kat, 165 × 45 m, 5.500 t, 2.448 ayak
+    // Referans proje (örnek): 12.000 Euro palet, 18 m, 4 koridor çift derinlikli, 8 kat, 100 × 31 m, 950 t, 1.000 ayak
     const REF_ANA = REFERANS_PROJE;
     const referans = (ek: Record<string, number> = {}, not?: string) => ornekYukle((S) => { Object.assign(S.proje, { ad: Tr('Referans proje', 'Reference project') }, REF_ANA, ek); },
-      not || Tr('Referans proje yüklü: 165 × 45 m, 30 m, 15 kat, 6 koridor, 55.000 Euro palet, 5.500 t. Kur ve endeksler güncel.', 'Reference project loaded: 165 × 45 m, 30 m, 15 levels, 6 aisles, 55,000 Euro pallets, 5,500 t. Current exchange rate and indices.'));
+      not || Tr('Referans proje yüklü: 100 × 31 m, 18 m, 8 kat, 4 koridor, 12.000 Euro palet, 950 t. Kur ve endeksler güncel.', 'Reference project loaded: 100 × 31 m, 18 m, 8 levels, 4 aisles, 12,000 Euro pallets, 950 t. Current exchange rate and indices.'));
 
     // ------------------------------------------------ canlı şerit ve TCMB kuru
     function ticker() {
@@ -1562,7 +1564,8 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
     // Sayfa referans projeyle açılır. Kendi girdileriniz kayıtlıysa onlar gelir; ana ölçüleri boş ya da eski referans tanımıyla kalmış kayıt referansın önüne geçmez.
     const refDurum = () => { const S: any = bosDurum(); Object.assign(S.proje, { ad: Tr('Referans proje', 'Reference project') }, REFERANS_PROJE); S.refImza = REF_IMZA; return S; };
     const anaBos = (x: any) => !x?.proje || ['H', 'koridor', 'L', 'tonaj', 'ayak'].every((k) => !(Number(x.proje[k]) > 0));
-    const eskiRef = (x: any) => x?.refImza !== REF_IMZA && ['L', 'W', 'H', 'koridor', 'tonaj', 'ayak'].every((k) => Number(x?.proje?.[k]) === (REFERANS_PROJE as any)[k]);
+    const imzaRef = (s: string) => { try { return JSON.parse(s); } catch { return null; } };
+    const eskiRef = (x: any) => { if (x?.refImza === REF_IMZA) return false; const r: any = imzaRef(x?.refImza) ?? REFERANS_PROJE; return ['L', 'W', 'H', 'koridor', 'tonaj', 'ayak'].every((k) => Number(x?.proje?.[k]) === r[k]); };
     if (saved?.surum && !anaBos(saved) && !eskiRef(saved)) { try { write(saved); } catch { write(refDurum()); } }
     else { write(refDurum()); $('#ornek-not').textContent = Tr('Referans projeyle açıldı. Değerleri değiştirerek kendi projenizi hesaplayabilirsiniz; silgi tüm girdileri boşaltır.', 'Opened with the reference project. Change the values to cost your own project; the eraser clears all inputs.'); }
     render(false);

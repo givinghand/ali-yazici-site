@@ -37,7 +37,7 @@ Für einen Bedarf von 55.000 Paletten werden 2 Lösungen verglichen: ein AS/RS i
 | Konventionelles Lager gleicher Kapazität, mit Regalen und Staplern | 13.000.000 € |
 | **Mehrinvestition** | **8.500.000 €** |
 
-Die Zahl für das AS/RS ist das Referenzszenario des [Kostenwerkzeugs](/de/tools/asrs-turnkey). Was darin enthalten ist, steht unter [was 2 Gassen mehr kosten](/de/posts/what-drives-asrs-warehouse-cost); den konventionellen Wert ersetzen Sie durch Ihr eigenes Angebot.
+Die Zahl für das AS/RS ist ein für diesen Beitrag gewähltes Beispiel; Ihren eigenen Wert ermitteln Sie mit dem [Kostenwerkzeug](/de/tools/asrs-turnkey). Die Kostenpositionen stehen unter [was 2 Gassen mehr kosten](/de/posts/what-drives-asrs-warehouse-cost); den konventionellen Wert ersetzen Sie durch Ihr eigenes Angebot.
 
 | Jährliche Ersparnis | Rechnung | Betrag |
 |---|---|---:|
@@ -54,7 +54,7 @@ Die Zahl für das AS/RS ist das Referenzszenario des [Kostenwerkzeugs](/de/tools
 | Zusätzliche Versicherung | Angebot | 43.000 € |
 | **Kosten gesamt** | | **384.000 €** |
 
-Die jährliche Nettoersparnis ist 2.016.000 − 384.000 = **1.632.000 €**. Die Amortisation beträgt 8.500.000 ÷ 1.632.000 = **5,2 Jahre**. Ohne Abzug der neuen Kosten wären es 4,2 Jahre; zeigt eine Präsentation eine kurze Zeit, suchen Sie zuerst diese Zeile. Tragen Sie den Preis des Vergleichslagers im [Werkzeug](/de/tools/asrs-turnkey) ein, und Sie sehen dasselbe Ergebnis.
+Die jährliche Nettoersparnis ist 2.016.000 − 384.000 = **1.632.000 €**. Die Amortisation beträgt 8.500.000 ÷ 1.632.000 = **5,2 Jahre**. Ohne Abzug der neuen Kosten wären es 4,2 Jahre; zeigt eine Präsentation eine kurze Zeit, suchen Sie zuerst diese Zeile.
 
 ## Zeitwert des Geldes
 

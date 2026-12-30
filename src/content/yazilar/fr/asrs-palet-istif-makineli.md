@@ -62,7 +62,7 @@ En simple profondeur, chaque palette est directement accessible. Un [entrepôt �
 - Une machine par allée couvre les mouvements par heure.
 - Les palettes sont en bon état et de même dimension.
 
-Une machine travaille dans chaque allée. Quand les mouvements augmentent, il faut ajouter des allées ; la [comparaison de 6 et 8 allées](/fr/posts/what-drives-asrs-warehouse-cost#6-ou-8-allées) en montre l’effet sur le budget.
+Une machine travaille dans chaque allée. Quand les mouvements augmentent, il faut ajouter des allées ; la [comparaison de 4 et 6 allées](/fr/posts/what-drives-asrs-warehouse-cost#4-ou-6-allées) en montre l’effet sur le budget.
 
 ## Questions fréquentes
 

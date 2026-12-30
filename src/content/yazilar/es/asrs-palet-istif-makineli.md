@@ -62,7 +62,7 @@ En simple profundidad se llega directamente a cada palé. Un [almacén con shutt
 - Una máquina por pasillo cubre los movimientos por hora.
 - Los palés están en buen estado y tienen la misma medida.
 
-En cada pasillo trabaja una máquina. Si crecen los movimientos, hay que añadir pasillos; la [comparación de 6 y 8 pasillos](/es/posts/what-drives-asrs-warehouse-cost#6-u-8-pasillos) muestra su efecto en el presupuesto.
+En cada pasillo trabaja una máquina. Si crecen los movimientos, hay que añadir pasillos; la [comparación de 4 y 6 pasillos](/es/posts/what-drives-asrs-warehouse-cost#4-u-6-pasillos) muestra su efecto en el presupuesto.
 
 ## Preguntas frecuentes
 

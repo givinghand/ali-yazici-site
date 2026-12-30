@@ -1,14 +1,14 @@
 ---
 title: "Ce que coûtent 2 allées de plus à capacité égale"
 seo: "De quoi dépend le coût d’un entrepôt AS/RS ?"
-description: "Comment le passage de 6 à 8 allées change-t-il le budget d’un entrepôt de 55 000 palettes ? Transstockeurs, rails et automatisme comparés."
-answer: "Avec un objectif de 55 000 palettes et une emprise d’environ 7 425 m² inchangés, passer de 6 à 8 allées augmente le budget de l’exemple de 1 503 248 € (8,9 %) ; environ 64 % de l’écart vient des transstockeurs, des rails et des convoyeurs. Le budget total dépend de la capacité et de la géométrie, de l’acier, des machines, du logiciel, des travaux, des indices, des taux de change et du périmètre."
+description: "Comment le passage de 4 à 6 allées change-t-il le budget d’un entrepôt de 12 000 palettes ? Transstockeurs, rails et automatisme comparés."
+answer: "Avec un objectif de 12 000 palettes et une emprise d’environ 3 100 m² inchangés, passer de 4 à 6 allées augmente le budget de l’exemple de 984 117 € (18,5 %) ; environ 81 % de l’écart vient des transstockeurs, des rails et des convoyeurs. Le budget total dépend de la capacité et de la géométrie, de l’acier, des machines, du logiciel, des travaux, des indices, des taux de change et du périmètre."
 date: 2026-11-27
 updated: 2026-12-26
 tags: [AS/RS, entrepôt, coût, rayonnage, appel d’offres]
 ---
 
-Avec un objectif de 55 000 palettes et la même emprise, le budget de l’exemple augmente de **1 503 248 €** quand on passe de 6 allées à 8. Quelle part vient des transstockeurs, et quelle part des rails et de l’automatisme ?
+Avec un objectif de 12 000 palettes et la même emprise, le budget de l’exemple augmente de **984 117 €** quand on passe de 4 allées à 6. Quelle part vient des transstockeurs, et quelle part des rails et de l’automatisme ?
 
 Un système automatisé de stockage et de déstockage (**AS/RS**) utilise la hauteur : des rayonnages plus hauts peuvent créer plus d’emplacements sur la même emprise. Nous commençons par les postes du budget, puis nous détaillons cette comparaison. La structure est celle de l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey).
 
@@ -44,26 +44,28 @@ Entre l’offre, le contrat et la remise, les taux de change et les indices de p
 
 Frais généraux, marge, aléas et TVA s’ajoutent en dernier. Si le périmètre est flou (le bâtiment est-il compris, qui fournit la protection incendie ?), la provision pour risque grandit. Avant de consulter, listez dans un tableau ce qui est compris et ce qui ne l’est pas.
 
-## 6 ou 8 allées
+## 4 ou 6 allées
 
-Pour voir l’effet du nombre d’allées, nous gardons constants l’objectif (55 000 palettes), la hauteur (30 m), le nombre de niveaux (15), la profondeur (double) et le périmètre. 2 implantations ont été dessinées à part : avec 6 allées, le bâtiment fait 165 × 45 m, avec 8 allées 126 × 58,9 m. L’emprise est d’environ 7 425 m² dans les 2 cas, l’acier de 5 500 t, et il y a 2 448 montants. Avec des palettes Europe (800 × 1200), les 2 contiennent 55 000 palettes. Chaque allée a son transstockeur ; le nombre de machines passe donc de 6 à 8.
+Pour voir l’effet du nombre d’allées, nous gardons constants l’objectif (12 000 palettes), la hauteur (18 m), le nombre de niveaux (8), la profondeur (double) et le périmètre. 2 implantations ont été dessinées à part : avec 4 allées, le bâtiment fait 100 × 31 m, avec 6 allées 69 × 45 m. L’emprise est d’environ 3 100 m² dans les 2 cas, l’acier de 950 t, et il y a 1 000 montants. Avec des palettes Europe (800 × 1200), les 2 contiennent 12 000 palettes. Chaque allée a son transstockeur ; le nombre de machines passe donc de 4 à 6.
 
 <div data-gorsel="koridor"></div>
 
-| Poste | 6 allées, 6 transstockeurs | 8 allées, 8 transstockeurs | Écart |
+| Poste | 4 allées, 4 transstockeurs | 6 allées, 6 transstockeurs | Écart |
 |---|---:|---:|---:|
-| Mécanique (transstockeurs, rails, convoyeurs, postes) | 3 140 450 € | 4 100 400 € | +959 950 € |
-| Acier, main-d’œuvre de montage et grutage | 9 507 802 € | 9 705 439 € | +197 637 € |
-| Logiciel, électricité, essais | 714 594 € | 807 277 € | +92 683 € |
-| Autres postes | 3 436 656 € | 3 689 634 € | +252 978 € |
-| **Total** | **16 799 502 €** | **18 302 750 €** | **+1 503 248 € (8,9 %)** |
-| Par palette | 305 € | 333 € | +28 € |
+| Mécanique (transstockeurs, rails, convoyeurs, postes) | 1 700 400 € | 2 496 250 € | +795 850 € |
+| Acier, main-d’œuvre de montage et grutage | 1 805 497 € | 1 817 012 € | +11 515 € |
+| Logiciel, électricité, essais | 621 911 € | 714 594 € | +92 683 € |
+| Autres postes | 1 203 211 € | 1 287 280 € | +84 069 € |
+| **Total** | **5 331 019 €** | **6 315 136 €** | **+984 117 € (18,5 %)** |
+| Par palette | 444 € | 526 € | +82 € |
 
-Environ 64 % de l’écart viennent de la mécanique et 6 % du logiciel, de l’électricité et des essais. Le nombre de grues à tour dépend du tonnage, les 2 implantations en utilisent donc 2 sur rails ; la main-d’œuvre supplémentaire allonge alors le planning de 12 à 13 mois et augmente aussi les frais de chantier, de caution et de financement. Pour comparer le débit horaire, comptez l’attente aux postes d’entrée et de sortie ; le nombre de machines seul ne donne pas le débit du système. Ajouter une septième machine de réserve aux mêmes 6 allées porte le total à 17 191 283 € ; si elle ne peut pas changer d’allée, la capacité n’augmente pas.
+Environ 81 % de l’écart viennent de la mécanique et 9 % du logiciel, de l’électricité et des essais. Avec 950 t d’acier, les 2 implantations utilisent 1 grue à tour sur rails ; le montage dure environ 5 mois et le planning 11 mois dans les 2 cas. Pour comparer le débit horaire, comptez l’attente aux postes d’entrée et de sortie ; le nombre de machines seul ne donne pas le débit du système. Ajouter une cinquième machine de réserve aux mêmes 4 allées porte le total à 5 628 069 € ; si elle ne peut pas changer d’allée, la capacité n’augmente pas.
 
-**Date des prix et périmètre :** 21 décembre 2026, 55,00 ₺/€. Compris : charpente autoportante, automatisme, logiciel, protection incendie, études et frais de chantier ; non compris : terrain, radier, toiture et bardage (à la charge du client), bâtiment de bureaux, marge et TVA. Les données sont le scénario de référence de l’outil, pas un projet réel.
+**Date des prix et périmètre :** 21 décembre 2026, 55,00 ₺/€. Compris : charpente autoportante, automatisme, logiciel, protection incendie, études et frais de chantier ; non compris : terrain, radier, toiture et bardage (à la charge du client), bâtiment de bureaux, marge et TVA.
 
-Vous pouvez ouvrir la même comparaison dans l’outil : [6 allées](/fr/tools/asrs-turnkey/#?ornek=referans) · [8 allées](/fr/tools/asrs-turnkey/#?koridor=8&L=126&W=58.9) · [6 allées, 7 transstockeurs](/fr/tools/asrs-turnkey/#?koridor=6&makine=7).
+<p class="fine">* Les données du projet de référence sont données à titre d’exemple et ne représentent pas un projet réel.</p>
+
+Vous pouvez ouvrir la même comparaison dans l’outil : [4 allées](/fr/tools/asrs-turnkey/#?ornek=referans) · [6 allées](/fr/tools/asrs-turnkey/#?koridor=6&L=69&W=45) · [4 allées, 5 transstockeurs](/fr/tools/asrs-turnkey/#?koridor=4&makine=5).
 
 ## Pour votre entrepôt
 

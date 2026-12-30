@@ -57,7 +57,7 @@ Auf dieselbe Fläche passen mehr Paletten, es gibt weniger Handarbeit, und der P
 
 Das Regal bestimmt, wie viele Paletten Sie lagern; die Spielzeit, wie viele Sie je Stunde bewegen. Beispiel: Je Stunde kommen 75 Paletten und gehen 75, zusammen 150 Bewegungen. Macht ein Gerät 25 Doppelspiele je Stunde, bewegt es 50 Paletten. Angenommen, es arbeitet 85 % der Zeit produktiv: 150 ÷ (50 × 0,85) = 3,5, also mindestens **4 Geräte**.
 
-Braucht dasselbe Lager für 55.000 Paletten 6 Gassen, sind es in dieser Anordnung 6 Geräte für 6 Gassen. Prüfen Sie dann die Spitzenstunde: 6 × 50 × 0,85 = 255 Bewegungen, mehr als die nötigen 150. Im umgekehrten Fall, wenige Paletten und viele Bewegungen, kommen Gassen für die Leistung hinzu. Was jede weitere Gasse kostet, zeigt der [Vergleich von 6 und 8 Gassen](/de/posts/what-drives-asrs-warehouse-cost#6-oder-8-gassen).
+Braucht dasselbe Lager für 12.000 Paletten 4 Gassen, sind es in dieser Anordnung 4 Geräte für 4 Gassen. Prüfen Sie dann die Spitzenstunde: 4 × 50 × 0,85 = 170 Bewegungen, mehr als die nötigen 150. Im umgekehrten Fall, wenige Paletten und viele Bewegungen, kommen Gassen für die Leistung hinzu. Was jede weitere Gasse kostet, zeigt der [Vergleich von 4 und 6 Gassen](/de/posts/what-drives-asrs-warehouse-cost#4-oder-6-gassen).
 
 ## Arten von AS/RS
 

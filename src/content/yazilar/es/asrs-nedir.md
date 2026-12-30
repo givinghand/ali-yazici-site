@@ -57,7 +57,7 @@ Caben más palés en la misma parcela, hay menos manipulación y la dirección d
 
 La estantería decide cuántos palés se guardan; el tiempo de ciclo, cuántos se mueven por hora. Ejemplo: entran 75 palés y salen 75 por hora, 150 movimientos. Si una máquina hace 25 ciclos dobles por hora, mueve 50 palés. Suponiendo que trabaja útil el 85 % del tiempo: 150 ÷ (50 × 0,85) = 3,5, es decir, al menos **4 máquinas**.
 
-Si el mismo almacén necesita 6 pasillos para 55.000 palés, esta distribución pide 6 máquinas para 6 pasillos. Compruebe luego la hora punta: 6 × 50 × 0,85 = 255 movimientos, por encima de los 150 pedidos. En el caso contrario, pocos palés y muchos movimientos, se añaden pasillos por velocidad. El efecto de cada pasillo en el presupuesto está en la [comparación de 6 y 8 pasillos](/es/posts/what-drives-asrs-warehouse-cost#6-u-8-pasillos).
+Si el mismo almacén necesita 4 pasillos para 12.000 palés, esta distribución pide 4 máquinas para 4 pasillos. Compruebe luego la hora punta: 4 × 50 × 0,85 = 170 movimientos, por encima de los 150 pedidos. En el caso contrario, pocos palés y muchos movimientos, se añaden pasillos por velocidad. El efecto de cada pasillo en el presupuesto está en la [comparación de 4 y 6 pasillos](/es/posts/what-drives-asrs-warehouse-cost#4-u-6-pasillos).
 
 ## Tipos de AS/RS
 

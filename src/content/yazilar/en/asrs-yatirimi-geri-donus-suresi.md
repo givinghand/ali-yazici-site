@@ -37,7 +37,7 @@ The result is a period in years. Do not confuse it with return on investment (RO
 | Conventional warehouse of the same capacity, racking and forklifts included | €13,000,000 |
 | **Extra investment** | **€8,500,000** |
 
-The AS/RS figure is the reference scenario of the [cost tool](/en/tools/asrs-turnkey). What it contains is in [what 2 more aisles cost](/en/posts/what-drives-asrs-warehouse-cost); replace the conventional figure with your own quote.
+The AS/RS figure is an example chosen for this article; you can find your own with the [cost tool](/en/tools/asrs-turnkey). The cost items are explained in [what 2 more aisles cost](/en/posts/what-drives-asrs-warehouse-cost); replace the conventional figure with your own quote.
 
 | Annual saving | Calculation | Amount |
 |---|---|---:|
@@ -54,7 +54,7 @@ The AS/RS figure is the reference scenario of the [cost tool](/en/tools/asrs-tur
 | Extra insurance | quote | €43,000 |
 | **Total cost** | | **€384,000** |
 
-The net annual saving is 2,016,000 − 384,000 = **€1,632,000**. Payback is 8,500,000 ÷ 1,632,000 = **5.2 years**. Without deducting the new costs it would be 4.2 years; if a presentation shows a short period, look for this line first. Enter the price of the alternative warehouse in the [tool](/en/tools/asrs-turnkey) and you will see the same result.
+The net annual saving is 2,016,000 − 384,000 = **€1,632,000**. Payback is 8,500,000 ÷ 1,632,000 = **5.2 years**. Without deducting the new costs it would be 4.2 years; if a presentation shows a short period, look for this line first.
 
 ## Time value of money
 

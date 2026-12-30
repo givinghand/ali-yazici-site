@@ -57,7 +57,7 @@ On loge plus de palettes sur le même terrain, avec moins de manutention, et l�
 
 Le rayonnage décide combien de palettes on stocke ; le temps de cycle, combien on en déplace par heure. Exemple : 75 palettes entrent et 75 sortent par heure, soit 150 mouvements. Si une machine fait 25 cycles doubles par heure, elle déplace 50 palettes. En supposant 85 % de temps utile : 150 ÷ (50 × 0,85) = 3,5, donc au moins **4 machines**.
 
-Si le même entrepôt demande 6 allées pour 55 000 palettes, cette implantation veut 6 machines pour 6 allées. Vérifiez ensuite l’heure de pointe : 6 × 50 × 0,85 = 255 mouvements, au-dessus des 150 demandés. Dans le cas inverse, peu de palettes et beaucoup de mouvements, on ajoute des allées pour la vitesse. L’effet de chaque allée sur le budget est dans la [comparaison de 6 et 8 allées](/fr/posts/what-drives-asrs-warehouse-cost#6-ou-8-allées).
+Si le même entrepôt demande 4 allées pour 12 000 palettes, cette implantation veut 4 machines pour 4 allées. Vérifiez ensuite l’heure de pointe : 4 × 50 × 0,85 = 170 mouvements, au-dessus des 150 demandés. Dans le cas inverse, peu de palettes et beaucoup de mouvements, on ajoute des allées pour la vitesse. L’effet de chaque allée sur le budget est dans la [comparaison de 4 et 6 allées](/fr/posts/what-drives-asrs-warehouse-cost#4-ou-6-allées).
 
 ## Types d’AS/RS
 

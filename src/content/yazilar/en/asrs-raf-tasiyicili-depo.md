@@ -57,7 +57,7 @@ At 30 m, 30 ÷ 5 = 6 sections: 12 braces and 6 beams in one module. Placing and 
 
 <div data-gorsel="asrs-ankraj"></div>
 
-Count **4 anchors** per upright. Drilling, chemical anchors, torque checks and the grout under the base plate are separate jobs, but the quantity of each starts from the number of uprights. A warehouse with 2,448 uprights needs 9,792 anchors. What looks like nothing at one foot turns into weeks once you multiply it by 2,448.
+Count **4 anchors** per upright. Drilling, chemical anchors, torque checks and the grout under the base plate are separate jobs, but the quantity of each starts from the number of uprights. A warehouse with 1,000 uprights needs 4,000 anchors. What looks like nothing at one foot turns into weeks once you multiply it by 1,000.
 
 ## Design assumptions
 
@@ -90,4 +90,4 @@ Yes. The racking is the load-bearing structure, so it is treated as a building. 
 That is a design matter. The seismic design of the racking follows EN 16681 and the local earthquake code, and pallets sliding on the beams are assessed as well. The [AS/RS standards guide](/en/posts/asrs-standards-guide-fem-en-vdi) lists the standards.
 
 **Is the number of lines really the number of aisles plus one?**
-Yes. 6 aisles have 12 rack rows: 2 edge rows and 5 back-to-back pairs. 2 edge lines and 5 shared lines make 7.
+Yes. 4 aisles have 8 rack rows: 2 edge rows and 3 back-to-back pairs. 2 edge lines and 3 shared lines make 5.

@@ -58,7 +58,7 @@ body.oku :is(.prose, .dt-m) > .not { max-width: none }
 .dt.yazi { padding-top: clamp(40px, 5vw, 64px) }
 .dt.yazi .ptoc ol { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); column-gap: 36px }
 /* Yazıda üstte içindekiler şeridi de durur; sağ sütun onun altında kalır */
-.dt-s.dt-yazi { top: calc(var(--ust, 126px) + 16px); max-height: calc(100vh / .85 - var(--ust, 126px) - 40px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin }
+.dt-s.dt-yazi { top: calc(var(--ust, 126px) + 16px); max-height: calc(100vh - var(--ust, 126px) - 40px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin }
 .dt-nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; margin-top: 40px; padding-top: 18px; border-top: 1.5px solid var(--ink) }
 @media (max-width: 960px) { .dt { grid-template-columns: minmax(0, 1fr) } .dt-s { position: static; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)) } }
 @media (max-width: 960px) { .dt-s.dt-yazi { display: none } }

@@ -214,7 +214,9 @@ export function listen(): Clean {
     // Yazının başladığı kenar: Arapçada sağ, sağ sütun orada solda kalır
     const sagda = document.documentElement.dir === 'rtl', en = document.documentElement.clientWidth;
     const bos = p ? (sagda ? en - p.right : p.left) : 0;
-    const yan = bos >= 72 && innerHeight >= 480; // 56 px çubuk ve iki yanında boşluk
+    // Çubuk rem ile ölçülür: geniş ekranda kök yazı boyutuyla birlikte büyür
+    const k = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16;
+    const yan = bos >= 72 * k && innerHeight >= 480; // 56 px çubuk ve iki yanında boşluk
     if (yan !== box.classList.contains('side')) { tasi(false, false); box.classList.remove('side'); }
     const ust = ustKenar();
     box.style.setProperty('--ls-ust', `${Math.round(ust)}px`);
@@ -232,11 +234,11 @@ export function listen(): Clean {
     box.classList.toggle('oynar', oynuyor);
     box.classList.toggle('on', yan ? oynuyor : cubuk);
     document.documentElement.classList.toggle('listen-dock', cubuk && !dar.matches);
-    const ara = Math.min(24, bos - 64);
-    let x = yan ? (sagda ? p!.right + ara : p!.left - 56 - ara) : 0;
+    const ara = Math.min(24 * k, bos - 64 * k);
+    let x = yan ? (sagda ? p!.right + ara : p!.left - 56 * k - ara) : 0;
     // Sayfa başlığı ekrandayken (yazı henüz aşağıda) çubuk başlık metninin de soluna çekilir
     const h1 = yan && p!.top > innerHeight * 0.6 ? document.querySelector('.phead h1, .pp-head h1') : null;
-    if (h1) x = sagda ? Math.min(en - 64, Math.max(x, h1.getBoundingClientRect().right + 16)) : Math.max(8, Math.min(x, h1.getBoundingClientRect().left - 72));
+    if (h1) x = sagda ? Math.min(en - 64 * k, Math.max(x, h1.getBoundingClientRect().right + 16)) : Math.max(8, Math.min(x, h1.getBoundingClientRect().left - 72 * k));
     box.style.left = yan ? `${Math.round(x)}px` : '';
     box.classList.toggle('gor', yan && (oynuyor || (p!.top < innerHeight * 0.6 && p!.bottom > innerHeight * 0.5)));
     fab.setAttribute('aria-label', play.dataset.lPlay || '');

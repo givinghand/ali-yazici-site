@@ -172,7 +172,9 @@ export function subnav(): Clean {
   // Üstte duran çubukların toplam yüksekliği: menü ve bu şerit.
   // Başlıkların scroll-margin-top değeri de aynı sayıdan gelir (pages.css → --ust).
   const ustler = () => (nav?.offsetHeight || 68) + bar.offsetHeight;
-  const ustYaz = () => root.style.setProperty('--ust', `${ustler()}px`);
+  // Değişken yalnız onu kullanan öğelere yazılır: kök öğeye yazılınca bütün sayfanın stili yeniden hesaplanıyordu
+  const ustHedef = [...document.querySelectorAll<HTMLElement>('main :is(.prose, .cs-main, .dt-s.dt-yazi)')];
+  const ustYaz = () => { if (ustHedef.length) { const v = `${ustler()}px`; ustHedef.forEach((el) => degisken(el, '--ust', v)); } };
   ustYaz();
   const git = (el: HTMLElement) => {
     // Giriş animasyonunun kaydırmasını (transform) hesaba katmadan gerçek konum
@@ -217,7 +219,7 @@ export function subnav(): Clean {
   addEventListener('resize', rs);
   const boy = new ResizeObserver(() => iste(f));
   boy.observe(document.getElementById('main')!);
-  return () => { off(); boy.disconnect(); removeEventListener('resize', rs); bar.remove(); root.classList.remove('has-sub', 'sub-on'); root.style.removeProperty('--ust'); };
+  return () => { off(); boy.disconnect(); removeEventListener('resize', rs); bar.remove(); root.classList.remove('has-sub', 'sub-on'); ustHedef.forEach((el) => el.style.removeProperty('--ust')); };
 }
 
 // ------------------------------------------------------------------ filtrelerde kayan seçim hapı

@@ -322,7 +322,7 @@ const curTheme = () => document.documentElement.dataset.theme || (matchMedia('(p
 function applyTheme(doc: Document = document) {
   try { const v = localStorage.getItem(themeKey); if (v) doc.documentElement.dataset.theme = v; } catch {}
 }
-document.addEventListener('astro:after-swap', () => applyTheme());
+document.addEventListener('astro:after-swap', () => { applyTheme(); document.documentElement.classList.add('js'); });
 function themeBtn() {
   document.querySelectorAll<HTMLButtonElement>('.nav .theme').forEach((b) => {
     const sync = () => { const d = curTheme() === 'dark'; b.setAttribute('aria-checked', String(d)); };
@@ -392,6 +392,7 @@ let gen = 0;
 const pause = () => new Promise<void>((r) => setTimeout(r, 0));
 async function init() {
   const my = ++gen;
+  (window as unknown as { __ay: boolean }).__ay = true;
   cleanups.forEach((c) => c()); cleanups = [];
   document.documentElement.classList.add('js');
   const steps: (() => void)[] = [

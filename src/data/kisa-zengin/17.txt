@@ -1,0 +1,780 @@
+@oturma-hakki
+tr
+U Oturma hakkı, belirli bir kişiye konutta oturma imkânı veren sınırlı bir haktır. Kişiye bağlıdır; başkasına geçmez. Tapuya işlenirse sonraki malike karşı da ileri sürülür.
+N Tapudaki kayıtları inceleyin.
+N Hak sahibinin oturup oturmadığını yerinde görün.
+N Sözleşme maddelerini hukukçuya kontrol ettirin.
+H Kiraya verilebileceğini düşünmek.
+O Satış dosyasında hakkın durumunu not edin.
+T Baştan bilmek, boşaltılamayan mülke ödeme yapmayı önler.
+Q Kira ile farkı? | Kira sözleşmeye dayanır; oturma hakkı ayni haktır.
+Q Mirasa geçer mi? | Geçmez; kişiye bağlıdır.
+S Yalnız size ait bir koltuk gibi: devredemezsiniz.
+en
+U A right of habitation lets a named person live in a dwelling. It is personal and cannot pass to others; if registered it binds later owners.
+N Check the title.
+N See who actually lives there.
+N Have a lawyer review terms.
+H Thinking it can be rented out.
+O Note its status in the sale file.
+T Knowing early avoids paying for an occupied home.
+Q Versus lease? | A lease is contractual; this is a real right.
+Q Inherited? | No.
+S A seat reserved only for you.
+de
+U Das Wohnrecht erlaubt einer Person das Wohnen; persönlich, nicht übertragbar, bei Eintragung gegen Erwerber wirksam.
+N Grundbuch prüfen.
+N Bewohnung ansehen.
+N Anwalt prüfen lassen.
+H Vermietbar glauben.
+O Im Verkaufsordner notieren.
+T Spart Fehlkauf.
+Q Miete? | Vertrag, nicht dinglich.
+Q Vererbbar? | Nein.
+S Wie ein reservierter Platz.
+fr
+U Le droit d’habitation permet à une personne de vivre dans le logement ; personnel, incessible, opposable s’il est publié.
+N Vérifiez le titre.
+N Voyez l’occupation.
+N Faites relire par un juriste.
+H Croire qu’on peut le louer.
+O Notez-le au dossier.
+T Évite un achat occupé.
+Q Bail ? | Contractuel, ici réel.
+Q Héritage ? | Non.
+S Comme un siège réservé.
+es
+U El derecho de habitación permite a una persona vivir en la vivienda; es personal e intransmisible y, inscrito, vincula al comprador.
+N Revise registro.
+N Vea quién vive.
+N Abogado revise.
+H Creer que se alquila.
+O Anótelo en la venta.
+T Evita comprar ocupado.
+Q ¿Alquiler? | Es contrato; esto es real.
+Q ¿Herencia? | No.
+S Como un asiento reservado.
+ar
+U حق السكنى يتيح لشخص معين السكن، وهو شخصي لا ينتقل، وإذا سُجل احتُج به على المالك اللاحق.
+N افحص السجل.
+N تحقق من الإشغال.
+N استشر محاميًا.
+H ظن أنه يؤجَّر.
+O دوّنه في ملف البيع.
+T يمنع شراء عقار لا يُخلى.
+Q وما الفرق عن الإيجار؟ | الإيجار عقد وهذا حق عيني.
+Q هل يورث؟ | لا.
+S مثل مقعد محجوز لك وحدك.
+ru
+U Право проживания даёт конкретному лицу жить в жилье; личное, не передаётся, при регистрации действует против нового собственника.
+N Проверьте реестр.
+N Узнайте, кто живёт.
+N Покажите юристу.
+H Думать, что можно сдавать.
+O Отметьте в деле продажи.
+T Не купите занятое жильё.
+Q Аренда? | Договор, здесь вещное право.
+Q Наследуется? | Нет.
+S Как именное место.
+@roper
+tr
+U Röper, koordinatı ve kotu bilinen sabit noktadır. Aplikasyon, kazı ve imalat kontrolleri buna bağlanır. Kaybolursa ölçüler tutarsızlaşır; bu yüzden korunur.
+N Sağlam, hareket etmeyen bir yere koyun.
+N Koordinat ve kotunu kroki ile yazın.
+N Düzenli olarak kontrol edin.
+H Tek röper bırakmak; o da iş makinesiyle kırılır.
+O Röper listesini aplikasyon dosyasında güncel tutun.
+T Korunan röper, yeniden ölçme ve yanlış imalat maliyetini önler.
+Q Kaç tane olmalı? | En az iki, tercihen üç.
+Q Nereye konur? | Trafik ve kazıdan uzak sabit yere.
+S Haritadaki “buradasınız” işareti gibi.
+en
+U A benchmark is a fixed point with known coordinate and level. Setting out, excavation and checks refer to it; if lost, measures drift.
+N Place it on stable ground.
+N Record coordinates with a sketch.
+N Check it regularly.
+H A single benchmark broken by a machine.
+O Keep the list current in setting out files.
+T Protected marks avoid resurvey and wrong work.
+Q How many? | At least two, ideally three.
+Q Where? | Away from traffic and digging.
+S Like the “you are here” mark.
+de
+U Der Festpunkt hat bekannte Lage und Höhe; Absteckung und Kontrollen beziehen sich darauf.
+N Standfest setzen.
+N Koordinaten notieren.
+N Regelmäßig prüfen.
+H Nur ein Punkt.
+O Liste aktuell halten.
+T Spart Neuvermessung.
+Q Wie viele? | Mindestens zwei.
+Q Wo? | Abseits des Verkehrs.
+S Wie „Sie sind hier“.
+fr
+U Le repère a coordonnées et altitude connues ; implantation et contrôles s’y rattachent.
+N Fixez-le solidement.
+N Notez coordonnées et croquis.
+N Contrôlez souvent.
+H Un seul repère.
+O Liste à jour.
+T Évite les reprises.
+Q Combien ? | Deux au moins.
+Q Où ? | Loin des engins.
+S Comme « vous êtes ici ».
+es
+U La referencia es un punto fijo con coordenadas y cota conocidas; replanteo y control se apoyan en ella.
+N Colóquela firme.
+N Anote coordenadas.
+N Revísela.
+H Una sola referencia.
+O Lista actualizada.
+T Evita remedir.
+Q ¿Cuántas? | Dos o más.
+Q ¿Dónde? | Lejos de máquinas.
+S Como «usted está aquí».
+ar
+U نقطة المرجع ثابتة معلومة الإحداثي والمنسوب يُربط بها التوقيع والحفر والفحص.
+N ضعها في موقع ثابت.
+N دوّن الإحداثيات بمخطط.
+N افحصها دوريًا.
+H الاكتفاء بنقطة واحدة.
+O حدّث قائمتها.
+T حمايتها تمنع إعادة القياس.
+Q كم عددها؟ | اثنتان على الأقل.
+Q أين؟ | بعيدًا عن الآليات.
+S مثل علامة «أنت هنا».
+ru
+U Репер — постоянная точка с известными координатами и отметкой; к ней привязывают разбивку и контроль.
+N Ставьте на устойчивом месте.
+N Записывайте координаты.
+N Проверяйте.
+H Один репер.
+O Актуальный список.
+T Избавит от пересъёмки.
+Q Сколько? | Не меньше двух.
+Q Где? | Вдали от техники.
+S Как «вы здесь».
+@aplikasyon-kazigi
+tr
+U Aplikasyon kazığı, projedeki noktaların araziye işaretlendiği geçici elemandır. Lisanslı ölçme ile yerine konur. Kazıda bozulacağı için noktalar dışarıdaki referanslara aktarılır.
+N Kazığı sağlam çakıp üstüne çivi ya da işaret koyun.
+N Aks adını kazığa yazın.
+N İp iskelesine taşıyıp kontrol edin.
+H Kazıkları koruma almadan kazıya başlamak.
+O Aplikasyon tutanağını imzalı saklayın.
+T Doğru aktarım, temel yerini yanlış kazmayı ve geri dolguyu önler.
+Q Kazık mı çivi mi? | Zemin sertse çivi ya da boya işareti kullanılır.
+Q Kim yapar? | Lisanslı harita mühendisi ya da teknikeri.
+S Kamp çadırının köşe kazıkları gibi: şekli yere bağlar.
+en
+U A setting out peg marks design points on site, placed by licensed survey. Excavation destroys them, so points are transferred outside.
+N Drive firmly and mark with a nail.
+N Write the grid name.
+N Transfer to profile boards and check.
+H Digging without transferring.
+O File the signed record.
+T Correct transfer avoids wrong excavation.
+Q Peg or nail? | On hard ground, nails or paint.
+Q Who does it? | A licensed surveyor.
+S Like tent pegs holding the shape.
+de
+U Der Absteckpflock markiert Planpunkte; beim Aushub verloren, daher auf Schnurgerüst übertragen.
+N Fest einschlagen, Nagel.
+N Achsnamen schreiben.
+N Übertragen, prüfen.
+H Ohne Sicherung graben.
+O Protokoll ablegen.
+T Vermeidet Fehlaushub.
+Q Harter Boden? | Nagel, Farbe.
+Q Wer? | Vermesser.
+S Wie Zeltheringe.
+fr
+U Le piquet matérialise les points du projet ; détruit au terrassement, on le reporte sur chaises.
+N Plantez et clouez.
+N Notez l’axe.
+N Reportez et vérifiez.
+H Terrasser sans report.
+O PV signé.
+T Évite fausse fouille.
+Q Sol dur ? | Clou ou peinture.
+Q Qui ? | Géomètre.
+S Comme des sardines de tente.
+es
+U La estaca marca puntos del proyecto; la excavación la destruye, por eso se traslada a camillas.
+N Clave firme y marque.
+N Anote eje.
+N Traslade y compruebe.
+H Excavar sin trasladar.
+O Acta firmada.
+T Evita excavar mal.
+Q ¿Suelo duro? | Clavo o pintura.
+Q ¿Quién? | Topógrafo.
+S Como piquetas de tienda.
+ar
+U وتد التوقيع يحدد نقاط المشروع على الأرض، ويزول بالحفر فتُنقل نقاطه إلى خنزيرة خارجية.
+N ثبّته وضع علامة.
+N اكتب اسم المحور.
+N انقل وتحقق.
+H الحفر دون نقل النقاط.
+O احفظ المحضر الموقع.
+T يمنع الحفر الخاطئ.
+Q وفي الأرض الصلبة؟ | مسمار أو طلاء.
+Q من ينفذه؟ | مساح مرخص.
+S مثل أوتاد الخيمة.
+ru
+U Разбивочный колышек отмечает точки проекта; при копке пропадает, поэтому точки выносят на обноску.
+N Забейте и отметьте гвоздём.
+N Подпишите ось.
+N Вынесите и проверьте.
+H Копать без выноса.
+O Подписанный акт.
+T Избавит от неверной выемки.
+Q Твёрдый грунт? | Гвоздь, краска.
+Q Кто? | Геодезист.
+S Как колышки палатки.
+@cins-degisikligi
+tr
+U Cins değişikliği, tapudaki nitelik ile arazideki durum farklılaştığında kaydın güncellenmesidir. Yapı bitince arsa vasfı bina olarak değişir. Ölçüm ve belediye belgeleri istenir.
+N İskân belgesini alın.
+N Harita mühendisinden kontrol ölçüsü yaptırın.
+N Kadastro ve tapuya başvurun.
+H Yapı bitti diye tapunun kendiliğinden güncelleneceğini sanmak.
+O Kapanış listesine cins değişikliğini ayrı satır ekleyin.
+T İşlemi zamanında yapmak sonradan ek süre ve masraf kaybını önler.
+Q Yalnız binada mı? | Hayır; tarlanın arsaya dönüşmesi de cins değişikliğidir.
+Q Kat mülkiyeti ne olur? | Cins değişikliğiyle birlikte kurulabilir.
+S Kimlikte yazan mesleğin güncellenmesi gibi.
+en
+U Change of land classification updates the register when the property differs from its record, for example plot to building after completion.
+N Obtain the occupancy permit.
+N Have a survey made.
+N Apply to cadastre and registry.
+H Assuming the title updates itself.
+O Add it to close out list.
+T Doing it in time avoids later cost.
+Q Only buildings? | Farmland to plot too.
+Q Condominium? | Can be set up together.
+S Like updating your profession on ID.
+de
+U Die Nutzungsartänderung passt das Grundbuch an die Wirklichkeit an, etwa vom Bauplatz zum Gebäude.
+N Bezugsbescheinigung.
+N Einmessung.
+N Antrag beim Amt.
+H Automatisch glauben.
+O In die Abschlussliste.
+T Rechtzeitig spart Kosten.
+Q Nur Gebäude? | Auch Acker zu Bauland.
+Q Wohnungseigentum? | Gleichzeitig möglich.
+S Wie den Beruf im Ausweis ändern.
+fr
+U Le changement de nature met le registre à jour, par exemple de terrain en bâtiment après achèvement.
+N Obtenez la conformité.
+N Faites un levé.
+N Déposez la demande.
+H Croire que c’est automatique.
+O Ajoutez à la clôture.
+T À temps, moins de frais.
+Q Seulement bâti ? | Aussi champ vers terrain.
+Q Copropriété ? | En même temps possible.
+S Comme mettre à jour sa profession.
+es
+U El cambio de naturaleza actualiza el registro, por ejemplo de solar a edificio tras terminar.
+N Licencia de ocupación.
+N Medición.
+N Solicitud.
+H Creer que es automático.
+O En la lista de cierre.
+T A tiempo ahorra.
+Q ¿Solo edificios? | También rústico a solar.
+Q ¿Horizontal? | Puede constituirse a la vez.
+S Como actualizar el DNI.
+ar
+U تغيير صفة العقار يحدّث السجل عند اختلافه عن الواقع، كتحوله من أرض إلى بناء بعد الانتهاء.
+N استخرج رخصة الإشغال.
+N أجرِ رفعًا مساحيًا.
+N قدّم الطلب.
+H ظن أنه يتحدث تلقائيًا.
+O أضفه لقائمة الإغلاق.
+T إنجازه في وقته يوفر.
+Q هل للأبنية فقط؟ | وتحويل الحقل لأرض أيضًا.
+Q ملكية الطوابق؟ | يمكن إنشاؤها معه.
+S مثل تحديث مهنتك في الهوية.
+ru
+U Изменение вида объекта обновляет реестр, например участок в здание после окончания стройки.
+N Получите ввод в эксплуатацию.
+N Сделайте съёмку.
+N Подайте заявление.
+H Ждать автоматически.
+O В перечень закрытия.
+T Вовремя дешевле.
+Q Только здания? | И пашня в участок.
+Q Кондоминиум? | Можно одновременно.
+S Как обновить профессию в документе.
+@ipotek
+tr
+U İpotekte taşınmaz, borcun güvencesi olarak gösterilir; borç ödenmezse alacaklı satış yoluyla tahsil isteyebilir. Banka kredilerinde yaygındır. Borç kapanınca tapudan terkin edilir.
+N Tapu kaydındaki ipotek derecesini ve tutarını okuyun.
+N Kapanış yazısını alacaklıdan isteyin.
+N Terkin işlemini tapuda takip edin.
+H Borcun ödendiğini sözle kabul edip tapuyu kontrol etmemek.
+O Alım dosyasına güncel tapu kaydını ekleyin.
+T Baştan kontrol, borçlu mülk satın alıp kayıp yaşamayı önler.
+Q İpotekli ev alınır mı? | Borç kapatma ve terkin sırası güvenli planlanırsa.
+Q Kendi kendine düşer mi? | Hayır, terkin yapılmalı.
+S Emanet bırakılan kimlik gibi: borç bitince geri alınır.
+en
+U A mortgage pledges property as security; unpaid debt may lead to sale. Common with bank loans, removed after repayment.
+N Read rank and amount in the register.
+N Ask the lender for a release letter.
+N Follow the deletion.
+H Trusting words without checking.
+O Attach current register extract.
+T Checking avoids buying a debt.
+Q Buy a mortgaged home? | With safe release sequencing.
+Q Does it fall off? | No, it must be deleted.
+S Like leaving an ID as deposit.
+de
+U Bei der Hypothek dient das Grundstück als Sicherheit; bei Zahlungsausfall Verwertung. Nach Tilgung Löschung.
+N Rang und Betrag lesen.
+N Löschungsbewilligung verlangen.
+N Löschung verfolgen.
+H Worten vertrauen.
+O Auszug beilegen.
+T Prüfen schützt.
+Q Belastetes Haus kaufen? | Mit sicherer Abwicklung.
+Q Automatisch weg? | Nein.
+S Wie ein Pfand.
+fr
+U L’hypothèque garantit une dette sur le bien ; impayé, vente forcée ; radiée après remboursement.
+N Lisez rang et montant.
+N Demandez la mainlevée.
+N Suivez la radiation.
+H Croire sans vérifier.
+O Joignez l’état hypothécaire.
+T Évite d’acheter une dette.
+Q Acheter grevé ? | Avec montage sûr.
+Q Tombe seule ? | Non.
+S Comme un gage.
+es
+U La hipoteca garantiza una deuda con el inmueble; el impago puede llevar a subasta; se cancela al pagar.
+N Lea rango e importe.
+N Pida carta de cancelación.
+N Siga la cancelación.
+H Fiarse de palabra.
+O Adjunte nota registral.
+T Evita comprar deuda.
+Q ¿Comprar hipotecado? | Con orden seguro.
+Q ¿Se borra sola? | No.
+S Como una prenda.
+ar
+U الرهن يجعل العقار ضمانًا للدين، وعند التعثر يجوز البيع، ويُشطب بعد السداد.
+N اقرأ مرتبة الرهن وقيمته.
+N اطلب خطاب فك الرهن.
+N تابع الشطب.
+H تصديق الكلام دون فحص.
+O أرفق بيان السجل الحديث.
+T الفحص يمنع شراء دين.
+Q هل يُشترى المرهون؟ | بترتيب آمن لفكه.
+Q هل يزول تلقائيًا؟ | لا.
+S مثل رهن هويتك.
+ru
+U Ипотека обеспечивает долг недвижимостью; при неуплате — продажа; после погашения снимается.
+N Читайте очерёдность и сумму.
+N Получите письмо о погашении.
+N Проследите снятие.
+H Верить на слово.
+O Приложите выписку.
+T Не купите долг.
+Q Купить в залоге? | С безопасной схемой.
+Q Снимется сама? | Нет.
+S Как залог.
+@tapu-senedi
+tr
+U Tapu senedi, sahiplik ve taşınmaz bilgilerini gösteren belgedir. Ada, parsel, nitelik, yüzölçüm ve bağımsız bölüm yazar. Güncel kısıtlamalar için tapu kaydına ayrıca bakılır.
+N Ada ve parsel numarasını kadastro ile eşleştirin.
+N Güncel kayıt örneği alın.
+N Arsa payını ve bağımsız bölümü yerinde doğrulayın.
+H Yalnız senede bakıp şerh ve ipotekleri sorgulamamak.
+O Alım dosyasında kaydın tarihini yazın.
+T Ayrıntılı sorgu, hatalı alım ve dava giderini önler.
+Q Kimden kayıt alınır? | Tapu müdürlüğü ya da resmi çevrim içi hizmetten.
+Q Senet yeter mi? | Güncel kayıt da gerekir.
+S Aracın ruhsatı gibi: kime ait ve ne olduğunu gösterir.
+en
+U A title deed shows ownership and property data: block, parcel, type, area and unit. Current restrictions need a register extract.
+N Match numbers with cadastre.
+N Get a current extract.
+N Verify share and unit on site.
+H Checking only the deed, not liens.
+O Date the extract in the file.
+T Thorough checks avoid disputes.
+Q Where from? | Land registry or official online service.
+Q Is the deed enough? | A current extract is needed.
+S Like a vehicle document.
+de
+U Die Urkunde zeigt Eigentum und Daten; Belastungen stehen im aktuellen Grundbuchauszug.
+N Nummern abgleichen.
+N Auszug holen.
+N Anteil vor Ort prüfen.
+H Nur Urkunde ansehen.
+O Datum notieren.
+T Spart Streit.
+Q Woher? | Grundbuchamt.
+Q Reicht sie? | Nein.
+S Wie der Fahrzeugschein.
+fr
+U Le titre indique propriété et données ; les charges figurent à l’état actuel.
+N Rapprochez les références.
+N Demandez un état récent.
+N Vérifiez la quote-part.
+H Ne voir que le titre.
+O Datez la pièce.
+T Évite litiges.
+Q Où ? | Service foncier.
+Q Suffit-il ? | Non.
+S Comme une carte grise.
+es
+U La escritura indica propiedad y datos; las cargas constan en la nota registral actual.
+N Coteje referencias.
+N Pida nota actual.
+N Verifique cuota.
+H Mirar solo la escritura.
+O Feche la nota.
+T Evita pleitos.
+Q ¿Dónde? | Registro.
+Q ¿Basta? | No.
+S Como el permiso del coche.
+ar
+U سند الملكية يبين المالك وبيانات العقار، أما القيود الحالية ففي بيان السجل الحديث.
+N طابق الأرقام مع المساحة.
+N اطلب بيانًا حديثًا.
+N تحقق من الحصة ميدانيًا.
+H الاكتفاء بالسند دون القيود.
+O أرّخ البيان في الملف.
+T الفحص يمنع النزاع.
+Q من أين البيان؟ | من السجل العقاري.
+Q هل يكفي السند؟ | لا.
+S مثل رخصة السيارة.
+ru
+U Свидетельство показывает собственника и данные объекта; обременения — в свежей выписке.
+N Сверьте номера.
+N Возьмите свежую выписку.
+N Проверьте долю на месте.
+H Смотреть только свидетельство.
+O Датируйте выписку.
+T Избавит от споров.
+Q Где взять? | В реестре.
+Q Достаточно? | Нет.
+S Как техпаспорт авто.
+@arsa-payi
+tr
+U Arsa payı, kat irtifakı ya da mülkiyetinde her bölüme tanınan arsa hissesidir. Değer, konum ve büyüklükle ilişkilendirilmelidir. Yanlış dağıtım anlaşmazlık doğurur.
+N Yönetim planı ve tapuda payı kontrol edin.
+N Benzer daireler arası farkı inceleyin.
+N Dağıtım hatasında uzman görüşü alın.
+H Payın daire alanıyla her zaman orantılı olduğunu varsaymak.
+O Kentsel dönüşüm hesabında payları tabloya alın.
+T Baştan doğru pay, sonraki anlaşmazlık ve dava giderini azaltır.
+Q Değiştirilebilir mi? | Ortakların anlaşması ya da dava ile.
+Q Aidatı etkiler mi? | Bazı giderler paya göre paylaşılır.
+S Pastada herkesin dilim payı.
+en
+U Land share is each unit’s part of the plot under condominium. It should relate to value, position and size; wrong allocation causes disputes.
+N Check the share in title and plan.
+N Compare similar flats.
+N Get expert advice on errors.
+H Assuming it matches floor area.
+O Table the shares for redevelopment.
+T Correct shares reduce disputes.
+Q Can it change? | By agreement or court.
+Q Affects dues? | Some costs follow it.
+S Your slice of the cake.
+de
+U Der Miteigentumsanteil ist der Grundstücksanteil jeder Einheit und sollte Wert und Größe spiegeln.
+N In Grundbuch prüfen.
+N Ähnliche Wohnungen vergleichen.
+N Bei Fehlern Gutachter.
+H Flächenproportional annehmen.
+O Tabelle für Neubau.
+T Richtige Anteile ersparen Streit.
+Q Änderbar? | Einigung oder Gericht.
+Q Kosten? | Teils danach.
+S Ein Stück Kuchen.
+fr
+U La quote-part de terrain revient à chaque lot et doit refléter valeur et taille.
+N Vérifiez au titre.
+N Comparez les lots.
+N Expert en cas d’erreur.
+H La croire proportionnelle à la surface.
+O Tableau pour la reconstruction.
+T Bons tantièmes, moins de litiges.
+Q Modifiable ? | Accord ou juge.
+Q Charges ? | Parfois selon elle.
+S Votre part du gâteau.
+es
+U La cuota del suelo es la parte de parcela de cada unidad; debe reflejar valor y tamaño.
+N Compruebe en registro.
+N Compare viviendas.
+N Perito si hay error.
+H Creerla proporcional a la superficie.
+O Tabla para reconstrucción.
+T Cuotas correctas evitan pleitos.
+Q ¿Se cambia? | Acuerdo o juez.
+Q ¿Gastos? | Algunos según ella.
+S Su porción del pastel.
+ar
+U حصة الأرض نصيب كل وحدة من القطعة، ويجب أن تعكس القيمة والموقع والمساحة.
+N تحقق منها في السند.
+N قارن الشقق المتشابهة.
+N استشر خبيرًا عند الخطأ.
+H افتراض تناسبها مع المساحة دائمًا.
+O أدرجها بجدول في إعادة البناء.
+T الحصص الصحيحة تقلل النزاع.
+Q هل تعدل؟ | باتفاق أو قضاء.
+Q هل تؤثر على الرسوم؟ | بعض المصاريف تقسم بها.
+S شريحتك من الكعكة.
+ru
+U Доля земли каждой квартиры должна отражать её стоимость и площадь; ошибки ведут к спорам.
+N Проверьте в реестре.
+N Сравните квартиры.
+N При ошибке эксперт.
+H Считать пропорциональной площади.
+O Таблица долей для реновации.
+T Верные доли — без споров.
+Q Изменить? | Соглашение или суд.
+Q Взносы? | Часть расходов по доле.
+S Ваш кусок пирога.
+@bagimsiz-bolum
+tr
+U Bağımsız bölüm, ayrı tapusu olan ve tek başına kullanılabilen birimdir. Daire, dükkân, ofis olabilir. Ortak yerler ve eklentiler yönetim planında tanımlanır.
+N Bölüm numarasını ve katını tapudan teyit edin.
+N Eklentileri (depo, otopark) listeleyin.
+N Projeyle yerindeki sınırları karşılaştırın.
+H Ortak alanı kendi alanınız sanıp kapatmak.
+O Bölüm listesini proje ve alan hesabıyla eşleştirin.
+T Doğru tanım, sonradan taşınmaz teslimatı düzeltmelerini önler.
+Q Otopark bölüm müdür? | Eklenti ya da ortak yer olabilir; projede yazar.
+Q Ayrı satılır mı? | Ayrı tapusu varsa.
+S Bir kitaptaki ayrı bölümler gibi.
+en
+U A separate unit has its own title and can be used alone: flat, shop, office. Common parts and annexes are defined in the management plan.
+N Confirm number and floor.
+N List annexes.
+N Compare drawings with site.
+H Enclosing common space as yours.
+O Match unit list to area calculations.
+T Clear definition avoids handover fixes.
+Q Is parking a unit? | Annex or common; the drawings tell.
+Q Sell separately? | If it has its own title.
+S Like chapters in a book.
+de
+U Die Sondereinheit hat eigenes Grundbuchblatt: Wohnung, Laden, Büro; Gemeinschaftsteile im Plan.
+N Nummer und Geschoss prüfen.
+N Zubehör listen.
+N Plan vor Ort.
+H Gemeinschaftsfläche abtrennen.
+O Liste mit Flächen abgleichen.
+T Klare Abgrenzung spart Nacharbeit.
+Q Stellplatz? | Je nach Plan.
+Q Einzeln verkaufen? | Mit eigenem Blatt.
+S Wie Buchkapitel.
+fr
+U Le lot privatif a son titre et s’utilise seul : appartement, boutique, bureau ; communs au règlement.
+N Vérifiez numéro et étage.
+N Listez les annexes.
+N Comparez plan et site.
+H Annexer un commun.
+O Rapprochez lots et surfaces.
+T Définition claire, moins de reprises.
+Q Parking ? | Selon le plan.
+Q Vendre seul ? | S’il a son titre.
+S Comme des chapitres.
+es
+U La unidad privativa tiene título propio: piso, local, oficina; comunes en estatutos.
+N Verifique número y planta.
+N Liste anejos.
+N Compare plano y obra.
+H Cerrar zona común.
+O Coteje con superficies.
+T Claridad evita correcciones.
+Q ¿Plaza? | Según plano.
+Q ¿Vender aparte? | Con título propio.
+S Como capítulos.
+ar
+U القسم المستقل له سند خاص ويُستعمل وحده كشقة أو محل أو مكتب، وتحدد خطة الإدارة المشتركات والملحقات.
+N أكد الرقم والطابق.
+N عدد الملحقات.
+N قارن المخطط بالموقع.
+H ضم مساحة مشتركة لنفسك.
+O طابق القائمة مع المساحات.
+T التعريف الواضح يمنع التصحيح.
+Q هل الموقف قسم؟ | حسب المخطط.
+Q هل يباع وحده؟ | إن كان له سند.
+S مثل فصول الكتاب.
+ru
+U Обособленная часть имеет своё право и используется отдельно: квартира, магазин, офис; общее имущество — по регламенту.
+N Проверьте номер и этаж.
+N Перечислите принадлежности.
+N Сравните план и факт.
+H Отгораживать общее.
+O Сверьте с площадями.
+T Чёткое описание без переделок.
+Q Машиноместо? | По плану.
+Q Продать отдельно? | При своём праве.
+S Как главы книги.
+@muteahhit
+tr
+U Müteahhit işi sözleşmeye göre yapar, ekibi ve alt yüklenicileri yönetir. Ruhsat ve yetki belgesi koşulları vardır. Sorumluluk teslimden sonra da garanti süresinde sürer.
+N Yetki belgesini ve referansları doğrulayın.
+N Sözleşmede süre, ceza ve ödeme planını netleştirin.
+N Hakedişi yapılan işle eşleştirin.
+H Yalnız en düşük fiyata bakmak.
+O Teklifleri aynı kapsam listesiyle karşılaştırın.
+T Sağlam sözleşme ve doğru firma gecikme ve ek iş maliyetini azaltır.
+Q Taşeron farkı? | Taşeron, müteahhide bağlı alt yüklenicidir.
+Q Teslim sonrası? | Garanti ve ayıp sorumluluğu sözleşme ve kanuna göre sürer.
+S Orkestra şefi gibi ekipleri aynı tempoda yürütür.
+en
+U A contractor builds under contract, managing crews and subcontractors, with licensing conditions; liability continues through the warranty period.
+N Verify licence and references.
+N Fix time, penalties and payments.
+N Match payments to work done.
+H Looking only at the lowest price.
+O Compare bids on the same scope.
+T A good contract and firm cut delay costs.
+Q Versus subcontractor? | A sub works under the contractor.
+Q After handover? | Warranty and defect liability continue.
+S Like a conductor keeping tempo.
+de
+U Der Bauunternehmer führt vertraglich aus, steuert Kolonnen und Nachunternehmer; Haftung läuft nach Abnahme weiter.
+N Zulassung prüfen.
+N Fristen und Zahlungen festlegen.
+N Zahlungen nach Leistung.
+H Nur Billigpreis.
+O Angebote gleich vergleichen.
+T Guter Vertrag spart.
+Q Nachunternehmer? | Arbeitet für den Hauptunternehmer.
+Q Nach Abnahme? | Gewährleistung.
+S Wie ein Dirigent.
+fr
+U L’entrepreneur réalise selon contrat, pilote équipes et sous-traitants ; la garantie suit la réception.
+N Vérifiez qualifications.
+N Fixez délais, pénalités, paiements.
+N Payez selon avancement.
+H Ne voir que le prix.
+O Comparez à périmètre égal.
+T Bon contrat, moins de retards.
+Q Sous-traitant ? | Sous ses ordres.
+Q Après réception ? | Garanties.
+S Comme un chef d’orchestre.
+es
+U El contratista ejecuta por contrato y coordina cuadrillas y subcontratas; la garantía sigue tras la entrega.
+N Verifique licencia.
+N Fije plazos y pagos.
+N Pague según avance.
+H Mirar solo precio.
+O Compare mismo alcance.
+T Buen contrato ahorra.
+Q ¿Subcontratista? | Trabaja para él.
+Q ¿Tras entrega? | Garantías.
+S Como un director de orquesta.
+ar
+U المقاول ينفذ وفق العقد ويدير الفرق والمقاولين من الباطن، وتستمر مسؤوليته خلال الضمان.
+N تحقق من الترخيص والمراجع.
+N حدد المدة والغرامات والدفعات.
+N اربط الدفع بالإنجاز.
+H النظر إلى السعر الأدنى فقط.
+O قارن العروض بنفس النطاق.
+T العقد الجيد يقلل التأخير.
+Q ومقاول الباطن؟ | يعمل تحته.
+Q وبعد التسليم؟ | الضمان مستمر.
+S مثل قائد الأوركسترا.
+ru
+U Подрядчик строит по договору, руководит бригадами и субподрядчиками; гарантия действует после сдачи.
+N Проверьте допуски и отзывы.
+N Сроки, штрафы, платежи.
+N Платите за выполненное.
+H Смотреть только цену.
+O Сравнивайте равный объём.
+T Хороший договор экономит.
+Q Субподрядчик? | Работает под ним.
+Q После сдачи? | Гарантия.
+S Как дирижёр.
+@onalim-hakki
+tr
+U Önalım (şufa) hakkı, paylı mülkiyette bir paydaş payını üçüncü kişiye sattığında diğer paydaşlara o payı aynı koşullarla alma imkânı verir. Kanunda süreleri vardır.
+N Tapuda paylı mülkiyet olup olmadığını görün.
+N Satış bildirimini noter kanalıyla yapın.
+N Güncel süreleri hukukçudan öğrenin.
+H Diğer paydaşlara haber vermeden satışı sorunsuz sanmak.
+O Feragat ve bildirim belgelerini dosyalayın.
+T Baştan feragat almak dava ve gecikme maliyetini önler.
+Q Aile içi satışta? | Kanunun istisnaları için hukuki görüş alın.
+Q Süre ne kadar? | Kanuni süreleri güncel metinden teyit edin.
+S Ortak pizzada satılan dilimi önce masadakilerin alma hakkı.
+en
+U Pre-emption lets co-owners buy a share sold to an outsider on the same terms. Legal time limits apply.
+N Check for co-ownership.
+N Notify via notary.
+N Confirm current deadlines with a lawyer.
+H Thinking the sale is safe without notice.
+O File waivers and notices.
+T Early waivers avoid lawsuits.
+Q Family sales? | Get advice on exceptions.
+Q Time limit? | Check the current law.
+S First pick of a slice for those at the table.
+de
+U Das Vorkaufsrecht erlaubt Miteigentümern, einen an Dritte verkauften Anteil zu gleichen Bedingungen zu erwerben; Fristen beachten.
+N Miteigentum prüfen.
+N Notariell mitteilen.
+N Fristen klären.
+H Ohne Mitteilung verkaufen.
+O Verzichte ablegen.
+T Frühe Verzichte sparen Streit.
+Q Familie? | Ausnahmen prüfen.
+Q Frist? | Geltendes Recht.
+S Zuerst die am Tisch.
+fr
+U Le droit de préemption permet aux indivisaires d’acheter la part vendue à un tiers aux mêmes conditions, dans les délais légaux.
+N Vérifiez l’indivision.
+N Notifiez par notaire.
+N Confirmez les délais.
+H Vendre sans notifier.
+O Classez renonciations.
+T Renonciation tôt, pas de procès.
+Q En famille ? | Exceptions à vérifier.
+Q Délai ? | Loi en vigueur.
+S Priorité à ceux de la table.
+es
+U El tanteo permite a los copropietarios comprar la cuota vendida a un tercero en iguales condiciones, con plazos legales.
+N Verifique copropiedad.
+N Notifique por notario.
+N Confirme plazos.
+H Vender sin avisar.
+O Archive renuncias.
+T Renuncia previa evita pleitos.
+Q ¿Familia? | Consulte excepciones.
+Q ¿Plazo? | Ley vigente.
+S Prioridad para los de la mesa.
+ar
+U حق الشفعة يتيح للشركاء شراء الحصة المبيعة لغيرهم بالشروط نفسها خلال مدد قانونية.
+N تحقق من الملكية المشتركة.
+N بلّغ عبر كاتب العدل.
+N أكد المدد مع محامٍ.
+H البيع دون إبلاغ.
+O احفظ التنازلات.
+T التنازل المبكر يمنع الدعاوى.
+Q في البيع العائلي؟ | استشر حول الاستثناءات.
+Q المدة؟ | راجع القانون الحالي.
+S الأولوية لمن على المائدة.
+ru
+U Преимущественное право позволяет сособственникам купить долю, продаваемую постороннему, на тех же условиях; есть сроки.
+N Проверьте долевую собственность.
+N Уведомьте через нотариуса.
+N Уточните сроки.
+H Продать без уведомления.
+O Храните отказы.
+T Ранний отказ — без суда.
+Q В семье? | Уточните исключения.
+Q Срок? | По действующему закону.
+S Сначала те, кто за столом.

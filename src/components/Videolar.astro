@@ -1,0 +1,55 @@
+---
+// Habere ait videolar: yayıncının kendi YouTube oynatıcısı, yalnız tıklanınca yüklenir (sayfa açılışında dışarıya istek yok).
+// Kayıtlar src/data/video.json (anahtar: yazının adı). Video indirilmez, görseli de siteye alınmaz.
+import VIDEO from '../data/video.json';
+import { tt, type Lang } from '../i18n';
+interface Props { lang: Lang; yazi: string }
+const { lang, yazi } = Astro.props;
+const T = tt(lang);
+const liste = (VIDEO as Record<string, { yt: string; kanal: string; ad: string }[]>)[yazi] || [];
+---
+{liste.length > 0 && (
+  <section class="article vd" aria-label={T('Haber videoları', 'News videos')}>
+    <p class="kicker">{T('Haber videoları', 'News videos')}</p>
+    <div class:list={['vd-l', liste.length > 1 && 'cok']}>
+      {liste.map((v) => (
+        <figure>
+          <button type="button" class="vd-k" data-yt={v.yt} data-ad={v.ad} aria-label={`${T('Videoyu oynat', 'Play video')}: ${v.ad}`}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" /></svg>
+            <b>{v.kanal}</b>
+          </button>
+          <figcaption><span lang="tr" dir="ltr">{v.ad}</span><a class="link" href={`https://www.youtube.com/watch?v=${v.yt}`} target="_blank" rel="noopener">{T('Kaynak', 'Source')}: {v.kanal}, YouTube</a></figcaption>
+        </figure>
+      ))}
+    </div>
+    <p class="vd-n">{T('Oynatıcı, tıkladığınızda YouTube’dan yüklenir.', 'The player loads from YouTube when you click.')}</p>
+  </section>
+)}
+<style is:global>
+  .vd { margin-block: 28px }
+  .vd-l { display: grid; gap: 16px }
+  .vd-l.cok { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)) }
+  .vd-l.cok figure:first-child { grid-column: 1 / -1 }
+  .vd figure { margin: 0; min-width: 0 }
+  .vd-k, .vd iframe { display: grid; place-content: center; justify-items: center; gap: 12px; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 14px; background: #0e2c4a; color: #eaf2fb; cursor: pointer }
+  .vd-k svg { width: 58px; height: 58px; padding: 15px; border-radius: 50%; background: #5fe0d3; fill: #0a2139 }
+  .vd-k b { font: 600 15px/1.2 var(--body) }
+  .vd-k:hover svg { background: #fff }
+  .vd-k:focus-visible { outline: 3px solid var(--acc); outline-offset: 3px }
+  .vd figcaption { display: grid; gap: 2px; margin-top: 8px; font-size: 14px; line-height: 1.4; text-align: start }
+  .vd-n { margin-top: 10px; font-size: 13px; color: var(--ink-2) }
+</style>
+<script>
+  // Tek dinleyici: sayfa geçişlerinde de çalışır
+  document.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('.vd-k');
+    if (!b) return;
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
+    f.title = b.dataset.ad || '';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    b.replaceWith(f);
+  });
+</script>

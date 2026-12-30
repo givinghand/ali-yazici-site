@@ -87,6 +87,8 @@ export default defineConfig({
         // Sesli okuma dosyaları Hugging Face'ten gelir (dosyalar *.hf.co adreslerine yönlenir)
         `connect-src 'self' https://open.er-api.com ${SES_HOST}${GC ? ' ' + GC_HOST : ''}`,
         `media-src 'self' ${SES_HOST}`,
+        // Haber videoları yayıncının kendi oynatıcısından, yalnız tıklanınca yüklenir (components/Videolar.astro)
+        "frame-src https://www.youtube.com",
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self' mailto:",

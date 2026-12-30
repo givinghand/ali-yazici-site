@@ -6,6 +6,7 @@ import Crumbs from './Crumbs.astro';
 import Author from './Author.astro';
 import Listen from './Listen.astro';
 import Yan from './Yan.astro';
+import Videolar from './Videolar.astro';
 import { render } from 'astro:content';
 import { anaKonu, konuAd, konuYol, metin, yerler } from '../lib/konu';
 import { yaziListe, adi } from '../lib/yazi';
@@ -120,6 +121,7 @@ if (ekSorular.length) {
         <p>{d.answer}</p>
       </aside>
     )}
+    <Videolar lang={lang} yazi={adi(post.id)} />
     {toc.length > 2 && (
       <nav class="article ptoc" aria-label={T('İçindekiler', 'Contents')}>
         <p class="kicker">{T('İçindekiler', 'Contents')}</p>

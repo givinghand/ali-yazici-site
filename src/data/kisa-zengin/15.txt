@@ -1,0 +1,780 @@
+@pis-su-tesisati
+tr
+U Pis su tesisatı, kullanılmış suyu yerçekimiyle kanalizasyona götürür. Boru çapı, eğim ve havalandırma sistemin düzgün çalışmasını belirler. Koku sifonla tutulur. Döşemeye gömülen hatlar sonradan zor açılır.
+N Boru eğimini projeye göre verin.
+N Havalık borusunu çatıya kadar çıkarın.
+N Kapatmadan önce su doldurup sızdırmazlık testi yapın.
+H Eğimi ters ya da yetersiz vermek. Tıkanma ve koku olur.
+O Tesisat geçiş deliklerini kalıp projesine işleyin.
+T Baştan yapılan test, kırılan seramik ve alt kat tavanı onarımından çok ucuzdur.
+Q Havalık neden gerekli? | Sifondaki suyun emilmesini önler.
+Q Tıkanma için ne konur? | Temizleme ağızları bırakılır.
+S Yokuş aşağı akan dere gibi: eğim yoksa su durur.
+en
+U Waste water plumbing carries used water by gravity to the sewer. Pipe size, fall and venting decide performance; traps hold odour. Buried runs are hard to open later.
+N Lay pipes to designed falls.
+N Take the vent to roof.
+N Water test before covering.
+H Reverse or too little fall. Blockage and smell follow.
+O Put sleeves on the formwork drawings.
+T Testing early is far cheaper than broken tiles and ceilings below.
+Q Why a vent? | It stops traps being siphoned.
+Q For blockages? | Provide access points.
+S Like a stream downhill: no slope, no flow.
+de
+U Die Abwasserleitung führt Wasser im Gefälle zur Kanalisation; Dimension, Gefälle, Lüftung zählen; Siphons halten Geruch.
+N Gefälle nach Plan.
+N Lüftung bis Dach.
+N Dichtheitsprüfung vor Verdecken.
+H Falsches Gefälle.
+O Durchführungen im Schalplan.
+T Frühe Prüfung spart Schäden.
+Q Lüftung wozu? | Gegen Leersaugen.
+Q Verstopfung? | Reinigungsöffnungen.
+S Wie ein Bach bergab.
+fr
+U L’évacuation des eaux usées s’écoule par gravité vers l’égout ; diamètre, pente et ventilation comptent ; les siphons retiennent l’odeur.
+N Respectez les pentes.
+N Ventilation primaire en toiture.
+N Essai d’étanchéité avant fermeture.
+H Pente inversée.
+O Réservations au plan de coffrage.
+T Tester tôt évite casse.
+Q Pourquoi ventiler ? | Évite le désiphonnage.
+Q Bouchons ? | Tampons de visite.
+S Comme un ruisseau en pente.
+es
+U La red de aguas residuales lleva por gravedad al alcantarillado; diámetro, pendiente y ventilación importan; los sifones retienen olor.
+N Pendientes según plano.
+N Ventilación a cubierta.
+N Prueba antes de tapar.
+H Contrapendiente.
+O Pasatubos en encofrado.
+T Probar pronto ahorra roturas.
+Q ¿Ventilar? | Evita vaciar sifones.
+Q ¿Atascos? | Registros.
+S Como un arroyo cuesta abajo.
+ar
+U شبكة الصرف تنقل المياه المستعملة بالجاذبية إلى المجاري، ويحدد القطر والميل والتهوية أداءها، والمحبس يمنع الرائحة.
+N نفّذ الميول حسب المشروع.
+N أوصل ماسورة التهوية للسطح.
+N اختبر التسرب قبل التغطية.
+H ميل معكوس أو قليل.
+O أدرج الفتحات في مخطط القوالب.
+T الاختبار المبكر أرخص من كسر البلاط.
+Q لماذا التهوية؟ | تمنع تفريغ المحبس.
+Q والانسداد؟ | فتحات تنظيف.
+S مثل جدول ينحدر.
+ru
+U Канализация самотёком уносит стоки в сеть; диаметр, уклон и вентиляция важны; сифоны держат запах.
+N Уклоны по проекту.
+N Вытяжку на крышу.
+N Испытайте до закрытия.
+H Обратный уклон.
+O Гильзы в опалубочном чертеже.
+T Раннее испытание дешевле вскрытия.
+Q Зачем вентиляция? | Чтобы не срывало сифоны.
+Q Засоры? | Ревизии.
+S Как ручей под уклон.
+@temiz-su-tesisati
+tr
+U Temiz su tesisatı basınçla çalışır; kaçak hemen hasar yapar. Boru malzemesi PPR, PEX, bakır ya da paslanmaz olabilir. Sıcak su hatları ısı kaybına karşı yalıtılır. Ana vana ve bölge vanaları erişilebilir olmalıdır.
+N Boru güzergâhını fotoğraflayıp ölçülendirin.
+N Basınç testini projedeki süre ve basınçla yapın.
+N Sıcak ve soğuk hatları karıştırmayın.
+H Test yapmadan şap ve seramikle kapatmak. Kaçak sonradan ortaya çıkar.
+O Test tutanağını teslim dosyasına ekleyin.
+T Bölge vanası, bir arızada tüm binanın suyunu kesme ihtiyacını azaltır.
+Q Hangi boru iyi? | Bütçe, su kalitesi ve sıcaklığa göre seçilir.
+Q Borular neden yalıtılır? | Isı kaybı ve yoğuşmayı azaltmak için.
+S Damarlar gibi: basınçla her musluğa ulaşır.
+en
+U Cold and hot water pipes work under pressure, so leaks damage quickly. PPR, PEX, copper or stainless are used; hot lines are insulated and valves kept reachable.
+N Photograph and dimension pipe routes.
+N Pressure test to the specified value and time.
+N Do not mix hot and cold lines.
+H Covering with screed and tiles without a test.
+O File the test record in handover.
+T Zone valves avoid shutting the whole building for a repair.
+Q Which pipe? | By budget, water quality and temperature.
+Q Why insulate? | To cut heat loss and condensation.
+S Like veins reaching every tap.
+de
+U Trinkwasserleitungen stehen unter Druck; PPR, PEX, Kupfer oder Edelstahl; Warmwasser dämmen, Ventile zugänglich.
+N Trassen fotografieren.
+N Druckprobe nach Vorgabe.
+N Warm und kalt nicht vertauschen.
+H Ohne Probe überdecken.
+O Protokoll ablegen.
+T Absperrungen erleichtern Reparatur.
+Q Welches Rohr? | Nach Budget und Wasser.
+Q Dämmen? | Verluste und Tauwasser.
+S Wie Adern.
+fr
+U Le réseau d’eau est sous pression : PPR, PEX, cuivre ou inox ; eau chaude isolée, vannes accessibles.
+N Photographiez les tracés.
+N Essai de pression.
+N Ne croisez pas chaud et froid.
+H Couvrir sans essai.
+O PV au dossier.
+T Vannes par zone, réparations simples.
+Q Quel tube ? | Selon budget et eau.
+Q Isoler ? | Pertes et condensation.
+S Comme des veines.
+es
+U La red de agua va a presión: PPR, PEX, cobre o inox; la caliente se aísla y las llaves quedan accesibles.
+N Fotografíe recorridos.
+N Prueba de presión.
+N No mezcle caliente y fría.
+H Tapar sin probar.
+O Acta en entrega.
+T Llaves de zona facilitan reparar.
+Q ¿Qué tubo? | Según presupuesto y agua.
+Q ¿Aislar? | Pérdidas y condensación.
+S Como venas.
+ar
+U شبكة المياه النظيفة تعمل بالضغط من PPR أو PEX أو نحاس أو ستانلس، ويُعزل الساخن وتكون المحابس متاحة.
+N صوّر المسارات وقِسها.
+N اختبر الضغط حسب المشروع.
+N لا تخلط الساخن بالبارد.
+H التغطية دون اختبار.
+O أرفق المحضر بملف التسليم.
+T محابس المناطق تسهل الإصلاح.
+Q أي أنبوب أفضل؟ | حسب الميزانية والماء.
+Q لماذا العزل؟ | لتقليل الفقد والتكاثف.
+S مثل الأوردة.
+ru
+U Водопровод под давлением: PPR, PEX, медь или нержавейка; горячие трубы изолируют, краны доступны.
+N Фотографируйте трассы.
+N Опрессовка по проекту.
+N Не путать горячую и холодную.
+H Закрыть без испытания.
+O Акт в исполнительной.
+T Зонные краны упрощают ремонт.
+Q Какая труба? | По бюджету и воде.
+Q Изоляция? | Потери и конденсат.
+S Как вены.
+@kalorifer-petegi
+tr
+U Petek, merkezi ya da kombi sistemiyle dolaşan sıcak suyu odaya ısı olarak verir. Panel ve dilimli tipler vardır. Pencere altına konması soğuk hava akımını keser. Güç, oda ısı kaybına göre seçilir.
+N Petek gücünü ısı kaybı hesabından alın.
+N Montajı terazide ve duvardan mesafeli yapın.
+N Sistemi doldurduktan sonra havasını alın.
+H Peteği tezgâh ya da dolapla kapatmak. Isı odaya yayılmaz.
+O Cihaz listesinde petek ölçüsünü mahal bazında verin.
+T Doğru boyutlandırma ve termostatik vana yakıt tüketimini azaltır.
+Q Alt tarafı soğuk kalıyorsa? | Sistemde tortu olabilir; tesisatçıya kontrol ettirin.
+Q Üstü soğuksa? | Hava kalmıştır, havasını alın.
+S Soba yerine duvara asılmış sıcak su deposu gibi.
+en
+U A radiator gives room heat from circulating hot water. Panel and sectional types exist; under windows they counter cold draughts. Output follows room heat loss.
+N Size from heat loss calculation.
+N Mount level and off the wall.
+N Bleed air after filling.
+H Covering it with a counter or cabinet.
+O List radiator sizes by room.
+T Right size and thermostatic valves save fuel.
+Q Cold at the bottom? | Sludge possible; have it checked.
+Q Cold at the top? | Air; bleed it.
+S Like a warm water tank hung on the wall.
+de
+U Der Heizkörper gibt Wärme des Heizwassers an den Raum; unter Fenstern gegen Kaltluft; Leistung nach Heizlast.
+N Nach Heizlast auslegen.
+N Waagerecht mit Wandabstand.
+N Entlüften.
+H Verkleiden.
+O Größen je Raum.
+T Thermostatventile sparen.
+Q Unten kalt? | Schlamm.
+Q Oben kalt? | Luft.
+S Wie ein warmer Wasserspeicher.
+fr
+U Le radiateur cède la chaleur de l’eau chaude ; sous les fenêtres contre les courants froids ; puissance selon déperditions.
+N Dimensionnez sur le calcul.
+N Posez de niveau, écarté.
+N Purgez.
+H Le masquer.
+O Tableau par local.
+T Robinets thermostatiques économisent.
+Q Froid en bas ? | Boues.
+Q Froid en haut ? | Air.
+S Comme un réservoir chaud au mur.
+es
+U El radiador cede calor del agua caliente; bajo ventanas frena corrientes frías; potencia según pérdidas.
+N Dimensione según cálculo.
+N Nivelado y separado.
+N Purgue.
+H Taparlo.
+O Cuadro por estancia.
+T Válvulas termostáticas ahorran.
+Q ¿Frío abajo? | Lodos.
+Q ¿Frío arriba? | Aire.
+S Como un depósito caliente.
+ar
+U المشعاع يعطي الغرفة حرارة الماء الدائر، ووضعه تحت النافذة يقطع التيار البارد، وقدرته حسب الفقد الحراري.
+N حدد القدرة من حساب الفقد.
+N ركّبه مستويًا بعيدًا عن الجدار.
+N اطرد الهواء.
+H تغطيته بخزانة.
+O اذكر المقاسات حسب الغرفة.
+T الصمام الحراري يوفر الوقود.
+Q بارد من الأسفل؟ | رواسب.
+Q بارد من الأعلى؟ | هواء.
+S مثل خزان ماء دافئ على الجدار.
+ru
+U Радиатор отдаёт тепло горячей воды; под окном гасит холодный поток; мощность по теплопотерям.
+N Подбирайте по расчёту.
+N Ровно и с отступом.
+N Стравите воздух.
+H Закрывать мебелью.
+O Размеры по помещениям.
+T Термоголовки экономят.
+Q Низ холодный? | Шлам.
+Q Верх холодный? | Воздух.
+S Как тёплый бак на стене.
+@bordur
+tr
+U Bordür taşı yol kenarını belirler, yaya ve araç alanını ayırır ve suyu yönlendirir. Prefabrik beton ya da doğal taş olabilir. Beton yatak üzerine oturtulur, derzleri harçla doldurulur.
+N Kot ve aksı iple ve aletle verin.
+N Yatak betonunu dökerken bordürü tam oturtun.
+N Arkasına destek betonu yapın.
+H Derz boşluklarını doldurmadan bırakmak. Su içeri girer ve oynar.
+O Metrajda uzunluk olarak yatak betonuyla birlikte poz verin.
+T Sağlam yatak, sök-tak onarımını ortadan kaldırır.
+Q Yüksekliği? | Yol ve kaldırım projesine göre.
+Q Virajda ne yapılır? | Kısa parçalar ya da eğri bordür kullanılır.
+S Kitaplıktaki kitap desteği gibi: dolguyu yerinde tutar.
+en
+U Kerbstones mark road edges, separate people from vehicles and guide water. Precast concrete or stone, set on a concrete bed with mortared joints.
+N Set line and level.
+N Bed fully in concrete.
+N Haunch behind.
+H Leaving joints open. Water gets in and they move.
+O Measure by length including bedding.
+T A solid bed avoids relaying.
+Q Height? | Per road design.
+Q On bends? | Short or curved units.
+S Like a bookend holding fill in place.
+de
+U Bordsteine begrenzen Fahrbahnränder, trennen Fuß- und Fahrverkehr und leiten Wasser; in Beton versetzt, Fugen vermörtelt.
+N Flucht und Höhe setzen.
+N Satt ins Betonbett.
+N Rückenstütze.
+H Fugen offen lassen.
+O Nach Metern mit Bettung.
+T Gutes Bett spart Neuverlegung.
+Q Höhe? | Nach Straßenplan.
+Q Kurven? | Kurze oder gebogene Steine.
+S Wie eine Buchstütze.
+fr
+U Les bordures délimitent la chaussée, séparent piétons et véhicules et guident l’eau ; posées sur lit de béton, joints garnis.
+N Alignement et niveau.
+N Pose bien assise.
+N Épaulement arrière.
+H Joints vides.
+O Métré linéaire avec fondation.
+T Bonne assise, pas de repose.
+Q Hauteur ? | Selon plan.
+Q Courbes ? | Éléments courts.
+S Comme un serre-livres.
+es
+U Los bordillos marcan el borde, separan peatones de vehículos y guían el agua; sobre lecho de hormigón con juntas rellenas.
+N Alineación y cota.
+N Asiente bien.
+N Refuerzo trasero.
+H Juntas vacías.
+O Mida en metros con lecho.
+T Buen lecho evita reponer.
+Q ¿Altura? | Según proyecto.
+Q ¿Curvas? | Piezas cortas.
+S Como un sujetalibros.
+ar
+U حجر الرصيف يحدد حافة الطريق ويفصل المشاة عن المركبات ويوجه الماء، ويوضع على فرشة خرسانية وتملأ فواصله.
+N حدد الخط والمنسوب.
+N أجلسه كاملًا على الخرسانة.
+N ادعمه من الخلف.
+H ترك الفواصل فارغة.
+O احسبه بالمتر مع الفرشة.
+T الفرشة المتينة تمنع إعادة التركيب.
+Q الارتفاع؟ | حسب مشروع الطريق.
+Q في المنعطفات؟ | قطع قصيرة أو منحنية.
+S مثل مسند الكتب.
+ru
+U Бордюр обозначает край дороги, разделяет пешеходов и машины и направляет воду; ставится на бетонное основание, швы заполняют.
+N Задайте линию и отметку.
+N Плотно на бетон.
+N Подпорка сзади.
+H Пустые швы.
+O Считайте в метрах с основанием.
+T Хорошее основание — без перекладки.
+Q Высота? | По проекту.
+Q Повороты? | Короткие или радиусные.
+S Как держатель для книг.
+@cokeltme
+tr
+U Çökeltme gözü, atık suyun yavaşladığı ve katıların dibe indiği bölümdür. Ardından su diğer göze ya da sızdırma sistemine geçer. Kanalizasyon olmayan yerlerde kullanılır; yerel kurallara uyulur.
+N Hacmi kişi sayısına göre projeden alın.
+N Sızdırmazlık testi yapın.
+N Havalandırma borusunu bağlayın.
+H Yağmur suyunu foseptiğe bağlamak. Taşma ve verim kaybı olur.
+O Boşaltma erişimini araç yoluna göre planlayın.
+T Düzenli boşaltma, tıkanmadan doğan kırım ve onarımı azaltır.
+Q Ne sıklıkla boşaltılır? | Kullanıma ve hacme göre değişir.
+Q Kuyuya yakın olur mu? | Hayır; yönetmeliğin mesafelerine uyun.
+S Çay demliğinde yaprakların dibe çökmesi gibi.
+en
+U A settling chamber slows waste water so solids sink before it moves to the next chamber or soakaway. Used where there is no sewer, under local rules.
+N Size by number of users.
+N Test for watertightness.
+N Connect a vent.
+H Connecting rainwater. Overflow and poor treatment follow.
+O Plan emptying access for a truck.
+T Regular emptying avoids blockage repairs.
+Q How often emptied? | Depends on use and volume.
+Q Near a well? | No, keep required distances.
+S Like tea leaves settling in a pot.
+de
+U Im Absetzraum sinken Feststoffe, bevor das Wasser weiterfließt; ohne Kanal, nach örtlichen Regeln.
+N Nach Personenzahl bemessen.
+N Dichtheit prüfen.
+N Lüftung anschließen.
+H Regenwasser einleiten.
+O Zufahrt zum Entleeren.
+T Regelmäßig leeren spart Schäden.
+Q Wie oft? | Nach Nutzung.
+Q Nahe Brunnen? | Abstände einhalten.
+S Wie Teeblätter im Kännchen.
+fr
+U La chambre de décantation ralentit les eaux pour que les solides se déposent ; sans égout, selon la règle locale.
+N Volume selon les usagers.
+N Essai d’étanchéité.
+N Ventilation.
+H Y raccorder la pluie.
+O Accès pour vidange.
+T Vidange régulière, moins de casse.
+Q Fréquence ? | Selon usage.
+Q Près d’un puits ? | Respectez les distances.
+S Comme les feuilles dans la théière.
+es
+U La cámara de sedimentación frena el agua para que bajen los sólidos; sin alcantarillado, según normas locales.
+N Volumen por usuarios.
+N Prueba de estanqueidad.
+N Ventilación.
+H Conectar pluviales.
+O Acceso para vaciado.
+T Vaciar a tiempo evita obras.
+Q ¿Cada cuánto? | Según uso.
+Q ¿Junto a pozo? | Respete distancias.
+S Como hojas de té en la tetera.
+ar
+U غرفة الترسيب تبطئ مياه الصرف فتترسب المواد الصلبة، وتستخدم حيث لا توجد مجاري وفق القواعد المحلية.
+N حدد الحجم حسب عدد المستخدمين.
+N اختبر الإحكام.
+N صل ماسورة تهوية.
+H ربط مياه المطر بها.
+O خطط لوصول سيارة التفريغ.
+T التفريغ المنتظم يقلل الإصلاح.
+Q كم مرة تفرغ؟ | حسب الاستخدام.
+Q قرب بئر؟ | التزم المسافات.
+S مثل أوراق الشاي في الإبريق.
+ru
+U Отстойная камера замедляет стоки, твёрдое оседает; там, где нет канализации, по местным нормам.
+N Объём по числу людей.
+N Проверьте герметичность.
+N Подключите вентиляцию.
+H Заводить дождевую воду.
+O Подъезд для откачки.
+T Регулярная откачка избавит от ремонта.
+Q Как часто? | По использованию.
+Q Рядом с колодцем? | Соблюдайте расстояния.
+S Как чаинки в чайнике.
+@pah
+tr
+U Pah, temel ile perde birleşiminde dik köşeyi eğimle yumuşatan harç şerididir. Su yalıtım örtüsünün köşede kırılmadan dönmesini sağlar. Yalıtımdan önce yapılır.
+N Köşeyi temizleyip nemlendirin.
+N Tamir harcıyla 45° pah çekin.
+N Kuruduktan sonra astar ve membran uygulayın.
+H Pahı gevşek ya da tozlu yüzeye yapmak. Yalıtımla birlikte kalkar.
+O Yalıtım detayında pah ölçüsünü gösterin.
+T Küçük bir pah, bodrumda pahalı su sızıntısı onarımını önler.
+Q Kaç santim? | Sistem üreticisine göre genellikle birkaç santim.
+Q Parapet dibinde de olur mu? | Evet, çatı dönüşlerinde de kullanılır.
+S Kâğıdı keskin katlamak yerine yuvarlayarak kıvırmak gibi.
+en
+U A fillet is a mortar strip that softens the right angle between footing and wall so the waterproofing turns without cracking. It is done before the membrane.
+N Clean and dampen the corner.
+N Form a 45° fillet with repair mortar.
+N Prime and apply membrane after drying.
+H Placing it on loose or dusty surfaces.
+O Show fillet size on the detail.
+T A small fillet prevents costly basement leak repairs.
+Q How big? | Per system maker, a few cm.
+Q At parapets too? | Yes, on roof upturns.
+S Like curving paper instead of creasing it.
+de
+U Die Hohlkehle bzw. Schräge aus Mörtel entschärft die Ecke Fundament–Wand, damit die Abdichtung nicht bricht.
+N Ecke säubern, nässen.
+N 45°-Schräge ziehen.
+N Grundieren, abdichten.
+H Auf losem Grund.
+O Maß im Detail.
+T Verhindert teure Kellerschäden.
+Q Größe? | Einige cm.
+Q Auch Attika? | Ja.
+S Wie gerundetes statt geknicktes Papier.
+fr
+U La gorge en mortier adoucit l’angle semelle-voile pour que l’étanchéité tourne sans rompre.
+N Nettoyez et humidifiez.
+N Formez à 45°.
+N Primaire puis membrane.
+H Sur support poussiéreux.
+O Cotez au détail.
+T Évite des fuites coûteuses.
+Q Taille ? | Quelques cm.
+Q Aux acrotères ? | Oui.
+S Comme courber au lieu de plier.
+es
+U El chaflán de mortero suaviza el ángulo zapata-muro para que la impermeabilización no se rompa.
+N Limpie y humedezca.
+N Haga chaflán a 45°.
+N Imprime y coloque lámina.
+H Sobre polvo.
+O Acótelo.
+T Evita filtraciones caras.
+Q ¿Tamaño? | Pocos cm.
+Q ¿En petos? | Sí.
+S Como curvar en vez de doblar.
+ar
+U الشطف شريط مونة يلطف الزاوية بين الأساس والجدار ليلتف العزل دون تشقق، ويُنفذ قبل الغشاء.
+N نظّف ورطّب الزاوية.
+N اعمل شطفًا 45°.
+N ضع الأساس ثم الغشاء.
+H تنفيذه على سطح مغبر.
+O بيّن مقاسه في التفصيلة.
+T يمنع تسرب القبو المكلف.
+Q كم حجمه؟ | بضعة سنتيمترات.
+Q عند الدراوي؟ | نعم.
+S مثل ثني الورق بانحناء لا بطي حاد.
+ru
+U Галтель из раствора смягчает угол фундамент–стена, чтобы гидроизоляция не ломалась.
+N Очистите и увлажните.
+N Выведите 45°.
+N Праймер и мембрана.
+H На пыльное основание.
+O Размер на узле.
+T Избавит от дорогих протечек.
+Q Размер? | Несколько см.
+Q У парапета? | Да.
+S Как согнуть бумагу плавно.
+@siva-filesi
+tr
+U Sıva filesi, sıva katmanının çekme dayanımını artırır. Farklı malzeme birleşimlerinde, tesisat kanallarında, kapı ve pencere köşelerinde kullanılır. Alkaliye dayanıklı olanı seçilmelidir.
+N Birleşim hattına iki yana taşacak genişlikte yerleştirin.
+N Köşelerde çapraz ek parça kullanın.
+N Sıvanın üst üçte birlik bölümüne gömün.
+H Fileyi kuru duvara çakıp üstünden sıva çekmek. Ayrılır.
+O Mantolama detayında file ağırlık sınıfını yazın.
+T Birkaç metre file, boya sonrası çatlak onarımını ve yeniden boyamayı önler.
+Q Her yerde gerekli mi? | En çok farklı malzeme birleşimlerinde.
+Q Metal file farkı? | Islak ve mantolama uygulamalarında cam elyaf yaygındır.
+S Yırtılmasın diye kâğıdın altına bant yapıştırmak gibi.
+en
+U Render mesh adds tensile strength to plaster. Use at material junctions, chases and opening corners; pick alkali resistant mesh.
+N Lap widely across junctions.
+N Add diagonal pieces at corners.
+N Embed in the outer third.
+H Nailing it to a dry wall then plastering. It separates.
+O State mesh weight in insulation details.
+T A few metres prevent crack repairs and repainting.
+Q Everywhere? | Mostly at junctions.
+Q Metal mesh? | Glass fibre is common in wet and insulation work.
+S Like tape under paper so it does not tear.
+de
+U Putzgewebe erhöht die Zugfestigkeit: an Materialwechseln, Schlitzen, Öffnungsecken; alkalibeständig wählen.
+N Beidseitig überlappen.
+N Diagonalstreifen an Ecken.
+N Im äußeren Drittel einbetten.
+H Trocken annageln.
+O Flächengewicht angeben.
+T Verhindert Risse.
+Q Überall? | Vor allem an Wechseln.
+Q Metall? | Glasfaser üblich.
+S Wie Klebeband unter Papier.
+fr
+U La trame renforce l’enduit : jonctions, saignées, angles de baies ; choisissez une trame résistant aux alcalis.
+N Débordez des jonctions.
+N Renforts en diagonale.
+N Noyez au tiers extérieur.
+H La clouer à sec.
+O Précisez le grammage.
+T Évite fissures et peinture.
+Q Partout ? | Surtout aux jonctions.
+Q Métal ? | La fibre est courante.
+S Comme un ruban sous le papier.
+es
+U La malla refuerza el revoco en uniones, rozas y esquinas de huecos; resistente a álcalis.
+N Solape a ambos lados.
+N Refuerzos diagonales.
+N Embébala.
+H Clavarla en seco.
+O Indique gramaje.
+T Evita fisuras.
+Q ¿En todo? | Sobre todo uniones.
+Q ¿Metálica? | Fibra es común.
+S Como cinta bajo el papel.
+ar
+U شبكة اللياسة تقوي الطبقة ضد الشد عند التقاء المواد والمجاري وزوايا الفتحات، وتُختار مقاومة للقلوية.
+N مدّها على جانبي الوصلة.
+N أضف قطعًا قطرية عند الزوايا.
+N اغمرها في الثلث الخارجي.
+H تثبيتها جافة ثم اللياسة.
+O اذكر وزنها في تفصيلة العزل.
+T تمنع الشقوق وإعادة الدهان.
+Q هل في كل مكان؟ | غالبًا عند الوصلات.
+Q والمعدنية؟ | الزجاجية شائعة.
+S مثل لاصق تحت الورق.
+ru
+U Штукатурная сетка усиливает слой на стыках, штробах и углах проёмов; нужна щелочестойкая.
+N С нахлёстом на обе стороны.
+N Косынки у углов.
+N Утапливайте в наружную треть.
+H Прибить сухой.
+O Укажите плотность.
+T Избавит от трещин.
+Q Везде? | В основном на стыках.
+Q Металлическая? | Стеклосетка обычна.
+S Как скотч под бумагой.
+@isi-yalitim-levhasi
+tr
+U Isı yalıtım levhaları EPS, XPS, taş yünü ve benzeri malzemelerden üretilir. Yangın davranışı, buhar geçirgenliği ve su emmesi farklıdır. Kalınlık, ısı hesabına göre belirlenir.
+N Levhayı şaşırtmalı ve sıkı dizin.
+N Eklerde boşluk kalmasın; boşluğu aynı malzemeyle doldurun.
+N Güneşte uzun süre açıkta bırakmayın.
+H Ekler arası boşluğu yapıştırıcıyla doldurmak. Isı köprüsü oluşur.
+O Malzeme etiketindeki ısı iletim değerini onay dosyasına koyun.
+T Doğru kalınlık, yıllar içinde ısınma giderinden tasarruf sağlar.
+Q Taş yünü ne zaman? | Yangın ve ses istenen yerlerde sık tercih edilir.
+Q XPS neden temelde? | Su emmesi düşük, basınca dayanıklı.
+S Termosun içindeki katman gibi ısıyı tutar.
+en
+U Insulation boards of EPS, XPS, stone wool and others differ in fire behaviour, vapour and water absorption. Thickness follows thermal design.
+N Lay staggered and tight.
+N Fill gaps with the same material.
+N Do not leave in sun long.
+H Filling joints with adhesive. Thermal bridges result.
+O Put conductivity values in approval files.
+T Right thickness saves heating costs over years.
+Q When stone wool? | Where fire and sound matter.
+Q Why XPS below ground? | Low absorption, compressive strength.
+S Like the layer in a thermos.
+de
+U Dämmplatten aus EPS, XPS, Steinwolle unterscheiden sich im Brand-, Dampf- und Wasserverhalten; Dicke nach Wärmeschutz.
+N Versetzt und dicht.
+N Fugen mit Dämmstoff füllen.
+N Nicht lange in Sonne.
+H Fugen mit Kleber füllen.
+O λ-Wert in Freigabe.
+T Richtige Dicke spart Heizkosten.
+Q Steinwolle? | Brand und Schall.
+Q XPS unten? | Wenig Wasseraufnahme.
+S Wie in der Thermoskanne.
+fr
+U Les panneaux EPS, XPS, laine de roche diffèrent au feu, à la vapeur et à l’eau ; épaisseur selon le calcul.
+N Décalés et serrés.
+N Comblez avec le même isolant.
+N Pas longtemps au soleil.
+H Joints à la colle.
+O Lambda au dossier.
+T Bonne épaisseur, chauffage moindre.
+Q Laine de roche ? | Feu et bruit.
+Q XPS enterré ? | Peu d’absorption.
+S Comme dans un thermos.
+es
+U Los paneles EPS, XPS o lana de roca difieren en fuego, vapor y agua; el espesor sale del cálculo.
+N Alternados y apretados.
+N Huecos con el mismo material.
+N No al sol mucho tiempo.
+H Juntas con cola.
+O Lambda en aprobación.
+T Buen espesor ahorra calefacción.
+Q ¿Lana de roca? | Fuego y ruido.
+Q ¿XPS enterrado? | Absorbe poco.
+S Como un termo.
+ar
+U ألواح العزل من EPS وXPS والصوف الصخري تختلف في سلوك الحريق والبخار والماء، وسماكتها من الحساب الحراري.
+N رصّها متبادلة ومحكمة.
+N املأ الفراغ بنفس المادة.
+N لا تتركها طويلًا في الشمس.
+H ملء الوصلات باللاصق.
+O ضع قيمة التوصيل في الاعتماد.
+T السماكة الصحيحة توفر التدفئة.
+Q متى الصوف الصخري؟ | للحريق والصوت.
+Q لماذا XPS تحت الأرض؟ | امتصاصه قليل.
+S مثل طبقة الترمس.
+ru
+U Плиты EPS, XPS, каменная вата различаются по горючести, паро- и водопоглощению; толщина по расчёту.
+N Вразбежку и плотно.
+N Щели тем же материалом.
+N Не держите долго на солнце.
+H Заполнять швы клеем.
+O λ в согласование.
+T Нужная толщина экономит тепло.
+Q Вата когда? | Огонь и шум.
+Q XPS в грунте? | Мало впитывает.
+S Как в термосе.
+@yalitim-dubeli
+tr
+U Yalıtım dübeli, yapıştırıcıya ek olarak levhayı taşıyıcıya sabitler. Geniş başı levhayı ezmeden tutar. Tip ve boy, levha kalınlığı ve duvar cinsine göre seçilir. Rüzgâr emmesi yüksek köşelerde sayı artar.
+N Yapıştırıcı priz aldıktan sonra delin.
+N Dübel başını levha yüzeyiyle hizalayın.
+N Köşe ve yüksek katlarda adedi artırın.
+H Dübeli boşluklu tuğlada yanlış tipte kullanmak. Tutunmaz.
+O Metrekare başına adet ve çekme testi sonuçlarını kayıt altında tutun.
+T Doğru sayıda dübel, sonradan dökülen cephe onarımını önler.
+Q Metal mi plastik mi çivi? | Isı köprüsü için plastik uç tercih edilir.
+Q Yapıştırıcı yeter mi? | Sistem üreticisi dübel istiyorsa hayır.
+S Duvara poster asarken hem bant hem raptiye kullanmak gibi.
+en
+U An insulation anchor fixes boards to the wall in addition to adhesive; its wide head holds without crushing. Type and length suit thickness and substrate; corners need more.
+N Drill after adhesive sets.
+N Set head flush.
+N Increase numbers at corners and high floors.
+H Wrong type in hollow brick. No hold.
+O Record count per m² and pull tests.
+T Correct numbers avoid façade failures.
+Q Metal or plastic pin? | Plastic tip reduces thermal bridging.
+Q Is adhesive enough? | Not if the system requires anchors.
+S Like both tape and pins for a poster.
+de
+U Dämmstoffdübel sichern Platten zusätzlich zum Kleber; Typ und Länge nach Dicke und Untergrund; an Ecken mehr.
+N Nach Abbinden bohren.
+N Teller bündig.
+N Ecken verstärken.
+H Falscher Typ im Lochziegel.
+O Anzahl je m², Auszugversuche.
+T Richtige Zahl verhindert Schäden.
+Q Stift? | Kunststoff gegen Wärmebrücke.
+Q Reicht Kleber? | Nicht laut System.
+S Wie Klebeband und Reißzwecke.
+fr
+U La cheville d’isolation fixe le panneau en plus de la colle ; type selon épaisseur et support ; plus aux angles.
+N Percez après la prise.
+N Tête affleurante.
+N Renforcez angles.
+H Mauvais type en brique creuse.
+O Nombre au m² et essais.
+T Bon nombre, façade sûre.
+Q Clou ? | Plastique contre pont thermique.
+Q Colle seule ? | Non si exigé.
+S Comme ruban et punaises.
+es
+U El taco de aislamiento fija el panel además de la cola; tipo según espesor y soporte; más en esquinas.
+N Taladre tras fraguar.
+N Cabeza enrasada.
+N Refuerce esquinas.
+H Tipo erróneo en ladrillo hueco.
+O Número por m² y ensayos.
+T Cantidad correcta evita caídas.
+Q ¿Clavo? | Plástico reduce puente.
+Q ¿Basta la cola? | No si el sistema exige.
+S Como cinta y chinchetas.
+ar
+U مثبت العزل يربط اللوح بالجدار إضافة للاصق، ونوعه وطوله حسب السماكة والسطح، ويزاد في الزوايا.
+N اثقب بعد تصلب اللاصق.
+N اجعل الرأس بمستوى السطح.
+N زد العدد في الزوايا.
+H نوع خاطئ في طوب مجوف.
+O سجّل العدد لكل م² واختبار السحب.
+T العدد الصحيح يمنع سقوط الواجهة.
+Q مسمار معدني؟ | البلاستيكي يقلل الجسر الحراري.
+Q هل يكفي اللاصق؟ | لا إن طلب النظام المثبتات.
+S مثل لاصق ودبابيس.
+ru
+U Тарельчатый дюбель крепит плиту дополнительно к клею; тип по толщине и основанию; на углах больше.
+N Сверлите после схватывания.
+N Шляпку заподлицо.
+N Усиливайте углы.
+H Не тот тип в пустотелом кирпиче.
+O Число на м² и испытания.
+T Верное число спасает фасад.
+Q Гвоздь? | Пластик против мостиков.
+Q Клея хватит? | Нет, если требует система.
+S Как скотч и кнопки.
+@yogusma
+tr
+U Yoğuşma, havadaki su buharının çiy noktasının altındaki yüzeyde suya dönmesidir. Yalıtımsız köşe, kolon ve pencere kenarında sık görülür. Küf ve boya kabarmasının başlıca nedenlerindendir.
+N Isı köprüsü noktalarını kontrol edin.
+N Havalandırmayı mutfak ve banyoda çalıştırın.
+N İç nem oranını izleyin.
+H Yalnız küf silip nedeni bırakmak. Tekrar eder.
+O Isı köprülerini detay projesinde yalıtımla kesin.
+T Doğru yalıtım ve havalandırma boya ve sıva yenileme giderini azaltır.
+Q Dışarıdan su mu geliyor? | Yoğuşma içeriden oluşur; sızıntıyla karıştırmayın.
+Q Nem ne kadar olmalı? | Konutta genellikle %40–60 arası rahat kabul edilir.
+S Soğuk bardağın dışında biriken su damlaları gibi.
+en
+U Condensation is vapour turning into water on a surface colder than the dew point, common at uninsulated corners, columns and window edges. It causes mould and blistering paint.
+N Check thermal bridges.
+N Run extract fans in kitchens and baths.
+N Monitor indoor humidity.
+H Only wiping mould while leaving the cause.
+O Break thermal bridges in details.
+T Insulation and ventilation reduce repainting costs.
+Q Is it a leak? | Condensation forms from inside; do not confuse.
+Q Comfortable humidity? | Often 40 to 60% in homes.
+S Like drops on a cold glass.
+de
+U Tauwasser entsteht, wenn Wasserdampf an kälteren Flächen kondensiert, oft an Wärmebrücken; Folge sind Schimmel und Blasen.
+N Wärmebrücken prüfen.
+N Abluft nutzen.
+N Feuchte messen.
+H Nur Schimmel abwischen.
+O Brücken im Detail dämmen.
+T Dämmen und Lüften sparen.
+Q Leck? | Entsteht innen.
+Q Feuchte? | Etwa 40–60 %.
+S Wie Tropfen am kalten Glas.
+fr
+U La condensation est la vapeur qui devient eau sur une surface froide, souvent aux ponts thermiques ; moisissures et cloques.
+N Vérifiez les ponts thermiques.
+N Ventilez cuisine et bain.
+N Suivez l’humidité.
+H Essuyer sans traiter la cause.
+O Coupez les ponts au détail.
+T Isolation et ventilation économisent.
+Q Fuite ? | Non, de l’intérieur.
+Q Humidité ? | 40 à 60 %.
+S Comme des gouttes sur un verre froid.
+es
+U La condensación es vapor que se vuelve agua en superficies frías, típica en puentes térmicos; causa moho y ampollas.
+N Revise puentes térmicos.
+N Use extractores.
+N Mida humedad.
+H Limpiar sin tratar causa.
+O Corte puentes en detalle.
+T Aislar y ventilar ahorra.
+Q ¿Fuga? | Se forma dentro.
+Q ¿Humedad? | 40 a 60 %.
+S Como gotas en un vaso frío.
+ar
+U التكاثف تحول بخار الماء إلى قطرات على سطح أبرد من نقطة الندى، ويكثر عند الجسور الحرارية، ويسبب العفن وانتفاخ الدهان.
+N افحص الجسور الحرارية.
+N شغّل الشفاطات.
+N راقب الرطوبة.
+H مسح العفن دون علاج السبب.
+O اقطع الجسور الحرارية في التفاصيل.
+T العزل والتهوية يوفران.
+Q هل هو تسرب؟ | يتكون من الداخل.
+Q الرطوبة المناسبة؟ | 40–60٪ غالبًا.
+S مثل قطرات على كأس بارد.
+ru
+U Конденсат — пар, превращающийся в воду на холодной поверхности, часто на мостиках холода; вызывает плесень и вздутия.
+N Проверьте мостики.
+N Включайте вытяжки.
+N Следите за влажностью.
+H Стирать плесень, не устраняя причину.
+O Разорвите мостики на узлах.
+T Утепление и вентиляция экономят.
+Q Протечка? | Образуется изнутри.
+Q Влажность? | 40–60 %.
+S Как капли на холодном стакане.

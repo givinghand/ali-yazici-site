@@ -5,11 +5,15 @@ import { kaydirinca, simdi, degisken } from './kare';
 
 export function kapi(kart: HTMLElement, acildi: () => void): () => void {
   const k = kart.closest<HTMLElement>('.bt-kapi')!;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches || innerHeight < 520) {
+  const duz = () => {
     const io = new IntersectionObserver((es) => { if (es[0].isIntersecting) { io.disconnect(); acildi(); } }, { threshold: 0.4 });
     io.observe(kart);
     return () => io.disconnect();
-  }
+  };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || innerHeight < 520) return duz();
+  // Kart tutulan sahneye sığmıyorsa (kısa ekran, uzun içerik) kapı kurulmaz: alt kısmı kesilmesin
+  k.classList.add('kapi');
+  if (kart.offsetHeight > (k.firstElementChild as HTMLElement).clientHeight) { k.classList.remove('kapi'); return duz(); }
   const ip = k.querySelector<SVGPathElement>('.bt-ip')!, agirlik = k.querySelector<SVGGElement>('.bt-agirlik')!;
   const yuzde = k.querySelector<HTMLElement>('.bt-yuzde')!, metin = document.querySelector<HTMLElement>('main .prose, main .dt-m');
   const bas = kart.querySelector<HTMLElement>('.bt-bas')!;
@@ -22,7 +26,6 @@ export function kapi(kart: HTMLElement, acildi: () => void): () => void {
   mengene.setAttribute('aria-hidden', 'true');
   mengene.innerHTML = '<i></i><i></i><b></b>';
   document.body.append(mengene);
-  k.classList.add('kapi');
   let acik = false, kare = 0;
   const ger = (d: number) => {
     ip.setAttribute('d', `M10 14Q160 ${(14 + d * 2).toFixed(1)} 310 14`);

@@ -71,21 +71,41 @@ function isaretle() {
   document.querySelectorAll<HTMLAnchorElement>('main a.kk, main a.post').forEach((a) => a.classList.toggle('okundu', l.has(yol(a.pathname))));
 }
 
+// Tamamlananların sayacı: büyük rakam, sıradaki eşiğe kadar dolan ölçek. Kart açılınca mevcut durum görünür,
+// sayfa tamamlanmış sayılınca bir basamak daha dolar.
+const ESIK = [5, 10, 25, 50, 100, 250, 500, 1000];
+function sayac(kutu: HTMLElement, terim: boolean, n: number, artti: boolean) {
+  const hedef = ESIK.find((e) => e > n) ?? Math.ceil((n + 1) / 500) * 500;
+  const tam = ESIK.includes(n);
+  // Eşiğe tam ulaşıldığında ölçek dolu gösterilir
+  const son = tam ? n : hedef;
+  kutu.querySelector('b span')!.textContent = String(n);
+  kutu.querySelector('p')!.textContent = terim ? m('Bu cihazda tamamladığınız terim', 'Terms you have completed on this device') : m('Bu cihazda tamamladığınız yazı', 'Posts you have completed on this device');
+  kutu.querySelector('small')!.textContent = tam ? m('{a} eşiği tamam. Sıradaki: {b}', 'Milestone {a} reached. Next: {b}', n, hedef) : m('{b} eşiğine {a} kaldı', '{a} to go until {b}', hedef - n, hedef);
+  const olcek = kutu.querySelector<HTMLElement>('.bt-olcek')!;
+  olcek.style.setProperty('--n', String(Math.min(son, 10)));
+  olcek.style.setProperty('--o', String(n / son));
+  kutu.classList.add('var');
+  kutu.classList.toggle('arti', artti);
+  kutu.classList.toggle('esik', tam);
+}
+
 function bitis(): () => void {
   const kart = document.querySelector<HTMLElement>('.bitti');
   if (!kart) return () => {};
   const t0 = Date.now();
   let z = 0;
+  const terim = kart.dataset.tur === 'terim', ad = terim ? TERIM : AD, p = yol(location.pathname);
+  const kutu = kart.querySelector<HTMLElement>('[data-bitti-say]')!;
+  // Kart yüksekliği ölçülmeden önce doldurulur
+  sayac(kutu, terim, okunanlar(ad).length, false);
   const birak = kapi(kart, () => {
     kart.classList.add('in');
     // Sayfanın sonuna atlayan sayılmaz: yazıda en az 20 saniye kalınmış olmalı
     z = window.setTimeout(() => {
-      const terim = kart.dataset.tur === 'terim', ad = terim ? TERIM : AD;
-      const l = okunanlar(ad), p = yol(location.pathname);
-      if (!l.includes(p)) { l.push(p); try { localStorage.setItem(ad, JSON.stringify(l)); } catch {} }
-      const say = kart.querySelector<HTMLElement>('[data-bitti-say]')!;
-      say.textContent = terim ? m('Bu cihazda tamamladığınız terim sayısı: {a}', 'Terms you have completed on this device: {a}', l.length) : m('Bu cihazda tamamladığınız yazı sayısı: {a}', 'Posts you have completed on this device: {a}', l.length);
-      say.classList.add('var');
+      const l = okunanlar(ad), yeni = !l.includes(p);
+      if (yeni) { l.push(p); try { localStorage.setItem(ad, JSON.stringify(l)); } catch {} }
+      sayac(kutu, terim, l.length, yeni);
       isaretle();
     }, Math.max(0, 20000 - (Date.now() - t0)));
   });

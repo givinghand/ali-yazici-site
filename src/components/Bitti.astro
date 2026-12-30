@@ -38,7 +38,10 @@ const toz = Array.from({ length: 34 }, (_, i) => {
       <p class="bt-etiket">{T('Tamamlandı', 'Completed')}{kod && <> · <span dir="ltr">{kod}</span></>}</p>
       <p class="bt-bas">{terim ? T('Maddenin sonuna geldiniz.', 'You have reached the end of the entry.') : T('Yazının sonuna geldiniz.', 'You have reached the end of the post.')}</p>
       <p class="bt-ozet">{ozet.filter(([n]) => n > 0).map(([n, ad]) => <span><b data-say>{n}</b> {ad}</span>)}</p>
-      <p class="bt-say" data-bitti-say></p>
+      <div class="bt-say" data-bitti-say role="status">
+        <b><span></span></b>
+        <div><p></p><i class="bt-olcek" aria-hidden="true"><i></i></i><small></small></div>
+      </div>
       {kopru.length > 0 && <ul class="bt-kopru">{kopru.map((k) => <li><a href={k.h} download={k.indir}><small>{k.tur}</small><span>{k.ad}</span><i aria-hidden="true">{k.indir ? '↓' : '→'}</i></a></li>)}</ul>}
       {sira && <a class="bt-sira" href={sira.h}><small>{terim ? T('Sıradaki terim', 'Next term') : T('Sıradaki yazı', 'Next post')}</small><span>{sira.ad}</span><i aria-hidden="true">→</i></a>}
     </aside>

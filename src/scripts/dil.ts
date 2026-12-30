@@ -34,7 +34,10 @@ const S: Record<string, string[]> = {
   'Open all': ['Alle öffnen', 'Tout ouvrir', 'Abrir todo', 'فتح الكل', 'Открыть все'],
   'Close all': ['Alle schließen', 'Tout fermer', 'Cerrar todo', 'إغلاق الكل', 'Закрыть все'],
   'Posts you have completed on this device: {a}': ['Auf diesem Gerät zu Ende gelesene Beiträge: {a}', 'Articles terminés sur cet appareil : {a}', 'Artículos terminados en este dispositivo: {a}', 'المقالات التي أكملتها على هذا الجهاز: {a}', 'Статей дочитано на этом устройстве: {a}'],
-  'Terms you have completed on this device: {a}': ['Auf diesem Gerät zu Ende gelesene Begriffe: {a}', 'Termes terminés sur cet appareil : {a}', 'Términos terminados en este dispositivo: {a}', 'المصطلحات التي أكملتها على هذا الجهاز: {a}', 'Терминов дочитано на этом устройстве: {a}'],
+  'Terms you have completed on this device': ['Auf diesem Gerät zu Ende gelesene Begriffe', 'Termes terminés sur cet appareil', 'Términos terminados en este dispositivo', 'المصطلحات التي أكملتها على هذا الجهاز', 'Терминов дочитано на этом устройстве'],
+  'Posts you have completed on this device': ['Auf diesem Gerät zu Ende gelesene Beiträge', 'Articles terminés sur cet appareil', 'Artículos terminados en este dispositivo', 'المقالات التي أكملتها على هذا الجهاز', 'Статей дочитано на этом устройстве'],
+  '{a} to go until {b}': ['Noch {a} bis {b}', 'Encore {a} avant le palier {b}', 'Faltan {a} para llegar a {b}', 'يتبقى {a} للوصول إلى {b}', 'До отметки {b} осталось: {a}'],
+  'Milestone {a} reached. Next: {b}': ['Marke {a} erreicht. Nächste: {b}', 'Palier {a} atteint. Suivant : {b}', 'Meta de {a} alcanzada. Siguiente: {b}', 'بلغت {a}. التالي: {b}', 'Отметка {a} достигнута. Следующая: {b}'],
   Done: ['Fertig', 'Terminé', 'Terminado', 'انتهى', 'Готово'],
   'Where you left off: ': ['Zuletzt gelesen: ', 'Vous en étiez à : ', 'Se quedó en: ', 'توقفت عند: ', 'Вы остановились здесь: '],
 };

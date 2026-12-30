@@ -12,9 +12,13 @@ Ein Nachunternehmer hat die Reparatur vielleicht fertig. Hat das Prüfteam sie n
 
 Ist der Bau fertig, prüft das Bauleitungsteam die Reparaturen, während das kaufmännische Team die Schlussrechnung vorbereitet.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Beschriften Sie beim Umzug die Kartons nicht nach Zimmern, suchen Sie Monate später ein Kleinteil. Ohne festgehaltenes Aufmaß und Freigabe wird die Schlussrechnung zur selben Suche.</p>
+</aside>
+
 ## 1. Vorläufige Abnahme
 
-Wochen vor der Fertigstellung sollte eine **Vorbegehung** stattfinden: Fehlende, mangelhafte oder unbelegte Leistungen nach Plan und Leistungsbeschreibung werden aufgelistet. Diese Liste sollte der Auftragnehmer vor der Abnahmekommission erstellen. Bevor Gäste kommen, schaut man noch einmal von der Tür ins Wohnzimmer. Staub, den Sie selbst sehen, ist in 5 Minuten weg; über den, den die Gäste sehen, wird geredet.
+Wochen vor der Fertigstellung sollte eine **Vorbegehung** stattfinden: Fehlende, mangelhafte oder unbelegte Leistungen nach Plan und Leistungsbeschreibung werden aufgelistet. Diese Liste sollte der Auftragnehmer vor der Abnahmekommission erstellen.
 
 Wurden Geräte im Werk geprüft, klären Sie vor der Abnahme, welche Punkte vor Ort neu geprüft werden müssen; das [Beispiel zu FAT und SAT](/de/posts/fat-sat-retest-decision) gibt dafür 4 Fragen.
 
@@ -56,7 +60,7 @@ Geben Sie zu jedem Posten der Akte die Nummer des Freigabeschreibens an.
 
 ## 5. Endgültige Abnahme
 
-Bei öffentlichen Aufträgen in der Türkei beginnt nach der vorläufigen Abnahme eine **Gewährleistungsfrist**; an ihrem Ende folgt die endgültige Abnahme. Der Rest der Sicherheit wird nicht von selbst ausgezahlt; prüfen Sie Abnahmeprotokoll, Nachweise für Sozialversicherung und Steuer sowie die übrigen Bedingungen im Vertrag zusammen. Mängel, die in dieser Zeit auftreten, behebt der Auftragnehmer. Wer Wartung und Mängel während der ganzen Frist aufzeichnet, kommt schneller zur endgültigen Abnahme. Eine Sicherheit, die wegen eines kleinen offenen Punkts hängt, ist wie ein Sakko mit fehlendem Knopf: Es gehört Ihnen, bleibt aber im Schrank.
+Bei öffentlichen Aufträgen in der Türkei beginnt nach der vorläufigen Abnahme eine **Gewährleistungsfrist**; an ihrem Ende folgt die endgültige Abnahme. Der Rest der Sicherheit wird nicht von selbst ausgezahlt; prüfen Sie Abnahmeprotokoll, Nachweise für Sozialversicherung und Steuer sowie die übrigen Bedingungen im Vertrag zusammen. Mängel, die in dieser Zeit auftreten, behebt der Auftragnehmer. Wer Wartung und Mängel während der ganzen Frist aufzeichnet, kommt schneller zur endgültigen Abnahme.
 
 ## 6. Abschlussbericht
 

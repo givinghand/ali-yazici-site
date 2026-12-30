@@ -12,7 +12,7 @@ Depoda en çok çalışan makine forklift değil, zemindir. Günde yüzlerce ge�
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Mutfak masanızın ayağını fayansın tam birleşim çizgisine koyduğunuzda küçük oynama hemen fark edilir. Depo raf ayağının altında derz bırakılması da yük aktarımı ve kullanım açısından ayrıca değerlendirilmelidir.</p>
+<p>Kaldırımda sandalyenin bir ayağı iki taşın arasındaki boşluğa gelirse oturur oturmaz sallanırsınız. Depo raf ayağının derze denk gelip gelmediği de bu yüzden önceden kontrol edilir.</p>
 </aside>
 
 ## Katmanlar

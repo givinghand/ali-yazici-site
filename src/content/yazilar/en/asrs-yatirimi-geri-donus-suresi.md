@@ -14,6 +14,10 @@ Divide the full price of the automated warehouse by the same saving and you get 
 
 All amounts here are **example values** chosen to show the method; they do not belong to a particular project.
 
+<aside class="anlati" aria-label="Short example">
+<p>You do not throw out your old fridge today just because a new one uses less power; you weigh price, consumption and years of use together. An automation investment is not judged by its purchase price alone either.</p>
+</aside>
+
 ## The formula
 
 **Simple payback period = extra investment ÷ net annual saving**
@@ -50,7 +54,7 @@ The AS/RS figure is the reference scenario of the [cost tool](/en/tools/asrs-tur
 | Extra insurance | quote | €43,000 |
 | **Total cost** | | **€384,000** |
 
-The net annual saving is 2,016,000 − 384,000 = **€1,632,000**. Payback is 8,500,000 ÷ 1,632,000 = **5.2 years**. Without deducting the new costs it would be 4.2 years; if a presentation shows a short period, look for this line first. Enter the price of the alternative warehouse in the [tool](/en/tools/asrs-turnkey) and you will see the same result. It is like leaving the dessert out of your diet diary: the diary looks great, the scales say otherwise.
+The net annual saving is 2,016,000 − 384,000 = **€1,632,000**. Payback is 8,500,000 ÷ 1,632,000 = **5.2 years**. Without deducting the new costs it would be 4.2 years; if a presentation shows a short period, look for this line first. Enter the price of the alternative warehouse in the [tool](/en/tools/asrs-turnkey) and you will see the same result.
 
 ## Time value of money
 
@@ -60,8 +64,6 @@ The simple calculation treats a euro arriving in year 5 as equal to a euro today
 
 - **If demand falls:** the labour saving shrinks with pallet movements. If the warehouse runs at half the expected volume, the saving of 34 people falls to 17 while maintenance and software hardly change.
 - **If capacity is reached:** the saving stops growing. With 6 machines, 50 movements per machine per hour and 85% utilisation the limit is 255 movements per hour. Even if the sales forecast shows twice that, the saving stops at 255; anything beyond needs another aisle or a second shift.
-
-Run a 40-seat bus with 10 passengers and the diesel costs the same. A warehouse is no different: working half empty does not halve its bills.
 
 How cycles and the number of machines are calculated is explained in [What is AS/RS?](/en/posts/what-is-asrs-automated-warehouse).
 

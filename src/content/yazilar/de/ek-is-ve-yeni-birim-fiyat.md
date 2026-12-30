@@ -10,7 +10,7 @@ tags: [Nachtrag, neuer Einheitspreis, Vertrag, Abschlagsrechnung, technisches B�
 
 Verlangt der Auftraggeber neue Arbeit, schlagen Sie zuerst den Positionstext im Vertrag auf. Notieren Sie, ob die Anforderung unter eine bestehende Position fällt, dazu Datum der Anweisung und Menge. Verfolgen Sie Kosten und Terminwirkung getrennt.
 
-Eine Planänderung, ein neuer Wunsch des Auftraggebers oder unerwarteter Baugrund können den Umfang ändern. Unten steht der Weg solcher Arbeit vom Erkennen bis zur Zahlung. Das ist wie ein Gericht, das nicht auf der Karte steht: Der Koch macht es gern, aber nach dem Preis fragt man, bevor es auf dem Tisch steht.
+Eine Planänderung, ein neuer Wunsch des Auftraggebers oder unerwarteter Baugrund können den Umfang ändern. Unten steht der Weg solcher Arbeit vom Erkennen bis zur Zahlung.
 
 | Schritt | Nötiges Dokument | Wirkung auf den Termin |
 |---|---|---|
@@ -18,6 +18,10 @@ Eine Planänderung, ein neuer Wunsch des Auftraggebers oder unerwarteter Baugrun
 | 2. Festhalten | Schriftliche Anweisung, datiertes Foto und Aufmaß | Die Anzeigefrist kann an diesem Tag beginnen |
 | 3. Preis | Aufmaß, Einheitspreisanalyse, Preisquellen | Tage in eigener Zeile, getrennt von den Kosten |
 | 4. Freigabe | Schreiben mit freigegebenem Preis | Bauzeitverlängerung in eigenem Schreiben |
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Wollen Sie ein Dessert, das nicht auf der Karte steht, fragen Sie nach dem Preis, bevor die Rechnung kommt. Auch bei Nachträgen gehört der Preis schriftlich fest, ehe die Arbeit wächst.</p>
+</aside>
 
 ## 1. Erkennen
 
@@ -69,7 +73,7 @@ Welchen Vorgang trifft der Nachtrag, und um wie viele Tage? Zeigen Sie es am akt
 
 ## 6. Register
 
-Das technische Büro führt für jeden Nachtrag eine Zeile: Datum der Anweisung, Status (in Vorbereitung, eingereicht, freigegeben, abgelehnt), Betrag, Terminwirkung und Monat der Abrechnung. Dieselbe Tabelle kommt am Projektende in die Akte zur [Schlussrechnung](/de/posts/final-account-and-acceptance). Über das Anschreibeheft im alten Laden lächelt man gern, aber der Krämer wusste immer, wer ihm was schuldet.
+Das technische Büro führt für jeden Nachtrag eine Zeile: Datum der Anweisung, Status (in Vorbereitung, eingereicht, freigegeben, abgelehnt), Betrag, Terminwirkung und Monat der Abrechnung. Dieselbe Tabelle kommt am Projektende in die Akte zur [Schlussrechnung](/de/posts/final-account-and-acceptance).
 
 Wann ein freigegebener Betrag auf dem Konto ankommt, verfolgen Sie mit der Tabelle unter [von der Freigabe zum Geld](/de/posts/approved-payment-to-cash).
 

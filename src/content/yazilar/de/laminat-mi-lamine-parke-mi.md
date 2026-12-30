@@ -9,6 +9,10 @@ tags: [parkett, laminat, fertigparkett, bodenbelag, sockelleiste]
 
 Von Weitem sehen sie gleich aus, sind aber 2 ganz verschiedene Produkte. Laminat ist das Foto vom Holz, Fertigparkett ist das Holz selbst. Das Foto wischt man ab, das Echte schleift man und macht es wieder neu.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Zwei Schuhe sehen im Laden gleich aus; soll der eine täglich in den Regen, der andere nur ins Haus, wählen Sie anders. Auch beim Parkett zählt nicht nur die Optik.</p>
+</aside>
+
 ## 4 Böden im Vergleich
 
 | | Laminat | Fertigparkett | Massivholz | SPC |

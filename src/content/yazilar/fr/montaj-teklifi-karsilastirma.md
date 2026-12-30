@@ -10,7 +10,11 @@ tags: [devis, montage, sous-traitant, charpente métallique, comparaison des off
 
 2 devis pour le même tonnage diffèrent de 12 %. Le premier comprend la grue ; le second facture même le grutier à part.
 
-Le prix à la tonne est un chiffre court, on le lit donc en premier. Pourtant l’écart vient souvent de ce que le prix comprend, pas de l’équipe. Les 2 devis et tous les montants ci-dessous sont des exemples. Vous connaissez le vol pas cher : billet 30 €, valise 40 €, siège 15 €. Au bout du compte, la compagnie qui semblait chère coûte moins.
+Le prix à la tonne est un chiffre court, on le lit donc en premier. Pourtant l’écart vient souvent de ce que le prix comprend, pas de l’équipe. Les 2 devis et tous les montants ci-dessous sont des exemples.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Deux déménageurs semblent porter les mêmes cartons ; l’un inclut l’escalier et l’emballage, l’autre demande un supplément à la porte.</p>
+</aside>
 
 ## 2 devis au premier regard
 
@@ -24,7 +28,7 @@ A paraît 24 000 €, soit 12 %, plus cher que B. Tant que les listes de pres
 
 ## Mettre les périmètres à niveau
 
-Cherchez chaque poste dans les 2 devis et marquez-le « compris », « non compris » ou « non précisé ». Traitez ce qui n’est pas précisé comme non compris et interrogez l’entreprise. Celui qui aime le plus la réponse « non précisé », c’est celui qui vous enverra la facture des suppléments.
+Cherchez chaque poste dans les 2 devis et marquez-le « compris », « non compris » ou « non précisé ». Traitez ce qui n’est pas précisé comme non compris et interrogez l’entreprise.
 
 | Poste | A | B | Ajout à A | Ajout à B |
 |---|---|---|---:|---:|

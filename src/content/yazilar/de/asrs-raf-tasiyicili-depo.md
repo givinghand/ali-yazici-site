@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, Silobauweise, Stahlbau, Erdbeben, Lager]
 ---
 
-Beim üblichen Lager kommt zuerst das Gebäude, dann das Regal. Hier ist es umgekehrt: Das Regal wächst in die Höhe, Dach und Fassade werden daran befestigt. Aus 2 Tragwerken wird eines. Dieser Beitrag zeigt, was dieses Tragwerk trägt und wie man es im Vorentwurf zählt. Als würden Sie nicht das Bücherregal ins Zimmer stellen, sondern das Zimmer um das Bücherregal bauen.
+Beim üblichen Lager kommt zuerst das Gebäude, dann das Regal. Hier ist es umgekehrt: Das Regal wächst in die Höhe, Dach und Fassade werden daran befestigt. Aus 2 Tragwerken wird eines. Dieser Beitrag zeigt, was dieses Tragwerk trägt und wie man es im Vorentwurf zählt.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Stellen Sie sich vor, Sie setzen ein Dach auf die Stützen Ihres Bücherregals: Sie tragen nun nicht nur Bücher, sondern auch Wind und Schnee. Im Silolager ist das Regal das Skelett des Gebäudes.</p>
+</aside>
 
 ## Was trägt das Regal?
 
@@ -30,7 +34,7 @@ Die Anordnung der Paletten ist dieselbe wie im [Lager mit Regalbediengerät](/de
 4. Fassadenriegel und Dachbinder werden am Regal befestigt.
 5. Zuerst wird die Fassade verkleidet, dann das Dach.
 
-Bis die Verkleidung fertig ist, steht das Regal im Freien. Der Wind wirkt dann anders als am fertigen Gebäude; die Statik muss die Bauverbände vorgeben. Wie ein halb geöffneter Schirm im Wind: Ganz zu oder ganz offen weiß man, was passiert. Heikel ist der Zustand dazwischen.
+Bis die Verkleidung fertig ist, steht das Regal im Freien. Der Wind wirkt dann anders als am fertigen Gebäude; die Statik muss die Bauverbände vorgeben.
 
 ## Erdbebenlinien
 
@@ -67,7 +71,7 @@ Diese Werte gelten für den Vorentwurf, solange Projektdaten fehlen. Liegen Stah
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Bringen Sie beide Budgets auf denselben Umfang. Fehlt beim Regal in der Halle das eigene Hallentragwerk, wirkt die Silobauweise teurer, als sie ist. Dach- und Fassadenverkleidung gibt es in beiden Fällen. Das wäre, als vergliche man die Miete einer möblierten mit der einer leeren Wohnung.
+Bringen Sie beide Budgets auf denselben Umfang. Fehlt beim Regal in der Halle das eigene Hallentragwerk, wirkt die Silobauweise teurer, als sie ist. Dach- und Fassadenverkleidung gibt es in beiden Fällen.
 
 ## Wann passt dieser Typ?
 

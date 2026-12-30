@@ -11,6 +11,10 @@ Les réseaux sont les veines d’une maison : on ne les voit pas, et tout le mo
 
 Cet article ne remplace ni l’électricien ni le plombier. Il aide à leur poser les bonnes questions ; calcul et projet reviennent aux ingénieurs. Les valeurs suivent la pratique en Turquie : vérifiez la norme de votre pays.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Imaginez la prise de la bouilloire cachée derrière le nouveau meuble de cuisine. Elle fonctionne mais reste inutilisable, et la déplacer oblige à casser le mur neuf.</p>
+</aside>
+
 ## Plan des prises
 
 Dessinez d’abord les meubles, puis placez les prises. Une prise derrière l’armoire, c’est un calendrier derrière le réfrigérateur : il existe, mais personne ne s’en sert.

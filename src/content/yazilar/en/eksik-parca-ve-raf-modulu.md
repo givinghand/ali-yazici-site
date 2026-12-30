@@ -12,6 +12,10 @@ The truck looks 8 parts short, but the effect cannot be worked out until we know
 
 “8 parts are missing” does not tell the foreman which grid line to go to. They need a list that shows what is complete, module by module. The delivery list below is illustrative; no codes or quantities come from a real project. Think of flat-pack furniture with a screw missing. The number of screws in the bag matters less than which door you cannot hang.
 
+<aside class="anlati" aria-label="Short example">
+<p>Assembling a new wardrobe, one hinge is missing: the other hundred parts may be there, but the door will not hang. A cheap missing connector can likewise block acceptance of a whole rack bay.</p>
+</aside>
+
 ## 3 kinds of shortage
 
 Not every open part was left off the truck:

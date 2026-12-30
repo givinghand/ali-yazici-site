@@ -12,6 +12,10 @@ El subcontratista envió el expediente, la dirección de obra aprobó el importe
 
 En turco los 3 pueden llamarse «hakediş»: se presentó, se aprobó y se pagó el hakediş. La correspondencia en inglés tiene un nombre para cada etapa. Una palabra equivocada puede hacer que un importe parezca aprobado cuando no lo está. Los mensajes de abajo son ejemplos. Piense en un paquete: «enviado», «en la oficina» y «en mis manos» hablan de la misma caja, pero solo en un caso puede abrirla.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si cree que un paquete llega el día que lo envía, el destinatario se quedará esperando. La certificación enviada al cliente en el extranjero también pasa por preparación, aprobación y pago.</p>
+</aside>
+
 ## 3 etapas, 3 palabras
 
 | En turco | Qué pasó | En inglés | Quién lo escribe |

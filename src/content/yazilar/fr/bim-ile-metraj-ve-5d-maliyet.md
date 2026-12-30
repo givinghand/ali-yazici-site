@@ -12,6 +12,10 @@ Le BIM (Building Information Modelling) réunit une maquette en 3 dimensions et 
 
 Avant de payer sur des quantités de maquette, vérifiez les règles de métré du contrat. Là où une poutre rencontre une dalle, le même béton peut être compté 2 fois. Prenez d’abord un étage et comparez le volume de la maquette au plan. Quand vous savez expliquer l’écart, appliquez le calcul aux autres étages. Pensez à l’invité de mariage inscrit sur la liste de la mariée et sur celle du marié : une personne vient, vous avez payé 2 assiettes.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>La recette dit un kilo de tomates ; au marché, vous comptez aussi les parties abîmées et épluchées. Le volume de béton du modèle est comme la recette ; les quantités commandées et payées se fixent au métré sur site.</p>
+</aside>
+
 ## Métré tiré de la maquette
 
 - **Rapide :** béton, coffrage, murs et finitions sortent de la maquette en une seule liste.
@@ -43,7 +47,7 @@ En révision A, maquette et mesure manuelle concordent ; l’erreur n’appara�
 
 ## Classification
 
-Pour relier les éléments de la maquette à la liste des postes, il faut une **classification** commune. Si chaque élément porte un code de poste ou de coût, la quantité de la maquette se multiplie par le [prix unitaire](/fr/posts/how-to-do-unit-rate-analysis) du poste. Comparez d’abord les unités : si le poste est au m² et que la maquette compte en m³, le résultat n’a pas de sens. Ce code joue le rôle du code-barres au magasin : s’il est faux, la caisse affiche un téléviseur au lieu de tomates.
+Pour relier les éléments de la maquette à la liste des postes, il faut une **classification** commune. Si chaque élément porte un code de poste ou de coût, la quantité de la maquette se multiplie par le [prix unitaire](/fr/posts/how-to-do-unit-rate-analysis) du poste. Comparez d’abord les unités : si le poste est au m² et que la maquette compte en m³, le résultat n’a pas de sens.
 
 ## 4D et 5D
 

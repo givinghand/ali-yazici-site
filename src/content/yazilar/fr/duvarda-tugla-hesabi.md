@@ -6,7 +6,12 @@ answer: "Valeurs approximatives, joints compris et hors pertes : 25 briques creu
 date: 2026-12-29
 tags: ["metraj"]
 ---
+
 Une commande de matériaux de maçonnerie peut mal tourner de deux façons : s'il en manque, le maçon attend ; s'il y en a trop, les palettes encombrent un coin. Pour calculer juste, il faut connaître les dimensions de la face du bloc visible sur le mur, l'épaisseur du joint et la surface nette, ouvertures déduites. La logique est la même que pour la pose de carrelage : on cherche combien de pièces tiennent dans 1 m².
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Achetez juste la surface du mur en carrelage et les coupes et la casse vous renverront au magasin. En maçonnerie aussi, on déduit les ouvertures et on ajoute les pertes à part.</p>
+</aside>
 
 ## La formule de calcul du nombre de pièces
 
@@ -16,7 +21,11 @@ Par exemple, pour une brique à face de 19×19 cm posée avec un joint de 1 cm, 
 
 ## Quantités selon le matériau
 
-Les valeurs ci-dessous correspondent à des formats courants donnés à titre d'exemple et n'incluent pas les pertes. Les dimensions pouvant varier d'un fabricant à l'autre, vérifiez avant de commander les cotes réelles sur la palette ou la fiche produit. De même que 2 chaussures de même pointure peuvent chausser différemment, 2 blocs vendus sous le même nom peuvent avoir des longueurs différentes.
+Les valeurs ci-dessous correspondent à des formats courants donnés à titre d'exemple et n'incluent pas les pertes. Les dimensions pouvant varier d'un fabricant à l'autre, vérifiez avant de commander les cotes réelles sur la palette ou la fiche produit.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Deux chaussures de même pointure peuvent chausser différemment. Deux blocs vendus sous le même nom peuvent aussi avoir des dimensions différentes.</p>
+</aside>
 
 - Brique creuse, face 19×19 cm (mur de 8,5 ou 13,5 cm), joint 1 cm : 25 pièces
 - Brique pleine 19×9×5 cm, mur d'une demi-brique (9 cm), joint 1 cm : environ 83 pièces

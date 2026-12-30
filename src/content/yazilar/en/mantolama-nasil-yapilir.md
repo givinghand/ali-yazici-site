@@ -9,6 +9,10 @@ tags: [external-insulation, thermal-insulation, eps, rock-wool, facade]
 
 External insulation is the coat of a building. A coat with a missing button and an open shoulder leaves you cold however thick it is. On a facade too, corners, window edges and joints decide the result before the thickness of the board does.
 
+<aside class="anlati" aria-label="Short example">
+<p>Wear your winter coat with the zip open and the thick fabric will not fully protect you. Even with the right insulation thickness, open joints around windows and sills let cold and water through.</p>
+</aside>
+
 ## Which board?
 
 | | EPS | XPS | Rock wool |

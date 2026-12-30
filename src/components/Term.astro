@@ -3,7 +3,7 @@
 import Detay from './Detay.astro';
 import Bitti from './Bitti.astro';
 import Anlati from './Anlati.astro';
-import { ANLATILAR } from '../data/anlatilar';
+import { anlati } from '../lib/anlati';
 import Cizim from './Cizim.astro';
 import { notHtml, terimNot, type NotTur } from '../lib/saha-not';
 import { ARAMA_BASLIK, ARAMA_YAZI } from '../data/arama';
@@ -58,7 +58,7 @@ const yan = [
   <h2>{T('Ne işe yarar?', 'What it is for')}</h2>
   {yalin && <Fragment set:html={not('P', t.puf)} />}
   <p>{t.u}</p>
-  {lang === 'tr' && ANLATILAR[id] && <Anlati metin={ANLATILAR[id]} />}
+  <Anlati lang={lang} metin={anlati(lang, 'terim', id)} />
   {!yalin && <Fragment set:html={not('P', t.puf)} />}
   {t.o && <p class="dt-orn"><b>{T('Örnek', 'Example')}</b>{t.o}</p>}
   {t.o2 && <p class="dt-orn"><b>{T('2. örnek', 'Second example')}</b>{t.o2}</p>}

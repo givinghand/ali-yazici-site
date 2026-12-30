@@ -12,9 +12,13 @@ Pendant un essai d’une heure, le transstockeur s’est arrêté 5 minutes. Il 
 
 Notez 2 choses avant de calculer un pourcentage : où commence et où finit l’essai, et à qui revient chaque arrêt. Les temps et les taux ci-dessous sont des exemples et ne viennent d’aucune installation précise.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>On ne dit pas qu’un lave-linge est en panne parce qu’il s’arrête lors d’une coupure. Si la cause d’un arrêt de 15 minutes n’est pas notée pendant l’essai, il peut être imputé à la machine.</p>
+</aside>
+
 ## La limite de l’essai
 
-Les mêmes 10 minutes deviennent une attente externe ou un arrêt du système, selon l’endroit où vous tracez la limite. Si le plat arrive en retard, est-ce la faute du cuisinier ou du serveur ? Si vous notez le cuisinier, le service ne le regarde pas ; si vous notez le restaurant, le client a eu faim quand même.
+Les mêmes 10 minutes deviennent une attente externe ou un arrêt du système, selon l’endroit où vous tracez la limite.
 
 ![Limite de mesure dans un essai AS/RS : le transstockeur seul et l’entrepôt entier](/yazilar/saha/test-siniri-fr.svg)
 
@@ -48,7 +52,7 @@ Les 2 résultats sont justes, mais ils répondent à des questions différentes.
 
 ## Vérifier le dénominateur
 
-L’erreur la plus fréquente prend le numérateur d’une règle et le dénominateur de l’autre. Si vous retirez seulement D1 et divisez par 60 minutes, vous obtenez (60 − 5) ÷ 60 = 91,7 %. Ce chiffre ne correspond à aucune règle : l’attente de palette n’a été ni comptée comme arrêt ni retirée du temps de base. C’est noter un élève absent et lui compter en plus un zéro dans la moyenne ; il faut choisir.
+L’erreur la plus fréquente prend le numérateur d’une règle et le dénominateur de l’autre. Si vous retirez seulement D1 et divisez par 60 minutes, vous obtenez (60 − 5) ÷ 60 = 91,7 %. Ce chiffre ne correspond à aucune règle : l’attente de palette n’a été ni comptée comme arrêt ni retirée du temps de base.
 
 Faites ce contrôle : **temps de marche + arrêts comptés + temps exclu = temps d’observation.** La règle A donne 45 + 5 + 10 = 60 et la règle B 45 + 15 + 0 = 60. Si la somme ne tombe pas juste, arrêtez-vous avant le pourcentage.
 

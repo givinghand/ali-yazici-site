@@ -12,13 +12,17 @@ In our example the structural work of one floor is split into 6 activities and t
 
 The programme shows which activities can slip without delaying completion, provided [the logic and calendars are up to date](https://www.gao.gov/assets/d1689G.pdf).
 
+<aside class="anlati" aria-label="Short example">
+<p>Before setting off you must find the car key; loading a second suitcase faster will not get you there sooner without it. Not every delay in a programme moves the finish date equally.</p>
+</aside>
+
 ## 1. Work breakdown structure (WBS)
 
 First, the work is split into manageable parts: block → floor → work group. The breakdown should be neither too coarse nor too fine. As a rule, an activity should be of a size that one crew can finish **in a few days to a few weeks**. Matching the same breakdown to cost codes makes it easier to combine progress and cost tracking later.
 
 ## 2. Dependencies
 
-Each activity's predecessor and successor are defined. Most relationships are "finish-to-start" (concrete is not poured before formwork is finished), but "start-to-start" and lagged relationships are also needed for a realistic programme: while the frame progresses on one floor, walls can start on the floor below. An activity with no predecessor or successor (except the start and end of the programme) is a warning sign. Socks first, then shoes. The tie can go on before or after either of them; a planner is the person who writes that difference down.
+Each activity's predecessor and successor are defined. Most relationships are "finish-to-start" (concrete is not poured before formwork is finished), but "start-to-start" and lagged relationships are also needed for a realistic programme: while the frame progresses on one floor, walls can start on the floor below. An activity with no predecessor or successor (except the start and end of the programme) is a warning sign.
 
 ## 3. Duration estimate
 
@@ -49,9 +53,13 @@ The critical path is **A–B–C–E–F** and the floor takes 15 days. If the s
 
 Enter the activities on A–B–C–E–F with headcounts in the **[3-week look-ahead template](/sablonlar/three-week-look-ahead.xlsx)**, record what happened by the hour in the [daily report](/en/posts/daily-site-report-guide), and read its value at month end with [earned value](/en/posts/earned-value-analysis-evm).
 
+<aside class="anlati" aria-label="Short example">
+<p>Chop the salad five minutes late and no one notices; put the rice on five minutes late and dinner is five minutes late. The rice is on the critical path; the salad has float.</p>
+</aside>
+
 ## 5. Resource levelling
 
-A programme that looks right by its dependencies cannot be executed if it needs 3 formwork crews in the same week. Loading limited resources such as crews and cranes into the programme reveals the realistic duration. On high-rise buildings, tower crane use is often the real constraint. You cannot boil 6 pots at once on a 4-ring hob, whatever the recipe book says.
+A programme that looks right by its dependencies cannot be executed if it needs 3 formwork crews in the same week. Loading limited resources such as crews and cranes into the programme reveals the realistic duration. On high-rise buildings, tower crane use is often the real constraint.
 
 2 examples with the same 6 activities. In the first the services crew is on another floor until day 5; in the second the formwork crew arrives 2 days late:
 

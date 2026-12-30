@@ -30,6 +30,10 @@ Am Anfang der Investitionsentscheidung haben Bauherr und Auftragnehmer meist nur
 
 Das Modell ist die Methode der ersten Version des [Budgetrechners für automatische Lager](/de/tools/asrs-turnkey) auf der Website des Autors. Diese Arbeit hält Begründung, Annahmen und Grenzen der Methode fest. Seitdem wurde der Rechner von 17 auf über 100 Positionen aufgeteilt; den Unterschied der beiden Versionen für denselben Fall zeigt [Vergleich mit v11](#vergleich-mit-v11).
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Sie erneuern die Küche, doch Schreiner, Arbeitsplattenbauer und Installateur haben noch kein Angebot abgegeben. Trotzdem setzen Sie für jede Arbeit eine eigene Zeile an und bilden aus bekannten Maßen und aktuellen Preisspannen eine erste Summe.</p>
+</aside>
+
 ## Umfang und Begriffe
 
 **Kostenumfang.** Das Ergebnis sind die Investitionskosten für einen festgelegten Umfang. Das Modell enthält Fertigung und Montage der Regalstahlkonstruktion, Regalbediengeräte und Fördertechnik, Bodenschiene und elektrische Infrastruktur, Verankerung und Unterguss, Brandmeldung und Löschanlage, Software, Planung, Projektleitung, Transport und Inbetriebnahme. Grundstück, Bodenverbesserung, Bodenplatte und Bürogebäude sind nicht enthalten; im Beispiel sind auch Dach- und Wandverkleidung sowie Planung ausgeschaltet.

@@ -14,13 +14,19 @@ Haber gastado el 60 % del presupuesto dice poco sobre cuánto está hecho. Busq
 
 Este es el **método del valor ganado** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Haber pagado la mitad de un libro no significa haber leído la mitad. Gastar la mitad del presupuesto tampoco significa tener hecha la mitad de la obra.</p>
+</aside>
+
 ## 3 magnitudes básicas
 
 - **PV (valor planificado):** valor presupuestado del trabajo que debería estar hecho hoy según el programa. Es la línea prevista de la [curva S](/es/posts/cash-flow-and-s-curve).
 - **EV (valor ganado):** valor presupuestado del trabajo **realmente hecho** hasta hoy. Cantidad ejecutada × precio unitario del presupuesto.
 - **AC (coste real):** lo gastado de verdad en el trabajo hecho.
 
-En la cocina: PV es su promesa de tener media olla hecha a las 6, EV lo que está hecho de verdad a las 6 y AC lo que se dejó en el supermercado.
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Sale a un viaje de 200 kilómetros; a las dos horas debería llevar 100, lleva 80 y el depósito ha bajado más de lo previsto. El SPI dice cuánto va de retraso; el CPI, lo caro que le sale el combustible.</p>
+</aside>
 
 ## Desviaciones e índices
 
@@ -28,8 +34,6 @@ En la cocina: PV es su promesa de tener media olla hecha a las 6, EV lo que est�
 - **Desviación de plazo** SV = EV − PV. Si es negativa, vamos por detrás del programa.
 - **CPI** = EV ÷ AC. Por debajo de 1, cada lira gastada produce menos de una lira de trabajo.
 - **SPI** = EV ÷ PV. Por debajo de 1, se avanza más despacio de lo previsto.
-
-En cuanto el CPI baja de 1, la obra se lo está comiendo: sale 1 lira de su bolsillo y en la obra aparece menos. Por encima de 1, tranquilo, siga así. El SPI es su reloj; por debajo de 1, va corriendo detrás del autobús.
 
 ## Un ejemplo
 

@@ -9,6 +9,10 @@ tags: [ground-slab, industrial-floor, warehouse, joints, surface-hardener]
 
 The hardest-working machine in a warehouse is not the forklift but the floor. It takes hundreds of passes a day, and when it fails everything on it stops. Yet on most jobs it is the last item in the budget to be discussed.
 
+<aside class="anlati" aria-label="Short example">
+<p>If one chair leg lands in the gap between two paving stones, you wobble the moment you sit. That is why it is checked beforehand whether a rack upright falls on a floor joint.</p>
+</aside>
+
 ## Layers
 
 ![Layers of an industrial ground slab and a saw-cut joint](/sozluk/en/saha-betonu.svg)

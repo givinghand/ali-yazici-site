@@ -6,7 +6,12 @@ answer: "Al construir una casa, los pagos principales son la tasa de construcci�
 date: 2026-12-29
 tags: ["maliyet"]
 ---
-Al presupuestar una casa se calculan el acero, el hormigón y la mano de obra, pero la caja del ayuntamiento suele quedar para el final. Sin embargo, sin algunos de estos pagos no se puede obtener la licencia de obra ni la de ocupación. Imagine las tasas como los peajes de un viaje: en cada etapa pasa por uno y, si no va preparado, se queda esperando allí. A continuación explico en orden cuándo aparece cada pago.
+
+Al presupuestar una casa se calculan el acero, el hormigón y la mano de obra, pero la caja del ayuntamiento suele quedar para el final. Sin embargo, sin algunos de estos pagos no se puede obtener la licencia de obra ni la de ocupación. A continuación explico en orden cuándo aparece cada pago.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Una familia presupuesta solo el hotel y olvida peajes y aparcamiento; el primer día ya no le salen las cuentas.</p>
+</aside>
 
 ## La lógica de los pagos
 

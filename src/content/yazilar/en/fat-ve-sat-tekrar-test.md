@@ -12,6 +12,10 @@ A pallet size check passed at the factory. Then the infeed conveyor on site was 
 
 Not all of it, and not none of it. Go row by row: what was tested at the factory, and what has changed on site? The equipment, versions and dimensions below are illustrative. You test-drove the car at the dealer and liked it, then you changed the tyres. No need to test the engine again, but you would be wise to try the brakes once more.
 
+<aside class="anlati" aria-label="Short example">
+<p>The coffee machine that worked in the shop may not suit your socket at home. Equipment that passed factory acceptance also runs with the site software, sensors and conveyors for the first time.</p>
+</aside>
+
 ## What FAT and SAT measure
 
 | | Factory acceptance test (FAT) | Site acceptance test (SAT) |
@@ -22,7 +26,7 @@ Not all of it, and not none of it. Go row by row: what was tested at the factory
 | Software | The version of that day | The version installed on site |
 | Outcome | Release for shipment | Evidence for the acceptance file |
 
-A FAT record shortens the SAT; it does not replace it. To shorten it, the record must say what was tested and under which conditions. A form that only says “passed” is no help on site. A sheet that only says “passed” is like a medical report that only says “fine”. Fine, but which part?
+A FAT record shortens the SAT; it does not replace it. To shorten it, the record must say what was tested and under which conditions. A form that only says “passed” is no help on site.
 
 ## 4 change questions
 
@@ -77,7 +81,7 @@ This file is part of the evidence required for provisional acceptance. For the c
 No. Check the release note for the functions that changed and repeat the tests that use them. If there is no note, ask the manufacturer for one; the scope cannot be narrowed for a version whose changes are unknown.
 
 **Is an SAT enough if no FAT was done?**
-It can be, but it takes longer and defects are corrected on site. A part replaced in a day at the factory can turn into a wait for shipment. Allow for that time in the SAT plan. It is the wedding suit tried on for the first time on the wedding day: if it pinches, the tailor’s shop is closed.
+It can be, but it takes longer and defects are corrected on site. A part replaced in a day at the factory can turn into a wait for shipment. Allow for that time in the SAT plan.
 
 **Who closes an item that failed on site?**
 The company that made the repair reports it as “rectified”; the authorised person who watched the retest signs it off. Keep the 2 steps separate in the list.

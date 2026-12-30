@@ -12,9 +12,13 @@ El parte diario indica 120 minutos de espera. Mientras tanto, parte de la cuadri
 
 Las horas, la cuadrilla y el programa de este ejemplo son inventados. No se ha usado ningún registro de un proyecto concreto.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si se avería el transporte, tres de ocho cogen el autobús y cinco esperan. “El transporte estuvo parado una hora” no demuestra que los ocho perdieran una hora.</p>
+</aside>
+
 ## El trabajo se paró a las 10:00
 
-A las 12:00 la grúa volvió a funcionar. Es fácil escribir «2 horas perdidas» en el parte y seguir. Pero ¿cómo sabrá quien revise los partes de horas a fin de mes quién hizo qué en esas 2 horas? Si su mesa está lista 1 hora tarde, no se pierde solo 1 hora: la pérdida crece con la gente que espera.
+A las 12:00 la grúa volvió a funcionar. Es fácil escribir «2 horas perdidas» en el parte y seguir. Pero ¿cómo sabrá quien revise los partes de horas a fin de mes quién hizo qué en esas 2 horas?
 
 ## 3 personas cambiaron de tarea
 
@@ -40,13 +44,11 @@ Esa mañana, entre las 11:15 y las 11:45, el viento también superó el límite 
 | Límite de viento | 11:15–11:45 | 0,5 h | 0 (coincide con la avería) | 0 (coincide con la avería) |
 | **Anotado en el parte** | 10:00–12:00 | | **2 h** | **11,5 horas de trabajo** |
 
-Es como si cae un árbol en una carretera ya cortada. Hay 2 motivos, pero un solo tiempo de corte.
-
 Conserve de todos modos la fila del viento. Aun con la grúa en marcha no se habría izado nada durante media hora, y quien revise la solicitud lo preguntará.
 
 ## ¿Se movió la fecha final?
 
-Para saberlo, mire cuántos izados se completaron al final del turno y cuándo pudo empezar la actividad siguiente. Abra el programa vigente. ¿Tenía holgura el trabajo? ¿Se terminó lo pendiente en el turno siguiente? Sin esos datos, no anote 2 horas como retraso del proyecto. Quien sale al aeropuerto con 2 horas de margen ni nota un atasco de 40 minutos; quien sale justo pierde el vuelo. El atasco es el mismo.
+Para saberlo, mire cuántos izados se completaron al final del turno y cuándo pudo empezar la actividad siguiente. Abra el programa vigente. ¿Tenía holgura el trabajo? ¿Se terminó lo pendiente en el turno siguiente? Sin esos datos, no anote 2 horas como retraso del proyecto.
 
 Las mismas 2 horas pueden tener 3 resultados. Digamos que había 24 izados previstos y se hicieron 20 al final del turno:
 

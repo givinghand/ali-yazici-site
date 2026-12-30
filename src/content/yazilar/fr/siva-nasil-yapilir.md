@@ -6,7 +6,12 @@ answer: "Pour enduire, on nettoie le support puis on l'humidifie ou on applique 
 date: 2026-12-29
 tags: ["siva"]
 ---
+
 L'enduit est comme une veste posée sur le mur : il masque les défauts, protège la surface et la prépare à la peinture. Mais pour que la veste tombe bien, tout dépend de la préparation en dessous. Je décris ci-dessous le travail dans l'ordre du chantier, de la préparation du support à la cure. Avec un mortier ou un enduit prêt à l'emploi, respectez les valeurs indiquées sur le sac et la fiche technique pour l'eau de gâchage, l'épaisseur des couches et les temps d'attente.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Avant de peindre, vous retirez un vieux clou ; percer une prise après la peinture abîme de nouveau le mur. Pour l’enduit aussi, gaines et boîtiers doivent être fixés avant.</p>
+</aside>
 
 ## Avant de commencer
 
@@ -28,7 +33,11 @@ Les supports absorbants comme la brique sont humidifiés avant l'application, sa
 
 ## Réalisation des repères
 
-Le repère de dressage est une bande guide en mortier réalisée à l'avance pour obtenir un mur bien plan. Voyez-le comme le rail d'un train : la règle glisse sur ces rails et la surface prend le plan qu'ils définissent. On contrôle d'abord le mur au cordeau, au fil à plomb ou au laser pour trouver le point le plus saillant. L'épaisseur de l'enduit est fixée d'après ce point.
+Le repère de dressage est une bande guide en mortier réalisée à l'avance pour obtenir un mur bien plan. On contrôle d'abord le mur au cordeau, au fil à plomb ou au laser pour trouver le point le plus saillant. L'épaisseur de l'enduit est fixée d'après ce point.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Le train roule sur des rails ; la règle glisse de même entre deux repères d’enduit, et le plan du mur se forme.</p>
+</aside>
 
 On pose de petits plots de mortier ou de plâtre (cueillies ponctuelles) dans les angles hauts et bas du mur et on les amène dans le même plan. Un cordeau tendu entre eux permet de placer les plots intermédiaires. On relie ensuite les plots du bas et du haut par des bandes verticales. L'écartement entre repères reste inférieur à la longueur de la règle, afin qu'elle s'appuie aisément sur deux bandes à la fois. Des profilés métalliques prêts à poser remplissent le même rôle.
 

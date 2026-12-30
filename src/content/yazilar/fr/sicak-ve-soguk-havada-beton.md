@@ -9,6 +9,10 @@ tags: [béton, cure, coffrage, temps-froid, temps-chaud]
 
 Le béton ne sèche pas, il durcit. Le ciment réagit avec l’eau, et cette réaction dépend beaucoup de la température. Pensez à la levure : elle lève au tiède, dort dans une cuisine glacée et meurt dans l’eau bouillante.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>L’été, le linge au balcon sèche en une heure ; la surface d’un béton frais perd son eau aussi vite au soleil et au vent. L’hiver, le danger s’inverse : l’eau à l’intérieur peut geler.</p>
+</aside>
+
 ## Tableau des températures
 
 | Air | Que se passe-t-il ? | Que faire ? |

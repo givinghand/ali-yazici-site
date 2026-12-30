@@ -14,6 +14,10 @@ Divisez le prix complet de l’entrepôt automatisé par la même économie et v
 
 Tous les montants sont des **valeurs d’exemple** choisies pour montrer la méthode ; ils n’appartiennent à aucun projet précis.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>On ne jette pas son vieux réfrigérateur parce que le neuf consomme moins : on calcule ensemble prix, consommation et durée d’usage. Un entrepôt automatique ne se juge pas non plus au seul prix d’achat.</p>
+</aside>
+
 ## La formule
 
 **Délai de retour simple = surcoût d’investissement ÷ économie nette annuelle**
@@ -50,7 +54,7 @@ Le chiffre de l’AS/RS est le scénario de référence de l’[outil de coût](
 | Assurance supplémentaire | devis | 43 000 € |
 | **Coût total** | | **384 000 €** |
 
-L’économie nette annuelle est 2 016 000 − 384 000 = **1 632 000 €**. Le délai est 8 500 000 ÷ 1 632 000 = **5,2 ans**. Sans déduire les nouveaux coûts, il serait de 4,2 ans ; si une présentation montre un délai court, cherchez d’abord cette ligne. Entrez le prix de l’entrepôt de comparaison dans l’[outil](/fr/tools/asrs-turnkey) et vous verrez le même résultat. C’est comme oublier le dessert dans son carnet de régime : le carnet est beau, la balance dit autre chose.
+L’économie nette annuelle est 2 016 000 − 384 000 = **1 632 000 €**. Le délai est 8 500 000 ÷ 1 632 000 = **5,2 ans**. Sans déduire les nouveaux coûts, il serait de 4,2 ans ; si une présentation montre un délai court, cherchez d’abord cette ligne. Entrez le prix de l’entrepôt de comparaison dans l’[outil](/fr/tools/asrs-turnkey) et vous verrez le même résultat.
 
 ## Valeur de l’argent dans le temps
 
@@ -60,8 +64,6 @@ Le calcul simple traite un euro reçu en cinquième année comme un euro d’auj
 
 - **Si elle baisse :** l’économie de main-d’œuvre diminue avec les mouvements de palettes. À la moitié du volume prévu, l’économie passe de 34 à 17 personnes, alors que maintenance et logiciel bougent à peine.
 - **Si la capacité est atteinte :** l’économie cesse de croître. Avec 6 machines, 50 mouvements par machine et par heure et 85 % d’utilisation, la limite est de 255 mouvements par heure. Même si la prévision de ventes montre le double, l’économie s’arrête à 255 ; au-delà, il faut une allée de plus ou une deuxième équipe.
-
-Un bus de 40 places qui roule avec 10 passagers brûle le même gazole. L’entrepôt aussi : à moitié vide, il ne coûte pas moitié moins.
 
 Le calcul des cycles et du nombre de machines est expliqué dans [Qu’est-ce qu’un AS/RS ?](/fr/posts/what-is-asrs-automated-warehouse).
 

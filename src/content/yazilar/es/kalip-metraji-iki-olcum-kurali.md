@@ -12,6 +12,10 @@ tags: [medición, encofrado, huecos, jambas, regla de medición, certificación 
 
 Antes de volver a sacar la cinta, lea la cláusula de medición del contrato. Puede que ambas tomaran las mismas medidas y aplicaran reglas distintas. El muro y las 2 reglas de abajo son ejemplos; en su obra siga la descripción de la partida o el contrato. Pregunte cuánto mide un piso: la inmobiliaria responde construidos y usted útiles. Los 2 tienen razón y cuesta un rato ver que es el mismo piso.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Para un mantel mide el tablero; quien barniza puede contar también los cantos. Los dos calculan superficies, pero con distinto alcance.</p>
+</aside>
+
 ## Un solo dibujo
 
 El muro mide 5,00 m de largo, 3,00 m de alto y 0,30 m de espesor, con un hueco de puerta de 1,00 × 2,20 m. Los 2 extremos llegan a pilares, así que no hay encofrado en los testeros.
@@ -49,7 +53,7 @@ La regla dice que los huecos de hasta 4,00 m² por cara no se descuentan y que e
 
 ## Cuando se mezclan las reglas
 
-La hoja de la segunda cuadrilla deja el hueco y anota las jambas: 30,00 + 1,62 = **31,62 m²**. Ese resultado no corresponde a ninguna regla. El hueco no se descuenta precisamente para cubrir el trabajo de las jambas; sumarlas otra vez paga 2 veces lo mismo. Es como pagar «corte con lavado incluido» y que luego le cobren el lavado.
+La hoja de la segunda cuadrilla deja el hueco y anota las jambas: 30,00 + 1,62 = **31,62 m²**. Ese resultado no corresponde a ninguna regla. El hueco no se descuenta precisamente para cubrir el trabajo de las jambas; sumarlas otra vez paga 2 veces lo mismo.
 
 También pasa al revés. Quien descuenta el hueco y olvida las jambas obtiene 25,60 m² y nunca mide 1,62 m² de encofrado que sí hizo.
 

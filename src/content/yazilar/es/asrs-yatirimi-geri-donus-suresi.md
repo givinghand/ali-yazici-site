@@ -14,6 +14,10 @@ Divida el precio completo del almacén automático entre el mismo ahorro y saldr
 
 Todos los importes son **valores de ejemplo** elegidos para mostrar el método; no pertenecen a un proyecto concreto.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Nadie tira hoy la nevera vieja solo porque la nueva gasta menos; se calculan juntos precio, consumo y años de uso. Un almacén automático tampoco se valora solo por su precio.</p>
+</aside>
+
 ## La fórmula
 
 **Plazo de recuperación simple = inversión extra ÷ ahorro neto anual**
@@ -50,7 +54,7 @@ La cifra del AS/RS es el escenario de referencia de la [herramienta de coste](/e
 | Seguro adicional | oferta | 43.000 € |
 | **Coste total** | | **384.000 €** |
 
-El ahorro neto anual es 2.016.000 − 384.000 = **1.632.000 €**. La recuperación es 8.500.000 ÷ 1.632.000 = **5,2 años**. Sin restar los costes nuevos serían 4,2 años; si una presentación muestra un plazo corto, busque primero esta línea. Escriba el precio del almacén alternativo en la [herramienta](/es/tools/asrs-turnkey) y verá el mismo resultado. Es como no apuntar el postre en el diario de la dieta: el diario queda bonito, la báscula dice otra cosa.
+El ahorro neto anual es 2.016.000 − 384.000 = **1.632.000 €**. La recuperación es 8.500.000 ÷ 1.632.000 = **5,2 años**. Sin restar los costes nuevos serían 4,2 años; si una presentación muestra un plazo corto, busque primero esta línea. Escriba el precio del almacén alternativo en la [herramienta](/es/tools/asrs-turnkey) y verá el mismo resultado.
 
 ## Valor del dinero en el tiempo
 
@@ -60,8 +64,6 @@ El cálculo simple trata un euro del quinto año como un euro de hoy. Con una ta
 
 - **Si baja:** el ahorro de personal cae con los movimientos de palés. Si el almacén trabaja a la mitad del volumen previsto, el ahorro de 34 personas baja a 17, mientras que mantenimiento y software casi no cambian.
 - **Si se llega a la capacidad:** el ahorro deja de crecer. Con 6 máquinas, 50 movimientos por máquina y hora y un 85 % de uso, el límite es de 255 movimientos por hora. Aunque la previsión de ventas muestre el doble, el ahorro se detiene en 255; más allá hace falta otro pasillo o un segundo turno.
-
-Un autobús de 40 plazas con 10 pasajeros gasta el mismo gasóleo. El almacén igual: medio vacío no cuesta la mitad.
 
 Cómo se calculan los ciclos y el número de máquinas está en [¿Qué es un AS/RS?](/es/posts/what-is-asrs-automated-warehouse).
 

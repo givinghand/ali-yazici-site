@@ -16,6 +16,10 @@ Les 7 erreurs ci-dessous apparaissent quand on saute une étape de cet ordre.
 
 <nav class="dz" aria-label="Aller à"><a href="#2-attachements-tardifs">Voir les attachements</a><a href="#4-retenues-par-habitude">Voir les retenues</a></nav>
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Si en partageant l’addition vous ne déduisez pas ce qui a été payé la semaine passée, vous payez le repas deux fois. Prendre la quantité cumulée pour celle de la période agrandit la même erreur.</p>
+</aside>
+
 ## 1. Quantités non vérifiées
 
 Les quantités tirées des plans et le travail fait sur le chantier ne sont pas toujours identiques. Révisions, changements sur place et parties non construites font la différence. Les quantités payées doivent reposer sur des **attachements** signés et des mesures de chantier ; celles des plans ne servent qu’au contrôle. On ne passe pas par une porte qui n’existe que sur le plan ; si un mur a été monté, on mesure le mur.
@@ -24,7 +28,7 @@ Les quantités tirées des plans et le travail fait sur le chantier ne sont pas 
 
 ## 2. Attachements tardifs
 
-Un travail recouvert ne se mesure plus en fin de mois. Préparez l’attachement pendant le travail, avec le maître d’œuvre. Compter les aciers après le coulage, c’est compter les œufs dans un gâteau déjà cuit.
+Un travail recouvert ne se mesure plus en fin de mois. Préparez l’attachement pendant le travail, avec le maître d’œuvre.
 
 <dl class="bk"><div><dt>Signe</dt><dd>La feuille est datée d’après le recouvrement.</dd></div><div><dt>Contrôle</dt><dd>Mesure, croquis et photo ont-ils été pris avant de recouvrir ?</dd></div></dl>
 
@@ -36,13 +40,13 @@ Une situation avance en **cumulé** : on obtient le montant du mois en déduisa
 
 ## 4. Retenues par habitude
 
-Retenue de garantie, remboursement d’avance, retenues fiscales et sociales, fournitures et services facturés varient selon le contrat. Ne copiez pas le tableau d’un sous-traitant pour un autre. Un tableau de retenues se prépare et s’approuve une fois pour chaque contrat. C’est prendre les médicaments du voisin : les symptômes se ressemblent, l’ordonnance n’est pas la vôtre.
+Retenue de garantie, remboursement d’avance, retenues fiscales et sociales, fournitures et services facturés varient selon le contrat. Ne copiez pas le tableau d’un sous-traitant pour un autre. Un tableau de retenues se prépare et s’approuve une fois pour chaque contrat.
 
 <dl class="bk"><div><dt>Signe</dt><dd>Le taux de retenue vient du dossier d’un autre sous-traitant.</dd></div><div><dt>Contrôle</dt><dd>La clause du contrat est-elle écrite à côté de chaque taux ?</dd></div></dl>
 
 ## 5. Reporter les avenants
 
-Un travail supplémentaire sans accord écrit peut rester hors de la situation même s’il est fait. Mettez au dossier le constat, l’analyse de prix et l’accord avant de commencer. Dire « mets-le sur mon ardoise » est facile. Le plus dur, c’est de découvrir à la fin du mois que personne n’a rien noté.
+Un travail supplémentaire sans accord écrit peut rester hors de la situation même s’il est fait. Mettez au dossier le constat, l’analyse de prix et l’accord avant de commencer.
 
 <dl class="bk"><div><dt>Signe</dt><dd>Un travail fait manque dans les postes du contrat.</dd></div><div><dt>Contrôle</dt><dd>L’ordre écrit et le prix approuvé sont-ils au dossier ?</dd></div></dl>
 
@@ -54,7 +58,7 @@ Dans les travaux publics, la révision de prix fait partie du paiement, et le mo
 
 ## 7. Saisie ERP tardive
 
-Si les montants en attente d’approbation ne sont pas suivis à part, le rapport de coûts oublie une partie du travail déjà fait. Gardez-les sur une ligne de provision distincte et utilisez le même découpage pour paiements, achats et codes de coût. Vous avez payé par carte ce mois-ci et le relevé arrive le mois prochain ; l’argent semble encore là, il est déjà parti.
+Si les montants en attente d’approbation ne sont pas suivis à part, le rapport de coûts oublie une partie du travail déjà fait. Gardez-les sur une ligne de provision distincte et utilisez le même découpage pour paiements, achats et codes de coût.
 
 <dl class="bk"><div><dt>Signe</dt><dd>Le rapport de coûts ne montre pas le montant en attente.</dd></div><div><dt>Contrôle</dt><dd>La provision porte-t-elle la date d’approbation ?</dd></div></dl>
 

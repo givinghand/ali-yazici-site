@@ -11,6 +11,10 @@ tags: [livraison, liste-de-contrôle, réserves, logement, qualité]
 
 Emportez : téléphone et chargeur, petit niveau, mètre, lampe, 1 bille, ruban de couleur, une bouteille d’eau et un stylo.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>En achetant un téléphone, vous ne rentrez pas après avoir admiré la boîte : vous testez l’écran, la charge et l’appareil photo, et notez tout défaut sur-le-champ.</p>
+</aside>
+
 ## Comment faire le tour ?
 
 Allez-y de jour ; un mur tordu se voit à la lumière rasante. Partez de l’entrée et faites toutes les pièces en gardant le mur à droite : aucun angle n’est oublié. Collez un ruban près du défaut et prenez 2 photos, de loin puis de près.

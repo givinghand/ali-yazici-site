@@ -12,14 +12,16 @@ tags: [site-management, reporting, documents, payments, basics]
 
 A daily site report should show who was on site, what they completed and why any work stopped. 3 months later the same record is opened again for a payment or a time claim. Do you remember what you had for lunch last Tuesday? Nobody remembers how many people were on site on a Tuesday 3 months ago either.
 
+<aside class="anlati" aria-label="Short example">
+<p>Note only “traffic” in the evening and a month later you will not recall which road or how many minutes. “Crane waiting” in a site record is just as incomplete on its own.</p>
+</aside>
+
 ## Why the daily report matters
 
 - **Memory:** Sites move fast; even last week is hard to recall accurately without a record.
 - **Evidence:** Variations, delays and extension-of-time claims rely on the record written that day.
 - **Control:** The gap between the crew size a subcontractor claims and the number counted on site only shows up in daily records.
 - **Planning:** Actual productivity is the most reliable input for estimating the duration of later work.
-
-The report is the dashcam of the site. Most days it seems to record for nothing, and on the day of the crash it is the first thing you reach for.
 
 ## What the report should include
 

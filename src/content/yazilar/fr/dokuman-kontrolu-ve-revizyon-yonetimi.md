@@ -12,13 +12,17 @@ tags: [contrôle documentaire, révision, RFI, bureau technique, qualité]
 
 Un travail commencé sur un plan périmé peut être à refaire. En diffusant la nouvelle révision, suivez chaque exemplaire, y compris l’ancien fichier sur une tablette. Déménagez sans prévenir personne, et le facteur continuera d’aller à l’ancienne adresse. Difficile de lui en vouloir.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Votre nouveau billet est sur le téléphone, mais vous partez à la gare à l’heure de l’ancien resté dans le sac. Même trajet sur les deux, un seul est valable.</p>
+</aside>
+
 ## 1. Une numérotation
 
 Le numéro de chaque document doit contenir le projet, la discipline, le type, la zone et un numéro d’ordre, par exemple *PRJ-STR-DWG-B1-0102*. Fixez la numérotation par écrit au début du projet ; tous les concepteurs et sous-traitants utilisent le même système. Tout le monde a déjà vu un fichier « final_final_vraiment_final ». Un système de numérotation en est le remède.
 
 ## 2. Révision et statut
 
-Le numéro de révision (A, B, C ou 00, 01, 02) et le **statut** du document sont 2 choses. Des codes comme « pour information », « pour approbation » et « bon pour exécution » doivent être clairs. Seuls les plans *bons pour exécution* vont sur le chantier. La révision dit de quelle fournée vient le pain, le statut dit s’il est prêt à manger. La dernière fournée peut encore être de la pâte crue.
+Le numéro de révision (A, B, C ou 00, 01, 02) et le **statut** du document sont 2 choses. Des codes comme « pour information », « pour approbation » et « bon pour exécution » doivent être clairs. Seuls les plans *bons pour exécution* vont sur le chantier.
 
 ## 3. Registre des documents
 

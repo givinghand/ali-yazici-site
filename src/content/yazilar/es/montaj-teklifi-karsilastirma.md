@@ -10,7 +10,11 @@ tags: [oferta, montaje, subcontratista, estructura metálica, comparación de of
 
 2 ofertas para el mismo tonelaje se separan un 12 %. La primera incluye la grúa; la segunda cobra aparte hasta el gruista.
 
-El precio por tonelada es una cifra corta, así que se lee primero. Pero la diferencia suele venir de lo que incluye el precio y no de la cuadrilla. Las 2 ofertas y todos los importes de abajo son ejemplos. Ya conoce el vuelo barato: billete 30 €, maleta 40 €, asiento 15 €. Al final sale mejor la compañía que parecía cara.
+El precio por tonelada es una cifra corta, así que se lee primero. Pero la diferencia suele venir de lo que incluye el precio y no de la cuadrilla. Las 2 ofertas y todos los importes de abajo son ejemplos.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Dos empresas de mudanza parecen llevar las mismas cajas; una incluye escaleras y embalaje, la otra pide extra en la puerta.</p>
+</aside>
 
 ## 2 ofertas a primera vista
 
@@ -24,7 +28,7 @@ A parece 24.000 €, es decir un 12 %, más cara que B. Mientras no se abran la
 
 ## Igualar el alcance
 
-Busque cada partida en las 2 ofertas y márquela como «incluida», «no incluida» o «no indicada». Lo no indicado trátelo como no incluido y pregunte al ofertante. A quien más le gusta el «no lo pone» es a quien luego pasará la factura de extras.
+Busque cada partida en las 2 ofertas y márquela como «incluida», «no incluida» o «no indicada». Lo no indicado trátelo como no incluido y pregunte al ofertante.
 
 | Partida | A | B | Suma a A | Suma a B |
 |---|---|---|---:|---:|

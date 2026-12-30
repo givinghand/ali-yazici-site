@@ -9,6 +9,10 @@ tags: [bodenplatte, industrieboden, lager, fugen, hartstoff]
 
 Die fleißigste Maschine im Lager ist nicht der Stapler, sondern der Boden. Er trägt täglich Hunderte Fahrten, und wenn er ausfällt, steht alles darauf still. Trotzdem spricht man in den meisten Projekten zuletzt über ihn.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Steht ein Stuhlbein in der Fuge zwischen zwei Gehwegplatten, wackeln Sie schon beim Hinsetzen. Darum prüft man vorab, ob eine Regalstütze auf einer Bodenfuge steht.</p>
+</aside>
+
 ## Schichten
 
 ![Schichten einer Industriebodenplatte und eine geschnittene Fuge](/sozluk/de/saha-betonu.svg)

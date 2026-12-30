@@ -26,6 +26,10 @@ The 8 checks below bring out differences in measurement and scope that could cau
 
 A deduction is a cost of that month and does not come back. Retention is the subcontractor’s money and is released when the condition is met. Show them on separate lines in the payment.
 
+<aside class="anlati" aria-label="Short example">
+<p>A plumber finds the leak, a tiler who lifted the tiles leaves; if nobody agreed who closes the hole, an open patch stays in the corridor.</p>
+</aside>
+
 ## 1. Scope and boundaries
 
 What the subcontractor will **not** do should be written as clearly as what it will do. Who provides scaffolding, who handles material transport and distribution to floors, who handles waste and cleaning? List the points where 2 subcontractors meet (for example, between the frame and finishes) as separate rows in the scope and responsibility matrix. Book a removal with “move the furniture” and never mention who carries the fridge up to the 4th floor, and you will spend the evening on the pavement with a fridge.
@@ -52,7 +56,7 @@ Which rule will the quantities follow? Are opening deductions, waste and units o
 
 ## 4. Deductions and retention
 
-The retention rate, its release conditions, the advance and recovery method, shared cost deductions (electricity, water, meals, accommodation) and tax and social security deductions should be listed clearly. Entering this table into the payment template once, when the contract is signed, prevents the same error from repeating every month. Retention is the deposit on a rented flat: leave it tidy and you get it back, break a window and that is where the new glass comes from.
+The retention rate, its release conditions, the advance and recovery method, shared cost deductions (electricity, water, meals, accommodation) and tax and social security deductions should be listed clearly. Entering this table into the payment template once, when the contract is signed, prevents the same error from repeating every month.
 
 ## 5. Payment terms
 

@@ -10,7 +10,7 @@ tags: [trabajos adicionales, precio unitario nuevo, contrato, certificación de 
 
 Cuando el cliente pida un trabajo nuevo, abra primero la descripción de la partida en el contrato. Anote si la petición entra en una partida existente, la fecha de la orden y la cantidad. Siga aparte el coste y el efecto en el plazo.
 
-Una revisión del proyecto, una petición nueva del cliente o un terreno inesperado pueden cambiar el alcance. Abajo está el camino de ese trabajo desde que se detecta hasta que se paga. Es como pedir un plato que no está en la carta: el cocinero lo hace, pero pregunte el precio antes de que llegue a la mesa.
+Una revisión del proyecto, una petición nueva del cliente o un terreno inesperado pueden cambiar el alcance. Abajo está el camino de ese trabajo desde que se detecta hasta que se paga.
 
 | Paso | Documento necesario | Efecto en el plazo |
 |---|---|---|
@@ -18,6 +18,10 @@ Una revisión del proyecto, una petición nueva del cliente o un terreno inesper
 | 2. Registrar | Orden escrita, foto y medición con fecha | El plazo de aviso puede empezar ese día |
 | 3. Precio | Medición, análisis de precio, fuentes | Los días en una línea aparte del coste |
 | 4. Aprobación | Carta con el precio aprobado | La ampliación se decide en carta aparte |
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si pide un postre fuera de carta, pregunta el precio antes de la cuenta. En un trabajo extra, el precio también debe quedar escrito antes de que crezca.</p>
+</aside>
 
 ## 1. Detectar
 
@@ -69,7 +73,7 @@ En el registro, los 102.000 TL están en la línea «pendiente» hasta aprobarse
 
 ## 6. Tabla de seguimiento
 
-La oficina técnica lleva una línea por cada trabajo adicional: fecha de la orden, estado (en preparación, presentado, aprobado, rechazado), importe, efecto en el plazo y mes en que entró en la certificación. Esa misma tabla va al final al expediente de la [liquidación](/es/posts/final-account-and-acceptance). La libreta de fiado del tendero hace sonreír, pero el tendero siempre sabe quién le debe y cuánto.
+La oficina técnica lleva una línea por cada trabajo adicional: fecha de la orden, estado (en preparación, presentado, aprobado, rechazado), importe, efecto en el plazo y mes en que entró en la certificación. Esa misma tabla va al final al expediente de la [liquidación](/es/posts/final-account-and-acceptance).
 
 Para seguir cuándo llega al banco un importe aprobado, use la tabla de [la aprobación al cobro](/es/posts/approved-payment-to-cash).
 

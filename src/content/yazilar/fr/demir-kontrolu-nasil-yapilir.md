@@ -11,6 +11,10 @@ Le béton coulé, on ne voit plus l’acier qu’au scanner ou en démolissant. 
 
 L’ordre ci-dessous est à la portée de toute personne qui a le plan et un mètre.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Une fois le mur enduit, vous ne voyez plus le tuyau. Les aciers d’un poteau disparaissent de même au coulage : un cadre manquant doit être repéré avant.</p>
+</aside>
+
 ## À la livraison
 
 - Comparer la nuance de l’étiquette au plan. En Turquie, B420C et B500C sont les plus courantes ; ne mélangez pas 2 nuances dans un tas.

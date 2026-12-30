@@ -6,7 +6,12 @@ answer: "Um einen Bauzeitenplan zu erstellen, legen Sie zuerst den Leistungsumfa
 date: 2026-12-29
 tags: ["planlama"]
 ---
-Ein Bauzeitenplan zeigt, welche Arbeit wann, in welcher Reihenfolge und mit welchen Ressourcen ausgeführt wird. Er wird auch Bauterminplan oder Bauablaufplan genannt. Er ähnelt einem Kochrezept: Die Zutatenliste allein genügt nicht, man muss auch wissen, was zuerst auf den Herd kommt. Unten erfahren Sie, wie Sie den Plan von Grund auf erstellen und auf der Baustelle aktuell halten.
+
+Ein Bauzeitenplan zeigt, welche Arbeit wann, in welcher Reihenfolge und mit welchen Ressourcen ausgeführt wird. Er wird auch Bauterminplan oder Bauablaufplan genannt. Unten erfahren Sie, wie Sie den Plan von Grund auf erstellen und auf der Baustelle aktuell halten.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Beim Kochen reicht die Zutatenliste nicht: Tomatenmark kommt erst nach dem Anschwitzen der Zwiebel, der Reis erst nach dem Ziehen auf den Tisch. Der Bauzeitenplan ergänzt die Aufgabenliste um Reihenfolge und Dauer.</p>
+</aside>
 
 ## Bevor Sie beginnen
 
@@ -25,7 +30,11 @@ Begehen Sie auch die Baustelle. Zufahrt, Lagerfläche, Kranstandort, Nachbargeb�
 
 Der erste Schritt ist der Projektstrukturplan. Die englische Abkürzung WBS steht für Work Breakdown Structure; es handelt sich um eine Baumstruktur, die das Projekt in überschaubare Teile gliedert. Oben steht das Projekt, darunter Hauptpunkte wie Erdarbeiten, Gründung, Rohbau, Dach, Haustechnik, Ausbau und Außenanlagen und darunter wiederum die einzelnen Vorgänge.
 
-Ein Vorgang sollte eine Arbeit sein, deren Beginn und Ende auf der Baustelle sichtbar sind. „Rohbau“ ist viel zu weit gefasst; Schalung, Bewehrung und Beton der Decke im 2. Obergeschoss lassen sich dagegen verfolgen. Jeden Nagel als eigene Zeile zu führen, macht den Plan wiederum unlesbar. Denken Sie an die Wahl eines Kartenmaßstabs: nah genug, um den Weg zu sehen, weit genug, um den Überblick nicht zu verlieren.
+Ein Vorgang sollte eine Arbeit sein, deren Beginn und Ende auf der Baustelle sichtbar sind. „Rohbau“ ist viel zu weit gefasst; Schalung, Bewehrung und Beton der Decke im 2. Obergeschoss lassen sich dagegen verfolgen. Jeden Nagel als eigene Zeile zu führen, macht den Plan wiederum unlesbar.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Auf der Karte zoomen Sie hinein, um Ihre Straße zu sehen, und hinaus für die ganze Stadt. Auch Vorgänge im Terminplan sollten so fein sein, dass man sie verfolgen kann.</p>
+</aside>
 
 ## Dauern berechnen
 

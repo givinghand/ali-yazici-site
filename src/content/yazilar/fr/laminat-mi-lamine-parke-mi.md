@@ -9,6 +9,10 @@ tags: [parquet, stratifié, contrecollé, revêtement-de-sol, plinthe]
 
 De loin ils se ressemblent, mais ce sont 2 produits tout à fait différents. Le stratifié est la photo du bois, le contrecollé est le bois lui-même. La photo s’essuie ; le vrai se ponce et redevient neuf.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Deux chaussures ont la même couleur en boutique ; si l’une affronte la pluie et l’autre reste à la maison, le choix change. Pour un parquet, l’aspect n’est pas le seul critère.</p>
+</aside>
+
 ## 4 sols comparés
 
 | | Stratifié | Contrecollé | Massif | SPC |

@@ -12,6 +12,10 @@ An einem Betoniertag prüft der **Bauleiter** (türkisch *şantiye şefi*), ob Z
 
 Die Tagesarbeit beschreibe ich an einem Betoniertag; der Plan nach Uhrzeit steht weiter unten unter „Ein Arbeitstag als Beispiel“.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Bei der Hochzeit kocht einer, einer stellt Stühle, einer empfängt Gäste; trotzdem behält jemand alle Zeiten im Blick. So verfolgt die Bauleitung Reihenfolge, Verantwortung und Dokumentation der Kolonnen zusammen.</p>
+</aside>
+
 ## Der Bauleiter kurz erklärt
 
 Der Bauleiter ist die technische Führung, die dafür verantwortlich ist, dass das Projekt auf der Baustelle **nach Zeichnungen, Vertrag und Bauzeitenplan** entsteht. Meist ist er Bauingenieur oder Architekt. In großen Projekten berichten ihm Block- oder Fachbauleiter, Ingenieure und Poliere; in kleinen erledigt er das meiste allein.

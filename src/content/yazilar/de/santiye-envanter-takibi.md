@@ -12,6 +12,10 @@ Auf der Baustelle liegen 11.400 Träger, und die Kolonne steht trotzdem. Sie war
 
 Zum Stahlbau gehören viele Produkte: 15 Schraubentypen, Muttern, Träger, Stützen, Erdbebenstützen, Streben, Sigma-Profile. Die Gesamttonnage sagt nicht, welches zuerst ausgeht. Das folgende System verfolgt jedes Produkt nach Code, vom Werk bis zum Einbauort. Codes und Mengen im Beispiel sind angenommen. 5 Kilo Mehl und 30 Eier machen noch keinen Kuchen. Fehlt das Backpulver, braucht man den Ofen nicht anzuheizen.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Notieren Sie nicht, dass der Nachbar Ihren einzigen Bohrer hat, suchen Sie am nächsten Tag das ganze Haus ab. Auf der Baustelle wandert gemeinsames Gerät durch weit mehr Hände.</p>
+</aside>
+
 ## 3 Mengen
 
 Führen Sie zu jedem Produktcode 3 Mengen:
@@ -211,7 +215,7 @@ Die Kolonne montiert den Stahl für 4 Module am Tag. Teilen Sie die gedeckten Mo
 | SM-16 | 20 | 5 + 2 | 13 | Beobachten |
 | CV-16 | 25 | 5 + 2 | 18 | Beobachten |
 
-Die Streben reichen 9 Tage, neue brauchen 10. Selbst bei Abruf heute wartet die Kolonne einen Tag. Für einen Tag sind 20 Streben nötig; eine kleine Lieferung dieser Größe vorzuziehen ist meist billiger, als Kran und Kolonne warten zu lassen. Die Kosten des Wartens rechnen Sie wie unter [Kranwartezeit und Kolonne](/de/posts/crane-waiting-time-and-crew). Bestellt man die Gasflasche erst, wenn die Flamme ausgeht, bleibt das Essen halb roh. Anrufen muss man, sobald sie sich leicht anfühlt.
+Die Streben reichen 9 Tage, neue brauchen 10. Selbst bei Abruf heute wartet die Kolonne einen Tag. Für einen Tag sind 20 Streben nötig; eine kleine Lieferung dieser Größe vorzuziehen ist meist billiger, als Kran und Kolonne warten zu lassen. Die Kosten des Wartens rechnen Sie wie unter [Kranwartezeit und Kolonne](/de/posts/crane-waiting-time-and-crew).
 
 Nehmen Sie als Tagesleistung den tatsächlichen Schnitt der letzten 2 Wochen. Steigt sie, rückt jeder Termin nach vorn.
 

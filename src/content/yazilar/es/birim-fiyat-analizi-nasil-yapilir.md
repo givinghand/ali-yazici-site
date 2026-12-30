@@ -10,7 +10,11 @@ tags: [precio unitario, análisis, oferta, coste, oficina técnica]
 
 Un precio unitario dice cuánto cuesta una unidad de trabajo medida. El desglose explica qué aportan materiales, mano de obra y maquinaria. Si la misma cuadrilla hace menos superficie, sube la mano de obra por unidad: por ejemplo, una cuadrilla de alicatado pone 12 m² al día en vez de 16 m². El rendimiento baja una cuarta parte y, con los mismos precios de material, el precio unitario pasa de 1.159,92 TL a **1.312,81 TL**.
 
-En ofertas, trabajos adicionales y negociaciones con subcontratistas, lo que sostiene el precio es este **análisis de precio unitario**. La carta solo enseña el precio. El análisis le mete en la cocina: cuánto cuesta la carne, el cocinero, el alquiler y qué le queda al dueño.
+En ofertas, trabajos adicionales y negociaciones con subcontratistas, lo que sostiene el precio es este **análisis de precio unitario**.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>De dos cocineros con la misma receta, uno recibe los ingredientes en la puerta y el otro los carga desde el mercado. El plato es igual; el trabajo y el tiempo, no.</p>
+</aside>
 
 ## Estructura del análisis
 
@@ -76,7 +80,7 @@ En 2.000 m² de alicatado, 152,89 × 2.000 son **305.780 TL** más. También cam
 
 ### ¿Beneficio sobre qué base?
 
-El 25 % de la tabla es una sola línea sobre el **coste directo** de 927,94 TL. Repartamos esos mismos 231,98 TL en 2 líneas. Primero va un 15 % de gastos generales (139,19 TL) y el subtotal queda en 1.067,13 TL. Para que el precio unitario siga en 1.159,92 TL, el beneficio debe ser 231,98 − 139,19 = 92,79 TL, cerca del 8,70 % del subtotal. Si redondea a 8,7 % y vuelve a multiplicar obtiene 92,84 TL, así que trabaje con el importe. Es frecuente confundir ese 25 % con un margen sobre el precio de venta; 231,98 TL son el 20 % del precio de venta. En su oferta escriba la base junto al porcentaje. Sumar un 25 % encima y sacar un 25 % del precio son cosas distintas, igual que subir un 20 % no deshace un descuento del 20 %.
+El 25 % de la tabla es una sola línea sobre el **coste directo** de 927,94 TL. Repartamos esos mismos 231,98 TL en 2 líneas. Primero va un 15 % de gastos generales (139,19 TL) y el subtotal queda en 1.067,13 TL. Para que el precio unitario siga en 1.159,92 TL, el beneficio debe ser 231,98 − 139,19 = 92,79 TL, cerca del 8,70 % del subtotal. Si redondea a 8,7 % y vuelve a multiplicar obtiene 92,84 TL, así que trabaje con el importe. Es frecuente confundir ese 25 % con un margen sobre el precio de venta; 231,98 TL son el 20 % del precio de venta. En su oferta escriba la base junto al porcentaje. Sumar un 25 % encima y sacar un 25 % del precio son cosas distintas.
 
 ### Plantilla lista
 

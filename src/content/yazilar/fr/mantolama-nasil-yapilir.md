@@ -9,6 +9,10 @@ tags: [isolation-extérieure, isolation-thermique, eps, laine-de-roche, façade]
 
 L’isolation est le manteau du bâtiment. S’il manque un bouton et que l’épaule est ouverte, on a froid quelle que soit l’épaisseur. En façade aussi, angles, tours de fenêtre et raccords décident avant l’épaisseur du panneau.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Mettez votre manteau sans le fermer : l’épaisseur ne vous protège pas. Même avec la bonne épaisseur d’isolant, des raccords ouverts autour des fenêtres et appuis laissent passer froid et eau.</p>
+</aside>
+
 ## Quel panneau ?
 
 | | EPS | XPS | Laine de roche |

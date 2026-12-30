@@ -12,9 +12,13 @@ In a one-hour trial the crane was down for 5 minutes. It also waited 10 minutes 
 
 Write down 2 things before you work out a percentage: where the test starts and ends, and who owns each stop. The times and rates below are illustrative and do not come from any particular facility.
 
+<aside class="anlati" aria-label="Short example">
+<p>You do not call a washing machine broken because it stopped during a power cut. If the cause of a 15-minute stop is not recorded in the test, it may be counted as the machine’s fault.</p>
+</aside>
+
 ## The test boundary
 
-The same 10 minutes become either an external wait or system downtime, depending on where you draw the line. If your meal arrives late, do you blame the cook or the waiter? If you are rating the cook, the service is not their fault; if you are rating the restaurant, the guest still went hungry.
+The same 10 minutes become either an external wait or system downtime, depending on where you draw the line.
 
 ![Measurement boundary in an AS/RS test: the stacker crane alone and the whole warehouse](/yazilar/saha/test-siniri-en.svg)
 
@@ -48,7 +52,7 @@ Both results are calculated correctly, but they answer different questions. If t
 
 ## Check the denominator
 
-The most common error takes the numerator from one rule and the denominator from the other. Deduct only D1 and divide by 60 minutes, and you get (60 − 5) ÷ 60 = 91.7%. That figure fits neither rule: the pallet wait has been neither counted as downtime nor removed from the time base. It is like marking a student absent and also putting a zero in the average; you have to pick one.
+The most common error takes the numerator from one rule and the denominator from the other. Deduct only D1 and divide by 60 minutes, and you get (60 − 5) ÷ 60 = 91.7%. That figure fits neither rule: the pallet wait has been neither counted as downtime nor removed from the time base.
 
 Use this check: **running time + downtime counted + time excluded = observation time.** Rule A gives 45 + 5 + 10 = 60 and rule B gives 45 + 15 + 0 = 60. If the total does not match, stop before the percentage.
 

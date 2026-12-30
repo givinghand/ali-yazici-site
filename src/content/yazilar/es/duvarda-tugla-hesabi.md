@@ -6,7 +6,12 @@ answer: "Valores aproximados con junta incluida y sin desperdicio: 25 ladrillos 
 date: 2026-12-29
 tags: ["metraj"]
 ---
+
 Al pedir material para un muro hay dos malos resultados: si falta, el albañil espera; si sobra, los palés ocupan sitio en un rincón. Para calcular bien necesita saber las medidas de la cara del bloque que queda vista en el muro, el espesor de la junta y la superficie neta una vez descontados los huecos. La lógica es parecida a la de colocar azulejos: se averigua cuántas piezas caben en 1 m².
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si compra azulejo justo para la superficie, los cortes y roturas le harán volver a la tienda. En la fábrica también se descuentan los huecos y se añade aparte la merma.</p>
+</aside>
 
 ## La fórmula para calcular las piezas
 
@@ -16,7 +21,11 @@ Por ejemplo, en un ladrillo con cara de 19×19 cm y junta de 1 cm, cada ladrillo
 
 ## Cantidades según el material
 
-Los siguientes valores corresponden a medidas habituales tomadas como ejemplo y no incluyen desperdicio. Como las medidas pueden variar de un fabricante a otro, antes de hacer el pedido compruebe la medida real en el palé o en la ficha del producto. Igual que 2 zapatos del mismo número pueden tener hormas distintas, 2 bloques vendidos con el mismo nombre pueden tener longitudes diferentes.
+Los siguientes valores corresponden a medidas habituales tomadas como ejemplo y no incluyen desperdicio. Como las medidas pueden variar de un fabricante a otro, antes de hacer el pedido compruebe la medida real en el palé o en la ficha del producto.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Dos zapatos de la misma talla pueden sentar distinto. Dos bloques vendidos con el mismo nombre también pueden medir diferente.</p>
+</aside>
 
 - Ladrillo hueco, cara de 19×19 cm (muro de 8,5 o 13,5 cm), junta de 1 cm: 25 piezas
 - Ladrillo macizo 19×9×5 cm, muro de media asta (9 cm), junta de 1 cm: unas 83 piezas

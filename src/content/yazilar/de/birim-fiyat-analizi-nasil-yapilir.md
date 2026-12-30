@@ -10,7 +10,11 @@ tags: [Einheitspreis, Analyse, Angebot, Kosten, technisches Büro]
 
 Ein Einheitspreis sagt, was eine gemessene Einheit Arbeit kostet. Die Aufschlüsselung erklärt, was Material, Lohn und Gerät dazu beitragen. Schafft dieselbe Kolonne weniger Fläche, steigt der Lohn je Einheit: Ein Fliesentrupp, der am Tag 12 m² statt 16 m² verlegt, leistet zum Beispiel ein Viertel weniger, und bei gleichen Materialpreisen steigt der Einheitspreis von 1.159,92 TL auf **1.312,81 TL**.
 
-Bei Angeboten, Nachträgen und Verhandlungen mit Nachunternehmern trägt diese **Einheitspreisanalyse** den Preis. Die Speisekarte zeigt nur den Preis. Die Kalkulation führt Sie in die Küche: Was kosten Fleisch, Koch und Miete, und was bleibt dem Wirt?
+Bei Angeboten, Nachträgen und Verhandlungen mit Nachunternehmern trägt diese **Einheitspreisanalyse** den Preis.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Zwei Köche kochen nach demselben Rezept: Einem werden die Zutaten geliefert, der andere holt sie morgens vom Markt. Gleiches Gericht, anderer Aufwand und andere Zeit.</p>
+</aside>
 
 ## Aufbau der Analyse
 
@@ -76,7 +80,7 @@ Bei 2.000 m² Fliesen bedeutet 152,89 × 2.000 **305.780 TL** Mehrkosten. Auch d
 
 ### Gewinn auf welche Basis?
 
-Die 25 % in der Tabelle sind eine einzige Zeile auf die **Einzelkosten** von 927,94 TL. Teilen wir dieselben 231,98 TL in 2 Zeilen auf. Zuerst kommen 15 % Gemeinkosten (139,19 TL), die Zwischensumme ist dann 1.067,13 TL. Damit der Einheitspreis bei 1.159,92 TL bleibt, bleiben für den Gewinn 231,98 − 139,19 = 92,79 TL, also etwa 8,70 % der Zwischensumme. Runden Sie den Satz auf 8,7 % und rechnen zurück, erhalten Sie 92,84 TL; arbeiten Sie deshalb mit dem Betrag. Oft werden dieselben 25 % mit einer Marge auf den Verkaufspreis verwechselt; 231,98 TL sind 20 % des Verkaufspreises. Schreiben Sie im Angebot die Basis neben den Prozentsatz. 25 % aufschlagen und 25 % aus dem Preis herausnehmen ist nicht dasselbe, so wie 20 % Aufschlag einen Rabatt von 20 % nicht rückgängig machen.
+Die 25 % in der Tabelle sind eine einzige Zeile auf die **Einzelkosten** von 927,94 TL. Teilen wir dieselben 231,98 TL in 2 Zeilen auf. Zuerst kommen 15 % Gemeinkosten (139,19 TL), die Zwischensumme ist dann 1.067,13 TL. Damit der Einheitspreis bei 1.159,92 TL bleibt, bleiben für den Gewinn 231,98 − 139,19 = 92,79 TL, also etwa 8,70 % der Zwischensumme. Runden Sie den Satz auf 8,7 % und rechnen zurück, erhalten Sie 92,84 TL; arbeiten Sie deshalb mit dem Betrag. Oft werden dieselben 25 % mit einer Marge auf den Verkaufspreis verwechselt; 231,98 TL sind 20 % des Verkaufspreises. Schreiben Sie im Angebot die Basis neben den Prozentsatz. 25 % aufschlagen und 25 % aus dem Preis herausnehmen ist nicht dasselbe.
 
 ### Fertige Vorlage
 

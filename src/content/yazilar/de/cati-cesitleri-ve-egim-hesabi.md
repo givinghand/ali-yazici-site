@@ -9,6 +9,10 @@ tags: [dach, dachneigung, dachziegel, aufmaß, osb]
 
 Das Dach ist der Regenschirm des Hauses. Leicht geneigt läuft das Wasser zur Seite ab; zu flach sammelt es sich, zu steil greift der Wind hinein. Die Dachneigung sucht dasselbe Gleichgewicht.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Auf der Karte mit dem Lineal gemessen wirkt der Hang kurz, doch Ihre Beine spüren die Steigung. Auch beim Dach sind Grundrissfläche und geneigte Deckfläche nicht dasselbe.</p>
+</aside>
+
 ## Dachformen
 
 | Dach | Wie sieht es aus? | Wann wählt man es? |

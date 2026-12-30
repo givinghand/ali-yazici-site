@@ -12,7 +12,7 @@ Bir rafta 2 m'lik profil, yanında küçük bir motor, onun yanında açık bir 
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Çatal bıçak çekmecesine uzun bir süpürge koymaya çalıştığınızı hayal edin. Çekmecelerin sayısını artırmak uzun eşyanın sorununu çözmez.</p>
+<p>Çatal bıçak çekmecesinde her şeyin bir gözü vardır, ama uzun kepçe oraya sığmaz. Tepsili depoda da tepsi ölçüsünü aşan parçaya ayrı yer gerekir.</p>
 </aside>
 
 ## Sistem nasıl çalışır?

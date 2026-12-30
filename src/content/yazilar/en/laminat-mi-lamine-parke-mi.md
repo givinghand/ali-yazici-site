@@ -9,6 +9,10 @@ tags: [flooring, laminate, engineered-wood, floor-covering, skirting]
 
 From a distance they look the same, yet they are 2 quite different products. Laminate is a photograph of wood, engineered wood is wood itself. You wipe a photograph clean; the real thing you sand and renew.
 
+<aside class="anlati" aria-label="Short example">
+<p>Two shoes look the same colour in the shop; if one will face rain daily and the other stays indoors, you choose differently. With parquet too, looks are not the only test.</p>
+</aside>
+
 ## 4 floors compared
 
 | | Laminate | Engineered | Solid | SPC |

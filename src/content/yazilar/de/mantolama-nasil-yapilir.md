@@ -9,6 +9,10 @@ tags: [fassadendämmung, wärmedämmung, eps, steinwolle, fassade]
 
 Die Außendämmung ist der Mantel des Hauses. Fehlt ein Knopf und ist die Schulter offen, friert man, egal wie dick er ist. Auch an der Fassade entscheiden Ecken, Fensterränder und Anschlüsse vor der Plattendicke.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Wer im Winter die Jacke offen trägt, dem hilft der dicke Stoff nur halb. Auch bei richtiger Dämmstärke dringen durch offene Fensteranschlüsse und Fensterbankfugen Kälte und Wasser ein.</p>
+</aside>
+
 ## Welche Platte?
 
 | | EPS | XPS | Steinwolle |

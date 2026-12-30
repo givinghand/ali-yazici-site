@@ -10,7 +10,7 @@ tags: [additional-work, new-unit-rate, contract, progress-payment, technical-off
 
 When the client asks for new work, open the item description in the contract first. Record whether the request falls under an existing item, the date of the instruction and the quantity. Track the cost and time impact separately.
 
-A design revision, a new request from the client or unexpected ground conditions may change the scope of work. Below is the path such work takes from identification to payment. It is like ordering something that is not on the menu: the cook will make it, but ask the price before it reaches the table.
+A design revision, a new request from the client or unexpected ground conditions may change the scope of work. Below is the path such work takes from identification to payment.
 
 | Step | Document needed | Effect on time |
 |---|---|---|
@@ -18,6 +18,10 @@ A design revision, a new request from the client or unexpected ground conditions
 | 2. Recording | Written instruction, dated photo and measurement | The notice period may start on this date |
 | 3. Rate | Take-off, unit rate analysis, price sources | Days on a separate line from cost |
 | 4. Approval | Approved rate letter | Extension of time decided in a separate letter |
+
+<aside class="anlati" aria-label="Short example">
+<p>If you want a dessert that is not on the menu, you ask its price before the bill arrives. For extra work too, the price goes in writing before the job grows.</p>
+</aside>
 
 ## 1. Identification
 
@@ -69,7 +73,7 @@ Which activity does the variation affect, and by how many days? Show it on the c
 
 ## 6. Tracking table
 
-The technical office should keep a one-line tracking table for each additional work item: instruction date, status (in preparation, submitted, approved, rejected), amount, effect on time and the month it entered the payment. The same table goes into the [final account](/en/posts/final-account-and-acceptance) file at the end of the project. People smile at the shopkeeper’s old tab book, yet the shopkeeper always knows who owes what.
+The technical office should keep a one-line tracking table for each additional work item: instruction date, status (in preparation, submitted, approved, rejected), amount, effect on time and the month it entered the payment. The same table goes into the [final account](/en/posts/final-account-and-acceptance) file at the end of the project.
 
 To track when an approved amount reaches the bank, use the table in [from approved payment to cash](/en/posts/approved-payment-to-cash).
 

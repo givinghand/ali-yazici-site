@@ -12,6 +12,10 @@ Un jour de coulage, le **conducteur de travaux** (en turc, *şantiye şefi*) vé
 
 Je décris le travail quotidien à travers un jour de coulage ; le plan heure par heure se trouve plus bas, sous « Une journée type ».
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Lors d’une noce, l’un cuisine, l’autre installe les chaises, un autre accueille ; quelqu’un surveille pourtant l’horaire de tous. Le chef de chantier suit de même l’ordre, les responsabilités et les traces des équipes.</p>
+</aside>
+
 ## Le conducteur en bref
 
 Le conducteur de travaux est le responsable technique chargé de construire le projet sur le chantier **selon ses plans, son contrat et son planning**. C’est en général un ingénieur ou un architecte. Sur les grands projets, des responsables de bloc ou de lot, des ingénieurs et des chefs de chantier dépendent de lui ; sur les petits, il fait presque tout.

@@ -6,7 +6,12 @@ answer: "Richtwerte inklusive Fuge, ohne Verschnitt: 25 Lochziegel mit 19×19 cm
 date: 2026-12-29
 tags: ["metraj"]
 ---
+
 Beim Bestellen von Wandbaustoffen gibt es zwei schlechte Ergebnisse: Kommt zu wenig, wartet der Maurer; kommt zu viel, stehen Paletten in der Ecke im Weg. Für eine richtige Berechnung brauchen Sie das in der Wand sichtbare Ansichtsmaß des Steins, die Fugendicke und die Nettofläche nach Abzug der Öffnungen. Das Prinzip ähnelt dem Fliesenlegen: Man ermittelt, wie viele Stücke auf 1 m² passen.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Kaufen Sie genau so viele Fliesen wie Wandfläche, müssen Sie wegen Verschnitt und Bruch noch einmal los. Auch beim Mauerwerk zieht man Öffnungen ab und rechnet den Verschnitt extra hinzu.</p>
+</aside>
 
 ## Die Formel für die Stückzahl
 
@@ -16,7 +21,11 @@ Hat ein Ziegel beispielsweise eine Ansichtsfläche von 19×19 cm und die Fuge mi
 
 ## Stückzahlen nach Material
 
-Die folgenden Werte gelten für gängige Beispielmaße und enthalten keinen Verschnitt. Da die Maße je nach Hersteller abweichen können, prüfen Sie vor der Bestellung das tatsächliche Maß auf der Palette oder im Produktdatenblatt. So wie 2 Paar Schuhe in derselben Größe unterschiedlich ausfallen können, können auch 2 unter demselben Namen verkaufte Steine verschieden lang sein.
+Die folgenden Werte gelten für gängige Beispielmaße und enthalten keinen Verschnitt. Da die Maße je nach Hersteller abweichen können, prüfen Sie vor der Bestellung das tatsächliche Maß auf der Palette oder im Produktdatenblatt.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Zwei Schuhe derselben Größe können verschieden passen. Auch zwei Steine, die unter demselben Namen verkauft werden, können abweichende Maße haben.</p>
+</aside>
 
 - Lochziegel, Ansicht 19×19 cm (8,5- oder 13,5-cm-Wand), 1 cm Fuge: 25 Stück
 - Vollziegel 19×9×5 cm, halbsteinige Wand (9 cm), 1 cm Fuge: etwa 83 Stück

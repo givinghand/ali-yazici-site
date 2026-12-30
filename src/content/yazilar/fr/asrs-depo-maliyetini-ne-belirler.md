@@ -12,9 +12,13 @@ Avec un objectif de 55 000 palettes et la même emprise, le budget de l’exem
 
 Un système automatisé de stockage et de déstockage (**AS/RS**) utilise la hauteur : des rayonnages plus hauts peuvent créer plus d’emplacements sur la même emprise. Nous commençons par les postes du budget, puis nous détaillons cette comparaison. La structure est celle de l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey).
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Au supermarché, cinq personnes attendent à chacune des deux caisses. À l’une, chacun achète un pain ; à l’autre, les chariots débordent. Même file, attente très différente.</p>
+</aside>
+
 ## 1. Capacité et géométrie
 
-Le nombre de palettes, leur taille et leur poids, la hauteur du bâtiment et le nombre d’allées déterminent le reste. Avec la hauteur, la capacité au mètre carré augmente, mais la charpente s’alourdit et le transstockeur coûte plus cher. Pour choisir la hauteur, comparez le terrain économisé à l’acier et aux machines ajoutés. C’est comme surélever une maison : le terrain ne coûte rien de plus, mais chaque étage pèse sur les poteaux du dessous.
+Le nombre de palettes, leur taille et leur poids, la hauteur du bâtiment et le nombre d’allées déterminent le reste. Avec la hauteur, la capacité au mètre carré augmente, mais la charpente s’alourdit et le transstockeur coûte plus cher. Pour choisir la hauteur, comparez le terrain économisé à l’acier et aux machines ajoutés.
 
 ## 2. Rayonnage et charpente
 
@@ -30,15 +34,15 @@ Gestion d’entrepôt (WMS), pilotage des flux (WCS/MFC), automates et mise en s
 
 ## 5. Travaux
 
-Étude de sol, fondations et radier, planéité du sol, protection incendie (surtout les sprinklers), façade et toiture, alimentation électrique. Dans un AS/RS, la tolérance de planéité est bien plus serrée que dans un entrepôt ordinaire et pèse sur le coût du béton. Les plateformes et engins d’accès nécessaires au montage vont aussi au budget sur une ligne à part. À la maison, on glisse une serviette pliée sous le pied d’une table bancale. Sous un rayonnage de 30 m, impossible : quelques millimètres au sol deviennent des centimètres en haut.
+Étude de sol, fondations et radier, planéité du sol, protection incendie (surtout les sprinklers), façade et toiture, alimentation électrique. Dans un AS/RS, la tolérance de planéité est bien plus serrée que dans un entrepôt ordinaire et pèse sur le coût du béton. Les plateformes et engins d’accès nécessaires au montage vont aussi au budget sur une ligne à part.
 
 ## 6. Indices et change
 
-Entre l’offre, le contrat et la remise, les taux de change et les indices de prix bougent. En Turquie, on suit TÜFE et Yİ-ÜFE pour les postes locaux et le cours de l’euro pour l’équipement importé ; la durée de validité et la clause de révision doivent être écrites selon ce risque. C’est pourquoi l’outil lit le taux de la banque centrale turque et les indices dans des données à jour. Demander un prix aujourd’hui et signer 6 mois plus tard, c’est vouloir ses tomates au prix de l’hiver dernier.
+Entre l’offre, le contrat et la remise, les taux de change et les indices de prix bougent. En Turquie, on suit TÜFE et Yİ-ÜFE pour les postes locaux et le cours de l’euro pour l’équipement importé ; la durée de validité et la clause de révision doivent être écrites selon ce risque. C’est pourquoi l’outil lit le taux de la banque centrale turque et les indices dans des données à jour.
 
 ## 7. Marge, risque et TVA
 
-Frais généraux, marge, aléas et TVA s’ajoutent en dernier. Si le périmètre est flou (le bâtiment est-il compris, qui fournit la protection incendie ?), la provision pour risque grandit. Avant de consulter, listez dans un tableau ce qui est compris et ce qui ne l’est pas. Une offre sans périmètre écrit ressemble à un dîner où personne n’a dit qui paie. Tout le monde est content jusqu’à l’addition.
+Frais généraux, marge, aléas et TVA s’ajoutent en dernier. Si le périmètre est flou (le bâtiment est-il compris, qui fournit la protection incendie ?), la provision pour risque grandit. Avant de consulter, listez dans un tableau ce qui est compris et ce qui ne l’est pas.
 
 ## 6 ou 8 allées
 

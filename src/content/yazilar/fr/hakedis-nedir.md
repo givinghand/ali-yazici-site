@@ -12,6 +12,10 @@ Si 80 m³ de béton étaient mesurés à la fin du mois dernier et 110 m³ à la
 
 Le mot turc est **hakediş**. Selon l’étape, il désigne la demande de paiement, l’évaluation ou le montant certifié. Suivons d’abord la logique de ce poste de béton, puis un tableau de 3 mois pour de la maçonnerie.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>En payant trois cageots de tomates, vous les comptez avec le vendeur ; si l’un est déjà réglé, vous le retirez du compte.</p>
+</aside>
+
 ## Pourquoi des situations ?
 
 Un bâtiment prend des mois, parfois des années. Si l’entreprise n’était payée qu’à la fin, elle devrait financer main-d’œuvre, matériaux et matériel tout ce temps. Le travail est donc **mesuré et payé par parties**, en général chaque mois : on mesure ce qui est fait à ce jour et on le paie. Ce document est le hakediş. Chez le coiffeur, on paie après chaque coupe, pas à la fin de l’année. La situation de travaux, c’est pareil, sauf que les 2 parties comptent d’abord les cheveux ensemble.
@@ -56,7 +60,7 @@ Mars en 3 lignes :
 
 Si l’on avait découvert en mars que 50 m² de trop avaient été mesurés en février, la quantité cumulée serait corrigée et la différence déduite du montant du mois.
 
-C’est le montant **brut**. Les retenues mènent au montant **net** payé. C’est comme une fiche de paie : le chiffre du haut fait plaisir, on vit avec celui du bas.
+C’est le montant **brut**. Les retenues mènent au montant **net** payé.
 
 ## Retenues : du brut au net
 

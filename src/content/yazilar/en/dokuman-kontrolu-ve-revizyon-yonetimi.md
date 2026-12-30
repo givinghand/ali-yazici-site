@@ -12,13 +12,17 @@ tags: [document-control, revision, RFI, technical-office, quality]
 
 Work started from a superseded drawing can lead to rework. Track every copy when issuing the new revision, including the old file on a tablet. Move house without telling anyone and the postman keeps going to the old address. You can hardly blame the postman.
 
+<aside class="anlati" aria-label="Short example">
+<p>Imagine a new train ticket is on your phone, yet you head to the station by the time on the old one in your bag. Both show the same journey, but only one is still valid.</p>
+</aside>
+
 ## 1. One numbering system
 
 Each document's number should contain the project, discipline, document type, zone and sequence number. For example *PRJ-STR-DWG-B1-0102*. The numbering should be set by a written procedure at the start of the project, and all designers and subcontractors should use the same system. Everyone has seen a folder with a file called “final_final_really_final”. A numbering system is the cure for that folder.
 
 ## 2. Revision and status codes
 
-The revision number (A, B, C or 00, 01, 02) and the document's **status** are different things. Status codes such as "for information", "for approval" and "for construction" should be clear. Only *for construction* drawings should go to site. The revision tells you which batch the bread came from, the status tells you whether it is ready to eat. The latest batch can still be raw dough.
+The revision number (A, B, C or 00, 01, 02) and the document's **status** are different things. Status codes such as "for information", "for approval" and "for construction" should be clear. Only *for construction* drawings should go to site.
 
 ## 3. Document register
 

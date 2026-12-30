@@ -12,9 +12,13 @@ With a 55,000-pallet target and the same footprint, the example budget rises by 
 
 An automated storage and retrieval system (**AS/RS**, often searched as ASRS) uses height: a taller rack layout can create more pallet locations on the same footprint. We start with the items that make up the budget, then break down this comparison. The item structure is the same as in the [automated warehouse budget tool](/en/tools/asrs-turnkey).
 
+<aside class="anlati" aria-label="Short example">
+<p>Two supermarket tills each have five people queuing. At one, everyone buys a single loaf; at the other, the trolleys are piled high. Same queue length, very different waiting time.</p>
+</aside>
+
 ## 1. Capacity and geometry
 
-The number of pallets, pallet size and weight, building height and number of aisles determine the rest of the system. As height increases, capacity per square metre rises, but the steel structure gets heavier and the stacker crane becomes more expensive. When you choose the height, compare the land you save with the steel and machinery you add. Think of adding a storey to a house: you pay nothing extra for land, but every new floor sits on the back of the columns below.
+The number of pallets, pallet size and weight, building height and number of aisles determine the rest of the system. As height increases, capacity per square metre rises, but the steel structure gets heavier and the stacker crane becomes more expensive. When you choose the height, compare the land you save with the steel and machinery you add.
 
 ## 2. Racking and steel structure
 
@@ -30,15 +34,15 @@ Warehouse management software (WMS), material flow control (WCS/MFC), PLCs and c
 
 ## 5. Site works
 
-Soil investigation, foundations and raft, floor flatness tolerances, fire systems (especially sprinklers), façade and roof, electrical infrastructure. In an AS/RS the floor flatness tolerance is much tighter than in an ordinary warehouse and affects concrete cost. Platforms and access equipment needed during installation also go into the budget as a separate line. At home you fold a napkin under a wobbly table leg. A 30 m rack gives you no such luxury; a few millimetres at the floor turn into centimetres at the top.
+Soil investigation, foundations and raft, floor flatness tolerances, fire systems (especially sprinklers), façade and roof, electrical infrastructure. In an AS/RS the floor flatness tolerance is much tighter than in an ordinary warehouse and affects concrete cost. Platforms and access equipment needed during installation also go into the budget as a separate line.
 
 ## 6. Indices and currency
 
-In the months between offer, contract and handover, exchange rates and price indices change. TÜFE and Yİ-ÜFE should be tracked for local items and the euro rate for imported equipment; the offer validity period and the price adjustment clause should be written according to this risk. This is why the tool reads the CBRT exchange rate and the indices from current data. Get a price today and sign 6 months later, and you are asking the greengrocer for tomatoes at last winter’s price.
+In the months between offer, contract and handover, exchange rates and price indices change. TÜFE and Yİ-ÜFE should be tracked for local items and the euro rate for imported equipment; the offer validity period and the price adjustment clause should be written according to this risk. This is why the tool reads the CBRT exchange rate and the indices from current data.
 
 ## 7. Profit, risk and VAT
 
-Overheads, profit, contingencies and VAT are added last. If the scope is unclear (for example, whether the building is included or who provides the fire system), the risk allowance grows. Before asking for quotes, list what is included and excluded in one table. A quote without a written scope is like a dinner where nobody has said who is paying. Everyone is happy until the bill arrives.
+Overheads, profit, contingencies and VAT are added last. If the scope is unclear (for example, whether the building is included or who provides the fire system), the risk allowance grows. Before asking for quotes, list what is included and excluded in one table.
 
 ## 6 versus 8 aisles
 

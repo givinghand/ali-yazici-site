@@ -12,6 +12,10 @@ La révision des prix peut se calculer de 2 façons : avec l’indice général 
 
 Si l’on choisit un indice du mauvais mois ou de la mauvaise série, la formule est juste et le résultat reste faux. Le [calculateur de révision](/fr/tools/price-escalation) charge les indices des mois choisis ; comparez les codes avec votre dossier. L’idée est simple : si le pain valait 10 le jour où vous avez obtenu le marché et 15 le jour des travaux, la formule dit qui paie les 5 de différence.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Pour comparer le prix du mois dernier avec celui d’aujourd’hui, vous prenez le même produit, la même quantité, la bonne date. La révision de prix ne choisit pas non plus un taux d’inflation au hasard.</p>
+</aside>
+
 ## La formule
 
 **F = An × B × (Pn − 1)**
@@ -19,8 +23,6 @@ Si l’on choisit un indice du mauvais mois ou de la mauvaise série, la formule
 - **An :** le montant révisable. La valeur, aux prix du contrat, du travail prévu ce mois-là au planning approuvé.
 - **B :** un coefficient fixe, **0,90**. La révision se calcule sur 90 % du paiement ; les 10 % restants sont considérés comme le bénéfice de l’entreprise et n’en reçoivent pas.
 - **Pn :** le coefficient de révision. Il montre, en valeur pondérée, de combien les éléments ont augmenté du mois de l’appel d’offres au mois d’exécution.
-
-Lisez Pn comme la hausse de votre panier de courses. Si Pn vaut 1,20, le même panier coûte 20 % de plus que le jour de l’appel d’offres.
 
 ## Comment se construit Pn ?
 

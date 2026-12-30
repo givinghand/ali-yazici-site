@@ -13,6 +13,10 @@ En proyectos de Estambul, Doha, Auckland y Esmirna volvía siempre a la misma pr
 
 **¿Es su primera visita?** Elija su tema en la página de [artículos](/es/posts): oficina técnica, obra, hormigón armado, acero o almacenes automáticos. El [glosario](/es/glossary) explica los términos que no conozca y las [herramientas](/es/tools) sirven para calcular.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si su vecino va a empezar la misma reforma, le dice: “pregunta esto antes y te ahorras disgustos”. Las notas de este sitio comparten lo que conviene saber de antemano en obra y oficina técnica.</p>
+</aside>
+
 ## Qué encontrará aquí
 
 - **Artículos:** ejemplos resueltos y notas de obra sobre planificación, certificaciones, licitación y calidad.

@@ -12,13 +12,17 @@ tags: [Dokumentenlenkung, Revision, RFI, technisches Büro, Qualität]
 
 Arbeit nach einer überholten Zeichnung kann Nacharbeit bedeuten. Verfolgen Sie beim Ausgeben der neuen Revision jede Kopie, auch die alte Datei auf dem Tablet. Wer umzieht und niemandem Bescheid sagt, dessen Post geht weiter an die alte Adresse. Dem Briefträger kann man das kaum vorwerfen.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Die neue Fahrkarte ist auf dem Handy, doch Sie richten sich nach der alten in der Tasche. Beide zeigen dieselbe Reise, aber nur eine gilt noch.</p>
+</aside>
+
 ## 1. Ein Nummernsystem
 
 Die Dokumentnummer sollte Projekt, Fachgebiet, Dokumentart, Bereich und laufende Nummer enthalten, zum Beispiel *PRJ-STR-DWG-B1-0102*. Legen Sie die Nummerierung zu Projektbeginn schriftlich fest; alle Planer und Nachunternehmer nutzen dasselbe System. Jeder kennt den Ordner mit der Datei „final_final_wirklich_final“. Ein Nummernsystem ist das Gegenmittel.
 
 ## 2. Revision und Status
 
-Die Revisionsnummer (A, B, C oder 00, 01, 02) und der **Status** eines Dokuments sind zweierlei. Codes wie „zur Information“, „zur Freigabe“ und „zur Ausführung“ müssen eindeutig sein. Auf die Baustelle gehören nur Zeichnungen *zur Ausführung*. Die Revision sagt, aus welchem Ofengang das Brot kommt, der Status, ob man es essen kann. Auch der neueste Gang kann noch Teig sein.
+Die Revisionsnummer (A, B, C oder 00, 01, 02) und der **Status** eines Dokuments sind zweierlei. Codes wie „zur Information“, „zur Freigabe“ und „zur Ausführung“ müssen eindeutig sein. Auf die Baustelle gehören nur Zeichnungen *zur Ausführung*.
 
 ## 3. Verzeichnis der Dokumente
 

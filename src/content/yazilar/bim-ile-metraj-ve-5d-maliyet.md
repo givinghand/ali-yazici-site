@@ -14,7 +14,7 @@ Kiriş ve döşeme birleşiminde aynı beton 2 kez ölçülebilir. Önce bir kat
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Market fişiniz önceki haftadan yüksek çıkınca önce hangi ürünün miktarı veya fiyatı değişmiş diye bakarsınız.</p>
+<p>Yemek tarifi bir kilo domates der; siz pazardan alırken ezilen ve ayıklanan payı da düşünürsünüz. Modeldeki beton hacmi tarif gibidir; sipariş ve hakediş miktarı sahadaki ölçüyle netleşir.</p>
 </aside>
 
 ## Modelden metraj

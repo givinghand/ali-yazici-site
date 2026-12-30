@@ -12,6 +12,10 @@ tags: [take-off, formwork, openings, reveals, measurement-rule, progress-payment
 
 Before you get the tape out again, read the measurement clause in the contract. Both crews may have taken the same dimensions and applied different rules. The wall and the 2 rules below are illustrative; on your own job, follow the unit price description or the contract. Ask how big a flat is and the agent quotes gross while you quote net. Both of you are right, and it takes a while to realise you mean the same flat.
 
+<aside class="anlati" aria-label="Short example">
+<p>Buying a tablecloth you measure the tabletop; the varnisher may count the edges as part of the job too. Both calculate an area, but the scope differs.</p>
+</aside>
+
 ## One drawing
 
 The wall is 5.00 m long, 3.00 m high and 0.30 m thick, with a 1.00 × 2.20 m door opening. Both ends meet columns, so there is no formwork on the end faces.
@@ -49,7 +53,7 @@ The rule says that openings up to 4.00 m² on one face are not deducted and that
 
 ## When the rules get mixed
 
-The second crew’s sheet leaves the opening in and lists the reveals: 30.00 + 1.62 = **31.62 m²**. That result fits neither rule. The reason for not deducting the opening is to cover the work on the reveals; adding them again pays for the same work twice. It is like paying for “haircut, wash included” and then being charged for the wash.
+The second crew’s sheet leaves the opening in and lists the reveals: 30.00 + 1.62 = **31.62 m²**. That result fits neither rule. The reason for not deducting the opening is to cover the work on the reveals; adding them again pays for the same work twice.
 
 It happens the other way round too. A crew that deducts the opening and forgets the reveals gets 25.60 m² and never measures 1.62 m² of formwork it actually built.
 

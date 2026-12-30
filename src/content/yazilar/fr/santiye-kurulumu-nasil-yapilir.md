@@ -11,6 +11,10 @@ Le chantier est l’atelier où se fait l’ouvrage. Un cuisinier dont le réfri
 
 Une bonne installation demande 1 jour de réflexion de plus la première semaine et rend du temps chaque jour pendant les 12 mois suivants.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Une boutique a son enseigne et ses rayons remplis ; sans électricité, pas de premier client. Sur chantier, poser les baraques ne suffit pas non plus.</p>
+</aside>
+
 ## D’abord la piste
 
 Commencez le plan par le camion, pas par le bureau. Une toupie mesure environ 9–10 mètres et reculer est lent et difficile. Si possible, elle entre par une porte et sort par une autre.

@@ -16,6 +16,10 @@ Die 7 Fehler unten entstehen, wenn ein Schritt dieser Reihenfolge ausfällt.
 
 <nav class="dz" aria-label="Springen zu"><a href="#2-aufmaß-zu-spät">Zu den Aufmaßblättern</a><a href="#4-abzüge-aus-gewohnheit">Zu den Abzügen</a></nav>
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Teilen Sie eine Rechnung und ziehen die Zahlung der Vorwoche nicht ab, zahlen Sie dasselbe Essen zweimal. Eine kumulierte Menge für die Menge dieser Periode zu halten, vergrößert den Fehler.</p>
+</aside>
+
 ## 1. Ungeprüfte Mengen
 
 Mengen aus den Zeichnungen und die Arbeit auf der Baustelle sind nicht immer gleich. Revisionen, Änderungen vor Ort und nicht gebaute Teile machen den Unterschied. Die abgerechneten Mengen müssen auf unterschriebenen **Aufmaßblättern** und Messungen vor Ort beruhen; Mengen aus der Zeichnung dienen nur der Kontrolle. Durch eine Tür, die nur auf dem Plan steht, geht niemand. Steht dort eine Wand, wird die Wand gemessen.
@@ -24,7 +28,7 @@ Mengen aus den Zeichnungen und die Arbeit auf der Baustelle sind nicht immer gle
 
 ## 2. Aufmaß zu spät
 
-Verdeckte Arbeit lässt sich am Monatsende nicht mehr messen. Erstellen Sie das Aufmaßblatt während der Arbeit, zusammen mit der Bauüberwachung. Bewehrung nach dem Betonieren zu zählen ist wie die Eier in einem fertigen Kuchen zu zählen.
+Verdeckte Arbeit lässt sich am Monatsende nicht mehr messen. Erstellen Sie das Aufmaßblatt während der Arbeit, zusammen mit der Bauüberwachung.
 
 <dl class="bk"><div><dt>Anzeichen</dt><dd>Das Blatt trägt ein Datum nach dem Verdecken der Arbeit.</dd></div><div><dt>Prüfung</dt><dd>Wurden Maß, Skizze und Foto vor dem Verdecken gemacht?</dd></div></dl>
 
@@ -36,13 +40,13 @@ Eine Abschlagsrechnung läuft **kumuliert**: Den Betrag dieses Monats erhält ma
 
 ## 4. Abzüge aus Gewohnheit
 
-Sicherheitseinbehalt, Verrechnung der Vorauszahlung, Steuer- und Sozialabzüge, Material- und Leistungsbelastungen sind in jedem Vertrag anders. Übernehmen Sie die Abzugstabelle eines Nachunternehmers nicht für einen anderen. Für jeden Vertrag wird einmal eine Abzugstabelle erstellt und freigegeben. Das ist, als nähme man die Tabletten des Nachbarn: Die Beschwerden wirken gleich, das Rezept gehört einem anderen.
+Sicherheitseinbehalt, Verrechnung der Vorauszahlung, Steuer- und Sozialabzüge, Material- und Leistungsbelastungen sind in jedem Vertrag anders. Übernehmen Sie die Abzugstabelle eines Nachunternehmers nicht für einen anderen. Für jeden Vertrag wird einmal eine Abzugstabelle erstellt und freigegeben.
 
 <dl class="bk"><div><dt>Anzeichen</dt><dd>Der Abzugssatz stammt aus der Akte eines anderen Nachunternehmers.</dd></div><div><dt>Prüfung</dt><dd>Steht neben jedem Satz die Vertragsklausel?</dd></div></dl>
 
 ## 5. Nachträge aufschieben
 
-Ein Nachtrag ohne schriftliche Freigabe kommt eventuell nicht in die Rechnung, auch wenn die Arbeit getan ist. Legen Sie Protokoll, Preisanalyse und Freigabe vor Arbeitsbeginn in die Akte. „Schreib’s an“ ist schnell gesagt. Unangenehm wird es am Monatsende, wenn niemand etwas angeschrieben hat.
+Ein Nachtrag ohne schriftliche Freigabe kommt eventuell nicht in die Rechnung, auch wenn die Arbeit getan ist. Legen Sie Protokoll, Preisanalyse und Freigabe vor Arbeitsbeginn in die Akte.
 
 <dl class="bk"><div><dt>Anzeichen</dt><dd>Ausgeführte Arbeit fehlt in den Vertragspositionen.</dd></div><div><dt>Prüfung</dt><dd>Liegen schriftliche Anweisung und freigegebener Preis vor?</dd></div></dl>
 
@@ -54,7 +58,7 @@ Bei öffentlichen Arbeiten gehört die Preisgleitung zur Abrechnung, und der Ind
 
 ## 7. ERP-Buchung zu spät
 
-Werden Beträge, die auf Freigabe warten, nicht getrennt geführt, fehlt im Kostenbericht ein Teil der erledigten Arbeit. Führen Sie solche Rechnungen in einer eigenen Abgrenzungszeile und nutzen Sie für Zahlung, Einkauf und Kostenstellen dieselbe Gliederung. Sie haben diesen Monat mit der Karte gezahlt, die Abrechnung kommt nächsten Monat. Das Geld scheint noch da zu sein, ist aber längst weg.
+Werden Beträge, die auf Freigabe warten, nicht getrennt geführt, fehlt im Kostenbericht ein Teil der erledigten Arbeit. Führen Sie solche Rechnungen in einer eigenen Abgrenzungszeile und nutzen Sie für Zahlung, Einkauf und Kostenstellen dieselbe Gliederung.
 
 <dl class="bk"><div><dt>Anzeichen</dt><dd>Der Kostenbericht zeigt den Betrag in Freigabe nicht.</dd></div><div><dt>Prüfung</dt><dd>Trägt die Abgrenzung das Datum der Freigabe?</dd></div></dl>
 

@@ -14,6 +14,10 @@ The **approximate building unit costs** (yapı yaklaşık birim maliyetleri) wer
 
 If you would rather not calculate by hand, the [building unit cost calculator](/en/tools/building-unit-cost) gives the total, VAT and EUR equivalent as soon as you pick the class and group and enter the area.
 
+<aside class="anlati" aria-label="Short example">
+<p>A hotel room and a student dorm room may have the same area; their kitchen, shared space and technical fit-out needs differ. With official unit costs too, multiplying area is not enough.</p>
+</aside>
+
 ## What is the unit cost?
 
 It is the approximate **cost per square metre** the Ministry sets for each group after dividing buildings into 5 classes by complexity and use. The figures:
@@ -22,7 +26,7 @@ It is the approximate **cost per square metre** the Ministry sets for each group
 - **exclude VAT**,
 - exclude land, design, permit and fee costs.
 
-This is not a market price or a quote; it is used in official calculations. Think of an official car valuation list: nobody will buy your car at that figure, but the paperwork runs on it.
+This is not a market price or a quote; it is used in official calculations.
 
 ## Where is it used?
 
@@ -82,8 +86,6 @@ Neighbouring groups can differ by thousands of lira per square metre. Look at 3 
 - **For housing, look at the height:** Housing up to and including 3 storeys is III.A; housing above 3 storeys and up to 21.50 m (inclusive) is III.B. Taller housing and mixed-use buildings move up.
 - **For mixed use, follow the communiqué's definition:** Some mixed uses are defined separately. If unsure, ask the municipality's zoning department.
 
-It is like a parcel that is 1 gram over and jumps to the next rate; one storey or a few centimetres can change the whole sum.
-
 ## Worked example
 
 Say a 5-storey apartment building no higher than 21.50 m with a total floor area of **1,500 m²** is planned.
@@ -104,7 +106,7 @@ This figure is the base for, for example, design fees. The real construction cos
 
 ## Technical office note
 
-At feasibility stage it is a good habit to compare your own estimate with this table. If your figure is clearly below, check whether services, external works and overheads are included. Then see the posts on [unit rate analysis](/en/posts/how-to-do-unit-rate-analysis) and, for inflation during the contract, [price escalation](/en/posts/price-escalation-calculation-turkish-public-works). If your own figure looks wonderfully cheap, check what you forgot before you celebrate; a light shopping trolley usually means something is still on the shelf.
+At feasibility stage it is a good habit to compare your own estimate with this table. If your figure is clearly below, check whether services, external works and overheads are included. Then see the posts on [unit rate analysis](/en/posts/how-to-do-unit-rate-analysis) and, for inflation during the contract, [price escalation](/en/posts/price-escalation-calculation-turkish-public-works).
 
 ## Sources
 

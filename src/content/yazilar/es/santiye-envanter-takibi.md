@@ -12,6 +12,10 @@ Hay 11.400 largueros en obra y la cuadrilla está parada igualmente. No espera u
 
 El acero lleva muchos productos: 15 tipos de tornillo, tuercas, largueros, puntales, columnas sísmicas, arriostramientos, perfiles sigma. El tonelaje total no dice cuál se acaba primero. El sistema que sigue controla cada producto por código, de la fábrica al punto de montaje. Los códigos y cantidades del ejemplo son ilustrativos. Tener 5 kilos de harina y 30 huevos no significa que pueda hacer un bizcocho; sin levadura no sirve de nada encender el horno.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si no apunta que prestó su único taladro al vecino, al día siguiente revuelve toda la casa. En obra, el equipo común pasa por muchas más manos.</p>
+</aside>
+
 ## 3 cantidades
 
 Lleve 3 cantidades de cada código:
@@ -211,7 +215,7 @@ La cuadrilla monta el acero de 4 módulos al día. Divida los módulos cubiertos
 | SM-16 | 20 | 5 + 2 | 13 | Vigilar |
 | CV-16 | 25 | 5 + 2 | 18 | Vigilar |
 
-Los arriostramientos durarán 9 días y los nuevos tardan 10. Aunque se pidan hoy, la cuadrilla espera un día. Un día de trabajo necesita 20 arriostramientos; adelantar un lote pequeño de ese tamaño suele costar menos que tener grúa y cuadrilla esperando. El coste de la espera se calcula como en [espera de grúa y cuadrilla](/es/posts/crane-waiting-time-and-crew). Si pide la bombona cuando se apaga la llama, la cena se queda a medias; hay que llamar cuando empieza a pesar poco.
+Los arriostramientos durarán 9 días y los nuevos tardan 10. Aunque se pidan hoy, la cuadrilla espera un día. Un día de trabajo necesita 20 arriostramientos; adelantar un lote pequeño de ese tamaño suele costar menos que tener grúa y cuadrilla esperando. El coste de la espera se calcula como en [espera de grúa y cuadrilla](/es/posts/crane-waiting-time-and-crew).
 
 Tome como ritmo diario la media real de las 2 últimas semanas. Si sube, se adelantan todas las fechas.
 

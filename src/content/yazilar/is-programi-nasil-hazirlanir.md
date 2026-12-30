@@ -9,7 +9,7 @@ tags: ["planlama"]
 İş programı, hangi işin ne zaman, hangi sırayla ve hangi kaynakla yapılacağını gösteren plandır. İngilizcede construction programme of works ya da work program olarak geçer. Aşağıda programı sıfırdan kurmanın ve sahada güncel tutmanın yolunu bulacaksınız.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Yemek tarifindeki malzeme listesi tek başına yetmez; önce neyin ocağa gireceğini de bilmek gerekir.</p>
+<p>Yemek yaparken malzeme listesi yetmez; soğan kavrulmadan salça atılmaz, pilav demlenmeden sofraya gelmez. İş programı da iş listesine sıra ve süre ekler.</p>
 </aside>
 
 ## Başlamadan önce

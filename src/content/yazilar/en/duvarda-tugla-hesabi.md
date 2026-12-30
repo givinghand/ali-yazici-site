@@ -6,7 +6,12 @@ answer: "Approximate values including joints, excluding waste: 25 hollow clay br
 date: 2026-12-29
 tags: ["metraj"]
 ---
+
 Ordering wall materials can go wrong in two ways: if you order too little, the bricklayer waits; if you order too much, pallets take up space in a corner. For a correct calculation you need the face size of the block as seen in the wall, the joint thickness and the net area after deducting openings. The logic is like tiling: you work out how many pieces fit into 1 m².
+
+<aside class="anlati" aria-label="Short example">
+<p>Buy exactly the wall area in bathroom tiles and cut and broken pieces send you back to the shop. In masonry too, openings are deducted and a wastage allowance is added separately.</p>
+</aside>
 
 ## The formula for the unit count
 
@@ -16,7 +21,11 @@ For example, if a brick has a 19×19 cm face and the joint is 1 cm, each brick o
 
 ## Unit counts by material
 
-The values below apply to common sample sizes and exclude waste. Since sizes can vary between manufacturers, check the actual dimensions on the pallet or product data sheet before ordering. Just as 2 pairs of shoes in the same size can fit differently, 2 blocks sold under the same name can differ in length.
+The values below apply to common sample sizes and exclude waste. Since sizes can vary between manufacturers, check the actual dimensions on the pallet or product data sheet before ordering.
+
+<aside class="anlati" aria-label="Short example">
+<p>Two shoes in the same size can fit your feet differently. Two blocks sold under the same name can also differ in size.</p>
+</aside>
 
 - Hollow clay brick, 19×19 cm face (8.5 or 13.5 cm wall), 1 cm joint: 25 units
 - Solid brick 19×9×5 cm, half-brick wall (9 cm), 1 cm joint: about 83 units

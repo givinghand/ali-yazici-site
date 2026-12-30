@@ -12,6 +12,10 @@ Price adjustment can be calculated in 2 ways: with the general index or with a w
 
 If an index from the wrong month or series is chosen, the formula is right and the result is still wrong. The [price adjustment calculator](/en/tools/price-escalation) loads the indices for the months you select; compare the codes with your tender documents. The idea behind it is simple: if a loaf cost 10 when you won the job and 15 when you did the work, the formula decides who pays the extra 5.
 
+<aside class="anlati" aria-label="Short example">
+<p>Comparing last month’s price with today’s, you look at the same product, the same amount and the right date. Price adjustment does not pick a random inflation rate either.</p>
+</aside>
+
 ## The formula
 
 **F = An × B × (Pn − 1)**
@@ -19,8 +23,6 @@ If an index from the wrong month or series is chosen, the formula is right and t
 - **An:** The payment amount subject to adjustment. The value, at contract prices, of the work due in that month under the approved programme.
 - **B:** A fixed coefficient, **0.90**. Escalation is calculated for 90% of the payment; the remaining 10% is treated as the contractor's profit and receives no escalation.
 - **Pn:** The escalation coefficient. It shows, as a weighted value, how much the inputs have become more expensive from the tender month to the month of execution.
-
-Read Pn as the price rise of your shopping basket. If Pn is 1.20, the same basket costs 20% more than on tender day.
 
 ## How is Pn built?
 

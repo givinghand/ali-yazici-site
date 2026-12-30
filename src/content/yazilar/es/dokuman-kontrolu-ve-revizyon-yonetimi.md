@@ -12,13 +12,17 @@ tags: [control documental, revisión, RFI, oficina técnica, calidad]
 
 Trabajar con un plano anulado puede obligar a rehacer. Al emitir la revisión nueva, siga cada copia, incluido el archivo antiguo de una tableta. Si se muda sin avisar, el cartero seguirá yendo a la dirección antigua. No es culpa del cartero.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Tiene el billete nuevo en el móvil, pero va a la estación con la hora del antiguo que lleva en el bolso. Los dos muestran el mismo viaje; solo uno sigue valiendo.</p>
+</aside>
+
 ## 1. Una numeración
 
 El número de cada documento debe incluir proyecto, disciplina, tipo, zona y número de orden, por ejemplo *PRJ-STR-DWG-B1-0102*. Fije la numeración por escrito al empezar; todos los proyectistas y subcontratistas usan el mismo sistema. Todos hemos visto una carpeta con un archivo «final_final_definitivo». Un sistema de numeración es el remedio.
 
 ## 2. Revisión y estado
 
-El número de revisión (A, B, C o 00, 01, 02) y el **estado** del documento son cosas distintas. Códigos como «para información», «para aprobación» y «para construcción» deben ser claros. A la obra solo van planos *para construcción*. La revisión dice de qué hornada es el pan; el estado, si ya se puede comer. La última hornada puede ser todavía masa cruda.
+El número de revisión (A, B, C o 00, 01, 02) y el **estado** del documento son cosas distintas. Códigos como «para información», «para aprobación» y «para construcción» deben ser claros. A la obra solo van planos *para construcción*.
 
 ## 3. Registro de documentos
 

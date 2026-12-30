@@ -12,6 +12,10 @@ Un control de gálibo de palés se superó en fábrica. Después se cambió en o
 
 No toda, pero tampoco ninguna. Vaya fila por fila: ¿qué se probó en fábrica y qué ha cambiado en obra? Los equipos, versiones y medidas de abajo son un ejemplo. Probó el coche en el concesionario y luego cambió los neumáticos. No hace falta volver a probar el motor, pero el freno sí conviene.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>La cafetera que funcionaba en la tienda puede no encajar en su enchufe. El equipo que pasó la prueba en fábrica también trabaja por primera vez con el software, los sensores y los transportadores de la obra.</p>
+</aside>
+
 ## Qué miden FAT y SAT
 
 | | Prueba en fábrica (FAT) | Prueba en obra (SAT) |
@@ -22,7 +26,7 @@ No toda, pero tampoco ninguna. Vaya fila por fila: ¿qué se probó en fábrica 
 | Software | La versión de ese día | La versión instalada en obra |
 | Resultado | Autorización de envío | Prueba para el expediente de recepción |
 
-Un acta FAT acorta el SAT; no lo sustituye. Para acortarlo debe decir qué se probó y en qué condiciones. Un formulario que solo pone «apto» no ayuda en obra. Una hoja que solo dice «superado» es como un informe médico que solo dice «bien». Bien, pero ¿qué?
+Un acta FAT acorta el SAT; no lo sustituye. Para acortarlo debe decir qué se probó y en qué condiciones. Un formulario que solo pone «apto» no ayuda en obra.
 
 ## 4 preguntas de cambio
 
@@ -77,7 +81,7 @@ Este expediente forma parte de las pruebas para la recepción provisional. La co
 No. Busque en la nota de versión las funciones que cambiaron y repita las pruebas que las usan. Si no hay nota, pídala al fabricante; no se puede acotar el alcance de una versión cuyos cambios se desconocen.
 
 **¿Basta un SAT si no se hizo FAT?**
-Puede bastar, pero tarda más y los defectos se corrigen en obra. Una pieza que en fábrica se cambia en un día puede convertirse en una espera de envío. Prevea ese tiempo en el plan SAT. Es el traje de boda que se prueba por primera vez el día de la boda: si aprieta, el sastre está cerrado.
+Puede bastar, pero tarda más y los defectos se corrigen en obra. Una pieza que en fábrica se cambia en un día puede convertirse en una espera de envío. Prevea ese tiempo en el plan SAT.
 
 **¿Quién cierra un punto que falló en obra?**
 La empresa que reparó lo comunica como «corregido»; lo firma la persona autorizada que presenció la repetición. Mantenga los 2 pasos separados en la lista.

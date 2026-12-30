@@ -9,6 +9,10 @@ tags: [estrich, zement, parkett, fußbodenheizung, nachbehandlung]
 
 „Man kann drauf gehen, also ist er trocken.“ Die Hälfte aller gewölbten Parkettböden beginnt mit diesem Satz. Dass Estrich fest wird, ist das eine, dass er sein Wasser abgibt, das andere. Auch Wäsche fühlt sich trocken an und riecht dann im Schrank muffig.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Sie wissen: Dicke Nähte können noch feucht sein, wenn die Wäsche außen trocken ist. So kann auch heller Estrich innen noch zu feucht für Parkett sein.</p>
+</aside>
+
 ## Wie viele cm?
 
 | Estrichart | Dicke | Wo? |

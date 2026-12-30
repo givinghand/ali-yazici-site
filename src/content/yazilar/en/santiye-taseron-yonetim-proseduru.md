@@ -14,6 +14,10 @@ Agree on scope, measurement and payment procedures before work starts. Track wag
 
 The sample arrangement below covers every stage from contract preparation to the final account and release of the bond, including approved sub-subcontractors.
 
+<aside class="anlati" aria-label="Short example">
+<p>Tell a handyman “fix that” without saying which part or by when, and you will discuss the same problem tomorrow. With a subcontractor too, write location, missing work, owner and deadline instead of a verbal warning.</p>
+</aside>
+
 The legal references are Turkish (Labour Code, Code of Obligations, Commercial Code), but the logic applies to most jurisdictions.
 
 ## One-page summary
@@ -35,7 +39,7 @@ Each decision and payment step should rest on a contract clause; the clauses are
 
 If the contract and its annexes already state what happens when work is late, the scope is disputed, work stops or wages go unpaid, both sides follow the same procedure.
 
-As the job progresses it becomes harder to finish the rest with another crew. Provisions such as the bond, retention, document list and completion by a third party are therefore agreed before signing, with rates based on the cost of the remaining work. Pay your house painter in full on day one, and only the painter knows when the last room will be done. A construction site is no different.
+As the job progresses it becomes harder to finish the rest with another crew. Provisions such as the bond, retention, document list and completion by a third party are therefore agreed before signing, with rates based on the cost of the remaining work.
 
 ![Contract security as the work progresses, with and without written provisions](/yazilar/taseron/guvence-egrisi-en.svg)
 
@@ -233,7 +237,7 @@ The indicators below are scored in the weekly review; a subcontractor with 2 or 
 | Foreman / representative | Stable | Changed | Phone not answered, representative not on site |
 | Open NCRs | Few, closing | Building up | Not closing, turning into notices |
 
-On red indicators, plan B starts: get an updated quote and availability from the back-up subcontractor pool for that package. On critical packages, working with 2 subcontractors where possible reduces dependence on a single source. It is a spare tyre: most of the time it sits in the boot, but the moment of the puncture is too late to go shopping for one.
+On red indicators, plan B starts: get an updated quote and availability from the back-up subcontractor pool for that package. On critical packages, working with 2 subcontractors where possible reduces dependence on a single source.
 
 ## 9. Notice steps
 

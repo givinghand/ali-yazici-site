@@ -12,13 +12,17 @@ In unserem Beispiel ist der Rohbau eines Geschosses in 6 Vorgänge geteilt und d
 
 Der Plan zeigt, welche Vorgänge sich verschieben dürfen, ohne die Fertigstellung zu verzögern, sofern [Logik und Kalender aktuell sind](https://www.gao.gov/assets/d1689G.pdf).
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Vor der Abfahrt brauchen Sie den Autoschlüssel; den zweiten Koffer schneller zu laden bringt ohne ihn nichts. Auch nicht jede Verzögerung verschiebt das Bauende gleich.</p>
+</aside>
+
 ## 1. Projektstrukturplan (PSP)
 
 Zuerst wird die Arbeit in handhabbare Teile gegliedert: Block → Geschoss → Gewerk. Die Gliederung soll weder zu grob noch zu fein sein. Als Faustregel hat ein Vorgang die Größe, die eine Kolonne **in einigen Tagen bis wenigen Wochen** schafft. Passt dieselbe Gliederung zu den Kostenstellen, lassen sich Fortschritt und Kosten später leichter verbinden.
 
 ## 2. Abhängigkeiten
 
-Für jeden Vorgang werden Vorgänger und Nachfolger festgelegt. Die meisten Beziehungen sind „Ende-Anfang“ (kein Beton vor fertiger Schalung), aber für einen realistischen Plan braucht es auch „Anfang-Anfang“ und Zeitabstände: Während der Rohbau oben wächst, können darunter die Wände beginnen. Ein Vorgang ohne Vorgänger oder Nachfolger (außer Anfang und Ende des Plans) ist ein Warnzeichen. Erst die Socken, dann die Schuhe. Die Krawatte geht davor oder danach; der Planer ist derjenige, der diesen Unterschied aufschreibt.
+Für jeden Vorgang werden Vorgänger und Nachfolger festgelegt. Die meisten Beziehungen sind „Ende-Anfang“ (kein Beton vor fertiger Schalung), aber für einen realistischen Plan braucht es auch „Anfang-Anfang“ und Zeitabstände: Während der Rohbau oben wächst, können darunter die Wände beginnen. Ein Vorgang ohne Vorgänger oder Nachfolger (außer Anfang und Ende des Plans) ist ein Warnzeichen.
 
 ## 3. Dauer schätzen
 
@@ -49,9 +53,13 @@ Der kritische Weg ist **A–B–C–E–F**, das Geschoss dauert 15 Tage. Kommen
 
 Tragen Sie die Vorgänge auf A–B–C–E–F mit Personalzahlen in die **[Vorlage der 3-Wochen-Vorschau](/sablonlar/three-week-look-ahead.xlsx)** ein, halten Sie den Tag stundenweise im [Bautagesbericht](/de/posts/daily-site-report-guide) fest und lesen Sie den Wert am Monatsende mit dem [Fertigstellungswert](/de/posts/earned-value-analysis-evm).
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Schneiden Sie den Salat fünf Minuten später, merkt es niemand; setzen Sie den Reis fünf Minuten später auf, verschiebt sich das Essen. Der Reis liegt auf dem kritischen Weg, der Salat hat Puffer.</p>
+</aside>
+
 ## 5. Ressourcenausgleich
 
-Ein Plan, der nach seinen Abhängigkeiten stimmt, lässt sich nicht ausführen, wenn er in derselben Woche 3 Schalungskolonnen verlangt. Erst mit begrenzten Ressourcen wie Kolonnen und Kranen zeigt sich die realistische Dauer. Bei Hochhäusern ist der Turmdrehkran oft der eigentliche Engpass. Auf 4 Herdplatten kochen keine 6 Töpfe gleichzeitig, egal was im Kochbuch steht.
+Ein Plan, der nach seinen Abhängigkeiten stimmt, lässt sich nicht ausführen, wenn er in derselben Woche 3 Schalungskolonnen verlangt. Erst mit begrenzten Ressourcen wie Kolonnen und Kranen zeigt sich die realistische Dauer. Bei Hochhäusern ist der Turmdrehkran oft der eigentliche Engpass.
 
 2 Beispiele mit denselben 6 Vorgängen. Im ersten ist die Technikkolonne bis Tag 5 in einem anderen Geschoss, im zweiten kommt die Schalungskolonne 2 Tage später:
 

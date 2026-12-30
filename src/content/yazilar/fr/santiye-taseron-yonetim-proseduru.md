@@ -14,6 +14,10 @@ Convenez de la mission, du métré et du paiement avant le début des travaux. S
 
 L’organisation type ci-dessous couvre chaque étape, de la préparation du contrat au décompte final et à la mainlevée de la garantie, sous-traitants de second rang agréés compris.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Dites au dépanneur « réparez ça » sans préciser quoi ni pour quand, et vous en reparlerez demain. Avec un sous-traitant aussi, on écrit lieu, travail manquant, responsable et échéance.</p>
+</aside>
+
 Les références légales sont turques (Code du travail, Code des obligations, Code de commerce), mais la logique vaut dans la plupart des pays.
 
 ## Résumé en une page
@@ -35,7 +39,7 @@ Chaque décision et chaque paiement doit reposer sur une clause ; les clauses s
 
 Si le contrat et ses annexes disent déjà ce qui se passe en cas de retard, de litige sur la mission, d’arrêt ou de salaires impayés, les 2 parties suivent la même procédure.
 
-Plus le chantier avance, plus il est difficile de finir le reste avec une autre équipe. Garantie, retenue, liste des pièces et achèvement par un tiers se conviennent donc avant signature, avec des taux fondés sur le coût du travail restant. Payez votre peintre en entier le premier jour, et lui seul saura quand la dernière pièce sera finie. Sur un chantier, c’est la même chose.
+Plus le chantier avance, plus il est difficile de finir le reste avec une autre équipe. Garantie, retenue, liste des pièces et achèvement par un tiers se conviennent donc avant signature, avec des taux fondés sur le coût du travail restant.
 
 ![Sûreté du contrat au fil des travaux, avec et sans dispositions écrites](/yazilar/taseron/guvence-egrisi-fr.svg)
 
@@ -233,7 +237,7 @@ Les signes ci-dessous se notent à la revue hebdomadaire ; avec 2 rouges ou plu
 | Chef / représentant | Stable | Changé | Ne répond pas au téléphone, absent du chantier |
 | NCR ouvertes | Peu, se ferment | S’accumulent | Ne se ferment pas, deviennent des notifications |
 
-Au rouge, le plan B démarre : offre et disponibilité à jour des sous-traitants de réserve pour ce lot. Sur les lots critiques, travailler avec 2 sous-traitants quand c’est possible réduit la dépendance. C’est la roue de secours : elle dort presque toujours dans le coffre, mais au moment de la crevaison il est trop tard pour en chercher une.
+Au rouge, le plan B démarre : offre et disponibilité à jour des sous-traitants de réserve pour ce lot. Sur les lots critiques, travailler avec 2 sous-traitants quand c’est possible réduit la dépendance.
 
 ## 9. Échelons de notification
 

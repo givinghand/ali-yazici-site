@@ -14,6 +14,10 @@ Los **costes unitarios aproximados de edificación** (yapı yaklaşık birim mal
 
 Si no quiere calcular a mano, la [calculadora de coste por m²](/es/tools/building-unit-cost) da el total, el IVA y el valor en euros en cuanto elige clase y grupo y escribe la superficie.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Una habitación de hotel y una de residencia pueden medir igual; cocina, zonas comunes e instalaciones no son las mismas. Con el coste unitario oficial tampoco basta multiplicar la superficie.</p>
+</aside>
+
 ## ¿Qué es este coste?
 
 Es el **coste aproximado por metro cuadrado** que el Ministerio fija para cada grupo, tras dividir los edificios en 5 clases según complejidad y uso. Las cifras:
@@ -22,7 +26,7 @@ Es el **coste aproximado por metro cuadrado** que el Ministerio fija para cada g
 - son **sin IVA**,
 - no incluyen suelo, proyecto, licencia ni tasas.
 
-No es un precio de mercado ni una oferta; se usa en cálculos oficiales. Piense en las tablas oficiales de valor de los coches: no venderá el suyo a ese precio, pero los trámites se calculan con ellas.
+No es un precio de mercado ni una oferta; se usa en cálculos oficiales.
 
 ## ¿Dónde se usa?
 
@@ -82,8 +86,6 @@ Entre grupos vecinos puede haber miles de liras por metro cuadrado. Fíjese en 3
 - **En vivienda, la altura:** hasta 3 plantas inclusive es III.A; por encima y hasta 21,50 m (inclusive) es III.B. La vivienda más alta y los edificios mixtos suben.
 - **En uso mixto, la definición del comunicado:** algunos usos mixtos se definen aparte. Si duda, pregunte en urbanismo del ayuntamiento.
 
-Es como un paquete que se pasa 1 gramo y salta a la tarifa siguiente: una planta o unos centímetros cambian toda la cuenta.
-
 ## Ejemplo resuelto
 
 Se proyecta un edificio de viviendas de 5 plantas, no más alto de 21,50 m, con **1.500 m²** de superficie total.
@@ -104,7 +106,7 @@ Esta cifra es la base, por ejemplo, de los honorarios de proyecto. El coste real
 
 ## Nota de la oficina técnica
 
-En fase de viabilidad conviene comparar la estimación propia con esta tabla. Si su cifra es claramente menor, compruebe que incluye instalaciones, exteriores y gastos generales. Vea después los artículos sobre [análisis de precio unitario](/es/posts/how-to-do-unit-rate-analysis) y, para la inflación durante el contrato, [revisión de precios](/es/posts/price-escalation-calculation-turkish-public-works). Si su cifra sale estupendamente baja, antes de celebrarlo mire qué ha olvidado; un carro ligero suele significar que algo se quedó en la estantería.
+En fase de viabilidad conviene comparar la estimación propia con esta tabla. Si su cifra es claramente menor, compruebe que incluye instalaciones, exteriores y gastos generales. Vea después los artículos sobre [análisis de precio unitario](/es/posts/how-to-do-unit-rate-analysis) y, para la inflación durante el contrato, [revisión de precios](/es/posts/price-escalation-calculation-turkish-public-works).
 
 ## Fuentes
 

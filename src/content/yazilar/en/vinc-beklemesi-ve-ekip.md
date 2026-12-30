@@ -12,9 +12,13 @@ The daily report shows 120 minutes of waiting. Part of the crew moved to another
 
 The hours, crew size and programme in this example are illustrative. No record from a particular project has been used.
 
+<aside class="anlati" aria-label="Short example">
+<p>When the shuttle bus breaks down, three of eight people take another bus and five wait. “The shuttle was down for an hour” does not show that all eight lost an hour.</p>
+</aside>
+
 ## Work stopped at 10:00
 
-At 12:00 the crane started again. It is easy to write “2 hours lost” in the daily report and move on. But how will the person checking the timesheets at the end of the month know who did what in those 2 hours? If your table is ready 1 hour late, the loss is not just an hour; it grows with the number of people standing around waiting.
+At 12:00 the crane started again. It is easy to write “2 hours lost” in the daily report and move on. But how will the person checking the timesheets at the end of the month know who did what in those 2 hours?
 
 ## 3 people moved on
 
@@ -40,13 +44,11 @@ Between 11:15 and 11:45 that morning the wind also rose above the lifting limit.
 | Wind limit | 11:15–11:45 | 0.5 h | 0 (overlaps breakdown) | 0 (overlaps breakdown) |
 | **Entered in the report** | 10:00–12:00 | | **2 h** | **11.5 labour hours** |
 
-It is like a tree falling across a road that was already closed. There are 2 reasons, and only one closure time.
-
 Keep the wind row all the same. Even with a working crane there would have been no lifting for half an hour, and whoever reviews the claim will ask about it.
 
 ## Did the finish date move?
 
-To find out, check how many lifts were completed by the end of the shift and when the next activity could start. Open the current programme. Did the work have float available? Was the missing work completed in the next shift? Without those records, do not write 2 hours down as project delay. Someone who left 2 hours early for the airport never notices a 40-minute jam; the one who left late misses the flight. It was the same jam.
+To find out, check how many lifts were completed by the end of the shift and when the next activity could start. Open the current programme. Did the work have float available? Was the missing work completed in the next shift? Without those records, do not write 2 hours down as project delay.
 
 The same 2 hours can have 3 different outcomes. Say 24 lifts were planned and 20 were done by the end of the shift:
 

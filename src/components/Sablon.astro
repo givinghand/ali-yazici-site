@@ -1,6 +1,6 @@
 ---
 import Anlati from './Anlati.astro';
-import { SABLON_ANLATILARI } from '../data/sayfa-anlatilari';
+import { anlati } from '../lib/anlati';
 import { ARAMA_SABLON } from '../data/arama';
 // Tek şablon sayfası: ekran görüntüleri, sayfa listesi, formüller, doldurma adımları, örnek, sorular ve indirme
 import fs from 'node:fs';
@@ -39,7 +39,7 @@ import { notHtml } from '../lib/saha-not';
   crumbs={[[T('Şablonlar', 'Templates'), kok], [ad]]} meta={[[T('Proje', 'Sheet'), `C-${301 + SABLONLAR.indexOf(s)}`], [T('Tür', 'Type'), 'Excel (.xlsx)'], [T('Sayfalar', 'Sheets'), String(sayfa.length)], [T('Sürüm', 'Version'), SURUM], [T('Dil', 'Language'), T('Türkçe', 'English')]]} faq={m.s} ld={ld}
   yan={[{ ad: T('Hesapla', 'Calculate'), link: arac ? [[toolText(arac, lang).name, href(`/araclar/${arac.slug}`, lang)]] : [] }, { ad: T('Ayrıntılı yazı', 'Full post'), link: post ? [post] : [] }, { ad: T('Terimler', 'Terms'), link: d.t.map((t) => [terimler.find((x) => x.id === t)!.ad, href(`/sozluk/${t}`, lang)]) }]}>
   <p>{m.g}</p>
-  {tr && <Anlati metin={SABLON_ANLATILARI[id]} />}
+  <Anlati lang={lang} metin={anlati(lang, 'sayfa', id)} />
   <p class="dt-ind"><a class="btn red" href={dosya} download>{T('Örnekli dosyayı indir', 'Download with example')} ↓</a><a class="btn" href={bos} download>{T('Boş dosyayı indir', 'Download blank')} ↓</a><small class="dt-not">{T(`Ücretsiz, ${kb} KB, sürüm ${SURUM} (${fmtDate(new Date(SURUM_TARIH), lang)})`, E`Free, ${kb} KB, version ${SURUM} (${fmtDate(new Date(SURUM_TARIH), lang)})`)}</small></p>
   <h2>{T('Dosyadan görüntüler', 'Inside the file')}</h2>
   <div class="dt-gal">{gorsel.map(([sy, w, h], i) => <figure class:list={['dt-im', h > w / 1.6 && 'kes']}><a href={`${gor}-${i + 1}.webp`} data-buyut data-w={w} data-h={h} data-ad={`${ad}: ${sy}`} aria-haspopup="dialog"><img src={`${gor}-${i + 1}.webp`} width={w} height={h} loading={i ? 'lazy' : 'eager'} decoding="async" alt={T(`${ad}: ${sy} sayfası, örnek veriyle`, E`${ad}: ${sy} sheet with example data`)} /></a><figcaption>{sy}{h > w / 1.6 && T(' (tamamı için görsele dokunun)', ' (tap the image for the full page)')}</figcaption></figure>)}</div>

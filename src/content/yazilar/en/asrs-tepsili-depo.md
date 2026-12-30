@@ -10,6 +10,10 @@ tags: [AS/RS, tray-storage, warehouse, spare-parts, racking]
 
 A 2 m profile on a shelf, a small motor next to it and an open box of screws beside that. None of these fits neatly on a pallet or in a tote. A tray store solves this by standardising the surface under the load, not the load itself. A baker does the same: buns, bagels and biscuits all have their own shape, yet they go into the oven on the same tray.
 
+<aside class="anlati" aria-label="Short example">
+<p>Everything has its slot in the cutlery drawer, but the long ladle will not fit. A vertical lift module also needs a separate place for parts larger than the tray.</p>
+</aside>
+
 ## How it works
 
 <div data-gorsel="asrs-tepsi-sistem"></div>
@@ -27,8 +31,6 @@ The software can record not only which tray a part is on but where on the tray i
 - **Aisle width** is the tray depth plus the machine clearance.
 - **Load capacity** covers the tray, the products and any uneven stacking. A load that is not centred on the tray strains the machine.
 
-Spacing every level for the tallest item is like building a wardrobe where every compartment is coat height. Your jumpers end up taking as much room as coats.
-
 ## Design assumptions
 
 Tray size varies a lot by manufacturer and product. In the preliminary estimate I use the same rack family as for a mini-load and change it when the project dimensions arrive:
@@ -41,7 +43,7 @@ The assumed bay is for a small tray or 2 boxes side by side. For a large tray li
 
 <div data-gorsel="asrs-ornek-tepsi"></div>
 
-Compare the **usable tray area** rather than the number of positions. A large tray that is half empty stores less than a small tote that is full. It is like carrying one shirt at the bottom of a huge suitcase: the suitcase gets counted, the shirt does not.
+Compare the **usable tray area** rather than the number of positions. A large tray that is half empty stores less than a small tote that is full.
 
 ## Against the other types
 

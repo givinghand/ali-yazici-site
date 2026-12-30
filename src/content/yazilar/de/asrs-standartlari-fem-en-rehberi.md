@@ -8,11 +8,15 @@ updated: 2026-12-26
 tags: [AS/RS, FEM, EN 15512, EN 528, Normen, Regale, Regalbediengerät, Automatiklager]
 ---
 
-Eine AS/RS-Leistungsbeschreibung sollte sagen, welche Normen für Regal, Maschine und Abnahme gelten. Eine Normnummer neben dem Angebot reicht nicht: Schreiben Sie zu jedem Punkt Ausgabe, Messgröße, Grenzwert der Abnahme und wer das Ergebnis unterschreibt. Führen Sie Regalvermessung und Leistungstest getrennt. Wer nur „gute Qualität“ verlangt, bestellt einen Anzug, ohne dem Schneider Maße zu geben: Der Anzug kommt, aber woran misst man, ob er passt?
+Eine AS/RS-Leistungsbeschreibung sollte sagen, welche Normen für Regal, Maschine und Abnahme gelten. Eine Normnummer neben dem Angebot reicht nicht: Schreiben Sie zu jedem Punkt Ausgabe, Messgröße, Grenzwert der Abnahme und wer das Ergebnis unterschreibt. Führen Sie Regalvermessung und Leistungstest getrennt.
 
 Dieser Beitrag behandelt die Dokumente aus Leistungsbeschreibungen für automatische Lagersysteme (**AS/RS**). Zuerst kommt der Unterschied zwischen FEM, EN und VDI, dann eine Tabelle, die die Dokumente nach Aufgabe ordnet, mit Umfang und Quelle jedes Dokuments.
 
 > Hinweis: Die Liste wurde im Dezember 2026 mit den Seiten der amtlichen Herausgeber abgeglichen. Normen werden überarbeitet; klären Sie die aktuelle Ausgabe beim Herausgeber, bevor Sie sie in den Vertrag schreiben.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Eine Restaurantküche schafft vielleicht zehn Teller pro Minute; trägt die Bedienung nur zwei, merkt der Gast nichts von zehn. Ebenso kann der Katalogwert der Maschine vom echten Palettenfluss abweichen.</p>
+</aside>
 
 ## Grundlagen: FEM, EN, VDI
 
@@ -55,7 +59,7 @@ Im Alltag gesprochen: EN ist die Straßenverkehrsordnung, FEM das Handbuch, das 
 
 ### EN 15620 — Toleranzen und Freimaße
 
-**Was sie regelt:** wie schief ein Regal montiert sein darf, wie weit es sich unter Last verformen darf und welches Freimaß zwischen Palette und Regal bleiben muss. Einfach- und doppelttiefe Regale mit Regalbediengerät gehören dazu. Aktuelle Ausgabe **EN 15620:2021**. Denken Sie an Tür und Zarge: Beide können tadellos sein, aber ohne Spalt dazwischen geht die Tür nicht zu.
+**Was sie regelt:** wie schief ein Regal montiert sein darf, wie weit es sich unter Last verformen darf und welches Freimaß zwischen Palette und Regal bleiben muss. Einfach- und doppelttiefe Regale mit Regalbediengerät gehören dazu. Aktuelle Ausgabe **EN 15620:2021**.
 
 **Wichtig:** Die Norm regelt keine Toleranzen des Geräts oder des Bodens; schreiben Sie Messgrundlage und geltendes Dokument für Boden und Setzung getrennt in die Leistungsbeschreibung.
 
@@ -138,7 +142,7 @@ Bei Sprinklern für Hochregallager sind 3 Quellen üblich:
 - **FM-Datenblätter (vor allem DS 8-9):** Regeln des Versicherers FM für Sprinkler im Regal; [frei zugänglich](https://www.fm.com/resources/fm-data-sheets)
 - **NFPA 13:** die US-Norm für Sprinkler; [Seite der NFPA 13](https://www.nfpa.org/codes-and-standards/nfpa-13-standard-development/13)
 
-Welche Regel gilt, entscheidet oft der **Versicherer**; die Wahl verändert Regalanordnung und Kosten der Regalsprinkler direkt, klären Sie sie also in der Angebotsphase. Die Wirkung auf die Kosten steht im [Vergleich der Gassen](/de/posts/what-drives-asrs-warehouse-cost). Wer diese Entscheidung ans Ende schiebt, ruft den Klempner, nachdem die Wände gestrichen sind.
+Welche Regel gilt, entscheidet oft der **Versicherer**; die Wahl verändert Regalanordnung und Kosten der Regalsprinkler direkt, klären Sie sie also in der Angebotsphase. Die Wirkung auf die Kosten steht im [Vergleich der Gassen](/de/posts/what-drives-asrs-warehouse-cost).
 
 ## 5 Tipps zur Ausschreibung
 

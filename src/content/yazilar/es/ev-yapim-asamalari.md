@@ -11,6 +11,10 @@ Quien decide hacerse una casa suele preguntar primero «¿cuánto cuesta?». Per
 
 Aquí tiene el orden del solar a las llaves, los documentos de cada paso y un plazo aproximado. Son cifras para una casa de hormigón armado de 2 plantas y 200–250 m² en Turquía; cambian con el municipio, la estación y el equipo.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Antes de reservar un salón de bodas quiere saber cuántos invitados habrá; mientras no se sepa, dos presupuestos pueden no describir el mismo servicio.</p>
+</aside>
+
 ## 12 pasos en 1 tabla
 
 | Paso | ¿Qué se hace? | Plazo aproximado |
@@ -60,7 +64,9 @@ Aquí se pierde más dinero. La regla es simple: lo húmedo antes que lo seco, y
 6. Se ponen las baldosas; techos y paredes reciben las primeras manos.
 7. Llegan cocina, puertas y tarima; la última mano de pintura queda para el final.
 
-Poner la tarima antes que la cocina es extender una alfombra limpia y luego dejar entrar a los invitados con los zapatos llenos de barro.
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Poner el parqué mientras aún montan la cocina es como pisar una alfombra limpia con zapatos llenos de barro.</p>
+</aside>
 
 ## Expediente de ocupación
 

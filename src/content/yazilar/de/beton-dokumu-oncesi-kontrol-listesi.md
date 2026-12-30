@@ -12,6 +12,10 @@ Prüfen Sie Bewehrung und Einbauteile, solange sie vor dem Betonieren noch sicht
 
 Wie ein nach dem Betonieren gefundener Mangel behoben wird, entscheidet das befugte Fachteam; die Reihenfolge unten soll ihn vorher finden. Beton wartet nicht und verzeiht nichts. Ist er eingebaut, gibt es keine Taste für „Moment, das ändern wir noch schnell“.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Bevor der Kuchen in den Ofen kommt, stellen Sie Eier, Mehl und Form bereit. Ist der Ofen heiß und ein Ei fehlt, wird es hektisch.</p>
+</aside>
+
 ## Wozu eine Liste?
 
 Am Betoniertag ist die Pumpe da, die Fahrmischer sind unterwegs; schnell fehlt ein Punkt. Eine schriftliche Liste führt die Prüfung immer in derselben Reihenfolge durch, egal wer sie macht, und stützt die Freigabe. Auch Piloten können den Start auswendig und lesen trotzdem jedes Mal die Liste. Es fehlt nicht am Wissen, es ist die Hektik.
@@ -75,8 +79,6 @@ Die Betondeckung ist der Regenmantel der Bewehrung. Ist sie zu dünn, rostet der
 - Ist zur Betonierzeit Regen, große Hitze, Kälte oder starker Wind zu erwarten?
 - Ist bei Hitze das Feuchthalten, bei Kälte Abdecken und Heizen vorbereitet?
 - Sind Dauer der Nachbehandlung und zuständige Person festgelegt?
-
-Frischer Beton ist wie ein Neugeborenes: Die Pflege der ersten Tage entscheidet über die Gesundheit der nächsten Jahre. Nachbehandeln heißt schlicht, ihn nicht austrocknen zu lassen.
 
 ## 9. Proben und Aufzeichnung
 

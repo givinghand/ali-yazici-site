@@ -9,6 +9,10 @@ tags: [waterproofing, drainage, basement, foundation, membrane]
 
 Water is patient. It waits around the building for years and finds the one gap you left. Damp in a basement is mostly not caused by a bad material but by a forgotten place where 2 materials meet.
 
+<aside class="anlati" aria-label="Short example">
+<p>When it rains you put a cloth under the window; until you find how the water gets in from outside, you keep changing cloths. Covering only the damp you see inside a basement is the same short-lived relief.</p>
+</aside>
+
 ## Where does water get in?
 
 | Place | Sign | Right fix |

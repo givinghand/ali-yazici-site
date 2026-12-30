@@ -12,6 +12,10 @@ Waren Ende letzten Monats 80 m³ Beton gemessen und Ende dieses Monats 110 m³, 
 
 Das türkische Wort ist **hakediş**. Je nach Stufe kann hakediş den Antrag auf Zahlung, die Bewertung oder den freigegebenen Betrag meinen. Zuerst folgen wir der Logik dieser Betonposition, dann einer Tabelle über 3 Monate für Mauerwerk.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Beim Bezahlen von drei Kisten Tomaten zählen Sie mit dem Händler nach; ist eine schon bezahlt, ziehen Sie sie ab.</p>
+</aside>
+
 ## Wozu Abschlagsrechnungen?
 
 Ein Bau dauert Monate, manchmal Jahre. Würde der Auftragnehmer erst am Ende bezahlt, müsste er Lohn, Material und Gerät die ganze Zeit vorfinanzieren. Deshalb wird die Arbeit **in Teilen gemessen und in Teilen bezahlt**, meist monatlich: Die bis heute erledigte Arbeit wird gemessen und bezahlt. Dieses Zahlungsdokument ist der hakediş. Beim Friseur zahlt man nach jedem Schnitt und nicht erst am Jahresende. So ist es auch hier, nur zählen vorher beide Seiten gemeinsam die Haare.
@@ -56,7 +60,7 @@ Der März in 3 Zeilen:
 
 Hätte sich im März gezeigt, dass im Februar 50 m² zu viel gemessen wurden, würde die kumulierte Menge korrigiert und die Differenz vom Betrag dieses Monats abgezogen.
 
-Das ist der **Bruttobetrag**. Abzüge führen zum gezahlten **Nettobetrag**. Wie auf der Gehaltsabrechnung: Über die Zahl oben freut man sich, von der unten lebt man.
+Das ist der **Bruttobetrag**. Abzüge führen zum gezahlten **Nettobetrag**.
 
 ## Abzüge: brutto zu netto
 

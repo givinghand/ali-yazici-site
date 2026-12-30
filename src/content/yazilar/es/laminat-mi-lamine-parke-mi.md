@@ -9,6 +9,10 @@ tags: [tarima, laminado, parqué-multicapa, revestimiento-de-suelo, rodapié]
 
 De lejos parecen iguales, pero son 2 productos muy distintos. El laminado es la fotografía de la madera; el multicapa es la madera. La foto se limpia con un paño; lo auténtico se lija y se renueva.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Dos zapatos se ven iguales en la tienda; si uno va a pisar lluvia a diario y otro solo la casa, elegirá distinto. En el parqué tampoco manda solo el aspecto.</p>
+</aside>
+
 ## 4 suelos comparados
 
 | | Laminado | Multicapa | Maciza | SPC |

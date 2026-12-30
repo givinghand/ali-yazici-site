@@ -1,6 +1,6 @@
 ---
 import Anlati from './Anlati.astro';
-import { ARAC_ANLATILARI } from '../data/sayfa-anlatilari';
+import { anlati } from '../lib/anlati';
 import { E } from '../lib/cumle';
 // Yapı yaklaşık birim maliyeti hesaplayıcı. Değerler Bakanlık tebliğinden (src/data/yapi-maliyet.ts);
 // EUR karşılığı için TCMB kuru public/data/piyasa.json'dan okunur. Hesap tarayıcıda yapılır.
@@ -83,7 +83,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'FAQPage', 
     </div>
     <h2 style="margin-top:56px">{T('Örnek hesaplar', 'Example calculations')}</h2>
     <MaliyetLinks lang={lang} />
-    {lang === 'tr' && <Anlati metin={ARAC_ANLATILARI['yapi-yaklasik-maliyet']} />}
+    <Anlati lang={lang} metin={anlati(lang, 'sayfa', 'yapi-yaklasik-maliyet')} />
     <h2 style="margin-top:56px">{T('Sık sorulanlar', 'FAQ')}</h2>
     <dl class="ym-faq">{faq.map(([q, a]) => <><dt>{q}</dt><dd>{a}</dd></>)}</dl>
   </section>

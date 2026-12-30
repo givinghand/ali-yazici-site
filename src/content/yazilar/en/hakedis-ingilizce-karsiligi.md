@@ -12,6 +12,10 @@ The subcontractor sent the file, the supervision team approved the amount and th
 
 In Turkish all 3 can be called “hakediş”: the hakediş was submitted, the hakediş was approved, the hakediş was paid. English correspondence has a separate name for each stage. The wrong word can make an amount look approved when it is not. The messages below are illustrative. Think of a parcel: “shipped”, “at the depot” and “in my hands” all describe the same box, but only one of them lets you open it.
 
+<aside class="anlati" aria-label="Short example">
+<p>If you think a parcel is delivered the day you send it, the recipient waits at the door. A payment application sent to an employer abroad also goes through preparation, approval and payment.</p>
+</aside>
+
 ## 3 stages, 3 words
 
 | Said in Turkish | What happened | In English | Written by |

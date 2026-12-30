@@ -10,7 +10,11 @@ tags: [cash-flow, S-curve, financing, work-programme, progress-payment]
 
 Take a job that will spend TRY 9,350,000 in total. If payments are collected 1 month later, the cash gap at the end of month 6 is TRY 1,915,000. If collection takes 2 months, the same job needs TRY 3,265,000. The **TRY 1,350,000** between the 2 scenarios belongs in any discussion of payment terms.
 
-Map each activity to its payment date, then compare cash outflows with expected receipts. The result is the **cash flow table**, and its cumulative chart is the **S-curve**. A job that is profitable on paper can still stop for lack of cash, like someone who owns a house but has no change for the bus.
+Map each activity to its payment date, then compare cash outflows with expected receipts. The result is the **cash flow table**, and its cumulative chart is the **S-curve**. A job that is profitable on paper can still stop for lack of cash.
+
+<aside class="anlati" aria-label="Short example">
+<p>Rent is due on the 1st and the card on the 10th; your salary arrives on the 20th. Even if the month’s income is ample, you need cash for the first nineteen days.</p>
+</aside>
 
 ## 1. Load the programme with cost
 
@@ -18,7 +22,11 @@ Each activity is assigned its amount from the budget. How spending is distribute
 
 ## 2. Why an "S"?
 
-At the start of a project, spending rises slowly because of preparation and mobilisation; in the middle it speeds up as work runs in parallel; at the end it slows again with finishes and handover. The chart of cumulative spend against time is therefore "S"-shaped. An unexpected shape of the curve (for example, very steep at the start) can point to a problem in the programme or in the budget distribution. It is like a drive home: first gear out of the car park, then the motorway, then side streets again near the house.
+At the start of a project, spending rises slowly because of preparation and mobilisation; in the middle it speeds up as work runs in parallel; at the end it slows again with finishes and handover. The chart of cumulative spend against time is therefore "S"-shaped. An unexpected shape of the curve (for example, very steep at the start) can point to a problem in the programme or in the budget distribution.
+
+<aside class="anlati" aria-label="Short example">
+<p>Moving house, you pack boxes on day one; in the middle days the lorry, porters and costs pile up; on the last day only a few shelves remain. Add up the spending and plot it, and that is where the S shape comes from.</p>
+</aside>
 
 ## 3. When is it received?
 
@@ -30,7 +38,7 @@ In which month is the payment received? Spending goes out in the month it is inc
 
 ## 4. Financing need
 
-The gap between the cumulative income curve and the cumulative cost curve shows the project's **financing need**. The month in which this gap is largest is the basis for working capital or credit line planning. Subcontractor payment terms and material supply conditions affect this gap directly. Picture a bath with the tap and the drain both open. The lowest the water gets tells you how full it had to be at the start.
+The gap between the cumulative income curve and the cumulative cost curve shows the project's **financing need**. The month in which this gap is largest is the basis for working capital or credit line planning. Subcontractor payment terms and material supply conditions affect this gap directly.
 
 ### 1 month or 2?
 
@@ -47,7 +55,7 @@ In the example total spend is TRY 9,350,000. Receipts are represented as 90% of 
 
 <div data-gorsel="segri"></div>
 
-The largest cumulative gap falls in **month 6** in both cases. When receipts come after 2 months, the money to be found rises from TRY 1,915,000 to TRY 3,265,000: **TRY 1,350,000** or 70% more working capital for the same job. Before negotiating payment terms, work out the financing cost of that amount and enter it in the bid as a separate line. On the same sheet you can change the delay and the share received and see your own figure. When someone says “we’ll pay a month later, what’s the harm?”, you are lending them TRY 1,350,000, and without interest.
+The largest cumulative gap falls in **month 6** in both cases. When receipts come after 2 months, the money to be found rises from TRY 1,915,000 to TRY 3,265,000: **TRY 1,350,000** or 70% more working capital for the same job. Before negotiating payment terms, work out the financing cost of that amount and enter it in the bid as a separate line. On the same sheet you can change the delay and the share received and see your own figure.
 
 ## 5. Planned versus actual
 

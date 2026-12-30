@@ -7,7 +7,11 @@ date: 2026-12-28
 tags: [suelo-radiante, radiadores, colector, recrecido, calefacción]
 ---
 
-El radiador es un hervidor; el suelo radiante, un guiso en el horno. Uno calienta y enfría deprisa; el otro tarda, pero sigue caliente horas. Cuál es mejor depende de cómo vive usted en casa.
+Los sistemas de radiadores y el suelo radiante se diferencian en el tiempo de respuesta y la temperatura de trabajo. Cuál es mejor depende de cómo vive usted en casa.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Una sartén fina se calienta y se enfría enseguida; una olla de hierro tarda pero guarda el calor. El radiador es como la sartén; el suelo radiante, como la olla.</p>
+</aside>
 
 ## Comparación
 

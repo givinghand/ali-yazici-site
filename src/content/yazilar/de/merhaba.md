@@ -13,6 +13,10 @@ Bei Projekten in Istanbul, Doha, Auckland und Izmir stand ich immer wieder vor d
 
 **Zum ersten Mal hier?** Wählen Sie unter [Beiträge](/de/posts) Ihr Thema: technisches Büro, Baustelle, Stahlbeton, Stahlbau oder automatische Lager. Unbekannte Begriffe erklärt das [Glossar](/de/glossary), zum Rechnen öffnen Sie die [Tools](/de/tools).
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Fängt der Nachbar denselben Umbau an, sagen Sie: „Frag das zuerst, sonst ärgerst du dich.“ Die Notizen hier teilen genau das, was man auf der Baustelle und im Baubüro vorher wissen sollte.</p>
+</aside>
+
 ## Was Sie hier finden
 
 - **Beiträge:** Rechenbeispiele und Baustellennotizen zu Planung, Abrechnung, Vergabe und Qualität.

@@ -18,11 +18,15 @@ I only describe what I saw on the sites where I worked.
 | Orders | Quantities matched to the BIM take-off, deliveries follow the work sequence | The large projects I worked on had similar controls |
 | Records | RFIs, changes, inspections and photos in one system | Site diary, measurement sheets and minutes; verbal decisions should be written up the same day |
 
+<aside class="anlati" aria-label="Short example">
+<p>Heading to a flight, you do not sort out passport control five minutes before the gate closes; you prepare the document before leaving. Inspection of work to be covered is likewise part of the sequence.</p>
+</aside>
+
 ## Consent and inspection
 
-In New Zealand, once the **building consent** is granted, the work progresses through **inspections** carried out by council inspectors who visit the site at set stages. At stages such as foundations, reinforcement, framing and services before they are closed in, you do not move to the next stage without approval. Inspection appointments were therefore activities in the weekly programme. Think of a vehicle inspection, except that it comes at every stage of the job: no stamp, no driving on.
+In New Zealand, once the **building consent** is granted, the work progresses through **inspections** carried out by council inspectors who visit the site at set stages. At stages such as foundations, reinforcement, framing and services before they are closed in, you do not move to the next stage without approval. Inspection appointments were therefore activities in the weekly programme.
 
-A simple example shows the effect on the calendar: if the pre-line inspection finds a single defect, the wall cannot be closed and a new appointment is needed. If that is 3 working days away and a 4-person plasterboard crew is waiting behind it, the loss is 3 days × 4 people = **12 person-days**, while the repair itself may take half an hour. The figures are chosen to illustrate the effect and do not belong to a particular project. The **internal inspection** with the same list one day earlier was meant to reduce that waiting risk. When half an hour of work can cost 12 person-days, you learn to clean your room before your mother checks it.
+A simple example shows the effect on the calendar: if the pre-line inspection finds a single defect, the wall cannot be closed and a new appointment is needed. If that is 3 working days away and a 4-person plasterboard crew is waiting behind it, the loss is 3 days × 4 people = **12 person-days**, while the repair itself may take half an hour. The figures are chosen to illustrate the effect and do not belong to a particular project. The **internal inspection** with the same list one day earlier was meant to reduce that waiting risk.
 
 ## Quantity and ordering discipline
 
@@ -30,7 +34,7 @@ Order quantities were matched to take-off from the BIM model, and over-ordering 
 
 ## Records
 
-We kept RFIs, changes, inspection records and photos in one system. A question solved verbally on site was also recorded that day. The date of the decision and the related photo could be found in the same record. A verbal decision is written in chalk; it is gone with the first rain.
+We kept RFIs, changes, inspection records and photos in one system. A question solved verbally on site was also recorded that day. The date of the decision and the related photo could be found in the same record.
 
 ## Team structure
 

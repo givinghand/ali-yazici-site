@@ -12,9 +12,13 @@ Im Tagesbericht stehen 120 Minuten Wartezeit. Ein Teil des Trupps wechselte in d
 
 Uhrzeiten, Truppstärke und Plan in diesem Beispiel sind erfunden. Aufzeichnungen aus einem bestimmten Projekt wurden nicht verwendet.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Bleibt der Zubringer liegen, nehmen drei von acht den Linienbus, fünf warten. „Der Zubringer stand eine Stunde“ heißt nicht, dass alle acht eine Stunde verloren haben.</p>
+</aside>
+
 ## Um 10:00 stand die Arbeit
 
-Um 12:00 lief der Kran wieder. Es ist leicht, im Tagesbericht „2 Stunden verloren“ zu schreiben und weiterzumachen. Aber woher weiß die Person, die am Monatsende die Stundenzettel prüft, wer in diesen 2 Stunden was getan hat? Ist Ihr Tisch im Restaurant 1 Stunde zu spät fertig, geht es nicht nur um 1 Stunde. Entscheidend ist, wie viele Leute mitwarten.
+Um 12:00 lief der Kran wieder. Es ist leicht, im Tagesbericht „2 Stunden verloren“ zu schreiben und weiterzumachen. Aber woher weiß die Person, die am Monatsende die Stundenzettel prüft, wer in diesen 2 Stunden was getan hat?
 
 ## 3 Leute gingen weiter
 
@@ -40,13 +44,11 @@ Zwischen 11:15 und 11:45 stieg an diesem Morgen auch der Wind über die Hubgrenz
 | Windgrenze | 11:15–11:45 | 0,5 h | 0 (überlappt mit Ausfall) | 0 (überlappt mit Ausfall) |
 | **Eintrag im Bericht** | 10:00–12:00 | | **2 h** | **11,5 Arbeitsstunden** |
 
-Als fiele ein Baum auf eine Straße, die schon gesperrt ist. Gründe gibt es 2, die Sperrzeit gibt es nur einmal.
-
 Lassen Sie die Windzeile trotzdem stehen. Auch mit laufendem Kran wäre eine halbe Stunde nicht gehoben worden, und wer den Antrag prüft, wird danach fragen.
 
 ## Hat sich der Endtermin verschoben?
 
-Das zeigt sich daran, wie viele Hübe bis Schichtende geschafft wurden und wann der nächste Vorgang beginnen konnte. Öffnen Sie den aktuellen Bauzeitenplan. Hatte die Arbeit noch Puffer? Wurde der Rest in der nächsten Schicht erledigt? Ohne diese Angaben schreiben Sie 2 Stunden nicht als Projektverzug auf. Wer 2 Stunden Puffer zum Flughafen hat, merkt einen Stau von 40 Minuten kaum. Wer knapp losfährt, verpasst den Flug. Der Stau ist derselbe.
+Das zeigt sich daran, wie viele Hübe bis Schichtende geschafft wurden und wann der nächste Vorgang beginnen konnte. Öffnen Sie den aktuellen Bauzeitenplan. Hatte die Arbeit noch Puffer? Wurde der Rest in der nächsten Schicht erledigt? Ohne diese Angaben schreiben Sie 2 Stunden nicht als Projektverzug auf.
 
 Dieselben 2 Stunden können dreierlei Folgen haben. Angenommen, 24 Hübe waren geplant und 20 bis Schichtende erledigt:
 

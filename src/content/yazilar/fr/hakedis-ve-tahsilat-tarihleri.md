@@ -12,6 +12,10 @@ Les travaux de mai ont été approuvés en juin. Si l’argent arrive en juillet
 
 Les 3 mois sont justes, car 3 rapports décrivent 3 événements différents. La confusion commence quand on les appelle tous « le paiement de mai ». Les contrats, dates et montants ci-dessous sont des exemples, hors TVA. Les fiançailles, le mariage et le voyage de noces ont chacun leur date ; à qui demande « c’était quand ? », il faut d’abord demander de quoi il parle.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Si le salaire tombe le 20 et le loyer est dû le 5, finir le mois positif ne finance pas ces quinze jours. Sur un chantier aussi, l’approbation et l’arrivée de l’argent peuvent différer.</p>
+</aside>
+
 ## 6 dates sur une ligne
 
 Le contrat A n’a ni avance ni retenue. La situation n° 5 avance ainsi :
@@ -21,7 +25,7 @@ Le contrat A n’a ni avance ni retenue. La situation n° 5 avance ainsi :
 | 31 mai | 3 juin | 12 juin | 15 juin | 15 juillet | 17 juillet |
 | 1 000 000 TL | 1 000 000 TL | 1 000 000 TL | 1 000 000 TL | 1 000 000 TL | 1 000 000 TL |
 
-Il a fallu 47 jours du métré à l’argent : 12 jours pour le métré, la demande et l’approbation, 3 pour la facture, 30 de délai de paiement et 2 de retard. Pour raccourcir, voyez d’abord quelle partie est longue. Le délai de paiement est dans le contrat ; les 12 premiers jours dépendent surtout de vous. Avant de râler parce que le plat tarde, regardez à quelle heure vous avez commandé.
+Il a fallu 47 jours du métré à l’argent : 12 jours pour le métré, la demande et l’approbation, 3 pour la facture, 30 de délai de paiement et 2 de retard. Pour raccourcir, voyez d’abord quelle partie est longue. Le délai de paiement est dans le contrat ; les 12 premiers jours dépendent surtout de vous.
 
 ## Quel rapport, quel mois ?
 
@@ -69,7 +73,7 @@ Les 2 contrats ensemble, en TL, hors retenue de garantie :
 
 Créance en fin de mois = créance précédente + net approuvé − encaissé. Pour juillet : 1 000 000 + 900 000 − 1 000 000 = 900 000 TL. Le total encaissé est de 1 900 000 TL et le total des travaux de 2 200 000 TL ; les 300 000 TL d’écart sont la reprise d’avance et la retenue de garantie.
 
-La colonne « encaissé » alimente le calcul de la [trésorerie et courbe en S](/fr/posts/cash-flow-and-s-curve). Si vous y mettez « travaux faits », vous commencerez en juin à dépenser un argent que vous n’avez pas. Une situation approuvée n’est pas de l’argent dans le portefeuille ; à la caisse, on ne paie pas avec une lettre d’approbation.
+La colonne « encaissé » alimente le calcul de la [trésorerie et courbe en S](/fr/posts/cash-flow-and-s-curve). Si vous y mettez « travaux faits », vous commencerez en juin à dépenser un argent que vous n’avez pas.
 
 ## Avenants en attente d’approbation
 

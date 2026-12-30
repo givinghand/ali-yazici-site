@@ -7,7 +7,11 @@ date: 2026-12-28
 tags: [pared, ladrillo, hormigón-celular, bloque-de-pómez, dintel]
 ---
 
-El destino de una pared se escribe en la primera hilada. 1 cm de error allí es, 3 metros más arriba, una joroba que tendrá que tapar el yesero. Es como el primer botón mal abrochado: se nota al llegar al cuello.
+El destino de una pared se escribe en la primera hilada. 1 cm de error allí es, 3 metros más arriba, una joroba que tendrá que tapar el yesero.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si abrocha mal el primer botón, el error llega hasta el último. Si la primera hilada no está a nivel, corregirla arriba con mortero estropea el paramento y el hueco de la puerta.</p>
+</aside>
 
 ## ¿Qué material?
 

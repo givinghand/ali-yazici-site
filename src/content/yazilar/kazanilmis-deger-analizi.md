@@ -27,6 +27,10 @@ Bu hesaba **kazanılmış değer yöntemi** (Earned Value Management, [EVM](http
 
 PV, rapor tarihinde yapılması planlanan işin bütçe karşılığıdır. EV, aynı tarihte tamamlanan işin bütçe karşılığını; AC ise bu iş için gerçekleşen maliyeti gösterir.
 
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Akşama 200 kilometrelik yola çıktınız; iki saatte 100 kilometre gitmeniz gerekirken 80 gittiniz ve depo beklediğinizden fazla boşaldı. SPI yolda ne kadar geride kaldığınızı, CPI benzini ne kadar pahalıya yaktığınızı söyler.</p>
+</aside>
+
 ## Sapmalar ve endeksler
 
 - **Maliyet sapması** CV = EV − AC. Negatifse iş bütçeden pahalıya yapılıyor.

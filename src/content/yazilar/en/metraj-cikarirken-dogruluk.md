@@ -10,7 +10,11 @@ tags: [quantity-takeoff, technical-office, estimate, progress-payment]
 
 2 people measured the same wall: one took the height as 2.80 m, the other as 2.79 m. On a 6.00 m wall that 1 cm makes the gross area 16.74 instead of 16.80 m². Before deducting the door opening, compare the drawing revision and the lengths taken. The net difference only means something if both measurements follow the same rule.
 
-A quantity error can affect the tender, the purchase order and the next payment application. That is why the checks below are made while the quantities are being taken off. When a tailor holds the tape wrong once, it is not only the sleeve that comes out short; the wrong cloth was bought and the wrong price paid.
+A quantity error can affect the tender, the purchase order and the next payment application. That is why the checks below are made while the quantities are being taken off.
+
+<aside class="anlati" aria-label="Short example">
+<p>If the tailor holds the tape two centimetres short, it is not just the sleeve that comes out short: too little cloth is bought and the payment is off as well.</p>
+</aside>
 
 ## 1. Item list first
 
@@ -18,11 +22,15 @@ Before the take-off starts, the work items and their descriptions must be clear.
 
 ## 2. Write the rule down
 
-Rules such as opening deductions, lap lengths, waste, and beam–slab intersections must be applied the same way on every project. If the rule is not written down, 2 engineers will get different results from the same drawing. Collect the rules on one page and attach it to the take-off sheet. Even a card game starts with “which rules are we playing?” Settle that halfway through and nobody finishes the game.
+Rules such as opening deductions, lap lengths, waste, and beam–slab intersections must be applied the same way on every project. If the rule is not written down, 2 engineers will get different results from the same drawing. Collect the rules on one page and attach it to the take-off sheet.
 
 ## 3. Take-off sheet layout
 
-In a good take-off sheet every row should be traceable: **drawing no., grid/floor, description, count × dimensions, quantity**. A table that only says "total 1,240 m³" cannot be checked. Subtotals by floor and block can be carried directly into both the work programme and the progress payment. Would you pay a restaurant bill that showed only the total? You look for how many soups and how many mains first.
+In a good take-off sheet every row should be traceable: **drawing no., grid/floor, description, count × dimensions, quantity**. A table that only says "total 1,240 m³" cannot be checked. Subtotals by floor and block can be carried directly into both the work programme and the progress payment.
+
+<aside class="anlati" aria-label="Short example">
+<p>Would you pay a restaurant bill that showed only the total? First you check how many soups and how many kebabs are listed.</p>
+</aside>
 
 ### A wall with a door opening
 
@@ -47,8 +55,6 @@ An independent check should be made for each main item:
 - Is the reinforcement tonnage / concrete volume (kg/m³) consistent with similar projects?
 - Do wall areas agree with plaster and paint areas?
 
-It is common sense at the supermarket: if you bought 12 loaves for dinner for 3, you need no calculator to see that something went wrong.
-
 Ratios are an approximate check; they show large gaps such as a wrong unit or a forgotten floor. You can see them in the [structural frame cost tool](/en/tools/structural-frame-cost).
 
 Before any take-off exists, the [building unit cost tool](/en/tools/building-unit-cost), which uses the official cost per m², is a quick check on the total.
@@ -59,7 +65,7 @@ When the design is revised, which part of the take-off is affected should be rec
 
 ## 6. A second pair of eyes
 
-For critical items, the person who takes off the quantities and the person who checks them should be different. Checking is not recalculating the result; it is **sampling** a few rows against the drawing and looking at the ratios. You never spot the typo in your own message; the person who receives it sees it in the first second.
+For critical items, the person who takes off the quantities and the person who checks them should be different. Checking is not recalculating the result; it is **sampling** a few rows against the drawing and looking at the ratios.
 
 ## Take-off checklist
 

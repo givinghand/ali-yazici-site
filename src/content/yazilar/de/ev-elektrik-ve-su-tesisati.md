@@ -11,6 +11,10 @@ Leitungen sind die Adern eines Hauses: Man sieht sie nicht, aber alle merken, we
 
 Dieser Text ersetzt keinen Installateur. Er hilft, ihm die richtigen Fragen zu stellen; Berechnung und Planung gehören Elektro- und Maschinenbauingenieuren. Die Werte folgen der Praxis in der Türkei, prüfen Sie Ihre Landesnorm.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Stellen Sie sich vor, die Steckdose für den Wasserkocher sitzt nach der Montage hinter dem neuen Küchenschrank. Sie funktioniert, ist aber unbrauchbar, und zum Versetzen muss die neue Wand auf.</p>
+</aside>
+
 ## Steckdosenplan
 
 Zuerst die Möbel zeichnen, dann die Steckdosen setzen. Eine Steckdose hinter dem Schrank ist wie ein Kalender hinter dem Kühlschrank: Es gibt sie, aber niemand kann sie nutzen.

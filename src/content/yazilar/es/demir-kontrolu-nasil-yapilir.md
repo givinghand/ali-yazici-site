@@ -11,6 +11,10 @@ Con el hormigón puesto, el acero solo se ve con escáner o picando. Esta revisi
 
 El orden siguiente lo puede seguir cualquiera que tenga el plano y un metro.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Con la pared enlucida ya no se ve la tubería de dentro. El acero del pilar desaparece igual al hormigonar; el estribo que falta hay que detectarlo antes.</p>
+</aside>
+
 ## Cuando llega el acero
 
 - Compare el tipo de acero de la etiqueta con el plano. En Turquía los más comunes son B420C y B500C; no mezcle 2 tipos en un montón.

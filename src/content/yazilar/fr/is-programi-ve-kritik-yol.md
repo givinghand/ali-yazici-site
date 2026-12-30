@@ -12,13 +12,17 @@ Dans notre exemple, le gros œuvre d’un étage est découpé en 6 tâches et p
 
 Le planning montre quelles tâches peuvent glisser sans retarder la fin, à condition que [la logique et les calendriers soient à jour](https://www.gao.gov/assets/d1689G.pdf).
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Avant de partir, il faut la clé de la voiture ; charger la deuxième valise plus vite ne sert à rien sans elle. Tous les retards d’un planning ne pèsent pas pareil sur la fin.</p>
+</aside>
+
 ## 1. Découpage du projet (WBS)
 
 On découpe d’abord le travail en parties gérables : bloc → étage → corps de travaux. Le découpage ne doit être ni trop gros ni trop fin. En règle générale, une tâche a la taille de ce qu’une équipe termine **en quelques jours à quelques semaines**. Aligner ce découpage sur les codes de coût facilite plus tard le suivi conjoint de l’avancement et des coûts.
 
 ## 2. Liens entre tâches
 
-On définit pour chaque tâche son prédécesseur et son successeur. La plupart des liens sont « fin-début » (pas de béton avant la fin du coffrage), mais un planning réaliste demande aussi des liens « début-début » et des décalages : pendant que la structure monte à un étage, les murs peuvent commencer en dessous. Une tâche sans prédécesseur ni successeur (sauf le début et la fin) est un signal d’alerte. Les chaussettes d’abord, les chaussures ensuite. La cravate, elle, se met avant ou après ; le planificateur est celui qui note cette différence.
+On définit pour chaque tâche son prédécesseur et son successeur. La plupart des liens sont « fin-début » (pas de béton avant la fin du coffrage), mais un planning réaliste demande aussi des liens « début-début » et des décalages : pendant que la structure monte à un étage, les murs peuvent commencer en dessous. Une tâche sans prédécesseur ni successeur (sauf le début et la fin) est un signal d’alerte.
 
 ## 3. Estimer les durées
 
@@ -49,9 +53,13 @@ Le chemin critique est **A–B–C–E–F** et l’étage prend 15 jours. Si le
 
 Inscrivez les tâches de A–B–C–E–F avec les effectifs dans le **[modèle de planning à 3 semaines](/sablonlar/three-week-look-ahead.xlsx)**, notez heure par heure ce qui s’est passé dans le [rapport journalier](/fr/posts/daily-site-report-guide) et lisez-en la valeur en fin de mois avec la [valeur acquise](/fr/posts/earned-value-analysis-evm).
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Coupez la salade cinq minutes plus tard, personne ne le remarque ; mettez le riz cinq minutes plus tard, le dîner a cinq minutes de retard. Le riz est sur le chemin critique, la salade a de la marge.</p>
+</aside>
+
 ## 5. Lissage des ressources
 
-Un planning juste par ses liens ne peut pas être exécuté s’il demande 3 équipes de coffrage la même semaine. Charger au planning les ressources limitées, équipes et grues, révèle la durée réaliste. Dans les immeubles de grande hauteur, la grue à tour est souvent la vraie contrainte. On ne fait pas bouillir 6 casseroles à la fois sur 4 feux, quoi qu’en dise le livre de recettes.
+Un planning juste par ses liens ne peut pas être exécuté s’il demande 3 équipes de coffrage la même semaine. Charger au planning les ressources limitées, équipes et grues, révèle la durée réaliste. Dans les immeubles de grande hauteur, la grue à tour est souvent la vraie contrainte.
 
 2 exemples avec les mêmes 6 tâches. Dans le premier, l’équipe des réseaux est à un autre étage jusqu’au jour 5 ; dans le second, l’équipe de coffrage arrive 2 jours plus tard :
 

@@ -10,6 +10,10 @@ tags: [AS/RS, stockage sur plateaux, entrepôt, pièces détachées, rayonnage]
 
 Un profilé de 2 m, un petit moteur à côté, puis une boîte de vis ouverte. Rien de tout cela ne va bien sur une palette ni dans un bac. Le stockage sur plateaux règle le problème en standardisant la surface sous la charge, et non la charge. Le boulanger fait pareil : petits pains, croissants et biscuits ont chacun leur forme, mais ils entrent au four sur la même plaque.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Dans le tiroir à couverts, chaque chose a sa case, mais la longue louche n’y entre pas. Dans un stockeur à plateaux aussi, les pièces trop grandes demandent une place à part.</p>
+</aside>
+
 ## Comment ça marche ?
 
 <div data-gorsel="asrs-tepsi-sistem"></div>
@@ -27,8 +31,6 @@ Le logiciel peut enregistrer le plateau où se trouve la pièce, mais aussi sa p
 - **Largeur d’allée :** profondeur du plateau plus le jeu de la machine.
 - **Charge admissible :** plateau, produits et répartition inégale compris. Une charge mal centrée fatigue la machine.
 
-Régler tous les niveaux sur la pièce la plus haute, c’est faire une armoire où chaque case a la hauteur d’un manteau. Les pulls prennent alors autant de place que les manteaux.
-
 ## Nos hypothèses
 
 La dimension du plateau varie beaucoup selon le fabricant et le produit. En avant-projet, je prends la même famille de rayonnage que pour le mini-load et je la change quand les cotes du projet arrivent :
@@ -41,7 +43,7 @@ La travée retenue vaut pour un petit plateau ou 2 boîtes côte à côte. Pour 
 
 <div data-gorsel="asrs-ornek-tepsi"></div>
 
-Comparez la **surface utile de plateau** plutôt que le nombre d’emplacements. Un grand plateau à moitié vide stocke moins qu’un petit bac plein. C’est comme transporter une seule chemise au fond d’une énorme valise : on compte la valise, pas la chemise.
+Comparez la **surface utile de plateau** plutôt que le nombre d’emplacements. Un grand plateau à moitié vide stocke moins qu’un petit bac plein.
 
 ## Face aux autres types
 

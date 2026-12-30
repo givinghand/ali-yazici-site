@@ -8,11 +8,15 @@ updated: 2026-12-26
 tags: [AS/RS, FEM, EN 15512, EN 528, normes, rayonnage, transstockeur, entrepôt automatisé]
 ---
 
-Un cahier des charges AS/RS doit dire quelles normes valent pour le rayonnage, la machine et la réception. Un numéro de norme à côté de l’offre ne suffit pas : pour chaque point, écrivez l’édition, la grandeur à mesurer, la limite de réception et qui signe le résultat. Tenez à part le relevé du rayonnage et l’essai de performance. Demander « du bon travail », c’est commander un costume sans donner ses mesures au tailleur : le costume arrive, et on n’a rien pour vérifier qu’il va.
+Un cahier des charges AS/RS doit dire quelles normes valent pour le rayonnage, la machine et la réception. Un numéro de norme à côté de l’offre ne suffit pas : pour chaque point, écrivez l’édition, la grandeur à mesurer, la limite de réception et qui signe le résultat. Tenez à part le relevé du rayonnage et l’essai de performance.
 
 Cet article porte sur les documents que l’on trouve dans les cahiers des charges d’**AS/RS**. Vous trouverez d’abord la différence entre FEM, EN et VDI, puis un tableau qui classe les documents par tâche, avec la portée et la source de chacun.
 
 > Remarque : la liste a été comparée aux pages des éditeurs officiels en décembre 2026. Les normes sont révisées ; confirmez l’édition en vigueur auprès de l’éditeur avant de l’écrire au contrat.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Une cuisine de restaurant peut sortir dix assiettes par minute ; si le serveur n’en porte que deux, le client n’en voit pas dix. De même, le cycle du catalogue et le flux réel de palettes peuvent différer.</p>
+</aside>
 
 ## FEM, EN et VDI : les bases
 
@@ -55,7 +59,7 @@ En langage courant, l’EN est le code de la route et la FEM le manuel que de bo
 
 ### EN 15620 — Tolérances, déformations et jeux
 
-**Ce qu’elle fait :** elle fixe le faux aplomb admis au montage, la flèche sous charge et le jeu à garder entre palette et rayonnage. Simple et double profondeur desservies par transstockeur en font partie. Édition en vigueur **EN 15620:2021**. Pensez à une porte et à son cadre : les deux peuvent être parfaits, mais si l’on a oublié le jeu, la porte ne ferme pas.
+**Ce qu’elle fait :** elle fixe le faux aplomb admis au montage, la flèche sous charge et le jeu à garder entre palette et rayonnage. Simple et double profondeur desservies par transstockeur en font partie. Édition en vigueur **EN 15620:2021**.
 
 **À retenir :** la norme ne traite pas les tolérances de la machine ni du sol ; écrivez à part la base de mesure et le document pour le sol et les tassements.
 
@@ -138,7 +142,7 @@ Un AS/RS est une **machine** et doit porter le marquage CE. La [directive Machin
 - **Fiches FM (surtout DS 8-9) :** règles de l’assureur FM pour les sprinklers dans le rayonnage ; [accès gratuit](https://www.fm.com/resources/fm-data-sheets)
 - **NFPA 13 :** la norme américaine ; [page de la NFPA 13](https://www.nfpa.org/codes-and-standards/nfpa-13-standard-development/13)
 
-C’est souvent l’**assureur** qui décide de la règle ; ce choix change directement l’implantation et le coût des sprinklers, donc réglez-le dès l’appel d’offres. L’effet sur le coût est dans la [comparaison des allées](/fr/posts/what-drives-asrs-warehouse-cost). Laisser cette décision pour la fin, c’est appeler le plombier une fois les murs peints.
+C’est souvent l’**assureur** qui décide de la règle ; ce choix change directement l’implantation et le coût des sprinklers, donc réglez-le dès l’appel d’offres. L’effet sur le coût est dans la [comparaison des allées](/fr/posts/what-drives-asrs-warehouse-cost).
 
 ## 5 conseils de rédaction
 

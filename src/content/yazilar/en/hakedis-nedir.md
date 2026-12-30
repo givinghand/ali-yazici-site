@@ -12,6 +12,10 @@ If 80 m³ of concrete had been measured by the end of last month and 110 m³ by 
 
 The Turkish word is **hakediş**. Depending on the stage, hakediş can refer to an application for payment, a valuation or the amount certified. We follow the logic of this concrete item first, then a 3-month table for a blockwork item.
 
+<aside class="anlati" aria-label="Short example">
+<p>Paying for three crates of tomatoes, you count them with the seller; if one is already paid for, you take it off the bill.</p>
+</aside>
+
 ## Why progress payments exist
 
 A building takes months, sometimes years. If the contractor were paid only at the end, they would have to finance labour, materials and plant for the whole period. So the work is **measured in parts and paid in parts**, usually monthly: the work done to date is measured and paid for. That payment document is the hakediş. You pay the barber after each haircut, not once the whole year is over. A progress payment works the same way, except both sides count the hairs first.
@@ -56,7 +60,7 @@ March in 3 lines:
 
 If it had turned out in March that 50 m² too much was measured in February, the cumulative quantity would be corrected and the difference taken off this month’s amount.
 
-This is the **gross** amount. Deductions are made to reach the **net** amount paid. It is just like a payslip: the figure at the top makes you happy, the one at the bottom is what you live on.
+This is the **gross** amount. Deductions are made to reach the **net** amount paid.
 
 ## Deductions: gross to net
 

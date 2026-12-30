@@ -12,6 +12,10 @@ Un contrôle de gabarit de palette a été validé en usine. Puis le convoyeur d
 
 Pas tout, mais pas rien non plus. Avancez ligne par ligne : qu’a-t-on essayé en usine, et qu’est-ce qui a changé sur site ? Les équipements, versions et dimensions ci-dessous sont un exemple. Vous avez essayé la voiture chez le concessionnaire, puis changé les pneus. Inutile de retester le moteur, mais un coup de frein s’impose.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>La machine à café qui marchait en magasin peut ne pas convenir à votre prise. Un équipement réceptionné en usine travaille aussi pour la première fois avec le logiciel, les capteurs et les convoyeurs du site.</p>
+</aside>
+
 ## Ce que mesurent FAT et SAT
 
 | | Réception en usine (FAT) | Réception sur site (SAT) |
@@ -22,7 +26,7 @@ Pas tout, mais pas rien non plus. Avancez ligne par ligne : qu’a-t-on essayé
 | Logiciel | La version du jour | La version installée sur site |
 | Résultat | Autorisation d’expédier | Preuve pour le dossier de réception |
 
-Un procès-verbal FAT raccourcit le SAT ; il ne le remplace pas. Pour cela, il doit dire ce qui a été essayé et dans quelles conditions. Un formulaire qui porte seulement « conforme » ne sert à rien sur site. Une feuille où il est juste écrit « conforme » ressemble à un bilan médical qui dirait seulement « bien ». Bien, mais quoi ?
+Un procès-verbal FAT raccourcit le SAT ; il ne le remplace pas. Pour cela, il doit dire ce qui a été essayé et dans quelles conditions. Un formulaire qui porte seulement « conforme » ne sert à rien sur site.
 
 ## 4 questions de changement
 
@@ -77,7 +81,7 @@ Ce dossier fait partie des preuves demandées pour la réception provisoire. Pou
 Non. Cherchez dans la note de version les fonctions modifiées et refaites les essais qui les utilisent. S’il n’y a pas de note, demandez-la au fabricant ; on ne peut pas réduire le périmètre d’une version dont on ignore les changements.
 
 **Un SAT suffit-il sans FAT ?**
-Cela peut suffire, mais c’est plus long et les défauts se corrigent sur site. Une pièce remplacée en un jour à l’usine peut devenir une attente de livraison. Prévoyez ce temps dans le plan SAT. C’est le costume de mariage essayé pour la première fois le jour du mariage : s’il serre, le tailleur est fermé.
+Cela peut suffire, mais c’est plus long et les défauts se corrigent sur site. Une pièce remplacée en un jour à l’usine peut devenir une attente de livraison. Prévoyez ce temps dans le plan SAT.
 
 **Qui clôt un point refusé sur site ?**
 L’entreprise qui a réparé le déclare « corrigé » ; la personne habilitée qui a assisté au nouvel essai le signe. Gardez les 2 étapes séparées dans la liste.

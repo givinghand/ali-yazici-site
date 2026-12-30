@@ -11,6 +11,10 @@ Services are the veins of a house; nobody sees them, and everybody notices when 
 
 This article does not replace the electrician or plumber. It helps you ask them the right questions; calculation and design belong to electrical and mechanical engineers. The figures reflect common practice in Türkiye, so check your national standard.
 
+<aside class="anlati" aria-label="Short example">
+<p>Imagine the kettle socket ends up behind your new kitchen cabinet. It works but cannot be used, and moving it means breaking the new wall.</p>
+</aside>
+
 ## Socket plan
 
 Draw the furniture first, then place the sockets. A socket behind the wardrobe is like a calendar behind the fridge: it exists, but nobody can use it.

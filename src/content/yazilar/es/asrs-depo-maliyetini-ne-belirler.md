@@ -12,9 +12,13 @@ Con un objetivo de 55.000 palés y la misma huella, el presupuesto del ejemplo s
 
 Un sistema automático de almacenamiento y recuperación (**AS/RS**) aprovecha la altura: unas estanterías más altas pueden dar más ubicaciones en la misma huella. Empezamos por las partidas del presupuesto y luego desglosamos la comparación. La estructura es la de la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey).
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>En el supermercado hay cinco personas en cada una de dos cajas. En una todos llevan solo pan; en la otra los carros van llenos. La fila es igual, la espera no.</p>
+</aside>
+
 ## 1. Capacidad y geometría
 
-El número de palés, su tamaño y peso, la altura del edificio y el número de pasillos determinan el resto. Con la altura sube la capacidad por metro cuadrado, pero la estructura pesa más y el transelevador cuesta más. Al elegir la altura, compare el suelo que ahorra con el acero y las máquinas que añade. Es como levantar una planta más en una casa: el suelo no cuesta más, pero cada piso nuevo carga sobre los pilares de abajo.
+El número de palés, su tamaño y peso, la altura del edificio y el número de pasillos determinan el resto. Con la altura sube la capacidad por metro cuadrado, pero la estructura pesa más y el transelevador cuesta más. Al elegir la altura, compare el suelo que ahorra con el acero y las máquinas que añade.
 
 ## 2. Estantería y acero
 
@@ -30,15 +34,15 @@ Gestión del almacén (WMS), control de flujo (WCS/MFC), PLC y puesta en marcha 
 
 ## 5. Obra civil
 
-Estudio del terreno, cimentación y losa, planeidad del suelo, protección contra incendios (sobre todo rociadores), fachada y cubierta, instalación eléctrica. En un AS/RS la tolerancia de planeidad es mucho más estricta que en una nave corriente y afecta al coste del hormigón. Las plataformas y equipos de acceso del montaje van también en una línea aparte. En casa se pone una servilleta doblada bajo la pata coja de la mesa. Con una estantería de 30 m no hay ese truco: unos milímetros en el suelo son centímetros arriba.
+Estudio del terreno, cimentación y losa, planeidad del suelo, protección contra incendios (sobre todo rociadores), fachada y cubierta, instalación eléctrica. En un AS/RS la tolerancia de planeidad es mucho más estricta que en una nave corriente y afecta al coste del hormigón. Las plataformas y equipos de acceso del montaje van también en una línea aparte.
 
 ## 6. Índices y moneda
 
-Entre la oferta, el contrato y la entrega cambian los tipos de cambio y los índices de precios. En Turquía se siguen TÜFE y Yİ-ÜFE para las partidas locales y el euro para los equipos importados; el plazo de validez y la cláusula de ajuste deben escribirse según ese riesgo. Por eso la herramienta lee de datos actuales el cambio del banco central turco y los índices. Pedir precio hoy y firmar dentro de 6 meses es querer los tomates al precio del invierno pasado.
+Entre la oferta, el contrato y la entrega cambian los tipos de cambio y los índices de precios. En Turquía se siguen TÜFE y Yİ-ÜFE para las partidas locales y el euro para los equipos importados; el plazo de validez y la cláusula de ajuste deben escribirse según ese riesgo. Por eso la herramienta lee de datos actuales el cambio del banco central turco y los índices.
 
 ## 7. Beneficio, riesgo e IVA
 
-Gastos generales, beneficio, imprevistos e IVA se suman al final. Si el alcance no está claro (si se incluye el edificio o quién pone la protección contra incendios), crece la reserva de riesgo. Antes de pedir ofertas, liste en una tabla lo que se incluye y lo que no. Una oferta sin alcance escrito es como una cena en la que nadie ha dicho quién paga. Todos contentos hasta que llega la cuenta.
+Gastos generales, beneficio, imprevistos e IVA se suman al final. Si el alcance no está claro (si se incluye el edificio o quién pone la protección contra incendios), crece la reserva de riesgo. Antes de pedir ofertas, liste en una tabla lo que se incluye y lo que no.
 
 ## 6 u 8 pasillos
 

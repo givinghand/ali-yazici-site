@@ -12,13 +12,17 @@ En nuestro ejemplo, la estructura de una planta se divide en 6 actividades y dur
 
 El programa muestra qué actividades se pueden retrasar sin mover el final, siempre que [la lógica y los calendarios estén al día](https://www.gao.gov/assets/d1689G.pdf).
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Antes de salir hay que encontrar la llave del coche; cargar más rápido la segunda maleta no le hará llegar antes sin ella. No todos los retrasos del programa mueven igual la fecha final.</p>
+</aside>
+
 ## 1. Estructura de desglose (EDT)
 
 Primero se divide el trabajo en partes manejables: bloque → planta → grupo de trabajo. El desglose no debe ser ni muy grueso ni muy fino. Por regla general, una actividad tiene el tamaño que una cuadrilla termina **en unos días o unas semanas**. Si el mismo desglose coincide con los códigos de coste, luego es más fácil unir avance y costes.
 
 ## 2. Dependencias
 
-Se define qué va antes y qué va después de cada actividad. La mayoría son relaciones «fin-inicio» (no se hormigona antes de terminar el encofrado), pero un programa realista necesita también «inicio-inicio» y desfases: mientras la estructura sube una planta, en la de abajo pueden empezar los muros. Una actividad sin predecesora ni sucesora (salvo el principio y el final) es una señal de aviso. Primero los calcetines, luego los zapatos. La corbata puede ir antes o después; el planificador es quien anota esa diferencia.
+Se define qué va antes y qué va después de cada actividad. La mayoría son relaciones «fin-inicio» (no se hormigona antes de terminar el encofrado), pero un programa realista necesita también «inicio-inicio» y desfases: mientras la estructura sube una planta, en la de abajo pueden empezar los muros. Una actividad sin predecesora ni sucesora (salvo el principio y el final) es una señal de aviso.
 
 ## 3. Estimar la duración
 
@@ -49,9 +53,13 @@ El camino crítico es **A–B–C–E–F** y la planta dura 15 días. Si los pa
 
 Pase las actividades de A–B–C–E–F con su personal a la **[plantilla del programa a 3 semanas](/sablonlar/three-week-look-ahead.xlsx)**, anote lo ocurrido por horas en el [parte diario](/es/posts/daily-site-report-guide) y lea su valor a fin de mes con el [valor ganado](/es/posts/earned-value-analysis-evm).
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si corta la ensalada cinco minutos tarde, nadie lo nota; si pone el arroz cinco minutos tarde, la cena se retrasa cinco. El arroz está en la ruta crítica; la ensalada tiene holgura.</p>
+</aside>
+
 ## 5. Nivelación de recursos
 
-Un programa correcto en sus dependencias no se puede ejecutar si pide 3 cuadrillas de encofrado la misma semana. Al cargar recursos limitados, como cuadrillas y grúas, aparece la duración realista. En edificios altos, la grúa torre suele ser la verdadera limitación. En 4 fuegos no hierven 6 ollas a la vez, diga lo que diga la receta.
+Un programa correcto en sus dependencias no se puede ejecutar si pide 3 cuadrillas de encofrado la misma semana. Al cargar recursos limitados, como cuadrillas y grúas, aparece la duración realista. En edificios altos, la grúa torre suele ser la verdadera limitación.
 
 2 ejemplos con las mismas 6 actividades. En el primero la cuadrilla de instalaciones está en otra planta hasta el día 5; en el segundo la de encofrado llega 2 días tarde:
 

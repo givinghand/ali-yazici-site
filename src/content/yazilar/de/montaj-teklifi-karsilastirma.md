@@ -10,7 +10,11 @@ tags: [Angebot, Montage, Nachunternehmer, Stahlbau, Angebotsvergleich, Einheitsp
 
 2 Angebote für dieselbe Tonnage liegen 12 % auseinander. Das erste enthält den Kran, das zweite berechnet sogar den Bediener extra.
 
-Der Tonnenpreis ist eine kurze Zahl, deshalb wird er zuerst gelesen. Der Abstand kommt aber oft nicht vom Trupp, sondern von dem, was der Preis enthält. Beide Angebote und alle Beträge unten sind Beispiele. Sie kennen den Billigflug: Ticket 30 €, Koffer 40 €, Sitzplatz 15 €. Am Ende ist die Airline günstiger, die teuer aussah.
+Der Tonnenpreis ist eine kurze Zahl, deshalb wird er zuerst gelesen. Der Abstand kommt aber oft nicht vom Trupp, sondern von dem, was der Preis enthält. Beide Angebote und alle Beträge unten sind Beispiele.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Zwei Umzugsfirmen scheinen dieselben Kartons zu tragen; die eine hat Treppe und Verpackung im Preis, die andere verlangt an der Tür Aufschlag.</p>
+</aside>
 
 ## 2 Angebote auf den ersten Blick
 
@@ -24,7 +28,7 @@ A wirkt 24.000 €, also 12 %, teurer als B. Solange die Leistungslisten nicht 
 
 ## Den Umfang angleichen
 
-Suchen Sie jeden Posten in beiden Angeboten und kennzeichnen Sie ihn mit „enthalten“, „nicht enthalten“ oder „nicht genannt“. Was nicht genannt ist, behandeln Sie als nicht enthalten und fragen beim Bieter nach. Am meisten freut sich über „steht nicht drin“, wer später die Nachtragsrechnung schreibt.
+Suchen Sie jeden Posten in beiden Angeboten und kennzeichnen Sie ihn mit „enthalten“, „nicht enthalten“ oder „nicht genannt“. Was nicht genannt ist, behandeln Sie als nicht enthalten und fragen beim Bieter nach.
 
 | Posten | A | B | Zuschlag A | Zuschlag B |
 |---|---|---|---:|---:|

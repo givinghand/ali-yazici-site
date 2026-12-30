@@ -29,6 +29,10 @@ WMS stok ve sipariş bilgisini yönetir. WCS görevleri ekipman akışına dön�
 
 Bu ayrım her projede aynı değildir. Bazı tesislerde makine üreticisinin yazılımı WCS’in bir bölümünü üstlenir, bazılarında WMS doğrudan makineye görev yazar. Kendi projenizin mesaj listesini açmadan bu şemaya göre sorumlu aramayın.
 
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Lokantada kasadaki sistem siparişi alır, mutfaktaki şef kimin neyi ne zaman hazırlayacağını dağıtır, aşçının eli ocağı açar. Depoda bu 3 rol sırasıyla WMS, WCS ve PLC’dir.</p>
+</aside>
+
 ## Tek paletin zaman çizelgesi
 
 P-000418 numaralı palet için kayıtlar yan yana konuyor:

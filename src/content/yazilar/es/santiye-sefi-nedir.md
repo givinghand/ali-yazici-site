@@ -12,6 +12,10 @@ El día del hormigonado el **jefe de obra** (en turco, *şantiye şefi*) comprue
 
 Describo el trabajo diario con un día de hormigonado; el plan por horas está más abajo, en «Una jornada de ejemplo».
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>En una boda uno cocina, otro coloca sillas y otro recibe; aun así alguien vigila los tiempos de todos. El jefe de obra sigue a la vez el orden, la responsabilidad y el registro de las cuadrillas.</p>
+</aside>
+
 ## El jefe de obra en breve
 
 El jefe de obra es el responsable técnico de construir el proyecto **según sus planos, su contrato y su programa**. Suele ser ingeniero civil o arquitecto. En proyectos grandes dependen de él jefes de bloque o de especialidad, ingenieros y encargados; en los pequeños hace casi todo él solo.

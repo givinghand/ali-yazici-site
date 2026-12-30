@@ -9,6 +9,10 @@ tags: [dallage, sol-industriel, entrepôt, joints, durcisseur]
 
 La machine qui travaille le plus dans un entrepôt n’est pas le chariot, c’est le sol. Il porte des centaines de passages par jour, et quand il lâche, tout s’arrête dessus. Pourtant, on en parle souvent en dernier dans le budget.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Si un pied de chaise tombe entre deux dalles du trottoir, vous branlez dès que vous vous asseyez. On vérifie donc à l’avance qu’un montant de rack ne tombe pas sur un joint.</p>
+</aside>
+
 ## Les couches
 
 ![Couches d’un dallage industriel et joint scié](/sozluk/fr/saha-betonu.svg)

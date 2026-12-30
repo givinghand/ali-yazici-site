@@ -12,6 +12,10 @@ La revisión de precios se puede calcular de 2 maneras: con el índice general o
 
 Si se toma un índice de otro mes o de otra serie, la fórmula está bien y el resultado sigue mal. La [calculadora de revisión](/es/tools/price-escalation) carga los índices de los meses que elija; compare los códigos con su pliego. La idea es sencilla: si el pan costaba 10 cuando ganó la obra y 15 cuando la ejecutó, la fórmula dice quién paga los 5 de diferencia.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Para comparar el precio del mes pasado con el de hoy mira el mismo producto, la misma cantidad y la fecha correcta. La revisión de precios tampoco usa una inflación cualquiera.</p>
+</aside>
+
 ## La fórmula
 
 **F = An × B × (Pn − 1)**
@@ -19,8 +23,6 @@ Si se toma un índice de otro mes o de otra serie, la fórmula está bien y el r
 - **An:** el importe revisable. El valor, a precios de contrato, del trabajo que toca ese mes según el programa aprobado.
 - **B:** un coeficiente fijo, **0,90**. La revisión se calcula sobre el 90 % del pago; el 10 % restante se considera beneficio del contratista y no se revisa.
 - **Pn:** el coeficiente de revisión. Muestra, como valor ponderado, cuánto se han encarecido los conceptos desde el mes de la licitación hasta el de ejecución.
-
-Lea Pn como la subida de su cesta de la compra. Si Pn es 1,20, la misma cesta cuesta un 20 % más que el día de la licitación.
 
 ## ¿Cómo se forma Pn?
 

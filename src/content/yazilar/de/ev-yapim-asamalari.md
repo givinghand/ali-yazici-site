@@ -11,6 +11,10 @@ Wer ein Haus bauen will, fragt meist zuerst: „Was kostet das?“ Das Budget ki
 
 Unten stehen die Reihenfolge vom Grundstück bis zum Schlüssel, die nötigen Unterlagen je Schritt und eine ungefähre Dauer. Die Werte gelten für ein Stahlbetonhaus mit 2 Geschossen und 200–250 m² in der Türkei; sie ändern sich mit Gemeinde, Jahreszeit und Mannschaft.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Bevor Sie einen Hochzeitssaal buchen, wollen Sie die Gästezahl kennen; solange sie offen ist, beschreiben zwei Angebote vielleicht nicht dieselbe Leistung.</p>
+</aside>
+
 ## 12 Schritte im Überblick
 
 | Schritt | Was wird gemacht? | Ungefähre Dauer |
@@ -60,7 +64,9 @@ Hier geht das meiste Geld verloren. Die Regel ist einfach: nass vor trocken, und
 6. Fliesen werden verlegt, Decken und Wände bekommen den ersten Anstrich.
 7. Küche, Türen und Parkett kommen; der letzte Anstrich bleibt für den Schluss.
 
-Parkett vor der Küche zu verlegen heißt, vor dem Fest den sauberen Teppich auszurollen und dann die Gäste mit schlammigen Schuhen hereinzubitten.
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Parkett zu verlegen, während die Küche noch montiert wird, ist wie mit Matschschuhen über den sauberen Teppich zu laufen.</p>
+</aside>
 
 ## Akte zur Freigabe
 

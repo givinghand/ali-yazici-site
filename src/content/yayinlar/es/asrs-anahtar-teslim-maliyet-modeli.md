@@ -30,6 +30,10 @@ Al principio de una decisión de inversión, el cliente y el contratista suelen 
 
 El modelo es el método de la primera versión de la [herramienta de presupuesto para almacenes automáticos](/es/tools/asrs-turnkey) publicada en la web del autor. Este trabajo recoge sus razones, supuestos y límites. Desde entonces la herramienta ha pasado de 17 partidas a más de 100; la diferencia entre las 2 versiones para el mismo caso está en [Comparación con v11](#comparación-con-v11).
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Va a renovar la cocina y el carpintero, el instalador de la encimera y el fontanero aún no han dado precio. Aun así, anota cada trabajo en su propia línea y arma un primer total con las medidas conocidas y los precios actuales.</p>
+</aside>
+
 ## Alcance y definiciones
 
 **Alcance del coste.** El resultado es un coste de inversión para un alcance definido. El modelo cubre la fabricación y el montaje de la estructura de acero de la estantería, transelevadores y transportadores, carril de suelo e infraestructura eléctrica, anclaje y mortero de nivelación, detección y extinción de incendios, software, ingeniería, dirección del proyecto, transporte y puesta en marcha. Quedan fuera el suelo, la mejora del terreno, la losa de cimentación y las oficinas; en el caso de ejemplo también están desactivadas la cubierta, la fachada y la ingeniería.

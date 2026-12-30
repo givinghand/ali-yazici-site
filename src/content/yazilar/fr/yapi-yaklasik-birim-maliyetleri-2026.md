@@ -14,6 +14,10 @@ Les **coûts unitaires approximatifs des bâtiments** (yapı yaklaşık birim ma
 
 Pour ne pas calculer à la main, le [calculateur de coût au m²](/fr/tools/building-unit-cost) donne le total, la TVA et l’équivalent en euros dès que vous choisissez la classe, le groupe et la surface.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Une chambre d’hôtel et une chambre d’étudiant peuvent avoir la même surface ; cuisine, communs et équipements diffèrent. Avec les coûts unitaires officiels, multiplier la surface ne suffit pas.</p>
+</aside>
+
 ## Qu’est-ce que ce coût ?
 
 C’est le **coût approximatif au mètre carré** fixé par le ministère pour chaque groupe, après avoir réparti les bâtiments en 5 classes selon leur complexité et leur usage. Les chiffres :
@@ -22,7 +26,7 @@ C’est le **coût approximatif au mètre carré** fixé par le ministère pour 
 - sont **hors TVA**,
 - ne comprennent ni terrain, ni études, ni permis, ni taxes.
 
-Ce n’est ni un prix de marché ni un devis ; il sert aux calculs officiels. Pensez à une cote officielle des voitures : vous ne vendrez pas la vôtre à ce prix, mais les calculs administratifs s’en servent.
+Ce n’est ni un prix de marché ni un devis ; il sert aux calculs officiels.
 
 ## Où l’utilise-t-on ?
 
@@ -82,8 +86,6 @@ Cette page concerne **2026** ; le tableau ne change pas, pour que vous retrouvi
 - **Pour le logement, la hauteur :** jusqu’à 3 niveaux compris, III.A ; au-delà et jusqu’à 21,50 m (inclus), III.B. Les logements plus hauts et les bâtiments mixtes montent.
 - **Pour l’usage mixte, la définition du communiqué :** certains usages mixtes sont définis à part. En cas de doute, demandez au service d’urbanisme de la mairie.
 
-C’est comme un colis qui dépasse de 1 gramme et passe au tarif supérieur : un étage ou quelques centimètres changent tout le calcul.
-
 ## Exemple de calcul
 
 On prévoit un immeuble de 5 niveaux, pas plus haut que 21,50 m, avec **1 500 m²** de surface totale.
@@ -104,7 +106,7 @@ Ce chiffre sert par exemple de base aux honoraires d’étude. Le coût réel de
 
 ## Note du bureau technique
 
-Au stade de la faisabilité, c’est une bonne habitude de comparer sa propre estimation à ce barème. Si votre chiffre est nettement plus bas, vérifiez que réseaux, extérieurs et frais généraux sont compris. Voir ensuite les articles sur l’[analyse de prix unitaire](/fr/posts/how-to-do-unit-rate-analysis) et, pour l’inflation pendant le contrat, la [révision de prix](/fr/posts/price-escalation-calculation-turkish-public-works). Si votre chiffre est agréablement bas, cherchez d’abord ce que vous avez oublié ; un chariot léger veut souvent dire qu’il reste quelque chose en rayon.
+Au stade de la faisabilité, c’est une bonne habitude de comparer sa propre estimation à ce barème. Si votre chiffre est nettement plus bas, vérifiez que réseaux, extérieurs et frais généraux sont compris. Voir ensuite les articles sur l’[analyse de prix unitaire](/fr/posts/how-to-do-unit-rate-analysis) et, pour l’inflation pendant le contrat, la [révision de prix](/fr/posts/price-escalation-calculation-turkish-public-works).
 
 ## Sources
 

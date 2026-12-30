@@ -10,12 +10,16 @@ tags: [racking, warehouse, pallet-racking, AS/RS, basics]
 
 How often do operators need to reach a particular pallet, and which pallet must leave first? Suppose 3 batches of a product share one lane: can you take the one with the earliest dispatch date without moving those in front? Start there, then compare the number of pallet locations and the movements per hour.
 
+<aside class="anlati" aria-label="Short example">
+<p>Put the jacket you wear daily at the very back of the wardrobe and it still holds a lot, but slows you every morning. Burying fast-moving goods behind other pallets gains capacity and loses access.</p>
+</aside>
+
 ## 3 basic ideas first
 
 - **Accessibility:** can you reach every pallet without moving another one?
 - **Density:** how many pallets fit in the same area?
 
-In most racking types, access to individual pallets gets harder as density goes up. It is like double-parking in a tight car park: plenty of cars fit, but when the one at the back wants to leave, everybody is looking for their keys.
+In most racking types, access to individual pallets gets harder as density goes up.
 
 The third idea is stock rotation:
 
@@ -25,7 +29,7 @@ The third idea is stock rotation:
 
 ## 1. Selective racking
 
-Every pallet faces an aisle, so the forklift reaches any pallet directly. Like a library shelf: whichever book you want, its spine is facing you.
+Every pallet faces an aisle, so the forklift reaches any pallet directly.
 
 - **Pros:** direct access to every pallet, low first cost, easy to install.
 - **Cons:** aisles take a lot of space; low floor efficiency.
@@ -51,7 +55,7 @@ The forklift **drives into** the racking. Pallets sit one behind another on rail
 
 ## 4. Push-back racking
 
-Pallets sit on slightly inclined rails or carts. A new pallet pushes the front one back; when the front one is taken, the one behind rolls forward. Works LIFO. Think of a spring-loaded drinks shelf in a shop: you push a bottle in, and when you take the front one the next slides forward.
+Pallets sit on slightly inclined rails or carts. A new pallet pushes the front one back; when the front one is taken, the one behind rolls forward. Works LIFO.
 
 - **Best for:** medium-density stores wanting faster access than drive-in.
 
@@ -113,7 +117,7 @@ The right way to compare racking types is to give them all the same requirement.
 | Shuttle | Not suitable | The lane logic is the same; it starts to make sense at 20 or more pallets per product. |
 | AS/RS (single-deep) | Suitable | Reaches every pallet and takes little space with narrow aisles. It pulls ahead when land is expensive or the warehouse runs more than 2 shifts. |
 
-Here the decision comes down to 2 options: **selective** and **single-deep AS/RS**. With 50 pallets per product instead of 5, drive-in and shuttle would lead. If you stay on the automation side, enter your own dimensions for a 5,000-pallet scenario in the [AS/RS cost tool](/en/tools/asrs-turnkey) and calculate the return in the [payback post](/en/posts/asrs-payback-period). So “which rack is best?” is the wrong first question. It is like buying shoes: you measure your foot, then look at the models.
+Here the decision comes down to 2 options: **selective** and **single-deep AS/RS**. With 50 pallets per product instead of 5, drive-in and shuttle would lead. If you stay on the automation side, enter your own dimensions for a 5,000-pallet scenario in the [AS/RS cost tool](/en/tools/asrs-turnkey) and calculate the return in the [payback post](/en/posts/asrs-payback-period).
 
 ## 5 questions to ask
 

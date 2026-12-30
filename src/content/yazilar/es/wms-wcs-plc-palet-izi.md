@@ -10,7 +10,11 @@ tags: [AS/RS, WMS, WCS, PLC, transelevador, almacén automático, puesta en marc
 
 El pedido está abierto en el WMS, el transportador está vacío y el transelevador está listo. ¿Qué registro falta según estos 3 datos?
 
-Juntos no demuestran si el palé salió de la estantería. Solo muestran que el pedido no se ha cerrado. Reduzca la búsqueda a un número de palé y lea sus registros en orden. El palé, las horas y la arquitectura de abajo son un ejemplo. ¿Qué hace cuando no llega un paquete? No llama a toda la empresa: pone el número de seguimiento y mira dónde lo escanearon por última vez.
+Juntos no demuestran si el palé salió de la estantería. Solo muestran que el pedido no se ha cerrado. Reduzca la búsqueda a un número de palé y lea sus registros en orden. El palé, las horas y la arquitectura de abajo son un ejemplo.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si la app dice “en preparación” cuando el repartidor llama a la puerta, la pantalla va por detrás. En el almacén, el pedido, la orden a la máquina y la señal del sensor son etapas distintas.</p>
+</aside>
 
 ## 3 sistemas, 3 tareas
 
@@ -20,9 +24,11 @@ Juntos no demuestran si el palé salió de la estantería. Solo muestran que el 
 - **WCS (control del almacén):** divide el pedido en tareas de transporte y ordena transelevador y transportador.
 - **PLC (autómata programable):** mueve el motor, lee el sensor e informa «terminado» o «fallo».
 
-En un restaurante, el WMS sería la caja que toma el pedido, el WCS el jefe de cocina que dice «primero la sopa de la mesa 4» y el PLC la mano que enciende el fuego.
-
 Este reparto no es igual en todos los proyectos. En algunas instalaciones el software del proveedor del transelevador asume parte del WCS; en otras el WMS escribe las tareas directamente al transelevador. Abra la lista de mensajes de su proyecto antes de decidir responsabilidades con este esquema.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>En un restaurante la caja toma el pedido, el jefe de cocina reparte quién hace qué y cuándo, y la mano del cocinero enciende el fuego. En el almacén son el WMS, el WCS y el PLC.</p>
+</aside>
 
 ## Un palé en una línea de tiempo
 
@@ -39,7 +45,7 @@ Los registros del palé P-000418, uno junto a otro:
 | 09:15:33 | WCS | Pasaron 30 segundos sin confirmación de entrega | Existe |
 | – | WMS | Stock actualizado a «en zona de expedición» | **Falta** |
 
-La primera fila que falta es la de 09:15:03. La del WMS también falta, pero es una consecuencia: el stock no se actualiza hasta confirmar la entrega. La búsqueda empieza en el sensor B12. Como cuando se va la luz en casa: primero se mira el cuadro eléctrico, no se cambia la bombilla de cada habitación.
+La primera fila que falta es la de 09:15:03. La del WMS también falta, pero es una consecuencia: el stock no se actualiza hasta confirmar la entrega. La búsqueda empieza en el sensor B12.
 
 ## Qué indica el primer hueco
 

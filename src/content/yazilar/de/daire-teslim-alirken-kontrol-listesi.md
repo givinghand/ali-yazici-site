@@ -11,6 +11,10 @@ Bei der Schlüsselübergabe lächeln alle, es wird fotografiert, und niemand dr�
 
 Nehmen Sie mit: Telefon und Ladegerät, kleine Wasserwaage, Maßband, Taschenlampe, 1 Murmel, farbiges Klebeband, eine Flasche Wasser und einen Stift.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Beim neuen Handy gehen Sie nicht nach einem Blick auf die glänzende Schachtel heim; Sie testen Display, Laden und Kamera und halten Mängel sofort fest.</p>
+</aside>
+
 ## Wie geht man vor?
 
 Gehen Sie am Tag hin; schiefe Wände zeigen sich im Streiflicht. Beginnen Sie am Eingang und gehen Sie mit der Wand zur Rechten durch alle Räume, dann bleibt keine Ecke aus. Neben jeden Mangel ein Klebeband, dazu 2 Fotos, erst von Weitem, dann von Nahem.

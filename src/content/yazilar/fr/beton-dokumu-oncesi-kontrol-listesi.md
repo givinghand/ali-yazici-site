@@ -12,6 +12,10 @@ Contrôlez le ferraillage et les éléments noyés tant qu’ils sont visibles, 
 
 La réparation d’un défaut trouvé après le coulage relève de l’équipe technique habilitée ; l’ordre ci-dessous sert à le trouver avant. Le béton n’attend pas et ne pardonne pas. Une fois coulé, il n’y a pas de touche « attendez, on corrige ce coin ».
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Avant d’enfourner un gâteau, vous posez œufs, farine et moule sur le plan de travail. Chercher un œuf quand le four est déjà chaud tourne à la panique.</p>
+</aside>
+
 ## Pourquoi une liste ?
 
 Le jour du coulage, la pompe est là et les toupies arrivent ; un point s’oublie vite. Une liste écrite fait le contrôle dans le même ordre, quelle que soit la personne, et appuie l’accord de bétonnage. Les pilotes connaissent le décollage par cœur et lisent quand même la liste à chaque fois. Ce n’est pas le savoir qui manque, c’est le calme.
@@ -75,8 +79,6 @@ L’enrobage est l’imperméable des aciers. Trop mince, l’acier rouille, et 
 - Pluie, forte chaleur, froid ou vent fort sont-ils attendus à l’heure du coulage ?
 - La cure humide par temps chaud, les bâches et le chauffage par temps froid sont-ils prêts ?
 - La durée de cure et la personne responsable sont-elles fixées ?
-
-Le béton frais est comme un nouveau-né : les soins des premiers jours comptent pour des années. La cure, c’est simplement ne pas le laisser avoir soif.
 
 ## 9. Éprouvettes et relevés
 

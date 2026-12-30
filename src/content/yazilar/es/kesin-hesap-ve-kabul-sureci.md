@@ -12,9 +12,13 @@ Puede que un subcontratista haya terminado la reparación. Si el equipo de inspe
 
 Terminada la obra, el equipo de obra verifica las reparaciones mientras el equipo comercial prepara la liquidación final.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si en la mudanza no apunta de qué habitación es cada caja, meses después rastrea una pieza pequeña. Sin medición y aprobación registradas, la liquidación final es la misma búsqueda.</p>
+</aside>
+
 ## 1. Recepción provisional
 
-Semanas antes de terminar conviene hacer una **inspección previa**: se lista lo que falta, está defectuoso o no tiene documentos según el proyecto y el pliego. El contratista debe preparar esta lista antes que la comisión de recepción. Antes de que lleguen los invitados se mira el salón desde la puerta. El polvo que ve usted se quita en 5 minutos; del que ven ellos se habla.
+Semanas antes de terminar conviene hacer una **inspección previa**: se lista lo que falta, está defectuoso o no tiene documentos según el proyecto y el pliego. El contratista debe preparar esta lista antes que la comisión de recepción.
 
 Si algún equipo se probó en fábrica, decida antes de la recepción qué puntos hay que volver a probar en obra; el [ejemplo de FAT y SAT](/es/posts/fat-sat-retest-decision) da 4 preguntas para ello.
 
@@ -56,7 +60,7 @@ Indique para cada documento el número del escrito de aprobación.
 
 ## 5. Recepción definitiva
 
-En la obra pública turca, tras la recepción provisional empieza un **periodo de garantía**; al terminar viene la recepción definitiva. El resto de la garantía no se devuelve solo; revise juntos el acta, los documentos de seguridad social e impuestos y las demás condiciones del contrato. Los defectos que aparezcan en ese periodo los repara el contratista. Llevar un registro de mantenimiento y defectos durante toda la garantía acelera la recepción definitiva. Una garantía parada por un pequeño punto abierto es como una chaqueta sin un botón: es suya, pero se queda en el armario.
+En la obra pública turca, tras la recepción provisional empieza un **periodo de garantía**; al terminar viene la recepción definitiva. El resto de la garantía no se devuelve solo; revise juntos el acta, los documentos de seguridad social e impuestos y las demás condiciones del contrato. Los defectos que aparezcan en ese periodo los repara el contratista. Llevar un registro de mantenimiento y defectos durante toda la garantía acelera la recepción definitiva.
 
 ## 6. Informe de cierre
 

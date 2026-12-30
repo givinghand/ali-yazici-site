@@ -14,7 +14,7 @@ Bu düzenin adı **otomatik depolama ve geri alma sistemi (AS/RS)**; İngilizces
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Kütüphanede aradığınız kitap hangi rafta yazılı olsa da görevli her seferinde bütün salonu yürüyorsa sıra uzar. Kitabın kimliği, yeri ve getirme sırası birlikte çalışınca bekleme azalır.</p>
+<p>Kütüphanede kitabın rafı kayıtlıysa görevli doğrudan oraya gider; kayıt yoksa bütün salonu dolaşır. Otomatik depo da her paletin adresini bilerek çalışır.</p>
 </aside>
 
 ## Önce normal bir depo

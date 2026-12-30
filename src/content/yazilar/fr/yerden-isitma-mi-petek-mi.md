@@ -7,7 +7,11 @@ date: 2026-12-28
 tags: [plancher-chauffant, radiateur, collecteur, chape, chauffage]
 ---
 
-Le radiateur est une bouilloire, le plancher chauffant un plat mijoté au four. L’un chauffe vite et refroidit vite, l’autre vient lentement mais reste chaud des heures. Le meilleur dépend de votre façon de vivre.
+Les systèmes à radiateurs et le plancher chauffant diffèrent par leur temps de réponse et leur température de fonctionnement. Le meilleur dépend de votre façon de vivre.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Une poêle fine chauffe et refroidit vite ; une cocotte en fonte chauffe lentement mais garde la chaleur. Le radiateur ressemble à la poêle, le plancher chauffant à la cocotte.</p>
+</aside>
 
 ## Comparaison
 

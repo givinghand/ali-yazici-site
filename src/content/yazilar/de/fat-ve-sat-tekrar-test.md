@@ -12,6 +12,10 @@ Eine Konturenkontrolle hat im Werk bestanden. Dann wurde vor Ort der Zuförderer
 
 Nicht alles, aber auch nicht nichts. Gehen Sie Zeile für Zeile vor: Was wurde im Werk geprüft, was hat sich vor Ort geändert? Geräte, Softwarestände und Maße unten sind ein Beispiel. Sie haben das Auto beim Händler Probe gefahren und danach die Reifen gewechselt. Den Motor müssen Sie nicht neu testen, die Bremse schon.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Die Kaffeemaschine, die im Laden lief, passt zu Hause vielleicht nicht an die Steckdose. Auch im Werk abgenommene Lagertechnik arbeitet auf der Baustelle erstmals mit Software, Sensoren und Fördertechnik zusammen.</p>
+</aside>
+
 ## Was FAT und SAT messen
 
 | | Werksabnahme (FAT) | Abnahme vor Ort (SAT) |
@@ -22,7 +26,7 @@ Nicht alles, aber auch nicht nichts. Gehen Sie Zeile für Zeile vor: Was wurde i
 | Software | Der Stand dieses Tages | Der vor Ort installierte Stand |
 | Ergebnis | Freigabe zum Versand | Nachweis für die Abnahmeakte |
 
-Ein FAT-Protokoll verkürzt den SAT, ersetzt ihn aber nicht. Dafür muss darin stehen, was unter welchen Bedingungen geprüft wurde. Ein Formular, auf dem nur „bestanden“ steht, hilft vor Ort nicht. Ein Blatt, auf dem nur „bestanden“ steht, ist wie ein Arztbericht, in dem nur „gut“ steht. Schön, aber was genau?
+Ein FAT-Protokoll verkürzt den SAT, ersetzt ihn aber nicht. Dafür muss darin stehen, was unter welchen Bedingungen geprüft wurde. Ein Formular, auf dem nur „bestanden“ steht, hilft vor Ort nicht.
 
 ## 4 Fragen zur Änderung
 
@@ -77,7 +81,7 @@ Diese Akte gehört zu den Nachweisen für die vorläufige Abnahme. Kommission, B
 Nein. Sehen Sie in den Versionshinweisen nach, welche Funktionen sich geändert haben, und wiederholen Sie die Prüfungen, die sie nutzen. Fehlen die Hinweise, fordern Sie sie beim Hersteller an; bei einem Stand mit unbekannten Änderungen lässt sich der Umfang nicht eingrenzen.
 
 **Reicht ein SAT, wenn kein FAT gemacht wurde?**
-Das kann reichen, dauert aber länger, und Mängel werden vor Ort behoben. Ein Teil, das im Werk an einem Tag getauscht ist, kann zur Wartezeit auf eine Lieferung werden. Planen Sie diese Zeit im SAT ein. Wie der Hochzeitsanzug, den man erst am Hochzeitstag zum ersten Mal anzieht: Zwickt er, hat der Schneider zu.
+Das kann reichen, dauert aber länger, und Mängel werden vor Ort behoben. Ein Teil, das im Werk an einem Tag getauscht ist, kann zur Wartezeit auf eine Lieferung werden. Planen Sie diese Zeit im SAT ein.
 
 **Wer schließt einen Punkt, der vor Ort nicht bestanden hat?**
 Die ausführende Firma meldet ihn als „behoben“; die befugte Person, die bei der Wiederholung dabei war, zeichnet ihn ab. Halten Sie beide Schritte in der Liste getrennt.

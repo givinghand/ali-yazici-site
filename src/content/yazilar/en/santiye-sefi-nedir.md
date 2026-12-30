@@ -12,6 +12,10 @@ On a pour day, the **site manager** (in Turkish, *şantiye şefi*) checks that d
 
 I describe the daily work through one pour day; the hour-by-hour plan is further down, under “A sample working day”.
 
+<aside class="anlati" aria-label="Short example">
+<p>At a wedding house one person cooks, another sets chairs, another greets guests; still, someone watches everyone’s timing. A site manager likewise tracks the crews’ sequence, responsibility and records together.</p>
+</aside>
+
 ## The site manager in brief
 
 The site manager is the technical lead responsible for building the project on site **in line with its drawings, contract and programme**. They are usually a civil engineer or architect. On large projects a site manager has block or discipline leads, site engineers and foremen reporting to them; on small projects the manager handles most of this alone.

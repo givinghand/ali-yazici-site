@@ -11,6 +11,10 @@ A site is the workshop where the job is made. A cook with the fridge in one room
 
 A good layout asks for 1 extra day of thought in the first week and gives time back every day for the next 12 months.
 
+<aside class="anlati" aria-label="Short example">
+<p>A new shop has its sign up and shelves stocked; with no electricity, it cannot serve the first customer. On site too, placing the cabins is not enough to start.</p>
+</aside>
+
 ## Draw the road first
 
 Start the layout with the truck, not with the office. A truck mixer is about 9–10 metres long, and reversing out is slow and difficult. If you can, let it come in through one gate and leave through another.

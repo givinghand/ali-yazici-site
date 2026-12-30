@@ -12,6 +12,10 @@ BIM (Building Information Modelling) hält ein dreidimensionales Modell zusammen
 
 Bevor Sie nach Modellmengen abrechnen, prüfen Sie die Aufmaßregeln im Vertrag. Wo ein Balken auf eine Decke trifft, kann derselbe Beton 2-mal gemessen werden. Nehmen Sie zuerst ein Geschoss und vergleichen Sie das Modellvolumen mit der Zeichnung. Können Sie den Unterschied erklären, übertragen Sie die Rechnung auf die übrigen Geschosse. Denken Sie an den Hochzeitsgast, der auf der Liste der Braut und auf der des Bräutigams steht: Es kommt eine Person, bezahlt sind 2 Teller.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Das Rezept nennt ein Kilo Tomaten; auf dem Markt rechnen Sie Druckstellen und Putzabfall mit ein. Das Betonvolumen im Modell ist wie das Rezept; Bestell- und Abrechnungsmenge klärt erst das Aufmaß.</p>
+</aside>
+
 ## Aufmaß aus dem Modell
 
 - **Schnell:** Mengen für Beton, Schalung, Wände und Ausbau kommen als eine Liste aus dem Modell.
@@ -43,7 +47,7 @@ In Revision A stimmen Modell und Handaufmaß überein; der Fehler zeigt sich ers
 
 ## Klassifikation
 
-Um Modellbauteile mit der Positionsliste zu verbinden, braucht es eine gemeinsame **Klassifikation**. Trägt jedes Bauteil einen Positions- oder Kostencode, lässt sich die Modellmenge mit dem [Einheitspreis](/de/posts/how-to-do-unit-rate-analysis) der Position multiplizieren. Vergleichen Sie zuerst die Einheiten: Ist die Position je m² bepreist und das Modell rechnet in m³, ist das Ergebnis sinnlos. Der Code ist der Strichcode im Supermarkt: Ist er falsch, erscheint an der Kasse ein Fernseher statt Tomaten.
+Um Modellbauteile mit der Positionsliste zu verbinden, braucht es eine gemeinsame **Klassifikation**. Trägt jedes Bauteil einen Positions- oder Kostencode, lässt sich die Modellmenge mit dem [Einheitspreis](/de/posts/how-to-do-unit-rate-analysis) der Position multiplizieren. Vergleichen Sie zuerst die Einheiten: Ist die Position je m² bepreist und das Modell rechnet in m³, ist das Ergebnis sinnlos.
 
 ## 4D und 5D
 

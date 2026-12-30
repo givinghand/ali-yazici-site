@@ -12,14 +12,16 @@ tags: [Bauleitung, Berichte, Dokumente, Zahlungen, Grundlagen]
 
 Ein Bautagesbericht soll zeigen, wer auf der Baustelle war, was fertig wurde und warum Arbeit stand. 3 Monate später schlägt man dieselbe Aufzeichnung für eine Zahlung oder einen Zeitanspruch wieder auf. Wissen Sie noch, was Sie letzten Dienstag zu Mittag hatten? Genauso wenig weiß jemand, wie viele Leute an einem Dienstag vor 3 Monaten auf der Baustelle waren.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Notieren Sie abends nur „Stau“, wissen Sie nach einem Monat weder Straße noch Minuten. „Kran hat gewartet“ ist im Bautagebuch allein genauso lückenhaft.</p>
+</aside>
+
 ## Warum er wichtig ist
 
 - **Gedächtnis:** Baustellen laufen schnell; ohne Aufzeichnung erinnert man selbst die letzte Woche kaum genau.
 - **Nachweis:** Nachträge, Verzug und Anträge auf Bauzeitverlängerung stützen sich auf das, was am selben Tag geschrieben wurde.
 - **Kontrolle:** Der Unterschied zwischen der gemeldeten Kolonnenstärke eines Nachunternehmers und der gezählten zeigt sich nur in Tagesaufzeichnungen.
 - **Planung:** Die tatsächliche Leistung ist die verlässlichste Grundlage, um spätere Dauern zu schätzen.
-
-Der Bericht ist die Dashcam der Baustelle. An den meisten Tagen scheint sie umsonst zu laufen, am Tag des Unfalls schauen Sie zuerst dort nach.
 
 ## Was der Bericht enthält
 

@@ -12,7 +12,7 @@ Das Team der Projektsteuerung verbindet Messungen auf der Baustelle mit Bauzeite
 
 Das türkische *teknik ofis* vereint Rollen, die anderswo oft auf Kalkulation, Abrechnung, Terminplanung und Dokumentenlenkung verteilt sind.
 
-Baustelle und technisches Büro verfolgen dieselbe Arbeit in verschiedenen Aufzeichnungen. Die Baustelle kocht, das technische Büro führt Einkaufsliste, Rezept und Rechnung. Fehlt eines, bleibt das andere hungrig oder macht Verlust.
+Baustelle und technisches Büro verfolgen dieselbe Arbeit in verschiedenen Aufzeichnungen.
 
 ## Eine Wand, 4 Belege
 
@@ -49,11 +49,15 @@ Reihenfolge und Termine planen und Verzug verfolgen. Grundlagen unter [Bauzeiten
 
 ### 6. Kostenkontrolle und Bericht
 
-Ausgegebenes Geld mit erledigter Arbeit vergleichen, den Cashflow voraussagen und monatlich berichten. Die Werkzeuge: [Cashflow und S-Kurve](/de/posts/cash-flow-and-s-curve) und [Fertigstellungswertanalyse](/de/posts/earned-value-analysis-evm). Das ist, als schaute man schon Mitte des Monats auf die Kreditkarte und nicht erst am Ende mit der Frage: „Wo ist das alles geblieben?“
+Ausgegebenes Geld mit erledigter Arbeit vergleichen, den Cashflow voraussagen und monatlich berichten. Die Werkzeuge: [Cashflow und S-Kurve](/de/posts/cash-flow-and-s-curve) und [Fertigstellungswertanalyse](/de/posts/earned-value-analysis-evm).
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Meldet die Karte am 15., dass die Lebensmittelausgaben schon gestiegen sind, sparen Sie sofort. Auch die Kostenverfolgung im Baubüro soll Abweichungen zeigen, bevor die Arbeit endet.</p>
+</aside>
 
 ### 7. Dokumentenlenkung
 
-Zeichnungen, Revisionen, Schriftverkehr und Protokolle ordnen, damit niemand nach einer alten Revision baut. Siehe [Dokumentenlenkung und Revisionen](/de/posts/construction-document-control-and-revisions). Ein Koch mit der alten Ausgabe des Rezepts ist kein schlechter Koch, das Gericht wird trotzdem falsch.
+Zeichnungen, Revisionen, Schriftverkehr und Protokolle ordnen, damit niemand nach einer alten Revision baut. Siehe [Dokumentenlenkung und Revisionen](/de/posts/construction-document-control-and-revisions).
 
 ### 8. Nachträge und Abschluss
 
@@ -64,8 +68,6 @@ Zeichnungen, Revisionen, Schriftverkehr und Protokolle ordnen, damit niemand nac
 Die beste Übung für Einsteiger im technischen Büro ist ein kleines, aber vollständiges Paket. An einer einzigen Wandposition lässt es sich in 5 Tagen aufbauen:
 
 <div data-gorsel="paket"></div>
-
-Schwimmen lernt man nicht aus dem Buch, aber auch nicht am ersten Tag mitten im Meer. Dieses Paket ist das Nichtschwimmerbecken.
 
 Gibt es ein Projekt in der Machbarkeitsphase, fügen Sie eine sechste Zeile hinzu: Bestimmen Sie im [Werkzeug für Baukosten je m²](/de/tools/building-unit-cost) Klasse und Gruppe des Gebäudes und begründen Sie es in einem Satz. Suchen Sie bei der Durchsicht hinter jeder Zahl die Zeichnung oder den Preis.
 

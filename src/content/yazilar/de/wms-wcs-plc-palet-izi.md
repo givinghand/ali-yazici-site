@@ -10,7 +10,11 @@ tags: [AS/RS, WMS, WCS, SPS, Regalbediengerät, automatisches Lager, Inbetriebna
 
 Der Auftrag ist im WMS offen, der Förderer ist leer und das Regalbediengerät bereit. Welcher Datensatz fehlt, wenn man nur diese 3 Tatsachen kennt?
 
-Zusammen beweisen sie nicht, ob die Palette das Regal verlassen hat. Sie zeigen nur, dass der Auftrag nicht abgeschlossen ist. Grenzen Sie die Suche auf eine Palettennummer ein und lesen Sie ihre Datensätze der Reihe nach. Palette, Uhrzeiten und Anlagenaufbau unten sind ein Beispiel. Was tun Sie, wenn ein Paket nicht ankommt? Sie rufen nicht die ganze Firma an, Sie geben die Sendungsnummer ein und sehen nach, wo es zuletzt gescannt wurde.
+Zusammen beweisen sie nicht, ob die Palette das Regal verlassen hat. Sie zeigen nur, dass der Auftrag nicht abgeschlossen ist. Grenzen Sie die Suche auf eine Palettennummer ein und lesen Sie ihre Datensätze der Reihe nach. Palette, Uhrzeiten und Anlagenaufbau unten sind ein Beispiel.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Steht in der App noch „wird vorbereitet“, während der Bote klingelt, hinkt der Bildschirm hinterher. Auch im Lager beschreiben Auftrag, Maschinenbefehl und Sensorereignis verschiedene Stufen.</p>
+</aside>
 
 ## 3 Systeme, 3 Aufgaben
 
@@ -20,9 +24,11 @@ Zusammen beweisen sie nicht, ob die Palette das Regal verlassen hat. Sie zeigen 
 - **WCS (Lagersteuerung):** zerlegt den Auftrag in Transportaufträge und reiht Regalbediengerät und Förderer.
 - **SPS (Maschinensteuerung):** treibt den Motor an, liest den Sensor und meldet „fertig“ oder „Störung“.
 
-In der Sprache des Restaurants: WMS ist die Kasse, die bestellt, WCS der Küchenchef, der „zuerst die Suppe für Tisch 4“ ruft, und PLC die Hand, die den Herd anmacht.
-
 Diese Aufteilung ist nicht in jedem Projekt gleich. In manchen Anlagen übernimmt die Software des Kranlieferanten einen Teil des WCS, in anderen schreibt das WMS die Aufträge direkt an das Gerät. Öffnen Sie die Telegrammliste Ihres Projekts, bevor Sie anhand dieses Schemas über Zuständigkeiten entscheiden.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Im Restaurant nimmt die Kasse die Bestellung an, der Küchenchef verteilt, wer was wann macht, und die Hand des Kochs zündet den Herd. Im Lager sind das WMS, WCS und SPS.</p>
+</aside>
 
 ## Eine Palette auf der Zeitachse
 
@@ -39,7 +45,7 @@ Die Datensätze der Palette P-000418 nebeneinander:
 | 09:15:33 | WCS | 30 Sekunden vorbei, keine Übergabebestätigung | Vorhanden |
 | – | WMS | Bestand auf „im Versandbereich“ gebucht | **Fehlt** |
 
-Die erste fehlende Zeile ist 09:15:03. Die WMS-Zeile fehlt auch, aber als Folge: Der Bestand wird erst gebucht, wenn die Übergabe bestätigt ist. Die Suche beginnt am Sensor B12. Wie beim Stromausfall zu Hause: Sie sehen zuerst nach der Sicherung und tauschen nicht in jedem dunklen Zimmer die Birne.
+Die erste fehlende Zeile ist 09:15:03. Die WMS-Zeile fehlt auch, aber als Folge: Der Bestand wird erst gebucht, wenn die Übergabe bestätigt ist. Die Suche beginnt am Sensor B12.
 
 ## Worauf die erste Lücke deutet
 

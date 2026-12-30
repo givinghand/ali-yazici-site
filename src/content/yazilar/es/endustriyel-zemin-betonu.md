@@ -9,6 +9,10 @@ tags: [solera, suelo-industrial, nave, juntas, endurecedor]
 
 La máquina que más trabaja en una nave no es la carretilla, es el suelo. Aguanta cientos de pasadas al día y, cuando falla, se para todo lo que tiene encima. Aun así suele ser la última partida que se discute.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si una pata de la silla cae en la junta entre dos losas, se tambalea en cuanto se sienta. Por eso se comprueba antes si un puntal de estantería coincide con una junta del suelo.</p>
+</aside>
+
 ## Capas
 
 ![Capas de una solera industrial y junta cortada](/sozluk/es/saha-betonu.svg)

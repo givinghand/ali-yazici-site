@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, shuttle, shuttle-racking, warehouse, racking]
 ---
 
-In a stacker crane warehouse one machine works in an aisle; if it is busy, the next pallet waits. A shuttle warehouse splits this work across the levels. 5 vehicles can work at once on 5 levels. This time the limit is the lift. It is like a block of flats with one lift: put a porter on every floor and people still queue at the same door.
+In a stacker crane warehouse one machine works in an aisle; if it is busy, the next pallet waits. A shuttle warehouse splits this work across the levels. 5 vehicles can work at once on 5 levels. This time the limit is the lift.
+
+<aside class="anlati" aria-label="Short example">
+<p>Picture a crowded block with a single lift: more flats mean more residents, but in the morning they all wait at the same door. In deep lanes the pallet count rises too; with the same number of shuttles, the queue grows.</p>
+</aside>
 
 ## How it works
 
@@ -40,7 +44,7 @@ A lane holds one product. If a product has 6 pallets, 14 places stay empty in a 
 | 10 | 100% full | 100% full | 50% full |
 | 20 | 100% full | 100% full | 100% full |
 
-In a lane served from one side, the last pallet in is the first out. If the first in must be the first out, the lane needs an aisle at both ends. For products with an expiry date, settle this at the very start. Put the new yoghurt at the front of the fridge and the one behind it goes off. The same thing happens here, only with pallets.
+In a lane served from one side, the last pallet in is the first out. If the first in must be the first out, the lane needs an aisle at both ends. For products with an expiry date, settle this at the very start.
 
 ## Design assumptions
 
@@ -52,7 +56,7 @@ I do not derive the capacity of this type from the number of aisles alone, becau
 
 <div data-gorsel="asrs-ornek-mekik"></div>
 
-Vehicles are easy to add, but a lift is hard to add later. If movements will grow, leave the lift shaft in the first design. Anyone who has tried to fit a lift into a finished building knows exactly what that means.
+Vehicles are easy to add, but a lift is hard to add later. If movements will grow, leave the lift shaft in the first design.
 
 ## Against the other types
 

@@ -12,6 +12,10 @@ tags: [métré, coffrage, ouvertures, tableaux, règle de métré, situation de 
 
 Avant de ressortir le mètre, lisez la clause de métré du contrat. Les 2 équipes ont peut-être relevé les mêmes cotes et appliqué des règles différentes. Le voile et les 2 règles ci-dessous sont des exemples ; sur votre chantier, suivez le descriptif des prix ou le contrat. Demandez la surface d’un appartement : l’agent répond en brut, vous en net. Vous avez raison tous les deux, et il faut un moment pour voir qu’il s’agit du même.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Pour une nappe, vous mesurez le plateau ; le vernisseur peut aussi compter les chants. Deux calculs de surface, deux périmètres différents.</p>
+</aside>
+
 ## Un seul dessin
 
 Le voile mesure 5,00 m de long, 3,00 m de haut et 0,30 m d’épaisseur, avec une ouverture de porte de 1,00 × 2,20 m. Les 2 extrémités touchent des poteaux, il n’y a donc pas de coffrage en bout.
@@ -49,7 +53,7 @@ La règle dit que les ouvertures jusqu’à 4,00 m² par face ne sont pas dédui
 
 ## Quand les règles se mélangent
 
-La feuille de la seconde équipe garde l’ouverture et inscrit les tableaux : 30,00 + 1,62 = **31,62 m²**. Ce résultat ne correspond à aucune règle. Si l’ouverture n’est pas déduite, c’est justement pour couvrir le travail des tableaux ; les ajouter encore paie 2 fois le même travail. C’est payer « coupe, shampooing compris » puis se faire facturer le shampooing.
+La feuille de la seconde équipe garde l’ouverture et inscrit les tableaux : 30,00 + 1,62 = **31,62 m²**. Ce résultat ne correspond à aucune règle. Si l’ouverture n’est pas déduite, c’est justement pour couvrir le travail des tableaux ; les ajouter encore paie 2 fois le même travail.
 
 L’inverse arrive aussi. Une équipe qui déduit l’ouverture et oublie les tableaux trouve 25,60 m² et ne mesure jamais 1,62 m² de coffrage qu’elle a pourtant posé.
 

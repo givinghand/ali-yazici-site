@@ -8,7 +8,15 @@ updated: 2026-12-26
 tags: [AS/RS, Mini-Load, Lager, Kommissionierung, Regal]
 ---
 
-Für eine Schachtel Schrauben muss keine ganze Palette herunter. Kleinteile liegen in Behältern, und bei einem Auftrag kommt nur dieser Behälter zum Bediener. Genau das leistet ein Mini-Load: Gerät, Regal und Gasse des Palettenlagers werden kleiner, die Bewegung wird schneller. Der Apotheker räumt für Ihr Rezept nicht den ganzen Schrank auf die Theke, er zieht eine Schublade. Hier zieht die Maschine die Schublade.
+Für eine Schachtel Schrauben muss keine ganze Palette herunter. Kleinteile liegen in Behältern, und bei einem Auftrag kommt nur dieser Behälter zum Bediener. Genau das leistet ein Mini-Load: Gerät, Regal und Gasse des Palettenlagers werden kleiner, die Bewegung wird schneller.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Für eine Schachtel Medizin räumt niemand in der Apotheke den ganzen Schrank auf den Tresen, sondern zieht die richtige Schublade. Beim Mini-Load bringt die Maschine diese Schublade.</p>
+</aside>
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Denken Sie daran, wie Sie für eine Schraube jede Kiste im Keller geöffnet haben. Sind die Kisten beschriftet und die häufigen Teile griffbereit, dauert die Suche nicht lange.</p>
+</aside>
 
 ## So arbeitet das System
 
@@ -19,7 +27,7 @@ Für eine Schachtel Schrauben muss keine ganze Palette herunter. Kleinteile lieg
 3. Der Behälter kommt zum Kommissionierplatz, der Bediener entnimmt die Menge.
 4. Mit dem Rest geht der Behälter ins Regal zurück.
 
-Der Bediener läuft nicht zwischen den Regalen. Ein Palettenlager misst man an Palettenbewegungen je Stunde, hier zählt, wie viele Behälter je Stunde am Platz ankommen. Es ist der Unterschied zwischen einem Kellner, der ständig in die Küche läuft, und einem Teller, der auf dem Band zu Ihnen kommt.
+Der Bediener läuft nicht zwischen den Regalen. Ein Palettenlager misst man an Palettenbewegungen je Stunde, hier zählt, wie viele Behälter je Stunde am Platz ankommen.
 
 ## Maße des Moduls
 
@@ -44,7 +52,7 @@ Auch hier ist die Gebäudebreite ein Ergebnis: Regaltiefe auf beiden Seiten plus
 
 <div data-gorsel="asrs-ornek-kutu"></div>
 
-Die Zahl der Stellplätze lässt sich nicht direkt mit einem Palettenlager vergleichen. Auf eine Palette passen grob 20 bis 25 Behälter. Entscheiden Sie zuerst, was in den Behälter und was auf die Palette gehört, und zählen Sie dann. Sonst zählen Sie Koffer gegen Sockenschubladen auf.
+Die Zahl der Stellplätze lässt sich nicht direkt mit einem Palettenlager vergleichen. Auf eine Palette passen grob 20 bis 25 Behälter. Entscheiden Sie zuerst, was in den Behälter und was auf die Palette gehört, und zählen Sie dann.
 
 ## Vergleich der Typen
 
@@ -61,7 +69,7 @@ Am nächsten verwandt ist das [Tablarlager](/de/posts/tray-asrs-mixed-parts). De
 - Kommissionierung mit langen Laufwegen.
 - Kleine Ware wie Ersatzteile, Arznei, Elektronik und Onlinehandel.
 
-Für sperrige oder schwere Ware eignet er sich nicht. Ein Behälter wiegt meist höchstens 50 kg. Diese Maschine ist ein Kurierroller; einen Kühlschrank sollte man ihr nicht aufladen.
+Für sperrige oder schwere Ware eignet er sich nicht. Ein Behälter wiegt meist höchstens 50 kg.
 
 ## Häufige Fragen
 

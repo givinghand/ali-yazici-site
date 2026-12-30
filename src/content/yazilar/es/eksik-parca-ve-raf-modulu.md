@@ -12,6 +12,10 @@ Parece que al camión le faltan 8 piezas, pero no se puede saber el efecto hasta
 
 «Faltan 8 piezas» no le dice al capataz a qué eje ir. Necesita una lista que muestre, módulo a módulo, qué está completo. La lista de entrega de abajo es un ejemplo; ningún código ni cantidad procede de un proyecto real. Piense en un mueble por montar al que le falta un tornillo. Importa menos cuántos hay en la bolsa que qué puerta no se puede colocar.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Al montar el armario nuevo falta una bisagra: están las otras cien piezas, pero la puerta no se sostiene. Un conector barato que falte también puede frenar la recepción de todo un módulo de estantería.</p>
+</aside>
+
 ## 3 clases de faltas
 
 No toda pieza pendiente se quedó sin cargar:

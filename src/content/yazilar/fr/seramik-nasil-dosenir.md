@@ -9,6 +9,10 @@ tags: [carrelage, colle, joint, métré, finitions]
 
 Un carrelage se soulève avec fracas. Une nuit d’hiver, on entend comme une explosion, et le matin 4 carreaux forment une tente. La cause est presque toujours la même : creux dessous, serré au bord.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>En posant une nappe depuis un coin, vous ne voulez pas d’une bande de deux doigts de l’autre côté. Commencer le carrelage dans un coin au hasard peut laisser des coupes très étroites à la porte.</p>
+</aside>
+
 ## Choisir les carreaux
 
 | Code | Que dit-il ? | Pour un logement |
@@ -18,7 +22,11 @@ Un carrelage se soulève avec fracas. Une nuit d’hiver, on entend comme une ex
 | Absorption d’eau | Porosité | 0,5 % ou moins dehors (grès cérame) |
 | Rectifié | Bords recoupés d’équerre | Pour des joints fins |
 
-Teinte et calibre doivent être identiques sur toutes les boîtes. Une autre teinte ne se voit pas le jour ; sous la lampe du soir, le sol ressemble à un damier. Gardez 1–2 boîtes du même lot.
+Teinte et calibre doivent être identiques sur toutes les boîtes. Gardez 1–2 boîtes du même lot.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Deux teintes de carreaux identiques le jour peuvent transformer le sol en damier le soir, lumière allumée.</p>
+</aside>
 
 ## Les codes de colle
 

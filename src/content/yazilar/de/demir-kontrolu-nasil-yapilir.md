@@ -11,6 +11,10 @@ Ist der Beton eingebaut, sieht man den Stahl nur noch mit dem Scanner oder nach 
 
 Die folgende Reihenfolge kann jeder abarbeiten, der den Plan und ein Maßband hat.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Ist die Wand verputzt, sehen Sie das Rohr darin nicht mehr. Ebenso verschwindet die Stützenbewehrung im Beton; ein fehlender Bügel muss vor dem Betonieren auffallen.</p>
+</aside>
+
 ## Wenn Stahl kommt
 
 - Stahlsorte am Etikett mit dem Plan vergleichen. In der Türkei sind B420C und B500C am häufigsten; 2 Sorten nicht im selben Stapel mischen.

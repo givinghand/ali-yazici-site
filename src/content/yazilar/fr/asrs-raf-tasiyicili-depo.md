@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, entrepôt autoportant, charpente métallique, séisme, entrepôt]
 ---
 
-D’habitude, on construit le bâtiment puis on pose le rayonnage. Ici, l’ordre s’inverse : le rayonnage monte, puis on y fixe le toit et la façade. Une seule structure en remplace 2. Cet article montre ce qu’elle porte et comment on la compte en avant-projet. Comme si, au lieu de poser la bibliothèque dans la pièce, on construisait la pièce autour de la bibliothèque.
+D’habitude, on construit le bâtiment puis on pose le rayonnage. Ici, l’ordre s’inverse : le rayonnage monte, puis on y fixe le toit et la façade. Une seule structure en remplace 2. Cet article montre ce qu’elle porte et comment on la compte en avant-projet.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Imaginez un toit posé sur les montants de votre bibliothèque : ils portent désormais le vent et la neige, pas seulement les livres. Dans un entrepôt autoporteur, le rayonnage est le squelette du bâtiment.</p>
+</aside>
 
 ## Que porte le rayonnage ?
 
@@ -30,7 +34,7 @@ La disposition des palettes est la même que dans l’[entrepôt à transstockeu
 4. On fixe les lisses de façade et les fermes au rayonnage.
 5. On pose le bardage de façade, puis la couverture.
 
-Jusqu’à la fin du bardage, le rayonnage reste à l’air libre. Le vent n’agit pas comme sur le bâtiment fini ; l’étude de structure doit donc fixer les contreventements provisoires. C’est comme un parapluie à moitié ouvert dans le vent : fermé ou bien ouvert, on sait à quoi s’attendre ; le plus délicat est entre les deux.
+Jusqu’à la fin du bardage, le rayonnage reste à l’air libre. Le vent n’agit pas comme sur le bâtiment fini ; l’étude de structure doit donc fixer les contreventements provisoires.
 
 ## Lignes sismiques
 
@@ -67,7 +71,7 @@ Ces valeurs servent en avant-projet, quand les données manquent. Dès que l’�
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Ramenez les 2 budgets au même périmètre. Si vous oubliez la charpente du bâtiment séparé à côté du rayonnage intérieur, l’autoportant paraît plus cher qu’il ne l’est. La couverture et le bardage existent dans les 2 cas. Ce serait comparer le loyer d’un meublé avec celui d’un appartement vide.
+Ramenez les 2 budgets au même périmètre. Si vous oubliez la charpente du bâtiment séparé à côté du rayonnage intérieur, l’autoportant paraît plus cher qu’il ne l’est. La couverture et le bardage existent dans les 2 cas.
 
 ## Quand le choisir ?
 

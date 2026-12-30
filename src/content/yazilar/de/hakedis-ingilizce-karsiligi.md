@@ -12,6 +12,10 @@ Der Nachunternehmer hat die Akte geschickt, die Bauüberwachung den Betrag freig
 
 Auf Türkisch kann alles 3 „hakediş“ heißen: Der hakediş wurde eingereicht, freigegeben, bezahlt. Im englischen Schriftverkehr hat jede Stufe einen eigenen Namen. Ein falsches Wort lässt einen Betrag freigegeben aussehen, der es nicht ist. Die Schreiben unten sind Beispiele. Denken Sie an ein Paket: „verschickt“, „in der Filiale“ und „in meiner Hand“ meinen dieselbe Kiste, aber nur im letzten Fall können Sie sie öffnen.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Halten Sie ein Paket am Versandtag für zugestellt, wartet der Empfänger vergeblich. Auch eine Abschlagsrechnung an den Auftraggeber im Ausland durchläuft Erstellung, Freigabe und Zahlung.</p>
+</aside>
+
 ## 3 Stufen, 3 Wörter
 
 | Auf Türkisch | Was geschah | Auf Englisch | Geschrieben von |

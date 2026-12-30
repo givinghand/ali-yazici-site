@@ -10,6 +10,10 @@ tags: [AS/RS, Tablarlager, Lager, Ersatzteile, Regal]
 
 Ein 2 m langes Profil, daneben ein kleiner Motor und eine offene Schachtel Schrauben. Nichts davon passt gut auf eine Palette oder in einen Behälter. Das Tablarlager löst das, indem es nicht die Ladung, sondern die Fläche darunter vereinheitlicht. Der Bäcker macht es genauso: Brötchen, Hörnchen und Kekse sehen alle anders aus, in den Ofen kommen sie auf demselben Blech.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>In der Besteckschublade hat alles sein Fach, nur die lange Schöpfkelle passt nicht. Auch im Lagerlift braucht alles, was größer als das Tablar ist, einen eigenen Platz.</p>
+</aside>
+
 ## So arbeitet das System
 
 <div data-gorsel="asrs-tepsi-sistem"></div>
@@ -27,8 +31,6 @@ Die Software kann nicht nur speichern, auf welchem Tablar ein Teil liegt, sonder
 - **Gassenbreite:** Tablartiefe plus Platz für das Gerät.
 - **Tragkraft:** Tablar, Ware und mögliche ungleiche Beladung zusammen. Eine Last, die nicht mittig liegt, beansprucht das Gerät.
 
-Alle Ebenen nach dem höchsten Teil auszulegen ist wie ein Kleiderschrank, in dem jedes Fach Mantelhöhe hat. Dann brauchen auch die Pullover so viel Platz wie Mäntel.
-
 ## Unsere Annahmen
 
 Das Tablarmaß hängt stark von Hersteller und Ware ab. Im Vorentwurf rechne ich mit derselben Regalfamilie wie beim Mini-Load und ändere sie, sobald die Projektmaße da sind:
@@ -41,7 +43,7 @@ Das angenommene Feld gilt für ein kleines Tablar oder 2 Kästen nebeneinander. 
 
 <div data-gorsel="asrs-ornek-tepsi"></div>
 
-Vergleichen Sie statt der Stellplätze die **nutzbare Tablarfläche**. Ein großes, halb leeres Tablar lagert weniger als ein kleiner, voller Behälter. Wie ein einzelnes Hemd im riesigen Koffer: Gezählt wird der Koffer, nicht das Hemd.
+Vergleichen Sie statt der Stellplätze die **nutzbare Tablarfläche**. Ein großes, halb leeres Tablar lagert weniger als ein kleiner, voller Behälter.
 
 ## Vergleich der Typen
 

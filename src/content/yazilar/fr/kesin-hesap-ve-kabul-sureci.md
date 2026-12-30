@@ -12,9 +12,13 @@ Un sous-traitant a peut-être fini la réparation. Si l’équipe de contrôle n
 
 Une fois le chantier terminé, l’équipe de chantier vérifie les réparations pendant que l’équipe commerciale prépare le décompte final.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Sans noter la pièce d’origine sur vos cartons, vous cherchez une petite pièce pendant des mois. Sans métré ni validation consignés, le décompte final devient la même chasse.</p>
+</aside>
+
 ## 1. Réception provisoire
 
-Plusieurs semaines avant la fin, il faut faire une **visite préalable** : on liste ce qui manque, ce qui est défectueux ou sans document par rapport aux plans et au cahier des charges. L’entreprise doit établir cette liste avant la commission de réception. Avant l’arrivée des invités, on regarde le salon depuis la porte. La poussière que vous voyez part en 5 minutes ; celle que voient les invités fait parler.
+Plusieurs semaines avant la fin, il faut faire une **visite préalable** : on liste ce qui manque, ce qui est défectueux ou sans document par rapport aux plans et au cahier des charges. L’entreprise doit établir cette liste avant la commission de réception.
 
 Si un équipement a été essayé en usine, décidez avant la réception quels points refaire sur site ; l’[exemple FAT et SAT](/fr/posts/fat-sat-retest-decision) donne 4 questions pour cela.
 
@@ -56,7 +60,7 @@ Indiquez pour chaque pièce du dossier le numéro de la lettre d’approbation.
 
 ## 5. Réception définitive
 
-Dans les marchés publics turcs, une **période de garantie** commence après la réception provisoire ; la réception définitive a lieu à la fin de cette période. Le reste de la garantie n’est pas remboursé tout seul ; vérifiez ensemble le procès-verbal, les documents sociaux et fiscaux et les autres conditions du contrat. Les défauts apparus pendant cette période sont à la charge de l’entreprise. Tenir un relevé de l’entretien et des défauts pendant toute la garantie accélère la réception définitive. Une garantie bloquée par un petit point ouvert ressemble à une veste à laquelle il manque un bouton : elle est à vous, mais elle reste au placard.
+Dans les marchés publics turcs, une **période de garantie** commence après la réception provisoire ; la réception définitive a lieu à la fin de cette période. Le reste de la garantie n’est pas remboursé tout seul ; vérifiez ensemble le procès-verbal, les documents sociaux et fiscaux et les autres conditions du contrat. Les défauts apparus pendant cette période sont à la charge de l’entreprise. Tenir un relevé de l’entretien et des défauts pendant toute la garantie accélère la réception définitive.
 
 ## 6. Rapport de clôture
 

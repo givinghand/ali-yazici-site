@@ -10,7 +10,11 @@ tags: [Cashflow, S-Kurve, Finanzierung, Bauzeitenplan, Abschlagsrechnung]
 
 Nehmen wir ein Projekt mit insgesamt 9.350.000 TL Ausgaben. Kommt das Geld 1 Monat später, beträgt die Lücke am Ende von Monat 6 1.915.000 TL. Dauert es 2 Monate, braucht dasselbe Projekt 3.265.000 TL. Die **1.350.000 TL** zwischen den beiden Fällen gehören in jedes Gespräch über Zahlungsfristen.
 
-Ordnen Sie jedem Vorgang sein Zahlungsdatum zu und vergleichen Sie dann Ausgaben mit erwarteten Eingängen. Das Ergebnis ist die **Cashflow-Tabelle**, ihre kumulierte Linie die **S-Kurve**. Auch eine Baustelle mit Gewinn auf dem Papier kann an fehlendem Geld stehen bleiben. Wie jemand, dem ein Haus gehört, der aber kein Kleingeld für den Bus hat.
+Ordnen Sie jedem Vorgang sein Zahlungsdatum zu und vergleichen Sie dann Ausgaben mit erwarteten Eingängen. Das Ergebnis ist die **Cashflow-Tabelle**, ihre kumulierte Linie die **S-Kurve**. Auch eine Baustelle mit Gewinn auf dem Papier kann an fehlendem Geld stehen bleiben.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Am 1. ist die Miete fällig, am 10. die Karte, das Gehalt kommt am 20. Auch wenn es im Monat reicht, brauchen Sie neunzehn Tage lang Geld.</p>
+</aside>
 
 ## 1. Plan mit Kosten belegen
 
@@ -18,7 +22,11 @@ Jeder Vorgang erhält seinen Betrag aus dem Budget. Festgelegt wird auch, wie si
 
 ## 2. Warum ein „S“?
 
-Am Anfang steigen die Ausgaben wegen Vorbereitung und Einrichtung langsam, in der Mitte schneller, weil vieles parallel läuft, am Ende mit Ausbau und Übergabe wieder langsamer. Die kumulierte Linie über der Zeit hat deshalb die Form eines „S“. Eine unerwartete Form (zum Beispiel ein sehr steiler Anfang) kann auf ein Problem im Plan oder in der Budgetverteilung hinweisen. Wie eine Heimfahrt: erst im ersten Gang vom Parkplatz, dann Autobahn, kurz vor dem Haus wieder Nebenstraßen.
+Am Anfang steigen die Ausgaben wegen Vorbereitung und Einrichtung langsam, in der Mitte schneller, weil vieles parallel läuft, am Ende mit Ausbau und Übergabe wieder langsamer. Die kumulierte Linie über der Zeit hat deshalb die Form eines „S“. Eine unerwartete Form (zum Beispiel ein sehr steiler Anfang) kann auf ein Problem im Plan oder in der Budgetverteilung hinweisen.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Beim Umzug packen Sie am ersten Tag Kisten, in der Mitte häufen sich Lkw, Träger und Kosten, am Ende bleiben ein paar Regale. Die aufaddierten Ausgaben ergeben deshalb ein S.</p>
+</aside>
 
 ## 3. Wann kommt das Geld?
 
@@ -30,7 +38,7 @@ In welchem Monat geht die Zahlung ein? Ausgaben fallen im Monat an, in dem sie e
 
 ## 4. Finanzbedarf
 
-Der Abstand zwischen kumulierten Einnahmen und kumulierten Kosten zeigt den **Finanzbedarf** des Projekts. Der Monat mit dem größten Abstand ist die Grundlage für Betriebskapital oder Kreditrahmen. Zahlungsfristen der Nachunternehmer und Lieferbedingungen wirken direkt darauf. Stellen Sie sich eine Badewanne vor, Hahn und Abfluss sind offen. Der tiefste Wasserstand sagt, wie voll sie am Anfang sein musste.
+Der Abstand zwischen kumulierten Einnahmen und kumulierten Kosten zeigt den **Finanzbedarf** des Projekts. Der Monat mit dem größten Abstand ist die Grundlage für Betriebskapital oder Kreditrahmen. Zahlungsfristen der Nachunternehmer und Lieferbedingungen wirken direkt darauf.
 
 ### Ein Monat oder 2?
 
@@ -47,7 +55,7 @@ Im Beispiel betragen die Ausgaben insgesamt 9.350.000 TL. Die Eingänge sind mit
 
 <div data-gorsel="segri"></div>
 
-Die größte Lücke liegt in beiden Fällen in **Monat 6**. Kommt das Geld nach 2 Monaten, steigt der Bedarf von 1.915.000 TL auf 3.265.000 TL: **1.350.000 TL** oder 70 % mehr Betriebskapital für dasselbe Projekt. Berechnen Sie vor der Verhandlung über Zahlungsfristen die Finanzierungskosten dieses Betrags und setzen Sie sie als eigene Zeile ins Angebot. Im selben Blatt können Sie Verzögerung und Zahlungsanteil ändern und Ihren eigenen Wert sehen. Wer sagt: „Wir zahlen einen Monat später, was macht das schon“, bekommt von Ihnen 1.350.000 TL geliehen, und das ohne Zinsen.
+Die größte Lücke liegt in beiden Fällen in **Monat 6**. Kommt das Geld nach 2 Monaten, steigt der Bedarf von 1.915.000 TL auf 3.265.000 TL: **1.350.000 TL** oder 70 % mehr Betriebskapital für dasselbe Projekt. Berechnen Sie vor der Verhandlung über Zahlungsfristen die Finanzierungskosten dieses Betrags und setzen Sie sie als eigene Zeile ins Angebot. Im selben Blatt können Sie Verzögerung und Zahlungsanteil ändern und Ihren eigenen Wert sehen.
 
 ## 5. Plan und Ist
 

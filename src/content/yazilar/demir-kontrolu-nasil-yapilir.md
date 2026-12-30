@@ -14,7 +14,7 @@ Aşağıdaki sıra, elinde proje ve şerit metre olan herkesin uygulayabileceği
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Bir dolabın dışarıdan sağlam görünmesi, içindeki vidaların eksiksiz olduğu anlamına gelmez. Beton dökülmeden önce kolon donatısı da yalnız uzaktan düzgün görünmesine göre kabul edilmez.</p>
+<p>Duvar sıvandıktan sonra içinden geçen boruyu göremezsiniz. Kolondaki demir de beton dökülünce gözden kaybolur; eksik etriye dökümden önce yakalanmalıdır.</p>
 </aside>
 
 ## Demir gelince

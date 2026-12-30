@@ -9,6 +9,10 @@ tags: [abdichtung, bad, fliesen, nassraum]
 
 Eine Fliese lässt kein Wasser durch, ein Fliesenboden schon. Wasser findet den Weg durch Fugen, Ecken und den Rand des Ablaufs und blüht an der Decke des Nachbarn auf. Trocken hält das Bad nicht die Fliese, die Sie sehen, sondern die 2 Millimeter darunter.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Nach dem Duschen wischen Sie einen Tropfen vor der Tür weg; taucht er täglich wieder auf, liegt es nicht am Handtuch. Eine kleine Lücke am Ablauf oder Wandanschluss kann Wasser unter die Fliesen führen.</p>
+</aside>
+
 ## Wo wird abgedichtet?
 
 | Stelle | Höhe |

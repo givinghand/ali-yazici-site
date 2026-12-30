@@ -14,6 +14,10 @@ Vereinbaren Sie Umfang, Aufmaß und Zahlung vor Arbeitsbeginn. Verfolgen Sie Loh
 
 Die folgende Beispielordnung deckt jede Stufe ab, von der Vertragsvorbereitung bis zu Schlussrechnung und Freigabe der Sicherheit, auch für genehmigte Subunternehmer des Nachunternehmers.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Sagen Sie dem Handwerker nur „richten Sie das“, ohne Teil und Termin, reden Sie morgen wieder darüber. Auch beim Nachunternehmer notiert man Ort, Restleistung, Zuständigen und Frist statt mündlich zu mahnen.</p>
+</aside>
+
 Die Rechtsverweise sind türkisch (Arbeitsgesetz, Obligationengesetz, Handelsgesetz), die Logik gilt in den meisten Ländern.
 
 ## Übersicht auf einer Seite
@@ -35,7 +39,7 @@ Jede Entscheidung und jede Zahlung sollte auf einer Vertragsklausel beruhen; die
 
 Sagen Vertrag und Anlagen schon, was bei Verzug, strittigem Umfang, Arbeitsstopp oder unbezahlten Löhnen geschieht, folgen beide Seiten demselben Verfahren.
 
-Je weiter die Arbeit ist, desto schwerer lässt sich der Rest mit einer anderen Kolonne beenden. Bürgschaft, Einbehalt, Liste der Unterlagen und Fertigstellung durch Dritte werden deshalb vor der Unterschrift vereinbart, mit Sätzen nach den Kosten der Restarbeit. Zahlen Sie dem Maler am ersten Tag alles, weiß nur noch der Maler, wann das letzte Zimmer fertig wird. Auf der Baustelle ist es nicht anders.
+Je weiter die Arbeit ist, desto schwerer lässt sich der Rest mit einer anderen Kolonne beenden. Bürgschaft, Einbehalt, Liste der Unterlagen und Fertigstellung durch Dritte werden deshalb vor der Unterschrift vereinbart, mit Sätzen nach den Kosten der Restarbeit.
 
 ![Vertragssicherheit im Verlauf der Arbeit, mit und ohne schriftliche Regelungen](/yazilar/taseron/guvence-egrisi-de.svg)
 
@@ -233,7 +237,7 @@ Die folgenden Zeichen werden in der Wochenprüfung bewertet; bei 2 oder mehr rot
 | Polier / Vertreter | Beständig | Gewechselt | Telefon nicht erreichbar, Vertreter nicht vor Ort |
 | Offene NCR | Wenige, werden erledigt | Nehmen zu | Bleiben offen, werden zu Mitteilungen |
 
-Bei Rot startet Plan B: aktuelles Angebot und Verfügbarkeit aus dem Kreis der Ersatzfirmen für dieses Paket. Bei kritischen Paketen senken 2 Nachunternehmer, wo möglich, die Abhängigkeit von einer Quelle. Wie ein Ersatzrad: Meist liegt es nur im Kofferraum, aber nach der Panne ist es zu spät, eines zu suchen.
+Bei Rot startet Plan B: aktuelles Angebot und Verfügbarkeit aus dem Kreis der Ersatzfirmen für dieses Paket. Bei kritischen Paketen senken 2 Nachunternehmer, wo möglich, die Abhängigkeit von einer Quelle.
 
 ## 9. Mitteilungsstufen
 

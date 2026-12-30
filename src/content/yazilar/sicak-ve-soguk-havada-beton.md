@@ -12,7 +12,7 @@ Beton kurumaz, sertleşir. İçindeki çimento suyla tepkimeye girer ve bu tepki
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Yaz günü masadaki su bardağı rüzgârda daha hızlı boşalmasa da yüzeyindeki damlalar hızla kurur. Yeni dökülmüş betonun yüzeyi de güneş ve rüzgârda su kaybedebilir; kışın ise soğuk başka bir risk doğurur.</p>
+<p>Yaz günü balkona astığınız çamaşır bir saatte kurur; yeni dökülmüş betonun yüzeyi de güneşte ve rüzgârda suyunu hızla kaybeder. Kışın ise tehlike tersidir: içindeki su donabilir.</p>
 </aside>
 
 ## Sıcaklık tablosu

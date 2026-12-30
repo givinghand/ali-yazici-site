@@ -20,5 +20,5 @@ Temsili durumları gerçek bir proje, müşteri olayı veya yazarın yaşadığ�
 
 - Yazılarda anlatı, ilgili açıklamanın yanında `<aside class="anlati" aria-label="Kısa örnek"><p>…</p></aside>` olarak bulunur. Her alıntı veya tutanak bu sınıfı almaz.
 - Sözlük örnekleri `src/data/anlatilar.ts` içinde terim kimliğiyle, araç/şablon/malzeme örnekleri `src/data/sayfa-anlatilari.ts` içinde tutulur. Sayfalar bunları `Anlati.astro` ile gösterir.
-- Anlatılar sıcak kâğıt tonlu, başlıksız kartlarda; serif yazı ailesi ve belirgin ilk harfle gösterilir. Açık ve koyu temada okunurluğu koruyun. Animasyon veya otomatik hareket eklemeyin.
-- Yeni bir Türkçe belge eklendiğinde örneği de yazın. Çeviri sayfasına Türkçe anlatı taşımayın; diğer diller için ayrıca editoryal çeviri gerekir.
+- Anlatılar sarı tonlu, “Gündelik hayattan” etiketli kartlarda; serif yazı ailesi ve belirgin ilk harfle gösterilir. Açık ve koyu temada okunurluğu koruyun. Animasyon veya otomatik hareket eklemeyin.
+- Yeni bir Türkçe belge eklendiğinde örneği de yazın ve 6 dile çevirin: yazı çevirisine aynı yerde `anlati` kartı, sözlük ve sayfa notlarına `src/data/anlati-ceviri/<dil>.json` içinde `s:<terim>` ya da `p:<sayfa>` anahtarı. Kart etiketi sayfanın diline göre `global.css` içinden gelir.

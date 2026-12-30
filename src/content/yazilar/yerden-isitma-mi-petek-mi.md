@@ -12,7 +12,7 @@ Radyatörlü sistemler ve yerden ısıtma, tepki süresi ve çalışma sıcaklı
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Hafta sonu yalnız iki saat kullandığınız bir odayı ısıtmakla bütün gün yaşadığınız salonu sıcak tutmak aynı ihtiyaç değildir. Birinde hızlı tepki, diğerinde düzenli konfor daha çok önem taşır.</p>
+<p>İnce tava ocakta hemen ısınır, hemen soğur; döküm tencere geç ısınır ama sıcaklığını uzun süre tutar. Petek tavaya, yerden ısıtma tencereye benzer.</p>
 </aside>
 
 ## Karşılaştırma

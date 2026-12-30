@@ -12,7 +12,7 @@ El equipo de control une las mediciones de la obra con el programa, el presupues
 
 El *teknik ofis* turco reúne papeles que en otros países suelen repartirse entre quien mide, quien controla costes, quien planifica y quien lleva los documentos.
 
-La obra y la oficina técnica siguen el mismo trabajo en registros distintos. La obra cocina; la oficina técnica lleva la lista de la compra, la receta y la cuenta. Sin una, la otra pasa hambre o pierde dinero.
+La obra y la oficina técnica siguen el mismo trabajo en registros distintos.
 
 ## Un muro, 4 registros
 
@@ -49,11 +49,15 @@ Planificar el orden y las fechas y seguir los retrasos. Lo básico en [programa 
 
 ### 6. Costes e informes
 
-Comparar lo gastado con lo hecho, prever la caja e informar cada mes. Las herramientas: [flujo de caja y curva S](/es/posts/cash-flow-and-s-curve) y [análisis del valor ganado](/es/posts/earned-value-analysis-evm). Es mirar la tarjeta a mitad de mes en vez de abrir el extracto al final y preguntarse «¿en qué se me ha ido todo?»
+Comparar lo gastado con lo hecho, prever la caja e informar cada mes. Las herramientas: [flujo de caja y curva S](/es/posts/cash-flow-and-s-curve) y [análisis del valor ganado](/es/posts/earned-value-analysis-evm).
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si el día 15 el banco avisa de que el gasto en comida ya ha subido, recorta sin esperar a fin de mes. El control de costes de la oficina técnica muestra las desviaciones antes de acabar la obra.</p>
+</aside>
 
 ### 7. Control documental
 
-Tener en orden planos, revisiones, cartas y actas para que nadie construya con una revisión antigua. Vea [control documental y revisiones](/es/posts/construction-document-control-and-revisions). Un cocinero con la edición antigua de la receta no es mal cocinero, pero el plato sale mal igual.
+Tener en orden planos, revisiones, cartas y actas para que nadie construya con una revisión antigua. Vea [control documental y revisiones](/es/posts/construction-document-control-and-revisions).
 
 ### 8. Adicionales y cierre
 
@@ -64,8 +68,6 @@ Formar [precios unitarios nuevos](/es/posts/variations-and-new-unit-rates) para 
 El mejor ejercicio para quien llega a la oficina técnica es un paquete pequeño pero completo. Se puede montar en 5 días en torno a una sola partida de muro:
 
 <div data-gorsel="paket"></div>
-
-No se aprende a nadar con un libro, ni el primer día en mitad del mar. Este paquete es la parte de la piscina donde se hace pie.
 
 Si hay una obra en fase de viabilidad, añada una sexta línea: elija la clase y el grupo del edificio en la [herramienta de coste por m²](/es/tools/building-unit-cost) y justifíquelo en una frase. Al revisar el paquete, busque detrás de cada cifra el plano o el precio.
 

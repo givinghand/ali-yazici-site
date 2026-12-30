@@ -9,6 +9,10 @@ tags: [toit, pente-de-toit, tuiles, métré, osb]
 
 Le toit est le parapluie de la maison. Un peu incliné, l’eau file sur le côté ; trop plat, elle s’accumule, trop raide, il prend le vent. La pente cherche le même équilibre.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Mesurée à la règle sur une carte, la côte paraît courte, mais vos jambes sentent la pente. La surface en plan d’un toit n’est pas non plus sa surface inclinée à couvrir.</p>
+</aside>
+
 ## Les types de toits
 
 | Toit | À quoi ressemble-t-il ? | Quand le choisir ? |

@@ -12,6 +12,10 @@ El trabajo de mayo se aprobó en junio. Si el dinero llega en julio, ¿qué mes 
 
 Los 3 meses son correctos, porque 3 informes describen 3 hechos distintos. La confusión empieza cuando a todos se los llama «el pago de mayo». Los contratos, fechas e importes de abajo son ejemplos, sin IVA. El compromiso, la boda y la luna de miel tienen cada uno su fecha; si alguien pregunta «¿cuándo fue?», primero hay que saber a cuál se refiere.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si cobra el día 20 y el alquiler vence el 5, acabar el mes en positivo no financia esos quince días. En obra, la fecha de aprobación y la del ingreso también pueden no coincidir.</p>
+</aside>
+
 ## 6 fechas en una línea
 
 El contrato A no tiene anticipo ni descuentos. La certificación n.º 5 avanza así:
@@ -21,7 +25,7 @@ El contrato A no tiene anticipo ni descuentos. La certificación n.º 5 avanza a
 | 31 de mayo | 3 de junio | 12 de junio | 15 de junio | 15 de julio | 17 de julio |
 | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL |
 
-De la medición al dinero pasaron 47 días: 12 para medición, solicitud y aprobación, 3 para la factura, 30 de plazo de pago y 2 de retraso. Para acortarlo, mire primero qué parte es larga. El plazo de pago está en el contrato; los primeros 12 días dependen en gran parte de usted. Antes de quejarse de que la comida tarda, mire a qué hora la pidió.
+De la medición al dinero pasaron 47 días: 12 para medición, solicitud y aprobación, 3 para la factura, 30 de plazo de pago y 2 de retraso. Para acortarlo, mire primero qué parte es larga. El plazo de pago está en el contrato; los primeros 12 días dependen en gran parte de usted.
 
 ## ¿Qué informe, qué mes?
 
@@ -69,7 +73,7 @@ Los 2 contratos juntos, en TL, sin la retención:
 
 Pendiente a fin de mes = pendiente anterior + neto aprobado − cobrado. En julio: 1.000.000 + 900.000 − 1.000.000 = 900.000 TL. Lo cobrado suma 1.900.000 TL y el trabajo 2.200.000 TL; los 300.000 TL de diferencia son el descuento del anticipo y la retención.
 
-La columna «cobrado» va al cálculo del [flujo de caja y curva S](/es/posts/cash-flow-and-s-curve). Si pone ahí «trabajo hecho», en junio empezará a gastar dinero que no tiene. Una certificación aprobada no es dinero en la cartera; en la caja no aceptan una carta de aprobación.
+La columna «cobrado» va al cálculo del [flujo de caja y curva S](/es/posts/cash-flow-and-s-curve). Si pone ahí «trabajo hecho», en junio empezará a gastar dinero que no tiene.
 
 ## Modificados pendientes de aprobar
 

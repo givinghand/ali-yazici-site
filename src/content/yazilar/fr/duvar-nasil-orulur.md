@@ -7,7 +7,11 @@ date: 2026-12-28
 tags: [mur, brique, béton-cellulaire, pierre-ponce, linteau]
 ---
 
-Le sort d’un mur s’écrit au premier rang. 1 cm d’erreur y devient, 3 mètres plus haut, une bosse que l’enduiseur doit cacher. C’est le premier bouton de chemise mal mis : on s’en aperçoit au col.
+Le sort d’un mur s’écrit au premier rang. 1 cm d’erreur y devient, 3 mètres plus haut, une bosse que l’enduiseur doit cacher.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Un premier bouton mal mis décale toute la chemise. Si le premier rang du mur n’est pas de niveau, rattraper au mortier plus haut abîme le parement et la baie de porte.</p>
+</aside>
 
 ## Quel matériau ?
 

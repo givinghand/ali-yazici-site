@@ -12,6 +12,10 @@ Die Preisgleitung lässt sich auf 2 Arten berechnen: mit dem allgemeinen Index o
 
 Wird ein Index aus dem falschen Monat oder der falschen Reihe gewählt, stimmt die Formel, das Ergebnis trotzdem nicht. Der [Rechner für die Preisgleitung](/de/tools/price-escalation) lädt die Indizes der gewählten Monate; vergleichen Sie die Codes mit Ihren Vergabeunterlagen. Die Idee dahinter ist einfach: Kostete das Brot bei der Vergabe 10 und bei der Ausführung 15, sagt die Formel, wer die 5 dazwischen zahlt.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Vergleichen Sie den Preis vom Vormonat mit heute, achten Sie auf gleiches Produkt, gleiche Menge und richtiges Datum. Auch bei der Preisgleitung wählt man keine beliebige Inflationsrate.</p>
+</aside>
+
 ## Die Formel
 
 **F = An × B × (Pn − 1)**
@@ -19,8 +23,6 @@ Wird ein Index aus dem falschen Monat oder der falschen Reihe gewählt, stimmt d
 - **An:** der Abrechnungsbetrag, für den die Gleitung gilt. Der Wert der Arbeit zu Vertragspreisen, die nach freigegebenem Plan in diesem Monat fällig ist.
 - **B:** ein fester Beiwert, **0,90**. Die Gleitung wird für 90 % der Zahlung berechnet; die übrigen 10 % gelten als Gewinn des Auftragnehmers und erhalten keine.
 - **Pn:** der Gleitbeiwert. Er zeigt als gewichteten Wert, wie viel teurer die Kosten vom Vergabemonat bis zum Ausführungsmonat geworden sind.
-
-Lesen Sie Pn als Teuerung Ihres Einkaufskorbs. Bei Pn = 1,20 kostet derselbe Korb 20 % mehr als am Tag der Ausschreibung.
 
 ## Wie entsteht Pn?
 

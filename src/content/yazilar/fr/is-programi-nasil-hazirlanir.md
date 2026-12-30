@@ -6,7 +6,12 @@ answer: "Pour établir un planning, définissez d'abord le périmètre et décou
 date: 2026-12-29
 tags: ["planlama"]
 ---
-Le planning de travaux est le document qui montre quelle tâche sera réalisée, à quel moment, dans quel ordre et avec quels moyens. En anglais, on parle de construction programme of works ou de work program. Il ressemble à une recette de cuisine : la liste des ingrédients ne suffit pas, il faut aussi savoir ce qui va sur le feu en premier. Voici comment bâtir un planning à partir de zéro et le tenir à jour sur le chantier.
+
+Le planning de travaux est le document qui montre quelle tâche sera réalisée, à quel moment, dans quel ordre et avec quels moyens. En anglais, on parle de construction programme of works ou de work program. Voici comment bâtir un planning à partir de zéro et le tenir à jour sur le chantier.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>En cuisine, la liste des ingrédients ne suffit pas : le concentré vient après l’oignon doré, le riz se sert après avoir reposé. Un planning ajoute de même l’ordre et la durée à la liste des tâches.</p>
+</aside>
 
 ## Avant de commencer
 
@@ -25,7 +30,11 @@ Visitez aussi le site. L'accès, les zones de stockage, l'emplacement de la grue
 
 La première étape est la structure de découpage du projet. Désignée en anglais par le sigle WBS, pour Work Breakdown Structure, c'est une arborescence qui divise le projet en parties faciles à gérer. Le projet est au sommet ; en dessous viennent les grands postes tels que terrassement, fondations, gros œuvre, toiture, lots techniques, second œuvre et aménagements extérieurs, puis les tâches une à une.
 
-Une tâche doit être un travail dont on voit clairement le début et la fin sur le chantier. Le gros œuvre est un intitulé trop large ; le coffrage, le ferraillage et le bétonnage du plancher du 2e étage, eux, peuvent être suivis. Consacrer une ligne à chaque clou rend aussi le planning illisible. Pensez au choix d'une échelle de carte : assez près pour voir la route, assez loin pour ne pas perdre la vue d'ensemble.
+Une tâche doit être un travail dont on voit clairement le début et la fin sur le chantier. Le gros œuvre est un intitulé trop large ; le coffrage, le ferraillage et le bétonnage du plancher du 2e étage, eux, peuvent être suivis. Consacrer une ligne à chaque clou rend aussi le planning illisible.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Sur une carte, vous zoomez pour voir votre rue et dézoomez pour voir la ville. Les tâches d’un planning doivent aussi être assez détaillées pour être suivies.</p>
+</aside>
 
 ## Calculer les durées
 

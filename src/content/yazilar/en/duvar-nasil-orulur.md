@@ -7,7 +7,11 @@ date: 2026-12-28
 tags: [wall, brick, aerated-concrete, pumice-block, lintel]
 ---
 
-The fate of a wall is written in the first course. A 1 cm error there becomes, 3 metres up, a hump that the plasterer has to hide. It is like getting the first button of a shirt wrong: you notice when you reach the collar.
+The fate of a wall is written in the first course. A 1 cm error there becomes, 3 metres up, a hump that the plasterer has to hide.
+
+<aside class="anlati" aria-label="Short example">
+<p>Button your shirt wrong at the first button and the shift carries to the last. If the first course of a wall is out of level, patching it with mortar higher up spoils the face and the door opening.</p>
+</aside>
 
 ## Which material?
 

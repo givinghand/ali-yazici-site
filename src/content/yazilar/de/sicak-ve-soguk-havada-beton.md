@@ -9,6 +9,10 @@ tags: [beton, nachbehandlung, schalung, kälte, hitze]
 
 Beton trocknet nicht, er erhärtet. Der Zement reagiert mit Wasser, und diese Reaktion hängt stark von der Temperatur ab. Denken Sie an Hefe: In der Wärme geht sie auf, in der eiskalten Küche schläft sie, in kochendem Wasser stirbt sie.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>An Sommertagen trocknet Wäsche auf dem Balkon in einer Stunde; ebenso schnell verliert frischer Beton in Sonne und Wind Wasser. Im Winter droht das Gegenteil: Das Wasser darin kann gefrieren.</p>
+</aside>
+
 ## Temperaturtabelle
 
 | Luft | Was geschieht? | Was tun? |

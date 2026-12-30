@@ -13,6 +13,10 @@ On projects in Istanbul, Doha, Auckland and İzmir, I kept returning to the same
 
 **First time here?** Pick your topic on the [posts](/en/posts) page: technical office, site, reinforced concrete, steel or automated warehouses. Look up unfamiliar terms in the [glossary](/en/glossary), and open the [tools](/en/tools) when you need to calculate.
 
+<aside class="anlati" aria-label="Short example">
+<p>If your neighbour is about to start the same renovation, you say “ask this first, or you will regret it”. The notes on this site are written to share what is worth knowing up front on site and in the technical office.</p>
+</aside>
+
 ## What you will find here
 
 - **Posts:** Worked examples and site notes on planning, payments, tendering and quality.

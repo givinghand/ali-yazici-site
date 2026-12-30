@@ -12,6 +12,10 @@ Le sous-traitant a envoyé le dossier, la maîtrise d’œuvre a approuvé le mo
 
 En turc, les 3 peuvent s’appeler « hakediş » : le hakediş a été remis, approuvé, payé. La correspondance anglaise a un nom pour chaque étape. Un mauvais mot peut faire passer pour approuvé un montant qui ne l’est pas. Les messages ci-dessous sont des exemples. Pensez à un colis : « expédié », « en agence » et « entre mes mains » parlent de la même boîte, mais un seul des 3 permet de l’ouvrir.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Si vous croyez un colis livré le jour de l’envoi, le destinataire attend à la porte. Une situation de travaux envoyée à l’étranger passe aussi par préparation, approbation et paiement.</p>
+</aside>
+
 ## 3 étapes, 3 mots
 
 | En turc | Ce qui s’est passé | En anglais | Écrit par |

@@ -12,6 +12,10 @@ Dem Lkw fehlen offenbar 8 Teile. Was das bedeutet, lässt sich erst sagen, wenn 
 
 „Es fehlen 8 Teile“ sagt dem Polier nicht, an welche Achse er gehen soll. Er braucht eine Liste, die Modul für Modul zeigt, was vollständig ist. Die Lieferliste unten ist ein Beispiel; weder Codes noch Mengen stammen aus einem echten Projekt. Denken Sie an den Möbelaufbau mit einer fehlenden Schraube. Wichtiger als die Zahl der Schrauben in der Tüte ist, welche Tür nun nicht hängt.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Beim Aufbau des neuen Schranks fehlt ein Scharnier: Die anderen hundert Teile sind da, doch die Tür hält nicht. So kann auch ein billiges fehlendes Verbindungsteil die Abnahme eines ganzen Regalfelds stoppen.</p>
+</aside>
+
 ## 3 Arten von Fehlmengen
 
 Nicht jedes offene Teil wurde beim Verladen vergessen:

@@ -6,7 +6,12 @@ answer: "The main payments when building a house are the building construction f
 date: 2026-12-29
 tags: ["maliyet"]
 ---
-When people budget for a house, they work out the steel, concrete and labour, but the municipal cashier is often left to the end. Yet without some of these payments you cannot get a building permit or an occupancy permit. Think of the fees as toll booths on a journey: you pass one at each stage, and if you are unprepared, you wait there. Below I explain in order which payment comes up when.
+
+When people budget for a house, they work out the steel, concrete and labour, but the municipal cashier is often left to the end. Yet without some of these payments you cannot get a building permit or an occupancy permit. Below I explain in order which payment comes up when.
+
+<aside class="anlati" aria-label="Short example">
+<p>A family budgets only for the hotel and forgets the road tolls and parking; on day one the cash already falls short.</p>
+</aside>
 
 ## The logic behind the payments
 

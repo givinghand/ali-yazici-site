@@ -14,7 +14,7 @@ Yüzdeyi hesaplamadan önce 2 şeyi yazın: testin nerede başlayıp nerede bitt
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Telefonunuz bir saat çalışmadığında servis “bir saatlik arıza” der; siz o sırada internet kesildiğini hatırlarsınız. Süre aynı, neden farklıdır.</p>
+<p>Elektrik kesildiği için duran çamaşır makinesine “bozuk” demezsiniz. Testte de 15 dakikalık duruşun nedeni yazılmazsa süre makinenin arızası sayılabilir.</p>
 </aside>
 
 ## Önce test sınırı

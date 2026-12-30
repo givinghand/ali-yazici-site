@@ -9,6 +9,10 @@ tags: [revoco-de-yeso, revoco, pintura, mediciones, acabados]
 
 La pintura es el maquillaje de la pared y el yeso es la piel. Sobre piel mojada el maquillaje se corre, y eso le pasa a la pintura puesta antes de que seque el yeso.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>En su casa nueva quiere pintar la pared por la mañana y colgar un cuadro por la tarde. La pintura parece seca, pero la humedad de debajo aparece como ampollas días después.</p>
+</aside>
+
 ## ¿Qué revoco va en cada sitio?
 
 | Revoco | ¿Dónde? | Espesor |

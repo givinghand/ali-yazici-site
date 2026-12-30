@@ -9,6 +9,10 @@ tags: [aislamiento-exterior, aislamiento-térmico, eps, lana-de-roca, fachada]
 
 El aislamiento exterior es el abrigo del edificio. Si le falta un botón y lleva el hombro abierto, pasará frío por muy grueso que sea. En la fachada, esquinas, ventanas y juntas deciden antes que el grosor de la placa.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si lleva el abrigo abierto, la tela gruesa no le protege del todo. Aunque el aislamiento tenga el espesor correcto, las juntas abiertas en ventanas y vierteaguas dejan pasar frío y agua.</p>
+</aside>
+
 ## ¿Qué placa?
 
 | | EPS | XPS | Lana de roca |

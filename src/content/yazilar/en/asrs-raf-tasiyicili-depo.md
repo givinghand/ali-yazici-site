@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, rack-supported, steel-structure, earthquake, warehouse]
 ---
 
-In an ordinary warehouse the building comes first and the racking second. Here the order is reversed: the racking goes up, and the roof and façade are fixed to it. There is one structure instead of 2. This post shows what that structure carries and how it is counted in a preliminary estimate. It is like dressing the room around the bookcase instead of putting a bookcase in the room.
+In an ordinary warehouse the building comes first and the racking second. Here the order is reversed: the racking goes up, and the roof and façade are fixed to it. There is one structure instead of 2. This post shows what that structure carries and how it is counted in a preliminary estimate.
+
+<aside class="anlati" aria-label="Short example">
+<p>Imagine putting a roof on the uprights of your bookcase: they now carry not only books but also wind and snow. In a rack-supported warehouse, the rack is the building’s skeleton.</p>
+</aside>
 
 ## What the racking carries
 
@@ -30,7 +34,7 @@ The pallet layout inside is the same as in a [stacker crane warehouse](/en/posts
 4. Façade rails and roof trusses are fixed to the racking.
 5. The façade is clad, then the roof.
 
-Until the cladding is finished the racking stands in the open. Wind acts on it differently from the finished building, so the structural design must specify the temporary bracing. Think of holding a half-open umbrella in the wind: fully closed or fully open it behaves as expected, the tricky part is in between.
+Until the cladding is finished the racking stands in the open. Wind acts on it differently from the finished building, so the structural design must specify the temporary bracing.
 
 ## Seismic lines
 
@@ -67,7 +71,7 @@ These are preliminary values for when there is no project data. Once steel tonna
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Bring both budgets to the same scope. If you leave out the separate building frame next to the indoor racking, the rack-supported option looks more expensive than it is. Roof and façade cladding are needed in both. It would be like comparing the rent of a furnished flat with an empty one.
+Bring both budgets to the same scope. If you leave out the separate building frame next to the indoor racking, the rack-supported option looks more expensive than it is. Roof and façade cladding are needed in both.
 
 ## When to choose it
 

@@ -11,6 +11,10 @@ When the keys are handed over everyone smiles, a photo is taken, and nobody flus
 
 Take these with you: phone and charger, small spirit level, tape measure, torch, 1 marble, coloured tape, a bottle of water and a pen.
 
+<aside class="anlati" aria-label="Short example">
+<p>Buying a new phone, you do not go home after admiring the shiny box; you try the screen, charger and camera and note any fault there and then.</p>
+</aside>
+
 ## How to go round
 
 Go by day; a crooked wall shows in side light. Start at the entrance and go round all rooms keeping the wall on your right, so that you miss no corner. Stick tape beside each defect and take 2 photos, first from a distance and then close up.

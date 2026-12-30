@@ -30,6 +30,10 @@ At the first stage of an investment decision, the client and the contractor usua
 
 The proposed model is the method used in the first version of the [automated warehouse investment budget tool](/en/tools/asrs-turnkey) published on the author's site. This paper documents the rationale, assumptions and limitations of the method. Since then the tool has been broken down from 17 items to more than 100; the difference between the 2 versions for the same scenario is given in [Comparison with v11](#comparison-with-v11).
 
+<aside class="anlati" aria-label="Short example">
+<p>You are renewing the kitchen in a new home and the cabinet maker, worktop fitter and plumber have not quoted yet. You still give each job its own budget line and build a first total from the measurements you know and current price ranges.</p>
+</aside>
+
 ## Scope and definitions
 
 **Cost scope.** The result is an investment cost for a defined scope. The model covers fabrication and erection of the rack steel structure, stacker cranes and conveyors, floor rail and electrical infrastructure, anchoring and grouting, fire detection and suppression, software, engineering, project management, transport and commissioning. Land, ground improvement, the raft foundation and office buildings are excluded; in the illustrative scenario, roof and wall cladding and engineering are switched off as well.

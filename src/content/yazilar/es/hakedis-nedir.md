@@ -12,6 +12,10 @@ Si a final del mes pasado había 80 m³ de hormigón medidos y a final de este 1
 
 La palabra turca es **hakediş**. Según la etapa puede ser la solicitud de pago, la valoración o el importe certificado. Seguimos primero la lógica de esa partida de hormigón y luego una tabla de 3 meses de fábrica de bloque.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Al pagar tres cajas de tomate las cuenta con el vendedor; si una ya estaba pagada, la descuenta.</p>
+</aside>
+
 ## Por qué existen
 
 Un edificio tarda meses, a veces años. Si el contratista cobrara solo al final, tendría que financiar mano de obra, materiales y máquinas todo ese tiempo. Por eso la obra se **mide y se paga por partes**, normalmente cada mes: se mide lo hecho hasta hoy y se paga. Ese documento es el hakediş. Al peluquero se le paga después de cada corte, no a final de año. La certificación es lo mismo, solo que antes las 2 partes cuentan juntas los pelos.
@@ -56,7 +60,7 @@ Marzo en 3 líneas:
 
 Si en marzo se hubiera visto que en febrero se midieron 50 m² de más, se corregiría la cantidad a origen y la diferencia se restaría del importe del mes.
 
-Este es el importe **bruto**. Con los descuentos se llega al importe **líquido** que se paga. Es como una nómina: la cifra de arriba alegra, con la de abajo se vive.
+Este es el importe **bruto**. Con los descuentos se llega al importe **líquido** que se paga.
 
 ## Descuentos: de bruto a líquido
 

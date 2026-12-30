@@ -12,9 +12,13 @@ Bei einem Ziel von 55.000 Paletten und gleicher Grundfläche steigt das Beispiel
 
 Ein automatisches Lager- und Bereitstellungssystem (**AS/RS**) nutzt die Höhe: Höhere Regale können auf derselben Grundfläche mehr Palettenplätze schaffen. Wir beginnen mit den Posten des Budgets und zerlegen dann diesen Vergleich. Die Gliederung entspricht dem [Budgetwerkzeug für automatische Lager](/de/tools/asrs-turnkey).
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>An zwei Supermarktkassen stehen je fünf Leute. An der einen kauft jeder nur ein Brot, an der anderen sind die Wagen randvoll. Gleich lange Schlange, ganz andere Wartezeit.</p>
+</aside>
+
 ## 1. Kapazität und Geometrie
 
-Palettenzahl, Palettenmaß und -gewicht, Gebäudehöhe und Gassenzahl bestimmen den Rest der Anlage. Mit der Höhe wächst die Kapazität je Quadratmeter, aber der Stahlbau wird schwerer und das Regalbediengerät teurer. Vergleichen Sie bei der Wahl der Höhe die gesparte Fläche mit dem zusätzlichen Stahl und den Maschinen. Das ist wie ein Haus aufzustocken: Das Grundstück kostet nichts extra, aber jede neue Etage lastet auf den Stützen darunter.
+Palettenzahl, Palettenmaß und -gewicht, Gebäudehöhe und Gassenzahl bestimmen den Rest der Anlage. Mit der Höhe wächst die Kapazität je Quadratmeter, aber der Stahlbau wird schwerer und das Regalbediengerät teurer. Vergleichen Sie bei der Wahl der Höhe die gesparte Fläche mit dem zusätzlichen Stahl und den Maschinen.
 
 ## 2. Regal und Stahlbau
 
@@ -30,15 +34,15 @@ Lagerverwaltung (WMS), Materialflusssteuerung (WCS/MFC), SPS und Inbetriebnahme 
 
 ## 5. Bauarbeiten
 
-Baugrunduntersuchung, Gründung und Bodenplatte, Ebenheitstoleranzen, Brandschutz (vor allem Sprinkler), Fassade und Dach, Elektroinfrastruktur. Bei einem AS/RS ist die Ebenheitstoleranz des Bodens viel enger als in einer gewöhnlichen Halle und wirkt auf die Betonkosten. Auch Bühnen und Zugangsgeräte für die Montage kommen als eigene Zeile ins Budget. Zu Hause schieben Sie eine gefaltete Serviette unter das kurze Tischbein. Bei einem 30 m hohen Regal geht das nicht: Aus ein paar Millimetern am Boden werden oben Zentimeter.
+Baugrunduntersuchung, Gründung und Bodenplatte, Ebenheitstoleranzen, Brandschutz (vor allem Sprinkler), Fassade und Dach, Elektroinfrastruktur. Bei einem AS/RS ist die Ebenheitstoleranz des Bodens viel enger als in einer gewöhnlichen Halle und wirkt auf die Betonkosten. Auch Bühnen und Zugangsgeräte für die Montage kommen als eigene Zeile ins Budget.
 
 ## 6. Indizes und Währung
 
-In den Monaten zwischen Angebot, Vertrag und Übergabe ändern sich Wechselkurse und Preisindizes. In der Türkei verfolgt man für örtliche Posten TÜFE und Yİ-ÜFE und für importierte Anlagen den Eurokurs; Bindefrist und Preisanpassungsklausel sollten zu diesem Risiko passen. Deshalb liest das Werkzeug den Kurs der türkischen Zentralbank und die Indizes aus aktuellen Daten. Wer heute ein Angebot einholt und erst in 6 Monaten unterschreibt, will beim Gemüsehändler Tomaten zum Preis vom letzten Winter.
+In den Monaten zwischen Angebot, Vertrag und Übergabe ändern sich Wechselkurse und Preisindizes. In der Türkei verfolgt man für örtliche Posten TÜFE und Yİ-ÜFE und für importierte Anlagen den Eurokurs; Bindefrist und Preisanpassungsklausel sollten zu diesem Risiko passen. Deshalb liest das Werkzeug den Kurs der türkischen Zentralbank und die Indizes aus aktuellen Daten.
 
 ## 7. Gewinn, Risiko, Steuer
 
-Gemeinkosten, Gewinn, Risikozuschlag und Mehrwertsteuer kommen zuletzt. Ist der Umfang unklar (etwa ob das Gebäude enthalten ist oder wer den Brandschutz stellt), wächst der Risikozuschlag. Listen Sie vor der Anfrage in einer Tabelle auf, was enthalten ist und was nicht. Ein Angebot ohne festgelegten Umfang ist wie ein Abendessen, bei dem niemand gesagt hat, wer zahlt. Bis die Rechnung kommt, sind alle bester Laune.
+Gemeinkosten, Gewinn, Risikozuschlag und Mehrwertsteuer kommen zuletzt. Ist der Umfang unklar (etwa ob das Gebäude enthalten ist oder wer den Brandschutz stellt), wächst der Risikozuschlag. Listen Sie vor der Anfrage in einer Tabelle auf, was enthalten ist und was nicht.
 
 ## 6 oder 8 Gassen
 

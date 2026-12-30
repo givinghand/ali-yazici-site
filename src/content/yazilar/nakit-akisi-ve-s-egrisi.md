@@ -25,6 +25,10 @@ Her iş kalemine bütçedeki karşılığı atanır. Aktivite süresince harcama
 
 Projenin başında hazırlık ve mobilizasyon nedeniyle harcama yavaş artar, ortada imalatlar paralel yürüdüğü için hızlanır, sonda ince işler ve kabul süreçleriyle yine yavaşlar. Kümülatif harcamanın zamana göre grafiği bu yüzden "S" biçimindedir. Eğrinin beklenmedik bir şekli (örneğin başta çok dik), programda ya da bütçe dağılımında bir sorun olduğunu gösterebilir. Eğrinin biçimini proje türü ve işlerin zamana dağılımı belirler; her proje aynı profili izlemek zorunda değildir.
 
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Ev taşırken ilk gün koli toplarsınız, ortadaki günlerde kamyon, hamal ve masraf üst üste biner, son gün birkaç raf kalır. Harcamayı toplayıp çizince çıkan S harfi bundandır.</p>
+</aside>
+
 ## 3. Tahsilat hangi ayda?
 
 Hakediş hangi ayda tahsil edilir? Harcama yapıldığı ay çıkar; hakediş ise genellikle bir sonraki ay onaylanır ve ödemesi sonra gelir. Bu gecikmeye ek olarak:

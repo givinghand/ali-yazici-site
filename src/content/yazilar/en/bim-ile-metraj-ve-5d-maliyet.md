@@ -12,6 +12,10 @@ BIM (Building Information Modelling) keeps a 3-dimensional model together with q
 
 Before using model quantities for payment, check the measurement rules in the contract. The same concrete can be measured twice where a beam meets a slab. Pick one floor first and compare the model volume with the drawing. Once you can explain the difference, apply the calculation to the other floors. Think of the wedding guest who is on both the bride’s list and the groom’s: one person turns up, and you have paid for 2 plates.
 
+<aside class="anlati" aria-label="Short example">
+<p>The recipe says one kilo of tomatoes; at the market you also allow for the bruised and trimmed bits. The concrete volume in the model is like the recipe; order and payment quantities are settled by site measurement.</p>
+</aside>
+
 ## Model take-off
 
 - **Speed:** Concrete, formwork, wall and finish quantities come from the model in one list.
@@ -43,7 +47,7 @@ In revision A the model and the manual measurement agree; the error only shows i
 
 ## Classification
 
-To link model elements to the item list, a common **classification** is needed. If each element is assigned an item code or cost code, the quantity from the model can be multiplied by the [unit rate](/en/posts/how-to-do-unit-rate-analysis) of that item. Compare the units on both sides first: if the item is priced per m² and the model works in m³, the result is meaningless. The code does what a barcode does in a shop; get it wrong and the till rings up a television instead of tomatoes.
+To link model elements to the item list, a common **classification** is needed. If each element is assigned an item code or cost code, the quantity from the model can be multiplied by the [unit rate](/en/posts/how-to-do-unit-rate-analysis) of that item. Compare the units on both sides first: if the item is priced per m² and the model works in m³, the result is meaningless.
 
 ## 4D and 5D
 

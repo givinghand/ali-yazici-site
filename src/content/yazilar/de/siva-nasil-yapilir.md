@@ -6,7 +6,12 @@ answer: "Zum Verputzen wird der Untergrund gereinigt und vorgenässt oder grundi
 date: 2026-12-29
 tags: ["siva"]
 ---
+
 Putz ist wie eine Jacke für die Wand: Er verdeckt Unebenheiten, schützt die Oberfläche und bereitet sie für den Anstrich vor. Ob die Jacke gut sitzt, hängt von der Vorbereitung darunter ab. Im Folgenden erkläre ich die Arbeit in der Reihenfolge auf der Baustelle, von der Untergrundvorbereitung bis zur Nachbehandlung. Bei Mörtel oder Fertigputz gelten für Anmachwasser, Schichtdicke und Wartezeit die Angaben auf dem Sack und im technischen Merkblatt.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Vor dem Streichen ziehen Sie einen alten Nagel; eine neue Steckdose nach dem Anstrich beschädigt die Fläche wieder. Auch beim Putz müssen Leitungen und Dosen vorher feststehen.</p>
+</aside>
 
 ## Vor dem Start
 
@@ -28,7 +33,11 @@ Saugende Untergründe wie Ziegel werden vor dem Auftrag vorgenässt; das Wasser 
 
 ## Putzleisten anlegen
 
-Eine Putzleiste ist ein vorab angelegter Führungsstreifen aus Putz, damit die Wand eben wird. Stellen Sie sich Eisenbahnschienen vor: Die Latte gleitet auf diesen Schienen, und die Fläche entsteht in der Ebene, die sie vorgeben. Zuerst wird die Wand mit Schnur, Lot oder Laser geprüft und der am weitesten vorstehende Punkt gesucht. Die Putzdicke wird nach diesem Punkt festgelegt.
+Eine Putzleiste ist ein vorab angelegter Führungsstreifen aus Putz, damit die Wand eben wird. Zuerst wird die Wand mit Schnur, Lot oder Laser geprüft und der am weitesten vorstehende Punkt gesucht. Die Putzdicke wird nach diesem Punkt festgelegt.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Der Zug fährt auf Schienen; die Latte gleitet ebenso zwischen zwei Putzlehren, und so entsteht die ebene Wand.</p>
+</aside>
 
 In den oberen und unteren Ecken der Wand setzt man kleine Mörtel- oder Gipsbatzen (Putzpunkte) und bringt sie in eine Ebene. Dazwischen wird eine Schnur gespannt und Zwischenpunkte werden gesetzt. Dann verbindet man die unteren und oberen Punkte mit senkrechten Streifen. Der Abstand zwischen den Putzleisten bleibt kürzer als die verwendete Latte, damit diese bequem auf beiden Streifen aufliegt. Fertige Putzprofile aus Metall erfüllen denselben Zweck.
 

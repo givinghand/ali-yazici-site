@@ -6,7 +6,12 @@ answer: "Pour construire une maison, les principaux paiements sont la taxe de co
 date: 2026-12-29
 tags: ["maliyet"]
 ---
-Quand on établit le budget d'une maison, on calcule l'acier, le béton et la main-d'œuvre, mais la caisse de la mairie passe souvent en dernier. Or, sans certains de ces paiements, impossible d'obtenir le permis de construire ou le permis d'occupation. Voyez ces taxes comme les péages d'un voyage : vous en franchissez un à chaque étape et, si vous n'êtes pas préparé, vous y restez bloqué. Voici, dans l'ordre, à quel moment chaque paiement se présente.
+
+Quand on établit le budget d'une maison, on calcule l'acier, le béton et la main-d'œuvre, mais la caisse de la mairie passe souvent en dernier. Or, sans certains de ces paiements, impossible d'obtenir le permis de construire ou le permis d'occupation. Voici, dans l'ordre, à quel moment chaque paiement se présente.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Une famille ne prévoit que l’hôtel et oublie péages et parkings ; dès le premier jour, le compte n’y est plus.</p>
+</aside>
 
 ## La logique des paiements
 

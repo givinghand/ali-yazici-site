@@ -12,6 +12,10 @@ Il semble manquer 8 pièces au camion, mais on ne peut pas en mesurer l’effet 
 
 « Il manque 8 pièces » ne dit pas au chef d’équipe vers quel axe aller. Il lui faut une liste qui montre, module par module, ce qui est complet. La liste de livraison ci-dessous est un exemple ; aucun code ni aucune quantité ne vient d’un projet réel. Pensez à un meuble en kit auquel il manque une vis. Peu importe le nombre de vis dans le sachet : quelle porte ne peut pas être montée ?
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>En montant la nouvelle armoire, il manque une charnière : les cent autres pièces sont là, mais la porte ne tient pas. Un petit connecteur absent peut de même bloquer la réception de toute une travée.</p>
+</aside>
+
 ## 3 sortes de manques
 
 Une pièce ouverte n’a pas toujours été oubliée au chargement :

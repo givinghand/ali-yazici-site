@@ -8,11 +8,15 @@ updated: 2026-12-26
 tags: [AS/RS, FEM, EN 15512, EN 528, standards, racking, stacker-crane, automated-warehouse]
 ---
 
-An AS/RS specification should identify which standards apply to rack design, machinery and acceptance testing. A standard number next to an offer is not enough: for each clause write the edition, the quantity to be measured, the acceptance limit and who signs the result. Record the rack survey and the system performance test separately. Asking for “good quality” is like ordering a suit without giving the tailor your measurements: the suit arrives, and there is nothing to check the fit against.
+An AS/RS specification should identify which standards apply to rack design, machinery and acceptance testing. A standard number next to an offer is not enough: for each clause write the edition, the quantity to be measured, the acceptance limit and who signs the result. Record the rack survey and the system performance test separately.
 
 This post covers the documents found in automated storage and retrieval system (**AS/RS**) specifications. First comes the difference between FEM, EN and VDI, then a table that sorts the documents by job, with the scope and source of each one.
 
 > Note: the list was checked against the official publishers' pages in December 2026. Standards get revised; confirm the current edition with the publisher before you write it into a contract.
+
+<aside class="anlati" aria-label="Short example">
+<p>A restaurant kitchen may turn out ten plates a minute, but if the waiter can carry only two, guests do not see ten. A machine’s catalogue cycle time and the real pallet flow can differ in the same way.</p>
+</aside>
 
 ## FEM, EN and VDI basics
 
@@ -55,7 +59,7 @@ In everyday terms, EN is the highway code and FEM is the handbook good drivers w
 
 ### EN 15620 — Tolerances, deformations and clearances
 
-**What it does:** defines how out-of-plumb racking may be erected, how much it may deflect under load and what clearance must remain between pallet and rack. Single- and double-deep racking served by stacker cranes is in scope. Current edition **EN 15620:2021**. Think of a door and its frame: both can be perfectly made, but if nobody left a gap the door will not close.
+**What it does:** defines how out-of-plumb racking may be erected, how much it may deflect under load and what clearance must remain between pallet and rack. Single- and double-deep racking served by stacker cranes is in scope. Current edition **EN 15620:2021**.
 
 **Key detail:** the standard does not cover tolerances of the stacker crane or the floor; write the project's measuring basis and the applicable document for floor and settlement criteria separately in the specification.
 
@@ -138,7 +142,7 @@ An AS/RS is **machinery** and must carry a CE mark. The [Machinery Directive 200
 - **FM data sheets (especially DS 8-9):** insurer FM's in-rack sprinkler rules; [free access](https://www.fm.com/resources/fm-data-sheets)
 - **NFPA 13:** the US sprinkler standard; [NFPA 13 page](https://www.nfpa.org/codes-and-standards/nfpa-13-standard-development/13)
 
-Which rule applies is often decided by the **insurer**; that choice changes rack layout and in-rack sprinkler cost directly, so settle it at tender stage. I covered the cost effect in the [aisle comparison](/en/posts/what-drives-asrs-warehouse-cost). Leave this decision to the end and you are the homeowner who calls the plumber after painting the walls.
+Which rule applies is often decided by the **insurer**; that choice changes rack layout and in-rack sprinkler cost directly, so settle it at tender stage. I covered the cost effect in the [aisle comparison](/en/posts/what-drives-asrs-warehouse-cost).
 
 ## 5 specification tips
 

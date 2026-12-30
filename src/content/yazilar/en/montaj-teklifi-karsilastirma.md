@@ -10,7 +10,11 @@ tags: [bid, erection, subcontractor, steel, bid-comparison, unit-price, contract
 
 2 quotes for the same tonnage are 12% apart. The first includes the crane; the second charges even the operator separately.
 
-The tonne rate is one short number, so it gets read first. Yet the gap often comes from what the price includes rather than from the crew. Both quotes and all amounts below are illustrative. You know the cheap flight: ticket €30, bag €40, seat €15. In the end the airline you thought was expensive costs less.
+The tonne rate is one short number, so it gets read first. Yet the gap often comes from what the price includes rather than from the crew. Both quotes and all amounts below are illustrative.
+
+<aside class="anlati" aria-label="Short example">
+<p>Two removal firms seem to carry the same boxes; one prices in the stairs and packing, the other asks for extra at the door.</p>
+</aside>
 
 ## 2 quotes at first glance
 
@@ -24,7 +28,7 @@ A looks €24,000, or 12%, more expensive than B. Until the scope lists are open
 
 ## Level the scope
 
-Look for each item in both quotes and mark it “included”, “excluded” or “not stated”. Treat anything not stated as excluded and ask the bidder. The person who likes “not stated” best is the one who will be sending you the extras invoice.
+Look for each item in both quotes and mark it “included”, “excluded” or “not stated”. Treat anything not stated as excluded and ask the bidder.
 
 | Item | A | B | Added to A | Added to B |
 |---|---|---|---:|---:|

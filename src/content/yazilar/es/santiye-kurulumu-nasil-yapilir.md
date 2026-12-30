@@ -11,6 +11,10 @@ La obra es el taller donde se hace el trabajo. Un cocinero con la nevera en una 
 
 Una buena implantación pide 1 día más de reflexión la primera semana y ahorra tiempo cada día durante los 12 meses siguientes.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Una tienda nueva tiene rótulo y estantes llenos; sin luz no puede atender al primer cliente. En obra tampoco basta con colocar las casetas.</p>
+</aside>
+
 ## Primero el camino
 
 Empiece por el camión, no por la oficina. Un camión hormigonera mide unos 9–10 metros y salir marcha atrás es lento y difícil. Si puede, que entre por una puerta y salga por otra.

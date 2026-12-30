@@ -9,6 +9,10 @@ tags: [étanchéité, salle-de-bains, carrelage, pièce-humide]
 
 Un carreau est étanche, un sol carrelé ne l’est pas. L’eau passe par les joints, les angles et le bord du siphon, et fleurit au plafond du voisin. Ce qui garde la pièce au sec n’est pas le carreau visible, mais les 2 millimètres dessous.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Après la douche, vous épongez une goutte devant la porte ; si elle revient chaque jour, le problème n’est pas la serviette. Un petit défaut au siphon ou à l’angle peut conduire l’eau sous le carrelage.</p>
+</aside>
+
 ## Où l’appliquer ?
 
 | Endroit | Hauteur |

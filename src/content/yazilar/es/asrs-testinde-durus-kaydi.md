@@ -12,9 +12,13 @@ En una prueba de una hora el transelevador estuvo parado 5 minutos. Además espe
 
 Anote 2 cosas antes de calcular un porcentaje: dónde empieza y termina la prueba, y a quién corresponde cada parada. Los tiempos y porcentajes de abajo son de ejemplo y no proceden de ninguna instalación concreta.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>No llamamos averiada a una lavadora que se para por un apagón. Si en la prueba no se anota la causa de una parada de 15 minutos, puede cargarse como avería de la máquina.</p>
+</aside>
+
 ## El límite de la prueba
 
-Los mismos 10 minutos son espera externa o parada del sistema según dónde trace la línea. Si la comida llega tarde, ¿la culpa es del cocinero o del camarero? Si puntúa al cocinero, el servicio no es cosa suya; si puntúa el restaurante, el cliente pasó hambre igual.
+Los mismos 10 minutos son espera externa o parada del sistema según dónde trace la línea.
 
 ![Límite de medición en una prueba AS/RS: solo el transelevador y todo el almacén](/yazilar/saha/test-siniri-es.svg)
 
@@ -48,7 +52,7 @@ Los 2 resultados están bien calculados, pero responden a preguntas distintas. S
 
 ## Compruebe el denominador
 
-El error más común toma el numerador de una regla y el denominador de la otra. Si resta solo D1 y divide entre 60 minutos, obtiene (60 − 5) ÷ 60 = 91,7 %. Esa cifra no encaja en ninguna regla: la espera del palé ni se contó como parada ni se quitó del tiempo base. Es como apuntar a un alumno como ausente y además contarle un cero en la media: hay que elegir.
+El error más común toma el numerador de una regla y el denominador de la otra. Si resta solo D1 y divide entre 60 minutos, obtiene (60 − 5) ÷ 60 = 91,7 %. Esa cifra no encaja en ninguna regla: la espera del palé ni se contó como parada ni se quitó del tiempo base.
 
 Use esta comprobación: **tiempo en marcha + paradas contadas + tiempo excluido = tiempo de observación.** La regla A da 45 + 5 + 10 = 60 y la regla B da 45 + 15 + 0 = 60. Si la suma no cuadra, deténgase antes del porcentaje.
 

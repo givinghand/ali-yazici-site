@@ -10,7 +10,11 @@ tags: [estructura, coste por m², coste, coste unitario, licitación]
 
 Para un edificio de viviendas de 1.500 m² salen 2 importes distintos. La estimación de la estructura es de 9.964.411 TL. La base oficial de coste para los honorarios de proyecto, con el módulo 2026 del grupo III.B, es de 31.575.000 TL. Las 2 van sin IVA, y su diferencia no se puede leer como presupuesto de acabados.
 
-Los 2 cálculos tienen alcances y supuestos distintos. Mire la tabla de alcance antes de comparar los resultados. Uno es como el precio del chasis y el otro el precio de catálogo del coche terminado. No se puede restar y decir «así que esto cuestan los asientos».
+Los 2 cálculos tienen alcances y supuestos distintos. Mire la tabla de alcance antes de comparar los resultados.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Dos anuncios dicen “casa lista”: en uno solo están los muros; en el otro, cocina y puertas terminadas. Con los mismos metros, los precios hablan de trabajos distintos.</p>
+</aside>
 
 ## Un edificio, 2 cifras
 

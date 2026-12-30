@@ -14,13 +14,19 @@ Dass 60 % des Budgets ausgegeben sind, sagt wenig darüber, wie viel fertig ist
 
 Das ist die **Fertigstellungswertmethode** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Die Hälfte eines Buches bezahlt zu haben heißt nicht, die Hälfte gelesen zu haben. Auch das halbe Budget auszugeben heißt nicht, dass die halbe Arbeit fertig ist.</p>
+</aside>
+
 ## 3 Grundgrößen
 
 - **PV (Planwert):** Budgetwert der Arbeit, die nach Bauzeitenplan bis heute erledigt sein sollte. Er ist die Planlinie der [S-Kurve](/de/posts/cash-flow-and-s-curve).
 - **EV (Fertigstellungswert):** Budgetwert der bis heute **tatsächlich erledigten** Arbeit. Ausgeführte Menge × Einheitspreis im Budget.
 - **AC (Istkosten):** Der für die erledigte Arbeit tatsächlich ausgegebene Betrag.
 
-In der Küche gesprochen: PV ist Ihr Versprechen, dass um 6 Uhr der halbe Topf fertig ist, EV das, was um 6 wirklich gar ist, und AC das Geld, das Sie im Supermarkt gelassen haben.
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Sie fahren 200 Kilometer; nach zwei Stunden sollten es 100 sein, es sind 80, und der Tank ist leerer als erwartet. SPI sagt, wie weit Sie zurückliegen, CPI, wie teuer Sie den Sprit verbraucht haben.</p>
+</aside>
 
 ## Abweichungen und Kennzahlen
 
@@ -28,8 +34,6 @@ In der Küche gesprochen: PV ist Ihr Versprechen, dass um 6 Uhr der halbe Topf f
 - **Terminabweichung** SV = EV − PV. Ist sie negativ, liegen wir hinter dem Plan.
 - **CPI** = EV ÷ AC. Unter 1 bringt jede ausgegebene Lira weniger als eine Lira Leistung.
 - **SPI** = EV ÷ PV. Unter 1 geht es langsamer voran als geplant.
-
-Fällt der CPI unter 1, frisst der Bau Ihr Geld: 1 Lira geht raus, auf der Baustelle kommt weniger an. Über 1 können Sie ruhig so weitermachen. Der SPI ist Ihre Uhr; unter 1 laufen Sie dem Bus hinterher.
 
 ## Ein Beispiel
 

@@ -12,9 +12,13 @@ Im einstündigen Probelauf stand das RBG 5 Minuten. Außerdem wartete es 10 Minu
 
 Schreiben Sie 2 Dinge auf, bevor Sie einen Prozentsatz berechnen: wo der Test beginnt und endet und wem jeder Stillstand gehört. Die Zeiten und Quoten unten sind Beispiele und stammen aus keiner bestimmten Anlage.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Eine Waschmaschine, die bei Stromausfall stehen bleibt, nennen Sie nicht defekt. Wird im Test der Grund eines 15-minütigen Stillstands nicht notiert, kann er der Maschine angelastet werden.</p>
+</aside>
+
 ## Die Testgrenze
 
-Dieselben 10 Minuten werden zu externer Wartezeit oder zu Anlagenstillstand, je nachdem, wo Sie die Grenze ziehen. Kommt das Essen zu spät, ist dann der Koch schuld oder der Kellner? Bewerten Sie den Koch, zählt der Service nicht; bewerten Sie das Restaurant, saß der Gast trotzdem hungrig da.
+Dieselben 10 Minuten werden zu externer Wartezeit oder zu Anlagenstillstand, je nachdem, wo Sie die Grenze ziehen.
 
 ![Messgrenze im AS/RS-Test: nur das Regalbediengerät oder das ganze Lager](/yazilar/saha/test-siniri-de.svg)
 
@@ -48,7 +52,7 @@ Beide Ergebnisse sind richtig gerechnet, beantworten aber verschiedene Fragen. S
 
 ## Den Nenner prüfen
 
-Der häufigste Fehler nimmt den Zähler aus der einen und den Nenner aus der anderen Regel. Wer nur D1 abzieht und durch 60 Minuten teilt, erhält (60 − 5) ÷ 60 = 91,7 %. Diese Zahl passt zu keiner Regel: Das Warten auf die Palette wurde weder als Stillstand gezählt noch aus der Zeit herausgenommen. Das ist, als würde man einen Schüler als abwesend führen und ihm trotzdem eine Null in den Schnitt rechnen. Eines von beiden geht, nicht beides.
+Der häufigste Fehler nimmt den Zähler aus der einen und den Nenner aus der anderen Regel. Wer nur D1 abzieht und durch 60 Minuten teilt, erhält (60 − 5) ÷ 60 = 91,7 %. Diese Zahl passt zu keiner Regel: Das Warten auf die Palette wurde weder als Stillstand gezählt noch aus der Zeit herausgenommen.
 
 Prüfen Sie so: **Laufzeit + gezählter Stillstand + ausgenommene Zeit = Beobachtungszeit.** Regel A ergibt 45 + 5 + 10 = 60, Regel B 45 + 15 + 0 = 60. Stimmt die Summe nicht, hören Sie vor dem Prozentsatz auf.
 

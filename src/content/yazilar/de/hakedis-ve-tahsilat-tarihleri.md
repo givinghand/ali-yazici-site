@@ -12,6 +12,10 @@ Die Leistung vom Mai wurde im Juni freigegeben. Wenn das Geld im Juli kommt, wel
 
 Alle 3 Monate stimmen, denn 3 Berichte beschreiben 3 verschiedene Ereignisse. Verwirrend wird es, wenn alle „die Mai-Zahlung“ heißen. Verträge, Termine und Beträge unten sind Beispiele, die Beträge verstehen sich ohne Mehrwertsteuer. Verlobung, Hochzeit und Flitterwochen haben jeweils ihr eigenes Datum. Fragt jemand „Wann war das?“, müssen Sie erst wissen, was gemeint ist.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Kommt das Gehalt am 20., die Miete ist aber am 5. fällig, hilft ein Plus am Monatsende in diesen fünfzehn Tagen nicht. Auch auf der Baustelle liegen Freigabe und Geldeingang oft auseinander.</p>
+</aside>
+
 ## 6 Termine in einer Zeile
 
 Vertrag A hat keine Vorauszahlung und keine Abzüge. Abschlagsrechnung Nr. 5 läuft so:
@@ -21,7 +25,7 @@ Vertrag A hat keine Vorauszahlung und keine Abzüge. Abschlagsrechnung Nr. 5 lä
 | 31. Mai | 3. Juni | 12. Juni | 15. Juni | 15. Juli | 17. Juli |
 | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL | 1.000.000 TL |
 
-Vom Aufmaß bis zum Geld vergingen 47 Tage: 12 Tage für Aufmaß, Antrag und Freigabe, 3 für die Rechnung, 30 Zahlungsfrist und 2 Tage Verzug. Wer das verkürzen will, sieht zuerst nach, welcher Teil lang ist. Die Zahlungsfrist steht im Vertrag; die ersten 12 Tage liegen weitgehend in Ihrer Hand. Bevor man sich über das späte Essen beschwert, schaut man besser nach, wann man bestellt hat.
+Vom Aufmaß bis zum Geld vergingen 47 Tage: 12 Tage für Aufmaß, Antrag und Freigabe, 3 für die Rechnung, 30 Zahlungsfrist und 2 Tage Verzug. Wer das verkürzen will, sieht zuerst nach, welcher Teil lang ist. Die Zahlungsfrist steht im Vertrag; die ersten 12 Tage liegen weitgehend in Ihrer Hand.
 
 ## Welcher Bericht, welcher Monat?
 
@@ -69,7 +73,7 @@ Beide Verträge zusammen, in TL, ohne Sicherheitseinbehalt:
 
 Forderung am Monatsende = vorige Forderung + netto freigegeben − eingegangen. Für Juli: 1.000.000 + 900.000 − 1.000.000 = 900.000 TL. Eingegangen sind insgesamt 1.900.000 TL, geleistet 2.200.000 TL; die 300.000 TL dazwischen sind Vorauszahlungsabzug und Sicherheitseinbehalt.
 
-Die Spalte „Eingegangen“ geht in die Rechnung für [Cashflow und S-Kurve](/de/posts/cash-flow-and-s-curve). Setzen Sie dort stattdessen „Geleistet“ ein, geben Sie im Juni Geld aus, das Sie nicht haben. Eine genehmigte Rechnung ist kein Geld im Portemonnaie. An der Kasse nimmt niemand ein Genehmigungsschreiben.
+Die Spalte „Eingegangen“ geht in die Rechnung für [Cashflow und S-Kurve](/de/posts/cash-flow-and-s-curve). Setzen Sie dort stattdessen „Geleistet“ ein, geben Sie im Juni Geld aus, das Sie nicht haben.
 
 ## Nachträge ohne Freigabe
 

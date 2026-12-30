@@ -11,6 +11,10 @@ Las instalaciones son las venas de la casa; nadie las ve y todos notan cuando se
 
 Este artículo no sustituye al electricista ni al fontanero. Le ayuda a hacerles las preguntas correctas; el cálculo y el proyecto son de los ingenieros. Las cifras son la práctica común en Turquía: compruebe la norma de su país.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Imagine que el enchufe del hervidor queda detrás del mueble nuevo de la cocina. Funciona, pero no se puede usar, y moverlo obliga a romper la pared recién hecha.</p>
+</aside>
+
 ## Plano de enchufes
 
 Dibuje primero los muebles y después los enchufes. Un enchufe detrás del armario es como un calendario detrás de la nevera: existe, pero nadie lo usa.

@@ -14,7 +14,7 @@ Günlük görevleri bir döküm günü üzerinden anlatacağım; saat saat plan�
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Sabah çocukları okula bırakacak biri arabayı hazır eder, ama anahtarın kimde olduğunu ve yolun kapalı olup olmadığını da kontrol eder. Şantiye şefi de yalnız ekiplerin sahada olmasına bakmaz.</p>
+<p>Düğün evinde yemeği yapan, sandalyeyi dizen, misafiri karşılayan ayrıdır; yine de biri hepsinin saatine bakar. Şantiye şefi de ekiplerin sırasını, sorumluluğunu ve kaydını birlikte takip eder.</p>
 </aside>
 
 ## Kısaca şantiye şefi

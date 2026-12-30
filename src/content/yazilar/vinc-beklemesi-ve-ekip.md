@@ -14,7 +14,7 @@ Bu yazı için kurulan örnekteki saatler, ekip büyüklüğü ve iş programı 
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Taksi kapıda arızalansın; sekiz kişi önce bekler, sonra üçü otobüse biner, beşi kalır. “Taksi bir saat çalışmadı” demek sekiz kişinin de bir saat kaybettiği anlamına gelmez.</p>
+<p>Servis aracı yolda kalınca sekiz kişiden üçü otobüse biner, beşi bekler. “Servis bir saat yattı” demek sekiz kişinin de bir saat kaybettiğini göstermez.</p>
 </aside>
 
 ## Saat 10.00’da iş durdu

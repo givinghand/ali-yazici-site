@@ -9,6 +9,10 @@ tags: [tiles, adhesive, grout, quantity-takeoff, finishes]
 
 Tiles lift with a bang. One winter night there is a sound like an explosion in the room, and in the morning 4 tiles stand up like a tent. The cause is mostly the same: hollow underneath and tight at the edges.
 
+<aside class="anlati" aria-label="Short example">
+<p>Spreading a tablecloth from one corner, you do not want a two-finger strip left on the other side. Starting tiles from a random corner can likewise leave very narrow cuts at the door.</p>
+</aside>
+
 ## Choosing tiles
 
 | Code | What does it say? | For a home |
@@ -18,7 +22,11 @@ Tiles lift with a bang. One winter night there is a sound like an explosion in t
 | Water absorption | Porosity | 0.5% or less outdoors (porcelain) |
 | Rectified | Edges cut square | For those who want thin joints |
 
-Check that shade and calibre numbers are the same on every box. A different shade is not noticed by day, but in the evening light the floor looks like a draughtboard. Keep 1–2 spare boxes from the same batch.
+Check that shade and calibre numbers are the same on every box. Keep 1–2 spare boxes from the same batch.
+
+<aside class="anlati" aria-label="Short example">
+<p>Two tile shades that look the same by day can turn the floor into a chessboard when the lights come on in the evening.</p>
+</aside>
 
 ## Adhesive codes
 

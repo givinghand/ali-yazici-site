@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, transelevador, almacén, estantería de palés, estanterías]
 ---
 
-¿Cuántos palés caben en el mismo edificio? La respuesta está en los pocos centímetros que separan 2 palés. Si la longitud del módulo, el ancho de pasillo y el paso entre niveles no son correctos, ni la capacidad ni el coste se sostienen. Este artículo explica las medidas de un almacén de palés con transelevadores y los supuestos que uso en la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey). Como en un aparcamiento donde las líneas se mueven 10 cm: el último coche de la fila ya no cabe.
+¿Cuántos palés caben en el mismo edificio? La respuesta está en los pocos centímetros que separan 2 palés. Si la longitud del módulo, el ancho de pasillo y el paso entre niveles no son correctos, ni la capacidad ni el coste se sostienen. Este artículo explica las medidas de un almacén de palés con transelevadores y los supuestos que uso en la [herramienta de presupuesto de almacén automático](/es/tools/asrs-turnkey).
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>El cartel del aparcamiento dice que hay plazas de sobra, pero si no puede abrir la puerta del coche, esa plaza no sirve. Un hueco al que la máquina no llega bien solo suma capacidad en el papel.</p>
+</aside>
 
 ## Cómo funciona
 
@@ -35,13 +39,13 @@ El número de niveles, la longitud del módulo y el tipo de palé vienen del pro
 
 El ancho del edificio no es un dato aparte, sino un resultado: se suman las profundidades de estantería, los pasillos, los huecos entre estanterías espalda con espalda y el margen lateral. Si ya tiene un terreno o un ancho de edificio, ese valor solo sirve de control. Si el ancho calculado es mayor, hay que cambiar el número de pasillos o la profundidad.
 
-Si el tipo de palé no está decidido, una sola cifra de capacidad engaña. En ese caso se dan 2 resultados juntos: tantos palés estándar, tantos europalés. «¿Cuánta gente cabe en esta furgoneta?» también depende de quién suba.
+Si el tipo de palé no está decidido, una sola cifra de capacidad engaña. En ese caso se dan 2 resultados juntos: tantos palés estándar, tantos europalés.
 
 ## Ejemplo de cálculo
 
 <div data-gorsel="asrs-ornek-palet"></div>
 
-En el mismo edificio, cambiar solo el tipo de palé cambia la capacidad. Antes de pedir ofertas, escriba a qué palé se refiere. 2 proveedores pueden dar la misma cifra y haber contado uno europalés y el otro palés estándar. Si uno cuenta en tacitas de café y otro en vasos de agua, que los dos digan «10» no significa nada.
+En el mismo edificio, cambiar solo el tipo de palé cambia la capacidad. Antes de pedir ofertas, escriba a qué palé se refiere. 2 proveedores pueden dar la misma cifra y haber contado uno europalés y el otro palés estándar.
 
 ## Frente a otros tipos
 
@@ -58,7 +62,7 @@ En simple profundidad se llega directamente a cada palé. Un [almacén con shutt
 - Una máquina por pasillo cubre los movimientos por hora.
 - Los palés están en buen estado y tienen la misma medida.
 
-En cada pasillo trabaja una máquina. Si crecen los movimientos, hay que añadir pasillos; la [comparación de 6 y 8 pasillos](/es/posts/what-drives-asrs-warehouse-cost#6-u-8-pasillos) muestra su efecto en el presupuesto. Cuando crece el tráfico no caben 2 coches en el mismo carril: hay que abrir otro.
+En cada pasillo trabaja una máquina. Si crecen los movimientos, hay que añadir pasillos; la [comparación de 6 y 8 pasillos](/es/posts/what-drives-asrs-warehouse-cost#6-u-8-pasillos) muestra su efecto en el presupuesto.
 
 ## Preguntas frecuentes
 

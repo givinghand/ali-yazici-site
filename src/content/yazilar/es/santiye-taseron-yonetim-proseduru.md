@@ -14,6 +14,10 @@ Acuerde alcance, medición y pago antes de empezar. Lleve aparte las obligacione
 
 El modelo que sigue cubre cada etapa, desde preparar el contrato hasta la liquidación final y la devolución de la garantía, incluidos los subcontratistas de segundo nivel aprobados.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si le dice al técnico “arregle eso” sin qué pieza ni para cuándo, mañana hablarán de lo mismo. Con el subcontratista también se escribe lugar, falta, responsable y plazo.</p>
+</aside>
+
 Las referencias legales son turcas (Ley laboral, Código de Obligaciones, Código de Comercio), pero la lógica vale en la mayoría de los países.
 
 ## Resumen en una página
@@ -35,7 +39,7 @@ Cada decisión y cada pago debe apoyarse en una cláusula; están en la [secció
 
 Si el contrato y sus anexos ya dicen qué pasa con un retraso, una disputa de alcance, un paro o salarios impagados, las 2 partes siguen el mismo procedimiento.
 
-Cuanto más avanza la obra, más difícil es acabar el resto con otra cuadrilla. Por eso aval, retención, lista de documentos y terminación por un tercero se acuerdan antes de firmar, con porcentajes según el coste del trabajo restante. Pague al pintor todo el primer día y solo él sabrá cuándo acaba la última habitación. En la obra pasa lo mismo.
+Cuanto más avanza la obra, más difícil es acabar el resto con otra cuadrilla. Por eso aval, retención, lista de documentos y terminación por un tercero se acuerdan antes de firmar, con porcentajes según el coste del trabajo restante.
 
 ![Seguridad del contrato según avanza la obra, con y sin disposiciones escritas](/yazilar/taseron/guvence-egrisi-es.svg)
 
@@ -233,7 +237,7 @@ Las señales se puntúan en la revisión semanal; con 2 o más en rojo hay reuni
 | Encargado / representante | Estable | Cambió | No contesta, no está en obra |
 | NCR abiertas | Pocas, se cierran | Se acumulan | No se cierran, pasan a notificaciones |
 
-En rojo empieza el plan B: oferta y disponibilidad al día de los subcontratistas de reserva de ese paquete. En paquetes críticos, trabajar con 2 subcontratistas si se puede reduce la dependencia. Es la rueda de repuesto: casi siempre está en el maletero, pero con el pinchazo ya es tarde para buscarla.
+En rojo empieza el plan B: oferta y disponibilidad al día de los subcontratistas de reserva de ese paquete. En paquetes críticos, trabajar con 2 subcontratistas si se puede reduce la dependencia.
 
 ## 9. Escalones de aviso
 

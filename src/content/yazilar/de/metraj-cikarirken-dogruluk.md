@@ -10,7 +10,11 @@ tags: [Aufmaß, technisches Büro, Kostenschätzung, Abschlagsrechnung]
 
 2 Personen haben dieselbe Wand gemessen: Die eine nahm die Höhe mit 2,80 m, die andere mit 2,79 m. Bei 6,00 m Wandlänge macht dieser 1 cm aus 16,80 m² brutto 16,74 m². Vergleichen Sie vor dem Abzug der Türöffnung den Planstand und die genommenen Längen. Der Nettounterschied sagt nur etwas aus, wenn beide Messungen derselben Regel folgen.
 
-Ein Mengenfehler kann das Angebot, die Bestellung und die nächste Abschlagsrechnung treffen. Deshalb gehören die Prüfungen unten in das Aufmessen selbst. Hält der Schneider das Maßband einmal falsch, wird nicht nur der Ärmel zu kurz: Auch der Stoff wurde falsch gekauft und falsch bezahlt.
+Ein Mengenfehler kann das Angebot, die Bestellung und die nächste Abschlagsrechnung treffen. Deshalb gehören die Prüfungen unten in das Aufmessen selbst.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Hält der Schneider das Maßband zwei Zentimeter zu kurz, wird nicht nur der Ärmel zu kurz: Auch der Stoff reicht nicht und die Rechnung stimmt nicht.</p>
+</aside>
 
 ## 1. Zuerst die Positionen
 
@@ -18,11 +22,15 @@ Vor dem Aufmaß müssen Positionen und Beschreibungen klar sein. Wird dieselbe L
 
 ## 2. Regel aufschreiben
 
-Regeln für Öffnungsabzug, Übergreifungslängen, Verschnitt und die Kreuzung von Balken und Decke müssen in jedem Projekt gleich angewandt werden. Steht die Regel nirgends, kommen 2 Ingenieure bei derselben Zeichnung auf verschiedene Ergebnisse. Sammeln Sie die Regeln auf einer Seite und hängen Sie sie an das Aufmaßblatt. Selbst beim Kartenspiel fragt man vorher: „Nach welchen Regeln spielen wir?“ Wer das mittendrin klärt, spielt selten zu Ende.
+Regeln für Öffnungsabzug, Übergreifungslängen, Verschnitt und die Kreuzung von Balken und Decke müssen in jedem Projekt gleich angewandt werden. Steht die Regel nirgends, kommen 2 Ingenieure bei derselben Zeichnung auf verschiedene Ergebnisse. Sammeln Sie die Regeln auf einer Seite und hängen Sie sie an das Aufmaßblatt.
 
 ## 3. Aufbau des Blattes
 
-In einem guten Aufmaßblatt ist jede Zeile nachvollziehbar: **Plannummer, Achse/Geschoss, Beschreibung, Anzahl × Maße, Menge**. Eine Tabelle, in der nur „Summe 1.240 m³“ steht, kann niemand prüfen. Zwischensummen je Geschoss und Block lassen sich direkt in Bauzeitenplan und Abschlagsrechnung übernehmen. Würden Sie eine Restaurantrechnung zahlen, auf der nur die Summe steht? Man schaut erst, wie viele Suppen und Hauptgerichte darauf sind.
+In einem guten Aufmaßblatt ist jede Zeile nachvollziehbar: **Plannummer, Achse/Geschoss, Beschreibung, Anzahl × Maße, Menge**. Eine Tabelle, in der nur „Summe 1.240 m³“ steht, kann niemand prüfen. Zwischensummen je Geschoss und Block lassen sich direkt in Bauzeitenplan und Abschlagsrechnung übernehmen.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Würden Sie eine Restaurantrechnung zahlen, auf der nur die Summe steht? Erst schauen Sie, wie viele Suppen und Kebabs aufgeführt sind.</p>
+</aside>
 
 ### Eine Wand mit Türöffnung
 
@@ -47,8 +55,6 @@ Für jede Hauptposition gehört eine unabhängige Prüfung dazu:
 - Passt die Bewehrungsmenge je Betonvolumen (kg/m³) zu ähnlichen Projekten?
 - Stimmen Wandflächen mit Putz- und Anstrichflächen überein?
 
-Wie beim Einkauf: Liegen 12 Brote im Wagen und es essen 3 Leute zu Abend, merkt man auch ohne Taschenrechner, dass etwas nicht stimmt.
-
 Verhältniswerte sind eine grobe Kontrolle; sie zeigen große Lücken wie eine falsche Einheit oder ein vergessenes Geschoss. Sie finden sie im [Werkzeug für die Rohbaukosten](/de/tools/structural-frame-cost).
 
 Gibt es noch kein Aufmaß, ist das [Werkzeug für die Baukosten je m²](/de/tools/building-unit-cost) mit den amtlichen Kosten je m² eine schnelle Kontrolle der Summe.
@@ -59,7 +65,7 @@ Gibt es noch kein Aufmaß, ist das [Werkzeug für die Baukosten je m²](/de/tool
 
 ## 6. Ein zweites Paar Augen
 
-Bei wichtigen Positionen sollten Aufmessende und Prüfende verschiedene Personen sein. Prüfen heißt nicht, alles neu zu rechnen, sondern einige Zeilen **stichprobenweise** mit der Zeichnung zu vergleichen und die Verhältniswerte anzusehen. Den Tippfehler in der eigenen Nachricht sieht man nicht, der Empfänger sieht ihn in der ersten Sekunde.
+Bei wichtigen Positionen sollten Aufmessende und Prüfende verschiedene Personen sein. Prüfen heißt nicht, alles neu zu rechnen, sondern einige Zeilen **stichprobenweise** mit der Zeichnung zu vergleichen und die Verhältniswerte anzusehen.
 
 ## Checkliste Aufmaß
 

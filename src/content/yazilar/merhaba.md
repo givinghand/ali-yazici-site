@@ -15,7 +15,7 @@ Bir işin miktarını sahada ölçüp hakediş dosyasına taşıyana kadar birka
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Pazarda tartılan bir kilo meyveyi eve gelince yeniden saymak zorunda kalmazsınız; tartının, etiketin ve fiyatın birbirini tutmasını beklersiniz.</p>
+<p>Komşunuz aynı tadilata başlayacaksa “şunu baştan sor, sonra üzülme” dersiniz. Bu sitedeki notlar da sahada ve teknik ofiste baştan bilinmesi gerekenleri paylaşmak için yazılıyor.</p>
 </aside>
 
 ## Burada neler bulacaksınız

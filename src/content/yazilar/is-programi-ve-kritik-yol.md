@@ -54,6 +54,10 @@ Kritik yol **A–B–C–E–F** ve kat süresi 15 gün. Tesisat kılıfları 4 
 
 A–B–C–E–F dizisindeki işleri **[3 haftalık plana](/sablonlar/uc-haftalik-detay-plan-sablonu.xlsx)** kişi sayısıyla aktarın, gerçekleşeni [günlük raporda](/yazilar/gunluk-santiye-raporu-nasil-yazilir) saatle kaydedin, ay sonunda parasal karşılığını [kazanılmış değerle](/yazilar/kazanilmis-deger-analizi) okuyun.
 
+<aside class="anlati" aria-label="Kısa örnek">
+<p>Akşam yemeğinde salatayı beş dakika geç doğrarsanız kimse fark etmez; pirinci ocağa beş dakika geç koyarsanız sofra beş dakika gecikir. Pilav kritik yoldadır, salatanın bolluğu vardır.</p>
+</aside>
+
 ## 5. Kaynak dengeleme
 
 Bağımlılıklara göre doğru görünen bir program, aynı hafta 3 kalıp ekibi gerektiriyorsa uygulanamaz. Ekip ve vinç gibi kısıtlı kaynakları programa yüklemek, gerçekçi süreyi ortaya çıkarır. Kule vinç kullanımı, yüksek yapılarda çoğu zaman asıl kısıttır. Aynı kaynak farklı işlere aynı anda atanmışsa programın kaynak kısıtlarıyla yeniden düzenlenmesi gerekir.

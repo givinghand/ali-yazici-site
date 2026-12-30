@@ -26,6 +26,10 @@ Las 8 comprobaciones siguientes sacan a la luz diferencias de medición y alcanc
 
 Un descuento es un coste de ese mes y no vuelve. La retención es dinero del subcontratista y se devuelve al cumplirse la condición. Muéstrelos en líneas separadas de la certificación.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>El fontanero localiza la fuga y quien levantó el azulejo se va; si no se habló de quién tapa el hueco, queda un agujero en el pasillo.</p>
+</aside>
+
 ## 1. Alcance y límites
 
 Lo que el subcontratista **no** hará debe estar tan claro como lo que hará. ¿Quién pone el andamio, quién transporta y reparte material a las plantas, quién se ocupa de residuos y limpieza? Ponga en líneas propias de la matriz los puntos donde se encuentran 2 subcontratistas (por ejemplo, estructura y acabados). Si contrata una mudanza sin aclarar quién sube la nevera al 4.º piso, pasará la tarde en la acera con la nevera.
@@ -52,7 +56,7 @@ Con más de una oferta, iguale primero el alcance y compare después los precios
 
 ## 4. Descuentos y retención
 
-El porcentaje de retención y sus condiciones de devolución, el anticipo y cómo se recupera, los descuentos de costes comunes (luz, agua, comidas, alojamiento) y los fiscales y sociales deben figurar con claridad. Pasar esta tabla una vez a la plantilla de pagos, al firmar, evita repetir el mismo error cada mes. La retención es la fianza de un piso: se devuelve si se entrega bien; si hay un cristal roto, sale de ahí.
+El porcentaje de retención y sus condiciones de devolución, el anticipo y cómo se recupera, los descuentos de costes comunes (luz, agua, comidas, alojamiento) y los fiscales y sociales deben figurar con claridad. Pasar esta tabla una vez a la plantilla de pagos, al firmar, evita repetir el mismo error cada mes.
 
 ## 5. Condiciones de pago
 

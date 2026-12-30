@@ -12,9 +12,13 @@ Die Palette wird am Wareneingang erkannt. Die Lagersoftware wählt einen passend
 
 Die Anlage heißt **automatisches Lager- und Bereitstellungssystem (AS/RS)**, oft auch als ASRS gesucht. Ein AS/RS lagert Ladungen auf zugewiesene Plätze ein und holt sie auf Anforderung wieder.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Ist der Regalplatz eines Buches erfasst, geht die Bibliothekarin direkt hin; ohne Eintrag sucht sie den ganzen Saal ab. Auch ein Automatiklager kennt die Adresse jeder Palette.</p>
+</aside>
+
 ## Zuerst ein gewöhnliches Lager
 
-In einem klassischen Lager stehen Regale mit Gassen dazwischen. Ein Staplerfahrer nimmt eine Palette auf, fährt in die Gasse, hebt die Gabeln und setzt sie ab. Wird die Ware gebraucht, holt der Stapler sie wieder. So läuft es auch im kleinen Laden um die Ecke: Nicht das Regal weiß, wo Ihre Ware liegt, sondern der Inhaber. Ist er krank, dauert es.
+In einem klassischen Lager stehen Regale mit Gassen dazwischen. Ein Staplerfahrer nimmt eine Palette auf, fährt in die Gasse, hebt die Gabeln und setzt sie ab. Wird die Ware gebraucht, holt der Stapler sie wieder.
 
 Das hat 3 Grenzen:
 
@@ -24,7 +28,7 @@ Das hat 3 Grenzen:
 
 ## Was ein AS/RS löst
 
-In einem AS/RS kann das Regal **30–40 Meter** hoch werden. Statt Staplern fährt in jeder Gasse eine lange, schienengeführte Maschine. Sie fährt nur vor und zurück und hebt und senkt; weil sie nie wendet, kann die Gasse sehr schmal sein. Der Rechner weiß, wo jede Palette steht, und sagt dem Gerät „Gasse 3, Säule 47, Ebene 18“. Es fährt hin, nimmt auf und bringt sie zurück. Kurz gesagt: Das Lager bekommt Koordinaten und einen Postboten, der nie müde wird.
+In einem AS/RS kann das Regal **30–40 Meter** hoch werden. Statt Staplern fährt in jeder Gasse eine lange, schienengeführte Maschine. Sie fährt nur vor und zurück und hebt und senkt; weil sie nie wendet, kann die Gasse sehr schmal sein. Der Rechner weiß, wo jede Palette steht, und sagt dem Gerät „Gasse 3, Säule 47, Ebene 18“. Es fährt hin, nimmt auf und bringt sie zurück.
 
 Auf dieselbe Fläche passen mehr Paletten, es gibt weniger Handarbeit, und der Platz jeder Palette ist erfasst. Störungen, Wartung und Wartezeit beeinflussen die Verfügbarkeit.
 
@@ -51,7 +55,7 @@ Auf dieselbe Fläche passen mehr Paletten, es gibt weniger Handarbeit, und der P
 
 ## Wie viele Geräte?
 
-Das Regal bestimmt, wie viele Paletten Sie lagern; die Spielzeit, wie viele Sie je Stunde bewegen. Beispiel: Je Stunde kommen 75 Paletten und gehen 75, zusammen 150 Bewegungen. Macht ein Gerät 25 Doppelspiele je Stunde, bewegt es 50 Paletten. Angenommen, es arbeitet 85 % der Zeit produktiv: 150 ÷ (50 × 0,85) = 3,5, also mindestens **4 Geräte**. Stellen Sie sich das Lager als Flasche vor und die Maschine als Flaschenhals. Wie groß die Flasche auch ist, wie schnell das Wasser läuft, bestimmt der Hals.
+Das Regal bestimmt, wie viele Paletten Sie lagern; die Spielzeit, wie viele Sie je Stunde bewegen. Beispiel: Je Stunde kommen 75 Paletten und gehen 75, zusammen 150 Bewegungen. Macht ein Gerät 25 Doppelspiele je Stunde, bewegt es 50 Paletten. Angenommen, es arbeitet 85 % der Zeit produktiv: 150 ÷ (50 × 0,85) = 3,5, also mindestens **4 Geräte**.
 
 Braucht dasselbe Lager für 55.000 Paletten 6 Gassen, sind es in dieser Anordnung 6 Geräte für 6 Gassen. Prüfen Sie dann die Spitzenstunde: 6 × 50 × 0,85 = 255 Bewegungen, mehr als die nötigen 150. Im umgekehrten Fall, wenige Paletten und viele Bewegungen, kommen Gassen für die Leistung hinzu. Was jede weitere Gasse kostet, zeigt der [Vergleich von 6 und 8 Gassen](/de/posts/what-drives-asrs-warehouse-cost#6-oder-8-gassen).
 
@@ -74,7 +78,7 @@ Vergleichen Sie ein AS/RS mit einem konventionellen Lager, wenn mehrere Antworte
 - Braucht es eine kontrollierte Umgebung (Tiefkühl, Pharma, Lebensmittel)?
 - Sind Versandfehler teuer?
 
-Für ein Lager, das selten wenige Paletten bewegt, sind konventionelle Regale und Stapler meist günstiger. Wer zu Hause 3 Tassen Kaffee am Tag kocht, stellt sich keine Gastronomiemaschine hin.
+Für ein Lager, das selten wenige Paletten bewegt, sind konventionelle Regale und Stapler meist günstiger.
 
 ## Was bestimmt das Budget?
 

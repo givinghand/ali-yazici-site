@@ -12,7 +12,7 @@ Aynı binaya kaç palet sığar? Cevap 2 palet arasındaki birkaç santimetrede 
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Arabanızı dar bir otoparka aldığınızı düşünün: park yeri sayısı tabelada yeterli görünür, ama kapılar açılmıyorsa düzen kullanışlı değildir. Depoda da raf gözü sayısı tek başına kapasite değildir.</p>
+<p>Otoparkta park yeri sayısı tabelada yeterli görünür, ama kapınızı açamıyorsanız o yer işinize yaramaz. Depoda da makinenin rahat erişemediği göz, kapasiteyi yalnız kâğıtta artırır.</p>
 </aside>
 
 ## Sistem nasıl çalışır?

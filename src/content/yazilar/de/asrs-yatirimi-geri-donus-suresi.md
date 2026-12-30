@@ -14,6 +14,10 @@ Teilt man den vollen Preis des Automatiklagers durch dieselbe Ersparnis, kommen 
 
 Alle Beträge hier sind **Beispielwerte**, die den Rechenweg zeigen; sie gehören zu keinem bestimmten Projekt.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Sie werfen den alten Kühlschrank nicht heute weg, nur weil der neue weniger Strom braucht; Sie rechnen Preis, Verbrauch und Nutzungsjahre zusammen. Auch ein Automatiklager bewertet man nicht allein nach dem Kaufpreis.</p>
+</aside>
+
 ## Die Formel
 
 **Einfache Amortisationszeit = Mehrinvestition ÷ jährliche Nettoersparnis**
@@ -50,7 +54,7 @@ Die Zahl für das AS/RS ist das Referenzszenario des [Kostenwerkzeugs](/de/tools
 | Zusätzliche Versicherung | Angebot | 43.000 € |
 | **Kosten gesamt** | | **384.000 €** |
 
-Die jährliche Nettoersparnis ist 2.016.000 − 384.000 = **1.632.000 €**. Die Amortisation beträgt 8.500.000 ÷ 1.632.000 = **5,2 Jahre**. Ohne Abzug der neuen Kosten wären es 4,2 Jahre; zeigt eine Präsentation eine kurze Zeit, suchen Sie zuerst diese Zeile. Tragen Sie den Preis des Vergleichslagers im [Werkzeug](/de/tools/asrs-turnkey) ein, und Sie sehen dasselbe Ergebnis. Wie das Dessert, das man im Ernährungstagebuch weglässt: Das Tagebuch sieht gut aus, die Waage sagt etwas anderes.
+Die jährliche Nettoersparnis ist 2.016.000 − 384.000 = **1.632.000 €**. Die Amortisation beträgt 8.500.000 ÷ 1.632.000 = **5,2 Jahre**. Ohne Abzug der neuen Kosten wären es 4,2 Jahre; zeigt eine Präsentation eine kurze Zeit, suchen Sie zuerst diese Zeile. Tragen Sie den Preis des Vergleichslagers im [Werkzeug](/de/tools/asrs-turnkey) ein, und Sie sehen dasselbe Ergebnis.
 
 ## Zeitwert des Geldes
 
@@ -60,8 +64,6 @@ Die einfache Rechnung behandelt einen Euro im fünften Jahr wie einen Euro heute
 
 - **Sinkt der Bedarf:** Die Personalersparnis schrumpft mit den Palettenbewegungen. Läuft das Lager mit der halben erwarteten Menge, fällt die Ersparnis von 34 auf 17 Personen, während Wartung und Software fast gleich bleiben.
 - **Ist die Kapazität erreicht:** Die Ersparnis wächst nicht weiter. Mit 6 Geräten, 50 Bewegungen je Gerät und Stunde und 85 % Auslastung liegt die Grenze bei 255 Bewegungen je Stunde. Auch wenn die Absatzprognose das Doppelte zeigt, endet die Ersparnis bei 255; mehr braucht eine weitere Gasse oder eine zweite Schicht.
-
-Fährt ein Bus mit 40 Plätzen nur 10 Leute, kostet der Diesel dasselbe. Beim Lager ist es nicht anders: Halb leer heißt nicht halbe Kosten.
 
 Wie Spiele und Gerätezahl berechnet werden, erklärt [Was ist ein AS/RS?](/de/posts/what-is-asrs-automated-warehouse).
 

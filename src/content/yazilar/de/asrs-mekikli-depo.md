@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, Shuttle, Shuttle-Regal, Lager, Regal]
 ---
 
-Im Lager mit Regalbediengerät arbeitet ein Gerät je Gasse; ist es belegt, wartet die nächste Palette. Das Shuttle-Lager verteilt diese Arbeit auf die Ebenen. Auf 5 Ebenen können 5 Fahrzeuge gleichzeitig fahren. Die Grenze setzt dann der Lift. Wie in einem Wohnhaus mit nur einem Aufzug: Auch wenn auf jeder Etage ein Helfer steht, warten alle vor derselben Tür.
+Im Lager mit Regalbediengerät arbeitet ein Gerät je Gasse; ist es belegt, wartet die nächste Palette. Das Shuttle-Lager verteilt diese Arbeit auf die Ebenen. Auf 5 Ebenen können 5 Fahrzeuge gleichzeitig fahren. Die Grenze setzt dann der Lift.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Stellen Sie sich ein volles Wohnhaus mit nur einem Aufzug vor: Mehr Wohnungen bringen mehr Menschen, doch morgens warten alle vor derselben Tür. Auch im Tiefkanal steigt die Palettenzahl; bleibt die Zahl der Shuttles gleich, wird die Schlange länger.</p>
+</aside>
 
 ## So arbeitet das System
 
@@ -40,7 +44,7 @@ In einen Kanal kommt ein Artikel. Hat ein Artikel 6 Paletten, bleiben in einem K
 | 10 | 100 % voll | 100 % voll | 50 % voll |
 | 20 | 100 % voll | 100 % voll | 100 % voll |
 
-Wird der Kanal nur von einer Seite bedient, geht die letzte Palette zuerst hinaus. Soll die erste zuerst hinaus, braucht der Kanal an beiden Enden eine Gasse. Bei Ware mit Ablaufdatum gehört diese Entscheidung ganz an den Anfang. Stellen Sie den neuen Joghurt im Kühlschrank nach vorn, läuft der hintere ab. Hier passiert dasselbe, nur mit Paletten.
+Wird der Kanal nur von einer Seite bedient, geht die letzte Palette zuerst hinaus. Soll die erste zuerst hinaus, braucht der Kanal an beiden Enden eine Gasse. Bei Ware mit Ablaufdatum gehört diese Entscheidung ganz an den Anfang.
 
 ## Unsere Annahmen
 
@@ -52,7 +56,7 @@ Die Kapazität leite ich bei diesem Typ nicht allein aus der Zahl der Gassen ab,
 
 <div data-gorsel="asrs-ornek-mekik"></div>
 
-Fahrzeuge lassen sich leicht ergänzen, ein Lift später nur schwer. Wird der Umschlag wachsen, sehen Sie den Liftschacht schon im ersten Entwurf vor. Wer je versucht hat, in ein fertiges Haus nachträglich einen Aufzug einzubauen, weiß, was das heißt.
+Fahrzeuge lassen sich leicht ergänzen, ein Lift später nur schwer. Wird der Umschlag wachsen, sehen Sie den Liftschacht schon im ersten Entwurf vor.
 
 ## Vergleich der Typen
 

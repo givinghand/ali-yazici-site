@@ -9,6 +9,10 @@ tags: [hormigón, curado, encofrado, frío, calor]
 
 El hormigón no se seca, endurece. El cemento reacciona con el agua y esa reacción depende mucho de la temperatura. Piense en la levadura: sube en lugar templado, duerme en una cocina helada y muere en agua hirviendo.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>En verano la ropa del balcón se seca en una hora; la superficie del hormigón fresco pierde agua igual de rápido con sol y viento. En invierno el riesgo es el contrario: el agua puede helarse.</p>
+</aside>
+
 ## Tabla de temperaturas
 
 | Aire | ¿Qué pasa? | ¿Qué hacer? |

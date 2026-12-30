@@ -21,7 +21,7 @@ Proje revizyonu, projede öngörülmeyen zemin koşulları ya da işverenin yeni
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Lokantada menüye dahil olmayan tatlıyı sipariş edince hesabın sonunda fiyatı ilk kez duymak istemezsiniz.</p>
+<p>Lokantada menüde olmayan bir tatlı isterseniz fiyatını hesap gelmeden önce sorarsınız. Ek işte de fiyat, iş büyümeden yazıya dökülmelidir.</p>
 </aside>
 
 ## 1. Tespit

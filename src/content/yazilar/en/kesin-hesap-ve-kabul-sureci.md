@@ -12,9 +12,13 @@ A subcontractor may have finished the repair. If the inspection team has not che
 
 Once construction is complete, the site team verifies repairs while the commercial team prepares the final account.
 
+<aside class="anlati" aria-label="Short example">
+<p>If you do not label your moving boxes by room, months later you are tracing one small part. Unless finished work has its measurement and approval recorded, the final account turns into the same hunt.</p>
+</aside>
+
 ## 1. Provisional acceptance
 
-Weeks before the work is complete, a **pre-inspection** should be made: work that is missing, defective or lacking documents according to the design and specification is listed. The contractor should produce this list before the acceptance committee does. Before guests arrive you look at the living room from the doorway. Dust you spot yourself takes 5 minutes; dust the guests spot becomes a topic.
+Weeks before the work is complete, a **pre-inspection** should be made: work that is missing, defective or lacking documents according to the design and specification is listed. The contractor should produce this list before the acceptance committee does.
 
 If equipment was tested at the factory, decide before acceptance which items need testing again on site; the [FAT and SAT example](/en/posts/fat-sat-retest-decision) gives 4 questions for that.
 
@@ -56,7 +60,7 @@ Give the number of the relevant approval letter for each item in the file.
 
 ## 5. Final acceptance
 
-In Turkish public works, a **guarantee (maintenance) period** starts after provisional acceptance; final acceptance follows at the end of this period. The rest of the bond is not paid back by itself; check the acceptance record, the social security and tax documents and the other release conditions in the contract together. Remedying defects that appear during this period is the contractor's responsibility. Keeping maintenance and defect records throughout the guarantee period speeds up final acceptance. A bond held up by one small open item is like a jacket you cannot wear for want of a button: it is yours, and it stays in the wardrobe.
+In Turkish public works, a **guarantee (maintenance) period** starts after provisional acceptance; final acceptance follows at the end of this period. The rest of the bond is not paid back by itself; check the acceptance record, the social security and tax documents and the other release conditions in the contract together. Remedying defects that appear during this period is the contractor's responsibility. Keeping maintenance and defect records throughout the guarantee period speeds up final acceptance.
 
 ## 6. Close-out report
 

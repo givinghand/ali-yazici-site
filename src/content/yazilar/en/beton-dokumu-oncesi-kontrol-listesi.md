@@ -12,6 +12,10 @@ Check the reinforcement and embedded items while they are still visible, before 
 
 How to remedy a defect found after the pour is for the authorised technical team to decide; the sequence below is meant to find it before that point. Concrete does not wait and does not forgive. Once it is poured there is no button for “hang on, let me fix that bit”.
 
+<aside class="anlati" aria-label="Short example">
+<p>Before the cake goes into the oven, you set out eggs, flour and tin on the counter. Hunting for a missing egg once the oven is hot turns into a scramble.</p>
+</aside>
+
 ## Why a list?
 
 On pour day the pump has arrived and the trucks are on the way; an item is easily skipped. A written list runs the check in the same order whoever carries it out, and supports the pour approval. Pilots know take-off by heart and still read the checklist every single time. The issue is not knowledge, it is the rush.
@@ -75,8 +79,6 @@ Cover is the raincoat of the rebar. Too thin, and the steel rusts, then the rust
 - Is rain, extreme heat, cold or strong wind expected at pour time?
 - Is a wet-curing plan ready for hot weather, and covers and heating for cold weather?
 - Are the curing period and the person responsible defined?
-
-Think of fresh concrete as a newborn: the care it gets in the first days shapes its health for years. Curing simply means not letting it go thirsty.
 
 ## 9. Samples and records
 

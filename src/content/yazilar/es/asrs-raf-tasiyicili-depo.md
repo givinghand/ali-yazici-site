@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, almacén autoportante, estructura de acero, sismo, almacén]
 ---
 
-Lo habitual es construir primero el edificio y después la estantería. Aquí el orden se invierte: sube la estantería y en ella se fijan la cubierta y la fachada. Una sola estructura sustituye a 2. Este artículo muestra qué soporta y cómo se cuenta en el cálculo previo. Como si, en vez de meter la librería en la habitación, se construyera la habitación alrededor de la librería.
+Lo habitual es construir primero el edificio y después la estantería. Aquí el orden se invierte: sube la estantería y en ella se fijan la cubierta y la fachada. Una sola estructura sustituye a 2. Este artículo muestra qué soporta y cómo se cuenta en el cálculo previo.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Imagine poner un tejado sobre los montantes de su librería: ya no solo cargan libros, también viento y nieve. En un almacén autoportante, la estantería es el esqueleto del edificio.</p>
+</aside>
 
 ## Qué soporta la estantería
 
@@ -30,7 +34,7 @@ La distribución de los palés es la misma que en el [almacén con transelevador
 4. Se fijan a la estantería las correas de fachada y las cerchas.
 5. Se cierra la fachada y después la cubierta.
 
-Hasta terminar el cerramiento, la estantería queda a la intemperie. El viento no actúa igual que en el edificio acabado, así que el cálculo estructural debe definir el arriostramiento provisional. Es como un paraguas a medio abrir con viento: cerrado o abierto del todo se sabe cómo responde; lo delicado es el punto intermedio.
+Hasta terminar el cerramiento, la estantería queda a la intemperie. El viento no actúa igual que en el edificio acabado, así que el cálculo estructural debe definir el arriostramiento provisional.
 
 ## Líneas sísmicas
 
@@ -67,7 +71,7 @@ Son valores de diseño previo para cuando no hay datos del proyecto. Cuando el c
 
 <div data-gorsel="asrs-kiyas-tablo"></div>
 
-Lleve los 2 presupuestos al mismo alcance. Si olvida la estructura del edificio que rodea a la estantería interior, el autoportante parece más caro de lo que es. Los paneles de cubierta y fachada existen en los 2 casos. Sería como comparar el alquiler de un piso amueblado con el de uno vacío.
+Lleve los 2 presupuestos al mismo alcance. Si olvida la estructura del edificio que rodea a la estantería interior, el autoportante parece más caro de lo que es. Los paneles de cubierta y fachada existen en los 2 casos.
 
 ## Cuándo elegirlo
 

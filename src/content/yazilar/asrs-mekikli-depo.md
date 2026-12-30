@@ -12,7 +12,7 @@ tags: [AS/RS, shuttle, mekikli-raf, depo, raf-sistemleri]
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Bir apartmanda her katta çok sayıda insanı taşıyan koridorlar olsun, ama binada yalnız bir asansör çalışsın. Koridordaki insan sayısını artırmak girişteki kuyruğu eritmez.</p>
+<p>Tek asansörlü kalabalık bir apartman düşünün: daire sayısı arttıkça bina daha çok kişi alır, ama sabah herkes aynı kapıda bekler. Derin kanalda da palet sayısı artar; araç sayısı aynı kalırsa sıra uzar.</p>
 </aside>
 
 ## Sistem nasıl çalışır?

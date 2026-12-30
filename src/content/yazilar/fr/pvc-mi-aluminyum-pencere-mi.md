@@ -9,6 +9,10 @@ tags: [fenêtre, pvc, aluminium, vitrage, pose]
 
 Demandez au vendeur quelle est la meilleure, il nommera celle qu’il vend. Les bonnes questions sont : combien de mètres fait la baie, où regarde la façade, qui étanche le tour et avec quoi ?
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Deux imperméables de même couleur : l’un fuit aux coutures, la fermeture de l’autre ne ferme pas. Le nom du tissu ne dit pas lequel vous gardera au sec.</p>
+</aside>
+
 ## PVC et aluminium comparés
 
 | | PVC | Aluminium à rupture thermique |

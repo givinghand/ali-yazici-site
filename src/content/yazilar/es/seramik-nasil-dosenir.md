@@ -9,6 +9,10 @@ tags: [baldosas, adhesivo, junta, mediciones, acabados]
 
 Las baldosas se levantan con estruendo. Una noche de invierno suena como una explosión y por la mañana 4 piezas están de pie como una tienda de campaña. La causa suele ser la misma: hueco por debajo y apretado en los bordes.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Al extender el mantel desde una esquina no quiere que al otro lado quede una tira de dos dedos. Empezar el alicatado por cualquier esquina puede dejar cortes muy estrechos en la puerta.</p>
+</aside>
+
 ## Elegir la baldosa
 
 | Código | ¿Qué dice? | En casa |
@@ -18,7 +22,11 @@ Las baldosas se levantan con estruendo. Una noche de invierno suena como una exp
 | Absorción de agua | Porosidad | 0,5 % o menos en exterior (porcelánico) |
 | Rectificada | Cantos cortados a escuadra | Para juntas finas |
 
-Compruebe que tono y calibre coinciden en todas las cajas. De día no se nota, pero con la luz de la tarde el suelo parece un tablero de damas. Guarde 1–2 cajas de la misma partida.
+Compruebe que tono y calibre coinciden en todas las cajas. Guarde 1–2 cajas de la misma partida.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Dos tonos de azulejo que de día parecen iguales pueden convertir el suelo en un tablero de ajedrez al encender la luz.</p>
+</aside>
 
 ## Códigos del adhesivo
 

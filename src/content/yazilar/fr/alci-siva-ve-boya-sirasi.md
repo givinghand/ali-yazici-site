@@ -9,6 +9,10 @@ tags: [plâtre, enduit, peinture, métré, finitions]
 
 La peinture est le maquillage du mur, l’enduit est sa peau. Sur une peau humide, le maquillage coule ; c’est ce qui arrive à la peinture posée sur un plâtre frais.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Dans votre nouveau logement, vous voulez peindre le mur le matin et accrocher un tableau le soir. La peinture semble sèche, mais l’humidité dessous ne fait cloquer que quelques jours plus tard.</p>
+</aside>
+
 ## Quel enduit et où ?
 
 | Enduit | Où ? | Épaisseur |

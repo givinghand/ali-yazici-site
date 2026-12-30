@@ -9,6 +9,10 @@ tags: [windows, pvc, aluminium, glazing, installation]
 
 Ask a window dealer which one is best and you will hear the one they sell. The right questions are: how many metres is the opening, which way does the facade face, and who will seal the edges with what?
 
+<aside class="anlati" aria-label="Short example">
+<p>Two raincoats of the same colour: one leaks at the seams, the other has a broken zip. Knowing the fabric’s name will not tell you which keeps you dry.</p>
+</aside>
+
 ## PVC against aluminium
 
 | | PVC | Thermally broken aluminium |

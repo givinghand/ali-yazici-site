@@ -26,6 +26,10 @@ Die 8 Prüfungen unten bringen Unterschiede bei Aufmaß und Umfang ans Licht, ü
 
 Ein Abzug ist ein Kostenanteil dieses Monats und kommt nicht zurück. Der Einbehalt ist Geld des Nachunternehmers und wird ausgezahlt, sobald die Bedingung erfüllt ist. Führen Sie beide in der Abrechnung in getrennten Zeilen.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Der Installateur findet das Leck, der Fliesenleger geht nach dem Aufstemmen; ist nicht geklärt, wer das Loch schließt, bleibt im Flur eine offene Stelle.</p>
+</aside>
+
 ## 1. Umfang und Schnittstellen
 
 Was der Nachunternehmer **nicht** macht, gehört so klar hinein wie das, was er macht. Wer stellt das Gerüst, wer transportiert Material und verteilt es in die Geschosse, wer kümmert sich um Abfall und Reinigung? Führen Sie Punkte, an denen sich 2 Nachunternehmer treffen (etwa Rohbau und Ausbau), als eigene Zeilen in der Matrix. Wer beim Umzug nur „Möbel transportieren“ vereinbart und nicht klärt, wer den Kühlschrank in den 4. Stock trägt, steht abends mit dem Kühlschrank auf dem Gehweg.
@@ -52,7 +56,7 @@ Nach welcher Regel werden Mengen ermittelt? Sind Abzug von Öffnungen, Verschnit
 
 ## 4. Abzüge und Einbehalt
 
-Satz des Einbehalts und Bedingungen der Auszahlung, Vorauszahlung und ihre Verrechnung, Abzüge für gemeinsame Kosten (Strom, Wasser, Essen, Unterkunft) sowie Steuer- und Sozialabzüge gehören in eine klare Liste. Wird diese Tabelle bei Vertragsschluss einmal in die Abrechnungsvorlage übernommen, wiederholt sich derselbe Fehler nicht jeden Monat. Der Einbehalt ist die Mietkaution: Wer die Wohnung ordentlich verlässt, bekommt sie zurück; wer ein Fenster zerschlägt, bezahlt damit die Scheibe.
+Satz des Einbehalts und Bedingungen der Auszahlung, Vorauszahlung und ihre Verrechnung, Abzüge für gemeinsame Kosten (Strom, Wasser, Essen, Unterkunft) sowie Steuer- und Sozialabzüge gehören in eine klare Liste. Wird diese Tabelle bei Vertragsschluss einmal in die Abrechnungsvorlage übernommen, wiederholt sich derselbe Fehler nicht jeden Monat.
 
 ## 5. Zahlungsbedingungen
 

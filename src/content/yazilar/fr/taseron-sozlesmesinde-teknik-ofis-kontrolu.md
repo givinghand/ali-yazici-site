@@ -26,6 +26,10 @@ Les 8 contrôles ci-dessous font ressortir les écarts de métré et de périmè
 
 Une déduction est un coût du mois et ne revient pas. La retenue de garantie est l’argent du sous-traitant et se libère quand la condition est remplie. Montrez-les sur des lignes séparées.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Le plombier trouve la fuite, le carreleur qui a ouvert s’en va ; si personne n’a dit qui rebouche, un trou reste dans le couloir.</p>
+</aside>
+
 ## 1. Périmètre et limites
 
 Ce que le sous-traitant **ne** fera **pas** doit être écrit aussi clairement que ce qu’il fera. Qui fournit l’échafaudage, qui transporte et distribue les matériaux aux étages, qui s’occupe des déchets et du nettoyage ? Listez les points où 2 sous-traitants se rencontrent (par exemple gros œuvre et second œuvre) sur des lignes propres de la matrice. Si vous commandez un déménagement sans préciser qui monte le réfrigérateur au 4e étage, vous passerez la soirée sur le trottoir avec le réfrigérateur.
@@ -52,7 +56,7 @@ Quelle règle suivent les quantités ? Les déductions d’ouvertures, les pert
 
 ## 4. Déductions et retenue
 
-Taux de retenue et conditions de libération, avance et mode de remboursement, déductions de frais partagés (électricité, eau, repas, logement), retenues fiscales et sociales doivent figurer clairement. Saisir ce tableau une fois dans le modèle de paiement à la signature évite de répéter la même erreur chaque mois. La retenue de garantie, c’est la caution d’un logement : on la récupère si on le rend en bon état ; une vitre cassée est payée dessus.
+Taux de retenue et conditions de libération, avance et mode de remboursement, déductions de frais partagés (électricité, eau, repas, logement), retenues fiscales et sociales doivent figurer clairement. Saisir ce tableau une fois dans le modèle de paiement à la signature évite de répéter la même erreur chaque mois.
 
 ## 5. Conditions de paiement
 

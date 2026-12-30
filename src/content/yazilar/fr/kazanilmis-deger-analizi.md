@@ -14,13 +14,19 @@ Avoir dépensé 60 % du budget dit peu de chose sur ce qui est fait. Trouvez d�
 
 C’est la **méthode de la valeur acquise** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Avoir payé la moitié d’un livre ne veut pas dire en avoir lu la moitié. Dépenser la moitié du budget ne veut pas dire avoir fait la moitié du travail.</p>
+</aside>
+
 ## 3 grandeurs de base
 
 - **PV (valeur prévue) :** valeur budgétée du travail qui aurait dû être fait à ce jour selon le planning. C’est la ligne prévue de la [courbe en S](/fr/posts/cash-flow-and-s-curve).
 - **EV (valeur acquise) :** valeur budgétée du travail **réellement fait** à ce jour. Quantité exécutée × prix unitaire du budget.
 - **AC (coût réel) :** montant réellement dépensé pour le travail fait.
 
-En cuisine : PV est votre promesse que la moitié de la marmite sera cuite à 6 heures, EV ce qui est vraiment cuit à 6 heures, et AC l’argent laissé au supermarché.
+<aside class="anlati" aria-label="Bref exemple">
+<p>Vous partez pour 200 kilomètres ; au bout de deux heures vous devriez en avoir fait 100, vous en êtes à 80 et le réservoir a plus baissé que prévu. Le SPI dit votre retard, le CPI combien cher vous avez brûlé le carburant.</p>
+</aside>
 
 ## Écarts et indices
 
@@ -28,8 +34,6 @@ En cuisine : PV est votre promesse que la moitié de la marmite sera cuite à 6 
 - **Écart de délai** SV = EV − PV. Négatif, nous sommes en retard sur le planning.
 - **CPI** = EV ÷ AC. Sous 1, chaque livre dépensée produit moins d’une livre de travail.
 - **SPI** = EV ÷ PV. Sous 1, l’avancement est plus lent que prévu.
-
-Dès que le CPI passe sous 1, le chantier vous mange : 1 livre sort de votre poche et il y a moins que cela sur place. Au-dessus de 1, continuez tranquillement. Le SPI est votre montre ; sous 1, vous courez après le bus.
 
 ## Un exemple
 

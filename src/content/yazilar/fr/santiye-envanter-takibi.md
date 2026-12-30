@@ -12,6 +12,10 @@ Il y a 11 400 lisses sur le chantier et l’équipe est quand même à l’arr
 
 La charpente métallique comprend beaucoup de produits : 15 types de boulons, écrous, lisses, montants, poteaux sismiques, contreventements, profils sigma. Le tonnage total ne dit pas lequel manquera d’abord. Le système ci-dessous suit chaque produit par code, de l’usine jusqu’au lieu de pose. Codes et quantités de l’exemple sont fictifs. Avoir 5 kilos de farine et 30 œufs ne suffit pas pour un gâteau ; sans levure, inutile d’allumer le four.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Si vous ne notez pas que le voisin a votre seule perceuse, le lendemain vous fouillez toute la maison. Sur chantier, le matériel commun passe par bien plus de mains.</p>
+</aside>
+
 ## 3 quantités
 
 Gardez 3 quantités pour chaque code :
@@ -211,7 +215,7 @@ L’équipe monte l’acier de 4 modules par jour. Divisez les modules couverts 
 | SM-16 | 20 | 5 + 2 | 13 | Surveiller |
 | CV-16 | 25 | 5 + 2 | 18 | Surveiller |
 
-Les contreventements tiendront 9 jours et les nouveaux en demandent 10. Même appelés aujourd’hui, l’équipe attend un jour. Un jour de travail demande 20 contreventements ; avancer un petit lot de cette taille coûte en général moins que de laisser grue et équipe attendre. Le coût de l’attente se calcule comme dans [attente de grue et équipe](/fr/posts/crane-waiting-time-and-crew). Commander la bouteille de gaz quand la flamme s’éteint, c’est laisser le dîner à moitié cuit ; il faut appeler dès qu’elle devient légère.
+Les contreventements tiendront 9 jours et les nouveaux en demandent 10. Même appelés aujourd’hui, l’équipe attend un jour. Un jour de travail demande 20 contreventements ; avancer un petit lot de cette taille coûte en général moins que de laisser grue et équipe attendre. Le coût de l’attente se calcule comme dans [attente de grue et équipe](/fr/posts/crane-waiting-time-and-crew).
 
 Prenez pour cadence la moyenne réelle des 2 dernières semaines. Si elle monte, toutes les dates s’avancent.
 

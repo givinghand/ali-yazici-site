@@ -13,6 +13,10 @@ Sur des projets à Istanbul, Doha, Auckland et Izmir, je revenais toujours à la
 
 **Première visite ?** Choisissez votre thème sur la page des [articles](/fr/posts) : bureau d’études, chantier, béton armé, acier ou entrepôts automatisés. Le [glossaire](/fr/glossary) explique les termes inconnus et les [outils](/fr/tools) servent aux calculs.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Si votre voisin commence les mêmes travaux, vous lui dites : « demande ça d’abord, sinon tu le regretteras ». Les notes de ce site partagent ce qu’il faut savoir d’emblée sur chantier et au bureau.</p>
+</aside>
+
 ## Ce que vous trouverez ici
 
 - **Articles :** exemples chiffrés et notes de chantier sur la planification, les situations, les appels d’offres et la qualité.

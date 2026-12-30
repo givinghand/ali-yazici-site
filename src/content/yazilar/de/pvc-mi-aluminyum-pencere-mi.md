@@ -9,6 +9,10 @@ tags: [fenster, kunststoff, aluminium, glas, einbau]
 
 Fragen Sie den Fensterhändler nach dem besten, nennt er das, was er verkauft. Die richtigen Fragen lauten: Wie viele Meter hat die Öffnung, wohin zeigt die Fassade, und wer dichtet den Rand womit ab?
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Zwei Regenjacken in gleicher Farbe: Bei einer lecken die Nähte, bei der anderen klemmt der Reißverschluss. Der Stoffname sagt nicht, welche trocken hält.</p>
+</aside>
+
 ## Kunststoff und Alu
 
 | | Kunststoff | Aluminium, thermisch getrennt |

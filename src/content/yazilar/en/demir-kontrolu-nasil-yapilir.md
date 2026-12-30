@@ -11,6 +11,10 @@ Once the concrete is in, the only way to see the steel is to scan it or break it
 
 The order below can be followed by anyone who has the drawing and a tape measure.
 
+<aside class="anlati" aria-label="Short example">
+<p>Once the wall is plastered you cannot see the pipe inside it. Column bars disappear the same way when concrete is poured; a missing stirrup has to be caught before the pour.</p>
+</aside>
+
 ## When rebar arrives
 
 - Compare the steel grade on the tag with the drawing. B420C and B500C are the most common ribbed grades in Türkiye; do not mix 2 grades in one stack.

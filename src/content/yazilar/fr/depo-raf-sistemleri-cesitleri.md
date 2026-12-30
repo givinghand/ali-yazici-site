@@ -10,12 +10,16 @@ tags: [rayonnage, entrepôt, palettier, AS/RS, bases]
 
 À quelle fréquence faut-il atteindre une palette précise, et laquelle doit sortir en premier ? Supposons que 3 lots d’un produit partagent un couloir : peut-on prendre celui qui part le plus tôt sans déplacer ceux de devant ? Commencez par là, puis comparez le nombre d’emplacements et les mouvements par heure.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Rangez au fond de l’armoire la veste de tous les jours : l’armoire contient beaucoup, mais vous perdez du temps chaque matin. Cacher les produits à forte rotation derrière d’autres palettes gagne de la place et perd de l’accès.</p>
+</aside>
+
 ## D’abord 3 notions
 
 - **Accès :** peut-on atteindre chaque palette sans en déplacer une autre ?
 - **Densité :** combien de palettes tiennent sur la même surface ?
 
-Dans la plupart des rayonnages, plus la densité monte, plus l’accès à une palette précise devient difficile. Comme dans une petite cour où les voitures sont garées les unes derrière les autres : on en met beaucoup, mais quand celle du fond veut sortir, tout le monde cherche ses clés.
+Dans la plupart des rayonnages, plus la densité monte, plus l’accès à une palette précise devient difficile.
 
 La troisième notion est la rotation :
 
@@ -25,7 +29,7 @@ La troisième notion est la rotation :
 
 ## 1. Palettier classique
 
-Chaque palette donne sur une allée, le chariot l’atteint directement. Comme dans une bibliothèque : quel que soit le livre voulu, sa tranche est face à vous.
+Chaque palette donne sur une allée, le chariot l’atteint directement.
 
 - **Avantages :** accès direct à chaque palette, faible coût d’achat, montage simple.
 - **Inconvénients :** les allées prennent beaucoup de place ; faible rendement au sol.
@@ -51,7 +55,7 @@ Le chariot **entre dans** le rayonnage. Les palettes se suivent sur des rails. L
 
 ## 4. Push-back
 
-Les palettes reposent sur des rails ou chariots légèrement inclinés. Une nouvelle palette repousse celle de devant ; quand on prend celle de devant, la suivante avance. Fonctionne en LIFO. Pensez à un présentoir à boissons à ressort : on pousse une bouteille dedans, et quand on prend celle de devant, la suivante avance.
+Les palettes reposent sur des rails ou chariots légèrement inclinés. Une nouvelle palette repousse celle de devant ; quand on prend celle de devant, la suivante avance. Fonctionne en LIFO.
 
 - **Pour :** des stocks de densité moyenne qui veulent un accès plus rapide que l’accumulation.
 
@@ -113,7 +117,7 @@ Pour bien comparer, il faut donner le même besoin à tous les rayonnages. Exemp
 | Navette | Non adapté | La logique de couloir est la même ; elle devient intéressante à partir de 20 palettes par produit. |
 | AS/RS (simple profondeur) | Adapté | Atteint chaque palette et prend peu de place avec des allées étroites. Il l’emporte quand le terrain est cher ou que l’entrepôt tourne à plus de 2 équipes. |
 
-Ici, il reste 2 options : le **palettier classique** et l’**AS/RS à simple profondeur**. Avec 50 palettes par produit au lieu de 5, l’accumulation et la navette passeraient devant. Si vous restez du côté de l’automatisation, entrez vos dimensions pour un scénario de 5 000 palettes dans l’[outil de coût AS/RS](/fr/tools/asrs-turnkey) et calculez le retour avec [l’article sur le délai de retour](/fr/posts/asrs-payback-period). « Quel rayonnage est le meilleur ? » n’est donc pas la première question. Comme pour des chaussures : on mesure d’abord le pied, on regarde les modèles ensuite.
+Ici, il reste 2 options : le **palettier classique** et l’**AS/RS à simple profondeur**. Avec 50 palettes par produit au lieu de 5, l’accumulation et la navette passeraient devant. Si vous restez du côté de l’automatisation, entrez vos dimensions pour un scénario de 5 000 palettes dans l’[outil de coût AS/RS](/fr/tools/asrs-turnkey) et calculez le retour avec [l’article sur le délai de retour](/fr/posts/asrs-payback-period).
 
 ## 5 questions à poser
 

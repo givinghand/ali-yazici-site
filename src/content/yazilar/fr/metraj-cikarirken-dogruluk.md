@@ -10,7 +10,11 @@ tags: [métré, bureau technique, estimation, situation de travaux]
 
 2 personnes ont mesuré le même mur : l’une a pris 2,80 m de hauteur, l’autre 2,79 m. Sur 6,00 m de long, ce 1 cm donne une surface brute de 16,74 m² au lieu de 16,80 m². Avant de déduire la porte, comparez l’indice du plan et les longueurs relevées. L’écart net n’a de sens que si les 2 mesures suivent la même règle.
 
-Une erreur de quantité peut toucher l’offre, la commande et la prochaine situation de travaux. C’est pourquoi les contrôles ci-dessous se font pendant le métré. Si le tailleur tient mal son mètre une seule fois, il n’y a pas que la manche qui est trop courte : le tissu a été mal acheté et mal payé.
+Une erreur de quantité peut toucher l’offre, la commande et la prochaine situation de travaux. C’est pourquoi les contrôles ci-dessous se font pendant le métré.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Si le tailleur tient son mètre deux centimètres trop court, ce n’est pas seulement la manche qui raccourcit : le tissu manque et le paiement est faussé.</p>
+</aside>
 
 ## 1. D’abord les postes
 
@@ -18,11 +22,15 @@ Avant de commencer, les postes et leurs descriptions doivent être clairs. Un tr
 
 ## 2. Écrire la règle
 
-Les règles de déduction des ouvertures, de recouvrement, de chutes et de croisement poutre-dalle doivent s’appliquer de la même façon sur chaque projet. Si la règle n’est pas écrite, 2 ingénieurs obtiennent des résultats différents avec le même plan. Réunissez les règles sur une page et joignez-la à la feuille de métré. Même aux cartes, on demande d’abord : « On joue avec quelles règles ? » Si l’on en discute en pleine partie, on ne la finit pas.
+Les règles de déduction des ouvertures, de recouvrement, de chutes et de croisement poutre-dalle doivent s’appliquer de la même façon sur chaque projet. Si la règle n’est pas écrite, 2 ingénieurs obtiennent des résultats différents avec le même plan. Réunissez les règles sur une page et joignez-la à la feuille de métré.
 
 ## 3. La feuille de métré
 
-Dans une bonne feuille, chaque ligne est traçable : **n° de plan, axe/étage, description, nombre × dimensions, quantité**. Un tableau qui dit seulement « total 1 240 m³ » ne peut pas être vérifié. Les sous-totaux par étage et par bloc passent directement dans le planning et dans la situation de travaux. Paieriez-vous une addition où il n’y a que le total ? On regarde d’abord combien d’entrées et combien de plats.
+Dans une bonne feuille, chaque ligne est traçable : **n° de plan, axe/étage, description, nombre × dimensions, quantité**. Un tableau qui dit seulement « total 1 240 m³ » ne peut pas être vérifié. Les sous-totaux par étage et par bloc passent directement dans le planning et dans la situation de travaux.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Paieriez-vous une addition qui n’affiche que le total ? Vous regardez d’abord combien de soupes et de kebabs y figurent.</p>
+</aside>
 
 ### Un mur avec une porte
 
@@ -47,8 +55,6 @@ Chaque poste principal mérite un contrôle indépendant :
 - Le tonnage d’armatures par volume de béton (kg/m³) est-il cohérent avec des projets semblables ?
 - Les surfaces de murs concordent-elles avec l’enduit et la peinture ?
 
-C’est du bon sens de supermarché : 12 pains pour un dîner à 3, et l’on voit sans calculatrice que quelque chose cloche.
-
 Les ratios sont un contrôle approché ; ils montrent les gros écarts, comme une unité fausse ou un étage oublié. Vous les trouvez dans l’[outil de coût du gros œuvre](/fr/tools/structural-frame-cost).
 
 Avant tout métré, l’[outil de coût de construction au m²](/fr/tools/building-unit-cost), fondé sur le coût officiel au m², donne un contrôle rapide du total.
@@ -59,7 +65,7 @@ Quand le plan change, notez quelle partie du métré est touchée. Si l’indice
 
 ## 6. Un second regard
 
-Pour les postes importants, la personne qui mesure et celle qui vérifie doivent être différentes. Vérifier n’est pas tout recalculer ; c’est **prendre au hasard** quelques lignes, les comparer au plan et regarder les ratios. On ne voit jamais la faute dans son propre message ; celui qui le reçoit la voit à la première seconde.
+Pour les postes importants, la personne qui mesure et celle qui vérifie doivent être différentes. Vérifier n’est pas tout recalculer ; c’est **prendre au hasard** quelques lignes, les comparer au plan et regarder les ratios.
 
 ## Liste de contrôle
 

@@ -8,7 +8,15 @@ updated: 2026-12-26
 tags: [AS/RS, mini-load, warehouse, order-picking, racking]
 ---
 
-You do not need to bring down a whole pallet for one box of screws. Small parts are kept in totes, and when an order arrives only that tote comes to the operator. That is the job of a mini-load: the machine, racking and aisle of a pallet store get smaller and the movement gets faster. A pharmacist does not empty the whole cabinet onto the counter for your prescription; they pull out one drawer. Here the machine pulls the drawer.
+You do not need to bring down a whole pallet for one box of screws. Small parts are kept in totes, and when an order arrives only that tote comes to the operator. That is the job of a mini-load: the machine, racking and aisle of a pallet store get smaller and the movement gets faster.
+
+<aside class="anlati" aria-label="Short example">
+<p>A pharmacist does not empty the whole cabinet onto the counter for one box of medicine; they pull out the right drawer. In a mini-load, a machine brings you that drawer.</p>
+</aside>
+
+<aside class="anlati" aria-label="Short example">
+<p>Think of the time you opened every box in the cellar to find one screw. Label the boxes and keep the parts you use most in a handy drawer, and the search gets short.</p>
+</aside>
 
 ## How it works
 
@@ -19,7 +27,7 @@ You do not need to bring down a whole pallet for one box of screws. Small parts 
 3. The tote reaches the picking station and the operator takes the quantity needed.
 4. The tote returns to the rack with the rest.
 
-The operator does not walk between the racks. A pallet store is measured in pallet movements per hour; here it is the number of totes that reach the stations per hour. It is the difference between a waiter walking to the kitchen and back, and the plate coming to you on a belt.
+The operator does not walk between the racks. A pallet store is measured in pallet movements per hour; here it is the number of totes that reach the stations per hour.
 
 ## Module dimensions
 
@@ -44,7 +52,7 @@ Building width is again a result: add the rack depth on both sides to the aisle 
 
 <div data-gorsel="asrs-ornek-kutu"></div>
 
-Do not compare the number of positions directly with a pallet store. One pallet holds roughly 20 to 25 totes. Decide first whether a product belongs in a tote or on a pallet, then count positions. Otherwise you are comparing suitcases with sock drawers by counting them.
+Do not compare the number of positions directly with a pallet store. One pallet holds roughly 20 to 25 totes. Decide first whether a product belongs in a tote or on a pallet, then count positions.
 
 ## Against the other types
 
@@ -61,7 +69,7 @@ Its closest relative is the [tray system](/en/posts/tray-asrs-mixed-parts). The 
 - Picking work with long walking times.
 - Small goods such as spare parts, medicine, electronics and e-commerce.
 
-It does not suit bulky or heavy goods. The load per tote is usually no more than 50 kg. This machine is a courier’s scooter; do not ask it to deliver a fridge.
+It does not suit bulky or heavy goods. The load per tote is usually no more than 50 kg.
 
 ## Frequently asked questions
 

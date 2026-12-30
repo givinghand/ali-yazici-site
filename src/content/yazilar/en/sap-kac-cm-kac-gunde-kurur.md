@@ -9,6 +9,10 @@ tags: [screed, cement, flooring, underfloor-heating, curing]
 
 “We can walk on it, so it must be dry.” Half of all swollen floors begin with this sentence. Screed hardening is one thing, screed letting go of its water is another. Washing also feels dry to the touch, then smells damp once it is folded away in the cupboard.
 
+<aside class="anlati" aria-label="Short example">
+<p>You know thick seams can stay damp when laundry feels dry outside. A screed that looks pale on top may likewise not yet be dry enough inside for parquet.</p>
+</aside>
+
 ## How many cm?
 
 | Type of screed | Thickness | Where? |

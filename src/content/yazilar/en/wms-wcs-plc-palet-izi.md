@@ -10,7 +10,11 @@ tags: [AS/RS, WMS, WCS, PLC, SRM, automated-warehouse, commissioning, stacker-cr
 
 The order is open in the WMS, the conveyor is empty and the crane is ready. Which record do these 3 facts tell us is missing?
 
-Together they do not prove whether the pallet left the rack. They only show that the order has not closed. Narrow the search to one pallet number and read its records in sequence. The pallet, times and system layout below are illustrative. What do you do when a parcel does not turn up? You do not phone the whole courier company; you type in the tracking number and see which depot scanned it last.
+Together they do not prove whether the pallet left the rack. They only show that the order has not closed. Narrow the search to one pallet number and read its records in sequence. The pallet, times and system layout below are illustrative.
+
+<aside class="anlati" aria-label="Short example">
+<p>If your parcel still shows “being prepared” when the courier rings the bell, the screen has not caught up with reality. In a warehouse too, order record, machine command and sensor event describe different stages.</p>
+</aside>
 
 ## 3 systems, 3 jobs
 
@@ -20,9 +24,11 @@ Together they do not prove whether the pallet left the rack. They only show that
 - **WCS (warehouse control system):** splits the order into transport tasks and sequences crane and conveyor.
 - **PLC (programmable logic controller):** drives the motor, reads the sensor and reports “done” or “fault”.
 
-In restaurant terms: WMS is the till that takes the order, WCS is the head chef calling “table 4’s soup first”, and PLC is the hand that lights the hob.
-
 This split is not the same on every project. In some facilities the crane supplier’s software takes over part of the WCS; in others the WMS writes tasks straight to the crane. Open your own project’s message list before you use this layout to decide who is responsible.
+
+<aside class="anlati" aria-label="Short example">
+<p>In a restaurant the till takes the order, the head chef decides who makes what and when, and the cook’s hand lights the stove. In a warehouse these three roles are WMS, WCS and PLC.</p>
+</aside>
 
 ## One pallet on a timeline
 
@@ -39,7 +45,7 @@ The records for pallet P-000418, side by side:
 | 09:15:33 | WCS | 30 seconds elapsed, no handover confirmation | Present |
 | – | WMS | Stock updated to “in dispatch area” | **Missing** |
 
-The first missing row is 09:15:03. The WMS row is missing too, but that is a consequence: stock is not updated until the handover is confirmed. The search starts at sensor B12. Same as a power cut at home: you check the fuse box first, you do not walk round every dark room changing bulbs.
+The first missing row is 09:15:03. The WMS row is missing too, but that is a consequence: stock is not updated until the handover is confirmed. The search starts at sensor B12.
 
 ## What the first gap points to
 

@@ -11,6 +11,10 @@ Die Baustelle ist die Werkstatt, in der gebaut wird. Ein Koch, dessen Kühlschra
 
 Eine gute Einrichtung verlangt in der ersten Woche 1 Tag mehr Nachdenken und spart danach 12 Monate lang täglich Zeit.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Im neuen Laden hängt das Schild und die Regale sind voll; ohne Strom gibt es trotzdem keinen Verkauf. Auch auf der Baustelle reicht das Aufstellen der Container nicht.</p>
+</aside>
+
 ## Zuerst die Straße
 
 Beginnen Sie den Lageplan mit dem Lkw, nicht mit dem Büro. Ein Fahrmischer ist etwa 9–10 Meter lang; rückwärts hinaus ist langsam und schwierig. Möglichst durch ein Tor herein und durch ein anderes hinaus.

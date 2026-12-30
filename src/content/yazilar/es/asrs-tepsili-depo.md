@@ -10,6 +10,10 @@ tags: [AS/RS, almacén de bandejas, almacén, recambios, estanterías]
 
 Un perfil de 2 m, un motor pequeño al lado y una caja de tornillos abierta. Nada de eso va bien en un palé ni en una cubeta. El almacén de bandejas lo resuelve normalizando la superficie que hay debajo de la carga, no la carga. El panadero hace lo mismo: bollos, cruasanes y galletas tienen cada uno su forma, pero entran al horno en la misma bandeja.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>En el cajón de los cubiertos todo tiene su hueco, pero el cucharón largo no cabe. En un almacén de bandejas, las piezas que superan la bandeja también necesitan otro sitio.</p>
+</aside>
+
 ## Cómo funciona
 
 <div data-gorsel="asrs-tepsi-sistem"></div>
@@ -27,8 +31,6 @@ El software puede guardar en qué bandeja está la pieza y también en qué part
 - **Ancho de pasillo:** fondo de la bandeja más la holgura de la máquina.
 - **Capacidad de carga:** suma de bandeja, productos y posible reparto desigual. Una carga descentrada fuerza la máquina.
 
-Abrir todos los niveles para la pieza más alta es hacer un armario con todos los huecos a la altura de un abrigo. Los jerséis acaban ocupando lo mismo que los abrigos.
-
 ## Nuestros supuestos
 
 La medida de la bandeja cambia mucho según el fabricante y el producto. En el cálculo previo uso la misma familia de estantería que en el mini-load y la cambio cuando llegan las medidas del proyecto:
@@ -41,7 +43,7 @@ El módulo supuesto vale para una bandeja pequeña o 2 cajas juntas. Con una ban
 
 <div data-gorsel="asrs-ornek-tepsi"></div>
 
-Compare la **superficie útil de bandeja** en vez del número de ubicaciones. Una bandeja grande medio vacía guarda menos que una cubeta pequeña llena. Es como llevar una sola camisa en el fondo de una maleta enorme: se cuenta la maleta, no la camisa.
+Compare la **superficie útil de bandeja** en vez del número de ubicaciones. Una bandeja grande medio vacía guarda menos que una cubeta pequeña llena.
 
 ## Frente a otros tipos
 

@@ -12,6 +12,10 @@ Revise la armadura y los elementos embebidos mientras aún se ven, antes de horm
 
 Cómo corregir un defecto encontrado después lo decide el equipo técnico autorizado; el orden siguiente sirve para encontrarlo antes. El hormigón no espera ni perdona. Una vez vertido no hay botón de «un momento, que arreglo esto».
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Antes de meter el bizcocho en el horno, deja huevos, harina y molde preparados. Buscar un huevo con el horno ya caliente acaba en carreras.</p>
+</aside>
+
 ## ¿Para qué una lista?
 
 El día del hormigonado la bomba está en obra y los camiones en camino; es fácil saltarse un punto. Una lista escrita hace el control en el mismo orden, lo haga quien lo haga, y apoya la aprobación. Los pilotos se saben el despegue de memoria y aun así leen la lista cada vez. No es falta de conocimiento, son las prisas.
@@ -75,8 +79,6 @@ El recubrimiento es el impermeable de la armadura. Si queda fino, el acero se ox
 - ¿Se espera lluvia, calor extremo, frío o viento fuerte?
 - ¿Está preparado el curado húmedo con calor, y las lonas y la calefacción con frío?
 - ¿Están fijados el tiempo de curado y quién responde?
-
-El hormigón fresco es como un recién nacido: los cuidados de los primeros días marcan su salud durante años. Curarlo es, sencillamente, no dejar que pase sed.
 
 ## 9. Probetas y registros
 

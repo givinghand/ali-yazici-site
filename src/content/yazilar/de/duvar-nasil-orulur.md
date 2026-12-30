@@ -7,7 +7,11 @@ date: 2026-12-28
 tags: [wand, ziegel, porenbeton, bims, sturz]
 ---
 
-Das Schicksal einer Wand steht in der ersten Reihe. 1 cm Fehler dort wird 3 Meter höher ein Buckel, den der Putzer verstecken muss. Es ist wie beim falsch geknöpften Hemd: Man merkt es erst am Kragen.
+Das Schicksal einer Wand steht in der ersten Reihe. 1 cm Fehler dort wird 3 Meter höher ein Buckel, den der Putzer verstecken muss.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Ist der erste Hemdknopf falsch, verschiebt sich alles bis zum letzten. Liegt die erste Steinreihe nicht im Lot und in der Waage, verdirbt das Ausgleichen mit Mörtel oben Fläche und Türöffnung.</p>
+</aside>
 
 ## Welches Material?
 

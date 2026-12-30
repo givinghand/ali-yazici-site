@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, navette, rayonnage à navettes, entrepôt, rayonnage]
 ---
 
-Dans un entrepôt à transstockeurs, une seule machine travaille par allée ; si elle est occupée, la palette suivante attend. L’entrepôt à navettes répartit ce travail entre les niveaux. 5 véhicules peuvent rouler en même temps sur 5 niveaux. C’est alors l’élévateur qui fixe la limite. Comme dans un immeuble avec un seul ascenseur : même avec un gardien à chaque étage, tout le monde attend devant la même porte.
+Dans un entrepôt à transstockeurs, une seule machine travaille par allée ; si elle est occupée, la palette suivante attend. L’entrepôt à navettes répartit ce travail entre les niveaux. 5 véhicules peuvent rouler en même temps sur 5 niveaux. C’est alors l’élévateur qui fixe la limite.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Imaginez un immeuble plein avec un seul ascenseur : plus d’appartements, plus d’habitants, mais le matin tous attendent devant la même porte. En stockage profond, les palettes augmentent aussi ; à nombre de navettes égal, la file s’allonge.</p>
+</aside>
 
 ## Comment ça marche ?
 
@@ -40,7 +44,7 @@ Un canal reçoit un seul produit. Si un produit compte 6 palettes, 14 places res
 | 10 | 100 % plein | 100 % plein | 50 % plein |
 | 20 | 100 % plein | 100 % plein | 100 % plein |
 
-Dans un canal desservi d’un seul côté, la dernière palette entrée sort la première. Pour que la première entrée sorte la première, il faut une allée à chaque bout. Pour des produits à date de péremption, décidez-le dès le départ. Rangez le yaourt neuf devant dans le frigo, et celui du fond se périme. Ici c’est pareil, avec des palettes.
+Dans un canal desservi d’un seul côté, la dernière palette entrée sort la première. Pour que la première entrée sorte la première, il faut une allée à chaque bout. Pour des produits à date de péremption, décidez-le dès le départ.
 
 ## Nos hypothèses
 
@@ -52,7 +56,7 @@ Pour ce type, je ne tire pas la capacité du seul nombre d’allées, car la pro
 
 <div data-gorsel="asrs-ornek-mekik"></div>
 
-Ajouter un véhicule est facile, ajouter un élévateur plus tard est difficile. Si les mouvements doivent croître, prévoyez la gaine de l’élévateur dès le premier projet. Tous ceux qui ont voulu ajouter un ascenseur dans un immeuble terminé savent ce que cela veut dire.
+Ajouter un véhicule est facile, ajouter un élévateur plus tard est difficile. Si les mouvements doivent croître, prévoyez la gaine de l’élévateur dès le premier projet.
 
 ## Face aux autres types
 

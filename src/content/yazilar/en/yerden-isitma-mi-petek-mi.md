@@ -7,7 +7,11 @@ date: 2026-12-28
 tags: [underfloor-heating, radiators, manifold, screed, heating]
 ---
 
-A radiator is a kettle, underfloor heating is a casserole in the oven. One heats up fast and cools down fast, the other comes slowly but stays warm for hours. Which is better depends on how you live at home.
+Radiator systems and underfloor heating differ in response time and operating temperature. Which is better depends on how you live at home.
+
+<aside class="anlati" aria-label="Short example">
+<p>A thin pan heats up fast and cools fast; a cast-iron pot heats slowly but holds warmth for a long time. Radiators are like the pan, underfloor heating like the pot.</p>
+</aside>
 
 ## Comparison
 

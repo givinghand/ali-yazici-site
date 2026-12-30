@@ -6,7 +6,12 @@ answer: "Para elaborar un cronograma, defina primero el alcance y divida el trab
 date: 2026-12-29
 tags: ["planlama"]
 ---
-El cronograma de obra es el plan que muestra qué trabajo se hará, cuándo, en qué orden y con qué recursos. En inglés se conoce como construction programme of works o work program. Se parece a una receta de cocina: la lista de ingredientes no basta, también hay que saber qué va primero al fuego. A continuación verá cómo crear un cronograma desde cero y mantenerlo al día en obra.
+
+El cronograma de obra es el plan que muestra qué trabajo se hará, cuándo, en qué orden y con qué recursos. En inglés se conoce como construction programme of works o work program. A continuación verá cómo crear un cronograma desde cero y mantenerlo al día en obra.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Para cocinar no basta la lista: el tomate se añade cuando la cebolla está pochada y el arroz se sirve tras reposar. El programa de obra añade orden y duración a la lista de tareas.</p>
+</aside>
 
 ## Antes de empezar
 
@@ -25,7 +30,11 @@ Recorra también el terreno. El acceso, la zona de acopio, la ubicación de la g
 
 El primer paso es la estructura de desglose del trabajo. Conocida en inglés por las siglas WBS, Work Breakdown Structure, es un árbol que divide el proyecto en partes manejables. Arriba está el proyecto; debajo, los grandes capítulos como movimiento de tierras, cimentación, estructura, cubierta, instalaciones, acabados y urbanización exterior, y bajo ellos, cada actividad.
 
-Una actividad debe ser un trabajo cuyo inicio y final puedan verse claramente en obra. La estructura es un concepto demasiado amplio; en cambio, el encofrado, el acero y el hormigonado del forjado de la 2.ª planta sí pueden seguirse. Dedicar una línea a cada clavo también vuelve ilegible el cronograma. Piense en elegir la escala de un mapa: lo bastante cerca para ver el camino y lo bastante lejos para no perder el conjunto.
+Una actividad debe ser un trabajo cuyo inicio y final puedan verse claramente en obra. La estructura es un concepto demasiado amplio; en cambio, el encofrado, el acero y el hormigonado del forjado de la 2.ª planta sí pueden seguirse. Dedicar una línea a cada clavo también vuelve ilegible el cronograma.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>En un mapa se acerca para ver su calle y se aleja para ver toda la ciudad. Las actividades del programa también deben tener el detalle justo para poder seguirlas.</p>
+</aside>
 
 ## Calcular las duraciones
 

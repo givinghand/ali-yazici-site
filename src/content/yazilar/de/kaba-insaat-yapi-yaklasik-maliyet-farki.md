@@ -10,7 +10,11 @@ tags: [Rohbau, Baukosten je m², Kosten, Einheitskosten, Ausschreibung]
 
 Für ein Wohnhaus mit 1.500 m² gibt es 2 verschiedene Zahlen. Die Schätzung für den Rohbau beträgt 9.964.411 TL. Die amtliche Kostengrundlage für Planungshonorare, ermittelt mit dem Satz 2026 für Gruppe III.B, beträgt 31.575.000 TL. Beide verstehen sich ohne Mehrwertsteuer, und ihre Differenz ist nicht als Ausbaubudget zu lesen.
 
-Die 2 Rechnungen haben verschiedenen Umfang und verschiedene Annahmen. Sehen Sie sich die Tabelle zum Umfang an, bevor Sie die Ergebnisse vergleichen. Das eine ist wie der Preis des Fahrgestells, das andere der Listenpreis des fertigen Autos. Aus der Differenz folgt nicht, was die Sitze kosten.
+Die 2 Rechnungen haben verschiedenen Umfang und verschiedene Annahmen. Sehen Sie sich die Tabelle zum Umfang an, bevor Sie die Ergebnisse vergleichen.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Zwei Anzeigen beginnen mit „fertiges Haus“: Bei einer stehen nur die Wände, bei der anderen sind Küche und Türen fertig. Bei gleicher Fläche meinen die Preise verschiedene Leistungen.</p>
+</aside>
 
 ## Ein Haus, 2 Zahlen
 

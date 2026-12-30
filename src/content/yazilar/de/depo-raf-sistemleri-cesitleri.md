@@ -10,12 +10,16 @@ tags: [Regal, Lager, Palettenregal, AS/RS, Grundlagen]
 
 Wie oft muss eine bestimmte Palette erreichbar sein, und welche muss zuerst hinaus? Angenommen, 3 Chargen eines Artikels teilen sich einen Kanal: Lässt sich die mit dem frühesten Versandtermin holen, ohne die davor zu bewegen? Fangen Sie dort an und vergleichen Sie dann Stellplätze und Bewegungen je Stunde.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Hängt die Alltagsjacke ganz hinten im Schrank, passt zwar viel hinein, aber morgens dauert es. Schnelldreher hinter anderen Paletten zu verstecken bringt Kapazität und kostet Zugriff.</p>
+</aside>
+
 ## Zuerst 3 Grundbegriffe
 
 - **Zugriff:** Erreicht man jede Palette, ohne eine andere zu bewegen?
 - **Dichte:** Wie viele Paletten passen auf dieselbe Fläche?
 
-Bei den meisten Regalarten wird der Zugriff auf einzelne Paletten schwerer, je höher die Dichte ist. Wie auf einem engen Hof, auf dem die Autos hintereinander stehen: Es passen viele hinein, aber will das hinterste raus, suchen alle ihre Schlüssel.
+Bei den meisten Regalarten wird der Zugriff auf einzelne Paletten schwerer, je höher die Dichte ist.
 
 Der dritte Begriff ist die Umschlagsfolge:
 
@@ -25,7 +29,7 @@ Der dritte Begriff ist die Umschlagsfolge:
 
 ## 1. Einfaches Palettenregal
 
-Jede Palette liegt an einer Gasse, der Stapler erreicht jede direkt. Wie im Bücherregal: Welches Buch Sie auch wollen, der Rücken zeigt zu Ihnen.
+Jede Palette liegt an einer Gasse, der Stapler erreicht jede direkt.
 
 - **Vorteile:** direkter Zugriff auf jede Palette, geringe Anschaffungskosten, einfache Montage.
 - **Nachteile:** Gassen brauchen viel Platz; schlechte Flächennutzung.
@@ -51,7 +55,7 @@ Der Stapler **fährt in** das Regal hinein. Die Paletten stehen hintereinander a
 
 ## 4. Einschubregal
 
-Paletten stehen auf leicht geneigten Schienen oder Wagen. Eine neue Palette schiebt die vordere nach hinten; wird die vordere entnommen, rollt die hintere nach. Arbeitet nach LIFO. Denken Sie an ein Getränkefach mit Vorschub im Supermarkt: Sie schieben eine Flasche hinein, und nehmen Sie die vorderste, rutscht die nächste nach.
+Paletten stehen auf leicht geneigten Schienen oder Wagen. Eine neue Palette schiebt die vordere nach hinten; wird die vordere entnommen, rollt die hintere nach. Arbeitet nach LIFO.
 
 - **Passt für:** Lager mittlerer Dichte, die schneller zugreifen wollen als im Einfahrregal.
 
@@ -113,7 +117,7 @@ Richtig vergleicht man Regalarten, wenn alle denselben Bedarf bekommen. Beispiel
 | Shuttle | Ungeeignet | Die Kanallogik ist dieselbe; sinnvoll wird es ab 20 Paletten je Artikel. |
 | AS/RS (einfachtief) | Geeignet | Erreicht jede Palette und braucht mit schmalen Gassen wenig Platz. Liegt vorn, wenn Boden teuer ist oder das Lager in mehr als 2 Schichten läuft. |
 
-Hier bleiben 2 Lösungen übrig: **einfaches Palettenregal** und **einfachtiefes AS/RS**. Mit 50 statt 5 Paletten je Artikel lägen Einfahr- und Shuttle-Regal vorn. Bleiben Sie bei der Automatisierung, geben Sie im [AS/RS-Kostenwerkzeug](/de/tools/asrs-turnkey) Ihre Maße für ein Szenario mit 5.000 Paletten ein und berechnen die Rückzahlung mit dem [Beitrag zur Amortisation](/de/posts/asrs-payback-period). „Welches Regal ist das beste?“ ist also die falsche erste Frage. Es ist wie beim Schuhkauf: erst den Fuß messen, dann die Modelle ansehen.
+Hier bleiben 2 Lösungen übrig: **einfaches Palettenregal** und **einfachtiefes AS/RS**. Mit 50 statt 5 Paletten je Artikel lägen Einfahr- und Shuttle-Regal vorn. Bleiben Sie bei der Automatisierung, geben Sie im [AS/RS-Kostenwerkzeug](/de/tools/asrs-turnkey) Ihre Maße für ein Szenario mit 5.000 Paletten ein und berechnen die Rückzahlung mit dem [Beitrag zur Amortisation](/de/posts/asrs-payback-period).
 
 ## 5 Fragen vorab
 

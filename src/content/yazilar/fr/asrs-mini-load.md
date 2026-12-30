@@ -8,7 +8,15 @@ updated: 2026-12-26
 tags: [AS/RS, mini-load, entrepôt, préparation de commandes, rayonnage]
 ---
 
-Pour une boîte de vis, inutile de descendre une palette entière. Les petites pièces sont rangées dans des bacs et, à la commande, seul le bon bac vient à l’opérateur. C’est le travail du mini-load : la machine, le rayonnage et l’allée du stockage de palettes rétrécissent, et le mouvement s’accélère. Pour votre ordonnance, le pharmacien ne vide pas toute l’armoire sur le comptoir, il ouvre un tiroir. Ici, c’est la machine qui ouvre le tiroir.
+Pour une boîte de vis, inutile de descendre une palette entière. Les petites pièces sont rangées dans des bacs et, à la commande, seul le bon bac vient à l’opérateur. C’est le travail du mini-load : la machine, le rayonnage et l’allée du stockage de palettes rétrécissent, et le mouvement s’accélère.
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Pour une boîte de médicaments, le pharmacien ne vide pas toute l’armoire sur le comptoir : il tire le bon tiroir. Dans un mini-load, c’est la machine qui l’apporte.</p>
+</aside>
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Souvenez-vous du jour où vous avez ouvert tous les cartons de la cave pour une vis. Étiquetez-les et gardez les pièces courantes à portée de main : la recherche raccourcit.</p>
+</aside>
 
 ## Comment ça marche ?
 
@@ -19,7 +27,7 @@ Pour une boîte de vis, inutile de descendre une palette entière. Les petites p
 3. Le bac arrive au poste de préparation et l’opérateur prend la quantité voulue.
 4. Le bac retourne au rayonnage avec le reste.
 
-L’opérateur ne marche pas entre les rayonnages. Un stockage de palettes se mesure en mouvements de palettes par heure ; ici, on compte les bacs qui arrivent au poste chaque heure. C’est la différence entre un serveur qui fait l’aller-retour en cuisine et une assiette qui arrive devant vous sur un tapis.
+L’opérateur ne marche pas entre les rayonnages. Un stockage de palettes se mesure en mouvements de palettes par heure ; ici, on compte les bacs qui arrivent au poste chaque heure.
 
 ## Dimensions du module
 
@@ -44,7 +52,7 @@ La largeur du bâtiment est encore un résultat : profondeur de rayonnage des 2 
 
 <div data-gorsel="asrs-ornek-kutu"></div>
 
-Ne comparez pas directement ce nombre d’emplacements à celui d’un stockage de palettes. Une palette porte environ 20 à 25 bacs. Décidez d’abord si un produit va en bac ou sur palette, puis comptez. Sinon, vous comparez des valises et des tiroirs à chaussettes en les comptant.
+Ne comparez pas directement ce nombre d’emplacements à celui d’un stockage de palettes. Une palette porte environ 20 à 25 bacs. Décidez d’abord si un produit va en bac ou sur palette, puis comptez.
 
 ## Face aux autres types
 
@@ -61,7 +69,7 @@ Son plus proche parent est le [stockage sur plateaux](/fr/posts/tray-asrs-mixed-
 - Une préparation où l’on marche longtemps.
 - De petits articles : pièces détachées, médicaments, électronique, commerce en ligne.
 
-Il ne convient pas aux produits volumineux ou lourds. Un bac dépasse rarement 50 kg. Cette machine est un scooter de livraison ; ne lui demandez pas de porter un réfrigérateur.
+Il ne convient pas aux produits volumineux ou lourds. Un bac dépasse rarement 50 kg.
 
 ## Questions fréquentes
 

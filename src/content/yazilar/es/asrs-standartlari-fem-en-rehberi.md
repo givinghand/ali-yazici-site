@@ -8,11 +8,15 @@ updated: 2026-12-26
 tags: [AS/RS, FEM, EN 15512, EN 528, normas, estanterías, transelevador, almacén automático]
 ---
 
-Un pliego de AS/RS debe decir qué normas valen para la estantería, la máquina y la recepción. Un número de norma junto a la oferta no basta: en cada punto escriba la edición, la magnitud a medir, el límite de recepción y quién firma el resultado. Lleve aparte la medición de la estantería y la prueba de rendimiento. Pedir «buena calidad» es encargar un traje sin dar las medidas al sastre: el traje llega y no hay con qué comprobar si queda bien.
+Un pliego de AS/RS debe decir qué normas valen para la estantería, la máquina y la recepción. Un número de norma junto a la oferta no basta: en cada punto escriba la edición, la magnitud a medir, el límite de recepción y quién firma el resultado. Lleve aparte la medición de la estantería y la prueba de rendimiento.
 
 Este artículo trata los documentos que aparecen en los pliegos de **AS/RS**. Primero verá la diferencia entre FEM, EN y VDI y después una tabla que ordena los documentos por tarea, con el alcance y la fuente de cada uno.
 
 > Nota: la lista se comparó con las páginas de los editores oficiales en diciembre de 2026. Las normas se revisan; confirme la edición vigente con el editor antes de escribirla en el contrato.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>La cocina de un restaurante puede sacar diez platos por minuto; si quien sirve solo lleva dos, el cliente no nota esos diez. Igual pueden diferir el ciclo de catálogo y el flujo real de palés.</p>
+</aside>
 
 ## Bases: FEM, EN y VDI
 
@@ -55,7 +59,7 @@ En lenguaje de calle, la EN es el código de circulación y la FEM el manual que
 
 ### EN 15620 — Tolerancias, deformaciones y holguras
 
-**Qué hace:** define el desplome admitido al montar, cuánto puede flectar con carga y qué holgura debe quedar entre palé y estantería. Entran las de un fondo y doble fondo con transelevador. Edición vigente **EN 15620:2021**. Piense en una puerta y su marco: los dos pueden estar perfectos, pero si nadie dejó holgura la puerta no cierra.
+**Qué hace:** define el desplome admitido al montar, cuánto puede flectar con carga y qué holgura debe quedar entre palé y estantería. Entran las de un fondo y doble fondo con transelevador. Edición vigente **EN 15620:2021**.
 
 **Detalle clave:** la norma no trata las tolerancias de la máquina ni del suelo; escriba aparte en el pliego la base de medida y el documento para suelo y asientos.
 
@@ -138,7 +142,7 @@ En rociadores de gran altura son habituales 3 fuentes:
 - **Fichas FM (sobre todo DS 8-9):** reglas de la aseguradora FM para rociadores en estantería; [acceso gratuito](https://www.fm.com/resources/fm-data-sheets)
 - **NFPA 13:** la norma de EE. UU.; [página de NFPA 13](https://www.nfpa.org/codes-and-standards/nfpa-13-standard-development/13)
 
-Muchas veces decide la **aseguradora**; esa elección cambia directamente la distribución y el coste de los rociadores, así que ciérrela en la fase de oferta. El efecto en el coste está en la [comparación de pasillos](/es/posts/what-drives-asrs-warehouse-cost). Dejar esta decisión para el final es llamar al fontanero cuando ya están pintadas las paredes.
+Muchas veces decide la **aseguradora**; esa elección cambia directamente la distribución y el coste de los rociadores, así que ciérrela en la fase de oferta. El efecto en el coste está en la [comparación de pasillos](/es/posts/what-drives-asrs-warehouse-cost).
 
 ## 5 consejos para el pliego
 

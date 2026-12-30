@@ -10,7 +10,11 @@ tags: [structural-frame, building-unit-cost, cost, unit-cost, tender]
 
 For a 1,500 m² apartment block there are 2 different figures. The estimate for the structural frame is TRY 9,964,411. The official cost basis for design fees, found with the 2026 rate for group III.B, is TRY 31,575,000. Both are before VAT, and the difference between them cannot be read as a budget for finishes.
 
-The 2 calculations rest on different scopes and assumptions. Check the scope table before comparing the results. One is like the price of a car’s chassis, the other the list price of the finished car. You cannot subtract them and say “so that is what the seats cost”.
+The 2 calculations rest on different scopes and assumptions. Check the scope table before comparing the results.
+
+<aside class="anlati" aria-label="Short example">
+<p>Two adverts both say “ready home”: in one only the walls stand, in the other the kitchen and doors are done. Even with the same floor area, the prices describe different work.</p>
+</aside>
 
 ## One building, 2 results
 

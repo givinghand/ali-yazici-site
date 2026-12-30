@@ -12,14 +12,16 @@ tags: [conduite de travaux, rapports, documents, paiements, bases]
 
 Un rapport journalier doit montrer qui était sur le chantier, ce qui a été terminé et pourquoi un travail s’est arrêté. 3 mois plus tard, on rouvre le même document pour un paiement ou une demande de délai. Vous souvenez-vous de votre déjeuner de mardi dernier ? Personne ne se souvient non plus de l’effectif d’un mardi d’il y a 3 mois.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Notez seulement « bouchons » le soir, et un mois plus tard vous ne saurez ni quelle route ni combien de minutes. « Grue en attente » est tout aussi incomplet à lui seul.</p>
+</aside>
+
 ## Pourquoi il compte
 
 - **Mémoire :** un chantier va vite ; sans note, même la semaine passée se rappelle mal.
 - **Preuve :** travaux supplémentaires, retards et demandes de prolongation s’appuient sur ce qui a été écrit le jour même.
 - **Contrôle :** l’écart entre l’effectif annoncé par un sous-traitant et celui compté sur place ne se voit que dans les relevés du jour.
 - **Planification :** la productivité réelle est la donnée la plus sûre pour estimer la suite.
-
-Le rapport est la caméra embarquée du chantier. La plupart du temps, elle semble filmer pour rien ; le jour de l’accident, c’est elle qu’on regarde en premier.
 
 ## Contenu du rapport
 

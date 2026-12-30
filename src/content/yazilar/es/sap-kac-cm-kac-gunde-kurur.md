@@ -9,6 +9,10 @@ tags: [recrecido, cemento, tarima, suelo-radiante, curado]
 
 «Ya se puede pisar, así que está seco.» La mitad de los suelos hinchados empieza con esa frase. Que el recrecido endurezca es una cosa y que suelte su agua es otra. La ropa también parece seca al tacto y luego huele a humedad en el armario.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Sabe que las costuras gruesas siguen húmedas aunque la ropa parezca seca. Un recrecido claro por arriba puede seguir demasiado húmedo dentro para el parqué.</p>
+</aside>
+
 ## ¿Cuántos cm?
 
 | Tipo de recrecido | Espesor | ¿Dónde? |

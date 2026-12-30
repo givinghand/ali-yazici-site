@@ -14,6 +14,10 @@ Die **Näherungskosten je m²** (yapı yaklaşık birim maliyetleri) hat das Min
 
 Wer nicht von Hand rechnen will: Der [Rechner für Gebäudekosten je m²](/de/tools/building-unit-cost) zeigt Summe, Mehrwertsteuer und Euro-Betrag, sobald Klasse, Gruppe und Fläche gewählt sind.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Hotelzimmer und Wohnheimzimmer können gleich groß sein; Küche, Gemeinschaftsflächen und Technik unterscheiden sich. Auch bei amtlichen Einheitskosten reicht es nicht, nur die Fläche zu multiplizieren.</p>
+</aside>
+
 ## Was ist dieser Wert?
 
 Es sind die ungefähren **Kosten je Quadratmeter**, die das Ministerium für jede Gruppe festlegt; Gebäude werden dafür nach Schwierigkeit und Nutzung in 5 Klassen geteilt. Die Werte:
@@ -22,7 +26,7 @@ Es sind die ungefähren **Kosten je Quadratmeter**, die das Ministerium für jed
 - sind **ohne Mehrwertsteuer**,
 - enthalten kein Grundstück, keine Planung, Genehmigung und Gebühren.
 
-Es ist weder ein Marktpreis noch ein Angebot; der Wert dient amtlichen Berechnungen. Denken Sie an eine amtliche Wertliste für Autos: Zu diesem Preis verkaufen Sie Ihr Auto nicht, aber gerechnet wird damit.
+Es ist weder ein Marktpreis noch ein Angebot; der Wert dient amtlichen Berechnungen.
 
 ## Wo wird er benutzt?
 
@@ -82,8 +86,6 @@ Zwischen benachbarten Gruppen können Tausende Lira je Quadratmeter liegen. Acht
 - **Bei Wohnhäusern die Höhe:** Bis einschließlich 3 Geschosse gilt III.A; darüber bis 21,50 m (einschließlich) III.B. Höhere Wohnhäuser und gemischt genutzte Bauten rücken nach oben.
 - **Bei gemischter Nutzung die Definition der Bekanntmachung:** Manche Mischungen sind eigens definiert. Im Zweifel fragen Sie das Bauamt der Gemeinde.
 
-Wie ein Paket, das 1 Gramm zu schwer ist und in den nächsten Tarif rutscht: Eine Etage oder ein paar Zentimeter ändern die ganze Rechnung.
-
 ## Rechenbeispiel
 
 Geplant ist ein Wohnhaus mit 5 Geschossen, nicht höher als 21,50 m, mit **1.500 m²** gesamter Baufläche.
@@ -104,7 +106,7 @@ Diese Zahl ist etwa Grundlage für Planungshonorare. Die echten Baukosten könne
 
 ## Notiz für das technische Büro
 
-In der Machbarkeitsphase ist es sinnvoll, die eigene Schätzung mit dieser Liste zu vergleichen. Liegt Ihr Wert deutlich darunter, prüfen Sie, ob Haustechnik, Außenanlagen und Gemeinkosten enthalten sind. Danach helfen die Beiträge zur [Einheitspreisanalyse](/de/posts/how-to-do-unit-rate-analysis) und, für die Teuerung während der Vertragszeit, zur [Preisgleitung](/de/posts/price-escalation-calculation-turkish-public-works). Ist Ihre eigene Zahl erfreulich niedrig, suchen Sie erst, was fehlt. Ein leichter Einkaufswagen heißt meist, dass noch etwas im Regal steht.
+In der Machbarkeitsphase ist es sinnvoll, die eigene Schätzung mit dieser Liste zu vergleichen. Liegt Ihr Wert deutlich darunter, prüfen Sie, ob Haustechnik, Außenanlagen und Gemeinkosten enthalten sind. Danach helfen die Beiträge zur [Einheitspreisanalyse](/de/posts/how-to-do-unit-rate-analysis) und, für die Teuerung während der Vertragszeit, zur [Preisgleitung](/de/posts/price-escalation-calculation-turkish-public-works).
 
 ## Quellen
 

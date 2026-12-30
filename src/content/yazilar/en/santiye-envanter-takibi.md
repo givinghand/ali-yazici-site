@@ -12,6 +12,10 @@ There are 11,400 beams on site and the crew has still stopped. What it is waitin
 
 Steel work involves many products: 15 types of bolt, nuts, beams, uprights, seismic columns, braces, sigma profiles. Total tonnage will not tell you which one runs out first. The system below follows every product by code, from the factory to the point where it is erected. The codes and quantities in the example are illustrative. Having 5 kilos of flour and 30 eggs does not mean you can bake a cake; without baking powder there is no point lighting the oven.
 
+<aside class="anlati" aria-label="Short example">
+<p>If you do not note that you lent your only drill to a neighbour, next day you search the whole house when building a cupboard. On site, shared equipment passes through far more hands.</p>
+</aside>
+
 ## 3 quantities
 
 Keep 3 quantities for every product code:
@@ -211,7 +215,7 @@ The crew erects the steel for 4 modules a day. Divide the modules covered by 4 t
 | SM-16 | 20 | 5 + 2 | 13 | Monitor |
 | CV-16 | 25 | 5 + 2 | 18 | Monitor |
 
-The braces will last 9 days and new ones take 10. Even if they are called off today, the crew waits one day. One day’s work needs 20 braces; bringing forward a small batch of that size is usually cheaper than keeping the crane and crew waiting. You can work out the cost of the wait as in [crane waiting time and crew](/en/posts/crane-waiting-time-and-crew). Order a new gas bottle after the flame dies and dinner stays half cooked; the time to call is when the bottle starts feeling light.
+The braces will last 9 days and new ones take 10. Even if they are called off today, the crew waits one day. One day’s work needs 20 braces; bringing forward a small batch of that size is usually cheaper than keeping the crane and crew waiting. You can work out the cost of the wait as in [crane waiting time and crew](/en/posts/crane-waiting-time-and-crew).
 
 Take the daily rate from the actual average of the last 2 weeks. If the rate goes up, every date moves forward.
 

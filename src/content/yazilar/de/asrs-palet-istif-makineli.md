@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, Regalbediengerät, Lager, Palettenregal, Regal]
 ---
 
-Wie viele Paletten passen in dasselbe Gebäude? Die Antwort steckt in den wenigen Zentimetern zwischen 2 Paletten. Stimmen Feldlänge, Gassenbreite und Ebenenabstand nicht, halten weder Kapazität noch Kosten. Dieser Beitrag beschreibt die Maße eines Palettenlagers mit Regalbediengerät und die Annahmen, mit denen ich im [Kostenrechner für Automatiklager](/de/tools/asrs-turnkey) arbeite. Wie auf einem Parkplatz, auf dem die Linien um 10 cm verrutschen: Das letzte Auto der Reihe passt nicht mehr hinein.
+Wie viele Paletten passen in dasselbe Gebäude? Die Antwort steckt in den wenigen Zentimetern zwischen 2 Paletten. Stimmen Feldlänge, Gassenbreite und Ebenenabstand nicht, halten weder Kapazität noch Kosten. Dieser Beitrag beschreibt die Maße eines Palettenlagers mit Regalbediengerät und die Annahmen, mit denen ich im [Kostenrechner für Automatiklager](/de/tools/asrs-turnkey) arbeite.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Laut Schild gibt es im Parkhaus genug Plätze, doch wenn die Autotür nicht aufgeht, nützt der Platz nichts. Ein Fach, das das Gerät nicht sauber erreicht, schafft Kapazität nur auf dem Papier.</p>
+</aside>
 
 ## So arbeitet das System
 
@@ -35,13 +39,13 @@ Zahl der Ebenen, Feldlänge und Palettentyp kommen aus dem Projekt, denn sie sin
 
 Die Gebäudebreite ist keine eigene Eingabe, sondern ein Ergebnis: Regaltiefen, Gassen, die Abstände zwischen Regalen Rücken an Rücken und der Randzuschlag werden addiert. Ist ein Grundstück oder eine Gebäudebreite vorgegeben, dient dieser Wert nur zur Kontrolle. Ist die errechnete Breite größer, müssen Gassenzahl oder Regaltiefe geändert werden.
 
-Steht der Palettentyp noch nicht fest, führt eine einzige Kapazitätszahl in die Irre. Dann stehen 2 Ergebnisse nebeneinander: so viele Standardpaletten, so viele Europaletten. Auch die Frage „Wie viele passen in den Kleinbus?“ hängt davon ab, wer einsteigt.
+Steht der Palettentyp noch nicht fest, führt eine einzige Kapazitätszahl in die Irre. Dann stehen 2 Ergebnisse nebeneinander: so viele Standardpaletten, so viele Europaletten.
 
 ## Rechenbeispiel
 
 <div data-gorsel="asrs-ornek-palet"></div>
 
-Im selben Gebäude ändert allein der Palettentyp die Kapazität. Schreiben Sie vor der Anfrage auf, für welche Palette die Kapazität gilt. 2 Anbieter können dieselbe Zahl nennen, obwohl einer Europaletten und der andere Standardpaletten gezählt hat. Zählt der eine in Mokkatassen und der andere in Wassergläsern, sagt „10 Stück“ bei beiden gar nichts.
+Im selben Gebäude ändert allein der Palettentyp die Kapazität. Schreiben Sie vor der Anfrage auf, für welche Palette die Kapazität gilt. 2 Anbieter können dieselbe Zahl nennen, obwohl einer Europaletten und der andere Standardpaletten gezählt hat.
 
 ## Vergleich der Typen
 
@@ -58,7 +62,7 @@ Bei einfachtiefer Lagerung ist jede Palette direkt erreichbar. Ein [Shuttle-Lage
 - Ein Gerät je Gasse deckt die Bewegungen je Stunde ab.
 - Die Paletten sind unbeschädigt und haben ein einheitliches Maß.
 
-In jeder Gasse arbeitet ein Gerät. Wächst der Umschlag, braucht es weitere Gassen; was das für das Budget bedeutet, zeigt der [Vergleich von 6 und 8 Gassen](/de/posts/what-drives-asrs-warehouse-cost#6-oder-8-gassen). Wächst der Verkehr, passt kein zweites Auto in dieselbe Spur. Sie brauchen eine weitere Spur.
+In jeder Gasse arbeitet ein Gerät. Wächst der Umschlag, braucht es weitere Gassen; was das für das Budget bedeutet, zeigt der [Vergleich von 6 und 8 Gassen](/de/posts/what-drives-asrs-warehouse-cost#6-oder-8-gassen).
 
 ## Häufige Fragen
 

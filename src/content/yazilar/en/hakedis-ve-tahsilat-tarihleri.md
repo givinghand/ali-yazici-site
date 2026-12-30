@@ -12,6 +12,10 @@ May’s work was approved in June. If the money comes in July, which month shoul
 
 All 3 months are right, because 3 reports describe 3 different events. The confusion starts when all of them are called “the May payment”. The contracts, dates and amounts below are illustrative, and the amounts exclude VAT. An engagement, a wedding and a honeymoon each have their own date; if someone asks “when was it?”, you first ask which one they mean.
 
+<aside class="anlati" aria-label="Short example">
+<p>If your salary arrives on the 20th but rent is due on the 5th, ending the month in credit does not fund those fifteen days. On site too, the approval date and the day the money lands can differ.</p>
+</aside>
+
 ## 6 dates on one line
 
 Contract A has no advance payment and no deductions. Progress payment no. 5 moves like this:
@@ -21,7 +25,7 @@ Contract A has no advance payment and no deductions. Progress payment no. 5 move
 | 31 May | 3 June | 12 June | 15 June | 15 July | 17 July |
 | TRY 1,000,000 | TRY 1,000,000 | TRY 1,000,000 | TRY 1,000,000 | TRY 1,000,000 | TRY 1,000,000 |
 
-It took 47 days from measurement to money: 12 days for measurement, application and approval, 3 for the invoice, 30 for the payment term and 2 of delay. To shorten it, first see which part is long. The payment term is in the contract; the first 12 days are largely in your own hands. Before you complain that the food is late, check what time you placed the order.
+It took 47 days from measurement to money: 12 days for measurement, application and approval, 3 for the invoice, 30 for the payment term and 2 of delay. To shorten it, first see which part is long. The payment term is in the contract; the first 12 days are largely in your own hands.
 
 ## Which report, which month?
 
@@ -69,7 +73,7 @@ Both contracts together, in TRY, excluding retention:
 
 Receivable at month end = previous receivable + net approved − received. For July: 1,000,000 + 900,000 − 1,000,000 = TRY 900,000. Total receipts are TRY 1,900,000 and total work TRY 2,200,000; the TRY 300,000 between them is advance recovery and retention.
 
-The “received” column goes into the [cash flow and S-curve](/en/posts/cash-flow-and-s-curve) calculation. Put the “work done” column there instead and in June you will start spending money you do not have. An approved payment is not cash in your wallet; you cannot hand an approval letter to the cashier.
+The “received” column goes into the [cash flow and S-curve](/en/posts/cash-flow-and-s-curve) calculation. Put the “work done” column there instead and in June you will start spending money you do not have.
 
 ## Variations awaiting approval
 

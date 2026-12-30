@@ -6,7 +6,12 @@ answer: "To prepare a construction programme, first define the scope and break t
 date: 2026-12-29
 tags: ["planlama"]
 ---
-A construction programme is the plan showing which work will be done when, in what order and with which resources. It is also known as a programme of works or work programme. Think of a recipe: the ingredient list alone is not enough, you also need to know what goes on the stove first. Below you will find how to build a programme from scratch and keep it up to date on site.
+
+A construction programme is the plan showing which work will be done when, in what order and with which resources. It is also known as a programme of works or work programme. Below you will find how to build a programme from scratch and keep it up to date on site.
+
+<aside class="anlati" aria-label="Short example">
+<p>For cooking, a shopping list is not enough: tomato paste goes in after the onion is browned, and the rice is served after it has rested. A work programme likewise adds order and duration to the task list.</p>
+</aside>
 
 ## Before you start
 
@@ -25,7 +30,11 @@ Walk the site too. The access road, storage area, crane position, neighbouring b
 
 The first step is the work breakdown structure. Abbreviated WBS, it is a tree that divides the project into manageable parts. At the top is the project; below it are main headings such as earthworks, foundations, structural frame, roof, building services, finishes and landscaping; and below those are the individual activities.
 
-An activity should be a piece of work you can visibly see starting and finishing on site. "Structural frame" is far too broad; formwork, reinforcement and concrete for the second-floor slab can be tracked. Giving every nail its own line, on the other hand, makes the programme unreadable. Think of it as choosing a map scale: close enough to see the road, far enough not to lose the whole picture.
+An activity should be a piece of work you can visibly see starting and finishing on site. "Structural frame" is far too broad; formwork, reinforcement and concrete for the second-floor slab can be tracked. Giving every nail its own line, on the other hand, makes the programme unreadable.
+
+<aside class="anlati" aria-label="Short example">
+<p>On a map you zoom in to see your street and zoom out to see the whole city. Activities in a programme should also be detailed just enough to be tracked.</p>
+</aside>
 
 ## Calculating durations
 

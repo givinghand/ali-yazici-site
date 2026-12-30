@@ -9,6 +9,10 @@ tags: [chape, ciment, parquet, plancher-chauffant, cure]
 
 « On marche dessus, donc c’est sec. » La moitié des parquets soulevés commence par cette phrase. Durcir est une chose, rendre son eau en est une autre. Le linge aussi paraît sec au toucher, puis sent le moisi une fois rangé dans l’armoire.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Vous savez que les coutures épaisses restent humides quand le linge semble sec. Une chape claire en surface peut aussi être encore trop humide pour un parquet.</p>
+</aside>
+
 ## Combien de cm ?
 
 | Type de chape | Épaisseur | Où ? |

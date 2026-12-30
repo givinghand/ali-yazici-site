@@ -12,9 +12,13 @@ La palette est identifiée à la réception. Le logiciel choisit une adresse. Un
 
 L’ensemble s’appelle **système automatisé de stockage et de déstockage (AS/RS)**, souvent cherché comme ASRS. Il range les charges à des emplacements attribués et les ressort à la demande.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Si le rayon d’un livre est enregistré, le bibliothécaire y va tout droit ; sinon il parcourt toute la salle. Un entrepôt automatique, lui aussi, connaît l’adresse de chaque palette.</p>
+</aside>
+
 ## D’abord un entrepôt ordinaire
 
-Un entrepôt classique a des rayonnages et des allées. Un cariste prend une palette, entre dans l’allée, lève les fourches et la pose. Quand on a besoin du produit, le chariot revient la chercher. L’épicerie du quartier marche pareil : ce n’est pas l’étagère qui sait où est votre article, c’est l’épicier. S’il est malade ce jour-là, vous attendez.
+Un entrepôt classique a des rayonnages et des allées. Un cariste prend une palette, entre dans l’allée, lève les fourches et la pose. Quand on a besoin du produit, le chariot revient la chercher.
 
 Cette organisation a 3 limites :
 
@@ -24,7 +28,7 @@ Cette organisation a 3 limites :
 
 ## Ce que résout un AS/RS
 
-Dans un AS/RS, le rayonnage peut monter à **30–40 mètres**. À la place des chariots, une longue machine sur rail circule dans chaque allée. Elle ne fait qu’avancer, reculer, monter et descendre ; comme elle ne tourne jamais, l’allée peut être très étroite. L’ordinateur sait où est chaque palette et dit à la machine « allée 3, colonne 47, niveau 18 ». Elle y va, prend et rapporte. En bref, vous donnez à l’entrepôt des coordonnées et un facteur qui ne se fatigue jamais.
+Dans un AS/RS, le rayonnage peut monter à **30–40 mètres**. À la place des chariots, une longue machine sur rail circule dans chaque allée. Elle ne fait qu’avancer, reculer, monter et descendre ; comme elle ne tourne jamais, l’allée peut être très étroite. L’ordinateur sait où est chaque palette et dit à la machine « allée 3, colonne 47, niveau 18 ». Elle y va, prend et rapporte.
 
 On loge plus de palettes sur le même terrain, avec moins de manutention, et l’adresse de chaque palette est enregistrée. Pannes, maintenance et attentes jouent sur la disponibilité.
 
@@ -51,7 +55,7 @@ On loge plus de palettes sur le même terrain, avec moins de manutention, et l�
 
 ## Combien de machines ?
 
-Le rayonnage décide combien de palettes on stocke ; le temps de cycle, combien on en déplace par heure. Exemple : 75 palettes entrent et 75 sortent par heure, soit 150 mouvements. Si une machine fait 25 cycles doubles par heure, elle déplace 50 palettes. En supposant 85 % de temps utile : 150 ÷ (50 × 0,85) = 3,5, donc au moins **4 machines**. Voyez l’entrepôt comme une bouteille et la machine comme son goulot. La bouteille peut être énorme, c’est le goulot qui fixe le débit.
+Le rayonnage décide combien de palettes on stocke ; le temps de cycle, combien on en déplace par heure. Exemple : 75 palettes entrent et 75 sortent par heure, soit 150 mouvements. Si une machine fait 25 cycles doubles par heure, elle déplace 50 palettes. En supposant 85 % de temps utile : 150 ÷ (50 × 0,85) = 3,5, donc au moins **4 machines**.
 
 Si le même entrepôt demande 6 allées pour 55 000 palettes, cette implantation veut 6 machines pour 6 allées. Vérifiez ensuite l’heure de pointe : 6 × 50 × 0,85 = 255 mouvements, au-dessus des 150 demandés. Dans le cas inverse, peu de palettes et beaucoup de mouvements, on ajoute des allées pour la vitesse. L’effet de chaque allée sur le budget est dans la [comparaison de 6 et 8 allées](/fr/posts/what-drives-asrs-warehouse-cost#6-ou-8-allées).
 
@@ -74,7 +78,7 @@ Comparez un AS/RS à un entrepôt classique si vous répondez « oui » à plu
 - Faut-il un milieu contrôlé (froid, pharmacie, aliments) ?
 - Les erreurs d’expédition coûtent-elles cher ?
 
-Pour un entrepôt qui déplace peu de palettes de temps en temps, le rayonnage classique et les chariots sont en général plus économiques. On n’installe pas un percolateur de bistrot chez quelqu’un qui boit 3 cafés par jour.
+Pour un entrepôt qui déplace peu de palettes de temps en temps, le rayonnage classique et les chariots sont en général plus économiques.
 
 ## Qu’est-ce qui fait le budget ?
 

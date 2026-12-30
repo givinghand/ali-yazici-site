@@ -12,9 +12,13 @@ Le rapport journalier indique 120 minutes d’attente. Entre-temps, une partie d
 
 Les horaires, l’effectif et le planning de cet exemple sont fictifs. Aucun relevé d’un projet précis n’a été utilisé.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>La navette tombe en panne : trois des huit prennent le bus, cinq attendent. « La navette a été arrêtée une heure » ne prouve pas que les huit ont perdu une heure.</p>
+</aside>
+
 ## Le travail s’arrête à 10:00
 
-À 12:00, la grue repart. Il est facile d’écrire « 2 heures perdues » dans le rapport et de passer à la suite. Mais comment la personne qui contrôle les pointages en fin de mois saura-t-elle qui a fait quoi pendant ces 2 heures ? Si votre table est prête avec 1 heure de retard, la perte n’est pas seulement 1 heure : elle grandit avec le nombre de personnes qui attendent.
+À 12:00, la grue repart. Il est facile d’écrire « 2 heures perdues » dans le rapport et de passer à la suite. Mais comment la personne qui contrôle les pointages en fin de mois saura-t-elle qui a fait quoi pendant ces 2 heures ?
 
 ## 3 personnes sont parties ailleurs
 
@@ -40,13 +44,11 @@ Ce matin-là, entre 11:15 et 11:45, le vent a aussi dépassé la limite de levag
 | Limite de vent | 11:15–11:45 | 0,5 h | 0 (recouvre la panne) | 0 (recouvre la panne) |
 | **Inscrit au rapport** | 10:00–12:00 | | **2 h** | **11,5 heures de travail** |
 
-C’est comme un arbre qui tombe sur une route déjà fermée. Il y a 2 raisons, mais une seule durée de fermeture.
-
 Gardez quand même la ligne du vent. Même avec une grue en état de marche, il n’y aurait eu aucun levage pendant une demi-heure, et celui qui examine la demande posera la question.
 
 ## La date de fin a-t-elle bougé ?
 
-Pour le savoir, regardez combien de levages étaient faits en fin de poste et quand la tâche suivante a pu commencer. Ouvrez le planning en vigueur. Le travail avait-il de la marge ? Le reste a-t-il été fait au poste suivant ? Sans ces éléments, n’inscrivez pas 2 heures comme retard du projet. Celui qui part pour l’aéroport avec 2 heures d’avance ne sent pas un bouchon de 40 minutes ; celui qui part au dernier moment rate l’avion. Le bouchon est le même.
+Pour le savoir, regardez combien de levages étaient faits en fin de poste et quand la tâche suivante a pu commencer. Ouvrez le planning en vigueur. Le travail avait-il de la marge ? Le reste a-t-il été fait au poste suivant ? Sans ces éléments, n’inscrivez pas 2 heures comme retard du projet.
 
 Les mêmes 2 heures peuvent avoir 3 suites. Disons que 24 levages étaient prévus et que 20 étaient faits en fin de poste :
 

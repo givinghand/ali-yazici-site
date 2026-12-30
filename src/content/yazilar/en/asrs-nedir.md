@@ -12,9 +12,13 @@ The pallet is identified at goods-in. The warehouse software picks a suitable ad
 
 The arrangement is called an **automated storage and retrieval system (AS/RS)**, also searched as ASRS. An AS/RS stores loads in assigned locations and retrieves them on request.
 
+<aside class="anlati" aria-label="Short example">
+<p>If the library has a record of the book’s shelf, the librarian walks straight to it; without one, they comb the whole hall. An automated warehouse works by knowing every pallet’s address.</p>
+</aside>
+
 ## An ordinary warehouse first
 
-A classic warehouse has racks with aisles between them. A forklift driver picks up a pallet, drives into the aisle, raises the forks and puts the pallet on the rack. When a product is needed, the forklift fetches the pallet again. The corner shop works the same way: it is not the shelf that knows where your item is, it is the shopkeeper. If they are off sick that day, you wait.
+A classic warehouse has racks with aisles between them. A forklift driver picks up a pallet, drives into the aisle, raises the forks and puts the pallet on the rack. When a product is needed, the forklift fetches the pallet again.
 
 This setup has 3 limits:
 
@@ -24,7 +28,7 @@ This setup has 3 limits:
 
 ## What an AS/RS solves
 
-In an AS/RS the racking can rise to **30–40 metres**. Instead of forklifts, a long rail-guided machine runs in each aisle. It only travels back and forth and lifts up and down; since it never needs to turn, the aisle can be very narrow. The computer knows where every pallet is and tells the machine "aisle 3, column 47, level 18". The machine goes, picks, and brings it back. In short, you give the warehouse a set of coordinates and a postman who never gets tired.
+In an AS/RS the racking can rise to **30–40 metres**. Instead of forklifts, a long rail-guided machine runs in each aisle. It only travels back and forth and lifts up and down; since it never needs to turn, the aisle can be very narrow. The computer knows where every pallet is and tells the machine "aisle 3, column 47, level 18". The machine goes, picks, and brings it back.
 
 More pallets fit on the same plot, there is less manual handling, and the address of every pallet is on record. Breakdowns, maintenance and waiting affect the availability of the system.
 
@@ -51,7 +55,7 @@ More pallets fit on the same plot, there is less manual handling, and the addres
 
 ## How many machines?
 
-The racking decides how many pallets you store; the cycle time decides how many you move per hour. Example: 75 pallets come in and 75 go out per hour, 150 movements in total. If one machine makes 25 double cycles per hour it moves 50 pallets. Assume it is productively used 85% of the time: 150 ÷ (50 × 0.85) = 3.5, so at least **4 machines**. Think of the warehouse as a bottle and the machine as its neck. However big the bottle is, the neck decides how fast the water comes out.
+The racking decides how many pallets you store; the cycle time decides how many you move per hour. Example: 75 pallets come in and 75 go out per hour, 150 movements in total. If one machine makes 25 double cycles per hour it moves 50 pallets. Assume it is productively used 85% of the time: 150 ÷ (50 × 0.85) = 3.5, so at least **4 machines**.
 
 If the same warehouse needs 6 aisles to store 55,000 pallets, this layout needs 6 machines for 6 aisles. Then check the peak hour: 6 × 50 × 0.85 = 255 movements, which is above the 150 required. In the opposite case, few pallets and many movements, aisles are added for speed. The budget effect of each extra aisle is in the [comparison of 6 and 8 aisles](/en/posts/what-drives-asrs-warehouse-cost#6-versus-8-aisles).
 
@@ -74,7 +78,7 @@ Compare an AS/RS with a conventional warehouse if you answer "yes" to several of
 - Is a controlled environment needed (cold store, pharma, food)?
 - Are shipping errors costly?
 
-For a warehouse that moves few pallets occasionally, conventional racking and forklifts are usually more economical. You do not install a café espresso bar in a home that makes 3 cups a day.
+For a warehouse that moves few pallets occasionally, conventional racking and forklifts are usually more economical.
 
 ## What drives the budget?
 

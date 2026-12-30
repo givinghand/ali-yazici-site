@@ -12,6 +12,10 @@ BIM (Building Information Modelling) reúne un modelo en 3 dimensiones con datos
 
 Antes de certificar con cantidades del modelo, revise las reglas de medición del contrato. Donde una viga se une a una losa, el mismo hormigón puede medirse 2 veces. Elija primero una planta y compare el volumen del modelo con el plano. Cuando sepa explicar la diferencia, aplique el cálculo a las demás. Piense en el invitado de boda que está en la lista de la novia y en la del novio: viene una persona y ha pagado 2 cubiertos.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>La receta pide un kilo de tomate; en el mercado usted cuenta también lo golpeado y lo que se limpia. El hormigón del modelo es como la receta; lo que se pide y se certifica lo fija la medición en obra.</p>
+</aside>
+
 ## Medición del modelo
 
 - **Rapidez:** hormigón, encofrado, muros y acabados salen del modelo en una sola lista.
@@ -43,7 +47,7 @@ En la revisión A el modelo y la medición a mano coinciden; el error solo apare
 
 ## Clasificación
 
-Para unir los elementos del modelo con la lista de partidas hace falta una **clasificación** común. Si cada elemento lleva un código de partida o de coste, la cantidad del modelo se multiplica por el [precio unitario](/es/posts/how-to-do-unit-rate-analysis) de esa partida. Compare antes las unidades: si la partida va por m² y el modelo trabaja en m³, el resultado no tiene sentido. El código hace de código de barras: si está mal, en la caja sale un televisor en vez de tomates.
+Para unir los elementos del modelo con la lista de partidas hace falta una **clasificación** común. Si cada elemento lleva un código de partida o de coste, la cantidad del modelo se multiplica por el [precio unitario](/es/posts/how-to-do-unit-rate-analysis) de esa partida. Compare antes las unidades: si la partida va por m² y el modelo trabaja en m³, el resultado no tiene sentido.
 
 ## 4D y 5D
 

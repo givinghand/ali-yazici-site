@@ -12,7 +12,7 @@ Klasik depoda önce bina yapılır, sonra raf kurulur. Raf taşıyıcılı depod
 
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Bir evin çatısını taşıyan duvarları, duvarlar bitmeden çatıdan bağımsız düşünemezsiniz. Raf taşıyıcılı depoda raf, yalnız ürünün konduğu mobilya değil, dış kabuğun da taşıyıcısıdır.</p>
+<p>Kitaplığınızın dikmelerine çatı oturttuğunuzu düşünün: o dikmeler artık yalnız kitap değil, rüzgârı ve karı da taşır. Raf taşıyıcılı depoda raf, binanın iskeletidir.</p>
 </aside>
 
 ## Raf neyi taşır?

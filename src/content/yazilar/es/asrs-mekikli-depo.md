@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, shuttle, estantería shuttle, almacén, estanterías]
 ---
 
-En un almacén con transelevadores trabaja una máquina por pasillo; si está ocupada, el palé siguiente espera. El almacén con shuttles reparte ese trabajo entre los niveles. En 5 niveles pueden trabajar 5 vehículos a la vez. Entonces el límite lo pone el elevador. Como en un edificio con un solo ascensor: aunque haya un portero en cada planta, todos esperan ante la misma puerta.
+En un almacén con transelevadores trabaja una máquina por pasillo; si está ocupada, el palé siguiente espera. El almacén con shuttles reparte ese trabajo entre los niveles. En 5 niveles pueden trabajar 5 vehículos a la vez. Entonces el límite lo pone el elevador.
+
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Imagine un edificio lleno con un solo ascensor: más pisos significan más vecinos, pero por la mañana todos esperan en la misma puerta. En canales profundos también suben los palés; con los mismos shuttles, la cola crece.</p>
+</aside>
 
 ## Cómo funciona
 
@@ -40,7 +44,7 @@ En un canal va un solo producto. Si un producto tiene 6 palés, en un canal de 2
 | 10 | 100 % lleno | 100 % lleno | 50 % lleno |
 | 20 | 100 % lleno | 100 % lleno | 100 % lleno |
 
-En un canal que se atiende por un solo lado, el último palé en entrar es el primero en salir. Si debe salir primero el primero que entró, hace falta un pasillo en cada extremo. Con productos que caducan, decídalo al principio. Si pone el yogur nuevo delante en la nevera, el de atrás caduca. Aquí pasa lo mismo, pero con palés.
+En un canal que se atiende por un solo lado, el último palé en entrar es el primero en salir. Si debe salir primero el primero que entró, hace falta un pasillo en cada extremo. Con productos que caducan, decídalo al principio.
 
 ## Nuestros supuestos
 
@@ -52,7 +56,7 @@ En este tipo no saco la capacidad solo del número de pasillos, porque la profun
 
 <div data-gorsel="asrs-ornek-mekik"></div>
 
-Añadir vehículos es fácil; añadir un elevador después es difícil. Si el movimiento va a crecer, deje el hueco del elevador en el primer proyecto. Quien haya intentado poner un ascensor en un edificio ya terminado sabe bien lo que significa.
+Añadir vehículos es fácil; añadir un elevador después es difícil. Si el movimiento va a crecer, deje el hueco del elevador en el primer proyecto.
 
 ## Frente a otros tipos
 

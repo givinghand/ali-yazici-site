@@ -6,7 +6,12 @@ answer: "To plaster a wall, clean the surface and dampen or prime it, reinforce 
 date: 2026-12-29
 tags: ["siva"]
 ---
+
 Plaster is like a jacket put on a wall: it hides unevenness, protects the surface and gets it ready for paint. How well the jacket sits depends on the preparation underneath. Below I describe the job in the order it is done on site, from surface preparation to curing. When using mortar or ready-mixed plaster, go by the values on the bag and the product data sheet for mixing water, coat thickness and waiting time.
+
+<aside class="anlati" aria-label="Short example">
+<p>Before painting a wall you pull out an old nail; cutting a new socket after painting damages the surface again. With plaster too, pipe runs and box positions must be fixed before closing up.</p>
+</aside>
 
 ## Before you start
 
@@ -28,7 +33,11 @@ Absorbent surfaces such as brick are dampened before application; water should n
 
 ## Setting the screeds
 
-A screed is a guide strip of plaster made beforehand so that the wall comes out true. Think of it as a train track: the straightedge slides on these rails and the surface forms in the plane they set. First the wall is checked with a string line, plumb bob or laser, and the point that sticks out furthest is found. The plaster thickness is set from this point.
+A screed is a guide strip of plaster made beforehand so that the wall comes out true. First the wall is checked with a string line, plumb bob or laser, and the point that sticks out furthest is found. The plaster thickness is set from this point.
+
+<aside class="anlati" aria-label="Short example">
+<p>A train runs on rails; the straightedge likewise slides between two screeding guides, and that is how the wall’s plane is formed.</p>
+</aside>
 
 Small pads of mortar or gypsum (plaster dots) are made at the top and bottom corners of the wall and brought into the same plane. A line is stretched between them and intermediate dots are added. Then the lower and upper dots are joined with vertical strips. The spacing between screeds is kept shorter than the straightedge to be used, so that it rests comfortably on both strips at once. Ready-made metal screed beads do the same job.
 

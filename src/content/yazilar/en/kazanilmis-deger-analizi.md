@@ -14,13 +14,19 @@ Spending 60% of the budget tells us little about how much of the work is complet
 
 This is the **earned value method** (Earned Value Management, [EVM](https://www.energy.gov/sites/default/files/maprod/documents/EVMModule6.pdf)).
 
+<aside class="anlati" aria-label="Short example">
+<p>Having paid half the price of a book does not mean you have read half of it. Spending half the budget does not mean half the work is done either.</p>
+</aside>
+
 ## 3 basic quantities
 
 - **PV (Planned Value):** The budget value of the work that should have been done to date according to the work programme. It is the planned line on the [S-curve](/en/posts/cash-flow-and-s-curve).
 - **EV (Earned Value):** The budget value of the work **actually done** to date. Quantity done × budget unit rate.
 - **AC (Actual Cost):** The amount actually spent on the work done.
 
-In kitchen terms: PV is your promise that half the pot will be cooked by 6 o’clock, EV is what is really cooked at 6, and AC is what you left at the supermarket.
+<aside class="anlati" aria-label="Short example">
+<p>You set off on a 200-kilometre drive; after two hours you should have covered 100 km, but you have done 80 and the tank is emptier than expected. SPI tells you how far behind you are, CPI how expensively you burned the fuel.</p>
+</aside>
 
 ## Variances and indices
 
@@ -28,8 +34,6 @@ In kitchen terms: PV is your promise that half the pot will be cooked by 6 o’c
 - **Schedule variance** SV = EV − PV. If negative, we are behind the programme.
 - **CPI** = EV ÷ AC. Below 1 means every lira spent produces less than one lira of work.
 - **SPI** = EV ÷ PV. Below 1 means progress is slower than planned.
-
-Once CPI drops below 1, the job is eating you: a lira leaves your pocket and less than a lira of work shows up on site. Above 1, relax and carry on. SPI is your watch; below 1, you are running after the bus.
 
 ## An example
 

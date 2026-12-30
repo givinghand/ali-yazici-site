@@ -16,6 +16,10 @@ Los 7 errores siguientes aparecen cuando se salta un paso de ese orden.
 
 <nav class="dz" aria-label="Ir a"><a href="#2-medir-demasiado-tarde">Ir a las hojas de medición</a><a href="#4-descuentos-por-costumbre">Ir a los descuentos</a></nav>
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si al repartir la cuenta no resta lo pagado la semana anterior, paga la misma comida dos veces. Confundir la medición acumulada con la del periodo agranda el mismo error.</p>
+</aside>
+
 ## 1. Cantidades sin verificar
 
 Las cantidades de los planos y el trabajo hecho en obra no siempre coinciden. Las revisiones, los cambios en obra y lo que no se construye marcan la diferencia. Lo certificado debe apoyarse en **hojas de medición** firmadas y en medidas de obra; las cantidades de los planos solo sirven de control. Nadie pasa por una puerta que solo está en el plano; si allí se levantó un muro, se mide el muro.
@@ -24,7 +28,7 @@ Las cantidades de los planos y el trabajo hecho en obra no siempre coinciden. La
 
 ## 2. Medir demasiado tarde
 
-Lo que ya está tapado no se puede medir a fin de mes. Prepare la hoja de medición mientras se trabaja, junto con la dirección de obra. Contar el acero después de hormigonar es como contar los huevos de un bizcocho ya horneado.
+Lo que ya está tapado no se puede medir a fin de mes. Prepare la hoja de medición mientras se trabaja, junto con la dirección de obra.
 
 <dl class="bk"><div><dt>Síntoma</dt><dd>La hoja tiene fecha posterior al tapado.</dd></div><div><dt>Control</dt><dd>¿Se tomaron medida, croquis y foto antes de tapar?</dd></div></dl>
 
@@ -36,13 +40,13 @@ Una certificación avanza **a origen**: el importe del mes sale de restar los pa
 
 ## 4. Descuentos por costumbre
 
-La retención, la devolución del anticipo, los descuentos fiscales y sociales, los cargos de material y servicios cambian con cada contrato. No copie la tabla de un subcontratista a otro. La tabla de descuentos se prepara y aprueba una vez para cada contrato. Es como tomarse la medicina del vecino: los síntomas se parecen, la receta es de otro.
+La retención, la devolución del anticipo, los descuentos fiscales y sociales, los cargos de material y servicios cambian con cada contrato. No copie la tabla de un subcontratista a otro. La tabla de descuentos se prepara y aprueba una vez para cada contrato.
 
 <dl class="bk"><div><dt>Síntoma</dt><dd>El porcentaje coincide con el expediente de otro subcontratista.</dd></div><div><dt>Control</dt><dd>¿Está la cláusula del contrato junto a cada porcentaje?</dd></div></dl>
 
 ## 5. Aplazar adicionales
 
-Un adicional sin aprobación escrita puede quedarse fuera del pago aunque esté hecho. Ponga en el expediente el registro, el análisis de precio y la aprobación antes de empezar. Decir «apúntamelo» es fácil. Lo difícil es descubrir a fin de mes que nadie apuntó nada.
+Un adicional sin aprobación escrita puede quedarse fuera del pago aunque esté hecho. Ponga en el expediente el registro, el análisis de precio y la aprobación antes de empezar.
 
 <dl class="bk"><div><dt>Síntoma</dt><dd>Falta en las partidas un trabajo ya hecho en obra.</dd></div><div><dt>Control</dt><dd>¿Están archivados la orden escrita y el precio aprobado?</dd></div></dl>
 
@@ -54,7 +58,7 @@ En obra pública la revisión de precios forma parte del pago, y el mes del índ
 
 ## 7. ERP con retraso
 
-Si los importes pendientes de aprobar no se siguen aparte, el informe de costes pierde parte del trabajo hecho. Téngalos en una línea de provisión propia y use el mismo desglose para pagos, compras y códigos de coste. Ha pagado con tarjeta este mes y el extracto llega el que viene; el dinero parece seguir ahí, pero ya se fue.
+Si los importes pendientes de aprobar no se siguen aparte, el informe de costes pierde parte del trabajo hecho. Téngalos en una línea de provisión propia y use el mismo desglose para pagos, compras y códigos de coste.
 
 <dl class="bk"><div><dt>Síntoma</dt><dd>El informe de costes no muestra el importe pendiente.</dd></div><div><dt>Control</dt><dd>¿La provisión lleva la fecha de aprobación?</dd></div></dl>
 

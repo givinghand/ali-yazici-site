@@ -18,11 +18,15 @@ Solo cuento lo que vi en las obras donde trabajé.
 | Pedidos | Cantidades cotejadas con la medición del modelo, entregas según el orden de trabajo | Los proyectos grandes en que trabajé tenían controles parecidos |
 | Registros | Consultas, cambios, inspecciones y fotos en un sistema | Diario de obra, hojas de medición y actas; las decisiones verbales deberían escribirse el mismo día |
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Antes de volar no resuelve el pasaporte cinco minutos antes de cerrar la puerta; lo prepara al salir. La inspección de lo que va a quedar oculto también es parte de la secuencia.</p>
+</aside>
+
 ## Licencia e inspección
 
-En Nueva Zelanda, una vez concedido el **building consent**, el trabajo avanza con **inspecciones**: los inspectores municipales visitan la obra en fases fijas. En cimentación, armado, entramado e instalaciones antes de cerrar, no se pasa a la fase siguiente sin aprobación. Por eso las citas de inspección eran actividades del programa semanal. Piense en la ITV del coche, pero en cada fase de la obra: sin sello no se sigue.
+En Nueva Zelanda, una vez concedido el **building consent**, el trabajo avanza con **inspecciones**: los inspectores municipales visitan la obra en fases fijas. En cimentación, armado, entramado e instalaciones antes de cerrar, no se pasa a la fase siguiente sin aprobación. Por eso las citas de inspección eran actividades del programa semanal.
 
-Un ejemplo sencillo muestra el efecto en el calendario: si la inspección previa a la placa encuentra un solo defecto, el tabique no se puede cerrar y hace falta otra cita. Si es a 3 días laborables y detrás esperan 4 placistas, se pierden 3 días × 4 personas = **12 jornadas**, aunque la reparación dure quizá media hora. Las cifras ilustran el efecto y no son de un proyecto concreto. La **revisión interna** con la misma lista un día antes buscaba reducir ese riesgo de espera. Cuando media hora de trabajo puede costar 12 jornadas, uno aprende a ordenar el cuarto antes de que pase su madre.
+Un ejemplo sencillo muestra el efecto en el calendario: si la inspección previa a la placa encuentra un solo defecto, el tabique no se puede cerrar y hace falta otra cita. Si es a 3 días laborables y detrás esperan 4 placistas, se pierden 3 días × 4 personas = **12 jornadas**, aunque la reparación dure quizá media hora. Las cifras ilustran el efecto y no son de un proyecto concreto. La **revisión interna** con la misma lista un día antes buscaba reducir ese riesgo de espera.
 
 ## Cantidades y pedidos
 
@@ -30,7 +34,7 @@ Las cantidades pedidas se cotejaban con la medición del modelo BIM, y el exceso
 
 ## Registros
 
-Guardábamos consultas, cambios, actas de inspección y fotos en un solo sistema. Una duda resuelta de palabra en la obra también se anotaba ese día. La fecha de la decisión y la foto se encontraban en el mismo registro. Una decisión de palabra está escrita con tiza: se borra con la primera lluvia.
+Guardábamos consultas, cambios, actas de inspección y fotos en un solo sistema. Una duda resuelta de palabra en la obra también se anotaba ese día. La fecha de la decisión y la foto se encontraban en el mismo registro.
 
 ## Estructura del equipo
 

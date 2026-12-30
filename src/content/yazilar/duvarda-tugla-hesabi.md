@@ -9,7 +9,7 @@ tags: ["metraj"]
 Duvar malzemesi siparişinde iki kötü sonuç vardır: eksik gelirse usta bekler, fazla gelirse paletler köşede yer kaplar. Doğru hesap için bilmeniz gerekenler bloğun duvarda görünen yüz ölçüsü, derz kalınlığı ve boşluklar düşüldükten sonraki net alandır. Mantığı fayans döşemeye benzer: 1 m² alana kaç parça sığdığını bulursunuz.
 
 <aside class="anlati" aria-label="Kısa örnek">
-<p>Pazardan on kişilik yemek için elma alacaksınız; kaç kilo gerektiğini hesaplamadan rastgele iki kasa almak ya yetmez ya da artar.</p>
+<p>Banyoya fayansı tam duvarın alanı kadar alırsanız kesilen ve kırılan parçalar yüzünden mağazaya ikinci kez gidersiniz. Duvar hesabında da boşluklar düşülür, fire payı ayrıca eklenir.</p>
 </aside>
 
 ## Adet hesabının formülü

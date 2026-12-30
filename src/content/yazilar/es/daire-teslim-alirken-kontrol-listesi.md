@@ -11,6 +11,10 @@ Al dar las llaves todos sonríen, se hace una foto y nadie tira de la cisterna. 
 
 Lleve esto: móvil y cargador, nivel pequeño, metro, linterna, 1 canica, cinta de color, una botella de agua y un bolígrafo.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Al comprar un móvil no se va a casa tras mirar la caja brillante: prueba pantalla, carga y cámara, y anota cualquier fallo en el momento.</p>
+</aside>
+
 ## Cómo recorrerlo
 
 Vaya de día; una pared torcida se ve con luz lateral. Empiece en la entrada y recorra todo con la pared a su derecha para no saltarse ningún rincón. Pegue cinta junto a cada defecto y haga 2 fotos, primero de lejos y luego de cerca.

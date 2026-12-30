@@ -9,6 +9,10 @@ tags: [concrete, curing, formwork, cold-weather, hot-weather]
 
 Concrete does not dry, it hardens. The cement in it reacts with water, and that reaction is very sensitive to temperature. Think of yeast: it rises when warm, sleeps in a freezing kitchen and dies in boiling water.
 
+<aside class="anlati" aria-label="Short example">
+<p>On a summer day laundry on the balcony dries within an hour; a fresh concrete surface loses water just as fast in sun and wind. In winter the danger is the opposite: the water inside can freeze.</p>
+</aside>
+
 ## Temperature table
 
 | Air | What happens? | What to do? |

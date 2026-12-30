@@ -9,6 +9,10 @@ tags: [impermeabilización, baño, baldosas, zonas-húmedas]
 
 Una baldosa no deja pasar el agua, pero un suelo de baldosas sí. El agua entra por juntas, rincones y el borde del sumidero, y florece en el techo del vecino de abajo. Lo que mantiene seco un baño no es la baldosa que ve, sino los 2 milímetros que hay debajo.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Tras la ducha seca una gota junto a la puerta; si aparece cada día, el problema no es la toalla. Una pequeña abertura en el sumidero o en el encuentro con la pared puede llevar agua bajo los azulejos.</p>
+</aside>
+
 ## ¿Dónde se aplica?
 
 | Lugar | Altura |

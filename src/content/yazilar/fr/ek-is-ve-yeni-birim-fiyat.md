@@ -10,7 +10,7 @@ tags: [travaux supplémentaires, nouveau prix unitaire, contrat, situation de tr
 
 Quand le client demande un nouveau travail, ouvrez d’abord la description du poste au contrat. Notez si la demande relève d’un poste existant, la date de l’ordre et la quantité. Suivez à part le coût et l’effet sur le délai.
 
-Une révision de plan, une nouvelle demande du client ou un sol imprévu peuvent changer le périmètre. Voici le chemin d’un tel travail, de son identification à son paiement. C’est comme commander un plat qui n’est pas à la carte : le chef le fera, mais demandez le prix avant qu’il arrive à table.
+Une révision de plan, une nouvelle demande du client ou un sol imprévu peuvent changer le périmètre. Voici le chemin d’un tel travail, de son identification à son paiement.
 
 | Étape | Document nécessaire | Effet sur le délai |
 |---|---|---|
@@ -18,6 +18,10 @@ Une révision de plan, une nouvelle demande du client ou un sol imprévu peuvent
 | 2. Consigner | Ordre écrit, photo et mesure datées | Le délai de notification peut commencer ce jour |
 | 3. Prix | Métré, analyse de prix, sources des prix | Les jours sur une ligne distincte du coût |
 | 4. Approbation | Lettre approuvant le prix | Prolongation décidée dans une lettre séparée |
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Pour un dessert hors carte, vous demandez le prix avant l’addition. Pour des travaux supplémentaires aussi, le prix s’écrit avant que le travail ne grossisse.</p>
+</aside>
 
 ## 1. Identifier
 
@@ -69,7 +73,7 @@ Quelle tâche est touchée, et de combien de jours ? Montrez-le sur le [plannin
 
 ## 6. Registre de suivi
 
-Le bureau technique tient une ligne par travail supplémentaire : date de l’ordre, état (en préparation, déposé, approuvé, refusé), montant, effet sur le délai et mois de facturation. La même table entre à la fin dans le dossier du [décompte final](/fr/posts/final-account-and-acceptance). On sourit devant le vieux carnet d’ardoises de l’épicier, mais l’épicier sait toujours qui lui doit quoi.
+Le bureau technique tient une ligne par travail supplémentaire : date de l’ordre, état (en préparation, déposé, approuvé, refusé), montant, effet sur le délai et mois de facturation. La même table entre à la fin dans le dossier du [décompte final](/fr/posts/final-account-and-acceptance).
 
 Pour savoir quand un montant approuvé arrive à la banque, utilisez le tableau de [l’approbation à l’encaissement](/fr/posts/approved-payment-to-cash).
 

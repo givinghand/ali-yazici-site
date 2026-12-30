@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, stacker-crane, warehouse, pallet-racking, racking]
 ---
 
-How many pallets fit in the same building? The answer hides in the few centimetres between 2 pallets. Unless bay length, aisle width and level pitch are right, neither the capacity nor the cost will hold. This post covers the dimensions of a stacker crane pallet store and the assumptions I use in the [automated warehouse budget tool](/en/tools/asrs-turnkey). It is like a car park where the lines shift by 10 cm and the last car in the row no longer fits.
+How many pallets fit in the same building? The answer hides in the few centimetres between 2 pallets. Unless bay length, aisle width and level pitch are right, neither the capacity nor the cost will hold. This post covers the dimensions of a stacker crane pallet store and the assumptions I use in the [automated warehouse budget tool](/en/tools/asrs-turnkey).
+
+<aside class="anlati" aria-label="Short example">
+<p>The sign at the car park promises enough spaces, but if you cannot open your car door, that space is no use. A slot the crane cannot reach comfortably adds capacity only on paper.</p>
+</aside>
 
 ## How it works
 
@@ -35,13 +39,13 @@ The number of levels, the bay length and the pallet type come from the project, 
 
 Building width is not a separate input but a result: rack depths, aisles, the gaps between back-to-back racks and the side allowance are added up. If you already have a plot or building width, it only serves as a check. If the calculated width is larger, change the number of aisles or the rack depth.
 
-If the pallet type is not settled, a single capacity figure is misleading. In that case 2 results stand side by side: so many standard pallets, so many Euro pallets. “How many people fit in this minibus?” also depends on who is getting in.
+If the pallet type is not settled, a single capacity figure is misleading. In that case 2 results stand side by side: so many standard pallets, so many Euro pallets.
 
 ## Worked example
 
 <div data-gorsel="asrs-ornek-palet"></div>
 
-In the same building, changing only the pallet type changes the capacity. Before you ask for quotes, write down which pallet the capacity refers to. 2 suppliers may show the same number while one counts Euro pallets and the other standard ones. If one counts in coffee cups and the other in pint glasses, both saying “10 cups” tells you nothing.
+In the same building, changing only the pallet type changes the capacity. Before you ask for quotes, write down which pallet the capacity refers to. 2 suppliers may show the same number while one counts Euro pallets and the other standard ones.
 
 ## Against the other types
 
@@ -58,7 +62,7 @@ In a single-deep layout every pallet can be reached directly. A [shuttle warehou
 - One machine per aisle covers the hourly movements.
 - The pallets are sound and all one size.
 
-One machine works in each aisle. As movements grow, aisles must be added; the [comparison of 6 and 8 aisles](/en/posts/what-drives-asrs-warehouse-cost#6-versus-8-aisles) shows what that does to the budget. When traffic grows you cannot squeeze a second car into the same lane; you open another lane.
+One machine works in each aisle. As movements grow, aisles must be added; the [comparison of 6 and 8 aisles](/en/posts/what-drives-asrs-warehouse-cost#6-versus-8-aisles) shows what that does to the budget.
 
 ## Frequently asked questions
 

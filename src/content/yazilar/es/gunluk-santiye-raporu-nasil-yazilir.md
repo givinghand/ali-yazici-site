@@ -12,14 +12,16 @@ tags: [dirección de obra, informes, documentos, pagos, conceptos básicos]
 
 Un parte diario debe mostrar quién estaba en obra, qué se terminó y por qué se paró un trabajo. 3 meses después se vuelve a abrir para un pago o una petición de plazo. ¿Recuerda qué comió el martes pasado? Tampoco nadie recuerda cuánta gente había en obra un martes de hace 3 meses.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Si por la noche anota solo “había tráfico”, al mes no sabrá en qué calle ni cuántos minutos. “La grúa esperó” está igual de incompleto en un parte de obra.</p>
+</aside>
+
 ## Por qué importa
 
 - **Memoria:** la obra va deprisa; sin registro, ni la semana pasada se recuerda bien.
 - **Prueba:** adicionales, retrasos y peticiones de ampliación se apoyan en lo escrito ese día.
 - **Control:** la diferencia entre el personal que declara un subcontratista y el contado en obra solo se ve en los registros diarios.
 - **Planificación:** el rendimiento real es el dato más fiable para estimar lo que viene.
-
-El parte es la cámara del coche en la obra. Casi siempre parece grabar para nada, y el día del choque es lo primero que se mira.
 
 ## Qué debe incluir
 

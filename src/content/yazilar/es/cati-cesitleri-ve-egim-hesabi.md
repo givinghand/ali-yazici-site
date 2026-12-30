@@ -9,6 +9,10 @@ tags: [tejado, pendiente-de-tejado, tejas, mediciones, osb]
 
 El tejado es el paraguas del edificio. Si lo inclina un poco, el agua resbala; si lo pone muy plano se acumula, y muy derecho se lo lleva el viento. La pendiente busca ese mismo equilibrio.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Medida con regla en el mapa, la cuesta parece corta, pero las piernas notan la pendiente. En una cubierta tampoco coinciden la superficie en planta y la inclinada que se cubre.</p>
+</aside>
+
 ## Tipos de tejado
 
 | Tejado | ¿Cómo es? | ¿Cuándo se elige? |

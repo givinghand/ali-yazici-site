@@ -12,6 +12,10 @@ tags: [Aufmaß, Schalung, Öffnungen, Leibungen, Aufmaßregel, Abschlagsrechnung
 
 Lesen Sie die Aufmaßklausel im Vertrag, bevor Sie das Maßband noch einmal holen. Vielleicht haben beide Trupps dieselben Maße genommen und verschiedene Regeln angewandt. Die Wand und die 2 Regeln unten sind Beispiele; auf Ihrer Baustelle gilt die Leistungsbeschreibung oder der Vertrag. Fragt man nach der Wohnungsgröße, nennt der Makler brutto und Sie netto. Beide haben recht, und es dauert, bis klar ist, dass es dieselbe Wohnung ist.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Für eine Tischdecke messen Sie die Platte; wer lackiert, zählt vielleicht auch die Kanten mit. Beide rechnen Flächen, doch der Umfang ist verschieden.</p>
+</aside>
+
 ## Eine Zeichnung
 
 Die Wand ist 5,00 m lang, 3,00 m hoch und 0,30 m dick und hat eine Türöffnung von 1,00 × 2,20 m. Beide Enden schließen an Stützen an, an den Stirnseiten gibt es also keine Schalung.
@@ -49,7 +53,7 @@ Die Regel sagt, dass Öffnungen bis 4,00 m² je Seite nicht abgezogen werden und
 
 ## Wenn die Regeln vermischt werden
 
-Das Blatt des zweiten Trupps lässt die Öffnung stehen und führt die Leibungen auf: 30,00 + 1,62 = **31,62 m²**. Das passt zu keiner Regel. Die Öffnung wird ja gerade deshalb nicht abgezogen, um die Arbeit an den Leibungen abzudecken; sie noch einmal zu addieren, bezahlt dieselbe Arbeit doppelt. Wie beim Friseur: „Schnitt inklusive Waschen“ bezahlen und das Waschen danach noch einmal.
+Das Blatt des zweiten Trupps lässt die Öffnung stehen und führt die Leibungen auf: 30,00 + 1,62 = **31,62 m²**. Das passt zu keiner Regel. Die Öffnung wird ja gerade deshalb nicht abgezogen, um die Arbeit an den Leibungen abzudecken; sie noch einmal zu addieren, bezahlt dieselbe Arbeit doppelt.
 
 Umgekehrt kommt es auch vor. Wer die Öffnung abzieht und die Leibungen vergisst, erhält 25,60 m² und misst 1,62 m² tatsächlich gestellte Schalung nie auf.
 

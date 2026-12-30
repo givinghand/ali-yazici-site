@@ -9,6 +9,10 @@ tags: [étanchéité, drainage, sous-sol, fondation, membrane]
 
 L’eau est patiente. Elle attend des années autour du bâtiment et trouve le seul vide que vous avez laissé. L’humidité d’un sous-sol vient rarement d’un mauvais produit, mais d’un endroit oublié où 2 matériaux se rencontrent.
 
+<aside class="anlati" aria-label="Bref exemple">
+<p>Quand il pleut, vous mettez un chiffon sous la fenêtre ; tant que l’entrée d’eau n’est pas trouvée, vous changez de chiffon. Masquer seulement l’humidité visible d’une cave soulage aussi peu de temps.</p>
+</aside>
+
 ## Par où l’eau entre-t-elle ?
 
 | Endroit | Signe | Bonne solution |

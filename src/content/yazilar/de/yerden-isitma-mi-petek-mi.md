@@ -7,7 +7,11 @@ date: 2026-12-28
 tags: [fußbodenheizung, heizkörper, verteiler, estrich, heizung]
 ---
 
-Der Heizkörper ist der Wasserkocher, die Fußbodenheizung der Schmortopf im Ofen. Der eine wird schnell heiß und schnell kalt, der andere kommt langsam, bleibt aber stundenlang warm. Was besser ist, hängt davon ab, wie Sie wohnen.
+Heizkörpersysteme und Fußbodenheizung unterscheiden sich in Reaktionszeit und Betriebstemperatur. Was besser ist, hängt davon ab, wie Sie wohnen.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Eine dünne Pfanne wird schnell heiß und schnell kalt; ein Gusstopf braucht länger, hält aber lange warm. Der Heizkörper gleicht der Pfanne, die Fußbodenheizung dem Topf.</p>
+</aside>
 
 ## Vergleich
 

@@ -9,6 +9,10 @@ tags: [fliesen, kleber, fuge, aufmaß, innenausbau]
 
 Fliesen heben sich mit Lärm. In einer Winternacht knallt es im Zimmer, und am Morgen stehen 4 Fliesen wie ein Zelt. Der Grund ist fast immer derselbe: unten hohl, am Rand eingeklemmt.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Beim Tischdeckenauflegen wollen Sie drüben keinen zwei Finger breiten Streifen. Beginnt man die Fliesen in einer beliebigen Ecke, entstehen an der Tür leicht sehr schmale Zuschnitte.</p>
+</aside>
+
 ## Fliesen auswählen
 
 | Angabe | Was sagt sie? | Für die Wohnung |
@@ -18,7 +22,11 @@ Fliesen heben sich mit Lärm. In einer Winternacht knallt es im Zimmer, und am M
 | Wasseraufnahme | Porigkeit | Außen höchstens 0,5 % (Feinsteinzeug) |
 | Rektifiziert | Kanten nachgeschnitten | Für schmale Fugen |
 
-Farbton und Kaliber müssen auf allen Kartons gleich sein. Ein anderer Ton fällt am Tag nicht auf, im Abendlicht sieht der Boden aus wie ein Damebrett. Heben Sie 1–2 Kartons derselben Charge auf.
+Farbton und Kaliber müssen auf allen Kartons gleich sein. Heben Sie 1–2 Kartons derselben Charge auf.
+
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Zwei Fliesentöne, die tagsüber gleich wirken, machen abends bei Licht aus dem Boden ein Schachbrett.</p>
+</aside>
 
 ## Kleber und Kürzel
 

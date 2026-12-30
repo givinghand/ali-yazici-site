@@ -9,6 +9,10 @@ tags: [impermeabilización, drenaje, sótano, cimentación, membrana]
 
 El agua tiene paciencia. Espera años alrededor del edificio y encuentra el único hueco que dejó. La humedad del sótano casi nunca es culpa del material, sino de un sitio olvidado donde se juntan 2 materiales.
 
+<aside class="anlati" aria-label="Ejemplo breve">
+<p>Cuando llueve pone un trapo bajo la ventana; mientras no encuentre por dónde entra el agua, seguirá cambiando trapos. Tapar solo la humedad visible del sótano alivia igual de poco.</p>
+</aside>
+
 ## ¿Por dónde entra?
 
 | Sitio | Señal | Solución correcta |

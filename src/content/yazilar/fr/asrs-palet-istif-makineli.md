@@ -8,7 +8,11 @@ updated: 2026-12-26
 tags: [AS/RS, transstockeur, entrepôt, rayonnage à palettes, rayonnage]
 ---
 
-Combien de palettes tiennent dans le même bâtiment ? La réponse se cache dans les quelques centimètres entre 2 palettes. Si la longueur de travée, la largeur d’allée et le pas vertical sont mal choisis, ni la capacité ni le coût ne tiennent. Cet article présente les dimensions d’un stockage de palettes à transstockeurs et les hypothèses que j’utilise dans l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey). Comme sur un parking où les lignes se décalent de 10 cm : la dernière voiture de la rangée ne rentre plus.
+Combien de palettes tiennent dans le même bâtiment ? La réponse se cache dans les quelques centimètres entre 2 palettes. Si la longueur de travée, la largeur d’allée et le pas vertical sont mal choisis, ni la capacité ni le coût ne tiennent. Cet article présente les dimensions d’un stockage de palettes à transstockeurs et les hypothèses que j’utilise dans l’[outil de budget d’entrepôt automatisé](/fr/tools/asrs-turnkey).
+
+<aside class="anlati" aria-label="Bref exemple">
+<p>Le panneau du parking annonce assez de places, mais si vous ne pouvez pas ouvrir votre portière, la place ne sert à rien. Un emplacement mal accessible à la machine n’ajoute de capacité que sur le papier.</p>
+</aside>
 
 ## Comment ça marche ?
 
@@ -35,13 +39,13 @@ Le nombre de niveaux, la longueur de travée et le type de palette viennent du p
 
 La largeur du bâtiment n’est pas une donnée à part, c’est un résultat : on additionne les profondeurs de rayonnage, les allées, les espaces entre rayonnages dos à dos et la marge latérale. Si vous avez déjà un terrain ou une largeur imposée, cette valeur sert seulement de contrôle. Si la largeur calculée est plus grande, il faut changer le nombre d’allées ou la profondeur.
 
-Tant que le type de palette n’est pas fixé, un seul chiffre de capacité est trompeur. On donne alors 2 résultats côte à côte : tant de palettes standard, tant de palettes Europe. « Combien de personnes tiennent dans ce minibus ? » dépend aussi de qui monte.
+Tant que le type de palette n’est pas fixé, un seul chiffre de capacité est trompeur. On donne alors 2 résultats côte à côte : tant de palettes standard, tant de palettes Europe.
 
 ## Exemple de calcul
 
 <div data-gorsel="asrs-ornek-palet"></div>
 
-Dans le même bâtiment, le seul type de palette change la capacité. Avant de consulter, écrivez à quelle palette la capacité se rapporte. 2 fournisseurs peuvent annoncer le même nombre alors que l’un compte des palettes Europe et l’autre des palettes standard. Si l’un compte en tasses à café et l’autre en grands verres, dire « 10 » tous les deux ne veut rien dire.
+Dans le même bâtiment, le seul type de palette change la capacité. Avant de consulter, écrivez à quelle palette la capacité se rapporte. 2 fournisseurs peuvent annoncer le même nombre alors que l’un compte des palettes Europe et l’autre des palettes standard.
 
 ## Face aux autres types
 
@@ -58,7 +62,7 @@ En simple profondeur, chaque palette est directement accessible. Un [entrepôt �
 - Une machine par allée couvre les mouvements par heure.
 - Les palettes sont en bon état et de même dimension.
 
-Une machine travaille dans chaque allée. Quand les mouvements augmentent, il faut ajouter des allées ; la [comparaison de 6 et 8 allées](/fr/posts/what-drives-asrs-warehouse-cost#6-ou-8-allées) en montre l’effet sur le budget. Quand le trafic augmente, on ne met pas 2 voitures de front sur la même voie : on en ouvre une autre.
+Une machine travaille dans chaque allée. Quand les mouvements augmentent, il faut ajouter des allées ; la [comparaison de 6 et 8 allées](/fr/posts/what-drives-asrs-warehouse-cost#6-ou-8-allées) en montre l’effet sur le budget.
 
 ## Questions fréquentes
 

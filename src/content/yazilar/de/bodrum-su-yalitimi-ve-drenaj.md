@@ -9,6 +9,10 @@ tags: [abdichtung, dränage, keller, fundament, bahn]
 
 Wasser hat Geduld. Es wartet jahrelang um das Haus und findet die eine Lücke, die Sie gelassen haben. Feuchte im Keller liegt meist nicht am schlechten Material, sondern an einer vergessenen Stelle, an der 2 Materialien zusammentreffen.
 
+<aside class="anlati" aria-label="Kurzes Beispiel">
+<p>Bei Regen legen Sie einen Lappen unters Fenster; solange der Weg des Wassers von außen nicht gefunden ist, wechseln Sie weiter Lappen. Nur die sichtbare Nässe im Keller abzudecken hilft ebenso kurz.</p>
+</aside>
+
 ## Wo dringt Wasser ein?
 
 | Stelle | Anzeichen | Richtige Lösung |

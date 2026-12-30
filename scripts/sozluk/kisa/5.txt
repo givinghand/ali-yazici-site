@@ -1,0 +1,200 @@
+@kar-yuku tasiyici/sistem snow-load
+tr|Kar yükü|Çatıda biriken karın yapıya bindirdiği yüktür.|Bölgeye göre hesaba girer; rüzgârın kar biriktirdiği parapet ve kot farklarına dikkat edin.
+en|Snow load|The load snow lying on a roof puts on a structure.|It depends on region; watch drifts at parapets and level changes.
+de|Schneelast|Last des auf dem Dach liegenden Schnees.|Regional festgelegt; Verwehungen an Attiken und Sprüngen beachten.
+fr|Charge de neige|Charge exercée par la neige accumulée sur la toiture.|Elle dépend de la région ; surveillez les accumulations aux acrotères.
+es|Carga de nieve|Carga que la nieve acumulada ejerce sobre la cubierta.|Depende de la zona; vigile acumulaciones en petos y desniveles.
+ar|حمل الثلج|الحمل الذي يسببه الثلج المتراكم على السقف.|يختلف حسب المنطقة؛ انتبه لتجمعه عند الدروة وفروق المناسيب.
+ru|Снеговая нагрузка|Нагрузка от снега, лежащего на крыше.|Зависит от региона; учитывайте снеговые мешки у парапетов и перепадов.
+@ruzgar-yuku tasiyici/sistem wind-load
+tr|Rüzgâr yükü|Rüzgârın cephe ve çatıya yaptığı basınç ve emme kuvvetidir.|Saçak ve köşelerde emme büyür; çatı örtüsünün bağlantısını orada sıklaştırın.
+en|Wind load|The pressure and suction wind applies to walls and roofs.|Suction is highest at eaves and corners, so fix coverings more closely there.
+de|Windlast|Druck und Sog des Windes auf Fassade und Dach.|An Rändern und Ecken ist der Sog groß; dort dichter befestigen.
+fr|Charge de vent|Pression et dépression du vent sur façades et toiture.|La dépression est forte aux rives et angles : fixations resserrées.
+es|Carga de viento|Presión y succión del viento sobre fachadas y cubiertas.|La succión crece en bordes y esquinas; fije más allí.
+ar|حمل الرياح|ضغط الرياح وسحبها على الواجهات والأسقف.|يزداد السحب عند الأطراف والزوايا؛ كثّف التثبيت هناك.
+ru|Ветровая нагрузка|Давление и отсос ветра на фасады и крышу.|На карнизах и углах отсос больше: крепите там чаще.
+@raf-koridoru asrs/sistem rack-aisle
+tr|Raf koridoru|Forklift ya da istif makinesinin paletlere ulaştığı, raflar arasındaki boşluktur.|Genişliği seçilen makine belirler; kolon yerlerini koridora göre yerleştirin.
+en|Rack aisle|The space between racks where forklifts or stacker cranes reach pallets.|The equipment sets its width, so place columns around the aisles.
+de|Regalgang|Raum zwischen Regalen für Stapler oder Regalbediengerät.|Das Gerät bestimmt die Breite; Stützen danach anordnen.
+fr|Allée de stockage|Espace entre rayonnages pour chariot ou transstockeur.|L’engin fixe la largeur ; implantez les poteaux en conséquence.
+es|Pasillo de estanterías|Espacio entre estanterías para carretilla o transelevador.|La máquina define el ancho; sitúe los pilares según el pasillo.
+ar|ممر الرفوف|الفراغ بين الرفوف الذي تصل فيه الرافعة إلى المنصات.|عرضه تحدده الآلة المختارة؛ وزّع الأعمدة وفقه.
+ru|Проход между стеллажами|Пространство для погрузчика или штабелёра.|Ширину задаёт техника; колонны ставьте с учётом проходов.
+@somun celik/baglanti nut
+tr|Somun|Cıvata ya da saplamaya takılıp sıkılarak bağlantıyı tutan dişli parçadır.|Somun sınıfı cıvataya uymalı; 10.9 cıvatada 10 sınıfı somun kullanın.
+en|Nut|The threaded part tightened on a bolt or stud to hold a joint.|Its grade must match the bolt: class 10 nuts with 10.9 bolts.
+de|Mutter|Gewindeteil, das auf der Schraube angezogen wird.|Festigkeitsklasse passend: Klasse 10 zu 10.9.
+fr|Écrou|Pièce filetée serrée sur le boulon.|Classe assortie : écrou 10 avec boulon 10.9.
+es|Tuerca|Pieza roscada que se aprieta sobre el perno.|Calidad acorde: tuerca 10 con tornillo 10.9.
+ar|الصمولة|قطعة مسننة تشد على البرغي لتثبيت الوصلة.|يجب أن يطابق صنفها البرغي: صنف 10 مع 10.9.
+ru|Гайка|Резьбовая деталь, затягиваемая на болте.|Класс должен соответствовать болту: гайка 10 к болту 10.9.
+@kompozit-doseme celik/kaplama composite-slab
+tr|Kompozit döşeme|Trapez sac ile üstüne dökülen betonun birlikte çalıştığı döşemedir.|Sac döküm sırasında kalıp görevi görür; açıklığa göre geçici destek gerekip gerekmediğine bakın.
+en|Composite slab|Profiled sheet and the concrete cast on it acting together.|The sheet is the formwork; check whether the span needs temporary props.
+de|Verbunddecke|Trapezblech und Aufbeton wirken gemeinsam.|Das Blech dient als Schalung; Montagestützen je nach Spannweite prüfen.
+fr|Plancher collaborant|Bac acier et béton coulé dessus travaillant ensemble.|Le bac sert de coffrage ; vérifiez l’étaiement selon la portée.
+es|Forjado colaborante|Chapa grecada y hormigón trabajando juntos.|La chapa es el encofrado; revise si la luz exige apuntalar.
+ar|البلاطة المركبة|صاج مموج وخرسانة فوقه يعملان معًا.|الصاج يعمل قالبًا؛ تحقق من حاجة البحر لدعم مؤقت.
+ru|Сталебетонное перекрытие|Профлист и залитый по нему бетон работают совместно.|Лист служит опалубкой; проверьте, нужны ли временные стойки.
+@saloma santiye/ekipman torch
+tr|Şalümo|Gaz aleviyle membranı eritip yapıştırmaya yarayan el aletidir.|Yanında yangın tüpü bulundurun; alevi yalıtım levhasına doğrudan tutmayın.
+en|Gas torch|A hand torch that melts membrane so it bonds.|Keep an extinguisher by it and never play the flame on insulation.
+de|Schweißbrenner (Bitumen)|Gasbrenner zum Aufschweißen von Bahnen.|Löscher bereithalten; Flamme nie direkt auf Dämmung.
+fr|Chalumeau|Outil à flamme pour souder les membranes.|Extincteur à portée ; jamais de flamme sur l’isolant.
+es|Soplete|Herramienta de llama para soldar láminas.|Con extintor a mano; nunca sobre el aislamiento.
+ar|مشعل اللحام (الشالومو)|أداة لهب لإذابة الأغشية ولصقها.|ضع طفاية بجانبه ولا توجه اللهب على العزل.
+ru|Газовая горелка|Ручная горелка для наплавления мембраны.|Держите огнетушитель; не направляйте пламя на утеплитель.
+@lata mimari/cephe tile-batten
+tr|Lata|Kiremidin takıldığı, mahyaya paralel çakılan ince ahşap çıtadır.|Aralığı kullanılacak kiremidin bindirmesine göre ilk sırada ölçüp ayarlayın.
+en|Tile batten|A thin timber strip fixed parallel to the ridge to hang tiles on.|Set spacing from the actual tile’s lap, measuring the first courses.
+de|Dachlatte|Holzlatte parallel zum First, an der die Ziegel hängen.|Lattabstand nach der Überdeckung des Ziegels festlegen.
+fr|Liteau|Latte de bois parallèle au faîtage qui porte les tuiles.|Réglez l’écartement selon le recouvrement de la tuile.
+es|Listón de teja|Listón paralelo a la cumbrera donde apoyan las tejas.|Ajuste la separación al solape de la teja.
+ar|عوارض القرميد|شرائح خشبية موازية للقمة يعلق عليها القرميد.|اضبط التباعد حسب تراكب القرميد المستخدم.
+ru|Обрешётка под черепицу|Рейка параллельно коньку, на которую вешают черепицу.|Шаг задавайте по нахлёсту конкретной черепицы.
+@kaplama-tahtasi mimari/cephe roof-sheathing
+tr|Kaplama tahtası|Merteklerin üstüne çakılan, çatı katmanlarını taşıyan ahşap yüzeydir.|Tahtalar arasında az boşluk bırakın; ıslak keresteyi örtüyle kapatmayın.
+en|Roof sheathing|Boarding nailed over rafters to carry the roof layers.|Leave small gaps and never cover wet timber.
+de|Dachschalung|Bretter auf den Sparren, die den Aufbau tragen.|Kleine Fugen lassen; nasses Holz nicht einschließen.
+fr|Voligeage|Planches clouées sur les chevrons.|Laissez un léger jeu et ne couvrez pas un bois humide.
+es|Entablado de cubierta|Tablas sobre los pares que soportan las capas.|Deje juntas y no tape madera húmeda.
+ar|ألواح تغطية السقف|ألواح خشبية تثبت فوق الروافد لحمل طبقات السقف.|اترك فواصل صغيرة ولا تغطِّ خشبًا رطبًا.
+ru|Сплошная обшивка кровли|Доски по стропилам, несущие слои кровли.|Оставляйте зазоры и не закрывайте сырую древесину.
+@su-yalitim-ortusu mimari/cephe,malzeme/yalitim-malzemeleri roof-underlay
+tr|Su yalıtım örtüsü (çatı altı)|Kiremidin altına serilen, sızan suyu tutup dışarı atan ikinci savunma katmanıdır.|Alttan yukarı bindirerek serin; delik yerlerini bantlayın.
+en|Roof underlay|A second line of defence under tiles that sheds any water getting through.|Lay from the eaves upward with laps and tape every puncture.
+de|Unterspannbahn|Zweite wasserführende Schicht unter der Eindeckung.|Von der Traufe aufwärts überlappend verlegen, Löcher abkleben.
+fr|Écran de sous-toiture|Seconde protection sous les tuiles.|Posez de bas en haut avec recouvrement et réparez les trous.
+es|Lámina bajo teja|Segunda barrera bajo las tejas que evacua filtraciones.|Colóquela de abajo arriba con solapes y selle perforaciones.
+ar|طبقة العزل تحت القرميد|خط دفاع ثانٍ تحت القرميد يصرف الماء المتسرب.|افرشها من الأسفل إلى الأعلى بتراكب وألصق الثقوب.
+ru|Подкровельная мембрана|Второй барьер под черепицей, отводящий просочившуюся воду.|Укладывайте снизу вверх внахлёст, проколы заклеивайте.
+@silte mimari/ince,malzeme/kaplama-malzemeleri floor-underlay
+tr|Şilte (parke altı)|Parkenin altına serilen, ses ve küçük pürüzleri alan ince katmandır.|Şap kurumadan serilmez; nemli şapta altına nem kesici koyun.
+en|Floor underlay|A thin layer under wood flooring that softens sound and small irregularities.|Lay only on dry screed, with a vapour barrier if moisture is possible.
+de|Trittschall-Unterlage|Dünne Schicht unter Parkett gegen Schall und Unebenheiten.|Nur auf trockenem Estrich, bei Restfeuchte mit Dampfbremse.
+fr|Sous-couche|Fine couche sous parquet contre bruit et petites irrégularités.|Sur chape sèche, avec pare-vapeur si besoin.
+es|Manta bajo parqué|Capa fina que amortigua ruido y pequeñas irregularidades.|Solo sobre solera seca, con barrera de vapor si hay humedad.
+ar|اللباد تحت الباركيه|طبقة رقيقة تحت الباركيه تخفف الصوت وعدم الاستواء.|لا تفرش إلا على مدة جافة مع حاجز رطوبة عند الحاجة.
+ru|Подложка под паркет|Тонкий слой, гасящий шум и мелкие неровности.|Только на сухую стяжку, при влаге с пароизоляцией.
+@kalip-kusagi betonarme/kalip waling
+tr|Kuşak (kalıp)|Perde kalıbında yüzey levhalarını tutan ve itkiyi gergilere aktaran yatay kiriştir.|Altta aralığı sıklaştırın; beton basıncı en çok orada.
+en|Waling|A horizontal beam in wall formwork that carries the face panels’ pressure to the ties.|Space them closer near the base, where pressure peaks.
+de|Gurtung (Riegel)|Waagrechter Träger der Wandschalung, der die Last auf die Anker gibt.|Unten enger setzen; dort ist der Druck am größten.
+fr|Filière (lisse)|Poutre horizontale du coffrage qui reporte la poussée sur les tiges.|Resserrez en pied, où la pression est maximale.
+es|Carrera de encofrado|Viga horizontal que lleva el empuje a los tirantes.|Ponga más abajo, donde la presión es mayor.
+ar|مدادة القالب|عارضة أفقية في قالب الجدار تنقل الضغط إلى الشدادات.|قارب بينها أسفل حيث الضغط أكبر.
+ru|Схватка опалубки|Горизонтальная балка, передающая давление щитов на тяжи.|Внизу ставьте чаще: там давление максимально.
+@destek-ayagi santiye/ekipman outrigger
+tr|Destek ayağı|Pompa ve mobil vinçte aracı devrilmeye karşı dengeleyen açılır ayaktır.|Ayakları tam açın ve altına geniş takoz koyun; kazı kenarına yaklaşmayın.
+en|Outrigger|An extending leg that stabilises a pump or mobile crane.|Extend fully on wide pads and keep away from excavation edges.
+de|Stützfuß|Ausfahrbare Abstützung von Pumpe oder Mobilkran.|Voll ausfahren, Lastplatten unterlegen, Abstand zur Grube halten.
+fr|Stabilisateur|Béquille déployable qui stabilise pompe ou grue mobile.|Déployez à fond sur patins, loin des fouilles.
+es|Estabilizador|Pata extensible que estabiliza bomba o grúa móvil.|Extiéndalos del todo sobre placas y lejos de excavaciones.
+ar|أرجل التثبيت|أرجل تمتد لتثبيت المضخة أو الرافعة المتحركة.|مدها كاملًا فوق قواعد عريضة وبعيدًا عن حافة الحفر.
+ru|Выносная опора|Выдвижная лапа, удерживающая насос или автокран.|Выдвигайте полностью на подкладки, не у бровки котлована.
+@naylon-ortu mimari/yalitim polyethylene-sheet
+tr|Naylon örtü (polietilen)|Betonun suyunu zemine kaçırmaması ve nemin yükselmemesi için serilen ince plastik tabakadır.|Ekleri bindirip bantlayın; yırtığı dökümden önce kapatın.
+en|Polyethylene sheet|A thin plastic layer that keeps water in the concrete and damp out.|Lap and tape joints and patch tears before pouring.
+de|PE-Folie|Dünne Folie, die Anmachwasser hält und Feuchte sperrt.|Stöße überlappen und kleben, Risse vorher schließen.
+fr|Film polyéthylène|Film mince qui retient l’eau du béton et bloque l’humidité.|Recouvrez et scotchez les joints, réparez avant coulage.
+es|Lámina de polietileno|Film que retiene el agua del hormigón y frena la humedad.|Solape, encinte y repare antes de hormigonar.
+ar|غطاء البولي إيثيلين|طبقة بلاستيكية رقيقة تمنع تسرب ماء الخرسانة وصعود الرطوبة.|راكب الوصلات وألصقها وأصلح التمزقات قبل الصب.
+ru|Полиэтиленовая плёнка|Плёнка, удерживающая воду в бетоне и не пускающая влагу.|Стыки внахлёст с проклейкой, разрывы закройте до заливки.
+@kirmatas-alt-temel zemin/temel crushed-stone-sub-base
+tr|Kırmataş alt temel|Zemin betonunun altına serilip sıkıştırılan kırma taş tabakasıdır.|Sıkışmayı plaka ya da yoğunluk deneyiyle doğrulatın; döşeme çatlağı çoğu zaman alttan gelir.
+en|Crushed stone sub-base|A compacted layer of crushed rock under a ground slab.|Verify compaction by test; slab cracks often start below.
+de|Schottertragschicht|Verdichtete Lage gebrochenen Gesteins unter der Bodenplatte.|Verdichtung prüfen; Risse kommen oft von unten.
+fr|Couche de forme en concassé|Couche compactée de pierre concassée sous le dallage.|Contrôlez le compactage ; les fissures viennent souvent de dessous.
+es|Subbase de piedra machacada|Capa compactada de árido bajo la solera.|Compruebe la compactación; las grietas suelen venir de abajo.
+ar|طبقة الأساس من الحجر المكسر|طبقة حجر مكسر مدموكة تحت بلاطة الأرضية.|تحقق من الدمك باختبار؛ تشقق البلاطة يبدأ غالبًا من تحت.
+ru|Щебёночное основание|Уплотнённый слой щебня под полом по грунту.|Проверяйте уплотнение: трещины часто идут снизу.
+@elektrik-panosu tesisat/elektrik distribution-board
+tr|Elektrik panosu|Gelen enerjiyi linyelere dağıtan, sigorta ve rölelerin durduğu dolaptır.|Her sigortanın karşısına hangi odayı beslediğini yazın.
+en|Distribution board|The cabinet holding breakers and relays that splits power into circuits.|Label each breaker with what it feeds.
+de|Verteilerkasten|Schrank mit Sicherungen und Schaltern für die Stromkreise.|Jede Sicherung mit dem versorgten Raum beschriften.
+fr|Tableau électrique|Coffret des disjoncteurs qui répartit les circuits.|Repérez chaque disjoncteur.
+es|Cuadro eléctrico|Armario con protecciones que reparte los circuitos.|Rotule cada interruptor con lo que alimenta.
+ar|لوحة التوزيع الكهربائية|خزانة القواطع التي توزع الطاقة على الدوائر.|اكتب على كل قاطع ما يغذيه.
+ru|Электрощит|Шкаф с автоматами, распределяющий линии.|Подпишите каждый автомат.
+@es-potansiyel-bara tesisat/elektrik equipotential-busbar
+tr|Eş potansiyel bara|Metal boruları ve topraklamayı aynı gerilimde birleştiren iletken çubuktur.|Su, gaz borusu ve temel topraklaması buraya bağlanmalı; kapatmadan fotoğraflayın.
+en|Equipotential busbar|A bar bonding metal services and earthing to the same potential.|Bond water and gas pipes and the foundation earth, and photograph before closing.
+de|Potentialausgleichsschiene|Schiene, die Metallleitungen und Erder verbindet.|Wasser, Gas und Fundamenterder anschließen; fotografieren.
+fr|Barrette d’équipotentialité|Barre reliant canalisations métalliques et terre.|Raccordez eau, gaz et terre de fondation ; photographiez.
+es|Barra equipotencial|Barra que une tuberías metálicas y tierra.|Conecte agua, gas y toma de cimentación; fotografíe.
+ar|قضيب تساوي الجهد|قضيب يربط الأنابيب المعدنية والتأريض على جهد واحد.|صل أنابيب الماء والغاز وتأريض الأساس وصوّرها قبل الإغلاق.
+ru|Шина уравнивания потенциалов|Шина, объединяющая металлические трубы и заземление.|Подключите трубы и фундаментный заземлитель, сфотографируйте.
+@silikon mimari/ince,malzeme/yalitim-malzemeleri silicone-sealant
+tr|Silikon dolgu|Hareket eden derzlerde ve köşelerde kullanılan esnek yalıtım macunudur.|Islak yerde küf önleyici olanı seçin; kirli ve nemli yüzeye tutunmaz.
+en|Silicone sealant|A flexible sealant for corners and moving joints.|Use a mould-resistant grade in wet areas; it will not stick to dirt or damp.
+de|Silikonfuge|Elastischer Dichtstoff für Ecken und Bewegungsfugen.|In Nassräumen schimmelhemmend; auf Schmutz und Feuchte haftet er nicht.
+fr|Mastic silicone|Joint souple pour angles et joints mobiles.|Anti-moisissure en pièce humide ; support propre et sec.
+es|Sellador de silicona|Sellante elástico para rincones y juntas móviles.|En zonas húmedas antimoho; soporte limpio y seco.
+ar|معجون السيليكون|مانع تسرب مرن للزوايا والفواصل المتحركة.|اختر المقاوم للعفن في الأماكن الرطبة على سطح نظيف جاف.
+ru|Силиконовый герметик|Эластичный герметик для углов и подвижных швов.|В мокрых зонах с антиплесневой добавкой, по чистому сухому.
+@kirpi-rulo santiye/ekipman spiked-roller
+tr|Kirpi rulo|Taze self leveling şapın içindeki havayı çıkaran dikenli rulodur.|Şap akıcılığını kaybetmeden gezdirin.
+en|Spiked roller|A roller with spikes that releases air from fresh self-levelling screed.|Use it before the screed loses its flow.
+de|Stachelwalze|Walze mit Stacheln zum Entlüften frischer Ausgleichsmasse.|Vor dem Anziehen der Masse einsetzen.
+fr|Rouleau débulleur|Rouleau à picots qui chasse l’air du ragréage frais.|Passez-le tant que le produit est fluide.
+es|Rodillo de púas|Rodillo que expulsa el aire del autonivelante fresco.|Páselo antes de que pierda fluidez.
+ar|الأسطوانة الشوكية|أسطوانة بأشواك تخرج الهواء من المدة ذاتية التسوية.|مررها قبل أن تفقد المادة سيولتها.
+ru|Игольчатый валик|Валик с шипами, выгоняющий воздух из наливного пола.|Прокатывайте, пока смесь текучая.
+@low-e-kaplama mimari/cephe low-e-coating
+tr|Low-E kaplama|Cama uygulanan, ısıyı içeri geri yansıtan görünmez metal kaplamadır.|Kaplamanın hangi yüzde olduğu performansı değiştirir; etiketi kontrol edin.
+en|Low-E coating|An invisible metal coating on glass that reflects heat back indoors.|Which face it is on matters; check the unit label.
+de|Low-E-Beschichtung|Unsichtbare Metallschicht, die Wärme zurückwirft.|Die Lage der Schicht ist wichtig; Kennzeichnung prüfen.
+fr|Couche faiblement émissive|Revêtement métallique invisible qui renvoie la chaleur.|La face traitée compte ; vérifiez l’étiquette.
+es|Capa bajo emisiva|Capa metálica invisible que devuelve el calor al interior.|Importa en qué cara va; revise la etiqueta.
+ar|طلاء منخفض الانبعاثية|طبقة معدنية غير مرئية على الزجاج تعكس الحرارة إلى الداخل.|موضعها يغير الأداء؛ افحص البطاقة.
+ru|Низкоэмиссионное покрытие|Невидимый металлический слой на стекле, отражающий тепло внутрь.|Важно, на какой стороне: проверьте маркировку.
+@argon-dolgu mimari/cephe argon-fill
+tr|Argon dolgu|Çift camın boşluğuna hava yerine konan, ısıyı daha az ileten gazdır.|Kazancın sürmesi için ünitenin kenar sızdırmazlığı sağlam olmalı.
+en|Argon fill|A gas in the cavity of double glazing that conducts less heat than air.|The benefit lasts only if the edge seal holds.
+de|Argonfüllung|Gas im Scheibenzwischenraum mit geringerer Wärmeleitung.|Nur mit dichtem Randverbund dauerhaft.
+fr|Remplissage argon|Gaz dans la lame du double vitrage, moins conducteur que l’air.|Le gain tient si le scellement périphérique tient.
+es|Relleno de argón|Gas en la cámara del doble vidrio que conduce menos calor.|El beneficio dura si el sellado perimetral aguanta.
+ar|غاز الأرغون|غاز في فراغ الزجاج المزدوج أقل توصيلًا للحرارة من الهواء.|تبقى الفائدة ما دام ختم الحواف سليمًا.
+ru|Заполнение аргоном|Газ в камере стеклопакета с меньшей теплопроводностью.|Эффект держится при целой краевой герметизации.
+@kupeste mimari/plan handrail
+tr|Küpeşte|Korkuluğun elle tutulan üst elemanıdır.|Kesintisiz ve elin kavrayacağı kalınlıkta olsun.
+en|Handrail|The top part of a balustrade that the hand holds.|Keep it continuous and easy to grip.
+de|Handlauf|Oberes, mit der Hand umfasstes Geländerteil.|Durchgehend und gut greifbar ausführen.
+fr|Main courante|Partie supérieure du garde-corps que l’on tient.|Continue et facile à saisir.
+es|Pasamanos|Pieza superior de la barandilla que se agarra.|Continuo y fácil de asir.
+ar|الدرابزين العلوي|الجزء العلوي من الحاجز الذي تمسكه اليد.|اجعله مستمرًا وسهل القبض.
+ru|Поручень|Верхняя часть ограждения, за которую держатся.|Непрерывный и удобный для хвата.
+@debi tesisat/isitma flow-rate
+tr|Debi|Borudan birim zamanda geçen su miktarıdır.|Kolektörde her devrenin debisini oda büyüklüğüne göre ayarlayın; yoksa bir oda soğuk kalır.
+en|Flow rate|The amount of water passing a pipe per unit time.|Balance each circuit at the manifold or one room stays cold.
+de|Durchfluss|Wassermenge je Zeiteinheit in einer Leitung.|Jeden Kreis am Verteiler einregulieren, sonst bleibt ein Raum kalt.
+fr|Débit|Quantité d’eau par unité de temps dans un tube.|Équilibrez chaque boucle au collecteur.
+es|Caudal|Cantidad de agua por unidad de tiempo en la tubería.|Equilibre cada circuito en el colector.
+ar|معدل التدفق|كمية الماء المارة في الأنبوب في وحدة الزمن.|اضبط كل دائرة على المجمع وإلا بقيت غرفة باردة.
+ru|Расход|Объём воды через трубу за единицу времени.|Отбалансируйте контуры на коллекторе, иначе одна комната будет холодной.
+@dirsek tesisat/su pipe-elbow
+tr|Dirsek|Boru hattının yönünü değiştiren bağlantı parçasıdır.|Pis suda 90° tek dirsek yerine 45°’lik 2 dirsek kullanın; tıkanma azalır.
+en|Pipe elbow|A fitting that changes the direction of a pipe run.|In drains use two 45° bends instead of one 90° to cut blockages.
+de|Rohrbogen|Formstück zur Richtungsänderung.|Im Abwasser zwei 45°-Bögen statt eines 90°-Bogens.
+fr|Coude|Raccord qui change la direction d’une canalisation.|En évacuation, deux coudes à 45° plutôt qu’un à 90°.
+es|Codo|Pieza que cambia la dirección de la tubería.|En desagües, dos codos de 45° mejor que uno de 90°.
+ar|الكوع|وصلة تغير اتجاه خط الأنابيب.|في الصرف استخدم كوعين 45° بدل واحد 90°.
+ru|Отвод|Фасонная часть, меняющая направление трубы.|В канализации два отвода по 45° вместо одного 90°.
+@manometre santiye/ekipman,tesisat/su pressure-gauge
+tr|Manometre|Borudaki basıncı gösteren ölçü aletidir.|Test başında ve sonunda değeri saatle birlikte fotoğraflayın.
+en|Pressure gauge|An instrument showing the pressure in a pipe.|Photograph the reading with the time at the start and end of a test.
+de|Manometer|Messgerät für den Leitungsdruck.|Anfangs- und Endwert mit Uhrzeit fotografieren.
+fr|Manomètre|Appareil indiquant la pression dans un tube.|Photographiez la valeur et l’heure au début et à la fin.
+es|Manómetro|Instrumento que indica la presión.|Fotografíe lectura y hora al inicio y al final.
+ar|مقياس الضغط|جهاز يبين الضغط في الأنبوب.|صوّر القراءة مع الوقت في بداية الاختبار ونهايته.
+ru|Манометр|Прибор, показывающий давление в трубе.|Фотографируйте показания и время в начале и конце.
+@kor-tapa tesisat/su blanking-plug
+tr|Kör tapa|Test sırasında ya da kullanılmayan uçta boruyu kapatan parçadır.|Test bitince unutulan tapa, devreye almada su gelmemesine yol açar; listeleyin.
+en|Blanking plug|A fitting that closes a pipe end for testing or when unused.|List them: one forgotten after testing leaves an outlet dry.
+de|Blindstopfen|Verschluss eines Rohrendes für Prüfung oder Reserve.|Liste führen; vergessene Stopfen blockieren später.
+fr|Bouchon d’obturation|Pièce fermant une extrémité pour essai ou attente.|Tenez une liste pour n’en oublier aucun.
+es|Tapón ciego|Pieza que cierra un extremo para prueba o reserva.|Haga lista para no olvidar ninguno.
+ar|السدادة|قطعة تغلق طرف الأنبوب للاختبار أو عند عدم استعماله.|دوّنها في قائمة حتى لا تنسى بعد الاختبار.
+ru|Заглушка|Деталь, закрывающая конец трубы на время испытания.|Ведите список, чтобы ни одну не забыть.

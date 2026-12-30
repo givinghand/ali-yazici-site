@@ -8,6 +8,7 @@ import { MALZEME } from './malzeme';
 import { YAPIM } from './yapim';
 import { TERMS } from '../sozluk';
 import type { Genel } from './tip';
+import KISA from '../terim-kisa.json' with { type: 'json' };
 import OTO from '../otomatik.json' with { type: 'json' };
 // Haftalık içerik üretiminin eklediği terimler (src/data/otomatik.json)
 const OTOMATIK = (OTO.terimler as any[]).map((t): Genel => { const [ad, soru, tan, u, n, p, h, f] = t.dil.tr; return { id: t.id, g: t.g, ad, soru: soru || undefined, tan, u, n, p, h, f, b: t.b }; });
@@ -24,4 +25,4 @@ export const GENEL: Genel[] = [...ZEMIN, ...BETON, ...STATIK, ...MIMARI, ...IMAR
 export const genel = (id: string) => GENEL.find((x) => x.id === id);
 
 // Sözlükteki bütün terimlerin kimlikleri
-export const TUM = [...TERMS.map((t) => t.id), ...GENEL.map((t) => t.id)];
+export const TUM = [...TERMS.map((t) => t.id), ...GENEL.map((t) => t.id), ...KISA.terimler.map((t) => t.id)];

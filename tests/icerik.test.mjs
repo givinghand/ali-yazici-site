@@ -125,11 +125,13 @@ test('sözlük: her terimin konusu ve 7 dilde çizimi var; malzeme gruplarının
   const { SOZLUK, MALZEME, terimYeri } = await import('../src/data/sozluk-konu.ts');
   const { GRUP_EN, TERIM_EN } = await import('../src/data/adresler.ts');
   const DIL = ['tr', 'en', 'de', 'fr', 'es', 'ar', 'ru'];
+  const KISA = JSON.parse(readFileSync(new URL('../src/data/terim-kisa.json', import.meta.url), 'utf8'));
+  const cizimi = Object.fromEntries(KISA.terimler.map((t) => [t.id, t.ciz]));
   const hepsi = Object.keys(TERIM_EN), konulu = new Set(SOZLUK.flatMap((k) => k.alt.flatMap((a) => a.t)));
   assert.deepEqual([...konulu].filter((id) => !hepsi.includes(id)), []);
   for (const id of hepsi) {
     assert.ok(terimYeri(id).alt, id);
-    for (const d of DIL) for (const u of ['svg', 'png']) assert.ok(existsSync(new URL(`../public/sozluk/${d === 'tr' ? '' : d + '/'}${id}.${u}`, import.meta.url)), `${d} ${id}.${u}`);
+    for (const d of DIL) for (const u of ['svg', 'png']) assert.ok(existsSync(new URL(`../public/sozluk/${d === 'tr' ? '' : d + '/'}${cizimi[id] ?? id}.${u}`, import.meta.url)), `${d} ${id}.${u}`);
   }
   assert.deepEqual(MALZEME.alt.map((a) => a.id).sort(), Object.keys(GRUP_EN).sort());
   const tr = (await import('../src/data/malzeme/tr.ts')).M;
@@ -140,4 +142,7 @@ test('sözlük: her terimin konusu ve 7 dilde çizimi var; malzeme gruplarının
       for (const [id] of M[a.id][3]) assert.ok(hepsi.includes(id), id);
     }
   }
+  // Çizim altındaki terim listesinde her kimliğin bir sözlük sayfası var
+  for (const id of Object.values(KISA.cizim).flat()) assert.ok(hepsi.includes(id), `cizim-terim.txt: ${id}`);
+  assert.equal(new Set(Object.values(TERIM_EN)).size, hepsi.length, 'yinelenen İngilizce adres');
 });

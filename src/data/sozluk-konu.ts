@@ -1,4 +1,5 @@
 import OTO from './otomatik.json' with { type: 'json' };
+import KISA from './terim-kisa.json' with { type: 'json' };
 // Sözlüğün konu ağacı: ana konu → alt konu → terimler. Konu adları yazılarla ortaktır (kategoriler.ts);
 // yalnız sözlükte olan konular burada eklenir. Bir terim birden çok alt konuda durabilir.
 // 'malzeme' alt konularının ayrı sayfası vardır (/sozluk/yapi-malzemeleri/<ad>, metni malzeme/ klasöründe).
@@ -78,6 +79,8 @@ export const SOZLUK: SozlukKonu[] = [
 // Haftalık içerik üretiminin eklediği terimler kendi alt konusuna yerleşir
 const bul = (yol: string) => { const [k, x] = yol.split('/'); return SOZLUK.find((y) => y.id === k)?.alt.find((y) => y.id === x); };
 for (const t of OTO.terimler as { id: string; konu: string }[]) bul(t.konu)?.t.push(t.id);
+// Kısa maddeler (kisa.json); ilk konu asıl yeridir
+for (const t of KISA.terimler) for (const k of t.konu) { const y = bul(k); if (!y) throw new Error(`"${t.id}" için olmayan alt konu: ${k}`); y.t.push(t.id); }
 // Malzemelerin asıl yeri malzeme grubudur; öbür terimlerin asıl yeri ilk yazıldığı alt konudur
 const YER = new Map<string, { konu: SozlukKonu; alt: SozlukAlt }>();
 for (const konu of [...SOZLUK].sort((x, y) => +(y.id === 'malzeme') - +(x.id === 'malzeme'))) for (const alt of konu.alt) for (const id of alt.t) if (!YER.has(id)) YER.set(id, { konu, alt });

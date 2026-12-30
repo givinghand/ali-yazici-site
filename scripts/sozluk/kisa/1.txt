@@ -1,0 +1,312 @@
+@asmolen-dolgu-blogu betonarme/eleman hollow-filler-block
+tr|Asmolen dolgu bloğu|Asmolen döşemede dişlerin arasını dolduran hafif bloktur.|Taşıyıcı sayılmaz; dökümden önce kırık blokları değiştirin, yoksa beton boşluğa akar.
+en|Hollow filler block|A light block that fills the space between the ribs of a ribbed slab.|It carries no load; replace broken blocks before pouring, or concrete runs into the voids.
+de|Deckenfüllstein|Leichter Stein, der bei der Rippendecke den Raum zwischen den Rippen füllt.|Er trägt nicht mit; gebrochene Steine vor dem Betonieren tauschen.
+fr|Entrevous|Bloc léger qui remplit l’espace entre les nervures d’un plancher.|Il n’est pas porteur ; remplacez les blocs cassés avant le coulage.
+es|Bovedilla|Bloque ligero que rellena el espacio entre los nervios de un forjado.|No es resistente; cambie las piezas rotas antes de hormigonar.
+ar|طوب الهوردي|كتلة خفيفة تملأ الفراغ بين أعصاب السقف.|لا تحمل أحمالًا؛ استبدل المكسور قبل الصب.
+ru|Блок-вкладыш|Лёгкий блок, заполняющий пространство между рёбрами перекрытия.|Он не несущий; разбитые блоки замените до бетонирования.
+@doseme-disi betonarme/eleman slab-rib
+tr|Döşeme dişi (nervür)|Asmolen ve kaset döşemede yükü kirişe taşıyan dar betonarme kiriştir.|Diş donatısının paspayı en kolay kaybedilen yerdir; blokları koymadan takozları kontrol edin.
+en|Slab rib|A narrow reinforced concrete beam carrying load to the main beams in ribbed and waffle slabs.|Cover to rib bars is easily lost; check spacers before the blocks go in.
+de|Deckenrippe|Schmaler Stahlbetonbalken in Rippen- und Kassettendecken, der die Last zu den Trägern leitet.|Die Betondeckung geht leicht verloren; Abstandhalter vorher prüfen.
+fr|Nervure de plancher|Petite poutre en béton armé qui transmet la charge aux poutres.|L’enrobage se perd vite ; vérifiez les cales avant les entrevous.
+es|Nervio de forjado|Viga estrecha de hormigón armado que lleva la carga a las vigas.|El recubrimiento se pierde con facilidad; revise los separadores antes.
+ar|عصب السقف|كمرة خرسانية ضيقة تنقل الحمل إلى الكمرات الرئيسية.|يسهل فقدان الغطاء الخرساني لحديده؛ افحص المباعدات قبل وضع الطوب.
+ru|Ребро перекрытия|Узкая железобетонная балка, передающая нагрузку на ригели.|Защитный слой легко теряется; проверьте фиксаторы до укладки блоков.
+@tabla-betonu betonarme/beton topping-slab
+tr|Tabla betonu|Dolgu blokları ve dişlerin üstüne dişlerle birlikte dökülen ince plaktır.|Kalınlığı projeden küçük kalmasın; mastar kotlarını dökümden önce verin.
+en|Topping slab|The thin plate cast with the ribs on top of the filler blocks.|Do not fall below design thickness; set screed levels before the pour.
+de|Aufbeton|Dünne Platte, die mit den Rippen über den Füllsteinen betoniert wird.|Planungsdicke einhalten; Höhenmarken vorher setzen.
+fr|Dalle de compression|Dalle mince coulée avec les nervures au-dessus des entrevous.|Respectez l’épaisseur ; fixez les repères avant le coulage.
+es|Capa de compresión|Losa delgada que se hormigona con los nervios sobre las bovedillas.|No baje del espesor; marque los niveles antes de hormigonar.
+ar|بلاطة التغطية|بلاطة رقيقة تصب مع الأعصاب فوق الطوب.|لا تقل عن سمك التصميم؛ حدد المناسيب قبل الصب.
+ru|Монолитная плита поверх вкладышей|Тонкая плита, бетонируемая вместе с рёбрами поверх блоков.|Толщина не меньше проектной; отметки выставляйте заранее.
+@kalip betonarme/kalip formwork
+tr|Kalıp|Taze betona şeklini veren ve beton dayanım kazanana kadar onu taşıyan geçici yapıdır.|Dökümden önce ek yerlerini, dikmeleri ve kotu kontrol edin; döküm başladıktan sonra düzeltmek zordur.
+en|Formwork|The temporary structure that shapes fresh concrete and holds it until it gains strength.|Check joints, props and levels before the pour; fixing them later is hard.
+de|Schalung|Temporäre Konstruktion, die dem Frischbeton die Form gibt und ihn trägt.|Stöße, Stützen und Höhen vor dem Betonieren prüfen.
+fr|Coffrage|Ouvrage provisoire qui donne sa forme au béton frais et le porte jusqu’au durcissement.|Contrôlez joints, étais et niveaux avant de couler.
+es|Encofrado|Estructura provisional que da forma al hormigón fresco y lo sostiene.|Revise juntas, puntales y niveles antes de hormigonar.
+ar|القالب (الشدة)|منشأ مؤقت يعطي الخرسانة الطرية شكلها ويحملها حتى تكتسب المقاومة.|افحص الوصلات والدعامات والمناسيب قبل الصب.
+ru|Опалубка|Временная конструкция, придающая свежему бетону форму и удерживающая его.|Стыки, стойки и отметки проверьте до бетонирования.
+@engelli-park-yeri mimari/cevre accessible-parking-space
+tr|Engelli park yeri|Tekerlekli sandalyeyle inip binmeye yetecek genişlikte ayrılmış park yeridir.|Girişe en yakın, eğimsiz yere koyun; yanındaki boşluğu başka araca vermeyin.
+en|Accessible parking space|A reserved space wide enough to get in and out with a wheelchair.|Place it nearest the entrance on level ground and keep the side clearance free.
+de|Behindertenparkplatz|Reservierter Stellplatz, breit genug zum Aussteigen mit Rollstuhl.|Nahe am Eingang und eben anordnen; die Seitenfläche freihalten.
+fr|Place de stationnement adaptée|Place réservée assez large pour monter et descendre en fauteuil.|Près de l’entrée, sur sol plat, bande latérale libre.
+es|Plaza de aparcamiento accesible|Plaza reservada con anchura para subir y bajar con silla de ruedas.|Junto a la entrada, sin pendiente, con el lateral libre.
+ar|موقف ذوي الإعاقة|موقف مخصص بعرض يسمح بالصعود والنزول بالكرسي المتحرك.|ضعه قرب المدخل على أرض مستوية وأبقِ الفراغ الجانبي خاليًا.
+ru|Парковочное место для инвалидов|Выделенное место, достаточно широкое для посадки с коляской.|Размещайте у входа на ровном участке, боковой проход не занимайте.
+@manevra-yolu mimari/cevre driving-aisle
+tr|Manevra yolu|Otoparkta araçların park yerine girip çıkarken kullandığı yoldur.|Dar kalırsa park yeri ölçüsü doğru olsa da araç giremez; kolon yerlerini bununla birlikte kontrol edin.
+en|Driving aisle|The lane vehicles use to manoeuvre into and out of parking spaces.|If too narrow, even correct spaces are unusable; check column positions with it.
+de|Fahrgasse|Fahrbahn, über die Fahrzeuge ein- und ausparken.|Ist sie zu schmal, nützen richtige Stellplatzmaße nichts; Stützenlage mitprüfen.
+fr|Allée de circulation|Voie utilisée pour entrer et sortir des places.|Trop étroite, elle rend les places inutilisables ; vérifiez les poteaux.
+es|Calle de maniobra|Vía que usan los vehículos para entrar y salir de las plazas.|Si es estrecha no se puede aparcar; revise también los pilares.
+ar|ممر المناورة|الممر الذي تستخدمه السيارات للدخول إلى المواقف والخروج منها.|إذا كان ضيقًا تعذر الوقوف؛ راجع مواقع الأعمدة معه.
+ru|Проезд на парковке|Полоса, по которой машины заезжают на места и выезжают.|Если он узкий, места не используются; колонны проверяйте вместе с ним.
+@ayrik-nizam imar/arsa detached-building-order
+tr|Ayrık nizam|Binanın 4 yanında komşu parsele mesafe bırakılan yapı düzenidir.|Bahçe mesafeleri imar durumu belgesinde yazar; yerleşimi onunla karşılaştırın.
+en|Detached building order|A layout where the building keeps a distance from neighbouring plots on all 4 sides.|The setbacks are in the zoning certificate; check the layout against it.
+de|Offene Bauweise (freistehend)|Bebauung mit Abstand zum Nachbargrundstück an allen 4 Seiten.|Abstandsflächen stehen in der baurechtlichen Auskunft.
+fr|Implantation isolée|Bâtiment en retrait des parcelles voisines sur les 4 côtés.|Les reculs figurent au certificat d’urbanisme.
+es|Edificación aislada|El edificio guarda distancia a las parcelas vecinas por los 4 lados.|Los retranqueos figuran en la cédula urbanística.
+ar|النظام المنفصل|يترك المبنى مسافة عن القطع المجاورة من الجهات الأربع.|مسافات الارتداد مذكورة في وثيقة التنظيم.
+ru|Отдельно стоящая застройка|Здание отступает от соседних участков со всех 4 сторон.|Отступы указаны в градостроительной справке.
+@bitisik-nizam imar/arsa attached-building-order
+tr|Bitişik nizam|Binanın komşu parseldeki binaya yan duvarından yaslandığı yapı düzenidir.|Kazıdan önce komşu temelin derinliğini öğrenin; iksa gerekebilir.
+en|Attached building order|A layout where the building shares a side line with the next building.|Learn the depth of the neighbour’s foundation before digging; shoring may be needed.
+de|Geschlossene Bauweise|Das Gebäude schließt seitlich an das Nachbarhaus an.|Vor dem Aushub die Fundamenttiefe des Nachbarn klären.
+fr|Implantation mitoyenne|Le bâtiment s’adosse par le côté au bâtiment voisin.|Avant de terrasser, renseignez-vous sur la fondation voisine.
+es|Edificación adosada|El edificio se apoya lateralmente contra el de la parcela vecina.|Antes de excavar averigüe la profundidad del cimiento vecino.
+ar|النظام المتلاصق|يلتصق المبنى جانبيًا بمبنى القطعة المجاورة.|اعرف عمق أساس الجار قبل الحفر.
+ru|Примыкающая застройка|Здание боковой стеной примыкает к соседнему дому.|До копки узнайте глубину соседского фундамента.
+@blok-nizam imar/arsa block-building-order
+tr|Blok nizam|Birkaç binanın ortak bir kütle oluşturduğu, 2 ucunda boşluk kalan yapı düzenidir.|Ortak duvar ve dilatasyon detayını komşu parsel sahipleriyle baştan netleştirin.
+en|Block building order|Several buildings forming one mass, open only at the 2 ends.|Agree party wall and movement joint details with neighbours early.
+de|Blockbauweise|Mehrere Gebäude bilden einen Baukörper mit Abstand nur an den 2 Enden.|Kommunwand und Trennfuge früh abstimmen.
+fr|Implantation en bande|Plusieurs bâtiments forment un volume, dégagé aux 2 extrémités.|Réglez tôt le mur mitoyen et le joint de dilatation.
+es|Edificación en bloque|Varios edificios forman un volumen, libre solo en los 2 extremos.|Acuerde pronto el muro medianero y la junta.
+ar|نظام الكتلة|عدة مبانٍ تشكل كتلة واحدة مع فراغ عند الطرفين.|اتفق مبكرًا على الجدار المشترك وفاصل التمدد.
+ru|Блокированная застройка|Несколько зданий образуют один объём с разрывом на 2 торцах.|Общую стену и деформационный шов согласуйте заранее.
+@kaba-alci malzeme/siva-ve-boya,mimari/ince undercoat-gypsum-plaster
+tr|Kaba alçı|Duvar yüzeyini düzlemek için ilk ve kalın kat olarak sürülen alçıdır.|Duvarı tozdan arındırıp nemlendirin; donmaya başlamış harca su katmayın.
+en|Undercoat gypsum plaster|The first, thick gypsum coat used to level a wall.|Remove dust and dampen the wall; never add water to a setting mix.
+de|Gipsunterputz|Erste, dicke Gipsschicht zum Ebnen der Wand.|Untergrund entstauben und anfeuchten; steifen Mörtel nicht auffrischen.
+fr|Plâtre de dégrossissage|Première couche épaisse qui dresse la surface du mur.|Dépoussiérez et humidifiez ; pas d’eau dans un plâtre qui prend.
+es|Yeso grueso|Primera capa gruesa de yeso para dejar plana la pared.|Limpie y humedezca; no añada agua a masa que ya fragua.
+ar|جص الطبقة الأولى|الطبقة الأولى السميكة من الجص لتسوية الجدار.|أزل الغبار ورطّب الجدار؛ لا تضف ماءً إلى خلطة بدأت تتصلب.
+ru|Черновой гипсовый слой|Первый толстый слой гипсовой штукатурки, выравнивающий стену.|Обеспыльте и увлажните; не доливайте воду в схватывающийся раствор.
+@saten-alci malzeme/siva-ve-boya,mimari/ince finishing-gypsum-plaster
+tr|Saten alçı|Kaba alçının üstüne boyaya hazır pürüzsüz yüzey için çekilen ince alçıdır.|Alt kat kurumadan sürmeyin; zımparadan sonra tozu alıp astarlayın.
+en|Finishing plaster|A thin gypsum coat over the undercoat giving a smooth, paint-ready surface.|Wait for the undercoat to dry; remove sanding dust and prime.
+de|Gipsfeinputz|Dünne Gipsschicht über dem Unterputz für eine streichfertige Fläche.|Erst auf trockenem Unterputz; nach dem Schleifen grundieren.
+fr|Plâtre de finition|Fine couche sur le dégrossi, pour une surface prête à peindre.|Attendez le séchage ; dépoussiérez puis appliquez l’impression.
+es|Yeso fino|Capa delgada sobre el yeso grueso, lista para pintar.|No sobre base húmeda; tras lijar quite el polvo e imprime.
+ar|جص التشطيب|طبقة رقيقة فوق الأولى تعطي سطحًا أملس جاهزًا للدهان.|لا تضعها قبل جفاف ما تحتها؛ أزل الغبار ثم ضع الأساس.
+ru|Финишная гипсовая шпаклёвка|Тонкий слой поверх чернового под покраску.|Не наносите по сырому; после шлифовки обеспыльте и загрунтуйте.
+@boya-astari malzeme/siva-ve-boya,mimari/ince primer
+tr|Boya astarı|Boyadan önce yüzeyin emiciliğini dengeleyen ve tutunmayı sağlayan ilk kattır.|Astarsız alçıda boya lekeli kurur; astarın kuruma süresini kutudan okuyun.
+en|Primer|The first coat that evens absorption and helps paint bond.|Paint on unprimed gypsum dries patchy; follow the drying time on the tin.
+de|Grundierung|Erster Anstrich, der die Saugfähigkeit ausgleicht und die Haftung verbessert.|Ohne Grundierung trocknet Farbe auf Gips fleckig.
+fr|Impression|Première couche qui régularise l’absorption et assure l’accrochage.|Sans elle, la peinture sèche par taches sur plâtre.
+es|Imprimación|Primera capa que iguala la absorción y mejora la adherencia.|Sin ella la pintura seca a manchas sobre yeso.
+ar|دهان الأساس|الطبقة الأولى التي توحد الامتصاص وتساعد الدهان على الالتصاق.|يجف الدهان على الجص دون أساس ببقع.
+ru|Грунтовка|Первый слой, выравнивающий впитывание и улучшающий сцепление.|Без грунта краска на гипсе сохнет пятнами.
+@mala santiye/ekipman trowel
+tr|Mala|Harç ve alçıyı sürmek ve düzeltmek için kullanılan yassı el aletidir.|İş bitince harç kurumadan yıkayın; kenarı bozulan mala yüzeyde iz bırakır.
+en|Trowel|A flat hand tool for spreading and smoothing mortar and plaster.|Wash it before mortar sets; a damaged edge leaves marks.
+de|Kelle|Flaches Handwerkzeug zum Auftragen und Glätten von Mörtel und Putz.|Vor dem Erhärten reinigen; schadhafte Kanten hinterlassen Spuren.
+fr|Truelle|Outil plat pour appliquer et lisser mortier et plâtre.|Lavez-la avant la prise ; un bord abîmé marque la surface.
+es|Llana y paleta|Herramienta plana para extender y alisar mortero y yeso.|Lávela antes de que endurezca; un canto dañado deja marcas.
+ar|المالج|أداة يدوية مسطحة لفرد المونة والجص وتسويتهما.|اغسله قبل تصلب المونة؛ حافته التالفة تترك آثارًا.
+ru|Мастерок|Плоский ручной инструмент для нанесения и разравнивания раствора.|Мойте до схватывания; повреждённая кромка оставляет следы.
+@harc malzeme/harc-ve-dolgu mortar
+tr|Harç|Bağlayıcı, ince kum ve suyun karışımıdır; örme, sıva ve döşeme işlerinde kullanılır.|Kullanacağınız kadar hazırlayın; prizi başlayan harcı tekrar sulandırmayın.
+en|Mortar|A mix of binder, fine sand and water for masonry, plaster and flooring.|Mix only what you can use; do not re-temper setting mortar.
+de|Mörtel|Gemisch aus Bindemittel, Sand und Wasser für Mauerwerk, Putz und Boden.|Nur so viel anmischen, wie verarbeitet wird; nicht nachwässern.
+fr|Mortier|Mélange de liant, sable fin et eau pour maçonnerie, enduit et sols.|Gâchez la quantité utile ; ne remouillez pas un mortier qui prend.
+es|Mortero|Mezcla de conglomerante, arena y agua para fábrica, revoco y solados.|Prepare solo lo que use; no reamase mortero que ya fragua.
+ar|المونة|خليط من مادة رابطة ورمل ناعم وماء للبناء واللياسة والتبليط.|حضّر قدر ما ستستخدم؛ لا تعد ترطيب مونة بدأت تشك.
+ru|Раствор|Смесь вяжущего, песка и воды для кладки, штукатурки и полов.|Замешивайте столько, сколько выработаете.
+@temel-kirisi zemin/temel tie-beam
+tr|Temel kirişi (bağ kirişi)|Temelleri birbirine bağlayıp birlikte hareket etmelerini sağlayan betonarme kiriştir.|Kolon filizlerinin kirişle çakıştığı düğümde etriyeleri atlamayın.
+en|Tie beam|A reinforced concrete beam linking foundations so they move together.|Do not skip stirrups at the node where column starters cross.
+de|Fundamentbalken (Zerrbalken)|Stahlbetonbalken, der Fundamente verbindet.|Am Knoten mit den Anschlusseisen die Bügel nicht weglassen.
+fr|Longrine|Poutre en béton armé qui relie les fondations.|Ne supprimez pas les cadres au nœud traversé par les attentes.
+es|Viga de atado|Viga de hormigón armado que une las zapatas.|No omita estribos en el nudo de las esperas.
+ar|ميدة الربط|كمرة خرسانية تربط الأساسات لتتحرك معًا.|لا تترك الكانات عند عقدة أشاير الأعمدة.
+ru|Фундаментная балка (связь)|Железобетонная балка, соединяющая фундаменты.|Не пропускайте хомуты в узле с выпусками колонн.
+@ampatman zemin/temel footing-projection
+tr|Ampatman|Temelin, üstündeki duvar ya da kolondan yana taşan kısmıdır.|Taşma yükü zemine yayar; kazıda bu genişliği ve çalışma payını birlikte hesaplayın.
+en|Footing projection|The part of a footing extending beyond the wall or column above.|It spreads load into the soil; allow for it and working space when digging.
+de|Fundamentüberstand|Teil des Fundaments, der über Wand oder Stütze hinausragt.|Er verteilt die Last; beim Aushub samt Arbeitsraum berücksichtigen.
+fr|Débord de semelle|Partie de la semelle qui dépasse du mur ou du poteau.|Il répartit la charge ; prévoyez-le au terrassement.
+es|Vuelo de la zapata|Parte de la zapata que sobresale del muro o pilar.|Reparte la carga; inclúyalo al excavar.
+ar|بروز الأساس|الجزء من الأساس الممتد خارج الجدار أو العمود.|يوزع الحمل على التربة؛ احسبه مع فراغ العمل.
+ru|Свес подошвы фундамента|Часть фундамента, выступающая за стену или колонну.|Распределяет нагрузку; учитывайте при копке.
+@kazik-basligi zemin/temel pile-cap
+tr|Kazık başlığı|Kazıkların üstünü birleştirip kolon yükünü aralarında paylaştıran betonarme bloktur.|Başlığı dökmeden kazık başındaki bozuk betonu kırıp donatıyı temizleyin.
+en|Pile cap|A reinforced concrete block joining pile heads and sharing the column load.|Break back weak concrete at pile heads and clean the bars before casting.
+de|Pfahlkopfplatte|Stahlbetonkörper, der Pfahlköpfe verbindet und die Stützenlast verteilt.|Minderwertigen Pfahlkopfbeton vorher abstemmen.
+fr|Chevêtre sur pieux|Massif qui réunit les têtes de pieux et répartit la charge.|Recépez les pieux et nettoyez les aciers avant de couler.
+es|Encepado|Bloque que une las cabezas de pilotes y reparte la carga del pilar.|Descabece el pilote y limpie la armadura antes.
+ar|هامة الخوازيق|كتلة مسلحة تجمع رؤوس الخوازيق وتوزع حمل العمود.|كسّر الخرسانة الضعيفة ونظّف الحديد قبل الصب.
+ru|Ростверк (оголовок свай)|Железобетонный блок, объединяющий головы свай.|Срубите слабый бетон и очистите арматуру до бетонирования.
+@cevre-surtunmesi zemin/zemin shaft-friction
+tr|Çevre sürtünmesi|Kazığın yan yüzeyi ile zemin arasındaki sürtünmeyle taşınan yük payıdır.|Delik açık bekledikçe sürtünme azalır; delgi ile betonu aynı gün bitirin.
+en|Shaft friction|The share of load a pile carries by friction along its side.|An open bore loses friction; drill and concrete the same day.
+de|Mantelreibung|Lastanteil, den ein Pfahl über den Mantel abträgt.|Offene Bohrlöcher verlieren Reibung; am selben Tag betonieren.
+fr|Frottement latéral|Part de la charge transmise par frottement le long du fût.|Forez et bétonnez le même jour.
+es|Rozamiento por fuste|Carga que el pilote transmite por fricción lateral.|Perfore y hormigone el mismo día.
+ar|الاحتكاك الجانبي|جزء الحمل الذي ينقله الخازوق بالاحتكاك الجانبي.|احفر وصب في اليوم نفسه.
+ru|Боковое трение сваи|Доля нагрузки, передаваемая трением боковой поверхности.|Бурите и бетонируйте в один день.
+@uc-direnci zemin/zemin end-bearing
+tr|Uç direnci|Kazığın ucunun sağlam tabakaya basarak taşıdığı yük payıdır.|Betondan önce delik tabanındaki çamuru temizletin; yumuşak dip oturma yapar.
+en|End bearing|The share of load carried by the pile tip on a firm layer.|Clean the bore base before concreting; soft debris causes settlement.
+de|Spitzendruck|Lastanteil, den der Pfahlfuß auf eine tragfähige Schicht abgibt.|Bohrlochsohle vor dem Betonieren reinigen.
+fr|Résistance de pointe|Part de la charge transmise par la pointe à une couche résistante.|Curez le fond du forage avant bétonnage.
+es|Resistencia por punta|Carga que la punta transmite a un estrato firme.|Limpie el fondo antes de hormigonar.
+ar|مقاومة الارتكاز|جزء الحمل الذي ينقله طرف الخازوق إلى طبقة صلبة.|نظّف قاع الحفرة قبل الصب.
+ru|Сопротивление под остриём|Доля нагрузки, передаваемая концом сваи на прочный слой.|До бетонирования очистите забой.
+@zemin-sinifi zemin/zemin site-class
+tr|Zemin sınıfı|Zeminin deprem ve temel tasarımında kullanılan, etütle belirlenen sınıfıdır.|Statik projedeki sınıfın etüt raporundakiyle aynı olduğunu kontrol edin.
+en|Site class|The soil category set by investigation and used in seismic and foundation design.|Check that the class in the design matches the soil report.
+de|Baugrundklasse|Durch Untersuchung bestimmte Bodenklasse für die Bemessung.|Prüfen, ob Statik und Bodengutachten übereinstimmen.
+fr|Classe de sol|Catégorie issue de l’étude, utilisée pour le calcul.|Vérifiez la concordance avec le rapport de sol.
+es|Clase de suelo|Categoría obtenida del estudio y usada en el cálculo.|Compruebe que coincide con el informe geotécnico.
+ar|صنف التربة|تصنيف يحدد بالاستكشاف ويستخدم في التصميم.|تأكد من تطابقه مع تقرير التربة.
+ru|Категория грунта|Класс грунта по изысканиям, используемый в расчётах.|Сверьте расчёт с отчётом изысканий.
+@proje-kotu santiye/olcum design-level
+tr|Proje kotu|Bir noktanın projede belirlenmiş yükseklik değeridir.|Sahada sabit bir röper alın; her ekip kotu aynı noktadan taşısın.
+en|Design level|The height the design gives to a point.|Fix one benchmark and have every crew transfer levels from it.
+de|Sollhöhe|Im Plan festgelegte Höhe eines Punktes.|Einen festen Höhenpunkt anlegen, von dem alle ausgehen.
+fr|Cote projet|Altitude fixée par les plans pour un point.|Partez tous d’un même repère fixe.
+es|Cota de proyecto|Altura que el proyecto fija para un punto.|Que todas las cuadrillas partan de la misma referencia.
+ar|المنسوب التصميمي|ارتفاع النقطة كما يحدده المشروع.|ثبّت نقطة مرجعية ولتنقل جميع الفرق منها.
+ru|Проектная отметка|Высота точки, заданная проектом.|Все бригады переносят отметки от одного репера.
+@paspayi-takozu betonarme/donati cover-spacer
+tr|Paspayı takozu|Donatıyı kalıptan istenen mesafede tutan küçük beton ya da plastik parçadır.|Taş ve tuğla parçası takoz yerine geçmez; ezilen takozları dökümden önce değiştirin.
+en|Cover spacer|A small concrete or plastic piece holding bars at the required distance from the form.|Stones and brick bits are no substitute; replace crushed spacers.
+de|Abstandhalter|Kleines Teil, das die Bewehrung im Sollabstand zur Schalung hält.|Steine sind kein Ersatz; zerdrückte Halter tauschen.
+fr|Cale d’enrobage|Petite pièce qui tient les aciers à distance du coffrage.|Les cailloux ne conviennent pas ; remplacez les cales écrasées.
+es|Separador de recubrimiento|Pieza que mantiene la armadura a la distancia debida.|Las piedras no sirven; cambie los separadores aplastados.
+ar|مباعد الغطاء الخرساني|قطعة صغيرة تبقي الحديد على المسافة المطلوبة من القالب.|لا تغني الحجارة عنه؛ استبدل المهشم قبل الصب.
+ru|Фиксатор защитного слоя|Деталь, удерживающая арматуру на расстоянии от опалубки.|Камни не годятся; раздавленные замените.
+@cakil-filtre zemin/drenaj gravel-filter
+tr|Çakıl filtre|Suyu geçirirken zemin tanelerini tutan, drenaj borusu çevresine konan çakıl tabakasıdır.|İçine toprak karıştırmadan serin ve geotekstille sarın; yoksa birkaç yılda tıkanır.
+en|Gravel filter|A gravel layer round a drain that passes water and holds back soil.|Keep soil out and wrap it in geotextile, or it clogs in a few years.
+de|Kiesfilter|Kiesschicht ums Dränrohr, die Wasser durchlässt und Boden zurückhält.|Sauber einbauen und mit Geotextil ummanteln.
+fr|Filtre en gravier|Gravier autour du drain qui laisse passer l’eau et retient le sol.|Sans terre et enveloppé de géotextile, sinon il se colmate.
+es|Filtro de grava|Grava alrededor del dren que deja pasar el agua y retiene el terreno.|Sin tierra y envuelto en geotextil o se colmatará.
+ar|مرشح الحصى|طبقة حصى حول أنبوب التصريف تمرر الماء وتحجز التربة.|امنع اختلاطه بالتراب ولفه بالجيوتكستيل.
+ru|Гравийный фильтр|Слой гравия вокруг дрены, пропускающий воду и держащий грунт.|Без примеси земли и в геотекстиле, иначе заилится.
+@geri-dolgu zemin/kazi backfill
+tr|Geri dolgu|Temel ve perde yapıldıktan sonra kazı boşluğunun yeniden doldurulmasıdır.|Tabaka tabaka serip sıkıştırın; yalıtımın önüne koruma koymadan dolgu yapmayın.
+en|Backfill|Material placed back into the excavation after foundations and walls.|Compact in layers and protect the waterproofing first.
+de|Hinterfüllung|Wiederverfüllen des Arbeitsraums nach Fundament- und Wandbau.|Lagenweise verdichten; Abdichtung vorher schützen.
+fr|Remblai|Remise en place de matériau après les fondations et voiles.|Compactez par couches après avoir protégé l’étanchéité.
+es|Relleno|Material que se repone en la excavación tras cimientos y muros.|Compacte por tongadas protegiendo antes la impermeabilización.
+ar|الردم الخلفي|إعادة ملء فراغ الحفر بعد الأساسات والجدران.|ادمك على طبقات واحمِ العزل قبل ذلك.
+ru|Обратная засыпка|Возврат грунта в котлован после фундаментов и стен.|Уплотняйте слоями, защитив гидроизоляцию.
+@kum zemin/zemin sand
+tr|Kum|0,063–2 mm arasındaki tanelerden oluşan, taneleri birbirine yapışmayan zemin ve agregadır.|Kazıda dik durmaz; şev verin ya da iksa yapın.
+en|Sand|Soil and aggregate of 0.063–2 mm grains that do not stick together.|It will not stand vertically; slope or shore the cut.
+de|Sand|Boden und Gesteinskörnung mit Körnern von 0,063–2 mm ohne Bindung.|Steht nicht senkrecht; abböschen oder verbauen.
+fr|Sable|Sol et granulat à grains de 0,063 à 2 mm sans cohésion.|Il ne tient pas vertical ; talutez ou blindez.
+es|Arena|Suelo y árido de granos de 0,063–2 mm sin cohesión.|No se sostiene en vertical; dé talud o entibe.
+ar|الرمل|تربة وركام بحبيبات 0.063–2 مم لا تتماسك.|لا يقف رأسيًا؛ اعمل ميلًا أو دعّم.
+ru|Песок|Грунт с зёрнами 0,063–2 мм без сцепления.|Вертикальный откос не держит: уклон или крепление.
+@kil zemin/zemin clay
+tr|Kil|Çok ince taneli, ıslanınca şişen ve kuruyunca büzülen yapışkan zemindir.|Temel tabanını yağışa açık bırakmayın; kazar kazmaz grobeton dökün.
+en|Clay|A very fine, sticky soil that swells when wet and shrinks when dry.|Do not leave a formation in the rain; blind it at once.
+de|Ton|Feinkörniger, bindiger Boden, der quillt und schrumpft.|Sohle nicht dem Regen aussetzen; sofort Sauberkeitsschicht einbringen.
+fr|Argile|Sol très fin et collant qui gonfle et se rétracte.|Ne laissez pas le fond à la pluie ; coulez le béton de propreté.
+es|Arcilla|Suelo muy fino y pegajoso que se hincha y retrae.|No deje el fondo a la lluvia; vierta pronto el hormigón de limpieza.
+ar|الطين|تربة دقيقة ولزجة تنتفخ بالبلل وتنكمش بالجفاف.|لا تترك قاع التأسيس للمطر؛ صب خرسانة النظافة فورًا.
+ru|Глина|Тонкий связный грунт, разбухающий и усыхающий.|Не оставляйте основание под дождём: сразу подбетонка.
+@sev zemin/kazi slope
+tr|Şev|Kazı ya da dolgu kenarına verilen eğimli yüzeydir.|Güvenli eğim zemine göre değişir; şevin üst kenarına malzeme yığmayın.
+en|Slope|The inclined face given to the side of a cut or fill.|The safe angle depends on the soil; keep stockpiles off the crest.
+de|Böschung|Geneigte Fläche am Rand eines Einschnitts oder Damms.|Der sichere Winkel hängt vom Boden ab; an der Kante nichts lagern.
+fr|Talus|Face inclinée au bord d’un déblai ou remblai.|La pente sûre dépend du sol ; rien en crête.
+es|Talud|Cara inclinada en el borde de un desmonte o terraplén.|Depende del terreno; no acopie en la coronación.
+ar|الميل الجانبي|السطح المائل لجانب الحفر أو الردم.|تعتمد الزاوية الآمنة على التربة؛ لا تكدس قرب الحافة.
+ru|Откос|Наклонная грань выемки или насыпи.|Угол зависит от грунта; у бровки не складируйте.
+@bosluk-suyu-basinci zemin/zemin pore-water-pressure
+tr|Boşluk suyu basıncı|Zemin taneleri arasındaki suyun taşıdığı basınçtır.|Basınç yükseldikçe zemin dayanımı düşer; sıvılaşma ve oturma bununla açıklanır.
+en|Pore water pressure|The pressure carried by water in the voids between soil grains.|As it rises soil loses strength; it explains liquefaction and settlement.
+de|Porenwasserdruck|Druck des Wassers in den Poren des Bodens.|Steigt er, sinkt die Festigkeit; so erklärt sich Verflüssigung.
+fr|Pression interstitielle|Pression de l’eau dans les vides du sol.|Quand elle monte, le sol perd sa résistance.
+es|Presión intersticial|Presión del agua en los huecos del terreno.|Al subir reduce la resistencia; explica la licuación.
+ar|ضغط الماء المسامي|الضغط الذي يحمله الماء بين حبيبات التربة.|كلما ارتفع ضعفت التربة، وبه يفسر التميع.
+ru|Поровое давление|Давление воды в порах грунта.|С его ростом прочность падает: отсюда разжижение.
+@sondaj zemin/zemin borehole-drilling
+tr|Sondaj|Zemin tabakalarını tanımak ve numune almak için kuyu delme işidir.|Sondaj yeri binanın oturacağı alanda olmalı, derinliği temel kotunun yeterince altına inmeli.
+en|Borehole drilling|Drilling to identify soil layers and take samples.|Boreholes belong inside the footprint and must go well below formation.
+de|Bohrung|Abteufen eines Bohrlochs zur Erkundung und Probenahme.|Im Gebäudebereich und deutlich unter die Sohle bohren.
+fr|Sondage|Forage pour reconnaître les couches et prélever.|Dans l’emprise et bien sous le fond de fouille.
+es|Sondeo|Perforación para reconocer el terreno y tomar muestras.|En la huella del edificio y bien bajo la excavación.
+ar|الجسة|حفر بئر للتعرف على الطبقات وأخذ العينات.|ضمن مساحة المبنى وأعمق كثيرًا من منسوب التأسيس.
+ru|Бурение скважин|Бурение для изучения грунта и отбора проб.|В пятне здания и заметно глубже основания.
+@yeralti-suyu zemin/zemin,zemin/drenaj groundwater
+tr|Yeraltı suyu|Zemin boşluklarını dolduran, belirli bir seviyenin altında sürekli bulunan sudur.|Seviye mevsime göre değişir; yalıtımı ölçülen en yüksek seviyeye göre tasarlayın.
+en|Groundwater|Water permanently filling soil voids below a certain level.|The level varies by season; design waterproofing for the highest recorded.
+de|Grundwasser|Wasser, das die Bodenporen dauerhaft füllt.|Abdichtung auf den höchsten gemessenen Stand auslegen.
+fr|Nappe phréatique|Eau remplissant en permanence les vides du sol.|Dimensionnez sur le niveau le plus haut relevé.
+es|Agua subterránea|Agua que llena permanentemente los huecos del terreno.|Impermeabilice según el nivel máximo registrado.
+ar|المياه الجوفية|ماء يملأ فراغات التربة تحت منسوب معين.|صمم العزل على أعلى منسوب مسجل.
+ru|Грунтовые воды|Вода, постоянно заполняющая поры грунта.|Гидроизоляцию проектируйте на максимальный уровень.
+@zemin-numunesi zemin/zemin soil-sample
+tr|Zemin numunesi|Laboratuvar deneyi için sondajdan ya da çukurdan alınan zemin parçasıdır.|Etiketinde derinlik ve sondaj numarası yazmıyorsa sonuç kullanılamaz.
+en|Soil sample|Soil taken from a borehole or pit for laboratory testing.|Without depth and borehole number on its label, the result is useless.
+de|Bodenprobe|Aus Bohrung oder Schurf entnommenes Material für Laborversuche.|Ohne Tiefe und Bohrungsnummer ist das Ergebnis wertlos.
+fr|Échantillon de sol|Prélèvement pour essai en laboratoire.|Sans profondeur ni numéro, le résultat ne sert à rien.
+es|Muestra de suelo|Terreno tomado de sondeo o calicata para ensayo.|Sin profundidad ni número, el resultado no sirve.
+ar|عينة التربة|تربة تؤخذ من جسة أو حفرة للاختبار.|دون العمق ورقم الجسة تصبح النتيجة بلا فائدة.
+ru|Проба грунта|Образец из скважины или шурфа для испытаний.|Без глубины и номера скважины результат бесполезен.
+@toprak-itkisi zemin/kazi earth-pressure
+tr|Toprak itkisi|Zeminin istinat duvarına ve bodrum perdesine yaptığı yanal basınçtır.|Duvar arkasında su birikirse itki katlanır; drenajı mutlaka yapın.
+en|Earth pressure|The lateral force soil exerts on retaining and basement walls.|Water behind the wall multiplies it; always drain.
+de|Erddruck|Seitlicher Druck des Bodens auf Stütz- und Kellerwände.|Stauwasser vervielfacht die Last; immer dränen.
+fr|Poussée des terres|Pression latérale du sol sur les murs.|L’eau retenue la multiplie ; drainez toujours.
+es|Empuje de tierras|Presión lateral del terreno sobre muros.|El agua acumulada lo multiplica; drene siempre.
+ar|ضغط التربة الجانبي|قوة التربة الأفقية على الجدران الساندة وجدران القبو.|تجمع الماء خلف الجدار يضاعفها؛ نفذ التصريف.
+ru|Давление грунта|Боковое давление грунта на подпорные стены.|Вода за стеной многократно увеличивает нагрузку.
+@ankraj-kok-bolgesi zemin/kazi anchor-bond-length
+tr|Ankraj kök bölgesi|Zemin ankrajının yükü enjeksiyonla çevresindeki zemine aktardığı uç bölümdür.|Kök bölgesi kayma yüzeyinin gerisinde kalmalı; delgi boyunu yerinde kontrol edin.
+en|Anchor bond length|The grouted end of a ground anchor that transfers load to the soil.|It must lie behind the slip surface; verify the drilled length.
+de|Verankerungsstrecke|Verpresster Endbereich eines Ankers, der die Last einleitet.|Muss hinter der Gleitfläche liegen; Bohrlänge prüfen.
+fr|Scellement du tirant|Partie injectée qui transmet l’effort au terrain.|Au-delà de la surface de rupture ; contrôlez la longueur.
+es|Bulbo de anclaje|Tramo inyectado que transmite la carga al terreno.|Tras la superficie de deslizamiento; compruebe la longitud.
+ar|منطقة تثبيت الشداد|الطرف المحقون الذي ينقل الحمل إلى التربة.|يجب أن تقع خلف سطح الانزلاق.
+ru|Корень грунтового анкера|Инъецированный конец, передающий усилие грунту.|Должен быть за поверхностью скольжения.
+@sondaj-tiji zemin/kazi drill-rod
+tr|Sondaj tiji|Delgi ucunu döndüren ve enjeksiyonu taşıyan borulardır.|Jet grout’ta tijin çekiş hızı kolon çapını belirler; kaydını tutturun.
+en|Drill rod|The pipes that turn the bit and carry the grout down.|In jet grouting withdrawal speed sets the diameter; have it logged.
+de|Bohrgestänge|Rohre, die die Krone drehen und Suspension zuführen.|Beim Düsenstrahlverfahren bestimmt die Ziehgeschwindigkeit den Durchmesser.
+fr|Tige de forage|Tubes qui entraînent l’outil et amènent le coulis.|En jet grouting, la vitesse de remontée fixe le diamètre.
+es|Varillaje de perforación|Tubos que giran el útil y conducen la lechada.|En jet grouting la velocidad de extracción fija el diámetro.
+ar|قضيب الحفر|أنابيب تدير رأس الحفر وتنقل مادة الحقن.|في الحقن النفاث تحدد سرعة السحب قطر العمود.
+ru|Буровая штанга|Трубы, вращающие долото и подающие раствор.|При струйной цементации скорость подъёма задаёт диаметр.
+@kayma-yuzeyi zemin/zemin slip-surface
+tr|Kayma yüzeyi|Yük altında zeminin bir bölümünün diğeri üzerinde kaydığı düzlemdir.|Şev tepesinde çatlak görürseniz işi durdurup mühendise haber verin.
+en|Slip surface|The surface along which one soil mass slides over another.|If cracks appear at the crest, stop work and call the engineer.
+de|Gleitfläche|Fläche, auf der ein Bodenkörper auf dem anderen abrutscht.|Bei Rissen an der Kante Arbeit einstellen.
+fr|Surface de rupture|Surface où une masse de sol glisse sur une autre.|Des fissures en crête imposent d’arrêter.
+es|Superficie de deslizamiento|Plano por el que una masa resbala sobre otra.|Si hay grietas en la coronación, pare y avise.
+ar|سطح الانزلاق|السطح الذي تنزلق عليه كتلة من التربة فوق أخرى.|إذا ظهرت شقوق أعلى الميل فأوقف العمل.
+ru|Поверхность скольжения|Поверхность, по которой часть грунта сдвигается.|Трещины у бровки: остановите работы.
+@zemin-kabarmasi zemin/kazi soil-bulking
+tr|Kabarma (zemin)|Kazılan zeminin gevşeyip hacminin artmasıdır.|Nakliye ve döküm sahasını yerindeki hacme göre değil kabarmış hacme göre hesaplayın.
+en|Soil bulking|The increase in volume when excavated soil loosens.|Size haulage and tipping on the bulked volume.
+de|Auflockerung|Volumenzunahme des Bodens beim Lösen.|Transport und Deponie mit dem aufgelockerten Volumen rechnen.
+fr|Foisonnement|Augmentation de volume du sol extrait.|Calculez le transport sur le volume foisonné.
+es|Esponjamiento|Aumento de volumen del terreno al excavarlo.|Calcule el transporte con el volumen esponjado.
+ar|انتفاش التربة|زيادة حجم التربة المحفورة.|احسب النقل على الحجم المنتفش.
+ru|Разрыхление грунта|Увеличение объёма грунта при разработке.|Вывоз считайте по разрыхлённому объёму.
+@drenaj-borusu zemin/drenaj drain-pipe
+tr|Drenaj borusu|Temel çevresindeki suyu toplayıp uzaklaştıran delikli borudur.|Sürekli eğim verin ve köşelere temizleme bacası koyun.
+en|Drain pipe|A perforated pipe collecting water round the foundation.|Give a continuous fall and inspection points at corners.
+de|Dränrohr|Gelochtes Rohr, das Wasser am Fundament ableitet.|Durchgehendes Gefälle und Kontrollschächte an den Ecken.
+fr|Drain|Tube perforé qui évacue l’eau autour des fondations.|Pente continue et regards aux angles.
+es|Tubo de drenaje|Tubo perforado que evacúa el agua del cimiento.|Pendiente continua y registros en las esquinas.
+ar|أنبوب التصريف|أنبوب مثقب يجمع الماء حول الأساسات.|أعطه ميلًا مستمرًا وغرف تفتيش عند الزوايا.
+ru|Дренажная труба|Перфорированная труба, отводящая воду от фундамента.|Непрерывный уклон и колодцы на углах.
+@greyder santiye/ekipman grader
+tr|Greyder|Zemini bıçağıyla tesviye eden iş makinesidir.|Son pasoda kotu nivo ile kontrol ettirin; fazla sıyırmak dolgu maliyeti doğurur.
+en|Grader|A machine that levels ground with its blade.|Check levels on the final pass; cutting too deep means paying to fill.
+de|Grader|Baumaschine, die mit dem Schild planiert.|Beim letzten Gang die Höhe prüfen.
+fr|Niveleuse|Engin qui règle le terrain avec sa lame.|Contrôlez les cotes à la dernière passe.
+es|Motoniveladora|Máquina que nivela el terreno con su hoja.|Compruebe la cota en la última pasada.
+ar|الممهدة (الغريدر)|آلة تسوي الأرض بشفرتها.|تحقق من المنسوب في المرور الأخير.
+ru|Грейдер|Машина, планирующая грунт отвалом.|На последнем проходе проверяйте отметки.
+@koruma-tabakasi zemin/drenaj protection-layer
+tr|Koruma tabakası|Su yalıtımını donatı işçiliği ve dolgudan koruyan beton ya da levha katmanıdır.|Yalıtım bitince aynı gün koruyun; delinen membranı sonradan bulmak çok zordur.
+en|Protection layer|A concrete or board layer shielding waterproofing from steel fixing and backfill.|Cover the same day; a puncture is very hard to find later.
+de|Schutzschicht|Beton- oder Plattenlage zum Schutz der Abdichtung.|Am selben Tag schützen; Fehlstellen findet man kaum.
+fr|Couche de protection|Chape ou panneau qui protège l’étanchéité.|Protégez le jour même ; un trou est difficile à retrouver.
+es|Capa de protección|Hormigón o placa que protege la impermeabilización.|Protéjala el mismo día.
+ar|طبقة الحماية|خرسانة أو ألواح تحمي العزل من الحديد والردم.|احمِ العزل في اليوم نفسه.
+ru|Защитный слой гидроизоляции|Стяжка или плиты, защищающие гидроизоляцию.|Закрывайте в тот же день.

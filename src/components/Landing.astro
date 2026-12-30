@@ -11,6 +11,7 @@ import { fmtDate } from '../data/site';
 import { tools, toolStatus, toolText } from '../data/tools';
 import { TERMS } from '../data/sozluk';
 import { GENEL } from '../data/genel';
+import { KISA } from '../lib/terim-kisa';
 import { SABLONLAR, sablonText } from '../data/sablonlar';
 import { tt, href, about, type Lang } from '../i18n';
 import { yazim } from '../lib/yazim';
@@ -35,7 +36,7 @@ const rh = (x: string) => href(x, lang);
 const sabAd = (x: (typeof SABLONLAR)[number]) => x.file.replace('.xlsx', '');
 const sabHref = (x: (typeof SABLONLAR)[number]) => (href(`/sablonlar/${sabAd(x)}`, lang));
 const sab = SABLONLAR.slice(0, 3).map((s) => ({ h: sabHref(s), n: sablonText(s, lang)[0], g: '.xlsx' }));
-const terimSay = TERMS.length + GENEL.length;
+const terimSay = TERMS.length + GENEL.length + KISA.length;
 // Kahraman: üç aşama (Öğren, Hesapla, Uygula); her aşamada sitenin ilgili bölümüne bağlantılar
 const phases = [
   { w: T('Öğren', 'Learn'), d: T('Merak ettiğiniz konunun yazılarını açın, bilmediğiniz terimin anlamına sözlükten bakın.', 'Open the posts on your topic and look up unfamiliar terms in the glossary.'),

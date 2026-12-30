@@ -4,6 +4,7 @@ import { SOZLUK, terimYeri, type SozlukAlt, type SozlukKonu } from '../data/sozl
 import { TERMS } from '../data/sozluk';
 import { terimDil } from '../data/terim/dil';
 import { genelDil } from '../data/genel/dil';
+import { kisaDil } from './terim-kisa';
 import { postImageList } from '../data/post-images';
 import { readMins } from '../data/site';
 import { cizimKisa, cizimYol } from './cizim';
@@ -61,7 +62,7 @@ export const yerAd = (x: SozlukAlt | SozlukKonu, lang: Lang) => tt(lang)(x.tr, x
 const HAVUZ = new Map<Lang, Map<string, { id: string; ad: string; tan: string; soru: string }>>();
 export const terimler = (lang: Lang) => {
   let m = HAVUZ.get(lang);
-  if (!m) HAVUZ.set(lang, m = new Map([...terimDil(lang).map((t) => [t.id, { id: t.id, ad: t.ad, tan: t.tan, soru: '' }] as const), ...genelDil(lang).map((t) => [t.id, { id: t.id, ad: t.ad, tan: t.tan, soru: t.soru || '' }] as const)]));
+  if (!m) HAVUZ.set(lang, m = new Map([...terimDil(lang).map((t) => [t.id, { id: t.id, ad: t.ad, tan: t.tan, soru: '' }] as const), ...genelDil(lang).map((t) => [t.id, { id: t.id, ad: t.ad, tan: t.tan, soru: t.soru || '' }] as const), ...kisaDil(lang).map((t) => [t.id, { id: t.id, ad: t.ad, tan: t.tan, soru: '' }] as const)]));
   return m;
 };
 export const terimYol = (id: string, lang: Lang) => href(`/sozluk/${id}`, lang);

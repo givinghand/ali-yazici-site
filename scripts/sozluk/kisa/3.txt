@@ -1,0 +1,456 @@
+@ana-kiris betonarme/eleman main-beam
+tr|Ana kiriş|Kolona ya da perdeye oturan ve ikincil kirişlerin yükünü alan kiriştir.|Saplama kirişin bindiği noktada askı donatısını unutmayın.
+en|Main beam|A beam bearing on columns or walls that receives the secondary beams.|Do not forget hanger steel where a secondary beam lands.
+de|Hauptträger|Auf Stützen oder Wänden lagernder Balken, der Nebenträger aufnimmt.|Am Anschluss des Nebenträgers die Aufhängebewehrung nicht vergessen.
+fr|Poutre maîtresse|Poutre appuyée sur poteaux ou voiles qui reçoit les poutres secondaires.|N’oubliez pas les suspentes au droit de la poutre secondaire.
+es|Viga principal|Viga apoyada en pilares o muros que recibe las vigas secundarias.|No olvide la armadura de suspensión donde apoya la secundaria.
+ar|الكمرة الرئيسية|كمرة ترتكز على الأعمدة أو الجدران وتستقبل الكمرات الثانوية.|لا تنس حديد التعليق عند موضع ارتكاز الكمرة الثانوية.
+ru|Главная балка|Балка, опирающаяся на колонны или стены и принимающая второстепенные балки.|В месте опирания второстепенной балки не забудьте подвески.
+@aski-donatisi betonarme/donati hanger-reinforcement
+tr|Askı donatısı|İkincil kirişin ana kirişe bindiği yerde yükü yukarı asan ek etriyelerdir.|Projede sıklaştırılmış etriye olarak gösterilir; sahada sayısını sayın.
+en|Hanger reinforcement|Extra stirrups that lift the load of a secondary beam up into the main beam.|It appears as closely spaced stirrups on the drawing; count them on site.
+de|Aufhängebewehrung|Zusatzbügel, die die Last des Nebenträgers in den Hauptträger hochhängen.|Im Plan als verdichtete Bügel dargestellt; auf der Baustelle nachzählen.
+fr|Armature de suspension|Cadres supplémentaires qui remontent la charge de la poutre secondaire.|Représentée par des cadres resserrés ; comptez-les sur site.
+es|Armadura de suspensión|Estribos adicionales que cuelgan la carga de la viga secundaria en la principal.|Aparece como estribos apretados; cuéntelos en obra.
+ar|حديد التعليق الإضافي|كانات إضافية ترفع حمل الكمرة الثانوية إلى الرئيسية.|يظهر في المخطط ككانات متقاربة؛ عدّها في الموقع.
+ru|Подвесная арматура|Дополнительные хомуты, подвешивающие нагрузку второстепенной балки к главной.|На чертеже это частые хомуты; пересчитайте их на месте.
+@deprem-kuvveti tasiyici/deprem seismic-force
+tr|Deprem kuvveti|Zemin sarsılınca yapının kütlesinden doğan yatay kuvvettir.|Kütle arttıkça kuvvet artar; gereksiz ağır kaplama ve dolgu koymayın.
+en|Seismic force|The horizontal force arising from a building’s mass when the ground shakes.|More mass means more force, so avoid needless heavy fills and finishes.
+de|Erdbebenkraft|Horizontale Kraft, die bei Bodenbewegung aus der Gebäudemasse entsteht.|Mehr Masse bedeutet mehr Kraft; unnötig schwere Aufbauten vermeiden.
+fr|Force sismique|Force horizontale née de la masse du bâtiment quand le sol bouge.|Plus de masse, plus de force : évitez remplissages et revêtements lourds inutiles.
+es|Fuerza sísmica|Fuerza horizontal que nace de la masa del edificio al moverse el suelo.|A más masa, más fuerza; evite rellenos y acabados pesados innecesarios.
+ar|القوة الزلزالية|قوة أفقية تنشأ من كتلة المبنى عند اهتزاز الأرض.|كلما زادت الكتلة زادت القوة؛ تجنب الأحمال الثقيلة غير اللازمة.
+ru|Сейсмическая сила|Горизонтальная сила от массы здания при колебаниях грунта.|Чем больше масса, тем больше сила: избегайте лишних тяжёлых слоёв.
+@tek-yonlu-doseme betonarme/eleman one-way-slab
+tr|Tek yönlü döşeme|Uzun kenarı kısa kenarın 2 katından büyük olan, yükü kısa yönde taşıyan döşemedir.|Ana donatı kısa yönde ve dışta olur; yönü karıştırmayın.
+en|One-way slab|A slab with a side ratio above 2 that carries load in the short direction.|Main steel runs the short way in the outer layer; do not mix up directions.
+de|Einachsig gespannte Decke|Decke mit Seitenverhältnis über 2, die in kurzer Richtung trägt.|Hauptbewehrung in kurzer Richtung außen; Richtungen nicht verwechseln.
+fr|Dalle portant dans un sens|Dalle dont le rapport des côtés dépasse 2 et qui porte dans le petit sens.|Les aciers principaux vont dans le petit sens, en nappe extérieure.
+es|Losa unidireccional|Losa con relación de lados mayor de 2 que trabaja en la dirección corta.|La armadura principal va en la dirección corta y en la capa exterior.
+ar|بلاطة باتجاه واحد|بلاطة نسبة ضلعيها أكبر من 2 تنقل الحمل بالاتجاه القصير.|الحديد الرئيسي بالاتجاه القصير في الطبقة الخارجية؛ لا تخلط الاتجاهين.
+ru|Балочная плита|Плита с соотношением сторон больше 2, работающая по короткому пролёту.|Рабочая арматура идёт по короткой стороне в наружном ряду.
+@cift-yonlu-doseme betonarme/eleman two-way-slab
+tr|Çift yönlü döşeme|Kenar oranı 2’yi geçmeyen, yükü iki yönde mesnetlere dağıtan döşemedir.|İki yöndeki donatı da taşıyıcıdır; alt-üst sırasını projeden okuyun.
+en|Two-way slab|A slab with a side ratio of 2 or less that spreads load both ways.|Bars in both directions are structural; read the layer order from the drawing.
+de|Zweiachsig gespannte Decke|Decke mit Seitenverhältnis bis 2, die in beide Richtungen trägt.|Beide Richtungen sind tragend; Lagenfolge aus dem Plan übernehmen.
+fr|Dalle portant dans deux sens|Dalle de rapport 2 au plus qui répartit la charge dans les deux sens.|Les aciers des deux sens sont porteurs ; suivez l’ordre des nappes du plan.
+es|Losa bidireccional|Losa con relación de lados de hasta 2 que reparte la carga en ambos sentidos.|Las barras de ambos sentidos son resistentes; siga el orden del plano.
+ar|بلاطة باتجاهين|بلاطة لا تزيد نسبة ضلعيها على 2 توزع الحمل في الاتجاهين.|حديد الاتجاهين حامل؛ اقرأ ترتيب الطبقات من المخطط.
+ru|Плита, опёртая по контуру|Плита с соотношением сторон не более 2, передающая нагрузку в двух направлениях.|Арматура обоих направлений рабочая; порядок слоёв берите из чертежа.
+@kolon-basligi betonarme/eleman column-capital
+tr|Kolon başlığı|Kirişsiz döşemede kolonun üstünde genişletilerek zımbalamayı azaltan kısımdır.|Kalıbı ve donatısı ayrı hazırlanır; döşemeyle tek seferde dökün.
+en|Column capital|A widening at the column top in flat slabs that reduces punching.|It needs its own form and steel, and is cast together with the slab.
+de|Stützenkopfverstärkung|Aufweitung am Stützenkopf bei Flachdecken gegen Durchstanzen.|Eigene Schalung und Bewehrung; zusammen mit der Decke betonieren.
+fr|Chapiteau|Élargissement en tête de poteau qui limite le poinçonnement d’une dalle sans poutre.|Coffrage et aciers propres ; à couler avec la dalle.
+es|Capitel|Ensanche en la cabeza del pilar que reduce el punzonamiento en losas planas.|Lleva encofrado y armadura propios y se hormigona con la losa.
+ar|تاج العمود|توسيع أعلى العمود في البلاطات اللاكمرية لتقليل الثقب.|له قالبه وحديده ويصب مع البلاطة دفعة واحدة.
+ru|Капитель колонны|Уширение верха колонны в безбалочном перекрытии против продавливания.|Требует своей опалубки и арматуры и бетонируется вместе с плитой.
+@zimbalama tasiyici/davranis punching-shear
+tr|Zımbalama|Kolonun ince döşemeyi delip geçmeye çalışmasıyla oluşan kesme etkisidir.|Kolon yakınında sonradan tesisat deliği açtırmayın.
+en|Punching shear|The shear effect of a column trying to push through a thin slab.|Never allow new service holes to be cut close to a column.
+de|Durchstanzen|Schubversagen, bei dem die Stütze durch die dünne Decke drückt.|Keine nachträglichen Durchbrüche in Stützennähe zulassen.
+fr|Poinçonnement|Cisaillement par lequel un poteau tend à traverser une dalle mince.|N’autorisez aucun percement ajouté près d’un poteau.
+es|Punzonamiento|Cortante por el que el pilar tiende a atravesar una losa delgada.|No permita huecos de instalaciones nuevos junto a un pilar.
+ar|قص الثقب|إجهاد قص يحاول فيه العمود اختراق البلاطة الرقيقة.|لا تسمح بفتح فتحات تمديدات جديدة قرب العمود.
+ru|Продавливание|Срез, при котором колонна стремится прорезать тонкую плиту.|Не разрешайте пробивать новые отверстия рядом с колонной.
+@dolgu-duvar mimari/ince infill-wall
+tr|Dolgu duvar|Taşıyıcı çerçevenin içini dolduran, yük taşımayan duvardır.|Kirişe kadar rastgele sıkıştırmayın; üstte derz bırakıp esnek dolguyla kapatın.
+en|Infill wall|A non-structural wall filling the structural frame.|Do not wedge it hard under the beam; leave a top joint and fill it flexibly.
+de|Ausfachungswand|Nicht tragende Wand, die das Tragskelett ausfüllt.|Nicht starr unter den Riegel klemmen; oben Fuge lassen und elastisch füllen.
+fr|Mur de remplissage|Mur non porteur qui remplit l’ossature.|Ne le bloquez pas sous la poutre ; laissez un joint souple en tête.
+es|Muro de relleno|Muro no estructural que cierra el pórtico.|No lo acuñe bajo la viga; deje junta superior elástica.
+ar|جدار الحشو|جدار غير حامل يملأ الإطار الإنشائي.|لا تحشره بقوة تحت الكمرة؛ اترك فاصلًا علويًا واملأه بمادة مرنة.
+ru|Стена-заполнение|Ненесущая стена внутри каркаса.|Не заклинивайте под балкой: оставьте верхний шов и заполните эластично.
+@tasiyici-duvar tasiyici/sistem load-bearing-wall
+tr|Taşıyıcı duvar|Döşeme ve çatı yükünü kendisi temele indiren duvardır.|Kargir yapıda mühendise danışmadan duvar kırmayın ve boşluk açmayın.
+en|Load-bearing wall|A wall that itself carries floor and roof loads to the foundation.|In masonry buildings never remove or open a wall without an engineer.
+de|Tragende Wand|Wand, die Decken- und Dachlasten in das Fundament leitet.|Im Mauerwerksbau keine Wand ohne Ingenieur abbrechen oder durchbrechen.
+fr|Mur porteur|Mur qui descend lui-même les charges des planchers et du toit.|En maçonnerie, ne percez ni ne supprimez un mur sans ingénieur.
+es|Muro de carga|Muro que lleva por sí mismo las cargas de forjados y cubierta al cimiento.|En obra de fábrica no derribe ni abra muros sin un técnico.
+ar|الجدار الحامل|جدار ينقل بنفسه أحمال الأسقف والسطح إلى الأساس.|في المباني الحجرية لا تهدم جدارًا أو تفتح فيه دون مهندس.
+ru|Несущая стена|Стена, сама передающая нагрузки перекрытий и крыши на фундамент.|В кирпичных домах не сносите и не прорезайте стены без инженера.
+@celik-kolon celik/baglanti steel-column
+tr|Çelik kolon|Yükü temele indiren, profil ya da kutu kesitli düşey çelik elemandır.|Taban plakasının altı groutlanmadan üst montaja yüklenmeyin.
+en|Steel column|A vertical steel member of section or box form carrying load to the base.|Do not load it with further erection until the base plate is grouted.
+de|Stahlstütze|Senkrechtes Stahlprofil oder Hohlprofil, das Lasten ins Fundament leitet.|Vor dem Unterguss der Fußplatte nicht weiter belasten.
+fr|Poteau métallique|Élément vertical en profilé ou tube qui descend les charges.|Ne le chargez pas avant le scellement sous platine.
+es|Pilar metálico|Elemento vertical de perfil o tubo que lleva la carga a la base.|No lo cargue hasta rellenar bajo la placa base.
+ar|العمود الفولاذي|عنصر رأسي من مقطع فولاذي ينقل الحمل إلى القاعدة.|لا تحمّله قبل حقن المونة تحت لوح القاعدة.
+ru|Стальная колонна|Вертикальный элемент из профиля или трубы, передающий нагрузку на фундамент.|Не нагружайте дальнейшим монтажом до подливки опорной плиты.
+@celik-capraz celik/baglanti bracing
+tr|Çelik çapraz|Çelik yapıyı yatay kuvvete karşı rijit tutan eğik elemandır.|Montajda geçici ya da kalıcı çaprazlar takılmadan yapıyı bırakmayın.
+en|Bracing|A diagonal member that stiffens a steel frame against horizontal forces.|Never leave a frame without temporary or permanent bracing during erection.
+de|Verband (Diagonale)|Schrägstab, der das Stahltragwerk gegen Horizontalkräfte aussteift.|Während der Montage nie ohne Montage- oder Endverbände stehen lassen.
+fr|Contreventement|Élément diagonal qui raidit la charpente contre les efforts horizontaux.|Ne laissez jamais la structure sans contreventement pendant le montage.
+es|Arriostramiento|Elemento diagonal que rigidiza la estructura frente a fuerzas horizontales.|No deje la estructura sin arriostrar durante el montaje.
+ar|التقوية القطرية|عنصر مائل يمنح الهيكل الفولاذي صلابة ضد القوى الأفقية.|لا تترك الهيكل أثناء التركيب دون تقويات مؤقتة أو دائمة.
+ru|Связи (раскосы)|Наклонные элементы, придающие стальному каркасу жёсткость.|При монтаже не оставляйте каркас без временных или постоянных связей.
+@taban-plakasi celik/baglanti,santiye/ekipman base-plate
+tr|Taban plakası|Kolon ya da iskele dikmesinin altında yükü geniş alana yayan çelik levhadır.|Plaka altındaki boşluk kalmamalı; kolon plakasını grout ile, iskele plakasını sağlam altlıkla oturtun.
+en|Base plate|A steel plate under a column or scaffold standard that spreads load.|Leave no gap below: grout column plates and seat scaffold plates on firm sole boards.
+de|Fußplatte|Stahlplatte unter Stütze oder Gerüststiel zur Lastverteilung.|Kein Hohlraum darunter: Stützen untergießen, Gerüste auf feste Unterlagen stellen.
+fr|Platine de base|Plaque sous un poteau ou un montant d’échafaudage qui répartit la charge.|Aucun vide dessous : mortier sous poteau, cale solide sous échafaudage.
+es|Placa base|Chapa bajo un pilar o pie de andamio que reparte la carga.|Sin huecos debajo: grout en pilares y durmientes firmes en andamios.
+ar|لوح القاعدة|لوح فولاذي تحت العمود أو قائم السقالة يوزع الحمل.|لا تترك فراغًا تحته: احقن تحت العمود وضع قاعدة ثابتة للسقالة.
+ru|Опорная плита|Стальной лист под колонной или стойкой лесов, распределяющий нагрузку.|Без пустот под ней: колонны подливайте, леса ставьте на прочные подкладки.
+@cati-makasi celik/baglanti roof-truss
+tr|Çatı makası|Çatı yükünü geniş açıklıkta taşıyan, çubuklardan oluşan üçgen düzenli kafes kiriştir.|Kaldırma noktalarını projeden alın; yanlış yerden kaldırılan makas burkulur.
+en|Roof truss|A triangulated frame of members that carries the roof over a wide span.|Take lifting points from the design; a truss lifted wrongly buckles.
+de|Dachbinder|Fachwerkträger aus Dreiecken, der das Dach über große Spannweiten trägt.|Anschlagpunkte laut Plan; falsch gehobene Binder knicken.
+fr|Ferme de toiture|Poutre triangulée qui porte la toiture sur une grande portée.|Prenez les points de levage au plan ; mal levée, la ferme flambe.
+es|Cercha|Viga triangulada que sostiene la cubierta en grandes luces.|Tome los puntos de izado del proyecto; mal izada se pandea.
+ar|الجمالون|عارضة شبكية مثلثة تحمل السقف على بحور واسعة.|خذ نقاط الرفع من التصميم؛ الرفع الخاطئ يسبب الانبعاج.
+ru|Стропильная ферма|Решётчатая конструкция из треугольников, несущая кровлю на большом пролёте.|Точки строповки берите из проекта: неверный подъём ведёт к потере устойчивости.
+@prefabrik-kiris tasiyici/sistem precast-beam
+tr|Prefabrik kiriş|Fabrikada dökülüp sahada vinçle yerine konan betonarme kiriştir.|Mesnet oturma boyunu ve neopren yastığı montajda kontrol edin.
+en|Precast beam|A concrete beam cast in a factory and craned into place.|Check the bearing length and pad during erection.
+de|Fertigteilbinder|Im Werk hergestellter Balken, der mit dem Kran versetzt wird.|Auflagerlänge und Elastomerlager bei der Montage prüfen.
+fr|Poutre préfabriquée|Poutre en béton coulée en usine et posée à la grue.|Contrôlez la longueur d’appui et l’appareil d’appui à la pose.
+es|Viga prefabricada|Viga de hormigón fabricada en planta y colocada con grúa.|Compruebe la entrega y el neopreno al montarla.
+ar|الكمرة مسبقة الصنع|كمرة خرسانية تصب في المصنع وتركب بالرافعة.|افحص طول الارتكاز ووسادته أثناء التركيب.
+ru|Сборная балка|Железобетонная балка заводского изготовления, монтируемая краном.|При монтаже проверяйте длину опирания и прокладку.
+@prefabrik-kolon tasiyici/sistem precast-column
+tr|Prefabrik kolon|Fabrikada dökülüp temel soketine ya da ankrajına dikilen betonarme kolondur.|Şakülü ve geçici desteği sabitlenmeden vinci ayırmayın.
+en|Precast column|A factory-cast column erected into a socket or onto anchors.|Do not release the crane until it is plumb and braced.
+de|Fertigteilstütze|Werkseitig hergestellte Stütze, im Köcher oder auf Ankern montiert.|Kran erst lösen, wenn die Stütze lotrecht und gesichert ist.
+fr|Poteau préfabriqué|Poteau coulé en usine, dressé dans un encuvement ou sur ancrages.|Ne décrochez la grue qu’une fois le poteau d’aplomb et étayé.
+es|Pilar prefabricado|Pilar fabricado en planta que se monta en cáliz o sobre anclajes.|No suelte la grúa hasta aplomarlo y arriostrarlo.
+ar|العمود مسبق الصنع|عمود يصب في المصنع ويثبت في تجويف القاعدة أو على المثبتات.|لا تفصل الرافعة قبل ضبط رأسيته ودعمه.
+ru|Сборная колонна|Колонна заводского изготовления, устанавливаемая в стакан или на анкеры.|Не отцепляйте кран, пока колонна не выверена и не раскреплена.
+@canak-temel zemin/temel socket-foundation
+tr|Çanak (soket) temel|Prefabrik kolonun içine oturtulup harçla sabitlendiği boşluklu temeldir.|Soket tabanının kotunu kolon gelmeden ölçün ve ayarlayın.
+en|Socket foundation|A footing with a pocket that receives a precast column, then grouted.|Survey and set the socket base level before the column arrives.
+de|Köcherfundament|Fundament mit Aussparung für die Fertigteilstütze, die vergossen wird.|Köchersohle vor Anlieferung einmessen und ausgleichen.
+fr|Fondation à encuvement|Semelle à réservation recevant un poteau préfabriqué puis scellé.|Réglez le niveau du fond avant l’arrivée du poteau.
+es|Zapata en cáliz|Cimiento con hueco que recibe el pilar prefabricado y se rellena.|Nivele el fondo del cáliz antes de que llegue el pilar.
+ar|أساس الكأس|أساس بتجويف يستقبل العمود مسبق الصنع ثم يحقن.|اضبط منسوب قاع التجويف قبل وصول العمود.
+ru|Стаканный фундамент|Фундамент с гнездом под сборную колонну с последующим замоноличиванием.|Отметку дна стакана выставьте до привоза колонны.
+@sehim tasiyici/davranis deflection
+tr|Sehim|Kiriş, döşeme ya da konsolun yük altında aşağı doğru yaptığı eğilmedir.|Erken kalıp sökümü kalıcı sehim bırakır; süreye uyun.
+en|Deflection|The downward bending of a beam, slab or cantilever under load.|Striking formwork too early leaves permanent deflection; keep to the time.
+de|Durchbiegung|Absenkung von Balken, Decke oder Kragarm unter Last.|Zu frühes Ausschalen hinterlässt bleibende Durchbiegung.
+fr|Flèche|Déformation vers le bas d’une poutre, dalle ou console sous charge.|Un décoffrage précoce laisse une flèche définitive.
+es|Flecha|Descenso de una viga, losa o voladizo bajo carga.|Desencofrar pronto deja flecha permanente; respete el plazo.
+ar|الترخيم|هبوط الكمرة أو البلاطة أو الكابولي تحت الحمل.|فك القالب مبكرًا يترك ترخيمًا دائمًا؛ التزم بالمدة.
+ru|Прогиб|Перемещение балки, плиты или консоли вниз под нагрузкой.|Ранняя распалубка даёт остаточный прогиб: соблюдайте сроки.
+@merdiven mimari/plan staircase
+tr|Merdiven|Farklı kotları basamaklarla birbirine bağlayan yapı elemanıdır.|Bütün rıhtlar eşit olmalı; 1 cm fark bile ayağı takar.
+en|Staircase|An element that links levels by steps.|All risers must be equal; even 1 cm trips people.
+de|Treppe|Bauteil, das Ebenen über Stufen verbindet.|Alle Steigungen gleich hoch ausführen; schon 1 cm Unterschied führt zum Stolpern.
+fr|Escalier|Ouvrage reliant des niveaux par des marches.|Toutes les hauteurs doivent être égales ; 1 cm d’écart fait trébucher.
+es|Escalera|Elemento que une niveles mediante peldaños.|Todas las contrahuellas deben ser iguales; 1 cm hace tropezar.
+ar|الدرج|عنصر يصل بين المناسيب بدرجات.|يجب أن تتساوى ارتفاعات الدرجات؛ فرق 1 سم يسبب التعثر.
+ru|Лестница|Конструкция, связывающая уровни ступенями.|Все подступенки должны быть равны: разница в 1 см вызывает спотыкание.
+@yayili-yuk tasiyici/sistem distributed-load
+tr|Yayılı yük|Bir çizgi ya da alan boyunca dağılmış yüktür; kN/m ya da kN/m² ile gösterilir.|Palet ve malzeme istifini tek noktada toplamayın; döşeme yayılı yüke göre hesaplanır.
+en|Distributed load|A load spread along a line or over an area, in kN/m or kN/m².|Do not stack materials in one spot; slabs are designed for spread loads.
+de|Streckenlast, Flächenlast|Über Linie oder Fläche verteilte Last in kN/m bzw. kN/m².|Material nicht an einer Stelle stapeln; Decken sind für verteilte Last bemessen.
+fr|Charge répartie|Charge distribuée sur une ligne ou une surface, en kN/m ou kN/m².|N’entassez pas les matériaux en un point ; la dalle est calculée en charge répartie.
+es|Carga distribuida|Carga repartida en una línea o superficie, en kN/m o kN/m².|No acopie en un solo punto; la losa se calcula con carga repartida.
+ar|الحمل الموزع|حمل منتشر على خط أو مساحة ويقاس بـ kN/m أو kN/m².|لا تكدس المواد في نقطة واحدة؛ البلاطة مصممة لحمل موزع.
+ru|Распределённая нагрузка|Нагрузка по линии или площади в кН/м или кН/м².|Не складируйте материалы в одной точке: плита рассчитана на равномерную нагрузку.
+@mesnet-tepkisi tasiyici/sistem support-reaction
+tr|Mesnet tepkisi|Mesnedin, gelen yüke karşı elemana uyguladığı kuvvettir.|Tepkiler toplamı yüke eşit olmalı; metrajda yük aktarımını kontrol etmenin kısa yolu budur.
+en|Support reaction|The force a support exerts back on a member to balance its load.|Reactions must add up to the load, a quick check on load paths.
+de|Auflagerkraft|Kraft, mit der das Auflager der Last entgegenwirkt.|Die Summe muss der Last entsprechen, eine schnelle Kontrolle des Lastwegs.
+fr|Réaction d’appui|Force que l’appui oppose à la charge de l’élément.|Leur somme égale la charge : contrôle rapide de la descente de charges.
+es|Reacción de apoyo|Fuerza que el apoyo devuelve al elemento para equilibrar la carga.|La suma debe igualar la carga: comprobación rápida del reparto.
+ar|رد فعل الركيزة|القوة التي ترد بها الركيزة على العنصر لموازنة الحمل.|مجموع ردود الأفعال يساوي الحمل، وهو تحقق سريع من انتقال الأحمال.
+ru|Опорная реакция|Сила, с которой опора противодействует нагрузке.|Сумма реакций равна нагрузке: быстрая проверка пути передачи сил.
+@asma-sistem tasiyici/sistem suspension-structure
+tr|Asma sistem|Yükün kablolarla kulelere ya da üst noktalara asılarak taşındığı strüktürdür.|Geniş açıklıkta hafiflik sağlar ama kablo ve ankraj bakımı süreklidir.
+en|Suspension structure|A structure in which loads hang by cables from towers or high points.|It is light over long spans, but cables and anchorages need ongoing care.
+de|Hängetragwerk|Tragwerk, bei dem Lasten über Seile an Pylonen hängen.|Leicht bei großen Spannweiten, Seile und Verankerungen brauchen aber Wartung.
+fr|Structure suspendue|Structure où les charges pendent par câbles à des mâts.|Légère sur grande portée, elle exige un entretien suivi des câbles.
+es|Estructura colgante|Estructura en la que las cargas cuelgan de cables desde torres.|Ligera en grandes luces, pero exige mantener cables y anclajes.
+ar|المنشأ المعلق|منشأ تعلق فيه الأحمال بالكابلات من أبراج أو نقاط عالية.|خفيف في البحور الكبيرة لكن كابلاته ومثبتاته تحتاج صيانة مستمرة.
+ru|Висячая конструкция|Конструкция, где нагрузки подвешены на тросах к пилонам.|Лёгкая при больших пролётах, но тросы и анкеры требуют обслуживания.
+@kabuk-yapi tasiyici/sistem shell-structure
+tr|Kabuk yapı|Eğrisel ince yüzeyin yükü ağırlıklı olarak basınçla taşıdığı strüktürdür.|Kalıbı pahalı ve özeldir; maliyet hesabında ayrı kalem tutun.
+en|Shell structure|A thin curved surface carrying load mainly in compression.|Its formwork is special and costly; price it as a separate item.
+de|Schalentragwerk|Dünne gekrümmte Fläche, die Lasten überwiegend auf Druck abträgt.|Die Sonderschalung ist teuer; als eigene Position kalkulieren.
+fr|Coque|Surface courbe mince qui porte surtout en compression.|Son coffrage spécial est coûteux ; chiffrez-le à part.
+es|Lámina (cáscara)|Superficie curva delgada que trabaja sobre todo a compresión.|El encofrado especial es caro; presupuéstelo aparte.
+ar|المنشأ القشري|سطح منحنٍ رقيق يحمل الأحمال أساسًا بالضغط.|قوالبه خاصة ومكلفة؛ سعّرها بندًا مستقلًا.
+ru|Оболочка|Тонкая криволинейная поверхность, работающая преимущественно на сжатие.|Спецопалубка дорога: считайте отдельной позицией.
+@cekme-kuvveti tasiyici/davranis tension
+tr|Çekme|Elemanı boyu doğrultusunda uzatmaya çalışan kuvvettir.|Beton çekmeye zayıftır; bu yüzden çekme bölgesine donatı konur.
+en|Tension|A force that tries to stretch a member along its length.|Concrete is weak in tension, which is why steel goes in the tension zone.
+de|Zug|Kraft, die ein Bauteil in Längsrichtung dehnt.|Beton ist zugschwach, darum liegt Stahl in der Zugzone.
+fr|Traction|Effort qui tend à allonger un élément.|Le béton y résiste mal, d’où les aciers en zone tendue.
+es|Tracción|Fuerza que tiende a alargar un elemento.|El hormigón resiste mal a tracción; por eso hay acero en esa zona.
+ar|الشد|قوة تحاول إطالة العنصر.|الخرسانة ضعيفة في الشد، ولهذا يوضع الحديد في منطقة الشد.
+ru|Растяжение|Усилие, стремящееся удлинить элемент.|Бетон плохо работает на растяжение, поэтому в растянутой зоне ставят арматуру.
+@basinc-kuvveti tasiyici/davranis compression
+tr|Basınç|Elemanı boyu doğrultusunda kısaltmaya çalışan kuvvettir.|İnce uzun elemanda ezilmeden önce burkulma olur.
+en|Compression|A force that tries to shorten a member.|Slender members buckle before they crush.
+de|Druck|Kraft, die ein Bauteil zu verkürzen sucht.|Schlanke Bauteile knicken, bevor sie zerdrückt werden.
+fr|Compression|Effort qui tend à raccourcir un élément.|Un élément élancé flambe avant de s’écraser.
+es|Compresión|Fuerza que tiende a acortar un elemento.|Los elementos esbeltos pandean antes de aplastarse.
+ar|الضغط|قوة تحاول تقصير العنصر.|العناصر النحيفة تنبعج قبل أن تنسحق.
+ru|Сжатие|Усилие, стремящееся укоротить элемент.|Гибкие элементы теряют устойчивость раньше, чем раздавятся.
+@egilme tasiyici/davranis bending
+tr|Eğilme|Yükün elemanı büküp bir yüzünde çekme, diğerinde basınç oluşturmasıdır.|Kirişin derinliğini artırmak eğilmeye karşı genişletmekten çok daha etkilidir.
+en|Bending|Load curving a member, with tension on one face and compression on the other.|Deepening a beam helps far more than widening it.
+de|Biegung|Belastung, die eine Seite auf Zug und die andere auf Druck beansprucht.|Ein höherer Träger bringt weit mehr als ein breiterer.
+fr|Flexion|La charge courbe l’élément : traction sur une face, compression sur l’autre.|Augmenter la hauteur est bien plus efficace que la largeur.
+es|Flexión|La carga curva el elemento: tracción en una cara y compresión en la otra.|Aumentar el canto es mucho más eficaz que el ancho.
+ar|الانحناء|حمل يقوس العنصر فيشد وجهًا ويضغط الآخر.|زيادة عمق الكمرة أنفع كثيرًا من زيادة عرضها.
+ru|Изгиб|Нагрузка изгибает элемент: одна грань растянута, другая сжата.|Увеличить высоту балки гораздо эффективнее, чем ширину.
+@kesme-kuvveti tasiyici/davranis shear
+tr|Kesme|Elemanın komşu kesitlerini birbiri üzerinde kaydırmaya çalışan kuvvettir.|Kesme kırılması haber vermez; mesnet yakınındaki etriyeyi seyreltmeyin.
+en|Shear|A force trying to slide adjacent sections past each other.|Shear failure gives no warning; never thin out stirrups near supports.
+de|Querkraft (Schub)|Kraft, die benachbarte Querschnitte gegeneinander verschieben will.|Schubversagen kommt ohne Vorwarnung; Bügel am Auflager nicht ausdünnen.
+fr|Effort tranchant|Effort qui tend à faire glisser deux sections l’une sur l’autre.|La rupture est brutale ; n’espacez pas les cadres près des appuis.
+es|Cortante|Fuerza que intenta deslizar secciones contiguas entre sí.|La rotura no avisa; no separe los estribos junto a los apoyos.
+ar|القص|قوة تحاول إزلاق المقاطع المتجاورة على بعضها.|انهيار القص مفاجئ؛ لا تباعد الكانات قرب الركائز.
+ru|Сдвиг (поперечная сила)|Усилие, стремящееся сместить соседние сечения друг относительно друга.|Разрушение хрупкое: не разрежайте хомуты у опор.
+@gevrek-kirilma tasiyici/davranis brittle-failure
+tr|Gevrek kırılma|Belirgin şekil değiştirmeden, aniden olan kırılmadır.|Tasarımda istenmez; sık etriye ve doğru donatı oranı bunu önlemek içindir.
+en|Brittle failure|A sudden failure without noticeable deformation first.|Designers avoid it; close stirrups and correct steel ratios are there for that.
+de|Sprödbruch|Plötzliches Versagen ohne nennenswerte vorherige Verformung.|Zu vermeiden; dafür dienen enge Bügel und richtige Bewehrungsgrade.
+fr|Rupture fragile|Rupture soudaine sans déformation préalable notable.|À éviter ; cadres serrés et bon taux d’acier servent à cela.
+es|Rotura frágil|Rotura súbita sin deformación apreciable previa.|Se evita con estribos densos y cuantías correctas.
+ar|الانهيار الهش|انهيار مفاجئ دون تشوه ملحوظ قبله.|يتجنبه التصميم بالكانات المتقاربة ونسب التسليح الصحيحة.
+ru|Хрупкое разрушение|Внезапное разрушение без заметных деформаций.|Его избегают частыми хомутами и правильным армированием.
+@titresim-modu tasiyici/deprem vibration-mode
+tr|Titreşim modu|Yapının kendine özgü salınım biçimlerinden her biridir.|İlk mod burulma çıkıyorsa taşıyıcı yerleşimi mimariyle birlikte yeniden ele alın.
+en|Vibration mode|One of the natural shapes in which a structure oscillates.|If the first mode is torsional, revisit the layout with the architect.
+de|Eigenform|Eine der natürlichen Schwingungsformen eines Bauwerks.|Ist die erste Form eine Torsion, die Aussteifung mit dem Architekten überarbeiten.
+fr|Mode propre|L’une des formes naturelles d’oscillation d’une structure.|Si le premier mode est en torsion, revoyez l’implantation des voiles.
+es|Modo de vibración|Cada una de las formas propias de oscilación de la estructura.|Si el primer modo es torsional, revise la distribución con arquitectura.
+ar|نمط الاهتزاز|أحد الأشكال الطبيعية التي يتذبذب بها المنشأ.|إذا كان النمط الأول التوائيًا فأعد دراسة التوزيع مع المعماري.
+ru|Форма колебаний|Одна из собственных форм колебаний сооружения.|Если первая форма крутильная, пересмотрите расстановку жёсткостей.
+@taban-kesme-kuvveti tasiyici/deprem base-shear
+tr|Taban kesme kuvveti|Depremde yapının tabanında oluşan toplam yatay kuvvettir.|Ağırlık, deprem bölgesi ve sistem seçimi bu değeri belirler.
+en|Base shear|The total horizontal force at the base of a structure in an earthquake.|Weight, seismic zone and structural system set its value.
+de|Gesamterdbebenkraft (Basisschub)|Gesamte Horizontalkraft an der Basis bei Erdbeben.|Gewicht, Erdbebenzone und Tragsystem bestimmen den Wert.
+fr|Effort tranchant à la base|Force horizontale totale à la base sous séisme.|Masse, zone sismique et système porteur en fixent la valeur.
+es|Cortante basal|Fuerza horizontal total en la base durante un sismo.|La determinan el peso, la zona sísmica y el sistema estructural.
+ar|قوة القص القاعدية|مجموع القوة الأفقية عند قاعدة المنشأ أثناء الزلزال.|يحددها الوزن والمنطقة الزلزالية والنظام الإنشائي.
+ru|Сдвиг в основании|Суммарная горизонтальная сила в основании при землетрясении.|Её определяют вес, сейсмичность района и конструктивная схема.
+@goreli-kat-otelemesi tasiyici/deprem storey-drift
+tr|Göreli kat ötelemesi|Bir katın alt kata göre yatayda yaptığı yer değiştirmedir.|Büyük öteleme dolgu duvar ve cephe hasarı demektir; yönetmelik sınır koyar.
+en|Storey drift|The horizontal displacement of a floor relative to the one below.|Large drift damages infill and facades, so codes limit it.
+de|Stockwerksverschiebung|Horizontale Verschiebung eines Geschosses gegenüber dem darunter.|Große Werte schädigen Ausfachung und Fassade; die Norm begrenzt sie.
+fr|Déplacement relatif d’étage|Déplacement horizontal d’un niveau par rapport au niveau inférieur.|Trop grand, il endommage remplissages et façades ; la norme le limite.
+es|Deriva de planta|Desplazamiento horizontal de una planta respecto a la inferior.|Una deriva grande daña tabiques y fachadas; la norma la limita.
+ar|الإزاحة النسبية للطابق|الإزاحة الأفقية لطابق بالنسبة للطابق الذي تحته.|الإزاحة الكبيرة تتلف الجدران والواجهات، ولذلك تحدها الكودات.
+ru|Перекос этажа|Горизонтальное смещение этажа относительно нижнего.|Большой перекос повреждает заполнения и фасады; нормы его ограничивают.
+@kesme-catlagi tasiyici/deprem shear-crack
+tr|Kesme çatlağı|Kolon ya da duvarda çoğunlukla çapraz, X biçiminde görülen çatlaktır.|Taşıyıcıda çapraz çatlak görürseniz boyayla kapatmayın, mühendise gösterin.
+en|Shear crack|A diagonal, often X-shaped crack in a column or wall.|Never paint over a diagonal crack in a structural member; have it assessed.
+de|Schubriss|Schräger, oft X-förmiger Riss in Stütze oder Wand.|Schrägrisse an tragenden Bauteilen nicht überstreichen, sondern prüfen lassen.
+fr|Fissure de cisaillement|Fissure diagonale, souvent en X, dans un poteau ou un mur.|Ne masquez pas une fissure oblique d’un élément porteur ; faites-la expertiser.
+es|Fisura de cortante|Grieta diagonal, a menudo en X, en pilar o muro.|No tape con pintura una grieta diagonal en la estructura; que la revisen.
+ar|شق القص|شق قطري غالبًا على شكل X في عمود أو جدار.|لا تغطِّ الشق القطري في العنصر الحامل بالدهان؛ اعرضه على مهندس.
+ru|Наклонная (сдвиговая) трещина|Диагональная, часто X-образная трещина в колонне или стене.|Не закрашивайте косые трещины в несущих элементах: покажите инженеру.
+@rijitlik-merkezi tasiyici/deprem centre-of-rigidity
+tr|Rijitlik merkezi|Kat ötelenirken direncin toplandığı kabul edilen noktadır.|Perdeler tek tarafa yığılırsa bu nokta kayar ve burulma artar.
+en|Centre of rigidity|The point where a floor’s lateral resistance can be considered to act.|Walls bunched on one side shift it and increase torsion.
+de|Steifigkeitsmittelpunkt|Punkt, in dem der Horizontalwiderstand eines Geschosses angreift.|Einseitig angeordnete Wände verschieben ihn und erhöhen die Torsion.
+fr|Centre de rigidité|Point où s’applique la résistance horizontale d’un niveau.|Des voiles groupés d’un côté le décalent et accroissent la torsion.
+es|Centro de rigidez|Punto donde actúa la resistencia lateral de una planta.|Concentrar muros en un lado lo desplaza y aumenta la torsión.
+ar|مركز الصلابة|النقطة التي تتمثل فيها مقاومة الطابق الأفقية.|تكدس الجدران في جهة واحدة يزيحه ويزيد الالتواء.
+ru|Центр жёсткости|Точка приложения горизонтального сопротивления этажа.|Стены, собранные с одной стороны, смещают его и усиливают кручение.
+@kutle-merkezi tasiyici/deprem centre-of-mass
+tr|Kütle merkezi|Kat ağırlığının toplandığı kabul edilen noktadır; deprem kuvveti buradan etkir.|Rijitlik merkezine yakın olması istenir.
+en|Centre of mass|The point where a floor’s weight acts, and so where the seismic force applies.|It should lie close to the centre of rigidity.
+de|Massenschwerpunkt|Punkt, in dem die Geschossmasse und damit die Erdbebenkraft angreift.|Er sollte nahe am Steifigkeitsmittelpunkt liegen.
+fr|Centre de masse|Point où agit le poids d’un niveau et donc la force sismique.|Il doit rester proche du centre de rigidité.
+es|Centro de masa|Punto donde actúa el peso de la planta y, por tanto, el sismo.|Conviene que esté cerca del centro de rigidez.
+ar|مركز الكتلة|النقطة التي يتركز فيها وزن الطابق وتؤثر عندها القوة الزلزالية.|يفضل أن يكون قريبًا من مركز الصلابة.
+ru|Центр масс|Точка приложения веса этажа, а значит и сейсмической силы.|Желательно, чтобы он был близко к центру жёсткости.
+@ust-yapi tasiyici/sistem superstructure
+tr|Üst yapı|Yapının temel ya da izolatör seviyesinin üstünde kalan bölümüdür.|Alt yapıdaki kot ve aks hatası üst yapıda katlanarak görünür.
+en|Superstructure|The part of a structure above the foundation or isolator level.|Level and grid errors below show up magnified above.
+de|Oberbau (aufgehendes Bauwerk)|Teil des Bauwerks oberhalb der Gründungs- oder Isolatorebene.|Höhen- und Achsfehler unten zeigen sich oben verstärkt.
+fr|Superstructure|Partie de l’ouvrage au-dessus des fondations ou des isolateurs.|Les erreurs d’axe et de niveau en bas se répercutent en haut.
+es|Superestructura|Parte de la construcción por encima de la cimentación o aisladores.|Los errores de cota y eje abajo se agrandan arriba.
+ar|البنية العلوية|جزء المنشأ فوق مستوى الأساس أو العوازل.|أخطاء المنسوب والمحاور في الأسفل تظهر مضاعفة في الأعلى.
+ru|Надземная (верхняя) часть|Часть сооружения выше фундамента или уровня изоляторов.|Ошибки отметок и осей внизу наверху только растут.
+@kolon-mantolama tasiyici/deprem column-jacketing
+tr|Kolon mantolama|Mevcut kolonu dışından donatı ve betonla sararak büyütme işidir.|Yeni donatı kattan kata sürekli olmalı; yalnız bir katın mantolanması yetmez.
+en|Column jacketing|Enlarging an existing column by wrapping it in new steel and concrete.|The new bars must continue through floors; one storey alone is not enough.
+de|Stützenummantelung|Verstärken einer Stütze durch neue Bewehrung und Betonmantel.|Neue Stäbe durch die Decken führen; nur ein Geschoss reicht nicht.
+fr|Chemisage de poteau|Renforcement d’un poteau par une gaine d’aciers et de béton.|Les aciers doivent traverser les planchers ; un seul niveau ne suffit pas.
+es|Encamisado de pilar|Refuerzo de un pilar envolviéndolo con armadura y hormigón.|Las barras deben atravesar forjados; una sola planta no basta.
+ar|قميص العمود|تكبير عمود قائم بإحاطته بحديد وخرسانة.|يجب أن يستمر الحديد الجديد عبر الأسقف؛ طابق واحد لا يكفي.
+ru|Рубашка колонны|Усиление колонны обоймой из арматуры и бетона.|Новые стержни должны проходить через перекрытия: одного этажа мало.
+@karbon-fiber tasiyici/deprem carbon-fibre-wrap
+tr|Karbon fiber güçlendirme|Elemanın yüzeyine reçineyle karbon dokuma ya da şerit yapıştırmaktır.|Yüzey sağlam ve köşeler yuvarlatılmış olmalı; hesabını mühendis yapar.
+en|Carbon fibre strengthening|Bonding carbon fabric or strips to a member with resin.|The surface must be sound and corners rounded, to an engineer’s design.
+de|CFK-Verstärkung|Aufkleben von Kohlefasergewebe oder Lamellen mit Harz.|Tragfähiger Untergrund, gerundete Ecken und Bemessung durch den Ingenieur.
+fr|Renfort en fibre de carbone|Collage de tissu ou de lamelles carbone à la résine.|Support sain, angles arrondis et calcul par un ingénieur.
+es|Refuerzo con fibra de carbono|Pegado con resina de tejido o láminas de carbono.|Soporte sano, esquinas redondeadas y cálculo de un técnico.
+ar|التقوية بألياف الكربون|لصق نسيج أو شرائح كربونية بالراتنج على العنصر.|يلزم سطح سليم وزوايا مدورة وتصميم من مهندس.
+ru|Усиление углеволокном|Наклейка углеткани или ламелей на смоле.|Нужны прочное основание, скруглённые углы и расчёт инженера.
+@tugla malzeme/duvar-malzemeleri brick
+tr|Tuğla|Kilin şekillendirilip pişirilmesiyle yapılan duvar birimidir.|Örmeden önce nemlendirin ve derzleri şaşırtın.
+en|Brick|A walling unit made of shaped and fired clay.|Dampen before laying and stagger the joints.
+de|Ziegel|Aus Ton geformter und gebrannter Mauerstein.|Vor dem Vermauern anfeuchten und Fugen versetzen.
+fr|Brique|Élément de maçonnerie en argile façonnée et cuite.|Humidifiez avant la pose et décalez les joints.
+es|Ladrillo|Pieza de fábrica de arcilla moldeada y cocida.|Humedézcalo antes de colocar y trabe las juntas.
+ar|الطوب الأحمر|وحدة بناء من طين مشكل ومحروق.|رطّبه قبل البناء وخالف بين اللحامات.
+ru|Кирпич|Стеновой камень из формованной и обожжённой глины.|Перед кладкой увлажняйте и перевязывайте швы.
+@gazbeton malzeme/duvar-malzemeleri,mimari/ince autoclaved-aerated-concrete
+tr|Gazbeton|Gözenekli yapısıyla hafif ve ısı yalıtımlı, otoklavda kürlenen blok ve paneldir.|Kendi ince yapıştırıcısıyla örün; ıslanan bloğu kurumadan sıvamayın.
+en|Autoclaved aerated concrete|A light, porous, insulating block or panel cured in an autoclave.|Lay with its thin-bed adhesive and do not plaster it while wet.
+de|Porenbeton|Leichter, poriger und dämmender Stein, im Autoklaven gehärtet.|Mit Dünnbettmörtel mauern und nass nicht verputzen.
+fr|Béton cellulaire|Bloc léger et isolant, durci en autoclave.|Collez à joint mince et n’enduisez pas un bloc mouillé.
+es|Hormigón celular|Bloque ligero, poroso y aislante, curado en autoclave.|Colóquelo con su mortero cola y no revoque mojado.
+ar|الخرسانة الخلوية|بلوك خفيف مسامي عازل يعالج بالأوتوكلاف.|ابنه بلاصقه الرقيق ولا تليّسه وهو مبلل.
+ru|Газобетон|Лёгкий пористый теплоизолирующий блок автоклавного твердения.|Кладите на тонкослойный клей и не штукатурьте мокрым.
+@serpme mimari/ince spatterdash
+tr|Serpme (sıva)|Sıvanın tutunması için yüzeye atılan ilk, pürüzlü çimento harcı katmanıdır.|Brüt betonda atlanırsa sıva levha hâlinde dökülür.
+en|Spatterdash|A rough first coat of cement slurry thrown on to key the plaster.|Skipping it on smooth concrete lets plaster fall off in sheets.
+de|Spritzbewurf|Rauer erster Zementmörtelauftrag als Haftgrund für den Putz.|Fehlt er auf glattem Beton, fällt der Putz flächig ab.
+fr|Gobetis|Première couche rugueuse de mortier projetée pour accrocher l’enduit.|Sans elle sur béton lisse, l’enduit se détache par plaques.
+es|Salpicado|Primera capa rugosa de mortero de cemento para agarre del revoco.|Si se omite en hormigón liso, el revoco cae a placas.
+ar|الطرطشة|طبقة أولى خشنة من مونة إسمنتية لتماسك اللياسة.|إهمالها على الخرسانة الملساء يسقط اللياسة ألواحًا.
+ru|Обрызг|Первый шероховатый слой цементного раствора для сцепления штукатурки.|Без него по гладкому бетону штукатурка отваливается пластами.
+@kaba-siva mimari/ince,malzeme/siva-ve-boya base-coat-render
+tr|Kaba sıva|Yüzeyi terazisine ve mastarına getiren kalın sıva katıdır.|Anoları doğru verin; kalınlık 3 cm’yi geçiyorsa file ve kat kullanın.
+en|Base coat render|The thick coat that brings a wall to line and plumb.|Set the guides correctly; above 3 cm, work in coats with mesh.
+de|Unterputz|Dicke Putzlage, die die Wand lot- und fluchtgerecht macht.|Lehren sauber setzen; über 3 cm lagenweise mit Gewebe arbeiten.
+fr|Corps d’enduit|Couche épaisse qui met le mur d’aplomb et plan.|Réglez bien les repères ; au-delà de 3 cm, procédez en couches avec treillis.
+es|Revoco de base|Capa gruesa que deja el paramento aplomado y plano.|Ponga bien las maestras; más de 3 cm, en capas y con malla.
+ar|اللياسة الخشنة|طبقة سميكة تضبط رأسية الجدار واستواءه.|اضبط البؤج جيدًا، وإذا زاد السمك عن 3 سم فعلى طبقات مع شبك.
+ru|Черновая штукатурка (грунт)|Толстый слой, выводящий стену в вертикаль и плоскость.|Верно ставьте маяки; свыше 3 см работайте слоями с сеткой.
+@ince-siva mimari/ince,malzeme/siva-ve-boya finish-coat-render
+tr|İnce sıva|Kaba sıvanın üstüne pürüzsüz yüzey için çekilen ince kattır.|Kaba sıva prizini almadan ve ıslatılmadan sürmeyin.
+en|Finish coat render|A thin coat over the base coat for a smooth surface.|Apply only after the base coat has set and been dampened.
+de|Oberputz (Feinputz)|Dünne Lage über dem Unterputz für eine glatte Fläche.|Erst auf erhärtetem und angefeuchtetem Unterputz auftragen.
+fr|Enduit de finition|Couche mince sur le corps d’enduit pour une surface lisse.|Appliquez après prise du corps d’enduit, réhumidifié.
+es|Revoco fino|Capa delgada sobre la base para una superficie lisa.|Aplíquelo con la base fraguada y humedecida.
+ar|اللياسة الناعمة|طبقة رقيقة فوق الخشنة للحصول على سطح أملس.|لا تضعها قبل أن تشك الطبقة الخشنة وترطب.
+ru|Накрывочный слой|Тонкий слой поверх чернового для гладкой поверхности.|Наносите после схватывания и увлажнения грунта.
+@alci-levha malzeme/duvar-malzemeleri gypsum-board
+tr|Alçı levha|İki yüzü kartonla kaplı alçıdan yapılan, kuru duvar ve tavan levhasıdır.|Islak hacimde nem dayanımlı (yeşil) levha kullanın; levhayı dik istifleyin.
+en|Gypsum board|A paper-faced gypsum panel for dry walls and ceilings.|Use moisture-resistant board in wet areas and store sheets properly.
+de|Gipsplatte|Beidseitig kartonkaschierte Gipsplatte für Trockenbau.|In Feuchträumen imprägnierte Platten verwenden und trocken lagern.
+fr|Plaque de plâtre|Panneau de plâtre cartonné pour cloisons et plafonds.|En pièce humide, prenez la plaque hydrofuge et stockez au sec.
+es|Placa de yeso laminado|Panel de yeso con cartón para tabiques y techos.|En zonas húmedas use placa hidrófuga y guárdela en seco.
+ar|لوح الجبس|لوح جبسي مغلف بالورق المقوى للجدران والأسقف الجافة.|استخدم اللوح المقاوم للرطوبة في الأماكن المبللة وخزّنه جافًا.
+ru|Гипсокартонный лист|Гипсовый лист, оклеенный картоном, для перегородок и потолков.|Во влажных помещениях берите влагостойкий лист и храните в сухости.
+@c-profil malzeme/duvar-malzemeleri c-stud
+tr|C profil|Alçıpan duvar ve tavanda levhaların vidalandığı C kesitli ince galvaniz profildir.|Aralığı levha eklerine denk getirin; ağır dolap gelecek yere takviye koyun.
+en|C stud|A thin galvanised C section that boards are screwed to.|Space studs to the board joints and add noggins where heavy units will hang.
+de|C-Profil|Dünnwandiges verzinktes C-Profil zur Befestigung der Platten.|Abstände auf die Plattenstöße abstimmen; bei Hängeschränken Verstärkung einbauen.
+fr|Montant C|Profilé mince galvanisé en C sur lequel on visse les plaques.|Calez l’entraxe sur les joints et renforcez là où un meuble sera accroché.
+es|Montante C|Perfil galvanizado en C al que se atornillan las placas.|Ajuste la separación a las juntas y refuerce donde colgarán muebles.
+ar|قطاع C|قطاع مجلفن رقيق على شكل C تثبت عليه الألواح.|اجعل التباعد مطابقًا لفواصل الألواح وقوِّ مواضع التعليق الثقيلة.
+ru|С-профиль|Тонкий оцинкованный профиль, к которому крепят листы.|Шаг подбирайте под стыки листов и усиливайте места навески мебели.
+@havalandirma-kanali tesisat/isitma ventilation-duct
+tr|Havalandırma kanalı|Havayı mahallere taşıyan ya da kirli havayı atan kanaldır.|Asma tavan kapanmadan kanal yalıtımını ve sızdırmazlığını kontrol edin.
+en|Ventilation duct|A duct that supplies or extracts air.|Check insulation and tightness before the ceiling is closed.
+de|Lüftungskanal|Kanal, der Zuluft führt oder Abluft abzieht.|Dämmung und Dichtheit prüfen, bevor die Decke geschlossen wird.
+fr|Gaine de ventilation|Conduit qui amène ou extrait l’air.|Contrôlez isolation et étanchéité avant de fermer le plafond.
+es|Conducto de ventilación|Conducto que impulsa o extrae aire.|Revise aislamiento y estanqueidad antes de cerrar el techo.
+ar|مجرى التهوية|مجرى ينقل الهواء إلى الأماكن أو يسحبه.|افحص العزل وإحكام الوصلات قبل إغلاق السقف.
+ru|Воздуховод|Канал приточного или вытяжного воздуха.|До закрытия потолка проверьте изоляцию и плотность.
+@besik-cati mimari/cephe gable-roof
+tr|Beşik çatı|Ortadaki mahyadan iki yana eğimli, uçlarında üçgen kalkan duvarı olan çatıdır.|Kalkan duvarının üstünü ve saçak birleşimini su almayacak şekilde bitirin.
+en|Gable roof|A roof sloping both ways from a ridge, with triangular gable ends.|Seal the gable top and eaves junction against water.
+de|Satteldach|Vom First nach zwei Seiten geneigtes Dach mit dreieckigen Giebeln.|Ortgang und Traufanschluss sorgfältig abdichten.
+fr|Toit à deux pans|Toit à deux versants avec pignons triangulaires.|Soignez l’étanchéité en rive de pignon et à l’égout.
+es|Cubierta a dos aguas|Tejado con dos faldones desde la cumbrera y hastiales triangulares.|Selle bien el remate del hastial y el alero.
+ar|السقف الجملوني|سقف يميل من القمة إلى جانبين وله جداران مثلثان.|أحكم أعلى الجدار المثلث ووصلة الرفرف ضد الماء.
+ru|Двускатная крыша|Крыша с двумя скатами от конька и треугольными фронтонами.|Тщательно герметизируйте фронтонный и карнизный узлы.
+@kirma-cati mimari/cephe hip-roof
+tr|Kırma çatı|Dört yöne de eğimli yüzeyleri olan çatıdır.|Mahya ve vadi sayısı arttıkça fire ve su riski artar.
+en|Hip roof|A roof sloping on all four sides.|More hips and valleys mean more waste and leak risk.
+de|Walmdach|Dach mit Neigungen nach allen vier Seiten.|Mehr Grate und Kehlen bedeuten mehr Verschnitt und Leckrisiko.
+fr|Toit à quatre pans|Toit dont les quatre côtés sont en pente.|Plus d’arêtiers et de noues, plus de chutes et de risques de fuite.
+es|Cubierta a cuatro aguas|Tejado con faldones en los cuatro lados.|Más limas implican más desperdicio y riesgo de goteras.
+ar|السقف الهرمي|سقف يميل من جهاته الأربع.|كلما كثرت الحواف والمجاري زاد الهدر وخطر التسرب.
+ru|Вальмовая крыша|Крыша со скатами на все четыре стороны.|Чем больше рёбер и ендов, тем больше отходов и риск протечек.
+@sundurma-cati mimari/cephe lean-to-roof
+tr|Sundurma çatı|Tek yöne eğimli çatıdır.|Yüksek kenardaki duvar birleşiminde çinko ya da membran dönüşü yapın.
+en|Lean-to roof|A roof with a single slope.|Flash the junction with the wall at the high edge.
+de|Pultdach|Dach mit nur einer geneigten Fläche.|Den Wandanschluss an der Oberkante mit Blech oder Bahn sichern.
+fr|Toit en appentis|Toit à un seul versant.|Traitez par relevé le raccord au mur en partie haute.
+es|Cubierta a un agua|Tejado con un solo faldón.|Remate con babero el encuentro alto con el muro.
+ar|السقف أحادي الميل|سقف يميل في اتجاه واحد.|اعمل حماية معدنية أو غشاء عند التقائه بالجدار من الأعلى.
+ru|Односкатная крыша|Крыша с одним скатом.|Примыкание к стене у верхней кромки закройте фартуком.
+@teras-cati mimari/cephe flat-roof
+tr|Teras çatı|Yürünebilir ya da yürünmez, çok az eğimli düz çatıdır.|En az %2 eğim verin ve gider ağızlarını su testiyle doğrulayın.
+en|Flat roof|A nearly level roof, walkable or not.|Give at least a 2% fall and prove the outlets with a flood test.
+de|Flachdach|Nahezu ebenes Dach, begehbar oder nicht.|Mindestens 2% Gefälle vorsehen und Abläufe per Wasserprobe prüfen.
+fr|Toit-terrasse|Toit presque plat, accessible ou non.|Donnez au moins 2% de pente et testez à l’eau.
+es|Cubierta plana|Cubierta casi horizontal, transitable o no.|Dé al menos un 2% de pendiente y haga prueba de estanqueidad.
+ar|السطح المستوي|سقف شبه أفقي يمكن المشي عليه أو لا.|اعمل ميلًا لا يقل عن 2% واختبر المصارف بغمر الماء.
+ru|Плоская крыша|Крыша с малым уклоном, эксплуатируемая или нет.|Уклон не менее 2% и проверка воронок проливом.
+@yagmur-inis-borusu mimari/cephe,tesisat/su downpipe
+tr|Yağmur iniş borusu|Oluktaki ya da çatıdaki suyu aşağı indiren düşey borudur.|Alt ucunu temel dibine boşaltmayın; rögara ya da binadan uzağa bağlayın.
+en|Downpipe|A vertical pipe taking roof water down from the gutter.|Do not discharge at the foundation; connect to a chamber or away from the building.
+de|Fallrohr|Senkrechtes Rohr, das Dachwasser ableitet.|Nicht am Fundament ausleiten; an Schacht anschließen oder wegführen.
+fr|Descente d’eaux pluviales|Tuyau vertical qui évacue l’eau de la gouttière.|Ne rejetez pas au pied des fondations ; raccordez à un regard.
+es|Bajante pluvial|Tubo vertical que baja el agua de la cubierta.|No descargue junto al cimiento; conecte a arqueta o aleje el agua.
+ar|ماسورة تصريف المطر|أنبوب رأسي ينزل ماء السطح من المزراب.|لا تصرّفه عند الأساس؛ صله بغرفة تفتيش أو أبعد الماء.
+ru|Водосточная труба|Вертикальная труба, отводящая воду с крыши.|Не сливайте воду к фундаменту: ведите в колодец или подальше.
+@cati-ortusu mimari/cephe roof-covering
+tr|Çatı örtüsü|Çatının en üstündeki, suyu dışarı atan kaplamadır: kiremit, sac, panel ya da membran.|Örtünün gerektirdiği en az eğimi üreticiden öğrenin.
+en|Roof covering|The top layer that sheds water: tiles, sheet, panel or membrane.|Get the minimum pitch for the covering from the maker.
+de|Dacheindeckung|Oberste wasserableitende Schicht: Ziegel, Blech, Paneel oder Bahn.|Die Mindestdachneigung beim Hersteller erfragen.
+fr|Couverture|Couche supérieure qui évacue l’eau : tuiles, bac, panneau ou membrane.|Demandez au fabricant la pente minimale.
+es|Material de cubierta|Capa exterior que evacua el agua: teja, chapa, panel o lámina.|Pida al fabricante la pendiente mínima.
+ar|غطاء السقف|الطبقة العليا التي تصرف الماء: قرميد أو صاج أو ألواح أو غشاء.|اعرف أدنى ميل للغطاء من المصنع.
+ru|Кровельное покрытие|Верхний слой, отводящий воду: черепица, лист, панель или мембрана.|Минимальный уклон уточняйте у производителя.
+@damlalik mimari/cephe drip-groove
+tr|Damlalık|Denizlik ve saçak altında suyun duvara yürümesini kesen oyuk ya da çıkıntıdır.|Unutulursa duvarda kirli su izi ve rutubet oluşur.
+en|Drip groove|A groove or lip under a sill or eaves that stops water running back to the wall.|Leave it out and you get streaks and damp on the wall.
+de|Tropfkante|Nut oder Kante unter Fensterbank und Traufe, die Wasser abtropfen lässt.|Fehlt sie, entstehen Schmutzfahnen und Feuchte an der Wand.
+fr|Goutte d’eau|Rainure sous appui ou corniche qui empêche l’eau de revenir au mur.|Oubliée, elle cause des coulures et de l’humidité.
+es|Goterón|Ranura bajo alféizar o alero que impide que el agua vuelva al muro.|Si se olvida aparecen chorretones y humedad.
+ar|قطارة الماء|أخدود أو بروز تحت العتبة أو الرفرف يمنع رجوع الماء إلى الجدار.|إهمالها يسبب خطوط اتساخ ورطوبة على الجدار.
+ru|Капельник|Канавка или выступ под отливом и карнизом, не дающие воде затекать на стену.|Без него появляются подтёки и сырость.
+@basamak mimari/plan stair-tread
+tr|Basamak (genişliği)|Merdivende ayağın bastığı yatay yüzey ve onun derinliğidir.|Kaplama kalınlığını hesaba katın; ilk ve son basamakta fark kalmasın.
+en|Tread|The horizontal surface of a step and its depth.|Allow for finish thickness so the first and last steps match.
+de|Auftritt (Trittstufe)|Waagrechte Trittfläche einer Stufe und ihre Tiefe.|Belagdicke einrechnen, damit erste und letzte Stufe passen.
+fr|Giron (marche)|Surface horizontale de la marche et sa profondeur.|Tenez compte du revêtement pour les première et dernière marches.
+es|Huella|Superficie horizontal del peldaño y su fondo.|Considere el espesor del acabado en el primer y último peldaño.
+ar|عرض الدرجة (النائمة)|السطح الأفقي للدرجة وعمقه.|احسب سمك التشطيب حتى لا تختلف الدرجة الأولى والأخيرة.
+ru|Проступь|Горизонтальная поверхность ступени и её глубина.|Учитывайте толщину отделки на первой и последней ступенях.
+@merdiven-kolu mimari/plan stair-flight
+tr|Merdiven kolu|İki sahanlık arasındaki kesintisiz basamak dizisidir.|Kol altında baş yüksekliğini kalıp çıkmadan kontrol edin.
+en|Stair flight|An unbroken run of steps between two landings.|Check headroom under the flight before the formwork is built.
+de|Treppenlauf|Ununterbrochene Stufenfolge zwischen zwei Podesten.|Kopfhöhe darunter schon vor dem Einschalen prüfen.
+fr|Volée|Suite de marches entre deux paliers.|Vérifiez l’échappée avant de coffrer.
+es|Tramo de escalera|Serie continua de peldaños entre dos mesetas.|Compruebe la altura libre antes de encofrar.
+ar|قلبة الدرج|سلسلة درجات متصلة بين بسطتين.|تحقق من ارتفاع الرأس تحتها قبل عمل القالب.
+ru|Лестничный марш|Непрерывный ряд ступеней между площадками.|Высоту прохода под маршем проверьте до опалубки.
+@zemin-kat mimari/plan ground-floor
+tr|Zemin kat|Yapının giriş kotundaki katıdır.|Girişin yol ve tabii zemine göre kotunu proje aşamasında netleştirin; su baskını buradan başlar.
+en|Ground floor|The storey at entrance level.|Fix its level against road and ground early, since flooding starts there.
+de|Erdgeschoss|Geschoss auf Eingangsniveau.|Höhe zu Straße und Gelände früh festlegen; dort beginnt Wassereintritt.
+fr|Rez-de-chaussée|Niveau situé à la hauteur de l’entrée.|Fixez tôt sa cote par rapport à la rue : les inondations commencent là.
+es|Planta baja|Planta al nivel de la entrada.|Fije pronto su cota respecto a calle y terreno para evitar inundaciones.
+ar|الطابق الأرضي|الطابق على مستوى المدخل.|حدد منسوبه مبكرًا نسبة إلى الشارع والأرض؛ منه تبدأ الفيضانات.
+ru|Первый (цокольный) этаж|Этаж на уровне входа.|Заранее задайте его отметку относительно дороги: затопление начинается здесь.
+@tabii-zemin santiye/olcum natural-ground-level
+tr|Tabii zemin|Kazı ve dolgu yapılmadan önceki doğal arazi kotudur.|İşe başlamadan ölçüp tutanakla kayda alın; hafriyat metrajı buna göre çıkar.
+en|Natural ground level|The land level before any cut or fill.|Survey and record it before work starts; earthwork quantities depend on it.
+de|Gewachsenes Gelände|Geländehöhe vor Abtrag und Auftrag.|Vor Baubeginn aufmessen und protokollieren; darauf beruht die Erdmassenermittlung.
+fr|Terrain naturel|Niveau du sol avant tout déblai ou remblai.|Levez-le et actez-le avant travaux ; les cubatures en dépendent.
+es|Terreno natural|Cota del suelo antes de desmontes o rellenos.|Levántelo y déjelo en acta antes de empezar.
+ar|الأرض الطبيعية|منسوب الأرض قبل أي حفر أو ردم.|ارفعه ووثقه قبل البدء؛ كميات الحفر تحسب عليه.
+ru|Естественная отметка грунта|Уровень поверхности до выемки и отсыпки.|Снимите и оформите актом до начала работ: от неё считают земляные объёмы.
+@pis-su-tesisati tesisat/su drainage-plumbing
+tr|Pis su tesisatı|Lavabo, klozet ve süzgeçlerden gelen atık suyu uzaklaştıran borulardır.|Kapatmadan önce eğim ve su testi yapın; havalık borusunu unutmayın.
+en|Waste water plumbing|Pipes carrying waste from basins, toilets and floor drains.|Check falls and water-test before closing, and do not forget the vent.
+de|Abwasserinstallation|Leitungen für Abwasser aus Becken, WC und Abläufen.|Vor dem Schließen Gefälle und Dichtheit prüfen; Entlüftung nicht vergessen.
+fr|Évacuation des eaux usées|Canalisations des lavabos, WC et siphons.|Contrôlez pentes et étanchéité avant de fermer, sans oublier la ventilation.
+es|Instalación de saneamiento|Tuberías que evacuan aguas de lavabos, inodoros y sumideros.|Pruebe pendientes y estanqueidad antes de tapar, sin olvidar la ventilación.
+ar|تمديدات الصرف|أنابيب تنقل المياه المستعملة من الأحواض والمراحيض والمصافي.|اختبر الميول والماء قبل الإغلاق ولا تنس أنبوب التهوية.
+ru|Канализация|Трубы, отводящие стоки от раковин, унитазов и трапов.|До закрытия проверьте уклоны и пролейте, не забудьте вентиляцию.
+@temiz-su-tesisati tesisat/su water-supply-plumbing
+tr|Temiz su tesisatı|Kullanma suyunu armatürlere basınçla taşıyan borulardır.|Sıva ve kaplamadan önce basınç testi yapıp tutanak alın.
+en|Water supply plumbing|Pressurised pipes feeding the taps.|Pressure-test and record it before plaster and tiles.
+de|Trinkwasserinstallation|Druckleitungen zu den Armaturen.|Vor Putz und Fliesen abdrücken und protokollieren.
+fr|Réseau d’eau potable|Canalisations sous pression alimentant les robinets.|Faites l’essai de pression avec procès-verbal avant enduit et carrelage.
+es|Instalación de agua|Tuberías a presión que alimentan los grifos.|Haga prueba de presión con acta antes de revocar y alicatar.
+ar|تمديدات المياه النظيفة|أنابيب مضغوطة تغذي الصنابير.|أجر اختبار الضغط ووثقه قبل اللياسة والتبليط.
+ru|Водоснабжение|Напорные трубы к водоразборным приборам.|До штукатурки и плитки проведите опрессовку с актом.

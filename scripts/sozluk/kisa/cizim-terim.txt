@@ -1,0 +1,346 @@
+asmolen-doseme: asmolen-dolgu-blogu doseme-disi tabla-betonu kalip
+otopark-olculeri: engelli-park-yeri manevra-yolu
+arsa-cesitleri: imarli-imarsiz-arsa emsal
+akli-meleke-raporu:
+yapi-nizami: ayrik-nizam bitisik-nizam blok-nizam
+alci: kaba-alci saten-alci boya-astari boya mala harc
+temel: somel surekli-temel radye-temel
+surekli-temel: kolon temel-kirisi ampatman
+somel: grobeton celik-hasir
+radye-temel: kolon
+kazik-temel: kazik-basligi cevre-surtunmesi uc-direnci zemin-tasima-gucu
+evin-temeli: zemin-etudu zemin-sinifi aplikasyon hafriyat proje-kotu bohcalama donati filiz beton kur
+blokaj: su-yalitimi kompaksiyon doseme
+grobeton: paspayi paspayi-takozu donati
+barbakan: cakil-filtre geotekstil geri-dolgu drenaj
+kohezyon: kum kil sev
+konsolidasyon: temel-oturmasi bosluk-suyu-basinci
+zemin-etudu: sondaj yeralti-suyu kil zemin-numunesi
+istinat-duvari: toprak-itkisi geri-dolgu perde-beton
+iksa: fore-kazik ankraj ankraj-kok-bolgesi hafriyat
+jet-grout: sondaj-tiji
+zemin-tasima-gucu: kayma-yuzeyi
+sivilasma: bosluk-suyu-basinci yeralti-suyu
+kompaksiyon:
+hafriyat: sev zemin-kabarmasi
+drenaj: drenaj-borusu
+reglaj: greyder
+bohcalama: koruma-tabakasi radye-temel
+beton: agrega cimento karma-suyu hava-boslugu
+beton-kusurlari: petek-bosluk rotre soguk-derz paspayi
+segregasyon: agrega harc
+beton-katki-maddesi: akiskanlastirici priz-geciktirici priz-hizlandirici hava-surukleyici-katki priz
+beton-dokumu: beton-pompasi vibrator
+beton-sinifi: basinc-dayanimi beton-numunesi
+slump: taze-beton slump-konisi
+vibrator: beton
+karot: karot-makinesi basinc-dayanimi donati
+hazir-beton: irsaliye transmikser priz
+cimento: kirec alci ucucu-kul curuf
+portland-cimento: kalker kil doner-firin klinker alcitasi
+hidratasyon-isisi: cimento
+durabilite: klor-etkisi karbonatlasma donma-cozulme paspayi
+kalip-sokme-suresi: kalip emniyet-dikmesi proje-muellifi
+tunel-kalip: doseme perde-beton kalip
+donati: cekme-donatisi montaj-donatisi etriye
+insaat-demiri: nervur akma-dayanimi suneklik
+bindirme-boyu: etriye donati
+etriye: etriye-kancasi
+ciroz: boyuna-donati etriye
+pilye: mesnet aciklik donati
+sapo: montaj-donatisi mesnet moment-diyagrami
+filiz: bindirme-boyu gonye temel
+celik-hasir: kaynakli-baglanti
+demir-agirlik-tablosu: insaat-demiri
+demir-hesabi: kiris donati
+ardgerme-ongerme: ongerme-halati ardgerme-kilifi
+akma-dayanimi: cekme-dayanimi gerilme birim-uzama elastik-davranis
+cekme-dayanimi: akma-dayanimi
+tesviye-betonu: lazer-terazi doseme
+sap: kenar-bandi mastar
+ankraj: gomulu-bulon mekanik-dubel kimyasal-ankraj epoksi
+dilatasyon:
+aks: kolon
+kolon: yapi-yuku
+kolon-yerlesimi: aks cerceve-sistem kiris
+kiris: doseme yapi-yuku
+saplama-kiris: ana-kiris aski-donatisi
+perde-beton: deprem-kuvveti
+doseme: tek-yonlu-doseme cift-yonlu-doseme
+kaset-doseme: doseme-disi
+mantar-doseme: kolon-basligi zimbalama
+doseme-maliyet-farki: kalip donati kaset-doseme mantar-doseme
+hatil:
+lento: yapi-yuku
+karkas-yapi: kiris doseme dolgu-duvar
+kargir-yapi: tasiyici-duvar
+celik-yapi: celik-kolon celik-capraz taban-plakasi cati-makasi
+prefabrik-yapi: prefabrik-kiris prefabrik-kolon canak-temel kule-vinc
+konsol: sehim cekme-donatisi
+yapi-elemanlari: merdiven cati
+statik: yayili-yuk mesnet mesnet-tepkisi
+struktur: cerceve-sistem kargir-yapi asma-sistem kabuk-yapi
+mukavemet: cekme-kuvveti basinc-kuvveti egilme kesme-kuvveti gerilme
+elastisite-modulu: birim-uzama gerilme
+suneklik: gevrek-kirilma
+periyot:
+modal-analiz: titresim-modu
+lineer-nonlineer-analiz: akma-dayanimi
+esdeger-deprem-yuku: taban-kesme-kuvveti
+rijit-diyafram: doseme
+zayif-kat: deprem-kuvveti
+yumusak-kat: goreli-kat-otelemesi
+kisa-kolon: kesme-catlagi
+burulma-duzensizligi: rijitlik-merkezi kutle-merkezi
+deprem-izolatoru: ust-yapi
+guclendirme: kolon-mantolama perde-beton karbon-fiber
+tugla-ve-gazbeton: tugla gazbeton
+tugla-mi-gazbeton-mi: tugla gazbeton mekanik-dubel
+siva: serpme ano kaba-siva ince-siva
+alcipan: tas-yunu alci-levha c-profil
+asma-tavan: havalandirma-kanali
+cati: besik-cati kirma-cati sundurma-cati teras-cati cati-egimi
+parapet: harpusta su-yalitimi parapet
+sacak: yagmur-olugu yagmur-inis-borusu cati-ortusu
+denizlik: damlalik
+harpusta: parapet
+sove: denizlik
+karolaj: seramik
+riht: basamak
+merdiven-hesabi: riht basamak merdiven-kolu
+subasman: zemin-kat tabii-zemin
+saft: pis-su-tesisati temiz-su-tesisati
+tefris:
+oda-olculeri: brut-net-metrekare
+ideal-daire-m2: brut-net-metrekare
+kalorifer-yeri: kalorifer-petegi
+giydirme-cephe: cift-cam
+tretuvar: bordur
+menfez:
+foseptik: cokeltme
+surme-izolasyon: pah siva-filesi
+su-yalitimi:
+mantolama: isi-yalitim-levhasi siva-filesi yalitim-dubeli eps-xps
+rutubet: yogusma kuf
+terleme: yogusma
+ada-pafta-parsel: kadastro
+imarli-imarsiz-arsa:
+imar-durumu: yencok emsal taks cekme-mesafesi yapi-nizami
+emsal: taks
+cekme-mesafesi:
+gabari: yencok
+ifraz-tevhid: ifraz tevhid
+arsa-duzenlemesi: kadastro imar-parseli dop
+irtifak-intifa-oturma: irtifak-hakki intifa-hakki oturma-hakki
+roperli-kroki: roper
+aplikasyon: total-station aplikasyon-kazigi
+lihkab: kadastro cins-degisikligi ipotek kat-irtifaki
+muvafakatname:
+kat-irtifaki: tapu-senedi arsa-payi bagimsiz-bolum iskan
+kat-mulkiyeti: tapu-senedi iskan
+kat-karsiligi: muteahhit
+hisseli-tapu: onalim-hakki tapu-senedi
+yapi-ruhsati: imar-durumu zemin-etudu yapi-denetim
+iskan: asansor-tescili enerji-kimlik-belgesi yapi-denetim ilisiksizlik-belgesi
+iskan-sorgulama: kat-mulkiyeti kat-irtifaki
+yapi-denetim: santiye-sefi muteahhit beton-numunesi
+denetci-belgesi:
+sim-belgesi:
+muteahhitlik-belgesi: muteahhit
+kentsel-donusum: riskli-yapi arsa-payi iskan
+mimari-tadilat-projesi:
+tadilat-izni: kiremit dograma kullanim-degisikligi
+ev-tadilati: moloz islak-hacim seramik parke
+brut-net-metrekare:
+toplam-insaat-alani: zemin-kat
+vaziyet-plani: olcek
+uygulama-ve-kesin-proje: avan-proje
+olcek:
+metretul: supurgelik denizlik korkuluk seramik
+metrekup-hesabi:
+insaat-m2-hesabi: galeri-boslugu
+insaat-yuzdesi: kaba-yapi ince-isler pursantaj
+minha: poz
+kot-farki: sev istinat-duvari kot
+nivo: nivo-aleti mira kot
+nivelman: roper kot
+total-station: prizma
+adam-saat:
+eskalasyon: fiyat-endeksi fiyat-farki
+ilk-insaat: kerpic
+insaat-oncesi: imar-durumu aplikasyon metraj taseron mobilizasyon
+insaat-mevsimi:
+insaat-programlari: bim is-programi metraj hakedis
+iskele: iskele-dikmesi iskele-platformu taban-plakasi
+kule-vinc: karsi-agirlik vinc-bomu
+metraj: parke supurgelik
+pursantaj: mekanik-elektrik-tesisat
+yesil-defter: poz atasman hakedis
+atasman: yuklenici aks
+taseron: isveren ana-yuklenici muteahhit
+imalat-projesi: ipe-profil kaynakli-baglanti
+yaklasik-maliyet: metraj birim-fiyat ihale
+kesif: is-kalemi birim-fiyat metraj
+mukayeseli-kesif: is-kalemi kesif
+boq: poz birim-fiyat
+birim-fiyat-sozlesme: birim-fiyat
+goturu-bedel: ek-is
+fidic: isveren yuklenici anahtar-teslim
+jv: isveren
+teminat: gecici-kabul kesin-kabul
+ara-yuz: topraklama grout ankraj
+is-artisi:
+sure-uzatimi: kritik-yol is-programi
+poz: kalip iskele
+birim-fiyat-analizi: genel-gider
+verim: adam-saat
+fire: kesim-listesi
+yapi-yaklasik-birim-maliyeti: yapi-sinifi
+5d-bim: bim
+deger-muhendisligi: yasam-dongusu-maliyeti
+ek-is:
+hakedis: kesinti
+kumulatif: hakedis
+fiyat-farki: hakedis fiyat-endeksi
+yi-ufe: fiyat-endeksi fiyat-farki
+kesinti: avans teminat stopaj
+kesin-hesap: hakedis
+gecici-kabul: kesin-kabul bakim-suresi teminat
+avans: hakedis
+kdv-tevkifati: isveren taseron kdv
+is-programi: hafriyat temel kaba-yapi ince-isler
+wbs: is-paketi kalip donati
+kritik-yol: is-programi
+bolluk: kritik-yol
+s-egrisi:
+nakit-akisi: tahsilat
+evm: planlanan-deger kazanilan-deger gerceklesen-maliyet
+cpi-spi: kazanilan-deger planlanan-deger gerceklesen-maliyet
+teknik-ofis: proje-muellifi isveren satin-alma metraj hakedis
+yaptirim-merdiveni: ihtarname
+rfi: proje-muellifi
+revizyon: revizyon-bulutu
+cde:
+mobilizasyon: kule-vinc
+eksik-kusur: kapi-pervazi derz-dolgu
+santiye-sefi: gunluk-rapor is-programi
+gunluk-rapor:
+as-built:
+look-ahead: is-programi
+paspayi: paspayi-takozu etriye
+kur: beton
+dokum-onayi: paspayi transmikser
+soguk-derz: priz
+capa: kok-neden
+asrs: stacker-crane palet-rafi wms
+stacker-crane: teleskopik-catal
+saha/envanter-akisi: taseron irsaliye ana-yuklenici
+saha/palet-izi: wms wcs plc
+saha/perde-kalip: sove perde-beton kalip
+saha/test-siniri: asrs stacker-crane konveyor
+taseron/guvence-egrisi: teminat kesinti
+taseron/hakedis-akisi: metraj ncr puantaj kesinti teminat hakedis
+taseron/vakalar: alt-taseron teminat kesinti ikame
+taseron/yaptirim-merdiveni: ncr ihtarname ikame fesih gunluk-rapor
+temel-oturmasi: zemin-etudu yapi-yuku
+fore-kazik: aplikasyon donati beton-dokumu
+basinc-dayanimi: taze-beton beton-numunesi kur
+transmikser: beton-santrali irsaliye slump beton-pompasi vibrator
+ano: kalip donati beton-dokumu kur
+mekanik-elektrik-tesisat: pis-su-tesisati temiz-su-tesisati
+anahtar-teslim: eksik-kusur
+puantaj: adam-saat
+basinc-testi: temiz-su-tesisati
+priz-suresi: cimento karma-suyu taze-beton priz kur
+beton-kivam-sinifi: slump-konisi slump
+kalkerli-cimento: klinker kalker alcitasi
+brut-beton: kalip donati paspayi vibrator kur
+kopuk-beton: cimento harc beton-pompasi kur
+baski-beton: kalip mastar kur
+puskurtme-beton: drenaj celik-hasir karot kur
+beton-santrali: transmikser beton-dokumu
+ilave-donati: donati insaat-demiri
+kalip-iskelesi: kalip taban-plakasi yapi-yuku
+yatik-kiris: doseme doseme-disi kiris kolon temel
+baslik-kirisi: fore-kazik kazik-basligi donati kalip kur ankraj
+kuyu-temel: donati beton-dokumu temel-kirisi radye-temel
+palplans: zemin-etudu
+negatif-yalitim: kur
+cekirdek-yalitim: ince-siva isi-yalitim-levhasi
+karo-doseme-plani: karolaj derz-dolgu
+beton-briket: cimento agrega harc siva
+kaba-insaat: aplikasyon temel kolon perde-beton kiris doseme cati
+formen: proje-muellifi
+baret-renkleri:
+frp: karbon-fiber epoksi
+onay-dosyasi: proje-muellifi
+garantili-azami-bedel: kesin-hesap
+acik-ihale-usulu: ihale teminat
+pazarlik-usulu: ihale
+sinir-deger: yaklasik-maliyet ihale
+icmal: metraj is-kalemi
+gecikme-cezasi: sure-uzatimi
+esasli-tadilat: mimari-tadilat-projesi yapi-ruhsati
+basit-tadilat: tadilat-izni
+yuksek-rafli-depo: palet-rafi zemin-etudu
+raf-tasiyicili: kar-yuku ruzgar-yuku palet-rafi temel
+selektif-raf: raf-koridoru palet-rafi
+shuttle: palet-rafi
+en-15512: sehim yapi-yuku aciklik
+fem-9851: stacker-crane konveyor
+agrega: kum cimento karma-suyu
+grout: taban-plakasi ankraj celik-kolon temel
+yapi-celigi: ipe-profil akma-dayanimi
+civata: somun cekme-dayanimi akma-dayanimi
+kimyasal-ankraj: epoksi
+trapez-sac: kompozit-doseme cati-ortusu
+sandvic-panel: tas-yunu cati-ortusu
+bims: siva
+eps-xps: isi-yalitim-levhasi
+tas-yunu: isi-yalitim-levhasi
+bitumlu-membran: saloma boya-astari su-yalitimi
+seramik: seramik-yapistirici sap doseme
+seramik-yapistirici: mala
+boya: siva saten-alci boya-astari
+kiremit: lata kaplama-tahtasi su-yalitim-ortusu cati-egimi
+parke: supurgelik silte sap
+aderans: nervur cekme-kuvveti
+rotre: kur dilatasyon
+plywood: kalip perde-beton kolon
+kalip-yagi: kalip donati
+tie-rod: kalip-kusagi somun perde-beton
+teleskopik-dikme: taban-plakasi kalip
+donati-tahvili: proje-muellifi donati
+su-tutucu-bant: yeralti-suyu perde-beton temel
+sehpa-donatisi: paspayi-takozu celik-hasir
+beton-pompasi: vinc-bomu destek-ayagi
+helikopter-perdahi: taze-beton
+saha-betonu: kompaksiyon dilatasyon naylon-ortu kirmatas-alt-temel
+geotekstil: cakil-filtre
+drenaj-levhasi: su-yalitimi drenaj-borusu geri-dolgu perde-beton
+topraklama: elektrik-panosu es-potansiyel-bara kacak-akim-rolesi
+temel-vizesi: aplikasyon hafriyat donati filiz topraklama su-yalitimi
+isi-koprusu: kolon kiris doseme yogusma kuf
+u-degeri: siva tugla isi-yalitim-levhasi
+derz-dolgu: seramik-yapistirici silikon
+supurgelik: parke silte
+kor-kasa: dograma
+self-leveling: kirpi-rulo boya-astari
+yuzer-sap: kenar-bandi doseme naylon-ortu
+cift-cam: low-e-kaplama argon-dolgu
+korkuluk: kupeste taban-plakasi
+mertek-asik: mahya cati-ortusu
+mahya: kiremit sacak cati-egimi
+osb:
+cati-egimi: cati-ortusu
+yagmur-olugu: yagmur-inis-borusu sacak
+linye-sorti: elektrik-panosu
+kacak-akim-rolesi: elektrik-panosu topraklama
+kolektor: yerden-isitma debi
+yerden-isitma: seramik sap isi-yalitim-levhasi kolektor
+pis-su-egimi: rogar dirsek pis-su-tesisati
+basinc-testi: manometre kor-tapa temiz-su-tesisati
+rogar: pis-su-tesisati
+enerji-kimlik-belgesi:
+avan-proje: uygulama-ve-kesin-proje
+is-bitirme-belgesi: yuklenici gecici-kabul iskan

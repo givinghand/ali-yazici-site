@@ -3,6 +3,7 @@ import { cv, PUBLIC_SITE, slugify } from '../data/site';
 import { tools } from '../data/tools';
 import { TERMS } from '../data/sozluk';
 import { GENEL } from '../data/genel';
+import { kisaDil, KISA } from '../lib/terim-kisa';
 import { genelDil } from '../data/genel/dil';
 import { SABLONLAR } from '../data/sablonlar';
 import { TERIM_EN, SABLON_EN } from '../data/adresler';
@@ -40,8 +41,8 @@ export async function GET() {
     line('Consulting (English)', U('/en/consulting'), 'Topics covered (bids, take-off and cost, progress payments, scheduling, subcontracts, automated warehouses) and how the work proceeds.'),
     line('Danışmanlık (Türkçe)', U('/danismanlik'), 'Destek verilen konular ve çalışmanın nasıl ilerlediği.'),
     '', '## Glossary', '',
-    line('Construction glossary', U('/en/glossary'), `${TERMS.length + GENEL.length} construction terms: meaning, drawing, example and a tip from site.`),
-    line('İnşaat sözlüğü (TR)', U('/sozluk'), `${TERMS.length + GENEL.length} inşaat terimi: tanım, çizim, örnek ve şantiye püf noktası.`),
+    line('Construction glossary', U('/en/glossary'), `${TERMS.length + GENEL.length + KISA.length} construction terms: meaning, drawing, example and a tip from site.`),
+    line('İnşaat sözlüğü (TR)', U('/sozluk'), `${TERMS.length + GENEL.length + KISA.length} inşaat terimi: tanım, çizim, örnek ve şantiye püf noktası.`),
     '', '## Free Excel templates', '',
     ...SABLONLAR.map((t) => line(t.en[0] + ' (.xlsx)', U(`/en/templates/${SABLON_EN[t.file.replace('.xlsx', '')]}`), t.en[1])),
     line('All templates', U('/en/templates'), 'Free Excel templates with formulas, in English (Turkish versions on the Turkish page).'),
@@ -55,9 +56,11 @@ export async function GET() {
     '', '## Glossary (English)', '',
     ...TERMS.map((t) => line(t.en[0], U(`/en/glossary/${TERIM_EN[t.id]}`), t.en[1])),
     ...genelDil('en').map((t) => line(t.ad, U(`/en/glossary/${TERIM_EN[t.id]}`), t.tan)),
+    ...kisaDil('en').map((t) => line(t.ad, U(`/en/glossary/${TERIM_EN[t.id]}`), t.tan)),
     '', '## Sözlük (Türkçe)', '',
     ...TERMS.map((t) => line(t.tr[0], U(`/sozluk/${t.id}`), t.tr[1])),
     ...GENEL.map((t) => line(t.ad, U(`/sozluk/${t.id}`), t.tan)),
+    ...kisaDil('tr').map((t) => line(t.ad, U(`/sozluk/${t.id}`), t.tan)),
     '', '## Post topics (English)', '',
     ...HEPSI.map((k) => line(metin(k, 'en').ad, U(konuYol(k, 'en')), metin(k, 'en').soz)),
     '', '## Yazı konuları (Türkçe)', '',

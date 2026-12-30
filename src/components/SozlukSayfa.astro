@@ -3,8 +3,10 @@
 import Term from './Term.astro';
 import GenelTerim from './GenelTerim.astro';
 import { genel } from '../data/genel';
+import KisaTerim from './KisaTerim.astro';
+import { kisa } from '../lib/terim-kisa';
 import type { Lang } from '../i18n';
 interface Props { lang: Lang; id: string }
 const { lang, id } = Astro.props;
 ---
-{genel(id) ? <GenelTerim lang={lang} id={id} /> : <Term lang={lang} id={id} />}
+{kisa(id) ? <KisaTerim lang={lang} id={id} /> : genel(id) ? <GenelTerim lang={lang} id={id} /> : <Term lang={lang} id={id} />}

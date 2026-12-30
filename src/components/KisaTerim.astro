@@ -1,0 +1,34 @@
+---
+// Kısa sözlük maddesi: terimin geçtiği çizim, kısa tanım, sahada dikkat edilecek nokta
+import Detay from './Detay.astro';
+import Cizim from './Cizim.astro';
+import { KISA, KISA_YAZI, kisa, terimAdlari, cizimTerimleri, gectigiCizimler } from '../lib/terim-kisa';
+import { soru } from '../data/genel/dil';
+import { PUBLIC_SITE } from '../data/site';
+import { hece } from '../lib/hece';
+import { cizimLd, cizimYol } from '../lib/cizim';
+import { terimKonum } from '../lib/acilir';
+import { tt, href, locale, type Lang } from '../i18n';
+interface Props { lang: Lang; id: string }
+const { lang, id } = Astro.props;
+const T = tt(lang), t = kisa(id)!, [ad, tan, saha] = t.dil[lang], yer = terimKonum(id, lang), g = yer.ad, kok = href('/sozluk', lang);
+const yol = (x: string) => href(`/sozluk/${x}`, lang), adlar = terimAdlari(lang), adi = (x: string) => adlar.get(x)!.replace(/ \([^)]*\)$/, '');
+const h1 = soru(ad, lang), { once, sonra } = yer;
+const gectigi = gectigiCizimler(id).filter((x) => adlar.has(x));
+const yakin = [...new Set([...gectigi, t.ciz].flatMap(cizimTerimleri))].filter((x) => x !== id && adlar.has(x)).slice(0, 8);
+const ld = [{ '@type': 'DefinedTerm', '@id': `${PUBLIC_SITE}${yol(id)}/#terim`, name: ad, description: tan, url: `${PUBLIC_SITE}${yol(id)}/`, inDefinedTermSet: `${PUBLIC_SITE}${kok}/#set`, inLanguage: locale(lang) }, cizimLd(id, lang, yol(id))];
+const yan = [{ ad: T('Birlikte okunanlar', 'Related terms'), link: yakin.map((x) => [adi(x), yol(x)] as [string, string]) }];
+---
+<Detay lang={lang} title={h1} description={`${tan} ${saha}`} h1={hece(h1, lang)} lede={tan}
+  crumbs={[[T('Sözlük', 'Glossary'), kok], yer.ust, [g, yer.h], [ad]]}
+  meta={[[T('Proje', 'Sheet'), `K-${101 + KISA.indexOf(t)}`], [T('Tür', 'Type'), T('Terim', 'Term')], [T('Bölüm', 'Section'), g], lang === 'tr' ? ['Ölçek', 'Ölçeksiz'] : [T('', 'In Turkish'), t.dil.tr[0].replace(/ \([^)]*\)$/, '')]]}
+  ld={ld} yan={yan} image={`${cizimYol(id, lang)}.png`}>
+  <Cizim id={id} lang={lang} />
+  <h2>{KISA_YAZI.sahada[lang]}</h2>
+  <p>{saha}</p>
+  {gectigi.length > 0 && <><h2>{KISA_YAZI.gectigi[lang]}</h2><ul>{gectigi.map((x) => <li><a class="link" href={yol(x)}>{adi(x)}</a></li>)}</ul></>}
+  <nav class="dt-nav" slot="son" aria-label={T('Bölümdeki terimler', 'Terms in this section')}>
+    {once ? <a class="link" href={yol(once.id)} rel="prev">← {once.ad}</a> : <a class="link" href={yer.h}>← {g}</a>}
+    {sonra ? <a class="link" href={yol(sonra.id)} rel="next">{sonra.ad} →</a> : <a class="link" href={kok}>{T('Tüm terimler', 'All terms')} →</a>}
+  </nav>
+</Detay>

@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import { SEMALAR } from '../data/semalar';
 import { YAZI_GORSEL, YAZI_SVG } from '../data/yazi-gorsel';
 import { gorselHtml, type S } from './gorsel';
+import { cizimTerimHtml } from './terim-kisa';
 import { tt, type Lang } from '../i18n';
 
 const duz = (s: string) => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
@@ -46,7 +47,8 @@ function semalar(html: string, lang: Lang) {
     const boy = fs.readFileSync(`public${src}`, 'utf8').slice(0, 400).match(/viewBox="0 0 (\d+) (\d+)"/);
     if (!boy) return p;
     const anahtar = src.split('/').pop()!.replace(/-[a-z]{2}\.svg$/, ''), k = SEMALAR[anahtar], karar = k && tt(lang)(k[0], k[1]);
-    return `<figure class="sema"><a class="sema-a" href="${src}" data-buyut data-w="${boy[1]}" data-h="${boy[2]}" aria-haspopup="dialog"><img src="${src}" width="${boy[1]}" height="${boy[2]}" alt="${alt}" loading="lazy" decoding="async"><span class="byt-et">${tt(lang)('Büyüt', 'Enlarge')}</span></a>${karar ? `<figcaption>${karar}</figcaption>` : ''}</figure>`;
+    const s = src.match(/^\/sozluk\/(?:[a-z]{2}\/)?([\w-]+)\.svg$/)?.[1] ?? src.match(/^\/yazilar\/((?:saha|taseron)\/[\w-]+)-[a-z]{2}\.svg$/)?.[1];
+    return `<figure class="sema"><a class="sema-a" href="${src}" data-buyut data-w="${boy[1]}" data-h="${boy[2]}" aria-haspopup="dialog"><img src="${src}" width="${boy[1]}" height="${boy[2]}" alt="${alt}" loading="lazy" decoding="async"><span class="byt-et">${tt(lang)('Büyüt', 'Enlarge')}</span></a>${karar ? `<figcaption>${karar}</figcaption>` : ''}${s ? cizimTerimHtml(s, lang) : ''}</figure>`;
   });
 }
 

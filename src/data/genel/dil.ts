@@ -9,7 +9,7 @@ for (const [yol, m] of Object.entries(DOSYA)) Object.assign((C[yol.split('/')[1]
 for (const t of OTO.terimler as any[]) for (const d of ['en', 'de', 'fr', 'es', 'ar', 'ru']) (C[d] ||= {})[t.id] = t.dil[d] as Ceviri;
 // "What is a …?" kalıbında belirsizlik eki almayan İngilizce adlar
 const EKSIZ = /concrete|cement|investigation|grouting|liquefaction|drainage|grading|segregation|hydration|durability|formwork|rebar|mesh|strength|ductility|analysis|irregularity|capacity|elasticity|load$/i;
-const soru = (ad: string, lang: Lang) => {
+export const soru = (ad: string, lang: Lang) => {
   const a = ad.replace(/ \([^)]*\)/g, '');
   if (lang === 'tr') return `${a} nedir?`;
   if (lang === 'en') { const k = /^(Portland|[A-Z]{2})/.test(a) ? a : a[0].toLowerCase() + a.slice(1); return /eaves$/i.test(a) ? `What are ${k}?` : `What is ${EKSIZ.test(a) ? '' : /^[aeiou]/i.test(a) ? 'an ' : 'a '}${k}?`; }

@@ -1,0 +1,384 @@
+@karma-suyu betonarme/beton mixing-water
+tr|Karma suyu|Betonu karmak için katılan, çimentoyla tepkimeye giren sudur.|Sahada mikserin içine su eklemeyin; her fazla litre dayanımı düşürür.
+en|Mixing water|The water added to concrete that reacts with the cement.|Never add water to the truck on site; every extra litre lowers strength.
+de|Anmachwasser|Wasser im Beton, das mit dem Zement reagiert.|Auf der Baustelle kein Wasser in den Fahrmischer geben; jeder Liter zu viel mindert die Festigkeit.
+fr|Eau de gâchage|Eau ajoutée au béton, qui réagit avec le ciment.|N’ajoutez pas d’eau dans la toupie ; chaque litre en trop fait baisser la résistance.
+es|Agua de amasado|Agua del hormigón que reacciona con el cemento.|No añada agua en el camión; cada litro de más reduce la resistencia.
+ar|ماء الخلط|الماء المضاف إلى الخرسانة والذي يتفاعل مع الإسمنت.|لا تضف ماءً إلى الخلاطة في الموقع؛ كل لتر زائد يخفض المقاومة.
+ru|Вода затворения|Вода в бетоне, вступающая в реакцию с цементом.|Не доливайте воду в миксер на площадке: каждый лишний литр снижает прочность.
+@hava-boslugu betonarme/beton air-voids
+tr|Hava boşluğu (beton)|Taze betonun içinde kalan hava kabarcıklarıdır.|Vibratörle atılmayan boşluk dayanımı ve geçirimsizliği düşürür.
+en|Air voids|Air bubbles left inside fresh concrete.|Voids not removed by vibration reduce strength and watertightness.
+de|Luftporen|Im Frischbeton verbliebene Luftblasen.|Nicht ausgerüttelte Poren mindern Festigkeit und Dichtheit.
+fr|Vides d’air|Bulles d’air restées dans le béton frais.|Non chassés par la vibration, ils réduisent résistance et étanchéité.
+es|Huecos de aire|Burbujas de aire que quedan en el hormigón fresco.|Si no se eliminan vibrando, bajan la resistencia y la estanqueidad.
+ar|الفراغات الهوائية|فقاعات هواء تبقى داخل الخرسانة الطرية.|ما لا يطرده الهزاز منها يضعف المقاومة وعدم النفاذية.
+ru|Воздушные пустоты|Пузырьки воздуха, оставшиеся в свежем бетоне.|Не удалённые вибрированием пустоты снижают прочность и водонепроницаемость.
+@petek-bosluk betonarme/beton honeycombing
+tr|Peteklenme|Beton yüzeyinde iri agreganın arasının harçla dolmayıp boşluklu kalmasıdır.|Onarmadan önce derinliğine bakın; donatı görünüyorsa mühendise haber verin.
+en|Honeycombing|Voids on a concrete face where mortar failed to fill between coarse aggregate.|Probe the depth before patching; if bars show, tell the engineer.
+de|Kiesnester|Hohlstellen, in denen der Mörtel die groben Körner nicht umschlossen hat.|Vor dem Ausbessern Tiefe prüfen; bei sichtbarer Bewehrung den Ingenieur informieren.
+fr|Nids de cailloux|Vides en parement où le mortier n’a pas rempli entre les gros granulats.|Sondez la profondeur avant de ragréer ; si les aciers sont visibles, prévenez l’ingénieur.
+es|Coqueras|Huecos en la cara del hormigón donde el mortero no rellenó entre los áridos gruesos.|Mida la profundidad antes de reparar; si asoma la armadura, avise al ingeniero.
+ar|التعشيش|فراغات في سطح الخرسانة لم تملأ المونة فيها ما بين الركام الكبير.|اختبر العمق قبل الترميم؛ وإذا ظهر الحديد فأبلغ المهندس.
+ru|Раковины (пористость)|Пустоты на поверхности, где раствор не заполнил промежутки между крупным заполнителем.|До ремонта проверьте глубину; если видна арматура, сообщите инженеру.
+@akiskanlastirici betonarme/beton plasticiser
+tr|Akışkanlaştırıcı|Su eklemeden betonun kıvamını artıran kimyasal katkıdır.|Dozajı santralde ayarlanır; sahada gerekiyorsa üreticinin talimatıyla ve kayıtla eklenir.
+en|Plasticiser|An admixture that makes concrete flow better without extra water.|Dosing belongs at the plant; any site addition follows the supplier’s instructions and is recorded.
+de|Fließmittel|Zusatzmittel, das den Beton ohne zusätzliches Wasser fließfähiger macht.|Dosiert wird im Werk; Nachdosieren nur nach Herstellervorgabe und mit Protokoll.
+fr|Plastifiant|Adjuvant qui fluidifie le béton sans ajout d’eau.|Le dosage se fait en centrale ; tout ajout sur site suit le fournisseur et se note.
+es|Plastificante|Aditivo que hace más fluido el hormigón sin añadir agua.|Se dosifica en planta; cualquier adición en obra sigue al proveedor y se anota.
+ar|الملدن|إضافة كيميائية تزيد سيولة الخرسانة دون ماء إضافي.|تضبط جرعته في المحطة، وأي إضافة في الموقع تكون بتعليمات المورد وتسجل.
+ru|Пластификатор|Добавка, повышающая подвижность бетона без лишней воды.|Дозируется на заводе; добавление на площадке только по указаниям поставщика и с записью.
+@priz-geciktirici betonarme/beton set-retarder
+tr|Priz geciktirici|Betonun sertleşmeye başlamasını erteleyen katkıdır.|Sıcakta ve uzun yolda kullanılır; yüzey geç sertleşeceği için perdah saatini ona göre planlayın.
+en|Set retarder|An admixture that delays the start of hardening.|Used in heat and on long hauls; plan finishing later because the surface sets late.
+de|Verzögerer|Zusatzmittel, das den Erstarrungsbeginn hinausschiebt.|Für Hitze und lange Wege; das Glätten entsprechend später einplanen.
+fr|Retardateur de prise|Adjuvant qui repousse le début du durcissement.|Utile par forte chaleur et long transport ; prévoyez un talochage plus tardif.
+es|Retardador de fraguado|Aditivo que retrasa el inicio del endurecimiento.|Se usa con calor y transportes largos; programe el acabado más tarde.
+ar|مؤخر الشك|إضافة تؤخر بدء تصلب الخرسانة.|يستخدم في الحر والمسافات الطويلة؛ خطط للتشطيب متأخرًا.
+ru|Замедлитель схватывания|Добавка, отодвигающая начало твердения.|Нужен в жару и при дальней доставке; затирку планируйте позже.
+@priz-hizlandirici betonarme/beton set-accelerator
+tr|Priz hızlandırıcı|Betonun erken sertleşmesini ve dayanım kazanmasını hızlandıran katkıdır.|Soğukta yardım eder ama örtü ve kürün yerini tutmaz.
+en|Set accelerator|An admixture that speeds up setting and early strength gain.|It helps in cold weather but does not replace covering and curing.
+de|Beschleuniger|Zusatzmittel, das Erstarren und Frühfestigkeit beschleunigt.|Hilft bei Kälte, ersetzt aber weder Abdecken noch Nachbehandlung.
+fr|Accélérateur de prise|Adjuvant qui hâte la prise et la résistance au jeune âge.|Utile par temps froid, il ne remplace ni la protection ni la cure.
+es|Acelerante de fraguado|Aditivo que acelera el fraguado y la resistencia inicial.|Ayuda con frío, pero no sustituye la protección ni el curado.
+ar|مسرع الشك|إضافة تسرّع التصلب واكتساب المقاومة المبكرة.|يفيد في البرد لكنه لا يغني عن التغطية والمعالجة.
+ru|Ускоритель схватывания|Добавка, ускоряющая схватывание и набор ранней прочности.|Помогает в холод, но не заменяет укрытие и уход за бетоном.
+@hava-surukleyici-katki betonarme/beton air-entraining-agent
+tr|Hava sürükleyici katkı|Betonda küçük ve düzenli hava kabarcıkları oluşturup donmaya direnci artıran katkıdır.|Her %1 fazla hava dayanımı yaklaşık %5 düşürür; hava miktarını sahada ölçtürün.
+en|Air-entraining agent|An admixture creating small, even air bubbles that improve freeze resistance.|Each extra 1% of air costs about 5% of strength; have the air content tested on site.
+de|Luftporenbildner|Zusatzmittel, das feine, gleichmäßige Poren erzeugt und den Frostwiderstand erhöht.|Jedes Prozent Luft mehr kostet etwa 5% Festigkeit; Luftgehalt auf der Baustelle messen.
+fr|Entraîneur d’air|Adjuvant qui crée de fines bulles régulières et améliore la tenue au gel.|Chaque 1% d’air en plus coûte environ 5% de résistance ; mesurez-le sur site.
+es|Aireante|Aditivo que crea burbujas pequeñas y regulares y mejora la resistencia al hielo.|Cada 1% de aire de más resta cerca de un 5% de resistencia; mídalo en obra.
+ar|مادة إدخال الهواء|إضافة تولد فقاعات صغيرة منتظمة وتزيد مقاومة التجمد.|كل 1% هواء زائد يخفض المقاومة نحو 5%؛ اطلب قياسه في الموقع.
+ru|Воздухововлекающая добавка|Добавка, создающая мелкие равномерные поры и повышающая морозостойкость.|Каждый лишний 1% воздуха отнимает около 5% прочности; измеряйте на площадке.
+@priz betonarme/beton setting
+tr|Priz|Çimento hamurunun akışkanlığını kaybedip katılaşmaya başlamasıdır.|Prizi başlayan beton yerleştirilmez; döküm planını mikser aralığına göre yapın.
+en|Setting|The stage at which cement paste loses fluidity and starts to stiffen.|Concrete that has begun to set must not be placed; plan truck intervals accordingly.
+de|Erstarren|Stadium, in dem der Zementleim seine Fließfähigkeit verliert und steif wird.|Angesteiften Beton nicht einbauen; Fahrmischerfolge danach planen.
+fr|Prise|Moment où la pâte de ciment perd sa fluidité et commence à durcir.|On ne met pas en place un béton qui a fait prise ; réglez la cadence des toupies.
+es|Fraguado|Momento en que la pasta de cemento pierde fluidez y empieza a endurecer.|No se coloca hormigón que ha empezado a fraguar; planifique la frecuencia de camiones.
+ar|الشك (الأخذ)|المرحلة التي تفقد فيها عجينة الإسمنت سيولتها وتبدأ بالتصلب.|لا توضع خرسانة بدأت تشك؛ نظّم فواصل وصول الخلاطات.
+ru|Схватывание|Стадия, когда цементное тесто теряет подвижность и начинает твердеть.|Схватившийся бетон не укладывают; интервалы миксеров планируйте с учётом этого.
+@beton-numunesi betonarme/beton,santiye/kalite concrete-test-specimen
+tr|Beton numunesi|Dayanım deneyi için döküm sırasında alınan küp ya da silindir örnektir.|Numuneyi döküm ağzından alın, sarsmadan saklayın ve etiketine döküm yerini yazın.
+en|Concrete test specimen|A cube or cylinder taken during the pour for strength testing.|Sample at the point of discharge, store it undisturbed and label the pour location.
+de|Betonprobekörper|Beim Betonieren entnommener Würfel oder Zylinder für die Festigkeitsprüfung.|An der Einbaustelle entnehmen, erschütterungsfrei lagern und das Bauteil vermerken.
+fr|Éprouvette de béton|Cube ou cylindre confectionné au coulage pour l’essai de résistance.|Prélevez au point de coulage, conservez sans choc et notez la partie d’ouvrage.
+es|Probeta de hormigón|Cubo o cilindro tomado durante el vertido para ensayar la resistencia.|Tómela en el punto de vertido, consérvela sin golpes y anote el elemento.
+ar|عينة الخرسانة|مكعب أو أسطوانة تؤخذ أثناء الصب لاختبار المقاومة.|خذها من نقطة الصب واحفظها دون اهتزاز واكتب موضع الصب على البطاقة.
+ru|Контрольный образец бетона|Куб или цилиндр, отобранный при бетонировании для испытания прочности.|Отбирайте на месте укладки, храните без толчков и подписывайте конструкцию.
+@taze-beton betonarme/beton fresh-concrete
+tr|Taze beton|Henüz priz almamış, kalıba yerleştirilebilen betondur.|Santralden çıkıştan döküm sonuna kadar geçen süreyi irsaliyeden takip edin.
+en|Fresh concrete|Concrete that has not set and can still be placed.|Track the time from batching to placing on the delivery ticket.
+de|Frischbeton|Noch nicht erstarrter, verarbeitbarer Beton.|Zeit vom Mischen bis zum Einbau anhand des Lieferscheins verfolgen.
+fr|Béton frais|Béton qui n’a pas fait prise et peut encore être mis en place.|Suivez sur le bon de livraison le temps écoulé depuis le malaxage.
+es|Hormigón fresco|Hormigón que aún no ha fraguado y puede colocarse.|Controle en el albarán el tiempo desde la carga hasta la puesta en obra.
+ar|الخرسانة الطرية|خرسانة لم تشك بعد ويمكن صبها.|تابع من إذن التوريد الزمن من الخلط حتى الصب.
+ru|Бетонная смесь|Ещё не схватившийся бетон, который можно укладывать.|По накладной следите за временем от замеса до укладки.
+@slump-konisi santiye/ekipman,santiye/kalite slump-cone
+tr|Slump konisi|Betonun çökme değerini ölçmekte kullanılan 30 cm yüksekliğinde kesik konidir.|Düz ve sağlam bir tabla üzerinde, 3 tabaka hâlinde doldurup şişleyin.
+en|Slump cone|A 30 cm truncated cone used to measure the slump of concrete.|Fill it in 3 rodded layers on a flat, firm board.
+de|Setzmaßkegel|30 cm hoher Kegelstumpf zur Messung des Setzmaßes.|Auf ebener, fester Unterlage in 3 Lagen füllen und stochern.
+fr|Cône d’Abrams|Tronc de cône de 30 cm servant à mesurer l’affaissement du béton.|Remplissez-le en 3 couches piquées sur une plaque plane et stable.
+es|Cono de Abrams|Tronco de cono de 30 cm para medir el asiento del hormigón.|Llénelo en 3 capas picadas sobre una base plana y firme.
+ar|مخروط الهبوط|مخروط ناقص بارتفاع 30 سم لقياس هبوط الخرسانة.|املأه على 3 طبقات مدكوكة فوق قاعدة مستوية ثابتة.
+ru|Конус Абрамса|Усечённый конус высотой 30 см для измерения осадки смеси.|Заполняйте в 3 слоя со штыкованием на ровном жёстком поддоне.
+@karot-makinesi santiye/ekipman core-drill
+tr|Karot makinesi|Sertleşmiş betondan silindir numune kesen elmas uçlu delme makinesidir.|Kesmeden önce donatı yerini tarayın ve deliği aynı gün onarım harcıyla kapatın.
+en|Core drill|A diamond-tipped machine cutting cylindrical samples from hardened concrete.|Scan for bars first and fill the hole with repair mortar the same day.
+de|Kernbohrgerät|Maschine mit Diamantkrone, die Bohrkerne aus Festbeton schneidet.|Vorher Bewehrung orten und das Loch noch am selben Tag verschließen.
+fr|Carotteuse|Machine à couronne diamantée qui découpe des échantillons dans le béton durci.|Détectez les aciers avant et rebouchez le trou le jour même.
+es|Sacatestigos|Máquina con corona de diamante que extrae probetas del hormigón endurecido.|Detecte antes la armadura y rellene el hueco el mismo día.
+ar|آلة أخذ العينات اللبية|آلة برأس ماسي تقطع عينات أسطوانية من الخرسانة المتصلبة.|حدد مواقع الحديد قبل القطع واملأ الثقب بمونة إصلاح في اليوم نفسه.
+ru|Установка алмазного бурения|Машина с алмазной коронкой, вырезающая керны из затвердевшего бетона.|До бурения найдите арматуру и в тот же день заделайте отверстие.
+@irsaliye teknik-ofis/dokuman delivery-note
+tr|İrsaliye|Sahaya gelen malzemenin cinsini, miktarını ve sevk saatini gösteren belgedir.|Teslim almadan miktarı ve sınıfı siparişle karşılaştırın; imzalı kopyayı saklayın.
+en|Delivery note|The document showing what material arrived, how much and when it left.|Compare quantity and grade with the order before signing, and keep a copy.
+de|Lieferschein|Beleg über Art, Menge und Abfahrtszeit des gelieferten Materials.|Menge und Güte vor der Annahme mit der Bestellung vergleichen und eine Kopie ablegen.
+fr|Bon de livraison|Document indiquant la nature, la quantité et l’heure de départ du matériau.|Comparez avec la commande avant de signer et gardez une copie.
+es|Albarán|Documento con el tipo, la cantidad y la hora de salida del material entregado.|Compare con el pedido antes de firmar y guarde copia.
+ar|إذن التوريد|وثيقة تبين نوع المادة الواردة وكميتها ووقت خروجها.|قارن الكمية والصنف بالطلب قبل التوقيع واحتفظ بنسخة.
+ru|Накладная|Документ с видом, количеством и временем отгрузки материала.|До подписи сверьте объём и класс с заказом и сохраните копию.
+@kirec malzeme/betonarme-malzemeleri lime
+tr|Kireç|Kireç taşının pişirilmesiyle elde edilen, sıva ve harçta kullanılan bağlayıcıdır.|Söndürülmüş kireç havayla yavaş sertleşir; kireçli sıvada katların kurumasını bekleyin.
+en|Lime|A binder made by burning limestone, used in plaster and mortar.|Hydrated lime hardens slowly in air; let each lime coat dry.
+de|Kalk|Durch Brennen von Kalkstein gewonnenes Bindemittel für Putz und Mörtel.|Luftkalk erhärtet langsam; jede Lage gut trocknen lassen.
+fr|Chaux|Liant obtenu par cuisson du calcaire, utilisé en enduit et mortier.|La chaux aérienne durcit lentement ; laissez sécher chaque couche.
+es|Cal|Conglomerante obtenido al calcinar caliza, usado en revocos y morteros.|La cal aérea endurece despacio; deje secar cada capa.
+ar|الجير|مادة رابطة تنتج بحرق الحجر الجيري وتستخدم في اللياسة والمونة.|يتصلب الجير المطفأ ببطء في الهواء؛ انتظر جفاف كل طبقة.
+ru|Известь|Вяжущее из обожжённого известняка для штукатурки и растворов.|Воздушная известь твердеет медленно; давайте каждому слою высохнуть.
+@ucucu-kul malzeme/betonarme-malzemeleri fly-ash
+tr|Uçucu kül|Termik santrallerde kömürün yanmasından tutulan, betonda mineral katkı olarak kullanılan ince tozdur.|Dayanım kazanımını yavaşlatır; kür süresini kısaltmayın.
+en|Fly ash|A fine powder captured from coal power plants and used as a mineral addition in concrete.|It slows early strength gain, so do not cut curing short.
+de|Flugasche|Feines Pulver aus Kohlekraftwerken, als Betonzusatzstoff genutzt.|Sie verlangsamt die Frühfestigkeit; Nachbehandlung nicht verkürzen.
+fr|Cendres volantes|Fine poudre récupérée des centrales à charbon, ajoutée au béton.|Elle ralentit la prise de résistance ; ne raccourcissez pas la cure.
+es|Ceniza volante|Polvo fino recogido en centrales de carbón y usado como adición del hormigón.|Retrasa la resistencia inicial; no acorte el curado.
+ar|الرماد المتطاير|مسحوق ناعم يُجمع من محطات الفحم ويضاف إلى الخرسانة.|يبطئ اكتساب المقاومة المبكرة؛ لا تقصّر المعالجة.
+ru|Зола-унос|Тонкий порошок с угольных электростанций, минеральная добавка в бетон.|Замедляет ранний набор прочности: не сокращайте уход.
+@curuf malzeme/betonarme-malzemeleri blast-furnace-slag
+tr|Cüruf|Yüksek fırından çıkan, öğütülüp çimento ve betonda kullanılan yan üründür.|Sülfata dayanım ve düşük ısı sağlar; soğukta geç sertleşir.
+en|Blast furnace slag|A furnace by-product ground and used in cement and concrete.|It gives sulfate resistance and low heat, but hardens late in the cold.
+de|Hüttensand|Gemahlenes Nebenprodukt des Hochofens für Zement und Beton.|Sulfatbeständig und mit wenig Wärme, erhärtet bei Kälte aber spät.
+fr|Laitier de haut fourneau|Sous-produit sidérurgique moulu, utilisé dans le ciment et le béton.|Il apporte résistance aux sulfates et faible chaleur, mais durcit tard au froid.
+es|Escoria de alto horno|Subproducto siderúrgico molido que se usa en cemento y hormigón.|Aporta resistencia a sulfatos y poco calor, pero endurece tarde con frío.
+ar|خبث الأفران|ناتج ثانوي للأفران العالية يطحن ويستخدم في الإسمنت والخرسانة.|يعطي مقاومة للكبريتات وحرارة منخفضة، لكنه يتأخر في البرد.
+ru|Доменный шлак|Молотый побочный продукт доменных печей для цемента и бетона.|Даёт стойкость к сульфатам и малое тепло, но в холод твердеет долго.
+@kalker malzeme/betonarme-malzemeleri limestone
+tr|Kalker (kireç taşı)|Çimento ve kirecin ana ham maddesi olan, agrega olarak da kırılan tortul taştır.|Kırma taş olarak alırken temiz ve tozsuz olmasını isteyin.
+en|Limestone|A sedimentary rock that is the main raw material of cement and lime and is also crushed for aggregate.|When buying crushed stone, require it clean and dust-free.
+de|Kalkstein|Sedimentgestein, Hauptrohstoff für Zement und Kalk und auch als Splitt genutzt.|Als Splitt sauber und staubarm verlangen.
+fr|Calcaire|Roche sédimentaire, matière première du ciment et de la chaux, aussi concassée en granulat.|En granulat concassé, exigez-le propre et sans poussière.
+es|Caliza|Roca sedimentaria, materia prima del cemento y la cal, también triturada como árido.|Como árido triturado, exíjala limpia y sin polvo.
+ar|الحجر الجيري|صخر رسوبي هو المادة الأساسية للإسمنت والجير ويكسر ركامًا.|عند شرائه ركامًا اشترط نظافته وخلوه من الغبار.
+ru|Известняк|Осадочная порода, основное сырьё цемента и извести, также дробится на щебень.|Щебень принимайте чистым и без пыли.
+@doner-firin malzeme/betonarme-malzemeleri rotary-kiln
+tr|Döner fırın|Çimento ham maddesinin yaklaşık 1450 °C’de pişirildiği eğimli, dönen silindir fırındır.|Çimentonun maliyetini ve karbon salımını büyük ölçüde bu aşama belirler.
+en|Rotary kiln|An inclined rotating cylinder where cement raw meal is burnt at about 1450 °C.|This stage largely drives the cost and carbon footprint of cement.
+de|Drehrohrofen|Geneigter, rotierender Ofen, in dem Zementrohmehl bei rund 1450 °C gebrannt wird.|Diese Stufe prägt Kosten und CO₂-Bilanz des Zements.
+fr|Four rotatif|Cylindre incliné et tournant où le cru du ciment est cuit vers 1450 °C.|Cette étape détermine l’essentiel du coût et du carbone du ciment.
+es|Horno rotatorio|Cilindro inclinado giratorio donde el crudo del cemento se cuece a unos 1450 °C.|Esta fase marca el coste y la huella de carbono del cemento.
+ar|الفرن الدوار|أسطوانة مائلة دوارة تحرق فيها خامات الإسمنت عند نحو 1450 درجة مئوية.|هذه المرحلة تحدد معظم كلفة الإسمنت وانبعاثاته الكربونية.
+ru|Вращающаяся печь|Наклонный вращающийся цилиндр, где сырьевую муку цемента обжигают при 1450 °C.|Именно этот этап определяет стоимость и углеродный след цемента.
+@klinker malzeme/betonarme-malzemeleri clinker
+tr|Klinker|Döner fırından çıkan, öğütülünce çimentoya dönüşen pişmiş tanelerdir.|Katkılı çimentoda klinker oranı düşer; dayanım ve kür planını buna göre yapın.
+en|Clinker|The burnt nodules from the kiln that become cement when ground.|Blended cements contain less clinker; plan strength and curing accordingly.
+de|Klinker|Gebrannte Körner aus dem Ofen, die gemahlen Zement ergeben.|Kompositzemente enthalten weniger Klinker; Festigkeit und Nachbehandlung darauf abstimmen.
+fr|Clinker|Granules cuits sortant du four qui, broyés, donnent le ciment.|Les ciments composés en contiennent moins ; adaptez la cure.
+es|Clínker|Nódulos cocidos que salen del horno y, molidos, forman el cemento.|Los cementos con adiciones tienen menos; ajuste el curado.
+ar|الكلنكر|حبيبات محروقة تخرج من الفرن وتصبح إسمنتًا بعد طحنها.|يقل الكلنكر في الإسمنت المخلوط؛ خطط للمقاومة والمعالجة وفق ذلك.
+ru|Клинкер|Обожжённые гранулы из печи, при помоле превращающиеся в цемент.|В смешанных цементах клинкера меньше; учитывайте это в уходе.
+@alcitasi malzeme/betonarme-malzemeleri gypsum-rock
+tr|Alçıtaşı|Çimentonun prizini düzenlemek için klinkerle birlikte öğütülen ve alçının ham maddesi olan mineraldir.|Alçılı yüzeye doğrudan çimentolu malzeme sürmeyin; uygun astar kullanın.
+en|Gypsum rock|A mineral ground with clinker to control setting, and the raw material of gypsum plaster.|Do not apply cement-based material directly onto gypsum; use a suitable primer.
+de|Gipsstein|Mineral, das zur Abbindereglung mit Klinker vermahlen wird; Rohstoff für Gips.|Zementgebundene Stoffe nicht direkt auf Gips auftragen; passende Grundierung verwenden.
+fr|Gypse|Minéral broyé avec le clinker pour régler la prise, matière première du plâtre.|N’appliquez pas de produit au ciment directement sur plâtre ; utilisez un primaire.
+es|Piedra de yeso|Mineral que se muele con el clínker para regular el fraguado; materia prima del yeso.|No aplique materiales de cemento directamente sobre yeso; use imprimación.
+ar|حجر الجبس|معدن يطحن مع الكلنكر لضبط الشك، وهو المادة الخام للجص.|لا تضع مواد إسمنتية مباشرة على الجص؛ استخدم أساسًا مناسبًا.
+ru|Гипсовый камень|Минерал, размалываемый с клинкером для регулирования схватывания; сырьё для гипса.|Не наносите цементные составы прямо на гипс без подходящей грунтовки.
+@klor-etkisi betonarme/beton chloride-attack
+tr|Klor etkisi|Tuz ve deniz suyundaki klorun betona işleyip donatıyı paslandırmasıdır.|Kıyıda ve buz çözme tuzu olan yerde paspayını ve beton sınıfını artırın.
+en|Chloride attack|Chlorides from salt or sea water penetrating concrete and corroding the steel.|Near the coast or where de-icing salt is used, increase cover and concrete class.
+de|Chloridangriff|Chloride aus Salz oder Meerwasser dringen ein und lassen die Bewehrung rosten.|An der Küste und bei Tausalz Betondeckung und Festigkeitsklasse erhöhen.
+fr|Attaque par les chlorures|Les chlorures du sel ou de la mer pénètrent le béton et corrodent les aciers.|En bord de mer ou avec sels de déneigement, augmentez enrobage et classe.
+es|Ataque por cloruros|Los cloruros de la sal o el mar penetran el hormigón y corroen el acero.|En costa o con sales de deshielo, aumente recubrimiento y clase.
+ar|هجوم الكلوريدات|تغلغل كلوريدات الملح أو ماء البحر في الخرسانة وتآكل الحديد.|قرب البحر أو مع أملاح إذابة الجليد زد الغطاء وصنف الخرسانة.
+ru|Хлоридная коррозия|Хлориды соли и морской воды проникают в бетон и вызывают ржавление арматуры.|У моря и при солевой уборке льда увеличивайте защитный слой и класс бетона.
+@karbonatlasma betonarme/beton carbonation
+tr|Karbonatlaşma|Havadaki karbondioksidin betonun bazikliğini azaltıp donatıyı paslanmaya açık bırakmasıdır.|Fenolftalein testiyle derinliği ölçülür; eski yapıda güçlendirmeden önce baktırın.
+en|Carbonation|Carbon dioxide from air lowering concrete alkalinity and exposing the steel to rust.|Its depth is tested with phenolphthalein; check it before strengthening old buildings.
+de|Karbonatisierung|CO₂ aus der Luft senkt die Alkalität des Betons, sodass Stahl rosten kann.|Tiefe mit Phenolphthalein messen; vor der Verstärkung alter Bauten prüfen.
+fr|Carbonatation|Le CO₂ de l’air abaisse l’alcalinité du béton et expose les aciers à la rouille.|Sa profondeur se mesure à la phénolphtaléine, à vérifier avant tout renforcement.
+es|Carbonatación|El CO₂ del aire reduce la alcalinidad del hormigón y deja el acero expuesto.|La profundidad se mide con fenolftaleína; compruébela antes de reforzar.
+ar|الكربنة|ثاني أكسيد الكربون يقلل قلوية الخرسانة ويعرض الحديد للصدأ.|يقاس عمقها بالفينولفثالين؛ افحصه قبل تقوية المباني القديمة.
+ru|Карбонизация|Углекислый газ снижает щёлочность бетона, и арматура начинает ржаветь.|Глубину проверяют фенолфталеином, особенно перед усилением старых зданий.
+@donma-cozulme betonarme/beton freeze-thaw
+tr|Donma-çözülme|Betonun içindeki suyun tekrar tekrar donup çözülerek yüzeyi parçalamasıdır.|Açıkta kalan betonda hava sürükleyici katkı ve eğim kullanın.
+en|Freeze–thaw damage|Water in concrete freezing and thawing repeatedly and breaking up the surface.|For exposed concrete use air entrainment and give it a fall.
+de|Frost-Tau-Wechsel|Wiederholtes Gefrieren und Tauen des Porenwassers zerstört die Oberfläche.|Bei bewitterten Flächen Luftporenbeton und Gefälle vorsehen.
+fr|Gel-dégel|L’eau du béton gèle et dégèle en cycles et dégrade la surface.|Pour les bétons exposés, prévoyez entraîneur d’air et pente.
+es|Hielo-deshielo|El agua del hormigón se hiela y deshiela repetidamente y rompe la superficie.|En elementos expuestos use aireante y dé pendiente.
+ar|التجمد والذوبان|تكرار تجمد الماء داخل الخرسانة وذوبانه فيفتت السطح.|للخرسانة المكشوفة استخدم مادة إدخال الهواء وأعطها ميلًا.
+ru|Замораживание и оттаивание|Многократное замерзание воды в бетоне разрушает поверхность.|Для открытых конструкций применяйте воздухововлечение и уклон.
+@emniyet-dikmesi betonarme/kalip backprop
+tr|Emniyet dikmesi|Kalıp söküldükten sonra döşeme ve kirişi desteklemeye devam eden dikmedir.|Üst kat dökülürken alttaki dikmeleri almayın; yerlerini plan üzerinde gösterin.
+en|Backprop|A prop left to keep supporting a slab or beam after the formwork is struck.|Do not remove lower props while pouring above; show their positions on a plan.
+de|Notstütze|Stütze, die nach dem Ausschalen Decke und Balken weiter trägt.|Beim Betonieren darüber nicht entfernen; Positionen im Plan festhalten.
+fr|Étai de sécurité|Étai maintenu sous dalle et poutre après décoffrage.|Ne le retirez pas pendant le coulage de l’étage supérieur ; repérez-le sur plan.
+es|Puntal de reapuntalado|Puntal que sigue sosteniendo losa o viga tras desencofrar.|No lo quite mientras se hormigona arriba; indique su posición en plano.
+ar|دعامة الأمان|دعامة تبقى لإسناد البلاطة والكمرة بعد فك القالب.|لا تزلها أثناء صب الطابق الأعلى وحدد مواقعها على المخطط.
+ru|Стойка переопирания|Стойка, поддерживающая плиту и балку после распалубки.|Не убирайте при бетонировании этажа выше; отмечайте их места на схеме.
+@proje-muellifi teknik-ofis/dokuman design-author
+tr|Proje müellifi|Projeyi hazırlayan, imzalayan ve sorumluluğunu taşıyan mimar ya da mühendistir.|Sahada taşıyıcıyı etkileyen her değişiklik onun yazılı onayını gerektirir.
+en|Design author|The architect or engineer who prepares, signs and answers for a design.|Any site change affecting the structure needs their written approval.
+de|Entwurfsverfasser|Architekt oder Ingenieur, der den Plan erstellt, unterschreibt und verantwortet.|Jede tragwerksrelevante Änderung braucht seine schriftliche Freigabe.
+fr|Auteur du projet|Architecte ou ingénieur qui établit, signe et assume le projet.|Toute modification touchant la structure exige son accord écrit.
+es|Autor del proyecto|Arquitecto o ingeniero que redacta, firma y responde del proyecto.|Todo cambio que afecte a la estructura requiere su aprobación escrita.
+ar|معد المشروع|المهندس أو المعماري الذي يعد التصميم ويوقعه ويتحمل مسؤوليته.|أي تغيير يمس الهيكل يحتاج موافقته الخطية.
+ru|Автор проекта|Архитектор или инженер, разработавший и подписавший проект и отвечающий за него.|Любое изменение, затрагивающее конструкции, требует его письменного согласия.
+@cekme-donatisi betonarme/donati tension-reinforcement
+tr|Çekme donatısı|Kesitte çekme gerilmesini karşılayan donatıdır; açıklıkta altta, mesnette ve konsolda üsttedir.|Alt ve üst donatının yerini karıştırmak döşemede en pahalı hatadır.
+en|Tension reinforcement|The bars that resist tension: at the bottom in spans, at the top over supports and in cantilevers.|Swapping top and bottom steel is the costliest slab mistake.
+de|Zugbewehrung|Stäbe, die die Zugspannungen aufnehmen: im Feld unten, über Auflagern und in Kragarmen oben.|Obere und untere Lage zu verwechseln ist der teuerste Deckenfehler.
+fr|Armature tendue|Aciers qui reprennent la traction : en bas en travée, en haut sur appuis et en console.|Inverser les nappes haute et basse est l’erreur la plus coûteuse en dalle.
+es|Armadura de tracción|Barras que resisten la tracción: abajo en el vano, arriba sobre apoyos y en voladizos.|Confundir la armadura superior e inferior es el error más caro en losas.
+ar|حديد الشد|القضبان التي تقاوم الشد: أسفل في منتصف البحر وأعلى عند الركائز وفي الكابولي.|الخلط بين الحديد العلوي والسفلي أغلى أخطاء البلاطات.
+ru|Растянутая арматура|Стержни, воспринимающие растяжение: в пролёте снизу, над опорами и в консолях сверху.|Перепутать верхнюю и нижнюю сетки — самая дорогая ошибка в плите.
+@montaj-donatisi betonarme/donati hanger-bar
+tr|Montaj donatısı|Etriyeleri yerinde tutmak ve donatı kafesini kurmak için konan boyuna çubuktur.|Hesapta taşıyıcı sayılmayabilir ama atlanırsa etriyeler devrilir.
+en|Hanger bar|A longitudinal bar that holds stirrups in place and forms the cage.|It may not count structurally, but without it the stirrups tip over.
+de|Montagestab|Längsstab, der die Bügel hält und den Korb bildet.|Rechnerisch oft nicht angesetzt, ohne ihn kippen aber die Bügel.
+fr|Acier de montage|Barre longitudinale qui tient les cadres et forme la cage.|Souvent non compté au calcul, mais sans lui les cadres basculent.
+es|Armadura de montaje|Barra longitudinal que sujeta los estribos y arma la jaula.|Puede no contar en el cálculo, pero sin ella los estribos se vuelcan.
+ar|حديد التعليق|قضيب طولي يثبت الكانات ويشكل القفص.|قد لا يحتسب إنشائيًا، لكن دونه تميل الكانات.
+ru|Монтажная арматура|Продольный стержень, удерживающий хомуты и формирующий каркас.|В расчёте может не учитываться, но без него хомуты заваливаются.
+@nervur betonarme/donati bar-rib
+tr|Nervür (demir)|İnşaat demirinin yüzeyindeki, betona tutunmayı artıran çıkıntılardır.|Demirin sınıf işaretini nervürler arasından okuyup irsaliyeyle karşılaştırın.
+en|Bar rib|The raised ridges on rebar that improve its grip in concrete.|Read the grade mark between the ribs and compare it with the delivery note.
+de|Rippen des Betonstahls|Erhöhungen auf dem Stab, die den Verbund verbessern.|Die Walzkennzeichen zwischen den Rippen mit dem Lieferschein vergleichen.
+fr|Verrous (nervures) d’armature|Reliefs de la barre qui améliorent l’adhérence au béton.|Lisez le marquage entre les verrous et comparez au bon de livraison.
+es|Corrugas|Resaltos de la barra que mejoran su adherencia al hormigón.|Lea la marca de grado entre corrugas y compárela con el albarán.
+ar|نتوءات الحديد|البروزات على سطح القضيب التي تزيد تماسكه مع الخرسانة.|اقرأ علامة الرتبة بين النتوءات وقارنها بإذن التوريد.
+ru|Рифление арматуры|Выступы на стержне, улучшающие сцепление с бетоном.|Сверяйте прокатную маркировку между рёбрами с накладной.
+@etriye-kancasi betonarme/donati stirrup-hook
+tr|Etriye kancası|Etriyenin uçlarının çekirdek betonuna saplanacak şekilde bükülen kısmıdır.|135° bükülmeli; 90° kanca depremde açılır.
+en|Stirrup hook|The bent end of a stirrup anchored into the core concrete.|Bend it to 135°; a 90° hook opens in an earthquake.
+de|Bügelhaken|Abgebogenes Bügelende, das im Kernbeton verankert ist.|Auf 135° biegen; 90°-Haken öffnen sich beim Beben.
+fr|Crochet de cadre|Extrémité pliée du cadre ancrée dans le béton du noyau.|À plier à 135° ; un crochet à 90° s’ouvre sous séisme.
+es|Gancho del estribo|Extremo doblado del estribo anclado en el núcleo de hormigón.|Dóblelo a 135°; uno de 90° se abre en un sismo.
+ar|خطاف الكانة|طرف الكانة المثني المثبت داخل لب الخرسانة.|يثنى بزاوية 135°؛ خطاف 90° ينفتح في الزلزال.
+ru|Крюк хомута|Загнутый конец хомута, заанкеренный в ядре бетона.|Гните на 135°: крюк 90° раскрывается при землетрясении.
+@boyuna-donati betonarme/donati longitudinal-reinforcement
+tr|Boyuna (düşey) donatı|Kolon ve kirişin uzun ekseni boyunca giden ana çubuklardır.|Kolonda etriyenin her köşesindeki çubuk tutulmalı; aradakilere çiroz atın.
+en|Longitudinal reinforcement|The main bars running along the axis of a column or beam.|Every corner bar in a column must be held; tie intermediate bars with crossties.
+de|Längsbewehrung|Hauptstäbe in Richtung der Stützen- oder Balkenachse.|In Stützen jeden Eckstab halten; Zwischenstäbe mit S-Haken sichern.
+fr|Armature longitudinale|Barres principales dans l’axe du poteau ou de la poutre.|Tenez chaque barre d’angle ; liez les intermédiaires avec des épingles.
+es|Armadura longitudinal|Barras principales a lo largo del eje del pilar o viga.|Sujete cada barra de esquina y ate las intermedias con ganchos.
+ar|الحديد الطولي|القضبان الرئيسية الممتدة على محور العمود أو الكمرة.|يجب تثبيت كل قضيب ركني وربط القضبان الوسطية بكانات إضافية.
+ru|Продольная арматура|Основные стержни вдоль оси колонны или балки.|Угловые стержни должны держаться хомутом, промежуточные — шпильками.
+@mesnet tasiyici/sistem support
+tr|Mesnet|Kiriş ya da döşemenin oturup yükünü aktardığı destektir.|Mesnet üstünde donatı üsttedir; döküm sırasında basılıp aşağı indirilmesin.
+en|Support|The point where a beam or slab rests and passes on its load.|Steel over supports sits at the top; do not let it be trodden down.
+de|Auflager|Punkt, auf dem Balken oder Decke liegen und ihre Last abgeben.|Über Auflagern liegt die Bewehrung oben; sie darf nicht heruntergetreten werden.
+fr|Appui|Point sur lequel une poutre ou une dalle repose et transmet sa charge.|Sur appui les aciers sont en haut ; évitez qu’on les piétine.
+es|Apoyo|Punto donde descansa una viga o losa y transmite su carga.|Sobre apoyos la armadura va arriba; evite que se pise y baje.
+ar|الركيزة|المكان الذي ترتكز عليه الكمرة أو البلاطة وتنقل إليه حملها.|الحديد فوق الركيزة يكون علويًا؛ امنع دوسه وإنزاله.
+ru|Опора|Место, на которое опирается балка или плита и передаёт нагрузку.|Над опорами арматура сверху: не давайте её затоптать.
+@aciklik tasiyici/sistem span
+tr|Açıklık|İki mesnet arasındaki mesafe ve elemanın bu orta bölgesidir.|Açıklık büyüdükçe sehim hızla artar; mimari değişiklikte statikçiye sorun.
+en|Span|The distance between two supports, and the middle region of the member.|Deflection grows quickly with span; ask the structural engineer before widening.
+de|Spannweite (Feld)|Abstand zwischen zwei Auflagern und der mittlere Bereich des Bauteils.|Die Durchbiegung wächst rasch mit der Spannweite; Änderungen mit dem Statiker klären.
+fr|Portée|Distance entre deux appuis et zone centrale de l’élément.|La flèche croît vite avec la portée ; consultez l’ingénieur avant de l’augmenter.
+es|Vano (luz)|Distancia entre dos apoyos y zona central del elemento.|La flecha crece rápido con la luz; consulte al calculista antes de ampliarla.
+ar|البحر (المجاز)|المسافة بين ركيزتين والمنطقة الوسطى للعنصر.|يزداد الترخيم سريعًا مع طول البحر؛ استشر الإنشائي قبل توسيعه.
+ru|Пролёт|Расстояние между опорами и средняя часть элемента.|Прогиб быстро растёт с пролётом: изменения согласуйте с конструктором.
+@moment-diyagrami tasiyici/davranis bending-moment-diagram
+tr|Moment eğrisi|Eleman boyunca eğilme momentinin nasıl değiştiğini gösteren çizimdir.|Eğri nerede üste geçiyorsa donatı da üstte gerekir.
+en|Bending moment diagram|A plot showing how the bending moment varies along a member.|Where the curve switches side, the steel must switch face too.
+de|Momentenlinie|Darstellung des Verlaufs des Biegemoments entlang eines Bauteils.|Wo die Linie die Seite wechselt, muss auch die Bewehrung wechseln.
+fr|Diagramme des moments|Courbe de variation du moment fléchissant le long d’un élément.|Là où la courbe change de côté, les aciers changent aussi de face.
+es|Diagrama de momentos|Gráfico de la variación del momento flector a lo largo del elemento.|Donde la curva cambia de lado, la armadura cambia de cara.
+ar|مخطط العزوم|رسم يبين تغير عزم الانحناء على طول العنصر.|حيث ينتقل المنحنى إلى الجهة الأخرى ينتقل الحديد معه.
+ru|Эпюра моментов|График изменения изгибающего момента по длине элемента.|Где эпюра меняет сторону, там и арматура переходит на другую грань.
+@gonye betonarme/donati right-angle-bend
+tr|Gönye (demir)|Çubuk ucunun 90° bükülen kancasıdır.|Temelde filizin gönyesi alt hasıra oturmalı; havada kalan filiz dökümde kayar.
+en|Right-angle bend|The 90° bend at the end of a bar.|Starter bends should sit on the bottom mat; floating starters shift during the pour.
+de|Winkelhaken|Um 90° abgebogenes Stabende.|Anschlusseisen mit dem Haken auf die untere Lage stellen, sonst verrutschen sie.
+fr|Retour d’équerre|Pliage à 90° en bout de barre.|Le retour des attentes doit reposer sur la nappe basse, sinon elles bougent au coulage.
+es|Patilla|Doblado a 90° en el extremo de la barra.|La patilla de las esperas debe apoyar en la parrilla inferior o se moverán.
+ar|الثنية القائمة|ثني طرف القضيب بزاوية 90°.|يجب أن ترتكز ثنية الأشاير على الشبكة السفلية وإلا تحركت أثناء الصب.
+ru|Отгиб под прямым углом|Загиб конца стержня на 90°.|Отгиб выпусков должен стоять на нижней сетке, иначе они сместятся.
+@kaynakli-baglanti celik/baglanti welded-connection
+tr|Kaynaklı bağlantı|Çelik parçaların eritilerek birleştirildiği bağlantıdır.|Kaynak kalınlığı ve boyu projede yazar; gözle kontrol yetmezse tahribatsız muayene isteyin.
+en|Welded connection|A joint made by fusing steel parts together.|Throat and length are given on the drawing; order non-destructive testing where needed.
+de|Schweißverbindung|Verbindung durch Verschmelzen von Stahlteilen.|Nahtdicke und -länge laut Plan; wo nötig zerstörungsfrei prüfen lassen.
+fr|Assemblage soudé|Liaison obtenue par fusion de pièces d’acier.|Gorge et longueur figurent au plan ; demandez un contrôle non destructif si besoin.
+es|Unión soldada|Unión obtenida fundiendo piezas de acero.|La garganta y longitud figuran en plano; pida ensayos no destructivos cuando proceda.
+ar|الوصلة الملحومة|وصلة تنشأ بصهر أجزاء الفولاذ معًا.|سمك اللحام وطوله مذكوران في المخطط؛ اطلب فحصًا غير متلف عند الحاجة.
+ru|Сварное соединение|Соединение стальных деталей сплавлением.|Катет и длина шва указаны в чертеже; при необходимости требуйте неразрушающий контроль.
+@ongerme-halati betonarme/donati prestressing-strand
+tr|Öngerme halatı|Betona basınç vermek için gerilen yüksek dayanımlı çelik demettir.|Gergili halatın hizasında durmayın; germe kayıtlarını kuvvet ve uzama ile birlikte tutun.
+en|Prestressing strand|A high-strength steel strand tensioned to put concrete into compression.|Never stand in line with a stressed strand; record both force and elongation.
+de|Spannlitze|Hochfeste Litze, die vorgespannt wird und den Beton unter Druck setzt.|Nie in Verlängerung gespannter Litzen stehen; Kraft und Dehnung protokollieren.
+fr|Toron de précontrainte|Câble d’acier à haute résistance tendu pour comprimer le béton.|Ne restez jamais dans l’axe d’un toron tendu ; notez force et allongement.
+es|Cordón de pretensado|Cable de acero de alta resistencia que se tesa para comprimir el hormigón.|No se sitúe en la línea de un cordón tesado; registre fuerza y alargamiento.
+ar|جديلة سبق الإجهاد|جديلة فولاذية عالية المقاومة تشد لضغط الخرسانة.|لا تقف على امتداد جديلة مشدودة وسجّل القوة والاستطالة.
+ru|Напрягаемый канат|Высокопрочный стальной канат, натяжением обжимающий бетон.|Не стойте в створе натянутого каната; фиксируйте усилие и удлинение.
+@ardgerme-kilifi betonarme/donati post-tensioning-duct
+tr|Ardgerme kılıfı|Ardgermede halatın içinden geçtiği, betona gömülen borudur.|Ezilen ya da delinen kılıfa şerbet girer ve halat sıkışır; dökümden önce kontrol edin.
+en|Post-tensioning duct|The embedded tube through which the strand runs.|A crushed or holed duct lets grout in and traps the strand; inspect before pouring.
+de|Hüllrohr|Einbetoniertes Rohr, durch das die Spannlitze läuft.|Beschädigte Rohre lassen Schlämme ein und blockieren die Litze; vorher prüfen.
+fr|Gaine de précontrainte|Tube noyé dans le béton où passe le toron.|Une gaine écrasée ou percée laisse entrer la laitance ; contrôlez avant coulage.
+es|Vaina de postesado|Tubo embebido por el que pasa el cordón.|Una vaina aplastada o perforada deja entrar lechada; revísela antes de hormigonar.
+ar|غلاف الشد اللاحق|أنبوب مدفون في الخرسانة تمر داخله الجديلة.|الغلاف المسحوق أو المثقوب يسمح بدخول اللباني؛ افحصه قبل الصب.
+ru|Каналообразователь|Заложенная в бетон трубка, внутри которой проходит канат.|Смятый или пробитый канал пропускает молоко и зажимает канат; проверяйте заранее.
+@gerilme tasiyici/davranis stress
+tr|Gerilme|Kesitin birim alanına düşen iç kuvvettir.|Aynı yük küçük alana binince gerilme büyür; altlık plakaları bunun için konur.
+en|Stress|Internal force per unit area of a section.|The same load on a smaller area means higher stress, hence bearing plates.
+de|Spannung|Innere Kraft je Flächeneinheit eines Querschnitts.|Gleiche Last auf kleiner Fläche erhöht die Spannung; dafür gibt es Lastplatten.
+fr|Contrainte|Effort intérieur par unité de surface d’une section.|La même charge sur une petite surface accroît la contrainte, d’où les platines.
+es|Tensión|Fuerza interna por unidad de superficie de la sección.|La misma carga en menos área sube la tensión; por eso se ponen placas.
+ar|الإجهاد|القوة الداخلية على وحدة المساحة من المقطع.|الحمل نفسه على مساحة أصغر يعني إجهادًا أكبر، ولذلك توضع ألواح الارتكاز.
+ru|Напряжение|Внутренняя сила на единицу площади сечения.|Та же нагрузка на меньшей площади даёт большее напряжение, отсюда опорные пластины.
+@birim-uzama tasiyici/davranis strain
+tr|Birim uzama|Uzama miktarının elemanın ilk boyuna oranıdır.|Gerilme-birim uzama eğrisi malzemenin ne kadar haber vererek kırılacağını gösterir.
+en|Strain|The change in length divided by the original length.|The stress–strain curve shows how much warning a material gives before failure.
+de|Dehnung|Längenänderung bezogen auf die Ausgangslänge.|Die Spannungs-Dehnungs-Linie zeigt, wie stark ein Werkstoff vor dem Bruch warnt.
+fr|Déformation unitaire|Allongement rapporté à la longueur initiale.|La courbe contrainte-déformation montre si le matériau prévient avant de rompre.
+es|Deformación unitaria|Alargamiento dividido por la longitud inicial.|La curva tensión-deformación indica cuánto avisa el material antes de romper.
+ar|الانفعال|مقدار الاستطالة منسوبًا إلى الطول الأصلي.|يبين منحنى الإجهاد والانفعال مدى إنذار المادة قبل الانهيار.
+ru|Относительная деформация|Изменение длины, отнесённое к первоначальной длине.|Диаграмма напряжение-деформация показывает, предупреждает ли материал о разрушении.
+@elastik-davranis tasiyici/davranis elastic-behaviour
+tr|Elastik davranış|Yük kalkınca elemanın eski hâline dönmesidir.|Akma sınırı aşılınca kalıcı şekil değişimi başlar; taşıyıcıda bu hasar demektir.
+en|Elastic behaviour|The member returns to its original shape when the load is removed.|Beyond yield the deformation stays, which in a structure means damage.
+de|Elastisches Verhalten|Das Bauteil nimmt nach Entlastung wieder seine Form an.|Oberhalb der Streckgrenze bleibt die Verformung: im Tragwerk ein Schaden.
+fr|Comportement élastique|L’élément reprend sa forme quand la charge disparaît.|Au-delà de la limite élastique la déformation reste : c’est un dommage.
+es|Comportamiento elástico|El elemento recupera su forma al retirar la carga.|Superada la fluencia queda deformación permanente, es decir, daño.
+ar|السلوك المرن|عودة العنصر إلى شكله بعد زوال الحمل.|بعد حد الخضوع يبقى التشوه دائمًا، وهو ضرر في الهيكل.
+ru|Упругая работа|Элемент возвращается в исходную форму после снятия нагрузки.|За пределом текучести деформация остаётся, для конструкции это повреждение.
+@lazer-terazi santiye/ekipman,santiye/olcum rotary-laser-level
+tr|Lazer terazi|Dönen lazer ışınıyla sahada tek bir yatay kot düzlemi veren alettir.|Güne başlarken bilinen kottan kontrol edin; darbe alan cihaz sapar.
+en|Rotary laser level|A device that sweeps a laser to give one level plane across the site.|Check it against a known level each morning; a knock throws it off.
+de|Rotationslaser|Gerät, das mit umlaufendem Laser eine Höhenebene erzeugt.|Täglich an einer bekannten Höhe prüfen; Stöße verstellen das Gerät.
+fr|Laser rotatif|Appareil qui balaie un faisceau pour donner un plan de niveau.|Vérifiez chaque matin sur une cote connue ; un choc le dérègle.
+es|Nivel láser giratorio|Aparato que barre un láser y define un plano horizontal en obra.|Compruébelo cada mañana contra una cota conocida.
+ar|ميزان الليزر الدوار|جهاز يدير شعاع ليزر ليعطي مستوى أفقيًا واحدًا في الموقع.|افحصه كل صباح على منسوب معلوم؛ الصدمات تخل بدقته.
+ru|Ротационный нивелир|Прибор, вращающимся лучом задающий горизонтальную плоскость.|Каждое утро проверяйте по известной отметке: удар сбивает настройку.
+@kenar-bandi mimari/ince edge-strip
+tr|Kenar bandı|Şap ile duvar arasına konan, hareket payı ve ses yalıtımı sağlayan köpük şerittir.|Kapı boşlukları dahil kesintisiz dönün; köprü kalan yerden ses ve çatlak geçer.
+en|Perimeter edge strip|A foam strip between screed and wall that allows movement and cuts sound.|Run it unbroken, door openings included; any bridge passes sound and cracks.
+de|Randdämmstreifen|Schaumstreifen zwischen Estrich und Wand für Bewegung und Schallschutz.|Lückenlos auch in Türöffnungen verlegen; jede Brücke überträgt Schall.
+fr|Bande périphérique|Bande mousse entre chape et mur, pour la dilatation et l’isolation phonique.|Posez-la sans interruption, seuils compris ; tout pont transmet le bruit.
+es|Banda perimetral|Tira de espuma entre solera y pared que permite movimiento y aísla el ruido.|Colóquela sin cortes, también en puertas; todo puente transmite ruido.
+ar|شريط الحواف|شريط إسفنجي بين المدة والجدار يسمح بالحركة ويعزل الصوت.|مدّه دون انقطاع حتى عند الأبواب؛ أي تلامس ينقل الصوت والشقوق.
+ru|Демпферная лента|Вспененная лента между стяжкой и стеной для подвижности и звукоизоляции.|Ведите без разрывов, включая проёмы: любой мостик передаёт шум.
+@mastar santiye/ekipman screed-rail
+tr|Mastar|Harç, şap ve sıva yüzeyini düzlemek için çekilen uzun, düz profildir.|Kılavuz kotları doğru değilse mastar düzgün çeksen de yüzey eğri kalır.
+en|Straightedge|A long straight profile drawn across mortar, screed or plaster to level it.|If the guide levels are wrong, even a careful pass leaves a crooked surface.
+de|Abziehlatte|Langes gerades Profil zum Abziehen von Mörtel, Estrich und Putz.|Stimmen die Lehren nicht, bleibt die Fläche trotz sauberen Abziehens schief.
+fr|Règle à araser|Profil long et droit tiré sur le mortier, la chape ou l’enduit pour l’aplanir.|Si les repères sont faux, la surface reste fausse malgré un bon tirage.
+es|Regla de enrasar|Perfil largo y recto que se pasa para nivelar mortero, solera o revoco.|Si las maestras están mal, la superficie quedará torcida.
+ar|القدة|مقطع طويل مستقيم يسحب لتسوية المونة والمدة واللياسة.|إذا كانت مناسيب الأوتار خاطئة بقي السطح معوجًا مهما أحسنت السحب.
+ru|Правило|Длинный ровный профиль для выравнивания раствора, стяжки и штукатурки.|Если маяки выставлены неверно, поверхность останется кривой.
+@gomulu-bulon celik/baglanti cast-in-anchor-bolt
+tr|Gömülü bulon|Betona döküm sırasında yerleştirilen, çelik elemanın bağlandığı ankraj cıvatasıdır.|Şablonla sabitleyin; 1 cm kaçan bulon montajda saatler kaybettirir.
+en|Cast-in anchor bolt|A bolt set into concrete during the pour to receive steelwork.|Fix it with a template; a 1 cm error costs hours at erection.
+de|Ankerbolzen (einbetoniert)|Beim Betonieren eingesetzte Schraube zum Anschluss von Stahlteilen.|Mit Schablone fixieren; 1 cm Abweichung kostet bei der Montage Stunden.
+fr|Tige d’ancrage noyée|Boulon placé dans le béton au coulage pour fixer la charpente.|Fixez-la au gabarit ; 1 cm d’écart coûte des heures au montage.
+es|Perno de anclaje embebido|Perno colocado en el hormigón durante el vertido para fijar el acero.|Sujételo con plantilla; 1 cm de error cuesta horas en el montaje.
+ar|مسمار التثبيت المدفون|برغي يوضع في الخرسانة أثناء الصب لربط العنصر الفولاذي.|ثبّته بقالب دليلي؛ خطأ 1 سم يضيع ساعات في التركيب.
+ru|Закладной анкерный болт|Болт, устанавливаемый в бетон при заливке для крепления металлоконструкций.|Крепите по кондуктору: смещение на 1 см стоит часов при монтаже.
+@mekanik-dubel celik/baglanti mechanical-anchor
+tr|Mekanik dübel|Deliğe çakılıp ya da sıkılıp genişleyerek tutunan ankrajdır.|Delik tozunu temizleyin ve kenara üreticinin verdiği mesafeden yakın delmeyin.
+en|Mechanical anchor|A fixing that grips by expanding inside a drilled hole.|Clean the dust out and respect the maker’s minimum edge distance.
+de|Mechanischer Dübel|Befestigung, die sich im Bohrloch spreizt und so hält.|Bohrmehl entfernen und den Mindestrandabstand des Herstellers einhalten.
+fr|Cheville mécanique|Fixation qui tient en s’expansant dans le trou foré.|Dépoussiérez le trou et respectez la distance au bord du fabricant.
+es|Anclaje mecánico|Fijación que sujeta al expandirse dentro del taladro.|Limpie el polvo y respete la distancia al borde del fabricante.
+ar|المثبت الميكانيكي|مثبت يمسك بالتمدد داخل الثقب المحفور.|نظّف غبار الثقب والتزم بأدنى مسافة من الحافة حسب المصنع.
+ru|Механический анкер|Крепёж, удерживающийся за счёт расклинивания в отверстии.|Очистите отверстие от пыли и соблюдайте расстояние до края.
+@epoksi celik/baglanti epoxy
+tr|Epoksi|İki bileşenli, betona ve çeliğe güçlü yapışan reçinedir.|Karışım oranını ve sıcaklık aralığını aşmayın; ıslak delik için uygun ürünü seçin.
+en|Epoxy|A two-part resin that bonds strongly to concrete and steel.|Keep to the mix ratio and temperature range, and choose a product rated for wet holes if needed.
+de|Epoxidharz|Zweikomponentiges Harz mit starker Haftung an Beton und Stahl.|Mischverhältnis und Temperaturbereich einhalten; für nasse Löcher geeignetes Produkt wählen.
+fr|Résine époxy|Résine à deux composants qui adhère fortement au béton et à l’acier.|Respectez dosage et température ; choisissez un produit adapté aux trous humides.
+es|Resina epoxi|Resina bicomponente de gran adherencia al hormigón y al acero.|Respete la mezcla y la temperatura; para taladros húmedos use producto apto.
+ar|الإيبوكسي|راتنج من مكونين يلتصق بقوة بالخرسانة والفولاذ.|التزم بنسبة الخلط ومدى الحرارة واختر منتجًا مناسبًا للثقوب الرطبة.
+ru|Эпоксидный состав|Двухкомпонентная смола с высокой адгезией к бетону и стали.|Соблюдайте пропорции и температуру; для влажных отверстий берите подходящий состав.
+@yapi-yuku tasiyici/sistem load
+tr|Yük|Yapıya etkiyen ağırlık ve kuvvetlerdir: kendi ağırlığı, eşya, insan, kar, rüzgâr, deprem.|Döşemeye projede olmayan ağır bir şey konacaksa (su deposu, kasa) önce statikçiye sorun.
+en|Load|The weights and forces acting on a structure: self-weight, contents, people, snow, wind, earthquake.|Ask the engineer before putting a heavy item such as a tank or safe on a slab.
+de|Last|Auf das Bauwerk wirkende Gewichte und Kräfte: Eigengewicht, Nutzung, Schnee, Wind, Erdbeben.|Vor schweren Zusatzlasten wie Tank oder Tresor den Statiker fragen.
+fr|Charge|Poids et forces agissant sur l’ouvrage : poids propre, usage, neige, vent, séisme.|Avant d’ajouter un poids lourd (cuve, coffre) sur une dalle, consultez l’ingénieur.
+es|Carga|Pesos y fuerzas sobre la estructura: peso propio, uso, nieve, viento y sismo.|Antes de poner un peso grande (depósito, caja fuerte) consulte al calculista.
+ar|الحمل|الأوزان والقوى المؤثرة على المنشأ: الوزن الذاتي والاستعمال والثلج والرياح والزلزال.|استشر الإنشائي قبل وضع وزن ثقيل كخزان أو خزنة على البلاطة.
+ru|Нагрузка|Вес и силы, действующие на сооружение: собственный вес, люди, снег, ветер, сейсмика.|Перед установкой тяжёлого бака или сейфа на перекрытие спросите конструктора.
+@cerceve-sistem tasiyici/sistem frame-system
+tr|Çerçeve sistem|Kolon ve kirişlerin birbirine rijit bağlanıp yükü birlikte taşıdığı sistemdir.|Aksların üst üste gelmesi çerçeveyi sürekli tutar; kaçık kolon kuvveti kirişe yıkar.
+en|Frame system|Columns and beams rigidly joined to carry loads together.|Keeping grid lines aligned keeps frames continuous; offset columns overload beams.
+de|Rahmentragwerk|Biegesteif verbundene Stützen und Riegel tragen die Lasten gemeinsam.|Durchgehende Achsen halten den Rahmen geschlossen; versetzte Stützen belasten Riegel.
+fr|Ossature en portiques|Poteaux et poutres liés rigidement qui portent ensemble les charges.|Des axes alignés gardent les portiques continus ; un poteau décalé surcharge la poutre.
+es|Sistema de pórticos|Pilares y vigas unidos rígidamente que soportan juntos las cargas.|Mantener los ejes alineados da continuidad; un pilar desplazado sobrecarga la viga.
+ar|النظام الإطاري|أعمدة وكمرات متصلة بصلابة تحمل الأحمال معًا.|محاذاة المحاور تبقي الإطار مستمرًا؛ العمود المزاح يحمّل الكمرة.
+ru|Рамный каркас|Колонны и балки, жёстко соединённые и работающие совместно.|Соосность колонн сохраняет непрерывность рам; смещение перегружает балки.

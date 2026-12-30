@@ -1,0 +1,672 @@
+@kalorifer-petegi tesisat/isitma radiator
+tr|Kalorifer peteği|Sıcak su dolaşımıyla odayı ısıtan radyatördür.|Önünü mobilya ve kalın perdeyle kapatmayın; altında ve üstünde hava boşluğu bırakın.
+en|Radiator|A heat emitter warmed by circulating hot water.|Do not block it with furniture or heavy curtains; leave air space below and above.
+de|Heizkörper|Von Warmwasser durchströmter Wärmeabgeber.|Nicht mit Möbeln oder Vorhängen verdecken; oben und unten Luft lassen.
+fr|Radiateur|Émetteur de chaleur parcouru par de l’eau chaude.|Ne le masquez pas ; laissez de l’air dessous et dessus.
+es|Radiador|Emisor de calor por el que circula agua caliente.|No lo tape con muebles; deje aire debajo y encima.
+ar|مشعاع التدفئة|مبعث حرارة يمر فيه الماء الساخن.|لا تحجبه بالأثاث أو الستائر الثقيلة واترك فراغًا للهواء.
+ru|Радиатор отопления|Отопительный прибор с циркуляцией горячей воды.|Не закрывайте мебелью и шторами, оставляйте зазоры для воздуха.
+@bordur mimari/cevre kerb
+tr|Bordür|Kaldırım ya da yeşil alanı yoldan ayıran beton veya taş kenar elemanıdır.|Beton yatağa oturtun; yataksız bordür ilk araç darbesinde oynar.
+en|Kerb|A concrete or stone edge separating pavement or planting from the road.|Bed it in concrete, or the first wheel knock will move it.
+de|Bordstein|Beton- oder Steinkante zwischen Gehweg bzw. Grün und Fahrbahn.|In Beton versetzen, sonst verschiebt er sich beim ersten Anfahren.
+fr|Bordure|Élément de béton ou de pierre séparant trottoir et chaussée.|Posez-la sur lit de béton, sinon elle bouge au premier choc.
+es|Bordillo|Pieza de hormigón o piedra que separa acera y calzada.|Asiéntelo sobre hormigón o se moverá al primer golpe.
+ar|البردورة|عنصر حافة خرساني أو حجري يفصل الرصيف عن الطريق.|ثبّته على فرشة خرسانية وإلا تحرك من أول صدمة.
+ru|Бордюр|Бетонный или каменный камень, отделяющий тротуар от дороги.|Ставьте на бетонное основание, иначе сдвинется от первого удара.
+@cokeltme tesisat/su settling-chamber
+tr|Çökeltme gözü|Atık sudaki katıların dibe çöktüğü foseptik bölmesidir.|Temizleme kapağı ulaşılabilir kalmalı; dolan göz tesisatı geri teper.
+en|Settling chamber|The septic tank compartment where solids sink out of the waste water.|Keep the access cover reachable; a full chamber backs up the drains.
+de|Absetzkammer|Kammer der Kleinkläranlage, in der sich Feststoffe absetzen.|Deckel zugänglich halten; volle Kammern führen zu Rückstau.
+fr|Compartiment de décantation|Compartiment de la fosse où les matières solides se déposent.|Gardez le tampon accessible ; plein, il provoque un refoulement.
+es|Cámara de decantación|Compartimento de la fosa donde sedimentan los sólidos.|Mantenga accesible la tapa; llena, provoca retornos.
+ar|حجرة الترسيب|قسم خزان التحليل الذي تترسب فيه المواد الصلبة.|أبقِ غطاء التنظيف متاحًا؛ امتلاؤها يسبب ارتداد الصرف.
+ru|Отстойная камера|Отсек септика, где оседают твёрдые частицы.|Крышка должна быть доступна: переполнение даёт обратный подпор.
+@pah mimari/yalitim fillet-chamfer
+tr|Pah (köşe pahı)|Temel-perde birleşiminde keskin köşeyi yumuşatan 45° harç dolgusudur.|Pah yapılmadan sürülen yalıtım köşede yırtılır.
+en|Fillet|A 45° mortar fill that eases the sharp corner between base and wall.|Waterproofing applied without it splits at the corner.
+de|Hohlkehle|45°-Mörtelkehle an der Ecke zwischen Sohle und Wand.|Ohne sie reißt die Abdichtung in der Ecke.
+fr|Gorge (solin d’angle)|Chanfrein de mortier à 45° entre radier et voile.|Sans lui, l’étanchéité se déchire dans l’angle.
+es|Media caña|Relleno de mortero a 45° en el encuentro losa-muro.|Sin ella la impermeabilización se rasga en el rincón.
+ar|الشطف الركني|حشوة مونة بزاوية 45° تلطف الزاوية بين القاعدة والجدار.|دونها يتمزق العزل عند الزاوية.
+ru|Галтель (выкружка)|Растворный скос 45° в углу между плитой и стеной.|Без него гидроизоляция рвётся в углу.
+@siva-filesi malzeme/yalitim-malzemeleri,mimari/ince reinforcing-mesh
+tr|Sıva filesi|Sıvanın çatlamasını azaltmak için içine gömülen cam elyaf ağdır.|Sıvanın içine gömün, duvara çıplak çakmayın; ekleri 10 cm bindirin.
+en|Reinforcing mesh|A glass fibre mesh embedded in plaster to control cracking.|Bed it inside the coat, not against the wall, with 10 cm laps.
+de|Armierungsgewebe|In den Putz eingebettetes Glasfasergewebe gegen Risse.|Mittig einbetten und 10 cm überlappen.
+fr|Treillis d’armature|Treillis en fibre de verre noyé dans l’enduit contre la fissuration.|Noyez-le dans la couche, avec 10 cm de recouvrement.
+es|Malla de refuerzo|Malla de fibra de vidrio embebida en el revoco contra fisuras.|Embébala en la capa con solapes de 10 cm.
+ar|شبك اللياسة|شبكة ألياف زجاجية تدفن داخل اللياسة للحد من التشقق.|ادفنها داخل الطبقة مع تراكب 10 سم.
+ru|Армирующая сетка|Стеклосетка, утапливаемая в штукатурку против трещин.|Утапливайте внутрь слоя с нахлёстом 10 см.
+@isi-yalitim-levhasi malzeme/yalitim-malzemeleri insulation-board
+tr|Isı yalıtım levhası|Duvar, çatı ve döşemede ısı kaybını azaltan EPS, XPS ya da taş yünü levhadır.|Kalınlık ve yoğunluk projede yazandan farklı gelmesin; etiketi kontrol edin.
+en|Insulation board|An EPS, XPS or stone wool board that cuts heat loss in walls, roofs and floors.|Check the label so thickness and density match the design.
+de|Dämmplatte|Platte aus EPS, XPS oder Steinwolle gegen Wärmeverlust.|Dicke und Rohdichte anhand des Etiketts mit dem Plan abgleichen.
+fr|Panneau isolant|Panneau en PSE, XPS ou laine de roche limitant les pertes.|Vérifiez sur l’étiquette épaisseur et densité.
+es|Panel aislante|Placa de EPS, XPS o lana de roca que reduce pérdidas de calor.|Compruebe en la etiqueta espesor y densidad.
+ar|لوح العزل الحراري|لوح EPS أو XPS أو صوف صخري يقلل الفقد الحراري.|تحقق من البطاقة أن السمك والكثافة مطابقان.
+ru|Теплоизоляционная плита|Плита из ППС, ЭППС или каменной ваты против теплопотерь.|По этикетке проверьте толщину и плотность.
+@yalitim-dubeli malzeme/yalitim-malzemeleri insulation-anchor
+tr|Yalıtım dübeli|Mantolama levhasını duvara mekanik olarak tutturan geniş başlı dübeldir.|Adedini ve boyunu bina yüksekliğine göre seçin; taşıyıcı yüzeye yeterince girmeli.
+en|Insulation anchor|A wide-headed plug fixing insulation boards mechanically to the wall.|Set number and length by building height; it must bite into sound substrate.
+de|Dämmstoffdübel|Tellerdübel, der Dämmplatten mechanisch befestigt.|Anzahl und Länge nach Gebäudehöhe; ausreichend im tragenden Grund verankern.
+fr|Cheville à rosace|Cheville à large tête fixant les panneaux isolants.|Nombre et longueur selon la hauteur ; ancrage suffisant dans le support.
+es|Espiga de fijación de aislamiento|Taco de cabeza ancha que fija los paneles al muro.|Cantidad y longitud según la altura; debe anclar en soporte firme.
+ar|وتد تثبيت العزل|وتد برأس عريض يثبت ألواح العزل ميكانيكيًا.|حدد العدد والطول حسب ارتفاع المبنى وأن يدخل في سطح متين.
+ru|Тарельчатый дюбель|Дюбель с широкой шляпкой для крепления утеплителя.|Число и длину берите по высоте здания; нужна заделка в прочное основание.
+@yogusma mimari/yalitim condensation-water
+tr|Yoğuşma|Nemli havanın soğuk yüzeye değince suya dönüşmesidir.|Köşede küf görürseniz boyayı değil ısı köprüsünü ve havalandırmayı çözün.
+en|Condensation water|Moist air turning into water on a cold surface.|For mould in corners, fix the thermal bridge and ventilation, not the paint.
+de|Tauwasser|Feuchte Luft schlägt sich an kalten Flächen als Wasser nieder.|Bei Schimmel in Ecken Wärmebrücke und Lüftung beheben, nicht nur streichen.
+fr|Eau de condensation|L’air humide devient eau au contact d’une paroi froide.|Contre les moisissures, traitez le pont thermique et la ventilation.
+es|Agua de condensación|El aire húmedo se convierte en agua sobre una superficie fría.|Ante moho, corrija el puente térmico y la ventilación.
+ar|ماء التكاثف|تحول الهواء الرطب إلى ماء عند ملامسته سطحًا باردًا.|عند ظهور العفن عالج الجسر الحراري والتهوية لا الدهان.
+ru|Конденсат|Влага из воздуха, выпадающая на холодной поверхности.|При плесени в углах устраняйте мостик холода и улучшайте вентиляцию.
+@kuf mimari/yalitim mould
+tr|Küf|Sürekli nemli kalan yüzeyde üreyen mantar tabakasıdır.|Önce nemin kaynağını bulun; sızıntı mı, yoğuşma mı, zeminden mi.
+en|Mould|Fungal growth on surfaces that stay damp.|Find the moisture source first: leak, condensation or rising damp.
+de|Schimmel|Pilzbewuchs auf dauerhaft feuchten Flächen.|Zuerst die Ursache klären: Leck, Tauwasser oder aufsteigende Feuchte.
+fr|Moisissure|Champignons qui se développent sur une surface durablement humide.|Cherchez d’abord la source : fuite, condensation ou remontées.
+es|Moho|Hongos que crecen en superficies que permanecen húmedas.|Busque primero el origen: fuga, condensación o capilaridad.
+ar|العفن|نمو فطري على الأسطح الدائمة الرطوبة.|ابحث أولًا عن مصدر الرطوبة: تسرب أو تكاثف أو صعود من الأرض.
+ru|Плесень|Грибок на постоянно влажных поверхностях.|Сначала найдите источник влаги: протечка, конденсат или капиллярный подсос.
+@kadastro imar/arsa,imar/tapu cadastre
+tr|Kadastro|Taşınmazların sınır, alan ve konumunun ölçülüp haritaya ve tapuya bağlandığı kayıt düzenidir.|Arsa alırken sahadaki çiti değil kadastro sınırını esas alın.
+en|Cadastre|The official record mapping the boundaries, area and position of land parcels.|When buying land, trust the cadastral boundary, not the fence.
+de|Kataster|Amtliches Verzeichnis von Grenzen, Fläche und Lage der Grundstücke.|Beim Kauf zählt die Katastergrenze, nicht der Zaun.
+fr|Cadastre|Registre officiel des limites, surfaces et positions des parcelles.|À l’achat, fiez-vous à la limite cadastrale, pas à la clôture.
+es|Catastro|Registro oficial de linderos, superficie y situación de las parcelas.|Al comprar, guíese por el lindero catastral, no por la valla.
+ar|السجل العقاري المساحي|السجل الرسمي لحدود القطع ومساحتها ومواقعها.|عند الشراء اعتمد الحدود المساحية لا السياج القائم.
+ru|Кадастр|Официальный учёт границ, площади и положения участков.|При покупке ориентируйтесь на кадастровую границу, а не на забор.
+@yencok imar/arsa maximum-building-height-yencok
+tr|Yençok|İmar durumunda izin verilen en fazla bina yüksekliğini gösteren ifadedir.|Kat adedini planlarken döşeme ve çatı kalınlıklarını yüksekliğe dahil edin.
+en|Yençok (maximum height)|The term in Turkish zoning papers for the maximum permitted building height.|Include floor and roof build-ups when fitting storeys into it.
+de|Yençok (maximale Gebäudehöhe)|Begriff im türkischen Bebauungsrecht für die zulässige Höchsthöhe.|Decken- und Dachaufbauten bei der Geschosszahl einrechnen.
+fr|Yençok (hauteur maximale)|Terme des documents d’urbanisme turcs pour la hauteur maximale autorisée.|Comptez planchers et toiture dans la hauteur.
+es|Yençok (altura máxima)|Término urbanístico turco para la altura máxima permitida.|Incluya forjados y cubierta al calcular plantas.
+ar|يانتشوك (أقصى ارتفاع)|مصطلح في وثائق التنظيم التركية لأقصى ارتفاع مسموح للمبنى.|احسب سماكات الأسقف والسطح ضمن الارتفاع.
+ru|Yençok (предельная высота)|Обозначение максимальной разрешённой высоты здания в турецких градплан-документах.|При расчёте этажности учитывайте толщину перекрытий и крыши.
+@taks imar/arsa building-coverage-ratio
+tr|TAKS|Binanın zemine oturduğu alanın parsel alanına oranıdır.|TAKS 0,30 ise 1.000 m² parselde taban en çok 300 m² olur.
+en|TAKS (site coverage ratio)|The building footprint divided by the plot area.|With 0.30 on a 1,000 m² plot the footprint is at most 300 m².
+de|TAKS (Grundflächenzahl)|Überbaute Grundfläche geteilt durch die Grundstücksfläche.|Bei 0,30 und 1.000 m² höchstens 300 m² Grundfläche.
+fr|TAKS (coefficient d’emprise au sol)|Emprise du bâtiment divisée par la surface de la parcelle.|À 0,30 sur 1.000 m², l’emprise maximale est de 300 m².
+es|TAKS (coeficiente de ocupación)|Superficie ocupada por el edificio dividida por la de la parcela.|Con 0,30 en 1.000 m², la huella máxima es 300 m².
+ar|TAKS (نسبة البناء الأرضية)|مساحة أرضية المبنى مقسومة على مساحة القطعة.|بنسبة 0.30 على 1000 م² لا تتجاوز الأرضية 300 م².
+ru|TAKS (коэффициент застройки)|Площадь пятна здания, делённая на площадь участка.|При 0,30 на участке 1000 м² пятно не более 300 м².
+@ifraz imar/arsa plot-subdivision
+tr|İfraz|Bir parselin birden fazla parsele ayrılmasıdır.|Her yeni parsel imar planındaki en küçük ölçüleri sağlamalıdır.
+en|Subdivision (ifraz)|Splitting one parcel into several.|Every new parcel must meet the minimum sizes in the zoning plan.
+de|Grundstücksteilung|Teilung eines Flurstücks in mehrere.|Jedes neue Grundstück muss die Mindestmaße des Plans erfüllen.
+fr|Division parcellaire|Découpage d’une parcelle en plusieurs.|Chaque lot doit respecter les dimensions minimales du plan.
+es|Segregación de parcela|División de una parcela en varias.|Cada parcela resultante debe cumplir los mínimos del plan.
+ar|الإفراز|تقسيم قطعة أرض إلى عدة قطع.|يجب أن تحقق كل قطعة الحدود الدنيا في المخطط.
+ru|Раздел участка|Деление одного участка на несколько.|Каждый новый участок должен отвечать минимальным размерам по плану.
+@tevhid imar/arsa plot-amalgamation
+tr|Tevhid|Komşu parsellerin birleştirilip tek parsel yapılmasıdır.|Birleşince çekme mesafesi azalır, yapı alanı çoğu zaman artar.
+en|Amalgamation (tevhid)|Merging adjoining parcels into one.|Merging removes internal setbacks and often enlarges the buildable area.
+de|Grundstücksvereinigung|Zusammenlegung benachbarter Flurstücke.|Innere Abstandsflächen entfallen, die Baufläche wächst oft.
+fr|Remembrement de parcelles|Réunion de parcelles voisines en une seule.|Les reculs intérieurs disparaissent et la surface constructible augmente souvent.
+es|Agrupación de parcelas|Unión de parcelas colindantes en una.|Desaparecen retranqueos interiores y suele crecer el área edificable.
+ar|التوحيد|دمج قطع متجاورة في قطعة واحدة.|تزول الارتدادات الداخلية وتزيد غالبًا المساحة القابلة للبناء.
+ru|Объединение участков|Слияние соседних участков в один.|Исчезают внутренние отступы, пятно застройки часто растёт.
+@imar-parseli imar/arsa zoning-parcel
+tr|İmar parseli|İmar planına göre yapı yapılabilir hâle getirilmiş parseldir.|Kadastro parselinde ruhsat alınmaz; önce imar uygulaması gerekir.
+en|Zoned building parcel|A parcel made buildable under the zoning plan.|A raw cadastral parcel cannot be permitted before the zoning implementation.
+de|Baugrundstück (beplant)|Nach dem Bebauungsplan bebaubar gebildetes Grundstück.|Ein bloßes Katasterflurstück erhält vor der Umlegung keine Genehmigung.
+fr|Parcelle constructible|Parcelle rendue constructible selon le plan d’urbanisme.|Une parcelle seulement cadastrale n’obtient pas de permis avant aménagement.
+es|Parcela urbanística|Parcela apta para edificar según el planeamiento.|Sin ejecutar el planeamiento, la finca catastral no obtiene licencia.
+ar|قطعة التنظيم|قطعة أصبحت قابلة للبناء وفق المخطط التنظيمي.|لا ترخّص القطعة المساحية قبل تطبيق التنظيم.
+ru|Участок под застройку|Участок, сформированный для строительства по плану.|На одном кадастровом участке без планировки разрешение не выдают.
+@dop imar/arsa land-readjustment-share-dop
+tr|DOP|İmar uygulamasında yol, park gibi ortak alanlar için parselden kesilen paydır.|Arsa alırken DOP kesintisi yapılıp yapılmadığını belediyeden sorun.
+en|DOP (public share deduction)|The share taken from a parcel for roads and parks during land readjustment in Türkiye.|Ask the municipality whether it has already been deducted before buying.
+de|DOP (Umlegungsabzug)|Flächenbeitrag für Straßen und Grünflächen bei der Umlegung in der Türkei.|Vor dem Kauf beim Amt erfragen, ob er schon abgezogen ist.
+fr|DOP (prélèvement pour équipements)|Part prélevée pour voirie et parcs lors du remembrement en Turquie.|Demandez à la commune si elle a déjà été prélevée.
+es|DOP (cesión por equipamientos)|Parte que se cede para viales y parques en la reparcelación en Turquía.|Pregunte al municipio si ya se ha descontado.
+ar|DOP (حصة المرافق العامة)|النسبة المقتطعة للطرق والحدائق عند تطبيق التنظيم في تركيا.|اسأل البلدية إن كانت قد اقتطعت قبل الشراء.
+ru|DOP (отчисление на общие нужды)|Доля участка, изымаемая под дороги и парки при перепланировке в Турции.|Перед покупкой узнайте в муниципалитете, удержана ли она.
+@irtifak-hakki imar/tapu easement
+tr|İrtifak hakkı|Bir taşınmazın, başka bir taşınmaz ya da kişi yararına kullanılmasına izin veren tapu hakkıdır.|Geçit ya da hat irtifakı olan alana yapı yerleştirmeyin; tapu kaydını okuyun.
+en|Easement|A registered right letting one property or person use another property.|Do not build over a way or pipeline easement; read the title register.
+de|Dienstbarkeit|Eingetragenes Recht, ein fremdes Grundstück zu nutzen.|Nicht auf Wege- oder Leitungsrechten bauen; Grundbuch lesen.
+fr|Servitude|Droit inscrit permettant d’utiliser le bien d’autrui.|Ne construisez pas sur une servitude de passage ou de réseau.
+es|Servidumbre|Derecho inscrito que permite usar una finca ajena.|No edifique sobre servidumbres de paso o conducciones.
+ar|حق الارتفاق|حق مسجل يتيح استخدام عقار لمصلحة عقار أو شخص آخر.|لا تبنِ فوق ممر أو خط ارتفاق؛ اقرأ سجل العقار.
+ru|Сервитут|Зарегистрированное право пользоваться чужой недвижимостью.|Не стройте на полосе проезда или сетей; читайте реестр.
+@intifa-hakki imar/tapu usufruct
+tr|İntifa hakkı|Mülkiyet başkasındayken taşınmazı kullanma ve gelirini alma hakkıdır.|İntifalı taşınmaz satın alınsa da kullanım hak sahibinde kalır.
+en|Usufruct|The right to use a property and take its income while another owns it.|A buyer of such a property does not get its use until the right ends.
+de|Nießbrauch|Recht, eine fremde Sache zu nutzen und Erträge zu ziehen.|Der Käufer kann die Immobilie erst nach Erlöschen nutzen.
+fr|Usufruit|Droit d’user d’un bien et d’en percevoir les revenus, propriété d’autrui.|L’acheteur n’en a pas l’usage tant que le droit subsiste.
+es|Usufructo|Derecho a usar un bien ajeno y percibir sus rentas.|Quien compra no dispone del uso hasta que se extinga.
+ar|حق الانتفاع|حق استعمال العقار وأخذ ريعه مع بقاء الملكية لغير المنتفع.|المشتري لا يستعمل العقار قبل انتهاء هذا الحق.
+ru|Узуфрукт|Право пользоваться чужим имуществом и получать доход.|Покупатель не сможет им пользоваться, пока право действует.
+@oturma-hakki imar/tapu right-of-residence
+tr|Oturma hakkı (sükna)|Bir konutta yalnız hak sahibinin oturmasına izin veren haktır.|Kiraya verilemez ve devredilemez; satıştan önce tapudaki şerhlere bakın.
+en|Right of residence|A personal right to live in a dwelling.|It cannot be let or transferred; check the register before buying.
+de|Wohnungsrecht|Persönliches Recht, eine Wohnung zu bewohnen.|Nicht vermietbar oder übertragbar; vor dem Kauf Grundbuch prüfen.
+fr|Droit d’habitation|Droit personnel d’habiter un logement.|Ni louable ni cessible ; vérifiez avant d’acheter.
+es|Derecho de habitación|Derecho personal a habitar una vivienda.|No se puede alquilar ni ceder; consulte el registro.
+ar|حق السكنى|حق شخصي في السكن في مسكن.|لا يؤجر ولا ينقل؛ راجع السجل قبل الشراء.
+ru|Право проживания|Личное право жить в жилом помещении.|Его нельзя сдать или передать; проверьте реестр до покупки.
+@roper santiye/olcum benchmark
+tr|Röper|Ölçü ve kot taşımada başvurulan, yeri sabit referans noktasıdır.|Röperi kazı ve araç trafiğinden uzakta işaretleyin ve en az 2 tane bırakın.
+en|Benchmark|A fixed reference point used to set out positions and levels.|Keep it clear of excavation and traffic, and establish at least 2.
+de|Festpunkt|Fester Bezugspunkt für Lage- und Höhenmessung.|Abseits von Aushub und Verkehr anlegen, mindestens 2 Stück.
+fr|Repère|Point fixe de référence pour implanter et niveler.|Loin des fouilles et des engins, et au moins 2.
+es|Punto de referencia|Punto fijo para replantear posiciones y cotas.|Lejos de excavaciones y tráfico, y al menos 2.
+ar|نقطة المرجع (الروبير)|نقطة ثابتة يرجع إليها في نقل الأبعاد والمناسيب.|ضعها بعيدًا عن الحفر والمركبات ولا تقل عن نقطتين.
+ru|Репер|Постоянная опорная точка для разбивки и отметок.|Располагайте вдали от котлована и проездов, не менее 2.
+@aplikasyon-kazigi santiye/olcum setting-out-peg
+tr|Aplikasyon kazığı|Parsel köşesi ya da aks noktasını arazide gösteren kazıktır.|Kazıdan önce kazıkları ip iskelesine taşıyın; yoksa noktalar kaybolur.
+en|Setting-out peg|A peg marking a plot corner or grid point on the ground.|Transfer them to profile boards before digging or the points are lost.
+de|Absteckpflock|Pflock, der Ecke oder Achspunkt im Gelände markiert.|Vor dem Aushub auf Schnurgerüste übertragen, sonst gehen sie verloren.
+fr|Piquet d’implantation|Piquet marquant un angle de parcelle ou un axe.|Reportez-les sur des chaises avant de terrasser.
+es|Estaca de replanteo|Estaca que marca una esquina o un eje en el terreno.|Páselas a camillas antes de excavar o se perderán.
+ar|وتد التوقيع|وتد يحدد ركن القطعة أو نقطة المحور على الأرض.|انقلها إلى خنزيرة خشبية قبل الحفر وإلا ضاعت.
+ru|Разбивочный колышек|Колышек, отмечающий угол участка или ось.|До копки перенесите точки на обноску.
+@cins-degisikligi imar/tapu change-of-land-use-registration
+tr|Cins değişikliği|Tapudaki niteliğin fiili duruma uydurulması işlemidir; arsa, bina olur.|İskândan sonra yaptırılır; yapılmazsa satış ve kredide sorun çıkar.
+en|Change of registered type|Updating the title register so the property type matches reality, such as land to building.|Done after occupancy approval; without it sales and loans stall.
+de|Änderung der Nutzungsart im Grundbuch|Anpassung der eingetragenen Art an den tatsächlichen Zustand.|Nach der Nutzungsabnahme beantragen, sonst stocken Verkauf und Kredit.
+fr|Changement de nature cadastrale|Mise en conformité du registre avec l’état réel, de terrain à bâtiment.|À faire après la conformité, sinon vente et prêt bloquent.
+es|Cambio de naturaleza registral|Actualización del registro para que refleje la realidad, de solar a edificio.|Tras la licencia de ocupación; sin él se traban venta y crédito.
+ar|تغيير نوع العقار|تعديل وصف العقار في السجل ليطابق الواقع، من أرض إلى بناء.|يجرى بعد رخصة الإشغال، ودونه يتعطل البيع والقرض.
+ru|Изменение вида объекта в реестре|Приведение записи в соответствие с фактом: участок становится зданием.|Оформляют после ввода в эксплуатацию, иначе трудности с продажей и кредитом.
+@ipotek imar/tapu mortgage
+tr|İpotek|Borca karşılık taşınmazın teminat gösterilmesidir; tapuya işlenir.|Alırken tapuda ipotek ve haciz şerhi olup olmadığını sorgulayın.
+en|Mortgage|A registered charge securing a debt on a property.|Before buying, check the register for mortgages and attachments.
+de|Hypothek|Eingetragenes Pfandrecht zur Sicherung einer Schuld.|Vor dem Kauf Grundbuch auf Belastungen prüfen.
+fr|Hypothèque|Sûreté inscrite sur un bien pour garantir une dette.|Avant d’acheter, vérifiez hypothèques et saisies.
+es|Hipoteca|Garantía inscrita sobre un inmueble para asegurar una deuda.|Antes de comprar revise cargas y embargos.
+ar|الرهن العقاري|قيد مسجل يجعل العقار ضمانًا للدين.|تحقق قبل الشراء من الرهن والحجز في السجل.
+ru|Ипотека|Зарегистрированный залог недвижимости в обеспечение долга.|До покупки проверьте залоги и аресты.
+@tapu-senedi imar/tapu title-deed
+tr|Tapu senedi|Taşınmazın kime ait olduğunu ve niteliğini gösteren resmi belgedir.|Ada, parsel, bağımsız bölüm numarası ve arsa payını yerinde gördüğünüzle karşılaştırın.
+en|Title deed|The official document showing who owns a property and what it is.|Compare block, parcel, unit number and land share with what you were shown.
+de|Eigentumsurkunde (Tapu)|Amtliches Dokument über Eigentümer und Art der Immobilie.|Flur, Parzelle, Einheit und Anteil mit dem Besichtigten abgleichen.
+fr|Titre de propriété|Acte officiel indiquant le propriétaire et la nature du bien.|Comparez îlot, parcelle, lot et quote-part avec ce qu’on vous montre.
+es|Título de propiedad|Documento oficial que indica el titular y la naturaleza del bien.|Compare manzana, parcela, unidad y cuota con lo visitado.
+ar|سند الملكية (الطابو)|وثيقة رسمية تبين مالك العقار ونوعه.|قارن رقم القطعة والوحدة والحصة بما عاينته.
+ru|Свидетельство о собственности|Официальный документ о владельце и виде объекта.|Сверьте номера квартала, участка, помещения и долю с осмотренным.
+@arsa-payi imar/tapu land-share
+tr|Arsa payı|Her bağımsız bölümün arsada sahip olduğu orandır.|Yıkım ve yeniden yapımda hak bu paya göre dağılır; alırken kontrol edin.
+en|Land share|The fraction of the plot attached to each unit.|Rights in demolition and rebuilding follow this share, so check it.
+de|Miteigentumsanteil am Grundstück|Anteil am Grundstück, der zu jeder Einheit gehört.|Bei Abriss und Neubau richten sich Rechte danach.
+fr|Quote-part de terrain|Part du terrain rattachée à chaque lot.|En cas de démolition-reconstruction, les droits suivent cette part.
+es|Cuota de suelo|Fracción del solar que corresponde a cada unidad.|En derribo y reconstrucción los derechos siguen esta cuota.
+ar|حصة الأرض|النسبة من القطعة المخصصة لكل وحدة مستقلة.|توزع الحقوق عند الهدم وإعادة البناء وفقها.
+ru|Доля в земле|Часть участка, приходящаяся на каждое помещение.|При сносе и новой стройке права считают по этой доле.
+@bagimsiz-bolum imar/tapu independent-unit
+tr|Bağımsız bölüm|Kat mülkiyetinde ayrı tapusu olan daire, dükkân gibi birimdir.|Balkon ve eklentilerin hangi bölüme ait olduğu projede yazar.
+en|Independent unit|A flat or shop with its own title under condominium ownership.|The approved plans show which annexes belong to which unit.
+de|Sondereigentumseinheit|Wohnung oder Laden mit eigenem Grundbuch im Wohnungseigentum.|Welche Nebenräume dazugehören, steht im Aufteilungsplan.
+fr|Lot privatif|Appartement ou local avec son propre titre en copropriété.|Les plans approuvés indiquent les annexes de chaque lot.
+es|Unidad independiente|Piso o local con título propio en propiedad horizontal.|Los planos aprobados indican los anejos de cada unidad.
+ar|الوحدة المستقلة|شقة أو محل له سند خاص في ملكية الطوابق.|المخططات المعتمدة تبين ملحقات كل وحدة.
+ru|Самостоятельное помещение|Квартира или магазин с отдельным правом собственности.|Принадлежность балконов и кладовых указана в проекте.
+@muteahhit teknik-ofis/ihale building-contractor
+tr|Müteahhit|İnşaatı bedel karşılığı yapmayı üstlenen ve sonucundan sorumlu olan kişi ya da firmadır.|Sözleşmeden önce yetki belgesi numarasını ve bitirdiği işleri sorgulayın.
+en|Building contractor|The person or firm that undertakes to build for a price and answers for the result.|Before signing, check the licence number and completed work.
+de|Bauunternehmer|Person oder Firma, die den Bau gegen Vergütung übernimmt und dafür haftet.|Vor Vertrag Zulassungsnummer und Referenzen prüfen.
+fr|Entrepreneur|Personne ou société qui s’engage à construire pour un prix et en répond.|Avant de signer, vérifiez l’agrément et les références.
+es|Contratista constructor|Persona o empresa que se compromete a construir por un precio y responde de ello.|Antes de firmar compruebe su habilitación y obras.
+ar|المقاول|الشخص أو الشركة التي تتعهد بالبناء مقابل أجر وتتحمل المسؤولية.|تحقق من رقم ترخيصه وأعماله المنجزة قبل التعاقد.
+ru|Подрядчик-застройщик|Лицо или фирма, строящая за плату и отвечающая за результат.|До договора проверьте номер допуска и завершённые объекты.
+@onalim-hakki imar/tapu pre-emption-right
+tr|Önalım (şufa) hakkı|Paylı mülkiyette bir paydaş payını dışarıya satınca diğerlerinin o payı öncelikle alma hakkıdır.|Hisseli tapu alırken diğer paydaşların feragatini isteyin.
+en|Pre-emption right|Co-owners’ right to buy a share first when one of them sells to an outsider.|When buying a share, ask for the other co-owners’ waiver.
+de|Vorkaufsrecht|Recht der Miteigentümer, einen an Dritte verkauften Anteil vorrangig zu erwerben.|Beim Anteilskauf den Verzicht der anderen verlangen.
+fr|Droit de préemption|Droit des indivisaires d’acheter en priorité une part vendue à un tiers.|Demandez la renonciation des autres avant d’acheter.
+es|Derecho de tanteo y retracto|Derecho de los copropietarios a adquirir antes la cuota vendida a un tercero.|Pida la renuncia de los demás al comprar una cuota.
+ar|حق الشفعة|حق الشركاء في شراء الحصة أولًا إذا باعها أحدهم لغريب.|عند شراء حصة اطلب تنازل بقية الشركاء.
+ru|Преимущественное право покупки|Право сособственников первыми выкупить долю, продаваемую постороннему.|Покупая долю, требуйте отказ остальных.
+@asansor-tescili imar/ruhsat lift-registration
+tr|Asansör tescili|Asansörün kontrol edilip belediyeye kaydedilmesi ve işletmeye alınmasıdır.|İskân başvurusundan önce tamamlanmalı; yıllık kontrol etiketi ayrıca takip edilir.
+en|Lift registration|Inspection and municipal registration that puts a lift into service.|Complete it before the occupancy application; annual inspections follow.
+de|Aufzugsanmeldung|Prüfung und behördliche Registrierung vor Inbetriebnahme.|Vor dem Antrag auf Nutzungsfreigabe erledigen; dann jährlich prüfen.
+fr|Enregistrement d’ascenseur|Contrôle et déclaration avant mise en service.|À terminer avant la demande de conformité ; contrôles annuels ensuite.
+es|Registro de ascensor|Inspección y alta administrativa para la puesta en servicio.|Complételo antes de solicitar la ocupación; después revisiones anuales.
+ar|تسجيل المصعد|فحص المصعد وتسجيله لدى البلدية قبل تشغيله.|أتمه قبل طلب رخصة الإشغال ثم تابع الفحص السنوي.
+ru|Регистрация лифта|Проверка и постановка лифта на учёт перед эксплуатацией.|Завершите до подачи на ввод; затем ежегодные проверки.
+@ilisiksizlik-belgesi imar/ruhsat social-security-clearance
+tr|İlişiksizlik belgesi (SGK)|İnşaatın sigorta prim borcu kalmadığını gösteren belgedir.|İskân için istenir; puantaj ve bordroları iş boyunca düzenli tutun.
+en|Social security clearance|A certificate that no insurance premiums are owed for the works, required in Türkiye.|Needed for occupancy approval, so keep timesheets and payrolls in order.
+de|Unbedenklichkeitsbescheinigung (SGK)|Nachweis in der Türkei, dass keine Sozialbeiträge offen sind.|Für die Nutzungsfreigabe nötig; Stunden- und Lohnlisten sauber führen.
+fr|Quitus de sécurité sociale|Attestation turque qu’aucune cotisation n’est due pour le chantier.|Exigée pour la conformité ; tenez pointages et paies à jour.
+es|Certificado de no deuda social|Acredita en Turquía que no quedan cuotas pendientes de la obra.|Se exige para la ocupación; lleve al día partes y nóminas.
+ar|براءة ذمة التأمينات|شهادة بعدم وجود أقساط تأمين مستحقة على المشروع في تركيا.|تطلب لرخصة الإشغال؛ احفظ الدوام والرواتب بانتظام.
+ru|Справка об отсутствии долгов по соцстраху|Подтверждает в Турции отсутствие задолженности по взносам по объекту.|Нужна для ввода; ведите табели и ведомости.
+@riskli-yapi imar/ruhsat risky-building
+tr|Riskli yapı|Ekonomik ömrünü doldurmuş ya da yıkılma veya ağır hasar riski taşıdığı raporla saptanan yapıdır.|Tespit lisanslı kuruluşça yapılır; itiraz süresini kaçırmayın.
+en|Risky building|A building shown by report to be at risk of collapse or heavy damage, under Turkish renewal law.|The assessment is by a licensed body; do not miss the appeal period.
+de|Risikogebäude|Laut Gutachten einsturz- oder schadensgefährdetes Gebäude nach türkischem Recht.|Gutachten durch lizenzierte Stelle; Widerspruchsfrist beachten.
+fr|Bâtiment à risque|Bâtiment que l’expertise juge menacé d’effondrement, au sens de la loi turque.|Expertise par un organisme agréé ; respectez le délai de recours.
+es|Edificio de riesgo|Edificio que un informe declara en riesgo de colapso según la ley turca.|Lo evalúa una entidad autorizada; no pierda el plazo de recurso.
+ar|المبنى الخطر|مبنى يثبت التقرير تعرضه للانهيار أو الضرر الجسيم وفق القانون التركي.|يتم التقييم من جهة مرخصة؛ لا تفوّت مهلة الاعتراض.
+ru|Аварийное (рискованное) здание|Здание, признанное заключением опасным, по турецкому закону о реновации.|Обследует лицензированная организация; не пропустите срок обжалования.
+@dograma mimari/ince joinery
+tr|Doğrama|Kapı ve pencerenin ahşap, PVC ya da alüminyum çerçeve ve kanatlarıdır.|Ölçüyü kaba boşluktan sahada alın; sıva ve denizlik payını unutmayın.
+en|Joinery (doors and windows)|Timber, PVC or aluminium frames and leaves of doors and windows.|Measure openings on site, allowing for plaster and sills.
+de|Fenster- und Türelemente|Rahmen und Flügel aus Holz, PVC oder Aluminium.|Öffnungen vor Ort messen; Putz und Fensterbank berücksichtigen.
+fr|Menuiserie|Cadres et ouvrants en bois, PVC ou aluminium.|Relevez les cotes sur place en tenant compte de l’enduit et de l’appui.
+es|Carpintería|Marcos y hojas de madera, PVC o aluminio.|Mida los huecos en obra contando revoco y alféizar.
+ar|النجارة (الأبواب والنوافذ)|إطارات ودرف من خشب أو PVC أو ألمنيوم.|خذ المقاسات من الموقع مع حساب اللياسة والعتبة.
+ru|Столярные изделия (окна и двери)|Коробки и полотна из дерева, ПВХ или алюминия.|Замеряйте проёмы на месте с учётом штукатурки и отлива.
+@kullanim-degisikligi imar/ruhsat change-of-use
+tr|Kullanım değişikliği|Bir bölümün ruhsattaki amacından başka amaçla kullanılmasıdır; konutun işyeri olması gibi.|Ruhsat ve çoğu zaman kat maliklerinin onayı gerekir.
+en|Change of use|Using a unit for a purpose other than the permitted one, such as a flat as an office.|It needs a permit and usually the co-owners’ consent.
+de|Nutzungsänderung|Nutzung zu einem anderen als dem genehmigten Zweck.|Genehmigung und meist Zustimmung der Eigentümer nötig.
+fr|Changement de destination|Usage d’un lot autre que celui autorisé.|Il faut une autorisation et souvent l’accord des copropriétaires.
+es|Cambio de uso|Uso de un local distinto del autorizado.|Requiere licencia y a menudo acuerdo de los propietarios.
+ar|تغيير الاستعمال|استخدام الوحدة لغرض غير المرخص، كتحويل سكن إلى محل.|يلزم ترخيص وغالبًا موافقة الملاك.
+ru|Изменение назначения|Использование помещения не по разрешённому назначению.|Нужно разрешение и обычно согласие собственников.
+@moloz santiye/yonetim demolition-waste
+tr|Moloz|Yıkım ve tadilattan çıkan beton, tuğla, sıva gibi artıklardır.|Belediyenin döküm izni ve sahası olmadan kamyona yüklemeyin.
+en|Rubble|Concrete, brick and plaster debris from demolition and refurbishment.|Do not load it without a permitted tipping route.
+de|Bauschutt|Abbruchreste aus Beton, Ziegel und Putz.|Nur mit zugelassener Entsorgung abfahren.
+fr|Gravats|Déblais de béton, brique et enduit issus de démolition.|N’évacuez que vers une filière autorisée.
+es|Escombro|Restos de hormigón, ladrillo y revoco de derribos.|No lo cargue sin destino autorizado.
+ar|الأنقاض|بقايا الخرسانة والطوب واللياسة من الهدم والترميم.|لا تنقلها دون تصريح ومكب معتمد.
+ru|Строительный мусор|Бой бетона, кирпича и штукатурки после сноса и ремонта.|Вывозите только на разрешённый полигон.
+@islak-hacim mimari/plan wet-area
+tr|Islak hacim|Banyo, tuvalet, mutfak gibi suya maruz kalan mahallerdir.|Kaplamadan önce yalıtım sürüp 48 saat su testi yapın.
+en|Wet area|Rooms exposed to water such as bathrooms, toilets and kitchens.|Waterproof and flood-test for 48 hours before tiling.
+de|Nassraum|Räume mit Wasserbeanspruchung wie Bad, WC, Küche.|Vor dem Fliesen abdichten und 48 Stunden Wasserprobe.
+fr|Pièce humide|Salle de bains, WC, cuisine exposés à l’eau.|Étanchez et testez 48 heures avant carrelage.
+es|Zona húmeda|Baños, aseos y cocinas expuestos al agua.|Impermeabilice y pruebe 48 horas antes de alicatar.
+ar|الأماكن الرطبة|الحمامات والمراحيض والمطابخ المعرضة للماء.|اعزل واختبر بالماء 48 ساعة قبل التبليط.
+ru|Мокрые помещения|Ванные, санузлы и кухни.|До плитки сделайте гидроизоляцию и пролив на 48 часов.
+@galeri-boslugu mimari/plan floor-void
+tr|Galeri boşluğu|Döşemede iki katı görsel olarak birleştiren açıklıktır.|Alan hesabında düşülür; korkuluk ve geçici kenar koruması planlayın.
+en|Floor void (atrium)|An opening in a slab that joins two storeys visually.|Deduct it from floor area and plan guarding, temporary and permanent.
+de|Deckenöffnung (Galerie)|Öffnung in der Decke, die zwei Geschosse verbindet.|Von der Fläche abziehen und Absturzsicherung planen.
+fr|Trémie (vide sur étage)|Ouverture dans un plancher reliant visuellement deux niveaux.|À déduire de la surface ; prévoyez les garde-corps.
+es|Hueco de doble altura|Abertura en el forjado que une visualmente dos plantas.|Descuéntelo de la superficie y prevea barandillas.
+ar|فراغ الرواق|فتحة في البلاطة تصل طابقين بصريًا.|تخصم من المساحة ويجب تخطيط الحماية والدرابزين.
+ru|Проём второго света|Отверстие в перекрытии, объединяющее два этажа.|Вычитается из площади; предусмотрите ограждение.
+@kaba-yapi santiye/yonetim structural-shell
+tr|Kaba yapı|Temel, taşıyıcı sistem, duvar ve çatının tamamlandığı aşamadır.|İnce işlere geçmeden kot, şakül ve tesisat boşluklarını ölçüp eksikleri kapatın.
+en|Structural shell|The stage with foundations, frame, walls and roof complete.|Survey levels, plumb and service openings before finishes begin.
+de|Rohbau|Stadium mit Gründung, Tragwerk, Wänden und Dach.|Vor dem Ausbau Höhen, Lot und Aussparungen aufmessen.
+fr|Gros œuvre|Fondations, structure, murs et toiture achevés.|Contrôlez niveaux, aplombs et réservations avant le second œuvre.
+es|Obra gruesa|Fase con cimientos, estructura, muros y cubierta terminados.|Revise cotas, plomos y pasos antes de los acabados.
+ar|الأعمال الإنشائية (العظم)|مرحلة اكتمال الأساسات والهيكل والجدران والسقف.|قس المناسيب والرأسية وفتحات التمديدات قبل التشطيب.
+ru|Коробка здания|Этап с готовыми фундаментом, каркасом, стенами и крышей.|До отделки снимите отметки, отвесы и проёмы под сети.
+@ince-isler santiye/yonetim finishing-works
+tr|İnce işler|Sıva, kaplama, doğrama, boya gibi kaba yapıdan sonraki işlerdir.|Islak imalat bitmeden parke ve doğrama montajına başlamayın.
+en|Finishing works|Plaster, tiling, joinery, paint and other work after the shell.|Do not fit wood floors or joinery until wet trades are done.
+de|Ausbauarbeiten|Putz, Beläge, Fenster, Anstrich und weitere Arbeiten nach dem Rohbau.|Parkett und Türen erst nach Abschluss der Nassarbeiten.
+fr|Second œuvre|Enduits, revêtements, menuiseries, peinture après le gros œuvre.|Pas de parquet ni menuiserie avant la fin des travaux humides.
+es|Acabados|Revocos, solados, carpinterías y pintura tras la estructura.|No coloque parqué ni carpintería antes de acabar los húmedos.
+ar|أعمال التشطيب|اللياسة والتكسية والنجارة والدهان بعد الهيكل.|لا تركب الأرضيات الخشبية قبل انتهاء الأعمال الرطبة.
+ru|Отделочные работы|Штукатурка, облицовка, столярка, окраска после коробки.|Паркет и двери ставьте после мокрых процессов.
+@kot santiye/olcum level-elevation
+tr|Kot|Bir noktanın seçilen sıfır düzlemine göre yüksekliğidir.|Projede ±0,00’ın sahada neresi olduğunu ilk gün sabitleyin.
+en|Level (elevation)|The height of a point relative to a chosen datum.|Fix where ±0.00 is on site on day one.
+de|Höhenkote|Höhe eines Punktes über einer gewählten Bezugsebene.|Am ersten Tag festlegen, wo ±0,00 liegt.
+fr|Cote de niveau|Altitude d’un point par rapport à un plan de référence.|Fixez le ±0,00 dès le premier jour.
+es|Cota|Altura de un punto respecto a un plano de referencia.|Fije el ±0,00 en obra el primer día.
+ar|المنسوب|ارتفاع النقطة بالنسبة إلى مستوى صفري مختار.|ثبّت موضع ±0.00 في الموقع من اليوم الأول.
+ru|Отметка|Высота точки относительно выбранного нуля.|В первый же день закрепите положение ±0,00.
+@nivo-aleti santiye/ekipman,santiye/olcum automatic-level
+tr|Nivo aleti|Yatay bir görüş çizgisi vererek kot farkı ölçmeye yarayan optik alettir.|Aleti iki nokta arasına eşit mesafede kurarsanız ayar hatası birbirini götürür.
+en|Automatic level (instrument)|An optical instrument giving a level line of sight to measure height differences.|Set it midway between points so collimation error cancels.
+de|Nivellierinstrument|Optisches Gerät mit waagrechter Ziellinie zur Höhenmessung.|Mittig aufstellen, dann hebt sich der Ziellinienfehler auf.
+fr|Niveau optique (appareil)|Appareil donnant une visée horizontale pour mesurer les dénivelées.|Placez-le à égale distance des points pour annuler l’erreur.
+es|Nivel óptico (aparato)|Aparato que da una visual horizontal para medir desniveles.|Colóquelo equidistante para compensar el error.
+ar|جهاز الميزان|جهاز بصري يعطي خط نظر أفقيًا لقياس فروق المناسيب.|ضعه في منتصف المسافة بين النقطتين ليلغى خطأ الضبط.
+ru|Нивелир|Оптический прибор с горизонтальным лучом визирования.|Ставьте посередине между точками: ошибка взаимно гасится.
+@mira santiye/ekipman,santiye/olcum levelling-staff
+tr|Mira|Nivo ile okuma yapılan, bölmeli ölçü çıtasıdır.|Mirayı düşey tutun; öne arkaya sallayıp en küçük okumayı alın.
+en|Levelling staff|The graduated rod read through the level.|Hold it plumb; rock it and take the smallest reading.
+de|Nivellierlatte|Geteilte Messlatte, die mit dem Nivellier abgelesen wird.|Lotrecht halten; wiegen und den kleinsten Wert nehmen.
+fr|Mire|Règle graduée lue à travers le niveau.|Tenez-la verticale ; balancez et prenez la plus petite lecture.
+es|Mira|Regla graduada que se lee con el nivel.|Manténgala vertical; bascúlela y tome la menor lectura.
+ar|القامة|مسطرة مدرجة تقرأ بجهاز الميزان.|أمسكها رأسية؛ حركها أمامًا وخلفًا وخذ أصغر قراءة.
+ru|Нивелирная рейка|Градуированная рейка для отсчётов по нивелиру.|Держите вертикально, покачайте и берите наименьший отсчёт.
+@prizma santiye/ekipman,santiye/olcum survey-prism
+tr|Prizma (ölçme)|Total station ışınını geri yansıtan ölçme hedefidir.|Prizma sabitini ve direk yüksekliğini alete doğru girin.
+en|Survey prism|A reflector that returns the total station beam.|Enter the right prism constant and pole height.
+de|Messprisma|Reflektor, der den Strahl der Totalstation zurückwirft.|Prismenkonstante und Stabhöhe korrekt eingeben.
+fr|Prisme topographique|Réflecteur qui renvoie le faisceau de la station totale.|Saisissez la bonne constante et la hauteur de canne.
+es|Prisma topográfico|Reflector que devuelve el haz de la estación total.|Introduzca bien la constante y la altura del bastón.
+ar|العاكس المساحي|هدف يعكس شعاع المحطة الشاملة.|أدخل ثابت العاكس وارتفاع العمود بدقة.
+ru|Отражательная призма|Отражатель, возвращающий луч тахеометра.|Верно вводите постоянную призмы и высоту вешки.
+@fiyat-endeksi teknik-ofis/hakedis price-index
+tr|Fiyat endeksi|Fiyatların bir temel döneme göre değişimini gösteren sayıdır.|Sözleşmede hangi endeksin, hangi ayın esas alınacağını açık yazın.
+en|Price index|A figure showing how prices have changed from a base period.|State in the contract which index and which month apply.
+de|Preisindex|Kennzahl der Preisentwicklung gegenüber einem Basiszeitraum.|Index und Basismonat im Vertrag eindeutig festlegen.
+fr|Indice des prix|Nombre mesurant l’évolution des prix depuis une base.|Précisez au contrat l’indice et le mois de référence.
+es|Índice de precios|Cifra que mide la variación de precios respecto a una base.|Fije en el contrato el índice y el mes base.
+ar|مؤشر الأسعار|رقم يبين تغير الأسعار عن فترة أساس.|حدد في العقد المؤشر وشهر الأساس بوضوح.
+ru|Индекс цен|Показатель изменения цен относительно базового периода.|В договоре укажите индекс и базовый месяц.
+@kerpic malzeme/duvar-malzemeleri adobe
+tr|Kerpiç|Samanlı çamurun kalıplanıp güneşte kurutulmasıyla yapılan yapı birimidir.|Suya dayanmaz; geniş saçak ve taş subasman gerekir.
+en|Adobe|A sun-dried block of mud mixed with straw.|It cannot take water; give it deep eaves and a stone plinth.
+de|Lehmziegel|Luftgetrockneter Stein aus Lehm und Stroh.|Nicht wasserfest; große Dachüberstände und Steinsockel vorsehen.
+fr|Adobe|Brique de terre et de paille séchée au soleil.|Craint l’eau : larges débords et soubassement en pierre.
+es|Adobe|Bloque de barro y paja secado al sol.|No resiste el agua: aleros amplios y zócalo de piedra.
+ar|اللبِن|وحدة بناء من طين مخلوط بالتبن تجفف في الشمس.|لا يقاوم الماء؛ يلزمه رفرف عريض وقاعدة حجرية.
+ru|Саман (сырцовый кирпич)|Высушенный на солнце блок из глины с соломой.|Боится воды: нужны большие свесы и каменный цоколь.
+@bim teknik-ofis/dokuman,teknik-ofis/planlama bim
+tr|BIM|Yapının geometri ve bilgisini ortak bir model üzerinde yöneten çalışma yöntemidir.|Modelden metraj almadan önce modelleme kurallarını baştan yazın.
+en|BIM|A way of working that manages a building’s geometry and data in a shared model.|Agree modelling rules before taking quantities from the model.
+de|BIM|Arbeitsweise, die Geometrie und Daten in einem gemeinsamen Modell führt.|Vor der Mengenableitung Modellierungsregeln festlegen.
+fr|BIM|Méthode gérant géométrie et données dans une maquette commune.|Fixez les règles de modélisation avant d’extraire les quantités.
+es|BIM|Método que gestiona geometría y datos en un modelo compartido.|Acuerde reglas de modelado antes de medir del modelo.
+ar|نمذجة معلومات البناء (BIM)|أسلوب يدير هندسة المبنى وبياناته في نموذج مشترك.|اتفق على قواعد النمذجة قبل استخراج الكميات.
+ru|BIM|Метод управления геометрией и данными здания в общей модели.|До снятия объёмов согласуйте правила моделирования.
+@iskele-dikmesi santiye/ekipman scaffold-standard
+tr|İskele dikmesi|İskelenin yükü zemine indiren düşey borusudur.|Şakülünde kurun; tuğla ve briket üzerine oturtmayın.
+en|Scaffold standard|The upright tube that takes scaffold loads to the ground.|Keep it plumb and never stand it on bricks or blocks.
+de|Gerüststiel|Senkrechtes Rohr, das die Gerüstlasten abträgt.|Lotrecht aufstellen, nie auf Steine setzen.
+fr|Montant d’échafaudage|Tube vertical qui descend les charges au sol.|D’aplomb, jamais posé sur des briques.
+es|Pie de andamio|Tubo vertical que lleva las cargas al suelo.|Aplomado y nunca sobre ladrillos.
+ar|قائم السقالة|أنبوب رأسي ينقل أحمال السقالة إلى الأرض.|اضبط رأسيته ولا تضعه على طوب.
+ru|Стойка лесов|Вертикальная труба, передающая нагрузку лесов на землю.|Ставьте по отвесу и не на кирпичи.
+@iskele-platformu santiye/ekipman scaffold-platform
+tr|İskele platformu|İskelede çalışılan ve malzeme konan döşemedir.|Kalaslarda boşluk bırakmayın; izin verilen yükü aşacak istif yapmayın.
+en|Scaffold platform|The deck people work on and place materials on.|Leave no gaps and do not exceed the rated load.
+de|Gerüstbelag|Arbeits- und Lagerfläche des Gerüsts.|Ohne Lücken verlegen; zulässige Last nicht überschreiten.
+fr|Plancher d’échafaudage|Surface de travail et de dépôt.|Sans vides et sans dépasser la charge admise.
+es|Plataforma de andamio|Superficie de trabajo y acopio.|Sin huecos y sin superar la carga admisible.
+ar|منصة السقالة|سطح العمل ووضع المواد في السقالة.|لا تترك فراغات ولا تتجاوز الحمل المسموح.
+ru|Настил лесов|Рабочая площадка лесов.|Без щелей и без превышения допустимой нагрузки.
+@karsi-agirlik santiye/ekipman counterweight
+tr|Karşı ağırlık|Vincin yük tarafındaki devrilme momentini dengeleyen beton bloklardır.|Blok sayısı bom boyuna göre üreticinin tablosundan alınır.
+en|Counterweight|Concrete blocks balancing the overturning moment of a crane’s load.|The number follows the maker’s chart for the jib length.
+de|Gegengewicht|Betonblöcke, die das Kippmoment des Krans ausgleichen.|Anzahl laut Herstellertabelle je Auslegerlänge.
+fr|Contrepoids|Blocs qui équilibrent le moment de renversement de la grue.|Leur nombre suit le tableau du fabricant selon la flèche.
+es|Contrapeso|Bloques que equilibran el momento de vuelco de la grúa.|Su número sale de la tabla del fabricante.
+ar|ثقل الموازنة|كتل خرسانية توازن عزم انقلاب الرافعة.|عددها حسب جدول المصنع وطول الذراع.
+ru|Противовес|Блоки, уравновешивающие опрокидывающий момент крана.|Их число берут из таблицы изготовителя по вылету стрелы.
+@vinc-bomu santiye/ekipman crane-jib
+tr|Vinç bomu|Vincin yükü uzağa taşıyan yatay ya da eğik koludur.|Uca gidildikçe kapasite düşer; kaldırmadan önce yük tablosuna bakın.
+en|Crane jib|The horizontal or inclined arm that carries the load out.|Capacity falls toward the tip; read the load chart before lifting.
+de|Kranausleger|Waagrechter oder geneigter Arm, der die Last ausfährt.|Die Tragfähigkeit sinkt zur Spitze; Lasttabelle beachten.
+fr|Flèche de grue|Bras qui porte la charge à distance.|La capacité baisse vers l’extrémité ; lisez l’abaque.
+es|Pluma de grúa|Brazo que lleva la carga a distancia.|La capacidad baja hacia la punta; consulte la tabla.
+ar|ذراع الرافعة|الذراع الأفقي أو المائل الذي يحمل الحمل بعيدًا.|تقل القدرة نحو الطرف؛ راجع جدول الأحمال.
+ru|Стрела крана|Горизонтальная или наклонная балка, выносящая груз.|К концу грузоподъёмность падает: смотрите грузовую таблицу.
+@yuklenici teknik-ofis/ihale contractor
+tr|Yüklenici|Sözleşmeyle bir işi yapmayı üstlenen taraftır.|Yüklenicinin yazılı bildirim sürelerini takip edin; süre kaçarsa hak da kaçabilir.
+en|Contractor|The party that undertakes work under a contract.|Track notice periods; a missed notice can lose the right.
+de|Auftragnehmer|Partei, die vertraglich eine Leistung übernimmt.|Anzeigefristen überwachen; versäumt heißt oft verloren.
+fr|Titulaire (entrepreneur)|Partie qui s’engage par contrat à réaliser un travail.|Suivez les délais de notification ; les manquer coûte le droit.
+es|Contratista|Parte que asume una obra por contrato.|Vigile los plazos de aviso; perderlos puede costar el derecho.
+ar|المقاول المتعاقد|الطرف الذي يتعهد بالعمل بموجب عقد.|تابع مهل الإشعار؛ فواتها قد يضيع الحق.
+ru|Исполнитель (подрядчик)|Сторона, выполняющая работы по договору.|Следите за сроками уведомлений: пропуск лишает права.
+@isveren teknik-ofis/ihale employer
+tr|İşveren|İşi yaptıran, bedelini ödeyen taraftır.|Sahada talimat verebilecek kişiyi sözleşmede adıyla belirleyin.
+en|Employer (client)|The party that commissions and pays for the work.|Name in the contract who may give site instructions.
+de|Auftraggeber|Partei, die die Leistung beauftragt und bezahlt.|Im Vertrag benennen, wer anordnen darf.
+fr|Maître d’ouvrage|Partie qui commande et paie les travaux.|Nommez au contrat qui peut donner des ordres.
+es|Propiedad (promotor)|Parte que encarga y paga la obra.|Designe en el contrato quién puede dar órdenes.
+ar|صاحب العمل|الطرف الذي يطلب العمل ويدفع ثمنه.|سمِّ في العقد من يحق له إصدار التعليمات.
+ru|Заказчик|Сторона, заказывающая и оплачивающая работы.|Укажите в договоре, кто вправе давать указания.
+@ana-yuklenici teknik-ofis/ihale main-contractor
+tr|Ana yüklenici|İşverenle sözleşmeyi imzalayan ve taşeronları yöneten yüklenicidir.|Taşeronun hatasından da işverene karşı ana yüklenici sorumludur.
+en|Main contractor|The contractor who signs with the employer and manages subcontractors.|It answers to the employer for subcontractors’ faults too.
+de|Generalunternehmer|Vertragspartner des Auftraggebers, der Nachunternehmer führt.|Haftet dem Auftraggeber auch für Nachunternehmer.
+fr|Entreprise principale|Signataire avec le maître d’ouvrage, qui pilote les sous-traitants.|Elle répond aussi des fautes des sous-traitants.
+es|Contratista principal|Firma con la propiedad y dirige subcontratas.|Responde también de los fallos de las subcontratas.
+ar|المقاول الرئيسي|المتعاقد مع صاحب العمل ومدير المقاولين الثانويين.|يسأل أمام صاحب العمل عن أخطائهم أيضًا.
+ru|Генеральный подрядчик|Подписывает договор с заказчиком и управляет субподрядчиками.|Отвечает перед заказчиком и за ошибки субподрядчиков.
+@ipe-profil celik/baglanti ipe-section
+tr|IPE profil|Paralel flanşlı, I kesitli, kirişlerde yaygın Avrupa çelik profilidir.|Sipariş vermeden boyları kesim planına göre toplayın; fireyi azaltır.
+en|IPE section|A European I-beam with parallel flanges, common for beams.|Nest lengths in a cutting plan before ordering to cut waste.
+de|IPE-Profil|Europäischer I-Träger mit parallelen Flanschen.|Vor der Bestellung Längen im Zuschnittplan bündeln.
+fr|Profilé IPE|Poutrelle européenne en I à ailes parallèles.|Optimisez les longueurs en plan de coupe avant commande.
+es|Perfil IPE|Viga europea en I de alas paralelas.|Agrupe longitudes en un plan de corte antes de pedir.
+ar|مقطع IPE|مقطع أوروبي على شكل I بشفتين متوازيتين شائع للكمرات.|رتب الأطوال في خطة قص قبل الطلب لتقليل الهدر.
+ru|Двутавр IPE|Европейский двутавр с параллельными полками для балок.|До заказа составьте карту раскроя.
+@birim-fiyat teknik-ofis/metraj unit-rate
+tr|Birim fiyat|Bir işin bir birimi (m², m³, ton) için belirlenen bedeldir.|Fiyatın neyi kapsadığını poz tarifine yazın: malzeme, işçilik, nakliye.
+en|Unit rate|The price of one unit of work, such as m², m³ or tonne.|State in the item what it covers: material, labour, haulage.
+de|Einheitspreis|Preis für eine Leistungseinheit wie m², m³ oder Tonne.|Im Positionstext festhalten, was enthalten ist.
+fr|Prix unitaire|Prix d’une unité d’ouvrage : m², m³, tonne.|Précisez ce qu’il comprend : fourniture, pose, transport.
+es|Precio unitario|Precio de una unidad de obra: m², m³ o tonelada.|Indique qué incluye: material, mano de obra, transporte.
+ar|سعر الوحدة|ثمن وحدة العمل مثل م² أو م³ أو طن.|بيّن في البند ما يشمله: المواد والعمالة والنقل.
+ru|Единичная расценка|Цена единицы работы: м², м³, тонны.|Пропишите, что включено: материал, труд, доставка.
+@ihale teknik-ofis/ihale tender
+tr|İhale|Bir işin teklif toplanarak yüklenicisinin seçilmesi sürecidir.|Teklif vermeden sahayı görün; şartnamedeki çelişkiyi yazıyla sorun.
+en|Tender|The process of inviting bids and choosing a contractor.|Visit the site and raise document conflicts in writing before bidding.
+de|Ausschreibung|Verfahren, um Angebote einzuholen und den Auftragnehmer zu wählen.|Baustelle besichtigen und Widersprüche schriftlich rügen.
+fr|Appel d’offres|Procédure de mise en concurrence pour choisir l’entreprise.|Visitez le site et signalez les contradictions par écrit.
+es|Licitación|Proceso de pedir ofertas y elegir contratista.|Visite la obra y consulte contradicciones por escrito.
+ar|المناقصة|عملية جمع العروض واختيار المقاول.|عاين الموقع واسأل كتابيًا عن التعارض قبل التسعير.
+ru|Тендер|Сбор предложений и выбор подрядчика.|До подачи осмотрите площадку и письменно уточните противоречия.
+@is-kalemi teknik-ofis/metraj bill-item
+tr|İş kalemi|Keşif ve hakedişte ayrı fiyatlandırılan her bir iştir.|Aynı işi iki kalemde saymayın; kalem sınırını tarifle çizin.
+en|Bill item|Each piece of work priced separately in estimates and valuations.|Define item boundaries so nothing is counted twice.
+de|Leistungsposition|Einzeln bepreiste Leistung in Kalkulation und Abrechnung.|Abgrenzungen beschreiben, damit nichts doppelt zählt.
+fr|Poste de travail|Chaque ouvrage chiffré séparément.|Délimitez les postes pour éviter les doublons.
+es|Partida|Cada trabajo valorado por separado.|Delimite las partidas para no contar dos veces.
+ar|بند العمل|كل عمل يسعر على حدة في التقدير والمستخلص.|حدد نطاق كل بند حتى لا يحتسب مرتين.
+ru|Позиция сметы|Каждый отдельно расцениваемый вид работ.|Разграничивайте позиции, чтобы не считать дважды.
+@kesin-kabul santiye/kalite,teknik-ofis/ihale final-acceptance
+tr|Kesin kabul|Bakım süresi sonunda eksikler giderilince işin tamamen teslim alınmasıdır.|Kesin teminatın çözülmesi buna bağlıdır; kusur listesini kapatıp belgeleyin.
+en|Final acceptance|Complete takeover after the defects period, once snags are cleared.|The performance bond release depends on it; close and record every defect.
+de|Schlussabnahme|Endgültige Abnahme nach Ablauf der Gewährleistungsfrist.|Die Bürgschaft wird erst dann frei; Mängel dokumentiert abschließen.
+fr|Réception définitive|Réception complète après la période de garantie.|La caution en dépend ; soldez et actez les réserves.
+es|Recepción definitiva|Entrega plena tras el periodo de garantía.|De ella depende liberar el aval; cierre los repasos.
+ar|الاستلام النهائي|استلام العمل كاملًا بعد فترة الصيانة ومعالجة النواقص.|يتوقف عليه الإفراج عن الضمان؛ أغلق النواقص ووثقها.
+ru|Окончательная приёмка|Полная приёмка после гарантийного периода.|От неё зависит возврат обеспечения; закройте замечания документально.
+@genel-gider teknik-ofis/metraj overheads
+tr|Genel gider|Belirli bir kaleme yazılamayan yönetim, ofis, şantiye ve finansman giderleridir.|Süre uzarsa genel gider de uzar; teklifte aylık tutarını ayrıca bilin.
+en|Overheads|Management, office, site and finance costs not tied to one item.|They run with time, so know the monthly figure in your bid.
+de|Gemeinkosten|Leitungs-, Büro-, Baustellen- und Finanzierungskosten ohne Positionsbezug.|Sie laufen mit der Zeit; Monatswert kennen.
+fr|Frais généraux|Coûts d’encadrement, bureau, chantier et financement non affectés.|Ils courent avec le temps ; connaissez leur montant mensuel.
+es|Gastos generales|Costes de dirección, oficina, obra y financiación no imputables a una partida.|Corren con el tiempo; conozca su importe mensual.
+ar|المصاريف العمومية|تكاليف الإدارة والمكتب والموقع والتمويل غير المرتبطة ببند.|تمتد مع المدة، فاعرف قيمتها الشهرية.
+ru|Накладные расходы|Затраты на управление, офис, площадку и финансы вне конкретных позиций.|Растут со сроком: знайте их месячную величину.
+@kesim-listesi betonarme/donati bar-cutting-list
+tr|Kesim listesi|Demirin hangi çap, boy, şekil ve adette kesileceğini gösteren listedir.|Kısa artıkları başka elemanda kullanacak şekilde sıralayın; fire belirgin düşer.
+en|Bar cutting list|A schedule of diameters, lengths, shapes and numbers to be cut.|Order the cuts so offcuts are reused; waste drops noticeably.
+de|Biege- und Schnittliste|Liste der Durchmesser, Längen, Formen und Stückzahlen.|Reststücke einplanen, dann sinkt der Verschnitt deutlich.
+fr|Nomenclature de coupe|Liste des diamètres, longueurs, formes et quantités.|Ordonnez les coupes pour réutiliser les chutes.
+es|Planilla de corte|Lista de diámetros, longitudes, formas y cantidades.|Ordene los cortes para aprovechar recortes.
+ar|جدول تقطيع الحديد|قائمة الأقطار والأطوال والأشكال والأعداد المطلوب قصها.|رتب القص للاستفادة من الفضلات فيقل الهدر.
+ru|Ведомость раскроя арматуры|Список диаметров, длин, форм и количества.|Планируйте использование обрезков: отходы заметно снизятся.
+@yapi-sinifi imar/ruhsat,teknik-ofis/metraj building-class
+tr|Yapı sınıfı|Yapının kullanım ve karmaşıklığına göre tebliğde belirlenen sınıf ve grubudur.|Ruhsat harcı ve hizmet bedeli buna bağlıdır; doğru sınıfı seçtiğinizi kontrol edin.
+en|Building class|The class and group assigned in Turkish regulations by use and complexity.|Fees depend on it, so check the class chosen.
+de|Gebäudeklasse (Kostenklasse)|Nach Nutzung und Anspruch amtlich festgelegte Klasse in der Türkei.|Gebühren hängen davon ab; Einstufung prüfen.
+fr|Classe de bâtiment|Classe fixée par la réglementation turque selon usage et complexité.|Les redevances en dépendent ; vérifiez le classement.
+es|Clase de edificio|Clase fijada en la normativa turca según uso y complejidad.|Las tasas dependen de ella; compruébela.
+ar|صنف المبنى|الصنف المحدد في اللوائح التركية حسب الاستعمال والتعقيد.|تعتمد عليه الرسوم؛ تحقق من التصنيف.
+ru|Класс здания|Класс по турецким нормам в зависимости от назначения и сложности.|От него зависят сборы: проверьте класс.
+@yasam-dongusu-maliyeti teknik-ofis/metraj life-cycle-cost
+tr|Yaşam döngüsü maliyeti|Yapının ilk yatırım, işletme, bakım ve söküm giderlerinin toplamıdır.|İki seçeneği yalnız alış fiyatıyla karşılaştırmayın; 10-20 yıllık enerjiyi ekleyin.
+en|Life-cycle cost|Total of capital, operation, maintenance and disposal costs.|Compare options over 10–20 years, not by purchase price.
+de|Lebenszykluskosten|Summe aus Investition, Betrieb, Instandhaltung und Rückbau.|Varianten über 10–20 Jahre vergleichen, nicht nur im Einkauf.
+fr|Coût global|Somme de l’investissement, exploitation, maintenance et démolition.|Comparez sur 10 à 20 ans, pas au seul prix d’achat.
+es|Coste del ciclo de vida|Suma de inversión, explotación, mantenimiento y desmantelamiento.|Compare a 10–20 años, no solo por precio de compra.
+ar|تكلفة دورة الحياة|مجموع الاستثمار والتشغيل والصيانة والإزالة.|قارن البدائل على 10–20 سنة لا بسعر الشراء فقط.
+ru|Стоимость жизненного цикла|Сумма вложений, эксплуатации, ремонта и сноса.|Сравнивайте варианты на 10–20 лет, а не по цене покупки.
+@stopaj teknik-ofis/hakedis withholding-tax
+tr|Stopaj|Ödemeden kaynağında kesilip vergi dairesine yatırılan vergidir.|Hakedişte matrahı ve oranı ayrı satırda gösterin.
+en|Withholding tax|Tax deducted from a payment at source and paid to the tax office.|Show its base and rate on a separate line of the valuation.
+de|Quellensteuer|Von der Zahlung einbehaltene und abgeführte Steuer.|Bemessungsgrundlage und Satz getrennt ausweisen.
+fr|Retenue à la source|Impôt prélevé sur le paiement et reversé au fisc.|Indiquez assiette et taux sur une ligne à part.
+es|Retención en origen|Impuesto que se descuenta del pago y se ingresa a Hacienda.|Muestre base y tipo en línea aparte.
+ar|ضريبة الاستقطاع|ضريبة تقتطع من الدفعة عند المصدر وتورد للضرائب.|بيّن وعاءها ونسبتها في سطر مستقل.
+ru|Налог у источника|Налог, удерживаемый из платежа и перечисляемый в бюджет.|Базу и ставку показывайте отдельной строкой.
+@bakim-suresi teknik-ofis/ihale defects-liability-period
+tr|Bakım süresi|Geçici kabulden kesin kabule kadar, yüklenicinin kusurları gidermekle yükümlü olduğu süredir.|Süre içinde çıkan kusuru tarihli ve yazılı bildirin.
+en|Defects liability period|The period after provisional acceptance in which the contractor must fix defects.|Notify every defect in writing with a date.
+de|Gewährleistungsfrist|Zeit nach der vorläufigen Abnahme, in der Mängel zu beseitigen sind.|Mängel schriftlich und mit Datum anzeigen.
+fr|Période de garantie de parfait achèvement|Délai après réception pendant lequel l’entreprise répare les défauts.|Notifiez chaque défaut par écrit et daté.
+es|Plazo de garantía|Periodo tras la recepción provisional para corregir defectos.|Comunique cada defecto por escrito y con fecha.
+ar|فترة الصيانة|المدة بعد الاستلام الابتدائي التي يلتزم فيها المقاول بإصلاح العيوب.|أبلغ كل عيب كتابةً وبتاريخ.
+ru|Гарантийный период|Срок после предварительной приёмки для устранения дефектов.|О каждом дефекте сообщайте письменно с датой.
+@kdv teknik-ofis/hakedis vat
+tr|KDV|Mal ve hizmet teslimi üzerinden alınan katma değer vergisidir.|Sözleşmede fiyatın KDV dahil mi hariç mi olduğunu açıkça yazın.
+en|VAT|Value added tax charged on goods and services.|State clearly whether contract prices include VAT.
+de|Mehrwertsteuer|Steuer auf Lieferungen und Leistungen.|Im Vertrag klarstellen, ob Preise brutto oder netto sind.
+fr|TVA|Taxe sur la valeur ajoutée des biens et services.|Précisez si les prix sont TTC ou HT.
+es|IVA|Impuesto sobre el valor añadido de bienes y servicios.|Indique si los precios incluyen IVA.
+ar|ضريبة القيمة المضافة|ضريبة على السلع والخدمات.|اذكر بوضوح هل السعر يشمل الضريبة.
+ru|НДС|Налог на добавленную стоимость товаров и услуг.|В договоре укажите, с НДС цена или без.
+@is-paketi teknik-ofis/planlama work-package
+tr|İş paketi|İş kırılım yapısında planlanıp takip edilebilen en alt iş grubudur.|Her pakete 1 sorumlu, süre ve bütçe verin.
+en|Work package|The lowest level of the work breakdown that can be planned and tracked.|Give each one an owner, duration and budget.
+de|Arbeitspaket|Unterste planbare Einheit des Projektstrukturplans.|Jedem Paket Verantwortlichen, Dauer und Budget geben.
+fr|Lot de travaux|Niveau le plus bas du découpage, planifiable et suivi.|Un responsable, une durée et un budget par lot.
+es|Paquete de trabajo|Nivel más bajo de la EDT que se planifica y controla.|Asigne responsable, plazo y presupuesto.
+ar|حزمة العمل|أدنى مستوى في هيكل تقسيم العمل يمكن تخطيطه ومتابعته.|عيّن لكل حزمة مسؤولًا ومدة وميزانية.
+ru|Пакет работ|Нижний уровень структуры работ, который планируют и контролируют.|Назначьте каждому ответственного, срок и бюджет.
+@tahsilat teknik-ofis/hakedis collection
+tr|Tahsilat|Hak edilen bedelin fiilen hesaba geçmesidir.|Nakit planında hakediş tarihini değil ödeme tarihini esas alın.
+en|Collection|The actual receipt of money earned.|Plan cash on payment dates, not valuation dates.
+de|Zahlungseingang|Tatsächlicher Eingang der verdienten Vergütung.|Liquidität nach Zahlungs-, nicht Abrechnungsdatum planen.
+fr|Encaissement|Réception effective des sommes acquises.|Planifiez la trésorerie sur les dates de paiement.
+es|Cobro|Ingreso efectivo de lo devengado.|Planifique la caja por fechas de pago, no de certificación.
+ar|التحصيل|وصول المبلغ المستحق فعليًا إلى الحساب.|خطط للسيولة على تاريخ الدفع لا تاريخ المستخلص.
+ru|Поступление оплаты|Фактическое получение заработанных денег.|Денежный план стройте по датам оплаты, а не актов.
+@planlanan-deger teknik-ofis/planlama planned-value
+tr|Planlanan değer (PV)|Rapor tarihine kadar yapılması planlanan işin bütçe karşılığıdır.|İş programı bütçeyle eşleşmeden PV hesaplanamaz.
+en|Planned value (PV)|The budgeted value of work scheduled by the report date.|It needs a programme loaded with budget.
+de|Planwert (PV)|Budgetwert der bis zum Stichtag geplanten Arbeit.|Voraussetzung ist ein mit Kosten belegter Terminplan.
+fr|Valeur planifiée (PV)|Valeur budgétée du travail prévu à la date du rapport.|Il faut un planning chargé en budget.
+es|Valor planificado (PV)|Valor presupuestado del trabajo previsto a la fecha.|Requiere un programa cargado con presupuesto.
+ar|القيمة المخططة (PV)|القيمة الميزانية للعمل المخطط حتى تاريخ التقرير.|تحتاج إلى برنامج زمني محمل بالميزانية.
+ru|Плановый объём (PV)|Бюджетная стоимость работ, запланированных к отчётной дате.|Нужен график, нагруженный бюджетом.
+@kazanilan-deger teknik-ofis/planlama earned-value-ev
+tr|Kazanılan değer (EV)|Rapor tarihine kadar fiilen bitirilen işin bütçe karşılığıdır.|Yüzde tahmini yerine ölçülen metrajla hesaplayın.
+en|Earned value (EV)|The budgeted value of work actually done by the report date.|Base it on measured quantities, not guessed percentages.
+de|Fertigstellungswert (EV)|Budgetwert der tatsächlich erbrachten Leistung.|Auf gemessenen Mengen statt Schätzprozenten aufbauen.
+fr|Valeur acquise (EV)|Valeur budgétée du travail réellement fait.|Basez-la sur des quantités mesurées.
+es|Valor ganado (EV)|Valor presupuestado del trabajo realmente hecho.|Calcúlelo con mediciones, no con porcentajes a ojo.
+ar|القيمة المكتسبة (EV)|القيمة الميزانية للعمل المنجز فعلًا.|احسبها من كميات مقاسة لا من نسب تقديرية.
+ru|Освоенный объём (EV)|Бюджетная стоимость фактически выполненных работ.|Считайте по замеренным объёмам, а не по процентам на глаз.
+@gerceklesen-maliyet teknik-ofis/planlama actual-cost
+tr|Gerçekleşen maliyet (AC)|Rapor tarihine kadar yapılan iş için fiilen harcanan tutardır.|Faturası gelmemiş işi tahakkukla ekleyin; yoksa iş ucuz görünür.
+en|Actual cost (AC)|The money actually spent on the work done by the report date.|Accrue un-invoiced work or the job looks cheaper than it is.
+de|Istkosten (AC)|Tatsächlich angefallene Kosten bis zum Stichtag.|Noch nicht fakturierte Leistungen abgrenzen.
+fr|Coût réel (AC)|Dépense réelle pour le travail fait à la date.|Provisionnez les travaux non facturés.
+es|Coste real (AC)|Gasto realmente incurrido a la fecha.|Periodifique lo no facturado.
+ar|التكلفة الفعلية (AC)|ما أنفق فعليًا على العمل المنجز حتى تاريخ التقرير.|أضف المستحقات غير المفوترة وإلا بدا العمل أرخص.
+ru|Фактические затраты (AC)|Реально потраченное на выполненные к дате работы.|Начисляйте неоплаченные счета, иначе стройка кажется дешевле.
+@satin-alma teknik-ofis/ihale procurement
+tr|Satın alma|Malzeme ve hizmetin teklif toplanıp sipariş edilmesi işidir.|Uzun teslimli kalemleri iş programına sipariş tarihiyle yazın.
+en|Procurement|Obtaining quotes and ordering materials and services.|Put long-lead items in the programme with order dates.
+de|Einkauf (Beschaffung)|Angebote einholen und Material sowie Leistungen bestellen.|Langläufer mit Bestelltermin in den Terminplan aufnehmen.
+fr|Achats|Consultation et commande des matériaux et services.|Inscrivez les longs délais au planning avec la date de commande.
+es|Compras|Pedir ofertas y encargar materiales y servicios.|Ponga en el programa los suministros largos con fecha de pedido.
+ar|المشتريات|جمع العروض وطلب المواد والخدمات.|أدرج المواد طويلة التوريد في البرنامج مع تاريخ الطلب.
+ru|Снабжение (закупки)|Сбор предложений и заказ материалов и услуг.|Длинные поставки внесите в график с датой заказа.
+@ihtarname teknik-ofis/ihale formal-notice
+tr|İhtarname|Karşı tarafı yükümlülüğünü yerine getirmeye resmi olarak çağıran yazıdır.|Noter ya da KEP ile gönderin; süre ve sonucu açıkça yazın.
+en|Formal notice|A writing that formally calls on the other party to perform.|Send it by notary or registered e-mail, stating the deadline and consequence.
+de|Förmliche Mahnung|Schreiben, das förmlich zur Leistung auffordert.|Nachweisbar zustellen; Frist und Folge nennen.
+fr|Mise en demeure|Écrit sommant officiellement l’autre partie d’exécuter.|Envoyez avec preuve, délai et conséquence.
+es|Requerimiento formal|Escrito que exige formalmente el cumplimiento.|Envíelo con constancia, plazo y consecuencia.
+ar|الإنذار الرسمي|خطاب يطالب الطرف الآخر رسميًا بتنفيذ التزامه.|أرسله بإثبات واذكر المهلة والنتيجة.
+ru|Официальная претензия|Письмо с официальным требованием исполнить обязательство.|Отправляйте с подтверждением, указав срок и последствия.
+@revizyon-bulutu teknik-ofis/dokuman revision-cloud
+tr|Revizyon bulutu|Çizimde değişen yeri gösteren bulut şeklindeki işarettir.|Revizyon tablosunda neyin değiştiğini de yazın; yalnız bulut yetmez.
+en|Revision cloud|A cloud-shaped mark around what changed on a drawing.|Describe the change in the revision table as well.
+de|Revisionswolke|Wolkenförmige Markierung geänderter Stellen im Plan.|Änderung auch im Revisionsfeld beschreiben.
+fr|Nuage de révision|Repère en nuage autour des modifications d’un plan.|Décrivez aussi la modification dans le cartouche.
+es|Nube de revisión|Marca en forma de nube sobre lo cambiado en un plano.|Describa además el cambio en la tabla.
+ar|سحابة التعديل|علامة على شكل سحابة حول ما تغير في المخطط.|اكتب التغيير أيضًا في جدول المراجعات.
+ru|Облако изменений|Пометка в виде облака вокруг изменённого места чертежа.|Опишите изменение и в таблице ревизий.
+@kapi-pervazi mimari/ince architrave
+tr|Kapı pervazı|Kapı kasası ile duvar arasındaki aralığı örten çıtadır.|Boyadan sonra takın, köşeleri 45° kesin.
+en|Architrave|The trim covering the gap between door frame and wall.|Fit after painting and mitre the corners at 45°.
+de|Türbekleidung|Leiste, die die Fuge zwischen Zarge und Wand abdeckt.|Nach dem Streichen montieren, Ecken auf Gehrung.
+fr|Chambranle|Moulure couvrant le joint entre huisserie et mur.|Posez après peinture, coupes à 45°.
+es|Tapajuntas|Moldura que cubre la junta entre marco y pared.|Colóquelo tras pintar y corte a 45°.
+ar|برواز الباب|إطار يغطي الفراغ بين حلق الباب والجدار.|ركبه بعد الدهان وقص زواياه بـ 45°.
+ru|Наличник|Планка, закрывающая зазор между коробкой и стеной.|Ставьте после покраски, углы под 45°.
+@kok-neden santiye/kalite root-cause
+tr|Kök neden|Bir hatanın tekrarlanmasına yol açan asıl sebeptir.|Kişiyi değil süreci sorgulayın; “neden” sorusunu art arda sorun.
+en|Root cause|The underlying reason that lets a fault recur.|Question the process, not the person, and keep asking why.
+de|Grundursache|Eigentlicher Grund, der Fehler wiederkehren lässt.|Den Ablauf hinterfragen, nicht die Person; mehrfach warum fragen.
+fr|Cause racine|Raison profonde qui fait revenir le défaut.|Interrogez le processus, pas la personne.
+es|Causa raíz|Motivo de fondo que hace repetirse el fallo.|Cuestione el proceso, no la persona.
+ar|السبب الجذري|السبب الحقيقي الذي يجعل الخطأ يتكرر.|ساءل العملية لا الشخص وكرر سؤال لماذا.
+ru|Корневая причина|Истинная причина повторения дефекта.|Разбирайте процесс, а не человека, и спрашивайте «почему» несколько раз.
+@palet-rafi asrs/sistem pallet-rack
+tr|Palet rafı|Paletlerin kat kat konduğu çelik raf sistemidir.|Zemin düzlüğünü ve ankrajları montajdan önce ölçtürün.
+en|Pallet rack|A steel system storing pallets on several levels.|Survey floor flatness and anchors before erection.
+de|Palettenregal|Stahlregal zur Lagerung von Paletten in Ebenen.|Ebenheit und Anker vor der Montage prüfen.
+fr|Rayonnage à palettes|Structure acier stockant des palettes sur plusieurs niveaux.|Contrôlez planéité et ancrages avant montage.
+es|Estantería para palés|Estructura de acero para almacenar palés en niveles.|Compruebe planimetría y anclajes antes de montar.
+ar|رفوف المنصات|نظام رفوف فولاذي لتخزين المنصات على مستويات.|قس استواء الأرض والمثبتات قبل التركيب.
+ru|Паллетный стеллаж|Стальная система для хранения паллет в несколько ярусов.|До монтажа проверьте ровность пола и анкеры.
+@wms asrs/sistem wms
+tr|WMS (depo yönetim sistemi)|Depodaki stoku, yeri ve siparişi yöneten yazılımdır.|Arayüz testini saha devreye almadan önce gerçek verilerle yapın.
+en|WMS|Software managing stock, locations and orders in a warehouse.|Test the interfaces with real data before commissioning.
+de|WMS (Lagerverwaltung)|Software für Bestände, Plätze und Aufträge.|Schnittstellen vor Inbetriebnahme mit echten Daten testen.
+fr|WMS|Logiciel de gestion des stocks, emplacements et commandes.|Testez les interfaces avec des données réelles.
+es|SGA (WMS)|Software que gestiona stock, ubicaciones y pedidos.|Pruebe las interfaces con datos reales.
+ar|نظام إدارة المستودع (WMS)|برنامج يدير المخزون والمواقع والطلبات.|اختبر الواجهات ببيانات حقيقية قبل التشغيل.
+ru|WMS (управление складом)|ПО для учёта запасов, мест и заказов.|До пуска проверьте интерфейсы на реальных данных.
+@wcs asrs/sistem wcs
+tr|WCS (depo kontrol sistemi)|WMS’ten gelen görevleri makinelere dağıtıp akışı yöneten ara yazılımdır.|Arıza anında görevin hangi sistemde kaldığını gösteren kayıt isteyin.
+en|WCS|The layer that turns WMS orders into machine tasks and manages flow.|Require logs showing where a task stopped when faults occur.
+de|WCS (Materialflussrechner)|Verteilt Aufträge aus dem WMS auf die Maschinen.|Protokolle verlangen, die zeigen, wo ein Auftrag stehen blieb.
+fr|WCS|Couche qui répartit les ordres du WMS vers les machines.|Exigez des journaux montrant où s’arrête une tâche.
+es|WCS|Capa que reparte a las máquinas las órdenes del SGA.|Exija registros que muestren dónde se detuvo una tarea.
+ar|نظام تحكم المستودع (WCS)|طبقة توزع أوامر WMS على الآلات وتدير التدفق.|اطلب سجلًا يبين أين توقفت المهمة عند العطل.
+ru|WCS (управление оборудованием)|Слой, раздающий задания WMS машинам.|Требуйте логи, показывающие, где остановилось задание.
+@plc asrs/sistem plc
+tr|PLC|Makinenin sensörlerini okuyup motorlarını yöneten endüstriyel kontrol cihazıdır.|Program yedeğini ve parolaları teslimde yazılı alın.
+en|PLC|The industrial controller reading sensors and driving motors.|Obtain program backups and passwords at handover.
+de|SPS|Steuerung, die Sensoren liest und Antriebe schaltet.|Programmsicherung und Passwörter bei Übergabe verlangen.
+fr|Automate (PLC)|Contrôleur qui lit les capteurs et pilote les moteurs.|Obtenez sauvegardes et mots de passe à la réception.
+es|PLC|Autómata que lee sensores y gobierna motores.|Pida copia del programa y contraseñas en la entrega.
+ar|المتحكم المنطقي (PLC)|جهاز صناعي يقرأ الحساسات ويشغل المحركات.|استلم نسخة البرنامج وكلمات المرور عند التسليم.
+ru|ПЛК|Промышленный контроллер, читающий датчики и управляющий приводами.|При сдаче получите копию программы и пароли.
+@konveyor asrs/sistem conveyor
+tr|Konveyör|Palet ya da koliyi bant ve rulolar üzerinde taşıyan sistemdir.|Aktarma noktalarında kot ve eksen ayarını birlikte yapın; arıza çoğunlukla oradadır.
+en|Conveyor|A system moving pallets or cartons on belts and rollers.|Align level and axis at transfers, where most faults occur.
+de|Förderer|Anlage, die Paletten oder Kartons auf Bändern und Rollen bewegt.|Höhe und Flucht an Übergaben justieren.
+fr|Convoyeur|Système déplaçant palettes ou colis sur bandes et rouleaux.|Réglez niveau et axe aux transferts.
+es|Transportador|Sistema que mueve palés o cajas sobre bandas y rodillos.|Ajuste nivel y eje en las transferencias.
+ar|الناقل (الكونفير)|نظام ينقل المنصات أو الصناديق على سيور وبكرات.|اضبط المنسوب والمحور معًا عند نقاط التحويل.
+ru|Конвейер|Система перемещения паллет и коробов на лентах и роликах.|Выверяйте высоту и соосность в местах передачи.
+@teleskopik-catal asrs/sistem telescopic-fork
+tr|Teleskopik çatal|İstif makinesinin paleti rafın içine uzanarak alıp bıraktığı uzayan çataldır.|Sehim ve palet altı boşluğunu gerçek yükle deneyin.
+en|Telescopic fork|The extending fork with which a stacker crane reaches into the rack.|Test deflection and pallet clearance with real loads.
+de|Teleskopgabel|Ausfahrbare Gabel, mit der das Regalbediengerät ins Fach greift.|Durchbiegung und Freiraum mit echter Last prüfen.
+fr|Fourche télescopique|Fourche extensible avec laquelle le transstockeur atteint l’alvéole.|Testez flèche et jeu avec des charges réelles.
+es|Horquilla telescópica|Horquilla extensible con la que el transelevador entra en la estantería.|Pruebe flecha y holgura con cargas reales.
+ar|الشوكة التلسكوبية|شوكة ممتدة تصل بها رافعة التخزين إلى داخل الرف.|اختبر الترخيم والخلوص بأحمال حقيقية.
+ru|Телескопические вилы|Выдвижные вилы, которыми штабелёр берёт паллету из ячейки.|Прогиб и зазоры проверяйте с реальным грузом.
+@ncr santiye/kalite ncr
+tr|NCR (uygunsuzluk raporu)|Şartnameye uymayan işi kayda alan ve düzeltme isteyen belgedir.|Fotoğraf, konum ve dayanak maddeyi yazın; kapanışı da imzalayın.
+en|NCR|A report recording work that does not conform and requiring correction.|Include photo, location and clause, and sign it off when closed.
+de|NCR (Abweichungsbericht)|Bericht über nicht konforme Leistung mit Korrekturforderung.|Foto, Ort und Vorgabe angeben und den Abschluss unterzeichnen.
+fr|Fiche de non-conformité (NCR)|Document signalant un travail non conforme à corriger.|Photo, lieu, clause et clôture signée.
+es|No conformidad (NCR)|Informe de trabajo no conforme que exige corrección.|Foto, ubicación, cláusula y cierre firmado.
+ar|تقرير عدم المطابقة (NCR)|تقرير يوثق العمل غير المطابق ويطلب تصحيحه.|أرفق الصورة والموقع والبند ووقّع على الإغلاق.
+ru|NCR (акт о несоответствии)|Документ о работе с нарушением и требовании исправить.|Укажите фото, место, пункт требований и подпишите закрытие.
+@alt-taseron teknik-ofis/ihale sub-subcontractor
+tr|Alt taşeron|Taşeronun, işin bir kısmını devrettiği ikinci kademe yüklenicidir.|Onayınız olmadan alt taşeron sahaya girmesin; ücret ve sigorta belgelerini isteyin.
+en|Sub-subcontractor|A second-tier firm to which a subcontractor passes part of the work.|Allow none on site without approval; require wage and insurance records.
+de|Nach-Nachunternehmer|Firma, an die ein Nachunternehmer Teile weitergibt.|Ohne Zustimmung nicht auf die Baustelle lassen; Lohn- und Versicherungsnachweise fordern.
+fr|Sous-traitant de second rang|Entreprise à qui un sous-traitant confie une partie.|Aucun sans accord ; exigez paies et assurances.
+es|Subcontratista de segundo nivel|Empresa a la que un subcontratista cede parte del trabajo.|No entran sin aprobación; exija nóminas y seguros.
+ar|المقاول من الباطن الثانوي|جهة يحيل إليها المقاول الثانوي جزءًا من العمل.|لا يدخل الموقع دون موافقتك؛ اطلب وثائق الأجور والتأمين.
+ru|Субсубподрядчик|Фирма второго уровня, которой субподрядчик передаёт часть работ.|Не допускайте без согласования; требуйте документы по зарплате и страховке.
+@ikame teknik-ofis/ihale substitute-performance
+tr|İkame ifa|İşi yapmayan yüklenicinin yerine, masrafı ona ait olmak üzere işin başkasına yaptırılmasıdır.|Önce yazılı süre verin ve yapılan işi tespit ettirin; yoksa masraf tartışılır.
+en|Substitute performance|Having others do the work at the defaulting contractor’s cost.|Give written time first and record the work done, or the cost is disputed.
+de|Ersatzvornahme|Ausführung durch Dritte auf Kosten des säumigen Auftragnehmers.|Vorher schriftlich Frist setzen und Leistungsstand feststellen.
+fr|Exécution aux frais et risques|Faire réaliser par un tiers aux frais du défaillant.|Mise en demeure et constat préalables.
+es|Ejecución subsidiaria|Encargar a terceros el trabajo a costa del incumplidor.|Dé plazo por escrito y levante acta antes.
+ar|التنفيذ على حساب المقصر|إسناد العمل إلى غيره على نفقة المقاول المخل.|امنح مهلة خطية ووثق المنجز أولًا وإلا نوزعت التكلفة.
+ru|Замещающее исполнение|Выполнение работ другими за счёт нарушившего подрядчика.|Сначала письменный срок и фиксация объёмов, иначе затраты оспорят.
+@fesih teknik-ofis/ihale termination
+tr|Fesih|Sözleşmenin, kurallarına göre sona erdirilmesidir.|Sözleşmedeki bildirim sırasını atlamayın; atlanan adım feshi haksız hâle getirebilir.
+en|Termination|Ending a contract under its rules.|Follow the notice sequence; skipping a step can make it wrongful.
+de|Kündigung|Beendigung des Vertrags nach seinen Regeln.|Die vorgesehene Anzeigefolge einhalten, sonst ist sie unwirksam.
+fr|Résiliation|Fin du contrat selon ses règles.|Respectez la procédure de notification, sinon elle est abusive.
+es|Resolución del contrato|Extinción del contrato según sus reglas.|Siga los avisos previstos; omitir uno la hace improcedente.
+ar|فسخ العقد|إنهاء العقد وفق أحكامه.|لا تتجاوز تسلسل الإشعارات وإلا صار الفسخ تعسفيًا.
+ru|Расторжение договора|Прекращение договора по его правилам.|Соблюдайте порядок уведомлений: пропуск делает расторжение незаконным.

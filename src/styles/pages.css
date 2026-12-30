@@ -5,7 +5,7 @@
    ========================================================================== */
 
 /* ── Sahne ─────────────────────────────────────────────── */
-.ph { position: relative; overflow: hidden; margin-top: -69px; padding-top: 69px; isolation: isolate; min-height: min(78svh, 760px); display: flex; flex-direction: column }
+.ph { position: relative; overflow: hidden; margin-top: calc(-1 * var(--nh, 69px)); padding-top: var(--nh, 69px); isolation: isolate; min-height: min(78svh, 760px); display: flex; flex-direction: column }
 .ph-cv { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; animation: fade 1.4s .1s var(--ease) both }
 /* İlk boyamada ve çizim kurulamazsa duran sabit teknik çizim: eksenler ve iki daire */
 .ph-cv:not(.cizili) { background: linear-gradient(90deg, transparent calc(74% - .5px), rgba(180, 210, 240, .28) 0 calc(74% + .5px), transparent 0), linear-gradient(transparent calc(46% - .5px), rgba(180, 210, 240, .28) 0 calc(46% + .5px), transparent 0), radial-gradient(circle at 74% 46%, transparent 109px, rgba(95, 224, 211, .5) 110px 111px, transparent 112px 169px, rgba(180, 210, 240, .32) 170px 171px, transparent 172px) }
@@ -34,7 +34,6 @@
 .ph .phead .link { background-size: 100% 1.5px }
 .ph .phead .link:hover { color: #fff }
 .ph-art .article { max-width: 900px; margin-inline: 0 }
-.ph-art h1 { max-width: 20ch !important }
 .ph-foot { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; width: 100%; padding-bottom: 28px }
 .ph-foot .tblock { position: static; margin: 0; grid-template-columns: repeat(var(--cols, 3), auto); animation: none }
 .ph-foot .tblock div { animation: ph-cell .7s var(--ease) both; animation-delay: calc(.15s + var(--i) * 50ms); transition: background .3s, color .3s }
@@ -47,6 +46,8 @@
   .ph { --phw: calc(58vw - max(0px, (100vw - var(--max)) / 2) - var(--gut)) }
   .ph .phead > *, .ph-art .article > * { max-width: min(var(--phw), 900px) }
   .ph .phead p.lede { max-width: min(var(--phw), 56ch) }
+  /* Başlık 2 satırı geçmesin diye metinden daha geniş durabilir */
+  .ph .phead h1, .ph-art .article h1 { max-width: min(var(--phw), 1100px) }
 }
 .ph .scroll-cue i::after { background: var(--acc-bp) }
 [data-ph='404'] .nf { padding-block: clamp(56px, 8vw, 110px) clamp(28px, 4vw, 44px) }
@@ -117,7 +118,7 @@ html body main .ptoc a { background-image: linear-gradient(var(--rule), var(--ru
 body.aky { --toc-on: var(--acc-ink); --toc-bg: color-mix(in srgb, var(--acc) 16%, var(--paper)) }
 
 /* Üst menü altında takip eden içindekiler (pagefx.ts → subnav) */
-.subnav { position: fixed; left: 0; right: 0; top: 68px; z-index: 49; background: var(--paper); border-bottom: 1px solid var(--rule); box-shadow: 0 14px 30px -26px rgba(0, 0, 0, .55);
+.subnav { position: fixed; left: 0; right: 0; top: var(--nh, 68px); z-index: 49; background: var(--paper); border-bottom: 1px solid var(--rule); box-shadow: 0 14px 30px -26px rgba(0, 0, 0, .55);
   transform: translateY(-110%); opacity: 0; visibility: hidden; transition: transform .55s var(--ease), opacity .35s, visibility 0s .55s }
 .subnav.show { transform: none; opacity: 1; visibility: visible; transition: transform .55s var(--ease), opacity .35s, visibility 0s }
 .sn-in { max-width: var(--max); margin-inline: auto; padding-inline: var(--gut); display: flex; align-items: center; gap: 18px; min-height: 52px }
@@ -555,16 +556,13 @@ a[data-en]::after { content: 'EN'; display: inline-block; margin-inline-start: .
 }
 @media (max-width: 420px) { :is(html[lang=ru], html[lang=de], html[lang=fr], html[lang=es]) :is(.ph .phead h1:not(.x), .cs-h1.cs-h1) { font-size: 7.5vw !important } }
 /* Uzun kelimeli dillerde masaüstü başlığı: kelime ortadan bölünmesin, sağdaki çizime taşmasın */
-@media (min-width: 601px) { :is(html[lang=ru], html[lang=de], html[lang=fr], html[lang=es]) .ph .phead h1:not(.x) { font-size: clamp(34px, 4.3vw, 60px) !important; line-height: 1.02; max-width: 20ch } }
+@media (min-width: 601px) { :is(html[lang=ru], html[lang=de], html[lang=fr], html[lang=es]) .ph .phead h1:not(.x) { font-size: clamp(34px, 4.3vw, 60px) !important; line-height: 1.02 } }
 /* Arapça harflerin nokta ve kuyrukları komşu satıra değmesin */
 html[lang=ar] :is(h1, h2, h3), html[lang=ar] .ph .phead h1:not(.x) { line-height: 1.32 }
 .ph-foot .tblock b { overflow-wrap: anywhere; hyphens: auto }
 html:not([lang=tr], [lang=en]) h3 { overflow-wrap: anywhere; hyphens: auto }
 [dir=rtl] .cs-rel a { padding: 18px 18px 18px 44px } [dir=rtl] .cs-rel .ar { right: auto; left: 18px; scale: -1 1 }
 /* Sözlükte çizimli terimler */
-/* Yatay ve masaüstü düzende sayfa başlığı büyük; telefonda boyut aynı kalır.
-   !important: bileşenlerdeki satır içi font-size'ı geçmek için */
-@media (min-width: 901px) and (orientation: landscape) {
-  .ph .phead h1 { font-size: clamp(52px, min(6vw, 11.5vh), 96px) !important; line-height: 1 }
-  .ph .ph-art h1 { font-size: clamp(46px, min(5.2vw, 10vh), 86px) !important; line-height: 1.04 }
-}
+/* İlgili yazı kartları geniş durur: başlık 2 satırda okunur */
+.rel-grid.rel-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)) }
+@media (min-width: 961px) and (max-width: 1240px) { .grid3.grid3:not(.rail) { grid-template-columns: 1fr 1fr } }

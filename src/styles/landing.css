@@ -4,7 +4,7 @@
    Öğren / Hesapla / Uygula kelimeleri sırayla öne çıkar, altında o aşamanın bağlantıları açılır.
    Hareket azaltıldığında sabitleme yok; bütün aşamalar alt alta görünür.
    ========================================================================== */
-.lx { --lp: 0; position: relative; height: 260vh; height: 260svh; margin-top: -69px; background: #030912; color: var(--bp-ink) }
+.lx { --lp: 0; position: relative; height: 260vh; height: 260svh; margin-top: calc(-1 * var(--nh, 69px)); background: #030912; color: var(--bp-ink) }
 .lx-stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; isolation: isolate }
 .lx-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: radial-gradient(110% 80% at 70% 110%, #123c66 0%, #08203a 42%, #030a15 80%) }
 .lx-bg i { position: absolute; width: 60vmax; aspect-ratio: 1; border-radius: 50%; mix-blend-mode: screen }
@@ -26,7 +26,7 @@
 @media (max-width: 900px) { .lx-temel, [dir=rtl] .lx-temel { right: 8%; left: 8%; width: 84%; bottom: 43% } }
 
 /* --- metin: solda başlık ve aşama paneli --- */
-.lx-copy { position: absolute; inset-inline-start: max(var(--gut), calc((100% - var(--max)) / 2)); top: calc(69px + clamp(28px, 9vh, 120px)); width: min(50%, 660px) }
+.lx-copy { position: absolute; inset-inline-start: max(var(--gut), calc((100% - var(--max)) / 2)); top: calc(var(--nh, 69px) + clamp(28px, 9vh, 120px)); width: min(50%, 660px) }
 .lx-h { display: flex; flex-wrap: wrap; gap: 0 .28em; margin: 0; font: 800 clamp(42px, min(6.4vw, 10vh), 108px)/1 var(--display); font-stretch: 122%; letter-spacing: -.035em }
 /* giriş sorusu ile üç aşama kelimesi aynı kutuyu paylaşır; soru yalnız girişte görünür */
 .lx-hs { display: grid; align-items: end }
@@ -96,7 +96,7 @@
 /* mobil: sabitleme sürer. Dikey düzen: başlık, yapı alanı (stage), aşama içeriği, gösterge. Hiçbir katman üst üste binmez;
    canvas yapıyı yalnızca .lx-stage kutusunun içine sığdırır. */
 @media (max-width: 900px) {
-  .lx-stick { height: 100vh; height: 100dvh; display: flex; flex-direction: column; padding-top: 69px }
+  .lx-stick { height: 100vh; height: 100dvh; display: flex; flex-direction: column; padding-top: var(--nh, 69px) }
   .lx-copy { position: relative; inset: auto; flex: 1 1 auto; min-height: 0; width: auto; padding: clamp(10px, 2.6vh, 28px) var(--gut) 0; display: flex; flex-direction: column }
   .lx .uz { display: none } .lx .ks { display: inline }
   .lx-hs { flex: none }
@@ -129,12 +129,12 @@
 }
 @media (max-width: 900px) and (max-height: 720px) { .lx-facts { display: none } .lx-pl li:nth-child(n+3) { display: none } }
 @media (max-width: 900px) and (max-height: 600px) { .lx-pd { display: none } }
-@media (min-width: 901px) and (max-height: 820px) { .lx-facts { display: none } .lx-pl a { padding: 8px 12px } .lx-pl li:nth-child(n+4) { display: none } .lx-copy { top: calc(69px + clamp(20px, 6vh, 60px)) } }
+@media (min-width: 901px) and (max-height: 820px) { .lx-facts { display: none } .lx-pl a { padding: 8px 12px } .lx-pl li:nth-child(n+4) { display: none } .lx-copy { top: calc(var(--nh, 69px) + clamp(20px, 6vh, 60px)) } }
 /* Doğal akış: hareket azaltıldığında, alçak yatay ekranda ve metin sabit sahneye sığmadığında (landing.ts → .akis)
    sabitleme kalkar; giriş ve üç aşama alt alta okunur. Alçak ekranda çizim kaldırılır. */
 @media (prefers-reduced-motion: reduce) {
   .lx { height: auto }
-  .lx .lx-stick { position: relative; display: block; height: auto; min-height: 0; padding: calc(69px + clamp(12px, 4vh, 40px)) 0 28px }
+  .lx .lx-stick { position: relative; display: block; height: auto; min-height: 0; padding: calc(var(--nh, 69px) + clamp(12px, 4vh, 40px)) 0 28px }
   .lx .lx-copy { position: relative; display: block; inset: auto; width: auto; max-width: 760px; margin-inline: max(var(--gut), calc((100% - var(--max)) / 2)); padding: 0 }
   .lx .lx-hs { display: block }
   .lx .lx-q { max-width: none; font-size: clamp(22px, min(6.4vh, 7.2vw), 44px) }
@@ -148,7 +148,7 @@
 }
 @media (max-width: 960px) and (orientation: landscape) and (max-height: 520px) {
   .lx { height: auto }
-  .lx .lx-stick { position: relative; display: block; height: auto; min-height: 0; padding: calc(69px + clamp(12px, 4vh, 40px)) 0 28px }
+  .lx .lx-stick { position: relative; display: block; height: auto; min-height: 0; padding: calc(var(--nh, 69px) + clamp(12px, 4vh, 40px)) 0 28px }
   .lx .lx-copy { position: relative; display: block; inset: auto; width: auto; max-width: 760px; margin-inline: max(var(--gut), calc((100% - var(--max)) / 2)); padding: 0 }
   .lx .lx-hs { display: block }
   .lx .lx-q { max-width: none; font-size: clamp(22px, min(6.4vh, 7.2vw), 44px) }
@@ -164,7 +164,7 @@
 }
 /* Masaüstünde metin ekrana sığmıyorsa sahne önce sıkışır (landing.ts → .sik1, .sik2, .sik3); sabitleme ve kaydırma animasyonu sürer */
 @media (min-width: 901px) {
-  .lx:is(.sik1, .sik2, .sik3) .lx-copy { top: calc(69px + clamp(10px, 4vh, 40px)) }
+  .lx:is(.sik1, .sik2, .sik3) .lx-copy { top: calc(var(--nh, 69px) + clamp(10px, 4vh, 40px)) }
   .lx:is(.sik1, .sik2, .sik3) .lx-facts { display: none }
   .lx:is(.sik1, .sik2, .sik3) .lx-panes { margin-top: clamp(10px, 2.4vh, 22px) }
   .lx:is(.sik1, .sik2, .sik3) .lx-lede .uz { display: none }
@@ -179,7 +179,7 @@
   .lx.sik3 .lx-alt { bottom: 8px }
 }
 .lx.akis { height: auto }
-.lx.akis .lx-stick { position: relative; display: block; height: auto; min-height: 0; padding: calc(69px + clamp(12px, 4vh, 40px)) 0 28px }
+.lx.akis .lx-stick { position: relative; display: block; height: auto; min-height: 0; padding: calc(var(--nh, 69px) + clamp(12px, 4vh, 40px)) 0 28px }
 .lx.akis .lx-copy { position: relative; display: block; inset: auto; width: auto; max-width: 760px; margin-inline: max(var(--gut), calc((100% - var(--max)) / 2)); padding: 0 }
 .lx.akis .lx-hs { display: block }
 .lx.akis .lx-q { max-width: none; font-size: clamp(22px, min(6.4vh, 7.2vw), 44px) }

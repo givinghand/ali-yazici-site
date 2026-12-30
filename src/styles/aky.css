@@ -39,7 +39,7 @@ body.aky .cur-ring:not(.hov) { box-shadow: 0 0 0 1px rgba(255, 255, 255, .5) }
 
 /* Sahne: girişin arka planı baştan başa kaya yüzeyi, konuların yanında aynı kayanın 6 tabakalı duvarı */
 .aky main { --max: 1640px }
-.ak-sahne { display: grid; grid-template-columns: minmax(0, 1fr); position: relative; margin-top: -69px; overflow-x: clip }
+.ak-sahne { display: grid; grid-template-columns: minmax(0, 1fr); position: relative; margin-top: calc(-1 * var(--nh, 69px)); overflow-x: clip }
 .ak-hero { grid-area: 1 / 1; position: relative; z-index: 1; display: grid; align-items: center; min-height: 100vh; min-height: 100svh; padding: 96px 0 72px; color: var(--bp-ink) }
 /* Giriş ile duvar arasında boşluk kalmaz: duvar girişin 280px altından başlar, girişin kayası o tarafta eriyerek duvara geçer */
 .ak-yuz { position: absolute; inset: 0 0 -70px; z-index: -1; overflow: hidden; background: #3a060d; clip-path: polygon(0 0, 100% 0, 100% 100%, 63% 100%, 60% 98.4%, 54% 96.2%, 47% 98.8%, 38% 95.6%, 29% 97.6%, 21% 94.6%, 12% 97%, 5% 93.6%, 0 95%); -webkit-mask-image: linear-gradient(90deg, #000 61%, transparent 67%), linear-gradient(180deg, #000 calc(100% - 330px), transparent calc(100% - 50px)); mask-image: linear-gradient(90deg, #000 61%, transparent 67%), linear-gradient(180deg, #000 calc(100% - 330px), transparent calc(100% - 50px)) }

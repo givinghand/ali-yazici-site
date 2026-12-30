@@ -86,7 +86,7 @@ const gorselLd = m && { '@context': 'https://schema.org', '@type': 'ImageObject'
 ---
 <Base title={pageTitle} description={e.desc || e.text} lang={lang} darkTop>
   {gorselLd && <script slot="head" type="application/ld+json" set:html={JSON.stringify(gorselLd)} />}
-  <section class="bp bp-grid cs-stage" data-nav-dark style="margin-top:-69px;padding-top:69px">
+  <section class="bp bp-grid cs-stage" data-nav-dark style="margin-top: calc(-1 * var(--nh, 69px));padding-top:var(--nh, 69px)">
     <header class="phead wrap cs-head">
       <Crumbs lang={lang} items={[[T('Hakkımda', 'About'), about(lang)], [T('Projeler', 'Projects'), `${about(lang)}#${tr ? 'projeler' : 'projects'}`], [e.org]]} />
       <p class="kicker">{L.kicker} · {String(index + 1).padStart(2, '0')}/{String(list.length).padStart(2, '0')}</p>

@@ -503,7 +503,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
   .snav a:hover { color: var(--ink); border-color: var(--ink) }
   .snav a.on { background: var(--ink); color: var(--paper); border-color: var(--ink) }
   .snav a.on b { color: var(--acc) }
-  .out { position: sticky; top: 140px; max-height: calc(100vh - 156px); overflow-y: auto; scrollbar-width: thin; padding-bottom: 0; container: none }
+  .out { position: sticky; top: calc(140px + var(--nh, 69px) - 69px); max-height: calc(100vh - 156px - var(--nh, 69px) + 69px); overflow-y: auto; scrollbar-width: thin; padding-bottom: 0; container: none }
   .out:focus-visible { outline: 3px solid var(--acc-ink); outline-offset: 4px; border-radius: 6px }
   .oz-nav { position: sticky; top: 0; z-index: 3; display: flex; gap: 6px; padding: 0 0 8px; background: var(--paper) }
   .oz-nav a { flex: 1; display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 8px; border: 1px solid var(--alan-s); border-radius: 999px; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap }

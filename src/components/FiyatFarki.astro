@@ -132,7 +132,7 @@ import ToolInfo from './ToolInfo.astro';
 <style>
   .calc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr); gap: clamp(24px, 3vw, 48px); align-items: start }
   @media (max-width: 1000px) { .calc { grid-template-columns: 1fr } }
-  .out { position: sticky; top: 92px }
+  .out { position: sticky; top: calc(92px + var(--nh, 69px) - 69px) }
   @media (max-width: 1000px) { .out { position: static } }
   fieldset { border: 0; border-top: 1.5px solid var(--ink); margin: 0 0 24px; padding: 14px 0 0; min-width: 0 }
   legend { font: 800 18px/1 var(--display); padding: 0 12px 0 0 }

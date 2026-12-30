@@ -31,9 +31,15 @@
 :root[data-theme=dark] { color-scheme: dark }
 
 *, *::before, *::after { box-sizing: border-box; min-width: 0 }
-html { scroll-padding-top: 84px; -webkit-text-size-adjust: 100% }
+html { scroll-padding-top: calc(var(--nh, 69px) + 15px); -webkit-text-size-adjust: 100% }
 /* Genel ölçek: geniş ekranda her şey %85 (px değerleri derlemede rem'e çevrilir, postcss.config.mjs) */
 @media screen and (min-width: 1100px) { html { font-size: 85% } :root { --fz: 1.1 } }
+/* Üst menü çubuğu geniş ekranda büyük durur; sitenin kalanı bundan etkilenmez.
+   --nh: çubuğun yüksekliği; altına giren kahraman bölümleri ve yapışan öğeler bunu kullanır */
+@media screen and (min-width: 1100px) { :root { --nz: 1.2; --nh: calc(68px * var(--nz) + 1px) } }
+@media screen and (min-width: 1300px) { :root { --nz: 1.35 } }
+@media screen and (min-width: 1700px) { :root { --nz: 1.5 } }
+@media screen and (min-width: 1100px) { .nav .wrap { zoom: var(--nz); max-width: calc(var(--max) / var(--nz)); padding-inline: calc(var(--gut) / var(--nz)) } }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.65 var(--body); overflow-x: clip; -webkit-font-smoothing: antialiased }
 img, svg, canvas { max-width: 100%; display: block }
 /* Zemin: akışkan ışık lekeleri (teal, pafta mavisi, sıcak turuncu) yavaşça döner, şekil değiştirir ve
@@ -288,7 +294,7 @@ html[data-theme=dark] .nav .theme .t-d { display: inline }
 
 /* ---------- Contact band ---------- */
 .contact { position: relative; overflow: hidden }
-.contact h2 { font-size: clamp(44px, 8vw, 120px); font-stretch: 125%; line-height: .92; letter-spacing: -.02em; max-width: 12ch }
+.contact h2 { font-size: clamp(44px, 8vw, 120px); font-stretch: 125%; line-height: .92; letter-spacing: -.02em }
 .contact .row { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 40px; align-items: end }
 .contact .mail { font: 700 clamp(20px, 2.6vw, 30px)/1.2 var(--display); text-decoration: none; display: inline-block; border-bottom: 2px solid var(--acc); padding-bottom: 6px; word-break: break-all }
 .contact ul { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 0 }
@@ -305,7 +311,7 @@ html[data-theme=dark] .nav .theme .t-d { display: inline }
 
 /* ---------- Page header (inner pages) ---------- */
 .phead { padding-block: clamp(56px, 9vw, 120px) clamp(40px, 5vw, 64px); position: relative; overflow: hidden }
-.phead h1 { font-size: clamp(48px, 8vw, 112px); font-stretch: 125%; line-height: .92; letter-spacing: -.02em; max-width: 14ch }
+.phead h1 { font-size: clamp(48px, 8vw, 112px); font-stretch: 125%; line-height: .92; letter-spacing: -.02em }
 .phead p.lede { font-size: clamp(17px, 1.7vw, 21px); max-width: 56ch; margin-top: 24px; color: var(--ink-2) }
 .phead .dimline { margin-top: 40px }
 .dimline { display: flex; align-items: center; gap: 12px; font: 500 12.5px var(--mono); color: var(--ink-2) }
@@ -314,7 +320,7 @@ html[data-theme=dark] .nav .theme .t-d { display: inline }
 
 /* ---------- About / CV ---------- */
 .cv-grid { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: start }
-.cv-side { position: sticky; top: 96px; display: grid; gap: 28px }
+.cv-side { position: sticky; top: calc(96px + var(--nh, 69px) - 69px); display: grid; gap: 28px }
 .cv-side nav { display: grid; border-top: 1.5px solid var(--ink) }
 .cv-side nav a { padding: 12px 0; border-bottom: 1px solid var(--rule); text-decoration: none; display: flex; justify-content: space-between; font-weight: 500; transition: color .2s, padding .3s var(--ease) }
 .cv-side nav a::after { content: '→'; opacity: 0; transition: opacity .2s; color: var(--acc-ink) }
@@ -695,7 +701,7 @@ main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background
 
 /* Proje vaka sayfaları */
 .cs-head { padding-bottom: clamp(40px, 6vw, 72px) }
-.cs-h1 { font-size: clamp(40px, 6.4vw, 92px) !important; max-width: 18ch !important; overflow-wrap: break-word }
+.cs-h1 { font-size: clamp(40px, 6.4vw, 92px) !important; max-width: none !important; overflow-wrap: break-word }
 @media (max-width: 600px) { :is(html[lang=ru], html[lang=de], html[lang=fr], html[lang=es]) .cs-h1 { font-size: clamp(26px, 8.2vw, 40px) !important } }
 .cs-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 36px; margin-top: 36px }
 .cs-logos { display: flex; flex-wrap: wrap; gap: 14px }
@@ -712,7 +718,7 @@ main :is(p, li, dd, td, blockquote) a:not([class]).tap, .foot a.tap { background
 .kpis.big > div { container-type: inline-size; border-bottom: 1px solid var(--rule); margin-bottom: -1px; min-width: 0 }
 .kpis.big b { font-size: clamp(22px, 14cqi, 38px); color: var(--num); overflow-wrap: break-word }
 .cs-grid { display: grid; grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px) }
-.cs-side { position: sticky; top: 96px; align-self: start }
+.cs-side { position: sticky; top: calc(96px + var(--nh, 69px) - 69px); align-self: start }
 .cs-side .chips { margin-top: 12px }
 .cs-coord { margin-top: 18px; font: 500 13px var(--mono); color: var(--num) }
 .cs-main h2 { font-size: clamp(24px, 2.6vw, 32px); margin: 40px 0 14px }

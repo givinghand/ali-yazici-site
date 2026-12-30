@@ -23,6 +23,7 @@ import { uyku } from './uyku';
 import { imlec } from './imlec';
 import { gecis } from './gecis';
 import { ciz } from './ciz';
+import { basliklar } from './baslik';
 import { araKutu } from './ara-kutu';
 import { bulUygula } from './bul';
 
@@ -410,6 +411,7 @@ async function init() {
     () => cleanups.push(wideTables(), postImages(), buyut(), kontrol(), prose(), sonBolum(), calcFx(), okuma(), listen()),
     () => cleanups.push(uyku(), ciz()),
     () => cleanups.push(bulUygula()),
+    () => cleanups.push(basliklar()),
   ];
   // İlk açılışta önce içerik ekrana gelir, etkileşim ve çizimler ardından kurulur
   if (my === 1) { await boyandi(); if (my !== gen) return; }

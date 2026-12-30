@@ -48,7 +48,7 @@ body.oku :is(.prose, .dt-m) > .not { max-width: none }
 .dt-ay li { display: grid; grid-template-columns: minmax(96px, 128px) minmax(0, 1fr) auto; gap: 12px; align-items: center }
 .dt-ay i { height: 14px; border-radius: 0 4px 4px 0; background: var(--acc); width: calc(var(--w) * 1%) }
 .dt-ay b { font: 600 14px var(--mono); font-variant-numeric: tabular-nums }
-.dt-s { position: sticky; top: 92px; display: grid; gap: 14px }
+.dt-s { position: sticky; top: calc(92px + var(--nh, 69px) - 69px); display: grid; gap: 14px }
 .dt-s > * { border: 1px solid var(--glass-line); background: var(--glass); border-radius: 18px; padding: 16px 18px }
 .dt-s h2 { font: 700 13px var(--mono); color: var(--ink-2); margin: 0 0 10px }
 .dt-s ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px }

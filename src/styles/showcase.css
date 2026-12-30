@@ -183,7 +183,7 @@
 .js .stage { --p: 0 }
 .stage-in { position: sticky; top: 0; height: 100vh; height: 100svh; display: grid; place-content: center; justify-items: center; text-align: center; padding: 0 20px; overflow: hidden; isolation: isolate }
 .stage .kicker { margin-bottom: 26px; opacity: calc(.35 + var(--p)) }
-.stage h2 { display: grid; gap: .1em; font-family: var(--display); font-weight: 800; font-size: clamp(38px, 8vw, 124px); line-height: 1; letter-spacing: -.03em; font-stretch: 118%; text-wrap: balance; max-width: 15ch }
+.stage h2 { display: grid; gap: .1em; font-family: var(--display); font-weight: 800; font-size: clamp(38px, 8vw, 124px); line-height: 1; letter-spacing: -.03em; font-stretch: 118%; text-wrap: balance; max-width: min(92vw, 30ch) }
 .stage h2 span { --k: clamp(0, calc(var(--p) * 4 - var(--i) - .3), 1); display: block; padding: .16em .1em .24em; margin: -.16em -.1em -.18em; opacity: calc(.1 + var(--k) * .9); transform: translateY(calc((1 - var(--k)) * 30px)) scale(calc(.94 + var(--k) * .06)); filter: blur(calc((1 - var(--k)) * 6px)); color: var(--ink) }
 .stage h2 span:last-child { background: linear-gradient(90deg, var(--acc-ink), var(--num)); -webkit-background-clip: text; background-clip: text; color: transparent }
 .stage-orb { position: absolute; left: 50%; top: 50%; width: min(92vw, 920px); aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 26%, transparent), color-mix(in srgb, var(--num) 8%, transparent) 45%, transparent 66%); transform: scale(calc(.35 + var(--p) * .85)); opacity: calc(.15 + var(--p) * .85); pointer-events: none; z-index: -1 }

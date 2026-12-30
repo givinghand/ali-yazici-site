@@ -1,0 +1,858 @@
+@hava-surukleyici-katki
+tr
+U Bu katkı betonun içinde milyonlarca küçük kabarcık oluşturur. Donan su bu boşluklara genleşebilir ve beton parçalanmaz. Açıkta kalan yollar, rampalar ve soğuk bölgelerdeki elemanlarda kullanılır. Hava miktarı hedef aralıkta tutulmalıdır.
+N Projede donma etki sınıfını ve istenen hava miktarını okuyun.
+N Santralde dozu ayarlatın, dökümden önce hava ölçerle sahada ölçtürün.
+N Aşırı vibrasyondan kaçının; kabarcıklar kaybolabilir.
+H Katkıyı gerekli görüp hava miktarını hiç ölçmemek. Fazla hava dayanımı ciddi düşürür.
+O Hava ölçüm sonuçlarını döküm bazında dosyalayın; kabulde sorulur.
+T Açık alanda bu katkı yüzey dökülmesini önler; bir kez kazınan rampayı yeniden yapmak çok daha pahalıdır.
+Q Her betona katılır mı? | Hayır. Donma-çözülme etkisi olan yerlerde istenir.
+Q Priz hızlandırıcı ile birlikte kullanılır mı? | Uyum üreticiden doğrulanmalıdır.
+S Süngerdeki küçük gözenekler gibi: suyun genişleyeceği yer bırakır.
+en
+U This admixture creates millions of tiny bubbles in concrete. Freezing water expands into them and the concrete does not break up. It is used for exposed roads, ramps and elements in cold regions. Air content must stay within target.
+N Read the freeze thaw exposure class and air target in the design.
+N Set the dose at the plant and measure air on site before pouring.
+N Avoid over vibrating, which removes bubbles.
+H Using it without ever measuring air. Too much air cuts strength badly.
+O File air results pour by pour; they are asked at acceptance.
+T On open surfaces it prevents scaling; rebuilding a damaged ramp costs much more.
+Q Is it added to all concrete? | No, only where freeze thaw acts.
+Q Can it combine with accelerators? | Confirm compatibility with the maker.
+S Like the holes in a sponge: room for water to expand.
+de
+U Luftporenbildner erzeugen unzählige kleine Bläschen. Gefrierendes Wasser dehnt sich hinein, der Beton zerfällt nicht. Verwendet für Straßen, Rampen und freiliegende Bauteile in kalten Regionen. Der Luftgehalt muss im Zielbereich bleiben.
+N Expositionsklasse und Luftgehalt aus der Planung lesen.
+N Dosis im Werk einstellen und vor Ort den Luftgehalt messen.
+N Nicht übermäßig rütteln, sonst gehen Poren verloren.
+H Zugeben und nie messen. Zu viel Luft senkt die Festigkeit stark.
+O Messwerte je Betonage ablegen; sie werden bei der Abnahme verlangt.
+T Auf Freiflächen verhindert er Abwitterung; eine neue Rampe kostet viel mehr.
+Q In jedem Beton? | Nein, nur bei Frost-Tau-Beanspruchung.
+Q Mit Beschleuniger kombinierbar? | Verträglichkeit beim Hersteller klären.
+S Wie die Löcher im Schwamm: Platz für das Wasser.
+fr
+U Cet adjuvant crée d’innombrables microbulles. L’eau qui gèle s’y dilate sans briser le béton. On l’emploie pour voiries, rampes et ouvrages exposés au froid. La teneur en air doit rester dans la cible.
+N Lisez la classe gel-dégel et l’air visé.
+N Faites doser à la centrale et mesurez l’air sur chantier.
+N Évitez de survibrer, les bulles disparaissent.
+H L’ajouter sans jamais mesurer. Trop d’air fait chuter la résistance.
+O Classez les mesures par coulage ; elles sont demandées à la réception.
+T Il évite l’écaillage ; refaire une rampe abîmée coûte bien plus.
+Q Dans tout béton ? | Non, seulement en exposition au gel.
+Q Avec un accélérateur ? | Vérifiez la compatibilité auprès du fabricant.
+S Comme les trous d’une éponge : de la place pour l’eau.
+es
+U El aireante crea muchísimas microburbujas. El agua que hiela se expande en ellas sin romper el hormigón. Se usa en viales, rampas y elementos expuestos al frío. El aire debe quedar en el rango previsto.
+N Lea la clase de exposición y el aire objetivo.
+N Que la planta dosifique y mida el aire en obra.
+N No vibre de más, se pierden las burbujas.
+H Añadirlo sin medir nunca. El exceso de aire baja mucho la resistencia.
+O Archive las mediciones por vertido; se piden en la recepción.
+T Evita desconchados; rehacer una rampa dañada cuesta mucho más.
+Q ¿Va en todo hormigón? | No, solo con hielo-deshielo.
+Q ¿Con acelerante? | Confirme compatibilidad con el fabricante.
+S Como los huecos de una esponja: sitio para el agua.
+ar
+U تُنشئ هذه الإضافة ملايين الفقاعات الدقيقة. يتمدد فيها الماء المتجمد فلا تتفتت الخرسانة. تُستخدم في الطرق والمنحدرات والعناصر المكشوفة في المناطق الباردة. يجب بقاء محتوى الهواء ضمن المطلوب.
+N اقرأ فئة التعرض للتجمد ومحتوى الهواء من المشروع.
+N اضبط الجرعة في المحطة وقِس الهواء في الموقع قبل الصب.
+N تجنب الهز المفرط فتختفي الفقاعات.
+H استعمالها دون قياس الهواء أبدًا. الزيادة تخفض المقاومة بشدة.
+O احفظ نتائج القياس لكل صبة؛ تُطلب عند الاستلام.
+T تمنع تقشر السطح؛ إعادة منحدر متضرر أغلى كثيرًا.
+Q هل تضاف لكل خرسانة؟ | لا، عند التعرض للتجمد والذوبان فقط.
+Q هل تُخلط مع المسرع؟ | تأكد من التوافق مع المصنع.
+S مثل ثقوب الإسفنج: مكان لتمدد الماء.
+ru
+U Добавка создаёт множество мелких пузырьков. Замерзающая вода расширяется в них, и бетон не разрушается. Применяют для дорог, рамп и открытых конструкций в холодных районах. Содержание воздуха держат в заданных пределах.
+N Прочитайте класс воздействия и требуемый воздух.
+N Дозу задайте на заводе и измерьте воздух на объекте.
+N Не перевибрируйте: пузырьки уйдут.
+H Добавлять и ни разу не измерять. Избыток воздуха сильно снижает прочность.
+O Сохраняйте замеры по каждой заливке: их спросят при приёмке.
+T Защищает от шелушения; переделывать разрушенную рампу намного дороже.
+Q Нужна ли в любом бетоне? | Нет, только при замораживании и оттаивании.
+Q Совместима ли с ускорителем? | Уточните у производителя.
+S Как поры губки: место для расширения воды.
+@priz
+tr
+U Priz, çimento ve suyun tepkimeye girmesiyle hamurun şekil verilemez hale gelmeye başlamasıdır. Priz başlangıcı ve sonu ayrı ayrı ölçülür. Sıcaklık, çimento tipi ve katkılar süreyi değiştirir. Priz dayanım kazanmak demek değildir; dayanım günlerce artmaya devam eder.
+N Döküm süresini ve mikser aralığını priz süresine göre planlayın.
+N Sıcak havada gölge, soğukta örtü ile süreyi kontrol altında tutun.
+N Priz sonrası küre hemen başlayın.
+H Priz alan betonu su ile yumuşatıp yerleştirmek. Dayanım kaybolur.
+O Santralden sevk saati ile döküm bitiş saatini irsaliyeye yazdırın.
+T Düzenli sevk planı bekleyen mikserin atılmasını ve yıkımı önler.
+Q Priz ne kadar sürer? | Çimento, sıcaklık ve katkıya göre değişir; santral bilgisine bakılır.
+Q Priz aldı mı hemen yürünür mü? | Hayır. Yük için dayanım beklenir.
+S Jelin donması gibi: önce tutunur, sertleşmesi sonra gelir.
+en
+U Setting is when cement and water react and the paste starts to lose plasticity. Initial and final set are measured separately. Temperature, cement type and admixtures change the time. Setting is not strength; strength keeps growing for days.
+N Plan pour duration and truck intervals around setting time.
+N Control it with shade in heat and covers in cold.
+N Start curing right after set.
+H Softening setting concrete with water and placing it. Strength is lost.
+O Have dispatch time and end of pour written on the delivery ticket.
+T A regular delivery plan avoids rejected trucks and demolition.
+Q How long does it take? | It varies with cement, temperature and admixtures; ask the plant.
+Q Can you walk on it right after? | No, wait for strength before loading.
+S Like jelly setting: it holds first and hardens later.
+de
+U Beim Erstarren reagieren Zement und Wasser und der Leim verliert seine Verformbarkeit. Beginn und Ende werden getrennt gemessen. Temperatur, Zement und Zusätze ändern die Zeit. Erstarren ist noch keine Festigkeit; sie wächst tagelang weiter.
+N Betonierdauer und Fahrzeugtakt darauf abstimmen.
+N Bei Hitze beschatten, bei Kälte abdecken.
+N Unmittelbar danach nachbehandeln.
+H Erstarrenden Beton mit Wasser weich machen. Die Festigkeit geht verloren.
+O Abfahrtszeit und Einbauende auf dem Lieferschein vermerken.
+T Ein gleichmäßiger Lieferplan vermeidet abgewiesene Fahrzeuge und Abbruch.
+Q Wie lange dauert es? | Je nach Zement, Temperatur und Zusatz; das Werk fragen.
+Q Danach gleich begehen? | Nein, erst Festigkeit abwarten.
+S Wie Gelee: erst hält es, dann wird es fest.
+fr
+U La prise est le moment où ciment et eau réagissent et la pâte perd sa plasticité. On mesure début et fin séparément. Température, ciment et adjuvants changent le délai. La prise n’est pas la résistance, qui croît encore des jours.
+N Calez durée de coulage et rotations sur le temps de prise.
+N Ombre par chaleur, couverture par froid.
+N Commencez la cure juste après.
+H Ramollir à l’eau un béton qui prend. La résistance est perdue.
+O Faites inscrire heure de départ et fin de coulage sur le bon.
+T Un rythme de livraison régulier évite toupies refusées et démolitions.
+Q Combien de temps ? | Selon ciment, température et adjuvants ; demandez à la centrale.
+Q Peut-on marcher aussitôt ? | Non, attendez la résistance.
+S Comme une gelée : elle tient d’abord, durcit ensuite.
+es
+U El fraguado es cuando cemento y agua reaccionan y la pasta pierde plasticidad. Inicio y final se miden aparte. Temperatura, cemento y aditivos cambian el tiempo. Fraguar no es tener resistencia; esta sigue creciendo días.
+N Planifique el vertido y las cubas según el fraguado.
+N Sombra con calor, abrigo con frío.
+N Empiece el curado justo después.
+H Ablandar con agua un hormigón que fragua. Pierde resistencia.
+O Anote en el albarán hora de salida y fin de vertido.
+T Un plan de suministro regular evita cubas rechazadas y demoliciones.
+Q ¿Cuánto tarda? | Según cemento, temperatura y aditivos; pregunte a planta.
+Q ¿Se puede pisar enseguida? | No, espere resistencia.
+S Como la gelatina: primero aguanta, luego endurece.
+ar
+U الشك هو تفاعل الإسمنت مع الماء وبدء فقدان العجينة لمرونتها. يُقاس بدؤه ونهايته كل على حدة. الحرارة ونوع الإسمنت والإضافات تغير المدة. الشك ليس مقاومة؛ المقاومة تستمر في الزيادة أيامًا.
+N خطط مدة الصب وفترات الخلاطات حسب زمن الشك.
+N ظلل في الحر وغطِّ في البرد.
+N ابدأ المعالجة بعده مباشرة.
+H تليين خرسانة بدأت بالشك بالماء وصبها. تضيع المقاومة.
+O اكتب على الإيصال وقت خروج الشحنة وانتهاء الصب.
+T خطة توريد منتظمة تمنع رفض الشحنات والهدم.
+Q كم يستغرق؟ | حسب الإسمنت والحرارة والإضافات؛ اسأل المحطة.
+Q هل يُمشى عليه فورًا؟ | لا، انتظر اكتساب المقاومة.
+S مثل الهلام: يتماسك أولًا ثم يتصلب.
+ru
+U Схватывание — это реакция цемента с водой, при которой тесто теряет пластичность. Начало и конец измеряют отдельно. Температура, цемент и добавки меняют сроки. Схватывание ещё не прочность: она растёт днями.
+N Планируйте заливку и интервалы миксеров по срокам схватывания.
+N В жару затеняйте, в холод укрывайте.
+N Уход начинайте сразу после.
+H Размягчать схватывающийся бетон водой и укладывать. Прочность теряется.
+O Указывайте в накладной время отправки и конца заливки.
+T Ровный график поставки исключает отказ от машин и демонтаж.
+Q Сколько длится? | Зависит от цемента, температуры и добавок; спросите завод.
+Q Можно ли сразу ходить? | Нет, нужна прочность.
+S Как желе: сначала держит форму, потом твердеет.
+@beton-numunesi
+tr
+U Beton numunesi, sahaya gelen betonun istenen dayanım sınıfını sağlayıp sağlamadığını gösterir. Küp ya da silindir kalıplara alınır ve laboratuvarda çoğunlukla 7 ve 28 günde kırılır. Alma, sıkıştırma ve saklama kurala uygun olmazsa sonuç yanıltır.
+N Transmikserden döküm sırasında temsil edici numune alın.
+N Kalıbı yağlayıp numuneyi tabakalar hâlinde sıkıştırın, üstünü düzeltin.
+N Etiketleyin, ilk saatlerde sarsmadan saklayıp laboratuvara götürün.
+H Numuneyi güneşte bırakmak ya da taşırken sarsmak. Sonuç dayanımı düşük gösterir.
+O Numune numarasını döküm yeri ve irsaliyeyle eşleyen listeyi tutun.
+T Düzgün numune almak, sağlam betonu yanlış yüzünden karot alıp beklemeyi önler.
+Q Kaç numune alınır? | Döküm miktarı ve yapı denetimi kurallarına göre belirlenir.
+Q 7 günlük sonuç yeterli mi? | Erken fikir verir; sınıf 28 günde değerlendirilir.
+S Kanın örnek olması gibi: kütlenin tamamı değil, ona dair küçük bir tanık.
+en
+U A concrete sample shows whether delivered concrete meets its class. It is cast in cube or cylinder moulds and usually crushed at 7 and 28 days in the lab. Poor sampling, compaction or storage gives misleading results.
+N Take a representative sample from the truck during the pour.
+N Oil the mould, compact in layers and finish the top.
+N Label, keep undisturbed in the first hours and take to the lab.
+H Leaving samples in the sun or shaking them in transport. Strength reads low.
+O Keep a list matching sample numbers to pour location and ticket.
+T Good sampling avoids coring and waiting on sound concrete because of bad samples.
+Q How many samples? | Set by pour volume and inspection rules.
+Q Is 7 days enough? | It gives an early idea; the class is judged at 28 days.
+S Like a blood sample: a small witness of the whole.
+de
+U Die Probe zeigt, ob der gelieferte Beton seine Klasse erreicht. Sie wird in Würfel- oder Zylinderformen hergestellt und meist nach 7 und 28 Tagen geprüft. Fehler bei Entnahme, Verdichtung oder Lagerung verfälschen.
+N Beim Einbau eine repräsentative Probe aus dem Fahrmischer nehmen.
+N Form ölen, lagenweise verdichten, oben abziehen.
+N Beschriften, anfangs erschütterungsfrei lagern und ins Labor bringen.
+H Proben in der Sonne lassen oder beim Transport rütteln. Die Werte sinken.
+O Liste mit Probennummer, Einbauort und Lieferschein führen.
+T Saubere Probenahme erspart Kernbohrungen wegen falscher Werte.
+Q Wie viele Proben? | Nach Menge und Überwachungsregeln.
+Q Reichen 7 Tage? | Nur als Hinweis; beurteilt wird nach 28 Tagen.
+S Wie eine Blutprobe: ein kleiner Zeuge des Ganzen.
+fr
+U L’éprouvette montre si le béton livré atteint sa classe. Moulée en cube ou cylindre, elle est écrasée en général à 7 et 28 jours. Un prélèvement, un serrage ou un stockage mal faits trompent.
+N Prélevez un échantillon représentatif à la toupie.
+N Huilez le moule, serrez par couches, lissez.
+N Étiquetez, gardez sans chocs puis portez au labo.
+H Laisser au soleil ou secouer au transport. La résistance paraît faible.
+O Tenez une liste numéro, lieu de coulage, bon de livraison.
+T Un bon prélèvement évite carottages et attentes injustifiés.
+Q Combien d’éprouvettes ? | Selon le volume et les règles de contrôle.
+Q Le 7 jours suffit-il ? | Indicatif ; la classe se juge à 28 jours.
+S Comme une prise de sang : un petit témoin de l’ensemble.
+es
+U La probeta muestra si el hormigón entregado alcanza su clase. Se moldea en cubo o cilindro y suele romperse a 7 y 28 días. Una toma, compactación o conservación mal hechas engañan.
+N Tome una muestra representativa de la cuba durante el vertido.
+N Aceite el molde, compacte por capas y enrase.
+N Etiquete, conserve sin golpes y lleve al laboratorio.
+H Dejarlas al sol o sacudirlas al transportar. La resistencia sale baja.
+O Lleve lista de número, lugar de vertido y albarán.
+T Una buena toma evita testigos y esperas innecesarias.
+Q ¿Cuántas probetas? | Según volumen y reglas de control.
+Q ¿Basta 7 días? | Orienta; la clase se juzga a 28 días.
+S Como un análisis de sangre: un pequeño testigo del conjunto.
+ar
+U تُظهر العينة هل تحقق الخرسانة الموردة رتبتها. تُصب في قوالب مكعبة أو أسطوانية وتُكسر غالبًا في 7 و28 يومًا. سوء أخذها أو دمكها أو حفظها يضلل النتيجة.
+N خذ عينة ممثلة من الخلاطة أثناء الصب.
+N ادهن القالب وادمك على طبقات وسوِّ السطح.
+N ضع بطاقة واحفظها دون اهتزاز ثم انقلها للمختبر.
+H تركها في الشمس أو هزها أثناء النقل. تظهر المقاومة منخفضة.
+O احتفظ بقائمة تربط رقم العينة بموقع الصب والإيصال.
+T الأخذ الصحيح يغني عن استخراج اللب والانتظار بسبب عينة سيئة.
+Q كم عينة؟ | حسب كمية الصب وقواعد الإشراف.
+Q هل تكفي 7 أيام؟ | تعطي مؤشرًا؛ الرتبة تُقيَّم في 28 يومًا.
+S مثل تحليل الدم: شاهد صغير على الكل.
+ru
+U Проба показывает, соответствует ли поставленный бетон классу. Отливают кубы или цилиндры и обычно испытывают на 7-е и 28-е сутки. Неправильный отбор, уплотнение или хранение искажают результат.
+N Отберите представительную пробу из миксера во время заливки.
+N Смажьте форму, уплотняйте слоями, разровняйте.
+N Подпишите, не трясите первые часы и отвезите в лабораторию.
+H Оставить на солнце или растрясти при перевозке. Прочность выйдет низкой.
+O Ведите список: номер, место заливки, накладная.
+T Правильный отбор избавляет от кернов и ожидания из-за плохих образцов.
+Q Сколько образцов? | По объёму и правилам надзора.
+Q Хватит 7 суток? | Даёт ориентир; класс оценивают на 28-е.
+S Как анализ крови: маленький свидетель всего объёма.
+@taze-beton
+tr
+U Taze beton, santralden çıktıktan sonra priz almaya başlayana kadar olan beton hâlidir. İşlenebilirliği, sıcaklığı ve hava miktarı bu dönemde kontrol edilir. Kalıba yerleştirme, sıkıştırma ve yüzey düzeltme bu sürede tamamlanır. Gecikme kaliteyi düşürür.
+N İrsaliyedeki sınıf ve saatleri kontrol edin.
+N Çökme ve sıcaklığı ölçün.
+N Dökümü kesintisiz yapıp her tabakayı vibratörle sıkıştırın.
+H Mikseri sırada bekletip kıvam bozulunca su eklemek.
+O Gelen her mikser için saat, sınıf, çökme ve döküm yerini kaydedin.
+T Ekip, pompa ve kalıp hazır olmadan sipariş vermeyin; bekleyen beton kayıp ve ret demektir.
+Q Ne kadar sürede dökülmeli? | Şartname ve santral süresine uyulur; sıcakta süre kısalır.
+Q Ayrışma nedir? | İri agreganın harçtan ayrılmasıdır.
+S Sıcak yemek gibi: sofraya zamanında gelmeli, bekleyince kıvamı kaybolur.
+en
+U Fresh concrete is concrete from the plant until it starts to set. Workability, temperature and air are checked in this stage. Placing, compaction and finishing must be done within it. Delay lowers quality.
+N Check class and times on the ticket.
+N Measure slump and temperature.
+N Pour continuously and vibrate each layer.
+H Letting the truck wait and adding water when it stiffens.
+O Log time, class, slump and location for each truck.
+T Order only when crew, pump and forms are ready; waiting concrete means waste and rejection.
+Q How soon must it be placed? | Follow specification and plant time; shorter in heat.
+Q What is segregation? | Coarse aggregate separating from the mortar.
+S Like a hot meal: serve on time or it loses its texture.
+de
+U Frischbeton ist Beton vom Werk bis zum Erstarrungsbeginn. In dieser Zeit prüft man Verarbeitbarkeit, Temperatur und Luft. Einbau, Verdichtung und Oberfläche müssen fertig werden. Verzug mindert die Qualität.
+N Klasse und Zeiten auf dem Lieferschein prüfen.
+N Konsistenz und Temperatur messen.
+N Ohne Unterbrechung einbauen und jede Lage rütteln.
+H Fahrmischer warten lassen und bei Ansteifen Wasser zugeben.
+O Je Fahrzeug Zeit, Klasse, Konsistenz und Ort erfassen.
+T Erst bestellen, wenn Kolonne, Pumpe und Schalung bereit sind; Wartebeton wird Verlust.
+Q Wie schnell einbauen? | Nach Vertrag und Werk; bei Hitze kürzer.
+Q Was ist Entmischung? | Grobkorn trennt sich vom Mörtel.
+S Wie warmes Essen: rechtzeitig servieren, sonst verliert es.
+fr
+U Le béton frais est le béton depuis la centrale jusqu’au début de prise. On contrôle ouvrabilité, température et air. Mise en place, vibration et finition se font dans ce délai. Le retard dégrade la qualité.
+N Vérifiez classe et heures sur le bon.
+N Mesurez slump et température.
+N Coulez sans arrêt et vibrez chaque couche.
+H Faire attendre la toupie puis ajouter de l’eau.
+O Notez heure, classe, slump et lieu par toupie.
+T Commandez quand équipe, pompe et coffrage sont prêts ; l’attente coûte et fait refuser.
+Q Délai de mise en place ? | Celui du cahier et de la centrale ; plus court par chaleur.
+Q Qu’est-ce que la ségrégation ? | Les gros granulats se séparent du mortier.
+S Comme un plat chaud : à servir à temps.
+es
+U El hormigón fresco va desde la planta hasta el inicio del fraguado. Se controlan trabajabilidad, temperatura y aire. Colocación, vibrado y acabado deben hacerse en ese plazo. El retraso baja la calidad.
+N Revise clase y horas en el albarán.
+N Mida asiento y temperatura.
+N Vierta sin parar y vibre cada tongada.
+H Dejar la cuba esperando y echar agua al endurecer.
+O Anote hora, clase, asiento y lugar por cuba.
+T Pida cuando cuadrilla, bomba y encofrado estén listos; esperar es pérdida y rechazo.
+Q ¿En cuánto se coloca? | Según pliego y planta; menos con calor.
+Q ¿Qué es la segregación? | El árido grueso se separa del mortero.
+S Como un plato caliente: a tiempo o pierde.
+ar
+U الخرسانة الطازجة هي من خروجها من المحطة حتى بدء الشك. تُفحص خلالها التشغيلية والحرارة والهواء. يجب إتمام الصب والدمك والتشطيب ضمن هذه المدة، والتأخير يخفض الجودة.
+N تحقق من الرتبة والأوقات في الإيصال.
+N قِس الهبوط والحرارة.
+N صب دون توقف وهز كل طبقة.
+H ترك الخلاطة تنتظر ثم إضافة الماء عند تيبسها.
+O سجّل الوقت والرتبة والهبوط والموقع لكل شحنة.
+T اطلب حين يجهز الطاقم والمضخة والقالب؛ الانتظار خسارة ورفض.
+Q متى يجب صبها؟ | حسب المواصفة والمحطة وتقصر المدة في الحر.
+Q ما الانفصال الحبيبي؟ | انفصال الركام الخشن عن المونة.
+S مثل طبق ساخن: يقدم في وقته وإلا فقد قوامه.
+ru
+U Свежий бетон — это бетон от завода до начала схватывания. В это время проверяют подвижность, температуру и воздух. Укладка, вибрирование и отделка должны успеть в этот срок. Задержка снижает качество.
+N Проверьте класс и время в накладной.
+N Измерьте осадку конуса и температуру.
+N Заливайте без перерыва и вибрируйте каждый слой.
+H Держать миксер в очереди и лить воду, когда загустел.
+O Пишите время, класс, осадку и место по каждой машине.
+T Заказывайте, когда бригада, насос и опалубка готовы: ожидающий бетон — это потери.
+Q Как быстро укладывать? | По ТЗ и заводу; в жару быстрее.
+Q Что такое расслоение? | Крупный заполнитель отделяется от раствора.
+S Как горячее блюдо: подать вовремя, иначе теряет вид.
+@slump-konisi
+tr
+U Slump (çökme) deneyi taze betonun kıvamını sahada gösterir. Koni 30 cm yüksekliğindedir; alt çapı 20, üst çapı 10 cm’dir. Koni kaldırılınca betonun ne kadar çöktüğü ölçülür. Sonuç projede istenen kıvam sınıfıyla karşılaştırılır.
+N Koniyi ve tablayı nemlendirip düz zemine koyun.
+N 3 tabaka hâlinde doldurup her tabakayı 25 kez şişleyin.
+N Koniyi dik ve sarsmadan kaldırıp çökmeyi ölçün.
+H Koniyi yana eğerek kaldırmak. Ölçü yanlış çıkar.
+O Deney sonucunu mikser irsaliyesine yazın, sınır dışını kayda alın.
+T 2 dakikalık deney, uygunsuz betonun dökülüp sonradan sökülmesini önler.
+Q Çökme ne demek? | Koni kaldırıldıktan sonra betonun yüksekliğinin azalmasıdır.
+Q Yüksek çökme kötü mü? | Katkıyla istenen akışkanlık normaldir; su eklemekle olan yükselme sorundur.
+S Kumdan kale kalıbını kaldırmak gibi: dağılım kıvamı hemen gösterir.
+en
+U The slump test shows fresh concrete consistency on site. The cone is 30 cm high, 20 cm at the base and 10 cm at the top. When lifted, you measure how far concrete drops and compare with the required class.
+N Damp the cone and plate on level ground.
+N Fill in 3 layers, rodding each 25 times.
+N Lift vertically without jerking and measure slump.
+H Tilting the cone while lifting. The reading is wrong.
+O Write the result on the delivery ticket and record anything outside limits.
+T A 2 minute test prevents placing wrong concrete and tearing it out.
+Q What is slump? | The drop in height after the cone is lifted.
+Q Is high slump bad? | Designed fluidity from admixtures is fine; water added on site is not.
+S Like lifting a sandcastle mould: the spread shows the consistency at once.
+de
+U Der Slump-Versuch zeigt die Konsistenz vor Ort. Der Kegel ist 30 cm hoch, unten 20, oben 10 cm weit. Nach dem Hochziehen misst man das Setzmaß und vergleicht mit der geforderten Klasse.
+N Kegel und Platte anfeuchten, eben aufstellen.
+N In 3 Lagen füllen, jede 25-mal stochern.
+N Senkrecht ruckfrei anheben und messen.
+H Den Kegel schräg ziehen. Das Maß stimmt nicht.
+O Ergebnis auf dem Lieferschein vermerken, Abweichungen protokollieren.
+T 2 Minuten Prüfung verhindern Einbau und Abbruch falschen Betons.
+Q Was ist das Setzmaß? | Die Höhenabnahme nach dem Abheben.
+Q Ist viel Setzmaß schlecht? | Durch Zusatz geplant ist es gut, durch Wasser nicht.
+S Wie eine Sandform abheben: Man sieht sofort die Konsistenz.
+fr
+U L’essai d’affaissement montre la consistance sur site. Le cône mesure 30 cm de haut, 20 cm à la base et 10 cm au sommet. On soulève et mesure l’affaissement, puis on compare à la classe exigée.
+N Humidifiez cône et plaque sur sol plan.
+N Remplissez en 3 couches, piquez 25 fois chacune.
+N Soulevez verticalement sans à-coup et mesurez.
+H Pencher le cône en le levant. La mesure est faussée.
+O Inscrivez le résultat sur le bon et consignez les écarts.
+T 2 minutes d’essai évitent de couler puis démolir un mauvais béton.
+Q Qu’est-ce que l’affaissement ? | La perte de hauteur après retrait du cône.
+Q Un fort affaissement est-il mauvais ? | Prévu par adjuvant, non ; par ajout d’eau, oui.
+S Comme démouler un château de sable : la forme dit la consistance.
+es
+U El ensayo de asentamiento muestra la consistencia en obra. El cono mide 30 cm de alto, 20 cm abajo y 10 cm arriba. Se levanta, se mide el descenso y se compara con la clase exigida.
+N Humedezca cono y placa sobre suelo plano.
+N Llene en 3 capas y pique 25 veces cada una.
+N Levante vertical y sin tirones y mida.
+H Inclinar el cono al levantarlo. La medida sale mal.
+O Anote el resultado en el albarán y registre lo que salga de límites.
+T Un ensayo de 2 minutos evita colocar y demoler hormigón malo.
+Q ¿Qué es el asiento? | La pérdida de altura al quitar el cono.
+Q ¿Mucho asiento es malo? | Si es por aditivo previsto, no; por agua, sí.
+S Como desmoldar un castillo de arena: se ve enseguida.
+ar
+U يوضح اختبار الهبوط قوام الخرسانة في الموقع. ارتفاع المخروط 30 سم وقطره السفلي 20 سم والعلوي 10 سم. يُرفع ويُقاس مقدار الهبوط ويُقارن بالقوام المطلوب.
+N رطّب المخروط واللوح على أرض مستوية.
+N املأ على 3 طبقات واغرز كل طبقة 25 مرة.
+N ارفع رأسيًا دون نترة وقِس الهبوط.
+H إمالة المخروط عند رفعه. تأتي القراءة خاطئة.
+O اكتب النتيجة على الإيصال وسجّل ما خرج عن الحدود.
+T اختبار دقيقتين يمنع صب خرسانة غير مطابقة ثم هدمها.
+Q ما الهبوط؟ | مقدار انخفاض الارتفاع بعد رفع المخروط.
+Q هل الهبوط الكبير سيئ؟ | إن كان بالإضافات المصممة فلا، وإن كان بالماء فنعم.
+S مثل رفع قالب قلعة رمل: يظهر القوام فورًا.
+ru
+U Осадка конуса показывает подвижность на площадке. Конус высотой 30 см, диаметр снизу 20 см, сверху 10 см. Его поднимают, измеряют осадку и сравнивают с требуемым классом.
+N Смочите конус и поддон на ровном месте.
+N Заполняйте в 3 слоя, штыкуя каждый 25 раз.
+N Поднимите строго вертикально и измерьте.
+H Наклонять конус при подъёме. Замер неверен.
+O Пишите результат в накладной, отклонения фиксируйте.
+T 2 минуты испытания спасают от укладки и демонтажа плохого бетона.
+Q Что такое осадка? | Насколько просела смесь после снятия конуса.
+Q Большая осадка — плохо? | Если за счёт добавки по проекту — нет, за счёт воды — да.
+S Как снять форму песочного замка: консистенция видна сразу.
+@karot-makinesi
+tr
+U Karot, yapıdaki betonun gerçek dayanımını ölçmek için kesilen silindir numunedir. Makine su soğutmalı elmas uçla deler. Döküm numunesi yetersizse ya da mevcut yapı inceleniyorsa kullanılır. Alınan yer tasarımcının onayıyla seçilmelidir.
+N Donatıyı tarayıcıyla belirleyin ve alınacak yeri işaretleyin.
+N Makineyi sabitleyip su ile kesin.
+N Numuneyi numaralandırın, deliği uygun harçla doldurun.
+H Donatı taraması yapmadan delmek. Kolonda taşıyıcı demir kesilebilir.
+O Karot yerlerini plan üzerinde işaretleyip laboratuvar raporuyla eşleyin.
+T Karot sayısını ve yerlerini mühendisle planlayın; fazlası hem maliyet hem yapıya zarardır.
+Q Karot ne gösterir? | Yerindeki betonun dayanımı hakkında doğrudan bilgi verir.
+Q Delik tamir edilir mi? | Evet, büzülmeyen onarım harcıyla doldurulur.
+S Ağaçtan alınan küçük çubuk gibi: içerideki durumu gösterir, yerine dolgu yapılır.
+en
+U A core is a cylinder cut from the structure to measure the real strength of the concrete. The machine drills with a water cooled diamond bit. It is used when cast samples are inadequate or an existing building is assessed. Locations need the designer’s approval.
+N Scan for reinforcement and mark the location.
+N Fix the machine and cut with water.
+N Number the core and fill the hole with suitable mortar.
+H Drilling without scanning. A main bar in a column may be cut.
+O Mark core positions on plan and match them to the lab report.
+T Plan number and position with the engineer; too many cores cost money and harm the structure.
+Q What does a core show? | Direct evidence of in place strength.
+Q Is the hole repaired? | Yes, with shrinkage free repair mortar.
+S Like a small plug from a tree: it shows the inside and the hole is filled.
+de
+U Ein Kern wird aus dem Bauwerk gebohrt, um die tatsächliche Festigkeit zu messen. Die Maschine arbeitet mit wassergekühlter Diamantkrone. Genutzt, wenn Proben fehlen oder Bestand geprüft wird. Entnahmestellen stimmt der Planer ab.
+N Bewehrung orten und Stelle markieren.
+N Maschine befestigen und nass bohren.
+N Kern nummerieren, Loch mit geeignetem Mörtel schließen.
+H Ohne Ortung bohren. Ein Tragstab in der Stütze wird durchtrennt.
+O Entnahmestellen im Plan eintragen und dem Laborbericht zuordnen.
+T Anzahl und Lage mit dem Ingenieur planen; zu viele kosten und schädigen.
+Q Was zeigt ein Kern? | Die Festigkeit im Bauwerk.
+Q Wird das Loch geschlossen? | Ja, mit schwindarmem Mörtel.
+S Wie eine kleine Probe aus einem Baum.
+fr
+U La carotte est un cylindre découpé dans l’ouvrage pour mesurer la résistance réelle. La machine fore au diamant sous eau. On l’utilise quand les éprouvettes manquent ou pour diagnostiquer un bâtiment. L’emplacement est validé par le concepteur.
+N Détectez les aciers et marquez le point.
+N Fixez la carotteuse et forez à l’eau.
+N Numérotez et rebouchez avec un mortier adapté.
+H Forer sans détection. On peut couper un acier porteur.
+O Reportez les carottages sur plan avec le rapport de labo.
+T Planifiez le nombre avec l’ingénieur ; trop coûte et affaiblit.
+Q Que montre une carotte ? | La résistance en place.
+Q Le trou se répare-t-il ? | Oui, au mortier sans retrait.
+S Comme un petit prélèvement dans un arbre.
+es
+U El testigo es un cilindro cortado de la estructura para medir la resistencia real. La máquina perfora con corona diamantada refrigerada con agua. Se usa si faltan probetas o para evaluar edificios. El punto lo aprueba el proyectista.
+N Detecte la armadura y marque el punto.
+N Fije la máquina y corte con agua.
+N Numere el testigo y rellene con mortero adecuado.
+H Perforar sin detectar. Se puede cortar una barra principal.
+O Señale en plano los testigos y vincúlelos al informe.
+T Planee número y puntos con el ingeniero; de más cuesta y daña.
+Q ¿Qué muestra? | La resistencia en obra.
+Q ¿Se repara el agujero? | Sí, con mortero sin retracción.
+S Como una pequeña muestra de un árbol.
+ar
+U اللب أسطوانة تُقطع من المنشأ لقياس المقاومة الفعلية. تحفر الآلة برأس ماسي مبرد بالماء. يُستخدم عند عدم كفاية العينات أو لتقييم مبنى قائم. موقع الأخذ يعتمده المصمم.
+N حدد الحديد بالكاشف وعلّم الموقع.
+N ثبّت الآلة واقطع بالماء.
+N رقّم العينة واملأ الثقب بمونة مناسبة.
+H الحفر دون كشف الحديد. قد يُقطع قضيب رئيسي في العمود.
+O علّم مواقع اللب على المخطط واربطها بتقرير المختبر.
+T خطط العدد والمواقع مع المهندس؛ الزيادة تكلفة وضرر.
+Q ماذا يُظهر اللب؟ | مقاومة الخرسانة في موضعها.
+Q هل يُرمم الثقب؟ | نعم بمونة لا تنكمش.
+S مثل عينة صغيرة من شجرة.
+ru
+U Керн — цилиндр, выпиленный из конструкции, чтобы измерить фактическую прочность. Станок бурит алмазной коронкой с водой. Используют, когда не хватает образцов или обследуют здание. Место согласует проектировщик.
+N Найдите арматуру сканером и отметьте точку.
+N Закрепите станок и бурите с водой.
+N Пронумеруйте керн и заделайте отверстие раствором.
+H Бурить без сканирования. Можно перерезать рабочий стержень.
+O Отмечайте точки на плане и связывайте с протоколом.
+T Число и места согласуйте с инженером: лишние керны дорого и вредно.
+Q Что показывает керн? | Прочность бетона в конструкции.
+Q Заделывают ли отверстие? | Да, безусадочным раствором.
+S Как маленький образец из ствола дерева.
+@irsaliye
+tr
+U İrsaliye, malzemenin sahaya sevk edildiğini gösteren belgedir. Üzerinde cins, miktar, araç, saat ve alıcı yazılır. Beton için sınıf, kıvam ve santral çıkış saati de görülür. Teslimde imzalanır ve hakediş ile faturaya dayanak olur.
+N Sipariş ile irsaliyedeki cins ve miktarı karşılaştırın.
+N Malzemeyi gözle kontrol edip eksik ve hasarı irsaliyeye yazın.
+N İmzalı kopyayı dosyalayın ve stok kaydına girin.
+H Malzemeyi görmeden imzalamak. Eksik ya da hasarlı mal sonradan ispat edilemez.
+O Günlük malzeme girişini irsaliye numarasıyla bir tabloda toplayın; fatura kontrolü bununla yapılır.
+T İrsaliye-sipariş-fatura eşlemesi mükerrer ödemeyi önler.
+Q İrsaliye fatura yerine geçer mi? | Hayır. İrsaliye sevki, fatura ödemeyi belgeler.
+Q Beton irsaliyesinde neye bakılır? | Sınıf, miktar ve santralden çıkış saati.
+S Kargo teslim fişi gibi: paketi açmadan imzalarsanız sonradan itiraz zordur.
+en
+U A delivery note shows that material was dispatched to site, listing type, quantity, vehicle, time and recipient. For concrete it also shows class, consistency and plant departure time. It is signed on receipt and supports payment and invoicing.
+N Compare type and quantity with the order.
+N Inspect the goods and note shortages or damage on the note.
+N File the signed copy and enter it into stock records.
+H Signing without seeing the goods. Missing or damaged items cannot be proven later.
+O Collect daily receipts by note number in one table for invoice checking.
+T Matching order, note and invoice prevents paying twice.
+Q Is it an invoice? | No. It records dispatch; the invoice bills it.
+Q What to check on concrete tickets? | Class, volume and departure time.
+S Like a parcel slip: sign without opening and complaining later is hard.
+de
+U Der Lieferschein belegt den Versand auf die Baustelle mit Art, Menge, Fahrzeug, Zeit und Empfänger. Beim Beton auch Klasse, Konsistenz und Abfahrtszeit. Er wird bei Annahme unterschrieben und stützt die Abrechnung.
+N Art und Menge mit der Bestellung vergleichen.
+N Ware prüfen, Fehlmengen und Schäden vermerken.
+N Unterschriebene Kopie ablegen und ins Lager buchen.
+H Unbesehen unterschreiben. Mängel sind später nicht zu beweisen.
+O Tägliche Eingänge nach Nummer tabellieren für die Rechnungsprüfung.
+T Abgleich Bestellung, Lieferschein, Rechnung verhindert Doppelzahlung.
+Q Ist er die Rechnung? | Nein, er belegt die Lieferung.
+Q Was beim Beton prüfen? | Klasse, Menge und Abfahrtszeit.
+S Wie ein Paketschein: Ohne Ansehen unterschrieben ist schwer zu reklamieren.
+fr
+U Le bon de livraison atteste l’envoi au chantier avec nature, quantité, véhicule, heure et destinataire. Pour le béton figurent classe, consistance et départ centrale. Signé à la réception, il appuie paiement et facture.
+N Comparez nature et quantité à la commande.
+N Contrôlez la marchandise et notez manques et dégâts.
+N Classez la copie signée et saisissez en stock.
+H Signer sans voir. Manques et dégâts sont ensuite indémontrables.
+O Tenez un tableau des arrivages par numéro pour contrôler les factures.
+T Rapprocher commande, bon et facture évite de payer deux fois.
+Q Est-ce une facture ? | Non, il atteste la livraison.
+Q Que vérifier sur un bon de béton ? | Classe, volume et heure de départ.
+S Comme un reçu de colis : signer sans ouvrir rend la réclamation difficile.
+es
+U El albarán acredita el envío a obra con tipo, cantidad, vehículo, hora y receptor. En hormigón incluye clase, consistencia y salida de planta. Se firma al recibir y respalda pago y factura.
+N Compare tipo y cantidad con el pedido.
+N Revise el material y anote faltas o daños.
+N Archive la copia firmada y regístrela en almacén.
+H Firmar sin mirar. Luego no se pueden probar faltas ni daños.
+O Tabule las entradas por número para revisar facturas.
+T Cruzar pedido, albarán y factura evita pagos dobles.
+Q ¿Es factura? | No, acredita la entrega.
+Q ¿Qué mirar en el de hormigón? | Clase, volumen y hora de salida.
+S Como el recibo de un paquete: firmar sin abrir dificulta reclamar.
+ar
+U إيصال التوريد يثبت شحن المادة إلى الموقع، وفيه النوع والكمية والمركبة والوقت والمستلم. وللخرسانة الرتبة والقوام ووقت مغادرة المحطة. يوقَّع عند الاستلام ويستند إليه الدفع والفاتورة.
+N قارن النوع والكمية بالطلب.
+N افحص المادة واكتب النقص والتلف على الإيصال.
+N احفظ النسخة الموقعة وسجّلها في المخزن.
+H التوقيع دون معاينة. لا يمكن إثبات النقص أو التلف لاحقًا.
+O اجمع التوريدات اليومية برقم الإيصال في جدول لمراجعة الفواتير.
+T مطابقة الطلب والإيصال والفاتورة تمنع الدفع مرتين.
+Q هل هو فاتورة؟ | لا، يثبت التسليم فقط.
+Q ماذا يُفحص في إيصال الخرسانة؟ | الرتبة والحجم ووقت الخروج.
+S مثل وصل الطرد: التوقيع دون فتح يصعّب الشكوى.
+ru
+U Накладная подтверждает отправку материала на объект: вид, количество, машина, время и получатель. Для бетона — класс, подвижность и время выезда с завода. Подписывается при приёмке и служит основанием для оплаты.
+N Сверьте вид и количество с заказом.
+N Осмотрите товар, недостачу и повреждения впишите в накладную.
+N Сохраните подписанную копию и внесите в учёт склада.
+H Подписывать не глядя. Потом недостачу не доказать.
+O Сводите приход по номерам накладных в таблицу для проверки счетов.
+T Сверка заказа, накладной и счёта не даёт заплатить дважды.
+Q Это счёт? | Нет, она подтверждает доставку.
+Q Что смотреть в накладной на бетон? | Класс, объём и время выезда.
+S Как квитанция на посылку: подписал не открыв — спорить трудно.
+@kirec
+tr
+U Kireç, kireç taşının yaklaşık 900 °C’de pişirilmesiyle elde edilen sönmemiş kirecin suyla söndürülmesinden gelir. Sıva ve harca katıldığında işlenebilirliği artırır, çatlamayı azaltır ve nefes alan bir yüzey verir. Havadaki karbondioksitle yavaşça sertleşir.
+N İşe uygun hazır söndürülmüş kireç ya da torba harç seçin.
+N Karışım oranını reçeteye göre hazırlayın.
+N Uygulamayı ince katlar hâlinde yapıp katlar arasında kurumasını bekleyin.
+H Sönmemiş kireci korunmasız karıştırmak. Sıcaklık yükselir ve yanık yapar.
+O Tarihi ve ahşap yapılarda onarım malzemesi tasarımcının onayıyla seçilsin; çimento ağırlıklı harç zarar verebilir.
+T Hazır kireç harcı, karışım hatası ve döküntüyü azaltır.
+Q Kireç ile alçı farkı nedir? | Kireç havayla yavaş sertleşir, alçı suyla hızla donar.
+Q Kireçli sıva nem çeker mi? | Nefes aldığı için nemin buharlaşmasına izin verir.
+S Ekmek hamuruna azıcık yağ gibi: harcı yumuşak ve sürülür yapar.
+en
+U Lime comes from limestone fired at about 900 °C and then slaked with water. In mortar and plaster it improves workability, reduces cracking and gives a breathable surface. It hardens slowly with carbon dioxide from air.
+N Choose ready slaked lime or bagged mortar for the job.
+N Prepare the mix by the recipe.
+N Apply thin coats and let each dry.
+H Mixing quicklime without protection. It heats up and burns.
+O On historic and timber buildings let the designer approve the repair material; cement-rich mortar can harm.
+T Ready mixed lime mortar reduces mixing errors and spillage.
+Q Lime versus gypsum? | Lime hardens slowly in air; gypsum sets quickly with water.
+Q Does lime plaster hold moisture? | It breathes and lets moisture evaporate.
+S Like a little oil in dough: it makes the mortar soft and spreadable.
+de
+U Kalk entsteht aus bei etwa 900 °C gebranntem Kalkstein, der mit Wasser gelöscht wird. Im Mörtel und Putz verbessert er die Verarbeitung, mindert Risse und bleibt diffusionsoffen. Er erhärtet langsam mit Kohlendioxid aus der Luft.
+N Passenden Löschkalk oder Sackmörtel wählen.
+N Nach Rezept mischen.
+N In dünnen Lagen auftragen und trocknen lassen.
+H Branntkalk ungeschützt mischen. Er erhitzt und verätzt.
+O Bei Denkmälern und Holzbauten Material vom Planer freigeben lassen; zementreicher Mörtel schadet.
+T Werkmörtel senkt Mischfehler und Verlust.
+Q Kalk oder Gips? | Kalk erhärtet langsam an der Luft, Gips schnell mit Wasser.
+Q Hält Kalkputz Feuchte? | Er ist offen und lässt trocknen.
+S Wie ein wenig Öl im Teig: geschmeidig und streichfähig.
+fr
+U La chaux vient du calcaire cuit vers 900 °C puis éteint à l’eau. Dans mortiers et enduits elle améliore l’ouvrabilité, réduit les fissures et laisse respirer. Elle durcit lentement avec le gaz carbonique de l’air.
+N Choisissez chaux éteinte ou mortier en sac adapté.
+N Dosez selon la recette.
+N Appliquez en couches minces en laissant sécher.
+H Gâcher de la chaux vive sans protection. Elle chauffe et brûle.
+O Sur bâti ancien ou bois, faites valider le matériau ; un mortier riche en ciment abîme.
+T Le mortier prêt réduit erreurs et pertes.
+Q Chaux ou plâtre ? | La chaux durcit lentement à l’air, le plâtre vite à l’eau.
+Q L’enduit à la chaux garde-t-il l’humidité ? | Il respire et la laisse sortir.
+S Comme un peu d’huile dans la pâte : plus souple.
+es
+U La cal sale de la caliza cocida a unos 900 °C y apagada con agua. En mortero y revoco mejora la trabajabilidad, reduce fisuras y deja transpirar. Endurece despacio con el CO₂ del aire.
+N Elija cal apagada o mortero en saco adecuado.
+N Dosifique según receta.
+N Aplique en capas finas y deje secar.
+H Mezclar cal viva sin protección. Se calienta y quema.
+O En patrimonio y madera, que el proyectista apruebe el material; mucho cemento daña.
+T El mortero preparado reduce errores y desperdicio.
+Q ¿Cal o yeso? | La cal endurece lenta al aire; el yeso rápido con agua.
+Q ¿La cal retiene humedad? | Transpira y la deja salir.
+S Como un poco de aceite en la masa: la hace suave.
+ar
+U الجير يُستخرج من حجر الكلس المحروق عند نحو 900 °C ثم يُطفأ بالماء. في المونة واللياسة يحسن التشغيلية ويقلل التشقق ويعطي سطحًا يتنفس. يتصلب ببطء بثاني أكسيد الكربون من الهواء.
+N اختر جيرًا مطفأ أو مونة جاهزة مناسبة.
+N حضّر الخلطة حسب الوصفة.
+N طبّق طبقات رقيقة وانتظر جفافها.
+H خلط الجير الحي دون حماية. يسخن ويسبب حروقًا.
+O في المباني التراثية والخشبية يعتمد المصمم المادة؛ المونة الإسمنتية قد تضرها.
+T المونة الجاهزة تقلل أخطاء الخلط والهدر.
+Q الجير أم الجص؟ | الجير يتصلب ببطء بالهواء والجص سريعًا بالماء.
+Q هل تحبس لياسة الجير الرطوبة؟ | تتنفس وتسمح بتبخرها.
+S مثل قليل من الزيت في العجين: يطري المونة.
+ru
+U Известь получают обжигом известняка примерно при 900 °C и гашением водой. В растворе и штукатурке повышает пластичность, уменьшает трещины и даёт «дышащую» поверхность. Медленно твердеет на воздухе от углекислого газа.
+N Возьмите подходящую гашёную известь или сухую смесь.
+N Замешивайте по рецепту.
+N Наносите тонкими слоями с просушкой.
+H Мешать негашёную известь без защиты. Она греется и обжигает.
+O На памятниках и деревянных зданиях согласуйте материал: цементный раствор вредит.
+T Готовая смесь снижает ошибки и потери.
+Q Известь или гипс? | Известь твердеет медленно на воздухе, гипс быстро с водой.
+Q Держит ли влагу? | Дышит и отдаёт влагу.
+S Как немного масла в тесте: мягче и лучше мажется.
+@ucucu-kul
+tr
+U Uçucu kül, termik santral bacalarında tutulan cam gibi ince tanelerdir. Betonda çimentonun bir kısmının yerine kullanılır. Erken dayanımı yavaşlatır ama ileri yaşta dayanım ve dayanıklılığı artırır; döküm ısısını da düşürür.
+N Katkının standart belgesini ve kaynağını isteyin.
+N Kullanım oranını beton reçetesinde onaylatın.
+N Kür süresini uzatıp erken kalıp sökümünü dayanım sonucuna göre yapın.
+H Kalıp sökümünü normal beton süresine göre yapmak. Dayanım daha yavaş gelir.
+O Uçucu küllü karışımda 28 günün yanında 56 ya da 90 günlük sonucun da değerlendirilmesini şartnameye yazın.
+T Büyük kütle betonunda çimento azaltıp ısı çatlağını ve maliyeti düşürür.
+Q Çevreye faydası var mı? | Atık malzeme değerlendirilir ve çimento kullanımı azalır.
+Q Her çimentoyla olur mu? | Hazır katkılı çimento tipleri de vardır; reçete belirler.
+S Köfteye katılan ekmek içi gibi: bir kısmı yerine geçer, ama oran kaçarsa tadı bozulur.
+en
+U Fly ash is fine glassy powder captured in power plant flues. It replaces part of the cement. Early strength is slower, but later strength and durability improve and heat of hydration falls.
+N Request the standard certificate and source.
+N Approve the replacement ratio in the mix design.
+N Extend curing and strike formwork on strength evidence.
+H Striking on normal concrete times. Strength arrives later.
+O Specify that 56 or 90 day results are assessed besides 28 days.
+T In mass concrete it cuts cement, thermal cracking and cost.
+Q Environmental benefit? | It reuses waste and lowers cement use.
+Q With any cement? | Blended cements also exist; the mix design decides.
+S Like breadcrumbs in meatballs: part replaces meat, too much spoils it.
+de
+U Flugasche ist feines glasiges Pulver aus Kraftwerksfiltern und ersetzt einen Teil des Zements. Die Frühfestigkeit kommt langsamer, Endfestigkeit und Dauerhaftigkeit steigen, die Hydratationswärme sinkt.
+N Zertifikat und Herkunft verlangen.
+N Anteil in der Rezeptur freigeben.
+N Länger nachbehandeln und erst nach Nachweis ausschalen.
+H Nach üblichen Zeiten ausschalen. Die Festigkeit kommt später.
+O Ausschreiben, dass neben 28 Tagen auch 56 oder 90 Tage bewertet werden.
+T Im Massenbeton spart sie Zement, Temperaturrisse und Kosten.
+Q Nutzen für die Umwelt? | Reststoff wird verwertet, weniger Zement.
+Q Mit jedem Zement? | Es gibt auch Kompositzemente; die Rezeptur entscheidet.
+S Wie Semmelbrösel im Hackfleisch: ein Teil ersetzt, zu viel verdirbt.
+fr
+U La cendre volante est une poudre fine captée dans les cheminées de centrales, substituée à une partie du ciment. La résistance initiale est plus lente, la résistance finale et la durabilité montent, la chaleur baisse.
+N Exigez certificat et provenance.
+N Validez le taux dans la formule.
+N Prolongez la cure et décoffrez sur résultats.
+H Décoffrer aux délais habituels. La résistance vient plus tard.
+O Prescrivez l’évaluation à 56 ou 90 jours en plus de 28.
+T En béton de masse, moins de ciment, de fissures thermiques et de coût.
+Q Intérêt environnemental ? | Un déchet valorisé et moins de ciment.
+Q Avec tout ciment ? | Des ciments composés existent ; la formule décide.
+S Comme la mie dans des boulettes : elle remplace une part, trop gâche.
+es
+U La ceniza volante es un polvo fino recogido en chimeneas de centrales que sustituye parte del cemento. La resistencia inicial es más lenta; la final y la durabilidad mejoran y baja el calor.
+N Pida certificado y origen.
+N Apruebe el porcentaje en la dosificación.
+N Alargue el curado y desencofre según resultados.
+H Desencofrar en los plazos habituales. La resistencia llega más tarde.
+O Prescriba valorar 56 o 90 días además de 28.
+T En hormigón masivo reduce cemento, fisuras térmicas y coste.
+Q ¿Ventaja ambiental? | Aprovecha un residuo y usa menos cemento.
+Q ¿Con cualquier cemento? | También hay cementos compuestos; lo dicta la dosificación.
+S Como el pan rallado en albóndigas: sustituye parte, en exceso estropea.
+ar
+U الرماد المتطاير مسحوق ناعم يُجمع من مداخن محطات الكهرباء ويحل محل جزء من الإسمنت. المقاومة المبكرة أبطأ، لكن المقاومة اللاحقة والمتانة تتحسنان وتقل حرارة التفاعل.
+N اطلب شهادة المطابقة والمصدر.
+N اعتمد نسبة الإحلال في تصميم الخلطة.
+N أطل المعالجة وفك القالب حسب نتائج المقاومة.
+H فك القالب بمواعيد الخرسانة العادية. تأتي المقاومة أبطأ.
+O اذكر في المواصفات تقييم نتائج 56 أو 90 يومًا إضافة إلى 28.
+T في الخرسانة الكتلية يقلل الإسمنت والتشقق الحراري والتكلفة.
+Q ما فائدته البيئية؟ | يستثمر نفاية ويقلل استهلاك الإسمنت.
+Q هل يصلح مع كل إسمنت؟ | هناك إسمنت مخلوط جاهز؛ القرار لتصميم الخلطة.
+S مثل الخبز في الكفتة: يحل محل جزء وزيادته تفسدها.
+ru
+U Зола-унос — тонкий порошок из фильтров электростанций, заменяющий часть цемента. Ранняя прочность растёт медленнее, поздняя прочность и долговечность выше, тепловыделение меньше.
+N Запросите сертификат и происхождение.
+N Согласуйте долю в рецептуре.
+N Продлите уход и распалубливайте по результатам испытаний.
+H Распалубливать по обычным срокам. Прочность придёт позже.
+O Пропишите оценку на 56 или 90 суток кроме 28.
+T В массивном бетоне снижает расход цемента, термотрещины и стоимость.
+Q Польза для экологии? | Утилизируется отход, меньше цемента.
+Q С любым цементом? | Есть и смешанные цементы; решает рецептура.
+S Как сухари в котлетах: заменяют часть, но перебор портит.
+@curuf
+tr
+U Cüruf, demir üretiminde yüksek fırından çıkan ve hızla soğutulup öğütülen camsı malzemedir. Betonda ve çimentoda klinkerin bir kısmının yerine geçer. Sülfata ve deniz suyuna dayanımı artırır, ısıyı düşürür, erken dayanımı yavaşlatır.
+N Çimento tipinde ya da katkıda cüruf oranını belgeden kontrol edin.
+N Kür süresini uzun tutun.
+N Soğukta betonun ısısını koruyun.
+H Cüruflu çimentoyu normal Portland gibi kullanmak ve erken kalıp sökmek.
+O Deniz yapısı ya da sülfatlı zeminde çimento tipini projede açıkça yazdırın.
+T Agresif ortamda cüruflu çimento ömrü uzatır ve onarım giderini azaltır.
+Q Cüruf atık mı? | Yan üründür; işlenince değerli bağlayıcı olur.
+Q Rengi farklı mı? | Beton daha açık renkli görünebilir.
+S Sirke ile marine gibi: ilk anda belli olmaz, zamanla dayanıklılık kazandırır.
+en
+U Slag is a glassy by-product from the blast furnace, quenched and ground. It replaces part of the clinker in cement and concrete. It improves sulphate and sea water resistance, lowers heat and slows early strength.
+N Check the slag content in the cement or addition certificate.
+N Keep curing long.
+N Keep concrete warm in cold weather.
+H Treating slag cement like plain Portland and striking early.
+O For marine or sulphate ground, state the cement type clearly in the design.
+T In aggressive environments it extends life and cuts repair cost.
+Q Is slag waste? | It is a by-product that becomes a useful binder.
+Q Different colour? | Concrete may look lighter.
+S Like marinating: not visible at first, but it builds resistance over time.
+de
+U Hüttensand ist ein glasiges Nebenprodukt des Hochofens, abgeschreckt und gemahlen. Er ersetzt Teile des Klinkers, erhöht Sulfat- und Meerwasserbeständigkeit, senkt Wärme und verzögert die Frühfestigkeit.
+N Hüttensandgehalt im Zement- oder Zusatzstoffnachweis prüfen.
+N Lange nachbehandeln.
+N Bei Kälte warm halten.
+H Hochofenzement wie reinen Portland behandeln und früh ausschalen.
+O Bei Meerwasser oder sulfathaltigem Boden die Zementart in der Planung festlegen.
+T In aggressiver Umgebung verlängert er die Lebensdauer und senkt Sanierungskosten.
+Q Ist Schlacke Abfall? | Ein Nebenprodukt, das zum Bindemittel wird.
+Q Andere Farbe? | Der Beton kann heller wirken.
+S Wie Marinieren: Wirkung zeigt sich mit der Zeit.
+fr
+U Le laitier est un sous-produit vitreux du haut fourneau, trempé et broyé. Il remplace une part de clinker, améliore la résistance aux sulfates et à la mer, réduit la chaleur et ralentit le jeune âge.
+N Vérifiez la teneur en laitier sur la fiche.
+N Curez longtemps.
+N Gardez le béton chaud par froid.
+H Traiter ce ciment comme un Portland et décoffrer tôt.
+O En milieu marin ou sulfaté, précisez le ciment au projet.
+T En milieu agressif, plus de durée de vie et moins de réparations.
+Q Est-ce un déchet ? | Un sous-produit devenu liant utile.
+Q Couleur différente ? | Le béton peut paraître plus clair.
+S Comme une marinade : l’effet vient avec le temps.
+es
+U La escoria es un subproducto vítreo del alto horno, enfriado y molido. Sustituye parte del clínker, mejora la resistencia a sulfatos y mar, baja el calor y ralentiza la resistencia inicial.
+N Revise el contenido en el certificado.
+N Cure durante más tiempo.
+N Abrigue en frío.
+H Tratar este cemento como Portland y desencofrar pronto.
+O En ambiente marino o con sulfatos, fije el cemento en el proyecto.
+T En ambientes agresivos alarga la vida y reduce reparaciones.
+Q ¿Es residuo? | Subproducto que se vuelve conglomerante.
+Q ¿Cambia el color? | El hormigón puede verse más claro.
+S Como un adobo: el efecto llega con el tiempo.
+ar
+U الخبث منتج ثانوي زجاجي من الفرن العالي يُبرد بسرعة ويُطحن. يحل محل جزء من الكلنكر ويحسن مقاومة الكبريتات وماء البحر ويقلل الحرارة ويبطئ المقاومة المبكرة.
+N تحقق من نسبة الخبث في شهادة الإسمنت أو الإضافة.
+N أطل المعالجة.
+N حافظ على دفء الخرسانة في البرد.
+H معاملة إسمنت الخبث كالبورتلاندي العادي وفك القالب مبكرًا.
+O في المنشآت البحرية أو التربة الكبريتية حدد نوع الإسمنت في المشروع.
+T في البيئات العدوانية يطيل العمر ويقلل الترميم.
+Q هل الخبث نفاية؟ | منتج ثانوي يصبح مادة رابطة مفيدة.
+Q هل يختلف اللون؟ | قد تبدو الخرسانة أفتح.
+S مثل التتبيل: أثره يظهر مع الوقت.
+ru
+U Доменный шлак — стекловидный побочный продукт, гранулированный и молотый. Заменяет часть клинкера, повышает стойкость к сульфатам и морской воде, снижает тепловыделение и замедляет раннюю прочность.
+N Проверьте долю шлака по паспорту.
+N Дольше ухаживайте.
+N В холод держите тепло.
+H Обращаться как с чистым портландом и рано снимать опалубку.
+O Для морских и сульфатных условий укажите цемент в проекте.
+T В агрессивной среде продлевает срок службы и сокращает ремонт.
+Q Это отход? | Побочный продукт, ставший вяжущим.
+Q Отличается ли цвет? | Бетон может быть светлее.
+S Как маринад: эффект приходит со временем.
+@kalker
+tr
+U Kalker, ana bileşeni kalsiyum karbonat olan tortul bir taştır. Kırılıp elenerek beton ve asfalt agregası olur; yaklaşık 900 °C’de pişirilince kireç, kil ile birlikte döner fırında klinker elde edilir. Sert ve temiz kalker iyi bir agregadır.
+N Agrega ocağının deney raporlarını isteyin.
+N Gelen malzemede kil topağı ve toz olup olmadığına bakın.
+N Tane boylarını ayrı stoklayın.
+H Yumuşak, killi taşı betona koymak. Dayanım ve dayanıklılık düşer.
+O Ocak değişirse beton reçetesinin yeniden onaylanması gerekir; yazılı olarak istenmeli.
+T Yakın ocaktan uygun malzeme almak nakliye giderini belirgin düşürür.
+Q Kalker ve kireç taşı aynı mı? | Evet, aynı taşın iki adıdır.
+Q Agrega olarak uygun mu? | Temiz ve yeterince sert olanı uygundur.
+S Ekmeğin unu gibi: çimentonun temel ham maddesidir.
+en
+U Limestone is a sedimentary rock mainly of calcium carbonate. Crushed and screened it makes concrete and asphalt aggregate; fired at about 900 °C it gives lime, and with clay in a rotary kiln it gives clinker. Hard clean limestone is good aggregate.
+N Ask for quarry test reports.
+N Look for clay lumps and dust in deliveries.
+N Store size fractions separately.
+H Using soft clayey stone in concrete. Strength and durability drop.
+O A quarry change needs the mix design re-approved; ask in writing.
+T Suitable material from a nearby quarry cuts haulage significantly.
+Q Is limestone lime? | It is the raw rock; lime is made from it.
+Q Good aggregate? | Clean and hard limestone is.
+S Like flour for bread: the basic raw material of cement.
+de
+U Kalkstein ist ein Sedimentgestein aus Calciumcarbonat. Gebrochen dient er als Gesteinskörnung für Beton und Asphalt; bei etwa 900 °C entsteht Kalk, mit Ton im Drehofen Klinker. Harter, sauberer Kalkstein ist gute Körnung.
+N Prüfberichte des Steinbruchs verlangen.
+N Lieferungen auf Tonklumpen und Staub prüfen.
+N Korngruppen getrennt lagern.
+H Weichen, tonigen Stein verwenden. Festigkeit sinkt.
+O Bei Steinbruchwechsel die Rezeptur neu freigeben lassen.
+T Material aus der Nähe senkt die Transportkosten deutlich.
+Q Ist Kalkstein Kalk? | Er ist der Rohstoff für Kalk.
+Q Gute Körnung? | Sauber und hart ja.
+S Wie Mehl fürs Brot: Grundstoff des Zements.
+fr
+U Le calcaire est une roche sédimentaire de carbonate de calcium. Concassé, il sert de granulat ; cuit vers 900 °C il donne la chaux, et avec de l’argile en four rotatif le clinker. Dur et propre, c’est un bon granulat.
+N Demandez les essais de la carrière.
+N Cherchez mottes d’argile et poussière à la livraison.
+N Stockez les fractions à part.
+H Utiliser une pierre tendre et argileuse. La résistance chute.
+O Un changement de carrière impose de revalider la formule.
+T Un matériau de carrière proche réduit nettement le transport.
+Q Calcaire et chaux ? | Le calcaire est la matière première de la chaux.
+Q Bon granulat ? | Oui s’il est propre et dur.
+S Comme la farine du pain : la base du ciment.
+es
+U La caliza es una roca sedimentaria de carbonato cálcico. Machacada sirve de árido; cocida a unos 900 °C da cal, y con arcilla en horno rotatorio da clínker. Dura y limpia es buen árido.
+N Pida ensayos de la cantera.
+N Busque terrones de arcilla y polvo en los suministros.
+N Acopie las fracciones por separado.
+H Usar piedra blanda y arcillosa. Baja la resistencia.
+O Un cambio de cantera exige revalidar la dosificación.
+T Material de cantera cercana reduce mucho el transporte.
+Q ¿Caliza es cal? | Es la materia prima de la cal.
+Q ¿Buen árido? | Limpia y dura sí.
+S Como la harina del pan: la base del cemento.
+ar
+U الحجر الجيري صخر رسوبي مكوَّن أساسًا من كربونات الكالسيوم. يُكسر ليصبح ركامًا للخرسانة والأسفلت، ويُحرق عند نحو 900 °C فيعطي الجير، ومع الطين في الفرن الدوار يعطي الكلنكر. الصلب النظيف ركام جيد.
+N اطلب تقارير فحص المحجر.
+N افحص التوريدات بحثًا عن كتل طين وغبار.
+N خزّن المقاسات منفصلة.
+H استخدام حجر رخو طيني في الخرسانة. تنخفض المقاومة.
+O تغيير المحجر يستلزم إعادة اعتماد الخلطة كتابيًا.
+T مادة من محجر قريب تقلل تكلفة النقل بوضوح.
+Q هل الحجر الجيري هو الجير؟ | هو المادة الخام للجير.
+Q هل هو ركام جيد؟ | النظيف الصلب نعم.
+S مثل دقيق الخبز: المادة الأساسية للإسمنت.
+ru
+U Известняк — осадочная порода из карбоната кальция. Дроблёный идёт на заполнитель, обожжённый примерно при 900 °C даёт известь, а с глиной во вращающейся печи — клинкер. Твёрдый и чистый — хороший заполнитель.
+N Запросите испытания карьера.
+N Проверяйте поставки на комья глины и пыль.
+N Храните фракции раздельно.
+H Класть в бетон мягкий глинистый камень. Прочность падает.
+O Смена карьера требует нового согласования рецептуры.
+T Материал из ближнего карьера заметно снижает перевозку.
+Q Известняк и известь — одно? | Это сырьё для извести.
+Q Хороший ли заполнитель? | Чистый и твёрдый — да.
+S Как мука для хлеба: основное сырьё цемента.

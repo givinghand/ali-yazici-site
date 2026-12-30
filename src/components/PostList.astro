@@ -27,6 +27,7 @@ const url = (id: string) => (href(`/yazilar/${id}`, lang));
   </header>
   </PageStage>
   <section class="wrap" style="padding-bottom:clamp(64px,8vw,120px)">
+    <p><a class="link" href={href('/gundem', lang)}>{T('Gündem: güncel duyuru ve veri yazıları', 'News: latest announcements and data')} →</a></p>
     <div class="ara-bar">
       <label class="psearch"><span class="sr">{T('Yazılarda ara', 'Search posts')}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><input type="search" data-search="#posts" placeholder={T('Yazı ara', 'Search posts')} autocomplete="off" /></label>
     </div>

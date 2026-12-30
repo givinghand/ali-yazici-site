@@ -220,7 +220,7 @@ d.setAttribute('data-oner',q)}catch(e){}})();</script>
                 <div class="dd-l">{ddKonu.map((x) => <a href={x.h}><span>{x.ad}</span><small>{x.n}</small></a>)}</div>
                 <p class="dd-k dd-k2">{T('Son yazılar', 'Latest posts')}</p>
                 <div class="dd-l tek">{ddPosts.map((x) => <a href={x.h}><span dir="auto">{x.n}</span><small>{dfmt.format(x.d)}</small></a>)}</div>
-                <p class="dd-f"><a href={h}>{T('Tüm yazılar', 'All posts')} →</a></p>
+                <p class="dd-f"><a href={href('/gundem', lang)}>{T('Gündem', 'News')} →</a><a href={h}>{T('Tüm yazılar', 'All posts')} →</a></p>
               </div>
             )}
           </li>

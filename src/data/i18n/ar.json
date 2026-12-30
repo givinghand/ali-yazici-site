@@ -4380,7 +4380,14 @@
   "Calibration set: 150 moves/h for 55,000 positions": "مجموعة المعايرة: 150 حركة/س لـ 55,000 موقع",
   "Calibration set: 5,500 t ÷ 61,560 rack positions (165 × 45 m, 15 levels, Euro pallets)": "مجموعة المعايرة: 5,500 طن ÷ 61,560 موقعًا (165 × 45 م، 15 مستوى، يورو باليت)",
   "Calibration set: 165 × 45 m, 6 aisles, double-deep, Euro pallets": "مجموعة المعايرة: 165 × 45 م، 6 ممرات، عمق مزدوج، منصات يورو",
-  "Calibration set lost-day record (140 days)": "سجل الأيام الضائعة في مجموعة المعايرة (140 يومًا)"
+  "Calibration set lost-day record (140 days)": "سجل الأيام الضائعة في مجموعة المعايرة (140 يومًا)",
+  "News": "المستجدات",
+  "Announcements, official data and site developments that matter to construction, with sources and comparisons.": "إعلانات وبيانات رسمية ومستجدات تهم قطاع البناء، مع المصادر والمقارنات.",
+  "Construction news: latest data and announcements": "مستجدات البناء: أحدث البيانات والإعلانات",
+  "News: latest announcements and data": "المستجدات: أحدث الإعلانات والبيانات",
+  "All news": "كل المستجدات",
+  "Construction news.": "مستجدات البناء.",
+  "Official data, announcements and comparisons": "بيانات رسمية وإعلانات ومقارنات"
  },
  "cv": {
   "title": [

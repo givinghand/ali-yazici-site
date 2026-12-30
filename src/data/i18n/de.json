@@ -4379,7 +4379,14 @@
   "Calibration set: 150 moves/h for 55,000 positions": "Kalibrierungssatz: 150 Bewegungen/h bei 55.000 Plätzen",
   "Calibration set: 5,500 t ÷ 61,560 rack positions (165 × 45 m, 15 levels, Euro pallets)": "Kalibrierungssatz: 5.500 t ÷ 61.560 Regalplätze (165 × 45 m, 15 Ebenen, Europaletten)",
   "Calibration set: 165 × 45 m, 6 aisles, double-deep, Euro pallets": "Kalibrierungssatz: 165 × 45 m, 6 Gänge, doppelt tief, Europaletten",
-  "Calibration set lost-day record (140 days)": "Ausfallaufzeichnung des Kalibrierungssatzes (140 Tage)"
+  "Calibration set lost-day record (140 days)": "Ausfallaufzeichnung des Kalibrierungssatzes (140 Tage)",
+  "News": "Aktuelles",
+  "Announcements, official data and site developments that matter to construction, with sources and comparisons.": "Mitteilungen, amtliche Daten und Entwicklungen, die das Bauen betreffen, mit Quellen und Vergleichen.",
+  "Construction news: latest data and announcements": "Bau aktuell: neue Daten und Mitteilungen",
+  "News: latest announcements and data": "Aktuelles: neue Mitteilungen und Daten",
+  "All news": "Alle aktuellen Beiträge",
+  "Construction news.": "Bau aktuell.",
+  "Official data, announcements and comparisons": "Amtliche Daten, Mitteilungen und Vergleiche"
  },
  "cv": {
   "title": [

@@ -1,0 +1,6 @@
+---
+import Gundem from '../../components/Gundem.astro';
+import { XLANGS, type XLang } from '../../i18n';
+export const getStaticPaths = () => XLANGS.map((lang) => ({ params: { lang } }));
+---
+<Gundem lang={Astro.params.lang as XLang} />

@@ -4379,7 +4379,14 @@
   "Calibration set: 150 moves/h for 55,000 positions": "Jeu de calage : 150 mouvements/h pour 55 000 emplacements",
   "Calibration set: 5,500 t ÷ 61,560 rack positions (165 × 45 m, 15 levels, Euro pallets)": "Jeu de calage : 5 500 t ÷ 61 560 emplacements (165 × 45 m, 15 niveaux, palettes Europe)",
   "Calibration set: 165 × 45 m, 6 aisles, double-deep, Euro pallets": "Jeu de calage : 165 × 45 m, 6 allées, double profondeur, palettes Europe",
-  "Calibration set lost-day record (140 days)": "Relevé des jours perdus du jeu de calage (140 jours)"
+  "Calibration set lost-day record (140 days)": "Relevé des jours perdus du jeu de calage (140 jours)",
+  "News": "Actualité",
+  "Announcements, official data and site developments that matter to construction, with sources and comparisons.": "Annonces, données officielles et actualités qui comptent pour la construction, avec sources et comparaisons.",
+  "Construction news: latest data and announcements": "Actualité du BTP : données et annonces récentes",
+  "News: latest announcements and data": "Actualité : annonces et données récentes",
+  "All news": "Toute l’actualité",
+  "Construction news.": "Actualité du BTP.",
+  "Official data, announcements and comparisons": "Données officielles, annonces et comparaisons"
  },
  "cv": {
   "title": [

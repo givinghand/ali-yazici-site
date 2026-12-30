@@ -4380,7 +4380,14 @@
   "Calibration set: 150 moves/h for 55,000 positions": "Калибровочный набор: 150 движений/ч на 55 000 мест",
   "Calibration set: 5,500 t ÷ 61,560 rack positions (165 × 45 m, 15 levels, Euro pallets)": "Калибровочный набор: 5 500 т ÷ 61 560 мест (165 × 45 м, 15 ярусов, европаллеты)",
   "Calibration set: 165 × 45 m, 6 aisles, double-deep, Euro pallets": "Калибровочный набор: 165 × 45 м, 6 проходов, двойная глубина, европаллеты",
-  "Calibration set lost-day record (140 days)": "Учёт потерянных дней калибровочного набора (140 дней)"
+  "Calibration set lost-day record (140 days)": "Учёт потерянных дней калибровочного набора (140 дней)",
+  "News": "Новости",
+  "Announcements, official data and site developments that matter to construction, with sources and comparisons.": "Объявления, официальные данные и события, важные для строительства, с источниками и сравнениями.",
+  "Construction news: latest data and announcements": "Новости стройки: свежие данные и объявления",
+  "News: latest announcements and data": "Новости: свежие объявления и данные",
+  "All news": "Все новости",
+  "Construction news.": "Новости стройки.",
+  "Official data, announcements and comparisons": "Официальные данные, объявления и сравнения"
  },
  "cv": {
   "title": [

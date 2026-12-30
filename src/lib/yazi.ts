@@ -8,5 +8,7 @@ export const yaziBag = async (ad: string, lang: Lang): Promise<[string, string] 
 const dilde = (id: string, d: Lang) => (d === 'tr' ? !id.includes('/') : id.startsWith(`${d}/`));
 export const adi = (id: string) => id.replace(/^[a-z]{2}\//, '');
 export const yaziListe = async (lang: Lang) => (await getCollection('yazilar', (p) => !p.data.draft && dilde(p.id, yaziDil(lang)))).sort((a, b) => +b.data.date - +a.data.date);
+// Gündem sayfası ve ana sayfa kutusu
+export const gundemListe = async (lang: Lang) => (await yaziListe(lang)).filter((p) => p.data.tags.includes('gündem'));
 export const yayinDil = (lang: Lang): Lang => (isX(lang) && !ACIK[lang].includes('yayinlar') ? 'en' : lang);
 export const yayinListe = async (lang: Lang) => (await getCollection('yayinlar', (p) => !p.data.draft && dilde(p.id, yayinDil(lang)))).sort((a, b) => +b.data.date - +a.data.date);

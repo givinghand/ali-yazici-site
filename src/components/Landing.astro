@@ -6,7 +6,7 @@ import '../styles/hero.css';
 import '../styles/landing.css';
 import PostCover from './PostCover.astro';
 import { HEPSI, dizin, konuAd, konuYol } from '../lib/konu';
-import { yaziListe, yayinListe, adi } from '../lib/yazi';
+import { yaziListe, yayinListe, gundemListe, adi } from '../lib/yazi';
 import { fmtDate } from '../data/site';
 import { tools, toolStatus, toolText } from '../data/tools';
 import { TERMS } from '../data/sozluk';
@@ -25,6 +25,7 @@ const { tl } = yazim(lang);
 const posts = await yaziListe(lang);
 const postHref = (p: any) => (href(`/yazilar/${adi(p.id)}`, lang));
 const latest = posts.slice(0, 5);
+const gundem = (await gundemListe(lang)).slice(0, 3);
 const pubs = await yayinListe(lang);
 const pub = pubs[0];
 const pubHref = pub ? href(`/yayinlar/${adi(pub.id)}`, lang) : '';
@@ -170,6 +171,12 @@ const ihtiyac = [
         )}
       </ol>
     </div>
+    {gundem.length > 0 && (
+      <div class="lx-gundem rv">
+        <p class="lx-gundem-b"><b>{T('Gündem', 'News')}</b><a class="more" href={href('/gundem', lang)}>{T('Bütün gündem yazıları', 'All news')}</a></p>
+        <ul>{gundem.map((p) => <li><a href={postHref(p)}><small>{fmtDate(p.data.date, lang)}</small><span dir="auto">{p.data.title}</span></a></li>)}</ul>
+      </div>
+    )}
   </section>
 
   <!-- Araç vitrini: masaüstünde yana akan şerit -->

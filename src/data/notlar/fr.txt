@@ -626,3 +626,9 @@ basit-tadilat|O|Listez par écrit travaux et matériaux.
 basit-tadilat|T|Tout planifier d’un coup évite de redémonter.
 yuksek-rafli-depo|O|Validez format, nombre de palettes et débit.
 yuksek-rafli-depo|T|La hauteur réduit le coût du terrain et du dallage.
+y:muteahhitlik-yetki-belgesi-2027|T|Si vous visez un groupe supérieur, recalculez avec les nouveaux ratios. Un chiffre auparavant insuffisant peut suffire en 2027 et éviter une association inutile.
+y:muteahhitlik-yetki-belgesi-2027|O|Suivez chiffre d’affaires, expérience et échéance dans un seul tableau.
+y:muteahhitlik-yetki-belgesi-2027|S|Avant de signer avec un sous-traitant, vérifiez le groupe et la validité de sa licence.
+y:izmir-kentsel-donusum-destegi-2027|T|Concevez le projet dès le départ sous la limite de 1,5 fois. La dépasser fait perdre l’aide et oblige à redessiner.
+y:izmir-kentsel-donusum-destegi-2027|O|Les tranches suivent l’avancement ; prévoyez la trésorerie avant la première.
+y:izmir-kentsel-donusum-destegi-2027|S|Avant démolition, documentez le nombre et la surface des lots existants.

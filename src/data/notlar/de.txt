@@ -626,3 +626,9 @@ basit-tadilat|O|Arbeiten und Material kurz schriftlich listen.
 basit-tadilat|T|Gebündelte Planung spart doppelten Rückbau.
 yuksek-rafli-depo|O|Palettenmaß, Anzahl und Durchsatz als Grundlage freigeben.
 yuksek-rafli-depo|T|Höhe nutzen senkt Grundstücks- und Bodenplattenkosten.
+y:muteahhitlik-yetki-belgesi-2027|T|Wer eine höhere Gruppe plant, sollte mit den neuen Quoten neu rechnen. Ein früher zu kleiner Umsatz kann 2027 reichen und eine unnötige Partnerschaft ersparen.
+y:muteahhitlik-yetki-belgesi-2027|O|Umsatz, Erfahrung und Ablaufdatum in einer Tabelle führen, damit die Erneuerung keine Suchtage kostet.
+y:muteahhitlik-yetki-belgesi-2027|S|Vor Vertragsschluss mit Nachunternehmern Lizenzgruppe und Gültigkeit prüfen.
+y:izmir-kentsel-donusum-destegi-2027|T|Das Projekt von Anfang an auf die 1,5-fache Grenze auslegen. Wer sie überschreitet, verliert die Förderung und zahlt für Umplanung.
+y:izmir-kentsel-donusum-destegi-2027|O|Die Zuschussraten folgen dem Baufortschritt; Liquidität für die Zeit vor der ersten Rate planen.
+y:izmir-kentsel-donusum-destegi-2027|S|Vor dem Abriss Zahl und Fläche der Bestandseinheiten dokumentieren; darauf beruht die 1,5-fache Grenze.

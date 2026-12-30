@@ -626,3 +626,9 @@ basit-tadilat|O|Anote trabajos y materiales en una lista.
 basit-tadilat|T|Planificar todo junto evita repetir demoliciones.
 yuksek-rafli-depo|O|Apruebe medida, número de palés y rendimiento.
 yuksek-rafli-depo|T|Aprovechar la altura reduce suelo y solera.
+y:muteahhitlik-yetki-belgesi-2027|T|Si piensa subir de grupo, recalcule con los nuevos porcentajes. Una facturación antes insuficiente puede bastar en 2027 y evitar una sociedad innecesaria.
+y:muteahhitlik-yetki-belgesi-2027|O|Lleve facturación, experiencia y caducidad en una sola tabla.
+y:muteahhitlik-yetki-belgesi-2027|S|Antes de firmar con un subcontratista, compruebe su grupo y la vigencia.
+y:izmir-kentsel-donusum-destegi-2027|T|Plantee el proyecto desde el inicio dentro del límite de 1,5 veces. Superarlo hace perder la ayuda y obliga a redibujar.
+y:izmir-kentsel-donusum-destegi-2027|O|Los pagos siguen el avance de obra; prevea la caja antes del primero.
+y:izmir-kentsel-donusum-destegi-2027|S|Antes de demoler, documente número y superficie de las unidades actuales.

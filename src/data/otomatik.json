@@ -8440,6 +8440,78 @@
      }
     }
    ]
+  },
+  {
+   "slug": "muteahhitlik-yetki-belgesi-2027",
+   "en": "building-contractor-licence-turkey-2027",
+   "yer": "proje/ihale",
+   "tarih": "2026-12-30",
+   "resim": [
+    {
+     "f": "muteahhitlik-yetki-belgesi-2027-1",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "Ciro oranı: önce ve 2027: A-B1 önce, A-B1 2027, C-D önce, C-D 2027, D1 önce, D1 2027, E-E1 önce, E-E1 2027",
+      "en": "Turnover ratio: before and 2027: A-B1 before, A-B1 2027, C-D before, C-D 2027, D1 before, D1 2027, E-E1 before, E-E1 2027",
+      "de": "Umsatzquote: vorher und 2027: A-B1 vorher, A-B1 2027, C-D vorher, C-D 2027, D1 vorher, D1 2027, E-E1 vorher, E-E1 2027",
+      "fr": "Ratio : avant et 2027: A-B1 avant, A-B1 2027, C-D avant, C-D 2027, D1 avant, D1 2027, E-E1 avant, E-E1 2027",
+      "es": "Porcentaje: antes y 2027: A-B1 antes, A-B1 2027, C-D antes, C-D 2027, D1 antes, D1 2027, E-E1 antes, E-E1 2027",
+      "ar": "النسبة: سابقاً و2027: A-B1 سابقاً, A-B1 2027, C-D سابقاً, C-D 2027, D1 سابقاً, D1 2027, E-E1 سابقاً, E-E1 2027",
+      "ru": "Доля оборота: было и 2027: A-B1 было, A-B1 2027, C-D было, C-D 2027, D1 было, D1 2027, E-E1 было, E-E1 2027"
+     }
+    },
+    {
+     "f": "muteahhitlik-yetki-belgesi-2027-2",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "1.000.000 EUR için ciro eşiği: A-B1 önce, A-B1 2027, C-D önce, C-D 2027, D1 önce, D1 2027",
+      "en": "Threshold on EUR 1,000,000: A-B1 before, A-B1 2027, C-D before, C-D 2027, D1 before, D1 2027",
+      "de": "Schwelle bei 1.000.000 EUR: A-B1 vorher, A-B1 2027, C-D vorher, C-D 2027, D1 vorher, D1 2027",
+      "fr": "Seuil pour 1.000.000 EUR: A-B1 avant, A-B1 2027, C-D avant, C-D 2027, D1 avant, D1 2027",
+      "es": "Umbral para 1.000.000 EUR: A-B1 antes, A-B1 2027, C-D antes, C-D 2027, D1 antes, D1 2027",
+      "ar": "الحد لمبلغ 1.000.000 يورو: A-B1 سابقاً, A-B1 2027, C-D سابقاً, C-D 2027, D1 سابقاً, D1 2027",
+      "ru": "Порог для 1.000.000 евро: A-B1 было, A-B1 2027, C-D было, C-D 2027, D1 было, D1 2027"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "izmir-kentsel-donusum-destegi-2027",
+   "en": "izmir-urban-renewal-grant-loan",
+   "yer": "proje/maliyet",
+   "tarih": "2026-12-30",
+   "resim": [
+    {
+     "f": "izmir-kentsel-donusum-destegi-2027-1",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "Konut başına üst sınır, TL: Hibe, Kredi (ilk konut), Kredi (diğer), Tahliye desteği",
+      "en": "Maximum per home, TL: Grant, Loan (first home), Loan (other), Moving support",
+      "de": "Höchstbetrag je Wohnung, TL: Zuschuss, Kredit (erste), Kredit (weitere), Umzugshilfe",
+      "fr": "Maximum par logement, TL: Subvention, Prêt (1er), Prêt (autres), Déménagement",
+      "es": "Máximo por vivienda, TL: Subvención, Préstamo (1.ª), Préstamo (otras), Mudanza",
+      "ar": "الحد الأعلى للمسكن، ليرة: منحة, قرض (الأول), قرض (آخر), دعم الإخلاء",
+      "ru": "Максимум на квартиру, лиры: Грант, Кредит (первый), Кредит (другой), Переезд"
+     }
+    },
+    {
+     "f": "izmir-kentsel-donusum-destegi-2027-2",
+     "w": 1600,
+     "h": 1040,
+     "alt": {
+      "tr": "120 m² daire kıyası, TL: Resmî yapım maliyeti, Hibe + kredi, Hibe",
+      "en": "120 m² flat, TL: Official build cost, Grant + loan, Grant",
+      "de": "Wohnung 120 m², TL: Amtliche Baukosten, Zuschuss + Kredit, Zuschuss",
+      "fr": "Logement 120 m², TL: Coût officiel, Subvention + prêt, Subvention",
+      "es": "Piso de 120 m², TL: Coste oficial, Subvención + préstamo, Subvención",
+      "ar": "شقة 120 م²، ليرة: التكلفة الرسمية, منحة + قرض, منحة",
+      "ru": "Квартира 120 м², лиры: Официальная стоимость, Грант + кредит, Грант"
+     }
+    }
+   ]
   }
  ]
 }

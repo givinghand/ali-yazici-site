@@ -626,3 +626,9 @@ basit-tadilat|O|Yapılacak işleri ve malzemeyi kısa bir listeyle yazılı hale
 basit-tadilat|T|İşleri tek seferde planlamak, tekrar söküm ve işçilik masrafını azaltır.
 yuksek-rafli-depo|O|Palet ölçüsü, adet ve çevrim hızını tasarım verisi olarak yazılı onaylatın.
 yuksek-rafli-depo|T|Yüksekliği kullanmak, aynı kapasite için arsa ve zemin maliyetini düşürür.
+y:muteahhitlik-yetki-belgesi-2027|T|Grup yükseltmeyi düşünüyorsanız yeni oranlarla yeniden hesaplayın. Önce yetmeyen ciro 2027’de yetebilir ve gereksiz ortaklık ya da devir masrafı ortadan kalkar.
+y:muteahhitlik-yetki-belgesi-2027|O|Ciro, iş deneyimi ve belge bitiş tarihini tek tabloda izleyin; yenileme zamanı gelince dosya aramakla gün kaybetmeyin.
+y:muteahhitlik-yetki-belgesi-2027|S|Taşeron ya da ortak seçerken yetki belgesinin grubunu ve geçerlilik tarihini sözleşmeden önce sorgulayın.
+y:izmir-kentsel-donusum-destegi-2027|T|Projeyi 1,5 kat sınırına göre baştan kurun. Sınırı aşan bir proje desteği kaybettirir ve yeniden çizim hem zaman hem para harcatır.
+y:izmir-kentsel-donusum-destegi-2027|O|Hibe taksitleri yapım ilerledikçe ödenir; nakit akışını ilk taksit gelmeden önceki harcamaya göre kurun.
+y:izmir-kentsel-donusum-destegi-2027|S|Yıkımdan önce mevcut bağımsız bölüm sayısını ve alanını belgeleyin; 1,5 kat hesabı bu rakama dayanır.

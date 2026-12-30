@@ -626,3 +626,9 @@ basit-tadilat|O|Write a short list of works and materials.
 basit-tadilat|T|Planning all works at once avoids repeated removal and labour.
 yuksek-rafli-depo|O|Approve pallet size, count and throughput as design data.
 yuksek-rafli-depo|T|Using height lowers land and slab cost for the same capacity.
+y:muteahhitlik-yetki-belgesi-2027|T|If you are considering a higher group, recalculate with the new ratios. Turnover that fell short before may be enough in 2027, saving the cost of an unnecessary partnership or takeover.
+y:muteahhitlik-yetki-belgesi-2027|O|Track turnover, work experience and licence expiry in one table so renewal does not cost days of searching.
+y:muteahhitlik-yetki-belgesi-2027|S|Before signing with a subcontractor or partner, check the licence group and validity date.
+y:izmir-kentsel-donusum-destegi-2027|T|Set up the project around the 1.5 times limit from the start. Exceeding it loses the support, and redrawing costs both time and money.
+y:izmir-kentsel-donusum-destegi-2027|O|Grant instalments follow site progress; plan cash flow for spending before the first one arrives.
+y:izmir-kentsel-donusum-destegi-2027|S|Document the existing number and area of units before demolition; the 1.5 times check rests on it.

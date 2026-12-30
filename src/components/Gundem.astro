@@ -4,13 +4,16 @@ import Base from '../layouts/Base.astro';
 import PageStage from './PageStage.astro';
 import Crumbs from './Crumbs.astro';
 import PostCard from './PostCard.astro';
-import { gundemListe, adi } from '../lib/yazi';
+import KonuSec from './KonuSec.astro';
+import { gundemListe, yaziListe, adi } from '../lib/yazi';
+import { KONULAR } from '../data/kategoriler';
+import { dizin } from '../lib/konu';
 import { PUBLIC_SITE, PERSON_ID } from '../data/site';
 import { tt, href, locale, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'tr' } = Astro.props;
 const T = tt(lang);
-const posts = await gundemListe(lang);
+const posts = await gundemListe(lang), hepsi = await yaziListe(lang);
 const ad = T('Gündem', 'News');
 const soz = T('İnşaatı ilgilendiren duyurular, resmî veriler ve sahadaki gelişmeler; rakamları kaynağıyla ve kıyaslamalı.', 'Announcements, official data and site developments that matter to construction, with sources and comparisons.');
 const url = PUBLIC_SITE + href('/gundem', lang) + '/';
@@ -26,6 +29,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id':
   </header>
   </PageStage>
   <section class="wrap ks-sayfa" id="posts">
+    <KonuSec lang={lang} konular={dizin(KONULAR, hepsi, lang)} toplam={hepsi.length} secili="gundem" />
     <h2 class="sr">{T('Yazılar', 'Posts')}</h2>
     <div class="grid3">{posts.map((p, i) => <PostCard lang={lang} post={p} i={i} />)}</div>
   </section>

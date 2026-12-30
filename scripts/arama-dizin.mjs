@@ -8,7 +8,7 @@ const KOK = 'dist';
 const DIL = ['en', 'de', 'fr', 'es', 'ar', 'ru'];
 const TUR = { yazilar: 1, posts: 1, sozluk: 2, glossary: 2, araclar: 3, tools: 3, sablonlar: 4, templates: 4, yayinlar: 5, publications: 5, projeler: 6, projects: 6 };
 // Liste sayfaları başka sayfaların başlık ve özetlerini tekrarlar: yalnız kendi adlarıyla aranır
-const LISTE = /^\/((en|de|fr|es|ar|ru)\/)?((yazilar|posts|sozluk|glossary|araclar|tools|yayinlar|publications|sablonlar|templates)\/|(yazilar\/konu|posts\/topic)\/.*)?$/;
+const LISTE = /^\/((en|de|fr|es|ar|ru)\/)?((yazilar|posts|sozluk|glossary|araclar|tools|yayinlar|publications|sablonlar|templates|gundem|news)\/|(yazilar\/konu|posts\/topic)\/.*)?$/;
 const VARLIK = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 const metin = (s) => s
   .replace(/<\/?(?:a|b|i|em|strong|span|small|sup|sub|mark|abbr|bdi|code|u)\b[^>]*>/g, '')

@@ -1,5 +1,7 @@
 {
  "ui": {
+  "You can see the source and date of each price used in the calculation.": "Puede ver la fuente y la fecha de cada precio utilizado.",
+  "Engineering calculations.": "Cálculos de ingeniería.",
   "The summary shows the total of priced items, the coverage ratio and the missing items; the result downloads as a numbered, protected Excel file.": "El resumen muestra el total de partidas con precio, el grado de cobertura y las partidas que faltan; el resultado se descarga en un Excel numerado y protegido.",
   "Each page gives its meaning, an example, a common mistake and a tip you can use on site.": "Cada página da el significado, un ejemplo, un error frecuente y un consejo de obra.",
   "Field notes and worked examples cover construction planning, cost control and payment applications. To follow new posts, subscribe to the ": "Notas de obra y ejemplos resueltos sobre planificación, control de costes y certificaciones. Para seguir los artículos nuevos, suscríbase al ",

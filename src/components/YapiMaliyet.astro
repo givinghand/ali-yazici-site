@@ -75,7 +75,7 @@ import Sorular from './Sorular.astro';
 
   <section class="wrap ym-tab" style="padding-bottom:clamp(64px,8vw,120px)">
     <h2>{T(`${YIL} yapı yaklaşık birim maliyetleri tablosu`, E`${YIL} approximate building unit costs table`)}</h2>
-    <p class="note">{T(`Değerler TL/m², KDV hariç; ${RG.gecerli} tarihinden geçerli. Örnek yapılar kısaltılmıştır, tam liste: `, E`Values in TRY/m², excluding VAT, valid from ${RG.gecerli}. Example buildings are shortened; full list: `)}<a class="link" href={RG.url} target="_blank" rel="noopener">{T(`${YIL} yapı yaklaşık birim maliyetleri · ${RG.uzun} · ${RG.sayi}`, E`${YIL} approximate building unit costs · ${RG.en} · no. ${RG.sayi}`)}</a>.</p>
+    <p class="note">{T(`Değerler TL/m², KDV hariç; ${RG.gecerli} tarihinden geçerli. Örnek yapılar kısaltılmıştır, tam liste: `, E`Values in TRY/m², excluding VAT, valid from ${RG.gecerli}. Example buildings are shortened; full list: `)}<a class="link" href={RG.url} target="_blank" rel="noopener">{T(`${YIL} yapı yaklaşık birim maliyetleri · ${RG.uzun} · ${RG.sayi}`, E`${YIL} approximate building unit costs · ${RG.en} · no. ${RG.sayi}`)}</a>. {T('Gruba dokununca hesaba taşınır.', 'Tap a group to use it in the calculation.')}</p>
     <div class="ym-scroll ym-sinif">
       <table role="table">
         <thead role="rowgroup"><tr role="row"><th role="columnheader">{T('Sınıf', 'Class')}</th><th role="columnheader">{T('Grup', 'Group')}</th><th role="columnheader" class="r">{YIL} TL/m²</th><th role="columnheader" class="r">{ONCEKI.yil} TL/m²</th><th role="columnheader">{T('Örnek yapılar', 'Example buildings')}</th></tr></thead>

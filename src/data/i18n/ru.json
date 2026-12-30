@@ -1,5 +1,7 @@
 {
  "ui": {
+  "You can see the source and date of each price used in the calculation.": "Видны источник и дата каждой цены в расчёте.",
+  "Engineering calculations.": "Инженерные расчёты.",
   "The summary shows the total of priced items, the coverage ratio and the missing items; the result downloads as a numbered, protected Excel file.": "Сводка показывает итог позиций с ценой, степень охвата и недостающие позиции; результат скачивается как пронумерованный защищённый файл Excel.",
   "Each page gives its meaning, an example, a common mistake and a tip you can use on site.": "На каждой странице есть значение, пример, частая ошибка и совет с площадки.",
   "Field notes and worked examples cover construction planning, cost control and payment applications. To follow new posts, subscribe to the ": "Заметки со стройки и расчётные примеры о планировании, контроле затрат и актах выполненных работ. Чтобы следить за новыми статьями, подпишитесь на ",

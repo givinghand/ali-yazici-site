@@ -1,5 +1,7 @@
 {
  "ui": {
+  "You can see the source and date of each price used in the calculation.": "La source et la date de chaque prix utilisé sont visibles.",
+  "Engineering calculations.": "Calculs d’ingénierie.",
   "The summary shows the total of priced items, the coverage ratio and the missing items; the result downloads as a numbered, protected Excel file.": "La synthèse montre le total des postes chiffrés, le taux de couverture et les postes manquants ; le résultat se télécharge dans un fichier Excel numéroté et protégé.",
   "Each page gives its meaning, an example, a common mistake and a tip you can use on site.": "Chaque page donne le sens, un exemple, une erreur fréquente et un conseil de chantier.",
   "Field notes and worked examples cover construction planning, cost control and payment applications. To follow new posts, subscribe to the ": "Notes de chantier et exemples chiffrés sur la planification, le suivi des coûts et les situations de travaux. Pour suivre les nouveaux articles, abonnez-vous au ",

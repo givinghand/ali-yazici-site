@@ -119,7 +119,7 @@ const nf1 = new Intl.NumberFormat(yerel(lang), { minimumFractionDigits: 1, maxim
         <button class="btn ghost sil" type="button" data-act="temizle" title={T('Tüm girdileri sıfırla', 'Reset all inputs')} aria-label={T('Tüm girdileri sıfırla', 'Reset all inputs')}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15.2 4.3a2 2 0 0 1 2.8 0l2.7 2.7a2 2 0 0 1 0 2.8L12 18.5H7.5l-3.2-3.2a2 2 0 0 1 0-2.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.6 8.9l6.5 6.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 18.5h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
         <button class="btn ghost" type="button" data-act="referans">{T('Referans proje örneğini yükle', 'Load the reference project example')}</button>
         <button class="btn ghost" type="button" data-act="geri" hidden>{T('Kendi girdilerime dön', 'Back to my inputs')}</button>
-        <span class="dim" id="ornek-not"></span>
+        <span class="dim" id="ornek-not">{T("Girdileriniz bu tarayıcıda kendiliğinden saklanır.", "Your inputs are kept in this browser automatically.")}</span>
       </div>
 
       <fieldset id="s-proje" class="sec">
